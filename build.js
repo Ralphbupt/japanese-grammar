@@ -126,7 +126,7 @@ const AB_LOADER = AB_SRC ? `<script src="${AB_SRC}" defer></script>` : "";
 // it the "已掌握" buttons to hang a block under, practice pages an empty
 // <div class="jp-nt" data-nt="q:<id>"> in each explanation (site/quiz.js).
 // NOTES_SRC= (empty) builds without it; ?notes=local on a page talks to wrangler dev.
-const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=17";
+const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=18";
 // Comments (2026-11-26): the end-of-page 反馈 box became 评论 — the page's
 // discussion (notes.js, p:<page id>), whose composer sends privately to the
 // site owner by default (feedback.js, no sign-in) or publicly when ticked.
@@ -1752,6 +1752,33 @@ function dsRich(n) {
 const COMMENT_PAGES = {};
 // /discuss/ threads with their own page (/discuss/t/<id>/, /zh/discuss/t/<id>/), for the sitemap: [path, lastmod, lang].
 const DISCUSS_THREADS = [];
+// The public /discuss/ notes per board language, fetched once at the start of main() (fetchDiscuss).
+const DS_DATA = {};
+async function fetchDiscuss() {
+  const notesApi = (NOTES_SRC.match(/^https?:\/\/[^/]+/) || [])[0];
+  if (!notesApi || process.env.DISCUSS_FETCH === "0") return;
+  for (const code of ["en", "zh"]) {
+    try {
+      const r = await fetch(`${notesApi}/pub/p-discuss${code === "zh" ? "-zh" : ""}`, { signal: AbortSignal.timeout(10000) });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      DS_DATA[code] = (await r.json()).notes || [];
+    } catch (e) { console.warn(`  ⚠ /discuss/ threads (${code}) not fetched: ${e.message}`); }
+  }
+}
+// Under every lesson: the board's latest threads (both languages; localizePage keeps one). Site-feedback threads left out.
+const DS_BOARD_NAMES = { say: ["怎么说", "How do you say…"], natural: ["这句自然吗", "Does this sound natural?"], grammar: ["语法问题", "Grammar"], jlpt: ["JLPT 备考", "JLPT prep"], work: ["在日本工作", "Working in Japan"], life: ["在日本生活", "Life in Japan"], chat: ["闲聊", "Free talk"], site: ["本站反馈", "Site feedback"] };
+function dsLatestHtml() {
+  const part = (code) => {
+    const en = code === "en", dir = en ? "" : "zh/";
+    const items = dsThreads(DS_DATA[code] || []).filter((x) => x.th.bd !== "site")
+      .map((x) => ({ ...x, last: Math.max(x.th.at, ...x.rs.map((r) => r.at)) })).sort((a, b) => b.last - a.last).slice(0, 3);
+    if (!items.length) return "";
+    const li = items.map(({ th, rs }) => `<li><a href="${SITE_PATH}${dir}discuss/t/${th.id}/" data-ds-latest>${dsEsc(th.ti)}</a><small>${(DS_BOARD_NAMES[th.bd] || DS_BOARD_NAMES.chat)[en ? 1 : 0]}${rs.length ? ` · ${en ? `${rs.length} ${rs.length === 1 ? "reply" : "replies"}` : `${rs.length} 条回复`}` : ""}</small></li>`).join("");
+    return `<div class="lang-${code}"><h2>${en ? "Latest on the discussion board" : "讨论区最新"}</h2><ul>${li}</ul><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Ask a question or join in →" : "去讨论区提问、聊聊 →"}</a></div>`;
+  };
+  const h = part("zh") + part("en");
+  return h ? `<style>.ds-latest{margin:2rem 0 1rem;padding:1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.ds-latest h2{font-size:1.05rem;margin:0 0 .5rem}.ds-latest ul{list-style:none;margin:0 0 .6rem;padding:0}.ds-latest li{padding:.35rem 0;border-bottom:1px solid var(--border)}.ds-latest li:last-child{border-bottom:0}.ds-latest li a{color:var(--text-strong);text-decoration:none}.ds-latest li a:hover{color:var(--link)}.ds-latest small{display:block;color:var(--text-muted);font-size:.82rem}.ds-latest .ds-more{font-size:.92rem}</style><section class="ds-latest">${h}</section>` : "";
+}
 function writeLangPage(id, lang, html) {
   if (html.includes(`data-nt="p:${id}"`) && id !== "discuss") {
     const tt = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || id;
@@ -2344,6 +2371,7 @@ async function main() {
   console.log("Initializing kuroshiro...");
   const kuro = await initKuroshiro();
   console.log("Kuroshiro ready.");
+  if (NOTES_SRC) await fetchDiscuss();
 
   const today = new Date().toISOString().slice(0, 10);
   const groups = discoverFiles();
@@ -3824,7 +3852,7 @@ ${sidebarMarkupHtml}
     ${prevHtml}
     ${nextHtml}
   </nav>
-  ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${affLessonCard()}
+  ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${NOTES_SRC ? dsLatestHtml() : ""}${affLessonCard()}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -6106,17 +6134,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       // replaces the static copy with the live thread (replies, reply box). A
       // thread posted after the last deploy only exists as /discuss/?t=<id>.
       // DISCUSS_FETCH=0 (or a failed fetch) builds without them.
-      const notesApi = (NOTES_SRC.match(/^https?:\/\/[^/]+/) || [])[0];
-      const dsData = {};
-      if (notesApi && process.env.DISCUSS_FETCH !== "0") {
-        for (const code of ["en", "zh"]) {
-          try {
-            const r = await fetch(`${notesApi}/pub/p-discuss${code === "zh" ? "-zh" : ""}`, { signal: AbortSignal.timeout(10000) });
-            if (!r.ok) throw new Error("HTTP " + r.status);
-            dsData[code] = (await r.json()).notes || [];
-          } catch (e) { console.warn(`  ⚠ /discuss/ threads (${code}) not fetched: ${e.message}`); }
-        }
-      }
+      const dsData = DS_DATA;
       const gdir = path.join(__dirname, "grammar", "guides");
       const escD = (t) => String(t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
       const dpages = fs.readdirSync(gdir).filter((f) => f.endsWith(".md") && fs.readFileSync(path.join(gdir, f), "utf-8").includes('data-nt="p:'))
