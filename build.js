@@ -126,7 +126,7 @@ const AB_LOADER = AB_SRC ? `<script src="${AB_SRC}" defer></script>` : "";
 // it the "已掌握" buttons to hang a block under, practice pages an empty
 // <div class="jp-nt" data-nt="q:<id>"> in each explanation (site/quiz.js).
 // NOTES_SRC= (empty) builds without it; ?notes=local on a page talks to wrangler dev.
-const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=16";
+const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=17";
 // Comments (2026-11-26): the end-of-page 反馈 box became 评论 — the page's
 // discussion (notes.js, p:<page id>), whose composer sends privately to the
 // site owner by default (feedback.js, no sign-in) or publicly when ticked.
@@ -1733,7 +1733,8 @@ function dsAuthor(by, en) {
 // Same rules as notes.js rich(): only the owner's posts carry links.
 const DS_LINK_RE = /\[([^\]\n]{1,80})\]\(((?:https?:\/\/|\/)[^\s)]+)\)|(https?:\/\/[^\s<>()（）「」、。，]+)|\b((?:[a-z0-9-]+\.)+(?:com|dev|jp|net|org|io)(?:\/[^\s<>()（）「」、。，]*)?)/gi;
 function dsRich(n) {
-  const text = (t) => dsEsc(t).replace(/\n/g, "<br>");
+  // 〔题目 n3-l40-005〕 → a link that opens the question (as notes.js qref()).
+  const text = (t) => dsEsc(t).replace(/〔(题目|Question) (n([1-5])-[a-z0-9-]{3,30})〕/g, (m, w, id, lv) => `<a href="${SITE_PATH}${w === "题目" ? "zh/" : ""}n${lv}-practice/#q=${id}">${w === "题目" ? "看这道题" : "See the question"}</a>`).replace(/\n/g, "<br>");
   if (!n.by || !n.by.o) return text(n.b);
   const b = String(n.b); let out = "", last = 0, m; DS_LINK_RE.lastIndex = 0;
   while ((m = DS_LINK_RE.exec(b))) {

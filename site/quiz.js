@@ -57,6 +57,10 @@
   function track(name, p) { try { if (window.gaEvent) window.gaEvent(name, p); } catch (e) {} }
   var VOCAB_LIST = { n2: 1, n4: 1, n5: 1 };   // levels with a /nX-vocabulary-list/ page
   app.addEventListener('click', function (e) { var a = e.target.closest('a[data-aud]'); if (a) track('aud_click', { to: a.getAttribute('data-aud'), level: LEVEL.toLowerCase() }); }, true);
+  // Entries to the discussion board (2026-11-28): under an explanation and on the result page.
+  var DISCUSS = (EN ? '/' : '/zh/') + 'discuss/';
+  app.addEventListener('click', function (e) { var a = e.target.closest('a[data-ask]'); if (a) track('discuss_entry', { where: a.getAttribute('data-ask'), level: LEVEL.toLowerCase() }); }, true);
+  function askLink(id, where, txt) { return MOCK || PAST || CARDS ? '' : '<a class="q-ask" href="' + DISCUSS + (id ? '?ask=' + encodeURIComponent(id) : '') + '" data-ask="' + where + '">' + txt + '</a>'; }
   app.addEventListener('click', function (e) { var a = e.target.closest('a[data-gm]'); if (a) track('game_click', { to: a.getAttribute('data-gm'), level: LEVEL.toLowerCase() }); }, true);
   // Which folded parts of an explanation readers open (words, the transcript,
   // 这题有问题？, the other options…): one quiz_more per open, `what` = its class.
@@ -1504,7 +1508,7 @@
     if (!left.length) h += wholeHtml(q, D.passages) + passageWords(q);
     h += pointsHtml(q);
     // The tools under an explanation, one quiet row: notes (list opens below) · 这题有问题？
-    h += '<div class="q-tools">' + notesMount(q, ok);
+    h += '<div class="q-tools">' + notesMount(q, ok) + askLink(q.id, 'expl', t('在讨论区问这题', 'Ask about it on the board'));
     h += '<details class="q-report"><summary>⚑ ' + t('这题有问题？', 'Something wrong with this question?') + '</summary>' +
       [['answer', '答案不对', 'The answer is wrong'], ['two', '有两个对的', 'Two options work'], ['stem', '题目不通顺', 'The question reads badly'], ['other', '其他', 'Something else']]
         .map(function (r) { return '<button class="q-btn" data-act="report" data-k="' + r[0] + '">' + t(r[1], r[2]) + '</button>'; }).join(' ') +
@@ -1700,6 +1704,7 @@
     // After a set with listening in it, one quiet line pointing at the podcast's
     // episodes at this level (no pop-up, nothing in the way).
     if (res.some(function (r) { return isCk(Q[r.id]); })) h += podcastLine();
+    if (!chal && !MOCK && !PAST) h += '<p class="q-muted q-ask-line">' + t('有题没弄懂？', 'Stuck on one? ') + askLink(bad.length ? bad[0].id : '', 'result', t('去讨论区问问 →', 'Ask on the discussion board →')) + '</p>';
     app._share = chal ? chalShare(s.label) : { text: t('我在 jpnotes.dev 做了一组 JLPT ' + LEVEL + ' 练习题，' + res.length + ' 题对了 ' + ok + ' 题。免费题库，每题都有解析：', 'I just did a JLPT ' + LEVEL + ' practice set on jpnotes.dev: ' + ok + '/' + res.length + ' right. Free questions, each with an explanation:'), src: 'quiz_result' };
     S.session = null; save();
     app._last = { kind: s.kind, label: s.label, bad: bad.map(function (r) { return r.id; }) };
