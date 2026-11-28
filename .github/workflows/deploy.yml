@@ -10,6 +10,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Daily rebuild (03:30 JST): /discuss/ threads posted since the last push get their own page and sitemap entry.
+  schedule:
+    - cron: '30 18 * * *'
 
 permissions:
   contents: read

@@ -126,7 +126,7 @@ const AB_LOADER = AB_SRC ? `<script src="${AB_SRC}" defer></script>` : "";
 // it the "已掌握" buttons to hang a block under, practice pages an empty
 // <div class="jp-nt" data-nt="q:<id>"> in each explanation (site/quiz.js).
 // NOTES_SRC= (empty) builds without it; ?notes=local on a page talks to wrangler dev.
-const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=15";
+const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=16";
 // Comments (2026-11-26): the end-of-page 反馈 box became 评论 — the page's
 // discussion (notes.js, p:<page id>), whose composer sends privately to the
 // site owner by default (feedback.js, no sign-in) or publicly when ticked.
@@ -1709,9 +1709,48 @@ function iconize(html) {
   return html.slice(0, at) + body;
 }
 
+// /discuss/ thread pages: helpers for the static copy (notes.js renders the live one).
+// Threads = top-level notes with a title; replies in time order, the best answer first.
+function dsThreads(list) {
+  const kids = {};
+  for (const n of list) if (n.re && !n.gone) (kids[n.re] = kids[n.re] || []).push(n);
+  return list.filter((n) => !n.re && n.ti && !n.gone && /^[A-Za-z0-9_-]{6,24}$/.test(n.id))
+    .map((th) => ({ th, rs: (kids[th.id] || []).sort((a, b) => (b.id === th.best) - (a.id === th.best) || a.at - b.at) }));
+}
+const dsEsc = (t) => String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const dsDate = (ms) => new Date(ms + 9 * 3600e3).toISOString().slice(0, 10);
+function dsName(by, en) {
+  by = by || {};
+  if (by.o) return `<b>${en ? "Site owner" : "站长"}</b>`;
+  if (by.a) return `<b>${en ? "A reader" : "一位读者"}</b>`;
+  return `<b>${dsEsc(by.n || (en ? "Reader " : "读者 ") + (by.tag || ""))}</b>${by.gh ? (en ? " (from GitHub)" : "（GitHub 旧评论）") : ""}`;
+}
+function dsAuthor(by, en) {
+  by = by || {};
+  if (by.o) return { "@type": "Person", name: en ? "jpnotes site owner" : "jpnotes 站长", url: SITE + (en ? "" : "zh/") + "about/" };
+  return { "@type": "Person", name: by.a ? (en ? "A reader" : "一位读者") : by.n || (en ? "Reader " : "读者 ") + (by.tag || "") };
+}
+// Same rules as notes.js rich(): only the owner's posts carry links.
+const DS_LINK_RE = /\[([^\]\n]{1,80})\]\(((?:https?:\/\/|\/)[^\s)]+)\)|(https?:\/\/[^\s<>()（）「」、。，]+)|\b((?:[a-z0-9-]+\.)+(?:com|dev|jp|net|org|io)(?:\/[^\s<>()（）「」、。，]*)?)/gi;
+function dsRich(n) {
+  const text = (t) => dsEsc(t).replace(/\n/g, "<br>");
+  if (!n.by || !n.by.o) return text(n.b);
+  const b = String(n.b); let out = "", last = 0, m; DS_LINK_RE.lastIndex = 0;
+  while ((m = DS_LINK_RE.exec(b))) {
+    let label = m[1], href = m[2], end = DS_LINK_RE.lastIndex;
+    if (!href) { const raw = m[3] || m[4], tr = raw.replace(/[.,;:!?]+$/, ""); end -= raw.length - tr.length; label = tr; href = m[3] ? tr : "https://" + tr; }
+    const ext = !/^\/(?!\/)/.test(href);
+    out += text(b.slice(last, m.index)) + `<a href="${dsEsc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${dsEsc(label)}</a>`;
+    last = end; DS_LINK_RE.lastIndex = end;
+  }
+  return out + text(b.slice(last));
+}
+
 // Pages with a comment section, and their short names per language (from
 // <title>): /discuss/ lists the ones that have public comments.
 const COMMENT_PAGES = {};
+// /discuss/ threads with their own page (/discuss/t/<id>/, /zh/discuss/t/<id>/), for the sitemap: [path, lastmod, lang].
+const DISCUSS_THREADS = [];
 function writeLangPage(id, lang, html) {
   if (html.includes(`data-nt="p:${id}"`) && id !== "discuss") {
     const tt = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || id;
@@ -6061,6 +6100,22 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     // across them — the list is here, the comments come from the notes script
     // (GET /pub-recent). noindex while there are few comments.
     if (NOTES_SRC) {
+      // Board threads, fetched at build time from the notes API (GET /pub/p-discuss[-zh]),
+      // become pages of their own so search engines can find them; notes.js then
+      // replaces the static copy with the live thread (replies, reply box). A
+      // thread posted after the last deploy only exists as /discuss/?t=<id>.
+      // DISCUSS_FETCH=0 (or a failed fetch) builds without them.
+      const notesApi = (NOTES_SRC.match(/^https?:\/\/[^/]+/) || [])[0];
+      const dsData = {};
+      if (notesApi && process.env.DISCUSS_FETCH !== "0") {
+        for (const code of ["en", "zh"]) {
+          try {
+            const r = await fetch(`${notesApi}/pub/p-discuss${code === "zh" ? "-zh" : ""}`, { signal: AbortSignal.timeout(10000) });
+            if (!r.ok) throw new Error("HTTP " + r.status);
+            dsData[code] = (await r.json()).notes || [];
+          } catch (e) { console.warn(`  ⚠ /discuss/ threads (${code}) not fetched: ${e.message}`); }
+        }
+      }
       const gdir = path.join(__dirname, "grammar", "guides");
       const escD = (t) => String(t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
       const dpages = fs.readdirSync(gdir).filter((f) => f.endsWith(".md") && fs.readFileSync(path.join(gdir, f), "utf-8").includes('data-nt="p:'))
@@ -6075,15 +6130,48 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       for (const lang of PAGE_LANGS) {
         const en = lang.code === "en", v = langVariant("discuss", lang), m = dMeta[lang.code];
         const cards = dpages.map((id) => { const t = SEO_TITLES[id] || {}; const name = (en ? t.en : t.zh) || id; return `<a class="ds-page" href="${SITE_PATH}${id}/#discuss" data-ds="${id}"><b>${escD(name.split(/ [—-] |[:：]/)[0])}</b><small data-ds-n>${en ? "Discussion" : "讨论"}</small></a>`; }).join("");
+        // The threads as plain links too (notes.js replaces this box): what a crawler follows to the thread pages.
+        const dsList = dsThreads(dsData[lang.code] || []).map((x) => `<li><a href="${SITE_PATH}${lang.dir}discuss/t/${x.th.id}/">${escD(x.th.ti)}</a></li>`).join("");
         writeLangPage("discuss", lang, localizePage(renderQuiz(lang, {
-          ...m, nav: "", ogImage: "og-image.png", noindex: true,
+          ...m, nav: "", ogImage: "og-image.png", noindex: !dsList,
           // The pages' own discussions are rows of the same list (notes.js reads data-pages); no JS: plain links.
-          body: `${dCss}<div class="jp-nt jp-nt-page ds-board" id="discuss" data-nt="p:discuss" data-pages="${escD(JSON.stringify(dpages.map((id) => { const t = SEO_TITLES[id] || {}; return [id, ((en ? t.en : t.zh) || id).split(/ [—-] |[:：]/)[0]]; })))}" data-more="${escD(JSON.stringify(Object.keys(COMMENT_PAGES).filter((id) => !dpages.includes(id)).map((id) => [id, COMMENT_PAGES[id][lang.code] || id])))}"><div class="ds-pages">${cards}</div></div>`,
+          body: `${dCss}<div class="jp-nt jp-nt-page ds-board" id="discuss" data-nt="p:discuss" data-pages="${escD(JSON.stringify(dpages.map((id) => { const t = SEO_TITLES[id] || {}; return [id, ((en ? t.en : t.zh) || id).split(/ [—-] |[:：]/)[0]]; })))}" data-more="${escD(JSON.stringify(Object.keys(COMMENT_PAGES).filter((id) => !dpages.includes(id)).map((id) => [id, COMMENT_PAGES[id][lang.code] || id])))}"><div class="ds-pages">${cards}</div>${dsList ? `<ul class="ds-static">${dsList}</ul>` : ""}</div>`,
           about: "",
           schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
       }
       console.log(`  Generated dist/discuss/ (${dpages.length} pages with a discussion)`);
+      let dsN = 0;
+      for (const lang of PAGE_LANGS) {
+        const en = lang.code === "en", m = dMeta[lang.code], boardUrl = `${SITE}${lang.dir}discuss/`;
+        for (const { th, rs } of dsThreads(dsData[lang.code] || [])) {
+          const id = `discuss/t/${th.id}`, url = `${SITE}${lang.dir}${id}/`;
+          // A reader's question nobody else has answered yet stays out of search (thin page); the owner's posts are articles.
+          const index = !!(th.by && th.by.o) || rs.some((r) => r.by && (r.by.o || JSON.stringify(r.by) !== JSON.stringify(th.by)));
+          const last = Math.max(th.up || th.at, ...rs.map((r) => r.up || r.at));
+          const plain = String(th.b).replace(/\[([^\]\n]+)\]\([^)]+\)/g, "$1").replace(/\s+/g, " ").trim();
+          const desc = plain.length > 150 ? plain.slice(0, 148) + "…" : plain;
+          const post = (n) => `<div class="ds-post"><div class="ds-by">${dsName(n.by, en)} · ${dsDate(n.at)}</div><div class="ds-body">${dsRich(n)}</div></div>`;
+          const schema = [
+            { "@context": "https://schema.org", "@type": "DiscussionForumPosting", headline: th.ti, text: String(th.b), url, datePublished: new Date(th.at).toISOString(), ...(th.up ? { dateModified: new Date(th.up).toISOString() } : {}),
+              author: dsAuthor(th.by, en), inLanguage: lang.htmlLang,
+              interactionStatistic: { "@type": "InteractionCounter", interactionType: "https://schema.org/CommentAction", userInteractionCount: rs.length },
+              comment: rs.map((r) => ({ "@type": "Comment", text: String(r.b), datePublished: new Date(r.at).toISOString(), author: dsAuthor(r.by, en) })) },
+            { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: boardUrl }, { "@type": "ListItem", position: 3, name: th.ti, item: url }] },
+          ];
+          // Its own language only: the two boards are different conversations, so no hreflang pair and no language switch target.
+          const lv = { id, url, htmlAttrs: ` data-force-lang="${lang.code}"`, hreflang: "" };
+          writeLangPage(id, lang, localizePage(renderQuiz(lang, {
+            title: escD(`${th.ti} - ${m.h1} | jpnotes`), desc: escD(desc), h1: m.h1, crumb: m.crumb, lead: "",
+            nav: "", ogImage: "og-image.png", noindex: !index,
+            body: `${dCss}<div class="jp-nt jp-nt-page ds-board" id="discuss" data-nt="p:discuss"><p><a href="${SITE_PATH}${lang.dir}discuss/">← ${en ? "Back to the board" : "返回讨论区"}</a></p><h2 class="bd-title">${escD(th.ti)}</h2>${post(th)}<h3>${rs.length ? (en ? `${rs.length} ${rs.length === 1 ? "reply" : "replies"}` : `${rs.length} 条回复`) : en ? "No replies yet" : "还没有回复"}</h3>${rs.map(post).join("")}</div>`,
+            about: "", schema: JSON.stringify(schema).replace(/</g, "\\u003c"),
+          }, lv, "", null), lang, localizedPageIds));
+          if (index) DISCUSS_THREADS.push([`${lang.dir}${id}/`, new Date(last + 9 * 3600e3).toISOString().slice(0, 10)]);
+          dsN++;
+        }
+      }
+      if (dsN) console.log(`  Generated ${dsN} /discuss/ thread pages (${DISCUSS_THREADS.length} indexable)`);
     }
 
     // /review/: 复习 › 错题 — every level's review list (site/review.js); the
@@ -6367,6 +6455,23 @@ ${gaJaOn ? `<li>${L("<b>日语释义：</b>「意思：日本語」把每个语�
   }
   for (const lesson of lessonPages) {
     pushLangUrls(lesson.id, gitLastModTime(lesson.filePath) || today, "monthly", "0.8");
+  }
+  // The /discuss/ boards (en and zh are separate conversations, no hreflang pair) and their threads.
+  if (DISCUSS_THREADS.length) {
+    const newest = {};
+    for (const [loc, mod] of DISCUSS_THREADS) { const k = loc.startsWith("zh/") ? "zh/" : ""; if (!newest[k] || mod > newest[k]) newest[k] = mod; }
+    for (const [k, mod] of Object.entries(newest)) sitemapUrls.push(`  <url>
+    <loc>${SITE}${k}discuss/</loc>
+    <lastmod>${mod}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>`);
+    for (const [loc, mod] of DISCUSS_THREADS) sitemapUrls.push(`  <url>
+    <loc>${SITE}${loc}</loc>
+    <lastmod>${mod}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>`);
   }
   fs.writeFileSync(path.join(__dirname, "dist/sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
