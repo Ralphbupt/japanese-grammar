@@ -163,13 +163,19 @@
   // until it approves the card text, a Preply card keeps only the title and
   // the link (no sentence about prices).
   var AFF = { italki: 'https://www.italki.com/affshare?ref=af34594643', preply: 'https://preply.sjv.io/c/8329129/2040424/24422' };
+  // Preply paused 2026-11-29: its contract (2.8 / 6.2) needs written approval
+  // for our own (AI-written) card text, asked for but not given yet. Everyone
+  // gets italki; a browser previewed with ?aff=preply (jp_aff_own) still sees
+  // Preply. Set true once Preply approves the wording.
+  var PREPLY_ON = false;
   var affProg = (function () {
-    var p = null;
+    var p = null, own = false;
     // Preview (owner): ?aff=italki or ?aff=preply puts this browser on that
     // program and brings back the side card and today's result card.
     var force = (location.search.match(/[?&]aff=(italki|preply)\b/) || [])[1];
-    if (force) try { localStorage.setItem('jp_aff_p', force); localStorage.removeItem('jp_aff_side_off'); localStorage.removeItem('jp_aff_day'); } catch (e) {}
-    try { p = localStorage.getItem('jp_aff_p'); } catch (e) {}
+    if (force) try { localStorage.setItem('jp_aff_p', force); localStorage.setItem('jp_aff_own', '1'); localStorage.removeItem('jp_aff_side_off'); localStorage.removeItem('jp_aff_day'); } catch (e) {}
+    try { p = localStorage.getItem('jp_aff_p'); own = !!localStorage.getItem('jp_aff_own'); } catch (e) {}
+    if (!PREPLY_ON && !own) return 'italki';
     if (!AFF[p]) { p = Math.random() < 0.5 ? 'italki' : 'preply'; try { localStorage.setItem('jp_aff_p', p); } catch (e) {} }
     return p;
   })();
