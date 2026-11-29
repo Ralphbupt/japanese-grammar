@@ -16,57 +16,91 @@ How to use it: start with the summary table, find the column for your level and 
 :::zh
 "正解率"= 带这个特征的选项里，真正是答案的比例。即時応答、発話表現 只有 3 个选项，瞎猜是 33%；其他题型 4 个选项，瞎猜是 25%。比瞎猜高很多才算"可以用"，和瞎猜差不多就等于没用。"—"= 这个级别没有这种题，或者真题里不到 15 例，不给数字。
 
+**听力・即時応答**（3 个选项，瞎猜 33%）
+
 | 技巧 | N5 | N4 | N3 | N2 | N1 | 结论 |
 |------|------|------|------|------|------|------|
-| 即時応答：道歉的选项（すみません・申し訳…）要选 | — | — | 45% | 74% | 48% | ✔ N2 尤其，N3、N1 也有用 |
-| 即時応答：重复题干里的词的选项不选 | 20% | 8% | 14% | 22% | 17% | ✔ 各级都能用来排除 |
-| 即時応答：授受（〜てあげる・〜てもらう）的选项不选 | — | — | 35% | 16% | 25% | ✔ 只在 N2 灵 |
-| 即時応答：两长一短，选最短的 | — | — | 29% | 43% | 45% | ✔ N2、N1；N3 不灵 |
-| 即時応答：两短一长，最长的不选 | — | — | 23% | 25% | 23% | △ 略低于瞎猜 |
-| 即時応答：反问的选项不选 | — | 36% | 25% | 29% | 26% | △ 只是略低，N4 甚至略高 |
-| 即時応答：附和（そうですね・ええ・うん 开头）的要选 | — | — | 50% | 57% | 42% | ✔ N3、N2 尤其 |
-| 即時応答：「じゃあ・それなら」开头的不选 | — | — | 28% | 19% | 24% | ✔ N2、N1 用来排除，N3 弱 |
-| 即時応答：提议（〜ましょうか・〜たらどう）的要选 | — | — | 20% | 32% | 19% | ✘ 不灵 |
-| 課題理解：「まず・〜てから」指向的就是答案 | — | 4/5 | 62% | 91% | 90% | ✔ N2、N1 最靠谱；N3 多半；N5–N4 很少出现 |
-| 課題理解：最后定下来的才是答案 | 89% | 69% | 48% | 31% | 32% | ✔ N5、N4 靠谱；✘ N2、N1 多数题不是 |
-| 課題理解：没听懂猜 2 或 3 | 54% | 61% | 61% | 66% | 64% | ✔ N4 起比瞎猜（50%）好 |
-| 阅读：带 必ず・全て・決して・常に 的选项大多错 | — | — | — | 33% | 37% | ✘ 不灵，反而略高于瞎猜；N5–N3 几乎不出现 |
-| 阅读：带 だけ・しか・最も 等"绝对"词的选项大多错 | — | — | 29% | 27% | 25% | ✘ 等于瞎猜 |
-| 阅读：照搬原文字句的选项不选 | 24% | 25% | 27% | 31% | 26% | ✘ 不灵 |
-| 阅读：和原文字面最不像的选项 | 10% | 15% | 18% | 16% | 20% | 反而更常是错的 |
-| 阅读：两个很像的选项，答案多在其中（随机 50%） | 59% | 57% | 65% | 73% | 67% | ✔ N3 起很有用 |
-| 阅读：明显最长的选项 | — | — | 17% | 11% | 18% | 很少是答案 |
-| 阅读：留余地的说法（〜こともある・とは限らない） | — | — | 36% | 33% | 39% | 略高于瞎猜 |
-| 猜题：相邻两题答案相同（随机约 25–33%） | 16% | 15% | 15% | 14% | 15% | ✔ 各级都一样：别和上一题选一样的 |
-| 排序题：★ 在第 3 格 | 89% | 100% | 92% | 83% | 91% | 了解即可 |
+| 道歉的选项（すみません・申し訳…）要选 | — | — | 45% | 74% | 48% | ✔ N2 尤其，N3、N1 也有用 |
+| 重复题干里的词的选项不选 | 20% | 8% | 14% | 22% | 17% | ✔ 各级都能用来排除 |
+| 授受（〜てあげる・〜てもらう）的选项不选 | — | — | 35% | 16% | 25% | ✔ 只在 N2 灵 |
+| 两长一短，选最短的 | — | — | 29% | 43% | 45% | ✔ N2、N1；N3 不灵 |
+| 两短一长，最长的不选 | — | — | 23% | 25% | 23% | △ 略低于瞎猜 |
+| 反问的选项不选 | — | 36% | 25% | 29% | 26% | △ 只是略低，N4 甚至略高 |
+| 附和（そうですね・ええ・うん 开头）的要选 | — | — | 50% | 57% | 42% | ✔ N3、N2 尤其 |
+| 「じゃあ・それなら」开头的不选 | — | — | 28% | 19% | 24% | ✔ N2、N1 用来排除，N3 弱 |
+| 提议（〜ましょうか・〜たらどう）的要选 | — | — | 20% | 32% | 19% | ✘ 不灵 |
+
+**听力・課題理解**
+
+| 技巧 | N5 | N4 | N3 | N2 | N1 | 结论 |
+|------|------|------|------|------|------|------|
+| 「まず・〜てから」指向的就是答案 | — | 4/5 | 62% | 91% | 90% | ✔ N2、N1 最靠谱；N3 多半；N5–N4 很少出现 |
+| 最后定下来的才是答案 | 89% | 69% | 48% | 31% | 32% | ✔ N5、N4 靠谱；✘ N2、N1 多数题不是 |
+| 没听懂猜 2 或 3 | 54% | 61% | 61% | 66% | 64% | ✔ N4 起比瞎猜（50%）好 |
+
+**阅读**（4 个选项，瞎猜 25%）
+
+| 技巧 | N5 | N4 | N3 | N2 | N1 | 结论 |
+|------|------|------|------|------|------|------|
+| 带 必ず・全て・決して・常に 的选项大多错 | — | — | — | 33% | 37% | ✘ 不灵，反而略高于瞎猜；N5–N3 几乎不出现 |
+| 带 だけ・しか・最も 等"绝对"词的选项大多错 | — | — | 29% | 27% | 25% | ✘ 等于瞎猜 |
+| 照搬原文字句的选项不选 | 24% | 25% | 27% | 31% | 26% | ✘ 不灵 |
+| 和原文字面最不像的选项 | 10% | 15% | 18% | 16% | 20% | 反而更常是错的 |
+| 两个很像的选项，答案多在其中（随机 50%） | 59% | 57% | 65% | 73% | 67% | ✔ N3 起很有用 |
+| 明显最长的选项 | — | — | 17% | 11% | 18% | 很少是答案 |
+| 留余地的说法（〜こともある・とは限らない） | — | — | 36% | 33% | 39% | 略高于瞎猜 |
+
+**猜题和排序**
+
+| 技巧 | N5 | N4 | N3 | N2 | N1 | 结论 |
+|------|------|------|------|------|------|------|
+| 相邻两题答案相同（随机约 25–33%） | 16% | 15% | 15% | 14% | 15% | ✔ 各级都一样：别和上一题选一样的 |
+| 排序题的 ★ 在第 3 格 | 89% | 100% | 92% | 83% | 91% | 了解即可 |
 
 样本量：即時応答 用能拿到听力原文的考试（N5 5 次 30 题、N4 7 次 55 题、N3 24 次 213 题、N2 27 次 311 题、N1 25 次 321 题），N5、N4 的题少，大部分技巧不到 15 例，所以只给"重复题干原词"这一条。課題理解 是逐题读原文标注的（N5 35 题、N4 52 题、N3 174 题、N2 125 题、N1 149 题）；N4 出现顺序词的只有 5 题，所以写成 4/5。阅读的数字来自 N5 38 题、N4 83 题、N3 406 题、N2 595 题、N1 710 题（不含信息检索，因为它的选项多是时间和价格）。"明显最长/最短"= 比第二长（短）的选项长（短）20% 以上，即時応答 用 30%。★ 的位置按题干里能看清四个空格的题算（N5 18 题、N4 25 题、N3 130 题、N2 120 题、N1 129 题）。
 :::
 :::en
 "Hit rate" = of all options with the feature, the share that really were the answer. 即時応答 (quick response) and 発話表現 (utterance expressions) have 3 options, so a blind guess is right 33% of the time; every other item type has 4, so 25%. A tip is only useful if it beats the blind guess clearly. "—" = the level has no such item, or fewer than 15 cases on the papers, so no figure is given.
 
+**Listening — quick response (即時応答)** (3 options, a guess is right 33%)
+
 | Tip | N5 | N4 | N3 | N2 | N1 | Verdict |
 |------|------|------|------|------|------|------|
-| Quick response: pick the apology (すみません, 申し訳…) | — | — | 45% | 74% | 48% | ✔ Esp. N2; helps at N3 and N1 too |
-| Quick response: drop options repeating a word from the prompt | 20% | 8% | 14% | 22% | 17% | ✔ Good for elimination at every level |
-| Quick response: drop giving/receiving forms (〜てあげる, 〜てもらう) | — | — | 35% | 16% | 25% | ✔ Only at N2 |
-| Quick response: two long, one short — pick the short one | — | — | 29% | 43% | 45% | ✔ At N2 and N1; not at N3 |
-| Quick response: two short, one long — drop the long one | — | — | 23% | 25% | 23% | △ Slightly below a guess |
-| Quick response: drop the option that asks back | — | 36% | 25% | 29% | 26% | △ Only slightly below; at N4 slightly above |
-| Quick response: pick agreeing replies (そうですね, ええ, うん) | — | — | 50% | 57% | 42% | ✔ Esp. N3 and N2 |
-| Quick response: drop replies opening with じゃあ / それなら | — | — | 28% | 19% | 24% | ✔ For elimination at N2 and N1; weak at N3 |
-| Quick response: pick the suggestion (〜ましょうか, 〜たらどう) | — | — | 20% | 32% | 19% | ✘ Doesn't work |
-| Task listening: what まず / 〜てから points to is the answer | — | 4/5 | 62% | 91% | 90% | ✔ The most reliable at N2 and N1; mostly at N3; rare at N5–N4 |
-| Task listening: what gets settled last is the answer | 89% | 69% | 48% | 31% | 32% | ✔ Reliable at N5 and N4; ✘ not in most N2 and N1 items |
-| Task listening: guess 2 or 3 if lost | 54% | 61% | 61% | 66% | 64% | ✔ From N4 up, better than a guess (50%) |
-| Reading: options with 必ず, 全て, 決して, 常に are usually wrong | — | — | — | 33% | 37% | ✘ Doesn't work — above a guess; almost never seen at N5–N3 |
-| Reading: options with だけ, しか, 最も are usually wrong | — | — | 29% | 27% | 25% | ✘ Same as guessing |
-| Reading: drop options that copy the passage word for word | 24% | 25% | 27% | 31% | 26% | ✘ Doesn't work |
-| Reading: the option least like the passage | 10% | 15% | 18% | 16% | 20% | Wrong more often |
-| Reading: two look-alike options — the answer is usually one of them (chance 50%) | 59% | 57% | 65% | 73% | 67% | ✔ Very useful from N3 up |
-| Reading: a clearly longest option | — | — | 17% | 11% | 18% | Rarely the answer |
-| Reading: hedged options (〜こともある, とは限らない) | — | — | 36% | 33% | 39% | Slightly above a guess |
-| Guessing: neighbouring items share an answer (chance ~25–33%) | 16% | 15% | 15% | 14% | 15% | ✔ Same at every level: don't repeat the last number |
+| Pick the apology (すみません, 申し訳…) | — | — | 45% | 74% | 48% | ✔ Esp. N2; helps at N3 and N1 too |
+| Drop options repeating a word from the prompt | 20% | 8% | 14% | 22% | 17% | ✔ Good for elimination at every level |
+| Drop giving/receiving forms (〜てあげる, 〜てもらう) | — | — | 35% | 16% | 25% | ✔ Only at N2 |
+| Two long, one short — pick the short one | — | — | 29% | 43% | 45% | ✔ At N2 and N1; not at N3 |
+| Two short, one long — drop the long one | — | — | 23% | 25% | 23% | △ Slightly below a guess |
+| Drop the option that asks back | — | 36% | 25% | 29% | 26% | △ Only slightly below; at N4 slightly above |
+| Pick agreeing replies (そうですね, ええ, うん) | — | — | 50% | 57% | 42% | ✔ Esp. N3 and N2 |
+| Drop replies opening with じゃあ / それなら | — | — | 28% | 19% | 24% | ✔ For elimination at N2 and N1; weak at N3 |
+| Pick the suggestion (〜ましょうか, 〜たらどう) | — | — | 20% | 32% | 19% | ✘ Doesn't work |
+
+**Listening — task items (課題理解)**
+
+| Tip | N5 | N4 | N3 | N2 | N1 | Verdict |
+|------|------|------|------|------|------|------|
+| What まず / 〜てから points to is the answer | — | 4/5 | 62% | 91% | 90% | ✔ The most reliable at N2 and N1; mostly at N3; rare at N5–N4 |
+| What gets settled last is the answer | 89% | 69% | 48% | 31% | 32% | ✔ Reliable at N5 and N4; ✘ not in most N2 and N1 items |
+| Guess 2 or 3 if lost | 54% | 61% | 61% | 66% | 64% | ✔ From N4 up, better than a guess (50%) |
+
+**Reading** (4 options, a guess is right 25%)
+
+| Tip | N5 | N4 | N3 | N2 | N1 | Verdict |
+|------|------|------|------|------|------|------|
+| Options with 必ず, 全て, 決して, 常に are usually wrong | — | — | — | 33% | 37% | ✘ Doesn't work — above a guess; almost never seen at N5–N3 |
+| Options with だけ, しか, 最も are usually wrong | — | — | 29% | 27% | 25% | ✘ Same as guessing |
+| Drop options that copy the passage word for word | 24% | 25% | 27% | 31% | 26% | ✘ Doesn't work |
+| The option least like the passage | 10% | 15% | 18% | 16% | 20% | Wrong more often |
+| Two look-alike options — the answer is usually one of them (chance 50%) | 59% | 57% | 65% | 73% | 67% | ✔ Very useful from N3 up |
+| A clearly longest option | — | — | 17% | 11% | 18% | Rarely the answer |
+| Hedged options (〜こともある, とは限らない) | — | — | 36% | 33% | 39% | Slightly above a guess |
+
+**Guessing and sentence order**
+
+| Tip | N5 | N4 | N3 | N2 | N1 | Verdict |
+|------|------|------|------|------|------|------|
+| Neighbouring items share an answer (chance ~25–33%) | 16% | 15% | 15% | 14% | 15% | ✔ Same at every level: don't repeat the last number |
 | Sentence order: the ★ is in the 3rd slot | 89% | 100% | 92% | 83% | 91% | Good to know |
 
 Sample sizes: quick response uses the sittings whose listening scripts we have (N5: 5 sittings, 30 items; N4: 7, 55; N3: 24, 213; N2: 27, 311; N1: 25, 321). N5 and N4 have so few items that most tips have fewer than 15 cases, so only "repeats the prompt" is given there. Task listening was labelled item by item from the scripts (N5 35 items, N4 52, N3 174, N2 125, N1 149); only 5 N4 items had a sequencing word, hence 4/5. Reading figures: 38 N5, 83 N4, 406 N3, 595 N2 and 710 N1 questions (information retrieval left out — its options are mostly times and prices). "Clearly longest / shortest" = at least 20% longer (shorter) than the next option; 30% for quick response. The ★ position counts the items whose four blanks are clear in the question (N5 18, N4 25, N3 130, N2 120, N1 129).
