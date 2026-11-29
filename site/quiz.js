@@ -59,7 +59,7 @@
   app.addEventListener('click', function (e) { var a = e.target.closest('a[data-aud]'); if (a) track('aud_click', { to: a.getAttribute('data-aud'), level: LEVEL.toLowerCase() }); }, true);
   // Entries to the discussion board (2026-11-28): under an explanation and on the result page.
   var DISCUSS = (EN ? '/' : '/zh/') + 'discuss/';
-  app.addEventListener('click', function (e) { var a = e.target.closest('a[data-ask]'); if (a) track('discuss_entry', { where: a.getAttribute('data-ask'), level: LEVEL.toLowerCase() }); }, true);
+  app.addEventListener('click', function (e) { var a = e.target.closest('a[data-ask]'); if (a) track('discuss_entry', { where: a.getAttribute('data-ask'), el: a.getAttribute('data-ask'), level: LEVEL.toLowerCase() }); }, true);
   function askLink(id, where, txt) { return MOCK || PAST || CARDS ? '' : '<a class="q-ask" href="' + DISCUSS + (id ? '?ask=' + encodeURIComponent(id) : '') + '" data-ask="' + where + '">' + txt + '</a>'; }
   app.addEventListener('click', function (e) { var a = e.target.closest('a[data-gm]'); if (a) track('game_click', { to: a.getAttribute('data-gm'), level: LEVEL.toLowerCase() }); }, true);
   // Which folded parts of an explanation readers open (words, the transcript,

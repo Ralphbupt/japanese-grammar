@@ -231,6 +231,35 @@
       if (a && window.gaEvent) window.gaEvent('aff_click', { prog: a.getAttribute('data-aff'), where: a.getAttribute('data-where') || '', page: page });
     }, true);
   })();
+  // Discussion entries (2026-11-30): discuss_entry_seen when half of an entry is
+  // on screen, once per page and kind (where = expl 解析下 / result 结果页 /
+  // lesson 课文底部「讨论区最新」/ sidebar 侧栏标签), so clicks (discuss_entry)
+  // can be read against views. A sidebar click also sends discuss_entry; the
+  // other entries already do (quiz.js, notes.js). The sidebar counts only when
+  // it is really on screen (a closed phone drawer is not). `el` repeats where:
+  // `where` isn't a registered GA dimension, `el` is (admin reads it).
+  (function () {
+    if (!('IntersectionObserver' in window) || /\/discuss\//.test(location.pathname)) return;
+    var SEL = 'a[data-ask], a[data-ds-latest], a[data-nav="discuss"]', sent = {}, seen = typeof WeakSet === 'function' ? new WeakSet() : null;
+    function where(a) { return a.getAttribute('data-ask') || (a.hasAttribute('data-ds-latest') ? 'lesson' : 'sidebar'); }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var w = where(e.target);
+        io.unobserve(e.target);
+        if (sent[w]) return;
+        sent[w] = 1;
+        if (window.gaEvent) window.gaEvent('discuss_entry_seen', { where: w, el: w });
+      });
+    }, { threshold: 0.5 });
+    function scan() { document.querySelectorAll(SEL).forEach(function (a) { if (sent[where(a)] || (seen && seen.has(a))) return; if (seen) seen.add(a); io.observe(a); }); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', scan); else scan();
+    if ('MutationObserver' in window) new MutationObserver(function (ms) { for (var i = 0; i < ms.length; i++) if (ms[i].addedNodes.length) { scan(); return; } }).observe(document.documentElement, { childList: true, subtree: true });
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[data-nav="discuss"]');
+      if (a && window.gaEvent) window.gaEvent('discuss_entry', { where: 'sidebar', el: 'sidebar', to: 'board' });
+    }, true);
+  })();
   // Side card (2026-11-26, owner: "大量的空白区域，放一个小窗口；手机要克制"):
   // on wide desktops a small italki card sits in the empty gutter right of the
   // text, bottom right (owner 11-26: 右下角) — only while that gutter has room (card 128–210 px)
