@@ -1638,14 +1638,28 @@
     var j = function (l, sep, and) { return l.length > 1 ? l.slice(0, -1).join(sep) + and + l[l.length - 1] : l[0]; };
     return t((N.ans ? '你' : '你的 ') + j(zh, '、', '和 ') + '都只存在这个浏览器里', 'Your ' + j(en, ', ', ' and ') + (N.ans + N.miss + N.words > 1 ? ' are' : ' is') + ' only in this browser');
   }
+  // At most 3 cards a day (2026-11-30: one reader finished 105 sets in a morning and
+  // saw it 105 times), each a different way of saying it: 1st the launched loss /
+  // save copy, 2nd today's work (copy today), 3rd the review list on another
+  // device (copy review). Count per local day in jp_sign_n {d, n}.
+  var SIGN_N = 'jp_sign_n', SIGN_MAX = 3;
+  function signShown() { try { var x = JSON.parse(localStorage.getItem(SIGN_N)) || {}; return x.d === today() ? +x.n || 0 : 0; } catch (e) { return 0; } }
   function signCard() {
     if (signedIn() || !window.jpnotesOpenSettings) return '';
     try { if ((+localStorage.getItem(SIGN_LATER) || 0) > Date.now()) return ''; } catch (e) {}
+    var shown = signShown();
+    if (shown >= SIGN_MAX) return '';
+    try { localStorage.setItem(SIGN_N, JSON.stringify({ d: today(), n: shown + 1 })); } catch (e) {}
     var N = { ans: Object.keys(S.answers).filter(function (k) { return S.answers[k] && S.answers[k].length; }).length, miss: Object.keys(S.review || {}).length, words: myWords().length };
-    var c = (N.ans || N.miss || N.words) ? { copy: 'loss', h: lossLine(N),
+    var td = S.days[today()] || 0, c;
+    if (shown === 1 && td >= 10) c = { copy: 'today', h: t('今天你已经答了 ' + td + ' 道题', 'You’ve answered ' + td + ' questions today'),
+      p: t('这些记录现在只在这个浏览器里，清一下缓存或者换台电脑就没了。登录一下就一直在，免费，用 Google 或邮箱。', 'Right now they live only in this browser — clear its data or switch computers and they’re gone. Sign in and they stay. Free, with Google or email.') };
+    else if (shown === 2 && N.miss) c = { copy: 'review', h: t('在手机上接着复习这 ' + N.miss + ' 道错题', 'Review your ' + N.miss + ' missed question' + (N.miss > 1 ? 's' : '') + ' on your phone too'),
+      p: t('登录后错题本跟着你走：通勤路上用手机刷，回家用电脑接着做。免费，用 Google 或邮箱。', 'Sign in and your review list goes with you — on your phone on the way, on your laptop at home. Free, with Google or email.') };
+    else c = (N.ans || N.miss || N.words) ? { copy: 'loss', h: lossLine(N),
       p: t('登录后换手机、换电脑都在，接着做。免费，用 Google 或邮箱。', 'Sign in and they follow you to any phone or laptop. Free, with Google or email.') } : { copy: 'save', h: t('保存你的进度', 'Keep your progress'),
       p: t('登录后，做过的题、错题和生词本都存在账号里，换手机、换电脑都能接着做。免费，用 Google 或邮箱。', 'Sign in and your answers, misses and word list are kept in your account — carry on from any phone or laptop. Free, with Google or email.') };
-    track('sign_prompt', { where: 'result', copy: c.copy });
+    track('sign_prompt', { where: 'result', copy: c.copy, n: shown + 1 });
     return '<div class="sg" data-copy="' + esc(c.copy) + '"><p class="sg-h">' + esc(c.h) + '</p><p>' + esc(c.p) + '</p>' +
       '<div class="sg-b"><button class="q-btn q-btn-primary" data-act="signin" data-k="ab-sign">' + t('登录，保存进度', 'Sign in to keep it') + '</button>' +
       '<button class="sg-later" data-act="sign-later">' + t('以后再说', 'Not now') + '</button></div></div>';
