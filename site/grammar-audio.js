@@ -259,7 +259,7 @@
   // Lock screen / notification / the system's Now Playing (Media Session): the
   // Japanese line as the title and its meaning or translation as the artist,
   // prev / next = the previous / next word or example. Desktop Chrome / Edge also
-  // get 悬浮歌词: an always-on-top little window (Document Picture-in-Picture)
+  // get 浮窗字幕 (floating captions): an always-on-top little window (Document Picture-in-Picture)
   // showing the line with its furigana, the translation and play / prev / next —
   // like a music player's desktop lyrics, in dim fixed colours so it stays out of the
   // way over other windows. Other browsers don't show the button.
@@ -313,7 +313,7 @@
   if ('documentPictureInPicture' in window) {
     var lb = document.createElement('button');
     lb.type = 'button'; lb.id = 'ga-lyr';
-    lb.textContent = zhUI ? '悬浮歌词' : 'Floating lyrics';
+    lb.textContent = zhUI ? '浮窗字幕' : 'Floating captions';
     lb.title = zhUI ? '在桌面上浮一个小窗显示正在念的句子，切到别的窗口也看得到' : 'A small always-on-top window with the line being read, visible over other windows';
     var rate = document.getElementById('ga-rate');
     rate.parentNode.insertBefore(lb, rate.nextSibling);
