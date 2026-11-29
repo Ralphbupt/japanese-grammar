@@ -786,16 +786,9 @@
     var gap = last.getBoundingClientRect().bottom + 12 - next.getBoundingClientRect().top;
     if (gap > 0) window.scrollBy({ top: gap, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }
-  // Set size: the reader's choice, else 5 on listening-only pages (a recording
-  // takes far longer than a written question), else 10.
-  // A reader who never chose a size gets 10 (5 on listening-only pages), unless
-  // an outside script (experiments: jpQuizHooks.defaultSize) says 5 / 10 / 20.
-  function setSize() { return S.prefs.size || hookSize() || (ALL.length && ALL.every(isCk) ? 5 : 10); }
-  function hookSize() {
-    var H = window.jpQuizHooks, f = H && H.defaultSize;
-    if (typeof f !== 'function') return 0;
-    try { var n = +f(); return [5, 10, 20].indexOf(n) >= 0 ? n : 0; } catch (e) { return 0; }
-  }
+  // Set size: the reader's choice, else 5 (A/B size, launched 2026-11-27: with
+  // 5 instead of 10, finished a set 41 % → 57 %, returning 19 % → 31 %).
+  function setSize() { return S.prefs.size || 5; }
   function home() {
     view(true);
     var size = setSize();
@@ -1623,15 +1616,24 @@
   // (A/B sign, launched 2026-11-24: sign-ins after a set 5.6 % → 13.3 % on
   // phones). 以后再说 keeps it (and the hint line) away for 3 days — the key
   // jp_ab_sign is shared with the experiment script's other sign-in prompts.
-  // jpQuizHooks.signCard(nums) may hand back other wording: { copy, h, p }.
+  // Wording (A/B cp, launched 2026-11-30: sign-ins 12 % → 18 %): the reader's
+  // own numbers — "your N answers, M misses and K words are only in this
+  // browser" (copy loss); with nothing to count yet, the plain text (save).
   var SIGN_LATER = 'jp_ab_sign';
+  function lossLine(N) {
+    var zh = [], en = [];
+    if (N.ans) { zh.push('答过的 ' + N.ans + ' 道题'); en.push(N.ans + ' answered question' + (N.ans > 1 ? 's' : '')); }
+    if (N.miss) { zh.push(N.miss + ' 道错题'); en.push(N.miss + ' question' + (N.miss > 1 ? 's' : '') + ' to review'); }
+    if (N.words) { zh.push(N.words + ' 个生词'); en.push(N.words + ' saved word' + (N.words > 1 ? 's' : '')); }
+    var j = function (l, sep, and) { return l.length > 1 ? l.slice(0, -1).join(sep) + and + l[l.length - 1] : l[0]; };
+    return t((N.ans ? '你' : '你的 ') + j(zh, '、', '和 ') + '都只存在这个浏览器里', 'Your ' + j(en, ', ', ' and ') + (N.ans + N.miss + N.words > 1 ? ' are' : ' is') + ' only in this browser');
+  }
   function signCard() {
     if (signedIn() || !window.jpnotesOpenSettings) return '';
     try { if ((+localStorage.getItem(SIGN_LATER) || 0) > Date.now()) return ''; } catch (e) {}
     var N = { ans: Object.keys(S.answers).filter(function (k) { return S.answers[k] && S.answers[k].length; }).length, miss: Object.keys(S.review || {}).length, words: myWords().length };
-    var c = null, H = window.jpQuizHooks;
-    try { c = H && typeof H.signCard === 'function' ? H.signCard(N) : null; } catch (e) {}
-    c = c && c.h ? c : { copy: 'save', h: t('保存你的进度', 'Keep your progress'),
+    var c = (N.ans || N.miss || N.words) ? { copy: 'loss', h: lossLine(N),
+      p: t('登录后换手机、换电脑都在，接着做。免费，用 Google 或邮箱。', 'Sign in and they follow you to any phone or laptop. Free, with Google or email.') } : { copy: 'save', h: t('保存你的进度', 'Keep your progress'),
       p: t('登录后，做过的题、错题和生词本都存在账号里，换手机、换电脑都能接着做。免费，用 Google 或邮箱。', 'Sign in and your answers, misses and word list are kept in your account — carry on from any phone or laptop. Free, with Google or email.') };
     track('sign_prompt', { where: 'result', copy: c.copy });
     return '<div class="sg" data-copy="' + esc(c.copy) + '"><p class="sg-h">' + esc(c.h) + '</p><p>' + esc(c.p) + '</p>' +
@@ -1653,9 +1655,10 @@
     }
   });
   // ─── Affiliate (2026-11-26): an italki tutor card, PR-labelled, rel=sponsored ───
-  // Mock results show it; a finished set shows it only in the experiment
-  // `tutor` (ab.js calls jpAff.card('result')). Lessons have the same card from
-  // build.js. Impressions / clicks: settings-modal.js (aff_show / aff_click).
+  // Mock results only (a card under every finished set, A/B tutor, was stopped
+  // 2026-11-30: 2 clicks in 25 views, regular readers came back less). Lessons
+  // have the same card from build.js. Impressions / clicks: settings-modal.js
+  // (aff_show / aff_click).
   var AFF_ITALKI = 'https://www.italki.com/affshare?ref=af34594643';
   function affCard(where) {
     var h = where === 'mock' ? t('模考做完了，口语和听力也想练？', 'Mock test done — want to practise speaking and listening too?')
@@ -1667,7 +1670,6 @@
       '<p><a class="aff-btn" href="' + AFF_ITALKI + '" target="_blank" rel="sponsored noopener" data-aff="italki" data-where="' + where + '">' + t('看看 italki 上的日语老师 →', 'Browse Japanese tutors on italki →') + '</a></p>' +
       '<p class="aff-note">' + t('广告：通过这个链接购课，本站会得到一笔佣金，你付的价格不变。', 'Ad: if you book through this link, jpnotes earns a commission at no extra cost to you.') + '</p></aside>';
   }
-  window.jpAff = { card: affCard };
   function shareBtn() { return window.jpShare && !PAST ? '<button class="q-btn" data-act="share">' + t('分享成绩', 'Share my score') + '</button>' : ''; }
   function shareScore(el) {
     var o = app._share || {};
