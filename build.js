@@ -3565,6 +3565,16 @@ ${AI_SCRIPT}
   // QR codes for the share menu's 微信扫一扫 (loaded only when it's opened).
   fs.copyFileSync(require.resolve("qrcode-generator/qrcode.js"), path.join(__dirname, "dist", "qrcode.js"));
   fs.copyFileSync(path.join(__dirname, "site", "sw.js"), path.join(__dirname, "dist", "sw.js"));
+  // /bridge/ (2026-11-30): the podcast site (podcast.jpnotes.dev) loads this page in a
+  // hidden iframe to save words into the reader's 生词本 and to know whether they are
+  // signed in (site/bridge.js says how). Only podcast.jpnotes.dev may frame it (_headers).
+  {
+    const bjs = fs.readFileSync(path.join(__dirname, "site", "bridge.js"), "utf-8");
+    const bh = require("crypto").createHash("md5").update(bjs).digest("hex").slice(0, 8);
+    fs.writeFileSync(path.join(__dirname, "dist", "bridge.js"), bjs, "utf-8");
+    fs.mkdirSync(path.join(__dirname, "dist", "bridge"), { recursive: true });
+    fs.writeFileSync(path.join(__dirname, "dist", "bridge", "index.html"), `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex">${CSP_META.match(/<meta[^>]*>/)[0]}<title>jpnotes</title></head><body><script src="${SITE_PATH}sync.js?v=${SYNC_JS_HASH}" data-gclient="${GOOGLE_CLIENT_ID}"></script><script src="${SITE_PATH}bridge.js?v=${bh}"></script></body></html>`, "utf-8");
+  }
   // /cram/: a private page for invited Google accounts (noindex, not in the sitemap,
   // linked only from their account card). An empty shell; the content comes from
   // api.jpnotes.dev (worker/src/account.js, "Private extras").
@@ -6833,7 +6843,7 @@ Each \`/lessonNN/\` page contains:
     // previews) then decode as Latin-1 — 日本語 and emoji came out as mojibake / "??".
     // Pages live at /, /x/ and /x/y/; a placeholder never matches a file with an extension.
     const HTML_UTF8 = ["/", "/:a/", "/:a/:b/"].map((p) => `${p}\n  Content-Type: text/html; charset=utf-8\n`).join("\n");
-    fs.writeFileSync(path.join(dist, "_headers"), "/*\n  X-Content-Type-Options: nosniff\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin-allow-popups\n  X-Frame-Options: DENY\n  Content-Security-Policy: frame-ancestors 'none'\n\n" + HTML_UTF8 + "\n/anki/*.apkg\n  Content-Type: application/octet-stream\n  Content-Disposition: attachment\n\n/cram/*\n  X-Robots-Tag: noindex, nofollow\n\n/past/*\n  X-Robots-Tag: noindex, nofollow\n", "utf-8");
+    fs.writeFileSync(path.join(dist, "_headers"), "/*\n  X-Content-Type-Options: nosniff\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin-allow-popups\n  X-Frame-Options: DENY\n  Content-Security-Policy: frame-ancestors 'none'\n\n" + HTML_UTF8 + "\n/anki/*.apkg\n  Content-Type: application/octet-stream\n  Content-Disposition: attachment\n\n/cram/*\n  X-Robots-Tag: noindex, nofollow\n\n/past/*\n  X-Robots-Tag: noindex, nofollow\n\n/bridge/\n  ! X-Frame-Options\n  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors https://podcast.jpnotes.dev\n  X-Robots-Tag: noindex, nofollow\n", "utf-8");
     // AdSense: the publisher authorised to sell ads on this site (the head meta tag is the verification).
     fs.writeFileSync(path.join(dist, "ads.txt"), `google.com, ${ADSENSE_PUB.replace(/^ca-/, "")}, DIRECT, f08c47fec0942fa0\n`, "utf-8");
     console.log(`  Generated dist/_redirects (${rules.length} rules), dist/_headers, dist/ads.txt`);

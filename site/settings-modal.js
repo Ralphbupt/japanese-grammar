@@ -587,6 +587,20 @@
 
   window.jpnotesOpenSettings = open;
   window.jpnotesCloseSettings = close;
+  // ?signin=podcast (2026-11-30): the podcast site sends signed-out readers here to
+  // sign in. Open the account dialog at once; account_login's `from` says podcast
+  // (sync.js reads jp_login_from). The podcast tab notices the sign-in by itself
+  // (its /bridge/ frame hears the storage change).
+  (function () {
+    var m = location.search.match(/[?&]signin=(podcast)\b/);
+    if (!m) return;
+    try { sessionStorage.setItem('jp_login_from', m[1]); } catch (e) {}
+    try { history.replaceState(null, '', location.pathname + location.search.replace(/([?&])signin=[^&]*&?/, '$1').replace(/[?&]$/, '') + location.hash); } catch (e) {}
+    if (window.gaEvent) window.gaEvent('account_prompt', { from: m[1] });
+    // After load: sync.js (deferred, after this script) fills the account block on open.
+    var go = function () { open(); };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  })();
 
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && overlay && !overlay.hidden) close();
