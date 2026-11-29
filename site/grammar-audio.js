@@ -261,7 +261,8 @@
   // prev / next = the previous / next word or example. Desktop Chrome / Edge also
   // get 悬浮歌词: an always-on-top little window (Document Picture-in-Picture)
   // showing the line with its furigana, the translation and play / prev / next —
-  // like a music player's desktop lyrics. Other browsers don't show the button.
+  // like a music player's desktop lyrics, in dim fixed colours so it stays out of the
+  // way over other windows. Other browsers don't show the button.
   function clean(e, keepRuby) {
     var c = e.cloneNode(true);
     // The meaning shown on the page only: 意思 中文 / 日本語 (#ga.ga-ja) picks .ga-mj or .ga-mn.
@@ -320,13 +321,12 @@
       if (pip) { pip.close(); return; }
       documentPictureInPicture.requestWindow({ width: 480, height: 170 }).then(function (w) {
         pip = w;
-        var cs = getComputedStyle(document.documentElement), v = function (n, f) { return cs.getPropertyValue(n).trim() || f; };
         var st = w.document.createElement('style');
-        st.textContent = 'html,body{margin:0;height:100%;background:' + v('--bg', '#fff') + ';color:' + v('--text', '#222') + ';font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","PingFang SC","Microsoft YaHei",sans-serif}' +
+        st.textContent = 'html,body{margin:0;height:100%;background:#17171a;color:#a9a9b0;font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","PingFang SC","Microsoft YaHei",sans-serif}' +
           'body{display:flex;flex-direction:column;justify-content:center;gap:.35rem;padding:.7rem 1rem;box-sizing:border-box}' +
-          '#m{font-size:1.45rem;line-height:1.9;opacity:.55}#m.on{opacity:1}#m rt{font-size:.5em;opacity:.75}#m b,#m strong,#m .ga-hl{color:' + v('--accent', '#c0392b') + '}' +
-          '#s{font-size:1rem;color:' + v('--text-muted', '#666') + ';opacity:.6}#s.on{opacity:1}' +
-          '.c{display:flex;gap:.5rem;margin-top:.2rem}.c button{font:inherit;font-size:.9rem;padding:.2rem .7rem;border-radius:7px;border:1px solid ' + v('--border', '#ccc') + ';background:transparent;color:inherit;cursor:pointer}';
+          '#m{font-size:1.45rem;line-height:1.9;opacity:.6}#m.on{opacity:1}#m rt{font-size:.5em;opacity:.6}#m b,#m strong,#m .ga-hl{color:#b87878}' +
+          '#s{font-size:1rem;color:#6e6e76;opacity:.7}#s.on{opacity:1}' +
+          '.c{display:flex;gap:.5rem;margin-top:.2rem;opacity:.45}.c:hover{opacity:1}.c button{font:inherit;font-size:.9rem;padding:.2rem .7rem;border-radius:7px;border:1px solid #2c2c31;background:transparent;color:#8a8a92;cursor:pointer}';
         w.document.head.appendChild(st);
         w.document.title = H1;
         w.document.body.innerHTML = '<div id="m"></div><div id="s"></div><div class="c"><button id="pv" title="' + (zhUI ? '上一句' : 'Previous') + '">⏮</button><button id="pp"></button><button id="nx" title="' + (zhUI ? '下一句' : 'Next') + '">⏭</button></div>';
