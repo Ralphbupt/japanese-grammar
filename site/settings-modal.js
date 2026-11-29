@@ -231,6 +231,12 @@
       if (a && window.gaEvent) window.gaEvent('aff_click', { prog: a.getAttribute('data-aff'), where: a.getAttribute('data-where') || '', page: page });
     }, true);
   })();
+  // "Study on the go" links to the grammar audio / vocabulary list pages (2026-11-30;
+  // build.js listenLine under lessons, quiz.js listenLine on a finished set).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-listen]');
+    if (a && window.gaEvent) window.gaEvent('listen_link', { el: a.getAttribute('data-where') || '', to: a.getAttribute('data-listen') });
+  }, true);
   // Discussion entries (2026-11-30): discuss_entry_seen when half of an entry is
   // on screen, once per page and kind (where = expl 解析下 / result 结果页 /
   // lesson 课文底部「讨论区最新」/ sidebar 侧栏标签), so clicks (discuss_entry)

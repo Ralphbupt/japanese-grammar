@@ -454,7 +454,8 @@
    "zh": "搬了一整天的家当，累得筋疲力尽。",
    "en": "After carrying moving boxes all day, I was completely worn out."
   },
-  "ja": "ひどく疲れて、力がなくなった様子。"
+  "ja": "ひどく疲れて、力がなくなった様子。",
+  "say": "へとへと。"
  },
  {
   "w": "コンスタント",
@@ -525,7 +526,8 @@
    "zh": "留学的费用是靠打工好不容易凑出来的。",
    "en": "I somehow raised the money for studying abroad by working part-time."
   },
-  "ja": "必要なお金などを、いろいろ考えて用意すること。"
+  "ja": "必要なお金などを、いろいろ考えて用意すること。",
+  "say": "クメン。"
  },
  {
   "w": "戒める",
@@ -992,7 +994,8 @@
    "zh": "新事业必然伴随着一定的风险。",
    "en": "A new business inevitably comes with a certain amount of risk."
   },
-  "ja": "悪いことが起こるかもしれない危険。"
+  "ja": "悪いことが起こるかもしれない危険。",
+  "say": "リスク。"
  },
  {
   "w": "寄与",
@@ -1225,7 +1228,8 @@
    "zh": "向相关人员详细询问了事故发生的经过。",
    "en": "We asked those involved in detail about how the accident came about."
   },
-  "ja": "物事がそうなるまでの、細かい事情。"
+  "ja": "物事がそうなるまでの、細かい事情。",
+  "say": "ケイイ。"
  },
  {
   "w": "ルーズ",
@@ -2880,7 +2884,8 @@
    "zh": "新社长因经营才干受到赏识，从外部请来。",
    "en": "The new president was brought in from outside for his management skills."
   },
-  "ja": "物事をうまく進める、すぐれた力。"
+  "ja": "物事をうまく進める、すぐれた力。",
+  "say": "シュワン。"
  },
  {
   "w": "打撃",
@@ -3083,7 +3088,8 @@
    "zh": "民众对政治腐败的愤怒日益高涨。",
    "en": "Public anger over political corruption is growing."
   },
-  "ja": "食べ物がだめになったり、組織が悪くなったりすること。"
+  "ja": "食べ物がだめになったり、組織が悪くなったりすること。",
+  "say": "フハイ。"
  },
  {
   "w": "補填",
@@ -3405,7 +3411,8 @@
    "zh": "灾害后，网上谣言四起，引发了混乱。",
    "en": "After the disaster, false rumors spread online and caused confusion."
   },
-  "ja": "根拠のない、うその情報。"
+  "ja": "根拠のない、うその情報。",
+  "say": "デマ。"
  },
  {
   "w": "ネック",
@@ -4288,7 +4295,8 @@
    "zh": "在庙会的摊位上，孩子正专心地捞金鱼。",
    "en": "At the festival stall, a child was absorbed in scooping up goldfish."
   },
-  "ja": "水や粉などを、手や道具で下から取り上げる。"
+  "ja": "水や粉などを、手や道具で下から取り上げる。",
+  "say": "スクウ。"
  },
  {
   "w": "断じて",
@@ -5103,7 +5111,8 @@
    "zh": "她的新作受到了国内外评论家的盛赞。",
    "en": "Her new work has received rave reviews from critics at home and abroad."
   },
-  "ja": "この上なく、ほめたたえること。"
+  "ja": "この上なく、ほめたたえること。",
+  "say": "ゼッサン。"
  },
  {
   "w": "緊迫",
@@ -5187,7 +5196,8 @@
    "zh": "这个地方保留着过年时摆放年糕的独特风俗。",
    "en": "This region still keeps its own custom of displaying rice cakes at New Year."
   },
-  "ja": "その土地に昔から伝わる、暮らしのならわし。"
+  "ja": "その土地に昔から伝わる、暮らしのならわし。",
+  "say": "フウシュウ。"
  },
  {
   "w": "うずうず",
@@ -5288,7 +5298,8 @@
    "zh": "他一言不发，凝视着屏幕上的数字。",
    "en": "He stared silently at the numbers on the screen."
   },
-  "ja": "目をそらさずに、じっと見つめること。"
+  "ja": "目をそらさずに、じっと見つめること。",
+  "say": "ギョウシ。"
  },
  {
   "w": "失脚",
@@ -5389,7 +5400,8 @@
    "zh": "查明其通过虚构交易虚报了销售额。",
    "en": "It emerged that sales had been inflated with fictitious transactions."
   },
-  "ja": "実際にはない、作り上げたものである様子。"
+  "ja": "実際にはない、作り上げたものである様子。",
+  "say": "カクウ。"
  },
  {
   "w": "粘る",
@@ -5796,7 +5808,8 @@
    "zh": "把过去十年销售额的变化整理成了图表。",
    "en": "I put the changes in sales over the past ten years into a graph."
   },
-  "ja": "時がたつにつれて、物事の状態が変わっていくこと。"
+  "ja": "時がたつにつれて、物事の状態が変わっていくこと。",
+  "say": "スイイ。"
  },
  {
   "w": "映える",
@@ -6203,7 +6216,8 @@
    "zh": "明天参观活动的午饭请各自准备。",
    "en": "Please each bring your own lunch for tomorrow's site visit."
   },
-  "ja": "ひとりひとり、それぞれの人。"
+  "ja": "ひとりひとり、それぞれの人。",
+  "say": "めいめい。"
  },
  {
   "w": "エレガント",
@@ -8888,7 +8902,8 @@
    "zh": "本年度预算把重点放在育儿支援上。",
    "en": "This year's budget places heavy weight on support for child-rearing."
   },
-  "ja": "全体の中で、どれだけ大切に考えるかの度合い。"
+  "ja": "全体の中で、どれだけ大切に考えるかの度合い。",
+  "say": "ウエイト。"
  },
  {
   "w": "ストレート",
@@ -8972,7 +8987,8 @@
    "zh": "为防首都受灾，有转移政府中枢职能的计划。",
    "en": "There is a plan to relocate the government's core functions in case the capital is hit by disaster."
   },
-  "ja": "物事のいちばん大切な、まんなかの部分。"
+  "ja": "物事のいちばん大切な、まんなかの部分。",
+  "say": "チュウスウ。"
  },
  {
   "w": "予断",
@@ -10569,7 +10585,8 @@
    "zh": "由于资金没筹到，那家公司放弃了建设新工厂。",
    "en": "Unable to raise the funds, the company gave up on building a new factory."
   },
-  "ja": "したいと思っていたことを、あきらめること。"
+  "ja": "したいと思っていたことを、あきらめること。",
+  "say": "ダンネン。"
  },
  {
   "w": "有数",
@@ -10585,7 +10602,8 @@
    "zh": "这个湖是国内屈指可数的美丽观光地。",
    "en": "This lake is one of the most beautiful tourist spots in the country."
   },
-  "ja": "とても少ない中に入るほど、すぐれている様子。"
+  "ja": "とても少ない中に入るほど、すぐれている様子。",
+  "say": "ユウスウ。"
  },
  {
   "w": "枠",
@@ -10652,7 +10670,8 @@
    "zh": "这本词典去年出了时隔十年的新版本。",
    "en": "Last year this dictionary came out in a new edition, the first in ten years."
   },
-  "ja": "本などを印刷して出す、その一回ごとのもの。"
+  "ja": "本などを印刷して出す、その一回ごとのもの。",
+  "say": "ハン。"
  },
  {
   "w": "由緒",
@@ -10668,7 +10687,8 @@
    "zh": "这家旅馆是从江户时代延续至今的老字号。",
    "en": "This inn is known as a time-honored lodging dating back to the Edo period."
   },
-  "ja": "物事の、古くから伝わる立派な歴史。"
+  "ja": "物事の、古くから伝わる立派な歴史。",
+  "say": "ユイショ。"
  },
  {
   "w": "究明",
@@ -10956,7 +10976,8 @@
    "zh": "被告以不服判决为由提出了上诉。",
    "en": "Dissatisfied with the ruling, the defendant appealed."
   },
-  "ja": "納得できず、不満に思うこと。"
+  "ja": "納得できず、不満に思うこと。",
+  "say": "フフク。"
  },
  {
   "w": "並行",
@@ -11244,7 +11265,8 @@
    "zh": "父亲下个月起要独自去大阪赴任。",
    "en": "From next month my father will be posted to Osaka, leaving the family behind."
   },
-  "ja": "仕事のために、決められた土地へ行くこと。"
+  "ja": "仕事のために、決められた土地へ行くこと。",
+  "say": "フニン。"
  },
  {
   "w": "逃れる",
@@ -11464,7 +11486,8 @@
    "zh": "新人出错时，前辈要负责好好帮忙补救。",
    "en": "When a new hire slips up, a senior colleague is expected to step in and help."
   },
-  "ja": "足りないところを、あとから助けて補うこと。"
+  "ja": "足りないところを、あとから助けて補うこと。",
+  "say": "フォロー。"
  },
  {
   "w": "丹念",

@@ -126,7 +126,7 @@ const AB_LOADER = AB_SRC ? `<script src="${AB_SRC}" defer></script>` : "";
 // it the "已掌握" buttons to hang a block under, practice pages an empty
 // <div class="jp-nt" data-nt="q:<id>"> in each explanation (site/quiz.js).
 // NOTES_SRC= (empty) builds without it; ?notes=local on a page talks to wrangler dev.
-const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=19";
+const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=20";
 // Comments (2026-11-26): the end-of-page 反馈 box became 评论 — the page's
 // discussion (notes.js, p:<page id>), whose composer sends privately to the
 // site owner by default (feedback.js, no sign-in) or publicly when ticked.
@@ -137,6 +137,27 @@ const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : 
 // affCard(); PR-labelled, rel="sponsored"; aff_show / aff_click from settings-modal.js.
 const AFF_ITALKI = "https://www.italki.com/affshare?ref=af34594643";
 const affLessonCard = () => `<aside class="aff" data-aff-card="lesson"><div class="lang-zh"><p class="aff-h"><span class="aff-pr">PR</span>学完了，想开口用起来？</p><p>在 italki 上可以按价格和时间挑日语老师，一对一练口语、用这一课的语法造句、陪你备考。可以先上一节便宜的体验课。</p><p class="aff-offer">新用户经这个链接注册，第一次购课后 48 小时内会收到 10 美元的 italki 课时积分。</p><p><a class="aff-btn" href="${AFF_ITALKI}" target="_blank" rel="sponsored noopener" data-aff="italki" data-where="lesson">看看 italki 上的日语老师 →</a></p><p class="aff-note">广告：通过这个链接购课，本站会得到一笔佣金，你付的价格不变。</p></div><div class="lang-en"><p class="aff-h"><span class="aff-pr">PR</span>Want to actually say it out loud?</p><p>On italki you can pick a Japanese tutor by price and schedule for one-on-one speaking practice, sentences with this lesson's grammar, or exam prep — start with a cheap trial lesson.</p><p class="aff-offer">New to italki? Sign up through this link and you get $10 in italki credit within 48 hours of your first purchase.</p><p><a class="aff-btn" href="${AFF_ITALKI}" target="_blank" rel="sponsored noopener" data-aff="italki" data-where="lesson">Browse Japanese tutors on italki →</a></p><p class="aff-note">Ad: if you book through this link, jpnotes earns a commission at no extra cost to you.</p></div></aside>`;
+// "Study on the go" links (2026-11-30): the level's grammar audio and vocabulary
+// list pages, under a lesson (listenLine) and on a finished practice set (quiz.js
+// reads #quiz-app data-listen). A vocabulary page exists per language only once its
+// track is made (questions/vocab-list/{lv}.json "tracks"). GA listen_link {el, to}.
+const listenPages = (level) => {
+  const lv = String(level || "").toLowerCase();
+  if (!/^n[1-5]$/.test(lv)) return { ga: false, vl: [] };
+  let vl = [];
+  try { vl = Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, "questions", "vocab-list", `${lv}.json`), "utf-8")).tracks || {}); } catch (e) {}
+  return { ga: fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${lv}.json`)), vl };
+};
+const listenAttr = (level) => { const p = listenPages(level); return [p.ga && "ga", ...p.vl.filter((l) => l !== "ja").map((l) => "vl-" + l)].filter(Boolean).join(" "); };
+const listenLine = (level) => {
+  const p = listenPages(level), lv = String(level || "").toLowerCase();
+  const side = (lang) => [
+    p.ga && `<a href="${SITE_PATH}${lv}-grammar-audio/" data-listen="ga" data-where="lesson">${lang === "zh" ? `${level} 语法听读` : `${level} grammar audio`}</a>`,
+    p.vl.includes(lang) && `<a href="${SITE_PATH}${lv}-vocabulary-list/" data-listen="vl" data-where="lesson">${lang === "zh" ? `${level} 词汇听读（真题考过的词）` : `${level} vocabulary audio (words the real tests used)`}</a>`,
+  ].filter(Boolean).join(" · ");
+  const zh = side("zh"), en = side("en");
+  return zh || en ? `<p class="listen-line">${zh ? `<span class="lang-zh">🎧 通勤、走路时也能学：${zh}</span>` : ""}${en ? `<span class="lang-en">🎧 Study on the go: ${en}</span>` : ""}</p>` : "";
+};
 const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past"]);
 const commentBox = (id, kind, has) => NOTES_SRC && !has && /^[a-z0-9][a-z0-9-]{1,60}$/.test(id) ? `<div class="jp-nt jp-nt-page jp-nt-cm" id="discuss" data-nt="p:${id}" data-fb="${kind}"></div>` : "";
 const NOTES_ORIGIN = NOTES_SRC ? " " + new URL(NOTES_SRC).origin : "";
@@ -3574,6 +3595,15 @@ ${AI_SCRIPT}
     fs.writeFileSync(path.join(__dirname, "dist", "bridge.js"), bjs, "utf-8");
     fs.mkdirSync(path.join(__dirname, "dist", "bridge"), { recursive: true });
     fs.writeFileSync(path.join(__dirname, "dist", "bridge", "index.html"), `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex">${CSP_META.match(/<meta[^>]*>/)[0]}<title>jpnotes</title></head><body><script src="${SITE_PATH}sync.js?v=${SYNC_JS_HASH}" data-gclient="${GOOGLE_CLIENT_ID}"></script><script src="${SITE_PATH}bridge.js?v=${bh}"></script></body></html>`, "utf-8");
+    // /bridge/comments/ (2026-11-30): an episode's comment section, framed by the
+    // podcast page (site/podcomments.js says how): the site's own comment box —
+    // notes.js, feedback.js for the private path — in the podcast's colours.
+    const cjs = fs.readFileSync(path.join(__dirname, "site", "podcomments.js"), "utf-8");
+    const ch = require("crypto").createHash("md5").update(cjs).digest("hex").slice(0, 8);
+    fs.writeFileSync(path.join(__dirname, "dist", "podcomments.js"), cjs, "utf-8");
+    fs.mkdirSync(path.join(__dirname, "dist", "bridge", "comments"), { recursive: true });
+    const ccss = ":root{--bg:#f6f4ef;--text:#2b2a27;--text-muted:#605c55;--border:#e3dfd5;--ui:#b8283f;--ui-on:#fff;--ui-soft:#f4dfde;--link:#b8283f;--accent:#b8283f;--surface-2:#efece5;--chip-bg:#efece5;--card-bg:#efece5;--radius:8px;color-scheme:light}html,body{margin:0;padding:0;background:var(--bg)}#nt-toast{position:relative!important;right:auto!important;bottom:auto!important;margin-top:10px;max-width:none!important;box-shadow:none!important}body{color:var(--text);font:16px/1.6 Outfit,'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif;padding:2px}.jp-nt-cm{margin:0!important}";
+    fs.writeFileSync(path.join(__dirname, "dist", "bridge", "comments", "index.html"), `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">${CSP_META.match(/<meta[^>]*>/)[0]}<title>jpnotes comments</title><style>${ccss}</style></head><body><script src="${SITE_PATH}podcomments.js?v=${ch}"></script><script src="${SITE_PATH}feedback.js?v=${FEEDBACK_JS_HASH}" defer></script>${NOTES_LOADER}</body></html>`, "utf-8");
   }
   // /cram/: a private page for invited Google accounts (noindex, not in the sitemap,
   // linked only from their account card). An empty shell; the content comes from
@@ -3864,6 +3894,7 @@ ${sidebarMarkupHtml}
     ${prevHtml}
     ${nextHtml}
   </nav>
+  ${listenLine(lessonLevel)}
   ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${NOTES_SRC ? dsLatestHtml() : ""}${affLessonCard()}
   ${siteFooterHtml}
 </main>
@@ -4993,7 +5024,7 @@ ${sidebarMarkupHtml}
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span>${level ? `<a href="${SITE_PATH}${level}/">${level}</a><span class="sep">›</span>` : ""}<span>${m.crumb}</span>
   </nav>
   <header class="quiz-head"><h1>${m.h1}</h1><p>${m.lead}</p><p class="quiz-nav">${m.nav}</p></header>
-  ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" ${appAttrs}></div>`}${m.about || ""}
+  ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}></div>`}${m.about || ""}
   ${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>
   ${siteFooterHtml}
 </main>
@@ -6843,7 +6874,7 @@ Each \`/lessonNN/\` page contains:
     // previews) then decode as Latin-1 — 日本語 and emoji came out as mojibake / "??".
     // Pages live at /, /x/ and /x/y/; a placeholder never matches a file with an extension.
     const HTML_UTF8 = ["/", "/:a/", "/:a/:b/"].map((p) => `${p}\n  Content-Type: text/html; charset=utf-8\n`).join("\n");
-    fs.writeFileSync(path.join(dist, "_headers"), "/*\n  X-Content-Type-Options: nosniff\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin-allow-popups\n  X-Frame-Options: DENY\n  Content-Security-Policy: frame-ancestors 'none'\n\n" + HTML_UTF8 + "\n/anki/*.apkg\n  Content-Type: application/octet-stream\n  Content-Disposition: attachment\n\n/cram/*\n  X-Robots-Tag: noindex, nofollow\n\n/past/*\n  X-Robots-Tag: noindex, nofollow\n\n/bridge/\n  ! X-Frame-Options\n  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors https://podcast.jpnotes.dev\n  X-Robots-Tag: noindex, nofollow\n", "utf-8");
+    fs.writeFileSync(path.join(dist, "_headers"), "/*\n  X-Content-Type-Options: nosniff\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin-allow-popups\n  X-Frame-Options: DENY\n  Content-Security-Policy: frame-ancestors 'none'\n\n" + HTML_UTF8 + "\n/anki/*.apkg\n  Content-Type: application/octet-stream\n  Content-Disposition: attachment\n\n/cram/*\n  X-Robots-Tag: noindex, nofollow\n\n/past/*\n  X-Robots-Tag: noindex, nofollow\n\n/bridge/\n  ! X-Frame-Options\n  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors https://podcast.jpnotes.dev\n  X-Robots-Tag: noindex, nofollow\n\n/bridge/comments/\n  ! X-Frame-Options\n  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors https://podcast.jpnotes.dev\n  X-Robots-Tag: noindex, nofollow\n", "utf-8");
     // AdSense: the publisher authorised to sell ads on this site (the head meta tag is the verification).
     fs.writeFileSync(path.join(dist, "ads.txt"), `google.com, ${ADSENSE_PUB.replace(/^ca-/, "")}, DIRECT, f08c47fec0942fa0\n`, "utf-8");
     console.log(`  Generated dist/_redirects (${rules.length} rules), dist/_headers, dist/ads.txt`);
@@ -6896,6 +6927,9 @@ ${p} blockquote { background: rgba(233, 69, 96, 0.08); }
 `;
 }
 const CSS = minifyCss(`
+/* Study-on-the-go line under a lesson (listenLine) */
+.listen-line { margin: 1.6rem 0 0; color: var(--text-muted); font-size: .95rem; }
+.listen-line a { color: var(--link); }
 /* Affiliate card (PR) */
 .aff-side { position: fixed; right: 16px; top: auto; bottom: calc(16px + var(--sab, env(safe-area-inset-bottom, 0px))); z-index: 30; width: 210px; box-sizing: border-box; margin: 0; padding: .75rem .85rem; font-size: .84rem; border-style: solid; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
 .aff-side .aff-btn { padding: .35rem .75rem; font-size: .82rem; }

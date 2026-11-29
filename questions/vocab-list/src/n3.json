@@ -912,7 +912,8 @@
    "zh": "可能是感冒了，从早上起浑身没劲。",
    "en": "Maybe I caught a cold; my body has felt heavy since morning."
   },
-  "ja": "疲れて体が重く、動くのがいやな様子。"
+  "ja": "疲れて体が重く、動くのがいやな様子。",
+  "say": "だるい。"
  },
  {
   "w": "制限",
@@ -1063,7 +1064,8 @@
    "zh": "等面试的时候，心一直怦怦直跳。",
    "en": "My heart was pounding the whole time I waited for my interview."
   },
-  "ja": "心配や期待で、心臓が速く打つ様子。"
+  "ja": "心配や期待で、心臓が速く打つ様子。",
+  "say": "どきどき。"
  },
  {
   "w": "ぴったり",
@@ -1632,7 +1634,8 @@
    "zh": "约定的时间迟到了，被父亲吼了一顿。",
    "en": "I was late for the appointed time and got yelled at by my father."
   },
-  "ja": "怒って大きな声で強く言う。"
+  "ja": "怒って大きな声で強く言う。",
+  "say": "どなる。"
  },
  {
   "w": "交換",
@@ -3503,7 +3506,8 @@
    "zh": "要每天早上跑步，需要很强的意志。",
    "en": "It takes strong willpower to go running every morning."
   },
-  "ja": "何かをしようとする、しっかりした気持ち。"
+  "ja": "何かをしようとする、しっかりした気持ち。",
+  "say": "イシ。"
  },
  {
   "w": "支給",
@@ -3844,7 +3848,8 @@
    "zh": "这台电脑运行有点不对劲。",
    "en": "This computer is acting kind of strange."
   },
-  "ja": "ふつうとちがっていて、変な様子。"
+  "ja": "ふつうとちがっていて、変な様子。",
+  "say": "おかしい。"
  },
  {
   "w": "しまう",
@@ -6246,7 +6251,8 @@
    "zh": "放学后，学生们在操场上踢足球。",
    "en": "After school, students are playing soccer on the field."
   },
-  "ja": "運動や試合をするための広い場所。"
+  "ja": "運動や試合をするための広い場所。",
+  "say": "グラウンド。"
  },
  {
   "w": "レシピ",
@@ -6296,7 +6302,8 @@
    "zh": "为了健康戒烟了。",
    "en": "I quit smoking for my health."
   },
-  "ja": "空気やけむりなどを、口や鼻から体に入れる。"
+  "ja": "空気やけむりなどを、口や鼻から体に入れる。",
+  "say": "スウ。"
  },
  {
   "w": "夕日",
@@ -6958,7 +6965,8 @@
    "zh": "店门口摆着菜品样品，很好选。",
    "en": "There are sample dishes on display in front of the restaurant, so it's easy to choose."
   },
-  "ja": "どんなものかわかるように、例として置いておく品。"
+  "ja": "どんなものかわかるように、例として置いておく品。",
+  "say": "ミホン。"
  },
  {
   "w": "追い抜く",
@@ -7059,7 +7067,8 @@
    "zh": "为了参加侄女的婚礼，周末去大阪。",
    "en": "I'm going to Osaka this weekend for my niece's wedding."
   },
-  "ja": "自分の兄弟や姉妹の女の子ども。"
+  "ja": "自分の兄弟や姉妹の女の子ども。",
+  "say": "メイ。"
  },
  {
   "w": "小遣い",
@@ -7211,7 +7220,8 @@
    "zh": "这个地区的樱花每年四月中旬左右开放。",
    "en": "In this region, the cherry blossoms bloom around mid-April every year."
   },
-  "ja": "一か月の中の、十一日から二十日まで。"
+  "ja": "一か月の中の、十一日から二十日まで。",
+  "say": "チュウジュン。"
  },
  {
   "w": "予約",
@@ -7431,7 +7441,8 @@
    "zh": "在这个车站可以换乘其他线路的电车。",
    "en": "At this station you can transfer to trains on another line."
   },
-  "ja": "細く長く引いたもの。また、電車が走る決まった道。"
+  "ja": "細く長く引いたもの。また、電車が走る決まった道。",
+  "say": "セン。"
  },
  {
   "w": "芸術",
@@ -7906,7 +7917,8 @@
    "zh": "这本小说最后一部分最有意思。",
    "en": "The last part of this novel is the most interesting."
   },
-  "ja": "一つのものを細かくしたときの、その中のある所。"
+  "ja": "一つのものを細かくしたときの、その中のある所。",
+  "say": "ブブン。"
  },
  {
   "w": "重大",
@@ -8262,7 +8274,8 @@
    "zh": "一到秋天，公园树上的叶子就变成红色和黄色。",
    "en": "In autumn, the leaves in the park turn red and yellow."
   },
-  "ja": "木や草のえだについている、平たくて緑の部分。"
+  "ja": "木や草のえだについている、平たくて緑の部分。",
+  "say": "ハ。"
  },
  {
   "w": "違う",
@@ -8312,7 +8325,8 @@
    "zh": "从早上开始头就疼得厉害，没法专心工作。",
    "en": "I've had a bad headache since morning and can't focus on work."
   },
-  "ja": "あたまがずきずきして、いたむこと。"
+  "ja": "あたまがずきずきして、いたむこと。",
+  "say": "ズツウ。"
  },
  {
   "w": "飛ぶ",
@@ -10164,7 +10178,8 @@
    "zh": "这种新电池比之前的耐用三倍。",
    "en": "This new battery lasts three times longer than the old one."
   },
-  "ja": "同じ数を何回か足した数。"
+  "ja": "同じ数を何回か足した数。",
+  "say": "バイ。"
  },
  {
   "w": "各地",
@@ -10520,7 +10535,8 @@
    "zh": "货款请在收到时支付。",
    "en": "Please pay for the goods when they are delivered."
   },
-  "ja": "買った物に対して払うお金。"
+  "ja": "買った物に対して払うお金。",
+  "say": "ダイキン。"
  },
  {
   "w": "共通点",

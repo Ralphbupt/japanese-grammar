@@ -64,7 +64,7 @@
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
 
   function send(payload) {
-    payload.page = location.pathname;
+    payload.page = window.jpNotesPage || location.pathname;   // the podcast's comment frame names the episode
     payload.lang = EN ? 'en' : 'zh';
     payload.rid = myRid();
     var em = (payload.email || '').trim();
@@ -197,7 +197,8 @@
     if (document.readyState === 'complete') setTimeout(fallback, 6000); else window.addEventListener('load', function () { setTimeout(fallback, 6000); });
   } else if (box) render(box);
   // After the page has settled: not in the way of anything the page loads first.
-  setTimeout(checkReplies, 2500);
+  // Not inside the podcast's comment frame (a toast there would sit in the frame).
+  if (!window.jpEmbed) setTimeout(checkReplies, 2500);
 
   // Footer link: open the page's box, or add one just above the footer.
   document.addEventListener('click', function (e) {

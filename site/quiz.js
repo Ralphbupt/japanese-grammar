@@ -1587,6 +1587,16 @@
   // Daily News filtered to the level (N5/N4 → N5–N4 episodes, N3 and up →
   // N4–N3), and the all-Japanese 日本語で聞くニュース (N3–N2) — not offered at
   // N5/N4, listed first at N2/N1.
+  // "Study on the go" (2026-11-30): the level's grammar audio / vocabulary list pages
+  // under a finished set, from #quiz-app data-listen (build.js listenAttr: which exist).
+  function listenLine() {
+    var have = (app.getAttribute('data-listen') || '').split(' '), lv = String(LEVEL || '').toLowerCase();
+    if (!/^n[1-5]$/.test(lv)) return '';
+    var base = EN ? '/' : '/zh/', out = [];
+    if (have.indexOf('ga') >= 0) out.push('<a href="' + base + lv + '-grammar-audio/" data-listen="ga" data-where="result">' + t(LEVEL + ' 语法听读', LEVEL + ' grammar audio') + '</a>');
+    if (have.indexOf('vl-' + (EN ? 'en' : 'zh')) >= 0) out.push('<a href="' + base + lv + '-vocabulary-list/" data-listen="vl" data-where="result">' + t(LEVEL + ' 词汇听读（真题考过的词）', LEVEL + ' vocabulary audio (words the real tests used)') + '</a>');
+    return out.length ? '<p class="q-podcast q-listen">' + ICO_EAR + t('通勤、走路时也能学：', 'Study on the go: ') + out.join(' · ') + '</p>' : '';
+  }
   function podcastLine() {
     var lv = /^N[45]$/.test(LEVEL || '') ? 'N5-N4' : 'N4-N3', lvTxt = lv.replace('-', '–');
     var utm = 'utm_source=jpnotes&utm_medium=web&utm_campaign=listening&utm_content=listening-result';
@@ -1708,6 +1718,7 @@
     // After a set with listening in it, one quiet line pointing at the podcast's
     // episodes at this level (no pop-up, nothing in the way).
     if (res.some(function (r) { return isCk(Q[r.id]); })) h += podcastLine();
+    if (!chal && !MOCK && !PAST) h += listenLine();
     if (!chal && !MOCK && !PAST) h += '<p class="q-muted q-ask-line">' + t('有题没弄懂？', 'Stuck on one? ') + askLink(bad.length ? bad[0].id : '', 'result', t('去讨论区问问 →', 'Ask on the discussion board →')) + '</p>';
     app._share = chal ? chalShare(s.label) : { text: t('我在 jpnotes.dev 做了一组 JLPT ' + LEVEL + ' 练习题，' + res.length + ' 题对了 ' + ok + ' 题。免费题库，每题都有解析：', 'I just did a JLPT ' + LEVEL + ' practice set on jpnotes.dev: ' + ok + '/' + res.length + ' right. Free questions, each with an explanation:'), src: 'quiz_result' };
     S.session = null; save();

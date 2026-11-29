@@ -39,6 +39,7 @@
     if (i === cur) return;
     if (els[cur]) els[cur].classList.remove('ga-cur');
     cur = i;
+    lyr(i);
     var k = i >= 0 ? lessonOf(i) : -1;
     if (k !== lastChip) { if (chips[lastChip]) chips[lastChip].classList.remove('on'); if (chips[k]) chips[k].classList.add('on'); lastChip = k; }
     var e = els[i]; if (!e) return;
@@ -253,5 +254,91 @@
     a.addEventListener('loadedmetadata', function once() { a.removeEventListener('loadedmetadata', once); if (a.currentTime < 1 && T[i0]) a.currentTime = T[i0][0]; });
     mark(i0, false);
     time.textContent = fmt(saved) + ' / ' + fmt(+root.getAttribute('data-dur'));
+  }
+  // ===== Lyrics (2026-11-30): the line being read outside the page =====
+  // Lock screen / notification / the system's Now Playing (Media Session): the
+  // Japanese line as the title and its meaning or translation as the artist,
+  // prev / next = the previous / next word or example. Desktop Chrome / Edge also
+  // get 悬浮歌词: an always-on-top little window (Document Picture-in-Picture)
+  // showing the line with its furigana, the translation and play / prev / next —
+  // like a music player's desktop lyrics. Other browsers don't show the button.
+  function clean(e, keepRuby) {
+    var c = e.cloneNode(true);
+    // The meaning shown on the page only: 意思 中文 / 日本語 (#ga.ga-ja) picks .ga-mj or .ga-mn.
+    var hide = root.classList.contains('ga-ja') && c.classList.contains('ga-hasja') ? '.ga-mn' : '.ga-mj';
+    [].forEach.call(c.querySelectorAll('button, .ga-x, .ga-n, .ga-badge, [aria-hidden="true"], ' + hide + (keepRuby ? '' : ', rt, rp')), function (x) { x.remove(); });
+    return keepRuby ? c.innerHTML : c.textContent.replace(/\s+/g, ' ').trim();
+  }
+  // The pair on screen for line i: the Japanese line (pattern / word, or example)
+  // and the line that explains it (meaning, or translation).
+  function pair(i) {
+    if (!T[i]) return null;
+    var k = T[i][2], base = (k === 'm' || k === 't') && T[i - 1] ? i - 1 : i, sub = T[base + 1] && /^[mt]$/.test(T[base + 1][2]) ? base + 1 : -1;
+    return { base: base, sub: sub, on: i };
+  }
+  var H1 = (document.querySelector('h1') || {}).textContent || document.title, msLast = '';
+  var ICON = [{ src: '/favicon-512.png', sizes: '512x512', type: 'image/png' }];
+  function lyr(i) {
+    var p = pair(i);
+    if (!p || !els[p.base]) return;
+    var main = clean(els[p.base]), sub = p.sub >= 0 && els[p.sub] ? clean(els[p.sub]) : '';
+    if ('mediaSession' in navigator && typeof MediaMetadata !== 'undefined' && main + sub !== msLast) {
+      msLast = main + sub;
+      try { navigator.mediaSession.metadata = new MediaMetadata({ title: main, artist: sub || H1, album: H1, artwork: ICON }); } catch (e) {}
+    }
+    if (pip) pipDraw(p);
+  }
+  // The next / previous Japanese line (word, pattern or example) that is read.
+  function step(d) {
+    var j = (pair(cur) || { base: cur }).base + d;
+    while (T[j] && (/^[mt]$/.test(T[j][2]) || skipK(T[j][2]) || (window.jpGaSkip && window.jpGaSkip(j, from)))) j += d;
+    if (!T[j]) return;
+    from = j; stopAt = null; seekTo(j); go();
+  }
+  if ('mediaSession' in navigator) {
+    var msH = { play: function () { go(); }, pause: function () { a.pause(); }, previoustrack: function () { step(-1); }, nexttrack: function () { step(1); } };
+    Object.keys(msH).forEach(function (k) { try { navigator.mediaSession.setActionHandler(k, msH[k]); } catch (e) {} });
+  }
+
+  var pip = null, zhUI = /^zh/.test(document.documentElement.lang || '');
+  function pipDraw(p) {
+    var d = pip.document, m = d.getElementById('m'), s2 = d.getElementById('s');
+    m.innerHTML = els[p.base] ? clean(els[p.base], true) : '';
+    s2.textContent = p.sub >= 0 && els[p.sub] ? clean(els[p.sub]) : '';
+    m.classList.toggle('on', p.on === p.base); s2.classList.toggle('on', p.on === p.sub);
+  }
+  function pipPlay() { if (pip) pip.document.getElementById('pp').textContent = a.paused ? '▶' : '❚❚'; }
+  a.addEventListener('play', pipPlay); a.addEventListener('pause', pipPlay);
+  if ('documentPictureInPicture' in window) {
+    var lb = document.createElement('button');
+    lb.type = 'button'; lb.id = 'ga-lyr';
+    lb.textContent = zhUI ? '悬浮歌词' : 'Floating lyrics';
+    lb.title = zhUI ? '在桌面上浮一个小窗显示正在念的句子，切到别的窗口也看得到' : 'A small always-on-top window with the line being read, visible over other windows';
+    var rate = document.getElementById('ga-rate');
+    rate.parentNode.insertBefore(lb, rate.nextSibling);
+    lb.addEventListener('click', function () {
+      if (pip) { pip.close(); return; }
+      documentPictureInPicture.requestWindow({ width: 480, height: 170 }).then(function (w) {
+        pip = w;
+        var cs = getComputedStyle(document.documentElement), v = function (n, f) { return cs.getPropertyValue(n).trim() || f; };
+        var st = w.document.createElement('style');
+        st.textContent = 'html,body{margin:0;height:100%;background:' + v('--bg', '#fff') + ';color:' + v('--text', '#222') + ';font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","PingFang SC","Microsoft YaHei",sans-serif}' +
+          'body{display:flex;flex-direction:column;justify-content:center;gap:.35rem;padding:.7rem 1rem;box-sizing:border-box}' +
+          '#m{font-size:1.45rem;line-height:1.9;opacity:.55}#m.on{opacity:1}#m rt{font-size:.5em;opacity:.75}#m b,#m strong,#m .ga-hl{color:' + v('--accent', '#c0392b') + '}' +
+          '#s{font-size:1rem;color:' + v('--text-muted', '#666') + ';opacity:.6}#s.on{opacity:1}' +
+          '.c{display:flex;gap:.5rem;margin-top:.2rem}.c button{font:inherit;font-size:.9rem;padding:.2rem .7rem;border-radius:7px;border:1px solid ' + v('--border', '#ccc') + ';background:transparent;color:inherit;cursor:pointer}';
+        w.document.head.appendChild(st);
+        w.document.title = H1;
+        w.document.body.innerHTML = '<div id="m"></div><div id="s"></div><div class="c"><button id="pv" title="' + (zhUI ? '上一句' : 'Previous') + '">⏮</button><button id="pp"></button><button id="nx" title="' + (zhUI ? '下一句' : 'Next') + '">⏭</button></div>';
+        w.document.getElementById('pv').onclick = function () { step(-1); };
+        w.document.getElementById('nx').onclick = function () { step(1); };
+        w.document.getElementById('pp').onclick = function () { if (a.paused) go(); else a.pause(); };
+        lb.setAttribute('aria-pressed', 'true');
+        w.addEventListener('pagehide', function () { pip = null; lb.setAttribute('aria-pressed', 'false'); });
+        pipPlay();
+        var p = pair(cur >= 0 ? cur : 0); if (p) pipDraw(p);
+        if (window.gaEvent) window.gaEvent('lyrics_pip', { page: page });
+      }).catch(function () {});
+    });
   }
 })();
