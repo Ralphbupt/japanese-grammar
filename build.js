@@ -136,7 +136,7 @@ const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : 
 // guides, both languages (localizePage keeps one). Same card as quiz.js's
 // affCard(); PR-labelled, rel="sponsored"; aff_show / aff_click from settings-modal.js.
 const AFF_ITALKI = "https://www.italki.com/affshare?ref=af34594643";
-const affLessonCard = () => `<aside class="aff" data-aff-card="lesson"><div class="lang-zh"><p class="aff-h"><span class="aff-pr">PR</span>学完了，想开口用起来？</p><p>在 italki 上可以按价格和时间挑日语老师，一对一练口语、用这一课的语法造句、陪你备考。可以先上一节便宜的体验课。</p><p><a class="aff-btn" href="${AFF_ITALKI}" target="_blank" rel="sponsored noopener" data-aff="italki" data-where="lesson">看看 italki 上的日语老师 →</a></p><p class="aff-note">广告：通过这个链接购课，本站会得到一笔佣金，你付的价格不变。</p></div><div class="lang-en"><p class="aff-h"><span class="aff-pr">PR</span>Want to actually say it out loud?</p><p>On italki you can pick a Japanese tutor by price and schedule for one-on-one speaking practice, sentences with this lesson's grammar, or exam prep — start with a cheap trial lesson.</p><p><a class="aff-btn" href="${AFF_ITALKI}" target="_blank" rel="sponsored noopener" data-aff="italki" data-where="lesson">Browse Japanese tutors on italki →</a></p><p class="aff-note">Ad: if you book through this link, jpnotes earns a commission at no extra cost to you.</p></div></aside>`;
+const affLessonCard = () => `<aside class="aff" data-aff-card="lesson"><div class="lang-zh"><p class="aff-h"><span class="aff-pr">PR</span>学完了，想开口用起来？</p><p>在 italki 上可以按价格和时间挑日语老师，一对一练口语、用这一课的语法造句、陪你备考。可以先上一节便宜的体验课。</p><p class="aff-offer">新用户经这个链接注册，第一次购课后 48 小时内会收到 10 美元的 italki 课时积分。</p><p><a class="aff-btn" href="${AFF_ITALKI}" target="_blank" rel="sponsored noopener" data-aff="italki" data-where="lesson">看看 italki 上的日语老师 →</a></p><p class="aff-note">广告：通过这个链接购课，本站会得到一笔佣金，你付的价格不变。</p></div><div class="lang-en"><p class="aff-h"><span class="aff-pr">PR</span>Want to actually say it out loud?</p><p>On italki you can pick a Japanese tutor by price and schedule for one-on-one speaking practice, sentences with this lesson's grammar, or exam prep — start with a cheap trial lesson.</p><p class="aff-offer">New to italki? Sign up through this link and you get $10 in italki credit within 48 hours of your first purchase.</p><p><a class="aff-btn" href="${AFF_ITALKI}" target="_blank" rel="sponsored noopener" data-aff="italki" data-where="lesson">Browse Japanese tutors on italki →</a></p><p class="aff-note">Ad: if you book through this link, jpnotes earns a commission at no extra cost to you.</p></div></aside>`;
 const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past"]);
 const commentBox = (id, kind, has) => NOTES_SRC && !has && /^[a-z0-9][a-z0-9-]{1,60}$/.test(id) ? `<div class="jp-nt jp-nt-page jp-nt-cm" id="discuss" data-nt="p:${id}" data-fb="${kind}"></div>` : "";
 const NOTES_ORIGIN = NOTES_SRC ? " " + new URL(NOTES_SRC).origin : "";
@@ -6898,7 +6898,7 @@ const CSS = minifyCss(`
 .aff-x { position: absolute; top: -11px; right: -11px; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 50%; background: var(--bg); color: var(--text-muted); font-size: 1.05rem; line-height: 1; cursor: pointer; padding: 0; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
 .aff-x::before { content: ''; position: absolute; inset: -9px; }
 .aff-x:hover, .aff-x:focus-visible { color: var(--text); border-color: var(--ui); }
-@media (max-width: 600px) { .aff:not(.aff-side) p:not(.aff-h):not(.aff-note):not(:has(.aff-btn)) { display: none; } }
+@media (max-width: 600px) { .aff:not(.aff-side) p:not(.aff-h):not(.aff-note):not(.aff-offer):not(:has(.aff-btn)) { display: none; } }
 .aff { margin: 1.4rem 0 .6rem; padding: .9rem 1.1rem; border: 1px dashed var(--border); border-radius: 12px; background: var(--card-bg, transparent); font-size: .94rem; }
 .aff p { margin: .35rem 0; }
 .aff-h { font-weight: 600; color: var(--text-strong, var(--text)); }
@@ -6906,6 +6906,7 @@ const CSS = minifyCss(`
 .aff-btn { display: inline-block; padding: .45rem .9rem; border: 1px solid var(--ui); border-radius: var(--radius-pill, 999px); color: var(--ui); text-decoration: none; font-weight: 600; }
 .aff-btn:hover { background: var(--ui-soft); }
 .aff-note { color: var(--text-muted); font-size: .8rem; }
+.aff-offer { font-weight: 600; }
 
 
 html.ab-pending #sidebar .nav-scroll { visibility: hidden; }

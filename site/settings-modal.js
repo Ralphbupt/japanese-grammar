@@ -178,6 +178,8 @@
     if (affProg === 'italki' || card.getAttribute('data-aff-p') === affProg) return;
     card.setAttribute('data-aff-p', affProg);
     card.querySelectorAll('a[data-aff]').forEach(function (a) { a.href = AFF[affProg]; a.setAttribute('data-aff', affProg); });
+    // Body sentences go, the italki-only $10 offer (.aff-offer) with them: Preply
+    // needs its approval for any offer or price wording.
     card.querySelectorAll('p').forEach(function (p) { if (!p.classList.contains('aff-h') && !p.classList.contains('aff-note') && !p.querySelector('a')) p.remove(); });
     var w = document.createTreeWalker(card, NodeFilter.SHOW_TEXT), n;
     while ((n = w.nextNode())) if (n.nodeValue.indexOf('italki') >= 0) n.nodeValue = n.nodeValue.replace(/italki/g, 'Preply');
@@ -218,6 +220,7 @@
       el.innerHTML = '<button type="button" class="aff-x" aria-label="' + t2('关闭', 'Close') + '">×</button>' +
         '<p class="aff-h"><span class="aff-pr">PR</span>' + t2('找日语老师一对一练', '1-on-1 Japanese tutors') + '</p>' +
         '<p>' + t2('按价格和时间挑老师，先上一节便宜的体验课。', 'Pick by price and schedule; start with a cheap trial.') + '</p>' +
+        (affProg === 'italki' ? '<p class="aff-offer">' + t2('新用户首次购课送 10 美元积分', 'New users: $10 credit on first purchase') + '</p>' : '') +
         '<p><a class="aff-btn" href="' + AFF[affProg] + '" target="_blank" rel="sponsored noopener" data-aff="' + affProg + '" data-where="side">' + t2('看看 ' + NAME + ' →', 'Browse ' + NAME + ' →') + '</a></p>' +
         '<p class="aff-note">' + t2('广告：经此链接购课本站得佣金，价格不变。', 'Ad: jpnotes earns a commission; your price is the same.') + '</p>';
       el.querySelector('.aff-x').addEventListener('click', function () {

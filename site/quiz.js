@@ -1662,6 +1662,8 @@
       : t('想开口说日语？找老师一对一练', 'Want to speak, not just pass?');
     return '<aside class="aff" data-aff-card="' + where + '"><p class="aff-h"><span class="aff-pr">PR</span>' + esc(h) + '</p>' +
       '<p>' + t('在 italki 上可以按价格和时间挑日语老师，一对一练口语、改作文、陪你备考。可以先上一节便宜的体验课。', 'On italki you can pick a Japanese tutor by price and schedule for one-on-one speaking, writing feedback or exam prep — start with a cheap trial lesson.') + '</p>' +
+      // italki allows this offer in promotions (affiliate guide 2026-02); affSwap() drops it on Preply cards.
+      '<p class="aff-offer">' + t('新用户经这个链接注册，第一次购课后 48 小时内会收到 10 美元的 italki 课时积分。', 'New to italki? Sign up through this link and you get $10 in italki credit within 48 hours of your first purchase.') + '</p>' +
       '<p><a class="aff-btn" href="' + AFF_ITALKI + '" target="_blank" rel="sponsored noopener" data-aff="italki" data-where="' + where + '">' + t('看看 italki 上的日语老师 →', 'Browse Japanese tutors on italki →') + '</a></p>' +
       '<p class="aff-note">' + t('广告：通过这个链接购课，本站会得到一笔佣金，你付的价格不变。', 'Ad: if you book through this link, jpnotes earns a commission at no extra cost to you.') + '</p></aside>';
   }
