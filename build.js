@@ -6909,6 +6909,8 @@ const CSS = minifyCss(`
 .aff-btn:hover { background: var(--ui-soft); }
 .aff-note { color: var(--text-muted); font-size: .8rem; }
 .aff-offer { font-weight: 600; }
+/* Chinese pages: the cards hold no Japanese, so a Chinese font sets their full-width punctuation tight (Hiragino leaves a gap after ，). */
+html[lang="zh-CN"] .aff { font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif; }
 .aff-pp { text-align: center; padding: .7rem; }
 .aff-pp .aff-note { text-align: left; margin-top: 0; }
 .aff-banner { display: inline-block; line-height: 0; }
