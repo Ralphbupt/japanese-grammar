@@ -163,11 +163,16 @@
   // until it approves the card text, a Preply card keeps only the title and
   // the link (no sentence about prices).
   var AFF = { italki: 'https://www.italki.com/affshare?ref=af34594643', preply: 'https://preply.sjv.io/c/8329129/2040424/24422' };
-  // Preply paused 2026-11-29: its contract (2.8 / 6.2) needs written approval
-  // for our own (AI-written) card text, asked for but not given yet. Everyone
-  // gets italki; a browser previewed with ?aff=preply (jp_aff_own) still sees
-  // Preply. Set true once Preply approves the wording.
-  var PREPLY_ON = false;
+  // Preply (2026-11-29): its contract (2.8 / 2.3 / 6.2) allows only its own
+  // approved materials, unchanged, so a Preply card shows Preply's official
+  // 300x250 English banner (asset 4125218, its own tracking link and view pixel)
+  // plus our PR / commission line — none of our wording. English pages only:
+  // the banner is in English, so Chinese pages give these readers italki.
+  // PREPLY_ON = false sends everyone to italki (a browser previewed with
+  // ?aff=preply, jp_aff_own, still sees Preply).
+  var PREPLY_ON = true;
+  var PREPLY_BANNER = { href: 'https://preply.sjv.io/c/8329129/4125218/24422', img: 'https://a.impactradius-go.com/display-ad/24422-4125218', pixel: 'https://imp.pxf.io/i/8329129/4125218/24422' };
+  var AFF_ZH_PAGE = document.documentElement.getAttribute('data-force-lang') === 'zh' || /^\/zh\//.test(location.pathname);
   var affProg = (function () {
     var p = null, own = false;
     // Preview (owner): ?aff=italki or ?aff=preply puts this browser on that
@@ -177,18 +182,36 @@
     try { p = localStorage.getItem('jp_aff_p'); own = !!localStorage.getItem('jp_aff_own'); } catch (e) {}
     if (!PREPLY_ON && !own) return 'italki';
     if (!AFF[p]) { p = Math.random() < 0.5 ? 'italki' : 'preply'; try { localStorage.setItem('jp_aff_p', p); } catch (e) {} }
-    return p;
+    return p === 'preply' && AFF_ZH_PAGE ? 'italki' : p;
   })();
   window.jpAffProg = affProg;
+  // The banner comes from Impact, which ad blockers block: the italki card
+  // stays until the banner has actually loaded (checked once the card is near
+  // the screen), so a blocked banner leaves the italki card, not a hole. That
+  // card then counts as italki in aff_show / aff_click.
+  var ppIo = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { ppIo.unobserve(e.target); ppLoad(e.target); } });
+  }, { rootMargin: '600px 0px' }) : null;
   function affSwap(card) {
-    if (affProg === 'italki' || card.getAttribute('data-aff-p') === affProg) return;
-    card.setAttribute('data-aff-p', affProg);
-    card.querySelectorAll('a[data-aff]').forEach(function (a) { a.href = AFF[affProg]; a.setAttribute('data-aff', affProg); });
-    // Body sentences go, the italki-only $10 offer (.aff-offer) with them: Preply
-    // needs its approval for any offer or price wording.
-    card.querySelectorAll('p').forEach(function (p) { if (!p.classList.contains('aff-h') && !p.classList.contains('aff-note') && !p.querySelector('a')) p.remove(); });
-    var w = document.createTreeWalker(card, NodeFilter.SHOW_TEXT), n;
-    while ((n = w.nextNode())) if (n.nodeValue.indexOf('italki') >= 0) n.nodeValue = n.nodeValue.replace(/italki/g, 'Preply');
+    if (affProg === 'italki' || card.hasAttribute('data-aff-p')) return;
+    card.setAttribute('data-aff-p', 'wait');
+    if (ppIo) ppIo.observe(card); else ppLoad(card);
+  }
+  function ppLoad(card) {
+    var test = new Image();
+    test.onerror = function () { card.setAttribute('data-aff-p', 'italki'); };
+    test.onload = function () {
+      card.setAttribute('data-aff-p', 'preply');
+      var a0 = card.querySelector('a[data-aff]'), where = a0 ? a0.getAttribute('data-where') || '' : '';
+      var en = !AFF_ZH_PAGE;
+      // Only Preply's banner, untouched, under the disclosure its contract (6.1) asks for.
+      card.classList.add('aff-pp');
+      card.innerHTML = '<p class="aff-note"><span class="aff-pr">PR</span>' + (en ? 'Ad: if you book through this banner, jpnotes earns a commission at no extra cost to you.' : '广告：通过这个横幅购课，本站会得到一笔佣金，你付的价格不变。') + '</p>' +
+        '<a class="aff-banner" href="' + PREPLY_BANNER.href + '" target="_blank" rel="sponsored noopener" data-aff="preply" data-where="' + where + '">' +
+        '<img src="' + PREPLY_BANNER.img + '" width="300" height="250" alt="Preply: ' + (en ? 'online language tutors' : '在线语言老师') + '" decoding="async"></a>' +
+        '<img class="aff-px" src="' + PREPLY_BANNER.pixel + '" width="1" height="1" alt="">';
+    };
+    test.src = PREPLY_BANNER.img;
   }
   (function () {
     var page = location.pathname, seen = typeof WeakSet === 'function' ? new WeakSet() : null;
@@ -216,6 +239,7 @@
   (function () {
     var path = location.pathname;
     if (/\/(my-notes|my-grammar|words|review|discuss|cram)\//.test(path)) return;
+    if (affProg === 'preply') return; // no approved Preply format fits the side gutter
     var KEY = 'jp_aff_side_off', zh = document.documentElement.getAttribute('data-force-lang') === 'zh' || /^\/zh\//.test(path);
     try { if ((+localStorage.getItem(KEY) || 0) > Date.now()) return; } catch (e) {}
     function t2(a, b) { return zh ? a : b; }

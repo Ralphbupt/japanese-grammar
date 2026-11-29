@@ -11,7 +11,7 @@ jpnotes.dev 是一份免费、双语（中文 + 英文）的 JLPT N5 → N1 语�
 - **易错点**：中文母语者特别容易踩的坑
 - **间隔复习**：当天 → 1 → 4 → 7 → 14 → 30 天勾选清单
 
-内容免费、无广告。访问量用 Google Analytics 和 Cloudflare Web Analytics（不用 cookie）做匿名统计。改版时会做对比实验：读者随机看到新版或旧版，本站服务器只按实验分组累计匿名的次数（看到实验、看了几页、答了几题和对错、做完几组，附带级别、手机或电脑、国家这类粗略信息），不记录 IP，也没有任何能把这些次数对应到某个人的识别码。
+内容免费。课程和练习页末尾有一张标着 PR 的找老师卡片，是 italki 或 Preply 的推广链接：经它购课本站得一笔佣金，你付的价格不变。英文页上的 Preply 卡片是 Preply 的官方横幅图，从它的推广平台 Impact（impactradius-go.com、pxf.io）加载，所以显示时 Impact 会看到你的 IP 并记一次展示。访问量用 Google Analytics 和 Cloudflare Web Analytics（不用 cookie）做匿名统计。改版时会做对比实验：读者随机看到新版或旧版，本站服务器只按实验分组累计匿名的次数（看到实验、看了几页、答了几题和对错、做完几组，附带级别、手机或电脑、国家这类粗略信息），不记录 IP，也没有任何能把这些次数对应到某个人的识别码。
 :::
 
 :::en
@@ -23,7 +23,7 @@ jpnotes.dev is a free JLPT N5 → N1 grammar reference and question bank, with e
 - **Common pitfalls**: mistakes Chinese native speakers tend to make
 - **Spaced repetition**: review checklist for day 0 → 1 → 4 → 7 → 14 → 30
 
-Free and ad-free. Visits are counted anonymously with Google Analytics and Cloudflare Web Analytics (no cookies). When the design changes, readers are randomly shown the old or the new version; the site's server then only adds up anonymous counts per group (shown the experiment, pages, questions answered and whether right, sets finished, with coarse details such as level, phone or desktop, country). No IP is kept, and there is no identifier that could tie these counts to a person.
+Free. Lessons and practice pages end with a tutor card marked PR: an italki or Preply referral link, and if you book through it the site earns a commission at no extra cost to you. On English pages the Preply card is Preply's own banner image, loaded from its affiliate platform Impact (impactradius-go.com, pxf.io), so Impact sees your IP and counts a view when it is shown. Visits are counted anonymously with Google Analytics and Cloudflare Web Analytics (no cookies). When the design changes, readers are randomly shown the old or the new version; the site's server then only adds up anonymous counts per group (shown the experiment, pages, questions answered and whether right, sets finished, with coarse details such as level, phone or desktop, country). No IP is kept, and there is no identifier that could tie these counts to a person.
 :::
 
 ## 为什么做这个||Why I built it

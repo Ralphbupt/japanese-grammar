@@ -1,13 +1,13 @@
 # 隐私政策||Privacy Policy
 
 :::zh
-最后更新：2026 年 11 月 24 日
+最后更新：2026 年 11 月 29 日
 
 jpnotes.dev 是一个人维护的免费日语学习网站。这一页集中说明本站收集什么、为什么收集、存在哪里、你可以怎么删除。各功能更细的说明在[关于页](/about/)对应的小节里。有任何问题，请写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Last updated: 24 November 2026
+Last updated: 29 November 2026
 
 jpnotes.dev is a free Japanese study site run by one person. This page sets out what the site collects, why, where it is kept and how to delete it. Each feature is described in more detail in the matching section of the [About page](/about/). Questions: hello@jpnotes.dev.
 :::
@@ -31,7 +31,9 @@ jpnotes.dev is a free Japanese study site run by one person. This page sets out 
 ## 广告||Advertising
 
 :::zh
-本站目前没有广告。将来如果通过 Google AdSense 展示广告：
+课程、专题和练习页末尾有一张标着 PR 的找老师卡片，是 italki 或 Preply 的推广链接：经它购课本站得一笔佣金，你付的价格不变。italki 卡片是本站自己的文字，点击前不会连接 italki。英文页上的 Preply 卡片是 Preply 的官方横幅图，从它的推广平台 Impact（impactradius-go.com、pxf.io）加载，所以卡片显示时 Impact 会收到你的 IP 和浏览器信息，并记一次展示；点进去以后适用 italki 或 Preply 自己的隐私政策。
+
+除此之外本站目前没有广告。将来如果通过 Google AdSense 展示广告：
 
 - Google 等第三方供应商会使用 Cookie，根据你以前访问本站或其他网站的情况展示广告。
 - Google 使用广告 Cookie，使它和合作伙伴能根据你访问本站和互联网上其他网站的情况向你展示广告。
@@ -40,7 +42,9 @@ jpnotes.dev is a free Japanese study site run by one person. This page sets out 
 :::
 
 :::en
-The site shows no ads at present. If it shows ads through Google AdSense in the future:
+Lessons, guides and practice pages end with a tutor card marked PR: an italki or Preply referral link, and if you book through it the site earns a commission at no extra cost to you. The italki card is the site's own text and nothing connects to italki before you click. On English pages the Preply card is Preply's own banner image, loaded from its affiliate platform Impact (impactradius-go.com, pxf.io), so when the card is shown Impact receives your IP address and browser details and counts a view; after you click, italki's or Preply's own privacy policy applies.
+
+Apart from that, the site shows no ads at present. If it shows ads through Google AdSense in the future:
 
 - Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this site or other websites.
 - Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the Internet.

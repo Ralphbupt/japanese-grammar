@@ -158,7 +158,9 @@ const ADSENSE_PUB = "ca-pub-8454405576477743";
 // Inline scripts stay allowed — the pages are built with many of them — but a
 // script or image from any other host is refused, so an injected tag can't
 // load code or leak data (an <img> beacon) elsewhere.
-const CSP_META = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com${AB_ORIGIN}${NOTES_ORIGIN}; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob:; media-src 'self' blob:${AUDIO_ORIGIN}; font-src 'self' data:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; connect-src 'self' ${ACCOUNT_API}${AB_ORIGIN}${NOTES_ORIGIN} https://cloudflareinsights.com https://accounts.google.com/gsi/ https://*.google-analytics.com https://*.analytics.google.com ${AI_PROVIDER_HOSTS.join(" ")} http://localhost:* https://localhost:* http://127.0.0.1:* https://127.0.0.1:*">` +
+// Preply's official banner (settings-modal.js) loads from Impact: the image, its view pixel and the pixel's redirect.
+const AFF_IMG_HOSTS = " https://a.impactradius-go.com https://imp.pxf.io https://preply.sjv.io";
+const CSP_META = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com${AB_ORIGIN}${NOTES_ORIGIN}; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob:${AFF_IMG_HOSTS}; media-src 'self' blob:${AUDIO_ORIGIN}; font-src 'self' data:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; connect-src 'self' ${ACCOUNT_API}${AB_ORIGIN}${NOTES_ORIGIN} https://cloudflareinsights.com https://accounts.google.com/gsi/ https://*.google-analytics.com https://*.analytics.google.com ${AI_PROVIDER_HOSTS.join(" ")} http://localhost:* https://localhost:* http://127.0.0.1:* https://127.0.0.1:*">` +
   // Google AdSense site verification (applied 2026-11-18). Only this tag: no
   // ad script is loaded, so the CSP above stays as it is. dist/ads.txt names
   // the same publisher.
@@ -5054,7 +5056,7 @@ ${AI_SCRIPT}
 </ul>
 <h2>${L("常见问题", "Questions")}</h2>
 <dl>
-<dt>${L("免费吗？", "Is it free?")}</dt><dd>${L("完全免费，没有广告，也不用注册。", "Yes — no ads and no sign-up.")}</dd>
+<dt>${L("免费吗？", "Is it free?")}</dt><dd>${L("完全免费，也不用注册。", "Yes — and no sign-up.")}</dd>
 ${officialFaq}
 <dt>${L("和真题有多像？", "How close is it to the real JLPT?")}</dt><dd>${L(`题型、题干格式和难度按 ${level} 真题设计，${level === "N5" || level === "N4" ? "语法和阅读带振假名" : "和真考一样不带振假名"}。题目全部原创，不是真题。`, `Item types, layout and difficulty follow the real ${level}; ${level === "N5" || level === "N4" ? "grammar and reading carry furigana, as on the test" : "there's no furigana, as on the test"}. All questions are original, not past papers.`)}</dd>
 <dt>${L("有听力吗？", "Is there listening?")}</dt><dd>${ck ? L("有。点播放听一段录音（可以重听），答完看带振假名和翻译的原文，每句都能单独重播。", "Yes. Play the recording (as often as you like), answer, then read the transcript with furigana and a translation, and replay any line on its own.") : L("还没有，听力题在规划中。", "Not yet; listening questions are planned.")}</dd>
@@ -5104,7 +5106,7 @@ ${reading ? `<li>${L("做完一篇的最后一题后，可以看全文翻译。�
 </ul>
 <h2>${L("常见问题", "Questions")}</h2>
 <dl>
-<dt>${L("免费吗？", "Is it free?")}</dt><dd>${L("完全免费，没有广告，也不用注册。", "Yes — no ads and no sign-up.")}</dd>
+<dt>${L("免费吗？", "Is it free?")}</dt><dd>${L("完全免费，也不用注册。", "Yes — and no sign-up.")}</dd>
 <dt>${L("是真题吗？", "Are these past papers?")}</dt><dd>${L(`不是。题目全部原创，题型和难度按 ${level} 真题设计。`, `No. Every question is original, written to the real ${level}'s formats and difficulty.`)}</dd>
 <dt>${L("有振假名吗？", "Is there furigana?")}</dt><dd>${reading
   ? (easy ? L("有，和真考一样。", "Yes, as on the real test.") : level === "N3" ? L("只给基础汉字以外的词加，和真考的做法接近。", "Only on words with less common kanji, close to the real test.") : L("没有，和真考一样。", "No, as on the real test."))
@@ -5139,7 +5141,7 @@ ${typeTips(ckTypes, "jlpt-listening-tips", "JLPT 听力做题技巧", "JLPT list
 </ul>
 <h2>${L("常见问题", "Questions")}</h2>
 <dl>
-<dt>${L("免费吗？", "Is it free?")}</dt><dd>${L("完全免费，没有广告，也不用注册。", "Yes — no ads and no sign-up.")}</dd>
+<dt>${L("免费吗？", "Is it free?")}</dt><dd>${L("完全免费，也不用注册。", "Yes — and no sign-up.")}</dd>
 <dt>${L("录音是真题吗？", "Are these past-paper recordings?")}</dt><dd>${L(`不是。剧本全部原创，题型、长度、语速按 ${level} 真题设计；声音由 AI 语音合成（Google Gemini），每段都逐句检查过读音和说话人。`, `No. Every script is original, written to the real ${level}'s formats, length and speed; the voices are AI speech (Google Gemini), and every recording was checked line by line for readings and speakers.`)}</dd>
 <dt>${L("可以下载 MP3 吗？", "Can I download the MP3s?")}</dt><dd>${L("目前只能在线播放；页面打开过的录音会缓存，之后网络不好也能放。", "Not for now — they play online, and recordings you've opened are cached so they still play on a weak connection.")}</dd>
 ${officialFaq}
@@ -5827,7 +5829,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     const m = { title: "JLPT 真题模考（受邀）", desc: "受邀账号专用。", noindex: true, crumb: "真题模考", h1: "JLPT 真题模考",
       lead: "历年真题，按真考的顺序和时间作答，听力用考试原音。交卷后估分、逐题看答案和解析。仅限受邀账号，请勿外传。", nav: "" };
     const html = renderQuiz(zhLang, m, lv, "", `data-mode="mock" data-sets='[]' data-past="${ACCOUNT_API}"`)
-      .replace(/img-src 'self' data: blob:;/, `img-src 'self' data: blob: ${ACCOUNT_API} http://localhost:*;`)
+      .replace(/img-src 'self' data: blob:/, `img-src 'self' data: blob: ${ACCOUNT_API} http://localhost:*`)
       .replace(/media-src 'self' blob:/, `media-src 'self' blob: ${ACCOUNT_API} http://localhost:*`);
     fs.mkdirSync(path.join(__dirname, "dist", "past"), { recursive: true });
     fs.writeFileSync(path.join(__dirname, "dist", "past", "index.html"), ldGraph(iconize(html)), "utf-8");
@@ -5944,7 +5946,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 <li>${L(`${total} 段原创录音，覆盖 N5 到 N1 的全部听力题型。`, `${total} original recordings, covering every listening item type from N5 to N1.`)}</li>
 <li>${L("答完看带振假名和翻译的原文，每一句都能单独重播。", "After answering, read a transcript with furigana and a translation, and replay any line on its own.")}</li>
 <li>${L("每个选项都有解析：为什么对，错的选项错在哪里。", "Every option is explained: why the answer is right and where each wrong one goes wrong.")}</li>
-<li>${L("完全免费，没有广告，不用注册，打开网页就能练。", "Completely free, with no ads and no sign-up. It runs in your browser.")}</li>
+<li>${L("完全免费，不用注册，打开网页就能练。", "Completely free, with no sign-up. It runs in your browser.")}</li>
 </ul>
 <h2>${L("JLPT 听力有哪些题型", "JLPT listening item types")}</h2>
 <table><tr><th>${L("题型", "Item type")}</th><th>${L("级别", "Levels")}</th></tr>${allTypes.map((k) => `<tr><td>${L(QUIZ_TYPES[k].zh, QUIZ_TYPES[k].en)} · ${QUIZ_TYPES[k].ja}</td><td>${ORDER.filter((l) => stats[l].types.includes(k)).join(" ")}</td></tr>`).join("")}</table>
@@ -5962,7 +5964,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 </ol>
 <h2>${L("常见问题", "Questions")}</h2>
 <dl>
-<dt>${L("免费吗？要注册吗？", "Is it free? Do I need an account?")}</dt><dd>${L("完全免费，没有广告，不用注册。进度保存在这个浏览器里。", "It's free, with no ads and no sign-up. Progress stays in this browser.")}</dd>
+<dt>${L("免费吗？要注册吗？", "Is it free? Do I need an account?")}</dt><dd>${L("完全免费，不用注册。进度保存在这个浏览器里。", "It's free, with no sign-up. Progress stays in this browser.")}</dd>
 <dt>${L("录音是真题吗？", "Are these past-paper recordings?")}</dt><dd>${L("不是。剧本全部原创，题型、长度和语速按各级别真题设计；声音由 AI 语音合成（Google Gemini），每段都检查过读音和说话人。", "No. Every script is original, written to each level's formats, length and speed; the voices are AI speech (Google Gemini), and every recording was checked for readings and speakers.")}</dd>
 <dt>${L("手机上能用吗？", "Does it work on a phone?")}</dt><dd>${L("可以，用手机浏览器打开就行，不用下载 App。", "Yes. Open it in your phone's browser; there's no app to install.")}</dd>
 <dt>${L("可以下载 MP3 吗？", "Can I download the MP3s?")}</dt><dd>${L("目前只能在线播放；打开过的录音会缓存，之后网络不好也能放。", "Not for now. They play online, and recordings you've opened are cached so they still play on a weak connection.")}</dd>
@@ -6216,7 +6218,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     }
     console.log("  Generated dist/review/ (review hub)");
   }
-  const faqFree = (L) => `<dt>${L("免费吗？要注册吗？", "Is it free? Do I need an account?")}</dt><dd>${L("完全免费，没有广告，不用注册。进度保存在这个浏览器里。", "It's free, with no ads and no sign-up. Progress stays in this browser.")}</dd>
+  const faqFree = (L) => `<dt>${L("免费吗？要注册吗？", "Is it free? Do I need an account?")}</dt><dd>${L("完全免费，不用注册。进度保存在这个浏览器里。", "It's free, with no sign-up. Progress stays in this browser.")}</dd>
 <dt>${L("是真题吗？", "Are these past-paper questions?")}</dt><dd>${L("不是。题目全部原创，按各级别真题的题型和难度设计。", "No. Every question is original, written to each level's formats and difficulty.")}</dd>`;
 
   {
@@ -6377,7 +6379,7 @@ ${gaJaOn ? `<li>${L("<b>日语释义：</b>「意思：日本語」把每个语�
 <p>${L("适合已经学过、想反复复习语法的人：碎片时间听一遍，比翻笔记省事；也适合考前快速过一遍整个级别。第一次学某个语法，最好先看课文里的接续说明和辨析，再用这里巩固。", "For learners who have met the grammar and want to keep it fresh: a run-through in spare minutes is easier than rereading notes, and a whole level makes a quick pre-exam review. Meeting a pattern for the first time? Read its lesson first — how it attaches, and how it differs from look-alikes — then use this to keep it.")}</p>
 <h2>${L("常见问题", "Questions")}</h2>
 <dl>
-<dt>${L("免费吗？要注册吗？", "Is it free? Do I need an account?")}</dt><dd>${L("完全免费，没有广告，不用注册，用手机浏览器打开就能听。", "It's free, with no ads and no sign-up. Open it in your phone's browser.")}</dd>
+<dt>${L("免费吗？要注册吗？", "Is it free? Do I need an account?")}</dt><dd>${L("完全免费，不用注册，用手机浏览器打开就能听。", "It's free, with no sign-up. Open it in your phone's browser.")}</dd>
 <dt>${L("是谁读的？", "Who is reading?")}</dt><dd>${L("AI 语音合成（Google Gemini）。每个日语例句都转写回文字核对过读音。", "AI speech (Google Gemini). Every Japanese example was transcribed back to text to check its reading.")}</dd>
 <dt>${L("可以下载吗？", "Can I download it?")}</dt><dd>${L("目前只能在线播放。想离线复习可以用 <a href=\"" + SITE_PATH + "anki/\">Anki 卡组</a>。", "Not for now; it plays online. To review offline, use the <a href=\"" + SITE_PATH + "anki/\">Anki decks</a>.")}</dd>
 </dl>
@@ -6556,7 +6558,7 @@ ${rssItems.join("\n")}
 > jpnotes.dev is a free site for learning Japanese grammar for the JLPT, N5 to N1: ${totalLessons} lessons and ${totalPoints}+ grammar points, each with how it attaches, what it means, example sentences with furigana and audio, and how it differs from look-alike patterns — plus practice questions, timed mock tests and grammar flashcards. English pages at ${SITE}; Chinese copies of each page under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
 
 Key facts:
-- Free, no ads, no sign-up; progress (review checklists, practice history) stays in the browser.
+- Free, no sign-up; progress (review checklists, practice history) stays in the browser.
 - Lessons: N5 (lessons 0–17), N4 (18–34), N3 (35–58), N2 (59–75), N1 (76–92). Every example sentence has furigana and a 🔊 recording.
 - Practice: ${Object.entries(quizBundles).map(([l, b]) => `${l} ${b.practice.questions.length}`).join(", ")} exam-style questions covering every JLPT item type, listening included, each option explained; a review list brings back missed questions. Timed full mock tests (${Object.entries(quizBundles).map(([l, b]) => `${l} ${b.mocks.length}`).join(", ")}), structured like the real test, with an estimated score against the pass marks. Listening questions (recording, then a transcript with translation): ${ckLevels.length ? ckLevels.join(", ") + " so far" : "not built yet"}.
 - Ask AI: a side panel on every lesson and after every practice question answers questions about that page; free without setup, or with the reader's own API key (kept in the browser).
@@ -6907,6 +6909,12 @@ const CSS = minifyCss(`
 .aff-btn:hover { background: var(--ui-soft); }
 .aff-note { color: var(--text-muted); font-size: .8rem; }
 .aff-offer { font-weight: 600; }
+.aff-pp { text-align: center; padding: .7rem; }
+.aff-pp .aff-note { text-align: left; margin-top: 0; }
+.aff-banner { display: inline-block; line-height: 0; }
+.aff-banner img { display: block; width: 300px; height: 250px; max-width: none; border-radius: 0; }
+.aff-px { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+@media (max-width: 360px) { .aff-pp { margin-left: -16px; margin-right: -16px; padding: .6rem 0; border-left: 0; border-right: 0; border-radius: 0; } .aff-pp .aff-note { padding: 0 16px; } }
 
 
 html.ab-pending #sidebar .nav-scroll { visibility: hidden; }
