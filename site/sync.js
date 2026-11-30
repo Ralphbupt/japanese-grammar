@@ -374,14 +374,26 @@
   root.jpSync = {
     // quiz.js saved something: send it a few seconds later (an answer every few seconds is one request).
     changed: function () { if (!acct().token) return; clearTimeout(timer); timer = setTimeout(function () { sync(); }, 4000); },
-    now: pull
+    now: pull,
+    // quiz.js, before it picks a new set: the latest copy if the last pull is older
+    // than `age` ms, waiting at most `wait` ms (2026-11-30: a reader with two
+    // browsers side by side got questions already answered in the other one —
+    // neither window is ever hidden, so nothing pulled after page load).
+    fresh: function (age, wait) {
+      if (!acct().token || !root.jpQuizState || Date.now() - lastPull < age) return Promise.resolve();
+      return Promise.race([pull().catch(function () {}), new Promise(function (r) { setTimeout(r, wait); })]);
+    }
   };
+  // Back on a practice page (another tab, another window or app) after 30 s: the
+  // other device or browser may have moved on. Two windows side by side never
+  // fire visibilitychange, so window focus counts too.
+  function back() { if (acct().token && root.jpQuizState && Date.now() - lastPull > 30000) pull(); }
   document.addEventListener('visibilitychange', function () {
     if (!acct().token) return;
     if (document.hidden) { if (timer) { clearTimeout(timer); timer = null; sync(); } }
-    // Back on a practice tab after a while: the other device may have moved on.
-    else if (root.jpQuizState && Date.now() - lastPull > 300000) pull();
+    else back();
   });
+  root.addEventListener('focus', back);
 
   // ─── Managing progress: replace it (clear, restore, import), export it ───
   // Replacing can't go through merge(), which would bring everything back: the

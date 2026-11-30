@@ -1740,7 +1740,13 @@
     app.innerHTML = h;
   }
 
+  // Signed in: the latest progress from the account first (at most 1.5 s), so a set
+  // picked here skips what was answered in another browser or device meanwhile.
   function startKind(kind, k) {
+    if (window.jpSync && window.jpSync.fresh) window.jpSync.fresh(30000, 1500).then(function () { startKind0(kind, k); });
+    else startKind0(kind, k);
+  }
+  function startKind0(kind, k) {
     var n = setSize();
     if (kind === 'daily') start('daily', daily(n));
     else if (kind === 'chal') chalOpen();
