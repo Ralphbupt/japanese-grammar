@@ -1,0 +1,63 @@
+/* jpnotes extension — service worker: keeps the full dictionary offline.
+ * The extension ships only the JLPT core (dict.json, with Chinese and levels). The full
+ * dictionary — JMdict (EDRDG, CC BY-SA 4.0) + the core, ~290k words — is served as 256
+ * shards from audio.jpnotes.dev/ext/dict/<version>/ (extension/build-jmdict.js). It is
+ * downloaded once, in the background, into IndexedDB, and checked for a new version
+ * once a day; lookups never go to the network, so no word or page is ever sent.
+ * Content scripts ask for one shard at a time: { op: 'shard', b: '3f' } → the shard
+ * object, or null while it isn't downloaded (they fall back to the core). */
+var BASE = 'https://audio.jpnotes.dev/ext/dict/';
+var DB = null, MEM = {}, busy = false;
+
+function db() {
+  return DB || (DB = new Promise(function (res, rej) {
+    var r = indexedDB.open('jpn', 1);
+    r.onupgradeneeded = function () { r.result.createObjectStore('shards'); };
+    r.onsuccess = function () { res(r.result); };
+    r.onerror = function () { rej(r.error); };
+  }));
+}
+function idb(mode, fn) {
+  return db().then(function (d) { return new Promise(function (res, rej) {
+    var tx = d.transaction('shards', mode), st = tx.objectStore('shards'), out = fn(st);
+    tx.oncomplete = function () { res(out && 'result' in out ? out.result : undefined); };
+    tx.onerror = function () { rej(tx.error); };
+  }); });
+}
+function getShard(b) {
+  if (MEM[b]) return Promise.resolve(MEM[b]);
+  return idb('readonly', function (st) { return st.get(b); }).then(function (v) { if (v) MEM[b] = v; return v || null; });
+}
+
+// Download a new version when there is one: all shards into a fresh set, then switch.
+function update() {
+  if (busy) return Promise.resolve();
+  busy = true;
+  return chrome.storage.local.get({ dictVer: '', dictDone: 0 }).then(function (st) {
+    return fetch(BASE + 'index.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (ix) {
+      if (ix.version === st.dictVer && st.dictDone >= ix.shards.length) return;
+      var i = 0, n = ix.shards.length;
+      chrome.storage.local.set({ dictState: { ver: ix.version, done: 0, total: n, words: ix.words } });
+      function next() {
+        if (i >= n) return null;
+        var b = ix.shards[i++];
+        return fetch(BASE + ix.version + '/' + b + '.json').then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+          .then(function (obj) { MEM[b] = obj; return idb('readwrite', function (s) { s.put(obj, b); }); })
+          .then(function () { if (i % 16 === 0 || i === n) chrome.storage.local.set({ dictState: { ver: ix.version, done: i, total: n, words: ix.words } }); return next(); });
+      }
+      // four downloads at a time
+      return Promise.all([next(), next(), next(), next()]).then(function () {
+        return chrome.storage.local.set({ dictVer: ix.version, dictDone: n, dictState: { ver: ix.version, done: n, total: n, words: ix.words, at: Date.now() } });
+      });
+    });
+  }).catch(function (e) { chrome.storage.local.set({ dictErr: String(e && e.message || e).slice(0, 120) }); })
+    .finally(function () { busy = false; });
+}
+
+chrome.runtime.onInstalled.addListener(function () { update(); chrome.alarms.create('dict', { periodInMinutes: 24 * 60 }); });
+chrome.runtime.onStartup.addListener(function () { update(); });
+chrome.alarms.onAlarm.addListener(function (a) { if (a.name === 'dict') update(); });
+chrome.runtime.onMessage.addListener(function (m, sender, reply) {
+  if (m && m.op === 'shard') { getShard(String(m.b)).then(reply).catch(function () { reply(null); }); return true; }
+  if (m && m.op === 'update') { update().then(function () { reply(true); }); return true; }
+});

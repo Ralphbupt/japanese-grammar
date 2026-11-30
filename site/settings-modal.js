@@ -237,6 +237,21 @@
     var a = e.target.closest && e.target.closest('a[data-listen]');
     if (a && window.gaEvent) window.gaEvent('listen_link', { el: a.getAttribute('data-where') || '', to: a.getAttribute('data-listen') });
   }, true);
+  // jpnotes browser extension (2026-12-01, ~/japanese/extension): its content script
+  // writes the words saved on other sites into jp_quiz_v1 → words and posts this.
+  // Reload the practice app's state from storage (or it would save over them),
+  // send the change to the account, and redraw the word list page.
+  window.addEventListener('message', function (e) {
+    var m = e.data;
+    if (e.source !== window || e.origin !== location.origin || !m || m.jpext !== 1 || m.op !== 'words') return;
+    try {
+      var st = JSON.parse(localStorage.getItem('jp_quiz_v1'));
+      if (st && window.jpQuizState) window.jpQuizState.set(st);
+    } catch (x) {}
+    if (window.jpSync) window.jpSync.changed();
+    if (window.gaEvent && m.n) window.gaEvent('ext_words', { n: m.n });
+    if (m.n && /\/words\/$/.test(location.pathname)) { try { if (!sessionStorage.getItem('jp_ext_rl')) { sessionStorage.setItem('jp_ext_rl', '1'); location.reload(); } } catch (x) {} }
+  });
   // Discussion entries (2026-11-30): discuss_entry_seen when half of an entry is
   // on screen, once per page and kind (where = expl 解析下 / result 结果页 /
   // lesson 课文底部「讨论区最新」/ sidebar 侧栏标签), so clicks (discuss_entry)

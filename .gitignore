@@ -43,3 +43,6 @@ images/choukai/.index.lock
 .cache/
 audio/grammar/
 audio/vocab/
+extension/jpnotes-extension.zip
+extension/out/
+extension/node_modules/

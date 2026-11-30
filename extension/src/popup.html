@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>jpnotes</title>
+<style>
+body{margin:0;width:320px;font:14px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;background:#fff;color:#1f2329}
+@media (prefers-color-scheme:dark){body{background:#1d1f24;color:#e8e8ea}.mut{color:#9aa0a8!important}li,.box{border-color:#33363d!important}button,select{color:#e8e8ea;border-color:#4a4e57!important}.opt.ok{background:#1e3a2a!important}.opt.no{background:#3a1e1e!important}}
+.p{padding:12px 14px}h1{font-size:15px;margin:0 0 6px}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:5px 0}
+.mut{color:#6b7280;font-size:12px}ul{list-style:none;margin:6px 0;padding:0;max-height:180px;overflow:auto}
+li{display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid #eceef1;padding:4px 0}li b{font-weight:600}
+button,select{font:inherit;font-size:13px;border:1px solid #c9cdd4;border-radius:7px;background:transparent;padding:3px 9px;cursor:pointer}
+.x{border:0;padding:0 4px;color:#9aa0a8}.go{display:block;width:100%;margin-top:8px;padding:6px;background:#1f3a5f;color:#fff!important;border-color:#1f3a5f!important}
+.box{border:1px solid #e3e5ea;border-radius:9px;padding:8px 10px;margin:10px 0}.qw{font-size:22px;font-weight:600;margin:2px 0 6px}
+.opt{display:block;width:100%;text-align:left;margin:4px 0}.opt.ok{background:#e3f3e8}.opt.no{background:#fbe4e4}
+.lg{display:inline-block;width:9px;height:3px;border-radius:2px;margin:0 2px 3px 6px;vertical-align:middle}
+</style></head>
+<body><div class="p">
+<h1>jpnotes</h1>
+<div class="row"><label><input type="checkbox" id="on"> <span id="t-on"></span></label><select id="lang"></select></div>
+<div class="row"><label><input type="checkbox" id="color"> <span id="t-color"></span></label><label><input type="checkbox" id="ruby"> <span id="t-ruby"></span></label></div>
+<div class="row"><span class="mut" id="t-from"></span><select id="from"><option value="N5">N5</option><option value="N4">N4</option><option value="N3">N3</option><option value="N2">N2</option><option value="N1">N1</option></select></div>
+<div class="mut" id="legend"></div>
+<div class="mut" id="dict" style="margin-top:4px"></div>
+<div class="mut" id="langnote" style="margin-top:2px"></div>
+<div class="box" id="quiz"></div>
+<div class="row" style="margin-top:6px"><b id="t-list"></b><span class="mut" id="cnt"></span></div>
+<ul id="list"></ul>
+<div class="mut" id="t-sync"></div>
+<button class="go" id="open"></button>
+<div class="mut" style="margin-top:8px;font-size:11px">JLPT levels: Jonathan Waller, <a href="http://www.tanos.co.uk/jlpt/" target="_blank" style="color:inherit">tanos.co.uk</a> (CC BY) · Dictionary: <a href="https://www.edrdg.org/edrdg/licence.html" target="_blank" style="color:inherit">JMdict</a> (EDRDG, CC BY-SA) · <a href="https://jpnotes.dev/about/#extension-privacy" target="_blank" style="color:inherit">Privacy</a></div>
+</div><script src="i18n.js"></script><script src="popup.js"></script></body></html>

@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "description": "jpnotes browser extension build tools (dictionary data); the extension itself is src/",
+  "devDependencies": { "opencc-js": "1.0.5" }
+}

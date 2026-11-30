@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "jpnotes — JLPT hover dictionary",
+  "short_name": "jpnotes",
+  "version": "0.3.0",
+  "description": "Hover over Japanese on any page: reading, meaning (中文 / 繁體 / English / Tiếng Việt / 한국어) and JLPT level; furigana; save words to your jpnotes.dev word list.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png"
+    }
+  },
+  "permissions": [
+    "storage",
+    "alarms"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "i18n.js",
+        "deinflect.js",
+        "lookup.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "homepage_url": "https://jpnotes.dev/",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://audio.jpnotes.dev/*"
+  ]
+}

@@ -193,7 +193,7 @@ The 📎 selector above the input sets what is sent with your question: by defau
 
 - **保存什么。** 你的邮箱地址；注册时所在的国家或地区（Cloudflare 根据网络给出的两个字母代码，不是 IP 地址）；用 Google 登录时，Google 给这个账号的一串编号（用来认出下次登录的是同一个人）；登录会话（只保存令牌的哈希，180 天后过期）；以及你的做题进度：每题最近几次作答、错题本、每天做了多少题、模拟考成绩和没考完的那一场、语法卡片的复习状态、练习页的几项偏好（每组题数、听力语速等）。为了能恢复到之前的状态（账号面板里的「恢复到之前的版本」），还会保留这份进度最近几次同步前的版本，以及过去 14 天每天最后一份。
 - **不保存什么。** 姓名、头像（Google 会一并发来，本站直接丢弃）；密码（Google 从不把它交给任何网站）；「问 AI」的对话；IP 地址。这个服务没有开启请求日志。
-- **存在哪里。** 本站自己的 Cloudflare 数据库（D1，亚太区），只有 api.jpnotes.dev 上的一个 Cloudflare Worker 能写入，它的[源码](https://github.com/Ralphbupt/japanese-grammar/blob/main/worker/src/account.js)公开。除此之外只有站长自己的统计页会读取，而且只显示数量（账号数、每天注册数、国家、同步次数），不显示邮箱，也不显示进度内容。合并两台设备进度的规则在[这个文件](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js)里。
+- **存在哪里。** 本站自己的 Cloudflare 数据库（D1，亚太区），只有 api.jpnotes.dev 上的一个 Cloudflare Worker 能写入，它的[源码](https://github.com/Ralphbupt/japanese-grammar/blob/main/worker/src/account.js)公开。除此之外只有网站作者自己的统计页会读取，而且只显示数量（账号数、每天注册数、国家、同步次数），不显示邮箱，也不显示进度内容。合并两台设备进度的规则在[这个文件](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js)里。
 - **用来做什么。** 只用来同步进度。不会给你发推广邮件，不会把邮箱或进度交给任何第三方。
 - **邮箱验证码。** 选择用邮箱登录时，6 位验证码由发信服务 Resend 代发，所以它会经手你的邮箱地址和这封邮件；验证码本身只以哈希形式保存 10 分钟。为了防止被人拿来乱发邮件，还会保存一个按日期加盐的 IP 哈希，用来限制每天的发送次数，隔天清除。
 - **Google 能看到什么。** 登录按钮来自 Google 的脚本，只在登录框出现时才加载；Google 会知道你用这个账号登录过 jpnotes.dev，但看不到你的做题进度。
@@ -219,13 +219,13 @@ The account button (top right) lets you sign in with a Google account or a code 
 ## 笔记的隐私||Notes: who sees what
 
 :::zh
-课文的每个语法点和练习题的解析下面可以记笔记。不登录也能写：笔记只存在这台设备的浏览器里，本站服务器收不到；登录后这些笔记会转到你的账号里，在各设备同步，也可以选择公开。看别人公开的笔记不用登录。课文、专题页和练习页底部有「评论 / 反馈」：默认只发给站长，不用登录，和反馈一样处理（见下面「反馈与贡献」）；勾选「公开」就是公开评论，需要登录，审核规则和下面的笔记一样。
+课文的每个语法点和练习题的解析下面可以记笔记。不登录也能写：笔记只存在这台设备的浏览器里，本站服务器收不到；登录后这些笔记会转到你的账号里，在各设备同步，也可以选择公开。看别人公开的笔记不用登录。课文、专题页和练习页底部有「评论 / 反馈」：默认只发给网站作者，不用登录，和反馈一样处理（见下面「反馈与贡献」）；勾选「公开」就是公开评论，需要登录，审核规则和下面的笔记一样。
 
 - **私有和公开。** 笔记默认私有，只有你自己看得到。勾选「公开」后先经过审核，通过后所有人都能看到，显示的是你的昵称和印章头像，不显示邮箱。随时可以改回私有（已经有人回复的除外）或删除。
-- **审核。** 公开的笔记和回复先过一遍规则（链接、联系方式交给站长看），再交给 Anthropic 的 Claude 判断：明显没问题的直接公开，明显违规的退回并说明理由，拿不准的由站长人工看。AI 的每个决定站长都会复核。只有你选了公开的内容才会发给 Claude，私有笔记不会；Anthropic 按它的 API 条款处理这些内容，不拿来训练模型。
+- **审核。** 公开的笔记和回复先过一遍规则（链接、联系方式交给网站作者看），再交给 Anthropic 的 Claude 判断：明显没问题的直接公开，明显违规的退回并说明理由，拿不准的由网站作者人工看。AI 的每个决定网站作者都会复核。只有你选了公开的内容才会发给 Claude，私有笔记不会；Anthropic 按它的 API 条款处理这些内容，不拿来训练模型。
 - **保存什么。** 笔记内容、写在哪个语法点或哪道题下面、在哪个页面写的、时间；昵称、印章上的字和颜色；你点过「有用」的笔记。都存在上面说的同一个 Cloudflare 数据库里，和账号放在一起。
-- **站长能看到什么。** 后台只显示等待审核、被举报和 AI 审核过的公开笔记，以及笔记总数；私有笔记不会出现在后台。
-- **举报。** 不用登录就能举报。为了防止刷举报，会保存一个按日期加盐的 IP 哈希，30 天后清除。举报只会让站长看一眼，不会自动隐藏笔记。
+- **网站作者能看到什么。** 后台只显示等待审核、被举报和 AI 审核过的公开笔记，以及笔记总数；私有笔记不会出现在后台。
+- **举报。** 不用登录就能举报。为了防止刷举报，会保存一个按日期加盐的 IP 哈希，30 天后清除。举报只会让网站作者看一眼，不会自动隐藏笔记。
 - **删除。** 删除一条笔记会把它从数据库里删掉；如果别人已经回复了，原位置只留一行「这条笔记已删除」，内容和你的名字都不保留。删除账号时，你的全部笔记、昵称和「有用」记录一起删除。
 :::
 
@@ -238,6 +238,34 @@ You can keep notes under every grammar point of the lessons and under the explan
 - **What the site owner sees.** The admin page lists public notes that are waiting, reported or decided by the AI, and total counts. Private notes never appear there.
 - **Reports.** Anyone can report a note without signing in. To stop mass reports, a hash of the IP salted with the date is kept and dropped after 30 days. A report only asks the owner to look; it never hides the note by itself.
 - **Deleting.** Deleting a note removes it from the database; if someone already replied, only a line saying "This note was deleted" stays in its place, without your text or name. Deleting your account deletes all your notes, your nickname and your "Helpful" marks with it.
+:::
+
+<a id="extension-privacy"></a>
+
+## 浏览器插件的隐私||Browser extension privacy
+
+:::zh
+jpnotes 的浏览器插件（Chrome）在网页上查日语词、标出 JLPT 级别、加注音，并可以把词存进本站的生词本。
+
+- **不上传任何东西。** 查词、标色、注音都在你的浏览器里完成。插件自带 JLPT 核心词典；装好后会从本站的文件服务器（audio.jpnotes.dev）下载一次完整词典（约 29 万词，基于 JMdict），之后每天检查一次有没有新版本，这些请求里不带任何关于你或你所看页面的信息。插件不会把你看的网页、网址、选中的文字或查过的词发给本站或任何第三方，也没有任何统计代码。
+- **存在本机。** 设置（开关、语言、级别）存在浏览器的同步存储里；存下的词和最近查过的词（用于插件里的小测验，最多 300 个）存在浏览器本地。卸载插件就全部删除。
+- **怎么进生词本。** 你下次打开 jpnotes.dev 时，插件把存下的词写进本站在你浏览器里的生词本（和练习页加词是同一个地方）。如果你登录了，生词本会像平时一样同步到你的账号（见上面「登录与进度同步的隐私」）。
+- **发音。** 🔊 用的是浏览器或操作系统自带的日语朗读，不经过本站。
+- **词典来源。** 完整词典基于 [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html)（EDRDG，CC BY-SA 4.0 授权），JLPT 核心词的中文释义由本站编写。
+- **词表来源。** JLPT 级别来自 Jonathan Waller 整理的 JLPT 词表（[tanos.co.uk](http://www.tanos.co.uk/jlpt/)，CC BY 授权）；不在这份词表里的词，级别按本站题库估算，显示为「约 N2」。
+- **权限。** 插件需要「在所有网站上读取页面」的权限，因为要在你正在看的页面上查词；它只读取鼠标所在位置附近的文字用于查词，不保存也不发送。
+:::
+
+:::en
+The jpnotes browser extension (Chrome) looks up Japanese words on web pages, marks their JLPT level, adds furigana, and can save words to this site's word list.
+
+- **Nothing is uploaded.** Lookups, level marks and furigana all happen in your browser. The extension ships with a JLPT core dictionary; once installed it downloads the full dictionary (~290k words, based on JMdict) from this site's file server (audio.jpnotes.dev) once, then checks daily for a new version — those requests carry nothing about you or the pages you read. It never sends the pages you read, their addresses, selected text or the words you look up to this site or anyone else, and it has no analytics.
+- **Stored on your device.** Settings (on/off, language, level) are kept in the browser's sync storage; saved words and recently looked-up words (for the extension's quiz, at most 300) in its local storage. Removing the extension deletes them.
+- **Getting words into your list.** The next time you open jpnotes.dev, the extension writes your saved words into this site's word list in your browser (the same place the practice pages save words). If you are signed in, the list syncs to your account as usual (see "Sign-in and progress sync" above).
+- **Audio.** 🔊 uses your browser's or operating system's own Japanese voice; nothing goes through this site.
+- **Dictionary.** The full dictionary is based on [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) (EDRDG, CC BY-SA 4.0); the Chinese meanings of the JLPT core words are written by this site.
+- **Word levels.** JLPT levels come from Jonathan Waller's JLPT lists ([tanos.co.uk](http://www.tanos.co.uk/jlpt/), CC BY); words not in those lists show a level estimated from this site's questions, marked “~”.
+- **Permissions.** The extension needs to read pages on all sites because it looks words up on the page you are reading; it only reads the text near the mouse pointer to look it up, and neither stores nor sends it.
 :::
 
 ## 播客||Podcast

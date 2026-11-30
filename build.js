@@ -126,7 +126,7 @@ const AB_LOADER = AB_SRC ? `<script src="${AB_SRC}" defer></script>` : "";
 // it the "已掌握" buttons to hang a block under, practice pages an empty
 // <div class="jp-nt" data-nt="q:<id>"> in each explanation (site/quiz.js).
 // NOTES_SRC= (empty) builds without it; ?notes=local on a page talks to wrangler dev.
-const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=22";
+const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=23";
 // Comments (2026-11-26): the end-of-page 反馈 box became 评论 — the page's
 // discussion (notes.js, p:<page id>), whose composer sends privately to the
 // site owner by default (feedback.js, no sign-in) or publicly when ticked.
@@ -1744,13 +1744,13 @@ const dsEsc = (t) => String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/
 const dsDate = (ms) => new Date(ms + 9 * 3600e3).toISOString().slice(0, 10);
 function dsName(by, en) {
   by = by || {};
-  if (by.o) return `<b>${en ? "Site owner" : "站长"}</b>`;
+  if (by.o) return `<b>jpnotes</b>`;
   if (by.a) return `<b>${en ? "A reader" : "一位读者"}</b>`;
   return `<b>${dsEsc(by.n || (en ? "Reader " : "读者 ") + (by.tag || ""))}</b>${by.gh ? (en ? " (from GitHub)" : "（GitHub 旧评论）") : ""}`;
 }
 function dsAuthor(by, en) {
   by = by || {};
-  if (by.o) return { "@type": "Person", name: en ? "jpnotes site owner" : "jpnotes 站长", url: SITE + (en ? "" : "zh/") + "about/" };
+  if (by.o) return { "@type": "Organization", name: "jpnotes", url: SITE + (en ? "" : "zh/") + "about/" };
   return { "@type": "Person", name: by.a ? (en ? "A reader" : "一位读者") : by.n || (en ? "Reader " : "读者 ") + (by.tag || "") };
 }
 // Same rules as notes.js rich(): only the owner's posts carry links.
@@ -3452,8 +3452,8 @@ ${SETTINGS_SCRIPT}`;
       <span class="lang-en">Mixing up <a href="wa-vs-ga/">は vs が</a> or <a href="kara-vs-node/">から vs ので</a>? The <a href="guides/">guides</a> put confusable patterns side by side; sitting the December exam? See the <a href="jlpt-december-2026/">JLPT exam guide</a>.</span>
     </p>
     ${NOTES_SRC ? `<p>
-      <span class="lang-zh">学日语、备考遇到问题？去 <a href="zh/discuss/">讨论区</a> 发帖：某句话日语怎么说、这句话自然吗、语法和 JLPT 备考，站长每条都会看。</span>
-      <span class="lang-en">Stuck on something? Ask in the <a href="discuss/">discussion board</a> — how to say something in Japanese, whether a sentence sounds natural, grammar, JLPT prep. The site owner reads every post.</span>
+      <span class="lang-zh">学日语、备考遇到问题？去 <a href="zh/discuss/">讨论区</a> 发帖：某句话日语怎么说、这句话自然吗、语法和 JLPT 备考，每条都会有人看。</span>
+      <span class="lang-en">Stuck on something? Ask in the <a href="discuss/">discussion board</a> — how to say something in Japanese, whether a sentence sounds natural, grammar, JLPT prep. Every post gets read.</span>
     </p>` : ""}
     <p>
       <span class="lang-zh">用 Anki 复习？下载 <a href="anki/">免费 JLPT N5–N1 文法卡组</a>（共 {{ANKI_CARDS}} 张，原生 TSV 一键导入）。</span>
@@ -6184,9 +6184,9 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         .map((f) => f.replace(/\.md$/, "")).sort();
       const dMeta = {
         en: { title: "Discussion — Ask About Japanese, Share What You Learned", desc: "Public discussions on jpnotes.dev: ask how to say something in Japanese, add what you know, and read the site owner's answers.", h1: "Discussion", crumb: "Discussion",
-          lead: "Ask anything about Japanese or studying it — start a thread below. Posts are public once approved, and the site owner reads them all. Pages with their own discussion are in the same list. The Chinese side of the site has its own board." },
-        zh: { title: "讨论区 - 日语问题、学习心得", desc: "jpnotes.dev 的公开讨论：问某句话日语怎么说、补充你知道的、看站长的回答。", h1: "讨论区", crumb: "讨论区",
-          lead: "关于日语、关于备考，想问什么都可以在下面发帖。帖子审核后公开，站长每条都会看。开了讨论区的页面也在同一个列表里。英文版有自己单独的讨论区。" },
+          lead: "Ask anything about Japanese or studying it — start a thread below. Posts are public once approved, and every one gets read. Pages with their own discussion are in the same list. The Chinese side of the site has its own board." },
+        zh: { title: "讨论区 - 日语问题、学习心得", desc: "jpnotes.dev 的公开讨论：问某句话日语怎么说、补充你知道的、看大家的回答。", h1: "讨论区", crumb: "讨论区",
+          lead: "关于日语、关于备考，想问什么都可以在下面发帖。帖子审核后公开，每条都会有人看。开了讨论区的页面也在同一个列表里。英文版有自己单独的讨论区。" },
       };
       const dCss = `<style>.ds-pages{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.6rem;margin:0 0 1.6rem}.ds-page{display:block;padding:.8rem 1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg);color:var(--text);text-decoration:none}.ds-page:hover{border-color:var(--ui)}.ds-page b{display:block;color:var(--text-strong);margin-bottom:.2rem}.ds-page small{color:var(--text-muted)}.ds-feed h2{font-size:1.1rem;margin:1.2rem 0 .4rem}.ds-c{padding:.7rem 0;border-bottom:1px solid var(--border)}.ds-c .ds-where{font-size:.85rem;color:var(--text-muted)}.ds-c .ds-body{margin:.25rem 0;white-space:pre-wrap;overflow-wrap:anywhere}.ds-board{margin:0 0 1.8rem}</style>`;
       for (const lang of PAGE_LANGS) {
