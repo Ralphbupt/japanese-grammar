@@ -525,6 +525,13 @@ body.quiz-busy .quiz-about { display: none; }
 .q-wrong li b { font-weight: 600; }
 
 /* After a set with listening: one quiet line pointing at the podcast */
+.q-rush { margin: 0 0 1rem; padding: .7rem .9rem; border: 1px solid var(--border); border-left: 3px solid var(--ui, var(--link)); border-radius: var(--radius, 8px); background: var(--surface-2, transparent); }
+.q-rush b { display: block; font-size: 1.02rem; }
+.q-rush-sub { display: block; color: var(--text-muted); font-size: .9rem; margin: .2rem 0 .5rem; }
+.q-rush-b { display: flex; gap: .5rem; flex-wrap: wrap; }
+.q-rush-b .q-btn { padding: .4em .95em; text-decoration: none; }
+.q-wdue { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; margin: .8rem 0 0; padding: .6rem .85rem; border: 1px solid var(--border); border-radius: var(--radius, 8px); background: var(--surface-2, transparent); font-size: .95rem; }
+.q-wdue .q-btn { padding: .35em .9em; }
 .q-podcast { margin: .9rem .2rem 0; font-size: .92rem; color: var(--text-muted); }
 .q-podcast a { color: var(--link); }
 

@@ -789,6 +789,20 @@
   // Set size: the reader's choice, else 5 (A/B size, launched 2026-11-27: with
   // 5 instead of 10, finished a set 41 % → 57 %, returning 19 % → 31 %).
   function setSize() { return S.prefs.size || 5; }
+  var EXAM_DAY = '2026-12-06';
+  function rushLine() {
+    var lv = String(LEVEL || '').toLowerCase();
+    if (!/^n[1-5]$/.test(lv)) return '';
+    var d = Math.round((Date.parse(EXAM_DAY + 'T00:00:00+09:00') - Date.parse(today() + 'T00:00:00+09:00')) / 86400e3);
+    if (d < 0) return '';
+    var base = EN ? '/' : '/zh/', b = [];
+    if (inReview().length) b.push('<button class="q-btn" data-act="review" data-rush="review">' + t('错题复习', 'Review your misses') + '</button>');
+    b.push('<a class="q-btn" href="' + base + lv + '-mock-test/" data-rush="mock">' + t('限时模考', 'Timed mock test') + '</a>');
+    if (ALL.some(isCk)) b.push('<a class="q-btn" href="' + base + lv + '-listening/" data-rush="listen">' + t('听力专练', 'Listening practice') + '</a>');
+    var head = d === 0 ? t('今天就是 JLPT，加油！', 'JLPT is today — good luck!') : t('距离 12 月 6 日 JLPT 还有 ' + d + ' 天', d + (d === 1 ? ' day' : ' days') + ' to the JLPT on December 6');
+    return '<div class="q-rush"><b>' + head + '</b>' + (d > 0 ? '<span class="q-rush-sub">' + t('最后几天，把错题过一遍，再做一次限时模考、练练听力：', 'In the last days: go over your misses, sit a timed mock, practise listening:') + '</span><div class="q-rush-b">' + b.join('') + '</div>' : '') + '</div>';
+  }
+  app.addEventListener('click', function (e) { var r = e.target.closest('[data-rush]'); if (r) track('exam_rush_click', { to: r.getAttribute('data-rush'), level: LEVEL }); }, true);
   function home() {
     view(true);
     var size = setSize();
@@ -822,12 +836,24 @@
     var settings = '<details class="q-set"><summary aria-label="' + t('设置', 'Settings') + '">⚙ ' + t('设置', 'Settings') + '</summary><div class="q-set-box">' +
       '<label class="q-size" title="' + t('今日练习和按题型练都按这个数', 'For daily sets and practice by type') + '">' + t('每组', 'Set') + ' <select data-act="size" aria-label="' + t('每组题数', 'Questions per set') + '">' + [5, 10, 20, 50].map(function (n) { return '<option' + (n === size ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select>' + t(' 题', '') + '</label>' +
       '<label class="q-size q-revmix" title="' + t('勾上：到期的错题会混进今日练习；不勾：今日练习只出新题，错题在复习里做', 'On: due review questions are mixed into today’s set. Off: only new questions; do reviews from the review line below') + '"><input type="checkbox" data-act="revmix"' + (mixReview() ? ' checked' : '') + '> ' + t('今日练习混入错题', 'Mix reviews into today’s set') + '</label></div></details>';
+    // Exam week (2026-12-01, until the 12-06 JLPT): a countdown and the three things
+    // worth doing in the last days — the review list, a timed mock test, listening.
+    var rush = rushLine();
+    if (rush) h += rush;
     h += '<div class="q-today">' + (resumable
       ? '<button class="q-btn q-btn-primary q-btn-big" data-act="resume">' + t('继续上一组 · 还剩 ', 'Continue your set · ') + (S.session.ids.length - S.session.i) + t(' 题', ' left') + '</button>' +
         '<div class="q-today-line"><span class="q-today-info">' + t('或者 ', 'or ') + '<button class="q-link" data-act="daily">' + t('开始新的', 'start a new one') + '（' + dailyLabel + '）</button> · <button class="q-link" data-act="drop">' + t('放弃上一组', 'discard it') + '</button></span>' + settings + '</div>'
       : '<button class="q-btn q-btn-primary q-btn-big" data-act="daily">' + dailyLabel + '</button>' +
         '<div class="q-today-line"><span class="q-today-info">' + bits.filter(function (b) { return b.indexOf('q-due') < 0; }).join(' · ') + '</span>' + settings + '</div>') +
       (only ? '<p class="q-muted q-only">' + ONLY[only][1] + '<a href="' + location.pathname.replace(/-(listening|reading|vocabulary)/, '-practice') + '">' + t('练习题', 'practice questions') + '</a></p>' : '') + '</div>';
+    // Words due in the 生词本 (2026-12-01): readers save many words and rarely come
+    // back to study them — one line here, where they already are, with the count.
+    var wdue = wordsDue().length;
+    if (wdue && !resumable) {
+      h += '<div class="q-wdue"><span>' + t('生词本里有 ' + wdue + ' 个词该复习了', wdue + (wdue === 1 ? ' word in your list is' : ' words in your list are') + ' due for review') + '</span>' +
+        '<button class="q-btn" data-act="word-study" data-from="home">' + t('花 2 分钟背一下 →', 'Review them (2 min) →') + '</button></div>';
+      var wk = 'jp_wdue_seen'; try { if (localStorage.getItem(wk) !== today()) { localStorage.setItem(wk, today()); track('word_due_show', { n: wdue, level: LEVEL }); } } catch (e) {}
+    }
     // Grammar audio and the vocabulary list, one row (A/B aud, launched 2026-11-26: pages a reader views +20 %).
     var audLv = (location.pathname.match(/^\/(?:zh\/)?(n[1-5])-/) || [])[1];
     if (audLv) {
@@ -2920,7 +2946,7 @@
     else if (act === 'word-del') { var wk = el.getAttribute('data-k'); S.words[wk] = { t: -Date.now(), q: (S.words[wk] || {}).q }; save(); track('word_remove', { level: LEVEL }); wordList(); }
     else if (act === 'word-ok') { setWord(el.getAttribute('data-k'), { ok: 1 }); track('word_mastered', { level: LEVEL }); wordList(); }
     else if (act === 'word-back') { setWord(el.getAttribute('data-k'), { ok: 0, k: 0, due: Date.now() }); wordList(); }
-    else if (act === 'word-study') wordStudy(!!el.getAttribute('data-early'));
+    else if (act === 'word-study') { if (el.getAttribute('data-from')) track('word_due_click', { from: el.getAttribute('data-from'), n: wordsDue().length, level: LEVEL }); wordStudy(!!el.getAttribute('data-early')); }
     else if (act === 'word-flip') { WS.flip = true; wordCard(); }
     else if (act === 'word-grade') wordGrade(+el.getAttribute('data-k'));
     else if (act === 'fav-group') { favGroup = el.getAttribute('data-k') || ''; favList(); }
