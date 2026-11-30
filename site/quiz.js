@@ -838,8 +838,6 @@
       '<label class="q-size q-revmix" title="' + t('勾上：到期的错题会混进今日练习；不勾：今日练习只出新题，错题在复习里做', 'On: due review questions are mixed into today’s set. Off: only new questions; do reviews from the review line below') + '"><input type="checkbox" data-act="revmix"' + (mixReview() ? ' checked' : '') + '> ' + t('今日练习混入错题', 'Mix reviews into today’s set') + '</label></div></details>';
     // Exam week (2026-12-01, until the 12-06 JLPT): a countdown and the three things
     // worth doing in the last days — the review list, a timed mock test, listening.
-    var rush = rushLine();
-    if (rush) h += rush;
     h += '<div class="q-today">' + (resumable
       ? '<button class="q-btn q-btn-primary q-btn-big" data-act="resume">' + t('继续上一组 · 还剩 ', 'Continue your set · ') + (S.session.ids.length - S.session.i) + t(' 题', ' left') + '</button>' +
         '<div class="q-today-line"><span class="q-today-info">' + t('或者 ', 'or ') + '<button class="q-link" data-act="daily">' + t('开始新的', 'start a new one') + '（' + dailyLabel + '）</button> · <button class="q-link" data-act="drop">' + t('放弃上一组', 'discard it') + '</button></span>' + settings + '</div>'
@@ -854,6 +852,10 @@
         '<button class="q-btn" data-act="word-study" data-from="home">' + t('花 2 分钟背一下 →', 'Review them (2 min) →') + '</button></div>';
       var wk = 'jp_wdue_seen'; try { if (localStorage.getItem(wk) !== today()) { localStorage.setItem(wk, today()); track('word_due_show', { n: wdue, level: LEVEL }); } } catch (e) {}
     }
+    // The exam-week countdown goes under the main button (2026-12-01: above it, it pushed
+    // 今日练习 to the bottom of a phone screen).
+    var rush = rushLine();
+    if (rush) h += rush;
     // Grammar audio and the vocabulary list, one row (A/B aud, launched 2026-11-26: pages a reader views +20 %).
     var audLv = (location.pathname.match(/^\/(?:zh\/)?(n[1-5])-/) || [])[1];
     if (audLv) {
