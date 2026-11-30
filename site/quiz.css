@@ -531,6 +531,7 @@ body.quiz-busy .quiz-about { display: none; }
 .q-rush-b { display: flex; gap: .5rem; flex-wrap: wrap; }
 .q-rush-b .q-btn { padding: .4em .95em; text-decoration: none; }
 @media (max-width: 600px) { .q-rush { padding: .55rem .75rem; } .q-rush-sub { display: none; } .q-rush b { font-size: .95rem; margin-bottom: .4rem; } .q-rush-b .q-btn { padding: .3em .75em; font-size: .9rem; } }
+.q-ck-tip { margin: 0 0 .5rem; font-size: .92rem; color: var(--text-muted); }
 .q-wdue { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; margin: .8rem 0 0; padding: .6rem .85rem; border: 1px solid var(--border); border-radius: var(--radius, 8px); background: var(--surface-2, transparent); font-size: .95rem; }
 .q-wdue .q-btn { padding: .35em .9em; }
 .q-podcast { margin: .9rem .2rem 0; font-size: .92rem; color: var(--text-muted); }

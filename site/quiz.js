@@ -2546,7 +2546,11 @@
     // listening-only set for later (noAudio()).
     var s = S.session, rest = s && s.ids ? s.ids.slice(s.i) : [], text = rest.some(function (id) { return Q[id] && !isCk(Q[id]); });
     var na = s && s.ids ? '<p class="q-noaudio"><button class="q-link" data-act="no-audio">' + (text ? t('现在不方便听？跳过这组的听力题', 'Can’t listen now? Skip the listening in this set') : t('现在不方便听？先存着，回头再听', 'Can’t listen now? Keep this set for later')) + '</button></p>' : '';
-    return ckPlayer(q) + '<p class="q-muted q-hint">' + t(how[0], how[1]) + t('可以重听。', ' Replay as often as you like.') + '</p>' + na;
+    // Until the reader has answered a listening question: say it needs sound (2026-12-01 —
+    // many who left a listening page without answering had landed on an audio question).
+    var firstCk = !Object.keys(S.answers).some(function (id) { return Q[id] && isCk(Q[id]) && (S.answers[id] || []).length; });
+    var tip = firstCk ? '<p class="q-ck-tip">' + t('🎧 这题要听声音，戴上耳机效果更好。', '🎧 This one needs sound — headphones help.') + '</p>' : '';
+    return tip + ckPlayer(q) + '<p class="q-muted q-hint">' + t(how[0], how[1]) + t('可以重听。', ' Replay as often as you like.') + '</p>' + na;
   }
   // "Can't listen now": the set's remaining listening questions leave it (the
   // rest goes on); a set of listening only stays saved and the reader goes home
