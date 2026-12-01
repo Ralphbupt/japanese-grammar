@@ -1,0 +1,705 @@
+[
+ {
+  "id": "n3-m3-ck-101",
+  "type": "kadai",
+  "scene": "アパートで、男の人と管理人の女の人が話しています。",
+  "question": "男の人はこのあとまず何をしますか。",
+  "lines": [
+   [
+    "M",
+    "すみません、古いソファを捨てたいんですけど、普通のごみの日に出してもいいですか。"
+   ],
+   [
+    "F",
+    "ああ、ソファは粗大ごみになるので、普通の日には出せないんですよ。"
+   ],
+   [
+    "M",
+    "そうですか。じゃあ、どうすれば……。"
+   ],
+   [
+    "F",
+    "まず市の粗大ごみのセンターに申し込んで、料金を確認してください。それから、その料金の分のシールをコンビニで買って、ソファに貼って出すんです。"
+   ],
+   [
+    "M",
+    "シールですね。じゃ、今からコンビニに行ってきます。"
+   ],
+   [
+    "F",
+    "あ、シールはソファの大きさで値段が違うから、先に申し込まないと、どれを買えばいいか分かりませんよ。"
+   ],
+   [
+    "M",
+    "あ、そうか。じゃ、センターに電話してみます。"
+   ],
+   [
+    "F",
+    "今日は日曜日だから、電話の受付はお休みなんです。インターネットからなら、日曜でも申し込めますけどね。"
+   ],
+   [
+    "M",
+    "そうなんですか。じゃ、部屋に戻ってやってみます。"
+   ]
+  ],
+  "options": [
+   "センターに電話する",
+   "インターネットで申し込む",
+   "コンビニでシールを買う",
+   "ソファを外に出す"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "在公寓里，一个男人和女管理员在说话。",
+    "question": "男人接下来首先要做什么？",
+    "lines": [
+     "不好意思，我想扔一张旧沙发，可以在普通的垃圾日拿出去吗？",
+     "啊，沙发属于大件垃圾，普通的日子不能扔。",
+     "这样啊。那该怎么办呢……",
+     "首先要向市里的大件垃圾中心申请，确认费用。然后在便利店买相应金额的贴纸，贴在沙发上再拿出去。",
+     "贴纸是吧。那我现在就去便利店。",
+     "啊，贴纸的价格按沙发大小不同，不先申请的话，就不知道该买哪一种。",
+     "啊，对哦。那我给中心打个电话。",
+     "今天是星期天，电话受理休息。不过从网上申请的话，星期天也可以。",
+     "是吗。那我回房间试试。"
+    ],
+    "options": [
+     "给中心打电话",
+     "在网上申请",
+     "在便利店买贴纸",
+     "把沙发搬到外面"
+    ]
+   },
+   "en": {
+    "scene": "In an apartment building, a man and the female building manager are talking.",
+    "question": "What will the man do first?",
+    "lines": [
+     "Excuse me, I want to throw away an old sofa. Can I put it out on a normal garbage day?",
+     "Ah, a sofa counts as oversized garbage, so it can't go out on a normal day.",
+     "I see. Then what should I do...?",
+     "First apply to the city's oversized garbage centre and check how much it costs. Then buy stickers for that amount at a convenience store, stick them on the sofa and put it out.",
+     "Stickers, right. Then I'll go to the convenience store now.",
+     "Oh, the sticker price depends on the size of the sofa, so if you don't apply first you won't know which to buy.",
+     "Ah, right. Then I'll try calling the centre.",
+     "It's Sunday today, so the phone line is closed. You can apply online even on a Sunday, though.",
+     "Really? Then I'll go back to my room and try that."
+    ],
+    "options": [
+     "Call the centre",
+     "Apply online",
+     "Buy stickers at a convenience store",
+     "Put the sofa outside"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：管理员说：「今日は日曜日だから、電話の受付はお休みなんです。インターネットからなら、日曜でも申し込めますけどね。」男的答「部屋に戻ってやってみます」。\n推理：顺序是先申请、再买贴纸、最后拿出去。男的想先去买贴纸，被告知不先申请就不知道买哪种；他又想打电话申请，可星期天电话不受理，只剩网上申请，「やってみます」指的就是这个。\n容易错：把顺序弄反，或选今天办不了的电话。",
+   "en": "Evidence: The manager says: 「今日は日曜日だから、電話の受付はお休みなんです。インターネットからなら、日曜でも申し込めますけどね。」, and he answers 「部屋に戻ってやってみます」.\nReasoning: The order is apply, then buy stickers, then put the sofa out. He wants the stickers first but can't know which to buy before applying; then he wants to phone, but the line is closed on Sundays. Only applying online is left, and 「やってみます」 refers to that.\nTrap: getting the order wrong, or choosing the phone, which isn't possible today."
+  },
+  "wrong": [
+   {
+    "zh": "今天是星期天，「電話の受付はお休み」，打不通。",
+    "en": "It's Sunday and 「電話の受付はお休み」 — he can't phone today."
+   },
+   null,
+   {
+    "zh": "不先申请就不知道要买哪种贴纸，买贴纸在申请之后。",
+    "en": "Without applying first he can't know which sticker to buy, so that comes after."
+   },
+   {
+    "zh": "把沙发拿出去是最后一步，要先申请、贴好贴纸。",
+    "en": "Putting the sofa out is the last step, after applying and attaching the stickers."
+   }
+  ],
+  "traps": [
+   "order",
+   "not-possible"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-102",
+  "type": "kadai",
+  "scene": "女の人と男の人が電話で話しています。",
+  "question": "二人は何時に駅で会いますか。",
+  "lines": [
+   [
+    "F",
+    "もしもし、土曜日のことなんだけど。山下さんの新しい家に、二時に行くって言っちゃったんだ。駅から近いの？"
+   ],
+   [
+    "M",
+    "歩いて十五分ぐらいだって。だから、駅に一時四十五分でいいんじゃない？"
+   ],
+   [
+    "F",
+    "何かお祝いを持っていきたいな。駅ビルのケーキ屋さん、おいしいって有名だよね。"
+   ],
+   [
+    "M",
+    "あそこ、土曜日はすごく並ぶよ。二十分は待つと思う。そうすると、一時二十五分か。"
+   ],
+   [
+    "F",
+    "あ、ケーキなら、うちの近くにもおいしい店があるから、午前中に買っていくよ。"
+   ],
+   [
+    "M",
+    "そう？助かる。じゃあ、ケーキの時間は考えなくていいね。"
+   ],
+   [
+    "F",
+    "うん。ただ、山下さん、駅からの道がちょっと分かりにくいって言ってたでしょう。迷うかもしれないから、十五分早く会っておかない？"
+   ],
+   [
+    "M",
+    "そうだね。じゃ、そうしよう。"
+   ]
+  ],
+  "options": [
+   "一時十分",
+   "一時二十五分",
+   "一時三十分",
+   "一時四十五分"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "一个女人和一个男人在打电话。",
+    "question": "两个人几点在车站见面？",
+    "lines": [
+     "喂，是星期六的事。我已经跟山下说两点去他的新家了。离车站近吗？",
+     "听说走路十五分钟左右。所以一点四十五分到车站就行了吧？",
+     "我想带点贺礼过去。车站大楼里的蛋糕店，很有名，说是很好吃。",
+     "那家星期六排很长的队，我看至少要等二十分钟。那就是一点二十五分了。",
+     "啊，蛋糕的话，我家附近也有好吃的店，我上午买了带过去。",
+     "是吗？太好了。那就不用算买蛋糕的时间了。",
+     "嗯。不过山下不是说过，从车站过去的路有点不好找吗？说不定会迷路，我们早十五分钟见面吧？",
+     "好啊。那就这么定了。"
+    ],
+    "options": [
+     "一点十分",
+     "一点二十五分",
+     "一点三十分",
+     "一点四十五分"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking on the phone.",
+    "question": "What time will the two meet at the station?",
+    "lines": [
+     "Hello, it's about Saturday. I told Yamashita we'd come to his new place at two. Is it near the station?",
+     "He says it's about fifteen minutes on foot. So meeting at the station at 1:45 should be fine, right?",
+     "I'd like to take something to celebrate. The cake shop in the station building is famous for being good.",
+     "That place has a huge queue on Saturdays. I think we'd wait at least twenty minutes. That makes it 1:25.",
+     "Oh, for the cake, there's a good shop near me too, so I'll buy one in the morning and bring it.",
+     "Really? That helps. Then we don't have to count time for the cake.",
+     "Right. But Yamashita said the way from the station is a bit hard to find, didn't he? We might get lost, so shall we meet fifteen minutes earlier?",
+     "Good idea. Let's do that."
+    ],
+    "options": [
+     "1:10",
+     "1:25",
+     "1:30",
+     "1:45"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「迷うかもしれないから、十五分早く会っておかない？」男的说「そうしよう」。\n推理：两点到山下家，走路十五分钟，所以本来是一点四十五分；排队买蛋糕要多二十分钟，可蛋糕改成女的上午在家附近买，这二十分钟不用了；最后怕迷路再提前十五分钟：一点四十五分减十五分钟，是一点三十分。\n容易错：把已经取消的排队时间也算进去，或者忘了最后提前的十五分钟。",
+   "en": "Evidence: The woman says: 「迷うかもしれないから、十五分早く会っておかない？」, and he says 「そうしよう」.\nReasoning: They're due at two and the walk is fifteen minutes, so 1:45 at first. The cake queue would add twenty minutes, but she'll buy the cake near home in the morning, so that drops out. Then they move fifteen minutes earlier in case they get lost: 1:45 minus fifteen is 1:30.\nTrap: still counting the cancelled queue, or forgetting the last fifteen minutes."
+  },
+  "wrong": [
+   {
+    "zh": "这是把排队的二十分钟和提前的十五分钟都算上了，可蛋糕改成上午在别处买，不用排队。",
+    "en": "That counts both the queue and the extra fifteen minutes, but the cake is bought elsewhere in the morning, so there's no queue."
+   },
+   {
+    "zh": "这是要排队买蛋糕时的时间，后来蛋糕由女的上午去买了。",
+    "en": "That was the time with the cake queue; then she offered to buy the cake in the morning."
+   },
+   null,
+   {
+    "zh": "这是男的最初的提议，后来为了防止迷路，提前了十五分钟。",
+    "en": "That was his first idea; they then moved it fifteen minutes earlier in case they got lost."
+   }
+  ],
+  "traps": [
+   "number",
+   "someone-else"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-103",
+  "type": "kadai",
+  "scene": "クリーニング店で、女の人と店の人が話しています。",
+  "question": "女の人は、コートを取りに来るとき、何を持ってこなければなりませんか。",
+  "lines": [
+   [
+    "F",
+    "すみません、このコート、お願いします。"
+   ],
+   [
+    "M",
+    "はい。あれ、ボタンが一つないですね。"
+   ],
+   [
+    "F",
+    "あ、先週取れちゃって。つけてもらうこともできますか。"
+   ],
+   [
+    "M",
+    "ええ。ただ、同じボタンがないとつけられないんです。取れたボタンは、今お持ちですか。"
+   ],
+   [
+    "F",
+    "家に置いたままなんです。"
+   ],
+   [
+    "M",
+    "では、お受け取りのときにお持ちください。その場でおつけします。"
+   ],
+   [
+    "F",
+    "分かりました。あと、この割引券、使えますか。お金は取りに来るときに払えばいいですか。"
+   ],
+   [
+    "M",
+    "いえ、うちはお代を先にいただくことになっておりますので、今、割引券を使ってお支払いください。"
+   ],
+   [
+    "F",
+    "はい。この受取票は、なくしたら困りますよね。"
+   ],
+   [
+    "M",
+    "お名前と電話番号で確認できますから、もしなくされても大丈夫ですよ。"
+   ]
+  ],
+  "options": [
+   "取れたボタン",
+   "受取票",
+   "割引券",
+   "クリーニング代"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "在洗衣店，一个女人和店员在说话。",
+    "question": "女人来取大衣的时候，必须带什么来？",
+    "lines": [
+     "不好意思，这件大衣麻烦您了。",
+     "好的。咦，少了一颗扣子呢。",
+     "啊，上星期掉了。能顺便帮我钉上吗？",
+     "可以。不过没有同样的扣子就钉不了。掉下来的那颗，您现在带着吗？",
+     "放在家里了。",
+     "那请您取衣服的时候带过来，当场给您钉上。",
+     "好的。还有，这张优惠券能用吗？钱是取衣服的时候付就行吗？",
+     "不，我们是先收费的，请您现在用优惠券付款。",
+     "好。这张取衣单要是丢了就麻烦了吧。",
+     "用姓名和电话号码就能确认，万一丢了也没关系。"
+    ],
+    "options": [
+     "掉下来的扣子",
+     "取衣单",
+     "优惠券",
+     "洗衣费"
+    ]
+   },
+   "en": {
+    "scene": "At a dry cleaner's, a woman and the shop assistant are talking.",
+    "question": "What must the woman bring when she comes to collect the coat?",
+    "lines": [
+     "Excuse me, I'd like this coat cleaned.",
+     "Certainly. Oh, there's a button missing.",
+     "Ah, it came off last week. Could you sew it back on as well?",
+     "Yes, but we can't do it without the same button. Do you have the button that came off with you?",
+     "I left it at home.",
+     "Then please bring it when you collect the coat. We'll sew it on right there.",
+     "All right. Also, can I use this discount coupon? Should I pay when I come to collect it?",
+     "No, we take payment in advance, so please pay now, using the coupon.",
+     "OK. It would be a problem if I lost this receipt, wouldn't it?",
+     "We can check with your name and phone number, so it's fine even if you lose it."
+    ],
+    "options": [
+     "The button that came off",
+     "The receipt",
+     "The discount coupon",
+     "The cleaning fee"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：店员说：「では、お受け取りのときにお持ちください。その場でおつけします。」指的是女的放在家里的那颗扣子。\n推理：没有原来的扣子就钉不上，所以取衣服时要带来。钱和优惠券「今」就用掉了；取衣单丢了也能用姓名和电话确认，不是非带不可。\n容易错：以为钱是取衣服时付；以为取衣单一定要带。",
+   "en": "Evidence: The assistant says: 「では、お受け取りのときにお持ちください。その場でおつけします。」 — the button she left at home.\nReasoning: The button can't be sewn on without the original, so she has to bring it. The fee and coupon are dealt with 「今」, and the receipt isn't required, since her name and phone number will do.\nTrap: thinking she pays on collection, or that the receipt is a must."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "店员说「お名前と電話番号で確認できます」，取衣单丢了也行。",
+    "en": "The assistant says 「お名前と電話番号で確認できます」 — she can manage without the receipt."
+   },
+   {
+    "zh": "优惠券「今」付款时就用掉了。",
+    "en": "The coupon is used 「今」, when she pays."
+   },
+   {
+    "zh": "这家店「お代を先にいただくことになっております」，钱今天就付了。",
+    "en": "The shop says 「お代を先にいただくことになっております」 — she pays today."
+   }
+  ],
+  "traps": [
+   "done-already"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-104",
+  "type": "kadai",
+  "scene": "家で、姉と弟が話しています。",
+  "question": "弟はこのあと何をしますか。",
+  "lines": [
+   [
+    "F",
+    "日曜日、お母さんの誕生日だよね。ケーキは、きのう駅前の店に頼んでおいたから。"
+   ],
+   [
+    "M",
+    "ありがとう。じゃあ、ぼくは花でも買ってこようか。"
+   ],
+   [
+    "F",
+    "花はお父さんが会社の帰りに買ってくるって。"
+   ],
+   [
+    "M",
+    "そっか。レストランは？どこか予約する？"
+   ],
+   [
+    "F",
+    "お母さん、外で食べるより、家でゆっくりしたいって言ってたよ。だから、二人で何か作らない？"
+   ],
+   [
+    "M",
+    "いいね。じゃあ、今から材料を買いに行こうか。"
+   ],
+   [
+    "F",
+    "材料は前の日でいいよ。今買っても悪くなっちゃうし。あとね、カードも作りたいんだ。お母さんの若いころの写真を貼ろうと思って。"
+   ],
+   [
+    "M",
+    "それなら、古いアルバムがぼくの部屋の押し入れにあるよ。探しておく。"
+   ],
+   [
+    "F",
+    "ほんと？じゃあ、お願い。"
+   ]
+  ],
+  "options": [
+   "花を買いに行く",
+   "料理の材料を買う",
+   "ケーキを予約する",
+   "昔の写真を探す"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "在家里，姐姐和弟弟在说话。",
+    "question": "弟弟接下来要做什么？",
+    "lines": [
+     "星期天是妈妈的生日吧。蛋糕我昨天已经在车站前的店订好了。",
+     "谢谢。那我去买点花吧？",
+     "花说是爸爸下班回来的路上买。",
+     "这样啊。餐厅呢？要订个地方吗？",
+     "妈妈说比起在外面吃，更想在家里好好歇着。所以我们俩做点什么吧？",
+     "好啊。那现在去买材料吧？",
+     "材料前一天买就行。现在买了会坏的。还有啊，我还想做张卡片，打算贴上妈妈年轻时的照片。",
+     "那样的话，旧相册在我房间的壁橱里。我去找找。",
+     "真的？那拜托了。"
+    ],
+    "options": [
+     "去买花",
+     "买做菜的材料",
+     "预订蛋糕",
+     "找以前的照片"
+    ]
+   },
+   "en": {
+    "scene": "At home, an older sister and her younger brother are talking.",
+    "question": "What will the brother do now?",
+    "lines": [
+     "Sunday's Mum's birthday, right? I ordered the cake at the shop by the station yesterday.",
+     "Thanks. Then shall I go and buy some flowers?",
+     "Dad says he'll buy flowers on his way home from work.",
+     "I see. What about a restaurant? Shall we book somewhere?",
+     "Mum said she'd rather relax at home than eat out. So shall the two of us make something?",
+     "Sounds good. Then shall we go and buy the ingredients now?",
+     "The ingredients can wait until the day before. They'd go bad if we bought them now. And I want to make a card too. I'm thinking of putting a photo of Mum when she was young on it.",
+     "In that case, the old albums are in the cupboard in my room. I'll look for one.",
+     "Really? Please do."
+    ],
+    "options": [
+     "Go and buy flowers",
+     "Buy ingredients for cooking",
+     "Order a cake",
+     "Look for old photos"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：弟弟说：「古いアルバムがぼくの部屋の押し入れにあるよ。探しておく。」姐姐答「じゃあ、お願い」。\n推理：蛋糕姐姐「きのう」已经订了；花由爸爸买；材料「前の日でいい」。剩下的是为卡片找妈妈年轻时的照片，选项里的「昔の写真」就是「若いころの写真」。\n容易错：已经有人做了的事、别人负责的事、可以以后做的事。",
+   "en": "Evidence: The brother says: 「古いアルバムがぼくの部屋の押し入れにあるよ。探しておく。」, and she says 「じゃあ、お願い」.\nReasoning: The sister ordered the cake 「きのう」; Dad is buying the flowers; the ingredients can wait 「前の日」. What's left is finding a photo of Mum when young for the card — 「昔の写真」 is 「若いころの写真」.\nTrap: a job already done, someone else's job, and a job for later."
+  },
+  "wrong": [
+   {
+    "zh": "花「お父さんが会社の帰りに買ってくる」。",
+    "en": "Dad will buy the flowers 「会社の帰りに」."
+   },
+   {
+    "zh": "姐姐说材料「前の日でいい」，现在买会坏。",
+    "en": "She says the ingredients can wait 「前の日」 — they'd go bad now."
+   },
+   {
+    "zh": "蛋糕姐姐「きのう」已经订好了。",
+    "en": "The sister ordered the cake 「きのう」."
+   },
+   null
+  ],
+  "traps": [
+   "done-already",
+   "someone-else",
+   "later"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-105",
+  "type": "kadai",
+  "scene": "旅館の玄関で、男の人と旅館の人が話しています。",
+  "question": "男の人はこのあとまず何をしますか。",
+  "lines": [
+   [
+    "F",
+    "いらっしゃいませ。お待ちしておりました。お夕食は六時と七時、どちらになさいますか。"
+   ],
+   [
+    "M",
+    "じゃあ、七時でお願いします。"
+   ],
+   [
+    "F",
+    "かしこまりました。お風呂は夕方になると込みますので、今の時間がおすすめですよ。"
+   ],
+   [
+    "M",
+    "そうですか。じゃ、部屋に荷物を置いたら、すぐ入りに行こうかな。"
+   ],
+   [
+    "F",
+    "お荷物は、私どもでお部屋にお運びしておきます。あの、お客様のお車ですが、今、玄関の前に止めていらっしゃいますよね。"
+   ],
+   [
+    "M",
+    "ええ。だめでしたか。"
+   ],
+   [
+    "F",
+    "申し訳ありません。このあと団体のバスが着くので、裏の駐車場に移していただけますか。お風呂は、そのあとでごゆっくりどうぞ。"
+   ],
+   [
+    "M",
+    "分かりました。すぐ動かします。"
+   ]
+  ],
+  "options": [
+   "お風呂に入る",
+   "夕食の時間を決める",
+   "車を移動させる",
+   "荷物を部屋に運ぶ"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "在旅馆门口，一个男人和旅馆的人在说话。",
+    "question": "男人接下来首先要做什么？",
+    "lines": [
+     "欢迎光临，恭候您多时了。晚饭您定六点还是七点？",
+     "那就七点吧。",
+     "好的。浴池到了傍晚人会多，现在这个时间最合适。",
+     "是吗。那我把行李放到房间，马上就去泡。",
+     "行李我们会帮您送到房间。那个，客人您的车，现在是停在门口吧。",
+     "是啊。不行吗？",
+     "真抱歉。等一下有团体的大巴要到，能请您挪到后面的停车场吗？浴池请您之后慢慢享用。",
+     "知道了。我马上去挪。"
+    ],
+    "options": [
+     "泡澡",
+     "定晚饭的时间",
+     "挪车",
+     "把行李搬到房间"
+    ]
+   },
+   "en": {
+    "scene": "At the entrance of a Japanese inn, a man and a member of staff are talking.",
+    "question": "What will the man do first?",
+    "lines": [
+     "Welcome. We've been expecting you. Would you like dinner at six or seven?",
+     "Seven, please.",
+     "Certainly. The bath gets crowded in the evening, so now is a good time.",
+     "I see. Then once I've put my bags in the room, I'll go straight in.",
+     "We'll take your bags up to the room for you. Um, about your car — it's parked in front of the entrance now, isn't it?",
+     "Yes. Is that a problem?",
+     "I'm sorry. A group bus is arriving shortly, so could you move it to the car park at the back? Please enjoy the bath after that.",
+     "All right. I'll move it right away."
+    ],
+    "options": [
+     "Take a bath",
+     "Decide the dinner time",
+     "Move the car",
+     "Carry the bags to the room"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：旅馆的人说：「裏の駐車場に移していただけますか。お風呂は、そのあとでごゆっくりどうぞ。」男的答「すぐ動かします」。\n推理：晚饭时间开头已经定了「七時」；行李由旅馆的人「お運びしておきます」；男的本想马上去泡澡，但对方请他先挪车，泡澡排在「そのあと」。「動かす」＝「移動させる」。\n容易错：选男的原来想先做的泡澡。",
+   "en": "Evidence: The staff member says: 「裏の駐車場に移していただけますか。お風呂は、そのあとでごゆっくりどうぞ。」, and he answers 「すぐ動かします」.\nReasoning: Dinner was already set for 「七時」; the staff will carry the bags (「お運びしておきます」). He meant to take a bath straight away, but he's asked to move the car first, and the bath comes 「そのあと」. 「動かす」 = 「移動させる」.\nTrap: the bath, which was his first plan."
+  },
+  "wrong": [
+   {
+    "zh": "泡澡是挪完车「そのあと」的事。",
+    "en": "The bath comes 「そのあと」, after moving the car."
+   },
+   {
+    "zh": "晚饭时间一开始就定成「七時」了。",
+    "en": "Dinner was already set at 「七時」."
+   },
+   null,
+   {
+    "zh": "行李由旅馆的人「お部屋にお運びしておきます」。",
+    "en": "The staff will take the bags up: 「お部屋にお運びしておきます」."
+   }
+  ],
+  "traps": [
+   "done-already",
+   "someone-else",
+   "order"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-106",
+  "type": "kadai",
+  "scene": "会社で、女の人と男の人が話しています。",
+  "question": "男の人は会議室に何を持っていきますか。",
+  "lines": [
+   [
+    "F",
+    "森さん、午後の会議の準備、お願いできる？"
+   ],
+   [
+    "M",
+    "はい。資料、人数分コピーしておきましょうか。"
+   ],
+   [
+    "F",
+    "今日は画面に映して説明するから、紙はいらないの。"
+   ],
+   [
+    "M",
+    "じゃあ、倉庫からプロジェクターを出してきます。"
+   ],
+   [
+    "F",
+    "第二会議室には天井についてるのがあるから、大丈夫。ただ、あそこのコンセント、机から遠いんだよね。パソコンのコードが届かないと思う。"
+   ],
+   [
+    "M",
+    "あ、それなら、延長コードがいりますね。"
+   ],
+   [
+    "F",
+    "そうそう。お願い。"
+   ],
+   [
+    "M",
+    "あと、お茶はどうしますか。"
+   ],
+   [
+    "F",
+    "今日は社内の人だけだから、それぞれ自分の飲み物を持ってくると思う。"
+   ]
+  ],
+  "options": [
+   "延長コード",
+   "資料のコピー",
+   "プロジェクター",
+   "お茶"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "在公司，一个女人和一个男人在说话。",
+    "question": "男人要把什么拿到会议室去？",
+    "lines": [
+     "森，下午开会的准备工作，能拜托你吗？",
+     "好的。资料要按人数复印好吗？",
+     "今天是投到屏幕上讲，不需要纸。",
+     "那我去仓库把投影仪拿出来。",
+     "第二会议室天花板上装着一台，不用了。不过那里的插座离桌子很远，电脑的线我看够不着。",
+     "啊，那就需要接线板了。",
+     "对对，拜托了。",
+     "还有，茶怎么办？",
+     "今天只有公司内部的人，我想大家会各自带饮料来。"
+    ],
+    "options": [
+     "接线板",
+     "资料的复印件",
+     "投影仪",
+     "茶"
+    ]
+   },
+   "en": {
+    "scene": "At a company, a woman and a man are talking.",
+    "question": "What will the man take to the meeting room?",
+    "lines": [
+     "Mr Mori, could you get things ready for this afternoon's meeting?",
+     "Sure. Shall I make copies of the handouts for everyone?",
+     "Today I'm presenting on the screen, so we don't need paper.",
+     "Then I'll get the projector out of the storeroom.",
+     "Meeting room two has one fixed to the ceiling, so that's fine. But the socket there is a long way from the table. I don't think the laptop cable will reach.",
+     "Ah, then we need an extension cord.",
+     "Exactly. Please.",
+     "And what about tea?",
+     "It's only people from the company today, so I think everyone will bring their own drinks."
+    ],
+    "options": [
+     "An extension cord",
+     "Copies of the handouts",
+     "A projector",
+     "Tea"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「あそこのコンセント、机から遠いんだよね。パソコンのコードが届かないと思う。」男的说「延長コードがいりますね」，女的答「そうそう。お願い」。\n推理：资料投到屏幕上，「紙はいらない」；投影仪会议室「天井についてる」；茶各自带。只有插座太远这个问题需要他带东西去解决。\n容易错：选会议室里已经有的投影仪，或者不需要的复印件。",
+   "en": "Evidence: The woman says: 「あそこのコンセント、机から遠いんだよね。パソコンのコードが届かないと思う。」 He says 「延長コードがいりますね」, and she answers 「そうそう。お願い」.\nReasoning: The handouts will be on screen, so 「紙はいらない」; the room has a projector 「天井についてる」; people bring their own drinks. Only the far-off socket needs him to bring something.\nTrap: the projector the room already has, or copies nobody needs."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "今天投到屏幕上讲，「紙はいらない」。",
+    "en": "It's shown on screen today: 「紙はいらない」."
+   },
+   {
+    "zh": "第二会议室「天井についてるのがある」，不用拿。",
+    "en": "Meeting room two has one 「天井についてる」 — no need to bring it."
+   },
+   {
+    "zh": "只有公司内部的人，大家「それぞれ自分の飲み物を持ってくる」。",
+    "en": "Only staff are coming, and they'll 「それぞれ自分の飲み物を持ってくる」."
+   }
+  ],
+  "traps": [
+   "done-already",
+   "condition-conflict"
+  ]
+ }
+]

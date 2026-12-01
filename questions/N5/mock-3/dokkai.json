@@ -1,0 +1,379 @@
+[
+  {
+    "id": "n5-m3-p1",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "チャンさんは 「わたしの すきな 店」の さくぶんを 書きました。",
+    "passage": "わたしの アパートの ちかくに、小さい きっさてんが あります。店の 人は おじいさん 一人だけです。\nわたしは 毎週 日曜日の あさ、この 店へ 行きます。いつも まどの ちかくの テーブルで コーヒーを 飲みます。[[1]]、新聞を 読みます。店の 中は とても しずかで、ゆっくり できます。\n先月、わたしは かぜを ひいて、二週間 店へ [[2]]。げんきに なって、また 店へ 行った 日、おじいさんは わたしの かおを 見て、「ああ、よかった。まって いましたよ」[[3]] 言いました。わたしは とても うれしかったです。\n来年の 三月、わたしは 国へ かえります。かえる 前に、おじいさんと いっしょに しゃしんを [[4]]。",
+    "kj": "私のアパートの近くに、小さい喫茶店があります。店の人はおじいさん一人だけです。\n私は毎週日曜日の朝、この店へ行きます。いつも窓の近くのテーブルでコーヒーを飲みます。それから、新聞を読みます。店の中はとても静かで、ゆっくりできます。\n先月、私は風邪をひいて、二週間店へ行きませんでした。元気になって、また店へ行った日、おじいさんは私の顔を見て、「ああ、よかった。待っていましたよ」と言いました。私はとてもうれしかったです。\n来年の三月、私は国へ帰ります。帰る前に、おじいさんと一緒に写真を撮りたいです。",
+    "tr": {
+      "zh": "我住的公寓附近有一家小咖啡馆。店里只有一位老爷爷。\n我每个星期天早上都去这家店。总是在靠窗的桌子边喝咖啡。然后看报纸。店里非常安静，可以放松地待着。\n上个月我感冒了，两个星期没去店里。病好了以后再去的那天，老爷爷看到我的脸说：“啊，太好了。我一直在等你呢。”我非常高兴。\n明年三月我要回国。回国之前，我想和老爷爷一起拍张照片。",
+      "en": "Near my apartment there is a small coffee shop. The only person working there is an old man.\nI go to the shop every Sunday morning. I always drink coffee at a table by the window. Then I read the newspaper. It's very quiet inside, so I can relax.\nLast month I caught a cold and didn't go to the shop for two weeks. The day I went back after getting better, the old man saw my face and said, “Ah, good. I was waiting for you.” I was very happy.\nNext March I'm going back to my country. Before I go, I want to take a photo together with him."
+    },
+    "questions": [
+      {
+        "options": [
+          "それから",
+          "でも",
+          "だから",
+          "では"
+        ],
+        "okj": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前一句「コーヒーを 飲みます」，后一句「新聞を 読みます」，是两个先后做的动作，没有转折也没有因果。\n规则：「それから」＝然后、接着，按顺序叙述下一件事。",
+          "en": "Clue: 「コーヒーを 飲みます」 and then 「新聞を 読みます」 — two actions one after the other, with no contrast or cause.\nRule: 「それから」 = and then, after that — it adds the next thing in order."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「でも」表示转折，前后两件事并不相反。",
+            "en": "「でも」 marks a contrast, but the two actions don't contrast."
+          },
+          {
+            "zh": "「だから」表示因果，喝咖啡不是看报纸的原因。",
+            "en": "「だから」 gives a reason, but drinking coffee isn't why the writer reads the paper."
+          },
+          {
+            "zh": "「では」用于转换话题或得出结论，不用来接着叙述下一个动作。",
+            "en": "「では」 switches topic or draws a conclusion; it doesn't add the next action."
+          }
+        ]
+      },
+      {
+        "options": [
+          "行って いません",
+          "行きません",
+          "行きませんでした",
+          "行きませんか"
+        ],
+        "okj": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "线索：开头是「先月」，后面又说「げんきに なって、また 店へ 行った 日」，说明这段时间已经结束了。\n规则：讲过去一段时间里没做的事，用过去否定「〜ませんでした」。\n容易错：「行って いません」是“到现在还没去”，可后面写着病好后又去了。",
+          "en": "Clue: It starts with 「先月」, and the next sentence says 「げんきに なって、また 店へ 行った 日」 — that period is over.\nRule: Something you didn't do during a past period takes the past negative 「〜ませんでした」.\nTrap: 「行って いません」 means \"still haven't gone\", but the text says the writer went back after getting well."
+        },
+        "wrong": [
+          {
+            "zh": "「行って いません」表示到现在还没去，可后面说病好后又去了店里。",
+            "en": "「行って いません」 means \"haven't gone up to now\", but the writer did go back after recovering."
+          },
+          {
+            "zh": "「行きません」是现在/习惯的否定，和「先月」的过去时间不合。",
+            "en": "「行きません」 is a present/habitual negative; it clashes with the past 「先月」."
+          },
+          null,
+          {
+            "zh": "「行きませんか」是邀请别人（要不要去），放在叙述自己的经历里不对。",
+            "en": "「行きませんか」 is an invitation (\"won't you go?\"); it doesn't fit a story about yourself."
+          }
+        ]
+      },
+      {
+        "options": [
+          "と",
+          "に",
+          "で",
+          "が"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格前是引号里的话「ああ、よかった。まって いましたよ」，后面是「言いました」。\n规则：引用别人说的话，用「「……」と 言いました」。\n容易错：说话的人「おじいさんは」已经在前面了，引号后面不能再用「が」。",
+          "en": "Clue: Before the blank is the quoted speech 「ああ、よかった。まって いましたよ」; after it, 「言いました」.\nRule: A quotation is followed by 「と」: 「「……」と 言いました」.\nTrap: The speaker, 「おじいさんは」, is already given, so 「が」 can't follow the quote."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「に」表示对象（对谁说），不能接在引号里的话后面。",
+            "en": "「に」 marks the person spoken to; it can't follow the quoted words."
+          },
+          {
+            "zh": "「で」表示场所或手段，不能用来引用说的话。",
+            "en": "「で」 marks a place or means; it doesn't introduce a quotation."
+          },
+          {
+            "zh": "说话的人「おじいさんは」已经出现，引号里的话不是主语，不能用「が」。",
+            "en": "The speaker 「おじいさんは」 is already there; the quote isn't a subject, so 「が」 doesn't fit."
+          }
+        ]
+      },
+      {
+        "options": [
+          "とりたいです",
+          "とった ことが あります",
+          "とって いました",
+          "とりませんでした"
+        ],
+        "okj": [
+          "撮りたいです",
+          "撮った ことが あります",
+          "撮って いました",
+          "撮りませんでした"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：「来年の 三月、わたしは 国へ かえります」和「かえる 前に」，说的是将来的事，是回国前想做的事。\n规则：自己想做的事用「ます形去ます＋たいです」（「行きます」→「行きたいです」）。\n容易错：「とった ことが あります」是过去的经验，和「来年」「かえる 前に」的将来时间不合。",
+          "en": "Clue: 「来年の 三月、わたしは 国へ かえります」 and 「かえる 前に」 point to the future — something the writer wants to do before going home.\nRule: Something you want to do: verb stem + 「たいです」 (「行きます」 → 「行きたいです」).\nTrap: 「とった ことが あります」 is past experience; it doesn't fit 「来年」 and 「かえる 前に」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「〜た ことが あります」是过去的经验，可回国是明年的事。",
+            "en": "「〜た ことが あります」 is past experience, but going home is next year."
+          },
+          {
+            "zh": "「とって いました」是过去的动作，和将来的「かえる 前に」不合。",
+            "en": "「とって いました」 is a past action; it clashes with the future 「かえる 前に」."
+          },
+          {
+            "zh": "「とりませんでした」是过去否定，讲的却是明年回国前的事。",
+            "en": "「とりませんでした」 is past negative, but this is about next year, before going home."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-p2",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "リンさんの アパートの 入り口に、この かみが あります。",
+    "passage": "アパートの みなさんへ\n\n十一月 十四日（土）の 午前 十時から 午後 二時まで、どの へやも 水が 出ません。トイレも つかわないで ください。\nトイレを つかいたい 人は、アパートの となりの こうえんの トイレを つかって ください。\n二時からは いつもと おなじです。\n\nみどり アパート",
+    "kj": "アパートの皆さんへ\n\n十一月十四日（土）の午前十時から午後二時まで、どの部屋も水が出ません。トイレも使わないでください。\nトイレを使いたい人は、アパートの隣の公園のトイレを使ってください。\n二時からはいつもと同じです。\n\nみどりアパート",
+    "tr": {
+      "zh": "致公寓的各位住户：\n\n11月14日（星期六）上午十点到下午两点，所有房间都不出水。也请不要使用厕所。\n想用厕所的人，请使用公寓旁边公园的厕所。\n两点以后和平时一样。\n\n绿公寓",
+      "en": "To all residents\n\nOn Saturday, 14 November, from 10 a.m. to 2 p.m., no flat will have water. Please don't use the toilets either.\nIf you need a toilet, please use the one in the park next to the building.\nFrom two o'clock everything is back to normal.\n\nMidori Apartments"
+    },
+    "questions": [
+      {
+        "q": "十四日の 午前 十一時に、トイレへ 行きたい 人は どう しますか。",
+        "options": [
+          "となりの へやの トイレを かります。",
+          "自分の へやの トイレを つかいます。",
+          "アパートを 出て、となりの こうえんへ 行きます。",
+          "十二時まで まって、へやの トイレを つかいます。"
+        ],
+        "okj": [
+          "隣の 部屋の トイレを 借ります。",
+          "自分の 部屋の トイレを 使います。",
+          "アパートを 出て、隣の 公園へ 行きます。",
+          "十二時まで 待って、部屋の トイレを 使います。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「午前 十時から 午後 二時まで」「どの へやも 水が 出ません」；「アパートの となりの こうえんの トイレを つかって ください」\n推理：上午十一点在停水时间内，哪个房间都没水，所以要出公寓，去旁边公园的厕所。\n容易错：「となり」说的是公园在公寓旁边，不是邻居的房间。",
+          "en": "Evidence: 「午前 十時から 午後 二時まで」, 「どの へやも 水が 出ません」; 「アパートの となりの こうえんの トイレを つかって ください」\nReasoning: 11 a.m. falls inside the shut-off, and no flat has water, so you leave the building and use the toilet in the park next door.\nTrap: 「となり」 here means the park next to the building, not the neighbour's flat."
+        },
+        "wrong": [
+          {
+            "zh": "「どの へやも 水が 出ません」，邻居房间也没水；「となり」指的是公园。",
+            "en": "「どの へやも 水が 出ません」 — the neighbour has no water either; 「となり」 refers to the park."
+          },
+          {
+            "zh": "停水期间「トイレも つかわないで ください」，自己房间的厕所不能用。",
+            "en": "During the shut-off the notice says 「トイレも つかわないで ください」, so your own toilet is out."
+          },
+          null,
+          {
+            "zh": "水要到下午两点才恢复，十二点还在停水。",
+            "en": "Water comes back only at 2 p.m.; at twelve it's still off."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-p3",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "田中さんは 会社の 山下さんから メールを もらいました。",
+    "passage": "田中さん\n\nあしたの かいぎは ぜんぶで 十人です。すみませんが、あした 会社へ 来る 前に、駅の 前の コンビニで おちゃを 十本 買って きて ください。コーヒーは 会社に ありますから、いりません。\nおかしも ほしいですが、コンビニのは あまり おいしく ありません。おかしは わたしが ひるやすみに 買いに 行きます。\n\n山下",
+    "kj": "田中さん\n\n明日の会議は全部で十人です。すみませんが、明日会社へ来る前に、駅の前のコンビニでお茶を十本買ってきてください。コーヒーは会社にありますから、いりません。\nお菓子も欲しいですが、コンビニのはあまりおいしくありません。お菓子は私が昼休みに買いに行きます。\n\n山下",
+    "tr": {
+      "zh": "田中：\n\n明天的会议一共十个人。不好意思，明天来公司之前，请在车站前的便利店买十瓶茶带过来。公司里有咖啡，不用买。\n点心也想要，但便利店的不太好吃。点心我午休时去买。\n\n山下",
+      "en": "Tanaka-san —\n\nThere will be ten of us at tomorrow's meeting. Sorry to ask, but tomorrow, before you come in, could you buy ten bottles of tea at the convenience store in front of the station? We have coffee at the office, so we don't need any.\nI'd like some sweets too, but the convenience store's aren't very good. I'll go and buy the sweets myself at lunch.\n\n— Yamashita"
+    },
+    "questions": [
+      {
+        "q": "田中さんは あした 会社へ 行く 前に、何を 買いますか。",
+        "options": [
+          "おちゃと コーヒーを 買います。",
+          "おちゃだけ 買います。",
+          "おちゃと おかしを 買います。",
+          "おかしだけ 買います。"
+        ],
+        "okj": [
+          "お茶と コーヒーを 買います。",
+          "お茶だけ 買います。",
+          "お茶と お菓子を 買います。",
+          "お菓子だけ 買います。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「コンビニで おちゃを 十本 買って きて ください」；「コーヒーは 会社に ありますから、いりません」；「おかしは わたしが ひるやすみに 買いに 行きます」\n推理：拜托田中买的只有茶；咖啡公司里有，点心山下自己午休时去买。\n容易错：看到「おかしも ほしいです」就以为也要田中买，后面说了是山下自己去买。",
+          "en": "Evidence: 「コンビニで おちゃを 十本 買って きて ください」; 「コーヒーは 会社に ありますから、いりません」; 「おかしは わたしが ひるやすみに 買いに 行きます」\nReasoning: The only thing Tanaka is asked to buy is tea; there's coffee at the office, and Yamashita will buy the sweets at lunch.\nTrap: Reading 「おかしも ほしいです」 as a request to Tanaka — the next lines say Yamashita will buy them."
+        },
+        "wrong": [
+          {
+            "zh": "「コーヒーは 会社に ありますから、いりません」，不用买咖啡。",
+            "en": "「コーヒーは 会社に ありますから、いりません」 — no coffee needed."
+          },
+          null,
+          {
+            "zh": "点心是山下午休时自己去买（「わたしが ひるやすみに 買いに 行きます」）。",
+            "en": "Yamashita will buy the sweets at lunch (「わたしが ひるやすみに 買いに 行きます」)."
+          },
+          {
+            "zh": "要田中买的是茶，点心由山下买。",
+            "en": "Tanaka is asked for tea; the sweets are Yamashita's job."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-p4",
+    "type": "mid",
+    "difficulty": 2,
+    "intro": "これは 会社で はたらいて いる ロイさんが 書いた さくぶんです。",
+    "passage": "わすれもの\n\n先週の 金曜日、わたしは 会社の かえりに、電車の 中に かばんを わすれました。かばんの 中には、会社の パソコンと 日本語の 本が 入って いました。家に かえって、ばんごはんを 作る 前に、かばんが ない ことが わかりました。\nわたしは すぐ 駅へ 行って、駅の 人に 話しました。駅の 人は ほかの 駅に 電話を して、「その 電車の さいごの 駅に ありました。その 駅の わすれものの 所は よる 十時までです」と 言いました。でも、その 駅までは 電車で 一時間半 かかります。その 時、もう 九時でしたから、わたしは つぎの 日の 朝 行きました。\n土曜日の 朝、その 駅で 名前を 言いました。駅の 人は すぐ かばんを 出しました。パソコンも 本も ありました。友だちから 「日本では わすれものが よく 出て きますよ」と 聞いて いましたが、本当でした。\nでも、もう わすれたく ありません。これからは、電車を おりる 前に、すわって いた 所を よく 見ます。",
+    "kj": "忘れ物\n\n先週の金曜日、私は会社の帰りに、電車の中にかばんを忘れました。かばんの中には、会社のパソコンと日本語の本が入っていました。家に帰って、晩ご飯を作る前に、かばんがないことが分かりました。\n私はすぐ駅へ行って、駅の人に話しました。駅の人はほかの駅に電話をして、「その電車の最後の駅にありました。その駅の忘れ物の所は夜十時までです」と言いました。でも、その駅までは電車で一時間半かかります。その時、もう九時でしたから、私は次の日の朝行きました。\n土曜日の朝、その駅で名前を言いました。駅の人はすぐかばんを出しました。パソコンも本もありました。友達から「日本では忘れ物がよく出てきますよ」と聞いていましたが、本当でした。\nでも、もう忘れたくありません。これからは、電車を降りる前に、座っていた所をよく見ます。",
+    "tr": {
+      "zh": "遗忘的东西\n\n上周五，我下班回家时把包忘在了电车上。包里有公司的电脑和日语书。回到家，做晚饭之前，我才发现包不见了。\n我马上去车站，告诉了车站的工作人员。工作人员给别的车站打了电话，说：“在那趟电车的终点站找到了。那个车站的失物处开到晚上十点。”但是坐电车到那个车站要一个半小时。当时已经九点了，所以我第二天早上才去。\n星期六早上，我在那个车站报了名字，工作人员马上把包拿了出来。电脑和书都在。以前听朋友说“在日本，丢的东西经常能找回来”，果然是真的。\n不过，我再也不想忘东西了。以后下电车之前，我要好好看看自己坐过的地方。",
+      "en": "Things left behind\n\nLast Friday, on my way home from work, I left my bag on the train. Inside were my company laptop and a Japanese textbook. I only noticed the bag was missing after I got home, before making dinner.\nI went straight to the station and told a station worker. He phoned other stations and said, “It's at the last station of that train. Their lost-property office is open until 10 p.m.” But it takes an hour and a half by train to get there, and it was already nine, so I went the next morning.\nOn Saturday morning I gave my name at that station and the staff brought out the bag right away. The laptop and the book were both there. A friend had told me, “In Japan lost things often turn up,” and it was true.\nStill, I don't want to lose anything again. From now on, before I get off a train, I'll look carefully at the place where I was sitting."
+    },
+    "questions": [
+      {
+        "q": "ロイさんは いつ かばんが ない ことが わかりましたか。",
+        "difficulty": 1,
+        "options": [
+          "家に かえって、ばんごはんを 食べた 後",
+          "家に かえって、ばんごはんを 作る 前",
+          "電車を おりて、駅を 出る とき",
+          "つぎの 日の 朝、駅へ 行く とき"
+        ],
+        "okj": [
+          "家に 帰って、晩ご飯を 食べた 後",
+          "家に 帰って、晩ご飯を 作る 前",
+          "電車を 降りて、駅を 出る 時",
+          "次の 日の 朝、駅へ 行く 時"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「家に かえって、ばんごはんを 作る 前に、かばんが ない ことが わかりました」\n推理：发现包不见是在回到家以后、做晚饭之前，然后他马上回车站。\n容易错：「作る 前」和「食べた 後」只差一点，看清楚是做饭之前。",
+          "en": "Evidence: 「家に かえって、ばんごはんを 作る 前に、かばんが ない ことが わかりました」\nReasoning: He found out at home, before making dinner, and then went straight back to the station.\nTrap: 「作る 前」 (before cooking) versus 「食べた 後」 (after eating) — read the time word carefully."
+        },
+        "wrong": [
+          {
+            "zh": "文中是「ばんごはんを 作る 前に」，不是吃完饭以后。",
+            "en": "The text says 「ばんごはんを 作る 前に」 — before cooking, not after eating."
+          },
+          null,
+          {
+            "zh": "下车出站时他还没发现，是回到家才知道的。",
+            "en": "He hadn't noticed when leaving the station; he found out at home."
+          },
+          {
+            "zh": "第二天早上是去终点站取包的时候，那时他早就知道了。",
+            "en": "The next morning he went to collect the bag; he knew long before that."
+          }
+        ]
+      },
+      {
+        "q": "ロイさんは どうして 金曜日の よる、その 駅へ 行きませんでしたか。",
+        "difficulty": 3,
+        "options": [
+          "十時までに その 駅へ 行く ことが できないから",
+          "駅の 人が 「あした 来て ください」と 言ったから",
+          "その 駅は 金曜日の よるは 休みだから",
+          "電車で 一時間半も のるのが いやだったから"
+        ],
+        "okj": [
+          null,
+          "駅の 人が 「明日 来て ください」と 言ったから",
+          null,
+          "電車で 一時間半も 乗るのが 嫌だったから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「その 駅の わすれものの 所は よる 十時までです」；「その 駅までは 電車で 一時間半 かかります」；「その 時、もう 九時でしたから」\n推理：九点出发，坐一个半小时到那里已经十点半，失物处十点就关了，所以那天去不了。\n容易错：他第二天还是坐一个半小时车去了，所以不是嫌远。",
+          "en": "Evidence: 「その 駅の わすれものの 所は よる 十時までです」; 「その 駅までは 電車で 一時間半 かかります」; 「その 時、もう 九時でしたから」\nReasoning: Leaving at nine, an hour and a half on the train gets him there at 10:30 — after the office closes at ten.\nTrap: He took the same 90-minute ride the next morning, so the distance itself wasn't the problem."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "车站的人只说了失物处开到十点，没有叫他明天来。",
+            "en": "The station worker only said the office was open until ten; he didn't tell Roy to come tomorrow."
+          },
+          {
+            "zh": "车站的人说那里开到晚上十点，并不是休息。",
+            "en": "The worker said it was open until 10 p.m. that night, so it wasn't closed for the day."
+          },
+          {
+            "zh": "他星期六早上还是坐了一个半小时车去取，所以不是因为不想坐。",
+            "en": "He made the same 90-minute trip on Saturday morning, so he didn't refuse the ride."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-p5",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "リンさんは 大学生です。土曜日に じてんしゃを かりて、町を 見に 行きます。町には さかが 多いですから、でんどう じてんしゃが いいです。午前 十時から 午後 三時まで のります。お金は 千円までです。",
+    "passage": "ひかり駅 レンタサイクル\n| | 二時間 | 四時間 | 一日（9:00〜18:00） |\n| ふつうの じてんしゃ | 300円 | 500円 | 800円 |\n| でんどう じてんしゃ | 500円 | 900円 | 1,200円 |\n・学生は どれも 200円 安く なります。学生の カードを 見せて ください。\n・じてんしゃは かりた 所に かえして ください。",
+    "kj": "ひかり駅 レンタサイクル\n| | 二時間 | 四時間 | 一日（9:00〜18:00） |\n| 普通の自転車 | 300円 | 500円 | 800円 |\n| 電動自転車 | 500円 | 900円 | 1,200円 |\n・学生はどれも200円安くなります。学生のカードを見せてください。\n・自転車は借りた所に返してください。",
+    "tr": {
+      "zh": "光站 自行车出租\n普通自行车：两小时300日元，四小时500日元，一天（9:00–18:00）800日元。\n电动自行车：两小时500日元，四小时900日元，一天1,200日元。\n学生无论哪种都便宜200日元。请出示学生证。\n自行车请还到借车的地方。",
+      "en": "Hikari Station bicycle rental\nRegular bicycle: 2 hours ¥300, 4 hours ¥500, all day (9:00–18:00) ¥800.\nElectric bicycle: 2 hours ¥500, 4 hours ¥900, all day ¥1,200.\nStudents get ¥200 off any of these; please show your student card.\nPlease return the bicycle to the place where you rented it."
+    },
+    "questions": [
+      {
+        "q": "リンさんは どれを かりますか。",
+        "options": [
+          "ふつうの じてんしゃを 四時間 かります。",
+          "でんどう じてんしゃを 四時間 かります。",
+          "ふつうの じてんしゃを 一日 かります。",
+          "でんどう じてんしゃを 一日 かります。"
+        ],
+        "okj": [
+          "普通の 自転車を 四時間 借ります。",
+          "電動 自転車を 四時間 借ります。",
+          "普通の 自転車を 一日 借ります。",
+          "電動 自転車を 一日 借ります。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「でんどう じてんしゃが いいです」「午前 十時から 午後 三時まで」「リンさんは 大学生です」；「学生は どれも 200円 安く なります」\n推理：十点到三点是五个小时，四小时不够，要借一天。电动车一天1,200日元，学生便宜200日元，正好1,000日元，在「千円まで」以内。\n容易错：只看表上的1,200日元就觉得超预算，忘了学生优惠。",
+          "en": "Evidence: 「でんどう じてんしゃが いいです」, 「午前 十時から 午後 三時まで」, 「リンさんは 大学生です」; 「学生は どれも 200円 安く なります」\nReasoning: Ten to three is five hours, so four hours isn't enough — it has to be all day. An electric bike for the day is ¥1,200, minus ¥200 for students = ¥1,000, within 「千円まで」.\nTrap: Seeing ¥1,200 in the table and ruling it out, forgetting the student discount."
+        },
+        "wrong": [
+          {
+            "zh": "不是电动自行车，而且四小时也不够五个小时。",
+            "en": "It isn't electric, and four hours doesn't cover the five she needs."
+          },
+          {
+            "zh": "十点到三点要五个小时，四小时不够。",
+            "en": "Ten to three is five hours; four hours is too short."
+          },
+          {
+            "zh": "时间和钱都可以，但林同学想要电动自行车，因为城里坡多。",
+            "en": "Time and price work, but Lin wants an electric bike because the town is hilly."
+          },
+          null
+        ]
+      }
+    ]
+  }
+]

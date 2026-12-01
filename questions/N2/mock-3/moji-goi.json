@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "n2-m3-001",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "彼は大きな賞を取っても、いつも<<謙虚>>な態度を忘れない。",
+    "options": [
+      "げんきょ",
+      "けんきょう",
+      "けんこ",
+      "けんきょ"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "他即使获得了大奖，也从不忘记谦虚的态度。",
+      "en": "Even after winning a major prize, he never loses his modest attitude."
+    },
+    "why": {
+      "zh": "「謙虚」（谦虚）读「けんきょ」：「謙」读「けん」，「虚」读拗音「きょ」，不拉长。",
+      "en": "「謙虚」 (modest) is けんきょ: 「謙」 is けん and 「虚」 is the short きょ."
+    },
+    "wrong": [
+      {
+        "zh": "「謙」读清音「けん」，不读「げん」。",
+        "en": "「謙」 is the unvoiced けん, not げん."
+      },
+      {
+        "zh": "「虚」是短音「きょ」，不拉长成「きょう」。",
+        "en": "「虚」 is the short きょ, not the long きょう."
+      },
+      {
+        "zh": "「虚」读拗音「きょ」，不是「こ」。",
+        "en": "「虚」 is きょ, not こ."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-002",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "審判の<<合図>>で、選手たちがいっせいに走り出した。",
+    "options": [
+      "ごうと",
+      "あいず",
+      "ごうず",
+      "あいと"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "随着裁判的信号，选手们一齐跑了出去。",
+      "en": "At the referee's signal, the runners all set off at once."
+    },
+    "why": {
+      "zh": "「合図」（信号、暗号）读「あいず」：训读「あい」＋「図（ず）」，是固定读法。",
+      "en": "「合図」 (signal) is あいず: the kun reading あい plus 「図」 as ず — a fixed reading."
+    },
+    "wrong": [
+      {
+        "zh": "两个字都读错了：应是「あい」＋「ず」。",
+        "en": "Both kanji are misread: it is あい ＋ ず."
+      },
+      null,
+      {
+        "zh": "「合」在这里用训读「あい」，不用音读「ごう」。",
+        "en": "「合」 takes the kun reading あい here, not the on reading ごう."
+      },
+      {
+        "zh": "「図」在「合図」里读「ず」；「と」是「図書館」里的读法。",
+        "en": "「図」 is ず in 「合図」; と is its reading in 「図書館」."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-003",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "今年の家族旅行は天気に<<恵まれて>>、とても楽しかった。",
+    "options": [
+      "かこまれて",
+      "めくまれて",
+      "めぐまれて",
+      "はさまれて"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "今年的家庭旅行赶上了好天气，非常开心。",
+      "en": "We were blessed with good weather on this year's family trip, and it was great fun."
+    },
+    "why": {
+      "zh": "「恵まれる」（得天独厚、赶上好运）读「めぐまれる」，「天気に恵まれる」「才能に恵まれる」。",
+      "en": "「恵まれる」 (to be blessed with) is めぐまれる: 「天気に恵まれる」, 「才能に恵まれる」."
+    },
+    "wrong": [
+      {
+        "zh": "「かこまれる」写作「囲まれる」（被包围），汉字不同。",
+        "en": "かこまれる is 「囲まれる」 (to be surrounded), a different kanji."
+      },
+      {
+        "zh": "「めぐ」是浊音「ぐ」，不是「く」。",
+        "en": "It is the voiced ぐ (めぐ), not く."
+      },
+      null,
+      {
+        "zh": "「はさまれる」写作「挟まれる」（被夹住），汉字不同。",
+        "en": "はさまれる is 「挟まれる」 (to be caught between), a different kanji."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-004",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "会場の中では、床の<<矢印>>に従って進んでください。",
+    "options": [
+      "しいん",
+      "やいん",
+      "やしるし",
+      "やじるし"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "在会场内，请按照地上的箭头前进。",
+      "en": "Inside the venue, please follow the arrows on the floor."
+    },
+    "why": {
+      "zh": "「矢印」（箭头）是训读词：「矢（や）」＋「印（しるし）」，连读时「し」浊化成「じ」：「やじるし」。",
+      "en": "「矢印」 (arrow) is a kun-reading word: や ＋ しるし, with し voiced to じ: やじるし."
+    },
+    "wrong": [
+      {
+        "zh": "「矢」训读「や」，「し」是音读，「矢印」不用音读。",
+        "en": "「矢」 is や here; し is its on reading, which 「矢印」 doesn't use."
+      },
+      {
+        "zh": "「印」在这里用训读「しるし」，不用音读「いん」。",
+        "en": "「印」 takes the kun reading しるし here, not the on reading いん."
+      },
+      {
+        "zh": "连读时「しるし」要浊化成「じるし」。",
+        "en": "In the compound しるし becomes じるし."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-005",
+    "type": "kanji",
+    "difficulty": 3,
+    "stem": "集まったお金は、参加者全員に<<均等>>に分けられた。",
+    "options": [
+      "ぎんとう",
+      "きんどう",
+      "きんと",
+      "きんとう"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "收集来的钱被平均分给了所有参加者。",
+      "en": "The money collected was divided equally among all the participants."
+    },
+    "why": {
+      "zh": "「均等」（均等、平均）读「きんとう」：「均」读「きん」，「等」读清音「とう」。",
+      "en": "「均等」 (equal) is きんとう: 「均」 is きん and 「等」 is the unvoiced とう."
+    },
+    "wrong": [
+      {
+        "zh": "「均」读清音「きん」，不读「ぎん」。",
+        "en": "「均」 is the unvoiced きん, not ぎん."
+      },
+      {
+        "zh": "「等」在这里读清音「とう」，不浊化。",
+        "en": "「等」 stays unvoiced here: とう, not どう."
+      },
+      {
+        "zh": "「等」是长音「とう」，不能读成短音「と」。",
+        "en": "「等」 has a long vowel: とう, not と."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-006",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "この機械は操作が<<ふくざつ>>で、説明書を読まないと使えない。",
+    "options": [
+      "複維",
+      "複雑",
+      "復雑",
+      "腹雑"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "这台机器操作复杂，不看说明书就不会用。",
+      "en": "This machine is complicated to operate; you can't use it without reading the manual."
+    },
+    "why": {
+      "zh": "「ふくざつ」（复杂）写作「複雑」：「複」是衣字旁（重复、多层），「雑」是杂乱的「杂」。",
+      "en": "ふくざつ (complicated) is 「複雑」: 「複」 has the clothing radical (multiple), and 「雑」 is \"mixed\"."
+    },
+    "wrong": [
+      {
+        "zh": "「維」是「維持」的「維」，不是「雑」。",
+        "en": "「維」 is the 維 of 「維持」, not 「雑」."
+      },
+      null,
+      {
+        "zh": "「復」是双人旁，用于「回復・往復」，不是「複」。",
+        "en": "「復」, with the step radical, is used in 「回復」 and 「往復」, not here."
+      },
+      {
+        "zh": "「腹」是肚子的意思（「空腹」），不是「複」。",
+        "en": "「腹」 means belly (「空腹」), not 「複」."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-007",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "引っ越しが終わったので、友人を何人か新しい家に<<まねいた>>。",
+    "options": [
+      "超いた",
+      "召いた",
+      "招いた",
+      "紹いた"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "搬完家了，所以邀请了几个朋友到新家来。",
+      "en": "Now that the move was over, I invited a few friends to my new home."
+    },
+    "why": {
+      "zh": "「まねく」（邀请、招致）写作「招く」：提手旁加「召」，常说「客を招く」「誤解を招く」。",
+      "en": "まねく (to invite, to bring about) is 「招く」: the hand radical plus 召: 「客を招く」, 「誤解を招く」."
+    },
+    "wrong": [
+      {
+        "zh": "「超」是「超える」的「超」（超过），不是「招」。",
+        "en": "「超」 is the 超 of 「超える」 (to exceed), not 「招」."
+      },
+      {
+        "zh": "「召」单独用于「召し上がる」，没有「召く」这个写法。",
+        "en": "「召」 alone appears in 「召し上がる」; 「召く」 isn't a spelling."
+      },
+      null,
+      {
+        "zh": "「紹」只用于「紹介」，不能写「まねく」。",
+        "en": "「紹」 is used in 「紹介」; it doesn't spell まねく."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-008",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "冬は空気が<<かんそう>>しているので、火の取り扱いに注意してください。",
+    "options": [
+      "乾燥",
+      "幹燥",
+      "乾操",
+      "感燥"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "冬天空气干燥，使用火时请注意。",
+      "en": "The air is dry in winter, so please be careful with fire."
+    },
+    "why": {
+      "zh": "「かんそう」（干燥）写作「乾燥」：「乾」是「乾く」的「乾」，「燥」是火字旁。",
+      "en": "かんそう (dryness) is 「乾燥」: 「乾」 as in 「乾く」, and 「燥」 with the fire radical."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「幹」是「幹部」的「幹」（主干），不是「乾」。",
+        "en": "「幹」 is the 幹 of 「幹部」 (trunk, core), not 「乾」."
+      },
+      {
+        "zh": "「操」是提手旁，用于「操作・体操」，不是火字旁的「燥」。",
+        "en": "「操」, with the hand radical, is used in 「操作」 and 「体操」, not the fire-radical 「燥」."
+      },
+      {
+        "zh": "「感」是「感想」的「感」；空气干燥要写「乾燥」。",
+        "en": "「感」 belongs to 「感想」 (impressions); dry air is 「乾燥」."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-009",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "新商品をＳＮＳで<<せんでん>>したところ、注文が急に増えた。",
+    "options": [
+      "宜伝",
+      "宣転",
+      "専伝",
+      "宣伝"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "在社交媒体上宣传新商品之后，订单一下子增加了。",
+      "en": "After we promoted the new product on social media, orders suddenly went up."
+    },
+    "why": {
+      "zh": "「せんでん」（宣传）写作「宣伝」：「宣」是宝盖头加「亘」，「伝」是「伝える」的「伝」。",
+      "en": "せんでん (advertising) is 「宣伝」: 「宣」 is the roof radical over 亘, and 「伝」 as in 「伝える」."
+    },
+    "wrong": [
+      {
+        "zh": "「宜」（「便宜」的「宜」）和「宣」形近，但不是这个字。",
+        "en": "「宜」 (as in 「便宜」) looks like 「宣」 but is a different kanji."
+      },
+      {
+        "zh": "「転」是「転ぶ・回転」的「転」，不是「伝」。",
+        "en": "「転」 is the 転 of 「回転」, not 「伝」."
+      },
+      {
+        "zh": "「専」是「専門」的「専」，读音也是「せん」，但不是「宣」。",
+        "en": "「専」 (as in 「専門」) is also read せん, but it isn't 「宣」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-010",
+    "type": "hyouki",
+    "difficulty": 3,
+    "stem": "出張の交通費とホテル代は、すべて会社が<<ふたん>>します。",
+    "options": [
+      "負坦",
+      "負胆",
+      "付担",
+      "負担"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "出差的交通费和住宿费全部由公司负担。",
+      "en": "The company covers all travel and hotel costs for business trips."
+    },
+    "why": {
+      "zh": "「ふたん」（负担）写作「負担」：「負」是「負ける」的「負」，「担」是提手旁加「旦」（「担当」的「担」）。",
+      "en": "ふたん (bearing a cost) is 「負担」: 「負」 as in 「負ける」, and 「担」 (hand radical plus 旦) as in 「担当」."
+    },
+    "wrong": [
+      {
+        "zh": "「坦」是土字旁（平坦），不是提手旁的「担」。",
+        "en": "「坦」 has the earth radical (flat); the word needs the hand-radical 「担」."
+      },
+      {
+        "zh": "「胆」是月字旁（胆量），读「たん」但意思不同。",
+        "en": "「胆」 (courage) is read たん too, but it means something else."
+      },
+      {
+        "zh": "「付」读「ふ」，但「ふたん」的「ふ」是「負」。",
+        "en": "「付」 is also read ふ, but the ふ of ふたん is 「負」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-011",
+    "type": "gokeisei",
+    "difficulty": 2,
+    "stem": "景気が悪く、今年卒業する学生は就職（　）に苦しんでいる。",
+    "options": [
+      "害",
+      "困",
+      "苦",
+      "難"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "经济不景气，今年毕业的学生正为就业难而苦恼。",
+      "en": "With the economy weak, this year's graduates are struggling with a tough job market."
+    },
+    "why": {
+      "zh": "线索：「景気が悪く」「苦しんでいる」——工作很难找。\n词义：「〜難」（なん）接在名词后表示\"……困难、不足\"，常说「就職難」「住宅難」「食糧難」。",
+      "en": "Clue: 「景気が悪く」 and 「苦しんでいる」 — jobs are hard to find.\nMeaning: 「〜難」 (なん) after a noun means a shortage or difficulty of it: 「就職難」, 「住宅難」, 「食糧難」."
+    },
+    "wrong": [
+      {
+        "zh": "「害」构成「公害・水害」（灾害），不说「就職害」。",
+        "en": "害 makes 「公害」 and 「水害」 (damage), but not 「就職害」."
+      },
+      {
+        "zh": "「困」只构成「困難・貧困」，不作后缀，没有「就職困」。",
+        "en": "困 appears in 「困難」 and 「貧困」 but isn't a suffix; 「就職困」 isn't a word."
+      },
+      {
+        "zh": "「苦」构成「苦労・苦痛」，没有「就職苦」这个词。",
+        "en": "苦 makes 「苦労」 and 「苦痛」, but 「就職苦」 isn't a word."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-012",
+    "type": "gokeisei",
+    "difficulty": 2,
+    "stem": "来週、大切な取引（　）の社長と食事をすることになっている。",
+    "options": [
+      "主",
+      "先",
+      "元",
+      "方"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "下周我要和一个重要客户公司的社长吃饭。",
+      "en": "Next week I'm having dinner with the president of an important client company."
+    },
+    "why": {
+      "zh": "线索：「取引（　）の社長」——指做生意的对方公司。\n词义：「〜先」（さき）表示动作的对象、去处，常说「取引先」「勤務先」「連絡先」。",
+      "en": "Clue: 「取引（　）の社長」 — the company you do business with.\nMeaning: 「〜先」 (さき) marks where an action is directed: 「取引先」, 「勤務先」, 「連絡先」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜主」构成「持ち主・店主」（主人），没有「取引主」。",
+        "en": "〜主 makes 「持ち主」 and 「店主」 (owner), but not 「取引主」."
+      },
+      null,
+      {
+        "zh": "「〜元」构成「発売元・製造元」（来源方），没有「取引元」。",
+        "en": "〜元 makes 「発売元」 and 「製造元」 (the source), but not 「取引元」."
+      },
+      {
+        "zh": "「〜方」构成「やり方・味方」等，没有「取引方」。",
+        "en": "〜方 appears in 「やり方」 and 「味方」, but 「取引方」 isn't a word."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-013",
+    "type": "gokeisei",
+    "difficulty": 1,
+    "stem": "毎年春になると花粉（　）で、くしゃみと鼻水が止まらない。",
+    "options": [
+      "炎",
+      "病",
+      "症",
+      "害"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "每年一到春天，我就因为花粉症喷嚏鼻涕不停。",
+      "en": "Every spring my hay fever starts and I can't stop sneezing and sniffling."
+    },
+    "why": {
+      "zh": "线索：「くしゃみと鼻水が止まらない」——一种病症。\n词义：「〜症」（しょう）表示某种病症，常说「花粉症」「熱中症」「不眠症」。",
+      "en": "Clue: 「くしゃみと鼻水が止まらない」 — a medical condition.\nMeaning: 「〜症」 (しょう) names a condition: 「花粉症」, 「熱中症」, 「不眠症」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜炎」表示炎症（「胃炎・肺炎」），没有「花粉炎」。",
+        "en": "〜炎 means inflammation (「胃炎」, 「肺炎」); 「花粉炎」 isn't a word."
+      },
+      {
+        "zh": "「〜病」构成「心臓病・糖尿病」，但没有「花粉病」。",
+        "en": "〜病 makes 「心臓病」 and 「糖尿病」, but 「花粉病」 isn't a word."
+      },
+      null,
+      {
+        "zh": "「〜害」表示灾害（「水害・公害」），过敏不说「花粉害」。",
+        "en": "〜害 is damage (「水害」, 「公害」); an allergy isn't 「花粉害」."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-016",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "家のリフォームを頼む前に、三つの業者から（　）を取って比べた。",
+    "options": [
+      "見積もり",
+      "見出し",
+      "見通し",
+      "見込み"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "在委托房屋装修之前，我找了三家公司报价进行比较。",
+      "en": "Before ordering the renovation, I got quotes from three firms and compared them."
+    },
+    "why": {
+      "zh": "线索：「業者から（　）を取って比べた」——比较的是各家给出的价格。\n词义：「見積もり」（みつもり）＝报价、估价，常说「見積もりを取る」「見積書」。\n辨析：「見込み」是对将来的预计（「完成の見込み」），不是商家开的价格。",
+      "en": "Clue: 「業者から（　）を取って比べた」 — what you compare is each firm's price.\nMeaning: 「見積もり」 (みつもり) is a quote or estimate: 「見積もりを取る」, 「見積書」.\nContrast: 「見込み」 is an expectation about the future (「完成の見込み」), not a price a firm gives you."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「見出し」是报纸文章的标题，与装修无关。",
+        "en": "「見出し」 is a headline; it has nothing to do with a renovation."
+      },
+      {
+        "zh": "「見通し」＝前景、展望（「今後の見通し」），不说「業者から見通しを取る」。",
+        "en": "「見通し」 is an outlook (「今後の見通し」); 「業者から見通しを取る」 isn't said."
+      },
+      {
+        "zh": "「見込み」＝预计、希望（「回復の見込み」），不能从业者那里\"取\"来比较。",
+        "en": "「見込み」 is a prospect (「回復の見込み」); you don't get one from a firm to compare."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-017",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "この商品は大変人気があるため、（　）がなくなり次第、販売を終了いたします。",
+    "options": [
+      "残高",
+      "倉庫",
+      "在庫",
+      "品質"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "这款商品非常受欢迎，库存一售完就停止销售。",
+      "en": "This item is very popular, so sales will end as soon as stock runs out."
+    },
+    "why": {
+      "zh": "线索：「なくなり次第、販売を終了」——卖完就停止，指店里存放的商品。\n词义：「在庫」（ざいこ）＝库存，常说「在庫がある／ない」「在庫切れ」。",
+      "en": "Clue: 「なくなり次第、販売を終了」 — sales stop when the goods on hand are gone.\nMeaning: 「在庫」 (ざいこ) is stock: 「在庫がある／ない」, 「在庫切れ」."
+    },
+    "wrong": [
+      {
+        "zh": "「残高」＝账户余额（「預金の残高」），说的是钱，不是商品。",
+        "en": "「残高」 is an account balance (「預金の残高」) — money, not goods."
+      },
+      {
+        "zh": "「倉庫」是仓库这个建筑，不会\"没有了\"而停止销售。",
+        "en": "「倉庫」 is the warehouse building; it doesn't \"run out\"."
+      },
+      null,
+      {
+        "zh": "「品質」＝质量，不会\"没有了\"。",
+        "en": "「品質」 is quality; it can't run out."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-018",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "何千ものピースを一つずつはめていくので、このパズルを完成させるには（　）がいる。",
+    "options": [
+      "勇気",
+      "根気",
+      "活気",
+      "景気"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "要把几千块拼图一块一块地拼上去，所以完成这幅拼图需要耐心和毅力。",
+      "en": "You fit thousands of pieces in one by one, so finishing this puzzle takes patience."
+    },
+    "why": {
+      "zh": "线索：「何千ものピースを一つずつ」——长时间重复同样的工作。\n词义：「根気」（こんき）＝耐性、毅力，常说「根気がいる」「根気よく続ける」。\n辨析：「勇気」是面对危险或困难时的胆量，拼图不需要胆量。",
+      "en": "Clue: 「何千ものピースを一つずつ」 — the same task repeated for a long time.\nMeaning: 「根気」 (こんき) is patience and persistence: 「根気がいる」, 「根気よく続ける」.\nContrast: 「勇気」 is courage in the face of danger; a puzzle doesn't need courage."
+    },
+    "wrong": [
+      {
+        "zh": "「勇気」＝勇气，用于需要胆量的事（「勇気を出す」），拼图不需要勇气。",
+        "en": "「勇気」 is courage (「勇気を出す」); a puzzle doesn't call for it."
+      },
+      null,
+      {
+        "zh": "「活気」＝（场所的）热闹、生气（「活気のある町」），不是个人的耐性。",
+        "en": "「活気」 is liveliness of a place (「活気のある町」), not personal patience."
+      },
+      {
+        "zh": "「景気」＝经济形势，与拼图无关。",
+        "en": "「景気」 is the state of the economy; it has nothing to do with a puzzle."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-019",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "新人の山田さんは手際がよく、頼まれた仕事を（　）片付けていく。",
+    "options": [
+      "てきぱき",
+      "はきはき",
+      "しみじみ",
+      "ぺらぺら"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "新人山田手脚麻利，被托付的工作都干净利落地一件件处理完。",
+      "en": "Yamada, our new hire, is efficient and gets through the work she's given quickly and neatly."
+    },
+    "why": {
+      "zh": "线索：「手際がよく」「仕事を片付けていく」——处理事情又快又有条理。\n词义：「てきぱき」＝干脆利落、麻利，常说「てきぱき（と）働く」「てきぱき片付ける」。\n辨析：「はきはき」是说话清楚、有精神（「はきはき答える」），说的是说话方式，不是做事。",
+      "en": "Clue: 「手際がよく」 and 「仕事を片付けていく」 — handling tasks quickly and in order.\nMeaning: 「てきぱき」 is brisk and efficient: 「てきぱき（と）働く」, 「てきぱき片付ける」.\nContrast: 「はきはき」 is speaking clearly and crisply (「はきはき答える」) — about speech, not work."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はきはき」形容说话清楚有精神，不修饰「片付ける」。",
+        "en": "「はきはき」 describes clear, crisp speech; it doesn't go with 「片付ける」."
+      },
+      {
+        "zh": "「しみじみ」＝深切地（「しみじみ感じる」），不形容做事快。",
+        "en": "「しみじみ」 is deeply, feelingly (「しみじみ感じる」), not quick work."
+      },
+      {
+        "zh": "「ぺらぺら」形容外语流利或说个不停，与处理工作无关。",
+        "en": "「ぺらぺら」 is speaking fluently or chattering; it has nothing to do with clearing work."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-020",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "駅で列に並んでいたら、後から来た人が前に（　）きて、腹が立った。",
+    "options": [
+      "持ち込んで",
+      "張り込んで",
+      "書き込んで",
+      "割り込んで"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "我在车站排队时，后来的人插到了前面，真让人生气。",
+      "en": "I was queuing at the station when someone who came later pushed in ahead of me, which made me angry."
+    },
+    "why": {
+      "zh": "线索：「列に並んでいたら」「後から来た人が前に」——不排队，硬插进来。\n词义：「割り込む」（わりこむ）＝插队、挤进去，常说「列に割り込む」「話に割り込む」。",
+      "en": "Clue: 「列に並んでいたら」 and 「後から来た人が前に」 — someone cutting into the line.\nMeaning: 「割り込む」 (わりこむ) is to push in or cut in: 「列に割り込む」, 「話に割り込む」."
+    },
+    "wrong": [
+      {
+        "zh": "「持ち込む」＝带进来（「飲み物を持ち込む」），需要宾语，不是插队。",
+        "en": "「持ち込む」 is to bring something in (「飲み物を持ち込む」), not to cut in."
+      },
+      {
+        "zh": "「張り込む」＝（警察等）埋伏守候，不是插队。",
+        "en": "「張り込む」 is to stake out (police), not to cut in line."
+      },
+      {
+        "zh": "「書き込む」＝写进去、填写，与排队无关。",
+        "en": "「書き込む」 is to write in or fill in; it has nothing to do with a queue."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-021",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "どんなトラブルにも落ち着いて対応する彼は、チームにとって（　）存在だ。",
+    "options": [
+      "騒がしい",
+      "そそっかしい",
+      "図々しい",
+      "頼もしい"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "无论遇到什么麻烦都能沉着应对的他，对团队来说是个可靠的存在。",
+      "en": "He stays calm whatever goes wrong, which makes him someone the team can rely on."
+    },
+    "why": {
+      "zh": "线索：「どんなトラブルにも落ち着いて対応する」——令人放心、可以依靠。\n词义：「頼もしい」（たのもしい）＝可靠、靠得住，常说「頼もしい存在」「頼もしい味方」。",
+      "en": "Clue: 「どんなトラブルにも落ち着いて対応する」 — someone you can count on.\nMeaning: 「頼もしい」 (たのもしい) is reliable, reassuring: 「頼もしい存在」, 「頼もしい味方」."
+    },
+    "wrong": [
+      {
+        "zh": "「騒がしい」＝吵闹，和「落ち着いて」矛盾。",
+        "en": "「騒がしい」 is noisy, which contradicts 「落ち着いて」."
+      },
+      {
+        "zh": "「そそっかしい」＝冒失、粗心，和沉着应对相反。",
+        "en": "「そそっかしい」 is careless and hasty, the opposite of calm handling."
+      },
+      {
+        "zh": "「図々しい」＝厚脸皮，是负面评价，与沉着应对不符。",
+        "en": "「図々しい」 is cheeky, a negative word that doesn't fit staying calm."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-022",
+    "type": "bunmyaku",
+    "difficulty": 3,
+    "stem": "スマートフォンの普及とともに、キャッシュレス決済が社会に（　）してきた。",
+    "options": [
+      "進行",
+      "充満",
+      "浸透",
+      "発散"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "随着智能手机的普及，无现金支付逐渐渗透到了社会中。",
+      "en": "As smartphones spread, cashless payment has become part of everyday life."
+    },
+    "why": {
+      "zh": "线索：「普及とともに」「社会に（　）してきた」——新习惯慢慢在社会上扎根。\n词义：「浸透」（しんとう）＝渗透、深入人心，常说「社会に浸透する」「考え方が浸透する」。\n辨析：「充満」是气体、气味充满某个空间（「煙が充満する」），不用于习惯、制度。",
+      "en": "Clue: 「普及とともに」 and 「社会に（　）してきた」 — a new habit gradually taking hold.\nMeaning: 「浸透」 (しんとう) is to permeate, to take root: 「社会に浸透する」, 「考え方が浸透する」.\nContrast: 「充満」 is gas or a smell filling a space (「煙が充満する」), not a custom or system."
+    },
+    "wrong": [
+      {
+        "zh": "「進行」＝（事情、病情）进展（「工事が進行する」），不说「社会に進行する」。",
+        "en": "「進行」 is progress of a process (「工事が進行する」); 「社会に進行する」 isn't said."
+      },
+      {
+        "zh": "「充満」用于气体、气味充满空间（「部屋に煙が充満する」），不用于支付方式。",
+        "en": "「充満」 is gas or smell filling a space (「部屋に煙が充満する」), not a payment method."
+      },
+      null,
+      {
+        "zh": "「発散」＝发泄、散发（「ストレスを発散する」），方向是向外，不合适。",
+        "en": "「発散」 is to give off or vent (「ストレスを発散する」) — outward, the wrong direction."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-023",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "弟は<<しょっちゅう>>家のかぎをなくしている。",
+    "options": [
+      "よく",
+      "また",
+      "たまに",
+      "急に"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "弟弟老是弄丢家里的钥匙。",
+      "en": "My brother is forever losing his house key."
+    },
+    "why": {
+      "zh": "线索：划线的「しょっちゅう」——经常、老是，对应「よく」。\n词义：「しょっちゅう」＝频繁地、总是（口语），常说「しょっちゅう遅刻する」；比「ときどき」频率高得多。",
+      "en": "Clue: the underlined 「しょっちゅう」 — very often — matches 「よく」.\nMeaning: 「しょっちゅう」 is all the time (casual): 「しょっちゅう遅刻する」; far more often than 「ときどき」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「また」＝又一次，只说这一次又发生，不表示经常。",
+        "en": "「また」 is again — this one more time, not habitually."
+      },
+      {
+        "zh": "「たまに」＝偶尔，和\"经常\"意思相反。",
+        "en": "「たまに」 is occasionally, the opposite of very often."
+      },
+      {
+        "zh": "「急に」＝突然，与频率无关。",
+        "en": "「急に」 is suddenly; it says nothing about frequency."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-024",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "冗談のつもりで言ったのに、彼は<<むっとした>>顔をした。",
+    "options": [
+      "悲しそうな",
+      "困った",
+      "怒った",
+      "驚いた"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "我本来是开玩笑说的，他却露出了不高兴的表情。",
+      "en": "I only meant it as a joke, but he looked annoyed."
+    },
+    "why": {
+      "zh": "线索：「冗談のつもりで言ったのに」——对方没当玩笑，不高兴了。\n词义：「むっとする」＝（因为不快）一下子生气，常说「むっとした顔」「失礼な言い方にむっとする」。",
+      "en": "Clue: 「冗談のつもりで言ったのに」 — he didn't take it as a joke and was put out.\nMeaning: 「むっとする」 is to take offence, to bristle: 「むっとした顔」, 「失礼な言い方にむっとする」."
+    },
+    "wrong": [
+      {
+        "zh": "「むっとする」是生气的表情，不是悲伤。",
+        "en": "「むっとする」 is an angry look, not a sad one."
+      },
+      {
+        "zh": "为难说「困った」，「むっとする」是生气，不是不知所措。",
+        "en": "Being at a loss is 「困った」; 「むっとする」 is anger, not confusion."
+      },
+      null,
+      {
+        "zh": "吃惊说「びっくりした」，「むっとする」是不高兴、生气。",
+        "en": "Surprise is 「びっくりした」; 「むっとする」 is being annoyed."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-025",
+    "type": "iikae",
+    "difficulty": 3,
+    "stem": "母に<<せかされて>>、朝ごはんを途中でやめて家を出た。",
+    "options": [
+      "ゆっくりするように言われて",
+      "片付けるように言われて",
+      "静かにするように言われて",
+      "早くするように言われて"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "被妈妈催着，早饭吃到一半就出了门。",
+      "en": "My mother hurried me along, so I left the house halfway through breakfast."
+    },
+    "why": {
+      "zh": "线索：「朝ごはんを途中でやめて家を出た」——被人催着快点。\n词义：「せかす」＝催促、催赶，被动「せかされる」＝被催；常说「早くしろとせかす」「時間にせかされる」。",
+      "en": "Clue: 「朝ごはんを途中でやめて家を出た」 — someone was hurrying me.\nMeaning: 「せかす」 is to rush someone; passive 「せかされる」 is to be rushed: 「早くしろとせかす」, 「時間にせかされる」."
+    },
+    "wrong": [
+      {
+        "zh": "意思正相反：被催是让人快点，不是慢慢来。",
+        "en": "The opposite: being rushed means being told to hurry, not to take your time."
+      },
+      {
+        "zh": "「せかす」只表示催快，不包含\"收拾\"的意思。",
+        "en": "「せかす」 means only to hurry someone; it doesn't mean tidying up."
+      },
+      {
+        "zh": "「せかす」是催快，不是让人安静。",
+        "en": "「せかす」 is to hurry someone, not to quiet them."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-026",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "父は<<しぶしぶ>>私の一人旅を許してくれた。",
+    "options": [
+      "何も言わずに",
+      "長い時間考えてから",
+      "うれしそうに笑って",
+      "嫌だと思いながら"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": "父亲勉勉强强地同意了我一个人去旅行。",
+      "en": "My father reluctantly agreed to let me travel alone."
+    },
+    "why": {
+      "zh": "线索：划线的「しぶしぶ」——心里不愿意，但还是答应了。\n词义：「しぶしぶ」＝勉强、不情愿地，常说「しぶしぶ承知する」「しぶしぶ引き受ける」。",
+      "en": "Clue: the underlined 「しぶしぶ」 — unwilling inside, but agreeing anyway.\nMeaning: 「しぶしぶ」 is reluctantly: 「しぶしぶ承知する」, 「しぶしぶ引き受ける」."
+    },
+    "wrong": [
+      {
+        "zh": "「しぶしぶ」说的是心情不情愿，不是一句话不说。",
+        "en": "「しぶしぶ」 is about reluctance, not saying nothing."
+      },
+      {
+        "zh": "「しぶしぶ」不表示考虑了很久，而是不情愿。",
+        "en": "「しぶしぶ」 doesn't mean after long thought; it means unwillingly."
+      },
+      {
+        "zh": "意思相反：「しぶしぶ」是不情愿，不是高兴。",
+        "en": "The opposite: 「しぶしぶ」 is unwilling, not happy."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-027",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "今朝は昨日より<<一段と>>冷え込んだ。",
+    "options": [
+      "少し",
+      "いっそう",
+      "急に",
+      "意外に"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "今天早上比昨天更冷了。",
+      "en": "This morning was even colder than yesterday."
+    },
+    "why": {
+      "zh": "线索：「昨日より」＋划线的「一段と」——程度比之前更进一步，对应「いっそう」。\n词义：「一段と」（いちだんと）＝更加、越发，常说「一段と寒くなる」「一段ときれいになった」。",
+      "en": "Clue: 「昨日より」 with the underlined 「一段と」 — a step further than before, matching 「いっそう」.\nMeaning: 「一段と」 (いちだんと) is even more, noticeably more: 「一段と寒くなる」, 「一段ときれいになった」."
+    },
+    "wrong": [
+      {
+        "zh": "「一段と」表示明显更加，不是\"稍微\"。",
+        "en": "「一段と」 is noticeably more, not a little."
+      },
+      null,
+      {
+        "zh": "「急に」＝突然，说的是变化快，不是程度更深。",
+        "en": "「急に」 is suddenly — speed of change, not degree."
+      },
+      {
+        "zh": "「意外に」＝出乎意料，「一段と」没有\"意外\"的意思。",
+        "en": "「意外に」 is unexpectedly; 「一段と」 has no sense of surprise."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-028",
+    "type": "youhou",
+    "difficulty": 3,
+    "stem": "<<加減>>",
+    "options": [
+      "駅前の新しい店は客の加減が多く、いつも込んでいる。",
+      "彼は加減な性格で、約束の時間をよく忘れる。",
+      "料理を習い始めたが、塩の加減がなかなか難しい。",
+      "駅までの加減を地図で調べて、歩いて行くことにした。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "我开始学做菜了，但盐放多少总是很难把握。",
+      "en": "I've started learning to cook, but getting the amount of salt right is hard."
+    },
+    "why": {
+      "zh": "线索：「塩の」——放盐的多少要恰到好处。\n词义：「加減」（かげん）＝程度、分寸的调节，常说「塩加減」「火加減」「湯加減」；「いい加減」是另一个词（马虎）。",
+      "en": "Clue: 「塩の」 — getting the amount of salt just right.\nMeaning: 「加減」 (かげん) is the degree of something, adjusted just right: 「塩加減」, 「火加減」, 「湯加減」; 「いい加減」 (sloppy) is a separate word."
+    },
+    "wrong": [
+      {
+        "zh": "客人多少说「客の数」，「加減が多い」不成立。",
+        "en": "The number of customers is 「客の数」; 「加減が多い」 isn't said."
+      },
+      {
+        "zh": "马虎、不靠谱要说「いい加減な」，单独的「加減な」不成立。",
+        "en": "Sloppy is 「いい加減な」; 「加減な」 on its own isn't used."
+      },
+      null,
+      {
+        "zh": "到车站有多远说「距離」，「加減」不表示距离。",
+        "en": "How far the station is, is 「距離」; 「加減」 isn't distance."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-029",
+    "type": "youhou",
+    "difficulty": 1,
+    "stem": "<<乗り越える>>",
+    "options": [
+      "寝坊して、いつも乗っているバスを乗り越えてしまった。",
+      "多くの困難を乗り越えて、ついに自分の店を開くことができた。",
+      "夕食の量が多すぎて、全部は乗り越えられなかった。",
+      "電車の中で話に夢中になって、降りる駅を乗り越えてしまった。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "克服了许多困难，终于开起了自己的店。",
+      "en": "After overcoming many difficulties, I was finally able to open my own shop."
+    },
+    "why": {
+      "zh": "线索：「多くの困難を」——克服困难。\n词义：「乗り越える」（のりこえる）＝越过；克服（困难、危机），常说「困難を乗り越える」「危機を乗り越える」。",
+      "en": "Clue: 「多くの困難を」 — getting through hardships.\nMeaning: 「乗り越える」 (のりこえる) is to climb over; to overcome (a hardship or crisis): 「困難を乗り越える」, 「危機を乗り越える」."
+    },
+    "wrong": [
+      {
+        "zh": "没赶上车说「乗り遅れて」，不是「乗り越えて」。",
+        "en": "Missing a bus is 「乗り遅れて」, not 「乗り越えて」."
+      },
+      null,
+      {
+        "zh": "吃不完说「食べきれなかった」，「乗り越える」不用于吃东西。",
+        "en": "Not finishing a meal is 「食べきれなかった」; 「乗り越える」 isn't about eating."
+      },
+      {
+        "zh": "坐过站说「乗り越して」（乗り越す），「乗り越える」没有坐过站的意思。",
+        "en": "Riding past your stop is 「乗り越して」 (乗り越す); 「乗り越える」 doesn't mean that."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-030",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<せめて>>",
+    "options": [
+      "この映画はとてもおもしろくて、せめて三回は見た。",
+      "何度も負けたが、せめて決勝で勝ったので、みんなで喜んだ。",
+      "どんなに忙しくても、せめて週に一度は実家に電話したい。",
+      "空がこんなに暗いから、午後はせめて雨が降るだろう。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": "不管多忙，至少想每周给老家打一次电话。",
+      "en": "However busy I am, I'd like to call my parents at least once a week."
+    },
+    "why": {
+      "zh": "线索：句末「電話したい」——愿望里的最低限度。\n词义：「せめて」＝至少、哪怕……也好，后面接愿望、要求（「〜たい」「〜てほしい」「〜なさい」），常说「せめて一目会いたい」。\n辨析：叙述已发生的事实时用「少なくとも」，不用「せめて」。",
+      "en": "Clue: 「電話したい」 at the end — the minimum in a wish.\nMeaning: 「せめて」 is at least, used with wishes or requests (「〜たい」「〜てほしい」「〜なさい」): 「せめて一目会いたい」.\nContrast: for a fact that already happened, use 「少なくとも」, not 「せめて」."
+    },
+    "wrong": [
+      {
+        "zh": "叙述已经发生的事实要用「少なくとも」，「せめて」只接愿望。",
+        "en": "For a past fact use 「少なくとも」; 「せめて」 only goes with wishes."
+      },
+      {
+        "zh": "终于获胜说「ついに」「やっと」，「せめて」不用于叙述结果。",
+        "en": "Finally winning is 「ついに」 or 「やっと」; 「せめて」 doesn't report a result."
+      },
+      null,
+      {
+        "zh": "推测说「たぶん」「おそらく」，「せめて」不表示推测。",
+        "en": "A guess takes 「たぶん」 or 「おそらく」; 「せめて」 doesn't express likelihood."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-031",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<盛ん>>",
+    "options": [
+      "この地方は、昔から米作りや果物作りが盛んだ。",
+      "このかばんは荷物がたくさん入って、とても盛んだ。",
+      "この服は色が盛んすぎて、会社には着ていけない。",
+      "昨日から熱が盛んで、学校を休んでいる。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": "这个地区自古以来稻米和水果种植就很兴盛。",
+      "en": "Rice and fruit growing have long thrived in this region."
+    },
+    "why": {
+      "zh": "线索：「米作りや果物作りが」——某种产业、活动兴旺。\n词义：「盛ん」（さかん）＝兴盛、活跃，常说「農業が盛んだ」「スポーツが盛んな学校」「盛んに議論する」。",
+      "en": "Clue: 「米作りや果物作りが」 — an industry or activity thriving.\nMeaning: 「盛ん」 (さかん) is thriving, active: 「農業が盛んだ」, 「スポーツが盛んな学校」, 「盛んに議論する」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "能装很多东西说「便利だ」「大きい」，「盛ん」不形容物品。",
+        "en": "A bag that holds a lot is 「便利だ」 or 「大きい」; 「盛ん」 doesn't describe objects."
+      },
+      {
+        "zh": "颜色太艳说「派手すぎて」，「盛ん」不形容颜色。",
+        "en": "Too loud a colour is 「派手すぎて」; 「盛ん」 doesn't describe colour."
+      },
+      {
+        "zh": "发烧说「熱が高い」，「盛ん」不表示体温高。",
+        "en": "A fever is 「熱が高い」; 「盛ん」 doesn't describe temperature."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-032",
+    "type": "youhou",
+    "difficulty": 2,
+    "stem": "<<からかう>>",
+    "options": [
+      "授業のあと、先生に分からないところをからかって、教えてもらった。",
+      "兄は、私が髪型を変えるたびに、似合わないと言ってからかってくる。",
+      "友達の誕生日を、みんなでケーキを用意してからかった。",
+      "子どもが道路で遊んでいて危なかったので、大声でからかった。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": "每次我换发型，哥哥都说不适合我来取笑我。",
+      "en": "Every time I change my hairstyle, my brother teases me that it doesn't suit me."
+    },
+    "why": {
+      "zh": "线索：「似合わないと言って」——拿别人开玩笑、捉弄。\n词义：「からかう」＝取笑、捉弄，常说「人をからかう」「からかわれる」。",
+      "en": "Clue: 「似合わないと言って」 — making fun of someone.\nMeaning: 「からかう」 is to tease, to make fun of: 「人をからかう」, 「からかわれる」."
+    },
+    "wrong": [
+      {
+        "zh": "向老师请教说「質問して」，「からかう」是取笑。",
+        "en": "Asking a teacher is 「質問して」; 「からかう」 is making fun."
+      },
+      null,
+      {
+        "zh": "庆祝说「祝った」，「からかう」不用于庆祝。",
+        "en": "Celebrating is 「祝った」; 「からかう」 isn't celebration."
+      },
+      {
+        "zh": "提醒、责备说「注意した」「しかった」，「からかう」是开玩笑。",
+        "en": "Warning or scolding is 「注意した」 or 「しかった」; 「からかう」 is teasing."
+      }
+    ]
+  }
+]

@@ -1,0 +1,780 @@
+[
+  {
+    "id": "n4-m3-101",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#3"
+    ],
+    "difficulty": 2,
+    "stem": "わたしが かぜで 休んだ 日、田中さんが じゅぎょうの ノートを 見せて （　）。",
+    "options": [
+      "いただきました",
+      "もらいました",
+      "あげました",
+      "くれました"
+    ],
+    "answer": 3,
+    "full": "わたしが かぜで 休んだ 日、田中さんが じゅぎょうの ノートを 見せて くれました。",
+    "kj": "私が風邪で休んだ日、田中さんが授業のノートを見せてくれました。",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "我感冒请假那天，田中给我看了课堂笔记。",
+      "en": "On the day I was off with a cold, Tanaka showed me the class notes."
+    },
+    "why": {
+      "zh": "线索：做事的人是「田中さんが」，受益的是“我”。\n规则：别人为我做某事，以做事的人为主语时用「〜て くれる」：「田中さんが 見せて くれた」；以“我”为主语时才用「〜て もらう」：「田中さんに 見せて もらった」。\n辨析：「くれる」看给的人，「もらう」看收的人；看主语后面的助词是「が」还是「に」。",
+      "en": "Clue: the doer is 「田中さんが」 and I am the one who benefits.\nRule: Someone doing something for me, with the doer as subject, is 「〜て くれる」: 「田中さんが 見せて くれた」. 「〜て もらう」 takes me as subject and the doer with 「に」: 「田中さんに 見せて もらった」.\nContrast: Check the particle after the person: 「が」 → くれる, 「に」 → もらう."
+    },
+    "wrong": [
+      {
+        "zh": "「いただく」是「もらう」的谦让说法，同样要用「田中さんに」。",
+        "en": "「いただく」 is the humble 「もらう」 and also needs 「田中さんに」."
+      },
+      {
+        "zh": "「もらう」的主语是受益的“我”，做事的人要用「田中さんに」，这里是「田中さんが」。",
+        "en": "「もらう」 needs the doer as 「田中さんに」; here it's 「田中さんが」."
+      },
+      {
+        "zh": "「あげる」是为别人做，方向反了：是田中为我做的。",
+        "en": "「あげる」 is doing something for someone else — the wrong direction; Tanaka did it for me."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-102",
+    "type": "bunpou",
+    "refs": [
+      "lesson30#5"
+    ],
+    "difficulty": 3,
+    "stem": "（くつ屋で）\n客「すみません、この くつ、（　）。」\n店の 人「はい、どうぞ。こちらの いすを 使って ください。」",
+    "options": [
+      "はいて いただけませんか",
+      "はいたら どうですか",
+      "はいて みませんか",
+      "はいて みても いいですか"
+    ],
+    "answer": 3,
+    "full": "（くつ屋で）\n客「すみません、この くつ、はいて みても いいですか。」\n店の 人「はい、どうぞ。こちらの いすを 使って ください。」",
+    "kj": "（靴屋で）\n客「すみません、この靴、履いてみてもいいですか。」\n店の人「はい、どうぞ。こちらのいすを使ってください。」",
+    "okj": [
+      "履いていただけませんか",
+      "履いたらどうですか",
+      "履いてみませんか",
+      "履いてみてもいいですか"
+    ],
+    "tr": {
+      "zh": "（在鞋店）顾客：“不好意思，这双鞋我可以试穿一下吗？”店员：“可以，请用这边的椅子。”",
+      "en": "(At a shoe shop) Customer: \"Excuse me, may I try these shoes on?\" Clerk: \"Of course. Please use this chair.\""
+    },
+    "why": {
+      "zh": "线索：说话的是客人，店员回答「はい、どうぞ」还请他用椅子，说明客人是在问自己能不能做。\n规则：「て形＋みる」＝试着做；「〜ても いいですか」＝征求许可：「はいて みても いいですか」＝可以试穿吗。\n辨析：「〜て みませんか」「〜たら どうですか」是劝对方做，「〜て いただけませんか」是请对方做——穿鞋的都成了店员。",
+      "en": "Clue: the customer is speaking, and the clerk answers 「はい、どうぞ」 and offers a chair, so the customer is asking whether they may do it themselves.\nRule: Te-form ＋ 「みる」 = try doing; 「〜ても いいですか」 asks permission: 「はいて みても いいですか」 = may I try them on?\nContrast: 「〜て みませんか」 and 「〜たら どうですか」 invite the other person to do it, and 「〜て いただけませんか」 asks them to — each makes the clerk the one wearing the shoes."
+    },
+    "wrong": [
+      {
+        "zh": "「はいて いただけませんか」是请店员穿，试鞋的应该是客人自己。",
+        "en": "「はいて いただけませんか」 asks the clerk to put them on; the customer is the one trying them."
+      },
+      {
+        "zh": "「はいたら どうですか」是建议对方穿，是店员对客人说的话。",
+        "en": "「はいたら どうですか」 suggests the listener wears them — the clerk's line, not the customer's."
+      },
+      {
+        "zh": "「はいて みませんか」是劝对方试穿，是店员对客人说的话，不是客人说的。",
+        "en": "「はいて みませんか」 invites the listener to try them on — the clerk's line to a customer, not the customer's."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-103",
+    "type": "bunpou",
+    "refs": [
+      "lesson33#9"
+    ],
+    "difficulty": 2,
+    "stem": "（会社で）\nA「山田さんは いますか。」\nB「山田さんは いま 会議（　）です。3時に おわりますよ。」",
+    "options": [
+      "中",
+      "間",
+      "ごろ",
+      "まで"
+    ],
+    "answer": 0,
+    "full": "（会社で）\nA「山田さんは いますか。」\nB「山田さんは いま 会議中です。3時に おわりますよ。」",
+    "kj": "（会社で）\nA「山田さんはいますか。」\nB「山田さんは今会議中です。3時に終わりますよ。」",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "（在公司）A：“山田在吗？” B：“山田现在正在开会，三点结束。”",
+      "en": "(At the office) A: \"Is Yamada here?\" B: \"Yamada's in a meeting right now. It finishes at three.\""
+    },
+    "why": {
+      "zh": "线索：「いま」＋「3時に おわります」，说的是正在进行中。\n规则：「名词＋中（ちゅう）」＝正在……中：「会議中」「電話中」「じゅぎょう中」。",
+      "en": "Clue: 「いま」 and 「3時に おわります」 — it's in progress.\nRule: Noun ＋ 「中（ちゅう）」 = in the middle of: 「会議中」, 「電話中」, 「じゅぎょう中」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「間（あいだ）」前面要加「の」（「会議の 間」），而且后面不能直接接「です」表示正在进行。",
+        "en": "「間」 needs 「の」 (「会議の 間」) and doesn't say \"in progress\" before 「です」."
+      },
+      {
+        "zh": "「ごろ」接在时间后面（「3時ごろ」），不能接「会議」。",
+        "en": "「ごろ」 follows a time (「3時ごろ」), not 「会議」."
+      },
+      {
+        "zh": "「会議までです」意思不通，「まで」表示到某个时间或地点为止。",
+        "en": "「会議までです」 makes no sense; 「まで」 marks an end point."
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-104",
+    "type": "bunpou",
+    "refs": [
+      "lesson22#1",
+      "lesson22#2"
+    ],
+    "difficulty": 3,
+    "stem": "A「毎朝 走って いるんですか。」\nB「ええ。けんこうの ために 何か しようと 思って、毎朝 30分 走る （　）んです。」",
+    "options": [
+      "ことにした",
+      "ことになった",
+      "ことが ある",
+      "はずだった"
+    ],
+    "answer": 0,
+    "full": "A「毎朝 走って いるんですか。」\nB「ええ。けんこうの ために 何か しようと 思って、毎朝 30分 走る ことにした んです。」",
+    "kj": "A「毎朝走っているんですか。」\nB「ええ。健康のために何かしようと思って、毎朝30分走ることにしたんです。」",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "A：“你每天早上都在跑步吗？” B：“是啊，想为健康做点什么，就决定每天早上跑30分钟。”",
+      "en": "A: \"Do you run every morning?\" B: \"Yes. I wanted to do something for my health, so I decided to run thirty minutes every morning.\""
+    },
+    "why": {
+      "zh": "线索：「何か しようと 思って」，是自己想做、自己下的决定。\n规则：自己决定做某事用「辞书形＋ことに する」；由别人或情况决定用「ことに なる」。\n辨析：「走る ことに した」＝我自己决定跑；「走る ことに なった」＝（公司、学校等）定下来要跑。",
+      "en": "Clue: 「何か しようと 思って」 — the speaker's own wish and decision.\nRule: Deciding something yourself is dictionary form ＋ 「ことに する」; 「ことに なる」 is when others or circumstances decide.\nContrast: 「走る ことに した」 = I decided to run; 「走る ことに なった」 = it was arranged that I run."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことに なった」是别人或情况决定的，和「何か しようと 思って」表示的自己的意愿不合。",
+        "en": "「ことに なった」 is decided by others or circumstances, which clashes with the speaker's own 「何か しようと 思って」."
+      },
+      {
+        "zh": "「ことが ある」是“有时会……”，和「毎朝」矛盾。",
+        "en": "「ことが ある」 means \"sometimes\", which clashes with 「毎朝」."
+      },
+      {
+        "zh": "「はずだった」是“本来应该……（但没有）”，和“现在每天都在跑”不符。",
+        "en": "「はずだった」 is \"was supposed to (but didn't)\", which contradicts running every morning now."
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-105",
+    "type": "bunpou",
+    "refs": [
+      "lesson33#2"
+    ],
+    "difficulty": 3,
+    "stem": "（会社で）\n課長「あしたの 朝 9時から 会議が あるので、9時（　） この しりょうを 10まい コピーして おいて ください。」\n田中「はい、わかりました。」",
+    "options": [
+      "あいだに",
+      "まで",
+      "から",
+      "までに"
+    ],
+    "answer": 3,
+    "full": "（会社で）\n課長「あしたの 朝 9時から 会議が あるので、9時までに この しりょうを 10まい コピーして おいて ください。」\n田中「はい、わかりました。」",
+    "kj": "（会社で）\n課長「明日の朝9時から会議があるので、9時までにこの資料を10枚コピーしておいてください。」\n田中「はい、分かりました。」",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "（在公司）科长：“明天早上9点开会，请在9点之前把这份资料复印10份准备好。”田中：“好的，知道了。”",
+      "en": "(At the office) Section chief: \"There's a meeting at 9 tomorrow morning, so please have ten copies of these papers made by 9.\" Tanaka: \"Yes, understood.\""
+    },
+    "why": {
+      "zh": "线索：9点开会要用，复印是一次就做完的事，要在9点之前做好。\n规则：「时间＋までに」＝在……之前（一次性的动作）：「9時までに コピーする」；「时间＋まで」＝一直持续到……：「9時まで 待つ」。\n辨析：「まで」后面接持续的动作（待つ、働く），「までに」后面接一次做完的动作（出す、コピーする）。",
+      "en": "Clue: the copies are for a 9 o'clock meeting — a one-off job that must be done before then.\nRule: Time ＋ 「までに」 = by (deadline for a one-off action): 「9時までに コピーする」; time ＋ 「まで」 = until (an action that lasts): 「9時まで 待つ」.\nContrast: 「まで」 goes with ongoing actions (待つ, 働く), 「までに」 with one-off ones (出す, コピーする)."
+    },
+    "wrong": [
+      {
+        "zh": "「あいだに」前面要接一段时间（「休みの あいだに」），不能直接接「9時」这样的时刻。",
+        "en": "「あいだに」 needs a stretch of time before it (「休みの あいだに」), not a point like 「9時」."
+      },
+      {
+        "zh": "「9時まで コピーする」是一直复印到9点；复印是一次做完的事，要用「までに」。",
+        "en": "「9時まで コピーする」 means keep copying until 9; a one-off job takes 「までに」."
+      },
+      {
+        "zh": "会议9点开始，9点才开始复印就来不及了；「〜て おいて」也说明要事先准备好。",
+        "en": "The meeting starts at 9, so copying from 9 is too late — and 「〜て おいて」 means having it ready beforehand."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-106",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#2"
+    ],
+    "difficulty": 3,
+    "stem": "そつぎょうの とき、わたしは 先生から きねんに じしょを （　）。",
+    "options": [
+      "いただきました",
+      "くださいました",
+      "さしあげました",
+      "くれました"
+    ],
+    "answer": 0,
+    "full": "そつぎょうの とき、わたしは 先生から きねんに じしょを いただきました。",
+    "kj": "卒業の時、私は先生から記念に辞書をいただきました。",
+    "tr": {
+      "zh": "毕业的时候，我从老师那里得到了一本词典作纪念。",
+      "en": "When I graduated, my teacher gave me a dictionary as a keepsake."
+    },
+    "why": {
+      "zh": "线索：主语是「わたしは」，给东西的人用「先生から」表示，所以“我”是接受的一方。\n规则：从长辈那里得到东西，用「もらう」的谦让说法「いただく」：「先生から いただく」。\n辨析：「くださる」的主语是给东西的长辈：「先生が くださいました」。",
+      "en": "Clue: the subject is 「わたしは」 and the giver is marked 「先生から」, so I am the receiver.\nRule: Receiving from a superior is 「いただく」, the humble form of 「もらう」: 「先生から いただく」.\nContrast: 「くださる」 takes the giver as its subject: 「先生が くださいました」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「くださる」的主语必须是给东西的人（「先生が」），这里主语是「わたしは」。",
+        "en": "「くださる」 needs the giver as its subject (「先生が」); here the subject is 「わたしは」."
+      },
+      {
+        "zh": "「さしあげる」是我给长辈东西，要用「先生に」，方向反了。",
+        "en": "「さしあげる」 is me giving to a superior, with 「先生に」 — the wrong direction."
+      },
+      {
+        "zh": "「くれる」的主语也是给东西的人，而且对老师不礼貌。",
+        "en": "「くれる」 also takes the giver as its subject, and it's too plain for a teacher."
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-107",
+    "type": "bunpou",
+    "refs": [
+      "lesson23#2"
+    ],
+    "difficulty": 2,
+    "stem": "A「田中さん、ちょっと 手伝って くれない？」\nB「ごめん。今から 出かける （　）なんだ。夜なら いいよ。」",
+    "options": [
+      "あいだ",
+      "ばかり",
+      "まま",
+      "ところ"
+    ],
+    "answer": 3,
+    "full": "A「田中さん、ちょっと 手伝って くれない？」\nB「ごめん。今から 出かける ところなんだ。夜なら いいよ。」",
+    "kj": "A「田中さん、ちょっと手伝ってくれない？」\nB「ごめん。今から出かけるところなんだ。夜ならいいよ。」",
+    "okj": [
+      "間",
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "A：“田中，能帮我一下吗？” B：“抱歉，我正要出门。晚上的话可以。”",
+      "en": "A: \"Tanaka, can you give me a hand?\" B: \"Sorry, I'm just about to go out. Tonight's fine, though.\""
+    },
+    "why": {
+      "zh": "线索：「今から」＋辞书形「出かける」，而且因为这个才没法帮忙，是马上就要出门。\n规则：「辞书形＋ところだ」＝正要……；「た形＋ところだ」＝刚……完；「ている＋ところだ」＝正在……。",
+      "en": "Clue: 「今から」 with the dictionary form 「出かける」, given as the reason B can't help — about to leave.\nRule: Dictionary form ＋ 「ところだ」 = just about to; ta-form ＋ 「ところだ」 = just did; 「ている」 ＋ 「ところだ」 = in the middle of."
+    },
+    "wrong": [
+      {
+        "zh": "「出かける あいだなんだ」不成立，「あいだ」后面要接期间里发生的事。",
+        "en": "「出かける あいだなんだ」 doesn't work; 「あいだ」 needs something happening during the period."
+      },
+      {
+        "zh": "「ばかり」要接た形表示“刚……”（「出かけた ばかり」），不能接「出かける」表示正要做。",
+        "en": "「ばかり」 takes the ta-form for \"just did\" (「出かけた ばかり」), not 「出かける」."
+      },
+      {
+        "zh": "「まま」要接た形或ない形（「出かけた まま」），而且意思是保持原状。",
+        "en": "「まま」 takes the ta- or nai-form (「出かけた まま」) and means \"as it is\"."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-108",
+    "type": "bunpou",
+    "refs": [
+      "lesson31#2"
+    ],
+    "difficulty": 3,
+    "stem": "A「その 新しい くつ、どう？」\nB「きのうから はいて いるけど、まだ かたくて 歩き（　）。」",
+    "options": [
+      "やすそうなんだ",
+      "にくそうなんだ",
+      "にくいんだ",
+      "やすいんだ"
+    ],
+    "answer": 2,
+    "full": "A「その 新しい くつ、どう？」\nB「きのうから はいて いるけど、まだ かたくて 歩きにくいんだ。」",
+    "kj": "A「その新しい靴、どう？」\nB「昨日から履いているけど、まだ硬くて歩きにくいんだ。」",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "A：“那双新鞋怎么样？”B：“从昨天开始穿了，可还是很硬，不好走。”",
+      "en": "A: \"How are those new shoes?\" B: \"I've been wearing them since yesterday, but they're still stiff and hard to walk in.\""
+    },
+    "why": {
+      "zh": "线索：「きのうから はいて いる」说明是自己穿着的感受；「けど」「まだ かたくて」说的是缺点。\n规则：「ます形词干＋にくい」＝不容易……，「ます形词干＋やすい」＝容易……：「歩きにくい」「歩きやすい」。\n辨析：「〜そうだ」是看外表推测（「歩きにくそう」＝看起来不好走），自己穿过、亲身感受到的不用「そう」。",
+      "en": "Clue: 「きのうから はいて いる」 — B is describing shoes B is wearing; 「けど」 and 「まだ かたくて」 point to a drawback.\nRule: Masu-stem ＋ 「にくい」 = hard to, masu-stem ＋ 「やすい」 = easy to: 「歩きにくい」, 「歩きやすい」.\nContrast: 「〜そうだ」 guesses from how things look (「歩きにくそう」 = look hard to walk in); you don't use it for what you feel yourself."
+    },
+    "wrong": [
+      {
+        "zh": "「歩きやすそう」意思反了（看起来好走），而且自己穿着的鞋不用「そう」。",
+        "en": "「歩きやすそう」 has the opposite meaning, and you don't use 「そう」 for shoes you're wearing yourself."
+      },
+      {
+        "zh": "意思对，但「〜そうだ」是看外表推测；B已经穿了一天，直接说感受「にくい」。",
+        "en": "Right meaning, but 「〜そうだ」 is a guess from appearance; B has worn them since yesterday and states the feeling directly."
+      },
+      null,
+      {
+        "zh": "「歩きやすい」是好走，和「けど」「まだ かたくて」的转折对不上。",
+        "en": "「歩きやすい」 means easy to walk in, which clashes with 「けど」 and 「まだ かたくて」."
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-109",
+    "type": "bunpou",
+    "refs": [
+      "lesson20#4"
+    ],
+    "difficulty": 2,
+    "stem": "（図書館で）\n学生「すみません。この 本を さがして いるんですが、いっしょに さがして （　）。」",
+    "options": [
+      "おきませんか",
+      "あげませんか",
+      "もらえませんか",
+      "しまいませんか"
+    ],
+    "answer": 2,
+    "full": "（図書館で）\n学生「すみません。この 本を さがして いるんですが、いっしょに さがして もらえませんか。」",
+    "kj": "（図書館で）\n学生「すみません。この本を探しているんですが、一緒に探してもらえませんか。」",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "（在图书馆）学生：“不好意思，我在找这本书，能帮我一起找一下吗？”",
+      "en": "(At the library) Student: \"Excuse me, I'm looking for this book. Could you help me look for it?\""
+    },
+    "why": {
+      "zh": "线索：「すみません」＋自己在找书，是在请对方帮忙。\n规则：礼貌地请别人为自己做事：「て形＋もらえませんか」「て形＋くれませんか」。",
+      "en": "Clue: 「すみません」 and the speaker is looking for a book — asking for help.\nRule: A polite request for someone to do something for you is te-form ＋ 「もらえませんか」 or 「くれませんか」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜て おきませんか」是提议事先做好，不是请求帮忙。",
+        "en": "「〜て おきませんか」 suggests doing something in advance, not asking for help."
+      },
+      {
+        "zh": "「〜て あげませんか」是提议为别人做，方向反了。",
+        "en": "「〜て あげませんか」 offers to do something for someone else — the wrong direction."
+      },
+      null,
+      {
+        "zh": "「〜て しまいませんか」表示做完或遗憾，不用来请求。",
+        "en": "「〜て しまいませんか」 is about finishing or regret, not a request."
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-110",
+    "type": "bunpou",
+    "refs": [
+      "lesson32#5"
+    ],
+    "difficulty": 2,
+    "stem": "A「この スープ、しょうがの あじ（　） しますね。」\nB「ええ、体が あたたかく なりますよ。」",
+    "options": [
+      "で",
+      "を",
+      "に",
+      "が"
+    ],
+    "answer": 3,
+    "full": "A「この スープ、しょうがの あじが しますね。」\nB「ええ、体が あたたかく なりますよ。」",
+    "kj": "A「このスープ、生姜の味がしますね。」\nB「ええ、体が温かくなりますよ。」",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "A：“这汤有生姜的味道呢。” B：“是啊，喝了身体会暖和。”",
+      "en": "A: \"This soup tastes of ginger.\" B: \"Yes, it warms you up.\""
+    },
+    "why": {
+      "zh": "线索：「あじ」＋「します」，是在说尝到的感觉。\n规则：感觉到声音、气味、味道用「名词＋が する」：「あじが する」「においが する」「音が する」。",
+      "en": "Clue: 「あじ」 ＋ 「します」 — describing what you taste.\nRule: Sensing a sound, smell or taste is noun ＋ 「が する」: 「あじが する」, 「においが する」, 「音が する」."
+    },
+    "wrong": [
+      {
+        "zh": "「で」表示手段或地点，不能和「する」组成“有……味道”。",
+        "en": "「で」 marks means or place; it can't make \"tastes of\" with 「する」."
+      },
+      {
+        "zh": "「あじを する」不成立，表示感觉时「する」前面用「が」。",
+        "en": "「あじを する」 doesn't work; the sensing 「する」 takes 「が」."
+      },
+      {
+        "zh": "「あじに する」是“决定选某种味道”，和尝到味道的意思不同。",
+        "en": "「あじに する」 would mean choosing a flavour, not tasting it."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-111",
+    "type": "bunpou",
+    "refs": [
+      "lesson30#1"
+    ],
+    "difficulty": 2,
+    "stem": "くすりを 飲んだ（　）、ねつが ぜんぜん 下がりません。",
+    "options": [
+      "のに",
+      "ので",
+      "なら",
+      "ため"
+    ],
+    "answer": 0,
+    "full": "くすりを 飲んだのに、ねつが ぜんぜん 下がりません。",
+    "kj": "薬を飲んだのに、熱が全然下がりません。",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "明明吃了药，烧却一点也不退。",
+      "en": "I took the medicine, but my fever isn't going down at all."
+    },
+    "why": {
+      "zh": "线索：吃了药，本该退烧，结果却「ぜんぜん 下がりません」，和预想的相反。\n规则：「普通形＋のに」＝明明……却……，后面是和预想相反的结果，带有意外或不满的语气：「飲んだのに 下がらない」「やくそくしたのに 来ない」。\n辨析：「ので」是顺接的原因（「くすりを 飲んだので、ねつが 下がりました」）；「のに」是逆接。",
+      "en": "Clue: After taking medicine the fever should drop, yet it 「ぜんぜん 下がりません」 — the opposite of what you'd expect.\nRule: Plain form ＋ 「のに」 = even though …: the result goes against expectation, with surprise or complaint — 「飲んだのに 下がらない」, 「やくそくしたのに 来ない」.\nContrast: 「ので」 gives a cause that leads naturally to the result (「くすりを 飲んだので、ねつが 下がりました」); 「のに」 turns against it."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ので」表示原因，可吃了药不是烧不退的原因，前后是相反的关系。",
+        "en": "「ので」 gives a reason, but taking medicine isn't why the fever stays; the two halves go against each other."
+      },
+      {
+        "zh": "「なら」是“如果……的话”，后面接建议或判断，不能接已经发生的相反结果。",
+        "en": "「なら」 is \"if that's the case\", followed by advice or a judgement — not by a result that goes against it."
+      },
+      {
+        "zh": "「ため」表示原因（因为……），和「ので」一样接不上相反的结果。",
+        "en": "「ため」 gives a cause (because of …); like 「ので」, it can't lead into the opposite result."
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-112",
+    "type": "bunpou",
+    "refs": [
+      "lesson18#1"
+    ],
+    "difficulty": 2,
+    "stem": "弟が 自分の へやを ぜんぜん かたづけないので、母は 弟に そうじを （　）。",
+    "options": [
+      "させられました",
+      "されました",
+      "しました",
+      "させました"
+    ],
+    "answer": 3,
+    "full": "弟が 自分の へやを ぜんぜん かたづけないので、母は 弟に そうじを させました。",
+    "kj": "弟が自分の部屋を全然片付けないので、母は弟に掃除をさせました。",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "弟弟完全不收拾自己的房间，所以妈妈让他打扫了。",
+      "en": "My brother never tidies his room, so my mother made him clean it."
+    },
+    "why": {
+      "zh": "线索：「母は 弟に」，妈妈是让别人做事的人，打扫的是弟弟。\n规则：让、叫某人做某事用使役形，「Aは Bに 〜を させる」：「そうじを させる」「宿題を させる」。",
+      "en": "Clue: 「母は 弟に」 — the mother makes someone act; the brother does the cleaning.\nRule: Making someone do something is the causative: 「Aは Bに 〜を させる」 — 「そうじを させる」, 「宿題を させる」."
+    },
+    "wrong": [
+      {
+        "zh": "「させられました」是使役被动（被迫做），主语应该是被迫的弟弟，不是妈妈。",
+        "en": "「させられました」 is causative-passive (being made to); its subject would be the brother, not the mother."
+      },
+      {
+        "zh": "「されました」是被动，变成妈妈被弟弟打扫了，意思不通。",
+        "en": "「されました」 is passive — the mother would be on the receiving end, which makes no sense."
+      },
+      {
+        "zh": "「しました」是妈妈自己打扫，和「弟に」对不上。",
+        "en": "「しました」 would mean the mother cleaned herself, which doesn't fit 「弟に」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-113",
+    "type": "bunpou",
+    "refs": [
+      "lesson24#7"
+    ],
+    "difficulty": 3,
+    "stem": "きのうは とても つかれて いたので、めがねを （　） おふろに 入って しまいました。レンズが 白く なって、何も 見えませんでした。",
+    "options": [
+      "かけながら",
+      "かけないで",
+      "かける 前に",
+      "かけた まま"
+    ],
+    "answer": 3,
+    "full": "きのうは とても つかれて いたので、めがねを かけた まま おふろに 入って しまいました。レンズが 白く なって、何も 見えませんでした。",
+    "kj": "昨日はとても疲れていたので、眼鏡をかけたままお風呂に入ってしまいました。レンズが白くなって、何も見えませんでした。",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "昨天太累了，戴着眼镜就进去洗澡了。镜片变得白白的，什么也看不见。",
+      "en": "I was so tired yesterday that I got into the bath with my glasses still on. The lenses went white and I couldn't see a thing."
+    },
+    "why": {
+      "zh": "线索：「レンズが 白く なって」，说明洗澡时眼镜还戴着；「〜て しまいました」表示是不小心的。\n规则：保持某个状态去做下一件事用「た形＋まま」：「かけた まま」「つけた まま」。\n辨析：「かける」是一下子就完成的动作，“戴着的状态”不能说「かけながら」，要说「かけた まま」。",
+      "en": "Clue: 「レンズが 白く なって」 shows the glasses were still on in the bath, and 「〜て しまいました」 marks it as a slip.\nRule: Doing the next thing while a state stays unchanged is ta-form ＋ 「まま」: 「かけた まま」, 「つけた まま」.\nContrast: 「かける」 happens in a moment, so the state of wearing them is not 「かけながら」 but 「かけた まま」."
+    },
+    "wrong": [
+      {
+        "zh": "「ながら」连接两个同时进行的动作；「かける」一下子就戴好了，“戴着”的状态不用「ながら」。",
+        "en": "「ながら」 links two ongoing actions; 「かける」 is over in a moment, so the state of wearing them isn't 「ながら」."
+      },
+      {
+        "zh": "不戴眼镜进去的话，镜片不会变白，和后一句矛盾。",
+        "en": "Without the glasses on, the lenses couldn't go white — it contradicts the next sentence."
+      },
+      {
+        "zh": "「かける 前に」是戴上之前就进去了，那时没戴眼镜，镜片不会变白。",
+        "en": "「かける 前に」 means going in before putting them on — then the lenses couldn't go white."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-114",
+    "type": "narabe",
+    "refs": [
+      "lesson31#4"
+    ],
+    "difficulty": 2,
+    "stem": "駅で きっぷの [_] [_] [★] [_]、駅員さんが 教えて くれました。",
+    "options": [
+      "こまって いたら",
+      "わからなくて",
+      "買い方",
+      "が"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "full": "駅で きっぷの 買い方 が わからなくて こまって いたら、駅員さんが 教えて くれました。",
+    "kj": "駅で切符の買い方が分からなくて困っていたら、駅員さんが教えてくれました。",
+    "okj": [
+      "困っていたら",
+      "分からなくて",
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "我在车站不知道怎么买票正发愁，站务员就教了我。",
+      "en": "I was stuck at the station not knowing how to buy a ticket, and a member of staff showed me."
+    },
+    "why": {
+      "zh": "线索：「きっぷの」后面要接名词，「買い方」（买法）是「ます形词干＋方」变成的名词。\n怎么排：「きっぷの 買い方」→ 后面接主语助词「が」→「わからなくて」（原因）→「こまって いたら」，最后接「駅員さんが 教えて くれました」。顺序：買い方 → が → わからなくて → こまって いたら，★ 是「わからなくて」。\n容易错：把「こまって いたら」放到「わからなくて」前面。先有“不知道”，才会“发愁”。",
+      "en": "Clue: 「きっぷの」 needs a noun after it — 「買い方」 (how to buy), made from masu-stem ＋ 「方」.\nOrder: 「きっぷの 買い方」 → the particle 「が」 → 「わからなくて」 (the reason) → 「こまって いたら」, then 「駅員さんが 教えて くれました」: 買い方 → が → わからなくて → こまって いたら. The ★ is 「わからなくて」.\nTrap: Putting 「こまって いたら」 before 「わからなくて」. Not knowing comes first, then being stuck."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-115",
+    "type": "narabe",
+    "refs": [
+      "lesson25#1"
+    ],
+    "difficulty": 1,
+    "stem": "駅の 近くに [_] [_] [★] [_] が できたそうです。",
+    "options": [
+      "名前の",
+      "という",
+      "新しい パン屋",
+      "「ハナ」"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "駅の 近くに 「ハナ」 という 名前の 新しい パン屋 が できたそうです。",
+    "kj": "駅の近くに「ハナ」という名前の新しいパン屋ができたそうです。",
+    "okj": [
+      null,
+      null,
+      "新しいパン屋",
+      null
+    ],
+    "tr": {
+      "zh": "听说车站附近开了一家叫“哈娜”的新面包店。",
+      "en": "I hear a new bakery called Hana has opened near the station."
+    },
+    "why": {
+      "zh": "线索：有名字「ハナ」，又有「という」，先想到「〜という 名前の 〜」（叫……的……）。\n怎么排：「「ハナ」＋という」，后面接「名前の」，最后是被修饰的「新しい パン屋」，后面接「が できた」。顺序：「ハナ」→ という → 名前の → 新しい パン屋，★ 是「名前の」。\n容易错：把「名前の」放在「という」前面。「という」要直接接在名字后面，「名前の」再修饰后面的「パン屋」。",
+      "en": "Clue: a name 「ハナ」 plus 「という」 points to 「〜という 名前の 〜」 (a … called …).\nOrder: 「「ハナ」 ＋ という」, then 「名前の」, then the noun it describes, 「新しい パン屋」, before 「が できた」: 「ハナ」 → という → 名前の → 新しい パン屋. The ★ is 「名前の」.\nTrap: Putting 「名前の」 before 「という」. 「という」 follows the name directly, and 「名前の」 then describes 「パン屋」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-116",
+    "type": "narabe",
+    "refs": [
+      "lesson32#8"
+    ],
+    "difficulty": 2,
+    "stem": "わたしも 姉 [★] [_] [_] [_] 働いて います。",
+    "options": [
+      "会社",
+      "で",
+      "と",
+      "同じ"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "わたしも 姉 と 同じ 会社 で 働いて います。",
+    "kj": "私も姉と同じ会社で働いています。",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "我也和姐姐在同一家公司工作。",
+      "en": "I work at the same company as my sister, too."
+    },
+    "why": {
+      "zh": "线索：看到「と」「同じ」，先想到「Aと 同じ B」（和A一样的B）。\n怎么排：「姉＋と＋同じ」修饰「会社」，「会社」后面接表示地点的「で」，再接「働いて います」。顺序：と → 同じ → 会社 → で，★ 是「と」。\n容易错：把「で」放在「会社」前面。工作的地点是「会社で」。",
+      "en": "Clue: 「と」 and 「同じ」 point to 「Aと 同じ B」 (the same B as A).\nOrder: 「姉 ＋ と ＋ 同じ」 describes 「会社」, which takes the place particle 「で」 before 「働いて います」: と → 同じ → 会社 → で. The ★ is 「と」.\nTrap: Putting 「で」 before 「会社」. The place of work is 「会社で」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n4-m3-117",
+    "type": "narabe",
+    "refs": [
+      "lesson21#2"
+    ],
+    "difficulty": 2,
+    "stem": "日本に 来て 1年 たって、やっと [_] [_] [_] [★] なりました。",
+    "options": [
+      "読める",
+      "新聞が",
+      "ように",
+      "日本語の"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "日本に 来て 1年 たって、やっと 日本語の 新聞が 読める ように なりました。",
+    "kj": "日本に来て1年たって、やっと日本語の新聞が読めるようになりました。",
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "tr": {
+      "zh": "来日本一年了，终于能看懂日语报纸了。",
+      "en": "A year after coming to Japan, I can finally read Japanese newspapers."
+    },
+    "why": {
+      "zh": "线索：句末是「なりました」，又有「ように」，先想到「〜ように なる」（变得能……）。\n怎么排：「日本語の」修饰「新聞が」，「新聞が＋読める」，后面接「ように」，再接「なりました」。顺序：日本語の → 新聞が → 読める → ように，★ 是「ように」。\n容易错：把「ように」放在「読める」前面。「ように」接在动词后面。",
+      "en": "Clue: the sentence ends in 「なりました」 and there is 「ように」 — think 「〜ように なる」 (come to be able to).\nOrder: 「日本語の」 describes 「新聞が」, then 「読める」, then 「ように」 before 「なりました」: 日本語の → 新聞が → 読める → ように. The ★ is 「ように」.\nTrap: Putting 「ように」 before 「読める」. 「ように」 follows the verb."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

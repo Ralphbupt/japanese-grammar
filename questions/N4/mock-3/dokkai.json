@@ -1,0 +1,499 @@
+[
+  {
+    "id": "n4-m3-p1",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "留学生の サラさんが 「国の 料理」に ついて 作文を 書きました。",
+    "passage": "先月、クラスの 友だちを 三人 アパートに よんで、わたしの 国の 料理を 作りました。友だちに 一度 食べて ほしいと 思って いたからです。\nでも、料理に 使う 野菜が 近くの スーパーに 売って いなくて、困りました。それで、店員さんに 聞いて みました。[[1]]、店員さんは 「それなら、この 野菜が よく にて いますよ」と 教えて くれました。\nパーティーの 日、わたしが 料理を 作って いる [[2]]、友だちが 来ました。それから みんなで いっしょに 作ったので、とても 楽しかったです。\n料理は 国の 味と 少し ちがいましたが、友だちは 「おいしい」と 言って、全部 食べて くれました。わたしは みんなを よんで [[3]]と 思いました。\nあの パーティーを [[4]]、友だちは わたしに 会うと 「また 作って」と 言います。今度は 国の 料理の 作り方を みんなに 教える つもりです。",
+    "kj": "先月、クラスの友達を三人アパートに呼んで、私の国の料理を作りました。友達に一度食べてほしいと思っていたからです。\nでも、料理に使う野菜が近くのスーパーに売っていなくて、困りました。それで、店員さんに聞いてみました。すると、店員さんは「それなら、この野菜がよく似ていますよ」と教えてくれました。\nパーティーの日、私が料理を作っているあいだに、友達が来ました。それからみんなで一緒に作ったので、とても楽しかったです。\n料理は国の味と少し違いましたが、友達は「おいしい」と言って、全部食べてくれました。私はみんなを呼んでよかったと思いました。\nあのパーティーをしてから、友達は私に会うと「また作って」と言います。今度は国の料理の作り方をみんなに教えるつもりです。",
+    "tr": {
+      "zh": "上个月，我请了班上三个朋友到我的公寓，做了我们国家的菜。因为我一直想让朋友们尝一次。\n可是，做菜要用的蔬菜附近的超市没有卖，我很为难。于是我问了店员。结果店员告诉我：“那样的话，这种菜很像。”\n聚会那天，我正在做菜的时候，朋友们来了。然后大家一起做，非常开心。\n菜和我们国家的味道有点不一样，但朋友们说“好吃”，全都吃完了。我觉得请大家来真是太好了。\n自从那次聚会以后，朋友们一见到我就说“再做一次吧”。下次我打算教大家我们国家的菜怎么做。",
+      "en": "Last month I invited three friends from my class to my flat and cooked a dish from my country. I had wanted them to try it at least once.\nBut the supermarket nearby didn't sell a vegetable the dish needs, and I didn't know what to do. So I asked a member of staff. Then the assistant told me, \"In that case, this vegetable is very similar.\"\nOn the day of the party, my friends arrived while I was cooking. After that we all cooked together, which was great fun.\nThe dish tasted a little different from the one at home, but my friends said it was delicious and ate the lot. I thought I was really glad I had invited them.\nEver since that party, whenever my friends see me they say, \"Make it again.\" Next time I plan to teach everyone how to cook my country's food."
+    },
+    "questions": [
+      {
+        "difficulty": 1,
+        "options": [
+          "それとも",
+          "すると",
+          "それでも",
+          "たとえば"
+        ],
+        "okj": [
+          null,
+          null,
+          null,
+          "例えば"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：前面「店員さんに 聞いて みました」（我问了店员），后面「店員さんは……と 教えて くれました」（店员告诉了我）。\n规则：「すると」＝于是、结果，前面做了一件事，接着发生了后面的事。\n辨析：「それでも」＝即使那样也……，前后要有相反的关系；问了以后店员回答，是自然的顺接。",
+          "en": "Clue: Before it, 「店員さんに 聞いて みました」 (I asked a member of staff); after it, 「店員さんは……と 教えて くれました」 (the assistant told me).\nRule: 「すると」 = and then, at that: one action is followed by what happened next.\nContrast: 「それでも」 = even so, which needs an unexpected turn; an assistant answering a question follows on naturally."
+        },
+        "wrong": [
+          {
+            "zh": "「それとも」是“还是”，用在问两个里选哪个的时候，不用于叙述发生的事。",
+            "en": "「それとも」 (or) offers a choice in a question; it doesn't narrate what happened next."
+          },
+          null,
+          {
+            "zh": "「それでも」表示“即使那样也……”，可问了以后店员回答，前后不相反。",
+            "en": "「それでも」 (even so) needs a contrast, but the assistant answering a question is no surprise."
+          },
+          {
+            "zh": "「たとえば」是举例，店员的回答不是“问店员”的例子。",
+            "en": "「たとえば」 introduces an example, and the assistant's answer isn't an example of asking."
+          }
+        ]
+      },
+      {
+        "difficulty": 2,
+        "options": [
+          "ために",
+          "あとで",
+          "までに",
+          "あいだに"
+        ],
+        "okj": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "线索：空格前是「料理を 作って いる」（正在做菜），后面「友だちが 来ました」，“来”是一下子发生的事。\n规则：「〜て いる あいだに」＝在……的期间里，发生了某件一次性的事。\n辨析：「あとで」要接「た」形（「作った あとで」），不能接「作って いる」。",
+          "en": "Clue: Before the blank is 「料理を 作って いる」 (was cooking); after it, 「友だちが 来ました」, a one-off event.\nRule: 「〜て いる あいだに」 = while … was going on, something happened once.\nContrast: 「あとで」 needs the た-form (「作った あとで」); it can't follow 「作って いる」."
+        },
+        "wrong": [
+          {
+            "zh": "「ために」是目的或原因，朋友来不是为了作者做菜。",
+            "en": "「ために」 gives a purpose or cause; the friends didn't come so that she would be cooking."
+          },
+          {
+            "zh": "「あとで」前面要用「た」形，「作って いる あとで」不成立。",
+            "en": "「あとで」 follows the た-form; 「作って いる あとで」 isn't Japanese."
+          },
+          {
+            "zh": "「までに」是“在……之前（完成）”，前面接时间或辞书形，不能接「作って いる」。",
+            "en": "「までに」 (by …) follows a time or dictionary form, not 「作って いる」."
+          },
+          null
+        ]
+      },
+      {
+        "difficulty": 1,
+        "options": [
+          "ほしかった",
+          "よかった",
+          "しまった",
+          "おいた"
+        ],
+        "okj": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "线索：前面朋友说「おいしい」，还「全部 食べて くれました」，作者很高兴。\n规则：「〜て よかった」＝做了……真好，对已经做的事感到庆幸。\n辨析：「〜て しまった」带有“糟了、后悔”的语气，和高兴的心情不合。",
+          "en": "Clue: The friends said 「おいしい」 and 「全部 食べて くれました」 — the writer is happy.\nRule: 「〜て よかった」 = I'm glad I did …, relief or joy about something already done.\nContrast: 「〜て しまった」 carries regret, which clashes with her happiness."
+        },
+        "wrong": [
+          {
+            "zh": "「よんで ほしかった」是“希望别人请自己”，可请客的是作者自己。",
+            "en": "「よんで ほしかった」 means she wished someone had invited her, but she was the host."
+          },
+          null,
+          {
+            "zh": "「よんで しまった」有后悔的意思，可朋友吃得很开心，作者也很高兴。",
+            "en": "「よんで しまった」 sounds regretful, yet the party went well and she was pleased."
+          },
+          {
+            "zh": "「よんで おいた」是“事先请好”，说的是准备，和“觉得……”的感想接不上。",
+            "en": "「よんで おいた」 is about inviting in advance as preparation, not a feeling she had afterwards."
+          }
+        ]
+      },
+      {
+        "difficulty": 2,
+        "options": [
+          "してから",
+          "する まえに",
+          "して おいて",
+          "する あいだ"
+        ],
+        "okj": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：「あの パーティー」是过去的一次活动，后面「会うと 『また 作って』と 言います」是聚会之后一直有的情况。\n规则：「て形＋から」＝……之后，前面的事先发生，后面的事接着发生或从那时开始。\n辨析：「する あいだ」说的是活动进行的那段时间，可聚会已经结束了。",
+          "en": "Clue: 「あの パーティー」 is a single past event, and 「会うと 『また 作って』と 言います」 is what has happened since.\nRule: Te-form ＋ 「から」 = after …: the first event comes first and the second follows or starts from then.\nContrast: 「する あいだ」 is the time while something is going on, but the party is over."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「する まえに」是“在……之前”，可朋友这么说是聚会以后的事。",
+            "en": "「する まえに」 (before) points to before the party, but the friends say this after it."
+          },
+          {
+            "zh": "「して おいて」是“事先做好”，说的是准备，后面接不上朋友现在常说的话。",
+            "en": "「して おいて」 is doing something in advance; it doesn't lead into what the friends keep saying now."
+          },
+          {
+            "zh": "「する あいだ」是活动进行期间，可聚会已经结束，朋友是之后一见面就这么说。",
+            "en": "「する あいだ」 is during the party, but they say it whenever they meet her afterwards."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-p2",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "駅の 前に、この お知らせが はって あります。",
+    "passage": "みなみ町 さくら祭りの お知らせ\n\n4月5日（土）の 午前10時から 午後4時まで、みなみ公園で さくら祭りを します。\n雨の 場合は、次の 日の 6日（日）に します。6日も 雨の 場合は、祭りは ありません。\nする かどうかは、その 日の 朝 7時に 町の ホームページに 出します。電話では お答えできませんので、ホームページを 見て ください。\n公園には 車を とめる 所が ありません。電車か バスで 来て ください。\n\nみなみ町",
+    "kj": "南町　桜祭りのお知らせ\n\n4月5日（土）の午前10時から午後4時まで、南公園で桜祭りをします。\n雨の場合は、次の日の6日（日）にします。6日も雨の場合は、祭りはありません。\nするかどうかは、その日の朝7時に町のホームページに出します。電話ではお答えできませんので、ホームページを見てください。\n公園には車を止める所がありません。電車かバスで来てください。\n\n南町",
+    "tr": {
+      "zh": "南町樱花节通知\n\n4月5日（周六）上午10点到下午4点，在南公园举办樱花节。\n如果下雨，改到第二天6日（周日）举办。6日也下雨的话，樱花节就取消。\n是否举办，会在当天早上7点发布在町的网站上。电话咨询恕不答复，请看网站。\n公园没有停车的地方，请乘电车或公交车前来。\n\n南町",
+      "en": "Minami Town Cherry Blossom Festival\n\nThe festival will be held in Minami Park on Saturday 5 April from 10 am to 4 pm.\nIf it rains, it will be held the next day, Sunday the 6th. If it also rains on the 6th, there will be no festival.\nWhether it goes ahead will be posted on the town website at 7 am that day. We can't answer questions by phone, so please check the website.\nThere is no parking at the park. Please come by train or bus.\n\nMinami Town"
+    },
+    "questions": [
+      {
+        "q": "5日は 雨で 祭りが ありません。祭りに 行きたい 人は どう すれば いいですか。",
+        "options": [
+          "5日の 朝 7時に、町に 電話を して 次の 日の ことを 聞く。",
+          "6日の 朝 7時すぎに、ホームページで 祭りが あるか 見る。",
+          "5日の 午後4時までに、電車で みなみ公園へ 行く。",
+          "6日の 午前10時に、車で みなみ公園へ 行く。"
+        ],
+        "okj": [
+          "5日の朝7時に、町に電話をして次の日のことを聞く。",
+          "6日の朝7時過ぎに、ホームページで祭りがあるか見る。",
+          "5日の午後4時までに、電車で南公園へ行く。",
+          "6日の午前10時に、車で南公園へ行く。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「雨の 場合は、次の 日の 6日（日）に します」；「する かどうかは、その 日の 朝 7時に 町の ホームページに 出します」。\n推理：5日下雨，祭典改到6日；6日也可能下雨，所以要等6日早上7点看网站，确认办不办。\n容易错：以为5日下雨就一定是6日办，直接去公园；或者打电话问，可通知说电话不答复。",
+          "en": "Evidence: 「雨の 場合は、次の 日の 6日（日）に します」; 「する かどうかは、その 日の 朝 7時に 町の ホームページに 出します」.\nReasoning: Rain on the 5th moves the festival to the 6th, but the 6th could be rainy too, so you check the website at 7 am on the 6th to see whether it's on.\nTrap: Assuming it is definitely on the 6th and just going, or phoning, which the notice says won't be answered."
+        },
+        "wrong": [
+          {
+            "zh": "通知说「電話では お答えできません」，打电话问不到。",
+            "en": "The notice says 「電話では お答えできません」 — phoning won't get an answer."
+          },
+          null,
+          {
+            "zh": "5日下雨，祭典就改到6日了，5日去公园没有祭典。",
+            "en": "Rain on the 5th moves the festival to the 6th, so there's nothing at the park on the 5th."
+          },
+          {
+            "zh": "公园没有停车的地方，要乘电车或公交车；而且6日办不办还要先看网站。",
+            "en": "There's no parking — come by train or bus; and whether the 6th goes ahead must be checked first."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-p3",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "ワンさんの スマートフォンに、店から メッセージが 来ました。",
+    "passage": "ワン様\n\nヘアサロン「ミキ」です。11月15日（金）午前10時の ご予約の ことで ご連絡しました。\nその 日の 午前中は、いつも ワン様の かみを 切って いる 山本が、急な 用事で 休む ことに なりました。\nかわりに、同じ 日の 午後4時か、16日（土）の 午前10時は いかがでしょうか。どちらが よろしいか、あしたまでに この メッセージに お返事 ください。\nどちらも ご都合が 悪い 場合は、お店に お電話 ください。\n\nヘアサロン「ミキ」　石川",
+    "kj": "ワン様\n\nヘアサロン「ミキ」です。11月15日（金）午前10時のご予約のことでご連絡しました。\nその日の午前中は、いつもワン様の髪を切っている山本が、急な用事で休むことになりました。\n代わりに、同じ日の午後4時か、16日（土）の午前10時はいかがでしょうか。どちらがよろしいか、明日までにこのメッセージにお返事ください。\nどちらもご都合が悪い場合は、お店にお電話ください。\n\nヘアサロン「ミキ」　石川",
+    "tr": {
+      "zh": "王女士：\n\n这里是“美纪”美发沙龙。关于您11月15日（周五）上午10点的预约，特此联系您。\n那天上午，一直为您剪发的山本因为临时有事要请假。\n改为同一天下午4点，或者16日（周六）上午10点，您看可以吗？请在明天之前回复这条消息，告诉我们哪个时间合适。\n如果两个时间都不方便，请给店里打电话。\n\n“美纪”美发沙龙 石川",
+      "en": "Dear Ms Wang,\n\nThis is Hair Salon Miki, getting in touch about your appointment at 10 am on Friday 15 November.\nYamamoto, who always cuts your hair, has to take that morning off because of something urgent.\nInstead, would 4 pm the same day or 10 am on Saturday the 16th suit you? Please reply to this message by tomorrow to let us know which you prefer.\nIf neither is convenient, please phone the salon.\n\nHair Salon Miki — Ishikawa"
+    },
+    "questions": [
+      {
+        "q": "ワンさんは 16日の 午前なら 行けます。ワンさんは まず 何を しなければ なりませんか。",
+        "options": [
+          "15日の 午前10時に 店へ 行って、山本さんに 会う。",
+          "どちらの 時間に 行くか、あしたまでに 店に 知らせる。",
+          "すぐに 店に 電話を して、ほかの 日の 予約を とる。",
+          "返事は しないで、16日の 午前10時に 店へ 行く。"
+        ],
+        "okj": [
+          "15日の午前10時に店へ行って、山本さんに会う。",
+          "どちらの時間に行くか、明日までに店に知らせる。",
+          "すぐに店に電話をして、ほかの日の予約を取る。",
+          "返事はしないで、16日の午前10時に店へ行く。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「どちらが よろしいか、あしたまでに この メッセージに お返事 ください」。\n推理：店里给了两个新时间，让王女士明天之前回复选哪个。她16日上午能去，所以首先要做的是回复告诉店里选这个时间。打电话只是「どちらも ご都合が 悪い 場合」才需要。\n容易错：看到最后一段的「お電話 ください」，就以为要先打电话。",
+          "en": "Evidence: 「どちらが よろしいか、あしたまでに この メッセージに お返事 ください」.\nReasoning: The salon offers two new times and asks her to reply by tomorrow with her choice. She can come on the morning of the 16th, so the first thing to do is reply and say so. Phoning is only for 「どちらも ご都合が 悪い 場合」.\nTrap: Seeing 「お電話 ください」 in the last paragraph and thinking she must phone first."
+        },
+        "wrong": [
+          {
+            "zh": "15日上午山本请假了，原来的预约时间不能去。",
+            "en": "Yamamoto is off on the morning of the 15th, so the original slot is gone."
+          },
+          null,
+          {
+            "zh": "打电话只是两个时间都不方便的时候才需要；她16日上午能去，不用打电话。",
+            "en": "Phoning is only if neither time suits — she can come on the morning of the 16th, so there's no need."
+          },
+          {
+            "zh": "店里要她明天之前回复选哪个时间，不能不回复就去。",
+            "en": "She's asked to reply by tomorrow with her choice, not to turn up without answering."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-p4",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは 会社員の 中川さんが 書いた 文章です。",
+    "passage": "去年、父が 若い ころ 使って いた フィルムの カメラを もらいました。スマートフォンと ちがって、とった 写真を すぐに 見る ことは できません。写真屋に フィルムを 持って 行って、写真に して もらうまで、一週間ぐらい かかります。\nはじめは 不便だと 思いました。でも、フィルム 一本で 二十四枚しか とれないので、何を どう とるか、一枚 一枚 よく 考えてから とる ように なりました。今は 写真が できるのを 待つ 時間も 楽しいです。",
+    "kj": "去年、父が若い頃使っていたフィルムのカメラをもらいました。スマートフォンと違って、撮った写真をすぐに見ることはできません。写真屋にフィルムを持って行って、写真にしてもらうまで、一週間ぐらいかかります。\n初めは不便だと思いました。でも、フィルム一本で二十四枚しか撮れないので、何をどう撮るか、一枚一枚よく考えてから撮るようになりました。今は写真ができるのを待つ時間も楽しいです。",
+    "tr": {
+      "zh": "去年，我得到了父亲年轻时用的胶片相机。和智能手机不同，拍的照片不能马上看到。要把胶卷拿到照相馆冲洗成照片，得花一个星期左右。\n一开始我觉得不方便。可是一卷胶卷只能拍二十四张，所以我变得每一张都先好好想清楚拍什么、怎么拍再按快门。现在连等照片洗出来的时间也觉得很开心。",
+      "en": "Last year I was given the film camera my father used when he was young. Unlike a smartphone, you can't see the photos you take straight away. You take the film to a photo shop and it's about a week before they turn it into prints.\nAt first I thought it was inconvenient. But one roll of film only takes twenty-four shots, so I've come to think carefully about what to shoot and how before taking each one. Now I even enjoy the time spent waiting for the prints."
+    },
+    "questions": [
+      {
+        "q": "中川さんに ついて、正しい ものは どれですか。",
+        "options": [
+          "フィルムの カメラを 使いはじめてから、写真を ていねいに とる ように なった。",
+          "写真が すぐに 見られないので、今でも カメラは 不便だと 思って いる。",
+          "写真屋に フィルムを 持って 行くと、その 日の うちに 写真が できる。",
+          "スマートフォンより たくさん 写真が とれるので、カメラが 好きに なった。"
+        ],
+        "okj": [
+          "フィルムのカメラを使い始めてから、写真を丁寧に撮るようになった。",
+          "写真がすぐに見られないので、今でもカメラは不便だと思っている。",
+          "写真屋にフィルムを持って行くと、その日のうちに写真ができる。",
+          "スマートフォンよりたくさん写真が撮れるので、カメラが好きになった。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「何を どう とるか、一枚 一枚 よく 考えてから とる ように なりました」。\n推理：每一张都先想好再拍，就是拍照变得认真、仔细了；选项把原文换成了「ていねいに とる」。\n容易错：看到「不便だと 思いました」就选“现在还觉得不方便”，可前面有「はじめは」，后面有「でも」。",
+          "en": "Evidence: 「何を どう とるか、一枚 一枚 よく 考えてから とる ように なりました」.\nReasoning: Thinking before every shot means taking photos with care — the option rewords it as 「ていねいに とる」.\nTrap: Picking \"still finds it inconvenient\" from 「不便だと 思いました」, missing 「はじめは」 before it and 「でも」 after it."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "觉得不方便只是「はじめは」（一开始），后面用「でも」转折，现在连等照片的时间都觉得「楽しい」。",
+            "en": "Finding it inconvenient was only 「はじめは」; after 「でも」, now even the wait is 「楽しい」."
+          },
+          {
+            "zh": "文中说冲洗成照片要「一週間ぐらい」，不是当天就能好。",
+            "en": "The text says prints take 「一週間ぐらい」, not the same day."
+          },
+          {
+            "zh": "一卷胶卷「二十四枚しか」能拍，张数少，不是比手机拍得多。",
+            "en": "A roll takes 「二十四枚しか」 — fewer shots, not more than a phone."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-p5",
+    "type": "mid",
+    "difficulty": 2,
+    "intro": "これは 留学生の ナリンさんが 書いた 作文です。",
+    "passage": "小学校で 話した こと\n\n先月、近くの 小学校から 「子どもたちに タイの ことを 話して ください」と たのまれました。わたしは 人の 前で 話すのが 苦手なので、はじめは ことわろうと 思いました。でも、日本語の 先生に 「いい けいけんに なりますよ」と 言われて、行く ことに しました。\n話す 日までの 二週間、わたしは タイの 写真を たくさん 集めて、話す ことを 紙に 書いて、毎晩 声に 出して 練習しました。\nその 日、教室に 入ると、三十人の 子どもたちが 大きい 声で 「こんにちは」と 言って くれました。写真を 見せながら、タイの 食べ物や お祭りの 話を すると、子どもたちは とても 楽しそうに 聞いて くれました。\n話の あとで、子どもたちから たくさん 質問が ありました。その 中に、「タイの 子どもは 学校で 何時間 勉強しますか」と いう 質問が ありました。わたしは 自分が 子どもだった ころの ことしか 知らないので、その 場では うまく 答えられませんでした。\n家に 帰ってから、タイで 小学校の 先生を して いる 妹に 聞いて みました。そして、妹から 聞いた ことを 手紙に 書いて、小学校に 送りました。一週間 後、子どもたちから 「ありがとう」と 書かれた 絵が とどきました。今、その 絵は わたしの 部屋の かべに はって あります。",
+    "kj": "小学校で話したこと\n\n先月、近くの小学校から「子供たちにタイのことを話してください」と頼まれました。私は人の前で話すのが苦手なので、初めは断ろうと思いました。でも、日本語の先生に「いい経験になりますよ」と言われて、行くことにしました。\n話す日までの二週間、私はタイの写真をたくさん集めて、話すことを紙に書いて、毎晩声に出して練習しました。\nその日、教室に入ると、三十人の子供たちが大きい声で「こんにちは」と言ってくれました。写真を見せながら、タイの食べ物やお祭りの話をすると、子供たちはとても楽しそうに聞いてくれました。\n話の後で、子供たちからたくさん質問がありました。その中に、「タイの子供は学校で何時間勉強しますか」という質問がありました。私は自分が子供だった頃のことしか知らないので、その場ではうまく答えられませんでした。\n家に帰ってから、タイで小学校の先生をしている妹に聞いてみました。そして、妹から聞いたことを手紙に書いて、小学校に送りました。一週間後、子供たちから「ありがとう」と書かれた絵が届きました。今、その絵は私の部屋の壁に貼ってあります。",
+    "tr": {
+      "zh": "在小学讲的事\n\n上个月，附近的小学请我“给孩子们讲讲泰国的事”。我不擅长在别人面前讲话，所以一开始想拒绝。可是日语老师对我说“这会是很好的经验哦”，于是我决定去。\n到讲话那天之前的两个星期，我收集了很多泰国的照片，把要讲的内容写在纸上，每天晚上出声练习。\n那天，我一走进教室，三十个孩子就大声对我说“你好”。我一边给他们看照片，一边讲泰国的食物和节日，孩子们听得很开心。\n讲完以后，孩子们问了很多问题。其中有一个问题是：“泰国的孩子在学校学习几个小时？”我只知道自己小时候的情况，所以当场没能好好回答。\n回家以后，我问了在泰国当小学老师的妹妹。然后把从妹妹那里听到的内容写成信，寄给了小学。一个星期后，孩子们寄来了写着“谢谢”的画。现在那幅画贴在我房间的墙上。",
+      "en": "What I talked about at a primary school\n\nLast month a nearby primary school asked me to talk to the children about Thailand. I'm not good at speaking in front of people, so at first I meant to say no. But my Japanese teacher told me, \"It'll be a good experience,\" so I decided to go.\nFor the two weeks before the day, I collected lots of photos of Thailand, wrote down what I would say, and practised it aloud every evening.\nOn the day, when I walked into the classroom, thirty children greeted me with a loud \"Hello!\" As I showed them photos and talked about Thai food and festivals, they listened with obvious enjoyment.\nAfter the talk the children asked a lot of questions. One of them was, \"How many hours do children in Thailand study at school?\" I only know what it was like when I was a child, so I couldn't answer it properly there and then.\nWhen I got home, I asked my younger sister, who teaches at a primary school in Thailand. Then I wrote what she told me in a letter and sent it to the school. A week later a picture arrived from the children with \"Thank you\" written on it. It's now on the wall of my room."
+    },
+    "questions": [
+      {
+        "q": "ナリンさんは どうして 小学校へ 行く ことに しましたか。",
+        "difficulty": 1,
+        "options": [
+          "集めた タイの 写真を 子どもたちに 見せたかったから",
+          "人の 前で 話す 練習を したいと 前から 思って いたから",
+          "小学校の 先生に 何回も たのまれて、ことわれなかったから",
+          "日本語の 先生が、行った ほうが いいと すすめて くれたから"
+        ],
+        "okj": [
+          "集めたタイの写真を子供たちに見せたかったから",
+          "人の前で話す練習をしたいと前から思っていたから",
+          "小学校の先生に何回も頼まれて、断れなかったから",
+          "日本語の先生が、行ったほうがいいと勧めてくれたから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「でも、日本語の 先生に 『いい けいけんに なりますよ』と 言われて、行く ことに しました」。\n推理：她本来想拒绝，是日语老师说“会是好经验”，等于劝她去，她才决定去。选项把这句话换成了「すすめて くれた」。\n容易错：以为是小学一再请求；文中只说小学请了她，没说请了好几次。",
+          "en": "Evidence: 「でも、日本語の 先生に 『いい けいけんに なりますよ』と 言われて、行く ことに しました」.\nReasoning: She meant to refuse; her Japanese teacher saying it would be a good experience amounts to urging her to go, and that decided it. The option rewords this as 「すすめて くれた」.\nTrap: Thinking the school kept asking; the text says it asked, not that it asked repeatedly."
+        },
+        "wrong": [
+          {
+            "zh": "照片是决定去以后才开始收集的，不是去的理由。",
+            "en": "She collected the photos after deciding to go; they weren't the reason."
+          },
+          {
+            "zh": "她「人の 前で 話すのが 苦手」，一开始还想拒绝，并不是早就想练习。",
+            "en": "She's 「人の 前で 話すのが 苦手」 and first meant to refuse — she hadn't been wanting the practice."
+          },
+          {
+            "zh": "文中没说小学请了很多次；让她改变主意的是日语老师的话。",
+            "en": "Nothing says the school asked many times; what changed her mind was her teacher."
+          },
+          null
+        ]
+      },
+      {
+        "q": "ナリンさんは 子どもの 質問に 答える ために、何を しましたか。",
+        "difficulty": 2,
+        "options": [
+          "タイの 小学校で 働いて いる 人に 聞いて、手紙で 答えた",
+          "次の 週に もう 一度 小学校へ 行って、子どもたちに 答えた",
+          "タイの 学校の 写真を 集めて、子どもたちに 送った",
+          "妹に たのんで、子どもたちに 手紙を 書いて もらった"
+        ],
+        "okj": [
+          "タイの小学校で働いている人に聞いて、手紙で答えた",
+          "次の週にもう一度小学校へ行って、子供たちに答えた",
+          "タイの学校の写真を集めて、子供たちに送った",
+          "妹に頼んで、子供たちに手紙を書いてもらった"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「タイで 小学校の 先生を して いる 妹に 聞いて みました。そして、妹から 聞いた ことを 手紙に 書いて、小学校に 送りました」。\n推理：在泰国小学当老师的妹妹＝「タイの 小学校で 働いて いる 人」；信是纳琳自己写的。\n容易错：以为信是妹妹写的。妹妹只是告诉她答案，写信的是纳琳。",
+          "en": "Evidence: 「タイで 小学校の 先生を して いる 妹に 聞いて みました。そして、妹から 聞いた ことを 手紙に 書いて、小学校に 送りました」.\nReasoning: Her sister, a primary teacher in Thailand, is 「タイの 小学校で 働いて いる 人」, and Narin wrote the letter herself.\nTrap: Thinking the sister wrote the letter; the sister only gave the answer."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "她没有再去小学，而是把答案写成信寄过去。",
+            "en": "She didn't go back to the school; she sent the answer in a letter."
+          },
+          {
+            "zh": "收集照片是讲话之前做的准备，和回答问题无关。",
+            "en": "Collecting photos was preparation before the talk, not how she answered the question."
+          },
+          {
+            "zh": "妹妹只是告诉她答案，信是纳琳自己写的（「妹から 聞いた ことを 手紙に 書いて」）。",
+            "en": "The sister only told her the answer; Narin wrote the letter (「妹から 聞いた ことを 手紙に 書いて」)."
+          }
+        ]
+      },
+      {
+        "q": "ナリンさんに ついて、正しい ものは どれですか。",
+        "difficulty": 3,
+        "options": [
+          "話して いる あいだ、子どもたちは あまり 楽しそうでは なかった",
+          "小学校へ 行く 前に、話す 練習を 何回も した",
+          "子どもたちから もらった 絵を タイの 妹に 送った",
+          "子どもたちの 質問には、全部 その 場で 答える ことが できた"
+        ],
+        "okj": [
+          "話している間、子供たちはあまり楽しそうではなかった",
+          "小学校へ行く前に、話す練習を何回もした",
+          "子供たちからもらった絵をタイの妹に送った",
+          "子供たちの質問には、全部その場で答えることができた"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「話す 日までの 二週間、……毎晩 声に 出して 練習しました」。\n推理：两个星期每天晚上练习＝去之前练了很多次。其他选项都和文中说的相反：孩子们「とても 楽しそうに」听，画贴在「わたしの 部屋の かべ」，有的问题「うまく 答えられませんでした」。\n容易错：只看到“很多问题”，没注意有一个问题当场没答上来。",
+          "en": "Evidence: 「話す 日までの 二週間、……毎晩 声に 出して 練習しました」.\nReasoning: Practising every evening for two weeks = practising many times before going. The other options contradict the text: the children listened 「とても 楽しそうに」, the picture is on 「わたしの 部屋の かべ」, and one question she 「うまく 答えられませんでした」.\nTrap: Noting \"lots of questions\" but missing the one she couldn't answer on the spot."
+        },
+        "wrong": [
+          {
+            "zh": "文中说孩子们「とても 楽しそうに 聞いて くれました」，正好相反。",
+            "en": "The text says they 「とても 楽しそうに 聞いて くれました」 — the opposite."
+          },
+          null,
+          {
+            "zh": "画现在贴在纳琳自己房间的墙上，没有寄给妹妹。",
+            "en": "The picture is on the wall of Narin's own room, not sent to her sister."
+          },
+          {
+            "zh": "泰国孩子学习几小时的问题，她「その 場では うまく 答えられませんでした」。",
+            "en": "The question about study hours she 「その 場では うまく 答えられませんでした」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n4-m3-p6",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "これは 駅前の クリーニング屋の 案内です。",
+    "passage": "みどりクリーニング　料金の ご案内\n| 品物 | 料金（1点） | できるまで |\n| ワイシャツ | 250円 | 1日 |\n| ズボン・スカート | 500円 | 2日 |\n| セーター | 600円 | 3日 |\n| スーツ（上と 下） | 1,300円 | 3日 |\n| コート | 1,500円 | 4日 |\n・できるまでの 日数は、出した 次の 日から 数えます。（れい：木曜日に 出した ズボンは、土曜日に できます。）\n・水曜日は 店が 休みです。休みの 日は 数えません。\n・ワイシャツは、午前10時までに 出すと、その 日の 午後6時に できます。\n・一回に 出す ものが 全部で 3,000円 以上の ときは、300円 安く なります。\n・店は 午前9時から 午後8時までです。",
+    "kj": "みどりクリーニング　料金のご案内\n| 品物 | 料金（1点） | できるまで |\n| ワイシャツ | 250円 | 1日 |\n| ズボン・スカート | 500円 | 2日 |\n| セーター | 600円 | 3日 |\n| スーツ（上と下） | 1,300円 | 3日 |\n| コート | 1,500円 | 4日 |\n・できるまでの日数は、出した次の日から数えます。（例：木曜日に出したズボンは、土曜日にできます。）\n・水曜日は店が休みです。休みの日は数えません。\n・ワイシャツは、午前10時までに出すと、その日の午後6時にできます。\n・一回に出すものが全部で3,000円以上のときは、300円安くなります。\n・店は午前9時から午後8時までです。",
+    "tr": {
+      "zh": "绿洗衣店 价格说明\n衬衫：250日元，1天。\n裤子、裙子：500日元，2天。\n毛衣：600日元，3天。\n西装（上下一套）：1,300日元，3天。\n大衣：1,500日元，4天。\n洗好所需天数从送洗的第二天开始算。（例：周四送洗的裤子，周六洗好。）\n周三店休，休息日不算在内。\n衬衫上午10点之前送来，当天下午6点洗好。\n一次送洗的东西合计3,000日元以上时，便宜300日元。\n营业时间为上午9点到晚上8点。",
+      "en": "Midori Cleaners — price guide\nShirt: ¥250, 1 day.\nTrousers / skirt: ¥500, 2 days.\nSweater: ¥600, 3 days.\nSuit (jacket and trousers): ¥1,300, 3 days.\nCoat: ¥1,500, 4 days.\nDays until ready are counted from the day after you bring items in. (Example: trousers brought in on Thursday are ready on Saturday.)\nThe shop is closed on Wednesdays; closed days are not counted.\nShirts brought in by 10 am are ready at 6 pm the same day.\nIf everything you bring in at one time comes to ¥3,000 or more, you get ¥300 off.\nOpen 9 am to 8 pm."
+    },
+    "questions": [
+      {
+        "q": "木村さんは 月曜日の 朝 9時半に、ワイシャツ 2まいと スーツ 1着を 出しました。全部 いっしょに 受け取りたいです。いちばん 早くて 何曜日に 受け取れますか。",
+        "difficulty": 3,
+        "options": [
+          "金曜日",
+          "月曜日",
+          "水曜日",
+          "木曜日"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「できるまでの 日数は、出した 次の 日から 数えます」；「水曜日は 店が 休みです。休みの 日は 数えません」；西装「3日」。\n推理：衬衫上午10点前送来，当天下午6点就好。西装要3天：从周二算第1天，周三休息不算，周四第2天，周五第3天，所以一起取最早是周五。\n容易错：忘了周三不算，算成周四。",
+          "en": "Evidence: 「できるまでの 日数は、出した 次の 日から 数えます」; 「水曜日は 店が 休みです。休みの 日は 数えません」; the suit takes 「3日」.\nReasoning: The shirts, in before 10 am, are ready at 6 pm that day. The suit needs 3 days: Tuesday is day 1, Wednesday (closed) doesn't count, Thursday is day 2, Friday day 3 — so the earliest he can collect everything is Friday.\nTrap: Forgetting that Wednesday isn't counted and landing on Thursday."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "周一下午6点只有衬衫洗好了，西装还没好。",
+            "en": "On Monday at 6 pm only the shirts are ready, not the suit."
+          },
+          {
+            "zh": "周三店休，而且西装那时也还没洗好。",
+            "en": "The shop is closed on Wednesday, and the suit wouldn't be ready anyway."
+          },
+          {
+            "zh": "周四是没把周三的休息日去掉算出来的；周三不算，西装要到周五才好。",
+            "en": "Thursday comes from counting the closed Wednesday; without it the suit is ready on Friday."
+          }
+        ]
+      },
+      {
+        "q": "林さんは 土曜日に、コート 1まいと セーター 2まいと スカート 1まいを 出したいです。全部で いくら はらいますか。",
+        "difficulty": 2,
+        "options": [
+          "3,200円",
+          "2,900円",
+          "2,300円",
+          "2,600円"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「一回に 出す ものが 全部で 3,000円 以上の ときは、300円 安く なります」。\n推理：大衣1,500＋毛衣600×2＝1,200＋裙子500＝3,200日元，超过3,000日元，便宜300日元：3,200−300＝2,900日元。\n容易错：忘了优惠，直接付3,200日元；或者毛衣只算了一件。",
+          "en": "Evidence: 「一回に 出す ものが 全部で 3,000円 以上の ときは、300円 安く なります」.\nReasoning: Coat 1,500 + two sweaters 600 × 2 = 1,200 + skirt 500 = 3,200 yen, which is 3,000 or more, so 300 off: 3,200 − 300 = 2,900 yen.\nTrap: Forgetting the discount and paying 3,200, or counting only one sweater."
+        },
+        "wrong": [
+          {
+            "zh": "3,200日元是原价，合计超过3,000日元，可以便宜300日元。",
+            "en": "¥3,200 is the full total; it's over ¥3,000, so ¥300 comes off."
+          },
+          null,
+          {
+            "zh": "2,300日元是毛衣只算一件（2,600）又减了300，可毛衣有两件。",
+            "en": "¥2,300 counts one sweater (2,600) and then takes off 300, but there are two sweaters."
+          },
+          {
+            "zh": "2,600日元是毛衣只算了一件，林要送两件。",
+            "en": "¥2,600 counts only one sweater; Hayashi is bringing two."
+          }
+        ]
+      }
+    ]
+  }
+]

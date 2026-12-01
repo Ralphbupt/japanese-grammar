@@ -1,0 +1,855 @@
+[
+  {
+    "id": "n2-m3-p1",
+    "type": "bunshou",
+    "difficulty": 2,
+    "intro": "次の文章は、新聞に掲載されたエッセイである。",
+    "passage": "「朝型の生活がいい」という話は、昔からよく耳にする。早起きをすれば一日を有効に使えるし、頭もよく働くという。書店には朝の時間の使い方を勧める本がいくつも並び、成功した経営者の多くは早起きだという記事もよく見かける。私自身は長年夜更かしが習慣で、寝るのはいつも夜中の二時過ぎだった。そんな私も、去年の春、思い切って朝五時に[[1]]。\n最初の一週間は散々だった。目覚まし時計を三つ用意したものの、気がつくと全部止めて寝てしまっている。やっと起きられた日も、昼過ぎには眠くて仕事にならなかった。会議中にあくびをこらえるのに必死で、同僚に「顔色が悪いよ」と心配されたこともある。元の生活に戻ろうかと、何度思ったか分からない。\n[[2]]、一か月ほどたつと、体のほうが慣れてきた。夜十時には自然と眠くなり、五時前には目が覚めるようになった。誰にも邪魔されない朝の二時間に、本を読んだり、ゆっくりコーヒーを飲んだりする。天気のいい日には、近所の公園まで散歩に出ることもある。今では[[3]]がないと、一日が始まらない気がする。\nただ、朝型が誰にとってもいい[[4]]。夜のほうが集中できるという友人もいる。彼女は夜遅くに一番いい仕事ができるそうで、以前、無理に朝型に変えようとしたときは、かえって体調を崩してしまったという。大切なのは、早く起きることそのものではなく、自分に合ったリズムで暮らすことなのだと思う。",
+    "tr": {
+      "zh": "“早睡早起的生活好”这种说法，从以前就常听到。据说早起的话，一天可以过得更充实，脑子也更好使。书店里摆着好几本建议如何利用早晨时间的书，也常能看到“成功的企业家大多早起”之类的报道。我自己多年来习惯熬夜，总是半夜两点多才睡。就连这样的我，去年春天也下定决心，决定早上五点起床。\n头一个星期糟透了。虽然准备了三个闹钟，回过神来却发现全都按掉又睡着了。好不容易起来的日子，一过中午就困得没法工作。开会时拼命忍着哈欠，还被同事担心地说“你脸色不太好”。我不知多少次想过要不要回到原来的生活。\n可是，过了一个月左右，身体反倒适应了。晚上十点自然就困了，五点之前就会醒来。在不受任何人打扰的早晨两小时里，我看看书，慢慢喝杯咖啡。天气好的日子，有时还会到附近的公园去散散步。如今我觉得，没有这段时间，一天就开始不了。\n不过，早起型并不一定对谁都好。也有朋友说晚上更能集中精力。据说她深夜里工作效率最高，以前勉强想改成早起型时，反而把身体搞垮了。我想，重要的不是早起本身，而是按照适合自己的节奏生活。",
+      "en": "The idea that ‘it's good to be a morning person’ is something I have heard for a long time. Get up early, they say, and you make good use of the day and your mind works better. Bookshops have whole rows of books recommending ways to use your mornings, and you often see articles saying that most successful business leaders are early risers. For years I had been in the habit of staying up late, never getting to bed before two in the morning. Even I made up my mind last spring to get up at five every morning.\nThe first week was a disaster. Although I set up three alarm clocks, I would find I had switched them all off and gone back to sleep. Even on the days I did manage to get up, I was too sleepy to work by early afternoon. I fought desperately to hold back yawns in meetings, and once a colleague asked with concern whether I was all right because I looked pale. I lost count of how many times I thought about going back to my old life.\nAfter about a month, however, my body got used to it. Now I naturally get sleepy by ten at night and wake up before five. In the two morning hours when no one disturbs me I read or take my time over a coffee. On fine days I sometimes walk to the park nearby. These days I feel the day can't start without that time.\nStill, being a morning person isn't necessarily good for everyone. One friend says she concentrates better at night. She apparently does her best work late at night, and when she once tried to force herself into a morning routine, she actually made herself ill. What matters, I think, is not getting up early as such but living to a rhythm that suits you."
+    },
+    "questions": [
+      {
+        "options": [
+          "起きることにした",
+          "起きざるをえなかった",
+          "起きることになっていた",
+          "起きたものだった"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：「思い切って」（下定决心）表示是自己主动做的决定；时间是「去年の春」这一个时间点。\n规则：「〜ことにする／ことにした」＝说话人自己决定做某事，常和「思い切って」「やっと」等表示意志的词一起用。\n辨析：「〜ことになっていた」＝按规定、安排本来就要做（「会議は三時に始まることになっていた」），不是自己下的决心；「〜ざるをえなかった」＝被情况逼着不得不做，与「思い切って」的主动语气矛盾。",
+          "en": "Clue: 「思い切って」 (\"taking the plunge\") marks the writer's own decision, at one point in time, 「去年の春」.\nRule: 「〜ことにする／ことにした」 = the speaker decides to do something; it goes naturally with will words like 「思い切って」.\nContrast: 「〜ことになっていた」 = something was already arranged or required (「会議は三時に始まることになっていた」), not a personal decision; 「〜ざるをえなかった」 = forced by circumstances, which clashes with the willing 「思い切って」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「ざるをえなかった」是被迫不得不做，而「思い切って」说明是自己主动决定的。",
+            "en": "「ざるをえなかった」 means being forced, but 「思い切って」 shows a willing choice."
+          },
+          {
+            "zh": "「ことになっていた」表示按安排本来要做，不是“下决心”，和「思い切って」接不上。",
+            "en": "「ことになっていた」 means it was already arranged, not a decision, so it doesn't follow 「思い切って」."
+          },
+          {
+            "zh": "「たものだった」回忆过去的习惯（以前常常……），但作者以前的习惯是熬夜，不是早起。",
+            "en": "「たものだった」 recalls an old habit, but the writer's habit was staying up late, not rising early."
+          }
+        ]
+      },
+      {
+        "options": [
+          "ところが",
+          "それなら",
+          "そのうえ",
+          "すなわち"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：前一段讲头一周“糟透了”，后面「体のほうが慣れてきた」讲情况好转，前后方向相反。\n规则：「ところが」＝然而、没想到，后面是与前文或预期相反的发展。\n辨析：「そのうえ」＝而且，用来追加同方向的内容（「雨が降り、そのうえ風も強い」）；这里是由坏转好，不是追加。",
+          "en": "Clue: The previous paragraph says the first week was a disaster; the next sentence, 「体のほうが慣れてきた」, says things improved — the direction reverses.\nRule: 「ところが」 = \"however, (unexpectedly)\", introducing a development contrary to what came before.\nContrast: 「そのうえ」 = \"what's more\", adding something in the same direction (「雨が降り、そのうえ風も強い」); here things turn from bad to good."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「それなら」接在对方的话或假设后面（那样的话），这里没有可接的条件。",
+            "en": "「それなら」 responds to a condition or someone's remark; there is none here."
+          },
+          {
+            "zh": "「そのうえ」追加同方向的内容，但后文是情况好转，方向相反。",
+            "en": "「そのうえ」 adds more of the same, but what follows is an improvement."
+          },
+          {
+            "zh": "「すなわち」是换个说法重述前文，后文讲的却是一个月后的变化。",
+            "en": "「すなわち」 restates the previous sentence, but this one reports a later change."
+          }
+        ]
+      },
+      {
+        "options": [
+          "この時間",
+          "あの一週間",
+          "三つの目覚まし時計",
+          "夜更かしの時間"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：空格前一句写的是「誰にも邪魔されない朝の二時間に、本を読んだり、ゆっくりコーヒーを飲んだりする」，接着说没有它「一日が始まらない」。\n规则：指代刚刚说过、眼下自己身边的事物用「こ」系（「この」）；能让一天开始的，必须是前文写的、现在每天都有的东西。\n辨析：「あの一週間」指的是第二段那段糟糕的时期，是过去的事；「三つの目覚まし時計」——作者现在「五時前には目が覚める」，已经不靠闹钟了。",
+          "en": "Clue: The sentence before says 「誰にも邪魔されない朝の二時間に、本を読んだり、ゆっくりコーヒーを飲んだりする」, and then that without it 「一日が始まらない」.\nRule: something just mentioned and part of the writer's present life is pointed to with the こ-series (「この」); what starts the writer's day must be something the writer now has every day.\nContrast: 「あの一週間」 is the miserable first week of paragraph two, long past; 「三つの目覚まし時計」 — the writer now wakes 「五時前に」 unaided and no longer relies on alarms."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「あの一週間」是第二段写的头一个星期，是“糟透了”的过去，不是现在每天离不开的东西。",
+            "en": "「あの一週間」 is the disastrous first week, in the past — not something the writer's days now depend on."
+          },
+          {
+            "zh": "作者现在「五時前には目が覚める」，自然醒来，用不着闹钟。",
+            "en": "The writer now wakes 「五時前に」 unaided, so the alarms aren't needed."
+          },
+          {
+            "zh": "熬夜是作者以前的习惯；现在「夜十時には自然と眠くなり」，早就不熬夜了。",
+            "en": "Staying up late was the writer's old habit; now the writer gets sleepy 「夜十時には」 and no longer stays up."
+          }
+        ]
+      },
+      {
+        "options": [
+          "わけではない",
+          "に違いない",
+          "とされている",
+          "ものなのだ"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "线索：句首「ただ、」表示对前文加以保留；后面马上举了晚上更能集中、勉强早起反而病倒的朋友，最后说「大切なのは、早く起きることそのものではなく」。\n规则：「〜わけではない」＝并不是（全都）……，用来否定从前文可能得出的一般结论，常和「誰にとっても」「いつも」「必ずしも」搭配，表示部分否定。\n辨析：「〜に違いない」＝说话人确信“一定是……”（「彼は来るに違いない」），正好把要否定的结论说成了肯定；「わけではない」是“并非都如此”。",
+          "en": "Clue: 「ただ、」 at the start marks a reservation about what came before; next comes a friend who works better at night and fell ill forcing herself to rise early, and then 「大切なのは、早く起きることそのものではなく」.\nRule: 「〜わけではない」 = \"it isn't (always) the case that ...\", denying a general conclusion the reader might draw; with 「誰にとっても」, 「いつも」 or 「必ずしも」 it gives a partial negation.\nContrast: 「〜に違いない」 = the speaker is sure something is so (「彼は来るに違いない」), which asserts the very conclusion the paragraph goes on to deny; 「わけではない」 says it doesn't hold for everyone."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「に違いない」是确信“一定对谁都好”，与后面朋友的反例和结论相矛盾。",
+            "en": "「に違いない」 asserts it must be good for everyone, which the friend's case and the conclusion contradict."
+          },
+          {
+            "zh": "「とされている」只是介绍一般的说法，接不上表示保留的「ただ、」，也引不出后面的反例。",
+            "en": "「とされている」 just reports a common view; it doesn't fit the reservation 「ただ、」 or lead into the counter-example."
+          },
+          {
+            "zh": "「ものなのだ」把“对谁都好”说成本来如此的道理，与作者最后的结论正好相反。",
+            "en": "「ものなのだ」 presents \"good for everyone\" as a general truth, the opposite of the writer's conclusion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p2",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "これは、カーシェアリングの会員に届いたお知らせである。",
+    "passage": "会員の皆様へ\n\nいつも「まちのりカーシェア」をご利用いただき、ありがとうございます。\n1月15日より、車の返却が遅れた場合の料金を変更いたします。これまでは、予約終了時刻を過ぎた分も通常の料金でご利用いただけましたが、次にご予約のお客様にご迷惑がかかる例が増えているため、今後は遅れた時間について、通常料金に加えて15分ごとに500円の延長料金をいただきます。\nなお、予約終了時刻の前であれば、アプリから追加料金なしで予約時間を延長できます。ただし、次の予約が入っている場合は延長できませんので、時間に余裕を持ってご予約ください。",
+    "tr": {
+      "zh": "各位会员：\n\n一直以来感谢您使用“街乘汽车共享”。\n自1月15日起，还车延迟时的收费将有所变更。此前，超过预约结束时间的部分也按普通费用计算，但由于给下一位预约顾客带来不便的情况越来越多，今后对于延迟的时间，除普通费用外，每15分钟还将收取500日元的延长费。\n另外，只要在预约结束时间之前，就可以通过应用程序免额外费用地延长预约时间。但是，如果已有下一位的预约，则无法延长，请预留充裕的时间进行预约。",
+      "en": "To all members,\n\nthank you for always using Machinori Car Share.\nFrom 15 January we are changing the charges for returning a car late. Until now, time past the end of a booking was charged at the normal rate, but because there have been more and more cases of inconvenience to the next customer, from now on late time will be charged at the normal rate plus a ¥500 extension fee for every 15 minutes.\nNote that before the booking's end time you can extend your booking in the app at no extra charge. However, a booking cannot be extended if someone else has booked the car next, so please allow plenty of time when you book."
+    },
+    "questions": [
+      {
+        "q": "1月20日に車を借りた人が、予約終了時刻に間に合いそうにない場合、どうするのがよいか。",
+        "options": [
+          "予約終了時刻を過ぎてから、アプリで延長の手続きをすればよい。",
+          "遅れた分は通常の料金で払えるので、特に何もしなくてよい。",
+          "次の予約がなければ、終了時刻までにアプリで時間を延ばしておく。",
+          "次の予約が入っていても、延長料金を払えば使い続けられる。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「予約終了時刻の前であれば、アプリから追加料金なしで予約時間を延長できます」；「次の予約が入っている場合は延長できません」。\n推理：1月20日已在新规定之后，超时会被收延长费；在结束时间前用应用程序延长是免费的，但前提是没有下一位的预约。正确选项把两个条件都包括了。\n容易错：说“超时后再办手续”的选项漏看了「前であれば」；说“按普通费用付即可”的是1月15日以前的规定。",
+          "en": "Evidence: 「予約終了時刻の前であれば、アプリから追加料金なしで予約時間を延長できます」; 「次の予約が入っている場合は延長できません」.\nReasoning: 20 January is after the change, so running late now costs an extension fee. Extending in the app before the end time is free, but only if no one has booked next. The right option keeps both conditions.\nTrap: Extending after the end time misses 「前であれば」; paying the normal rate is the old rule from before 15 January."
+        },
+        "wrong": [
+          {
+            "zh": "免费延长只限「予約終了時刻の前」，过了时间就要收延长费。",
+            "en": "Free extension is only 「予約終了時刻の前」; after that the fee applies."
+          },
+          {
+            "zh": "按普通费用计算是1月15日以前的规定，1月20日已经要加收延长费。",
+            "en": "The normal-rate rule ended on 15 January; on the 20th the extra fee applies."
+          },
+          null,
+          {
+            "zh": "通知说有下一位预约时「延長できません」，并没有说付费就能继续用。",
+            "en": "The notice says that with a next booking it 「延長できません」; paying doesn't change that."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p3",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "若いころは、山に登る目的は頂上に立つことだと信じて疑わなかった。天気が怪しくても、足が痛んでも、途中で引き返すのは負けだと思っていた。五十を過ぎた今は、天気や体の具合によっては、半分も登らずに下りてくることがある。以前の私なら、悔しくてたまらなかっただろう。しかし最近は、途中で見つけた花の名前を調べたり、すれ違った登山者と言葉を交わしたりした時間が、頂上からの景色と同じくらい心に残るようになった。山が与えてくれるものは、頂上にだけあるわけではないのだ。",
+    "tr": {
+      "zh": "年轻时，我深信登山的目的就是站上山顶。哪怕天气不妙、脚疼，我也认为半路折返就是认输。年过五十的现在，根据天气和身体状况，有时连一半都没爬就下山了。换作以前的我，一定会懊恼得不得了吧。但最近，在路上查查发现的花叫什么名字、和擦肩而过的登山者聊上几句，这样的时光变得和山顶的风景一样让人难忘。山给予我们的东西，并不只在山顶。",
+      "en": "When I was young I never doubted that the point of climbing a mountain was to stand on the summit. Even if the weather looked doubtful or my feet hurt, I thought turning back halfway meant losing. Now that I'm past fifty, depending on the weather and how I feel, I sometimes come down without getting even halfway. The old me would have been bitterly frustrated. Lately, though, the time spent looking up the name of a flower I found on the way, or exchanging a few words with climbers I passed, stays with me as much as the view from the top. What the mountains give us is not found only at the summit."
+    },
+    "questions": [
+      {
+        "q": "筆者は今、山登りについてどう考えているか。",
+        "options": [
+          "体力が落ちてきたので、もう頂上を目指すのはやめるべきだ。",
+          "頂上の景色を見るより、途中で人と話すことのほうが大切だ。",
+          "途中で引き返すと悔しいので、天気のいい日だけ登るべきだ。",
+          "頂上まで行けなくても、途中で得られるものにも価値がある。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「頂上からの景色と同じくらい心に残るようになった」；「山が与えてくれるものは、頂上にだけあるわけではないのだ」。\n推理：作者现在认为途中的经历和山顶风景「同じくらい」难忘，即没到山顶也有收获。\n容易错：说“途中和人聊天比山顶更重要”的选项把「同じくらい」夸大成了“更”；作者只是有时中途下山，并没说不再以山顶为目标。",
+          "en": "Evidence: 「頂上からの景色と同じくらい心に残るようになった」; 「山が与えてくれるものは、頂上にだけあるわけではないのだ」.\nReasoning: The writer now finds the experiences on the way 「同じくらい」 memorable as the summit, so a climb has value without reaching the top.\nTrap: The option saying talking on the way matters more inflates 「同じくらい」 into \"more\"; and coming down early only sometimes doesn't mean giving up summits."
+        },
+        "wrong": [
+          {
+            "zh": "作者只说「天気や体の具合によっては」中途下山，没有说不该再以山顶为目标。",
+            "en": "He turns back only 「天気や体の具合によっては」; he never says he should stop aiming for summits."
+          },
+          {
+            "zh": "原文是「同じくらい」，两者一样难忘，并没有说途中更重要。",
+            "en": "The text says 「同じくらい」 — equally memorable, not more important."
+          },
+          {
+            "zh": "「悔しくてたまらなかった」是以前的自己，现在已经不这么想了。",
+            "en": "Being 「悔しくてたまらなかった」 describes his old self, not how he feels now."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p4",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "これは、ある会社の社員に取引先から届いたメールである。",
+    "passage": "株式会社青葉食品　営業部　山口様\n\nいつもお世話になっております。ひまわり企画の石井です。\n来月3日の食品展示会について、会場側の都合により、出展者の準備開始時刻が午前9時から午前8時に早まりました。なお、開場時刻（午前10時）に変更はございません。\nつきましては、当日ブースで使用される机といすの数を、今週金曜日までにお知らせいただけますでしょうか。また、商品紹介のパネルなどを事前に会場へ送られる場合は、来月1日必着でお願いいたします。\nご不明な点がございましたら、お気軽にお問い合わせください。",
+    "tr": {
+      "zh": "株式会社青叶食品　营业部　山口先生/女士：\n\n一直承蒙关照。我是向日葵企划的石井。\n关于下个月3日的食品展会，由于会场方面的原因，参展商的布置开始时间从上午9点提前到了上午8点。另外，开馆时间（上午10点）没有变更。\n因此，能否请您在本周五之前告知当天展位使用的桌子和椅子的数量？此外，如需事先将商品介绍展板等寄往会场，请务必在下月1日之前寄到。\n如有不明之处，请随时询问。",
+      "en": "Mr/Ms Yamaguchi, Sales Department, Aoba Foods Co., Ltd.\n\nThank you for your continued business. This is Ishii from Himawari Planning.\nRegarding the food exhibition on the 3rd of next month, for reasons on the venue's side the time exhibitors can start setting up has been brought forward from 9 a.m. to 8 a.m. The opening time (10 a.m.) is unchanged.\nCould you therefore let us know by this Friday how many desks and chairs you will use at your booth on the day? Also, if you are sending product display panels or the like to the venue in advance, please make sure they arrive by the 1st of next month.\nIf anything is unclear, please feel free to contact us."
+    },
+    "questions": [
+      {
+        "q": "山口さんがこのメールを読んで、まずしなければならないことは何か。",
+        "options": [
+          "展示会の開場時刻が早まったことを、来場予定の客に知らせる。",
+          "展示に使うパネルを、来月1日までに会場に届くよう送っておく。",
+          "ブースで使う机といすの数を、今週中に石井さんに知らせる。",
+          "準備の開始が早まったので、展示会に出る日を変えてもらう。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「当日ブースで使用される机といすの数を、今週金曜日までにお知らせいただけますでしょうか」。\n推理：邮件明确请求的回复只有这一项，期限是本周五，即「今週中」。\n容易错：展板只是「送られる場合は」才需要注意，而且期限在下个月，不是“首先”要做的事；提前的是布置开始时间，开馆时间「変更はございません」。",
+          "en": "Evidence: 「当日ブースで使用される机といすの数を、今週金曜日までにお知らせいただけますでしょうか」.\nReasoning: The only thing the email asks for is this reply, due this Friday — 「今週中」.\nTrap: The panels matter only 「送られる場合は」, and their deadline is next month, so they aren't the first task; it's the set-up time that moved, while the opening time has 「変更はございません」."
+        },
+        "wrong": [
+          {
+            "zh": "提前的是参展商的布置开始时间，开馆时间「変更はございません」。",
+            "en": "Only the set-up time moved; the opening time has 「変更はございません」."
+          },
+          {
+            "zh": "寄展板只在「送られる場合は」才需要，而且期限在下月1日，不是首先必须做的事。",
+            "en": "Sending panels applies only 「送られる場合は」 and is due next month; it isn't the first must-do."
+          },
+          null,
+          {
+            "zh": "邮件只通知时间提前，没有说可以改参展日期，也没有这样的请求。",
+            "en": "The email just reports the earlier set-up; it neither offers nor asks for a change of date."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p5",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "人にほめられると、つい「いえいえ、そんなことありません」と否定してしまう。謙遜は美徳だと教えられて育ったせいだろう。ところがある時、後輩が作った資料をほめたところ、「いえ、全然だめです」と返され、何とも言えない気持ちになった。こちらの言葉を受け取ってもらえなかったように感じたのだ。それ以来、ほめられたら、まず「ありがとうございます」と言うようにしている。照れくさくはあるが、相手の好意を素直に受け取ることも、礼儀の一つなのではないかと思う。",
+    "tr": {
+      "zh": "被别人夸奖时，我总会不由自主地否认：“哪里哪里，没有的事。”大概是因为从小被教育谦虚是美德吧。可是有一次，我夸奖后辈做的资料，对方却回答“不，完全不行”，我心里有种说不出的滋味，感觉自己的话没有被接受。从那以后，被夸奖时我会先说“谢谢”。虽然有点难为情，但我想，坦率地接受对方的好意，或许也是一种礼貌。",
+      "en": "When someone praises me, I can't help denying it: ‘Oh no, not at all.’ It's probably because I was brought up being told modesty is a virtue. But once, when I praised a document a junior colleague had made and got back ‘No, it's no good at all,’ I felt something hard to put into words — as if my words had not been accepted. Since then, when I'm praised, I make a point of first saying ‘Thank you.’ It's a little embarrassing, but I think accepting someone's goodwill as it is may also be a form of good manners."
+    },
+    "questions": [
+      {
+        "q": "筆者は、ほめられたときの返事について、どう考えているか。",
+        "options": [
+          "ほめる側の気持ちを考えれば、礼を言って受け止めたほうがよい。",
+          "謙遜は美徳なので、ほめられても否定するのが礼儀にかなっている。",
+          "ほめられて照れくさいときは、相手のこともほめ返すとよい。",
+          "後輩をほめると困らせてしまうので、あまりほめないほうがよい。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「こちらの言葉を受け取ってもらえなかったように感じたのだ」；「相手の好意を素直に受け取ることも、礼儀の一つなのではないかと思う」。\n推理：作者站在夸人一方时体会到被否认的失落，于是改为先道谢；正确选项把这段经历和结论合在一起改写。\n容易错：「謙遜は美徳」是作者从小被教的观念，后文用「ところが」转折，已经不是作者现在的看法。",
+          "en": "Evidence: 「こちらの言葉を受け取ってもらえなかったように感じたのだ」; 「相手の好意を素直に受け取ることも、礼儀の一つなのではないかと思う」.\nReasoning: On the praising side, the writer felt let down by a denial, so now thanks people first; the right option paraphrases that experience and the conclusion together.\nTrap: 「謙遜は美徳」 is what the writer was taught as a child; the 「ところが」 that follows turns away from it."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「謙遜は美徳」是从小被教的观念，作者后来改变了做法，认为坦率接受也是礼貌。",
+            "en": "「謙遜は美徳」 is what he was taught; he has since changed and sees accepting praise as polite."
+          },
+          {
+            "zh": "文中没有提到要反过来夸奖对方，作者的做法是先说「ありがとうございます」。",
+            "en": "Nothing is said about praising back; his habit is to say 「ありがとうございます」 first."
+          },
+          {
+            "zh": "作者并没有因此不再夸后辈，他反省的是自己被夸时的回应方式。",
+            "en": "He doesn't stop praising juniors; what he rethinks is how he answers praise."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p6",
+    "type": "short",
+    "difficulty": 1,
+    "passage": "二つの選択肢のどちらにするか、どうしても決められないときは、コインを投げてみるといい、と言う人がいる。表が出たらA、裏が出たらBと決めて投げるのだ。ただし、大事なのはコインの結果に従うことではない。コインが空中にある間、人は無意識のうちに「こちらが出てほしい」と願っているものだ。また、結果を見た瞬間にがっかりしたなら、本当はもう一方を選びたかったということになる。つまり、コインは代わりに決めてくれる道具ではなく、自分の本当の気持ちに気づかせてくれる道具なのである。",
+    "tr": {
+      "zh": "有人说，在两个选项之间怎么也拿不定主意的时候，不妨扔一下硬币：定好正面朝上选A、反面朝上选B，然后扔出去。不过，重要的并不是服从硬币的结果。硬币在空中的那段时间，人会在无意识中盼着“希望是这一面”。另外，如果在看到结果的一瞬间感到失望，那就说明其实你想选的是另一个。也就是说，硬币不是替你做决定的工具，而是让你察觉到自己真实想法的工具。",
+      "en": "Some people say that when you simply can't decide between two options, you should try tossing a coin: heads for A, tails for B. What matters, though, is not following the result. While the coin is in the air, people unconsciously find themselves hoping ‘let it be this one’. And if you feel disappointed the moment you see the result, it means you really wanted the other option. In other words, a coin is not a tool that decides for you but one that makes you notice what you really feel."
+    },
+    "questions": [
+      {
+        "q": "この文章によると、迷ったときにコインを投げると、どのような効果があるか。",
+        "options": [
+          "結果に従うと決めておけば、迷う時間を短くすることができる。",
+          "運に任せて決めるので、うまくいかなくても後悔せずに済む。",
+          "二つの選択肢の長所と短所を、落ち着いて比べられるようになる。",
+          "自分が本当はどちらを望んでいるのかが、はっきりしてくる。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「コインは代わりに決めてくれる道具ではなく、自分の本当の気持ちに気づかせてくれる道具なのである」。\n推理：硬币在空中时会盼着某一面、看到结果会失望，这些反应暴露了自己真正想选哪个；正确选项是对「本当の気持ちに気づかせてくれる」的改写。\n容易错：说“服从结果就能少犹豫”的选项与「大事なのはコインの結果に従うことではない」相反。",
+          "en": "Evidence: 「コインは代わりに決めてくれる道具ではなく、自分の本当の気持ちに気づかせてくれる道具なのである」.\nReasoning: Hoping for one side mid-air, or feeling let down by the result, reveals which option you really want; the right option rewords 「本当の気持ちに気づかせてくれる」.\nTrap: Following the result to save time contradicts 「大事なのはコインの結果に従うことではない」."
+        },
+        "wrong": [
+          {
+            "zh": "文中明说「大事なのはコインの結果に従うことではない」。",
+            "en": "The text says outright 「大事なのはコインの結果に従うことではない」."
+          },
+          {
+            "zh": "文中没有提到失败后是否后悔，硬币的作用不是“交给运气”。",
+            "en": "Regret after failure isn't mentioned; the coin's role isn't leaving things to luck."
+          },
+          {
+            "zh": "文中讲的是察觉自己的感受，没有说能冷静比较优缺点。",
+            "en": "The passage is about noticing your feelings, not weighing pros and cons calmly."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p7",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "山あいを走るローカル線の小さな駅が、五年前に無人駅になった。駅員がいなくなると、待合室は昼間でも薄暗く、利用者はますます減っていった。このままでは駅そのものがなくなってしまうのではないか。そう心配した地元の住民たちが鉄道会社に相談し、使われなくなった駅務室を借りて、週末だけ営業するカフェを始めた。\n店に立つのは、六十代から七十代の住民がほとんどだ。メニューは地元の野菜を使ったスープとおにぎり、それにコーヒーだけで、値段も安い。もうけを出すことが目的ではないからだ。売り上げは材料費のほか、駅の掃除や花壇の手入れに使われている。店の壁には、駅がにぎやかだったころの古い写真が飾られていて、それを懐かしそうに眺めながら、昔話を始める年配の客も少なくない。\n始めたころ、客は近所の顔なじみばかりだった。状況が変わったのは二年目、カフェを訪れた旅行者がSNSに写真を載せたことがきっかけだった。今では、わざわざこのカフェを目当てに電車に乗ってくる人もいて、週末の乗客数は無人駅になる前を上回っているという。\n代表の女性は「駅を守ろうと思って始めたけれど、助けられているのは私たちのほうかもしれない」と笑う。一人暮らしの高齢者が多いこの地域で、カフェは住民同士が顔を合わせ、遠くから来た人と言葉を交わす場にもなっている。駅は、電車に乗るためだけの場所ではなくなりつつある。",
+    "tr": {
+      "zh": "一条在山间行驶的地方铁路线上，有个小车站五年前变成了无人站。站务员一走，候车室白天也昏暗，乘客越来越少。再这样下去，车站本身会不会消失？担心这一点的当地居民与铁路公司商量，借下了不再使用的站务室，开了一家只在周末营业的咖啡馆。\n店里站柜台的几乎都是六七十岁的居民。菜单只有用当地蔬菜做的汤和饭团，再加上咖啡，价格也便宜，因为目的不是赚钱。营业额除了材料费，还用于打扫车站和打理花坛。店里的墙上挂着车站热闹时期的老照片，看着照片怀念地聊起往事的年长客人也不少。\n刚开始时，客人全是附近的熟面孔。情况在第二年发生了变化，起因是来访的游客把照片发到了社交网络上。如今，甚至有人专门冲着这家咖啡馆坐电车过来，据说周末的乘客数已经超过了变成无人站之前。\n负责人是一位女性，她笑着说：“本来是想守护车站才开始的，可说不定被帮助的反而是我们。”在这个独居老人很多的地区，咖啡馆也成了居民彼此见面、与远道而来的人交谈的地方。车站正在变得不再只是坐电车的地方。",
+      "en": "Five years ago a small station on a rural line running through the mountains became unstaffed. With no staff, the waiting room was gloomy even by day and passengers grew ever fewer. Would the station itself disappear if things went on like this? Worried about that, local residents consulted the railway company, rented the disused station office and opened a café that operates only at weekends.\nThe people behind the counter are mostly residents in their sixties and seventies. The menu is just soup made with local vegetables, rice balls and coffee, and prices are low, because making a profit isn't the aim. Takings go on ingredients and on cleaning the station and looking after its flowerbeds. On the walls hang old photos from the days when the station was busy, and quite a few older customers gaze at them fondly and start reminiscing.\nAt first the customers were all familiar faces from the neighbourhood. Things changed in the second year, when a traveller who visited the café posted photos on social media. Now some people take the train just to come to the café, and weekend passenger numbers are said to exceed those before the station became unstaffed.\n‘We started it to save the station, but maybe we're the ones being helped,’ laughs the woman who heads the group. In an area with many elderly people living alone, the café has also become a place where residents meet each other and chat with people from far away. The station is ceasing to be just a place for catching trains."
+    },
+    "questions": [
+      {
+        "q": "住民たちがカフェを始めたのはなぜか。",
+        "options": [
+          "鉄道会社から、空いている駅務室を使ってほしいと頼まれたから",
+          "地元の野菜を売って、地域の収入を少しでも増やしたかったから",
+          "駅の利用者が減り続け、駅がなくなるのではないかと心配したから",
+          "旅行者が増えたのに、駅に休める場所がなくて困っていたから"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「このままでは駅そのものがなくなってしまうのではないか。そう心配した地元の住民たちが…カフェを始めた」。\n推理：无人化后乘客越来越少，居民担心车站被撤，于是开店；正确选项是对这一句的改写。\n容易错：是居民主动「鉄道会社に相談し」，不是公司来请求；游客增多是开店第二年以后的事，不是起因。",
+          "en": "Evidence: 「このままでは駅そのものがなくなってしまうのではないか。そう心配した地元の住民たちが…カフェを始めた」.\nReasoning: After the station went unstaffed and passengers kept falling, residents feared it would be closed, so they opened the café; the right option paraphrases that.\nTrap: The residents 「鉄道会社に相談し」 — the company didn't ask them; and the tourists came from the second year on, so they weren't the reason."
+        },
+        "wrong": [
+          {
+            "zh": "是居民主动「鉄道会社に相談し」，不是铁路公司来请求。",
+            "en": "The residents 「鉄道会社に相談し」; the company didn't ask them."
+          },
+          {
+            "zh": "文中说「もうけを出すことが目的ではない」，目的不是增加收入。",
+            "en": "The text says 「もうけを出すことが目的ではない」 — income wasn't the aim."
+          },
+          null,
+          {
+            "zh": "游客增多是开店第二年以后的事，顺序弄反了。",
+            "en": "The tourists came only from the second year; this reverses the order."
+          }
+        ]
+      },
+      {
+        "q": "「助けられているのは私たちのほうかもしれない」とあるが、どういうことか。",
+        "options": [
+          "鉄道会社が、駅務室を安い料金で貸してくれているということ",
+          "カフェが、住民にとっても人と関わり合える場になっているということ",
+          "カフェの売り上げで、住民が生活費を補えるようになったということ",
+          "旅行者が、駅の掃除や花壇の手入れを手伝ってくれるということ"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「一人暮らしの高齢者が多いこの地域で、カフェは住民同士が顔を合わせ、遠くから来た人と言葉を交わす場にもなっている」。\n推理：画线的话紧接着这一句来解释：本想帮车站，结果独居老人多的居民自己也得到了见面、交流的场所，所以说“被帮助的是我们”。\n容易错：文中没有提到租金或游客帮忙打扫，这些都是凭常识的推测。",
+          "en": "Evidence: 「一人暮らしの高齢者が多いこの地域で、カフェは住民同士が顔を合わせ、遠くから来た人と言葉を交わす場にもなっている」.\nReasoning: The next sentence explains her remark: they set out to help the station, but residents — many elderly and living alone — gained a place to meet and talk, so ‘we're the ones being helped’.\nTrap: Rent and tourists helping with cleaning are never mentioned; those are guesses from common sense."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有提到租金高低，她说的“被帮助”是指与人交流。",
+            "en": "Rent is never mentioned; ‘being helped’ refers to contact with people."
+          },
+          null,
+          {
+            "zh": "店不以赚钱为目的，营业额用于材料和车站维护，不是居民的生活费。",
+            "en": "The café isn't run for profit; takings go on ingredients and upkeep, not residents' living costs."
+          },
+          {
+            "zh": "打扫和花坛用的是营业额，没有说游客来帮忙。",
+            "en": "Cleaning and flowerbeds are paid for from takings; tourists helping isn't mentioned."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p8",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "三年前、職場に耳の不自由な同僚が入ってきた。経理の担当で、席は私の隣だった。仕事のやり取りは筆談やメールで十分にできたし、彼女も困っている様子はなかった。それでも、昼休みに皆が雑談で笑っているとき、彼女だけが一人で黙って弁当を食べているのが気になっていた。\nそこで、市が開いている手話の講座に通い始めた。週に一度、仕事帰りに二時間。受講者は十人ほどで、福祉の仕事をしている人や、家族に耳の不自由な人がいるという人がほとんどだった。四十を過ぎて新しいことを覚えるのは思った以上に大変で、前の週に習った単語を次の週にはほとんど忘れている、ということの繰り返しだった。通勤の電車の中で、指を小さく動かして復習するのが日課になった。\n半年ほどたったある朝、思い切って彼女に「おはよう」と手話で伝えてみた。彼女は一瞬驚いた顔をして、それから笑って、ゆっくりと何か返してくれた。正直に言うと、何と言われたのかは分からなかった。けれども、そのとき初めて、彼女と本当に挨拶を交わせたような気がした。\n今でも私の手話は上手とは言えず、込み入った話になると結局は筆談に頼ってしまう。ただ、最近は彼女のほうから、私の間違いを笑いながら直してくれるようになった。その様子を見ていた向かいの席の同僚も、簡単な挨拶なら手話でするようになった。言葉を学ぶというのは、単語や文法を覚えること以上に、相手の世界に一歩近づこうとすることなのかもしれない。",
+    "tr": {
+      "zh": "三年前，单位来了一位听力有障碍的同事。她负责会计，座位就在我旁边。工作上的沟通靠笔谈和邮件就完全够了，她也看不出有什么为难。尽管如此，午休时大家闲聊说笑，只有她一个人默默地吃便当，这让我很在意。\n于是，我开始去上市里开的手语课。每周一次，下班后两小时。学员有十个人左右，大多是从事福利工作的人，或者家里有听力障碍者的人。过了四十岁再学新东西比想象中难得多，上周学的单词到下周几乎全忘了，这样的情况反反复复。在上班的电车里悄悄动着手指复习，成了我每天的功课。\n大约过了半年，一天早上，我鼓起勇气用手语对她说了声“早上好”。她一瞬间露出惊讶的表情，然后笑了，慢慢地回了我些什么。说实话，我没看懂她说了什么。但是，那一刻我第一次觉得，自己真正和她互相打了招呼。\n现在我的手语也说不上好，一谈到复杂的事情，最后还是得靠笔谈。不过最近，她会主动笑着纠正我的错误了。看到这情景，坐在对面的同事也开始用手语打简单的招呼了。学语言，或许比记住单词和语法更重要的，是试着向对方的世界靠近一步。",
+      "en": "Three years ago a colleague with a hearing impairment joined our workplace. She worked in accounts, at the desk next to mine. Work matters could be handled perfectly well in writing or by email, and she didn't seem to be having any trouble. Even so, it bothered me that at lunchtime, while everyone laughed over small talk, she alone ate her lunch in silence.\nSo I started going to a sign-language class run by the city: once a week, two hours after work. There were about ten of us, most of them people who worked in social care or had a deaf family member. Learning something new past forty was harder than I'd expected, and again and again I found I had forgotten nearly all of one week's words by the next. Going over them on the train to work, moving my fingers discreetly, became a daily routine.\nOne morning about six months later, I took the plunge and signed ‘good morning’ to her. For a moment she looked surprised; then she smiled and slowly signed something back. To be honest, I didn't understand what she said. But at that moment I felt, for the first time, that we had truly greeted each other.\nMy signing still isn't good, and when things get complicated I end up relying on writing. Lately, though, she has started correcting my mistakes herself, laughing as she does. Seeing this, the colleague who sits opposite has begun signing simple greetings too. Learning a language may be less about memorising words and grammar than about trying to take a step closer to the other person's world."
+    },
+    "questions": [
+      {
+        "q": "筆者が手話を習い始めたのはなぜか。",
+        "options": [
+          "同僚と仕事の連絡をするとき、筆談ではうまく伝わらなかったから",
+          "同僚が、周りの人たちの会話に加われずにいるように見えたから",
+          "同僚に、手話を覚えて話しかけてほしいと頼まれたから",
+          "市の講座が、仕事の後に通える時間に開かれていたから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「昼休みに皆が雑談で笑っているとき、彼女だけが一人で黙って弁当を食べているのが気になっていた。そこで、…手話の講座に通い始めた」。\n推理：「そこで」承接前文，学手语的原因是看到她在闲聊中被落下；正确选项把这一场面概括为“没能加入周围的谈话”。\n容易错：工作沟通「筆談やメールで十分にできた」，不是原因；讲座下班后能去只是条件，不是动机。",
+          "en": "Evidence: 「昼休みに皆が雑談で笑っているとき、彼女だけが一人で黙って弁当を食べているのが気になっていた。そこで、…手話の講座に通い始めた」.\nReasoning: 「そこで」 links the class to that scene: she seemed left out of the chat; the right option sums it up as not joining in others' conversation.\nTrap: Work communication was 「筆談やメールで十分にできた」, so it wasn't the reason; the class's after-work timing is a circumstance, not a motive."
+        },
+        "wrong": [
+          {
+            "zh": "文中说工作沟通「筆談やメールで十分にできた」。",
+            "en": "The text says work matters were 「筆談やメールで十分にできた」."
+          },
+          null,
+          {
+            "zh": "文中没有说同事提出过请求，是作者自己注意到后决定的。",
+            "en": "She never asked; the writer decided after noticing her."
+          },
+          {
+            "zh": "上课时间只是能去的条件，「そこで」前面讲的才是动机。",
+            "en": "The class time only made it possible; the motive comes before 「そこで」."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考えに最も近いものはどれか。",
+        "options": [
+          "言葉を学ぶときは、何よりもまず単語と文法を正確に覚えるべきだ。",
+          "言葉を学ぶことは、相手を理解しようと歩み寄ることでもある。",
+          "手話が上手にならなければ、相手と本当に分かり合うことはできない。",
+          "同僚と親しくなるには、仕事以外の場で話す時間を作るべきだ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「言葉を学ぶというのは、単語や文法を覚えること以上に、相手の世界に一歩近づこうとすることなのかもしれない」。\n推理：作者的手语至今不熟练，但同事开始主动纠正他，关系变近了；结论句把学语言看成向对方靠近，正确选项用「歩み寄る」改写了「一歩近づこうとする」。\n容易错：作者手语「上手とは言えず」却已经和同事亲近起来，所以“学不好就无法相互理解”与全文相反。",
+          "en": "Evidence: 「言葉を学ぶというのは、単語や文法を覚えること以上に、相手の世界に一歩近づこうとすることなのかもしれない」.\nReasoning: His signing is still poor, yet she now corrects him herself and they have grown closer; the closing line sees learning a language as moving towards the other person, which the right option rewords as 「歩み寄る」.\nTrap: His signing is 「上手とは言えず」 yet they have become close, so ‘no real understanding until you're good’ runs against the whole text."
+        },
+        "wrong": [
+          {
+            "zh": "结论句说的是「単語や文法を覚えること以上に」，作者认为更重要的是靠近对方。",
+            "en": "The conclusion says 「単語や文法を覚えること以上に」 — getting closer matters more."
+          },
+          null,
+          {
+            "zh": "作者手语「上手とは言えず」，却已经和同事亲近起来，与此相反。",
+            "en": "His signing is 「上手とは言えず」, yet they have grown close — the opposite."
+          },
+          {
+            "zh": "文中没有提到在工作以外的场合交谈，作者的方法是学手语。",
+            "en": "Talking outside work isn't mentioned; his way was learning to sign."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p9",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "ある中堅メーカーでは、月に一度、「失敗報告会」という会議を開いている。社員が自分の仕事での失敗を発表し、その原因と、そこから学んだことを全員で話し合うものだ。発表した人は、失敗の大小にかかわらず、その場で拍手を受ける。会の名前を聞いて驚く取引先も多いが、社員の間ではすっかり定着している。\nこの会を始めたのは、三年前に就任した社長である。当時、社内ではトラブルが起きても報告が遅れ、問題が大きくなってから明るみに出ることが続いていた。調べてみると、失敗を報告すると評価が下がるのではないかと恐れ、一人で何とかしようとする社員が多かったという。社長は「失敗そのものより、失敗を隠すことのほうが会社にとって危険だ」と考えた。\nもっとも、最初から順調だったわけではない。初めのうちは、発表されるのは誰も傷つかないような小さな失敗ばかりで、議論も盛り上がらなかった。流れが変わったのは、社長自身が、若いころに大きな取引を失った経験を細かく語ってからだ。それ以来、管理職も若手も、以前なら口にしなかったような失敗を話すようになった。発表のあとには、同じ失敗を防ぐための工夫が、部署を越えて共有されるようにもなっている。\n現在、トラブルが報告されるまでの時間は、会を始める前の半分ほどに縮まった。一方で、失敗の件数そのものはそれほど減っていない。しかし、社長はそれを問題だとは考えていない。「挑戦すれば失敗は起きる。大切なのは、同じ失敗を二度繰り返さないことだ」と話している。",
+    "tr": {
+      "zh": "某中型制造企业每月开一次名为“失败报告会”的会议。员工发表自己工作中的失败，大家一起讨论其原因以及从中学到的东西。发表的人无论失败大小，都会当场获得掌声。听到这个会的名字而吃惊的客户不少，但在员工之间它已经完全扎下了根。\n开始这个会的是三年前上任的社长。当时公司里即使出了问题，报告也总是迟迟不来，常常是问题闹大了才曝光。调查后发现，很多员工担心报告失败会降低对自己的评价，就想一个人设法解决。社长认为：“比起失败本身，隐瞒失败对公司更危险。”\n不过，一开始并不顺利。起初发表的净是些不伤任何人的小失败，讨论也热闹不起来。转折出现在社长本人详细讲述了自己年轻时丢掉一笔大生意的经历之后。从那以后，无论管理层还是年轻员工，都开始说出以前绝不会提的失败。发表之后，防止同样失败的办法也开始跨部门共享。\n现在，问题从发生到被报告的时间缩短到了开会以前的一半左右。另一方面，失败的件数本身并没有减少多少。但社长并不认为这是问题。他说：“只要挑战，就会有失败。重要的是不重复同样的失败。”",
+      "en": "A mid-sized manufacturer holds a meeting called the ‘failure report session’ once a month. Employees present a failure from their own work, and everyone discusses its causes and what was learned from it. Whoever presents gets a round of applause on the spot, however big or small the failure. Many business partners are surprised by the name, but among the staff it has become firmly established.\nThe session was started by the president who took office three years ago. At the time, when trouble arose in the company, reports came late, and problems kept coming to light only after they had grown large. An investigation found that many employees, fearing that reporting a failure would lower their evaluation, tried to deal with it on their own. The president concluded that ‘hiding failures is more dangerous for a company than the failures themselves.’\nIt didn't go smoothly from the start, though. At first only small failures that hurt no one were presented, and the discussion never took off. The turning point came when the president himself described in detail how, when he was young, he had lost a big deal. After that, managers and young staff alike began talking about failures they would never have mentioned before. After each presentation, ways to prevent the same failure are now shared across departments as well.\nToday the time it takes for trouble to be reported has shrunk to about half what it was before the sessions began. The number of failures itself, on the other hand, hasn't fallen much. But the president doesn't see that as a problem. ‘If you take on challenges, failures will happen,’ he says. ‘What matters is not making the same mistake twice.’"
+    },
+    "questions": [
+      {
+        "q": "社長が「失敗報告会」を始めたのは、社内にどのような問題があったからか。",
+        "options": [
+          "社員が評価を気にして失敗を隠そうとし、問題への対応が遅れていた。",
+          "失敗した社員を上司が厳しく責めるので、社内の雰囲気が悪くなっていた。",
+          "社員が新しい仕事に挑戦しようとせず、同じ失敗が何度も起きていた。",
+          "トラブルの件数が年々増え、大きな取引を失うことが続いていた。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「トラブルが起きても報告が遅れ、問題が大きくなってから明るみに出ることが続いていた」；「失敗を報告すると評価が下がるのではないかと恐れ、一人で何とかしようとする社員が多かった」。\n推理：员工怕影响评价而不报告→问题闹大才曝光，即应对迟缓；正确选项把原因和结果合在一起改写。\n容易错：“丢掉大生意”是社长年轻时自己的经历，不是当时公司的问题；文中也没有说上司严厉指责。",
+          "en": "Evidence: 「トラブルが起きても報告が遅れ、問題が大きくなってから明るみに出ることが続いていた」; 「失敗を報告すると評価が下がるのではないかと恐れ、一人で何とかしようとする社員が多かった」.\nReasoning: Fearing for their evaluation, staff didn't report, so problems surfaced only once large — a slow response. The right option rewords cause and effect together.\nTrap: Losing a big deal was the president's own experience when young, not the company's problem then; harsh bosses are never mentioned."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有说上司严厉指责，员工是自己担心「評価が下がる」。",
+            "en": "No harsh bosses are mentioned; staff themselves feared 「評価が下がる」."
+          },
+          {
+            "zh": "“同样的失败反复发生”文中没有作为当时的问题提到，问题是报告迟缓。",
+            "en": "Repeated failures aren't given as the problem then; late reporting was."
+          },
+          {
+            "zh": "丢掉大生意是社长年轻时的经历；文中也没有说问题件数逐年增加。",
+            "en": "Losing a big deal was the president's youthful experience; rising trouble counts aren't mentioned."
+          }
+        ]
+      },
+      {
+        "q": "この会社について、文章の内容と合うものはどれか。",
+        "options": [
+          "会を始めてから、失敗の件数が以前の半分ほどに減った。",
+          "報告は早くなったが、失敗の数は大きくは変わっていない。",
+          "失敗の件数があまり減らないことを、社長は心配している。",
+          "発表されるのは、今でも誰も傷つかない小さな失敗が多い。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「トラブルが報告されるまでの時間は、会を始める前の半分ほどに縮まった。一方で、失敗の件数そのものはそれほど減っていない」。\n推理：缩短一半的是“报告所需时间”，失败件数则「それほど減っていない」；正确选项两半分别对应。\n容易错：把「半分ほど」安到失败件数上；社长「問題だとは考えていない」，并不担心。",
+          "en": "Evidence: 「トラブルが報告されるまでの時間は、会を始める前の半分ほどに縮まった。一方で、失敗の件数そのものはそれほど減っていない」.\nReasoning: What halved is the time until reporting; the number of failures 「それほど減っていない」. Each half of the right option matches one of these.\nTrap: Attaching 「半分ほど」 to the number of failures; and the president 「問題だとは考えていない」, so he isn't worried."
+        },
+        "wrong": [
+          {
+            "zh": "减半的是报告所需的时间，失败件数「それほど減っていない」。",
+            "en": "What halved is the reporting time; failures 「それほど減っていない」."
+          },
+          null,
+          {
+            "zh": "社长「それを問題だとは考えていない」，并不担心。",
+            "en": "The president 「それを問題だとは考えていない」 — he isn't worried."
+          },
+          {
+            "zh": "只发表小失败是「初めのうち」的情况，社长讲述后就变了。",
+            "en": "Only small failures came up 「初めのうち」; that changed after the president spoke."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p13",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "最近、よく買っていたお菓子の袋を開けて、中身が以前より少ないと感じた。調べてみると、値段はそのままで、内容量が一割ほど減っていた。袋の大きさもほとんど変わっていないので、言われなければ気づかない人も多いだろう。\nこうした「見えない値上げ」は、ここ数年、食品や日用品で目立つようになった。原材料や輸送の費用が上がる中、メーカーとしては値段を上げたいが、値札の数字が変わると客が離れてしまう。そこで、量を少しずつ減らすことで、値上げを目立たなくしているのである。箱の底を高くしたり、一個あたりの大きさを小さくしたりする例もあるという。\nメーカーの事情は理解できる。それでも、私はこのやり方に割り切れないものを感じる。値段が上がれば、買う側はそれを見て、買うかどうかを判断できる。ところが量が減った場合、多くの人は気づかないまま同じ商品を買い続ける。つまり、判断する機会そのものが奪われてしまうのだ。\nもちろん、買う側にもできることはある。値札の下に小さく書かれている「百グラムあたりの価格」を見る習慣をつければ、量が減ったことにも、他の商品との違いにも気づきやすくなる。ただ、忙しい毎日の買い物で、一つ一つの商品をそこまで確かめるのは簡単ではない。\n量を減らすなら、そのことをはっきり知らせてほしい。正直に「量を減らしました」と書いてある商品があれば、私はむしろその会社を信頼して、買い続けるだろう。買う側が納得して選べるかどうかは、値段の高さ以上に大切なことだと思う。",
+    "tr": {
+      "zh": "最近打开一袋常买的零食，感觉里面的东西比以前少了。一查才知道，价格没变，内容量却减少了一成左右。袋子的大小也几乎没变，所以如果没人说，很多人大概都不会发现。\n这种“看不见的涨价”，这几年在食品和日用品中越来越明显。原材料和运输费用上涨，厂家想提价，可价签上的数字一变，顾客就会流失。于是，他们一点点减少分量，让涨价不那么显眼。据说还有把盒底垫高、把每一个做小的例子。\n厂家的苦衷可以理解。尽管如此，我对这种做法还是感到难以释怀。价格上涨的话，买的人看得到，能判断买还是不买。可如果分量减少了，很多人会在没有察觉的情况下继续买同样的商品。也就是说，连判断的机会本身都被夺走了。\n当然，买的一方也有能做的事。如果养成看价签下面小字写的“每百克价格”的习惯，就更容易发现分量减少了，也更容易看出和其他商品的差别。只是，在忙碌的日常购物中，要把每件商品都确认到这个地步并不容易。\n如果要减量，希望能明确告知。如果有商品老老实实写着“我们减少了分量”，我反而会信任那家公司，继续购买。我认为，买的人能否在认可的基础上做选择，比价格高低更重要。",
+      "en": "Recently I opened a bag of a snack I often buy and felt there was less inside than before. When I looked into it, the price was the same but the contents had shrunk by about ten per cent. The bag was hardly any smaller, so many people probably wouldn't notice unless told.\nThis kind of ‘invisible price rise’ has become common in food and household goods over the past few years. With raw materials and transport costing more, makers want to raise prices, but if the number on the price tag changes, customers drift away. So they make the rise less noticeable by cutting quantities little by little. Some reportedly raise the bottom of the box or make each piece smaller.\nI can understand the makers' position. Even so, something about this practice sits uneasily with me. When a price goes up, buyers can see it and decide whether to buy. But when the quantity shrinks, many people keep buying the same product without noticing. In other words, the very chance to decide is taken away from them.\nOf course, there are things buyers can do too. If you get into the habit of checking the ‘price per 100 g’ printed in small type under the price tag, it becomes easier to notice both that the quantity has fallen and how a product compares with others. But in busy everyday shopping, checking every single product that carefully isn't easy.\nIf they're going to reduce the quantity, I want them to say so clearly. If a product said honestly ‘We have reduced the quantity,’ I would actually trust that company more and keep buying from it. Whether buyers can choose with full understanding matters, I think, more than how high the price is."
+    },
+    "questions": [
+      {
+        "q": "筆者が、量を減らすやり方に割り切れないものを感じるのはなぜか。",
+        "options": [
+          "値段が上がるよりも、量が減るほうが客にとって損になるから。",
+          "量が減っても袋の大きさが同じで、資源の無駄になるから。",
+          "気づかないうちに、買うかどうかを判断する機会を失うから。",
+          "原材料の費用が上がったことを、メーカーが隠しているから。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「ところが量が減った場合、多くの人は気づかないまま同じ商品を買い続ける。つまり、判断する機会そのものが奪われてしまうのだ」。\n推理：「割り切れない」之后作者拿涨价作对比：涨价看得见，可以判断；减量看不见，判断的机会被夺走。「つまり」后面就是理由。\n容易错：说“减量比涨价更吃亏”的选项把问题说成了金额多少，作者在意的是能不能察觉、能不能判断。",
+          "en": "Evidence: 「ところが量が減った場合、多くの人は気づかないまま同じ商品を買い続ける。つまり、判断する機会そのものが奪われてしまうのだ」.\nReasoning: After 「割り切れない」 the writer contrasts it with a price rise: a rise is visible and lets you decide; a cut isn't, so the chance to decide is lost. The reason follows 「つまり」.\nTrap: The ‘a cut costs more than a rise’ option makes it about money; the writer's concern is noticing and being able to decide."
+        },
+        "wrong": [
+          {
+            "zh": "作者没有比较哪种更吃亏，问题在于减量让人察觉不到。",
+            "en": "The writer doesn't compare which costs more; the problem is that a cut goes unnoticed."
+          },
+          {
+            "zh": "袋子大小没变只是说明为什么难以发现，文中没有谈资源浪费。",
+            "en": "The unchanged bag only explains why it's hard to notice; waste of resources isn't discussed."
+          },
+          null,
+          {
+            "zh": "原材料涨价是作者介绍的背景，并说「メーカーの事情は理解できる」，没有说厂家隐瞒了它。",
+            "en": "Rising costs are given as background the writer understands (「メーカーの事情は理解できる」), not as something hidden."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "options": [
+          "メーカーは量を減らさずに、値段を上げるほうを選ぶべきだ。",
+          "量を減らすときは、そのことを客にはっきり知らせるべきだ。",
+          "客は、すべての商品の百グラムあたりの価格を確かめるべきだ。",
+          "商品を選ぶときは、値段の安さを何よりも大切にするべきだ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「量を減らすなら、そのことをはっきり知らせてほしい」；「買う側が納得して選べるかどうかは、値段の高さ以上に大切なことだと思う」。\n推理：最后一段是结论：作者不反对减量本身，只要明确告知，能让顾客在知情下选择。\n容易错：说“应该涨价而不是减量”的选项过头了：作者的条件是「減らすなら知らせて」，并没有要求厂家别减量。说“顾客应确认每百克价格”的选项与「簡単ではない」相反。",
+          "en": "Evidence: 「量を減らすなら、そのことをはっきり知らせてほしい」; 「買う側が納得して選べるかどうかは、値段の高さ以上に大切なことだと思う」.\nReasoning: The last paragraph is the conclusion: the writer doesn't object to smaller quantities as such, only wants them stated clearly so buyers can choose knowingly.\nTrap: The ‘raise prices instead’ option goes too far: the condition is 「減らすなら知らせて」, not ‘don't reduce’. The ‘check every price per 100 g’ option clashes with 「簡単ではない」."
+        },
+        "wrong": [
+          {
+            "zh": "作者说「量を減らすなら…知らせてほしい」，接受减量，只要求告知，没有要求改成涨价。",
+            "en": "The writer accepts cuts if announced (「量を減らすなら…知らせてほしい」) and doesn't demand a price rise instead."
+          },
+          null,
+          {
+            "zh": "作者说每件都这样确认「簡単ではない」，并不把责任推给顾客。",
+            "en": "The writer says checking everything is 「簡単ではない」 and doesn't put the burden on buyers."
+          },
+          {
+            "zh": "作者说能否接受地选择「値段の高さ以上に大切」，并不认为便宜最重要。",
+            "en": "The writer puts informed choice above price (「値段の高さ以上に大切」), not cheapness."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p10",
+    "type": "tougou",
+    "difficulty": 2,
+    "intro": "次のAとBは、年賀状をやめることについての意見である。",
+    "passage": "A\n最近、「年賀状じまい」をする人が増えているという。これからは年賀状を出さないと知らせる、最後の年賀状のことだ。私も昨年、そうした一枚を受け取った。少し寂しかったが、気持ちはよく分かる。毎年何十枚もの年賀状を用意するのは、時間もお金もかかる。年末の忙しい時期に、宛名を一枚ずつ確かめながら書くのは、正直なところかなりの負担だ。普段からメールやSNSで連絡を取り合っているのなら、形だけの挨拶を無理に続ける必要はないだろう。大切なのは、やめる理由を丁寧に伝え、これからも付き合いを続けたいという気持ちを示すことだ。それさえできていれば、年賀状をやめたからといって、関係が切れてしまうわけではない。\nB\n年賀状じまいの話を聞くたびに、もったいないと感じる。たしかに準備は面倒だし、出す枚数を減らしたいという気持ちも理解できる。しかし、年賀状には、メールにはない役割がある。何年も会っていない恩師や昔の同僚とは、年に一度の年賀状だけでつながっているという人も多いはずだ。印刷された文面の横に、近況が一言書き添えてあるだけで、相手が元気に暮らしていることが分かり、ほっとするものだ。それをやめてしまえば、そのまま連絡が途絶えてしまうかもしれない。すべてをやめるのではなく、本当に大切な相手にだけでも、手書きの一言を添えて出し続けてはどうだろうか。",
+    "tr": {
+      "zh": "A\n据说最近“终止贺年卡”的人越来越多。这指的是通知对方今后不再寄贺年卡的最后一张贺年卡。我去年也收到了这样一张。虽然有点寂寞，但那种心情我很理解。每年准备几十张贺年卡，既费时间又费钱。在年底忙碌的时候，一张张核对着写收件人姓名地址，说实话是相当大的负担。如果平时就通过邮件和社交网络保持联系，就没有必要勉强延续形式上的问候吧。重要的是郑重地说明不再寄的理由，表达今后也想继续交往的心意。只要做到这一点，并不会因为不寄贺年卡，关系就断了。\nB\n每次听到终止贺年卡的事，我都觉得可惜。的确，准备起来很麻烦，想减少寄出的数量的心情我也能理解。但是，贺年卡有邮件所没有的作用。和多年未见的恩师、以前的同事，只靠一年一次的贺年卡维系联系的人应该也不少。印好的文字旁边只要附上一句近况，就能知道对方过得很好，让人放心。如果不寄了，联系或许就此中断。与其全部停掉，不如至少给真正重要的人，附上一句手写的话，继续寄下去，怎么样？",
+      "en": "A\nMore and more people are reportedly doing ‘nengajo-jimai’ — sending a last New Year's card that says they won't send cards from now on. Last year I received one myself. It made me a little sad, but I understand the feeling well. Preparing dozens of cards every year costs both time and money. Writing out the addresses one by one, checking each, in the busy end-of-year season is honestly quite a burden. If you already keep in touch by email or social media, there's no need to force yourself to keep up a greeting that is mere formality. What matters is to explain your reason for stopping politely and show that you want the relationship to continue. As long as you do that, stopping New Year's cards doesn't mean the relationship ends.\nB\nWhenever I hear about nengajo-jimai, I think it's a shame. True, preparing cards is a chore, and I can understand wanting to send fewer. But New Year's cards have a role email doesn't. Many people must be connected to a former teacher or old colleagues they haven't seen for years only through one card a year. Just a line of news added beside the printed message tells you the other person is doing well, and that is a relief. Stop that, and contact may simply die out. Rather than giving them all up, why not keep sending cards, with a handwritten line added, at least to the people who really matter?"
+    },
+    "questions": [
+      {
+        "q": "年賀状の準備について、AとBはどのように述べているか。",
+        "options": [
+          "Aは費用について述べているが、Bは準備については何も述べていない。",
+          "Aは手間がかかると述べているが、Bは準備も楽しみの一つだとしている。",
+          "AもBも、印刷などで工夫すれば準備の負担は減らせると述べている。",
+          "Aは手間や費用がかかると述べ、Bも準備が面倒なことは認めている。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：A「毎年何十枚もの年賀状を用意するのは、時間もお金もかかる」；B「たしかに準備は面倒だし」。\n推理：A把费时费钱作为理解停寄的理由；B用「たしかに〜しかし」先让步承认麻烦，再转入反对。两人都承认准备是负担。\n容易错：B虽然反对停寄，但没有说准备是乐趣；不能因为立场相反就认为B否认麻烦。",
+          "en": "Evidence: A 「毎年何十枚もの年賀状を用意するのは、時間もお金もかかる」; B 「たしかに準備は面倒だし」.\nReasoning: A cites time and money as why stopping is understandable; B concedes the chore with 「たしかに〜しかし」 before disagreeing. Both admit preparation is a burden.\nTrap: B opposes stopping but never calls preparation enjoyable; opposite positions don't mean B denies the hassle."
+        },
+        "wrong": [
+          {
+            "zh": "B明确说了「準備は面倒だし」。",
+            "en": "B does mention it: 「準備は面倒だし」."
+          },
+          {
+            "zh": "B说「たしかに準備は面倒だし」，没有说准备是乐趣。",
+            "en": "B says 「たしかに準備は面倒だし」 — not that it's enjoyable."
+          },
+          {
+            "zh": "两篇都没有提到用印刷等方法减轻负担。",
+            "en": "Neither text mentions printing or other ways to lighten the load."
+          },
+          null
+        ]
+      },
+      {
+        "q": "年賀状をやめることについて、AとBはどのような立場をとっているか。",
+        "options": [
+          "Aはやめるべきではないとし、Bは誰にも出さないことにしてかまわないとしている。",
+          "Aは寂しいのでやめないでほしいとし、Bは大切な相手にもやめてよいとしている。",
+          "AもBも、メールやSNSで代わりができるので、やめてもかまわないとしている。",
+          "Aは伝え方に気を配ればやめてもよいとし、Bは相手を選んで続けることを勧めている。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：A「大切なのは、やめる理由を丁寧に伝え、これからも付き合いを続けたいという気持ちを示すことだ」；B「すべてをやめるのではなく、本当に大切な相手にだけでも、…出し続けてはどうだろうか」。\n推理：A接受停寄，条件是好好说明理由；B不赞成全部停掉，建议只给重要的人继续寄。正确选项把A的条件概括为「伝え方に気を配れば」，B的建议概括为「相手を選んで続ける」。\n容易错：A说「少し寂しかった」，但紧接着「気持ちはよく分かる」，并不是反对停寄。",
+          "en": "Evidence: A 「大切なのは、やめる理由を丁寧に伝え、これからも付き合いを続けたいという気持ちを示すことだ」; B 「すべてをやめるのではなく、本当に大切な相手にだけでも、…出し続けてはどうだろうか」.\nReasoning: A accepts stopping provided the reason is explained with care; B opposes stopping altogether and suggests keeping cards for the people who matter. The right option sums these up as 「伝え方に気を配れば」 and 「相手を選んで続ける」.\nTrap: A says 「少し寂しかった」 but straight away adds 「気持ちはよく分かる」 — A isn't against stopping."
+        },
+        "wrong": [
+          {
+            "zh": "A理解并接受停寄；B恰恰反对全部停掉。",
+            "en": "A accepts stopping; B is precisely against giving up all cards."
+          },
+          {
+            "zh": "A说「気持ちはよく分かる」，并不反对；B主张给重要的人继续寄。",
+            "en": "A says 「気持ちはよく分かる」 and isn't opposed; B wants cards kept for those who matter."
+          },
+          {
+            "zh": "B认为贺年卡有「メールにはない役割」，不认为能用邮件代替。",
+            "en": "B says cards have 「メールにはない役割」 — email can't replace them."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p11",
+    "type": "shuchou",
+    "difficulty": 3,
+    "passage": "インターネットで注文すれば、翌日には品物が玄関に届く。料理は電子レンジで温めるだけで済み、知らない町でも地図アプリが道を教えてくれる。私たちの暮らしは、この数十年で驚くほど手間のかからないものになった。手間が省けた分、時間に余裕が生まれ、好きなことに使えるようになったはずである。\nところが、実際にそう感じている人はあまり多くないようだ。便利な道具に囲まれながら、相変わらず「忙しい」「時間がない」と口にしている。電車の中でも、多くの人がスマートフォンの画面を見つめ、何かに追われるように指を動かしている。省いた手間の分だけ、別の用事が入り込んでくるのかもしれない。だが、私が気になるのは、時間の問題よりも、<<手間と一緒に何か大切なものまで手放してしまったのではないか>>ということだ。\n私の祖母は、毎年梅干しを漬けていた。梅を洗い、一つ一つへたを取り、塩に漬け、夏の晴れた日に三日間干す。子どものころに手伝わされた私には、ずいぶん面倒な作業に思えた。店で買えば済むのに、と言った私に、祖母は「自分で作ると、梅のことがよく分かるのよ」と答えた。その年の雨の量で梅の出来が違うこと、干し方一つで味が変わること。祖母は、手間をかける中で、そうしたことを体で覚えていたのだろう。今でも梅干しを口にするたびに、縁側にずらりと並んだ赤い梅の色を思い出す。\n手間とは、対象と付き合う時間のことだと私は思う。自分で道を探しながら歩けば、町の様子が自然と頭に入る。人に手紙を書こうとすれば、相手の顔を思い浮かべ、何を伝えたいのかを考えることになる。料理も同じで、材料を選び、火加減を見ながら作っていれば、季節ごとの野菜の味の違いにも気づくようになる。手間を省くということは、結果だけを受け取り、その途中で得られたはずの理解や愛着を手放すことでもあるのだ。\nもちろん、すべての手間をかけ直せと言うつもりはない。洗濯機を捨てて手で洗えと言われても困るし、省いてかまわない手間はいくらでもある。問題は、私たちがそれを選んでいるのではなく、便利だからという理由だけで、何も考えずに手間を省いていることだ。\nどの手間を省き、どの手間を残すか。それを自分で決めることが、今の私たちには求められているのではないか。自分にとって意味のあることには、あえて時間をかける。そうした選択の積み重ねが、暮らしを自分のものにしていくのだと思う。",
+    "tr": {
+      "zh": "在网上下单，第二天东西就送到家门口。做饭只要用微波炉加热就行，在陌生的城市地图应用也会告诉你怎么走。几十年来，我们的生活变得省事得惊人。省下了功夫，时间应该就有了余裕，可以用在喜欢的事情上了。\n然而，实际上这样感觉的人似乎并不多。人们被便利的工具包围着，却依然把“忙”“没时间”挂在嘴上。在电车里，很多人也盯着手机屏幕，像被什么追赶着似的不停滑动手指。也许省下多少功夫，就有多少别的事情挤进来。不过，比起时间问题，我更在意的是：我们是不是连同功夫一起，把某种重要的东西也放弃了。\n我的祖母每年都腌梅干。洗梅子，一个一个去掉蒂，用盐腌，夏天晴朗的日子晒三天。小时候被叫去帮忙的我觉得这活儿真麻烦。我说去店里买不就行了，祖母回答：“自己做，就会很了解梅子。”那一年雨水多少会让梅子的品质不同，晒法稍有不同味道就会改变。祖母大概是在花功夫的过程中，用身体记住了这些事情吧。直到现在，每次吃梅干，我都会想起檐廊上排成一排的红梅子的颜色。\n我认为，功夫就是与对象打交道的时间。一边自己找路一边走，城镇的样子自然就记在了脑子里。想给别人写信，就会想起对方的脸，思考自己想传达什么。做饭也一样，自己挑选材料、一边看着火候一边做，就会渐渐注意到每个季节蔬菜味道的不同。省去功夫，也就意味着只接受结果，放弃了在过程中本应得到的理解和感情。\n当然，我并不是说所有的功夫都要重新花。叫我扔掉洗衣机用手洗，我也会为难，可以省的功夫多得是。问题在于，我们并不是在选择，而只是因为方便，就不假思索地省去了功夫。\n省掉哪些功夫，留下哪些功夫——由自己来决定，这难道不正是现在对我们的要求吗？对自己有意义的事情，就特意花时间去做。我想，这样的选择一点点积累起来，生活才会成为自己的生活。",
+      "en": "Order online and the goods arrive at your door the next day. Cooking can be just a matter of heating something in the microwave, and even in an unfamiliar town a map app shows you the way. Over the past few decades our lives have become astonishingly effort-free. With the effort saved, we should have more time to spare for the things we enjoy.\nYet few people seem to feel that way. Surrounded by convenient devices, they still say ‘I'm busy’, ‘I have no time’. On the train, too, many people stare at their phone screens, moving their fingers as if chased by something. Perhaps as much effort as we save, other tasks creep in to fill it. What concerns me, though, is less the question of time than the suspicion that, along with the effort, we have let go of something important.\nMy grandmother pickled umeboshi every year. She washed the plums, removed the stems one by one, salted them and dried them for three days on sunny summer days. To me, made to help as a child, it seemed terribly tedious. When I said she could just buy them in a shop, she replied, ‘When you make them yourself, you really get to know plums.’ How the year's rainfall changes the crop, how the way you dry them alters the taste — I imagine she had learned such things with her body through the effort she put in. Even now, whenever I eat umeboshi, I remember the red of the plums lined up on the veranda.\nEffort, I believe, is time spent engaging with something. Walk around finding your own way, and the town naturally stays in your head. Try to write someone a letter, and you picture their face and think about what you want to tell them. Cooking is the same: choose the ingredients and watch the heat as you cook, and you start to notice how vegetables taste different from season to season. Cutting out effort means taking only the result and letting go of the understanding and attachment you would have gained along the way.\nOf course I'm not saying we should take on every effort again. I'd be at a loss if told to throw away the washing machine and wash by hand, and there are countless efforts we can safely skip. The problem is that we are not choosing; we cut out effort without a thought, simply because it is convenient.\nWhich efforts to drop and which to keep: isn't deciding that for ourselves what is asked of us today? To make a point of spending time on what is meaningful to us. It is the accumulation of such choices, I think, that makes our lives our own."
+    },
+    "questions": [
+      {
+        "q": "「手間と一緒に何か大切なものまで手放してしまったのではないか」とあるが、筆者は何を手放したと考えているか。",
+        "options": [
+          "物事に時間をかけて関わる中で得られる、その物事への理解や親しみ",
+          "省いた手間の分だけ生まれるはずだった、好きなことに使える時間",
+          "祖母のような年長者から教わることのできる、昔ながらの生活の知恵",
+          "便利な道具に頼らずに、自分の力だけで暮らしていくための能力"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「手間を省くということは、結果だけを受け取り、その途中で得られたはずの理解や愛着を手放すことでもあるのだ」。\n推理：画线句提出疑问，答案在第四段：功夫是「対象と付き合う時間」，省掉它就失去了过程中的理解和感情。正确选项是对这两句的改写。\n容易错：作者说「時間の問題よりも」，时间不是他担心的“重要的东西”；祖母的例子说明的是理解，不是“老人的智慧”本身。",
+          "en": "Evidence: 「手間を省くということは、結果だけを受け取り、その途中で得られたはずの理解や愛着を手放すことでもあるのだ」.\nReasoning: The underlined line raises a question that paragraph 4 answers: effort is 「対象と付き合う時間」, and cutting it out loses the understanding and attachment gained along the way. The right option rewords those two sentences.\nTrap: The writer says 「時間の問題よりも」, so time isn't the important thing meant; the grandmother's example illustrates understanding, not ‘elders' wisdom’ as such."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者明说「時間の問題よりも」，在意的不是时间。",
+            "en": "The writer says 「時間の問題よりも」 — time isn't his concern here."
+          },
+          {
+            "zh": "祖母的例子是用来说明花功夫才能了解对象，不是在说老人传授的知识。",
+            "en": "The grandmother shows that effort brings understanding, not knowledge handed down by elders."
+          },
+          {
+            "zh": "作者并不反对使用便利工具，「省いてかまわない手間はいくらでもある」。",
+            "en": "He doesn't reject convenient tools: 「省いてかまわない手間はいくらでもある」."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、祖母の梅干しの話を、どのような例として挙げているか。",
+        "options": [
+          "昔の人は、今の人よりも時間にゆとりのある暮らしをしていたという例",
+          "手間をかけることで、その対象について深く知ることができるという例",
+          "店で買うより自分で作るほうが、安く、おいしいものができるという例",
+          "面倒な作業でも、家族で協力して行えば楽しいものになるという例"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：祖母说「自分で作ると、梅のことがよく分かるのよ」；「祖母は、手間をかける中で、そうしたことを体で覚えていたのだろう」。\n推理：祖母通过亲手腌制，知道了雨量、晒法与味道的关系——即花功夫带来对对象的深入了解，这也正是第四段「対象と付き合う時間」的具体例子。\n容易错：作者小时候是被「手伝わされた」，觉得「面倒」，文中没有说家人一起做很快乐。",
+          "en": "Evidence: The grandmother says 「自分で作ると、梅のことがよく分かるのよ」; 「祖母は、手間をかける中で、そうしたことを体で覚えていたのだろう」.\nReasoning: By pickling herself she learned how rainfall and drying affect the result — effort brings deep knowledge of the thing, the concrete case of paragraph 4's 「対象と付き合う時間」.\nTrap: As a child the writer was 「手伝わされた」 and found it 「面倒」; nothing says doing it as a family was fun."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有比较过去和现在谁更有空闲时间。",
+            "en": "The text never compares how much free time people had then and now."
+          },
+          null,
+          {
+            "zh": "文中没有提到价格或味道比店里的好。",
+            "en": "Neither price nor better taste than shop-bought is mentioned."
+          },
+          {
+            "zh": "作者是被「手伝わされた」，觉得「面倒」，没有说一起做很快乐。",
+            "en": "He was 「手伝わされた」 and found it 「面倒」; fun isn't mentioned."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "options": [
+          "便利さだけを理由にせず、どの手間をかけるかを自分で考えて選ぶべきだ。",
+          "手間を省いても時間の余裕は生まれないので、便利さを求めても意味がない。",
+          "手間を省いて生まれた時間を、好きなことに使えるように工夫するべきだ。",
+          "便利な道具に頼りすぎず、できるだけ昔のように手間をかけて暮らすべきだ。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「問題は、私たちがそれを選んでいるのではなく、便利だからという理由だけで、何も考えずに手間を省いていることだ」；「どの手間を省き、どの手間を残すか。それを自分で決めることが、今の私たちには求められているのではないか」。\n推理：第五段先说「すべての手間をかけ直せと言うつもりはない」，排除“回到从前”；问题在于不加思考地省；结论是自己选择留下哪些功夫。\n容易错：说“尽量像从前一样花功夫”的选项被「すべての手間をかけ直せと言うつもりはない」否定；时间问题作者明说不是重点。",
+          "en": "Evidence: 「問題は、私たちがそれを選んでいるのではなく、便利だからという理由だけで、何も考えずに手間を省いていることだ」; 「どの手間を省き、どの手間を残すか。それを自分で決めることが、今の私たちには求められているのではないか」.\nReasoning: Paragraph 5 first rules out going back (「すべての手間をかけ直せと言うつもりはない」); the problem is cutting effort without thinking, and the conclusion is to choose for ourselves which efforts to keep.\nTrap: ‘Live with as much effort as in the old days’ is denied by 「すべての手間をかけ直せと言うつもりはない」; and the writer says time isn't his main point."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者没有否定便利本身，「省いてかまわない手間はいくらでもある」。",
+            "en": "He doesn't reject convenience: 「省いてかまわない手間はいくらでもある」."
+          },
+          {
+            "zh": "时间问题只是第二段的引子，作者说在意的是「時間の問題よりも」别的东西。",
+            "en": "Time is only the lead-in; he cares about something 「時間の問題よりも」."
+          },
+          {
+            "zh": "作者说「すべての手間をかけ直せと言うつもりはない」，并不主张回到从前。",
+            "en": "He says 「すべての手間をかけ直せと言うつもりはない」 — no return to the old ways."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-p12",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "次は、みどり市の「市民農園　利用者募集」の案内である。",
+    "passage": "みどり市　市民農園　利用者募集（2027年度）\n市内3か所の市民農園で、4月1日から1年間、畑を利用していただける方を募集します。\n| 農園 | 場所 | 1区画の広さ | 区画数 | 年間利用料 | 水道 | 駐車場 |\n| 東山農園 | 東山駅から徒歩5分 | 15㎡ | 40 | 6,000円 | あり | なし |\n| 川原農園 | 川原バス停から徒歩10分 | 30㎡ | 30 | 9,000円 | あり | あり（10台） |\n| 丘の上農園 | 丘の上駅から徒歩20分 | 50㎡ | 20 | 12,000円 | あり | あり（20台） |\n・申し込みができるのは、市内に住んでいる方、または市内の会社・学校に通っている方です。市外にお住まいの方の年間利用料は、表の金額の1.5倍になります。\n・申し込みは1世帯につき1区画までです（市外にお住まいの方は1人につき1区画）。\n・2026年度に市民農園を利用している方は、同じ農園には申し込めません。ほかの農園には申し込めます。\n・申し込みが区画数を超えた場合は、抽選で利用者を決めます。\n・申し込み期間は2月1日〜2月20日です。市のホームページ、または往復はがきでお申し込みください（はがきは2月20日必着）。\n・抽選の結果は、3月5日までにお知らせします。利用料は、3月31日までに市役所の窓口でお支払いください。\n・丘の上農園では、くわやスコップなどの農具を無料で貸し出しています。ほかの農園では、農具はご自分でご用意ください。\n・農薬は使用できません。また、区画の外に物を置かないでください。\n問い合わせ：みどり市役所　農政課（平日8:30〜17:15）",
+    "tr": {
+      "zh": "绿市　市民农园　招募使用者（2027年度）\n在市内3处市民农园，招募从4月1日起使用田地1年的人。\n| 农园 | 地点 | 每块面积 | 块数 | 年使用费 | 自来水 | 停车场 |\n| 东山农园 | 东山站步行5分钟 | 15㎡ | 40 | 6,000日元 | 有 | 无 |\n| 川原农园 | 川原公交站步行10分钟 | 30㎡ | 30 | 9,000日元 | 有 | 有（10辆） |\n| 丘之上农园 | 丘之上站步行20分钟 | 50㎡ | 20 | 12,000日元 | 有 | 有（20辆） |\n・可以申请的是住在市内的人，或在市内的公司、学校上班上学的人。住在市外的人，年使用费为表中金额的1.5倍。\n・每户限申请1块（住在市外的人每人1块）。\n・2026年度正在使用市民农园的人，不能申请同一农园，可以申请其他农园。\n・申请超过块数时，以抽签决定使用者。\n・申请期间为2月1日至2月20日。请通过市政府网站或往返明信片申请（明信片须于2月20日前寄到）。\n・抽签结果将于3月5日前通知。使用费请于3月31日前在市政府窗口缴纳。\n・丘之上农园免费出借锄头、铁锹等农具。其他农园请自备农具。\n・不得使用农药。另外，请勿在地块以外放置物品。\n咨询：绿市政府　农政科（工作日8:30〜17:15）",
+      "en": "Midori City: allotment users wanted (FY2027)\nWe are looking for people to use plots at the city's three allotment gardens for one year from 1 April.\n| Garden | Location | Plot size | Plots | Annual fee | Water | Parking |\n| Higashiyama | 5 min walk from Higashiyama Station | 15 m² | 40 | ¥6,000 | yes | no |\n| Kawara | 10 min walk from Kawara bus stop | 30 m² | 30 | ¥9,000 | yes | yes (10 cars) |\n| Okanoue | 20 min walk from Okanoue Station | 50 m² | 20 | ¥12,000 | yes | yes (20 cars) |\n・You may apply if you live in the city or commute to a company or school in the city. For people living outside the city, the annual fee is 1.5 times the amount in the table.\n・One plot per household (one per person for people living outside the city).\n・People using an allotment in FY2026 cannot apply for the same garden, but may apply for another.\n・If applications exceed the number of plots, users will be chosen by lottery.\n・Applications from 1 to 20 February, via the city website or by return-paid postcard (postcards must arrive by 20 February).\n・Lottery results will be sent by 5 March. Pay the fee at City Hall by 31 March.\n・Okanoue lends tools such as hoes and shovels free of charge. At the other gardens, please bring your own tools.\n・No pesticides. Do not leave anything outside your plot.\nEnquiries: Midori City Hall, Agriculture Section (weekdays 8:30–17:15)"
+    },
+    "questions": [
+      {
+        "q": "市外に住み、市内の会社に勤めている佐藤さんは、車で通えて、農具を貸してもらえる農園を利用したい。年間利用料はいくらになるか。",
+        "options": [
+          "18,000円",
+          "12,000円",
+          "13,500円",
+          "9,000円"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「市外にお住まいの方の年間利用料は、表の金額の1.5倍になります」；「丘の上農園では、くわやスコップなどの農具を無料で貸し出しています」。\n推理：①能借农具的只有丘之上农园，它也有停车场，可以开车去。②佐藤住在市外，但在市内公司上班，可以申请，费用是1.5倍：12,000×1.5＝18,000日元。\n容易错：忘了市外居民要乘1.5倍就会选12,000日元；只看停车场选川原农园会得出9,000或13,500日元，但川原不借农具。",
+          "en": "Evidence: 「市外にお住まいの方の年間利用料は、表の金額の1.5倍になります」; 「丘の上農園では、くわやスコップなどの農具を無料で貸し出しています」.\nReasoning: (1) Only Okanoue lends tools, and it has parking, so he can drive. (2) Sato lives outside the city but works in it, so he may apply at 1.5 times the fee: 12,000 × 1.5 = 18,000 yen.\nTrap: Forgetting the 1.5× for non-residents gives 12,000; choosing Kawara for its parking gives 9,000 or 13,500, but Kawara doesn't lend tools."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "丘之上农园的金额对，但佐藤住在市外，要按「1.5倍」计算。",
+            "en": "Right garden, but Sato lives outside the city, so the fee is 「1.5倍」."
+          },
+          {
+            "zh": "这是川原农园的1.5倍（9,000×1.5），但川原不借农具。",
+            "en": "This is Kawara at 1.5× (9,000 × 1.5), but Kawara lends no tools."
+          },
+          {
+            "zh": "9,000日元是川原农园的市内价格，川原不借农具，而且佐藤住在市外。",
+            "en": "¥9,000 is Kawara's resident fee; Kawara lends no tools, and Sato lives outside the city."
+          }
+        ]
+      },
+      {
+        "q": "市内に住む木村さんは、2026年度に川原農園を利用しており、2027年度も市民農園を利用したい。車で通いたいが、手入れの時間があまり取れないため、なるべく小さい区画がいい。どうすればよいか。",
+        "options": [
+          "川原農園にホームページで申し込み、当選したら9,000円払う。",
+          "丘の上農園にホームページで申し込み、当選したら12,000円払う。",
+          "東山農園にホームページで申し込み、当選したら6,000円払う。",
+          "丘の上農園にはがきで申し込み、当選したら18,000円払う。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：表中「駐車場」一栏；「2026年度に市民農園を利用している方は、同じ農園には申し込めません」。\n推理：①要开车去，只能选有停车场的川原或丘之上。②想要小一点的地块本该选川原（30㎡），但木村今年正在用川原，不能申请同一农园。③所以只能申请丘之上，木村住在市内，按表中金额12,000日元。\n容易错：只看“面积小”会选东山（没有停车场）或川原（今年在用）；18,000日元是市外居民的价格。",
+          "en": "Evidence: The 「駐車場」 column; 「2026年度に市民農園を利用している方は、同じ農園には申し込めません」.\nReasoning: (1) To drive, only Kawara or Okanoue (with parking) will do. (2) The smaller plot would be Kawara (30 m²), but Kimura is using Kawara this year and can't apply for it again. (3) So it has to be Okanoue; Kimura lives in the city, so the table price, 12,000 yen, applies.\nTrap: Going by size alone leads to Higashiyama (no parking) or Kawara (used this year); 18,000 yen is the non-resident price."
+        },
+        "wrong": [
+          {
+            "zh": "木村今年正在用川原农园，「同じ農園には申し込めません」。",
+            "en": "Kimura is using Kawara this year, and 「同じ農園には申し込めません」."
+          },
+          null,
+          {
+            "zh": "东山农园地块最小，但「駐車場」一栏是「なし」，不能开车去。",
+            "en": "Higashiyama has the smallest plots, but its 「駐車場」 is 「なし」."
+          },
+          {
+            "zh": "木村住在市内，不用乘1.5倍，费用是12,000日元。",
+            "en": "Kimura lives in the city, so no 1.5×: the fee is ¥12,000."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "n2-m3-ck-201",
+    "type": "point",
+    "scene": "ラジオで、アナウンサーが、ある商店街の会長に話を聞いています。",
+    "question": "会長は、商店街に人が集まるようになったきっかけは何だと言っていますか。",
+    "lines": [
+      [
+        "F",
+        "一時は半分近くの店が閉まっていたこの商店街に、最近は遠くからも人が訪れるそうですね。"
+      ],
+      [
+        "M",
+        "ええ、ありがたいことです。よく、空いていた店に人気のパン屋ができたからでしょうと言われるんですが、パン屋が入ったのは去年の秋なんです。人が来るようになったのは、もっと前からでして。"
+      ],
+      [
+        "F",
+        "では、何が始まりだったんでしょう。"
+      ],
+      [
+        "M",
+        "三年ほど前に、近くの高校の美術部の生徒さんたちが、閉まったままの店のシャッターに、町の四季を描いてくれたんです。最初は町の人がそれを見に来て、今度はその人たちが、よその知り合いを連れてくるようになって。"
+      ],
+      [
+        "F",
+        "去年はテレビでも紹介されましたよね。"
+      ],
+      [
+        "M",
+        "ええ。ただ、取材の話が来たのも、人が集まるようになってからのことです。パン屋もそれで決まりましたし、最近は月に一度、朝市も開いています。"
+      ]
+    ],
+    "options": [
+      "空いていた店にパン屋が開いたこと",
+      "月に一度の朝市を始めたこと",
+      "テレビ番組で紹介されたこと",
+      "高校生が閉まった店を絵で飾ったこと"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "广播里，播音员在采访一条商店街的会长。",
+        "question": "会长说，商店街开始聚集人气的契机是什么？",
+        "lines": [
+          "这条商店街一度有将近一半的店都关了门，听说最近连远方的人也会来呢。",
+          "是啊，真是感激。常有人说是因为空店铺里开了一家很受欢迎的面包店吧，不过面包店是去年秋天才开的。人开始来，比那还要早。",
+          "那么，一切是从什么开始的呢？",
+          "大约三年前，附近高中美术社的学生们，在一直关着的店铺的卷帘门上画了小镇的四季。一开始是镇上的人来看，后来这些人又开始带外地的熟人来。",
+          "去年还上了电视吧。",
+          "是的。不过，采访的事也是在人聚起来以后才来的。面包店也是因此才定下来的，最近每月还办一次早市。"
+        ],
+        "options": [
+          "空店铺里开了面包店",
+          "办起了每月一次的早市",
+          "被电视节目介绍",
+          "高中生用画装饰了关着的店铺"
+        ]
+      },
+      "en": {
+        "scene": "On the radio, an announcer is interviewing the head of a shopping street's association.",
+        "question": "According to the association head, what first started drawing people to the shopping street?",
+        "lines": [
+          "I hear this shopping street, where nearly half the shops were once closed, now gets visitors from far away.",
+          "Yes, we're very grateful. People often say it must be because a popular bakery opened in one of the empty shops, but the bakery only came last autumn. People started coming well before that.",
+          "Then what started it?",
+          "About three years ago, students from the art club at the nearby high school painted the town's four seasons on the shutters of the shops that had stayed closed. At first local people came to see them, and then they started bringing friends from elsewhere.",
+          "You were on TV last year too, weren't you?",
+          "Yes. But the TV people only got in touch after people had started gathering. That's also how the bakery came to be decided, and lately we hold a morning market once a month."
+        ],
+        "options": [
+          "A bakery opening in an empty shop",
+          "Starting a monthly morning market",
+          "Being featured on a TV programme",
+          "High-school students decorating the closed shops with paintings"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：会长说：「三年ほど前に、近くの高校の美術部の生徒さんたちが、閉まったままの店のシャッターに、町の四季を描いてくれたんです。」\n推理：先是镇上的人来看画，再带外地熟人来，人气由此而起。面包店是去年秋天、采访是人聚起来之后、早市是最近，都在画之后，是结果不是开端。\n容易错：一般人以为是面包店，会长按时间顺序否定了；几件事都提到了，要看哪件最早。",
+      "en": "Evidence: The association head says: 「三年ほど前に、近くの高校の美術部の生徒さんたちが、閉まったままの店のシャッターに、町の四季を描いてくれたんです。」\nReasoning: Locals came to see the paintings and then brought friends from elsewhere — that's how it started. The bakery (last autumn), the TV coverage (after people gathered) and the morning market (recent) all came later; they're results, not the start.\nTrap: the common guess is the bakery, which he rules out by the timeline; everything is mentioned, so you have to find what came first."
+    },
+    "wrong": [
+      {
+        "zh": "面包店去年秋天才开，人来得「もっと前から」。",
+        "en": "The bakery opened last autumn; people came well before that."
+      },
+      {
+        "zh": "早市是「最近」才办的。",
+        "en": "The morning market started only recently."
+      },
+      {
+        "zh": "采访「人が集まるようになってからのこと」。",
+        "en": "The TV coverage came after people had started gathering."
+      },
+      null
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-202",
+    "type": "point",
+    "scene": "男の人と女の人が話しています。",
+    "question": "女の人は、どうして旅行に出発する日を一日遅らせたのですか。",
+    "lines": [
+      [
+        "M",
+        "北海道、来週の月曜から行くんだったよね。"
+      ],
+      [
+        "F",
+        "それがね、火曜日からにしたの。"
+      ],
+      [
+        "M",
+        "え、仕事、終わりそうにないの？"
+      ],
+      [
+        "F",
+        "ううん、仕事はもう片づけた。……月曜日って、美術館とか、お休みのところが多いでしょ。一日目に札幌で一番行きたかった美術館が、ちょうど月曜休みだって分かってね。"
+      ],
+      [
+        "M",
+        "ああ、それで。"
+      ],
+      [
+        "F",
+        "帰りの日は動かせないから、一日短くなっちゃうけど、行けないところがあるよりはいいかなって。"
+      ],
+      [
+        "M",
+        "飛行機は取り直したの？"
+      ],
+      [
+        "F",
+        "うん。たまたま火曜日のほうが安くて、ちょっと得しちゃった。"
+      ],
+      [
+        "M",
+        "天気はどうなの？ 向こう、来週は雪が降るって聞いたけど。"
+      ],
+      [
+        "F",
+        "そうらしいね。まあ、冬の北海道だから、それも楽しみのうちよ。"
+      ]
+    ],
+    "options": [
+      "仕事が終わらなかったから",
+      "行きたい所が休みの日だったから",
+      "飛行機が安い日にしたかったから",
+      "雪が降りそうだったから"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "一个男人和一个女人在说话。",
+        "question": "女人为什么把旅行的出发日推迟了一天？",
+        "lines": [
+          "北海道是下周一出发对吧？",
+          "那个啊，我改成星期二了。",
+          "啊？工作做不完吗？",
+          "不是，工作已经处理完了。……星期一很多地方休息吧，像美术馆什么的。我发现第一天在札幌最想去的那家美术馆，正好星期一闭馆。",
+          "啊，原来是这样。",
+          "回来的日子改不了，所以少了一天，不过总比有地方去不了强。",
+          "机票重新订了吗？",
+          "嗯。碰巧星期二的更便宜，小赚了一点。",
+          "天气怎么样？听说那边下周要下雪。",
+          "好像是。嘛，冬天的北海道嘛，这也是乐趣之一。"
+        ],
+        "options": [
+          "因为工作没做完",
+          "因为想去的地方那天休息",
+          "因为想选机票便宜的日子",
+          "因为好像要下雪"
+        ]
+      },
+      "en": {
+        "scene": "A man and a woman are talking.",
+        "question": "Why did the woman put off the start of her trip by a day?",
+        "lines": [
+          "You're off to Hokkaido from next Monday, right?",
+          "Actually, I've made it Tuesday.",
+          "Oh, can't you get your work finished?",
+          "No, I've finished my work. ... Lots of places like museums are closed on Mondays, right? I found out the museum I most wanted to see in Sapporo on the first day is closed on Mondays.",
+          "Ah, so that's why.",
+          "I can't change the day I come back, so it's a day shorter, but that's better than missing somewhere.",
+          "Did you rebook your flight?",
+          "Yes. As it happens, Tuesday was cheaper, so I came out a bit ahead.",
+          "What about the weather? I heard it's going to snow there next week.",
+          "So I hear. Well, it's Hokkaido in winter, so that's part of the fun."
+        ],
+        "options": [
+          "Her work wasn't finished",
+          "A place she wanted to go was closed that day",
+          "She wanted a day with cheaper flights",
+          "It looked likely to snow"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「一日目に札幌で一番行きたかった美術館が、ちょうど月曜休みだって分かってね。」\n推理：她宁可少玩一天也要避开闭馆日（「行けないところがあるよりはいい」）。机票便宜是改了之后「たまたま」的结果；下雪她反而当乐趣。\n容易错：「ちょっと得しちゃった」是附带的好处，不是改期的原因；工作的猜测被她否定了。",
+      "en": "Evidence: The woman says: 「一日目に札幌で一番行きたかった美術館が、ちょうど月曜休みだって分かってね。」\nReasoning: She'd rather lose a day than miss the museum (「行けないところがあるよりはいい」). The cheaper fare was a 「たまたま」 result of the change, and she sees the snow as part of the fun.\nTrap: 「ちょっと得しちゃった」 is a side benefit, not the reason; she denies the work guess."
+    },
+    "wrong": [
+      {
+        "zh": "她说「仕事はもう片づけた」。",
+        "en": "She says she has already finished her work."
+      },
+      null,
+      {
+        "zh": "便宜是改了之后「たまたま」发现的，不是原因。",
+        "en": "The cheaper fare was a lucky side effect, not the reason."
+      },
+      {
+        "zh": "下雪她说「それも楽しみのうち」，没有因此改期。",
+        "en": "She calls the snow part of the fun; it didn't make her change."
+      }
+    ],
+    "traps": [
+      "half-right",
+      "denied-guess"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-203",
+    "type": "point",
+    "scene": "会社で、女の人と男の人が話しています。",
+    "question": "男の人は、どうして昇進試験を受けないことにしたのですか。",
+    "lines": [
+      [
+        "F",
+        "小川さん、今年の昇進試験、受けないんですって？ 課長が残念がってましたよ。"
+      ],
+      [
+        "M",
+        "ああ、聞いちゃった？"
+      ],
+      [
+        "F",
+        "忙しいからですか。今、大きい案件、抱えてますもんね。"
+      ],
+      [
+        "M",
+        "確かに忙しいけど、試験の勉強ぐらいはなんとかなるよ。去年も、仕事しながら資格を一つ取ったしね。"
+      ],
+      [
+        "F",
+        "じゃあ、どうしてですか。主任になれば、お給料だって上がるのに。"
+      ],
+      [
+        "M",
+        "うん。まあ、正直、それは魅力なんだけどね。……主任になると、お客さんのところに行くのは、ほとんど部下の仕事になるだろ。僕は、お客さんと直接話して、一緒に商品を考えるのが好きでこの会社に入ったからさ。もう少し、今のままでいたいんだ。"
+      ],
+      [
+        "F",
+        "そうですか。小川さんらしいですね。でも、課長も期待してるんですから、来年は受けてくださいよ。"
+      ],
+      [
+        "M",
+        "考えとくよ。"
+      ]
+    ],
+    "options": [
+      "今の案件で忙しいから",
+      "試験に受かる自信がないから",
+      "客と関わる仕事を続けたいから",
+      "給料があまり変わらないから"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "公司里，一个女人和一个男人在说话。",
+        "question": "男人为什么决定不参加晋升考试？",
+        "lines": [
+          "小川，听说你今年不考晋升考试了？科长挺遗憾的。",
+          "啊，你听说了？",
+          "是因为忙吗？你现在手上有个大项目嘛。",
+          "忙是忙，不过考试的复习总能应付。去年我也是一边工作一边考下了一个资格证。",
+          "那是为什么呢？当了主任，工资也会涨啊。",
+          "嗯。说实话，那确实很有吸引力。……可当了主任，去客户那里基本上就成了下属的事了吧。我是因为喜欢直接和客户聊、一起琢磨产品才进这家公司的。想再保持现在这样一段时间。",
+          "这样啊。真像小川你的作风。不过科长也很期待，明年一定要考啊。",
+          "我考虑考虑。"
+        ],
+        "options": [
+          "因为手上的项目很忙",
+          "因为没有信心考过",
+          "因为想继续做和客户打交道的工作",
+          "因为工资变化不大"
+        ]
+      },
+      "en": {
+        "scene": "At a company, a woman and a man are talking.",
+        "question": "Why has the man decided not to take the promotion exam?",
+        "lines": [
+          "Ogawa-san, I hear you're not taking the promotion exam this year? The section chief was disappointed.",
+          "Oh, you heard?",
+          "Is it because you're busy? You've got that big project on your hands now.",
+          "I am busy, but I could manage the studying. Last year I got a qualification while working, too.",
+          "Then why? You'd get a raise as a supervisor, too.",
+          "Yeah. Honestly, that is tempting. ... But once you're a supervisor, visiting clients is mostly your staff's job, isn't it? I joined this company because I like talking to clients directly and working out products with them. I want to stay as I am a bit longer.",
+          "I see. That's just like you. But the section chief is counting on you, so do take it next year.",
+          "I'll think about it."
+        ],
+        "options": [
+          "He's busy with his current project",
+          "He isn't confident he'd pass",
+          "He wants to keep working with clients",
+          "His pay wouldn't change much"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「主任になると、お客さんのところに行くのは、ほとんど部下の仕事になるだろ。」\n推理：他进公司是因为喜欢直接和客户谈、一起想产品；升了主任，这些就交给下属了，所以想「今のままでいたい」。\n容易错：忙是事实，但他说复习「なんとかなる」；涨工资他承认有吸引力，不是不考的理由。",
+      "en": "Evidence: The man says: 「主任になると、お客さんのところに行くのは、ほとんど部下の仕事になるだろ。」\nReasoning: He joined because he likes dealing with clients directly and planning products with them; as a supervisor he'd hand that to his staff, so he wants to stay 「今のままで」.\nTrap: he is busy, but says the studying is manageable; he admits the raise is attractive, so pay isn't the reason."
+    },
+    "wrong": [
+      {
+        "zh": "他说忙归忙，复习「なんとかなる」。",
+        "en": "He's busy, but says he could manage the studying."
+      },
+      {
+        "zh": "他没提信心的问题。",
+        "en": "He never mentions doubting he'd pass."
+      },
+      null,
+      {
+        "zh": "工资会涨，他也说「それは魅力」。",
+        "en": "His pay would rise, and he says that's tempting."
+      }
+    ],
+    "traps": [
+      "denied-guess",
+      "twisted"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-204",
+    "type": "point",
+    "scene": "女の人と男の人が、友だちの結婚祝いを買いに行く日について話しています。",
+    "question": "二人は何日に買いに行きますか。",
+    "lines": [
+      [
+        "F",
+        "佐藤さんへのお祝い、一緒に買いに行かない？ 式が二十日だから、それまでに。"
+      ],
+      [
+        "M",
+        "いいね。僕は週末なら空いてるよ。今度の土曜日、十二日はどう？"
+      ],
+      [
+        "F",
+        "十二日はちょっと……。午前中に用事があって、午後なら行けるけど、デパートに着くの、夕方になっちゃう。"
+      ],
+      [
+        "M",
+        "夕方からじゃ、ゆっくり選べないね。じゃあ、日曜日は？"
+      ],
+      [
+        "F",
+        "十三日ね。大丈夫。"
+      ],
+      [
+        "M",
+        "あ、待って。十三日って、僕、会社のテニス大会だった。ごめん。"
+      ],
+      [
+        "F",
+        "そっか。じゃあ、次の週末にする？ 十九日なら、私、一日空いてるよ。"
+      ],
+      [
+        "M",
+        "でも、前の日じゃ慌ただしいよ。それに、名前を入れてもらうと何日かかかるんでしょ。"
+      ],
+      [
+        "F",
+        "そうだった。じゃあ、平日の夜になるけど、水曜日の十六日は？"
+      ],
+      [
+        "M",
+        "名前入れ、一週間かかることもあるらしいよ。十六日じゃ間に合わないかも。それなら、今度の土曜の午後で十分だよ。二時間あれば、なんとかなるでしょ。"
+      ],
+      [
+        "F",
+        "そうね。何を買うか、先にある程度決めておけばいいし。"
+      ]
+    ],
+    "options": [
+      "十二日",
+      "十三日",
+      "十六日",
+      "十九日"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在商量哪天去买朋友的结婚贺礼。",
+        "question": "两个人几号去买？",
+        "lines": [
+          "给佐藤的贺礼，一起去买吧？婚礼是二十号，在那之前。",
+          "好啊。我周末有空。这周六，十二号怎么样？",
+          "十二号有点……上午有事，下午倒是能去，但到百货店就傍晚了。",
+          "从傍晚开始的话，就没法慢慢挑了。那星期天呢？",
+          "十三号啊。可以。",
+          "啊，等等。十三号我有公司的网球比赛。抱歉。",
+          "这样啊。那改到下个周末？十九号的话我一整天都有空。",
+          "可是前一天太匆忙了。而且刻名字要好几天吧。",
+          "对哦。那虽然是工作日晚上，周三十六号怎么样？",
+          "听说刻名字有时要一个星期。十六号可能来不及。那样的话，这个星期六下午就够了。有两个小时总能搞定吧。",
+          "也是。先大概定好买什么就行了。"
+        ],
+        "options": [
+          "十二号",
+          "十三号",
+          "十六号",
+          "十九号"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are deciding when to go and buy a wedding present for a friend.",
+        "question": "On what date will they go shopping?",
+        "lines": [
+          "Shall we go and buy Sato-san's present together? The wedding's on the twentieth, so before then.",
+          "Sure. I'm free at weekends. How about this Saturday, the twelfth?",
+          "The twelfth is a bit... I've got something in the morning. I could go in the afternoon, but I wouldn't get to the department store till evening.",
+          "We couldn't take our time choosing from the evening. Then what about Sunday?",
+          "The thirteenth. That's fine.",
+          "Oh, wait. The thirteenth is my company tennis tournament. Sorry.",
+          "I see. Then shall we make it next weekend? I'm free all day on the nineteenth.",
+          "But the day before is cutting it fine. And having the names put on takes a few days, doesn't it?",
+          "That's right. Then it'd be a weekday evening, but how about Wednesday the sixteenth?",
+          "Apparently putting the names on can take a week. The sixteenth might be too late. In that case, this Saturday afternoon is plenty. Two hours should do it.",
+          "True. We can more or less decide what to buy beforehand."
+        ],
+        "options": [
+          "The 12th",
+          "The 13th",
+          "The 16th",
+          "The 19th"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的最后说：「それなら、今度の土曜の午後で十分だよ。」前面说过「今度の土曜日、十二日」。\n推理：刻名字可能要一周，二十号婚礼前要留出时间，十六号、十九号都太晚；十三号男的有网球比赛。一开始嫌傍晚太赶的十二号，最后被认为两个小时也够，又回到了这一天。\n容易错：最后提到的日期不是答案；被否定过的十二号又被采用，要记住「今度の土曜」是哪天。",
+      "en": "Evidence: The man finally says: 「それなら、今度の土曜の午後で十分だよ。」 Earlier: 「今度の土曜日、十二日」.\nReasoning: The names may take a week, so the 16th and 19th are too close to the wedding on the 20th; the 13th clashes with his tennis. The 12th, first rejected as too rushed, is taken after all since two hours will do.\nTrap: the last date mentioned isn't the answer; a rejected day is revived, so you must remember which date 「今度の土曜」 is."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "十三号男的有公司的网球比赛。",
+        "en": "The man has his company tennis tournament on the 13th."
+      },
+      {
+        "zh": "刻名字可能要一周，十六号买「間に合わないかも」。",
+        "en": "Engraving may take a week, so the 16th might be too late."
+      },
+      {
+        "zh": "十九号是婚礼前一天，太匆忙，刻名字也来不及。",
+        "en": "The 19th is the day before the wedding — too rushed, and no time for engraving."
+      }
+    ],
+    "traps": [
+      "number",
+      "condition-conflict"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-205",
+    "type": "point",
+    "scene": "会社の朝礼で、部長が話しています。",
+    "question": "部長は、どうして毎週水曜日は早く帰るように言っていますか。",
+    "lines": [
+      [
+        "M",
+        "来月から、毎週水曜日は六時までに会社を出ることになりました。こう言うと、残業代を減らしたいんだろうと思う人もいるでしょうね。確かに会社としては助かりますが、それが目的ではありません。体を休めてほしいというのも、もちろんあります。ただ、私が一番期待しているのは、それとは別のことです。平日の夜に時間があれば、習い事をしたり、仕事と関係のない人に会ったりできます。私自身、若いころ、料理教室で知り合った人の話から、新しい商品のヒントをもらったことがあります。会社の中にいるだけでは、なかなかそういう出会いはありません。水曜日の夜は、ぜひ外に出てみてください。"
+      ]
+    ],
+    "options": [
+      "会社として残業代を減らしたいから",
+      "社員に体をしっかり休めてほしいから",
+      "社外の人から刺激を受けてほしいから",
+      "社員同士でもっと話してほしいから"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "公司的早会上，部长在讲话。",
+        "question": "部长为什么让大家每周三早点下班？",
+        "lines": [
+          "从下个月起，每周三六点之前要离开公司。这么一说，可能有人会觉得是想减少加班费吧。对公司来说确实有帮助，但那不是目的。当然，也有希望大家好好休息的意思。不过，我最期待的是另一件事。平日晚上有时间的话，就可以去学点什么，或者见见和工作无关的人。我自己年轻的时候，就从在烹饪班认识的人的话里，得到过新产品的灵感。光待在公司里，很难有这样的相遇。星期三晚上，请一定出去走走。"
+        ],
+        "options": [
+          "因为公司想减少加班费",
+          "因为希望员工好好休息",
+          "因为希望员工从公司外的人那里得到启发",
+          "因为希望员工之间多交流"
+        ]
+      },
+      "en": {
+        "scene": "At a company's morning meeting, a department manager is speaking.",
+        "question": "Why does the manager tell staff to leave early every Wednesday?",
+        "lines": [
+          "From next month, everyone will leave the office by six every Wednesday. Some of you may think we just want to cut overtime pay. It does help the company, but that's not the aim. Of course, I also want you to rest. But what I'm hoping for most is something else. With free time on weekday evenings, you can take up a class or meet people who have nothing to do with work. When I was young, I got an idea for a new product from something a person I met at a cooking class said. You rarely meet people like that if you only stay inside the company. On Wednesday evenings, do get out there."
+        ],
+        "options": [
+          "The company wants to cut overtime pay",
+          "He wants staff to get proper rest",
+          "He wants staff to be inspired by people outside work",
+          "He wants staff to talk more with each other"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：部长说：「私が一番期待しているのは、それとは別のことです。平日の夜に時間があれば、習い事をしたり、仕事と関係のない人に会ったりできます。」\n推理：他用自己在烹饪班得到新产品灵感的例子，说明希望大家在公司外遇到人、获得想法。减少加班费被他否定为目的；休息「もちろんあります」，但不是「一番」。\n容易错：休息这一点他也承认，是一半对的干扰项；他说的是和工作无关的人，不是同事。",
+      "en": "Evidence: The manager says: 「私が一番期待しているのは、それとは別のことです。平日の夜に時間があれば、習い事をしたり、仕事と関係のない人に会ったりできます。」\nReasoning: His story of getting a product idea at a cooking class shows he wants staff to meet people outside and pick up ideas. He denies that cutting overtime is the aim; rest is 「もちろんあります」 but not what he hopes for most.\nTrap: he does mention rest, so that option is half-right; he means people unconnected with work, not colleagues."
+    },
+    "wrong": [
+      {
+        "zh": "他说「それが目的ではありません」。",
+        "en": "He says that is not the aim."
+      },
+      {
+        "zh": "休息他也希望，但「一番期待している」的是别的事。",
+        "en": "He wants them to rest too, but what he hopes for most is something else."
+      },
+      null,
+      {
+        "zh": "他说的是「仕事と関係のない人」，不是同事之间。",
+        "en": "He talks about people unconnected with work, not colleagues."
+      }
+    ],
+    "traps": [
+      "denied-guess",
+      "half-right"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-206",
+    "type": "point",
+    "scene": "大学で、女の学生と男の学生が、男の学生のアルバイトについて話しています。",
+    "question": "男の学生は、このアルバイトを続けてきて、何が一番よかったと言っていますか。",
+    "lines": [
+      [
+        "F",
+        "山本くん、ホテルの朝食のバイト、まだ続けてるの？ 朝六時からなんでしょ。"
+      ],
+      [
+        "M",
+        "うん、もう二年になるかな。最初は起きるのがつらかったけど、今は慣れたよ。"
+      ],
+      [
+        "F",
+        "時給、いいの？"
+      ],
+      [
+        "M",
+        "いや、それが普通なんだよ。朝早いから、もう少しもらえるかと思ってたんだけどね。まあ、余った料理を食べさせてもらえるから、朝ごはん代は浮くけど。"
+      ],
+      [
+        "F",
+        "それで二年も？"
+      ],
+      [
+        "M",
+        "この前、就職の面接で、言葉遣いがしっかりしてるってほめられたんだよ。自分じゃ全然気づいてなかったんだけど、毎朝あれだけお客さんと話してたら、自然と身についてたみたいで。それが分かって、続けてきてよかったなって。"
+      ],
+      [
+        "F",
+        "へえ、すごいじゃない。"
+      ],
+      [
+        "M",
+        "九時に終わるから、朝の授業にも出られるしね。"
+      ]
+    ],
+    "options": [
+      "時給がほかより高いこと",
+      "丁寧に話せるようになったこと",
+      "朝食代がかからないこと",
+      "朝の授業に間に合う時間に終わること"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "大学里，一个女学生和一个男学生在谈男学生打工的事。",
+        "question": "男学生说，坚持做这份工作，最好的是什么？",
+        "lines": [
+          "山本，你还在酒店做早餐的兼职吗？是早上六点开始的吧。",
+          "嗯，快两年了吧。一开始起床很痛苦，现在习惯了。",
+          "时薪高吗？",
+          "不，就是普通水平。我还以为因为早，能多给一点呢。不过，剩下的菜可以让我们吃，早饭钱倒是省了。",
+          "就这样做了两年？",
+          "前几天找工作面试的时候，有人夸我说话用词很得体。我自己完全没注意到，不过每天早上跟那么多客人说话，好像自然而然就学会了。知道这一点后，觉得坚持下来真好。",
+          "哇，挺厉害的嘛。",
+          "而且九点结束，第一节课也能去上。"
+        ],
+        "options": [
+          "时薪比别处高",
+          "学会了礼貌得体地说话",
+          "不用花早饭钱",
+          "结束的时间赶得上早上的课"
+        ]
+      },
+      "en": {
+        "scene": "At a university, a female student and a male student are talking about his part-time job.",
+        "question": "What does he say has been the best thing about keeping this job?",
+        "lines": [
+          "Yamamoto, are you still doing that hotel breakfast job? It starts at six in the morning, right?",
+          "Yeah, it's almost two years now. Getting up was hard at first, but I'm used to it.",
+          "Is the pay good?",
+          "No, it's just average. I thought I'd get a bit more since it's so early. Well, they let us eat the leftover food, so I save on breakfast.",
+          "And you've kept at it for two years?",
+          "The other day at a job interview, they praised me for speaking so properly. I hadn't noticed at all, but talking with that many guests every morning, it seems I picked it up naturally. When I realised that, I was glad I'd kept at it.",
+          "Wow, that's great.",
+          "And it finishes at nine, so I can make my first class too."
+        ],
+        "options": [
+          "The pay is higher than elsewhere",
+          "He's learned to speak politely",
+          "He doesn't pay for breakfast",
+          "It ends in time for morning classes"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「就職の面接で、言葉遣いがしっかりしてるってほめられたんだよ。」接着说：「それが分かって、続けてきてよかったなって。」\n推理：每天早上和客人说话，不知不觉学会了得体的说话方式，面试时被夸，他因此觉得坚持下来值得。时薪普通；省早饭钱、赶得上第一节课只是附带的好处。\n容易错：最后补充的朝の授業也是好处，但不是「一番」；时薪他说「普通」。",
+      "en": "Evidence: He says: 「就職の面接で、言葉遣いがしっかりしてるってほめられたんだよ。」 and then 「それが分かって、続けてきてよかったなって。」\nReasoning: Talking with guests every morning taught him to speak properly without noticing; being praised for it at an interview is what made the job worthwhile. The pay is average; free breakfast and making his first class are side benefits.\nTrap: the first-class point he adds at the end is a plus, but not the best thing; he calls the pay average."
+    },
+    "wrong": [
+      {
+        "zh": "时薪他说「普通なんだよ」。",
+        "en": "He says the pay is just average."
+      },
+      null,
+      {
+        "zh": "能吃剩菜省早饭钱是附带的，他用「まあ」轻轻带过。",
+        "en": "Free breakfast is a minor perk he mentions in passing with 「まあ」."
+      },
+      {
+        "zh": "赶得上第一节课是最后顺便补充的，不是最好的一点。",
+        "en": "Making his first class is an afterthought, not the best thing."
+      }
+    ],
+    "traps": [
+      "mentioned-not-asked",
+      "half-right"
+    ]
+  }
+]

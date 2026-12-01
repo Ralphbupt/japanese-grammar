@@ -1,0 +1,827 @@
+[
+  {
+    "id": "n5-m3-001",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "<<母>>は りょうりが とても じょうずです。",
+    "options": [
+      "はは",
+      "はわ",
+      "ばば",
+      "かあ"
+    ],
+    "kj": "母は料理がとても上手です。",
+    "answer": 0,
+    "tr": {
+      "zh": "我妈妈做饭非常拿手。",
+      "en": "My mother is a very good cook."
+    },
+    "why": {
+      "zh": "「母」单独用时读「はは」，是对别人说起自己的母亲。",
+      "en": "On its own, 「母」 is read はは — how you refer to your own mother."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「は」作助词时读「わ」，但「母」这个词本身就读「はは」，写法和读音都是「はは」。",
+        "en": "The particle は is pronounced わ, but the word 「母」 is simply はは in both spelling and sound."
+      },
+      {
+        "zh": "「ばば」是口语里的“老太婆”，「は」不浊化。",
+        "en": "ばば is a slangy word for an old woman; the は isn't voiced."
+      },
+      {
+        "zh": "「かあ」只出现在「お母さん（おかあさん）」里，单独的「母」不这样读。",
+        "en": "かあ only appears in 「お母さん」 (おかあさん); 「母」 alone isn't read that way."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-002",
+    "type": "kanji",
+    "difficulty": 1,
+    "stem": "きのう たくさん あるきましたから、<<足>>が いたいです。",
+    "options": [
+      "て",
+      "あじ",
+      "そく",
+      "あし"
+    ],
+    "kj": "昨日たくさん歩きましたから、足が痛いです。",
+    "answer": 3,
+    "tr": {
+      "zh": "昨天走了很多路，所以脚很疼。",
+      "en": "I walked a lot yesterday, so my feet hurt."
+    },
+    "why": {
+      "zh": "「足」（脚）单独用时读训读「あし」。",
+      "en": "「足」 (foot, leg) on its own takes the kun-reading あし."
+    },
+    "wrong": [
+      {
+        "zh": "「て」是「手」（手），汉字不同。",
+        "en": "て is 「手」 (hand), a different kanji."
+      },
+      {
+        "zh": "「あじ」是「味」（味道），「し」不浊化。",
+        "en": "あじ is 「味」 (taste); the し isn't voiced."
+      },
+      {
+        "zh": "「そく」是「足」的音读，只用在复合词里，单独说脚不用。",
+        "en": "そく is the on-reading, used only inside compounds, not for the word foot on its own."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-m3-003",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "<<土よう日>>に ともだちと テニスを します。",
+    "options": [
+      "とようび",
+      "どようび",
+      "どようひ",
+      "つちようび"
+    ],
+    "kj": "土曜日に友達とテニスをします。",
+    "answer": 1,
+    "tr": {
+      "zh": "星期六和朋友打网球。",
+      "en": "I play tennis with a friend on Saturday."
+    },
+    "why": {
+      "zh": "「土よう日」（星期六）读「どようび」：「土」浊化成「ど」，「日」读「び」。",
+      "en": "「土よう日」 (Saturday) is どようび: 「土」 is ど and 「日」 is び."
+    },
+    "wrong": [
+      {
+        "zh": "「土」在星期里要读浊音「ど」，不是「と」。",
+        "en": "In the day name 「土」 is voiced: ど, not と."
+      },
+      null,
+      {
+        "zh": "「〜曜日」的「日」读「び」，不读「ひ」。",
+        "en": "The 「日」 of 〜曜日 is び, not ひ."
+      },
+      {
+        "zh": "「つち」是「土」单独用时的训读（泥土），星期名用音读「ど」。",
+        "en": "つち is the kun-reading of 「土」 alone (soil); the day name uses ど."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-004",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "<<九月>>に にほんへ いきます。",
+    "options": [
+      "きゅうがつ",
+      "くがつ",
+      "くげつ",
+      "ここのつき"
+    ],
+    "kj": "九月に日本へ行きます。",
+    "answer": 1,
+    "tr": {
+      "zh": "我九月去日本。",
+      "en": "I'm going to Japan in September."
+    },
+    "why": {
+      "zh": "月份「九月」读「くがつ」，「九」在这里读「く」，不读「きゅう」。",
+      "en": "The month 「九月」 is くがつ: here 「九」 is く, not きゅう."
+    },
+    "wrong": [
+      {
+        "zh": "「きゅう」是「九」的常用读法，但月份固定读「くがつ」（对比「四月（しがつ）」也不读「よん」）。",
+        "en": "きゅう is the usual reading of 「九」, but the month is always くがつ (like 「四月」, しがつ, not よん)."
+      },
+      null,
+      {
+        "zh": "「〜げつ」用于「来月」「今月」等，月份名用「〜がつ」。",
+        "en": "〜げつ is for words like 「来月」 and 「今月」; month names use 〜がつ."
+      },
+      {
+        "zh": "按训读拼成「ここのつき」，没有这个说法。",
+        "en": "ここのつき pieces together kun-readings; there's no such word."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-005",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "この じてんしゃは <<一万円>>でした。",
+    "options": [
+      "いちばんえん",
+      "いちまんえん",
+      "ひとまんえん",
+      "いっまんえん"
+    ],
+    "kj": "この自転車は一万円でした。",
+    "answer": 1,
+    "tr": {
+      "zh": "这辆自行车花了一万日元。",
+      "en": "This bicycle was ten thousand yen."
+    },
+    "why": {
+      "zh": "「一万円」读「いちまんえん」，「万」读「まん」，前面的「一」不变音。",
+      "en": "「一万円」 is いちまんえん: 「万」 is まん and 「一」 stays いち."
+    },
+    "wrong": [
+      {
+        "zh": "「ばん」是「番」等字的读音，「万」读「まん」，不浊化。",
+        "en": "ばん is the reading of characters like 「番」; 「万」 is まん."
+      },
+      null,
+      {
+        "zh": "「ひと」是「一つ」「一人」的训读，数钱用音读「いち」。",
+        "en": "ひと is the kun-reading in 「一つ」 and 「一人」; counting money uses いち."
+      },
+      {
+        "zh": "「ま」行前面不产生促音，没有「いっまん」。",
+        "en": "No small っ before ま; いっまん isn't a reading."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-006",
+    "type": "kanji",
+    "difficulty": 2,
+    "stem": "<<来月>> あたらしい いえに ひっこします。",
+    "options": [
+      "らいげつ",
+      "らいがつ",
+      "らいつき",
+      "くるつき"
+    ],
+    "kj": "来月新しい家に引っ越します。",
+    "answer": 0,
+    "tr": {
+      "zh": "下个月搬进新家。",
+      "en": "I'm moving into a new house next month."
+    },
+    "why": {
+      "zh": "「来月」（下个月）读「らいげつ」，和「今月（こんげつ）」「先月（せんげつ）」一样用「げつ」。",
+      "en": "「来月」 (next month) is らいげつ, with げつ like 「今月」 こんげつ and 「先月」 せんげつ."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「がつ」用于具体月份（「三月」），“下个月”要读「げつ」。",
+        "en": "がつ is for named months (「三月」); next month uses げつ."
+      },
+      {
+        "zh": "「つき」是「月」的训读，「来月」整个词用音读。",
+        "en": "つき is the kun-reading of 「月」; 「来月」 uses on-readings."
+      },
+      {
+        "zh": "「くる」是动词「来る」的读法，不用在这个词里。",
+        "en": "くる is the reading of the verb 「来る」, not used in this word."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-007",
+    "type": "kanji",
+    "difficulty": 3,
+    "stem": "ぎんこうは えきと ほんやの <<間>>に あります。",
+    "options": [
+      "ま",
+      "あいた",
+      "あいだ",
+      "かん"
+    ],
+    "kj": "銀行は駅と本屋の間にあります。",
+    "answer": 2,
+    "tr": {
+      "zh": "银行在车站和书店之间。",
+      "en": "The bank is between the station and the bookshop."
+    },
+    "why": {
+      "zh": "「AとBの間」（A 和 B 之间）里的「間」读「あいだ」。",
+      "en": "In 「A と B の 間」 (between A and B), 「間」 is read あいだ."
+    },
+    "wrong": [
+      {
+        "zh": "「ま」是「間」在「間に合う」「居間」等词里的读音，表示位置“之间”读「あいだ」。",
+        "en": "ま is the reading in words like 「居間」; for the position between, it's あいだ."
+      },
+      {
+        "zh": "最后一个音要浊化成「だ」，没有「あいた」。",
+        "en": "The last sound is voiced, だ; あいた isn't the word."
+      },
+      null,
+      {
+        "zh": "「かん」是音读，用在「時間（じかん）」等复合词里。",
+        "en": "かん is the on-reading, used in compounds like 「時間」 (じかん)."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-008",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "この <<みち>>を まっすぐ いって ください。",
+    "options": [
+      "遠",
+      "首",
+      "通",
+      "道"
+    ],
+    "kj": "この道をまっすぐ行ってください。",
+    "answer": 3,
+    "tr": {
+      "zh": "请沿着这条路一直走。",
+      "en": "Please go straight along this road."
+    },
+    "why": {
+      "zh": "「みち」（路）写作「道」。",
+      "en": "みち (road) is written 「道」."
+    },
+    "wrong": [
+      {
+        "zh": "「遠」读「とおい」（远），不是“路”。",
+        "en": "「遠」 is とおい (far), not road."
+      },
+      {
+        "zh": "「首」读「くび」（脖子），是「道」里面的部分，少了走之旁。",
+        "en": "「首」 is くび (neck) — the inner part of 「道」 without the walking radical."
+      },
+      {
+        "zh": "「通」读「とおる／つう」（通过），不是“路”。",
+        "en": "「通」 is とおる / つう (pass through), not road."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-m3-009",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "まいばん 9じに おふろに <<はいります>>。",
+    "options": [
+      "八ります",
+      "人ります",
+      "入ります",
+      "込ります"
+    ],
+    "kj": "毎晩9時にお風呂に入ります。",
+    "answer": 2,
+    "tr": {
+      "zh": "我每天晚上九点洗澡。",
+      "en": "I take a bath at nine every night."
+    },
+    "why": {
+      "zh": "「はいります」（进入）写作「入ります」。",
+      "en": "はいります (enter) is written 「入ります」."
+    },
+    "wrong": [
+      {
+        "zh": "「八」读「はち」（八），两笔不相连。",
+        "en": "「八」 is はち (eight); its two strokes don't touch."
+      },
+      {
+        "zh": "「人」读「ひと」（人），撇和捺的位置跟「入」相反。",
+        "en": "「人」 is ひと (person) — its strokes lean the opposite way from 「入」."
+      },
+      null,
+      {
+        "zh": "「込」读「こむ」（拥挤），不读「はいる」。",
+        "en": "「込」 is こむ (be crowded), not はいる."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-010",
+    "type": "hyouki",
+    "difficulty": 2,
+    "stem": "となりの いえには <<こども>>が ふたり います。",
+    "options": [
+      "字ども",
+      "子ども",
+      "了ども",
+      "予ども"
+    ],
+    "kj": "隣の家には子どもが二人います。",
+    "answer": 1,
+    "tr": {
+      "zh": "邻居家有两个孩子。",
+      "en": "The family next door has two children."
+    },
+    "why": {
+      "zh": "「こども」（孩子）写作「子ども」（也写「子供」）。",
+      "en": "こども (child) is written 「子ども」 (also 「子供」)."
+    },
+    "wrong": [
+      {
+        "zh": "「字」读「じ」（字），上面多了宝盖头。",
+        "en": "「字」 is じ (character) — it has an extra roof on top."
+      },
+      null,
+      {
+        "zh": "「了」读「りょう」（完了），少了一横。",
+        "en": "「了」 is りょう (finish) — it's missing the cross stroke."
+      },
+      {
+        "zh": "「予」读「よ」（预先），字形相近但不是“孩子”。",
+        "en": "「予」 is よ (beforehand), similar in shape but not child."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-011",
+    "type": "hyouki",
+    "difficulty": 3,
+    "stem": "<<えれべーたー>>で 5かいへ いきます。",
+    "options": [
+      "エレペーター",
+      "エレベーラー",
+      "エルベーター",
+      "エレベーター"
+    ],
+    "kj": "エレベーターで5階へ行きます。",
+    "answer": 3,
+    "tr": {
+      "zh": "坐电梯去五楼。",
+      "en": "I take the elevator to the fifth floor."
+    },
+    "why": {
+      "zh": "「えれべーたー」（电梯）写作「エレベーター」，长音用「ー」。",
+      "en": "えれべーたー (elevator) is 「エレベーター」, with ー for the long vowels."
+    },
+    "wrong": [
+      {
+        "zh": "「べ」是浊音「ベ」，「ペ」是半浊音（ぺ）。",
+        "en": "べ is the voiced 「ベ」; 「ペ」 is pe."
+      },
+      {
+        "zh": "「た」是「タ」，不是「ラ」（ら）。",
+        "en": "た is 「タ」, not 「ラ」 (ra)."
+      },
+      {
+        "zh": "「れ」是「レ」，「ル」是「る」。",
+        "en": "れ is 「レ」; 「ル」 is る."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-m3-012",
+    "type": "hyouki",
+    "difficulty": 1,
+    "stem": "あさは いつも パンを <<たべます>>。",
+    "options": [
+      "食べます",
+      "良べます",
+      "飲べます",
+      "合べます"
+    ],
+    "kj": "朝はいつもパンを食べます。",
+    "answer": 0,
+    "tr": {
+      "zh": "早上总是吃面包。",
+      "en": "I always have bread in the morning."
+    },
+    "why": {
+      "zh": "「たべます」（吃）写作「食べます」。",
+      "en": "たべます (eat) is written 「食べます」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「良」读「よい」（好），比「食」少了上面的人字头。",
+        "en": "「良」 is よい (good) — it lacks the roof of 「食」."
+      },
+      {
+        "zh": "「飲」读「のむ」（喝），写作「飲みます」，不接「べます」。",
+        "en": "「飲」 is のむ (drink), written 「飲みます」, never with べます."
+      },
+      {
+        "zh": "「合」读「あう」（合），字形相近但不是“吃”。",
+        "en": "「合」 is あう (fit), similar in shape but not eat."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-013",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "すみません、（　） いきますから、ちょっと まって ください。",
+    "options": [
+      "まだ",
+      "また",
+      "すぐ",
+      "よく"
+    ],
+    "kj": "すみません、すぐ行きますから、ちょっと待ってください。",
+    "answer": 2,
+    "tr": {
+      "zh": "不好意思，我马上就去，请稍等一下。",
+      "en": "Sorry, I'll be right there, so please wait a moment."
+    },
+    "why": {
+      "zh": "线索：「ちょっと まって ください」，请对方等一会儿，说明自己马上就到。\n词义：「すぐ」＝马上、立刻：「すぐ いきます」「すぐ かえります」。",
+      "en": "Clue: 「ちょっと まって ください」 asks the other person to wait a little — so the speaker is coming right away.\nMeaning: 「すぐ」 means right away: 「すぐ いきます」, 「すぐ かえります」."
+    },
+    "wrong": [
+      {
+        "zh": "「まだ」是“还（没）”，后面要接否定或「〜て いる」，「まだ いきます」不成立。",
+        "en": "「まだ」 is still / not yet, needing a negative or 〜て いる; 「まだ いきます」 doesn't work."
+      },
+      {
+        "zh": "「また」是“再、又”，「また いきます」是“下次再去”，和“请等一下”接不上。",
+        "en": "「また」 is again; 「また いきます」 (I'll go again) doesn't go with wait a moment."
+      },
+      null,
+      {
+        "zh": "「よく」是“经常”，「よく いきます」说习惯，不是请对方等的理由。",
+        "en": "「よく」 is often; 「よく いきます」 is a habit, not a reason to ask someone to wait."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-014",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "あさ おきて、つめたい みずで かおを（　）。",
+    "options": [
+      "あらいます",
+      "みがきます",
+      "あびます",
+      "ぬぎます"
+    ],
+    "okj": [
+      "洗います",
+      "磨きます",
+      "浴びます",
+      "脱ぎます"
+    ],
+    "kj": "朝起きて、冷たい水で顔を洗います。",
+    "answer": 0,
+    "tr": {
+      "zh": "早上起来，用冷水洗脸。",
+      "en": "When I get up in the morning, I wash my face with cold water."
+    },
+    "why": {
+      "zh": "线索：「みずで かおを」，用水对脸做的事。\n词义：「あらう」（洗う）＝洗：「かおを あらう」「てを あらう」。",
+      "en": "Clue: 「みずで かおを」 — something done to your face with water.\nMeaning: 「あらう」 (洗う) is wash: 「かおを あらう」, 「てを あらう」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「みがく」是“刷、擦亮”，说「はを みがく」（刷牙），不说脸。",
+        "en": "「みがく」 is brush or polish — 「はを みがく」 (brush your teeth), not your face."
+      },
+      {
+        "zh": "「あびる」只和「シャワーを」等搭配（淋浴），不说「かおを あびる」。",
+        "en": "「あびる」 goes with 「シャワーを」 (take a shower); you don't say 「かおを あびる」."
+      },
+      {
+        "zh": "「ぬぐ」是“脱（衣服、鞋）”，和脸、水无关。",
+        "en": "「ぬぐ」 is take off (clothes, shoes), nothing to do with a face or water."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-015",
+    "type": "bunmyaku",
+    "difficulty": 2,
+    "stem": "てがみに（　）を はって、ポストに いれました。",
+    "options": [
+      "きって",
+      "はがき",
+      "ふうとう",
+      "にもつ"
+    ],
+    "okj": [
+      "切手",
+      null,
+      "封筒",
+      "荷物"
+    ],
+    "kj": "手紙に切手を貼って、ポストに入れました。",
+    "answer": 0,
+    "tr": {
+      "zh": "在信上贴了邮票，投进了邮筒。",
+      "en": "I put a stamp on the letter and dropped it in the postbox."
+    },
+    "why": {
+      "zh": "线索：「てがみに」「はって」，寄信前贴在信上的东西。\n词义：「きって」（切手）＝邮票：「きってを はる」「80えんの きって」。",
+      "en": "Clue: 「てがみに」 and 「はって」 — what you stick on a letter before posting it.\nMeaning: 「きって」 (切手) is a stamp: 「きってを はる」, 「80えんの きって」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「はがき」是明信片，本身就是寄的东西，不贴在信上。",
+        "en": "「はがき」 is a postcard — something you send, not something you stick on a letter."
+      },
+      {
+        "zh": "「ふうとう」是信封，信是装进信封里，不是贴在信上。",
+        "en": "「ふうとう」 is an envelope; a letter goes inside it, not stuck on it."
+      },
+      {
+        "zh": "「にもつ」是行李、包裹，不能贴在信上。",
+        "en": "「にもつ」 is luggage or a parcel; it can't be stuck on a letter."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-016",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "きのうは よる おそくまで はたらいたので、とても（　）。",
+    "options": [
+      "おぼえました",
+      "つかれました",
+      "はれました",
+      "こたえました"
+    ],
+    "okj": [
+      "覚えました",
+      "疲れました",
+      "晴れました",
+      "答えました"
+    ],
+    "kj": "昨日は夜遅くまで働いたので、とても疲れました。",
+    "answer": 1,
+    "tr": {
+      "zh": "昨天工作到深夜，所以非常累。",
+      "en": "I worked until late last night, so I was very tired."
+    },
+    "why": {
+      "zh": "线索：「よる おそくまで はたらいたので」，工作到很晚的结果。\n词义：「つかれる」（疲れる）＝累、疲劳：「とても つかれました」「しごとで つかれる」。",
+      "en": "Clue: 「よる おそくまで はたらいたので」 — the result of working until late.\nMeaning: 「つかれる」 (疲れる) is get tired: 「とても つかれました」, 「しごとで つかれる」."
+    },
+    "wrong": [
+      {
+        "zh": "「おぼえる」是“记住”，要说记住了什么（「かんじを おぼえる」），不是工作到很晚的结果。",
+        "en": "「おぼえる」 is memorise and needs an object (「かんじを おぼえる」); it isn't what working late leads to."
+      },
+      null,
+      {
+        "zh": "「はれる」是“天晴”，说天气，不说人。",
+        "en": "「はれる」 is clear up, for the weather, not a person."
+      },
+      {
+        "zh": "「こたえる」是“回答”，和工作到很晚没有因果关系。",
+        "en": "「こたえる」 is answer; it doesn't follow from working late."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-017",
+    "type": "bunmyaku",
+    "difficulty": 1,
+    "stem": "（　）で きっぷを かって、でんしゃに のりました。",
+    "options": [
+      "こうばん",
+      "えき",
+      "しょくどう",
+      "ゆうびんきょく"
+    ],
+    "okj": [
+      "交番",
+      "駅",
+      "食堂",
+      "郵便局"
+    ],
+    "kj": "駅で切符を買って、電車に乗りました。",
+    "answer": 1,
+    "tr": {
+      "zh": "在车站买了票，上了电车。",
+      "en": "I bought a ticket at the station and got on the train."
+    },
+    "why": {
+      "zh": "线索：「きっぷを かって、でんしゃに のりました」，买票然后坐电车的地方。\n词义：「えき」（駅）＝车站：「えきで きっぷを かう」「えきの まえ」。",
+      "en": "Clue: 「きっぷを かって、でんしゃに のりました」 — where you buy a ticket and board a train.\nMeaning: 「えき」 (駅) is a station: 「えきで きっぷを かう」, 「えきの まえ」."
+    },
+    "wrong": [
+      {
+        "zh": "「こうばん」是派出所，问路、找警察的地方，不卖车票。",
+        "en": "「こうばん」 is a police box, for asking directions, not for train tickets."
+      },
+      null,
+      {
+        "zh": "「しょくどう」是食堂，吃饭的地方。",
+        "en": "「しょくどう」 is a canteen, a place to eat."
+      },
+      {
+        "zh": "「ゆうびんきょく」是邮局，寄信、买邮票的地方，不卖车票。",
+        "en": "「ゆうびんきょく」 is a post office, for letters and stamps, not train tickets."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-018",
+    "type": "bunmyaku",
+    "difficulty": 3,
+    "stem": "となりの へやの テレビの おとが（　）ですから、べんきょうが できません。",
+    "options": [
+      "せまい",
+      "うるさい",
+      "あぶない",
+      "つまらない"
+    ],
+    "okj": [
+      "狭い",
+      null,
+      "危ない",
+      null
+    ],
+    "kj": "隣の部屋のテレビの音がうるさいですから、勉強ができません。",
+    "answer": 1,
+    "tr": {
+      "zh": "隔壁房间电视的声音很吵，所以没法学习。",
+      "en": "The TV next door is so loud that I can't study."
+    },
+    "why": {
+      "zh": "线索：主语是「おとが」（声音），结果是没法学习。\n词义：「うるさい」＝吵、嘈杂：「おとが うるさい」「こどもの こえが うるさい」。",
+      "en": "Clue: the subject is 「おとが」 (the sound), and the result is that I can't study.\nMeaning: 「うるさい」 is noisy: 「おとが うるさい」, 「こどもの こえが うるさい」."
+    },
+    "wrong": [
+      {
+        "zh": "「せまい」是“窄、小”，说房间、路，不说声音。",
+        "en": "「せまい」 is cramped, for rooms or roads, not a sound."
+      },
+      null,
+      {
+        "zh": "「あぶない」是“危险”，声音不会危险到让人没法学习，这里不搭配。",
+        "en": "「あぶない」 is dangerous; it doesn't describe a TV's sound."
+      },
+      {
+        "zh": "「つまらない」可以说电视节目无聊，但主语是「おと」（声音），声音不说“无聊”。",
+        "en": "「つまらない」 can describe a dull TV show, but the subject here is 「おと」, the sound, which isn't called dull."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-019",
+    "type": "iikae",
+    "difficulty": 1,
+    "stem": "<<ここは だいどころです。>>",
+    "options": [
+      "ここで せんたくを します。",
+      "ここで おふろに はいります。",
+      "ここで よる ねます。",
+      "ここで りょうりを つくります。"
+    ],
+    "okj": [
+      "ここで 洗濯を します。",
+      "ここで お風呂に 入ります。",
+      "ここで 夜 寝ます。",
+      "ここで 料理を 作ります。"
+    ],
+    "kj": "ここは台所です。",
+    "answer": 3,
+    "tr": {
+      "zh": "这里是厨房。",
+      "en": "This is the kitchen."
+    },
+    "why": {
+      "zh": "线索：划线的「だいどころ」＝做饭的房间，对应「りょうりを つくります」。\n词义：「だいどころ」（台所）＝厨房：「だいどころで りょうりを する」。",
+      "en": "Clue: the underlined 「だいどころ」 is the room where you cook — 「りょうりを つくります」.\nMeaning: 「だいどころ」 (台所) is the kitchen: 「だいどころで りょうりを する」."
+    },
+    "wrong": [
+      {
+        "zh": "「せんたく」（洗衣服）不是在厨房做的事。",
+        "en": "「せんたく」 (doing laundry) isn't what a kitchen is for."
+      },
+      {
+        "zh": "「おふろに はいる」是在浴室做的事，不是厨房。",
+        "en": "「おふろに はいる」 happens in the bathroom, not the kitchen."
+      },
+      {
+        "zh": "睡觉是在卧室，不是厨房。",
+        "en": "Sleeping happens in a bedroom, not the kitchen."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-m3-020",
+    "type": "iikae",
+    "difficulty": 2,
+    "stem": "<<パーティーは ここのかです。>>",
+    "options": [
+      "パーティーは 5にちです。",
+      "パーティーは 9にちです。",
+      "パーティーは 4にちです。",
+      "パーティーは 10にちです。"
+    ],
+    "okj": [
+      "パーティーは 5日です。",
+      "パーティーは 9日です。",
+      "パーティーは 4日です。",
+      "パーティーは 10日です。"
+    ],
+    "kj": "パーティーは九日です。",
+    "answer": 1,
+    "tr": {
+      "zh": "派对在九号。",
+      "en": "The party is on the ninth."
+    },
+    "why": {
+      "zh": "线索：划线的「ここのか」是日期。\n词义：「ここのか」（九日）＝九号；日期 1～10 号用特殊读法：「よっか」4 号、「いつか」5 号、「とおか」10 号。",
+      "en": "Clue: the underlined 「ここのか」 is a date.\nMeaning: 「ここのか」 (九日) is the ninth; dates 1–10 have special readings: 「よっか」 4th, 「いつか」 5th, 「とおか」 10th."
+    },
+    "wrong": [
+      {
+        "zh": "5 号是「いつか」，不是「ここのか」。",
+        "en": "The fifth is 「いつか」, not 「ここのか」."
+      },
+      null,
+      {
+        "zh": "4 号是「よっか」，和「ここのか」都以「か」结尾，容易混。",
+        "en": "The fourth is 「よっか」; it also ends in か, so it's easy to mix up."
+      },
+      {
+        "zh": "10 号是「とおか」，不是「ここのか」。",
+        "en": "The tenth is 「とおか」, not 「ここのか」."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-021",
+    "type": "iikae",
+    "difficulty": 3,
+    "stem": "<<わたしは ははに はなを あげました。>>",
+    "options": [
+      "ははは わたしに はなを あげました。",
+      "わたしは ははに はなを もらいました。",
+      "ははは わたしから はなを もらいました。",
+      "わたしは ははに はなを かしました。"
+    ],
+    "okj": [
+      "母は 私に 花を あげました。",
+      "私は 母に 花を もらいました。",
+      "母は 私から 花を もらいました。",
+      "私は 母に 花を 貸しました。"
+    ],
+    "kj": "私は母に花をあげました。",
+    "answer": 2,
+    "tr": {
+      "zh": "我送了妈妈花。",
+      "en": "I gave my mother flowers."
+    },
+    "why": {
+      "zh": "线索：「わたし」给「はは」花，花从我这里到了妈妈那里。\n词义：「あげる」＝给（别人）；从接受的一方说用「もらう」：「AはBから（に）もらう」。",
+      "en": "Clue: 「わたし」 gives flowers to 「はは」 — they go from me to my mother.\nMeaning: 「あげる」 is give (to someone else); from the receiver's side it's 「もらう」: 「A は B から（に）もらう」."
+    },
+    "wrong": [
+      {
+        "zh": "这是“妈妈送花给我”，方向反了。",
+        "en": "This says my mother gave me flowers — the wrong direction."
+      },
+      {
+        "zh": "这是“我从妈妈那里收到花”，方向反了。",
+        "en": "This says I received flowers from my mother — the wrong direction."
+      },
+      null,
+      {
+        "zh": "「かす」是“借给”，花是送的，不是借的。",
+        "en": "「かす」 is lend; the flowers were a gift, not a loan."
+      }
+    ]
+  }
+]

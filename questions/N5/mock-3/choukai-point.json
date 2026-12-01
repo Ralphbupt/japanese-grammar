@@ -1,0 +1,614 @@
+[
+  {
+    "id": "n5-m3-ck-201",
+    "type": "point",
+    "scene": "本やで 男の 人と 女の 人が 話して います。",
+    "question": "女の 人は どうして りょうりの 本を 買いましたか。",
+    "lines": [
+      [
+        "M",
+        "リーさん、りょうりの 本を 買いましたね。りょうりが すきですか。"
+      ],
+      [
+        "F",
+        "いいえ、うちでは あまり しません。いつもは 外で 食べます。"
+      ],
+      [
+        "M",
+        "へえ。じゃあ、どうしてですか。"
+      ],
+      [
+        "F",
+        "来週、母が 国から 日本に 来ます。母に 日本の りょうりを つくりたいです。"
+      ],
+      [
+        "M",
+        "いいですね。"
+      ],
+      [
+        "F",
+        "この 本は 林さんが 「やさしいですよ」と 言いましたから、これに しました。"
+      ]
+    ],
+    "options": [
+      "りょうりが すきだから",
+      "林さんに あげるから",
+      "お母さんに つくりたいから",
+      "国へ もって かえるから"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "书店里一个男人和一个女人在说话。",
+        "question": "女人为什么买了菜谱？",
+        "lines": [
+          "小李，你买了菜谱啊。你喜欢做菜吗？",
+          "不，在家不怎么做。平时都在外面吃。",
+          "哦？那为什么买呢？",
+          "下周我妈妈要从国内来日本。我想给妈妈做日本菜。",
+          "真好啊。",
+          "这本是林说「很简单哦」，所以我选了这本。"
+        ],
+        "options": [
+          "因为喜欢做菜",
+          "因为要送给林",
+          "因为想给妈妈做菜",
+          "因为要带回国"
+        ]
+      },
+      "en": {
+        "scene": "In a bookshop, a man and a woman are talking.",
+        "question": "Why did the woman buy a cookbook?",
+        "lines": [
+          "Lee-san, you bought a cookbook. Do you like cooking?",
+          "No, I don't cook much at home. I usually eat out.",
+          "Oh? Then why?",
+          "My mother is coming to Japan from my country next week. I want to cook Japanese food for her.",
+          "That's nice.",
+          "Hayashi-san told me this one is easy, so I chose it."
+        ],
+        "options": [
+          "Because she likes cooking",
+          "To give it to Hayashi-san",
+          "To cook for her mother",
+          "To take it back to her country"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说「母に 日本の りょうりを つくりたいです」。\n推理：男的问为什么买，她回答妈妈下周来日本，想给妈妈做日本菜，这就是买菜谱的理由。林只是推荐了这一本，是选哪本书的理由，不是买菜谱的理由。\n容易错：「国から」是妈妈从国内来，不是她要回国。",
+      "en": "Evidence: She says 「母に 日本の りょうりを つくりたいです」.\nReasoning: Asked why, she explains her mother is coming next week and she wants to cook Japanese food for her — that's why she bought a cookbook. Hayashi-san only recommended this particular one.\nTrap: 「国から」 means her mother comes from her country, not that she is going back."
+    },
+    "wrong": [
+      {
+        "zh": "男的猜她喜欢做菜，她说在家「あまり しません」。",
+        "en": "He guesses she likes cooking; she says she 「あまり しません」."
+      },
+      {
+        "zh": "林只是说这本书简单，书不是送给林的。",
+        "en": "Hayashi-san only said the book is easy; it isn't a present for him."
+      },
+      null,
+      {
+        "zh": "「国から」说的是妈妈从国内来日本，她没有说要回国。",
+        "en": "「国から」 is her mother coming to Japan; she doesn't say she's going home."
+      }
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-202",
+    "type": "point",
+    "scene": "会社で 女の 人と 男の 人が 話して います。",
+    "question": "男の 人は きのう 何キロ はしりましたか。",
+    "lines": [
+      [
+        "F",
+        "山田さん、きのうは 休みでしたね。何を しましたか。"
+      ],
+      [
+        "M",
+        "こうえんを はしりました。"
+      ],
+      [
+        "F",
+        "へえ。何キロぐらいですか。"
+      ],
+      [
+        "M",
+        "いつもは 五キロです。きのうは 十キロ はしりたかったですが、雨が ふりましたから、三キロで うちへ かえりました。"
+      ],
+      [
+        "F",
+        "そうですか。わたしは 先週 はじめて 八キロ はしりましたよ。"
+      ],
+      [
+        "M",
+        "八キロですか。すごいですね。"
+      ]
+    ],
+    "options": [
+      "三キロ",
+      "五キロ",
+      "八キロ",
+      "十キロ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个女人和一个男人在说话。",
+        "question": "男人昨天跑了几公里？",
+        "lines": [
+          "山田，你昨天休息吧。做什么了？",
+          "在公园跑步了。",
+          "哦？跑了几公里左右？",
+          "平时是五公里。昨天想跑十公里，可是下雨了，跑了三公里就回家了。",
+          "这样啊。我上周第一次跑了八公里哦。",
+          "八公里啊。真厉害。"
+        ],
+        "options": [
+          "三公里",
+          "五公里",
+          "八公里",
+          "十公里"
+        ]
+      },
+      "en": {
+        "scene": "At an office, a woman and a man are talking.",
+        "question": "How many kilometres did the man run yesterday?",
+        "lines": [
+          "Yamada-san, you were off yesterday, weren't you? What did you do?",
+          "I went running in the park.",
+          "Oh? About how many kilometres?",
+          "Usually five. Yesterday I wanted to do ten, but it rained, so I went home after three.",
+          "I see. Last week I ran eight kilometres for the first time.",
+          "Eight? That's great."
+        ],
+        "options": [
+          "3 km",
+          "5 km",
+          "8 km",
+          "10 km"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说「雨が ふりましたから、三キロで うちへ かえりました」。\n推理：「いつもは 五キロ」是平时，「十キロ はしりたかった」只是想跑，因为下雨跑了三公里就回家了。\n容易错：「八キロ」是女的上周跑的；「〜たかったですが」表示想做但没做成。",
+      "en": "Evidence: He says 「雨が ふりましたから、三キロで うちへ かえりました」.\nReasoning: 「いつもは 五キロ」 is his usual distance, and 「十キロ はしりたかった」 is only what he wanted; the rain made him stop after three.\nTrap: eight is what the woman ran last week; 「〜たかったですが」 means he wanted to but didn't."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "五公里是他平时跑的距离，不是昨天。",
+        "en": "Five is his usual distance, not yesterday's."
+      },
+      {
+        "zh": "八公里是女的上周跑的。",
+        "en": "Eight is what the woman ran last week."
+      },
+      {
+        "zh": "十公里只是他想跑的，因为下雨没跑成。",
+        "en": "Ten is only what he wanted to run; the rain stopped him."
+      }
+    ],
+    "traps": [
+      "number",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-203",
+    "type": "point",
+    "scene": "女の 人と 男の 人が 話して います。",
+    "question": "女の 人は 今 何曜日に ピアノを ならって いますか。",
+    "lines": [
+      [
+        "M",
+        "中村さん、ピアノを ならって いますね。何曜日ですか。"
+      ],
+      [
+        "F",
+        "先月までは 火曜日と 木曜日でした。"
+      ],
+      [
+        "M",
+        "一週間に 二かいですか。たいへんですね。"
+      ],
+      [
+        "F",
+        "ええ。でも、今月から 先生が いそがしく なりましたから、土曜日だけに なりました。"
+      ],
+      [
+        "M",
+        "そうですか。じゃあ、火曜日と 木曜日は ひまですね。"
+      ],
+      [
+        "F",
+        "いいえ、木曜日は 今 えいごの クラスに 行って います。"
+      ]
+    ],
+    "options": [
+      "火曜日",
+      "土曜日",
+      "火曜日と 木曜日",
+      "木曜日と 土曜日"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在说话。",
+        "question": "女人现在星期几学钢琴？",
+        "lines": [
+          "中村，你在学钢琴吧。是星期几？",
+          "到上个月为止是星期二和星期四。",
+          "一周两次啊。真辛苦。",
+          "嗯。不过从这个月开始老师变忙了，所以改成只有星期六了。",
+          "这样啊。那星期二和星期四就有空了吧。",
+          "不，星期四我现在去上英语课。"
+        ],
+        "options": [
+          "星期二",
+          "星期六",
+          "星期二和星期四",
+          "星期四和星期六"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking.",
+        "question": "On which day does the woman have piano lessons now?",
+        "lines": [
+          "Nakamura-san, you're learning the piano, aren't you? Which days?",
+          "Until last month it was Tuesdays and Thursdays.",
+          "Twice a week? That's a lot.",
+          "Yes. But since this month the teacher has got busy, so now it's only Saturdays.",
+          "I see. Then you're free on Tuesdays and Thursdays.",
+          "No, on Thursdays I go to an English class now."
+        ],
+        "options": [
+          "Tuesday",
+          "Saturday",
+          "Tuesday and Thursday",
+          "Thursday and Saturday"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说「今月から……土曜日だけに なりました」。\n推理：「先月までは」星期二和星期四是以前的安排，这个月起改成只有星期六。星期四现在去的是英语课，不是钢琴。\n容易错：「〜までは」说的是过去；星期四和别的课混在一起。",
+      "en": "Evidence: She says 「今月から……土曜日だけに なりました」.\nReasoning: Tuesdays and Thursdays were 「先月までは」 — the old schedule. From this month it's Saturdays only. Thursday is now her English class, not piano.\nTrap: 「〜までは」 refers to the past; Thursday belongs to a different class."
+    },
+    "wrong": [
+      {
+        "zh": "星期二是上个月以前上钢琴课的日子，现在没有了。",
+        "en": "Tuesday was a piano day until last month; not any more."
+      },
+      null,
+      {
+        "zh": "星期二和星期四是「先月までは」的安排，已经改了。",
+        "en": "Tuesday and Thursday were the schedule 「先月までは」; it has changed."
+      },
+      {
+        "zh": "星期四她现在去上英语课，钢琴只有星期六。",
+        "en": "On Thursdays she now has English; piano is only on Saturdays."
+      }
+    ],
+    "traps": [
+      "mentioned-not-asked",
+      "half-right"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-204",
+    "type": "point",
+    "scene": "会社で 男の 人と 女の 人が 話して います。",
+    "question": "女の 人は けさ 何を うちに わすれましたか。",
+    "lines": [
+      [
+        "M",
+        "森さん、げんきが ありませんね。どう しましたか。"
+      ],
+      [
+        "F",
+        "けさ いそいで いましたから、おべんとうを うちに わすれました。"
+      ],
+      [
+        "M",
+        "それは ざんねんですね。じゃあ、ひるごはんは 外で 食べますか。"
+      ],
+      [
+        "F",
+        "ええ。さいふは かばんに 入って いますから、だいじょうぶです。"
+      ],
+      [
+        "M",
+        "よかったですね。"
+      ],
+      [
+        "F",
+        "あ、それから、めがねも わすれました。けさ テーブルの 上に おきましたが、もって きませんでした。"
+      ],
+      [
+        "M",
+        "そうですか。それは たいへんですね。"
+      ]
+    ],
+    "options": [
+      "おべんとう",
+      "めがね",
+      "おべんとうと さいふ",
+      "おべんとうと めがね"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "公司里一个男人和一个女人在说话。",
+        "question": "女人今天早上把什么忘在家里了？",
+        "lines": [
+          "森，你没什么精神啊。怎么了？",
+          "今天早上很赶，把便当忘在家里了。",
+          "那真可惜。那午饭在外面吃吗？",
+          "嗯。钱包在包里，所以没关系。",
+          "那还好。",
+          "啊，还有，眼镜也忘了。早上放在桌子上了，可是没带来。",
+          "这样啊。那可麻烦了。"
+        ],
+        "options": [
+          "便当",
+          "眼镜",
+          "便当和钱包",
+          "便当和眼镜"
+        ]
+      },
+      "en": {
+        "scene": "At an office, a man and a woman are talking.",
+        "question": "What did the woman leave at home this morning?",
+        "lines": [
+          "Mori-san, you look a bit down. What's wrong?",
+          "I was in a hurry this morning and left my lunch box at home.",
+          "That's a shame. So will you eat lunch out?",
+          "Yes. My wallet's in my bag, so it's fine.",
+          "Good.",
+          "Oh, and I forgot my glasses too. I put them on the table this morning but didn't bring them.",
+          "Really? That's a nuisance."
+        ],
+        "options": [
+          "Her lunch box",
+          "Her glasses",
+          "Her lunch box and wallet",
+          "Her lunch box and glasses"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说「おべんとうを うちに わすれました」，后来又说「めがねも わすれました」。\n推理：「も」表示除了便当，眼镜也忘了。钱包「かばんに 入って います」，带着呢。所以忘的是便当和眼镜两样。\n容易错：只听到第一样或最后一样；钱包被提到了，但她带着。",
+      "en": "Evidence: She says 「おべんとうを うちに わすれました」 and later 「めがねも わすれました」.\nReasoning: 「も」 means the glasses as well as the lunch box. Her wallet 「かばんに 入って います」 — she has it. So she forgot two things.\nTrap: catching only the first or the last item; the wallet is mentioned but she has it."
+    },
+    "wrong": [
+      {
+        "zh": "便当是忘了，但「めがねも」说明眼镜也忘了。",
+        "en": "She did forget the lunch box, but 「めがねも」 means the glasses too."
+      },
+      {
+        "zh": "眼镜是忘了，但她一开始还说了便当。",
+        "en": "She forgot the glasses, but the lunch box as well."
+      },
+      {
+        "zh": "便当是忘了，但钱包「かばんに 入って います」，她带着。",
+        "en": "The lunch box, yes, but her wallet 「かばんに 入って います」 — she has it."
+      },
+      null
+    ],
+    "traps": [
+      "half-right",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-205",
+    "type": "point",
+    "scene": "駅の 前で 女の 人と 男の 人が 話して います。",
+    "question": "男の 人の じてんしゃは どれですか。",
+    "lines": [
+      [
+        "F",
+        "田中さんの じてんしゃは どれですか。白い じてんしゃでしたね。"
+      ],
+      [
+        "M",
+        "先月までは 白いのに のって いました。でも、先月 新しいのを 買いました。くろい じてんしゃです。"
+      ],
+      [
+        "F",
+        "くろいのは 二だい ありますね。かごが ある じてんしゃですか。"
+      ],
+      [
+        "M",
+        "かごは つけませんでした。買いものには じてんしゃで 行きませんから。"
+      ],
+      [
+        "F",
+        "じゃあ、あれですね。"
+      ],
+      [
+        "M",
+        "はい、あれです。"
+      ]
+    ],
+    "options": [
+      "白い・かご ある",
+      "白い・かご ない",
+      "くろい・かご ある",
+      "くろい・かご ない"
+    ],
+    "optionImages": [
+      "Simple black-and-white line drawing, no text. A bicycle seen from the side with a plain white (unshaded) frame and a wire basket on the front.",
+      "Simple black-and-white line drawing, no text. A bicycle seen from the side with a plain white (unshaded) frame and no basket.",
+      "Simple black-and-white line drawing, no text. A bicycle seen from the side with a solid black frame and a wire basket on the front.",
+      "Simple black-and-white line drawing, no text. A bicycle seen from the side with a solid black frame and no basket."
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "车站前面一个女人和一个男人在说话。",
+        "question": "男人的自行车是哪一辆？",
+        "lines": [
+          "田中，你的自行车是哪辆？是白色的自行车吧。",
+          "到上个月为止我骑的是白色的。不过上个月买了辆新的。是黑色的自行车。",
+          "黑色的有两辆呢。是有车筐的那辆吗？",
+          "车筐我没装。我不骑自行车去买东西。",
+          "那就是那辆吧。",
+          "对，就是那辆。"
+        ],
+        "options": [
+          "白色・有车筐",
+          "白色・没有车筐",
+          "黑色・有车筐",
+          "黑色・没有车筐"
+        ]
+      },
+      "en": {
+        "scene": "In front of a station, a woman and a man are talking.",
+        "question": "Which bicycle is the man's?",
+        "lines": [
+          "Tanaka-san, which bike is yours? It was a white one, wasn't it?",
+          "Until last month I rode a white one. But last month I bought a new one. It's black.",
+          "There are two black ones. Is it the one with a basket?",
+          "I didn't put a basket on it. I don't go shopping by bike.",
+          "Then it's that one.",
+          "Yes, that's it."
+        ],
+        "options": [
+          "White, basket",
+          "White, no basket",
+          "Black, basket",
+          "Black, no basket"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说「先月 新しいのを 買いました。くろい じてんしゃです」，又说「かごは つけませんでした」。\n推理：白色的是以前骑的；新车是黑色的，而且没装车筐。两个特征合起来是黑色、没有车筐。\n容易错：女的记得的「白い」是旧车；只听颜色或只听车筐都会选错。",
+      "en": "Evidence: He says 「先月 新しいのを 買いました。くろい じてんしゃです」 and 「かごは つけませんでした」.\nReasoning: The white bike was his old one; the new one is black, with no basket. Both features: black, no basket.\nTrap: the 「白い」 she remembers is his old bike; catching only the colour or only the basket."
+    },
+    "wrong": [
+      {
+        "zh": "白色的是他上个月以前骑的旧车。",
+        "en": "The white one is the old bike he rode until last month."
+      },
+      {
+        "zh": "没有车筐对了，但他现在的车是黑色的。",
+        "en": "No basket is right, but his bike now is black."
+      },
+      {
+        "zh": "黑色对了，但他说「かごは つけませんでした」。",
+        "en": "Black is right, but he says 「かごは つけませんでした」."
+      },
+      null
+    ],
+    "traps": [
+      "denied-guess",
+      "half-right"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-206",
+    "type": "point",
+    "scene": "うちで 男の 人と 女の 人が 話して います。",
+    "question": "あしたの 午後の 天気は どうですか。",
+    "lines": [
+      [
+        "M",
+        "あしたは 午後から 子どもと こうえんへ 行きます。天気は どうですか。"
+      ],
+      [
+        "F",
+        "さっき テレビで 見ましたよ。あさは 雨ですが、午後は はれます。"
+      ],
+      [
+        "M",
+        "よかった。"
+      ],
+      [
+        "F",
+        "あ、ちがいます。それは きょうの 天気でした。あしたは、あさは くもりで、午後から 雨です。"
+      ],
+      [
+        "M",
+        "そうですか。じゃあ、こうえんは 来週に します。"
+      ]
+    ],
+    "options": [
+      "はれ",
+      "くもり",
+      "雨",
+      "ゆき"
+    ],
+    "optionImages": [
+      "Simple black-and-white line drawing, no text. A simple weather symbol: a round sun with short rays.",
+      "Simple black-and-white line drawing, no text. A simple weather symbol: a single fluffy cloud.",
+      "Simple black-and-white line drawing, no text. A simple weather symbol: a single fluffy cloud with raindrops falling from it.",
+      "Simple black-and-white line drawing, no text. A simple weather symbol: a single fluffy cloud with snowflakes falling from it."
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "家里一个男人和一个女人在说话。",
+        "question": "明天下午天气怎么样？",
+        "lines": [
+          "明天下午我要带孩子去公园。天气怎么样？",
+          "刚才在电视上看了。早上下雨，下午放晴。",
+          "太好了。",
+          "啊，不对。那是今天的天气。明天早上阴天，下午开始下雨。",
+          "这样啊。那公园改到下周吧。"
+        ],
+        "options": [
+          "晴",
+          "阴",
+          "雨",
+          "雪"
+        ]
+      },
+      "en": {
+        "scene": "At home, a man and a woman are talking.",
+        "question": "What will the weather be like tomorrow afternoon?",
+        "lines": [
+          "Tomorrow afternoon I'm taking the kids to the park. What's the weather going to be?",
+          "I just saw it on TV. Rain in the morning, clearing up in the afternoon.",
+          "Great.",
+          "Oh, no, sorry. That was today's weather. Tomorrow it's cloudy in the morning and rain from the afternoon.",
+          "I see. Then I'll make the park next week."
+        ],
+        "options": [
+          "Sunny",
+          "Cloudy",
+          "Rain",
+          "Snow"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的改口说「それは きょうの 天気でした。あしたは、あさは くもりで、午後から 雨です」。\n推理：前面说的「午後は はれます」是今天的天气，被她自己纠正了。明天上午阴、下午下雨，问的是下午，所以是雨。男的也因此把公园改到下周。\n容易错：前面说错又改的话；「くもり」是明天上午，不是下午。",
+      "en": "Evidence: She corrects herself: 「それは きょうの 天気でした。あしたは、あさは くもりで、午後から 雨です」.\nReasoning: 「午後は はれます」 was today's forecast. Tomorrow is cloudy in the morning and rainy from the afternoon; the question asks about the afternoon, so rain — which is why he moves the park trip.\nTrap: the first statement is taken back; cloudy is tomorrow morning, not the afternoon."
+    },
+    "wrong": [
+      {
+        "zh": "「午後は はれます」是今天的天气，她后来改正了。",
+        "en": "「午後は はれます」 was today's weather; she corrects it."
+      },
+      {
+        "zh": "阴天是明天上午，问的是下午。",
+        "en": "Cloudy is tomorrow morning; the question is about the afternoon."
+      },
+      null,
+      {
+        "zh": "对话里没有说下雪。",
+        "en": "Nobody mentions snow."
+      }
+    ],
+    "traps": [
+      "contradiction",
+      "mentioned-not-asked"
+    ]
+  }
+]

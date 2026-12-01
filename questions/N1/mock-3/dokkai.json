@@ -1,0 +1,914 @@
+[
+ {
+  "id": "n1-m3-p1",
+  "type": "bunshou",
+  "difficulty": 3,
+  "intro": "次の文章は、新聞のコラムである。",
+  "passage": "クラシックの演奏会では、楽章と楽章の間に拍手をしないのがマナーだとされている。初めて演奏会に足を運んだ人が、最初の楽章が終わったところで手をたたき、周囲の冷ややかな視線を浴びて小さくなる。そんな光景は今も珍しくない。\nしかし、この「マナー」の歴史は意外に浅い。モーツァルトやベートーヴェンの時代には、気に入った楽章があれば聴衆は盛んに拍手を送り、その場でもう一度演奏させることさえあったという。楽章間の沈黙が求められるようになったのは、二十世紀に入ってからのことに[[1]]。\nもちろん、静けさを守ることに意味がないわけではない。作曲家が楽章どうしを一つの流れとして構想している場合、途中の拍手がその流れを断ち切って[[2]]。余韻を味わいたい聴衆にとって、早すぎる拍手が迷惑なのも確かだろう。\nだが、心を動かされた瞬間に思わず手をたたいてしまうのは、音楽に対する[[3]]素直な反応である。それを「無知」の印として冷笑する空気が、新しい聴衆を演奏会から遠ざけているとしたら、残念と言うほかない。客層の高齢化に頭を悩ませている楽団は、実際少なくないのだ。\n近年、一部の楽団では、開演前に「拍手はご自由に」と呼びかける試みも始まっている。決まりを一律に押しつけるのでも、すべてを自由にするのでもなく、曲や場に応じて柔軟に考えようというのである。[[4]]、慣れた聴衆の側にも、隣の人の拍手を大目に見る余裕が求められるだろう。マナーとは本来、その場にいる人が気持ちよく過ごすためのものだ。音楽を楽しもうとする人を締め出す決まりは、本末転倒と言わざるを得ない。",
+  "tr": {
+   "zh": "在古典音乐会上，乐章与乐章之间不鼓掌被认为是礼仪。第一次去听音乐会的人在第一乐章结束时拍手，招来周围冷冷的目光，窘得缩成一团。这样的情景如今也并不少见。\n但是，这种“礼仪”的历史出人意料地短。据说在莫扎特和贝多芬的时代，听众遇到喜欢的乐章会热烈鼓掌，甚至当场让乐队再演奏一遍。要求乐章之间保持安静，不过是进入二十世纪以后的事。\n当然，保持安静并非没有意义。当作曲家把各乐章构想成一个整体的流程时，中途的掌声很可能会打断这种流程。对想回味余韵的听众来说，过早的掌声令人困扰，这也是事实。\n然而，被打动的瞬间不由自主地鼓起掌来，是对音乐再坦率不过的反应。如果把它当作“无知”的标志加以冷笑的气氛，正在把新的听众从音乐会赶走，那只能说是遗憾。事实上，为听众老龄化而头疼的乐团并不少。\n近年来，一些乐团开始尝试在开演前呼吁“请随意鼓掌”。既不一刀切地强加规矩，也不完全放任，而是根据曲目和场合灵活考虑。为此，熟悉音乐会的听众一方也需要有宽容邻座掌声的雅量吧。礼仪本来是为了让在场的人都过得舒心。把想享受音乐的人拒之门外的规矩，不得不说是本末倒置。",
+   "en": "At classical concerts, not clapping between movements is considered good manners. Someone at their first concert claps when the first movement ends, meets the cold looks of those around them and shrinks in their seat. The scene is still common today.\nBut this “etiquette” is surprisingly recent. In the days of Mozart and Beethoven, audiences are said to have applauded a movement they liked enthusiastically and even had it played again on the spot. Silence between movements has only been expected since the twentieth century.\nOf course, keeping quiet is not meaningless. Where a composer conceived the movements as one continuous flow, applause in the middle may well break it. And it is true that early applause bothers listeners who want to savour the lingering sound.\nYet clapping without thinking at a moment that moves you is the most honest response to music there is. If an atmosphere that sneers at it as a sign of ignorance is keeping new listeners away from concerts, that can only be called a shame. Indeed, many orchestras are worried about their ageing audiences.\nRecently some orchestras have started telling the audience before the concert, “Feel free to applaud.” The idea is neither to impose one rule on everyone nor to make everything free, but to think flexibly according to the piece and the occasion. For that, seasoned concertgoers will also need the generosity to overlook their neighbour's clapping. Manners exist, after all, so that everyone present can have a pleasant time. A rule that shuts out people who want to enjoy music can only be called putting the cart before the horse."
+  },
+  "questions": [
+   {
+    "options": [
+     "とどまらない",
+     "すぎない",
+     "ほかならない",
+     "たえない"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "线索：本段开头说这个「マナー」的历史「意外に浅い」，又说莫扎特、贝多芬时代听众会热烈鼓掌；空格句说要求乐章间安静是「二十世紀に入ってからのこと」。\n规则：「〜にすぎない」＝只不过是……，把事情往小里说，正好呼应「意外に浅い」（才一百来年）。\n辨析：「〜にほかならない」＝正是……、不是别的，用来断定原因或本质（「努力の結果にほかならない」），没有“才不过”的意思。",
+     "en": "Clue: The paragraph opens by saying this 「マナー」 is 「意外に浅い」 and notes that audiences in Mozart's and Beethoven's day clapped freely; the blank's sentence dates the silence to 「二十世紀に入ってからのこと」.\nRule: 「〜にすぎない」 = “is merely”, playing the matter down — exactly what 「意外に浅い」 (only about a century old) needs.\nContrast: 「〜にほかならない」 = “is nothing other than”, used to pin down a cause or essence (「努力の結果にほかならない」); it has no sense of “only”."
+    },
+    "wrong": [
+     {
+      "zh": "「〜にとどまらない」＝不止于……，意思成了“不仅限于二十世纪以后”，与「意外に浅い」矛盾。",
+      "en": "「〜にとどまらない」 means “not limited to”, which contradicts 「意外に浅い」."
+     },
+     null,
+     {
+      "zh": "「〜にほかならない」只是断定“正是”，没有“只不过”的语气，撑不起「意外に浅い」。",
+      "en": "「〜にほかならない」 only asserts “precisely this” and lacks the “merely” that 「意外に浅い」 calls for."
+     },
+     {
+      "zh": "「〜にたえない」接感情名词（「感謝にたえない」），表示“不胜……”，接在「こと」后面不成句。",
+      "en": "「〜にたえない」 follows emotion nouns (「感謝にたえない」, “deeply grateful”) and makes no sense after 「こと」."
+     }
+    ]
+   },
+   {
+    "options": [
+     "しまいかねない",
+     "しまうまでもない",
+     "しまうにはあたらない",
+     "しまうべくもない"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "线索：这一段以「もちろん、静けさを守ることに意味がないわけではない」开头，是在承认安静的好处；空格句说的是中途鼓掌可能带来的坏处。\n规则：「Vます形＋かねない」＝“很可能会……、说不定会……”，只用于担心出现不好的结果（「誤解を招きかねない」）。\n辨析：「〜にはあたらない」＝“用不着……”（「驚くにはあたらない」）；用在这里就变成“不必担心打断”，和「意味がないわけではない」的承认方向相反。",
+     "en": "Clue: The paragraph opens 「もちろん、静けさを守ることに意味がないわけではない」, granting the value of silence; the blank sentence names a harm of clapping mid-piece.\nRule: 「Vます-stem＋かねない」 = “could well…”, used only for a bad outcome one fears (「誤解を招きかねない」).\nContrast: 「〜にはあたらない」 = “there's no need to…” (「驚くにはあたらない」); here it would mean the break needn't concern anyone, the opposite of what the paragraph grants."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "「〜までもない」＝“不必特意……”，用于说明不需要做某个动作，不能表示“有可能打断”的担心。",
+      "en": "「〜までもない」 (“needn't bother to”) says an action is unnecessary; it can't express a risk."
+     },
+     {
+      "zh": "「〜にはあたらない」＝“用不着……”，意思变成“不至于打断”，与本段承认安静有意义的方向相反。",
+      "en": "「〜にはあたらない」 (“no need to”) would say the flow isn't worth worrying about, against the paragraph's point."
+     },
+     {
+      "zh": "「〜べくもない」＝“根本不可能……”（多接「望む」「知る」等），说“不可能打断”与上下文矛盾。",
+      "en": "「〜べくもない」 (“there's no way to”, usually with 「望む」「知る」) would deny the risk the paragraph is admitting."
+     }
+    ]
+   },
+   {
+    "options": [
+     "この上なく",
+     "いやに",
+     "かろうじて",
+     "とかく"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "线索：前面用「だが」转为替鼓掌辩护，后一句又说冷笑这种反应「残念と言うほかない」，可见作者是在肯定「素直な反応」，需要一个正面加强程度的副词。\n规则：「この上なく」＝“无比、再……不过”，修饰形容词，表示程度最高，是褒义的说法。\n辨析：「いやに」也表示程度高，但带有“高得奇怪、让人不舒服”的语气（「いやに静かだ」），和作者的辩护立场相反。",
+     "en": "Clue: 「だが」 has turned to defending the clapping, and the next sentence calls sneering at it 「残念と言うほかない」, so the writer is praising 「素直な反応」 and needs a positive intensifier.\nRule: 「この上なく」 = “supremely, as … as can be”; it modifies an adjective and is approving.\nContrast: 「いやに」 also marks a high degree, but one that feels odd or unpleasant (「いやに静かだ」), which goes against the writer's defence."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "「いやに」＝“……得出奇、怪……的”，带有觉得可疑或不快的语气；作者是在为鼓掌辩护，语气不合。",
+      "en": "「いやに」 = “oddly, suspiciously”, with a note of unease; the writer is defending the clapping, so the tone is wrong."
+     },
+     {
+      "zh": "「かろうじて」＝“勉强、好不容易才……”（「かろうじて間に合った」），用于差一点就做不到的事；「思わず」拍手是自然流露，谈不上“勉强”。",
+      "en": "「かろうじて」 = “barely, only just” (「かろうじて間に合った」), for something that nearly failed; clapping 「思わず」 is spontaneous, not “barely” anything."
+     },
+     {
+      "zh": "「とかく」＝“动不动就、往往”，后面要接表示倾向的说法（「とかく〜がちだ」），不能表示「素直な」的程度。",
+      "en": "「とかく」 = “tends to, apt to”, and needs a tendency after it (「とかく〜がちだ」); it can't grade 「素直な」."
+     }
+    ]
+   },
+   {
+    "options": [
+     "そうはいっても",
+     "そのくせ",
+     "それはさておき",
+     "そのためには"
+    ],
+    "answer": 3,
+    "why": {
+     "zh": "线索：前句介绍乐团的新尝试：「曲や場に応じて柔軟に考えよう」；后句「慣れた聴衆の側にも…余裕が求められるだろう」是实现这种做法所需要的条件。\n规则：「そのためには」＝“为此、要做到这一点”，后面接为达成前述目标所必需的事。\n辨析：「そうはいっても」＝“话虽如此”，后句要对前句提出保留或反面；这里后句是在支持前面的尝试，并不唱反调。",
+     "en": "Clue: The sentence before describes the orchestras' aim, 「曲や場に応じて柔軟に考えよう」; the one after, 「慣れた聴衆の側にも…余裕が求められるだろう」, is what that aim requires.\nRule: 「そのためには」 = “for that, to make it work”: it introduces what is needed to reach the goal just stated.\nContrast: 「そうはいっても」 = “even so” and needs a reservation against the sentence before; here the next sentence supports the new approach."
+    },
+    "wrong": [
+     {
+      "zh": "「そうはいっても」后面要提出与前句相反的保留意见；后句是在支持灵活的做法。",
+      "en": "「そうはいっても」 needs a reservation; the next sentence backs the flexible approach."
+     },
+     {
+      "zh": "「そのくせ」＝“可是却……”，用于指责言行不一，这里没有责备的意思。",
+      "en": "「そのくせ」 (“and yet”) reproaches inconsistency; nothing here is criticised."
+     },
+     {
+      "zh": "「それはさておき」用于把话题岔开；后句仍在谈同一个话题。",
+      "en": "「それはさておき」 (“setting that aside”) changes the subject; the topic continues."
+     },
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p2",
+  "type": "short",
+  "difficulty": 1,
+  "intro": "次は、ある学会の事務局が会員に送った文書である。",
+  "passage": "会員各位\n\n第32回年次大会の研究発表申込について\n\n発表申込の締切は、当初の予定どおり5月15日（金）です。なお、申込時に提出をお願いしておりました発表要旨（800字程度）につきましては、会員の皆様からのご要望を受け、提出期限を6月5日（金）まで延長いたしました。ただし、申込の際の発表題目および概要（200字程度）のご登録は従来どおり必須です。\nまた、今大会より、非会員との共同発表も可能となりました。ただし、この場合も筆頭発表者は会員に限ります。\n\n年次大会実行委員会",
+  "tr": {
+   "zh": "各位会员：\n\n关于第32届年会的研究发表申请\n\n发表申请的截止日期仍按原计划为5月15日（周五）。另外，原本请大家在申请时提交的发表摘要（800字左右），应会员们的要求，提交期限已延长至6月5日（周五）。但是，申请时登记发表题目及概要（200字左右）仍与以往一样是必需的。\n此外，从本届年会起，也可以与非会员共同发表。但在这种情况下，第一发表人也仅限会员。\n\n年会执行委员会",
+   "en": "To all members\n\nResearch presentation applications for the 32nd Annual Conference\n\nThe deadline for presentation applications remains May 15 (Fri.), as originally planned. However, at members' request, the deadline for the presentation abstract (about 800 characters), which we had asked you to submit with your application, has been extended to June 5 (Fri.). Registering the title and a summary (about 200 characters) when you apply is still required, as before.\nAlso, from this conference on, joint presentations with non-members are possible. In that case, too, the lead presenter must be a member.\n\nAnnual Conference Organising Committee"
+  },
+  "questions": [
+   {
+    "q": "この文書で知らせていることは何か。",
+    "options": [
+     "会員から要望が多かったため、発表の申込自体の締切が6月5日まで延びた。",
+     "非会員でも、会員と共同であれば、筆頭発表者として発表することができる。",
+     "申込の際には、800字程度の要旨と200字程度の概要を両方そろえる必要がある。",
+     "申込の段階では題目と短い概要があればよく、詳しい要旨は後から出してもよい。"
+    ],
+    "answer": 3,
+    "why": {
+     "zh": "依据：「発表申込の締切は、当初の予定どおり5月15日」；「発表要旨…提出期限を6月5日（金）まで延長」；「発表題目および概要（200字程度）のご登録は従来どおり必須」。\n推理：延期的只是800字的「要旨」，申请本身仍是5月15日截止；申请时只要登记题目和200字概要即可，详细摘要可以晚交。\n容易错：「要旨」和「概要」是两样东西，一个延期、一个必须当场登记。",
+     "en": "Evidence: 「発表申込の締切は、当初の予定どおり5月15日」; 「発表要旨…提出期限を6月5日（金）まで延長」; 「発表題目および概要（200字程度）のご登録は従来どおり必須」.\nReasoning: Only the 800-character abstract (「要旨」) was extended; the application itself still closes May 15. At that point a title and 200-character summary are enough, and the full abstract can follow.\nTrap: 「要旨」 and 「概要」 are different items: one is extended, the other is required at once."
+    },
+    "wrong": [
+     {
+      "zh": "申请截止仍是「当初の予定どおり5月15日」，延长到6月5日的只是摘要的提交期限。",
+      "en": "Applications still close 「当初の予定どおり5月15日」; only the abstract moved to June 5."
+     },
+     {
+      "zh": "可以与非会员共同发表，但「筆頭発表者は会員に限ります」。",
+      "en": "Joint talks with non-members are allowed, but 「筆頭発表者は会員に限ります」."
+     },
+     {
+      "zh": "800字的摘要已延期到6月5日，申请时不必同时交齐。",
+      "en": "The 800-character abstract is now due June 5, so it needn't come with the application."
+     },
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p3",
+  "type": "short",
+  "difficulty": 2,
+  "passage": "人から「普通はこうするものだ」と言われると、自分が間違っていたような気がしてしまう。しかし、その「普通」とは、誰にとっての普通なのだろうか。たいていの場合、それは話し手が育った家庭や、身を置いてきた職場での習慣でしかない。もちろん、何かを共同で行う以上、ある程度の共通の了解は欠かせない。厄介なのは、「普通」という言葉が、話し手個人の好みを、まるで誰もが従うべき規則であるかのように見せてしまう点である。相手に何かを求めたいのなら、「普通は」と言う代わりに、「私はこうしてほしい」と自分の言葉で頼めばよい。",
+  "tr": {
+   "zh": "被人说“一般都是这样做的”，就会觉得好像是自己错了。但是，这个“一般”是对谁而言的一般呢？大多数情况下，那不过是说话人成长的家庭或待过的职场里的习惯而已。当然，既然要一起做事，一定程度的共识是不可或缺的。麻烦的是，“一般”这个词会把说话人个人的喜好，弄得好像是人人都必须遵守的规则一样。如果想要求对方做什么，与其说“一般都……”，不如用自己的话去拜托：“我希望你这样做。”",
+   "en": "When someone tells you, “Normally, this is how it's done,” you feel you were in the wrong. But whose “normal” is that? In most cases it is nothing more than the habits of the home the speaker grew up in or the workplaces they've been in. Of course, when people do something together, some shared understanding is indispensable. The trouble is that the word “normal” makes the speaker's personal preference look like a rule everyone must follow. If you want something from someone, instead of saying “normally,” you can ask in your own words: “I'd like you to do it this way.”"
+  },
+  "questions": [
+   {
+    "q": "筆者の考えに合うものはどれか。",
+    "options": [
+     "習慣は人によって異なるので、共通の決まりを作ろうとすること自体に無理がある。",
+     "自分の望みを一般的な決まりのように示さず、個人の希望として伝えたほうがよい。",
+     "「普通」を口にする人は、自分の考えが誤っていることに気づいていない場合が多い。",
+     "相手に何かを頼む前に、まず相手が育った家庭や職場の習慣を尋ねてみるべきだ。"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "依据：「『普通』という言葉が、話し手個人の好みを、まるで誰もが従うべき規則であるかのように見せてしまう」；「『私はこうしてほしい』と自分の言葉で頼めばよい」。\n推理：作者批评的是把个人喜好包装成普遍规则；建议把它作为自己的愿望说出来。\n容易错：作者用「もちろん」承认「共通の了解は欠かせない」，并不否定共同规则本身。",
+     "en": "Evidence: 「『普通』という言葉が、話し手個人の好みを、まるで誰もが従うべき規則であるかのように見せてしまう」; 「『私はこうしてほしい』と自分の言葉で頼めばよい」.\nReasoning: The writer objects to dressing up a personal preference as a general rule and suggests stating it as one's own wish.\nTrap: With 「もちろん」 the writer grants that 「共通の了解は欠かせない」; shared rules as such aren't rejected."
+    },
+    "wrong": [
+     {
+      "zh": "作者说「ある程度の共通の了解は欠かせない」，并不认为制定共同规则不合理。",
+      "en": "The writer says 「ある程度の共通の了解は欠かせない」; shared rules aren't called unworkable."
+     },
+     null,
+     {
+      "zh": "作者说的是“一般”只是个人习惯，并没有说说话人的想法是错的。",
+      "en": "The writer says their “normal” is just a habit, not that their view is wrong."
+     },
+     {
+      "zh": "文中提到家庭和职场，是为了说明“一般”的来源，并没有建议先去询问对方的习惯。",
+      "en": "Home and workplace explain where “normal” comes from; asking about them isn't advised."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p4",
+  "type": "short",
+  "difficulty": 2,
+  "intro": "次は、出版社の編集者が、本の執筆者に送ったメールである。",
+  "passage": "件名：『町の地図を歩く』校正刷りの件\n\n森田先生\n\n青葉書房の川口です。\n校正刷りを本日ご自宅宛てに発送いたしました。修正箇所を赤字でご記入のうえ、25日までにご返送ください。\nなお、ページの割り付けが確定しておりますので、大幅な加筆はご遠慮ください。どうしても追加が必要な場合は、同じページ内で削っていただける箇所もあわせてご指示ください。\nまた、第3章の写真2点は、所蔵者の掲載許可がまだ得られておりません。交渉は引き続きこちらで行いますが、代わりの写真がございましたら、校正刷りと一緒にお送りください。\n\n青葉書房　編集部　川口",
+  "tr": {
+   "zh": "主题：《漫步城市地图》校样一事\n\n森田老师：\n\n我是青叶书房的川口。\n校样今天已寄往您府上。请用红笔写上修改之处，于25日前寄回。\n另外，由于页面排版已经确定，请不要大幅增补内容。如果确实需要增加，请同时指示在同一页内可以删去的地方。\n还有，第3章的2张照片，还没有得到收藏者的刊登许可。交涉由我们这边继续进行，如果您有可以替换的照片，请与校样一起寄来。\n\n青叶书房 编辑部 川口",
+   "en": "Subject: Proofs of “Walking the Town Map”\n\nDear Professor Morita,\n\nThis is Kawaguchi from Aoba Shobo.\nI sent the proofs to your home today. Please mark your corrections in red and return them by the 25th.\nAs the page layout has already been fixed, please refrain from adding a large amount of text. If an addition is truly necessary, please also indicate what can be cut on the same page.\nAlso, we have not yet received permission from the owner to print the two photos in Chapter 3. We will keep negotiating on our side, but if you have any replacement photos, please send them along with the proofs.\n\nKawaguchi, Editorial Department, Aoba Shobo"
+  },
+  "questions": [
+   {
+    "q": "このメールで、編集者が森田先生に求めていることは何か。",
+    "options": [
+     "第3章の写真について、所蔵者から掲載の許可をもらえるよう交渉すること",
+     "校正刷りの修正点を、25日までに電話かメールで編集部に知らせること",
+     "第3章の写真2点に代わる写真を、必ず校正刷りと一緒に用意して送ること",
+     "文章を書き足すなら、ページ数が増えないよう同じページで削る所も示すこと"
+    ],
+    "answer": 3,
+    "why": {
+     "zh": "依据：「どうしても追加が必要な場合は、同じページ内で削っていただける箇所もあわせてご指示ください」。\n推理：版面已定，加了字就要在同一页里删掉相应的部分，这样页数不变。这是编辑明确提出的要求。\n容易错：照片的交涉由编辑「こちらで」继续进行；替换照片只是「ございましたら」（如果有的话），不是必须。",
+     "en": "Evidence: 「どうしても追加が必要な場合は、同じページ内で削っていただける箇所もあわせてご指示ください」.\nReasoning: The layout is fixed, so any addition must be offset by a cut on the same page, keeping the page count. That is an explicit request.\nTrap: The editor handles the photo negotiations (「こちらで」), and replacement photos are only 「ございましたら」 — if he has any — not required."
+    },
+    "wrong": [
+     {
+      "zh": "与收藏者交涉是编辑那边「交渉は引き続きこちらで行います」，不是请作者去做。",
+      "en": "The editor says 「交渉は引き続きこちらで行います」 — he negotiates, not the author."
+     },
+     {
+      "zh": "修改要「赤字でご記入のうえ」写在校样上寄回，不是打电话或发邮件。",
+      "en": "Corrections are marked on the proofs (「赤字でご記入のうえ」) and posted back, not sent by phone or email."
+     },
+     {
+      "zh": "替换照片是「ございましたら」才请寄，并非必须准备。",
+      "en": "Replacement photos are asked for only 「ございましたら」, not required."
+     },
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p5",
+  "type": "short",
+  "difficulty": 2,
+  "intro": "次の文章は、小説の一節である。",
+  "passage": "姉からの電話は、毎週日曜の夜九時と決まっている。ちゃんと食べているか、部屋は片付けているか。三十を過ぎた弟に向かって、子どもに言うようなことばかり聞いてくる。私はたいてい、テレビを見ながら生返事をして、五分もたたないうちに「じゃあ」と切ってしまう。\nその日曜は、九時を過ぎても電話が鳴らなかった。九時半になり、十時になった。気がつくと私は、音を消したテレビの前で、携帯電話を手のひらにのせていた。こちらからかければ済むことだ。それなのに、画面に姉の名前を出したまま、指がどうしても動かなかった。",
+  "tr": {
+   "zh": "姐姐的电话，总是在每周日晚上九点打来。有没有好好吃饭，房间收拾了没有。对着三十多岁的弟弟，问的尽是对小孩子说的话。我通常一边看电视一边随口应付，不到五分钟就说声“那就这样”挂掉。\n那个周日，过了九点电话也没响。到了九点半，到了十点。等我回过神来，我已经坐在关了声音的电视前，把手机托在手心里。从我这边打过去不就行了。可是，屏幕上显示着姐姐的名字，手指却怎么也动不了。",
+   "en": "My sister's call always comes at nine on Sunday night. Are you eating properly, have you tidied your room? To a brother past thirty, she asks only the things you'd say to a child. Usually I give half-hearted answers while watching TV and say “Well, bye” and hang up before five minutes are out.\nThat Sunday, the phone didn't ring after nine. It got to half past nine, then ten. Before I knew it, I was sitting in front of the muted TV with my phone resting on my palm. All I had to do was call her. And yet, with my sister's name on the screen, my finger simply wouldn't move."
+  },
+  "questions": [
+   {
+    "q": "この文章から分かる「私」の様子として最も適当なものはどれか。",
+    "options": [
+     "子ども扱いしてくる姉にうんざりしていたので、電話が来ないことに安心している。",
+     "姉に電話をかけてみたもののつながらず、何かあったのではないかと案じている。",
+     "いつもは面倒がっている姉の電話が来ないことに、思いのほか心をかき乱されている。",
+     "姉の質問に答えるのが面倒なので、今週は自分から電話をしないことに決めている。"
+    ],
+    "answer": 2,
+    "why": {
+     "zh": "依据：「たいてい、テレビを見ながら生返事をして…切ってしまう」；「気がつくと私は、音を消したテレビの前で、携帯電話を手のひらにのせていた」。\n推理：平时嫌姐姐的电话烦，可电话不来时，他关掉电视声音、不知不觉握着手机等到十点——平静不下来，连自己都没想到。\n容易错：「こちらからかければ済むことだ」说明他根本没打过去；手指动不了也不是因为决定不打。",
+     "en": "Evidence: 「たいてい、テレビを見ながら生返事をして…切ってしまう」; 「気がつくと私は、音を消したテレビの前で、携帯電話を手のひらにのせていた」.\nReasoning: He usually finds her calls a nuisance, yet when none comes he mutes the TV and, without noticing, waits phone in hand until ten — unsettled in a way he didn't expect.\nTrap: 「こちらからかければ済むことだ」 shows he never called; and his frozen finger isn't a decision not to call."
+    },
+    "wrong": [
+     {
+      "zh": "他关掉电视声音、拿着手机一直等到十点，并不是松了一口气。",
+      "en": "He mutes the TV and waits until ten with the phone — not relief."
+     },
+     {
+      "zh": "「こちらからかければ済むことだ」「指がどうしても動かなかった」，他没有打过去。",
+      "en": "「こちらからかければ済むことだ」 and 「指がどうしても動かなかった」: he never called."
+     },
+     null,
+     {
+      "zh": "他把姐姐的名字调到屏幕上，是想打却打不出去，不是决定不打。",
+      "en": "He has her name on screen — he wants to call but can't; it isn't a decision not to."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p6",
+  "type": "mid",
+  "difficulty": 1,
+  "passage": "かつて、都市の大きな建物を木で造ることは考えにくかった。木は燃えやすく、強度にも限りがあるため、高層の建物は鉄とコンクリートで建てるのが常識だったからだ。ところが近年、十階を超える木造のビルが国内外で次々と建てられている。木の柱や梁をあえて外から見えるようにしたオフィスビルも、都心に姿を見せ始めた。\nこれを可能にしたのは、板を何層にも貼り合わせた新しい建材である。木の繊維の向きを層ごとに交差させることで、反りや割れが生じにくくなり、鉄筋コンクリートに迫る強度が得られるという。火災に対しても、木は意外な性質を持つ。厚みのある木材は、表面が焦げて炭の層ができると、それが内部への熱の伝わりを妨げ、急には燃え進まない。高温にさらされた鉄が、ある時点で急に強度を失うのとは対照的である。\n木造化が注目される理由は、建物そのものの性能だけではない。木は育つ過程で二酸化炭素を吸収し、建材となった後もそれを内部にとどめ続ける。都市に木の建物を建てることは、いわば街の中に森を蓄えることでもある。鉄やセメントを作る過程で大量の二酸化炭素が出ることを考えれば、その意味はさらに大きい。\nとはいえ、木を使えば環境によいと単純には言えない。伐採した後に植林が行われなければ、森は痩せていくばかりだ。遠い国から木材を運べば、輸送にも多くのエネルギーを使う。木造のビルが本当に環境に貢献するかどうかは、どこの木を、どのように育てて使うかにかかっている。",
+  "tr": {
+   "zh": "过去，用木头建造城市里的大型建筑是难以想象的。因为木头易燃，强度也有限，高层建筑用钢铁和混凝土来建是常识。然而近年来，超过十层的木结构大楼在国内外接连建成。特意让木柱和木梁从外面就能看见的办公楼，也开始出现在市中心。\n使之成为可能的，是把木板一层层粘合起来的新型建材。据说通过让每一层的木纤维方向交错，就不容易发生翘曲和开裂，能够获得接近钢筋混凝土的强度。对于火灾，木头也有意想不到的性质。有厚度的木材在表面烧焦、形成炭层后，炭层会阻碍热量向内部传递，不会很快烧进去。这与暴露在高温下的钢铁会在某一时刻突然失去强度形成鲜明对比。\n木结构化受到关注的理由不仅仅是建筑本身的性能。木头在生长过程中吸收二氧化碳，变成建材之后也一直把它留存在内部。在城市里建造木结构建筑，也可以说是在街道中储存森林。考虑到生产钢铁和水泥的过程中会排放大量二氧化碳，其意义就更大了。\n话虽如此，并不能简单地说用木头就对环境好。如果砍伐后不植树造林，森林只会越来越贫瘠。如果从遥远的国家运来木材，运输也要消耗大量能源。木结构大楼是否真正有益于环境，取决于用哪里的木材、怎样培育和使用。",
+   "en": "It used to be hard to imagine building large city buildings out of wood. Wood burns easily and its strength is limited, so common sense said tall buildings were built of steel and concrete. In recent years, however, wooden buildings of more than ten storeys have been going up one after another, in Japan and abroad. Office buildings that deliberately show their wooden columns and beams from outside have begun to appear in city centres.\nWhat made this possible is a new material made by bonding boards together in many layers. By crossing the direction of the wood fibres from layer to layer, warping and cracking become less likely, and the material is said to approach the strength of reinforced concrete. Wood also has a surprising property in fires. When the surface of a thick timber chars and forms a layer of charcoal, that layer blocks heat from reaching the inside, so the fire doesn't burn through quickly. This is in contrast to steel, which, exposed to high heat, suddenly loses its strength at a certain point.\nThe buildings' performance is not the only reason wooden construction is drawing attention. Trees absorb carbon dioxide as they grow and keep it stored inside after becoming building material. Putting up wooden buildings in a city is, in a sense, storing a forest within the town. Given how much carbon dioxide is released in making steel and cement, that matters all the more.\nThat said, one can't simply say that using wood is good for the environment. If no trees are planted after felling, forests only grow poorer. Shipping timber from distant countries uses a great deal of energy too. Whether wooden buildings truly help the environment depends on where the wood comes from and how the trees are grown and used."
+  },
+  "questions": [
+   {
+    "q": "新しい建材について、筆者はどのように述べているか。",
+    "options": [
+     "鉄筋コンクリートを上回る強度を持ち、高層ビルに最も適した材料とされている。",
+     "繊維の向きが互い違いになるよう重ねることで、変形しにくい丈夫な材料になっている。",
+     "表面に燃えにくい薬品を塗ってあるため、火災に強い材料として使われている。",
+     "薄い板を使っているので軽く、運びやすいうえに工事の期間も短くて済む。"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "依据：「木の繊維の向きを層ごとに交差させることで、反りや割れが生じにくくなり、鉄筋コンクリートに迫る強度が得られる」。\n推理：每层纤维方向交错→不易翘曲开裂（变形少）、强度高（结实）。选项用「互い違い」「変形しにくい」换了说法。\n容易错：「迫る」＝“接近、逼近”，不是“超过”。",
+     "en": "Evidence: 「木の繊維の向きを層ごとに交差させることで、反りや割れが生じにくくなり、鉄筋コンクリートに迫る強度が得られる」.\nReasoning: Crossing the fibres layer by layer → less warping and cracking (less deformation) and high strength. The option rephrases with 「互い違い」 and 「変形しにくい」.\nTrap: 「迫る」 = “approach”, not “exceed”."
+    },
+    "wrong": [
+     {
+      "zh": "文中是「鉄筋コンクリートに迫る強度」，只是接近，并没有说超过，也没说“最适合”。",
+      "en": "The text says 「鉄筋コンクリートに迫る強度」 — approaching, not exceeding, and nothing about “best suited”."
+     },
+     null,
+     {
+      "zh": "耐火靠的是表面烧焦形成的炭层，文中没有提到涂药剂。",
+      "en": "Fire resistance comes from the charred layer; no coating is mentioned."
+     },
+     {
+      "zh": "文中没有谈到重量、运输或工期。",
+      "en": "Weight, transport and construction time aren't mentioned."
+     }
+    ]
+   },
+   {
+    "q": "木造のビルと環境との関係について、筆者の考えに合うものはどれか。",
+    "options": [
+     "木造のビルは建った後も二酸化炭素を吸収し続けるので、多く建てるほど環境によい。",
+     "環境に役立つかどうかは、木材がどこで生産され、森がどう管理されるかによる。",
+     "木造のビルは性能では劣るため、環境面の利点を強調して広められている。",
+     "環境への負担を考えると、外国産の木材を建築に使うことはやめるべきである。"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "依据：「木造のビルが本当に環境に貢献するかどうかは、どこの木を、どのように育てて使うかにかかっている」。\n推理：作者先用「とはいえ」指出不能简单说用木头就环保，举了不植树和远距离运输两个例子，结论是要看木材产地和森林的培育方式。\n容易错：木头是在「育つ過程で」吸收二氧化碳，成为建材后只是「とどめ続ける」（继续储存），不是继续吸收。",
+     "en": "Evidence: 「木造のビルが本当に環境に貢献するかどうかは、どこの木を、どのように育てて使うかにかかっている」.\nReasoning: After 「とはいえ」 the writer warns that wood isn't automatically green — no replanting, long-distance shipping — and concludes it depends on where the wood comes from and how forests are grown.\nTrap: Trees absorb CO2 「育つ過程で」; as building material they only 「とどめ続ける」 (keep storing it), not keep absorbing."
+    },
+    "wrong": [
+     {
+      "zh": "建成后只是「とどめ続ける」，并不继续吸收；作者也说「単純には言えない」。",
+      "en": "After building it only 「とどめ続ける」, and the writer says 「単純には言えない」."
+     },
+     null,
+     {
+      "zh": "作者说新建材强度接近钢筋混凝土、耐火也有优点，并没有说性能差。",
+      "en": "The writer presents the new material as strong and fire-resistant, not inferior."
+     },
+     {
+      "zh": "作者只指出远距离运输耗能，并没有主张禁止使用外国木材。",
+      "en": "The writer notes the energy cost of shipping but doesn't call for banning foreign wood."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p7",
+  "type": "mid",
+  "difficulty": 2,
+  "passage": "学生時代から二十年近く通っている喫茶店がある。カウンターに六席ほどの小さな店で、白髪のマスターが一人で切り盛りしている。壁には古い柱時計が掛かっていて、店内に聞こえるのは、その振り子の音と豆をひく音くらいだ。私はいつも、入口から二つ目の席に座る。それだけ長く通っていれば、名前くらい覚えられていてもおかしくないのだが、マスターは私の名前を知らない。一度も聞かれたことがないのだ。\nある時、隣に座った客がマスターに「お客さんの名前は覚えないんですか」と尋ねた。マスターは豆をひく手を止めずに、「覚えたら、呼びたくなるでしょう」と答えた。名前で呼ばれると、店の人とその客との間に特別な関係ができる。それを喜ぶ人もいるが、ここでは誰でもない人間として座っていたい人もいる。だから聞かないのだ、と。\nその言葉を聞いて、私はこの店に通い続けてきた理由が分かった気がした。職場では役職で呼ばれ、家に帰れば父親として振る舞う。どこへ行っても、私は何者かであることを求められる。ここでコーヒーを待つ十分ほどの間だけ、私はそのどれでもなくいられたのだ。\nとはいえ、マスターは私の好みだけはしっかり覚えている。何も言わなくても、少し濃いめのコーヒーが出てくる。名前は知らなくても、私がここにいることは、ちゃんと受け止められているのである。",
+  "tr": {
+   "zh": "有一家咖啡店，我从学生时代起已经去了将近二十年。是一家吧台只有六个座位左右的小店，由白发的店主一个人打理。墙上挂着一座旧挂钟，店里听得到的，只有钟摆声和磨豆子的声音。我总是坐在从门口数第二个座位。去了这么久，被记住名字也不奇怪，可店主并不知道我的名字。他一次也没问过。\n有一次，坐在旁边的客人问店主：“您不记客人的名字吗？”店主磨着豆子没有停手，回答说：“记住了，就会想叫出来吧。”被叫名字，店家和那位客人之间就会产生特别的关系。有人为此高兴，但也有人想在这里作为一个谁也不是的人坐着。所以不问，他说。\n听到这番话，我觉得自己明白了一直来这家店的理由。在单位被人用职位称呼，回到家又要扮演父亲。无论去哪里，我都被要求成为“某个人”。只有在这里等咖啡的十分钟左右，我可以什么都不是。\n话虽如此，店主唯独把我的口味记得清清楚楚。什么都不用说，就会端上来稍浓一点的咖啡。即使不知道名字，我在这里这件事，也被好好地接纳着。",
+   "en": "There is a coffee shop I've been going to for nearly twenty years, since my student days. It's a small place with about six seats at the counter, run single-handedly by a white-haired owner. An old pendulum clock hangs on the wall, and about all you hear inside is its ticking and the sound of beans being ground. I always sit in the second seat from the door. After coming that long it wouldn't be strange for him to know my name, but he doesn't. He has never once asked.\nOne day the customer sitting next to me asked him, “Don't you learn your customers' names?” Without stopping grinding the beans, he answered, “If I learned them, I'd want to use them, wouldn't I?” Being called by name creates a special relationship between the shop and that customer. Some people are glad of it, but some want to sit here as nobody in particular. That's why he doesn't ask, he said.\nHearing that, I felt I understood why I had kept coming. At work I'm addressed by my title; at home I play the father. Wherever I go, I am expected to be someone. Only for the ten minutes or so I wait for my coffee here could I be none of those things.\nEven so, the owner remembers my taste perfectly well. Without my saying a word, a slightly strong coffee appears. He may not know my name, but my being here is properly acknowledged."
+  },
+  "questions": [
+   {
+    "q": "「私はそのどれでもなくいられた」とあるが、どういうことか。",
+    "options": [
+     "毎回同じ席に座り同じコーヒーを飲むことで、日々の変化を忘れていられたということ",
+     "マスターに名前を知られていないので、店でどう振る舞っても気にせずにすんだということ",
+     "職場や家庭での立場から離れて、特定の誰かとしてではなく過ごせたということ",
+     "職場や家庭で求められる役割について、一人で落ち着いて考え直せたということ"
+    ],
+    "answer": 2,
+    "why": {
+     "zh": "依据：「職場では役職で呼ばれ、家に帰れば父親として振る舞う。どこへ行っても、私は何者かであることを求められる」。\n推理：「そのどれ」指前面的「役職」「父親」等身份；只有在这家店里，作者可以不当其中任何一个，也就是店主说的「誰でもない人間」。\n容易错：「同じ席」「名前を知られていない」都在文中出现，但下划线说的是摆脱身份，不是习惯或随便举止。",
+     "en": "Evidence: 「職場では役職で呼ばれ、家に帰れば父親として振る舞う。どこへ行っても、私は何者かであることを求められる」.\nReasoning: 「そのどれ」 points back to the roles just listed (title at work, father at home); only in this shop can the writer be none of them — the owner's 「誰でもない人間」.\nTrap: the seat and the unknown name both appear in the text, but the line is about shedding roles, not habit or freedom to behave as one likes."
+    },
+    "wrong": [
+     {
+      "zh": "作者总坐同一个座位只是习惯，文中没有说他借此忘记日常的变化；「そのどれ」指的是身份。",
+      "en": "Sitting in the same seat is just habit; nothing says it helps him forget daily change, and 「そのどれ」 refers to roles."
+     },
+     {
+      "zh": "不被知道名字是为了不被当成“某个人”，文中没有说可以随意举止。",
+      "en": "Not being known by name means not being 'someone'; nothing says he can behave as he likes."
+     },
+     null,
+     {
+      "zh": "作者说的是暂时摆脱这些角色，而不是在店里重新思考它们。",
+      "en": "He escapes those roles for a while; he isn't rethinking them."
+     }
+    ]
+   },
+   {
+    "q": "筆者は、マスターについてどのように感じているか。",
+    "options": [
+     "名前を尋ねはしないが、自分という客のことをよく見て気にかけてくれている。",
+     "好みまで覚えているのだから、本当は自分の名前も知っているに違いない。",
+     "名前を覚えようとしないのは、客に対してあまり関心がないからだろう。",
+     "長年通っている客ぐらいは、そろそろ名前で呼ぶようにしてほしい。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「何も言わなくても、少し濃いめのコーヒーが出てくる」；「名前は知らなくても、私がここにいることは、ちゃんと受け止められている」。\n推理：不问名字，却记住口味，说明店主一直留意着这位客人。选项用「よく見て気にかけてくれている」换了说法。\n容易错：不记名字是有意为之（为客人着想），不是不关心。",
+     "en": "Evidence: 「何も言わなくても、少し濃いめのコーヒーが出てくる」; 「名前は知らなくても、私がここにいることは、ちゃんと受け止められている」.\nReasoning: No name, but he knows the taste: the owner does pay attention to this customer — 「よく見て気にかけてくれている」 in the option.\nTrap: Not learning names is deliberate consideration, not indifference."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "文中明说「マスターは私の名前を知らない」，作者没有怀疑这一点。",
+      "en": "The text says 「マスターは私の名前を知らない」; the writer doesn't doubt it."
+     },
+     {
+      "zh": "不问名字是为客人着想，而且他记得口味，并非不关心。",
+      "en": "Not asking is consideration, and he remembers tastes — not indifference."
+     },
+     {
+      "zh": "作者正是因为能“什么都不是”才来这里，不会希望被叫名字。",
+      "en": "He comes precisely to be nobody; he wouldn't want to be called by name."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p8",
+  "type": "mid",
+  "difficulty": 1,
+  "passage": "エレベーターの前で待つ一分は、なぜあれほど長く感じられるのだろうか。階段のほうが早いと分かっていても、ついボタンを何度も押してしまう。待ち時間についての心理学の研究によれば、人が待つことに感じる苦痛は、実際の長さよりも、待ち方によって大きく左右されるという。\n病院の待合室を思い浮かべてほしい。受付で「前に二十人お待ちです」と告げられた患者は、ため息をつきながらも、鞄から本を取り出して読み始める。ところが、何の説明もないまま呼ばれるのを待っていると、時計の上ではわずか十分でも、三十分にも一時間にも思えてくる。病院や役所の窓口で、呼び出しまでの目安の時間や前に何人いるかが表示されるようになったのは、そのためだ。電車が止まったときに、「運転再開は十時ごろの見込み」と放送が入るだけで、車内の空気がふっと和らぐのも同じことだろう。目安が分かれば、人は待つ間に別のことをしようという気にもなる。\nただし、表示さえすればよいというわけではない。ある遊園地では、乗り物の待ち時間を、実際より少し長めに掲示しているという。「六十分待ち」と表示されていて四十五分で乗れれば、客は得をした気分になる。逆に、三十分と言われて四十五分待たされれば、同じ時間でも不満は大きい。人は、待ち時間の長さそのものより、予想とのずれに反応するのである。\n待たされる側の満足を左右するのは、結局のところ、時計の針ではなく心の中の物差しなのだろう。待ち時間をなくせないなら、せめてその物差しをうまく扱う工夫が求められる。",
+  "tr": {
+   "zh": "在电梯前等的一分钟，为什么会感觉那么长呢？明知走楼梯更快，还是忍不住一遍遍按按钮。据关于等待时间的心理学研究，人对等待感到的痛苦，与其说取决于实际的长短，不如说在很大程度上受等待方式的左右。\n请想象一下医院的候诊室。在挂号处被告知“前面还有二十位在等”的病人，虽然叹着气，还是会从包里拿出书读起来。然而，在没有任何说明的情况下等着被叫号，钟表上明明只有十分钟，却会觉得像三十分钟、一个小时。医院和政府窗口开始显示叫号前的大致时间和前面有几个人，就是这个缘故。电车停运时，只要广播一句“预计十点左右恢复运行”，车厢里的气氛就会一下子缓和下来，也是同样的道理吧。知道了大致时间，人也会有心思在等待期间做别的事。\n不过，并不是只要显示就行。据说某游乐园把游乐设施的等待时间标得比实际稍长一些。显示“等待六十分钟”而四十五分钟就坐上了，游客会觉得赚到了。反过来，被告知三十分钟却等了四十五分钟，即使时间相同，不满也很大。人对等待时间的长短本身，不如对它与预期的偏差反应强烈。\n左右等待者满意度的，归根结底不是钟表的指针，而是心中的尺子吧。如果无法消除等待时间，至少需要想办法妥善对待那把尺子。",
+   "en": "Why does a minute waiting for a lift feel so long? Even knowing the stairs would be quicker, we keep pressing the button. According to psychological research on waiting, the pain people feel in waiting depends much more on how they wait than on how long it actually is.\nPicture a hospital waiting room. A patient told at reception, “There are twenty people ahead of you,” sighs but takes a book out of their bag and starts reading. Yet waiting to be called with no explanation at all, a mere ten minutes on the clock comes to feel like thirty, or an hour. That is why hospital and city-office counters now display the estimated time until you're called or how many people are ahead of you. When a train stops and an announcement simply says “service is expected to resume around ten,” the mood in the carriage eases at once — the same thing, surely. Once they know roughly how long, people even feel like doing something else while they wait.\nBut simply displaying it isn't enough. One amusement park is said to post ride waiting times a little longer than they really are. If the sign says “60-minute wait” and you get on in forty-five, you feel you've gained something. Conversely, if you're told thirty minutes and kept waiting forty-five, the same time produces much more discontent. People react less to the length of the wait itself than to its gap from what they expected.\nIn the end, what decides the satisfaction of those kept waiting is probably not the hands of the clock but a ruler in their minds. If waiting can't be eliminated, we at least need ways of handling that ruler well."
+  },
+  "questions": [
+   {
+    "q": "筆者によると、待ち時間が特に長く感じられるのはどのような場合か。",
+    "options": [
+     "どのくらい待てば順番が来るのか、見当がつかない場合",
+     "前に並んでいる人が大勢いると知らされた場合",
+     "自分より後から来た人が、先に呼ばれるのを見ている場合",
+     "待つ場所が狭く、周りにほかの人が大勢いる場合"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「受付で『前に二十人お待ちです』と告げられた患者は…本を取り出して読み始める」；「何の説明もないまま呼ばれるのを待っていると…三十分にも一時間にも思えてくる」。\n推理：作者没有直接下结论，而是拿两个病人对比：知道前面有二十人的，能安下心来看书；什么都不知道的，十分钟像一小时。接着说窗口显示大致时间「そのためだ」，可见让等待显得特别长的，是不知道要等多久。\n容易错：前面人多听起来要等很久，但文中这样的病人反而能安心看书。",
+     "en": "Evidence: 「受付で『前に二十人お待ちです』と告げられた患者は…本を取り出して読み始める」; 「何の説明もないまま呼ばれるのを待っていると…三十分にも一時間にも思えてくる」.\nReasoning: The writer doesn't state the point outright but contrasts two patients: the one told twenty people are ahead settles down with a book; the one told nothing feels ten minutes as an hour. Displaying the expected wait is done 「そのためだ」, so what makes a wait feel especially long is not knowing how long it will be.\nTrap: many people ahead sounds like a long wait, but in the text that patient is the one who calmly reads."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "被告知「前に二十人お待ちです」的病人反而能安心看书；知道人数是缓解等待的办法，不是原因。",
+      "en": "The patient told 「前に二十人お待ちです」 is the one who calmly reads; knowing the numbers eases the wait rather than causing it."
+     },
+     {
+      "zh": "文中没有提到后来的人先被叫的情况。",
+      "en": "People called ahead of you aren't mentioned."
+     },
+     {
+      "zh": "文中没有谈到等待场所的拥挤。",
+      "en": "Crowded waiting areas aren't discussed."
+     }
+    ]
+   },
+   {
+    "q": "筆者の考えに合うものはどれか。",
+    "options": [
+     "待ち時間の表示はかえって客の不満を高めることが多いので、慎重に行うべきだ。",
+     "待ち時間はどのような場合でも、実際より長めに伝えておくのが最もよい方法だ。",
+     "待つ人の満足を高めるには、時間の長さより、待つ人の感じ方に目を向けるべきだ。",
+     "待ち時間そのものを短くしようとする努力は、表示の工夫ほどの効果を上げない。"
+    ],
+    "answer": 2,
+    "why": {
+     "zh": "依据：「待たされる側の満足を左右するのは、結局のところ、時計の針ではなく心の中の物差しなのだろう」。\n推理：「時計の針」＝实际时间，「心の中の物差し」＝人的感受和预期。作者认为应该在人的感受上下功夫。\n容易错：游乐园只是一个例子，作者没有说任何场合都应该标长；也没有比较缩短时间和改进显示的效果。",
+     "en": "Evidence: 「待たされる側の満足を左右するのは、結局のところ、時計の針ではなく心の中の物差しなのだろう」.\nReasoning: 「時計の針」 = actual time; 「心の中の物差し」 = perception and expectation. The writer wants attention on how waiting feels.\nTrap: The amusement park is one example, not a rule for every case; nor does the writer compare cutting waits with better displays."
+    },
+    "wrong": [
+     {
+      "zh": "作者认为显示能缓解等待之苦，只是说「表示さえすればよい」不够，并没说多半会增加不满。",
+      "en": "Displays help; the writer only says 「表示さえすればよい」 isn't enough, not that they often backfire."
+     },
+     {
+      "zh": "游乐园只是一个例子，作者没有说「どのような場合でも」都该这样做。",
+      "en": "The park is one example; the writer never says it suits every case."
+     },
+     null,
+     {
+      "zh": "作者说「待ち時間をなくせないなら」，并没有比较两种努力的效果。",
+      "en": "The writer says 「待ち時間をなくせないなら」 and doesn't compare the two efforts."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p13",
+  "type": "mid",
+  "difficulty": 2,
+  "passage": "冷蔵庫の奥から、賞味期限を二日過ぎたヨーグルトが出てきた。においも見た目も変わらないが、少し迷った末に捨ててしまった。そんな経験のある人は少なくないだろう。\n食品に表示される期限には二種類ある。弁当や総菜など傷みやすいものにつけられる「消費期限」は、安全に食べられる期限である。一方、比較的日持ちのする食品につけられる「賞味期限」は、おいしく食べられる期限を示すにすぎず、過ぎたからといってすぐに食べられなくなるわけではない。しかも賞味期限は、品質が保たれる実際の期間よりも、余裕を持って短めに設定されるのが普通だという。\nにもかかわらず、多くの人はこの日付を、安全と危険の境目のように受け止めている。かつては、食べ物が傷んでいないかどうかを、においをかいだり、ほんの少し口に含んだりして確かめるのが当たり前だった。親から子へ、そうした確かめ方が自然に受け継がれてもいた。表示が普及するにつれ、その判断は日付に委ねられるようになった。確かに便利にはなった。だがその反面、私たちは自分の感覚を信用しなくなり、まだ十分に食べられるものまで捨てるようになったのではないか。\nもちろん、表示を無視してよいと言うつもりはない。保存の仕方によっては、期限内であっても傷むことがある。開封した後なら、なおさらだ。日付さえ守っていれば安心とは限らないのである。結局のところ、表示はあくまで目安であって、最後に判断を下すのは食べる人自身だ。数字に頼り切るのではなく、自分の目や鼻で確かめる習慣を取り戻すこと。それが、食べ物を無駄にしないための第一歩になるだろう。",
+  "tr": {
+   "zh": "从冰箱深处翻出了一盒过了赏味期限两天的酸奶。气味和样子都没有变化，但犹豫了一会儿之后还是扔掉了。有过这种经历的人应该不少吧。\n食品上标示的期限有两种。贴在便当、熟食等容易变质的食品上的“消费期限”，是可以安全食用的期限。而贴在比较耐放的食品上的“赏味期限”，只是表示可以美味食用的期限，并不是过了就马上不能吃了。而且据说，赏味期限通常会留出余地，设定得比实际能保持品质的期间短一些。\n尽管如此，很多人却把这个日期当作安全与危险的分界线。过去，闻一闻气味、稍微尝一点来确认食物有没有变质，是理所当然的事。这样的确认方法也自然而然地由父母传给孩子。随着标示的普及，这种判断渐渐交给了日期。确实是方便了。但另一方面，我们不再相信自己的感觉，连还完全可以吃的东西也扔掉了，不是吗？\n当然，我并不是说可以无视标示。根据保存方式的不同，即使在期限内也可能变质，开封之后就更是如此。并不是只要遵守日期就可以放心。归根结底，标示终究只是参考，最后作出判断的是吃的人自己。不要完全依赖数字，而要找回用自己的眼睛和鼻子确认的习惯。这才是不浪费食物的第一步吧。",
+   "en": "From the back of the fridge came a yoghurt two days past its best-before date. It smelled and looked no different, but after some hesitation I threw it away. Quite a few people must have done the same.\nThere are two kinds of date printed on food. The “use-by” date put on perishable things such as boxed lunches and ready-made dishes is the date until which the food is safe to eat. The “best-before” date put on foods that keep relatively well, on the other hand, only shows how long the food will taste its best; it doesn't mean the food becomes inedible the moment it passes. What's more, best-before dates are said to be normally set with a margin, shorter than the period the food actually keeps its quality.\nEven so, many people treat this date as the line between safe and dangerous. It used to be taken for granted that you checked whether food had gone off by smelling it or tasting a tiny bit, and that way of checking was passed on naturally from parents to children. As labels spread, that judgement came to be left to the date. It has certainly made things more convenient. But on the other hand, haven't we stopped trusting our own senses and started throwing away food that is still perfectly edible?\nOf course, I'm not saying labels can be ignored. Depending on how food is stored, it can go off even before its date — all the more so once opened. Keeping to the date is no guarantee of safety. In the end, a label is only a guide; the one who makes the final judgement is the person eating. Not relying entirely on numbers, but recovering the habit of checking with our own eyes and nose — that will be the first step towards not wasting food."
+  },
+  "questions": [
+   {
+    "q": "「まだ十分に食べられるものまで捨てるようになった」とあるが、筆者はなぜそうなったと考えているか。",
+    "options": [
+     "食べられるかどうかを、自分の感覚でなく日付で決めるようになったから",
+     "賞味期限が、品質の保たれる実際の期間より長めに設定されているから",
+     "傷みやすい食品が増え、消費期限の表示されるものが多くなったから",
+     "保存の仕方次第で、期限内でも傷むことが知られるようになったから"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「表示が普及するにつれ、その判断は日付に委ねられるようになった」；「私たちは自分の感覚を信用しなくなり、まだ十分に食べられるものまで捨てるようになった」。\n推理：过去靠闻、尝来判断，现在交给日期，不再相信自己的感觉，于是还能吃的也扔了。选项用「日付で決める」换了说法。\n容易错：赏味期限设定得比实际“短”，不是“长”。",
+     "en": "Evidence: 「表示が普及するにつれ、その判断は日付に委ねられるようになった」; 「私たちは自分の感覚を信用しなくなり、まだ十分に食べられるものまで捨てるようになった」.\nReasoning: Judgement once made by smell and taste is now left to the date; distrusting our senses, we throw out edible food — 「日付で決める」 in the option.\nTrap: Best-before dates are set shorter than the real period, not longer."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "文中说赏味期限设定得比实际期间「短め」，方向正好相反。",
+      "en": "The text says best-before dates are set 「短め」 (shorter) — the opposite direction."
+     },
+     {
+      "zh": "文中没有说容易变质的食品或标消费期限的食品增加了。",
+      "en": "Nothing says perishable foods or use-by labels have increased."
+     },
+     {
+      "zh": "期限内也会变质是作者提醒不要无视标示的理由，与扔掉还能吃的食物无关。",
+      "en": "Food spoiling before its date is the writer's reason not to ignore labels, not why edible food gets thrown out."
+     }
+    ]
+   },
+   {
+    "q": "この文章で筆者が最も言いたいことは何か。",
+    "options": [
+     "賞味期限は誤解を招きやすいので、表示を消費期限だけに改めるべきだ。",
+     "期限の表示は目安と考え、最後は自分の感覚で確かめて判断すべきだ。",
+     "表示は当てにならないので、日付は気にせず感覚だけで判断すべきだ。",
+     "食べ物を無駄にしないために、期限を過ぎた食品も進んで食べるべきだ。"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "依据：「表示はあくまで目安であって、最後に判断を下すのは食べる人自身だ」；「自分の目や鼻で確かめる習慣を取り戻すこと」。\n推理：作者既不否定标示，也不主张完全依赖它，而是把标示当参考，最后用自己的感官判断。\n容易错：「表示を無視してよいと言うつもりはない」，所以“不管日期只凭感觉”说过头了。",
+     "en": "Evidence: 「表示はあくまで目安であって、最後に判断を下すのは食べる人自身だ」; 「自分の目や鼻で確かめる習慣を取り戻すこと」.\nReasoning: The writer neither dismisses labels nor relies on them entirely: use them as a guide and make the final call with your own senses.\nTrap: 「表示を無視してよいと言うつもりはない」, so “ignore the date, go by feel alone” goes too far."
+    },
+    "wrong": [
+     {
+      "zh": "作者没有提出修改标示制度，只是说明两种期限的区别。",
+      "en": "The writer proposes no change to the labelling system, only explains the two kinds of date."
+     },
+     null,
+     {
+      "zh": "作者明确说「表示を無視してよいと言うつもりはない」，标示仍是参考。",
+      "en": "The writer says 「表示を無視してよいと言うつもりはない」; labels remain a guide."
+     },
+     {
+      "zh": "作者主张的是自己确认后再判断，并没有劝人主动吃过期食品。",
+      "en": "The writer wants people to check and judge, not to go out of their way to eat expired food."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p9",
+  "type": "long",
+  "difficulty": 3,
+  "passage": "病院で医師の説明を聞き、分かったつもりで帰ってきたものの、家族に伝えようとしたら何も説明できなかった。そんな経験を持つ人は少なくないだろう。医療の現場では、医師にとってはごく日常的な言葉が、患者にはまったく通じていないことがしばしばある。\nある調査で、医療者がよく使う言葉の意味を一般の人に尋ねたところ、「予後」を正しく理解していた人は半数に満たなかったという。「予後」とは、病気がこの先どのような経過をたどるかという見通しのことだが、「治療が終わった後の生活」と受け取る人が多かった。「回復の見通しは厳しい」と伝えたつもりの医師と、「退院後の生活に気をつけるように」と言われたと思う患者。同じ言葉を交わしながら、二人はまったく別の話をしていることになる。\nさらに厄介なのは、意味を知っているつもりで誤解している言葉である。たとえば、検査の結果が「陰性」だと聞いて、悪い知らせだと受け取る人がいる。「陰」という字が暗い印象を与えるからだろう。実際には、陰性とは、調べた病気が見つからなかったという意味だ。まったく知らない言葉なら聞き返すこともできるが、知っているつもりの言葉は、誤解されたまま素通りしてしまう。\nこうした問題を受けて、医療の言葉を分かりやすく言い換える試みが各地で進められてきた。専門用語を避け、患者がふだん使う言葉で説明する。それ自体は大切な取り組みである。しかし、言い換えさえすれば問題が解決するわけではない。\n言い換えには、どうしても限界がある。病状の見通しのように、確かなことが言えない内容を短い言葉に置き換えようとすれば、どこかで意味が単純になる。「治る見込みは低い」と言えば分かりやすいが、それが患者に「もう打つ手はない」と受け取られてしまえば、正確さを犠牲にしたことになる。分かりやすさと正確さは、常に両立するとは限らないのだ。\nでは、どうすればよいのか。私は、言い換えの工夫と並んで、患者がどう理解したかを確かめることが欠かせないと考える。説明の最後に「何か質問はありますか」と尋ねるだけでは足りない。多くの患者は、自分が何を分かっていないのかさえ分からないからである。むしろ、「ご家族にはどのように伝えますか」と、患者自身の言葉で説明してもらうほうがよい。そうすれば、どこで食い違っているかが見えてくる。\n説明とは、言葉を相手に渡せば終わるものではない。相手の中でその言葉がどのような意味になったかを確かめて、初めて伝わったと言えるのである。",
+  "tr": {
+   "zh": "在医院听了医生的说明，自以为明白了才回家，可想要告诉家人时却什么也说不清。有过这种经历的人应该不少吧。在医疗现场，对医生来说极其日常的词语，患者却完全听不懂，这种情况屡见不鲜。\n据说在某项调查中，向普通人询问医护人员常用词语的意思，结果正确理解“预后”的人不到一半。“预后”是指疾病今后会怎样发展的预测，但很多人把它理解为“治疗结束后的生活”。自以为传达了“恢复的前景不乐观”的医生，和以为被叮嘱“出院后的生活要注意”的患者。两人说着同一个词，谈的却完全是两回事。\n更麻烦的是那些自以为知道意思、其实理解错了的词。比如，有人听到检查结果是“阴性”，就当成坏消息。大概是因为“阴”字给人阴暗的印象吧。实际上，阴性是指没有发现所检查的疾病。完全不知道的词还可以反问，但自以为知道的词，就会在误解中被一带而过。\n针对这些问题，把医疗用语换成易懂说法的尝试在各地推进。避免专业术语，用患者平时使用的词语来说明。这本身是很重要的举措。但是，并不是只要换个说法问题就能解决。\n换说法无论如何都有局限。像病情前景这样无法说得确定的内容，如果想用简短的词语替换，意思总会在某处被简单化。说“治愈的希望很低”固然好懂，但如果被患者理解为“已经无计可施了”，那就是牺牲了准确性。易懂和准确，未必总能兼顾。\n那么，该怎么办呢？我认为，在换说法上下功夫的同时，确认患者是如何理解的也是不可或缺的。在说明的最后只问一句“有什么问题吗”是不够的。因为很多患者连自己哪里不明白都不知道。不如问“您打算怎样告诉家人呢”，请患者用自己的话说明一遍。这样就能看出哪里出现了偏差。\n说明，并不是把话交给对方就结束了。只有确认了这些话在对方心里成了什么意思，才能说真正传达到了。",
+   "en": "You hear a doctor's explanation at the hospital and come home thinking you understood, only to find you can explain nothing when you try to tell your family. Plenty of people must have had that experience. In medicine, words that are completely ordinary to doctors are often lost on patients entirely.\nIn one survey that asked members of the public what terms often used by medical staff mean, fewer than half correctly understood yogo, “prognosis.” Prognosis means the outlook for how an illness will develop from here, but many took it to mean “life after treatment is over.” A doctor who thinks he has said the outlook for recovery is grim, and a patient who thinks he was told to be careful about life after discharge: they exchange the same word but are talking about completely different things.\nWorse still are words people think they know but misunderstand. Some people, for example, hear that a test result is insei, “negative,” and take it as bad news — probably because the character for in gives a dark impression. In fact, negative means the disease tested for was not found. A word you don't know at all you can ask about, but a word you think you know slips past, misunderstood.\nIn response, efforts to rephrase medical language more plainly have spread around the country: avoiding jargon and explaining in the words patients use every day. That in itself is important work. But rephrasing alone doesn't solve the problem.\nRephrasing inevitably has limits. Try to put something uncertain, like the outlook for an illness, into a few words, and the meaning gets simplified somewhere. “The chances of a cure are low” is easy to understand, but if the patient hears it as “nothing more can be done,” accuracy has been sacrificed. Clarity and accuracy do not always go together.\nSo what should be done? I believe that, alongside better rephrasing, checking how the patient understood is essential. Asking “Do you have any questions?” at the end isn't enough, because many patients don't even know what they don't understand. It's better to ask, “How will you explain this to your family?” and have patients put it in their own words. Then you can see where the two of you diverge.\nExplaining doesn't end when you hand your words over. Only when you have checked what those words came to mean in the other person can you say they got through."
+  },
+  "questions": [
+   {
+    "q": "「同じ言葉を交わしながら、二人はまったく別の話をしている」とあるが、どういうことか。",
+    "options": [
+     "医師は患者を安心させるつもりで話しているが、患者は病状が重いと思い込んでいる。",
+     "医師も患者も「予後」の意味を正しく理解していないため、話がかみ合っていない。",
+     "医師は病気の今後の見通しを伝えたのに、患者は退院後の注意だと受け取った。",
+     "医師は治療後の生活について話しているのに、患者は治療の方法について聞いている。"
+    ],
+    "answer": 2,
+    "why": {
+     "zh": "依据：「『回復の見通しは厳しい』と伝えたつもりの医師と、『退院後の生活に気をつけるように』と言われたと思う患者」。\n推理：医生用「予後」指病情今后的发展，患者却理解成治疗后的生活，所以说的是同一个词、谈的是两回事。\n容易错：误解「予後」的是患者，医生理解是对的。",
+     "en": "Evidence: 「『回復の見通しは厳しい』と伝えたつもりの医師と、『退院後の生活に気をつけるように』と言われたと思う患者」.\nReasoning: The doctor means the illness's future course by 「予後」; the patient hears life after treatment. Same word, two different conversations.\nTrap: Only the patient misreads 「予後」; the doctor uses it correctly."
+    },
+    "wrong": [
+     {
+      "zh": "医生要传达的是「回復の見通しは厳しい」，不是让患者安心；患者也没有以为病重。",
+      "en": "The doctor means 「回復の見通しは厳しい」, not reassurance, and the patient doesn't think it's serious."
+     },
+     {
+      "zh": "医生正确使用了「予後」，误解的只有患者。",
+      "en": "The doctor uses 「予後」 correctly; only the patient misreads it."
+     },
+     null,
+     {
+      "zh": "说的方向反了：以为在谈治疗后生活的是患者，而且没人谈治疗方法。",
+      "en": "Reversed: it's the patient who hears “life after treatment”, and no one discusses treatment methods."
+     }
+    ]
+   },
+   {
+    "q": "筆者によると、知っているつもりの言葉が厄介なのはなぜか。",
+    "options": [
+     "思い違いをしても本人がそれに気づかず、確かめられないまま話が進んでしまうから",
+     "医師の側も患者が知っているものと考え、その言葉についての説明を省いてしまうから",
+     "聞き返せば知らないことを医師に知られてしまうので、患者が質問をためらうから",
+     "漢字の印象から意味を推し量るので、知らない言葉よりも理解するのに時間がかかるから"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「まったく知らない言葉なら聞き返すこともできるが、知っているつもりの言葉は、誤解されたまま素通りしてしまう」。\n推理：完全不懂的词会反问；自以为懂的词，误解了自己也不知道，于是就这样被一带而过。选项用「気づかず」「確かめられないまま」换了说法。\n容易错：「陰」字的印象是误解的原因之一，但作者说的“麻烦”在于误解不被发现，而不是理解得慢。",
+     "en": "Evidence: 「まったく知らない言葉なら聞き返すこともできるが、知っているつもりの言葉は、誤解されたまま素通りしてしまう」.\nReasoning: An unknown word prompts a question; a word you think you know is misread without your noticing, so it passes unchecked.\nTrap: The impression of 「陰」 explains one misreading, but the trouble the writer names is that errors go unnoticed, not that understanding is slow."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "文中没有说医生会省略说明。",
+      "en": "Nothing says doctors skip explanations."
+     },
+     {
+      "zh": "文中说不懂的词「聞き返すこともできる」，没有说患者因怕丢脸而不问。",
+      "en": "The text says unknown words 「聞き返すこともできる」; fear of embarrassment isn't mentioned."
+     },
+     {
+      "zh": "汉字印象只是误解的一个原因，作者说的问题不是理解花时间，而是误解不被察觉。",
+      "en": "The kanji's impression causes a misreading; the issue isn't slowness but that it goes unnoticed."
+     }
+    ]
+   },
+   {
+    "q": "この文章で筆者が最も言いたいことは何か。",
+    "options": [
+     "説明では、言葉を易しくするだけでなく、相手の理解を確かめることも欠かせない。",
+     "分からないことがあれば、患者は遠慮せずに医師に質問するよう心がけるべきだ。",
+     "誤解を防ぐため、医療者は専門用語をできるかぎり使わずに説明するべきだ。",
+     "正確さを守るためには、患者にとって多少分かりにくい説明になってもやむを得ない。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「言い換えの工夫と並んで、患者がどう理解したかを確かめることが欠かせない」；「相手の中でその言葉がどのような意味になったかを確かめて、初めて伝わったと言える」。\n推理：作者肯定换说法，但认为光这样不够，还要确认患者理解成了什么，比如请患者用自己的话复述。\n容易错：作者说患者「自分が何を分かっていないのかさえ分からない」，所以光靠患者提问不行。",
+     "en": "Evidence: 「言い換えの工夫と並んで、患者がどう理解したかを確かめることが欠かせない」; 「相手の中でその言葉がどのような意味になったかを確かめて、初めて伝わったと言える」.\nReasoning: Rephrasing is good but not enough; doctors must check what the patient actually understood, e.g. by having them retell it.\nTrap: Patients 「自分が何を分かっていないのかさえ分からない」, so relying on their questions won't work."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "作者指出患者往往不知道自己哪里不懂，所以光问“有什么问题吗”不够，不是要求患者多提问。",
+      "en": "Patients often don't know what they don't understand; urging them to ask isn't the point."
+     },
+     {
+      "zh": "作者肯定换说法，但认为光避免术语不能解决问题，重点在确认理解。",
+      "en": "Avoiding jargon is fine but not enough; the point is checking understanding."
+     },
+     {
+      "zh": "作者指出易懂和准确难以兼顾，但没有主张为了准确可以牺牲易懂。",
+      "en": "The writer notes the tension but doesn't accept being unclear for accuracy's sake."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p10",
+  "type": "tougou",
+  "difficulty": 2,
+  "intro": "次のAとBは、コンビニエンスストアの24時間営業についての意見である。",
+  "passage": "A\nコンビニエンスストアの多くは、今も一年中、昼夜を問わず店を開けている。かつては、それこそが便利な暮らしの象徴として歓迎されたものだ。しかし、深夜の客はごくわずかという店舗も少なくない。人手不足が深刻になる中、アルバイトが集まらず、店主が自ら夜通しレジに立ち続けて体を壊したという話も耳にする。家族経営の店であれば、その負担は家族全員にのしかかる。客のほとんどいない時間帯にまで照明や冷房を使い続けるのは、エネルギーの無駄でもある。いつでも開いている便利さは確かにありがたい。だが、それが働く人の健康を削って成り立っているのだとしたら、見直すべき時期に来ているのではないか。地域の実情に応じて、深夜は店を閉めるという選択を、店主が自由にできるようにすべきだ。\nB\n深夜に営業する店など必要ないと考える人もいるだろう。だが、夜勤明けの看護師や、夜通し荷物を運ぶ運転手にとって、真夜中に温かい食事が買える場所は欠かせない。公共料金の支払いや荷物の受け取りもできるコンビニは、今や暮らしの拠点の一つでもある。それに、明かりのついた店があることで、夜道を歩く人が安心できるという面もある。実際、身の危険を感じて店に駆け込む人もいるという。災害で停電が起きた夜に、地域で唯一明かりのついた場所として頼りにされた店もあった。もちろん、そこで働く人に無理を強いてよいわけではない。必要なのは、営業時間を短くすることよりも、深夜の人員を確保できるよう、本部が費用を負担する仕組みを整えることではないか。",
+  "tr": {
+   "zh": "A\n很多便利店至今仍一年到头、不分昼夜地营业。过去，这正是被当作便利生活的象征而受到欢迎的。但是，深夜顾客寥寥无几的店铺也不少。在人手短缺日益严重的情况下，也听说过招不到兼职、店主亲自通宵站收银台而累垮身体的事。如果是家庭经营的店，这份负担就会压在全家人身上。在几乎没有顾客的时段也一直开着照明和空调，也是能源的浪费。随时都开着门的便利确实令人感激。但是，如果它是靠削减劳动者的健康来维持的，那么不是已经到了该重新审视的时候了吗？应该让店主可以根据当地的实际情况，自由选择深夜关店。\nB\n也许有人认为深夜营业的店根本没必要。但是，对于夜班结束的护士、通宵运货的司机来说，半夜能买到热饭的地方是不可或缺的。能缴水电费、取快递的便利店，如今也是生活的据点之一。而且，有亮着灯的店，走夜路的人也能感到安心。据说实际上也有人感到人身危险而跑进店里求助。也有店铺在灾害停电的夜晚，作为当地唯一亮着灯的地方而被人们依靠。当然，这并不意味着可以强迫在那里工作的人勉强自己。需要的不是缩短营业时间，而是建立由总部负担费用的机制，以便确保深夜的人手吧。",
+   "en": "A\nMost convenience stores still stay open all year round, day and night. Once, that was welcomed as the very symbol of a convenient life. Yet many stores have only a handful of customers late at night. With the labour shortage growing serious, one hears of owners who could find no part-timers, worked the till all night themselves and ruined their health. In a family-run store, the burden falls on the whole family. Keeping the lights and air conditioning on during hours with almost no customers is also a waste of energy. Being able to find a store open at any time is certainly welcome. But if it depends on wearing down the health of the people who work there, hasn't the time come to rethink it? Owners should be free to choose to close at night, according to local circumstances.\nB\nSome may think there's no need for stores open in the middle of the night. But for nurses coming off a night shift or drivers hauling freight all night, a place to buy a hot meal at midnight is indispensable. Where you can pay utility bills and collect parcels, the convenience store is now one of the hubs of daily life. Besides, a lit store helps people walking home at night feel safe. In fact, some people are said to have run into a store when they felt in danger. On one night when a disaster cut the power, a store was relied on as the only lit place in the area. Of course, that doesn't mean the people working there can be pushed too hard. What's needed, rather than shorter hours, is a system in which head office bears the cost so that stores can secure night staff."
+  },
+  "questions": [
+   {
+    "q": "AとBのどちらにも述べられていることは何か。",
+    "options": [
+     "深夜に開いている店は、地域の安全を守る役割も果たしている。",
+     "客の少ない時間帯の営業は、エネルギーの無駄につながっている。",
+     "店で働く人に過度な負担をかけてまで、営業を続けるべきではない。",
+     "深夜に店を開けるかどうかは、店主が判断できるようにすべきだ。"
+    ],
+    "answer": 2,
+    "why": {
+     "zh": "依据：A「それが働く人の健康を削って成り立っているのだとしたら、見直すべき時期に来ているのではないか」；B「そこで働く人に無理を強いてよいわけではない」。\n推理：A和B对深夜营业的看法不同，但都认为不能靠牺牲劳动者来维持营业。\n容易错：安全作用只有B说；能源浪费和店主自由选择只有A说。",
+     "en": "Evidence: A: 「それが働く人の健康を削って成り立っているのだとしたら、見直すべき時期に来ているのではないか」; B: 「そこで働く人に無理を強いてよいわけではない」.\nReasoning: A and B disagree about night opening, but both reject keeping it going at the workers' expense.\nTrap: The safety role is B's alone; wasted energy and the owner's choice are A's alone."
+    },
+    "wrong": [
+     {
+      "zh": "让走夜路的人安心、有人跑进店里求助，只有B提到。",
+      "en": "Safety for people out at night is mentioned only by B."
+     },
+     {
+      "zh": "能源浪费只有A提到。",
+      "en": "Wasted energy is mentioned only by A."
+     },
+     null,
+     {
+      "zh": "让店主自由选择是A的主张；B主张的是由总部负担人手费用。",
+      "en": "Letting owners choose is A's proposal; B wants head office to fund night staff."
+     }
+    ]
+   },
+   {
+    "q": "24時間営業の問題への対応について、AとBはどのように述べているか。",
+    "options": [
+     "Aは深夜に店を閉めるかどうかを店主が選べるようにすべきだと述べ、Bは客の少ない店に限って深夜の営業をやめるべきだと述べている。",
+     "Aは深夜に店を閉めるかどうかを店主が選べるようにすべきだと述べ、Bは本部が深夜の人員の費用を負担すべきだと述べている。",
+     "Aは本部が深夜の人員の費用を負担すべきだと述べ、Bは深夜に店を閉めるかどうかを店主が選べるようにすべきだと述べている。",
+     "Aは深夜も営業を続けたうえで照明や冷房を控えるべきだと述べ、Bは本部が深夜の人員の費用を負担すべきだと述べている。"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "依据：A「深夜は店を閉めるという選択を、店主が自由にできるようにすべきだ」；B「営業時間を短くすることよりも、深夜の人員を確保できるよう、本部が費用を負担する仕組みを整えることではないか」。\n推理：A主张让店主自己决定深夜是否关门；B主张不缩短营业时间，而由总部出钱保证深夜人手。\n容易错：两人的方案互换是典型陷阱；A提到照明和空调是在说浪费，并没有提出“开着店但少用电”。",
+     "en": "Evidence: A: 「深夜は店を閉めるという選択を、店主が自由にできるようにすべきだ」; B: 「営業時間を短くすることよりも、深夜の人員を確保できるよう、本部が費用を負担する仕組みを整えることではないか」.\nReasoning: A wants owners free to close at night; B rejects shorter hours and wants head office to pay for night staff.\nTrap: swapping the two writers' proposals is the classic trap; A mentions lights and air conditioning only as waste, not as a proposal to keep open with less power."
+    },
+    "wrong": [
+     {
+      "zh": "B明确说「営業時間を短くすることよりも」，并不主张缩短深夜营业；“只限客少的店”也不是B的话。",
+      "en": "B says 「営業時間を短くすることよりも」 — B doesn't want night hours cut, for quiet shops or any others."
+     },
+     null,
+     {
+      "zh": "把两人的主张说反了：让店主选择的是A，主张总部负担费用的是B。",
+      "en": "The proposals are swapped: letting owners choose is A's, head office paying is B's."
+     },
+     {
+      "zh": "A提到照明和空调只是为了说明浪费，A的主张是让店主可以选择深夜关门。",
+      "en": "A mentions lights and cooling only as waste; A's proposal is letting owners close at night."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p11",
+  "type": "shuchou",
+  "difficulty": 3,
+  "passage": "「好きなことを仕事にしよう」。進路に悩む若者に向けて、こうした言葉が繰り返し投げかけられる。好きなことなら努力も苦にならず、仕事を通じて充実した人生が送れる、というわけだ。もっともらしい助言だが、私はこの言葉が、かえって若者を苦しめている面があるのではないかと思っている。\n第一に、この言葉は、「好きなこと」があらかじめ自分の中にあることを前提にしている。だが、二十歳前後で、一生をかけたいと思えるほど好きなことがはっきりしている人は、むしろ少数だろう。それを持たない若者は、「自分には好きなことがない」と焦り、何かが見つかるまでは動き出せないと思い込んでしまう。\n第二に、好きであることを仕事の条件にすると、仕事の中の好きになれない部分に出会ったとき、「これは本当にやりたいことではなかった」と早々に結論を出してしまいやすい。しかし、どんな仕事にも、地道で退屈な作業は含まれている。料理人を志した人も、最初の数年は野菜を刻み、鍋を洗う日々を過ごすことになる。\n私自身、今の仕事に就いたのは、ほとんど偶然だった。特に興味があったわけではなく、内定をもらった会社がたまたまそこだったのである。初めの数年は、辞めることばかり考えていた。ところが、少しずつ仕事を任され、自分の工夫で結果が変わるのを経験するうちに、気づけばこの仕事を手放したくないと思うようになっていた。振り返ってみれば、好きだから上達したのではなく、上達するにつれて好きになったのである。\n人は、ある程度できるようになったことを好きになるものだ。そして、できるようになるには時間と手間がかかる。そう考えると、「好き」は仕事を選ぶ前に見つけておくべきものではなく、仕事を続けた結果として育っていくものだと言えるのではないか。\nもちろん、どんな仕事でも続ければ好きになれる、と言うつもりはない。心身を壊すほどの環境なら、離れるべきだ。また、はっきりと好きなことがある人が、それを仕事にしようとするのを止める理由もない。ただ、好きなことが見つからないからといって、自分を責めたり、立ち止まったりする必要はない。\n若者にかけるべき言葉は、「好きなことを探せ」ではなく、「目の前のことを、少しだけ深くやってみよう」なのかもしれない。好きなことは、探しに行くものではなく、手を動かしているうちに向こうからやってくるものなのだから。",
+  "tr": {
+   "zh": "“把喜欢的事当作工作吧。”这样的话一再被抛给为出路烦恼的年轻人。意思是，如果是喜欢的事，努力也不觉得苦，能通过工作度过充实的人生。这是听起来很有道理的建议，但我认为这句话在某些方面反而让年轻人痛苦。\n第一，这句话的前提是“喜欢的事”事先就存在于自己心中。但是，在二十岁上下，就清楚地知道有喜欢到愿意为之奉献一生的事情的人，恐怕反而是少数。没有这种东西的年轻人会焦虑“我没有喜欢的事”，认定在找到什么之前无法迈步。\n第二，如果把喜欢当作工作的条件，那么一旦遇到工作中无法喜欢的部分，就容易过早地下结论：“这不是我真正想做的。”但是，任何工作都包含踏实而枯燥的作业。立志当厨师的人，最初几年也要过着切菜、洗锅的日子。\n我自己从事现在的工作，几乎是出于偶然。并不是特别感兴趣，只是拿到录用通知的公司碰巧是那里。最初几年，我满脑子想的都是辞职。然而，在一点点被委以工作、体验到结果因自己的钻研而改变的过程中，回过神来，我已经不想放下这份工作了。回头看，不是因为喜欢才进步，而是随着进步才喜欢上的。\n人总会喜欢上自己已经做得比较好的事情。而要做得好，需要时间和功夫。这样想来，“喜欢”不是选择工作之前就应该找到的东西，而可以说是持续工作的结果中培养出来的东西吧。\n当然，我并不是说任何工作只要坚持就能喜欢上。如果是让身心垮掉的环境，就应该离开。另外，也没有理由阻止明确有喜欢之事的人把它当作工作。只是，不必因为找不到喜欢的事就责备自己、停下脚步。\n该对年轻人说的话，也许不是“去找喜欢的事”，而是“把眼前的事做得再深入一点试试”。因为喜欢的事不是去寻找的东西，而是在动手做的过程中自己找上门来的东西。",
+   "en": "“Make what you love your job.” Young people unsure of their future hear this again and again. If you love it, the idea goes, effort won't feel like a burden, and your work will give you a fulfilling life. It's plausible advice, but I suspect that in some ways these words actually make young people suffer.\nFirst, the advice assumes that the thing you love is already inside you. But people of around twenty who clearly know something they love enough to devote their life to are, if anything, a minority. Young people without one panic — “there's nothing I love” — and convince themselves they can't take a step until they find something.\nSecond, if loving it becomes a condition of the job, then when you meet the parts of the work you can't love, you tend to conclude too early that this wasn't what you really wanted to do. Yet every job includes plain, tedious work. Someone who sets out to become a chef spends the first few years chopping vegetables and washing pots.\nI got my own job almost by chance. I had no particular interest in it; it just happened to be the company that offered me a place. For the first few years all I thought about was quitting. But as I was gradually trusted with work and saw results change because of my own ideas, I found, before I knew it, that I didn't want to let this work go. Looking back, I didn't get better because I loved it; I came to love it as I got better.\nPeople come to love what they have become reasonably good at, and becoming good takes time and effort. Seen that way, “loving it” isn't something you should find before choosing a job, but something that grows as a result of sticking with one.\nOf course, I don't mean you can come to love any job if you keep at it. If an environment is wrecking your body and mind, you should leave. Nor is there any reason to stop people who clearly love something from trying to make it their job. But there's no need to blame yourself or stand still because you haven't found what you love.\nPerhaps what we should say to young people is not “find what you love” but “try doing what's in front of you a little more deeply.” For what you love isn't something you go looking for; it comes to you while you're busy with your hands."
+  },
+  "questions": [
+   {
+    "q": "筆者が挙げている一つ目の理由によると、「好きなことを仕事にしよう」という言葉は若者にどのような影響を与えるか。",
+    "options": [
+     "好きなことを仕事にした結果、それが嫌いになってしまうのではないかと不安にさせる。",
+     "好きなことがはっきりしない若者に、それが見つかるまで前に進めないと思わせる。",
+     "好きなことを仕事にできるのはごく一部の人だけだという現実から目をそらさせる。",
+     "好きなことを仕事にするには、収入の少なさも我慢すべきだと思い込ませてしまう。"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "依据：「『自分には好きなことがない』と焦り、何かが見つかるまでは動き出せないと思い込んでしまう」。\n推理：第一个理由是这句话以“心中早有喜欢的事”为前提，没有的年轻人就会焦虑、迟迟不敢迈步。选项用「前に進めない」换了「動き出せない」。\n容易错：“遇到不喜欢的部分就轻易下结论”是第二个理由，问题问的是第一个。",
+     "en": "Evidence: 「『自分には好きなことがない』と焦り、何かが見つかるまでは動き出せないと思い込んでしまう」.\nReasoning: The first reason: the phrase assumes you already have something you love, so those who don't panic and hold back — 「前に進めない」 for 「動き出せない」.\nTrap: Giving up quickly on disliked parts of a job is the second reason; the question asks for the first."
+    },
+    "wrong": [
+     {
+      "zh": "文中没有说担心把喜欢的事变成工作后会讨厌它。",
+      "en": "Fearing you'll come to hate what you love isn't mentioned."
+     },
+     null,
+     {
+      "zh": "作者说的是有明确喜好的人是少数，并没有说这句话让人逃避现实。",
+      "en": "The writer says few have a clear passion, not that the phrase makes people ignore reality."
+     },
+     {
+      "zh": "文中没有谈到收入。",
+      "en": "Income isn't discussed."
+     }
+    ]
+   },
+   {
+    "q": "筆者が料理人の例を挙げているのは、何を言うためか。",
+    "options": [
+     "どのような仕事にも、好きになりにくい単調な作業がつきものだということ",
+     "好きな仕事に就く前に、まず好きではない仕事を経験すべきだということ",
+     "技術を必要とする仕事は、好きでなければ長く続けられないということ",
+     "料理人を目指す人の多くは、修業の途中で夢をあきらめてしまうということ"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「どんな仕事にも、地道で退屈な作業は含まれている。料理人を志した人も、最初の数年は野菜を刻み、鍋を洗う日々を過ごす」。\n推理：厨师的例子用来说明：再喜欢的工作也有枯燥的部分，所以把“喜欢”当条件的人容易过早放弃。\n容易错：作者没有说要先做不喜欢的工作，也没有说厨师多半会放弃。",
+     "en": "Evidence: 「どんな仕事にも、地道で退屈な作業は含まれている。料理人を志した人も、最初の数年は野菜を刻み、鍋を洗う日々を過ごす」.\nReasoning: The chef shows that even a beloved job has dull parts, which is why making love a condition leads people to quit too soon.\nTrap: The writer doesn't say to try disliked work first, or that most would-be chefs give up."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "文中没有提出要先经历不喜欢的工作。",
+      "en": "Trying disliked work first isn't proposed."
+     },
+     {
+      "zh": "作者正是反对把“喜欢”当作工作的前提，不会说不喜欢就做不下去。",
+      "en": "The writer argues against love as a precondition, so he wouldn't say you can't last without it."
+     },
+     {
+      "zh": "文中没有说学厨的人大多中途放弃梦想。",
+      "en": "Nothing says most trainee chefs give up."
+     }
+    ]
+   },
+   {
+    "q": "この文章で筆者が最も言いたいことは何か。",
+    "options": [
+     "仕事への愛着は、職に就く前に持っていなくても、取り組むうちに生まれてくるものだ。",
+     "はっきりと好きなことがある人でも、それを仕事にするのは避けたほうがよい。",
+     "自分に合わないと感じる職場であっても、若いうちは我慢して働き続けるべきだ。",
+     "好きなことを見つけるためには、できるだけ多くの種類の仕事を経験するのがよい。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「『好き』は仕事を選ぶ前に見つけておくべきものではなく、仕事を続けた結果として育っていくものだ」；「手を動かしているうちに向こうからやってくる」。\n推理：作者的主张是：不必先有喜欢的事再工作，喜欢会在投入工作的过程中产生。\n容易错：作者说「止める理由もない」，并不反对有明确爱好的人以此为业；也说身心受损的环境应离开，不是一味忍耐。",
+     "en": "Evidence: 「『好き』は仕事を選ぶ前に見つけておくべきものではなく、仕事を続けた結果として育っていくものだ」; 「手を動かしているうちに向こうからやってくる」.\nReasoning: You needn't love something before you start; the love grows as you put yourself into the work.\nTrap: The writer sees 「止める理由もない」 for those with a clear passion, and says to leave harmful workplaces rather than endure them."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "作者说对有明确爱好的人「それを仕事にしようとするのを止める理由もない」。",
+      "en": "For those with a clear passion, 「それを仕事にしようとするのを止める理由もない」."
+     },
+     {
+      "zh": "作者说「心身を壊すほどの環境なら、離れるべきだ」，并不主张一味忍耐。",
+      "en": "The writer says 「心身を壊すほどの環境なら、離れるべきだ」 — not to endure anything."
+     },
+     {
+      "zh": "作者主张的是把眼前的事做深，而不是多尝试各种工作。",
+      "en": "The advice is to go deeper into what's in front of you, not to try many jobs."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-p12",
+  "type": "info",
+  "difficulty": 2,
+  "intro": "次は、あるコワーキングスペースの利用案内である。",
+  "passage": "コワーキングスペース「みなとワークベース」　ご利用案内\n| プラン | 料金 | 利用できる時間 | 主なサービス |\n| ドロップイン | 1時間500円（1日の上限2,000円） | 平日 9:00〜21:00 | フリー席・Wi-Fi |\n| 平日会員 | 月額12,000円 | 平日 9:00〜21:00 | フリー席・Wi-Fi・会議室（月4時間まで無料） |\n| 全日会員 | 月額18,000円 | 毎日 7:00〜23:00 | フリー席・Wi-Fi・会議室（月10時間まで無料）・ロッカー |\n| 専用席会員 | 月額30,000円 | 24時間 | 専用デスク・Wi-Fi・会議室（月10時間まで無料）・ロッカー・郵便物の受け取り |\n・土日祝日にご利用いただけるのは、全日会員と専用席会員の方のみです。\n・会議室は、無料時間を超えた分は1時間1,000円です。ドロップインの方は1時間1,500円でご利用いただけます。\n・会員プランへのご入会時には、入会金5,000円をいただきます。ただし、学生の方は入会金が不要です。\n・当スペースの住所を事務所の所在地として利用すること（名刺・ウェブサイトへの記載、各種登記など）ができるのは、専用席会員の方のみです（別途月額3,000円）。\n・会員の方は、月2回まで同伴者1名を無料でお連れいただけます。\n・月の途中でご入会の場合も、初月の月額料金は日割りになりません。\n・フリー席での通話はご遠慮ください。通話には電話ブース（無料・1回30分まで）をご利用ください。\n・飲食は、ふた付きの飲み物に限らせていただいております。\n・ご退会の際は、前月の末日までにお申し出ください。",
+  "tr": {
+   "zh": "共享办公空间“港湾工作基地”使用指南\n| 方案 | 费用 | 可使用时间 | 主要服务 |\n| 临时使用 | 每小时500日元（每天上限2,000日元） | 工作日 9:00〜21:00 | 自由座位・Wi-Fi |\n| 工作日会员 | 每月12,000日元 | 工作日 9:00〜21:00 | 自由座位・Wi-Fi・会议室（每月4小时内免费） |\n| 全天会员 | 每月18,000日元 | 每天 7:00〜23:00 | 自由座位・Wi-Fi・会议室（每月10小时内免费）・储物柜 |\n| 专用座位会员 | 每月30,000日元 | 24小时 | 专用办公桌・Wi-Fi・会议室（每月10小时内免费）・储物柜・代收邮件 |\n・周六、周日及节假日只有全天会员和专用座位会员可以使用。\n・会议室超出免费时间的部分每小时1,000日元。临时使用者每小时1,500日元。\n・加入会员方案时收取入会费5,000日元。但学生不需要入会费。\n・只有专用座位会员可以把本空间的地址用作办公地址（印在名片或网站上、办理各种登记等）（另收每月3,000日元）。\n・会员每月最多2次可免费带1名同伴。\n・月中入会时，第一个月的月费也不按天折算。\n・请勿在自由座位通话。通话请使用电话亭（免费，每次最多30分钟）。\n・饮食仅限带盖的饮料。\n・退会时请在前一个月的最后一天之前提出。",
+   "en": "Coworking space “Minato Work Base” — user guide\n| Plan | Fee | Hours | Main services |\n| Drop-in | ¥500/hour (max ¥2,000/day) | Weekdays 9:00–21:00 | Open seating, Wi-Fi |\n| Weekday member | ¥12,000/month | Weekdays 9:00–21:00 | Open seating, Wi-Fi, meeting room (free up to 4 h/month) |\n| All-week member | ¥18,000/month | Daily 7:00–23:00 | Open seating, Wi-Fi, meeting room (free up to 10 h/month), locker |\n| Dedicated-desk member | ¥30,000/month | 24 hours | Own desk, Wi-Fi, meeting room (free up to 10 h/month), locker, mail handling |\n・On Saturdays, Sundays and holidays, only all-week and dedicated-desk members may use the space.\n・Meeting-room time beyond the free hours costs ¥1,000/hour. Drop-in users may use it at ¥1,500/hour.\n・A ¥5,000 joining fee is charged when you join a membership plan. Students pay no joining fee.\n・Only dedicated-desk members may use our address as their business address (on business cards and websites, for registrations, etc.), for an extra ¥3,000/month.\n・Members may bring one guest free of charge up to twice a month.\n・If you join mid-month, the first month's fee is not pro-rated.\n・Please don't make calls at the free seats; use the phone booths (free, up to 30 minutes at a time).\n・Food and drink are limited to drinks with lids.\n・To cancel, please tell us by the last day of the previous month."
+  },
+  "questions": [
+   {
+    "q": "大学院生の林さんは、来月1日から、平日の夜と土曜日に、ここで論文を書きたいと考えている。会議室は使わない予定である。林さんが入会する月に支払う金額は、最も安くていくらか。",
+    "options": [
+     "12,000円",
+     "17,000円",
+     "18,000円",
+     "23,000円"
+    ],
+    "answer": 2,
+    "why": {
+     "zh": "依据：「土日祝日にご利用いただけるのは、全日会員と専用席会員の方のみです」；「学生の方は入会金が不要です」。\n推理：（1）要在周六使用，只能选全天会员或专用座位会员，较便宜的是全天会员18,000日元；（2）研究生是学生，不收入会费5,000日元；合计18,000日元。\n容易错：工作日会员12,000日元便宜，但周六不能用；忘了学生免入会费就会算成23,000日元。",
+     "en": "Evidence: 「土日祝日にご利用いただけるのは、全日会員と専用席会員の方のみです」; 「学生の方は入会金が不要です」.\nReasoning: (1) Saturday use means all-week or dedicated-desk; the cheaper is all-week at ¥18,000; (2) as a graduate student Hayashi pays no ¥5,000 joining fee: ¥18,000 in total.\nTrap: The weekday plan (¥12,000) is cheaper but excludes Saturdays; forgetting the student exemption gives ¥23,000."
+    },
+    "wrong": [
+     {
+      "zh": "这是工作日会员的月费，但周六不能使用。",
+      "en": "That's the weekday plan, which doesn't cover Saturdays."
+     },
+     {
+      "zh": "这是工作日会员加入会费的金额；工作日会员周六不能用，而且学生不收入会费。",
+      "en": "Weekday plan plus joining fee — no Saturdays, and students pay no joining fee."
+     },
+     null,
+     {
+      "zh": "这是全天会员加入会费5,000日元的金额，但学生「入会金が不要」。",
+      "en": "All-week plus the ¥5,000 fee, but students are 「入会金が不要」."
+     }
+    ]
+   },
+   {
+    "q": "個人で翻訳の仕事をしている中山さんは、このスペースの住所を名刺に事務所の所在地として載せたいと考えている。また、月に6時間ほど会議室で打ち合わせをする予定である。中山さんについて正しいものはどれか。",
+    "options": [
+     "専用席会員になれば、会議室の追加料金はかからず、毎月の支払いは33,000円になる。",
+     "平日会員でも、別に月額3,000円を払えば、住所を名刺に載せることができる。",
+     "全日会員になれば、会議室を無料で使えるうえ、月額18,000円で住所も名刺に載せられる。",
+     "専用席会員になっても、会議室は月4時間を超えた分は1時間1,000円かかる。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「住所を事務所の所在地として利用すること…ができるのは、専用席会員の方のみです（別途月額3,000円）」；专用座位会员「会議室（月10時間まで無料）」。\n推理：（1）要把地址印在名片上，只能选专用座位会员，每月30,000＋3,000＝33,000日元；（2）会议室每月6小时，在免费的10小时以内，不另收费。\n容易错：月4小时免费的是工作日会员；全天会员会议室也有10小时免费，但不能使用地址。",
+     "en": "Evidence: 「住所を事務所の所在地として利用すること…ができるのは、専用席会員の方のみです（別途月額3,000円）」; dedicated desk: 「会議室（月10時間まで無料）」.\nReasoning: (1) Using the address requires the dedicated desk: ¥30,000 + ¥3,000 = ¥33,000 a month; (2) six hours of meeting room is within the free ten.\nTrap: The 4 free hours belong to the weekday plan; the all-week plan also has 10 free hours but no address use."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "地址使用只限专用座位会员，工作日会员付钱也不行。",
+      "en": "Address use is for dedicated-desk members only; weekday members can't buy it."
+     },
+     {
+      "zh": "全天会员会议室6小时确实免费，但地址只限「専用席会員の方のみ」使用。",
+      "en": "All-week covers 6 meeting hours, but the address is for 「専用席会員の方のみ」."
+     },
+     {
+      "zh": "专用座位会员的会议室「月10時間まで無料」，6小时不用另付费；4小时是工作日会员的。",
+      "en": "Dedicated desk gives 「月10時間まで無料」; 4 hours is the weekday plan."
+     }
+    ]
+   }
+  ]
+ }
+]

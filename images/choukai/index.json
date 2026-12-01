@@ -350,6 +350,58 @@
 "desc": "A university classroom. A young man stands holding out a notebook with both hands to a young woman sitting at a desk. She is reaching out to take it."
 }
 },
+"n3-m3-ck-401": {
+"box": [
+202,
+377,
+821,
+574
+],
+"scene": "s1bef20b11fe6.webp",
+"src": {
+"arrow": "the woman standing in the aisle with the ticket",
+"desc": "Inside a cinema with rows of seats. A woman holding a ticket stands in the aisle and looks at a man sitting in an aisle seat, bending slightly toward him. The man looks up at her."
+}
+},
+"n3-m3-ck-402": {
+"box": [
+158,
+146,
+758,
+484
+],
+"scene": "sa9eef9436628.webp",
+"src": {
+"arrow": "the young man who is half rising from his cushion",
+"desc": "A living room with a low table and two cups of tea on it. Two young men sit on floor cushions at the table. One of them is half rising from his cushion, one hand raised a little, and speaks to the other, who is sitting relaxed."
+}
+},
+"n3-m3-ck-403": {
+"box": [
+386,
+472,
+858,
+650
+],
+"scene": "se45f4090e693.webp",
+"src": {
+"arrow": "the female student raising her hand",
+"desc": "A classroom. A male teacher stands at the front by the blackboard, mid-sentence. A female student sitting at a desk in the middle of the room raises her hand halfway with a slightly puzzled face."
+}
+},
+"n3-m3-ck-404": {
+"box": [
+104,
+145,
+955,
+436
+],
+"scene": "s38951b091eb9.webp",
+"src": {
+"arrow": "the man holding up the sweater",
+"desc": "A clothing shop. A man holds up a grey sweater with both hands and turns toward a female shop assistant who stands beside a shelf of folded sweaters."
+}
+},
 "n4-ck-111": {
 "opts": [
 "o5aefa85ffbee-1.webp",
@@ -754,6 +806,20 @@
 "A simple black-and-white line drawing, no text: top view of one open rectangular boxed lunch (bento) with chopsticks beside it, a section of plain white rice on the left in all four panels. In the main section: one grilled fish with head and tail. No salad: the box has only the rice and the main section.",
 "A simple black-and-white line drawing, no text: top view of one open rectangular boxed lunch (bento) with chopsticks beside it, a section of plain white rice on the left in all four panels. In the main section: three pieces of fried meat. A small extra section holds salad: lettuce leaves and a tomato slice.",
 "A simple black-and-white line drawing, no text: top view of one open rectangular boxed lunch (bento) with chopsticks beside it, a section of plain white rice on the left in all four panels. In the main section: one grilled fish with head and tail. A small extra section holds salad: lettuce leaves and a tomato slice."
+]
+},
+"n4-ck-232": {
+"opts": [
+"o27fa493acc9c-1.webp",
+"o27fa493acc9c-2.webp",
+"o27fa493acc9c-3.webp",
+"o27fa493acc9c-4.webp"
+],
+"src": [
+"A simple black-and-white line drawing, no text, one single scene: a small bedroom seen from the doorway. One window on the back wall, one bed against the left wall. Exactly one small desk with one chair is placed against the right wall, near the viewer (next to the door).",
+"A simple black-and-white line drawing, no text, one single scene: a small bedroom seen from the doorway. One window on the back wall, one bed against the left wall. Exactly one small desk with one chair is placed against the top wall, directly under the window.",
+"A simple black-and-white line drawing, no text, one single scene: a small bedroom seen from the doorway. One window on the back wall, one bed against the left wall. Exactly one small desk with one chair is placed against the left wall, at the foot of the bed.",
+"A simple black-and-white line drawing, no text, one single scene: a small bedroom seen from the doorway. One window on the back wall, one bed against the left wall. Exactly one small desk with one chair is placed in the very middle of the room, away from all walls."
 ]
 },
 "n4-ck-401": {
@@ -1364,6 +1430,155 @@
 "src": {
 "arrow": "the young man holding out the book",
 "desc": "A school corridor. A young man holds out a book with both hands toward a young woman, his friend, and smiles. She is reaching out to take it."
+}
+},
+"n4-m3-ck-105": {
+"opts": [
+"o9f472ad39cab-1.webp",
+"o9f472ad39cab-2.webp",
+"o9f472ad39cab-3.webp",
+"o9f472ad39cab-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A single pencil lying on a plain table.",
+"Simple black-and-white line drawing, no text. A single rectangular eraser lying on a plain table.",
+"Simple black-and-white line drawing, no text. A pair of children's scissors lying on a plain table.",
+"Simple black-and-white line drawing, no text. A single glue stick with its cap on, lying on a plain table."
+]
+},
+"n4-m3-ck-106": {
+"opts": [
+"o5e87f0a25a71-1.webp",
+"o5e87f0a25a71-2.webp",
+"o5e87f0a25a71-3.webp",
+"o5e87f0a25a71-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. Two baseball gloves and a baseball lying on the grass.",
+"Simple black-and-white line drawing, no text. A tennis racket and a tennis ball lying on the grass.",
+"Simple black-and-white line drawing, no text. A badminton racket and a shuttlecock lying on the grass.",
+"Simple black-and-white line drawing, no text. A soccer ball lying on the grass."
+]
+},
+"n4-m3-ck-107": {
+"opts": [
+"oa8e5a9f0aa79-1.webp",
+"oa8e5a9f0aa79-2.webp",
+"oa8e5a9f0aa79-3.webp",
+"oa8e5a9f0aa79-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A boy in an apron in a kitchen, frying pieces of meat in a frying pan on the stove.",
+"Simple black-and-white line drawing, no text. A boy in an apron in a kitchen, cutting carrots with a knife on a cutting board.",
+"Simple black-and-white line drawing, no text. A boy in an apron in a kitchen, washing rice in a bowl at the sink.",
+"Simple black-and-white line drawing, no text. A boy in an apron in a kitchen, pouring water from a jug into a cooking pot."
+]
+},
+"n4-m3-ck-108": {
+"opts": [
+"oef0e1b1af516-1.webp",
+"oef0e1b1af516-2.webp",
+"oef0e1b1af516-3.webp",
+"oef0e1b1af516-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A girl standing, facing forward, holding a folded umbrella in one hand.",
+"Simple black-and-white line drawing, no text. A girl standing, facing forward, holding a knitted scarf in one hand.",
+"Simple black-and-white line drawing, no text. A girl standing, facing forward, holding a light jacket folded over one arm.",
+"Simple black-and-white line drawing, no text. A girl standing, facing forward, holding a pair of gloves in one hand."
+]
+},
+"n4-m3-ck-206": {
+"opts": [
+"o7cbb644655ab-1.webp",
+"o7cbb644655ab-2.webp",
+"o7cbb644655ab-3.webp",
+"o7cbb644655ab-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A round cake on a plate, topped with several strawberries.",
+"Simple black-and-white line drawing, no text. A round cake on a plate, with plain white cream on top and no fruit.",
+"Simple black-and-white line drawing, no text. A square cake on a plate, with plain white cream on top and no fruit.",
+"Simple black-and-white line drawing, no text. A square cake on a plate, topped with several strawberries."
+]
+},
+"n4-m3-ck-207": {
+"opts": [
+"obce623b268e8-1.webp",
+"obce623b268e8-2.webp",
+"obce623b268e8-3.webp",
+"obce623b268e8-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A young girl standing, facing forward, with short hair, wearing no hat, carrying a school backpack.",
+"Simple black-and-white line drawing, no text. A young girl standing, facing forward, with long hair, wearing a hat, carrying a school backpack.",
+"Simple black-and-white line drawing, no text. A young girl standing, facing forward, with long hair, wearing no hat, carrying a school backpack.",
+"Simple black-and-white line drawing, no text. A young girl standing, facing forward, with short hair, wearing a hat, carrying a school backpack."
+]
+},
+"n4-m3-ck-401": {
+"box": [
+247,
+219,
+808,
+390
+],
+"scene": "sc1779b15402b.webp",
+"src": {
+"arrow": "the woman holding the telephone",
+"desc": "An office. A woman sits at her desk holding a telephone receiver to her ear and looks at the empty desk and chair next to hers."
+}
+},
+"n4-m3-ck-402": {
+"box": [
+191,
+202,
+952,
+447
+],
+"scene": "s8a8e0e6bfdd2.webp",
+"src": {
+"arrow": "the woman holding the shoebox",
+"desc": "A shoe shop. A woman stands at the counter holding out an open shoebox with a pair of shoes inside toward a male shop clerk behind the counter."
+}
+},
+"n4-m3-ck-403": {
+"box": [
+409,
+328,
+867,
+477
+],
+"scene": "s886357e1879b.webp",
+"src": {
+"arrow": "the young man bowing",
+"desc": "Outside the door of a small restaurant. A young man and an older woman have just stepped out together; the young man bows slightly toward the woman."
+}
+},
+"n4-m3-ck-404": {
+"box": [
+254,
+589,
+760,
+782
+],
+"scene": "s430c49dd31b3.webp",
+"src": {
+"arrow": "the woman pointing at the handkerchief",
+"desc": "Inside a station hallway. A man in a suit walks away; a handkerchief lies on the floor just behind him. A woman a few steps behind him points at the handkerchief and calls to him."
+}
+},
+"n4-m3-ck-405": {
+"box": [
+140,
+595,
+946,
+922
+],
+"scene": "sbacda18a2068.webp",
+"src": {
+"arrow": "the boy smiling",
+"desc": "Two students sit side by side at a desk with a notebook open between them. The girl holds a pen and has just finished explaining; the boy smiles at her."
 }
 },
 "n5-ck-111": {
@@ -2407,6 +2622,141 @@
 "src": {
 "arrow": "the female shop assistant behind the counter",
 "desc": "A small bakery with loaves of bread on the shelves. A female shop assistant in an apron stands behind the counter. A male customer is just opening the front door and stepping in."
+}
+},
+"n5-m3-ck-105": {
+"opts": [
+"oe6a71ad75466-1.webp",
+"oe6a71ad75466-2.webp",
+"oe6a71ad75466-3.webp",
+"oe6a71ad75466-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A young man with short hair and a young woman with a ponytail walk up a mountain path, both wearing backpacks.",
+"Simple black-and-white line drawing, no text. The same young man with short hair and young woman with a ponytail play tennis on an outdoor court, each holding a racket.",
+"Simple black-and-white line drawing, no text. The same young man with short hair and young woman with a ponytail sit side by side in cinema seats, watching a big blank screen.",
+"Simple black-and-white line drawing, no text. The same young man with short hair and young woman with a ponytail swim side by side in an indoor swimming pool."
+]
+},
+"n5-m3-ck-106": {
+"opts": [
+"o60d16e7371d3-1.webp",
+"o60d16e7371d3-2.webp",
+"o60d16e7371d3-3.webp",
+"o60d16e7371d3-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A woman with short hair walks along a street carrying a shopping bag; a carton of eggs sticks out of the bag.",
+"Simple black-and-white line drawing, no text. The same woman with short hair walks along a street holding a small dog on a leash.",
+"Simple black-and-white line drawing, no text. The same woman with short hair hangs a shirt on a washing line in a garden.",
+"Simple black-and-white line drawing, no text. The same woman with short hair stands at a kitchen stove holding a frying pan."
+]
+},
+"n5-m3-ck-107": {
+"opts": [
+"oaa7020fdf2f1-1.webp",
+"oaa7020fdf2f1-2.webp",
+"oaa7020fdf2f1-3.webp",
+"oaa7020fdf2f1-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A pair of long trousers laid flat, plain white (not shaded at all).",
+"Simple black-and-white line drawing, no text. A pair of long trousers laid flat, completely filled in solid black.",
+"Simple black-and-white line drawing, no text. A knee-length skirt laid flat, plain white (not shaded at all).",
+"Simple black-and-white line drawing, no text. A knee-length skirt laid flat, completely filled in solid black."
+]
+},
+"n5-m3-ck-205": {
+"opts": [
+"o2aa2f118ec69-1.webp",
+"o2aa2f118ec69-2.webp",
+"o2aa2f118ec69-3.webp",
+"o2aa2f118ec69-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A bicycle seen from the side with a plain white (unshaded) frame and a wire basket on the front.",
+"Simple black-and-white line drawing, no text. A bicycle seen from the side with a plain white (unshaded) frame and no basket.",
+"Simple black-and-white line drawing, no text. A bicycle seen from the side with a solid black frame and a wire basket on the front.",
+"Simple black-and-white line drawing, no text. A bicycle seen from the side with a solid black frame and no basket."
+]
+},
+"n5-m3-ck-206": {
+"opts": [
+"o960d2b60d108-1.webp",
+"o960d2b60d108-2.webp",
+"o960d2b60d108-3.webp",
+"o960d2b60d108-4.webp"
+],
+"src": [
+"Simple black-and-white line drawing, no text. A simple weather symbol: a round sun with short rays.",
+"Simple black-and-white line drawing, no text. A simple weather symbol: a single fluffy cloud.",
+"Simple black-and-white line drawing, no text. A simple weather symbol: a single fluffy cloud with raindrops falling from it.",
+"Simple black-and-white line drawing, no text. A simple weather symbol: a single fluffy cloud with snowflakes falling from it."
+]
+},
+"n5-m3-ck-401": {
+"box": [
+161,
+228,
+947,
+473
+],
+"scene": "s59431f1eee36.webp",
+"src": {
+"arrow": "the woman holding the sweater",
+"desc": "A clothes shop. A woman holds a sweater up against herself; the sweater is clearly far too big for her, the sleeves hanging past her hands. A male shop assistant stands a few steps away."
+}
+},
+"n5-m3-ck-402": {
+"box": [
+101,
+127,
+971,
+463
+],
+"scene": "s1bc26f28d7b6.webp",
+"src": {
+"arrow": "the young man holding out the gift",
+"desc": "A young man holds out a small wrapped gift box with a ribbon to a young woman, who looks surprised and happy. On a table behind them there is a round cake with candles."
+}
+},
+"n5-m3-ck-403": {
+"box": [
+331,
+335,
+760,
+468
+],
+"scene": "s902b5ab1a0e5.webp",
+"src": {
+"arrow": "the young woman standing inside the doorway",
+"desc": "The front door of a house. A young man (the guest) stands just outside the open door, putting on his coat to leave. A young woman (the host) stands inside the doorway, waving goodbye to him."
+}
+},
+"n5-m3-ck-404": {
+"box": [
+255,
+188,
+948,
+426
+],
+"scene": "sf18c10f4a231.webp",
+"src": {
+"arrow": "the man looking at his bare wrist",
+"desc": "A park with trees. A man sits on a park bench looking down at his bare wrist, which has no watch. A woman wearing a wristwatch sits at the other end of the same bench, reading a book."
+}
+},
+"n5-m3-ck-405": {
+"box": [
+279,
+161,
+973,
+400
+],
+"scene": "sb153be5daa34.webp",
+"src": {
+"arrow": "the boy with his palms pressed together",
+"desc": "A family dinner table with rice bowls, chopsticks and dishes of food. A boy sits at the table with his palms pressed together in front of his chest, about to start eating. His mother sits across from him."
 }
 }
 }

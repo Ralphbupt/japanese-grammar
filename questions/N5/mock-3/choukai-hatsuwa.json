@@ -1,0 +1,292 @@
+[
+  {
+    "id": "n5-m3-ck-401",
+    "type": "hatsuwa",
+    "scene": "店で セーターを 見て います。でも、この セーターは 大きいです。店の 人に 言います。",
+    "question": "何と 言いますか。",
+    "lines": [],
+    "respond": "F",
+    "spokenOptions": true,
+    "picture": {
+      "desc": "A clothes shop. A woman holds a sweater up against herself; the sweater is clearly far too big for her, the sleeves hanging past her hands. A male shop assistant stands a few steps away.",
+      "arrow": "the woman holding the sweater"
+    },
+    "options": [
+      "小さいのを 見せましょうか。",
+      "これより 小さいのは ありますか。",
+      "これより 大きいのは ありますか。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "在店里看毛衣。可是这件毛衣太大了。对店员说。",
+        "question": "怎么说？",
+        "options": [
+          "给您看看小一点的吧？",
+          "有比这件小的吗？",
+          "有比这件大的吗？"
+        ]
+      },
+      "en": {
+        "scene": "You're looking at a sweater in a shop, but it's too big. You say to the shop assistant:",
+        "question": "What do you say?",
+        "options": [
+          "Shall I show you a smaller one?",
+          "Do you have one smaller than this?",
+          "Do you have one bigger than this?"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：场景是「この セーターは 大きいです。店の 人に 言います」，说话的是拿着毛衣的女顾客。\n推理：毛衣太大，她要找小一号的，问店员「これより 小さいのは ありますか」。\n容易错：「これより 大きいのは」大小说反了；「見せましょうか」是店员主动提出的话，立场反了。",
+      "en": "Evidence: The scene: 「この セーターは 大きいです。店の 人に 言います」. The speaker is the customer holding the sweater.\nReasoning: It's too big, so she asks for a smaller one: 「これより 小さいのは ありますか」.\nTrap: 「これより 大きいのは」 gets the size backwards; 「見せましょうか」 is the assistant's offer — the roles are reversed."
+    },
+    "wrong": [
+      {
+        "zh": "「見せましょうか」是店员说的话，顾客不会这样说。",
+        "en": "「見せましょうか」 is the assistant's line, not the customer's."
+      },
+      null,
+      {
+        "zh": "毛衣已经太大了，要的是更小的，不是更大的。",
+        "en": "The sweater is already too big; she needs a smaller one, not a bigger one."
+      }
+    ],
+    "traps": [
+      "perspective",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-402",
+    "type": "hatsuwa",
+    "scene": "きょうは 友だちの たんじょうびです。プレゼントを あげます。",
+    "question": "何と 言いますか。",
+    "lines": [],
+    "respond": "M",
+    "spokenOptions": true,
+    "picture": {
+      "desc": "A young man holds out a small wrapped gift box with a ribbon to a young woman, who looks surprised and happy. On a table behind them there is a round cake with candles.",
+      "arrow": "the young man holding out the gift"
+    },
+    "options": [
+      "おめでとう。これ、どうぞ。",
+      "これ、もらっても いいですか。",
+      "プレゼント、ありがとう。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "今天是朋友的生日。送礼物。",
+        "question": "怎么说？",
+        "options": [
+          "祝贺你。这个送给你。",
+          "这个可以给我吗？",
+          "谢谢你的礼物。"
+        ]
+      },
+      "en": {
+        "scene": "It's your friend's birthday today. You give her a present.",
+        "question": "What do you say?",
+        "options": [
+          "Congratulations. This is for you.",
+          "May I have this?",
+          "Thank you for the present."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：场景是「友だちの たんじょうびです。プレゼントを あげます」，说话的是递礼物的男人。\n推理：送礼物的一方先说祝贺的话，再把东西递过去：「おめでとう。これ、どうぞ」。\n容易错：「もらっても いいですか」是想要别人东西时说的，方向反了；「プレゼント、ありがとう」是收礼物的朋友说的。",
+      "en": "Evidence: The scene: 「友だちの たんじょうびです。プレゼントを あげます」. The speaker is the man handing over the gift.\nReasoning: The giver congratulates and hands it over: 「おめでとう。これ、どうぞ」.\nTrap: 「もらっても いいですか」 asks to receive something — the wrong direction; 「プレゼント、ありがとう」 is what the friend receiving it says."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「もらっても いいですか」是请求对方给自己东西，可他是送礼物的人。",
+        "en": "「もらっても いいですか」 asks to be given something, but he's the one giving."
+      },
+      {
+        "zh": "「プレゼント、ありがとう」是收到礼物的朋友说的。",
+        "en": "「プレゼント、ありがとう」 is what the friend receiving it says."
+      }
+    ],
+    "traps": [
+      "perspective",
+      "repeat-word"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-403",
+    "type": "hatsuwa",
+    "scene": "友だちが あなたの うちに あそびに 来ました。友だちは 今から かえります。友だちに 言います。",
+    "question": "何と 言いますか。",
+    "lines": [],
+    "respond": "F",
+    "spokenOptions": true,
+    "picture": {
+      "desc": "The front door of a house. A young man (the guest) stands just outside the open door, putting on his coat to leave. A young woman (the host) stands inside the doorway, waving goodbye to him.",
+      "arrow": "the young woman standing inside the doorway"
+    },
+    "options": [
+      "また 来ても いいですか。",
+      "じゃあ、また 来ますね。",
+      "また 来て くださいね。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "朋友来你家玩。朋友现在要回去了。对朋友说。",
+        "question": "怎么说？",
+        "options": [
+          "我还可以再来吗？",
+          "那我下次再来。",
+          "下次再来啊。"
+        ]
+      },
+      "en": {
+        "scene": "A friend came to your house. Now he's leaving. You say to him:",
+        "question": "What do you say?",
+        "options": [
+          "May I come again?",
+          "Well, I'll come again.",
+          "Come again, won't you?"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：场景是「友だちが あなたの うちに あそびに 来ました。今から かえります」，说话的是站在门里的女主人。\n推理：主人送客人，请对方以后再来：「また 来て くださいね」。\n容易错：三句都有「また 来」。「来ても いいですか」是客人征求同意，「また 来ますね」是客人自己说要再来，都是客人的话。",
+      "en": "Evidence: The scene: 「友だちが あなたの うちに あそびに 来ました。今から かえります」. The speaker is the host inside the door.\nReasoning: Seeing a guest off, the host invites them back: 「また 来て くださいね」.\nTrap: all three contain 「また 来」. 「来ても いいですか」 asks permission and 「また 来ますね」 announces a return — both are the guest's lines."
+    },
+    "wrong": [
+      {
+        "zh": "「また 来ても いいですか」是客人问能不能再来，你是主人。",
+        "en": "「また 来ても いいですか」 is the guest asking permission; you're the host."
+      },
+      {
+        "zh": "「また 来ますね」是客人说自己会再来，不是主人说的。",
+        "en": "「また 来ますね」 is the guest saying they'll come back, not the host."
+      },
+      null
+    ],
+    "traps": [
+      "perspective",
+      "repeat-word"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-404",
+    "type": "hatsuwa",
+    "scene": "こうえんに います。とけいが ありません。今の 時間が しりたいです。となりの 人に 聞きます。",
+    "question": "何と 言いますか。",
+    "lines": [],
+    "respond": "M",
+    "spokenOptions": true,
+    "picture": {
+      "desc": "A park with trees. A man sits on a park bench looking down at his bare wrist, which has no watch. A woman wearing a wristwatch sits at the other end of the same bench, reading a book.",
+      "arrow": "the man looking at his bare wrist"
+    },
+    "options": [
+      "すみません、何時に 来ましたか。",
+      "すみません、何時まで いますか。",
+      "すみません、今 何時ですか。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "在公园里。没有表。想知道现在几点。问旁边的人。",
+        "question": "怎么说？",
+        "options": [
+          "不好意思，您几点来的？",
+          "不好意思，您待到几点？",
+          "不好意思，现在几点？"
+        ]
+      },
+      "en": {
+        "scene": "You're in a park. You don't have a watch and want to know the time. You ask the person next to you:",
+        "question": "What do you say?",
+        "options": [
+          "Excuse me, what time did you come?",
+          "Excuse me, until what time will you be here?",
+          "Excuse me, what time is it now?"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：场景是「今の 時間が しりたいです。となりの 人に 聞きます」，说话的是没戴表的男人。\n推理：问现在的时间，说「今 何時ですか」。\n容易错：三句都有「何時」——「何時に 来ましたか」问对方几点到的，「何時まで いますか」问对方待到几点，都是问对方的事，不是问现在几点。",
+      "en": "Evidence: The scene: 「今の 時間が しりたいです。となりの 人に 聞きます」. The speaker is the man without a watch.\nReasoning: To ask the time now: 「今 何時ですか」.\nTrap: all three contain 「何時」 — 「何時に 来ましたか」 asks when she arrived, 「何時まで いますか」 how long she'll stay; neither asks the time now."
+    },
+    "wrong": [
+      {
+        "zh": "「何時に 来ましたか」是问对方几点来的，不是问现在几点。",
+        "en": "「何時に 来ましたか」 asks when she arrived, not the time now."
+      },
+      {
+        "zh": "「何時まで いますか」是问对方在这里待到几点。",
+        "en": "「何時まで いますか」 asks until when she'll be here."
+      },
+      null
+    ],
+    "traps": [
+      "question-word",
+      "intent"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-405",
+    "type": "hatsuwa",
+    "scene": "ばんごはんです。これから 食べます。",
+    "question": "何と 言いますか。",
+    "lines": [],
+    "respond": "M",
+    "spokenOptions": true,
+    "picture": {
+      "desc": "A family dinner table with rice bowls, chopsticks and dishes of food. A boy sits at the table with his palms pressed together in front of his chest, about to start eating. His mother sits across from him.",
+      "arrow": "the boy with his palms pressed together"
+    },
+    "options": [
+      "じゃあ、いただきます。",
+      "ごちそうさまでした。",
+      "たくさん 食べてね。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "吃晚饭了。现在开始吃。",
+        "question": "怎么说？",
+        "options": [
+          "那我开动了。",
+          "我吃好了，谢谢款待。",
+          "多吃点哦。"
+        ]
+      },
+      "en": {
+        "scene": "It's dinner time. You're about to eat.",
+        "question": "What do you say?",
+        "options": [
+          "Well, let's eat. (said before eating)",
+          "Thank you for the meal. (said after eating)",
+          "Eat plenty, OK?"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：场景是「ばんごはんです。これから 食べます」，说话的是双手合十的男孩。\n推理：自己开始吃饭前说「いただきます」。\n容易错：「ごちそうさまでした」是吃完以后说的；「たくさん 食べてね」是做饭的妈妈请别人吃时说的，不是要吃饭的人说的。",
+      "en": "Evidence: The scene: 「ばんごはんです。これから 食べます」. The speaker is the boy with his hands together.\nReasoning: Before you start eating you say 「いただきます」.\nTrap: 「ごちそうさまでした」 is said after eating; 「たくさん 食べてね」 is the cook (his mother) inviting others to eat, not the one about to eat."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ごちそうさまでした」是吃完饭以后说的，现在还没吃。",
+        "en": "「ごちそうさまでした」 comes after the meal; he hasn't eaten yet."
+      },
+      {
+        "zh": "「たくさん 食べてね」是请别人吃的人（妈妈）说的，男孩是要吃饭的人。",
+        "en": "「たくさん 食べてね」 is said by the one offering food (his mother); the boy is the one eating."
+      }
+    ],
+    "traps": [
+      "timing",
+      "perspective"
+    ]
+  }
+]

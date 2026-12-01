@@ -1,0 +1,573 @@
+[
+  {
+    "id": "n5-m3-101",
+    "type": "bunpou",
+    "refs": [
+      "lesson15#7"
+    ],
+    "difficulty": 2,
+    "stem": "ばんごはんを 食べる（　）、手を あらいましょう。",
+    "options": [
+      "前に",
+      "後で",
+      "前で",
+      "後に"
+    ],
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "answer": 0,
+    "full": "ばんごはんを 食べる 前に、手を あらいましょう。",
+    "kj": "晩ご飯を食べる前に、手を洗いましょう。",
+    "tr": {
+      "zh": "吃晚饭之前，先洗手吧。",
+      "en": "Let's wash our hands before we eat dinner."
+    },
+    "why": {
+      "zh": "线索：空格前是辞书形「食べる」，不是た形「食べた」。\n规则：「辞书形＋前に」＝在……之前（「ねる 前に」「行く 前に」）；「〜後で」前面要用た形（「食べた 後で」）。",
+      "en": "Clue: the verb before the blank is the dictionary form 「食べる」, not the た-form 「食べた」.\nRule: dictionary form ＋ 「前に」 = before … (「ねる 前に」, 「行く 前に」); 「〜後で」 needs the た-form (「食べた 後で」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「後で」前面要用た形「食べた」，「食べる 後で」不成立。",
+        "en": "「後で」 needs the た-form 「食べた」; 「食べる 後で」 isn't correct."
+      },
+      {
+        "zh": "「で」表示动作发生的场所，表示时间先后要用「前に」。",
+        "en": "「で」 marks where an action happens; for 'before' in time, use 「前に」."
+      },
+      {
+        "zh": "「後」前面同样要用た形，而且时间上的“之后”一般说「後で」。",
+        "en": "「後」 also needs the た-form before it, and 'after' in time is usually 「後で」."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-102",
+    "type": "bunpou",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 1,
+    "stem": "駅の 前で タクシー（　） のって、ホテルへ 行きました。",
+    "options": [
+      "に",
+      "を",
+      "で",
+      "が"
+    ],
+    "answer": 0,
+    "full": "駅の 前で タクシーに のって、ホテルへ 行きました。",
+    "kj": "駅の前でタクシーに乗って、ホテルへ行きました。",
+    "tr": {
+      "zh": "在车站前坐上出租车，去了酒店。",
+      "en": "I got a taxi in front of the station and went to the hotel."
+    },
+    "why": {
+      "zh": "线索：空格后面的动词是「のって」（乘坐）。\n规则：「のる」坐上的交通工具用「に」：「タクシーに のる」「電車に のる」。",
+      "en": "Clue: the verb after the blank is 「のって」 (get on).\nRule: With 「のる」 the vehicle you get on takes 「に」: 「タクシーに のる」, 「電車に のる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "中文说“坐车”，容易想成宾语用「を」，但「のる」不接「を」。",
+        "en": "In Chinese it's take a car, so 「を」 is tempting, but 「のる」 doesn't take 「を」."
+      },
+      {
+        "zh": "「タクシーで」是手段，要接「行く」：「タクシーで 行く」；接「のる」不成立。",
+        "en": "「タクシーで」 is the means and goes with 「行く」 (「タクシーで 行く」), not with 「のる」."
+      },
+      {
+        "zh": "「が」会让出租车变成主语（出租车坐），意思不通。",
+        "en": "「が」 would make the taxi the subject, which makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-103",
+    "type": "bunpou",
+    "refs": [
+      "lesson01#3"
+    ],
+    "difficulty": 1,
+    "stem": "A「だれ（　） この ケーキを つくりましたか。」\nB「母です。とても おいしいですよ。」",
+    "options": [
+      "を",
+      "は",
+      "が",
+      "も"
+    ],
+    "answer": 2,
+    "full": "A「だれが この ケーキを つくりましたか。」 B「母です。とても おいしいですよ。」",
+    "kj": "A「だれがこのケーキを作りましたか。」\nB「母です。とてもおいしいですよ。」",
+    "tr": {
+      "zh": "A：这个蛋糕是谁做的？ B：是我妈妈。非常好吃哦。",
+      "en": "A: Who made this cake? B: My mother. It's really good."
+    },
+    "why": {
+      "zh": "线索：「だれ」是疑问词，而且是做蛋糕的人，也就是主语。\n规则：疑问词作主语时只能用「が」，不能用「は」：「だれが 来ましたか」「なにが いいですか」。回答也用「が」：「母が つくりました」。",
+      "en": "Clue: 「だれ」 is a question word, and it's the one who made the cake — the subject.\nRule: A question word as subject takes 「が」, never 「は」: 「だれが 来ましたか」, 「なにが いいですか」. The answer uses 「が」 too: 「母が つくりました」."
+    },
+    "wrong": [
+      {
+        "zh": "「を」表示宾语，宾语已经是「ケーキを」，做蛋糕的人不是宾语。",
+        "en": "「を」 marks the object, which is already 「ケーキを」; the maker isn't an object."
+      },
+      {
+        "zh": "「は」提示已知的话题，疑问词是未知的信息，不能后接「は」。",
+        "en": "「は」 marks a known topic; a question word is unknown information, so it can't take 「は」."
+      },
+      null,
+      {
+        "zh": "「だれも」后面要接否定（谁也没……），和问句「つくりましたか」不搭配。",
+        "en": "「だれも」 needs a negative (nobody …); it doesn't fit the question 「つくりましたか」."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-104",
+    "type": "bunpou",
+    "refs": [
+      "lesson12#6"
+    ],
+    "difficulty": 2,
+    "stem": "きょうは あついですね。つめたい ものが 飲み（　）。",
+    "options": [
+      "たいです",
+      "ほしいです",
+      "ましょう",
+      "ませんか"
+    ],
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "answer": 0,
+    "full": "きょうは あついですね。つめたい ものが 飲みたいです。",
+    "kj": "今日は暑いですね。冷たいものが飲みたいです。",
+    "tr": {
+      "zh": "今天真热啊。我想喝点凉的。",
+      "en": "It's hot today, isn't it? I want something cold to drink."
+    },
+    "why": {
+      "zh": "线索：宾语用的是「が」（「つめたい ものが」），空格前是ます形去ます的「飲み」。\n规则：「ます形去ます＋たい」＝想做……，想要的东西可以用「が」：「水が 飲みたい」「すしが 食べたい」。",
+      "en": "Clue: the object takes 「が」 (「つめたい ものが」), and the blank follows the stem 「飲み」.\nRule: verb stem ＋ 「たい」 = want to …, and the thing wanted can take 「が」: 「水が 飲みたい」, 「すしが 食べたい」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ほしい」直接接名词（「みずが ほしい」），不能接在动词「飲み」后面。",
+        "en": "「ほしい」 follows a noun (「みずが ほしい」), not a verb stem like 「飲み」."
+      },
+      {
+        "zh": "「〜ましょう」是邀请（一起……吧），宾语要用「を」，不能说「ものが 飲みましょう」。",
+        "en": "「〜ましょう」 is 'let's …' and takes 「を」; 「ものが 飲みましょう」 doesn't work."
+      },
+      {
+        "zh": "「〜ませんか」是邀请对方（一起）做，宾语要用「を」，不能说「ものが 飲みませんか」。",
+        "en": "「〜ませんか」 is an invitation that takes 「を」, not 「が」."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-105",
+    "type": "bunpou",
+    "refs": [
+      "lesson08#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「バスと 電車と（　）が はやいですか。」\nB「電車の ほうが はやいですよ。」",
+    "options": [
+      "どちら",
+      "どれ",
+      "どこ",
+      "いつ"
+    ],
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "answer": 0,
+    "full": "A「バスと 電車と どちらが はやいですか。」 B「電車の ほうが はやいですよ。」",
+    "kj": "A「バスと電車とどちらが速いですか。」\nB「電車のほうが速いですよ。」",
+    "tr": {
+      "zh": "A：公交车和电车，哪个快？ B：电车更快哦。",
+      "en": "A: Which is faster, the bus or the train? B: The train is faster."
+    },
+    "why": {
+      "zh": "线索：A 只拿两样东西比较（「バスと 電車と」），B 用「〜の ほうが」回答。\n规则：两者比较问“哪一个”用「AとBと どちらが〜ですか」，回答「Bの ほうが〜」。",
+      "en": "Clue: A compares just two things (「バスと 電車と」), and B answers with 「〜の ほうが」.\nRule: to ask which of two, say 「AとBと どちらが〜ですか」; the answer is 「Bの ほうが〜」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「どれ」用于三个以上里面选，这里只比较两样。",
+        "en": "「どれ」 picks from three or more; here only two are compared."
+      },
+      {
+        "zh": "「どこ」问地点，B 回答的不是地方。",
+        "en": "「どこ」 asks where; B doesn't answer with a place."
+      },
+      {
+        "zh": "「いつ」问时间，和比较快慢无关。",
+        "en": "「いつ」 asks when; it has nothing to do with comparing speed."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-106",
+    "type": "bunpou",
+    "refs": [
+      "lesson08#1"
+    ],
+    "difficulty": 2,
+    "stem": "わたしの へやは（　）、あかるいです。",
+    "options": [
+      "ひろいで",
+      "ひろくて",
+      "ひろいくて",
+      "ひろくで"
+    ],
+    "okj": [
+      "広いで",
+      "広くて",
+      "広いくて",
+      "広くで"
+    ],
+    "answer": 1,
+    "full": "わたしの へやは ひろくて、あかるいです。",
+    "kj": "私の部屋は広くて、明るいです。",
+    "tr": {
+      "zh": "我的房间又宽敞又明亮。",
+      "en": "My room is spacious and bright."
+    },
+    "why": {
+      "zh": "线索：空格后有逗号，再接另一个形容词「あかるいです」，是把两个形容词连起来。\n规则：い形容词去掉「い」加「くて」：「ひろい」→「ひろくて」，「やすい」→「やすくて」。",
+      "en": "Clue: a comma follows the blank and then another adjective, 「あかるいです」 — two adjectives are being joined.\nRule: an い-adjective drops 「い」 and adds 「くて」: 「ひろい」 → 「ひろくて」, 「やすい」 → 「やすくて」."
+    },
+    "wrong": [
+      {
+        "zh": "「〜で」是な形容词和名词的连接方法，い形容词不能直接加「で」。",
+        "en": "「〜で」 joins な-adjectives and nouns; an い-adjective can't just add 「で」."
+      },
+      null,
+      {
+        "zh": "要先去掉「い」再加「くて」，不能保留「い」。",
+        "en": "The 「い」 has to go before adding 「くて」; it can't stay."
+      },
+      {
+        "zh": "い形容词的连接形是「〜くて」，没有「〜くで」这个形。",
+        "en": "The joining form of an い-adjective is 「〜くて」; 「〜くで」 doesn't exist."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-107",
+    "type": "bunpou",
+    "refs": [
+      "lesson12#5"
+    ],
+    "difficulty": 3,
+    "stem": "A「先生、その コピーは わたしが（　）か。」\nB「ありがとう。じゃ、十まい おねがいします。」",
+    "options": [
+      "したいです",
+      "しません",
+      "しましょう",
+      "して います"
+    ],
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "answer": 2,
+    "full": "A「先生、その コピーは わたしが しましょうか。」 B「ありがとう。じゃ、十まい おねがいします。」",
+    "kj": "A「先生、そのコピーは私がしましょうか。」\nB「ありがとう。じゃ、十枚お願いします。」",
+    "tr": {
+      "zh": "A：老师，那个复印我来做吧？ B：谢谢。那就麻烦你印十张。",
+      "en": "A: Sensei, shall I make those copies? B: Thank you. Ten copies, please."
+    },
+    "why": {
+      "zh": "线索：A 说「わたしが」，B 道谢并说「おねがいします」，说明 A 是主动提出帮忙。\n规则：「ます形去ます＋ましょうか」＝主动提出为对方做（我来……吧？）：「しましょうか」「もちましょうか」。",
+      "en": "Clue: A says 「わたしが」, and B thanks A and says 「おねがいします」, so A is offering to help.\nRule: verb stem ＋ 「ましょうか」 offers to do something for the listener (shall I …?): 「しましょうか」, 「もちましょうか」."
+    },
+    "wrong": [
+      {
+        "zh": "「したいですか」是问对方想不想做，主语是「わたし」时说不通。",
+        "en": "「したいですか」 asks what the listener wants; with 「わたしが」 it makes no sense."
+      },
+      {
+        "zh": "「わたしが しませんか」不成立：「〜ませんか」是邀请对方做，不能用在自己身上。",
+        "en": "「〜ませんか」 invites the listener to do something; it can't go with 「わたしが」."
+      },
+      null,
+      {
+        "zh": "「して いますか」是问动作是否在进行，不是主动帮忙，B 不会道谢。",
+        "en": "「して いますか」 asks whether something is going on — not an offer, so B wouldn't thank A."
+      }
+    ]
+  },
+  {
+    "id": "n5-m3-108",
+    "type": "bunpou",
+    "refs": [
+      "lesson17#4"
+    ],
+    "difficulty": 2,
+    "stem": "きのうは 友だちと 電話で 3時間（　） 話しました。",
+    "options": [
+      "など",
+      "ごろ",
+      "ずつ",
+      "ぐらい"
+    ],
+    "answer": 3,
+    "full": "きのうは 友だちと 電話で 3時間ぐらい 話しました。",
+    "kj": "昨日は友達と電話で3時間ぐらい話しました。",
+    "tr": {
+      "zh": "昨天和朋友打电话聊了大约三个小时。",
+      "en": "Yesterday I talked with a friend on the phone for about three hours."
+    },
+    "why": {
+      "zh": "线索：「3時間」是一段时间的长度（三个小时）。\n规则：大约多少（时间长度、数量）用「ぐらい／くらい」：「3時間ぐらい」「10人ぐらい」。",
+      "en": "Clue: 「3時間」 is a length of time (three hours).\nRule: About how much or how long takes 「ぐらい／くらい」: 「3時間ぐらい」, 「10人ぐらい」."
+    },
+    "wrong": [
+      {
+        "zh": "「など」是“……等”，用来举例，不接时间长度。",
+        "en": "「など」 (and so on) lists examples; it doesn't follow a length of time."
+      },
+      {
+        "zh": "「ごろ」只接时间点（「3時ごろ」三点左右），不接时间长度「3時間」。",
+        "en": "「ごろ」 only follows a point in time (「3時ごろ」 around three o'clock), not a length like 「3時間」."
+      },
+      {
+        "zh": "「ずつ」是“各、每……”（「一つずつ」），这里只有一次通话，不成立。",
+        "en": "「ずつ」 means each (「一つずつ」); there's only one call here."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-m3-109",
+    "type": "bunpou",
+    "refs": [
+      "lesson16#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「れいぞうこに 何か ありますか。」\nB「いいえ、何（　） ありません。かいものに 行きましょう。」",
+    "options": [
+      "を",
+      "か",
+      "が",
+      "も"
+    ],
+    "okj": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "answer": 3,
+    "full": "A「れいぞうこに 何か ありますか。」 B「いいえ、何も ありません。かいものに 行きましょう。」",
+    "kj": "A「冷蔵庫に何かありますか。」\nB「いいえ、何もありません。買い物に行きましょう。」",
+    "tr": {
+      "zh": "A：冰箱里有什么吗？ B：没有，什么都没有。我们去买东西吧。",
+      "en": "A: Is there anything in the fridge? B: No, there's nothing. Let's go shopping."
+    },
+    "why": {
+      "zh": "线索：B 先说「いいえ」，句尾是否定「ありません」，接着说要去买东西。\n规则：「疑问词＋も＋否定」＝全否定（什么都没有／谁都不……）：「何も ありません」「だれも いません」。",
+      "en": "Clue: B says 「いいえ」, the verb is negative (「ありません」), and B suggests going shopping.\nRule: question word ＋ 「も」 ＋ negative = none at all: 「何も ありません」 (there's nothing), 「だれも いません」 (nobody is there)."
+    },
+    "wrong": [
+      {
+        "zh": "「ある」不带宾语，不能说「何を ありません」。",
+        "en": "「ある」 takes no object, so 「何を ありません」 is wrong."
+      },
+      {
+        "zh": "「何か」是“某样东西”，用于提问或肯定句（A 的问句就是），回答“全都没有”要用「何も」。",
+        "en": "「何か」 means 'something' — fine in A's question, but 'nothing at all' needs 「何も」."
+      },
+      {
+        "zh": "「何が ありませんか」是在问“缺什么”，这里是陈述句，不成立。",
+        "en": "「何が」 asks which thing; B is stating that there's nothing, not asking."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-m3-110",
+    "type": "narabe",
+    "refs": [
+      "lesson05#5"
+    ],
+    "difficulty": 2,
+    "stem": "かぜの くすりは、[_] [_] [★] [_] のんで ください。",
+    "options": [
+      "食べて",
+      "から",
+      "あさごはん",
+      "を"
+    ],
+    "okj": [
+      null,
+      null,
+      "朝ご飯",
+      null
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "かぜの くすりは、あさごはん を 食べて から のんで ください。",
+    "kj": "風邪の薬は、朝ご飯を食べてから飲んでください。",
+    "tr": {
+      "zh": "感冒药请吃完早饭以后再吃。",
+      "en": "Please take the cold medicine after you have eaten breakfast."
+    },
+    "why": {
+      "zh": "线索：有「食べて」和「から」，后面是「のんで ください」，先想到「〜てから」（做完……再……）。\n怎么排：「あさごはん」是「食べて」的宾语，中间用「を」；「から」紧跟て形「食べて」，后面接「のんで ください」。顺序：あさごはん → を → 食べて → から，★ 是「食べて」。\n容易错：把「から」直接放在名词后面。「あさごはんから」是“从早饭”，意思不通；表示先后的「から」要接在て形后面。",
+      "en": "Clue: 「食べて」 and 「から」 before 「のんで ください」 point to 「〜てから」 (after doing …).\nOrder: 「あさごはん」 is the object of 「食べて」, joined by 「を」; 「から」 comes right after the て-form 「食べて」 and leads into 「のんで ください」: あさごはん → を → 食べて → から. The ★ is 「食べて」.\nTrap: putting 「から」 straight after the noun. 「あさごはんから」 would mean \"from breakfast\"; the 「から」 for \"after\" follows a て-form."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-m3-111",
+    "type": "narabe",
+    "refs": [
+      "lesson17#1"
+    ],
+    "difficulty": 1,
+    "stem": "A「山田さんの ねこは どこに いますか。」\nB「[_] [★] [_] [_]よ。」",
+    "options": [
+      "下に",
+      "います",
+      "あの",
+      "いすの"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "A「山田さんの ねこは どこに いますか。」 B「あの いすの 下に いますよ。」",
+    "kj": "A「山田さんの猫はどこにいますか。」\nB「あのいすの下にいますよ。」",
+    "tr": {
+      "zh": "A：山田的猫在哪里？ B：在那把椅子下面哦。",
+      "en": "A: Where's Yamada's cat? B: It's under that chair."
+    },
+    "why": {
+      "zh": "线索：A 问猫「どこに いますか」，回答用「场所に います」。\n怎么排：「あの」后面接名词「いすの」；「いすの 下」组成位置“椅子下面”，再加「に」；最后是动词「います」。顺序：あの → いすの → 下に → います，★ 是「いすの」。\n容易错：把「あの」放在「下に」前面。「あの」指的是椅子，要紧贴「いす」。",
+      "en": "Clue: A asks where the cat is (「どこに いますか」), so the answer is place ＋ 「に います」.\nOrder: 「あの」 needs a noun, 「いすの」; 「いすの 下」 makes the position under the chair, with 「に」; the verb 「います」 comes last: あの → いすの → 下に → います. The ★ is 「いすの」.\nTrap: Putting 「あの」 right before 「下に」. 「あの」 points at the chair, so it sits next to 「いす」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-m3-112",
+    "type": "narabe",
+    "refs": [
+      "lesson17#5"
+    ],
+    "difficulty": 2,
+    "stem": "駅の 前には、レストランや [_] [_] [_] [★] あります。",
+    "options": [
+      "が",
+      "たくさん",
+      "きっさてん",
+      "など"
+    ],
+    "okj": [
+      null,
+      null,
+      "喫茶店",
+      null
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "full": "駅の 前には、レストランや きっさてん など が たくさん あります。",
+    "kj": "駅の前には、レストランや喫茶店などがたくさんあります。",
+    "tr": {
+      "zh": "车站前面有很多餐馆、咖啡店之类的店。",
+      "en": "In front of the station there are lots of restaurants, cafés and so on."
+    },
+    "why": {
+      "zh": "线索：题干里有「レストランや」，选项里有「など」，先想到列举句型「AやBなど」；「たくさん」是说数量的词，放在动词前面。\n怎么排：「や」后面接第二个名词「きっさてん」，再加「など」；「など」后面放助词「が」，「たくさん」紧挨「あります」。顺序：きっさてん → など → が → たくさん，★ 是「たくさん」。\n容易错：把「たくさん」放在「が」前面（「など たくさん が」）。「たくさん」不接助词，直接修饰后面的「あります」。",
+      "en": "Clue: 「レストランや」 in the stem and 「など」 among the pieces point to the listing pattern 「AやBなど」; 「たくさん」 is a word of quantity that goes before the verb.\nOrder: after 「や」 comes the second noun 「きっさてん」, then 「など」; the particle 「が」 follows 「など」, and 「たくさん」 sits right before 「あります」: きっさてん → など → が → たくさん. The ★ is 「たくさん」.\nTrap: putting 「たくさん」 before 「が」 (「など たくさん が」). 「たくさん」 takes no particle here; it goes straight before 「あります」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n5-m3-113",
+    "type": "narabe",
+    "refs": [
+      "lesson07#1"
+    ],
+    "difficulty": 2,
+    "stem": "たんじょうびに [★] [_] [_] [_] 毎日 つかって います。",
+    "options": [
+      "もらった",
+      "を",
+      "父に",
+      "とけい"
+    ],
+    "okj": [
+      null,
+      null,
+      null,
+      "時計"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "たんじょうびに 父に もらった とけいを 毎日 つかって います。",
+    "kj": "誕生日に父にもらった時計を毎日使っています。",
+    "tr": {
+      "zh": "生日时爸爸送我的手表，我每天都在用。",
+      "en": "I use the watch my father gave me for my birthday every day."
+    },
+    "why": {
+      "zh": "线索：选项里有简体过去式「もらった」和名词「とけい」，「た形」可以直接修饰名词；后面的「つかって います」需要宾语「〜を」。\n怎么排：「父に もらった」（从爸爸那里得到的）整体修饰「とけい」，放在它前面；「を」紧跟「とけい」，接「つかって います」。顺序：父に → もらった → とけい → を，★ 是「父に」。\n容易错：把「とけい」放在「もらった」前面。修饰名词的句子总在名词前面：「父に もらった とけい」。",
+      "en": "Clue: the pieces include the plain past 「もらった」 and the noun 「とけい」; a た-form can describe a noun directly, and 「つかって います」 needs an object with 「を」.\nOrder: 「父に もらった」 (got from my father) describes 「とけい」 and goes before it; 「を」 follows 「とけい」, before 「つかって います」: 父に → もらった → とけい → を. The ★ is 「父に」.\nTrap: Putting 「とけい」 before 「もらった」. A clause describing a noun always comes before the noun: 「父に もらった とけい」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

@@ -1,0 +1,416 @@
+[
+ {
+  "id": "n1-m3-ck-301",
+  "type": "gaiyou",
+  "scene": "テレビで、和菓子屋の主人が話しています。",
+  "lines": [
+   [
+    "M",
+    "うちでは、桜の菓子を二月の終わりから並べます。まだこんなに寒いのに、とおっしゃるお客様もいらっしゃいますね。でも、和菓子というのは、昔から、季節をひと足先に味わうものなんです。桜が実際に咲いて、毎日のように花見の様子がテレビに映るころには、みなさん、もう桜は見飽きていらっしゃる。そこへ桜の菓子をお出ししても、心は動かないでしょう。ですから、満開のころにはもう桜の菓子はやめて、若葉の色のものに替えてしまいます。売れるうちにやめるのはもったいない、と若い職人には言われますけれどね。まだ来ていない季節を、菓子で先に感じていただく。それがこの商売の面白さだと思っているんです。"
+   ]
+  ],
+  "question": "主人は、季節の菓子についてどう考えていますか。",
+  "spokenOptions": true,
+  "options": [
+   "その季節が来てから出すべきだ",
+   "季節よりも少し早めに出すのがよい",
+   "売れるあいだは長く出し続けるのがよい",
+   "季節にこだわらず、客の好みで決めるべきだ"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "电视上，一位和果子店的老板在讲话。",
+    "question": "老板对季节性的点心是怎么想的？",
+    "lines": [
+     "我们店从二月底就开始摆樱花点心。也有客人说，天还这么冷呢。可是和果子自古以来就是提前一步品味季节的东西。等樱花真的开了，电视上几乎天天播赏花的情景时，大家早就看腻樱花了。这时候再端出樱花点心，也打动不了人心吧。所以到了满开的时候，我们就停掉樱花点心，换成嫩叶颜色的。年轻的师傅说，还卖得动就停掉太可惜了。让客人借点心先感受还没到来的季节，我觉得这正是这门生意的乐趣所在。"
+    ],
+    "options": [
+     "应该等那个季节到了再推出",
+     "比季节稍早一点推出为好",
+     "卖得动的时候最好一直卖下去",
+     "不必拘泥季节，应该按客人喜好决定"
+    ]
+   },
+   "en": {
+    "scene": "On television, the owner of a Japanese confectionery shop is speaking.",
+    "question": "What does the owner think about seasonal sweets?",
+    "lines": [
+     "We put out our cherry-blossom sweets from the end of February. Some customers say, 'But it's still so cold.' But Japanese sweets have always been a way to taste the season a step ahead. By the time the cherries are actually in bloom and blossom-viewing is on TV almost every day, everyone is already tired of cherry blossoms. Serve cherry-blossom sweets then and nobody is moved. So by full bloom we stop the cherry-blossom sweets and switch to ones the colour of young leaves. The young confectioners tell me it's a waste to stop while they're still selling. Letting people feel a season that hasn't come yet, through a sweet — I think that's what makes this trade interesting."
+    ],
+    "options": [
+     "They should come out once the season arrives",
+     "It's best to put them out a little ahead of the season",
+     "It's best to keep selling them as long as they sell",
+     "Forget the season and go by customers' tastes"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：老板说：「和菓子というのは、昔から、季節をひと足先に味わうものなんです。」最后说：「まだ来ていない季節を、菓子で先に感じていただく。」\n推理：他二月底就卖樱花点心，到满开时反而停掉，换成下一个季节的颜色。他的态度是季节点心要比季节早一步。\n容易错：「売れるうちにやめるのはもったいない」是年轻师傅的意见，不是他的；客人说「まだ寒い」也只是引子。",
+   "en": "Evidence: The owner says: 「和菓子というのは、昔から、季節をひと足先に味わうものなんです。」 and finally: 「まだ来ていない季節を、菓子で先に感じていただく。」\nReasoning: He sells cherry-blossom sweets from late February and stops them at full bloom, switching to the next season's colours. His view is that seasonal sweets should run a step ahead of the season.\nTrap: 「売れるうちにやめるのはもったいない」 is the young confectioners' opinion, not his; the customers' 'it's still cold' is just a lead-in."
+  },
+  "wrong": [
+   {
+    "zh": "相反：他说等季节到了大家已经「見飽きて」。",
+    "en": "The opposite: by then people are tired of it, he says."
+   },
+   null,
+   {
+    "zh": "这是年轻师傅的意见，他满开时就停掉了。",
+    "en": "That's the young confectioners' view; he stops at full bloom."
+   },
+   {
+    "zh": "他没说按客人喜好，客人觉得早他也照样摆。",
+    "en": "He doesn't follow tastes; he sells early even when customers find it odd."
+   }
+  ],
+  "traps": [
+   "attitude-combo",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-302",
+  "type": "gaiyou",
+  "scene": "会社で、男の人と女の人が、会議の記録について話しています。",
+  "lines": [
+   [
+    "M",
+    "来月から、会議の記録はAIが作ってくれるんだってね。"
+   ],
+   [
+    "F",
+    "助かるわね。記録を取りながら話し合うのは、無理があったもの。"
+   ],
+   [
+    "M",
+    "発言を全部文字にして、要点のまとめまで出してくれるらしいよ。"
+   ],
+   [
+    "F",
+    "ただね、先に使った部署の話だと、まとめは声の大きい人の意見ばかり拾うんですって。決まったことと消えた案の区別も、あいまいらしいの。"
+   ],
+   [
+    "M",
+    "じゃあ、結局、人が書いたほうが確実か。"
+   ],
+   [
+    "F",
+    "そこまでしなくても。文字に起こすのは任せちゃえばいいのよ。ただ、何が決まって、誰が何をやるのか、そこだけは会議の最後に、みんなで声に出して確かめる。"
+   ]
+  ],
+  "question": "女の人は、会議の記録をAIで作ることについてどう考えていますか。",
+  "spokenOptions": true,
+  "options": [
+   "AIは誤りが多いので、人が書き続けるべきだ",
+   "AIの記録があれば、最後の確認は不要になる",
+   "AIのまとめは偏るので、AIに任せるべきではない",
+   "書き起こしはAIにさせ、決定事項は人が確かめる"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "公司里，男人和女人在谈会议记录的事。",
+    "question": "女人对用AI做会议记录是怎么想的？",
+    "lines": [
+     "听说下个月开始，会议记录由AI来做了。",
+     "真是帮大忙了。一边做记录一边讨论，本来就勉强。",
+     "听说它能把发言全部转成文字，连要点总结都能出。",
+     "不过，听先用过的部门说，总结光挑嗓门大的人的意见。定下来的事和被否掉的方案，也分得不清楚。",
+     "那到头来还是由人来写更可靠吧。",
+     "倒也不必那样。转成文字的事交给它就行。只是定了什么、谁做什么，这一点在会议最后大家出声确认一遍。"
+    ],
+    "options": [
+     "AI错误多，应该继续由人来写",
+     "有了AI记录，最后的确认就不需要了",
+     "AI的总结有偏向，不应该交给AI",
+     "让AI把发言记成文字，决定事项由人确认"
+    ]
+   },
+   "en": {
+    "scene": "At a company, a man and a woman are talking about meeting minutes.",
+    "question": "What does the woman think about having AI produce meeting minutes?",
+    "lines": [
+     "Apparently from next month the AI will write up the meeting minutes.",
+     "That's a relief. Taking notes while joining the discussion was asking too much.",
+     "It transcribes everything people say, and even gives you a summary of the main points.",
+     "Thing is, the department that tried it first says the summary only picks up the loudest people's opinions. And it doesn't clearly separate what was decided from ideas that were dropped.",
+     "So in the end it's safer for a person to write them.",
+     "No need to go that far. Leave the transcribing to it. Just at the end of the meeting, everyone says out loud what's been decided and who's doing what."
+    ],
+    "options": [
+     "AI makes many errors, so people should keep writing them",
+     "With AI minutes, the final check becomes unnecessary",
+     "AI summaries are biased, so the job shouldn't be left to AI",
+     "Have the AI write down what is said, and have people confirm the decisions"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「文字に起こすのは任せちゃえばいいのよ。」又说：「何が決まって、誰が何をやるのか、そこだけは会議の最後に、みんなで声に出して確かめる。」\n推理：她先欢迎AI，又指出总结有偏向、决定和被否掉的方案分不清。男的据此说还是人写好，她说「そこまでしなくても」否定了。她的态度是：转文字交给AI，决定事项由人来确认。\n容易错：她提到的缺点不等于她反对使用；「人が書くべき」是男的的话。",
+   "en": "Evidence: The woman says: 「文字に起こすのは任せちゃえばいいのよ。」 and 「何が決まって、誰が何をやるのか、そこだけは会議の最後に、みんなで声に出して確かめる。」\nReasoning: She welcomes the AI, then notes that its summaries are biased and blur decisions with dropped ideas. When the man concludes people should write them, she rejects that with 「そこまでしなくても」. Her stance: let the AI transcribe, and have people confirm the decisions.\nTrap: the drawbacks she mentions don't mean she opposes it; 'people should write them' is the man's line."
+  },
+  "wrong": [
+   {
+    "zh": "这是男的的想法，她说「そこまでしなくても」。",
+    "en": "That's the man's idea; she says there's no need to go that far."
+   },
+   {
+    "zh": "相反：她主张最后要大家确认。",
+    "en": "The opposite: she wants a final check by everyone."
+   },
+   {
+    "zh": "她指出总结有偏向，但仍主张用AI转文字。",
+    "en": "She notes the bias but still wants the AI to transcribe."
+   },
+   null
+  ],
+  "traps": [
+   "attitude-combo",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-303",
+  "type": "gaiyou",
+  "scene": "講演会で、プロ野球の審判をしていた男の人が話しています。",
+  "lines": [
+   [
+    "M",
+    "審判を三十年やりましたが、褒められた記憶はほとんどありません。翌日の新聞に名前が出るのは、たいてい判定にけちがついたときです。若いころは、それが悔しくてね。際どい球ほど、派手な身振りで判定したものです。ある日、先輩に言われました。お前の仕事は目立つことじゃない、試合が終わって、観客が審判のことを一度も思い出さなかったら、それが一番いい試合なんだ、と。今は機械で判定を確かめることもできるようになりましたが、それでも、選手が納得して次のプレーに移れるかどうかは、その場に立っている人間にかかっています。審判というのは、試合の主役の邪魔をしないためにいる。今は、そう思っています。"
+   ]
+  ],
+  "question": "男の人は何について話していますか。",
+  "spokenOptions": true,
+  "options": [
+   "審判として心がけるべきこと",
+   "審判が判定を誤る理由",
+   "判定に機械を使うことの是非",
+   "審判と新聞記者の関係"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "讲座上，一位当过职业棒球裁判的男人在讲话。",
+    "question": "男人在讲什么？",
+    "lines": [
+     "我当了三十年裁判，几乎不记得被人夸过。第二天名字上报纸，多半是判罚被人挑毛病的时候。年轻时我对此很不甘心。越是难判的球，我越是用夸张的动作来判。有一天，前辈对我说：你的工作不是出风头。比赛结束后，观众一次都没想起裁判，那就是最好的比赛。现在也可以用机器来核实判罚了，但即便如此，选手能不能心服口服地进入下一个动作，还是要看站在场上的那个人。裁判的存在，是为了不妨碍比赛的主角。现在我是这么想的。"
+    ],
+    "options": [
+     "当裁判应该注意的事",
+     "裁判误判的原因",
+     "判罚使用机器的利弊",
+     "裁判和报社记者的关系"
+    ]
+   },
+   "en": {
+    "scene": "At a lecture, a man who used to be a professional baseball umpire is speaking.",
+    "question": "What is the man talking about?",
+    "lines": [
+     "I umpired for thirty years, and I hardly remember ever being praised. When my name was in the next day's paper, it was usually because someone found fault with a call. When I was young, that galled me. The closer the pitch, the bigger my gesture. One day a senior umpire told me: your job isn't to stand out; if the game ends and the crowd never once thought about the umpire, that was the best game. Now calls can be checked by machine, but even so, whether players accept a call and move on to the next play depends on the person standing there. An umpire is there so as not to get in the way of the game's real stars. That's what I think now."
+    ],
+    "options": [
+     "What an umpire should keep in mind",
+     "Why umpires make wrong calls",
+     "The pros and cons of using machines for calls",
+     "Umpires' relationship with newspaper reporters"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：前辈的话：「お前の仕事は目立つことじゃない」；最后他说：「審判というのは、試合の主役の邪魔をしないためにいる。」\n推理：他从年轻时想出风头讲起，经前辈点拨，得出裁判不该显眼、要让选手心服、不妨碍主角的结论。整段讲的是当裁判应有的态度。\n容易错：报纸、机器都只是谈话中的细节；他没讲误判的原因。",
+   "en": "Evidence: His senior's words: 「お前の仕事は目立つことじゃない」; and his conclusion: 「審判というのは、試合の主役の邪魔をしないためにいる。」\nReasoning: He starts from wanting to stand out when young and, after his senior's advice, arrives at the view that an umpire should be unnoticed, make calls players accept and not get in the way of the stars. The whole talk is about the right attitude for an umpire.\nTrap: the newspapers and the machines are passing details; he doesn't explain why umpires err."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "他提到判罚被挑毛病，但没讲误判的原因。",
+    "en": "He mentions criticised calls but not why errors happen."
+   },
+   {
+    "zh": "机器只是顺带一提，主旨不是利弊。",
+    "en": "Machines are mentioned in passing; their pros and cons aren't the topic."
+   },
+   {
+    "zh": "报纸只是开头的细节。",
+    "en": "The newspapers are only an opening detail."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-304",
+  "type": "gaiyou",
+  "scene": "大学の授業で、先生が話しています。",
+  "lines": [
+   [
+    "M",
+    "日本人は謝りすぎだ、とよく言われます。電車が一分遅れただけで、車内に「申し訳ございません」と放送が流れる。留学生には、これが不思議に聞こえるようです。悪いのは機械の故障であって、運転士ではないだろう、と。ただ、こうした「すみません」の多くは、自分の非を認めるために言っているわけではありません。ご迷惑をかけたかもしれない、その気持ちは分かっています、と相手に伝えて、関係にひびが入るのを先回りして防いでいる。いわば、人と人との間の潤滑油のようなものです。ですから、謝った人が必ずしも責任を感じているとは限らない。逆に言えば、謝罪の言葉を聞いて、相手が罪を認めたと受け取るのは、早とちりかもしれないわけです。"
+   ]
+  ],
+  "question": "先生は何について話していますか。",
+  "spokenOptions": true,
+  "options": [
+   "電車が遅れたときの放送",
+   "謝罪と責任のとり方",
+   "「すみません」の働き",
+   "留学生が日本で戸惑うこと"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "大学的课上，老师在讲话。",
+    "question": "老师在讲什么？",
+    "lines": [
+     "常有人说日本人道歉道得太多。电车只晚了一分钟，车厢里就广播“非常抱歉”。留学生听来似乎觉得很奇怪：错的是机器故障，又不是司机。不过，这类“すみません”大多并不是为了承认自己的过错而说的。而是告诉对方：可能给您添麻烦了，您的心情我明白，以此抢先防止关系出现裂痕。可以说是人与人之间的润滑油。所以，道歉的人未必觉得自己有责任。反过来说，听到道歉的话，就认为对方认罪了，或许是想当然了。"
+    ],
+    "options": [
+     "电车晚点时的广播",
+     "道歉和承担责任的方式",
+     "“すみません”的作用",
+     "留学生在日本感到困惑的事"
+    ]
+   },
+   "en": {
+    "scene": "In a university class, the teacher is speaking.",
+    "question": "What is the teacher talking about?",
+    "lines": [
+     "People often say the Japanese apologise too much. A train is one minute late and an announcement says, 'We are terribly sorry.' International students seem to find this strange: surely the fault lies with a mechanical problem, not the driver. But most of these sumimasen aren't said to admit one's own fault. They tell the other person, 'I may have inconvenienced you, and I understand how you feel,' and so head off any crack in the relationship before it appears. They're a kind of lubricant between people. So someone who apologises doesn't necessarily feel responsible. Put the other way, hearing words of apology and taking it that the other person has admitted guilt may be jumping to conclusions."
+    ],
+    "options": [
+     "Announcements when a train is late",
+     "How to apologise and take responsibility",
+     "The role of sumimasen",
+     "What confuses international students in Japan"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：老师说：「こうした「すみません」の多くは、自分の非を認めるために言っているわけではありません。」又说：「いわば、人と人との間の潤滑油のようなものです。」\n推理：电车广播、留学生的疑问只是引子；主体是说明“すみません”不是认错，而是预防关系出现裂痕，所以听到道歉不等于对方认罪。讲的是这句话的作用。\n容易错：电车广播和留学生的疑问是细节；他恰恰说道歉和责任未必相关。",
+   "en": "Evidence: The teacher says: 「こうした「すみません」の多くは、自分の非を認めるために言っているわけではありません。」 and 「いわば、人と人との間の潤滑油のようなものです。」\nReasoning: The train announcement and the students' puzzlement are only a lead-in; the core explains that sumimasen is not an admission of fault but a way of protecting the relationship, so an apology doesn't mean guilt. The topic is what the word does.\nTrap: the train announcement and the students' puzzlement are details; he actually says apology and responsibility don't necessarily go together."
+  },
+  "wrong": [
+   {
+    "zh": "电车广播只是开头举的一个例子，不是主题。",
+    "en": "The train announcement is just an opening example, not the topic."
+   },
+   {
+    "zh": "他说道歉的人「必ずしも責任を感じているとは限らない」，没讲怎么承担责任。",
+    "en": "He says apologisers don't necessarily feel responsible; nothing on how to take responsibility."
+   },
+   null,
+   {
+    "zh": "留学生的疑问只是引子。",
+    "en": "The students' puzzlement is only a lead-in."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-305",
+  "type": "gaiyou",
+  "scene": "家で、妻と夫が、家の固定電話について話しています。",
+  "lines": [
+   [
+    "F",
+    "うちの固定電話、もう解約しない？　かかってくるのは、セールスの電話ばっかりじゃない。"
+   ],
+   [
+    "M",
+    "確かに、僕らはもう携帯しか使ってないし、基本料金ももったいないとは思うよ。"
+   ],
+   [
+    "F",
+    "でしょう。"
+   ],
+   [
+    "M",
+    "ただ、田舎の母さんが、いまだにこっちにかけてくるんだよ。携帯の番号は長くて覚えられないって。それに、この番号しか知らない昔の知り合いもいるしね。"
+   ],
+   [
+    "F",
+    "だったら、お義母さんの電話に、あなたの携帯を登録してあげればいいじゃない。"
+   ],
+   [
+    "M",
+    "それはそうなんだけど、母さん、新しいことを覚えるのが本当に苦手だからなあ。正月に帰ったとき、ゆっくり教えてみるよ。それで使えるようになったら、そのときにまた考えよう。"
+   ]
+  ],
+  "question": "夫は、固定電話についてどう考えていますか。",
+  "spokenOptions": true,
+  "options": [
+   "使っていないので、すぐに解約したほうがいい",
+   "今のところは、まだ解約するわけにいかない",
+   "携帯より便利なので、ずっと残しておきたい",
+   "母親に任せて、母親に決めてもらいたい"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "家里，妻子和丈夫在谈家里的固定电话。",
+    "question": "丈夫对固定电话是怎么想的？",
+    "lines": [
+     "家里的固定电话，干脆停了吧？打来的全是推销电话。",
+     "确实，我们俩已经只用手机了，月租我也觉得挺浪费的。",
+     "对吧。",
+     "不过，乡下的妈到现在还往这儿打。她说手机号太长记不住。而且也有只知道这个号码的老熟人。",
+     "那就在婆婆的电话里把你的手机号存上不就行了。",
+     "话是这么说，可我妈真的很不擅长学新东西啊。过年回去的时候，我慢慢教教她。等她会用了，到时候再考虑吧。"
+    ],
+    "options": [
+     "反正不用，最好马上停掉",
+     "目前还不能停掉",
+     "比手机方便，想一直留着",
+     "想交给母亲，让她来决定"
+    ]
+   },
+   "en": {
+    "scene": "At home, a wife and her husband are talking about their landline.",
+    "question": "What does the husband think about the landline?",
+    "lines": [
+     "Shall we just cancel the landline? All we get on it is sales calls.",
+     "It's true we only use our mobiles now, and I do think the monthly charge is a waste.",
+     "Exactly.",
+     "But my mum back home still calls us on it. She says my mobile number is too long to remember. And there are old acquaintances who only know this number.",
+     "Then just save your mobile number in her phone.",
+     "That's true, but Mum's really bad at learning new things. When I go home at New Year, I'll take my time teaching her. If she can manage it, we'll think about it again then."
+    ],
+    "options": [
+     "It's not used, so it should be cancelled at once",
+     "For now, they can't cancel it yet",
+     "It's handier than a mobile, so he wants to keep it for good",
+     "He wants to leave the decision to his mother"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：丈夫说：「正月に帰ったとき、ゆっくり教えてみるよ。それで使えるようになったら、そのときにまた考えよう。」\n推理：他承认月租「もったいない」，但母亲只打座机、老熟人只知道这个号码，所以现在还停不了；要等母亲学会用手机再说。态度是：想停，但目前还不行。\n容易错：他也觉得浪费，不等于赞成马上停；他没说座机比手机方便。",
+   "en": "Evidence: The husband says: 「正月に帰ったとき、ゆっくり教えてみるよ。それで使えるようになったら、そのときにまた考えよう。」\nReasoning: He agrees the charge is 「もったいない」, but his mother only calls the landline and old acquaintances only know that number, so it can't go yet; they'll reconsider once she can use his mobile number. His stance: he'd like to cancel, but not yet.\nTrap: agreeing it's wasteful doesn't mean cancelling now; he never says the landline is handier."
+  },
+  "wrong": [
+   {
+    "zh": "这是妻子的意见；他要等过年教会母亲再考虑。",
+    "en": "That's his wife's view; he wants to wait until New Year."
+   },
+   null,
+   {
+    "zh": "他觉得月租「もったいない」，没说想一直留着。",
+    "en": "He finds the charge wasteful; he doesn't want it forever."
+   },
+   {
+    "zh": "他打算教母亲，之后由他们自己再考虑，不是让母亲决定。",
+    "en": "He'll teach his mother, then they'll decide; it's not her decision."
+   }
+  ],
+  "traps": [
+   "attitude-combo"
+  ]
+ }
+]

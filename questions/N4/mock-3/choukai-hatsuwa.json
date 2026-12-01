@@ -1,0 +1,301 @@
+[
+ {
+  "id": "n4-m3-ck-401",
+  "type": "hatsuwa",
+  "scene": "山田さんへの 電話に 出ましたが、山田さんは 今 会社に いません。",
+  "question": "何と 言いますか。",
+  "lines": [],
+  "respond": "F",
+  "spokenOptions": true,
+  "picture": {
+   "desc": "An office. A woman sits at her desk holding a telephone receiver to her ear and looks at the empty desk and chair next to hers.",
+   "arrow": "the woman holding the telephone"
+  },
+  "options": [
+   "山田さんは いらっしゃいますか。",
+   "山田は 今 出かけて おります。",
+   "山田さんに かわって いただけますか。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "接了找山田的电话，可山田现在不在公司。",
+    "question": "怎么说？",
+    "lines": [],
+    "options": [
+     "山田先生在吗？",
+     "山田现在外出了。",
+     "能请山田先生接电话吗？"
+    ]
+   },
+   "en": {
+    "scene": "You answer a call for Mr Yamada, but he isn't in the office now.",
+    "question": "What do you say?",
+    "lines": [],
+    "options": [
+     "Is Mr Yamada there?",
+     "Yamada is out at the moment.",
+     "Could you put Mr Yamada on, please?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：场景是「山田さんは 今 会社に いません」，接电话的是箭头指的女的。\n推理：接电话的一方告诉对方本公司的人不在，用谦让语「おります」，而且对外不加「さん」，说「山田は……出かけて おります」（＝出かけて います，外出了）。\n容易错：立场反了——另外两句都是打电话找人的一方说的话。",
+   "en": "Evidence: The scene: 「山田さんは 今 会社に いません」. The speaker is the woman who answered, as the arrow shows.\nReasoning: The person who answers tells the caller a colleague is out, using humble 「おります」 and dropping 「さん」 for her own colleague: 「山田は……出かけて おります」 (= 出かけて います, he has gone out).\nTrap: wrong side — the other two are what the caller says when asking for someone."
+  },
+  "wrong": [
+   {
+    "zh": "「いらっしゃいますか」是打电话的人问对方公司有没有某人，接电话的你不会这么说。",
+    "en": "「いらっしゃいますか」 is the caller asking whether someone is there — not what the person answering says."
+   },
+   null,
+   {
+    "zh": "「かわって いただけますか」是打电话的人请求换人接，立场反了。",
+    "en": "「かわって いただけますか」 is the caller asking to be put through — the roles are reversed."
+   }
+  ],
+  "traps": [
+   "perspective"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-402",
+  "type": "hatsuwa",
+  "scene": "きのう 買った くつが 小さかったので、大きいのと とりかえて ほしいです。",
+  "question": "何と 言いますか。",
+  "lines": [],
+  "respond": "F",
+  "spokenOptions": true,
+  "picture": {
+   "desc": "A shoe shop. A woman stands at the counter holding out an open shoebox with a pair of shoes inside toward a male shop clerk behind the counter.",
+   "arrow": "the woman holding the shoebox"
+  },
+  "options": [
+   "これ、とりかえましょうか。",
+   "これ、とりかえて あげます。",
+   "これ、とりかえて もらえますか。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "昨天买的鞋小了，想换成大一点的。",
+    "question": "怎么说？",
+    "lines": [],
+    "options": [
+     "这个，我给您换吧？",
+     "这个，我帮你换。",
+     "这个，能帮我换一下吗？"
+    ]
+   },
+   "en": {
+    "scene": "The shoes you bought yesterday are too small. You want to exchange them for a bigger pair.",
+    "question": "What do you say?",
+    "lines": [],
+    "options": [
+     "Shall I exchange these?",
+     "I'll exchange these for you.",
+     "Could you exchange these?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：场景是「大きいのと とりかえて ほしいです」，说话的是箭头指的客人。\n推理：想请店员帮自己做事，用「〜て もらえますか」请求。\n容易错：「〜ましょうか」「〜て あげます」是自己为别人做事的说法，是店员的立场。",
+   "en": "Evidence: The scene: 「大きいのと とりかえて ほしいです」. The speaker is the customer, as the arrow shows.\nReasoning: To ask the clerk to do something for you, use 「〜て もらえますか」.\nTrap: 「〜ましょうか」 and 「〜て あげます」 offer to do something for someone else — the clerk's side."
+  },
+  "wrong": [
+   {
+    "zh": "「とりかえましょうか」是提出要替对方换，是店员对客人说的话。",
+    "en": "「とりかえましょうか」 offers to exchange them for someone — the clerk's line to a customer."
+   },
+   {
+    "zh": "「〜て あげます」是自己为对方做，换鞋的是店员，立场反了。",
+    "en": "「〜て あげます」 means doing it for the other person — it's the clerk who exchanges them."
+   },
+   null
+  ],
+  "traps": [
+   "perspective",
+   "intent"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-403",
+  "type": "hatsuwa",
+  "scene": "会社の 先ぱいが 昼ごはんを ごちそうして くれました。店を 出る ときに 言います。",
+  "question": "何と 言いますか。",
+  "lines": [],
+  "respond": "M",
+  "spokenOptions": true,
+  "picture": {
+   "desc": "Outside the door of a small restaurant. A young man and an older woman have just stepped out together; the young man bows slightly toward the woman.",
+   "arrow": "the young man bowing"
+  },
+  "options": [
+   "ごちそうさまでした。",
+   "いただきます。",
+   "どういたしまして。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "公司的前辈请你吃了午饭。走出店的时候说。",
+    "question": "怎么说？",
+    "lines": [],
+    "options": [
+     "谢谢您的款待。",
+     "我开动了。",
+     "不客气。"
+    ]
+   },
+   "en": {
+    "scene": "A senior colleague treated you to lunch. As you leave the restaurant, you say:",
+    "question": "What do you say?",
+    "lines": [],
+    "options": [
+     "Thank you for the meal.",
+     "Let's eat.",
+     "You're welcome."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：场景是「先ぱいが 昼ごはんを ごちそうして くれました。店を 出る ときに 言います。」\n推理：吃完、被请客之后道谢，说「ごちそうさまでした」。\n容易错：时机不对——「いただきます」是吃之前说的；「どういたしまして」是请客的人回应道谢时说的。",
+   "en": "Evidence: The scene: 「先ぱいが 昼ごはんを ごちそうして くれました。店を 出る ときに 言います。」\nReasoning: After the meal, thanking the person who paid, you say 「ごちそうさまでした」.\nTrap: wrong timing — 「いただきます」 is said before eating; 「どういたしまして」 is the treater's reply to thanks."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「いただきます」是开始吃之前说的，现在已经吃完要走了。",
+    "en": "「いただきます」 is said before eating — you've finished and are leaving."
+   },
+   {
+    "zh": "「どういたしまして」是别人向你道谢时的回答，这里该道谢的是你。",
+    "en": "「どういたしまして」 answers someone's thanks — here you're the one who should thank."
+   }
+  ],
+  "traps": [
+   "timing",
+   "perspective"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-404",
+  "type": "hatsuwa",
+  "scene": "前を 歩いて いる 人が ハンカチを おとしました。",
+  "question": "何と 言いますか。",
+  "lines": [],
+  "respond": "F",
+  "spokenOptions": true,
+  "picture": {
+   "desc": "Inside a station hallway. A man in a suit walks away; a handkerchief lies on the floor just behind him. A woman a few steps behind him points at the handkerchief and calls to him.",
+   "arrow": "the woman pointing at the handkerchief"
+  },
+  "options": [
+   "あの、ハンカチ、おとしましたよ。",
+   "あ、ハンカチを おとして しまいました。",
+   "ハンカチを ひろって ください。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "走在前面的人掉了手帕。",
+    "question": "怎么说？",
+    "lines": [],
+    "options": [
+     "那个，您的手帕掉了。",
+     "啊，我把手帕弄掉了。",
+     "请把手帕捡起来。"
+    ]
+   },
+   "en": {
+    "scene": "The person walking in front of you drops a handkerchief.",
+    "question": "What do you say?",
+    "lines": [],
+    "options": [
+     "Excuse me, you dropped your handkerchief.",
+     "Oh, I've dropped my handkerchief.",
+     "Please pick up the handkerchief."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：场景是「前を 歩いて いる 人が ハンカチを おとしました」。\n推理：提醒别人东西掉了，说「〜、おとしましたよ」，「よ」告诉对方他不知道的事。\n容易错：「おとして しまいました」是自己掉了东西；让对方捡起来是请求，不是提醒。",
+   "en": "Evidence: The scene: 「前を 歩いて いる 人が ハンカチを おとしました」.\nReasoning: To tell someone they've dropped something, say 「〜、おとしましたよ」; 「よ」 tells him something he doesn't know.\nTrap: 「おとして しまいました」 is about dropping your own thing; asking him to pick it up is a request, not a heads-up."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「おとして しまいました」说的是自己掉了东西，掉手帕的是前面的人。",
+    "en": "「おとして しまいました」 says you dropped it — it was the man ahead who did."
+   },
+   {
+    "zh": "突然让对方捡起来很不自然；应该先告诉他东西掉了。",
+    "en": "Ordering him to pick it up is odd — you should first tell him he dropped it."
+   }
+  ],
+  "traps": [
+   "perspective",
+   "intent"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-405",
+  "type": "hatsuwa",
+  "scene": "友だちが しゅくだいの わからない ところを 教えて くれました。おれいを 言います。",
+  "question": "何と 言いますか。",
+  "lines": [],
+  "respond": "M",
+  "spokenOptions": true,
+  "picture": {
+   "desc": "Two students sit side by side at a desk with a notebook open between them. The girl holds a pen and has just finished explaining; the boy smiles at her.",
+   "arrow": "the boy smiling"
+  },
+  "options": [
+   "教えて あげて よかった。",
+   "ちょっと 教えて くれる？",
+   "教えて くれて ありがとう。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "朋友教了你作业里不懂的地方。向朋友道谢。",
+    "question": "怎么说？",
+    "lines": [],
+    "options": [
+     "教了你真好。",
+     "能教我一下吗？",
+     "谢谢你教我。"
+    ]
+   },
+   "en": {
+    "scene": "A friend has explained the part of your homework you didn't understand. You thank your friend:",
+    "question": "What do you say?",
+    "lines": [],
+    "options": [
+     "I'm glad I taught you.",
+     "Could you help me a bit?",
+     "Thanks for helping me."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：场景是「友だちが しゅくだいの わからない ところを 教えて くれました。おれいを 言います」。\n推理：对方已经为自己做了事，道谢用「〜て くれて ありがとう」。\n容易错：「教えて あげて」是自己教别人；「教えて くれる？」是请求，已经教完了，时机不对。",
+   "en": "Evidence: The scene: 「友だちが しゅくだいの わからない ところを 教えて くれました。おれいを 言います」.\nReasoning: For something someone has done for you, thank them with 「〜て くれて ありがとう」.\nTrap: 「教えて あげて」 is you teaching someone; 「教えて くれる？」 is a request — wrong timing, it's already done."
+  },
+  "wrong": [
+   {
+    "zh": "「教えて あげて」是自己教别人，教的是朋友，立场反了。",
+    "en": "「教えて あげて」 means you taught — it was your friend who did."
+   },
+   {
+    "zh": "「教えて くれる？」是请求对方教，可朋友已经教完了。",
+    "en": "「教えて くれる？」 asks for help — but your friend has already helped."
+   },
+   null
+  ],
+  "traps": [
+   "perspective",
+   "timing"
+  ]
+ }
+]

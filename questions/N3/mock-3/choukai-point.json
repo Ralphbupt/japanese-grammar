@@ -1,0 +1,668 @@
+[
+  {
+    "id": "n3-m3-ck-201",
+    "type": "point",
+    "scene": "会社で、男の人と女の人が話しています。",
+    "question": "女の人はどうして昼休みに会社の外に出るようにしていますか。",
+    "lines": [
+      [
+        "M",
+        "中山さん、最近、お昼はいつも外ですね。おいしい店でも見つけたんですか。"
+      ],
+      [
+        "F",
+        "ううん、コンビニでおにぎりを買って、公園で食べてるだけ。"
+      ],
+      [
+        "M",
+        "へえ。運動のために歩いてるとか？"
+      ],
+      [
+        "F",
+        "公園まで三分だから、運動にはならないよ。前はね、ここで食べながらメールを見たりしてたんだけど、午後になると目が痛くなっちゃって。"
+      ],
+      [
+        "M",
+        "ああ、一日中パソコンですからね。"
+      ],
+      [
+        "F",
+        "そう。外で木とか空とか、遠くのものを見てると、それだけで楽になるの。ついでに銀行に寄れたりもするけど、それはおまけかな。"
+      ],
+      [
+        "M",
+        "ぼくもやってみようかな。"
+      ]
+    ],
+    "options": [
+      "おいしい店を見つけたから",
+      "体を動かしたいから",
+      "銀行に用事があるから",
+      "目を休ませたいから"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "在公司，一个男人和一个女人在说话。",
+        "question": "女人为什么午休时总是到公司外面去？",
+        "lines": [
+          "中山，最近午饭你总在外面吃啊。是找到什么好吃的店了吗？",
+          "没有，就是在便利店买个饭团，在公园吃而已。",
+          "哦。是为了运动走走？",
+          "到公园才三分钟，算不上运动。以前啊，我在这儿边吃边看邮件什么的，可一到下午眼睛就疼。",
+          "啊，一整天都对着电脑嘛。",
+          "对。在外面看看树啊天空啊，看看远处的东西，光这样就舒服多了。顺便还能去趟银行，不过那只是附带的。",
+          "我也试试吧。"
+        ],
+        "options": [
+          "因为找到了好吃的店",
+          "因为想活动身体",
+          "因为在银行有事",
+          "因为想让眼睛休息"
+        ]
+      },
+      "en": {
+        "scene": "At a company, a man and a woman are talking.",
+        "question": "Why does the woman make a point of going outside the office at lunchtime?",
+        "lines": [
+          "Ms Nakayama, you always go out for lunch these days. Have you found a good restaurant?",
+          "No, I just buy rice balls at the convenience store and eat them in the park.",
+          "Huh. Are you walking for the exercise?",
+          "The park's three minutes away, so it's no exercise. Before, I used to eat here while checking my email, but by the afternoon my eyes would hurt.",
+          "Ah, you're on the computer all day.",
+          "Right. Just looking at trees and the sky, things far away, makes them feel better. I can drop by the bank on the way too, but that's just a bonus.",
+          "Maybe I'll try it too."
+        ],
+        "options": [
+          "She found a good restaurant",
+          "She wants to move her body",
+          "She has business at the bank",
+          "She wants to rest her eyes"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「午後になると目が痛くなっちゃって」「外で木とか空とか、遠くのものを見てると、それだけで楽になるの」。\n推理：以前在座位上边吃边看邮件，下午眼睛疼；到外面看远处，眼睛就轻松了，所以出去是为了让眼睛休息。选项没有照搬原话，「楽になる」换成了「休ませる」。\n容易错：男的猜的好店和运动都被否定了；去银行她自己说只是「おまけ」。",
+      "en": "Evidence: The woman says: 「午後になると目が痛くなっちゃって」 and 「外で木とか空とか、遠くのものを見てると、それだけで楽になるの」.\nReasoning: Eating at her desk over email made her eyes hurt by the afternoon; looking at faraway things outside relieves them, so she goes out to rest her eyes. The option rewords 「楽になる」 as 「休ませる」.\nTrap: the man's guesses — a restaurant, exercise — are both denied; the bank she calls just 「おまけ」."
+    },
+    "wrong": [
+      {
+        "zh": "她只是「コンビニでおにぎりを買って」在公园吃，没找到什么店。",
+        "en": "She just buys rice balls 「コンビニで」 and eats in the park — no restaurant."
+      },
+      {
+        "zh": "公园才三分钟，她说「運動にはならない」。",
+        "en": "The park is three minutes away; she says 「運動にはならない」."
+      },
+      {
+        "zh": "顺路去银行只是「おまけ」，不是理由。",
+        "en": "Dropping by the bank is just 「おまけ」, not the reason."
+      },
+      null
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-m3-ck-202",
+    "type": "point",
+    "scene": "女の人が美容院に電話しています。",
+    "question": "女の人はいつ美容院に行きますか。",
+    "lines": [
+      [
+        "M",
+        "はい、ヘアサロン・ミドリでございます。"
+      ],
+      [
+        "F",
+        "あの、土曜日の十時に予約している木村ですが、その日に仕事が入ってしまって。別の日に変えていただけますか。"
+      ],
+      [
+        "M",
+        "木村様ですね。いつごろがよろしいでしょうか。"
+      ],
+      [
+        "F",
+        "来週の水曜日の夕方は空いていますか。"
+      ],
+      [
+        "M",
+        "申し訳ございません。水曜日は、夕方はもういっぱいでして。午前中でしたら、お取りできますが。"
+      ],
+      [
+        "F",
+        "午前中は仕事なので……。木曜日はどうですか。"
+      ],
+      [
+        "M",
+        "木曜日は、店がお休みをいただいております。金曜日でしたら、午後はずっと空いておりますが。"
+      ],
+      [
+        "F",
+        "金曜日なら、午後から休みを取ってあるので大丈夫です。じゃあ、一時でお願いします。"
+      ],
+      [
+        "M",
+        "かしこまりました。お待ちしております。"
+      ]
+    ],
+    "options": [
+      "金曜日の午後",
+      "水曜日の午前",
+      "水曜日の夕方",
+      "木曜日の午後"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "一个女人在给美容院打电话。",
+        "question": "女人什么时候去美容院？",
+        "lines": [
+          "您好，这里是绿美发沙龙。",
+          "那个，我是预约了星期六十点的木村，那天临时有工作。能帮我改到别的日子吗？",
+          "是木村女士啊。您看什么时候合适？",
+          "下星期三傍晚有空吗？",
+          "非常抱歉，星期三傍晚已经约满了。上午的话可以给您安排。",
+          "上午要上班……星期四怎么样？",
+          "星期四店里休息。星期五的话，下午都空着。",
+          "星期五的话，我下午请了假，没问题。那就一点吧。",
+          "好的，恭候您光临。"
+        ],
+        "options": [
+          "星期五下午",
+          "星期三上午",
+          "星期三傍晚",
+          "星期四下午"
+        ]
+      },
+      "en": {
+        "scene": "A woman is phoning a hair salon.",
+        "question": "When will the woman go to the hair salon?",
+        "lines": [
+          "Hello, Hair Salon Midori.",
+          "Um, this is Kimura. I have a booking for ten on Saturday, but I've got work that day now. Could you change it to another day?",
+          "Ms Kimura. When would suit you?",
+          "Do you have anything on Wednesday evening next week?",
+          "I'm very sorry, Wednesday evening is already full. We could fit you in in the morning.",
+          "I work in the mornings... How about Thursday?",
+          "We're closed on Thursdays. On Friday the whole afternoon is free.",
+          "Friday's fine — I've taken the afternoon off. Then one o'clock, please.",
+          "Certainly. We look forward to seeing you."
+        ],
+        "options": [
+          "Friday afternoon",
+          "Wednesday morning",
+          "Wednesday evening",
+          "Thursday afternoon"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「金曜日なら、午後から休みを取ってあるので大丈夫です。じゃあ、一時でお願いします。」\n推理：星期三傍晚「もういっぱい」；店里能排的星期三上午她「仕事なので」去不了；星期四店「お休み」。只有星期五下午双方都可以，「一時」就是下午一点。\n容易错：店员提出的星期三上午只对了一半——店有空，她没空。",
+      "en": "Evidence: The woman says: 「金曜日なら、午後から休みを取ってあるので大丈夫です。じゃあ、一時でお願いします。」\nReasoning: Wednesday evening is 「もういっぱい」; the Wednesday morning the salon offers is no good because she works (「仕事なので」); on Thursday the salon is closed. Only Friday afternoon suits both, and 「一時」 is 1 p.m.\nTrap: Wednesday morning is half right — the salon is free, she isn't."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "星期三上午店里有空，可她上午「仕事なので」去不了。",
+        "en": "The salon is free Wednesday morning, but she works then (「仕事なので」)."
+      },
+      {
+        "zh": "星期三傍晚「もういっぱい」，约不上。",
+        "en": "Wednesday evening is 「もういっぱい」."
+      },
+      {
+        "zh": "星期四店里「お休み」。",
+        "en": "The salon is closed on Thursday (「お休み」)."
+      }
+    ],
+    "traps": [
+      "half-right",
+      "condition-conflict"
+    ]
+  },
+  {
+    "id": "n3-m3-ck-203",
+    "type": "point",
+    "scene": "大学で、男の学生と女の学生が話しています。",
+    "question": "男の学生はどの授業を取ることにしましたか。",
+    "lines": [
+      [
+        "M",
+        "後期の授業、山田先生の経済学にするか、佐藤先生の歴史にするか、まだ決められなくて。"
+      ],
+      [
+        "F",
+        "山田先生のは、毎週レポートがあって大変らしいよ。佐藤先生のは、最後に試験があるだけだって。"
+      ],
+      [
+        "M",
+        "うん、それは聞いた。でも、佐藤先生のは月曜の一時間目なんだよね。ぼく、朝が本当に弱いから。"
+      ],
+      [
+        "F",
+        "山田先生のは何曜日？"
+      ],
+      [
+        "M",
+        "木曜の午後。アルバイトもない日だし、時間はちょうどいいんだけど。"
+      ],
+      [
+        "F",
+        "レポートが嫌なら、佐藤先生のにして、がんばって早く起きるしかないね。"
+      ],
+      [
+        "M",
+        "うーん、半年間、毎週月曜の朝に起きられる自信はないなあ。レポートは書いてるうちに慣れるだろうし、山田先生のにするよ。"
+      ]
+    ],
+    "options": [
+      "試験だけの月曜日の授業",
+      "レポートがある木曜日の授業",
+      "レポートがある月曜日の授業",
+      "試験だけの木曜日の授業"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "在大学，一个男学生和一个女学生在说话。",
+        "question": "男学生决定选哪门课？",
+        "lines": [
+          "下学期的课，是选山田老师的经济学，还是佐藤老师的历史，我还没定下来。",
+          "听说山田老师的课每周都有报告，很辛苦。佐藤老师的课只有最后一次考试。",
+          "嗯，这个我听说了。可是佐藤老师的课是星期一第一节。我早上真的起不来。",
+          "山田老师的课是星期几？",
+          "星期四下午。那天也没有打工，时间正合适。",
+          "不想写报告的话，就只能选佐藤老师的课，努力早起了。",
+          "嗯……整整半年每个星期一早上都能起来，我没那个自信。报告写着写着就习惯了吧，我选山田老师的。"
+        ],
+        "options": [
+          "只有考试的星期一的课",
+          "有报告的星期四的课",
+          "有报告的星期一的课",
+          "只有考试的星期四的课"
+        ]
+      },
+      "en": {
+        "scene": "At a university, a male student and a female student are talking.",
+        "question": "Which class has the male student decided to take?",
+        "lines": [
+          "For next term, I still can't decide between Professor Yamada's economics and Professor Sato's history.",
+          "Yamada's apparently tough — there's a report every week. Sato's just has an exam at the end.",
+          "Yeah, I heard that. But Sato's is first period on Monday. I'm really bad at mornings.",
+          "What day is Yamada's?",
+          "Thursday afternoon. I don't have my part-time job that day, so the time's perfect.",
+          "If you hate reports, you'll just have to take Sato's and make yourself get up early.",
+          "Hmm, I'm not sure I could get up every Monday morning for half a year. I'll get used to the reports as I write them, so I'll take Yamada's."
+        ],
+        "options": [
+          "The Monday class with only an exam",
+          "The Thursday class with reports",
+          "The Monday class with reports",
+          "The Thursday class with only an exam"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男学生最后说：「半年間、毎週月曜の朝に起きられる自信はないなあ。レポートは書いてるうちに慣れるだろうし、山田先生のにするよ。」\n推理：山田老师的课「毎週レポート」，在「木曜の午後」；佐藤老师的课只有考试，在「月曜の一時間目」。他选了山田老师的课，也就是有报告的星期四的课。\n容易错：选项把两门课的特点交叉组合，要把「有报告」和「星期四」都对上。",
+      "en": "Evidence: At the end he says: 「半年間、毎週月曜の朝に起きられる自信はないなあ。レポートは書いてるうちに慣れるだろうし、山田先生のにするよ。」\nReasoning: Yamada's class has 「毎週レポート」 and is on 「木曜の午後」; Sato's has only an exam and is 「月曜の一時間目」. He picks Yamada's — the Thursday class with reports.\nTrap: the options mix the two classes' features; both \"reports\" and \"Thursday\" have to match."
+    },
+    "wrong": [
+      {
+        "zh": "这是佐藤老师的课，他说没自信星期一早上起得来。",
+        "en": "That's Sato's class, and he doubts he can get up on Monday mornings."
+      },
+      null,
+      {
+        "zh": "有报告的是山田老师的课，在星期四，不是星期一。",
+        "en": "The class with reports is Yamada's, on Thursday, not Monday."
+      },
+      {
+        "zh": "只有考试的是佐藤老师的课，在星期一，不是星期四。",
+        "en": "The exam-only class is Sato's, on Monday, not Thursday."
+      }
+    ],
+    "traps": [
+      "other-option-attribute",
+      "half-right"
+    ]
+  },
+  {
+    "id": "n3-m3-ck-204",
+    "type": "point",
+    "scene": "女の人と男の人が、男の人のふるさとについて話しています。",
+    "question": "男の人は、何がさびしかったと言っていますか。",
+    "lines": [
+      [
+        "F",
+        "お正月、久しぶりに田舎に帰ったんでしょう？どうだった？"
+      ],
+      [
+        "M",
+        "うん、五年ぶりだったから、いろいろ変わっててね。駅前に大きなスーパーができて、道もずいぶん広くなってた。"
+      ],
+      [
+        "F",
+        "便利になったんだね。"
+      ],
+      [
+        "M",
+        "まあね。そういうのはどこの町でもあることだから、別に何とも思わなかったけど、子どものころ毎日遊んでた川がね、今はそばに高い壁ができて、水のところまで下りられなくなってたんだ。"
+      ],
+      [
+        "F",
+        "危ないからかな。"
+      ],
+      [
+        "M",
+        "たぶんね。仕方ないとは思うけど、夏になると一日中そこで魚をとってたから、あれはちょっとさびしかったな。"
+      ],
+      [
+        "F",
+        "子どもも少なくなったんじゃない？"
+      ],
+      [
+        "M",
+        "それが、近くに新しい家が増えて、小学校は前より子どもが多いくらいなんだって。"
+      ]
+    ],
+    "options": [
+      "駅前に大きな店ができたこと",
+      "川で遊べなくなったこと",
+      "道が広くなったこと",
+      "子どもが少なくなったこと"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在聊男人的家乡。",
+        "question": "男人说什么让他觉得寂寞？",
+        "lines": [
+          "过年你好久没回老家了吧？怎么样？",
+          "嗯，隔了五年，变化挺大的。车站前开了家大超市，路也宽了很多。",
+          "变方便了啊。",
+          "算是吧。那种事哪个地方都有，我倒没什么感觉。我小时候天天去玩的那条河，现在河边建了高墙，下不到水边了。",
+          "是因为危险吧。",
+          "大概吧。虽然觉得也没办法，可我以前一到夏天就整天在那儿抓鱼，那个还是有点寂寞。",
+          "孩子也变少了吧？",
+          "倒也不是，附近新房子多了，听说小学的孩子比以前还多。"
+        ],
+        "options": [
+          "车站前开了大商店",
+          "不能在河里玩了",
+          "路变宽了",
+          "孩子变少了"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking about the man's hometown.",
+        "question": "What does the man say made him sad?",
+        "lines": [
+          "You went back home for New Year for the first time in ages, didn't you? How was it?",
+          "Yeah, it had been five years, so a lot had changed. There's a big supermarket in front of the station now, and the roads are much wider.",
+          "So it's more convenient.",
+          "I suppose. That sort of thing happens in every town, so it didn't really bother me. But there's a river I played in every day as a kid, and now there's a high wall along it and you can't get down to the water.",
+          "Because it's dangerous, maybe.",
+          "Probably. I know it can't be helped, but I used to spend whole summer days catching fish there, so that made me a bit sad.",
+          "There are fewer children too, I suppose?",
+          "Actually, a lot of new houses have gone up nearby, and apparently the primary school has even more children than before."
+        ],
+        "options": [
+          "A big shop opening by the station",
+          "Not being able to play in the river any more",
+          "The roads becoming wider",
+          "There being fewer children"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「今はそばに高い壁ができて、水のところまで下りられなくなってたんだ」「夏になると一日中そこで魚をとってたから、あれはちょっとさびしかったな」。\n推理：「あれ」指的就是小时候玩的河下不去了；结合「仕方ないとは思うけど」，他觉得寂寞的是这件事。超市和路他说「別に何とも思わなかった」。\n容易错：女的猜孩子变少，男的用「それが」否定了：孩子反而更多。",
+      "en": "Evidence: The man says: 「今はそばに高い壁ができて、水のところまで下りられなくなってたんだ」 and 「夏になると一日中そこで魚をとってたから、あれはちょっとさびしかったな」.\nReasoning: 「あれ」 is the river he played in as a child, now out of reach; with 「仕方ないとは思うけど」, that is what made him sad. The supermarket and roads 「別に何とも思わなかった」.\nTrap: her guess about fewer children — with 「それが」 he says there are actually more."
+    },
+    "wrong": [
+      {
+        "zh": "超市这类变化他说「別に何とも思わなかった」。",
+        "en": "Of changes like the supermarket he says 「別に何とも思わなかった」."
+      },
+      null,
+      {
+        "zh": "路变宽和超市一样，他「別に何とも思わなかった」。",
+        "en": "Like the supermarket, the wider roads 「別に何とも思わなかった」."
+      },
+      {
+        "zh": "孩子反而「前より子どもが多いくらい」。",
+        "en": "There are actually 「前より子どもが多いくらい」."
+      }
+    ],
+    "traps": [
+      "mentioned-not-asked",
+      "denied-guess"
+    ]
+  },
+  {
+    "id": "n3-m3-ck-205",
+    "type": "point",
+    "scene": "ラジオで、アナウンサーがパン屋の主人に話を聞いています。",
+    "question": "主人がこの店で一番大切にしていることは何ですか。",
+    "lines": [
+      [
+        "F",
+        "こちらのお店、朝早くから行列ができていますね。人気の理由は何だと思われますか。"
+      ],
+      [
+        "M",
+        "よく、地元の小麦を使っているからだと言われるんですが、今はそういう店も多いですし、うちだけが特別というわけではないんです。"
+      ],
+      [
+        "F",
+        "パンを焼き始めるのも早いんでしょう？"
+      ],
+      [
+        "M",
+        "朝の三時からです。でも、それはパン屋ならどこも同じですよ。"
+      ],
+      [
+        "F",
+        "なるほど。ほかに何か、気をつけていらっしゃることは？"
+      ],
+      [
+        "M",
+        "うちは、毎日八種類しか作りません。お客さんから、もっといろいろなパンが欲しいと言われることもあるんですが、数を増やすと、一つ一つに手をかけられなくなりますから。店を開いてから二十年、そこだけは変えていません。"
+      ],
+      [
+        "F",
+        "お値段も、ずっと同じなんですか。"
+      ],
+      [
+        "M",
+        "いえ、材料が高くなったので、去年、少し上げさせていただきました。"
+      ]
+    ],
+    "options": [
+      "朝早くからパンを焼くこと",
+      "地元の小麦を使うこと",
+      "値段を上げないこと",
+      "パンの種類を増やさないこと"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "广播里，播音员在采访一家面包店的店主。",
+        "question": "店主在这家店最看重的是什么？",
+        "lines": [
+          "您这家店一大早就排起了长队。您觉得受欢迎的原因是什么？",
+          "常有人说是因为用了本地的小麦，不过现在这样的店也很多，并不是只有我们特别。",
+          "开始烤面包的时间也很早吧？",
+          "早上三点开始。不过，这是哪家面包店都一样的。",
+          "原来如此。还有什么特别注意的地方吗？",
+          "我们每天只做八种。也有客人说想要更多种类的面包，可是种类一多，就没法每一种都用心做了。开店二十年，只有这一点一直没变。",
+          "价格也一直没变吗？",
+          "不，材料涨价了，去年稍微涨了一点。"
+        ],
+        "options": [
+          "一大早就开始烤面包",
+          "使用本地的小麦",
+          "不涨价",
+          "不增加面包的种类"
+        ]
+      },
+      "en": {
+        "scene": "On the radio, an announcer is interviewing the owner of a bakery.",
+        "question": "What does the owner value most in this bakery?",
+        "lines": [
+          "There's a queue at your shop from early morning. Why do you think it's so popular?",
+          "People often say it's because we use local wheat, but plenty of shops do that now; we're not special in that way.",
+          "You start baking early too, don't you?",
+          "From three in the morning. But that's the same for any bakery.",
+          "I see. Is there anything else you pay special attention to?",
+          "We only make eight kinds a day. Customers sometimes say they'd like more variety, but if we added more, we couldn't put enough care into each one. In the twenty years since we opened, that's the one thing we haven't changed.",
+          "Have your prices stayed the same as well?",
+          "No, ingredients got more expensive, so last year we raised them a little."
+        ],
+        "options": [
+          "Baking from early in the morning",
+          "Using local wheat",
+          "Not raising prices",
+          "Not increasing the kinds of bread"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：店主说：「うちは、毎日八種類しか作りません」「数を増やすと、一つ一つに手をかけられなくなりますから。店を開いてから二十年、そこだけは変えていません」。\n推理：本地小麦「うちだけが特別というわけではない」，三点开始烤「パン屋ならどこも同じ」，这两点他自己说不算特别。二十年只坚持「八種類しか作らない」，即不增加种类。\n容易错：价格他说去年「少し上げさせていただきました」，二十年没变的不是价格。",
+      "en": "Evidence: The owner says: 「うちは、毎日八種類しか作りません」 and 「数を増やすと、一つ一つに手をかけられなくなりますから。店を開いてから二十年、そこだけは変えていません」.\nReasoning: Local wheat — 「うちだけが特別というわけではない」; baking from three — 「パン屋ならどこも同じ」: he plays both down. What he has kept for twenty years is making only eight kinds, i.e. not adding more.\nTrap: prices — he raised them 「少し」 last year, so they're not what stayed the same."
+    },
+    "wrong": [
+      {
+        "zh": "三点开始烤面包，他说「パン屋ならどこも同じ」，不是特别看重的。",
+        "en": "Baking from three is 「パン屋ならどこも同じ」, he says — nothing special."
+      },
+      {
+        "zh": "本地小麦「うちだけが特別というわけではない」。",
+        "en": "Local wheat: 「うちだけが特別というわけではない」."
+      },
+      {
+        "zh": "去年因为材料涨价，价格「少し上げさせていただきました」。",
+        "en": "Last year prices went up 「少し」 because ingredients cost more."
+      },
+      null
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  },
+  {
+    "id": "n3-m3-ck-206",
+    "type": "point",
+    "scene": "女の人と男の人が話しています。",
+    "question": "男の人はどうしてマンションの一階の部屋に決めましたか。",
+    "lines": [
+      [
+        "F",
+        "引っ越し先、決まったんだって？"
+      ],
+      [
+        "M",
+        "うん、駅の向こうのマンション。駅からは今より少し遠くなるんだけど、一階の部屋にしたんだ。"
+      ],
+      [
+        "F",
+        "一階？私なら上の階がいいな。一階って、家賃が安いから？"
+      ],
+      [
+        "M",
+        "二階と比べても、月に二千円ぐらいしか変わらないんだよ。"
+      ],
+      [
+        "F",
+        "じゃあ、庭がついてるとか。"
+      ],
+      [
+        "M",
+        "一応あるけど、狭くて洗濯物を干すぐらいしかできないね。うち、子どもが二人いるでしょう。今のアパートは三階なんだけど、下の人から、足音がうるさいって何回か言われてね。毎日走らないでって言うのも、かわいそうでさ。"
+      ],
+      [
+        "F",
+        "ああ、それは気を使うよね。"
+      ],
+      [
+        "M",
+        "そうなんだよ。一階なら下にだれもいないから、もう走るなって言わなくてすむんだ。"
+      ]
+    ],
+    "options": [
+      "二階より家賃がずっと安いから",
+      "洗濯物を干せる庭があるから",
+      "子どもが走っても困らないから",
+      "駅に近くて通勤が便利だから"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在说话。",
+        "question": "男人为什么选了公寓一楼的房间？",
+        "lines": [
+          "听说你搬家的地方定了？",
+          "嗯，车站那边的公寓。离车站比现在远一点，不过我选了一楼的房间。",
+          "一楼？要是我，更喜欢楼上。一楼是因为房租便宜吗？",
+          "跟二楼比，一个月也就差两千日元左右。",
+          "那是带院子之类的？",
+          "倒是有一个，可是很小，只能晾晾衣服。我家不是有两个孩子嘛。现在的公寓在三楼，楼下的人说过好几次脚步声太吵。每天都跟孩子说别跑，也挺可怜的。",
+          "啊，那确实得处处小心。",
+          "就是啊。一楼的话下面没人，就不用再说“别跑”了。"
+        ],
+        "options": [
+          "因为房租比二楼便宜很多",
+          "因为有能晾衣服的院子",
+          "因为孩子跑起来也没关系",
+          "因为离车站近，上班方便"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking.",
+        "question": "Why did the man choose a ground-floor flat?",
+        "lines": [
+          "I hear you've found a new place?",
+          "Yeah, a block of flats on the other side of the station. It's a bit further from the station than now, but I chose a ground-floor flat.",
+          "The ground floor? I'd rather be higher up. Is it because the ground floor is cheaper?",
+          "Compared with the first floor, the rent's only about 2,000 yen a month different.",
+          "Then it comes with a garden or something?",
+          "There is one, but it's small; you can only really hang the washing out. We've got two kids, you know. Our flat now is on the third floor, and the people below have complained a few times about the footsteps. Telling the kids not to run every day felt a bit unfair on them.",
+          "Ah, you'd have to be careful all the time.",
+          "Exactly. On the ground floor there's no one below, so I won't have to tell them not to run any more."
+        ],
+        "options": [
+          "The rent is much cheaper than the first floor",
+          "There's a garden to dry the washing",
+          "It doesn't matter if the children run",
+          "It's near the station, handy for work"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「下の人から、足音がうるさいって何回か言われてね。」「一階なら下にだれもいないから、もう走るなって言わなくてすむんだ。」\n推理：楼下邻居嫌孩子脚步声吵；住一楼下面没人，孩子跑也不会给人添麻烦，这就是他选一楼的理由。\n容易错：房租只差「二千円ぐらい」；院子「狭くて」只能晾衣服；离车站反而「少し遠くなる」。",
+      "en": "Evidence: The man says: 「下の人から、足音がうるさいって何回か言われてね。」 and 「一階なら下にだれもいないから、もう走るなって言わなくてすむんだ。」\nReasoning: The neighbours below complained about the children's footsteps; on the ground floor there is no one below, so their running bothers nobody. That is why he chose it.\nTrap: the rent differs by only 「二千円ぐらい」; the garden is 「狭くて」, only good for washing; and the flat is actually 「少し遠くなる」 from the station."
+    },
+    "wrong": [
+      {
+        "zh": "和二楼比「二千円ぐらいしか変わらない」，并不便宜很多。",
+        "en": "It's 「二千円ぐらいしか変わらない」 from the first floor — not much cheaper."
+      },
+      {
+        "zh": "院子倒是有，但他说「狭くて」只能晾衣服，不是选它的理由。",
+        "en": "There is a garden, but it's 「狭くて」, only for washing — not why he chose it."
+      },
+      null,
+      {
+        "zh": "他说离车站「今より少し遠くなる」，不是因为离车站近。",
+        "en": "He says it will be 「今より少し遠くなる」 from the station — nearness isn't the reason."
+      }
+    ],
+    "traps": [
+      "denied-guess",
+      "mentioned-not-asked"
+    ]
+  }
+]

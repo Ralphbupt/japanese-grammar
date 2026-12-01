@@ -1,0 +1,303 @@
+[
+ {
+  "id": "n1-m3-ck-602",
+  "type": "tougou",
+  "scene": "写真館で、店主の男の人と、その娘、若い男の店員の三人が、七五三の撮影について話しています。",
+  "lines": [
+   [
+    "M1",
+    "今年も七五三の予約、去年よりずいぶん減ってるな。平日だけでも撮影料を下げるか。"
+   ],
+   [
+    "F",
+    "値段の問題じゃないと思うよ。今の若いお父さんお母さんは、神社でお参りしてるところをスマホで撮って、それで済ませちゃうの。スタジオでかしこまって撮るより、自然な顔が残るほうがいいんだって。だったら、うちが神社に出向いて撮ればいいんじゃない？"
+   ],
+   [
+    "M1",
+    "神社の境内で、よその人間が商売みたいなことをしたら、神主さんがいい顔をしないよ。機材を運ぶのだって、人手が要るし。"
+   ],
+   [
+    "M2",
+    "あの、写真をデータで欲しいっていう声も多いみたいですよ。プリントじゃなくて。"
+   ],
+   [
+    "F",
+    "それは去年から、全部のお客さんに渡してるじゃない。"
+   ],
+   [
+    "M2",
+    "あ、そうでした。じゃあ、衣装はどうでしょう。よその貸衣装屋さんで借りてから、うちに来る方が多いですよね。うちで種類をそろえれば、一か所で済むから喜ばれるかと。"
+   ],
+   [
+    "F",
+    "着物は置いておく場所もないし、クリーニング代も馬鹿にならないのよ。"
+   ],
+   [
+    "M2",
+    "そうですか……。そういえば、先週、お祭りの打ち合わせで神社に行ったとき、神主さんがこぼしてたんです。この時期は、参道の真ん中で写真を撮る家族が多くて、ほかの参拝の方が通れないって。決まった場所で手際よく撮ってくれる人がいたら、かえってありがたいんだけど、って。"
+   ],
+   [
+    "M1",
+    "神主さんがそうおっしゃってるのか。それなら話は別だな。人手のほうは、平日はどうせ暇だし。"
+   ],
+   [
+    "F",
+    "平日に予約を入れてもらえば、何とかなるよ。"
+   ],
+   [
+    "M1",
+    "よし、近いうちに、神主さんのところにご挨拶に行ってこよう。"
+   ]
+  ],
+  "question": "写真館は、七五三の撮影をどうすることになりそうですか。",
+  "spokenOptions": true,
+  "options": [
+   "平日の撮影料を下げる",
+   "神社に出向いて撮影する",
+   "貸し衣装の種類を増やす",
+   "写真をデータでも渡す"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "照相馆里，男店主、他的女儿和年轻男店员三人在商量七五三的拍摄。",
+    "question": "照相馆看来要怎样安排七五三的拍摄？",
+    "lines": [
+     "今年七五三的预约也比去年少了不少啊。要不至少平日把拍摄费降下来？",
+     "我觉得不是价格的问题。现在年轻的爸爸妈妈，在神社参拜的时候用手机拍一拍就完事了。说是比起在影棚里规规矩矩地拍，留下自然的表情更好。那我们去神社拍不就行了？",
+     "外人在神社院子里做生意似的，神官不会高兴的。搬器材也要人手。",
+     "那个，好像很多人想要电子版的照片，不要冲印的。",
+     "那个从去年开始不是已经给所有客人了吗？",
+     "啊，对哦。那服装怎么样？很多人是在别家租了衣服再来我们这儿的吧。我们这儿备齐各种款式，在一个地方就能搞定，客人应该会高兴。",
+     "和服没地方放，洗衣费也不是小数目。",
+     "这样啊……对了，上周我为了祭典的事去神社商量，神官在发牢骚。说这个时候，很多家庭在参道正中间拍照，别的参拜者都过不去。要是有人能在固定的地方麻利地拍好，反倒是帮了大忙。",
+     "神官是这么说的吗？那就另当别论了。人手嘛，反正平日也闲。",
+     "请客人约在平日的话，总能应付过来。",
+     "好，过几天我去神官那儿打个招呼。"
+    ],
+    "options": [
+     "降低平日的拍摄费",
+     "去神社拍摄",
+     "增加出租服装的种类",
+     "照片也给电子版"
+    ]
+   },
+   "en": {
+    "scene": "At a photo studio, the male owner, his daughter and a young male assistant are talking about shichi-go-san photos.",
+    "question": "What does it look like the studio will do about shichi-go-san photos?",
+    "lines": [
+     "Shichi-go-san bookings are well down on last year again. Shall we at least cut the fee on weekdays?",
+     "I don't think it's about price. Young parents these days take photos on their phones while they're at the shrine and leave it at that. They'd rather have natural faces than stiff studio shots. So why don't we go to the shrine and take them there?",
+     "If outsiders start doing business in the shrine grounds, the priest won't like it. And carrying the equipment takes people.",
+     "Um, it seems a lot of people want the photos as data, not prints.",
+     "We've been giving that to every customer since last year.",
+     "Oh, right. Then what about costumes? A lot of families rent outfits somewhere else and then come here. If we stocked a range, they could do it all in one place, and I think they'd like that.",
+     "We've nowhere to keep kimonos, and the cleaning costs are no joke.",
+     "I see… Oh, last week when I went to the shrine about the festival, the priest was grumbling. At this time of year lots of families take photos in the middle of the approach and other visitors can't get through. He said it would actually be a help if someone took them quickly in a set spot.",
+     "The priest said that? That's a different matter, then. As for people, we're quiet on weekdays anyway.",
+     "If they book on weekdays, we can manage.",
+     "Right, I'll go and pay the priest a visit soon."
+    ],
+    "options": [
+     "Cut the weekday fee",
+     "Go to the shrine to take photos",
+     "Stock more rental costumes",
+     "Give photos as data too"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：店员说神官「決まった場所で手際よく撮ってくれる人がいたら、かえってありがたい」；店主说：「それなら話は別だな。」最后说要去神官那儿「ご挨拶に行ってこよう」。\n推理：女儿提出去神社拍，店主以神官不高兴、人手不够为由否定。店员后来带来神官本人的话，打消了第一个顾虑；人手问题用平日预约解决。所以采用的是一度被否的去神社拍摄。\n容易错：店员自己提出的服装方案被否；电子版早已在做；店主最初的降价被女儿否定。",
+   "en": "Evidence: The assistant reports the priest saying 「決まった場所で手際よく撮ってくれる人がいたら、かえってありがたい」; the owner says 「それなら話は別だな」 and finally that he'll go to the priest 「ご挨拶に行ってこよう」.\nReasoning: The daughter suggests shooting at the shrine; the owner rejects it because the priest would object and they lack people. The assistant then brings the priest's own words, removing the first objection, and weekday bookings solve staffing. So the once-rejected shrine shoot is adopted.\nTrap: the assistant's own costume idea is rejected; data is already provided; the owner's price cut is dismissed by his daughter."
+  },
+  "wrong": [
+   {
+    "zh": "店主最初提出降价，女儿说「値段の問題じゃない」。",
+    "en": "The owner's price cut; his daughter says price isn't the issue."
+   },
+   null,
+   {
+    "zh": "和服没地方放，洗衣费也高，被女儿否定。",
+    "en": "No space for kimonos and costly cleaning; rejected."
+   },
+   {
+    "zh": "电子版「去年から、全部のお客さんに渡してる」。",
+    "en": "Data has been given to all customers since last year."
+   }
+  ],
+  "traps": [
+   "third-person-decides",
+   "done-already"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-603",
+  "type": "tougou",
+  "scene": "カルチャーセンターで、係の人が秋から始まる講座について説明しています。それを聞いて、夫婦が話しています。",
+  "lines": [
+   [
+    "F1",
+    "秋の講座を四つご紹介します。一つ目は「朗読」です。毎週木曜日の午後、プロのアナウンサーが、声の出し方から教えます。最終回には、ご家族やご友人をお招きして、ホールで発表会を行います。二つ目は「古文書入門」。土曜日の朝十時から、江戸時代の手紙や日記を、くずし字の読み方から学びます。三つ目は「陶芸」。水曜日の夜の講座で、お仕事帰りの方にも来ていただけるよう、開始を七時半にしております。終わるのは九時半ごろになります。四つ目は「写真教室」。日曜日の午前中に町を歩きながら撮影し、午後はその写真を講師と一緒に見ていきます。カメラはご自分のものをお持ちください。スマートフォンでのご参加はご遠慮いただいております。"
+   ],
+   [
+    "M",
+    "俺はこれだな、二つ目の。じいさんの残した手紙が、何箱も物置にあるだろう。あれがいつか読めたらって、ずっと思ってたんだ。"
+   ],
+   [
+    "F2",
+    "でも、土曜の朝って、あなた、少年野球のコーチじゃない。"
+   ],
+   [
+    "M",
+    "そうなんだよなあ。鈴木さんに代わってもらおうにも、年内はどうしても無理だって、この間言ってたしなあ。"
+   ],
+   [
+    "F2",
+    "じゃあ、そっちはあきらめるしかないわね。"
+   ],
+   [
+    "M",
+    "うーん。日曜なら空いてるし、カメラも昔使ってたのが押し入れにあるしなあ。手紙はまたいつかにするか。"
+   ],
+   [
+    "F2",
+    "手紙なら、私が読んであげようか。土曜は仕事が休みだし、昔、書道を習ってたから、くずし字もちょっとはなじみがあるのよ。"
+   ],
+   [
+    "M",
+    "お前、土をこねるのが好きだって言ってなかったか。"
+   ],
+   [
+    "F2",
+    "好きよ。でも、朝四時起きの仕事だからねえ。夜九時半までっていうのは、ちょっと。"
+   ],
+   [
+    "M",
+    "じゃあ、一つ目のはどうだ。声がいいんだから。"
+   ],
+   [
+    "F2",
+    "最後の発表会がねえ。ホールなんて、考えただけで足がすくむわ。だから、私はさっき言ったとおり。あなたは日曜のにしなさいよ。"
+   ],
+   [
+    "M",
+    "そうするか。読めたら、何が書いてあったか教えてくれよ。"
+   ]
+  ],
+  "options": [
+   "朗読",
+   "古文書入門",
+   "陶芸",
+   "写真教室"
+  ],
+  "questions": [
+   {
+    "question": "質問1：男の人は、どの講座に申し込みますか。",
+    "answer": 3,
+    "why": {
+     "zh": "依据：男的先选「二つ目」（古文书），但周六早上要当教练，能替他的铃木又说过「年内はどうしても無理」。他接着说「日曜なら空いてるし、カメラも昔使ってたのが押し入れにある」，最后妻子说「あなたは日曜のにしなさいよ」，他回答「そうするか」。\n推理：周日的课是摄影课，要自带相机、不能用手机，他有旧相机，所以报摄影。\n容易错：他一开始想学古文书，但时间冲突没解决，改成了周日的课。",
+     "en": "Evidence: The man first picks 「二つ目」 (old documents), but he coaches on Saturday mornings and Suzuki, who could stand in, has already said 「年内はどうしても無理」. He then says 「日曜なら空いてるし、カメラも昔使ってたのが押し入れにある」, and when his wife says 「あなたは日曜のにしなさいよ」 he answers 「そうするか」.\nReasoning: The Sunday course is photography, which needs your own camera (no smartphones); he has an old one, so he takes photography.\nTrap: his first wish was old documents, but the clash wasn't solved, so he switched to the Sunday course."
+    },
+    "wrong": [
+     {
+      "zh": "朗读是他推荐给妻子的。",
+      "en": "He suggests reading aloud for his wife."
+     },
+     {
+      "zh": "古文书是他最初的选择，但周六早上的教练没人替，只好放弃。",
+      "en": "Old documents was his first choice, but nobody can take over his Saturday coaching."
+     },
+     {
+      "zh": "陶艺是妻子喜欢的，他没考虑。",
+      "en": "Pottery is what his wife likes; he doesn't consider it."
+     },
+     null
+    ]
+   },
+   {
+    "question": "質問2：女の人は、どの講座に申し込みますか。",
+    "answer": 1,
+    "why": {
+     "zh": "依据：女的说「手紙なら、私が読んであげようか。土曜は仕事が休みだし……くずし字もちょっとはなじみがある」，最后又说「私はさっき言ったとおり」。\n推理：读爷爷的信＝周六早上的古文书入门。陶艺到晚上九点半，她四点起床不行；朗读最后要在大厅发表，她「足がすくむ」。所以她报古文书。\n容易错：她说喜欢揉泥巴，但被早起否定；摄影是丈夫去的。",
+     "en": "Evidence: The woman says 「手紙なら、私が読んであげようか。土曜は仕事が休みだし……くずし字もちょっとはなじみがある」 and at the end 「私はさっき言ったとおり」.\nReasoning: Reading Grandpa's letters means the Saturday-morning old-documents course. Pottery runs to 9:30 p.m. and she rises at four; the reading course ends with a recital in a hall, which makes her 「足がすくむ」. So she takes old documents.\nTrap: she does love clay, but early rising rules it out; photography is her husband's."
+    },
+    "wrong": [
+     {
+      "zh": "她不讨厌出声，但最后要在大厅发表，她害怕。",
+      "en": "She doesn't mind reading aloud, but the hall recital scares her."
+     },
+     null,
+     {
+      "zh": "她喜欢揉泥巴，但早上四点起床，到晚上九点半的课太晚。",
+      "en": "She likes clay, but she rises at four and the class runs to 9:30 p.m."
+     },
+     {
+      "zh": "摄影是丈夫要去的周日课程。",
+      "en": "Photography is the Sunday course her husband takes."
+     }
+    ]
+   }
+  ],
+  "tr": {
+   "zh": {
+    "scene": "文化中心里，工作人员在介绍秋季开始的课程。听了以后，一对夫妻在商量。",
+    "questions": [
+     "问题1：男人报名哪个课程？",
+     "问题2：女人报名哪个课程？"
+    ],
+    "lines": [
+     "下面介绍四个秋季课程。第一个是“朗读”。每周四下午，由专业播音员从发声方法教起。最后一次课会邀请家人和朋友，在大厅举行发表会。第二个是“古文书入门”。周六早上十点开始，从草书字体的读法学起，阅读江户时代的书信和日记。第三个是“陶艺”。是周三晚上的课，为了方便下班的人参加，开始时间定在七点半。九点半左右结束。第四个是“摄影课”。周日上午一边在街上走一边拍，下午和讲师一起看拍的照片。请自带相机。不接受用智能手机参加。",
+     "我就选这个了，第二个。爷爷留下的信，在储藏室里有好几箱吧。我一直想着总有一天能读懂就好了。",
+     "可是周六早上，你不是少年棒球队的教练吗？",
+     "就是啊。想请铃木替我吧，他前些天说过年内怎么也不行。",
+     "那这个就只能放弃了。",
+     "嗯……周日倒是空着，以前用的相机也还在壁橱里。信就等以后再说吧。",
+     "信的话，我来帮你读吧？我周六休息，以前学过书法，草书字体也算有点熟悉。",
+     "你不是说过喜欢揉泥巴吗？",
+     "喜欢啊。可我的工作要早上四点起床，要到晚上九点半的话，有点……",
+     "那第一个怎么样？你声音好。",
+     "最后的发表会嘛……大厅什么的，光想想腿就发软。所以我就照刚才说的。你就选周日那个吧。",
+     "那就这样吧。读懂了，告诉我上面写了什么。"
+    ],
+    "options": [
+     "朗读",
+     "古文书入门",
+     "陶艺",
+     "摄影课"
+    ]
+   },
+   "en": {
+    "scene": "At a culture centre, a staff member is describing courses starting in the autumn. After listening, a husband and wife are talking.",
+    "questions": [
+     "Question 1: Which course will the man sign up for?",
+     "Question 2: Which course will the woman sign up for?"
+    ],
+    "lines": [
+     "Let me introduce our four autumn courses. The first is Reading Aloud. Every Thursday afternoon, a professional announcer teaches you, starting with how to use your voice. At the last session, we invite family and friends to a recital in the hall. The second is Introduction to Old Documents. From ten on Saturday mornings, you learn to read Edo-period letters and diaries, starting with cursive script. The third is Pottery. It's an evening class on Wednesdays, starting at 7:30 so people can come after work. It finishes around 9:30. The fourth is the Photography Class. On Sunday mornings you take pictures while walking around town, and in the afternoon you look at them with the instructor. Please bring your own camera. We ask that you not take part with a smartphone.",
+     "This one's for me — the second one. There are boxes of letters Grandpa left in the shed, remember? I've always hoped I could read them someday.",
+     "But on Saturday mornings you coach the boys' baseball team.",
+     "That's the thing. And I can't ask Suzuki to take over — he told me the other day it's impossible before the new year.",
+     "Then you'll just have to give that one up.",
+     "Hmm. I'm free on Sundays, and my old camera's still in the cupboard. Maybe the letters will have to wait.",
+     "I could read the letters for you. I'm off work on Saturdays, and I took calligraphy lessons years ago, so cursive script isn't completely foreign to me.",
+     "Didn't you say you loved working with clay?",
+     "I do. But my job means getting up at four. Until half past nine at night is a bit much.",
+     "Then what about the first one? You've got a nice voice.",
+     "That recital at the end… A hall — just the thought makes my knees go weak. So I'll do what I just said. You take the Sunday one.",
+     "All right. If you can read them, tell me what they say."
+    ],
+    "options": [
+     "Reading Aloud",
+     "Introduction to Old Documents",
+     "Pottery",
+     "Photography Class"
+    ]
+   }
+  },
+  "traps": [
+   "condition-conflict",
+   "not-possible",
+   "someone-else"
+  ]
+ }
+]

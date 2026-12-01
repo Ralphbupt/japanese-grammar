@@ -1,0 +1,466 @@
+[
+ {
+  "id": "n4-m3-ck-501",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "林さん、さっき 部長が さがして いましたよ。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "はい、さがして いました。",
+   "あ、そうですか。すぐ 行きます。",
+   "じゃあ、いっしょに さがしましょう。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "林小姐，刚才部长在找你哦。"
+    ],
+    "options": [
+     "是的，在找。",
+     "啊，是吗。我马上去。",
+     "那我们一起找吧。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Ms. Hayashi, the department manager was looking for you a moment ago."
+    ],
+    "options": [
+     "Yes, he was looking.",
+     "Oh, really? I will go right away.",
+     "Then let us look for it together."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「さっき 部長が さがして いましたよ。」\n推理：这是在告诉她部长找她，听的人表示知道了并马上去：「あ、そうですか。すぐ 行きます。」\n容易错：照搬「さがす」——一个像是在替部长回答，一个以为要一起找东西。",
+   "en": "Evidence: The man says 「さっき 部長が さがして いましたよ。」\nReasoning: He is passing on that the manager wants her, so she acknowledges it and goes: 「あ、そうですか。すぐ 行きます。」\nTrap: repeating 「さがす」 — one reply answers as if she had seen it herself, the other offers to search for something together."
+  },
+  "wrong": [
+   {
+    "zh": "「はい、さがして いました」像是自己看到了部长在找，没有回应「找的是你」这件事。",
+    "en": "「はい、さがして いました」 just echoes the fact; it does not respond to being the one wanted."
+   },
+   null,
+   {
+    "zh": "部长找的是她本人，不是要一起找东西。",
+    "en": "The manager is looking for her, not for something they should search for together."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "intent"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-502",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "おひさしぶりです。お元気でしたか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "ええ、おかげさまで。",
+   "いいえ、どういたしまして。",
+   "はい、お元気で。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "好久不见。您还好吗？"
+    ],
+    "options": [
+     "嗯，托您的福。",
+     "不，不客气。",
+     "好的，请多保重。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "It's been a long time. Have you been well?"
+    ],
+    "options": [
+     "Yes, thank you, I've been well.",
+     "No, you're welcome.",
+     "Yes, take care."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「おひさしぶりです。お元気でしたか。」\n推理：久别重逢被问近况，回答「おかげさまで」（托您的福，挺好的）。\n容易错：「どういたしまして」是回应道谢的；「お元気で」是分别时说的话。",
+   "en": "Evidence: The woman says 「おひさしぶりです。お元気でしたか。」\nReasoning: When someone you haven't seen for a while asks how you've been, answer 「おかげさまで」 (I've been well, thank you).\nTrap: 「どういたしまして」 answers thanks; 「お元気で」 is said when parting."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「どういたしまして」是别人道谢时的回答，她是在问候你。",
+    "en": "「どういたしまして」 answers thanks — she's asking how you are."
+   },
+   {
+    "zh": "「お元気で」是分别时说的「保重」，现在是见面问候。",
+    "en": "「お元気で」 means 'take care' when parting — this is a greeting on meeting."
+   }
+  ],
+  "traps": [
+   "timing",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-503",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "この間は おいしい おかしを ありがとうございました。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "はい、いただきます。",
+   "いいえ、ごちそうさまでした。",
+   "いいえ、どういたしまして。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "前几天谢谢你送的好吃的点心。"
+    ],
+    "options": [
+     "好的，那我就不客气了。",
+     "不，谢谢款待。",
+     "不，不客气。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Thank you for the delicious sweets the other day."
+    ],
+    "options": [
+     "Yes, I'll have some.",
+     "No, thank you for the treat.",
+     "Oh, you're welcome."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「この間は おいしい おかしを ありがとうございました。」\n推理：对方为你送的点心道谢，回答「いいえ、どういたしまして」。\n容易错：「ごちそうさまでした」是吃了别人东西的一方说的，立场反了；「いただきます」是现在要吃。",
+   "en": "Evidence: The man says 「この間は おいしい おかしを ありがとうございました。」\nReasoning: He thanks you for the sweets you gave; answer 「いいえ、どういたしまして」.\nTrap: 「ごちそうさまでした」 is said by the one who ate — wrong side; 「いただきます」 means you're about to eat."
+  },
+  "wrong": [
+   {
+    "zh": "「いただきます」是自己要吃东西时说的，这里是对方在道谢。",
+    "en": "「いただきます」 is said when you're about to eat — he's thanking you."
+   },
+   {
+    "zh": "「ごちそうさまでした」是吃了别人东西的人说的，吃点心的是他。",
+    "en": "「ごちそうさまでした」 is the eater's line — he's the one who ate the sweets."
+   },
+   null
+  ],
+  "traps": [
+   "perspective",
+   "timing"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-504",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "あしたの かいぎ、一時からに かわったそうですよ。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "一時からですね。わかりました。",
+   "じゃあ、一時に かわりましょうか。",
+   "はい、あしたは かいぎでした。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "听说明天的会议改成一点开始了。"
+    ],
+    "options": [
+     "一点开始是吧。知道了。",
+     "那我们一点换班吧？",
+     "是的，明天是开会来着。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "I heard tomorrow's meeting has been changed to one o'clock."
+    ],
+    "options": [
+     "From one o'clock, right? Got it.",
+     "Then shall we swap at one?",
+     "Yes, tomorrow was the meeting."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「一時からに かわったそうですよ。」\n推理：「〜そうです」是转告听到的消息，听的人表示知道了：「一時からですね。わかりました。」\n容易错：照搬「かわる」——「かわりましょうか」是「替换、换人」的意思；「かいぎでした」时态不对。",
+   "en": "Evidence: The woman says 「一時からに かわったそうですよ。」\nReasoning: 「〜そうです」 passes on news; the listener acknowledges it: 「一時からですね。わかりました。」\nTrap: repeating 「かわる」 — 「かわりましょうか」 means swapping places; 「かいぎでした」 is the wrong tense."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「かわりましょうか」是提出替换、换班，和会议时间改了没关系，只是照搬了「かわる」。",
+    "en": "「かわりましょうか」 offers to swap places — unrelated to the time change; it just repeats 「かわる」."
+   },
+   {
+    "zh": "会议是明天的事，用过去式「でした」不对，也没有回应时间的变化。",
+    "en": "The meeting is tomorrow, so past 「でした」 is wrong, and it ignores the change."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "tense"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-505",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "ねえ、この 漢字、何て 読むか わかる？"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "うん、読んで みて。",
+   "うん、漢字で 書いて おくね。",
+   "ごめん、私も わからない。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "哎，这个汉字怎么读你知道吗？"
+    ],
+    "options": [
+     "嗯，你读读看。",
+     "嗯，我先用汉字写好。",
+     "对不起，我也不知道。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Hey, do you know how to read this kanji?"
+    ],
+    "options": [
+     "Yeah, try reading it.",
+     "Yeah, I'll write it in kanji.",
+     "Sorry, I don't know either."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「この 漢字、何て 読むか わかる？」\n推理：他问知不知道读法，可以回答知道并说出读音，或者像这里说「ごめん、私も わからない」。\n容易错：照搬「読む」「漢字」，但没有回答知不知道。",
+   "en": "Evidence: The man asks 「この 漢字、何て 読むか わかる？」\nReasoning: He asks whether you know the reading; you can give it, or, as here, say 「ごめん、私も わからない」.\nTrap: repeating 「読む」 or 「漢字」 without answering whether you know."
+  },
+  "wrong": [
+   {
+    "zh": "「読んで みて」是让他自己读，可他就是不会读才问的。",
+    "en": "「読んで みて」 tells him to read it — but he's asking because he can't."
+   },
+   {
+    "zh": "「漢字で 書いて おく」答非所问，他问的是读法。",
+    "en": "「漢字で 書いて おく」 misses the point — he asked about the reading."
+   },
+   null
+  ],
+  "traps": [
+   "repeat-word",
+   "intent"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-506",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "すみません、この となりの せき、だれか 来ますか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "はい、どうぞ 来て ください。",
+   "いいえ、あいて いますよ。",
+   "ええ、きのう 来ました。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "不好意思，旁边这个座位有人来吗？"
+    ],
+    "options": [
+     "好的，请过来。",
+     "不，空着呢。",
+     "嗯，昨天来了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Excuse me, is anyone coming to sit next to you?"
+    ],
+    "options": [
+     "Yes, please come.",
+     "No, it's free.",
+     "Yes, I came yesterday."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的问：「この となりの せき、だれか 来ますか。」\n推理：她想知道座位有没有人，没人就回答「いいえ、あいて いますよ」，意思是可以坐。\n容易错：照搬「来る」——「来て ください」是叫对方过来；「きのう 来ました」时态和内容都不对。",
+   "en": "Evidence: The woman asks 「この となりの せき、だれか 来ますか。」\nReasoning: She wants to know if the seat is taken; if not, 「いいえ、あいて いますよ」 — go ahead.\nTrap: repeating 「来る」 — 「来て ください」 invites her over; 「きのう 来ました」 has the wrong tense and meaning."
+  },
+  "wrong": [
+   {
+    "zh": "「来て ください」是叫对方过来，她问的是有没有别人要来坐。",
+    "en": "「来て ください」 invites her over — she asked whether someone else is coming."
+   },
+   null,
+   {
+    "zh": "「きのう 来ました」时态不对，也不是她问的事。",
+    "en": "「きのう 来ました」 is the wrong tense and not what she asked."
+   }
+  ],
+  "traps": [
+   "repeat-word",
+   "tense"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-507",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "あ、雨が ふって 来たね。かさ、持って る？"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "うん、ふって よかったね。",
+   "うん、かさを 持って 来て。",
+   "うん、いっしょに 入る？"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "啊，下起雨来了。你带伞了吗？"
+    ],
+    "options": [
+     "嗯，下雨真好啊。",
+     "嗯，你把伞拿来。",
+     "嗯，一起打吧？"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Oh, it's started raining. Do you have an umbrella?"
+    ],
+    "options": [
+     "Yeah, good thing it rained.",
+     "Yeah, bring an umbrella.",
+     "Yeah, want to share it?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「雨が ふって 来たね。かさ、持って る？」\n推理：他问有没有伞，言外之意是自己没带。她有伞，就邀请他「いっしょに 入る？」（一起打）。\n容易错：「ふって よかった」意思不通；「持って 来て」是让他拿伞，立场反了。",
+   "en": "Evidence: The man says 「雨が ふって 来たね。かさ、持って る？」\nReasoning: Asking if she has one implies he doesn't. She has one, so she offers 「いっしょに 入る？」 (share it).\nTrap: 「ふって よかった」 makes no sense here; 「持って 来て」 asks him to bring one — reversed."
+  },
+  "wrong": [
+   {
+    "zh": "下雨了他在发愁，说「ふって よかった」不合情理，只是照搬了「ふる」。",
+    "en": "He's worried about the rain; 「ふって よかった」 doesn't fit — it just repeats 「ふる」."
+   },
+   {
+    "zh": "「持って 来て」是叫他拿伞来，可没伞的是他。",
+    "en": "「持って 来て」 asks him to bring one — he's the one without."
+   },
+   null
+  ],
+  "traps": [
+   "repeat-word",
+   "perspective"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-508",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "この しりょう、コピーして もらえると たすかるんだけど。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "いいよ、何まい いるの？",
+   "うん、たすけて あげたよ。",
+   "じゃあ、コピーして くれる？"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这份资料要是你能帮我复印一下，就帮大忙了。"
+    ],
+    "options": [
+     "好啊，要几份？",
+     "嗯，我帮过你了。",
+     "那你帮我复印吧？"
+    ]
+   },
+   "en": {
+    "lines": [
+     "It'd be a big help if you could copy these papers for me."
+    ],
+    "options": [
+     "Sure, how many do you need?",
+     "Yeah, I helped you.",
+     "Then could you copy them?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「コピーして もらえると たすかるんだけど。」\n推理：「〜て もらえると たすかる」是委婉的请求，答应并问份数最自然：「いいよ、何まい いるの？」\n容易错：「たすけて あげた」时态不对；「コピーして くれる？」反过来请她复印。",
+   "en": "Evidence: The woman says 「コピーして もらえると たすかるんだけど。」\nReasoning: 「〜て もらえると たすかる」 is a polite request; agreeing and asking how many is natural: 「いいよ、何まい いるの？」\nTrap: 「たすけて あげた」 is the wrong tense; 「コピーして くれる？」 asks her to copy instead."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "她是请你现在帮忙，用过去式「あげた」不对，只是照搬了「たすかる」。",
+    "en": "She's asking for help now; past 「あげた」 is wrong — it just echoes 「たすかる」."
+   },
+   {
+    "zh": "「コピーして くれる？」是反过来请她复印，立场反了。",
+    "en": "「コピーして くれる？」 asks her to do the copying — roles reversed."
+   }
+  ],
+  "traps": [
+   "intent",
+   "perspective"
+  ]
+ }
+]

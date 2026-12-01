@@ -1,0 +1,596 @@
+[
+ {
+  "id": "n1-m3-ck-101",
+  "type": "kadai",
+  "scene": "不動産会社で、店を開きたい女の人と、担当の男の人が話しています。",
+  "question": "女の人はこのあとまず何をしますか。",
+  "lines": [
+   [
+    "F",
+    "この物件に決めます。パン屋を開くには、何から始めればいいでしょう。保健所の許可が一番時間がかかると聞いたんですが。"
+   ],
+   [
+    "M",
+    "保健所には、工事の図面を持って事前に相談に行きます。ただ、パンを焼くなら、オーブンの排気用に壁に穴を開ける工事が要りますよね。"
+   ],
+   [
+    "F",
+    "ええ。内装屋さんの見積もりは、もうもらってあります。"
+   ],
+   [
+    "M",
+    "壁に穴を開けるとなると、大家さんの承諾なしには始められないんです。二階にお住まいで、朝早くからの音やにおいを気にされてまして。書類のやりとりより、一度お会いになって、どんなお店にされるのか、ご自分でお話しになったほうが早いと思いますよ。"
+   ],
+   [
+    "F",
+    "なるほど。銀行からは、融資の審査に契約書の写しを出すよう言われているんですけど。"
+   ],
+   [
+    "M",
+    "契約は、承諾をいただいてからになります。図面も、ダクトの位置が決まらないことには描けませんし。"
+   ],
+   [
+    "F",
+    "じゃあ、何もかもそこ次第ですね。日にちの調整、お願いできますか。"
+   ],
+   [
+    "M",
+    "はい、今日中に連絡してみます。"
+   ]
+  ],
+  "options": [
+   "内装の見積もりを取り直す",
+   "銀行に融資を申し込む",
+   "大家に会って計画を伝える",
+   "保健所に図面を持っていく"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "房产中介公司里，想开店的女人和负责的男人在说话。",
+    "question": "女人接下来首先要做什么？",
+    "lines": [
+     "我就定这个房子了。开面包店的话，该从哪儿开始呢？听说卫生所的许可最花时间。",
+     "卫生所那边，要带着施工图纸事先去咨询。不过要烤面包的话，为了烤箱排气，得在墙上开洞吧。",
+     "是的。装修师傅的报价已经拿到了。",
+     "要在墙上开洞，没有房东的同意是不能开工的。房东住在二楼，很在意一大早的声音和气味。与其靠文件来回沟通，不如您亲自见一面，说说要开一家什么样的店，这样更快。",
+     "原来如此。银行那边说，贷款审查要交合同的复印件。",
+     "合同要在得到同意之后才能签。图纸也是，排气管的位置不定下来就画不了。",
+     "那就是说一切都取决于那件事了。能麻烦您安排一下日子吗？",
+     "好的，我今天之内联系看看。"
+    ],
+    "options": [
+     "重新要装修的报价",
+     "向银行申请贷款",
+     "见房东，说明开店计划",
+     "把图纸带到卫生所"
+    ]
+   },
+   "en": {
+    "scene": "At an estate agent's, a woman who wants to open a shop and the man handling her case are talking.",
+    "question": "What will the woman do first?",
+    "lines": [
+     "I'll take this property. Where should I start to open a bakery? I've heard the health centre permit takes the longest.",
+     "For the health centre, you take the building plans in and consult them in advance. But if you're baking bread, you'll need work to make a hole in the wall for the oven's extraction, won't you?",
+     "Yes. I already have the fitters' quote.",
+     "Making a hole in the wall can't start without the landlord's consent. He lives on the first floor and is worried about noise and smells early in the morning. Rather than going back and forth with paperwork, I think it would be quicker to meet him once and tell him yourself what kind of shop it will be.",
+     "I see. The bank has asked me for a copy of the lease for the loan assessment.",
+     "The lease comes after we have consent. And the plans can't be drawn until the duct's position is settled.",
+     "So everything depends on that. Could you arrange a date?",
+     "Yes, I'll get in touch today."
+    ],
+    "options": [
+     "Get a new quote for the fit-out",
+     "Apply to the bank for a loan",
+     "Meet the landlord and explain her plans",
+     "Take the plans to the health centre"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「大家さんの承諾なしには始められないんです。」又说：「一度お会いになって、どんなお店にされるのか、ご自分でお話しになったほうが早い」。\n推理：几件事是连在一起的：卫生所要看图纸，图纸要等排气管位置定下来，开洞要房东同意；银行要合同，合同也要等房东同意。所以起点是房东。女的说「何もかもそこ次第」，又请对方「日にちの調整」，就是先去见房东。\n容易错：她最先提到的卫生所；报价已经拿到了。",
+   "en": "Evidence: The man says: 「大家さんの承諾なしには始められないんです。」 and 「一度お会いになって、どんなお店にされるのか、ご自分でお話しになったほうが早い」.\nReasoning: The steps are chained: the health centre needs plans, the plans need the duct position, the hole needs the landlord's consent; the bank needs the lease, which also waits for consent. So everything starts with the landlord. She says 「何もかもそこ次第」 and asks him to arrange a date: she will meet the landlord first.\nTrap: the health centre she mentions first; the quote she already has."
+  },
+  "wrong": [
+   {
+    "zh": "装修报价「もうもらってあります」，不需要重新要。",
+    "en": "She already has a quote from the fitters."
+   },
+   {
+    "zh": "银行要合同复印件，而合同要等房东同意之后才能签。",
+    "en": "The bank needs the lease, which waits for the landlord's consent."
+   },
+   null,
+   {
+    "zh": "图纸要等排气管位置定下来才能画，现在还没有。",
+    "en": "The plans can't be drawn until the duct position is fixed."
+   }
+  ],
+  "traps": [
+   "order",
+   "done-already",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-102",
+  "type": "kadai",
+  "scene": "部品メーカーで、女の人と男の人が、海外の取引先の工場見学について話しています。",
+  "question": "男の人はこのあとまず何をしますか。",
+  "lines": [
+   [
+    "F",
+    "来月の工場見学の件、先方から参加者のリストはもう届いた？"
+   ],
+   [
+    "M",
+    "それが、向こうの社内で誰が来るかまだ決まらないらしくて、来週になりそうだって。名前が分からないと工場に見学の申請が出せないので、もう一度催促しようかと思ってたんですが。"
+   ],
+   [
+    "F",
+    "申請、名前は後からでいいんだって。工場の総務に聞いたら、人数さえ分かれば、とりあえず日にちは押さえておけるそうよ。ただ、見学の受け入れは月に二回までだから、ほかの部署に先を越されたら、その月はもう無理みたい。"
+   ],
+   [
+    "M",
+    "そうだったんですか。人数は六人前後と聞いてます。"
+   ],
+   [
+    "F",
+    "じゃ、少し多めに出しておけばいいわ。それから通訳だけど、先方が自分たちで連れてくるって、今朝メールが来てた。"
+   ],
+   [
+    "M",
+    "あ、それは助かります。お昼はどうしましょう。工場の近くに、個室のあるお店があったと思うんですけど。"
+   ],
+   [
+    "F",
+    "お店は、日にちが確定してからでも遅くないでしょう。"
+   ],
+   [
+    "M",
+    "そうですね。じゃあ、さっそく。"
+   ]
+  ],
+  "options": [
+   "工場に申請を出す",
+   "通訳の会社に連絡する",
+   "昼食の店を予約する",
+   "先方にリストを催促する"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "零部件厂商里，女人和男人在谈海外客户参观工厂的事。",
+    "question": "男人接下来首先要做什么？",
+    "lines": [
+     "下个月参观工厂的事，对方的参加者名单到了吗？",
+     "这个嘛，好像对方公司内部还没定谁来，说要等到下周。不知道名字就没法向工厂提交参观申请，所以我正想再催一次。",
+     "申请的话，名字可以以后再补。我问了工厂的总务，说只要知道人数，就可以先把日子占下来。不过参观一个月最多接待两次，要是被别的部门抢先，那个月就不行了。",
+     "原来是这样。我听说人数是六个人左右。",
+     "那就稍微多报一点吧。还有翻译，对方说他们自己带人来，今天早上来邮件了。",
+     "啊，那太好了。午饭怎么安排？工厂附近好像有家带包间的店。",
+     "店的话，等日子确定了再订也不迟吧。",
+     "也是。那我这就去办。"
+    ],
+    "options": [
+     "向工厂提交申请",
+     "联系翻译公司",
+     "预订吃午饭的店",
+     "催对方交名单"
+    ]
+   },
+   "en": {
+    "scene": "At a parts manufacturer, a woman and a man are talking about a factory visit by an overseas client.",
+    "question": "What will the man do first?",
+    "lines": [
+     "About next month's factory visit — has the client sent the list of participants yet?",
+     "Well, apparently they still haven't decided internally who's coming, and it looks like it'll be next week. I can't send the factory the visit application without names, so I was thinking of chasing them again.",
+     "Names can be added later on the application, apparently. I asked the factory's admin office, and as long as they know the numbers they can hold the date for now. But they only take visits twice a month, so if another department gets in first, that month's gone.",
+     "Oh, I didn't know that. I've heard it'll be about six people.",
+     "Then just put down a few more. And about the interpreter — they emailed this morning to say they're bringing their own.",
+     "Oh, that's a help. What about lunch? I think there's a place near the factory with private rooms.",
+     "It won't be too late to book a restaurant once the date's confirmed.",
+     "True. Right, I'll get on with it."
+    ],
+    "options": [
+     "Send the factory the application",
+     "Contact an interpreting agency",
+     "Book a restaurant for lunch",
+     "Chase the client for the list"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「人数さえ分かれば、とりあえず日にちは押さえておけるそうよ。」又说：「ほかの部署に先を越されたら、その月はもう無理みたい。」\n推理：男的以为没有名字不能申请，所以想催对方；但名字可以后补，有人数就能先占日子，而且名额少、可能被抢。他已经知道大约六人，所以「さっそく」去做的是向工厂申请。\n容易错：他原本打算做的催名单；要等日子定了才订的饭店。",
+   "en": "Evidence: The woman says: 「人数さえ分かれば、とりあえず日にちは押さえておけるそうよ。」 and 「ほかの部署に先を越されたら、その月はもう無理みたい。」\nReasoning: He thought he couldn't apply without names, so he meant to chase the client. But names can come later, the numbers are enough to hold a date, and slots are few and may be taken. He already knows it's about six people, so what he does 「さっそく」 is apply to the factory.\nTrap: chasing the list, his original plan; the restaurant, which waits for the date."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "对方「自分たちで連れてくる」，不用联系翻译公司。",
+    "en": "The client is bringing their own interpreter."
+   },
+   {
+    "zh": "女的说饭店「日にちが確定してからでも遅くない」。",
+    "en": "The restaurant can wait until the date is confirmed."
+   },
+   {
+    "zh": "申请「名前は後からでいい」，不必为此先催名单。",
+    "en": "Names can be added later, so there's no need to chase the list first."
+   }
+  ],
+  "traps": [
+   "someone-else",
+   "later",
+   "condition-conflict"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-103",
+  "type": "kadai",
+  "scene": "料理店の店主の男の人と、陶芸家の女の人が、電話で話しています。",
+  "question": "女の人はこのあとまず何をしますか。",
+  "lines": [
+   [
+    "M",
+    "新しい店の器、引き受けてくださってありがとうございます。開店は二か月後ですが、間に合いますか。"
+   ],
+   [
+    "F",
+    "一度焼くのに三週間はかかりますから、余裕はないですね。お皿の色は、以前お見せした藍色で？　窯の具合で毎回違ってしまうので、色の見本を何枚かお送りしようと思っていたんですが。"
+   ],
+   [
+    "M",
+    "色はお任せしますよ。多少ばらつきがあるほうが手作りらしくていい。むしろ気になってるのは重さでしてね。年配の店員が多いもので、何枚も重ねて運ぶと手首を痛めるんじゃないかと。"
+   ],
+   [
+    "F",
+    "ああ、厚みをどのくらいにするか、ですね。大きさのほうはいかがでしょう。"
+   ],
+   [
+    "M",
+    "カウンターがまだ工事中で、幅が決まるのは来週なんです。"
+   ],
+   [
+    "F",
+    "大きさは後からでも調整がききますけど、重さばかりは、実際に手に持っていただかないと何とも言えませんから。"
+   ],
+   [
+    "M",
+    "それもそうですね。"
+   ],
+   [
+    "F",
+    "お見積もりは、全部決まってから出させていただきます。では、まずはそこを確かめていただけるように、準備しますね。"
+   ]
+  ],
+  "options": [
+   "色の見本を数枚送る",
+   "カウンターの幅を測る",
+   "見積書を作る",
+   "試しに皿を一枚焼く"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "饭店的男店主和女陶艺家在打电话。",
+    "question": "女人接下来首先要做什么？",
+    "lines": [
+     "新店的餐具，谢谢您接下这份活。开业是两个月后，来得及吗？",
+     "烧一次至少要三周，时间不宽裕啊。盘子的颜色，就用以前给您看过的靛蓝色？窑的状态每次都会让颜色不一样，所以我本来想寄几片色样给您。",
+     "颜色就交给您了。多少有些差别，反而更有手工的味道。我倒是更在意重量。我们店年纪大的店员多，好几个摞在一起端，我担心会伤到手腕。",
+     "啊，是厚度做多少的问题吧。尺寸呢？",
+     "吧台还在施工，宽度下周才定。",
+     "尺寸以后还能调整，可重量这东西，不实际拿在手里是说不准的。",
+     "说得也是。",
+     "报价等全部定下来再给您。那我先准备一下，好让您确认那一点。"
+    ],
+    "options": [
+     "寄几片色样",
+     "量吧台的宽度",
+     "做报价单",
+     "先试烧一个盘子"
+    ]
+   },
+   "en": {
+    "scene": "A restaurant owner and a woman who is a potter are talking on the phone.",
+    "question": "What will the woman do first?",
+    "lines": [
+     "Thank you for taking on the tableware for the new restaurant. We open in two months — will that work?",
+     "One firing takes at least three weeks, so there's not much slack. For the plates, the indigo I showed you before? The kiln makes the colour vary each time, so I was thinking of sending you a few colour samples.",
+     "I'll leave the colour to you. A little variation makes them feel handmade. What I'm more concerned about is the weight. Many of our staff are older, and I worry they'll hurt their wrists carrying several stacked together.",
+     "Ah, how thick to make them. And the size?",
+     "The counter's still being built; its width will be settled next week.",
+     "The size can be adjusted later, but with weight, you can't say anything until you actually hold one.",
+     "That's true.",
+     "I'll send the quote once everything's decided. So first, I'll get things ready so you can check that."
+    ],
+    "options": [
+     "Send several colour samples",
+     "Measure the counter's width",
+     "Draw up a quote",
+     "Fire one plate as a trial"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「重さばかりは、実際に手に持っていただかないと何とも言えませんから。」最后说：「まずはそこを確かめていただけるように、準備しますね。」\n推理：「そこ」指重量。要让店主亲手拿着试，就得先做出一个实物；烧一次要三周，时间紧，所以先试烧一个盘子。颜色店主说「お任せします」，尺寸「後からでも調整がきく」，报价「全部決まってから」。\n容易错：她原本想寄的色样；量吧台是店主那边的事，而且要等下周。",
+   "en": "Evidence: The potter says: 「重さばかりは、実際に手に持っていただかないと何とも言えませんから。」 and finally: 「まずはそこを確かめていただけるように、準備しますね。」\nReasoning: 「そこ」 is the weight. For the owner to hold and judge it, a real plate must exist, and a firing takes three weeks, so she will first make a trial plate. The colour is left to her (「お任せします」), the size 「後からでも調整がきく」, and the quote comes 「全部決まってから」.\nTrap: the colour samples she had planned to send; the counter width is the owner's side and waits until next week."
+  },
+  "wrong": [
+   {
+    "zh": "颜色店主说「お任せします」，不需要色样了。",
+    "en": "The owner leaves the colour to her, so samples aren't needed."
+   },
+   {
+    "zh": "吧台还在施工，宽度下周由店主告诉她。",
+    "en": "The counter is still being built; the owner will tell her the width next week."
+   },
+   {
+    "zh": "报价「全部決まってから」才出。",
+    "en": "The quote comes only once everything is decided."
+   },
+   null
+  ],
+  "traps": [
+   "later",
+   "someone-else",
+   "denied-guess"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-104",
+  "type": "kadai",
+  "scene": "家で、母親と大学生の息子が、祖父の家の片付けについて話しています。",
+  "question": "息子は、この週末、まず何をしますか。",
+  "lines": [
+   [
+    "F",
+    "おじいちゃん、来月こっちに越してくるでしょう。あの家は売りに出すから、それまでに片付けないといけないのよ。週末、手伝ってくれる？"
+   ],
+   [
+    "M",
+    "いいよ。あの大量の本、ネットで売ろうか。俺、やり方分かるし。"
+   ],
+   [
+    "F",
+    "それがね、おじいちゃん、一冊ずつ自分で見て決めたいんだって。あれは本人に任せましょう。"
+   ],
+   [
+    "M",
+    "ふうん。じゃあ、家具とかはどうするの。業者に頼むんでしょ？"
+   ],
+   [
+    "F",
+    "引っ越しの荷物が出たあとに来てもらうことになってるの。もう日にちも決めてあるし。"
+   ],
+   [
+    "M",
+    "じゃ、庭のほうか。あの柿の木、伸び放題だよね。"
+   ],
+   [
+    "F",
+    "木は、買う人が残したいって言うかもしれないから、そのままでと思ってたんだけど……。昨日お隣さんに会ったら、枝があちらの屋根にかかって、落ち葉で雨どいが詰まっちゃったんですって。ずいぶん困ってらっしゃるみたいで。"
+   ],
+   [
+    "M",
+    "家が売れるのを待ってたら、いつになるか分かんないもんね。"
+   ],
+   [
+    "F",
+    "そうなのよ。全部とは言わないから。"
+   ],
+   [
+    "M",
+    "分かった。脚立、おじいちゃんちにあったよね。古いアルバムは？"
+   ],
+   [
+    "F",
+    "あれは、こっちに落ち着いてから、おじいちゃんがゆっくり見たいって。"
+   ]
+  ],
+  "options": [
+   "本をネットで売る",
+   "隣に出た枝を切る",
+   "片付けの業者を呼ぶ",
+   "アルバムを整理する"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "家里，母亲和上大学的儿子在谈收拾外公家的事。",
+    "question": "儿子这个周末首先要做什么？",
+    "lines": [
+     "外公下个月要搬到这边来吧。那栋房子要卖掉，在那之前得收拾好。周末能来帮忙吗？",
+     "行啊。那一大堆书，在网上卖掉吧？我知道怎么弄。",
+     "这个嘛，外公说想一本一本自己看了再决定。那个就交给他本人吧。",
+     "哦。那家具什么的怎么办？要请专门的公司吧？",
+     "已经说好等搬家的行李运走以后请他们来。日子也定好了。",
+     "那就是院子了。那棵柿子树长得乱七八糟的。",
+     "树嘛，买主可能想留着，我本来想就那样放着……昨天碰到邻居，说树枝伸到他们家屋顶上，落叶把排水槽都堵了。看样子很为难。",
+     "要是等房子卖出去，都不知道要到什么时候呢。",
+     "就是啊。也不是说要全砍掉。",
+     "知道了。外公家有梯凳吧。旧相册呢？",
+     "那个外公说等在这边安顿好了再慢慢看。"
+    ],
+    "options": [
+     "在网上卖书",
+     "砍掉伸到邻居家的树枝",
+     "叫收拾的公司来",
+     "整理相册"
+    ]
+   },
+   "en": {
+    "scene": "At home, a mother and her son, a university student, are talking about clearing out his grandfather's house.",
+    "question": "What will the son do first this weekend?",
+    "lines": [
+     "Grandpa's moving over here next month, right? The house is going on sale, so we have to clear it out before then. Can you help at the weekend?",
+     "Sure. Shall I sell that mountain of books online? I know how to do it.",
+     "Well, Grandpa says he wants to look through them one by one himself and decide. Let's leave that to him.",
+     "Hm. So what about the furniture and stuff? You're getting a company in, right?",
+     "They're coming after the removal van has taken his things. The date's already fixed.",
+     "Then the garden. That persimmon tree's completely overgrown.",
+     "I thought we'd leave the tree, since a buyer might want to keep it... But I met the neighbour yesterday, and the branches are over their roof and the leaves have blocked their gutter. They seem really bothered.",
+     "If we wait for the house to sell, who knows when that'll be.",
+     "Exactly. I don't mean the whole tree.",
+     "OK. There's a stepladder at Grandpa's, isn't there? What about the old albums?",
+     "Grandpa wants to go through those slowly once he's settled here."
+    ],
+    "options": [
+     "Sell the books online",
+     "Cut the branches hanging next door",
+     "Call in a clearance company",
+     "Sort out the albums"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：母亲说邻居家「枝があちらの屋根にかかって、落ち葉で雨どいが詰まっちゃった」，又说「全部とは言わないから」。儿子回答「分かった。脚立…」。\n推理：母亲本来想把树留给买主决定，但邻居很为难，等房子卖掉又不知要多久。「全部とは言わないから」＝不用整棵砍，只处理伸到邻居家的部分；儿子问梯凳，说明他要去剪枝。\n容易错：书由外公自己决定；公司已经约好；相册以后外公自己看。",
+   "en": "Evidence: The mother says the neighbours' 「枝があちらの屋根にかかって、落ち葉で雨どいが詰まっちゃった」 and adds 「全部とは言わないから」. The son answers 「分かった。脚立…」.\nReasoning: She meant to leave the tree for a buyer to decide, but the neighbours are bothered and a sale may take a long time. 「全部とは言わないから」 means not the whole tree, only what hangs over next door; asking about the stepladder shows he will cut the branches.\nTrap: the books are Grandpa's to decide; the company is already booked; the albums are for Grandpa later."
+  },
+  "wrong": [
+   {
+    "zh": "外公想「一冊ずつ自分で見て決めたい」，交给他本人。",
+    "en": "Grandpa wants to go through the books himself."
+   },
+   null,
+   {
+    "zh": "公司「もう日にちも決めてあるし」，搬家后才来。",
+    "en": "The company is already booked for after the move."
+   },
+   {
+    "zh": "相册外公说「こっちに落ち着いてから」再看。",
+    "en": "Grandpa will look at the albums after he settles in."
+   }
+  ],
+  "traps": [
+   "someone-else",
+   "done-already",
+   "later"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-105",
+  "type": "kadai",
+  "scene": "ホームページの制作会社で、女の上司と男の人が、ある歯科医院のサイトについて話しています。",
+  "question": "男の人はこのあとまず何をしますか。",
+  "lines": [
+   [
+    "F",
+    "山田歯科のサイト、新しくして三か月なのに問い合わせが増えないって、院長先生から電話があったの。"
+   ],
+   [
+    "M",
+    "やっぱり、ネットで予約できないと駄目なんじゃないですか。"
+   ],
+   [
+    "F",
+    "それは前にも断られたでしょう。予約は必ず電話で、話を聞いてから受けたいって。そこは譲れないそうよ。"
+   ],
+   [
+    "M",
+    "そうでしたね。じゃあ、文章がまだ長すぎるとか。"
+   ],
+   [
+    "F",
+    "先月かなり削ったじゃない。記録を見るとね、半分以上の人が、最初の画面を数秒で閉じちゃってるの。読む以前の問題なのよ。"
+   ],
+   [
+    "M",
+    "待合室の写真ですよね。先生がご自分が写るのは嫌だとおっしゃって、仕方なくあれにしたんですけど。"
+   ],
+   [
+    "F",
+    "誰もいない待合室って、寂しいのよね。でね、この春から娘さんが歯科衛生士として入られたんですって。娘さんと一緒なら、写ってもいいそうよ。"
+   ],
+   [
+    "M",
+    "へえ、それは大きいですね。地図は今のままでいいですか。"
+   ],
+   [
+    "F",
+    "駅の目の前だもの、大丈夫よ。"
+   ],
+   [
+    "M",
+    "じゃあ、さっそく先生のご都合を伺ってみます。"
+   ]
+  ],
+  "options": [
+   "撮影の日を決める",
+   "予約の機能を付ける",
+   "文章を短くする",
+   "地図を詳しくする"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "网站制作公司里，女上司和男人在谈一家牙科诊所的网站。",
+    "question": "男人接下来首先要做什么？",
+    "lines": [
+     "山田牙科的网站改版三个月了，咨询却不见增加，院长打电话来说了。",
+     "果然还是得能在网上预约才行吧？",
+     "那个以前就被拒绝了吧。院长说预约一定要通过电话，先听听情况再接。这一点不能让步。",
+     "是啊。那会不会是文字还太长？",
+     "上个月不是删了很多吗。看访问记录，一半以上的人几秒钟就把首页关掉了。是还没读就出了问题。",
+     "是候诊室的照片吧。院长说不愿意自己上镜，没办法才用了那张。",
+     "空无一人的候诊室，看着冷清啊。还有，听说今年春天他女儿作为牙科卫生士来上班了。和女儿一起的话，他愿意上镜。",
+     "哦，那可是大事。地图就照现在这样可以吗？",
+     "就在车站正对面嘛，没问题。",
+     "那我这就去问问院长什么时候方便。"
+    ],
+    "options": [
+     "定下拍摄的日子",
+     "加上预约功能",
+     "把文字改短",
+     "把地图做得更详细"
+    ]
+   },
+   "en": {
+    "scene": "At a web design company, a female manager and a man are talking about a dental clinic's website.",
+    "question": "What will the man do first?",
+    "lines": [
+     "The director of Yamada Dental called: three months since the new site and still no rise in enquiries.",
+     "Surely it's no good unless people can book online?",
+     "He already turned that down, remember? He wants every booking by phone, after hearing the patient out. He won't budge on that.",
+     "That's right. Then maybe the text is still too long?",
+     "We cut a lot last month. The logs show more than half of visitors close the first screen within seconds. The problem comes before any reading.",
+     "That's the waiting-room photo. The director said he didn't want to be in the picture, so we had no choice.",
+     "An empty waiting room looks a bit lonely. And his daughter joined this spring as a dental hygienist. He says he'll be photographed if it's with her.",
+     "Oh, that makes a big difference. Is the map fine as it is?",
+     "It's right in front of the station. It's fine.",
+     "Then I'll ask him straight away when suits him."
+    ],
+    "options": [
+     "Fix a date for the photo shoot",
+     "Add a booking feature",
+     "Shorten the text",
+     "Make the map more detailed"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：上司说访问者「最初の画面を数秒で閉じちゃってる」，首页是「誰もいない待合室」的照片；又说院长「娘さんと一緒なら、写ってもいい」。男的说「さっそく先生のご都合を伺ってみます」。\n推理：问题出在首页给人的第一印象。以前院长不肯上镜才用了空候诊室，现在他愿意和女儿一起拍，所以要重拍首页照片；问院长「ご都合」就是定拍摄的日子。\n容易错：院长不肯让步的网上预约；上个月已经删过的文字；在车站对面不用改的地图。",
+   "en": "Evidence: The manager says visitors 「最初の画面を数秒で閉じちゃってる」, and the first screen is a photo of an empty waiting room; she adds that the dentist 「娘さんと一緒なら、写ってもいい」. The man says 「さっそく先生のご都合を伺ってみます」.\nReasoning: The problem is the first impression of the top page. They used the empty waiting room only because the dentist refused to be photographed; now he agrees if his daughter is with him, so a new photo is needed, and asking when suits him means fixing the shoot date.\nTrap: online booking, which the dentist won't accept; the text, already cut last month; the map, unnecessary right by the station."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "院长坚持电话预约，「そこは譲れない」。",
+    "en": "The dentist insists on phone bookings and won't budge."
+   },
+   {
+    "zh": "文字「先月かなり削った」，而且访客还没读就关掉了。",
+    "en": "The text was cut last month, and visitors leave before reading."
+   },
+   {
+    "zh": "诊所「駅の目の前」，没人迷路，地图照旧。",
+    "en": "The clinic is right by the station; the map stays."
+   }
+  ],
+  "traps": [
+   "not-possible",
+   "done-already"
+  ]
+ }
+]

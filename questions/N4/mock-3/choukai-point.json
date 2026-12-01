@@ -1,0 +1,714 @@
+[
+ {
+  "id": "n4-m3-ck-201",
+  "type": "point",
+  "scene": "男の 人と 女の 人が 話して います。",
+  "question": "女の 人は どうして 日本語の クラスを かえましたか。",
+  "lines": [
+   [
+    "M",
+    "リンさん、日本語の クラス、夜から 朝に かえたんだって？"
+   ],
+   [
+    "F",
+    "はい。先週から 朝 七時の クラスに 行って います。"
+   ],
+   [
+    "M",
+    "七時？ 早いね。夜の クラスの 先生、きびしかったの？"
+   ],
+   [
+    "F",
+    "いいえ、先生は とても やさしかったです。教室も 会社から 近くて べんりだったんですけど、新しい 仕事を はじめてから、帰りが 毎日 九時ごろに なって しまって。"
+   ],
+   [
+    "M",
+    "それじゃ、間に合わないね。"
+   ],
+   [
+    "F",
+    "ええ。でも、朝の クラスは 人が 少ないので、先生に たくさん 質問が できて、けっこう いいですよ。"
+   ]
+  ],
+  "options": [
+   "先生が きびしかったから",
+   "仕事の 帰りが おそく なったから",
+   "朝の クラスは 質問が しやすいから",
+   "夜の クラスは 会社から 遠いから"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "一个男人和一个女人在说话。",
+    "question": "女人为什么换了日语班？",
+    "lines": [
+     "林女士，听说你把日语班从晚上换到早上了？",
+     "是的。从上周开始去早上七点的班。",
+     "七点？好早啊。晚上那个班的老师很严吗？",
+     "不，老师很温柔。教室离公司也近，很方便，可是开始做新工作以后，每天都要九点左右才下班回去。",
+     "那就赶不上了。",
+     "是啊。不过早上的班人少，能向老师问很多问题，还挺好的。"
+    ],
+    "options": [
+     "因为老师很严",
+     "因为下班回去晚了",
+     "因为早上的班容易提问",
+     "因为晚上的班离公司远"
+    ]
+   },
+   "en": {
+    "scene": "A man and a woman are talking.",
+    "question": "Why did the woman change her Japanese class?",
+    "lines": [
+     "Lin, I heard you switched your Japanese class from evenings to mornings?",
+     "Yes. Since last week I've been going to the seven a.m. class.",
+     "Seven? That's early. Was the teacher of the evening class strict?",
+     "No, the teacher was very kind. The classroom was close to my office and convenient too, but since I started a new job I've been getting off around nine every day.",
+     "Then you wouldn't make it in time.",
+     "Right. But the morning class is small, so I can ask the teacher lots of questions. It's actually quite good."
+    ],
+    "options": [
+     "Because the teacher was strict",
+     "Because she now finishes work late",
+     "Because it's easier to ask questions in the morning class",
+     "Because the evening class was far from her office"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「新しい 仕事を はじめてから、帰りが 毎日 九時ごろに なって しまって。」男的接着说「それじゃ、間に合わないね」。\n推理：换班的原因是下班晚，赶不上晚上的班。早上的班能多提问，是换了以后发现的好处，不是原因。\n容易错：被否定的猜测；换班后的好处。",
+   "en": "Evidence: She says 「新しい 仕事を はじめてから、帰りが 毎日 九時ごろに なって しまって。」 and he replies 「それじゃ、間に合わないね」.\nReasoning: She switched because she now leaves work too late for the evening class. Being able to ask more questions is a good point she found after switching, not the reason.\nTrap: the guess she denies; the benefit found afterwards."
+  },
+  "wrong": [
+   {
+    "zh": "女的说老师「とても やさしかった」。",
+    "en": "She says the teacher was 「とても やさしかった」."
+   },
+   null,
+   {
+    "zh": "能多提问是换班以后的好处，不是换班的原因。",
+    "en": "Asking more questions is a benefit after switching, not why she switched."
+   },
+   {
+    "zh": "她说教室离公司「近くて べんり」，正相反。",
+    "en": "She says the classroom was 「近くて べんり」 — the opposite."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-202",
+  "type": "point",
+  "scene": "女の 人と 男の 人が 話して います。",
+  "question": "女の 人は だれと 旅行に 行きますか。",
+  "lines": [
+   [
+    "M",
+    "夏休みに 北海道へ 行くんだって？ だれと 行くの？"
+   ],
+   [
+    "F",
+    "はじめは 大学の 友だちと 三人で 行く つもりだったんだけど、二人とも アルバイトが 休めなく なっちゃって。"
+   ],
+   [
+    "M",
+    "じゃあ、一人で 行くの？"
+   ],
+   [
+    "F",
+    "一人は ちょっと さびしいから、母を さそったの。でも、母は 足が いたくて、長く 歩けないって。"
+   ],
+   [
+    "M",
+    "そうか。"
+   ],
+   [
+    "F",
+    "それで、姉に 話したら、ちょうど 休みが とれるって。だから、二人で 行く ことに したの。"
+   ]
+  ],
+  "options": [
+   "一人で",
+   "大学の 友だち",
+   "お母さん",
+   "お姉さん"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "一个女人和一个男人在说话。",
+    "question": "女人和谁去旅行？",
+    "lines": [
+     "听说你暑假要去北海道？和谁去？",
+     "本来打算和大学的朋友三个人去，结果她们两个打工都请不了假。",
+     "那你一个人去吗？",
+     "一个人有点寂寞，所以约了我妈妈。可是妈妈说脚疼，不能走太久。",
+     "这样啊。",
+     "后来跟我姐姐一说，她说正好能请到假。所以决定两个人去了。"
+    ],
+    "options": [
+     "一个人",
+     "大学的朋友",
+     "妈妈",
+     "姐姐"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking.",
+    "question": "Who is the woman going on the trip with?",
+    "lines": [
+     "I hear you are going to Hokkaido in the summer holidays. Who are you going with?",
+     "At first I was going with two university friends, but neither of them could get time off from their part-time jobs.",
+     "So are you going alone?",
+     "Going alone is a bit lonely, so I invited my mother. But she said her legs hurt and she can't walk for long.",
+     "I see.",
+     "So I told my older sister, and she said she could just take time off. So we decided to go together, the two of us."
+    ],
+    "options": [
+     "Alone",
+     "Her university friends",
+     "Her mother",
+     "Her older sister"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「姉に 話したら、ちょうど 休みが とれるって。だから、二人で 行く ことに したの。」\n推理：大学的朋友请不了假；一个人太寂寞；妈妈脚疼走不了太久。最后和姐姐两个人去。\n容易错：最初的计划（大学的朋友）；被否定的「一人で」；约了但去不了的妈妈。",
+   "en": "Evidence: She says 「姉に 話したら、ちょうど 休みが とれるって。だから、二人で 行く ことに したの。」\nReasoning: Her friends couldn't get time off; alone would be lonely; her mother's legs hurt. In the end she goes with her sister, just the two of them.\nTrap: the original plan (university friends), the rejected 「一人で」, and the mother who was asked but cannot go."
+  },
+  "wrong": [
+   {
+    "zh": "她说一个人有点寂寞，所以没有一个人去。",
+    "en": "She says going alone is lonely, so she isn't going alone."
+   },
+   {
+    "zh": "两个朋友打工都请不了假。",
+    "en": "Both friends couldn't get time off from their jobs."
+   },
+   {
+    "zh": "妈妈脚疼，不能走太久。",
+    "en": "Her mother's legs hurt and she can't walk for long."
+   },
+   null
+  ],
+  "traps": [
+   "denied-guess",
+   "not-possible"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-203",
+  "type": "point",
+  "scene": "会社で 女の 人と 男の 人が 話して います。",
+  "question": "男の 人の 自転車の かぎは どこに ありましたか。",
+  "lines": [
+   [
+    "F",
+    "おはよう。きのう なくした 自転車の かぎ、見つかった？"
+   ],
+   [
+    "M",
+    "うん、見つかったよ。"
+   ],
+   [
+    "F",
+    "よかった。どこに あったの？ かばんの 中？"
+   ],
+   [
+    "M",
+    "かばんの 中も コートの ポケットも 何回も 見たんだけど、なかったんだ。会社で おとしたかと 思って、ゆうべ ここにも 電話したんだよ。"
+   ],
+   [
+    "F",
+    "そうだったの。"
+   ],
+   [
+    "M",
+    "それが、けさ 出かける とき、くつを はいたら、何か 足に あたって……。くつの 中に 入って いたんだ。"
+   ]
+  ],
+  "options": [
+   "くつの 中",
+   "かばんの 中",
+   "コートの ポケット",
+   "会社"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "公司里一个女人和一个男人在说话。",
+    "question": "男人的自行车钥匙在哪里找到的？",
+    "lines": [
+     "早上好。昨天丢的自行车钥匙找到了吗？",
+     "嗯，找到了。",
+     "太好了。在哪里找到的？包里？",
+     "包里和外套口袋我都看了好几次，没有。我以为掉在公司了，昨晚还往这里打了电话。",
+     "原来是这样。",
+     "结果今天早上出门穿鞋的时候，觉得脚碰到了什么……原来在鞋子里。"
+    ],
+    "options": [
+     "鞋子里",
+     "包里",
+     "外套口袋",
+     "公司"
+    ]
+   },
+   "en": {
+    "scene": "At an office, a woman and a man are talking.",
+    "question": "Where was the man's bicycle key?",
+    "lines": [
+     "Morning. Did you find the bike key you lost yesterday?",
+     "Yes, I found it.",
+     "Great. Where was it? In your bag?",
+     "I checked my bag and my coat pockets again and again, but it wasn't there. I thought I might have dropped it at work, so I even called here last night.",
+     "Oh, did you?",
+     "Then this morning, when I put on my shoes to go out, something was pressing on my foot... It was inside my shoe."
+    ],
+    "options": [
+     "In his shoe",
+     "In his bag",
+     "In his coat pocket",
+     "At the office"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「くつを はいたら、何か 足に あたって……。くつの 中に 入って いたんだ。」\n推理：包里、外套口袋他看了好几次都没有；公司只是他以为掉了的地方，还打了电话。最后是在鞋子里找到的。\n容易错：找过但没有的地方；以为丢在那里的地方。",
+   "en": "Evidence: He says 「くつを はいたら、何か 足に あたって……。くつの 中に 入って いたんだ。」\nReasoning: He searched his bag and coat pockets many times without luck; the office is only where he thought he'd dropped it and called. It turned up in his shoe.\nTrap: places he searched in vain; the place he only suspected."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "包里他看了好几次都没有。",
+    "en": "He checked his bag many times; it wasn't there."
+   },
+   {
+    "zh": "外套口袋里也没有。",
+    "en": "It wasn't in his coat pocket either."
+   },
+   {
+    "zh": "他只是以为掉在公司，打了电话，钥匙不在公司。",
+    "en": "He only thought he'd dropped it at work and called; it wasn't there."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-204",
+  "type": "point",
+  "scene": "男の 人と 女の 人が 話して います。",
+  "question": "女の 人が 駅前の 店に きめた いちばんの 理由は 何ですか。",
+  "lines": [
+   [
+    "M",
+    "土曜日の 食事会、駅前の 店に したんだって？ あそこ、安いから？"
+   ],
+   [
+    "F",
+    "安いのも うれしいけど、それより 山田さんの ことを 考えたの。"
+   ],
+   [
+    "M",
+    "山田さん？"
+   ],
+   [
+    "F",
+    "先月 足を けがして、まだ かいだんが つらいんだって。前に 行った 店は にかいで、エレベーターが なかったでしょう。駅前の 店なら いっかいだから。"
+   ],
+   [
+    "M",
+    "ああ、なるほど。料理も おいしいしね。"
+   ],
+   [
+    "F",
+    "うん。駅から すぐだから、みんな 来やすいと 思うし。"
+   ]
+  ],
+  "options": [
+   "ねだんが 安いから",
+   "料理が おいしいから",
+   "店が 一かいに あるから",
+   "駅から 近いから"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "一个男人和一个女人在说话。",
+    "question": "女人选定车站前那家店的最主要原因是什么？",
+    "lines": [
+     "听说星期六的聚餐定在车站前那家店了？因为那里便宜？",
+     "便宜也挺好，不过主要是考虑到了山田。",
+     "山田？",
+     "他上个月脚受了伤，听说上下楼梯还很吃力。以前去的那家店在二楼，没有电梯吧。车站前那家在一楼。",
+     "啊，原来如此。菜也好吃嘛。",
+     "嗯。离车站很近，我想大家来也方便。"
+    ],
+    "options": [
+     "因为价格便宜",
+     "因为菜好吃",
+     "因为店在一楼",
+     "因为离车站近"
+    ]
+   },
+   "en": {
+    "scene": "A man and a woman are talking.",
+    "question": "What is the main reason the woman chose the restaurant in front of the station?",
+    "lines": [
+     "I hear you picked the place in front of the station for Saturday's dinner. Because it's cheap?",
+     "Cheap is nice too, but I was really thinking about Yamada.",
+     "Yamada?",
+     "He hurt his leg last month and apparently stairs are still hard for him. The place we went before was on the second floor with no lift, remember? The one by the station is on the ground floor.",
+     "Ah, I see. And the food's good, too.",
+     "Yeah. It's right by the station, so it's easy for everyone to get to."
+    ],
+    "options": [
+     "Because it's cheap",
+     "Because the food is good",
+     "Because it's on the ground floor",
+     "Because it's close to the station"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「安いのも うれしいけど、それより 山田さんの ことを 考えたの。」又说「駅前の 店なら いっかいだから。」\n推理：「〜も……けど、それより」表示后面才是主要的。山田脚受伤爬楼梯吃力，这家店在一楼，不用上楼梯。便宜、好吃、离车站近都是附带的好处。\n容易错：也说到了、但不是最主要原因的几点。",
+   "en": "Evidence: She says 「安いのも うれしいけど、それより 山田さんの ことを 考えたの。」 and 「駅前の 店なら いっかいだから。」\nReasoning: 「〜も……けど、それより」 puts the main point after it. Yamada's injured leg makes stairs hard, and this place is on the ground floor. Price, food and location are extra pluses.\nTrap: points that are mentioned but aren't the main reason."
+  },
+  "wrong": [
+   {
+    "zh": "她说便宜也好，但用「それより」引出了更重要的理由。",
+    "en": "She says cheap is nice, but 「それより」 introduces the more important reason."
+   },
+   {
+    "zh": "好吃是男的补充的，不是她选店的主要原因。",
+    "en": "The good food is the man's remark, not her main reason."
+   },
+   null,
+   {
+    "zh": "离车站近是她最后补充的附带好处。",
+    "en": "Being near the station is an extra point she adds at the end."
+   }
+  ],
+  "traps": [
+   "half-right",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-205",
+  "type": "point",
+  "scene": "会社で 男の 人と 女の 人が 話して います。",
+  "question": "女の 人は 今、一週間に 何回 プールに 行って いますか。",
+  "lines": [
+   [
+    "M",
+    "田中さんは 毎日 プールで およいで いるそうですね。"
+   ],
+   [
+    "F",
+    "前は そうでしたが、今は 仕事が いそがしくて、毎日は 行けないんです。"
+   ],
+   [
+    "M",
+    "そうですか。"
+   ],
+   [
+    "F",
+    "今は 火曜日と 金曜日の 夜と、それから 土曜日の 朝に 行って います。日曜日は 人が 多いので、行きません。"
+   ],
+   [
+    "M",
+    "それでも よく 行って いますね。"
+   ],
+   [
+    "F",
+    "でも、来月から 火曜日は 英語の 教室に 通うので、一回 へって しまいます。"
+   ]
+  ],
+  "options": [
+   "毎日",
+   "一回",
+   "二回",
+   "三回"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "公司里一个男人和一个女人在说话。",
+    "question": "女人现在一周去几次游泳池？",
+    "lines": [
+     "听说田中你每天都在游泳池游泳。",
+     "以前是这样，不过现在工作忙，没法每天去。",
+     "这样啊。",
+     "现在是星期二和星期五晚上，还有星期六早上去。星期天人多，不去。",
+     "那也去得挺勤的。",
+     "不过下个月开始星期二要去上英语课，就少一次了。"
+    ],
+    "options": [
+     "每天",
+     "一次",
+     "两次",
+     "三次"
+    ]
+   },
+   "en": {
+    "scene": "At an office, a man and a woman are talking.",
+    "question": "How many times a week does the woman go to the pool now?",
+    "lines": [
+     "I hear you swim at the pool every day, Ms Tanaka.",
+     "I used to, but now work is busy and I can't go every day.",
+     "I see.",
+     "Now I go on Tuesday and Friday evenings, and on Saturday mornings. Sundays are crowded, so I don't go then.",
+     "That's still quite often.",
+     "But from next month I'll be going to English classes on Tuesdays, so it'll be one time fewer."
+    ],
+    "options": [
+     "Every day",
+     "Once",
+     "Twice",
+     "Three times"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「今は 火曜日と 金曜日の 夜と、それから 土曜日の 朝に 行って います。」\n推理：现在是星期二、星期五晚上和星期六早上，共三次。每天是以前；下个月星期二去上英语课，才会变成两次。问的是「今」。\n容易错：以前的情况；下个月以后的次数。",
+   "en": "Evidence: She says 「今は 火曜日と 金曜日の 夜と、それから 土曜日の 朝に 行って います。」\nReasoning: Tuesday and Friday evenings plus Saturday morning — three times now. Every day was before; it drops to twice only from next month, when Tuesdays go to English class. The question asks about 「今」.\nTrap: what she used to do; the count from next month."
+  },
+  "wrong": [
+   {
+    "zh": "每天去是以前，现在工作忙去不了。",
+    "en": "Every day was before; work keeps her from it now."
+   },
+   {
+    "zh": "现在一周去三次，不是一次。",
+    "en": "She goes three times a week now, not once."
+   },
+   {
+    "zh": "两次是下个月开始的情况，现在还是三次。",
+    "en": "Twice is from next month; now it's still three."
+   },
+   null
+  ],
+  "traps": [
+   "number",
+   "tense"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-206",
+  "type": "point",
+  "scene": "パーティーで 男の 人と 女の 人が 話して います。",
+  "question": "女の 人が 作った ケーキは どれですか。",
+  "lines": [
+   [
+    "M",
+    "林さん、ケーキを 作って 来たんでしょう？ どれ？ この まるいの？"
+   ],
+   [
+    "F",
+    "ううん、その まるいのは 店で 買って 来たの。私のは しかくいの。"
+   ],
+   [
+    "M",
+    "しかくいのは 二つ あるけど……。いちごが のって いる ほう？"
+   ],
+   [
+    "F",
+    "いちごは 高かったから、今日は のせなかったの。その となりの ほうよ。"
+   ],
+   [
+    "M",
+    "へえ、お店で 買ったのかと 思った。"
+   ]
+  ],
+  "options": [
+   "まるい・いちご あり",
+   "まるい・いちご なし",
+   "しかくい・いちご なし",
+   "しかくい・いちご あり"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A round cake on a plate, topped with several strawberries.",
+   "Simple black-and-white line drawing, no text. A round cake on a plate, with plain white cream on top and no fruit.",
+   "Simple black-and-white line drawing, no text. A square cake on a plate, with plain white cream on top and no fruit.",
+   "Simple black-and-white line drawing, no text. A square cake on a plate, topped with several strawberries."
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "聚会上一个男人和一个女人在说话。",
+    "question": "女人做的蛋糕是哪个？",
+    "lines": [
+     "林女士，你做了蛋糕带来的吧？哪个？这个圆的？",
+     "不是，那个圆的是在店里买来的。我做的是方的。",
+     "方的有两个……上面放着草莓的那个？",
+     "草莓太贵了，今天没放。是它旁边那个。",
+     "哇，我还以为是店里买的呢。"
+    ],
+    "options": [
+     "圆的・有草莓",
+     "圆的・没有草莓",
+     "方的・没有草莓",
+     "方的・有草莓"
+    ]
+   },
+   "en": {
+    "scene": "At a party, a man and a woman are talking.",
+    "question": "Which cake did the woman make?",
+    "lines": [
+     "Ms Hayashi, you made a cake and brought it, didn't you? Which one? This round one?",
+     "No, the round one is from a shop. Mine is the square one.",
+     "There are two square ones... The one with strawberries on top?",
+     "Strawberries were expensive, so I didn't put any on today. It's the one next to it.",
+     "Wow, I thought it was from a shop."
+    ],
+    "options": [
+     "Round, with strawberries",
+     "Round, no strawberries",
+     "Square, no strawberries",
+     "Square, with strawberries"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「私のは しかくいの。」又说「いちごは 高かったから、今日は のせなかったの。」\n推理：圆的是店里买的；方的有两个，放草莓的那个被她否定了，她的是旁边没有草莓的方蛋糕。\n容易错：被否定的猜测；旁边那块蛋糕的特征。",
+   "en": "Evidence: She says 「私のは しかくいの。」 and 「いちごは 高かったから、今日は のせなかったの。」\nReasoning: The round one is from a shop; of the two square ones she rules out the one with strawberries, so hers is the square cake without strawberries.\nTrap: the denied guesses; the features of the cake next to it."
+  },
+  "wrong": [
+   {
+    "zh": "圆的是店里买的，而且她的蛋糕没有草莓。",
+    "en": "The round one is from a shop, and hers has no strawberries."
+   },
+   {
+    "zh": "圆的是店里买的。",
+    "en": "The round one was bought at a shop."
+   },
+   null,
+   {
+    "zh": "她说草莓贵，今天没放；有草莓的是旁边那块。",
+    "en": "She didn't use strawberries today; the one with strawberries is the other cake."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "other-option-attribute"
+  ]
+ },
+ {
+  "id": "n4-m3-ck-207",
+  "type": "point",
+  "scene": "学校の 前で 男の 人と 女の 人が 話して います。",
+  "question": "女の 人の むすめは どの 子ですか。",
+  "lines": [
+   [
+    "M",
+    "山下さん、こんにちは。おじょうさんの おむかえですか。"
+   ],
+   [
+    "F",
+    "ええ。今日は 帰りに いっしょに 買い物に 行くんです。"
+   ],
+   [
+    "M",
+    "おじょうさんは どの 子ですか。あの かみの 長い 子ですか。"
+   ],
+   [
+    "F",
+    "いいえ、うちの 子は 先週 かみを みじかく 切ったんです。"
+   ],
+   [
+    "M",
+    "じゃあ、あの ぼうしを かぶって いる 子ですか。"
+   ],
+   [
+    "F",
+    "ぼうしの 子の となりに いる 子です。けさ ぼうしを わすれて 行ったので、今日は かぶって いないんです。"
+   ],
+   [
+    "M",
+    "ああ、あの 子ですね。"
+   ]
+  ],
+  "options": [
+   "かみが みじかい・ぼうし なし",
+   "かみが 長い・ぼうし あり",
+   "かみが 長い・ぼうし なし",
+   "かみが みじかい・ぼうし あり"
+  ],
+  "optionImages": [
+   "Simple black-and-white line drawing, no text. A young girl standing, facing forward, with short hair, wearing no hat, carrying a school backpack.",
+   "Simple black-and-white line drawing, no text. A young girl standing, facing forward, with long hair, wearing a hat, carrying a school backpack.",
+   "Simple black-and-white line drawing, no text. A young girl standing, facing forward, with long hair, wearing no hat, carrying a school backpack.",
+   "Simple black-and-white line drawing, no text. A young girl standing, facing forward, with short hair, wearing a hat, carrying a school backpack."
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "学校门口一个男人和一个女人在说话。",
+    "question": "女人的女儿是哪个孩子？",
+    "lines": [
+     "山下太太，您好。来接女儿吗？",
+     "是的。今天放学后要一起去买东西。",
+     "您女儿是哪个孩子？是那个长头发的孩子吗？",
+     "不是，我家孩子上周把头发剪短了。",
+     "那是那个戴着帽子的孩子吗？",
+     "是戴帽子那个孩子旁边的。她今天早上忘了带帽子，所以今天没戴。",
+     "啊，是那个孩子啊。"
+    ],
+    "options": [
+     "短发・没戴帽子",
+     "长发・戴帽子",
+     "长发・没戴帽子",
+     "短发・戴帽子"
+    ]
+   },
+   "en": {
+    "scene": "In front of a school, a man and a woman are talking.",
+    "question": "Which child is the woman's daughter?",
+    "lines": [
+     "Hello, Mrs Yamashita. Here to pick up your daughter?",
+     "Yes. We're going shopping together on the way home today.",
+     "Which one is your daughter? That girl with long hair?",
+     "No, my daughter had her hair cut short last week.",
+     "Then is it that girl wearing a hat?",
+     "It's the girl next to the one in the hat. She forgot her hat this morning, so she isn't wearing one today.",
+     "Ah, that girl."
+    ],
+    "options": [
+     "Short hair, no hat",
+     "Long hair, hat",
+     "Long hair, no hat",
+     "Short hair, hat"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「うちの 子は 先週 かみを みじかく 切ったんです。」又说「けさ ぼうしを わすれて 行ったので、今日は かぶって いないんです。」\n推理：头发上周剪短了；帽子今天忘带，没戴。所以是短发、没戴帽子的孩子。\n容易错：被否定的猜测；旁边戴帽子的孩子的特征。",
+   "en": "Evidence: She says 「うちの 子は 先週 かみを みじかく 切ったんです。」 and 「けさ ぼうしを わすれて 行ったので、今日は かぶって いないんです。」\nReasoning: Her hair was cut short last week, and she forgot her hat today. So: short hair, no hat.\nTrap: the denied guesses; the features of the girl in the hat beside her."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "女儿上周剪了短发，今天也没戴帽子。",
+    "en": "Her daughter cut her hair short last week and isn't wearing a hat today."
+   },
+   {
+    "zh": "女儿上周已经把头发剪短了。",
+    "en": "Her daughter's hair was cut short last week."
+   },
+   {
+    "zh": "戴帽子的是旁边的孩子，女儿今天忘了带帽子。",
+    "en": "The girl in the hat is the one next to her; her daughter forgot her hat today."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "other-option-attribute"
+  ]
+ }
+]

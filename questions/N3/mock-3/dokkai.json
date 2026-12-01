@@ -1,0 +1,691 @@
+[
+ {
+  "id": "n3-m3-p1",
+  "type": "bunshou",
+  "difficulty": 2,
+  "intro": "次の文章は、日本に住む留学生が書いた作文である。",
+  "passage": "日本に来て半年ほどたったころ、アパートのお風呂が壊れて、一週間使えなくなった。困っていたら、大家さんが近くの銭湯を教えてくれた。銭湯というのは、お金を払って入る大きなお風呂のことだ。\n最初は、知らない人と一緒にお風呂に入るのが恥ずかしくて、なかなか中に入れなかった。私の国には、みんなで入るお風呂がない[[1]]。[[2]]、思い切って入ってみると、大きなお風呂はとても気持ちがよかった。近所のおじいさんが、体を洗ってから湯に入ることや、タオルを湯に入れてはいけないことを親切に教えてくれた。\n何度か通ううちに、顔を覚えてもらい、お風呂の中で話をする[[3]]。お年寄りから町の昔の話を聞いたり、私の国のことを質問されたりする。アパートでは隣の人と話すこともほとんどないので、銭湯は、私にとって町の人とつながる大切な場所になった。\nお風呂はもうとっくに直ったが、今でも週に一度は銭湯に行く[[4]]。大家さんに銭湯を教えてもらわなかったら、この町をこんなに好きにはならなかったかもしれない。",
+  "tr": {
+   "zh": "来日本大约半年的时候，公寓的浴室坏了，一个星期不能用。正发愁的时候，房东告诉了我附近的一家钱汤。钱汤就是付钱进去洗澡的大浴池。\n一开始，和不认识的人一起泡澡让我觉得很难为情，迟迟不敢进去。因为我的国家没有大家一起泡的浴池。可是，鼓起勇气进去一看，大浴池非常舒服。附近的一位老爷爷还热心地告诉我，要先洗干净身体再进浴池，毛巾不能放进热水里。\n去了几次以后，大家记住了我的脸，我开始在浴池里和人聊天了。我听老人们讲小镇过去的事，他们也问我关于我国家的事。在公寓里，我和邻居几乎不说话，所以对我来说，钱汤成了和镇上的人联系起来的重要地方。\n浴室早就修好了，但我现在仍然坚持每周至少去一次钱汤。如果房东没有告诉我钱汤，我也许不会这么喜欢这个小镇。",
+   "en": "About six months after I came to Japan, the bath in my flat broke and couldn't be used for a week. While I was wondering what to do, my landlord told me about a sentō nearby. A sentō is a large public bath you pay to use.\nAt first I was embarrassed to bathe with strangers and couldn't bring myself to go in, because in my country there are no baths that everyone shares. But when I finally plucked up the courage, the big bath felt wonderful. An old man from the neighbourhood kindly explained that you wash before getting into the water and must never put your towel in it.\nAfter going a few times, people began to recognise me, and I started chatting in the bath. I hear old people's stories about the town in the past, and they ask me about my country. In my flat I hardly ever talk to my neighbours, so the sentō has become an important place where I connect with people in the town.\nMy bath was fixed long ago, but I still make a point of going to the sentō at least once a week. If my landlord hadn't told me about it, I might never have come to love this town so much."
+  },
+  "questions": [
+   {
+    "options": [
+     "はずだ",
+     "からだ",
+     "ことだ",
+     "ものだ"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "依据：前一句「恥ずかしくて、なかなか中に入れなかった」，空格这句「私の国には、みんなで入るお風呂がない」说明为什么难为情。\n推理：句子是在补充说明前面的原因，用「〜からだ」（是因为……）。「はずだ」是推测，可作者对自己国家的情况很清楚，不需要推测。",
+     "en": "Evidence: the sentence before, 「恥ずかしくて、なかなか中に入れなかった」, and the blank sentence 「私の国には、みんなで入るお風呂がない」, which says why.\nReasoning: the sentence explains the reason for what came before, so 「〜からだ」 (it's because …). 「はずだ」 is a guess, but the writer knows the facts about their own country."
+    },
+    "wrong": [
+     {
+      "zh": "「はずだ」是根据推断“应该……”，作者说自己国家的事不需要推测，也不能说明前面的原因。",
+      "en": "「はずだ」 is a deduction ('should be'); the writer needn't guess about their own country, and it doesn't give the reason."
+     },
+     null,
+     {
+      "zh": "「ことだ」表示忠告“应该……”（「早く寝ることだ」），这里不是在给建议。",
+      "en": "「ことだ」 gives advice (「早く寝ることだ」); no advice is being given here."
+     },
+     {
+      "zh": "「ものだ」表示一般道理或感慨，不能用来说明前一句的原因。",
+      "en": "「ものだ」 states a general truth or feeling; it can't explain the previous sentence."
+     }
+    ]
+   },
+   {
+    "options": [
+     "たとえば",
+     "それに",
+     "そのため",
+     "ところが"
+    ],
+    "answer": 3,
+    "why": {
+     "zh": "依据：前面「恥ずかしくて、なかなか中に入れなかった」，后面「思い切って入ってみると、…とても気持ちがよかった」。\n推理：先是害怕、犹豫，结果却和预想相反——很舒服。表示“没想到却……”的转折用「ところが」。",
+     "en": "Evidence: before the blank, 「恥ずかしくて、なかなか中に入れなかった」; after it, 「思い切って入ってみると、…とても気持ちがよかった」.\nReasoning: the writer was hesitant, but the result was the opposite of what they feared. An unexpected turn like this takes 「ところが」."
+    },
+    "wrong": [
+     {
+      "zh": "「たとえば」用来举例，后面的内容不是前面的例子。",
+      "en": "「たとえば」 introduces an example, and what follows isn't an example of what came before."
+     },
+     {
+      "zh": "「それに」是追加同方向的内容，可前后一个是难为情、一个是很舒服，方向相反。",
+      "en": "「それに」 adds something in the same direction, but embarrassment and enjoyment point opposite ways."
+     },
+     {
+      "zh": "「そのため」表示因果，“因为没有这样的浴池，所以进去一看很舒服”说不通。",
+      "en": "「そのため」 marks cause and effect; 'because there are no such baths, it felt good' makes no sense."
+     },
+     null
+    ]
+   },
+   {
+    "options": [
+     "ようになった",
+     "ところだった",
+     "ばかりだった",
+     "までだった"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「何度か通ううちに、顔を覚えてもらい」，后面又说「お年寄りから町の昔の話を聞いたり…する」，现在常常聊天。\n推理：去了几次后，从不说话变成能聊天，是自然发生的变化，用「〜ようになった」（变得……了）。",
+     "en": "Evidence: 「何度か通ううちに、顔を覚えてもらい」, and then 「お年寄りから町の昔の話を聞いたり…する」: chatting is now a regular thing.\nReasoning: after a few visits the writer went from silence to conversation, a change that came about naturally, so 「〜ようになった」 (came to …)."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "「ところだった」是“差一点就……”，可后文说真的常常聊天。",
+      "en": "「ところだった」 is 'nearly did', but the text says the chatting really happens."
+     },
+     {
+      "zh": "「ばかりだった」是“光是……/刚刚……”，和「何度か通ううちに」表示的变化不符。",
+      "en": "「ばかりだった」 is 'did nothing but / had just', which doesn't fit the change shown by 「何度か通ううちに」."
+     },
+     {
+      "zh": "「までだった」不能这样接在动词后面表示变化，意思不通。",
+      "en": "「までだった」 can't follow the verb like this to show a change; it makes no sense."
+     }
+    ]
+   },
+   {
+    "options": [
+     "ことにしている",
+     "ところだ",
+     "わけがない",
+     "ばかりだ"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「お風呂はもうとっくに直ったが、今でも週に一度は銭湯に行く」。\n推理：浴室修好了，不用去也可以去，是作者自己决定坚持的习惯，用「〜ことにしている」（给自己定下规矩、坚持做）。",
+     "en": "Evidence: 「お風呂はもうとっくに直ったが、今でも週に一度は銭湯に行く」.\nReasoning: the writer no longer needs the sentō but still goes; it's a habit they chose themselves, so 「〜ことにしている」 (make it a rule to …)."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "「ところだ」是“正要……”，和「週に一度は」这种习惯说法不搭。",
+      "en": "「ところだ」 is 'about to', which doesn't fit a habit like 「週に一度は」."
+     },
+     {
+      "zh": "「わけがない」是“不可能……”，和后文“喜欢这个小镇”的内容矛盾。",
+      "en": "「わけがない」 means 'can't possibly', which contradicts the writer's fondness for the town."
+     },
+     {
+      "zh": "「ばかりだ」是“只是……/越来越……”，不能表示自己定下的习惯。",
+      "en": "「ばかりだ」 is 'only / just keeps …', not a habit one has chosen."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n3-m3-p2",
+  "type": "short",
+  "difficulty": 1,
+  "intro": "これは、あるマンションのエレベーターの中にはってあるお知らせである。",
+  "passage": "住民のみなさまへ\n\n宅配ボックスの設置について\n5月1日から、1階の入口の横に宅配ボックスを設置します。留守中の荷物は、配達の人がこのボックスに入れます。郵便受けに番号を書いた紙が入りますので、その番号でボックスを開けてください。\nボックスに入れておけるのは3日間です。期間を過ぎた荷物は管理室で預かりますので、平日の9時から17時までに取りに来てください。\nなお、冷蔵や冷凍の荷物は、ボックスには入れられません。配達の人が残す紙の電話番号に連絡して、再配達を頼んでください。\n\nさくら台マンション管理室",
+  "tr": {
+   "zh": "致各位住户：\n\n关于设置快递柜的通知\n从5月1日起，将在1楼入口旁设置快递柜。不在家时送到的包裹，快递员会放进这个柜子。信箱里会收到一张写有号码的纸条，请用这个号码打开柜子。\n柜子最多可以存放3天。超过3天的包裹由管理室代为保管，请在工作日9点到17点之间来取。\n另外，冷藏和冷冻的包裹不能放进快递柜。请拨打快递员留下的纸条上的电话号码，请对方再送一次。\n\n樱台公寓管理室",
+   "en": "To all residents:\n\nNew delivery lockers\nFrom 1 May, delivery lockers will be installed beside the ground-floor entrance. Parcels that arrive while you are out will be placed in a locker by the delivery person. A slip with a number will be left in your mailbox; use that number to open the locker.\nParcels can stay in the lockers for three days. After three days they will be kept in the management office; please collect them on a weekday between 9:00 and 17:00.\nPlease note that refrigerated and frozen parcels cannot be put in the lockers. Call the phone number on the slip the delivery person leaves and have the parcel delivered again.\n\nSakuradai Mansion Management Office"
+  },
+  "questions": [
+   {
+    "q": "留守の間に冷凍の荷物が届いた人は、どうすればいいか。",
+    "options": [
+     "3日以内に、1階の入口の横の宅配ボックスから出す。",
+     "郵便受けに入った紙の番号で、宅配ボックスを開ける。",
+     "平日の9時から17時までに、管理室へ荷物を取りに行く。",
+     "配達の人が残した紙の番号に電話して、また届けてもらう。"
+    ],
+    "answer": 3,
+    "why": {
+     "zh": "依据：「冷蔵や冷凍の荷物は、ボックスには入れられません。配達の人が残す紙の電話番号に連絡して、再配達を頼んでください」。\n推理：冷冻包裹不会放进快递柜，所以既不用开柜子，也不会送到管理室；要打快递员留下的纸条上的电话，请对方再送。\n容易错：前面讲的开柜方法和管理室保管都是普通包裹的规定，「なお」后面才是冷冻包裹的特别规定。",
+     "en": "Evidence: 「冷蔵や冷凍の荷物は、ボックスには入れられません。配達の人が残す紙の電話番号に連絡して、再配達を頼んでください」.\nReasoning: a frozen parcel never goes into a locker, so there's nothing to open and nothing goes to the office; you call the number on the delivery slip and have it brought again.\nTrap: opening the locker and the office's safekeeping are the rules for ordinary parcels; the special rule for frozen ones comes after 「なお」."
+    },
+    "wrong": [
+     {
+      "zh": "“3天以内”是柜子存放期限，而冷冻包裹根本不放进柜子。",
+      "en": "Three days is the locker limit, but frozen parcels aren't put in the lockers at all."
+     },
+     {
+      "zh": "用号码开柜子是普通包裹的方法；冷冻包裹「ボックスには入れられません」。",
+      "en": "Opening a locker with the number is for ordinary parcels; frozen ones 「ボックスには入れられません」."
+     },
+     {
+      "zh": "管理室保管的是在柜子里放了超过3天的包裹，冷冻包裹不会放进柜子。",
+      "en": "The office keeps parcels left in a locker over three days; frozen parcels never go in a locker."
+     },
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n3-m3-p3",
+  "type": "short",
+  "difficulty": 2,
+  "passage": "友人から悩みを相談されると、私はすぐに「こうしたらいいよ」と答えを言ってしまう。少しでも早く役に立ちたいと思うからだ。\nところが先日、仕事のことで落ち込んでいた友人にいくつかアドバイスをしたら、「アドバイスがほしかったわけじゃないんだ」と言われてしまった。友人は、ただ話を聞いてほしかったのだ。考えてみれば、私自身も、どうすればいいか分かっているのに、誰かに聞いてもらいたいときがある。これからは、相手が何を求めているのかを考えてから口を開こうと思う。",
+  "tr": {
+   "zh": "朋友找我商量烦恼时，我总是马上就说出答案：“这样做就好啦。”因为我想尽快帮上忙。\n可是前几天，一个因为工作而情绪低落的朋友，我给了他几条建议，他却说：“我并不是想要建议。”朋友只是希望我听他说说。仔细想想，我自己也有明明知道该怎么做、却还是想找人倾诉的时候。今后，我打算先想想对方需要什么，再开口。",
+   "en": "When a friend comes to me with a problem, I immediately hand them an answer: ‘Just do this.’ I want to be of use as quickly as I can.\nBut the other day, when I gave some advice to a friend who was down about work, he said, ‘It's not that I wanted advice.’ He had only wanted me to listen. Come to think of it, there are times when I too know what to do and still want someone to hear me out. From now on I intend to think about what the other person wants before I open my mouth."
+  },
+  "questions": [
+   {
+    "q": "「私」は、友人の言葉から、どんなことに気づいたか。",
+    "options": [
+     "悩みを話す人が、必ずしも答えを求めているわけではないこと。",
+     "アドバイスは、できるだけ早く言ったほうが相手のためになること。",
+     "自分のアドバイスが間違っていたので、友人が怒ってしまったこと。",
+     "自分は人の悩みを聞くのが苦手なので、相談を受けないほうがいいこと。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「友人は、ただ話を聞いてほしかったのだ」；「私自身も、どうすればいいか分かっているのに、誰かに聞いてもらいたいときがある」。\n推理：朋友说“并不是想要建议”，作者明白找人倾诉的人有时只想被倾听，自己也一样。所以注意到的是：说烦恼的人不一定在要答案。\n容易错：朋友并没有说建议错了，问题不在建议的内容，而在对方根本不想要建议。",
+     "en": "Evidence: 「友人は、ただ話を聞いてほしかったのだ」; 「私自身も、どうすればいいか分かっているのに、誰かに聞いてもらいたいときがある」.\nReasoning: The friend said he didn't want advice; the writer realises that someone sharing a worry sometimes only wants to be heard — as the writer does too. So people with a problem aren't necessarily asking for an answer.\nTrap: The friend never says the advice was wrong; the issue is that he didn't want advice at all."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "这正是作者以前的想法，朋友的话让他意识到这样做不一定好。",
+      "en": "That was the writer's old habit; the friend's words showed it isn't always helpful."
+     },
+     {
+      "zh": "文中没有说建议错了，也没有说朋友生气，只是说他想被倾听。",
+      "en": "Nothing says the advice was wrong or that the friend got angry; he just wanted to be heard."
+     },
+     {
+      "zh": "作者打算以后先想想对方要什么再开口，并没有说不再接受商量。",
+      "en": "The writer plans to think first before speaking, not to stop listening to friends' problems."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n3-m3-p4",
+  "type": "short",
+  "difficulty": 2,
+  "intro": "これは、料理教室から受講者に届いたメールである。",
+  "passage": "受講者のみなさま\n\nいつもありがとうございます。料理教室「キッチンひだまり」の村上です。\n次回、11月16日（土）のクラスは、いつもの教室が工事で使えないため、駅の反対側にある市民会館2階の調理室で行います。開始時間はいつもと同じ10時です。\n当日はパンを焼きますので、エプロンのほかに、焼いたパンを持って帰るための袋をご用意ください。材料はこちらで準備します。\nなお、お休みされる方は、材料の量を調整しますので、前の日の正午までにこのメールにご返信ください。",
+  "tr": {
+   "zh": "各位学员：\n\n一直以来感谢大家。我是料理教室“向阳厨房”的村上。\n下次11月16日（周六）的课，因为平时的教室施工无法使用，改在车站另一侧市民会馆2楼的烹饪室上课。开始时间和平时一样，是10点。\n当天要烤面包，所以除了围裙以外，请准备好用来把烤好的面包带回家的袋子。材料由我们准备。\n另外，请假的学员，因为我们要调整材料的量，请在前一天中午12点之前回复这封邮件。",
+   "en": "Dear students,\n\nThank you as always. This is Murakami from the cooking school Kitchen Hidamari.\nOur next class, on Saturday 16 November, will be held in the cooking room on the second floor of the civic hall on the other side of the station, as our usual room is closed for building work. It starts at 10, the same time as usual.\nWe'll be baking bread that day, so as well as an apron, please bring a bag to take your bread home in. We'll provide the ingredients.\nIf you can't come, please reply to this email by noon the day before, so that we can adjust the amount of ingredients."
+  },
+  "questions": [
+   {
+    "q": "次のクラスに出る人がしなければならないことは何か。",
+    "options": [
+     "パンの材料を自分で買って、市民会館の調理室へ持っていく。",
+     "出席することを、前の日の正午までにメールの返信で知らせる。",
+     "エプロンとパンを入れる袋を持って、いつもとは違う場所へ行く。",
+     "いつもの教室に集まってから、みんなで市民会館へ移動する。"
+    ],
+    "answer": 2,
+    "why": {
+     "zh": "依据：「駅の反対側にある市民会館2階の調理室で行います」；「エプロンのほかに、焼いたパンを持って帰るための袋をご用意ください」。\n推理：上课地点换到市民会馆，要带围裙和装面包的袋子；材料由教室准备。选项把地点说成“和平时不同的地方”。\n容易错：回复邮件只是请假的人要做的事（「お休みされる方は」），来上课的人不用回复。",
+     "en": "Evidence: 「駅の反対側にある市民会館2階の調理室で行います」; 「エプロンのほかに、焼いたパンを持って帰るための袋をご用意ください」.\nReasoning: The class moves to the civic hall, and students bring an apron and a bag for the bread; the school supplies the ingredients. The option calls the venue ‘a different place from usual’.\nTrap: Replying to the email is only for those who will miss the class (「お休みされる方は」), not for those attending."
+    },
+    "wrong": [
+     {
+      "zh": "邮件说「材料はこちらで準備します」，不用自己买。",
+      "en": "The email says 「材料はこちらで準備します」: no need to buy them."
+     },
+     {
+      "zh": "要在前一天中午前回复的是请假的人，来上课的人不需要。",
+      "en": "Only those who can't come must reply by noon the day before."
+     },
+     null,
+     {
+      "zh": "平时的教室在施工，不能用，邮件没有说先在那里集合。",
+      "en": "The usual room is closed for building work, and nothing says to meet there first."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n3-m3-p5",
+  "type": "short",
+  "difficulty": 2,
+  "intro": "これは、ある会社の社員食堂の前にはってあるお知らせである。",
+  "passage": "社員のみなさんへ\n\n社員食堂の支払い方法の変更について\n4月1日から、社員食堂では現金が使えなくなります。代金は、社員証にお金を入れて（チャージして）お支払いください。チャージは、食堂の入り口にある機械で、1,000円単位でできます。\n社員証がまだできていない新入社員の方は、4月中は、総務部で販売する食券をお使いください。食券は1枚500円で、総務部の受付で買えます。\nなお、食堂内の自動販売機は、これまでどおり現金でもご利用いただけます。\n\n総務部",
+  "tr": {
+   "zh": "致各位员工：\n\n关于员工食堂付款方式的变更\n从4月1日起，员工食堂不能再使用现金。请往员工证里存钱（充值）后付款。充值可以在食堂入口处的机器上进行，以1,000日元为单位。\n员工证还没有办好的新员工，4月内请使用总务部出售的餐券。餐券每张500日元，可以在总务部的前台购买。\n另外，食堂内的自动售货机和以前一样，也可以用现金。\n\n总务部",
+   "en": "To all staff:\n\nChange in how to pay at the staff cafeteria\nFrom 1 April, cash can no longer be used in the staff cafeteria. Please put money on your staff ID card (top it up) and pay with that. You can top up in units of 1,000 yen at the machine by the cafeteria entrance.\nNew staff whose ID cards are not ready yet should use meal tickets sold by General Affairs during April. Tickets cost 500 yen each and can be bought at the General Affairs reception.\nThe vending machines inside the cafeteria can still be used with cash, as before.\n\nGeneral Affairs"
+  },
+  "questions": [
+   {
+    "q": "4月に入社して、まだ社員証がない人が、食堂で昼ご飯を食べるには、どうすればいいか。",
+    "options": [
+     "食堂の入り口の機械で、食券を1枚500円で買う。",
+     "先に総務部の受付へ行って、食券を買っておく。",
+     "社員証ができるまでは、現金で代金を払う。",
+     "入り口の機械で、1,000円以上チャージしてから払う。"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "依据：「社員証がまだできていない新入社員の方は、4月中は、総務部で販売する食券をお使いください」；「総務部の受付で買えます」。\n推理：没有员工证就不能充值，食堂也不收现金，只能用餐券；餐券在总务部前台买，所以要先去那里买好。\n容易错：入口的机器是给员工证充值用的，不卖餐券。",
+     "en": "Evidence: 「社員証がまだできていない新入社員の方は、4月中は、総務部で販売する食券をお使いください」; 「総務部の受付で買えます」.\nReasoning: With no ID card you can't top up, and the cafeteria takes no cash, so it has to be a meal ticket — sold at the General Affairs reception, so you buy one there first.\nTrap: The machine at the entrance is for topping up ID cards; it doesn't sell tickets."
+    },
+    "wrong": [
+     {
+      "zh": "入口的机器是给员工证充值的，餐券要在总务部前台买。",
+      "en": "The entrance machine tops up ID cards; tickets are sold at the General Affairs reception."
+     },
+     null,
+     {
+      "zh": "4月1日起食堂不能用现金，能用现金的只有自动售货机。",
+      "en": "From 1 April the cafeteria takes no cash; only the vending machines do."
+     },
+     {
+      "zh": "充值要往员工证里存钱，还没有员工证的人做不到。",
+      "en": "Topping up puts money on an ID card, which this person doesn't have yet."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n3-m3-p6",
+  "type": "mid",
+  "difficulty": 2,
+  "passage": "美容院で髪を切ってもらう間、美容師さんとの会話が苦手だという人は少なくないらしい。私もその一人だ。休みの日の過ごし方や仕事のことを次々に聞かれると、答えを考えるのに疲れてしまい、せっかくの休みなのに、かえって気が休まらない。\n先日、初めて行った美容院では、予約のときに「会話の量」を選べるようになっていた。「たくさん話したい」「少しだけ」「静かに過ごしたい」の三つから選ぶのだ。私は迷わず「静かに過ごしたい」を選んだ。当日は、髪型の相談が終わると、美容師さんは必要なこと以外ほとんど話さなかった。私は雑誌を読みながら、久しぶりにのんびりした時間を過ごすことができた。\n後で店長さんに聞くと、この方法を始めてから、お客さんが増えただけでなく、美容師たちにも好評だそうだ。話題を探さなくていいので、その分、髪を切ることに集中できるのだという。\n話しかけることこそがサービスだと、私は思い込んでいた。しかし、何を気持ちよく感じるかは、人によって違う。相手に選んでもらうことも、一つの思いやりなのだと思う。",
+  "tr": {
+   "zh": "在美容院剪头发的时候，不擅长和美发师聊天的人似乎不少。我也是其中之一。被接二连三地问休息日怎么过、工作怎么样，光是想怎么回答就累了，难得的休息日反而放松不下来。\n前几天，我第一次去的一家美容院，预约时可以选择“聊天的多少”。从“想多聊聊”“只聊一点”“想安静地度过”三个里选。我毫不犹豫地选了“想安静地度过”。当天，商量完发型以后，美发师除了必要的事几乎什么都没说。我一边看杂志，一边度过了一段久违的悠闲时光。\n后来问了店长，他说自从开始这种做法，不仅客人增加了，美发师们也很欢迎。因为不用找话题，就能把那份精力集中在剪头发上。\n我原来一直以为，主动搭话才是服务。但是，什么让人觉得舒服，因人而异。让对方自己选择，我想也是一种体贴。",
+   "en": "Quite a few people, it seems, find it hard to chat with their stylist while having their hair cut. I'm one of them. When I'm asked one question after another about what I do on my days off or about work, thinking up answers wears me out, and instead of relaxing on my precious day off, I can't unwind.\nThe other day I went to a salon for the first time, and when booking I could choose ‘how much conversation’ I wanted, from three choices: ‘lots of chat’, ‘just a little’ and ‘a quiet time’. I chose ‘a quiet time’ without hesitating. On the day, once we had discussed the style, the stylist said hardly anything beyond what was necessary. Reading a magazine, I had a relaxed time for the first time in ages.\nWhen I asked the manager afterwards, he said that since they started doing this, not only have customers increased, the stylists like it too. As they don't have to look for things to talk about, they can focus that much more on cutting hair.\nI had assumed that talking to customers was what service meant. But what feels comfortable differs from person to person. Letting the other person choose is, I think, a kind of consideration too."
+  },
+  "questions": [
+   {
+    "q": "筆者が美容院での会話を苦手に思うのはなぜか。",
+    "options": [
+     "会話に気を取られて、雑誌をゆっくり読めないから。",
+     "美容師さんが、自分の休みの日のことばかり話すから。",
+     "話していると、髪型の希望をうまく伝えられないから。",
+     "質問に答えるのに気をつかって、休んだ気持ちになれないから。"
+    ],
+    "answer": 3,
+    "why": {
+     "zh": "依据：「休みの日の過ごし方や仕事のことを次々に聞かれると、答えを考えるのに疲れてしまい、せっかくの休みなのに、かえって気が休まらない」。\n推理：被接连提问、要想怎么回答很累，休息日反而放松不了。选项把「答えを考えるのに疲れて」「気が休まらない」换成了「気をつかって」「休んだ気持ちになれない」。\n容易错：问的是“休息日怎么过”，不是美发师在讲自己的休息日。",
+     "en": "Evidence: 「休みの日の過ごし方や仕事のことを次々に聞かれると、答えを考えるのに疲れてしまい、せっかくの休みなのに、かえって気が休まらない」.\nReasoning: Being asked question after question and having to think up answers is tiring, so the day off isn't restful. The option rephrases this as ‘having to be careful answering, unable to feel rested’.\nTrap: The stylist asks about the customer's days off; it isn't the stylist talking about their own."
+    },
+    "wrong": [
+     {
+      "zh": "看杂志是在不聊天的美容院里做的事，不是作者讨厌聊天的理由。",
+      "en": "Reading a magazine is what the writer did at the quiet salon, not the reason for disliking chat."
+     },
+     {
+      "zh": "是美发师问作者休息日怎么过，不是美发师讲自己的事。",
+      "en": "The stylist asks about the writer's days off; they don't talk about their own."
+     },
+     {
+      "zh": "文中没有说聊天妨碍沟通发型，商量发型是另外进行的。",
+      "en": "Nothing says chatting gets in the way of explaining the style; that's discussed separately."
+     },
+     null
+    ]
+   },
+   {
+    "q": "店長さんによると、美容師たちにも好評なのはなぜか。",
+    "options": [
+     "話すことを考えなくていいので、仕事に気持ちを向けられるから。",
+     "お客さんが増えたので、美容院の売り上げがよくなったから。",
+     "静かなお客さんが多くなり、早く仕事を終えられるから。",
+     "お客さんと話さない分、休憩の時間が長くとれるから。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「話題を探さなくていいので、その分、髪を切ることに集中できるのだという」。\n推理：美发师不用找话题，就能更专心剪头发。选项把「話題を探さなくていい」换成「話すことを考えなくていい」，把「集中できる」换成「仕事に気持ちを向けられる」。\n容易错：客人增加是店长说的另一件事，并不是美发师欢迎的理由。",
+     "en": "Evidence: 「話題を探さなくていいので、その分、髪を切ることに集中できるのだという」.\nReasoning: Without having to find topics, stylists can focus on cutting. The option rephrases 「話題を探さなくていい」 and 「集中できる」.\nTrap: More customers is a separate point the manager makes, not why the stylists like it."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "客人增加是另一件事，文中没有说美发师因为营业额而高兴。",
+      "en": "More customers is mentioned separately; nothing says the stylists like it because of sales."
+     },
+     {
+      "zh": "文中没有说工作能提早结束。",
+      "en": "Nothing says they finish work earlier."
+     },
+     {
+      "zh": "文中没有提到休息时间变长。",
+      "en": "Longer breaks aren't mentioned."
+     }
+    ]
+   },
+   {
+    "q": "この文章を書いた人の考えに合うものはどれか。",
+    "options": [
+     "会話が苦手な人も、少しは美容師と話したほうが気持ちがいい。",
+     "美容院では、客に話しかけないことが一番よいサービスだ。",
+     "美容師は、会話をやめて髪を切ることだけに集中すべきだ。",
+     "相手が望むやり方を選べるようにすることも、相手への気づかいだ。"
+    ],
+    "answer": 3,
+    "why": {
+     "zh": "依据：「何を気持ちよく感じるかは、人によって違う。相手に選んでもらうことも、一つの思いやりなのだと思う」。\n推理：作者的结论是：舒服的方式因人而异，所以让对方自己选也是一种体贴。选项把「思いやり」换成了「気づかい」。\n容易错：“不搭话是最好的服务”把作者自己的喜好说成了所有人的答案，和「人によって違う」矛盾。",
+     "en": "Evidence: 「何を気持ちよく感じるかは、人によって違う。相手に選んでもらうことも、一つの思いやりなのだと思う」.\nReasoning: What's comfortable differs by person, so letting people choose is itself consideration. The option rephrases 「思いやり」 as 「気づかい」.\nTrap: ‘Not talking is the best service’ turns the writer's own preference into a rule for everyone, against 「人によって違う」."
+    },
+    "wrong": [
+     {
+      "zh": "作者自己选了安静，觉得很放松，没有说还是聊一点好。",
+      "en": "The writer chose quiet and found it relaxing; nothing says a little chat would be better."
+     },
+     {
+      "zh": "作者说舒服的方式因人而异，也有想多聊的客人，不是说不搭话最好。",
+      "en": "The writer says it differs by person — some want to chat — not that silence is best."
+     },
+     {
+      "zh": "作者没有要求美发师停止聊天，而是让客人自己选择。",
+      "en": "The writer doesn't say stylists should stop talking; customers should get to choose."
+     },
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n3-m3-p7",
+  "type": "mid",
+  "difficulty": 1,
+  "passage": "先月、市民マラソン大会で、初めてボランティアをした。担当は、コースの途中で走る人に水を渡す給水係だった。友人に誘われて軽い気持ちで引き受けたのだが、当日は朝六時に集合し、何千個もの紙コップに水を入れる作業から始まった。\nレースが始まると、ランナーが次々にやってきた。コップを差し出しても、受け取らずに通り過ぎる人が多く、最初はなかなかうまく渡せなかった。隣にいた経験者の女性に、「コップは上のほうを持って、ランナーが取りやすい高さに出すといいですよ」と教わり、少しずつ慣れていった。\n驚いたのは、苦しそうな顔で走っている人たちの多くが、水を受け取るときに「ありがとう」と声をかけてくれたことだ。応援する側のつもりでいたのに、気がつくと、こちらが元気をもらっていた。\n終わったときには足が棒のようになっていたが、不思議と疲れは気にならなかった。誰かを支えることは、相手のためだけでなく、自分のためにもなるのだと知った。来年もまた参加したいと思っている。",
+  "tr": {
+   "zh": "上个月，我在市民马拉松比赛中第一次当了志愿者。负责的是在赛道中途给跑步的人递水的供水员。我是被朋友邀请、抱着轻松的心情答应的，没想到当天早上六点就要集合，先从往几千个纸杯里倒水的工作开始。\n比赛开始后，选手们一个接一个地跑过来。我把杯子递过去，很多人却没接就跑过去了，一开始怎么也递不好。旁边一位有经验的女士告诉我：“杯子要拿上面的部分，伸到选手容易拿的高度就好。”我才慢慢习惯了。\n让我惊讶的是，很多一脸痛苦地跑着的人，在接水的时候都对我说了声“谢谢”。我本以为自己是加油的一方，回过神来，反而是我得到了力量。\n结束的时候，我的腿已经僵得像木棍一样，可奇怪的是并不在意累。我明白了，支持别人不仅是为了对方，也是为了自己。明年我还想再参加。",
+   "en": "Last month I volunteered for the first time, at the city marathon. My job was at a drinks station partway along the course, handing water to runners. A friend had invited me and I'd agreed without much thought, but on the day we gathered at six in the morning and began by filling thousands of paper cups with water.\nOnce the race started, runners came one after another. Many ran straight past the cups I held out, and at first I couldn't hand them over well. A woman next to me who had done it before told me, ‘Hold the cup near the top and hold it out at a height that's easy for the runners to take,’ and little by little I got the hang of it.\nWhat surprised me was that many of the runners, though their faces showed how hard it was, said ‘thank you’ as they took the water. I'd thought I was the one cheering them on, but before I knew it I was the one being given energy.\nBy the end my legs were stiff as boards, yet strangely I didn't mind the tiredness. I learned that supporting someone is good not only for them but for yourself too. I'd like to take part again next year."
+  },
+  "questions": [
+   {
+    "q": "経験者の女性は、筆者に何を教えたか。",
+    "options": [
+     "ランナーがつかみやすいように、コップの持ち方と高さを考えること。",
+     "受け取らずに通り過ぎるランナーには、大きな声をかけて渡すこと。",
+     "ランナーが飲みやすいように、コップに入れる水を少なめにすること。",
+     "ランナーの前に出て、走るのを止めてもらってから手渡しすること。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：经验者说「コップは上のほうを持って、ランナーが取りやすい高さに出すといいですよ」。\n推理：要点是杯子拿上面、伸到选手好拿的高度，也就是持杯方式和递出的位置。选项把「取りやすい高さ」换成了「つかみやすいように…高さ」。\n容易错：文中提到很多人没接就跑过去，但女士给的建议不是喊他们。",
+     "en": "Evidence: The experienced woman says 「コップは上のほうを持って、ランナーが取りやすい高さに出すといいですよ」.\nReasoning: Hold the cup near the top, at a height the runners can easily reach — i.e. how to hold it and where to hold it out. The option rephrases 「取りやすい高さ」.\nTrap: The text says many runners went past, but her advice wasn't to call out to them."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "女士没有说要大声喊，她教的是持杯方式和高度。",
+      "en": "She didn't say to shout; her advice was about how and where to hold the cup."
+     },
+     {
+      "zh": "文中没有提到水量。",
+      "en": "The amount of water isn't mentioned."
+     },
+     {
+      "zh": "她没有说让选手停下来，而是伸到好拿的高度让他们边跑边拿。",
+      "en": "She didn't say to stop the runners; the cup is held where they can take it as they pass."
+     }
+    ]
+   },
+   {
+    "q": "筆者が驚いたのはどんなことか。",
+    "options": [
+     "苦しい中でも、多くのランナーがお礼の言葉を言ってくれたこと。",
+     "朝早くから、何千個ものコップに水を入れなければならなかったこと。",
+     "水を受け取らずに、通り過ぎてしまうランナーが多かったこと。",
+     "給水係のボランティアの多くが、マラソンの経験者だったこと。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「驚いたのは、苦しそうな顔で走っている人たちの多くが、水を受け取るときに「ありがとう」と声をかけてくれたことだ」。\n推理：「驚いたのは〜ことだ」直接说明惊讶的内容：跑得很辛苦的人还道谢。选项把「苦しそうな顔で」换成「苦しい中でも」，把「ありがとう」换成「お礼の言葉」。\n容易错：早起倒水、没人接杯子都是文中写到的辛苦，但作者没有说为此惊讶。",
+     "en": "Evidence: 「驚いたのは、苦しそうな顔で走っている人たちの多くが、水を受け取るときに「ありがとう」と声をかけてくれたことだ」.\nReasoning: 「驚いたのは〜ことだ」 names the surprise directly: runners who were clearly suffering still said thank you. The option rephrases 「苦しそうな顔で」 and 「ありがとう」.\nTrap: Filling cups early and runners not taking them are hardships the text mentions, but not what surprised the writer."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "早起倒水是写到的辛苦，作者没有说为此惊讶。",
+      "en": "The early cup-filling is mentioned as hard work, not as a surprise."
+     },
+     {
+      "zh": "很多人不接杯子是一开始的困难，后来通过建议解决了，不是惊讶的内容。",
+      "en": "Runners passing by was an early difficulty, solved with advice — not the surprise."
+     },
+     {
+      "zh": "文中只提到旁边有一位有经验的女士，没有说志愿者大多是有经验的人。",
+      "en": "Only one experienced woman is mentioned; nothing says most volunteers were experienced."
+     }
+    ]
+   },
+   {
+    "q": "この文章を書いた人の考えに合うものはどれか。",
+    "options": [
+     "応援する人が元気でなければ、ランナーを支えることはできない。",
+     "ボランティアは大変なので、軽い気持ちで引き受けるべきではない。",
+     "給水係は、経験のある人に任せたほうがランナーのためになる。",
+     "人を助ける活動は、自分自身にとってもよいものになる。"
+    ],
+    "answer": 3,
+    "why": {
+     "zh": "依据：「誰かを支えることは、相手のためだけでなく、自分のためにもなるのだと知った」。\n推理：作者的感想是：支持别人对自己也有好处。选项把「誰かを支える」换成「人を助ける活動」，把「自分のためにもなる」换成「自分自身にとってもよいもの」。\n容易错：作者确实很累，但最后说不在意疲劳、明年还想参加，并没有劝人别轻易答应。",
+     "en": "Evidence: 「誰かを支えることは、相手のためだけでなく、自分のためにもなるのだと知った」.\nReasoning: The writer's takeaway is that supporting others benefits yourself too. The option rephrases 「誰かを支える」 and 「自分のためにもなる」.\nTrap: The writer was tired, but says the tiredness didn't matter and wants to do it again — no warning against agreeing lightly."
+    },
+    "wrong": [
+     {
+      "zh": "文中说的是作者从选手那里得到了力量，没有说加油的人必须先有精神。",
+      "en": "The text says the writer drew energy from the runners, not that supporters must be energetic first."
+     },
+     {
+      "zh": "作者是轻松答应的，最后还想明年再参加，没有说不该轻易答应。",
+      "en": "The writer agreed lightly and wants to come back next year; there's no such warning."
+     },
+     {
+      "zh": "作者第一次做也慢慢习惯了，没有说应该交给有经验的人。",
+      "en": "The writer, a first-timer, got the hang of it; nothing says to leave it to experienced people."
+     },
+     null
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n3-m3-p8",
+  "type": "long",
+  "difficulty": 3,
+  "passage": "入社して三年目に、初めて大勢の前で新しい商品の説明をすることになった。私は人前で話すのが苦手で、少しでも早く終わらせたいと思っていた。そこで、言うことを全部原稿に書き、それをできるだけ速く読む練習をくり返した。\n発表の当日、私は原稿をほとんど見ずに、予定より五分も早く話し終えた。うまくいったと思っていたが、後で上司に「内容はいいのに、聞いている人がついてこられなかったね」と言われた。実際、会議の後で何人もの人から、私が説明したばかりのことを質問された。①私はがっかりした。あれほど練習したのに、ちゃんと伝わっていなかったのだ。\n上司は、話すときに「間」を取るようにとアドバイスしてくれた。大事なことを言う前と後に、二、三秒黙るのだという。最初は、黙っている時間がとても長く感じられて、こわかった。何か言わなければと思い、つい「えー」「あのー」と言ってしまう。しかし、練習を続けるうちに、黙っている間に聞いている人の顔を見る余裕が出てきた。うなずいている人が多ければ先に進み、首をかしげている人がいれば、例を一つ加える。そうするうちに、話が相手に届いているかどうかが分かるようになった。\n次の発表では、話す量を前より減らした。それでも、終わった後に出た質問は、説明をくり返してほしいというものではなく、内容をさらに深めるものばかりだった。\n話すのが苦手な人ほど、黙ることをおそれて、言葉で時間をうめようとする。しかし、話し手が黙っている時間は、聞き手が考えるための時間でもある。相手に伝えるためには、話すことと同じくらい、話さない時間も大切なのだと思う。",
+  "tr": {
+   "zh": "进公司第三年，我第一次要在很多人面前介绍新产品。我不擅长在人前讲话，只想尽快讲完。于是我把要说的话全部写成稿子，反复练习尽可能快地念。\n发表那天，我几乎没看稿子，比预定时间早了五分钟就讲完了。我以为讲得很顺利，可事后上司对我说：“内容不错，可听的人没跟上啊。”实际上，会后有好几个人来问我刚刚讲过的内容。我很失望。练习了那么多，却没有真正传达出去。\n上司建议我讲话时要“留间隔”。就是在说重要的话之前和之后，沉默两三秒。一开始，沉默的时间感觉特别长，让我很害怕。总觉得必须说点什么，就忍不住说“呃……”“那个……”。但是，在坚持练习的过程中，我在沉默的时候有了看听众表情的余裕。点头的人多就往下讲，有人歪着头就再加一个例子。这样做着做着，我渐渐能看出话有没有传达到对方了。\n下一次发表，我比上次讲得少。即便如此，结束后提出的问题，都不是请我再解释一遍，而是让内容更加深入的问题。\n越是不擅长讲话的人，越害怕沉默，想用话语把时间填满。但是，讲话人沉默的时间，也是听的人思考的时间。我认为，要把话传达给对方，不说话的时间和说话同样重要。",
+   "en": "In my third year at the company I had to present a new product in front of a large audience for the first time. I'm not good at speaking in public and just wanted to get it over with as quickly as possible. So I wrote everything I was going to say in a script and practised reading it as fast as I could, over and over.\nOn the day, I barely looked at the script and finished five minutes ahead of schedule. I thought it had gone well, but afterwards my boss said, \"The content was good, but the audience couldn't keep up.\" Sure enough, after the meeting several people came to ask me about things I had only just explained. I was disappointed. For all that practice, I hadn't really got through to them.\nMy boss advised me to use pauses when I speak: to stay silent for two or three seconds before and after saying something important. At first the silence felt terribly long and frightened me. Feeling I had to say something, I would slip into \"er…\" and \"um…\". But as I kept practising, I found I had the composure to look at the listeners' faces during the pauses. If most were nodding, I moved on; if someone looked puzzled, I added an example. As I did this, I began to be able to tell whether what I was saying was getting through.\nIn my next presentation I said less than before. Even so, the questions afterwards weren't requests to explain things again; they all took the content further.\nThe less confident a speaker is, the more they fear silence and try to fill the time with words. But the time a speaker stays silent is also time for the listeners to think. To get a message across, I believe the time you don't speak matters as much as the speaking itself."
+  },
+  "questions": [
+   {
+    "q": "①私はがっかりしたとあるが、なぜか。",
+    "options": [
+     "一生懸命練習したのに、説明が聞いている人に伝わっていなかったから。",
+     "緊張して原稿を見てしまい、予定の時間までに話し終えられなかったから。",
+     "上司に、説明した商品の内容がよくないと言われてしまったから。",
+     "会議の後、だれからも商品について質問されなかったから。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「会議の後で何人もの人から、私が説明したばかりのことを質問された」「あれほど練習したのに、ちゃんと伝わっていなかったのだ」。\n推理：别人来问刚讲过的内容，说明没听懂；作者练了很多却没传达出去，所以失望。",
+     "en": "Evidence: 「会議の後で何人もの人から、私が説明したばかりのことを質問された」 and 「あれほど練習したのに、ちゃんと伝わっていなかったのだ」.\nReasoning: people asking about what had just been explained shows they hadn't followed; all that practice hadn't got the message across, hence the disappointment."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "文中说「原稿をほとんど見ずに、予定より五分も早く話し終えた」，正相反。",
+      "en": "The text says 「原稿をほとんど見ずに、予定より五分も早く話し終えた」 — the opposite."
+     },
+     {
+      "zh": "上司说的是「内容はいいのに」，批评的是听众没跟上，不是内容。",
+      "en": "The boss said 「内容はいいのに」; the problem was the audience not keeping up, not the content."
+     },
+     {
+      "zh": "文中说会后「何人もの人から」被问了问题，不是没人问。",
+      "en": "Several people (「何人もの人から」) asked questions afterwards, not nobody."
+     }
+    ]
+   },
+   {
+    "q": "「間」を取る練習を続けて、筆者はどうなったか。",
+    "options": [
+     "黙っている時間が長く感じられて、人前で話すのがこわくなった。",
+     "「えー」「あのー」と言わないで、原稿を速く読めるようになった。",
+     "大事なことを言う前には、必ず例を一つ加えるようになった。",
+     "黙っている間に、聞き手の様子を見て話し方を変えられるようになった。"
+    ],
+    "answer": 3,
+    "why": {
+     "zh": "依据：「黙っている間に聞いている人の顔を見る余裕が出てきた。うなずいている人が多ければ先に進み、首をかしげている人がいれば、例を一つ加える」。\n推理：沉默时观察听众，根据反应决定往下讲还是加例子，也就是“看听众的样子调整讲法”。\n容易错：“加一个例子”只在有人歪头时才做，不是每次都加。",
+     "en": "Evidence: 「黙っている間に聞いている人の顔を見る余裕が出てきた。うなずいている人が多ければ先に進み、首をかしげている人がいれば、例を一つ加える」.\nReasoning: during the pauses the writer watches the audience and, depending on their reactions, moves on or adds an example — adjusting the talk to the listeners.\nTrap: the extra example is added only when someone looks puzzled, not every time."
+    },
+    "wrong": [
+     {
+      "zh": "觉得沉默可怕是「最初は」的情况，后来「余裕が出てきた」。",
+      "en": "Fear of silence was how it was 「最初は」; later the writer gained 「余裕」."
+     },
+     {
+      "zh": "「えー」「あのー」是刚开始练习时的问题；文中没说练成了快速念稿，作者恰恰是放弃了快念。",
+      "en": "「えー」「あのー」 were an early problem; nothing says the writer learned to read fast — fast reading is what they gave up."
+     },
+     {
+      "zh": "加例子的条件是「首をかしげている人がいれば」，不是“每次都”。",
+      "en": "An example is added only 「首をかしげている人がいれば」, not every time."
+     },
+     null
+    ]
+   },
+   {
+    "q": "次の発表について、正しいものはどれか。",
+    "options": [
+     "話す量を減らしたが、内容をさらに深める質問が出た。",
+     "話す量を減らしたので、説明をくり返してほしいと言われた。",
+     "前と同じ量を話したが、予定より早く話し終えた。",
+     "話す量を増やしたので、質問がほとんど出なかった。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：「話す量を前より減らした。それでも、終わった後に出た質問は、説明をくり返してほしいというものではなく、内容をさらに深めるものばかりだった」。\n推理：讲得少了，提问却都是深入内容的，说明听众听懂了。",
+     "en": "Evidence: 「話す量を前より減らした。それでも、終わった後に出た質問は、説明をくり返してほしいというものではなく、内容をさらに深めるものばかりだった」.\nReasoning: the writer said less, yet the questions all went deeper, which shows the audience understood."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "文中明确说提问「説明をくり返してほしいというものではなく」。",
+      "en": "The text says the questions were 「説明をくり返してほしいというものではなく」."
+     },
+     {
+      "zh": "文中说「話す量を前より減らした」，不是同样的量；也没提早讲完。",
+      "en": "The text says 「話す量を前より減らした」, not the same amount, and nothing about finishing early."
+     },
+     {
+      "zh": "是减少不是增加；而且会后有问题提出。",
+      "en": "The amount went down, not up, and there were questions afterwards."
+     }
+    ]
+   },
+   {
+    "q": "この文章で筆者が一番言いたいことは何か。",
+    "options": [
+     "相手によく伝えるには、黙って相手に考えさせる時間を作ることも必要だ。",
+     "話すのが苦手な人は、原稿を何度も読んで練習してから話すべきだ。",
+     "聞き手が分かるように、できるだけ多くの例を加えて話したほうがいい。",
+     "黙っていると聞き手が不安になるので、言葉で時間をうめたほうがいい。"
+    ],
+    "answer": 0,
+    "why": {
+     "zh": "依据：最后一段「話し手が黙っている時間は、聞き手が考えるための時間でもある。相手に伝えるためには、…話さない時間も大切なのだと思う」。\n推理：作者的结论是：沉默的“间隔”给听众思考的时间，对传达很重要。",
+     "en": "Evidence: the last paragraph, 「話し手が黙っている時間は、聞き手が考えるための時間でもある。相手に伝えるためには、…話さない時間も大切なのだと思う」.\nReasoning: the writer's conclusion is that pauses give listeners time to think, and that this matters for getting a message across."
+    },
+    "wrong": [
+     null,
+     {
+      "zh": "反复快速念稿正是作者第一次失败的做法，不是结论。",
+      "en": "Practising a script over and over is exactly what failed the first time, not the conclusion."
+     },
+     {
+      "zh": "作者只在有人不懂时加例子，并没有主张多举例；重点是“间隔”。",
+      "en": "Examples were added only when someone looked lost; the point is the pauses, not more examples."
+     },
+     {
+      "zh": "用话语填满时间是作者批评的做法（「言葉で時間をうめようとする」），和结论相反。",
+      "en": "Filling time with words is what the writer criticises (「言葉で時間をうめようとする」), the opposite of the conclusion."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "n3-m3-p9",
+  "type": "info",
+  "difficulty": 3,
+  "intro": "森さんは、妻と小学生の子ども二人の4人で、8月の土曜日から1泊、このキャンプ場に泊まりたいと思っている。車で行くが、荷物が多いので、車を止める場所からサイトまで歩く時間は3分以内がいい。テントは持っていないので、借りるつもりだ。1泊の料金とテントを借りる料金は、合わせて15,000円以内にしたい。",
+  "passage": "あおば高原キャンプ場　ご利用案内\n| サイト | 特徴 | 1泊料金（1サイト） | 定員 | 車を止める場所 |\n| A　オートサイト | 電源付き | 8,000円 | 6人 | サイトのすぐ横 |\n| B　林間サイト | 木に囲まれた静かな場所 | 5,000円 | 4人 | 駐車場（サイトまで歩いて5分） |\n| C　川沿いサイト | 川のすぐそば | 6,000円 | 5人 | 駐車場（サイトまで歩いて2分） |\n| D　コテージ | ベッド4台・キッチン付きの建物 | 14,000円 | 4人 | 建物の前 |\n| E　フリーサイト | 好きな場所にテントを張れる | 1人1,500円（小学生以下は無料） | なし | 駐車場（サイトまで歩いて3～10分） |\n・7月20日～8月31日は、A～Dの1泊料金が2,000円高くなります。Eは、中学生以上1人につき500円高くなります。\n・テントの貸し出し（1泊）：4人用3,000円、6人用4,000円。A・B・C・Eのサイトで借りることができます。\n・Cの川沿いサイトは、安全のため、小学生以下のお子様がいるグループはご利用いただけません。\n・チェックインは13:00～17:00、チェックアウトは11:00まで（Dのコテージは10:00まで）です。\n・ご予約は、利用する日の2か月前の1日から、電話またはホームページで受け付けます。\n・キャンセル料は、3日前から1泊料金の50％、当日は100％です。",
+  "tr": {
+   "zh": "青叶高原露营地　使用指南\n营位A　汽车营位：有电源；每晚8,000日元（每个营位）；定员6人；车停在营位旁边。\n营位B　林间营位：被树木环绕的安静地方；5,000日元；4人；停车场（步行到营位5分钟）。\n营位C　河边营位：紧挨着河；6,000日元；5人；停车场（步行2分钟）。\n营位D　小木屋：带4张床和厨房的建筑；14,000日元；4人；车停在建筑前。\n营位E　自由营位：可在喜欢的地方搭帐篷；每人1,500日元（小学生及以下免费）；无定员；停车场（步行3～10分钟）。\n・7月20日～8月31日，A～D每晚费用加收2,000日元。E每位初中生以上加收500日元。\n・帐篷出租（每晚）：4人用3,000日元，6人用4,000日元。可在A・B・C・E营位租用。\n・C河边营位为了安全，有小学生及以下儿童的团体不能使用。\n・入住13:00～17:00，退房至11:00（D小木屋至10:00）。\n・预约从使用日两个月前的1日开始，通过电话或网站受理。\n・取消费：提前3天起为每晚费用的50％，当天为100％。",
+   "en": "Aoba Kogen Campsite — guide\nA Auto site: power supply; 8,000 yen a night (per site); up to 6 people; car parked right next to the site.\nB Woodland site: quiet spot surrounded by trees; 5,000 yen; 4 people; car park (5 minutes' walk to the site).\nC Riverside site: right by the river; 6,000 yen; 5 people; car park (2 minutes' walk).\nD Cottage: building with 4 beds and a kitchen; 14,000 yen; 4 people; car parked in front of the building.\nE Free site: pitch your tent anywhere; 1,500 yen per person (free for primary-school age and under); no limit; car park (3–10 minutes' walk).\n・From 20 July to 31 August the nightly fee for A–D is 2,000 yen higher. For E it is 500 yen higher per person of junior-high age or above.\n・Tent hire (per night): 4-person 3,000 yen, 6-person 4,000 yen. Available at sites A, B, C and E.\n・For safety, groups with children of primary-school age or younger cannot use the riverside site C.\n・Check-in 13:00–17:00; check-out by 11:00 (10:00 for the cottage D).\n・Bookings open on the 1st of the month two months before your stay, by phone or on the website.\n・Cancellation fee: 50% of the nightly fee from three days before, 100% on the day."
+  },
+  "questions": [
+   {
+    "q": "森さんの家族が利用できるサイトはどれか。",
+    "options": [
+     "C",
+     "B",
+     "A",
+     "D"
+    ],
+    "answer": 2,
+    "why": {
+     "zh": "依据：「7月20日～8月31日は、A～Dの1泊料金が2,000円高くなります」；「テントの貸し出し（1泊）：4人用3,000円」；「Cの川沿いサイトは…小学生以下のお子様がいるグループはご利用いただけません」。\n推理：步行3分钟以内：A（旁边）、C（2分钟）、D（门前），B要5分钟不行。C有小学生不能用。D在8月是14,000＋2,000＝16,000日元，超过15,000。A是8,000＋2,000＋帐篷3,000＝13,000日元，条件都满足。\n容易错：只看D的14,000日元会以为在预算内，忘了8月要加2,000日元。",
+     "en": "Evidence: 「7月20日～8月31日は、A～Dの1泊料金が2,000円高くなります」; 「テントの貸し出し（1泊）：4人用3,000円」; 「Cの川沿いサイトは…小学生以下のお子様がいるグループはご利用いただけません」.\nReasoning: Within 3 minutes' walk: A (right next to it), C (2 minutes), D (in front); B is 5 minutes. C is closed to groups with primary-school children. D in August is 14,000 + 2,000 = 16,000 yen, over 15,000. A is 8,000 + 2,000 + 3,000 for a tent = 13,000 yen: everything fits.\nTrap: D's 14,000 yen looks within budget until you add the 2,000-yen August surcharge."
+    },
+    "wrong": [
+     {
+      "zh": "C不接待有小学生及以下儿童的团体。",
+      "en": "C doesn't accept groups with children of primary-school age or younger."
+     },
+     {
+      "zh": "B从停车场走到营位要5分钟，超过了3分钟。",
+      "en": "B is a 5-minute walk from the car park, more than 3 minutes."
+     },
+     null,
+     {
+      "zh": "D在8月是14,000＋2,000＝16,000日元，超过15,000日元。",
+      "en": "D costs 14,000 + 2,000 = 16,000 yen in August, over 15,000."
+     }
+    ]
+   },
+   {
+    "q": "大学生の山下さんは、友だちと大学生5人で、9月の日曜日から1泊、Eのフリーサイトに泊まる。テントは持っていないので、5人で一つのテントを借りる。全部でいくら払うか。",
+    "options": [
+     "10,500円",
+     "11,500円",
+     "14,000円",
+     "13,000円"
+    ],
+    "answer": 1,
+    "why": {
+     "zh": "依据：「E　フリーサイト」「1人1,500円」；「6人用4,000円」；「7月20日～8月31日は…Eは、中学生以上1人につき500円高くなります」。\n推理：9月不在加价期间，5人×1,500＝7,500日元。5个人共用一顶帐篷，4人用的住不下，要借6人用的4,000日元。合计7,500＋4,000＝11,500日元。\n容易错：借4人用帐篷算成10,500日元，或者把9月也算进加价期间。",
+     "en": "Evidence: 「E　フリーサイト」 「1人1,500円」; 「6人用4,000円」; 「7月20日～8月31日は…Eは、中学生以上1人につき500円高くなります」.\nReasoning: September is outside the surcharge period: 5 × 1,500 = 7,500 yen. Five people in one tent need the 6-person tent, 4,000 yen. Total 7,500 + 4,000 = 11,500 yen.\nTrap: Using the 4-person tent (10,500 yen), or adding the summer surcharge in September."
+    },
+    "wrong": [
+     {
+      "zh": "这是借4人用帐篷的价格，5个人住不下，要借6人用的。",
+      "en": "That uses the 4-person tent, which won't hold five; they need the 6-person one."
+     },
+     null,
+     {
+      "zh": "这是加上了每人500日元的价格，但加价只在7月20日～8月31日，9月不加。",
+      "en": "That adds 500 yen each, but the surcharge applies only 20 July – 31 August, not September."
+     },
+     {
+      "zh": "这是加了价又借4人用帐篷的价格，两处都错。",
+      "en": "That adds the surcharge and uses the 4-person tent: both wrong."
+     }
+    ]
+   }
+  ]
+ }
+]

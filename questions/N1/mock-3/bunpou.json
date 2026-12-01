@@ -1,0 +1,582 @@
+[
+  {
+    "id": "n1-m3-101",
+    "type": "bunpou",
+    "refs": [
+      "lesson80#6"
+    ],
+    "difficulty": 2,
+    "stem": "たとえ親に（　）、留学するという決心は変わらない。",
+    "options": [
+      "反対されるなり",
+      "反対させまいと",
+      "反対されようと",
+      "反対しようものなら"
+    ],
+    "answer": 2,
+    "full": "たとえ親に反対されようと、留学するという決心は変わらない。",
+    "tr": {
+      "zh": "即使遭到父母反对，我出国留学的决心也不会改变。",
+      "en": "Even if my parents oppose it, my decision to study abroad won't change."
+    },
+    "why": {
+      "zh": "线索：句首「たとえ」（即使）和后句不变的决心「変わらない」。\n规则：「V意向形＋と（も）／が」＝无论……、即使……也，后句是不受影响的意志或判断，常与「たとえ」「どんなに」「何と」呼应：「誰が反対しようと」。\n辨析：「〜ようものなら」＝万一……的话（后面接糟糕的结果），不能和「たとえ」呼应，也不接决心。",
+      "en": "Clue: 「たとえ」 (even if) at the start and the unchanged resolve 「変わらない」 at the end.\nRule: 「volitional form ＋ と（も）／が」 = no matter / even if …, followed by a will or judgement that stays the same; it pairs with 「たとえ」「どんなに」「何と」: 「誰が反対しようと」.\nContrast: 「〜ようものなら」 = if … should happen (something bad follows); it can't pair with 「たとえ」 or lead to a resolve."
+    },
+    "wrong": [
+      {
+        "zh": "「なり」＝一……就……（「家に帰るなり寝た」），后面接紧接着的动作，不能和「たとえ」呼应。",
+        "en": "「なり」 = as soon as … (「家に帰るなり寝た」); an immediate next action follows, and it can't pair with 「たとえ」."
+      },
+      {
+        "zh": "「させまいと」＝为了不让……，「たとえ」后面要的是让步，不是目的。",
+        "en": "「させまいと」 = so as not to let …; 「たとえ」 needs a concession, not a purpose."
+      },
+      null,
+      {
+        "zh": "「〜ようものなら」后面接“那就糟了”之类的坏结果，不能接“决心不变”。",
+        "en": "「〜ようものなら」 leads to a bad outcome, not to \"my resolve won't change\"."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-102",
+    "type": "bunpou",
+    "refs": [
+      "lesson77#2"
+    ],
+    "difficulty": 1,
+    "stem": "新鮮な魚介類をふんだんに使ったこの料理は、港町（　）の味だ。",
+    "options": [
+      "ぐるみ",
+      "ながら",
+      "ならでは",
+      "ずくめ"
+    ],
+    "answer": 2,
+    "full": "新鮮な魚介類をふんだんに使ったこの料理は、港町ならではの味だ。",
+    "tr": {
+      "zh": "这道大量使用新鲜海鲜的菜，是港口城市才有的味道。",
+      "en": "Made with plenty of fresh seafood, this dish has a flavour you'll only find in a port town."
+    },
+    "why": {
+      "zh": "线索：「新鮮な魚介類」只有港口城市才容易得到，「（　）の味」修饰名词。\n规则：「Nならではの N2」＝只有N才有的、N特有的（多为褒义）：「地元ならではの料理」。\n辨析：「ながらの」只接「昔」「生まれ」等少数词：「昔ながらの味」。",
+      "en": "Clue: 「新鮮な魚介類」 is something only a port town has easily, and 「（　）の味」 modifies a noun.\nRule: 「NならではのN2」 = a N2 only N can offer (usually praise): 「地元ならではの料理」.\nContrast: 「ながらの」 joins only a few words like 「昔」 or 「生まれ」: 「昔ながらの味」."
+    },
+    "wrong": [
+      {
+        "zh": "「ぐるみ」是“连同……整个”（「家族ぐるみ」「町ぐるみ」），不表示“特有的”。",
+        "en": "「ぐるみ」 is \"the whole … together\" (「家族ぐるみ」, 「町ぐるみ」), not \"unique to\"."
+      },
+      {
+        "zh": "「ながらの」只用于「昔ながら」「生まれながら」等固定说法，不接「港町」。",
+        "en": "「ながらの」 is fixed with words like 「昔」 or 「生まれ」; it doesn't join 「港町」."
+      },
+      null,
+      {
+        "zh": "「ずくめ」是“清一色、全是”（「黒ずくめ」「いいことずくめ」），不表示地方特色。",
+        "en": "「ずくめ」 is \"nothing but\" (「黒ずくめ」), not a local speciality."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-103",
+    "type": "bunpou",
+    "refs": [
+      "lesson79#7"
+    ],
+    "difficulty": 2,
+    "stem": "インターネット上で広まっている噂は、当社の新製品とは（　）関係がございません。",
+    "options": [
+      "なんら",
+      "必ずしも",
+      "まんざら",
+      "到底"
+    ],
+    "answer": 0,
+    "full": "インターネット上で広まっている噂は、当社の新製品とはなんら関係がございません。",
+    "tr": {
+      "zh": "网上流传的传言与本公司的新产品毫无关系。",
+      "en": "The rumours spreading online have nothing whatsoever to do with our new product."
+    },
+    "why": {
+      "zh": "线索：句末是否定「関係がございません」，而且是公司在彻底否认传言。\n规则：「なんら〜ない」＝丝毫没有……，书面、正式，常用于声明：「なんら問題はない」「なんらの説明もない」。\n辨析：「必ずしも」要和「〜わけではない」「〜とは限らない」搭配（并不一定），不能直接接「関係がない」。",
+      "en": "Clue: The sentence ends in the negative 「関係がございません」, and the company is flatly denying a rumour.\nRule: 「なんら〜ない」 = not … in the least; formal, common in statements: 「なんら問題はない」「なんらの説明もない」.\nContrast: 「必ずしも」 needs 「〜わけではない」 or 「〜とは限らない」 (not necessarily); it doesn't go straight with 「関係がない」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「必ずしも」后面要「〜わけではない」等部分否定，这里是彻底否定。",
+        "en": "「必ずしも」 needs a partial negative such as 「〜わけではない」; this is a flat denial."
+      },
+      {
+        "zh": "「まんざら」用于「まんざらでもない」「まんざら〜わけでもない」（并非完全……），不能直接否定“有关系”。",
+        "en": "「まんざら」 works in 「まんざらでもない」 or 「まんざら〜わけでもない」 (not wholly …); it can't directly deny a connection."
+      },
+      {
+        "zh": "「到底〜ない」接可能形或「無理」（「到底できない」），表示怎么也做不到，不接“有无关系”。",
+        "en": "「到底〜ない」 goes with a potential form or 「無理」 (「到底できない」): can't possibly do; it doesn't go with having no connection."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-104",
+    "type": "bunpou",
+    "refs": [
+      "lesson80#3"
+    ],
+    "difficulty": 3,
+    "stem": "本来ならこちらから伺うべき（　）、わざわざお越しいただきまして、誠に恐縮です。",
+    "options": [
+      "ところを",
+      "ばかりか",
+      "とあって",
+      "ところで"
+    ],
+    "answer": 0,
+    "full": "本来ならこちらから伺うべきところを、わざわざお越しいただきまして、誠に恐縮です。",
+    "tr": {
+      "zh": "本来应该由我们登门拜访，却劳您特意前来，实在过意不去。",
+      "en": "It should have been us coming to see you, and yet you've taken the trouble to come all this way. We're truly grateful."
+    },
+    "why": {
+      "zh": "线索：「本来なら〜べき」和后面的「わざわざお越しいただき」，本该如此，实际却相反。\n规则：「Aところを B」＝本来应该A的情况下，却B；常和「本来なら」呼应，客套话里后接感谢或道歉。\n辨析：「ところで」是“在……的时候／即使……也”，不表示“本该……却……”。",
+      "en": "Clue: 「本来なら〜べき」 against 「わざわざお越しいただき」 — what should have happened versus what did.\nRule: 「AところをB」 = where A would normally happen, B instead; often with 「本来なら」, and in polite speech followed by thanks or an apology.\nContrast: 「ところで」 is \"at the point when / even if\", not \"should have…, but instead\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ばかりか」是“不仅……而且”，前后是递进，不是相反。",
+        "en": "「ばかりか」 is \"not only… but also\", adding on, not contrasting."
+      },
+      {
+        "zh": "「とあって」表示原因，不能接「べき」，也不表示“本该……却”。",
+        "en": "「とあって」 gives a cause; it can't follow 「べき」 and has no \"should have…, but\" sense."
+      },
+      {
+        "zh": "「ところで」接「た形」表示“即使……也”，不能接「べき」，也没有“本该……却”的意思。",
+        "en": "「ところで」 after a た form is \"even if\"; it can't follow 「べき」 and has no \"should have…, but\" sense."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-105",
+    "type": "bunpou",
+    "refs": [
+      "lesson80#10"
+    ],
+    "difficulty": 2,
+    "stem": "朝はよく晴れていたので、今日は一日いい天気（　）、昼過ぎから急に激しい雨が降り出した。",
+    "options": [
+      "が続くとあって",
+      "が続くかと思いきや",
+      "が続こうものなら",
+      "が続くまでもなく"
+    ],
+    "answer": 1,
+    "full": "朝はよく晴れていたので、今日は一日いい天気が続くかと思いきや、昼過ぎから急に激しい雨が降り出した。",
+    "tr": {
+      "zh": "早上天气很好，原以为今天一整天都会是好天气，没想到过了中午突然下起了大雨。",
+      "en": "It was so clear in the morning that I thought the fine weather would last all day, but in the early afternoon heavy rain suddenly started."
+    },
+    "why": {
+      "zh": "线索：前半「よく晴れていた」带来预期，后半「急に激しい雨」与预期相反，而且是已经发生的事。\n规则：「普通形＋かと思いきや」＝原以为……，没想到（结果相反），带意外感。\n辨析：「とあって」＝因为是……（特殊情况）所以……，前后是因果关系，不是转折。",
+      "en": "Clue: The first half (「よく晴れていた」) sets up an expectation, the second (「急に激しい雨」) overturns it, and it has already happened.\nRule: 「plain form ＋ かと思いきや」 = I thought …, but (the opposite happened), with a note of surprise.\nContrast: 「とあって」 = because it is (a special case) …; cause and effect, not a reversal."
+    },
+    "wrong": [
+      {
+        "zh": "「とあって」表示原因，前后要顺接，这里结果和预期相反。",
+        "en": "「とあって」 gives a cause, so what follows should agree; here the result is the opposite."
+      },
+      null,
+      {
+        "zh": "「〜ようものなら」＝万一……就（糟了），是假设，而下雨已经发生。",
+        "en": "「〜ようものなら」 = if … should happen (trouble follows), a hypothesis; the rain has already happened."
+      },
+      {
+        "zh": "「までもなく」＝用不着……（「言うまでもなく」），“用不着好天气持续”意思不通。",
+        "en": "「までもなく」 = there's no need to … (「言うまでもなく」); \"no need for the fine weather to last\" makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-106",
+    "type": "bunpou",
+    "refs": [
+      "lesson82#7"
+    ],
+    "difficulty": 2,
+    "stem": "大型の台風が接近しているという予報（　）、航空各社は明日の便の欠航を相次いで決めた。",
+    "options": [
+      "をよそに",
+      "を受けて",
+      "をものともせず",
+      "を限りに"
+    ],
+    "answer": 1,
+    "full": "大型の台風が接近しているという予報を受けて、航空各社は明日の便の欠航を相次いで決めた。",
+    "tr": {
+      "zh": "收到大型台风正在逼近的预报后，各航空公司相继决定取消明天的航班。",
+      "en": "Following forecasts that a large typhoon was approaching, the airlines one after another decided to cancel tomorrow's flights."
+    },
+    "why": {
+      "zh": "线索：「予報」是一条消息，「欠航を決めた」是针对它采取的措施。\n规则：「Nを受けて」＝接到／受到……之后（据此采取行动），N多为报告、决定、事件：「判決を受けて」「要望を受けて」。\n辨析：「をよそに」「をものともせず」都是“不顾……”，后面应是照常进行的事，和“停飞”矛盾。",
+      "en": "Clue: 「予報」 is a piece of news and 「欠航を決めた」 is the step taken in response.\nRule: 「Nを受けて」 = in response to / following N (and acting on it); N is usually a report, decision or event: 「判決を受けて」「要望を受けて」.\nContrast: 「をよそに」 and 「をものともせず」 both mean \"regardless of\", so what follows should carry on as normal, which contradicts cancelling."
+    },
+    "wrong": [
+      {
+        "zh": "「をよそに」＝不顾、无视（「心配をよそに」），无视预报却决定停飞，前后矛盾。",
+        "en": "「をよそに」 = ignoring (「心配をよそに」); ignoring the forecast and then cancelling contradicts itself."
+      },
+      null,
+      {
+        "zh": "「をものともせず」＝不把……当回事（冒着困难照样做），后面应是坚持起飞，不是停飞。",
+        "en": "「をものともせず」 = undaunted by (pushing on anyway); flying regardless should follow, not cancelling."
+      },
+      {
+        "zh": "「を限りに」＝以……为最后（「今日を限りに引退する」），不接「予報」。",
+        "en": "「を限りに」 = with … as the last (「今日を限りに引退する」); it doesn't take 「予報」."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-107",
+    "type": "bunpou",
+    "refs": [
+      "lesson91#5"
+    ],
+    "difficulty": 2,
+    "stem": "選手たちの粘り強い守備が満員の観客の声援（　）、チームを初の決勝進出へと導いた。",
+    "options": [
+      "をよそに",
+      "と相まって",
+      "にひきかえ",
+      "にかこつけて"
+    ],
+    "answer": 1,
+    "full": "選手たちの粘り強い守備が満員の観客の声援と相まって、チームを初の決勝進出へと導いた。",
+    "tr": {
+      "zh": "队员们顽强的防守加上满场观众的声援，带领球队首次闯进了决赛。",
+      "en": "The players' tenacious defence, together with the cheering of a packed crowd, carried the team to its first-ever final."
+    },
+    "why": {
+      "zh": "线索：「守備」和「声援」两个因素一起，产生了「決勝進出」的结果。\n规则：「AがBと相まって」＝A和B相互作用、叠加，产生更大的效果。\n辨析：「をよそに」＝不顾……、与……无关（「心配をよそに」），前后是对立关系，不是相辅相成。",
+      "en": "Clue: two factors, 「守備」 and 「声援」, together producing 「決勝進出」.\nRule: 「AがBと相まって」 = A combined with B, the two reinforcing each other for a bigger effect.\nContrast: 「をよそに」 = paying no heed to (「心配をよそに」), setting the two against each other rather than together."
+    },
+    "wrong": [
+      {
+        "zh": "「をよそに」是“不顾……”，观众的声援不是被无视的对象。",
+        "en": "「をよそに」 is \"ignoring\"; the crowd's support isn't something brushed aside."
+      },
+      null,
+      {
+        "zh": "「にひきかえ」是“与……相反”，用于对比两者，这里两者是一起起作用。",
+        "en": "「にひきかえ」 is \"in contrast to\", comparing two things; here they work together."
+      },
+      {
+        "zh": "「にかこつけて」是“以……为借口”，和声援的意思不合。",
+        "en": "「にかこつけて」 is \"using … as an excuse\", which doesn't fit cheering."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-108",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#8"
+    ],
+    "difficulty": 2,
+    "stem": "A「また財布を家に忘れてきちゃった。」\nB「えっ、今月これで三回目でしょう。うっかりする（　）よ。」",
+    "options": [
+      "にもほどがある",
+      "に越したことはない",
+      "どころではない",
+      "ほどのことではない"
+    ],
+    "answer": 0,
+    "full": "A「また財布を家に忘れてきちゃった。」\nB「えっ、今月これで三回目でしょう。うっかりするにもほどがあるよ。」",
+    "tr": {
+      "zh": "A：我又把钱包忘在家里了。\nB：啊？这个月已经是第三次了吧。粗心也该有个限度啊。",
+      "en": "A: I've left my wallet at home again.\nB: What? That's the third time this month. There's a limit to how careless you can be."
+    },
+    "why": {
+      "zh": "线索：「今月これで三回目」说明同样的错一再发生，B是在责备。\n规则：「V辞书形／い形容词／名词＋にもほどがある」＝……也该有个限度、太过分了，用于批评、不满：「冗談にもほどがある」。\n辨析：「に越したことはない」＝最好是……，只接值得推荐的做法，不能接「うっかりする」。",
+      "en": "Clue: 「今月これで三回目」 shows the same slip keeps happening; B is scolding.\nRule: 「dictionary form / い-adjective / noun ＋ にもほどがある」 = there's a limit to …, far too …, for criticism: 「冗談にもほどがある」.\nContrast: 「に越したことはない」 = it's best to …, only for things worth recommending; it can't follow 「うっかりする」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "“最好粗心一点”意思不通，「に越したことはない」只接值得推荐的事（「用心するに越したことはない」）。",
+        "en": "\"It's best to be careless\" makes no sense; 「に越したことはない」 takes only advisable things (「用心するに越したことはない」)."
+      },
+      {
+        "zh": "「どころではない」＝哪有工夫……（「忙しくて旅行どころではない」），不表示批评。",
+        "en": "「どころではない」 = in no position to … (「忙しくて旅行どころではない」); it isn't a reproach."
+      },
+      {
+        "zh": "「ほどのことではない」＝还不至于……（「心配するほどのことではない」），是宽慰语气，和责备不合。",
+        "en": "「ほどのことではない」 = not worth … (「心配するほどのことではない」), a reassuring tone that clashes with the scolding."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-109",
+    "type": "bunpou",
+    "refs": [
+      "lesson87#2"
+    ],
+    "difficulty": 2,
+    "stem": "事故の原因を調べもせずに、すべて現場の責任だと言い切るとは、無責任（　）。",
+    "options": [
+      "極まりない",
+      "に堪えない",
+      "を禁じ得ない",
+      "にかたくない"
+    ],
+    "answer": 0,
+    "full": "事故の原因を調べもせずに、すべて現場の責任だと言い切るとは、無責任極まりない。",
+    "tr": {
+      "zh": "连事故原因都不调查，就断言全是现场的责任，真是极其不负责任。",
+      "en": "To declare that it was all the site staff's fault without even looking into the cause of the accident is utterly irresponsible."
+    },
+    "why": {
+      "zh": "线索：「〜とは」引出令人气愤的行为，「無責任」是な形容词词干。\n规则：「な形容词词干＋極まりない」＝极其……，用于强烈的负面评价，直接接词干：「危険極まりない」「不愉快極まりない」。\n辨析：「に堪えない」接「見る」「聞く」（不忍看）或「感謝」「遺憾」（不胜……），不接「無責任」。",
+      "en": "Clue: 「〜とは」 brings up an outrageous act, and 「無責任」 is a な-adjective stem.\nRule: 「な-adjective stem ＋ 極まりない」 = utterly …, a strong negative verdict, straight after the stem: 「危険極まりない」「不愉快極まりない」.\nContrast: 「に堪えない」 follows 「見る」「聞く」 (too painful to …) or 「感謝」「遺憾」 (deeply …); not 「無責任」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に堪えない」接「見る／聞く」或「感謝／遺憾」等少数词，不接「無責任」。",
+        "en": "「に堪えない」 takes a few words such as 「見る」「聞く」 or 「感謝」「遺憾」, not 「無責任」."
+      },
+      {
+        "zh": "「を禁じ得ない」＝禁不住……，接「涙」「同情」「怒り」等感情，「無責任」不是感情。",
+        "en": "「を禁じ得ない」 = can't help feeling …, after emotions like 「涙」「同情」「怒り」; 「無責任」 isn't one."
+      },
+      {
+        "zh": "「にかたくない」＝不难……，只接「想像」「察する」（「想像にかたくない」）。",
+        "en": "「にかたくない」 = not hard to …, only after 「想像」 or 「察する」 (「想像にかたくない」)."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-110",
+    "type": "bunpou",
+    "refs": [
+      "lesson81#1"
+    ],
+    "difficulty": 2,
+    "stem": "長年にわたる地道な基礎研究（　）、今回の新薬の開発はあり得なかった。",
+    "options": [
+      "をもってすれば",
+      "なくしては",
+      "にひきかえ",
+      "はおろか"
+    ],
+    "answer": 1,
+    "full": "長年にわたる地道な基礎研究なくしては、今回の新薬の開発はあり得なかった。",
+    "tr": {
+      "zh": "没有多年来踏踏实实的基础研究，就不可能有这次新药的开发。",
+      "en": "Without years of steady basic research, this new drug could never have been developed."
+    },
+    "why": {
+      "zh": "线索：后句是否定「あり得なかった」，说明基础研究是前提。\n规则：「Nなくして（は）〜ない」＝没有N就不能……，强调N是不可缺少的条件：「努力なくして成功はない」。\n辨析：「をもってすれば」＝只要用……（就能做到），后面接积极结果，和「あり得なかった」矛盾。",
+      "en": "Clue: The main clause is negative, 「あり得なかった」, so the research is a precondition.\nRule: 「Nなくして（は）〜ない」 = without N, … can't happen; N is indispensable: 「努力なくして成功はない」.\nContrast: 「をもってすれば」 = with … (anything is possible); a positive result follows, which clashes with 「あり得なかった」."
+    },
+    "wrong": [
+      {
+        "zh": "「をもってすれば」后面接“能做到”之类的积极结果，和否定的「あり得なかった」矛盾。",
+        "en": "「をもってすれば」 leads to a positive \"can do\"; the negative 「あり得なかった」 contradicts it."
+      },
+      null,
+      {
+        "zh": "「にひきかえ」＝与……相反（对比两者：「兄にひきかえ弟は」），这里没有比较对象。",
+        "en": "「にひきかえ」 = in contrast to (comparing two: 「兄にひきかえ弟は」); nothing is compared here."
+      },
+      {
+        "zh": "「はおろか」＝别说……（连……也），后面要有「も」「さえ」引出更极端的例子。",
+        "en": "「はおろか」 = let alone; it needs 「も」 or 「さえ」 with a more extreme case after it."
+      }
+    ]
+  },
+  {
+    "id": "n1-m3-111",
+    "type": "narabe",
+    "refs": [
+      "lesson76#6"
+    ],
+    "difficulty": 2,
+    "stem": "この映画は、来月の国際映画祭での [★] [_] [_] [_] 公開される予定だ。",
+    "options": [
+      "世界三十か国",
+      "上映",
+      "で順次",
+      "を皮切りに"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "この映画は、来月の国際映画祭での上映を皮切りに世界三十か国で順次公開される予定だ。",
+    "tr": {
+      "zh": "这部电影将以下个月在国际电影节上的放映为开端，陆续在全世界三十个国家上映。",
+      "en": "Starting with a screening at an international film festival next month, the film is due to open in thirty countries one after another."
+    },
+    "why": {
+      "zh": "线索：「国際映画祭での」的「での」后面必须接名词；「を皮切りに」（以……为开端）前面接作为开端的事。\n怎么排：「国際映画祭での」修饰名词「上映」，接「を皮切りに」；后面是扩展的范围「世界三十か国」，接「で順次」修饰「公開される」。顺序：上映 → を皮切りに → 世界三十か国 → で順次，★ 是「上映」。\n容易错：把「世界三十か国」放在「での」后面。“电影节上的三十个国家”说不通；在电影节上发生的是「上映」，它才是「を皮切りに」前面的第一步。",
+      "en": "Clue: the 「での」 of 「国際映画祭での」 must be followed by a noun; 「を皮切りに」 (starting with) follows the event that comes first.\nOrder: 「国際映画祭での」 modifies the noun 「上映」, which takes 「を皮切りに」; then the wider spread, 「世界三十か国」, with 「で順次」 before 「公開される」: 上映 → を皮切りに → 世界三十か国 → で順次. The ★ is 「上映」.\nTrap: Putting 「世界三十か国」 right after 「での」. \"Thirty countries at the film festival\" makes no sense; what happens at the festival is the 「上映」, the first step that 「を皮切りに」 needs."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-m3-112",
+    "type": "narabe",
+    "refs": [
+      "lesson77#5"
+    ],
+    "difficulty": 2,
+    "stem": "この旅館が多くの客に愛されているのは、[_] [★] [_] [_] からだろう。",
+    "options": [
+      "女将の",
+      "露天風呂からの眺め",
+      "細やかなもてなしがある",
+      "もさることながら"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "この旅館が多くの客に愛されているのは、露天風呂からの眺めもさることながら女将の細やかなもてなしがあるからだろう。",
+    "tr": {
+      "zh": "这家旅馆深受众多客人喜爱，露天温泉的景色固然是一方面，更重要的恐怕是有老板娘细致周到的款待。",
+      "en": "This inn is loved by so many guests probably not only for the view from its open-air bath, but even more for the landlady's attentive hospitality."
+    },
+    "why": {
+      "zh": "线索：「もさることながら」＝A固然不错，B更……，前接A（名词），后接更想强调的B。\n怎么排：先说A「露天風呂からの眺め」，接「もさることながら」；B是「女将の」修饰的「細やかなもてなしがある」，它要紧挨句末「からだろう」。顺序：露天風呂からの眺め → もさることながら → 女将の → 細やかなもてなしがある，★ 是「もさることながら」。\n容易错：把「女将の」放到「露天風呂からの眺め」前面。“老板娘的露天温泉景色”说不通，「女将の」只能修饰「もてなし」。",
+      "en": "Clue: 「もさることながら」 = A goes without saying, but B even more; A (a noun) comes before it, the B being stressed after it.\nOrder: First A, 「露天風呂からの眺め」, with 「もさることながら」; B is 「細やかなもてなしがある」 modified by 「女将の」, and it must sit right before 「からだろう」: 露天風呂からの眺め → もさることながら → 女将の → 細やかなもてなしがある. The ★ is 「もさることながら」.\nTrap: Putting 「女将の」 before 「露天風呂からの眺め」. \"The landlady's bath view\" doesn't work; 「女将の」 can only modify 「もてなし」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-m3-113",
+    "type": "narabe",
+    "refs": [
+      "lesson80#8"
+    ],
+    "difficulty": 2,
+    "stem": "一人暮らしは気楽でいいとよく言われるが、[_] [_] [_] [★]、そうでもない。",
+    "options": [
+      "楽しい",
+      "というと",
+      "ことばかりか",
+      "毎日が"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "full": "一人暮らしは気楽でいいとよく言われるが、毎日が楽しいことばかりかというと、そうでもない。",
+    "tr": {
+      "zh": "人们常说一个人生活轻松自在，但要说是不是每天都尽是开心的事，倒也并非如此。",
+      "en": "People often say living alone is carefree and nice, but is every day nothing but fun? Not really."
+    },
+    "why": {
+      "zh": "线索：句末「そうでもない」，和「かというと」组成“要说是不是……，其实并非如此”。「ことばかりか」里的「か」是疑问的「か」，不是「〜ばかりか」（不仅……）。\n怎么排：先拼出被质疑的说法「毎日が楽しいことばかり」，「楽しい」修饰「こと」；后面接疑问「か」，再接「というと」，紧挨逗号和「そうでもない」。顺序：毎日が → 楽しい → ことばかりか → というと，★ 是「というと」。\n容易错：看到「ばかりか」就当成“不仅……而且……”，想把「ことばかりか」放到最后去接后半句；其实后半句是「そうでもない」，要的是「かというと」。",
+      "en": "Clue: The end, 「そうでもない」, pairs with 「かというと」: if you ask whether …, actually not really. The 「か」 in 「ことばかりか」 is the question 「か」, not 「〜ばかりか」 (not only).\nOrder: First build the claim being questioned, 「毎日が楽しいことばかり」, with 「楽しい」 modifying 「こと」; then the question 「か」, then 「というと」, right before the comma and 「そうでもない」: 毎日が → 楽しい → ことばかりか → というと. The ★ is 「というと」.\nTrap: Reading 「ばかりか」 as “not only … but also” and putting 「ことばかりか」 last to link to the second half; the second half is 「そうでもない」, which needs 「かというと」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-m3-114",
+    "type": "narabe",
+    "refs": [
+      "lesson79#9"
+    ],
+    "difficulty": 1,
+    "stem": "最新のスマートフォンは確かに魅力的だが、[_] [_] [★] [_] とは思わない。",
+    "options": [
+      "手に入れよう",
+      "組んで",
+      "ローンを",
+      "まで"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "最新のスマートフォンは確かに魅力的だが、ローンを組んでまで手に入れようとは思わない。",
+    "tr": {
+      "zh": "最新的智能手机确实很吸引人，但我并不想为了它不惜贷款去买。",
+      "en": "The latest smartphones are certainly attractive, but I wouldn't go so far as to take out a loan to get one."
+    },
+    "why": {
+      "zh": "线索：「まで」和「とは思わない」，想到「Vてまで〜（よ）うとは思わない」（不至于不惜……也要……）。\n怎么排：「ローンを組む」是固定搭配，用て形「組んで」接「まで」；「手に入れよう」是意向形，接句末「とは思わない」。顺序：ローンを → 組んで → まで → 手に入れよう，★ 是「まで」。\n容易错：把「まで」放到「手に入れよう」后面。「まで」要紧接て形，表示“做到这种地步”。",
+      "en": "Clue: 「まで」 and 「とは思わない」 point to 「Vてまで〜（よ）うとは思わない」 (I wouldn't go as far as … to …).\nOrder: 「ローンを組む」 is a set phrase; its て-form 「組んで」 takes 「まで」, and the volitional 「手に入れよう」 joins the closing 「とは思わない」: ローンを → 組んで → まで → 手に入れよう. The ★ is 「まで」.\nTrap: Putting 「まで」 after 「手に入れよう」. 「まで」 must follow the て-form directly: \"going as far as doing\"."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n1-m3-115",
+    "type": "narabe",
+    "refs": [
+      "lesson86#5"
+    ],
+    "difficulty": 1,
+    "stem": "部長が新人に [_] [_] [★] [_]、入社したばかりの者にいきなりこれほどの仕事を任せるのはどうかと思う。",
+    "options": [
+      "分から",
+      "ないが",
+      "期待する気持ちも",
+      "ないでも"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "full": "部長が新人に期待する気持ちも分からないでもないが、入社したばかりの者にいきなりこれほどの仕事を任せるのはどうかと思う。",
+    "tr": {
+      "zh": "部长对新人寄予期望的心情也不是不能理解，但让刚进公司的人一下子承担这么多工作，我觉得不太妥当。",
+      "en": "I can sort of see why the manager has high hopes for the new recruit, but I have my doubts about suddenly giving this much work to someone who has only just joined."
+    },
+    "why": {
+      "zh": "线索：「ないでも」「ないが」两个否定，想到「〜ないでもない」（也不是不……）；后半是保留意见，所以最后用「が」转折。\n怎么排：「新人に」后面接「期待する気持ちも」作宾语，动词「分から」接「ないでも」，最后是「ないが」。顺序：期待する気持ちも → 分から → ないでも → ないが，★ 是「ないでも」。\n容易错：把「ないが」接在「分から」后面（「分からないが、ないでも」）。句型是「否定形＋でもない」，「でも」夹在两个「ない」之间，「が」只能在最后。",
+      "en": "Clue: Two negatives, 「ないでも」 and 「ないが」, point to 「〜ないでもない」 (it's not that I don't …); the second half is a reservation, hence the final 「が」.\nOrder: After 「新人に」 comes the object 「期待する気持ちも」; the verb 「分から」 takes 「ないでも」, and 「ないが」 closes: 期待する気持ちも → 分から → ないでも → ないが. The ★ is 「ないでも」.\nTrap: Attaching 「ないが」 straight to 「分から」 (「分からないが、ないでも」). The pattern is negative form ＋ 「でもない」, with 「でも」 between the two negatives and 「が」 only at the end."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

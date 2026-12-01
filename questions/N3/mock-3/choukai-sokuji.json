@@ -1,0 +1,523 @@
+[
+ {
+  "id": "n3-m3-ck-501",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "ねえ、今日の午後の会議って、何時からだったっけ？メモ、なくしちゃって。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "会議なら、三時間もかかったよ。",
+   "会議は三時までだよ。",
+   "たしか三時からだったと思うよ。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "哎，今天下午的会是几点开始来着？我把笔记弄丢了。"
+    ],
+    "options": [
+     "会的话，开了整整三个小时呢。",
+     "会开到三点。",
+     "好像是三点开始吧。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Hey, what time was this afternoon's meeting starting again? I've lost my notes."
+    ],
+    "options": [
+     "The meeting? It took a whole three hours.",
+     "The meeting runs until three.",
+     "From three, I think."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的问：「ねえ、今日の午後の会議って、何時からだったっけ？」\n推理：「〜っけ」是想不起来时向对方确认，问的是会议几点开始，还没开。回答「たしか三時からだったと思うよ」（好像是三点开始），「たしか」表示凭记忆。\n容易错：「三時間もかかった」答的是开了多长时间，而且像是已经开完了；「三時まで」答的是几点结束，不是几点开始。",
+   "en": "Evidence: The man asks: 「ねえ、今日の午後の会議って、何時からだったっけ？」\nReasoning: 「〜っけ」 checks something you can't recall; he's asking when the meeting starts — it hasn't happened yet. 「たしか三時からだったと思うよ」 answers it, 「たしか」 marking memory.\nTrap: 「三時間もかかった」 answers how long, as if it were already over; 「三時まで」 gives the end time, not the start."
+  },
+  "wrong": [
+   {
+    "zh": "「三時間もかかった」回答的是花了多长时间，问的是几点开始。",
+    "en": "「三時間もかかった」 says how long it took; he asked when it starts."
+   },
+   {
+    "zh": "「三時まで」说的是几点结束，他问的是几点开始（「何時から」）。",
+    "en": "「三時まで」 gives when it ends; he asked when it starts (「何時から」)."
+   },
+   null
+  ],
+  "traps": [
+   "question-word",
+   "tense"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-502",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "これ、旅行のお土産なんです。よかったら、おひとつどうぞ。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "わあ、ありがとうございます。いただきます。",
+   "どうぞ、遠慮しないで召し上がってください。",
+   "旅行、楽しんできてくださいね。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这是旅行带回来的特产。不嫌弃的话，请拿一个吧。"
+    ],
+    "options": [
+     "哇，谢谢。那我就不客气了。",
+     "请别客气，尽管吃吧。",
+     "旅行好好玩哦。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "This is a souvenir from my trip. Please, have one."
+    ],
+    "options": [
+     "Oh, thank you. I'll have one.",
+     "Please, help yourself — don't hold back.",
+     "Have a great time on your trip."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「これ、旅行のお土産なんです。よかったら、おひとつどうぞ。」\n推理：对方请自己吃旅行带回来的特产，接受时道谢再说「いただきます」。\n容易错：「召し上がってください」是请别人吃的人说的；旅行已经回来了，「楽しんできてください」时机不对。",
+   "en": "Evidence: The woman says: 「これ、旅行のお土産なんです。よかったら、おひとつどうぞ。」\nReasoning: She's offering a souvenir from her trip; you accept with thanks and 「いただきます」.\nTrap: 「召し上がってください」 is what the person offering says; she's already back, so 「楽しんできてください」 comes too late."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「召し上がってください」是请别人吃的一方说的，立场反了。",
+    "en": "「召し上がってください」 is the offering side's line."
+   },
+   {
+    "zh": "「お土産」说明她已经旅行回来了，「楽しんできて」是出发前说的。",
+    "en": "「お土産」 means she's already back; 「楽しんできて」 is said before someone leaves."
+   }
+  ],
+  "traps": [
+   "perspective",
+   "timing"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-503",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "もしもし、田中だけど、夜遅くにごめんね。今、ちょっといいかな？"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "うん、それ、とてもいいと思うよ。",
+   "うん、大丈夫。どうしたの？",
+   "うん、ちょっとでいいよ。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "喂，我是田中，这么晚打扰了。现在方便吗？"
+    ],
+    "options": [
+     "嗯，那个我觉得非常好。",
+     "嗯，没问题。怎么了？",
+     "嗯，一点点就够了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Hello, it's Tanaka — sorry to call so late. Have you got a minute?"
+    ],
+    "options": [
+     "Yeah, I think that's very good.",
+     "Yeah, sure. What's up?",
+     "Yeah, just a little is fine."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的打电话问：「もしもし、田中だけど、夜遅くにごめんね。今、ちょっといいかな？」\n推理：「今、ちょっといい？」是问对方现在方不方便说话，不是问好不好。回答「大丈夫。どうしたの？」表示可以，并问有什么事。\n容易错：把「いい」理解成“好”去评价；把「ちょっと」当成数量。",
+   "en": "Evidence: The man phones and asks: 「もしもし、田中だけど、夜遅くにごめんね。今、ちょっといいかな？」\nReasoning: 「今、ちょっといい？」 asks whether she has time to talk, not whether something is good. 「大丈夫。どうしたの？」 says yes and asks what's up.\nTrap: taking 「いい」 as \"good\" and judging something; taking 「ちょっと」 as an amount."
+  },
+  "wrong": [
+   {
+    "zh": "「いい」在这里是问方不方便，「それ、とてもいいと思う」答成了评价。",
+    "en": "Here 「いい」 asks if it's a good time; 「それ、とてもいいと思う」 answers as if judging something."
+   },
+   null,
+   {
+    "zh": "「ちょっとでいい」是说数量一点就够，跟问方不方便对不上。",
+    "en": "「ちょっとでいい」 talks about an amount, which doesn't answer whether she's free."
+   }
+  ],
+  "traps": [
+   "intent",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-504",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "山田さん、さっき部長が山田さんのこと探してましたよ。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "見つかってよかったですね。",
+   "え、何だろう。ちょっと行ってきます。",
+   "部長、どこに行ったんでしょうね。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "山田，刚才部长在找你呢。"
+    ],
+    "options": [
+     "找到了太好了。",
+     "咦，什么事呢？我去一下。",
+     "部长去哪儿了呢？"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Mr Yamada, the department head was looking for you a moment ago."
+    ],
+    "options": [
+     "Glad it turned up.",
+     "Oh, what could it be? I'll go and see.",
+     "I wonder where the department head went."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「山田さん、さっき部長が山田さんのこと探してましたよ。」\n推理：部长在找的是山田本人。听到后去找部长：「何だろう。ちょっと行ってきます」。\n容易错：「見つかってよかった」把部长找人当成找东西；「どこに行った」变成了山田在找部长，立场反了。",
+   "en": "Evidence: The woman says: 「山田さん、さっき部長が山田さんのこと探してましたよ。」\nReasoning: The department head was looking for Yamada himself, so he goes to see him: 「何だろう。ちょっと行ってきます」.\nTrap: 「見つかってよかった」 treats it as a lost item; 「どこに行った」 turns it round, as if Yamada were looking for the head."
+  },
+  "wrong": [
+   {
+    "zh": "部长找的是山田本人，不是找东西，「見つかってよかった」接不上。",
+    "en": "The head was looking for Yamada, not a lost item, so 「見つかってよかった」 doesn't fit."
+   },
+   null,
+   {
+    "zh": "在找人的是部长，「どこに行ったんでしょう」好像山田在找部长，立场反了。",
+    "en": "It's the head doing the looking; 「どこに行ったんでしょう」 reverses it."
+   }
+  ],
+  "traps": [
+   "perspective",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-505",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "黙ってたのは、考えごとをしてただけ。別に怒ってるわけじゃないよ。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "ごめん、そんなに怒らないで。",
+   "じゃあ、何に怒ってるの？",
+   "よかった、怒ってると思った。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "我不说话只是在想事情。并不是生气了。"
+    ],
+    "options": [
+     "对不起，别那么生气嘛。",
+     "那你是在为什么生气？",
+     "太好了，我还以为你生气了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "I was quiet because I was just thinking. It's not that I'm angry."
+    ],
+    "options": [
+     "Sorry, please don't be so angry.",
+     "Then what are you angry about?",
+     "Phew, I thought you were angry."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「黙ってたのは、考えごとをしてただけ。別に怒ってるわけじゃないよ。」\n推理：「〜わけじゃない」否定对方的猜测：并不是生气。女的放心了，说「よかった、怒ってると思った」（我还以为你生气了）。\n容易错：他刚说没生气，「そんなに怒らないで」前后矛盾；「何に怒ってるの」也是把他当成在生气。",
+   "en": "Evidence: The man says: 「黙ってたのは、考えごとをしてただけ。別に怒ってるわけじゃないよ。」\nReasoning: 「〜わけじゃない」 denies what she might think: he isn't angry. Relieved, she says 「よかった、怒ってると思った」.\nTrap: he's just said he isn't angry, so 「そんなに怒らないで」 contradicts it; 「何に怒ってるの」 likewise assumes he is angry."
+  },
+  "wrong": [
+   {
+    "zh": "他刚说「怒ってるわけじゃない」，再说「怒らないで」前后矛盾。",
+    "en": "He's just said 「怒ってるわけじゃない」, so 「怒らないで」 contradicts it."
+   },
+   {
+    "zh": "他说「怒ってるわけじゃない」，再问「何に怒ってるの」，等于没听懂他的话。",
+    "en": "He has said 「怒ってるわけじゃない」, so asking 「何に怒ってるの」 ignores what he said."
+   },
+   null
+  ],
+  "traps": [
+   "contradiction",
+   "intent"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-506",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "このパソコン、使い方がよく分からなくて……。ちょっと見てもらえない？"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "いいよ。どこが分からないの？",
+   "うん、見てもらえると思うよ。",
+   "ありがとう、すごく助かったよ。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这台电脑我不太会用……能帮我看看吗？"
+    ],
+    "options": [
+     "行啊。哪里不明白？",
+     "嗯，我觉得能请人看看。",
+     "谢谢，真是帮大忙了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "I can't really work out how to use this computer... Could you have a look?"
+    ],
+    "options": [
+     "Sure. Which part don't you get?",
+     "Yeah, I think you can get someone to look.",
+     "Thanks, that really helped."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「このパソコン、使い方がよく分からなくて……。ちょっと見てもらえない？」\n推理：「〜てもらえない？」是请对方帮忙。答应下来并问具体情况：「いいよ。どこが分からないの？」\n容易错：「見てもらえる」把被请求的人说成了请别人帮忙的人；「助かった」是受到帮助的人在事后说的。",
+   "en": "Evidence: The woman says: 「このパソコン、使い方がよく分からなくて……。ちょっと見てもらえない？」\nReasoning: 「〜てもらえない？」 asks for help. He agrees and asks for details: 「いいよ。どこが分からないの？」\nTrap: 「見てもらえる」 speaks as if he were the one getting help; 「助かった」 is said afterwards by the person who was helped."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "被请求的是他自己，「見てもらえる」变成了找别人看，立场反了。",
+    "en": "He's the one being asked; 「見てもらえる」 talks about getting someone else to look."
+   },
+   {
+    "zh": "「助かった」是得到帮助的人事后说的，而且还没帮呢。",
+    "en": "「助かった」 is what the helped person says afterwards — and nothing has happened yet."
+   }
+  ],
+  "traps": [
+   "perspective",
+   "tense"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-507",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "この映画、みんながいいって言ってたけど、思ってたほどじゃなかったね。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "本当、想像以上だったね。",
+   "うん、もう一回見に来ようね。",
+   "うん、ちょっと期待しすぎたかな。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这部电影大家都说好，可没有想象的那么好啊。"
+    ],
+    "options": [
+     "真的，比想象的还好。",
+     "嗯，下次再来看一遍吧。",
+     "嗯，可能是期待太高了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Everyone said this film was good, but it wasn't as good as I'd expected."
+    ],
+    "options": [
+     "Really, it was better than I imagined.",
+     "Yeah, let's come and see it again.",
+     "Yeah, maybe I expected too much."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「この映画、みんながいいって言ってたけど、思ってたほどじゃなかったね。」\n推理：「〜ほどじゃない」＝没有……那么好，他觉得电影不如预期。表示同意并说原因：「ちょっと期待しすぎたかな」（可能期待太高了）。\n容易错：「想像以上」意思正相反；觉得不好看还说「もう一回見に来よう」前后矛盾。",
+   "en": "Evidence: The man says: 「この映画、みんながいいって言ってたけど、思ってたほどじゃなかったね。」\nReasoning: 「〜ほどじゃない」 = not as good as; the film fell short. She agrees and gives a reason: 「ちょっと期待しすぎたかな」.\nTrap: 「想像以上」 means the opposite; wanting to see a disappointing film again contradicts it."
+  },
+  "wrong": [
+   {
+    "zh": "「想像以上」是比想象的还好，和「思ってたほどじゃなかった」相反。",
+    "en": "「想像以上」 means better than imagined — the opposite of 「思ってたほどじゃなかった」."
+   },
+   {
+    "zh": "觉得电影不如预期，又说「もう一回見に来よう」，前后矛盾。",
+    "en": "Saying 「もう一回見に来よう」 about a disappointing film contradicts it."
+   },
+   null
+  ],
+  "traps": [
+   "contradiction",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-508",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "お客様、こちらにお名前とご住所をご記入いただけますか。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "はい、ご記入ください。",
+   "はい、ここに書けばいいですか。",
+   "お名前は何とおっしゃいますか。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这位客人，能请您在这里填写姓名和地址吗？"
+    ],
+    "options": [
+     "好的，请您填写。",
+     "好的，写在这里就可以吗？",
+     "请问您贵姓？"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Could you write your name and address here, please?"
+    ],
+    "options": [
+     "Yes, please fill it in.",
+     "Sure, is it OK to write it here?",
+     "May I ask your name?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：店员说：「お客様、こちらにお名前とご住所をご記入いただけますか。」\n推理：对方请自己在这里写名字和地址，答应并确认位置：「はい、ここに書けばいいですか」。\n容易错：「ご記入ください」是请对方填写，是店员说的话；「お名前は何とおっしゃいますか」也是店员问客人的话，立场都反了。",
+   "en": "Evidence: The clerk says: 「お客様、こちらにお名前とご住所をご記入いただけますか。」\nReasoning: She asks him to write his name and address; he agrees and checks the place: 「はい、ここに書けばいいですか」.\nTrap: 「ご記入ください」 asks the other person to fill it in — the clerk's line; 「お名前は何とおっしゃいますか」 is also the clerk's question. Both are the wrong side."
+  },
+  "wrong": [
+   {
+    "zh": "「ご記入ください」是请对方填写，可要填写的是他自己，立场反了。",
+    "en": "「ご記入ください」 asks the other person to fill it in, but he is the one who has to write — the wrong side."
+   },
+   null,
+   {
+    "zh": "「お名前は何とおっしゃいますか」是店员问客人名字时说的，立场反了。",
+    "en": "「お名前は何とおっしゃいますか」 is what the clerk would ask — the wrong side."
+   }
+  ],
+  "traps": [
+   "perspective"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-509",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "せっかく電車で一時間もかけて来たのに、お店、休みだったね。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "ほんと。調べてくればよかった。",
+   "休みでよかったね。",
+   "じゃあ、また来週来てくださいね。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "特地坐了一个小时电车过来，店却关门了。"
+    ],
+    "options": [
+     "真是的。要是先查一下再来就好了。",
+     "关门真是太好了。",
+     "那下周请再来哦。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "We spent a whole hour on the train to get here, and the shop was closed."
+    ],
+    "options": [
+     "I know. We should have checked first.",
+     "Good thing it was closed.",
+     "Then please come again next week."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「せっかく電車で一時間もかけて来たのに、お店、休みだったね。」\n推理：「せっかく〜のに」表示白跑一趟的遗憾。同意并后悔没事先查：「調べてくればよかった」（要是查好了再来就好了）。\n容易错：遗憾的时候说「よかったね」意思相反；「また来週来てください」是店里的人对客人说的话。",
+   "en": "Evidence: The man says: 「せっかく電車で一時間もかけて来たのに、お店、休みだったね。」\nReasoning: 「せっかく〜のに」 expresses regret over a wasted trip. She agrees, wishing they'd checked: 「調べてくればよかった」.\nTrap: 「よかったね」 says the opposite of the regret; 「また来週来てください」 is what shop staff say to customers."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "他在遗憾白跑一趟，「休みでよかった」意思正相反。",
+    "en": "He regrets the wasted trip; 「休みでよかった」 says the opposite."
+   },
+   {
+    "zh": "「来てくださいね」是店里的人对客人说的，两人都是来买东西的。",
+    "en": "「来てくださいね」 is what staff say to customers, but both of them are customers."
+   }
+  ],
+  "traps": [
+   "contradiction",
+   "perspective"
+  ]
+ }
+]

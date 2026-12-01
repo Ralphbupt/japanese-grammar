@@ -1,0 +1,662 @@
+[
+  {
+    "id": "n2-m3-101",
+    "type": "bunpou",
+    "refs": [
+      "lesson69#6"
+    ],
+    "difficulty": 2,
+    "stem": "何度も迷った（　）、留学はあきらめて、国内の大学院に進むことにした。",
+    "options": [
+      "ところに",
+      "末に",
+      "わりに",
+      "とたんに"
+    ],
+    "answer": 1,
+    "full": "何度も迷った末に、留学はあきらめて、国内の大学院に進むことにした。",
+    "tr": {
+      "zh": "犹豫了很多次之后，最终放弃了留学，决定在国内读研究生。",
+      "en": "After going back and forth many times, I gave up on studying abroad and decided to go to graduate school here."
+    },
+    "why": {
+      "zh": "线索：「何度も迷った」是一段很长的过程，后面「〜ことにした」是最后得出的决定。\n规则：た形／名词の＋「末に」＝\"经过……最终……\"，前项是长时间的努力、烦恼，后项是最终结果。\n辨析：「とたんに」＝\"刚一……就（意外地）……\"，前项是一瞬间的动作，不能接「何度も迷った」这种长过程。",
+      "en": "Clue: 「何度も迷った」 is a long process, and 「〜ことにした」 is the decision it ended in.\nRule: ta-form / noun ＋ の ＋ 「末に」 = \"after (much) …, finally …\": a long struggle, then its outcome.\nContrast: 「とたんに」 = \"the moment …, (suddenly) …\" needs an instant action before it, not a long 「何度も迷った」."
+    },
+    "wrong": [
+      {
+        "zh": "「ところに」表示\"正在……的时候（有人来、发生事情）\"，后项要是打断的事件，自己做决定不行。",
+        "en": "「ところに」 = \"just when …, (something came along)\"; a decision of one's own isn't such an interruption."
+      },
+      null,
+      {
+        "zh": "「わりに」表示\"与……相比，出乎意料\"，「迷ったわりに」后面不能接最终决定。",
+        "en": "「わりに」 = \"considering …, unexpectedly\"; it doesn't lead into a final decision."
+      },
+      {
+        "zh": "「とたんに」前面是一瞬间的动作（「ドアを開けたとたんに」），「何度も迷った」是长过程。",
+        "en": "「とたんに」 needs an instant action before it (「ドアを開けたとたんに」); 「何度も迷った」 is a long process."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-102",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#4"
+    ],
+    "difficulty": 2,
+    "stem": "祖父は去年の春に入院した（　）、一度も家に帰っていない。",
+    "options": [
+      "きり",
+      "ばかりか",
+      "うえに",
+      "ものの"
+    ],
+    "answer": 0,
+    "full": "祖父は去年の春に入院したきり、一度も家に帰っていない。",
+    "tr": {
+      "zh": "祖父去年春天住院以后，就再也没有回过家。",
+      "en": "My grandfather went into hospital last spring and hasn't been home once since."
+    },
+    "why": {
+      "zh": "线索：后项「一度も家に帰っていない」——某件事之后，预想的事一直没发生。\n规则：た形＋「きり」＝\"自从……以后就一直（没有）……\"，后项多为否定的持续状态（「寝たきり」「会ったきり」）。\n辨析：「ものの」＝\"虽然……但是……\"，前后要有转折；住院和没回家是顺理成章的，不是转折。",
+      "en": "Clue: 「一度も家に帰っていない」 — after one event, the expected next thing never happened.\nRule: ta-form ＋ 「きり」 = \"… and since then (never) …\", usually followed by a lasting negative state (「寝たきり」, 「会ったきり」).\nContrast: 「ものの」 = \"although …\" needs a contrast; being in hospital and not coming home follow naturally, not in contrast."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ばかりか」＝\"不仅……而且……\"，后项要追加同方向的内容，这里没有累加关系。",
+        "en": "「ばかりか」 = \"not only … but also\"; nothing is being added on here."
+      },
+      {
+        "zh": "「うえに」＝\"而且、再加上\"，同样是累加，不表示\"那以后一直……\"。",
+        "en": "「うえに」 = \"on top of that\" also adds things up; it doesn't mean \"ever since\"."
+      },
+      {
+        "zh": "「ものの」表示转折（\"虽然……但是……\"），住院与没回家之间没有转折。",
+        "en": "「ものの」 marks a contrast (\"although\"), and there is none between being in hospital and not coming home."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-103",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#7"
+    ],
+    "difficulty": 2,
+    "stem": "駅前の歯医者に電話で問い合わせてみた（　）、今日の午後なら予約が取れると言われた。",
+    "options": [
+      "ところで",
+      "ところ",
+      "ところに",
+      "ところを"
+    ],
+    "answer": 1,
+    "full": "駅前の歯医者に電話で問い合わせてみたところ、今日の午後なら予約が取れると言われた。",
+    "tr": {
+      "zh": "打电话问了一下车站前的牙医，对方说今天下午可以预约。",
+      "en": "I called the dentist by the station to ask, and they said I could get an appointment this afternoon."
+    },
+    "why": {
+      "zh": "线索：「問い合わせてみた」（试着做了某事）＋后项「〜と言われた」（得知的结果）。\n规则：た形＋「ところ」＝\"……了一下，结果……\"，后项是做了之后才知道的情况，多用过去时。\n辨析：「たところで」＝\"即使……也（没用）\"，后项是否定的评价（「今さら謝ったところで許してもらえない」）；这里结果是好的，不是\"白费\"。",
+      "en": "Clue: 「問い合わせてみた」 (tried doing something) and 「〜と言われた」 (what came of it).\nRule: ta-form ＋ 「ところ」 = \"when I did …, (it turned out that) …\": what you found out by doing it, usually in the past.\nContrast: 「たところで」 = \"even if …, (it's no use)\", followed by a negative judgement (「今さら謝ったところで許してもらえない」); here the result is a good one."
+    },
+    "wrong": [
+      {
+        "zh": "「たところで」表示\"即使……也没用\"，后项要是否定的判断，这里是得到预约的好结果。",
+        "en": "「たところで」 = \"even if … (no use)\" needs a negative outcome; getting an appointment isn't one."
+      },
+      null,
+      {
+        "zh": "「ところに」表示\"正要／正在……的时候，（有人来、发生事情）\"，不用来引出询问得到的答复。",
+        "en": "「ところに」 = \"just as …, (someone came / something happened)\"; it doesn't introduce the answer to an inquiry."
+      },
+      {
+        "zh": "「ところを」后面接「助ける」「見られる」「邪魔する」等直接作用于那个场面的动词，「言われた」不合适。",
+        "en": "「ところを」 takes verbs acting on that scene (「助ける」, 「見られる」, 「邪魔する」); 「言われた」 doesn't fit."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-104",
+    "type": "bunpou",
+    "refs": [
+      "lesson65#1"
+    ],
+    "difficulty": 2,
+    "stem": "（会社で）\nA「課長、Ｂ社の田中さんからお電話があって、会議に二十分ほど遅れる（　）。」\nB「わかりました。じゃあ、先に始めていましょう。」",
+    "options": [
+      "ということです",
+      "というものです",
+      "というわけです",
+      "というところです"
+    ],
+    "answer": 0,
+    "full": "（会社で）\nA「課長、Ｂ社の田中さんからお電話があって、会議に二十分ほど遅れるということです。」\nB「わかりました。じゃあ、先に始めていましょう。」",
+    "tr": {
+      "zh": "（在公司）A：\"科长，B公司的田中先生来电话，说开会要晚到二十分钟左右。\" B：\"知道了。那我们先开始吧。\"",
+      "en": "(At work) A: \"Section chief, Mr Tanaka from Company B called — he says he'll be about twenty minutes late for the meeting.\" B: \"All right. Let's start without him, then.\""
+    },
+    "why": {
+      "zh": "线索：「田中さんからお電話があって」——A 是在转达别人说的话。\n规则：普通形＋「ということです」＝\"据说……／（某人）说……\"，用于转述听来的消息，比「〜そうです」稍正式（另说「〜とのことです」）。\n辨析：四个选项都是「という〜」，要靠意思区分：「というわけです」是讲完原因后的结论（\"所以就……\"），「というものです」是下评价（「それは無理というものです」），「というところです」是说程度大概如此（「せいぜい二十分というところです」）；只有「ということです」是转告消息。",
+      "en": "Clue: 「田中さんからお電話があって」 — A is passing on what someone else said.\nRule: plain form ＋ 「ということです」 = \"he says …, I hear …\", for reporting a message; a bit more formal than 「〜そうです」 (also 「〜とのことです」).\nContrast: all four options are 「という〜」, so meaning decides: 「というわけです」 draws a conclusion from reasons (\"so that's why …\"), 「というものです」 passes judgement (「それは無理というものです」), 「というところです」 sizes up an amount or stage (「せいぜい二十分というところです」); only 「ということです」 reports a message."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「というものです」用来下评价、说\"这才叫……\"（「それはわがままというものです」），不能转达别人的留言。",
+        "en": "「というものです」 passes judgement (\"that is what you call …\", 「それはわがままというものです」); it can't pass on a message."
+      },
+      {
+        "zh": "「というわけです」用于讲完原因后得出结论（\"所以就……\"），A 只是转告电话内容，前面没有在说明原因。",
+        "en": "「というわけです」 concludes from reasons just given (\"so that's why …\"); A is only relaying the call, with no reason explained."
+      },
+      {
+        "zh": "「というところです」表示\"大致也就是……的程度、阶段\"，前面一般接数量或阶段（「せいぜい二十分というところです」），是说话人自己的估计，不能转告电话里的话。",
+        "en": "「というところです」 sizes up an amount or stage (\"about …, at most …\"), usually after a number or stage (「せいぜい二十分というところです」); it's the speaker's own estimate and can't relay a phone message."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-105",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#6"
+    ],
+    "difficulty": 2,
+    "stem": "この計画を今から変更する（　）、どのくらい費用がかかるのか、まず調べてください。",
+    "options": [
+      "としたら",
+      "にしては",
+      "だけに",
+      "ものなら"
+    ],
+    "answer": 0,
+    "full": "この計画を今から変更するとしたら、どのくらい費用がかかるのか、まず調べてください。",
+    "tr": {
+      "zh": "如果现在要变更这个计划的话，请先调查一下要花多少费用。",
+      "en": "If we were to change this plan now, please first find out how much it would cost."
+    },
+    "why": {
+      "zh": "线索：「変更する」还没决定，后项「どのくらい費用がかかるのか調べて」——先假设，再考虑后果。\n规则：普通形＋「としたら」＝\"假如……的话\"，假设某种情况成立，后项是在那种前提下的判断、疑问或请求。\n辨析：「ものなら」主要接可能形，表示\"如果能……的话\"（实现可能性小的愿望）；「変更するものなら」不自然，而且这里不是愿望。",
+      "en": "Clue: the change hasn't been decided, and 「どのくらい費用がかかるのか調べて」 asks about its consequences — first suppose, then check.\nRule: plain form ＋ 「としたら」 = \"supposing …, if …\", followed by a judgement, question or request on that assumption.\nContrast: 「ものなら」 goes mainly with a potential form, \"if one only could …\" (an unlikely wish); 「変更するものなら」 is unnatural, and there's no wish here."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にしては」＝\"作为……来说（出乎意料）\"，前项是已知事实，后项是与之不符的评价，这里没有。",
+        "en": "「にしては」 = \"for …, (surprisingly)\" needs a known fact and an evaluation that doesn't match it."
+      },
+      {
+        "zh": "「だけに」＝\"正因为……（所以更加）……\"，前项要是已成立的事实，「変更する」还只是设想。",
+        "en": "「だけに」 = \"precisely because …\" needs an established fact; the change is only a supposition."
+      },
+      {
+        "zh": "「ものなら」接可能形表示难以实现的愿望（「行けるものなら」），这里是普通的假设与请求。",
+        "en": "「ものなら」 takes a potential form for an unlikely wish (「行けるものなら」); this is a plain supposition and request."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-106",
+    "type": "bunpou",
+    "refs": [
+      "lesson63#1"
+    ],
+    "difficulty": 2,
+    "stem": "新しい事業を始める（　）、まず市場の調査をしっかり行う必要がある。",
+    "options": [
+      "とともに",
+      "にあたって",
+      "にしたがって",
+      "ついでに"
+    ],
+    "answer": 1,
+    "full": "新しい事業を始めるにあたって、まず市場の調査をしっかり行う必要がある。",
+    "tr": {
+      "zh": "在开展新业务之际，首先需要认真进行市场调查。",
+      "en": "When launching a new business, you first need to research the market thoroughly."
+    },
+    "why": {
+      "zh": "线索：「新しい事業を始める」是重要的开端，后面「まず……必要がある」是在那之前、为它要做的准备。\n规则：辞书形／名词＋「にあたって」＝\"在……之际\"，用于开始重要事情时，书面、正式，后项常是事前的准备或心得。\n辨析：「とともに」＝\"与……同时\"（「開店とともに客が入ってきた」），表示两件事一起发生；而「まず」说明调查要在开始之前先做，时间上对不上。",
+      "en": "Clue: 「新しい事業を始める」 is an important start, and 「まず……必要がある」 says what has to be done first, before it.\nRule: dictionary form / noun ＋ 「にあたって」 = \"on the occasion of, when …\", for starting something important; formal, usually followed by preparation or resolve.\nContrast: 「とともに」 = \"at the same time as\" (「開店とともに客が入ってきた」), two things happening together; 「まず」 puts the research before the start, so the timing doesn't fit."
+    },
+    "wrong": [
+      {
+        "zh": "「とともに」表示两件事同时发生，而「まず」要求调查在开始之前先做，时间关系矛盾。",
+        "en": "「とともに」 makes the two happen together, but 「まず」 puts the research before the start."
+      },
+      null,
+      {
+        "zh": "「にしたがって」表示随着变化，后项要有逐渐变化，这里没有。",
+        "en": "「にしたがって」 needs a gradual change after it, which isn't here."
+      },
+      {
+        "zh": "「ついでに」＝\"顺便\"，后项是借机附带做的小事；市场调查是开业前必须先做的事，不是顺便。",
+        "en": "「ついでに」 = \"while you're at it\", for a small extra task; market research is a necessary first step, not a by-the-way."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-107",
+    "type": "bunpou",
+    "refs": [
+      "lesson71#5"
+    ],
+    "difficulty": 2,
+    "stem": "早めに病院で検査を受けたおかげで、手術を（　）。",
+    "options": [
+      "せずに済んだ",
+      "せざるを得なかった",
+      "せずにはいられなかった",
+      "せずにおいた"
+    ],
+    "answer": 0,
+    "full": "早めに病院で検査を受けたおかげで、手術をせずに済んだ。",
+    "tr": {
+      "zh": "多亏早早去医院做了检查，才不用动手术。",
+      "en": "Thanks to getting checked at the hospital early, I didn't need an operation."
+    },
+    "why": {
+      "zh": "线索：「おかげで」——前项带来了好结果，后项应是\"避免了不好的事\"。\n规则：ない形＋「ずに済む」（「する」→「せずに済む」）＝\"不用……就解决了\"，本来可能要做的麻烦事因故免了。\n辨析：「ざるを得なかった」＝\"不得不……\"，与「おかげで」的好结果相矛盾。",
+      "en": "Clue: 「おかげで」 — the first part led to a good result, so the second should be something unpleasant avoided.\nRule: nai-stem ＋ 「ずに済む」 (「する」 → 「せずに済む」) = \"get away without having to …\": something you might have had to do turns out unnecessary.\nContrast: 「ざるを得なかった」 = \"had no choice but to …\" clashes with the good result 「おかげで」 announces."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ざるを得なかった」＝\"不得不（做手术）\"，是坏结果，和「おかげで」矛盾。",
+        "en": "「ざるを得なかった」 = \"had no choice but to (have surgery)\", a bad result that clashes with 「おかげで」."
+      },
+      {
+        "zh": "「ずにはいられなかった」＝\"忍不住要……\"，用于感情、冲动（「笑わずにはいられない」），不用于手术。",
+        "en": "「ずにはいられなかった」 = \"couldn't help …\", for feelings and urges (「笑わずにはいられない」), not surgery."
+      },
+      {
+        "zh": "「ずにおいた」＝\"故意先不做……\"，是自己有意的选择，不是检查带来的好结果。",
+        "en": "「ずにおいた」 = \"deliberately left … undone\" is one's own choice, not a good result of the check-up."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-108",
+    "type": "bunpou",
+    "refs": [
+      "lesson66#4"
+    ],
+    "difficulty": 2,
+    "stem": "年を取る（　）、子どものころのことをますますよく思い出すようになった。",
+    "options": [
+      "一方で",
+      "に先立って",
+      "を機に",
+      "につれて"
+    ],
+    "answer": 3,
+    "full": "年を取るにつれて、子どものころのことをますますよく思い出すようになった。",
+    "tr": {
+      "zh": "随着年龄增长，我越来越常想起小时候的事。",
+      "en": "As I've got older, I've come to think back on my childhood more and more."
+    },
+    "why": {
+      "zh": "线索：「年を取る」是逐渐的变化，后项「〜ようになった」也是逐渐出现的变化。\n规则：辞书形／名词＋「につれて」＝\"随着……\"，前项变化，后项随之逐渐变化。\n辨析：「一方で」＝\"另一方面／与此同时\"，把两件事对照着说（「給料が上がる一方で、仕事も増えた」），不表示后项随前项而变；别和「〜一方だ」（越来越……）弄混。",
+      "en": "Clue: 「年を取る」 is a gradual change, and 「〜ようになった」 is a change that grew with it.\nRule: dictionary form / noun ＋ 「につれて」 = \"as …, (so) …\": one change brings another along with it.\nContrast: 「一方で」 = \"while, on the other hand\" sets two things side by side (「給料が上がる一方で、仕事も増えた」); it doesn't make the second change follow the first. Don't confuse it with 「〜一方だ」 (\"more and more\")."
+    },
+    "wrong": [
+      {
+        "zh": "「一方で」用来对照两件事（另一方面……），不表示\"随着前项，后项也变化\"；这里后项是随年龄增长而出现的变化。",
+        "en": "「一方で」 contrasts two things; it doesn't say the second changes along with the first, which is what happens here."
+      },
+      {
+        "zh": "「に先立って」＝\"在……之前（先做准备）\"，后项是事前的行动，不是逐渐的变化。",
+        "en": "「に先立って」 = \"prior to …\" leads to a preparatory action, not a gradual change."
+      },
+      {
+        "zh": "「を機に」接名词，前项是一次性的契机，接辞书形也不对。",
+        "en": "「を機に」 follows a noun and marks a one-off turning point; it can't follow a dictionary form either."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-109",
+    "type": "bunpou",
+    "refs": [
+      "lesson74#3"
+    ],
+    "difficulty": 2,
+    "stem": "（お知らせ）\n明日の花火大会は、天候（　）中止になる場合があります。当日の朝、ホームページでご確認ください。",
+    "options": [
+      "に限って",
+      "をはじめ",
+      "次第では",
+      "どころか"
+    ],
+    "answer": 2,
+    "full": "（お知らせ）\n明日の花火大会は、天候次第では中止になる場合があります。当日の朝、ホームページでご確認ください。",
+    "tr": {
+      "zh": "（通知）明天的烟花大会根据天气情况，有可能取消。请在当天早上到网站确认。",
+      "en": "(Notice) Depending on the weather, tomorrow's fireworks display may be cancelled. Please check our website on the morning of the day."
+    },
+    "why": {
+      "zh": "线索：「中止になる場合があります」——是否取消要看天气怎么样。\n规则：名词＋「次第で／次第では」＝\"取决于……；根据……的情况（有时）\"，「次第では」常和「〜場合がある」「〜こともある」连用。\n辨析：「に限って」＝\"偏偏在……的时候\"，用于抱怨偏偏不巧（「急いでいる日に限って」），不是\"视……而定\"。",
+      "en": "Clue: 「中止になる場合があります」 — whether it is cancelled depends on the weather.\nRule: noun ＋ 「次第で／次第では」 = \"depending on …\", 「次第では」 often with 「〜場合がある」 or 「〜こともある」.\nContrast: 「に限って」 = \"(just) when …, of all times\", a complaint about bad luck (「急いでいる日に限って」), not \"depending on\"."
+    },
+    "wrong": [
+      {
+        "zh": "「に限って」表示\"偏偏在……时\"，带抱怨语气，不表示\"视天气而定\"。",
+        "en": "「に限って」 = \"just when …, of all times\", a complaint; it doesn't mean \"depending on\"."
+      },
+      {
+        "zh": "「をはじめ」＝\"以……为首\"，后面要列举同类事物，这里没有。",
+        "en": "「をはじめ」 = \"starting with …\" needs a list of similar things after it."
+      },
+      null,
+      {
+        "zh": "「どころか」＝\"别说……反而……\"，后项要和前项预期相反，这里没有对比。",
+        "en": "「どころか」 = \"far from …\" needs an outcome opposite to what was expected; there's none here."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-110",
+    "type": "bunpou",
+    "refs": [
+      "lesson70#1"
+    ],
+    "difficulty": 2,
+    "stem": "戻れる（　）、学生時代に戻って、もっといろいろなことに挑戦したい。",
+    "options": [
+      "ものなら",
+      "ばかりに",
+      "わりに",
+      "ものの"
+    ],
+    "answer": 0,
+    "full": "戻れるものなら、学生時代に戻って、もっといろいろなことに挑戦したい。",
+    "tr": {
+      "zh": "如果能回去的话，我想回到学生时代，挑战更多的事情。",
+      "en": "If only I could go back, I'd return to my student days and try lots more things."
+    },
+    "why": {
+      "zh": "线索：「戻れる」是可能形，后项「挑戦したい」是愿望——其实回不去，只是希望。\n规则：可能形＋「ものなら」＝\"如果能……的话\"，用于实现可能性很小的愿望，后项常接「〜たい」「〜てみろ」。\n辨析：「ものの」是\"虽然……但是……\"，前项要是已成立的事实，「戻れるものの」与\"其实回不去\"矛盾。",
+      "en": "Clue: 「戻れる」 is a potential form, and 「挑戦したい」 is a wish — you can't really go back.\nRule: potential form ＋ 「ものなら」 = \"if only one could …\", for a wish that is unlikely to come true, often with 「〜たい」 after it.\nContrast: 「ものの」 is \"although\" and needs a real fact before it; 「戻れるものの」 would say you can go back."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ばかりに」表示\"就因为……导致坏结果\"，后项「挑戦したい」是愿望，不是坏结果。",
+        "en": "「ばかりに」 blames a cause for a bad result; a wish isn't one."
+      },
+      {
+        "zh": "「わりに」表示与预期不符，「戻れるわりに」意思不通。",
+        "en": "「わりに」 is \"considering\"; 「戻れるわりに」 makes no sense."
+      },
+      {
+        "zh": "「ものの」表示\"虽然……但\"，前项要是事实，后项要转折，这里两者都不符。",
+        "en": "「ものの」 (although) needs a fact and a contrast, neither of which is here."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-111",
+    "type": "bunpou",
+    "refs": [
+      "lesson61#1"
+    ],
+    "difficulty": 2,
+    "stem": "この会社で働いているといっても、私は三か月だけのアルバイト（　）から、詳しいことは分かりません。",
+    "options": [
+      "にすぎません",
+      "にほかなりません",
+      "に限ります",
+      "に違いありません"
+    ],
+    "answer": 0,
+    "full": "この会社で働いているといっても、私は三か月だけのアルバイトにすぎませんから、詳しいことは分かりません。",
+    "tr": {
+      "zh": "虽说在这家公司工作，我也只不过是干三个月的临时工，所以不清楚详细情况。",
+      "en": "I may work for this company, but I'm only a three-month part-timer, so I don't know the details."
+    },
+    "why": {
+      "zh": "线索：「三か月だけの」「詳しいことは分かりません」——说话人在强调自己的身份不值一提。\n规则：名词／普通形＋「にすぎない」＝\"只不过是……\"，把事情说得很小、程度很低。\n辨析：「にほかならない」＝\"正是……、不外乎……\"，是强调\"就是它\"，不是往小里说（「成功は努力の結果にほかならない」）。",
+      "en": "Clue: 「三か月だけの」 and 「詳しいことは分かりません」 — the speaker is playing down their own position.\nRule: noun / plain form ＋ 「にすぎない」 = \"is merely, no more than …\", making something small.\nContrast: 「にほかならない」 = \"is nothing other than …\" stresses \"it is exactly this\" (「成功は努力の結果にほかならない」); it doesn't make something small."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「にほかならない」是强调\"正是……\"，和「だけの」「分かりません」的自谦语气不符。",
+        "en": "「にほかならない」 stresses \"it is exactly …\", which doesn't fit the modest 「だけの」 and 「分かりません」."
+      },
+      {
+        "zh": "「に限る」＝\"……最好\"，用于推荐（「夏はビールに限る」），不能说自己的身份。",
+        "en": "「に限る」 = \"… is best\" recommends something (「夏はビールに限る」); it can't describe one's own job."
+      },
+      {
+        "zh": "「に違いない」＝\"一定是……\"，用于推测，说自己的身份不需要推测。",
+        "en": "「に違いない」 = \"must be …\" is a guess, and nobody guesses at their own job."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-112",
+    "type": "bunpou",
+    "refs": [
+      "lesson64#4"
+    ],
+    "difficulty": 2,
+    "stem": "あんなにまじめな田中さんが、連絡もしないで会社を休む（　）。何かあったのかもしれない。",
+    "options": [
+      "はずがない",
+      "ことはない",
+      "わけではない",
+      "ほかない"
+    ],
+    "answer": 0,
+    "full": "あんなにまじめな田中さんが、連絡もしないで会社を休むはずがない。何かあったのかもしれない。",
+    "tr": {
+      "zh": "那么认真的田中，不可能不打招呼就不来上班。也许出了什么事。",
+      "en": "Someone as conscientious as Tanaka wouldn't just skip work without a word. Something may have happened."
+    },
+    "why": {
+      "zh": "线索：「あんなにまじめな」是判断的根据，后面「何かあったのかもしれない」——说话人认为平时的他不会这样。\n规则：普通形＋「はずがない」＝\"（根据情况推断）不可能……\"，表示说话人有把握的否定判断。\n辨析：「わけではない」＝\"并不是……\"，是部分否定、修正对方的想法（「嫌いなわけではない」），不表示\"不可能\"。",
+      "en": "Clue: 「あんなにまじめな」 is the ground for the judgement, and 「何かあったのかもしれない」 shows he normally wouldn't do this.\nRule: plain form ＋ 「はずがない」 = \"there's no way …\", a confident negative judgement drawn from what one knows.\nContrast: 「わけではない」 = \"it isn't (necessarily) that …\" corrects a partial assumption (「嫌いなわけではない」); it doesn't mean \"impossible\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ことはない」＝\"没必要……\"（「心配することはない」），说\"没必要旷工\"意思不通。",
+        "en": "「ことはない」 = \"there's no need to …\" (「心配することはない」); \"no need to skip work\" makes no sense here."
+      },
+      {
+        "zh": "「わけではない」是部分否定\"并不是……\"，接不上后面\"也许出了什么事\"的推测。",
+        "en": "「わけではない」 is a partial denial (\"it isn't that …\") and doesn't lead into the guess that something happened."
+      },
+      {
+        "zh": "「ほかない」＝\"只好……\"，等于说田中只好旷工，与「まじめな」的判断矛盾。",
+        "en": "「ほかない」 = \"has no choice but to …\" would say he had to skip work, against 「まじめな」."
+      }
+    ]
+  },
+  {
+    "id": "n2-m3-113",
+    "type": "narabe",
+    "refs": [
+      "lesson68#4"
+    ],
+    "difficulty": 2,
+    "stem": "この部屋には、受付で [_] [★] [_] [_] ことになっている。",
+    "options": [
+      "からでないと",
+      "書いて",
+      "入れない",
+      "名前を"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "full": "この部屋には、受付で名前を書いてからでないと入れないことになっている。",
+    "tr": {
+      "zh": "这个房间规定必须先在前台写下名字才能进去。",
+      "en": "The rule is that you can't enter this room until you've written your name at reception."
+    },
+    "why": {
+      "zh": "线索：选项「からでないと」和「入れない」——句型「〜てからでないと〜ない」（不先……就不能……）。\n怎么排：「名前を」是「書いて」的宾语；「て形＋からでないと」后面接否定的「入れない」，再接「ことになっている」。顺序：名前を → 書いて → からでないと → 入れない，★ 是「書いて」。\n容易错：把「入れない」放在「からでないと」前面。「〜てからでないと」后面必须是否定或\"困难\"的结果。",
+      "en": "Clue: the pieces 「からでないと」 and 「入れない」 — the pattern 「〜てからでないと〜ない」 (not … until you have …).\nOrder: 「名前を」 is the object of 「書いて」; te-form ＋ 「からでないと」 is followed by the negative 「入れない」, then 「ことになっている」: 名前を → 書いて → からでないと → 入れない. The ★ is 「書いて」.\nTrap: putting 「入れない」 before 「からでないと」. 「〜てからでないと」 must be followed by the negative result."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-114",
+    "type": "narabe",
+    "refs": [
+      "lesson71#8"
+    ],
+    "difficulty": 2,
+    "stem": "雨の日に駅の階段で [_] [_] [★] [_] 、近くにいた人が腕をつかんで支えてくれた。",
+    "options": [
+      "転び",
+      "足を",
+      "そうになったところを",
+      "滑らせて"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "full": "雨の日に駅の階段で足を滑らせて転びそうになったところを、近くにいた人が腕をつかんで支えてくれた。",
+    "tr": {
+      "zh": "下雨天在车站楼梯上脚一滑差点摔倒，旁边的人抓住我的胳膊扶住了我。",
+      "en": "On a rainy day I slipped on the station stairs and nearly fell, but someone nearby grabbed my arm and held me up."
+    },
+    "why": {
+      "zh": "线索：选项「転び」和「そうになったところを」——句型「ます形＋そうになる」（差点……）。\n怎么排：「足を滑らせて」是摔倒的原因，先放「足を → 滑らせて」；「転び」（ます形）直接接「そうになった」，「〜ところを」再接后面的「支えてくれた」。顺序：足を → 滑らせて → 転び → そうになったところを，★ 是「転び」。\n容易错：把「転び」放在「足を」前面。「足を」只能做「滑らせて」的宾语，原因要先说。",
+      "en": "Clue: the pieces 「転び」 and 「そうになったところを」 — the pattern masu-stem ＋ 「そうになる」 (nearly …).\nOrder: 「足を滑らせて」 is the cause, so 足を → 滑らせて comes first; the masu-stem 「転び」 joins 「そうになった」, and 「〜ところを」 leads into 「支えてくれた」: 足を → 滑らせて → 転び → そうになったところを. The ★ is 「転び」.\nTrap: putting 「転び」 before 「足を」. 「足を」 can only be the object of 「滑らせて」, and the cause comes first."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-115",
+    "type": "narabe",
+    "refs": [
+      "lesson67#7"
+    ],
+    "difficulty": 2,
+    "stem": "市役所の窓口の前にできている [_] [★] [_] [_] そうだ。",
+    "options": [
+      "待たされ",
+      "長い列",
+      "一時間は",
+      "からすると"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "full": "市役所の窓口の前にできている長い列からすると、一時間は待たされそうだ。",
+    "tr": {
+      "zh": "从市政府窗口前排的长队来看，恐怕至少要等一个小时。",
+      "en": "Judging by the long line at the city office counter, we'll probably be kept waiting at least an hour."
+    },
+    "why": {
+      "zh": "线索：选项「からすると」和句末的「そうだ」——\"从……来看，好像会……\"，「からすると」给出推测的根据。\n怎么排：「できている」修饰名词「長い列」，名词后直接接「からすると」；「一時間は」（至少一小时）修饰「待たされ」，「待たされ」（ます形）接句末的「そうだ」。顺序：長い列 → からすると → 一時間は → 待たされ，★ 是「からすると」。\n容易错：把「一時間は」放在「長い列」前面。「できている」后面必须紧跟它修饰的名词「長い列」。",
+      "en": "Clue: the piece 「からすると」 and the final 「そうだ」 — \"judging from …, it looks like …\"; 「からすると」 gives the grounds for the guess.\nOrder: 「できている」 modifies the noun 「長い列」, which takes 「からすると」 straight after it; 「一時間は」 (at least an hour) goes with 「待たされ」, whose masu-stem joins the final 「そうだ」: 長い列 → からすると → 一時間は → 待たされ. The ★ is 「からすると」.\nTrap: putting 「一時間は」 before 「長い列」. 「できている」 must be followed directly by the noun it modifies, 「長い列」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-116",
+    "type": "narabe",
+    "refs": [
+      "lesson69#5"
+    ],
+    "difficulty": 2,
+    "stem": "契約書の内容に問題がないかどうかは、 [★] [_] [_] [_] 判断してください。",
+    "options": [
+      "担当者の",
+      "聞いた",
+      "説明を",
+      "上で"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "full": "契約書の内容に問題がないかどうかは、担当者の説明を聞いた上で判断してください。",
+    "tr": {
+      "zh": "合同内容有没有问题，请在听取负责人的说明之后再做判断。",
+      "en": "Please decide whether there are any problems with the contract only after hearing the explanation from the person in charge."
+    },
+    "why": {
+      "zh": "线索：选项「上で」和「聞いた」——句型「〜た上で」（在……之后，再……）。\n怎么排：「担当者の」修饰「説明」，「説明を」是「聞いた」的宾语，「た形＋上で」后接「判断してください」。顺序：担当者の → 説明を → 聞いた → 上で，★ 是「担当者の」。\n容易错：把「担当者の」放在「上で」后面。「〜の」后面必须是名词，这里只能接「説明」。",
+      "en": "Clue: the pieces 「上で」 and 「聞いた」 — the pattern 「〜た上で」 (only after …, then …).\nOrder: 「担当者の」 modifies 「説明」, 「説明を」 is the object of 「聞いた」, and ta-form ＋ 「上で」 leads into 「判断してください」: 担当者の → 説明を → 聞いた → 上で. The ★ is 「担当者の」.\nTrap: putting 「担当者の」 after 「上で」. 「〜の」 must be followed by a noun, and here that can only be 「説明」."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "n2-m3-117",
+    "type": "narabe",
+    "refs": [
+      "lesson65#5"
+    ],
+    "difficulty": 2,
+    "stem": "緑茶に含まれている成分には、 [_] [_] [★] [_] 。",
+    "options": [
+      "とされている",
+      "減らす",
+      "体の脂肪を",
+      "効果がある"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "full": "緑茶に含まれている成分には、体の脂肪を減らす効果があるとされている。",
+    "tr": {
+      "zh": "一般认为，绿茶所含的成分有减少体内脂肪的效果。",
+      "en": "The compounds in green tea are said to help reduce body fat."
+    },
+    "why": {
+      "zh": "线索：选项「とされている」——\"一般认为……、被视为……\"，前面要接一个完整的说法。\n怎么排：「体の脂肪を」是「減らす」的宾语，「減らす」修饰「効果」，「効果がある」整句后接「とされている」。顺序：体の脂肪を → 減らす → 効果がある → とされている，★ 是「効果がある」。\n容易错：把「とされている」放在中间。它接在完整的内容（「〜効果がある」）后面，只能在句末。",
+      "en": "Clue: the piece 「とされている」 — \"is said / held to be …\", which needs a complete statement before it.\nOrder: 「体の脂肪を」 is the object of 「減らす」, 「減らす」 modifies 「効果」, and the whole 「効果がある」 takes 「とされている」: 体の脂肪を → 減らす → 効果がある → とされている. The ★ is 「効果がある」.\nTrap: putting 「とされている」 in the middle. It follows a complete statement (「〜効果がある」) and can only end the sentence."
+    },
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

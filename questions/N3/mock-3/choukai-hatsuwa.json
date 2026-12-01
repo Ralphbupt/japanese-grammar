@@ -1,0 +1,233 @@
+[
+ {
+  "id": "n3-m3-ck-401",
+  "type": "hatsuwa",
+  "scene": "映画館で、自分の席にほかの人が座っています。",
+  "question": "何と言いますか。",
+  "lines": [],
+  "respond": "F",
+  "spokenOptions": true,
+  "picture": {
+   "desc": "Inside a cinema with rows of seats. A woman holding a ticket stands in the aisle and looks at a man sitting in an aisle seat, bending slightly toward him. The man looks up at her.",
+   "arrow": "the woman standing in the aisle with the ticket"
+  },
+  "options": [
+   "すみません、ここ、座ってもいいですか。",
+   "すみません、そこ、私の席なんですが。",
+   "あ、どうぞ、座ってください。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "在电影院，自己的座位上坐着别人。",
+    "question": "怎么说？",
+    "options": [
+     "不好意思，这里可以坐吗？",
+     "不好意思，那里是我的座位……",
+     "啊，请坐吧。"
+    ]
+   },
+   "en": {
+    "scene": "At a cinema, someone else is sitting in your seat.",
+    "question": "What do you say?",
+    "options": [
+     "Excuse me, may I sit here?",
+     "Excuse me, that's actually my seat...",
+     "Oh, please, have a seat."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：场景是「映画館で、自分の席にほかの人が座っています。」，说话的是拿着票站在通道上的女的。\n推理：别人坐了自己的座位，要客气地指出来。「〜なんですが」话说一半，不直接要求对方让开，留余地让对方自己确认票，是日语里常用的委婉说法。\n容易错：「座ってもいいですか」是自己找空座位时问的；「どうぞ、座ってください」是请别人坐，立场反了。",
+   "en": "Evidence: The scene: 「映画館で、自分の席にほかの人が座っています。」 The speaker is the woman standing in the aisle with a ticket.\nReasoning: Someone is in her seat, and she has to point it out politely. 「〜なんですが」 trails off instead of demanding the seat, leaving the other person to check — a common softener in Japanese.\nTrap: 「座ってもいいですか」 is for asking about a free seat; 「どうぞ、座ってください」 offers someone a seat — the wrong side."
+  },
+  "wrong": [
+   {
+    "zh": "「座ってもいいですか」是问空座位能不能坐，可那个座位是自己的，而且已经有人坐了。",
+    "en": "「座ってもいいですか」 asks whether a free seat can be used, but it's her own seat and it's taken."
+   },
+   null,
+   {
+    "zh": "「どうぞ、座ってください」是请对方坐，正好和她想说的相反。",
+    "en": "「どうぞ、座ってください」 invites the person to sit — the opposite of what she wants."
+   }
+  ],
+  "traps": [
+   "perspective",
+   "intent"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-402",
+  "type": "hatsuwa",
+  "scene": "友だちの家に遊びに来ています。トイレを使いたいです。友だちに言います。",
+  "question": "何と言いますか。",
+  "lines": [],
+  "respond": "M",
+  "spokenOptions": true,
+  "picture": {
+   "desc": "A living room with a low table and two cups of tea on it. Two young men sit on floor cushions at the table. One of them is half rising from his cushion, one hand raised a little, and speaks to the other, who is sitting relaxed.",
+   "arrow": "the young man who is half rising from his cushion"
+  },
+  "options": [
+   "トイレ、使ってもいいよ。",
+   "トイレ、貸してあげようか。",
+   "ごめん、トイレ借りてもいい？"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "到朋友家玩。想用厕所。对朋友说。",
+    "question": "怎么说？",
+    "options": [
+     "厕所你可以用哦。",
+     "厕所借给你用吧？",
+     "不好意思，能借用一下厕所吗？"
+    ]
+   },
+   "en": {
+    "scene": "You're visiting a friend's home. You want to use the toilet. You speak to your friend.",
+    "question": "What do you say?",
+    "options": [
+     "You can use the toilet.",
+     "Shall I let you use the toilet?",
+     "Sorry, can I use your toilet?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：场景是「友だちの家に遊びに来ています。トイレを使いたいです。」，说话的是从坐垫上站起来一半的客人。\n推理：在别人家用厕所，要征求主人同意：「トイレ借りてもいい？」。日语里用别人家的厕所习惯说「借りる」。\n容易错：「使ってもいいよ」「貸してあげようか」都是主人才会说的话，立场反了。",
+   "en": "Evidence: The scene: 「友だちの家に遊びに来ています。トイレを使いたいです。」 The speaker is the guest half rising from his cushion.\nReasoning: In someone else's home you ask the host's permission: 「トイレ借りてもいい？」. Japanese uses 「借りる」 for using someone's toilet.\nTrap: 「使ってもいいよ」 and 「貸してあげようか」 are what the host would say — the wrong side."
+  },
+  "wrong": [
+   {
+    "zh": "「使ってもいいよ」是允许别人用，是主人说的话。",
+    "en": "「使ってもいいよ」 gives permission — the host's line."
+   },
+   {
+    "zh": "「貸してあげようか」是主人主动借给别人，立场反了。",
+    "en": "「貸してあげようか」 is the host offering — the wrong side."
+   },
+   null
+  ],
+  "traps": [
+   "perspective"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-403",
+  "type": "hatsuwa",
+  "scene": "授業中、先生の言ったことがよく聞こえませんでした。",
+  "question": "何と言いますか。",
+  "lines": [],
+  "respond": "F",
+  "spokenOptions": true,
+  "picture": {
+   "desc": "A classroom. A male teacher stands at the front by the blackboard, mid-sentence. A female student sitting at a desk in the middle of the room raises her hand halfway with a slightly puzzled face.",
+   "arrow": "the female student raising her hand"
+  },
+  "options": [
+   "もう一度言っていただけませんか。",
+   "もう一度言ってあげましょうか。",
+   "もう一度言ってみてもいいですか。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "上课时，没听清老师说的话。",
+    "question": "怎么说？",
+    "options": [
+     "能请您再说一遍吗？",
+     "我再给您说一遍吧？",
+     "我可以再说一遍试试吗？"
+    ]
+   },
+   "en": {
+    "scene": "In class, you didn't hear clearly what the teacher said.",
+    "question": "What do you say?",
+    "options": [
+     "Could you say that again?",
+     "Shall I say it again for you?",
+     "May I try saying it again?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：场景是「先生の言ったことがよく聞こえませんでした。」，说话的是举着手的女学生，所以她想请老师再说一遍。\n推理：请对方为自己做事，要用「〜ていただけませんか」：「もう一度言っていただけませんか」＝能请您再说一遍吗。\n容易错：「言ってあげましょうか」是自己替别人说；「言ってみてもいいですか」是自己想说，都不是请老师说。",
+   "en": "Evidence: The scene: 「先生の言ったことがよく聞こえませんでした。」 The speaker is the female student raising her hand, so she wants the teacher to say it again.\nReasoning: Asking someone to do something for you takes 「〜ていただけませんか」: 「もう一度言っていただけませんか」 = could you say it again?\nTrap: 「言ってあげましょうか」 offers to say it for someone; 「言ってみてもいいですか」 asks to say something yourself — neither asks the teacher."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「言ってあげましょうか」是自己替对方说，方向反了。",
+    "en": "「言ってあげましょうか」 offers to say it for someone — the wrong direction."
+   },
+   {
+    "zh": "「言ってみてもいいですか」是自己想说说看，不是请老师再说。",
+    "en": "「言ってみてもいいですか」 asks to try saying it yourself, not for the teacher to repeat."
+   }
+  ],
+  "traps": [
+   "perspective",
+   "intent"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-404",
+  "type": "hatsuwa",
+  "scene": "店で、気に入ったセーターの青いのがあるか、店の人に聞きます。",
+  "question": "何と言いますか。",
+  "lines": [],
+  "respond": "M",
+  "spokenOptions": true,
+  "picture": {
+   "desc": "A clothing shop. A man holds up a grey sweater with both hands and turns toward a female shop assistant who stands beside a shelf of folded sweaters.",
+   "arrow": "the man holding up the sweater"
+  },
+  "options": [
+   "こちら、青いのもございますよ。",
+   "これの青いのって、ありますか。",
+   "じゃあ、青いのにしましょうか。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "在店里，问店员看中的那件毛衣有没有蓝色的。",
+    "question": "怎么说？",
+    "options": [
+     "这款也有蓝色的哦。",
+     "这件有蓝色的吗？",
+     "那就选蓝色的吧？"
+    ]
+   },
+   "en": {
+    "scene": "In a shop, you ask the assistant whether the sweater you like comes in blue.",
+    "question": "What do you say?",
+    "options": [
+     "This one also comes in blue.",
+     "Do you have this in blue?",
+     "Then shall we go with the blue one?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：场景是「気に入ったセーターの青いのがあるか、店の人に聞きます。」，说话的是拿着毛衣的男顾客。\n推理：问有没有别的颜色，口语里说「これの青いのって、ありますか」：「これの青いの」＝这件的蓝色款。\n容易错：「青いのもございますよ」是店员用敬语介绍商品的话；「青いのにしましょうか」是在提议决定，可他还不知道有没有蓝色。",
+   "en": "Evidence: The scene: 「気に入ったセーターの青いのがあるか、店の人に聞きます。」 The speaker is the male customer holding the sweater.\nReasoning: To ask about another colour, you say 「これの青いのって、ありますか」: 「これの青いの」 = this one in blue.\nTrap: 「青いのもございますよ」 is the assistant's polite sales line; 「青いのにしましょうか」 proposes deciding, but he doesn't yet know if blue exists."
+  },
+  "wrong": [
+   {
+    "zh": "「ございますよ」是店员向客人介绍时用的敬语，立场反了。",
+    "en": "「ございますよ」 is the assistant's polite way of telling a customer — the wrong side."
+   },
+   null,
+   {
+    "zh": "「青いのにしましょうか」是提议选蓝色，可他还不知道有没有。",
+    "en": "「青いのにしましょうか」 suggests choosing blue, but he doesn't yet know if they have it."
+   }
+  ],
+  "traps": [
+   "perspective",
+   "intent"
+  ]
+ }
+]

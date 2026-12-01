@@ -1,0 +1,350 @@
+[
+  {
+    "id": "n5-m3-ck-501",
+    "type": "sokuji",
+    "lines": [
+      [
+        "F",
+        "コーヒー、もう 一ぱい いかがですか。"
+      ]
+    ],
+    "respond": "M",
+    "options": [
+      "いえ、もう けっこうです。",
+      "はい、いただきました。",
+      "ええ、どうぞ。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "lines": [
+          "咖啡再来一杯怎么样？"
+        ],
+        "options": [
+          "不了，已经够了。",
+          "是的，我喝过了。",
+          "好的，请。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "Would you like another cup of coffee?"
+        ],
+        "options": [
+          "No, I'm fine, thank you.",
+          "Yes, I had some.",
+          "Sure, go ahead."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「コーヒー、もう 一ぱい いかがですか。」\n推理：「いかがですか」是劝对方再喝一杯，要回答要还是不要。「もう けっこうです」是礼貌地谢绝。\n容易错：「いただきました」是过去式，说的是已经喝了，不是回答要不要；「どうぞ」是请对方做什么时说的，是劝人的一方的话。",
+      "en": "Evidence: The woman says: 「コーヒー、もう 一ぱい いかがですか。」\nReasoning: 「いかがですか」 offers another cup, so the answer accepts or declines. 「もう けっこうです」 politely declines.\nTrap: 「いただきました」 is past — it says he already had some, not whether he wants more; 「どうぞ」 is what the one offering says."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「いただきました」是过去式，说的是已经喝过了；对方问的是现在还要不要。",
+        "en": "「いただきました」 is past — it says he already drank some; she's asking whether he wants more now."
+      },
+      {
+        "zh": "「どうぞ」是请对方做什么时说的，劝咖啡的是对方，不是自己。",
+        "en": "「どうぞ」 is said by the one offering; she's the one offering the coffee."
+      }
+    ],
+    "traps": [
+      "tense",
+      "perspective"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-502",
+    "type": "sokuji",
+    "lines": [
+      [
+        "M",
+        "あしたは 早いですから、もう ねますね。"
+      ]
+    ],
+    "respond": "F",
+    "options": [
+      "じゃあ、いって らっしゃい。",
+      "ええ、よく ねましたね。",
+      "はい、おやすみなさい。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "lines": [
+          "明天要早起，我先睡了。"
+        ],
+        "options": [
+          "那你慢走。",
+          "嗯，你睡得真好啊。",
+          "好的，晚安。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "I have an early start tomorrow, so I'm going to bed now."
+        ],
+        "options": [
+          "OK, see you later. (to someone going out)",
+          "Yes, you slept well, didn't you?",
+          "OK, good night."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「もう ねますね。」\n推理：「もう ねます」是说现在要去睡觉了，对要睡觉的人说「おやすみなさい」。\n容易错：「いって らっしゃい」是送出门的人说的；「よく ねましたね」是睡醒以后说的。听到「あしたは 早い」也不是要出门。",
+      "en": "Evidence: The man says: 「もう ねますね。」\nReasoning: 「もう ねます」 means he's going to bed now, so you say 「おやすみなさい」.\nTrap: 「いって らっしゃい」 sees off someone going out; 「よく ねましたね」 is for after sleeping. 「あしたは 早い」 doesn't mean he's leaving now."
+    },
+    "wrong": [
+      {
+        "zh": "「いって らっしゃい」是对出门的人说的，他是要去睡觉。",
+        "en": "「いって らっしゃい」 is for someone going out; he's going to bed."
+      },
+      {
+        "zh": "「よく ねましたね」是睡醒以后说的，他还没睡。",
+        "en": "「よく ねましたね」 is said after sleeping; he hasn't slept yet."
+      },
+      null
+    ],
+    "traps": [
+      "timing",
+      "tense"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-503",
+    "type": "sokuji",
+    "lines": [
+      [
+        "M",
+        "先生、しゅくだいは いつまでですか。"
+      ]
+    ],
+    "respond": "F",
+    "options": [
+      "金曜日に 出しました。",
+      "十ページまでです。",
+      "金曜日までです。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "lines": [
+          "老师，作业到什么时候？"
+        ],
+        "options": [
+          "星期五交了。",
+          "到第十页。",
+          "到星期五。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "Teacher, when is the homework due?"
+        ],
+        "options": [
+          "I handed it in on Friday.",
+          "Up to page ten.",
+          "By Friday."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：学生问老师：「しゅくだいは いつまでですか。」\n推理：「いつまで」问的是期限，老师回答日子：「金曜日までです」。\n容易错：「十ページまで」也有「まで」，但说的是范围到哪一页，不是时间；「金曜日に 出しました」是过去式，而且是交作业的学生的话。",
+      "en": "Evidence: The student asks: 「しゅくだいは いつまでですか。」\nReasoning: 「いつまで」 asks for a deadline, so the teacher gives a day: 「金曜日までです」.\nTrap: 「十ページまで」 also has 「まで」 but gives a range of pages, not a time; 「金曜日に 出しました」 is past and is what a student who handed it in would say."
+    },
+    "wrong": [
+      {
+        "zh": "「出しました」是过去式，说的是已经交了；而且交作业的是学生，回答的是老师。",
+        "en": "「出しました」 is past — it was already handed in; and the one answering is the teacher, not a student."
+      },
+      {
+        "zh": "「十ページまで」说的是作业做到哪一页，问的是什么时候交。",
+        "en": "「十ページまで」 says how far the homework goes; he asked when it's due."
+      },
+      null
+    ],
+    "traps": [
+      "question-word",
+      "repeat-word"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-504",
+    "type": "sokuji",
+    "lines": [
+      [
+        "F",
+        "ああ、おなかが すきましたね。"
+      ]
+    ],
+    "respond": "M",
+    "options": [
+      "ええ、わたしも とても すきです。",
+      "じゃあ、何か 食べに 行きましょうか。",
+      "ええ、ひるごはんを たくさん 食べましたから。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "lines": [
+          "啊，肚子饿了呢。"
+        ],
+        "options": [
+          "嗯，我也非常喜欢。",
+          "那我们去吃点什么吧？",
+          "嗯，因为午饭吃了很多。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "Oh, I'm getting hungry."
+        ],
+        "options": [
+          "Yes, I like it a lot too.",
+          "Then shall we go and eat something?",
+          "Yes, because I ate a lot for lunch."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「おなかが すきましたね。」\n推理：「おなかが すく」是肚子饿，回应就是提议去吃东西：「何か 食べに 行きましょうか」。\n容易错：「すきです」是“喜欢”，和「すきました」（饿了）只是发音像；「たくさん 食べましたから」吃了很多不会饿，理由说反了。",
+      "en": "Evidence: The woman says: 「おなかが すきましたね。」\nReasoning: 「おなかが すく」 means getting hungry, so the reply suggests going to eat: 「何か 食べに 行きましょうか」.\nTrap: 「すきです」 (like) only sounds like 「すきました」 (got hungry); 「たくさん 食べましたから」 — eating a lot is no reason to be hungry."
+    },
+    "wrong": [
+      {
+        "zh": "「すきです」是“喜欢”，对方说的「すきました」是肚子饿了。",
+        "en": "「すきです」 means \"like\"; her 「すきました」 means she's hungry."
+      },
+      null,
+      {
+        "zh": "吃了很多就不会饿，「たくさん 食べましたから」和「おなかが すきました」对不上。",
+        "en": "Having eaten a lot doesn't make you hungry; it doesn't fit 「おなかが すきました」."
+      }
+    ],
+    "traps": [
+      "repeat-word",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-505",
+    "type": "sokuji",
+    "lines": [
+      [
+        "M",
+        "けさは 何か 食べましたか。"
+      ]
+    ],
+    "respond": "F",
+    "options": [
+      "いいえ、何も 食べませんでした。",
+      "ええ、何か 食べましょう。",
+      "はい、とても おいしいです。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "lines": [
+          "今天早上吃东西了吗？"
+        ],
+        "options": [
+          "没有，什么也没吃。",
+          "好啊，吃点什么吧。",
+          "是的，非常好吃。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "Did you eat anything this morning?"
+        ],
+        "options": [
+          "No, I didn't eat anything.",
+          "Sure, let's eat something.",
+          "Yes, it's very good."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的问：「けさは 何か 食べましたか。」\n推理：「何か」问的是有没有吃，要用「はい／いいえ」回答，而且是过去的事：「いいえ、何も 食べませんでした」。\n容易错：「何か 食べましょう」是邀请，不是回答；「とても おいしいです」是现在式，也没说吃没吃。",
+      "en": "Evidence: The man asks: 「けさは 何か 食べましたか。」\nReasoning: 「何か」 makes it a yes/no question about the past: 「いいえ、何も 食べませんでした」.\nTrap: 「何か 食べましょう」 is an invitation, not an answer; 「とても おいしいです」 is present and doesn't say whether she ate."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「何か 食べましょう」是邀请对方一起吃，不是回答早上吃没吃。",
+        "en": "「何か 食べましょう」 invites him to eat; it doesn't say whether she ate this morning."
+      },
+      {
+        "zh": "「おいしいです」是现在式，说的是味道，没回答早上有没有吃。",
+        "en": "「おいしいです」 is present and about taste; it doesn't answer whether she ate."
+      }
+    ],
+    "traps": [
+      "question-word",
+      "tense"
+    ]
+  },
+  {
+    "id": "n5-m3-ck-506",
+    "type": "sokuji",
+    "lines": [
+      [
+        "M",
+        "あっ、ごめんなさい。だいじょうぶですか。"
+      ]
+    ],
+    "respond": "F",
+    "options": [
+      "いいえ、どう いたしまして。",
+      "ええ、だいじょうぶです。",
+      "はい、ごめんなさい。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "lines": [
+          "啊，对不起。你没事吧？"
+        ],
+        "options": [
+          "不，不客气。",
+          "嗯，没事。",
+          "是的，对不起。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "Oh, I'm sorry. Are you all right?"
+        ],
+        "options": [
+          "No, you're welcome.",
+          "Yes, I'm fine.",
+          "Yes, I'm sorry."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「ごめんなさい。だいじょうぶですか。」\n推理：对方道歉并问有没有事，回答没事：「ええ、だいじょうぶです」。\n容易错：「どう いたしまして」是回应道谢的；自己不用说「ごめんなさい」，道歉的是对方。",
+      "en": "Evidence: The man says: 「ごめんなさい。だいじょうぶですか。」\nReasoning: He apologises and asks if she's all right; she reassures him: 「ええ、だいじょうぶです」.\nTrap: 「どう いたしまして」 answers thanks, not an apology; she has nothing to apologise for — he's the one saying sorry."
+    },
+    "wrong": [
+      {
+        "zh": "「どう いたしまして」是回应别人道谢的，对方是在道歉。",
+        "en": "「どう いたしまして」 answers thanks; he's apologising."
+      },
+      null,
+      {
+        "zh": "道歉的是对方，自己不用说「ごめんなさい」。",
+        "en": "He's the one apologising; she has nothing to be sorry for."
+      }
+    ],
+    "traps": [
+      "perspective",
+      "intent"
+    ]
+  }
+]

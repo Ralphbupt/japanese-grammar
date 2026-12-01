@@ -1,0 +1,596 @@
+[
+ {
+  "id": "n1-m3-ck-201",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが、古い時計の修理をしている男の人に話を聞いています。",
+  "question": "男の人は、どんな依頼を断っていると言っていますか。",
+  "lines": [
+   [
+    "F",
+    "部品がもう作られていない時計も、直してしまわれるそうですね。"
+   ],
+   [
+    "M",
+    "ええ、部品がなければ、旋盤で一から削り出します。一つ作るのに一週間かかることもありますけど、それで動くようになるなら、手間は惜しみません。"
+   ],
+   [
+    "F",
+    "お急ぎの方もいらっしゃるでしょう。"
+   ],
+   [
+    "M",
+    "法事に間に合わせたいとか、いろいろありますね。できるだけご希望に沿うようにはしますが、間に合わないものは間に合わないと、最初に正直に申し上げます。それでも、たいていの方は待ってくださいますよ。"
+   ],
+   [
+    "F",
+    "中には、お断りになる依頼もあるとか。"
+   ],
+   [
+    "M",
+    "時々、一日に一分も狂わないようにしてくれ、とおっしゃる方がいるんです。お気持ちは分かりますが、ゼンマイで動く時計というのは、どうしても多少は遅れたり進んだりするものでしてね。そこまで求めるなら、中身をそっくり電池で動く機械に入れ替えるしかない。外側だけ残った時計を、私は直したとは言えないんです。そういうお話は、よそを当たっていただくようにしています。"
+   ],
+   [
+    "F",
+    "なるほど。"
+   ]
+  ],
+  "options": [
+   "部品を一から作らなければならない依頼",
+   "正確に時を刻むようにという依頼",
+   "決まった日までに直してほしい依頼",
+   "電池で動く時計を直してほしい依頼"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一位修理老钟表的男人。",
+    "question": "男人说他会拒绝什么样的委托？",
+    "lines": [
+     "听说零件已经不生产的钟表，您也能修好。",
+     "是的，没有零件的话，就用车床从头车出来。做一个有时要一个星期，不过只要能让它重新走起来，我不怕麻烦。",
+     "也有着急的客人吧。",
+     "想赶在法事之前修好之类的，各种各样。我会尽量满足要求，但赶不上的就是赶不上，一开始就老实说清楚。即便这样，大多数客人也都愿意等。",
+     "听说也有您会拒绝的委托。",
+     "时不时会有客人说，要修得一天连一分钟都不差。心情我理解，可是靠发条走的钟表，难免会慢一点或快一点。要求到那个地步的话，只能把里面的机芯整个换成电池驱动的。只剩下外壳的钟表，我不能说是修好了。这样的委托，我都请他们另找别家。",
+     "原来如此。"
+    ],
+    "options": [
+     "必须从头制作零件的委托",
+     "要求走时精确的委托",
+     "要求在规定日期前修好的委托",
+     "要求修理电池驱动的钟表的委托"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is talking to a man who repairs old clocks.",
+    "question": "What kind of job does the man say he turns down?",
+    "lines": [
+     "I hear you even repair clocks whose parts are no longer made.",
+     "Yes, if there's no part, I turn one from scratch on the lathe. Making one can take a week, but if it gets the clock going again, I don't mind the trouble.",
+     "Some customers must be in a hurry.",
+     "They want it in time for a memorial service and so on. I try to meet their wishes as far as I can, but if something can't be done in time, I say so honestly at the start. Even so, most people are willing to wait.",
+     "I hear there are some jobs you refuse.",
+     "Now and then someone asks me to make it so it doesn't lose a single minute a day. I understand how they feel, but a clock driven by a spring will always run a little slow or fast. If you want it that exact, the only way is to replace the whole movement with a battery-powered one. A clock with only its case left — I can't call that repaired. For requests like that, I ask people to try elsewhere.",
+     "I see."
+    ],
+    "options": [
+     "Jobs that need parts made from scratch",
+     "Requests to make it keep exact time",
+     "Requests to have it fixed by a set date",
+     "Requests to repair battery-powered clocks"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「一日に一分も狂わないようにしてくれ、とおっしゃる方がいるんです。」后面说：「そういうお話は、よそを当たっていただくようにしています。」\n推理：「よそを当たっていただく」＝请对方去找别家，就是拒绝。拒绝的是“一天一分钟都不差”的要求，也就是要求走时精确；因为那只能换掉机芯，他认为那不算修好。\n容易错：没有零件他会自己车出来；赶时间的他会先说清楚，但并不拒绝。",
+   "en": "Evidence: The man says: 「一日に一分も狂わないようにしてくれ、とおっしゃる方がいるんです。」 and then: 「そういうお話は、よそを当たっていただくようにしています。」\nReasoning: 「よそを当たっていただく」 means asking people to go elsewhere, a refusal. What he refuses is the demand that the clock not lose a minute a day, i.e. exact timekeeping, because that would mean replacing the movement, which he doesn't count as a repair.\nTrap: missing parts he makes himself; rush jobs he is frank about but does not refuse."
+  },
+  "wrong": [
+   {
+    "zh": "没有零件他「一から削り出します」，「手間は惜しみません」。",
+    "en": "He makes missing parts from scratch and doesn't mind the effort."
+   },
+   null,
+   {
+    "zh": "着急的他尽量配合，赶不上就事先说明，并不拒绝。",
+    "en": "He tries to meet deadlines and is frank about them, but doesn't refuse."
+   },
+   {
+    "zh": "电池机芯只是说“要那么准就只能换成它”；他没说不修电池驱动的钟表。",
+    "en": "A battery movement comes up only as what exact timekeeping would take; he never says he refuses battery clocks."
+   }
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-202",
+  "type": "point",
+  "scene": "中学校で、ベテランの女の先生と若い男の先生が、男の先生の授業について話しています。",
+  "question": "女の先生は、授業の何が問題だったと言っていますか。",
+  "lines": [
+   [
+    "M",
+    "今日はわざわざ見に来ていただいて、ありがとうございました。説明に時間を取りすぎて、最後の練習問題までたどり着けなくて……。"
+   ],
+   [
+    "F",
+    "時間の配分は、あれでいいと思うわよ。最初の説明が丁寧だったから、後半、みんな落ち着いて取り組めてたし。"
+   ],
+   [
+    "M",
+    "黒板の字、後ろの席から読みにくくなかったでしょうか。"
+   ],
+   [
+    "F",
+    "一番後ろに座ってたけど、十分読めたわ。それより、二つ目の問題のとき、窓側の前から三番目の子、覚えてる？"
+   ],
+   [
+    "M",
+    "ええと、高橋さんですか。"
+   ],
+   [
+    "F",
+    "手を挙げかけてたのよ。でも、先生が三秒ぐらいで「じゃあ、こうなりますね」って、答えを言っちゃったでしょう。教室がしんとすると、こっちは焦るのよね。私も若いころはそうだった。でも、あの子たちにとっては、あの静かな時間が、頭を一番使ってる時間なの。"
+   ],
+   [
+    "M",
+    "……問題が難しすぎて、誰も分からないんだと思ってしまいました。"
+   ],
+   [
+    "F",
+    "あのくらい手応えのあるほうが、あのクラスにはちょうどいいわよ。"
+   ]
+  ],
+  "options": [
+   "説明に時間をかけすぎたこと",
+   "黒板の字が小さかったこと",
+   "問題が難しすぎたこと",
+   "考える時間を与えなかったこと"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "中学里，一位资深女老师和年轻男老师在谈男老师的课。",
+    "question": "女老师说课上有什么问题？",
+    "lines": [
+     "今天谢谢您特地来听课。讲解花的时间太多，没能讲到最后的练习题……",
+     "时间分配我觉得那样就可以。开头讲得细致，后半段大家都能沉下心来做题。",
+     "黑板上的字，后排看不清吧？",
+     "我就坐在最后一排，看得很清楚。倒是第二道题的时候，靠窗那边从前面数第三个孩子，你记得吗？",
+     "呃，是高桥同学吗？",
+     "她都快举手了。可是老师你大概三秒钟就说“那么，答案是这样”，把答案说出来了吧。教室里一安静，我们就会着急。我年轻的时候也是这样。可对那些孩子来说，那段安静的时间，正是他们最动脑筋的时候。",
+     "……我还以为题太难，谁都不会呢。",
+     "那种有点难度的题，对那个班正合适。"
+    ],
+    "options": [
+     "讲解花的时间太多",
+     "黑板上的字太小",
+     "题目太难",
+     "没给学生思考的时间"
+    ]
+   },
+   "en": {
+    "scene": "At a junior high school, a veteran female teacher and a young male teacher are talking about his lesson.",
+    "question": "What does the female teacher say was the problem with the lesson?",
+    "lines": [
+     "Thank you for coming to watch today. I spent too long explaining and never got to the last practice exercise…",
+     "I think the timing was fine. Because the opening explanation was careful, they could all settle down and work in the second half.",
+     "Was the writing on the board hard to read from the back?",
+     "I sat right at the back and could read it fine. More to the point — at the second question, do you remember the child third from the front by the window?",
+     "Um, Takahashi?",
+     "She was about to put her hand up. But after about three seconds you said, 'So, it goes like this,' and gave the answer. When the room goes quiet, we panic, don't we? I was the same when I was young. But for those kids, that quiet time is when their brains are working hardest.",
+     "…I thought the question was too hard and nobody knew.",
+     "Something with that much bite is just right for that class."
+    ],
+    "options": [
+     "Spending too long explaining",
+     "The writing on the board being too small",
+     "The questions being too hard",
+     "Not giving them time to think"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女老师说：「先生が三秒ぐらいで「じゃあ、こうなりますね」って、答えを言っちゃったでしょう。」又说：「あの静かな時間が、頭を一番使ってる時間なの。」\n推理：她没有直接说“问题是……”，而是举了高桥同学快举手的例子：老师三秒就公布答案，学生还在思考就被打断了。所以问题是没给学生思考的时间。\n容易错：男老师自己担心的时间分配和板书，女老师都说没问题；题目难度她反而说「ちょうどいい」。",
+   "en": "Evidence: The teacher says: 「先生が三秒ぐらいで「じゃあ、こうなりますね」って、答えを言っちゃったでしょう。」 and 「あの静かな時間が、頭を一番使ってる時間なの。」\nReasoning: She never says 'the problem was…' outright; she points to Takahashi, who was about to raise her hand when he gave the answer after three seconds, cutting off the students' thinking. So the problem is not giving them time to think.\nTrap: the timing and board writing he worries about, which she says were fine; the difficulty, which she calls 「ちょうどいい」."
+  },
+  "wrong": [
+   {
+    "zh": "她说时间分配「あれでいい」。",
+    "en": "She says the timing was fine."
+   },
+   {
+    "zh": "她坐最后一排也「十分読めた」。",
+    "en": "She could read it fine from the back row."
+   },
+   {
+    "zh": "题目难度她说「ちょうどいい」，是男老师误以为太难。",
+    "en": "She says the difficulty was just right; he only assumed it was too hard."
+   },
+   null
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "twisted"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-203",
+  "type": "point",
+  "scene": "講演会で、防災の専門家が話しています。",
+  "question": "専門家は、地図を見た人がなかなか避難しない理由をどう説明していますか。",
+  "lines": [
+   [
+    "M",
+    "大雨のたびに、浸水の危険がある地域を示した地図を、もっと住民に見てもらおうという話になります。ですが、ある町で調べたところ、地図を見たことがある人とない人とで、避難した人の割合にほとんど差がなかったんです。地図が分かりにくいからだろうと、私も最初は思いました。ところが、見たことがある人に話を聞いてみると、みなさん、ご自分の家がどの色に塗られているかは、よく覚えていらっしゃる。そして、うちは色がついていないから大丈夫だ、と安心してしまうんですね。実際には、家は無事でも、周りの道が水につかって、身動きが取れなくなることがある。避難所までの道のりも含めて、地図全体を眺めてもらわないと、かえって逆効果になりかねないんです。"
+   ]
+  ],
+  "options": [
+   "自分の家のところしか確かめないから",
+   "地図の色の区別が分かりにくいから",
+   "地図の情報を信用していないから",
+   "避難所の場所を知らないから"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "讲座上，一位防灾专家在讲话。",
+    "question": "专家怎样解释看过地图的人迟迟不去避难的原因？",
+    "lines": [
+     "每次下大雨，都会有人提出要让居民多看看标出浸水危险区域的地图。可是在某个镇上调查后发现，看过地图的人和没看过的人，去避难的比例几乎没有差别。起初我也以为是地图不好懂。可是问了看过地图的人，大家都清楚地记得自己家涂的是什么颜色。然后就放心了：我家没涂颜色，没事。实际上，即使房子没事，周围的路也可能被水淹没，人被困住动弹不得。如果不让大家连同去避难所的路线在内，把整张地图看一遍，反而可能适得其反。"
+    ],
+    "options": [
+     "因为只确认自己家那一块",
+     "因为地图颜色的区别不好懂",
+     "因为不相信地图的信息",
+     "因为不知道避难所在哪里"
+    ]
+   },
+   "en": {
+    "scene": "At a lecture, a disaster-prevention expert is speaking.",
+    "question": "How does the expert explain why people who have seen the map are slow to evacuate?",
+    "lines": [
+     "Every time there's heavy rain, people say residents should look more at the maps showing areas at risk of flooding. But a survey in one town found almost no difference in the share of people who evacuated between those who had seen the map and those who hadn't. At first I too assumed the map was hard to understand. But when we talked to people who had seen it, they all remembered very well what colour their own house was shaded. And then they relax: our house isn't coloured, so we're fine. In reality, even if the house is safe, the roads around it can flood and leave you stranded. Unless people look at the whole map, including the route to the shelter, it can even backfire."
+    ],
+    "options": [
+     "They only check where their own house is",
+     "The colours on the map are hard to tell apart",
+     "They don't trust the map's information",
+     "They don't know where the shelter is"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：专家说：「ご自分の家がどの色に塗られているかは、よく覚えていらっしゃる。」接着说：「地図全体を眺めてもらわないと、かえって逆効果になりかねない」。\n推理：大家只记得自家的颜色，看到没涂色就放心了，却没注意周围的路和去避难所的路线会被淹。专家要大家看「地図全体」，反过来说明问题在于只看自己家那一块。\n容易错：「地図が分かりにくい」是他「最初は思いました」，后面用「ところが」否定了。",
+   "en": "Evidence: The expert says: 「ご自分の家がどの色に塗られているかは、よく覚えていらっしゃる。」 and then: 「地図全体を眺めてもらわないと、かえって逆効果になりかねない」.\nReasoning: People remember only their own house's colour, feel safe when it isn't shaded, and miss that the surrounding roads and the route to the shelter can flood. His call to look at the whole map shows the problem: they check only their own spot.\nTrap: 'the map is hard to understand' is what he 「最初は思いました」, overturned by 「ところが」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「地図が分かりにくい」是他起初的猜想，被「ところが」否定了。",
+    "en": "That the map is hard to read was his first guess, which he then rejects."
+   },
+   {
+    "zh": "没说不信任地图；大家反而相信自家没颜色就安全。",
+    "en": "Nobody distrusts the map; they trust it too narrowly."
+   },
+   {
+    "zh": "没说不知道避难所在哪里，问题是没看去那里的路线。",
+    "en": "Not knowing where the shelter is isn't the issue; not looking at the route is."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "half-right"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-204",
+  "type": "point",
+  "scene": "男の人と女の人が、女の人が借りている畑について話しています。",
+  "question": "女の人は、どうして畑を小さい区画に替えることにしたのですか。",
+  "lines": [
+   [
+    "M",
+    "市民農園、来年から小さい区画にするんだって？　仕事が忙しくなったの？"
+   ],
+   [
+    "F",
+    "ううん、在宅の日が増えたから、時間はむしろあるくらい。利用料は少し上がったけど、それで替えるほどでもないしね。"
+   ],
+   [
+    "M",
+    "じゃあ、どうして。あんなに楽しそうだったのに。"
+   ],
+   [
+    "F",
+    "夏に十日くらい旅行に行ったでしょう。帰ってきたら、うちの区画、草だらけになってると思ったら、きれいに抜いてあって。隣の区画の人が、自分のついでにやってくれてたの。"
+   ],
+   [
+    "M",
+    "へえ、親切な人だね。"
+   ],
+   [
+    "F",
+    "お礼を言ったら、「種が飛んでくるからね」って、笑ってらしたけど。考えてみたら、私、毎週来られる人がちゃんと手入れしてるのを、当たり前みたいに思ってたなって。今の広さだと、どうしても目が行き届かないのよ。"
+   ],
+   [
+    "M",
+    "それで、自分の手に負える広さにするってわけか。"
+   ],
+   [
+    "F",
+    "そう。野菜が余るくらいとれるのは、ありがたかったんだけどね。"
+   ]
+  ],
+  "options": [
+   "仕事が忙しくなったから",
+   "利用料が上がったから",
+   "広くて世話が行き届かないから",
+   "野菜がとれすぎて余るから"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "scene": "男人和女人在谈女人租的菜地。",
+    "question": "女人为什么决定把菜地换成小的地块？",
+    "lines": [
+     "市民农园，听说你明年要换成小块的？工作变忙了吗？",
+     "没有，在家办公的日子多了，时间反而还挺多。使用费是涨了一点，可也不至于为这个换。",
+     "那是为什么？你之前那么开心。",
+     "夏天我去旅行了十天左右吧。回来以为我那块地早就长满草了，结果拔得干干净净。是隔壁地块的人顺手帮我弄的。",
+     "哦，真是个好心人。",
+     "我去道谢，他笑着说“种子会飞过来嘛”。仔细想想，每周都能来的人一直好好打理，我却好像觉得理所当然。现在这么大，我怎么也照顾不过来。",
+     "所以要换成自己能管得过来的大小啊。",
+     "对。菜多得吃不完，这一点倒是挺好的。"
+    ],
+    "options": [
+     "因为工作变忙了",
+     "因为使用费涨了",
+     "因为地太大照顾不过来",
+     "因为菜收得太多吃不完"
+    ]
+   },
+   "en": {
+    "scene": "A man and a woman are talking about the vegetable plot the woman rents.",
+    "question": "Why has the woman decided to switch to a smaller plot?",
+    "lines": [
+     "I hear you're switching to a smaller plot at the community garden next year? Has work got busy?",
+     "No, I work from home more now, so if anything I have more time. The fee's gone up a bit, but not enough to make me switch.",
+     "Then why? You seemed to enjoy it so much.",
+     "I went away for about ten days in the summer, remember? When I got back I expected my plot to be overgrown, but it had been weeded clean. The person on the next plot had done it while doing their own.",
+     "Oh, how kind.",
+     "When I thanked them they laughed and said, 'The seeds blow over, you see.' Thinking about it, I'd been taking it for granted that the people who come every week keep their plots properly tended. With the size I have now, I just can't keep on top of it.",
+     "So you're going for a size you can handle.",
+     "Right. It was nice getting more vegetables than I could eat, though."
+    ],
+    "options": [
+     "Work has got busy",
+     "The fee has gone up",
+     "The plot is too big for her to look after",
+     "She grows more vegetables than she can use"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：邻居笑着说：「種が飛んでくるからね」。女的接着说：「今の広さだと、どうしても目が行き届かないのよ。」\n推理：邻居的话表面是玩笑，其实是说她地里的杂草种子会飞到邻居的地里。她意识到别人一直认真打理，而自己的地太大、照顾不过来，还让邻居替她操心，所以换成管得过来的大小。\n容易错：男的猜的工作忙，她用「ううん」否定；使用费她说「それで替えるほどでもない」；菜多是她觉得好的地方。",
+   "en": "Evidence: The neighbour laughs and says: 「種が飛んでくるからね」. She goes on: 「今の広さだと、どうしても目が行き届かないのよ。」\nReasoning: The neighbour's remark sounds like a joke but means her weeds' seeds blow onto their plot. She realises the others tend their plots properly while her plot is too big for her to keep up with and her neighbour has had to step in, so she is switching to a size she can manage.\nTrap: being busy, the man's guess, which she denies with 「ううん」; the fee, 「それで替えるほどでもない」; the surplus vegetables, which she liked."
+  },
+  "wrong": [
+   {
+    "zh": "她说「時間はむしろあるくらい」。",
+    "en": "She says she actually has more time."
+   },
+   {
+    "zh": "使用费涨了，但「それで替えるほどでもない」。",
+    "en": "The fee rose, but not enough to make her switch."
+   },
+   null,
+   {
+    "zh": "菜多「ありがたかった」，是优点，不是理由。",
+    "en": "The surplus was a plus for her, not the reason."
+   }
+  ],
+  "traps": [
+   "denied-guess",
+   "mentioned-not-asked"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-205",
+  "type": "point",
+  "scene": "ラジオで、アナウンサーが、廃校になった小学校を宿にした男の人に話を聞いています。",
+  "question": "男の人は、何が思いがけなかったと言っていますか。",
+  "lines": [
+   [
+    "F",
+    "教室がそのまま客室になっているそうですね。どんな方が泊まりにいらっしゃるんですか。"
+   ],
+   [
+    "M",
+    "最初は、卒業生の同窓会に使ってもらえればと思っていました。実際、年に何回かはそういうご予約をいただいています。地元の方から、そういう声は前々から聞いていましたので。"
+   ],
+   [
+    "F",
+    "ほかには、どういう方が？"
+   ],
+   [
+    "M",
+    "都会のご家族連れが多いですね。子どもに田舎の学校を体験させたいという方に来てほしくて、宣伝もそこに絞りましたから、まあ、狙いどおりです。驚いたのは黒板なんですよ。外すのにもお金がかかるので、そのまま残しておいただけなんですが、お子さんがチョークで絵を描いていくと、次に泊まったお子さんが、その横に返事を書いていくんです。会ったこともない子ども同士がね。今では、それを楽しみにまた来てくださるご家族もいるくらいです。"
+   ],
+   [
+    "F",
+    "すてきなお話ですね。"
+   ]
+  ],
+  "options": [
+   "子どもが黒板でやりとりすること",
+   "卒業生が同窓会に利用すること",
+   "都会の家族連れがよく来ること",
+   "黒板を外す費用が高かったこと"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "广播里，播音员在采访一位把废弃小学改成住宿设施的男人。",
+    "question": "男人说什么是他没想到的？",
+    "lines": [
+     "听说教室原样改成了客房。都是什么样的人来住呢？",
+     "一开始我想，要是毕业生能用来开同学会就好了。实际上，每年也有几次这样的预订。这种呼声我很早以前就从本地人那里听说了。",
+     "还有什么样的人呢？",
+     "城里的一家人来得多。我希望想让孩子体验乡村学校的人来，宣传也集中在这一点上，所以嘛，算是如愿以偿。让我吃惊的是黑板。拆掉也要花钱，所以就那样留着了，结果孩子用粉笔画了画，下一个来住的孩子就在旁边写回信。是素不相识的孩子之间哦。现在甚至有家庭就是为了这个又来住的。",
+     "真是个美好的故事。"
+    ],
+    "options": [
+     "孩子们之间通过黑板交流",
+     "毕业生用来开同学会",
+     "城里的一家人常来",
+     "拆黑板的费用很高"
+    ]
+   },
+   "en": {
+    "scene": "On the radio, an announcer is talking to a man who turned a closed primary school into an inn.",
+    "question": "What does the man say he hadn't expected?",
+    "lines": [
+     "I hear the classrooms have become guest rooms just as they were. What kind of people come to stay?",
+     "At first I hoped former pupils would use it for reunions. And in fact we get bookings like that a few times a year. Local people had been telling me for a long time that they'd like that.",
+     "Who else comes?",
+     "Lots of families from the city. I wanted people who'd like their children to experience a country school, and I aimed the advertising at them, so that's gone to plan. What surprised me was the blackboard. I only left it there because removing it would have cost money, but when a child draws something in chalk, the next child who stays writes a reply beside it. Children who've never met. Now some families even come back for that.",
+     "What a lovely story."
+    ],
+    "options": [
+     "Children exchanging messages on the blackboard",
+     "Former pupils using it for reunions",
+     "City families coming often",
+     "Removing the blackboard being expensive"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「驚いたのは黒板なんですよ。」后面说孩子画了画，「次に泊まったお子さんが、その横に返事を書いていくんです」。\n推理：「驚いた」就是没想到的事。同学会是「前々から聞いていました」，城里的家庭是「狙いどおり」，都在预料之中；只有素不相识的孩子在黑板上互相留言是意外。\n容易错：拆黑板费用高只是他留下黑板的原因，不是意外。",
+   "en": "Evidence: The man says: 「驚いたのは黒板なんですよ。」 and explains that after a child draws, 「次に泊まったお子さんが、その横に返事を書いていくんです」.\nReasoning: 「驚いた」 marks the unexpected. The reunions he had 「前々から聞いていました」 and the city families are 「狙いどおり」, both expected; only children who have never met writing to each other on the board surprised him.\nTrap: the cost of removing the board is why he kept it, not the surprise."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "同学会是本地人「前々から」说过的，在预料之中。",
+    "en": "Reunions were expected; locals had said so for a long time."
+   },
+   {
+    "zh": "城里的家庭是他宣传的目标，「狙いどおり」。",
+    "en": "City families were his target: it went to plan."
+   },
+   {
+    "zh": "拆黑板要花钱只是留下黑板的原因。",
+    "en": "The removal cost is only why he left the board up."
+   }
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "other-option-attribute"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-206",
+  "type": "point",
+  "scene": "書店で、店長の女の人とアルバイトの男の人が、売り場について話しています。",
+  "question": "店長が、絵本の売り場を入り口の近くに移すのはどうしてですか。",
+  "lines": [
+   [
+    "M",
+    "店長、絵本の棚、奥から入り口のほうへ移すんですか。奥のほうが静かで、子どもがゆっくり選べると思うんですけど。"
+   ],
+   [
+    "F",
+    "子どもが自分で選びに来るのは、週末ぐらいでしょう。平日の昼間、絵本を買っていくのは、どんなお客さんか気づいてた？"
+   ],
+   [
+    "M",
+    "そういえば、年配の方が多いですね。"
+   ],
+   [
+    "F",
+    "そう。それで、レジで「五歳の男の子に何かいいのないかしら」って聞かれることがよくあるの。お孫さんへのプレゼントなのね。ところが、うちの奥の売り場って、途中に段差があるでしょう。杖をついてらっしゃる方には、あそこまで行くのが一苦労なのよ。"
+   ],
+   [
+    "M",
+    "ああ、それで入り口の近くに。"
+   ],
+   [
+    "F",
+    "レジからも近くなるから、相談にも乗りやすいしね。奥の空いたところには、雑誌を持っていくつもり。"
+   ]
+  ],
+  "options": [
+   "週末に子どもが選びやすくなるから",
+   "奥の売り場を雑誌に使いたいから",
+   "入り口の近くの棚が空いたから",
+   "孫に本を選ぶ年配の客が多いから"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "书店里，女店长和打工的男人在谈卖场的布置。",
+    "question": "店长为什么要把绘本区搬到入口附近？",
+    "lines": [
+     "店长，绘本的书架要从里面搬到入口那边吗？我觉得里面安静，孩子能慢慢挑。",
+     "孩子自己来挑书，也就周末吧。平日白天来买绘本的是什么样的客人，你注意到了吗？",
+     "这么说来，年纪大的人比较多。",
+     "对。而且常有人在收银台问我“有没有适合五岁男孩的好书啊”。是给孙子的礼物。可是我们店里面的卖场，半路上有个台阶吧。对拄拐杖的人来说，走到那儿可费劲了。",
+     "啊，所以才搬到入口附近。",
+     "离收银台也近了，方便给客人出主意。里面空出来的地方，我打算放杂志。"
+    ],
+    "options": [
+     "因为周末孩子挑书更方便",
+     "因为想把里面的卖场用来放杂志",
+     "因为入口附近的书架空出来了",
+     "因为给孙子挑书的年长顾客多"
+    ]
+   },
+   "en": {
+    "scene": "At a bookshop, the female manager and a male part-timer are talking about the layout.",
+    "question": "Why is the manager moving the picture-book section near the entrance?",
+    "lines": [
+     "Are you moving the picture-book shelves from the back to the entrance? I thought the back was quieter and children could take their time choosing.",
+     "Children only come to choose for themselves at weekends, really. Have you noticed what kind of customers buy picture books on weekday afternoons?",
+     "Now you mention it, a lot of them are older people.",
+     "Exactly. And at the till I often get asked, 'Is there anything good for a five-year-old boy?' They're presents for grandchildren. But there's a step on the way to our back section, isn't there? For people with walking sticks, getting back there is quite a struggle.",
+     "Ah, so that's why near the entrance.",
+     "It'll be closer to the till too, so it's easier to give advice. I'm going to put the magazines in the space at the back."
+    ],
+    "options": [
+     "Children can choose more easily at weekends",
+     "She wants the back area for magazines",
+     "The shelves near the entrance became free",
+     "Many older customers choose books for grandchildren"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：店长说平日白天买绘本的多是年长顾客，常问「五歳の男の子に何かいいのないかしら」；又说：「杖をついてらっしゃる方には、あそこまで行くのが一苦労なのよ。」\n推理：她没有一句话直接说出理由，而是用平日的顾客、给孙子的礼物、里面的台阶几点拼出来：主要买绘本的是给孙子挑书的老人，走到里面很费劲，所以搬到入口附近。\n容易错：周末孩子挑书是男店员的想法；放杂志是搬走以后空出来的地方怎么用，是结果不是原因。",
+   "en": "Evidence: The manager says weekday picture-book buyers are mostly older people who ask 「五歳の男の子に何かいいのないかしら」, and that 「杖をついてらっしゃる方には、あそこまで行くのが一苦労なのよ。」\nReasoning: She never states the reason in one line; it comes from the weekday customers, the presents for grandchildren and the step at the back: the main buyers are older people choosing for grandchildren, and the back is hard for them to reach.\nTrap: children at weekends is the part-timer's view; the magazines are what fills the space afterwards, a result, not the reason."
+  },
+  "wrong": [
+   {
+    "zh": "店长说孩子自己来挑「週末ぐらい」，主要顾客不是他们。",
+    "en": "Children only come at weekends; they aren't the main buyers."
+   },
+   {
+    "zh": "杂志是搬走后空出地方的用途，不是搬的理由。",
+    "en": "The magazines just fill the space left behind."
+   },
+   {
+    "zh": "没说入口附近的书架空出来了。",
+    "en": "Nothing is said about shelves near the entrance being free."
+   },
+   null
+  ],
+  "traps": [
+   "mentioned-not-asked",
+   "other-option-attribute"
+  ]
+ }
+]

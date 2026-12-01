@@ -1,0 +1,598 @@
+[
+  {
+    "id": "n2-m3-ck-101",
+    "type": "kadai",
+    "scene": "電器店で、男の人と店の人が、エアコンの取り付けについて話しています。",
+    "question": "男の人はこのあとまず何をしますか。",
+    "lines": [
+      [
+        "M",
+        "すみません、このエアコンにしたいんですが、取り付けの日、今日決められますか。"
+      ],
+      [
+        "F",
+        "はい。ただ、その前に一つ。お住まいはマンションですか。"
+      ],
+      [
+        "M",
+        "賃貸のアパートです。"
+      ],
+      [
+        "F",
+        "でしたら、壁に穴を開ける工事が要る場合は、大家さんの許可が必要です。エアコン用の穴はもう開いていますか。"
+      ],
+      [
+        "M",
+        "前に住んでた人の古いエアコンが付いたままなので、たぶんあると思うんですけど。"
+      ],
+      [
+        "F",
+        "では、エアコンが付いている壁と、外の室外機を置く場所を写真に撮って、こちらのアドレスに送っていただけますか。工事が要るかどうか、それで分かりますので。"
+      ],
+      [
+        "M",
+        "じゃあ、許可は、要るってことになったら取ればいいんですね。"
+      ],
+      [
+        "F",
+        "はい。取り付けの日も、写真を拝見してからご連絡します。"
+      ],
+      [
+        "M",
+        "あ、あと、その古いエアコンなんですが、持って行ってもらえますか。"
+      ],
+      [
+        "F",
+        "はい、取り付けのときに一緒に引き取れます。お申し込みは、日にちが決まったときで結構です。"
+      ]
+    ],
+    "options": [
+      "取り付けの日を予約する",
+      "大家さんに許可をもらう",
+      "部屋の様子を写真で店に知らせる",
+      "古いエアコンの引き取りを申し込む"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "电器店里，一个男人和店员在谈空调安装的事。",
+        "question": "男人接下来首先要做什么？",
+        "lines": [
+          "不好意思，我想买这台空调，安装日期今天能定吗？",
+          "可以。不过在那之前问一下，您住的是公寓楼吗？",
+          "是租的公寓。",
+          "那样的话，如果需要在墙上打孔，就得有房东的许可。空调用的孔已经有了吗？",
+          "之前住户的旧空调还装着，所以我想应该有吧。",
+          "那么，能请您把装着空调的那面墙和外面放室外机的地方拍成照片，发到这个邮箱吗？看了就知道需不需要施工。",
+          "那许可的事，等确定需要的时候再去申请就行了吧。",
+          "是的。安装日期也等我们看了照片之后再联系您。",
+          "啊，还有，那台旧空调，你们能帮忙带走吗？",
+          "可以，安装的时候可以一起回收。申请等日期定下来的时候再办就行。"
+        ],
+        "options": [
+          "预约安装日期",
+          "得到房东的许可",
+          "用照片把房间的情况告诉店里",
+          "申请回收旧空调"
+        ]
+      },
+      "en": {
+        "scene": "At an electronics store, a man and a clerk are talking about installing an air conditioner.",
+        "question": "What will the man do first?",
+        "lines": [
+          "Excuse me, I'd like this air conditioner. Can I set the installation date today?",
+          "Yes. But first, one thing. Do you live in a condominium?",
+          "A rented apartment.",
+          "In that case, if a hole has to be made in the wall, you'll need your landlord's permission. Is there already a hole for an air conditioner?",
+          "The previous tenant's old air conditioner is still up, so I think there probably is.",
+          "Then could you take photos of the wall with the air conditioner and the spot outside where the outdoor unit goes, and send them to this address? That will tell us whether any work is needed.",
+          "So I only need to get permission if it turns out to be necessary.",
+          "Yes. We'll also contact you about the installation date after we've seen the photos.",
+          "Oh, and that old air conditioner, could you take it away?",
+          "Yes, we can collect it when we install the new one. You can arrange that once the date is set."
+        ],
+        "options": [
+          "Book an installation date",
+          "Get the landlord's permission",
+          "Show the store the room's set-up in photos",
+          "Arrange for the old air conditioner to be collected"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：店员说：「エアコンが付いている壁と、外の室外機を置く場所を写真に撮って、こちらのアドレスに送っていただけますか。」\n推理：要不要施工得看照片才知道；只有需要施工才去找房东，安装日期也是「写真を拝見してから」联系。所以他首先要拍照发给店里。\n容易错：他一开口就想定日期，但店员把它推到了看照片之后；回收旧空调等日期定了再申请。",
+      "en": "Evidence: The clerk says: 「エアコンが付いている壁と、外の室外機を置く場所を写真に撮って、こちらのアドレスに送っていただけますか。」\nReasoning: Whether any work is needed depends on the photos; he only needs the landlord if there is work, and the date will be set 「写真を拝見してから」. So his first step is sending the photos.\nTrap: he opens by asking to fix the date, but the clerk moves that after the photos; collection of the old unit is arranged once the date is set."
+    },
+    "wrong": [
+      {
+        "zh": "安装日期店员说「写真を拝見してから」再联系。",
+        "en": "The clerk will set the date only after seeing the photos."
+      },
+      {
+        "zh": "只有确定要施工才需要许可，现在还不知道。",
+        "en": "Permission is needed only if there's work, which isn't known yet."
+      },
+      null,
+      {
+        "zh": "回收「日にちが決まったときで結構です」，是之后的事。",
+        "en": "Collection can be arranged once the date is set — later."
+      }
+    ],
+    "traps": [
+      "order",
+      "later"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-102",
+    "type": "kadai",
+    "scene": "会社で、女の人と男の人が、新入社員の工場見学について話しています。",
+    "question": "男の人はこのあとまず何をしますか。",
+    "lines": [
+      [
+        "F",
+        "来週の工場見学の件なんだけど、ちょっと手伝ってもらえる？"
+      ],
+      [
+        "M",
+        "はい。バスの手配とかですか。"
+      ],
+      [
+        "F",
+        "バスは総務がもう押さえてくれたの。問題は工場のほうでね。中で安全靴を貸してくれるんだけど、サイズを前もって知らせなきゃいけないのよ。"
+      ],
+      [
+        "M",
+        "じゃあ、新人に聞いて工場に送ります。人数も一緒に伝えたほうが……。"
+      ],
+      [
+        "F",
+        "それがね、中途採用の二人が来られるかどうか、まだ人事に確認してもらってるところで。"
+      ],
+      [
+        "M",
+        "それなら、人数が決まってから、まとめて送ったほうがよくないですか。"
+      ],
+      [
+        "F",
+        "工場の人がね、靴は数をそろえるのに時間がかかるから、分かる分だけでも先にほしいって。二人の分は、あとから足せるそうだから。"
+      ],
+      [
+        "M",
+        "分かりました。お昼はどうしますか。お弁当、頼んでおきましょうか。"
+      ],
+      [
+        "F",
+        "工場の食堂で食べられるから、大丈夫。それより、さっきの、今日中にお願いね。"
+      ]
+    ],
+    "options": [
+      "新入社員に靴のサイズを聞く",
+      "工場に見学の人数を伝える",
+      "人事に二人のことを確かめる",
+      "昼ごはんの弁当を注文する"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "公司里，一个女人和一个男人在谈新员工参观工厂的事。",
+        "question": "男人接下来首先要做什么？",
+        "lines": [
+          "下周参观工厂的事，能帮我一下吗？",
+          "好的。是安排大巴之类的吗？",
+          "大巴总务已经订好了。问题在工厂那边。进去时会借给我们安全鞋，但尺码得提前告诉他们。",
+          "那我问问新员工，发给工厂。人数也一起告诉他们比较好吧……",
+          "这个嘛，社招的那两个人能不能来，还在请人事确认呢。",
+          "那样的话，等人数定了再一起发不是更好吗？",
+          "工厂的人说，鞋子凑齐数量要花时间，所以知道多少先给多少。那两个人的之后可以再补。",
+          "明白了。午饭怎么办？要我先订盒饭吗？",
+          "可以在工厂食堂吃，没问题。比起这个，刚才那件事，今天之内拜托了。"
+        ],
+        "options": [
+          "问新员工鞋的尺码",
+          "告诉工厂参观人数",
+          "向人事确认那两个人的情况",
+          "订午饭的盒饭"
+        ]
+      },
+      "en": {
+        "scene": "At a company, a woman and a man are talking about a factory tour for new employees.",
+        "question": "What will the man do first?",
+        "lines": [
+          "About next week's factory tour — could you give me a hand?",
+          "Sure. Arranging the bus or something?",
+          "General affairs has already booked the bus. The issue is the factory. They lend us safety shoes inside, but we have to tell them the sizes in advance.",
+          "Then I'll ask the new hires and send it to the factory. Maybe I should tell them the headcount at the same time...",
+          "Well, personnel are still checking whether the two mid-career hires can come.",
+          "Then wouldn't it be better to send it all together once the numbers are fixed?",
+          "The factory people say it takes time to get enough shoes together, so they want whatever sizes we have first. The two can be added later.",
+          "Got it. What about lunch? Shall I order boxed lunches?",
+          "We can eat in the factory canteen, so that's fine. More importantly, please get that other thing done today."
+        ],
+        "options": [
+          "Ask the new employees their shoe sizes",
+          "Tell the factory how many are coming",
+          "Check with personnel about the two people",
+          "Order boxed lunches"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「靴は数をそろえるのに時間がかかるから、分かる分だけでも先にほしいって。」\n推理：男的想等人数定了再一起发，女的转述工厂的要求，否定了这个想法：尺码先发，那两个人之后再补。所以他首先要问新员工鞋的尺码。\n容易错：人数要等人事回复；确认是人事在做；大巴、午饭都已解决。",
+      "en": "Evidence: The woman says: 「靴は数をそろえるのに時間がかかるから、分かる分だけでも先にほしいって。」\nReasoning: He suggests waiting until the headcount is fixed, but she passes on the factory's request: send the sizes now and add the two later. So first he asks the new hires their sizes.\nTrap: the headcount waits for personnel; personnel are already checking; the bus and lunch are taken care of."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "人数还没定，要等人事确认那两个人能不能来。",
+        "en": "The headcount isn't fixed until personnel confirm the two."
+      },
+      {
+        "zh": "「人事に確認してもらってるところ」，已经有人在办。",
+        "en": "Personnel are already checking it."
+      },
+      {
+        "zh": "说好在工厂食堂吃，不用订盒饭。",
+        "en": "They'll eat in the factory canteen, so no lunches are needed."
+      }
+    ],
+    "traps": [
+      "someone-else",
+      "later"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-103",
+    "type": "kadai",
+    "scene": "女の人が、市の体育館の係の人と電話で話しています。",
+    "question": "女の人はトレーニングルームを使うために、まず何をしなければなりませんか。",
+    "lines": [
+      [
+        "F",
+        "もしもし、トレーニングルームを使いたいんですが、登録はできますか。"
+      ],
+      [
+        "M",
+        "はい。市内にお住まいでしたら、いつでも。"
+      ],
+      [
+        "F",
+        "どうすればいいですか。"
+      ],
+      [
+        "M",
+        "登録用紙に、住所が分かる書類のコピーを付けて、受付に出してください。用紙はホームページからも印刷できます。"
+      ],
+      [
+        "F",
+        "免許証のコピーでいいですか。"
+      ],
+      [
+        "M",
+        "はい、住所が市内になっていれば。"
+      ],
+      [
+        "F",
+        "あ……先月越してきたので、免許の住所、まだ前のままなんです。"
+      ],
+      [
+        "M",
+        "それですと、免許証では受け付けられませんので、住民票をお持ちいただけますか。用紙は、そのときに受付で書いていただければ結構です。"
+      ],
+      [
+        "F",
+        "利用料は、登録のときに払うんですか。"
+      ],
+      [
+        "M",
+        "いえ、利用料はお使いになる日にお支払いください。それから、初めての方は講習を受けていただきます。予約は、登録が済んでからお願いします。"
+      ]
+    ],
+    "options": [
+      "登録用紙をホームページから印刷する",
+      "利用料を支払う",
+      "講習を予約する",
+      "住所を証明する書類を取りに行く"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "一个女人在和市体育馆的工作人员打电话。",
+        "question": "女人为了使用健身房，首先必须做什么？",
+        "lines": [
+          "喂，我想用健身房，可以登记吗？",
+          "可以。只要住在市内，随时都行。",
+          "要怎么办手续呢？",
+          "请在登记表上附上能看出住址的文件复印件，交到前台。登记表也可以从网站上打印。",
+          "驾照的复印件可以吗？",
+          "可以，只要地址是市内的。",
+          "啊……我上个月才搬来，驾照上的地址还是以前的。",
+          "那样的话，驾照就不能受理了，能请您带住民票来吗？登记表到时候在前台填就可以了。",
+          "使用费是登记的时候付吗？",
+          "不，使用费请在使用当天支付。另外，第一次来的人要参加讲习。预约请在登记完成之后再办。"
+        ],
+        "options": [
+          "从网站上打印登记表",
+          "支付使用费",
+          "预约讲习",
+          "去开证明住址的文件"
+        ]
+      },
+      "en": {
+        "scene": "A woman is talking on the phone with a staff member at the city gymnasium.",
+        "question": "To use the training room, what must the woman do first?",
+        "lines": [
+          "Hello, I'd like to use the training room. Can I register?",
+          "Yes. If you live in the city, at any time.",
+          "What do I need to do?",
+          "Hand in a registration form at reception with a copy of a document showing your address. You can also print the form from the website.",
+          "Is a copy of my driver's licence OK?",
+          "Yes, as long as the address is in the city.",
+          "Oh... I moved here last month, so my licence still has my old address.",
+          "In that case we can't accept the licence, so could you bring a residence certificate? You can fill in the form at reception then.",
+          "Do I pay the fee when I register?",
+          "No, please pay the fee on the day you use the room. Also, first-time users take a class. Please book it once your registration is done."
+        ],
+        "options": [
+          "Print the registration form from the website",
+          "Pay the fee",
+          "Book the class",
+          "Go and get a document proving her address"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：工作人员说：「免許証では受け付けられませんので、住民票をお持ちいただけますか。」\n推理：登记要附上证明住在市内的文件。她刚搬来，驾照上还是旧地址，用不了，所以得先去市政府开住民票。登记表到时在前台填，不必先打印。\n容易错：使用费是来使用的当天才付；讲习要等登记完成后再预约。",
+      "en": "Evidence: The staff member says: 「免許証では受け付けられませんので、住民票をお持ちいただけますか。」\nReasoning: Registration needs proof that she lives in the city. Her licence still shows her old address, so she must first get a residence certificate at city hall. She can fill in the form at reception, so no need to print it.\nTrap: the fee is paid on the day she uses the room; the class is booked only after registering."
+    },
+    "wrong": [
+      {
+        "zh": "登记表「そのときに受付で書いていただければ結構」，不必先打印。",
+        "en": "She can fill in the form at reception, so printing isn't needed."
+      },
+      {
+        "zh": "使用费「お使いになる日に」在前台支付，不是现在。",
+        "en": "The fee is paid at reception on the day of use, not now."
+      },
+      {
+        "zh": "讲习的预约「登録が済んでから」，要先完成登记。",
+        "en": "The class is booked only after registration is done."
+      },
+      null
+    ],
+    "traps": [
+      "condition-conflict",
+      "later"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-104",
+    "type": "kadai",
+    "scene": "大学で、先生と女の学生が、卒業論文のアンケート調査について話しています。",
+    "question": "女の学生はこのあとまず何をしなければなりませんか。",
+    "lines": [
+      [
+        "F",
+        "先生、アンケートの用紙ができたので、見ていただけますか。来週から学生食堂の前で配ろうと思っています。"
+      ],
+      [
+        "M",
+        "どれどれ……。うん、全体としてはよくできてるね。ただ、五番と八番、聞いてることがほとんど同じじゃないかな。答えるほうは、またかって思うよ。"
+      ],
+      [
+        "F",
+        "あ、本当ですね。一つにまとめます。"
+      ],
+      [
+        "M",
+        "それから、食堂の前で配るなら、学生課の許可が要るよ。申請してから許可が出るまで、一週間ぐらいかかるはずだから。"
+      ],
+      [
+        "F",
+        "え、そうなんですか。じゃあ、すぐに申請しないと間に合いませんね。"
+      ],
+      [
+        "M",
+        "うん。ただ、申請書には、配る用紙を一枚付けることになってるからね。"
+      ],
+      [
+        "F",
+        "あ、じゃあ……。"
+      ],
+      [
+        "M",
+        "そう、付けるのは、ちゃんと仕上がったものじゃないとね。印刷は許可が出てからでいいよ。何部要るか、それまでに考えておいて。"
+      ]
+    ],
+    "options": [
+      "学生課に許可を申請する",
+      "質問の内容を見直す",
+      "アンケート用紙を印刷する",
+      "必要な部数を決める"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "大学里，老师和一个女学生在谈毕业论文问卷调查的事。",
+        "question": "女学生接下来首先必须做什么？",
+        "lines": [
+          "老师，问卷做好了，能帮我看一下吗？我打算下周开始在学生食堂门口发。",
+          "我看看……嗯，整体做得不错。不过第五题和第八题，问的几乎是一样的吧？答题的人会觉得“又来了”。",
+          "啊，真的。我把它们合成一道。",
+          "还有，要在食堂门口发的话，需要学生处的许可。从申请到批下来，应该要一周左右。",
+          "啊，是吗？那不马上申请就来不及了。",
+          "嗯。不过，申请书上规定要附一份要发的问卷。",
+          "啊，那……",
+          "对，附上的必须是最终完成的版本。印刷等批下来再说。需要多少份，在那之前想好。"
+        ],
+        "options": [
+          "向学生处申请许可",
+          "修改问题的内容",
+          "印刷问卷",
+          "决定需要的份数"
+        ]
+      },
+      "en": {
+        "scene": "At a university, a teacher and a female student are talking about a questionnaire survey for her graduation thesis.",
+        "question": "What must the student do first?",
+        "lines": [
+          "Professor, I've finished the questionnaire. Could you take a look? I'm planning to hand it out in front of the cafeteria from next week.",
+          "Let's see... Yes, on the whole it's well done. But questions five and eight ask almost the same thing, don't they? People answering will think, \"This again?\"",
+          "Oh, you're right. I'll combine them.",
+          "Also, if you're handing it out in front of the cafeteria, you need permission from student affairs. It should take about a week from applying to getting it.",
+          "Oh, really? Then I'll have to apply right away or I won't make it.",
+          "Yes. But the application has to include a copy of the sheet you'll hand out.",
+          "Oh, then...",
+          "Right — what you attach has to be the finished version. Printing can wait until you have permission. Work out how many copies you need by then."
+        ],
+        "options": [
+          "Apply to student affairs for permission",
+          "Revise the questions",
+          "Print the questionnaire",
+          "Decide how many copies she needs"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：老师说：「申請書には、配る用紙を一枚付けることになってるからね。」又说：「付けるのは、ちゃんと仕上がったものじゃないとね。」\n推理：申请要尽快，但申请书必须附上定稿的问卷；问卷里第五、八题还要合并，没改完就交不了。所以先修改问题，再申请。\n容易错：她说「すぐに申請しないと」，但老师用「ただ」点出前提；印刷和份数都在批准之后。",
+      "en": "Evidence: The teacher says: 「申請書には、配る用紙を一枚付けることになってるからね。」 and 「付けるのは、ちゃんと仕上がったものじゃないとね。」\nReasoning: She needs to apply soon, but the application must include the finished questionnaire, and questions five and eight still have to be merged. So she revises the questions first, then applies.\nTrap: she says she must apply right away, but 「ただ」 introduces a prerequisite; printing and the number of copies come after approval."
+    },
+    "wrong": [
+      {
+        "zh": "申请书要附上定稿，问题还没改完，交不了。",
+        "en": "The application needs the finished sheet, and the questions aren't fixed yet."
+      },
+      null,
+      {
+        "zh": "「印刷は許可が出てからでいい」。",
+        "en": "Printing can wait until permission is granted."
+      },
+      {
+        "zh": "份数「それまでに考えておいて」，是批准前慢慢想的事，不是首先。",
+        "en": "She can work out the number before approval; it isn't the first step."
+      }
+    ],
+    "traps": [
+      "order",
+      "later"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-105",
+    "type": "kadai",
+    "scene": "マンションで、引っ越してきたばかりの男の人と、隣に住む女の人が話しています。",
+    "question": "男の人は明日の朝、何を出しますか。",
+    "lines": [
+      [
+        "M",
+        "あの、すみません。ごみのことでちょっと伺いたいんですが。明日って、何のごみの日でしたっけ。"
+      ],
+      [
+        "F",
+        "水曜日だから、いつもならプラスチックね。でも、今週はちょっと違うのよ。月曜日が祝日だったでしょう。燃えるごみを集めてもらえなかったから、その分が明日になったの。"
+      ],
+      [
+        "M",
+        "じゃあ、プラスチックは？"
+      ],
+      [
+        "F",
+        "プラスチックは来週の水曜日まで待って。一回ぐらい飛ばしても困らないでしょ。"
+      ],
+      [
+        "M",
+        "そうですね。あと、引っ越しの段ボールがたくさんあるんですけど。"
+      ],
+      [
+        "F",
+        "段ボールは古紙だから、木曜日。明日の次の日ね。ひもで縛って出してね。"
+      ],
+      [
+        "M",
+        "分かりました。缶とか瓶は……。"
+      ],
+      [
+        "F",
+        "それは第二と第四の金曜日。今週の金曜は、えーと、第三だから、来週ね。"
+      ],
+      [
+        "M",
+        "助かりました。生ごみがだいぶたまってたんで、ちょうどよかったです。"
+      ]
+    ],
+    "options": [
+      "燃えるごみ",
+      "プラスチックのごみ",
+      "段ボール",
+      "缶と瓶"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "公寓楼里，一个刚搬来的男人和住在隔壁的女人在说话。",
+        "question": "男人明天早上扔什么？",
+        "lines": [
+          "那个，不好意思。我想问一下垃圾的事。明天是扔什么垃圾的日子来着？",
+          "明天是星期三，平时的话是塑料。不过这周有点不一样。星期一是节假日吧？可燃垃圾没收，所以挪到明天了。",
+          "那塑料呢？",
+          "塑料等到下周三吧。跳过一次也没什么关系吧。",
+          "也是。还有，我有很多搬家的纸箱。",
+          "纸箱算旧纸，是星期四，就是明天的后一天。用绳子捆好再扔哦。",
+          "知道了。罐子和瓶子呢……",
+          "那是第二和第四个星期五。这周五，嗯……是第三个，所以是下周。",
+          "帮大忙了。厨余垃圾攒了不少，正好。"
+        ],
+        "options": [
+          "可燃垃圾",
+          "塑料垃圾",
+          "纸箱",
+          "罐子和瓶子"
+        ]
+      },
+      "en": {
+        "scene": "In an apartment building, a man who has just moved in is talking with the woman next door.",
+        "question": "What will the man put out tomorrow morning?",
+        "lines": [
+          "Um, excuse me. I wanted to ask about the rubbish. What's collected tomorrow again?",
+          "It's Wednesday, so normally plastics. But this week's a bit different. Monday was a holiday, remember? Burnable rubbish wasn't collected, so it's been moved to tomorrow.",
+          "Then what about plastics?",
+          "Hold the plastics until next Wednesday. Skipping once won't hurt.",
+          "True. Also, I've got lots of moving boxes.",
+          "Cardboard counts as paper, so Thursday — the day after tomorrow. Tie it up with string.",
+          "Got it. And cans and bottles...",
+          "Those are the second and fourth Fridays. This Friday is, um, the third, so next week.",
+          "That's a big help. My kitchen waste has really piled up, so that's perfect timing."
+        ],
+        "options": [
+          "Burnable rubbish",
+          "Plastics",
+          "Cardboard",
+          "Cans and bottles"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「燃えるごみを集めてもらえなかったから、その分が明日になったの。」男的最后说：「生ごみがだいぶたまってたんで、ちょうどよかったです。」\n推理：平时星期三收塑料，但因为星期一放假，这周明天改收可燃垃圾，塑料等下周。厨余属于可燃垃圾，他正好有，所以明天扔可燃垃圾。\n容易错：「水曜日＝プラスチック」是平时的规定；纸箱是星期四，罐瓶是下周五。",
+      "en": "Evidence: The woman says: 「燃えるごみを集めてもらえなかったから、その分が明日になったの。」 The man ends: 「生ごみがだいぶたまってたんで、ちょうどよかったです。」\nReasoning: Wednesday is normally plastics, but because of Monday's holiday, burnable rubbish is collected tomorrow this week and plastics wait. His kitchen waste is burnable, so that's what he puts out.\nTrap: \"Wednesday = plastics\" is the usual rule; cardboard is Thursday, cans and bottles next Friday."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "塑料这周跳过，「来週の水曜日まで待って」。",
+        "en": "Plastics are skipped this week — wait until next Wednesday."
+      },
+      {
+        "zh": "纸箱是旧纸，星期四收。",
+        "en": "Cardboard is paper, collected on Thursday."
+      },
+      {
+        "zh": "罐瓶是第二、第四个星期五，这周五是第三个。",
+        "en": "Cans and bottles go on the 2nd and 4th Fridays; this Friday is the 3rd."
+      }
+    ],
+    "traps": [
+      "later",
+      "condition-conflict"
+    ]
+  }
+]

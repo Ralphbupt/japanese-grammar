@@ -1,0 +1,640 @@
+[
+ {
+  "id": "n1-m3-ck-501",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "新人の佐藤さん、先方の厳しい質問をものともせずに答えてたね。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "ええ、答えられなくて気の毒でしたね。",
+   "ええ、なかなか度胸がありますね。",
+   "ええ、質問をもっと厳しくしないと。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "新来的佐藤，面对对方尖锐的提问毫不畏惧地回答了呢。"
+    ],
+    "options": [
+     "是啊，答不上来真可怜。",
+     "是啊，挺有胆量的。",
+     "是啊，问题得问得更严一点。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Sato, the new hire — he answered the client's tough questions without flinching, didn't he?"
+    ],
+    "options": [
+     "Yes, it was a shame he couldn't answer.",
+     "Yes, he's got real nerve.",
+     "Yes, the questions need to be tougher."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「先方の厳しい質問をものともせずに答えてたね。」\n推理：「〜をものともせず」＝不把困难当回事、毫不畏惧。是在称赞佐藤面对尖锐提问照样回答，回应「度胸がありますね」（有胆量）最自然。\n容易错：把「ものともせず」听成“答不上来”；照搬「厳しい質問」的回应。",
+   "en": "Evidence: The man says: 「先方の厳しい質問をものともせずに答えてたね。」\nReasoning: 「〜をものともせず」 means undaunted by a difficulty. He is praising Sato for answering tough questions without flinching, so 「度胸がありますね」 (he's got nerve) fits.\nTrap: hearing 「ものともせず」 as 'couldn't answer'; a reply that just reuses 「厳しい質問」."
+  },
+  "wrong": [
+   {
+    "zh": "相反：佐藤是毫不畏惧地回答了。",
+    "en": "The opposite: he answered without flinching."
+   },
+   null,
+   {
+    "zh": "照搬「厳しい質問」，答非所问。",
+    "en": "Reuses 「厳しい質問」 but doesn't respond to the praise."
+   }
+  ],
+  "traps": [
+   "contradiction",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-502",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "部長ったら、あれだけ反対してたのに、最初から賛成だったって言うんだから。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "へえ、部長、最初から賛成だったんだ。",
+   "まだ反対してるなら、説得しないとね。",
+   "まったく、ずいぶん都合のいい話だよね。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "部长真是的，之前那么反对，却说自己一开始就是赞成的。"
+    ],
+    "options": [
+     "哦，部长原来一开始就是赞成的啊。",
+     "要是还在反对，得去说服他。",
+     "真是的，说得也太方便自己了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Honestly, the manager — after opposing it so hard, he says he was for it from the start."
+    ],
+    "options": [
+     "Oh, so he was for it from the start.",
+     "If he's still against it, we'll have to talk him round.",
+     "Honestly, how convenient for him."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「あれだけ反対してたのに、最初から賛成だったって言うんだから。」\n推理：「〜って言うんだから」带有不满、无奈的语气，是在抱怨部长前后说法不一、见风使舵。回应「都合のいい話だよね」（说得对自己有利）附和她的不满最自然。\n容易错：把部长的说法当真；以为部长现在还在反对。",
+   "en": "Evidence: The woman says: 「あれだけ反対してたのに、最初から賛成だったって言うんだから。」\nReasoning: 「〜って言うんだから」 carries exasperation — she is complaining that the manager now rewrites his own position. 「都合のいい話だよね」 (how convenient for him) shares her complaint.\nTrap: taking the manager's claim at face value; thinking he is still against it."
+  },
+  "wrong": [
+   {
+    "zh": "把部长的说法当真了，女的是在抱怨。",
+    "en": "Takes the manager's claim at face value; she is complaining."
+   },
+   {
+    "zh": "部长现在已经赞成了，不需要说服。",
+    "en": "The manager is now for it; no persuading is needed."
+   },
+   null
+  ],
+  "traps": [
+   "contradiction",
+   "tense"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-503",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "駅前に新しくできたイタリアンの店さ、正直、行くんじゃなかったよ。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "えっ、そんなにひどかったの？",
+   "じゃあ、今度一緒に行ってみようか。",
+   "えっ、結局行かなかったの？"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "车站前新开的那家意大利餐厅啊，说实话，真不该去。"
+    ],
+    "options": [
+     "啊？有那么糟糕吗？",
+     "那下次一起去看看吧。",
+     "啊？结果没去吗？"
+    ]
+   },
+   "en": {
+    "lines": [
+     "That new Italian place by the station — honestly, I shouldn't have gone."
+    ],
+    "options": [
+     "Oh? Was it that bad?",
+     "Then shall we go together next time?",
+     "What? So you didn't go in the end?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「駅前に新しくできたイタリアンの店さ、正直、行くんじゃなかったよ。」\n推理：「〜んじゃなかった」是后悔：已经去了，后悔去了。「正直」也带着不满。回问「そんなにひどかったの？」最自然。\n容易错：把后悔听成“想去”；把「行くんじゃなかった」听成“没去”。",
+   "en": "Evidence: The man says: 「駅前に新しくできたイタリアンの店さ、正直、行くんじゃなかったよ。」\nReasoning: 「〜んじゃなかった」 expresses regret: he went and wishes he hadn't; 「正直」 adds his disappointment. Asking 「そんなにひどかったの？」 fits.\nTrap: taking the regret as wanting to go; hearing 「行くんじゃなかった」 as 'didn't go'."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "他后悔去了，不会想再去。",
+    "en": "He regrets going; he won't want to go again."
+   },
+   {
+    "zh": "「行くんじゃなかった」是去了以后后悔，不是没去。",
+    "en": "He did go and regrets it; it doesn't mean he didn't go."
+   }
+  ],
+  "traps": [
+   "tense",
+   "intent"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-504",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "明日の打ち合わせ、私が出られればいいんですけど……。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "よかったら、代わりに僕が出ましょうか。",
+   "じゃあ、出られるように頑張ってくださいね。",
+   "あ、出られることになったんですか。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "明天的碰头会，我要是能去就好了……"
+    ],
+    "options": [
+     "如果可以的话，我替你去吧？",
+     "那你努力争取能去吧。",
+     "啊，你可以去了吗？"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Tomorrow's meeting — if only I could be there…"
+    ],
+    "options": [
+     "If you like, I could go instead.",
+     "Then do your best to make it.",
+     "Oh, so you can go after all?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「私が出られればいいんですけど……。」\n推理：「〜ればいいんですけど」话说一半，意思是“我去不了”，而且暗示希望有人帮忙。主动提出「代わりに僕が出ましょうか」最自然。\n容易错：把「出られれば」听成“能去”；没听出话里的请求。",
+   "en": "Evidence: The woman says: 「私が出られればいいんですけど……。」\nReasoning: The trailing 「〜ればいいんですけど」 means she can't go, and hints she'd like help. Offering to go in her place fits.\nTrap: hearing 「出られれば」 as 'I can go'; missing the implied request."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "她是去不了，不是在努力争取。",
+    "en": "She can't go; it isn't a matter of trying harder."
+   },
+   {
+    "zh": "相反：「〜ればいいんですけど」表示去不了。",
+    "en": "The opposite: the trailing 「〜ればいいんですけど」 means she can't."
+   }
+  ],
+  "traps": [
+   "intent",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-505",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "今回のトラブルもそうだけど、彼、何でも一人で抱え込むきらいがあるからね。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "えっ、みんなに嫌われてるの？",
+   "うん、すぐ人に任せちゃうよね。",
+   "うん、もっと人を頼ればいいのに。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这次的麻烦也是这样，他啊，有什么事都一个人扛的倾向。"
+    ],
+    "options": [
+     "啊？他被大家讨厌了？",
+     "嗯，他马上就交给别人了。",
+     "嗯，多依靠别人就好了。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Like with this latest trouble — he does tend to take everything on by himself."
+    ],
+    "options": [
+     "What? Does everyone dislike him?",
+     "Yeah, he's quick to hand things off.",
+     "Yeah, he should lean on people more."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「何でも一人で抱え込むきらいがあるからね。」\n推理：「〜きらいがある」＝有（不好的）倾向。「一人で抱え込む」是什么都自己扛。回应「もっと人を頼ればいいのに」（多依靠别人就好了）是针对这个倾向。\n容易错：把「きらい」听成「嫌い」；把「抱え込む」理解反了。",
+   "en": "Evidence: The woman says: 「何でも一人で抱え込むきらいがあるからね。」\nReasoning: 「〜きらいがある」 means to have an (unwelcome) tendency, and 「一人で抱え込む」 is to shoulder everything alone. 「もっと人を頼ればいいのに」 responds to exactly that tendency.\nTrap: hearing 「きらい」 as 「嫌い」 (dislike); reversing the meaning of 「抱え込む」."
+  },
+  "wrong": [
+   {
+    "zh": "把「きらいがある」（倾向）听成「嫌い」（讨厌）。",
+    "en": "Mishears 「きらいがある」 (tendency) as 「嫌い」 (dislike)."
+   },
+   {
+    "zh": "相反：他是什么都自己扛。",
+    "en": "The opposite: he takes everything on himself."
+   },
+   null
+  ],
+  "traps": [
+   "repeat-word",
+   "contradiction"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-506",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "この件、先方に任せておいたら、いつまでたっても埒が明かないよ。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "じゃあ、もう少し先方の出方を待ちますか。",
+   "そうですね、こちらから直接働きかけてみます。",
+   "よかった、話がまとまったんですね。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这件事要是交给对方，永远也没个结果。"
+    ],
+    "options": [
+     "那再等等看对方怎么做吧。",
+     "是啊，我们这边直接去推动一下。",
+     "太好了，谈妥了啊。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "If we leave this to the other side, we'll never get anywhere."
+    ],
+    "options": [
+     "Then shall we wait a little longer to see what they do?",
+     "Right, I'll push them directly from our end.",
+     "Great, so it's been settled."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「先方に任せておいたら、いつまでたっても埒が明かないよ。」\n推理：「埒が明かない」＝事情没有进展、解决不了。他的意思是不能再等对方，要自己行动，所以回应「こちらから直接働きかけてみます」。\n容易错：继续等对方，正是他否定的做法；「埒が明かない」不是谈妥了。",
+   "en": "Evidence: The man says: 「先方に任せておいたら、いつまでたっても埒が明かないよ。」\nReasoning: 「埒が明かない」 means getting nowhere. He means they can't keep waiting on the other side and must act, so 「こちらから直接働きかけてみます」 fits.\nTrap: waiting on them is exactly what he rejects; 「埒が明かない」 doesn't mean it's settled."
+  },
+  "wrong": [
+   {
+    "zh": "继续等对方，正是他否定的做法。",
+    "en": "Waiting on them is what he rejects."
+   },
+   null,
+   {
+    "zh": "相反：「埒が明かない」是没有进展。",
+    "en": "The opposite: 「埒が明かない」 means no progress."
+   }
+  ],
+  "traps": [
+   "contradiction",
+   "intent"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-507",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "あの件、部長の耳に入らないうちに片付けないと。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "ええ、知られたら厄介ですからね。",
+   "え、部長、もうご存じだったんですか。",
+   "じゃあ、先に部長に報告しておきます。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "那件事，得趁部长还没听说之前处理掉。"
+    ],
+    "options": [
+     "是啊，被知道了就麻烦了。",
+     "咦，部长已经知道了吗？",
+     "那我先去向部长报告。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "We need to sort that matter out before it reaches the manager's ears."
+    ],
+    "options": [
+     "Yes, it'd be awkward if he found out.",
+     "Oh, does the manager already know?",
+     "Then I'll report it to him first."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「部長の耳に入らないうちに片付けないと。」\n推理：「〜ないうちに」＝趁还没……。「耳に入る」＝听说。她要在部长知道之前把事情处理掉，回应「知られたら厄介ですからね」表示同意最自然。\n容易错：把「入らないうちに」听成已经知道了；向部长报告正好和她的意图相反。",
+   "en": "Evidence: The woman says: 「部長の耳に入らないうちに片付けないと。」\nReasoning: 「〜ないうちに」 means before something happens; 「耳に入る」 means to hear of it. She wants it settled before the manager hears, so agreeing that it would be awkward if he found out fits.\nTrap: hearing it as 'he already knows'; reporting to him is the opposite of what she wants."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「耳に入らないうちに」是部长还不知道。",
+    "en": "「耳に入らないうちに」 means he doesn't know yet."
+   },
+   {
+    "zh": "相反：她想在部长知道之前处理。",
+    "en": "The opposite: she wants it dealt with before he hears."
+   }
+  ],
+  "traps": [
+   "tense",
+   "intent"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-508",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "この企画、課長が首を縦に振るとは思えないんだけど。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "よかった、課長も乗り気なんですね。",
+   "え、もう課長に断られちゃったんですか。",
+   "じゃあ、材料をもっとそろえましょうか。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这个企划，我不觉得课长会点头。"
+    ],
+    "options": [
+     "太好了，课长也很积极啊。",
+     "咦，已经被课长否决了吗？",
+     "那我们再多准备些材料吧？"
+    ]
+   },
+   "en": {
+    "lines": [
+     "I can't see the section chief nodding this plan through."
+    ],
+    "options": [
+     "Great, so he's keen too.",
+     "Oh, he's already turned it down?",
+     "Then shall we gather more material?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「課長が首を縦に振るとは思えないんだけど。」\n推理：「首を縦に振る」＝同意。他是在预测课长不会同意，所以提出「材料をもっとそろえましょうか」来应对最自然。\n容易错：把「首を縦に振る」听成同意了；他只是推测，课长还没有否决。",
+   "en": "Evidence: The man says: 「課長が首を縦に振るとは思えないんだけど。」\nReasoning: 「首を縦に振る」 means to agree. He predicts the section chief won't agree, so proposing to gather more material first fits.\nTrap: hearing it as the chief agreeing; he's only guessing — the chief hasn't turned it down yet."
+  },
+  "wrong": [
+   {
+    "zh": "相反：他认为课长不会同意。",
+    "en": "The opposite: he thinks the chief won't agree."
+   },
+   {
+    "zh": "「とは思えない」是推测，课长还没有否决。",
+    "en": "「とは思えない」 is a guess; the chief hasn't turned it down yet."
+   },
+   null
+  ],
+  "traps": [
+   "contradiction",
+   "tense"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-509",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "この資料、ざっと見ただけでも、相当手間がかかってるのが分かるよ。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "すみません、急いで作ったもので。",
+   "恐れ入ります。苦労したかいがありました。",
+   "では、もう少し時間をかけて見ていただけますか。"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "这份资料，粗略一看就知道花了很多工夫。"
+    ],
+    "options": [
+     "对不起，因为是匆忙做的。",
+     "不敢当。总算没有白辛苦。",
+     "那能请您再花点时间看看吗？"
+    ]
+   },
+   "en": {
+    "lines": [
+     "Even at a glance, I can tell a lot of work went into this document."
+    ],
+    "options": [
+     "Sorry, I put it together in a hurry.",
+     "Thank you. It was worth the effort, then.",
+     "Then could you take a bit more time to look at it?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「ざっと見ただけでも、相当手間がかかってるのが分かるよ。」\n推理：「手間がかかってる」＝下了很多工夫，这是称赞。回应「恐れ入ります」（不敢当），「苦労したかいがありました」（没有白辛苦）最自然。\n容易错：把称赞听成批评而道歉；抓住「ざっと見た」，要求对方仔细看。",
+   "en": "Evidence: The man says: 「ざっと見ただけでも、相当手間がかかってるのが分かるよ。」\nReasoning: 「手間がかかってる」 means a lot of effort went in — it's praise. Replying 「恐れ入ります」 and 「苦労したかいがありました」 (the effort was worth it) fits.\nTrap: hearing praise as criticism and apologising; seizing on 「ざっと見た」 and asking him to look more carefully."
+  },
+  "wrong": [
+   {
+    "zh": "他是在称赞，不是批评。",
+    "en": "He's praising her, not criticising."
+   },
+   null,
+   {
+    "zh": "抓住「ざっと見た」，没有回应称赞。",
+    "en": "Seizes on 「ざっと見た」 and ignores the praise."
+   }
+  ],
+  "traps": [
+   "intent",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-510",
+  "type": "sokuji",
+  "lines": [
+   [
+    "F",
+    "見るともなくテレビを見てたら、高校の同級生が出てきて、びっくりしちゃった。"
+   ]
+  ],
+  "respond": "M",
+  "options": [
+   "へえ、わざわざ見てたかいがあったね。",
+   "えっ、どんな番組に出てたの？",
+   "え、同級生と一緒に見てたの？"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "lines": [
+     "我心不在焉地看着电视，结果高中同学出现了，吓了一跳。"
+    ],
+    "options": [
+     "哦，特地看还真值了。",
+     "啊？是什么节目？",
+     "啊？你和同学一起看的？"
+    ]
+   },
+   "en": {
+    "lines": [
+     "I was half-watching TV when someone from my high-school class came on. What a surprise."
+    ],
+    "options": [
+     "Oh, so it was worth tuning in specially.",
+     "What? What show were they on?",
+     "What? You were watching with your classmate?"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：女的说：「見るともなくテレビを見てたら、高校の同級生が出てきて、びっくりしちゃった。」\n推理：「〜ともなく」＝并非有意地、随便。她是随便看电视时偶然看到同学上了节目，回问「どんな番組に出てたの？」最自然。\n容易错：「わざわざ」和「見るともなく」相反；同学是在电视里出现，不是一起看。",
+   "en": "Evidence: The woman says: 「見るともなくテレビを見てたら、高校の同級生が出てきて、びっくりしちゃった。」\nReasoning: 「〜ともなく」 means without really meaning to. She was idly watching when a classmate happened to appear on screen, so asking 「どんな番組に出てたの？」 fits.\nTrap: 「わざわざ」 (on purpose) contradicts 「見るともなく」; the classmate appeared on TV, not beside her."
+  },
+  "wrong": [
+   {
+    "zh": "「わざわざ」和「見るともなく」（随便看）矛盾。",
+    "en": "'On purpose' contradicts 「見るともなく」 (idly)."
+   },
+   null,
+   {
+    "zh": "同学是在电视上出现的，不是一起看。",
+    "en": "The classmate was on TV, not watching with her."
+   }
+  ],
+  "traps": [
+   "contradiction",
+   "repeat-word"
+  ]
+ },
+ {
+  "id": "n1-m3-ck-511",
+  "type": "sokuji",
+  "lines": [
+   [
+    "M",
+    "せっかくお越しいただいたのに、あいにく担当の者が席を外しておりまして。"
+   ]
+  ],
+  "respond": "F",
+  "options": [
+   "そうですか。では、日を改めて伺います。",
+   "せっかくですから、ぜひいらしてください。",
+   "残念です。お戻りになったら伝えておきます。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "lines": [
+     "您特意过来，不巧负责的人正好不在座位上。"
+    ],
+    "options": [
+     "这样啊。那我改天再来拜访。",
+     "难得的机会，请一定过来。",
+     "真遗憾。等他回来，我会转告的。"
+    ]
+   },
+   "en": {
+    "lines": [
+     "You've come all this way, but I'm afraid the person in charge is away from his desk."
+    ],
+    "options": [
+     "I see. Then I'll come back another day.",
+     "Since you're here, please do come over.",
+     "That's a shame. When he's back, I'll let him know."
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的说：「せっかくお越しいただいたのに、あいにく担当の者が席を外しておりまして。」\n推理：男的是接待方，女的是来访者。负责人不在，来访者回应「日を改めて伺います」（改天再来）最自然。\n容易错：「いらしてください」「伝えておきます」是接待方说的话，立场反了。",
+   "en": "Evidence: The man says: 「せっかくお越しいただいたのに、あいにく担当の者が席を外しておりまして。」\nReasoning: He is the host and she is the visitor. With the person in charge away, 「日を改めて伺います」 (I'll come back another day) fits.\nTrap: inviting someone over and promising to pass on a message are the host's lines — the roles are reversed."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "立场反了：来访的是她，不是对方。",
+    "en": "Roles reversed: she is the one visiting."
+   },
+   {
+    "zh": "立场反了：转告是接待方的事。",
+    "en": "Roles reversed: passing on a message is the host's job."
+   }
+  ],
+  "traps": [
+   "perspective",
+   "timing"
+  ]
+ }
+]

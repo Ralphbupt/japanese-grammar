@@ -1,0 +1,902 @@
+[
+ {
+  "id": "n1-m3-001",
+  "type": "kanji",
+  "difficulty": 1,
+  "stem": "担当者の<<怠慢>>が原因で、顧客への連絡が一週間も遅れた。",
+  "options": [
+   "たいばん",
+   "たいまん",
+   "だいまん",
+   "たいめん"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": "由于负责人的懈怠，给客户的联络晚了整整一周。",
+   "en": "Because of the person in charge's negligence, contacting the client was delayed by a whole week."
+  },
+  "why": {
+   "zh": "「怠慢」（懈怠、玩忽职守）读「たいまん」，「怠」读「たい」，「慢」读「まん」（同「慢性」）。",
+   "en": "「怠慢」 (negligence) is たいまん: 「怠」 is たい, 「慢」 is まん, as in 「慢性」."
+  },
+  "wrong": [
+   {
+    "zh": "「慢」读「まん」，不浊化成「ばん」。",
+    "en": "「慢」 is まん, not ばん."
+   },
+   null,
+   {
+    "zh": "「怠」读清音「たい」，不读「だい」。",
+    "en": "「怠」 is unvoiced たい, not だい."
+   },
+   {
+    "zh": "「たいめん」是「対面」（见面），字不同。",
+    "en": "たいめん is 「対面」 (meeting face to face) — a different word."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-002",
+  "type": "kanji",
+  "difficulty": 2,
+  "stem": "応募者の経歴が当社の求める人材像に<<合致>>していたため、すぐに採用が決まった。",
+  "options": [
+   "ごうち",
+   "がっち",
+   "がっし",
+   "こうち"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": "应聘者的经历符合本公司所要求的人才形象，所以很快就决定录用了。",
+   "en": "The applicant's background matched the kind of person the company was looking for, so they were hired at once."
+  },
+  "why": {
+   "zh": "「合致」（符合、一致）读「がっち」：「合」在这里读「がっ」（同「合併」「合宿」），「致」读「ち」。",
+   "en": "「合致」 (to match, agree with) is がっち: 「合」 is がっ here, as in 「合併」 and 「合宿」, and 「致」 is ち."
+  },
+  "wrong": [
+   {
+    "zh": "「合」有「ごう」的读法（「合計」），但这个词读「がっち」。",
+    "en": "「合」 can be ごう (「合計」), but this word is がっち."
+   },
+   null,
+   {
+    "zh": "「致」读「ち」，不读「し」。",
+    "en": "「致」 is ち, not し."
+   },
+   {
+    "zh": "「合」不读「こう」；「こうち」是「耕地」「高知」等别的词。",
+    "en": "「合」 isn't こう; こうち is another word, such as 「耕地」."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-003",
+  "type": "kanji",
+  "difficulty": 1,
+  "stem": "この建物には、大地震にも耐えられるよう、さまざまな工夫が<<施されて>>いる。",
+  "options": [
+   "うながされて",
+   "もよおされて",
+   "ほどこされて",
+   "ついやされて"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": "这座建筑采取了各种措施，以便能经受住大地震。",
+   "en": "All kinds of measures have been built into this building so it can withstand a major earthquake."
+  },
+  "why": {
+   "zh": "「施す」（施加、采取措施）读「ほどこす」，被动「施される」读「ほどこされる」。",
+   "en": "「施す」 (to apply, carry out) is ほどこす; the passive 「施される」 is ほどこされる."
+  },
+  "wrong": [
+   {
+    "zh": "「うながす」是「促す」（催促）的读法。",
+    "en": "うながす is 「促す」 (to urge)."
+   },
+   {
+    "zh": "「もよおす」是「催す」（举办）的读法。",
+    "en": "もよおす is 「催す」 (to hold an event)."
+   },
+   null,
+   {
+    "zh": "「ついやす」是「費やす」（花费）的读法。",
+    "en": "ついやす is 「費やす」 (to spend)."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-004",
+  "type": "kanji",
+  "difficulty": 3,
+  "stem": "双方の弁護士は、裁判に持ち込まず<<穏便>>に解決する道を探った。",
+  "options": [
+   "おんべん",
+   "おんぺん",
+   "いんびん",
+   "おんびん"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": "双方律师寻求不诉诸法庭、平和解决的办法。",
+   "en": "The lawyers on both sides looked for a way to settle it quietly without going to court."
+  },
+  "why": {
+   "zh": "「穏便」（稳妥、不声张）读「おんびん」，「便」在这里读「びん」（同「便乗」），不读「べん」。",
+   "en": "「穏便」 (amicable, without fuss) is おんびん: 「便」 is びん here, as in 「便乗」, not べん."
+  },
+  "wrong": [
+   {
+    "zh": "「便」在这个词里读「びん」，不读「べん」。",
+    "en": "「便」 is びん in this word, not べん."
+   },
+   {
+    "zh": "「便」读「びん」，没有「ぺん」的读法。",
+    "en": "「便」 is びん; it has no ぺん reading."
+   },
+   {
+    "zh": "「穏」读「おん」，不读「いん」。",
+    "en": "「穏」 is おん, not いん."
+   },
+   null
+  ]
+ },
+ {
+  "id": "n1-m3-005",
+  "type": "kanji",
+  "difficulty": 3,
+  "stem": "<<拙い>>文章ですが、最後まで読んでいただければ幸いです。",
+  "options": [
+   "いやしい",
+   "つたない",
+   "おさない",
+   "はかない"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": "文笔拙劣，若您能读到最后，将不胜荣幸。",
+   "en": "My writing is clumsy, but I would be grateful if you read it to the end."
+  },
+  "why": {
+   "zh": "「拙い」（拙劣、不熟练）读「つたない」，多用于自谦；音读「せつ」，如「拙速」。",
+   "en": "「拙い」 (clumsy, unskilled) is つたない, often used modestly of one's own work; the on reading is せつ, as in 「拙速」."
+  },
+  "wrong": [
+   {
+    "zh": "「いやしい」是「卑しい」（卑贱）的读法。",
+    "en": "いやしい is 「卑しい」 (base, mean)."
+   },
+   null,
+   {
+    "zh": "「おさない」是「幼い」（年幼）的读法。",
+    "en": "おさない is 「幼い」 (young, childish)."
+   },
+   {
+    "zh": "「はかない」是「儚い」（短暂、虚幻）的读法。",
+    "en": "はかない is 「儚い」 (fleeting)."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-006",
+  "type": "kanji",
+  "difficulty": 2,
+  "stem": "恩師のお宅を訪ねる際には、季節の果物を<<携えて>>行くことにしている。",
+  "options": [
+   "たくわえて",
+   "たずさえて",
+   "ととのえて",
+   "かかえて"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": "去拜访恩师家时，我总是带上时令水果。",
+   "en": "Whenever I visit my old teacher's home, I make a point of taking seasonal fruit."
+  },
+  "why": {
+   "zh": "「携える」（携带、带着）读「たずさえる」；音读「けい」，如「携帯」「提携」。",
+   "en": "「携える」 (to carry with one) is たずさえる; the on reading is けい, as in 「携帯」 and 「提携」."
+  },
+  "wrong": [
+   {
+    "zh": "「たくわえる」是「蓄える」（储存）的读法。",
+    "en": "たくわえる is 「蓄える」 (to store up)."
+   },
+   null,
+   {
+    "zh": "「ととのえる」是「整える・調える」（整理、备齐）的读法。",
+    "en": "ととのえる is 「整える・調える」 (to arrange, prepare)."
+   },
+   {
+    "zh": "「かかえる」是「抱える」（抱着）的读法。",
+    "en": "かかえる is 「抱える」 (to hold in one's arms)."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-007",
+  "type": "bunmyaku",
+  "difficulty": 1,
+  "stem": "新しい人事制度を導入する前に、まず社内で十分な（　）を得ておく必要がある。",
+  "options": [
+   "キャパシティ",
+   "インフラ",
+   "コンセンサス",
+   "メカニズム"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": "在引入新的人事制度之前，首先需要在公司内部取得充分的共识。",
+   "en": "Before introducing a new personnel system, you first need to build enough consensus within the company."
+  },
+  "why": {
+   "zh": "线索：「十分な（　）を得ておく」，而且是在引入新制度之前要做的事。\n词义：「コンセンサス」＝相关人员的共识、一致同意，常说「コンセンサスを得る」「コンセンサスを形成する」。",
+   "en": "Clue: 「十分な（　）を得ておく」, something to secure before bringing in a new system.\nMeaning: 「コンセンサス」 is agreement among the people involved: 「コンセンサスを得る」, 「コンセンサスを形成する」."
+  },
+  "wrong": [
+   {
+    "zh": "「キャパシティ」是容量、承受能力（「会場のキャパシティ」），不说「十分なキャパシティを得る」。",
+    "en": "「キャパシティ」 is capacity (「会場のキャパシティ」); you don't \"obtain\" it before a new system."
+   },
+   {
+    "zh": "「インフラ」是道路、水电等基础设施，和人事制度无关。",
+    "en": "「インフラ」 is infrastructure such as roads and utilities, unrelated to a personnel system."
+   },
+   null,
+   {
+    "zh": "「メカニズム」是机制、构造，不和「得ておく」搭配。",
+    "en": "「メカニズム」 is a mechanism; it doesn't go with 「得ておく」."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-008",
+  "type": "bunmyaku",
+  "difficulty": 2,
+  "stem": "汚職事件への関与が明らかになり、その議員は辞職に（　）。",
+  "options": [
+   "追い込まれた",
+   "押し切られた",
+   "持ち込まれた",
+   "打ち込まれた"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": "参与贪污案的事实被揭露后，那名议员被迫辞职。",
+   "en": "Once his involvement in the corruption scandal came out, the lawmaker was forced to resign."
+  },
+  "why": {
+   "zh": "线索：丑闻曝光，议员不得不辞职，是被逼到某种境地。\n词义：「追い込む」＝逼入（困境），被动常说「辞任に追い込まれる」「窮地に追い込まれる」。",
+   "en": "Clue: the scandal came out and he had to quit — he was driven into a corner.\nMeaning: 「追い込む」 is to drive someone into a tight spot; in the passive, 「辞任に追い込まれる」, 「窮地に追い込まれる」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「押し切られる」是被对方的强硬态度压倒（「反対を押し切る」），不接「辞職に」。",
+    "en": "「押し切られる」 is being overridden by someone's insistence; it doesn't take 「辞職に」."
+   },
+   {
+    "zh": "「持ち込む」是带进、把事情带到某个场合（「裁判に持ち込む」），不说「辞職に持ち込まれる」。",
+    "en": "「持ち込む」 is to bring something in or take a dispute somewhere (「裁判に持ち込む」); 「辞職に持ち込まれる」 isn't said."
+   },
+   {
+    "zh": "「打ち込む」是钉进去或专心投入，不表示被逼。",
+    "en": "「打ち込む」 is to drive in or to throw oneself into; it doesn't mean being forced."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-009",
+  "type": "bunmyaku",
+  "difficulty": 2,
+  "stem": "優勝候補と言われていたチームが、初戦で（　）敗れてしまった。",
+  "options": [
+   "ぎこちなく",
+   "あっけなく",
+   "やるせなく",
+   "そっけなく"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": "被称为夺冠热门的队伍，在首场比赛中就轻易地输掉了。",
+   "en": "The team tipped to win the title was knocked out in its very first match, almost without a fight."
+  },
+  "why": {
+   "zh": "线索：「優勝候補」却在「初戦で」就输了，结果出乎意料地简单。\n词义：「あっけない」＝太简单、不过瘾，常说「あっけなく負ける」「あっけない幕切れ」。",
+   "en": "Clue: a title favourite going out 「初戦で」 — over far sooner and more easily than expected.\nMeaning: 「あっけない」 is disappointingly quick or easy: 「あっけなく負ける」, 「あっけない幕切れ」."
+  },
+  "wrong": [
+   {
+    "zh": "「ぎこちない」是动作、气氛生硬不自然，不修饰输掉的方式。",
+    "en": "「ぎこちない」 is stiff or awkward movement or mood; it doesn't describe how a match was lost."
+   },
+   null,
+   {
+    "zh": "「やるせない」是心情郁闷无处排解，不修饰「敗れる」。",
+    "en": "「やるせない」 is a feeling of helpless gloom; it doesn't modify 「敗れる」."
+   },
+   {
+    "zh": "「そっけない」是态度冷淡，用于对人的态度。",
+    "en": "「そっけない」 is curt, about how someone treats people."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-010",
+  "type": "bunmyaku",
+  "difficulty": 2,
+  "stem": "討論会で相手が言葉に詰まると、彼は（　）鋭い質問を投げかけた。",
+  "options": [
+   "おのずと",
+   "とっくに",
+   "いやに",
+   "すかさず"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": "在辩论会上，对方一语塞，他就立刻抛出了尖锐的问题。",
+   "en": "At the debate, the moment his opponent was lost for words, he fired off a sharp question."
+  },
+  "why": {
+   "zh": "线索：「相手が言葉に詰まると」，抓住对方语塞的那一刻采取行动。\n词义：「すかさず」＝不失时机地、立刻，常说「すかさず反論する」「すかさず手を挙げる」。\n辨析：「おのずと」＝自然而然地，用于不是有意造成的结果（「おのずと分かる」），不修饰有意的行动。",
+   "en": "Clue: 「相手が言葉に詰まると」, acting the instant the opponent falters.\nMeaning: 「すかさず」 is without missing a beat: 「すかさず反論する」, 「すかさず手を挙げる」.\nContrast: 「おのずと」 is naturally, of itself, for results nobody intends (「おのずと分かる」); it doesn't describe a deliberate act."
+  },
+  "wrong": [
+   {
+    "zh": "「おのずと」用于自然产生的结果，不修饰「質問を投げかけた」这种有意的动作。",
+    "en": "「おのずと」 describes results that come about by themselves, not a deliberate act like asking a question."
+   },
+   {
+    "zh": "「とっくに」＝早就（「とっくに終わった」），和“对方一语塞就……”的当下时机矛盾。",
+    "en": "「とっくに」 = long ago (「とっくに終わった」); it clashes with acting the moment the opponent falters."
+   },
+   {
+    "zh": "「いやに」＝出奇地、格外（「いやに静かだ」），修饰状态，不表示动作的时机。",
+    "en": "「いやに」 = oddly, unusually (「いやに静かだ」); it describes a state, not timing."
+   },
+   null
+  ]
+ },
+ {
+  "id": "n1-m3-011",
+  "type": "bunmyaku",
+  "difficulty": 2,
+  "stem": "対立していた労使双方が少しずつ（　）、ようやく賃金交渉が妥結した。",
+  "options": [
+   "立ち寄り",
+   "見合わせ",
+   "歩み寄り",
+   "持ち寄り"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": "原本对立的劳资双方逐渐让步，工资谈判终于达成协议。",
+   "en": "Labour and management, who had been at odds, gradually met each other halfway, and the wage talks were finally settled."
+  },
+  "why": {
+   "zh": "线索：「対立していた」双方「少しずつ」靠近，最后「妥結した」。\n词义：「歩み寄る」＝互相让步、靠拢，常说「双方が歩み寄る」「歩み寄りを見せる」。",
+   "en": "Clue: two 「対立していた」 sides moving 「少しずつ」 until the talks 「妥結した」.\nMeaning: 「歩み寄る」 is to compromise, meet halfway: 「双方が歩み寄る」, 「歩み寄りを見せる」."
+  },
+  "wrong": [
+   {
+    "zh": "「立ち寄る」是顺路去某处，不是让步。",
+    "en": "「立ち寄る」 is to drop in somewhere on the way, not to compromise."
+   },
+   {
+    "zh": "「見合わせる」是暂缓、推迟，暂缓就谈不拢。",
+    "en": "「見合わせる」 is to put on hold; that wouldn't lead to a settlement."
+   },
+   null,
+   {
+    "zh": "「持ち寄る」是各自带东西来（「料理を持ち寄る」），要有宾语，也不是让步。",
+    "en": "「持ち寄る」 is each bringing something along (「料理を持ち寄る」); it needs an object and isn't compromise."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-012",
+  "type": "bunmyaku",
+  "difficulty": 1,
+  "stem": "駅前に開いたカフェは（　）が好調で、開店から一か月で目標の二倍の売り上げを記録した。",
+  "options": [
+   "見積もり",
+   "滑り出し",
+   "心構え",
+   "言い回し"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": "车站前开的咖啡馆开局顺利，开业一个月销售额就达到了目标的两倍。",
+   "en": "The café that opened by the station got off to a strong start, with sales twice the target in its first month."
+  },
+  "why": {
+   "zh": "线索：「開店から一か月で」业绩很好，指刚开始阶段的情况。\n词义：「滑り出し」＝开端、起步阶段的情况，常说「滑り出しは好調だ」「順調な滑り出し」。",
+   "en": "Clue: doing well 「開店から一か月で」 — how things went at the very start.\nMeaning: 「滑り出し」 is the start, how something gets going: 「滑り出しは好調だ」, 「順調な滑り出し」."
+  },
+  "wrong": [
+   {
+    "zh": "「見積もり」是估价、预算，「見積もりが好調」不通。",
+    "en": "「見積もり」 is an estimate or quote; 「見積もりが好調」 makes no sense."
+   },
+   null,
+   {
+    "zh": "「心構え」是心理准备，不说「好調」。",
+    "en": "「心構え」 is mental readiness; it isn't 「好調」."
+   },
+   {
+    "zh": "「言い回し」是措辞、说法，和销售无关。",
+    "en": "「言い回し」 is a turn of phrase, unrelated to sales."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-013",
+  "type": "bunmyaku",
+  "difficulty": 3,
+  "stem": "入社三年目の彼女は、企画力で早くも（　）を現し、大きなプロジェクトを任されるようになった。",
+  "options": [
+   "異彩",
+   "頭角",
+   "本領",
+   "真価"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": "入职第三年的她凭借策划能力早早崭露头角，开始被委以大项目。",
+   "en": "In only her third year at the company, she has already made her mark with her planning skills and is now trusted with big projects."
+  },
+  "why": {
+   "zh": "线索：动词是「現し」，年轻人能力突出、开始引人注目。\n词义：「頭角」只用于惯用句「頭角を現す」＝崭露头角、才能出众。\n辨析：「異彩を放つ」「本領を発揮する」「真価を発揮する／問われる」，动词各不相同。",
+   "en": "Clue: the verb is 「現し」 — a young person standing out for her ability.\nMeaning: 「頭角」 appears in 「頭角を現す」, to stand out, make one's mark.\nContrast: 「異彩を放つ」, 「本領を発揮する」, 「真価を発揮する／問われる」 — each takes a different verb."
+  },
+  "wrong": [
+   {
+    "zh": "「異彩」用「異彩を放つ」（大放异彩），不说「異彩を現す」。",
+    "en": "「異彩」 goes with 「放つ」 (「異彩を放つ」), not 「現す」."
+   },
+   null,
+   {
+    "zh": "「本領」用「本領を発揮する」（发挥真本事），不说「本領を現す」。",
+    "en": "「本領」 goes with 「発揮する」, not 「現す」."
+   },
+   {
+    "zh": "「真価」用「真価を発揮する」「真価が問われる」，不说「真価を現す」。",
+    "en": "「真価」 goes with 「発揮する」 or 「問われる」, not 「現す」."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-014",
+  "type": "iikae",
+  "difficulty": 1,
+  "stem": "財布もスマートフォンも入ったかばんを旅先でなくし、兄は<<途方に暮れていた>>。",
+  "options": [
+   "ひどく腹を立てていた",
+   "どうすればいいか分からずにいた",
+   "すっかり気を落としてしまっていた",
+   "自分を責め続けていた"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": "在旅途中丢了装着钱包和手机的包，哥哥不知如何是好。",
+   "en": "Having lost the bag with his wallet and phone in it while travelling, my brother was at a complete loss."
+  },
+  "why": {
+   "zh": "线索：钱包、手机都丢了，人在外地，处境是“没了办法”。\n词义：「途方に暮れる」＝走投无路、不知如何是好，常说「途方に暮れる」「途方もない」；对应「どうすればいいか分からずにいた」。\n辨析：「気を落とす」是灰心、情绪低落，说的是心情；「途方に暮れる」说的是想不出办法。",
+   "en": "Clue: wallet and phone gone, far from home — he has no way out.\nMeaning: 「途方に暮れる」 is to be at a loss, not knowing what to do; it matches 「どうすればいいか分からずにいた」.\nContrast: 「気を落とす」 is losing heart, a mood; 「途方に暮れる」 is not knowing what to do next."
+  },
+  "wrong": [
+   {
+    "zh": "「腹を立てる」是生气，「途方に暮れる」没有愤怒的意思。",
+    "en": "「腹を立てる」 is getting angry; 「途方に暮れる」 has no anger in it."
+   },
+   null,
+   {
+    "zh": "「気を落とす」是灰心丧气，说的是情绪；「途方に暮れる」的核心是不知该怎么办。",
+    "en": "「気を落とす」 is feeling dejected — a mood; 「途方に暮れる」 is about not knowing what to do."
+   },
+   {
+    "zh": "「自分を責める」是自责，「途方に暮れる」没有这层意思。",
+    "en": "「自分を責める」 is blaming oneself, which 「途方に暮れる」 doesn't say."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-015",
+  "type": "iikae",
+  "difficulty": 2,
+  "stem": "部長は、部下たちの熱心な説得に<<しぶしぶ>>同意した。",
+  "options": [
+   "迷うことなく",
+   "自ら進んで",
+   "あっさりと",
+   "いやいやながら"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": "部长在部下们热心的劝说下勉勉强强同意了。",
+   "en": "The department head reluctantly gave in to his staff's earnest persuasion."
+  },
+  "why": {
+   "zh": "线索：划线的「しぶしぶ」，被人说服后才同意。\n词义：「しぶしぶ」＝勉强、不情愿地，常说「しぶしぶ引き受ける」；对应「いやいやながら」。",
+   "en": "Clue: the underlined 「しぶしぶ」 — agreeing only after being talked round.\nMeaning: 「しぶしぶ」 is reluctantly: 「しぶしぶ引き受ける」; it matches 「いやいやながら」."
+  },
+  "wrong": [
+   {
+    "zh": "「迷うことなく」是毫不犹豫，和不情愿相反。",
+    "en": "「迷うことなく」 is without hesitation — the opposite of reluctance."
+   },
+   {
+    "zh": "「自ら進んで」是主动、积极，和「しぶしぶ」意思相反。",
+    "en": "「自ら進んで」 is willingly, of one's own accord — the opposite of 「しぶしぶ」."
+   },
+   {
+    "zh": "「あっさりと」是干脆、轻易地，没有不情愿的意思。",
+    "en": "「あっさりと」 is readily, easily; there's no reluctance in it."
+   },
+   null
+  ]
+ },
+ {
+  "id": "n1-m3-016",
+  "type": "iikae",
+  "difficulty": 1,
+  "stem": "引っ越しの荷物は<<あらかた>>片付いたので、週末は少しゆっくりできそうだ。",
+  "options": [
+   "ほとんど",
+   "すっかり",
+   "ようやく",
+   "ひとまず"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": "搬家的行李已经差不多收拾好了，周末应该能稍微轻松一下。",
+   "en": "The moving boxes are mostly unpacked, so I should be able to relax a bit this weekend."
+  },
+  "why": {
+   "zh": "线索：划线的「あらかた」修饰「片付いた」，表示完成的程度。\n词义：「あらかた」＝大部分、差不多，常说「あらかた終わった」；对应「ほとんど」。\n辨析：「すっかり」是全部、彻底；「あらかた」是大部分，还剩一点。",
+   "en": "Clue: the underlined 「あらかた」 modifies 「片付いた」 — how much is done.\nMeaning: 「あらかた」 is mostly, nearly all: 「あらかた終わった」; it matches 「ほとんど」.\nContrast: 「すっかり」 is completely; 「あらかた」 is most of it, with a little left."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「すっかり」是全部、彻底，「あらかた」只是大部分，程度不同。",
+    "en": "「すっかり」 is completely; 「あらかた」 is only most of it."
+   },
+   {
+    "zh": "「ようやく」是好不容易才，说的是时间，不是程度。",
+    "en": "「ようやく」 is \"at last\", about time, not how much."
+   },
+   {
+    "zh": "「ひとまず」是暂且、先告一段落，不表示完成了多少。",
+    "en": "「ひとまず」 is \"for now\", not how much is done."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-017",
+  "type": "iikae",
+  "difficulty": 2,
+  "stem": "担当者の説明を聞いても、なぜ料金が上がったのか<<腑に落ちない>>。",
+  "options": [
+   "納得できない",
+   "聞き取れない",
+   "覚えられない",
+   "興味が持てない"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": "即使听了负责人的说明，也还是想不通为什么费用涨了。",
+   "en": "Even after hearing the person in charge explain it, I still can't see why the fee went up."
+  },
+  "why": {
+   "zh": "线索：划线的「腑に落ちない」，听了说明仍然想不通。\n词义：「腑に落ちない」＝想不通、不能信服，常说「どうも腑に落ちない」；对应「納得できない」。",
+   "en": "Clue: the underlined 「腑に落ちない」 — still not convinced after the explanation.\nMeaning: 「腑に落ちない」 is not making sense to one, not convincing: 「どうも腑に落ちない」; it matches 「納得できない」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "「聞き取れない」是听不清，问题不在听力。",
+    "en": "「聞き取れない」 is being unable to catch the words; hearing isn't the issue."
+   },
+   {
+    "zh": "「覚えられない」是记不住，不是不能信服。",
+    "en": "「覚えられない」 is being unable to remember, not to accept."
+   },
+   {
+    "zh": "「興味が持てない」是没兴趣，和想不通不同。",
+    "en": "「興味が持てない」 is lack of interest, not being unconvinced."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-018",
+  "type": "iikae",
+  "difficulty": 2,
+  "stem": "今度の交渉相手はかなり手ごわく、<<一筋縄ではいかない>>だろう。",
+  "options": [
+   "約束の時間を守らない",
+   "一人では交渉に来ない",
+   "簡単には説得できない",
+   "誰とも口をきかない"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": "这次的谈判对手相当难缠，恐怕不是用普通办法就能应付的。",
+   "en": "Our negotiating partner this time is a tough one; it won't be plain sailing."
+  },
+  "why": {
+   "zh": "线索：「手ごわく」，对手难对付。\n词义：「一筋縄ではいかない」＝用普通方法对付不了、不好办，常说「一筋縄ではいかない相手」；对应「簡単には説得できない」。",
+   "en": "Clue: 「手ごわく」 — a hard opponent.\nMeaning: 「一筋縄ではいかない」 is not to be handled by ordinary means: 「一筋縄ではいかない相手」; it matches 「簡単には説得できない」."
+  },
+  "wrong": [
+   {
+    "zh": "「一筋縄」和守时无关，说的是难以应付。",
+    "en": "「一筋縄」 has nothing to do with punctuality; it's about being hard to deal with."
+   },
+   {
+    "zh": "「一筋」不是“一个人”，惯用句和人数无关。",
+    "en": "「一筋」 isn't \"one person\"; the idiom has nothing to do with numbers."
+   },
+   null,
+   {
+    "zh": "不和人说话是「口をきかない」本身的意思，不是「一筋縄ではいかない」。",
+    "en": "Refusing to speak to anyone is what 「口をきかない」 itself means, not 「一筋縄ではいかない」."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-019",
+  "type": "iikae",
+  "difficulty": 2,
+  "stem": "年をとるにつれて、遠くまで出かけるのが<<おっくうに>>なってきた。",
+  "options": [
+   "不安に",
+   "面倒に",
+   "楽しみに",
+   "恥ずかしく"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": "随着年纪增长，越来越懒得出远门了。",
+   "en": "As I get older, going anywhere far has started to feel like too much trouble."
+  },
+  "why": {
+   "zh": "线索：「出かけるのが〜になる」，说的是要做某件事时的心情。\n词义：「おっくう」＝嫌麻烦、懒得动，常说「〜のがおっくうだ」「返事を書くのがおっくうになる」；意思最接近「面倒」。",
+   "en": "Clue: 「出かけるのが〜になる」, a feeling about doing something.\nMeaning: 「おっくう」 is feeling something is too much bother: 「〜のがおっくうだ」, 「返事を書くのがおっくうになる」; closest to 「面倒」."
+  },
+  "wrong": [
+   {
+    "zh": "「不安」是担心、害怕，「おっくう」是嫌麻烦，不含担心。",
+    "en": "「不安」 is worry; 「おっくう」 is reluctance from bother, not worry."
+   },
+   null,
+   {
+    "zh": "「楽しみ」是期待，和「おっくう」意思相反。",
+    "en": "「楽しみ」 is looking forward to it, the opposite of 「おっくう」."
+   },
+   {
+    "zh": "「恥ずかしい」是难为情，不是嫌麻烦。",
+    "en": "「恥ずかしい」 is embarrassment, not reluctance from bother."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-020",
+  "type": "youhou",
+  "difficulty": 1,
+  "stem": "<<台無し>>",
+  "options": [
+   "突然の大雨で、楽しみにしていた花火大会が台無しになった。",
+   "彼は台無しな性格で、約束の時間をよく忘れる。",
+   "予定より早く仕事が台無しに片付いたので、映画を見に行った。",
+   "この部屋は家具が少なくて、どこか台無しな感じがする。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": "一场突如其来的大雨，让期待已久的烟花大会泡汤了。",
+   "en": "A sudden downpour ruined the fireworks festival we'd been looking forward to."
+  },
+  "why": {
+   "zh": "线索：「大雨で」「花火大会が台無しになった」，好好的事情被毁了。\n词义：「台無し」（だいなし）＝糟蹋、白费，常说「台無しになる」「〜を台無しにする」。",
+   "en": "Clue: 「大雨で」 and 「花火大会が台無しになった」 — something good was spoiled.\nMeaning: 「台無し」 (だいなし) is ruined, spoiled: 「台無しになる」, 「〜を台無しにする」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "说人做事马虎用「いい加減な」「だらしない」，「台無し」不形容性格。",
+    "en": "A careless person is 「いい加減な」 or 「だらしない」; 「台無し」 doesn't describe character."
+   },
+   {
+    "zh": "顺利做完用「無事に」「すっかり」，「台無し」是被毁掉，意思相反。",
+    "en": "Finishing smoothly is 「無事に」 or 「すっかり」; 「台無し」 means ruined — the opposite."
+   },
+   {
+    "zh": "房间冷清用「殺風景な」「がらんとした」，「台無し」不是空荡。",
+    "en": "A bare room is 「殺風景な」 or 「がらんとした」; 「台無し」 doesn't mean empty."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-021",
+  "type": "youhou",
+  "difficulty": 2,
+  "stem": "<<ほころびる>>",
+  "options": [
+   "何時間も考えて、難しい数学の問題がやっとほころびた。",
+   "古くなった木の橋がほころびて、しばらく通行止めになった。",
+   "熱いお湯を注いだら、ガラスのコップがほころびてしまった。",
+   "暖かい日が続き、公園の桜のつぼみがほころび始めた。"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": "暖和的日子持续，公园里的樱花花蕾开始绽放了。",
+   "en": "After a run of warm days, the cherry buds in the park have begun to open."
+  },
+  "why": {
+   "zh": "线索：「桜のつぼみがほころび始めた」，花蕾微微张开。\n词义：「ほころびる」＝（花蕾）绽开；（缝线）开绽；（表情）露出笑容，常说「つぼみがほころびる」「顔がほころびる」「袖口がほころびる」。",
+   "en": "Clue: 「桜のつぼみがほころび始めた」, buds just starting to open.\nMeaning: 「ほころびる」 is (of buds) to open; (of a seam) to come apart; (of a face) to break into a smile: 「つぼみがほころびる」, 「顔がほころびる」, 「袖口がほころびる」."
+  },
+  "wrong": [
+   {
+    "zh": "题目解开用「解ける」，「ほころびる」不用于问题。",
+    "en": "A problem being solved is 「解ける」; 「ほころびる」 isn't used of problems."
+   },
+   {
+    "zh": "桥损坏用「傷む」「崩れる」，「ほころびる」用于缝线、花蕾，不用于建筑。",
+    "en": "A bridge decaying is 「傷む」 or 「崩れる」; 「ほころびる」 is for seams and buds, not structures."
+   },
+   {
+    "zh": "玻璃杯破裂用「割れる」，「ほころびる」不用于玻璃。",
+    "en": "A glass cracking is 「割れる」; 「ほころびる」 isn't used of glass."
+   },
+   null
+  ]
+ },
+ {
+  "id": "n1-m3-022",
+  "type": "youhou",
+  "difficulty": 2,
+  "stem": "<<ずさん>>",
+  "options": [
+   "ずさんな管理体制が、今回の個人情報流出を招いた。",
+   "彼の声はずさんで、後ろの席までよく聞こえない。",
+   "ずさんな値段の割に、このかばんは品質がとてもいい。",
+   "その子のずさんな笑顔に、周りの大人たちもつい笑ってしまった。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": "马虎的管理体制导致了这次个人信息泄露。",
+   "en": "Sloppy management led to this leak of personal data."
+  },
+  "why": {
+   "zh": "线索：「ずさんな管理体制」导致了信息泄露，做事不严谨。\n词义：「ずさん」＝（工作、计划等）草率、漏洞百出，常说「ずさんな管理」「ずさんな計画」。",
+   "en": "Clue: 「ずさんな管理体制」 caused the leak — slapdash handling.\nMeaning: 「ずさん」 is sloppy, careless (of work, plans): 「ずさんな管理」, 「ずさんな計画」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "声音小用「小さい」「か細い」，「ずさん」不形容声音。",
+    "en": "A weak voice is 「小さい」 or 「か細い」; 「ずさん」 doesn't describe voices."
+   },
+   {
+    "zh": "价格便宜用「手頃な」，「ずさん」不形容价格。",
+    "en": "A reasonable price is 「手頃な」; 「ずさん」 doesn't describe prices."
+   },
+   {
+    "zh": "天真的笑容用「無邪気な」，「ずさん」是做事草率，不形容笑容。",
+    "en": "An innocent smile is 「無邪気な」; 「ずさん」 is about careless work, not smiles."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-023",
+  "type": "youhou",
+  "difficulty": 2,
+  "stem": "<<まちまち>>",
+  "options": [
+   "久しぶりに会った友人と、駅前の喫茶店でまちまち話し込んだ。",
+   "締め切りがまちまちに迫ってきて、最近は夜もよく眠れない。",
+   "参加者の年齢はまちまちで、十代から七十代までいる。",
+   "祖母は足が悪いので、まちまちとしか歩けない。"
+  ],
+  "answer": 2,
+  "tr": {
+   "zh": "参加者年龄各不相同，从十几岁到七十几岁都有。",
+   "en": "The participants vary in age, from teenagers to people in their seventies."
+  },
+  "why": {
+   "zh": "线索：「十代から七十代まで」，年龄各不相同。\n词义：「まちまち」＝各不相同、不一致，常说「意見がまちまちだ」「年齢はまちまち」。",
+   "en": "Clue: 「十代から七十代まで」 — the ages all differ.\nMeaning: 「まちまち」 is varied, not uniform: 「意見がまちまちだ」, 「年齢はまちまち」."
+  },
+  "wrong": [
+   {
+    "zh": "聊了很久用「長々と」「延々と」，「まちまち」不表示时间长。",
+    "en": "Talking at length is 「長々と」 or 「延々と」; 「まちまち」 isn't about duration."
+   },
+   {
+    "zh": "期限一步步逼近用「刻々と」「じわじわ」，「まちまち」不表示逐渐接近。",
+    "en": "A deadline closing in is 「刻々と」 or 「じわじわ」; 「まちまち」 isn't about something drawing nearer."
+   },
+   null,
+   {
+    "zh": "慢慢走用「ゆっくり」「よちよち」，「まちまち」不是拟态词。",
+    "en": "Walking slowly is 「ゆっくり」 or 「よちよち」; 「まちまち」 isn't a manner word."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-024",
+  "type": "youhou",
+  "difficulty": 3,
+  "stem": "<<さしあたり>>",
+  "options": [
+   "さしあたり必要な物だけ買っておいて、残りは引っ越してからそろえよう。",
+   "この道をさしあたり歩いていくと、右手に郵便局が見えてきます。",
+   "あんなに練習したのに、さしあたり本番では失敗してしまった。",
+   "窓の外では、さしあたりの山々が夕日に赤く染まっている。"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": "先只买眼下需要的东西，其余的搬家之后再置办吧。",
+   "en": "Let's just buy what we need for now and get the rest after the move."
+  },
+  "why": {
+   "zh": "线索：「必要な物だけ」先买，其余「引っ越してから」，先应付眼前。\n词义：「さしあたり」＝眼下、暂且，常说「さしあたり困ることはない」「さしあたりの生活費」。",
+   "en": "Clue: buy only 「必要な物だけ」 now and the rest 「引っ越してから」 — dealing with the immediate need.\nMeaning: 「さしあたり」 is for the time being, for now: 「さしあたり困ることはない」, 「さしあたりの生活費」."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "“走一会儿”用「しばらく」，「さしあたり」不表示距离或一段路。",
+    "en": "\"For a while\" along a road is 「しばらく」; 「さしあたり」 isn't about distance."
+   },
+   {
+    "zh": "“结果还是失败”用「結局」，「さしあたり」不表示结果。",
+    "en": "\"In the end\" is 「結局」; 「さしあたり」 isn't about outcomes."
+   },
+   {
+    "zh": "周围的山用「あたりの」「周りの」，「さしあたり」不是场所。",
+    "en": "The surrounding hills are 「あたりの」 or 「周りの」; 「さしあたり」 isn't a place word."
+   }
+  ]
+ },
+ {
+  "id": "n1-m3-025",
+  "type": "youhou",
+  "difficulty": 2,
+  "stem": "<<手がける>>",
+  "options": [
+   "横断歩道では、子どもの手を手がけて渡りましょう。",
+   "彼は落ち込んでいる後輩に優しく手がけて、励ましの言葉をかけた。",
+   "熱いので、鍋の取っ手には直接手がけないでください。",
+   "この建築家は、国内外で数多くの美術館の設計を手がけてきた。"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": "这位建筑师在国内外主持设计了众多美术馆。",
+   "en": "This architect has designed a great many museums at home and abroad."
+  },
+  "why": {
+   "zh": "线索：「美術館の設計を手がけてきた」，亲自负责、从事某项工作。\n词义：「手がける」＝亲手做、经手，常说「〜を手がける」「彼が手がけた作品」。",
+   "en": "Clue: 「美術館の設計を手がけてきた」 — personally taking on a piece of work.\nMeaning: 「手がける」 is to handle, work on oneself: 「〜を手がける」, 「彼が手がけた作品」."
+  },
+  "wrong": [
+   {
+    "zh": "牵孩子的手用「手を引いて」「手をつないで」。",
+    "en": "Holding a child's hand is 「手を引いて」 or 「手をつないで」."
+   },
+   {
+    "zh": "和人搭话用「声をかけて」，「手がける」的对象是工作，不是人。",
+    "en": "Speaking to someone is 「声をかけて」; 「手がける」 takes a piece of work, not a person."
+   },
+   {
+    "zh": "触碰用「触れないで」「触らないで」，「手がける」不是用手碰。",
+    "en": "Touching is 「触れないで」 or 「触らないで」; 「手がける」 isn't to touch."
+   },
+   null
+  ]
+ }
+]

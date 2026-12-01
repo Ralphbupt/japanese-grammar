@@ -1,0 +1,640 @@
+[
+  {
+    "id": "n2-m3-ck-501",
+    "type": "sokuji",
+    "lines": [
+      [
+        "F",
+        "今回の件、課長があんなに怒るのも無理はないよ。報告がまる一週間も遅れたんだから。"
+      ]
+    ],
+    "respond": "M",
+    "options": [
+      "うん、あれは確かにまずかったよね。",
+      "え、課長、怒ってないの？",
+      "うん、無理しないようにするよ。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "lines": [
+          "这次的事，科长发那么大的火也是理所当然的。报告整整晚了一个星期嘛。"
+        ],
+        "options": [
+          "嗯，那件事确实做得不妥。",
+          "啊？科长没生气吗？",
+          "嗯，我会注意不勉强自己的。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "No wonder the section chief got so angry about this one. The report was a whole week late."
+        ],
+        "options": [
+          "Yeah, that really was a bad slip.",
+          "Huh, the chief isn't angry?",
+          "Yeah, I'll try not to overdo it."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「今回の件、課長があんなに怒るのも無理はないよ。報告がまる一週間も遅れたんだから。」\n推理：「〜のも無理はない」表示“……也是理所当然的”，意思是科长生气有道理，这次的事确实出了问题。男的表示同意「那件事确实不妥」最自然。\n容易错：科长确实生气了；「無理はない」和「無理しない」不是一回事。",
+      "en": "Evidence: The woman says: 「今回の件、課長があんなに怒るのも無理はないよ。報告がまる一週間も遅れたんだから。」\nReasoning: 「〜のも無理はない」 means \"it's only natural that...\": the chief had good reason to be angry, so something really went wrong. Agreeing that it was a bad slip fits best.\nTrap: the chief did get angry; 「無理はない」 is not 「無理しない」 (don't overdo it)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "她说科长生气是理所当然的，科长是生气了。",
+        "en": "She says his anger is natural — he is angry."
+      },
+      {
+        "zh": "只是借用了「無理」这个词，「無理しない」是“别勉强”，答非所问。",
+        "en": "It just reuses 「無理」; \"don't overdo it\" doesn't answer her."
+      }
+    ],
+    "traps": [
+      "repeat-word",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-502",
+    "type": "sokuji",
+    "lines": [
+      [
+        "F",
+        "コンビニ行くなら、ついでにコピー用紙、買ってきてもらえる？ プリンターのところ、もう一枚も残ってないの。"
+      ]
+    ],
+    "respond": "M",
+    "options": [
+      "じゃあ、僕もついでに行こうかな。",
+      "あれ、コンビニ行かないの？",
+      "いいよ。何冊買えばいい？"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "lines": [
+          "你要去便利店的话，能顺便帮我买复印纸回来吗？打印机那儿一张都不剩了。"
+        ],
+        "options": [
+          "那我也顺便去一趟吧。",
+          "咦，你不去便利店吗？",
+          "好啊。买几包？"
+        ]
+      },
+      "en": {
+        "lines": [
+          "If you're going to the convenience store, could you pick up some copy paper while you're there? There isn't a single sheet left by the printer."
+        ],
+        "options": [
+          "Then maybe I'll go along too while I'm at it.",
+          "Oh, aren't you going to the convenience store?",
+          "Sure. How many packs should I get?"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「コンビニ行くなら、ついでにコピー用紙、買ってきてもらえる？」\n推理：要去便利店的是男的，女的托他顺便买复印纸。答应并问要买几包最自然。\n容易错：去便利店的是男的自己，说「僕もついでに」「コンビニ行かないの」都把人弄反了。",
+      "en": "Evidence: The woman says: 「コンビニ行くなら、ついでにコピー用紙、買ってきてもらえる？」\nReasoning: He's the one going to the store, and she asks him to pick up paper on the way. Agreeing and asking how many to get is natural.\nTrap: he is the one going; 「僕もついでに」 and asking if she isn't going both mix up who's going."
+    },
+    "wrong": [
+      {
+        "zh": "去便利店的是他自己，不是跟着别人去。",
+        "en": "He's the one going; he isn't tagging along."
+      },
+      {
+        "zh": "要去便利店的是男的，这样问把人弄反了。",
+        "en": "It's the man who's going, so the question gets it backwards."
+      },
+      null
+    ],
+    "traps": [
+      "perspective",
+      "intent"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-503",
+    "type": "sokuji",
+    "lines": [
+      [
+        "M",
+        "この報告書、ほとんどできてるんだけど、最後のまとめで止まっちゃっててさ。"
+      ]
+    ],
+    "respond": "F",
+    "options": [
+      "え、もう全部できたんですか。",
+      "よかったら、一緒に考えましょうか。",
+      "止まらないように、気をつけてくださいね。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "lines": [
+          "这份报告基本上写好了，不过卡在最后的总结上了。"
+        ],
+        "options": [
+          "啊？已经全部写完了吗？",
+          "要不要我和你一起想想？",
+          "请注意别停下来哦。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "This report is almost done, but I've got stuck on the conclusion."
+        ],
+        "options": [
+          "Oh, you've finished the whole thing?",
+          "If you like, shall we think it through together?",
+          "Be careful not to stop, OK?"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「最後のまとめで止まっちゃっててさ。」\n推理：「止まっちゃってて」是说卡住、写不下去了。他在发愁，主动提出一起想办法最自然。\n容易错：「ほとんど」≠「全部」，还没写完；「止まらないように」只是照搬了词。",
+      "en": "Evidence: The man says: 「最後のまとめで止まっちゃっててさ。」\nReasoning: 「止まっちゃってて」 means he's stuck and can't go on. He's struggling, so offering to think it through together is natural.\nTrap: 「ほとんど」 isn't 「全部」 — it isn't finished; 「止まらないように」 just repeats the word."
+    },
+    "wrong": [
+      {
+        "zh": "他说「ほとんど」，最后部分还没写完。",
+        "en": "He says \"almost\"; the last part isn't done."
+      },
+      null,
+      {
+        "zh": "照搬「止まる」，但已经卡住了，这样提醒答非所问。",
+        "en": "It reuses 「止まる」, but he's already stuck; the warning misses the point."
+      }
+    ],
+    "traps": [
+      "contradiction",
+      "repeat-word"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-504",
+    "type": "sokuji",
+    "lines": [
+      [
+        "F",
+        "申し訳ございません。本日は、ご予約のお客様に限らせていただいております。"
+      ]
+    ],
+    "respond": "M",
+    "options": [
+      "では、こちらでお待ちください。",
+      "そうですか。じゃあ、また今度にします。",
+      "よかった。予約しなくても入れるんですね。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "lines": [
+          "非常抱歉，今天只接待有预约的客人。"
+        ],
+        "options": [
+          "那么，请在这里稍候。",
+          "这样啊。那下次再来吧。",
+          "太好了。不预约也能进啊。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "I'm very sorry. Today we're only serving guests with reservations."
+        ],
+        "options": [
+          "Then please wait here.",
+          "I see. Then I'll come another time.",
+          "Great. So I can get in without a reservation."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：店员说：「本日は、ご予約のお客様に限らせていただいております。」\n推理：「〜に限らせていただく」是“仅限……”的谦逊说法，今天只接待预约的客人。没预约的男的只能放弃，「また今度にします」最自然。\n容易错：「お待ちください」是店员的话；意思理解反了，以为不预约也能进。",
+      "en": "Evidence: The staff member says: 「本日は、ご予約のお客様に限らせていただいております。」\nReasoning: 「〜に限らせていただく」 is a humble way of saying \"limited to\": only guests with reservations today. Without one, he can only give up: 「また今度にします」.\nTrap: 「お待ちください」 is what staff say; reading it as \"no reservation needed\" reverses the meaning."
+    },
+    "wrong": [
+      {
+        "zh": "「こちらでお待ちください」是店员对客人说的话，立场反了。",
+        "en": "\"Please wait here\" is a staff line — wrong speaker."
+      },
+      null,
+      {
+        "zh": "今天只接待有预约的客人，意思理解反了。",
+        "en": "Only guests with reservations are served — the reverse."
+      }
+    ],
+    "traps": [
+      "perspective",
+      "contradiction"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-505",
+    "type": "sokuji",
+    "lines": [
+      [
+        "M",
+        "田中さん、昨日の飲み会、てっきり来るものと思ってたよ。みんなで席も用意して待ってたのに。"
+      ]
+    ],
+    "respond": "F",
+    "options": [
+      "すみません、急用が入って。",
+      "ええ、行ってよかったです。",
+      "はい、来ると思ってました。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "lines": [
+          "田中，昨天的聚会，我还以为你肯定会来呢。大家还给你留了座位等着。"
+        ],
+        "options": [
+          "不好意思，突然有急事。",
+          "是啊，去了真好。",
+          "是的，我还以为会来呢。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "Tanaka-san, I was sure you'd be coming to last night's drinks. We'd all kept a seat for you and were waiting."
+        ],
+        "options": [
+          "Sorry, something urgent came up.",
+          "Yes, I'm glad I went.",
+          "Yes, I thought they'd come."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「昨日の飲み会、てっきり来るものと思ってたよ。」\n推理：「てっきり〜と思っていた」表示原来深信不疑、结果却不是这样，也就是田中没去。田中解释没去的原因最自然。\n容易错：她没去，说「行ってよかった」矛盾；「来ると思ってました」只是照搬原句，人也不对。",
+      "en": "Evidence: The man says: 「昨日の飲み会、てっきり来るものと思ってたよ。」\nReasoning: 「てっきり〜と思っていた」 means he was sure of something that turned out wrong — Tanaka didn't come. Explaining why she didn't come fits.\nTrap: she didn't go, so \"glad I went\" contradicts it; 「来ると思ってました」 just echoes his words with the wrong person."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「てっきり」说明她没去，「行ってよかった」矛盾。",
+        "en": "「てっきり」 shows she didn't go, so this contradicts it."
+      },
+      {
+        "zh": "照搬了「来ると思って」，没去的是她自己，答非所问。",
+        "en": "It echoes 「来ると思って」, but she's the one who didn't come."
+      }
+    ],
+    "traps": [
+      "contradiction",
+      "repeat-word"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-506",
+    "type": "sokuji",
+    "lines": [
+      [
+        "F",
+        "こんな量、今日中になんて終わりっこないよ。まだ半分も手をつけてないのに。"
+      ]
+    ],
+    "respond": "M",
+    "options": [
+      "よかった。もう終わったんだね。",
+      "じゃあ、今日は早く帰れそうだね。",
+      "じゃあ、手分けしてやろうか。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "lines": [
+          "这么多，今天之内根本不可能做完。还有一半都没动呢。"
+        ],
+        "options": [
+          "太好了，已经做完了啊。",
+          "那今天好像能早点回家了。",
+          "那我们分工做吧。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "There's no way we'll finish this much today. We haven't even started on half of it."
+        ],
+        "options": [
+          "Great. So it's already done.",
+          "Then it looks like we can go home early today.",
+          "Then shall we split it up?"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「こんな量、今日中になんて終わりっこないよ。」\n推理：「〜っこない」表示“绝不可能……”，她是说量太多今天做不完。提出分工帮忙最自然。\n容易错：「終わりっこない」是做不完，不是做完了；能早回家也和意思相反。",
+      "en": "Evidence: The woman says: 「こんな量、今日中になんて終わりっこないよ。」\nReasoning: 「〜っこない」 means \"there's no way...\": there's too much to finish today. Offering to split the work is natural.\nTrap: 「終わりっこない」 means it won't get done, not that it's done; going home early is the opposite too."
+    },
+    "wrong": [
+      {
+        "zh": "「終わりっこない」是做不完，不是做完了。",
+        "en": "「終わりっこない」 means it can't be finished, not that it's done."
+      },
+      {
+        "zh": "做不完的话，不可能早回家，意思反了。",
+        "en": "If it can't be finished, they won't leave early — the reverse."
+      },
+      null
+    ],
+    "traps": [
+      "contradiction",
+      "repeat-word"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-507",
+    "type": "sokuji",
+    "lines": [
+      [
+        "M",
+        "課長、例の見積もり、先方にお送りしてもよろしいでしょうか。"
+      ]
+    ],
+    "respond": "F",
+    "options": [
+      "ええ、先方から届いていましたよ。",
+      "待って、金額だけ確認させて。",
+      "はい、お送りいただけますか。"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "lines": [
+          "科长，那份报价单，可以发给对方了吗？"
+        ],
+        "options": [
+          "嗯，对方那边已经寄到了。",
+          "等等，让我先确认一下金额。",
+          "好的，能请您发一下吗？"
+        ]
+      },
+      "en": {
+        "lines": [
+          "Section chief, may I send that estimate to the client?"
+        ],
+        "options": [
+          "Yes, it arrived from them.",
+          "Wait, let me just check the figures.",
+          "Yes, could you send it for me?"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「例の見積もり、先方にお送りしてもよろしいでしょうか。」\n推理：下属在请科长允许自己把报价单发给客户。科长回答允许与否；让他等一下、自己先确认金额，是自然的回应。\n容易错：要发的是他们这边，不是对方寄来；「お送りいただけますか」是下属对上级的请求口吻，立场反了。",
+      "en": "Evidence: The man says: 「例の見積もり、先方にお送りしてもよろしいでしょうか。」\nReasoning: He's asking the chief's permission to send the estimate to the client. The chief answers yes or no; asking him to wait while she checks the figures is a natural reply.\nTrap: they are sending it, not receiving it; 「お送りいただけますか」 is how a junior asks a senior — reversed roles."
+    },
+    "wrong": [
+      {
+        "zh": "报价单是这边要发出去的，不是对方寄来的。",
+        "en": "The estimate goes out from them; it isn't arriving from the client."
+      },
+      null,
+      {
+        "zh": "要发的是男的自己，科长这样请他发，敬语和立场都不对。",
+        "en": "He's the one sending; the chief asking him this way gets the roles and politeness wrong."
+      }
+    ],
+    "traps": [
+      "perspective",
+      "tense"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-508",
+    "type": "sokuji",
+    "lines": [
+      [
+        "F",
+        "この仕事、山田くんに頼むくらいなら、自分でやったほうが早いよ。"
+      ]
+    ],
+    "respond": "M",
+    "options": [
+      "じゃあ、山田くんに頼んでおくね。",
+      "早めに頼んでおいてよかったね。",
+      "そう言わずに、一度任せてみたら？"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "lines": [
+          "这项工作，与其拜托山田，还不如自己做来得快。"
+        ],
+        "options": [
+          "那我去拜托山田。",
+          "幸好早点拜托了。",
+          "别这么说，让他试一次怎么样？"
+        ]
+      },
+      "en": {
+        "lines": [
+          "Rather than asking Yamada to do this, it'd be quicker to do it myself."
+        ],
+        "options": [
+          "Then I'll ask Yamada for you.",
+          "Good thing you asked early.",
+          "Don't say that. Why not let him try once?"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「山田くんに頼むくらいなら、自分でやったほうが早いよ。」\n推理：「AくらいならB」表示“与其A，不如B”，她不想交给山田，想自己做。男的劝她给山田一个机会，回应自然。\n容易错：她的意思是不托山田，「頼んでおくね」意图听反了；她还没托，「頼んでおいてよかった」时态不对。",
+      "en": "Evidence: The woman says: 「山田くんに頼むくらいなら、自分でやったほうが早いよ。」\nReasoning: 「AくらいならB」 means \"rather than A, I'd sooner B\": she'd rather do it herself than ask Yamada. Urging her to give him a chance is a natural reply.\nTrap: she means not asking him, so \"I'll ask him\" gets her intent backwards; she hasn't asked, so \"good thing you asked\" has the wrong tense."
+    },
+    "wrong": [
+      {
+        "zh": "她的意思是不想托山田，意图听反了。",
+        "en": "She means she doesn't want to ask him — the intent is reversed."
+      },
+      {
+        "zh": "她并没有托山田，说「頼んでおいてよかった」不对。",
+        "en": "She hasn't asked him, so this doesn't fit."
+      },
+      null
+    ],
+    "traps": [
+      "intent",
+      "tense"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-509",
+    "type": "sokuji",
+    "lines": [
+      [
+        "M",
+        "来週の福岡出張、結局、行かずに済みそうなんだ。"
+      ]
+    ],
+    "respond": "F",
+    "options": [
+      "よかったね。最近忙しかったもんね。",
+      "そう。じゃあ、気をつけて行ってきてね。",
+      "済んだら、どうだったか教えてね。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "lines": [
+          "下周去福冈出差的事，最后好像不用去了。"
+        ],
+        "options": [
+          "太好了。你最近一直很忙嘛。",
+          "这样啊。那路上小心。",
+          "结束了告诉我怎么样哦。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "It looks like I won't have to go on that Fukuoka trip next week after all."
+        ],
+        "options": [
+          "That's good. You've been so busy lately.",
+          "I see. Well, have a safe trip.",
+          "Tell me how it went once it's over."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「来週の福岡出張、結局、行かずに済みそうなんだ。」\n推理：「〜ずに済む」表示“不用……就解决了”，他不用去出差了。为他高兴最自然。\n容易错：他不去，所以「行ってきてね」矛盾；「済んだら」照搬了「済む」，意思却成了“结束以后”。",
+      "en": "Evidence: The man says: 「来週の福岡出張、結局、行かずに済みそうなんだ。」\nReasoning: 「〜ずに済む」 means getting by without doing something: he doesn't have to go. Being glad for him is natural.\nTrap: he isn't going, so \"have a safe trip\" contradicts it; 「済んだら」 reuses 「済む」 but means \"once it's over\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "他不用去了，「気をつけて行ってきて」矛盾。",
+        "en": "He isn't going, so wishing him a safe trip contradicts it."
+      },
+      {
+        "zh": "照搬「済む」，但他不去，没有“结束后”可言。",
+        "en": "It reuses 「済む」, but there's no trip to be over."
+      }
+    ],
+    "traps": [
+      "contradiction",
+      "repeat-word"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-510",
+    "type": "sokuji",
+    "lines": [
+      [
+        "M",
+        "恐れ入りますが、こちらのお席では、おたばこはご遠慮いただいております。"
+      ]
+    ],
+    "respond": "F",
+    "options": [
+      "では、遠慮なくいただきます。",
+      "はい、ご遠慮ください。",
+      "あ、すみません。すぐ消します。"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "lines": [
+          "不好意思，这个座位请勿吸烟。"
+        ],
+        "options": [
+          "那我就不客气了。",
+          "好的，请您勿吸烟。",
+          "啊，对不起。我马上灭掉。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "I'm sorry, but we ask that you refrain from smoking at this table."
+        ],
+        "options": [
+          "Then I'll help myself.",
+          "Yes, please refrain.",
+          "Oh, sorry. I'll put it out right away."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：店员说：「こちらのお席では、おたばこはご遠慮いただいております。」\n推理：「ご遠慮いただいております」是委婉的禁止，就是这里不能吸烟。客人道歉并马上把烟灭掉最自然。\n容易错：「遠慮なく」只是照搬「遠慮」，意思相反；「ご遠慮ください」是店员才说的话。",
+      "en": "Evidence: The staff member says: 「こちらのお席では、おたばこはご遠慮いただいております。」\nReasoning: 「ご遠慮いただいております」 is a polite prohibition: no smoking here. Apologising and putting it out is natural.\nTrap: 「遠慮なく」 reuses 「遠慮」 with the opposite meaning; 「ご遠慮ください」 is the staff's line."
+    },
+    "wrong": [
+      {
+        "zh": "照搬「遠慮」，「遠慮なく」意思完全相反。",
+        "en": "It reuses 「遠慮」; 「遠慮なく」 means the opposite."
+      },
+      {
+        "zh": "这是店员对客人说的话，立场反了。",
+        "en": "That's what staff say to customers — wrong speaker."
+      },
+      null
+    ],
+    "traps": [
+      "repeat-word",
+      "perspective"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-511",
+    "type": "sokuji",
+    "lines": [
+      [
+        "F",
+        "その件、部長に相談したところで、どうにもならないと思うよ。"
+      ]
+    ],
+    "respond": "M",
+    "options": [
+      "そっか。じゃあ、別の手を考えるよ。",
+      "うん、相談してみてよかったよ。",
+      "そうだね。すぐ相談に行ってくるよ。"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "lines": [
+          "那件事，就算找部长商量，我看也无济于事。"
+        ],
+        "options": [
+          "这样啊。那我想想别的办法。",
+          "嗯，商量了一下真好。",
+          "是啊。我马上去商量。"
+        ]
+      },
+      "en": {
+        "lines": [
+          "Even if you talk to the department head about that, I don't think it'll change anything."
+        ],
+        "options": [
+          "I see. Then I'll think of another way.",
+          "Yeah, I'm glad I talked to him.",
+          "Right. I'll go and talk to him right away."
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「部長に相談したところで、どうにもならないと思うよ。」\n推理：「〜たところで」表示“即使……也（没用）”，她认为找部长没用。男的接受，改想别的办法最自然。\n容易错：「たところで」不是“商量过了”，他还没去商量；她说没用，马上去商量就矛盾了。",
+      "en": "Evidence: The woman says: 「部長に相談したところで、どうにもならないと思うよ。」\nReasoning: 「〜たところで」 means \"even if you did, it wouldn't help\": she thinks talking to him is pointless. Accepting that and looking for another way is natural.\nTrap: 「たところで」 doesn't mean he has already talked to him; agreeing and rushing off to talk to him contradicts her point."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「たところで」是假设，他还没去商量，时态不对。",
+        "en": "「たところで」 is hypothetical; he hasn't talked to him yet."
+      },
+      {
+        "zh": "她说商量也没用，回答「そうだね」又马上去商量，前后矛盾。",
+        "en": "She says it's pointless; agreeing and then going anyway contradicts it."
+      }
+    ],
+    "traps": [
+      "tense",
+      "contradiction"
+    ]
+  }
+]

@@ -5828,7 +5828,9 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     // sections: what each test is, for the mock list's one-line summary (setWhat() in quiz.js).
     // test.sections are the sittings actually written, so a listening sitting left out for missing audio isn't listed.
     const secsOf = mocks.map(({ test }) => test.sections.map((sec) => ({ ja: sec.ja, zh: sec.zh, en: sec.en, minutes: sec.minutes, n: sec.problems.reduce((a, p) => a + p.ids.length, 0) })));
-    const setsFor = (code) => JSON.stringify(sets.map((x, i) => ({ ...x, src: x.src[code], key: x.key[code], sections: secsOf[i] }))).replace(/'/g, "\\u0027");
+    // A set with a name of its own (quiz.js setName() shows it instead of "第 N 套").
+    const MOCK_NAMES = { 3: { zh: "第 3 套 · 考前冲刺", en: "Test 3 · Final sprint" } };
+    const setsFor = (code) => JSON.stringify(sets.map((x, i) => ({ ...x, src: x.src[code], key: x.key[code], sections: secsOf[i], ...(MOCK_NAMES[x.n] ? { title: MOCK_NAMES[x.n][code === "zh" ? "zh" : "en"] } : {}) }))).replace(/'/g, "\\u0027");
     // "2 Free Full Exams, 140 Min, Scored out of 180": count, the whole timing (listening included) and the score.
     const mockMin = mocks[0].test.sections.reduce((a, x) => a + (x.minutes || 0), 0);
     const mockFull = mocks.every(({ test }) => test.sections.some((x) => x.listening));

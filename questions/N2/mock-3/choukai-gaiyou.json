@@ -1,0 +1,417 @@
+[
+  {
+    "id": "n2-m3-ck-301",
+    "type": "gaiyou",
+    "scene": "ラジオで、睡眠の研究をしている人が話しています。",
+    "lines": [
+      [
+        "M",
+        "昼ご飯のあと、眠くなって仕事がはかどらない、という方は多いと思います。最近は、短い昼寝を勧める会社も出てきました。ただ、気をつけていただきたいのは長さです。三十分を超えて眠ってしまうと、体が深い眠りに入ってしまって、起きたあと、かえって頭がぼんやりします。夜も寝つきが悪くなります。目安は十五分から二十分。横にならずに、いすに座ったままのほうが、深く眠りすぎずに済みます。また、寝る前にコーヒーを一杯飲んでおくと、ちょうど目が覚めるころに効いてくるので、すっきり起きられますよ。"
+      ]
+    ],
+    "question": "この人は何について話していますか。",
+    "spokenOptions": true,
+    "options": [
+      "夜よく眠るための工夫",
+      "昼寝を勧める会社が増えた理由",
+      "コーヒーが眠りに与える影響",
+      "昼寝の効果的なとり方"
+    ],
+    "answer": 3,
+    "tr": {
+      "zh": {
+        "scene": "广播里，一位研究睡眠的人在讲话。",
+        "question": "这个人在讲什么？",
+        "lines": [
+          "我想很多人吃完午饭后会犯困，工作没效率。最近也出现了提倡短时间午睡的公司。不过，希望大家注意的是时长。睡超过三十分钟，身体就会进入深度睡眠，醒来后头脑反而昏昏沉沉，晚上也会难以入睡。标准是十五到二十分钟。不躺下、就坐在椅子上，可以避免睡得太沉。另外，睡前先喝一杯咖啡，正好在醒来的时候起作用，能清清爽爽地起来。"
+        ],
+        "options": [
+          "晚上睡好觉的窍门",
+          "提倡午睡的公司增多的原因",
+          "咖啡对睡眠的影响",
+          "有效的午睡方法"
+        ]
+      },
+      "en": {
+        "scene": "On the radio, a sleep researcher is speaking.",
+        "question": "What is this person talking about?",
+        "lines": [
+          "I think many of you get sleepy after lunch and find your work slows down. Lately some companies have even started recommending short naps. But what I'd like you to watch is the length. If you sleep for more than thirty minutes, your body goes into deep sleep, and when you wake up your head is actually foggier. It also makes it harder to fall asleep at night. Aim for fifteen to twenty minutes. Staying seated in a chair instead of lying down keeps you from sleeping too deeply. And if you drink a cup of coffee before you nap, it kicks in just as you wake up, so you get up feeling refreshed."
+        ],
+        "options": [
+          "Ways to sleep well at night",
+          "Why more companies recommend naps",
+          "How coffee affects sleep",
+          "How to nap effectively"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：研究者说：「ただ、気をつけていただきたいのは長さです。」后面讲「目安は十五分から二十分」、坐着睡、睡前喝咖啡。\n推理：开头的公司提倡午睡只是引子；主体是午睡该睡多久、怎么睡、怎么醒得清爽，也就是午睡的有效方法。\n容易错：夜里难入睡、咖啡都只是其中一个细节；没讲公司为什么增多。",
+      "en": "Evidence: The researcher says: 「ただ、気をつけていただきたいのは長さです。」 and goes on to 「目安は十五分から二十分」, napping seated, and coffee beforehand.\nReasoning: Companies recommending naps is only the lead-in; the body covers how long to nap, how, and how to wake up refreshed — how to nap effectively.\nTrap: trouble sleeping at night and coffee are single details; he gives no reason why such companies are increasing."
+    },
+    "wrong": [
+      {
+        "zh": "夜里难入睡只是睡太久的一个坏处，不是主题。",
+        "en": "Poor night sleep is just one downside of napping too long."
+      },
+      {
+        "zh": "公司提倡午睡只是开场，没讲原因。",
+        "en": "The companies are just the opening; no reasons are given."
+      },
+      {
+        "zh": "咖啡只是最后补充的一个小窍门。",
+        "en": "Coffee is just one tip added at the end."
+      },
+      null
+    ],
+    "traps": [
+      "detail-as-topic",
+      "partial-content"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-302",
+    "type": "gaiyou",
+    "scene": "女の人と男の人が、子どもにスマートフォンを持たせることについて話しています。",
+    "lines": [
+      [
+        "F",
+        "うちの娘、来年中学生なんだけど、スマホ欲しいってうるさくて。まだ早いと思うのよね。"
+      ],
+      [
+        "M",
+        "うちは去年、息子に持たせたよ。塾の帰りが遅いから、連絡が取れないと心配でね。"
+      ],
+      [
+        "F",
+        "でも、夜中までゲームしたりしない？"
+      ],
+      [
+        "M",
+        "したよ、最初は。だから、何時まで使うか、本人と話し合って決めたんだ。親が一方的に決めると、隠れて使うだけだからね。"
+      ],
+      [
+        "F",
+        "ふうん。で、守ってる？"
+      ],
+      [
+        "M",
+        "まあ、八割ぐらいかな。でも、持たせるかどうかより、どう使うかを一緒に考えるほうが大事なんじゃないかな。"
+      ]
+    ],
+    "question": "男の人は、子どもにスマートフォンを持たせることについてどう思っていますか。",
+    "spokenOptions": true,
+    "options": [
+      "持たせるのはまだ早く、もう少し待つべきだ",
+      "持たせてよいが、使い方は親子で決めるべきだ",
+      "連絡に必要なので、すぐに持たせるべきだ",
+      "持たせるなら、使う時間は親が決めるべきだ"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "一个女人和一个男人在谈让孩子用智能手机的事。",
+        "question": "男人对让孩子用智能手机有什么看法？",
+        "lines": [
+          "我女儿明年上初中，一直吵着要智能手机。我觉得还太早。",
+          "我家去年给儿子买了。他上补习班回来得晚，联系不上会担心。",
+          "可是，不会玩游戏玩到半夜吗？",
+          "一开始是玩了。所以我们跟他本人商量着定了能用到几点。父母单方面定的话，他只会偷偷用。",
+          "嗯。那他遵守吗？",
+          "嗯，大概八成吧。不过，比起给不给，一起想想怎么用才更重要吧。"
+        ],
+        "options": [
+          "现在给还太早，应该再等等",
+          "可以给，但用法应该父母和孩子一起定",
+          "因为联络需要，应该马上给",
+          "要给的话，使用时间应该由父母决定"
+        ]
+      },
+      "en": {
+        "scene": "A woman and a man are talking about giving children smartphones.",
+        "question": "What does the man think about giving children smartphones?",
+        "lines": [
+          "My daughter starts junior high next year and keeps nagging me for a smartphone. I think it's too early.",
+          "We gave our son one last year. He gets back late from cram school, so I'd worry if I couldn't reach him.",
+          "But doesn't he play games till the middle of the night?",
+          "He did, at first. So we talked it over with him and decided how late he can use it. If parents just lay down the rules, kids only use it in secret.",
+          "Hmm. And does he stick to it?",
+          "About eighty percent, I'd say. But rather than whether to give them one, thinking together about how to use it matters more, doesn't it?"
+        ],
+        "options": [
+          "It's too early; parents should wait a bit longer",
+          "It's fine, but parent and child should agree on how it's used",
+          "They're needed for contact, so give one right away",
+          "If you do, parents should set the hours"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：男的说：「持たせるかどうかより、どう使うかを一緒に考えるほうが大事なんじゃないかな。」\n推理：他给儿子买了手机，赞成给；但规则不是父母单方面定，而是「本人と話し合って決めた」，因为「親が一方的に決めると、隠れて使うだけ」。所以是：可以给，用法要和孩子一起定。\n容易错：「还早」是女的看法；联络是他买的契机，不是主张；「父母决定时间」正好是他反对的做法。",
+      "en": "Evidence: The man says: 「持たせるかどうかより、どう使うかを一緒に考えるほうが大事なんじゃないかな。」\nReasoning: He gave his son one, so he's in favour; but the rules were 「本人と話し合って決めた」, because 「親が一方的に決めると、隠れて使うだけ」. So: fine to give one, with the rules agreed together.\nTrap: \"too early\" is the woman's view; contact was his starting reason, not his main point; parents setting the hours is exactly what he argues against."
+    },
+    "wrong": [
+      {
+        "zh": "「まだ早い」是女的说的，男的已经给儿子买了。",
+        "en": "\"Too early\" is the woman's view; he already gave his son one."
+      },
+      null,
+      {
+        "zh": "联络是他买手机的契机，他强调的是怎么用。",
+        "en": "Contact was why he bought one; his point is how it's used."
+      },
+      {
+        "zh": "他说「親が一方的に決めると、隠れて使うだけ」，反对父母单方面定。",
+        "en": "He says rules set by parents alone just lead to secret use."
+      }
+    ],
+    "traps": [
+      "attitude-combo",
+      "twisted"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-303",
+    "type": "gaiyou",
+    "scene": "会社の研修で、講師が新入社員に話しています。",
+    "lines": [
+      [
+        "F",
+        "皆さんはこれから、毎日たくさんのメールを受け取ることになりますが、忙しい人ほど、届いたメールを全部開いて読むことはしません。件名を見て、すぐ読むか、あとにするかを決めるんです。ですから、件名には、何の件で、相手に何をしてほしいのかを入れてください。「お願い」や「ご連絡」だけでは、中身が分かりませんよね。例えば「会議資料のご確認のお願い　十日まで」のように、期限まで入れておけば、読む人は予定が立てやすくなります。本文を丁寧に書くことも大事ですが、まず開いてもらえなければ、意味がありません。"
+      ]
+    ],
+    "question": "講師は何について話していますか。",
+    "spokenOptions": true,
+    "options": [
+      "メールの件名の書き方",
+      "忙しい人のメールの読み方",
+      "丁寧な本文を書くコツ",
+      "期限を守ることの大切さ"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "公司的培训上，讲师在对新员工讲话。",
+        "question": "讲师在讲什么？",
+        "lines": [
+          "大家今后每天都会收到很多邮件，而越忙的人，越不会把收到的邮件全部打开来读。他们看标题，决定是马上读还是以后再读。所以，标题里请写上是什么事、希望对方做什么。光写“拜托”或“联络”，看不出内容吧。比如像“请确认会议资料　十号前”这样，连期限都写上，读的人就容易安排时间。正文写得礼貌周到也很重要，但如果对方连打开都不打开，就没有意义了。"
+        ],
+        "options": [
+          "邮件标题的写法",
+          "忙碌的人怎样读邮件",
+          "写好礼貌正文的窍门",
+          "遵守期限的重要性"
+        ]
+      },
+      "en": {
+        "scene": "At a company training session, an instructor is speaking to new employees.",
+        "question": "What is the instructor talking about?",
+        "lines": [
+          "From now on you'll receive lots of emails every day, and the busier people are, the less they open and read every one. They look at the subject line and decide whether to read it now or later. So in the subject, put what it's about and what you want the other person to do. Just \"Request\" or \"Notice\" doesn't tell anyone what's inside, does it? If you include the deadline too, like \"Please check the meeting materials — by the 10th,\" the reader can plan around it. Writing the body carefully matters too, but if it doesn't get opened in the first place, it's pointless."
+        ],
+        "options": [
+          "How to write email subject lines",
+          "How busy people read email",
+          "Tips for writing a polite email body",
+          "The importance of meeting deadlines"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：讲师说：「件名には、何の件で、相手に何をしてほしいのかを入れてください。」\n推理：忙的人只看标题决定读不读，这是理由；接着举例说明标题要写清事情、请求和期限。最后「まず開いてもらえなければ、意味がありません」又回到标题的重要性。主题是怎么写邮件标题。\n容易错：忙人的读法只是理由；正文、期限都是其中的细节。",
+      "en": "Evidence: The instructor says: 「件名には、何の件で、相手に何をしてほしいのかを入れてください。」\nReasoning: Busy people decide from the subject whether to read — that's the reason; then she shows a subject should state the matter, the request and the deadline. Her last line, 「まず開いてもらえなければ、意味がありません」, comes back to the subject. The topic is writing subject lines.\nTrap: how busy people read is only the reason; the body and the deadline are details."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "忙人只看标题是说明理由，不是主题。",
+        "en": "How busy people read is the reason, not the topic."
+      },
+      {
+        "zh": "正文她只说「大事ですが」，没讲怎么写。",
+        "en": "She only says the body matters; no tips on writing it."
+      },
+      {
+        "zh": "期限是标题里写的内容之一，没讲守期限。",
+        "en": "The deadline is one thing to put in a subject; nothing on meeting deadlines."
+      }
+    ],
+    "traps": [
+      "detail-as-topic",
+      "partial-content"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-304",
+    "type": "gaiyou",
+    "scene": "男の人と女の人が、市の図書館の開館時間が延びることについて話しています。",
+    "lines": [
+      [
+        "M",
+        "駅前の図書館、来月から夜十時まで開くんだって。"
+      ],
+      [
+        "F",
+        "うん。仕事帰りに寄れるのは、正直うれしいな。今まで七時までだったし。"
+      ],
+      [
+        "M",
+        "でも、働く人が大変じゃない？"
+      ],
+      [
+        "F",
+        "ううん、夜は機械で貸し出しと返却をするだけで、職員さんはいないみたい。"
+      ],
+      [
+        "M",
+        "じゃあ、いいことばかりだね。"
+      ],
+      [
+        "F",
+        "うーん、どうかな。夜は相談ができないってことでしょう。私が図書館に行くのって、本を借りるより、司書さんに資料の探し方を聞きたいときのほうが多いから。それができないなら、あんまり意味ないかも。借りるだけの人には便利だけどね。"
+      ]
+    ],
+    "question": "女の人は、開館時間が延びることについてどう思っていますか。",
+    "spokenOptions": true,
+    "options": [
+      "職員の負担が増えるので、反対だ",
+      "仕事のあとに行けるので、とても助かる",
+      "便利になるが、自分の目的には合わない",
+      "機械で借りられるので、相談の必要がなくなる"
+    ],
+    "answer": 2,
+    "tr": {
+      "zh": {
+        "scene": "一个男人和一个女人在谈市图书馆延长开馆时间的事。",
+        "question": "女人对延长开馆时间有什么看法？",
+        "lines": [
+          "听说站前的图书馆下个月开始开到晚上十点。",
+          "嗯。下班路上能顺便去，说实话挺高兴的。以前只开到七点嘛。",
+          "可是，工作人员不会很辛苦吗？",
+          "不会，晚上只是用机器借书还书，好像没有工作人员在。",
+          "那全是好事啊。",
+          "嗯，这个嘛。就是说晚上不能咨询了吧。我去图书馆，比起借书，更多是想问图书管理员怎么找资料。做不了这个的话，也没多大意义。对只借书的人倒是方便。"
+        ],
+        "options": [
+          "工作人员负担会加重，所以反对",
+          "下班后能去，帮了大忙",
+          "虽然方便了，但不符合自己的目的",
+          "能用机器借书，就不需要咨询了"
+        ]
+      },
+      "en": {
+        "scene": "A man and a woman are talking about the city library's longer opening hours.",
+        "question": "What does the woman think about the longer opening hours?",
+        "lines": [
+          "I hear the library by the station will be open till ten at night from next month.",
+          "Yes. Being able to stop by on the way home from work is honestly nice. Until now it closed at seven.",
+          "But won't it be hard on the staff?",
+          "No, apparently at night it's just borrowing and returning by machine, with no staff there.",
+          "Then it's all good.",
+          "Hmm, I'm not so sure. It means you can't ask for help at night, right? When I go to the library, it's more often to ask a librarian how to find material than to borrow books. If I can't do that, it doesn't mean much to me. It's handy for people who just borrow, though."
+        ],
+        "options": [
+          "She's against it because staff will be overworked",
+          "It's a great help because she can go after work",
+          "It's more convenient, but doesn't suit what she goes for",
+          "With machines, there's no longer any need to ask staff"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女的说：「私が図書館に行くのって、本を借りるより、司書さんに資料の探し方を聞きたいときのほうが多いから。それができないなら、あんまり意味ないかも。」\n推理：她一开始觉得下班能去挺高兴，也承认对只借书的人方便；但晚上只能借还，她最想做的咨询做不了。所以是：方便了，但对自己用处不大。\n容易错：开头的「うれしい」只是前半；工作人员负担的担心被她自己否定了。",
+      "en": "Evidence: The woman says: 「私が図書館に行くのって、本を借りるより、司書さんに資料の探し方を聞きたいときのほうが多いから。それができないなら、あんまり意味ないかも。」\nReasoning: At first she's pleased she can go after work, and she grants it's handy for borrowers; but at night there's only borrowing and returning, so the help she mainly goes for isn't available. So: more convenient, but not much use to her.\nTrap: her opening 「うれしい」 is only half her view; she herself dismisses the worry about staff."
+    },
+    "wrong": [
+      {
+        "zh": "她说夜里用机器，「職員さんはいない」，没有反对。",
+        "en": "She says machines handle nights with no staff there; she isn't against it."
+      },
+      {
+        "zh": "这只是她开头的感想，后来说「あんまり意味ないかも」。",
+        "en": "That's only her first reaction; later she says it may not mean much."
+      },
+      null,
+      {
+        "zh": "她正是因为晚上不能咨询才觉得意义不大，说反了。",
+        "en": "It's the lack of research help at night that bothers her — the reverse."
+      }
+    ],
+    "traps": [
+      "attitude-combo",
+      "partial-content"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-305",
+    "type": "gaiyou",
+    "scene": "テレビで、野菜を作っている農家の男の人が話しています。",
+    "lines": [
+      [
+        "M",
+        "曲がったきゅうりや小さすぎるトマトは、味は変わらないのに、形の決まりに合わないというだけで、市場には出せません。以前は、こうした野菜は畑で捨てるしかありませんでした。それがもったいなくて、五年前から、近所のレストランに直接買ってもらうようになったんです。切ってしまえば、形は関係ありませんからね。最近では、地元の小学校の給食にも使ってもらっています。値段は市場の半分ほどですが、捨てていたことを思えば十分です。お店の人も安く仕入れられて喜んでくれていますし、子どもたちが「おいしい」と言ってくれるのも励みになっています。"
+      ]
+    ],
+    "question": "農家の人は何について話していますか。",
+    "spokenOptions": true,
+    "options": [
+      "野菜の形の決まりが厳しすぎること",
+      "形の悪い野菜を生かす取り組み",
+      "小学校の給食に地元の野菜を使う理由",
+      "野菜を市場より安く売る方法"
+    ],
+    "answer": 1,
+    "tr": {
+      "zh": {
+        "scene": "电视上，一位种菜的农民在讲话。",
+        "question": "这位农民在讲什么？",
+        "lines": [
+          "弯曲的黄瓜、太小的番茄，味道明明一样，却只因为不符合形状的标准，就不能送到市场上。以前，这样的蔬菜只能扔在地里。我觉得太可惜了，所以从五年前开始，请附近的餐厅直接买。切开以后，形状就无所谓了嘛。最近，当地小学的午餐也在用。价格大概只有市场的一半，但想想以前都是扔掉的，已经足够了。店里的人能便宜进货，也很高兴，孩子们说“好吃”，也给了我很大的鼓励。"
+        ],
+        "options": [
+          "蔬菜的形状标准太严",
+          "让外形不好的蔬菜派上用场的做法",
+          "小学午餐使用本地蔬菜的原因",
+          "比市场更便宜地卖菜的方法"
+        ]
+      },
+      "en": {
+        "scene": "On TV, a vegetable farmer is speaking.",
+        "question": "What is the farmer talking about?",
+        "lines": [
+          "Bent cucumbers and tomatoes that are too small taste just the same, but because they don't meet the shape standards, they can't go to market. In the past, we had no choice but to throw them away in the field. That seemed such a waste that five years ago I started having nearby restaurants buy them directly. Once they're cut up, the shape doesn't matter, after all. Recently the local primary school has started using them in school lunches too. The price is about half the market rate, but compared with throwing them away, it's plenty. The restaurants are happy to get them cheaply, and hearing the children say \"It's delicious\" keeps me going."
+        ],
+        "options": [
+          "That the shape standards for vegetables are too strict",
+          "His way of making use of misshapen vegetables",
+          "Why the school uses local vegetables in lunches",
+          "How to sell vegetables cheaper than at market"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：农民说：「それがもったいなくて、五年前から、近所のレストランに直接買ってもらうようになったんです。」\n推理：开头讲不合标准的菜卖不出去，是问题；主体是他怎么让这些菜派上用场：卖给餐厅、用于小学午餐，以及带来的好处。\n容易错：他没有批评标准本身；价格便宜是结果，不是在讲方法；小学午餐只是其中一个去处。",
+      "en": "Evidence: The farmer says: 「それがもったいなくて、五年前から、近所のレストランに直接買ってもらうようになったんです。」\nReasoning: The opening — vegetables that miss the standards can't be sold — sets up the problem; the body is how he puts them to use: selling to restaurants, supplying school lunches, and what that brings.\nTrap: he doesn't criticise the standards themselves; the low price is a result, not a method; the school is only one outlet."
+    },
+    "wrong": [
+      {
+        "zh": "他只说明了标准的情况，没有说标准太严。",
+        "en": "He only explains the standards; he doesn't call them too strict."
+      },
+      null,
+      {
+        "zh": "小学午餐只是去处之一，没讲学校的理由。",
+        "en": "The school is one outlet; no reasons on the school's side."
+      },
+      {
+        "zh": "便宜是结果，他讲的不是低价销售的方法。",
+        "en": "The low price is a result; he isn't explaining how to undercut the market."
+      }
+    ],
+    "traps": [
+      "detail-as-topic",
+      "twisted"
+    ]
+  }
+]

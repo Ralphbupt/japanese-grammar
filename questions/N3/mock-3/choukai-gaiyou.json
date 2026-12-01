@@ -1,0 +1,245 @@
+[
+ {
+  "id": "n3-m3-ck-301",
+  "type": "gaiyou",
+  "scene": "図書館で、図書館の人が話しています。",
+  "question": "図書館の人は何について話していますか。",
+  "lines": [
+   [
+    "F",
+    "みなさん、入り口の横の棚に、紙で包んだ本が並んでいるのに気がつきましたか。これは、今月から始めた新しい貸し出しの方法です。包み紙には、本の名前は書いてありません。「雨の日に読みたい本」「泣ける話」のように、短い言葉が書いてあるだけです。どんな本かは、開けてみるまで分かりません。図書館に来る方は、いつも同じような本を選びがちです。この棚の本は、職員が、あまり借りられていない本の中から選んでいます。思ってもいなかった一冊に出会うきっかけになれば、うれしいです。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "利用者がいつも同じような本を選ぶこと",
+   "中身が見えないように本を貸すこと",
+   "職員が本を紙で包むときの工夫",
+   "雨の日に読むのにちょうどいい本"
+  ],
+  "answer": 1,
+  "tr": {
+   "zh": {
+    "scene": "在图书馆，图书馆的工作人员在讲话。",
+    "question": "图书馆的工作人员在讲什么？",
+    "lines": [
+     "大家有没有注意到，入口旁边的书架上摆着用纸包起来的书？这是这个月开始的一种新的借书方式。包装纸上不写书名，只写着短短的一句话，比如“想在雨天读的书”“催泪的故事”。是什么书，要打开才知道。来图书馆的人，总是容易挑差不多的书。这个书架上的书，是工作人员从不太有人借的书里挑出来的。如果能成为大家遇到一本意想不到的书的契机，我们会很高兴。"
+    ],
+    "options": [
+     "读者总是挑差不多的书",
+     "让人看不到里面是什么书再借出去",
+     "工作人员用纸包书时的窍门",
+     "正适合雨天读的书"
+    ]
+   },
+   "en": {
+    "scene": "At a library, a member of staff is speaking.",
+    "question": "What is the library staff member talking about?",
+    "lines": [
+     "Have you noticed the paper-wrapped books lined up on the shelf next to the entrance? This is a new way of lending we started this month. The wrapping doesn't show the title. There's just a short phrase, like \"a book for a rainy day\" or \"a story that'll make you cry\". You won't know what the book is until you open it. People who come to the library tend to pick the same kind of book every time. The staff choose the books on this shelf from ones that aren't borrowed much. We'd be happy if it led you to a book you'd never have expected."
+    ],
+    "options": [
+     "Users always picking similar books",
+     "Lending books so people can't see what's inside",
+     "How the staff wrap the books in paper",
+     "Good books to read on a rainy day"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：工作人员说：「これは、今月から始めた新しい貸し出しの方法です。包み紙には、本の名前は書いてありません」，最后说「思ってもいなかった一冊に出会うきっかけになれば、うれしいです」。\n推理：整段讲的是一种新的借书方式：把书包起来，不让人知道是什么书，目的是让人遇到平时不会选的书。「雨の日」只是包装纸上写的一个例子，「いつも同じような本」是这样做的原因。\n容易错：把原因或例子当成主题。",
+   "en": "Evidence: The staff member says: 「これは、今月から始めた新しい貸し出しの方法です。包み紙には、本の名前は書いてありません」 and ends with 「思ってもいなかった一冊に出会うきっかけになれば、うれしいです」.\nReasoning: The whole talk is about a new way of lending: wrapping books so you don't know what they are, so that people find books they'd never pick. 「雨の日」 is just one example phrase on a wrapper, and 「いつも同じような本」 is the reason for doing it.\nTrap: taking the reason or an example for the topic."
+  },
+  "wrong": [
+   {
+    "zh": "读者总选差不多的书只是开始这项活动的原因，不是这段话的主题。",
+    "en": "People picking similar books is only the reason for the scheme, not what the talk is about."
+   },
+   null,
+   {
+    "zh": "没有讲怎么包书，讲的是用包起来的书来借阅这件事。",
+    "en": "Nothing is said about how to wrap them; the talk is about lending wrapped books."
+   },
+   {
+    "zh": "「雨の日に読みたい本」只是包装纸上写的一个例子。",
+    "en": "「雨の日に読みたい本」 is only one example of what's written on a wrapper."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-302",
+  "type": "gaiyou",
+  "scene": "女の人と男の人が話しています。",
+  "question": "男の人が言いたいことは何ですか。",
+  "lines": [
+   [
+    "F",
+    "英語の勉強、また三日でやめちゃった。毎朝一時間って決めたんだけど。"
+   ],
+   [
+    "M",
+    "一時間は長いよ。ぼくも前、毎日単語を五十個覚えるって決めて、すぐやめたよ。"
+   ],
+   [
+    "F",
+    "今は続いてるの？"
+   ],
+   [
+    "M",
+    "うん。今は一日五分だけ。電車で単語を十個見るとか。できなかった日があっても、五分なら次の日すぐ始められるんだよね。"
+   ],
+   [
+    "F",
+    "五分で力がつくのかな。"
+   ],
+   [
+    "M",
+    "一日だけなら少ないけど、一年続ければけっこうな量だよ。最初から大きいことをやろうとしないで、毎日やれる分だけやるほうが、結局は進むと思うな。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "朝の時間に勉強したほうがいい",
+   "単語をたくさん覚えることが大切だ",
+   "電車の中は勉強にいい場所だ",
+   "少しずつでも毎日続けることが大切だ"
+  ],
+  "answer": 3,
+  "tr": {
+   "zh": {
+    "scene": "一个女人和一个男人在说话。",
+    "question": "男人想说的是什么？",
+    "lines": [
+     "学英语又是三天就放弃了。本来定好每天早上学一小时的。",
+     "一小时太长了。我以前也定过每天背五十个单词，很快就放弃了。",
+     "现在坚持下来了吗？",
+     "嗯。现在一天只学五分钟，在电车上看十个单词什么的。就算有一天没做，五分钟的话，第二天马上又能开始。",
+     "五分钟能有长进吗？",
+     "只看一天是少，可坚持一年就是不少的量了。别一开始就想干件大事，每天做能做到的量，我觉得最后反而进步更多。"
+    ],
+    "options": [
+     "最好在早上学习",
+     "多背单词很重要",
+     "电车上是学习的好地方",
+     "哪怕一点点，每天坚持很重要"
+    ]
+   },
+   "en": {
+    "scene": "A woman and a man are talking.",
+    "question": "What is the man's main point?",
+    "lines": [
+     "I gave up studying English after three days again. I'd decided on an hour every morning.",
+     "An hour's a lot. I used to decide to learn fifty words a day too, and gave up straight away.",
+     "Are you keeping it up now?",
+     "Yeah. Now it's just five minutes a day — looking at ten words on the train, that sort of thing. Even if I miss a day, with five minutes I can start again right away the next day.",
+     "Can you really improve in five minutes?",
+     "For one day it's not much, but over a year it's a fair amount. Rather than trying to do something big from the start, doing just what you can manage every day gets you further in the end, I think."
+    ],
+    "options": [
+     "It's better to study in the morning",
+     "Learning lots of words is important",
+     "The train is a good place to study",
+     "Keeping going every day, even a little, is important"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：男的最后说：「最初から大きいことをやろうとしないで、毎日やれる分だけやるほうが、結局は進むと思うな。」\n推理：他用自己的经历说明：背五十个单词坚持不下去，改成每天五分钟后反而坚持住了，一年下来量也不少。主旨是量少没关系，重要的是每天坚持。\n容易错：「朝」「電車」「単語」都是对话里的细节，不是他想说的重点。",
+   "en": "Evidence: The man ends with: 「最初から大きいことをやろうとしないで、毎日やれる分だけやるほうが、結局は進むと思うな。」\nReasoning: He uses his own story: fifty words a day didn't last, five minutes a day did, and over a year it adds up. His point: small amounts are fine; what matters is keeping at it daily.\nTrap: 「朝」, 「電車」 and 「単語」 are details from the conversation, not his point."
+  },
+  "wrong": [
+   {
+    "zh": "早上学习是女的定的计划，男的没有说早上好。",
+    "en": "Studying in the morning was her plan; he never says mornings are better."
+   },
+   {
+    "zh": "他以前每天背五十个单词，正是因为太多才放弃了。",
+    "en": "He gave up learning fifty words a day precisely because it was too many."
+   },
+   {
+    "zh": "在电车上看单词只是他的一个例子。",
+    "en": "Looking at words on the train is just his example."
+   },
+   null
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ },
+ {
+  "id": "n3-m3-ck-303",
+  "type": "gaiyou",
+  "scene": "テレビで、靴の店の人が話しています。",
+  "question": "店の人は何について話していますか。",
+  "lines": [
+   [
+    "M",
+    "靴を買うとき、店で履いたときはちょうどよかったのに、家に帰って一日履いたら痛くなった、ということはありませんか。実は、足の大きさは一日の中で少しずつ変わります。朝より夕方のほうが、少し大きくなるんです。ですから、靴は午後、できれば夕方に履いてみるのがおすすめです。それから、右と左で大きさが違う人も多いので、必ず両方の足で履いてみてください。座ったまま決めるのではなく、店の中を少し歩いてみると、合っているかどうかがよく分かります。"
+   ]
+  ],
+  "spokenOptions": true,
+  "options": [
+   "靴を選ぶときに気をつけること",
+   "足が夕方に大きくなる理由",
+   "靴を長く大切に使う方法",
+   "右と左の足の大きさの違い"
+  ],
+  "answer": 0,
+  "tr": {
+   "zh": {
+    "scene": "电视上，一位鞋店的店员在讲话。",
+    "question": "店员在讲什么？",
+    "lines": [
+     "买鞋的时候，在店里穿着正合适，回家穿了一天却疼了——有没有过这样的经历？其实，脚的大小在一天里会一点点变化。傍晚比早上要稍微大一些。所以，建议下午、最好是傍晚去试穿鞋子。另外，左右脚大小不一样的人也很多，所以一定要两只脚都试穿。不要坐着就决定，在店里稍微走一走，就能清楚地知道合不合脚。"
+    ],
+    "options": [
+     "选鞋时要注意的事",
+     "脚到傍晚变大的原因",
+     "长久爱惜地穿鞋的方法",
+     "左右脚大小的差别"
+    ]
+   },
+   "en": {
+    "scene": "On television, a man from a shoe shop is speaking.",
+    "question": "What is the man from the shoe shop talking about?",
+    "lines": [
+     "When you buy shoes, have you ever found that they fitted perfectly in the shop, but after wearing them all day at home they hurt? In fact, the size of your feet changes little by little during the day. They're slightly bigger in the evening than in the morning. So I recommend trying shoes on in the afternoon, ideally in the evening. Also, many people have feet of different sizes, so be sure to try both shoes. And rather than deciding while sitting down, walk around the shop a little; you'll be able to tell much better whether they fit."
+    ],
+    "options": [
+     "Things to watch out for when choosing shoes",
+     "Why feet get bigger in the evening",
+     "How to make shoes last",
+     "The difference in size between left and right feet"
+    ]
+   }
+  },
+  "why": {
+   "zh": "依据：店员说：「ですから、靴は午後、できれば夕方に履いてみるのがおすすめです」「必ず両方の足で履いてみてください」「店の中を少し歩いてみると、合っているかどうかがよく分かります」。\n推理：他连着给了三条建议：傍晚试穿、两只脚都试、走一走再决定，都是买鞋、选鞋时的注意事项。脚傍晚变大、左右脚不一样，只是这些建议的理由。\n容易错：把其中一条建议的理由当成整段的主题。",
+   "en": "Evidence: He says: 「ですから、靴は午後、できれば夕方に履いてみるのがおすすめです」, 「必ず両方の足で履いてみてください」 and 「店の中を少し歩いてみると、合っているかどうかがよく分かります」.\nReasoning: He gives three tips in a row — try shoes on in the evening, try both feet, walk before deciding — all points to watch when choosing shoes. Feet swelling in the evening and differing in size are only the reasons behind the tips.\nTrap: taking the reason behind one tip for the topic of the whole talk."
+  },
+  "wrong": [
+   null,
+   {
+    "zh": "脚傍晚变大只是“傍晚试穿”这条建议的理由，没有解释为什么会变大。",
+    "en": "Feet growing in the evening is only the reason for one tip, and he doesn't explain why it happens."
+   },
+   {
+    "zh": "讲的是买鞋时怎么试穿，没有讲怎么保养鞋。",
+    "en": "The talk is about trying shoes on when buying, not looking after them."
+   },
+   {
+    "zh": "左右脚大小不同只是“两只脚都要试”的理由，是一部分内容。",
+    "en": "Left and right feet differing is only the reason for trying both — part of the talk."
+   }
+  ],
+  "traps": [
+   "detail-as-topic",
+   "partial-content"
+  ]
+ }
+]

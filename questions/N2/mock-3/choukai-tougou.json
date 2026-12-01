@@ -1,0 +1,284 @@
+[
+  {
+    "id": "n2-m3-ck-602",
+    "type": "tougou",
+    "scene": "大学で、先生と男の学生、女の学生の三人が、ゼミ合宿の場所について話しています。",
+    "lines": [
+      [
+        "M1",
+        "今年の夏の合宿、どこにしようか。去年と同じ、海の近くの旅館でいいかな。"
+      ],
+      [
+        "F",
+        "先生、山のほうにある大学のセミナーハウスはどうですか。一泊三千円で、旅館の半分以下ですよ。食事は自分たちで作ることになりますけど。"
+      ],
+      [
+        "M2",
+        "でも、セミナーハウスって、駅からバスで一時間以上かかるじゃないですか。旅館なら駅から歩けるし、団体で申し込めば、かなり安くしてくれるらしいですよ。"
+      ],
+      [
+        "M1",
+        "旅館に問い合わせたら、二十人以上なら一泊五千円にしてくれるそうだ。それに、プロジェクターも貸してくれるって。"
+      ],
+      [
+        "F",
+        "五千円なら、まあ……。でも、去年、夜の発表会、途中で終わっちゃいましたよね。"
+      ],
+      [
+        "M2",
+        "ああ、そうだった。宴会場は九時半までしか使えないって言われて、残りの三人は発表できなかったんだ。"
+      ],
+      [
+        "F",
+        "セミナーハウスは、研修室が何時まででも使えるんです。今年は人数も増えたし、去年みたいなことになったら……。"
+      ],
+      [
+        "M1",
+        "そうだなあ。合宿は、発表をして意見を言い合うのが一番の目的だからね。移動はちょっと大変だけど、そっちにしよう。"
+      ],
+      [
+        "M2",
+        "分かりました。じゃあ、バスの時間、調べておきます。荷物も多いので、全員が一台のバスに乗れるかどうかも、問い合わせておきますね。"
+      ]
+    ],
+    "question": "合宿の場所を大学のセミナーハウスに決めた一番の理由は何ですか。",
+    "spokenOptions": true,
+    "options": [
+      "夜遅くまで発表ができるから",
+      "費用が旅館より安いから",
+      "発表に使う機材があるから",
+      "駅から近くて便利だから"
+    ],
+    "answer": 0,
+    "tr": {
+      "zh": {
+        "scene": "大学里，老师、一个男学生和一个女学生三个人在商量研讨课集训的地点。",
+        "question": "集训地点定在大学研修楼的最主要原因是什么？",
+        "lines": [
+          "今年夏天的集训定在哪儿呢？和去年一样，海边的旅馆可以吗？",
+          "老师，山那边的大学研修楼怎么样？住一晚三千日元，不到旅馆的一半。不过饭得我们自己做。",
+          "可是研修楼从车站坐巴士要一个多小时吧。旅馆从车站走着就能到，而且听说团体申请的话能便宜不少。",
+          "我问过旅馆了，二十人以上的话一晚五千日元。还说投影仪也可以借。",
+          "五千日元的话，倒也……不过，去年晚上的发表会，不是中途就结束了嘛。",
+          "啊，对。说宴会厅只能用到九点半，剩下三个人没能发表。",
+          "研修楼的研修室用到几点都可以。今年人数也多了，要是再像去年那样……",
+          "是啊。集训最主要的目的就是发表、互相交流意见。路上是辛苦点，就定那边吧。",
+          "明白了。那我去查一下巴士的时间。行李也多，我顺便问问全员能不能坐上同一班巴士。"
+        ],
+        "options": [
+          "因为可以发表到很晚",
+          "因为费用比旅馆便宜",
+          "因为有发表用的设备",
+          "因为离车站近很方便"
+        ]
+      },
+      "en": {
+        "scene": "At a university, a teacher, a male student and a female student are discussing where to hold the seminar's study camp.",
+        "question": "What is the main reason they chose the university's seminar house for the camp?",
+        "lines": [
+          "Where shall we hold this summer's camp? Is the inn by the sea like last year all right?",
+          "Professor, how about the university seminar house up in the mountains? It's 3,000 yen a night, less than half the inn. We'd have to cook our own meals, though.",
+          "But the seminar house is over an hour by bus from the station. The inn is walking distance from the station, and apparently they give a big discount for groups.",
+          "I asked the inn — for twenty or more it's 5,000 yen a night. And they'll lend us a projector.",
+          "At 5,000 yen, well... But last year the evening presentations ended halfway through, didn't they?",
+          "Oh, that's right. They said the banquet hall was only available until half past nine, and the last three people couldn't present.",
+          "At the seminar house, you can use the study rooms as late as you like. There are more of us this year, so if the same thing happened...",
+          "True. The main point of the camp is to present and give each other feedback. Getting there is a bit of a trek, but let's go with that.",
+          "All right. Then I'll look up the bus times. We'll have a lot of luggage, so I'll also ask whether everyone can fit on one bus."
+        ],
+        "options": [
+          "They can hold presentations late into the night",
+          "It costs less than the inn",
+          "It has equipment for presentations",
+          "It's close to the station"
+        ]
+      }
+    },
+    "why": {
+      "zh": "依据：女学生说：「セミナーハウスは、研修室が何時まででも使えるんです。」老师说：「合宿は、発表をして意見を言い合うのが一番の目的だからね。」\n推理：去年旅馆的宴会厅只能用到九点半，有三个人没发表成。研修楼的房间用到多晚都行，老师把发表看作集训最主要的目的，因此定了研修楼。\n容易错：研修楼确实更便宜，但团体价出来后女学生自己也说「五千円なら、まあ」，便宜不是决定性理由；投影仪是旅馆借的；研修楼离车站反而远。",
+      "en": "Evidence: The female student says: 「セミナーハウスは、研修室が何時まででも使えるんです。」 The teacher says: 「合宿は、発表をして意見を言い合うのが一番の目的だからね。」\nReasoning: Last year the inn's hall closed at 9:30 and three people couldn't present. The seminar house rooms can be used as late as needed, and the teacher sees presenting as the camp's main purpose, so they choose it.\nTrap: the seminar house is cheaper, but once the group rate comes up she herself says 「五千円なら、まあ」, so price isn't the deciding reason; the projector is the inn's offer; the seminar house is actually far from the station."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "确实更便宜，但团体价后差距变小，女学生也说「五千円なら、まあ」，不是决定性理由。",
+        "en": "It is cheaper, but after the group rate even she says 5,000 yen is acceptable; not the deciding reason."
+      },
+      {
+        "zh": "投影仪是旅馆说可以借的。",
+        "en": "It's the inn that offered a projector."
+      },
+      {
+        "zh": "研修楼从车站坐巴士要一个多小时，离车站近的是旅馆。",
+        "en": "The seminar house is over an hour by bus; it's the inn that's near the station."
+      }
+    ],
+    "traps": [
+      "half-right",
+      "other-option-attribute"
+    ]
+  },
+  {
+    "id": "n2-m3-ck-603",
+    "type": "tougou",
+    "scene": "花屋で、店の人が室内で育てる植物について説明しています。そのあと、男の人と女の人が話しています。",
+    "lines": [
+      [
+        "F1",
+        "室内で育てやすいものを四つご紹介します。一つ目はオリーブです。高さは一メートルほどで、よく日の当たる場所が好きです。夏はベランダに出していただくと元気に育ちますが、土が乾きやすいので、水はほぼ毎日必要です。二つ目はミニバラ。机に置ける小さな鉢で、春と秋にきれいな花が咲きます。ただ、日当たりのいい窓辺に置いて、水も毎日少しずつあげてください。三つ目はポトス。こちらも小さな鉢ですが、日の当たらない場所でも元気に育ちます。水は土が乾いたら、だいたい週に二回ほどです。四つ目はサンスベリア。床に置く大きめのものです。乾燥に強くて、水は月に二回ほどで大丈夫ですし、多少暗い場所でも育ちます。ただ、寒さに弱いので、冬は十度以下にならない部屋に置いてください。"
+      ],
+      [
+        "M",
+        "僕は、リビングの床に置けるのがいいな。ただ、出張で十日ぐらい家を空けることがよくあるんだよね。"
+      ],
+      [
+        "F2",
+        "じゃあ、オリーブは？ 一メートルぐらいだって。あなたの部屋、日当たりいいんでしょ。"
+      ],
+      [
+        "M",
+        "いいけど、夏に十日も水をやらなかったら、帰ったら枯れてるよ。……冬の寒さは大丈夫かな。留守のときは暖房切ってるけど。"
+      ],
+      [
+        "F2",
+        "マンションの中なら、冬でも十五度ぐらいはあるんじゃない？"
+      ],
+      [
+        "M",
+        "そうだね。去年の冬も、それより下がったことはなかった。じゃあ、月に二回でいいやつにするよ。そっちは？"
+      ],
+      [
+        "F2",
+        "私は会社の机に置きたいの。花が咲くのがかわいいなって思ったんだけど。"
+      ],
+      [
+        "M",
+        "机って、窓から遠いんじゃなかった？"
+      ],
+      [
+        "F2",
+        "そうなの。真ん中の席だから、日はほとんど当たらないのよね。それに、土日は誰も水をあげられないし。"
+      ],
+      [
+        "M",
+        "週末の二日ぐらいなら、平気なのもあったよね。"
+      ],
+      [
+        "F2",
+        "うん。花は諦めて、暗くても育つほうにする。"
+      ]
+    ],
+    "options": [
+      "オリーブ",
+      "ミニバラ",
+      "ポトス",
+      "サンスベリア"
+    ],
+    "questions": [
+      {
+        "question": "質問1：男の人は、どの植物を買いますか。",
+        "answer": 3,
+        "why": {
+          "zh": "依据：男的说：「出張で十日ぐらい家を空けることがよくあるんだよね。」又说：「じゃあ、月に二回でいいやつにするよ。」店员介绍虎尾兰：「水は月に二回ほどで大丈夫です」。\n推理：他想要放在地上的，经常十天不在家。橄榄树几乎每天要浇水，夏天会枯；虎尾兰一个月浇两次就够。它怕冷，但他家冬天也不低于十五度，符合「十度以下にならない」的条件。\n容易错：女的提议的橄榄树被他否定；要把「月に二回」和介绍里的植物对上。",
+          "en": "Evidence: The man says: 「出張で十日ぐらい家を空けることがよくあるんだよね。」 and 「じゃあ、月に二回でいいやつにするよ。」 The clerk said of the snake plant: 「水は月に二回ほどで大丈夫です」.\nReasoning: He wants a floor plant and is often away ten days. The olive needs water almost daily and would die in summer; the snake plant needs it only twice a month. It dislikes cold, but his flat stays above fifteen degrees, which meets the \"not below ten\" condition.\nTrap: he rejects the olive the woman suggests; you must match 「月に二回」 to the plant in the description."
+        },
+        "wrong": [
+          {
+            "zh": "橄榄树几乎每天要浇水，夏天十天不浇会枯。",
+            "en": "The olive needs water almost daily; ten days without it in summer would kill it."
+          },
+          {
+            "zh": "迷你玫瑰是放在桌上的小盆，他要放在地上的，而且每天要浇水。",
+            "en": "The rose is a small desk plant needing daily water; he wants a floor plant."
+          },
+          {
+            "zh": "绿萝是小盆，一周要浇两次，他十天不在家不行。",
+            "en": "The pothos is a small pot needing water twice a week — too often for ten-day absences."
+          },
+          null
+        ]
+      },
+      {
+        "question": "質問2：女の人は、どの植物を買いますか。",
+        "answer": 2,
+        "why": {
+          "zh": "依据：女的说：「花は諦めて、暗くても育つほうにする。」店员介绍绿萝：「こちらも小さな鉢ですが、日の当たらない場所でも元気に育ちます。」\n推理：她要放在公司桌上，所以是小盆；座位晒不到太阳，周末两天没人浇水。迷你玫瑰要阳光、每天浇水，只好放弃。虎尾兰虽然也耐暗，但是放在地上的大盆，放不了桌子。绿萝一周两次，周末两天也没问题。\n容易错：「暗くても育つ」的有两种，要用「机に置きたい」排除大盆的虎尾兰。",
+          "en": "Evidence: The woman says: 「花は諦めて、暗くても育つほうにする。」 The clerk said of the pothos: 「こちらも小さな鉢ですが、日の当たらない場所でも元気に育ちます。」\nReasoning: It's for her desk at work, so it must be small; her seat gets little sun and nobody waters it at weekends. The rose needs sun and daily water, so she gives it up. The snake plant also copes with dim light, but it's a large floor plant, not for a desk. The pothos needs water twice a week, so a weekend is fine.\nTrap: two plants tolerate low light; 「机に置きたい」 rules out the large snake plant."
+        },
+        "wrong": [
+          {
+            "zh": "橄榄树喜欢阳光，而且高约一米，放不了桌上。",
+            "en": "The olive needs sun and is a metre tall — not a desk plant."
+          },
+          {
+            "zh": "她喜欢开花的，但迷你玫瑰要阳光、每天浇水，她放弃了。",
+            "en": "She liked the flowers, but the rose needs sun and daily water, so she gives it up."
+          },
+          null,
+          {
+            "zh": "虎尾兰也耐暗，但是放在地上的大盆，放不了桌子。",
+            "en": "The snake plant copes with dim light, but it's a large floor plant, not for a desk."
+          }
+        ]
+      }
+    ],
+    "tr": {
+      "zh": {
+        "scene": "花店里，店员在介绍室内种植的植物。之后，一个男人和一个女人在说话。",
+        "questions": [
+          "问题1：男人买哪种植物？",
+          "问题2：女人买哪种植物？"
+        ],
+        "lines": [
+          "为您介绍四种在室内容易养的植物。第一种是橄榄树，高约一米，喜欢阳光充足的地方。夏天放到阳台上会长得很好，不过土容易干，几乎每天都要浇水。第二种是迷你玫瑰，是能放在桌上的小盆，春秋两季会开漂亮的花。不过要放在阳光好的窗边，每天也要浇一点水。第三种是绿萝，也是小盆，在晒不到太阳的地方也能长得很好。土干了再浇水，大约一周两次。第四种是虎尾兰，是放在地上的大一点的盆栽。很耐旱，一个月浇两次水左右就行，稍微暗一点的地方也能长。不过它怕冷，冬天请放在不低于十度的房间里。",
+          "我想要能放在客厅地上的。不过，我经常出差，一走就是十天左右。",
+          "那橄榄树呢？说是一米左右高。你家阳光不是很好嘛。",
+          "好是好，可夏天十天不浇水，回来就枯了。……冬天的冷不知道行不行。我不在家的时候暖气是关着的。",
+          "公寓楼里的话，冬天也有十五度左右吧？",
+          "也是。去年冬天也没低于那个温度。那我就选一个月两次就行的那种。你呢？",
+          "我想放在公司的桌子上。本来觉得会开花的挺可爱的。",
+          "你的桌子不是离窗户很远吗？",
+          "是啊。在中间的座位，几乎晒不到太阳。而且周六周日谁也没法浇水。",
+          "周末两天左右的话，也有没关系的吧。",
+          "嗯。花就算了，选暗处也能长的那种。"
+        ],
+        "options": [
+          "橄榄树",
+          "迷你玫瑰",
+          "绿萝",
+          "虎尾兰"
+        ]
+      },
+      "en": {
+        "scene": "At a florist's, a clerk is describing plants to grow indoors. Then a man and a woman talk.",
+        "questions": [
+          "Question 1: Which plant will the man buy?",
+          "Question 2: Which plant will the woman buy?"
+        ],
+        "lines": [
+          "Let me introduce four plants that are easy to grow indoors. The first is an olive tree. It's about a metre tall and likes a spot with plenty of sun. In summer it does well out on a balcony, but the soil dries out quickly, so it needs water almost every day. The second is a miniature rose. It's a small pot that fits on a desk, and it has lovely flowers in spring and autumn. But keep it on a sunny windowsill and give it a little water every day. The third is a pothos. This is also a small pot, but it grows well even where there's no sun. Water it when the soil is dry — about twice a week. The fourth is a snake plant. It's a larger one that stands on the floor. It copes well with dryness, so watering about twice a month is fine, and it grows in fairly dim places too. However, it doesn't like the cold, so in winter please keep it in a room that doesn't drop below ten degrees.",
+          "I'd like one that can stand on the living-room floor. But I'm often away on business trips for about ten days.",
+          "Then what about the olive? She said it's about a metre tall. Your place gets lots of sun, doesn't it?",
+          "Sure, but if I don't water it for ten days in summer, it'll be dead when I get back. ... I wonder about the cold in winter, though. I turn the heating off when I'm away.",
+          "Inside an apartment, isn't it around fifteen degrees even in winter?",
+          "True. Last winter it never got lower than that. Then I'll go for the one that only needs water twice a month. What about you?",
+          "I want one for my desk at work. I thought the one with flowers was cute.",
+          "Isn't your desk far from the window?",
+          "Yes. It's in the middle of the room, so it gets hardly any sun. And nobody can water it at weekends.",
+          "There was one that'd be fine for two days over a weekend, wasn't there?",
+          "Yes. I'll give up on flowers and go for one that grows in the dark."
+        ],
+        "options": [
+          "Olive tree",
+          "Miniature rose",
+          "Pothos",
+          "Snake plant"
+        ]
+      }
+    },
+    "traps": [
+      "condition-conflict",
+      "other-option-attribute"
+    ]
+  }
+]
