@@ -26,28 +26,6 @@ jpnotes.dev is a free JLPT N5 → N1 grammar reference and question bank, with e
 Free. Lessons and practice pages end with a tutor card marked PR: an italki or Preply referral link, and if you book through it the site earns a commission at no extra cost to you. On English pages the Preply card is Preply's own banner image, loaded from its affiliate platform Impact (impactradius-go.com, pxf.io), so Impact sees your IP and counts a view when it is shown. Visits are counted anonymously with Google Analytics and Cloudflare Web Analytics (no cookies). When the design changes, readers are randomly shown the old or the new version; the site's server then only adds up anonymous counts per group (shown the experiment, pages, questions answered and whether right, sets finished, with coarse details such as level, phone or desktop, country). No IP is kept, and there is no identifier that could tie these counts to a person.
 :::
 
-## 为什么做这个||Why I built it
-
-:::zh
-我从 2026 年 4 月开始系统学日语，目标 8 周内拿下 JLPT N2。准备过程中发现：
-
-- 中文圈的日语语法资料要么过于碎片化（散落在各种论坛、知乎回答），要么过于学院派
-- 教科书（《大家的日本语》《新完全マスター》等）对中文母语者来说，「中文翻译」和「中文讲解」之间有断层——很多语感差异翻译里讲不清楚
-- 没有一份完整覆盖 N5 → N2、又用**中文母语者视角**讲解的免费在线资料
-
-所以我决定**边学边记**，把整套笔记开源出来。最初是给自己复习用，后来发现可能对其他中文母语日语学习者也有用，于是托管成网站。
-:::
-
-:::en
-I started studying Japanese seriously in April 2026, aiming for JLPT N2 in 8 weeks. While preparing, I noticed:
-
-- Chinese-language Japanese grammar material online is either too fragmented (scattered across forums and Q&A sites) or too academic
-- Textbooks (*Minna no Nihongo*, *Shin Kanzen Master*) leave a gap between "Chinese translation" and "explanation tuned for Chinese speakers" — much of the nuance gets lost
-- No single resource covers N5 → N2 completely while explaining from a **Chinese-native-speaker perspective**
-
-So I decided to **take notes as I learn** and open-source everything. It started as a personal study aid; publishing it as a website was a side effect.
-:::
-
 ## 关于作者||About the author
 
 :::zh
@@ -78,11 +56,9 @@ So I decided to **take notes as I learn** and open-source everything. It started
 - **N5–N2 语法课（第 0–75 课）**：2026 年 4–6 月边学边写。每个语法点在我自己的学习中先验证 **2-3 周**（用配套的间隔复习清单），确认讲解清晰、例句到位之后再公开发布。
 - **N1 语法课（第 76–92 课）**：2026 年 10 月由 AI 编写，再由 AI 另做一轮审校。我自己还没学到 N1，这部分没有经过上面那样的亲自验证，使用时请多留个心。
 - **练习题、模拟题、听力题**：原创题，按 JLPT 的题型编写，**不是历年真题**。由 AI 辅助编写；每道题都做过「盲答」检查（先不看答案作答，答不出唯一正确答案的题会被改写），并经过自动校验。
-- **音频**：例句朗读用微软 Edge 的语音合成，听力题用 AI 语音合成，语速略慢、发音清晰，不是考试录音。读音都用语音识别转写回文字核对过。
+- **音频**：例句朗读用微软 Edge 的语音合成，听力题用 AI 语音合成，语速按真题调整，不是考试录音。读音都用语音识别转写回文字核对过。
 
-> 发现讲解、例句、题目或读音有错，请点题目下的「这题有问题？」或提 issue，我会修正。
-
-> 如果你发现某个例句直接来自上述资料而我没标注出处，请提 issue，我会立刻修正。
+> 发现讲解、例句、题目或读音有错，或者某个例句直接来自上述资料而没标出处，请在页面底部的评论框告诉我，我会修正。
 :::
 
 :::en
@@ -97,43 +73,27 @@ Different parts of the site were made and checked differently:
 - **N5–N2 grammar lessons (0–75)**: written while I studied, April–June 2026. Each grammar point is validated through **2–3 weeks** of my own study (using the built-in spaced-repetition checklist) before being published.
 - **N1 grammar lessons (76–92)**: written by AI in October 2026 and checked by a second AI review. I haven't studied N1 myself yet, so these lessons have not had that first-hand check; use them with a little more caution.
 - **Practice questions, mock tests and listening**: original questions in the JLPT formats, **not past exam papers**. Written with AI assistance; every question went through a blind check (answered without seeing the key; any question without exactly one defensible answer was rewritten) and automated validation.
-- **Audio**: example sentences are read by Microsoft Edge text-to-speech, and listening questions use AI voices, slightly slow and clearly pronounced, not exam recordings. Readings were checked by transcribing the audio back to text.
+- **Audio**: example sentences are read by Microsoft Edge text-to-speech, and listening questions use AI voices paced like the real test, not exam recordings. Readings were checked by transcribing the audio back to text.
 
-> Found a mistake in an explanation, example, question or reading? Use "Something wrong with this question?" under the question, or file an issue, and I'll fix it.
-
-> If you find an example sentence that directly comes from a referenced source without proper attribution, please file an issue — I'll fix it immediately.
+> Found a mistake in an explanation, example, question or reading, or an example taken from a source above without credit? Tell me in the comment box at the bottom of the page and I'll fix it.
 :::
 
 ## 站点开源||Open source
 
 :::zh
-整个站的源代码（build 脚本、全部 markdown 内容）都在 GitHub：
+网站的构建脚本、页面脚本和全部 markdown 内容都在 GitHub：
 
 **[https://github.com/Ralphbupt/japanese-grammar](https://github.com/Ralphbupt/japanese-grammar)**
 
-技术栈：
-
-- **marked**：Markdown → HTML
-- **kuroshiro + kuromoji**：自动给汉字加 furigana 注音
-- **sharp**：生成 OG 图片
-- **GitHub Pages + Cloudflare Registrar**：托管 + 自定义域名 jpnotes.dev
-
-页面是**静态站点**，每次推送 main 分支，GitHub Actions 自动构建并部署。服务器端只有两个 Cloudflare Worker：一个负责免费 AI 中转和读者反馈（见下方「问 AI」的隐私说明），一个负责可选的登录和进度同步（见「登录与进度同步的隐私」）；音频文件放在 Cloudflare R2。
+页面是静态站点，托管在 Cloudflare。服务器端的几个小服务（AI 中转、反馈、登录同步、笔记）也跑在 Cloudflare 上，这部分代码不公开。
 :::
 
 :::en
-The full source code (build scripts, all markdown content) is on GitHub:
+The build scripts, page scripts and all markdown content are on GitHub:
 
 **[https://github.com/Ralphbupt/japanese-grammar](https://github.com/Ralphbupt/japanese-grammar)**
 
-Tech stack:
-
-- **marked**: Markdown → HTML
-- **kuroshiro + kuromoji**: automatic furigana annotation on kanji
-- **sharp**: OG image generation
-- **GitHub Pages + Cloudflare Registrar**: hosting + custom domain (jpnotes.dev)
-
-The pages are a **static site**: every push to main triggers a GitHub Actions build and deploy. The only server-side pieces are two Cloudflare Workers: one for the free AI relay and reader feedback (see the "Ask AI" privacy notes below), one for the optional sign-in and progress sync (see "Sign-in and progress sync"); audio files are served from Cloudflare R2.
+The pages are a static site hosted on Cloudflare. The small server-side services (AI relay, feedback, sign-in sync, notes) run on Cloudflare too; their code is not public.
 :::
 
 <a id="ai-setup"></a>
@@ -163,23 +123,23 @@ The 📎 selector above the input sets what is sent with your question: by defau
 :::zh
 「问 AI」把当前课的内容连同你的问题发给一个大模型。它的设计原则是：**本站不保存你的问题和回答。**
 
-- **回答经过本站中转。** 由一个 Cloudflare Worker（ai.jpnotes.dev）把你的问题和这一课的正文交给 Anthropic 的 Claude，再把回答传回来。如果你所在地区 Claude 不支持，或当天额度用完、出错，会改由 Cloudflare Workers AI 上的模型回答，再不行就由 Groq 或 Cerebras 上的模型回答：都只转发问题和这一课的正文，不附带你的 IP，由这些服务商按各自的隐私政策处理。本站不记录问题、回答，也不开启请求日志；为了每天限次，它只保存 IP 的加盐哈希，按天计数，两天后自动删除；另外只统计每次请求来自哪个按钮（讲解、快捷提问等）和消耗了多少额度，不含内容和 IP。[中转源码](https://github.com/Ralphbupt/japanese-grammar/blob/main/worker/src/index.js)同样公开。
+- **回答经过本站中转。** 由一个 Cloudflare Worker（ai.jpnotes.dev）把你的问题和这一课的正文交给 Anthropic 的 Claude，再把回答传回来。如果你所在地区 Claude 不支持，或当天额度用完、出错，会改由 Cloudflare Workers AI 上的模型回答，再不行就由 Groq 或 Cerebras 上的模型回答：都只转发问题和这一课的正文，不附带你的 IP，由这些服务商按各自的隐私政策处理。本站不记录问题、回答，也不开启请求日志；为了每天限次，它只保存 IP 的加盐哈希，按天计数，两天后自动删除；另外只统计每次请求来自哪个按钮（讲解、快捷提问等）和消耗了多少额度，不含内容和 IP。
 - **对话只在你的浏览器里。** 每一课的对话记录、练习题的讲解记录都存在这台设备的浏览器里（localStorage），不上传，也不随账号同步；点「清空对话」即删除。
 - **浏览器层面的白名单。** 每个页面都带有 Content-Security-Policy 的 `connect-src` 规则，只允许连接本站自己的服务（AI 中转、账号同步、对比实验的匿名计数）、Google Analytics、Cloudflare Web Analytics 和 Google 登录，以及开发用的 localhost。即使页面上某段脚本被篡改，浏览器也会拒绝把数据发往白名单之外的任何地址。
 - **自行验证。** 按 F12 打开开发者工具的 Network 面板，再提一个问题：你只会看到发往 ai.jpnotes.dev 的请求。侧栏的[全部源码](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/ai-assistant.js)只有一个文件，欢迎审阅。
 
-「问 AI」免费，额度由本站承担。早期版本可以填自己的 API key 直连其他服务商；因为没有人使用，这个功能已于 2026 年 11 月移除，之前保存在浏览器里的密钥会在下次打开侧栏时自动清除。
+「问 AI」免费，额度由本站承担。
 :::
 
 :::en
 "Ask AI" sends the current lesson plus your question to a large language model. Its design rule: **this site does not store your questions or the answers.**
 
-- **Answers go through this site's relay.** A Cloudflare Worker (ai.jpnotes.dev) that passes your question and the lesson text to Anthropic's Claude and streams the answer back. If Claude isn't supported in your region, or the day's allowance is used up, or it fails, a model on Cloudflare Workers AI answers instead, then one on Groq or Cerebras: in every case only the question and the lesson text are sent, not your IP, and those providers handle the request under their own privacy policies. The relay does not log questions or answers and has request logging turned off; to enforce the daily limit it keeps only a salted hash of your IP, counted per day and deleted after two days. Beyond that it only counts which button each request came from (Explain, quick prompts, …) and how much quota it used — no text, no IP. The [relay source](https://github.com/Ralphbupt/japanese-grammar/blob/main/worker/src/index.js) is public too.
+- **Answers go through this site's relay.** A Cloudflare Worker (ai.jpnotes.dev) that passes your question and the lesson text to Anthropic's Claude and streams the answer back. If Claude isn't supported in your region, or the day's allowance is used up, or it fails, a model on Cloudflare Workers AI answers instead, then one on Groq or Cerebras: in every case only the question and the lesson text are sent, not your IP, and those providers handle the request under their own privacy policies. The relay does not log questions or answers and has request logging turned off; to enforce the daily limit it keeps only a salted hash of your IP, counted per day and deleted after two days. Beyond that it only counts which button each request came from (Explain, quick prompts, …) and how much quota it used — no text, no IP.
 - **Conversations stay in your browser.** Each lesson's chat and the log of practice explanations are kept in this device's browser (localStorage); they are not uploaded and an account does not sync them. "Clear chat" deletes them.
 - **A browser-enforced allowlist.** Every page ships a Content-Security-Policy `connect-src` rule that only permits connections to this site's own services (the AI relay, account sync, the experiments' anonymous counts), Google Analytics, Cloudflare Web Analytics and Google sign-in, plus localhost for development. Even if a script on the page were tampered with, the browser would refuse to send data anywhere else.
 - **Verify it yourself.** Open DevTools (F12) → Network and ask a question: the only requests you will see go to ai.jpnotes.dev. The panel's [entire source](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/ai-assistant.js) is one file; reviews welcome.
 
-"Ask AI" is free; this site covers the cost. Earlier versions let you add your own API key and talk to other providers directly; nobody used it, so it was removed in November 2026, and a key saved in your browser is deleted the next time you open the panel.
+"Ask AI" is free; this site covers the cost.
 :::
 
 <a id="account-privacy"></a>
@@ -187,11 +147,11 @@ The 📎 selector above the input sets what is sent with your question: by defau
 ## 登录与进度同步的隐私||Sign-in and progress sync: what is stored
 
 :::zh
-右上角的账号按钮可以用 Google 账号或邮箱验证码登录（测试中），登录后做题进度会在你的各个设备之间同步。**登录完全可选：不登录时，进度只存在这个浏览器里，本站的服务器收不到任何东西。**
+右上角的账号按钮可以用 Google 账号或邮箱验证码登录，登录后做题进度会在你的各个设备之间同步。**登录完全可选：不登录时，进度只存在这个浏览器里，本站的服务器收不到任何东西。**
 
 - **保存什么。** 你的邮箱地址；注册时所在的国家或地区（Cloudflare 根据网络给出的两个字母代码，不是 IP 地址）；用 Google 登录时，Google 给这个账号的一串编号（用来认出下次登录的是同一个人）；登录会话（只保存令牌的哈希，180 天后过期）；以及你的做题进度：每题最近几次作答、错题本、每天做了多少题、模拟考成绩和没考完的那一场、语法卡片的复习状态、练习页的几项偏好（每组题数、听力语速等）。为了能恢复到之前的状态（账号面板里的「恢复到之前的版本」），还会保留这份进度最近几次同步前的版本，以及过去 14 天每天最后一份。
 - **不保存什么。** 姓名、头像（Google 会一并发来，本站直接丢弃）；密码（Google 从不把它交给任何网站）；「问 AI」的对话；IP 地址。这个服务没有开启请求日志。
-- **存在哪里。** 本站自己的 Cloudflare 数据库（D1，亚太区），只有 api.jpnotes.dev 上的一个 Cloudflare Worker 能写入，它的[源码](https://github.com/Ralphbupt/japanese-grammar/blob/main/worker/src/account.js)公开。除此之外只有网站作者自己的统计页会读取，而且只显示数量（账号数、每天注册数、国家、同步次数），不显示邮箱，也不显示进度内容。合并两台设备进度的规则在[这个文件](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js)里。
+- **存在哪里。** 本站自己的 Cloudflare 数据库（D1，亚太区），只有 api.jpnotes.dev 上的一个 Cloudflare Worker 能写入。除此之外只有网站作者自己的统计页会读取，而且只显示数量（账号数、每天注册数、国家、同步次数），不显示邮箱，也不显示进度内容。合并两台设备进度的规则在[这个文件](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js)里。
 - **用来做什么。** 只用来同步进度。不会给你发推广邮件，不会把邮箱或进度交给任何第三方。
 - **邮箱验证码。** 选择用邮箱登录时，6 位验证码由发信服务 Resend 代发，所以它会经手你的邮箱地址和这封邮件；验证码本身只以哈希形式保存 10 分钟。为了防止被人拿来乱发邮件，还会保存一个按日期加盐的 IP 哈希，用来限制每天的发送次数，隔天清除。
 - **Google 能看到什么。** 登录按钮来自 Google 的脚本，只在登录框出现时才加载；Google 会知道你用这个账号登录过 jpnotes.dev，但看不到你的做题进度。
@@ -200,11 +160,11 @@ The 📎 selector above the input sets what is sent with your question: by defau
 :::
 
 :::en
-The account button (top right) lets you sign in with a Google account or a code sent to your email (in beta) so your progress follows you across devices. **Signing in is optional: without it, progress stays in this browser and this site's server receives nothing.**
+The account button (top right) lets you sign in with a Google account or a code sent to your email so your progress follows you across devices. **Signing in is optional: without it, progress stays in this browser and this site's server receives nothing.**
 
 - **What is stored.** Your email address; the country or region you signed up from (the two-letter code Cloudflare gives for the network, not your IP address); with Google sign-in, the id number Google assigns to the account (to recognise the same person next time); your sign-in sessions (only a hash of the token, expiring after 180 days); and your progress: the last few answers per question, the review list, how many questions you did each day, mock test results and an unfinished test, flashcard review state, and a few practice settings (set size, listening speed and the like). Earlier copies are kept as well, so you can go back ("Restore an earlier copy" in the account panel): the copies before your last few syncs, and the last one of each of the past 14 days.
 - **What is not stored.** Your name and picture (Google sends them along; they are discarded); a password (Google never gives one to any site); "Ask AI" conversations; IP addresses. Request logging is turned off for this service.
-- **Where.** In this site's own Cloudflare database (D1, Asia-Pacific), written only by one Cloudflare Worker at api.jpnotes.dev, whose [source](https://github.com/Ralphbupt/japanese-grammar/blob/main/worker/src/account.js) is public. The only other reader is the site owner's private stats page, which shows counts (accounts, sign-ups per day, countries, number of syncs), never email addresses or the contents of anyone's progress. The rules for merging two devices' progress are in [this file](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js).
+- **Where.** In this site's own Cloudflare database (D1, Asia-Pacific), written only by one Cloudflare Worker at api.jpnotes.dev. The only other reader is the site owner's private stats page, which shows counts (accounts, sign-ups per day, countries, number of syncs), never email addresses or the contents of anyone's progress. The rules for merging two devices' progress are in [this file](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js).
 - **What it is used for.** Syncing your progress, nothing else. No marketing email, and neither your address nor your progress is passed to anyone.
 - **Email codes.** If you sign in by email, the 6-digit code is sent through the mail service Resend, which therefore handles your address and that one message; the code itself is kept only as a hash, for 10 minutes. To stop the form being used to send mail at random, a hash of your IP salted with the date is kept to cap sends per day, and cleared the next day.
 - **What Google sees.** The sign-in button comes from Google's script, loaded only when the sign-in box is shown. Google learns that you signed in to jpnotes.dev with that account; it does not see your progress.
@@ -220,7 +180,7 @@ The account button (top right) lets you sign in with a Google account or a code 
 课文的每个语法点和练习题的解析下面可以记笔记。不登录也能写：笔记只存在这台设备的浏览器里，本站服务器收不到；登录后这些笔记会转到你的账号里，在各设备同步，也可以选择公开。看别人公开的笔记不用登录。课文、专题页和练习页底部有「评论 / 反馈」：默认只发给网站作者，不用登录，和反馈一样处理（见下面「反馈与贡献」）；勾选「公开」就是公开评论，需要登录，审核规则和下面的笔记一样。
 
 - **私有和公开。** 笔记默认私有，只有你自己看得到。勾选「公开」后先经过审核，通过后所有人都能看到，显示的是你的昵称和印章头像，不显示邮箱。随时可以改回私有（已经有人回复的除外）或删除。
-- **审核。** 公开的笔记和回复先过一遍规则（链接、联系方式交给网站作者看），再交给 Anthropic 的 Claude 判断：明显没问题的直接公开，明显违规的退回并说明理由，拿不准的由网站作者人工看。AI 的每个决定网站作者都会复核。只有你选了公开的内容才会发给 Claude，私有笔记不会；Anthropic 按它的 API 条款处理这些内容，不拿来训练模型。
+- **审核。** 公开的笔记和回复先过一遍规则（链接、联系方式交给网站作者看），再交给 Anthropic 的 Claude 判断：明显没问题的直接公开，明显违规的退回并说明理由，拿不准的由网站作者人工看。AI 退回的，网站作者会再复核一遍。只有你选了公开的内容才会发给 Claude，私有笔记不会；Anthropic 按它的 API 条款处理这些内容，不拿来训练模型。
 - **保存什么。** 笔记内容、写在哪个语法点或哪道题下面、在哪个页面写的、时间；昵称、印章上的字和颜色；你点过「有用」的笔记。都存在上面说的同一个 Cloudflare 数据库里，和账号放在一起。
 - **网站作者能看到什么。** 后台只显示等待审核、被举报和 AI 审核过的公开笔记，以及笔记总数；私有笔记不会出现在后台。
 - **举报。** 不用登录就能举报。为了防止刷举报，会保存一个按日期加盐的 IP 哈希，30 天后清除。举报只会让网站作者看一眼，不会自动隐藏笔记。
@@ -231,7 +191,7 @@ The account button (top right) lets you sign in with a Google account or a code 
 You can keep notes under every grammar point of the lessons and under the explanation of every practice question. Without an account they stay in this browser and this site's server never receives them; sign in and they move to your account, sync across your devices, and can be shared. Reading other people's public notes needs no account. Lessons, guide pages and practice pages end with "Comments & feedback": by default what you write goes only to the site owner, with no sign-in, handled like feedback (see "Feedback and contributions" below); tick "Public" to post a public comment, which needs a sign-in and is reviewed like the notes below.
 
 - **Private or public.** A note is private by default: only you see it. Tick "Public" and it is reviewed first; once approved everyone sees it, under your nickname and seal avatar, never your email. You can make it private again (unless someone has replied) or delete it at any time.
-- **Review.** Public notes and replies first go through a few rules (links and contact details go to the site owner), then to Anthropic's Claude: clearly fine notes go public at once, clear violations come back to you with a reason, and anything uncertain waits for the site owner. The owner also re-checks every decision the AI makes. Only what you chose to make public is sent to Claude, never private notes; Anthropic handles it under its API terms and does not train models on it.
+- **Review.** Public notes and replies first go through a few rules (links and contact details go to the site owner), then to Anthropic's Claude: clearly fine notes go public at once, clear violations come back to you with a reason, and anything uncertain waits for the site owner. The owner re-checks every note the AI turns down. Only what you chose to make public is sent to Claude, never private notes; Anthropic handles it under its API terms and does not train models on it.
 - **What is stored.** The note, where it belongs (grammar point or question), the page it was written on and when; your nickname and the character and colour of your seal; the notes you marked "Helpful". All of it is in the same Cloudflare database as your account.
 - **What the site owner sees.** The admin page lists public notes that are waiting, reported or decided by the AI, and total counts. Private notes never appear there.
 - **Reports.** Anyone can report a note without signing in. To stop mass reports, a hash of the IP salted with the date is kept and dropped after 30 days. A report only asks the owner to look; it never hides the note by itself.
@@ -281,11 +241,11 @@ The jpnotes browser extension (Chrome) looks up Japanese words on web pages, mar
 :::zh
 发现错别字？例句别扭？讲解不清楚？
 
-- **GitHub Issues**：[提交 issue](https://github.com/Ralphbupt/japanese-grammar/issues)（推荐，公开追踪）
-- **GitHub PR**：直接提交修复，特别欢迎补充例句和易错点对比
-- **邮箱**：[hello@jpnotes.dev](mailto:hello@jpnotes.dev)
 - **页面里直接写**：课文、练习题、模拟题、语法卡片页底部的「💬 评论 / 反馈」（不勾「公开」时），以及每道题解析下的「这题有问题？」。匿名，不用登录。发送的只有：你写的文字、当前页面地址、界面语言；如果是针对某道题，还有题号、你选的选项和你勾的原因。为了防止刷屏，会存一个按日期加盐的 IP 哈希（每天换盐，无法还原 IP，也无法跨天关联），用来限制每人每天最多 20 条。数据存在本站自己的 Cloudflare D1 数据库里，只用来改进题目和网站。
 - **回复怎么回到你这里**：第一次发反馈时，浏览器会生成一个随机编号（存在本机 localStorage），跟反馈一起发出。它不含任何个人信息，只用来把回复送回这个浏览器：之后打开本站时会拿这个编号问一下有没有回复，有就显示出来。登录了的话，编号会跟进度一起同步，换设备也能看到回复。想收到邮件可以留邮箱（选填）：只用来发这一封回复，发完就删除；90 天内没回复也会删除。
+- **讨论区**：想公开问、让其他读者也能看到，可以在[讨论区](/zh/discuss/)发帖
+- **邮箱**：[hello@jpnotes.dev](mailto:hello@jpnotes.dev)
+- **GitHub**：也可以在 [GitHub](https://github.com/Ralphbupt/japanese-grammar) 提 issue 或 PR
 
 我会回复每一个反馈。
 :::
@@ -293,11 +253,11 @@ The jpnotes browser extension (Chrome) looks up Japanese words on web pages, mar
 :::en
 Found a typo? Awkward example? Unclear explanation?
 
-- **GitHub Issues**: [open an issue](https://github.com/Ralphbupt/japanese-grammar/issues) — recommended, publicly tracked
-- **GitHub PR**: submit a fix directly; additions to examples and comparison notes especially welcome
-- **Email**: [hello@jpnotes.dev](mailto:hello@jpnotes.dev)
 - **Right on the page**: "💬 Comments & feedback" at the bottom of the lessons, practice, mock test and flashcard pages (with "Public" left unticked), and "Something wrong with this question?" under each explanation. Anonymous, no sign-in. What's sent: the text you write, the page address and the interface language; for a question, also its id, the option you picked and the reason you ticked. To stop flooding, a daily-salted hash of your IP is stored (the salt changes every day, so it can't be turned back into an IP or linked across days) and used to cap each reader at 20 notes a day. It's kept in this site's own Cloudflare D1 database and used only to fix questions and improve the site.
 - **How a reply reaches you**: the first time you send a note, your browser makes a random id (kept in its localStorage) and sends it along. It carries nothing about you; it only lets the reply find its way back to this browser: when you open the site later, it asks whether that id has a reply and shows it if so. If you're signed in, the id syncs with your progress, so replies show on your other devices too. To get an email as well, leave an address (optional): it's used only to send that one reply and deleted right after, or after 90 days if there's no reply.
+- **Discussion board**: to ask in public where other readers can see it, post on the [board](/discuss/)
+- **Email**: [hello@jpnotes.dev](mailto:hello@jpnotes.dev)
+- **GitHub**: issues and PRs on [GitHub](https://github.com/Ralphbupt/japanese-grammar) work too
 
 I respond to every piece of feedback.
 :::
@@ -309,7 +269,7 @@ I respond to every piece of feedback.
 
 - ✅ 自由分享、引用、改编，用于自学和课堂教学
 - ✅ 标注来源即可（链接到 jpnotes.dev）
-- ❌ 不得用于商业用途：不要把笔记、题目、音频或卡组拿去售卖，或放进收费课程、付费资料。确有需要请先通过 GitHub 联系
+- ❌ 不得用于商业用途：不要把笔记、题目、音频或卡组拿去售卖，或放进收费课程、付费资料。确有需要请先发邮件联系
 - ❌ 不要做**全站镜像**——会稀释 Google 索引，对原站和镜像都没好处。引用任意片段、章节都欢迎
 
 网站代码（构建脚本、页面脚本）采用 MIT 许可。
@@ -320,7 +280,7 @@ Content is licensed under **[CC BY-NC 4.0](https://creativecommons.org/licenses/
 
 - ✅ Free to share, quote, adapt, and use for self-study and classroom teaching
 - ✅ Just attribute the source (link to jpnotes.dev)
-- ❌ No commercial use: don't sell the notes, questions, audio or decks, or put them in paid courses or materials. If you need that, ask first on GitHub
+- ❌ No commercial use: don't sell the notes, questions, audio or decks, or put them in paid courses or materials. If you need that, email me first
 - ❌ Please don't mirror the entire site — full mirrors dilute Google's index and hurt both the original and the mirror. Quote any snippet or chapter freely
 
 The site's code (build and page scripts) is MIT-licensed.
