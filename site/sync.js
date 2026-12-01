@@ -312,7 +312,7 @@
     return o;
   }
   var remote = null;                            // { version, data } as last seen on the server
-  var busy = false, again = false, timer = null, status = { kind: 'idle' };
+  var busy = false, again = false, againPull = false, running = Promise.resolve(), timer = null, status = { kind: 'idle' };
   function setStatus(kind, msg) {
     status = { kind: kind, msg: msg, at: Date.now() };
     document.documentElement.classList.toggle('acct-warn', kind === 'error' && !!acct().token);   // the only mark on the account button
@@ -324,8 +324,11 @@
   // device wrote in between: merge with what it wrote and try again.
   function sync(pull) {
     if (!acct().token) return Promise.resolve();
-    if (busy) { again = true; return Promise.resolve(); }
-    busy = true; again = false;
+    // A round already running: this one runs after it, and the caller waits for
+    // both (fresh() used to get an already-resolved promise here and pick a set
+    // from the old state while the pull it was waiting for was still on its way).
+    if (busy) { again = true; againPull = againPull || !!pull; return running; }
+    busy = true; again = false; againPull = false;
     setStatus('busy');
     var tries = 0, st = state(), moved = false;      // moved: something actually came down or went up
     function step() {
@@ -339,7 +342,11 @@
       }
       var cur = withLesson(st.get());
       if (remote.data && same(cur, remote.data)) return;
-      var send = strip(cur); send.at = cur.at || Date.now();
+      // A copy, taken now: strip() is shallow, so `send` shared quiz.js's answers, and an
+      // answer recorded while the PUT was on its way ended up in `remote` below as if
+      // the server had it — never sent until something else changed (2026-12-01: the
+      // last answers before switching to another browser stayed behind).
+      var send = clone(strip(cur)); send.at = cur.at || Date.now();
       // The server takes only { v: 1, answers: {…} } on an integer version (400 "Not a
       // progress file" otherwise, GA 11-20…26: one reader 13 times in a row, never
       // syncing again). Mend the shape here; an unknown version means fetch it first.
@@ -351,11 +358,11 @@
       }
       return api('PUT', '/sync', { version: remote.version, data: send }).then(function (r) {
         if (r.status === 409) { remote = r.data; if (++tries > 4) throw new Error(t('同步冲突，请稍后再试', 'Sync conflict — try again later')); return step(); }
-        remote = { version: r.data.version, data: clone(send) }; moved = true;
+        remote = { version: r.data.version, data: send }; moved = true;
       });
     }
     var first = pull || !remote ? api('GET', '/sync').then(function (r) { remote = r.data; }) : Promise.resolve();
-    return first.then(step).then(function () {
+    return running = first.then(step).then(function () {
       // `at`: last check; `moved`: last time progress was transferred, which is what the panel shows.
       var a = acct(); if (a.token) { a.version = remote.version; a.at = Date.now(); if (moved || !a.moved) a.moved = Date.now(); setAcct(a); }
       setStatus('ok');
@@ -366,10 +373,12 @@
       // No HTTP status = the request never got an answer (offline, the page went
       // away): its own event, so account_sync_error is the server saying no or a bug.
       track(e.status ? 'account_sync_error' : 'account_sync_net', { status: e.status || 0, why: String(e.detail || (e && e.message) || e).slice(0, 80), op: e.op || '' });
-    }).then(function () { busy = false; if (again) return sync(); });
+    }).then(function () { busy = false; if (again) return sync(againPull); });
   }
-  var lastPull = 0;
-  function pull() { lastPull = Date.now(); return sync(true); }
+  // lastPull: when the last pull started (spaces out pulls); pulledAt: when one
+  // last brought the server's copy here (what fresh() needs to know).
+  var lastPull = 0, pulledAt = 0;
+  function pull() { lastPull = Date.now(); return sync(true).then(function () { if (status.kind === 'ok') pulledAt = Date.now(); }); }
 
   root.jpSync = {
     // quiz.js saved something: send it a few seconds later (an answer every few seconds is one request).
@@ -379,8 +388,12 @@
     // than `age` ms, waiting at most `wait` ms (2026-11-30: a reader with two
     // browsers side by side got questions already answered in the other one —
     // neither window is ever hidden, so nothing pulled after page load).
+    // 2026-12-01, same reader: still happening. The pull started by window focus
+    // (or page load) set lastPull at once, so a set picked while it was still on
+    // its way skipped waiting; and 1.5 s is short for readers in mainland China.
+    // Now: wait unless a pull *finished* within `age`, and join a round in flight.
     fresh: function (age, wait) {
-      if (!acct().token || !root.jpQuizState || Date.now() - lastPull < age) return Promise.resolve();
+      if (!acct().token || !root.jpQuizState || (!busy && Date.now() - pulledAt < age)) return Promise.resolve();
       return Promise.race([pull().catch(function () {}), new Promise(function (r) { setTimeout(r, wait); })]);
     }
   };
@@ -394,6 +407,10 @@
     else back();
   });
   root.addEventListener('focus', back);
+  // Leaving this window for another one (two browsers side by side: neither is
+  // ever hidden): send what was just answered now, not 4 s later, so the other
+  // window's pull on focus already finds it.
+  root.addEventListener('blur', function () { if (timer && acct().token) { clearTimeout(timer); timer = null; sync(); } });
 
   // ─── Managing progress: replace it (clear, restore, import), export it ───
   // Replacing can't go through merge(), which would bring everything back: the

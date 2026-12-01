@@ -809,6 +809,7 @@
     var d = due().length, r = inReview().length;
     var h = '';
     // A set belongs to the page it was started on (ids can be on two levels' pages).
+    trimSession();
     var resumable = S.session && (S.session.level || LEVEL) === LEVEL && S.session.ids.every(function (id) { return Q[id]; }) && S.session.i < S.session.ids.length;
     // Overall progress: questions seen at least once, and recent accuracy (same window as the per-type bars).
     var LV = ALL.filter(onLevel), done = LV.filter(function (q) { return seen(q.id); }).length, all = accuracy(function () { return true; });
@@ -1066,7 +1067,7 @@
   function start(kind, list, label) {
     if (!list.length) return;
     list = orderHook(kind, list);
-    S.session = { kind: kind, label: label || '', level: LEVEL, ids: list.map(function (q) { return q.id; }), i: 0, res: [] };
+    S.session = { kind: kind, label: label || '', level: LEVEL, ids: list.map(function (q) { return q.id; }), i: 0, res: [], t: now() };
     save();
     track('quiz_start', { kind: kind, size: list.length, level: LEVEL });
     ask();
@@ -1771,8 +1772,10 @@
   // Signed in: the latest progress from the account first (at most 1.5 s), so a set
   // picked here skips what was answered in another browser or device meanwhile.
   function startKind(kind, k) {
-    if (window.jpSync && window.jpSync.fresh) window.jpSync.fresh(30000, 1500).then(function () { startKind0(kind, k); });
-    else startKind0(kind, k);
+    if (!(window.jpSync && window.jpSync.fresh)) return startKind0(kind, k);
+    // Up to 4 s (mainland China: 1.5 s often wasn't enough); the home screen dims meanwhile.
+    var slow = setTimeout(function () { app.setAttribute('aria-busy', 'true'); }, 250);
+    window.jpSync.fresh(30000, 4000).then(function () { clearTimeout(slow); app.removeAttribute('aria-busy'); startKind0(kind, k); });
   }
   function startKind0(kind, k) {
     var n = setSize();
@@ -2558,7 +2561,21 @@
   // A saved set taken up again (继续 on the practice home): how far in and how
   // long the reader was away, and the set remembers it for quiz_finish, so a
   // quiz_quit that came back later can be told from one that didn't.
+  // A saved set is this browser's own (session is never synced): the questions
+  // it still holds may have been answered in another browser or device since it
+  // was picked (feedback 2026-11-30 / 12-01: "做对的题在另一个浏览器又推送").
+  // Those leave it; a set left with nothing to do is dropped.
+  function trimSession() {
+    var s = S.session; if (!s || !s.ids || !s.t || (s.level || LEVEL) !== LEVEL) return;
+    var rest = s.ids.slice(s.i), keep = rest.filter(function (id) { return !(lastT(id) > s.t); });
+    if (keep.length === rest.length) return;
+    track('quiz_trim', { kind: s.kind, level: LEVEL, gone: rest.length - keep.length, left: keep.length });
+    if (!keep.length && !s.i) S.session = null;
+    else s.ids = s.ids.slice(0, s.i).concat(keep);
+    save();
+  }
   function resumed() {
+    trimSession();
     var s = S.session; if (!s || !s.ids) return;
     var last = 0; (s.res || []).forEach(function (r) { last = Math.max(last, lastT(r.id || r)); });
     var h = last ? (Date.now() / 1000 - last) / 3600 : -1;   // answer t is in seconds
@@ -2936,7 +2953,7 @@
     var sub = curs && el.closest('.q-sub');
     if (sub && curs[sub.getAttribute('data-q')]) cur = curs[sub.getAttribute('data-q')];
     if (act === 'daily' || act === 'type' || act === 'lesson' || act === 'review' || act === 'pre' || act === 'ck') startKind(act, el.getAttribute('data-k'));
-    else if (act === 'resume') { resumed(); ask(); }
+    else if (act === 'resume') { resumed(); if (S.session) ask(); else home(); }
     else if (act === 'no-audio') noAudio();
     else if (act === 'review-list') reviewList();
     else if (act === 'rl-group') { rlGroup = el.getAttribute('data-k') || ''; reviewList(); }

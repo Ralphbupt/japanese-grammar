@@ -642,3 +642,6 @@ body.quiz-busy .quiz-about { display: none; }
 .q-sp-type { margin: 0 0 .3rem; font-size: .85rem; }
 .q-sp-opts .q-opt { min-height: 48px; }
 
+
+/* sync.js fresh(): the set waits for the latest progress (up to 4 s) */
+#quiz-app[aria-busy="true"] { opacity: .55; pointer-events: none; cursor: progress; transition: opacity .2s; }
