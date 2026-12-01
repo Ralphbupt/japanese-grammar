@@ -53,7 +53,7 @@ So I decided to **take notes as I learn** and open-source everything. It started
 :::zh
 - GitHub：[Ralphbupt](https://github.com/Ralphbupt)
 - 邮箱：[hello@jpnotes.dev](mailto:hello@jpnotes.dev)（更多联系方式见[联系我们](/contact/)）
-- 这是**个人项目**，无团队、无商业目的
+- 这是**个人项目**，没有团队。网站靠页面上标着 PR 的找老师推广卡片得到一点收入，用来支付服务器、语音合成等费用
 - 目前 JLPT 级别：学习中（按本站节奏从 N5 推进到 N2）
 - 反馈渠道首选 [GitHub Issues](https://github.com/Ralphbupt/japanese-grammar/issues)（公开追踪、其他读者也能看到），邮箱用于一对一的隐私沟通
 :::
@@ -61,7 +61,7 @@ So I decided to **take notes as I learn** and open-source everything. It started
 :::en
 - GitHub: [Ralphbupt](https://github.com/Ralphbupt)
 - Email: [hello@jpnotes.dev](mailto:hello@jpnotes.dev) (more ways to reach me on the [contact page](/contact/))
-- This is a **personal project** — no team, no commercial intent
+- This is a **personal project** with no team. The site earns a little from the tutor cards marked PR, which helps pay for hosting and text-to-speech
 - Current JLPT level: studying (progressing N5 → N2 along with this site)
 - Preferred channel: [GitHub Issues](https://github.com/Ralphbupt/japanese-grammar/issues) for public tracking; email for private discussion
 :::

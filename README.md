@@ -27,7 +27,7 @@ Every grammar point covers how it attaches, what it means, example sentences wit
 - **Notes**: keep your own notes under any grammar point or practice question, and share the ones you like. Shared notes are reviewed before others see them, and others can reply, so a question's notes turn into its Q&A.
 - **Ask AI**: a side panel on every lesson and after every practice question, free and with no setup (a relay on Cloudflare Workers).
 - **[Anki decks](https://jpnotes.dev/anki/)**: `.apkg` and TSV per level, with audio and cloze cards.
-- **No ads, account optional.** Without an account your progress stays in your browser; sign in with Google or an email code to sync it across devices and to write notes. A service worker keeps pages and audio you've opened available offline.
+- **Free, account optional.** Lessons and practice pages end with a tutor card marked PR (an affiliate link). Without an account your progress stays in your browser; sign in with Google or an email code to sync it across devices and to write notes. A service worker keeps pages and audio you've opened available offline.
 
 ## Getting started
 
