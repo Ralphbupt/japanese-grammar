@@ -649,7 +649,10 @@
     if (/mock-test\/$|^\/(zh\/)?(bridge|cram|past)\//.test(path)) return;
     if (document.body.classList.contains('quiz-busy')) return;
     var seen = []; try { seen = JSON.parse(localStorage.getItem('jp_notice')) || []; } catch (e) {}
-    if (seen.indexOf(ID) >= 0) return;
+    // 'mock3' sat at the bottom left, under the desktop sidebar (12-02 afternoon):
+    // desktop readers who got that one see it once more, now at the bottom right.
+    var wide = window.matchMedia && window.matchMedia('(min-width: 769px)').matches;
+    if (seen.indexOf(ID) >= 0 && (!wide || seen.indexOf(ID + 'r') >= 0)) return;
     var st = null; try { st = JSON.parse(localStorage.getItem('jp_quiz_v1')); } catch (e) {}
     var lv = (path.match(/\/(n[1-5])-/) || [])[1];
     var ls = path.match(/\/lesson(\d+)\//);
@@ -659,12 +662,12 @@
       for (var id in st.answers) { var a = st.answers[id], t = a.length ? a[a.length - 1].t : 0; if (t > best && /^n[1-5]-/.test(id)) { best = t; lv = id.slice(0, 2); } }
     }
     var m = lv && st && st.mock && st.mock[lv + '-mock-3'];
-    var mark = function () { seen.push(ID); try { localStorage.setItem('jp_notice', JSON.stringify(seen)); } catch (e) {} };
+    var mark = function () { seen.push(ID, ID + 'r'); try { localStorage.setItem('jp_notice', JSON.stringify(seen)); } catch (e) {} };
     if (m && (m.current || (m.attempts || []).length)) { mark(); return; }
     var en = isEnUi(), L = lv ? lv.toUpperCase() : '';
     var href = (en ? '/' : '/zh/') + (lv ? lv + '-' : '') + 'mock-test/?utm_source=notice';
     var css = document.createElement('style');
-    css.textContent = '.jp-notice{position:fixed;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:59;width:min(380px,calc(100vw - 32px));box-sizing:border-box;padding:.9rem 2.4rem .95rem 1.05rem;border:1px solid var(--border);border-radius:var(--radius,8px);background:var(--surface-2,var(--bg));color:var(--text);box-shadow:0 8px 28px rgba(0,0,0,.22);font-size:.92rem;line-height:1.55}' +
+    css.textContent = '.jp-notice{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:59;width:min(380px,calc(100vw - 32px));box-sizing:border-box;padding:.9rem 2.4rem .95rem 1.05rem;border:1px solid var(--border);border-radius:var(--radius,8px);background:var(--surface-2,var(--bg));color:var(--text);box-shadow:0 8px 28px rgba(0,0,0,.22);font-size:.92rem;line-height:1.55}' +
       '.jp-notice b{display:block;font-size:1rem;margin-bottom:.2rem}.jp-notice p{margin:0 0 .65rem;color:var(--text-muted)}' +
       '.jp-notice a.jp-notice-go{display:inline-block;padding:.4rem .9rem;border-radius:6px;background:var(--ui);color:var(--ui-on);text-decoration:none;font-weight:600}' +
       '.jp-notice button{position:absolute;top:.35rem;right:.4rem;border:0;background:none;color:var(--text-muted);font-size:1.3rem;line-height:1;padding:.3rem .45rem;cursor:pointer}';
