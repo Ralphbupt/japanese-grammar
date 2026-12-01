@@ -110,6 +110,7 @@
       try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
       if (D) ALL = D.questions.filter(function (q) { return S.reported.indexOf(q.id) < 0; });
       if (AT_HOME) { if (MOCK) mockList(); else if (CARDS) { if (C.length) cardsHome(); } else if (D) home(); }
+      else if (D && !MOCK && !CARDS) trimSession(true);
     }
   };
 
@@ -2565,13 +2566,21 @@
   // it still holds may have been answered in another browser or device since it
   // was picked (feedback 2026-11-30 / 12-01: "做对的题在另一个浏览器又推送").
   // Those leave it; a set left with nothing to do is dropped.
-  function trimSession() {
-    var s = S.session; if (!s || !s.ids || !s.t || (s.level || LEVEL) !== LEVEL) return;
-    var rest = s.ids.slice(s.i), keep = rest.filter(function (id) { return !(lastT(id) > s.t); });
+  // live: the set is on screen (progress arrived mid-set, e.g. the pull before it
+  // took longer than its 4 s): the question or passage on screen stays.
+  function trimSession(live) {
+    // The daily challenge is the same five for everyone: left whole.
+    var s = S.session; if (!s || !s.ids || !s.t || s.kind === 'chal' || (s.level || LEVEL) !== LEVEL) return;
+    var from = s.i;
+    if (live && from < s.ids.length) {
+      var q0 = Q[s.ids[from]]; from++;
+      while (q0 && q0.passage && from < s.ids.length && Q[s.ids[from]] && Q[s.ids[from]].passage === q0.passage) from++;
+    }
+    var rest = s.ids.slice(from), keep = rest.filter(function (id) { return !(lastT(id) > s.t); });
     if (keep.length === rest.length) return;
-    track('quiz_trim', { kind: s.kind, level: LEVEL, gone: rest.length - keep.length, left: keep.length });
-    if (!keep.length && !s.i) S.session = null;
-    else s.ids = s.ids.slice(0, s.i).concat(keep);
+    track('quiz_trim', { kind: s.kind, level: LEVEL, gone: rest.length - keep.length, left: keep.length, live: live ? 1 : 0 });
+    if (!keep.length && !from) S.session = null;
+    else s.ids = s.ids.slice(0, from).concat(keep);
     save();
   }
   function resumed() {
