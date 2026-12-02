@@ -5446,6 +5446,9 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
     // A language whose track isn't made yet (tools/vocab-audio.py --lang=…) gets no page and no link.
     const vlLangs = hasVl ? Object.keys(JSON.parse(fs.readFileSync(vlFile, "utf-8")).tracks) : [];
     // The pages link to each other (when the other one exists).
+    // Practice-type pages leave out grammar audio and the vocabulary list here: the app's own row links
+    // them right under the main button (2026-12-03, no entry twice on one page).
+    const practiceLike = (here) => [practiceId, listeningId, `${lv}-reading`, `${lv}-vocabulary`].includes(here);
     const navLinks = (here, en) => [
       here !== practiceId && `<a href="${SITE_PATH}${practiceId}/">✍ ${en ? "Practice by question type" : "按题型练习"}</a>`,
       here !== listeningId && hasCk && `<a href="${SITE_PATH}${listeningId}/">🎧 ${en ? `${level} listening practice` : `${level} 听力练习`}</a>`,
@@ -5454,8 +5457,8 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
         : `<a href="${SITE_PATH}${lv}-vocabulary/">🔤 ${en ? `${level} vocabulary practice` : `${level} 词汇练习`}</a>`)),
       here !== mockId && mocks.length && `<a href="${SITE_PATH}${mockId}/">⏱ ${en ? `Timed ${level} mock test` : `${level} 模拟题（计时）`}</a>`,
       here !== cardsId && `<a href="${SITE_PATH}${cardsId}/">🗂 ${en ? "Grammar flashcards" : "语法卡片（在线背）"}</a>`,
-      here !== gaId && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
-      here !== vlId && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
+      here !== gaId && !practiceLike(here) && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
+      here !== vlId && !practiceLike(here) && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
       here !== kjId && hasKj && `<a href="${SITE_PATH}${kjId}/">漢 ${en ? `${level} kanji list` : `${level} 汉字表`}</a>`,
     ].filter(Boolean).join(" ");
     // 生词本 dictionary (build-words.js) in its own file, fetched on the first

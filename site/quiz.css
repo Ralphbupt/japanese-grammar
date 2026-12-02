@@ -525,14 +525,14 @@ body.quiz-busy .quiz-about { display: none; }
 .q-wrong li b { font-weight: 600; }
 
 /* After a set with listening: one quiet line pointing at the podcast */
-.q-rush { margin: 1rem 0 0; padding: .7rem .9rem; border: 1px solid var(--border); border-left: 3px solid var(--ui, var(--link)); border-radius: var(--radius, 8px); background: var(--surface-2, transparent); }
+.q-rush { margin: 1rem 0 1.1rem; padding: .7rem .9rem; border: 1px solid var(--border); border-left: 3px solid var(--ui, var(--link)); border-radius: var(--radius, 8px); background: var(--surface-2, transparent); }
 .q-rush b { display: block; font-size: 1.02rem; }
 .q-rush-sub { display: block; color: var(--text-muted); font-size: .9rem; margin: .2rem 0 .5rem; }
 .q-rush-b { display: flex; gap: .5rem; flex-wrap: wrap; }
 .q-rush-b .q-btn { padding: .4em .95em; text-decoration: none; }
 @media (max-width: 600px) { .q-rush { padding: .55rem .75rem; } .q-rush-sub { display: none; } .q-rush b { font-size: .95rem; margin-bottom: .4rem; } .q-rush-b .q-btn { padding: .3em .75em; font-size: .9rem; } }
 .q-ck-tip { margin: 0 0 .5rem; font-size: .92rem; color: var(--text-muted); }
-.q-wdue { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; margin: .8rem 0 0; padding: .6rem .85rem; border: 1px solid var(--border); border-radius: var(--radius, 8px); background: var(--surface-2, transparent); font-size: .95rem; }
+.q-wdue { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; margin: .8rem 0 1rem; padding: .6rem .85rem; border: 1px solid var(--border); border-radius: var(--radius, 8px); background: var(--surface-2, transparent); font-size: .95rem; }
 .q-wdue .q-btn { padding: .35em .9em; }
 .q-podcast { margin: .9rem .2rem 0; font-size: .92rem; color: var(--text-muted); }
 .q-podcast a { color: var(--link); }
@@ -645,3 +645,13 @@ body.quiz-busy .quiz-about { display: none; }
 
 /* sync.js fresh(): the set waits for the latest progress (up to 4 s) */
 #quiz-app[aria-busy="true"] { opacity: .55; pointer-events: none; cursor: progress; transition: opacity .2s; }
+
+/* Plain links in the app take the site's link colour (2026-12-03: the review line's 全部级别 showed
+   the browser's visited purple). :where keeps it weaker than .q-btn, .q-aud a, .q-gm a … */
+:where(#quiz-app) a { color: var(--link); }
+/* ⚙ 设置 next to 开始新的 / 放弃上一组 on phones too (2026-12-03: the site's details box style made it a
+   big button on a line of its own). The text wraps beside it; the settings stay a small link at the right. */
+#quiz-app .q-today-line { flex-wrap: nowrap; align-items: flex-start; }
+#quiz-app .q-today-info { flex: 1 1 auto; min-width: 0; }
+#quiz-app details.q-set { flex: none; margin: 0 0 0 auto; padding: 0; border: 0; background: none; box-shadow: none; }
+#quiz-app details.q-set > summary { padding: .1rem 0 .1rem .4rem; margin: 0; border: 0; background: none; font-weight: 400; font-size: .85rem; white-space: nowrap; }

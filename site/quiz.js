@@ -797,11 +797,10 @@
     var d = Math.round((Date.parse(EXAM_DAY + 'T00:00:00+09:00') - Date.parse(today() + 'T00:00:00+09:00')) / 86400e3);
     if (d < 0) return '';
     var base = EN ? '/' : '/zh/', b = [];
-    if (inReview().length) b.push('<button class="q-btn" data-act="review" data-rush="review">' + t('错题复习', 'Review your misses') + '</button>');
     b.push('<a class="q-btn" href="' + base + lv + '-mock-test/" data-rush="mock">' + t('限时模考', 'Timed mock test') + '</a>');
     if (ALL.some(isCk)) b.push('<a class="q-btn" href="' + base + lv + '-listening/" data-rush="listen">' + t('听力专练', 'Listening practice') + '</a>');
     var head = d === 0 ? t('今天就是 JLPT，加油！', 'JLPT is today — good luck!') : t('距离 12 月 6 日 JLPT 还有 ' + d + ' 天', d + (d === 1 ? ' day' : ' days') + ' to the JLPT on December 6');
-    return '<div class="q-rush"><b>' + head + '</b>' + (d > 0 ? '<span class="q-rush-sub">' + t('最后几天，把错题过一遍，再做一次限时模考、练练听力：', 'In the last days: go over your misses, sit a timed mock, practise listening:') + '</span><div class="q-rush-b">' + b.join('') + '</div>' : '') + '</div>';
+    return '<div class="q-rush"><b>' + head + '</b>' + (d > 0 ? '<span class="q-rush-sub">' + t('最后几天：先把上面的错题清掉，再做一次限时模考、练练听力：', 'In the last days: clear the reviews above, sit a timed mock, practise listening:') + '</span><div class="q-rush-b">' + b.join('') + '</div>' : '') + '</div>';
   }
   app.addEventListener('click', function (e) { var r = e.target.closest('[data-rush]'); if (r) track('exam_rush_click', { to: r.getAttribute('data-rush'), level: LEVEL }); }, true);
   function home() {
@@ -846,6 +845,14 @@
       : '<button class="q-btn q-btn-primary q-btn-big" data-act="daily">' + dailyLabel + '</button>' +
         '<div class="q-today-line"><span class="q-today-info">' + bits.filter(function (b) { return b.indexOf('q-due') < 0; }).join(' · ') + '</span>' + settings + '</div>') +
       (only ? '<p class="q-muted q-only">' + ONLY[only][1] + '<a href="' + location.pathname.replace(/-(listening|reading|vocabulary)/, '-practice') + '">' + t('练习题', 'practice questions') + '</a></p>' : '') + '</div>';
+    // Review, words and saved questions: one line (the 复习 page has them all, every level).
+    var fv = favs().length, mfv = mockFavs(LEVEL.toLowerCase() + '-m').length, wn = myWords().length, wd = wordsDue().length, rv = [];
+    if (r) rv.push('<button class="q-link" data-act="review"' + (d ? '' : ' data-early="1"') + '>' + (d ? t('错题 <b>' + d + '</b> 道到期', '<b>' + d + '</b> reviews due') : t('错题 ' + r + ' 道', r + ' in review')) + '</button>');
+    if (wn) rv.push('<button class="q-link" data-act="' + (wd ? 'word-study' : 'word-list') + '">' + (wd ? t('生词 <b>' + wd + '</b> 个到期', '<b>' + wd + '</b> words due') : t('生词 ' + wn + ' 个', wn + ' words')) + '</button>');
+    if (fv) rv.push('<button class="q-link" data-act="fav-list">' + t('收藏 ' + fv + ' 题', fv + ' saved') + '</button>');
+    if (mfv) rv.push('<a href="' + location.pathname.replace(/-(practice|listening|reading|vocabulary)\/$/, '-mock-test/') + '">' + t('模拟题收藏 ' + mfv, mfv + ' saved in mock tests') + '</a>');
+    // Right under the main button (2026-12-03): the second thing readers come back for.
+    if (rv.length) h += '<p class="q-revline"><span class="q-revline-k">' + t('复习', 'Review') + '</span>' + rv.join(' · ') + ' <a class="q-revline-go" href="/' + (EN ? '' : 'zh/') + 'review/">' + t('全部级别 ›', 'All levels ›') + '</a></p>';
     // Words due in the 生词本 (2026-12-01): readers save many words and rarely come
     // back to study them — one line here, where they already are, with the count.
     var wdue = wordsDue().length;
@@ -863,7 +870,7 @@
     if (audLv) {
       var AL = audLv.toUpperCase(), audBase = EN ? '/' : '/zh/';
       h += '<nav class="q-aud" aria-label="' + t('音频', 'Audio') + '">' +
-        '<a href="' + audBase + audLv + '-grammar-audio/" data-aud="grammar">🎧 ' + t(AL + ' 语法音频', AL + ' grammar audio') + ' <small>' + t('通勤听', 'listen on the go') + '</small></a>' +
+        '<a href="' + audBase + audLv + '-grammar-audio/" data-aud="grammar">🎧 ' + t(AL + ' 语法听读', AL + ' grammar audio') + ' <small>' + t('通勤听', 'listen on the go') + '</small></a>' +
         (VOCAB_LIST[audLv] ? '<a href="' + audBase + audLv + '-vocabulary-list/" data-aud="vocab">📚 ' + t(AL + ' 高频词汇', AL + ' vocabulary list') + ' <small>' + t('真题考过的词', 'words the real tests asked') + '</small></a>' : '') + '</nav>';
     }
     // Daily challenge and 60-second sprint, one quiet line (A/B game, launched 2026-11-24: returning readers 48 % → 65 %).
@@ -875,15 +882,7 @@
         '<a href="' + gmBase + '?play=speed" data-gm="speed"><b>⚡ ' + t('60 秒速答', '60-second sprint') + '</b><small>' + t('汉字读音和写法', 'Kanji reading and writing') + '</small>' +
           (gmBest ? '<i>' + t('最好 ' + gmBest + ' 题', 'Best: ' + gmBest) + '</i>' : '') + '</a></nav>';
     }
-    // Review, words and saved questions: one line (the 复习 page has them all, every level).
-    var fv = favs().length, mfv = mockFavs(LEVEL.toLowerCase() + '-m').length, wn = myWords().length, wd = wordsDue().length, rv = [];
-    if (r) rv.push('<button class="q-link" data-act="review"' + (d ? '' : ' data-early="1"') + '>' + (d ? t('错题 <b>' + d + '</b> 道到期', '<b>' + d + '</b> reviews due') : t('错题 ' + r + ' 道', r + ' in review')) + '</button>');
-    if (wn) rv.push('<button class="q-link" data-act="' + (wd ? 'word-study' : 'word-list') + '">' + (wd ? t('生词 <b>' + wd + '</b> 个到期', '<b>' + wd + '</b> words due') : t('生词 ' + wn + ' 个', wn + ' words')) + '</button>');
-    if (fv) rv.push('<button class="q-link" data-act="fav-list">' + t('收藏 ' + fv + ' 题', fv + ' saved') + '</button>');
-    if (mfv) rv.push('<a href="' + location.pathname.replace(/-(practice|listening|reading|vocabulary)\/$/, '-mock-test/') + '">' + t('模拟题收藏 ' + mfv, mfv + ' saved in mock tests') + '</a>');
-    h += rv.length
-      ? '<p class="q-revline"><span class="q-revline-k">' + t('复习', 'Review') + '</span>' + rv.join(' · ') + ' <a class="q-revline-go" href="/' + (EN ? '' : 'zh/') + 'review/">' + t('全部级别 ›', 'All levels ›') + '</a></p>'
-      : '<p class="q-muted q-lists-empty">' + t('答错的题、收藏的题、答完点的生词会进「复习」，按间隔提醒你再看。', 'Questions you miss or save, and words you tap after answering, go to Review and come back at intervals.') + '</p>';
+    if (!rv.length) h += '<p class="q-muted q-lists-empty">' + t('答错的题、收藏的题、答完点的生词会进「复习」，按间隔提醒你再看。', 'Questions you miss or save, and words you tap after answering, go to Review and come back at intervals.') + '</p>';
     Object.keys(D.groups).forEach(function (g) {
       var keys = Object.keys(D.types).filter(function (k) { return D.types[k].g === g; });
       if (!keys.length) return;
