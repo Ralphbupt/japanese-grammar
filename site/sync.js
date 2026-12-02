@@ -536,7 +536,7 @@
   }
   // Pages open only to invited Google accounts (account Worker, "Private extras").
   // Asked once a day per sign-in; the answer is kept in jp_acct.x and dies with it.
-  var EXTRAS = { cram: ['/cram/', 'N2 真题语法突击', 'N2 grammar cram'], past: ['/past/', 'JLPT 真题模考', 'JLPT past papers'] }, extrasBusy = false;
+  var EXTRAS = { cram: ['/cram/', 'N2 真题语法突击', 'N2 grammar cram'], past: ['/past/', 'JLPT 真题模考', 'JLPT past papers'], speak: [['/zh/speak/', '/speak/'], 'AI 口语陪练（内测）', 'AI speaking practice (beta)'] }, extrasBusy = false;
   function extrasHtml(a) {
     var x = a.x;
     if (!x || !(Date.now() - x.t < 864e5)) {
@@ -551,7 +551,7 @@
     }
     var li = (x.l || []).filter(function (k) { return EXTRAS[k]; }).map(function (k) {
       var e = EXTRAS[k];
-      return '<li><a href="' + e[0] + '">' + esc(t(e[1], e[2])) + ' →</a></li>';
+      return '<li><a href="' + (typeof e[0] === 'string' ? e[0] : t(e[0][0], e[0][1])) + '">' + esc(t(e[1], e[2])) + ' →</a></li>';
     });
     return li.length ? '<section class="acct-card"><p class="acct-title">' + t('受邀页面', 'Invited pages') + '</p><ul class="acct-levels acct-links">' + li.join('') + '</ul></section>' : '';
   }

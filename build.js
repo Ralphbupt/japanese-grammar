@@ -158,7 +158,7 @@ const listenLine = (level) => {
   const zh = side("zh"), en = side("en");
   return zh || en ? `<p class="listen-line">${zh ? `<span class="lang-zh">🎧 通勤、走路时也能学：${zh}</span>` : ""}${en ? `<span class="lang-en">🎧 Study on the go: ${en}</span>` : ""}</p>` : "";
 };
-const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past"]);
+const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past", "speak"]);
 const commentBox = (id, kind, has) => NOTES_SRC && !has && /^[a-z0-9][a-z0-9-]{1,60}$/.test(id) ? `<div class="jp-nt jp-nt-page jp-nt-cm" id="discuss" data-nt="p:${id}" data-fb="${kind}"></div>` : "";
 const NOTES_ORIGIN = NOTES_SRC ? " " + new URL(NOTES_SRC).origin : "";
 const NOTES_LOADER = NOTES_SRC ? `<script src="${NOTES_SRC}" defer></script>` : "";
@@ -181,7 +181,7 @@ const ADSENSE_PUB = "ca-pub-8454405576477743";
 // load code or leak data (an <img> beacon) elsewhere.
 // Preply's official banner (settings-modal.js) loads from Impact: the image, its view pixel and the pixel's redirect.
 const AFF_IMG_HOSTS = " https://a.impactradius-go.com https://imp.pxf.io https://preply.sjv.io";
-const CSP_META = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com${AB_ORIGIN}${NOTES_ORIGIN}; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob:${AFF_IMG_HOSTS}; media-src 'self' blob:${AUDIO_ORIGIN}; font-src 'self' data:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; connect-src 'self' ${ACCOUNT_API}${AB_ORIGIN}${NOTES_ORIGIN} https://cloudflareinsights.com https://accounts.google.com/gsi/ https://*.google-analytics.com https://*.analytics.google.com ${AI_PROVIDER_HOSTS.join(" ")} http://localhost:* https://localhost:* http://127.0.0.1:* https://127.0.0.1:*">` +
+const CSP_META = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com${AB_ORIGIN}${NOTES_ORIGIN}; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob:${AFF_IMG_HOSTS}; media-src 'self' blob:${AUDIO_ORIGIN}; font-src 'self' data:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; connect-src 'self' ${ACCOUNT_API}${AB_ORIGIN}${NOTES_ORIGIN} https://cloudflareinsights.com https://accounts.google.com/gsi/ https://*.google-analytics.com https://*.analytics.google.com ${AI_PROVIDER_HOSTS.join(" ")} wss://generativelanguage.googleapis.com http://localhost:* https://localhost:* http://127.0.0.1:* https://127.0.0.1:*">` +
   // Google AdSense site verification (applied 2026-11-18). Only this tag: no
   // ad script is loaded, so the CSP above stays as it is. dist/ads.txt names
   // the same publisher.
@@ -3649,7 +3649,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -6147,6 +6147,38 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     }
     console.log("  Generated dist/words/ (word list)");
 
+    // /speak/: AI speaking practice (site/speak.js + speak-worklet.js; 2026-12-03). Invited
+    // accounts only for now: noindex, not in the sitemap, linked from the account card.
+    {
+      const SP_JS = fs.readFileSync(path.join(__dirname, "site", "speak.js"), "utf-8");
+      fs.writeFileSync(path.join(__dirname, "dist", "speak.js"), SP_JS, "utf-8");
+      fs.copyFileSync(path.join(__dirname, "site", "speak-worklet.js"), path.join(__dirname, "dist", "speak-worklet.js"));
+      const spHash = require("crypto").createHash("md5").update(SP_JS).digest("hex").slice(0, 8);
+      const spCss = `<style>#speak-app{margin-top:1rem}#speak-app h2{font-size:1.05rem;margin:1.4rem 0 .6rem}
+.sp-levels{display:flex;flex-wrap:wrap;gap:.4rem}.sp-levels button{font:inherit;font-weight:600;padding:.45rem 1.1rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.sp-levels button[aria-checked=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
+.sp-scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.5rem}.sp-scenes button{font:inherit;text-align:left;padding:.7rem .85rem;border-radius:var(--radius);border:1px solid var(--border);background:var(--card-bg);color:var(--text);cursor:pointer}.sp-scenes button b{display:block;color:var(--ui)}.sp-scenes button span{font-size:.82rem;color:var(--text-muted)}.sp-scenes button[aria-pressed=true]{border-color:var(--ui);box-shadow:0 0 0 1px var(--ui);background:var(--ui-soft)}
+.sp-btn{font:inherit;font-size:.92rem;padding:.45rem 1rem;border-radius:8px;border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.sp-btn:disabled{opacity:.5}.sp-primary{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.sp-big{font-size:1.1rem;padding:.7rem 1.8rem}.sp-danger{color:var(--accent)}
+.sp-go{margin:1.4rem 0;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}.sp-go .sp-hint{flex-basis:100%}.sp-hint{font-size:.85rem;color:var(--text-muted);margin:.4rem 0}.sp-msg{padding:.6rem .8rem;border-radius:var(--radius);background:var(--chip-bg)}.sp-card{padding:1rem 1.1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}
+.sp-bar{position:sticky;top:calc(var(--mbar-h,0px) + 8px);z-index:5;display:flex;align-items:center;gap:.6rem;padding:.6rem .8rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.sp-state{flex:1}.sp-time{font-variant-numeric:tabular-nums;color:var(--text-muted);font-size:.9rem}
+.sp-dot{width:10px;height:10px;border-radius:50%;background:var(--border)}.sp-dot.on{background:#2e8b57;animation:sp-pulse 1.4s infinite}@keyframes sp-pulse{50%{opacity:.35}}
+.sp-log{margin:1rem 0;display:flex;flex-direction:column;gap:.6rem}.sp-line{display:flex;gap:.6rem;align-items:flex-start}.sp-line span{flex:none;font-size:.75rem;color:var(--text-muted);padding-top:.35rem;width:2rem}.sp-line p{margin:0;padding:.5rem .8rem;border-radius:12px;background:var(--chip-bg);font-size:1.05rem;line-height:1.7}.sp-me{flex-direction:row-reverse}.sp-me p{background:var(--ui-soft)}.sp-me span{text-align:right}
+.sp-review h3{font-size:1rem;margin:1rem 0 .4rem}.sp-review ul{padding-left:1.2rem}.sp-review li{margin:.3rem 0}</style>`;
+      const meta = {
+        en: { title: "AI Japanese Speaking Practice", desc: "Talk with an AI partner in Japanese at your JLPT level, in everyday scenes, then get feedback on what you said.", h1: "AI speaking practice", crumb: "Speaking", lead: "Pick your level and a scene, then talk with an AI partner out loud. It keeps to your level’s words and grammar; afterwards you get feedback on what you said. Beta, for invited accounts." },
+        zh: { title: "AI 日语口语陪练", desc: "按你的 JLPT 级别，在日常场景里和 AI 用日语对话，结束后给你讲评。", h1: "AI 口语陪练", crumb: "口语", lead: "选好级别和场景，开口和 AI 用日语对话。AI 只用你这个级别的词和语法；结束后给你逐句讲评。内测中，只对受邀账号开放。" },
+      };
+      for (const lang of PAGE_LANGS) {
+        const en = lang.code === "en", v = langVariant("speak", lang), m = meta[lang.code];
+        writeLangPage("speak", lang, localizePage(renderQuiz(lang, {
+          ...m, nav: "", ogImage: "og-image.png", noindex: true,
+          body: `${spCss}<div id="speak-app"><p class="sp-hint">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}speak.js?v=${spHash}" defer></script>`,
+          about: "",
+          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+        }, v, "", null), lang, localizedPageIds));
+      }
+      console.log("  Generated dist/speak/ (speaking practice, invited)");
+    }
+
     // /my-grammar/: the reader's grammar cards (site/my-grammar.js): points added
     // on lesson pages or missed in practice (quiz/qrefs.json), learned = "got it";
     // the card index and card files come from build-anki.js (run after this in CI).
@@ -6907,7 +6939,7 @@ Each \`/lessonNN/\` page contains:
     // previews) then decode as Latin-1 — 日本語 and emoji came out as mojibake / "??".
     // Pages live at /, /x/ and /x/y/; a placeholder never matches a file with an extension.
     const HTML_UTF8 = ["/", "/:a/", "/:a/:b/"].map((p) => `${p}\n  Content-Type: text/html; charset=utf-8\n`).join("\n");
-    fs.writeFileSync(path.join(dist, "_headers"), "/*\n  X-Content-Type-Options: nosniff\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin-allow-popups\n  X-Frame-Options: DENY\n  Content-Security-Policy: frame-ancestors 'none'\n\n" + HTML_UTF8 + "\n/anki/*.apkg\n  Content-Type: application/octet-stream\n  Content-Disposition: attachment\n\n/cram/*\n  X-Robots-Tag: noindex, nofollow\n\n/past/*\n  X-Robots-Tag: noindex, nofollow\n\n/bridge/\n  ! X-Frame-Options\n  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors https://podcast.jpnotes.dev\n  X-Robots-Tag: noindex, nofollow\n\n/bridge/comments/\n  ! X-Frame-Options\n  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors https://podcast.jpnotes.dev\n  X-Robots-Tag: noindex, nofollow\n", "utf-8");
+    fs.writeFileSync(path.join(dist, "_headers"), "/*\n  X-Content-Type-Options: nosniff\n  Strict-Transport-Security: max-age=31536000; includeSubDomains\n  Cross-Origin-Opener-Policy: same-origin-allow-popups\n  X-Frame-Options: DENY\n  Content-Security-Policy: frame-ancestors 'none'\n\n" + HTML_UTF8 + "\n/anki/*.apkg\n  Content-Type: application/octet-stream\n  Content-Disposition: attachment\n\n/cram/*\n  X-Robots-Tag: noindex, nofollow\n\n/past/*\n  X-Robots-Tag: noindex, nofollow\n\n/speak/*\n  X-Robots-Tag: noindex, nofollow\n\n/zh/speak/*\n  X-Robots-Tag: noindex, nofollow\n\n/bridge/\n  ! X-Frame-Options\n  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors https://podcast.jpnotes.dev\n  X-Robots-Tag: noindex, nofollow\n\n/bridge/comments/\n  ! X-Frame-Options\n  ! Content-Security-Policy\n  Content-Security-Policy: frame-ancestors https://podcast.jpnotes.dev\n  X-Robots-Tag: noindex, nofollow\n", "utf-8");
     // AdSense: the publisher authorised to sell ads on this site (the head meta tag is the verification).
     fs.writeFileSync(path.join(dist, "ads.txt"), `google.com, ${ADSENSE_PUB.replace(/^ca-/, "")}, DIRECT, f08c47fec0942fa0\n`, "utf-8");
     console.log(`  Generated dist/_redirects (${rules.length} rules), dist/_headers, dist/ads.txt`);
