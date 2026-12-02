@@ -528,14 +528,15 @@
       status.kind === 'error' ? '<span class="acct-err">' + t('同步失败：', 'Sync failed: ') + esc(status.msg) + '</span>' :
       a.at ? '<span class="acct-ok">✓</span> ' + t('进度已是最新', 'Progress is up to date') + (a.moved ? t(' · 上次更新 ', ' · last change ') + time(a.moved) : '') : '';
     box.innerHTML = '<section class="acct-card"><div class="acct-id"><span class="acct-avatar" aria-hidden="true">' + esc((a.email || '?').charAt(0).toUpperCase()) + '</span>' +
-      '<div><p class="acct-title">' + esc(a.email) + '</p><p class="acct-muted">' + line + '</p></div></div>' +
-      extrasHtml(a) +
+      // notes.js puts the reader's seal in .acct-avatar, the name (with a 修改 link) above the email
+      // and 我的笔记 into the progress list (one identity, one place; 2026-12-03).
+      '<div><p class="acct-title acct-mail">' + esc(a.email) + '</p><p class="acct-muted">' + line + '</p></div></div>' +
       '<div class="acct-actions"><button type="button" class="acct-btn" data-acct="sync">' + t('立即同步', 'Sync now') + '</button><button type="button" class="acct-btn" data-acct="out">' + t('退出登录', 'Sign out') + '</button></div>' +
-      '<p class="acct-fine">' + about() + ' · <button type="button" class="acct-link" data-acct="delete">' + t('删除账号和云端数据', 'Delete account and synced data') + '</button></p></section>' + progressHtml();
+      '<p class="acct-fine">' + about() + ' · <button type="button" class="acct-link" data-acct="delete">' + t('删除账号和云端数据', 'Delete account and synced data') + '</button></p></section>' + progressHtml() + extrasHtml(a);
   }
   // Pages open only to invited Google accounts (account Worker, "Private extras").
   // Asked once a day per sign-in; the answer is kept in jp_acct.x and dies with it.
-  var EXTRAS = { cram: ['/cram/', 'N2 真题语法突击（受邀）', 'N2 grammar cram (invited)'], past: ['/past/', 'JLPT 真题模考（受邀）', 'JLPT past papers (invited)'] }, extrasBusy = false;
+  var EXTRAS = { cram: ['/cram/', 'N2 真题语法突击', 'N2 grammar cram'], past: ['/past/', 'JLPT 真题模考', 'JLPT past papers'] }, extrasBusy = false;
   function extrasHtml(a) {
     var x = a.x;
     if (!x || !(Date.now() - x.t < 864e5)) {
@@ -548,10 +549,11 @@
       }
       return '';
     }
-    return (x.l || []).filter(function (k) { return EXTRAS[k]; }).map(function (k) {
+    var li = (x.l || []).filter(function (k) { return EXTRAS[k]; }).map(function (k) {
       var e = EXTRAS[k];
-      return '<p class="acct-muted"><a href="' + e[0] + '">' + esc(t(e[1], e[2])) + ' →</a></p>';
-    }).join('');
+      return '<li><a href="' + e[0] + '">' + esc(t(e[1], e[2])) + ' →</a></li>';
+    });
+    return li.length ? '<section class="acct-card"><p class="acct-title">' + t('受邀页面', 'Invited pages') + '</p><ul class="acct-levels acct-links">' + li.join('') + '</ul></section>' : '';
   }
   // The other way in, for readers who can't reach Google: a 6-digit code by email.
   // first: the email code is the main way in (emailFirst()), so no "or" rule above it and a filled button.

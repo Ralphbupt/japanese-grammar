@@ -126,7 +126,7 @@ const AB_LOADER = AB_SRC ? `<script src="${AB_SRC}" defer></script>` : "";
 // it the "已掌握" buttons to hang a block under, practice pages an empty
 // <div class="jp-nt" data-nt="q:<id>"> in each explanation (site/quiz.js).
 // NOTES_SRC= (empty) builds without it; ?notes=local on a page talks to wrangler dev.
-const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=25";
+const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=26";
 // Comments (2026-11-26): the end-of-page 反馈 box became 评论 — the page's
 // discussion (notes.js, p:<page id>), whose composer sends privately to the
 // site owner by default (feedback.js, no sign-in) or publicly when ticked.
@@ -7980,6 +7980,9 @@ body.ai-open #tc-ai { border-color: var(--ui); box-shadow: 0 0 0 2px var(--ui-so
 .acct-id > div { min-width: 0; }
 .acct-id .acct-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .acct-avatar { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%; display: grid; place-items: center; background: var(--card-bg); border: 1px solid var(--border); font-weight: 700; color: var(--text-strong); }
+.acct-avatar.acct-seal { border: 0; background: none; border-radius: 0; }
+.acct-id .acct-mail { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.acct-links a { color: var(--link); }
 .acct-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
 .acct-btn, .settings-control button { background: var(--card-bg); border: 1px solid var(--border); color: inherit; border-radius: var(--radius); padding: .42rem .85rem; cursor: pointer; font: inherit; font-size: .88rem; }
 .acct-btn:hover, .settings-control button:hover { border-color: var(--ui); }
