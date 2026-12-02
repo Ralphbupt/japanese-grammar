@@ -141,8 +141,21 @@
     load().then(function () { toggle(el.getAttribute('data-k')); show(el); });
   }, true);
   if (HOVER) {
-    document.addEventListener('mouseover', function (e) { var el = e.target.closest && e.target.closest('.q-w'); if (el) show(el); });
-    document.addEventListener('mouseout', function (e) { if (e.target.closest && e.target.closest('.q-w')) hideSoon(); });
+    // Hover intent (2026-12-03): open only after resting on a word 350 ms, so sweeping the mouse across a
+    // sentence doesn't pop a card per word; once one is open, the next word switches at once.
+    var hoverT = null;
+    document.addEventListener('mouseover', function (e) {
+      var el = e.target.closest && e.target.closest('.q-w'); if (!el) return;
+      if (e.relatedTarget && el.contains(e.relatedTarget)) return;
+      clearTimeout(hoverT);
+      if (tip && !tip.hidden) { clearTimeout(hideT); show(el); return; }
+      hoverT = setTimeout(function () { show(el); }, 350);
+    });
+    document.addEventListener('mouseout', function (e) {
+      var el = e.target.closest && e.target.closest('.q-w'); if (!el) return;
+      if (e.relatedTarget && el.contains(e.relatedTarget)) return;
+      clearTimeout(hoverT); hideSoon();
+    });
   }
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && tip && !tip.hidden) hide();
