@@ -67,11 +67,13 @@ Signing in is optional (a Google account or an email code). Once signed in, the 
 :::zh
 - **问 AI**：你的问题和当前页面的相关内容会经本站的中转服务发给 AI 模型（Anthropic 的 Claude，或 Cloudflare Workers AI）来生成回答。中转服务不记录对话内容；对话记录只存在你的浏览器里。详见[问 AI 的隐私](/about/#ai-privacy)。
 - **反馈**：你通过反馈框发送的文字会保存下来，方便站长阅读和回复。留了邮箱的，回复后会立刻删除邮箱，没回复的最多保留 90 天。为防止滥发，会保存一个按日期加盐的 IP 哈希，用来限制每天的提交次数。
+- **读者问卷**（/zh/survey/）：你的选择和填写的文字会保存下来，只用来决定网站接下来做什么，只看汇总。邮箱是选填的，只在你想内测 AI 口语陪练时才留，用来发邀请，内测开始后删除。同样用按日期加盐的 IP 哈希限制提交次数。
 :::
 
 :::en
 - **Ask AI**: your question and the relevant part of the page go through the site's relay to an AI model (Anthropic's Claude, or Cloudflare Workers AI) to produce the answer. The relay keeps no record of conversations; your chat history is kept only in your browser. See [Ask AI privacy](/about/#ai-privacy).
 - **Feedback**: what you send through the feedback box is kept so the site owner can read and answer it. An email address you leave is deleted as soon as the reply is sent, and after 90 days at most otherwise. To stop abuse, a hash of your IP salted with the date is kept to cap submissions per day.
+- **Reader survey** (/survey/): your answers are kept to decide what the site builds next, and read only as totals. The email field is optional and only for an invite to the AI speaking beta; addresses are deleted once the beta starts. The same date-salted IP hash caps submissions.
 :::
 
 ## 你的权利||Your choices

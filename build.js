@@ -158,7 +158,7 @@ const listenLine = (level) => {
   const zh = side("zh"), en = side("en");
   return zh || en ? `<p class="listen-line">${zh ? `<span class="lang-zh">🎧 通勤、走路时也能学：${zh}</span>` : ""}${en ? `<span class="lang-en">🎧 Study on the go: ${en}</span>` : ""}</p>` : "";
 };
-const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past", "speak"]);
+const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past", "speak", "survey"]);
 const commentBox = (id, kind, has) => NOTES_SRC && !has && /^[a-z0-9][a-z0-9-]{1,60}$/.test(id) ? `<div class="jp-nt jp-nt-page jp-nt-cm" id="discuss" data-nt="p:${id}" data-fb="${kind}"></div>` : "";
 const NOTES_ORIGIN = NOTES_SRC ? " " + new URL(NOTES_SRC).origin : "";
 const NOTES_LOADER = NOTES_SRC ? `<script src="${NOTES_SRC}" defer></script>` : "";
@@ -3649,7 +3649,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -6146,6 +6146,34 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       }, v, "", null), lang, localizedPageIds));
     }
     console.log("  Generated dist/words/ (word list)");
+
+    // /survey/: reader survey (site/survey.js; 2026-12-03). noindex, not in the sitemap; readers
+    // reach it from the card under a finished practice set (settings-modal.js).
+    {
+      const SV_JS = fs.readFileSync(path.join(__dirname, "site", "survey.js"), "utf-8");
+      fs.writeFileSync(path.join(__dirname, "dist", "survey.js"), SV_JS, "utf-8");
+      const svHash = require("crypto").createHash("md5").update(SV_JS).digest("hex").slice(0, 8);
+      const svCss = `<style>#survey-app{margin-top:1rem}.sv-q{border:0;padding:0;margin:0 0 1.6rem}.sv-q legend{font-weight:600;margin-bottom:.6rem;line-height:1.5}.sv-q legend small{font-weight:400;color:var(--text-muted);font-size:.82rem}
+.sv-n{display:inline-grid;place-items:center;width:1.5rem;height:1.5rem;margin-right:.5rem;border-radius:50%;background:var(--chip-bg);font-size:.8rem;vertical-align:1px}
+.sv-opts{display:flex;flex-wrap:wrap;gap:.45rem}.sv-opts button{font:inherit;font-size:.92rem;padding:.45rem .9rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--text);cursor:pointer}.sv-opts button[aria-pressed=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.sv-scale{gap:.3rem}.sv-scale button{min-width:2.4rem;padding:.45rem .5rem;text-align:center}
+.sv-q textarea,.sv-q input{width:100%;box-sizing:border-box;font:inherit;padding:.55rem .7rem;border:1px solid var(--border);border-radius:8px;background:var(--card-bg);color:var(--text)}
+.sv-go{margin:1rem 0 2rem}.sv-send{font:inherit;font-size:1.05rem;padding:.65rem 2rem;border-radius:8px;border:1px solid var(--ui);background:var(--ui);color:var(--ui-on);cursor:pointer}.sv-send:disabled{opacity:.6}
+.sv-msg{padding:.6rem .8rem;border-radius:var(--radius);background:var(--chip-bg)}.sv-card{padding:1rem 1.1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}</style>`;
+      const meta = {
+        en: { title: "Reader Survey", desc: "One or two minutes: what you study for, what you use, and what jpnotes.dev should build next.", h1: "Help shape jpnotes.dev", crumb: "Survey", lead: "One or two minutes. What you study for, what you use here, and what we should build next — AI speaking practice, lesson videos, a podcast. Every answer is read." },
+        zh: { title: "读者问卷", desc: "花一两分钟告诉我们：你为什么学日语、常用什么、希望本站接下来做什么。", h1: "帮我们决定接下来做什么", crumb: "问卷", lead: "大约一两分钟。你为什么学日语、在本站常用什么、希望接下来做什么——AI 口语陪练、讲解视频、播客。每一份回答都会认真看。" },
+      };
+      for (const lang of PAGE_LANGS) {
+        const en = lang.code === "en", v = langVariant("survey", lang), m = meta[lang.code];
+        writeLangPage("survey", lang, localizePage(renderQuiz(lang, {
+          ...m, nav: "", ogImage: "og-image.png", noindex: true,
+          body: `${svCss}<div id="survey-app"><p>${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}survey.js?v=${svHash}" defer></script>`,
+          about: "",
+          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+        }, v, "", null), lang, localizedPageIds));
+      }
+      console.log("  Generated dist/survey/ (reader survey)");
+    }
 
     // /speak/: AI speaking practice (site/speak.js + speak-worklet.js; 2026-12-03). Invited
     // accounts only for now: noindex, not in the sitemap, linked from the account card.

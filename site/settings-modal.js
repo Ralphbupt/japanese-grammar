@@ -622,6 +622,41 @@
     document.body.classList.remove('settings-open');
   }
 
+  // ─── Survey invite (2026-12-03) ───
+  // Under the result of a finished practice set: readers who practised on 2+ days, not yet
+  // answered, shown at most 3 times (× = never again). The survey itself: /survey/ (survey.js).
+  (function () {
+    var app = document.getElementById('quiz-app');
+    if (!app || !('MutationObserver' in window)) return;
+    function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+    function eligible() {
+      var st = ls('jp_survey'); if (st === 'done' || st === 'no') return false;
+      if ((+ls('jp_survey_n') || 0) >= 3) return false;
+      try { var q = JSON.parse(ls('jp_quiz_v1') || '{}'); return Object.keys(q.days || {}).length >= 2; } catch (e) { return false; }
+    }
+    var shownHere = false;
+    new MutationObserver(function () {
+      if (shownHere) return;
+      var sum = app.querySelector('.q-summary'); if (!sum || !eligible()) return;
+      shownHere = true;
+      var en = isEnUi(), c = document.createElement('div');
+      c.className = 'sv-invite';
+      c.setAttribute('style', 'margin:1rem 0;padding:.9rem 1rem;border:1px solid var(--ui);border-radius:var(--radius);background:var(--ui-soft);display:flex;gap:.8rem;align-items:center;flex-wrap:wrap');
+      c.innerHTML = '<div style="flex:1;min-width:12rem"><b>' + (en ? 'One minute to shape this site?' : '花 1 分钟，帮我们决定接下来做什么？') + '</b><div style="font-size:.88rem;color:var(--text-muted);margin-top:.2rem">' +
+        (en ? 'A short survey: what you use, and whether you’d want AI speaking practice, videos or a podcast.' : '一份很短的问卷：你常用什么，想不想要 AI 口语陪练、讲解视频、播客。') + '</div></div>' +
+        '<a href="' + (en ? '/survey/' : '/zh/survey/') + '" data-sv="go" style="padding:.45rem 1rem;border-radius:8px;background:var(--ui);color:var(--ui-on);text-decoration:none;font-weight:600">' + (en ? 'Take the survey' : '去填问卷') + '</a>' +
+        '<button type="button" data-sv="no" aria-label="' + (en ? 'No thanks' : '不了') + '" style="font:inherit;border:0;background:none;color:var(--text-muted);cursor:pointer;padding:.3rem">✕</button>';
+      sum.after(c);
+      ls('jp_survey_n', String((+ls('jp_survey_n') || 0) + 1));
+      if (window.gaEvent) window.gaEvent('survey_show', {});
+      c.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-sv]'); if (!b) return;
+        if (b.getAttribute('data-sv') === 'no') { ls('jp_survey', 'no'); c.remove(); if (window.gaEvent) window.gaEvent('survey_dismiss', {}); }
+        else if (window.gaEvent) window.gaEvent('survey_click', {});
+      });
+    }).observe(app, { childList: true, subtree: true });
+  })();
+
   window.jpnotesOpenSettings = open;
   window.jpnotesCloseSettings = close;
   // ?signin=podcast (2026-11-30): the podcast site sends signed-out readers here to
