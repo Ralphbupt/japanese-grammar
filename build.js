@@ -2995,7 +2995,11 @@ async function main() {
       }
     }
     if (relatedLinks.size > 0) {
-      const relatedHtml = `<div class="related-grammar"><span class="related-label">関連文法:</span> ${[...relatedLinks].join(" ")}</div>`;
+      // 8 shown (nearest level first), the rest folded (2026-12-03: 25 chips were a wall; 6% of readers clicked
+      // any). Folded links stay in the HTML, so crawlers still see every one.
+      const rl = [...relatedLinks], SHOW = 8;
+      const relatedHtml = `<div class="related-grammar"><span class="related-label">関連文法:</span> ${rl.slice(0, SHOW).join(" ")}` +
+        (rl.length > SHOW ? ` <details class="related-more"><summary><span class="lang-zh">更多相关语法（${rl.length - SHOW}）</span><span class="lang-en">More related grammar (${rl.length - SHOW})</span></summary>${rl.slice(SHOW).join(" ")}</details>` : "") + `</div>`;
       // Insert before the last section (review schedule) or at the end
       const reviewIdx = html.lastIndexOf('<h2');
       if (reviewIdx > 0) {
@@ -7607,6 +7611,12 @@ html.gotit-hiding tr.gotit-on { display: none; }
   padding: .6rem 1rem; margin: 1.5rem 0; font-size: .85rem;
 }
 .related-label { font-weight: 600; color: var(--text-muted); margin-right: .5rem; }
+.related-grammar details.related-more { display: block; margin: .4rem 0 0; padding: 0; border: 0; background: none; box-shadow: none; }
+.related-grammar .related-more summary { cursor: pointer; color: var(--link); font-size: .95em; font-weight: 400; padding: .2rem 0; margin: 0; list-style: none; background: none; border: 0; }
+.related-more summary::-webkit-details-marker { display: none; }
+.related-more summary::after { content: " ›"; }
+.related-more[open] summary::after { content: " ⌄"; }
+.related-more[open] summary { margin-bottom: .3rem; }
 .quiz-link { margin: 1.4rem 0 .4rem; }
 .level-note { margin: .2rem 0 1rem; font-size: .9em; color: var(--text-muted); }
 .quiz-cta { margin: 2rem 0 1rem; padding: 1rem 1.2rem; border: 1px solid var(--ui); border-radius: var(--radius-lg); background: rgba(127,127,127,.07); }
