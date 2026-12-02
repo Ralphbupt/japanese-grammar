@@ -28,7 +28,8 @@
     ['podKind', 'multi', '想听什么内容？', 'What would you want in it?', [['grammar', '语法讲解', 'Grammar explained'], ['news', '简单日语新闻', 'News in easy Japanese'], ['talk', '日常对话', 'Everyday conversations'], ['exam', '考试技巧', 'Exam tips'], ['life', '在日本生活', 'Life in Japan']], 5, function (a) { return a.pod && a.pod !== 'no'; }],
     ['podWhere', 'multi', '在哪里听？', 'Where would you listen?', [['apple', 'Apple 播客', 'Apple Podcasts'], ['spotify', 'Spotify', 'Spotify'], ['youtube', 'YouTube', 'YouTube'], ['xyz', '小宇宙', 'Xiaoyuzhou'], ['site', '就在本站', 'Here on the site']], 5, function (a) { return a.pod && a.pod !== 'no'; }],
     ['nps', 'scale', '你会把本站推荐给学日语的朋友吗？（0 = 完全不会，10 = 一定会）', 'How likely are you to recommend this site to a friend learning Japanese? (0 = not at all, 10 = definitely)', [0,1,2,3,4,5,6,7,8,9,10].map(function (n) { return ['n' + n, String(n), String(n)]; })],
-    ['wish', 'text', '你最希望本站加什么、改什么？（选填）', 'What would you most like this site to add or change? (optional)'],
+    ['fix', 'text', '现在有哪些地方用着不顺、可以改进？（选填）', 'What is awkward or could be better right now? (optional)'],
+    ['wish', 'text', '你希望本站再加什么？（选填）', 'What would you like this site to add? (optional)'],
   ];
   var A = {}, sent = store('jp_survey') === 'done';
 
