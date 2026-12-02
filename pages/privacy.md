@@ -16,14 +16,14 @@ jpnotes.dev is a free Japanese study site run by one person. This page sets out 
 
 :::zh
 - **学习进度、设置、生词本、本机笔记**都存在你自己浏览器的 localStorage 里，本站服务器收不到。清除浏览器数据就会删除。
-- **访问统计**：本站用 Google Analytics 4 统计页面浏览和功能使用（比如答了多少题、点了哪个按钮），用来改进网站。它会在浏览器里存一个随机编号的 Cookie（`_ga`），不包含你的姓名或邮箱。在任意页面网址后加 `?ga_off` 打开一次，这个浏览器就不再发送统计；`?ga_on` 可以恢复。本站还使用不设 Cookie 的 Cloudflare Web Analytics。
+- **访问统计**：本站用 Google Analytics 4 统计页面浏览和功能使用（比如答了多少题、点了哪个按钮），用来改进网站。它会在浏览器里存一个随机编号的 Cookie（`_ga`），不包含你的姓名或邮箱。在欧洲（按浏览器时区判断）访问时，页面底部会先问你同不同意，同意之前不发送统计。任何人都可以在「账号与设置」→「访问统计」里随时关闭或打开；在任意页面网址后加 `?ga_off` 打开一次也能关闭，`?ga_on` 恢复。本站还使用不设 Cookie 的 Cloudflare Web Analytics。
 - **功能实验**：为了比较两种设计哪个更好用，页面会随机分组并在浏览器里记住分组（`jp_ab`），只发送匿名的计数（看到了哪一组、答了几题），不含任何个人标识。
 - **服务器日志**：网站和接口运行在 Cloudflare 上，本站关闭了请求日志。Cloudflare 作为基础设施会处理 IP 地址等网络信息，见其[隐私政策](https://www.cloudflare.com/privacypolicy/)。
 :::
 
 :::en
 - **Progress, settings, word list and notes kept on this device** live in your browser's localStorage; the site's server never receives them. Clearing your browser data deletes them.
-- **Analytics**: the site uses Google Analytics 4 to count page views and feature use (questions answered, buttons pressed) so it can be improved. It stores a cookie with a random number (`_ga`), not your name or email. Open any page once with `?ga_off` added to the address and this browser stops sending analytics; `?ga_on` turns it back on. The site also uses Cloudflare Web Analytics, which sets no cookies.
+- **Analytics**: the site uses Google Analytics 4 to count page views and feature use (questions answered, buttons pressed) so it can be improved. It stores a cookie with a random number (`_ga`), not your name or email. Readers in Europe (judged by the browser's time zone) are asked first in a bar at the bottom of the page, and nothing is sent until they agree. Anyone can switch it off or on at any time under Account & settings → Analytics; opening any page once with `?ga_off` added to the address also switches it off, and `?ga_on` back on. The site also uses Cloudflare Web Analytics, which sets no cookies.
 - **Experiments**: to compare two designs, pages put each browser in a random group and remember it (`jp_ab`); only anonymous counts are sent (which group was shown, how many questions were answered), with no personal identifier.
 - **Server logs**: the site and its APIs run on Cloudflare with request logging turned off. As the infrastructure provider, Cloudflare processes network data such as IP addresses; see its [privacy policy](https://www.cloudflare.com/privacypolicy/).
 :::

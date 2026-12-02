@@ -642,6 +642,36 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
   if (/[?&]ga_off\\b/.test(location.search)) store('jp_ga_off', '1');
   if (/[?&]ga_on\\b/.test(location.search)) store('jp_ga_off', '0');
   if (store('jp_ga_off') === '1') { if (/[?&]ga_off\\b/.test(location.search)) console.info('GA: this browser is opted out (?ga_on to undo)'); return; }
+  // Readers in Europe (by time zone, so the EEA, the UK and Switzerland are
+  // covered; 2026-12-03): no analytics until they say yes on a small bar at the
+  // bottom. jp_consent 'y' / 'n'; 'n' works like ?ga_off. ?consent=ask shows the
+  // bar anywhere (testing). Changed later in the settings dialog (访问统计).
+  var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  var askEu = /^Europe\\/|^Atlantic\\/(Reykjavik|Canary|Madeira|Azores|Faroe)$/.test(tz) || /[?&]consent=ask\\b/.test(location.search);
+  var consent = store('jp_consent');
+  if (askEu && consent === 'n') return;
+  if (askEu && consent !== 'y') { consentBar(); return; }
+  boot();
+  function consentBar() {
+    function show() {
+      if (document.getElementById('jp-consent')) return;
+      var en = (document.documentElement.getAttribute('data-force-lang') || (document.body.classList.contains('lang-en') ? 'en' : 'zh')) === 'en';
+      var bar = document.createElement('div');
+      bar.id = 'jp-consent'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', en ? 'Analytics' : '访问统计');
+      bar.innerHTML = '<p>' + (en ? 'May we count your visit? We use Google Analytics, which keeps a random ID in this browser, to see which pages help. The site works the same either way. '
+        : '可以统计你的访问吗？本站用 Google Analytics（会在这个浏览器里存一个随机编号）了解哪些页面有用。不同意也能正常使用。')
+        + '<a href="/' + (en ? '' : 'zh/') + 'privacy/">' + (en ? 'Privacy' : '隐私政策') + '</a></p>'
+        + '<div><button type="button" data-c="n">' + (en ? 'No thanks' : '不同意') + '</button><button type="button" data-c="y">' + (en ? 'OK' : '同意') + '</button></div>';
+      bar.addEventListener('click', function(e) {
+        var b = e.target.closest && e.target.closest('button[data-c]'); if (!b) return;
+        var c = b.getAttribute('data-c'); store('jp_consent', c); bar.remove();
+        if (c === 'y') { boot(); window.gaEvent('consent', { c: 'y', via: 'bar' }); }
+      });
+      document.body.appendChild(bar);
+    }
+    if (document.body) show(); else document.addEventListener('DOMContentLoaded', show);
+  }
+  function boot() {
   function rnd() { return Math.floor(Math.random() * 2147483647); }
   var now = function() { return Date.now(); };
 
@@ -904,6 +934,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       while (hit < marks.length && d >= marks[hit] - 2) window.gaEvent('lesson_read', { depth: marks[hit++] });
     }, { passive: true });
   }
+  }   // boot()
 })();
 </script>`;
 
@@ -7950,6 +7981,14 @@ body.ai-open #tc-ai { border-color: var(--ui); box-shadow: 0 0 0 2px var(--ui-so
 .settings-more svg { width: 15px; height: 15px; }
 @media (max-width: 600px) { #settings-overlay { padding: max(5vh, calc(.6rem + var(--sat))) calc(.6rem + var(--sar)) calc(1rem + var(--sab)) calc(.6rem + var(--sal)); } }
 /* Account and progress cards at the top of the settings dialog (filled by site/sync.js) */
+/* Analytics consent bar for readers in Europe (GTAG_DEFERRED, 2026-12-03) */
+#jp-consent { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 9990; width: min(560px, calc(100% - 24px)); display: flex; gap: .8rem; align-items: center; padding: .7rem .9rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg); color: var(--text); box-shadow: 0 6px 24px rgba(0,0,0,.18); font-size: .85rem; line-height: 1.5; }
+#jp-consent p { margin: 0; flex: 1; }
+#jp-consent a { color: var(--link); margin-left: .3em; }
+#jp-consent div { display: flex; gap: .4rem; flex: none; }
+#jp-consent button { font: inherit; padding: .35rem .9rem; border-radius: 8px; border: 1px solid var(--border); background: var(--card-bg); color: var(--ui); cursor: pointer; }
+#jp-consent button[data-c="y"] { background: var(--ui); color: var(--ui-on); border-color: var(--ui); }
+@media (max-width: 600px) { #jp-consent { flex-direction: column; align-items: stretch; } #jp-consent div { justify-content: flex-end; } }
 .acct { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; }
 .acct-card { padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--word-bg); }
 .acct-title { font-weight: 700; font-size: 1rem; color: var(--text-strong); margin: 0; }

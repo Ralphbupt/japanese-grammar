@@ -573,6 +573,12 @@
               '<div class="settings-label"><span class="lang-zh">界面语言</span><span class="lang-en">Language</span></div>' +
               '<div class="settings-seg" role="group"><button type="button" class="js-lang-set" data-lang="zh">中文</button><button type="button" class="js-lang-set" data-lang="en">English</button></div>' +
             '</li>' +
+            // Analytics on / off (2026-12-03): readers in Europe answer a bar first (GTAG_DEFERRED), anyone can change it here.
+            '<li class="settings-row">' +
+              '<div><div class="settings-label"><span class="lang-zh">访问统计</span><span class="lang-en">Analytics</span>' +
+                '<span class="settings-desc"><span class="lang-zh">Google Analytics，只用来看哪些页面有用</span><span class="lang-en">Google Analytics, only to see which pages help</span></span></div></div>' +
+              '<label class="settings-switch"><input type="checkbox" class="js-ga-toggle" aria-label="访问统计 / Analytics"><span></span></label>' +
+            '</li>' +
           '</ul>' +
         '</section>' +
         // (分享本页 used to sit here; since 2026-11-24 sharing lives where it's wanted:
@@ -584,6 +590,16 @@
     document.body.appendChild(overlay);
     overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
     overlay.querySelector('.settings-x').addEventListener('click', close);
+    // 访问统计: off = jp_consent 'n' + jp_ga_off (the GA sender checks both on the next page); on = 'y'.
+    var ga = overlay.querySelector('.js-ga-toggle');
+    if (ga) {
+      var gs = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
+      ga.checked = gs('jp_ga_off') !== '1' && gs('jp_consent') !== 'n' && !(document.getElementById('jp-consent') || !window.gaEvent);
+      ga.addEventListener('change', function () {
+        if (ga.checked) { gs('jp_consent', 'y'); gs('jp_ga_off', '0'); var bar = document.getElementById('jp-consent'); if (bar) bar.remove(); }
+        else { if (window.gaEvent) window.gaEvent('consent', { c: 'n', via: 'settings' }); gs('jp_consent', 'n'); gs('jp_ga_off', '1'); }
+      });
+    }
     overlay.querySelectorAll('.js-lang-set').forEach(function (b) {
       b.addEventListener('click', function () { if ((b.getAttribute('data-lang') === 'en') !== isEnUi()) toggleLang(); });
     });
