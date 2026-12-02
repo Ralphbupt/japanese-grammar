@@ -6194,14 +6194,9 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       console.log("  Generated dist/survey/ (reader survey)");
     }
 
-    // /speak/: AI speaking practice (site/speak.js + speak-worklet.js; 2026-12-03). Invited
-    // accounts only for now: noindex, not in the sitemap, linked from the account card.
-    {
-      const SP_JS = fs.readFileSync(path.join(__dirname, "site", "speak.js"), "utf-8");
-      fs.writeFileSync(path.join(__dirname, "dist", "speak.js"), SP_JS, "utf-8");
-      fs.copyFileSync(path.join(__dirname, "site", "speak-worklet.js"), path.join(__dirname, "dist", "speak-worklet.js"));
-      fs.copyFileSync(path.join(__dirname, "site", "speak-play-worklet.js"), path.join(__dirname, "dist", "speak-play-worklet.js"));
-      const spHash = require("crypto").createHash("md5").update(SP_JS).digest("hex").slice(0, 8);
+    // /speak/: an invite-only page; its script comes from the notes Worker (private), this is only the shell.
+    if (NOTES_SRC) {
+      const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=1";
       const spCss = `<style>#speak-app{margin-top:1rem}#speak-app h2{font-size:1.05rem;margin:1.4rem 0 .6rem}
 .sp-levels{display:flex;flex-wrap:wrap;gap:.4rem}.sp-levels button{font:inherit;font-weight:600;padding:.45rem 1.1rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.sp-levels button[aria-checked=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
 .sp-scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.5rem}.sp-scenes button{font:inherit;text-align:left;padding:.7rem .85rem;border-radius:var(--radius);border:1px solid var(--border);background:var(--card-bg);color:var(--text);cursor:pointer}.sp-scenes button b{display:block;color:var(--ui)}.sp-scenes button span{font-size:.82rem;color:var(--text-muted)}.sp-scenes button[aria-pressed=true]{border-color:var(--ui);box-shadow:0 0 0 1px var(--ui);background:var(--ui-soft)}
@@ -6222,12 +6217,12 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         const en = lang.code === "en", v = langVariant("speak", lang), m = meta[lang.code];
         writeLangPage("speak", lang, localizePage(renderQuiz(lang, {
           ...m, nav: "", ogImage: "og-image.png", noindex: true,
-          body: `${spCss}<div id="speak-app"><p class="sp-hint">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}speak.js?v=${spHash}" defer></script>`,
+          body: `${spCss}<div id="speak-app"><p class="sp-hint">${en ? "Loading…" : "加载中…"}</p></div><script src="${SPEAK_SRC}" defer></script>`,
           about: "",
           schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
       }
-      console.log("  Generated dist/speak/ (speaking practice, invited)");
+      console.log("  Generated dist/speak/ (invited)");
     }
 
     // /my-grammar/: the reader's grammar cards (site/my-grammar.js): points added
