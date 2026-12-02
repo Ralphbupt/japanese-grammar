@@ -126,7 +126,7 @@ const AB_LOADER = AB_SRC ? `<script src="${AB_SRC}" defer></script>` : "";
 // it the "已掌握" buttons to hang a block under, practice pages an empty
 // <div class="jp-nt" data-nt="q:<id>"> in each explanation (site/quiz.js).
 // NOTES_SRC= (empty) builds without it; ?notes=local on a page talks to wrangler dev.
-const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=26";
+const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=27";
 // Comments (2026-11-26): the end-of-page 反馈 box became 评论 — the page's
 // discussion (notes.js, p:<page id>), whose composer sends privately to the
 // site owner by default (feedback.js, no sign-in) or publicly when ticked.
@@ -158,7 +158,7 @@ const listenLine = (level) => {
   const zh = side("zh"), en = side("en");
   return zh || en ? `<p class="listen-line">${zh ? `<span class="lang-zh">🎧 通勤、走路时也能学：${zh}</span>` : ""}${en ? `<span class="lang-en">🎧 Study on the go: ${en}</span>` : ""}</p>` : "";
 };
-const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past", "speak", "survey"]);
+const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past", "speak", "survey", "messages"]);
 const commentBox = (id, kind, has) => NOTES_SRC && !has && /^[a-z0-9][a-z0-9-]{1,60}$/.test(id) ? `<div class="jp-nt jp-nt-page jp-nt-cm" id="discuss" data-nt="p:${id}" data-fb="${kind}"></div>` : "";
 const NOTES_ORIGIN = NOTES_SRC ? " " + new URL(NOTES_SRC).origin : "";
 const NOTES_LOADER = NOTES_SRC ? `<script src="${NOTES_SRC}" defer></script>` : "";
@@ -3649,7 +3649,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", "messages", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -6147,6 +6147,25 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     }
     console.log("  Generated dist/words/ (word list)");
 
+    // /messages/: 消息 — replies to my posts and comments, moderation results, and what I posted
+    // (notes.js messagesPage(), #jp-messages; 2026-12-03). noindex: empty for a crawler.
+    if (NOTES_SRC) {
+      const meta = {
+        en: { title: "Messages — Replies to Your Posts", desc: "Replies to your posts and comments on jpnotes.dev, and everything you have posted.", h1: "Messages", crumb: "Messages", lead: "Replies to your threads, replies and comments, whether they were published, and everything you have posted." },
+        zh: { title: "消息 - 别人对你帖子的回复", desc: "别人对你在 jpnotes.dev 发的帖子、评论的回复，以及你发过的所有内容。", h1: "消息", crumb: "消息", lead: "别人对你的帖子、回复和评论的回复，审核结果，以及你发过的所有内容。" },
+      };
+      for (const lang of PAGE_LANGS) {
+        const en = lang.code === "en", v = langVariant("messages", lang), m = meta[lang.code];
+        writeLangPage("messages", lang, localizePage(renderQuiz(lang, {
+          ...m, nav: "", ogImage: "og-image.png", noindex: true,
+          body: `<div id="jp-messages" style="margin-top:1rem"><p>${en ? "Loading…" : "加载中…"}</p></div>`,
+          about: "",
+          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+        }, v, "", null), lang, localizedPageIds));
+      }
+      console.log("  Generated dist/messages/");
+    }
+
     // /survey/: reader survey (site/survey.js; 2026-12-03). noindex, not in the sitemap; readers
     // reach it from the card under a finished practice set (settings-modal.js).
     {
@@ -6256,7 +6275,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         const en = lang.code === "en", v = langVariant("my-notes", lang), m = mnMeta[lang.code];
         writeLangPage("my-notes", lang, localizePage(renderQuiz(lang, {
           ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-          body: `${wbCss}${wbSwitch("my-notes", en)}<div id="jp-my-notes" data-index="${SITE_PATH}quiz/grammar-index.json" data-quiz="${SITE_PATH}quiz/{lv}.{lang}.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div>`,
+          body: `${wbCss}${wbSwitch("my-notes", en)}<p class="wb-muted" style="margin:.4rem 0 0"><a href="${SITE_PATH}${en ? "" : "zh/"}messages/">${en ? "Messages: replies to your posts and comments →" : "消息：别人对你的帖子、评论的回复 →"}</a></p><div id="jp-my-notes" data-index="${SITE_PATH}quiz/grammar-index.json" data-quiz="${SITE_PATH}quiz/{lv}.{lang}.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div>`,
           about: "",
           schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
