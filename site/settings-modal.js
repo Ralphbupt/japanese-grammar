@@ -362,7 +362,7 @@
   // ─── Share ───
   // jpShare({ url, title, text, src, anchor }): the system share sheet on touch
   // devices, otherwise a small menu (copy link, X, Weibo, Facebook, LINE) under
-  // `anchor`. Shared links carry utm_source=share so visits show up in GA.
+  // `anchor`. Shared links carry utm_source=share (+ utm_medium = how) so visits show up in GA.
   function track(n, p) { if (window.gaEvent) window.gaEvent(n, p); }
   function pageUrl() {
     var c = document.querySelector('link[rel="canonical"]');
@@ -397,13 +397,14 @@
     // utm before any #fragment (#q=<id>, a section anchor), or it is lost.
     var hash = base.indexOf('#') >= 0 ? base.slice(base.indexOf('#')) : '';
     base = hash ? base.slice(0, base.indexOf('#')) : base;
-    var url = base + (base.indexOf('?') < 0 ? '?' : '&') + 'utm_source=share' + hash;
+    // utm_medium = where it went (2026-12-03): native sheet, copy, text, qr, wechat (in-app), x, facebook, line, reddit.
+    var mk = function (med) { return base + (base.indexOf('?') < 0 ? '?' : '&') + 'utm_source=share&utm_medium=' + med + hash; };
     var title = o.title || document.title, text = o.text || '';
     var src = o.src || 'page', page = location.pathname;
-    var wechat = /MicroMessenger/i.test(navigator.userAgent);
+    var wechat = /MicroMessenger/i.test(navigator.userAgent), url = mk(wechat ? 'wechat' : 'copy');
     if (!wechat && navigator.share && window.matchMedia && matchMedia('(pointer: coarse)').matches) {
       track('share_open', { src: src, how: 'native', page: page });
-      navigator.share({ title: title, text: text, url: url })
+      navigator.share({ title: title, text: text, url: mk('native') })
         .then(function () { track('share', { src: src, method: 'native', page: page }); })
         .catch(function () {});
       return;
@@ -412,12 +413,12 @@
     track('share_open', { src: src, how: wechat ? 'wechat' : 'menu', page: page });
     var desc = (document.querySelector('meta[name="description"]') || {}).content || '';
     var msg = (text ? text + ' ' : '') + url;
-    var blurb = text ? msg : title + (desc ? '\n' + desc : '') + '\n' + url, e = encodeURIComponent;
+    var tUrl = mk('text'), blurb = text ? (text + ' ' + tUrl) : title + (desc ? '\n' + desc : '') + '\n' + tUrl, e = encodeURIComponent;
     var N = {
-      x: ['X', 'https://x.com/intent/post?text=' + e(text || title) + '&url=' + e(url)],
-      facebook: ['Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' + e(url)],
-      line: ['LINE', 'https://social-plugins.line.me/lineit/share?url=' + e(url)],
-      reddit: ['Reddit', 'https://www.reddit.com/submit?url=' + e(url) + '&title=' + e(title)]
+      x: ['X', 'https://x.com/intent/post?text=' + e(text || title) + '&url=' + e(mk('x'))],
+      facebook: ['Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' + e(mk('facebook'))],
+      line: ['LINE', 'https://social-plugins.line.me/lineit/share?url=' + e(mk('line'))],
+      reddit: ['Reddit', 'https://www.reddit.com/submit?url=' + e(mk('reddit')) + '&title=' + e(title)]
     };
     // Inside WeChat its own ··· menu is the way to share (to a chat or Moments).
     var items = wechat ? ['hint', 'copy'] : en ? ['copy', 'x', 'facebook', 'line', 'reddit'] : ['copy', 'qr', 'text', 'x'];
@@ -455,7 +456,7 @@
     };
     var showQr = function () {
       var draw = function () {
-        var q = window.qrcode(0, 'M'); q.addData(url); q.make();
+        var q = window.qrcode(0, 'M'); q.addData(mk('qr')); q.make();
         m.innerHTML = '<div class="sm-qr">' + q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }) + '</div>' +
           '<p class="sm-hint">用微信扫一扫打开，再点右上角「···」→ 分享到朋友圈 / 发送给朋友</p>';
         place();
