@@ -7,6 +7,19 @@
 **The short answer: the JLPT does not publish its full past test papers for free**, and most "JLPT past paper PDF" collections online are pirated scans. What the official site (jlpt.jp) does give away is three sets of **official sample questions** — two of them **taken from real tests held since the 2010 revision** — with answers, listening scripts and audio, for every level from N5 to N1. This page lists those official files level by level as direct links, explains how to use them, and what to practise next here: grammar from past tests ranked by how often it appeared, timed mock tests, and thousands of practice questions by item type.
 :::
 
+:::zh
+<div class="go-lv">
+<p><b>想现在就做一套？</b>本站的模拟题按正式考试的题型、题数和时间出题，交卷自动判分，估算各部分分数和能否合格；练习题按题型分，每题都有解析。都免费，不用注册。</p>
+<div class="go-lv-rows"><div class="go-lv-row"><span class="go-lv-n">N5</span><a class="go-main" data-cta="pp-mock" href="/n5-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n5-practice/">练习题</a></div><div class="go-lv-row"><span class="go-lv-n">N4</span><a class="go-main" data-cta="pp-mock" href="/n4-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n4-practice/">练习题</a></div><div class="go-lv-row"><span class="go-lv-n">N3</span><a class="go-main" data-cta="pp-mock" href="/n3-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n3-practice/">练习题</a></div><div class="go-lv-row"><span class="go-lv-n">N2</span><a class="go-main" data-cta="pp-mock" href="/n2-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n2-practice/">练习题</a></div><div class="go-lv-row"><span class="go-lv-n">N1</span><a class="go-main" data-cta="pp-mock" href="/n1-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n1-practice/">练习题</a></div></div>
+</div>
+:::
+:::en
+<div class="go-lv">
+<p><b>Want to take a test now?</b> Our mock tests follow the real test's item types, number of questions and time limits, are marked when you hand them in and estimate your section scores and whether you'd pass. Practice questions go by item type, each with an explanation. Free, no sign-up.</p>
+<div class="go-lv-rows"><div class="go-lv-row"><span class="go-lv-n">N5</span><a class="go-main" data-cta="pp-mock" href="/n5-mock-test/">Mock test</a><a data-cta="pp-prac" href="/n5-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N4</span><a class="go-main" data-cta="pp-mock" href="/n4-mock-test/">Mock test</a><a data-cta="pp-prac" href="/n4-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N3</span><a class="go-main" data-cta="pp-mock" href="/n3-mock-test/">Mock test</a><a data-cta="pp-prac" href="/n3-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N2</span><a class="go-main" data-cta="pp-mock" href="/n2-mock-test/">Mock test</a><a data-cta="pp-prac" href="/n2-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N1</span><a class="go-main" data-cta="pp-mock" href="/n1-mock-test/">Mock test</a><a data-cta="pp-prac" href="/n1-practice/">Practice</a></div></div>
+</div>
+:::
+
 ## 官方免费样题（选自真题）：2018 年版||Official Practice Workbook Vol. 2 (2018) — Real Test Questions
 
 :::zh

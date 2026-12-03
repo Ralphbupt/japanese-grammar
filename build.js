@@ -7048,6 +7048,15 @@ const CSS = minifyCss(`
 /* Study-on-the-go line under a lesson (listenLine) */
 .listen-line { margin: 1.6rem 0 0; color: var(--text-muted); font-size: .95rem; }
 .listen-line a { color: var(--link); }
+/* Level picker written into a guide's markdown (<div class="go-lv">, /jlpt-past-papers/) */
+.go-lv { margin: 1.2rem 0 1.6rem; padding: .9rem 1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-2); }
+.go-lv p { margin: 0 0 .7rem; }
+.go-lv-rows { display: flex; flex-wrap: wrap; gap: .55rem 1.4rem; }
+.go-lv-row { display: flex; align-items: center; gap: .4rem; }
+.go-lv-n { font-weight: 700; min-width: 1.9em; }
+.go-lv a { display: inline-block; white-space: nowrap; padding: .25rem .6rem; border-radius: 6px; text-decoration: none; font-size: .92rem; border: 1px solid var(--ui); color: var(--ui); }
+.go-lv a.go-main { background: var(--ui); color: var(--ui-on); }
+.go-lv a:hover { background: var(--ui-soft); color: var(--ui); }
 /* Affiliate card (PR) */
 .aff-side { position: fixed; right: 16px; top: auto; bottom: calc(16px + var(--sab, env(safe-area-inset-bottom, 0px))); z-index: 30; width: 210px; box-sizing: border-box; margin: 0; padding: .75rem .85rem; font-size: .84rem; border-style: solid; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
 .aff-side .aff-btn { padding: .35rem .75rem; font-size: .82rem; }

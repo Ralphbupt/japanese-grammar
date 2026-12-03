@@ -237,6 +237,12 @@
     var a = e.target.closest && e.target.closest('a[data-listen]');
     if (a && window.gaEvent) window.gaEvent('listen_link', { el: a.getAttribute('data-where') || '', to: a.getAttribute('data-listen') });
   }, true);
+  // Calls to action written into a guide's markdown (2026-12-04: the level picker at
+  // the top of /jlpt-past-papers/): <a data-cta="<name>"> → cta_click {cta, to, page}.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-cta]');
+    if (a && window.gaEvent) window.gaEvent('cta_click', { cta: a.getAttribute('data-cta'), to: (a.getAttribute('href') || '').replace(/^\/zh\//, '/'), page: location.pathname });
+  }, true);
   // jpnotes browser extension (2026-12-01, ~/japanese/extension): its content script
   // writes the words saved on other sites into jp_quiz_v1 → words and posts this.
   // Reload the practice app's state from storage (or it would save over them),
