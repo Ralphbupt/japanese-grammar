@@ -2248,8 +2248,8 @@
         if (!x.n && att.mode !== 'full') return;   // a part this sitting doesn't cover
         var p = test.scoring.filter(function (s) { return s.key === x.key; })[0];
         sum += x.score;
-        h += '<div class="q-scoreline"><span>' + esc(p.ja) + '<br><small class="q-muted">' + esc(bi(p)) + '</small></span><b>' + x.score + '<small>/' + x.max + '</small></b>' +
-          (att.mode === 'full' ? '<span class="' + (x.score >= x.min ? 'q-v-ok' : 'q-v-bad') + '">' + (x.score >= x.min ? '✓ ' + t('过了 ' + x.min + ' 分单科线', 'above the ' + x.min + ' minimum') : '✗ ' + t('差 ' + (x.min - x.score) + ' 分到单科线 ' + x.min, (x.min - x.score) + ' short of the ' + x.min + ' minimum')) + '</span>' : '<span class="q-muted">' + x.ok + '/' + x.n + t(' 题', ' right') + '</span>') + '</div>';
+        h += '<div class="q-scoreline"><span>' + esc(p.ja) + '<br><small class="q-muted">' + esc(bi(p)) + '</small></span><b>' + (att.mode === 'full' ? x.score + '<small>/' + x.max + '</small>' : x.ok + '<small>/' + x.n + '</small>') + '</b>' +
+          (att.mode === 'full' ? '<span class="' + (x.score >= x.min ? 'q-v-ok' : 'q-v-bad') + '">' + (x.score >= x.min ? '✓ ' + t('过了 ' + x.min + ' 分单科线', 'above the ' + x.min + ' minimum') : '✗ ' + t('差 ' + (x.min - x.score) + ' 分到单科线 ' + x.min, (x.min - x.score) + ' short of the ' + x.min + ' minimum')) + '</span>' : '<span class="q-muted">' + t('答对 ', '') + Math.round(x.ok / x.n * 100) + '%' + t('（只做了这一部分，不换算成 ' + x.max + ' 分）', ' right (one part only, not scaled to ' + x.max + ')') + '</span>') + '</div>';
       });
       // With a listening sitting the estimate covers every part: pass or not.
       var hasL = att.score.some(function (x) { return x.key === 'choukai'; });
@@ -2262,7 +2262,7 @@
         h += '<p class="q-listen">' + t('聴解未测（听力题还在规划中）。', 'Listening isn’t included (listening questions are planned). ') + (need > L.max ? t('按这个分数，聴解满分也达不到总分线 ' + test.pass + '。', 'At this score even full marks in listening wouldn’t reach the ' + test.pass + ' pass mark.') :
           t('要合格，聴解需要 ≥ ' + need + ' / ' + L.max + ' 分（总分线 ' + test.pass + '，聴解单科线 ' + L.min + '）。', 'To pass you’d need ≥ ' + need + ' / ' + L.max + ' in listening (pass mark ' + test.pass + ', listening minimum ' + L.min + ').')) + '</p>';
       }
-      h += '<p class="q-muted q-small">' + t('估算：按答对比例换算。真考是等化计分，实际分数会有出入。', 'Estimate: share of questions right, scaled. The real test is equated, so your actual score will differ.') + '</p>';
+      if (att.mode === 'full') h += '<p class="q-muted q-small">' + t('估算：按答对比例换算。真考是等化计分，实际分数会有出入。', 'Estimate: share of questions right, scaled. The real test is equated, so your actual score will differ.') + '</p>';
       // By もんだい
       h += '<h3>' + t('各题型', 'By question type') + '</h3><table class="q-table q-bytype"><tr><th></th><th>' + t('题型', 'Type') + '</th><th>' + t('对', 'Right') + '</th><th>' + t('猜对', 'Guessed') + '</th><th></th></tr>';
       test.sections.forEach(function (sec, si) {
