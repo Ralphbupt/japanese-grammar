@@ -113,8 +113,11 @@
       });
       atts.sort(function (p, r) { return p.start - r.start; });
       var cur = x.current && y.current ? (x.current.start >= y.current.start ? x.current : y.current) : (x.current || y.current || null);
-      if (cur && seen[cur.start]) cur = null;
+      // dropped: start of the latest discarded attempt, so 放弃这次 on one device isn't undone by the other's copy.
+      var dropped = Math.max(x.dropped || 0, y.dropped || 0);
+      if (cur && (seen[cur.start] || cur.start <= dropped)) cur = null;
       out.mock[id] = { current: cur, attempts: atts };
+      if (dropped) out.mock[id].dropped = dropped;
     });
     out.cards = {};
     keys(a.cards, b.cards).forEach(function (k) {

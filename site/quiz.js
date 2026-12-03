@@ -2375,7 +2375,7 @@
     else if (act === 'm-intro') mockIntro(setById(k));
     else if (act === 'm-start') mockStart(k);
     else if (act === 'm-resume') { var set = setById(k); loadTest(set).then(function (test) { M = { set: set, test: test }; var c = cur2(); if (!c.secStart) { c.secStart = Date.now(); save(); } if (c.pauseAt) { mockSection(); pause(false); } else mockSection(); }).catch(loadFail); }
-    else if (act === 'm-drop') { if (window.confirm(t('放弃这次作答？', 'Discard this attempt?'))) { mstate(k).current = null; save(); mockList(); } }
+    else if (act === 'm-drop') { if (window.confirm(t('放弃这次作答？', 'Discard this attempt?'))) { var ms = mstate(k); if (ms.current) ms.dropped = Math.max(ms.dropped || 0, ms.current.start); ms.current = null; save(); mockList(); } }
     else if (act === 'm-result') lastResult(setById(k));
     else if (act === 'm-fav') {
       var fs = setById(k), fa = mstate(k).attempts.slice(-1)[0] || { mode: 'full', answers: {} };
