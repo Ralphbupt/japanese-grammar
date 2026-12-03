@@ -655,3 +655,4 @@ body.quiz-busy .quiz-about { display: none; }
 #quiz-app .q-today-info { flex: 1 1 auto; min-width: 0; }
 #quiz-app details.q-set { flex: none; margin: 0 0 0 auto; padding: 0; border: 0; background: none; box-shadow: none; }
 #quiz-app details.q-set > summary { padding: .1rem 0 .1rem .4rem; margin: 0; border: 0; background: none; font-weight: 400; font-size: .85rem; white-space: nowrap; }
+.q-tag-done { border-color: var(--border); color: var(--text-muted); font-weight: 500; margin-left: .4em; }

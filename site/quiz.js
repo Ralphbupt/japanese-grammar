@@ -1981,6 +1981,11 @@
   var SETS = MOCK ? JSON.parse(app.getAttribute('data-sets')) : [];
   var M = null;        // { set, test, mode, secs: [section index…], si, qi, timer }
   var AWAY_GRACE = 60000;   // longer in the background than this pauses the clock and marks the attempt informal
+  // 做过 tag on a 只做 / 整套 button: the last attempt in that mode and its right count.
+  function doneTag(id, mode) {
+    var a = mstate(id).attempts.filter(function (x) { return x.mode === mode; }).pop();
+    return a ? ' <small class="q-tag q-tag-done">' + t('做过 ', 'Done ') + a.total + '/' + a.n + '</small>' : '';
+  }
   function mstate(id) { return S.mock[id] || (S.mock[id] = { current: null, attempts: [] }); }
   function fmt(ms) { var s = Math.max(0, Math.ceil(ms / 1000)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
   function setName(set) { return set.title ? esc(set.title) : t('第 ' + set.n + ' 套', 'Test ' + set.n); }
@@ -2090,8 +2095,8 @@
         '<li>' + t('每节时间到自动结束。不会的题先猜一个——空着也算错。', 'Each section ends when its time is up. Guess rather than leave a blank — blanks count as wrong.') + '</li>' +
         '<li>' + t('可以暂停；切到别的 App 超过 1 分钟会自动暂停。暂停过的成绩标为“非正式”。', 'You can pause; leaving the page for over a minute pauses it too. A paused attempt is marked informal.') + '</li>' +
         (test.sections.some(function (sec) { return sec.listening; }) ? '<li>' + t('聴解和真考一样：点一次开始，录音按顺序每题只放一次，不能回放；每题之后有几秒作答时间。请打开声音，最好戴耳机。', 'Listening works like the real test: one tap starts it, each recording plays once, in order, with no replay, and a few seconds to answer after each. Turn the sound on; headphones help.') + '</li>' : '') + '</ul>' +
-        '<div class="q-actions q-start"><button class="q-btn q-btn-primary q-btn-big" data-act="m-start" data-k="full">' + t('整套开始', 'Start the full test') + '</button>' +
-        test.sections.map(function (sec, i) { return i; }).sort(function (i, j) { var a = test.sections[i], b = test.sections[j]; return ((a.part ? a.of : i) - (b.part ? b.of : j)) || (i - j); }).map(function (i) { var sec = test.sections[i]; return '<button class="q-btn' + (sec.sub ? ' q-btn-sub' : sec.part ? ' q-btn-part' : '') + '" data-act="m-start" data-k="' + i + '">' + t('只做：', 'Only: ') + esc(sec.ja) + ' <small class="q-muted">' + sec.minutes + t(' 分钟', ' min') + '</small></button>'; }).join('') + '</div></div>';
+        '<div class="q-actions q-start"><button class="q-btn q-btn-primary q-btn-big" data-act="m-start" data-k="full">' + t('整套开始', 'Start the full test') + doneTag(set.id, 'full') + '</button>' +
+        test.sections.map(function (sec, i) { return i; }).sort(function (i, j) { var a = test.sections[i], b = test.sections[j]; return ((a.part ? a.of : i) - (b.part ? b.of : j)) || (i - j); }).map(function (i) { var sec = test.sections[i]; return '<button class="q-btn' + (sec.sub ? ' q-btn-sub' : sec.part ? ' q-btn-part' : '') + '" data-act="m-start" data-k="' + i + '">' + t('只做：', 'Only: ') + esc(sec.ja) + ' <small class="q-muted">' + sec.minutes + t(' 分钟', ' min') + '</small>' + doneTag(set.id, String(i)) + '</button>'; }).join('') + '</div></div>';
       M = { set: set, test: test };
       app.innerHTML = h;
     }).catch(loadFail);
