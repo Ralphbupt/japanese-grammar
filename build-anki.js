@@ -892,7 +892,18 @@ function shareApkg(link, filename) {
   // running kuroshiro from two language runtimes and guarantees the
   // .apkg cards have identical content to the .txt cards.
   fs.mkdirSync(path.join(__dirname, "dist", "quiz"), { recursive: true });
+  // 接続 per point on the cards' back (reader feedback 2026-12-05 asked for the
+  // formula): the clean one-line forms written for the grammar audio notes
+  // (questions/grammar-audio/src/*.json, key "lessonNN:term"). Overview / review
+  // cards have none and show nothing.
+  const FORMS = {};
+  const gaSrc = path.join(__dirname, "questions", "grammar-audio", "src");
+  if (fs.existsSync(gaSrc)) for (const f of fs.readdirSync(gaSrc)) {
+    if (!/^n\d.*\.json$/.test(f)) continue;
+    for (const x of JSON.parse(fs.readFileSync(path.join(gaSrc, f), "utf-8"))) if (x.key && x.form) FORMS[x.key] = x.form;
+  }
   for (const [level, cards] of Object.entries(onlineCards)) {
+    for (const c of cards) { const f = FORMS["lesson" + c.id]; if (f && f.zh && f.zh.length) c.form = f; }
     if (cards.length) fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${level.toLowerCase()}-cards.json`), JSON.stringify(cards), "utf-8");
   }
   // /my-grammar/ (site/my-grammar.js): every level's cards in one small index —

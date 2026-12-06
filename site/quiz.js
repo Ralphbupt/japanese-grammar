@@ -2909,6 +2909,11 @@
     x.due = n + x.ivl * DAY_MS;
     return x;
   }
+  // 接続 (c.form = { zh: [...], en: [...] }), one line per pattern.
+  function formHtml(c) {
+    var f = c.form && (EN ? c.form.en : c.form.zh);
+    return f && f.length ? '<div class="q-flash-form"><span class="q-muted">' + t('接续', 'Form') + '</span><div lang="ja">' + f.map(function (x) { return '<div>' + esc(x) + '</div>'; }).join('') + '</div></div>' : '';
+  }
   function audioBtn(a) { return a ? ' <button class="q-link" data-act="c-audio" data-k="' + esc(a) + '" aria-label="' + t('播放', 'Play') + '">🔊</button>' : ''; }
   function showBack() {
     var c = cq.c, x = S.cards[cq.key], back = app.querySelector('.q-flash-back');
@@ -2917,11 +2922,12 @@
       // The sentence with the answer filled in and highlighted, then the point.
       app.querySelector('.q-flash-cloze').innerHTML = cq.ex.ja + audioBtn(cq.ex.audio);
       app.querySelector('.q-flash-hinttext').textContent = (EN ? cq.ex.en : cq.ex.zh) || '';
-      h += '<p class="q-flash-pt"><b lang="ja">' + esc(bi(c.term)) + '</b>' + (bi(c.desc) ? ' — ' + esc(bi(c.desc)) : '') + '</p>';
+      h += '<p class="q-flash-pt"><b lang="ja">' + esc(bi(c.term)) + '</b>' + (bi(c.desc) ? ' — ' + esc(bi(c.desc)) : '') + '</p>' + formHtml(c);
       var others = c.cloze.filter(function (e) { return e !== cq.ex; }).slice(0, 2);
       if (others.length) h += '<ul class="q-flash-ex">' + others.map(function (e) { return '<li><span lang="ja">' + e.ja + '</span>' + audioBtn(e.audio) + '<br><span class="q-muted">' + esc(EN ? e.en : e.zh) + '</span></li>'; }).join('') + '</ul>';
     } else {
       if (bi(c.desc)) h += '<p class="q-flash-desc">' + esc(bi(c.desc)) + '</p>';
+      h += formHtml(c);
       // meaning is HTML built from the lesson markdown (tables, bold, lists).
       if (bi(c.meaning)) h += '<div class="q-flash-meaning">' + bi(c.meaning) + '</div>';
       if (c.ex.length) h += '<ul class="q-flash-ex">' + c.ex.map(function (e) {

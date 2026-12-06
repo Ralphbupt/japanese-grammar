@@ -320,6 +320,8 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 .q-flash-hint { margin-bottom: 1.5rem; }
 .q-flash-back { text-align: left; border-top: 1px solid var(--border); padding-top: 1rem; line-height: 1.8; }
 .q-flash-desc { font-weight: 600; }
+.q-flash-form { display: flex; gap: .6rem; align-items: baseline; margin: .4rem 0; }
+.q-flash-form > span { flex: none; font-size: .88em; }
 .q-flash-ex { padding-left: 1.1rem; }
 .q-flash-ex li { margin: .5rem 0; }
 .q-flash-ex [lang="ja"] { font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, serif; font-size: 1.05rem; line-height: 2.1; }
