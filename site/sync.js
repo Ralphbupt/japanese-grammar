@@ -552,8 +552,10 @@
       }
       return '';
     }
-    var li = (x.l || []).filter(function (k) { return EXTRAS[k]; }).map(function (k) {
-      var e = EXTRAS[k];
+    // An entry is a known key, or an object the server spells out itself ({ h: href, zh, en }) —
+    // private pages whose names don't belong in this public file.
+    var li = (x.l || []).filter(function (k) { return EXTRAS[k] || (k && typeof k === 'object' && /^\/[\w\/?=&-]*$/.test(k.h || '')); }).map(function (k) {
+      var e = typeof k === 'object' ? [k.h, k.zh || k.en, k.en || k.zh] : EXTRAS[k];
       return '<li><a href="' + (typeof e[0] === 'string' ? e[0] : t(e[0][0], e[0][1])) + '">' + esc(t(e[1], e[2])) + ' →</a></li>';
     });
     return li.length ? '<section class="acct-card"><p class="acct-title">' + t('受邀页面', 'Invited pages') + '</p><ul class="acct-levels acct-links">' + li.join('') + '</ul></section>' : '';
