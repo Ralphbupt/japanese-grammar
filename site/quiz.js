@@ -2196,19 +2196,39 @@
       cell.classList.toggle('q-cell-flag', !!c.flagsQ[x]);
     });
   }
-  function endSection(timeUp) {
+  // In-page confirm instead of window.confirm: in-app browsers (Android WebView
+  // without a dialog handler) return false without showing anything, so the
+  // button seemed dead (reader feedback 2026-12-05, /n5-mock-test/).
+  function askBox(msg, yes, onYes) {
+    var old = document.querySelector('.q-confirm'); if (old) old.remove();
+    var box = document.createElement('div');
+    box.className = 'q-confirm'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
+    box.innerHTML = '<div class="q-card"><p>' + esc(msg) + '</p><div class="q-actions"><button class="q-btn" data-ask="no">' + t('取消', 'Cancel') + '</button><button class="q-btn q-btn-primary" data-ask="yes">' + esc(yes) + '</button></div></div>';
+    function close() { box.remove(); document.removeEventListener('keydown', key, true); }
+    function key(e) { if (e.key === 'Escape') { close(); } else if (e.key === 'Enter') { close(); onYes(); } else return; e.preventDefault(); e.stopPropagation(); }
+    box.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-ask]');
+      if (!b && e.target !== box) return;
+      close(); if (b && b.getAttribute('data-ask') === 'yes') onYes();
+    });
+    document.addEventListener('keydown', key, true);
+    app.appendChild(box);   // inside #quiz-app, where the card colours are defined
+    box.querySelector('[data-ask="yes"]').focus();
+  }
+  function endSection(timeUp, asked) {
     var c = cur2(), ids = secIds(curSec());
     if (!timeUp) {
       var open = ids.filter(function (x) { return !c.answers[x] || c.answers[x].c == null; }).length;
       var flagged = ids.filter(function (x) { return c.flagsQ[x]; }).length;
-      if ((open || flagged) && !window.confirm(t('还有 ' + open + ' 题没答、' + flagged + ' 题标记了。确定结束这一节？', open + ' unanswered, ' + flagged + ' flagged. End this section anyway?'))) return;
+      if (open || flagged) return askBox(t('还有 ' + open + ' 题没答、' + flagged + ' 题标记了。确定结束这一节？', open + ' unanswered, ' + flagged + ' flagged. End this section anyway?'),
+        c.si < c.secs.length - 1 ? t('结束本节', 'End section') : t('交卷', 'Submit'), function () { var c3 = cur2(); if (c3 && c3.si === c.si && c3.secStart) endSection(true, true); });   // not if time ran out meanwhile
     }
     c.used[c.si] = Math.min(curSec().minutes * 60000, Date.now() - c.secStart - c.pausedMs);
     stopTimer();
     ckStop();
     if (c.si < c.secs.length - 1) {
       c.si++; c.at = 0; c.pausedMs = 0; c.secStart = null; save();
-      app.innerHTML = '<div class="q-card q-break"><h2>' + (timeUp ? t('时间到。', 'Time’s up. ') : '') + t('这一节结束', 'Section done') + '</h2><p>' + t('休息一下。下一节：', 'Take a break. Next: ') + esc(curSec().ja) + '（' + curSec().minutes + t(' 分钟', ' min') + '）</p><button class="q-btn q-btn-primary q-btn-big" data-act="m-next">' + t('开始下一节', 'Start the next section') + '</button></div>';
+      app.innerHTML = '<div class="q-card q-break"><h2>' + (timeUp && !asked ? t('时间到。', 'Time’s up. ') : '') + t('这一节结束', 'Section done') + '</h2><p>' + t('休息一下。下一节：', 'Take a break. Next: ') + esc(curSec().ja) + '（' + curSec().minutes + t(' 分钟', ' min') + '）</p><button class="q-btn q-btn-primary q-btn-big" data-act="m-next">' + t('开始下一节', 'Start the next section') + '</button></div>';
     } else submitMock();
   }
   function submitMock() {
@@ -2380,7 +2400,7 @@
     else if (act === 'm-intro') mockIntro(setById(k));
     else if (act === 'm-start') mockStart(k);
     else if (act === 'm-resume') { var set = setById(k); loadTest(set).then(function (test) { M = { set: set, test: test }; var c = cur2(); if (!c.secStart) { c.secStart = Date.now(); save(); } if (c.pauseAt) { mockSection(); pause(false); } else mockSection(); }).catch(loadFail); }
-    else if (act === 'm-drop') { if (window.confirm(t('放弃这次作答？', 'Discard this attempt?'))) { var ms = mstate(k); if (ms.current) ms.dropped = Math.max(ms.dropped || 0, ms.current.start); ms.current = null; save(); mockList(); } }
+    else if (act === 'm-drop') askBox(t('放弃这次作答？', 'Discard this attempt?'), t('放弃', 'Discard'), function () { var ms = mstate(k); if (ms.current) ms.dropped = Math.max(ms.dropped || 0, ms.current.start); ms.current = null; save(); mockList(); });
     else if (act === 'm-result') lastResult(setById(k));
     else if (act === 'm-fav') {
       var fs = setById(k), fa = mstate(k).attempts.slice(-1)[0] || { mode: 'full', answers: {} };

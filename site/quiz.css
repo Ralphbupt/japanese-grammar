@@ -291,6 +291,9 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 .q-nav { margin-top: 1.2rem; }
 .q-break { text-align: center; }
 .q-paused { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: calc(1rem + var(--sat, 0px)) calc(1rem + var(--sar, 0px)) calc(1rem + var(--sab, 0px)) calc(1rem + var(--sal, 0px)); background: var(--bg); }
+.q-confirm { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 1rem; background: rgba(0,0,0,.45); }
+.q-confirm .q-card { max-width: 400px; width: 100%; margin: 0; border: 1px solid var(--border); border-radius: var(--radius-xl, 12px); background: var(--card-bg); padding: 1.2rem 1.1rem; }
+.q-confirm .q-actions { justify-content: flex-end; }
 .q-paused .q-card { max-width: 420px; text-align: center; }
 .q-scoreline { display: grid; grid-template-columns: 1fr auto; gap: .2rem 1rem; align-items: center; padding: .8rem 0; border-bottom: 1px solid var(--border); }
 .q-scoreline b { font-size: 2rem; font-variant-numeric: tabular-nums; }
