@@ -308,7 +308,8 @@
         '<p class="aff-h"><span class="aff-pr">PR</span>' + t2('找日语老师一对一练', '1-on-1 Japanese tutors') + '</p>' +
         '<p>' + t2('按价格和时间挑老师，先上一节便宜的体验课。', 'Pick by price and schedule; start with a cheap trial.') + '</p>' +
         '<p class="aff-offer">' + t2('新用户首次购课送 10 美元积分', 'New users: $10 credit on first purchase') + '</p>' +
-        '<p><a class="aff-btn" href="' + AFF[SP] + '" target="_blank" rel="sponsored noopener" data-aff="' + SP + '" data-where="side">' + t2('看看 ' + NAME + ' →', 'Browse ' + NAME + ' →') + '</a></p>';   // PR badge = the disclosure (owner 2026-12-07)
+        '<p><a class="aff-btn" href="' + AFF[SP] + '" target="_blank" rel="sponsored noopener" data-aff="' + SP + '" data-where="side">' + t2('看看 ' + NAME + ' →', 'Browse ' + NAME + ' →') + '</a></p>' +
+        '<p class="aff-note">' + t2('广告：经此链接购课本站得佣金。', 'Ad: jpnotes earns a commission.') + '</p>';
       el.querySelector('.aff-x').addEventListener('click', function () {
         try { localStorage.setItem(KEY, String(Date.now() + 7 * 86400e3)); } catch (e) {}
         el.remove(); el = null;
@@ -328,7 +329,8 @@
       el.hidden = w < 128 || inlineOn || document.body.classList.contains('ai-open');
       if (!el.hidden) { el.style.width = w + 'px'; el.style.right = Math.max(16, Math.round((gutter - w) / 2)) + 'px'; var nar = w < 180; el.classList.toggle('aff-narrow', nar);
         el.querySelector('.aff-h').lastChild.nodeValue = nar ? t2('一对一日语老师', '1-on-1 tutors') : t2('找日语老师一对一练', '1-on-1 Japanese tutors');
-        el.querySelector('.aff-btn').textContent = nar ? NAME + ' →' : t2('看看 ' + NAME + ' →', 'Browse ' + NAME + ' →'); }
+        el.querySelector('.aff-btn').textContent = nar ? NAME + ' →' : t2('看看 ' + NAME + ' →', 'Browse ' + NAME + ' →');
+        el.querySelector('.aff-note').textContent = nar ? t2('广告 · 本站得佣金', 'Ad · we earn a commission') : t2('广告：经此链接购课本站得佣金。', 'Ad: jpnotes earns a commission.'); }
     }
     function start() {
       if (!document.querySelector('article.lesson, #quiz-app')) return;

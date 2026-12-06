@@ -1720,7 +1720,8 @@
       // italki allows this offer in promotions (affiliate guide 2026-02); affSwap() drops it on Preply cards.
       '<p class="aff-offer">' + t('新用户经这个链接注册，第一次购课后 48 小时内会收到 10 美元的 italki 课时积分。', 'New to italki? Sign up through this link and you get $10 in italki credit within 48 hours of your first purchase.') + '</p>' +
       '<p><a class="aff-btn" href="' + AFF_ITALKI + '" target="_blank" rel="sponsored noopener" data-aff="italki" data-where="' + where + '">' + t('看看 italki 上的日语老师 →', 'Browse Japanese tutors on italki →') + '</a></p>' +
-      '</aside>';   // the PR badge in the heading is the disclosure (owner 2026-12-07: no commission sentence)
+      // No "your price is the same" (owner 2026-12-07): the $10 credit means new users pay less.
+      '<p class="aff-note">' + t('广告：通过这个链接购课，本站会得到一笔佣金。', 'Ad: if you book through this link, jpnotes earns a commission.') + '</p></aside>';
   }
   function shareBtn() { return window.jpShare && !PAST ? '<button class="q-btn" data-act="share">' + t('分享成绩', 'Share my score') + '</button>' : ''; }
   function shareScore(el) {
