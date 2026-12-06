@@ -122,12 +122,12 @@
       "lesson86#2"
     ],
     "difficulty": 2,
-    "stem": "これほどの被害を出した以上、経営陣は責任を問われ（　）。",
+    "stem": "これほどの被害を出した以上、経営陣は責任を（　）。",
     "options": [
-      "てやまない",
-      "てはばからない",
-      "てしかるべきだ",
-      "てたまらない"
+      "問われてやまない",
+      "問われてはばからない",
+      "問われてしかるべきだ",
+      "問われてたまらない"
     ],
     "answer": 2,
     "full": "これほどの被害を出した以上、経営陣は責任を問われてしかるべきだ。",
@@ -136,21 +136,21 @@
       "en": "Having caused this much damage, the management ought to be held responsible."
     },
     "why": {
-      "zh": "线索：「これほどの被害を出した以上」提出理由，空格前是被动「問われ」（「責任を問われる」＝被追究责任），在评论经营层理应受到的对待。\n规则：「动词て形＋しかるべきだ」＝从道理上看理应……，常用被动「〜されてしかるべきだ」，多评论他人或组织，常暗含批评。",
-      "en": "Clue: 「これほどの被害を出した以上」 gives the reason, and the blank follows the passive 「問われ」 (「責任を問われる」 = be held responsible): a comment on what the management deserves.\nRule: 「て-form ＋ しかるべきだ」 = by rights ought to …, often with a passive 「〜されてしかるべきだ」; it usually comments on others or organisations, often with a note of criticism."
+      "zh": "线索：「これほどの被害を出した以上」提出理由，空格前是「責任を」（「責任を問われる」＝被追究责任），在评论经营层理应受到的对待。\n规则：「动词て形＋しかるべきだ」＝从道理上看理应……，常用被动「〜されてしかるべきだ」，多评论他人或组织，常暗含批评。",
+      "en": "Clue: 「これほどの被害を出した以上」 gives the reason, and 「責任を」 comes before the blank (「責任を問われる」 = be held responsible): a comment on what the management deserves.\nRule: 「て-form ＋ しかるべきだ」 = by rights ought to …, often with a passive 「〜されてしかるべきだ」; it usually comments on others or organisations, often with a note of criticism."
     },
     "wrong": [
       {
-        "zh": "「てやまない」只接「願う・祈る・愛する」等感情动词，不接「問われ」。",
-        "en": "「てやまない」 only follows feeling verbs like 願う, 祈る, 愛する, not 「問われ」."
+        "zh": "「てやまない」只接「願う・祈る・愛する」等感情动词，不接「問われる」。",
+        "en": "「てやまない」 only follows feeling verbs like 願う, 祈る, 愛する, not 「問われる」."
       },
       {
-        "zh": "「てはばからない」接「言う・公言する」等“说”类动词，不接「問われ」。",
-        "en": "「てはばからない」 follows verbs of saying like 言う, 公言する, not 「問われ」."
+        "zh": "「てはばからない」接「言う・公言する」等“说”类动词，不接「問われる」。",
+        "en": "「てはばからない」 follows verbs of saying like 言う, 公言する, not 「問われる」."
       },
       null,
       {
-        "zh": "「てたまらない」表示感觉、情绪“受不了”，不接「問われ」。",
+        "zh": "「てたまらない」表示感觉、情绪“受不了”，不接「問われる」。",
         "en": "「てたまらない」 is for feelings or sensations, not 「問われる」."
       }
     ]
@@ -354,12 +354,12 @@
       "lesson86#4"
     ],
     "difficulty": 2,
-    "stem": "会社の車をぶつけてしまった。黙っていてもいずれ分かることだし、上司に報告し（　）。",
+    "stem": "会社の車をぶつけてしまった。黙っていてもいずれ分かることだし、上司に（　）。",
     "options": [
-      "ないものでもない",
-      "ないでもない",
-      "ないではすまない",
-      "ずにすむ"
+      "報告しないものでもない",
+      "報告しないでもない",
+      "報告しないではすまない",
+      "報告せずにすむ"
     ],
     "answer": 2,
     "full": "会社の車をぶつけてしまった。黙っていてもいずれ分かることだし、上司に報告しないではすまない。",
@@ -382,8 +382,8 @@
       },
       null,
       {
-        "zh": "「ずにすむ」要接「報告せ」（「報告せずにすむ」），「報告しずに」接续错误；意思也相反。",
-        "en": "「ずにすむ」 needs 「報告せ」 (「報告せずにすむ」); 「報告しずに」 is malformed, and the meaning is the opposite."
+        "zh": "「せずにすむ」是“不用报告就过去了”，和「いずれ分かる」所说的必须报告正相反。",
+        "en": "「せずにすむ」 (get by without reporting) is the opposite of what 「いずれ分かる」 implies."
       }
     ]
   },
@@ -394,12 +394,12 @@
       "lesson86#4"
     ],
     "difficulty": 2,
-    "stem": "大切なお客様の注文を間違えて届けてしまった。担当者として、直接お詫びに伺わ（　）だろう。",
+    "stem": "大切なお客様の注文を間違えて届けてしまった。担当者として、直接お詫びに（　）だろう。",
     "options": [
-      "ないではいられない",
-      "ないではすまない",
-      "ないものでもない",
-      "ずにすむ"
+      "伺わないではいられない",
+      "伺わないではすまない",
+      "伺わないものでもない",
+      "伺わずにすむ"
     ],
     "answer": 1,
     "full": "大切なお客様の注文を間違えて届けてしまった。担当者として、直接お詫びに伺わないではすまないだろう。",
@@ -470,12 +470,12 @@
       "lesson86#5"
     ],
     "difficulty": 2,
-    "stem": "報酬次第では、その依頼を引き受け（　）。",
+    "stem": "報酬次第では、その依頼を（　）。",
     "options": [
-      "ないではすまない",
-      "ないものでもない",
-      "ないではいられない",
-      "ずにはおかない"
+      "引き受けないではすまない",
+      "引き受けないものでもない",
+      "引き受けないではいられない",
+      "引き受けずにはおかない"
     ],
     "answer": 1,
     "full": "報酬次第では、その依頼を引き受けないものでもない。",
@@ -510,12 +510,12 @@
       "lesson86#5"
     ],
     "difficulty": 2,
-    "stem": "はっきりとは言えないが、最近、彼に避けられている気がし（　）。",
+    "stem": "はっきりとは言えないが、最近、彼に避けられている（　）。",
     "options": [
-      "ないではすまない",
-      "てやまない",
-      "ないものでもない",
-      "ないでもない"
+      "気がしないではすまない",
+      "気がしてやまない",
+      "気がしないものでもない",
+      "気がしないでもない"
     ],
     "answer": 3,
     "full": "はっきりとは言えないが、最近、彼に避けられている気がしないでもない。",
@@ -524,8 +524,8 @@
       "en": "I can't say for sure, but lately I somehow get the feeling he's avoiding me."
     },
     "why": {
-      "zh": "线索：「はっきりとは言えないが」表示只是隐约的感觉，空格前是「気がし」（「気がする」）。\n规则：「动词ない形＋ないでもない」＝多少有点……，保留的肯定，常接感觉、理解类动词；「気がしないでもない」＝总觉得好像有点……，是固定说法。",
-      "en": "Clue: 「はっきりとは言えないが」 marks a vague feeling, and the blank follows 「気がし」 (from 「気がする」).\nRule: 「ない-form stem ＋ ないでもない」 = somewhat, a little, a hedged yes, typically with verbs of feeling or understanding; 「気がしないでもない」 = I sort of feel that …, a set phrase."
+      "zh": "线索：「はっきりとは言えないが」表示只是隐约的感觉，选项都是「気がする」的变化。\n规则：「动词ない形＋ないでもない」＝多少有点……，保留的肯定，常接感觉、理解类动词；「気がしないでもない」＝总觉得好像有点……，是固定说法。",
+      "en": "Clue: 「はっきりとは言えないが」 marks a vague feeling, and every option is built on 「気がする」.\nRule: 「ない-form stem ＋ ないでもない」 = somewhat, a little, a hedged yes, typically with verbs of feeling or understanding; 「気がしないでもない」 = I sort of feel that …, a set phrase."
     },
     "wrong": [
       {

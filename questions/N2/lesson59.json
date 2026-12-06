@@ -123,12 +123,12 @@
       "lesson59#2"
     ],
     "difficulty": 1,
-    "stem": "無駄遣いだと分かり（　）、セールになるとつい買ってしまう。",
+    "stem": "無駄遣いだと（　）、セールになるとつい買ってしまう。",
     "options": [
-      "次第",
-      "つつある",
-      "つつも",
-      "かけて"
+      "分かり次第",
+      "分かりかけて",
+      "分かりつつも",
+      "分かるにつれて"
     ],
     "answer": 2,
     "full": "無駄遣いだと分かりつつも、セールになるとつい買ってしまう。",
@@ -137,8 +137,8 @@
       "en": "I know it's a waste of money, yet when there's a sale I end up buying anyway."
     },
     "why": {
-      "zh": "线索：「分かり」是ます形词干（「分かります」去掉「ます」），逗号后是相反的行为「つい買ってしまう」。\n规则：ます形词干＋「つつも」＝虽然……却……，书面语，同「ながらも」。",
-      "en": "Clue: 「分かり」 is the masu-stem (「分かります」 minus 「ます」), and after the comma comes the opposite action, 「つい買ってしまう」.\nRule: masu-stem ＋ 「つつも」 = \"although…, still…\", a written-style equivalent of 「ながらも」."
+      "zh": "线索：逗号后是和前面相反的行为「つい買ってしまう」：明知是浪费，还是忍不住买。\n规则：ます形词干＋「つつも」＝虽然……却……，书面语，同「ながらも」：「分かります」→「分かりつつも」。\n辨析：「分かりつつも」＝明知……却……（转折）；「分かり次第」＝一知道就马上……（时间先后）。",
+      "en": "Clue: After the comma comes the opposite of what you'd expect, 「つい買ってしまう」: I know it's a waste, yet I buy anyway.\nRule: masu-stem ＋ 「つつも」 = \"although…, still…\", a written-style equivalent of 「ながらも」: 「分かります」 → 「分かりつつも」.\nContrast: 「分かりつつも」 = although I know (contrast); 「分かり次第」 = as soon as I know (sequence)."
     },
     "wrong": [
       {
@@ -146,13 +146,13 @@
         "en": "「分かり次第」 means 'as soon as I know', which doesn't give the 'although… yet' contrast."
       },
       {
-        "zh": "「つつある」表示变化正在逐步进行，一般用在句末，不能后接逗号连接后半句，也没有转折义。",
-        "en": "「つつある」 marks a change in progress and usually ends the sentence; it can't link to a second clause and has no 'although' meaning."
+        "zh": "「分かりかけて」是“刚开始明白”，与后面“却忍不住买”的转折关系不符。",
+        "en": "「分かりかけて」 means 'starting to understand', not 'although I know'."
       },
       null,
       {
-        "zh": "「分かりかけて」是“开始明白”，与后面的转折关系不符。",
-        "en": "「分かりかけて」 means 'starting to understand', not 'although I know'."
+        "zh": "「分かるにつれて」是“随着越来越明白……”，后面应是随之变化的事，不是“忍不住买”的转折。",
+        "en": "「分かるにつれて」 means 'the more I come to understand', calling for a gradual change, not an 'although… yet' contrast."
       }
     ]
   },
@@ -163,12 +163,12 @@
       "lesson59#2"
     ],
     "difficulty": 2,
-    "stem": "近年、地球の温暖化は確実に進み（　）。",
+    "stem": "近年、地球の温暖化は確実に（　）。",
     "options": [
-      "つつも",
-      "つつある",
-      "かねる",
-      "がたい"
+      "進みつつも",
+      "進みつつある",
+      "進みかねる",
+      "進みがたい"
     ],
     "answer": 1,
     "full": "近年、地球の温暖化は確実に進みつつある。",
@@ -182,17 +182,17 @@
     },
     "wrong": [
       {
-        "zh": "「つつも」是“虽然……却……”，后面必须还有一个分句，不能结句。",
-        "en": "「つつも」 (although…) needs a following clause; it can't end the sentence."
+        "zh": "「進みつつも」是“虽然……却……”，后面必须还有一个分句，不能结句。",
+        "en": "「進みつつも」 (although it advances…) needs a following clause; it can't end the sentence."
       },
       null,
       {
-        "zh": "「かねる」是“难以（做）”，表示说话人不便做某事，不能用于“温暖化”这种自然变化。",
-        "en": "「かねる」 means someone finds it hard to bring themselves to do something; it doesn't fit a natural process like warming."
+        "zh": "「進みかねる」是“难以（做）”，表示说话人不便做某事，不能用于“温暖化”这种自然变化。",
+        "en": "「進みかねる」 means someone finds it hard to bring themselves to do something; it doesn't fit a natural process like warming."
       },
       {
-        "zh": "「がたい」是“难以……”，和「確実に進み」（确实在推进）意思矛盾。",
-        "en": "「がたい」 (hard to…) contradicts 「確実に」 (steadily)."
+        "zh": "「進みがたい」是“难以推进”，和「確実に」（确实在推进）意思矛盾。",
+        "en": "「進みがたい」 (hard to advance) contradicts 「確実に」 (steadily)."
       }
     ]
   },

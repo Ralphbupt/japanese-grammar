@@ -943,12 +943,12 @@
       "lesson79#9"
     ],
     "difficulty": 2,
-    "stem": "いくら給料がよくても、体を壊し（　）働きたいとは思わない。",
+    "stem": "いくら給料がよくても、体を（　）働きたいとは思わない。",
     "options": [
-      "てこそ",
-      "てから",
-      "てまで",
-      "てばかり"
+      "壊してこそ",
+      "壊してから",
+      "壊してまで",
+      "壊したばかりに"
     ],
     "answer": 2,
     "full": "いくら給料がよくても、体を壊してまで働きたいとは思わない。",
@@ -957,7 +957,7 @@
       "en": "However good the pay, I don't want to work if it means ruining my health."
     },
     "why": {
-      "zh": "线索：前项「体を壊す」是巨大代价，后面是否定评价「〜たいとは思わない」。\n规则：「動詞て形＋まで」＝不惜做到……的地步也要……；后面常接「〜必要はない／〜とは思わない」表示批评、拒绝。\n辨析：「〜てこそ」是“只有……才”，把前项当成正面条件（「苦労してこそ身につく」），“只有搞垮身体才想工作”说不通。",
+      "zh": "线索：「体を壊す」是巨大代价，后面是否定评价「〜たいとは思わない」。\n规则：「動詞て形＋まで」＝不惜做到……的地步也要……；后面常接「〜必要はない／〜とは思わない」表示批评、拒绝。\n辨析：「〜てこそ」是“只有……才”，把前项当成正面条件（「苦労してこそ身につく」），“只有搞垮身体才想工作”说不通。",
       "en": "Clue: 「体を壊す」 is a heavy price, followed by the negative judgement 「〜たいとは思わない」.\nRule: verb te-form + 「まで」 = going so far as to…; often followed by 「〜必要はない／〜とは思わない」 as criticism or refusal.\nContrast: 「〜てこそ」 means \"only by…\", treating the first part as a positive condition (「苦労してこそ身につく」); \"only by ruining my health do I want to work\" makes no sense."
     },
     "wrong": [
@@ -971,8 +971,8 @@
       },
       null,
       {
-        "zh": "「〜てばかり」是“光是……”，要接「いる」（「遊んでばかりいる」），不能直接连「働きたい」。",
-        "en": "「〜てばかり」 means \"doing nothing but\" and needs 「いる」 (「遊んでばかりいる」); it can't link straight to 「働きたい」."
+        "zh": "「〜たばかりに」是“就因为……（才落得坏结果）”，说的是已经发生的事的后悔，和「いくら給料がよくても」的假设接不上。",
+        "en": "「〜たばかりに」 (just because …, something bad happened) regrets a past event; it doesn't fit the hypothetical 「いくら給料がよくても」."
       }
     ]
   },

@@ -472,12 +472,12 @@
       "lesson54#5"
     ],
     "difficulty": 1,
-    "stem": "来月のセミナーにインターネットで申し（　）。",
+    "stem": "来月のセミナーにインターネットで（　）。",
     "options": [
-      "込んだ",
-      "合った",
-      "出した",
-      "終わった"
+      "申し込んだ",
+      "申し上げた",
+      "思い込んだ",
+      "話し合った"
     ],
     "answer": 0,
     "full": "来月のセミナーにインターネットで申し込んだ。",
@@ -492,16 +492,16 @@
     "wrong": [
       null,
       {
-        "zh": "「申し合う」是“（大家）商定”，不能说“在网上向研讨会商定”。",
-        "en": "「申し合う」 means to agree among a group; it doesn't take 「セミナーに」."
+        "zh": "「申し上げる」是「言う」的谦让语“说”，不能说“在网上向研讨会说了”。",
+        "en": "「申し上げる」 is humble \"say\"; \"said to the seminar online\" makes no sense."
       },
       {
-        "zh": "“提出”是「申し出る」，没有「申し出す」这个词。",
-        "en": "\"To offer\" is 「申し出る」; 「申し出す」 isn't a word."
+        "zh": "「思い込む」是“认定、深信”，对象不用「セミナーに」，也和网上的手续无关。",
+        "en": "「思い込む」 means to be convinced of something; it doesn't take 「セミナーに」 and has nothing to do with an online procedure."
       },
       {
-        "zh": "没有「申し終わる」这种说法，「申す」是谦让语“说”。",
-        "en": "「申し終わる」 isn't used; 「申す」 is humble \"say\"."
+        "zh": "「話し合う」是“（大家）商量”，不能和「セミナーに」搭配表示参加。",
+        "en": "「話し合う」 is to discuss together; it can't go with 「セミナーに」 to mean signing up."
       }
     ]
   },
@@ -512,12 +512,12 @@
       "lesson54#5"
     ],
     "difficulty": 1,
-    "stem": "暑かったので、子どもたちは服を着たままプールの中に飛び（　）。",
+    "stem": "暑かったので、子どもたちは服を着たままプールの中に（　）。",
     "options": [
-      "込んだ",
-      "合った",
-      "出した",
-      "続けた"
+      "飛び込んだ",
+      "飛び出した",
+      "飛び回った",
+      "飛び立った"
     ],
     "answer": 0,
     "full": "暑かったので、子どもたちは服を着たままプールの中に飛び込んだ。",
@@ -532,16 +532,16 @@
     "wrong": [
       null,
       {
-        "zh": "「飛び合う」不是常用词，“互相跳”和跳进游泳池的意思不符。",
-        "en": "「飛び合う」 isn't a normal word, and \"jump at each other\" doesn't fit."
-      },
-      {
         "zh": "「飛び出す」是“跳出去、冲出去”，方向是从里往外，和「プールの中に」相反。",
         "en": "「飛び出す」 is jumping *out*, the opposite of 「プールの中に」."
       },
       {
-        "zh": "「飛び続ける」是“一直飞／跳”，不能和「プールの中に」搭配表示进入。",
-        "en": "「飛び続ける」 (\"keep flying/jumping\") can't express going into the pool."
+        "zh": "「飛び回る」是“到处跑、跳来跳去”，地点要用「で」，不表示从外面进到里面。",
+        "en": "「飛び回る」 is running or jumping around (the place takes 「で」); it doesn't express going into something."
+      },
+      {
+        "zh": "「飛び立つ」是（鸟、飞机）“起飞”，和跳进游泳池无关。",
+        "en": "「飛び立つ」 is taking off (birds, planes); it has nothing to do with jumping into a pool."
       }
     ]
   },
@@ -589,12 +589,12 @@
       "lesson54#6"
     ],
     "difficulty": 1,
-    "stem": "夏休みの旅行の行き先は、家族みんなで話し（　）決めた。",
+    "stem": "夏休みの旅行の行き先は、家族みんなで（　）決めた。",
     "options": [
-      "合って",
-      "出して",
-      "かけて",
-      "始めて"
+      "話し合って",
+      "話し出して",
+      "話しかけて",
+      "話し始めて"
     ],
     "answer": 0,
     "full": "夏休みの旅行の行き先は、家族みんなで話し合って決めた。",
@@ -629,12 +629,12 @@
       "lesson54#6"
     ],
     "difficulty": 1,
-    "stem": "地震のような災害のときは、近所の人とお互いに助け（　）ことが大切だ。",
+    "stem": "地震のような災害のときは、近所の人とお互いに（　）ことが大切だ。",
     "options": [
-      "合う",
-      "込む",
-      "出す",
-      "始める"
+      "助け合う",
+      "助け出す",
+      "助け始める",
+      "落ち込む"
     ],
     "answer": 0,
     "full": "地震のような災害のときは、近所の人とお互いに助け合うことが大切だ。",
@@ -649,16 +649,16 @@
     "wrong": [
       null,
       {
-        "zh": "没有「助け込む」这个词。",
-        "en": "「助け込む」 isn't a word."
-      },
-      {
         "zh": "「助け出す」是“救出（某人）”，要有宾语，和「お互いに」不搭。",
         "en": "「助け出す」 is rescuing someone (needs an object); it doesn't fit 「お互いに」."
       },
       {
         "zh": "「助け始める」是“开始帮忙”，表达不出「お互いに」要求的“互相”。",
         "en": "「助け始める」 (\"start helping\") doesn't express the mutual help 「お互いに」 calls for."
+      },
+      {
+        "zh": "「落ち込む」是“情绪低落”，说“灾害时和邻居一起消沉很重要”意思不通。",
+        "en": "「落ち込む」 means to feel down; \"it's important to feel down together with the neighbours\" makes no sense."
       }
     ]
   },
@@ -786,12 +786,12 @@
       "lesson54#7"
     ],
     "difficulty": 1,
-    "stem": "難しそうな本だと思ったが、実際に読ん（　）、意外に分かりやすかった。",
+    "stem": "難しそうな本だと思ったが、実際に（　）、意外に分かりやすかった。",
     "options": [
-      "でごらん",
-      "でみたら",
-      "でしまえば",
-      "でみよう"
+      "読んでごらん",
+      "読んでみたら",
+      "読んでしまえば",
+      "読んでみよう"
     ],
     "answer": 1,
     "full": "難しそうな本だと思ったが、実際に読んでみたら、意外に分かりやすかった。",
@@ -826,12 +826,12 @@
       "lesson54#7"
     ],
     "difficulty": 2,
-    "stem": "駅前に新しくできたラーメン屋に行っ（　）、店の前に長い列ができていた。",
+    "stem": "駅前に新しくできたラーメン屋に（　）、店の前に長い列ができていた。",
     "options": [
-      "てみると",
-      "てみよう",
-      "てごらん",
-      "てみたい"
+      "行ってみると",
+      "行ってみよう",
+      "行ってごらん",
+      "行ってみたい"
     ],
     "answer": 0,
     "full": "駅前に新しくできたラーメン屋に行ってみると、店の前に長い列ができていた。",
@@ -866,12 +866,12 @@
       "lesson54#8"
     ],
     "difficulty": 1,
-    "stem": "作文に間違いが多かったので、先生に言われて、最初から書き（　）。",
+    "stem": "作文に間違いが多かったので、先生に言われて、最初から（　）。",
     "options": [
-      "込んだ",
-      "合った",
-      "直した",
-      "かけた"
+      "書き込んだ",
+      "書き忘れた",
+      "書き直した",
+      "書き間違えた"
     ],
     "answer": 2,
     "full": "作文に間違いが多かったので、先生に言われて、最初から書き直した。",
@@ -889,13 +889,13 @@
         "en": "「書き込む」 (point 5) means \"write in, fill in\", which doesn't follow from \"lots of mistakes, start over\"."
       },
       {
-        "zh": "「〜合う」（本课第6点）是“互相”，一个人写作文不是相互动作。",
-        "en": "「〜合う」 (point 6) means \"mutually\"; writing one's own essay isn't mutual."
+        "zh": "「書き忘れる」是“忘了写”，和「先生に言われて、最初から」（照老师说的从头做）接不上。",
+        "en": "「書き忘れる」 means \"forget to write\", which doesn't fit doing it 「最初から」 because the teacher said so."
       },
       null,
       {
-        "zh": "「書きかけた」（第42课）是“写了一半”，和「最初から」以及老师的要求不合。",
-        "en": "「書きかけた」 (lesson 42) means \"half-wrote\", which doesn't fit 「最初から」 or the teacher's request."
+        "zh": "「書き間違える」是“写错”，不会是照老师的话去做的事，和改错的目的相反。",
+        "en": "「書き間違える」 means \"write something wrong\" — not something you do on the teacher's instruction, and the opposite of fixing mistakes."
       }
     ]
   },
@@ -906,12 +906,12 @@
       "lesson54#8"
     ],
     "difficulty": 2,
-    "stem": "田中はただいま席を外しております。戻りましたら、こちらからお電話をかけ（　）。",
+    "stem": "田中はただいま席を外しております。戻りましたら、こちらからお電話を（　）。",
     "options": [
-      "込みます",
-      "合います",
-      "きります",
-      "直します"
+      "かけ合います",
+      "かけ続けます",
+      "かけ始めます",
+      "かけ直します"
     ],
     "answer": 3,
     "full": "田中はただいま席を外しております。戻りましたら、こちらからお電話をかけ直します。",
@@ -920,21 +920,21 @@
       "en": "Tanaka is away from his desk at the moment. When he's back, we'll call you back."
     },
     "why": {
-      "zh": "线索：对方打来电话，本人不在，「戻りましたら、こちらから」：之后由这边再打一次。\n规则：「かけ直す」＝重新打（电话）、回电话；「〜直す」表示再做一次。\n辨析：「かけきる」不是这个意思，「〜きる」（第45课）表示做到底、做完。",
-      "en": "Clue: The caller can't reach Tanaka, and 「戻りましたら、こちらから」: the office will call again later.\nRule: 「かけ直す」 = call again, call back; 「〜直す」 means doing it once more.\nContrast: 「〜きる」 (lesson 45) means doing something completely; 「かけきる」 isn't \"call back\"."
+      "zh": "线索：对方打来电话，本人不在，「戻りましたら、こちらから」：之后由这边再打一次。\n规则：「かけ直す」＝重新打（电话）、回电话；「〜直す」表示再做一次。\n辨析：「かけ続ける」是“一直打”，说的是不停地打，不是回一次电话。",
+      "en": "Clue: The caller can't reach Tanaka, and 「戻りましたら、こちらから」: the office will call again later.\nRule: 「かけ直す」 = call again, call back; 「〜直す」 means doing it once more.\nContrast: 「かけ続ける」 is to keep calling non-stop, not to call back once."
     },
     "wrong": [
-      {
-        "zh": "「〜込む」（本课第5点）是“进入、深入”，「かけ込む」不是回电话。",
-        "en": "「〜込む」 (point 5) means \"into\"; 「かけ込む」 isn't calling back."
-      },
       {
         "zh": "「〜合う」（本课第6点）是“互相”，「かけ合う」是交涉的意思，不是回电话。",
         "en": "「〜合う」 (point 6) means \"mutually\"; 「かけ合う」 means to negotiate, not to call back."
       },
       {
-        "zh": "「〜きる」（第45课）是“彻底做完”，不表示再打一次。",
-        "en": "「〜きる」 (lesson 45) means \"do completely\", not \"do again\"."
+        "zh": "「かけ続ける」是“一直不停地打”，对客人说“我们会一直打电话”不合情理。",
+        "en": "「かけ続ける」 is to keep on calling; telling a caller \"we'll keep calling you\" makes no sense."
+      },
+      {
+        "zh": "「かけ始める」是“开始打”，回电话只是打一次，说“开始打”不自然。",
+        "en": "「かけ始める」 is \"start calling\"; a call back is a single call, so \"start calling\" doesn't fit."
       },
       null
     ]

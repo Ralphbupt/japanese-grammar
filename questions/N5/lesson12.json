@@ -403,9 +403,9 @@
     "type": "bunpou",
     "refs": ["lesson12#6"],
     "difficulty": 2,
-    "stem": "いもうとは いつも わたしの ふくを き（　）。",
-    "options": ["たがります", "たいです", "ほしいです", "ほしがります"],
-    "okj": [null, null, "欲しいです", "欲しがります"],
+    "stem": "いもうとは いつも わたしの ふくを（　）。",
+    "options": ["きたがります", "きたいです", "きましょう", "きて ください"],
+    "okj": ["着たがります", "着たいです", "着ましょう", "着てください"],
     "answer": 0,
     "full": "いもうとは いつも わたしの ふくを きたがります。",
     "kj": "妹はいつも私の服を着たがります。",
@@ -414,22 +414,22 @@
       "en": "My little sister always wants to wear my clothes."
     },
     "why": {
-      "zh": "线索：主语是「いもうとは」，不是我；空格前是「き」（「着ます」去掉「ます」），宾语用「を」。\n规则：说别人想做什么，用「ます形去掉ます＋たがる」：「着ます」→「着たがります」；「〜たい」只用来说自己。",
-      "en": "Clue: The subject is 「いもうとは」, not me; the blank follows 「き」 (「着ます」 minus 「ます」), and the object takes 「を」.\nRule: What someone else wants to do is the ます-stem ＋ 「たがる」: 「着ます」 → 「着たがります」; 「〜たい」 is only for yourself."
+      "zh": "线索：主语是「いもうとは」，不是我；「いつも」说的是她平时的样子。\n规则：说别人想做什么，用「ます形去掉ます＋たがる」：「着ます」→「着たがります」；「〜たい」只用来说自己。",
+      "en": "Clue: The subject is 「いもうとは」, not me, and 「いつも」 describes her usual behaviour.\nRule: What someone else wants to do is the ます-stem ＋ 「たがる」: 「着ます」 → 「着たがります」; 「〜たい」 is only for yourself."
     },
     "wrong": [
       null,
       {
-        "zh": "「たい」只用来说自己的愿望，主语是妹妹时不能直接用。",
-        "en": "「たい」 states your own wish; it can't be used directly with 「妹」 as the subject."
+        "zh": "「きたいです」只用来说自己的愿望，主语是妹妹时不能直接用。",
+        "en": "「きたいです」 states your own wish; it can't be used directly with 「いもうと」 as the subject."
       },
       {
-        "zh": "「ほしい」接名词，不能接在动词词干「着」后面。",
-        "en": "「ほしい」 follows a noun, not a verb stem like 「着」."
+        "zh": "「きましょう」是“（一起）穿吧”的提议，不能描述妹妹平时的样子，也和「いつも」不搭。",
+        "en": "「きましょう」 is a suggestion (\"let's wear\"); it can't describe what your sister always does."
       },
       {
-        "zh": "「ほしがる」是“想要某物”，接名词＋を，不能接在动词词干后面。",
-        "en": "「ほしがる」 is wanting a thing (noun ＋ を); it doesn't follow a verb stem."
+        "zh": "「きて ください」是请对方穿，不能用来说妹妹「いつも」怎么样。",
+        "en": "「きて ください」 asks the listener to wear something; it can't describe what your sister 「いつも」 does."
       }
     ]
   },

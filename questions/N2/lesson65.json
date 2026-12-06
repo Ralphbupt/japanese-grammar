@@ -122,12 +122,12 @@
       "lesson65#2"
     ],
     "difficulty": 2,
-    "stem": "毎朝の満員電車は本当につらい。何とかもう少し楽に通勤でき（　）。",
+    "stem": "毎朝の満員電車は本当につらい。何とかもう少し楽に（　）。",
     "options": [
-      "ないものか",
-      "ないわけがない",
-      "ないに相違ない",
-      "ないわけにはいかない"
+      "通勤できないものか",
+      "通勤できないものだ",
+      "通勤できないわけがない",
+      "通勤できないに相違ない"
     ],
     "answer": 0,
     "full": "毎朝の満員電車は本当につらい。何とかもう少し楽に通勤できないものか。",
@@ -142,16 +142,16 @@
     "wrong": [
       null,
       {
-        "zh": "「ないわけがない」是“不可能不能轻松通勤”＝一定能，和“真难受”矛盾，也和「何とか」不搭。",
-        "en": "「ないわけがない」 asserts it's surely possible — contradicting \"it's really hard\" and not fitting 「何とか」."
+        "zh": "「通勤できないものだ」是“（一般来说）就是没法轻松通勤的”，是认命的一般论，和表示愿望的「何とか」不搭。",
+        "en": "「通勤できないものだ」 states resignedly that this is just how things are; it doesn't go with 「何とか」, which voices a wish."
       },
       {
-        "zh": "「ないに相違ない」是“一定不能”，是书面断定，和「何とか」表达的愿望不符。",
-        "en": "「ないに相違ない」 is a formal certainty that it can't be done; 「何とか」 calls for a wish."
+        "zh": "「通勤できないわけがない」是“不可能不能轻松通勤”＝一定能，和“真难受”矛盾，也和「何とか」不搭。",
+        "en": "「通勤できないわけがない」 asserts it's surely possible — contradicting \"it's really hard\" and not fitting 「何とか」."
       },
       {
-        "zh": "「ないわけにはいかない」是“不能不……”的义务，“不能不轻松通勤”说不通。",
-        "en": "「ないわけにはいかない」 expresses obligation; \"I must commute easily\" makes no sense."
+        "zh": "「通勤できないに相違ない」是“一定不能轻松通勤”，是书面断定，和「何とか」表达的愿望不符。",
+        "en": "「通勤できないに相違ない」 is a formal certainty that it can't be done; 「何とか」 calls for a wish."
       }
     ]
   },
@@ -162,12 +162,12 @@
       "lesson65#2"
     ],
     "difficulty": 2,
-    "stem": "この病気には、まだ有効な治療法がない。早く効く薬が開発され（　）と、多くの患者が願っている。",
+    "stem": "この病気には、まだ有効な治療法がない。早く効く薬が（　）と、多くの患者が願っている。",
     "options": [
-      "ないものか",
-      "ないものだ",
-      "ないわけだ",
-      "ないはずだ"
+      "開発されないものか",
+      "開発されないものだ",
+      "開発されないわけだ",
+      "開発されないはずだ"
     ],
     "answer": 0,
     "full": "この病気には、まだ有効な治療法がない。早く効く薬が開発されないものかと、多くの患者が願っている。",
@@ -176,22 +176,22 @@
       "en": "There is still no effective treatment for this disease. Many patients are hoping that an effective drug might somehow be developed soon."
     },
     "why": {
-      "zh": "线索：引用的内容后面是「と願っている」，引号里装的应该是一个愿望。\n规则：「ない形＋ものか」＝能不能……呢，表示对难以实现之事的期盼；这里接被动形「開発され」，即“能不能被研发出来”。",
-      "en": "Clue: The quoted part is followed by 「と願っている」 (hope), so what's inside the quote must be a wish.\nRule: 「nai-form ＋ ものか」 = if only… could, a hope for something hard to achieve; here it follows the passive 「開発され」, \"could it be developed\"."
+      "zh": "线索：引用的内容后面是「と願っている」，引号里装的应该是一个愿望。\n规则：「ない形＋ものか」＝能不能……呢，表示对难以实现之事的期盼；这里是被动形「開発される」的否定，即“能不能被研发出来”。",
+      "en": "Clue: The quoted part is followed by 「と願っている」 (hope), so what's inside the quote must be a wish.\nRule: 「nai-form ＋ ものか」 = if only… could, a hope for something hard to achieve; here it is the negative of the passive 「開発される」, \"could it be developed\"."
     },
     "wrong": [
       null,
       {
-        "zh": "「ないものだ」是“（一般来说）是不会……的”，作为“盼望”的内容不成立。",
-        "en": "「ないものだ」 states \"that's just how it is — it doesn't happen\"; that isn't something one hopes for."
+        "zh": "「開発されないものだ」是“（一般来说）是不会被研发的”，作为“盼望”的内容不成立。",
+        "en": "「開発されないものだ」 states \"that's just how it is — it doesn't get developed\"; that isn't something one hopes for."
       },
       {
-        "zh": "「ないわけだ」是“难怪不……/所以不……”的结论，不能作为愿望的内容。",
-        "en": "「ないわけだ」 draws a conclusion (\"so that's why it isn't\"), not a wish."
+        "zh": "「開発されないわけだ」是“难怪没被研发/所以没被研发”的结论，不能作为愿望的内容。",
+        "en": "「開発されないわけだ」 draws a conclusion (\"so that's why it isn't developed\"), not a wish."
       },
       {
-        "zh": "「ないはずだ」是“应该不会……”的推测，和「願っている」对不上。",
-        "en": "「ないはずだ」 is an expectation that it won't happen — it can't be what patients hope for."
+        "zh": "「開発されないはずだ」是“应该不会被研发”的推测，和「願っている」对不上。",
+        "en": "「開発されないはずだ」 is an expectation that it won't be developed — it can't be what patients hope for."
       }
     ]
   },

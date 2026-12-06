@@ -280,12 +280,12 @@
       "lesson57#3"
     ],
     "difficulty": 2,
-    "stem": "この歌を聞くと、学生時代が懐かし（　）ならない。",
+    "stem": "この歌を聞くと、学生時代が（　）。",
     "options": [
-      "くて",
-      "い",
-      "かった",
-      "さ"
+      "懐かしくてならない",
+      "懐かしいわけがない",
+      "懐かしいに違いない",
+      "懐かしくてはいけない"
     ],
     "answer": 0,
     "full": "この歌を聞くと、学生時代が懐かしくてならない。",
@@ -294,22 +294,22 @@
       "en": "Whenever I hear this song, I can't help feeling nostalgic for my student days."
     },
     "why": {
-      "zh": "线索：空格前是い形容词「懐かしい」去掉「い」的部分，空格后是「ならない」。\n规则：い形容词接「ならない」要变成「〜くて」：「懐かしくてならない」（不由得怀念），和动词用て形一样。",
-      "en": "Clue: Before the blank is the i-adjective 「懐かしい」 minus its 「い」, and after it comes 「ならない」.\nRule: An i-adjective joins 「ならない」 as 「〜くて」: 「懐かしくてならない」 (I can't help feeling nostalgic), just as a verb uses its て-form."
+      "zh": "线索：「この歌を聞くと」——每次一听这首歌，心里就涌起的感情；说的是说话人自己的心情。\n规则：い形容词变「〜くて」＋「ならない」＝不由得……、……得不得了（「懐かしくてならない」「心配でならない」），用于自己控制不住的感情。\n辨析：「懐かしいに違いない」是对别人或事情的推测，不用来说自己此刻的感受。",
+      "en": "Clue: 「この歌を聞くと」 — a feeling that wells up every time the speaker hears the song; it's the speaker's own feeling.\nRule: i-adjective as 「〜くて」 ＋ 「ならない」 = can't help feeling …, terribly … (「懐かしくてならない」, 「心配でならない」), for a feeling you can't control.\nContrast: 「懐かしいに違いない」 is a guess about someone or something else, not how you describe your own feeling."
     },
     "wrong": [
       null,
       {
-        "zh": "い形容词原形不能直接接「ならない」。",
-        "en": "The plain i-adjective can't join 「ならない」 directly."
+        "zh": "「懐かしいわけがない」是“不可能怀念”，和“一听这首歌就……”的感情表达矛盾。",
+        "en": "「懐かしいわけがない」 means \"there's no way I'd feel nostalgic\", which contradicts the feeling the song brings back."
       },
       {
-        "zh": "过去形「懐かしかった」不能接「ならない」；而且「聞くと」说的是每次听都会有的感觉。",
-        "en": "The past 「懐かしかった」 can't take 「ならない」, and 「聞くと」 describes a feeling that comes every time."
+        "zh": "「〜に違いない」是有根据的推测，说自己听歌时的心情不用推测的语气。",
+        "en": "「〜に違いない」 is a confident guess; you don't guess about your own feeling while hearing the song."
       },
       {
-        "zh": "「懐かしさ」是名词，不能直接接「ならない」。",
-        "en": "「懐かしさ」 is a noun and can't take 「ならない」 directly."
+        "zh": "「懐かしくてはいけない」是“不可以怀念”，变成禁止，意思不通。",
+        "en": "「懐かしくてはいけない」 means \"you mustn't feel nostalgic\" — a prohibition that makes no sense here."
       }
     ]
   },

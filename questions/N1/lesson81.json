@@ -355,12 +355,12 @@
       "lesson81#4"
     ],
     "difficulty": 2,
-    "stem": "この漫画は、一度読み始め（　）、最終巻まで手が止まらなくなる。",
+    "stem": "この漫画は、一度（　）、最終巻まで手が止まらなくなる。",
     "options": [
-      "たところで",
-      "たら最後",
-      "たきり",
-      "たものを"
+      "読み始めたところで",
+      "読み始めたら最後",
+      "読み始めたきり",
+      "読み始めたものを"
     ],
     "answer": 1,
     "full": "この漫画は、一度読み始めたら最後、最終巻まで手が止まらなくなる。",
@@ -369,8 +369,8 @@
       "en": "Once you start reading this manga, you can't stop until the final volume."
     },
     "why": {
-      "zh": "线索：前面有「一度」，空格前是「読み始め」（ます形去掉「ます」），后面是停不下来的状态「手が止まらなくなる」。\n规则：「动词た形＋ら最後」（「読み始めたら最後」）＝一旦……就（停不下来、没救了）；前面常有「一度」「いったん」。",
-      "en": "Clue: 「一度」 comes first, before the blank is 「読み始め」 (the ます-stem), and after it a state of not being able to stop: 「手が止まらなくなる」.\nRule: 「た-form ＋ ら最後」 (「読み始めたら最後」) = once …, there's no stopping / it's hopeless; 「一度」 or 「いったん」 often comes before it."
+      "zh": "线索：前面有「一度」，后面是停不下来的状态「手が止まらなくなる」。\n规则：「动词た形＋ら最後」（「読み始めたら最後」）＝一旦……就（停不下来、没救了）；前面常有「一度」「いったん」。",
+      "en": "Clue: 「一度」 comes first, and after the blank a state of not being able to stop: 「手が止まらなくなる」.\nRule: 「た-form ＋ ら最後」 (「読み始めたら最後」) = once …, there's no stopping / it's hopeless; 「一度」 or 「いったん」 often comes before it."
     },
     "wrong": [
       {
@@ -588,12 +588,12 @@
       "lesson85#1"
     ],
     "difficulty": 2,
-    "stem": "満点は取れ（　）、せめて平均点以上は取りたい。",
+    "stem": "満点は（　）、せめて平均点以上は取りたい。",
     "options": [
-      "ないことには",
-      "るまでもなく",
-      "ないまでも",
-      "ないばかりか"
+      "取れないことには",
+      "取れるどころか",
+      "取れないまでも",
+      "取れないばかりか"
     ],
     "answer": 2,
     "full": "満点は取れないまでも、せめて平均点以上は取りたい。",
@@ -602,8 +602,8 @@
       "en": "Even if I can't get full marks, I'd like to at least score above average."
     },
     "why": {
-      "zh": "线索：空格前是「取れ」，后面有「せめて」；「満点」是高目标，「平均点以上」是低一些的目标。\n规则：「动词ない形＋までも」（「取れないまでも」）＝即使达不到……，至少也……；前后在同一尺度上，前高后低。",
-      "en": "Clue: Before the blank is 「取れ」, and after it comes 「せめて」; 「満点」 is the high goal, 「平均点以上」 a lower one.\nRule: 「ない-form ＋ までも」 (「取れないまでも」) = even if not …, at least …; both halves sit on the same scale, the first higher, the second lower."
+      "zh": "线索：后面有「せめて」；「満点」是高目标，「平均点以上」是低一些的目标。\n规则：「动词ない形＋までも」（「取れないまでも」）＝即使达不到……，至少也……；前后在同一尺度上，前高后低。",
+      "en": "Clue: 「せめて」 comes after the blank; 「満点」 is the high goal, 「平均点以上」 a lower one.\nRule: 「ない-form ＋ までも」 (「取れないまでも」) = even if not …, at least …; both halves sit on the same scale, the first higher, the second lower."
     },
     "wrong": [
       {
@@ -611,8 +611,8 @@
         "en": "「ないことには」 (unless …, can't) needs a negative after it, not 「せめて〜たい」."
       },
       {
-        "zh": "「までもない」是“用不着……”，「取れるまでもなく」意思不通，也不接「せめて」。",
-        "en": "「までもない」 means \"no need to\"; 「取れるまでもなく」 makes no sense with 「せめて」."
+        "zh": "「どころか」是“别说……，反而……”，后项要是相反或程度更甚的事实，不接「せめて」的愿望。",
+        "en": "「どころか」 (far from …, actually …) needs an opposite or stronger fact after it, not a 「せめて」 wish."
       },
       null,
       {
@@ -628,12 +628,12 @@
       "lesson81#6"
     ],
     "difficulty": 2,
-    "stem": "全額返金とはいか（　）、せめて半額くらいは返してもらいたいものだ。",
+    "stem": "全額返金とは（　）、せめて半額くらいは返してもらいたいものだ。",
     "options": [
-      "ないばかりか",
-      "ないまでも",
-      "ないことには",
-      "なくして"
+      "いかないばかりか",
+      "いかないまでも",
+      "いかないことには",
+      "いかないうちに"
     ],
     "answer": 1,
     "full": "全額返金とはいかないまでも、せめて半額くらいは返してもらいたいものだ。",
@@ -642,8 +642,8 @@
       "en": "Even if a full refund is too much to ask, I'd at least like half back."
     },
     "why": {
-      "zh": "线索：空格前是「全額返金とはいか」，后面是「せめて半額くらいは返してもらいたい」：退而求其次。\n规则：「名词＋とはいかないまでも」是固定说法＝虽然到不了……的程度，至少也……；「全額」是高的程度，「半額」是同一尺度上低一些的程度。",
-      "en": "Clue: Before the blank is 「全額返金とはいか」, and after it 「せめて半額くらいは返してもらいたい」: settling for less.\nRule: 「noun ＋ とはいかないまでも」 is a set phrase = even if it doesn't reach …, at least …; 「全額」 is the higher degree, 「半額」 a lower one on the same scale."
+      "zh": "线索：空格前是「全額返金とは」，后面是「せめて半額くらいは返してもらいたい」：退而求其次。\n规则：「名词＋とはいかないまでも」是固定说法＝虽然到不了……的程度，至少也……；「全額」是高的程度，「半額」是同一尺度上低一些的程度。",
+      "en": "Clue: Before the blank is 「全額返金とは」, and after it 「せめて半額くらいは返してもらいたい」: settling for less.\nRule: 「noun ＋ とはいかないまでも」 is a set phrase = even if it doesn't reach …, at least …; 「全額」 is the higher degree, 「半額」 a lower one on the same scale."
     },
     "wrong": [
       {
@@ -656,8 +656,8 @@
         "en": "「ないことには」 (unless …, can't) needs a negative after it, not a wish."
       },
       {
-        "zh": "「なくして」接名词，「いかなくして」接续不对。",
-        "en": "「なくして」 follows a noun; 「いかなくして」 doesn't connect."
+        "zh": "「ないうちに」是“趁还没……”，表示时间，“趁还没全额退款，至少退一半”意思不通。",
+        "en": "「ないうちに」 (before … happens) is about timing; \"before it becomes a full refund, at least half\" makes no sense."
       }
     ]
   },

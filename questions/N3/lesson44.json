@@ -6,12 +6,12 @@
       "lesson44#1"
     ],
     "difficulty": 2,
-    "stem": "何度も説明し（　）が、彼は最後まで聞いてくれなかった。",
+    "stem": "何度も（　）が、彼は最後まで聞いてくれなかった。",
     "options": [
-      "ようとした",
-      "ようがなかった",
-      "かねなかった",
-      "ざるを得なかった"
+      "説明しようとした",
+      "説明しようがなかった",
+      "説明しかねなかった",
+      "説明するわけがなかった"
     ],
     "answer": 0,
     "full": "何度も説明しようとしたが、彼は最後まで聞いてくれなかった。",
@@ -34,8 +34,8 @@
         "en": "「かねない」 warns of a bad outcome; \"I might explain\" doesn't lead to \"he didn't listen\"."
       },
       {
-        "zh": "「する」接「ざるを得ない」要变成「せざるを得ない」，「説明しざるを得なかった」形式错误。",
-        "en": "With する the form is 「せざるを得ない」; 「説明しざるを得なかった」 is malformed."
+        "zh": "「説明するわけがなかった」是“不可能去解释”，和「何度も」（试了好几次）矛盾。",
+        "en": "「説明するわけがなかった」 means \"there was no way I would explain\", which clashes with 「何度も」 (again and again)."
       }
     ]
   },
@@ -473,12 +473,12 @@
       "lesson44#5"
     ],
     "difficulty": 1,
-    "stem": "無理をして毎日夜中まで働いていると、体を壊し（　）。",
+    "stem": "無理をして毎日夜中まで働いていると、体を（　）。",
     "options": [
-      "かねない",
-      "かねる",
-      "ようがない",
-      "ざるを得ない"
+      "壊しかねない",
+      "壊しかねる",
+      "壊しようがない",
+      "壊さざるを得ない"
     ],
     "answer": 0,
     "full": "無理をして毎日夜中まで働いていると、体を壊しかねない。",
@@ -487,8 +487,8 @@
       "en": "If you push yourself and work till midnight every day, you could ruin your health."
     },
     "why": {
-      "zh": "线索：「無理をして毎日夜中まで働いていると」是条件，后面说可能出现的坏结果，是一种警告。\n规则：ます形词干（「壊し」）＋「かねない」＝有可能发生不好的结果，用于警告、担心。",
-      "en": "Clue: 「無理をして毎日夜中まで働いていると」 sets a condition, and what follows is a possible bad result — a warning.\nRule: ます-stem (「壊し」) ＋ 「かねない」 = something bad could happen; used for warnings and worries."
+      "zh": "线索：「無理をして毎日夜中まで働いていると」是条件，后面说可能出现的坏结果，是一种警告。\n规则：ます形词干（「壊し」）＋「かねない」＝有可能发生不好的结果，用于警告、担心。\n辨析：「壊しかねない」＝可能会搞垮（担心）；「壊さざるを得ない」＝不得不搞垮（被迫），不是警告。",
+      "en": "Clue: 「無理をして毎日夜中まで働いていると」 sets a condition, and what follows is a possible bad result — a warning.\nRule: ます-stem (「壊し」) ＋ 「かねない」 = something bad could happen; used for warnings and worries.\nContrast: 「壊しかねない」 = you could ruin it (a worry); 「壊さざるを得ない」 = you're forced to ruin it, not a warning."
     },
     "wrong": [
       null,
@@ -501,8 +501,8 @@
         "en": "「壊しようがない」 means \"there's no way to ruin it,\" the opposite of a warning."
       },
       {
-        "zh": "「ざるを得ない」接ない形词干（壊さ），「壊しざるを得ない」接法不对；“不得不搞垮身体”也不是警告。",
-        "en": "「ざるを得ない」 takes the nai-stem (壊さ), so 「壊しざる」 is malformed; and \"have no choice but to ruin your health\" isn't a warning."
+        "zh": "「壊さざるを得ない」是“不得不搞垮身体”，好像是被迫这样做，不是对可能后果的警告。",
+        "en": "「壊さざるを得ない」 means \"have no choice but to ruin your health\" — being forced, not a warning about a possible result."
       }
     ]
   },
@@ -513,12 +513,12 @@
       "lesson44#5"
     ],
     "difficulty": 2,
-    "stem": "言い方に気をつけて。そんなことを言ったら、相手に誤解され（　）よ。",
+    "stem": "言い方に気をつけて。そんなことを言ったら、相手に（　）よ。",
     "options": [
-      "かねない",
-      "かねます",
-      "ようがない",
-      "ようとする"
+      "誤解されかねない",
+      "誤解されかねます",
+      "誤解されようがない",
+      "誤解されようとする"
     ],
     "answer": 0,
     "full": "言い方に気をつけて。そんなことを言ったら、相手に誤解されかねないよ。",

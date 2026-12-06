@@ -6,12 +6,12 @@
       "lesson15#1"
     ],
     "difficulty": 1,
-    "stem": "わたしは 日本語を 話（　）ことが できます。",
+    "stem": "わたしは 日本語を（　）ことが できます。",
     "options": [
-      "す",
-      "して",
-      "した",
-      "せる"
+      "話す",
+      "話して",
+      "話した",
+      "話せる"
     ],
     "answer": 0,
     "full": "わたしは 日本語を 話す ことが できます。",
@@ -21,8 +21,8 @@
       "en": "I can speak Japanese."
     },
     "why": {
-      "zh": "线索：空格后是「ことが できます」，前面是「話」。\n规则：「ことが できる」前面要用动词辞书形（原形，如「話す」「食べる」）：「話す ことが できます」。「話せる」本身已经是“会说”，不能再接「ことが できる」。",
-      "en": "Clue: After the blank comes 「ことが できます」, and before it is 「話」.\nRule: 「ことが できる」 takes the dictionary form (「話す」「食べる」): 「話す ことが できます」. 「話せる」 already means \"can speak\", so it can't take 「ことが できる」 on top."
+      "zh": "线索：空格后是「ことが できます」。\n规则：「ことが できる」前面要用动词辞书形（原形，如「話す」「食べる」）：「話す ことが できます」。「話せる」本身已经是“会说”，不能再接「ことが できる」。",
+      "en": "Clue: After the blank comes 「ことが できます」.\nRule: 「ことが できる」 takes the dictionary form (「話す」「食べる」): 「話す ことが できます」. 「話せる」 already means \"can speak\", so it can't take 「ことが できる」 on top."
     },
     "wrong": [
       null,
@@ -789,12 +789,12 @@
       "lesson15#7"
     ],
     "difficulty": 1,
-    "stem": "ごはんを 食べ（　）後で、さんぽします。",
+    "stem": "ごはんを（　）後で、さんぽします。",
     "options": [
-      "た",
-      "る",
-      "て",
-      "ない"
+      "食べた",
+      "食べる",
+      "食べて",
+      "食べない"
     ],
     "answer": 0,
     "full": "ごはんを 食べた 後で、さんぽします。",

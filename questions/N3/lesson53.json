@@ -46,12 +46,12 @@
       "lesson53#1"
     ],
     "difficulty": 2,
-    "stem": "駅から歩いて行け（　）が、30分ぐらいかかるので、バスのほうが楽ですよ。",
+    "stem": "駅から歩いて（　）が、30分ぐらいかかるので、バスのほうが楽ですよ。",
     "options": [
-      "ないことはない",
-      "ないはずだ",
-      "ないことにした",
-      "ないでいる"
+      "行けないことはない",
+      "行けないはずだ",
+      "行けないでいる",
+      "行くわけにはいかない"
     ],
     "answer": 0,
     "full": "駅から歩いて行けないことはないが、30分ぐらいかかるので、バスのほうが楽ですよ。",
@@ -70,12 +70,12 @@
         "en": "「行けないはずだ」 says you shouldn't be able to walk, but \"it takes 30 minutes\" says you can."
       },
       {
-        "zh": "「ことにした」是自己决定的事，可能形「行けない」不是能决定的，意思不通。",
-        "en": "「ことにした」 is a decision; being unable (行けない) isn't something one decides."
-      },
-      {
         "zh": "「ないでいる」是“一直没有……”的状态，「行けないでいる」和后面的建议接不上。",
         "en": "「ないでいる」 (\"keep not doing\") doesn't lead into the advice that follows."
+      },
+      {
+        "zh": "「行くわけにはいかない」是“（因为情理）不能去”，可走路去并没有什么不行的理由，后面只是说花时间。",
+        "en": "「行くわけにはいかない」 means \"I can't (in good conscience) go\", but nothing forbids walking — the only drawback given is the time it takes."
       }
     ]
   },
@@ -122,12 +122,12 @@
       "lesson53#2"
     ],
     "difficulty": 1,
-    "stem": "友人の結婚式で、新婦のお父さんのスピーチを聞いて、泣か（　）。",
+    "stem": "友人の結婚式で、新婦のお父さんのスピーチを聞いて、（　）。",
     "options": [
-      "ずにはいられなかった",
-      "ざるを得なかった",
-      "ないことはなかった",
-      "なくてもよかった"
+      "泣かずにはいられなかった",
+      "泣かざるを得なかった",
+      "泣かないことはなかった",
+      "泣かなくてもよかった"
     ],
     "answer": 0,
     "full": "友人の結婚式で、新婦のお父さんのスピーチを聞いて、泣かずにはいられなかった。",
@@ -136,8 +136,8 @@
       "en": "At my friend's wedding, hearing the bride's father's speech, I couldn't help crying."
     },
     "why": {
-      "zh": "线索：「スピーチを聞いて」受到感动，空格前是「泣か」（「泣かない」去掉「ない」），说的是感情上控制不住。\n规则：ない形去掉「ない」（「泣か」「笑わ」）＋「ずにはいられない」＝忍不住……，表示感情或冲动控制不住，自然就做了。",
-      "en": "Clue: The speech (「スピーチを聞いて」) moved the speaker, and before the blank is 「泣か」 (「泣かない」 minus 「ない」): an emotion that couldn't be held back.\nRule: ない-form minus 「ない」 (「泣か」, 「笑わ」) ＋ 「ずにはいられない」 = can't help doing — a feeling or urge you can't control, so it just happens."
+      "zh": "线索：「スピーチを聞いて」受到感动，说的是感情上控制不住。\n规则：ない形去掉「ない」（「泣か」「笑わ」）＋「ずにはいられない」＝忍不住……，表示感情或冲动控制不住，自然就做了。",
+      "en": "Clue: The speech (「スピーチを聞いて」) moved the speaker: an emotion that couldn't be held back.\nRule: ない-form minus 「ない」 (「泣か」, 「笑わ」) ＋ 「ずにはいられない」 = can't help doing — a feeling or urge you can't control, so it just happens."
     },
     "wrong": [
       null,

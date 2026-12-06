@@ -126,12 +126,12 @@
       "lesson81#4"
     ],
     "difficulty": 3,
-    "stem": "あの店主は、一度でも客にうそをつかれ（　）、二度とその客を店に入れようとしない。",
+    "stem": "あの店主は、一度でも客にうそを（　）、二度とその客を店に入れようとしない。",
     "options": [
-      "たら最後",
-      "たところで",
-      "たが早いか",
-      "たきり"
+      "つかれたら最後",
+      "つかれたところで",
+      "つかれるが早いか",
+      "つかれたきり"
     ],
     "answer": 0,
     "full": "あの店主は、一度でも客にうそをつかれたら最後、二度とその客を店に入れようとしない。",
@@ -140,8 +140,8 @@
       "en": "Once a customer has lied to him even once, that shop owner will never let them in again."
     },
     "why": {
-      "zh": "线索：前面有「一度でも」，后面「二度とその客を店に入れようとしない」是无法挽回的结果，讲店主的习性。\n规则：た形（「つかれた」）＋「ら最後」＝一旦……就完了：A一旦发生，就导致无法挽回的结果；常和「一度」「二度と〜ない」呼应。\n辨析：「が早いか」也能接た形，意思却是“刚一……就……”，叙述一次已发生的事：「ベルが鳴るが早いか、教室を飛び出した」；这里是条件加习性，用「たら最後」。",
-      "en": "Clue: 「一度でも」 comes first, and 「二度とその客を店に入れようとしない」 is a point of no return, describing the owner's habit.\nRule: た-form (「つかれた」) ＋ 「ら最後」 = once…, that's it: as soon as A happens, an irreversible result follows; it often goes with 「一度」 and 「二度と〜ない」.\nContrast: 「が早いか」 can also follow the た-form, but means \"no sooner… than\", reporting a one-off event: 「ベルが鳴るが早いか、教室を飛び出した」. A condition plus a habit calls for 「たら最後」."
+      "zh": "线索：前面有「一度でも」，后面「二度とその客を店に入れようとしない」是无法挽回的结果，讲店主的习性。\n规则：た形（「つかれた」）＋「ら最後」＝一旦……就完了：A一旦发生，就导致无法挽回的结果；常和「一度」「二度と〜ない」呼应。\n辨析：「が早いか」意思是“刚一……就……”，叙述一次已发生的事：「ベルが鳴るが早いか、教室を飛び出した」；这里是条件加习性，用「たら最後」。",
+      "en": "Clue: 「一度でも」 comes first, and 「二度とその客を店に入れようとしない」 is a point of no return, describing the owner's habit.\nRule: た-form (「つかれた」) ＋ 「ら最後」 = once…, that's it: as soon as A happens, an irreversible result follows; it often goes with 「一度」 and 「二度と〜ない」.\nContrast: 「が早いか」 means \"no sooner… than\", reporting a one-off event: 「ベルが鳴るが早いか、教室を飛び出した」. A condition plus a habit calls for 「たら最後」."
     },
     "wrong": [
       null,

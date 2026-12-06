@@ -356,12 +356,12 @@
       "lesson42#4"
     ],
     "difficulty": 2,
-    "stem": "若い人が都市に出て行き、この町の人口は少しずつ減り（　）。",
+    "stem": "若い人が都市に出て行き、この町の人口は少しずつ（　）。",
     "options": [
-      "つつある",
-      "がちだ",
-      "かけだ",
-      "一方だ"
+      "減りつつある",
+      "減りがちだ",
+      "減りかけだ",
+      "減ったきりだ"
     ],
     "answer": 0,
     "full": "若い人が都市に出て行き、この町の人口は少しずつ減りつつある。",
@@ -370,22 +370,22 @@
       "en": "Young people are leaving for the cities, and the town's population is gradually shrinking."
     },
     "why": {
-      "zh": "线索：「少しずつ」表示变化一点点地进行，空格前「減り」是ます形词干。\n规则：ます形词干＋「つつある」＝正在逐渐……，表示变化正在进行中，偏书面，常说社会现象（人口、经济）。",
-      "en": "Clue: 「少しずつ」 says the change happens bit by bit; 「減り」 before the blank is the ます-stem.\nRule: ます-stem ＋ 「つつある」 = is gradually …, a change in progress; fairly formal, common for social trends (population, economy)."
+      "zh": "线索：「少しずつ」表示变化一点点地进行，前面「若い人が都市に出て行き」是正在发生的原因。\n规则：ます形词干＋「つつある」＝正在逐渐……，表示变化正在进行中，偏书面，常说社会现象（人口、经济）。\n辨析：「減りがちだ」＝动不动就会减少（反复出现的倾向）；「減りつつある」＝现在正一点点减少（持续进行的变化）。",
+      "en": "Clue: 「少しずつ」 says the change happens bit by bit, and 「若い人が都市に出て行き」 is a cause still at work.\nRule: ます-stem ＋ 「つつある」 = is gradually …, a change in progress; fairly formal, common for social trends (population, economy).\nContrast: 「減りがちだ」 = tends to drop (a recurring tendency); 「減りつつある」 = is dropping bit by bit right now (an ongoing change)."
     },
     "wrong": [
       null,
       {
-        "zh": "「がちだ」表示反复出现的倾向，人口减少是持续的变化，不是反复发生的事。",
-        "en": "「がちだ」 is a recurring tendency; a falling population is a continuous change, not a repeated event."
+        "zh": "「減りがちだ」表示反复出现的倾向，人口减少是持续的变化，不是反复发生的事。",
+        "en": "「減りがちだ」 is a recurring tendency; a falling population is a continuous change, not a repeated event."
       },
       {
-        "zh": "「かけ」表示做到一半，“减到一半”意思不对。",
-        "en": "「かけ」 means half-done; \"half-decreased\" doesn't fit."
+        "zh": "「減りかけだ」是“减到一半”，意思不对，也和「少しずつ」的持续变化不合。",
+        "en": "「減りかけだ」 means \"half-decreased\", which doesn't fit the ongoing change that 「少しずつ」 describes."
       },
       {
-        "zh": "「一方だ」要接动词辞书形「減る一方だ」，不接ます形词干。",
-        "en": "「一方だ」 takes the dictionary form (減る一方だ), not the masu-stem."
+        "zh": "「減ったきりだ」是“减少之后就一直没变”，和「少しずつ」表示的正在进行的变化矛盾。",
+        "en": "「減ったきりだ」 means \"dropped once and has stayed that way\", which contradicts the ongoing change of 「少しずつ」."
       }
     ]
   },
@@ -590,12 +590,12 @@
       "lesson42#6"
     ],
     "difficulty": 1,
-    "stem": "テーブルの上に、誰かの食べ（　）ケーキが置いてある。",
+    "stem": "テーブルの上に、誰かの（　）ケーキが置いてある。",
     "options": [
-      "かけの",
-      "がちな",
-      "っぽい",
-      "気味の"
+      "食べかけの",
+      "食べがちな",
+      "食べ放題の",
+      "食べ過ぎの"
     ],
     "answer": 0,
     "full": "テーブルの上に、誰かの食べかけのケーキが置いてある。",
@@ -604,8 +604,8 @@
       "en": "There's a half-eaten cake on the table — someone's left it."
     },
     "why": {
-      "zh": "线索：空格前「食べ」是ます形词干，空格后直接接名词「ケーキ」；蛋糕“放在那里”，说明没吃完。\n规则：ます形词干＋「かけの」＋名词＝做了一半、还没做完的……（読みかけの本、食べかけのパン）。",
-      "en": "Clue: 「食べ」 before the blank is the ます-stem, the noun 「ケーキ」 follows directly, and the cake is just \"left there\" — not finished.\nRule: ます-stem ＋ 「かけの」 ＋ noun = something half-done, not finished (読みかけの本, 食べかけのパン)."
+      "zh": "线索：「誰かの」＋「ケーキが置いてある」——有人吃过的蛋糕还放在那里，说明没吃完。\n规则：ます形词干＋「かけの」＋名词＝做了一半、还没做完的……（読みかけの本、食べかけのパン）。",
+      "en": "Clue: 「誰かの」 ＋ 「ケーキが置いてある」 — a cake someone has been eating is just left there, so it isn't finished.\nRule: ます-stem ＋ 「かけの」 ＋ noun = something half-done, not finished (読みかけの本, 食べかけのパン)."
     },
     "wrong": [
       null,
@@ -614,12 +614,12 @@
         "en": "「食べがちな」 (tending to eat) makes no sense describing a cake."
       },
       {
-        "zh": "「食べっぽい」不成词。",
-        "en": "「食べっぽい」 isn't a word."
+        "zh": "「食べ放題」是“随便吃（自助）”，说的是餐厅的吃法，「誰かの食べ放題のケーキ」说不通。",
+        "en": "「食べ放題」 is all-you-can-eat, a way of serving food; \"someone's all-you-can-eat cake\" makes no sense."
       },
       {
-        "zh": "「食べ気味」不成词，「気味」表示轻微的不好征兆。",
-        "en": "「食べ気味」 isn't a word; 「気味」 marks a slight bad sign."
+        "zh": "「食べ過ぎ」是“吃太多”这件事本身，不能用来说桌上那块蛋糕的状态。",
+        "en": "「食べ過ぎ」 is the act of overeating; it can't describe the state of the cake on the table."
       }
     ]
   },
@@ -630,36 +630,36 @@
       "lesson42#6"
     ],
     "difficulty": 2,
-    "stem": "彼は何か言い（　）、急に黙ってしまった。",
+    "stem": "彼は何か（　）、急に黙ってしまった。何を言おうとしたのだろう。",
     "options": [
-      "かけて",
-      "かけの",
-      "がちで",
-      "っぽくて"
+      "言いかけて",
+      "言いかけの",
+      "言いがちで",
+      "言い終わって"
     ],
     "answer": 0,
-    "full": "彼は何か言いかけて、急に黙ってしまった。",
+    "full": "彼は何か言いかけて、急に黙ってしまった。何を言おうとしたのだろう。",
     "tr": {
-      "zh": "他刚要说什么，突然就不说话了。",
-      "en": "He started to say something, then suddenly fell silent."
+      "zh": "他刚要说什么，突然就不说话了。他想说什么呢？",
+      "en": "He started to say something and then suddenly fell silent. I wonder what he was going to say."
     },
     "why": {
-      "zh": "线索：「何か言い」后接空格、逗号，再接「急に黙ってしまった」——刚开始说就停下了。\n规则：ます形词干＋「かける」＝刚开始做……（还没做完）；要连接后面的句子，用て形「言いかけて」。",
-      "en": "Clue: 「何か言い」 is followed by the blank, a comma and 「急に黙ってしまった」 — he started to speak and stopped.\nRule: ます-stem ＋ 「かける」 = to start doing … (without finishing); to link to the next clause, use the て-form 「言いかけて」."
+      "zh": "线索：「急に黙ってしまった」，后面还问「何を言おうとしたのだろう」——话刚开头就停了，没说出来。\n规则：ます形词干＋「かける」＝刚开始做……（还没做完）；要连接后面的句子，用て形「言いかけて」。",
+      "en": "Clue: 「急に黙ってしまった」, and then 「何を言おうとしたのだろう」 — he started to speak and stopped before saying it.\nRule: ます-stem ＋ 「かける」 = to start doing … (without finishing); to link to the next clause, use the て-form 「言いかけて」."
     },
     "wrong": [
       null,
       {
-        "zh": "「かけの」后面要接名词，这里后面是动词句。",
-        "en": "「かけの」 must be followed by a noun, but a clause follows here."
+        "zh": "「言いかけの」后面要接名词，这里后面是动词句。",
+        "en": "「言いかけの」 must be followed by a noun, but a clause follows here."
       },
       {
         "zh": "「言いがち」是“动不动就说”，和“刚要说就沉默了”这一次的动作不合。",
         "en": "「言いがち」 (tends to say) is a habit, not this one broken-off moment."
       },
       {
-        "zh": "「言いっぽい」不成词。",
-        "en": "「言いっぽい」 isn't a word."
+        "zh": "「言い終わって」是“说完了”，和「急に黙ってしまった」「何を言おうとしたのだろう」（没说出来）矛盾。",
+        "en": "「言い終わって」 means he finished saying it, which contradicts 「急に黙ってしまった」 and 「何を言おうとしたのだろう」 (he never said it)."
       }
     ]
   },

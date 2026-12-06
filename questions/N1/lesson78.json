@@ -626,12 +626,12 @@
       "lesson78#6"
     ],
     "difficulty": 2,
-    "stem": "彼が会議に出席し（　）、決定はもう変わらない。",
+    "stem": "彼が会議に（　）、決定はもう変わらない。",
     "options": [
-      "ようものなら",
-      "たりしなかったり",
-      "ようがするまいが",
-      "ないまでも"
+      "出席しようものなら",
+      "出席したりしなかったり",
+      "出席しようがするまいが",
+      "出席しないまでも"
     ],
     "answer": 2,
     "full": "彼が会議に出席しようがするまいが、決定はもう変わらない。",
@@ -640,8 +640,8 @@
       "en": "Whether he attends the meeting or not, the decision won't change now."
     },
     "why": {
-      "zh": "线索：空格前是「出席し」，后项「決定はもう変わらない」说他出不出席都没有影响。\n规则：「しようがするまいが」＝做也好不做也好，后项都不受影响；「する」的まい形是「するまい」（也说「しまい」「すまい」），前后用同一个动词。",
-      "en": "Clue: Before the blank is 「出席し」, and 「決定はもう変わらない」 says it makes no difference whether he attends.\nRule: 「しようがするまいが」 = whether one does it or not, the main clause is unaffected; the まい form of 「する」 is 「するまい」 (also 「しまい」「すまい」), and both halves use the same verb."
+      "zh": "线索：后项「決定はもう変わらない」说他出不出席都没有影响。\n规则：「しようがするまいが」＝做也好不做也好，后项都不受影响；「する」的まい形是「するまい」（也说「しまい」「すまい」），前后用同一个动词。",
+      "en": "Clue: 「決定はもう変わらない」 says it makes no difference whether he attends.\nRule: 「しようがするまいが」 = whether one does it or not, the main clause is unaffected; the まい form of 「する」 is 「するまい」 (also 「しまい」「すまい」), and both halves use the same verb."
     },
     "wrong": [
       {

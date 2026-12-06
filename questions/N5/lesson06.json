@@ -125,12 +125,18 @@
       "lesson06#2"
     ],
     "difficulty": 1,
-    "stem": "あしたは だいじな しけんが あります。こんやは たくさん べんきょうし（　）。",
+    "stem": "あしたは だいじな しけんが あります。こんやは たくさん（　）。",
     "options": [
-      "なければ なりません",
-      "なくても いいです",
-      "ても いいです",
-      "ないで ください"
+      "べんきょうしなければ なりません",
+      "べんきょうしなくても いいです",
+      "べんきょうしても いいです",
+      "べんきょうしないで ください"
+    ],
+    "okj": [
+      "勉強しなければなりません",
+      "勉強しなくてもいいです",
+      "勉強してもいいです",
+      "勉強しないでください"
     ],
     "answer": 0,
     "full": "あしたは だいじな しけんが あります。こんやは たくさん べんきょうしなければ なりません。",
@@ -146,16 +152,16 @@
     "wrong": [
       null,
       {
-        "zh": "「〜なくてもいいです」是“不用学习”，和“明天有重要的考试”矛盾。",
-        "en": "「〜なくてもいいです」 means you don't need to study — contradicts the important exam."
+        "zh": "「べんきょうしなくても いいです」是“不用学习”，和“明天有重要的考试”矛盾。",
+        "en": "「べんきょうしなくても いいです」 means you don't need to study — contradicts the important exam."
       },
       {
-        "zh": "「〜てもいいです」是“可以学习”，只是允许，不符合“有考试、要多学”的语气。",
-        "en": "「〜てもいいです」 merely permits studying; it doesn't fit \"important exam, study a lot\"."
+        "zh": "「べんきょうしても いいです」是“可以学习”，只是允许，不符合“有考试、要多学”的语气。",
+        "en": "「べんきょうしても いいです」 merely permits studying; it doesn't fit \"important exam, study a lot\"."
       },
       {
-        "zh": "「〜ないでください」是请别人不要学习，和上下文矛盾。",
-        "en": "「〜ないでください」 asks someone not to study — the opposite of the context."
+        "zh": "「べんきょうしないで ください」是请别人不要学习，和上下文矛盾。",
+        "en": "「べんきょうしないで ください」 asks someone not to study — the opposite of the context."
       }
     ]
   },
@@ -466,12 +472,12 @@
       "lesson06#5"
     ],
     "difficulty": 2,
-    "stem": "けさは 時間が なかったので、あさごはんを 食べ（　）、学校へ 行きました。",
+    "stem": "けさは 時間が なかったので、あさごはんを（　）、学校へ 行きました。",
     "options": [
-      "ないで",
-      "なくて",
-      "なければ",
-      "なくても"
+      "食べないで",
+      "食べなくて",
+      "食べなければ",
+      "食べなくても"
     ],
     "answer": 0,
     "full": "けさは 時間が なかったので、あさごはんを 食べないで、学校へ 行きました。",
@@ -487,16 +493,16 @@
     "wrong": [
       null,
       {
-        "zh": "「〜なくて」表示原因（因为没吃所以……），“因为没吃早饭所以去了学校”说不通。",
-        "en": "「〜なくて」 gives a reason; \"because I didn't eat, I went to school\" makes no sense."
+        "zh": "「食べなくて」表示原因（因为没吃所以……），“因为没吃早饭所以去了学校”说不通。",
+        "en": "「食べなくて」 gives a reason; \"because I didn't eat, I went to school\" makes no sense."
       },
       {
-        "zh": "「〜なければ」是“如果不……”，后面不能接已经发生的「行きました」。",
-        "en": "「〜なければ」 means \"if I don't…\" and can't lead into the past fact 「行きました」."
+        "zh": "「食べなければ」是“如果不吃……”，后面不能接已经发生的「行きました」。",
+        "en": "「食べなければ」 means \"if I don't eat…\" and can't lead into the past fact 「行きました」."
       },
       {
-        "zh": "「〜なくても」是“即使不……也”，一般接「いい」；这句只是说没吃早饭就去了学校，没有“即使”的意思。",
-        "en": "「〜なくても」 means \"even without…\" and normally goes with 「いい」; this sentence just says I went to school without eating breakfast."
+        "zh": "「食べなくても」是“即使不吃也……”，一般接「いい」；这句只是说没吃早饭就去了学校，没有“即使”的意思。",
+        "en": "「食べなくても」 means \"even without eating…\" and normally goes with 「いい」; this sentence just says I went to school without eating breakfast."
       }
     ]
   },

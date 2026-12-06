@@ -123,12 +123,12 @@
       "lesson70#2"
     ],
     "difficulty": 2,
-    "stem": "うちの部長は時間に厳しいので、会議に一分でも遅刻し（　）、みんなの前で叱られる。",
+    "stem": "うちの部長は時間に厳しいので、会議に一分でも（　）、みんなの前で叱られる。",
     "options": [
-      "てからでないと",
-      "ようものなら",
-      "ないことには",
-      "た上で"
+      "遅刻してからでないと",
+      "遅刻しようものなら",
+      "遅刻しないことには",
+      "遅刻した上で"
     ],
     "answer": 1,
     "full": "うちの部長は時間に厳しいので、会議に一分でも遅刻しようものなら、みんなの前で叱られる。",
@@ -137,13 +137,13 @@
       "en": "Our manager is strict about time — if you're even a minute late to a meeting, you get scolded in front of everyone."
     },
     "why": {
-      "zh": "线索：「一分でも」（哪怕一分钟）和后果「みんなの前で叱られる」，空格接在「遅刻し」后面。\n规则：动词意志形＋「ものなら」＝要是（胆敢）做了……，就会有严重的坏后果，带警告、夸张的语气；「遅刻し」＋「よう」＝意志形「遅刻しよう」。",
-      "en": "Clue: 「一分でも」 (even one minute) and the consequence 「みんなの前で叱られる」; the blank attaches to 「遅刻し」.\nRule: Volitional form ＋ 「ものなら」 = if you (dare) do…, something bad will follow; a warning, often exaggerated. 「遅刻し」 ＋ 「よう」 gives the volitional 「遅刻しよう」."
+      "zh": "线索：「一分でも」（哪怕一分钟）和后果「みんなの前で叱られる」。\n规则：动词意志形＋「ものなら」＝要是（胆敢）做了……，就会有严重的坏后果，带警告、夸张的语气：「遅刻する」→「遅刻しよう」→「遅刻しようものなら」。",
+      "en": "Clue: 「一分でも」 (even one minute) and the consequence 「みんなの前で叱られる」.\nRule: Volitional form ＋ 「ものなら」 = if you (dare) do…, something bad will follow; a warning, often exaggerated: 「遅刻する」 → 「遅刻しよう」 → 「遅刻しようものなら」."
     },
     "wrong": [
       {
-        "zh": "「てからでないと」是“不先迟到就不能……”，说不通。",
-        "en": "「てからでないと」 (\"not until you're late\") makes no sense."
+        "zh": "「遅刻してからでないと」是“不先迟到就不能……”，说不通。",
+        "en": "「遅刻してからでないと」 (\"not until you're late\") makes no sense."
       },
       null,
       {
@@ -151,8 +151,8 @@
         "en": "「遅刻しないことには」 would say you get scolded unless you're late — the opposite."
       },
       {
-        "zh": "「た上で」是有意识地“先……之后再……”，迟到不是计划的步骤。",
-        "en": "「た上で」 is a deliberate \"after doing ~\"; being late isn't a planned step."
+        "zh": "「遅刻した上で」是有意识地“先……之后再……”，迟到不是计划的步骤。",
+        "en": "「遅刻した上で」 is a deliberate \"after doing ~\"; being late isn't a planned step."
       }
     ]
   },

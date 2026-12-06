@@ -744,12 +744,12 @@
       "lesson58#7"
     ],
     "difficulty": 1,
-    "stem": "この店のラーメンは量が多すぎて、一人では食べ（　）。",
+    "stem": "この店のラーメンは量が多すぎて、一人では（　）。",
     "options": [
-      "きれない",
-      "得ない",
-      "かねない",
-      "かけない"
+      "食べきれない",
+      "食べがちだ",
+      "食べかねない",
+      "食べかけだ"
     ],
     "answer": 0,
     "full": "この店のラーメンは量が多すぎて、一人では食べきれない。",
@@ -764,16 +764,16 @@
     "wrong": [
       null,
       {
-        "zh": "「得ない」是“不可能……”，日常多见于「あり得ない」等少数说法，「食べ得ない」不自然，也不表示“太多吃不完”。",
-        "en": "「得ない」 (impossible) appears in everyday speech mostly in set words like 「あり得ない」; 「食べ得ない」 isn't natural and doesn't mean \"too much to finish\"."
+        "zh": "「食べがちだ」是“动不动就吃”，和「量が多すぎて」（量太大）接不上。",
+        "en": "「食べがちだ」 means \"tend to eat (it)\", which doesn't follow from 「量が多すぎて」 (too much)."
       },
       {
         "zh": "「かねない」是“可能会（坏事）”，“可能会吃”意思不通。",
         "en": "「かねない」 (might well, something bad) makes no sense with eating."
       },
       {
-        "zh": "「かける」是“做到一半”，「食べかけない」不这样用。",
-        "en": "「かける」 means half-done; 「食べかけない」 isn't used."
+        "zh": "「食べかけだ」是“吃了一半”，说的是某一碗的状态，不表示量太大一个人吃不完。",
+        "en": "「食べかけだ」 means \"half-eaten\", the state of one bowl; it doesn't say the portion is too much for one person."
       }
     ]
   },
@@ -1095,12 +1095,12 @@
       "lesson58#10"
     ],
     "difficulty": 2,
-    "stem": "この映画は悲しすぎて、最後の場面では泣か（　）。",
+    "stem": "この映画は悲しすぎて、最後の場面では（　）。",
     "options": [
-      "ずにはいられなかった",
-      "ざるを得なかった",
-      "ないわけにはいかなかった",
-      "ないでいられた"
+      "泣かずにはいられなかった",
+      "泣かざるを得なかった",
+      "泣かないわけにはいかなかった",
+      "泣かないでいられた"
     ],
     "answer": 0,
     "full": "この映画は悲しすぎて、最後の場面では泣かずにはいられなかった。",
@@ -1109,8 +1109,8 @@
       "en": "The film was so sad I couldn't help crying in the final scene."
     },
     "why": {
-      "zh": "线索：「悲しすぎて」说的是自己的感情，空格前是「泣か」（「泣く」的ない形去掉ない）。\n规则：「ない形去掉ない＋ずにはいられない」＝忍不住……，表示内心的感情或冲动控制不住（「泣かずにはいられない」）。",
-      "en": "Clue: 「悲しすぎて」 is about the speaker's own feelings, and before the blank is 「泣か」 (the ない-form of 「泣く」 minus ない).\nRule: 「ない-form minus ない＋ずにはいられない」 = can't help…ing — a feeling or urge you can't hold back (泣かずにはいられない)."
+      "zh": "线索：「悲しすぎて」说的是自己的感情。\n规则：「ない形去掉ない＋ずにはいられない」＝忍不住……，表示内心的感情或冲动控制不住（「泣かずにはいられない」）。",
+      "en": "Clue: 「悲しすぎて」 is about the speaker's own feelings.\nRule: 「ない-form minus ない＋ずにはいられない」 = can't help…ing — a feeling or urge you can't hold back (泣かずにはいられない)."
     },
     "wrong": [
       null,

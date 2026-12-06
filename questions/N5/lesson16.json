@@ -208,12 +208,12 @@
       "lesson16#2"
     ],
     "difficulty": 2,
-    "stem": "きのう おさけを 飲（　）、今日は あたまが いたいです。",
+    "stem": "きのう おさけを（　）、今日は あたまが いたいです。",
     "options": [
-      "みすぎて",
-      "みたくて",
-      "まなくて",
-      "みながら"
+      "飲みすぎて",
+      "飲みたくて",
+      "飲まなくて",
+      "飲みながら"
     ],
     "answer": 0,
     "full": "きのう おさけを 飲みすぎて、今日は あたまが いたいです。",
@@ -418,12 +418,12 @@
       "lesson16#4"
     ],
     "difficulty": 1,
-    "stem": "わたしは いつも おんがくを 聞き（　）、べんきょうします。",
+    "stem": "わたしは いつも おんがくを（　）、べんきょうします。",
     "options": [
-      "ながら",
-      "たり",
-      "てから",
-      "ので"
+      "聞きながら",
+      "聞いたり",
+      "聞きに",
+      "聞くので"
     ],
     "answer": 0,
     "full": "わたしは いつも おんがくを 聞きながら、べんきょうします。",
@@ -433,22 +433,22 @@
       "en": "I always study while listening to music."
     },
     "why": {
-      "zh": "线索：空格前是「聞き」（「聞きます」去掉「ます」），后面还有另一个动作「べんきょうします」。\n规则：“一边……一边……”是「ます」前的部分＋「ながら」：「聞きながら」。后面的「べんきょうします」才是主要动作。",
-      "en": "Clue: Before the blank is 「聞き」 (「聞きます」 without 「ます」), and another action, 「べんきょうします」, follows.\nRule: \"While doing ~\" is the part before 「ます」 ＋ 「ながら」: 「聞きながら」. The action after it, 「べんきょうします」, is the main one."
+      "zh": "线索：后面还有另一个动作「べんきょうします」，听音乐和学习是同时做的。\n规则：“一边……一边……”是「ます」前的部分＋「ながら」：「聞きます」→「聞きながら」。后面的「べんきょうします」才是主要动作。",
+      "en": "Clue: Another action, 「べんきょうします」, follows: listening to music and studying happen at the same time.\nRule: \"While doing ~\" is the part before 「ます」 ＋ 「ながら」: 「聞きます」 → 「聞きながら」. The action after it, 「べんきょうします」, is the main one."
     },
     "wrong": [
       null,
       {
-        "zh": "「たり」接た形（聞いたり），不接ます形。",
-        "en": "「たり」 follows the た-form (聞いたり), not the ます-stem."
+        "zh": "「〜たり」要成对用，最后接「する」：「聞いたり、べんきょうしたり します」；只用一个「聞いたり」再接「べんきょうします」不对。",
+        "en": "「〜たり」 comes in pairs ending in 「する」 (「聞いたり、べんきょうしたり します」); a single 「聞いたり」 before 「べんきょうします」 doesn't work."
       },
       {
-        "zh": "「てから」要接て形（聞いてから），「聞きてから」不成立。",
-        "en": "「てから」 needs the て-form (聞いてから); 「聞きてから」 isn't a form."
+        "zh": "「聞きに」表示去做某事的目的，后面要接「行く」「来る」这类移动动词，不接「べんきょうします」。",
+        "en": "「聞きに」 marks the purpose of going somewhere and needs a verb like 「行く」 or 「来る」, not 「べんきょうします」."
       },
       {
-        "zh": "「ので」接简体（聞くので），不接ます形。",
-        "en": "「ので」 follows the plain form (聞くので), not the ます-stem."
+        "zh": "「聞くので」表示原因，“因为听音乐所以学习”说不通。",
+        "en": "「聞くので」 gives a reason; \"because I listen to music, I study\" makes no sense."
       }
     ]
   },

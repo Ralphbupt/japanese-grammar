@@ -72,8 +72,8 @@
     "type": "bunpou",
     "refs": ["lesson64#1"],
     "difficulty": 2,
-    "stem": "部長に直接頼まれた以上、この仕事は引き受け（　）。",
-    "options": ["るわけがない", "ないわけではない", "るわけにはいかない", "ないわけにはいかない"],
+    "stem": "部長に直接頼まれた以上、この仕事は（　）。",
+    "options": ["引き受けるわけがない", "引き受けないわけではない", "引き受けるわけにはいかない", "引き受けないわけにはいかない"],
     "answer": 3,
     "full": "部長に直接頼まれた以上、この仕事は引き受けないわけにはいかない。",
     "tr": {
@@ -81,8 +81,8 @@
       "en": "Since the department head asked me personally, I can't very well refuse this job."
     },
     "why": {
-      "zh": "线索：「部長に直接頼まれた以上」：上司亲自拜托，后面应是“非接不可”。\n规则：ない形（「引き受けない」）＋「わけにはいかない」＝不能不……，出于道义、责任要做。\n辨析：只差一个「ない」意思就相反：「行くわけにはいかない」＝不能去，「行かないわけにはいかない」＝不能不去。\n技巧：选项由「る／ない」和「わけがない／わけにはいかない」组合：先定句型（义务→「わけにはいかない」），再定「る」或「ない」。",
-      "en": "Clue: 「部長に直接頼まれた以上」: since the boss has asked in person, the conclusion should be that you have to take it.\nRule: ない-form (「引き受けない」) ＋ 「わけにはいかない」 = can't not …: you have to, out of duty or obligation.\nContrast: One 「ない」 flips the meaning: 「行くわけにはいかない」 = I can't go; 「行かないわけにはいかない」 = I can't not go.\nTip: The four options are built from two parts, 「る／ない」 and 「わけがない／わけにはいかない」. Fix the pattern first (obligation → 「わけにはいかない」), then decide 「る」 or 「ない」."
+      "zh": "线索：「部長に直接頼まれた以上」：上司亲自拜托，后面应是“非接不可”。\n规则：ない形（「引き受けない」）＋「わけにはいかない」＝不能不……，出于道义、责任要做。\n辨析：只差一个「ない」意思就相反：「行くわけにはいかない」＝不能去，「行かないわけにはいかない」＝不能不去。\n技巧：选项由「引き受ける／引き受けない」和「わけがない／わけではない／わけにはいかない」组合：先定句型（义务→「わけにはいかない」），再定肯定还是否定。",
+      "en": "Clue: 「部長に直接頼まれた以上」: since the boss has asked in person, the conclusion should be that you have to take it.\nRule: ない-form (「引き受けない」) ＋ 「わけにはいかない」 = can't not …: you have to, out of duty or obligation.\nContrast: One 「ない」 flips the meaning: 「行くわけにはいかない」 = I can't go; 「行かないわけにはいかない」 = I can't not go.\nTip: The options combine 「引き受ける／引き受けない」 with 「わけがない／わけではない／わけにはいかない」. Fix the pattern first (obligation → 「わけにはいかない」), then decide positive or negative."
     },
     "wrong": [
       {
@@ -90,8 +90,8 @@
         "en": "「引き受けるわけがない」 (\"there's no way I'd accept\") goes against \"since I was asked personally\"."
       },
       {
-        "zh": "「ないわけではない」是“并不是不接”的部分否定，「以上」后面要的是明确的结论。",
-        "en": "「ないわけではない」 is a hedge (\"it's not that I won't\"); 「以上」 calls for a firm conclusion."
+        "zh": "「引き受けないわけではない」是“并不是不接”的部分否定，「以上」后面要的是明确的结论。",
+        "en": "「引き受けないわけではない」 is a hedge (\"it's not that I won't\"); 「以上」 calls for a firm conclusion."
       },
       {
         "zh": "「引き受けるわけにはいかない」是“不能接”，被亲自拜托却因此不能接，逻辑不通。",
@@ -171,8 +171,8 @@
     "type": "bunpou",
     "refs": ["lesson70#2", "lesson70#1"],
     "difficulty": 3,
-    "stem": "うちの父はとても厳しく、門限を一分でも過ぎ（　）、家に入れてもらえない。",
-    "options": ["るものなら", "ようものなら", "たところで", "ないことには"],
+    "stem": "うちの父はとても厳しく、門限を一分でも（　）、家に入れてもらえない。",
+    "options": ["過ぎられるものなら", "過ぎようものなら", "過ぎたところで", "過ぎないことには"],
     "answer": 1,
     "full": "うちの父はとても厳しく、門限を一分でも過ぎようものなら、家に入れてもらえない。",
     "tr": {
@@ -180,22 +180,22 @@
       "en": "My father is very strict: if I'm even one minute past my curfew, he won't let me in the house."
     },
     "why": {
-      "zh": "线索：「一分でも過ぎ」后面是「家に入れてもらえない」：哪怕超过一点，就会招来严重后果。\n规则：意志形＋「ものなら」＝要是胆敢……的话（就会……），后面是严重的负面后果；「過ぎる」的意志形是「過ぎよう」，所以是「過ぎようものなら」。\n辨析：可能形＋「ものなら」是难以实现的愿望：「戻れるものなら戻りたい」＝如果能回去真想回去；带警告、说后果时用「ようものなら」。",
-      "en": "Clue: 「一分でも過ぎ」 is followed by 「家に入れてもらえない」: go over even slightly and a serious consequence follows.\nRule: volitional form ＋ 「ものなら」 = if you dare …, (then …), followed by a serious bad consequence; the volitional of 「過ぎる」 is 「過ぎよう」, giving 「過ぎようものなら」.\nContrast: potential form ＋ 「ものなら」 is a wish that's hard to fulfil: 「戻れるものなら戻りたい」 = if I could go back, I would. For a warning about consequences, use 「ようものなら」."
+      "zh": "线索：「一分でも」后面是「家に入れてもらえない」：哪怕超过一点，就会招来严重后果。\n规则：意志形＋「ものなら」＝要是胆敢……的话（就会……），后面是严重的负面后果；「過ぎる」的意志形是「過ぎよう」，所以是「過ぎようものなら」。\n辨析：可能形＋「ものなら」是难以实现的愿望：「戻れるものなら戻りたい」＝如果能回去真想回去；带警告、说后果时用「ようものなら」。",
+      "en": "Clue: 「一分でも」 is followed by 「家に入れてもらえない」: go over even slightly and a serious consequence follows.\nRule: volitional form ＋ 「ものなら」 = if you dare …, (then …), followed by a serious bad consequence; the volitional of 「過ぎる」 is 「過ぎよう」, giving 「過ぎようものなら」.\nContrast: potential form ＋ 「ものなら」 is a wish that's hard to fulfil: 「戻れるものなら戻りたい」 = if I could go back, I would. For a warning about consequences, use 「ようものなら」."
     },
     "wrong": [
       {
-        "zh": "辞书形＋「ものなら」多接可能形，表示“如果能……的话（希望）”，“如果能超过门禁”不合语境。",
-        "en": "Dictionary form + 「ものなら」 (usually a potential verb) means \"if only I could\", a wish — wrong here."
+        "zh": "可能形＋「ものなら」（「過ぎられるものなら」）是“如果能……的话（真想……）”，表示愿望，后面要接「〜たい」之类，不接“不让进家门”的后果。",
+        "en": "Potential form ＋ 「ものなら」 (「過ぎられるものなら」) means \"if only I could\", a wish followed by something like 「〜たい」, not a consequence like being locked out."
       },
       null,
       {
-        "zh": "「たところで」是“就算……也没用”，“就算超过一分钟也不让进”逻辑颠倒了。",
-        "en": "「たところで」 is \"even if …, it's no use\"; \"even if I'm a minute late, I won't be let in\" gets the logic backwards."
+        "zh": "「過ぎたところで」是“就算……也没用”，“就算超过一分钟也不让进”逻辑颠倒了。",
+        "en": "「過ぎたところで」 is \"even if …, it's no use\"; \"even if I'm a minute late, I won't be let in\" gets the logic backwards."
       },
       {
-        "zh": "「ないことには」是“不……就不能……”，“不超过门禁就进不了家”与意思相反。",
-        "en": "「ないことには」 means \"unless …\"; \"unless I go past curfew I can't get in\" is the opposite of the meaning."
+        "zh": "「過ぎないことには」是“不……就不能……”，“不超过门禁就进不了家”与意思相反。",
+        "en": "「過ぎないことには」 means \"unless …\"; \"unless I go past curfew I can't get in\" is the opposite of the meaning."
       }
     ]
   },
@@ -338,8 +338,8 @@
     "type": "bunpou",
     "refs": ["lesson68#3"],
     "difficulty": 2,
-    "stem": "実際に現場を見てみ（　）、工事にどのくらい費用がかかるかは何とも言えない。",
-    "options": ["ないものか", "ないうちに", "ないことには", "ないばかりか"],
+    "stem": "実際に現場を（　）、工事にどのくらい費用がかかるかは何とも言えない。",
+    "options": ["見てみないものか", "見てみないうちに", "見てみないことには", "見てみないばかりか"],
     "answer": 2,
     "full": "実際に現場を見てみないことには、工事にどのくらい費用がかかるかは何とも言えない。",
     "tr": {
@@ -347,22 +347,22 @@
       "en": "Until I've actually seen the site, I can't say how much the work will cost."
     },
     "why": {
-      "zh": "线索：后半句是否定的「何とも言えない」，前面「実際に現場を見てみ」是做出判断的前提。\n规则：ない形（「見てみない」）＋「ことには」＝不先……的话就无法……，A是B的必要前提，后面多为否定。\n辨析：「ないうちに」是“趁还没……”，后面接要抢先做的事：「暗くならないうちに帰ろう」；说“不做A就谈不上B”时用「ないことには」。",
-      "en": "Clue: The second half is the negative 「何とも言えない」, and 「実際に現場を見てみ」 is what any judgment depends on.\nRule: ない-form (「見てみない」) ＋ 「ことには」 = unless you first …, you can't …: A is a precondition for B, and a negative usually follows.\nContrast: 「ないうちに」 means \"before … happens\", followed by something to do in time: 「暗くならないうちに帰ろう」. To say \"without A, no B\", use 「ないことには」."
+      "zh": "线索：后半句是否定的「何とも言えない」，前半“实际去看现场”是做出判断的前提。\n规则：ない形（「見てみない」）＋「ことには」＝不先……的话就无法……，A是B的必要前提，后面多为否定。\n辨析：「ないうちに」是“趁还没……”，后面接要抢先做的事：「暗くならないうちに帰ろう」；说“不做A就谈不上B”时用「ないことには」。",
+      "en": "Clue: The second half is the negative 「何とも言えない」, and actually seeing the site is what any judgment depends on.\nRule: ない-form (「見てみない」) ＋ 「ことには」 = unless you first …, you can't …: A is a precondition for B, and a negative usually follows.\nContrast: 「ないうちに」 means \"before … happens\", followed by something to do in time: 「暗くならないうちに帰ろう」. To say \"without A, no B\", use 「ないことには」."
     },
     "wrong": [
       {
-        "zh": "「ないものか」是句末表示期望（能不能……呢），不能放在句中接后半句。",
-        "en": "「ないものか」 is a sentence-final wish (\"isn't there a way …\") and can't link to a second clause."
+        "zh": "「見てみないものか」是句末表示期望（能不能……呢），不能放在句中接后半句。",
+        "en": "「見てみないものか」 is a sentence-final wish (\"isn't there a way …\") and can't link to a second clause."
       },
       {
-        "zh": "「ないうちに」是“趁还没……”，后面接要赶紧做的事，不接「何とも言えない」。",
-        "en": "「ないうちに」 means \"before … happens\", followed by something to do in time, not 「何とも言えない」."
+        "zh": "「見てみないうちに」是“趁还没看……”，后面接要赶紧做的事，不接「何とも言えない」。",
+        "en": "「見てみないうちに」 means \"before I look\", followed by something to do in time, not 「何とも言えない」."
       },
       null,
       {
-        "zh": "「ないばかりか」是“不仅不……”，后面要接更进一步的事，这里不是递进关系。",
-        "en": "「ないばかりか」 means \"not only doesn't …\" and needs an escalation after it; there's none here."
+        "zh": "「見てみないばかりか」是“不仅不看……”，后面要接更进一步的事，这里不是递进关系。",
+        "en": "「見てみないばかりか」 means \"not only doesn't look …\" and needs an escalation after it; there's none here."
       }
     ]
   },

@@ -206,12 +206,12 @@
       "lesson81#6"
     ],
     "difficulty": 3,
-    "stem": "毎日とは言わ（　）、せめて週に一度くらいは実家に連絡しなさい。",
+    "stem": "毎日とは（　）、せめて週に一度くらいは実家に連絡しなさい。",
     "options": [
-      "ないではすまない",
-      "ないことには",
-      "ないものでもない",
-      "ないまでも"
+      "言うまでもなく",
+      "言わないことには",
+      "言わないばかりか",
+      "言わないまでも"
     ],
     "answer": 3,
     "full": "毎日とは言わないまでも、せめて週に一度くらいは実家に連絡しなさい。",
@@ -220,21 +220,21 @@
       "en": "I won't say every day, but at least get in touch with home once a week or so."
     },
     "why": {
-      "zh": "线索：后面有「せめて」，前面是更高的要求「毎日」，说“不到A，至少B”。\n规则：「动词ない形＋までも」＝即使达不到……，至少也……；后面常接「せめて」「少なくとも」。\n辨析：「ないことには」＝不……的话就（无法）……，后项是否定：「やってみないことには分からない」，和「せめて」不搭。",
-      "en": "Clue: 「せめて」 follows, with the higher demand 「毎日」 before: if not A, at least B.\nRule: ない form ＋ 「までも」 = even if not…, at least…; often followed by 「せめて」 or 「少なくとも」.\nContrast: 「ないことには」 is \"unless…, can't…\", with a negative result (「やってみないことには分からない」); it doesn't go with 「せめて」."
+      "zh": "线索：后面有「せめて」，前面是更高的要求「毎日」，说“不到A，至少B”。\n规则：「动词ない形＋までも」＝即使达不到……，至少也……；后面常接「せめて」「少なくとも」。\n辨析：「までもなく」（肯定形接）＝用不着……、当然……：「言うまでもなく、健康は大切だ」，和「せめて」的退让不搭。",
+      "en": "Clue: 「せめて」 follows, with the higher demand 「毎日」 before: if not A, at least B.\nRule: ない form ＋ 「までも」 = even if not…, at least…; often followed by 「せめて」 or 「少なくとも」.\nContrast: 「までもなく」 (after the plain form) = needless to say (「言うまでもなく、健康は大切だ」); it doesn't fit the settling-for-less of 「せめて」."
     },
     "wrong": [
       {
-        "zh": "「ないではすまない」是“不……就过不去”，用于句末，这里不能接「せめて」引出的句子。",
-        "en": "「ないではすまない」 (\"can't get away without\") ends a sentence; it can't introduce the 「せめて」 clause."
+        "zh": "「言うまでもなく」是“不用说、当然”，“不用说每天，至少一周一次”意思不通。",
+        "en": "「言うまでもなく」 means \"needless to say\"; \"needless to say every day, at least once a week\" makes no sense."
       },
       {
         "zh": "「ないことには」后项要是否定（“不……就不行”），这里后面是命令「連絡しなさい」。",
         "en": "「ないことには」 needs a negative result; here an order, 「連絡しなさい」, follows."
       },
       {
-        "zh": "「ないものでもない」是“也不是不……”，用于句末表示有可能，不能接在句中引出后项。",
-        "en": "「ないものでもない」 (\"it's not impossible that\") ends a sentence; it can't lead into a second clause."
+        "zh": "「ないばかりか」是“不仅不……反而……”，后项要是程度更甚的事实，不接「せめて」引出的要求。",
+        "en": "「ないばかりか」 (not only not …) needs a further fact after it, not a 「せめて」 request."
       },
       null
     ]
@@ -367,12 +367,12 @@
       "lesson86#2"
     ],
     "difficulty": 3,
-    "stem": "三十年にわたって離島の医療を一人で支えてきた彼の功績は、もっと広く評価され（　）。",
+    "stem": "三十年にわたって離島の医療を一人で支えてきた彼の功績は、もっと広く（　）。",
     "options": [
-      "てならない",
-      "てやまない",
-      "てはばからない",
-      "てしかるべきだ"
+      "評価されてならない",
+      "評価されてやまない",
+      "評価されてはばからない",
+      "評価されてしかるべきだ"
     ],
     "answer": 3,
     "full": "三十年にわたって離島の医療を一人で支えてきた彼の功績は、もっと広く評価されてしかるべきだ。",

@@ -471,12 +471,12 @@
       "lesson71#5"
     ],
     "difficulty": 1,
-    "stem": "雨がすぐに止んだので、タクシーを使わ（　）。",
+    "stem": "雨がすぐに止んだので、タクシーを（　）。",
     "options": [
-      "ずにはいられなかった",
-      "ずに済んだ",
-      "ざるを得なかった",
-      "ないことには"
+      "使わずにはいられなかった",
+      "使わずに済んだ",
+      "使わざるを得なかった",
+      "使わないことには"
     ],
     "answer": 1,
     "full": "雨がすぐに止んだので、タクシーを使わずに済んだ。",
@@ -485,22 +485,22 @@
       "en": "The rain stopped quickly, so I didn't have to take a taxi."
     },
     "why": {
-      "zh": "线索：「雨がすぐに止んだので」是好运的原因，本来可能要打车，结果不用了。\n规则：「ない形去掉ない＋ずに済む」（「使わ」＋「ずに済んだ」）＝幸好不用做……就过去了。\n辨析：四个选项都接在「使わ」后面，只能靠意思选。",
-      "en": "Clue: 「雨がすぐに止んだので」 is a lucky reason: a taxi might have been needed, but it wasn't.\nRule: 「ない-form minus ない ＋ ずに済む」 (「使わ」 ＋ 「ずに済んだ」) = luckily got by without….\nContrast: All four attach to 「使わ」, so only the meaning decides."
+      "zh": "线索：「雨がすぐに止んだので」是好运的原因，本来可能要打车，结果不用了。\n规则：「ない形去掉ない＋ずに済む」（「使わない」→「使わずに済んだ」）＝幸好不用做……就过去了。\n辨析：「使わずに済んだ」＝幸好不用；「使わざるを得なかった」＝不得不用，意思正好相反。",
+      "en": "Clue: 「雨がすぐに止んだので」 is a lucky reason: a taxi might have been needed, but it wasn't.\nRule: 「ない-form minus ない ＋ ずに済む」 (「使わない」 → 「使わずに済んだ」) = luckily got by without….\nContrast: 「使わずに済んだ」 = luckily didn't have to; 「使わざるを得なかった」 = had no choice but to — the opposite."
     },
     "wrong": [
       {
-        "zh": "「ずにはいられなかった」是“忍不住打了车”，和“雨停了”的原因矛盾。",
-        "en": "「ずにはいられなかった」 (couldn't help taking a taxi) contradicts the rain stopping."
+        "zh": "「使わずにはいられなかった」是“忍不住打了车”，和“雨停了”的原因矛盾。",
+        "en": "「使わずにはいられなかった」 (couldn't help taking a taxi) contradicts the rain stopping."
       },
       null,
       {
-        "zh": "「ざるを得なかった」是“不得不打车”，和“雨停了”矛盾。",
-        "en": "「ざるを得なかった」 (had no choice but to) contradicts the rain stopping."
+        "zh": "「使わざるを得なかった」是“不得不打车”，和“雨停了”矛盾。",
+        "en": "「使わざるを得なかった」 (had no choice but to) contradicts the rain stopping."
       },
       {
-        "zh": "「ないことには」是“不……的话就（不行）”，后面还要接一个否定的结果，句子没说完。",
-        "en": "「ないことには」 (unless …) needs a negative result after it; the sentence would be left unfinished."
+        "zh": "「使わないことには」是“不……的话就（不行）”，后面还要接一个否定的结果，句子没说完。",
+        "en": "「使わないことには」 (unless …) needs a negative result after it; the sentence would be left unfinished."
       }
     ]
   },

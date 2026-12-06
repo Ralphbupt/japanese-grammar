@@ -355,12 +355,12 @@
       "lesson89#4"
     ],
     "difficulty": 2,
-    "stem": "試合は終盤まで追い（　）の展開が続き、観客は一瞬たりとも目が離せなかった。",
+    "stem": "試合は終盤まで（　）の展開が続き、観客は一瞬たりとも目が離せなかった。",
     "options": [
-      "つつ追われつつ",
-      "つ追われつ",
-      "ながら追われながら",
-      "ても追われても"
+      "追いつつ追われつつ",
+      "追いつ追われつ",
+      "追うなり追われるなり",
+      "追っても追われても"
     ],
     "answer": 1,
     "full": "試合は終盤まで追いつ追われつの展開が続き、観客は一瞬たりとも目が離せなかった。",
@@ -369,8 +369,8 @@
       "en": "The game was neck and neck right to the end, and the crowd couldn't look away for a moment."
     },
     "why": {
-      "zh": "线索：空格前是「追い」（「追います」去掉「ます」），后面是「の展開」，说的是比赛中领先和被追交替出现。\n规则：「ます形去掉ます＋つ＋同一动词的被动＋つ」表示主动和被动交替反复：「追いつ追われつ」（你追我赶），同类的有「抜きつ抜かれつ」；后面用「の」修饰名词。",
-      "en": "Clue: Before the blank is 「追い」 (「追います」 without 「ます」), and after it 「の展開」: a game where the lead keeps changing hands.\nRule: 「ます-stem ＋ つ ＋ the same verb in the passive ＋ つ」 shows doing and having it done to you in turn: 「追いつ追われつ」 (neck and neck); another is 「抜きつ抜かれつ」. Before a noun it takes 「の」."
+      "zh": "线索：空格后是「の展開」，说的是比赛中领先和被追交替出现。\n规则：「ます形去掉ます＋つ＋同一动词的被动＋つ」表示主动和被动交替反复：「追いつ追われつ」（你追我赶），同类的有「抜きつ抜かれつ」；后面用「の」修饰名词。",
+      "en": "Clue: After the blank comes 「の展開」: a game where the lead keeps changing hands.\nRule: 「ます-stem ＋ つ ＋ the same verb in the passive ＋ つ」 shows doing and having it done to you in turn: 「追いつ追われつ」 (neck and neck); another is 「抜きつ抜かれつ」. Before a noun it takes 「の」."
     },
     "wrong": [
       {
@@ -379,12 +379,12 @@
       },
       null,
       {
-        "zh": "「ながら」表示同时进行，不是交替反复的固定说法。",
-        "en": "「ながら」 is simultaneous action, not this set phrase for back-and-forth."
+        "zh": "「〜なり〜なり」是“……也好……也好（选一个）”，用于提出选择，不表示交替反复。",
+        "en": "「〜なり〜なり」 (either … or …) offers choices; it doesn't describe a back-and-forth."
       },
       {
-        "zh": "「ても」是让步“即使……也”，「追っても追われても」接续和意思都不对（而且「追い」后不能接「ても」）。",
-        "en": "「ても」 is \"even if\"; 「追いても」 isn't a form and the meaning doesn't fit."
+        "zh": "「ても〜ても」是让步“不管……都”，后面要接结果，不能用「の」修饰「展開」。",
+        "en": "「ても〜ても」 is \"no matter whether …\" and needs a result after it; it can't modify 「展開」 with 「の」."
       }
     ]
   },

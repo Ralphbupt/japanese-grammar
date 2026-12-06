@@ -238,12 +238,12 @@
       "lesson84#3"
     ],
     "difficulty": 2,
-    "stem": "この映画のラストシーンは、見る者の胸を打た（　）だろう。",
+    "stem": "この映画のラストシーンは、見る者の胸を（　）だろう。",
     "options": [
-      "ずにはいられない",
-      "ずにはすまない",
-      "ずにはおかない",
-      "ずに済む"
+      "打たずにはいられない",
+      "打たずにはすまない",
+      "打たずにはおかない",
+      "打たずに済む"
     ],
     "answer": 2,
     "full": "この映画のラストシーンは、見る者の胸を打たずにはおかないだろう。",
@@ -252,8 +252,8 @@
       "en": "The final scene of this film is bound to move everyone who sees it."
     },
     "why": {
-      "zh": "线索：主语是作品「この映画のラストシーン」，受影响的是别人「見る者の胸」，句尾「だろう」是推断。\n规则：「ない形去掉ない＋ずにはおかない」（「打た」）＝必然会……；主语是作品、事件等事物，后面是让别人产生感情或反应的动词。",
-      "en": "Clue: The subject is a work, 「この映画のラストシーン」, the ones affected are others (「見る者の胸」), and 「だろう」 makes it a prediction.\nRule: 「ない-form minus ない ＋ ずにはおかない」 (「打た」) = is bound to. The subject is a thing such as a work or an event, and the verb is something it does to other people's feelings."
+      "zh": "线索：主语是作品「この映画のラストシーン」，受影响的是别人「見る者の胸」，句尾「だろう」是推断。\n规则：「ない形去掉ない＋ずにはおかない」（「打たずにはおかない」）＝必然会……；主语是作品、事件等事物，后面是让别人产生感情或反应的动词。",
+      "en": "Clue: The subject is a work, 「この映画のラストシーン」, the ones affected are others (「見る者の胸」), and 「だろう」 makes it a prediction.\nRule: 「ない-form minus ない ＋ ずにはおかない」 (「打たずにはおかない」) = is bound to. The subject is a thing such as a work or an event, and the verb is something it does to other people's feelings."
     },
     "wrong": [
       {
@@ -278,12 +278,12 @@
       "lesson84#3"
     ],
     "difficulty": 1,
-    "stem": "その漫才があまりにおかしくて、思わず声を出して笑わ（　）。",
+    "stem": "その漫才があまりにおかしくて、思わず声を出して（　）。",
     "options": [
-      "ずにはおかなかった",
-      "ずにはいられなかった",
-      "ずにはすまなかった",
-      "ずに済んだ"
+      "笑わずにはおかなかった",
+      "笑わずにはいられなかった",
+      "笑わずにはすまなかった",
+      "笑わずに済んだ"
     ],
     "answer": 1,
     "full": "その漫才があまりにおかしくて、思わず声を出して笑わずにはいられなかった。",
@@ -354,12 +354,12 @@
       "lesson84#4"
     ],
     "difficulty": 2,
-    "stem": "相手にけがをさせてしまった以上、直接謝りに行か（　）。",
+    "stem": "相手にけがをさせてしまった以上、直接謝りに（　）。",
     "options": [
-      "ずに済む",
-      "ずにはすまない",
-      "ずにはおかない",
-      "ないわけではない"
+      "行かずに済む",
+      "行かずにはすまない",
+      "行かずにはおかない",
+      "行かないわけではない"
     ],
     "answer": 1,
     "full": "相手にけがをさせてしまった以上、直接謝りに行かずにはすまない。",
@@ -368,8 +368,8 @@
       "en": "Now that I've injured the other person, I can't get away without going to apologise in person."
     },
     "why": {
-      "zh": "线索：「相手にけがをさせてしまった以上」，「以上」说明从责任和情理上看，不去道歉说不过去。\n规则：「ない形去掉ない＋ずにはすまない」（「行か」）＝不……就过不去、非……不可；推动力来自情况、责任、社会常识，常和「〜以上」「〜のだから」一起用。",
-      "en": "Clue: 「相手にけがをさせてしまった以上」: 「以上」 says that, given the responsibility, not going to apologise would be unacceptable.\nRule: 「ない-form minus ない ＋ ずにはすまない」 (「行か」) = can't get away without, will have to. The pressure comes from the situation, responsibility or social sense; often with 「〜以上」 or 「〜のだから」."
+      "zh": "线索：「相手にけがをさせてしまった以上」，「以上」说明从责任和情理上看，不去道歉说不过去。\n规则：「ない形去掉ない＋ずにはすまない」（「行かずにはすまない」）＝不……就过不去、非……不可；推动力来自情况、责任、社会常识，常和「〜以上」「〜のだから」一起用。",
+      "en": "Clue: 「相手にけがをさせてしまった以上」: 「以上」 says that, given the responsibility, not going to apologise would be unacceptable.\nRule: 「ない-form minus ない ＋ ずにはすまない」 (「行かずにはすまない」) = can't get away without, will have to. The pressure comes from the situation, responsibility or social sense; often with 「〜以上」 or 「〜のだから」."
     },
     "wrong": [
       {
@@ -394,12 +394,12 @@
       "lesson84#4"
     ],
     "difficulty": 3,
-    "stem": "部下の不正を見逃していたとなれば、課長も監督責任を問われ（　）だろう。",
+    "stem": "部下の不正を見逃していたとなれば、課長も監督責任を（　）だろう。",
     "options": [
-      "ずにはおかない",
-      "ずに済む",
-      "ずにはすまない",
-      "ずにはいられない"
+      "問われずにはおかない",
+      "問われずに済む",
+      "問われずにはすまない",
+      "問われずにはいられない"
     ],
     "answer": 2,
     "full": "部下の不正を見逃していたとなれば、課長も監督責任を問われずにはすまないだろう。",
@@ -408,8 +408,8 @@
       "en": "If he turned a blind eye to his subordinate's misconduct, the section chief will surely have to answer for his lack of oversight too."
     },
     "why": {
-      "zh": "线索：「見逃していたとなれば」，课长出于责任也免不了被追究。\n规则：「ずにはすまない」＝从情况、责任看免不了……；接被动「問われ」＝免不了被追究。",
-      "en": "Clue: 「見逃していたとなれば」: given his responsibility, the section chief won't escape blame either.\nRule: 「ずにはすまない」 = given the situation or responsibility, … is unavoidable. With the passive 「問われ」 it means \"can't escape being held responsible\"."
+      "zh": "线索：「見逃していたとなれば」，课长出于责任也免不了被追究。\n规则：「ずにはすまない」＝从情况、责任看免不了……；接被动「問われる」→「問われずにはすまない」＝免不了被追究。",
+      "en": "Clue: 「見逃していたとなれば」: given his responsibility, the section chief won't escape blame either.\nRule: 「ずにはすまない」 = given the situation or responsibility, … is unavoidable. With the passive 「問われる」 → 「問われずにはすまない」 it means \"can't escape being held responsible\"."
     },
     "wrong": [
       {

@@ -354,12 +354,12 @@
       "lesson90#4"
     ],
     "difficulty": 1,
-    "stem": "急ぎの用件ではないので、今日中に返事をせ（　）よい。",
+    "stem": "急ぎの用件ではないので、今日中に返事を（　）よい。",
     "options": [
-      "ずに",
-      "ずして",
-      "ずとも",
-      "ねば"
+      "せずに",
+      "せずして",
+      "せずとも",
+      "せねば"
     ],
     "answer": 2,
     "full": "急ぎの用件ではないので、今日中に返事をせずともよい。",
@@ -373,12 +373,12 @@
     },
     "wrong": [
       {
-        "zh": "「ずに」表示“不……就（做了）”的方式，不表示让步，「せずによい」不成立。",
-        "en": "「ずに」 (without doing) shows manner, not concession; 「せずによい」 isn't a form."
+        "zh": "「せずに」表示“不……就（做了）”的方式，不表示让步，「せずによい」不成立。",
+        "en": "「せずに」 (without doing) shows manner, not concession; 「せずによい」 isn't a form."
       },
       {
-        "zh": "「ずして」是“不……而……”，后面要接动作，不能直接接「よい」。",
-        "en": "「ずして」 (without …) leads into an action and can't be followed directly by 「よい」."
+        "zh": "「せずして」是“不……而……”，后面要接动作，不能直接接「よい」。",
+        "en": "「せずして」 (without …) leads into an action and can't be followed directly by 「よい」."
       },
       null,
       {
@@ -470,12 +470,12 @@
       "lesson90#5"
     ],
     "difficulty": 2,
-    "stem": "長年の夢だった店をついに開いた日、彼は天にも昇ら（　）気持ちだったという。",
+    "stem": "長年の夢だった店をついに開いた日、彼は天にも（　）気持ちだったという。",
     "options": [
-      "んばかりの",
-      "とばかりの",
-      "んがための",
-      "ずじまいの"
+      "昇らんばかりの",
+      "昇るべくもない",
+      "昇らんがための",
+      "昇らずじまいの"
     ],
     "answer": 0,
     "full": "長年の夢だった店をついに開いた日、彼は天にも昇らんばかりの気持ちだったという。",
@@ -484,14 +484,14 @@
       "en": "On the day he finally opened the shop he'd dreamed of for years, he says he felt as if he could float up to heaven."
     },
     "why": {
-      "zh": "线索：空格前是「昇ら」（「昇る」的ない形去掉ない），后面是名词「気持ち」；「天にも昇る」是对高兴的夸张描写。\n规则：「ない形去掉ない＋んばかり」＝几乎要……，夸张地描写当时的样子；修饰名词用「んばかりの」：「割れんばかりの拍手」。",
-      "en": "Clue: Before the blank is 「昇ら」 (「昇る」's ない-form minus 「ない」), after it the noun 「気持ち」; 「天にも昇る」 is an exaggerated picture of joy.\nRule: ない-form minus 「ない」 ＋ 「んばかり」 = almost…, an exaggerated description of how things looked; before a noun it is 「んばかりの」: 「割れんばかりの拍手」."
+      "zh": "线索：空格后是名词「気持ち」；「天にも昇る」是对高兴的夸张描写，前面「ついに開いた日」是喜事。\n规则：「ない形去掉ない＋んばかり」＝几乎要……，夸张地描写当时的样子；「昇る」→「昇らんばかり」，修饰名词用「んばかりの」：「割れんばかりの拍手」。",
+      "en": "Clue: The noun 「気持ち」 follows the blank; 「天にも昇る」 is an exaggerated picture of joy, and 「ついに開いた日」 is a happy day.\nRule: ない-form minus 「ない」 ＋ 「んばかり」 = almost…, an exaggerated description of how things looked; 「昇る」 → 「昇らんばかり」, and before a noun it is 「んばかりの」: 「割れんばかりの拍手」."
     },
     "wrong": [
       null,
       {
-        "zh": "「とばかり」前面是一句“心里的话”，「昇らとばかり」接续不对。",
-        "en": "「とばかり」 follows a quoted thought; 「昇らとばかり」 is the wrong connection."
+        "zh": "「べくもない」是“根本不可能……”，“不可能飞上天的心情”和喜悦正相反。",
+        "en": "「べくもない」 means \"there's no way to\"; \"a feeling that could never rise to heaven\" is the opposite of his joy."
       },
       {
         "zh": "「んがための」接法相同，但意思是“为了……的”，「天にも昇らんがための気持ち」意思不通。",

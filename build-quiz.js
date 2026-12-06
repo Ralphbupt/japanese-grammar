@@ -1053,6 +1053,40 @@ function fullCopies(practice, mocks) {
   return out;
 }
 
+// A blank must not split a word: the real test never leaves a verb's 未然形 /
+// 連用形 in the stem and its ending (ず, ない, て, かねない, a compound's second
+// half …) in the options (reader feedback 2026-12-07). Warns on bunpou items
+// whose blank falls inside a verb/adjective token, or right after a 未然/連用
+// form that the next token (auxiliary, 接続助詞, 非自立 verb) continues.
+function splitBlanks(tk, qs, name) {
+  const out = [];
+  for (const q of qs) {
+    if (q.type !== "bunpou" || !q.stem || !q.full) continue;
+    const s = q.stem.replace(/\n/g, ""), i = s.indexOf("（　）");
+    if (i < 1) continue;
+    const pre = s.slice(0, i), full = q.full.replace(/\n/g, "");
+    if (!full.startsWith(pre)) continue;
+    let pos = 0, prev = null, next = null, inside = null;
+    for (const t of tk.tokenize(full)) {
+      const end = pos + t.surface_form.length;
+      if (pos < pre.length && end > pre.length) inside = t;
+      if (end === pre.length) prev = t;
+      if (pos === pre.length) next = t;
+      pos = end;
+    }
+    const pred = (t) => t && ["動詞", "形容詞", "助動詞"].includes(t.pos);
+    let why = "";
+    if (inside && pred(inside)) why = `inside 「${inside.surface_form}」`;
+    else if (pred(prev) && /未然|連用/.test(prev.conjugated_form || "") && next && (next.pos === "助動詞" || (next.pos === "助詞" && next.pos_detail_1 === "接続助詞") || (next.pos === "動詞" && next.pos_detail_1 === "非自立")))
+      why = `「${prev.surface_form}（　）${next.surface_form}」`;
+    // noun + suffix (男らしい, 春めく, 昔ながら) and kana nouns kuromoji misreads are fine
+    const last = tk.tokenize(pre).pop();
+    if (why && last && last.pos === "名詞") why = "";
+    if (why) out.push(`${name} ${q.id}: blank splits a word, ${why} — put the whole predicate in the options`);
+  }
+  return out;
+}
+
 module.exports = { buildQuiz, loadLevel, loadDir, shuffled, answerOf, LEVELS, TYPES, MOCK, QUIZ_PUBLIC, QUIZ_LINKS, AUDIO_REQUESTS, ABOVE_LEVEL, aboveLevel, CK_IMG_DIR };
 
 if (require.main === module) {
@@ -1081,5 +1115,12 @@ if (require.main === module) {
   }
   for (const w of CHOUKAI_WARNINGS.values()) console.log(`  warning: ${w}`);
   if (!total) console.log("No questions yet.");
-  process.exit(bad ? 1 : 0);
+  WORDS.init().then((tk) => {
+    for (const level of LEVELS) {
+      const data = loadLevel(level);
+      for (const w of splitBlanks(tk, data.qs, level)) console.log(`  warning: ${w}`);
+      for (const d of mockSets(level)) for (const w of splitBlanks(tk, loadDir(path.join(ROOT, "questions", level, d), `${level}/${d}`).qs, `${level}/${d}`)) console.log(`  warning: ${w}`);
+    }
+    process.exit(bad ? 1 : 0);
+  });
 }

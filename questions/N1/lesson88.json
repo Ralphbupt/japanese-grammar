@@ -587,12 +587,12 @@
       "lesson88#6"
     ],
     "difficulty": 1,
-    "stem": "通信販売の普及により、地方に住んでいても、家にい（　）全国の名産品が手に入るようになった。",
+    "stem": "通信販売の普及により、地方に住んでいても、家に（　）全国の名産品が手に入るようになった。",
     "options": [
-      "ながらにして",
-      "がてら",
-      "かたわら",
-      "そばから"
+      "いながらにして",
+      "いようものなら",
+      "いるかたわら",
+      "いるそばから"
     ],
     "answer": 0,
     "full": "通信販売の普及により、地方に住んでいても、家にいながらにして全国の名産品が手に入るようになった。",
@@ -601,22 +601,22 @@
       "en": "With the spread of mail order, even people living in the regions can get specialities from all over the country without leaving home."
     },
     "why": {
-      "zh": "线索：空格前是「家にい」（「います」去掉「ます」），后面是「全国の名産品が手に入る」，说的是不出门就能得到。\n规则：「いながらにして」是固定说法：待在原地不动（就能……），后面多是「〜できる」「手に入る」这类表示可能的说法；接在ます形去掉ます（「い」）后。",
-      "en": "Clue: Before the blank is 「家にい」 (「います」 without 「ます」), and after it 「全国の名産品が手に入る」: getting things without going out.\nRule: 「いながらにして」 is a set phrase: without leaving where you are (you can …), usually followed by a can-do expression such as 「〜できる」 or 「手に入る」; it attaches to the ます-stem (「い」)."
+      "zh": "线索：空格前是「家に」，后面是「全国の名産品が手に入る」，说的是不出门就能得到。\n规则：「いながらにして」是固定说法：待在原地不动（就能……），后面多是「〜できる」「手に入る」这类表示可能的说法。\n辨析：「〜かたわら」＝在做本职的同时另外做……（「会社に勤めるかたわら小説を書く」），后项是另一项长期活动。",
+      "en": "Clue: Before the blank is 「家に」, and after it 「全国の名産品が手に入る」: getting things without going out.\nRule: 「いながらにして」 is a set phrase: without leaving where you are (you can …), usually followed by a can-do expression such as 「〜できる」 or 「手に入る」.\nContrast: 「〜かたわら」 = alongside one's main occupation (「会社に勤めるかたわら小説を書く」); the main clause is a second long-term activity."
     },
     "wrong": [
       null,
       {
-        "zh": "「がてら」是“顺便”，接动作性名词或ます形后多接移动动词；「いる」不是这样的动作，「いがてら」不成立。",
-        "en": "「がてら」 (while also …) goes with an action and usually a movement verb; 「いがてら」 doesn't exist."
+        "zh": "「ようものなら」是“万一……的话（就糟了）”，后项要是坏结果，“能买到特产”不是。",
+        "en": "「ようものなら」 (if … were to happen, trouble) needs a bad outcome; getting local specialities isn't one."
       },
       {
-        "zh": "「かたわら」接动词辞书形（「いるかたわら」）表示本职之余的长期活动，「いかたわら」接续也不对。",
-        "en": "「かたわら」 takes the dictionary form and means a side activity; 「いかたわら」 is the wrong connection."
+        "zh": "「かたわら」表示本职之余的另一项长期活动，“待在家”不是本职，“买到特产”也不是副业。",
+        "en": "「かたわら」 means a side activity alongside a main one; staying home isn't a job, and getting goods isn't a side activity."
       },
       {
-        "zh": "「そばから」接辞书形或た形，表示“刚……就又……”，「いそばから」不成立。",
-        "en": "「そばから」 (no sooner … than again) takes the dictionary or た form; 「いそばから」 isn't a form."
+        "zh": "「そばから」表示“刚……就又……”的反复（多是不好的事），和句意不符。",
+        "en": "「そばから」 (no sooner … than again) describes a repeated, usually annoying cycle, which isn't the point here."
       }
     ]
   },

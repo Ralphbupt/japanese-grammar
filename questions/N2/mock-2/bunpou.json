@@ -368,12 +368,12 @@
       "lesson68#4"
     ],
     "difficulty": 3,
-    "stem": "この薬は、医師の説明をよく聞い（　）、使用することはできません。",
+    "stem": "この薬は、医師の説明をよく（　）、使用することはできません。",
     "options": [
-      "てでも",
-      "てからでないと",
-      "てばかりいて",
-      "てからというもの"
+      "聞いてでも",
+      "聞いてからでないと",
+      "聞いてばかりいて",
+      "聞いてからというもの"
     ],
     "answer": 1,
     "full": "この薬は、医師の説明をよく聞いてからでないと、使用することはできません。",
@@ -387,17 +387,17 @@
     },
     "wrong": [
       {
-        "zh": "「てでも」＝即使……也要（「借金してでも買いたい」），后面要接强烈的意志，不接「できません」。",
-        "en": "「てでも」 is \"even if it means\" (「借金してでも買いたい」), needing a strong wish after it, not 「できません」."
+        "zh": "「聞いてでも」＝即使……也要（「借金してでも買いたい」），后面要接强烈的意志，不接「できません」。",
+        "en": "「聞いてでも」 is \"even if it means\" (「借金してでも買いたい」), needing a strong wish after it, not 「できません」."
       },
       null,
       {
-        "zh": "「てばかりいて」＝光是……，表示总做同一件事，与\"先听说明再用\"意思不符。",
-        "en": "「てばかりいて」 is doing nothing but …, which doesn't fit \"listen first, then use\"."
+        "zh": "「聞いてばかりいて」＝光是听，表示总做同一件事，与\"先听说明再用\"意思不符。",
+        "en": "「聞いてばかりいて」 is doing nothing but listen, which doesn't fit \"listen first, then use\"."
       },
       {
-        "zh": "「てからというもの」表示自那以后的持续变化，不能和\"不能使用\"这种规定搭配。",
-        "en": "「てからというもの」 marks a lasting change since then; it doesn't go with a rule like \"can't be used\"."
+        "zh": "「聞いてからというもの」表示自那以后的持续变化，不能和\"不能使用\"这种规定搭配。",
+        "en": "「聞いてからというもの」 marks a lasting change since then; it doesn't go with a rule like \"can't be used\"."
       }
     ]
   },
@@ -408,12 +408,12 @@
       "lesson71#5"
     ],
     "difficulty": 2,
-    "stem": "友人が車で迎えに来てくれたので、雨の中を駅まで歩か（　）。",
+    "stem": "友人が車で迎えに来てくれたので、雨の中を駅まで（　）。",
     "options": [
-      "ざるを得なかった",
-      "ずにはいられなかった",
-      "ずにおいた",
-      "ずに済んだ"
+      "歩かざるを得なかった",
+      "歩かずにはいられなかった",
+      "歩かずにおいた",
+      "歩かずに済んだ"
     ],
     "answer": 3,
     "full": "友人が車で迎えに来てくれたので、雨の中を駅まで歩かずに済んだ。",
@@ -427,16 +427,16 @@
     },
     "wrong": [
       {
-        "zh": "「ざるを得なかった」＝不得不……，有人开车来接，就没有必要冒雨走路，与前文矛盾。",
-        "en": "「ざるを得なかった」 means had to, but being picked up means there was no need to walk."
+        "zh": "「歩かざるを得なかった」＝不得不走，有人开车来接，就没有必要冒雨走路，与前文矛盾。",
+        "en": "「歩かざるを得なかった」 means had to walk, but being picked up means there was no need to."
       },
       {
-        "zh": "「ずにはいられなかった」＝忍不住要……，意思与前文毫无关系。",
-        "en": "「ずにはいられなかった」 is \"couldn't help doing\", which has nothing to do with the context."
+        "zh": "「歩かずにはいられなかった」＝忍不住要走，意思与前文毫无关系。",
+        "en": "「歩かずにはいられなかった」 is \"couldn't help walking\", which has nothing to do with the context."
       },
       {
-        "zh": "「ずにおいた」是自己有意不做，与\"朋友来接所以不用走\"的因果不符。",
-        "en": "「ずにおいた」 is choosing not to do something; it doesn't fit being spared by a friend's lift."
+        "zh": "「歩かずにおいた」是自己有意不走，与\"朋友来接所以不用走\"的因果不符。",
+        "en": "「歩かずにおいた」 is choosing not to walk; it doesn't fit being spared by a friend's lift."
       },
       null
     ]

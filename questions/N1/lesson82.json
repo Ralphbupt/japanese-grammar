@@ -163,12 +163,12 @@
       "lesson82#2"
     ],
     "difficulty": 2,
-    "stem": "目先の利益を得（　）不正は、いずれ必ず明るみに出るものだ。",
+    "stem": "目先の利益を（　）不正は、いずれ必ず明るみに出るものだ。",
     "options": [
-      "んがために",
-      "んがための",
-      "ゆえの",
-      "べく"
+      "得んがために",
+      "得んがための",
+      "得たがゆえの",
+      "得るべき"
     ],
     "answer": 1,
     "full": "目先の利益を得んがための不正は、いずれ必ず明るみに出るものだ。",
@@ -177,8 +177,8 @@
       "en": "Wrongdoing done for short-term gain always comes to light sooner or later."
     },
     "why": {
-      "zh": "线索：空格前是「得」，后面紧跟名词「不正」，要选一个能修饰名词的目的形式。\n规则：「んがため」接ない形去掉ない：「得る」的ない形是「得ない」，去掉ない是「得」，所以是「得ん」；修饰名词时用「んがための＋名词」：「得んがための不正」。",
-      "en": "Clue: Before the blank is 「得」, and the noun 「不正」 follows right after, so we need a purpose form that can modify a noun.\nRule: 「んがため」 takes the ない-form minus ない: the ない-form of 「得る」 is 「得ない」, so the stem is 「得」, giving 「得ん」. Before a noun it becomes 「んがための ＋ noun」: 「得んがための不正」."
+      "zh": "线索：空格后面紧跟名词「不正」，说的是为了眼前利益而做的事，要选一个能修饰名词的目的形式。\n规则：「んがため」接ない形去掉ない：「得る」的ない形是「得ない」，所以是「得ん」；修饰名词时用「んがための＋名词」：「得んがための不正」。\n辨析：「〜がゆえの」表示原因（「若さゆえの失敗」），不表示目的。",
+      "en": "Clue: The noun 「不正」 follows the blank, and it is wrongdoing done for short-term gain, so we need a purpose form that can modify a noun.\nRule: 「んがため」 takes the ない-form minus ない: the ない-form of 「得る」 is 「得ない」, giving 「得ん」. Before a noun it becomes 「んがための ＋ noun」: 「得んがための不正」.\nContrast: 「〜がゆえの」 gives a cause (「若さゆえの失敗」), not an aim."
     },
     "wrong": [
       {
@@ -187,12 +187,12 @@
       },
       null,
       {
-        "zh": "「ゆえの」接名词或普通形（得るゆえの），接在「得」后面不成立，意思也成了原因。",
-        "en": "「ゆえの」 follows a noun or plain form (得るゆえの), not the stem 「得」, and it gives a cause, not an aim."
+        "zh": "「がゆえの」表示原因：“因为得到了利益而产生的不正当行为”，因果颠倒，不是目的。",
+        "en": "「がゆえの」 gives a cause — wrongdoing caused by having gained profit — which turns the aim into a cause."
       },
       {
-        "zh": "「べく」接辞书形（得るべく），而且不能直接修饰名词。",
-        "en": "「べく」 takes the dictionary form (得るべく) and can't modify a noun directly."
+        "zh": "「べき」是“应该……”，“应该获取眼前利益的不正当行为”意思不通。",
+        "en": "「べき」 means \"should\"; \"wrongdoing that should gain short-term profit\" makes no sense."
       }
     ]
   },

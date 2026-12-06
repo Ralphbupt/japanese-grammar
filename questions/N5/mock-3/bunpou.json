@@ -135,12 +135,12 @@
       "lesson12#6"
     ],
     "difficulty": 2,
-    "stem": "きょうは あついですね。つめたい ものが 飲み（　）。",
+    "stem": "きょうは あついですね。つめたい ものが（　）。",
     "options": [
-      "たいです",
-      "ほしいです",
-      "ましょう",
-      "ませんか"
+      "飲みたいです",
+      "飲みたがります",
+      "飲みましょう",
+      "飲みませんか"
     ],
     "okj": [
       null,
@@ -156,14 +156,14 @@
       "en": "It's hot today, isn't it? I want something cold to drink."
     },
     "why": {
-      "zh": "线索：宾语用的是「が」（「つめたい ものが」），空格前是ます形去ます的「飲み」。\n规则：「ます形去ます＋たい」＝想做……，想要的东西可以用「が」：「水が 飲みたい」「すしが 食べたい」。",
-      "en": "Clue: the object takes 「が」 (「つめたい ものが」), and the blank follows the stem 「飲み」.\nRule: verb stem ＋ 「たい」 = want to …, and the thing wanted can take 「が」: 「水が 飲みたい」, 「すしが 食べたい」."
+      "zh": "线索：宾语用的是「が」（「つめたい ものが」），说的是说话人自己的愿望。\n规则：「ます形去ます＋たい」＝想做……，想要的东西可以用「が」：「水が 飲みたい」「すしが 食べたい」。",
+      "en": "Clue: the object takes 「が」 (「つめたい ものが」), and it's the speaker's own wish.\nRule: verb stem ＋ 「たい」 = want to …, and the thing wanted can take 「が」: 「水が 飲みたい」, 「すしが 食べたい」."
     },
     "wrong": [
       null,
       {
-        "zh": "「ほしい」直接接名词（「みずが ほしい」），不能接在动词「飲み」后面。",
-        "en": "「ほしい」 follows a noun (「みずが ほしい」), not a verb stem like 「飲み」."
+        "zh": "「〜たがります」说的是别人（第三人称）想做，这里是说话人自己想喝；而且「たがる」的宾语用「を」，不用「が」。",
+        "en": "「〜たがります」 is for what someone else wants; here the speaker is talking about themselves, and 「たがる」 takes 「を」, not 「が」."
       },
       {
         "zh": "「〜ましょう」是邀请（一起……吧），宾语要用「を」，不能说「ものが 飲みましょう」。",

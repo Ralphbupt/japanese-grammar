@@ -471,12 +471,12 @@
       "lesson76#5"
     ],
     "difficulty": 2,
-    "stem": "娘が留学し（　）、家の中がすっかり静かになってしまった。",
+    "stem": "娘が（　）、家の中がすっかり静かになってしまった。",
     "options": [
-      "次第",
-      "てからというもの",
-      "ようものなら",
-      "てからでないと"
+      "留学したのを皮切りに",
+      "留学してからというもの",
+      "留学しようものなら",
+      "留学してからでないと"
     ],
     "answer": 1,
     "full": "娘が留学してからというもの、家の中がすっかり静かになってしまった。",
@@ -485,13 +485,13 @@
       "en": "Ever since my daughter went abroad to study, the house has gone completely quiet."
     },
     "why": {
-      "zh": "线索：空格前是「留学し」，后项「すっかり静かになってしまった」说的是从那以后一直保持的新状态。\n规则：て形（「留学して」）＋「からというもの」＝以A为分界线，此后情况大变并持续到现在；后项是状态或变化，不是一次性的事。",
-      "en": "Clue: Before the blank is 「留学し」, and 「すっかり静かになってしまった」 describes a new state that has lasted since then.\nRule: て-form (「留学して」) ＋ 「からというもの」 = A was a turning point, and things have been very different ever since; the main clause is a state or change, not a one-off event."
+      "zh": "线索：「娘が留学し…」是过去发生的分界点，后项「すっかり静かになってしまった」说的是从那以后一直保持的新状态。\n规则：て形（「留学して」）＋「からというもの」＝以A为分界线，此后情况大变并持续到现在；后项是状态或变化，不是一次性的事。\n辨析：「〜を皮切りに」＝以……为开端，接连发生同类的事（「東京を皮切りに全国で公演する」），后项要是一连串的事情。",
+      "en": "Clue: The daughter going abroad is a past turning point, and 「すっかり静かになってしまった」 describes a new state that has lasted since then.\nRule: て-form (「留学して」) ＋ 「からというもの」 = A was a turning point, and things have been very different ever since; the main clause is a state or change, not a one-off event.\nContrast: 「〜を皮切りに」 = starting with …, a series of similar events follows (「東京を皮切りに全国で公演する」); the main clause has to be that series."
     },
     "wrong": [
       {
-        "zh": "「次第」用于将来的安排，不能叙述已经持续的变化。",
-        "en": "「次第」 is for future arrangements, not a change that has already lasted."
+        "zh": "「を皮切りに」后面要接一连串同类的事，“家里变安静”不是这样的系列。",
+        "en": "「を皮切りに」 needs a series of similar events after it; the house going quiet isn't one."
       },
       null,
       {
