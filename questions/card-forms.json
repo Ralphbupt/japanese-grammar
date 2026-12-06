@@ -1,0 +1,9 @@
+{
+  "_": "接続 lines for grammar cards whose point has no entry in questions/grammar-audio/src (build-anki.js reads both; this file wins). Same style as those notes' form.",
+  "lesson35:〜について": { "zh": ["N ＋ について", "N ＋ についての ＋ N"], "en": ["N + について", "N + についての + N"] },
+  "lesson35:〜によって / 〜による": { "zh": ["N ＋ によって", "N ＋ による ＋ N"], "en": ["N + によって", "N + による + N"] },
+  "lesson35:〜を通じて / 〜を通して": { "zh": ["N ＋ を通じて", "N ＋ を通して"], "en": ["N + を通じて", "N + を通して"] },
+  "lesson35:〜をもとに": { "zh": ["N ＋ をもとに（して）"], "en": ["N + をもとに（して）"] },
+  "lesson22:〜ことがある": { "zh": ["V辞書形 ／ Vない形 ＋ ことがある（有时会）", "Vた形 ＋ ことがある（曾经做过）"], "en": ["V-dict / V-nai + ことがある (sometimes)", "V-ta + ことがある (have done before)"] },
+  "lesson71:〜に当たらない": { "zh": ["V辞書形 ＋ に当たらない", "N ＋ に当たらない"], "en": ["V-dict + に当たらない", "N + に当たらない"] }
+}

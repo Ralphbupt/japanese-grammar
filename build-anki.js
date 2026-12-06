@@ -902,6 +902,8 @@ function shareApkg(link, filename) {
     if (!/^n\d.*\.json$/.test(f)) continue;
     for (const x of JSON.parse(fs.readFileSync(path.join(gaSrc, f), "utf-8"))) if (x.key && x.form) FORMS[x.key] = x.form;
   }
+  const extraForms = path.join(__dirname, "questions", "card-forms.json");
+  if (fs.existsSync(extraForms)) for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(extraForms, "utf-8")))) if (k !== "_") FORMS[k] = v;
   for (const [level, cards] of Object.entries(onlineCards)) {
     for (const c of cards) { const f = FORMS["lesson" + c.id]; if (f && f.zh && f.zh.length) c.form = f; }
     if (cards.length) fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${level.toLowerCase()}-cards.json`), JSON.stringify(cards), "utf-8");
