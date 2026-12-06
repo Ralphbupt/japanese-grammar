@@ -1714,8 +1714,7 @@
   // (aff_show / aff_click).
   var AFF_ITALKI = 'https://www.italki.com/affshare?ref=af34594643';
   function affCard(where) {
-    var h = where === 'mock' ? t('模考做完了，口语和听力也想练？', 'Mock test done — want to practise speaking and listening too?')
-      : t('想开口说日语？找老师一对一练', 'Want to speak, not just pass?');
+    var h = t('首单返 10 美元课时积分', '$10 lesson credit on your first purchase');
     return '<aside class="aff" data-aff-card="' + where + '"><p class="aff-h"><span class="aff-pr">PR</span>' + esc(h) + '</p>' +
       '<p>' + t('在 italki 上可以按价格和时间挑日语老师，一对一练口语、改作文、陪你备考。可以先上一节便宜的体验课。', 'On italki you can pick a Japanese tutor by price and schedule for one-on-one speaking, writing feedback or exam prep — start with a cheap trial lesson.') + '</p>' +
       // italki allows this offer in promotions (affiliate guide 2026-02); affSwap() drops it on Preply cards.
