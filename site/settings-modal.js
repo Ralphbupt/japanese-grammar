@@ -193,7 +193,7 @@
     es.forEach(function (e) { if (e.isIntersecting) { ppIo.unobserve(e.target); ppLoad(e.target); } });
   }, { rootMargin: '600px 0px' }) : null;
   function affSwap(card) {
-    if (affProg === 'italki' || card.hasAttribute('data-aff-p')) return;
+    if (affProg === 'italki' || card.hasAttribute('data-aff-p') || card.getAttribute('data-aff-card') === 'side') return;
     card.setAttribute('data-aff-p', 'wait');
     if (ppIo) ppIo.observe(card); else ppLoad(card);
   }
@@ -295,24 +295,25 @@
   (function () {
     var path = location.pathname;
     if (/\/(my-notes|my-grammar|words|review|discuss|cram)\//.test(path)) return;
-    if (affProg === 'preply') return; // no approved Preply format fits the side gutter
+    // Always italki (2026-12-04): no approved Preply format fits the gutter, so
+    // Preply readers get the italki side card instead of none. prog = italki.
     var KEY = 'jp_aff_side_off', zh = document.documentElement.getAttribute('data-force-lang') === 'zh' || /^\/zh\//.test(path);
     try { if ((+localStorage.getItem(KEY) || 0) > Date.now()) return; } catch (e) {}
     function t2(a, b) { return zh ? a : b; }
-    var el = null, NAME = affProg === 'preply' ? 'Preply' : 'italki', inlineOn = false;
+    var el = null, SP = 'italki', NAME = 'italki', inlineOn = false;
     function build() {
       el = document.createElement('aside');
       el.className = 'aff aff-side'; el.setAttribute('data-aff-card', 'side'); el.hidden = true;
       el.innerHTML = '<button type="button" class="aff-x" aria-label="' + t2('关闭', 'Close') + '">×</button>' +
         '<p class="aff-h"><span class="aff-pr">PR</span>' + t2('找日语老师一对一练', '1-on-1 Japanese tutors') + '</p>' +
         '<p>' + t2('按价格和时间挑老师，先上一节便宜的体验课。', 'Pick by price and schedule; start with a cheap trial.') + '</p>' +
-        (affProg === 'italki' ? '<p class="aff-offer">' + t2('新用户首次购课送 10 美元积分', 'New users: $10 credit on first purchase') + '</p>' : '') +
-        '<p><a class="aff-btn" href="' + AFF[affProg] + '" target="_blank" rel="sponsored noopener" data-aff="' + affProg + '" data-where="side">' + t2('看看 ' + NAME + ' →', 'Browse ' + NAME + ' →') + '</a></p>' +
+        '<p class="aff-offer">' + t2('新用户首次购课送 10 美元积分', 'New users: $10 credit on first purchase') + '</p>' +
+        '<p><a class="aff-btn" href="' + AFF[SP] + '" target="_blank" rel="sponsored noopener" data-aff="' + SP + '" data-where="side">' + t2('看看 ' + NAME + ' →', 'Browse ' + NAME + ' →') + '</a></p>' +
         '<p class="aff-note">' + t2('广告：经此链接购课本站得佣金，价格不变。', 'Ad: jpnotes earns a commission; your price is the same.') + '</p>';
       el.querySelector('.aff-x').addEventListener('click', function () {
         try { localStorage.setItem(KEY, String(Date.now() + 7 * 86400e3)); } catch (e) {}
         el.remove(); el = null;
-        if (window.gaEvent) window.gaEvent('aff_close', { where: 'side', page: path });
+        if (window.gaEvent) window.gaEvent('aff_close', { where: 'side', prog: SP, bucket: affProg, page: path });
       });
       document.body.appendChild(el);
     }
