@@ -1,0 +1,2015 @@
+[
+  {
+    "id": "n4-js-001",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson19#1"
+    ],
+    "difficulty": 2,
+    "stem": "駅から 歩いて いる とき、急に 雨（　）降られて、服が ぬれて しまった。",
+    "options": [
+      "に",
+      "が",
+      "で",
+      "を"
+    ],
+    "answer": 0,
+    "full": "駅から 歩いて いる とき、急に 雨に 降られて、服が ぬれて しまった。",
+    "kj": "駅から歩いているとき、急に雨に降られて、服が濡れてしまった。",
+    "tr": {
+      "zh": "从车站走回来的时候，突然被雨淋了，衣服都湿了。",
+      "en": "While I was walking from the station, I suddenly got caught in the rain and my clothes got wet."
+    },
+    "why": {
+      "zh": "线索：动词是被动「降られて」，后面「服が ぬれて しまった」说明吃亏的是没写出来的“我”。\n规则：别人或自然的动作给我带来麻烦，用受害被动；带来麻烦的一方用「に」：雨に 降られる。\n容易错：中文说“下雨”，就想用「雨が」，可「雨が」只能配主动的「降る」。",
+      "en": "Clue: The verb is the passive 「降られて」, and 「服が ぬれて しまった」 shows the one who suffered is the unstated \"me\".\nRule: When someone's action — or the weather — causes me trouble, use the nuisance passive; the cause takes 「に」: 雨に 降られる.\nTrap: \"It rained\" tempts you to write 「雨が」, but 「雨が」 only goes with the active 「降る」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「雨が」只能配主动形「降る」，和被动的「降られて」接不上。",
+        "en": "「雨が」 only goes with the active 「降る」, not the passive 「降られて」."
+      },
+      {
+        "zh": "「で」表示原因时后面接主动的结果（雨で ぬれた），不能接被动的「降られて」。",
+        "en": "「で」 as a cause is followed by an active result (雨で ぬれた), not by the passive 「降られて」."
+      },
+      {
+        "zh": "「降る」是自动词，被动句里不能用「を」标出做动作的一方。",
+        "en": "「降る」 is intransitive; in a passive the one doing it can't take 「を」."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-002",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson19#1"
+    ],
+    "difficulty": 1,
+    "stem": "電車の 中で、どろぼう（　）さいふを ぬすまれました。",
+    "options": [
+      "を",
+      "が",
+      "に",
+      "で"
+    ],
+    "answer": 2,
+    "full": "電車の 中で、どろぼうに さいふを ぬすまれました。",
+    "kj": "電車の中で、泥棒に財布を盗まれました。",
+    "tr": {
+      "zh": "在电车里，钱包被小偷偷了。",
+      "en": "On the train, a thief stole my wallet."
+    },
+    "why": {
+      "zh": "线索：「さいふを」后接被动「ぬすまれました」，钱包的主人（我）是没写出来的主语。\n规则：我的东西被人怎么样了，用「做的人＋に＋东西＋を＋被动形」；小偷是做动作的人，用「に」。",
+      "en": "Clue: 「さいふを」 is followed by the passive 「ぬすまれました」; the wallet's owner (me) is the unstated subject.\nRule: When something of mine is done to by someone, use \"doer＋に＋thing＋を＋passive\"; the thief is the doer, so 「に」."
+    },
+    "wrong": [
+      {
+        "zh": "句中已有「さいふを」，小偷不能再用「を」。",
+        "en": "「さいふを」 is already there; the thief can't take another 「を」."
+      },
+      {
+        "zh": "「どろぼうが」会让小偷变成被偷的人，意思反了。",
+        "en": "「どろぼうが」 would make the thief the one robbed — the meaning flips."
+      },
+      null,
+      {
+        "zh": "「で」表示场所或手段，不能标出做动作的人。",
+        "en": "「で」 marks a place or means, not the person doing the action."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-003",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson19#1"
+    ],
+    "difficulty": 1,
+    "stem": "駅の 前で、知らない 人（　）道を 聞かれました。",
+    "options": [
+      "が",
+      "に",
+      "を",
+      "で"
+    ],
+    "answer": 1,
+    "full": "駅の 前で、知らない 人に 道を 聞かれました。",
+    "kj": "駅の前で、知らない人に道を聞かれました。",
+    "tr": {
+      "zh": "在车站前，有个陌生人向我问路。",
+      "en": "In front of the station, a stranger asked me the way."
+    },
+    "why": {
+      "zh": "线索：动词是被动「聞かれました」，被问路的是我。\n规则：被动句里做动作的人用「に」：知らない 人に 聞かれる。主动的说法是「知らない 人が（私に）道を 聞いた」。",
+      "en": "Clue: The verb is the passive 「聞かれました」 — I'm the one who was asked.\nRule: In a passive, the doer takes 「に」: 知らない 人に 聞かれる. The active version would be 「知らない 人が（私に）道を 聞いた」."
+    },
+    "wrong": [
+      {
+        "zh": "「知らない人が」是主动句的说法，要配「聞きました」，不配被动形。",
+        "en": "「知らない人が」 belongs to the active sentence with 「聞きました」, not the passive."
+      },
+      null,
+      {
+        "zh": "已经有「道を」，而且被动句里做动作的人不用「を」。",
+        "en": "「道を」 is already there, and a passive's doer never takes 「を」."
+      },
+      {
+        "zh": "「で」表示场所或手段，场所已经是「駅の前で」了。",
+        "en": "「で」 marks a place or means; the place is already 「駅の前で」."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-004",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson18#1"
+    ],
+    "difficulty": 1,
+    "stem": "母は 弟（　）へやの そうじを させました。",
+    "options": [
+      "に",
+      "を",
+      "が",
+      "で"
+    ],
+    "answer": 0,
+    "full": "母は 弟に へやの そうじを させました。",
+    "kj": "母は弟に部屋の掃除をさせました。",
+    "tr": {
+      "zh": "妈妈让弟弟打扫了房间。",
+      "en": "My mother made my younger brother clean the room."
+    },
+    "why": {
+      "zh": "线索：使役「させました」，句中已经有宾语「そうじを」。\n规则：使役句里，动词本身带「を」宾语时，被要求做事的人用「に」：弟に そうじを させる，避免一句里出现两个「を」。",
+      "en": "Clue: The causative 「させました」, and the sentence already has the object 「そうじを」.\nRule: In a causative whose verb already has a 「を」 object, the person made to act takes 「に」: 弟に そうじを させる — never two 「を」 in one clause."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "已有「そうじを」，再用「弟を」就有两个「を」，不成立。",
+        "en": "With 「そうじを」 already there, 「弟を」 would make two 「を」 — not allowed."
+      },
+      {
+        "zh": "「弟が」会让弟弟变成下命令的人，可主语是「母は」。",
+        "en": "「弟が」 would make the brother the one giving the order, but the subject is 「母は」."
+      },
+      {
+        "zh": "「で」不能标出被要求做事的人。",
+        "en": "「で」 can't mark the person made to do something."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-005",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson18#1"
+    ],
+    "difficulty": 3,
+    "stem": "弟は また 妹（　）泣かせて、母に しかられた。",
+    "options": [
+      "を",
+      "に",
+      "が",
+      "と"
+    ],
+    "answer": 0,
+    "full": "弟は また 妹を 泣かせて、母に しかられた。",
+    "kj": "弟はまた妹を泣かせて、母に叱られた。",
+    "tr": {
+      "zh": "弟弟又把妹妹弄哭了，被妈妈骂了一顿。",
+      "en": "My little brother made my sister cry again and got scolded by Mum."
+    },
+    "why": {
+      "zh": "线索：「泣かせて」是自动词「泣く」的使役，句中没有别的「を」宾语。\n规则：自动词变使役，被弄得那样的人用「を」：妹を 泣かせる。「泣く」「笑う」「怒る」这类不由自主的情绪动作只用「を」。\n容易错：把「人に〜させる」套到所有使役句上。",
+      "en": "Clue: 「泣かせて」 is the causative of the intransitive 「泣く」, with no other 「を」 object.\nRule: When an intransitive verb becomes causative, the person affected takes 「を」: 妹を 泣かせる. Involuntary emotional reactions (泣く, 笑う, 怒る) take only 「を」.\nTrap: Using 「人に〜させる」 for every causative."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に」用在「人に＋宾语を＋使役」里；「泣く」这种情绪反应不说「妹に泣かせる」。",
+        "en": "「に」 belongs in 「人に＋object を＋causative」; an emotional reaction like 泣く isn't said as 「妹に泣かせる」."
+      },
+      {
+        "zh": "「妹が」会把妹妹当成使役的主语，和「弟は」冲突。",
+        "en": "「妹が」 would make the sister the causer, clashing with 「弟は」."
+      },
+      {
+        "zh": "「妹と」是“和妹妹一起”，句子就没有被弄哭的人了。",
+        "en": "「妹と」 means \"together with my sister\", leaving no one who was made to cry."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-006",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson18#1"
+    ],
+    "difficulty": 2,
+    "stem": "天気が いいので、子どもたち（　）公園で 遊ばせました。",
+    "options": [
+      "が",
+      "を",
+      "で",
+      "へ"
+    ],
+    "answer": 1,
+    "full": "天気が いいので、子どもたちを 公園で 遊ばせました。",
+    "kj": "天気がいいので、子供たちを公園で遊ばせました。",
+    "tr": {
+      "zh": "天气很好，所以让孩子们在公园里玩了。",
+      "en": "The weather was nice, so I let the children play in the park."
+    },
+    "why": {
+      "zh": "线索：「遊ばせました」是自动词「遊ぶ」的使役，句中没有「を」宾语。\n规则：自动词变使役，被安排去做的人一般用「を」：子どもたちを 遊ばせる。\n辨析：动词本身带宾语时才换成「に」：子どもに 野菜を 食べさせる。",
+      "en": "Clue: 「遊ばせました」 is the causative of the intransitive 「遊ぶ」, and there is no 「を」 object.\nRule: With an intransitive verb in the causative, the person made or let to act usually takes 「を」: 子どもたちを 遊ばせる.\nContrast: Switch to 「に」 when the verb has its own object: 子どもに 野菜を 食べさせる."
+    },
+    "wrong": [
+      {
+        "zh": "「子どもたちが」会让孩子成为让别人玩的人，句子缺了被使役的人。",
+        "en": "「子どもたちが」 makes the children the ones letting someone play, leaving no one to play."
+      },
+      null,
+      {
+        "zh": "「で」表示场所或手段，场所已经是「公園で」。",
+        "en": "「で」 marks a place or means; the place is already 「公園で」."
+      },
+      {
+        "zh": "「へ」表示方向，不能标出被使役的人。",
+        "en": "「へ」 marks a direction, not the person made to act."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-007",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "国の 母（　）荷物が 届いたので、すぐ お礼の 電話を かけました。",
+    "options": [
+      "から",
+      "に",
+      "を",
+      "で"
+    ],
+    "answer": 0,
+    "full": "国の 母から 荷物が 届いたので、すぐ お礼の 電話を かけました。",
+    "kj": "国の母から荷物が届いたので、すぐお礼の電話をかけました。",
+    "tr": {
+      "zh": "老家的妈妈寄来的包裹到了，我马上打电话道谢。",
+      "en": "A parcel arrived from my mother back home, so I called her right away to thank her."
+    },
+    "why": {
+      "zh": "线索：后半句「お礼の 電話を かけました」：收到包裹、要道谢的是我，母亲是寄出的一方。\n规则：「届く」「来る」这类“东西来到我这里”的动词，来源用「から」：母から 荷物が 届く。\n容易错：「母に 届く」是“送到母亲那里”，方向正好相反。",
+      "en": "Clue: 「お礼の 電話を かけました」: I'm the one who got the parcel and called to say thanks, so my mother sent it.\nRule: With verbs of something reaching me (届く, 来る), the source takes 「から」: 母から 荷物が 届く.\nTrap: 「母に 届く」 means it reached my mother — the opposite direction."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「母に届いた」是包裹送到了母亲那里，那就轮不到我道谢了。",
+        "en": "「母に届いた」 means the parcel reached my mother, so I'd have nothing to thank her for."
+      },
+      {
+        "zh": "「荷物が」已是主语，「届く」是自动词，不带「を」。",
+        "en": "「荷物が」 is the subject and 「届く」 is intransitive, so there's no 「を」."
+      },
+      {
+        "zh": "「で」表示场所或手段，不能表示寄东西的人。",
+        "en": "「で」 marks a place or means, not the sender."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-008",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "わたしは 小さい ころ、そぼ（　）料理を 習いました。",
+    "options": [
+      "に",
+      "を",
+      "が",
+      "で"
+    ],
+    "answer": 0,
+    "full": "わたしは 小さい ころ、そぼに 料理を 習いました。",
+    "kj": "私は小さい頃、祖母に料理を習いました。",
+    "tr": {
+      "zh": "我小时候跟奶奶学过做菜。",
+      "en": "When I was little, I learned cooking from my grandmother."
+    },
+    "why": {
+      "zh": "线索：「料理を 習いました」，主语是「わたしは」，奶奶是教的人。\n规则：「習う」这种“跟别人学”的动词，教的人用「に」（也可以说「から」）：そぼに 料理を 習う。",
+      "en": "Clue: 「料理を 習いました」 with 「わたしは」 as the subject — grandma is the teacher.\nRule: With 「習う」 (learn from someone), the teacher takes 「に」 (「から」 is also possible): そぼに 料理を 習う."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "已经有「料理を」，奶奶不能再用「を」。",
+        "en": "「料理を」 is already there; grandma can't take another 「を」."
+      },
+      {
+        "zh": "「そぼが」会变成奶奶去学，和「わたしは」冲突。",
+        "en": "「そぼが」 would make grandma the learner, clashing with 「わたしは」."
+      },
+      {
+        "zh": "「で」表示场所或手段，不能表示教的人。",
+        "en": "「で」 marks a place or means, not the teacher."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-009",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "この 本は となりの 田中さん（　）借りた ものです。",
+    "options": [
+      "に",
+      "を",
+      "で",
+      "へ"
+    ],
+    "answer": 0,
+    "full": "この 本は となりの 田中さんに 借りた ものです。",
+    "kj": "この本は隣の田中さんに借りたものです。",
+    "tr": {
+      "zh": "这本书是向邻居田中先生借的。",
+      "en": "I borrowed this book from Mr Tanaka next door."
+    },
+    "why": {
+      "zh": "线索：「借りた」，书是从田中先生那里借来的。\n规则：「借りる」「もらう」这类从别人那里得到的动词，给出的一方用「に」或「から」：田中さんに 借りる。\n容易错：「田中さんに 貸した」是我借给他，「借りた」是我向他借，方向别弄反。",
+      "en": "Clue: 「借りた」 — the book came from Mr Tanaka.\nRule: With verbs of getting something from someone (借りる, もらう), the giver takes 「に」 or 「から」: 田中さんに 借りる.\nTrap: 「田中さんに 貸した」 is lending to him; 「借りた」 is borrowing from him — don't flip them."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「借りる」的宾语是书，人不能用「を」。",
+        "en": "The object of 「借りる」 is the book; the person can't take 「を」."
+      },
+      {
+        "zh": "「で」表示场所或手段，不能表示借出的人。",
+        "en": "「で」 marks a place or means, not the lender."
+      },
+      {
+        "zh": "「へ」表示移动方向，书是从田中先生那里来的，不用「へ」。",
+        "en": "「へ」 marks where something goes; the book comes from Mr Tanaka, so not 「へ」."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-010",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson33#2"
+    ],
+    "difficulty": 1,
+    "stem": "駅の 前で 6時（　）待ちましたが、友だちは 来ませんでした。",
+    "options": [
+      "までに",
+      "まで",
+      "で",
+      "ほど"
+    ],
+    "answer": 1,
+    "full": "駅の 前で 6時まで 待ちましたが、友だちは 来ませんでした。",
+    "kj": "駅の前で6時まで待ちましたが、友達は来ませんでした。",
+    "tr": {
+      "zh": "我在车站前一直等到6点，朋友还是没来。",
+      "en": "I waited in front of the station until six, but my friend didn't come."
+    },
+    "why": {
+      "zh": "线索：「待ちました」是一直持续的动作，6点是等待结束的时间。\n规则：持续的动作到某时间为止用「まで」；「までに」是“在……之前”完成一次就结束的动作。",
+      "en": "Clue: 「待ちました」 is an ongoing action, and six o'clock is when the waiting stopped.\nRule: An action that continues up to a time takes 「まで」; 「までに」 is for a one-off action done by a deadline."
+    },
+    "wrong": [
+      {
+        "zh": "「待つ」是持续的动作，不能“在6点前完成一次”。",
+        "en": "「待つ」 lasts over time; it isn't something done once by six."
+      },
+      null,
+      {
+        "zh": "「6時で」表示结束的时刻（今日は 6時で 終わり），不接「待ちました」。",
+        "en": "「6時で」 marks a closing time (今日は 6時で 終わり), not the end of waiting."
+      },
+      {
+        "zh": "「ほど」表示大约的量（1時間ほど），不接时刻。",
+        "en": "「ほど」 marks a rough amount (1時間ほど), not a clock time."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-011",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson33#2"
+    ],
+    "difficulty": 2,
+    "stem": "図書館の 本は 来週の 月曜日（　）返して ください。おくれると、しばらく 借りられなく なります。",
+    "options": [
+      "まで",
+      "から",
+      "までに",
+      "ほど"
+    ],
+    "answer": 2,
+    "full": "図書館の 本は 来週の 月曜日までに 返して ください。おくれると、しばらく 借りられなく なります。",
+    "kj": "図書館の本は来週の月曜日までに返してください。遅れると、しばらく借りられなくなります。",
+    "tr": {
+      "zh": "图书馆的书请在下周一之前还。晚了的话，会有一段时间借不了书。",
+      "en": "Please return library books by next Monday. If you're late, you won't be able to borrow for a while."
+    },
+    "why": {
+      "zh": "线索：「返して ください」是一次就完成的动作，后面「おくれると」说明周一是期限。\n规则：在某时间之前完成一次性的动作用「までに」；「まで」后面要接一直持续的动作。\n容易错：口语里常听到「月曜日まで返して」，但考试和正式场合，期限一律用「までに」。",
+      "en": "Clue: 「返して ください」 is a one-off action, and 「おくれると」 shows Monday is a deadline.\nRule: A one-off action done before a time takes 「までに」; 「まで」 needs an action that continues up to that time.\nTrap: In casual speech you will hear 「月曜日まで返して」, but on the test and in careful Japanese a deadline takes 「までに」."
+    },
+    "wrong": [
+      {
+        "zh": "「まで」后接一直持续到那天的动作；「返す」是一次完成的动作，期限要用「までに」（口语里有人说「まで」，考试不算对）。",
+        "en": "「まで」 goes with an action that lasts until then; 「返す」 happens once, so a deadline takes 「までに」 (casual speech sometimes uses 「まで」, but not on the test)."
+      },
+      {
+        "zh": "「月曜日から返す」是从周一开始还，和“晚了就借不了”的期限不合。",
+        "en": "「月曜日から」 means starting on Monday, which doesn't fit a deadline with a late penalty."
+      },
+      null,
+      {
+        "zh": "「ほど」表示大约的量，不接日期。",
+        "en": "「ほど」 marks a rough amount, not a date."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-012",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson33#2"
+    ],
+    "difficulty": 3,
+    "stem": "朝 早く 起きたいので、毎晩 11時（　）寝るように して います。",
+    "options": [
+      "だけ",
+      "まで",
+      "までに",
+      "ほど"
+    ],
+    "answer": 2,
+    "full": "朝 早く 起きたいので、毎晩 11時までに 寝るように して います。",
+    "kj": "朝早く起きたいので、毎晩11時までに寝るようにしています。",
+    "tr": {
+      "zh": "我想早上早点起来，所以每天晚上尽量11点之前睡觉。",
+      "en": "I want to get up early, so I make sure to go to bed by eleven every night."
+    },
+    "why": {
+      "zh": "线索：「寝る」在这里是“上床睡觉”那一刻，前面说「朝 早く 起きたい」。\n规则：「までに」表示在某时刻之前做完：11時までに 寝る＝最晚11点上床。「11時まで 寝る」是一直睡到11点，意思完全不同。",
+      "en": "Clue: 「寝る」 here is the moment of going to bed, and the sentence starts with 「朝 早く 起きたい」.\nRule: 「までに」 means done by a time: 11時までに 寝る = in bed by eleven at the latest. 「11時まで 寝る」 would mean sleeping until eleven — a different meaning."
+    },
+    "wrong": [
+      {
+        "zh": "「11時だけ」是“只有11点”，不成句。",
+        "en": "「11時だけ」 means \"only eleven o'clock\" — it makes no sense here."
+      },
+      {
+        "zh": "「11時まで寝る」是一直睡到11点，和想早起矛盾。",
+        "en": "「11時まで寝る」 means sleeping until eleven, which contradicts wanting to get up early."
+      },
+      null,
+      {
+        "zh": "「ほど」表示大约的量，不能接时刻。",
+        "en": "「ほど」 marks a rough amount, not a clock time."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-013",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson33#2"
+    ],
+    "difficulty": 3,
+    "stem": "けっこんする（　）、一度 パリへ 行って みたいです。",
+    "options": [
+      "までに",
+      "まで",
+      "だけ",
+      "ほど"
+    ],
+    "answer": 0,
+    "full": "けっこんするまでに、一度 パリへ 行って みたいです。",
+    "kj": "結婚するまでに、一度パリへ行ってみたいです。",
+    "tr": {
+      "zh": "结婚之前，我想去一次巴黎。",
+      "en": "Before I get married, I'd like to go to Paris once."
+    },
+    "why": {
+      "zh": "线索：「一度 行って みたい」是在某个时候做一次的事。\n规则：结婚是期限，「〜までに」表示在那之前的某个时候做完；「まで」要求动作从现在一直持续到那时，和「一度」矛盾。",
+      "en": "Clue: 「一度 行って みたい」 is something done once at some point.\nRule: Getting married is the deadline; 「〜までに」 means at some point before it. 「まで」 would need the action to last all the way until then, which clashes with 「一度」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「まで」要求动作一直持续，和「一度」（一次）不合。",
+        "en": "「まで」 needs an action that keeps going, which clashes with 「一度」 (once)."
+      },
+      {
+        "zh": "「けっこんするだけ」是“只是结婚而已”，后面接不上去巴黎。",
+        "en": "「けっこんするだけ」 means \"just getting married\" and doesn't lead into the Paris trip."
+      },
+      {
+        "zh": "「ほど」表示程度，接在这里意思不通。",
+        "en": "「ほど」 marks a degree and makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-014",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "さいふに 500円（　）ありません。昼ご飯は パンに します。",
+    "options": [
+      "だけ",
+      "しか",
+      "ばかり",
+      "まで"
+    ],
+    "answer": 1,
+    "full": "さいふに 500円しか ありません。昼ご飯は パンに します。",
+    "kj": "財布に500円しかありません。昼ご飯はパンにします。",
+    "tr": {
+      "zh": "钱包里只有500日元。午饭就吃面包吧。",
+      "en": "I only have 500 yen in my wallet. I'll just have bread for lunch."
+    },
+    "why": {
+      "zh": "线索：后面是否定「ありません」，下一句只能吃面包，说明钱少。\n规则：「しか」必须配否定形，表示“只有……（嫌少）”：500円しか ない。「だけ」配肯定：500円だけ ある。",
+      "en": "Clue: The verb is the negative 「ありません」, and the next sentence (just bread) shows money is short.\nRule: 「しか」 always takes a negative and means \"only… (not enough)\": 500円しか ない. 「だけ」 takes a positive: 500円だけ ある."
+    },
+    "wrong": [
+      {
+        "zh": "「500円だけありません」意思变成“唯独500日元没有”，说不通。",
+        "en": "「500円だけありません」 would mean \"it's only the 500 yen I don't have\" — nonsense."
+      },
+      null,
+      {
+        "zh": "「ばかり」表示“净是”，不和数量加否定连用。",
+        "en": "「ばかり」 means \"nothing but\" and isn't used with an amount plus a negative."
+      },
+      {
+        "zh": "「500円まで」是上限，和「ありません」不搭。",
+        "en": "「500円まで」 is an upper limit and doesn't go with 「ありません」."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-015",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "10人 呼んだのに、3人（　）来なくて、さびしい パーティーでした。",
+    "options": [
+      "しか",
+      "だけ",
+      "ばかり",
+      "まで"
+    ],
+    "answer": 0,
+    "full": "10人 呼んだのに、3人しか 来なくて、さびしい パーティーでした。",
+    "kj": "10人呼んだのに、3人しか来なくて、寂しいパーティーでした。",
+    "tr": {
+      "zh": "请了10个人，却只来了3个，聚会冷冷清清的。",
+      "en": "I invited ten people, but only three came, so it was a lonely party."
+    },
+    "why": {
+      "zh": "线索：「来なくて」是否定，加上「さびしい」，说明来的人很少。\n规则：「数量＋しか＋否定」＝只有这么多（嫌少）：3人しか 来ない＝只来了3个人。\n容易错：「3人だけ来なくて」是“只有3个人没来”，那就来了7个，不会冷清。",
+      "en": "Clue: 「来なくて」 is negative, and 「さびしい」 shows very few people came.\nRule: \"amount＋しか＋negative\" = only that many (too few): 3人しか 来ない = only three came.\nTrap: 「3人だけ来なくて」 means only three didn't come — seven came, so it wouldn't be lonely."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「3人だけ来なくて」是只有3人没来，来了7个人，就不会冷清。",
+        "en": "「3人だけ来なくて」 means only three didn't come — seven came, so it wouldn't be lonely."
+      },
+      {
+        "zh": "「ばかり」表示“净是”，不和人数加否定连用。",
+        "en": "「ばかり」 means \"nothing but\" and isn't used with a head count plus a negative."
+      },
+      {
+        "zh": "「3人まで」表示上限，不能和「来なくて」连起来表示人少。",
+        "en": "「3人まで」 is an upper limit and can't combine with 「来なくて」 to say few came."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-016",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "この 店では 現金（　）使えます。カードは 使えません。",
+    "options": [
+      "しか",
+      "だけ",
+      "ばかり",
+      "まで"
+    ],
+    "answer": 1,
+    "full": "この 店では 現金だけ 使えます。カードは 使えません。",
+    "kj": "この店では現金だけ使えます。カードは使えません。",
+    "tr": {
+      "zh": "这家店只能用现金，不能刷卡。",
+      "en": "This shop only takes cash. You can't use cards."
+    },
+    "why": {
+      "zh": "线索：「使えます」是肯定形，后一句说卡不能用。\n规则：肯定句里表示“只”用「だけ」：現金だけ 使える。要用「しか」就得改成否定：現金しか 使えない。",
+      "en": "Clue: 「使えます」 is positive, and the next sentence says cards don't work.\nRule: In a positive sentence, \"only\" is 「だけ」: 現金だけ 使える. 「しか」 would need a negative: 現金しか 使えない."
+    },
+    "wrong": [
+      {
+        "zh": "「しか」后面必须是否定形，这里是肯定的「使えます」。",
+        "en": "「しか」 needs a negative, but here it's the positive 「使えます」."
+      },
+      null,
+      {
+        "zh": "「ばかり」表示“老是、净是”，不表示“只有……可以”。",
+        "en": "「ばかり」 means \"always / nothing but\", not \"only this is allowed\"."
+      },
+      {
+        "zh": "「現金まで」是“连现金也”，和后面“卡不能用”接不上。",
+        "en": "「現金まで」 means \"even cash\", which doesn't fit \"cards can't be used\"."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-017",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "日本に 来てから、すしは まだ 一回（　）食べて いません。",
+    "options": [
+      "しか",
+      "だけ",
+      "ばかり",
+      "ほど"
+    ],
+    "answer": 0,
+    "full": "日本に 来てから、すしは まだ 一回しか 食べて いません。",
+    "kj": "日本に来てから、寿司はまだ一回しか食べていません。",
+    "tr": {
+      "zh": "来日本以后，寿司我才吃过一次。",
+      "en": "Since coming to Japan, I've only had sushi once."
+    },
+    "why": {
+      "zh": "线索：「まだ」和否定的「食べて いません」。\n规则：「次数＋しか＋否定」表示“才……（嫌少）”：一回しか 食べて いない。「だけ」后面不接否定来表达这个意思。",
+      "en": "Clue: 「まだ」 and the negative 「食べて いません」.\nRule: \"count＋しか＋negative\" means \"only… so far (too few)\": 一回しか 食べて いない. 「だけ」 doesn't take a negative to say this."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「一回だけ食べていません」不能表示“只吃过一次”，句子不通。",
+        "en": "「一回だけ食べていません」 can't mean \"have only had it once\" — the sentence breaks."
+      },
+      {
+        "zh": "「ばかり」表示“净是”，不接在次数后面表示少。",
+        "en": "「ばかり」 means \"nothing but\" and doesn't follow a count to mean \"few\"."
+      },
+      {
+        "zh": "「一回ほど」是“一次左右”，和「まだ〜ていません」不搭。",
+        "en": "「一回ほど」 means \"about once\", which doesn't fit 「まだ〜ていません」."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-018",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "ほかの 人には 言わないで ください。この ことは あなたに（　）話します。",
+    "options": [
+      "しか",
+      "だけ",
+      "ばかり",
+      "ほど"
+    ],
+    "answer": 1,
+    "full": "ほかの 人には 言わないで ください。この ことは あなたにだけ 話します。",
+    "kj": "他の人には言わないでください。このことはあなたにだけ話します。",
+    "tr": {
+      "zh": "请别告诉别人。这件事我只跟你说。",
+      "en": "Please don't tell anyone else. I'm telling only you about this."
+    },
+    "why": {
+      "zh": "线索：「話します」是肯定形，前一句要对方别告诉别人。\n规则：「に」后面加「だけ」变成「あなたにだけ」＝只对你说。肯定句表示“只”用「だけ」。",
+      "en": "Clue: 「話します」 is positive, and the previous sentence asks them to keep it secret.\nRule: 「だけ」 after 「に」 gives 「あなたにだけ」 = to you only. In a positive sentence, \"only\" is 「だけ」."
+    },
+    "wrong": [
+      {
+        "zh": "「しか」后面必须否定，这里是「話します」。",
+        "en": "「しか」 needs a negative, but here it's 「話します」."
+      },
+      null,
+      {
+        "zh": "「あなたにばかり」是“老是对你”，带抱怨，不是“只告诉你一个人”。",
+        "en": "「あなたにばかり」 means \"always to you\" (a complaint), not \"to you alone\"."
+      },
+      {
+        "zh": "「ほど」表示程度，接在「あなたに」后面不成句。",
+        "en": "「ほど」 marks a degree and makes no sense after 「あなたに」."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-019",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 3,
+    "stem": "終電が 行って しまったので、歩いて 帰る（　）ない。",
+    "options": [
+      "しか",
+      "だけ",
+      "ばかり",
+      "ほど"
+    ],
+    "answer": 0,
+    "full": "終電が 行って しまったので、歩いて 帰るしか ない。",
+    "kj": "終電が行ってしまったので、歩いて帰るしかない。",
+    "tr": {
+      "zh": "末班电车已经开走了，只能走回家了。",
+      "en": "The last train has gone, so I have no choice but to walk home."
+    },
+    "why": {
+      "zh": "线索：末班车走了，后面是「ない」。\n规则：「动词辞书形＋しか ない」（帰る＋しかない）＝除此之外没有办法，只能……。\n容易错：「だけ」不和「ない」组成“只好”的意思。",
+      "en": "Clue: The last train has left, and the sentence ends in 「ない」.\nRule: \"dictionary form＋しか ない\" (帰る＋しかない) = there's no other way but to….\nTrap: 「だけ」 doesn't combine with 「ない」 to mean \"have no choice but\"."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「帰るだけない」不成说法；「だけ」不和「ない」表示“只好”。",
+        "en": "「帰るだけない」 isn't Japanese; 「だけ」 doesn't pair with 「ない」 to mean \"no choice but\"."
+      },
+      {
+        "zh": "「帰るばかりない」不成说法；「ばかり」表示“净是”。",
+        "en": "「帰るばかりない」 isn't Japanese; 「ばかり」 means \"nothing but\"."
+      },
+      {
+        "zh": "「帰るほどない」是“没到要回去的程度”，和末班车走了接不上。",
+        "en": "「帰るほどない」 would mean \"not to the point of going home\", which doesn't follow from missing the train."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-020",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson23#1"
+    ],
+    "difficulty": 1,
+    "stem": "弟は 毎日 ゲーム（　）して いて、ぜんぜん 勉強しません。",
+    "options": [
+      "ばかり",
+      "しか",
+      "まで",
+      "ほど"
+    ],
+    "answer": 0,
+    "full": "弟は 毎日 ゲームばかり して いて、ぜんぜん 勉強しません。",
+    "kj": "弟は毎日ゲームばかりしていて、全然勉強しません。",
+    "tr": {
+      "zh": "弟弟每天光打游戏，一点也不学习。",
+      "en": "My little brother does nothing but play games every day and never studies."
+    },
+    "why": {
+      "zh": "线索：「毎日」「ぜんぜん 勉強しません」带着不满。\n规则：「名词＋ばかり」＝净是、老是做这一件事，常带批评语气：ゲームばかり して いる。",
+      "en": "Clue: 「毎日」 and 「ぜんぜん 勉強しません」 sound like a complaint.\nRule: \"noun＋ばかり\" = doing nothing but that, often critical: ゲームばかり して いる."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しか」后面要否定，「して いて」是肯定。",
+        "en": "「しか」 needs a negative, but 「して いて」 is positive."
+      },
+      {
+        "zh": "「ゲームまで」是“连游戏也”，和“完全不学习”的抱怨对不上。",
+        "en": "「ゲームまで」 means \"even games\", which doesn't fit the complaint about never studying."
+      },
+      {
+        "zh": "「ほど」表示程度，接在「ゲーム」后不表示“老是”。",
+        "en": "「ほど」 marks a degree, not \"all the time\"."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-021",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson23#1"
+    ],
+    "difficulty": 2,
+    "stem": "この クラスは 女の 人（　）で、男の 人は 一人も いません。",
+    "options": [
+      "ばかり",
+      "しか",
+      "ほど",
+      "ずつ"
+    ],
+    "answer": 0,
+    "full": "この クラスは 女の 人ばかりで、男の 人は 一人も いません。",
+    "kj": "このクラスは女の人ばかりで、男の人は一人もいません。",
+    "tr": {
+      "zh": "这个班全是女生，一个男生都没有。",
+      "en": "This class is all women; there isn't a single man."
+    },
+    "why": {
+      "zh": "线索：「男の 人は 一人も いません」：班上全是女生。\n规则：「名词＋ばかり」表示“全是、净是”：女の人ばかりだ；后面接「で」把句子连下去。",
+      "en": "Clue: 「男の 人は 一人も いません」 — the class is all women.\nRule: \"noun＋ばかり\" means \"all / nothing but\": 女の人ばかりだ, linked on with 「で」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しか」后面要接否定形，不能接「で」。",
+        "en": "「しか」 must be followed by a negative, not 「で」."
+      },
+      {
+        "zh": "「ほど」表示程度，接在名词后不表示“全是”。",
+        "en": "「ほど」 marks a degree and doesn't mean \"all\" after a noun."
+      },
+      {
+        "zh": "「ずつ」表示“各、每”，要接数量。",
+        "en": "「ずつ」 means \"each\" and follows an amount."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-022",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson23#1"
+    ],
+    "difficulty": 1,
+    "stem": "さいきん 雨（　）ふって いて、せんたくが できません。",
+    "options": [
+      "しか",
+      "まで",
+      "ばかり",
+      "など"
+    ],
+    "answer": 2,
+    "full": "さいきん 雨ばかり ふって いて、せんたくが できません。",
+    "kj": "最近雨ばかり降っていて、洗濯ができません。",
+    "tr": {
+      "zh": "最近老是下雨，没法洗衣服。",
+      "en": "It's been raining nonstop lately, so I can't do the laundry."
+    },
+    "why": {
+      "zh": "线索：「さいきん」加「せんたくが できません」，在抱怨老下雨。\n规则：「ばかり」表示同一件事反复发生：雨ばかり 降る＝老是下雨。",
+      "en": "Clue: 「さいきん」 plus 「せんたくが できません」 — a complaint about constant rain.\nRule: 「ばかり」 means the same thing keeps happening: 雨ばかり 降る = it does nothing but rain."
+    },
+    "wrong": [
+      {
+        "zh": "「しか」要配否定，「ふって いて」是肯定。",
+        "en": "「しか」 needs a negative, but 「ふって いて」 is positive."
+      },
+      {
+        "zh": "「雨まで」是“连雨都”，要有前面别的坏事才说得通。",
+        "en": "「雨まで」 means \"even rain\", which needs some other bad thing before it."
+      },
+      null,
+      {
+        "zh": "「など」用于举例，「雨など降って」不能表示一直下雨。",
+        "en": "「など」 gives examples; 「雨など降って」 can't mean it keeps raining."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-023",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "今年の 夏は 去年（　）暑く ないですね。",
+    "options": [
+      "ほど",
+      "しか",
+      "まで",
+      "ばかり"
+    ],
+    "answer": 0,
+    "full": "今年の 夏は 去年ほど 暑く ないですね。",
+    "kj": "今年の夏は去年ほど暑くないですね。",
+    "tr": {
+      "zh": "今年夏天没有去年那么热呢。",
+      "en": "This summer isn't as hot as last year, is it?"
+    },
+    "why": {
+      "zh": "线索：「暑く ないです」是否定，拿去年来比。\n规则：「AはBほど〜ない」＝A没有B那么……：去年ほど 暑くない。这个「ほど」后面一定是否定。",
+      "en": "Clue: 「暑く ないです」 is negative, comparing with last year.\nRule: 「AはBほど〜ない」 = A isn't as … as B: 去年ほど 暑くない. This 「ほど」 always takes a negative."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「去年しか」是“只有去年”，不能用来比较。",
+        "en": "「去年しか」 means \"only last year\" and can't make a comparison."
+      },
+      {
+        "zh": "「まで」表示终点，不能作比较的标准。",
+        "en": "「まで」 marks an end point, not a standard of comparison."
+      },
+      {
+        "zh": "「ばかり」表示“净是”，不表示比较。",
+        "en": "「ばかり」 means \"nothing but\", not a comparison."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-024",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "わたしの 町は 東京（　）にぎやかでは ありません。",
+    "options": [
+      "しか",
+      "など",
+      "ほど",
+      "ずつ"
+    ],
+    "answer": 2,
+    "full": "わたしの 町は 東京ほど にぎやかでは ありません。",
+    "kj": "私の町は東京ほど賑やかではありません。",
+    "tr": {
+      "zh": "我住的城市没有东京那么热闹。",
+      "en": "My town isn't as lively as Tokyo."
+    },
+    "why": {
+      "zh": "线索：否定的「にぎやかでは ありません」，比较的对象是东京。\n规则：「Bほど〜ない」＝没有B那么……；な形容词的否定「にぎやかでは ない」前面一样用「ほど」。",
+      "en": "Clue: The negative 「にぎやかでは ありません」, compared with Tokyo.\nRule: 「Bほど〜ない」 = not as … as B; a な-adjective's negative 「にぎやかでは ない」 takes 「ほど」 the same way."
+    },
+    "wrong": [
+      {
+        "zh": "「東京しか」是“只有东京”，句子意思不通。",
+        "en": "「東京しか」 means \"only Tokyo\" and the sentence makes no sense."
+      },
+      {
+        "zh": "「東京など」是举例“东京之类”，不能作比较的标准。",
+        "en": "「東京など」 gives an example (\"places like Tokyo\"), not a standard of comparison."
+      },
+      null,
+      {
+        "zh": "「ずつ」表示“各、每”，要接数量。",
+        "en": "「ずつ」 means \"each\" and follows an amount."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-025",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "テストは 思った（　）むずかしく なかったので、ほっと しました。",
+    "options": [
+      "だけ",
+      "ほど",
+      "しか",
+      "まで"
+    ],
+    "answer": 1,
+    "full": "テストは 思ったほど むずかしく なかったので、ほっと しました。",
+    "kj": "テストは思ったほど難しくなかったので、ほっとしました。",
+    "tr": {
+      "zh": "考试没有想象的那么难，我松了口气。",
+      "en": "The test wasn't as hard as I'd expected, so I was relieved."
+    },
+    "why": {
+      "zh": "线索：「むずかしく なかった」是否定，「ほっと しました」说明比预想的容易。\n规则：「动词た形＋ほど〜ない」（思った＋ほど）＝没有想的那么……：思ったほど むずかしくない。",
+      "en": "Clue: 「むずかしく なかった」 is negative, and 「ほっと しました」 shows it was easier than expected.\nRule: \"た-form＋ほど〜ない\" (思った＋ほど) = not as … as I thought: 思ったほど むずかしくない."
+    },
+    "wrong": [
+      {
+        "zh": "「思っただけ」是“只是想了想”，接不上「むずかしく なかった」。",
+        "en": "「思っただけ」 means \"I just thought\" and doesn't connect to 「むずかしく なかった」."
+      },
+      null,
+      {
+        "zh": "「しか」接在动词后不表示比较，语义不通。",
+        "en": "「しか」 after a verb doesn't make a comparison; the sentence breaks."
+      },
+      {
+        "zh": "「思ったまで」不表示比较，后面接不上「むずかしく なかった」。",
+        "en": "「思ったまで」 doesn't make a comparison and can't lead into 「むずかしく なかった」."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-026",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson33#8"
+    ],
+    "difficulty": 1,
+    "stem": "毎日 練習して いるので、少し（　）上手に なって きました。",
+    "options": [
+      "ずつ",
+      "しか",
+      "まで",
+      "など"
+    ],
+    "answer": 0,
+    "full": "毎日 練習して いるので、少しずつ 上手に なって きました。",
+    "kj": "毎日練習しているので、少しずつ上手になってきました。",
+    "tr": {
+      "zh": "因为每天练习，我渐渐变得熟练了。",
+      "en": "Because I practise every day, I've been getting better little by little."
+    },
+    "why": {
+      "zh": "线索：「毎日 練習して」和「〜て きました」（慢慢变化）。\n规则：「少しずつ」＝一点一点地，表示变化慢慢积累。",
+      "en": "Clue: 「毎日 練習して」 and 「〜て きました」 (gradual change).\nRule: 「少しずつ」 = little by little, a change that builds up."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しか」后面要否定，这里是「上手に なって きました」。",
+        "en": "「しか」 needs a negative, but here it's 「上手に なって きました」."
+      },
+      {
+        "zh": "「少しまで」不成说法。",
+        "en": "「少しまで」 isn't Japanese."
+      },
+      {
+        "zh": "「など」用于举例，不接「少し」。",
+        "en": "「など」 gives examples and doesn't follow 「少し」."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-027",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson33#8"
+    ],
+    "difficulty": 2,
+    "stem": "クラスの みんなで 一人 千円（　）出して、先生に 花を 買いました。",
+    "options": [
+      "しか",
+      "ずつ",
+      "まで",
+      "でも"
+    ],
+    "answer": 1,
+    "full": "クラスの みんなで 一人 千円ずつ 出して、先生に 花を 買いました。",
+    "kj": "クラスのみんなで一人千円ずつ出して、先生に花を買いました。",
+    "tr": {
+      "zh": "班上的同学每人出一千日元，给老师买了花。",
+      "en": "Everyone in the class chipped in 1,000 yen each and bought flowers for our teacher."
+    },
+    "why": {
+      "zh": "线索：「一人 千円」：每个人出相同的钱。\n规则：「数量＋ずつ」＝每人（每次）各……：一人 千円ずつ 出す。",
+      "en": "Clue: 「一人 千円」 — each person pays the same amount.\nRule: \"amount＋ずつ\" = … each (per person / per time): 一人 千円ずつ 出す."
+    },
+    "wrong": [
+      {
+        "zh": "「しか」后面要否定，「出して」是肯定。",
+        "en": "「しか」 needs a negative, but 「出して」 is positive."
+      },
+      null,
+      {
+        "zh": "「千円まで」是上限，和大家凑钱买花的意思不合。",
+        "en": "「千円まで」 is an upper limit, which doesn't fit everyone chipping in."
+      },
+      {
+        "zh": "「千円でも」是“哪怕一千也好”，用于请求，不用来叙述过去的事。",
+        "en": "「千円でも」 means \"even just 1,000\" in a request, not in an account of what happened."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-028",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson33#8"
+    ],
+    "difficulty": 2,
+    "stem": "この 本は 長いので、毎日 10ページ（　）読む ことに しました。",
+    "options": [
+      "で",
+      "と",
+      "しか",
+      "ずつ"
+    ],
+    "answer": 3,
+    "full": "この 本は 長いので、毎日 10ページずつ 読む ことに しました。",
+    "kj": "この本は長いので、毎日10ページずつ読むことにしました。",
+    "tr": {
+      "zh": "这本书很长，所以我决定每天读10页。",
+      "en": "This book is long, so I've decided to read ten pages a day."
+    },
+    "why": {
+      "zh": "线索：「長いので」「毎日」：把一本长书分成每天读的量。\n规则：「数量＋ずつ」表示每次相同的量：毎日 10ページずつ 読む。",
+      "en": "Clue: 「長いので」 and 「毎日」 — splitting a long book into daily portions.\nRule: \"amount＋ずつ\" gives the same amount each time: 毎日 10ページずつ 読む."
+    },
+    "wrong": [
+      {
+        "zh": "「10ページで」表示到10页为止或总共，不表示每天的量。",
+        "en": "「10ページで」 means a cut-off or total, not a daily amount."
+      },
+      {
+        "zh": "「と」是“和”，后面没有并列的东西。",
+        "en": "「と」 means \"and\", but nothing is listed after it."
+      },
+      {
+        "zh": "「しか」后面要否定，「読む」是肯定。",
+        "en": "「しか」 needs a negative, but 「読む」 is positive."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-js-029",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "A「ちょっと つかれたね。お茶（　）飲もうか。」\nB「うん、そう しよう。」",
+    "options": [
+      "でも",
+      "しか",
+      "まで",
+      "ほど"
+    ],
+    "answer": 0,
+    "full": "A「ちょっと つかれたね。お茶でも 飲もうか。」\nB「うん、そう しよう。」",
+    "kj": "A「ちょっと疲れたね。お茶でも飲もうか。」\nB「うん、そうしよう。」",
+    "tr": {
+      "zh": "A：“有点累了。喝点茶什么的吧？”B：“嗯，好啊。”",
+      "en": "A: \"I'm a bit tired. Shall we have some tea or something?\" B: \"Yeah, let's.\""
+    },
+    "why": {
+      "zh": "线索：「飲もうか」是邀请，语气很轻松。\n规则：「名词＋でも」用在邀请、建议里，表示“……之类的”，不把话说死：お茶でも 飲もう。",
+      "en": "Clue: 「飲もうか」 is a casual invitation.\nRule: \"noun＋でも\" in invitations and suggestions means \"… or something\", keeping it light: お茶でも 飲もう."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しか」后面要否定，「飲もうか」是肯定。",
+        "en": "「しか」 needs a negative, but 「飲もうか」 is positive."
+      },
+      {
+        "zh": "「お茶まで」是“连茶也”，不用于轻松的邀请。",
+        "en": "「お茶まで」 means \"even tea\" — not a casual invitation."
+      },
+      {
+        "zh": "「ほど」表示程度或大约的量，不接在「お茶」后面。",
+        "en": "「ほど」 marks a degree or rough amount and doesn't follow 「お茶」 here."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-030",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "A「何が 食べたい？」\nB「何（　）いいよ。きみが 決めて。」",
+    "options": [
+      "も",
+      "でも",
+      "か",
+      "まで"
+    ],
+    "answer": 1,
+    "full": "A「何が 食べたい？」\nB「何でも いいよ。きみが 決めて。」",
+    "kj": "A「何が食べたい？」\nB「何でもいいよ。君が決めて。」",
+    "tr": {
+      "zh": "A：“想吃什么？”B：“什么都行，你来定吧。”",
+      "en": "A: \"What do you want to eat?\" B: \"Anything's fine. You decide.\""
+    },
+    "why": {
+      "zh": "线索：「いいよ」和「きみが 決めて」：吃什么都可以。\n规则：「疑问词＋でも」＝无论……都：何でも いい。\n容易错：「何も」后面接否定（何も 食べない）；「何か」是“某样东西”。",
+      "en": "Clue: 「いいよ」 and 「きみが 決めて」 — anything will do.\nRule: \"question word＋でも\" = any … at all: 何でも いい.\nTrap: 「何も」 takes a negative (何も 食べない); 「何か」 means \"something\"."
+    },
+    "wrong": [
+      {
+        "zh": "「何も」后面要接否定，不能接「いいよ」。",
+        "en": "「何も」 needs a negative after it, not 「いいよ」."
+      },
+      null,
+      {
+        "zh": "「何か」是“某样东西”，「何かいいよ」不成句。",
+        "en": "「何か」 means \"something\"; 「何かいいよ」 isn't a sentence."
+      },
+      {
+        "zh": "「何まで」不表示“什么都”。",
+        "en": "「何まで」 doesn't mean \"anything\"."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-031",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "この 問題は かんたんだから、小さい 子ども（　）できますよ。",
+    "options": [
+      "しか",
+      "ほど",
+      "でも",
+      "ずつ"
+    ],
+    "answer": 2,
+    "full": "この 問題は かんたんだから、小さい 子どもでも できますよ。",
+    "kj": "この問題は簡単だから、小さい子供でもできますよ。",
+    "tr": {
+      "zh": "这道题很简单，连小孩都会做。",
+      "en": "This problem is easy, so even a small child can do it."
+    },
+    "why": {
+      "zh": "线索：「かんたんだから」和肯定的「できますよ」。\n规则：「名词＋でも」可以表示“就连……也”，举出一个极端的例子：子どもでも できる＝连小孩都会。",
+      "en": "Clue: 「かんたんだから」 and the positive 「できますよ」.\nRule: \"noun＋でも\" can mean \"even…\", naming an extreme case: 子どもでも できる = even a child can do it."
+    },
+    "wrong": [
+      {
+        "zh": "「しか」后面要否定，而且“只有小孩会”和「かんたん」不合。",
+        "en": "「しか」 needs a negative, and \"only children can\" doesn't fit 「かんたん」."
+      },
+      {
+        "zh": "「子どもほど」是比较的标准，后面要接否定。",
+        "en": "「子どもほど」 sets a standard of comparison and needs a negative after it."
+      },
+      null,
+      {
+        "zh": "「ずつ」表示“各、每”，要接数量。",
+        "en": "「ずつ」 means \"each\" and follows an amount."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-032",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "あしたは 雨（　）、サッカーの 練習は あります。かさを 持って きて ください。",
+    "options": [
+      "でも",
+      "しか",
+      "まで",
+      "ばかり"
+    ],
+    "answer": 0,
+    "full": "あしたは 雨でも、サッカーの 練習は あります。かさを 持って きて ください。",
+    "kj": "明日は雨でも、サッカーの練習はあります。傘を持ってきてください。",
+    "tr": {
+      "zh": "明天就算下雨，足球训练也照常进行。请带伞来。",
+      "en": "Even if it rains tomorrow, there's still football practice. Please bring an umbrella."
+    },
+    "why": {
+      "zh": "线索：「練習は あります」加「かさを 持って きて」：下雨也照常练习。\n规则：「名词＋でも」＝即使是……也：雨でも 練習が ある。",
+      "en": "Clue: 「練習は あります」 plus 「かさを 持って きて」 — practice goes ahead in the rain.\nRule: \"noun＋でも\" = even if it's …: 雨でも 練習が ある."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「雨しか」后面要否定，句子也不通。",
+        "en": "「雨しか」 needs a negative, and the sentence makes no sense."
+      },
+      {
+        "zh": "「雨まで」是“连雨都”，接在坏事之后，不表示“即使下雨”。",
+        "en": "「雨まで」 means \"even rain (on top of everything)\", not \"even if it rains\"."
+      },
+      {
+        "zh": "「雨ばかり」是“老下雨”，和“明天照常练习”接不上。",
+        "en": "「雨ばかり」 means \"nothing but rain\", which doesn't fit \"practice tomorrow as usual\"."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-033",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "夏休みに 京都や 奈良（　）に 行きました。",
+    "options": [
+      "しか",
+      "など",
+      "まで",
+      "ずつ"
+    ],
+    "answer": 1,
+    "full": "夏休みに 京都や 奈良などに 行きました。",
+    "kj": "夏休みに京都や奈良などに行きました。",
+    "tr": {
+      "zh": "暑假去了京都、奈良等地方。",
+      "en": "In the summer holidays I went to places like Kyoto and Nara."
+    },
+    "why": {
+      "zh": "线索：前面有「京都や 奈良」，「や」是只举一部分。\n规则：「AやB＋など」＝A啦B啦等等，表示还有没说完的；后面可以再接助词：など に 行く。",
+      "en": "Clue: 「京都や 奈良」 — 「や」 lists only some items.\nRule: 「AやB＋など」 = A, B and so on, with more left unsaid; a particle can follow: などに 行く."
+    },
+    "wrong": [
+      {
+        "zh": "「しか」后面要否定，「行きました」是肯定。",
+        "en": "「しか」 needs a negative, but 「行きました」 is positive."
+      },
+      null,
+      {
+        "zh": "「までに」表示期限，接「行きました」意思不通。",
+        "en": "「までに」 marks a deadline and makes no sense with 「行きました」."
+      },
+      {
+        "zh": "「ずつ」要接数量。",
+        "en": "「ずつ」 follows an amount."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-034",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "野菜は トマト（　）きゅうり とかが 好きです。",
+    "options": [
+      "しか",
+      "ほど",
+      "でも",
+      "とか"
+    ],
+    "answer": 3,
+    "full": "野菜は トマトとか きゅうり とかが 好きです。",
+    "kj": "野菜はトマトとかきゅうりとかが好きです。",
+    "tr": {
+      "zh": "蔬菜的话，我喜欢西红柿啦黄瓜什么的。",
+      "en": "As for vegetables, I like things like tomatoes and cucumbers."
+    },
+    "why": {
+      "zh": "线索：后面已经有「きゅうり とかが」。\n规则：「AとかBとか」是口语的举例，「とか」常常前后成对出现：トマトとか きゅうりとか。",
+      "en": "Clue: 「きゅうり とかが」 comes after the blank.\nRule: 「AとかBとか」 is the casual way to give examples, and 「とか」 usually comes in pairs: トマトとか きゅうりとか."
+    },
+    "wrong": [
+      {
+        "zh": "「しか」后面要否定，「好きです」是肯定。",
+        "en": "「しか」 needs a negative, but 「好きです」 is positive."
+      },
+      {
+        "zh": "「ほど」表示程度，不能用来列举。",
+        "en": "「ほど」 marks a degree and can't list items."
+      },
+      {
+        "zh": "「でも」表示“之类／即使”，不和「とか」配对列举。",
+        "en": "「でも」 means \"or something / even\" and doesn't pair with 「とか」 in a list."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-js-035",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "A「誕生日に 何が ほしい？」\nB「うーん、本（　）かな。」",
+    "options": [
+      "とか",
+      "しか",
+      "まで",
+      "ずつ"
+    ],
+    "answer": 0,
+    "full": "A「誕生日に 何が ほしい？」\nB「うーん、本とか かな。」",
+    "kj": "A「誕生日に何が欲しい？」\nB「うーん、本とかかな。」",
+    "tr": {
+      "zh": "A：“生日想要什么？”B：“嗯……书什么的吧。”",
+      "en": "A: \"What do you want for your birthday?\" B: \"Hmm… books or something, I guess.\""
+    },
+    "why": {
+      "zh": "线索：「うーん」「かな」是随意、拿不准的口气。\n规则：口语里「名词＋とか」可以只举一个例子，把话说得含糊一点：本とか かな＝书什么的吧。",
+      "en": "Clue: 「うーん」 and 「かな」 sound casual and unsure.\nRule: In speech, \"noun＋とか\" can give just one example to keep it vague: 本とか かな = books or something."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しか」后面要否定，「かな」前面不能接。",
+        "en": "「しか」 needs a negative and can't come right before 「かな」."
+      },
+      {
+        "zh": "「本まで」是“连书也”，不是在回答想要什么。",
+        "en": "「本まで」 means \"even books\", not an answer to what you want."
+      },
+      {
+        "zh": "「ずつ」要接数量。",
+        "en": "「ずつ」 follows an amount."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-036",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson25#5"
+    ],
+    "difficulty": 2,
+    "stem": "A「田中さん、あした 来る？」\nB「ううん、いそがしくて 来られない（　）。」",
+    "options": [
+      "ほど",
+      "って",
+      "しか",
+      "まで"
+    ],
+    "answer": 1,
+    "full": "A「田中さん、あした 来る？」\nB「ううん、いそがしくて 来られないって。」",
+    "kj": "A「田中さん、明日来る？」\nB「ううん、忙しくて来られないって。」",
+    "tr": {
+      "zh": "A：“田中明天来吗？”B：“不来，他说太忙了来不了。”",
+      "en": "A: \"Is Tanaka coming tomorrow?\" B: \"No, he says he's too busy to come.\""
+    },
+    "why": {
+      "zh": "线索：B在转述田中说的话（忙，来不了），是朋友间的口语。\n规则：口语里句末的「って」＝「と言っていた」，用来转述别人的话：来られないって。",
+      "en": "Clue: B is passing on what Tanaka said (too busy to come), in casual speech.\nRule: In speech, a sentence-final 「って」 = 「と言っていた」, reporting someone's words: 来られないって."
+    },
+    "wrong": [
+      {
+        "zh": "「ほど」表示程度，不能放在句末转述。",
+        "en": "「ほど」 marks a degree and can't end a sentence to report speech."
+      },
+      null,
+      {
+        "zh": "「しか」接在名词或数量后，不能接在句尾转述。",
+        "en": "「しか」 follows a noun or amount and can't report speech at the end."
+      },
+      {
+        "zh": "「まで」表示终点或“连……也”，不能用来引用。",
+        "en": "「まで」 marks an end point or \"even\", not a quotation."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-037",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson25#5"
+    ],
+    "difficulty": 1,
+    "stem": "日本語（　）、ほんとうに むずかしいね。漢字が 多すぎるよ。",
+    "options": [
+      "しか",
+      "まで",
+      "って",
+      "ずつ"
+    ],
+    "answer": 2,
+    "full": "日本語って、ほんとうに むずかしいね。漢字が 多すぎるよ。",
+    "kj": "日本語って、本当に難しいね。漢字が多すぎるよ。",
+    "tr": {
+      "zh": "日语这东西真难啊。汉字太多了。",
+      "en": "Japanese is really hard, isn't it? There are way too many kanji."
+    },
+    "why": {
+      "zh": "线索：句末「ね」「よ」，是朋友间的口语，在谈论“日语这东西”。\n规则：口语里「名词＋って」可以提出话题，相当于「〜というのは」「〜は」：日本語って むずかしい。",
+      "en": "Clue: 「ね」 and 「よ」 at the end — casual talk about Japanese in general.\nRule: In speech, \"noun＋って\" raises a topic, like 「〜というのは」 or 「〜は」: 日本語って むずかしい."
+    },
+    "wrong": [
+      {
+        "zh": "「しか」后面要否定，「むずかしいね」是肯定。",
+        "en": "「しか」 needs a negative, but 「むずかしいね」 is positive."
+      },
+      {
+        "zh": "「日本語まで」是“连日语也”，要有前面别的东西才说得通。",
+        "en": "「日本語まで」 means \"even Japanese\", which needs something mentioned before it."
+      },
+      null,
+      {
+        "zh": "「ずつ」要接数量。",
+        "en": "「ずつ」 follows an amount."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-038",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson25#5"
+    ],
+    "difficulty": 2,
+    "stem": "駅の 近くの 『さくら』（　）いう 店、知ってる？",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "って"
+    ],
+    "answer": 3,
+    "full": "駅の 近くの 『さくら』って いう 店、知ってる？",
+    "kj": "駅の近くの『さくら』っていう店、知ってる？",
+    "tr": {
+      "zh": "车站附近有家叫“樱花”的店，你知道吗？",
+      "en": "Do you know that shop near the station called Sakura?"
+    },
+    "why": {
+      "zh": "线索：后面紧跟「いう 店」，是在说店名。\n规则：「〜という」（叫做……）在口语里说成「〜って いう」：『さくら』って いう 店。",
+      "en": "Clue: 「いう 店」 follows — this is the shop's name.\nRule: 「〜という」 (called…) becomes 「〜って いう」 in speech: 『さくら』って いう 店."
+    },
+    "wrong": [
+      {
+        "zh": "「でいう」不成说法，名称要用「って」或「と」引出。",
+        "en": "「でいう」 isn't Japanese; a name is introduced with 「って」 or 「と」."
+      },
+      {
+        "zh": "「にいう」是“对……说”，不能表示名称。",
+        "en": "「にいう」 means \"say to…\", not a name."
+      },
+      {
+        "zh": "「をいう」是“说某事”，不能放在「店」前面说明店名。",
+        "en": "「をいう」 means \"say something\" and can't name the shop."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-js-039",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "A「この 近くに おいしい ラーメン屋は ありますか。」\nB「ラーメン（　）、駅前の 店が いちばんですよ。」",
+    "options": [
+      "なら",
+      "でも",
+      "しか",
+      "ほど"
+    ],
+    "answer": 0,
+    "full": "A「この 近くに おいしい ラーメン屋は ありますか。」\nB「ラーメンなら、駅前の 店が いちばんですよ。」",
+    "kj": "A「この近くにおいしいラーメン屋はありますか。」\nB「ラーメンなら、駅前の店が一番ですよ。」",
+    "tr": {
+      "zh": "A：“这附近有好吃的拉面店吗？”B：“说到拉面，车站前那家最好。”",
+      "en": "A: \"Is there a good ramen place around here?\" B: \"For ramen, the shop in front of the station is the best.\""
+    },
+    "why": {
+      "zh": "线索：B接过A提出的话题「ラーメン」来回答。\n规则：「名词＋なら」＝说到……的话，接着对方的话给建议或信息：ラーメンなら、駅前の 店。",
+      "en": "Clue: B picks up A's topic, 「ラーメン」, and answers.\nRule: \"noun＋なら\" = if it's … you're after, used to give advice on what the other person raised: ラーメンなら、駅前の 店."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ラーメンでも」是“即使是拉面／拉面之类”，不能接着对方的话题推荐。",
+        "en": "「ラーメンでも」 means \"even ramen / ramen or something\" and can't pick up A's topic to recommend."
+      },
+      {
+        "zh": "「しか」后面要否定。",
+        "en": "「しか」 needs a negative after it."
+      },
+      {
+        "zh": "「ほど」表示程度或比较，接不上推荐。",
+        "en": "「ほど」 marks a degree or comparison and doesn't lead into a recommendation."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-040",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 3,
+    "stem": "A「来週 京都へ 行くんです。」\nB「京都へ 行く（　）、金閣寺を 見た ほうが いいですよ。」",
+    "options": [
+      "と",
+      "のに",
+      "なら",
+      "ほど"
+    ],
+    "answer": 2,
+    "full": "A「来週 京都へ 行くんです。」\nB「京都へ 行くなら、金閣寺を 見た ほうが いいですよ。」",
+    "kj": "A「来週京都へ行くんです。」\nB「京都へ行くなら、金閣寺を見たほうがいいですよ。」",
+    "tr": {
+      "zh": "A：“我下周去京都。”B：“去京都的话，最好去看看金阁寺。”",
+      "en": "A: \"I'm going to Kyoto next week.\" B: \"If you're going to Kyoto, you should see Kinkaku-ji.\""
+    },
+    "why": {
+      "zh": "线索：A说要去京都，B以此为前提给建议「〜た ほうが いい」。\n规则：接着对方说的计划给建议，用「なら」：行くなら＝要去的话。\n容易错：「と」接一做就必然出现的结果，后面不能接建议。",
+      "en": "Clue: A says they're going to Kyoto, and B gives advice on that basis with 「〜た ほうが いい」.\nRule: Advice that builds on someone's stated plan uses 「なら」: 行くなら = if you're going.\nTrap: 「と」 introduces an automatic result and can't be followed by advice."
+    },
+    "wrong": [
+      {
+        "zh": "「と」后面接自然、必然的结果，不能接「〜たほうがいい」这样的建议。",
+        "en": "「と」 introduces a natural, automatic result, not advice like 「〜たほうがいい」."
+      },
+      {
+        "zh": "「のに」表示转折或用途，接不上建议。",
+        "en": "「のに」 marks contrast or purpose and doesn't lead into advice."
+      },
+      null,
+      {
+        "zh": "「行くほど」是“越去越……”，意思不通。",
+        "en": "「行くほど」 means \"the more you go…\", which makes no sense here."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-041",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "A「田中さんを 見ませんでしたか。」\nB「田中さん（　）、さっき かいぎしつに いましたよ。」",
+    "options": [
+      "まで",
+      "なら",
+      "しか",
+      "ずつ"
+    ],
+    "answer": 1,
+    "full": "A「田中さんを 見ませんでしたか。」\nB「田中さんなら、さっき かいぎしつに いましたよ。」",
+    "kj": "A「田中さんを見ませんでしたか。」\nB「田中さんなら、さっき会議室にいましたよ。」",
+    "tr": {
+      "zh": "A：“你看到田中了吗？”B：“田中的话，刚才在会议室。”",
+      "en": "A: \"Have you seen Mr Tanaka?\" B: \"Mr Tanaka? He was in the meeting room just now.\""
+    },
+    "why": {
+      "zh": "线索：A问起田中，B接过这个话题回答。\n规则：「名词＋なら」把对方刚提到的人或事拿来当话题：田中さんなら＝你说田中的话。",
+      "en": "Clue: A asks about Tanaka, and B takes up that topic.\nRule: \"noun＋なら\" takes the person or thing the other speaker just mentioned as the topic: 田中さんなら = if it's Tanaka you mean."
+    },
+    "wrong": [
+      {
+        "zh": "「田中さんまで」是“连田中也”，和回答在哪里接不上。",
+        "en": "「田中さんまで」 means \"even Tanaka\", which doesn't answer where he is."
+      },
+      null,
+      {
+        "zh": "「しか」后面要否定，「いましたよ」是肯定。",
+        "en": "「しか」 needs a negative, but 「いましたよ」 is positive."
+      },
+      {
+        "zh": "「ずつ」要接数量。",
+        "en": "「ずつ」 follows an amount."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-042",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "毎晩 9時ごろ おふろ（　）入ります。",
+    "options": [
+      "を",
+      "に",
+      "で",
+      "と"
+    ],
+    "answer": 1,
+    "full": "毎晩 9時ごろ おふろに 入ります。",
+    "kj": "毎晩9時頃お風呂に入ります。",
+    "tr": {
+      "zh": "我每天晚上9点左右洗澡。",
+      "en": "I take a bath around nine every night."
+    },
+    "why": {
+      "zh": "线索：「入ります」：进到浴缸里（洗澡）。\n规则：「入る」用「に」表示进去的地方：おふろに 入る、へやに 入る。\n容易错：中文“洗澡、进房间”是动宾结构，就想用「を」。",
+      "en": "Clue: 「入ります」 — getting into the bath.\nRule: 「入る」 marks the place entered with 「に」: おふろに 入る, へやに 入る.\nTrap: Because \"take a bath / enter a room\" looks like verb＋object, learners reach for 「を」."
+    },
+    "wrong": [
+      {
+        "zh": "「入る」是自动词，进去的地方用「に」，不用「を」。",
+        "en": "「入る」 is intransitive; the place entered takes 「に」, not 「を」."
+      },
+      null,
+      {
+        "zh": "「おふろで」是在浴室里做别的事，后面要接动作（おふろで 歌う）。",
+        "en": "「おふろで」 is for doing something else in the bath (おふろで 歌う)."
+      },
+      {
+        "zh": "「と」是“和”，浴缸不是一起行动的对象。",
+        "en": "「と」 means \"with\", and the bath isn't a companion."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-043",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "どうぞ、こちらの いす（　）すわって ください。",
+    "options": [
+      "を",
+      "で",
+      "へ",
+      "に"
+    ],
+    "answer": 3,
+    "full": "どうぞ、こちらの いすに すわって ください。",
+    "kj": "どうぞ、こちらの椅子に座ってください。",
+    "tr": {
+      "zh": "请坐这边的椅子。",
+      "en": "Please, have a seat on this chair."
+    },
+    "why": {
+      "zh": "线索：「すわって ください」，椅子是坐上去的位置。\n规则：「座る」和「入る」一样，落座的位置用「に」：いすに 座る。",
+      "en": "Clue: 「すわって ください」 — the chair is where you end up sitting.\nRule: Like 「入る」, 「座る」 marks the spot you settle on with 「に」: いすに 座る."
+    },
+    "wrong": [
+      {
+        "zh": "「座る」是自动词，椅子不能用「を」。",
+        "en": "「座る」 is intransitive; the chair can't take 「を」."
+      },
+      {
+        "zh": "「で」表示动作进行的场所，「座る」落在哪里要用「に」。",
+        "en": "「で」 marks where an activity happens; where you sit down takes 「に」."
+      },
+      {
+        "zh": "「へ」表示移动方向，不用来表示坐的位置。",
+        "en": "「へ」 marks a direction of movement, not where you sit."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-js-044",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "あしたは 大切な かいぎ（　）出るので、スーツを 着て 行きます。",
+    "options": [
+      "に",
+      "を",
+      "で",
+      "が"
+    ],
+    "answer": 0,
+    "full": "あしたは 大切な かいぎに 出るので、スーツを 着て 行きます。",
+    "kj": "明日は大切な会議に出るので、スーツを着て行きます。",
+    "tr": {
+      "zh": "明天要参加重要的会议，所以穿西装去。",
+      "en": "Tomorrow I'm attending an important meeting, so I'll wear a suit."
+    },
+    "why": {
+      "zh": "线索：「大切な かいぎ」「スーツを 着て 行きます」：是去参加会议。\n规则：「出る」表示参加时用「に」：会議に 出る、授業に 出る。「〜を 出る」是离开某处：家を 出る。",
+      "en": "Clue: 「大切な かいぎ」 and 「スーツを 着て 行きます」 — going to attend a meeting.\nRule: 「出る」 meaning \"attend\" takes 「に」: 会議に 出る, 授業に 出る. 「〜を 出る」 means leaving a place: 家を 出る."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「かいぎを出る」是从会场离开，和穿西装去参加的意思相反。",
+        "en": "「かいぎを出る」 means walking out of the meeting — the opposite of dressing up to attend."
+      },
+      {
+        "zh": "「で」表示场所，「出る」表示参加要用「に」。",
+        "en": "「で」 marks a place; 「出る」 meaning \"attend\" needs 「に」."
+      },
+      {
+        "zh": "「かいぎが出る」意思不通，会议不是做动作的人。",
+        "en": "「かいぎが出る」 makes no sense; the meeting isn't the one doing it."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-045",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "去年の 夏、京都の 古い りょかん（　）二晩 泊まりました。",
+    "options": [
+      "を",
+      "から",
+      "に",
+      "が"
+    ],
+    "answer": 2,
+    "full": "去年の 夏、京都の 古い りょかんに 二晩 泊まりました。",
+    "kj": "去年の夏、京都の古い旅館に二晩泊まりました。",
+    "tr": {
+      "zh": "去年夏天，我在京都一家老旅馆住了两晚。",
+      "en": "Last summer I stayed two nights at an old inn in Kyoto."
+    },
+    "why": {
+      "zh": "线索：「泊まりました」，旅馆是住下的地方。\n规则：「泊まる」用「に」表示住宿的地点：りょかんに 泊まる，和「住む」「いる」一样。",
+      "en": "Clue: 「泊まりました」 — the inn is where I stayed.\nRule: 「泊まる」 marks where you stay with 「に」: りょかんに 泊まる, like 「住む」 and 「いる」."
+    },
+    "wrong": [
+      {
+        "zh": "「泊まる」是自动词，住的地方不用「を」。",
+        "en": "「泊まる」 is intransitive; the place you stay doesn't take 「を」."
+      },
+      {
+        "zh": "「から」表示起点，不能表示住在哪里。",
+        "en": "「から」 marks a starting point, not where you stay."
+      },
+      null,
+      {
+        "zh": "「りょかんが泊まる」把旅馆当成住的人，意思不通。",
+        "en": "「りょかんが泊まる」 makes the inn the guest — nonsense."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-046",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "ゆうべ 泊まった ホテル（　）、おいしい 朝ご飯を 食べました。",
+    "options": [
+      "に",
+      "を",
+      "で",
+      "が"
+    ],
+    "answer": 2,
+    "full": "ゆうべ 泊まった ホテルで、おいしい 朝ご飯を 食べました。",
+    "kj": "昨夜泊まったホテルで、美味しい朝ご飯を食べました。",
+    "tr": {
+      "zh": "在昨晚住的酒店吃了很好吃的早饭。",
+      "en": "I had a delicious breakfast at the hotel I stayed at last night."
+    },
+    "why": {
+      "zh": "线索：后面的动词是「食べました」，吃早饭是在酒店里进行的动作。\n规则：动作进行的场所用「で」；「に」只用于「泊まる」「いる」「住む」这类表示待在某处的动词。",
+      "en": "Clue: The verb is 「食べました」 — eating breakfast is an activity done at the hotel.\nRule: The place where an action happens takes 「で」; 「に」 is for verbs of being or staying somewhere (泊まる, いる, 住む)."
+    },
+    "wrong": [
+      {
+        "zh": "「に」表示存在或到达的地点，「食べる」是动作，场所要用「で」。",
+        "en": "「に」 marks where something is or arrives; 「食べる」 is an action, so the place takes 「で」."
+      },
+      {
+        "zh": "已经有「朝ご飯を」，酒店不能再用「を」。",
+        "en": "「朝ご飯を」 is already there; the hotel can't take another 「を」."
+      },
+      null,
+      {
+        "zh": "「ホテルが」会让酒店成为吃饭的人。",
+        "en": "「ホテルが」 would make the hotel the one eating."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-047",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "妹は 父より 母（　）よく 似て います。",
+    "options": [
+      "を",
+      "で",
+      "に",
+      "へ"
+    ],
+    "answer": 2,
+    "full": "妹は 父より 母に よく 似て います。",
+    "kj": "妹は父より母によく似ています。",
+    "tr": {
+      "zh": "妹妹比起爸爸，长得更像妈妈。",
+      "en": "My younger sister looks more like our mother than our father."
+    },
+    "why": {
+      "zh": "线索：「似て います」，比较的是像谁。\n规则：「似る」的对象用「に」（也可以用「と」）：母に 似て いる；一般用「似て いる」的形式。",
+      "en": "Clue: 「似て います」 — the question is who she resembles.\nRule: 「似る」 marks the person resembled with 「に」 (「と」 is also possible): 母に 似て いる, usually in the form 「似て いる」."
+    },
+    "wrong": [
+      {
+        "zh": "「似る」是自动词，像谁不用「を」。",
+        "en": "「似る」 is intransitive; the person resembled doesn't take 「を」."
+      },
+      {
+        "zh": "「で」表示场所或手段，不能表示像的对象。",
+        "en": "「で」 marks a place or means, not the person resembled."
+      },
+      null,
+      {
+        "zh": "「へ」表示移动方向，和「似る」不搭。",
+        "en": "「へ」 marks a direction of movement and doesn't go with 「似る」."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-048",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "姉は 来月、大学の ときの 友だち（　）けっこんします。",
+    "options": [
+      "に",
+      "と",
+      "を",
+      "で"
+    ],
+    "answer": 1,
+    "full": "姉は 来月、大学の ときの 友だちと けっこんします。",
+    "kj": "姉は来月、大学の時の友達と結婚します。",
+    "tr": {
+      "zh": "姐姐下个月要和大学时的朋友结婚。",
+      "en": "My older sister is marrying a friend from university next month."
+    },
+    "why": {
+      "zh": "线索：「けっこんします」是两个人一起完成的事。\n规则：「結婚する」的对象用「と」：友だちと 結婚する。中文“嫁给他”的“给”别翻成「に」。",
+      "en": "Clue: 「けっこんします」 is something two people do together.\nRule: 「結婚する」 marks the partner with 「と」: 友だちと 結婚する. Don't turn \"marry *to* him\" into 「に」."
+    },
+    "wrong": [
+      {
+        "zh": "「結婚する」不用「に」表示对象。",
+        "en": "「結婚する」 doesn't mark the partner with 「に」."
+      },
+      null,
+      {
+        "zh": "「結婚する」不是及物动词，不能用「を」。",
+        "en": "「結婚する」 isn't transitive, so no 「を」."
+      },
+      {
+        "zh": "「で」表示场所或手段，不能表示结婚的对象。",
+        "en": "「で」 marks a place or means, not a marriage partner."
+      }
+    ]
+  },
+  {
+    "id": "n4-js-049",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson19#1"
+    ],
+    "difficulty": 1,
+    "stem": "妹（　）日記を 読まれて、とても はずかしかった。",
+    "options": [
+      "が",
+      "を",
+      "で",
+      "に"
+    ],
+    "answer": 3,
+    "full": "妹に 日記を 読まれて、とても はずかしかった。",
+    "kj": "妹に日記を読まれて、とても恥ずかしかった。",
+    "tr": {
+      "zh": "日记被妹妹看了，我特别难为情。",
+      "en": "My little sister read my diary, and I was so embarrassed."
+    },
+    "why": {
+      "zh": "线索：「日記を」后接被动「読まれて」，觉得难为情的是我。\n规则：我的东西被别人怎么样了：「做的人＋に＋东西＋を＋被动形」：妹に 日記を 読まれる。",
+      "en": "Clue: 「日記を」 is followed by the passive 「読まれて」, and I'm the one embarrassed.\nRule: When something of mine is done to by someone: \"doer＋に＋thing＋を＋passive\": 妹に 日記を 読まれる."
+    },
+    "wrong": [
+      {
+        "zh": "「妹が」是主动句的说法，要配「読んで」，不配被动形。",
+        "en": "「妹が」 belongs to the active sentence with 「読んで」, not the passive."
+      },
+      {
+        "zh": "句中已有「日記を」，妹妹不能再用「を」。",
+        "en": "「日記を」 is already there; the sister can't take another 「を」."
+      },
+      {
+        "zh": "「で」表示场所或手段，不能标出做动作的人。",
+        "en": "「で」 marks a place or means, not the doer."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n4-js-050",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson20#1"
+    ],
+    "difficulty": 2,
+    "stem": "この 時計は、大学に 入った とき、父（　）もらった ものです。",
+    "options": [
+      "を",
+      "から",
+      "で",
+      "へ"
+    ],
+    "answer": 1,
+    "full": "この 時計は、大学に 入った とき、父から もらった ものです。",
+    "kj": "この時計は、大学に入った時、父からもらったものです。",
+    "tr": {
+      "zh": "这块手表是我上大学的时候从爸爸那里得到的。",
+      "en": "This watch is one my father gave me when I started university."
+    },
+    "why": {
+      "zh": "线索：「もらった」，手表是从父亲那里来的。\n规则：「もらう」的给出一方用「から」或「に」：父から もらう。\n容易错：别受中文“给”影响写成「へ」，「へ」只表示往哪里去。",
+      "en": "Clue: 「もらった」 — the watch came from my father.\nRule: With 「もらう」, the giver takes 「から」 or 「に」: 父から もらう.\nTrap: 「へ」 only marks where something goes, so it can't mark the giver."
+    },
+    "wrong": [
+      {
+        "zh": "「もらう」的宾语是手表，父亲不能用「を」。",
+        "en": "The object of 「もらう」 is the watch; father can't take 「を」."
+      },
+      null,
+      {
+        "zh": "「で」表示场所或手段，不能表示给的人。",
+        "en": "「で」 marks a place or means, not the giver."
+      },
+      {
+        "zh": "「へ」表示东西去往的方向，不能表示东西从哪里来。",
+        "en": "「へ」 marks where something goes, not where it comes from."
+      }
+    ]
+  }
+]

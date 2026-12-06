@@ -1,0 +1,725 @@
+[
+  {
+    "id": "n2-js-001",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "当日は天気（　）恵まれ、多くの家族連れが会場を訪れた。",
+    "options": ["に", "で", "が", "を"],
+    "answer": 0,
+    "full": "当日は天気に恵まれ、多くの家族連れが会場を訪れた。",
+    "tr": {
+      "zh": "当天天公作美，很多家庭来到了会场。",
+      "en": "We were blessed with good weather that day, and many families came to the venue."
+    },
+    "why": {
+      "zh": "线索：动词「恵まれる」（得天独厚、被赋予好条件）。\n规则：「恵まれる」的对象固定用「に」：「天気に恵まれる」「才能に恵まれる」「環境に恵まれる」。\n辨析：中文说“天气好”，容易想用「が」；但「恵まれる」的主语是受益的人或场合（这里是“当天”），好条件本身要用「に」。",
+      "en": "Clue: the verb 「恵まれる」 (to be blessed with).\nRule: what you are blessed with always takes 「に」: 「天気に恵まれる」, 「才能に恵まれる」, 「環境に恵まれる」.\nContrast: thinking \"the weather was good\" tempts 「が」, but the subject of 「恵まれる」 is the person or occasion that benefits (here \"that day\"); the good thing itself takes 「に」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「で」表示手段或原因，不能标出「恵まれる」的对象。", "en": "「で」 marks a means or cause, not what one is blessed with." },
+      { "zh": "「天気が恵まれる」不成立，天气不是“受惠”的一方。", "en": "「天気が恵まれる」 doesn't work: the weather is not the one receiving the blessing." },
+      { "zh": "「恵まれる」是被动形式的自动词，不带「を」宾语。", "en": "「恵まれる」 is passive in form and takes no 「を」 object." }
+    ]
+  },
+  {
+    "id": "n2-js-002",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "大学を卒業してからは、親（　）頼らずに自分の給料だけで生活している。",
+    "options": ["に", "と", "で", "から"],
+    "answer": 0,
+    "full": "大学を卒業してからは、親に頼らずに自分の給料だけで生活している。",
+    "tr": {
+      "zh": "大学毕业以后，我不依靠父母，只靠自己的工资生活。",
+      "en": "Since graduating from university, I've lived on my own salary without relying on my parents."
+    },
+    "why": {
+      "zh": "线索：动词「頼る」（依靠）。\n规则：依靠的对象用「に」：「親に頼る」「人に頼らない」。\n辨析：「から」表示来源（「親からお金をもらう」），但「頼る」本身不用「から」；“依靠”的方向是朝向对方，所以是「に」。",
+      "en": "Clue: the verb 「頼る」 (to rely on).\nRule: the one relied on takes 「に」: 「親に頼る」, 「人に頼らない」.\nContrast: 「から」 marks a source (「親からお金をもらう」), but 「頼る」 itself never takes 「から」; reliance points toward the other person, hence 「に」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「と」表示一起做某事的对象，「親と頼る」不成立。", "en": "「と」 marks a partner in doing something; 「親と頼る」 isn't a phrase." },
+      { "zh": "「で」表示场所或手段，不能标出依靠的对象。", "en": "「で」 marks a place or means, not the one relied on." },
+      { "zh": "「頼る」不用「から」，「親から頼らず」不通。", "en": "「頼る」 doesn't take 「から」; 「親から頼らず」 doesn't work." }
+    ]
+  },
+  {
+    "id": "n2-js-003",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "この店の主人は素材（　）こだわっていて、野菜はすべて自分の畑で作っている。",
+    "options": ["に", "で", "と", "が"],
+    "answer": 0,
+    "full": "この店の主人は素材にこだわっていて、野菜はすべて自分の畑で作っている。",
+    "tr": {
+      "zh": "这家店的老板对食材很讲究，蔬菜全部是自己地里种的。",
+      "en": "The owner of this restaurant is particular about ingredients and grows all the vegetables in his own field."
+    },
+    "why": {
+      "zh": "线索：动词「こだわる」（讲究、执着于）。\n规则：讲究的对象用「に」：「素材にこだわる」「細部にこだわる」「勝ち負けにこだわる」。\n容易错：受中文“讲究食材”影响写成「素材をこだわる」，这是不规范的说法，考试按「に」。",
+      "en": "Clue: the verb 「こだわる」 (to be particular about).\nRule: what one is particular about takes 「に」: 「素材にこだわる」, 「細部にこだわる」, 「勝ち負けにこだわる」.\nTrap: by analogy with a direct object, some write 「素材をこだわる」; that is non-standard, and the test expects 「に」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「で」表示手段或场所，不能标出讲究的对象。", "en": "「で」 marks a means or place, not what one is particular about." },
+      { "zh": "「と」表示伙伴或引用，「素材とこだわる」不成立。", "en": "「と」 marks a partner or a quote; 「素材とこだわる」 isn't a phrase." },
+      { "zh": "主语已经是「主人は」，素材不是讲究的一方，不能用「が」。", "en": "The subject is already 「主人は」; the ingredients aren't the ones being particular, so 「が」 doesn't fit." }
+    ]
+  },
+  {
+    "id": "n2-js-004",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "ホテルの部屋は海（　）面していて、窓から朝日がよく見えた。",
+    "options": ["に", "を", "で", "と"],
+    "answer": 0,
+    "full": "ホテルの部屋は海に面していて、窓から朝日がよく見えた。",
+    "tr": {
+      "zh": "酒店房间面朝大海，从窗户能清楚地看到朝阳。",
+      "en": "The hotel room faced the sea, and we had a good view of the sunrise from the window."
+    },
+    "why": {
+      "zh": "线索：动词「面する」（面向、临）。\n规则：面向的对象用「に」：「海に面する」「通りに面した店」。\n辨析：中文“面朝大海”像是动宾结构，容易用「を」；但「面する」是自动词，朝向的对象只能用「に」。",
+      "en": "Clue: the verb 「面する」 (to face, front onto).\nRule: what something faces takes 「に」: 「海に面する」, 「通りに面した店」.\nContrast: English \"face the sea\" looks like verb + object, inviting 「を」, but 「面する」 is intransitive; what it faces takes only 「に」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「面する」是自动词，不带「を」，「海を面して」不成立。", "en": "「面する」 is intransitive and takes no 「を」; 「海を面して」 is wrong." },
+      { "zh": "「で」表示动作场所，房间不是“在海里”面向什么。", "en": "「で」 marks where an action happens; the room isn't facing something \"at the sea\"." },
+      { "zh": "「と」表示对等的伙伴，「海と面する」不说。", "en": "「と」 marks an equal partner; 「海と面する」 isn't said." }
+    ]
+  },
+  {
+    "id": "n2-js-005",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 3,
+    "stem": "彼は仕事はできるが、少し常識（　）欠けるところがある。",
+    "options": ["に", "を", "で", "と"],
+    "answer": 0,
+    "full": "彼は仕事はできるが、少し常識に欠けるところがある。",
+    "tr": {
+      "zh": "他工作能力强，但有点缺乏常识。",
+      "en": "He's good at his job, but he's a little lacking in common sense."
+    },
+    "why": {
+      "zh": "线索：动词是自动词「欠ける」（缺少）。\n规则：「（人・物）は〜に欠ける」＝在……方面有欠缺：「常識に欠ける」「集中力に欠ける」。\n辨析：他动词「欠く」才用「を」：「常識を欠く」。「欠ける」和「欠く」是一对，看动词形式决定助词。",
+      "en": "Clue: the verb is intransitive 「欠ける」 (to lack).\nRule: 「X は〜に欠ける」 = X is lacking in…: 「常識に欠ける」, 「集中力に欠ける」.\nContrast: only transitive 「欠く」 takes 「を」: 「常識を欠く」. 「欠ける」 and 「欠く」 are a pair; the verb form decides the particle."
+    },
+    "wrong": [
+      null,
+      { "zh": "「を」要配他动词「欠く」（「常識を欠く」）；「欠ける」是自动词，不带「を」。", "en": "「を」 goes with transitive 「欠く」 (「常識を欠く」); 「欠ける」 is intransitive and takes no 「を」." },
+      { "zh": "「で」表示手段或原因，「常識で欠ける」不成立。", "en": "「で」 marks a means or cause; 「常識で欠ける」 doesn't work." },
+      { "zh": "「と」表示伙伴或引用，和「欠ける」不搭配。", "en": "「と」 marks a partner or quote and doesn't combine with 「欠ける」." }
+    ]
+  },
+  {
+    "id": "n2-js-006",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "今年の夏は去年（　）比べて、雨の日がずっと多かった。",
+    "options": ["と", "を", "が", "で"],
+    "answer": 0,
+    "full": "今年の夏は去年と比べて、雨の日がずっと多かった。",
+    "tr": {
+      "zh": "今年夏天和去年相比，下雨的日子多了很多。",
+      "en": "Compared with last year, this summer had far more rainy days."
+    },
+    "why": {
+      "zh": "线索：「比べて」前面是比较的基准“去年”。\n规则：比较的基准用「と」（也可以用「に」）：「去年と比べて」「去年に比べて」。完整形式是「AをBと比べる」。\n辨析：「を」标的是被拿去比的东西A，这里A是“今年の夏”，已经用了「は」，基准“去年”只能用「と」。",
+      "en": "Clue: before 「比べて」 comes the standard of comparison, \"last year\".\nRule: the standard takes 「と」 (「に」 also works): 「去年と比べて」, 「去年に比べて」. The full form is 「AをBと比べる」.\nContrast: 「を」 marks A, the thing being compared; here A is 「今年の夏」 (already marked with 「は」), so \"last year\" takes 「と」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「を」标的是被比较的对象，这里是“今年夏天”，去年是基准，不用「を」。", "en": "「を」 marks the thing compared (this summer); last year is the standard, not an object." },
+      { "zh": "「去年が比べて」不成立，去年不是做比较的人。", "en": "「去年が比べて」 doesn't work: last year isn't the one doing the comparing." },
+      { "zh": "「で」表示范围或场所，不能表示比较的基准。", "en": "「で」 marks a scope or place, not the standard of comparison." }
+    ]
+  },
+  {
+    "id": "n2-js-007",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "実際の商品の色は、写真（　）異なる場合があります。",
+    "options": ["と", "に", "を", "が"],
+    "answer": 0,
+    "full": "実際の商品の色は、写真と異なる場合があります。",
+    "tr": {
+      "zh": "实际商品的颜色可能与照片不同。",
+      "en": "The actual color of the product may differ from the photo."
+    },
+    "why": {
+      "zh": "线索：动词「異なる」（不同，书面语）。\n规则：和谁不同用「と」：「写真と異なる」「事実と異なる」，强调时说「〜とは異なる」。\n辨析：和「違う」一样用「と」，不用「に」。中文“与……不同”的“与”正好对应「と」。",
+      "en": "Clue: the verb 「異なる」 (to differ, formal).\nRule: what something differs from takes 「と」: 「写真と異なる」, 「事実と異なる」; for emphasis 「〜とは異なる」.\nContrast: like 「違う」, it takes 「と」, not 「に」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「異なる」不用「に」表示比较对象，「写真に異なる」不说。", "en": "「異なる」 doesn't mark its comparison with 「に」; 「写真に異なる」 isn't said." },
+      { "zh": "「異なる」是自动词，不带「を」。", "en": "「異なる」 is intransitive and takes no 「を」." },
+      { "zh": "主题已是「色は」，「写真が異なる」会让照片变成不同的东西，句子不通。", "en": "The topic is 「色は」; 「写真が異なる」 would make the photo the thing that differs, which breaks the sentence." }
+    ]
+  },
+  {
+    "id": "n2-js-008",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "すぐに手術をしないと命（　）関わるので、ご家族の方はすぐ病院に来てください。",
+    "options": ["に", "と", "を", "で"],
+    "answer": 0,
+    "full": "すぐに手術をしないと命に関わるので、ご家族の方はすぐ病院に来てください。",
+    "tr": {
+      "zh": "不马上手术会危及生命，请家属立刻来医院。",
+      "en": "Without surgery right away his life will be at risk, so family members please come to the hospital immediately."
+    },
+    "why": {
+      "zh": "线索：「命」＋「関わる」，固定说法“关系到生命、危及生命”。\n规则：「〜に関わる」＝关系到、影响到某事（「命に関わる」「将来に関わる問題」）。\n辨析：「〜と関わる」是和人打交道（「いろいろな人と関わる」）；生命不是交往的对象，所以用「に」。",
+      "en": "Clue: 「命」 + 「関わる」, the set phrase \"to be life-threatening\".\nRule: 「〜に関わる」 = to affect, have a bearing on (「命に関わる」, 「将来に関わる問題」).\nContrast: 「〜と関わる」 means dealing with people (「いろいろな人と関わる」); a life isn't someone you deal with, so 「に」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「と関わる」用于和人交往，「命と関わる」不自然。", "en": "「と関わる」 is for dealing with people; 「命と関わる」 is unnatural." },
+      { "zh": "「関わる」是自动词，不带「を」。", "en": "「関わる」 is intransitive and takes no 「を」." },
+      { "zh": "「で」表示手段或场所，不能表示“关系到”的对象。", "en": "「で」 marks a means or place, not what is affected." }
+    ]
+  },
+  {
+    "id": "n2-js-009",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "この子はまだ3歳で、漢字どころか、ひらがな（　）読めない。",
+    "options": ["すら", "しか", "こそ", "ほど"],
+    "answer": 0,
+    "full": "この子はまだ3歳で、漢字どころか、ひらがなすら読めない。",
+    "tr": {
+      "zh": "这孩子才3岁，别说汉字了，连平假名都不会读。",
+      "en": "This child is only three; forget kanji, she can't even read hiragana."
+    },
+    "why": {
+      "zh": "线索：「漢字どころか」（别说汉字了），后面要举一个更基本的例子。\n规则：「名词＋すら〜ない」＝连……都不……，举出最起码的一项，意思同「さえ」，更书面。\n辨析：「しか〜ない」是“只……”，“只会读平假名”和「どころか」的递进方向矛盾。",
+      "en": "Clue: 「漢字どころか」 (let alone kanji) calls for a more basic example next.\nRule: 「noun + すら〜ない」 = not even…, naming the most basic case; same as 「さえ」 but more formal.\nContrast: 「しか〜ない」 means \"only\"; \"can only read hiragana\" clashes with the escalation set up by 「どころか」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「しか読めない」是“只会读”，和「どころか」要求的“连……都不”相反。", "en": "「しか読めない」 means \"can only read\", the opposite of the \"not even\" that 「どころか」 needs." },
+      { "zh": "「こそ」强调“正是”，不和否定的“连……都不”搭配。", "en": "「こそ」 stresses \"precisely this\" and doesn't give \"not even\"." },
+      { "zh": "「ほど」表示程度，「ひらがなほど読めない」不成句。", "en": "「ほど」 marks degree; 「ひらがなほど読めない」 makes no sense here." }
+    ]
+  },
+  {
+    "id": "n2-js-010",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 3,
+    "stem": "この店は路地の奥にあって、地元の人（　）知らないことが多い。",
+    "options": ["ですら", "にすら", "とすら", "からすら"],
+    "answer": 0,
+    "full": "この店は路地の奥にあって、地元の人ですら知らないことが多い。",
+    "tr": {
+      "zh": "这家店在小巷深处，常常连当地人都不知道。",
+      "en": "This shop is tucked away at the end of an alley, so often even locals don't know about it."
+    },
+    "why": {
+      "zh": "线索：“当地人”是「知らない」的主语（谁不知道）。\n规则：名词作主语时用「ですら」（＝「でさえ」）：「専門家ですら」「地元の人ですら」。其他格助词才保留在前面（「にすら」「とすら」）。\n辨析：「にすら」要求动词本来就带「に」，如「地元の人にすら知られていない」（被动）；「知らない」的主语不用「に」。",
+      "en": "Clue: \"locals\" is the subject of 「知らない」 (who doesn't know).\nRule: a subject takes 「ですら」 (= 「でさえ」): 「専門家ですら」, 「地元の人ですら」. Other case particles stay in front (「にすら」, 「とすら」).\nContrast: 「にすら」 needs a verb that takes 「に」, e.g. the passive 「地元の人にすら知られていない」; the subject of 「知らない」 doesn't take 「に」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「にすら」要配带「に」的动词，如被动「知られていない」；「知らない」的主语不用「に」。", "en": "「にすら」 needs a verb that takes 「に」, like passive 「知られていない」; the subject of 「知らない」 doesn't." },
+      { "zh": "「とすら」表示“连和……都”，「知らない」不需要伙伴。", "en": "「とすら」 means \"even with…\"; 「知らない」 has no partner." },
+      { "zh": "「からすら」表示“连从……都”，当地人不是来源。", "en": "「からすら」 means \"even from…\"; locals aren't a source here." }
+    ]
+  },
+  {
+    "id": "n2-js-011",
+    "rev": 1,
+    "type": "joshi",
+    "refs": ["lesson62#4"],
+    "difficulty": 1,
+    "stem": "引っ越しの準備で忙しくて、昨日はゆっくり食事をする時間（　）なかった。",
+    "options": ["さえ", "こそ", "ほど", "ばかり"],
+    "answer": 0,
+    "full": "引っ越しの準備で忙しくて、昨日はゆっくり食事をする時間さえなかった。",
+    "tr": {
+      "zh": "忙着准备搬家，昨天连好好吃顿饭的时间都没有。",
+      "en": "I was so busy getting ready to move that yesterday I didn't even have time to sit down for a meal."
+    },
+    "why": {
+      "zh": "线索：「忙しくて」＋否定「なかった」，要表达“连最起码的……都没有”。\n规则：「名词＋さえ〜ない」＝连……都没有，「が」「を」被「さえ」替换（「時間がない」→「時間さえない」）。\n辨析：「こそ」是“正是、才是”，用于强调肯定的重点，不能表示“连……都没有”。",
+      "en": "Clue: 「忙しくて」 + negative 「なかった」: \"didn't even have the most basic…\".\nRule: 「noun + さえ〜ない」 = not even…; 「さえ」 replaces 「が」 / 「を」 (「時間がない」 → 「時間さえない」).\nContrast: 「こそ」 means \"precisely\" and highlights a positive point; it can't mean \"not even\"."
+    },
+    "wrong": [
+      null,
+      { "zh": "「こそ」强调“正是”，和“忙得连……都没有”的语气不符。", "en": "「こそ」 stresses \"precisely this\", which doesn't fit \"so busy I didn't even have…\"." },
+      { "zh": "「ほど」表示程度，「時間ほどなかった」不成句。", "en": "「ほど」 marks degree; 「時間ほどなかった」 makes no sense." },
+      { "zh": "「ばかり」是“净是、光是”，和「なかった」连用不通。", "en": "「ばかり」 means \"nothing but\" and doesn't work with 「なかった」 here." }
+    ]
+  },
+  {
+    "id": "n2-js-012",
+    "rev": 1,
+    "type": "joshi",
+    "refs": ["lesson62#4"],
+    "difficulty": 3,
+    "stem": "私は会社を辞めることを、まだ親友（　）話していない。",
+    "options": ["にさえ", "でさえ", "からさえ", "をさえ"],
+    "answer": 0,
+    "full": "私は会社を辞めることを、まだ親友にさえ話していない。",
+    "tr": {
+      "zh": "我要辞职的事，连好朋友都还没告诉。",
+      "en": "I haven't even told my best friend yet that I'm quitting my job."
+    },
+    "why": {
+      "zh": "线索：「話す」的对象是“好朋友”（告诉谁），说话的人是「私は」。\n规则：「さえ」只替换「が」「を」，其他格助词保留在前面：告诉的对象「に」→「親友にさえ」。\n辨析：「でさえ」用于主语（「親友でさえ知らない」），但这句的主语已经是「私は」，所以用「にさえ」。",
+      "en": "Clue: the best friend is the one told (to whom); the speaker is 「私は」.\nRule: 「さえ」 replaces only 「が」 / 「を」; other case particles stay in front: the listener's 「に」 → 「親友にさえ」.\nContrast: 「でさえ」 is for a subject (「親友でさえ知らない」), but the subject here is already 「私は」, so 「にさえ」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「でさえ」会把好朋友变成主语，和「私は」冲突。", "en": "「でさえ」 would make the friend the subject, clashing with 「私は」." },
+      { "zh": "「からさえ」表示来源，“从好朋友那儿说”不通。", "en": "「からさえ」 marks a source; \"tell from my friend\" doesn't work." },
+      { "zh": "宾语已经是「辞めることを」，不能再有一个「を」宾语。", "en": "The object is already 「辞めることを」; there can't be a second 「を」 object." }
+    ]
+  },
+  {
+    "id": "n2-js-013",
+    "rev": 1,
+    "type": "joshi",
+    "refs": ["lesson62#4"],
+    "difficulty": 2,
+    "stem": "あの温厚な部長（　）、今回のミスには大きな声を出した。",
+    "options": ["でさえ", "とさえ", "からさえ", "をさえ"],
+    "answer": 0,
+    "full": "あの温厚な部長でさえ、今回のミスには大きな声を出した。",
+    "tr": {
+      "zh": "连那位温和的部长，这次的失误都让他大声发了火。",
+      "en": "Even our mild-mannered manager raised his voice over this mistake."
+    },
+    "why": {
+      "zh": "线索：“温和的部长”是「大きな声を出した」的主语，是“最不可能发火的人”。\n规则：举出极端的主语时用「でさえ」：「温厚な部長でさえ」＝连他都……，别人就更不用说了。\n辨析：「をさえ」表示“连……都（作宾语）”，但这句的宾语已是「声を」。",
+      "en": "Clue: the mild manager is the subject of 「大きな声を出した」, the least likely person to get angry.\nRule: an extreme subject takes 「でさえ」: 「温厚な部長でさえ」 = even he did, so others certainly would.\nContrast: 「をさえ」 would mark an object, but the object here is already 「声を」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「とさえ」是“连和……都”，部长不是一起做事的伙伴。", "en": "「とさえ」 means \"even with…\"; the manager isn't a partner here." },
+      { "zh": "「からさえ」表示来源，部长是发出声音的主语，不是来源。", "en": "「からさえ」 marks a source; the manager is the subject, not a source." },
+      { "zh": "宾语已是「声を」，部长不能再作「を」宾语。", "en": "The object is already 「声を」; the manager can't be another 「を」 object." }
+    ]
+  },
+  {
+    "id": "n2-js-014",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "天気（　）よければ、明日は山に登るつもりだ。",
+    "options": ["さえ", "すら", "こそ", "ほど"],
+    "answer": 0,
+    "full": "天気さえよければ、明日は山に登るつもりだ。",
+    "tr": {
+      "zh": "只要天气好，明天我打算去爬山。",
+      "en": "As long as the weather is good, I plan to climb the mountain tomorrow."
+    },
+    "why": {
+      "zh": "线索：后面是条件「よければ」。\n规则：「〜さえ〜ば」＝只要……就……，表示唯一需要的条件。\n辨析：「すら」只表示“连……都”，不和「ば」组成“只要”的条件句；「さえ」既有“连……都”也有“只要”两种用法。",
+      "en": "Clue: a condition follows: 「よければ」.\nRule: 「〜さえ〜ば」 = as long as…, the one condition needed.\nContrast: 「すら」 only means \"even\" and doesn't form the \"as long as\" conditional with 「ば」; 「さえ」 has both uses."
+    },
+    "wrong": [
+      null,
+      { "zh": "「すら」没有「〜ば」的“只要”用法，「天気すらよければ」不说。", "en": "「すら」 has no \"as long as\" use with 「ば」; 「天気すらよければ」 isn't said." },
+      { "zh": "「こそ」不和条件「ば」组合表示“只要”。", "en": "「こそ」 doesn't combine with 「ば」 to mean \"as long as\"." },
+      { "zh": "「ほど」表示程度，「天気ほどよければ」不成句。", "en": "「ほど」 marks degree; 「天気ほどよければ」 makes no sense." }
+    ]
+  },
+  {
+    "id": "n2-js-015",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "この薬は、毎日決まった時間に飲み（　）すれば、副作用の心配はほとんどない。",
+    "options": ["さえ", "すら", "こそ", "まで"],
+    "answer": 0,
+    "full": "この薬は、毎日決まった時間に飲みさえすれば、副作用の心配はほとんどない。",
+    "tr": {
+      "zh": "这种药只要每天按固定时间服用，几乎不用担心副作用。",
+      "en": "As long as you take this medicine at the same time every day, there's hardly any need to worry about side effects."
+    },
+    "why": {
+      "zh": "线索：动词ます形「飲み」＋空格＋「すれば」。\n规则：「动词ます形＋さえすれば」＝只要做了……就行（「飲みさえすれば」「謝りさえすれば」）。\n辨析：「すら」虽然也接ます形，但只用于否定的「〜すらしない」（连……都不做），不构成条件。",
+      "en": "Clue: masu-stem 「飲み」 + blank + 「すれば」.\nRule: 「masu-stem + さえすれば」 = as long as you do… (「飲みさえすれば」, 「謝りさえすれば」).\nContrast: 「すら」 also follows a masu-stem, but only in negative 「〜すらしない」 (doesn't even…), never as a condition."
+    },
+    "wrong": [
+      null,
+      { "zh": "「ます形＋すら」只用于「すらしない」这类否定，不构成“只要”。", "en": "「masu-stem + すら」 appears only in negatives like 「すらしない」, not as \"as long as\"." },
+      { "zh": "「ます形＋こそすれ」是“只会……不会……”的书面句型，「飲みこそすれば」不成立。", "en": "「masu-stem + こそすれ」 is a formal \"only…, never…\" pattern; 「飲みこそすれば」 doesn't exist." },
+      { "zh": "「まで」不接ます形构成条件，「飲みまですれば」不说。", "en": "「まで」 doesn't attach to a masu-stem as a condition; 「飲みまですれば」 isn't said." }
+    ]
+  },
+  {
+    "id": "n2-js-016",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "彼は親に借金（　）して高い車を買ったらしい。そこまでして欲しかったのだろうか。",
+    "options": ["まで", "だけ", "ほど", "こそ"],
+    "answer": 0,
+    "full": "彼は親に借金までして高い車を買ったらしい。そこまでして欲しかったのだろうか。",
+    "tr": {
+      "zh": "听说他甚至向父母借钱买了一辆很贵的车。真的想要到那种地步吗？",
+      "en": "Apparently he even borrowed money from his parents to buy an expensive car. Did he really want it that badly?"
+    },
+    "why": {
+      "zh": "线索：后一句「そこまでして」（做到那种地步），说明前面是不寻常的手段。\n规则：「名词＋までして」＝甚至不惜……（「借金までして」「徹夜までして」），常带批评或惊讶。\n辨析：「だけして」是“只做了……”，和“做到那种地步”的评价对不上。",
+      "en": "Clue: the next sentence says 「そこまでして」 (going that far), so the blank marks an extreme means.\nRule: 「noun + までして」 = going so far as to… (「借金までして」, 「徹夜までして」), often critical or surprised.\nContrast: 「だけして」 means \"only did…\", which doesn't match \"going that far\"."
+    },
+    "wrong": [
+      null,
+      { "zh": "「借金だけして」是“只借了钱”，和「そこまでして」矛盾。", "en": "「借金だけして」 means \"only borrowed\", contradicting 「そこまでして」." },
+      { "zh": "「ほど」表示程度，「借金ほどして」不成句。", "en": "「ほど」 marks degree; 「借金ほどして」 makes no sense." },
+      { "zh": "「こそ」是“正是”，「借金こそして」不能表示“甚至不惜”。", "en": "「こそ」 means \"precisely\"; 「借金こそして」 can't mean \"going so far as\"." }
+    ]
+  },
+  {
+    "id": "n2-js-017",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 3,
+    "stem": "彼女は家族に嘘をついて（　）、一人で海外旅行に行きたかったのだ。",
+    "options": ["まで", "こそ", "だけ", "ほど"],
+    "answer": 0,
+    "full": "彼女は家族に嘘をついてまで、一人で海外旅行に行きたかったのだ。",
+    "tr": {
+      "zh": "她不惜对家人撒谎，也想一个人去国外旅行。",
+      "en": "She wanted to travel abroad alone so badly that she even lied to her family."
+    },
+    "why": {
+      "zh": "线索：前面是不正当的手段「嘘をついて」，后面是目的「行きたかった」。\n规则：「动词て形＋まで」＝不惜做到……也要（「嘘をついてまで」「体を壊してまで」）。\n辨析：「てこそ」是“只有……才……”（「努力してこそ」），后面接的是真正的价值，不接想要达成的目的。",
+      "en": "Clue: an improper means 「嘘をついて」 comes first, a goal 「行きたかった」 after.\nRule: 「te-form + まで」 = going so far as to… (「嘘をついてまで」, 「体を壊してまで」).\nContrast: 「てこそ」 means \"only by… does…\" (「努力してこそ」) and leads to a real value, not to a wish like this."
+    },
+    "wrong": [
+      null,
+      { "zh": "「てこそ」是“只有……才（有价值）”，“只有撒谎才想去旅行”不通。", "en": "「てこそ」 means \"only by… is it worthwhile\"; \"only by lying did she want to travel\" makes no sense." },
+      { "zh": "「てだけ」不成立，「だけ」不这样接在て形后表示手段。", "en": "「てだけ」 doesn't work: 「だけ」 doesn't follow a te-form like this to mark a means." },
+      { "zh": "「ほど」不接在て形后，「ついてほど」不成句。", "en": "「ほど」 doesn't follow a te-form; 「ついてほど」 makes no sense." }
+    ]
+  },
+  {
+    "id": "n2-js-018",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "本日は会員（　）ご入場いただけます。",
+    "options": ["のみ", "しか", "こそ", "ほど"],
+    "answer": 0,
+    "full": "本日は会員のみご入場いただけます。",
+    "tr": {
+      "zh": "今天仅限会员入场。",
+      "en": "Today, admission is for members only."
+    },
+    "why": {
+      "zh": "线索：句末是肯定形「いただけます」，又是告示式的正式语体。\n规则：「名词＋のみ」＝只有……，是「だけ」的书面说法，后面接肯定。\n辨析：「しか」意思也是“只”，但必须接否定：「会員しかご入場いただけません」。",
+      "en": "Clue: the sentence ends in the affirmative 「いただけます」, in formal notice style.\nRule: 「noun + のみ」 = only…, the written form of 「だけ」, followed by an affirmative.\nContrast: 「しか」 also means \"only\" but needs a negative: 「会員しかご入場いただけません」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「しか」必须配否定，句末是肯定的「いただけます」。", "en": "「しか」 needs a negative, but the sentence ends in affirmative 「いただけます」." },
+      { "zh": "「こそ」是“正是”，告示里不用来表示“仅限”。", "en": "「こそ」 means \"precisely\" and doesn't express \"only\" in a notice." },
+      { "zh": "「ほど」表示程度，「会員ほど」不成句。", "en": "「ほど」 marks degree; 「会員ほど」 makes no sense here." }
+    ]
+  },
+  {
+    "id": "n2-js-019",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "準備はすべて終わった。あとは結果を待つ（　）だ。",
+    "options": ["のみ", "しか", "さえ", "こそ"],
+    "answer": 0,
+    "full": "準備はすべて終わった。あとは結果を待つのみだ。",
+    "tr": {
+      "zh": "准备都做完了，剩下的就只有等结果了。",
+      "en": "All the preparations are done. All that's left is to wait for the results."
+    },
+    "why": {
+      "zh": "线索：「あとは〜だ」（剩下的就是……），空格直接接「だ」。\n规则：「动词辞书形＋のみだ」＝只剩……了，书面语。\n辨析：「しか」后面必须接否定动词（「待つしかない」），不能直接接「だ」。",
+      "en": "Clue: 「あとは〜だ」 (all that's left is…), with the blank directly before 「だ」.\nRule: 「dictionary form + のみだ」 = all that remains is to…, formal.\nContrast: 「しか」 must be followed by a negative (「待つしかない」); it can't be followed by 「だ」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「しか」后面要接「ない」（「待つしかない」），「待つしかだ」不成立。", "en": "「しか」 needs 「ない」 after it (「待つしかない」); 「待つしかだ」 is ungrammatical." },
+      { "zh": "「さえ」不能直接接「だ」结句，「待つさえだ」不成立。", "en": "「さえ」 can't end a sentence with 「だ」; 「待つさえだ」 is ungrammatical." },
+      { "zh": "「こそ」不直接接在动词辞书形后再加「だ」，「待つこそだ」不说。", "en": "「こそ」 doesn't follow a dictionary form plus 「だ」; 「待つこそだ」 isn't said." }
+    ]
+  },
+  {
+    "id": "n2-js-020",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "ほかの人には言っていないが、彼女に（　）は本当のことを話した。",
+    "options": ["だけ", "しか", "まで", "さえ"],
+    "answer": 0,
+    "full": "ほかの人には言っていないが、彼女にだけは本当のことを話した。",
+    "tr": {
+      "zh": "我没跟别人说，只把真相告诉了她。",
+      "en": "I haven't told anyone else, but I told her, and only her, the truth."
+    },
+    "why": {
+      "zh": "线索：「ほかの人には言っていないが」，对比出“唯独她”；句末是肯定的「話した」。\n规则：「名词＋助词＋だけは」＝唯独……，后面接肯定。「に」留在「だけ」前面：「彼女にだけは」。\n辨析：「しか」也表示“只”，但要接否定（「彼女にしか話していない」），而且后面不加「は」。",
+      "en": "Clue: 「ほかの人には言っていないが」 sets up \"her alone\", and the verb 「話した」 is affirmative.\nRule: 「noun + particle + だけは」 = to… alone, followed by an affirmative; 「に」 stays before 「だけ」: 「彼女にだけは」.\nContrast: 「しか」 also means \"only\" but needs a negative (「彼女にしか話していない」) and takes no 「は」 after it."
+    },
+    "wrong": [
+      null,
+      { "zh": "「しか」要配否定，且不能后接「は」，句末是肯定的「話した」。", "en": "「しか」 needs a negative and can't take 「は」; the verb 「話した」 is affirmative." },
+      { "zh": "「までは」多接否定（「彼女にまでは話していない」），和前半句“唯独她”的对比不合。", "en": "「までは」 usually goes with a negative (「彼女にまでは話していない」) and doesn't give \"her alone\"." },
+      { "zh": "「さえ」后面不接「は」，“连她都告诉了”也和“没跟别人说”矛盾。", "en": "「さえ」 isn't followed by 「は」, and \"told even her\" contradicts \"haven't told anyone else\"." }
+    ]
+  },
+  {
+    "id": "n2-js-021",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "見る（　）ならお金はかかりませんので、どうぞお気軽にお入りください。",
+    "options": ["だけ", "しか", "さえ", "ほど"],
+    "answer": 0,
+    "full": "見るだけならお金はかかりませんので、どうぞお気軽にお入りください。",
+    "tr": {
+      "zh": "只是看看的话不收费，请随意进来。",
+      "en": "It's free if you just want to look, so please feel free to come in."
+    },
+    "why": {
+      "zh": "线索：空格后面是「なら」（如果是……的话）。\n规则：「动词辞书形＋だけなら」＝如果只是……的话；「だけ」可以直接接在动词后，再加「なら」。\n辨析：「しか」必须接否定动词，不能接「なら」。",
+      "en": "Clue: 「なら」 (if it's…) follows the blank.\nRule: 「dictionary form + だけなら」 = if it's only…; 「だけ」 follows a verb and can take 「なら」.\nContrast: 「しか」 must be followed by a negative verb, never by 「なら」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「しか」要接否定，「見るしかなら」不成立。", "en": "「しか」 needs a negative; 「見るしかなら」 is ungrammatical." },
+      { "zh": "「さえ」接动词要用「見さえすれば」的形式，「見るさえなら」不成立。", "en": "With a verb, 「さえ」 takes the form 「見さえすれば」; 「見るさえなら」 is ungrammatical." },
+      { "zh": "「ほど」表示程度，「見るほどなら」不成句。", "en": "「ほど」 marks degree; 「見るほどなら」 makes no sense." }
+    ]
+  },
+  {
+    "id": "n2-js-022",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "あんな人の言うこと（　）、気にしなくていいよ。",
+    "options": ["なんて", "こそ", "ほど", "のみ"],
+    "answer": 0,
+    "full": "あんな人の言うことなんて、気にしなくていいよ。",
+    "tr": {
+      "zh": "那种人说的话，不用放在心上。",
+      "en": "Don't worry about what someone like that says."
+    },
+    "why": {
+      "zh": "线索：「あんな人」带贬义，后面是「気にしなくていい」（不用在意）。\n规则：「名词＋なんて」＝……之类的（轻视），口语，把话题说得不值一提；也可说「なんか」。\n辨析：「こそ」是“正是、才是”，把对象抬高为重点，和“不用在意”的轻视方向相反。",
+      "en": "Clue: 「あんな人」 is dismissive, followed by 「気にしなくていい」 (no need to mind).\nRule: 「noun + なんて」 = stuff like… (belittling), casual; it treats the topic as not worth bothering about. 「なんか」 works too.\nContrast: 「こそ」 means \"precisely\" and raises the noun to the key point, the opposite of brushing it off."
+    },
+    "wrong": [
+      null,
+      { "zh": "「こそ」强调“正是这个”，和“不用在意”的轻视语气矛盾。", "en": "「こそ」 highlights \"this above all\", contradicting the dismissive \"don't worry about it\"." },
+      { "zh": "「ほど」表示程度，「言うことほど」后面缺少比较，不成句。", "en": "「ほど」 marks degree; 「言うことほど」 has nothing to compare and doesn't work." },
+      { "zh": "「のみ」是书面的“只”，既不合口语的「いいよ」，也没有轻视的意思。", "en": "「のみ」 is a formal \"only\"; it clashes with casual 「いいよ」 and carries no dismissal." }
+    ]
+  },
+  {
+    "id": "n2-js-023",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "あの真面目な彼が無断で会社を休む（　）、何かあったに違いない。",
+    "options": ["なんて", "こそ", "ほど", "さえ"],
+    "answer": 0,
+    "full": "あの真面目な彼が無断で会社を休むなんて、何かあったに違いない。",
+    "tr": {
+      "zh": "那么认真的他竟然无故不来上班，一定是出了什么事。",
+      "en": "For someone as conscientious as him to skip work without notice, something must have happened."
+    },
+    "why": {
+      "zh": "线索：「あの真面目な彼が」＋意外的行为「無断で休む」，后面是推测「何かあったに違いない」。\n规则：「动词普通形＋なんて」＝竟然……，表示惊讶、意外。\n辨析：「ほど」接动词时表示程度（「泣くほど痛い」），后面要有形容程度的内容，这里后半句是推测，接不上。",
+      "en": "Clue: 「あの真面目な彼が」 + an unexpected act 「無断で休む」, then the guess 「何かあったに違いない」.\nRule: 「plain form + なんて」 = to think that…!, expressing surprise.\nContrast: 「ほど」 after a verb marks degree (「泣くほど痛い」) and needs a degree word after it; here a guess follows, so it doesn't connect."
+    },
+    "wrong": [
+      null,
+      { "zh": "「こそ」不直接接动词普通形表示惊讶，「休むこそ」不成立。", "en": "「こそ」 doesn't follow a plain verb to express surprise; 「休むこそ」 doesn't work." },
+      { "zh": "「休むほど」表示程度，后面没有形容程度的谓语，句子接不上。", "en": "「休むほど」 marks degree, but no degree predicate follows." },
+      { "zh": "「さえ」不直接接动词辞书形，「休むさえ」不成立。", "en": "「さえ」 doesn't follow a dictionary form directly; 「休むさえ」 is ungrammatical." }
+    ]
+  },
+  {
+    "id": "n2-js-024",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "そんな大事な仕事、私（　）にはとても務まりません。",
+    "options": ["など", "こそ", "さえ", "まで"],
+    "answer": 0,
+    "full": "そんな大事な仕事、私などにはとても務まりません。",
+    "tr": {
+      "zh": "那么重要的工作，我这样的人实在胜任不了。",
+      "en": "Such an important job is far too much for someone like me."
+    },
+    "why": {
+      "zh": "线索：「私（　）には」＋「とても務まりません」，是在谦虚地推辞。\n规则：「名词＋など」可以表示谦虚或轻视，「私など」＝我这种人；后面可再接「に」「には」。\n辨析：「さえ」「まで」接格助词时要放在助词后面（「私にさえ」「私にまで」），不能放在「には」前面。",
+      "en": "Clue: 「私（　）には」 + 「とても務まりません」: a modest refusal.\nRule: 「noun + など」 can be modest or belittling; 「私など」 = someone like me, and 「に」 / 「には」 can follow.\nContrast: 「さえ」 and 「まで」 come after a case particle (「私にさえ」, 「私にまで」), not before 「には」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「こそ」不放在「には」前面，「私こそには」不成立，也没有谦虚的意思。", "en": "「こそ」 doesn't go before 「には」; 「私こそには」 is ungrammatical and isn't modest." },
+      { "zh": "「さえ」要放在「に」后面（「私にさえ」），「私さえには」词序错误。", "en": "「さえ」 goes after 「に」 (「私にさえ」); 「私さえには」 has the wrong order." },
+      { "zh": "「まで」应在「に」后面（「私にまで」），而且“连我都”不合谦虚推辞的语气。", "en": "「まで」 goes after 「に」 (「私にまで」), and \"even me\" doesn't fit a modest refusal." }
+    ]
+  },
+  {
+    "id": "n2-js-025",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "この件は課長に報告し、念のため部長（　）報告しておいた。",
+    "options": ["にも", "とも", "からも", "でも"],
+    "answer": 0,
+    "full": "この件は課長に報告し、念のため部長にも報告しておいた。",
+    "tr": {
+      "zh": "这件事我报告了科长，为了保险也向部长报告了。",
+      "en": "I reported this to the section chief and, just to be safe, to the department head as well."
+    },
+    "why": {
+      "zh": "线索：前面「課長に報告し」，后面是同一动词「報告する」，又加了一个对象。\n规则：「報告する」的对象用「に」，再加“也”就是「にも」；格助词留在「も」前面。\n辨析：「からも」表示“也从……”，那样部长就成了报告的人，和“我向部长报告”不符。",
+      "en": "Clue: 「課長に報告し」 comes first, then the same verb 「報告する」 with one more person.\nRule: the person reported to takes 「に」; add \"also\" and it becomes 「にも」 (the case particle stays before 「も」).\nContrast: 「からも」 would mean \"from the department head too\", making him the reporter rather than the one reported to."
+    },
+    "wrong": [
+      null,
+      { "zh": "「報告する」不用「と」表示对象，「部長とも報告」不成立。", "en": "「報告する」 doesn't mark its listener with 「と」; 「部長とも報告」 doesn't work." },
+      { "zh": "「からも」会让部长成为报告来源，和前面“我向科长报告”的结构不对应。", "en": "「からも」 makes the department head the source, breaking the parallel with 「課長に報告し」." },
+      { "zh": "「でも」是“即使是、连……也”，不能表示报告的对象。", "en": "「でも」 means \"even\"; it can't mark the person reported to." }
+    ]
+  },
+  {
+    "id": "n2-js-026",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "兄とはよくけんかするが、弟（　）時々けんかする。",
+    "options": ["とも", "にも", "からも", "でも"],
+    "answer": 0,
+    "full": "兄とはよくけんかするが、弟とも時々けんかする。",
+    "tr": {
+      "zh": "我经常和哥哥吵架，和弟弟也时不时吵。",
+      "en": "I often fight with my older brother, and sometimes with my younger brother too."
+    },
+    "why": {
+      "zh": "线索：前半句「兄とは」，后面是同一个动词「けんかする」。\n规则：「けんかする」的对象用「と」（双方互相做），加“也”就是「とも」。\n辨析：「にも」表示单方面朝向某人，「けんかする」是双方的动作，不用「に」。",
+      "en": "Clue: 「兄とは」 in the first half, and the same verb 「けんかする」 again.\nRule: 「けんかする」 takes 「と」 (a mutual action); with \"also\" that's 「とも」.\nContrast: 「にも」 points one way toward someone, but fighting is mutual, so it doesn't take 「に」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「けんかする」是双方的动作，不用「に」，「弟にもけんかする」不成立。", "en": "Fighting is mutual and doesn't take 「に」; 「弟にもけんかする」 is wrong." },
+      { "zh": "「からも」表示来源，「弟からもけんかする」不成句。", "en": "「からも」 marks a source; 「弟からもけんかする」 makes no sense." },
+      { "zh": "「でも」是“即使是”，不能表示吵架的对方。", "en": "「でも」 means \"even\" and can't mark the other party in a fight." }
+    ]
+  },
+  {
+    "id": "n2-js-027",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "新しい制度について、社長とはもちろん、現場で働く社員一人ひとり（　）話し合った。",
+    "options": ["とも", "にも", "からも", "でも"],
+    "answer": 0,
+    "full": "新しい制度について、社長とはもちろん、現場で働く社員一人ひとりとも話し合った。",
+    "tr": {
+      "zh": "关于新制度，和社长自不必说，和一线的每一位员工也都商量过。",
+      "en": "We discussed the new system not only with the president, of course, but also with each employee working on site."
+    },
+    "why": {
+      "zh": "线索：「社長とはもちろん」，后面是动词「話し合う」（互相商量）。\n规则：「話し合う」是双方互相做的动作，对方用「と」，再加“也”就是「とも」。\n辨析：「〜合う」类动词（話し合う・付き合う）都要「と」，不用「に」。",
+      "en": "Clue: 「社長とはもちろん」, and the verb 「話し合う」 (to discuss together).\nRule: 「話し合う」 is mutual, so the other party takes 「と」; with \"also\" it becomes 「とも」.\nContrast: 「〜合う」 verbs (話し合う, 付き合う) take 「と」, not 「に」."
+    },
+    "wrong": [
+      null,
+      { "zh": "「話し合う」是双方动作，不用「に」，和前面的「社長とは」也不对应。", "en": "「話し合う」 is mutual and doesn't take 「に」; it also breaks the parallel with 「社長とは」." },
+      { "zh": "「からも」表示来源，「社員からも話し合った」不成句。", "en": "「からも」 marks a source; 「社員からも話し合った」 makes no sense." },
+      { "zh": "「でも」是“即使是”，不能表示商量的对方。", "en": "「でも」 means \"even\" and can't mark the other party in a discussion." }
+    ]
+  },
+  {
+    "id": "n2-js-028",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "この大学には、国内だけでなく海外（　）多くの留学生が集まってくる。",
+    "options": ["からも", "にも", "とも", "でも"],
+    "answer": 0,
+    "full": "この大学には、国内だけでなく海外からも多くの留学生が集まってくる。",
+    "tr": {
+      "zh": "这所大学不仅有来自国内的学生，也有很多来自海外的留学生。",
+      "en": "Students gather at this university not only from within the country but from abroad as well."
+    },
+    "why": {
+      "zh": "线索：目的地已是「この大学には」，动词「集まってくる」表示从别处聚到这里。\n规则：出发点用「から」，加“也”就是「からも」。\n辨析：「海外でも」「海外にも」会把海外当成发生的场所或目的地，和“聚到这所大学”矛盾。",
+      "en": "Clue: the destination is already 「この大学には」, and 「集まってくる」 means coming together here from elsewhere.\nRule: the starting point takes 「から」; with \"also\" it becomes 「からも」.\nContrast: 「海外でも」 / 「海外にも」 would make abroad the place or destination, contradicting \"gather at this university\"."
+    },
+    "wrong": [
+      null,
+      { "zh": "「にも」把海外变成目的地，但目的地已是「この大学には」。", "en": "「にも」 makes abroad a destination, but the destination is already 「この大学には」." },
+      { "zh": "「とも」表示伙伴，「海外とも集まってくる」不成句。", "en": "「とも」 marks a partner; 「海外とも集まってくる」 makes no sense." },
+      { "zh": "「でも」把海外当成聚集的场所，和“来到这所大学”矛盾。", "en": "「でも」 makes abroad the place where gathering happens, contradicting \"come to this university\"." }
+    ]
+  },
+  {
+    "id": "n2-js-029",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "この本は、毎日忙しく働いている人（　）読んでほしい。",
+    "options": ["にこそ", "でこそ", "とこそ", "からこそ"],
+    "answer": 0,
+    "full": "この本は、毎日忙しく働いている人にこそ読んでほしい。",
+    "tr": {
+      "zh": "这本书，我最希望每天忙碌工作的人来读。",
+      "en": "This book is something I especially want people who work hard every day to read."
+    },
+    "why": {
+      "zh": "线索：「〜てほしい」（希望别人做），希望的对象要用「に」：「人に読んでほしい」。\n规则：在「に」后加「こそ」强调“正是这些人”：「にこそ」；格助词留在「こそ」前面。\n辨析：「からこそ」是“正因为……”，接在句子后面表示原因（「忙しいからこそ」），不接在名词后表示对象。",
+      "en": "Clue: 「〜てほしい」 (want someone to do); the person takes 「に」: 「人に読んでほしい」.\nRule: add 「こそ」 after 「に」 to stress \"these people above all\": 「にこそ」; the case particle stays before 「こそ」.\nContrast: 「からこそ」 means \"precisely because\" and follows a clause (「忙しいからこそ」); it doesn't mark the person after a noun."
+    },
+    "wrong": [
+      null,
+      { "zh": "「でこそ」不能表示「てほしい」的对象，「人でこそ」不成立。", "en": "「でこそ」 can't mark the person in 「てほしい」; 「人でこそ」 doesn't work." },
+      { "zh": "「とこそ」表示伙伴，“和这些人一起读”不合「てほしい」的结构。", "en": "「とこそ」 marks a partner; \"read with these people\" doesn't fit 「てほしい」." },
+      { "zh": "「からこそ」是“正因为”，接在句子后表示原因，不接在“人”后表示对象。", "en": "「からこそ」 means \"precisely because\" after a clause, not the person after 「人」." }
+    ]
+  },
+  {
+    "id": "n2-js-030",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "本当の友達とは、困っているとき（　）そばにいてくれる人のことだ。",
+    "options": ["にこそ", "でこそ", "とこそ", "をこそ"],
+    "answer": 0,
+    "full": "本当の友達とは、困っているときにこそそばにいてくれる人のことだ。",
+    "tr": {
+      "zh": "真正的朋友，正是在你遇到困难的时候陪在你身边的人。",
+      "en": "A true friend is someone who stays by your side precisely when you're in trouble."
+    },
+    "why": {
+      "zh": "线索：「とき」表示时间点，时间点用「に」：「困っているときに」。\n规则：在时间的「に」后加「こそ」强调“恰恰是那个时候”：「ときにこそ」（也可省略「に」说「ときこそ」）。\n辨析：「でこそ」不接时间名词；「で」表示场所或手段，“困难时”不是场所。",
+      "en": "Clue: 「とき」 is a point in time, which takes 「に」: 「困っているときに」.\nRule: add 「こそ」 after the time 「に」 to stress \"exactly then\": 「ときにこそ」 (「ときこそ」 without 「に」 also works).\nContrast: 「でこそ」 doesn't follow a time noun; 「で」 marks a place or means, and \"when in trouble\" is neither."
+    },
+    "wrong": [
+      null,
+      { "zh": "「で」不表示时间点，「ときでこそ」不成立。", "en": "「で」 doesn't mark a point in time; 「ときでこそ」 doesn't work." },
+      { "zh": "「とこそ」表示伙伴，“和困难时一起”不通。", "en": "「とこそ」 marks a partner; \"together with the time of trouble\" makes no sense." },
+      { "zh": "「そばにいる」是自动词短语，不带「を」宾语，「ときをこそ」不成立。", "en": "「そばにいる」 takes no 「を」 object; 「ときをこそ」 doesn't work." }
+    ]
+  }
+]

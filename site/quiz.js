@@ -200,7 +200,7 @@
   // Grammar questions belong to their lesson; a vocabulary question to the
   // lesson whose word table has the word (refs lessonNN#vocab); reading to none.
   function lessonOf(q) {
-    if (q.type === 'bunpou' || q.type === 'narabe') return q.refs && q.refs[0] ? q.refs[0].split('#')[0] : null;
+    if (q.type === 'bunpou' || q.type === 'narabe' || q.type === 'joshi') return q.refs && q.refs[0] ? q.refs[0].split('#')[0] : null;
     var v = (q.refs || []).filter(function (r) { return /#vocab$/.test(r); })[0];
     return v ? v.split('#')[0] : null;
   }

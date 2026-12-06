@@ -10,6 +10,7 @@ Field-level format: the header comment in `build-quiz.js`. Reference examples: `
 |---|---|---|---|---|
 | `lessonNN.json` | `bunpou` | 文の文法1 | one `（　）` | `answer` 0–3 |
 | | `narabe` | 文の文法2 | `[_] [_] [★] [_]` (★ in any slot) | `order`; the answer is what lands on ★ |
+| `joshi.json` | `joshi` | 助詞 (文の文法1's particle items; since 2026-12-04, N5–N2) | one `（　）` | `answer` 0–3; options 1–4 hiragana (は / が / には / への …); ids `n5-js-001`; `refs` optional (only a lesson point that teaches the use); `full`, `tr` as in `bunpou`. Few questions, every use covered: plan in `docs/joshi-plan.md` |
 | `moji-goi*.json` | `kanji` | 漢字読み | `<<漢字>>` underlined | readings (kana only) |
 | | `hyouki` | 表記 | `<<かな>>` underlined | spellings (kanji or katakana) |
 | | `gokeisei` | 語形成 (N2) | one `（　）` next to a word: `（　）社会`, `会議（　）` | prefixes / suffixes / compound parts |

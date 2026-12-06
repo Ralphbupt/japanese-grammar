@@ -849,5 +849,6 @@
   "わに": {"skip":true},
   "しおる": {"skip":true},
   "さい": {"skip":true},
-  "てんき": {"r":"てんき","zh":"（名）天气；好天气","en":"(n) weather; fine weather"}
+  "てんき": {"r":"てんき","zh":"（名）天气；好天气","en":"(n) weather; fine weather"},
+  "ごろ": {"r":"ごろ","zh":"（接尾）……左右（时间）；前后","en":"(suf) around, about (a point in time)"}
 }

@@ -745,5 +745,14 @@
   "南口": {"r":"みなみぐち","zh":"（名）南口；南出口","en":"(n) south exit; south entrance"},
   "六月": {"r":"ろくがつ","zh":"（名）六月","en":"(n) June"},
   "まがう": {"skip":true},
-  "つれる": {"r":"つれる","zh":"（他动）带领；带着（人、动物）；「つれて行く」带去","en":"(vt) to take (someone) along; to bring; 「つれて行く」 to take (someone) to"}
+  "つれる": {"r":"つれる","zh":"（他动）带领；带着（人、动物）；「つれて行く」带去","en":"(vt) to take (someone) along; to bring; 「つれて行く」 to take (someone) to"},
+  "シート": {"r":"しーと","zh":"（名）垫子；坐垫；野餐垫","en":"(n) sheet; picnic mat; seat"},
+  "グローブ": {"r":"ぐろーぶ","zh":"（名）（棒球）手套","en":"(n) (baseball) glove"},
+  "キャッチボール": {"r":"きゃっちぼーる","zh":"（名）传接球（练习）","en":"(n) playing catch"},
+  "マフラー": {"r":"まふらー","zh":"（名）围巾","en":"(n) scarf, muffler"},
+  "手ぶくろ": {"r":"てぶくろ","zh":"（名）手套","en":"(n) gloves"},
+  "へる": {"r":"へる","zh":"（自动）减少","en":"(v) to decrease, go down"},
+  "おじょうさん": {"r":"おじょうさん","zh":"（名）（别人的）女儿；小姐","en":"(n) (someone else's) daughter; young lady"},
+  "ひさし": {"skip":true},
+  "せく": {"skip":true}
 }

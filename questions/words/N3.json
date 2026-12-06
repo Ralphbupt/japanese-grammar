@@ -1235,5 +1235,18 @@
   "コンサートホール": {"r":"コンサートホール","zh":"（名）音乐厅","en":"(n) concert hall"},
   "乾かす": {"r":"かわかす","zh":"（他动）弄干；晾干；吹干","en":"(vt) to dry"},
   "そのうち": {"r":"そのうち","zh":"（副）过几天；改天；不久","en":"(adv) one of these days; sometime soon"},
-  "回れる": {"skip":true}
+  "回れる": {"skip":true},
+  "おつけ": {"skip":true},
+  "ついてる": {"skip":true},
+  "お代": {"r":"おだい","zh":"（名）费用；货款","en":"(n) price, charge (polite)"},
+  "受取": {"r":"うけとり","zh":"（名）领取；收据","en":"(n) receipt; collection"},
+  "ヘアサロン": {"r":"へあさろん","zh":"（名）美发店","en":"(n) hair salon"},
+  "後期": {"r":"こうき","zh":"（名）后期；下学期","en":"(n) latter period; second semester"},
+  "小麦": {"r":"こむぎ","zh":"（名）小麦","en":"(n) wheat"},
+  "足音": {"r":"あしおと","zh":"（名）脚步声","en":"(n) footsteps (sound)"},
+  "干せる": {"r":"ほせる","zh":"（可能）能晾晒","en":"(v) can dry (laundry etc.)"},
+  "考えごと": {"r":"かんがえごと","zh":"（名）心事；想事情","en":"(n) something on one's mind; thinking"},
+  "左側": {"r":"ひだりがわ","zh":"（名）左侧；左边","en":"(n) left side"},
+  "リモート": {"r":"りもーと","zh":"（名）远程","en":"(n) remote"},
+  "ワーク": {"r":"わーく","zh":"（名）工作；作业","en":"(n) work"}
 }

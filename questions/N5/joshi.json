@@ -1,0 +1,3745 @@
+[
+  {
+    "id": "n5-js-001",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#2"
+    ],
+    "difficulty": 1,
+    "stem": "A「あの 人は だれですか。」\nB「あの 人（　）山田さんの お父さんです。」",
+    "options": [
+      "が",
+      "を",
+      "は",
+      "に"
+    ],
+    "answer": 2,
+    "full": "A「あの 人は だれですか。」\nB「あの 人は山田さんの お父さんです。」",
+    "kj": "A「あの人は誰ですか。」\nB「あの人は山田さんのお父さんです。」",
+    "tr": {
+      "zh": "A：“那个人是谁？” B：“那个人是山田的父亲。”",
+      "en": "A: \"Who is that person?\" B: \"That person is Mr. Yamada's father.\""
+    },
+    "why": {
+      "zh": "线索：A 用「あの 人は」提问，B 接着说同一个人。\n规则：已经是话题的人或物，回答时继续用「は」，后面说明他是谁。\n容易错：「が」用来回答“哪一个”，这里问的是“他是谁”。",
+      "en": "Clue: A asks with 「あの 人は」 and B talks about the same person.\nRule: Something already set up as the topic keeps 「は」 in the answer, followed by who it is.\nTrap: 「が」 answers \"which one\"; here the question is \"who is he\"."
+    },
+    "wrong": [
+      {
+        "zh": "「あの人が〜です」是在回答“哪个人是山田的父亲”，和 A 的问题对不上。",
+        "en": "「あの人が〜です」 answers \"which one is Yamada's father\", not A's question."
+      },
+      {
+        "zh": "「を」标宾语，「です」句没有宾语。",
+        "en": "「を」 marks an object; a 「です」 sentence has none."
+      },
+      null,
+      {
+        "zh": "「に」表示地点或对象，「あの人に〜です」不成句。",
+        "en": "「に」 marks a place or target; 「あの人に〜です」 isn't a sentence."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-002",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#2"
+    ],
+    "difficulty": 1,
+    "stem": "ここ（　）としょかんです。大きい こえで 話さないで ください。",
+    "options": [
+      "を",
+      "は",
+      "に",
+      "と"
+    ],
+    "answer": 1,
+    "full": "ここはとしょかんです。大きい こえで 話さないで ください。",
+    "kj": "ここは図書館です。大きい声で話さないでください。",
+    "tr": {
+      "zh": "这里是图书馆。请不要大声说话。",
+      "en": "This is a library. Please don't talk loudly."
+    },
+    "why": {
+      "zh": "线索：句子说明“这里”是什么地方，再提出要求。\n规则：「AはBです」用「は」提出话题A，再说明它是B。",
+      "en": "Clue: The sentence says what kind of place \"here\" is, then makes a request.\nRule: 「AはBです」 sets up A as the topic with 「は」 and says it is B."
+    },
+    "wrong": [
+      {
+        "zh": "「を」标动作的宾语，「です」句没有宾语。",
+        "en": "「を」 marks the object of an action; a 「です」 sentence has none."
+      },
+      null,
+      {
+        "zh": "「ここに図書館です」不成句；「に」后面要接「あります」这类动词。",
+        "en": "「ここに図書館です」 isn't Japanese; 「に」 needs a verb like 「あります」."
+      },
+      {
+        "zh": "「と」表示“和”，「ここと図書館です」意思不通。",
+        "en": "「と」 means \"and/with\"; 「ここと図書館です」 makes no sense."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-003",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#2"
+    ],
+    "difficulty": 2,
+    "stem": "へいじつは いそがしいですが、日曜日（　）ひまです。",
+    "options": [
+      "は",
+      "が",
+      "を",
+      "で"
+    ],
+    "answer": 0,
+    "full": "へいじつは いそがしいですが、日曜日はひまです。",
+    "kj": "平日は忙しいですが、日曜日は暇です。",
+    "tr": {
+      "zh": "平时很忙，但星期天有空。",
+      "en": "I'm busy on weekdays, but free on Sundays."
+    },
+    "why": {
+      "zh": "线索：「へいじつは いそがしいですが」，前后两件事在对比。\n规则：对比的两项都用「は」：「AはX、BはY」。",
+      "en": "Clue: 「へいじつは いそがしいですが」 sets two things against each other.\nRule: Both items of a contrast take 「は」: 「AはX、BはY」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「日曜日がひまです」变成“有空的是星期天”，失去和前半句的对比。",
+        "en": "「日曜日がひまです」 means \"Sunday is the one that's free\", losing the contrast."
+      },
+      {
+        "zh": "「を」标宾语，「ひまです」不带宾语。",
+        "en": "「を」 marks an object; 「ひまです」 takes none."
+      },
+      {
+        "zh": "「日曜日でひまです」不成句；时间词后面不用「で」。",
+        "en": "「日曜日でひまです」 isn't Japanese; a day doesn't take 「で」 here."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-004",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#2"
+    ],
+    "difficulty": 2,
+    "stem": "A「お酒を 飲みますか。」\nB「ビール（　）飲みますが、ワインは 飲みません。」",
+    "options": [
+      "は",
+      "が",
+      "で",
+      "と"
+    ],
+    "answer": 0,
+    "full": "A「お酒を 飲みますか。」\nB「ビールは飲みますが、ワインは 飲みません。」",
+    "kj": "A「お酒を飲みますか。」\nB「ビールは飲みますが、ワインは飲みません。」",
+    "tr": {
+      "zh": "A：“你喝酒吗？” B：“啤酒喝，但葡萄酒不喝。”",
+      "en": "A: \"Do you drink?\" B: \"I drink beer, but not wine.\""
+    },
+    "why": {
+      "zh": "线索：后半句「ワインは 飲みません」，啤酒和葡萄酒在对比。\n规则：对比时宾语的「を」换成「は」：「ビールは飲みますが、ワインは飲みません」。",
+      "en": "Clue: The second half 「ワインは 飲みません」 contrasts beer with wine.\nRule: In a contrast the object's 「を」 becomes 「は」: 「ビールは飲みますが、ワインは飲みません」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ビールが飲みます」把啤酒当成喝的人，不成立。",
+        "en": "「ビールが飲みます」 would make the beer the drinker."
+      },
+      {
+        "zh": "「で」表示手段或场所，「ビールで飲みます」意思不通。",
+        "en": "「で」 marks means or place; 「ビールで飲みます」 makes no sense."
+      },
+      {
+        "zh": "「ビールと飲みます」是“和啤酒一起喝”，不对。",
+        "en": "「ビールと飲みます」 means \"drink together with beer\"."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-005",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#3"
+    ],
+    "difficulty": 1,
+    "stem": "（びょういんで）\nいしゃ「どこ（　）いたいですか。」\nわたし「あたまが いたいです。」",
+    "options": [
+      "は",
+      "を",
+      "で",
+      "が"
+    ],
+    "answer": 3,
+    "full": "（びょういんで）\nいしゃ「どこがいたいですか。」\nわたし「あたまが いたいです。」",
+    "kj": "（病院で）\n医者「どこが痛いですか。」\n私「頭が痛いです。」",
+    "tr": {
+      "zh": "（在医院）医生：“哪里疼？” 我：“头疼。”",
+      "en": "(At a hospital) Doctor: \"Where does it hurt?\" Me: \"My head hurts.\""
+    },
+    "why": {
+      "zh": "线索：「どこ」是疑问词，回答是「あたまが いたいです」。\n规则：疑问词做主语时只能用「が」，不能用「は」；回答也用「が」。",
+      "en": "Clue: 「どこ」 is a question word, and the answer is 「あたまが いたいです」.\nRule: A question word as subject always takes 「が」, never 「は」; the answer uses 「が」 too."
+    },
+    "wrong": [
+      {
+        "zh": "疑问词后面不能接「は」，「どこは」不成立。",
+        "en": "A question word can't take 「は」; 「どこは」 is wrong."
+      },
+      {
+        "zh": "「いたい」是形容词，没有宾语，不用「を」。",
+        "en": "「いたい」 is an adjective with no object, so no 「を」."
+      },
+      {
+        "zh": "「どこで」问的是动作的场所，「どこでいたい」不成句。",
+        "en": "「どこで」 asks where an action happens; 「どこでいたい」 isn't Japanese."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-006",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#3",
+      "lesson17#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「はこの 中に 何（　）ありますか。」\nB「本と ノートが あります。」",
+    "options": [
+      "が",
+      "は",
+      "を",
+      "で"
+    ],
+    "answer": 0,
+    "full": "A「はこの 中に 何がありますか。」\nB「本と ノートが あります。」",
+    "kj": "A「箱の中に何がありますか。」\nB「本とノートがあります。」",
+    "tr": {
+      "zh": "A：“箱子里有什么？” B：“有书和笔记本。”",
+      "en": "A: \"What's in the box?\" B: \"There are books and notebooks.\""
+    },
+    "why": {
+      "zh": "线索：「何」是疑问词，动词是「あります」。\n规则：「地点に＋东西が＋ある」；疑问词做主语也用「が」：「何が ありますか」。",
+      "en": "Clue: 「何」 is a question word and the verb is 「あります」.\nRule: 「place に + thing が + ある」; a question word as subject also takes 「が」: 「何が ありますか」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "疑问词后面不能接「は」，「何は ありますか」不成立。",
+        "en": "A question word can't take 「は」; 「何は ありますか」 is wrong."
+      },
+      {
+        "zh": "「ある」不带宾语，不用「を」。",
+        "en": "「ある」 takes no object, so no 「を」."
+      },
+      {
+        "zh": "「何で」是“用什么/为什么”，「何で ありますか」不成句。",
+        "en": "「何で」 means \"with what / why\"; 「何で ありますか」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-007",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#3",
+      "lesson01#4"
+    ],
+    "difficulty": 2,
+    "stem": "先生「だれが まどを あけましたか。」\nリン「わたし（　）あけました。すみません。」",
+    "options": [
+      "は",
+      "を",
+      "に",
+      "が"
+    ],
+    "answer": 3,
+    "full": "先生「だれが まどを あけましたか。」\nリン「わたしがあけました。すみません。」",
+    "kj": "先生「誰が窓を開けましたか。」\nリン「私が開けました。すみません。」",
+    "tr": {
+      "zh": "老师：“谁开的窗？” 林：“是我开的。对不起。”",
+      "en": "Teacher: \"Who opened the window?\" Lin: \"I did. Sorry.\""
+    },
+    "why": {
+      "zh": "线索：老师用「だれが」问是谁做的。\n规则：用「だれが」问，回答也用「が」：「わたしが あけました」，「が」前面就是答案。\n容易错：「わたしは あけました」听起来像“我（倒是）开了”，没回答“是谁”。",
+      "en": "Clue: The teacher asks 「だれが」 — who did it.\nRule: A 「だれが」 question is answered with 「が」: 「わたしが あけました」 — what comes before 「が」 is the answer.\nTrap: 「わたしは あけました」 sounds like \"as for me, I opened it\" and doesn't answer \"who\"."
+    },
+    "wrong": [
+      {
+        "zh": "回答「だれが」的问题时不用「は」；「は」带对比意味。",
+        "en": "An answer to 「だれが」 doesn't use 「は」, which adds a contrast."
+      },
+      {
+        "zh": "「わたしを あけました」变成“把我打开”。",
+        "en": "「わたしを あけました」 would mean \"opened me\"."
+      },
+      {
+        "zh": "「わたしに あけました」不成句，开窗的人用「が」。",
+        "en": "「わたしに あけました」 isn't Japanese; the opener takes 「が」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-008",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#3"
+    ],
+    "difficulty": 2,
+    "stem": "（ドアの 音が しました。）\n「あ、だれか（　）来ましたね。ちょっと 見て きます。」",
+    "options": [
+      "は",
+      "を",
+      "に",
+      "が"
+    ],
+    "answer": 3,
+    "full": "（ドアの 音が しました。）\n「あ、だれかが来ましたね。ちょっと 見て きます。」",
+    "kj": "（ドアの音がしました。）\n「あ、誰か来ましたね。ちょっと見てきます。」",
+    "tr": {
+      "zh": "（传来了门声。）“啊，有人来了。我去看一下。”",
+      "en": "(The door sounds.) \"Oh, someone's here. I'll go and see.\""
+    },
+    "why": {
+      "zh": "线索：听到门声，刚注意到“有人来了”，是新发现的事。\n规则：眼前刚发生、第一次提到的主语用「が」；「だれか」也用「が」，不用「は」。",
+      "en": "Clue: Hearing the door, the speaker has just noticed someone arriving — new information.\nRule: A subject that has just come up, something happening now, takes 「が」; 「だれか」 takes 「が」 too, not 「は」."
+    },
+    "wrong": [
+      {
+        "zh": "「だれか」这种不确定的人不能当话题，不用「は」。",
+        "en": "An unspecified 「だれか」 can't be a topic, so no 「は」."
+      },
+      {
+        "zh": "「来る」不带宾语，不用「を」。",
+        "en": "「来る」 takes no object, so no 「を」."
+      },
+      {
+        "zh": "「だれかに来ました」不成句，来的人用「が」。",
+        "en": "「だれかに来ました」 isn't Japanese; whoever comes takes 「が」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-009",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#4"
+    ],
+    "difficulty": 3,
+    "stem": "これは わたし（　）作った ケーキです。どうぞ 食べて ください。",
+    "options": [
+      "は",
+      "を",
+      "に",
+      "が"
+    ],
+    "answer": 3,
+    "full": "これは わたしが作った ケーキです。どうぞ 食べて ください。",
+    "kj": "これは私が作ったケーキです。どうぞ食べてください。",
+    "tr": {
+      "zh": "这是我做的蛋糕。请吃吧。",
+      "en": "This is a cake I made. Please have some."
+    },
+    "why": {
+      "zh": "线索：「わたし（　）作った」修饰后面的「ケーキ」。\n规则：修饰名词的小句里，主语用「が」（也可以用「の」），不用「は」：「わたしが作ったケーキ」。",
+      "en": "Clue: 「わたし（　）作った」 describes the following 「ケーキ」.\nRule: Inside a clause that describes a noun, the subject takes 「が」 (or 「の」), not 「は」: 「わたしが作ったケーキ」."
+    },
+    "wrong": [
+      {
+        "zh": "「は」不能用在修饰名词的小句里；整句的话题已经是「これは」。",
+        "en": "「は」 can't go inside a noun-describing clause; the topic is already 「これは」."
+      },
+      {
+        "zh": "「わたしを作った」变成“做了我”。",
+        "en": "「わたしを作った」 would mean \"made me\"."
+      },
+      {
+        "zh": "「わたしに作った」是“为我做的”，但做蛋糕的人没有了。",
+        "en": "「わたしに作った」 means \"made for me\", leaving no maker."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-010",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#4"
+    ],
+    "difficulty": 2,
+    "stem": "山田さんは 目（　）大きくて、かわいい 人です。",
+    "options": [
+      "を",
+      "に",
+      "で",
+      "が"
+    ],
+    "answer": 3,
+    "full": "山田さんは 目が大きくて、かわいい 人です。",
+    "kj": "山田さんは目が大きくて、かわいい人です。",
+    "tr": {
+      "zh": "山田眼睛很大，是个可爱的人。",
+      "en": "Ms. Yamada has big eyes and is cute."
+    },
+    "why": {
+      "zh": "线索：「山田さんは」是话题，「目」是她身上的一部分。\n规则：「AはBが＋形容词」：A 是话题，B 是 A 的一部分，B 用「が」（「象は鼻が長い」）。",
+      "en": "Clue: 「山田さんは」 is the topic, and 「目」 is part of her.\nRule: 「A は B が + adjective」: A is the topic and B, a part of A, takes 「が」 (「象は鼻が長い」)."
+    },
+    "wrong": [
+      {
+        "zh": "「大きい」是形容词，没有宾语，不用「を」。",
+        "en": "「大きい」 is an adjective with no object, so no 「を」."
+      },
+      {
+        "zh": "「目に大きい」不成句。",
+        "en": "「目に大きい」 isn't Japanese."
+      },
+      {
+        "zh": "「目で」是“用眼睛”，「目で大きい」意思不通。",
+        "en": "「目で」 means \"with the eyes\"; 「目で大きい」 makes no sense."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-011",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#3",
+      "lesson17#3"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは やさい（　）きらいですが、くだものは 大すきです。",
+    "options": [
+      "が",
+      "を",
+      "に",
+      "で"
+    ],
+    "answer": 0,
+    "full": "わたしは やさいがきらいですが、くだものは 大すきです。",
+    "kj": "私は野菜が嫌いですが、果物は大好きです。",
+    "tr": {
+      "zh": "我讨厌蔬菜，但非常喜欢水果。",
+      "en": "I hate vegetables, but I love fruit."
+    },
+    "why": {
+      "zh": "线索：「きらいです」是形容词，表示喜好。\n规则：「好き」「きらい」的对象用「が」：「やさいが きらい」。\n容易错：中文“讨厌蔬菜”像动宾结构，但日语不用「を」。",
+      "en": "Clue: 「きらいです」 is an adjective of liking/disliking.\nRule: The object of 「好き」「きらい」 takes 「が」: 「やさいが きらい」.\nTrap: \"hate vegetables\" feels like verb + object, but Japanese doesn't use 「を」 here."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「きらい」是形容词，不用「を」。",
+        "en": "「きらい」 is an adjective, so no 「を」."
+      },
+      {
+        "zh": "「やさいに きらい」不成句。",
+        "en": "「やさいに きらい」 isn't Japanese."
+      },
+      {
+        "zh": "「で」表示手段或场所，不能表示喜恶的对象。",
+        "en": "「で」 marks means or place, not what you dislike."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-012",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#3"
+    ],
+    "difficulty": 1,
+    "stem": "兄は りょうり（　）上手で、毎日 ばんごはんを 作って くれます。",
+    "options": [
+      "が",
+      "を",
+      "で",
+      "に"
+    ],
+    "answer": 0,
+    "full": "兄は りょうりが上手で、毎日 ばんごはんを 作って くれます。",
+    "kj": "兄は料理が上手で、毎日晩ご飯を作ってくれます。",
+    "tr": {
+      "zh": "哥哥很会做饭，每天给我做晚饭。",
+      "en": "My brother is a good cook and makes dinner every day."
+    },
+    "why": {
+      "zh": "线索：「上手で」表示擅长。\n规则：「上手」「下手」的对象用「が」：「りょうりが 上手」。",
+      "en": "Clue: 「上手で」 means good at something.\nRule: What you're good or bad at takes 「が」 with 「上手」「下手」: 「りょうりが 上手」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「上手」是な形容词，不用「を」。",
+        "en": "「上手」 is a な-adjective, so no 「を」."
+      },
+      {
+        "zh": "「りょうりで上手」不成句。",
+        "en": "「りょうりで上手」 isn't Japanese."
+      },
+      {
+        "zh": "「りょうりに上手」不成句。",
+        "en": "「りょうりに上手」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-013",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#3"
+    ],
+    "difficulty": 2,
+    "stem": "わたしは 歌（　）へたなので、カラオケには あまり 行きません。",
+    "options": [
+      "を",
+      "が",
+      "で",
+      "に"
+    ],
+    "answer": 1,
+    "full": "わたしは 歌がへたなので、カラオケには あまり 行きません。",
+    "kj": "私は歌が下手なので、カラオケにはあまり行きません。",
+    "tr": {
+      "zh": "我唱歌不好，所以不太去卡拉OK。",
+      "en": "I'm bad at singing, so I rarely go to karaoke."
+    },
+    "why": {
+      "zh": "线索：「へたな」（不擅长）是な形容词。\n规则：「AはBが へただ」：不擅长的事用「が」。",
+      "en": "Clue: 「へたな」 (bad at) is a な-adjective.\nRule: 「A は B が へただ」: what you're bad at takes 「が」."
+    },
+    "wrong": [
+      {
+        "zh": "「へた」是形容词，不用「を」。",
+        "en": "「へた」 is an adjective, so no 「を」."
+      },
+      null,
+      {
+        "zh": "「歌で へた」不成句。",
+        "en": "「歌で へた」 isn't Japanese."
+      },
+      {
+        "zh": "「歌に へた」不成句。",
+        "en": "「歌に へた」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-014",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#3"
+    ],
+    "difficulty": 2,
+    "stem": "わたしは 本を 読むの（　）すきです。休みの 日は いつも 本を 読んで います。",
+    "options": [
+      "に",
+      "が",
+      "で",
+      "と"
+    ],
+    "answer": 1,
+    "full": "わたしは 本を 読むのがすきです。休みの 日は いつも 本を 読んで います。",
+    "kj": "私は本を読むのが好きです。休みの日はいつも本を読んでいます。",
+    "tr": {
+      "zh": "我喜欢看书。休息日总是在看书。",
+      "en": "I like reading. On my days off I'm always reading."
+    },
+    "why": {
+      "zh": "线索：「読むの」把动作变成名词，后面是「すきです」。\n规则：「动词辞书形＋の＋が＋好き」：喜欢做某事（「読むのが好き」「泳ぐのが好き」）。",
+      "en": "Clue: 「読むの」 turns the action into a noun, followed by 「すきです」.\nRule: 「dictionary form + の + が + 好き」 = like doing something (「読むのが好き」, 「泳ぐのが好き」)."
+    },
+    "wrong": [
+      {
+        "zh": "「読むのに すき」不成句；「のに」是“明明”的意思。",
+        "en": "「読むのに すき」 isn't Japanese; 「のに」 means \"even though\"."
+      },
+      null,
+      {
+        "zh": "「読むので すき」变成“因为读所以喜欢”，意思不通。",
+        "en": "「読むので すき」 would mean \"because I read, I like\" — nonsense."
+      },
+      {
+        "zh": "「と」表示“和”或引用，不能接「すき」的对象。",
+        "en": "「と」 means \"and\" or quotes; it can't mark what you like."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-015",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson12#6"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは 車（　）ほしいです。でも、お金が ありません。",
+    "options": [
+      "に",
+      "で",
+      "と",
+      "が"
+    ],
+    "answer": 3,
+    "full": "わたしは 車がほしいです。でも、お金が ありません。",
+    "kj": "私は車が欲しいです。でも、お金がありません。",
+    "tr": {
+      "zh": "我想要车。可是没有钱。",
+      "en": "I want a car. But I have no money."
+    },
+    "why": {
+      "zh": "线索：「ほしいです」（想要）是形容词。\n规则：想要的东西用「が」：「名词＋が＋ほしい」。",
+      "en": "Clue: 「ほしいです」 (want) is an adjective.\nRule: The thing you want takes 「が」: 「noun + が + ほしい」."
+    },
+    "wrong": [
+      {
+        "zh": "「車に ほしい」不成句。",
+        "en": "「車に ほしい」 isn't Japanese."
+      },
+      {
+        "zh": "「車で」是“开车/坐车”，「車で ほしい」意思不通。",
+        "en": "「車で」 means \"by car\"; 「車で ほしい」 makes no sense."
+      },
+      {
+        "zh": "「車と ほしい」不成句。",
+        "en": "「車と ほしい」 isn't Japanese."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-016",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson01#3"
+    ],
+    "difficulty": 2,
+    "stem": "リンさんは ピアノ（　）できます。子どもの ときから ならって いるそうです。",
+    "options": [
+      "を",
+      "が",
+      "に",
+      "で"
+    ],
+    "answer": 1,
+    "full": "リンさんは ピアノができます。子どもの ときから ならって いるそうです。",
+    "kj": "リンさんはピアノができます。子どもの時から習っているそうです。",
+    "tr": {
+      "zh": "林会弹钢琴。听说从小就在学。",
+      "en": "Lin can play the piano. I hear she's been learning since childhood."
+    },
+    "why": {
+      "zh": "线索：动词是「できます」（会、能）。\n规则：「できる」的对象用「が」：「ピアノが できる」「日本語が できる」。\n容易错：「を」要配「〜ことが できる」：「ピアノを ひく ことが できる」。",
+      "en": "Clue: The verb is 「できます」 (can).\nRule: What you can do takes 「が」 with 「できる」: 「ピアノが できる」, 「日本語が できる」.\nTrap: 「を」 needs 「〜ことが できる」: 「ピアノを ひく ことが できる」."
+    },
+    "wrong": [
+      {
+        "zh": "「できる」前面直接接名词时不用「を」。",
+        "en": "A noun directly before 「できる」 doesn't take 「を」."
+      },
+      null,
+      {
+        "zh": "「ピアノに できます」不成句。",
+        "en": "「ピアノに できます」 isn't Japanese."
+      },
+      {
+        "zh": "「ピアノで できます」是“用钢琴能做”，缺了做什么。",
+        "en": "「ピアノで できます」 would mean \"can do with a piano\" — do what?"
+      }
+    ]
+  },
+  {
+    "id": "n5-js-017",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#1",
+      "lesson02#2"
+    ],
+    "difficulty": 1,
+    "stem": "つくえの 上（　）しゃしんが 二まい あります。",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "へ"
+    ],
+    "answer": 1,
+    "full": "つくえの 上にしゃしんが 二まい あります。",
+    "kj": "机の上に写真が二枚あります。",
+    "tr": {
+      "zh": "桌子上有两张照片。",
+      "en": "There are two photos on the desk."
+    },
+    "why": {
+      "zh": "线索：动词是「あります」，说东西在哪里。\n规则：存在的地点用「に」：「地点に＋东西が＋ある」。",
+      "en": "Clue: The verb is 「あります」 — where something is.\nRule: The place of existence takes 「に」: 「place に + thing が + ある」."
+    },
+    "wrong": [
+      {
+        "zh": "「で」表示动作的场所；「ある」表示东西在那里，用「に」。",
+        "en": "「で」 marks where an action happens; 「ある」 (being there) takes 「に」."
+      },
+      null,
+      {
+        "zh": "「を」标宾语，「ある」没有宾语。",
+        "en": "「を」 marks an object; 「ある」 has none."
+      },
+      {
+        "zh": "「へ」表示移动的方向，照片没有移动。",
+        "en": "「へ」 marks direction of movement; the photos aren't moving."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-018",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#1",
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "にわ（　）犬が 二ひき います。白いのと 黒いのです。",
+    "options": [
+      "で",
+      "を",
+      "に",
+      "へ"
+    ],
+    "answer": 2,
+    "full": "にわに犬が 二ひき います。白いのと 黒いのです。",
+    "kj": "庭に犬が二匹います。白いのと黒いのです。",
+    "tr": {
+      "zh": "院子里有两只狗。一只白的一只黑的。",
+      "en": "There are two dogs in the garden — a white one and a black one."
+    },
+    "why": {
+      "zh": "线索：动词是「います」，说狗在哪里。\n规则：「いる」「ある」的地点用「に」；「で」用于在那里做动作。",
+      "en": "Clue: The verb is 「います」 — where the dogs are.\nRule: The place with 「いる」「ある」 takes 「に」; 「で」 is for doing something there."
+    },
+    "wrong": [
+      {
+        "zh": "「にわで」后面要接动作（「あそぶ」等），「いる」用「に」。",
+        "en": "「にわで」 needs an action (like 「あそぶ」); 「いる」 takes 「に」."
+      },
+      {
+        "zh": "「を」标宾语，「いる」没有宾语。",
+        "en": "「を」 marks an object; 「いる」 has none."
+      },
+      null,
+      {
+        "zh": "「へ」表示方向，「いる」不是移动动词。",
+        "en": "「へ」 marks direction; 「いる」 isn't a verb of movement."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-019",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#1"
+    ],
+    "difficulty": 2,
+    "stem": "A「れいぞうこの 中に ぎゅうにゅう（　）ありますか。」\nB「ええ、ありますよ。」",
+    "options": [
+      "が",
+      "を",
+      "で",
+      "へ"
+    ],
+    "answer": 0,
+    "full": "A「れいぞうこの 中に ぎゅうにゅうがありますか。」\nB「ええ、ありますよ。」",
+    "kj": "A「冷蔵庫の中に牛乳がありますか。」\nB「ええ、ありますよ。」",
+    "tr": {
+      "zh": "A：“冰箱里有牛奶吗？” B：“嗯，有啊。”",
+      "en": "A: \"Is there milk in the fridge?\" B: \"Yes, there is.\""
+    },
+    "why": {
+      "zh": "线索：「中に」已经给出地点，动词是「あります」。\n规则：存在句里存在的东西用「が」：「地点に＋东西が＋ある」。",
+      "en": "Clue: 「中に」 gives the place and the verb is 「あります」.\nRule: In an existence sentence the thing that exists takes 「が」: 「place に + thing が + ある」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ある」没有宾语，不用「を」。",
+        "en": "「ある」 has no object, so no 「を」."
+      },
+      {
+        "zh": "「ぎゅうにゅうで」是“用牛奶”，和「ありますか」接不上。",
+        "en": "「ぎゅうにゅうで」 means \"with milk\" and doesn't fit 「ありますか」."
+      },
+      {
+        "zh": "「へ」表示方向，牛奶不是去的地方。",
+        "en": "「へ」 marks direction; milk isn't a destination."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-020",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#1"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは 毎ばん ねる 前に 音楽（　）聞きます。",
+    "options": [
+      "が",
+      "に",
+      "を",
+      "で"
+    ],
+    "answer": 2,
+    "full": "わたしは 毎ばん ねる 前に 音楽を聞きます。",
+    "kj": "私は毎晩寝る前に音楽を聞きます。",
+    "tr": {
+      "zh": "我每天晚上睡觉前听音乐。",
+      "en": "I listen to music every night before bed."
+    },
+    "why": {
+      "zh": "线索：动词「聞きます」（听），音乐是听的东西。\n规则：动作的对象（宾语）用「を」：「音楽を 聞く」。",
+      "en": "Clue: The verb is 「聞きます」 (listen); the music is what you listen to.\nRule: The object of an action takes 「を」: 「音楽を 聞く」."
+    },
+    "wrong": [
+      {
+        "zh": "「音楽が 聞きます」把音乐当成听的人。",
+        "en": "「音楽が 聞きます」 makes the music the listener."
+      },
+      {
+        "zh": "「音楽に 聞きます」是“向音乐打听”，不对。",
+        "en": "「音楽に 聞きます」 would mean \"ask the music\"."
+      },
+      null,
+      {
+        "zh": "「音楽で」是“用音乐”，后面缺宾语。",
+        "en": "「音楽で」 means \"by means of music\"; the object is missing."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-021",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#1"
+    ],
+    "difficulty": 1,
+    "stem": "きのう デパートで 新しい くつ（　）買いました。",
+    "options": [
+      "で",
+      "が",
+      "に",
+      "を"
+    ],
+    "answer": 3,
+    "full": "きのう デパートで 新しい くつを買いました。",
+    "kj": "昨日デパートで新しい靴を買いました。",
+    "tr": {
+      "zh": "昨天在百货商店买了新鞋。",
+      "en": "Yesterday I bought new shoes at the department store."
+    },
+    "why": {
+      "zh": "线索：「デパートで」已经说了地点，「買いました」还缺买的东西。\n规则：买的东西是宾语，用「を」。",
+      "en": "Clue: 「デパートで」 already gives the place; 「買いました」 still needs what was bought.\nRule: What you buy is the object and takes 「を」."
+    },
+    "wrong": [
+      {
+        "zh": "「くつで 買いました」是“用鞋买”，不对；「で」已用在地点上。",
+        "en": "「くつで 買いました」 means \"bought with shoes\"; 「で」 is already on the place."
+      },
+      {
+        "zh": "「くつが 買いました」把鞋当成买东西的人。",
+        "en": "「くつが 買いました」 makes the shoes the buyer."
+      },
+      {
+        "zh": "「くつに 買いました」不成句。",
+        "en": "「くつに 買いました」 isn't Japanese."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-022",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#1"
+    ],
+    "difficulty": 2,
+    "stem": "この 道（　）まっすぐ 行くと、左に 駅が あります。",
+    "options": [
+      "を",
+      "で",
+      "に",
+      "へ"
+    ],
+    "answer": 0,
+    "full": "この 道をまっすぐ 行くと、左に 駅が あります。",
+    "kj": "この道をまっすぐ行くと、左に駅があります。",
+    "tr": {
+      "zh": "沿着这条路一直走，左边就是车站。",
+      "en": "Go straight along this road and the station is on your left."
+    },
+    "why": {
+      "zh": "线索：「まっすぐ 行く」，路是一路走过去的地方。\n规则：移动时经过的路线用「を」：「道を 行く」「道を 歩く」。",
+      "en": "Clue: 「まっすぐ 行く」 — the road is what you travel along.\nRule: The route you move along takes 「を」: 「道を 行く」, 「道を 歩く」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「この道で まっすぐ行く」不自然；经过的路线用「を」。",
+        "en": "「この道で まっすぐ行く」 is unnatural; a route takes 「を」."
+      },
+      {
+        "zh": "「に」表示到达点，路不是目的地。",
+        "en": "「に」 marks an arrival point; the road isn't the destination."
+      },
+      {
+        "zh": "「へ」表示方向，路是经过的地方，不是方向。",
+        "en": "「へ」 marks direction; the road is passed along, not headed toward."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-023",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#1"
+    ],
+    "difficulty": 2,
+    "stem": "わたしは 毎日 この はし（　）とおって 学校へ 行きます。",
+    "options": [
+      "で",
+      "を",
+      "に",
+      "が"
+    ],
+    "answer": 1,
+    "full": "わたしは 毎日 この はしをとおって 学校へ 行きます。",
+    "kj": "私は毎日この橋を通って学校へ行きます。",
+    "tr": {
+      "zh": "我每天经过这座桥去学校。",
+      "en": "Every day I cross this bridge on my way to school."
+    },
+    "why": {
+      "zh": "线索：「とおって」（通过），目的地是后面的「学校へ」。\n规则：「通る」经过的地方用「を」：「はしを 通る」。",
+      "en": "Clue: 「とおって」 (pass through), with the destination 「学校へ」 after it.\nRule: The place you pass with 「通る」 takes 「を」: 「はしを 通る」."
+    },
+    "wrong": [
+      {
+        "zh": "「で」表示做事的场所，经过的地方用「を」。",
+        "en": "「で」 marks where you do something; a place passed through takes 「を」."
+      },
+      null,
+      {
+        "zh": "「はしに 通る」不成句；目的地是「学校へ」。",
+        "en": "「はしに 通る」 isn't Japanese; the destination is 「学校へ」."
+      },
+      {
+        "zh": "「はしが 通る」变成“桥通过”。",
+        "en": "「はしが 通る」 would make the bridge pass by."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-024",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#1"
+    ],
+    "difficulty": 2,
+    "stem": "車が 多いですから、どうろ（　）わたる ときは 気を つけて ください。",
+    "options": [
+      "で",
+      "を",
+      "に",
+      "が"
+    ],
+    "answer": 1,
+    "full": "車が 多いですから、どうろをわたる ときは 気を つけて ください。",
+    "kj": "車が多いですから、道路を渡る時は気を付けてください。",
+    "tr": {
+      "zh": "车很多，过马路的时候请小心。",
+      "en": "There's a lot of traffic, so be careful when you cross the road."
+    },
+    "why": {
+      "zh": "线索：「わたる」（穿过），马路是横穿过去的地方。\n规则：「わたる」「歩く」这类动词，经过的地方用「を」：「どうろを わたる」。",
+      "en": "Clue: 「わたる」 (cross); the road is what you cross.\nRule: With verbs like 「わたる」「歩く」 the place crossed takes 「を」: 「どうろを わたる」."
+    },
+    "wrong": [
+      {
+        "zh": "「どうろで わたる」不成句；穿过的地方用「を」。",
+        "en": "「どうろで わたる」 isn't Japanese; what you cross takes 「を」."
+      },
+      null,
+      {
+        "zh": "「に」表示到达点，过马路不是到马路上去。",
+        "en": "「に」 marks arrival; crossing a road isn't arriving at it."
+      },
+      {
+        "zh": "「どうろが わたる」变成“马路过去”。",
+        "en": "「どうろが わたる」 would make the road do the crossing."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-025",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#1"
+    ],
+    "difficulty": 2,
+    "stem": "つぎの 駅で 電車（　）おりて、バスに のりかえます。",
+    "options": [
+      "に",
+      "が",
+      "へ",
+      "を"
+    ],
+    "answer": 3,
+    "full": "つぎの 駅で 電車をおりて、バスに のりかえます。",
+    "kj": "次の駅で電車を降りて、バスに乗り換えます。",
+    "tr": {
+      "zh": "在下一站下电车，换乘公交车。",
+      "en": "I'll get off the train at the next station and change to a bus."
+    },
+    "why": {
+      "zh": "线索：「おりて」（下车），后面「バスに のりかえます」。\n规则：离开的交通工具或地方用「を」：「電車を おりる」；上车才用「に」：「バスに のる」。",
+      "en": "Clue: 「おりて」 (get off), then 「バスに のりかえます」.\nRule: The vehicle or place you leave takes 「を」: 「電車を おりる」; getting on uses 「に」: 「バスに のる」."
+    },
+    "wrong": [
+      {
+        "zh": "「に」配「のる」（上车），下车用「を」。",
+        "en": "「に」 goes with 「のる」 (get on); getting off takes 「を」."
+      },
+      {
+        "zh": "「電車が おりて」变成“电车下来”。",
+        "en": "「電車が おりて」 would make the train get off."
+      },
+      {
+        "zh": "「へ」表示去的方向，下车是离开电车。",
+        "en": "「へ」 marks direction; getting off means leaving the train."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-026",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#1"
+    ],
+    "difficulty": 2,
+    "stem": "ホテルの 前で タクシー（　）おりて、中に 入りました。",
+    "options": [
+      "に",
+      "で",
+      "が",
+      "を"
+    ],
+    "answer": 3,
+    "full": "ホテルの 前で タクシーをおりて、中に 入りました。",
+    "kj": "ホテルの前でタクシーを降りて、中に入りました。",
+    "tr": {
+      "zh": "在酒店门口下了出租车，走了进去。",
+      "en": "I got out of the taxi in front of the hotel and went in."
+    },
+    "why": {
+      "zh": "线索：「おりて」（下车），地点已经由「ホテルの 前で」给出。\n规则：「おりる」离开的车用「を」：「タクシーを おりる」。",
+      "en": "Clue: 「おりて」 (get out); the place is already given by 「ホテルの 前で」.\nRule: The vehicle you leave with 「おりる」 takes 「を」: 「タクシーを おりる」."
+    },
+    "wrong": [
+      {
+        "zh": "「タクシーに」配「のる」（上车），这里是下车。",
+        "en": "「タクシーに」 goes with 「のる」 (get in); this is getting out."
+      },
+      {
+        "zh": "「タクシーで」是“坐出租车”，和「おりて」接不上。",
+        "en": "「タクシーで」 means \"by taxi\" and doesn't fit 「おりて」."
+      },
+      {
+        "zh": "「タクシーが おりて」变成“出租车下来”。",
+        "en": "「タクシーが おりて」 would make the taxi get out."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-027",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#1"
+    ],
+    "difficulty": 2,
+    "stem": "みせ（　）出た とき、外は 雨が ふって いました。",
+    "options": [
+      "を",
+      "に",
+      "で",
+      "へ"
+    ],
+    "answer": 0,
+    "full": "みせを出た とき、外は 雨が ふって いました。",
+    "kj": "店を出た時、外は雨が降っていました。",
+    "tr": {
+      "zh": "走出店的时候，外面在下雨。",
+      "en": "When I left the shop, it was raining outside."
+    },
+    "why": {
+      "zh": "线索：「出た」，接着说「外は」，是从店里出来。\n规则：「出る」离开的地方用「を」：「みせを 出る」。",
+      "en": "Clue: 「出た」 followed by 「外は」 — coming out of the shop.\nRule: The place you leave with 「出る」 takes 「を」: 「みせを 出る」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「みせに 出る」是“到店里去”，和走出来相反。",
+        "en": "「みせに 出る」 would mean going out to the shop — the opposite."
+      },
+      {
+        "zh": "「で」表示做事的场所，离开的地方用「を」。",
+        "en": "「で」 marks where you do something; the place left takes 「を」."
+      },
+      {
+        "zh": "「へ」表示方向，「みせへ 出た」是往店那边去。",
+        "en": "「へ」 marks direction; 「みせへ 出た」 means heading toward the shop."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-028",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "わたしは 2020年（　）はじめて 日本へ 来ました。",
+    "options": [
+      "で",
+      "を",
+      "が",
+      "に"
+    ],
+    "answer": 3,
+    "full": "わたしは 2020年にはじめて 日本へ 来ました。",
+    "kj": "私は2020年に初めて日本へ来ました。",
+    "tr": {
+      "zh": "我2020年第一次来日本。",
+      "en": "I came to Japan for the first time in 2020."
+    },
+    "why": {
+      "zh": "线索：「2020年」是具体的时间点（带数字）。\n规则：带数字的时间（「7時」「5月」「2020年」）后面用「に」；「きのう」「毎日」这类词不加「に」。",
+      "en": "Clue: 「2020年」 is a specific point in time (with a number).\nRule: Times with numbers (「7時」「5月」「2020年」) take 「に」; words like 「きのう」「毎日」 take nothing."
+    },
+    "wrong": [
+      {
+        "zh": "「2020年で」不表示时间点。",
+        "en": "「2020年で」 doesn't mark a point in time."
+      },
+      {
+        "zh": "「を」标宾语，时间不是宾语。",
+        "en": "「を」 marks an object; a year isn't one."
+      },
+      {
+        "zh": "「2020年が 来ました」变成“2020年来了”。",
+        "en": "「2020年が 来ました」 would mean \"2020 came\"."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-029",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 1,
+    "stem": "A「毎ばん 何時（　）ねますか。」\nB「11時ごろです。」",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "が"
+    ],
+    "answer": 1,
+    "full": "A「毎ばん 何時にねますか。」\nB「11時ごろです。」",
+    "kj": "A「毎晩何時に寝ますか。」\nB「11時ごろです。」",
+    "tr": {
+      "zh": "A：“你每天晚上几点睡？” B：“11点左右。”",
+      "en": "A: \"What time do you go to bed every night?\" B: \"Around eleven.\""
+    },
+    "why": {
+      "zh": "线索：「何時」问的是时刻，B 回答「11時ごろ」。\n规则：问时刻用「何時に＋动词」，和「7時に おきる」一样。",
+      "en": "Clue: 「何時」 asks for a clock time; B answers 「11時ごろ」.\nRule: Ask a time with 「何時に + verb」, like 「7時に おきる」."
+    },
+    "wrong": [
+      {
+        "zh": "「何時で」不表示时刻。",
+        "en": "「何時で」 doesn't mark a time."
+      },
+      null,
+      {
+        "zh": "「を」标宾语，「ねる」没有宾语。",
+        "en": "「を」 marks an object; 「ねる」 has none."
+      },
+      {
+        "zh": "「何時が ねますか」把时间当成睡觉的人。",
+        "en": "「何時が ねますか」 makes the time the sleeper."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-030",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 1,
+    "stem": "ねつが あるので、今から びょういん（　）行きます。",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "が"
+    ],
+    "answer": 1,
+    "full": "ねつが あるので、今から びょういんに行きます。",
+    "kj": "熱があるので、今から病院に行きます。",
+    "tr": {
+      "zh": "因为发烧，现在去医院。",
+      "en": "I have a fever, so I'm going to the hospital now."
+    },
+    "why": {
+      "zh": "线索：动词「行きます」，医院是要去的地方。\n规则：目的地用「に」（也可以用「へ」）：「びょういんに 行く」。",
+      "en": "Clue: The verb is 「行きます」; the hospital is where you're going.\nRule: A destination takes 「に」 (or 「へ」): 「びょういんに 行く」."
+    },
+    "wrong": [
+      {
+        "zh": "「で」表示动作的场所，去的地方用「に」。",
+        "en": "「で」 marks where an action happens; a destination takes 「に」."
+      },
+      null,
+      {
+        "zh": "「行く」的目的地不用「を」。",
+        "en": "The destination of 「行く」 doesn't take 「を」."
+      },
+      {
+        "zh": "「びょういんが 行きます」变成“医院去”。",
+        "en": "「びょういんが 行きます」 would make the hospital go."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-031",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 1,
+    "stem": "日曜日、友だちの うち（　）あそびに 行きます。",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "と"
+    ],
+    "answer": 1,
+    "full": "日曜日、友だちの うちにあそびに 行きます。",
+    "kj": "日曜日、友達の家に遊びに行きます。",
+    "tr": {
+      "zh": "星期天去朋友家玩。",
+      "en": "On Sunday I'm going to a friend's house to hang out."
+    },
+    "why": {
+      "zh": "线索：「行きます」，朋友家是去的地方。\n规则：「地点に＋目的に＋行く」：「うちに あそびに 行く」。",
+      "en": "Clue: 「行きます」 — the friend's house is where you go.\nRule: 「place に + purpose に + 行く」: 「うちに あそびに 行く」."
+    },
+    "wrong": [
+      {
+        "zh": "「うちで」是在家里做事，不是去的地方。",
+        "en": "「うちで」 is where you do something, not where you go."
+      },
+      null,
+      {
+        "zh": "「行く」的目的地不用「を」。",
+        "en": "The destination of 「行く」 doesn't take 「を」."
+      },
+      {
+        "zh": "「うちと」是“和家一起”，意思不通。",
+        "en": "「うちと」 would mean \"together with the house\"."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-032",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "兄は 今 とうきょう（　）すんで います。毎月 電話を くれます。",
+    "options": [
+      "に",
+      "で",
+      "を",
+      "へ"
+    ],
+    "answer": 0,
+    "full": "兄は 今 とうきょうにすんで います。毎月 電話を くれます。",
+    "kj": "兄は今東京に住んでいます。毎月電話をくれます。",
+    "tr": {
+      "zh": "哥哥现在住在东京。每个月给我打电话。",
+      "en": "My brother lives in Tokyo now. He calls me every month."
+    },
+    "why": {
+      "zh": "线索：动词「すんで います」（住）。\n规则：「住む」的地点用「に」，表示人在那里存在；在那里做动作才用「で」。\n容易错：中文“在东京住”容易想成「で」。",
+      "en": "Clue: The verb is 「すんで います」 (live).\nRule: The place with 「住む」 takes 「に」 — where someone is; 「で」 is for doing an action there.\nTrap: \"Live in Tokyo\" tempts learners to use 「で」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「住む」不用「で」，要用「に」。",
+        "en": "「住む」 doesn't take 「で」; it takes 「に」."
+      },
+      {
+        "zh": "「を」标宾语，「住む」的地点不用「を」。",
+        "en": "「を」 marks an object; the place you live doesn't take it."
+      },
+      {
+        "zh": "「へ」表示方向，「住む」不是移动。",
+        "en": "「へ」 marks direction; living isn't movement."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-033",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 1,
+    "stem": "はは（　）花を あげました。とても よろこんで くれました。",
+    "options": [
+      "を",
+      "に",
+      "で",
+      "が"
+    ],
+    "answer": 1,
+    "full": "ははに花を あげました。とても よろこんで くれました。",
+    "kj": "母に花をあげました。とても喜んでくれました。",
+    "tr": {
+      "zh": "我送了妈妈花。她非常高兴。",
+      "en": "I gave my mother flowers. She was really happy."
+    },
+    "why": {
+      "zh": "线索：「花を あげました」，还缺“给谁”。\n规则：接受东西的人用「に」：「人に＋东西を＋あげる」。",
+      "en": "Clue: 「花を あげました」 still needs who received them.\nRule: The receiver takes 「に」: 「person に + thing を + あげる」."
+    },
+    "wrong": [
+      {
+        "zh": "「花を」已经是宾语，「ははを」再加一个「を」不成句。",
+        "en": "「花を」 is already the object; another 「を」 on 「はは」 doesn't work."
+      },
+      null,
+      {
+        "zh": "「ははで」不表示给的对象。",
+        "en": "「ははで」 doesn't mark a receiver."
+      },
+      {
+        "zh": "「ははが あげました」变成“妈妈送了花”，和后句“她很高兴”对不上。",
+        "en": "「ははが あげました」 would make Mother the giver, which clashes with her being happy to receive."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-034",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 1,
+    "stem": "わからない ことばは 先生（　）聞いて ください。",
+    "options": [
+      "を",
+      "で",
+      "に",
+      "が"
+    ],
+    "answer": 2,
+    "full": "わからない ことばは 先生に聞いて ください。",
+    "kj": "分からない言葉は先生に聞いてください。",
+    "tr": {
+      "zh": "不懂的词请问老师。",
+      "en": "Ask the teacher about words you don't understand."
+    },
+    "why": {
+      "zh": "线索：「聞いて」在这里是“问”，老师是被问的人。\n规则：问的对象用「に」：「先生に 聞く」。\n容易错：「先生を 聞く」不成立。",
+      "en": "Clue: 「聞いて」 here means \"ask\"; the teacher is who you ask.\nRule: The person asked takes 「に」: 「先生に 聞く」.\nTrap: 「先生を 聞く」 isn't Japanese."
+    },
+    "wrong": [
+      {
+        "zh": "「先生を 聞く」不成立；问的对象用「に」。",
+        "en": "「先生を 聞く」 is wrong; the person asked takes 「に」."
+      },
+      {
+        "zh": "「先生で」不表示动作的对象。",
+        "en": "「先生で」 doesn't mark the person you ask."
+      },
+      null,
+      {
+        "zh": "「先生が 聞いて」变成“老师来问”，和「ください」的请求对象矛盾。",
+        "en": "「先生が 聞いて」 would make the teacher the one asking, clashing with the request."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-035",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "きのう、友だち（　）じしょを かしました。あした かえして くれます。",
+    "options": [
+      "を",
+      "に",
+      "で",
+      "が"
+    ],
+    "answer": 1,
+    "full": "きのう、友だちにじしょを かしました。あした かえして くれます。",
+    "kj": "昨日、友達に辞書を貸しました。明日返してくれます。",
+    "tr": {
+      "zh": "昨天把词典借给了朋友。他明天还我。",
+      "en": "Yesterday I lent my dictionary to a friend. He'll give it back tomorrow."
+    },
+    "why": {
+      "zh": "线索：「かしました」（借出），后面说朋友明天还我。\n规则：「かす」借给的人用「に」：「友だちに じしょを かす」。",
+      "en": "Clue: 「かしました」 (lent), and the friend returns it tomorrow.\nRule: The person you lend to takes 「に」 with 「かす」: 「友だちに じしょを かす」."
+    },
+    "wrong": [
+      {
+        "zh": "「じしょを」已经是宾语，「友だちを」不成句。",
+        "en": "「じしょを」 is already the object; 「友だちを」 doesn't fit."
+      },
+      null,
+      {
+        "zh": "「友だちで」不表示借给的对象。",
+        "en": "「友だちで」 doesn't mark the borrower."
+      },
+      {
+        "zh": "「友だちが かしました」变成“朋友借出”，和后句“他还我”矛盾。",
+        "en": "「友だちが かしました」 makes the friend the lender, contradicting him returning it."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-036",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2",
+      "lesson17#2"
+    ],
+    "difficulty": 2,
+    "stem": "なつやすみに 家族と きょうとへ りょこう（　）行きました。",
+    "options": [
+      "を",
+      "で",
+      "へ",
+      "に"
+    ],
+    "answer": 3,
+    "full": "なつやすみに 家族と きょうとへ りょこうに行きました。",
+    "kj": "夏休みに家族と京都へ旅行に行きました。",
+    "tr": {
+      "zh": "暑假和家人去京都旅行了。",
+      "en": "In the summer holidays I went on a trip to Kyoto with my family."
+    },
+    "why": {
+      "zh": "线索：「きょうとへ」是目的地，「りょこう」是去的目的。\n规则：「目的（名词）＋に＋行く」：「りょこうに 行く」「かいものに 行く」。",
+      "en": "Clue: 「きょうとへ」 is the destination and 「りょこう」 is the purpose.\nRule: 「purpose noun + に + 行く」: 「りょこうに 行く」, 「かいものに 行く」."
+    },
+    "wrong": [
+      {
+        "zh": "「りょこうを 行く」不成句；「りょこうを する」才用「を」。",
+        "en": "「りょこうを 行く」 isn't Japanese; 「を」 goes with 「りょこうを する」."
+      },
+      {
+        "zh": "「りょこうで 行きました」不表示目的。",
+        "en": "「りょこうで 行きました」 doesn't express purpose."
+      },
+      {
+        "zh": "「へ」只表示方向，目的地已经是「きょうとへ」。",
+        "en": "「へ」 only marks direction, and the destination is already 「きょうとへ」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-037",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#2"
+    ],
+    "difficulty": 2,
+    "stem": "きのう 友だちが わたしの うちへ あそび（　）来ました。",
+    "options": [
+      "に",
+      "を",
+      "で",
+      "へ"
+    ],
+    "answer": 0,
+    "full": "きのう 友だちが わたしの うちへ あそびに来ました。",
+    "kj": "昨日友達が私の家へ遊びに来ました。",
+    "tr": {
+      "zh": "昨天朋友来我家玩了。",
+      "en": "Yesterday a friend came over to my place to hang out."
+    },
+    "why": {
+      "zh": "线索：「あそび」是动词「あそぶ」的ます形词干，后面是「来ました」。\n规则：「ます形词干＋に＋来る/行く」表示来去的目的。",
+      "en": "Clue: 「あそび」 is the masu stem of 「あそぶ」, followed by 「来ました」.\nRule: 「masu stem + に + 来る/行く」 gives the purpose of coming or going."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「あそびを 来ました」不成句。",
+        "en": "「あそびを 来ました」 isn't Japanese."
+      },
+      {
+        "zh": "「あそびで 来ました」不表示目的。",
+        "en": "「あそびで 来ました」 doesn't express purpose."
+      },
+      {
+        "zh": "「へ」表示方向，目的地已经是「うちへ」。",
+        "en": "「へ」 marks direction, and the destination is already 「うちへ」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-038",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "この くすりは 一日（　）三回、ごはんの 後で 飲んで ください。",
+    "options": [
+      "を",
+      "と",
+      "が",
+      "に"
+    ],
+    "answer": 3,
+    "full": "この くすりは 一日に三回、ごはんの 後で 飲んで ください。",
+    "kj": "この薬は一日に三回、ご飯の後で飲んでください。",
+    "tr": {
+      "zh": "这个药一天吃三次，饭后吃。",
+      "en": "Take this medicine three times a day, after meals."
+    },
+    "why": {
+      "zh": "线索：「一日」和「三回」连在一起，说多久几次。\n规则：频率用「期间＋に＋次数」：「一日に 三回」「一週間に 一回」。",
+      "en": "Clue: 「一日」 and 「三回」 together say how often.\nRule: Frequency is 「period + に + number of times」: 「一日に 三回」, 「一週間に 一回」."
+    },
+    "wrong": [
+      {
+        "zh": "「一日を 三回」不成句。",
+        "en": "「一日を 三回」 isn't Japanese."
+      },
+      {
+        "zh": "「一日と 三回」是“一天和三次”，意思不通。",
+        "en": "「一日と 三回」 would mean \"a day and three times\"."
+      },
+      {
+        "zh": "「一日が 三回」不表示频率。",
+        "en": "「一日が 三回」 doesn't express frequency."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-039",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "この 町の バスは 少なくて、一時間（　）一本しか ありません。",
+    "options": [
+      "に",
+      "を",
+      "が",
+      "と"
+    ],
+    "answer": 0,
+    "full": "この 町の バスは 少なくて、一時間に一本しか ありません。",
+    "kj": "この町のバスは少なくて、一時間に一本しかありません。",
+    "tr": {
+      "zh": "这个镇的公交车很少，一小时只有一班。",
+      "en": "Buses in this town are rare — only one an hour."
+    },
+    "why": {
+      "zh": "线索：「一時間」和「一本」，说多长时间有几班。\n规则：「期间＋に＋数量」表示频率：「一時間に 一本」。",
+      "en": "Clue: 「一時間」 and 「一本」 — how many per period.\nRule: 「period + に + amount」 expresses frequency: 「一時間に 一本」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「一時間を 一本」不成句。",
+        "en": "「一時間を 一本」 isn't Japanese."
+      },
+      {
+        "zh": "「一時間が 一本」不表示频率。",
+        "en": "「一時間が 一本」 doesn't express frequency."
+      },
+      {
+        "zh": "「一時間と 一本」是“一小时和一班”，意思不通。",
+        "en": "「一時間と 一本」 would mean \"an hour and one bus\"."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-040",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 1,
+    "stem": "姉は 来年 いしゃ（　）なります。今 大学で べんきょうして います。",
+    "options": [
+      "が",
+      "を",
+      "で",
+      "に"
+    ],
+    "answer": 3,
+    "full": "姉は 来年 いしゃになります。今 大学で べんきょうして います。",
+    "kj": "姉は来年医者になります。今大学で勉強しています。",
+    "tr": {
+      "zh": "姐姐明年就当医生了。现在在大学学习。",
+      "en": "My sister becomes a doctor next year. She's studying at university now."
+    },
+    "why": {
+      "zh": "线索：动词「なります」（变成）。\n规则：变化的结果用「に」：「名词＋に＋なる」（「いしゃに なる」）。",
+      "en": "Clue: The verb is 「なります」 (become).\nRule: The result of a change takes 「に」: 「noun + に + なる」 (「いしゃに なる」)."
+    },
+    "wrong": [
+      {
+        "zh": "「いしゃが なります」把医生当成主语，主语是「姉は」。",
+        "en": "「いしゃが なります」 makes the doctor the subject; the subject is 「姉は」."
+      },
+      {
+        "zh": "「なる」不带宾语，不用「を」。",
+        "en": "「なる」 takes no object, so no 「を」."
+      },
+      {
+        "zh": "「いしゃで なります」不成句。",
+        "en": "「いしゃで なります」 isn't Japanese."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-041",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "この 町は 夜に なると、とても しずか（　）なります。",
+    "options": [
+      "に",
+      "で",
+      "が",
+      "を"
+    ],
+    "answer": 0,
+    "full": "この 町は 夜に なると、とても しずかになります。",
+    "kj": "この町は夜になると、とても静かになります。",
+    "tr": {
+      "zh": "这个镇一到晚上就变得非常安静。",
+      "en": "This town gets very quiet at night."
+    },
+    "why": {
+      "zh": "线索：「しずか」是な形容词，后面是「なります」。\n规则：な形容词变化用「〜に なる」（「しずかに なる」「きれいに なる」）；い形容词用「〜く なる」。",
+      "en": "Clue: 「しずか」 is a な-adjective, followed by 「なります」.\nRule: A な-adjective changes with 「〜に なる」 (「しずかに なる」, 「きれいに なる」); い-adjectives use 「〜く なる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「しずかで」是连接形（“安静并且……”），不能接「なる」。",
+        "en": "「しずかで」 is the linking form (\"quiet and…\") and can't take 「なる」."
+      },
+      {
+        "zh": "「しずかが なります」不成句。",
+        "en": "「しずかが なります」 isn't Japanese."
+      },
+      {
+        "zh": "「なる」不带宾语，不用「を」。",
+        "en": "「なる」 takes no object, so no 「を」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-042",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "毎朝 駅の 前で バス（　）のって、会社へ 行きます。",
+    "options": [
+      "を",
+      "で",
+      "に",
+      "が"
+    ],
+    "answer": 2,
+    "full": "毎朝 駅の 前で バスにのって、会社へ 行きます。",
+    "kj": "毎朝駅の前でバスに乗って、会社へ行きます。",
+    "tr": {
+      "zh": "每天早上在车站前上公交车去公司。",
+      "en": "Every morning I get on a bus in front of the station and go to work."
+    },
+    "why": {
+      "zh": "线索：动词「のって」（乘、上车）。\n规则：「のる」的交通工具用「に」：「バスに のる」；下车是「バスを おりる」。",
+      "en": "Clue: The verb is 「のって」 (get on / ride).\nRule: The vehicle with 「のる」 takes 「に」: 「バスに のる」; getting off is 「バスを おりる」."
+    },
+    "wrong": [
+      {
+        "zh": "「バスを のる」不成立；「を」配「おりる」。",
+        "en": "「バスを のる」 is wrong; 「を」 goes with 「おりる」."
+      },
+      {
+        "zh": "「バスで」是“坐公交车（去）”，和「のって」重复，不能这样接。",
+        "en": "「バスで」 means \"by bus\" and can't combine with 「のって」."
+      },
+      null,
+      {
+        "zh": "「バスが のって」变成“公交车上车”。",
+        "en": "「バスが のって」 would make the bus get on."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-043",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#2"
+    ],
+    "difficulty": 2,
+    "stem": "なつやすみに 国へ かえって、りょうしん（　）会いたいです。",
+    "options": [
+      "を",
+      "で",
+      "に",
+      "へ"
+    ],
+    "answer": 2,
+    "full": "なつやすみに 国へ かえって、りょうしんに会いたいです。",
+    "kj": "夏休みに国へ帰って、両親に会いたいです。",
+    "tr": {
+      "zh": "暑假想回国见父母。",
+      "en": "In the summer holidays I want to go home and see my parents."
+    },
+    "why": {
+      "zh": "线索：动词「会いたい」（想见）。\n规则：「会う」见的人用「に」（也可用「と」）：「りょうしんに 会う」。\n容易错：中文“见父母”像动宾，但不用「を」。",
+      "en": "Clue: The verb is 「会いたい」 (want to meet).\nRule: The person you meet takes 「に」 (or 「と」) with 「会う」: 「りょうしんに 会う」.\nTrap: \"See my parents\" feels like verb + object, but 「を」 is wrong."
+    },
+    "wrong": [
+      {
+        "zh": "「会う」的对象不用「を」。",
+        "en": "The person you meet doesn't take 「を」."
+      },
+      {
+        "zh": "「りょうしんで」不表示见的对象。",
+        "en": "「りょうしんで」 doesn't mark the person you meet."
+      },
+      null,
+      {
+        "zh": "「へ」表示方向，人不是去的方向。",
+        "en": "「へ」 marks direction; a person isn't a direction."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-044",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 1,
+    "stem": "きのう 友だちと こうえん（　）サッカーを しました。",
+    "options": [
+      "に",
+      "を",
+      "で",
+      "へ"
+    ],
+    "answer": 2,
+    "full": "きのう 友だちと こうえんでサッカーを しました。",
+    "kj": "昨日友達と公園でサッカーをしました。",
+    "tr": {
+      "zh": "昨天和朋友在公园踢了足球。",
+      "en": "Yesterday I played soccer in the park with friends."
+    },
+    "why": {
+      "zh": "线索：「サッカーを しました」是动作，公园是做动作的地方。\n规则：动作发生的场所用「で」：「こうえんで サッカーを する」。",
+      "en": "Clue: 「サッカーを しました」 is an action; the park is where it happens.\nRule: The place of an action takes 「で」: 「こうえんで サッカーを する」."
+    },
+    "wrong": [
+      {
+        "zh": "「に」表示存在或到达的地点，做动作的地方用「で」。",
+        "en": "「に」 marks where something is or arrives; an action's place takes 「で」."
+      },
+      {
+        "zh": "「サッカーを」已经是宾语，「こうえんを」不成句。",
+        "en": "「サッカーを」 is already the object; 「こうえんを」 doesn't fit."
+      },
+      null,
+      {
+        "zh": "「へ」表示方向，后面要接移动动词。",
+        "en": "「へ」 marks direction and needs a verb of movement."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-045",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3",
+      "lesson02#2"
+    ],
+    "difficulty": 3,
+    "stem": "父は 駅の 近くの ぎんこう（　）はたらいて います。",
+    "options": [
+      "に",
+      "を",
+      "で",
+      "へ"
+    ],
+    "answer": 2,
+    "full": "父は 駅の 近くの ぎんこうではたらいて います。",
+    "kj": "父は駅の近くの銀行で働いています。",
+    "tr": {
+      "zh": "父亲在车站附近的银行工作。",
+      "en": "My father works at a bank near the station."
+    },
+    "why": {
+      "zh": "线索：动词「はたらいて います」（工作）是动作。\n规则：「働く」的地点用「で」，表示在那里做事。\n容易错：「住んで います」用「に」，「働いて います」用「で」；「〜に つとめる」是另一个动词。",
+      "en": "Clue: 「はたらいて います」 (work) is an action.\nRule: The place with 「働く」 takes 「で」 — where you do something.\nTrap: 「住んで います」 takes 「に」, but 「働いて います」 takes 「で」; 「〜に つとめる」 is a different verb."
+    },
+    "wrong": [
+      {
+        "zh": "「働く」是动作，地点用「で」；「に」配「住む」「ある」。",
+        "en": "「働く」 is an action, so the place takes 「で」; 「に」 goes with 「住む」「ある」."
+      },
+      {
+        "zh": "「働く」不带宾语，不用「を」。",
+        "en": "「働く」 takes no object, so no 「を」."
+      },
+      null,
+      {
+        "zh": "「へ」表示方向，「働く」不是移动。",
+        "en": "「へ」 marks direction; working isn't movement."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-046",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは 毎日 じてんしゃ（　）学校へ 行きます。",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "と"
+    ],
+    "answer": 0,
+    "full": "わたしは 毎日 じてんしゃで学校へ 行きます。",
+    "kj": "私は毎日自転車で学校へ行きます。",
+    "tr": {
+      "zh": "我每天骑自行车去学校。",
+      "en": "I go to school by bicycle every day."
+    },
+    "why": {
+      "zh": "线索：自行车是去学校用的工具。\n规则：交通工具、手段用「で」：「じてんしゃで 行く」「バスで 来る」。",
+      "en": "Clue: The bicycle is how you get to school.\nRule: Means and transport take 「で」: 「じてんしゃで 行く」, 「バスで 来る」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「に」配「のる」（「じてんしゃに のる」），这里动词是「行きます」。",
+        "en": "「に」 goes with 「のる」; the verb here is 「行きます」."
+      },
+      {
+        "zh": "「じてんしゃを 行きます」不成句。",
+        "en": "「じてんしゃを 行きます」 isn't Japanese."
+      },
+      {
+        "zh": "「じてんしゃと」是“和自行车一起”，不对。",
+        "en": "「じてんしゃと」 would mean \"together with a bicycle\"."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-047",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 2,
+    "stem": "リンさんは 日本語（　）てがみを 書きました。とても じょうずでした。",
+    "options": [
+      "で",
+      "を",
+      "に",
+      "が"
+    ],
+    "answer": 0,
+    "full": "リンさんは 日本語でてがみを 書きました。とても じょうずでした。",
+    "kj": "リンさんは日本語で手紙を書きました。とても上手でした。",
+    "tr": {
+      "zh": "林用日语写了信。写得很好。",
+      "en": "Lin wrote a letter in Japanese. It was very good."
+    },
+    "why": {
+      "zh": "线索：「てがみを 書きました」已经有宾语，日语是写信用的语言。\n规则：用什么语言、什么工具做，用「で」：「日本語で 書く」「ペンで 書く」。",
+      "en": "Clue: 「てがみを 書きました」 already has an object; Japanese is the language used.\nRule: The language or tool used takes 「で」: 「日本語で 書く」, 「ペンで 書く」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「てがみを」已经是宾语，再用「日本語を」不成句。",
+        "en": "「てがみを」 is already the object; 「日本語を」 doesn't fit."
+      },
+      {
+        "zh": "「日本語に」不表示使用的语言。",
+        "en": "「日本語に」 doesn't mark the language used."
+      },
+      {
+        "zh": "「日本語が 書きました」把日语当成写信的人。",
+        "en": "「日本語が 書きました」 makes Japanese the writer."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-048",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 2,
+    "stem": "この つくえは 父が 木（　）作って くれました。",
+    "options": [
+      "を",
+      "で",
+      "に",
+      "が"
+    ],
+    "answer": 1,
+    "full": "この つくえは 父が 木で作って くれました。",
+    "kj": "この机は父が木で作ってくれました。",
+    "tr": {
+      "zh": "这张桌子是父亲用木头给我做的。",
+      "en": "My father made this desk for me out of wood."
+    },
+    "why": {
+      "zh": "线索：「作って」，木头是做桌子的材料。\n规则：做东西用的材料用「で」：「木で 作る」「紙で 作る」。",
+      "en": "Clue: 「作って」 — wood is what the desk is made of.\nRule: The material something is made from takes 「で」: 「木で 作る」, 「紙で 作る」."
+    },
+    "wrong": [
+      {
+        "zh": "做出来的东西是「つくえ」，「木を 作る」变成“制造木头”。",
+        "en": "The thing made is the desk; 「木を 作る」 would mean \"make wood\"."
+      },
+      null,
+      {
+        "zh": "「木に 作る」不成句。",
+        "en": "「木に 作る」 isn't Japanese."
+      },
+      {
+        "zh": "「木が 作って」把木头当成做的人，做的人是「父」。",
+        "en": "「木が 作って」 makes the wood the maker; the maker is 「父」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-049",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 2,
+    "stem": "子どもたちと いっしょに、かみ（　）ひこうきを 作りましょう。",
+    "options": [
+      "を",
+      "に",
+      "で",
+      "が"
+    ],
+    "answer": 2,
+    "full": "子どもたちと いっしょに、かみでひこうきを 作りましょう。",
+    "kj": "子供たちと一緒に、紙で飛行機を作りましょう。",
+    "tr": {
+      "zh": "和孩子们一起用纸做飞机吧。",
+      "en": "Let's make paper planes with the children."
+    },
+    "why": {
+      "zh": "线索：「ひこうきを 作りましょう」，做的东西已经用「を」，纸是材料。\n规则：材料用「で」：「かみで ひこうきを 作る」。",
+      "en": "Clue: 「ひこうきを 作りましょう」 already marks what is made with 「を」; paper is the material.\nRule: Material takes 「で」: 「かみで ひこうきを 作る」."
+    },
+    "wrong": [
+      {
+        "zh": "「ひこうきを」已经是宾语，「かみを」不成句。",
+        "en": "「ひこうきを」 is already the object; 「かみを」 doesn't fit."
+      },
+      {
+        "zh": "「かみに」不表示材料。",
+        "en": "「かみに」 doesn't mark material."
+      },
+      null,
+      {
+        "zh": "「かみが 作りましょう」把纸当成做的人。",
+        "en": "「かみが 作りましょう」 makes the paper the maker."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-050",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 2,
+    "stem": "けさは 大雨（　）電車が とまって、学校に おくれました。",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "が"
+    ],
+    "answer": 0,
+    "full": "けさは 大雨で電車が とまって、学校に おくれました。",
+    "kj": "今朝は大雨で電車が止まって、学校に遅れました。",
+    "tr": {
+      "zh": "今天早上因为大雨电车停了，上学迟到了。",
+      "en": "This morning the trains stopped because of heavy rain, and I was late for school."
+    },
+    "why": {
+      "zh": "线索：大雨是电车停运的原因。\n规则：自然现象、事故、生病等原因用「名词＋で」：「大雨で」「じこで」「かぜで」。",
+      "en": "Clue: The heavy rain is why the trains stopped.\nRule: A cause such as weather, an accident or illness is 「noun + で」: 「大雨で」, 「じこで」, 「かぜで」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「大雨に」不表示原因。",
+        "en": "「大雨に」 doesn't mark a cause."
+      },
+      {
+        "zh": "「とまる」不带宾语，不用「を」。",
+        "en": "「とまる」 takes no object, so no 「を」."
+      },
+      {
+        "zh": "「大雨が 電車が」两个「が」接不上；主语是「電車」。",
+        "en": "「大雨が 電車が」 doesn't work; the subject is 「電車」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-051",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 2,
+    "stem": "みちで じこが あったので、その じこ（　）バスが 三十分 おくれました。",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "と"
+    ],
+    "answer": 0,
+    "full": "みちで じこが あったので、その じこでバスが 三十分 おくれました。",
+    "kj": "道で事故があったので、その事故でバスが三十分遅れました。",
+    "tr": {
+      "zh": "路上发生了事故，公交车因此晚了三十分钟。",
+      "en": "There was an accident on the road, and the bus was thirty minutes late because of it."
+    },
+    "why": {
+      "zh": "线索：「その じこ」是公交车晚点的原因。\n规则：原因用「名词＋で」：「じこで おくれる」。",
+      "en": "Clue: 「その じこ」 is why the bus was late.\nRule: A cause is 「noun + で」: 「じこで おくれる」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「じこに おくれる」是“没赶上事故”，意思不对。",
+        "en": "「じこに おくれる」 would mean \"be late for the accident\"."
+      },
+      {
+        "zh": "「おくれる」不带宾语，不用「を」。",
+        "en": "「おくれる」 takes no object, so no 「を」."
+      },
+      {
+        "zh": "「じこと」是“和事故一起”，不表示原因。",
+        "en": "「じこと」 means \"together with the accident\", not a cause."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-052",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3",
+      "lesson08#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「この 店（　）何が いちばん おいしいですか。」\nB「カレーが いちばん 人気が ありますよ。」",
+    "options": [
+      "に",
+      "で",
+      "を",
+      "が"
+    ],
+    "answer": 1,
+    "full": "A「この 店で何が いちばん おいしいですか。」\nB「カレーが いちばん 人気が ありますよ。」",
+    "kj": "A「この店で何が一番おいしいですか。」\nB「カレーが一番人気がありますよ。」",
+    "tr": {
+      "zh": "A：“这家店里什么最好吃？” B：“咖喱最受欢迎。”",
+      "en": "A: \"What's best at this restaurant?\" B: \"The curry is the most popular.\""
+    },
+    "why": {
+      "zh": "线索：「いちばん」（最），在一个范围里比较。\n规则：比较的范围用「で」：「この 店で いちばん」「クラスで いちばん」。",
+      "en": "Clue: 「いちばん」 (most) compares within a range.\nRule: The range of a comparison takes 「で」: 「この 店で いちばん」, 「クラスで いちばん」."
+    },
+    "wrong": [
+      {
+        "zh": "「この店に」不表示比较范围。",
+        "en": "「この店に」 doesn't mark the range of a comparison."
+      },
+      null,
+      {
+        "zh": "「おいしい」没有宾语，不用「を」。",
+        "en": "「おいしい」 has no object, so no 「を」."
+      },
+      {
+        "zh": "「この店が 何が」两个「が」冲突；问的主语是「何が」。",
+        "en": "「この店が 何が」 clashes; the subject being asked is 「何が」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-053",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3",
+      "lesson08#3"
+    ],
+    "difficulty": 2,
+    "stem": "ふじさんは 日本（　）いちばん 高い 山です。",
+    "options": [
+      "を",
+      "が",
+      "で",
+      "へ"
+    ],
+    "answer": 2,
+    "full": "ふじさんは 日本でいちばん 高い 山です。",
+    "kj": "富士山は日本で一番高い山です。",
+    "tr": {
+      "zh": "富士山是日本最高的山。",
+      "en": "Mt. Fuji is the highest mountain in Japan."
+    },
+    "why": {
+      "zh": "线索：「いちばん 高い」，范围是日本。\n规则：「范围＋で＋いちばん」：「日本で いちばん 高い」。",
+      "en": "Clue: 「いちばん 高い」, and the range is Japan.\nRule: 「range + で + いちばん」: 「日本で いちばん 高い」."
+    },
+    "wrong": [
+      {
+        "zh": "「日本を」不成句，「高い」没有宾语。",
+        "en": "「日本を」 doesn't work; 「高い」 has no object."
+      },
+      {
+        "zh": "「日本が いちばん 高い」变成“日本最高”，和「ふじさんは」冲突。",
+        "en": "「日本が いちばん 高い」 would say Japan is the highest, clashing with 「ふじさんは」."
+      },
+      null,
+      {
+        "zh": "「へ」表示方向，不表示范围。",
+        "en": "「へ」 marks direction, not a range."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-054",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 2,
+    "stem": "りんごを 三つと みかんを 五つ 買いました。ぜんぶ（　）六百円でした。",
+    "options": [
+      "に",
+      "を",
+      "で",
+      "と"
+    ],
+    "answer": 2,
+    "full": "りんごを 三つと みかんを 五つ 買いました。ぜんぶで六百円でした。",
+    "kj": "りんごを三つとみかんを五つ買いました。全部で六百円でした。",
+    "tr": {
+      "zh": "买了三个苹果和五个橘子，一共六百日元。",
+      "en": "I bought three apples and five mandarins. It was 600 yen in all."
+    },
+    "why": {
+      "zh": "线索：「ぜんぶ」后面是总价「六百円」。\n规则：「ぜんぶで」＝合计、一共，表示数量的总和。",
+      "en": "Clue: 「ぜんぶ」 is followed by the total price 「六百円」.\nRule: 「ぜんぶで」 = in total, adding everything up."
+    },
+    "wrong": [
+      {
+        "zh": "「ぜんぶに」不表示合计。",
+        "en": "「ぜんぶに」 doesn't mean \"in total\"."
+      },
+      {
+        "zh": "「ぜんぶを 六百円」不成句。",
+        "en": "「ぜんぶを 六百円」 isn't Japanese."
+      },
+      null,
+      {
+        "zh": "「ぜんぶと」不表示合计。",
+        "en": "「ぜんぶと」 doesn't mean \"in total\"."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-055",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#3"
+    ],
+    "difficulty": 2,
+    "stem": "この ケーキは 一つ 四百円ですが、三つ（　）千円です。",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "が"
+    ],
+    "answer": 0,
+    "full": "この ケーキは 一つ 四百円ですが、三つで千円です。",
+    "kj": "このケーキは一つ四百円ですが、三つで千円です。",
+    "tr": {
+      "zh": "这种蛋糕一个四百日元，三个一共一千日元。",
+      "en": "These cakes are 400 yen each, but three for 1,000 yen."
+    },
+    "why": {
+      "zh": "线索：「一つ 四百円」和「三つ 千円」对比，后者是几个合起来的价钱。\n规则：「数量＋で＋价钱」：几个一起多少钱（「三つで 千円」）。",
+      "en": "Clue: 「一つ 四百円」 vs 「三つ 千円」 — the second is a price for several together.\nRule: 「quantity + で + price」 = so much for that many (「三つで 千円」)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「三つに 千円」不成句。",
+        "en": "「三つに 千円」 isn't Japanese."
+      },
+      {
+        "zh": "「三つを 千円です」不成句。",
+        "en": "「三つを 千円です」 isn't Japanese."
+      },
+      {
+        "zh": "「三つが 千円」不表示合起来的价钱，而且和前面的「は」对比不自然。",
+        "en": "「三つが 千円」 doesn't express a combined price."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-056",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#7"
+    ],
+    "difficulty": 1,
+    "stem": "来週の 土曜日、友だちと きょうと（　）行きます。",
+    "options": [
+      "を",
+      "で",
+      "へ",
+      "が"
+    ],
+    "answer": 2,
+    "full": "来週の 土曜日、友だちと きょうとへ行きます。",
+    "kj": "来週の土曜日、友達と京都へ行きます。",
+    "tr": {
+      "zh": "下周六和朋友去京都。",
+      "en": "Next Saturday I'm going to Kyoto with a friend."
+    },
+    "why": {
+      "zh": "线索：动词「行きます」，京都是去的方向。\n规则：移动的方向用「へ」（也可以用「に」）：「きょうとへ 行く」。",
+      "en": "Clue: The verb is 「行きます」; Kyoto is where you're heading.\nRule: The direction of movement takes 「へ」 (「に」 also works): 「きょうとへ 行く」."
+    },
+    "wrong": [
+      {
+        "zh": "「行く」的目的地不用「を」。",
+        "en": "The destination of 「行く」 doesn't take 「を」."
+      },
+      {
+        "zh": "「きょうとで」是在京都做事，后面没有动作。",
+        "en": "「きょうとで」 is for doing something in Kyoto; there's no such action."
+      },
+      null,
+      {
+        "zh": "「きょうとが 行きます」变成“京都去”。",
+        "en": "「きょうとが 行きます」 would make Kyoto go."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-057",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#7"
+    ],
+    "difficulty": 2,
+    "stem": "田中さんは さっき 駅の ほう（　）あるいて いきました。",
+    "options": [
+      "で",
+      "が",
+      "と",
+      "へ"
+    ],
+    "answer": 3,
+    "full": "田中さんは さっき 駅の ほうへあるいて いきました。",
+    "kj": "田中さんはさっき駅の方へ歩いていきました。",
+    "tr": {
+      "zh": "田中刚才朝车站方向走去了。",
+      "en": "Mr. Tanaka walked off toward the station a moment ago."
+    },
+    "why": {
+      "zh": "线索：「ほう」（方向）和「あるいて いきました」（走过去）。\n规则：朝着的方向用「へ」：「駅の ほうへ 行く」。",
+      "en": "Clue: 「ほう」 (direction) and 「あるいて いきました」 (walked away).\nRule: The direction someone heads in takes 「へ」: 「駅の ほうへ 行く」."
+    },
+    "wrong": [
+      {
+        "zh": "「駅の ほうで」是在那边做事，不表示朝哪儿走。",
+        "en": "「駅の ほうで」 is for doing something over there, not heading there."
+      },
+      {
+        "zh": "「駅の ほうが」不成句，走的人是「田中さんは」。",
+        "en": "「駅の ほうが」 doesn't fit; the walker is 「田中さんは」."
+      },
+      {
+        "zh": "「駅の ほうと」是“和那边一起”，意思不通。",
+        "en": "「駅の ほうと」 would mean \"together with that direction\"."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-058",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#8"
+    ],
+    "difficulty": 1,
+    "stem": "日曜日、かのじょ（　）えいがを 見に 行きました。",
+    "options": [
+      "に",
+      "と",
+      "を",
+      "へ"
+    ],
+    "answer": 1,
+    "full": "日曜日、かのじょとえいがを 見に 行きました。",
+    "kj": "日曜日、彼女と映画を見に行きました。",
+    "tr": {
+      "zh": "星期天和女朋友去看了电影。",
+      "en": "On Sunday I went to see a film with my girlfriend."
+    },
+    "why": {
+      "zh": "线索：一起去看电影的人。\n规则：一起做事的对象用「と」：「かのじょと 行く」（也可说「かのじょと いっしょに」）。",
+      "en": "Clue: The person who went to the film with me.\nRule: The person you do something with takes 「と」: 「かのじょと 行く」 (also 「かのじょと いっしょに」)."
+    },
+    "wrong": [
+      {
+        "zh": "「かのじょに」是“去女朋友那儿”或“对她”，和“一起看电影”不符。",
+        "en": "「かのじょに」 would mean \"to her\", not \"with her\"."
+      },
+      null,
+      {
+        "zh": "「えいがを」已经是宾语，「かのじょを」不成句。",
+        "en": "「えいがを」 is already the object; 「かのじょを」 doesn't fit."
+      },
+      {
+        "zh": "「へ」表示方向，人不是方向。",
+        "en": "「へ」 marks direction; a person isn't one."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-059",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#8"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは 毎朝 犬（　）いっしょに こうえんを さんぽします。",
+    "options": [
+      "に",
+      "を",
+      "と",
+      "で"
+    ],
+    "answer": 2,
+    "full": "わたしは 毎朝 犬といっしょに こうえんを さんぽします。",
+    "kj": "私は毎朝犬と一緒に公園を散歩します。",
+    "tr": {
+      "zh": "我每天早上和狗一起在公园散步。",
+      "en": "Every morning I walk in the park with my dog."
+    },
+    "why": {
+      "zh": "线索：「いっしょに」（一起）。\n规则：「Aと いっしょに」：和 A 一起，「いっしょに」前面用「と」。",
+      "en": "Clue: 「いっしょに」 (together).\nRule: 「A と いっしょに」 = together with A; 「いっしょに」 takes 「と」 before it."
+    },
+    "wrong": [
+      {
+        "zh": "「犬に いっしょに」不成句。",
+        "en": "「犬に いっしょに」 isn't Japanese."
+      },
+      {
+        "zh": "「犬を いっしょに」不成句；「を」已经用在「こうえんを」。",
+        "en": "「犬を いっしょに」 isn't Japanese."
+      },
+      null,
+      {
+        "zh": "「犬で」是“用狗”，意思不通。",
+        "en": "「犬で」 would mean \"by means of the dog\"."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-060",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#8",
+      "lesson17#5"
+    ],
+    "difficulty": 3,
+    "stem": "きのう スーパーで 買ったのは パン（　）ぎゅうにゅうだけです。",
+    "options": [
+      "や",
+      "と",
+      "か",
+      "も"
+    ],
+    "answer": 1,
+    "full": "きのう スーパーで 買ったのは パンとぎゅうにゅうだけです。",
+    "kj": "昨日スーパーで買ったのはパンと牛乳だけです。",
+    "tr": {
+      "zh": "昨天在超市买的只有面包和牛奶。",
+      "en": "All I bought at the supermarket yesterday was bread and milk."
+    },
+    "why": {
+      "zh": "线索：句末「だけ」（只有），说明东西已经全部列出来。\n规则：全部列举用「と」；「や」只举几个例子，暗示还有别的，和「だけ」矛盾。",
+      "en": "Clue: The final 「だけ」 (only) means the list is complete.\nRule: A complete list uses 「と」; 「や」 gives examples and implies more, which clashes with 「だけ」."
+    },
+    "wrong": [
+      {
+        "zh": "「や」暗示还有别的东西，和「だけ」矛盾。",
+        "en": "「や」 implies other items too, contradicting 「だけ」."
+      },
+      null,
+      {
+        "zh": "「か」是“或者”，买了的东西不能说“面包或牛奶”。",
+        "en": "「か」 means \"or\"; you can't say you bought \"bread or milk\"."
+      },
+      {
+        "zh": "「パンも ぎゅうにゅう」接不上；「も」要放在每个名词后面。",
+        "en": "「パンも ぎゅうにゅう」 doesn't connect; 「も」 would have to follow each noun."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-061",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#8"
+    ],
+    "difficulty": 2,
+    "stem": "先生は「あしたは じゅぎょうが ありません」（　）言いました。",
+    "options": [
+      "に",
+      "と",
+      "で",
+      "が"
+    ],
+    "answer": 1,
+    "full": "先生は「あしたは じゅぎょうが ありません」と言いました。",
+    "kj": "先生は「明日は授業がありません」と言いました。",
+    "tr": {
+      "zh": "老师说：“明天没有课。”",
+      "en": "The teacher said, \"There's no class tomorrow.\""
+    },
+    "why": {
+      "zh": "线索：「」里是老师说的原话，后面是「言いました」。\n规则：引用说的话用「と」：「〜と 言う」「〜と 思う」。",
+      "en": "Clue: The words in 「」 are what the teacher said, followed by 「言いました」.\nRule: A quotation takes 「と」: 「〜と 言う」, 「〜と 思う」."
+    },
+    "wrong": [
+      {
+        "zh": "「に」不能引出说话的内容。",
+        "en": "「に」 can't introduce what was said."
+      },
+      null,
+      {
+        "zh": "「で」不能引出说话的内容。",
+        "en": "「で」 can't introduce what was said."
+      },
+      {
+        "zh": "「〜が 言いました」把说的话当成说话的人，说话的人是「先生は」。",
+        "en": "「〜が 言いました」 makes the quote the speaker; the speaker is 「先生は」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-062",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#8"
+    ],
+    "difficulty": 2,
+    "stem": "山田さんは あしたの パーティーに 来ない（　）言って いました。",
+    "options": [
+      "を",
+      "に",
+      "と",
+      "で"
+    ],
+    "answer": 2,
+    "full": "山田さんは あしたの パーティーに 来ないと言って いました。",
+    "kj": "山田さんは明日のパーティーに来ないと言っていました。",
+    "tr": {
+      "zh": "山田说他不来明天的派对。",
+      "en": "Mr. Yamada said he won't come to tomorrow's party."
+    },
+    "why": {
+      "zh": "线索：「来ない」是简体句，后面是「言って いました」。\n规则：转述别人说的内容：「简体句＋と＋言う」。",
+      "en": "Clue: 「来ない」 is a plain-form sentence, followed by 「言って いました」.\nRule: Reporting what someone said is 「plain sentence + と + 言う」."
+    },
+    "wrong": [
+      {
+        "zh": "动词「来ない」后面不能直接接「を」。",
+        "en": "「を」 can't follow the verb 「来ない」 directly."
+      },
+      {
+        "zh": "「来ないに 言う」不成句。",
+        "en": "「来ないに 言う」 isn't Japanese."
+      },
+      null,
+      {
+        "zh": "「来ないで 言って」变成“不来而说”，意思不通。",
+        "en": "「来ないで 言って」 would mean \"said without coming\" — not the meaning."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-063",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#5"
+    ],
+    "difficulty": 2,
+    "stem": "かばんの 中には 本（　）ノートなどが 入って います。",
+    "options": [
+      "や",
+      "が",
+      "を",
+      "の"
+    ],
+    "answer": 0,
+    "full": "かばんの 中には 本やノートなどが 入って います。",
+    "kj": "かばんの中には本やノートなどが入っています。",
+    "tr": {
+      "zh": "包里装着书、笔记本等东西。",
+      "en": "There are books, notebooks and so on in the bag."
+    },
+    "why": {
+      "zh": "线索：句子后面有「など」（等等）。\n规则：举几个例子、还有别的，用「AやBなど」。",
+      "en": "Clue: 「など」 (and so on) comes later.\nRule: Giving a few examples among others is 「A や B など」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「本が ノート」接不上，「が」应在「など」后面。",
+        "en": "「本が ノート」 doesn't connect; 「が」 belongs after 「など」."
+      },
+      {
+        "zh": "「本を ノート」不成句。",
+        "en": "「本を ノート」 isn't Japanese."
+      },
+      {
+        "zh": "「本の ノート」是“书的笔记本”，意思不对。",
+        "en": "「本の ノート」 would mean \"the book's notebook\"."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-064",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#5"
+    ],
+    "difficulty": 2,
+    "stem": "休みの 日は へやの そうじ（　）せんたくなどを します。",
+    "options": [
+      "や",
+      "を",
+      "に",
+      "が"
+    ],
+    "answer": 0,
+    "full": "休みの 日は へやの そうじやせんたくなどを します。",
+    "kj": "休みの日は部屋の掃除や洗濯などをします。",
+    "tr": {
+      "zh": "休息日会打扫房间、洗衣服什么的。",
+      "en": "On my days off I do things like cleaning my room and laundry."
+    },
+    "why": {
+      "zh": "线索：「せんたくなどを します」，前面要列举做的事。\n规则：「AやBなど」：举出几个例子；「を」只在整组后面出现一次。",
+      "en": "Clue: 「せんたくなどを します」 — a list of chores comes before it.\nRule: 「A や B など」 lists examples; 「を」 comes once, after the whole group."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「そうじを せんたくなど」不成句；「を」只放在整组后面。",
+        "en": "「そうじを せんたくなど」 isn't Japanese; 「を」 comes after the whole group."
+      },
+      {
+        "zh": "「そうじに せんたく」不成句。",
+        "en": "「そうじに せんたく」 isn't Japanese."
+      },
+      {
+        "zh": "「そうじが せんたく」不成句。",
+        "en": "「そうじが せんたく」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-065",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#6"
+    ],
+    "difficulty": 1,
+    "stem": "日本語の じゅぎょうは 9時（　）12時まで です。",
+    "options": [
+      "に",
+      "から",
+      "で",
+      "を"
+    ],
+    "answer": 1,
+    "full": "日本語の じゅぎょうは 9時から12時まで です。",
+    "kj": "日本語の授業は9時から12時までです。",
+    "tr": {
+      "zh": "日语课从9点到12点。",
+      "en": "Japanese class is from nine to twelve."
+    },
+    "why": {
+      "zh": "线索：后面有「12時まで」（到12点）。\n规则：「AからBまで」：从 A 到 B，表示时间或地点的起点和终点。",
+      "en": "Clue: 「12時まで」 (until twelve) follows.\nRule: 「A から B まで」 = from A to B, the start and end of a time or place."
+    },
+    "wrong": [
+      {
+        "zh": "「9時に」只是时间点，和「12時まで」配不上。",
+        "en": "「9時に」 is just a point in time and doesn't pair with 「12時まで」."
+      },
+      null,
+      {
+        "zh": "「9時で」不表示起点。",
+        "en": "「9時で」 doesn't mark a starting point."
+      },
+      {
+        "zh": "时间不是宾语，不用「を」。",
+        "en": "A time isn't an object, so no 「を」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-066",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#6"
+    ],
+    "difficulty": 1,
+    "stem": "うち（　）駅まで あるいて 十分ぐらいです。",
+    "options": [
+      "で",
+      "に",
+      "を",
+      "から"
+    ],
+    "answer": 3,
+    "full": "うちから駅まで あるいて 十分ぐらいです。",
+    "kj": "家から駅まで歩いて十分ぐらいです。",
+    "tr": {
+      "zh": "从家到车站走路大约十分钟。",
+      "en": "It's about ten minutes on foot from my house to the station."
+    },
+    "why": {
+      "zh": "线索：后面有「駅まで」（到车站）。\n规则：「地点から 地点まで」：从哪里到哪里。",
+      "en": "Clue: 「駅まで」 (to the station) follows.\nRule: 「place から place まで」 = from one place to another."
+    },
+    "wrong": [
+      {
+        "zh": "「うちで」是在家做事，不表示出发点。",
+        "en": "「うちで」 is for doing something at home, not a starting point."
+      },
+      {
+        "zh": "「うちに」表示到达点，和「駅まで」矛盾。",
+        "en": "「うちに」 marks an arrival point, which clashes with 「駅まで」."
+      },
+      {
+        "zh": "「うちを」不能和「駅まで」组成“从……到……”。",
+        "en": "「うちを」 can't pair with 「駅まで」 as \"from… to…\"."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-067",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#6"
+    ],
+    "difficulty": 2,
+    "stem": "この 店は 朝 9時から 夜 10時（　）あいて います。",
+    "options": [
+      "まで",
+      "に",
+      "で",
+      "を"
+    ],
+    "answer": 0,
+    "full": "この 店は 朝 9時から 夜 10時まであいて います。",
+    "kj": "この店は朝9時から夜10時まで開いています。",
+    "tr": {
+      "zh": "这家店从早上9点开到晚上10点。",
+      "en": "This shop is open from 9 a.m. to 10 p.m."
+    },
+    "why": {
+      "zh": "线索：前面有「朝 9時から」（从早上9点）。\n规则：「AからBまで」：「から」后面配「まで」，表示持续到的终点。",
+      "en": "Clue: 「朝 9時から」 (from 9 a.m.) comes first.\nRule: 「A から B まで」: 「から」 pairs with 「まで」 for the end point."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「10時に」只是一个时间点，和「9時から」组不成范围。",
+        "en": "「10時に」 is a single point and doesn't make a range with 「9時から」."
+      },
+      {
+        "zh": "「10時で」不表示终点。",
+        "en": "「10時で」 doesn't mark an end point."
+      },
+      {
+        "zh": "时间不是宾语，不用「を」。",
+        "en": "A time isn't an object, so no 「を」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-068",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#6"
+    ],
+    "difficulty": 2,
+    "stem": "とうきょうから おおさか（　）しんかんせんで 行きました。",
+    "options": [
+      "で",
+      "を",
+      "が",
+      "まで"
+    ],
+    "answer": 3,
+    "full": "とうきょうから おおさかまでしんかんせんで 行きました。",
+    "kj": "東京から大阪まで新幹線で行きました。",
+    "tr": {
+      "zh": "从东京到大阪坐新干线去的。",
+      "en": "I went from Tokyo to Osaka by shinkansen."
+    },
+    "why": {
+      "zh": "线索：前面有「とうきょうから」（从东京）。\n规则：「から」表示起点，「まで」表示终点：「とうきょうから おおさかまで」。",
+      "en": "Clue: 「とうきょうから」 (from Tokyo) comes first.\nRule: 「から」 marks the start and 「まで」 the end: 「とうきょうから おおさかまで」."
+    },
+    "wrong": [
+      {
+        "zh": "「おおさかで」是在大阪做事，「で」已经用在「しんかんせんで」。",
+        "en": "「おおさかで」 is for doing something in Osaka; 「で」 is already on 「しんかんせんで」."
+      },
+      {
+        "zh": "「おおさかを 行く」不成句。",
+        "en": "「おおさかを 行く」 isn't Japanese."
+      },
+      {
+        "zh": "「おおさかが 行きました」变成“大阪去了”。",
+        "en": "「おおさかが 行きました」 would make Osaka go."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-069",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#4"
+    ],
+    "difficulty": 1,
+    "stem": "A「これは だれ（　）かさですか。」\nB「わたしのです。」",
+    "options": [
+      "が",
+      "を",
+      "に",
+      "の"
+    ],
+    "answer": 3,
+    "full": "A「これは だれのかさですか。」\nB「わたしのです。」",
+    "kj": "A「これは誰の傘ですか。」\nB「私のです。」",
+    "tr": {
+      "zh": "A：“这是谁的伞？” B：“是我的。”",
+      "en": "A: \"Whose umbrella is this?\" B: \"It's mine.\""
+    },
+    "why": {
+      "zh": "线索：B 回答「わたしのです」（我的）。\n规则：表示所属用「名词＋の＋名词」：「だれの かさ」（谁的伞）。",
+      "en": "Clue: B answers 「わたしのです」 (mine).\nRule: Possession is 「noun + の + noun」: 「だれの かさ」 (whose umbrella)."
+    },
+    "wrong": [
+      {
+        "zh": "「だれが かさです」不成句。",
+        "en": "「だれが かさです」 isn't Japanese."
+      },
+      {
+        "zh": "「だれを かさ」不成句。",
+        "en": "「だれを かさ」 isn't Japanese."
+      },
+      {
+        "zh": "「だれに かさ」不成句。",
+        "en": "「だれに かさ」 isn't Japanese."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-070",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#4"
+    ],
+    "difficulty": 2,
+    "stem": "みなさん、しょうかいします。こちらは わたしの 友だち（　）リンさんです。",
+    "options": [
+      "の",
+      "が",
+      "を",
+      "に"
+    ],
+    "answer": 0,
+    "full": "みなさん、しょうかいします。こちらは わたしの 友だちのリンさんです。",
+    "kj": "皆さん、紹介します。こちらは私の友達のリンさんです。",
+    "tr": {
+      "zh": "大家好，我来介绍一下。这位是我的朋友林。",
+      "en": "Everyone, let me introduce someone. This is my friend Lin."
+    },
+    "why": {
+      "zh": "线索：「友だち」和「リンさん」是同一个人。\n规则：「A＋の＋B」也能表示 A 就是 B（同位）：「友だちの リンさん」＝朋友林。",
+      "en": "Clue: 「友だち」 and 「リンさん」 are the same person.\nRule: 「A + の + B」 can also mean A is B: 「友だちの リンさん」 = my friend Lin."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「友だちが リンさんです」不成句，话题已经是「こちらは」。",
+        "en": "「友だちが リンさんです」 doesn't fit; the topic is already 「こちらは」."
+      },
+      {
+        "zh": "「友だちを」不成句。",
+        "en": "「友だちを」 doesn't fit."
+      },
+      {
+        "zh": "「友だちに リンさん」不成句。",
+        "en": "「友だちに リンさん」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-071",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#4"
+    ],
+    "difficulty": 2,
+    "stem": "わたしは 先生（　）山田さんに 日本語の 手紙を 書きました。",
+    "options": [
+      "が",
+      "を",
+      "で",
+      "の"
+    ],
+    "answer": 3,
+    "full": "わたしは 先生の山田さんに 日本語の 手紙を 書きました。",
+    "kj": "私は先生の山田さんに日本語の手紙を書きました。",
+    "tr": {
+      "zh": "我给山田老师写了一封日语信。",
+      "en": "I wrote a letter in Japanese to my teacher, Ms. Yamada."
+    },
+    "why": {
+      "zh": "线索：「先生」和「山田さん」指同一个人，后面的「に」表示写信的对象。\n规则：「职业／身份＋の＋人名」：同一个人（「先生の 山田さん」「友だちの リンさん」）。",
+      "en": "Clue: 「先生」 and 「山田さん」 are the same person; the 「に」 after them marks who the letter is to.\nRule: 「role + の + name」 refers to one person (「先生の 山田さん」, 「友だちの リンさん」)."
+    },
+    "wrong": [
+      {
+        "zh": "「先生が」做主语和「わたしは」冲突。",
+        "en": "「先生が」 as subject clashes with 「わたしは」."
+      },
+      {
+        "zh": "「手紙を」已经是宾语，「先生を」不成句。",
+        "en": "「手紙を」 is already the object; 「先生を」 doesn't fit."
+      },
+      {
+        "zh": "「先生で」不能连接两个名词。",
+        "en": "「先生で」 can't join two nouns."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-072",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#5"
+    ],
+    "difficulty": 1,
+    "stem": "わたしは コーヒーが すきです。そして、こうちゃ（　）すきです。",
+    "options": [
+      "を",
+      "も",
+      "に",
+      "で"
+    ],
+    "answer": 1,
+    "full": "わたしは コーヒーが すきです。そして、こうちゃもすきです。",
+    "kj": "私はコーヒーが好きです。そして、紅茶も好きです。",
+    "tr": {
+      "zh": "我喜欢咖啡。另外，红茶也喜欢。",
+      "en": "I like coffee. And I like tea too."
+    },
+    "why": {
+      "zh": "线索：「そして」，同样的评价加在另一样东西上。\n规则：“也”用「も」，代替「が」「は」「を」：「こうちゃも すき」。",
+      "en": "Clue: 「そして」 adds the same statement about another thing.\nRule: \"Also\" is 「も」, which replaces 「が」「は」「を」: 「こうちゃも すき」."
+    },
+    "wrong": [
+      {
+        "zh": "「すき」是形容词，不用「を」。",
+        "en": "「すき」 is an adjective, so no 「を」."
+      },
+      null,
+      {
+        "zh": "「こうちゃに すき」不成句。",
+        "en": "「こうちゃに すき」 isn't Japanese."
+      },
+      {
+        "zh": "「こうちゃで すき」不成句。",
+        "en": "「こうちゃで すき」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-073",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#5",
+      "lesson16#1"
+    ],
+    "difficulty": 2,
+    "stem": "きのうは 雨だったので、だれ（　）来ませんでした。",
+    "options": [
+      "が",
+      "も",
+      "を",
+      "に"
+    ],
+    "answer": 1,
+    "full": "きのうは 雨だったので、だれも来ませんでした。",
+    "kj": "昨日は雨だったので、誰も来ませんでした。",
+    "tr": {
+      "zh": "昨天下雨，所以谁也没来。",
+      "en": "It rained yesterday, so nobody came."
+    },
+    "why": {
+      "zh": "线索：句末是否定「来ませんでした」，没有问号。\n规则：「疑问词＋も＋否定」＝全部否定：「だれも 来ない」（谁也没来）「何も ない」。",
+      "en": "Clue: The verb is negative, 「来ませんでした」, and it isn't a question.\nRule: 「question word + も + negative」 = none at all: 「だれも 来ない」 (nobody came), 「何も ない」."
+    },
+    "wrong": [
+      {
+        "zh": "「だれが」是在问“谁”，句末没有「か」，不成疑问句。",
+        "en": "「だれが」 asks \"who\", but there's no 「か」 to make it a question."
+      },
+      null,
+      {
+        "zh": "「来る」不带宾语，不用「を」。",
+        "en": "「来る」 takes no object, so no 「を」."
+      },
+      {
+        "zh": "「だれに 来ません」不成句。",
+        "en": "「だれに 来ません」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-074",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#5"
+    ],
+    "difficulty": 2,
+    "stem": "兄（　）姉も 今 とうきょうに すんで います。",
+    "options": [
+      "が",
+      "を",
+      "も",
+      "に"
+    ],
+    "answer": 2,
+    "full": "兄も姉も 今 とうきょうに すんで います。",
+    "kj": "兄も姉も今東京に住んでいます。",
+    "tr": {
+      "zh": "哥哥和姐姐现在都住在东京。",
+      "en": "Both my brother and my sister live in Tokyo now."
+    },
+    "why": {
+      "zh": "线索：后面有「姉も」。\n规则：「AもBも」：A 和 B 都……，两个「も」成对出现。",
+      "en": "Clue: 「姉も」 follows.\nRule: 「A も B も」 = both A and B; the two 「も」 come as a pair."
+    },
+    "wrong": [
+      {
+        "zh": "「兄が 姉も」接不上；后面的「も」要求前面也用「も」。",
+        "en": "「兄が 姉も」 doesn't match; the second 「も」 calls for 「も」 here too."
+      },
+      {
+        "zh": "「住む」不带宾语，不用「を」。",
+        "en": "「住む」 takes no object, so no 「を」."
+      },
+      null,
+      {
+        "zh": "「兄に 姉も」不成句。",
+        "en": "「兄に 姉も」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-075",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 1,
+    "stem": "A「すみません、トイレは なんかい です（　）。」\nB「三かいです。」",
+    "options": [
+      "ね",
+      "よ",
+      "か",
+      "を"
+    ],
+    "answer": 2,
+    "full": "A「すみません、トイレは なんかい ですか。」\nB「三かいです。」",
+    "kj": "A「すみません、トイレは何階ですか。」\nB「三階です。」",
+    "tr": {
+      "zh": "A：“请问，洗手间在几楼？” B：“在三楼。”",
+      "en": "A: \"Excuse me, which floor is the restroom on?\" B: \"The third floor.\""
+    },
+    "why": {
+      "zh": "线索：句中有疑问词「なんかい」（几楼），B 给出答案。\n规则：疑问句句末用「か」：「〜ですか」。",
+      "en": "Clue: There's a question word, 「なんかい」 (which floor), and B answers.\nRule: A question ends in 「か」: 「〜ですか」."
+    },
+    "wrong": [
+      {
+        "zh": "「ね」用于求同意，不能和疑问词一起提问。",
+        "en": "「ね」 seeks agreement and can't ask a question-word question."
+      },
+      {
+        "zh": "「よ」是告诉对方信息，不能用来提问。",
+        "en": "「よ」 tells the listener something; it can't ask."
+      },
+      null,
+      {
+        "zh": "句末不能用「を」。",
+        "en": "「を」 can't end a sentence."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-076",
+    "rev": 1,
+    "type": "joshi",
+    "difficulty": 2,
+    "stem": "レポートは あした（　）あさって、出して ください。どちらでも いいですよ。",
+    "options": [
+      "と",
+      "や",
+      "か",
+      "も"
+    ],
+    "answer": 2,
+    "full": "レポートは あしたかあさって、出して ください。どちらでも いいですよ。",
+    "kj": "レポートは明日か明後日、出してください。どちらでもいいですよ。",
+    "tr": {
+      "zh": "报告请明天或后天交。哪天都可以。",
+      "en": "Please hand in the report tomorrow or the day after. Either is fine."
+    },
+    "why": {
+      "zh": "线索：「どちらでも いいです」（哪个都行），两天里选一天。\n规则：二选一用「AかB」（A 或 B）。",
+      "en": "Clue: 「どちらでも いいです」 (either is fine) — pick one of two days.\nRule: A choice between two is 「A か B」 (A or B)."
+    },
+    "wrong": [
+      {
+        "zh": "「あしたと あさって」变成两天都要交，和“哪天都行”矛盾。",
+        "en": "「あしたと あさって」 means on both days, contradicting \"either is fine\"."
+      },
+      {
+        "zh": "「や」是举例列举，不表示二选一。",
+        "en": "「や」 lists examples; it doesn't offer a choice."
+      },
+      null,
+      {
+        "zh": "「あしたも あさって」接不上，也不是二选一。",
+        "en": "「あしたも あさって」 doesn't connect and isn't a choice."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-077",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson16#1"
+    ],
+    "difficulty": 2,
+    "stem": "のどが かわきましたね。何（　）飲みませんか。",
+    "options": [
+      "を",
+      "が",
+      "か",
+      "に"
+    ],
+    "answer": 2,
+    "full": "のどが かわきましたね。何か飲みませんか。",
+    "kj": "喉が渇きましたね。何か飲みませんか。",
+    "tr": {
+      "zh": "口渴了吧。要不要喝点什么？",
+      "en": "I'm thirsty. Shall we drink something?"
+    },
+    "why": {
+      "zh": "线索：「〜ませんか」是邀请，不是在问“喝什么”。\n规则：「疑问词＋か」＝某个、某些：「何か」（什么东西）「だれか」（某人）。",
+      "en": "Clue: 「〜ませんか」 is an invitation, not \"what shall we drink\".\nRule: 「question word + か」 = some-: 「何か」 (something), 「だれか」 (someone)."
+    },
+    "wrong": [
+      {
+        "zh": "「何を 飲みませんか」不成立；问“喝什么”要说「何を 飲みましょうか」。",
+        "en": "「何を 飲みませんか」 doesn't work; \"what shall we drink\" is 「何を 飲みましょうか」."
+      },
+      {
+        "zh": "「何が 飲みませんか」把饮料当成喝的人。",
+        "en": "「何が 飲みませんか」 makes the drink the drinker."
+      },
+      null,
+      {
+        "zh": "「何に 飲みませんか」不成句。",
+        "en": "「何に 飲みませんか」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-078",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson16#1"
+    ],
+    "difficulty": 3,
+    "stem": "毎日 いそがしいです。今度の 休みは どこ（　）とおくへ 行きたいです。",
+    "options": [
+      "も",
+      "が",
+      "を",
+      "か"
+    ],
+    "answer": 3,
+    "full": "毎日 いそがしいです。今度の 休みは どこかとおくへ 行きたいです。",
+    "kj": "毎日忙しいです。今度の休みはどこか遠くへ行きたいです。",
+    "tr": {
+      "zh": "每天都很忙。这次休假想去个远一点的地方。",
+      "en": "Every day is busy. Next holiday I want to go somewhere far away."
+    },
+    "why": {
+      "zh": "线索：「とおくへ 行きたい」，地点还没定。\n规则：「どこか」＝某个地方（不确定）；「どこも」后面要接否定。",
+      "en": "Clue: 「とおくへ 行きたい」 — the place isn't decided.\nRule: 「どこか」 = somewhere (unspecified); 「どこも」 needs a negative after it."
+    },
+    "wrong": [
+      {
+        "zh": "「どこも」后面要接否定，这里是肯定的「行きたい」。",
+        "en": "「どこも」 needs a negative, but 「行きたい」 is positive."
+      },
+      {
+        "zh": "「どこが」不成立，想去的人是说话人。",
+        "en": "「どこが」 doesn't work; the one who wants to go is the speaker."
+      },
+      {
+        "zh": "「どこを とおくへ」不成句。",
+        "en": "「どこを とおくへ」 isn't Japanese."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-079",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson08#3"
+    ],
+    "difficulty": 1,
+    "stem": "バスは 電車（　）おそいですが、安いです。",
+    "options": [
+      "から",
+      "まで",
+      "で",
+      "より"
+    ],
+    "answer": 3,
+    "full": "バスは 電車よりおそいですが、安いです。",
+    "kj": "バスは電車より遅いですが、安いです。",
+    "tr": {
+      "zh": "公交车比电车慢，但是便宜。",
+      "en": "The bus is slower than the train, but cheaper."
+    },
+    "why": {
+      "zh": "线索：「おそい」，拿公交车和电车比较。\n规则：「AはBより＋形容词」：A 比 B 更……；「より」前面是比较的标准。",
+      "en": "Clue: 「おそい」 compares the bus with the train.\nRule: 「A は B より + adjective」 = A is more … than B; 「より」 follows the standard of comparison."
+    },
+    "wrong": [
+      {
+        "zh": "「電車から」是“从电车”，不表示比较。",
+        "en": "「電車から」 means \"from the train\", not a comparison."
+      },
+      {
+        "zh": "「電車まで」是“到电车”，不表示比较。",
+        "en": "「電車まで」 means \"up to the train\", not a comparison."
+      },
+      {
+        "zh": "「電車で」是“坐电车”，和「バスは」接不上。",
+        "en": "「電車で」 means \"by train\" and doesn't fit 「バスは」."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-080",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson08#3"
+    ],
+    "difficulty": 2,
+    "stem": "A「肉と 魚と どちらが すきですか。」\nB「肉（　）魚の ほうが すきです。」",
+    "options": [
+      "より",
+      "と",
+      "から",
+      "も"
+    ],
+    "answer": 0,
+    "full": "A「肉と 魚と どちらが すきですか。」\nB「肉より魚の ほうが すきです。」",
+    "kj": "A「肉と魚とどちらが好きですか。」\nB「肉より魚の方が好きです。」",
+    "tr": {
+      "zh": "A：“肉和鱼你更喜欢哪个？” B：“比起肉，更喜欢鱼。”",
+      "en": "A: \"Which do you like better, meat or fish?\" B: \"I like fish better than meat.\""
+    },
+    "why": {
+      "zh": "线索：「どちらが」问二选一，回答里有「魚の ほうが」。\n规则：回答比较：「BよりAの ほうが〜」（比起 B，A 更……）。",
+      "en": "Clue: 「どちらが」 asks which of two, and the answer has 「魚の ほうが」.\nRule: Answer a comparison with 「B より A の ほうが〜」 (A more than B)."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「肉と 魚の ほう」变成“肉和鱼那边”，没有比较。",
+        "en": "「肉と 魚の ほう」 would mean \"meat and fish\", with no comparison."
+      },
+      {
+        "zh": "「肉から」不表示比较。",
+        "en": "「肉から」 doesn't express comparison."
+      },
+      {
+        "zh": "「肉も 魚の ほうが」接不上。",
+        "en": "「肉も 魚の ほうが」 doesn't connect."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-081",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson08#3"
+    ],
+    "difficulty": 2,
+    "stem": "わたしは 兄（　）せが 高いです。兄は ちょっと くやしそうです。",
+    "options": [
+      "が",
+      "を",
+      "で",
+      "より"
+    ],
+    "answer": 3,
+    "full": "わたしは 兄よりせが 高いです。兄は ちょっと くやしそうです。",
+    "kj": "私は兄より背が高いです。兄はちょっと悔しそうです。",
+    "tr": {
+      "zh": "我比哥哥个子高。哥哥好像有点不甘心。",
+      "en": "I'm taller than my older brother. He seems a bit annoyed."
+    },
+    "why": {
+      "zh": "线索：「せが 高い」，拿我和哥哥比较，后面说哥哥不甘心。\n规则：「AはBより〜」：A 比 B 更……",
+      "en": "Clue: 「せが 高い」 compares me with my brother, who seems annoyed.\nRule: 「A は B より〜」 = A is more … than B."
+    },
+    "wrong": [
+      {
+        "zh": "「兄が せが」两个「が」，而且主语已经是「わたしは」。",
+        "en": "「兄が せが」 doubles 「が」, and the subject is already 「わたしは」."
+      },
+      {
+        "zh": "「高い」没有宾语，不用「を」。",
+        "en": "「高い」 has no object, so no 「を」."
+      },
+      {
+        "zh": "「兄で」不表示比较的标准。",
+        "en": "「兄で」 doesn't mark the standard of comparison."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-082",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#6"
+    ],
+    "difficulty": 2,
+    "stem": "この 店は 日曜日（　）休みです。ほかの 日は 毎日 あいて います。",
+    "options": [
+      "も",
+      "まで",
+      "ごろ",
+      "だけ"
+    ],
+    "answer": 3,
+    "full": "この 店は 日曜日だけ休みです。ほかの 日は 毎日 あいて います。",
+    "kj": "この店は日曜日だけ休みです。ほかの日は毎日開いています。",
+    "tr": {
+      "zh": "这家店只有星期天休息。其他日子每天都开。",
+      "en": "This shop is closed only on Sundays. It's open every other day."
+    },
+    "why": {
+      "zh": "线索：后句「ほかの 日は 毎日 あいて います」，休息只有一天。\n规则：限定“只”用「だけ」：「日曜日だけ」。",
+      "en": "Clue: 「ほかの 日は 毎日 あいて います」 — only one day off.\nRule: \"Only\" is 「だけ」: 「日曜日だけ」."
+    },
+    "wrong": [
+      {
+        "zh": "「日曜日も」是“星期天也休息”，暗示还有别的休息日，和后句矛盾。",
+        "en": "「日曜日も」 implies other days off too, contradicting the next sentence."
+      },
+      {
+        "zh": "「日曜日まで」是“休到星期天”，和“其他日子都开”矛盾。",
+        "en": "「日曜日まで」 means \"closed until Sunday\", contradicting the next sentence."
+      },
+      {
+        "zh": "「ごろ」用于时刻，「日曜日ごろ」不表示固定休息日。",
+        "en": "「ごろ」 is for approximate times; 「日曜日ごろ」 isn't a fixed day off."
+      },
+      null
+    ]
+  },
+  {
+    "id": "n5-js-083",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#6"
+    ],
+    "difficulty": 2,
+    "stem": "日本語の べんきょうを はじめた ばかりで、ひらがな（　）書けます。かんじは まだ 書けません。",
+    "options": [
+      "だけ",
+      "まで",
+      "より",
+      "ごろ"
+    ],
+    "answer": 0,
+    "full": "日本語の べんきょうを はじめた ばかりで、ひらがなだけ書けます。かんじは まだ 書けません。",
+    "kj": "日本語の勉強を始めたばかりで、ひらがなだけ書けます。漢字はまだ書けません。",
+    "tr": {
+      "zh": "刚开始学日语，只会写平假名。汉字还不会写。",
+      "en": "I've just started Japanese — I can only write hiragana. I can't write kanji yet."
+    },
+    "why": {
+      "zh": "线索：「はじめた ばかり」「かんじは まだ 書けません」。\n规则：只限于某样东西用「だけ」：「ひらがなだけ 書ける」。",
+      "en": "Clue: 「はじめた ばかり」 and 「かんじは まだ 書けません」.\nRule: Limiting to one thing is 「だけ」: 「ひらがなだけ 書ける」."
+    },
+    "wrong": [
+      null,
+      {
+        "zh": "「ひらがなまで」是“连平假名都”，这里不是强调范围到哪里。",
+        "en": "「ひらがなまで」 means \"even up to hiragana\", which doesn't fit."
+      },
+      {
+        "zh": "「ひらがなより」是比较，后面没有比较的内容。",
+        "en": "「ひらがなより」 is a comparison, but nothing is compared."
+      },
+      {
+        "zh": "「ごろ」用于时刻，不能接在「ひらがな」后面。",
+        "en": "「ごろ」 is for times and can't follow 「ひらがな」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-084",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#4"
+    ],
+    "difficulty": 2,
+    "stem": "A「あした 何時に 来ますか。」\nB「3時（　）そちらに 行きます。」",
+    "options": [
+      "まで",
+      "だけ",
+      "ごろ",
+      "も"
+    ],
+    "answer": 2,
+    "full": "A「あした 何時に 来ますか。」\nB「3時ごろそちらに 行きます。」",
+    "kj": "A「明日何時に来ますか。」\nB「3時ごろそちらに行きます。」",
+    "tr": {
+      "zh": "A：“你明天几点来？” B：“三点左右过去。”",
+      "en": "A: \"What time are you coming tomorrow?\" B: \"I'll come around three.\""
+    },
+    "why": {
+      "zh": "线索：问的是「何時に」（几点），回答的是时刻。\n规则：时刻的“左右”用「ごろ」（「3時ごろ」）；时间长度、数量的“大约”用「ぐらい」（「3時間ぐらい」）。",
+      "en": "Clue: The question is 「何時に」 (what time), so the answer is a clock time.\nRule: \"Around\" a clock time is 「ごろ」 (「3時ごろ」); \"about\" an amount or length is 「ぐらい」 (「3時間ぐらい」)."
+    },
+    "wrong": [
+      {
+        "zh": "「3時まで 行きます」不成立；「行く」是一下子的动作，期限要说「3時までに」。",
+        "en": "「3時まで 行きます」 doesn't work; 「行く」 is a one-off action, and a deadline would be 「3時までに」."
+      },
+      {
+        "zh": "「3時だけ」是“只有三点”，意思不通。",
+        "en": "「3時だけ」 would mean \"only three o'clock\"."
+      },
+      null,
+      {
+        "zh": "「3時も」是“三点也”，和回答几点来对不上。",
+        "en": "「3時も」 means \"three o'clock too\", which doesn't answer the question."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-085",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#4"
+    ],
+    "difficulty": 2,
+    "stem": "この かばんは 安かったです。三千円（　）で 買いました。",
+    "options": [
+      "ごろ",
+      "まで",
+      "ぐらい",
+      "から"
+    ],
+    "answer": 2,
+    "full": "この かばんは 安かったです。三千円ぐらいで 買いました。",
+    "kj": "このかばんは安かったです。三千円ぐらいで買いました。",
+    "tr": {
+      "zh": "这个包很便宜，我花了三千日元左右买的。",
+      "en": "This bag was cheap. I bought it for about 3,000 yen."
+    },
+    "why": {
+      "zh": "线索：「三千円」是价钱（数量），后面接「で 買いました」。\n规则：数量、价钱的“大约”用「ぐらい」；「ごろ」只用于时刻。",
+      "en": "Clue: 「三千円」 is a price (an amount), followed by 「で 買いました」.\nRule: \"About\" an amount or price is 「ぐらい」; 「ごろ」 is only for points in time."
+    },
+    "wrong": [
+      {
+        "zh": "「ごろ」只用于时刻，价钱用「ぐらい」。",
+        "en": "「ごろ」 is only for times; a price takes 「ぐらい」."
+      },
+      {
+        "zh": "「三千円までで」是“三千日元以内”，后面接「で 買いました」很别扭，这里说的是大约多少。",
+        "en": "「三千円までで」 means \"within 3,000 yen\" — not the approximate price meant here."
+      },
+      null,
+      {
+        "zh": "「三千円からで 買いました」不成句。",
+        "en": "「三千円からで 買いました」 isn't Japanese."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-086",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson17#4"
+    ],
+    "difficulty": 1,
+    "stem": "この クラスには 学生が 二十人（　）います。男の 学生が 少し 多いです。",
+    "options": [
+      "ごろ",
+      "まで",
+      "ぐらい",
+      "に"
+    ],
+    "answer": 2,
+    "full": "この クラスには 学生が 二十人ぐらいいます。男の 学生が 少し 多いです。",
+    "kj": "このクラスには学生が二十人ぐらいいます。男の学生が少し多いです。",
+    "tr": {
+      "zh": "这个班大约有二十个学生。男生稍多一些。",
+      "en": "There are about twenty students in this class, slightly more boys than girls."
+    },
+    "why": {
+      "zh": "线索：「二十人」是人数（数量）。\n规则：数量、时间长度的“大约”用「ぐらい」（「二十人ぐらい」「2時間ぐらい」）；「ごろ」只接时刻（「3時ごろ」）。",
+      "en": "Clue: 「二十人」 is a number of people (an amount).\nRule: \"About\" an amount or length is 「ぐらい」 (「二十人ぐらい」, 「2時間ぐらい」); 「ごろ」 only follows clock times (「3時ごろ」)."
+    },
+    "wrong": [
+      {
+        "zh": "「ごろ」只用于时刻，人数不能用「ごろ」。",
+        "en": "「ごろ」 is only for points in time, not numbers of people."
+      },
+      {
+        "zh": "「二十人まで」是“最多二十人”，和「います」描述现状接不上。",
+        "en": "「二十人まで」 means \"up to twenty\", which doesn't fit describing how many there are."
+      },
+      null,
+      {
+        "zh": "「二十人に います」不成句；人数后面不加「に」。",
+        "en": "「二十人に います」 isn't Japanese; a number of people takes no 「に」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-087",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#9"
+    ],
+    "difficulty": 2,
+    "stem": "A「すみません、この 近くに ゆうびんきょくは ありますか。」\nB「ええ、駅の 前に あります（　）。この 道を まっすぐ 行って ください。」",
+    "options": [
+      "ね",
+      "よ",
+      "か",
+      "を"
+    ],
+    "answer": 1,
+    "full": "A「すみません、この 近くに ゆうびんきょくは ありますか。」\nB「ええ、駅の 前に ありますよ。この 道を まっすぐ 行って ください。」",
+    "kj": "A「すみません、この近くに郵便局はありますか。」\nB「ええ、駅の前にありますよ。この道をまっすぐ行ってください。」",
+    "tr": {
+      "zh": "A：“请问，这附近有邮局吗？” B：“有啊，在车站前面。顺着这条路一直走。”",
+      "en": "A: \"Excuse me, is there a post office near here?\" B: \"Yes, it's in front of the station. Go straight along this road.\""
+    },
+    "why": {
+      "zh": "线索：A 不知道邮局在哪里，B 在告诉他。\n规则：告诉对方不知道的信息用「よ」；「ね」用于双方都知道、求同意。",
+      "en": "Clue: A doesn't know where the post office is, and B is telling him.\nRule: 「よ」 tells the listener something new; 「ね」 is for shared knowledge or seeking agreement."
+    },
+    "wrong": [
+      {
+        "zh": "「ね」是确认双方都知道的事，A 并不知道邮局在哪儿。",
+        "en": "「ね」 checks shared knowledge, but A doesn't know where it is."
+      },
+      null,
+      {
+        "zh": "「か」变成反问，B 已经回答了「ええ」。",
+        "en": "「か」 would turn it into a question, but B has already answered 「ええ」."
+      },
+      {
+        "zh": "句末不能用「を」。",
+        "en": "「を」 can't end a sentence."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-088",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#9"
+    ],
+    "difficulty": 2,
+    "stem": "（二人で えいがを 見た 後で）\nA「さっきの えいが、おもしろかったです（　）。」\nB「ええ、とても。また 見たいです。」",
+    "options": [
+      "よ",
+      "ね",
+      "を",
+      "の"
+    ],
+    "answer": 1,
+    "full": "（二人で えいがを 見た 後で）\nA「さっきの えいが、おもしろかったですね。」\nB「ええ、とても。また 見たいです。」",
+    "kj": "（二人で映画を見た後で）\nA「さっきの映画、面白かったですね。」\nB「ええ、とても。また見たいです。」",
+    "tr": {
+      "zh": "（两人看完电影后）A：“刚才的电影真有意思啊。” B：“是啊，非常好看。还想再看。”",
+      "en": "(After watching a film together) A: \"That film was great, wasn't it?\" B: \"Yes, really. I'd like to see it again.\""
+    },
+    "why": {
+      "zh": "线索：两个人一起看了电影，B 用「ええ」表示同意。\n规则：说双方都知道的事、希望对方同意用「ね」。\n容易错：「よ」是告诉对方不知道的事，B 也看过，不用告诉。",
+      "en": "Clue: They watched the film together, and B agrees with 「ええ」.\nRule: 「ね」 is for something both know, inviting agreement.\nTrap: 「よ」 tells the listener something new, but B saw the film too."
+    },
+    "wrong": [
+      {
+        "zh": "「よ」是告诉对方新信息，可是 B 也一起看了。",
+        "en": "「よ」 tells new information, but B watched it too."
+      },
+      null,
+      {
+        "zh": "句末不能用「を」。",
+        "en": "「を」 can't end a sentence."
+      },
+      {
+        "zh": "「ですの」不成立，敬体句末不接「の」。",
+        "en": "「ですの」 doesn't work here; a polite sentence doesn't end in 「の」."
+      }
+    ]
+  },
+  {
+    "id": "n5-js-089",
+    "rev": 1,
+    "type": "joshi",
+    "refs": [
+      "lesson02#9"
+    ],
+    "difficulty": 2,
+    "stem": "A「田中さんは どこ？」\nB「田中さんなら、もう かえった（　）。さっき 会社を 出たから。」",
+    "options": [
+      "ね",
+      "を",
+      "よ",
+      "に"
+    ],
+    "answer": 2,
+    "full": "A「田中さんは どこ？」\nB「田中さんなら、もう かえったよ。さっき 会社を 出たから。」",
+    "kj": "A「田中さんはどこ？」\nB「田中さんなら、もう帰ったよ。さっき会社を出たから。」",
+    "tr": {
+      "zh": "A：“田中在哪儿？” B：“田中的话，已经回去了哦。他刚才离开公司了。”",
+      "en": "A: \"Where's Tanaka?\" B: \"Tanaka? He's already gone home. He left the office a little while ago.\""
+    },
+    "why": {
+      "zh": "线索：A 不知道田中在哪里，B 告诉他。\n规则：把对方不知道的事告诉他，句末用「よ」。",
+      "en": "Clue: A doesn't know where Tanaka is, and B tells him.\nRule: When telling the listener something he doesn't know, end with 「よ」."
+    },
+    "wrong": [
+      {
+        "zh": "「ね」用于双方都知道的事，A 正在问，不知道田中已经回去。",
+        "en": "「ね」 is for shared knowledge, but A is asking and doesn't know."
+      },
+      {
+        "zh": "句末不能用「を」。",
+        "en": "「を」 can't end a sentence."
+      },
+      null,
+      {
+        "zh": "句末不能用「に」。",
+        "en": "「に」 can't end a sentence."
+      }
+    ]
+  }
+]

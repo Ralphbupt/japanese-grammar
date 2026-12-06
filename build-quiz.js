@@ -9,6 +9,9 @@
  *     narabe    文の文法2  stem has four slots, three [_] and one [★]; `order`
  *                         lists option indices in sentence order, the answer is
  *                         whatever lands on ★
+ *   joshi.json      particle fill-in (type joshi, ids n5-js-001): one （　）, four
+ *                   particles as options (1–4 hiragana), full + tr like bunpou,
+ *                   refs optional (verb–particle pairings have no lesson point)
  *   moji-goi*.json  vocabulary (no furigana anywhere, like the real section)
  *     kanji     漢字読み    <<漢字>> underlined in the stem, options are readings
  *     hyouki    表記       <<かな>> underlined, options are spellings
@@ -67,6 +70,7 @@ const TYPES = {
   iikae: { g: "moji", zh: "同义句", en: "Paraphrase", ja: "言い換え類義" },
   youhou: { g: "moji", zh: "词语用法", en: "Usage", ja: "用法" },
   bunpou: { g: "bunpou", zh: "文法形式", en: "Grammar form", ja: "文の文法1" },
+  joshi: { g: "bunpou", zh: "助词填空", en: "Particles", ja: "助詞" },
   narabe: { g: "bunpou", zh: "句子排序 ★", en: "Sentence order ★", ja: "文の文法2" },
   bunshou: { g: "bunpou", zh: "文章语法", en: "Grammar in a text", ja: "文章の文法" },
   short: { g: "dokkai", zh: "短文阅读", en: "Short passages", ja: "内容理解（短文）" },
@@ -84,6 +88,7 @@ const TYPES = {
 };
 const FILE_TYPES = {
   lesson: ["bunpou", "narabe"],
+  joshi: ["joshi"],
   "moji-goi": ["kanji", "hyouki", "gokeisei", "bunmyaku", "iikae", "youhou"],
   dokkai: ["bunshou", "short", "mid", "long", "tougou", "shuchou", "info"],
   choukai: ["kadai", "point", "gaiyou", "hatsuwa", "sokuji", "ctougou"],
@@ -188,7 +193,7 @@ const DOKKAI = { key: "dokkai", zh: "阅读", en: "Reading", ja: "読解" };
 const LISTENING = { max: 60, min: 19 };
 const CHOUKAI = { key: "choukai", zh: "听力", en: "Listening", ja: "聴解", listening: true, pause: { kadai: 16, point: 16, gaiyou: 16, ctougou: 16, hatsuwa: 6.5, sokuji: 6.5 } };
 const CK_SHORT = ["kadai", "point", "hatsuwa", "sokuji"], CK_LONG = ["kadai", "point", "gaiyou", "sokuji", "ctougou"];
-const GRAMMAR_TYPES = ["bunpou", "narabe", "bunshou"];
+const GRAMMAR_TYPES = ["bunpou", "joshi", "narabe", "bunshou"];
 const MOCK = {
   N5: {
     sections: [{ ...MOJI, minutes: 20, types: ["kanji", "hyouki", "bunmyaku", "iikae"] }, { ...BUNPOU, minutes: 40, types: [...GRAMMAR_TYPES, "short", "mid", "info"] }, { ...CHOUKAI, minutes: 30, types: CK_SHORT }],
@@ -368,6 +373,7 @@ function loadDir(dir, label) {
   if (ckLacking.length) CHOUKAI_WARNINGS.set(`${level}-listening`, `${level}: listening sitting left out, no audio yet for ${ckLacking.length} item(s) (${ckLacking.slice(0, 3).join(", ")}…)`);
   for (const f of fs.readdirSync(dir).sort()) {
     if (/^(lesson\d+|bunpou)\.json$/.test(f)) for (const q of read(f)) qs.push({ ...q, _file: `${level}/${f}`, _kind: "lesson" });
+    else if (f === "joshi.json") for (const q of read(f)) qs.push({ ...q, _file: `${level}/${f}`, _kind: "joshi" });
     else if (/^moji-goi(-[a-z]+)?\.json$/.test(f)) for (const q of read(f)) qs.push({ ...q, _file: `${level}/${f}`, _kind: "moji-goi" });
     else if (/^dokkai(-[a-z]+)?\.json$/.test(f)) for (const p of read(f)) {
       passages.push({ ...p, _file: `${level}/${f}` });
@@ -512,6 +518,8 @@ function validate(level, { qs, passages }, points, mock) {
     if (m && q._kind !== "dokkai" && !new RegExp(`^${m}-\\d{3}$`).test(q.id || "")) err(`id must look like ${m}-001`);
     if (!m && q._kind === "lesson" && !new RegExp(`^${lv}-l\\d{2}-\\d{3}$`).test(q.id || "")) err(`id must look like ${lv}-l05-001`);
     if (!m && q._kind === "moji-goi" && !new RegExp(`^${lv}-mg-\\d{3}$`).test(q.id || "")) err(`id must look like ${lv}-mg-001`);
+    if (!m && q._kind === "joshi" && !new RegExp(`^${lv}-js-\\d{3}$`).test(q.id || "")) err(`id must look like ${lv}-js-001`);
+    if (q._kind === "joshi" && Array.isArray(q.options) && q.options.some((o) => !/^[ぁ-ゖー]{1,4}$/.test(String(o).trim()))) err("particle options are 1–4 hiragana");
     if (seen.has(q.id)) err("duplicate id");
     seen.add(q.id);
     if (!FILE_TYPES[q._kind].includes(q.type)) err(`type "${q.type}" doesn't belong in this file`);
@@ -530,7 +538,7 @@ function validate(level, { qs, passages }, points, mock) {
       else if (!points[m[1]] || !points[m[1]][m[2]]) err(`ref ${r} points at nothing`);
     }
     if (q._kind !== "dokkai" && !isBi(q.tr)) err("tr needs zh and en");
-    if (q._kind === "lesson" && (typeof q.full !== "string" || !q.full.trim())) err("missing full sentence");
+    if ((q._kind === "lesson" || q._kind === "joshi") && (typeof q.full !== "string" || !q.full.trim())) err("missing full sentence");
     if (q.type === "narabe") {
       const slots = [...String(q.stem).matchAll(SLOT)].map((m) => m[1]);
       if (slots.length !== 4 || slots.filter((s) => s === "★").length !== 1) err("narabe stem needs three [_] and one [★]");
@@ -546,7 +554,7 @@ function validate(level, { qs, passages }, points, mock) {
       if (i !== q.answer && !isBi(w)) err(`wrong[${i}] needs zh and en`);
     });
     const stem = String(q.stem || "");
-    if (["bunpou", "bunmyaku", "gokeisei"].includes(q.type) && (stem.match(/（　）/g) || []).length !== 1) err(`${q.type} stem needs exactly one （　）`);
+    if (["bunpou", "joshi", "bunmyaku", "gokeisei"].includes(q.type) && (stem.match(/（　）/g) || []).length !== 1) err(`${q.type} stem needs exactly one （　）`);
     if (["kanji", "hyouki", "iikae", "youhou"].includes(q.type) && underlined(stem).length !== 1) err(`${q.type} stem needs exactly one <<underlined>> part`);
     if (q.type === "kanji" && Array.isArray(q.options) && q.options.some((o) => KANJI.test(o))) err("kanji options are readings — no kanji in them");
     if (q.type === "kanji" && underlined(stem).length === 1 && !KANJI.test(underlined(stem)[0])) err("kanji: the underlined word must contain kanji");
