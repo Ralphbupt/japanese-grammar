@@ -100,6 +100,7 @@ Take a [mock test](/mock-test/): the real test's item types and timing, with a s
 .sc-ok{color:var(--text-muted)}.sc-bad{color:var(--accent)}
 .sc-res{margin-top:.8rem;padding:.8rem .9rem;border-radius:10px;background:var(--chip-bg)}
 .sc-res .sc-big{font-size:1.5rem;font-weight:700;margin:0 0 .2rem}.sc-res p{margin:.25rem 0}
+.sc-res .sc-share{margin-top:.7rem;font-weight:600}
 .sc-note{font-size:.82rem;color:var(--text-muted);margin:.6rem 0 0}
 </style>
 <script>
@@ -129,6 +130,9 @@ Take a [mock test](/mock-test/): the real test's item types and timing, with a s
       { k: "gengo", zh: "言语知识（文字・语汇・语法）・阅读", en: "Language Knowledge & Reading", max: 120, min: 38, parts: [["文字・语汇", "Vocabulary", 21], ["语法", "Grammar", 17], ["阅读", "Reading", 5]] },
       { k: "choukai", zh: "听力", en: "Listening", max: 60, min: 19, parts: [["听力", "Listening", 24]] }] },
   };
+  // The 晒分 link: one thread per language on the board, the reply box opened with this
+  // estimate filled in (notes.js ?t=&say=). Empty id = no link.
+  var SHARE = { zh: "phWDFNe_vmPD", en: "kssZaLwHQy7I" };
   var KEY = "jp_score_calc", st = {};
   try { st = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { st = {}; }
   var lv = L[st.lv] ? st.lv : (L[(location.hash || "").slice(1).toUpperCase()] ? location.hash.slice(1).toUpperCase() : "N2");
@@ -156,7 +160,7 @@ Take a [mock test](/mock-test/): the real test's item types and timing, with a s
     calc();
   }
   function calc() {
-    var cfg = L[lv], total = 0, fails = [], filled = 0;
+    var cfg = L[lv], total = 0, fails = [], filled = 0, line = [];
     cfg.secs.forEach(function (s, i) {
       var c = 0, t = 0;
       s.parts.forEach(function (p, j) {
@@ -166,6 +170,7 @@ Take a [mock test](/mock-test/): the real test's item types and timing, with a s
       });
       var pts = Math.round(c / t * s.max), ok = pts >= s.min;
       total += pts;
+      line.push((zh ? s.zh.replace(/（[^）]*）/g, "") : s.en.replace(/ \(.*\)/, "")) + " " + pts);
       if (!ok) fails.push(zh ? s.zh : s.en);
       document.getElementById("sc-p" + i).innerHTML = '<span class="' + (ok ? "sc-ok" : "sc-bad") + '">' + (ok ? "✓ " : "✗ ") + "</span>" + pts + " <small>/ " + s.max + T("（线 ", " (min ") + s.min + T("）", ")") + "</small>";
     });
@@ -183,9 +188,16 @@ Take a [mock test](/mock-test/): the real test's item types and timing, with a s
         : T("总分差 ", "Short of the pass mark by ") + (-gap) + T(" 分。", " points.");
     res.innerHTML = '<p class="sc-big">' + (pass ? T("估计合格", "Likely pass") : T("估计不合格", "Likely fail")) + " · " + total + " / 180</p><p>" +
       T(lv + " 合格线 ", lv + " pass mark ") + cfg.pass + T(" 分（另需每科过单科线）。", " (plus every section minimum).") + "</p><p>" + msg + "</p>";
+    var th = SHARE[zh ? "zh" : "en"];
+    if (th) {
+      var say = lv + T(" 估分 ", " estimate: ") + total + " / 180" + T(pass ? "（估计合格）" : "（估计不合格）", pass ? " (likely pass)" : " (likely fail)") + "\n" + line.join(" · ") + "\n\n" + T("最难的是：", "The hardest part:");
+      res.innerHTML += '<p class="sc-share"><a href="' + (zh ? "/zh" : "") + "/discuss/?t=" + th + "&src=score&say=" + encodeURIComponent(say) + '" data-sc-share>' +
+        T("在讨论区晒一下你的估分，看看大家考得怎么样 →", "Share your estimate on the board and see how others did →") + "</a></p>";
+    }
     if (!sent[lv] && window.gaEvent) { sent[lv] = 1; try { window.gaEvent("score_calc", { level: lv, pass: pass ? 1 : 0 }); } catch (e) {} }
   }
   app.addEventListener("click", function (e) {
+    if (e.target.closest("[data-sc-share]") && window.gaEvent) { try { window.gaEvent("cta_click", { cta: "score-share", level: lv, page: location.pathname }); } catch (x) {} return; }
     var b = e.target.closest("[data-lv]");
     if (!b) return;
     lv = b.getAttribute("data-lv"); save(); render();
