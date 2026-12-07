@@ -3201,6 +3201,47 @@ async function main() {
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
           || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
   if (item) item.classList.add(item.closest('.sb-chips') ? 'on' : 'active');
+  // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
+  // its sidebar entry, the one being read highlighted (reader request 2026-12-07).
+  if (item && item.classList.contains('nav-item') && /^lesson/.test(item.getAttribute('data-target') || '')) {
+    var mkSub = function () {
+      var hs = [].slice.call(document.querySelectorAll('main h2.gp-head[id]')).filter(function (h) { return h.offsetParent !== null; });
+      if (hs.length < 2) return;
+      var txt = function (el) { if (!el) return ''; var c = el.cloneNode(true); [].forEach.call(c.querySelectorAll('rt,rp'), function (x) { x.remove(); }); return c.textContent.trim(); };
+      var ul = document.createElement('ul'); ul.className = 'nav-sub';
+      var links = hs.map(function (h) {
+        var sp = [].filter.call(h.querySelectorAll('[class^="lang-"]'), function (x) { return x.offsetParent !== null; })[0] || h;
+        var li = document.createElement('li'), a = document.createElement('a');
+        a.href = '#' + encodeURIComponent(h.id);
+        a.innerHTML = '<span class="ns-n"></span><span class="ns-p"></span><span class="ns-g"></span>';
+        a.children[0].textContent = txt(sp.querySelector('.gp-num')).replace('.', '');
+        a.children[1].textContent = txt(sp.querySelector('.gp-pat')) || txt(sp);
+        a.children[2].textContent = txt(sp.querySelector('.gp-gloss'));
+        a.title = txt(sp);
+        a.addEventListener('click', function () { if (window.gaEvent) window.gaEvent('sb_toc', { n: hs.indexOf(h) + 1 }); });
+        li.appendChild(a); ul.appendChild(li); return a;
+      });
+      item.parentNode.insertBefore(ul, item.nextSibling);
+      var cur = -1, box = sidebar.querySelector('.nav-scroll'), tick = false;
+      var spy = function () {
+        tick = false;
+        var k = -1;
+        for (var i = 0; i < hs.length; i++) { if (hs[i].getBoundingClientRect().top < 140) k = i; else break; }
+        if (k === cur) return;
+        if (cur >= 0) links[cur].classList.remove('on');
+        cur = k;
+        if (k < 0) return;
+        links[k].classList.add('on');
+        if (box && !sidebar.classList.contains('collapsed')) {
+          var r = links[k].getBoundingClientRect(), b = box.getBoundingClientRect();
+          if (r.top < b.top + 40 || r.bottom > b.bottom - 40) box.scrollTop += r.top - b.top - b.height / 2;
+        }
+      };
+      window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(spy); } }, { passive: true });
+      spy();
+    };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mkSub); else mkSub();
+  }
 
   function setExpanded(w, on) {
     w.classList.toggle('expanded', on);
@@ -7372,6 +7413,15 @@ body:not(.has-ai) .nav-tool-ai {
   color: var(--sidebar-hover-text); background: var(--ui-soft);
   border-left-color: var(--ui);
 }
+/* The current lesson's grammar points, under its sidebar entry. */
+#sidebar .nav-sub { list-style: none; margin: .1rem 0 .4rem; padding: 0 0 0 2.4rem; border-left: 0; }
+#sidebar .nav-sub a { display: flex; gap: .4rem; align-items: baseline; padding: .22rem .8rem .22rem .5rem; font-size: .8rem; line-height: 1.35; color: var(--sidebar-text); text-decoration: none; border-left: 2px solid var(--sidebar-border, var(--border)); white-space: nowrap; overflow: hidden; }
+#sidebar .nav-sub a:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
+#sidebar .nav-sub a.on { color: var(--sidebar-hover-text); border-left-color: var(--ui); background: var(--ui-soft); font-weight: 600; }
+#sidebar .nav-sub .ns-n { flex: none; min-width: 1.1rem; text-align: right; opacity: .7; font-variant-numeric: tabular-nums; }
+#sidebar .nav-sub .ns-p { flex: none; max-width: 70%; overflow: hidden; text-overflow: ellipsis; }
+#sidebar .nav-sub .ns-g { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; opacity: .75; font-size: .92em; }
+#sidebar.collapsed .nav-sub { display: none; }
 /* Sidebar by level (A/B nav, launched 2026-11-18): continue row, the reader's
    lists, level tag + name, a row of the level's pages, then its lessons. */
 #sidebar .nav-group { font-size: .8rem; letter-spacing: .02em; text-transform: none; padding: .55rem 1.2rem .35rem; }
