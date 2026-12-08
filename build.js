@@ -6291,7 +6291,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 
     // /speak/: an invite-only page; its script comes from the notes Worker (private), this is only the shell.
     if (NOTES_SRC) {
-      const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=4";
+      const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=5";
       // The partners' intro clips are audio/speak/intro-<id>.mp3 on the audio host, like every other mp3 (no portraits since 12-09).
       const spCss = `<style>#speak-app{margin-top:1rem}#speak-app:has(>.sp-loading)~#quiz-feedback,#speak-app:has(>.sp-loading)~.site-footer{display:none}#speak-app h2{font-size:1.05rem;margin:1.4rem 0 .6rem}
 .sp-levels{display:flex;flex-wrap:wrap;gap:.4rem}.sp-levels button{font:inherit;font-weight:600;padding:.45rem 1.1rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.sp-levels button[aria-checked=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
@@ -6306,8 +6306,8 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 .sp-log{margin:1rem 0;display:flex;flex-direction:column;gap:.6rem}.sp-line{display:flex;gap:.6rem;align-items:flex-start}.sp-line>span{flex:none;font-size:.75rem;color:var(--text-muted);padding-top:.35rem;width:2rem}.sp-line p{margin:0;padding:.5rem .8rem;border-radius:12px;background:var(--chip-bg);font-size:1.05rem;line-height:1.7}.sp-me{flex-direction:row-reverse}.sp-me>p{background:var(--ui-soft)}.sp-me>span{text-align:right}
 .sp-review h3{font-size:1rem;margin:1rem 0 .4rem}.sp-review ul{padding-left:1.2rem}.sp-review li{margin:.3rem 0}</style>`;
       const meta = {
-        en: { title: "AI Japanese Speaking Practice", desc: "Talk with an AI partner in Japanese at your JLPT level, in everyday scenes, then get feedback on what you said.", h1: "AI speaking practice", crumb: "Speaking", lead: "Pick your level and a scene, then talk with an AI partner out loud. It keeps to your level’s words and grammar; afterwards you get feedback on what you said. Beta, for invited accounts." },
-        zh: { title: "AI 日语口语陪练", desc: "按你的 JLPT 级别，在日常场景里和 AI 用日语对话，结束后给你讲评。", h1: "AI 口语陪练", crumb: "口语", lead: "选好级别和场景，开口和 AI 用日语对话。AI 只用你这个级别的词和语法；结束后给你逐句讲评。内测中，只对受邀账号开放。" },
+        en: { title: "AI Japanese Speaking Practice", desc: "Talk with an AI partner in Japanese at your JLPT level, in everyday scenes, then get feedback on what you said.", h1: "AI speaking practice", crumb: "Speaking", lead: "Pick your level and a scene, talk with an AI partner out loud, and get feedback afterwards." },
+        zh: { title: "AI 日语口语陪练", desc: "按你的 JLPT 级别，在日常场景里和 AI 用日语对话，结束后给你讲评。", h1: "AI 口语陪练", crumb: "口语", lead: "选好级别和场景，开口和 AI 用日语对话，结束后给你讲评。" },
       };
       for (const lang of PAGE_LANGS) {
         const en = lang.code === "en", v = langVariant("speak", lang), m = meta[lang.code];
