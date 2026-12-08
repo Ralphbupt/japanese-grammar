@@ -539,6 +539,8 @@ function validate(level, { qs, passages }, points, mock) {
     }
     if (q._kind !== "dokkai" && !isBi(q.tr)) err("tr needs zh and en");
     if ((q._kind === "lesson" || q._kind === "joshi") && (typeof q.full !== "string" || !q.full.trim())) err("missing full sentence");
+    // N3 and up write sentences without spaces (N5/N4 space words like the real test); a space left from joining pieces shows in the answer view and changes the audio hash.
+    if (!["n5", "n4"].includes(lv) && typeof q.full === "string" && /[^\x00-\x7f？！][ 　]+[^\x00-\x7f]/.test(q.full)) err("space inside the full sentence (N3+ write without spaces)");
     if (q.type === "narabe") {
       const slots = [...String(q.stem).matchAll(SLOT)].map((m) => m[1]);
       if (slots.length !== 4 || slots.filter((s) => s === "★").length !== 1) err("narabe stem needs three [_] and one [★]");
