@@ -777,6 +777,9 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
     }
     // Experiment groups the reader has been shown (user property, GA dimension ab).
     try { var ab = window.jpAB && window.jpAB.up(); if (ab) q['up.ab'] = ab; } catch (e) {}
+    // Opened from the installed app (PWA window / iPhone home screen) or in a browser tab:
+    // user property app + the page_view's display, so installed readers' return rate can be compared.
+    try { var dm = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone ? 'installed' : 'browser'; q['up.app'] = dm; if (name === 'page_view') q['ep.display'] = dm; } catch (e) {}
     // User properties: signed in, level last practised, streak band (quiz.js writes jp_up).
     try {
       q['up.signed_in'] = (JSON.parse(store('jp_acct')) || {}).token ? '1' : '0';
@@ -6882,9 +6885,26 @@ Each \`/lessonNN/\` page contains:
     background_color: "#fafaf8",
     theme_color: "#1a1a2e",
     id: SITE_PATH,
+    description: "JLPT N5–N1 grammar notes, 4,600+ explained practice questions, listening, mock tests, a word list and AI speaking practice. 日语语法笔记、练习题、听力、模拟题和 AI 口语陪练。",
+    categories: ["education"],
     icons: [
-      { src: `${SITE_PATH}favicon-192.png`, sizes: "192x192", type: "image/png" },
-      { src: `${SITE_PATH}favicon-512.png`, sizes: "512x512", type: "image/png" }
+      { src: `${SITE_PATH}favicon-192.png`, sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: `${SITE_PATH}favicon-512.png`, sizes: "512x512", type: "image/png", purpose: "any" },
+      // Android crops icons to a circle or squircle: a full-bleed copy with the 文 inside the safe zone.
+      { src: `${SITE_PATH}icon-maskable-192.png`, sizes: "192x192", type: "image/png", purpose: "maskable" },
+      { src: `${SITE_PATH}icon-maskable-512.png`, sizes: "512x512", type: "image/png", purpose: "maskable" }
+    ],
+    // Long-press / right-click on the installed icon. One manifest for both languages, so the names
+    // carry both; LANG_REDIRECT_JS sends a Chinese reader to the /zh/ copy of each page.
+    shortcuts: [
+      { name: "Today's practice · 今日练习", short_name: "Practice", url: `${SITE_PATH}practice/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] },
+      { name: "Word list · 背单词", short_name: "Words", url: `${SITE_PATH}words/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] },
+      { name: "AI speaking · 口语陪练", short_name: "Speaking", url: `${SITE_PATH}speak/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] }
+    ],
+    // The richer install dialog (Chrome / Edge): one wide and one narrow screenshot of the live site.
+    screenshots: [
+      { src: `${SITE_PATH}screen-wide.png`, sizes: "1280x800", type: "image/png", form_factor: "wide", label: "Pick a JLPT level and start practising" },
+      { src: `${SITE_PATH}screen-narrow.png`, sizes: "780x1688", type: "image/png", form_factor: "narrow", label: "A practice question" }
     ]
   }, null, 2), "utf-8");
 
