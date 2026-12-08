@@ -5,7 +5,7 @@
     "refs": [
       "lesson87#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "新天地での皆様のご活躍を、心より期待して（　）。",
     "options": [
       "たまりません",
@@ -121,7 +121,7 @@
     "refs": [
       "lesson87#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "夜道を無灯火で自転車に乗るのは、危険（　）。",
     "options": [
       "な限りだ",
@@ -237,7 +237,7 @@
     "refs": [
       "lesson87#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "初めて富士山の頂上から見たご来光の美しさ（　）。",
     "options": [
       "といったらありゃしなかった",
@@ -277,7 +277,7 @@
     "refs": [
       "lesson87#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "隣の工事の音が朝から晩まで続いて、うるさい（　）。",
     "options": [
       "極まりない",
@@ -292,8 +292,8 @@
       "en": "The construction next door goes on from morning till night — it's unbearably noisy."
     },
     "why": {
-      "zh": "线索：「朝から晩まで続いて」是在抱怨施工噪音，空格前是い形容词辞书形「うるさい」。\n规则：「い形容词辞书形／名词＋といったらありゃしない」＝……得要命，口语，只用于负面、抱怨：「うるさいといったらありゃしない」＝吵死了。",
-      "en": "Clue: 「朝から晩まで続いて」 is a complaint about construction noise, and the blank follows the い-adjective 「うるさい」 in its dictionary form.\nRule: 「い-adjective / noun ＋ といったらありゃしない」 = unbearably …, colloquial and used only for complaints: 「うるさいといったらありゃしない」 = it's so noisy."
+      "zh": "线索：「朝から晩まで続いて」是在抱怨施工噪音，空格前是い形容词辞书形「うるさい」。\n规则：「い形容词辞书形／名词＋といったらありゃしない」＝……得要命，口语，只用于负面、抱怨：「うるさいといったらありゃしない」＝吵死了。\n辨析：い形容词接「極まりない」要加「こと」：「うるさいこと極まりない」；「といったらありゃしない」直接接辞书形。",
+      "en": "Clue: 「朝から晩まで続いて」 is a complaint about construction noise, and the blank follows the い-adjective 「うるさい」 in its dictionary form.\nRule: 「い-adjective / noun ＋ といったらありゃしない」 = unbearably …, colloquial and used only for complaints: 「うるさいといったらありゃしない」 = it's so noisy.\nContrast: an い-adjective needs 「こと」 before 「極まりない」: 「うるさいこと極まりない」; 「といったらありゃしない」 follows the dictionary form directly."
     },
     "wrong": [
       {
@@ -353,7 +353,7 @@
     "refs": [
       "lesson87#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "お世話になった先生が退職なさると聞き、もう教えていただけないと思うと寂しい（　）。",
     "options": [
       "極まりないです",
@@ -585,7 +585,7 @@
     "refs": [
       "lesson87#6"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "あの政治家は、自分こそが次の首相にふさわしいと公言して（　）。",
     "options": [
       "しかるべきだ",
@@ -625,7 +625,7 @@
     "refs": [
       "lesson87#6"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "空港で十年ぶりに再会した二人は、（　）抱き合って泣いた。",
     "options": [
       "人目もはばからない",
@@ -640,8 +640,8 @@
       "en": "Meeting again at the airport after ten years, the two hugged and cried, not caring who saw."
     },
     "why": {
-      "zh": "线索：空格后面紧接动作「抱き合って泣いた」，空格要修饰这个动作；「人目も」是“连旁人的目光也（不顾）”。\n规则：「人目もはばからず」＝不顾旁人的目光，是「はばからない」的「ず」形，像副词一样修饰后面的动作，一次性的动作也能用。",
-      "en": "Clue: Right after the blank comes the action 「抱き合って泣いた」, so the blank must modify it; 「人目も」 means \"(not minding) even other people's eyes\".\nRule: 「人目もはばからず」 = without caring who's watching; it's the 「ず」 form of 「はばからない」, working like an adverb on the following action, even a one-off one."
+      "zh": "线索：空格后面紧接动作「抱き合って泣いた」，空格要修饰这个动作；「人目も」是“连旁人的目光也（不顾）”。\n规则：「人目もはばからず」＝不顾旁人的目光，是「はばからない」的「ず」形，像副词一样修饰后面的动作，一次性的动作也能用。\n辨析：「人目もかまわない」修饰不了动词，要说「人目もかまわず」；「〜ず」＝不…而（做），「〜ない」只能结句或修饰名词。",
+      "en": "Clue: Right after the blank comes the action 「抱き合って泣いた」, so the blank must modify it; 「人目も」 means \"(not minding) even other people's eyes\".\nRule: 「人目もはばからず」 = without caring who's watching; it's the 「ず」 form of 「はばからない」, working like an adverb on the following action, even a one-off one.\nContrast: 「人目もかまわない」 can't modify a verb — it has to be 「人目もかまわず」; the 「ず」 form means \"without …\" before an action, while 「〜ない」 ends a sentence or modifies a noun."
     },
     "wrong": [
       {
@@ -741,7 +741,7 @@
     "refs": [
       "lesson87#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "飲酒運転で事故を起こしておきながら被害者を放置して逃げるとは、無責任（　）行為と言わざるを得ない。",
     "options": [
       "ずくめの",
@@ -796,8 +796,8 @@
       "en": "The environment isn't just the government's problem. Let us each start with what we ourselves can do."
     },
     "why": {
-      "zh": "线索：空格前是意向形「始めよう」，主语是「私たち一人一人」，是向大家发出号召。\n规则：「動詞意向形＋ではないか」＝让我们……吧，用于演讲、社论里的号召，说话人自己也在内。\n辨析：「ことはない」「ものではない」接辞书形，表示“不必”“不应该”，不接意向形。",
-      "en": "Clue: before the blank is the volitional 「始めよう」, and the subject is 「私たち一人一人」 — a call to everyone.\nRule: verb volitional + 「ではないか」 = let us…!, a call in speeches and editorials that includes the speaker.\nContrast: 「ことはない」 and 「ものではない」 follow the dictionary form and mean \"no need to\" / \"shouldn't\"; they never follow the volitional."
+      "zh": "线索：空格前是意向形「始めよう」，主语是「私たち一人一人」，是向大家发出号召。\n规则：「動詞意向形＋ではないか」＝让我们……吧，用于演讲、社论里的号召，说话人自己也在内。\n辨析：「始めようではないか」＝让我们开始吧（号召）；「ではないだろう」是否定推测，接名词（「問題ではないだろう」），不接意向形；「ことはない」「ものではない」接辞书形。",
+      "en": "Clue: before the blank is the volitional 「始めよう」, and the subject is 「私たち一人一人」 — a call to everyone.\nRule: verb volitional + 「ではないか」 = let us…!, a call in speeches and editorials that includes the speaker.\nContrast: 「始めようではないか」 = let's start (a call); 「ではないだろう」 is a negative guess after a noun (「問題ではないだろう」), never after the volitional; 「ことはない」「ものではない」 follow the dictionary form."
     },
     "wrong": [
       null,

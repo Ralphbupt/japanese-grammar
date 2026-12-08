@@ -5,7 +5,7 @@
     "refs": [
       "lesson60#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "合格の知らせを聞いて、嬉しさの（　）思わず泣き出してしまった。",
     "options": [
       "末に",
@@ -85,7 +85,7 @@
     "refs": [
       "lesson60#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "子どもの将来を [_] [_] [_] [★] しまう親もいる。",
     "options": [
       "何にでも",
@@ -239,7 +239,7 @@
     "refs": [
       "lesson60#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "期待が大きかった（　）、落選したときの落胆も大きかった。",
     "options": [
       "だけあって",
@@ -254,8 +254,8 @@
       "en": "Because my hopes had been so high, the disappointment when I wasn't chosen was all the greater."
     },
     "why": {
-      "zh": "线索：前半「期待が大きかった」，后半「落胆も大きかった」，「も」表明结果与原因相称：期待越大，失望越大。\n规则：简体（普通形）＋「だけに」＝正因为……，所以（结果）更加……；结果可好可坏。",
-      "en": "Clue: 「期待が大きかった」, then 「落胆も大きかった」: the 「も」 shows the result matches the cause in size; the higher the hopes, the bigger the letdown.\nRule: Plain form ＋ 「だけに」 = precisely because…, the result is all the more…; the result can be good or bad."
+      "zh": "线索：前半「期待が大きかった」，后半「落胆も大きかった」，「も」表明结果与原因相称：期待越大，失望越大。\n规则：简体（普通形）＋「だけに」＝正因为……，所以（结果）更加……；结果可好可坏。\n辨析：「だけあって」＝不愧是，结果符合名声，用来称赞（「一流店だけあって、おいしい」）；「だけに」只说结果与原因相称，好坏都行，所以能接「落胆も大きかった」。",
+      "en": "Clue: 「期待が大きかった」, then 「落胆も大きかった」: the 「も」 shows the result matches the cause in size; the higher the hopes, the bigger the letdown.\nRule: Plain form ＋ 「だけに」 = precisely because…, the result is all the more…; the result can be good or bad.\nContrast: 「だけあって」 = living up to something, used to praise (「一流店だけあって、おいしい」); 「だけに」 only says the result matches the cause in size, good or bad, so it can lead to 「落胆も大きかった」."
     },
     "wrong": [
       {
@@ -355,7 +355,7 @@
     "refs": [
       "lesson60#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "さすが十年もプロとして活躍してきた（　）、彼の演奏は格が違う。",
     "options": [
       "ばかりに",
@@ -395,7 +395,7 @@
     "refs": [
       "lesson60#4"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "この店は評判がいい（　）、料理も接客も申し分なかった。",
     "options": [
       "わりに",
@@ -410,8 +410,8 @@
       "en": "True to its reputation, this restaurant's food and service were impeccable."
     },
     "why": {
-      "zh": "线索：「評判がいい」是期待，后面「料理も接客も申し分なかった」证明果然如此，是正面评价。\n规则：「だけあって」接简体，表示结果与名声、条件相符（名不虚传），一般用于正面。",
-      "en": "Clue: 「評判がいい」 sets an expectation, and 「料理も接客も申し分なかった」 confirms it, a positive assessment.\nRule: 「だけあって」 follows the plain form and says the result lives up to the reputation or condition; normally for positive results."
+      "zh": "线索：「評判がいい」是期待，后面「料理も接客も申し分なかった」证明果然如此，是正面评价。\n规则：「だけあって」接简体，表示结果与名声、条件相符（名不虚传），一般用于正面。\n容易错：把「申し分なかった」看成否定（不满意），于是选转折的「ものの」。「申し分ない」＝无可挑剔，是夸奖，前后方向一致。",
+      "en": "Clue: 「評判がいい」 sets an expectation, and 「料理も接客も申し分なかった」 confirms it, a positive assessment.\nRule: 「だけあって」 follows the plain form and says the result lives up to the reputation or condition; normally for positive results.\nTrap: Taking 「申し分なかった」 as negative and choosing the contrastive 「ものの」. 「申し分ない」 means flawless, which is praise, so both halves agree."
     },
     "wrong": [
       {
@@ -423,8 +423,8 @@
         "en": "「くせに」 (even though, with blame) doesn't fit praise."
       },
       {
-        "zh": "「ものの」是“虽然……但是”，后面应接相反的内容，这里前后一致。",
-        "en": "「ものの」 (although) needs a contrast, but both halves agree."
+        "zh": "「ものの」是“虽然……但是”，要求前后相反；「申し分なかった」是夸奖（无可挑剔），和「評判がいい」方向一致。",
+        "en": "「ものの」 (although) needs a contrast, but 「申し分なかった」 (flawless) is praise, in line with 「評判がいい」."
       },
       null
     ]
@@ -435,7 +435,7 @@
     "refs": [
       "lesson60#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "さすが長年 [_] [_] [★] [_]、彼女の訳は正確で読みやすい。",
     "options": [
       "だけあって",
@@ -471,7 +471,7 @@
     "refs": [
       "lesson60#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "すみません、電車が事故で止まってしまった（　）、会議に遅れてしまいました。",
     "options": [
       "からには",
@@ -551,7 +551,7 @@
     "refs": [
       "lesson60#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "ゆうべ [_] [★] [_] [_]、今朝は寝坊してしまいました。",
     "options": [
       "だから",
@@ -587,7 +587,7 @@
     "refs": [
       "lesson60#6"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "確認を怠った（　）、取引先に大きな迷惑をかけてしまった。",
     "options": [
       "だけあって",
@@ -602,8 +602,8 @@
       "en": "Just because I neglected to check, I caused our client a lot of trouble."
     },
     "why": {
-      "zh": "线索：前半是一个失误「確認を怠った」，后面是遗憾的结果「大きな迷惑をかけてしまった」（「てしまった」带后悔）。\n规则：简体（普通形）＋「ばかりに」＝就因为（这一个原因）……导致了坏结果，带后悔、遗憾的语气。",
-      "en": "Clue: The first half is a slip, 「確認を怠った」, and the second a regrettable outcome, 「大きな迷惑をかけてしまった」 (「てしまった」 adds regret).\nRule: Plain form ＋ 「ばかりに」 = just because of this one thing, something bad happened; a tone of regret."
+      "zh": "线索：前半是一个失误「確認を怠った」，后面是遗憾的结果「大きな迷惑をかけてしまった」（「てしまった」带后悔）。\n规则：简体（普通形）＋「ばかりに」＝就因为（这一个原因）……导致了坏结果，带后悔、遗憾的语气。\n辨析：「ばかりに」＝就因为……（坏结果，带后悔）；「だけあって」＝不愧是……（好结果，带称赞）；「たところで」＝即使……也没用，后面接推测，不接已经发生的事。",
+      "en": "Clue: The first half is a slip, 「確認を怠った」, and the second a regrettable outcome, 「大きな迷惑をかけてしまった」 (「てしまった」 adds regret).\nRule: Plain form ＋ 「ばかりに」 = just because of this one thing, something bad happened; a tone of regret.\nContrast: 「ばかりに」 = just because… (bad result, regret); 「だけあって」 = as you'd expect from… (good result, praise); 「たところで」 = even if… it's no use, followed by a guess, not by something that already happened."
     },
     "wrong": [
       {
@@ -627,7 +627,7 @@
     "refs": [
       "lesson60#6"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "お金がない（　）、彼は大学進学を諦めざるを得なかった。",
     "options": [
       "ばかりか",
@@ -703,7 +703,7 @@
     "refs": [
       "lesson60#7"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "時間に厳しい部長の（　）、会議には10分前に来ているだろう。",
     "options": [
       "くせに",
@@ -825,7 +825,7 @@
     "refs": [
       "lesson60#7"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "一度 [_] [★] [_] [_]、きっと最後までやり遂げるだろう。",
     "options": [
       "ことだから",
@@ -845,8 +845,8 @@
       "en": "Knowing him — once he decides something he never gives up — he'll surely see it through to the end."
     },
     "why": {
-      "zh": "线索：句尾「きっと〜だろう」是推测，又有「彼の」和「ことだから」，想到“人＋「のことだから」”（以他的为人……）。\n怎么排：「彼の＋ことだから」相连放在逗号前；「一度決めたらあきらめない」整句修饰「彼」，放在「彼の」前面，「一度」接「決めたら」。顺序：決めたら → あきらめない → 彼の → ことだから，★ 是「あきらめない」。\n容易错：把「彼の」放在最前面。描述性格的部分是修饰语，要放在「彼」前面，就像「真面目な田中さんのことだから」。",
-      "en": "Clue: 「きっと〜だろう」 at the end is a guess, and 「彼の」 with 「ことだから」 point to person ＋ 「のことだから」 (knowing what he's like).\nOrder: 「彼の ＋ ことだから」 go together before the comma; the whole clause 「一度決めたらあきらめない」 describes 「彼」, so it comes before 「彼の」, with 「一度」 leading into 「決めたら」: 決めたら → あきらめない → 彼の → ことだから. The ★ is 「あきらめない」.\nTrap: Putting 「彼の」 first. The description of his character is a modifier and goes before 「彼」, just like 「真面目な田中さんのことだから」."
+      "zh": "线索：句尾「きっと〜だろう」是推测，又有「彼の」「ことだから」，想到“人＋「のことだから」”（以他的为人……）。\n怎么排：「彼の＋ことだから」放在逗号前；「一度決めたらあきらめない」整句修饰「彼」，放在前面。顺序：決めたら → あきらめない → 彼の → ことだから，★ 是「あきらめない」。\n容易错：排成「決めたら彼のことだからあきらめない」，「あきらめない」就直接撞上逗号和「きっと」，接不上；「のことだから」要紧贴逗号。",
+      "en": "Clue: 「きっと〜だろう」 at the end is a guess, and 「彼の」 with 「ことだから」 point to person ＋ 「のことだから」 (knowing what he's like).\nOrder: 「彼の ＋ ことだから」 go right before the comma; the whole clause 「一度決めたらあきらめない」 describes 「彼」, so it comes first: 決めたら → あきらめない → 彼の → ことだから. The ★ is 「あきらめない」.\nTrap: 「決めたら彼のことだからあきらめない」 leaves 「あきらめない」 running into the comma and 「きっと」 with nothing to join them; 「のことだから」 must sit right before the comma."
     },
     "wrong": [
       null,

@@ -60,8 +60,8 @@
       "en": "What we're proposing this time is a plan in line with your requests."
     },
     "why": {
-      "zh": "线索：空格后紧跟名词「プラン」，前面是「ご要望」。\n规则：「に沿って」修饰动词；要修饰名词，改成「に沿った＋名词」（或「に沿う＋名词」），意思是“符合……的”。",
-      "en": "Clue: The blank is followed directly by the noun 「プラン」, with 「ご要望」 before it.\nRule: 「に沿って」 modifies a verb; before a noun it becomes 「に沿った ＋ noun」 (or 「に沿う ＋ noun」), \"in line with\"."
+      "zh": "线索：空格后紧跟名词「プラン」，前面是「ご要望」。\n规则：「に沿って」修饰动词；要修饰名词，改成「に沿った＋名词」（或「に沿う＋名词」），意思是“符合……的”。\n辨析：「をめぐる」＝围绕某问题争论、讨论的（「予算をめぐる議論」），后面多是「議論」「対立」「問題」；「に沿った」＝符合要求、方针的（「要望に沿ったプラン」）。",
+      "en": "Clue: The blank is followed directly by the noun 「プラン」, with 「ご要望」 before it.\nRule: 「に沿って」 modifies a verb; before a noun it becomes 「に沿った ＋ noun」 (or 「に沿う ＋ noun」), \"in line with\".\nContrast: 「をめぐる」 = surrounding an issue people argue over (「予算をめぐる議論」), usually before 「議論」「対立」「問題」; 「に沿った」 = in line with wishes or a policy (「要望に沿ったプラン」)."
     },
     "wrong": [
       {
@@ -515,7 +515,7 @@
     "refs": [
       "lesson69#5"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "外国で生活する（　）、その国の言葉は欠かせない。",
     "options": [
       "わりに",
@@ -606,8 +606,8 @@
       "en": "After six months of negotiations, the contract was finally agreed."
     },
     "why": {
-      "zh": "线索：「半年にわたる」说过程长，「ようやく」说终于有了结果。\n规则：「名词＋の末に」「动词た形＋末に」＝经过漫长、辛苦的过程最后……，结果好坏都可以。",
-      "en": "Clue: 「半年にわたる」 says the process was long, and 「ようやく」 says a result finally came.\nRule: 「Noun ＋ の末に」 / 「verb ta-form ＋ 末に」 = after a long, hard process, finally…; the result can be good or bad."
+      "zh": "线索：「半年にわたる」说过程长，「ようやく」说终于有了结果。\n规则：「名词＋の末に」「动词た形＋末に」＝经过漫长、辛苦的过程最后……，结果好坏都可以。\n辨析：「あげく」后面多是坏结果或无奈（「迷ったあげく、買わなかった」）；「末に」好坏都行，「ようやく」引出的好结果要用「末に」。",
+      "en": "Clue: 「半年にわたる」 says the process was long, and 「ようやく」 says a result finally came.\nRule: 「Noun ＋ の末に」 / 「verb ta-form ＋ 末に」 = after a long, hard process, finally…; the result can be good or bad.\nContrast: 「あげく」 usually leads to a bad or resigned end (「迷ったあげく、買わなかった」); 「末に」 takes either, so a good result brought in by 「ようやく」 needs 「末に」."
     },
     "wrong": [
       {

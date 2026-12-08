@@ -45,7 +45,7 @@
     "refs": [
       "lesson65#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "天気予報によると、明日は関東地方で大雨になる（　）。",
     "options": [
       "ということだ",
@@ -176,8 +176,8 @@
       "en": "There is still no effective treatment for this disease. Many patients are hoping that an effective drug might somehow be developed soon."
     },
     "why": {
-      "zh": "线索：引用的内容后面是「と願っている」，引号里装的应该是一个愿望。\n规则：「ない形＋ものか」＝能不能……呢，表示对难以实现之事的期盼；这里是被动形「開発される」的否定，即“能不能被研发出来”。",
-      "en": "Clue: The quoted part is followed by 「と願っている」 (hope), so what's inside the quote must be a wish.\nRule: 「nai-form ＋ ものか」 = if only… could, a hope for something hard to achieve; here it is the negative of the passive 「開発される」, \"could it be developed\"."
+      "zh": "线索：引用的内容后面是「と願っている」，引号里装的应该是一个愿望。\n规则：「ない形＋ものか」＝能不能……呢，表示对难以实现之事的期盼；这里是被动形「開発される」的否定，即“能不能被研发出来”。\n容易错：把「ものか」当成反问的“绝不……”（「負けるものか」＝绝不会输）。那是接肯定形；接「ない」形的「〜ないものか」是“能不能……就好了”的愿望。",
+      "en": "Clue: The quoted part is followed by 「と願っている」 (hope), so what's inside the quote must be a wish.\nRule: 「nai-form ＋ ものか」 = if only… could, a hope for something hard to achieve; here it is the negative of the passive 「開発される」, \"could it be developed\".\nTrap: Reading 「ものか」 as the emphatic 'no way' (「負けるものか」 = I won't lose!). That follows a positive form; after 「ない」, 「〜ないものか」 is a wish: if only… could."
     },
     "wrong": [
       null,
@@ -473,7 +473,7 @@
     "refs": [
       "lesson65#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "外国語は、たくさん [_] [★] [_] [_]。毎日使うことが大切だ。",
     "options": [
       "話せるようになる",
@@ -589,7 +589,7 @@
     "refs": [
       "lesson65#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "先ほど田中さんから電話があり、電車が止まっているので会議に30分ほど遅れる（　）。",
     "options": [
       "ことです",
@@ -604,8 +604,8 @@
       "en": "Mr. Tanaka just called — the trains have stopped, so he'll be about thirty minutes late for the meeting."
     },
     "why": {
-      "zh": "线索：「田中さんから電話があり」说明后面的内容是田中说的话，由说话人转达。\n规则：普通形＋「とのことです」＝（某人）说……／据说……，用于礼貌地转达别人的话或留言。\n辨析：「ことです」是“应该……”的建议，不是转述。",
-      "en": "Clue: 「田中さんから電話があり」 shows what follows is what Tanaka said, passed on by the speaker.\nRule: plain form ＋ 「とのことです」 = (someone) says… / I'm told…, a polite way to relay someone's words or message.\nContrast: 「ことです」 gives advice (you should…), it doesn't relay anything."
+      "zh": "线索：「田中さんから電話があり」说明后面的内容是田中说的话，由说话人转达。\n规则：普通形＋「とのことです」＝（某人）说……／据说……，用于礼貌地转达别人的话或留言。\n辨析：转述别人的话用「とのことです」或「ということです」；少了「という」的「ことです」是“最好……”的建议，不是转述。",
+      "en": "Clue: 「田中さんから電話があり」 shows what follows is what Tanaka said, passed on by the speaker.\nRule: plain form ＋ 「とのことです」 = (someone) says… / I'm told…, a polite way to relay someone's words or message.\nContrast: To pass on someone's words, use 「とのことです」 or 「ということです」; without 「という」, 「ことです」 is advice (you'd better…), not relaying."
     },
     "wrong": [
       {

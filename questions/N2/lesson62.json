@@ -5,7 +5,7 @@
     "refs": [
       "lesson62#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "この漫画は子ども（　）、大人の読者にも広く愛されている。",
     "options": [
       "に限って",
@@ -242,7 +242,7 @@
     "refs": [
       "lesson62#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この地震は建物のみならず、道路や橋（　）大きな被害をもたらした。",
     "options": [
       "にも",
@@ -318,7 +318,7 @@
     "refs": [
       "lesson62#3"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "駅前の新しい定食屋は、値段も（　）、量も多いので、学生に人気だ。",
     "options": [
       "安いくせに",
@@ -347,8 +347,8 @@
       },
       null,
       {
-        "zh": "「からといって」后面要接“并不一定……”的否定，这里是肯定。",
-        "en": "「からといって」 needs a \"doesn't necessarily…\" ending; this sentence is affirmative."
+        "zh": "「からといって」是“虽说……但并不……”，后面要接否定或转折（「安いからといって、おいしいとは限らない」）；这里只是并列两个优点，没有转折。",
+        "en": "「からといって」 means 'just because… doesn't mean…' and needs a negative or contrasting ending (「安いからといって、おいしいとは限らない」); here two strengths are simply listed."
       }
     ]
   },
@@ -358,7 +358,7 @@
     "refs": [
       "lesson62#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "この町は交通も（　）、自然も豊かで、子育てにぴったりだ。",
     "options": [
       "便利なら",
@@ -373,8 +373,8 @@
       "en": "This town is well connected and surrounded by nature too — perfect for raising kids."
     },
     "why": {
-      "zh": "线索：「交通も（　）、自然も豊かで」，两个「も」各带一个优点，是「AもXなら、BもY」的并列格局。\n规则：な形容词放进这个格局时用「なら」（「便利」→「便利なら」），い形容词才用「ければ」。前后两项一般都是好事或都是坏事。",
-      "en": "Clue: 「交通も（　）、自然も豊かで」: two 「も」, each with a strength, make the 「A も X なら、B も Y」 frame.\nRule: A na-adjective takes 「なら」 in this frame (「便利」 → 「便利なら」); 「ければ」 is for i-adjectives. The two items usually point the same way, both good or both bad."
+      "zh": "线索：「交通も（　）、自然も豊かで」，两个「も」各带一个优点，是「AもXなら、BもY」的并列格局。\n规则：な形容词放进这个格局时用「なら」（「便利」→「便利なら」），い形容词才用「ければ」。前后两项一般都是好事或都是坏事。\n容易错：「便利なら」看起来像条件“如果方便”。和「自然も」成对出现时它是并列，不是条件。",
+      "en": "Clue: 「交通も（　）、自然も豊かで」: two 「も」, each with a strength, make the 「A も X なら、B も Y」 frame.\nRule: A na-adjective takes 「なら」 in this frame (「便利」 → 「便利なら」); 「ければ」 is for i-adjectives. The two items usually point the same way, both good or both bad.\nTrap: 「便利なら」 looks like the condition 'if it's convenient'. Paired with 「自然も」, it lists; it isn't a condition."
     },
     "wrong": [
       null,
@@ -383,8 +383,8 @@
         "en": "「ばかりに」 (only because… something bad happened) doesn't fit the good result here."
       },
       {
-        "zh": "「にしては」是“就……而言，出乎意料”，“交通方便却自然丰富”说不通。",
-        "en": "「にしては」 (surprisingly for…) makes no sense: being convenient doesn't make rich nature surprising."
+        "zh": "「にしては」是“就……而言，结果出乎意料”（「子どもにしては背が高い」），后面要接意外的事；交通方便和自然丰富并不矛盾，只是并列两个优点。",
+        "en": "「にしては」 means 'for…, surprisingly' (「子どもにしては背が高い」) and needs something unexpected after it; good transport and rich nature don't clash, they are two strengths listed."
       },
       {
         "zh": "「どころか」是“别说……反而／甚至……”，要接相反或更进一步的内容，这里只是并列两个优点。",
@@ -438,7 +438,7 @@
     "refs": [
       "lesson62#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "彼女は [_] [★] [_] [_]、まさに理想の上司だ。",
     "options": [
       "人柄も",
@@ -474,7 +474,7 @@
     "refs": [
       "lesson62#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "この漢字は難しくて、日本人（　）正しく読めないことがある。",
     "options": [
       "ばかりか",
@@ -514,7 +514,7 @@
     "refs": [
       "lesson62#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "仕事が忙しすぎて、家族とゆっくり話す時間（　）ない。",
     "options": [
       "まで",
@@ -750,7 +750,7 @@
     "refs": [
       "lesson62#5"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "今年の夏の平均気温は、観測史上最も暑かった昨年（　）、二番目の高さとなった。",
     "options": [
       "に先立って",

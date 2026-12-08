@@ -85,7 +85,7 @@
     "refs": [
       "lesson76#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "父は電話を [_] [★] [_] [_] 飛び出していった。",
     "options": [
       "上着をつかんで",
@@ -121,7 +121,7 @@
     "refs": [
       "lesson76#2"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "新しいゲーム機は発売される（　）、各地の店で品切れが相次いだ。",
     "options": [
       "を皮切りに",
@@ -136,8 +136,8 @@
       "en": "As soon as the new game console went on sale, stores everywhere sold out one after another."
     },
     "why": {
-      "zh": "线索：前半句说「ゲーム機」上市，后半句是「品切れが相次いだ」，主语不同；后项是对上市的反应，而且已经发生。\n规则：辞书形（「発売される」）＋「や否や」＝A一发生，B立刻随之发生，B常是对A的反应；书面，多见于新闻，主语可以不同。",
-      "en": "Clue: The first half is about the 「ゲーム機」 going on sale, the second is 「品切れが相次いだ」: different subjects, and the second is a reaction that already happened.\nRule: dictionary form (「発売される」) ＋ 「や否や」 = the instant A happens, B follows, often as a reaction to A. Formal, typical of news; the subjects may differ."
+      "zh": "线索：前半句说「ゲーム機」上市，后半句是「品切れが相次いだ」，主语不同；后项是对上市的反应，而且已经发生。\n规则：辞书形（「発売される」）＋「や否や」＝A一发生，B立刻随之发生，B常是对A的反应；书面，多见于新闻，主语可以不同。\n辨析：「を皮切りに」接名词，说一连串事情从A开始（「東京を皮切りに全国で公演する」）；「や否や」接动词辞书形，说A一发生B就紧跟着发生。",
+      "en": "Clue: The first half is about the 「ゲーム機」 going on sale, the second is 「品切れが相次いだ」: different subjects, and the second is a reaction that already happened.\nRule: dictionary form (「発売される」) ＋ 「や否や」 = the instant A happens, B follows, often as a reaction to A. Formal, typical of news; the subjects may differ.\nContrast: 「を皮切りに」 follows a noun and marks the first of a series (「東京を皮切りに全国で公演する」); 「や否や」 follows a dictionary-form verb: the moment A happens, B follows."
     },
     "wrong": [
       {
@@ -202,12 +202,12 @@
       "lesson76#2"
     ],
     "difficulty": 2,
-    "stem": "その知らせが [_] [_] [_] [★] 問い合わせが相次いだ。",
+    "stem": "その知らせが [_] [_] [_] [★] 殺到した。",
     "options": [
       "発表される",
-      "窓口に",
+      "電話が",
       "や否や",
-      "各地の"
+      "問い合わせの"
     ],
     "order": [
       0,
@@ -215,21 +215,22 @@
       3,
       1
     ],
-    "full": "その知らせが発表されるや否や各地の窓口に問い合わせが相次いだ。",
+    "full": "その知らせが発表されるや否や問い合わせの電話が殺到した。",
     "tr": {
-      "zh": "那个消息一公布，各地的窗口就接连收到咨询。",
-      "en": "As soon as the news was announced, inquiries poured into offices everywhere."
+      "zh": "那个消息一公布，咨询电话就蜂拥而至。",
+      "en": "The moment the news was announced, a flood of calls with inquiries came in."
     },
     "why": {
-      "zh": "线索：「や否や」前面要接辞书形，选项里的「発表される」正好接在「その知らせが」后面。\n怎么排：先拼「発表される＋や否や」；后项里「各地の」修饰「窓口に」，「窓口に」再接「問い合わせが相次いだ」，说咨询涌到哪里。顺序：発表される → や否や → 各地の → 窓口に，★ 是「窓口に」。\n容易错：把「各地の」放在「窓口に」后面。「〜の」修饰紧跟在后面的名词，要说「各地の窓口」。",
-      "en": "Clue: 「や否や」 needs a dictionary form before it, and 「発表される」 follows 「その知らせが」 naturally.\nOrder: Build 「発表される ＋ や否や」 first. In the main clause 「各地の」 modifies 「窓口に」, which then goes with 「問い合わせが相次いだ」 to say where the inquiries poured in: 発表される → や否や → 各地の → 窓口に. The ★ is 「窓口に」.\nTrap: Putting 「各地の」 after 「窓口に」. 「〜の」 modifies the noun right after it: 「各地の窓口」."
+      "zh": "线索：「や否や」前面要接辞书形，选项里的「発表される」正好接在「その知らせが」后面。\n怎么排：先拼「発表される＋や否や」；后项里「問い合わせの」修饰「電話が」，「電話が」再接「殺到した」。顺序：発表される → や否や → 問い合わせの → 電話が，★ 是「電話が」。\n容易错：把「電話が」放在「問い合わせの」前面。「〜の」修饰紧跟在后面的名词，要说「問い合わせの電話」。",
+      "en": "Clue: 「や否や」 needs a dictionary form before it, and 「発表される」 follows 「その知らせが」 naturally.\nOrder: Build 「発表される ＋ や否や」 first. In the main clause 「問い合わせの」 modifies 「電話が」, which then goes with 「殺到した」: 発表される → や否や → 問い合わせの → 電話が. The ★ is 「電話が」.\nTrap: Putting 「電話が」 before 「問い合わせの」. 「〜の」 modifies the noun right after it: 「問い合わせの電話」."
     },
     "wrong": [
       null,
       null,
       null,
       null
-    ]
+    ],
+    "rev": 2
   },
   {
     "id": "n1-l76-007",
@@ -317,7 +318,7 @@
     "refs": [
       "lesson76#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "祖父は [★] [_] [_] [_] 黙り込んでしまった。",
     "options": [
       "手紙を",
@@ -470,7 +471,7 @@
     "refs": [
       "lesson76#5"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "娘が（　）、家の中がすっかり静かになってしまった。",
     "options": [
       "留学したのを皮切りに",
@@ -586,7 +587,7 @@
     "refs": [
       "lesson76#6"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "来月の札幌公演（　）、全国15都市を回るツアーが始まる。",
     "options": [
       "をきっかけに",
@@ -666,7 +667,7 @@
     "refs": [
       "lesson76#6"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この新製品は、[_] [_] [_] [★] アジア各国でも販売される予定だ。",
     "options": [
       "発売",
@@ -702,7 +703,7 @@
     "refs": [
       "lesson76#7"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "工場周辺の住民に健康被害が出る（　）、会社はようやく排水の問題を認めた。",
     "options": [
       "に至っても",
@@ -742,7 +743,7 @@
     "refs": [
       "lesson76#7"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "新しい校則では、制服の着方から靴下の色（　）、細かく定められている。",
     "options": [
       "に至るまで",
@@ -797,8 +798,8 @@
       "en": "Many of the trainees came unprepared, and as for Yamada, he didn't even bring the materials."
     },
     "why": {
-      "zh": "线索：前半句先说整体「参加者の多くが準備不足」，后半句「資料すら持ってこなかった」是其中最严重的一个人。\n规则：「名词＋に至っては」＝先说整体情况，再举出其中最极端的例子，多为负面评价，常和「すら」「さえ」一起用。",
-      "en": "Clue: The first half gives the overall picture, 「参加者の多くが準備不足」, and 「資料すら持ってこなかった」 is the worst single case.\nRule: 「noun ＋ に至っては」 = after a general statement, it singles out the most extreme case, usually negative, often with 「すら」 or 「さえ」."
+      "zh": "线索：前半句先说整体「参加者の多くが準備不足」，后半句「資料すら持ってこなかった」是其中最严重的一个人。\n规则：「名词＋に至っては」＝先说整体情况，再举出其中最极端的例子，多为负面评价，常和「すら」「さえ」一起用。\n辨析：「に至っては」接人或事物，从整体里挑出最极端的一个（「山田さんに至っては」）；「に至っても」接事态发展到的地步，“即使到了……也还……”（「倒産するに至っても反省しない」）。",
+      "en": "Clue: The first half gives the overall picture, 「参加者の多くが準備不足」, and 「資料すら持ってこなかった」 is the worst single case.\nRule: 「noun ＋ に至っては」 = after a general statement, it singles out the most extreme case, usually negative, often with 「すら」 or 「さえ」.\nContrast: 「に至っては」 follows a person or thing and picks out the most extreme case of the group (「山田さんに至っては」); 「に至っても」 follows a stage things reached: \"even when it came to …, still …\" (「倒産するに至っても反省しない」)."
     },
     "wrong": [
       {
@@ -822,7 +823,7 @@
     "refs": [
       "lesson76#7"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "赤字が [★] [_] [_] [_] 改めようとしなかった。",
     "options": [
       "なる",

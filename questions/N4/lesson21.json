@@ -46,7 +46,7 @@
     "refs": [
       "lesson21#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "A「明日は 9時から 会議ですよ。遅れない（　）ください。」\nB「はい、気をつけます。」",
     "options": [
       "ように して",
@@ -167,7 +167,7 @@
     "refs": [
       "lesson21#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "息子は 3歳に なって、ひらがなが（　）ように なりました。",
     "options": [
       "読める",
@@ -286,7 +286,7 @@
     "refs": [
       "lesson21#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "日本語を 勉強する（　）、日本に 来ました。",
     "options": [
       "ために",
@@ -348,8 +348,8 @@
       "en": "The city built a park so that children can play safely."
     },
     "why": {
-      "zh": "线索：句中有「子供が」和「市は」两个主语，碎片有可能形「遊べる」和「ように」：「〜ように」表示目的（为了让……能……）。\n怎么排：「子供が 安全に」后面接它的动词「遊べる」，再接「ように」，目的部分到这里结束；后半句是市做的事，宾语在前：「公園を 作りました」。顺序：遊べる → ように → 公園を → 作りました，★ 是「遊べる」。\n容易错：把「公園を」放到「遊べる」前面。「公園を」是「作りました」的宾语，属于后半句。",
-      "en": "Clue: There are two subjects (「子供が」 and 「市は」), and the pieces include the potential 「遊べる」 and 「ように」: 「〜ように」 for a purpose (so that … can).\nOrder: 「子供が 安全に」 is followed by its verb 「遊べる」 and then 「ように」, which closes the purpose; the second half is what the city did, object first: 「公園を 作りました」. So 遊べる → ように → 公園を → 作りました. The ★ is 「遊べる」.\nTrap: Putting 「公園を」 before 「遊べる」. 「公園を」 is the object of 「作りました」 and belongs to the second half."
+      "zh": "线索：句中有「子供が」和「市は」两个主语，碎片有可能形「遊べる」和「ように」：「〜ように」表示目的（为了让……能……）。\n怎么排：「子供が 安全に」后面接它的动词「遊べる」，再接「ように」，目的部分到这里结束；后半句是市做的事，宾语在前：「公園を 作りました」。顺序：遊べる → ように → 公園を → 作りました，★ 是「遊べる」。\n容易错：先放「公園を」。在公园玩是「公園で 遊ぶ」，「公園を」是「作りました」的宾语。",
+      "en": "Clue: There are two subjects (「子供が」 and 「市は」), and the pieces include the potential 「遊べる」 and 「ように」: 「〜ように」 for a purpose (so that … can).\nOrder: 「子供が 安全に」 is followed by its verb 「遊べる」 and then 「ように」, which closes the purpose; the second half is what the city did, object first: 「公園を 作りました」. So 遊べる → ように → 公園を → 作りました. The ★ is 「遊べる」.\nTrap: Starting with 「公園を」. Playing in a park is 「公園で 遊ぶ」, not 「公園を 遊ぶ」; 「公園を」 is the object of 「作りました」 and belongs to the second half."
     },
     "wrong": [
       null,
@@ -365,7 +365,7 @@
     "refs": [
       "lesson21#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "医者に お酒を やめる（　）言われました。",
     "options": [
       "ように",
@@ -485,7 +485,7 @@
       "lesson21#6",
       "lesson21#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "目が 悪く なって、めがねが ないと 小さい 字が（　）なりました。",
     "options": [
       "読めるように",
@@ -527,7 +527,7 @@
       "lesson21#6",
       "lesson21#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "子どもが 生まれてから、毎日 早く 家に 帰るので、夜 友だちと お酒を（　）。",
     "options": [
       "飲むように なりました",

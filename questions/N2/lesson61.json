@@ -5,7 +5,7 @@
     "refs": [
       "lesson61#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "これはあくまで私個人の意見（　）ので、参考程度に聞いてください。",
     "options": [
       "にほかならない",
@@ -45,7 +45,7 @@
     "refs": [
       "lesson61#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "私にできたのは、ほんの少しの手伝い（　）。",
     "options": [
       "に越したことはない",
@@ -161,7 +161,7 @@
     "refs": [
       "lesson61#2"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "彼女が合格できたのは、才能があったからではない。毎日欠かさず勉強を続けた（　）。",
     "options": [
       "にほかならない",
@@ -201,7 +201,7 @@
     "refs": [
       "lesson61#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この法律が作られたのは、[_] [_] [_] [★]。",
     "options": [
       "守る",
@@ -237,7 +237,7 @@
     "refs": [
       "lesson61#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "疲れがたまったときは、何も考えずにゆっくり休む（　）。",
     "options": [
       "までもない",
@@ -353,7 +353,7 @@
     "refs": [
       "lesson61#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "彼女は人目（　）、駅のホームで大声で泣き出した。",
     "options": [
       "もかまわず",
@@ -393,7 +393,7 @@
     "refs": [
       "lesson61#4"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "服が汚れる（　）、子どもたちは泥だらけになって遊んでいる。",
     "options": [
       "もかまわず",
@@ -408,13 +408,13 @@
       "en": "Not caring that their clothes are getting dirty, the children are playing and getting covered in mud."
     },
     "why": {
-      "zh": "线索：空格前是动词「汚れる」，不是名词；后面孩子们照样满身泥地玩，是不在乎衣服脏。\n规则：「もかまわず」直接接名词；接动词时要先加「の」变成名词：动词辞书形（「汚れる」「濡れる」）＋「のもかまわず」。",
-      "en": "Clue: The word before the blank is the verb 「汚れる」, not a noun; the children play in the mud regardless, not caring about dirty clothes.\nRule: 「もかまわず」 attaches straight to a noun; after a verb, add 「の」 first to turn it into one: dictionary-form verb (「汚れる」, 「濡れる」) ＋ 「のもかまわず」."
+      "zh": "线索：空格前是动词「汚れる」，不是名词；后面孩子们照样满身泥地玩，是不在乎衣服脏。\n规则：「もかまわず」直接接名词；接动词时要先加「の」变成名词：动词辞书形（「汚れる」「濡れる」）＋「のもかまわず」。\n容易错：记住「人目もかまわず」就以为「もかまわず」都能直接接。「人目」是名词；动词要先加「の」：「汚れるのもかまわず」。「にもかまわず」是和「にもかかわらず」记混了。",
+      "en": "Clue: The word before the blank is the verb 「汚れる」, not a noun; the children play in the mud regardless, not caring about dirty clothes.\nRule: 「もかまわず」 attaches straight to a noun; after a verb, add 「の」 first to turn it into one: dictionary-form verb (「汚れる」, 「濡れる」) ＋ 「のもかまわず」.\nTrap: Remembering 「人目もかまわず」 and attaching 「もかまわず」 to anything. 「人目」 is a noun; a verb needs 「の」 first: 「汚れるのもかまわず」. 「にもかまわず」 is a mix-up with 「にもかかわらず」."
     },
     "wrong": [
       {
-        "zh": "「もかまわず」不能直接接动词辞书形，要加「の」。",
-        "en": "「もかまわず」 can't attach directly to a dictionary-form verb; it needs 「の」."
+        "zh": "「もかまわず」只直接接名词（「人目もかまわず」）；「汚れる」是动词，要说「汚れるのもかまわず」。",
+        "en": "「もかまわず」 attaches straight only to a noun (「人目もかまわず」); 「汚れる」 is a verb, so it must be 「汚れるのもかまわず」."
       },
       {
         "zh": "「をものともせず」只接名词，而且表示“不畏困难”，衣服脏不是困难。",
@@ -422,8 +422,8 @@
       },
       null,
       {
-        "zh": "没有「にもかまわず」这种说法，正确形式是「（の）もかまわず」。",
-        "en": "「にもかまわず」 isn't a form; it's 「（の）もかまわず」."
+        "zh": "没有「にもかまわず」这种说法，是和「にもかかわらず」记混了；正确形式是「（の）もかまわず」。",
+        "en": "「にもかまわず」 isn't a form; it's a mix-up with 「にもかかわらず」. The form is 「（の）もかまわず」."
       }
     ]
   },
@@ -434,10 +434,10 @@
       "lesson61#4"
     ],
     "difficulty": 2,
-    "stem": "隣の住人は、[_] [_] [★] [_] 音楽を流している。",
+    "stem": "隣の住人は、[_] [_] [★] [_] 大音量で音楽を流している。",
     "options": [
-      "大音量で",
-      "のもかまわず",
+      "もかまわず",
+      "の",
       "深夜",
       "だという"
     ],
@@ -453,15 +453,16 @@
       "en": "My neighbour is playing music at full volume, never mind that it's the middle of the night."
     },
     "why": {
-      "zh": "线索：「のもかまわず」以「の」开头，前面要接一个句子；「深夜」和「だという」能组成“已经是深夜”这个句子。\n怎么排：「深夜＋だという」组成句子，再接「のもかまわず」；「大音量で」修饰后面的「流している」，放在「音楽を」前。顺序：深夜 → だという → のもかまわず → 大音量で，★ 是「のもかまわず」。\n容易错：把「大音量で」放在「深夜」前。它说的是怎么放音乐，要靠近「流している」。",
-      "en": "Clue: 「のもかまわず」 starts with 「の」, so a clause must come before it; 「深夜」 and 「だという」 make the clause \"it's the middle of the night\".\nOrder: 「深夜 ＋ だという」 form the clause, then 「のもかまわず」; 「大音量で」 describes 「流している」, so it goes just before 「音楽を」: 深夜 → だという → のもかまわず → 大音量で. The ★ is 「のもかまわず」.\nTrap: Putting 「大音量で」 before 「深夜」. It says how the music is played, so it belongs next to 「流している」."
+      "zh": "线索：有「もかまわず」，它直接接的只能是名词；「深夜＋だという」是一个句子，不是名词。\n怎么排：句子要先加「の」变成名词，再接「もかまわず」：深夜 → だという → の → もかまわず，★ 是「の」。后面的「大音量で音楽を流している」是不顾深夜做的事。\n容易错：把「の」放到「深夜」后面（「深夜の」）。「深夜だという」是完整的句子，「の」要放在整句后面，就像「汚れるのもかまわず」。",
+      "en": "Clue: 「もかまわず」 attaches straight only to a noun, and 「深夜 ＋ だという」 is a clause, not a noun.\nOrder: The clause takes 「の」 to become a noun, then 「もかまわず」: 深夜 → だという → の → もかまわず. The ★ is 「の」. What follows, 「大音量で音楽を流している」, is what's done in disregard of the hour.\nTrap: Putting 「の」 right after 「深夜」 (「深夜の」). 「深夜だという」 is a whole clause, and 「の」 goes after all of it, just like 「汚れるのもかまわず」."
     },
     "wrong": [
       null,
       null,
       null,
       null
-    ]
+    ],
+    "rev": 2
   },
   {
     "id": "n2-l61-013",
@@ -549,7 +550,7 @@
     "refs": [
       "lesson61#5"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "彼女は [★] [_] [_] [_]、世界記録を打ち立てた。",
     "options": [
       "ものともせず",
@@ -585,7 +586,7 @@
     "refs": [
       "lesson61#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "社長の発言はメディアで批判されているが、あれは会議で出た一つの案を（　）、会社としての正式な決定ではない。",
     "options": [
       "紹介するのみならず",
@@ -665,7 +666,7 @@
     "refs": [
       "lesson61#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "どんなに優れたアイデアも、形にしなければただの思いつき（　）。",
     "options": [
       "に限る",

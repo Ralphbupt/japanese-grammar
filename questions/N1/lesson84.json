@@ -45,7 +45,7 @@
     "refs": [
       "lesson84#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "地元の皆さんの協力なしには、（　）。",
     "options": [
       "この大会は大成功を収めた",
@@ -121,7 +121,7 @@
     "refs": [
       "lesson84#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "リスクを取る（　）、大きな成果を得ることはできない。",
     "options": [
       "なしに",
@@ -176,8 +176,8 @@
       "en": "For thirty years he worked on quietly without taking a single day off."
     },
     "why": {
-      "zh": "线索：前面是「三十年間、一日も休む」，后面「黙々と働き続けた」是已经发生的肯定事实。\n规则：单纯叙述“没做A就做了B”这个事实，用「动词辞书形＋ことなく」：「一日も休むことなく働き続けた」。",
-      "en": "Clue: Before the blank is 「三十年間、一日も休む」, and 「黙々と働き続けた」 is a positive fact that happened.\nRule: To simply narrate \"B happened without A\", use 「dictionary form ＋ ことなく」: 「一日も休むことなく働き続けた」."
+      "zh": "线索：前面是「三十年間、一日も休む」，后面「黙々と働き続けた」是已经发生的肯定事实。\n规则：单纯叙述“没做A就做了B”这个事实，用「动词辞书形＋ことなく」：「一日も休むことなく働き続けた」。\n辨析：「ことなく」＝没有…就…（叙述事实）；「ことなしには」＝不…就不能…，后面必须接否定（「努力することなしには成功できない」）。",
+      "en": "Clue: Before the blank is 「三十年間、一日も休む」, and 「黙々と働き続けた」 is a positive fact that happened.\nRule: To simply narrate \"B happened without A\", use 「dictionary form ＋ ことなく」: 「一日も休むことなく働き続けた」.\nContrast: 「ことなく」 = without doing … (a plain fact); 「ことなしには」 = unless …, … can't, so a negative must follow (「努力することなしには成功できない」)."
     },
     "wrong": [
       {
@@ -252,8 +252,8 @@
       "en": "The final scene of this film is bound to move everyone who sees it."
     },
     "why": {
-      "zh": "线索：主语是作品「この映画のラストシーン」，受影响的是别人「見る者の胸」，句尾「だろう」是推断。\n规则：「ない形去掉ない＋ずにはおかない」（「打たずにはおかない」）＝必然会……；主语是作品、事件等事物，后面是让别人产生感情或反应的动词。",
-      "en": "Clue: The subject is a work, 「この映画のラストシーン」, the ones affected are others (「見る者の胸」), and 「だろう」 makes it a prediction.\nRule: 「ない-form minus ない ＋ ずにはおかない」 (「打たずにはおかない」) = is bound to. The subject is a thing such as a work or an event, and the verb is something it does to other people's feelings."
+      "zh": "线索：主语是作品「この映画のラストシーン」，受影响的是别人「見る者の胸」，句尾「だろう」是推断。\n规则：「ない形去掉ない＋ずにはおかない」（「打たずにはおかない」）＝必然会……；主语是作品、事件等事物，后面是让别人产生感情或反应的动词。\n辨析：「ずにはいられない」＝我自己忍不住（主语是人）；「ずにはおかない」＝某事物必然让人…（主语是作品、事件）。",
+      "en": "Clue: The subject is a work, 「この映画のラストシーン」, the ones affected are others (「見る者の胸」), and 「だろう」 makes it a prediction.\nRule: 「ない-form minus ない ＋ ずにはおかない」 (「打たずにはおかない」) = is bound to. The subject is a thing such as a work or an event, and the verb is something it does to other people's feelings.\nContrast: 「ずにはいられない」 = I can't help … (a person's own urge); 「ずにはおかない」 = is bound to make people … (a work or event as subject)."
     },
     "wrong": [
       {
@@ -277,7 +277,7 @@
     "refs": [
       "lesson84#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "その漫才があまりにおかしくて、思わず声を出して（　）。",
     "options": [
       "笑わずにはおかなかった",
@@ -292,8 +292,8 @@
       "en": "The comedy routine was so funny that I couldn't help laughing out loud."
     },
     "why": {
-      "zh": "线索：「あまりにおかしくて」「思わず」，笑的是说话人自己，是忍不住的冲动。\n规则：自己的感情、动作压不住时，用「ない形去掉ない＋ずにはいられない」（「笑わずにはいられない」），过去用「ずにはいられなかった」。",
-      "en": "Clue: 「あまりにおかしくて」 and 「思わず」: the one laughing is the speaker, unable to hold it in.\nRule: When your own feeling or action can't be held back, use 「ない-form minus ない ＋ ずにはいられない」 (「笑わずにはいられない」); in the past, 「ずにはいられなかった」."
+      "zh": "线索：「あまりにおかしくて」「思わず」，笑的是说话人自己，是忍不住的冲动。\n规则：自己的感情、动作压不住时，用「ない形去掉ない＋ずにはいられない」（「笑わずにはいられない」），过去用「ずにはいられなかった」。\n辨析：「笑わずにはいられない」＝自己忍不住笑；「ずにはおかない」说的是事物必然引起别人的反应（「この漫才は客を笑わせずにはおかない」）。",
+      "en": "Clue: 「あまりにおかしくて」 and 「思わず」: the one laughing is the speaker, unable to hold it in.\nRule: When your own feeling or action can't be held back, use 「ない-form minus ない ＋ ずにはいられない」 (「笑わずにはいられない」); in the past, 「ずにはいられなかった」.\nContrast: 「笑わずにはいられない」 = I couldn't help laughing; 「ずにはおかない」 is a thing bound to cause a reaction in others (「この漫才は客を笑わせずにはおかない」)."
     },
     "wrong": [
       {
@@ -393,7 +393,7 @@
     "refs": [
       "lesson84#4"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "部下の不正を見逃していたとなれば、課長も監督責任を（　）だろう。",
     "options": [
       "問われずにはおかない",
@@ -585,7 +585,7 @@
     "refs": [
       "lesson84#6"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "業績の悪化により、同社は海外事業からの撤退（　）。",
     "options": [
       "を余儀なくさせた",
@@ -600,8 +600,8 @@
       "en": "Because of worsening results, the company was forced to pull out of its overseas business."
     },
     "why": {
-      "zh": "线索：主语是「同社は」，原因是「業績の悪化により」，被迫做的是「撤退」。\n规则：「名词＋を余儀なくされる」＝因客观情况被迫……；主语是被迫的一方（「同社は」），前面是「撤退」「中止」等行为名词。",
-      "en": "Clue: The subject is 「同社は」, the cause is 「業績の悪化により」, and what it was forced into is 「撤退」.\nRule: 「noun ＋ を余儀なくされる」 = be forced by circumstances into …. The subject is the party forced (「同社は」), and the noun is an action like 「撤退」 or 「中止」."
+      "zh": "线索：主语是「同社は」，原因是「業績の悪化により」，被迫做的是「撤退」。\n规则：「名词＋を余儀なくされる」＝因客观情况被迫……；主语是被迫的一方（「同社は」），前面是「撤退」「中止」等行为名词。\n辨析：看主语：被迫的一方作主语用「余儀なくされる」（「同社は撤退を余儀なくされた」）；原因作主语才用「させる」（「不況が同社に撤退を余儀なくさせた」）。",
+      "en": "Clue: The subject is 「同社は」, the cause is 「業績の悪化により」, and what it was forced into is 「撤退」.\nRule: 「noun ＋ を余儀なくされる」 = be forced by circumstances into …. The subject is the party forced (「同社は」), and the noun is an action like 「撤退」 or 「中止」.\nContrast: check the subject: the party forced takes 「余儀なくされる」 (「同社は撤退を余儀なくされた」); only a cause as subject takes 「させる」 (「不況が同社に撤退を余儀なくさせた」)."
     },
     "wrong": [
       {
@@ -625,7 +625,7 @@
     "refs": [
       "lesson84#6"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "度重なるけがが、彼に現役引退を余儀なく（　）。",
     "options": [
       "された",
@@ -640,8 +640,8 @@
       "en": "Repeated injuries forced him to retire from competition."
     },
     "why": {
-      "zh": "线索：主语是原因「度重なるけがが」，被迫的人用「彼に」表示。\n规则：「原因が＋人に＋名词を余儀なくさせる」＝迫使某人……；主语是造成局面的原因时，用主动的「させる」。",
-      "en": "Clue: The subject is the cause, 「度重なるけがが」, and the person forced is marked with 「に」: 「彼に」.\nRule: 「cause が ＋ person に ＋ noun を余儀なくさせる」 = force someone into …. When the subject is the cause of the situation, use the active 「させる」."
+      "zh": "线索：主语是原因「度重なるけがが」，被迫的人用「彼に」表示。\n规则：「原因が＋人に＋名词を余儀なくさせる」＝迫使某人……；主语是造成局面的原因时，用主动的「させる」。\n辨析：「彼は引退を余儀なくされた」（人作主语，被动）↔「けがが彼に引退を余儀なくさせた」（原因作主语，主动）；看到「〜が」＋「人に」就用「させた」。",
+      "en": "Clue: The subject is the cause, 「度重なるけがが」, and the person forced is marked with 「に」: 「彼に」.\nRule: 「cause が ＋ person に ＋ noun を余儀なくさせる」 = force someone into …. When the subject is the cause of the situation, use the active 「させる」.\nContrast: 「彼は引退を余儀なくされた」 (person as subject, passive) vs 「けがが彼に引退を余儀なくさせた」 (cause as subject, active); with 「〜が」 + 「person に」, use 「させた」."
     },
     "wrong": [
       {
@@ -701,7 +701,7 @@
     "refs": [
       "lesson84#3"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "戦場に取り残された市民の姿を克明に描いたこの記録映画は、見る者の胸に平和の尊さを強く（　）。",
     "options": [
       "訴えかけるまでもない",

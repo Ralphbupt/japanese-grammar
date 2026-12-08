@@ -60,8 +60,8 @@
       "en": "Given how cheap the rent is, you can't expect the convenience of a station-front area, but it's a quiet, pleasant town."
     },
     "why": {
-      "zh": "线索：「家賃の安さを考えれば」给出条件，后面「が」转折夸小镇安静，前半句说的是得不到的东西，空格前是「望む」。\n规则：「望むべくもない」＝根本谈不上、不可奢望，因为客观条件不允许；「べくもない」主要和「知る・望む・比べる・疑う」搭配。",
-      "en": "Clue: 「家賃の安さを考えれば」 sets the condition, and after 「が」 the town is praised as quiet, so the first half names something you can't have; the blank follows 「望む」.\nRule: 「望むべくもない」 = out of the question, because the conditions rule it out; 「べくもない」 goes mainly with 「知る・望む・比べる・疑う」."
+      "zh": "线索：「家賃の安さを考えれば」给出条件，后面「が」转折夸小镇安静，前半句说的是得不到的东西，空格前是「望む」。\n规则：「望むべくもない」＝根本谈不上、不可奢望，因为客观条件不允许；「べくもない」主要和「知る・望む・比べる・疑う」搭配。\n辨析：「べくもない」＝想…也不可能（「望むべくもない」）；「までだ」是“大不了…就是了”的决心，「に足る」是“值得…”，都表达不出“得不到”。",
+      "en": "Clue: 「家賃の安さを考えれば」 sets the condition, and after 「が」 the town is praised as quiet, so the first half names something you can't have; the blank follows 「望む」.\nRule: 「望むべくもない」 = out of the question, because the conditions rule it out; 「べくもない」 goes mainly with 「知る・望む・比べる・疑う」.\nContrast: 「べくもない」 = can't even hope to (「望むべくもない」); 「までだ」 is a resolve (\"I'll just …\"), 「に足る」 means \"worth …\"; neither says \"out of reach\"."
     },
     "wrong": [
       {
@@ -176,8 +176,8 @@
       "en": "Rather than forcing the plan through and ignoring residents, the city ought first to explain it properly."
     },
     "why": {
-      "zh": "线索：前半句批评「計画を強行する」的做法，后面「まずは市から十分な説明があって」是市政府本来该做的事，空格前是て形「あって」。\n规则：「て形＋しかるべきだ」＝理应……、……才对；「説明があってしかるべきだ」＝理应有说明，暗含“现在还没有”的不满。",
-      "en": "Clue: The first half criticises 「計画を強行する」, and 「まずは市から十分な説明があって」 is what the city should have done; the blank follows the て-form 「あって」.\nRule: 「て-form ＋ しかるべきだ」 = ought by rights to …; 「説明があってしかるべきだ」 = there should be an explanation, implying there hasn't been one."
+      "zh": "线索：前半句批评「計画を強行する」的做法，后面「まずは市から十分な説明があって」是市政府本来该做的事，空格前是て形「あって」。\n规则：「て形＋しかるべきだ」＝理应……、……才对；「説明があってしかるべきだ」＝理应有说明，暗含“现在还没有”的不满。\n辨析：「〜てしかるべきだ」＝理应…；「にほかならない」＝正是…，接名词：「努力の結果にほかならない」。",
+      "en": "Clue: The first half criticises 「計画を強行する」, and 「まずは市から十分な説明があって」 is what the city should have done; the blank follows the て-form 「あって」.\nRule: 「て-form ＋ しかるべきだ」 = ought by rights to …; 「説明があってしかるべきだ」 = there should be an explanation, implying there hasn't been one.\nContrast: 「〜てしかるべきだ」 = ought to …; 「にほかならない」 = is nothing but, after a noun: 「努力の結果にほかならない」."
     },
     "wrong": [
       {
@@ -277,7 +277,7 @@
     "refs": [
       "lesson86#3"
     ],
-    "difficulty": 3,
+    "difficulty": 1,
     "stem": "利益を優先して点検を怠り、多くの犠牲者を出した。これが人災（　）。",
     "options": [
       "ではあるまいし",
@@ -469,7 +469,7 @@
     "refs": [
       "lesson86#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "報酬次第では、その依頼を（　）。",
     "options": [
       "引き受けないではすまない",
@@ -484,8 +484,8 @@
       "en": "Depending on the fee, I might just take on that job."
     },
     "why": {
-      "zh": "线索：「報酬次第では」提出条件：报酬合适才可能接，说话人的态度有所保留。\n规则：「动词ない形＋ないものでもない」＝也并非不……，双重否定表示消极的肯定，常和「〜ば」「次第では」等条件一起用：「引き受けないものでもない」。",
-      "en": "Clue: 「報酬次第では」 sets a condition: only with the right fee might the speaker accept, so the attitude is guarded.\nRule: 「ない-form stem ＋ ないものでもない」 = it's not that I wouldn't …, a double negative giving a reluctant yes, often with a condition like 「〜ば」 or 「次第では」: 「引き受けないものでもない」."
+      "zh": "线索：「報酬次第では」提出条件：报酬合适才可能接，说话人的态度有所保留。\n规则：「动词ない形＋ないものでもない」＝也并非不……，双重否定表示消极的肯定，常和「〜ば」「次第では」等条件一起用：「引き受けないものでもない」。\n辨析：「引き受けないものでもない」＝也不是不能接（有条件）；「ずにはおかない」＝必然会…，没有保留：「この作品は人を感動させずにはおかない」。",
+      "en": "Clue: 「報酬次第では」 sets a condition: only with the right fee might the speaker accept, so the attitude is guarded.\nRule: 「ない-form stem ＋ ないものでもない」 = it's not that I wouldn't …, a double negative giving a reluctant yes, often with a condition like 「〜ば」 or 「次第では」: 「引き受けないものでもない」.\nContrast: 「引き受けないものでもない」 = I might take it on (conditional); 「ずにはおかない」 = is bound to, no reservation: 「この作品は人を感動させずにはおかない」."
     },
     "wrong": [
       {
@@ -509,7 +509,7 @@
     "refs": [
       "lesson86#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "はっきりとは言えないが、最近、彼に避けられている（　）。",
     "options": [
       "気がしないではすまない",
@@ -524,8 +524,8 @@
       "en": "I can't say for sure, but lately I somehow get the feeling he's avoiding me."
     },
     "why": {
-      "zh": "线索：「はっきりとは言えないが」表示只是隐约的感觉，选项都是「気がする」的变化。\n规则：「动词ない形＋ないでもない」＝多少有点……，保留的肯定，常接感觉、理解类动词；「気がしないでもない」＝总觉得好像有点……，是固定说法。",
-      "en": "Clue: 「はっきりとは言えないが」 marks a vague feeling, and every option is built on 「気がする」.\nRule: 「ない-form stem ＋ ないでもない」 = somewhat, a little, a hedged yes, typically with verbs of feeling or understanding; 「気がしないでもない」 = I sort of feel that …, a set phrase."
+      "zh": "线索：「はっきりとは言えないが」表示只是隐约的感觉，选项都是「気がする」的变化。\n规则：「动词ない形＋ないでもない」＝多少有点……，保留的肯定，常接感觉、理解类动词；「気がしないでもない」＝总觉得好像有点……，是固定说法。\n辨析：「気がしてならない」＝强烈地觉得（「てやまない」不接「気がする」）；「気がしないでもない」＝隐约觉得，和「はっきりとは言えない」相配。",
+      "en": "Clue: 「はっきりとは言えないが」 marks a vague feeling, and every option is built on 「気がする」.\nRule: 「ない-form stem ＋ ないでもない」 = somewhat, a little, a hedged yes, typically with verbs of feeling or understanding; 「気がしないでもない」 = I sort of feel that …, a set phrase.\nContrast: 「気がしてならない」 = I can't shake the feeling (「てやまない」 never follows 「気がする」); 「気がしないでもない」 = I vaguely feel, matching 「はっきりとは言えない」."
     },
     "wrong": [
       {
@@ -600,8 +600,8 @@
       "en": "However precious the documents, once they burn in a fire, that's the end of them. That's exactly why we need to digitise them soon."
     },
     "why": {
-      "zh": "线索：「どれほど貴重な資料でも」和空格前的「焼けて」，说再珍贵的资料一旦烧掉也就什么都没了，所以后句说要尽早数字化。\n规则：「动词ば形＋それまでだ」＝一旦……就一切都完了，常与「どれほど／いくら〜ても」呼应；最常见的是「〜てしまえばそれまでだ」。",
-      "en": "Clue: 「どれほど貴重な資料でも」 and 「焼けて」 before the blank say that however precious the documents are, once burned they're gone, hence the call to digitise early.\nRule: 「ば-form ＋ それまでだ」 = once …, that's the end of it, often paired with 「どれほど／いくら〜ても」; the most common shape is 「〜てしまえばそれまでだ」."
+      "zh": "线索：「どれほど貴重な資料でも」和空格前的「焼けて」，说再珍贵的资料一旦烧掉也就什么都没了，所以后句说要尽早数字化。\n规则：「动词ば形＋それまでだ」＝一旦……就一切都完了，常与「どれほど／いくら〜ても」呼应；最常见的是「〜てしまえばそれまでだ」。\n辨析：「べくもない」＝想…也不可能，接「望む・知る」（「知るべくもない」）；「焼けてしまえばそれまでだ」＝烧了就全完了。",
+      "en": "Clue: 「どれほど貴重な資料でも」 and 「焼けて」 before the blank say that however precious the documents are, once burned they're gone, hence the call to digitise early.\nRule: 「ば-form ＋ それまでだ」 = once …, that's the end of it, often paired with 「どれほど／いくら〜ても」; the most common shape is 「〜てしまえばそれまでだ」.\nContrast: 「べくもない」 = there's no way to, with 「望む・知る」 (「知るべくもない」); 「焼けてしまえばそれまでだ」 = once burned, it's all over."
     },
     "wrong": [
       {
@@ -640,8 +640,8 @@
       "en": "You could just say \"it's the way things are going\" and leave it there, but behind the shopping street's decline lay the authorities' inaction too."
     },
     "why": {
-      "zh": "线索：空格前是「『時代の流れだ』と言って」，后面接「が」，再说出另一个原因「行政の無策もあった」。\n规则：「〜と言ってしまえばそれまでだが」＝用一句话概括的话就没什么好说了，但……；是「ばそれまでだ」的固定用法，「が」后面引出说话人真正想说的话。",
-      "en": "Clue: The blank follows 「『時代の流れだ』と言って」 and is followed by 「が」, which leads to another cause: 「行政の無策もあった」.\nRule: 「〜と言ってしまえばそれまでだが」 = put that way, there's nothing more to say, but …; a set use of 「ばそれまでだ」, where 「が」 introduces what the speaker really wants to say."
+      "zh": "线索：空格前是「『時代の流れだ』と言って」，后面接「が」，再说出另一个原因「行政の無策もあった」。\n规则：「〜と言ってしまえばそれまでだが」＝用一句话概括的话就没什么好说了，但……；是「ばそれまでだ」的固定用法，「が」后面引出说话人真正想说的话。\n辨析：「〜に足りない」只见于「取るに足りない」等，「しまうに足りない」不成立；「たら最後」讲严重后果，不是“一句话概括”。",
+      "en": "Clue: The blank follows 「『時代の流れだ』と言って」 and is followed by 「が」, which leads to another cause: 「行政の無策もあった」.\nRule: 「〜と言ってしまえばそれまでだが」 = put that way, there's nothing more to say, but …; a set use of 「ばそれまでだ」, where 「が」 introduces what the speaker really wants to say.\nContrast: 「〜に足りない」 lives in 「取るに足りない」 and the like, never after 「しまう」; 「たら最後」 is about dire consequences, not \"putting it in a word\"."
     },
     "wrong": [
       {
@@ -741,7 +741,7 @@
     "refs": [
       "lesson86#6"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "どれほど多額の資金を投じて優れた技術を開発したところで、肝心の消費者に必要とされなければ（　）。",
     "options": [
       "それに越したことはない",
@@ -756,8 +756,8 @@
       "en": "However much money is poured into developing superb technology, if the consumers who matter have no need for it, that is the end of the matter."
     },
     "why": {
-      "zh": "线索：前面是「どれほど〜たところで」（无论怎样……也），接着是假定「〜なければ」，说的是努力白费的情况。\n规则：「〜ば／たらそれまでだ（それまでのことだ）」＝如果……就一切都完了，之前的东西全都失去意义。",
-      "en": "Clue: 「どれほど〜たところで」 (however much … even so) is followed by the supposition 「〜なければ」 — the case where the effort comes to nothing.\nRule: 「〜ば／たらそれまでだ（それまでのことだ）」 = if …, that's the end of it; everything before it loses its point."
+      "zh": "线索：前面是「どれほど〜たところで」（无论怎样……也），接着是假定「〜なければ」，说的是努力白费的情况。\n规则：「〜ば／たらそれまでだ（それまでのことだ）」＝如果……就一切都完了，之前的东西全都失去意义。\n辨析：「それには及びません」＝不必那样（回应对方的提议）；「それまでのことだ」接在「〜なければ」后＝一切白费。",
+      "en": "Clue: 「どれほど〜たところで」 (however much … even so) is followed by the supposition 「〜なければ」 — the case where the effort comes to nothing.\nRule: 「〜ば／たらそれまでだ（それまでのことだ）」 = if …, that's the end of it; everything before it loses its point.\nContrast: 「それには及びません」 = no need for that (a reply to an offer); 「それまでのことだ」 after 「〜なければ」 = it all comes to nothing."
     },
     "wrong": [
       {

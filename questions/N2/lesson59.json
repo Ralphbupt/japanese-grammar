@@ -5,7 +5,7 @@
     "refs": [
       "lesson59#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "ブランド品だ（　）、品質がいいとは限らない。",
     "options": [
       "からといって",
@@ -122,7 +122,7 @@
     "refs": [
       "lesson59#2"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "無駄遣いだと（　）、セールになるとつい買ってしまう。",
     "options": [
       "分かり次第",
@@ -239,7 +239,7 @@
     "refs": [
       "lesson59#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "進学するにせよ就職する（　）、自分でよく考えて決めなさい。",
     "options": [
       "にしては",
@@ -279,7 +279,7 @@
     "refs": [
       "lesson59#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "たとえ冗談だった（　）、人を傷つけるような発言は許されない。",
     "options": [
       "ものだから",
@@ -294,8 +294,8 @@
       "en": "Even if it was a joke, remarks that hurt people are not acceptable."
     },
     "why": {
-      "zh": "线索：句首的「たとえ」，空格前是简体过去「冗談だった」。\n规则：「たとえ」要和让步的说法呼应（「ても／でも／としても／にせよ」）；「にせよ」接简体（普通形），「だった」可以直接接。",
-      "en": "Clue: 「たとえ」 at the start, and the blank follows the plain past 「冗談だった」.\nRule: 「たとえ」 needs a concessive partner (「ても／でも／としても／にせよ」); 「にせよ」 follows the plain form, so 「だった」 takes it directly."
+      "zh": "线索：句首的「たとえ」，空格前是简体过去「冗談だった」。\n规则：「たとえ」要和让步的说法呼应（「ても／でも／としても／にせよ」）；「にせよ」接简体（普通形），「だった」可以直接接。\n辨析：「冗談だったにせよ許されない」＝即使是玩笑也不行（让步）；换成「だけに」「ばかりに」就成了“正因为是玩笑所以不行”，把玩笑当成原因，意思反了。",
+      "en": "Clue: 「たとえ」 at the start, and the blank follows the plain past 「冗談だった」.\nRule: 「たとえ」 needs a concessive partner (「ても／でも／としても／にせよ」); 「にせよ」 follows the plain form, so 「だった」 takes it directly.\nContrast: 「冗談だったにせよ許されない」 = not acceptable even if it was a joke (concession); 「だけに」 or 「ばかりに」 would make the joke the very reason it's unacceptable, the opposite of the point."
     },
     "wrong": [
       {
@@ -356,7 +356,7 @@
     "refs": [
       "lesson59#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "今さら謝った（　）、彼女はもう許してくれないだろう。",
     "options": [
       "ところ",
@@ -396,7 +396,7 @@
     "refs": [
       "lesson59#4"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "いくら説明した（　）、彼は聞く耳を持たないだろう。",
     "options": [
       "ばかりに",
@@ -436,7 +436,7 @@
     "refs": [
       "lesson59#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "失った信頼は、今さら [_] [_] [_] [★] こない。",
     "options": [
       "簡単には",
@@ -473,7 +473,7 @@
     "refs": [
       "lesson59#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "母が急に入院してしまって、今はのんびり花見をする（　）。",
     "options": [
       "までもない",
@@ -513,7 +513,7 @@
     "refs": [
       "lesson59#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "大地震の直後で、被災地の人々は正月（　）。",
     "options": [
       "に過ぎなかった",
@@ -553,7 +553,7 @@
     "refs": [
       "lesson59#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "母が入院したと聞いて、[_] [★] [_] [_]。",
     "options": [
       "どころでは",
@@ -589,7 +589,7 @@
     "refs": [
       "lesson59#6"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "たとえ給料が（　）、やりがいのある仕事を選びたい。",
     "options": [
       "安ければ",
@@ -669,7 +669,7 @@
     "refs": [
       "lesson59#6"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "（　）明日世界が終わるとしても、私は今日りんごの木を植える。",
     "options": [
       "いくら",

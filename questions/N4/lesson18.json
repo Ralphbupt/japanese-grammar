@@ -5,7 +5,7 @@
     "refs": [
       "lesson18#1"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "先生は 遅刻した 学生（　）廊下に 立たせた。",
     "options": [
       "を",
@@ -21,14 +21,14 @@
       "en": "The teacher made the late student stand in the hallway."
     },
     "why": {
-      "zh": "线索：动词是「立たせた」，原形「立つ」（站）是自动词，句子里没有别的「を」宾语。\n规则：使役句先看动词有没有「物を」：自动词（立つ、走る）没有，被使役的人用「を」（学生を 立たせる）；他动词已经有「物を」时，人一般改用「に」。\n容易错：「廊下に」的「に」是地点（站在走廊），不是被使役的人。",
-      "en": "Clue: The verb is 「立たせた」, from 「立つ」 (stand), an intransitive verb, and the sentence has no other 「を」 object.\nRule: In a causative, first check for a thing-を: intransitive verbs (立つ, 走る) have none, so the person made to act takes 「を」 (学生を 立たせる); when a transitive verb already has its 物を, the person usually switches to 「に」.\nTrap: The 「に」 in 「廊下に」 is the place (stand in the hallway), not the person made to act."
+      "zh": "线索：「立たせた」的原形「立つ」是自动词，句中没有「物を」。\n规则：自动词使役，被使役的人用「を」（学生を 立たせる）；他动词已有「物を」时，人才用「に」（学生に 本を 読ませる）。\n容易错：选「に」。「人に〜させる」是他动词句型；「廊下に」的「に」是地点，不是被使役的人。",
+      "en": "Clue: 「立たせた」 comes from 「立つ」 (stand), an intransitive verb; the sentence has no thing-を.\nRule: In an intransitive causative the person made to act takes 「を」 (学生を 立たせる); only when a transitive verb already has its 物を does the person take 「に」 (学生に 本を 読ませる).\nTrap: Choosing 「に」. 「人に〜させる」 is the transitive pattern; the 「に」 in 「廊下に」 is the place, not the person."
     },
     "wrong": [
       null,
       {
-        "zh": "「に」多用于他动词使役（句中已有「を」宾语时）；这里后面已经有「廊下に」，再用「に」标记学生会出现两个「に」，很别扭。",
-        "en": "「に」 marks the person mainly with transitive verbs; here 「廊下に」 already follows, and a second 「に」 for the student is awkward."
+        "zh": "「人に〜させる」用于他动词（学生に 本を 読ませる）；「立つ」是自动词，没有「を」宾语，被使役的人用「を」，何况后面已有表示地点的「廊下に」。",
+        "en": "「人に〜させる」 is for transitive verbs (学生に 本を 読ませる); 「立つ」 is intransitive with no を object, so the person takes 「を」 — and 「廊下に」 already marks the place."
       },
       {
         "zh": "用「が」会让学生变成主语，和「先生は」以及使役形「立たせた」对不上。",
@@ -46,7 +46,7 @@
     "refs": [
       "lesson18#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "A「明日、息子さんと 話したいんですが。」\nB「わかりました。明日 息子を ここに（　）。」",
     "options": [
       "来させます",
@@ -129,7 +129,7 @@
     "refs": [
       "lesson18#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "父は 兄に [_] [_] [★] [_]。",
     "options": [
       "洗わせて",
@@ -248,7 +248,7 @@
     "refs": [
       "lesson18#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "友達が 私に [★] [_] [_] [_]。",
     "options": [
       "くれた",
@@ -287,7 +287,7 @@
       "lesson18#3",
       "lesson18#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "私は 先輩（　）パソコンを 使わせて もらった。",
     "options": [
       "に",
@@ -370,7 +370,7 @@
       "lesson18#3",
       "lesson18#1"
     ],
-    "difficulty": 3,
+    "difficulty": 1,
     "stem": "部長、この 資料、もう一度 [_] [_] [★] [_] か。",
     "options": [
       "確認",

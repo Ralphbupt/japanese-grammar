@@ -5,7 +5,7 @@
     "refs": [
       "lesson88#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "式が始まると、花嫁は頭から足元まで白（　）の衣装で静かに入場してきた。",
     "options": [
       "ずくめ",
@@ -45,7 +45,7 @@
     "refs": [
       "lesson88#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "留学した最初の年は、初めての一人暮らしに初めてのアルバイトと、初めて（　）の毎日だった。",
     "options": [
       "まみれ",
@@ -60,8 +60,8 @@
       "en": "My first year abroad was nothing but firsts: living alone for the first time, my first part-time job …"
     },
     "why": {
-      "zh": "线索：前面列举了「初めての一人暮らし」「初めてのアルバイト」，空格前又是「初めて」，后接「の毎日」。\n规则：「ずくめ」表示一段时间里全是同一类事情；「初めてずくめ」是固定搭配，和「いいことずくめ」「記録ずくめ」一样，后面用「の」修饰名词。",
-      "en": "Clue: The sentence lists 「初めての一人暮らし」 and 「初めてのアルバイト」, then the blank follows 「初めて」 again, with 「の毎日」 after it.\nRule: 「ずくめ」 says a stretch of time was all one kind of thing; 「初めてずくめ」 is a set combination, like 「いいことずくめ」 and 「記録ずくめ」, and takes 「の」 before a noun."
+      "zh": "线索：前面列举了「初めての一人暮らし」「初めてのアルバイト」，空格前又是「初めて」，后接「の毎日」。\n规则：「ずくめ」表示一段时间里全是同一类事情；「初めてずくめ」是固定搭配，和「いいことずくめ」「記録ずくめ」一样，后面用「の」修饰名词。\n辨析：「ずくめ」＝全是同一类事（好坏都可：「いいことずくめ」）；「まみれ」＝浑身沾满脏东西（「泥まみれ」「借金まみれ」）。",
+      "en": "Clue: The sentence lists 「初めての一人暮らし」 and 「初めてのアルバイト」, then the blank follows 「初めて」 again, with 「の毎日」 after it.\nRule: 「ずくめ」 says a stretch of time was all one kind of thing; 「初めてずくめ」 is a set combination, like 「いいことずくめ」 and 「記録ずくめ」, and takes 「の」 before a noun.\nContrast: 「ずくめ」 = nothing but one kind of thing (good or bad: 「いいことずくめ」); 「まみれ」 = smeared all over with something dirty (「泥まみれ」「借金まみれ」)."
     },
     "wrong": [
       {
@@ -162,7 +162,7 @@
       "lesson88#2",
       "lesson88#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "急いで書いたせいか、返ってきた答案は赤ペンで直された間違い（　）だった。",
     "options": [
       "めいた",
@@ -177,8 +177,8 @@
       "en": "Maybe because I wrote it in a hurry, the answer sheet came back full of mistakes corrected in red."
     },
     "why": {
-      "zh": "线索：空格前是「赤ペンで直された間違い」，错误一处处散布在答卷上，后面是「だった」。\n规则：数量多、散布各处的（多为负面）东西用「名词＋だらけ」：「間違いだらけ」「傷だらけ」。",
-      "en": "Clue: Before the blank is 「赤ペンで直された間違い」 — mistakes dotted around the sheet — followed by 「だった」.\nRule: For many (usually unwelcome) things scattered about, use 「noun ＋ だらけ」: 「間違いだらけ」「傷だらけ」."
+      "zh": "线索：空格前是「赤ペンで直された間違い」，错误一处处散布在答卷上，后面是「だった」。\n规则：数量多、散布各处的（多为负面）东西用「名词＋だらけ」：「間違いだらけ」「傷だらけ」。\n辨析：「だらけ」＝到处都是（散布，多为负面）：「間違いだらけ」；「ずくめ」＝从头到尾清一色，多用固定搭配：「黒ずくめ」「いいことずくめ」。",
+      "en": "Clue: Before the blank is 「赤ペンで直された間違い」 — mistakes dotted around the sheet — followed by 「だった」.\nRule: For many (usually unwelcome) things scattered about, use 「noun ＋ だらけ」: 「間違いだらけ」「傷だらけ」.\nContrast: 「だらけ」 = covered in, scattered all over (usually bad): 「間違いだらけ」; 「ずくめ」 = all one kind from head to toe, in set phrases: 「黒ずくめ」「いいことずくめ」."
     },
     "wrong": [
       {
@@ -238,7 +238,7 @@
     "refs": [
       "lesson88#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "山田さん一家とは、子どもたちが同じ幼稚園に通っていた頃からの家族（　）の付き合いだ。",
     "options": [
       "ごと",

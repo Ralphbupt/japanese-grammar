@@ -6,7 +6,7 @@
       "lesson75#1",
       "lesson59#4"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "たとえ今から駅まで走った（　）、もう最終電車には間に合わないだろう。",
     "options": [
       "ところで",
@@ -243,7 +243,7 @@
       "lesson75#3",
       "lesson61#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "疲れた日は、熱いお風呂に入って早く寝る（　）。",
     "options": [
       "どころではない",
@@ -534,8 +534,8 @@
       "en": "For someone who's only been in Japan six months, his Japanese is very good."
     },
     "why": {
-      "zh": "线索：「来て半年」这个条件本来会让人以为日语还不行，后句却是「とても上手だ」。\n规则：名词或简体＋「にしては」＝就……来说（出乎意料）：结果和从前面条件推出的预期不符。",
-      "en": "Clue: 「来て半年」 would make you expect his Japanese to be weak, but then comes 「とても上手だ」.\nRule: noun or plain form ＋ 「にしては」 = for …, (surprisingly): the result doesn't match what the condition would lead you to expect."
+      "zh": "线索：「来て半年」这个条件本来会让人以为日语还不行，后句却是「とても上手だ」。\n规则：名词或简体＋「にしては」＝就……来说（出乎意料）：结果和从前面条件推出的预期不符。\n容易错：「半年にわたって」＝在整整半年里，后面接持续的事（「半年にわたって工事が続いた」）；“时间短却很好”这种和预期相反的评价用「にしては」。",
+      "en": "Clue: 「来て半年」 would make you expect his Japanese to be weak, but then comes 「とても上手だ」.\nRule: noun or plain form ＋ 「にしては」 = for …, (surprisingly): the result doesn't match what the condition would lead you to expect.\nTrap: 「半年にわたって」 = throughout six months, followed by something ongoing (「半年にわたって工事が続いた」); an evaluation that beats expectations, short time yet very good, takes 「にしては」."
     },
     "wrong": [
       {
@@ -966,8 +966,8 @@
       "en": "Someone as serious and honest as him would never steal other people's things. It must be some mistake."
     },
     "why": {
-      "zh": "线索：「あんなにまじめで正直な彼が」，后面又说「何かの間違いだよ」，是带着感情完全否定这种可能。\n规则：简体＋「わけがない」＝不可能……、根本不会……，是说话人强烈的主观否定。",
-      "en": "Clue: 「あんなにまじめで正直な彼が」, followed by 「何かの間違いだよ」: an emotional, flat denial that it could be true.\nRule: plain form ＋ 「わけがない」 = there's no way …; the speaker's strong personal denial."
+      "zh": "线索：「あんなにまじめで正直な彼が」，后面又说「何かの間違いだよ」，是带着感情完全否定这种可能。\n规则：简体＋「わけがない」＝不可能……、根本不会……，是说话人强烈的主观否定。\n辨析：「わけがない」＝不可能有那种事（「彼が盗むわけがない」）；「わけにはいかない」＝出于情理自己不能做（「約束したから、断るわけにはいかない」）。",
+      "en": "Clue: 「あんなにまじめで正直な彼が」, followed by 「何かの間違いだよ」: an emotional, flat denial that it could be true.\nRule: plain form ＋ 「わけがない」 = there's no way …; the speaker's strong personal denial.\nContrast: 「わけがない」 = there's no way it's true (「彼が盗むわけがない」); 「わけにはいかない」 = I can't, in good conscience, do it (「約束したから、断るわけにはいかない」)."
     },
     "wrong": [
       null,
@@ -1074,7 +1074,7 @@
       "lesson75#9",
       "lesson61#2"
     ],
-    "difficulty": 3,
+    "difficulty": 1,
     "stem": "彼が世界的な賞を受けたのは、運がよかったからではない。二十年間一日も休まずに研究を続けてきた努力の結果（　）。",
     "options": [
       "どころではない",

@@ -5,7 +5,7 @@
     "refs": [
       "lesson24#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "あした 会議が あるので、これから 資料を コピーして（　）。",
     "options": [
       "あります",
@@ -125,7 +125,7 @@
     "refs": [
       "lesson24#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "かべに きれいな ポスターが はって（　）。だれが はったのでしょう。",
     "options": [
       "おきます",
@@ -245,7 +245,7 @@
     "refs": [
       "lesson24#3"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "あれ、電気が まだ ついて（　）よ。消して ください。",
     "options": [
       "おく",
@@ -364,7 +364,7 @@
     "refs": [
       "lesson24#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "わたしは ゆうべ ビール（　）冷やして おいた。",
     "options": [
       "で",
@@ -566,7 +566,7 @@
     "refs": [
       "lesson24#7"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "ゆうべは つかれて いて、電気を（　）まま ねて しまいました。",
     "options": [
       "つけ",
@@ -608,7 +608,7 @@
       "lesson24#7",
       "lesson24#2"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "日本の 家では、くつを（　）へやに 入っては いけません。",
     "options": [
       "はいたばかり",
@@ -624,8 +624,8 @@
       "en": "In a Japanese home you mustn't go into a room with your shoes on."
     },
     "why": {
-      "zh": "线索：「くつを（　）へやに 入る」——穿鞋这个状态没变，就进了房间。\n规则：「た形＋まま、〜する」表示保持着前面的状态做另一件事：「はいたまま入る」＝穿着鞋进。\n辨析：「〜ている」只描述现在的状态，不能连接后面的动作。",
-      "en": "Clue: 「くつを（　）へやに 入る」 — the shoes stay on while going into the room.\nRule: 「た-form ＋ まま、〜する」 means doing something with that state unchanged: 「はいたまま入る」 = go in with shoes on.\nContrast: 「〜ている」 only describes a current state; it can't link to the next action."
+      "zh": "线索：「くつを（　）へやに 入る」——穿鞋这个状态没变，就进了房间。\n规则：「た形＋まま、〜する」表示保持着前面的状态做另一件事：「はいたまま入る」＝穿着鞋进。\n容易错：把「ておく」当成“保持着”。「ておく」是为以后先做好、或把东西放着不管（窓を開けておく）；「はいて おいて 入る」成了“先穿好鞋再进屋”。",
+      "en": "Clue: 「くつを（　）へやに 入る」 — the shoes stay on while going into the room.\nRule: 「た-form ＋ まま、〜する」 means doing something with that state unchanged: 「はいたまま入る」 = go in with shoes on.\nTrap: Reading 「ておく」 as \"keep on\". 「ておく」 is doing something ahead of time or leaving a thing as it is (窓を開けておく); 「はいて おいて 入る」 becomes \"put your shoes on first, then go in\"."
     },
     "wrong": [
       {
@@ -638,8 +638,8 @@
       },
       null,
       {
-        "zh": "「はいて おいて」是“事先穿好”，表示为以后做准备，和“不能穿着鞋进屋”意思不合。",
-        "en": "「はいて おいて」 means \"put on in advance\" as preparation — not the meaning here."
+        "zh": "「はいて おいて」是“先（为以后）把鞋穿好”，接「入る」就成了“穿好鞋再进屋”这两个先后动作，不是“穿着鞋进屋”这种状态。",
+        "en": "「はいて おいて」 is \"put them on beforehand\"; with 「入る」 it becomes two steps (put shoes on, then go in), not \"go in with shoes on\"."
       }
     ]
   }

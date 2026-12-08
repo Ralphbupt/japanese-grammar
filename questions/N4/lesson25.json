@@ -5,7 +5,7 @@
     "refs": [
       "lesson25#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "さっき、山田（　）人から 電話が ありましたよ。",
     "options": [
       "といえば",
@@ -124,7 +124,7 @@
     "refs": [
       "lesson25#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "彼が 会社を やめた（　）は 本当ですか。",
     "options": [
       "という",
@@ -505,8 +505,8 @@
       "en": "A: Do you think Tanaka will come to the party? B: Yeah, he said yesterday he'd come."
     },
     "why": {
-      "zh": "线索：空格后是「言ってた」，前面的「来る」是田中说的话；A 和 B 是朋友，说的是口语（「来るかな」「うん」）。\n规则：转述别人的话是「简体＋と言っていた」，朋友间的口语说成「〜って言ってた」。",
-      "en": "Clue: 「言ってた」 follows the blank, and 「来る」 is what Tanaka said; A and B are friends talking casually (「来るかな」「うん」).\nRule: Reporting someone's words is plain form ＋ 「と言っていた」, which friends say as 「〜って言ってた」."
+      "zh": "线索：空格后是「言ってた」，前面的「来る」是田中说的话；A 和 B 是朋友，说的是口语（「来るかな」「うん」）。\n规则：转述别人的话是「简体＋と言っていた」，朋友间的口语说成「〜って言ってた」。\n容易错：选「ということ」。它把内容变成名词，后面得加「を」（来るということを言っていた），说法生硬；朋友间转述原话直接用「って」。",
+      "en": "Clue: 「言ってた」 follows the blank, and 「来る」 is what Tanaka said; A and B are friends talking casually (「来るかな」「うん」).\nRule: Reporting someone's words is plain form ＋ 「と言っていた」, which friends say as 「〜って言ってた」.\nTrap: Choosing 「ということ」. It turns the content into a noun that needs 「を」 (来るということを言っていた) and sounds stiff here; friends reporting words just use 「って」."
     },
     "wrong": [
       null,

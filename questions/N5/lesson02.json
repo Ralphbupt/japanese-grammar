@@ -5,7 +5,7 @@
     "refs": [
       "lesson02#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "この はし（　）わたって、右に まがって ください。",
     "options": [
       "で",
@@ -214,7 +214,7 @@
     "refs": [
       "lesson02#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "しゅうまつ、しんじゅくへ [_] [★] [_] [_] 行きます。",
     "options": [
       "見",
@@ -257,7 +257,7 @@
     "refs": [
       "lesson02#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "わたしは 毎日 としょかん（　）べんきょうします。",
     "options": [
       "に",
@@ -340,7 +340,7 @@
     "refs": [
       "lesson02#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "ふじさんは [_] [_] [_] [★] です。",
     "options": [
       "高い 山",
@@ -383,7 +383,7 @@
     "refs": [
       "lesson02#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "A「どの かさが あなたのですか。」\nB「その あかい（　）です。」",
     "options": [
       "な",
@@ -465,7 +465,7 @@
     "refs": [
       "lesson02#4"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "A「どれが たなかさんの かさですか。」\nB「[_] [_] [_] [★] です。」",
     "options": [
       "ある",
@@ -492,8 +492,8 @@
       "en": "A: Which is Tanaka's umbrella? B: The blue one over there."
     },
     "why": {
-      "zh": "线索：A 问「どれが」，B 用「の」代替「かさ」，「あそこに ある」「あおい」都在修饰它。\n怎么排：「の」放在「です」前面；「あそこに」紧接「ある」（在那边的），放最前；形容词「あおい」紧挨在「の」前。顺序：あそこに → ある → あおい → の，★ 是「の」。\n容易错：把「あおい」插到「あそこに」和「ある」中间。「あそこに ある」是一个整体。",
-      "en": "Clue: A asks 「どれが」; B uses 「の」 for 「かさ」, and both 「あそこに ある」 and 「あおい」 describe it.\nOrder: 「の」 goes right before 「です」; 「あそこに」 joins 「ある」 (that's over there) and comes first; the adjective 「あおい」 sits right before 「の」: あそこに → ある → あおい → の. The ★ is 「の」.\nTrap: Squeezing 「あおい」 between 「あそこに」 and 「ある」. 「あそこに ある」 stays together."
+      "zh": "线索：A 问「どれが」，B 用「の」代替「かさ」，「あそこに ある」「あおい」都在修饰它。\n怎么排：「の」放在「です」前面；「あそこに」紧接「ある」（在那边的），放最前；形容词「あおい」紧挨在「の」前。顺序：あそこに → ある → あおい → の，★ 是「の」。\n容易错：把「ある」放最后一格。「です」前要接名词「の」（代替「かさ」），「あるです」不成立。",
+      "en": "Clue: A asks 「どれが」; B uses 「の」 for 「かさ」, and both 「あそこに ある」 and 「あおい」 describe it.\nOrder: 「の」 goes right before 「です」; 「あそこに」 joins 「ある」 (that's over there) and comes first; the adjective 「あおい」 sits right before 「の」: あそこに → ある → あおい → の. The ★ is 「の」.\nTrap: Putting 「ある」 last. 「です」 needs the noun 「の」 (standing for 「かさ」) before it; 「あるです」 isn't Japanese."
     },
     "wrong": [
       null,
@@ -508,7 +508,7 @@
     "refs": [
       "lesson02#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "あさから いそがしくて、ひるまで 何（　）食べませんでした。",
     "options": [
       "が",
@@ -549,7 +549,7 @@
     "refs": [
       "lesson02#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "駅で 友だちを 2時間（　）まちました。とても さむかったです。",
     "options": [
       "を",
@@ -565,8 +565,8 @@
       "en": "I waited for my friend at the station for a whole two hours. It was freezing."
     },
     "why": {
-      "zh": "线索：空格前是时长「2時間」，后面又说「とても さむかったです」，说话人觉得等得太久了。\n规则：数量＋「も」强调“多、久”：「2時間も 待った」（足足等了两个小时）。",
-      "en": "Clue: The blank follows a length of time, 「2時間」, and then 「とても さむかったです」 — the speaker felt it was too long.\nRule: Amount ＋ 「も」 stresses \"that much / that long\": 「2時間も 待った」 (waited a whole two hours)."
+      "zh": "线索：空格前是时长「2時間」，后面又说「とても さむかったです」，说话人觉得等得太久了。\n规则：数量＋「も」强调“多、久”：「2時間も 待った」（足足等了两个小时）。\n容易错：时长后不加「に」（「に」只跟时间点「2時に」）；不加助词也行，加「も」是强调久。",
+      "en": "Clue: The blank follows a length of time, 「2時間」, and then 「とても さむかったです」 — the speaker felt it was too long.\nRule: Amount ＋ 「も」 stresses \"that much / that long\": 「2時間も 待った」 (waited a whole two hours).\nTrap: A length of time never takes 「に」 (that's for clock times, 「2時に」); no particle is fine, 「も」 stresses how long."
     },
     "wrong": [
       {
@@ -592,7 +592,7 @@
       "lesson02#5",
       "lesson02#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "日曜日は 雨だったので、[★] [_] [_] [_]。",
     "options": [
       "行きませんでした",
@@ -670,7 +670,7 @@
     "refs": [
       "lesson02#6"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "A「リンさんは どこ（　）来ましたか。」\nB「中国から 来ました。」",
     "options": [
       "を",
@@ -712,7 +712,7 @@
     "refs": [
       "lesson02#6"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "父は 毎日 あさ [★] [_] [_] [_] はたらきます。",
     "options": [
       "まで",
@@ -755,7 +755,7 @@
     "refs": [
       "lesson02#7"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "来週は 母の たんじょうびです。これは 母（　）プレゼントです。",
     "options": [
       "での",
@@ -921,7 +921,7 @@
     "refs": [
       "lesson02#8"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "そらが くらいですね。あしたは 雨だ（　）おもいます。",
     "options": [
       "を",
@@ -962,7 +962,7 @@
     "refs": [
       "lesson02#8"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "たなかさんは あしたの パーティーに [_] [★] [_] [_]。",
     "options": [
       "いました",
@@ -1121,7 +1121,7 @@
       "lesson02#3",
       "lesson02#8"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "日曜日は 友だちが いそがしかったので、（　）えいがを 見に 行きました。",
     "options": [
       "ひとりと",
@@ -1162,7 +1162,7 @@
     "refs": [
       "lesson02#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "A「週末は 何を しましたか。」\nB「かぞく（　）こうえんへ 行って、おべんとうを 食べました。」",
     "options": [
       "へ",
@@ -1178,8 +1178,8 @@
       "en": "A: What did you do at the weekend? B: We went to the park as a family and had a packed lunch."
     },
     "why": {
-      "zh": "线索：去公园的是全家人，「かぞく」说的是以什么样的一群人去的。\n规则：「かぞくで」「みんなで」「ふたりで」——表示几个人、以什么方式一起做，用「で」。",
-      "en": "Clue: The whole family went to the park; 「かぞく」 says what group went together.\nRule: 「かぞくで」, 「みんなで」, 「ふたりで」 — who does something together takes 「で」."
+      "zh": "线索：去公园的是全家人，「かぞく」说的是以什么样的一群人去的。\n规则：「かぞくで」「みんなで」「ふたりで」——表示几个人、以什么方式一起做，用「で」。\n容易错：“跟家人一起”不是「かぞくに」，要说「かぞくと」（和家人）或「かぞくで」（全家一起）。",
+      "en": "Clue: The whole family went to the park; 「かぞく」 says what group went together.\nRule: 「かぞくで」, 「みんなで」, 「ふたりで」 — who does something together takes 「で」.\nTrap: \"with my family\" is not 「かぞくに」; it's 「かぞくと」 (with the family) or 「かぞくで」 (as a family)."
     },
     "wrong": [
       {
@@ -1187,8 +1187,8 @@
         "en": "「へ」 marks a direction; the destination is already 「こうえんへ」, so 「かぞくへ」 makes no sense."
       },
       {
-        "zh": "「に」表示目的地或对象，「かぞくに こうえんへ 行く」意思不通。",
-        "en": "「に」 marks a destination or target; 「かぞくに こうえんへ 行く」 makes no sense."
+        "zh": "「に」表示目的地或对象（友達に会う），不表示“和谁一起”；「かぞくに 行く」说不通。",
+        "en": "「に」 marks a destination or target (友達に会う), not who you go with; 「かぞくに 行く」 doesn't work."
       },
       {
         "zh": "「を」标记宾语，「かぞく」不是“去”的宾语。",

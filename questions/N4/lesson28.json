@@ -2,10 +2,17 @@
   {
     "id": "n4-l28-001",
     "type": "bunpou",
-    "refs": ["lesson28#1"],
-    "difficulty": 1,
+    "refs": [
+      "lesson28#1"
+    ],
+    "difficulty": 2,
     "stem": "はじめまして。ABC会社の 田中と（　）。どうぞ よろしく お願いいたします。",
-    "options": ["申します", "おっしゃいます", "言われます", "申し上げます"],
+    "options": [
+      "申します",
+      "おっしゃいます",
+      "言われます",
+      "申し上げます"
+    ],
     "answer": 0,
     "full": "はじめまして。ABC会社の 田中と 申します。どうぞ よろしく お願いいたします。",
     "kj": "はじめまして。ABC会社の田中と申します。どうぞよろしくお願いいたします。",
@@ -19,18 +26,34 @@
     },
     "wrong": [
       null,
-      { "zh": "「おっしゃる」是尊敬语，用来说自己的名字等于抬高自己。", "en": "「おっしゃる」 is 尊敬語; using it for your own name elevates yourself." },
-      { "zh": "「言われる」是轻度尊敬语（或被动），不能用于自我介绍。", "en": "「言われる」 is a light honorific (or passive) — not for introducing yourself." },
-      { "zh": "「申し上げる」用于向对方“禀告”内容，报自己的名字固定用「と申します」。", "en": "「申し上げる」 is for stating something up to the listener; for your name the set phrase is 「と申します」." }
+      {
+        "zh": "「おっしゃる」是尊敬语，用来说自己的名字等于抬高自己。",
+        "en": "「おっしゃる」 is 尊敬語; using it for your own name elevates yourself."
+      },
+      {
+        "zh": "「言われる」是轻度尊敬语（或被动），不能用于自我介绍。",
+        "en": "「言われる」 is a light honorific (or passive) — not for introducing yourself."
+      },
+      {
+        "zh": "「申し上げる」用于向对方“禀告”内容，报自己的名字固定用「と申します」。",
+        "en": "「申し上げる」 is for stating something up to the listener; for your name the set phrase is 「と申します」."
+      }
     ]
   },
   {
     "id": "n4-l28-002",
     "type": "bunpou",
-    "refs": ["lesson28#1"],
-    "difficulty": 1,
+    "refs": [
+      "lesson28#1"
+    ],
+    "difficulty": 2,
     "stem": "学生「先生の 新しい 本を（　）。とても 勉強に なりました。」",
-    "options": ["拝見しました", "ご覧に なりました", "お見せしました", "見られました"],
+    "options": [
+      "拝見しました",
+      "ご覧に なりました",
+      "お見せしました",
+      "見られました"
+    ],
     "answer": 0,
     "full": "学生「先生の 新しい 本を 拝見しました。とても 勉強に なりました。」",
     "kj": "学生「先生の新しい本を拝見しました。とても勉強になりました。」",
@@ -44,19 +67,40 @@
     },
     "wrong": [
       null,
-      { "zh": "「ご覧になる」是尊敬语，不能用于自己的动作。", "en": "「ご覧になる」 is 尊敬語 and can't describe your own action." },
-      { "zh": "「お見せしました」是“我给（别人）看了”，后面“很受益”说明是我自己读了书。", "en": "「お見せしました」 is \"I showed it (to someone)\", but 「勉強に なりました」 shows I read it myself." },
-      { "zh": "「見られました」是尊敬或被动，不能用于自己的动作，也不是谦让。", "en": "「見られました」 is honorific or passive — not for your own action, and not humble." }
+      {
+        "zh": "「ご覧になる」是尊敬语，不能用于自己的动作。",
+        "en": "「ご覧になる」 is 尊敬語 and can't describe your own action."
+      },
+      {
+        "zh": "「お見せしました」是“我给（别人）看了”，后面“很受益”说明是我自己读了书。",
+        "en": "「お見せしました」 is \"I showed it (to someone)\", but 「勉強に なりました」 shows I read it myself."
+      },
+      {
+        "zh": "「見られました」是尊敬或被动，不能用于自己的动作，也不是谦让。",
+        "en": "「見られました」 is honorific or passive — not for your own action, and not humble."
+      }
     ]
   },
   {
     "id": "n4-l28-003",
     "type": "narabe",
-    "refs": ["lesson28#1"],
+    "refs": [
+      "lesson28#1"
+    ],
     "difficulty": 2,
     "stem": "来週の 月曜日、[_] [_] [★] [_] よろしいでしょうか。",
-    "options": ["先生の", "お宅に", "伺って", "も"],
-    "order": [0, 1, 2, 3],
+    "options": [
+      "先生の",
+      "お宅に",
+      "伺って",
+      "も"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
     "full": "来週の 月曜日、先生の お宅に 伺っても よろしいでしょうか。",
     "kj": "来週の月曜日、先生のお宅に伺ってもよろしいでしょうか。",
     "tr": {
@@ -67,15 +111,27 @@
       "zh": "线索：句尾「よろしいでしょうか」前面要接「〜ても」，组成征求许可的「〜ても よろしいでしょうか」（可以……吗）。\n怎么排：「伺って＋も」先连好，接「よろしいでしょうか」；「先生の」修饰「お宅」，「先生の お宅に」是要去的地方，放在动词前。顺序：先生の → お宅に → 伺って → も，★ 是「伺って」。\n容易错：把「伺う」理解成老师来。它是「行く」的谦让语，去拜访的是说话人自己，所以用谦让语。",
       "en": "Clue: 「よろしいでしょうか」 at the end wants 「〜ても」 before it, making the permission request 「〜ても よろしいでしょうか」 (may I…?).\nOrder: 「伺って」 ＋ 「も」 join first and lead into 「よろしいでしょうか」; 「先生の」 modifies 「お宅」, and 「先生の お宅に」 (where I'll go) comes before the verb: 先生の → お宅に → 伺って → も. The ★ is 「伺って」.\nTrap: Taking 「伺う」 as the professor coming. It's the humble 「行く」 — the speaker is the one visiting, hence 謙譲語."
     },
-    "wrong": [null, null, null, null]
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
   },
   {
     "id": "n4-l28-004",
     "type": "bunpou",
-    "refs": ["lesson28#2"],
+    "refs": [
+      "lesson28#2"
+    ],
     "difficulty": 1,
     "stem": "店員「お客様、重そうですね。その 荷物、私が（　）。」",
-    "options": ["お持ちします", "お持ちに なります", "お持ちください", "持たれます"],
+    "options": [
+      "お持ちします",
+      "お持ちに なります",
+      "お持ちください",
+      "持たれます"
+    ],
     "answer": 0,
     "full": "店員「お客様、重そうですね。その 荷物、私が お持ちします。」",
     "kj": "店員「お客様、重そうですね。その荷物、私がお持ちします。」",
@@ -89,18 +145,34 @@
     },
     "wrong": [
       null,
-      { "zh": "「お〜になる」是尊敬语，不能用于「私が」的动作。", "en": "「お〜になる」 is 尊敬語 and can't go with 「私が」." },
-      { "zh": "「お持ちください」是“请您拿着”，和「私が」矛盾。", "en": "「お持ちください」 asks the customer to carry it, contradicting 「私が」." },
-      { "zh": "「持たれる」是轻度尊敬语，用在自己身上不对。", "en": "「持たれる」 is a light honorific — wrong for your own action." }
+      {
+        "zh": "「お〜になる」是尊敬语，不能用于「私が」的动作。",
+        "en": "「お〜になる」 is 尊敬語 and can't go with 「私が」."
+      },
+      {
+        "zh": "「お持ちください」是“请您拿着”，和「私が」矛盾。",
+        "en": "「お持ちください」 asks the customer to carry it, contradicting 「私が」."
+      },
+      {
+        "zh": "「持たれる」是轻度尊敬语，用在自己身上不对。",
+        "en": "「持たれる」 is a light honorific — wrong for your own action."
+      }
     ]
   },
   {
     "id": "n4-l28-005",
     "type": "bunpou",
-    "refs": ["lesson28#2"],
+    "refs": [
+      "lesson28#2"
+    ],
     "difficulty": 2,
     "stem": "それでは、会議室まで 私が（　）。どうぞ こちらへ。",
-    "options": ["ご案内します", "ご案内ください", "ご案内に なります", "案内されます"],
+    "options": [
+      "ご案内します",
+      "ご案内ください",
+      "ご案内に なります",
+      "案内されます"
+    ],
     "answer": 0,
     "full": "それでは、会議室まで 私が ご案内します。どうぞ こちらへ。",
     "kj": "それでは、会議室まで私がご案内します。どうぞこちらへ。",
@@ -114,19 +186,40 @@
     },
     "wrong": [
       null,
-      { "zh": "「ご案内ください」是请对方带路，可主语是「私が」。", "en": "「ご案内ください」 asks the other person to show the way, but the subject is 「私が」." },
-      { "zh": "「ご〜になる」是尊敬语，不能用于「私が」的动作。", "en": "「ご〜になる」 is 尊敬語 — not for 「私が」." },
-      { "zh": "「案内される」是尊敬或被动，用在自己身上不对。", "en": "「案内される」 is honorific or passive — wrong for your own action." }
+      {
+        "zh": "「ご案内ください」是请对方带路，可主语是「私が」。",
+        "en": "「ご案内ください」 asks the other person to show the way, but the subject is 「私が」."
+      },
+      {
+        "zh": "「ご〜になる」是尊敬语，不能用于「私が」的动作。",
+        "en": "「ご〜になる」 is 尊敬語 — not for 「私が」."
+      },
+      {
+        "zh": "「案内される」是尊敬或被动，用在自己身上不对。",
+        "en": "「案内される」 is honorific or passive — wrong for your own action."
+      }
     ]
   },
   {
     "id": "n4-l28-006",
     "type": "narabe",
-    "refs": ["lesson28#2"],
+    "refs": [
+      "lesson28#2"
+    ],
     "difficulty": 2,
     "stem": "では、明日の 10時に [_] [_] [★] [_]。",
-    "options": ["ロビーで", "お待ち", "して", "おります"],
-    "order": [0, 1, 2, 3],
+    "options": [
+      "ロビーで",
+      "お待ち",
+      "して",
+      "おります"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
     "full": "では、明日の 10時に ロビーで お待ち して おります。",
     "kj": "では、明日の10時にロビーでお待ちしております。",
     "tr": {
@@ -137,15 +230,27 @@
       "zh": "线索：「お待ち」「して」「おります」是谦让语模板「お待ちする」加「ております」（「ています」的谦让说法），等的是说话人自己。\n怎么排：「お待ち＋して＋おります」三块连成一个动词，放在句尾；表示地点的「ロビーで」放在最前。顺序：ロビーで → お待ち → して → おります，★ 是「して」。\n容易错：把「おります」只理解成“在”。接在て形（して）后面时，它是「います」的谦让说法，「お待ちして おります」＝我会等着您。",
       "en": "Clue: 「お待ち」「して」「おります」 are the humble 「お待ちする」 plus 「ております」 (humble ています) — the speaker is the one waiting.\nOrder: 「お待ち」 ＋ 「して」 ＋ 「おります」 make one verb at the end; the place, 「ロビーで」, goes first: ロビーで → お待ち → して → おります. The ★ is 「して」.\nTrap: Reading 「おります」 only as \"be (somewhere)\". After a て-form (して) it is the humble 「います」: 「お待ちして おります」 = I'll be waiting for you."
     },
-    "wrong": [null, null, null, null]
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
   },
   {
     "id": "n4-l28-007",
     "type": "bunpou",
-    "refs": ["lesson28#3"],
+    "refs": [
+      "lesson28#3"
+    ],
     "difficulty": 1,
     "stem": "（店の はり紙）\n本日は 都合により、午後 6時で 閉店（　）。",
-    "options": ["させて いただきます", "して いただきます", "させて くださいます", "されます"],
+    "options": [
+      "させて いただきます",
+      "して いただきます",
+      "させて くださいます",
+      "されます"
+    ],
     "answer": 0,
     "full": "（店の はり紙） 本日は 都合により、午後 6時で 閉店させて いただきます。",
     "kj": "（店の貼り紙）本日は都合により、午後6時で閉店させていただきます。",
@@ -159,18 +264,34 @@
     },
     "wrong": [
       null,
-      { "zh": "「していただきます」是“请（客人）为我们关店”，动作主体变成了客人。", "en": "「していただきます」 would mean having the customers close the shop." },
-      { "zh": "「くださる」是别人给我做，主语是对方，不能用来宣布自己的决定。", "en": "「くださる」 is someone else doing it for you; it can't announce your own decision." },
-      { "zh": "「閉店されます」是尊敬语，用来说自己的店等于抬高自己。", "en": "「閉店されます」 is 尊敬語; using it for your own shop elevates yourself." }
+      {
+        "zh": "「していただきます」是“请（客人）为我们关店”，动作主体变成了客人。",
+        "en": "「していただきます」 would mean having the customers close the shop."
+      },
+      {
+        "zh": "「くださる」是别人给我做，主语是对方，不能用来宣布自己的决定。",
+        "en": "「くださる」 is someone else doing it for you; it can't announce your own decision."
+      },
+      {
+        "zh": "「閉店されます」是尊敬语，用来说自己的店等于抬高自己。",
+        "en": "「閉店されます」 is 尊敬語; using it for your own shop elevates yourself."
+      }
     ]
   },
   {
     "id": "n4-l28-008",
     "type": "bunpou",
-    "refs": ["lesson28#3"],
+    "refs": [
+      "lesson28#3"
+    ],
     "difficulty": 2,
     "stem": "すみません、この お店の 写真を 撮ら（　）も よろしいですか。",
-    "options": ["せて いただいて", "て いただいて", "れて いただいて", "させて いただいて"],
+    "options": [
+      "せて いただいて",
+      "て いただいて",
+      "れて いただいて",
+      "させて いただいて"
+    ],
     "answer": 0,
     "full": "すみません、この お店の 写真を 撮らせて いただいても よろしいですか。",
     "kj": "すみません、このお店の写真を撮らせていただいてもよろしいですか。",
@@ -179,25 +300,46 @@
       "en": "Excuse me, would it be all right if I took a photo of the shop?"
     },
     "why": {
-      "zh": "线索：空格前是「撮ら」，后面是「も よろしいですか」，是在征求“让我拍”的许可。\n规则：「撮る」是一类动词，使役形是「撮らせる」，接「ていただく」再加「ても」→「撮らせて いただいても」。",
-      "en": "Clue: Before the blank is 「撮ら」, after it 「も よろしいですか」 — the speaker is asking permission to take the photo.\nRule: 「撮る」 is a godan verb, so its causative is 撮ら ＋ せる; add ていただく and then ても → 「撮らせて いただいても」."
+      "zh": "线索：空格前是「撮ら」，后面是「も よろしいですか」，是在征求“让我拍”的许可。\n规则：「撮る」是一类动词，使役形是「撮らせる」，接「ていただく」再加「ても」→「撮らせて いただいても」。\n容易错：整块套上「させていただく」，说成「撮らさせて」。「撮ら」已经是ない形词干，后面只接「せて」；「させて」接在「食べ」这类二类动词后面。",
+      "en": "Clue: Before the blank is 「撮ら」, after it 「も よろしいですか」 — the speaker is asking permission to take the photo.\nRule: 「撮る」 is a godan verb, so its causative is 撮ら ＋ せる; add ていただく and then ても → 「撮らせて いただいても」.\nTrap: Attaching the whole set phrase 「させていただく」, giving 「撮らさせて」. 「撮ら」 is already the ない-stem, which takes only 「せて」; 「させて」 follows Group 2 stems like 「食べ」."
     },
     "wrong": [
       null,
-      { "zh": "「撮らて」不是任何动词形式，て形是「撮って」。", "en": "「撮らて」 isn't a verb form; the て-form is 「撮って」." },
-      { "zh": "「撮られて」是被动（被拍），不能表示“让我拍”。", "en": "「撮られて」 is passive (be photographed), not \"let me take\"." },
-      { "zh": "一类动词的使役是「ない形词干＋せる」，「撮らさせて」多了一个「さ」，是错误形式；「させる」接在二类动词和「する」后面。", "en": "A Group 1 verb's causative is the ない-stem ＋ 「せる」; 「撮らさせて」 has an extra 「さ」. 「させる」 goes after Group 2 verbs and 「する」." }
+      {
+        "zh": "「撮らて」不是任何动词形式，て形是「撮って」。",
+        "en": "「撮らて」 isn't a verb form; the て-form is 「撮って」."
+      },
+      {
+        "zh": "「撮られて」是被动（被拍），不能表示“让我拍”。",
+        "en": "「撮られて」 is passive (be photographed), not \"let me take\"."
+      },
+      {
+        "zh": "一类动词的使役是「ない形词干＋せる」，「撮らさせて」多了一个「さ」，是错误形式；「させる」接在二类动词和「する」后面。",
+        "en": "A Group 1 verb's causative is the ない-stem ＋ 「せる」; 「撮らさせて」 has an extra 「さ」. 「させる」 goes after Group 2 verbs and 「する」."
+      }
     ]
   },
   {
     "id": "n4-l28-009",
     "rev": 2,
     "type": "narabe",
-    "refs": ["lesson28#3"],
+    "refs": [
+      "lesson28#3"
+    ],
     "difficulty": 2,
     "stem": "それでは、新しい 計画に ついて、[_] [_] [_] [★]。",
-    "options": ["私から", "説明", "させて", "いただきます"],
-    "order": [0, 1, 2, 3],
+    "options": [
+      "私から",
+      "説明",
+      "させて",
+      "いただきます"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
     "full": "それでは、新しい 計画に ついて、私から 説明 させて いただきます。",
     "kj": "それでは、新しい計画について、私から説明させていただきます。",
     "tr": {
@@ -208,15 +350,28 @@
       "zh": "线索：碎片「説明」「させて」「いただきます」组成「説明させて いただきます」（请允许我说明），说明的是说话人自己。\n怎么排：「説明＋させて＋いただきます」连好放句尾；「私から」（由我）表示谁来说明，放在前面。顺序：私から → 説明 → させて → いただきます，★ 是「いただきます」。\n容易错：把「私から」放到「説明」和「させて」中间。「説明させる」是「説明する」的使役形，「説明」和「させて」不能拆开。",
       "en": "Clue: 「説明」「させて」「いただきます」 make 「説明させて いただきます」 (allow me to explain) — the speaker is the one explaining.\nOrder: 「説明」 ＋ 「させて」 ＋ 「いただきます」 join at the end; 「私から」 (from me) says who explains and comes first: 私から → 説明 → させて → いただきます. The ★ is 「いただきます」.\nTrap: Slipping 「私から」 between 「説明」 and 「させて」. 「説明させる」 is the causative of 「説明する」, so 「説明」 and 「させて」 stay together."
     },
-    "wrong": [null, null, null, null]
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
   },
   {
     "id": "n4-l28-010",
     "type": "bunpou",
-    "refs": ["lesson28#4", "lesson28#1"],
+    "refs": [
+      "lesson28#4",
+      "lesson28#1"
+    ],
     "difficulty": 3,
     "stem": "（ABC会社の 受付で）\nお客様「田中部長は いらっしゃいますか。」\n受付「はい、ただ今 席に（　）ので、少々 お待ちください。」",
-    "options": ["おります", "いらっしゃいます", "ございます", "参ります"],
+    "options": [
+      "おります",
+      "いらっしゃいます",
+      "ございます",
+      "参ります"
+    ],
     "answer": 0,
     "full": "（ABC会社の 受付で） お客様「田中部長は いらっしゃいますか。」 受付「はい、ただ今 席に おりますので、少々 お待ちください。」",
     "kj": "（ABC会社の受付で）お客様「田中部長はいらっしゃいますか。」\n受付「はい、ただ今席におりますので、少々お待ちください。」",
@@ -230,18 +385,35 @@
     },
     "wrong": [
       null,
-      { "zh": "对外人说自己公司的人不能用尊敬语「いらっしゃる」，否则等于在客人面前抬高自己人。", "en": "Using honorific 「いらっしゃる」 for your own colleague in front of a visitor raises your side above the guest." },
-      { "zh": "「ございます」是「ある」的郑重说法，用于物或事，不用于人在不在。", "en": "「ございます」 is the polite 「ある」, for things — not for whether a person is present." },
-      { "zh": "「参る」是“去/来”的谦让语，不表示“在座位上”。", "en": "「参る」 is the humble \"go/come\"; it doesn't mean \"be at his desk\"." }
+      {
+        "zh": "对外人说自己公司的人不能用尊敬语「いらっしゃる」，否则等于在客人面前抬高自己人。",
+        "en": "Using honorific 「いらっしゃる」 for your own colleague in front of a visitor raises your side above the guest."
+      },
+      {
+        "zh": "「ございます」是「ある」的郑重说法，用于物或事，不用于人在不在。",
+        "en": "「ございます」 is the polite 「ある」, for things — not for whether a person is present."
+      },
+      {
+        "zh": "「参る」是“去/来”的谦让语，不表示“在座位上”。",
+        "en": "「参る」 is the humble \"go/come\"; it doesn't mean \"be at his desk\"."
+      }
     ]
   },
   {
     "id": "n4-l28-011",
     "type": "bunpou",
-    "refs": ["lesson28#4", "lesson28#2"],
+    "refs": [
+      "lesson28#4",
+      "lesson28#2"
+    ],
     "difficulty": 2,
     "stem": "お客様「この ペン、使っても いいですか。」\n店員「はい、どうぞ（　）。」",
-    "options": ["お使いください", "お使いして ください", "お使いします", "使わせて ください"],
+    "options": [
+      "お使いください",
+      "お使いして ください",
+      "お使いします",
+      "使わせて ください"
+    ],
     "answer": 0,
     "full": "お客様「この ペン、使っても いいですか。」 店員「はい、どうぞ お使いください。」",
     "kj": "お客様「このペン、使ってもいいですか。」\n店員「はい、どうぞお使いください。」",
@@ -255,20 +427,42 @@
     },
     "wrong": [
       null,
-      { "zh": "「お〜する」是谦让语，用在客人的动作上就是贬低对方。", "en": "「お〜する」 is humble; using it for the customer's action lowers them." },
-      { "zh": "「お使いします」是谦让语，主语是店员自己，“我来用”和请客人用对不上。", "en": "「お使いします」 is humble, about the clerk using it — not inviting the customer to." },
-      { "zh": "「使わせて ください」是“请让我用”，那是客人说的话，不是店员的回答。", "en": "「使わせて ください」 (please let me use it) is what the customer would say, not the clerk's reply." }
+      {
+        "zh": "「お〜する」是谦让语，用在客人的动作上就是贬低对方。",
+        "en": "「お〜する」 is humble; using it for the customer's action lowers them."
+      },
+      {
+        "zh": "「お使いします」是谦让语，主语是店员自己，“我来用”和请客人用对不上。",
+        "en": "「お使いします」 is humble, about the clerk using it — not inviting the customer to."
+      },
+      {
+        "zh": "「使わせて ください」是“请让我用”，那是客人说的话，不是店员的回答。",
+        "en": "「使わせて ください」 (please let me use it) is what the customer would say, not the clerk's reply."
+      }
     ]
   },
   {
     "id": "n4-l28-012",
     "rev": 2,
     "type": "narabe",
-    "refs": ["lesson28#4", "lesson28#1"],
+    "refs": [
+      "lesson28#4",
+      "lesson28#1"
+    ],
     "difficulty": 3,
     "stem": "先週 先生の お宅で、[_] [_] [_] [★] いただきました。",
-    "options": ["奥様が", "作って", "くださった", "料理を"],
-    "order": [0, 1, 2, 3],
+    "options": [
+      "奥様が",
+      "作って",
+      "くださった",
+      "料理を"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
     "full": "先週 先生の お宅で、奥様が 作って くださった 料理を いただきました。",
     "kj": "先週先生のお宅で、奥様が作ってくださった料理をいただきました。",
     "tr": {
@@ -279,15 +473,27 @@
       "zh": "线索：句尾「いただきました」（我吃了）前面缺宾语「料理を」；「作って くださった」（为我们做了）是奥様的动作。\n怎么排：「作って＋くださった」先连好；「奥様が 作って くださった」整块修饰「料理」，放在名词前；「料理を」接「いただきました」。顺序：奥様が → 作って → くださった → 料理を，★ 是「料理を」。\n容易错：把「奥様が」放到「料理を」后面。修饰名词的部分要整块放在「料理」前面，「奥様が」是这块里的主语。",
       "en": "Clue: 「いただきました」 (I ate) at the end needs its object 「料理を」; 「作って くださった」 (kindly made) is the professor's wife's action.\nOrder: 「作って」 ＋ 「くださった」 join first; the whole 「奥様が 作って くださった」 describes 「料理」 and goes before the noun; 「料理を」 leads into 「いただきました」: 奥様が → 作って → くださった → 料理を. The ★ is 「料理を」.\nTrap: Putting 「奥様が」 after 「料理を」. The part describing a noun goes in one block before 「料理」, and 「奥様が」 is the subject inside that block."
     },
-    "wrong": [null, null, null, null]
+    "wrong": [
+      null,
+      null,
+      null,
+      null
+    ]
   },
   {
     "id": "n4-l28-013",
     "type": "bunpou",
-    "refs": ["lesson28#5"],
+    "refs": [
+      "lesson28#5"
+    ],
     "difficulty": 3,
     "stem": "（会議で） 「では、お手元の 資料の 3ページを（　）。」",
-    "options": ["ご覧 いただけますか", "拝見して いただけますか", "ご覧に して いただけますか", "拝見なさいますか"],
+    "options": [
+      "ご覧 いただけますか",
+      "拝見して いただけますか",
+      "ご覧に して いただけますか",
+      "拝見なさいますか"
+    ],
     "answer": 0,
     "full": "（会議で） 「では、お手元の 資料の 3ページを ご覧 いただけますか。」",
     "kj": "（会議で）「では、お手元の資料の3ページをご覧いただけますか。」",
@@ -301,18 +507,34 @@
     },
     "wrong": [
       null,
-      { "zh": "「拝見する」是自己看的谦让语，请对方看要用「ご覧」。", "en": "「拝見する」 is humble, for your own looking; asking them to look needs 「ご覧」." },
-      { "zh": "「ご覧に する」不存在；「ご覧」后面接「になる」或直接接「いただく／ください」。", "en": "「ご覧に する」 doesn't exist; 「ご覧」 takes 「になる」 or goes straight into 「いただく／ください」." },
-      { "zh": "「拝見」是谦让语，接尊敬的「なさる」是错误敬语，而且是在问对方要不要看，不是请求。", "en": "「拝見」 is humble; adding the honorific 「なさる」 is wrong keigo, and it asks whether they'll look rather than requesting it." }
+      {
+        "zh": "「拝見する」是自己看的谦让语，请对方看要用「ご覧」。",
+        "en": "「拝見する」 is humble, for your own looking; asking them to look needs 「ご覧」."
+      },
+      {
+        "zh": "「ご覧に する」不存在；「ご覧」后面接「になる」或直接接「いただく／ください」。",
+        "en": "「ご覧に する」 doesn't exist; 「ご覧」 takes 「になる」 or goes straight into 「いただく／ください」."
+      },
+      {
+        "zh": "「拝見」是谦让语，接尊敬的「なさる」是错误敬语，而且是在问对方要不要看，不是请求。",
+        "en": "「拝見」 is humble; adding the honorific 「なさる」 is wrong keigo, and it asks whether they'll look rather than requesting it."
+      }
     ]
   },
   {
     "id": "n4-l28-014",
     "type": "bunpou",
-    "refs": ["lesson28#5"],
+    "refs": [
+      "lesson28#5"
+    ],
     "difficulty": 3,
     "stem": "（テレビ番組の 最後に） アナウンサー「皆様、最後まで（　）、ありがとうございました。」",
-    "options": ["ご覧 いただき", "拝見 いただき", "ご覧 して", "拝見して"],
+    "options": [
+      "ご覧 いただき",
+      "拝見 いただき",
+      "ご覧 して",
+      "拝見して"
+    ],
     "answer": 0,
     "full": "（テレビ番組の 最後に） アナウンサー「皆様、最後まで ご覧 いただき、ありがとうございました。」",
     "kj": "（テレビ番組の最後に）アナウンサー「皆様、最後までご覧いただき、ありがとうございました。」",
@@ -326,18 +548,34 @@
     },
     "wrong": [
       null,
-      { "zh": "「拝見」是自己看的谦让语，观众看节目要用「ご覧」。", "en": "「拝見」 is humble, for your own looking; viewers watching needs 「ご覧」." },
-      { "zh": "「ご覧」是尊敬语，不能接谦让的「する」，没有「ご覧する」。", "en": "「ご覧」 is honorific and can't take the humble 「する」 — there's no 「ご覧する」." },
-      { "zh": "「拝見して」变成主持人自己看了，和感谢观众对不上。", "en": "「拝見して」 makes the announcer the one watching, which doesn't fit thanking the viewers." }
+      {
+        "zh": "「拝見」是自己看的谦让语，观众看节目要用「ご覧」。",
+        "en": "「拝見」 is humble, for your own looking; viewers watching needs 「ご覧」."
+      },
+      {
+        "zh": "「ご覧」是尊敬语，不能接谦让的「する」，没有「ご覧する」。",
+        "en": "「ご覧」 is honorific and can't take the humble 「する」 — there's no 「ご覧する」."
+      },
+      {
+        "zh": "「拝見して」变成主持人自己看了，和感谢观众对不上。",
+        "en": "「拝見して」 makes the announcer the one watching, which doesn't fit thanking the viewers."
+      }
     ]
   },
   {
     "id": "n4-l28-015",
     "type": "bunpou",
-    "refs": ["lesson28#5"],
+    "refs": [
+      "lesson28#5"
+    ],
     "difficulty": 3,
     "stem": "受付「担当の 者が すぐ 参りますので、こちらで 少々（　）。」",
-    "options": ["お待ち いただけますか", "お待ちして いただけますか", "お待ち いたしますか", "待って さしあげますか"],
+    "options": [
+      "お待ち いただけますか",
+      "お待ちして いただけますか",
+      "お待ち いたしますか",
+      "待って さしあげますか"
+    ],
     "answer": 0,
     "full": "受付「担当の 者が すぐ 参りますので、こちらで 少々 お待ち いただけますか。」",
     "kj": "受付「担当の者がすぐ参りますので、こちらで少々お待ちいただけますか。」",
@@ -351,18 +589,34 @@
     },
     "wrong": [
       null,
-      { "zh": "「お待ちする」是谦让语“我等”，再接「いただく」就成了请客人谦卑地等，是错误敬语。", "en": "「お待ちする」 is humble \"I wait\"; adding 「いただく」 asks the guest to wait humbly — wrong keigo." },
-      { "zh": "「お待ち いたしますか」是问“我要不要等”，主语是自己，不是请客人等。", "en": "「お待ち いたしますか」 asks whether *I* should wait — not a request for the guest to wait." },
-      { "zh": "「〜て さしあげる」是“我为您做”，主语是自己，而且对客人当面用显得居高临下。", "en": "「〜て さしあげる」 is \"I do it for you\" — I am the subject, and said to a guest's face it sounds condescending." }
+      {
+        "zh": "「お待ちする」是谦让语“我等”，再接「いただく」就成了请客人谦卑地等，是错误敬语。",
+        "en": "「お待ちする」 is humble \"I wait\"; adding 「いただく」 asks the guest to wait humbly — wrong keigo."
+      },
+      {
+        "zh": "「お待ち いたしますか」是问“我要不要等”，主语是自己，不是请客人等。",
+        "en": "「お待ち いたしますか」 asks whether *I* should wait — not a request for the guest to wait."
+      },
+      {
+        "zh": "「〜て さしあげる」是“我为您做”，主语是自己，而且对客人当面用显得居高临下。",
+        "en": "「〜て さしあげる」 is \"I do it for you\" — I am the subject, and said to a guest's face it sounds condescending."
+      }
     ]
   },
   {
     "id": "n4-l28-016",
     "type": "bunpou",
-    "refs": ["lesson28#6"],
+    "refs": [
+      "lesson28#6"
+    ],
     "difficulty": 3,
     "stem": "（レストランで） 店員「ご注文を（　）。少々 お待ち ください。」",
-    "options": ["承りました", "お受けに なりました", "承られました", "いただかれました"],
+    "options": [
+      "承りました",
+      "お受けに なりました",
+      "承られました",
+      "いただかれました"
+    ],
     "answer": 0,
     "full": "（レストランで） 店員「ご注文を 承りました。少々 お待ち ください。」",
     "kj": "（レストランで）店員「ご注文を承りました。少々お待ちください。」",
@@ -376,18 +630,34 @@
     },
     "wrong": [
       null,
-      { "zh": "「お受けに なる」是尊敬语，用在店员自己身上等于抬高自己。", "en": "「お受けに なる」 is honorific; used of the waiter himself it elevates him." },
-      { "zh": "「承る」是谦让语，再加尊敬的「〜られる」是错误敬语。", "en": "「承る」 is humble; adding the honorific 「〜られる」 is wrong keigo." },
-      { "zh": "「いただく」是谦让语，加「〜かれる」变成尊敬，自相矛盾；而且接订单不用「いただく」。", "en": "「いただく」 is humble; making it 「〜かれる」 turns it honorific — a contradiction, and orders aren't 「いただく」 anyway." }
+      {
+        "zh": "「お受けに なる」是尊敬语，用在店员自己身上等于抬高自己。",
+        "en": "「お受けに なる」 is honorific; used of the waiter himself it elevates him."
+      },
+      {
+        "zh": "「承る」是谦让语，再加尊敬的「〜られる」是错误敬语。",
+        "en": "「承る」 is humble; adding the honorific 「〜られる」 is wrong keigo."
+      },
+      {
+        "zh": "「いただく」是谦让语，加「〜かれる」变成尊敬，自相矛盾；而且接订单不用「いただく」。",
+        "en": "「いただく」 is humble; making it 「〜かれる」 turns it honorific — a contradiction, and orders aren't 「いただく」 anyway."
+      }
     ]
   },
   {
     "id": "n4-l28-017",
     "type": "bunpou",
-    "refs": ["lesson28#6"],
+    "refs": [
+      "lesson28#6"
+    ],
     "difficulty": 3,
     "stem": "（電話で） 「申し訳ございません。田中は ただいま 席を 外して おります。よろしければ、ご伝言を（　）。」",
-    "options": ["承りましょうか", "お受けに なりますか", "申し上げましょうか", "お預かりに なりますか"],
+    "options": [
+      "承りましょうか",
+      "お受けに なりますか",
+      "申し上げましょうか",
+      "お預かりに なりますか"
+    ],
     "answer": 0,
     "full": "（電話で） 「申し訳ございません。田中は ただいま 席を 外して おります。よろしければ、ご伝言を 承りましょうか。」",
     "kj": "（電話で）「申し訳ございません。田中はただいま席を外しております。よろしければ、ご伝言を承りましょうか。」",
@@ -401,9 +671,18 @@
     },
     "wrong": [
       null,
-      { "zh": "「お受けに なる」是尊敬语，问的是“对方要不要接受”，和替对方接留言对不上。", "en": "「お受けに なる」 is honorific — asking whether *they* will accept — which doesn't fit offering to take their message." },
-      { "zh": "「申し上げる」是“我向您说”，留言是对方要说的，不是我要说的。", "en": "「申し上げる」 is \"I tell you\"; the message is the caller's words, not mine." },
-      { "zh": "「お預かりに なる」是尊敬语，主语成了对方；替对方保管留言应是自己的动作。", "en": "「お預かりに なる」 is honorific, making the caller the subject; holding the message is my own action." }
+      {
+        "zh": "「お受けに なる」是尊敬语，问的是“对方要不要接受”，和替对方接留言对不上。",
+        "en": "「お受けに なる」 is honorific — asking whether *they* will accept — which doesn't fit offering to take their message."
+      },
+      {
+        "zh": "「申し上げる」是“我向您说”，留言是对方要说的，不是我要说的。",
+        "en": "「申し上げる」 is \"I tell you\"; the message is the caller's words, not mine."
+      },
+      {
+        "zh": "「お預かりに なる」是尊敬语，主语成了对方；替对方保管留言应是自己的动作。",
+        "en": "「お預かりに なる」 is honorific, making the caller the subject; holding the message is my own action."
+      }
     ]
   }
 ]

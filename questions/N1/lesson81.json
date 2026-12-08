@@ -5,7 +5,7 @@
     "refs": [
       "lesson81#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "被災地の復興は、国による継続的な支援（　）実現しえないだろう。",
     "options": [
       "あっての",
@@ -121,7 +121,7 @@
     "refs": [
       "lesson81#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "さすがに大晦日（　）、駅前の商店街も買い物客であふれかえる。",
     "options": [
       "といえども",
@@ -394,7 +394,7 @@
     "refs": [
       "lesson81#4"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "あの人は一度へそを曲げた（　）、何日も口をきいてくれない。",
     "options": [
       "ものを",
@@ -470,7 +470,7 @@
     "refs": [
       "lesson81#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "この程度の練習で音を上げる（　）、プロの選手になるなど夢のまた夢だ。",
     "options": [
       "からには",
@@ -703,7 +703,7 @@
     "refs": [
       "lesson81#1"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "住民一人ひとりの理解と協力なくしては、自治体がいかに立派な防災計画を掲げたところで、到底（　）。",
     "options": [
       "実現せずにはおかない",
@@ -743,7 +743,7 @@
     "refs": [
       "lesson81#6"
     ],
-    "difficulty": 3,
+    "difficulty": 1,
     "stem": "限られた予算と人員の中では、（　）、せめて利用者が不安を抱かずに済む水準の安全性は確保しておきたい。",
     "options": [
       "万全とは言えないことには",
@@ -783,7 +783,7 @@
     "refs": [
       "lesson81#7"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "この契約は、契約期間の満了前にいずれかが書面で解約を（　）、自動的に一年ごとに更新される。",
     "options": [
       "申し出ないことには",
@@ -863,7 +863,7 @@
     "refs": [
       "lesson81#8"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "どんなに立派な理念も、現場で（　）初めて意味を持つのであって、掲げるだけでは何の価値もない。",
     "options": [
       "実践されたら最後",
@@ -943,7 +943,7 @@
     "refs": [
       "lesson81#9"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "これは開発中の一点ものの試作品だ。うっかり（　）、私の給料ではとても弁償しきれない。",
     "options": [
       "落としでもしたら",
@@ -958,8 +958,8 @@
       "en": "This is a one-of-a-kind prototype still in development. If I carelessly dropped it, I could never pay for it on my salary."
     },
     "why": {
-      "zh": "线索：「うっかり」和「とても弁償しきれない」表明是在担心一件不希望发生的事。\n规则：「動詞ます形＋でもしたら」＝万一……的话（可就糟了），后项是担心的后果。",
-      "en": "Clue: 「うっかり」 and 「とても弁償しきれない」 show the speaker fearing something unwanted.\nRule: 「verb masu-stem + でもしたら」 = if… were to happen (it'd be a disaster); the main clause is the feared consequence."
+      "zh": "线索：「うっかり」和「とても弁償しきれない」表明是在担心一件不希望发生的事。\n规则：「動詞ます形＋でもしたら」＝万一……的话（可就糟了），后项是担心的后果。\n辨析：「〜てこそ」＝只有做了A，好结果才成立（「努力してこそ報われる」）；「〜でもしたら」＝万一发生A，后果不堪设想（「落としでもしたら大変だ」）。",
+      "en": "Clue: 「うっかり」 and 「とても弁償しきれない」 show the speaker fearing something unwanted.\nRule: 「verb masu-stem + でもしたら」 = if… were to happen (it'd be a disaster); the main clause is the feared consequence.\nContrast: 「〜てこそ」 = only by doing A does a good result follow (「努力してこそ報われる」); 「〜でもしたら」 = should A happen, the result would be dire (「落としでもしたら大変だ」)."
     },
     "wrong": [
       null,
@@ -983,7 +983,7 @@
     "refs": [
       "lesson81#9"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "A「熱があるなら、今日は休んだら？」\nB「でも、締め切りが近いし……。」\nA「無理して出てきて、途中で（　）、かえってみんなに迷惑がかかるよ。」",
     "options": [
       "倒れてこそ",

@@ -46,7 +46,7 @@
     "refs": [
       "lesson01#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "きのうは 日曜日（　）。今日は 月曜日です。",
     "options": [
       "ではありません",
@@ -375,7 +375,7 @@
       "lesson01#4",
       "lesson01#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "A「どれが たなかさんの かばんですか。」\nB「その くろい かばん（　）たなかさんのです。」",
     "options": [
       "を",
@@ -459,7 +459,7 @@
       "lesson01#4",
       "lesson01#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "むかし むかし、ある むらに おじいさん（　）すんで いました。おじいさんは 毎日 山へ 行きました。",
     "options": [
       "が",
@@ -500,7 +500,7 @@
     "refs": [
       "lesson01#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この まち [_] [★] [_] [_]。",
     "options": [
       "こうえんが",

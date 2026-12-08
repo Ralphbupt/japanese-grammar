@@ -5,7 +5,7 @@
     "refs": [
       "lesson19#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "赤ちゃん（　）夜中に 泣かれて、ぜんぜん 寝られなかった。",
     "options": [
       "に",
@@ -21,8 +21,8 @@
       "en": "The baby cried in the night, and I couldn't sleep at all."
     },
     "why": {
-      "zh": "线索：动词是被动「泣かれて」，后面是「ぜんぜん 寝られなかった」（完全没睡着），受困扰的是没写出来的“我”。\n规则：别人的动作让我受困扰，用间接被动（迷惑被动），「泣く」这种自动词也能这样用；做动作的人用「に」：赤ちゃんに 泣かれる。",
-      "en": "Clue: The verb is the passive 「泣かれて」, followed by 「ぜんぜん 寝られなかった」 (couldn't sleep at all) — the one bothered is the unstated \"me\".\nRule: When someone's action causes me trouble, Japanese uses the indirect (nuisance) passive, even with intransitive verbs like 「泣く」; the one doing it takes 「に」: 赤ちゃんに 泣かれる."
+      "zh": "线索：动词是被动「泣かれて」，后面是「ぜんぜん 寝られなかった」（完全没睡着），受困扰的是没写出来的“我”。\n规则：别人的动作让我受困扰，用间接被动（迷惑被动），「泣く」这种自动词也能这样用；做动作的人用「に」：赤ちゃんに 泣かれる。\n容易错：选「が」。动词是被动「泣かれて」，主语是“我”，宝宝要用「に」。",
+      "en": "Clue: The verb is the passive 「泣かれて」, followed by 「ぜんぜん 寝られなかった」 (couldn't sleep at all) — the one bothered is the unstated \"me\".\nRule: When someone's action causes me trouble, Japanese uses the indirect (nuisance) passive, even with intransitive verbs like 「泣く」; the one doing it takes 「に」: 赤ちゃんに 泣かれる.\nTrap: Choosing 「が」. 「赤ちゃんが 泣いて」 takes が, but once the verb is the passive 「泣かれて」 the subject is \"me\" and the baby takes 「に」."
     },
     "wrong": [
       null,
@@ -46,7 +46,7 @@
     "refs": [
       "lesson19#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "電車の 中で、となりの 人に 足を（　）。とても 痛かった。",
     "options": [
       "踏まれた",
@@ -128,7 +128,7 @@
     "refs": [
       "lesson19#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "テストで 100点を 取って、先生に（　）。とても うれしかった。",
     "options": [
       "褒められた",
@@ -169,7 +169,7 @@
     "refs": [
       "lesson19#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "駅で 知らない 人に [★] [_] [_] [_]。",
     "options": [
       "しまいました",
@@ -248,7 +248,7 @@
     "refs": [
       "lesson19#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "私は お酒が 弱いのに、飲み会で 先輩に たくさん（　）。",
     "options": [
       "飲まされた",
@@ -289,7 +289,7 @@
     "refs": [
       "lesson19#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "きのうは 駅で 友達に [_] [★] [_] [_]。",
     "options": [
       "とても",
@@ -411,7 +411,7 @@
       "lesson19#3",
       "lesson19#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "小さい とき、母に [_] [_] [★] [_]。",
     "options": [
       "いやだった",

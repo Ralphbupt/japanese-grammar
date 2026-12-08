@@ -220,7 +220,7 @@
       "lesson20#2",
       "lesson20#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "これは 先生に [_] [★] [_] [_]。",
     "options": [
       "です",
@@ -241,8 +241,8 @@
       "en": "This is a letter my teacher kindly wrote for me."
     },
     "why": {
-      "zh": "线索：「先生に」加碎片「書いて」「いただいた」，是「先生に 〜て いただく」（请老师为我做）；「です」放句尾。\n怎么排：「書いて」和「いただいた」先连成「書いて いただいた」；这块修饰名词「手紙」，放在它前面；「手紙」后面接「です」。顺序：書いて → いただいた → 手紙 → です，★ 是「いただいた」。",
-      "en": "Clue: 「先生に」 plus the pieces 「書いて」 and 「いただいた」 is 「先生に 〜て いただく」 (have the teacher kindly do it for me); 「です」 goes last.\nOrder: 「書いて」 and 「いただいた」 join first as 「書いて いただいた」; this phrase describes the noun 「手紙」 and goes before it; 「手紙」 is followed by 「です」: 書いて → いただいた → 手紙 → です. The ★ is 「いただいた」."
+      "zh": "线索：「先生に」加碎片「書いて」「いただいた」，是「先生に 〜て いただく」（请老师为我做）；「です」放句尾。\n怎么排：「書いて」和「いただいた」先连成「書いて いただいた」；这块修饰名词「手紙」，放在它前面；「手紙」后面接「です」。顺序：書いて → いただいた → 手紙 → です，★ 是「いただいた」。\n容易错：先拼成「先生に いただいた 手紙」，「書いて」就没处放；它只能紧接在「いただいた」前。",
+      "en": "Clue: 「先生に」 plus the pieces 「書いて」 and 「いただいた」 is 「先生に 〜て いただく」 (have the teacher kindly do it for me); 「です」 goes last.\nOrder: 「書いて」 and 「いただいた」 join first as 「書いて いただいた」; this phrase describes the noun 「手紙」 and goes before it; 「手紙」 is followed by 「です」: 書いて → いただいた → 手紙 → です. The ★ is 「いただいた」.\nTrap: Putting 「手紙」 on ★. 「先生に いただいた 手紙」 works on its own, but then 「書いて」 has nowhere to go; it must sit right before 「いただいた」."
     },
     "wrong": [
       null,
@@ -380,7 +380,7 @@
     "refs": [
       "lesson20#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "友達に [_] [_] [★] [_]。",
     "options": [
       "上手に なりました",
@@ -458,7 +458,7 @@
     "refs": [
       "lesson20#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "A「ねえ、この 箱を 運ぶの、ちょっと 手伝って（　）？」\nB「うん、いいよ。」",
     "options": [
       "くれない",
@@ -499,7 +499,7 @@
     "refs": [
       "lesson20#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "すみません、駅までの [★] [_] [_] [_] か。",
     "options": [
       "いただけ",
@@ -626,7 +626,7 @@
       "lesson20#5",
       "lesson20#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この 写真は 父の 友達が [★] [_] [_] [_]。",
     "options": [
       "ものです",

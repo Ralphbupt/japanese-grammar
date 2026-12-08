@@ -5,7 +5,7 @@
     "refs": [
       "lesson67#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "旅行に行くにしても行かない（　）、早めに連絡してください。",
     "options": [
       "にしても",
@@ -121,7 +121,7 @@
     "refs": [
       "lesson67#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "見た目（　）、この店の料理は味がいい。",
     "options": [
       "はともかく",
@@ -237,7 +237,7 @@
     "refs": [
       "lesson67#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "父親が亡くなった後、遺産（　）、兄弟の間で争いが起きた。",
     "options": [
       "をめぐって",
@@ -277,7 +277,7 @@
     "refs": [
       "lesson67#3"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "この土地の開発（　）問題は、何年たってもまだ解決していない。",
     "options": [
       "をめぐる",
@@ -292,8 +292,8 @@
       "en": "The problem surrounding the development of this land is still unresolved after many years."
     },
     "why": {
-      "zh": "线索：空格后面紧跟名词「問題」。\n规则：「をめぐって」后面接谓语（「開発をめぐって争う」）；要直接修饰名词，改成「をめぐる＋名词」（「開発をめぐる問題」）。",
-      "en": "Clue: The blank is followed directly by the noun 「問題」.\nRule: 「をめぐって」 leads into a predicate (「開発をめぐって争う」); to modify a noun directly it becomes 「をめぐる ＋ noun」 (「開発をめぐる問題」)."
+      "zh": "线索：空格后面紧跟名词「問題」。\n规则：「をめぐって」后面接谓语（「開発をめぐって争う」）；要直接修饰名词，改成「をめぐる＋名词」（「開発をめぐる問題」）。\n容易错：「に関して」意思也通，但它和「をめぐって」一样是连接谓语的形式；直接接名词要用「に関する」「をめぐる」。",
+      "en": "Clue: The blank is followed directly by the noun 「問題」.\nRule: 「をめぐって」 leads into a predicate (「開発をめぐって争う」); to modify a noun directly it becomes 「をめぐる ＋ noun」 (「開発をめぐる問題」).\nTrap: 「に関して」 fits the meaning, but like 「をめぐって」 it leads into a predicate; right before a noun it must be 「に関する」 or 「をめぐる」."
     },
     "wrong": [
       null,
@@ -353,7 +353,7 @@
     "refs": [
       "lesson67#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "この仕事は経験の有無（　）、どなたでも応募できます。",
     "options": [
       "を問わず",
@@ -393,7 +393,7 @@
     "refs": [
       "lesson67#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "駅前のこのコンビニは、昼夜（　）営業している。",
     "options": [
       "を問わず",
@@ -470,7 +470,7 @@
     "refs": [
       "lesson67#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "関東地方（　）、大雨による被害が広がっている。",
     "options": [
       "を中心に",
@@ -586,7 +586,7 @@
     "refs": [
       "lesson67#6"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "お客様のご予算（　）、さまざまなプランをご用意しております。",
     "options": [
       "に応じて",
@@ -626,7 +626,7 @@
     "refs": [
       "lesson67#6"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "この駐車場は、利用時間（　）料金になっています。",
     "options": [
       "に応じた",
@@ -703,7 +703,7 @@
     "refs": [
       "lesson67#7"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "彼の話し方（　）、どうやら関西の出身らしい。",
     "options": [
       "からすると",
@@ -743,7 +743,7 @@
     "refs": [
       "lesson67#7"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "この成績（　）、第一志望の大学にも十分合格できるだろう。",
     "options": [
       "にしては",
@@ -783,7 +783,7 @@
     "refs": [
       "lesson67#7"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "親（　）、子どもはいくつになっても心配なものだ。",
     "options": [
       "にしては",
@@ -798,8 +798,8 @@
       "en": "From a parent's point of view, children are a worry however old they get."
     },
     "why": {
-      "zh": "线索：「親」是人，后面讲的是站在父母位置上的感受「心配なものだ」。\n规则：「からすると」的另一种用法是立场：前面是人或团体，表示“站在这个角度看”，后面说从那里看到的感受或看法。",
-      "en": "Clue: 「親」 is a person, and what follows, 「心配なものだ」, is how things feel from a parent's position.\nRule: Another use of 「からすると」 is a standpoint: a person or group comes before it, and the sentence says how things look or feel from there."
+      "zh": "线索：「親」是人，后面讲的是站在父母位置上的感受「心配なものだ」。\n规则：「からすると」的另一种用法是立场：前面是人或团体，表示“站在这个角度看”，后面说从那里看到的感受或看法。\n辨析：「親からすると」＝站在父母的立场；「親にしては」＝作为父母来说出乎意料（「親にしては若く見える」），后面要接意外的事，而「心配なものだ」是理所当然的心情。",
+      "en": "Clue: 「親」 is a person, and what follows, 「心配なものだ」, is how things feel from a parent's position.\nRule: Another use of 「からすると」 is a standpoint: a person or group comes before it, and the sentence says how things look or feel from there.\nContrast: 「親からすると」 = from a parent's standpoint; 「親にしては」 = surprisingly for a parent (「親にしては若く見える」) and needs something unexpected, while 「心配なものだ」 is the natural feeling."
     },
     "wrong": [
       {
@@ -901,7 +901,7 @@
       "lesson67#8",
       "lesson67#7"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "彼（　）親切のつもりで言ったのだろうが、私には迷惑だった。",
     "options": [
       "にとって",
@@ -916,13 +916,13 @@
       "en": "From his point of view he probably meant it kindly, but to me it was a nuisance."
     },
     "why": {
-      "zh": "线索：「彼」是人，句子在设想他的意图「親切のつもりで言ったのだろう」，后半又转到说话人自己「私には」。\n规则：「人＋にしたら」＝站在那个人的立场，设想他的心情或想法，句末多是「だろう」「のだろう」等推测。",
-      "en": "Clue: 「彼」 is a person, the sentence imagines his intention (「親切のつもりで言ったのだろう」), and then turns to the speaker (「私には」).\nRule: 「person ＋ にしたら」 = putting yourself in that person's place to imagine what they feel or think; the sentence usually ends in a guess such as 「だろう」「のだろう」."
+      "zh": "线索：「彼」是人，句子在设想他的意图「親切のつもりで言ったのだろう」，后半又转到说话人自己「私には」。\n规则：「人＋にしたら」＝站在那个人的立场，设想他的心情或想法，句末多是「だろう」「のだろう」等推测。\n辨析：「にとって」后面接评价（「彼にとって大切な人」）；「にしたら」是替某人设想心情、意图（「彼にしたら親切のつもりだった」）。",
+      "en": "Clue: 「彼」 is a person, the sentence imagines his intention (「親切のつもりで言ったのだろう」), and then turns to the speaker (「私には」).\nRule: 「person ＋ にしたら」 = putting yourself in that person's place to imagine what they feel or think; the sentence usually ends in a guess such as 「だろう」「のだろう」.\nContrast: 「にとって」 is followed by an evaluation (「彼にとって大切な人」); 「にしたら」 imagines someone's feelings or intent (「彼にしたら親切のつもりだった」)."
     },
     "wrong": [
       {
-        "zh": "「にとって」后接评价（大切・難しい），不能接“他抱着什么想法说了”这种动作和意图。",
-        "en": "「にとって」 is followed by an evaluation, not by what someone meant or did."
+        "zh": "「にとって」后面接对他来说的评价（「彼にとって大切だ」），不能接他本人的意图「親切のつもりで言った」。",
+        "en": "「にとって」 is followed by how something rates for him (「彼にとって大切だ」), not by his own intent, 「親切のつもりで言った」."
       },
       null,
       {
@@ -941,7 +941,7 @@
     "refs": [
       "lesson67#8"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "店側（　）、閉店間際に大勢で来られるのは困るだろう。",
     "options": [
       "に比べて",
@@ -956,8 +956,8 @@
       "en": "From the shop's side, a big group turning up just before closing would be a nuisance."
     },
     "why": {
-      "zh": "线索：「店側」是团体，句尾「困るだろう」在替店家着想。\n规则：「にすれば」和「にしたら」同义：前面接人或团体，设身处地推测其感受，句末多为「だろう」「かもしれない」。",
-      "en": "Clue: 「店側」 is a group, and 「困るだろう」 at the end imagines how the shop feels.\nRule: 「にすれば」 is the same as 「にしたら」: after a person or group, it imagines their feelings, and the sentence usually ends in 「だろう」 or 「かもしれない」."
+      "zh": "线索：「店側」是团体，句尾「困るだろう」在替店家着想。\n规则：「にすれば」和「にしたら」同义：前面接人或团体，设身处地推测其感受，句末多为「だろう」「かもしれない」。\n容易错：「店側に比べて」是拿店家和别的东西比，后面得说另一方怎样（「客は〜」）；这里只是在替店家设想感受。",
+      "en": "Clue: 「店側」 is a group, and 「困るだろう」 at the end imagines how the shop feels.\nRule: 「にすれば」 is the same as 「にしたら」: after a person or group, it imagines their feelings, and the sentence usually ends in 「だろう」 or 「かもしれない」.\nTrap: 「店側に比べて」 sets the shop against something else, and the other side would have to follow (「客は〜」); here the speaker only imagines how the shop feels."
     },
     "wrong": [
       {
@@ -1017,7 +1017,7 @@
     "refs": [
       "lesson67#9"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "留学中は、有名な教授の（　）経済学を学んだ。",
     "options": [
       "もとで",
@@ -1057,7 +1057,7 @@
     "refs": [
       "lesson67#9"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "患者本人の同意の（　）、新しい治療が行われた。",
     "options": [
       "うえに",

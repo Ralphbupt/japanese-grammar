@@ -46,7 +46,7 @@
     "refs": [
       "lesson06#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "A「今日、時間 ある？」\nB「ごめん、今日は 時間が（　）。」",
     "options": [
       "ない",
@@ -87,7 +87,7 @@
     "refs": [
       "lesson06#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "A「おねえさんも コーヒー、飲む？」\nB「ううん。あねは コーヒーを [_] [★] [_] [_]。」",
     "options": [
       "人",
@@ -124,7 +124,7 @@
     "refs": [
       "lesson06#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "あしたは だいじな しけんが あります。こんやは たくさん（　）。",
     "options": [
       "べんきょうしなければ なりません",
@@ -291,7 +291,7 @@
     "refs": [
       "lesson06#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "時間は たくさん ありますから、（　）。ゆっくりで いいですよ。",
     "options": [
       "いそがなくても いいです",
@@ -338,7 +338,7 @@
     "refs": [
       "lesson06#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "A「この いえでは くつを [_] [★] [_] [_] か。」\nB「ええ、そのままで いいですよ。」",
     "options": [
       "いい",
@@ -512,7 +512,7 @@
     "refs": [
       "lesson06#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "お金が（　）、何も 買えませんでした。",
     "options": [
       "なくて",
@@ -553,7 +553,7 @@
     "refs": [
       "lesson06#5"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "おとうとは けさ [_] [_] [_] [★] 学校へ 行きました。",
     "options": [
       "食べ",

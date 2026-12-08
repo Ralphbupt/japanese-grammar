@@ -5,7 +5,7 @@
     "refs": [
       "lesson83#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "今回の交渉の結果（　）、工場を閉鎖するかどうかが決まる。",
     "options": [
       "いかんにかかわらず",
@@ -237,7 +237,7 @@
     "refs": [
       "lesson83#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "親の心配（　）、息子は大学を辞めて世界一周の旅に出てしまった。",
     "options": [
       "をものともせず",
@@ -393,7 +393,7 @@
     "refs": [
       "lesson83#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "彼は（　）、とても涙もろい人だ。",
     "options": [
       "見かけを問わず",
@@ -469,7 +469,7 @@
     "refs": [
       "lesson83#5"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この教材は学習者の実態（　）作られているので、現場の教師からの評価が高い。",
     "options": [
       "をよそに",
@@ -509,7 +509,7 @@
     "refs": [
       "lesson83#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "被災地で今必要なのは、現場の実情（　）きめ細かな支援だ。",
     "options": [
       "に即して",
@@ -524,8 +524,8 @@
       "en": "What the disaster area needs now is careful support grounded in the actual conditions on the ground."
     },
     "why": {
-      "zh": "线索：空格前是「現場の実情」，后面紧跟名词「支援」，要用修饰名词的形式。\n规则：「名词＋に即した＋名词」＝符合……的；修饰名词用「に即した」，修饰动词用「に即して」（「実情に即して支援する」）。",
-      "en": "Clue: Before the blank is 「現場の実情」, and the noun 「支援」 follows right after, so we need the noun-modifying form.\nRule: 「noun ＋ に即した ＋ noun」 = … that fits …. Before a noun, use 「に即した」; before a verb, 「に即して」 (「実情に即して支援する」)."
+      "zh": "线索：空格前是「現場の実情」，后面紧跟名词「支援」，要用修饰名词的形式。\n规则：「名词＋に即した＋名词」＝符合……的；修饰名词用「に即した」，修饰动词用「に即して」（「実情に即して支援する」）。\n容易错：见到「に即して」这个最熟的形就选，没看后面紧跟的是名词「支援」。后面是名词用「〜た」，是动词用「〜て」。",
+      "en": "Clue: Before the blank is 「現場の実情」, and the noun 「支援」 follows right after, so we need the noun-modifying form.\nRule: 「noun ＋ に即した ＋ noun」 = … that fits …. Before a noun, use 「に即した」; before a verb, 「に即して」 (「実情に即して支援する」).\nTrap: Picking 「に即して」, the most familiar form, without checking what follows: here the noun 「支援」. Before a noun use 「〜た」, before a verb 「〜て」."
     },
     "wrong": [
       {
@@ -585,7 +585,7 @@
     "refs": [
       "lesson83#6"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "頭を強く打った場合は、命（　）こともあるので、すぐに病院へ行ってください。",
     "options": [
       "に関する",
@@ -600,8 +600,8 @@
       "en": "A hard blow to the head can be life-threatening, so please go to hospital at once."
     },
     "why": {
-      "zh": "线索：空格前是「命」，后面「こともある」「すぐに病院へ」说明情况严重，可能危及生命。\n规则：「名词＋にかかわる」＝关系到（生命、名誉、存亡等重要的东西）；「命にかかわる」是固定说法（危及生命），可以修饰名词，也可以作谓语。",
-      "en": "Clue: Before the blank is 「命」, and 「こともある」 and 「すぐに病院へ」 show the situation is serious: it could threaten life.\nRule: 「noun ＋ にかかわる」 = affecting (something vital: life, honour, survival). 「命にかかわる」 is a set phrase (life-threatening); it can modify a noun or serve as the predicate."
+      "zh": "线索：空格前是「命」，后面「こともある」「すぐに病院へ」说明情况严重，可能危及生命。\n规则：「名词＋にかかわる」＝关系到（生命、名誉、存亡等重要的东西）；「命にかかわる」是固定说法（危及生命），可以修饰名词，也可以作谓语。\n辨析：「命に関する」＝和生命有关（话题）；「命にかかわる」＝危及生命（影响）。「命にかかわるけが」是危及生命的伤。",
+      "en": "Clue: Before the blank is 「命」, and 「こともある」 and 「すぐに病院へ」 show the situation is serious: it could threaten life.\nRule: 「noun ＋ にかかわる」 = affecting (something vital: life, honour, survival). 「命にかかわる」 is a set phrase (life-threatening); it can modify a noun or serve as the predicate.\nContrast: 「命に関する」 = about life (a topic); 「命にかかわる」 = threatening life (an effect). 「命にかかわるけが」 is a life-threatening injury."
     },
     "wrong": [
       {
@@ -625,7 +625,7 @@
     "refs": [
       "lesson83#6"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "そんな安い報酬で仕事を引き受けたら、プロとしての沽券（　）。",
     "options": [
       "にかかわらず",

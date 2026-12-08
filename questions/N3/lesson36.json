@@ -45,7 +45,7 @@
     "refs": [
       "lesson36#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "今回の事故（　）、社長が記者会見で説明した。",
     "options": [
       "にとって",
@@ -121,7 +121,7 @@
     "refs": [
       "lesson36#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "日本に来たばかりの外国人（　）、敬語はとても難しい。",
     "options": [
       "に対して",
@@ -161,7 +161,7 @@
     "refs": [
       "lesson36#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "A「その時計、古いのにまだ使っているの？」\nB「うん、父にもらったものだから、私（　）宝物なんだ。」",
     "options": [
       "に対しては",
@@ -201,7 +201,7 @@
     "refs": [
       "lesson36#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "駅ができたことは、この [★] [_] [_] [_] ニュースだ。",
     "options": [
       "人々",
@@ -512,7 +512,7 @@
     "refs": [
       "lesson36#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "10年（　）研究の結果がついに発表された。",
     "options": [
       "にわたって",
@@ -572,8 +572,8 @@
       "en": "The president's three-hour speech finally ended."
     },
     "why": {
-      "zh": "线索：选项有「3時間」「に」「わたる」，能拼成「3時間にわたる」（长达3小时的），它后面要接名词。\n怎么排：先连「3時間にわたる」修饰「話」，「社長の」也修饰「話」；「話が」是「終わった」的主语。顺序：3時間 → に → わたる → 話が，★ 是「話が」。\n容易错：以为「社長の」后面要马上接「話」。别的修饰语可以插在「の」和名词中间：「社長の［3時間にわたる］話」。",
-      "en": "Clue: 「3時間」「に」「わたる」 build 「3時間にわたる」 (lasting three hours), which needs a noun after it.\nOrder: Build 「3時間にわたる」 first; it describes 「話」, and so does 「社長の」; 「話が」 is the subject of 「終わった」: 3時間 → に → わたる → 話が. The ★ is 「話が」.\nTrap: Thinking 「社長の」 must be followed at once by 「話」. Another modifier can sit between 「の」 and its noun: 「社長の［3時間にわたる］話」."
+      "zh": "线索：选项有「3時間」「に」「わたる」，能拼成「3時間にわたる」（长达3小时的），它后面要接名词。\n怎么排：先连「3時間にわたる」修饰「話」，「社長の」也修饰「話」；「話が」是「終わった」的主语。顺序：3時間 → に → わたる → 話が，★ 是「話が」。\n容易错：先写「話が」，排成「社長の話が3時間にわたる」，后面就接不上「やっと終わった」。「わたる」要修饰名词，「社長の」和「話」中间可以插修饰语。",
+      "en": "Clue: 「3時間」「に」「わたる」 build 「3時間にわたる」 (lasting three hours), which needs a noun after it.\nOrder: Build 「3時間にわたる」 first; it describes 「話」, and so does 「社長の」; 「話が」 is the subject of 「終わった」: 3時間 → に → わたる → 話が. The ★ is 「話が」.\nTrap: Putting 「話が」 first gives 「社長の話が3時間にわたる」, which can't run on into 「やっと終わった」. 「わたる」 must describe a noun, and a modifier may sit between 「社長の」 and 「話」."
     },
     "wrong": [
       null,

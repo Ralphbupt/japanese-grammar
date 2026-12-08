@@ -5,7 +5,7 @@
     "refs": [
       "lesson77#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この複雑な事件を解決できる刑事は、署内では佐藤さん（　）ほかにいないだろう。",
     "options": [
       "をめぐって",
@@ -86,7 +86,7 @@
     "refs": [
       "lesson77#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この難しい役を演じられる俳優は、[_] [_] [★] [_] だろう。",
     "options": [
       "ほかにいない",
@@ -162,7 +162,7 @@
     "refs": [
       "lesson77#2"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "素材の味を最大限に引き出したこの一皿は、さすが老舗の料理人（　）。",
     "options": [
       "に限ったことではない",
@@ -177,8 +177,8 @@
       "en": "This dish brings out the very best of its ingredients — only a chef from a long-established restaurant could manage that."
     },
     "why": {
-      "zh": "线索：句中有「さすが」，是称赞；空格在句末，前面是名词「老舗の料理人」。\n规则：「名词＋ならではだ」放在句末，表示“这是只有A才做得到的”，常和「さすが」一起用。",
-      "en": "Clue: 「さすが」 signals praise, and the blank ends the sentence after the noun 「老舗の料理人」.\nRule: Sentence-final 「noun ＋ ならではだ」 = only A could do this; it often goes with 「さすが」."
+      "zh": "线索：句中有「さすが」，是称赞；空格在句末，前面是名词「老舗の料理人」。\n规则：「名词＋ならではだ」放在句末，表示“这是只有A才做得到的”，常和「さすが」一起用。\n辨析：「をおいてほかにない」要说“除了A没有别的B”，句中得有被挑选的对象（「この仕事を任せられるのは彼をおいてほかにいない」）；本句只是称赞，句末用「ならではだ」。",
+      "en": "Clue: 「さすが」 signals praise, and the blank ends the sentence after the noun 「老舗の料理人」.\nRule: Sentence-final 「noun ＋ ならではだ」 = only A could do this; it often goes with 「さすが」.\nContrast: 「をおいてほかにない」 says \"no B but A\", so the sentence needs the thing being chosen (「この仕事を任せられるのは彼をおいてほかにいない」); this sentence only praises, so it ends in 「ならではだ」."
     },
     "wrong": [
       {
@@ -191,8 +191,8 @@
         "en": "「にとどまらない」 (doesn't stop at) doesn't fit \"truly the work of a veteran chef\"."
       },
       {
-        "zh": "「をおいてほかにない」说“唯一的人选”，主语「この一皿」是菜，这里不是在挑人。",
-        "en": "「をおいてほかにない」 names the only candidate; the subject is a dish, not a choice of person."
+        "zh": "「をおいてほかにない」要用「（Bは）Aをおいてほかにいない／ない」说唯一人选，「この一皿は〜をおいてほかにない」缺了被挑选的B，句子不成立。",
+        "en": "「をおいてほかにない」 needs \"(B is) none other than A\" to name the only candidate; 「この一皿は〜をおいてほかにない」 has no B to choose and doesn't hold together."
       }
     ]
   },
@@ -202,7 +202,7 @@
     "refs": [
       "lesson77#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "職人の話を直接聞けるのは、[★] [_] [_] [_] 魅力だ。",
     "options": [
       "ならではの",
@@ -318,7 +318,7 @@
     "refs": [
       "lesson77#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "彼女の活動は [_] [★] [_] [_] 及んでいる。",
     "options": [
       "にとどまらず",
@@ -394,7 +394,7 @@
     "refs": [
       "lesson77#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この辺りは開発が遅れていて、鉄道（　）、路線バスさえ一日に数本しか走っていない。",
     "options": [
       "に至っては",
@@ -434,7 +434,7 @@
     "refs": [
       "lesson77#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "祖母は機械が苦手で、[_] [_] [★] [_] 一人ではできない。",
     "options": [
       "はおろか",
@@ -485,8 +485,8 @@
       "en": "This novel draws so many readers partly for its gripping plot, but even more for its finely drawn characters."
     },
     "why": {
-      "zh": "线索：前面先提「筋書きの面白さ」，后面用「〜によるところが大きい」把重点放在「登場人物の描写の細やかさ」上。\n规则：「名词＋もさることながら」＝A固然不错，B更突出；先承认A，真正要强调的是B，多为正面评价。",
-      "en": "Clue: 「筋書きの面白さ」 comes first, and 「〜によるところが大きい」 then puts the weight on 「登場人物の描写の細やかさ」.\nRule: 「noun ＋ もさることながら」 = A is fine in itself, but B stands out more; A is acknowledged and B is the real point; mostly positive."
+      "zh": "线索：前面先提「筋書きの面白さ」，后面用「〜によるところが大きい」把重点放在「登場人物の描写の細やかさ」上。\n规则：「名词＋もさることながら」＝A固然不错，B更突出；先承认A，真正要强调的是B，多为正面评价。\n辨析：「AもさることながらB」＝A不用说，B更是重点；「Aに限らずBも」＝不只A，B也一样，两者并列，后面要有「も」。本句没有「も」，重点落在B，所以选「もさることながら」。",
+      "en": "Clue: 「筋書きの面白さ」 comes first, and 「〜によるところが大きい」 then puts the weight on 「登場人物の描写の細やかさ」.\nRule: 「noun ＋ もさることながら」 = A is fine in itself, but B stands out more; A is acknowledged and B is the real point; mostly positive.\nContrast: 「AもさることながらB」 = A goes without saying, B is the real point; 「Aに限らずBも」 = not just A, B as well, side by side, with 「も」. There's no 「も」 here and the weight is on B, so 「もさることながら」."
     },
     "wrong": [
       {
@@ -586,7 +586,7 @@
     "refs": [
       "lesson77#6"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "彼女が会議の資料を忘れてくるのは、今回（　）。これでもう三度目だ。",
     "options": [
       "に限る",
@@ -626,7 +626,7 @@
     "refs": [
       "lesson77#6"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "ネット上の誹謗中傷は有名人（　）、ごく普通の人も被害に遭っている。",
     "options": [
       "ともなると",
@@ -742,7 +742,7 @@
     "refs": [
       "lesson77#7"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "迷子になった子どもの名前を、母親は声（　）呼び続けた。",
     "options": [
       "にとどまらず",
@@ -782,7 +782,7 @@
     "refs": [
       "lesson77#7"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この路線バスは、[★] [_] [_] [_] ことが決まった。",
     "options": [
       "を限りに",
@@ -818,7 +818,7 @@
     "refs": [
       "lesson77#6"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "統計によれば中高年の読書量も年々減っており、本を読まなくなったのは何も若い世代（　）。",
     "options": [
       "をおいてほかにあるまい",
@@ -858,7 +858,7 @@
     "refs": [
       "lesson77#7"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "創業以来百年にわたり地域の人々に親しまれてきたこの書店も、今月末（　）その歴史に幕を下ろすことになった。",
     "options": [
       "を皮切りに",

@@ -45,7 +45,7 @@
     "refs": [
       "lesson85#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "彼女が毎晩遅くまで練習していたことは、チームの誰もが知っている。今回の優勝が努力の結果であることは、（　）。",
     "options": [
       "言ったまでだ",
@@ -60,8 +60,8 @@
       "en": "Everyone on the team knows she practised late every night. It goes without saying that this win is the result of her effort."
     },
     "why": {
-      "zh": "线索：前句「チームの誰もが知っている」说明这件事人人都清楚，后句只是确认一个显而易见的结论。\n规则：「言うまでもない」＝不用说、显而易见，是「までもない」最常见的固定说法；前面用「〜ことは」提出要说的事。",
-      "en": "Clue: The first sentence, 「チームの誰もが知っている」, says everyone knows; the second just confirms an obvious conclusion.\nRule: 「言うまでもない」 = it goes without saying, the most common set phrase built on 「までもない」; 「〜ことは」 before it names the point."
+      "zh": "线索：前句「チームの誰もが知っている」说明这件事人人都清楚，后句只是确认一个显而易见的结论。\n规则：「言うまでもない」＝不用说、显而易见，是「までもない」最常见的固定说法；前面用「〜ことは」提出要说的事。\n辨析：「言うまでもない」＝不用说；「にかたくない」接「想像」（「想像にかたくない」），不接「言う」；「〜に堪えない」＝糟得不堪（「聞くに堪えない」），是负面评价。",
+      "en": "Clue: The first sentence, 「チームの誰もが知っている」, says everyone knows; the second just confirms an obvious conclusion.\nRule: 「言うまでもない」 = it goes without saying, the most common set phrase built on 「までもない」; 「〜ことは」 before it names the point.\nContrast: 「言うまでもない」 = needless to say; 「にかたくない」 goes with 「想像」 (「想像にかたくない」), not 「言う」; 「〜に堪えない」 = too bad to bear (「聞くに堪えない」), a negative judgement."
     },
     "wrong": [
       {
@@ -239,7 +239,7 @@
       "lesson85#3",
       "lesson85#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "A「お体の具合はいかがですか。近いうちにお見舞いに伺いたいのですが。」\nB「ありがとうございます。でも、もう退院しましたので、お見舞い（　）。」",
     "options": [
       "には及びません",
@@ -254,8 +254,8 @@
       "en": "A: \"How are you feeling? I'd like to come and visit you soon.\"\nB: \"Thank you. But I've already left hospital, so there's no need to visit.\""
     },
     "why": {
-      "zh": "线索：A提出要来探望，是好意；B用「でも」委婉回绝，空格前是名词「お見舞い」。\n规则：「名词／动词辞书形＋には及びません」＝您不必……，礼貌地回绝对方要为自己做的事。",
-      "en": "Clue: A offers to visit, a kindness; B declines politely with 「でも」, and the blank follows the noun 「お見舞い」.\nRule: 「noun / dictionary form ＋ には及びません」 = please don't trouble yourself to …, a polite way to turn down something the other person would do for you."
+      "zh": "线索：A提出要来探望，是好意；B用「でも」委婉回绝，空格前是名词「お見舞い」。\n规则：「名词／动词辞书形＋には及びません」＝您不必……，礼貌地回绝对方要为自己做的事。\n辨析：「までもない」接动词：「わざわざ来ていただくまでもありません」；名词后用「には及びません」：「お見舞いには及びません」「ご心配には及びません」。",
+      "en": "Clue: A offers to visit, a kindness; B declines politely with 「でも」, and the blank follows the noun 「お見舞い」.\nRule: 「noun / dictionary form ＋ には及びません」 = please don't trouble yourself to …, a polite way to turn down something the other person would do for you.\nContrast: 「までもない」 follows a verb: 「わざわざ来ていただくまでもありません」; after a noun use 「には及びません」: 「お見舞いには及びません」「ご心配には及びません」."
     },
     "wrong": [
       null,
@@ -395,7 +395,7 @@
     "refs": [
       "lesson85#4"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "新人のころは、今思えば取る（　）ミスで、いちいち落ち込んでいたものだ。",
     "options": [
       "までもない",
@@ -410,8 +410,8 @@
       "en": "As a newcomer I used to get down over mistakes that, looking back, were utterly trivial."
     },
     "why": {
-      "zh": "线索：空格前是「取る」，后面修饰「ミス」，再加上「今思えば」，说的是现在看来很小的失误。\n规则：「取るに足りない」（也说「取るに足らない」）是固定说法，“微不足道、不值一提”；「に足りない」基本只用在这类搭配里。",
-      "en": "Clue: The blank follows 「取る」 and modifies 「ミス」, and 「今思えば」 says the mistakes look small now.\nRule: 「取るに足りない」 (also 「取るに足らない」) is a set phrase, \"trivial, not worth mentioning\"; 「に足りない」 lives mostly in phrases like this."
+      "zh": "线索：空格前是「取る」，后面修饰「ミス」，再加上「今思えば」，说的是现在看来很小的失误。\n规则：「取るに足りない」（也说「取るに足らない」）是固定说法，“微不足道、不值一提”；「に足りない」基本只用在这类搭配里。\n辨析：「〜までもない」＝用不着做（「言うまでもない」），讲有没有必要；「取るに足りない」＝不值一提，讲价值小，修饰名词。",
+      "en": "Clue: The blank follows 「取る」 and modifies 「ミス」, and 「今思えば」 says the mistakes look small now.\nRule: 「取るに足りない」 (also 「取るに足らない」) is a set phrase, \"trivial, not worth mentioning\"; 「に足りない」 lives mostly in phrases like this.\nContrast: 「〜までもない」 = no need to (「言うまでもない」), about necessity; 「取るに足りない」 = not worth bothering with, about small value, modifying a noun."
     },
     "wrong": [
       {
@@ -486,8 +486,8 @@
       "en": "They may be amateur photos, but every one of them stands up to professional criticism."
     },
     "why": {
-      "zh": "线索：「とはいえ」前面是让步（业余爱好者拍的），后面要接正面评价；空格前是名词「批評」，后面修饰「出来栄え」。\n规则：「名词／动词辞书形＋に堪える」＝作品质量够好，经得起鉴赏、批评的检验；常见「鑑賞に堪える」「批評に堪える」。",
-      "en": "Clue: 「とはいえ」 follows a concession (taken by amateurs), so what follows is praise; the blank comes after the noun 「批評」 and modifies 「出来栄え」.\nRule: 「noun / dictionary form ＋ に堪える」 = good enough to stand up to appreciation or criticism; typical: 「鑑賞に堪える」「批評に堪える」."
+      "zh": "线索：「とはいえ」前面是让步（业余爱好者拍的），后面要接正面评价；空格前是名词「批評」，后面修饰「出来栄え」。\n规则：「名词／动词辞书形＋に堪える」＝作品质量够好，经得起鉴赏、批评的检验；常见「鑑賞に堪える」「批評に堪える」。\n辨析：「批評に堪える」＝经得起批评（褒）；「見るに堪えない」＝看不下去（贬）。「とはいえ」后接褒义，用肯定形。",
+      "en": "Clue: 「とはいえ」 follows a concession (taken by amateurs), so what follows is praise; the blank comes after the noun 「批評」 and modifies 「出来栄え」.\nRule: 「noun / dictionary form ＋ に堪える」 = good enough to stand up to appreciation or criticism; typical: 「鑑賞に堪える」「批評に堪える」.\nContrast: 「批評に堪える」 = holds up to criticism (praise); 「見るに堪えない」 = unbearable to watch (criticism). After 「とはいえ」 comes praise, so the positive form."
     },
     "wrong": [
       {
@@ -511,7 +511,7 @@
     "refs": [
       "lesson85#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "このたびは、多くの皆様から温かいご支援を賜り、感謝（　）。",
     "options": [
       "には及びません",
@@ -526,8 +526,8 @@
       "en": "We are deeply grateful for the warm support so many of you have given us."
     },
     "why": {
-      "zh": "线索：「ご支援を賜り」说明说话人接受了大家的支持，空格前是感情名词「感謝」，场合是正式致辞。\n规则：「感情名词＋に堪えない」＝不胜……，表示感情非常强烈，用于致辞、声明等正式场合；常见「感謝に堪えません」「遺憾に堪えません」。",
-      "en": "Clue: 「ご支援を賜り」 shows the speaker has received support, the blank follows the feeling noun 「感謝」, and the setting is a formal address.\nRule: 「feeling noun ＋ に堪えない」 = deeply (grateful, regretful …), for formal speeches and statements; typical: 「感謝に堪えません」「遺憾に堪えません」."
+      "zh": "线索：「ご支援を賜り」说明说话人接受了大家的支持，空格前是感情名词「感謝」，场合是正式致辞。\n规则：「感情名词＋に堪えない」＝不胜……，表示感情非常强烈，用于致辞、声明等正式场合；常见「感謝に堪えません」「遺憾に堪えません」。\n辨析：「感謝に堪えません」＝感激不尽；「に足りない」＝不值得（「取るに足りない」），「感謝に足りません」反倒像在贬低对方的支持。",
+      "en": "Clue: 「ご支援を賜り」 shows the speaker has received support, the blank follows the feeling noun 「感謝」, and the setting is a formal address.\nRule: 「feeling noun ＋ に堪えない」 = deeply (grateful, regretful …), for formal speeches and statements; typical: 「感謝に堪えません」「遺憾に堪えません」.\nContrast: 「感謝に堪えません」 = more grateful than words can say; 「に足りない」 = not worth (「取るに足りない」), so 「感謝に足りません」 would belittle the support."
     },
     "wrong": [
       {
@@ -718,8 +718,8 @@
       "en": "That tackling environmental problems is a social responsibility placed on today's companies hardly needs pointing out again at this stage."
     },
     "why": {
-      "zh": "线索：空格前有「今さら改めて」（事到如今再特意……），说的是大家都已经知道的事。\n规则：「动词辞书形＋までもない」＝用不着……；「あるまい」是书面的「ないだろう」。「今さら〜までもない」是固定的搭配。",
-      "en": "Clue: 「今さら改めて」 (again, at this late stage) comes before the blank — the point is already common knowledge.\nRule: dictionary form + 「までもない」 = there is no need to …; 「あるまい」 is written-style 「ないだろう」. 「今さら〜までもない」 is a set combination."
+      "zh": "线索：空格前有「今さら改めて」（事到如今再特意……），说的是大家都已经知道的事。\n规则：「动词辞书形＋までもない」＝用不着……；「あるまい」是书面的「ないだろう」。「今さら〜までもない」是固定的搭配。\n辨析：「〜までもない」＝没必要做，接任何动词；「〜にかたくない」＝不难…，只接「想像」「察する」：「想像にかたくない」。",
+      "en": "Clue: 「今さら改めて」 (again, at this late stage) comes before the blank — the point is already common knowledge.\nRule: dictionary form + 「までもない」 = there is no need to …; 「あるまい」 is written-style 「ないだろう」. 「今さら〜までもない」 is a set combination.\nContrast: 「〜までもない」 = no need to, with any verb; 「〜にかたくない」 = not hard to, only with 「想像」「察する」: 「想像にかたくない」."
     },
     "wrong": [
       {

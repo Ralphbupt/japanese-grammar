@@ -5,7 +5,7 @@
     "refs": [
       "lesson82#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "政府は物価の高騰を抑える（　）、新たな経済対策を打ち出した。",
     "options": [
       "とあって",
@@ -137,8 +137,8 @@
       "en": "He worked without even sparing time to sleep purely to protect his family."
     },
     "why": {
-      "zh": "线索：句子是「彼が〜働いたのは、ひとえに家族を（　）だった」，用「〜のは〜だった」在句尾说明目的。\n规则：「〜のは〜んがためだ」＝之所以……就是为了……；「んがため」接ない形去掉ない（「守る」→「守ら」），比「ために」更书面、语气更强。",
-      "en": "Clue: The frame is 「彼が〜働いたのは、ひとえに家族を（　）だった」: 「〜のは〜だった」 puts the purpose at the end of the sentence.\nRule: 「〜のは〜んがためだ」 = the reason … is to …. 「んがため」 takes the ない-form minus ない (「守る」 → 「守ら」), and is more formal and forceful than 「ために」."
+      "zh": "线索：句子是「彼が〜働いたのは、ひとえに家族を（　）だった」，用「〜のは〜だった」在句尾说明目的。\n规则：「〜のは〜んがためだ」＝之所以……就是为了……；「んがため」接ない形去掉ない（「守る」→「守ら」），比「ために」更书面、语气更强。\n辨析：「〜んがため」＝为了……（目的）；「〜んばかり」＝几乎要……（样子，「泣かんばかりに頼む」）。都接ない形去掉ない，只能靠意思分。",
+      "en": "Clue: The frame is 「彼が〜働いたのは、ひとえに家族を（　）だった」: 「〜のは〜だった」 puts the purpose at the end of the sentence.\nRule: 「〜のは〜んがためだ」 = the reason … is to …. 「んがため」 takes the ない-form minus ない (「守る」 → 「守ら」), and is more formal and forceful than 「ために」.\nContrast: 「〜んがため」 = in order to (purpose); 「〜んばかり」 = as if about to (appearance: 「泣かんばかりに頼む」). Both take the ない-form minus ない, so only the meaning tells them apart."
     },
     "wrong": [
       {
@@ -278,7 +278,7 @@
     "refs": [
       "lesson82#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "人気（　）悩みもあるようで、彼女は最近、気軽に外出することもできないという。",
     "options": [
       "ゆえに",
@@ -394,7 +394,7 @@
     "refs": [
       "lesson82#4"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "初めての海外出張（　）、彼はいつになく緊張した様子だった。",
     "options": [
       "にかこつけて",
@@ -409,8 +409,8 @@
       "en": "It being his first business trip abroad, he looked unusually nervous."
     },
     "why": {
-      "zh": "线索：「初めての海外出張」是特别的情况，后面「いつになく緊張した様子だった」是从旁看到的样子。\n规则：「名词＋とあって」：因为是这种特殊情况，所以出现了这样的反应；后项是观察到的事实，常和「いつになく」「大勢の」一起出现。",
-      "en": "Clue: 「初めての海外出張」 is a special circumstance, and 「いつになく緊張した様子だった」 is how he looked to others.\nRule: 「noun ＋ とあって」: because it is this special case, this reaction appeared. The main clause is an observed fact, often with 「いつになく」 or 「大勢の」."
+      "zh": "线索：「初めての海外出張」是特别的情况，后面「いつになく緊張した様子だった」是从旁看到的样子。\n规则：「名词＋とあって」：因为是这种特殊情况，所以出现了这样的反应；后项是观察到的事实，常和「いつになく」「大勢の」一起出现。\n辨析：「Nとあって」＝因为是特殊场合，出现了眼前看到的反应；「Nのことだから」＝根据那个人一贯的性格推测（「彼のことだから、きっと遅れてくる」），前面要有「の」，多接人。",
+      "en": "Clue: 「初めての海外出張」 is a special circumstance, and 「いつになく緊張した様子だった」 is how he looked to others.\nRule: 「noun ＋ とあって」: because it is this special case, this reaction appeared. The main clause is an observed fact, often with 「いつになく」 or 「大勢の」.\nContrast: 「Nとあって」 = it being a special occasion, a reaction you can see appeared; 「Nのことだから」 = a guess based on someone's usual nature (「彼のことだから、きっと遅れてくる」), needs 「の」 and usually follows a person."
     },
     "wrong": [
       {
@@ -510,7 +510,7 @@
     "refs": [
       "lesson82#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "（　）こととて、何かとご迷惑をおかけし、申し訳ございませんでした。",
     "options": [
       "慣れず",
@@ -525,8 +525,8 @@
       "en": "Being unaccustomed to it, I caused you all sorts of trouble, and I sincerely apologise."
     },
     "why": {
-      "zh": "线索：空格后是「こととて」，要选能修饰名词「こと」的否定形式；后面是道歉「申し訳ございませんでした」。\n规则：「こととて」前面的否定常用文言的「ぬ」：ない形去掉ない＋「ぬ」（「慣れぬ」「知らぬ」），意思是「慣れない」，可以直接修饰「こと」。",
-      "en": "Clue: 「こととて」 follows the blank, so we need a negative form that can modify the noun 「こと」; an apology, 「申し訳ございませんでした」, follows.\nRule: Before 「こととて」 the negative is usually the classical 「ぬ」: the ない-form minus ない ＋ 「ぬ」 (「慣れぬ」, 「知らぬ」). It means 「慣れない」 and can modify 「こと」 directly."
+      "zh": "线索：空格后是「こととて」，要选能修饰名词「こと」的否定形式；后面是道歉「申し訳ございませんでした」。\n规则：「こととて」前面的否定常用文言的「ぬ」：ない形去掉ない＋「ぬ」（「慣れぬ」「知らぬ」），意思是「慣れない」，可以直接修饰「こと」。\n容易错：「まい」不是「ない」的文言形，它表示“大概不会／决不”；文言的否定是「ぬ」。",
+      "en": "Clue: 「こととて」 follows the blank, so we need a negative form that can modify the noun 「こと」; an apology, 「申し訳ございませんでした」, follows.\nRule: Before 「こととて」 the negative is usually the classical 「ぬ」: the ない-form minus ない ＋ 「ぬ」 (「慣れぬ」, 「知らぬ」). It means 「慣れない」 and can modify 「こと」 directly.\nTrap: 「まい」 isn't the classical form of 「ない」; it means \"probably won't / will not\". The classical negative is 「ぬ」."
     },
     "wrong": [
       {
@@ -627,7 +627,7 @@
     "refs": [
       "lesson82#6"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "大型の台風の接近（　）、新幹線は終日運転を見合わせた。",
     "options": [
       "にかこつけて",
@@ -703,7 +703,7 @@
     "refs": [
       "lesson82#5"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "何分にも（　）、進行に行き届かない点も多々あるかと存じますが、何とぞご容赦くださいますようお願い申し上げます。",
     "options": [
       "初めての司会にかこつけて",
@@ -743,7 +743,7 @@
     "refs": [
       "lesson82#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "三年ぶりに入場制限なしで開催される（　）、会場周辺は早朝から大勢の見物客でにぎわいを見せていた。",
     "options": [
       "とあって",

@@ -5,7 +5,7 @@
     "refs": [
       "lesson05#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "A「ここで しゃしんを（　）。」\nB「はい、どうぞ。」",
     "options": [
       "とっても いいですか",
@@ -52,7 +52,7 @@
     "refs": [
       "lesson05#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "としょかんの 中では しずかに して ください。大きい こえで 話して（　）。",
     "options": [
       "は いけません",
@@ -93,7 +93,7 @@
     "refs": [
       "lesson05#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "まいあさ コーヒーを 飲んで（　）、会社へ 行きます。",
     "options": [
       "から",
@@ -175,7 +175,7 @@
     "refs": [
       "lesson05#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "A「すみません、この ペンを [★] [_] [_] [_] か。」\nB「ええ、いいですよ。」",
     "options": [
       "いい",
@@ -262,7 +262,7 @@
     "refs": [
       "lesson05#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "さむいですね。あ、まどが（　）よ。しめましょうか。",
     "options": [
       "あいて います",
@@ -399,7 +399,7 @@
     "refs": [
       "lesson05#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "すみません、よく わかりませんでした。もう いちど（　）。",
     "options": [
       "言って ください",
@@ -440,7 +440,7 @@
     "refs": [
       "lesson05#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "じゅぎょうちゅうに [_] [_] [★] [_]。",
     "options": [
       "ないで",
@@ -572,7 +572,7 @@
       "lesson05#4",
       "lesson05#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "A「この 水、飲んでも いいですか。」\nB「いいえ、その 水は [★] [_] [_] [_]。」",
     "options": [
       "いけません",

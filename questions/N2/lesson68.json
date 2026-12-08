@@ -6,7 +6,7 @@
     "refs": [
       "lesson68#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "来週、10年ぶりに故郷の友人に会う。今から楽しみ（　）。",
     "options": [
       "にすぎない",
@@ -163,7 +163,7 @@
     "refs": [
       "lesson68#2"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "隣の家から煙が出ているのに気づいて、黙って見て（　）、すぐに119番に電話した。",
     "options": [
       "ばかりいて",
@@ -178,8 +178,8 @@
       "en": "Noticing smoke coming from next door, I couldn't just stand and watch, and called 119 right away."
     },
     "why": {
-      "zh": "线索：后面是「すぐに119番に電話した」，看到冒烟不能干看着，立刻行动了。\n规则：「てはいられない」＝不能再维持现状，必须做点什么；句子中途停顿、后面还要接下去时，用连接形「てはいられず」（「ず」＝书面的「ないで／なくて」）。",
-      "en": "Clue: 「すぐに119番に電話した」 follows: seeing the smoke, the speaker couldn't just watch and acted at once.\nRule: 「てはいられない」 = can't keep things as they are, must act. When the sentence pauses and carries on, it takes the linking form 「てはいられず」 (「ず」 is the written form of 「ないで／なくて」)."
+      "zh": "线索：后面是「すぐに119番に電話した」，看到冒烟不能干看着，立刻行动了。\n规则：「てはいられない」＝不能再维持现状，必须做点什么；句子中途停顿、后面还要接下去时，用连接形「てはいられず」（「ず」＝书面的「ないで／なくて」）。\n容易错：「見ているうちに」＝看着看着情况自己变了（「見ているうちに火が広がった」）；这里是说话人马上主动打电话，和“干看着”相反。",
+      "en": "Clue: 「すぐに119番に電話した」 follows: seeing the smoke, the speaker couldn't just watch and acted at once.\nRule: 「てはいられない」 = can't keep things as they are, must act. When the sentence pauses and carries on, it takes the linking form 「てはいられず」 (「ず」 is the written form of 「ないで／なくて」).\nTrap: 「見ているうちに」 = while watching, things changed by themselves (「見ているうちに火が広がった」); here the speaker acted at once, the opposite of standing by."
     },
     "wrong": [
       {
@@ -239,7 +239,7 @@
     "refs": [
       "lesson68#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "この服が似合うかどうかは、実際に着て（　）わからない。",
     "options": [
       "みるまでもなく",
@@ -355,7 +355,7 @@
     "refs": [
       "lesson68#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "この部屋には、受付で手続きを済ませて（　）入れません。",
     "options": [
       "からこそ",

@@ -5,7 +5,7 @@
     "refs": [
       "lesson22#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "ダイエットの ために、あしたから あまい ものを 食べない（　）。",
     "options": [
       "ことに しました",
@@ -46,7 +46,7 @@
     "refs": [
       "lesson22#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "わたしは 健康の ために、毎晩 寝る 前に 30分 歩く（　）。",
     "options": [
       "ことが あります",
@@ -130,7 +130,7 @@
     "refs": [
       "lesson22#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "父の 仕事で、来月 家族で アメリカへ 引っ越す（　）。",
     "options": [
       "ことに して います",
@@ -146,13 +146,13 @@
       "en": "Because of my father's job, our family is moving to America next month."
     },
     "why": {
-      "zh": "线索：「父の仕事で」说明搬家是因为父亲的工作，不是说话人自己决定的；「来月」是一次具体的安排。\n规则：不是自己决定、由别人或情况定下来的事用「ことになる」；已经定了就说「ことになりました」。",
-      "en": "Clue: 「父の仕事で」 — the move is because of the father's job, not the speaker's choice, and 「来月」 makes it a single, fixed arrangement.\nRule: Something settled by others or by circumstances is 「ことになる」; once it's settled, 「ことになりました」."
+      "zh": "线索：「父の仕事で」说明搬家是因为父亲的工作，不是说话人自己决定的；「来月」是一次具体的安排。\n规则：不是自己决定、由别人或情况定下来的事用「ことになる」；已经定了就说「ことになりました」。\n辨析：「引っ越すことにした」＝我们自己决定搬；「引っ越すことになった」＝（因工作等）定下来要搬。",
+      "en": "Clue: 「父の仕事で」 — the move is because of the father's job, not the speaker's choice, and 「来月」 makes it a single, fixed arrangement.\nRule: Something settled by others or by circumstances is 「ことになる」; once it's settled, 「ことになりました」.\nContrast: 「引っ越すことにした」 = we chose to move; 「引っ越すことになった」 = it has been settled (by work etc.) that we move."
     },
     "wrong": [
       {
-        "zh": "「ことにしています」是自己一直坚持的习惯，搬家是一次性的事。",
-        "en": "「ことにしています」 is a habit you keep; moving house is a one-time event."
+        "zh": "「ことにする／ことにしている」是自己作的决定（或自己坚持的习惯）；「父の仕事で」说明搬家是工作上的情况定下的，不是自己选的。",
+        "en": "「ことにする / ことにしている」 is your own decision (or a habit you keep); 「父の仕事で」 shows the move was decided by the job, not chosen by you."
       },
       null,
       {
@@ -171,7 +171,7 @@
     "refs": [
       "lesson22#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "A「来年も 東京で 働くんですか。」\nB「いいえ、会社が 決めたので、4月から 大阪で 働く（　）。」",
     "options": [
       "ことに なったんです",
@@ -212,7 +212,7 @@
     "refs": [
       "lesson22#2"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この 学校では [_] [★] [_] [_] います。",
     "options": [
       "ことに",
@@ -334,7 +334,7 @@
       "lesson22#1",
       "lesson22#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "医者に 言われたので、今日から [_] [_] [_] [★]。",
     "options": [
       "ことに",
@@ -491,7 +491,7 @@
     "refs": [
       "lesson22#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "田中さんは 11時の 新幹線に 乗ったから、もう 大阪に 着いて いる（　）。",
     "options": [
       "ことに します",
@@ -532,7 +532,7 @@
     "refs": [
       "lesson22#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "あんなに やさしい 山田さんが そんな ひどい ことを 言う（　）。きっと 何かの まちがいですよ。",
     "options": [
       "はずです",
@@ -548,8 +548,8 @@
       "en": "There's no way someone as kind as Yamada would say something so cruel. It must be some mistake."
     },
     "why": {
-      "zh": "线索：「あんなにやさしい山田さん」是理由，后一句「きっと何かのまちがい」说明说话人认为这事不会是真的。\n规则：根据道理坚信“不可能……”用「简体（言う）＋はずがない」，比「ないはずだ」否定得更强。",
-      "en": "Clue: 「あんなにやさしい山田さん」 is the reason, and 「きっと何かのまちがい」 shows the speaker thinks it can't be true.\nRule: Being sure something \"can't be\" on good grounds is plain form (言う) ＋ 「はずがない」, a stronger denial than 「ないはずだ」."
+      "zh": "线索：「あんなにやさしい山田さん」是理由，后一句「きっと何かのまちがい」说明说话人认为这事不会是真的。\n规则：根据道理坚信“不可能……”用「简体（言う）＋はずがない」，比「ないはずだ」否定得更强。\n辨析：「言うはずです」＝按理应该会说；「言うはずがありません」＝不可能说。后一句「まちがい」说明要否定。",
+      "en": "Clue: 「あんなにやさしい山田さん」 is the reason, and 「きっと何かのまちがい」 shows the speaker thinks it can't be true.\nRule: Being sure something \"can't be\" on good grounds is plain form (言う) ＋ 「はずがない」, a stronger denial than 「ないはずだ」.\nContrast: 「言うはずです」 = he should/would say it; 「言うはずがありません」 = there's no way he'd say it. 「まちがい」 in the next sentence calls for the denial."
     },
     "wrong": [
       {

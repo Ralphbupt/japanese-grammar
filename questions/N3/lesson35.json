@@ -5,7 +5,7 @@
     "refs": [
       "lesson35#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "入学式は本校の体育館（　）行われます。",
     "options": [
       "において",
@@ -45,7 +45,7 @@
     "refs": [
       "lesson35#1"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "家庭（　）役割と職場での役割は違うことが多い。",
     "options": [
       "において",
@@ -60,8 +60,8 @@
       "en": "One's role at home and one's role at work are often different."
     },
     "why": {
-      "zh": "线索：空格后面直接是名词「役割」，而且它和「職場での役割」并列。\n规则：「名词＋における＋名词」表示“在……中的”，修饰后面的名词，相当于「での」；「において」修饰的是谓语。",
-      "en": "Clue: Right after the blank comes the noun 「役割」, set in parallel with 「職場での役割」.\nRule: 「Noun＋における＋noun」 means \"in / at …\" and describes the following noun, like 「での」; 「において」 attaches to a predicate instead."
+      "zh": "线索：空格后面直接是名词「役割」，而且它和「職場での役割」并列。\n规则：「名词＋における＋名词」表示“在……中的”，修饰后面的名词，相当于「での」；「において」修饰的是谓语。\n辨析：「家庭における役割」＝家庭中的角色（修饰名词）；「家庭において役割が違う」＝在家庭里角色不同（修饰谓语）。想用「において」修饰名词，要说「においての」。",
+      "en": "Clue: Right after the blank comes the noun 「役割」, set in parallel with 「職場での役割」.\nRule: 「Noun＋における＋noun」 means \"in / at …\" and describes the following noun, like 「での」; 「において」 attaches to a predicate instead.\nContrast: 「家庭における役割」 = the role in the family (describes a noun); 「家庭において役割が違う」 = in the family, roles differ (describes the predicate). To put 「において」 before a noun you'd need 「においての」."
     },
     "wrong": [
       {
@@ -122,7 +122,7 @@
     "refs": [
       "lesson35#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "お客様（　）、いつも丁寧な言葉で話してください。",
     "options": [
       "にとって",
@@ -238,7 +238,7 @@
     "refs": [
       "lesson35#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "来週の会議では新しい商品（　）話し合う予定です。",
     "options": [
       "にとって",
@@ -318,7 +318,7 @@
     "refs": [
       "lesson35#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "将来の仕事 [_] [_] [★] [_] ありますか。",
     "options": [
       "両親と",
@@ -354,7 +354,7 @@
     "refs": [
       "lesson35#4"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "この店のランチは曜日（　）メニューが変わる。",
     "options": [
       "に対して",
@@ -434,7 +434,7 @@
     "refs": [
       "lesson35#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この小説は有名な作家（　）書かれた。",
     "options": [
       "にとって",
@@ -511,7 +511,7 @@
     "refs": [
       "lesson35#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "私は大学の先輩（　）今の会社の社長と知り合った。",
     "options": [
       "にとって",
@@ -551,7 +551,7 @@
     "refs": [
       "lesson35#5"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "この島は一年（　）暖かいので、冬でも海で泳げる。",
     "options": [
       "にかけて",
@@ -591,7 +591,7 @@
     "refs": [
       "lesson35#5"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "今はインターネット [_] [_] [_] [★] ようになった。",
     "options": [
       "情報が",
@@ -627,7 +627,7 @@
     "refs": [
       "lesson35#6"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "このドラマは実際にあった事件（　）作られた。",
     "options": [
       "に対して",
@@ -667,7 +667,7 @@
     "refs": [
       "lesson35#6"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "祖母の若いころの話（　）小説を読んだ。",
     "options": [
       "をもとに",

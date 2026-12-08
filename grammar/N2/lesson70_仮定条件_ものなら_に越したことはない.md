@@ -38,12 +38,14 @@ This lesson covers N2 grammar for "hypothetical conditions" and "advice." 「も
 ### 接続||Conjugation
 :::zh
 - 動詞可能形 + ものなら
+- 無意志動詞の辞書形 + ものなら（「治る」「叶う」这类本来就不由人控制的动词，没有可能形，直接用辞书形：「治るものなら」「叶うものなら」）
 - 動詞意志形 + ものなら（= ようものなら，见下一节）
 
 ※ 接可能形时表达"想做但做不到"的愿望。
 :::
 :::en
 - Verb potential form + ものなら
+- Dictionary form of a non-volitional verb + ものなら (verbs like 「治る」 and 「叶う」 that nobody controls have no potential form, so they take the dictionary form: 「治るものなら」, 「叶うものなら」)
 - Verb volitional form + ものなら (= ようものなら; see next section)
 
 ※ With potential form, expresses a wish for something unlikely to happen.

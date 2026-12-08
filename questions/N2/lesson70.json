@@ -46,7 +46,7 @@
       "lesson70#1",
       "lesson70#2"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "あの日に（　）ものなら、当時の自分にアドバイスしてあげたい。",
     "options": [
       "戻ろう",
@@ -177,8 +177,8 @@
       "en": "The owner of that restaurant is stubborn — if you dare to complain even a little about the food, you'll be thrown out."
     },
     "why": {
-      "zh": "线索：「少しでも文句を」和后果「店から追い出される」，说的是做了就会很惨。\n规则：表示警告“要是敢……就……”，「ものなら」前用意志形：「言う」→「言おう」。\n容易错：先学的是「可能形＋ものなら」（如果能……），看到「ものなら」就选「言える」。可能形那个用法后面接「〜たい」之类的愿望，这里后面是坏结果。",
-      "en": "Clue: 「少しでも文句を」 and the consequence 「店から追い出される」: do it and things go badly.\nRule: For a warning (\"if you dare…\"), 「ものなら」 takes the volitional form: 「言う」 → 「言おう」.\nTrap: Learners meet the potential form ＋ 「ものなら」 (if only I could) first and pick 「言える」 on sight. That use leads to a wish like 「〜たい」; here a bad outcome follows."
+      "zh": "线索：「少しでも文句を」和后果「店から追い出される」，说的是做了就会很惨。\n规则：表示警告“要是敢……就……”，「ものなら」前用意志形：「言う」→「言おう」。\n容易错：先学的是「可能形＋ものなら」（如果能……），看到「ものなら」就选「言える」。可能形那个用法后面接「〜たい」之类的愿望，这里后面是坏结果。\n也别选辞书形「言う」：警告用法固定接意志形「言おう」。",
+      "en": "Clue: 「少しでも文句を」 and the consequence 「店から追い出される」: do it and things go badly.\nRule: For a warning (\"if you dare…\"), 「ものなら」 takes the volitional form: 「言う」 → 「言おう」.\nTrap: Learners meet the potential form ＋ 「ものなら」 (if only I could) first and pick 「言える」 on sight. That use leads to a wish like 「〜たい」; here a bad outcome follows.\nNor the plain 「言う」: the warning use always takes the volitional 「言おう」."
     },
     "wrong": [
       {
@@ -485,8 +485,8 @@
       "en": "There's something truly remarkable about how the young players have developed."
     },
     "why": {
-      "zh": "线索：「成長ぶりには」用「〜には」点出对象，后面「目を見張る」是说话人的感受，句子到空格就结束了。\n规则：「Aには＋动词普通形（或形容词）＋ものがある」＝A身上有一种让人……的东西，表达说话人的感受，多是正面评价。",
-      "en": "Clue: 「成長ぶりには」 marks what is being commented on with 「〜には」, 「目を見張る」 is the speaker's reaction, and the sentence ends at the blank.\nRule: 「A には ＋ plain verb (or adjective) ＋ ものがある」 = A has something that makes one…; it voices the speaker's impression, usually positive."
+      "zh": "线索：「成長ぶりには」用「〜には」点出对象，后面「目を見張る」是说话人的感受，句子到空格就结束了。\n规则：「Aには＋动词普通形（或形容词）＋ものがある」＝A身上有一种让人……的东西，表达说话人的感受，多是正面评价。\n辨析：表示感叹的「ことだ」多接表感情的形容词（「ありがたいことだ」），动词＋「ことだ」是忠告“应该……”；「〜には」＋感受要用「ものがある」。",
+      "en": "Clue: 「成長ぶりには」 marks what is being commented on with 「〜には」, 「目を見張る」 is the speaker's reaction, and the sentence ends at the blank.\nRule: 「A には ＋ plain verb (or adjective) ＋ ものがある」 = A has something that makes one…; it voices the speaker's impression, usually positive.\nContrast: 「ことだ」 as an exclamation usually follows a feeling adjective (「ありがたいことだ」), and verb ＋ 「ことだ」 is advice; naming the subject with 「〜には」 and then the impression takes 「ものがある」."
     },
     "wrong": [
       {
@@ -494,8 +494,8 @@
         "en": "「ものなら」 needs a following clause; the sentence is incomplete."
       },
       {
-        "zh": "「ことだ」是忠告“应该……”，对选手的成长说“应该刮目”不成立。",
-        "en": "「ことだ」 is advice; it doesn't describe the players' progress."
+        "zh": "动词＋「ことだ」是忠告“应该……”，对选手的成长说“应该刮目”不成立；感叹的「ことだ」也不接「〜には」点出的对象。",
+        "en": "Verb ＋ 「ことだ」 is advice, which doesn't describe the players' progress; exclamatory 「ことだ」 doesn't follow a 「〜には」 subject either."
       },
       {
         "zh": "「ところだった」是“差点就……”，和成长的评价不符。",
@@ -587,7 +587,7 @@
       "lesson70#6",
       "lesson70#2"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "もし宝くじで三億円（　）、何に使いますか。",
     "options": [
       "当たろうものなら",
@@ -602,8 +602,8 @@
       "en": "If you won three hundred million yen in the lottery, what would you spend it on?"
     },
     "why": {
-      "zh": "线索：「もし」表示假设，后半句是提问「何に使いますか」。\n规则：「动词た形／普通形＋としたら」＝假如……的话，把不确定或假想的事暂且当真，后面接判断、推测或疑问。",
-      "en": "Clue: 「もし」 marks a supposition, and the second half is a question, 「何に使いますか」.\nRule: 「Verb ta-form / plain form ＋ としたら」 = supposing…; it treats an uncertain or imagined event as true for now, followed by a judgment, guess or question."
+      "zh": "线索：「もし」表示假设，后半句是提问「何に使いますか」。\n规则：「动词た形／普通形＋としたら」＝假如……的话，把不确定或假想的事暂且当真，后面接判断、推测或疑问。\n辨析：「当たるものなら」＝真能中就好了（愿望，后接「〜たい」「〜てほしい」）；「当たったとしたら」＝假如中了（假设，后面可以提问）。",
+      "en": "Clue: 「もし」 marks a supposition, and the second half is a question, 「何に使いますか」.\nRule: 「Verb ta-form / plain form ＋ としたら」 = supposing…; it treats an uncertain or imagined event as true for now, followed by a judgment, guess or question.\nContrast: 「当たるものなら」 = if only I could win (a wish, followed by 「〜たい」 or 「〜てほしい」); 「当たったとしたら」 = supposing you won (a supposition, which can lead to a question)."
     },
     "wrong": [
       {
@@ -616,8 +616,8 @@
         "en": "「たところで」 leads to a negative \"it's no use\" conclusion (sometimes a rhetorical question like 「何になる？」), not a genuine question about what you would do."
       },
       {
-        "zh": "「ものなら」接可能形，表达“如果能……真想……”的愿望，「当たる」不是可能形，后句也不是愿望。",
-        "en": "「ものなら」 takes the potential form and leads to a wish; 「当たる」 isn't potential and a question follows."
+        "zh": "「ものなら」表示“如果能……真想……”，后句要是说话人自己的愿望（「〜たい」），不能接问对方“拿来干什么”。",
+        "en": "「ものなら」 ('if only it could…') must lead to the speaker's own wish (「〜たい」), not a question to the listener."
       }
     ]
   },

@@ -5,7 +5,7 @@
     "refs": [
       "lesson79#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この金庫に保管されている資料は機密扱いなので、社外の人間には一枚（　）見せてはならない。",
     "options": [
       "なりとも",
@@ -85,7 +85,7 @@
     "refs": [
       "lesson79#1"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "祖母は五十年間、日記を [★] [_] [_] [_]。",
     "options": [
       "ことがない",
@@ -121,7 +121,7 @@
     "refs": [
       "lesson79#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "彼はひどく疲れていて、自分の名前（　）まともに書けない有様だった。",
     "options": [
       "たりとも",
@@ -201,7 +201,7 @@
     "refs": [
       "lesson79#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "彼は自分のミスで皆に迷惑をかけたのに、[_] [★] [_] [_] 帰ってしまった。",
     "options": [
       "せず",
@@ -237,7 +237,7 @@
     "refs": [
       "lesson79#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "仕事一筋だった父は、五十歳（　）初めて、家族と過ごす時間の大切さに気づいたという。",
     "options": [
       "にしては",
@@ -277,7 +277,7 @@
     "refs": [
       "lesson79#3"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "火災により、百年続いた老舗の建物は一夜（　）灰と化した。",
     "options": [
       "たりとも",
@@ -317,7 +317,7 @@
     "refs": [
       "lesson79#3"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "この難曲は、超一流の [_] [_] [_] [★] と言われている。",
     "options": [
       "初めて",
@@ -382,8 +382,8 @@
       },
       null,
       {
-        "zh": "「からして」是“单从……来看就”，接在价格后面意思不通。",
-        "en": "「からして」 means \"judging just from …\" and makes no sense after a price."
+        "zh": "「からして」是“单从……来看就……”，后面还得接一个判断（「値段からして高そうだ」），不能直接接「という」结句。",
+        "en": "「からして」 means \"judging just from …\" and must be followed by a judgement (「値段からして高そうだ」); it can't go straight into 「という」."
       }
     ]
   },
@@ -408,8 +408,8 @@
       "en": "As many as ten thousand citizens from all over the country packed into the rally against the tax rise."
     },
     "why": {
-      "zh": "线索：空格前是人数「1万人」，后面是名词「市民」。\n规则：人数用「数量＋からの＋名词」，表示“足有……之多”，说话人觉得人多；「からの」作定语，修饰后面的名词。",
-      "en": "Clue: Before the blank is a head count, 「1万人」, and after it the noun 「市民」.\nRule: For numbers of people, use 「amount ＋ からの ＋ noun」 = as many as …, the speaker finding it a lot; 「からの」 modifies the noun that follows."
+      "zh": "线索：空格前是人数「1万人」，后面是名词「市民」。\n规则：人数用「数量＋からの＋名词」，表示“足有……之多”，说话人觉得人多；「からの」作定语，修饰后面的名词。\n辨析：「からある」量重量、长度、距离（「10キロからある荷物」）；「からする」只用于价格（「100万円からする時計」）；人数修饰名词用「からの」（「1万人からの市民」）。",
+      "en": "Clue: Before the blank is a head count, 「1万人」, and after it the noun 「市民」.\nRule: For numbers of people, use 「amount ＋ からの ＋ noun」 = as many as …, the speaker finding it a lot; 「からの」 modifies the noun that follows.\nContrast: 「からある」 is for weight, length, distance (「10キロからある荷物」); 「からする」 only for prices (「100万円からする時計」); a head count before a noun takes 「からの」 (「1万人からの市民」)."
     },
     "wrong": [
       {
@@ -469,7 +469,7 @@
     "refs": [
       "lesson79#5"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "どんなに技術が優れていても、使う人の信頼（　）製品だということを忘れてはならない。",
     "options": [
       "ならではの",
@@ -585,7 +585,7 @@
     "refs": [
       "lesson79#6"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "若いころ、親の反対を押し切って大学を中退したのは、今思えば若気（　）だった。",
     "options": [
       "の極み",
@@ -600,8 +600,8 @@
       "en": "Dropping out of university against my parents' wishes was, looking back, the folly of youth."
     },
     "why": {
-      "zh": "线索：空格前是「若気」，句子在回顾年轻时冲动的决定。\n规则：「若気の至り」是固定搭配，意思是“年轻气盛时做的傻事”，不是“年轻到极点”；「の至り」前面能接的名词基本固定（「光栄」「恐縮」「若気」……），要按搭配记。",
-      "en": "Clue: Before the blank is 「若気」, and the sentence looks back on a rash decision made when young.\nRule: 「若気の至り」 is a set phrase meaning \"a youthful indiscretion\", not \"the height of youth\". The nouns that take 「の至り」 are largely fixed (「光栄」「恐縮」「若気」 …), so learn them as collocations."
+      "zh": "线索：空格前是「若気」，句子在回顾年轻时冲动的决定。\n规则：「若気の至り」是固定搭配，意思是“年轻气盛时做的傻事”，不是“年轻到极点”；「の至り」前面能接的名词基本固定（「光栄」「恐縮」「若気」……），要按搭配记。\n辨析：两者都是“……之极”，靠搭配区分：「光栄の至り」「若気の至り」；「贅沢の極み」「痛恨の極み」。",
+      "en": "Clue: Before the blank is 「若気」, and the sentence looks back on a rash decision made when young.\nRule: 「若気の至り」 is a set phrase meaning \"a youthful indiscretion\", not \"the height of youth\". The nouns that take 「の至り」 are largely fixed (「光栄」「恐縮」「若気」 …), so learn them as collocations.\nContrast: both mean \"the height of …\"; only the collocations tell them apart: 「光栄の至り」「若気の至り」 vs 「贅沢の極み」「痛恨の極み」."
     },
     "wrong": [
       {
@@ -665,7 +665,7 @@
     "refs": [
       "lesson79#6"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "多忙な社長が、若手の私のために [_] [★] [_] [_] です。",
     "options": [
       "くださるとは",
@@ -701,7 +701,7 @@
     "refs": [
       "lesson79#1"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "国や自治体の公共事業の予算は納税者から預かった貴重な財源である以上、一円たりとも（　）。",
     "options": [
       "無駄にしないとも限らない",
@@ -821,7 +821,7 @@
     "refs": [
       "lesson79#7"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "社長は、詰めかけた記者たちの質問には（　）答えず、足早に会場を後にした。",
     "options": [
       "せめて",
@@ -942,7 +942,7 @@
     "refs": [
       "lesson79#9"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "いくら給料がよくても、体を（　）働きたいとは思わない。",
     "options": [
       "壊してこそ",
@@ -982,7 +982,7 @@
     "refs": [
       "lesson79#9"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "家族との時間を犠牲に（　）手に入れた地位なのに、今の私には何の意味も感じられない。",
     "options": [
       "したところで",

@@ -5,7 +5,7 @@
     "refs": [
       "lesson71#1"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "数学（　）、彼はクラスで誰にも負けない。",
     "options": [
       "に沿って",
@@ -879,8 +879,8 @@
       "en": "I checked the data once more just to be safe, and found three input errors."
     },
     "why": {
-      "zh": "线索：「念のため」确认了一次，后句「見つかった」是确认后发现的情况，不是有意的行为。\n规则：「た形＋ところ」＝做了……，结果发现……，书面、报告中常用。\n辨析：「た上で」＝在做完……之后再（有意地做），后面要接人的意志行为（「決める」「申し込む」），「見つかった」不是。",
-      "en": "Clue: The check was 「念のため」, and 「見つかった」 is what turned up afterwards — not a deliberate act.\nRule: 「ta-form ＋ ところ」 = when I did…, I found…, common in reports.\nContrast: 「た上で」 (after doing…, then) needs a deliberate action next (「決める」「申し込む」); 「見つかった」 isn't one."
+      "zh": "线索：「念のため」确认了一次，后句「見つかった」是确认后发现的情况，不是有意的行为。\n规则：「た形＋ところ」＝做了……，结果发现……，书面、报告中常用。\n辨析：「たあげく」＝折腾很久最后（多是坏结果）（「迷ったあげく、やめた」），「念のため」查一次不是长过程；「た上で」后面要接有意的行为（「決める」），「見つかった」不是。",
+      "en": "Clue: The check was 「念のため」, and 「見つかった」 is what turned up afterwards — not a deliberate act.\nRule: 「ta-form ＋ ところ」 = when I did…, I found…, common in reports.\nContrast: 「たあげく」 = after a long struggle, in the end (usually bad) (「迷ったあげく、やめた」), and one check 「念のため」 isn't a struggle; 「た上で」 needs a deliberate action next (「決める」), and 「見つかった」 isn't one."
     },
     "wrong": [
       {

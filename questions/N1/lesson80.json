@@ -121,7 +121,7 @@
     "refs": [
       "lesson80#2"
     ],
-    "difficulty": 1,
+    "difficulty": 2,
     "stem": "たとえ大臣（　）、法の前では一市民と同じように扱われなければならない。",
     "options": [
       "ともなると",
@@ -237,7 +237,7 @@
     "refs": [
       "lesson80#3"
     ],
-    "difficulty": 1,
+    "difficulty": 3,
     "stem": "本日はお足元の悪い（　）、遠方よりお越しいただき、誠にありがとうございます。",
     "options": [
       "ところに",
@@ -252,8 +252,8 @@
       "en": "Thank you so much for coming all this way today despite the bad weather."
     },
     "why": {
-      "zh": "线索：空格前是「お足元の悪い」（下雨路不好走），后面是「お越しいただき、ありがとうございます」，是致谢的客套话。\n规则：「お忙しいところを」「お足元の悪いところを」是寒暄的固定说法：对方处在不方便的状况，却为自己做了某事，后面接感谢或道歉。",
-      "en": "Clue: Before the blank is 「お足元の悪い」 (bad weather, bad footing), and after it 「お越しいただき、ありがとうございます」: a thank-you formula.\nRule: 「お忙しいところを」「お足元の悪いところを」 are set courtesy phrases: the other person was in an inconvenient situation yet did something for you, followed by thanks or an apology."
+      "zh": "线索：空格前是「お足元の悪い」（下雨路不好走），后面是「お越しいただき、ありがとうございます」，是致谢的客套话。\n规则：「お忙しいところを」「お足元の悪いところを」是寒暄的固定说法：对方处在不方便的状况，却为自己做了某事，后面接感谢或道歉。\n辨析：「〜ところを」后项是对方不顾不便为自己做的事，接感谢或道歉；「〜ところに」后项是偏巧来了什么事（「帰ろうとしたところに電話が鳴った」）。",
+      "en": "Clue: Before the blank is 「お足元の悪い」 (bad weather, bad footing), and after it 「お越しいただき、ありがとうございます」: a thank-you formula.\nRule: 「お忙しいところを」「お足元の悪いところを」 are set courtesy phrases: the other person was in an inconvenient situation yet did something for you, followed by thanks or an apology.\nContrast: after 「〜ところを」 comes what the other person did for you despite the inconvenience, then thanks or an apology; after 「〜ところに」 comes something that happened to turn up (「帰ろうとしたところに電話が鳴った」)."
     },
     "wrong": [
       {
@@ -470,7 +470,7 @@
       "lesson80#5"
     ],
     "difficulty": 1,
-    "stem": "プログラミングを独学で始めた（　）、まだ簡単なアプリ一つ作れない。",
+    "stem": "プログラミングを始めて一年になる（　）、まだ簡単なアプリ一つ作れない。",
     "options": [
       "ばかりに",
       "とはいうものの",
@@ -478,19 +478,19 @@
       "とあれば"
     ],
     "answer": 1,
-    "full": "プログラミングを独学で始めたとはいうものの、まだ簡単なアプリ一つ作れない。",
+    "full": "プログラミングを始めて一年になるとはいうものの、まだ簡単なアプリ一つ作れない。",
     "tr": {
-      "zh": "虽说已经开始自学编程了，可连一个简单的应用都还做不出来。",
-      "en": "I may have started teaching myself programming, but I still can't build even a simple app."
+      "zh": "虽说学编程已经一年了，可我连一个简单的应用都还做不出来。",
+      "en": "I've been learning programming for a year now, but I still can't make even a simple app."
     },
     "why": {
-      "zh": "线索：前面是已经成立的事实「プログラミングを独学で始めた」，后面有「まだ」：现实不如预期。\n规则：「普通形＋とはいうものの」（「始めたとはいうものの」）＝虽说……，可实际上……；先承认一个事实，再说现实没那么理想，后面常有「まだ」「なかなか」。",
-      "en": "Clue: Before the blank is a fact that already holds, 「プログラミングを独学で始めた」, and after it comes 「まだ」: reality falls short.\nRule: 「plain form ＋ とはいうものの」 (「始めたとはいうものの」) = it's true that …, but in reality …; it concedes a fact and then says things aren't as good as that suggests, often with 「まだ」 or 「なかなか」 after it."
+      "zh": "线索：前面是已经成立的事实「始めて一年になる」，后面有「まだ」：现实不如预期。\n规则：「普通形＋とはいうものの」＝虽说……，可实际上……；先承认一个事实，再说现实没那么理想，后面常有「まだ」「なかなか」。\n辨析：「ばかりに」＝就因为A才导致坏结果，A得是原因；“学了一年”不是做不出应用的原因。",
+      "en": "Clue: Before the blank is a fact that already holds, 「始めて一年になる」, and after it comes 「まだ」: reality falls short.\nRule: 「plain form ＋ とはいうものの」 = it's true that …, but in reality …; it concedes a fact and then says things aren't as good as that suggests, often with 「まだ」 or 「なかなか」 after it.\nContrast: 「ばかりに」 = just because of A, something bad happened; A must be the cause, and a year of learning isn't why you can't build an app."
     },
     "wrong": [
       {
-        "zh": "「ばかりに」是“就因为……才（导致坏结果）”，“因为开始自学所以做不出”因果不通。",
-        "en": "「ばかりに」 (just because …) gives \"because I started, I can't build one\" — no logic."
+        "zh": "「ばかりに」是“就因为……才（导致坏结果）”，“因为学了一年所以做不出”因果不通。",
+        "en": "「ばかりに」 (just because …) gives \"because I've learned for a year, I can't build one\" — no logic."
       },
       null,
       {
@@ -626,7 +626,7 @@
       "lesson80#6",
       "lesson81#4"
     ],
-    "difficulty": 2,
+    "difficulty": 1,
     "stem": "周囲がどれほど（　）、私はこの計画を最後までやり遂げるつもりだ。",
     "options": [
       "反対したら最後",
@@ -742,7 +742,7 @@
     "refs": [
       "lesson80#7"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "A「部長はどうしてあの案に反対したんでしょう。」\nB「部長（　）、本当は賛成したかったはずだよ。上からの指示で仕方がなかったんだ。」",
     "options": [
       "にして",
@@ -757,8 +757,8 @@
       "en": "A: \"Why did the manager oppose that plan?\"\nB: \"The manager actually wanted to back it too, I'm sure. Orders from above — he had no choice.\""
     },
     "why": {
-      "zh": "线索：B在替部长说话（「本当は賛成したかったはずだ」），说部长也有难处；是会话体。\n规则：「名词＋にしたって」＝就连……也、……也一样，站在那个人的立场指出他也有自己的想法或难处：「私にしたって、好きでやっているわけじゃない」。",
-      "en": "Clue: B is speaking up for the manager (「本当は賛成したかったはずだ」), saying he had his own difficulty; it's casual talk.\nRule: 「noun ＋ にしたって」 = even …, … too, taking that person's side and pointing out they have their own feelings or problems: 「私にしたって、好きでやっているわけじゃない」."
+      "zh": "线索：B在替部长说话（「本当は賛成したかったはずだ」），说部长也有难处；是会话体。\n规则：「名词＋にしたって」＝就连……也、……也一样，站在那个人的立场指出他也有自己的想法或难处：「私にしたって、好きでやっているわけじゃない」。\n辨析：「にして」是书面语，“只有……才”（「名人にして初めてできる」）或“既是……又是”；「にしたって」是口语，“……也一样（有难处）”。",
+      "en": "Clue: B is speaking up for the manager (「本当は賛成したかったはずだ」), saying he had his own difficulty; it's casual talk.\nRule: 「noun ＋ にしたって」 = even …, … too, taking that person's side and pointing out they have their own feelings or problems: 「私にしたって、好きでやっているわけじゃない」.\nContrast: 「にして」 is written style: \"only … can\" (「名人にして初めてできる」) or \"both … and\"; 「にしたって」 is spoken: \"… too (has his reasons)\"."
     },
     "wrong": [
       {
@@ -818,7 +818,7 @@
     "refs": [
       "lesson80#6"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "取引先や社内の役員からどれほど強く反対されようと、社長は一度決めた事業再編の方針を（　）。",
     "options": [
       "曲げようとはしなかった",
@@ -978,7 +978,7 @@
     "refs": [
       "lesson80#9"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "stem": "先方から届いた契約書の案に一応目を（　）、細かい条件まではまだ確認できていない。",
     "options": [
       "通しはしたが",
@@ -1018,7 +1018,7 @@
     "refs": [
       "lesson80#9"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "たった一度の失敗で、これまで積み上げてきた君の評価が崩れ（　）。そんなに落ち込むことはないよ。",
     "options": [
       "はしない",
@@ -1099,7 +1099,7 @@
     "refs": [
       "lesson80#10"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "stem": "新しく就任した社長は大胆な改革に乗り出す（　）、最初の一年は前任者の方針をほぼそのまま引き継いだ。",
     "options": [
       "と思いきや",
