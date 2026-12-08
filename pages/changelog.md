@@ -1,11 +1,75 @@
 # 更新日志||What's New
 
 :::zh
-本站的重要更新，最新的在最上面。小的修正和设计调整不一一列出。有问题或建议，可以用练习页的 💬 反馈，或写信到 hello@jpnotes.dev。
+本站的重要更新，最新的在最上面。小的修正和设计调整不一一列出。有问题或建议，可以用每页底部的「💬 评论 / 反馈」，或写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use the 💬 box on any practice page, or write to hello@jpnotes.dev.
+Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
+:::
+
+## 2026-12-08 · AI 口语陪练（邀请内测）、价格和条款页||2026-12-08 · AI speaking practice (invited beta), pricing and policy pages
+
+:::zh
+[AI 口语陪练 jpnotes Speaking](/speak/)：按你的级别和场景（便利店、问路、面试……）用日语和 AI 语音对话，结束后给一份文字讲评，可以接着重说练习。目前邀请内测，开始收费前会先公布。开始之前可以先做「设备检查」，确认麦克风、耳机和网络能用。这是本站唯一收费的功能，课文、练习和「问 AI」照旧免费；新增[价格](/pricing/)、[退款政策](/refund/)和[使用规范](/acceptable-use/)页，[使用条款](/terms/)和[隐私政策](/privacy/)同步更新。
+
+新专题 [AI 日语口语提示词](/ai-japanese-speaking-prompts/)：六段可以直接复制到 ChatGPT 语音或 Gemini Live 的提示词。侧栏会列出当前这一课的语法点，正在读的那一个高亮。
+:::
+
+:::en
+[jpnotes Speaking](/speak/), AI speaking practice: talk in Japanese by voice with an AI partner at your level, in everyday scenes (a convenience store, asking the way, a job interview …), then get written feedback and say the fixes again. It is an invited beta for now; plans will be announced before anything is charged. A device check first makes sure your microphone, earphones and connection work. It is the site's one paid feature — lessons, practice and Ask AI are still free. New [pricing](/pricing/), [refund](/refund/) and [acceptable use](/acceptable-use/) pages; the [terms](/terms/) and [privacy policy](/privacy/) are updated to match.
+
+New guide: [AI prompts for Japanese speaking practice](/ai-japanese-speaking-prompts/) — six prompts to paste into ChatGPT voice or Gemini Live. The sidebar lists the grammar points of the lesson you are reading, with the current one highlighted.
+:::
+
+## 2026-12-06 · 助词填空||2026-12-06 · Particle questions
+
+:::zh
+新题型「助词填空」：一个空、平假名选项，覆盖每个级别的全部助词用法，共 225 道（N5 89、N4 50、N3 56、N2 30），在各级练习的「按题型练」里。语法卡片背面加了接续。
+:::
+
+:::en
+A new question type, particles: one blank, hiragana options, covering every particle use of the level — 225 questions (N5 89, N4 50, N3 56, N2 30), under "practice by type" on each level's practice page. Grammar flashcards now show the form on the back.
+:::
+
+## 2026-12-02 · 模拟题第 3 套「考前冲刺」||2026-12-02 · Mock test 3, "Final sprint"
+
+:::zh
+每个级别新增第 3 套模拟题，按正式考试的长度和听力语速出题，适合考前最后一周。第 1、2 套的听力也改成了正式考试的语速。模拟题可以只做一部分（文字词汇、语法、阅读或某一种阅读题），时间按那部分算。
+:::
+
+:::en
+A third mock test for every level, at the real test's length and listening pace, for the last week before the exam. Listening in mock tests 1 and 2 now runs at the real pace too. You can take one part of a mock test on its own (vocabulary, grammar, reading, or one reading type), timed for that part.
+:::
+
+## 2026-11-30 · 单词表朗读、浮窗字幕、播客的生词本和评论||2026-11-30 · Vocabulary lists read aloud, floating captions, podcast word list and comments
+
+:::zh
+[N3](/n3-vocabulary-list/) 和 [N1](/n1-vocabulary-list/) 单词表可以像语法听读一样连播。电脑上的 Chrome / Edge 可以打开「浮窗字幕」：一个始终在最上层的小窗口，显示正在读的句子和翻译；手机锁屏上也会显示当前这一句。[播客](https://podcast.jpnotes.dev/)里点生词可以直接加进本站的生词本，每集下面也能评论。
+:::
+
+:::en
+The [N3](/n3-vocabulary-list/) and [N1](/n1-vocabulary-list/) vocabulary lists can be played straight through, like the grammar audio. In Chrome or Edge on a computer, "Floating captions" opens a small always-on-top window with the line being read and its translation; phones show the current line on the lock screen. Words tapped in the [podcast](https://podcast.jpnotes.dev/) can go straight into your word list here, and each episode has comments.
+:::
+
+## 2026-11-27 · 应试技巧||2026-11-27 · Test tips
+
+:::zh
+新页面 [JLPT 应试技巧](/jlpt-test-tips/)：N5–N1 每个题型怎么做，每条技巧都附上它在历年真题里的成立比例和练习入口；练习题上方也会显示这种题型的一句提示。
+:::
+
+:::en
+New page: [JLPT test tips](/jlpt-test-tips/) — how to handle each question type from N5 to N1, each tip with how often it held on past papers and a link to practise it; practice questions show a one-line tip for their type above them.
+:::
+
+## 2026-11-23 · 笔记、评论和讨论区||2026-11-23 · Notes, comments and the discussion board
+
+:::zh
+课文的每个语法点、每道练习题的解析下面都可以记笔记，默认只有自己看得到。每页底部的「评论 / 反馈」默认只发给站长，勾选「公开」就是公开评论。新的[讨论区](/discuss/)可以发帖提问，回复也能再回复；有人回复你时会出现在[消息](/messages/)里。
+:::
+
+:::en
+Keep notes under every grammar point and every practice explanation; they are private to you. "Comments & feedback" at the end of each page goes only to the site owner unless you tick "Public". The new [discussion board](/discuss/) takes questions and replies, and replies to replies; when someone answers you it shows under [messages](/messages/).
 :::
 
 ## 2026-11-22 · 历年真题语法、JLPT 估分器||2026-11-22 · Grammar from past tests, JLPT score calculator

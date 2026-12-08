@@ -11,7 +11,7 @@ jpnotes.dev 是一份免费、双语（中文 + 英文）的 JLPT N5 → N1 语�
 - **易错点**：中文母语者特别容易踩的坑
 - **间隔复习**：当天 → 1 → 4 → 7 → 14 → 30 天勾选清单
 
-内容免费。课程和练习页末尾有一张标着 PR 的找老师卡片，是 italki 或 Preply 的推广链接：经它购课本站得一笔佣金，你付的价格不变。英文页上的 Preply 卡片是 Preply 的官方横幅图，从它的推广平台 Impact（impactradius-go.com、pxf.io）加载，所以显示时 Impact 会看到你的 IP 并记一次展示。访问量用 Google Analytics 和 Cloudflare Web Analytics（不用 cookie）做匿名统计。改版时会做对比实验：读者随机看到新版或旧版，本站服务器只按实验分组累计匿名的次数（看到实验、看了几页、答了几题和对错、做完几组，附带级别、手机或电脑、国家这类粗略信息），不记录 IP，也没有任何能把这些次数对应到某个人的识别码。
+课文、练习题和「问 AI」免费；唯一收费的是 AI 口语陪练 jpnotes Speaking（见[价格](/pricing/)）。课程和练习页末尾有一张标着 PR 的找老师卡片，是 italki 或 Preply 的推广链接：经它购课本站得一笔佣金，你付的价格不变。英文页上的 Preply 卡片是 Preply 的官方横幅图，从它的推广平台 Impact（impactradius-go.com、pxf.io）加载，所以显示时 Impact 会看到你的 IP 并记一次展示。访问量用 Google Analytics 和 Cloudflare Web Analytics（不用 cookie）做匿名统计。改版时会做对比实验：读者随机看到新版或旧版，本站服务器只按实验分组累计匿名的次数（看到实验、看了几页、答了几题和对错、做完几组，附带级别、手机或电脑、国家这类粗略信息），不记录 IP，也没有任何能把这些次数对应到某个人的识别码。
 :::
 
 :::en
@@ -23,7 +23,7 @@ jpnotes.dev is a free JLPT N5 → N1 grammar reference and question bank, with e
 - **Common pitfalls**: mistakes Chinese native speakers tend to make
 - **Spaced repetition**: review checklist for day 0 → 1 → 4 → 7 → 14 → 30
 
-Free. Lessons and practice pages end with a tutor card marked PR: an italki or Preply referral link, and if you book through it the site earns a commission at no extra cost to you. On English pages the Preply card is Preply's own banner image, loaded from its affiliate platform Impact (impactradius-go.com, pxf.io), so Impact sees your IP and counts a view when it is shown. Visits are counted anonymously with Google Analytics and Cloudflare Web Analytics (no cookies). When the design changes, readers are randomly shown the old or the new version; the site's server then only adds up anonymous counts per group (shown the experiment, pages, questions answered and whether right, sets finished, with coarse details such as level, phone or desktop, country). No IP is kept, and there is no identifier that could tie these counts to a person.
+Lessons, practice questions and Ask AI are free; the one paid feature is AI speaking practice, jpnotes Speaking (see [pricing](/pricing/)). Lessons and practice pages end with a tutor card marked PR: an italki or Preply referral link, and if you book through it the site earns a commission at no extra cost to you. On English pages the Preply card is Preply's own banner image, loaded from its affiliate platform Impact (impactradius-go.com, pxf.io), so Impact sees your IP and counts a view when it is shown. Visits are counted anonymously with Google Analytics and Cloudflare Web Analytics (no cookies). When the design changes, readers are randomly shown the old or the new version; the site's server then only adds up anonymous counts per group (shown the experiment, pages, questions answered and whether right, sets finished, with coarse details such as level, phone or desktop, country). No IP is kept, and there is no identifier that could tie these counts to a person.
 :::
 
 ## 关于作者||About the author
@@ -31,14 +31,14 @@ Free. Lessons and practice pages end with a tutor card marked PR: an italki or P
 :::zh
 - GitHub：[Ralphbupt](https://github.com/Ralphbupt)
 - 邮箱：[hello@jpnotes.dev](mailto:hello@jpnotes.dev)（更多联系方式见[联系我们](/contact/)）
-- 这是**个人项目**，没有团队。网站靠页面上标着 PR 的找老师推广卡片得到一点收入，用来支付服务器、语音合成等费用
+- 这是**个人项目**，没有团队。网站的收入来自 AI 口语陪练的套餐，以及页面上标着 PR 的找老师推广卡片，用来支付服务器、AI 和语音合成等费用
 - 反馈和提问：每个课程和练习页底部都有评论框（默认只有我能看到，也可以勾选公开），也可以在[讨论区](/zh/discuss/)发帖；不方便公开的事发邮件
 :::
 
 :::en
 - GitHub: [Ralphbupt](https://github.com/Ralphbupt)
 - Email: [hello@jpnotes.dev](mailto:hello@jpnotes.dev) (more ways to reach me on the [contact page](/contact/))
-- This is a **personal project** with no team. The site earns a little from the tutor cards marked PR, which helps pay for hosting and text-to-speech
+- This is a **personal project** with no team. The site's income comes from AI speaking practice plans and the tutor cards marked PR, and pays for hosting, AI and text-to-speech
 - Feedback and questions: every lesson and practice page ends with a comment box (only I see it unless you tick public), or post on the [discussion board](/discuss/); email for anything private
 :::
 
@@ -85,7 +85,7 @@ Different parts of the site were made and checked differently:
 
 **[https://github.com/Ralphbupt/japanese-grammar](https://github.com/Ralphbupt/japanese-grammar)**
 
-页面是静态站点，托管在 Cloudflare。服务器端的几个小服务（AI 中转、反馈、登录同步、笔记）也跑在 Cloudflare 上，这部分代码不公开。
+页面是静态站点，托管在 Cloudflare。服务器端的几个服务（AI 中转、反馈、登录同步、笔记、AI 口语陪练和付款）也跑在 Cloudflare 上，这部分代码不公开。
 :::
 
 :::en
@@ -93,7 +93,7 @@ The build scripts, page scripts and all markdown content are on GitHub:
 
 **[https://github.com/Ralphbupt/japanese-grammar](https://github.com/Ralphbupt/japanese-grammar)**
 
-The pages are a static site hosted on Cloudflare. The small server-side services (AI relay, feedback, sign-in sync, notes) run on Cloudflare too; their code is not public.
+The pages are a static site hosted on Cloudflare. The server-side services (AI relay, feedback, sign-in sync, notes, AI speaking practice and payments) run on Cloudflare too; their code is not public.
 :::
 
 <a id="ai-setup"></a>
@@ -124,8 +124,9 @@ The 📎 selector above the input sets what is sent with your question: by defau
 「问 AI」把当前课的内容连同你的问题发给一个大模型。它的设计原则是：**本站不保存你的问题和回答。**
 
 - **回答经过本站中转。** 由一个 Cloudflare Worker（ai.jpnotes.dev）把你的问题和这一课的正文交给 Anthropic 的 Claude，再把回答传回来。如果你所在地区 Claude 不支持，或当天额度用完、出错，会改由 Cloudflare Workers AI 上的模型回答，再不行就由 Groq 或 Cerebras 上的模型回答：都只转发问题和这一课的正文，不附带你的 IP，由这些服务商按各自的隐私政策处理。本站不记录问题、回答，也不开启请求日志；为了每天限次，它只保存 IP 的加盐哈希，按天计数，两天后自动删除；另外只统计每次请求来自哪个按钮（讲解、快捷提问等）和消耗了多少额度，不含内容和 IP。
+- **内容安全检查。** 生成回答之前，你这次的问题会先对照本站维护的屏蔽词表，再交给 Waffo（本站的付款服务商）的内容安全检查 Prompt Sift；回答也会这样再查一遍。Prompt Sift 只回一个结论，不保存文字。没通过的不生成回答。每次请求本站留一条审核记录：时间、哪个功能、检查结论和 Prompt Sift 的编号，不含问题、回答、IP 或账号，用来证明每次生成都检查过（付款服务商要求的）。
 - **对话只在你的浏览器里。** 每一课的对话记录、练习题的讲解记录都存在这台设备的浏览器里（localStorage），不上传，也不随账号同步；点「清空对话」即删除。
-- **浏览器层面的白名单。** 每个页面都带有 Content-Security-Policy 的 `connect-src` 规则，只允许连接本站自己的服务（AI 中转、账号同步、对比实验的匿名计数）、Google Analytics、Cloudflare Web Analytics 和 Google 登录，以及开发用的 localhost。即使页面上某段脚本被篡改，浏览器也会拒绝把数据发往白名单之外的任何地址。
+- **浏览器层面的白名单。** 每个页面都带有 Content-Security-Policy 的 `connect-src` 规则，只允许连接本站自己的服务（AI 中转、账号同步、笔记、对比实验的匿名计数、音频文件服务器）、AI 口语陪练用的 Google Gemini 语音服务、Google Analytics、Cloudflare Web Analytics 和 Google 登录，以及开发用的 localhost。即使页面上某段脚本被篡改，浏览器也会拒绝把数据发往白名单之外的任何地址。
 - **自行验证。** 按 F12 打开开发者工具的 Network 面板，再提一个问题：你只会看到发往 ai.jpnotes.dev 的请求。侧栏的[全部源码](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/ai-assistant.js)只有一个文件，欢迎审阅。
 
 「问 AI」免费，额度由本站承担。
@@ -135,8 +136,9 @@ The 📎 selector above the input sets what is sent with your question: by defau
 "Ask AI" sends the current lesson plus your question to a large language model. Its design rule: **this site does not store your questions or the answers.**
 
 - **Answers go through this site's relay.** A Cloudflare Worker (ai.jpnotes.dev) that passes your question and the lesson text to Anthropic's Claude and streams the answer back. If Claude isn't supported in your region, or the day's allowance is used up, or it fails, a model on Cloudflare Workers AI answers instead, then one on Groq or Cerebras: in every case only the question and the lesson text are sent, not your IP, and those providers handle the request under their own privacy policies. The relay does not log questions or answers and has request logging turned off; to enforce the daily limit it keeps only a salted hash of your IP, counted per day and deleted after two days. Beyond that it only counts which button each request came from (Explain, quick prompts, …) and how much quota it used — no text, no IP.
+- **Content-safety check.** Before an answer is generated, your new question is checked against a blocklist this site maintains and then by the content-safety check Prompt Sift of Waffo (this site's payment provider); the answer is checked the same way. Prompt Sift only returns a verdict and keeps no text. Nothing is generated for a question that fails. For each request the site keeps a moderation record — the time, which feature, the verdicts and Prompt Sift's reference number — with no question, answer, IP or account, to show that every generation was checked (our payment provider requires it).
 - **Conversations stay in your browser.** Each lesson's chat and the log of practice explanations are kept in this device's browser (localStorage); they are not uploaded and an account does not sync them. "Clear chat" deletes them.
-- **A browser-enforced allowlist.** Every page ships a Content-Security-Policy `connect-src` rule that only permits connections to this site's own services (the AI relay, account sync, the experiments' anonymous counts), Google Analytics, Cloudflare Web Analytics and Google sign-in, plus localhost for development. Even if a script on the page were tampered with, the browser would refuse to send data anywhere else.
+- **A browser-enforced allowlist.** Every page ships a Content-Security-Policy `connect-src` rule that only permits connections to this site's own services (the AI relay, account sync, notes, the experiments' anonymous counts, the audio file server), Google's Gemini voice service used by AI speaking practice, Google Analytics, Cloudflare Web Analytics and Google sign-in, plus localhost for development. Even if a script on the page were tampered with, the browser would refuse to send data anywhere else.
 - **Verify it yourself.** Open DevTools (F12) → Network and ask a question: the only requests you will see go to ai.jpnotes.dev. The panel's [entire source](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/ai-assistant.js) is one file; reviews welcome.
 
 "Ask AI" is free; this site covers the cost.
@@ -151,12 +153,12 @@ The 📎 selector above the input sets what is sent with your question: by defau
 
 - **保存什么。** 你的邮箱地址；注册时所在的国家或地区（Cloudflare 根据网络给出的两个字母代码，不是 IP 地址）；用 Google 登录时，Google 给这个账号的一串编号（用来认出下次登录的是同一个人）；登录会话（只保存令牌的哈希，180 天后过期）；以及你的做题进度：每题最近几次作答、错题本、每天做了多少题、模拟考成绩和没考完的那一场、语法卡片的复习状态、练习页的几项偏好（每组题数、听力语速等）。为了能恢复到之前的状态（账号面板里的「恢复到之前的版本」），还会保留这份进度最近几次同步前的版本，以及过去 14 天每天最后一份。
 - **不保存什么。** 姓名、头像（Google 会一并发来，本站直接丢弃）；密码（Google 从不把它交给任何网站）；「问 AI」的对话；IP 地址。这个服务没有开启请求日志。
-- **存在哪里。** 本站自己的 Cloudflare 数据库（D1，亚太区），只有 api.jpnotes.dev 上的一个 Cloudflare Worker 能写入。除此之外只有网站作者自己的统计页会读取，而且只显示数量（账号数、每天注册数、国家、同步次数），不显示邮箱，也不显示进度内容。合并两台设备进度的规则在[这个文件](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js)里。
-- **用来做什么。** 只用来同步进度。不会给你发推广邮件，不会把邮箱或进度交给任何第三方。
+- **存在哪里。** 本站自己的 Cloudflare 数据库（D1，亚太区），只有 api.jpnotes.dev 上的一个 Cloudflare Worker 能写入。除此之外只有网站作者自己的后台会读取：统计只显示数量（账号数、每天注册数、国家、同步次数），不显示进度内容；处理付款问题时（比如退款、付了款分钟没到账），后台会显示相关账号的邮箱和套餐。合并两台设备进度的规则在[这个文件](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js)里。
+- **用来做什么。** 同步进度；用了 AI 口语陪练的，还用来记录套餐和分钟（口语陪练保存什么，见[隐私政策](/privacy/)）。不会给你发推广邮件，不会把邮箱或进度交给任何第三方。
 - **邮箱验证码。** 选择用邮箱登录时，6 位验证码由发信服务 Resend 代发，所以它会经手你的邮箱地址和这封邮件；验证码本身只以哈希形式保存 10 分钟。为了防止被人拿来乱发邮件，还会保存一个按日期加盐的 IP 哈希，用来限制每天的发送次数，隔天清除。
 - **Google 能看到什么。** 登录按钮来自 Google 的脚本，只在登录框出现时才加载；Google 会知道你用这个账号登录过 jpnotes.dev，但看不到你的做题进度。
 - **这个浏览器里。** 登录令牌存在 localStorage；第一次和云端合并之前，会在本机留一份合并前的进度备份。
-- **退出和删除。** 「退出登录」只结束这台设备的会话，本机和云端的进度都保留。账号面板里还可以导出、导入进度，按级别或全部清空（清空会同步到你的所有设备）。「删除账号和云端数据」会立刻删掉上面列出的全部内容，本机浏览器里的进度不受影响；Cloudflare 的数据库备份最多再保留 30 天后自动清除。
+- **退出和删除。** 「退出登录」只结束这台设备的会话，本机和云端的进度都保留。账号面板里还可以导出、导入进度，按级别或全部清空（清空会同步到你的所有设备）。「删除账号和云端数据」会立刻删掉上面列出的全部内容，本机浏览器里的进度不受影响；Cloudflare 的数据库备份最多再保留 30 天后自动清除。付过款的，交易记录按法律要求保留，但不再带你的邮箱。
 :::
 
 :::en
@@ -164,12 +166,12 @@ The account button (top right) lets you sign in with a Google account or a code 
 
 - **What is stored.** Your email address; the country or region you signed up from (the two-letter code Cloudflare gives for the network, not your IP address); with Google sign-in, the id number Google assigns to the account (to recognise the same person next time); your sign-in sessions (only a hash of the token, expiring after 180 days); and your progress: the last few answers per question, the review list, how many questions you did each day, mock test results and an unfinished test, flashcard review state, and a few practice settings (set size, listening speed and the like). Earlier copies are kept as well, so you can go back ("Restore an earlier copy" in the account panel): the copies before your last few syncs, and the last one of each of the past 14 days.
 - **What is not stored.** Your name and picture (Google sends them along; they are discarded); a password (Google never gives one to any site); "Ask AI" conversations; IP addresses. Request logging is turned off for this service.
-- **Where.** In this site's own Cloudflare database (D1, Asia-Pacific), written only by one Cloudflare Worker at api.jpnotes.dev. The only other reader is the site owner's private stats page, which shows counts (accounts, sign-ups per day, countries, number of syncs), never email addresses or the contents of anyone's progress. The rules for merging two devices' progress are in [this file](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js).
-- **What it is used for.** Syncing your progress, nothing else. No marketing email, and neither your address nor your progress is passed to anyone.
+- **Where.** In this site's own Cloudflare database (D1, Asia-Pacific), written only by one Cloudflare Worker at api.jpnotes.dev. The only other reader is the site owner's private admin page: its statistics show counts (accounts, sign-ups per day, countries, number of syncs), never the contents of anyone's progress; when a payment needs handling (a refund, minutes that did not arrive), it shows that account's email address and plan. The rules for merging two devices' progress are in [this file](https://github.com/Ralphbupt/japanese-grammar/blob/main/site/sync.js).
+- **What it is used for.** Syncing your progress and, if you use AI speaking practice, keeping your plan and minutes (what speaking practice stores: see the [privacy policy](/privacy/)). No marketing email, and neither your address nor your progress is passed to anyone.
 - **Email codes.** If you sign in by email, the 6-digit code is sent through the mail service Resend, which therefore handles your address and that one message; the code itself is kept only as a hash, for 10 minutes. To stop the form being used to send mail at random, a hash of your IP salted with the date is kept to cap sends per day, and cleared the next day.
 - **What Google sees.** The sign-in button comes from Google's script, loaded only when the sign-in box is shown. Google learns that you signed in to jpnotes.dev with that account; it does not see your progress.
 - **In this browser.** The sign-in token is kept in localStorage, and just before the first merge with the online copy a backup of your progress as it was is saved locally.
-- **Signing out and deleting.** "Sign out" ends the session on this device only; progress stays both here and online. The account panel also lets you export and import your progress and clear it, one level or all of it (clearing reaches all your devices). "Delete account and synced data" removes everything listed above at once and leaves the progress in this browser alone; Cloudflare's database backups expire on their own within 30 days.
+- **Signing out and deleting.** "Sign out" ends the session on this device only; progress stays both here and online. The account panel also lets you export and import your progress and clear it, one level or all of it (clearing reaches all your devices). "Delete account and synced data" removes everything listed above at once and leaves the progress in this browser alone; Cloudflare's database backups expire on their own within 30 days. If you paid for anything, the transaction records are kept as the law requires, without your email address.
 :::
 
 <a id="notes-privacy"></a>
@@ -233,7 +235,7 @@ The jpnotes browser extension (Chrome) looks up Japanese words on web pages, mar
 :::
 
 :::en
-**[Japanese Daily News](https://podcast.jpnotes.dev/)** is our companion podcast — slow Japanese news with English commentary, designed for learners. The website offers sentence-by-sentence listening and transcripts with furigana, and episodes are also available on Spotify / Apple Podcasts.
+**[Japanese Daily News](https://podcast.jpnotes.dev/)** is our sister podcast — slow Japanese news with English commentary, designed for learners. The website offers sentence-by-sentence listening and transcripts with furigana, and episodes are also available on Spotify / Apple Podcasts.
 :::
 
 ## 反馈与贡献||Feedback and contributions

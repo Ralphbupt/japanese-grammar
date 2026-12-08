@@ -1,15 +1,25 @@
 # 隐私政策||Privacy Policy
 
 :::zh
-最后更新：2026 年 12 月 8 日
+最后更新：2026 年 12 月 9 日
 
-jpnotes.dev 是一个人维护的免费日语学习网站。这一页集中说明本站收集什么、为什么收集、存在哪里、你可以怎么删除。各功能更细的说明在[关于页](/about/)对应的小节里。有任何问题，请写信到 hello@jpnotes.dev。
+jpnotes.dev 是一个人维护的日语学习网站：课文、练习和「问 AI」免费，AI 口语陪练收费（见[价格](/pricing/)）。这一页集中说明本站收集什么、为什么收集、存在哪里、你可以怎么删除。各功能更细的说明在[关于页](/about/)对应的小节里。有任何问题，请写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Last updated: 8 December 2026
+Last updated: 9 December 2026
 
-jpnotes.dev is a free Japanese study site run by one person. This page sets out what the site collects, why, where it is kept and how to delete it. Each feature is described in more detail in the matching section of the [About page](/about/). Questions: hello@jpnotes.dev.
+jpnotes.dev is a Japanese study site run by one person: lessons, practice and Ask AI are free, AI speaking practice is paid (see [pricing](/pricing/)). This page sets out what the site collects, why, where it is kept and how to delete it. Each feature is described in more detail in the matching section of the [About page](/about/). Questions: hello@jpnotes.dev.
+:::
+
+## 谁负责你的数据||Who is responsible for your data
+
+:::zh
+本站由个人运营者 jpnotes 运营，由运营者决定这些数据怎么处理、对它负责。没有另设数据保护官；隐私相关的问题、查看或删除数据的请求，都写信到 hello@jpnotes.dev。
+:::
+
+:::en
+The site is run by jpnotes, an individual operator, who decides how this data is handled and is responsible for it. There is no separate data protection officer; privacy questions and requests to see or delete your data go to hello@jpnotes.dev.
 :::
 
 ## 不登录时||Without an account
@@ -65,13 +75,13 @@ Signing in is optional (a Google account or an email code). Once signed in, the 
 ## 「问 AI」和反馈||Ask AI and feedback
 
 :::zh
-- **问 AI**：你的问题和当前页面的相关内容会经本站的中转服务发给 AI 模型（Anthropic 的 Claude，或 Cloudflare Workers AI）来生成回答。中转服务不记录对话内容；对话记录只存在你的浏览器里。详见[问 AI 的隐私](/about/#ai-privacy)。
+- **问 AI**：你的问题和当前页面的相关内容会经本站的中转服务发给 AI 模型（Anthropic 的 Claude，或 Cloudflare Workers AI）来生成回答。生成前后，问题和回答会对照本站的屏蔽词表，并经过 Waffo 的内容安全检查 Prompt Sift（不保存文字）。中转服务不记录对话内容，只为每次请求留一条不含文字、IP 和账号的审核记录（时间、功能、检查结论、检查编号）；对话记录只存在你的浏览器里。详见[问 AI 的隐私](/about/#ai-privacy)。
 - **反馈**：你通过反馈框发送的文字会保存下来，方便站长阅读和回复。留了邮箱的，回复后会立刻删除邮箱，没回复的最多保留 90 天。为防止滥发，会保存一个按日期加盐的 IP 哈希，用来限制每天的提交次数。
 - **读者问卷**（/zh/survey/）：你的选择和填写的文字会保存下来，只用来决定网站接下来做什么，只看汇总。邮箱是选填的，只在你想内测 AI 口语陪练时才留，用来发邀请，内测开始后删除。同样用按日期加盐的 IP 哈希限制提交次数。
 :::
 
 :::en
-- **Ask AI**: your question and the relevant part of the page go through the site's relay to an AI model (Anthropic's Claude, or Cloudflare Workers AI) to produce the answer. The relay keeps no record of conversations; your chat history is kept only in your browser. See [Ask AI privacy](/about/#ai-privacy).
+- **Ask AI**: your question and the relevant part of the page go through the site's relay to an AI model (Anthropic's Claude, or Cloudflare Workers AI) to produce the answer. Before and after an answer, the question and the answer are checked against the site's blocklist and by Waffo's content-safety check Prompt Sift (which keeps no text). The relay keeps no record of conversations, only a moderation record per request with no text, IP or account (time, feature, verdicts, the check's reference number); your chat history is kept only in your browser. See [Ask AI privacy](/about/#ai-privacy).
 - **Feedback**: what you send through the feedback box is kept so the site owner can read and answer it. An email address you leave is deleted as soon as the reply is sent, and after 90 days at most otherwise. To stop abuse, a hash of your IP salted with the date is kept to cap submissions per day.
 - **Reader survey** (/survey/): your answers are kept to decide what the site builds next, and read only as totals. The email field is optional and only for an invite to the AI speaking beta; addresses are deleted once the beta starts. The same date-salted IP hash caps submissions.
 :::
@@ -79,45 +89,103 @@ Signing in is optional (a Google account or an email code). Once signed in, the 
 ## AI 口语陪练和付款||AI speaking practice and payments
 
 :::zh
-- **口语陪练**（jpnotes Speaking）：对话时，你的声音发给 Google 的 Gemini Live 处理（从浏览器直接发送，或经本站服务器原样转发），用来听懂你说的话并生成语音回答；本站不保存录音。对话结束后，转写出来的文字会发给 Anthropic 的 Claude 生成讲评。为了执行[可接受使用政策](/acceptable-use/)，转写文字可能会经过内容安全检查（检查服务不保存文字）。
+- **口语陪练**（jpnotes Speaking）：对话时，你的声音发给 Google 的 Gemini Live 处理（从浏览器直接发送，或经本站服务器原样转发），用来听懂你说的话并生成语音回答；本站不保存录音。对话结束后，转写出来的文字会发给 Anthropic 的 Claude 生成讲评。为了执行[可接受使用政策](/acceptable-use/)，生成讲评前，转写文字会对照本站的屏蔽词表，你说的部分还会经过 Waffo 的内容安全检查 Prompt Sift（不保存文字）；讲评本身也会再查一遍。你填的资料保存前也会这样检查一次。每次检查留一条不含文字的审核记录（时间、功能、检查结论、检查编号）。
   - **资料、记忆和练习记录**：口语页第一次使用时会有一段说明。你点「好的」之后，你的账号里会保存：你自己填的资料（称呼、学习目的、工作、兴趣等，都可以不填）；AI 从每次讲评里记下的几条（你的情况、常错的地方、当时没说出来的词）；最近 30 次对话的文字记录和讲评。不保存录音。这些内容都能在口语页查看、逐条删除、全部清空，记忆可以关掉，也可以让某一场不记录；删除账号时一起删除。如果你选「不保存，只练习」，这些都不会保存。
   - **这些内容发给谁**：开始对话时，你的资料和 AI 记下的内容，会作为会话设置的一部分发给 Google，让对话更贴近你；生成讲评时，它们和这一场的文字记录一起发给 Anthropic。两家公司如何处理数据，见各自的隐私政策。
   - **生词和语法**：点对话里的词查意思，用的是从本站下载到你浏览器里的词典，不向任何地方发送；加进生词本的词和网站其他地方的生词本一样保存。你选择带进对话的生词、语法点名称，以及上次讲评里的那几句日语（「重说练习」「接着上次练」），会作为会话设置的一部分发给 Google。最近一次讲评另外在你自己的浏览器里留一份。
   - **每场的记录**：本站记录每场的时间、时长、级别、场景、选的对话伙伴，以及你带进这一场的说法、语法点和生词，用来计算可用分钟数和费用、生成讲评；删除账号时一起删除。
-- **付款**：付款由记录商户 Waffo Pancake（Waffo.com Limited，香港）处理，银行卡等支付信息只在它那里，本站拿不到。本站从它那里收到的是付款邮箱、订单号、套餐、金额和订阅状态，用来给你的账号开通分钟；按法律对交易记录的保存要求保留。Waffo 如何处理你的信息见它的隐私政策。- **运行记录和备份**：账号服务不保留访问日志。出故障时只按小时记「哪一类操作失败了几次」和报错文字，不含账号，也不含 IP。套餐或付款出现需要站长处理的情况时（比如退款、付了款分钟没到账），站长会收到一封带你邮箱的通知；通知的副本最多保留 120 天，删除账号时会把里面的邮箱抹掉。套餐、分钟变动和付款事件每天备份一份（不含邮箱），每份保留 35 天，用于出错后恢复。
+- **付款**：付款由记录商户 Waffo Pancake（Waffo.com Limited，香港）处理，银行卡等支付信息只在它那里，本站拿不到。本站从它那里收到的是付款邮箱、订单号、套餐、金额和订阅状态，用来给你的账号开通分钟；按法律对交易记录的保存要求保留。Waffo 如何处理你的信息见它的隐私政策。
+- **运行记录和备份**：账号服务不保留访问日志。出故障时只按小时记「哪一类操作失败了几次」和报错文字，不含账号，也不含 IP。套餐或付款出现需要站长处理的情况时（比如退款、付了款分钟没到账），站长会收到一封带你邮箱的通知；通知的副本最多保留 120 天，删除账号时会把里面的邮箱抹掉。套餐、分钟变动和付款事件每天备份一份（不含邮箱），每份保留 35 天，用于出错后恢复。
 :::
 
 :::en
-- **Speaking practice** (jpnotes Speaking): during a session your voice goes to Google's Gemini Live (straight from your browser, or passed on unchanged by the site's server), which understands what you say and answers by voice; the site keeps no recordings. After the session, the transcript goes to Anthropic's Claude to write your feedback. To enforce the [acceptable use policy](/acceptable-use/), transcripts may pass a content-safety check (which keeps no text).
+- **Speaking practice** (jpnotes Speaking): during a session your voice goes to Google's Gemini Live (straight from your browser, or passed on unchanged by the site's server), which understands what you say and answers by voice; the site keeps no recordings. After the session, the transcript goes to Anthropic's Claude to write your feedback. To enforce the [acceptable use policy](/acceptable-use/), before feedback is written the transcript is checked against the site's blocklist and what you said also goes through Waffo's content-safety check Prompt Sift (which keeps no text); the feedback itself is checked too. Your profile is checked the same way before it is saved. Each check leaves a moderation record without any text (time, feature, verdicts, the check's reference number).
   - **Profile, memory and past talks**: the speaking page shows a notice the first time you use it. After you choose "OK", your account keeps: the profile you fill in yourself (what to call you, why you study, work, interests — every field is optional); a few notes the AI takes from each review (things about you, slips you repeat, words you were missing); and the text and review of your last 30 talks. No audio is kept. You can see all of it on the speaking page, delete any item or everything, turn memory off, or mark a single talk as not to be kept; it is deleted with your account. If you choose "Don't keep anything", none of this is stored.
   - **Who receives it**: when a talk starts, your profile and the AI's notes go to Google as part of the session's setup, so the talk fits you; when the review is written, they go to Anthropic together with that talk's transcript. How each company handles data is in its own privacy policy.
   - **Words and grammar**: tapping a word in a talk looks it up in a dictionary downloaded from this site into your browser; nothing is sent anywhere. Words you add go into your word list like any other. The word-list words and grammar points you choose to bring into a talk, and the few Japanese sentences from your last review (for the "say it again" drill and for picking up where you left off), go to Google as part of the session's setup. Your latest review is also kept in your own browser.
   - **Session records**: the site records each session's time, length, level, scene and partner, and the expressions, grammar points and words you brought into it, to count your minutes and costs and to write the review; they are deleted with your account.
-- **Payments**: payments are handled by the Merchant of Record, Waffo Pancake (Waffo.com Limited, Hong Kong); your card and payment details stay with it and never reach this site. The site receives your payment email, order number, plan, amount and subscription status, to add minutes to your account, and keeps them as long as the law requires for transaction records. How Waffo handles your data is in its privacy policy.- **Operations records and backups**: the account service keeps no request logs. When something fails it only counts, per hour, which kind of operation failed and the error text — no account and no IP address. When a plan or a payment needs the site owner's attention (a refund, a payment whose minutes did not arrive), the owner gets a notice that includes your email address; a copy is kept for up to 120 days, and the address is removed from it when you delete your account. Plans, minute changes and payment events are backed up once a day (without email addresses); each backup is kept for 35 days, so that mistakes can be put right.
+- **Payments**: payments are handled by the Merchant of Record, Waffo Pancake (Waffo.com Limited, Hong Kong); your card and payment details stay with it and never reach this site. The site receives your payment email, order number, plan, amount and subscription status, to add minutes to your account, and keeps them as long as the law requires for transaction records. How Waffo handles your data is in its privacy policy.
+- **Operations records and backups**: the account service keeps no request logs. When something fails it only counts, per hour, which kind of operation failed and the error text — no account and no IP address. When a plan or a payment needs the site owner's attention (a refund, a payment whose minutes did not arrive), the owner gets a notice that includes your email address; a copy is kept for up to 120 days, and the address is removed from it when you delete your account. Plans, minute changes and payment events are backed up once a day (without email addresses); each backup is kept for 35 days, so that mistakes can be put right.
+:::
+
+## Cookie 和浏览器存储||Cookies and browser storage
+
+:::zh
+- **Cookie**：只有 Google Analytics 的 `_ga`（一个随机编号，用于统计访问，最长 2 年，可在设置里关闭统计）。本站自己不设 Cookie，Cloudflare Web Analytics 也不设。英文页上的 Preply 推广横幅由它的推广平台 Impact 加载，Impact 可能设置它自己的 Cookie（见上面「广告」）。
+- **浏览器存储（localStorage）**：只在你自己的浏览器里，用来记住做题进度和生词本（`jp_quiz_v1`）、课文复习标记（`jp_grammar_checks`）、显示设置和主题、语言、侧栏开合、统计开关（`jp_consent`、`jp_ga_off`）、对比实验分组（`jp_ab`）、「问 AI」的对话记录、最近一次口语讲评、口语设备检查的结果，以及登录后的登录凭证（`jp_acct`）。清除浏览器数据即删除；登录后其中的进度、复习标记和显示设置会同步到你的账号。
+:::
+
+:::en
+- **Cookies**: only Google Analytics' `_ga` (a random ID used to count visits, kept up to 2 years; you can switch statistics off in settings). The site sets no cookies of its own, and Cloudflare Web Analytics sets none. On English pages the Preply banner is loaded from its affiliate platform Impact, which may set cookies of its own (see "Advertising" above).
+- **Browser storage (localStorage)**: kept only in your own browser, to remember your practice progress and word list (`jp_quiz_v1`), lesson review ticks (`jp_grammar_checks`), display settings and theme, language, the sidebar state, the statistics choice (`jp_consent`, `jp_ga_off`), your experiment group (`jp_ab`), your Ask AI chats, your latest speaking feedback, the result of the speaking device check, and, once signed in, your sign-in token (`jp_acct`). Clearing your browser data deletes them; once you sign in, progress, review ticks and display settings sync to your account.
+:::
+
+## 存在哪里、保存多久、怎么保护||Where it is kept, for how long, and how it is protected
+
+:::zh
+- **存在哪里**：网站和账号服务运行在 Cloudflare 上，账号数据存在 Cloudflare 的亚太区数据库里。AI 服务商（Anthropic、Google、Cloudflare，必要时 Groq、Cerebras）在美国等地处理请求，付款服务商 Waffo 在香港。使用本站即表示数据会被传到这些地方处理，可能不在你所在的国家或地区。
+:::
+
+:::en
+- **Where**: the site and the account service run on Cloudflare; account data is stored in Cloudflare's Asia-Pacific database. The AI providers (Anthropic, Google, Cloudflare, and when needed Groq and Cerebras) process requests in the United States and elsewhere, and the payment provider Waffo is in Hong Kong. Using the site means data is transferred to these places to be processed, which may be outside your own country or region.
+:::
+
+:::zh
+| 数据 | 保存期限 |
+|---|---|
+| 账号、进度、笔记、口语资料和记忆 | 直到你删除（删除账号时立即删除） |
+| 口语对话的文字记录和讲评 | 最近 30 场，更早的自动删除 |
+| 进度的历史版本 | 最近 3 次 + 过去 14 天每天一份 |
+| 反馈里留的邮箱 | 回复后立即删除，最多 90 天 |
+| 限次用的 IP 哈希（按日期加盐，不存 IP 本身） | 随那条反馈或问卷保存；邮箱验证码的限次记录次日删除 |
+| AI 请求的审核记录（不含文字） | 13 个月 |
+| 付款记录 | 按法律对交易记录的要求 |
+| 付款和套餐的每日备份 | 35 天 |
+:::
+
+:::en
+| Data | Kept for |
+|---|---|
+| Account, progress, notes, speaking profile and memory | Until you delete them (deleted at once when you delete your account) |
+| Speaking transcripts and feedback | The latest 30 sessions; older ones are deleted automatically |
+| Earlier copies of your progress | The last 3 writes + one a day for 14 days |
+| Email left with feedback | Deleted once answered, at most 90 days |
+| IP hashes for rate limits (salted per day, the IP itself is not kept) | Kept with that feedback or survey answer; the sign-in-code counter is deleted the next day |
+| Moderation records of AI requests (no text) | 13 months |
+| Payment records | As long as the law requires for transactions |
+| Daily backups of plans and payments | 35 days |
+:::
+
+:::zh
+- **怎么保护**：全站只走 HTTPS；登录凭证在服务器上只存哈希；数据库和后台只有站长能访问（后台另有 Cloudflare Access 保护）；本站不保存银行卡信息，也不保存口语录音。万一发生数据泄露，会在得知后尽快（最晚 72 小时内）通知受影响的用户。
+:::
+
+:::en
+- **How it is protected**: the whole site is HTTPS only; sign-in tokens are stored on the server only as hashes; only the site owner can reach the databases and the admin pages (which sit behind Cloudflare Access as well); the site keeps no card details and no speaking recordings. If a data breach ever happens, affected users are told as soon as possible and at the latest within 72 hours of the site learning of it.
 :::
 
 ## 你的权利||Your choices
 
 :::zh
 - 随时可以在账号面板导出、清空进度，或删除账号和云端数据（笔记一起删除）。
-- 想要查看、更正或删除你的数据，或者对本站处理数据的方式有疑问，请写信到 hello@jpnotes.dev，一般几天内回复。
+- 你有权查看、更正、删除、导出你的数据，限制或反对某种处理，以及撤回之前给的同意（比如关掉统计、关掉口语记忆）。请写信到 hello@jpnotes.dev，一般几天内、最晚 30 天内答复。对答复不满意，可以向你所在地的数据保护机构投诉。
 - 本站不出售任何个人信息，也不把它们交给第三方用于营销。
-- 本站面向学习日语的一般用户，不针对 13 岁以下儿童。
+- 本站面向学习日语的一般用户，不针对 13 岁以下儿童。付费功能须年满 18 岁，或经监护人同意后购买（见[使用条款](/terms/)）。
 :::
 
 :::en
 - You can export or clear your progress, or delete your account and synced data (notes included), from the account panel at any time.
-- To see, correct or delete your data, or with any question about how it is handled, write to hello@jpnotes.dev; replies usually come within a few days.
+- You have the right to see, correct, delete and export your data, to restrict or object to a kind of processing, and to withdraw a consent you gave (for example by switching statistics or the speaking memory off). Write to hello@jpnotes.dev; replies usually come within a few days and at the latest within 30 days. If you are not satisfied, you can complain to the data protection authority where you live.
 - The site never sells personal information or passes it on for marketing.
-- The site is for general learners of Japanese and is not directed at children under 13.
+- The site is for general learners of Japanese and is not directed at children under 13. Paid features are for people 18 or over, or under 18 with a parent's or guardian's consent (see the [terms of use](/terms/)).
 :::
 
 ## 变更||Changes
 
 :::zh
-这份政策如有变化，会更新本页顶部的日期，重要变化会写进[更新日志](/changelog/)。
+这份政策如有变化，会更新本页顶部的日期，重要变化会写进[更新日志](/changelog/)，并至少提前 14 天在网站上公告。
 :::
 
 :::en
-If this policy changes, the date at the top of this page is updated, and notable changes go into the [changelog](/changelog/).
+If this policy changes, the date at the top of this page is updated, notable changes go into the [changelog](/changelog/), and they are announced on the site at least 14 days ahead.
 :::
