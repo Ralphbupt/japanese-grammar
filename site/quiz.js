@@ -147,6 +147,20 @@
       else loadFail();
     });
   }
+  // First question at once (experiment firstq, launched 2026-12-03; moved here from ab.js on
+  // 12-09): a reader with no answer on this level who opens a practice page without a deep
+  // link starts today's set straight away instead of seeing the home — once a day (jp_ab_fq,
+  // the key ab.js used, so it stays quiet). Painting the home first and switching a moment
+  // later made the comments below jump into view (the page's whole layout shift).
+  function firstQ() {
+    if (location.hash || /[?&]play=/.test(location.search) || S.session || PAST || MOCK || CARDS) return false;
+    var lv = (location.pathname.match(/n([1-5])-/) || [])[1];
+    if (Object.keys(S.answers || {}).some(function (id) { return !lv || id.indexOf('n' + lv + '-') === 0; })) return false;
+    var today = new Date().toISOString().slice(0, 10);
+    try { if (localStorage.getItem('jp_ab_fq') === today) return false; localStorage.setItem('jp_ab_fq', today); } catch (e) { return false; }
+    window.__jpFq = 1;
+    return true;
+  }
   function boot() {
     if (PAST) return pastBoot();
     if (MOCK) return mockList();
@@ -156,7 +170,7 @@
     D.questions.forEach(function (q) { Q[q.id] = q; });
     prune();
     ALL = D.questions.filter(function (q) { return S.reported.indexOf(q.id) < 0; });
-    home();
+    if (firstQ()) startKind('daily'); else home();
     // Deep links from other pages: #type=kanji, #lesson=lesson05, #ref=lesson05.3
     // #start=daily (the home page's try-one card): straight into today's set,
     // unless a set is already under way.

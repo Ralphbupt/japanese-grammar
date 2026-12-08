@@ -8,6 +8,10 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
 /* Room for the app until quiz.js has drawn it, so the text below doesn't
  * jump (practice CLS 0.49); about the height of the cards when drawn. */
 #quiz-app:empty, #quiz-app:has(> .q-loading) { min-height: 100vh; }
+/* While the questions load, what follows the app (comments, footer) stays out: the app's final
+   height is unknown, and those blocks jumping into view were the page's only layout shift. */
+#quiz-app:empty ~ #discuss, #quiz-app:empty ~ #quiz-feedback, #quiz-app:empty ~ .site-footer,
+#quiz-app:has(> .q-loading) ~ #discuss, #quiz-app:has(> .q-loading) ~ #quiz-feedback, #quiz-app:has(> .q-loading) ~ .site-footer { display: none; }
 #quiz-app[data-mode="cards"]:empty, #quiz-app[data-mode="cards"]:has(> .q-loading) { min-height: 20rem; }
 @media (max-width: 768px) { #quiz-app[data-mode="cards"]:empty, #quiz-app[data-mode="cards"]:has(> .q-loading) { min-height: 26rem; } }
 

@@ -71,10 +71,21 @@
       try { span.appendChild(r.extractContents()); r.insertNode(span); } catch (x) {}
     });
   }
-  [].forEach.call(document.querySelectorAll('[data-wsp]'), link);
-  function paint() {
+  function paint(root) {
     var W = ld().words;
-    [].forEach.call(document.querySelectorAll('.q-w'), function (s) { var x = W[wordOf(s.getAttribute('data-k'))]; s.classList.toggle('q-won', !!x && x.t > 0); });
+    [].forEach.call((root || document).querySelectorAll('.q-w'), function (s) { var x = W[wordOf(s.getAttribute('data-k'))]; s.classList.toggle('q-won', !!x && x.t > 0); });
+  }
+  // Marking every sentence at once took ~0.4 s on a slow phone (a grammar audio page has ~130),
+  // so each sentence is marked when it comes near the screen; without IntersectionObserver, in
+  // small idle-time batches.
+  function mark(el) { if (el.hasAttribute('data-wsp')) { link(el); el.removeAttribute('data-wsp'); paint(el); } }
+  var todo = [].slice.call(document.querySelectorAll('[data-wsp]'));
+  if (window.IntersectionObserver) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); mark(e.target); } }); }, { rootMargin: '800px 0px' });
+    todo.forEach(function (el) { io.observe(el); });
+  } else {
+    var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 50); };
+    (function batch() { todo.splice(0, 15).forEach(mark); if (todo.length) idle(batch); })();
   }
   paint();
   addEventListener('storage', paint);

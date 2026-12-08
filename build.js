@@ -133,7 +133,7 @@ const AB_LOADER = AB_SRC ? `<script src="${AB_SRC}" defer></script>` : "";
 // it the "已掌握" buttons to hang a block under, practice pages an empty
 // <div class="jp-nt" data-nt="q:<id>"> in each explanation (site/quiz.js).
 // NOTES_SRC= (empty) builds without it; ?notes=local on a page talks to wrangler dev.
-const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=31";
+const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : "https://notes.jpnotes.dev/notes.js?v=32";
 // Comments (2026-11-26): the end-of-page 反馈 box became 评论 — the page's
 // discussion (notes.js, p:<page id>), whose composer sends privately to the
 // site owner by default (feedback.js, no sign-in) or publicly when ticked.
@@ -188,7 +188,7 @@ const ADSENSE_PUB = "ca-pub-8454405576477743";
 // load code or leak data (an <img> beacon) elsewhere.
 // Preply's official banner (settings-modal.js) loads from Impact: the image, its view pixel and the pixel's redirect.
 const AFF_IMG_HOSTS = " https://a.impactradius-go.com https://imp.pxf.io https://preply.sjv.io";
-const CSP_META = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com${AB_ORIGIN}${NOTES_ORIGIN}; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob:${AFF_IMG_HOSTS}; media-src 'self' blob:${AUDIO_ORIGIN}; font-src 'self' data:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; connect-src 'self' ${ACCOUNT_API}${ACCOUNT_API_STAGING}${ACCOUNT_WS}${AB_ORIGIN}${NOTES_ORIGIN} https://cloudflareinsights.com https://accounts.google.com/gsi/ https://*.google-analytics.com https://*.analytics.google.com ${AI_PROVIDER_HOSTS.join(" ")} wss://generativelanguage.googleapis.com http://localhost:* https://localhost:* http://127.0.0.1:* https://127.0.0.1:* ws://localhost:* ws://127.0.0.1:*">` +
+const CSP_META = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com${AB_ORIGIN}${NOTES_ORIGIN}; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob:${AFF_IMG_HOSTS}; media-src 'self' blob:${AUDIO_ORIGIN}; font-src 'self' data:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; connect-src 'self' ${ACCOUNT_API}${ACCOUNT_API_STAGING}${ACCOUNT_WS}${AB_ORIGIN}${NOTES_ORIGIN} https://cloudflareinsights.com https://accounts.google.com/gsi/ https://*.google-analytics.com https://*.analytics.google.com ${AI_PROVIDER_HOSTS.join(" ")}${AUDIO_ORIGIN} wss://generativelanguage.googleapis.com http://localhost:* https://localhost:* http://127.0.0.1:* https://127.0.0.1:* ws://localhost:* ws://127.0.0.1:*">` +
   // Google AdSense site verification (applied 2026-11-18). Only this tag: no
   // ad script is loaded, so the CSP above stays as it is. dist/ads.txt names
   // the same publisher.
@@ -1063,6 +1063,7 @@ const SPECULATION_RULES = `<script type="speculationrules">
 // old address (en and /zh/, with and without the slash) with a 301.
 const MOVED_PAGES = {
   "jlpt-n2-n1-tips": "jlpt-test-tips",   // 2026-11-27: the tips cover N5–N1 now
+  "tokushoho": "terms",                  // 2026-12-09: the Japanese commercial-disclosure page was taken down
 };
 
 const DAY_TO_LESSON = {
@@ -3143,21 +3144,20 @@ async function main() {
   // strips the other language and points 关于 at /zh/about/ on zh copies).
   const siteFooterHtml = `<footer class="site-footer">
     <nav aria-label="footer">
-      <span class="lang-zh"><a href="${podcastUrl(false, "footer")}" target="_blank">播客</a></span><span class="lang-en"><a href="${podcastUrl(true, "footer")}" target="_blank">Podcast</a></span>
       <a href="${SITE_PATH}about/"><span class="lang-zh">关于</span><span class="lang-en">About</span></a>
       <a href="${SITE_PATH}changelog/"><span class="lang-zh">更新日志</span><span class="lang-en">What's new</span></a>
-      <a href="${SITE_PATH}privacy/"><span class="lang-zh">隐私政策</span><span class="lang-en">Privacy</span></a>
-      <a href="${SITE_PATH}terms/"><span class="lang-zh">使用条款</span><span class="lang-en">Terms</span></a>
-      <a href="${SITE_PATH}pricing/"><span class="lang-zh">价格</span><span class="lang-en">Pricing</span></a>
-      <a href="${SITE_PATH}refund/"><span class="lang-zh">退款</span><span class="lang-en">Refunds</span></a>
-      <a href="${SITE_PATH}tokushoho/"><span class="lang-zh">特定商取引法表记</span><span class="lang-en">Commercial disclosure (Japan)</span></a>
-      <a href="${SITE_PATH}acceptable-use/"><span class="lang-zh">使用规范</span><span class="lang-en">Acceptable use</span></a>
+      <span class="lang-zh"><a href="${podcastUrl(false, "footer")}" target="_blank">播客</a></span><span class="lang-en"><a href="${podcastUrl(true, "footer")}" target="_blank">Podcast</a></span>
       <a href="${SITE_PATH}contact/"><span class="lang-zh">联系我们</span><span class="lang-en">Contact</span></a>
-      <a href="https://github.com/Ralphbupt" target="_blank">GitHub</a>
-      <a href="https://liko.page/" target="_blank" rel="author">liko.page</a>
       <a href="#feedback" class="fb-open"><span class="lang-zh">💬 评论 / 反馈</span><span class="lang-en">💬 Comments &amp; feedback</span></a>
     </nav>
-    <p>© ${new Date().getFullYear()} <a href="https://jpnotes.dev/">jpnotes.dev</a> · <span class="lang-zh">内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans" rel="license">CC BY-NC 4.0</a> 授权，转载请注明出处 jpnotes.dev，禁止商用</span><span class="lang-en">Content licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a> — credit jpnotes.dev, non-commercial use only</span></p>
+    <nav class="sf-legal" aria-label="legal">
+      <a href="${SITE_PATH}pricing/"><span class="lang-zh">价格</span><span class="lang-en">Pricing</span></a>
+      <a href="${SITE_PATH}terms/"><span class="lang-zh">使用条款</span><span class="lang-en">Terms</span></a>
+      <a href="${SITE_PATH}privacy/"><span class="lang-zh">隐私政策</span><span class="lang-en">Privacy</span></a>
+      <a href="${SITE_PATH}refund/"><span class="lang-zh">退款</span><span class="lang-en">Refunds</span></a>
+      <a href="${SITE_PATH}acceptable-use/"><span class="lang-zh">使用规范</span><span class="lang-en">Acceptable use</span></a>
+    </nav>
+    <p>© ${new Date().getFullYear()} <a href="https://jpnotes.dev/">jpnotes.dev</a> · <span class="lang-zh">内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans" rel="license">CC BY-NC 4.0</a> 授权，转载请注明出处 jpnotes.dev，禁止商用</span><span class="lang-en">Content licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a> — credit jpnotes.dev, non-commercial use only</span> · <a href="https://github.com/Ralphbupt" target="_blank">GitHub</a> · <a href="https://liko.page/" target="_blank" rel="author">liko.page</a></p>
   </footer>
   <script src="${SITE_PATH}feedback.js?v=${FEEDBACK_JS_HASH}" defer></script>`;
   // Phones: a top bar (☰ stays the sidebar's own button, at its left end) with
@@ -3724,7 +3724,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "tokushoho", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", "messages", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", "messages", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -4740,6 +4740,8 @@ ${CSS}
 .about-content blockquote { background: var(--card-bg); border-left: 3px solid var(--word-border); padding: .7rem 1.1rem; margin: 1rem 0; color: var(--text-muted); }
 .about-content a { color: var(--link); text-decoration: none; }
 .about-content a:hover { text-decoration: underline; }
+.about-content p a, .about-content li a, .about-content td a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+.about-content p a:hover, .about-content li a:hover, .about-content td a:hover { text-decoration-color: currentColor; }
 .about-content code { background: var(--code-bg); padding: .1rem .3rem; border-radius: var(--radius-sm); font-size: .9em; }
 .about-content strong { color: var(--text-strong); }
 </style>
@@ -4807,11 +4809,6 @@ ${AI_SCRIPT}
         en: { title: "Refund Policy — jpnotes.dev", desc: "14-day money-back guarantee on jpnotes Speaking subscriptions and minute packs, how to cancel, and how to ask for a refund.", keywords: "jpnotes.dev refund policy", name: "Refund Policy", site: "jpnotes.dev", crumb: "Refunds" },
         zh: { title: "退款政策 | jpnotes.dev", desc: "jpnotes Speaking 订阅和分钟包的 14 天无理由退款、取消订阅和申请退款的方法。", keywords: "jpnotes.dev 退款政策", name: "退款政策", site: "jpnotes.dev", crumb: "退款政策" },
         crumbZh: "退款政策", crumbEn: "Refunds",
-      },
-      tokushoho: {
-        en: { title: "Notice under the Act on Specified Commercial Transactions (特定商取引法に基づく表記) — jpnotes.dev", desc: "The seller, prices, payment, cancellation, refund and system requirements for jpnotes Speaking, as Japan's Act on Specified Commercial Transactions requires. The Japanese text is authoritative.", keywords: "jpnotes.dev 特定商取引法に基づく表記, specified commercial transactions act", name: "Notice under the Act on Specified Commercial Transactions", site: "jpnotes.dev", crumb: "Commercial disclosure" },
-        zh: { title: "特定商取引法に基づく表記 | jpnotes.dev", desc: "按日本《特定商取引法》公开的 jpnotes Speaking 销售信息：销售者、价格、付款、解约、退款和使用环境，以日文原文为准。", keywords: "jpnotes.dev 特定商取引法に基づく表記, 特定商取引法", name: "特定商取引法に基づく表記", site: "jpnotes.dev", crumb: "特定商取引法表记" },
-        crumbZh: "特定商取引法表记", crumbEn: "Commercial disclosure",
       },
       "acceptable-use": {
         en: { title: "Acceptable Use Policy — jpnotes.dev", desc: "What the AI features of jpnotes.dev (AI speaking practice, Ask AI) and public notes may not be used for, how they are moderated, and how to report misuse.", keywords: "jpnotes.dev acceptable use policy", name: "Acceptable Use Policy", site: "jpnotes.dev", crumb: "Acceptable use" },
@@ -6294,9 +6291,9 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 
     // /speak/: an invite-only page; its script comes from the notes Worker (private), this is only the shell.
     if (NOTES_SRC) {
-      const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=3";
+      const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=4";
       // The partners' intro clips are audio/speak/intro-<id>.mp3 on the audio host, like every other mp3 (no portraits since 12-09).
-      const spCss = `<style>#speak-app{margin-top:1rem}#speak-app h2{font-size:1.05rem;margin:1.4rem 0 .6rem}
+      const spCss = `<style>#speak-app{margin-top:1rem}#speak-app:has(>.sp-loading)~#quiz-feedback,#speak-app:has(>.sp-loading)~.site-footer{display:none}#speak-app h2{font-size:1.05rem;margin:1.4rem 0 .6rem}
 .sp-levels{display:flex;flex-wrap:wrap;gap:.4rem}.sp-levels button{font:inherit;font-weight:600;padding:.45rem 1.1rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.sp-levels button[aria-checked=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
 .sp-scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.5rem}.sp-scenes button{font:inherit;text-align:left;padding:.7rem .85rem;border-radius:var(--radius);border:1px solid var(--border);background:var(--card-bg);color:var(--text);cursor:pointer}.sp-scenes button b{display:block;color:var(--ui)}.sp-scenes button span{font-size:.82rem;color:var(--text-muted)}.sp-scenes button[aria-pressed=true]{border-color:var(--ui);box-shadow:0 0 0 1px var(--ui);background:var(--ui-soft)}
 .sp-btn{font:inherit;font-size:.92rem;padding:.45rem 1rem;border-radius:8px;border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.sp-btn:disabled{opacity:.5}.sp-primary{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.sp-big{font-size:1.1rem;padding:.7rem 1.8rem}.sp-danger{color:var(--accent)}
@@ -6316,7 +6313,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         const en = lang.code === "en", v = langVariant("speak", lang), m = meta[lang.code];
         writeLangPage("speak", lang, localizePage(renderQuiz(lang, {
           ...m, nav: "", ogImage: "og-image.png", noindex: true,
-          body: `${spCss}<div id="speak-app" data-audio="${AUDIO_BASE}"><p class="sp-hint">${en ? "Loading…" : "加载中…"}</p></div><script src="${SPEAK_SRC}" defer></script>`,
+          body: `${spCss}<div id="speak-app" data-audio="${AUDIO_BASE}"><p class="sp-hint sp-loading">${en ? "Loading…" : "加载中…"}</p></div><script src="${SPEAK_SRC}" defer></script>`,
           about: "",
           schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
@@ -6806,7 +6803,7 @@ ${rssItems.join("\n")}
 
   fs.writeFileSync(path.join(__dirname, "dist/llms.txt"), `# Japanese Grammar Notes / 日语语法笔记
 
-> jpnotes.dev is a free site for learning Japanese grammar for the JLPT, N5 to N1: ${totalLessons} lessons and ${totalPoints}+ grammar points, each with how it attaches, what it means, example sentences with furigana and audio, and how it differs from look-alike patterns — plus practice questions, timed mock tests and grammar flashcards. English pages at ${SITE}; Chinese copies of each page under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
+> jpnotes.dev is a site for learning Japanese grammar for the JLPT, N5 to N1, free apart from one paid feature (AI speaking practice): ${totalLessons} lessons and ${totalPoints}+ grammar points, each with how it attaches, what it means, example sentences with furigana and audio, and how it differs from look-alike patterns — plus practice questions, timed mock tests and grammar flashcards. English pages at ${SITE}; Chinese copies of each page under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
 
 Key facts:
 - Free, no sign-up; progress (review checklists, practice history) stays in the browser.
@@ -7119,7 +7116,7 @@ const DARK_VARS = `
   --word-border: #3a3a55;
   --code-bg: #1f1f2e;
   --ruby-color: #a8a8b8;
-  --accent: #e94560;
+  --accent: #ee5a70;
   --accent-soft: rgba(233,69,96,.14);
   --ui: #a9c7ee; --ui-on: #10131c; --ui-soft: rgba(169,199,238,.14);
   --link: #a9c7ee;
@@ -7201,7 +7198,7 @@ html.ab-pending #sidebar .nav-scroll { visibility: hidden; }
   --sidebar-hover-bg: rgba(0,0,0,.05);
   --sidebar-hover-text: var(--text-strong);
   /* Light themes use a deeper red so red text passes 4.5:1 on every light
-     surface; dark mode switches back to the brighter #e94560. */
+     surface; dark mode switches back to the brighter #ee5a70 (4.5:1 on the dark card colour; #e94560 was 4.2). */
   --accent: #b8283f;
   --accent-soft: rgba(233,69,96,.12);
   /* Red is the teacher's pen: the grammar point being taught, right/wrong
@@ -7820,6 +7817,7 @@ summary:hover { color: var(--link); }
   text-align: center; font-size: .8rem; color: var(--text-muted);
 }
 .site-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.2rem; }
+.site-footer .sf-legal { margin-top: .45rem; font-size: .72rem; gap: .25rem 1rem; opacity: .85; }
 .site-footer a { color: inherit; text-decoration: none; white-space: nowrap; }
 .site-footer a:hover { color: var(--link); }
 .site-footer p { margin: .5rem 0 0; }
@@ -7890,7 +7888,7 @@ html.theme-dark .home-try { --try-ok: #4cc98a; --try-ok-bg: rgba(76,201,138,.14)
 .try-lvs { display: flex; gap: .25rem; }
 .try-lv { min-width: 2.3rem; min-height: 2rem; padding: 0 .4rem; border: 1px solid transparent; border-radius: var(--radius); background: none; color: var(--text-muted); font: inherit; font-size: .82rem; font-weight: 600; cursor: pointer; }
 .try-lv:hover { color: var(--ui); }
-.try-lv[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+.try-lv[aria-pressed="true"] { border-color: var(--ui); color: var(--ui); }
 .try-stem { margin: 0 0 .2rem; font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", "Source Han Serif JP", serif; font-size: 1.3rem; line-height: 2.5rem; color: var(--text-strong); }
 .try-stem rt { font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; font-size: .45em; }
 .try-blank { color: var(--accent); white-space: nowrap; }
