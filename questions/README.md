@@ -60,7 +60,7 @@ A new set every week per level (since 2026-11-08). Checks per set, in order: `no
 
 ## Vocabulary (文字・語彙)
 
-Like the real section there is no furigana, so write stems **in kana** except the tested word and words the level writes in kanji anyway (N5: very common ones only). The tested word is underlined with `<<…>>`.
+Like the real section there is no furigana, so write stems **in kana** except the tested word and words the level writes in kanji anyway — N5: none (the real N5 section is all kana apart from the tested word); N4: words written only with N5 kanji (友だち, 来週, 新聞, 右, 休む), while a word with any N4 kanji stays kana (わたし, まち, しゃしん, みち, しごと), as in the real N4 papers. The kana spelling and `kj` / `okj` must agree. The tested word is underlined with `<<…>>`.
 
 - `kanji`: the underlined word uses kanji from the level's list (N5 ≈ 100 kanji: 日 月 火 水 木 金 土 山 川 田 人 子 女 男 目 口 耳 手 足 上 下 中 外 右 左 前 後 午 今 先 生 学 校 年 時 間 分 半 毎 何 週 曜 一〜十 百 千 万 円 大 小 長 高 安 新 古 多 少 白 父 母 友 名 国 語 本 天 気 雨 電 車 道 駅 社 店 食 飲 見 聞 読 書 話 言 行 来 出 入 休 会 買 立 東 西 南 北 花 魚 …). Distractors are the classic confusions: long vs short vowel (こうこう/こうこ), voicing (てんき/でんき), small っ, ゃゅょ, on vs kun reading, the reading of a look-alike word.
 - `hyouki`: the underlined word is in hiragana (or a katakana loanword written in hiragana); options are look-alike kanji (外/夕/名/多) or wrong katakana (ホテル/ホテハ/ホラル).
