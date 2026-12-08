@@ -6294,15 +6294,8 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 
     // /speak/: an invite-only page; its script comes from the notes Worker (private), this is only the shell.
     if (NOTES_SRC) {
-      const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=2";
-      // The conversation partners' portraits (AI-generated illustrations; images/speak/<id>-<state>.webp,
-      // states idle / listening / speaking / thinking). Their intro clips are audio/speak/intro-<id>.mp3
-      // on the audio host, like every other mp3.
-      const spImg = path.join(__dirname, "images", "speak");
-      if (fs.existsSync(spImg)) {
-        fs.mkdirSync(path.join(__dirname, "dist", "images", "speak"), { recursive: true });
-        for (const f of fs.readdirSync(spImg).filter(x => x.endsWith(".webp"))) fs.copyFileSync(path.join(spImg, f), path.join(__dirname, "dist", "images", "speak", f));
-      }
+      const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=3";
+      // The partners' intro clips are audio/speak/intro-<id>.mp3 on the audio host, like every other mp3 (no portraits since 12-09).
       const spCss = `<style>#speak-app{margin-top:1rem}#speak-app h2{font-size:1.05rem;margin:1.4rem 0 .6rem}
 .sp-levels{display:flex;flex-wrap:wrap;gap:.4rem}.sp-levels button{font:inherit;font-weight:600;padding:.45rem 1.1rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.sp-levels button[aria-checked=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
 .sp-scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.5rem}.sp-scenes button{font:inherit;text-align:left;padding:.7rem .85rem;border-radius:var(--radius);border:1px solid var(--border);background:var(--card-bg);color:var(--text);cursor:pointer}.sp-scenes button b{display:block;color:var(--ui)}.sp-scenes button span{font-size:.82rem;color:var(--text-muted)}.sp-scenes button[aria-pressed=true]{border-color:var(--ui);box-shadow:0 0 0 1px var(--ui);background:var(--ui-soft)}
