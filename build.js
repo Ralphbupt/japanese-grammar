@@ -91,6 +91,13 @@ const SYNC_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "sync.js"), "ut
 const SYNC_JS_HASH = require("crypto").createHash("md5").update(SYNC_JS_SRC).digest("hex").slice(0, 8);
 const GOOGLE_CLIENT_ID = "128997752412-49bo0pmc3ncp8n5esbvcgdsr7ifsg3l3.apps.googleusercontent.com";
 const ACCOUNT_API = "https://api.jpnotes.dev";
+// Staging copy of the account Worker (worker/wrangler.account-staging.toml). Only a local
+// build made with ACCT_STAGING=1 may talk to it (pages then use ?acct=staging); the live
+// pages' CSP never lists it.
+const ACCOUNT_API_STAGING = process.env.ACCT_STAGING === "1" ? " https://api-staging.jpnotes.dev" : "";
+// The speaking page's voice connection when it goes through the account Worker (server-side metering):
+// an https source does not cover wss in every browser, so the WebSocket addresses are listed too.
+const ACCOUNT_WS = (ACCOUNT_API + ACCOUNT_API_STAGING).replace(/https:\/\//g, "wss://").replace(/^(?=\S)/, " ");
 // Sign-in by emailed code (Resend, via the account Worker). Open to everyone since
 // 2026-11-11; delivery to QQ / 163 mailboxes was not tested first, so watch
 // account_code_sent against email sign-ins (account-report.sh).
@@ -181,7 +188,7 @@ const ADSENSE_PUB = "ca-pub-8454405576477743";
 // load code or leak data (an <img> beacon) elsewhere.
 // Preply's official banner (settings-modal.js) loads from Impact: the image, its view pixel and the pixel's redirect.
 const AFF_IMG_HOSTS = " https://a.impactradius-go.com https://imp.pxf.io https://preply.sjv.io";
-const CSP_META = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com${AB_ORIGIN}${NOTES_ORIGIN}; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob:${AFF_IMG_HOSTS}; media-src 'self' blob:${AUDIO_ORIGIN}; font-src 'self' data:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; connect-src 'self' ${ACCOUNT_API}${AB_ORIGIN}${NOTES_ORIGIN} https://cloudflareinsights.com https://accounts.google.com/gsi/ https://*.google-analytics.com https://*.analytics.google.com ${AI_PROVIDER_HOSTS.join(" ")} wss://generativelanguage.googleapis.com http://localhost:* https://localhost:* http://127.0.0.1:* https://127.0.0.1:*">` +
+const CSP_META = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com${AB_ORIGIN}${NOTES_ORIGIN}; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src 'self' data: blob:${AFF_IMG_HOSTS}; media-src 'self' blob:${AUDIO_ORIGIN}; font-src 'self' data:; frame-src https://accounts.google.com/gsi/; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; connect-src 'self' ${ACCOUNT_API}${ACCOUNT_API_STAGING}${ACCOUNT_WS}${AB_ORIGIN}${NOTES_ORIGIN} https://cloudflareinsights.com https://accounts.google.com/gsi/ https://*.google-analytics.com https://*.analytics.google.com ${AI_PROVIDER_HOSTS.join(" ")} wss://generativelanguage.googleapis.com http://localhost:* https://localhost:* http://127.0.0.1:* https://127.0.0.1:* ws://localhost:* ws://127.0.0.1:*">` +
   // Google AdSense site verification (applied 2026-11-18). Only this tag: no
   // ad script is loaded, so the CSP above stays as it is. dist/ads.txt names
   // the same publisher.
@@ -1101,6 +1108,7 @@ const JA_TITLES = {
   "jlpt-n5-past-exam-grammar": "N5 過去問の文法",
   "jlpt-test-tips": "JLPT 直前のコツ（N5–N1）",
   "jlpt-listening-tips": "JLPT 聴解のコツ",
+  "ai-japanese-speaking-prompts": "AI 会話練習のプロンプト",
   "jlpt-past-papers": "JLPT 過去問・公式問題集",
   "jlpt": "JLPT とは（レベル・試験・申込）",
   "japanese-alphabet": "ひらがな・カタカナ・漢字",
@@ -1852,8 +1860,16 @@ function writeLangPage(id, lang, html) {
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
   let out = ldGraph(iconize(html));
   if (id === "jlpt-test-tips") out = out.replace(/<\/body>/i, () => `<script>${fs.readFileSync(path.join(__dirname, "site", "tips-level.js"), "utf-8")}</script>\n</body>`);
+  // ```prompt blocks (text to paste into another app, e.g. the AI speaking prompts guide): wrapped lines and a copy button.
+  if (out.includes('<pre><code class="language-prompt">')) {
+    out = out.replace(/<pre><code class="language-prompt">/g, () => `<pre class="prompt"><button type="button" class="prompt-copy">${lang.code === "en" ? "Copy" : "复制"}</button><code>`)
+      .replace(/<\/body>/i, () => `<script>${PROMPT_COPY_JS}</script>\n</body>`);
+  }
   fs.writeFileSync(path.join(dir, "index.html"), out, "utf-8");
 }
+
+// Copy button of a ```prompt block: the block's text to the clipboard, GA prompt_copy { i, page }.
+const PROMPT_COPY_JS = `document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.prompt-copy');if(!b)return;var pre=b.parentNode,t=pre.querySelector('code').textContent.replace(/\\n$/,''),o=b.textContent;function ok(){b.textContent='\u2713';setTimeout(function(){b.textContent=o},1500)}function old(){try{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}catch(x){}}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,old);else old();if(window.gaEvent)window.gaEvent('prompt_copy',{i:[].indexOf.call(document.querySelectorAll('pre.prompt'),pre)+1,page:location.pathname})});`;
 
 // ─── Furigana via kuroshiro ───
 async function initKuroshiro() {
@@ -3132,6 +3148,10 @@ async function main() {
       <a href="${SITE_PATH}changelog/"><span class="lang-zh">更新日志</span><span class="lang-en">What's new</span></a>
       <a href="${SITE_PATH}privacy/"><span class="lang-zh">隐私政策</span><span class="lang-en">Privacy</span></a>
       <a href="${SITE_PATH}terms/"><span class="lang-zh">使用条款</span><span class="lang-en">Terms</span></a>
+      <a href="${SITE_PATH}pricing/"><span class="lang-zh">价格</span><span class="lang-en">Pricing</span></a>
+      <a href="${SITE_PATH}refund/"><span class="lang-zh">退款</span><span class="lang-en">Refunds</span></a>
+      <a href="${SITE_PATH}tokushoho/"><span class="lang-zh">特定商取引法表记</span><span class="lang-en">Commercial disclosure (Japan)</span></a>
+      <a href="${SITE_PATH}acceptable-use/"><span class="lang-zh">使用规范</span><span class="lang-en">Acceptable use</span></a>
       <a href="${SITE_PATH}contact/"><span class="lang-zh">联系我们</span><span class="lang-en">Contact</span></a>
       <a href="https://github.com/Ralphbupt" target="_blank">GitHub</a>
       <a href="https://liko.page/" target="_blank" rel="author">liko.page</a>
@@ -3662,6 +3682,16 @@ ${AI_SCRIPT}
   // QR codes for the share menu's 微信扫一扫 (loaded only when it's opened).
   fs.copyFileSync(require.resolve("qrcode-generator/qrcode.js"), path.join(__dirname, "dist", "qrcode.js"));
   fs.copyFileSync(path.join(__dirname, "site", "sw.js"), path.join(__dirname, "dist", "sw.js"));
+  // The browser extension's core dictionary + longest-match lookup (2026-12-08), for
+  // tap-a-word on pages: dist/quiz/dict.json as is, dist/jpn-lookup.js = deinflect.js
+  // + lookup.js (window.jpnDeinflect, window.jpnLookup). Loaded on demand only.
+  {
+    const ext = path.join(__dirname, "extension", "src");
+    fs.mkdirSync(path.join(__dirname, "dist", "quiz"), { recursive: true });
+    fs.copyFileSync(path.join(ext, "dict.json"), path.join(__dirname, "dist", "quiz", "dict.json"));
+    fs.writeFileSync(path.join(__dirname, "dist", "jpn-lookup.js"),
+      fs.readFileSync(path.join(ext, "deinflect.js"), "utf-8") + "\n;\n" + fs.readFileSync(path.join(ext, "lookup.js"), "utf-8"), "utf-8");
+  }
   // /bridge/ (2026-11-30): the podcast site (podcast.jpnotes.dev) loads this page in a
   // hidden iframe to save words into the reader's 生词本 and to know whether they are
   // signed in (site/bridge.js says how). Only podcast.jpnotes.dev may frame it (_headers).
@@ -3694,7 +3724,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", "messages", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "tokushoho", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", "messages", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -4767,6 +4797,26 @@ ${AI_SCRIPT}
         en: { title: "Terms of Use — jpnotes.dev", desc: "The terms for using jpnotes.dev: the CC BY-NC content licence, accuracy, accounts and public notes, and the service as is.", keywords: "jpnotes.dev terms of use", name: "Terms of Use", site: "jpnotes.dev", crumb: "Terms" },
         zh: { title: "使用条款 | jpnotes.dev", desc: "使用 jpnotes.dev 的条款：CC BY-NC 内容授权、内容准确性、账号与公开笔记的规则、服务说明。", keywords: "jpnotes.dev 使用条款", name: "使用条款", site: "jpnotes.dev", crumb: "使用条款" },
         crumbZh: "使用条款", crumbEn: "Terms",
+      },
+      pricing: {
+        en: { title: "Pricing — jpnotes.dev (free, plus AI speaking practice plans)", desc: "Everything on jpnotes.dev is free. The one paid feature is jpnotes Speaking, AI Japanese speaking practice: plans, prices, AI models used and payment.", keywords: "jpnotes.dev pricing, AI Japanese speaking practice price", name: "Pricing", site: "jpnotes.dev", crumb: "Pricing" },
+        zh: { title: "价格 | jpnotes.dev（免费 + AI 口语陪练套餐）", desc: "jpnotes.dev 的内容全部免费，唯一收费的是 AI 口语陪练 jpnotes Speaking：套餐、价格、用到的 AI 模型和付款方式。", keywords: "jpnotes.dev 价格, AI 日语口语陪练 价格", name: "价格", site: "jpnotes.dev", crumb: "价格" },
+        crumbZh: "价格", crumbEn: "Pricing",
+      },
+      refund: {
+        en: { title: "Refund Policy — jpnotes.dev", desc: "14-day money-back guarantee on jpnotes Speaking subscriptions and minute packs, how to cancel, and how to ask for a refund.", keywords: "jpnotes.dev refund policy", name: "Refund Policy", site: "jpnotes.dev", crumb: "Refunds" },
+        zh: { title: "退款政策 | jpnotes.dev", desc: "jpnotes Speaking 订阅和分钟包的 14 天无理由退款、取消订阅和申请退款的方法。", keywords: "jpnotes.dev 退款政策", name: "退款政策", site: "jpnotes.dev", crumb: "退款政策" },
+        crumbZh: "退款政策", crumbEn: "Refunds",
+      },
+      tokushoho: {
+        en: { title: "Notice under the Act on Specified Commercial Transactions (特定商取引法に基づく表記) — jpnotes.dev", desc: "The seller, prices, payment, cancellation, refund and system requirements for jpnotes Speaking, as Japan's Act on Specified Commercial Transactions requires. The Japanese text is authoritative.", keywords: "jpnotes.dev 特定商取引法に基づく表記, specified commercial transactions act", name: "Notice under the Act on Specified Commercial Transactions", site: "jpnotes.dev", crumb: "Commercial disclosure" },
+        zh: { title: "特定商取引法に基づく表記 | jpnotes.dev", desc: "按日本《特定商取引法》公开的 jpnotes Speaking 销售信息：销售者、价格、付款、解约、退款和使用环境，以日文原文为准。", keywords: "jpnotes.dev 特定商取引法に基づく表記, 特定商取引法", name: "特定商取引法に基づく表記", site: "jpnotes.dev", crumb: "特定商取引法表记" },
+        crumbZh: "特定商取引法表记", crumbEn: "Commercial disclosure",
+      },
+      "acceptable-use": {
+        en: { title: "Acceptable Use Policy — jpnotes.dev", desc: "What the AI features of jpnotes.dev (AI speaking practice, Ask AI) and public notes may not be used for, how they are moderated, and how to report misuse.", keywords: "jpnotes.dev acceptable use policy", name: "Acceptable Use Policy", site: "jpnotes.dev", crumb: "Acceptable use" },
+        zh: { title: "可接受使用政策 | jpnotes.dev", desc: "jpnotes.dev 的 AI 功能（AI 口语陪练、问 AI）和公开笔记不能用来做什么、怎么审核、如何举报。", keywords: "jpnotes.dev 可接受使用政策", name: "可接受使用政策", site: "jpnotes.dev", crumb: "可接受使用政策" },
+        crumbZh: "可接受使用政策", crumbEn: "Acceptable use",
       },
       contact: {
         en: { title: "Contact jpnotes.dev", desc: "How to reach jpnotes.dev: email hello@jpnotes.dev, the feedback box on every page, or GitHub issues for mistakes in the lessons.", keywords: "contact jpnotes.dev", name: "Contact", site: "jpnotes.dev", crumb: "Contact" },
@@ -6244,18 +6294,26 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 
     // /speak/: an invite-only page; its script comes from the notes Worker (private), this is only the shell.
     if (NOTES_SRC) {
-      const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=1";
+      const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=2";
+      // The conversation partners' portraits (AI-generated illustrations; images/speak/<id>-<state>.webp,
+      // states idle / listening / speaking / thinking). Their intro clips are audio/speak/intro-<id>.mp3
+      // on the audio host, like every other mp3.
+      const spImg = path.join(__dirname, "images", "speak");
+      if (fs.existsSync(spImg)) {
+        fs.mkdirSync(path.join(__dirname, "dist", "images", "speak"), { recursive: true });
+        for (const f of fs.readdirSync(spImg).filter(x => x.endsWith(".webp"))) fs.copyFileSync(path.join(spImg, f), path.join(__dirname, "dist", "images", "speak", f));
+      }
       const spCss = `<style>#speak-app{margin-top:1rem}#speak-app h2{font-size:1.05rem;margin:1.4rem 0 .6rem}
 .sp-levels{display:flex;flex-wrap:wrap;gap:.4rem}.sp-levels button{font:inherit;font-weight:600;padding:.45rem 1.1rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.sp-levels button[aria-checked=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
 .sp-scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.5rem}.sp-scenes button{font:inherit;text-align:left;padding:.7rem .85rem;border-radius:var(--radius);border:1px solid var(--border);background:var(--card-bg);color:var(--text);cursor:pointer}.sp-scenes button b{display:block;color:var(--ui)}.sp-scenes button span{font-size:.82rem;color:var(--text-muted)}.sp-scenes button[aria-pressed=true]{border-color:var(--ui);box-shadow:0 0 0 1px var(--ui);background:var(--ui-soft)}
 .sp-btn{font:inherit;font-size:.92rem;padding:.45rem 1rem;border-radius:8px;border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.sp-btn:disabled{opacity:.5}.sp-primary{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.sp-big{font-size:1.1rem;padding:.7rem 1.8rem}.sp-danger{color:var(--accent)}
 .sp-go{margin:1.4rem 0;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}.sp-go .sp-hint{flex-basis:100%}.sp-hint{font-size:.85rem;color:var(--text-muted);margin:.4rem 0}.sp-msg{padding:.6rem .8rem;border-radius:var(--radius);background:var(--chip-bg)}.sp-card{padding:1rem 1.1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}
-.sp-bar{position:sticky;top:calc(var(--mbar-h,0px) + 8px);z-index:5;display:flex;align-items:center;gap:.6rem;padding:.6rem .8rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.sp-state{flex:1}.sp-time{font-variant-numeric:tabular-nums;color:var(--text-muted);font-size:.9rem}
+.sp-bar{position:sticky;top:calc(var(--mbar-h,0px) + 8px);z-index:5;display:flex;align-items:center;gap:.6rem;padding:.6rem .8rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.sp-state{flex:1;min-width:0}.sp-time{font-variant-numeric:tabular-nums;color:var(--text-muted);font-size:.9rem;white-space:nowrap}@media(max-width:480px){.sp-bar{gap:.45rem;padding:.5rem .65rem}.sp-bar .sp-state{font-size:.9rem;line-height:1.35}.sp-bar .sp-meter{width:28px}.sp-bar .sp-time{font-size:.82rem}.sp-bar .sp-btn{padding:.4rem .8rem}}
 .sp-dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--border)}.sp-dot.sp-on{background:#2e8b57;animation:sp-pulse 1.4s infinite}.sp-dot.sp-think{background:#d6a12f;animation:sp-pulse .7s infinite}.sp-dot.sp-ai{background:var(--ui)}@keyframes sp-pulse{50%{opacity:.35}}
 .sp-meter{flex:none;width:44px;height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden}.sp-meter i{display:block;height:100%;width:0;background:#2e8b57;transition:width .08s}
 .sp-tools{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;margin:.6rem 0 0}.sp-sm{font-size:.82rem;padding:.3rem .7rem}.sp-check{display:inline-flex;gap:.35rem;align-items:center;font-size:.88rem;color:var(--text-muted);margin:.4rem 0}
 .sp-ptt{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center;margin:1rem 0}.sp-ptt .sp-btn{min-width:14rem;box-shadow:0 4px 16px rgba(0,0,0,.18)}.sp-ptt .sp-talking{background:#2e8b57;border-color:#2e8b57}
-.sp-log{margin:1rem 0;display:flex;flex-direction:column;gap:.6rem}.sp-line{display:flex;gap:.6rem;align-items:flex-start}.sp-line span{flex:none;font-size:.75rem;color:var(--text-muted);padding-top:.35rem;width:2rem}.sp-line p{margin:0;padding:.5rem .8rem;border-radius:12px;background:var(--chip-bg);font-size:1.05rem;line-height:1.7}.sp-me{flex-direction:row-reverse}.sp-me p{background:var(--ui-soft)}.sp-me span{text-align:right}
+.sp-log{margin:1rem 0;display:flex;flex-direction:column;gap:.6rem}.sp-line{display:flex;gap:.6rem;align-items:flex-start}.sp-line>span{flex:none;font-size:.75rem;color:var(--text-muted);padding-top:.35rem;width:2rem}.sp-line p{margin:0;padding:.5rem .8rem;border-radius:12px;background:var(--chip-bg);font-size:1.05rem;line-height:1.7}.sp-me{flex-direction:row-reverse}.sp-me>p{background:var(--ui-soft)}.sp-me>span{text-align:right}
 .sp-review h3{font-size:1rem;margin:1rem 0 .4rem}.sp-review ul{padding-left:1.2rem}.sp-review li{margin:.3rem 0}</style>`;
       const meta = {
         en: { title: "AI Japanese Speaking Practice", desc: "Talk with an AI partner in Japanese at your JLPT level, in everyday scenes, then get feedback on what you said.", h1: "AI speaking practice", crumb: "Speaking", lead: "Pick your level and a scene, then talk with an AI partner out loud. It keeps to your level’s words and grammar; afterwards you get feedback on what you said. Beta, for invited accounts." },
@@ -6265,7 +6323,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         const en = lang.code === "en", v = langVariant("speak", lang), m = meta[lang.code];
         writeLangPage("speak", lang, localizePage(renderQuiz(lang, {
           ...m, nav: "", ogImage: "og-image.png", noindex: true,
-          body: `${spCss}<div id="speak-app"><p class="sp-hint">${en ? "Loading…" : "加载中…"}</p></div><script src="${SPEAK_SRC}" defer></script>`,
+          body: `${spCss}<div id="speak-app" data-audio="${AUDIO_BASE}"><p class="sp-hint">${en ? "Loading…" : "加载中…"}</p></div><script src="${SPEAK_SRC}" defer></script>`,
           about: "",
           schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
@@ -7611,6 +7669,10 @@ code {
   font-size: .88em;
 }
 pre code { background: none; padding: 0; }
+pre.prompt { position: relative; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.75; padding-top: 2.3rem; }
+pre.prompt code { font-family: inherit; font-size: inherit; white-space: inherit; }
+.prompt-copy { position: absolute; top: .45rem; right: .5rem; font: inherit; font-size: .8rem; line-height: 1.4; padding: .15rem .7rem; border-radius: 12px; border: 1px solid var(--border, #ccc); background: var(--card-bg, transparent); color: var(--ui); cursor: pointer; }
+.prompt-copy:hover { border-color: var(--ui); }
 
 /* SEO lead paragraph (keyword-rich summary after h1) */
 .seo-lead { font-size: 1rem; color: var(--text-muted); margin: 0 0 1.6rem; line-height: 1.75; max-width: 42em; }

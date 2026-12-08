@@ -1,13 +1,13 @@
 # 使用条款||Terms of Use
 
 :::zh
-最后更新：2026 年 11 月 24 日
+最后更新：2026 年 12 月 8 日
 
 使用 jpnotes.dev 即表示你同意下面的条款。这些条款尽量写得简单直白，有疑问请写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Last updated: 24 November 2026
+Last updated: 8 December 2026
 
 By using jpnotes.dev you agree to the terms below. They are kept short and plain; questions go to hello@jpnotes.dev.
 :::
@@ -58,16 +58,36 @@ By using jpnotes.dev you agree to the terms below. They are kept short and plain
 - Nicknames may not impersonate the site or its owner.
 :::
 
+## 付费功能||Paid features
+
+:::zh
+- 本站由一位住在日本的个人开发者（jpnotes）运营。唯一的付费功能是 jpnotes Speaking（AI 口语陪练），套餐、价格和用到的 AI 模型见[价格](/pricing/)页。
+- 付款由在线经销商 Waffo Pancake（Waffo.com Limited，香港）处理，它是交易的记录商户（Merchant of Record）。购买时你同时接受它的买家条款。
+- 订阅按月自动续费，随时可以取消，取消后可用到当期结束。退款见[退款政策](/refund/)。
+- 购买的是在本站使用 AI 口语陪练的权利，不能转让给他人或多人共用一个账号。
+- 使用 AI 功能须遵守[可接受使用政策](/acceptable-use/)。违反的账号可能被暂停或终止，因此被终止的不予退款。
+- 如果本站停止提供付费功能，会至少提前 30 天通知，并按剩余时间或分钟退还费用。
+:::
+
+:::en
+- The site is run by an individual developer based in Japan (jpnotes). The one paid feature is jpnotes Speaking (AI speaking practice); plans, prices and the AI models it uses are on the [pricing](/pricing/) page.
+- Payments are handled by our online reseller Waffo Pancake (Waffo.com Limited, Hong Kong), the Merchant of Record for these orders. When you buy, you also accept its buyer terms.
+- Subscriptions renew monthly and can be cancelled at any time; you keep access until the end of the paid period. Refunds: see the [refund policy](/refund/).
+- A purchase gives you the right to use AI speaking practice on this site; it can't be passed on, and an account can't be shared.
+- The AI features are subject to the [acceptable use policy](/acceptable-use/). Accounts that break it may be suspended or closed, without a refund.
+- If the site stops offering paid features, you will be told at least 30 days ahead and refunded for the unused time or minutes.
+:::
+
 ## 服务||The service
 
 :::zh
-- 本站免费提供，按「现状」提供，不保证一直可用或没有错误。功能可能会调整、增加或停止。
+- 除付费功能外，本站免费提供；整个服务按「现状」提供，不保证一直可用或没有错误。功能可能会调整、增加或停止。
 - 在法律允许的范围内，本站对因使用本站而造成的任何损失不承担责任。
 - 本条款适用日本法律。条款如有变化，会更新本页顶部的日期。
 :::
 
 :::en
-- The site is free and provided "as is", without any promise that it will always be available or free of errors. Features may change, be added or stop.
+- Apart from the paid features the site is free; the whole service is provided "as is", without any promise that it will always be available or free of errors. Features may change, be added or stop.
 - To the extent the law allows, the site is not liable for any loss arising from its use.
 - These terms are governed by the laws of Japan. If they change, the date at the top of this page is updated.
 :::

@@ -1,13 +1,13 @@
 # 隐私政策||Privacy Policy
 
 :::zh
-最后更新：2026 年 11 月 29 日
+最后更新：2026 年 12 月 8 日
 
 jpnotes.dev 是一个人维护的免费日语学习网站。这一页集中说明本站收集什么、为什么收集、存在哪里、你可以怎么删除。各功能更细的说明在[关于页](/about/)对应的小节里。有任何问题，请写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Last updated: 29 November 2026
+Last updated: 8 December 2026
 
 jpnotes.dev is a free Japanese study site run by one person. This page sets out what the site collects, why, where it is kept and how to delete it. Each feature is described in more detail in the matching section of the [About page](/about/). Questions: hello@jpnotes.dev.
 :::
@@ -74,6 +74,26 @@ Signing in is optional (a Google account or an email code). Once signed in, the 
 - **Ask AI**: your question and the relevant part of the page go through the site's relay to an AI model (Anthropic's Claude, or Cloudflare Workers AI) to produce the answer. The relay keeps no record of conversations; your chat history is kept only in your browser. See [Ask AI privacy](/about/#ai-privacy).
 - **Feedback**: what you send through the feedback box is kept so the site owner can read and answer it. An email address you leave is deleted as soon as the reply is sent, and after 90 days at most otherwise. To stop abuse, a hash of your IP salted with the date is kept to cap submissions per day.
 - **Reader survey** (/survey/): your answers are kept to decide what the site builds next, and read only as totals. The email field is optional and only for an invite to the AI speaking beta; addresses are deleted once the beta starts. The same date-salted IP hash caps submissions.
+:::
+
+## AI 口语陪练和付款||AI speaking practice and payments
+
+:::zh
+- **口语陪练**（jpnotes Speaking）：对话时，你的声音发给 Google 的 Gemini Live 处理（从浏览器直接发送，或经本站服务器原样转发），用来听懂你说的话并生成语音回答；本站不保存录音。对话结束后，转写出来的文字会发给 Anthropic 的 Claude 生成讲评。为了执行[可接受使用政策](/acceptable-use/)，转写文字可能会经过内容安全检查（检查服务不保存文字）。
+  - **资料、记忆和练习记录**：口语页第一次使用时会有一段说明。你点「好的」之后，你的账号里会保存：你自己填的资料（称呼、学习目的、工作、兴趣等，都可以不填）；AI 从每次讲评里记下的几条（你的情况、常错的地方、当时没说出来的词）；最近 30 次对话的文字记录和讲评。不保存录音。这些内容都能在口语页查看、逐条删除、全部清空，记忆可以关掉，也可以让某一场不记录；删除账号时一起删除。如果你选「不保存，只练习」，这些都不会保存。
+  - **这些内容发给谁**：开始对话时，你的资料和 AI 记下的内容，会作为会话设置的一部分发给 Google，让对话更贴近你；生成讲评时，它们和这一场的文字记录一起发给 Anthropic。两家公司如何处理数据，见各自的隐私政策。
+  - **生词和语法**：点对话里的词查意思，用的是从本站下载到你浏览器里的词典，不向任何地方发送；加进生词本的词和网站其他地方的生词本一样保存。你选择带进对话的生词、语法点名称，以及上次讲评里的那几句日语（「重说练习」「接着上次练」），会作为会话设置的一部分发给 Google。最近一次讲评另外在你自己的浏览器里留一份。
+  - **每场的记录**：本站记录每场的时间、时长、级别、场景、选的对话伙伴，以及你带进这一场的说法、语法点和生词，用来计算可用分钟数和费用、生成讲评；删除账号时一起删除。
+- **付款**：付款由记录商户 Waffo Pancake（Waffo.com Limited，香港）处理，银行卡等支付信息只在它那里，本站拿不到。本站从它那里收到的是付款邮箱、订单号、套餐、金额和订阅状态，用来给你的账号开通分钟；按法律对交易记录的保存要求保留。Waffo 如何处理你的信息见它的隐私政策。- **运行记录和备份**：账号服务不保留访问日志。出故障时只按小时记「哪一类操作失败了几次」和报错文字，不含账号，也不含 IP。套餐或付款出现需要站长处理的情况时（比如退款、付了款分钟没到账），站长会收到一封带你邮箱的通知；通知的副本最多保留 120 天，删除账号时会把里面的邮箱抹掉。套餐、分钟变动和付款事件每天备份一份（不含邮箱），每份保留 35 天，用于出错后恢复。
+:::
+
+:::en
+- **Speaking practice** (jpnotes Speaking): during a session your voice goes to Google's Gemini Live (straight from your browser, or passed on unchanged by the site's server), which understands what you say and answers by voice; the site keeps no recordings. After the session, the transcript goes to Anthropic's Claude to write your feedback. To enforce the [acceptable use policy](/acceptable-use/), transcripts may pass a content-safety check (which keeps no text).
+  - **Profile, memory and past talks**: the speaking page shows a notice the first time you use it. After you choose "OK", your account keeps: the profile you fill in yourself (what to call you, why you study, work, interests — every field is optional); a few notes the AI takes from each review (things about you, slips you repeat, words you were missing); and the text and review of your last 30 talks. No audio is kept. You can see all of it on the speaking page, delete any item or everything, turn memory off, or mark a single talk as not to be kept; it is deleted with your account. If you choose "Don't keep anything", none of this is stored.
+  - **Who receives it**: when a talk starts, your profile and the AI's notes go to Google as part of the session's setup, so the talk fits you; when the review is written, they go to Anthropic together with that talk's transcript. How each company handles data is in its own privacy policy.
+  - **Words and grammar**: tapping a word in a talk looks it up in a dictionary downloaded from this site into your browser; nothing is sent anywhere. Words you add go into your word list like any other. The word-list words and grammar points you choose to bring into a talk, and the few Japanese sentences from your last review (for the "say it again" drill and for picking up where you left off), go to Google as part of the session's setup. Your latest review is also kept in your own browser.
+  - **Session records**: the site records each session's time, length, level, scene and partner, and the expressions, grammar points and words you brought into it, to count your minutes and costs and to write the review; they are deleted with your account.
+- **Payments**: payments are handled by the Merchant of Record, Waffo Pancake (Waffo.com Limited, Hong Kong); your card and payment details stay with it and never reach this site. The site receives your payment email, order number, plan, amount and subscription status, to add minutes to your account, and keeps them as long as the law requires for transaction records. How Waffo handles your data is in its privacy policy.- **Operations records and backups**: the account service keeps no request logs. When something fails it only counts, per hour, which kind of operation failed and the error text — no account and no IP address. When a plan or a payment needs the site owner's attention (a refund, a payment whose minutes did not arrive), the owner gets a notice that includes your email address; a copy is kept for up to 120 days, and the address is removed from it when you delete your account. Plans, minute changes and payment events are backed up once a day (without email addresses); each backup is kept for 35 days, so that mistakes can be put right.
 :::
 
 ## 你的权利||Your choices

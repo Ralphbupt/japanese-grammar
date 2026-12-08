@@ -511,6 +511,13 @@ module.exports = {
     descZh: "最常听到的 JLPT 做题技巧，按 N5–N1 每个级别用 2010–2026 年真题核对：道歉的选项要选、听「まず」……哪些真灵、哪些不灵（带「必ず」的选项大多错），排序题★、阅读、听力的做法和不会时猜哪个。",
     level: "JLPT",
   },
+  "ai-japanese-speaking-prompts": {
+    en: "ChatGPT & Gemini Prompts for Japanese Speaking Practice (Copy-Paste, N5–N1)",
+    zh: "用 ChatGPT、Gemini 练日语口语的提示词 — 可直接复制，按 JLPT 级别",
+    desc: "Six copy-paste prompts that turn ChatGPT voice or Gemini Live into a Japanese speaking partner at your JLPT level: everyday talk, role-play scenes, finding missing expressions, grammar practice, one-minute talks, and a recap for your notes.",
+    descZh: "6 段可以直接复制的提示词，把 ChatGPT 语音、Gemini Live 变成按你 JLPT 级别说话的日语口语陪练：日常对话、场景角色扮演、找出缺的表达、把语法说出口、连着说一分钟、整理成笔记，附每天 15 分钟的练法。",
+    level: "JLPT",
+  },
   "jlpt-listening-tips": {
     en: "JLPT Listening Tips — How to Answer Each Question Type (N5–N1)",
     zh: "JLPT 听力技巧 — 各题型怎么听、先看什么、常见陷阱（N5–N1）",

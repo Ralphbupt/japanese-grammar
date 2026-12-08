@@ -221,8 +221,13 @@
   var ls = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }, del: function (k) { try { localStorage.removeItem(k); } catch (e) {} } };
 
   var q = new URLSearchParams(location.search);
-  var LOCAL = q.get('acct') === 'local' && /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-  var API = LOCAL ? 'http://localhost:8788' : 'https://api.jpnotes.dev';
+  var ON_LOCALHOST = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  var LOCAL = q.get('acct') === 'local' && ON_LOCALHOST;
+  // ?acct=staging on a local page (built with ACCT_STAGING=1): the staging copy of the account
+  // Worker, with its own database. Never from the live site: the sign-in kept in this browser
+  // belongs to one of the two.
+  var STAGING = q.get('acct') === 'staging' && ON_LOCALHOST;
+  var API = LOCAL ? 'http://localhost:8788' : STAGING ? 'https://api-staging.jpnotes.dev' : 'https://api.jpnotes.dev';
   var CLIENT_ID = SCRIPT && SCRIPT.getAttribute('data-gclient');
   // Sign-in by emailed code: on when the build says so; ?emaillogin=1 shows it before that, for testing.
   if (q.get('emaillogin') === '1') ls.set('jp_acct_email', '1');          // remembered, so it survives following a link
