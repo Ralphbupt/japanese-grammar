@@ -97,18 +97,18 @@ Scores are scaled for item difficulty, not a plain count of right answers, so th
 ## 什么时候考、怎么报名||Test Dates and Registration
 
 :::zh
-- **考试日期**：每年 7 月和 12 月，一般是当月第一个星期日。海外有些城市一年只考一次（只在 7 月或只在 12 月）。2026 年 12 月的考试是 **12 月 6 日**，考前准备见 [12 月考前指南](/jlpt-december-2026/)。
+- **考试日期**：每年 7 月和 12 月，一般是当月第一个星期日。海外有些城市一年只考一次（只在 7 月或只在 12 月）。下一场预定在 **2027 年 7 月 4 日**，日期、报名和备考计划见 [2027 年 7 月 JLPT](/jlpt-july-2027/)。
 - **在日本考**：在 JEES 的官方报名网站 **MyJLPT** 上网报名，7 月考试一般 3 月到 4 月报名，12 月考试一般 8 月到 9 月报名。
 - **在中国大陆考**：在教育部教育考试院的 JLPT 报名网站报名。
-- **在其他国家和地区考**：通过当地的主办机构报名，各地机构名单在 [jlpt.jp](https://www.jlpt.jp/) 上能查到。热门城市的考场经常很快报满，开放报名后尽早报。
+- **在其他国家和地区考**：通过当地的主办机构报名，各地机构名单在 [jlpt.jp](https://www.jlpt.jp/) 上能查到（这个网站从 2026 年 11 月底起暂时关闭，恢复前请直接看当地主办机构的网站）。热门城市的考场经常很快报满，开放报名后尽早报。
 
 报名时间和费用每个国家都不一样，以当地主办机构的公告为准。
 :::
 :::en
-- **Test dates**: every July and December, usually the first Sunday of the month. Some cities outside Japan hold it only once a year (July only or December only). The December 2026 test is on **6 December**; for the run-up, see the [December exam guide](/jlpt-december-2026/).
+- **Test dates**: every July and December, usually the first Sunday of the month. Some cities outside Japan hold it only once a year (July only or December only). The next test is expected on **4 July 2027**; dates, registration and a study plan are on the [July 2027 JLPT](/jlpt-july-2027/) page.
 - **In Japan**: apply online on JEES's official site **MyJLPT** — usually March–April for the July test and August–September for December.
 - **In mainland China**: apply on the JLPT registration site of the National Education Examinations Authority.
-- **Elsewhere**: apply through your local host institution; the list is on [jlpt.jp](https://www.jlpt.jp/). Popular test centres fill up fast, so register as soon as applications open.
+- **Elsewhere**: apply through your local host institution; the list is on [jlpt.jp](https://www.jlpt.jp/) (temporarily closed since late November 2026 — until it is back, go straight to your local host's site). Popular test centres fill up fast, so register as soon as applications open.
 
 Dates and fees differ by country — your local host institution's notice is what counts.
 :::
@@ -116,13 +116,13 @@ Dates and fees differ by country — your local host institution's notice is wha
 ## 成绩和证书||Results and Certificates
 
 :::zh
-- **查成绩**：12 月考试的成绩一般在第二年 1 月底到 2 月初可以上网查（2025 年 12 月那次是 2026 年 1 月 30 日开放），7 月考试的成绩在 8 月底到 9 月初。
-- **成绩单和证书**：日本国内考生的成绩单 2 月上旬寄出，海外考生由当地主办机构发放，一般在 3 月上旬前后。合格的考生同时拿到合格证书。
+- **查成绩**：12 月考试的成绩在第二年 1 月下旬到 1 月底可以上网查（2025 年 12 月那次是 2026 年 1 月 30 日开放），7 月考试的成绩在 8 月下旬。怎么查、成绩单怎么看，见 [JLPT 成绩查询](/jlpt-results/)。
+- **成绩单和证书**：12 月考试的成绩单，日本国内考生 2 月下旬寄出，海外考生 3 月中旬前由当地主办机构发放。合格的考生同时拿到合格证书。
 - **有效期**：JLPT 成绩和证书**本身没有有效期**。不过有的学校、公司会要求近几年的成绩，用之前先问清楚。
 :::
 :::en
-- **Results online**: for the December test, usually from the end of January to early February (the December 2025 results opened on 30 January 2026); for the July test, late August to early September.
-- **Score report and certificate**: in Japan the score report is mailed in early February; overseas it comes through the local host institution, usually around early March. If you pass, you get a certificate too.
+- **Results online**: for the December test, in late January (the December 2025 results opened on 30 January 2026); for the July test, late August. How to check and how to read the report: [JLPT results](/jlpt-results/).
+- **Score report and certificate**: for the December test, score reports are mailed in late February in Japan; overseas they come through the local host institution by mid-March. If you pass, you get a certificate too.
 - **Validity**: JLPT results and certificates **don't expire**. Some schools and employers do ask for a recent result, so check before you rely on an old one.
 :::
 
@@ -196,13 +196,15 @@ For jobs and university or graduate study in Japan, N2 is often the minimum and 
 ## 相关页面||Related Pages
 
 :::zh
-- [2026 年 12 月 JLPT 考前指南](/jlpt-december-2026/)
+- [JLPT 成绩查询：什么时候出分、怎么查、成绩单怎么看](/jlpt-results/)
+- [2027 年 7 月 JLPT：考试日期、报名时间和备考计划](/jlpt-july-2027/)
 - [JLPT 估分器](/jlpt-score-calculator/)
 - [JLPT 真题与官方样题下载](/jlpt-past-papers/)
 - [专题：易混语法对比](/guides/)
 :::
 :::en
-- [December 2026 JLPT exam guide](/jlpt-december-2026/)
+- [JLPT results: release dates, how to check, and how to read your score report](/jlpt-results/)
+- [July 2027 JLPT: test date, registration and a study plan](/jlpt-july-2027/)
 - [JLPT score calculator](/jlpt-score-calculator/)
 - [JLPT past papers and official sample tests](/jlpt-past-papers/)
 - [Guides: confusable grammar comparisons](/guides/)

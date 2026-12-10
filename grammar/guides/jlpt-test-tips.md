@@ -552,13 +552,13 @@ Tricks only become automatic if you practise them on real items. Practice by typ
 - [JLPT 听力做题技巧（N5–N1，各题型详解）](/jlpt-listening-tips/)
 - [JLPT 阅读做题技巧（时间分配、答案藏在哪里）](/jlpt-reading-tips/)
 - [JLPT 文字词汇与语法做题技巧](/jlpt-vocabulary-grammar-tips/)
-- [12 月 JLPT 考前指南（合格线、最后几周的复习计划）](/jlpt-december-2026/)
+- [2027 年 7 月 JLPT 指南（合格线、最后几周的复习计划）](/jlpt-july-2027/)
 - 高频语法考点：[N5](/jlpt-n5-key-grammar/) · [N4](/jlpt-n4-key-grammar/) · [N3](/jlpt-n3-key-grammar/) · [N2](/jlpt-n2-key-grammar/) · [N1](/jlpt-n1-key-grammar/)
 :::
 :::en
 - [JLPT listening tips (N5–N1, every item type)](/jlpt-listening-tips/)
 - [JLPT reading tips (time per passage, where the answer hides)](/jlpt-reading-tips/)
 - [JLPT vocabulary and grammar tips](/jlpt-vocabulary-grammar-tips/)
-- [December JLPT guide (pass marks, the last weeks' plan)](/jlpt-december-2026/)
+- [July 2027 JLPT guide (pass marks, the last weeks' plan)](/jlpt-july-2027/)
 - Key grammar: [N5](/jlpt-n5-key-grammar/) · [N4](/jlpt-n4-key-grammar/) · [N3](/jlpt-n3-key-grammar/) · [N2](/jlpt-n2-key-grammar/) · [N1](/jlpt-n1-key-grammar/)
 :::

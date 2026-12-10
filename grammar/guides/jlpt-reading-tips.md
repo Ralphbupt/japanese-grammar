@@ -279,12 +279,12 @@ When checking an option, watch these four: **who, positive or negative, how much
 ## 相关页面||Related Pages
 
 :::zh
-- [2026 年 12 月 JLPT 考前指南](/jlpt-december-2026/)
+- [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)
 - [专题：易混语法对比](/guides/)
 - [N5](/N5/)・[N4](/N4/)・[N3](/N3/)・[N2](/N2/)・[N1](/N1/) 级别总览
 :::
 :::en
-- [December 2026 JLPT exam guide](/jlpt-december-2026/)
+- [July 2027 JLPT guide](/jlpt-july-2027/)
 - [Guides: confusable grammar comparisons](/guides/)
 - Level overviews: [N5](/N5/), [N4](/N4/), [N3](/N3/), [N2](/N2/), [N1](/N1/)
 :::

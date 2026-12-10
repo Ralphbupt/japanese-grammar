@@ -1,13 +1,63 @@
-# 2026 年 12 月 JLPT 考前指南||December 2026 JLPT — Exam Guide & Final Review Plan
+# 2026 年 12 月 JLPT：出成绩时间、合格线和估分||December 2026 JLPT: Results Date, Pass Marks and Score Estimate
 
 :::zh
-2026 年第 2 回日本语能力测试（JLPT）在 **2026 年 12 月 6 日（星期日）** 举行。这一页把考前最需要的信息放在一起：各级别的科目和时长、合格线（包括很多人忽略的单科及格线）、最后 6 周的复习安排、做题时间分配，以及考试当天的清单。语法复习部分直接链接到本站对应的课程和对比页。
+2026 年第 2 回日本语能力测试（JLPT）已经在 **2026 年 12 月 6 日（星期日）** 考完。**成绩在 2027 年 1 月下旬到 1 月底可以上网查**，确切日期还没有公布（核对于 2026 年 12 月 11 日）。等成绩的这段时间，可以先用 [JLPT 估分器](/jlpt-score-calculator/) 按答对的题数估一下；怎么查分、成绩单上每一项是什么意思、没过怎么办，见 [JLPT 成绩查询](/jlpt-results/)。下一场考试是 [2027 年 7 月](/jlpt-july-2027/)。
+
+下面先是出成绩的时间和合格线，后面保留了考前写的内容（科目时长、复习计划、时间分配、当天清单），下次备考还用得上。
 :::
 :::en
-The second JLPT session of 2026 is on **Sunday, December 6, 2026**. This page gathers what you need before the exam: sections and timing for each level, pass marks (including the per-section minimums many people overlook), a six-week final review plan, time allocation inside the test, and an exam-day checklist. The grammar review links straight to the matching lessons and comparison pages on this site.
+The second JLPT of 2026 was held on **Sunday, December 6, 2026**. **Results go online in late January 2027**; the exact date hasn't been announced yet (checked on December 11, 2026). While you wait, the [JLPT score calculator](/jlpt-score-calculator/) gives an estimate from the number of questions you got right; how to check, what each item on the score report means and what to do if you failed are on the [JLPT results](/jlpt-results/) page. The next test is in [July 2027](/jlpt-july-2027/).
+
+Result dates and pass marks come first below; the pre-exam sections (timing, review plan, time allocation, exam-day checklist) are kept for the next time you prepare.
 :::
 
-## 最后一周怎么过||The Final Week
+## 什么时候出成绩||When Results Come Out
+
+:::zh
+- **日本国内考生**：**2027 年 1 月下旬**可以在 MyJLPT 的「受験結果・証明書発行」页面查分，具体日期和时间主办方会在 1 月下旬公布（去年同一场是 1 月 30 日）。成绩单（合否結果通知書）**2 月下旬**寄出。
+- **海外考生**：官方考试指南写的是 **1 月底前后**可以在网上查，需要准考证号和 8 位密码；纸质成绩单 **3 月中旬前**经当地主办机构发放。
+- **注意**：海外考生平时查分用的官方网站 jlpt.jp 从 2026 年 11 月底起暂时关闭，查分入口可能有变，详见 [JLPT 成绩查询](/jlpt-results/)。
+
+各地日期以当地主办机构的公告为准。
+:::
+:::en
+- **Took it in Japan**: results appear on MyJLPT (受験結果・証明書発行) in **late January 2027**; the organiser announces the exact date and time in late January (last year it was January 30). Score reports (合否結果通知書) are mailed in **late February**.
+- **Took it overseas**: the official test guide says online results **around the end of January**, with your registration number and 8-digit passcode; paper score reports come through the local host institution **by mid-March**.
+- **Note**: jlpt.jp, the official site overseas candidates normally use, has been temporarily closed since late November 2026, so the place to check may change — see [JLPT results](/jlpt-results/).
+
+Local host institutions announce the exact dates.
+:::
+
+## 合格线：总分和单科都要过||Pass Marks: Total and Every Section
+
+:::zh
+| 级别 | 总分合格线 | 计分科目（各科满分） | 单科最低分 |
+|------|------|------|------|
+| N1 | 100 / 180 | 言语知识 60・阅读 60・听力 60 | 每科 19 |
+| N2 | 90 / 180 | 言语知识 60・阅读 60・听力 60 | 每科 19 |
+| N3 | 95 / 180 | 言语知识 60・阅读 60・听力 60 | 每科 19 |
+| N4 | 90 / 180 | 言语知识・阅读 120・听力 60 | 38 和 19 |
+| N5 | 80 / 180 | 言语知识・阅读 120・听力 60 | 38 和 19 |
+
+两条都要满足：总分过线，**而且**每个计分科目都不低于单科最低分。总分 100 分但听力只有 18 分，照样不合格。所以复习时不能只盯着最擅长的那一科——最弱的一科先拉到 19 分以上，比强项再多拿 10 分更要紧。
+
+分数是"标准化得分"，不是答对题数直接换算，所以没法精确算出"错几道还能过"。比较稳妥的目标是：每科都按 60 分满分的一半左右准备。考完想估分，用 [JLPT 估分器](/jlpt-score-calculator/)。
+:::
+:::en
+| Level | Overall pass mark | Scored sections (max) | Section minimum |
+|------|------|------|------|
+| N1 | 100 / 180 | Language Knowledge 60, Reading 60, Listening 60 | 19 each |
+| N2 | 90 / 180 | Language Knowledge 60, Reading 60, Listening 60 | 19 each |
+| N3 | 95 / 180 | Language Knowledge 60, Reading 60, Listening 60 | 19 each |
+| N4 | 90 / 180 | Language Knowledge & Reading 120, Listening 60 | 38 and 19 |
+| N5 | 80 / 180 | Language Knowledge & Reading 120, Listening 60 | 38 and 19 |
+
+You need both: the overall pass mark **and** at least the minimum in every scored section. A total of 100 with 18 in listening is still a fail. So don't revise only your strongest section — getting the weakest one safely above 19 matters more than another 10 points where you're already strong.
+
+Scores are scaled, not a direct count of correct answers, so nobody can tell you exactly how many questions you can miss. A safer target is roughly half of 60 in every section. For an estimate after the test, use the [JLPT score calculator](/jlpt-score-calculator/).
+:::
+
+## 考前最后一周||The Final Week Before the Test
 
 :::zh
 - **不学新语法**。把语法清单里标过"不会"的条目再过一遍，到对应的课看例句，就够了。
@@ -49,35 +99,6 @@ N1、N2 的文字・词汇・语法・阅读是**同一场**考试，题目顺�
 | N5 | 20 min (vocabulary) + 40 min (grammar & reading) | 30 min |
 
 For N1 and N2, vocabulary, grammar and reading are **one sitting**: the question order is fixed, but how you split the time is up to you — which is exactly where N2 candidates get into trouble (see "Time allocation" below). Listening length varies slightly with the recordings. Check your admission voucher (受験票) for entry times and the venue; overseas test sites follow local times.
-:::
-
-## 合格线：总分和单科都要过||Pass Marks: Total and Every Section
-
-:::zh
-| 级别 | 总分合格线 | 计分科目（各科满分） | 单科最低分 |
-|------|------|------|------|
-| N1 | 100 / 180 | 言语知识 60・阅读 60・听力 60 | 每科 19 |
-| N2 | 90 / 180 | 言语知识 60・阅读 60・听力 60 | 每科 19 |
-| N3 | 95 / 180 | 言语知识 60・阅读 60・听力 60 | 每科 19 |
-| N4 | 90 / 180 | 言语知识・阅读 120・听力 60 | 38 和 19 |
-| N5 | 80 / 180 | 言语知识・阅读 120・听力 60 | 38 和 19 |
-
-两条都要满足：总分过线，**而且**每个计分科目都不低于单科最低分。总分 100 分但听力只有 18 分，照样不合格。所以复习时不能只盯着最擅长的那一科——最弱的一科先拉到 19 分以上，比强项再多拿 10 分更要紧。
-
-分数是"标准化得分"，不是答对题数直接换算，所以没法精确算出"错几道还能过"。比较稳妥的目标是：每科都按 60 分满分的一半左右准备。考完想估分，用 [JLPT 估分器](/jlpt-score-calculator/)。
-:::
-:::en
-| Level | Overall pass mark | Scored sections (max) | Section minimum |
-|------|------|------|------|
-| N1 | 100 / 180 | Language Knowledge 60, Reading 60, Listening 60 | 19 each |
-| N2 | 90 / 180 | Language Knowledge 60, Reading 60, Listening 60 | 19 each |
-| N3 | 95 / 180 | Language Knowledge 60, Reading 60, Listening 60 | 19 each |
-| N4 | 90 / 180 | Language Knowledge & Reading 120, Listening 60 | 38 and 19 |
-| N5 | 80 / 180 | Language Knowledge & Reading 120, Listening 60 | 38 and 19 |
-
-You need both: the overall pass mark **and** at least the minimum in every scored section. A total of 100 with 18 in listening is still a fail. So don't revise only your strongest section — getting the weakest one safely above 19 matters more than another 10 points where you're already strong.
-
-Scores are scaled, not a direct count of correct answers, so nobody can tell you exactly how many questions you can miss. A safer target is roughly half of 60 in every section. For an estimate after the test, use the [JLPT score calculator](/jlpt-score-calculator/).
 :::
 
 ## 最后 6 周复习计划||The Last Six Weeks
@@ -180,24 +201,11 @@ Two rules: if a question gives you nothing after a minute, guess, mark it and mo
 - Neither the question booklet nor the answer sheet may leave the room; taking one out is an automatic fail
 :::
 
-## 什么时候出成绩||When Results Come Out
-
-:::zh
-- **日本国内考生**：成绩单（合否結果通知書）于 **2 月上旬**寄出；在 MyJLPT 报名的考生一般可以在此之前上网查分，具体日期以官方通知为准。
-- **海外考生**：成绩单经当地主办机构发放，官方说明为 **3 月上旬**前后；不少国家/地区（包括中国大陆）也可以提前在当地报名网站查询成绩。
-
-各地日期以当地主办机构的公告为准。
-:::
-:::en
-- **Taking it in Japan**: score reports (合否結果通知書) are mailed in **early February**; candidates who applied through MyJLPT can usually check online before that — watch for the official date.
-- **Taking it overseas**: score reports go out through the local host institution, which the official FAQ puts at around **early March**; many countries and regions (including mainland China) also post results earlier on the local registration site.
-
-Local host institutions announce the exact dates.
-:::
-
 ## 相关页面||Related Pages
 
 :::zh
+- [JLPT 成绩查询：什么时候出分、怎么查、成绩单怎么看](/jlpt-results/)
+- [2027 年 7 月 JLPT：考试日期、报名时间和备考计划](/jlpt-july-2027/)
 - [JLPT 是什么：级别、题型、报名和成绩](/jlpt/)
 - [JLPT 估分器](/jlpt-score-calculator/)：考完按答对题数估分
 - [专题：易混语法对比](/guides/)
@@ -205,6 +213,8 @@ Local host institutions announce the exact dates.
 - [N5](/N5/)・[N4](/N4/)・[N3](/N3/)・[N2](/N2/)・[N1](/N1/) 级别总览
 :::
 :::en
+- [JLPT results: release dates, how to check, and how to read your score report](/jlpt-results/)
+- [July 2027 JLPT: test date, registration and a study plan](/jlpt-july-2027/)
 - [What is the JLPT: levels, format, registration and results](/jlpt/)
 - [JLPT score calculator](/jlpt-score-calculator/): estimate your score after the test
 - [Guides: confusable grammar comparisons](/guides/)

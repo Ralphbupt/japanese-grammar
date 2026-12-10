@@ -582,10 +582,24 @@ module.exports = {
     level: "N5",
   },
   "jlpt-december-2026": {
-    en: "JLPT December 2026 (Dec 6): Test Times, What to Bring & Pass Marks",
-    zh: "2026年12月JLPT（12月6日）考前指南 — 考试时长、带什么、合格线、估分",
-    desc: "JLPT is on Sunday, December 6, 2026. Section times for N5–N1, what to bring, a last-week plan, pass marks, a score calculator for after the test, and when results come out.",
-    descZh: "2026 年 12 月 6 日 JLPT：各级别考试时长、总分与单科合格线、最后 6 周复习计划、N2 时间分配、考试当天清单和出成绩时间。",
+    en: "JLPT December 2026: Results Date, Pass Marks & Score Calculator",
+    zh: "2026年12月JLPT — 出成绩时间、合格线、估分",
+    desc: "The December 6, 2026 JLPT is over: results go online in late January 2027. Result dates for Japan and overseas, pass marks for N5–N1, a score calculator, and the next test.",
+    descZh: "2026 年 12 月 6 日 JLPT 已考完：成绩 2027 年 1 月下旬可以上网查。日本国内和海外的出分时间、各级别合格线、估分器，以及下一场考试。",
+  },
+  "jlpt-results": {
+    en: "JLPT Results December 2026: Release Date, How to Check & Score Report Explained",
+    zh: "JLPT 成绩查询（2026年12月）— 什么时候出分、怎么查、成绩单和 CEFR 怎么看",
+    desc: "When December 2026 JLPT results come out (late January 2027), how to check in Japan and overseas while jlpt.jp is closed, what the score report, A/B/C marks and CEFR level mean, and what to do if you failed.",
+    descZh: "2026 年 12 月 JLPT 成绩 2027 年 1 月下旬出：日本国内和海外怎么查、官网关闭期间怎么办、成绩单上的参考信息 A/B/C 和 CEFR 等级怎么看、证书和成绩证明、没过怎么办。",
+    level: "JLPT",
+  },
+  "jlpt-july-2027": {
+    en: "JLPT July 2027 (July 4): Test Date, Registration Period, Fee & Study Plan",
+    zh: "2027年7月JLPT（7月4日）— 考试时间、报名时间、报名费和备考计划",
+    desc: "The July 2027 JLPT is expected on Sunday, July 4. What is announced so far, last year's registration dates and fee in Japan, who can apply, section times and pass marks for N5–N1, and a study plan from January.",
+    descZh: "2027 年 7 月 JLPT 预定 7 月 4 日（星期日）：目前公布了什么、去年的报名时间和报名费、在日本报名的条件、各级别考试时长与合格线，以及从 1 月开始的备考计划。",
+    level: "JLPT",
   },
   "ni-vs-de": {
     en: "に vs で (ni vs de) — Place, Time & Means Explained | JLPT N5",

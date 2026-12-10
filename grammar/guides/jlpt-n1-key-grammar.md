@@ -371,7 +371,7 @@ Each set has a full comparison table under "Key Comparisons" in the [Lesson 92 N
 4. **看评价方向和人称**。基本只用于正面的：ならでは、をおいて、あっての；多为负面的：極まりない、はおろか、たら最後；批评别人的：ともあろう者が、にかこつけて；只说说话人自己感情的：限りだ、を禁じ得ない；只说第三人称的：なり。
 5. **★排序题先拼"固定伙伴"**。「をおいて」→「ほかに〜ない」；「はおろか」→「〜も／さえ」；「ないまでも」→「せめて」；「Aといい」→「Bといい」；「一＋量词」→「たりとも」→ 否定。这一块拼好，剩下的通常只有一种排法。
 6. **选项里常混着 N2、N3 的近义语法**。次第、ものの、はもとより、ずにはいられない、に基づいて都可能是干扰项，也可能就是正确答案——不要默认"最难的那个就是对的"。
-7. **文章の文法先读完整段**。社论、评论里常见书面判断：てしかるべきだ、を余儀なくされる、にかたくない、でなくてなんだろう。先判断作者是在批评、推测还是感慨，再选句末表达。语法部分别耗太多时间，把时间留给阅读（时间分配见 [12 月 JLPT 考前指南](/jlpt-december-2026/)）。
+7. **文章の文法先读完整段**。社论、评论里常见书面判断：てしかるべきだ、を余儀なくされる、にかたくない、でなくてなんだろう。先判断作者是在批评、推测还是感慨，再选句末表达。语法部分别耗太多时间，把时间留给阅读（时间分配见 [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)）。
 :::
 :::en
 1. **Read the main clause first — it rules out half the options.** No volition, commands or requests after: や否や, なり, はおろか, とあって, をよそに. Must be followed by a negative: たりとも, をおいて, なくして(は). Volition or requests are fine after: 次第, とあれば, はもとより. In the sentence-grammar items, the half after the blank usually settles the answer more than the half before it.
@@ -380,7 +380,7 @@ Each set has a full comparison table under "Key Comparisons" in the [Lesson 92 N
 4. **Check the direction of the judgement and the person.** Essentially positive only: ならでは, をおいて, あっての. Mostly negative: 極まりない, はおろか, たら最後. Criticising others: ともあろう者が, にかこつけて. The speaker's own feelings only: 限りだ, を禁じ得ない. Third person only: なり.
 5. **In ★ ordering questions, join the "fixed partners" first.** 「をおいて」 → 「ほかに〜ない」; 「はおろか」 → 「〜も／さえ」; 「ないまでも」 → 「せめて」; 「Aといい」 → 「Bといい」; 「一 + counter」 → 「たりとも」 → negative. Once that chunk is in place, the rest usually fits only one way.
 6. **The options often include N2 and N3 near-synonyms.** 次第, ものの, はもとより, ずにはいられない, に基づいて may be distractors — or the right answer. Don't assume the hardest-looking option is correct.
-7. **In text grammar, read the whole paragraph first.** Editorials and commentary favour written judgements: てしかるべきだ, を余儀なくされる, にかたくない, でなくてなんだろう. Decide whether the writer is criticising, speculating or marvelling before choosing the sentence ending. Don't sink too much time into grammar; leave it for reading (time allocation is in the [December JLPT exam guide](/jlpt-december-2026/)).
+7. **In text grammar, read the whole paragraph first.** Editorials and commentary favour written judgements: てしかるべきだ, を余儀なくされる, にかたくない, でなくてなんだろう. Decide whether the writer is criticising, speculating or marvelling before choosing the sentence ending. Don't sink too much time into grammar; leave it for reading (time allocation is in the [July 2027 JLPT guide](/jlpt-july-2027/)).
 :::
 
 ## 自测 10 题||10-Question Self-Test

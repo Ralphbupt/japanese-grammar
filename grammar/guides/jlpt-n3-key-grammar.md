@@ -396,7 +396,7 @@ N3 的语法部分有三种题：**文の文法1**（选语法填空）、**文�
 4. **注意书面语和口语**。告示、新闻、商务邮件里多是 際・次第・において・にもかかわらず；朋友聊天里多是 っぽい・に決まっている・くせに。题目的语境会提示你选哪种。
 5. **★ 排序题先组块，再找位置**。先把一定连在一起的选项拼起来（〜た＋とたん、〜に＋対して、名詞の＋せいで），再看整块应该接在空格后面的哪个词前面，最后排剩下的。排好后把整句读一遍，再标出★所在位置的那一项。
 6. **文章の文法看前后句的逻辑**。空格前后是因果、转折还是举例，决定选 そのため・ところが・つまり 中的哪一个；还要看文末的文体（です・ます体还是だ・である体）和前文是否一致。
-7. **用模拟题校准时间**。在 [N3 练习题](/n3-practice/) 按课刷错题，再用 [N3 模拟题](/n3-mock-test/) 严格计时做一遍，看语法部分实际用了几分钟。考试日程和合格线见 [2026 年 12 月 JLPT 考前指南](/jlpt-december-2026/)。
+7. **用模拟题校准时间**。在 [N3 练习题](/n3-practice/) 按课刷错题，再用 [N3 模拟题](/n3-mock-test/) 严格计时做一遍，看语法部分实际用了几分钟。考试日程和合格线见 [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)。
 :::
 :::en
 The N3 grammar part has three question types: **sentence grammar 1** (文の文法1, choose the grammar to fill the blank), **sentence grammar 2** (文の文法2, ★ ordering) and **text grammar** (文章の文法, blanks in a short passage). Grammar and reading share one 70-minute sitting, so try to finish grammar within about 20 minutes and save the rest for reading.
@@ -407,7 +407,7 @@ The N3 grammar part has three question types: **sentence grammar 1** (文の文�
 4. **Watch the register.** Notices, news and business emails favour 際, 次第, において, にもかかわらず; chat between friends favours っぽい, に決まっている, くせに. The setting of the question tells you which to pick.
 5. **★ ordering: build chunks, then place them.** First join the pieces that must go together (〜た + とたん, 〜に + 対して, noun + の + せいで), then see which word after the blank the chunk must sit in front of, then order the rest. Read the whole sentence once more before marking the piece in the ★ slot.
 6. **Text grammar: follow the logic between sentences.** Whether the blank links cause and effect, a contrast or an example decides between そのため, ところが and つまり; also keep the sentence endings in the same style as the passage (です・ます or だ・である).
-7. **Calibrate your timing with practice tests.** Drill your weak lessons in the [N3 practice questions](/n3-practice/), then take the [N3 mock test](/n3-mock-test/) under strict timing and see how many minutes grammar really takes. Exam date and pass marks: the [December 2026 JLPT guide](/jlpt-december-2026/).
+7. **Calibrate your timing with practice tests.** Drill your weak lessons in the [N3 practice questions](/n3-practice/), then take the [N3 mock test](/n3-mock-test/) under strict timing and see how many minutes grammar really takes. Exam date and pass marks: the [July 2027 JLPT guide](/jlpt-july-2027/).
 :::
 
 ## 自测 10 题||10-Question Self-Test
@@ -469,12 +469,12 @@ Choose the best option (a, b or c) for each blank.
 - [N3 练习题](/n3-practice/)・[N3 模拟题](/n3-mock-test/)
 - [N3 历年真题语法](/jlpt-n3-past-exam-grammar/)：2010–2026 年真题实际考过的语法和次数
 - 对比页：[はず vs わけ](/hazu-vs-wake/)・[あいだに vs うちに](/aida-ni-vs-uchi-ni/)・全部见 [专题](/guides/)
-- [2026 年 12 月 JLPT 考前指南](/jlpt-december-2026/)
+- [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)
 :::
 :::en
 - [N3 grammar list](/N3_grammar_list/), [N3 overview](/N3/), [Lesson 58 N3 review](/lesson58/)
 - [N3 practice questions](/n3-practice/), [N3 mock test](/n3-mock-test/)
 - [N3 grammar from past tests](/jlpt-n3-past-exam-grammar/): what the 2010–2026 papers actually asked, and how often
 - Comparisons: [はず vs わけ](/hazu-vs-wake/), [あいだに vs うちに](/aida-ni-vs-uchi-ni/); all of them on the [guides](/guides/) page
-- [December 2026 JLPT exam guide](/jlpt-december-2026/)
+- [July 2027 JLPT guide](/jlpt-july-2027/)
 :::

@@ -330,7 +330,7 @@ For the complete list, see the [N5 grammar checklist](/N5_grammar_list/); to rev
 5. **★排序题：** 先把一定连在一起的两块拼好（名词＋の＋名词、动词＋名词、て形＋から），排出整句，从头读一遍通顺，再只填★那一格的号码。
 6. **文章の文法：** 看前后两句的关系选连接词（そして・それから・でも・だから），并让句尾和全文保持一致——全文是です・ます体，答案就不会突然冒出简体。
 7. **条件句拿不准时选たら。** たら最万能；只有"后面是请求或意志"时，と一定不行。
-8. **时间：** N5 的语法和阅读同在 40 分钟里，语法部分做快一点，大约 15 分钟以内，把时间留给阅读。考试安排和合格线见 [2026 年 12 月 JLPT 考前指南](/jlpt-december-2026/)。
+8. **时间：** N5 的语法和阅读同在 40 分钟里，语法部分做快一点，大约 15 分钟以内，把时间留给阅读。考试安排和合格线见 [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)。
 :::
 :::en
 1. **Look at the form right before the blank first.** Many N5 questions are really testing conjugation: is it the dictionary form or the た-form (前に / 後で), the て-form (てから, てください), or the ます-stem (ながら, たい, そうだ)? Once the form matches, usually only one option is left.
@@ -340,7 +340,7 @@ For the complete list, see the [N5 grammar checklist](/N5_grammar_list/); to rev
 5. **★ ordering questions:** first join the pieces that must go together (noun + の + noun, verb + noun, て-form + から), build the whole sentence, read it through once to check it flows, and only then fill in the number in the ★ slot.
 6. **Text grammar (文章の文法):** choose the connector from how the two sentences relate (そして, それから, でも, だから), and keep the sentence ending consistent with the text — if the passage is in です／ます, the answer won't suddenly switch to plain form.
 7. **When unsure about a conditional, pick たら.** It's the most versatile; the one sure rule is that と can't be followed by a request or intention.
-8. **Timing:** at N5, grammar and reading share one 40-minute section — move quickly through grammar (about 15 minutes at most) and save the time for reading. Dates and pass marks are in the [December 2026 JLPT exam guide](/jlpt-december-2026/).
+8. **Timing:** at N5, grammar and reading share one 40-minute section — move quickly through grammar (about 15 minutes at most) and save the time for reading. Dates and pass marks are in the [July 2027 JLPT guide](/jlpt-july-2027/).
 :::
 
 ## 自测 10 题||10-Question Self-Test

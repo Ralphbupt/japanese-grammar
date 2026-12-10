@@ -3,12 +3,12 @@
 :::zh
 离考试只剩几周，没时间把 N2 的 130 个语法点从头再过一遍？这一页只挑真正常考的：**40 个高频语法点**按功能分组（时间、逆接、原因、程度、判断、对比、话题、条件、评价），每个都有接续、含义和一个短例句，并链接到讲得更细的课；然后是 **10 组最容易混的语法**、几条做语法题的**考试技巧**，最后用 **10 道自测题**检查一下。
 
-想看全部语法点，用 [N2 语法清单](/N2_grammar_list/)（可以打勾）；按课学习从 [N2 总览](/N2/) 开始；学完一组就去 [N2 练习题](/n2-practice/) 做题，考前再做一套 [N2 模拟题](/n2-mock-test/)。考试时间、合格线和最后 6 周的复习安排见 [12 月 JLPT 考前指南](/jlpt-december-2026/)。想知道真题实际考过哪些语法、各考过几次，看 [N2 历年真题语法](/jlpt-n2-past-exam-grammar/)。
+想看全部语法点，用 [N2 语法清单](/N2_grammar_list/)（可以打勾）；按课学习从 [N2 总览](/N2/) 开始；学完一组就去 [N2 练习题](/n2-practice/) 做题，考前再做一套 [N2 模拟题](/n2-mock-test/)。考试时间、合格线和最后 6 周的复习安排见 [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)。想知道真题实际考过哪些语法、各考过几次，看 [N2 历年真题语法](/jlpt-n2-past-exam-grammar/)。
 :::
 :::en
 A few weeks out from the exam, with no time to go back through all 130 N2 grammar points? This page keeps only the ones that keep coming up: **40 high-frequency points** grouped by function (time, concession, cause, degree, judgment, contrast, topic, condition, evaluation), each with its conjugation, meaning and one short example, linked to the lesson that covers it in full. Then come the **10 most confused groups**, some **exam tips** for the grammar questions, and a **10-question self-test** at the end.
 
-For every point, use the [N2 grammar checklist](/N2_grammar_list/) (you can tick items off); to study lesson by lesson, start from the [N2 overview](/N2/); after each group, drill it in the [N2 practice questions](/n2-practice/), and sit the [N2 mock test](/n2-mock-test/) before the exam. Exam times, pass marks and a six-week review plan are in the [December JLPT exam guide](/jlpt-december-2026/). For which patterns real tests actually asked and how often, see [N2 grammar from past tests](/jlpt-n2-past-exam-grammar/).
+For every point, use the [N2 grammar checklist](/N2_grammar_list/) (you can tick items off); to study lesson by lesson, start from the [N2 overview](/N2/); after each group, drill it in the [N2 practice questions](/n2-practice/), and sit the [N2 mock test](/n2-mock-test/) before the exam. Exam times, pass marks and a six-week review plan are in the [July 2027 JLPT guide](/jlpt-july-2027/). For which patterns real tests actually asked and how often, see [N2 grammar from past tests](/jlpt-n2-past-exam-grammar/).
 :::
 
 ## 高频考点 Top 40||Top 40 Grammar Points
@@ -468,7 +468,7 @@ Both follow the masu-stem and look like a positive/negative pair, but they are t
 4. **形近的对立组先认清是哪一个。** に過ぎない／にほかならない、かねる／かねない、に限る／に限って、ものなら／ようものなら、どころか／どころではない——读句子之前先把这几组分清，很多题就是专门考这个。
 5. **★排序题先拼"固定块"。** 把一眼能拼上的搭配先组好（「〜ないわけにはいかない」「〜に越したことはない」「〜をめぐって」「〜という」），再看剩下的词放哪儿。整句排完、读一遍通顺后，再数★在第几个位置，别边排边猜。
 6. **文章の文法看前后文的逻辑。** 空格在句首多半是接续词：同方向追加 → しかも；与预期相反 → それなのに；由此得出结论 → したがって；换一种说法 → すなわち。再留意指示词（この／その）指的是前文哪一句。
-7. **时间控制。** N2 语法部分大约 15–20 分钟，一题想了 1 分钟还没头绪就先选一个、做标记，把时间留给阅读。时间分配见 [12 月 JLPT 考前指南](/jlpt-december-2026/)。
+7. **时间控制。** N2 语法部分大约 15–20 分钟，一题想了 1 分钟还没头绪就先选一个、做标记，把时间留给阅读。时间分配见 [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)。
 8. **错题回到课里。** 做 [N2 练习题](/n2-practice/) 错了，点进对应的课看「辨析」部分，比再刷十道新题更有用。
 :::
 :::en
@@ -478,7 +478,7 @@ Both follow the masu-stem and look like a positive/negative pair, but they are t
 4. **Identify look-alike opposites first.** に過ぎない / にほかならない, かねる / かねない, に限る / に限って, ものなら / ようものなら, どころか / どころではない — sort out which one you're looking at before reading the sentence; many questions exist only to test this.
 5. **★ ordering: build the fixed chunks first.** Put together the pieces that obviously belong together (「〜ないわけにはいかない」, 「〜に越したことはない」, 「〜をめぐって」, 「〜という」), then place the rest. Only once the whole sentence reads smoothly, count which slot the ★ is in — don't guess as you go.
 6. **Text grammar: follow the logic of the passage.** A blank at the start of a sentence is usually a conjunction: adding in the same direction → しかも; contrary to expectation → それなのに; drawing a conclusion → したがって; restating → すなわち. Also check which earlier sentence a この / その points back to.
-7. **Watch the clock.** Budget roughly 15–20 minutes for N2 grammar; if a question still has you stuck after a minute, pick one, mark it and move on, saving time for reading. Time allocation is in the [December JLPT exam guide](/jlpt-december-2026/).
+7. **Watch the clock.** Budget roughly 15–20 minutes for N2 grammar; if a question still has you stuck after a minute, pick one, mark it and move on, saving time for reading. Time allocation is in the [July 2027 JLPT guide](/jlpt-july-2027/).
 8. **Take mistakes back to the lesson.** When you miss a question in the [N2 practice questions](/n2-practice/), open the lesson and read its Comparison section — that does more than ten new questions.
 :::
 

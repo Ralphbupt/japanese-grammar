@@ -57,10 +57,10 @@ There's no fixed number, because questions aren't worth the same. Roughly, N2 ne
 ### 什么时候出成绩？||When do December results come out?
 
 :::zh
-日本国内考生的成绩单 2 月上旬寄出，MyJLPT 一般更早可以在网上查；海外考生由当地主办机构发布，很多地区（包括中国大陆）可以先在报名网站查询。详见 [12 月 JLPT 考前指南](/jlpt-december-2026/)。
+12 月考试的成绩，日本国内考生 1 月下旬可以在 MyJLPT 上查，成绩单 2 月下旬寄出；海外考生 1 月底前后可以在网上查，成绩单 3 月中旬前由当地主办机构发放。怎么查、成绩单怎么看，见 [JLPT 成绩查询](/jlpt-results/)。
 :::
 :::en
-In Japan, score reports are mailed in early February and MyJLPT usually shows results online earlier; overseas, the local host institution publishes them, and many regions (including mainland China) post results on the registration site first. See the [December JLPT guide](/jlpt-december-2026/).
+For the December test: in Japan, results appear on MyJLPT in late January and score reports are mailed in late February; overseas, results go online around the end of January and paper reports come through the local host institution by mid-March. How to check and how to read the report: [JLPT results](/jlpt-results/).
 :::
 
 ### 想在考前知道自己大概几分？||Want a score before the exam?
@@ -76,13 +76,15 @@ Take a [mock test](/mock-test/): the real test's item types and timing, with a s
 
 :::zh
 - [JLPT 是什么：级别、题型、报名和成绩](/jlpt/)
-- [12 月 JLPT 考前指南](/jlpt-december-2026/)：考试时长、合格线、考试当天清单
+- [JLPT 成绩查询](/jlpt-results/)：什么时候出分、怎么查、成绩单怎么看
+- [2027 年 7 月 JLPT](/jlpt-july-2027/)：考试时长、合格线、报名和备考计划
 - [JLPT 模拟题](/mock-test/)・[听力练习](/listening/)
 - 做题技巧：[文字词汇与语法](/jlpt-vocabulary-grammar-tips/)・[阅读](/jlpt-reading-tips/)・[听力](/jlpt-listening-tips/)
 :::
 :::en
 - [What is the JLPT: levels, format, registration and results](/jlpt/)
-- [December JLPT guide](/jlpt-december-2026/): timing, pass marks, exam-day checklist
+- [JLPT results](/jlpt-results/): release dates, how to check, how to read the report
+- [July 2027 JLPT](/jlpt-july-2027/): timing, pass marks, registration and a study plan
 - [JLPT mock tests](/mock-test/) · [listening practice](/listening/)
 - Tips: [vocabulary & grammar](/jlpt-vocabulary-grammar-tips/) · [reading](/jlpt-reading-tips/) · [listening](/jlpt-listening-tips/)
 :::

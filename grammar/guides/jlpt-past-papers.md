@@ -8,6 +8,13 @@
 :::
 
 :::zh
+**2026 年 12 月提示：官方网站 jlpt.jp 目前暂时关闭**（11 月 25 日发现非法访问的痕迹后关闭，恢复时间未定，见日本国际交流基金会的[公告](https://www.jpf.go.jp/j/information/2026/notice_jlpt20261127.html)）。下面的官方 PDF 和录音链接在网站恢复之前打不开，恢复后照常可用。这段时间可以先做本站的模拟题和练习题。
+:::
+:::en
+**Note, December 2026: the official site jlpt.jp is temporarily closed** (shut after traces of unauthorised access were found on November 25, with no reopening date — see the Japan Foundation's [notice](https://www.jpf.go.jp/e/information/2026/notice_jlpt20261127.html)). The official PDF and audio links below won't open until the site is back; they will work again once it is. In the meantime, the mock tests and practice questions on this site are available.
+:::
+
+:::zh
 <div class="go-lv">
 <p><b>想现在就做一套？</b>本站的模拟题按正式考试的题型、题数和时间出题，交卷自动判分，估算各部分分数和能否合格；练习题按题型分，每题都有解析。都免费，不用注册。</p>
 <div class="go-lv-rows"><div class="go-lv-row"><span class="go-lv-n">N5</span><a class="go-main" data-cta="pp-mock" href="/n5-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n5-practice/">练习题</a></div><div class="go-lv-row"><span class="go-lv-n">N4</span><a class="go-main" data-cta="pp-mock" href="/n4-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n4-practice/">练习题</a></div><div class="go-lv-row"><span class="go-lv-n">N3</span><a class="go-main" data-cta="pp-mock" href="/n3-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n3-practice/">练习题</a></div><div class="go-lv-row"><span class="go-lv-n">N2</span><a class="go-main" data-cta="pp-mock" href="/n2-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n2-practice/">练习题</a></div><div class="go-lv-row"><span class="go-lv-n">N1</span><a class="go-main" data-cta="pp-mock" href="/n1-mock-test/">模拟题</a><a data-cta="pp-prac" href="/n1-practice/">练习题</a></div></div>
@@ -123,13 +130,13 @@ The two free sets above come from the official workbooks published by Bonjinsha:
 ## 怎么用真题和样题||How to Use Past Questions
 
 :::zh
-1. **先计时做一遍。** 按正式考试的时间做（各级时长见 [12 月 JLPT 考前指南](/jlpt-december-2026/)），听力一段只放一遍。第一次做的成绩最能说明你现在的水平，之后再做同一套就只是复习了。
+1. **先计时做一遍。** 按正式考试的时间做（各级时长见 [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)），听力一段只放一遍。第一次做的成绩最能说明你现在的水平，之后再做同一套就只是复习了。
 2. **对答案时分三类。** 不会的、会但做错的（看错题、时间不够）、蒙对的。蒙对的和做错的一样要复习。
 3. **错题追到语法点和单词。** 每道错题找出考的是哪个语法、哪个词，回课文或单词表补上，比再做一套新题更有效。
 4. **两套官方题做完，用模拟题补。** 官方免费的只有两套，建议一套留到考前一个月左右计时做，用来估计水平；做完以后用下面的模拟题和练习题继续练同样的题型。
 :::
 :::en
-1. **Do it once, timed.** Use the real test's times (see the [December JLPT exam guide](/jlpt-december-2026/)) and play each listening item only once. Your first attempt is the honest measure; doing the same set again is only review.
+1. **Do it once, timed.** Use the real test's times (see the [July 2027 JLPT guide](/jlpt-july-2027/)) and play each listening item only once. Your first attempt is the honest measure; doing the same set again is only review.
 2. **Sort your mistakes three ways:** didn't know, knew but got wrong (misread, ran out of time), and guessed right. Review the lucky guesses as if they were wrong.
 3. **Trace every miss to a grammar point or word.** Going back to that lesson or word list does more than doing another new set.
 4. **After the two official tests, top up with mock tests.** There are only two free official tests per level — keep one for about a month before the exam, timed, to gauge your level. After that, keep practising the same item types with the mock tests and practice questions below.

@@ -19,7 +19,7 @@ In the JLPT listening section (聴解) every recording is played **only once** �
 | 即時応答 | 听一句话，选最自然的回应 | N5–N1 | 什么都不印 |
 | 統合理解 | 综合几个人的说法或一段说明，做出判断 | N2–N1 | 第 1 题不印；后面的题可能印选项 |
 
-听力时长：N5 30 分钟、N4 35 分钟、N3 40 分钟、N2 50 分钟、N1 55 分钟（实际会因录音略有出入）。听力单独计分，满分 60，**低于 19 分就算总分够也不合格**（详见 [12 月 JLPT 考前指南](/jlpt-december-2026/)）。
+听力时长：N5 30 分钟、N4 35 分钟、N3 40 分钟、N2 50 分钟、N1 55 分钟（实际会因录音略有出入）。听力单独计分，满分 60，**低于 19 分就算总分够也不合格**（详见 [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)）。
 :::
 :::en
 | Item type | What it tests | Levels | What the booklet shows |
@@ -31,7 +31,7 @@ In the JLPT listening section (聴解) every recording is played **only once** �
 | 即時応答 (quick response) | the most natural reply to one line | N5–N1 | nothing |
 | 統合理解 (integrated comprehension) | a judgement combining several speakers or an explanation | N2–N1 | nothing for item 1; later items may print options |
 
-Listening time: N5 30 min, N4 35, N3 40, N2 50, N1 55 (it varies slightly with the recordings). Listening is scored on its own out of 60, and **below 19 is a fail even with a passing total** (see the [December JLPT exam guide](/jlpt-december-2026/)).
+Listening time: N5 30 min, N4 35, N3 40, N2 50, N1 55 (it varies slightly with the recordings). Listening is scored on its own out of 60, and **below 19 is a fail even with a passing total** (see the [July 2027 JLPT guide](/jlpt-july-2027/)).
 :::
 
 ## 通用原则||General Rules
@@ -260,12 +260,12 @@ All levels start from [JLPT listening practice](/listening/). The site's listeni
 ## 相关页面||Related Pages
 
 :::zh
-- [2026 年 12 月 JLPT 考前指南](/jlpt-december-2026/)
+- [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)
 - [专题：易混语法对比](/guides/)
 - [N5](/N5/)・[N4](/N4/)・[N3](/N3/)・[N2](/N2/)・[N1](/N1/) 级别总览
 :::
 :::en
-- [December 2026 JLPT exam guide](/jlpt-december-2026/)
+- [July 2027 JLPT guide](/jlpt-july-2027/)
 - [Guides: confusable grammar comparisons](/guides/)
 - Level overviews: [N5](/N5/), [N4](/N4/), [N3](/N3/), [N2](/N2/), [N1](/N1/)
 :::

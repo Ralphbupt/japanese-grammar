@@ -285,7 +285,7 @@ Method: skim the whole text once so you know what it's about, then go back blank
 | 句子排序 ★ | 1 分钟 |
 | 文章语法 | 整篇 3–5 分钟 |
 
-- **N2・N1**：词汇、语法和阅读同一场，前面每省 1 分钟就是阅读多 1 分钟。N2 的参考分法见 [12 月考前指南](/jlpt-december-2026/)。
+- **N2・N1**：词汇、语法和阅读同一场，前面每省 1 分钟就是阅读多 1 分钟。N2 的参考分法见 [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)。
 - **N5–N3**：词汇单独一场，时间比较宽裕，可以把每题仔细核对一遍；但语法和阅读在同一场，语法同样要快。
 - 一道题超过 1 分钟还没头绪：先猜一个、做标记、往下走，最后有时间再回来。答题卡每做完一个大题就涂。
 :::
@@ -301,7 +301,7 @@ If a vocabulary or grammar question gives you nothing, more thinking rarely help
 | Sentence order ★ | 1 min |
 | Grammar in a text | 3–5 min for the whole text |
 
-- **N2 and N1**: vocabulary, grammar and reading share one sitting, so every minute saved up front is a minute more for reading. A suggested N2 split is in the [December exam guide](/jlpt-december-2026/).
+- **N2 and N1**: vocabulary, grammar and reading share one sitting, so every minute saved up front is a minute more for reading. A suggested N2 split is in the [July 2027 JLPT guide](/jlpt-july-2027/).
 - **N5–N3**: vocabulary has its own sitting, so there's time to double-check each answer; but grammar shares a sitting with reading, so grammar still needs to be quick.
 - No idea after a minute: guess, mark it, move on, and come back if time is left. Fill in the answer sheet after each part.
 :::
@@ -353,12 +353,12 @@ Learn words with their collocations (傘を さす, not just さす); it helps m
 ## 相关页面||Related Pages
 
 :::zh
-- [2026 年 12 月 JLPT 考前指南](/jlpt-december-2026/)
+- [2027 年 7 月 JLPT 指南](/jlpt-july-2027/)
 - [专题：易混语法对比](/guides/)
 - [JLPT 语法 Anki 卡组下载](/anki/)
 :::
 :::en
-- [December 2026 JLPT exam guide](/jlpt-december-2026/)
+- [July 2027 JLPT guide](/jlpt-july-2027/)
 - [Guides: confusable grammar comparisons](/guides/)
 - [JLPT grammar Anki decks](/anki/)
 :::
