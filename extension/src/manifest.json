@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_extName__",
   "short_name": "jpnotes",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "__MSG_extDesc__",
   "default_locale": "en",
   "minimum_chrome_version": "105",
@@ -44,5 +44,13 @@
       "run_at": "document_idle"
     }
   ],
-  "homepage_url": "https://jpnotes.dev/"
+  "homepage_url": "https://jpnotes.dev/",
+  "commands": {
+    "toggle-hover": {
+      "suggested_key": {
+        "default": "Alt+J"
+      },
+      "description": "__MSG_cmdToggle__"
+    }
+  }
 }

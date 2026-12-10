@@ -17,7 +17,13 @@
     know: { zh: '已会', 'zh-TW': '已會', en: 'I know it', vi: 'Đã biết', ko: '아는 단어' },
     knowOn: { zh: '✓ 已会', 'zh-TW': '✓ 已會', en: '✓ Known', vi: '✓ Đã biết', ko: '✓ 아는 단어' },
     knowTip: { zh: '认识的词不再标出（再点一次取消）', 'zh-TW': '認識的詞不再標出（再點一次取消）', en: 'Words you know are no longer marked (press again to undo)', vi: 'Từ đã biết sẽ không được đánh dấu nữa (bấm lần nữa để hoàn tác)', ko: '아는 단어는 더 이상 표시하지 않아요(다시 누르면 취소)' },
+    play: { zh: '朗读', 'zh-TW': '朗讀', en: 'Read aloud', vi: 'Đọc to', ko: '소리 내어 읽기' },
     // popup
+    trig: { zh: '查词方式：', 'zh-TW': '查詞方式：', en: 'Look up:', vi: 'Tra từ:', ko: '뜻 보기:' },
+    trigHover: { zh: '鼠标停在词上', 'zh-TW': '滑鼠停在詞上', en: 'on hover', vi: 'khi rê chuột', ko: '마우스를 올리면' },
+    trigKey: { zh: '按住 {k} 再停上去', 'zh-TW': '按住 {k} 再停上去', en: 'hover while holding {k}', vi: 'giữ {k} rồi rê chuột', ko: '{k}를 누른 채 올리면' },
+    offSite: { zh: '在这个网站上关闭（{h}）', 'zh-TW': '在這個網站上關閉（{h}）', en: 'Off on this site ({h})', vi: 'Tắt trên trang này ({h})', ko: '이 사이트에서 끄기 ({h})' },
+    shortcut: { zh: '快捷键 {s}：开关悬停查词', 'zh-TW': '快速鍵 {s}：開關懸停查詞', en: 'Shortcut {s}: hover dictionary on / off', vi: 'Phím tắt {s}: bật / tắt tra từ', ko: '단축키 {s}: 뜻 보기 켜기/끄기' },
     hover: { zh: '悬停查词', 'zh-TW': '懸停查詞', en: 'Hover dictionary', vi: 'Tra từ khi rê chuột', ko: '마우스 올려 뜻 보기' },
     color: { zh: '标出级别', 'zh-TW': '標出級別', en: 'Mark levels', vi: 'Tô màu cấp độ', ko: '급수 표시' },
     ruby: { zh: '注音', 'zh-TW': '注音', en: 'Furigana', vi: 'Furigana', ko: '후리가나' },

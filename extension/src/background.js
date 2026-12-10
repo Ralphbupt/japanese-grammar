@@ -5,7 +5,9 @@
  * downloaded once, in the background, into IndexedDB, and checked for a new version
  * once a day; lookups never go to the network, so no word or page is ever sent.
  * Content scripts ask for one shard at a time: { op: 'shard', b: '3f' } → the shard
- * object, or null while it isn't downloaded (they fall back to the core). */
+ * object, or null while it isn't downloaded (they fall back to the core).
+ * Also here: the bundled data files for content scripts, the keyboard shortcut and the
+ * "off" badge. */
 var BASE = 'https://audio.jpnotes.dev/ext/dict/';
 var DB = null, MEM = {}, busy = false;
 
@@ -65,8 +67,13 @@ function file(f) {
     .catch(function () { delete FMEM[f]; return null; }));
 }
 
-chrome.runtime.onInstalled.addListener(function () { update(); chrome.alarms.create('dict', { periodInMinutes: 24 * 60 }); });
-chrome.runtime.onStartup.addListener(function () { update(); });
+// The keyboard shortcut (manifest "commands", Alt+J unless the reader changed it) turns the
+// hover dictionary on and off; the toolbar icon says "off" while it is off.
+function badge() { chrome.storage.sync.get({ on: true }, function (o) { try { chrome.action.setBadgeText({ text: o.on ? '' : 'off' }); chrome.action.setBadgeBackgroundColor({ color: '#6b7280' }); } catch (e) {} }); }
+chrome.commands.onCommand.addListener(function (c) { if (c === 'toggle-hover') chrome.storage.sync.get({ on: true }, function (o) { chrome.storage.sync.set({ on: !o.on }); }); });
+chrome.storage.onChanged.addListener(function (ch, area) { if (area === 'sync' && ch.on) badge(); });
+chrome.runtime.onInstalled.addListener(function () { update(); badge(); chrome.alarms.create('dict', { periodInMinutes: 24 * 60 }); });
+chrome.runtime.onStartup.addListener(function () { update(); badge(); });
 chrome.alarms.onAlarm.addListener(function (a) { if (a.name === 'dict') update(); });
 chrome.runtime.onMessage.addListener(function (m, sender, reply) {
   if (m && m.op === 'file') { file(String(m.f)).then(reply).catch(function () { reply(null); }); return true; }

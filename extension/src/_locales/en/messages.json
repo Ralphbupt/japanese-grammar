@@ -4,5 +4,8 @@
   },
   "extDesc": {
     "message": "Hover over Japanese on any page: reading, meaning and JLPT level (N5–N1). Furigana, level colours, and a word list that syncs."
+  },
+  "cmdToggle": {
+    "message": "Turn the hover dictionary on or off"
   }
 }

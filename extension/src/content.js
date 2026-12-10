@@ -1,5 +1,6 @@
 /* jpnotes extension — JLPT hover dictionary + page marking, on any page.
- * Hover: rest the mouse on Japanese text; the longest JLPT word starting there is
+ * Hover: rest the mouse on Japanese text (or, by choice, only while Shift / Alt / Ctrl
+ * is held); the longest word starting there is
  * marked and a card shows reading, meaning (中文 / English), level, 🔊 (the
  * browser's own Japanese voice), an example sentence, how many jpnotes practice
  * questions use the word (link), and ＋ 生词本.
@@ -19,7 +20,10 @@
   var DICT = null, QIDX = {}, EX = {}, LVX = { w: {}, k: {} }, dictP = null;
   // auto / pct: how much of a page is marked; me: the level the reader is studying for
   // ('' = the old "from" setting, N3 for a new install).
-  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '' };
+  // key: '' = look up on hover, or 'shift' / 'alt' / 'ctrl' = only while that key is held;
+  // off: host names where the extension does nothing.
+  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '', key: '', off: [] };
+  function offHere() { return (CFG.off || []).indexOf(location.hostname) >= 0; }
   var SAVED = {}, HIST = {};
   // For hint.js: words marked "I know it", the site's word list (1 learning, 2 mastered),
   // and per word [lookups, day of the last one, days seen marked since, last day seen].
@@ -63,18 +67,18 @@
       DICT = a[0] || DICT || {}; QIDX = a[1] || QIDX; EX = a[2] || EX; if (a[3] && a[3].w && a[3].k) LVX = a[3]; return DICT;
     }));
   }
-  chrome.storage.sync.get(CFG, function (o) { CFG = o; loadLang(); if (CFG.color || CFG.ruby) annotateSoon(); });
+  chrome.storage.sync.get(CFG, function (o) { CFG = o; loadLang(); if (modes()) annotateSoon(); });
   chrome.storage.local.get({ words: {}, hist: {}, known: {}, site: {}, mem: {} }, function (o) {
     SAVED = o.words || {}; HIST = o.hist || {}; KNOWN = o.known || {}; SITE = o.site || {}; MEM = o.mem || {};
     mergeIntoSite(); pullSite();
   });
   chrome.storage.onChanged.addListener(function (ch, area) {
     if (area === 'sync') {
-      var redo = false;
+      var redo = false, was = modes();
       Object.keys(ch).forEach(function (k) { if (k in CFG) { if (/^(color|ruby|auto|pct|me)$/.test(k) && CFG[k] !== ch[k].newValue) redo = true; CFG[k] = ch[k].newValue; } });
       if (ch.lang) loadLang().then(render);
-      if (!CFG.on) hide();
-      if (redo) { unannotate(); if (CFG.color || CFG.ruby) annotateSoon(); }
+      if (!CFG.on || offHere()) hide();
+      if (modes() !== was || (redo && was)) { unannotate(); if (modes()) annotateSoon(); }
     }
     if (area === 'local') {
       if (ch.words) SAVED = ch.words.newValue || {}; if (ch.hist) HIST = ch.hist.newValue || {};
@@ -91,14 +95,14 @@
   var root = host.attachShadow({ mode: 'closed' });
   root.innerHTML = '<style>' +
     ':host{all:initial}.c{font:14px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;max-width:340px;min-width:200px;background:#1d1f24;color:#e8e8ea;border:1px solid #33363d;border-radius:10px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.3)}' +
-    '.h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.w{font-size:20px;font-weight:600}.r{color:#a9acb3}.lv{font-size:11px;font-weight:700;padding:1px 6px;border-radius:5px;color:#fff;background:#3b5b92}.lv.est{background:transparent;color:#a9acb3;border:1px solid #4a4e57}' +
-    '.sp{border:0;padding:0 2px;font-size:15px;cursor:pointer;background:none;color:inherit;opacity:.75}.sp:hover{opacity:1}' +
+    '.h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.w{font-size:20px;font-weight:600}.r{color:#a9acb3}.lv{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;color:#16203a;background:#dfe3ea}.lv.N5{background:#b9ecd0}.lv.N4{background:#b8dcff}.lv.N3{background:#ffe072}.lv.N2{background:#ffbe94}.lv.N1{background:#dcc2ff}.lv.est{background:transparent;color:#a9acb3;border:1px solid #4a4e57}' +
+    '.sp{border:0;padding:0 2px;cursor:pointer;background:none;color:inherit;opacity:.7;display:inline-flex;align-self:center}.sp:hover{opacity:1}.sp svg{display:block}' +
     '.m{margin:6px 0 6px;color:#d6d7da}.ex{margin:0 0 8px;padding-left:8px;border-left:2px solid #3b4250;font-size:13px}.ex .j{color:#e8e8ea}.ex .t{color:#9aa0a8}' +
     '.q{font-size:12px;margin:0 0 8px}.q a{color:#8fb3ff;text-decoration:none}.q a:hover{text-decoration:underline}' +
     '.f{display:flex;align-items:center;justify-content:space-between;gap:8px}.sv{font:inherit;font-size:13px;padding:3px 10px;border-radius:7px;border:1px solid #4a4e57;background:transparent;color:#e8e8ea;cursor:pointer}.sv.on{background:#e8e8ea;color:#1d1f24;border-color:#e8e8ea}' +
     '.s{font-size:11px;color:#8a8d94}.s a{color:#8fb3ff;text-decoration:none}.g{display:flex;align-items:center;gap:4px}.kn{font:inherit;font-size:12px;border:0;background:none;color:#a9acb3;cursor:pointer;padding:3px 5px;border-radius:6px}.kn:hover{text-decoration:underline}.kn.on{color:#7fd19b}' +
-    '@media (prefers-color-scheme:light){.c{background:#fff;color:#1f2329;border-color:#dcdfe5;box-shadow:0 8px 24px rgba(0,0,0,.12)}.r{color:#5f6672}.m{color:#30353d}.ex{border-color:#dcdfe5}.ex .j{color:#1f2329}.ex .t{color:#6b7280}.q a,.s a{color:#1f3a5f}.sv{border-color:#c9cdd4;color:#1f2329}.lv.est{color:#5f6672;border-color:#c9cdd4}.sv.on{background:#1f3a5f;color:#fff;border-color:#1f3a5f}.s{color:#7a808a}.kn{color:#5f6672}.kn.on{color:#1f7a45}}' +
-    '</style><div class="c"><div class="h"><span class="w"></span><span class="r"></span><span class="lv"></span><button type="button" class="sp" title="🔊">🔊</button></div><div class="m"></div><div class="ex"></div><div class="q"></div><div class="f"><span class="g"><button type="button" class="sv"></button><button type="button" class="kn"></button></span><span class="s"></span></div></div>';
+    '@media (prefers-color-scheme:light){.c{background:#fff;color:#1f2329;border-color:#dcdfe5;box-shadow:0 8px 24px rgba(0,0,0,.12)}.r{color:#5f6672}.m{color:#30353d}.ex{border-color:#dcdfe5}.ex .j{color:#1f2329}.ex .t{color:#6b7280}.q a,.s a{color:#2463d6}.sv{border-color:#c9cdd4;color:#1f2329}.lv.est{color:#5f6672;border-color:#c9cdd4}.sv.on{background:#2463d6;color:#fff;border-color:#2463d6}.s{color:#7a808a}.kn{color:#5f6672}.kn.on{color:#1f7a45}}' +
+    '</style><div class="c"><div class="h"><span class="w"></span><span class="r"></span><span class="lv"></span><button type="button" class="sp"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg></button></div><div class="m"></div><div class="ex"></div><div class="q"></div><div class="f"><span class="g"><button type="button" class="sv"></button><button type="button" class="kn"></button></span><span class="s"></span></div></div>';
   var $ = function (sel) { return root.querySelector(sel); };
   (document.body || document.documentElement).appendChild(host);
   var cur = null, hideTimer = null, overCard = false;
@@ -110,7 +114,8 @@
   var st = document.createElement('style');
   st.textContent = '::highlight(jpn-hover){background-color:rgba(255,196,0,.35)}' +
     '.jpn-w{text-decoration:underline dotted 2px;text-underline-offset:3px;text-decoration-skip-ink:none}.jpn-w.jpn-nc{text-decoration:none}' +
-    '.jpn-N1{text-decoration-color:#d9534f}.jpn-N2{text-decoration-color:#e8912d}.jpn-N3{text-decoration-color:#3c9d5d}.jpn-N4{text-decoration-color:#3f7fd1}.jpn-N5{text-decoration-color:#9aa0a8}' +
+    // the site's level colours (sidebar chips: N5 green, N4 blue, N3 yellow, N2 orange, N1 purple), deep enough for a thin line
+    '.jpn-N1{text-decoration-color:#8b5bd6}.jpn-N2{text-decoration-color:#e07a2f}.jpn-N3{text-decoration-color:#c79a00}.jpn-N4{text-decoration-color:#3b82d6}.jpn-N5{text-decoration-color:#2e9e68}' +
     'ruby.jpn-r rt{font-size:.5em;opacity:.8;user-select:none}';
   (document.head || document.documentElement).appendChild(st);
   function mark(range) { if (!HL) return; if (range) CSS.highlights.set('jpn-hover', new Highlight(range)); else CSS.highlights.delete('jpn-hover'); }
@@ -148,7 +153,8 @@
     $('.r').textContent = e[0] && e[0] !== k ? e[0] : '';
     // e[4]: level estimated from our question banks (word not in the community JLPT list)
     $('.lv').textContent = e[3] ? (e[4] ? L('est') + e[3] : e[3]) : '';
-    $('.lv').classList.toggle('est', !!e[4]);
+    $('.lv').className = 'lv' + (e[4] ? ' est' : e[3] ? ' ' + e[3] : '');
+    $('.sp').title = L('play'); $('.sp').setAttribute('aria-label', L('play'));
     $('.lv').title = e[4] ? L('estTip') : L('lvTip');
     $('.lv').style.display = e[3] ? '' : 'none';
     $('.m').textContent = meaning(k, e);
@@ -160,11 +166,11 @@
     }
     var q = QIDX[k];
     $('.q').style.display = q ? '' : 'none';
-    if (q) $('.q').innerHTML = '<a href="' + site() + q[0] + '-practice/#q=' + encodeURIComponent(q[1]) + '" target="_blank" rel="noopener">' + esc(L('practice', { n: q[2], lv: q[0].toUpperCase(), q: q[2] === 1 ? 'question uses' : 'questions use' })) + '</a>';
+    if (q) $('.q').innerHTML = '<a href="' + site() + q[0] + '-practice/?utm_source=ext&utm_medium=card#q=' + encodeURIComponent(q[1]) + '" target="_blank" rel="noopener">' + esc(L('practice', { n: q[2], lv: q[0].toUpperCase(), q: q[2] === 1 ? 'question uses' : 'questions use' })) + '</a>';
     var b = $('.sv');
     b.textContent = saved ? L('saved') : L('save');
     b.classList.toggle('on', !!saved);
-    $('.s').innerHTML = saved ? L('savedNote', { a: '<a href="' + site() + 'words/" target="_blank">', '/a': '</a>' }) : 'jpnotes.dev';
+    $('.s').innerHTML = saved ? L('savedNote', { a: '<a href="' + site() + 'words/?utm_source=ext&utm_medium=card" target="_blank">', '/a': '</a>' }) : 'jpnotes.dev';
     // "I know it": the word is never marked again (a saved word is one being learned: no button).
     var kn = $('.kn'), known = !!KNOWN[k];
     kn.style.display = saved ? 'none' : '';
@@ -238,14 +244,22 @@
   function hideSoon() { clearTimeout(hideTimer); hideTimer = setTimeout(function () { if (!overCard) hide(); }, 300); }
 
   // ─── Hover ───
-  var timer = null, lastKey = '';
+  var timer = null, lastKey = '', px = -1, py = -1;
+  var KEYS = { shift: 'Shift', alt: 'Alt', ctrl: 'Control' };
   document.addEventListener('mousemove', function (ev) {
-    if (!CFG.on || overCard || ev.buttons) return;
+    px = ev.clientX; py = ev.clientY;
+    if (!CFG.on || offHere() || overCard || ev.buttons) return;
     clearTimeout(timer);
-    var x = ev.clientX, y = ev.clientY;
+    // With a key chosen, nothing pops up unless it is held; a card already up goes when the pointer moves on.
+    if (CFG.key && !ev[CFG.key + 'Key']) { if (cur) hideSoon(); return; }
+    var x = px, y = py;
     timer = setTimeout(function () { look(x, y); }, 120);
   }, { passive: true });
-  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') hide(); });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape') return hide();
+    // The key pressed with the pointer already resting on a word.
+    if (CFG.on && CFG.key && ev.key === KEYS[CFG.key] && !ev.repeat && px >= 0 && !overCard && !offHere()) look(px, py);
+  });
   document.addEventListener('scroll', function () { if (cur && !overCard) hide(); }, { passive: true, capture: true });
 
   // The text from the pointer on: the rest of this text node, then following text
@@ -321,7 +335,7 @@
   // not, per word; rb: furigana given so far; done: text nodes already read.
   function newPage() { return { n: 0, cnt: {}, ecnt: {}, ent: {}, sc: {}, dec: {}, rb: {}, cut: null, nAt: 0, seen: false, busy: false, queue: [], done: new WeakSet() }; }
   var PAGE = null, mo = null, annT = null;
-  function modes() { return CFG.color || CFG.ruby; }
+  function modes() { return (CFG.color || CFG.ruby) && !offHere(); }
   function annotateSoon() {
     clearTimeout(annT);
     annT = setTimeout(function () { loadDict().then(function () { if (!modes()) return; if (!PAGE) PAGE = newPage(); pass(PAGE, [document.body]); watch(); }); }, 300);
@@ -452,7 +466,7 @@
       unk += n * Math.min(1, s); if (s >= 0.7) above += n;
       if (on && P.ecnt[k] && chosen(P, k)) marked += P.ecnt[k];
     });
-    return { n: P.n, lv: lv, unk: Math.round(unk), hard: P.n > 0 && above / P.n > 0.2, marked: marked, on: on, auto: CFG.auto, pct: CFG.pct };
+    return { n: P.n, lv: lv, unk: Math.round(unk), hard: P.n > 0 && above / P.n > 0.2, marked: marked, on: on, auto: CFG.auto, pct: CFG.pct, host: location.hostname, off: offHere() };
   }
   // The same count without touching the page (page modes off).
   function survey(done) {

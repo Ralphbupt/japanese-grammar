@@ -1,6 +1,6 @@
 # Chrome Web Store listing
 
-Version 0.5.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
+Version 0.6.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
 
 Category: Education. Default language: English. The name and short description come from `src/_locales/` (en, zh_CN, zh_TW, vi, ko), so the store shows them in the reader's language by itself; the long description and screenshots are entered per language in the dashboard — English and Chinese (Simplified) below, the other three fall back to English.
 Privacy policy URL: https://jpnotes.dev/about/#extension-privacy
@@ -28,6 +28,8 @@ Reading Japanese news, blogs or social media? Rest the mouse on a word and jpnot
 • how many jpnotes.dev practice questions use it, with a link to try one
 
 Conjugated forms are understood: 行かなかった, 見ています and 面白かった are looked up as 行く, 見る and 面白い.
+
+It stays out of your way: have the card come up on hover, or only while you hold Shift, Alt or Ctrl; switch the dictionary on and off with a keyboard shortcut; turn the extension off on any site.
 
 Turn on page modes from the toolbar:
 • Mark levels — JLPT words get a coloured underline per level, so you see which words are exam vocabulary
@@ -63,6 +65,8 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 
 动词、形容词的变形也认得：行かなかった、見ています、面白かった 会按 行く、見る、面白い 来查。
 
+不打扰你：可以鼠标一停就出卡片，也可以设成按住 Shift、Alt 或 Ctrl 才出；一个快捷键开关查词；不想用的网站可以单独关闭。
+
 在工具栏里还能打开两个页面模式：
 • 标出级别：JLPT 词按级别画上不同颜色的下划线，一眼看出哪些是考试词汇
 • 注音：给汉字加上假名
@@ -83,11 +87,11 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 
 ## Pictures (`store-shots/`, 1280×800, 24-bit PNG)
 1. `1-hover-{en,zh}.png` — hover card on a news article (meaning, level, example, practice link)
-2. `2-levels-furigana-{en,zh}.png` — Mark levels + furigana on an article
+2. `2-levels-furigana-{en,zh}.png` — Mark levels + furigana on an article, on auto for an N3 reader (only the harder words are marked; `auto-n3.png` from `ext-test.js` with `SHOTS`)
 3. `3-popup-{en,zh}.png` — toolbar popup beside a headline: how much help (auto / slider), the page line, today's quiz (made by `ext-test.js` with `SHOTS`, like 1 and 4)
 4. `4-wordlist-{en,zh}.png` — the jpnotes.dev word list with the saved words
 - Small promo tile (440×280, required): `promo-small-440x280-rgb.png` (no alpha channel — the store refuses one).
-- Store icon: `src/icon128.png`.
+- Store icon: `src/icon128.png` (the site's 文 tile, resized from `site/icons/favicon-512.png` — the same mark as the promo tile).
 
 ## What is different from other hover dictionaries
 For the listing's wording and for answering readers (10ten Japanese Reader is the one they mention; checked against its store page on 2026-12-11):
@@ -107,4 +111,4 @@ What 10ten has and this does not: pitch accent, era / unit conversion, WaniKani 
 5. Distribution: public, all regions. Review usually asks about the all-sites host permission — the justification above is the answer.
 6. After it is published: put the store link on `/about/` and in the site's word-list page, and tell readers who asked.
 
-Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 34 checks), rebuild the zip.
+Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 39 checks), rebuild the zip.

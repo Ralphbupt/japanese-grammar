@@ -1,8 +1,8 @@
 /* jpnotes extension — toolbar popup: switches, meaning language, today's quiz, saved words.
  * Strings: i18n.js (jpnL). Meanings in zh-TW / vi / ko: m-<lang>.json (core words). */
 (function () {
-  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '' };
-  var C = { N1: '#d9534f', N2: '#e8912d', N3: '#3c9d5d', N4: '#3f7fd1', N5: '#9aa0a8' }, PG = null;
+  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '', key: '', off: [] };
+  var C = { N1: '#8b5bd6', N2: '#e07a2f', N3: '#c79a00', N4: '#3b82d6', N5: '#2e9e68' }, PG = null;   // the site's level colours, as in content.js
   var DICT = null, ML = {}, WORDS = {}, HIST = {}, Q = null, DS = null;
   function L(k, v) { return window.jpnL(CFG.lang, k, v); }
   function el(id) { return document.getElementById(id); }
@@ -20,6 +20,9 @@
     el('t-on').textContent = L('hover'); el('t-color').textContent = L('color'); el('t-ruby').textContent = L('ruby');
     el('t-amount').textContent = L('amount'); el('t-auto').textContent = L('auto'); el('t-me').textContent = L('me');
     el('t-list').textContent = L('list'); el('open').textContent = L('open');
+    el('t-trig').textContent = L('trig');
+    var ko = el('key').options; ko[0].textContent = L('trigHover'); ko[1].textContent = L('trigKey', { k: 'Shift' }); ko[2].textContent = L('trigKey', { k: /Mac/.test(navigator.platform) ? '⌥ Option' : 'Alt' }); ko[3].textContent = L('trigKey', { k: 'Ctrl' });
+    try { chrome.commands.getAll(function (cs) { var c = (cs || []).filter(function (x) { return x.name === 'toggle-hover'; })[0]; el('t-short').textContent = c && c.shortcut ? L('shortcut', { s: c.shortcut }) : ''; }); } catch (e) {}
     el('langnote').textContent = L('langNote');
     el('legend').innerHTML = Object.keys(C).map(function (k) { return '<span class="lg" style="background:' + C[k] + '"></span>' + k; }).join(' ');
     drawPage(); drawDict();
@@ -35,6 +38,9 @@
   function drawPage() {
     var p = PG;
     drawAmount();
+    // "Off on this site" needs the page's host name, which only the page can tell.
+    el('r-off').hidden = !(p && p.host);
+    if (p && p.host) { el('t-offsite').textContent = L('offSite', { h: p.host }); el('offsite').checked = (CFG.off || []).indexOf(p.host) >= 0; }
     el('page').hidden = !(p && p.n >= 10);
     if (!p || p.n < 10) return;
     var order = ['N5', 'N4', 'N3', 'N2', 'N1', 'x'];
@@ -96,7 +102,7 @@
     if (Q.i >= Q.items.length) {
       box.innerHTML = '<b>' + esc(L('quiz')) + '</b><div>' + esc(L('right', { n: Q.ok, t: Q.items.length })) + '</div><button class="opt" id="q-again">' + esc(L('again')) + '</button><button class="opt" id="q-site">' + esc(L('study')) + '</button>';
       el('q-again').onclick = function () { makeQuiz(); drawQuiz(); };
-      el('q-site').onclick = function () { chrome.tabs.create({ url: site() + 'words/' }); };
+      el('q-site').onclick = function () { chrome.tabs.create({ url: site() + 'words/?utm_source=ext&utm_medium=quiz' }); };
       return;
     }
     var it = Q.items[Q.i];
@@ -119,7 +125,7 @@
   el('lang').innerHTML = window.JPN_LANGS.map(function (x) { return '<option value="' + x[0] + '">' + x[1] + '</option>'; }).join('');
   chrome.storage.sync.get(CFG, function (o) {
     CFG = o; el('on').checked = o.on; el('lang').value = o.lang; el('color').checked = o.color; el('ruby').checked = o.ruby;
-    el('auto').checked = !!o.auto; el('pct').value = o.pct; el('me').value = o.me || o.from || 'N3';
+    el('auto').checked = !!o.auto; el('pct').value = o.pct; el('me').value = o.me || o.from || 'N3'; el('key').value = o.key || '';
     chrome.storage.local.get({ words: {}, hist: {}, dictState: null }, function (x) {
       WORDS = x.words || {}; HIST = x.hist || {}; DS = x.dictState;
       Promise.all([fetch('dict.json').then(function (r) { return r.json(); }), loadML()]).then(function (a) { DICT = a[0]; redraw(); });
@@ -132,6 +138,13 @@
   el('pct').oninput = function () { drawAmount(); };          // the number follows the thumb,
   el('pct').onchange = function () { put({ pct: +el('pct').value }); };   // the page when it is let go
   el('me').onchange = function () { put({ me: el('me').value }); };
+  el('key').onchange = function () { put({ key: el('key').value }); };
+  el('offsite').onchange = function () {
+    if (!PG || !PG.host) return;
+    var off = (CFG.off || []).filter(function (h) { return h !== PG.host; });
+    if (el('offsite').checked) off.push(PG.host);
+    put({ off: off.slice(-200) });
+  };
   el('lang').onchange = function () { CFG.lang = el('lang').value; chrome.storage.sync.set({ lang: CFG.lang }); loadML().then(redraw); };
-  el('open').onclick = function () { chrome.tabs.create({ url: site() + 'words/' }); };
+  el('open').onclick = function () { chrome.tabs.create({ url: site() + 'words/?utm_source=ext&utm_medium=popup' }); };
 })();
