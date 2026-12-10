@@ -54,10 +54,22 @@ function update() {
     .finally(function () { busy = false; });
 }
 
+// The bundled data (JLPT core, examples, question index, meanings in other languages) for
+// content scripts: a script running in a web page cannot fetch the extension's own files
+// unless they are declared web-accessible — and that would let any site see that the
+// extension is installed. So pages ask for a file by message: { op: 'file', f: 'dict.json' }.
+var FILES = { 'dict.json': 1, 'qidx.json': 1, 'ex.json': 1, 'ex-zh-TW.json': 1, 'm-zh-TW.json': 1, 'm-vi.json': 1, 'm-ko.json': 1 }, FMEM = {};
+function file(f) {
+  if (!FILES[f]) return Promise.resolve(null);
+  return FMEM[f] || (FMEM[f] = fetch(chrome.runtime.getURL(f)).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .catch(function () { delete FMEM[f]; return null; }));
+}
+
 chrome.runtime.onInstalled.addListener(function () { update(); chrome.alarms.create('dict', { periodInMinutes: 24 * 60 }); });
 chrome.runtime.onStartup.addListener(function () { update(); });
 chrome.alarms.onAlarm.addListener(function (a) { if (a.name === 'dict') update(); });
 chrome.runtime.onMessage.addListener(function (m, sender, reply) {
+  if (m && m.op === 'file') { file(String(m.f)).then(reply).catch(function () { reply(null); }); return true; }
   if (m && m.op === 'shard') { getShard(String(m.b)).then(reply).catch(function () { reply(null); }); return true; }
   if (m && m.op === 'update') { update().then(function () { reply(true); }); return true; }
 });

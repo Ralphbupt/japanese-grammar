@@ -1,6 +1,8 @@
-# Chrome Web Store listing (draft)
+# Chrome Web Store listing
 
-Category: Education. Language: English (add Chinese (Simplified) as a second listing language).
+Version 0.4.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
+
+Category: Education. Default language: English. The name and short description come from `src/_locales/` (en, zh_CN, zh_TW, vi, ko), so the store shows them in the reader's language by itself; the long description and screenshots are entered per language in the dashboard — English and Chinese (Simplified) below, the other three fall back to English.
 Privacy policy URL: https://jpnotes.dev/about/#extension-privacy
 Homepage: https://jpnotes.dev/
 Single purpose (asked by the store): "Look up Japanese words on web pages with their JLPT level, and save them to a jpnotes.dev word list."
@@ -20,7 +22,7 @@ Hover over Japanese on any page: reading, meaning and JLPT level (N5–N1). Furi
 
 Description:
 Reading Japanese news, blogs or social media? Rest the mouse on a word and jpnotes shows:
-• its reading and meaning (English or Chinese)
+• its reading and meaning (English, Chinese, Vietnamese or Korean)
 • its JLPT level, N5 to N1
 • an example sentence and the word read aloud
 • how many jpnotes.dev practice questions use it, with a link to try one
@@ -43,9 +45,9 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 
 ## 中文（简体）
 
-名称：jpnotes — JLPT 划词查词与注音
+名称：jpnotes — JLPT 日语划词查词与注音
 
-简短说明：
+简短说明（来自 `_locales/zh_CN`）：
 鼠标停在网页的日语上，显示读音、意思和 JLPT 级别（N5–N1）。可加注音、按级别标色，存词进生词本。
 
 详细说明：
@@ -71,8 +73,29 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 
 由 jpnotes.dev 制作：免费的 JLPT N5–N1 语法笔记、练习题、听力和模拟考试。
 
-## Screenshots to make (1280×800)
-1. Hover card on a news article (meaning, level, example, practice link)
-2. Mark levels + furigana on an article
-3. Toolbar popup: switches, today's quiz
-4. The jpnotes.dev word list with the saved words (review)
+## Pictures (`store-shots/`, 1280×800, 24-bit PNG)
+1. `1-hover-{en,zh}.png` — hover card on a news article (meaning, level, example, practice link)
+2. `2-levels-furigana-{en,zh}.png` — Mark levels + furigana on an article
+3. `3-popup-{en,zh}.png` — toolbar popup: switches, today's quiz
+4. `4-wordlist-{en,zh}.png` — the jpnotes.dev word list with the saved words
+- Small promo tile (440×280, required): `promo-small-440x280-rgb.png` (no alpha channel — the store refuses one).
+- Store icon: `src/icon128.png`.
+
+## What is different from other hover dictionaries
+For the listing's wording and for answering readers (10ten Japanese Reader is the one they mention; checked against its store page on 2026-12-11):
+- JLPT level on every word, and a page mode that underlines words by level
+- Furigana on the page from a level you choose upward
+- A word list with spaced repetition on jpnotes.dev, synced to the account
+- Links to practice questions that use the word
+- Meanings in Chinese, Traditional Chinese, Vietnamese and Korean for the ~7,400 JLPT words
+What 10ten has and this does not: pitch accent, era / unit conversion, WaniKani and Bunpro labels, dictionaries in several European languages.
+
+## Submitting
+1. Developer account: chromewebstore.google.com/devconsole, one-time US$5, with the address that will own the listing (a contact email is shown publicly — hello@jpnotes.dev).
+2. New item → upload `jpnotes-extension.zip`.
+3. Store listing: long description (above), category Education, language English; add Chinese (Simplified) with its description and the `-zh` screenshots. Screenshots 1–4, small promo tile.
+4. Privacy practices: single purpose, the four permission justifications (above), "no remote code" (all scripts are in the package; the dictionary download is data), data usage = nothing collected, privacy policy URL.
+5. Distribution: public, all regions. Review usually asks about the all-sites host permission — the justification above is the answer.
+6. After it is published: put the store link on `/about/` and in the site's word-list page, and tell readers who asked.
+
+Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 25 checks), rebuild the zip.

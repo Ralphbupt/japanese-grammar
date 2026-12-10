@@ -34,10 +34,20 @@
     var bs = {}; for (var i = 0; i < text.length; i++) if (JA.test(text[i])) bs[bucket(text[i])] = 1;
     return Promise.all(Object.keys(bs).map(shard));
   }
-  function url(p) { return chrome.runtime.getURL(p); }
-  function getJson(p) { return fetch(url(p)).then(function (r) { return r.json(); }).catch(function () { return {}; }); }
+  // The extension's own data files come through the service worker (background.js, op 'file'):
+  // a page script cannot fetch them, and making them web-accessible would let sites detect us.
+  // null = it didn't answer (asleep mid-wake, reloaded): the caller tries again later.
+  function getJson(p) {
+    return new Promise(function (res) {
+      try { chrome.runtime.sendMessage({ op: 'file', f: p }, function (v) { void chrome.runtime.lastError; res(v || null); }); }
+      catch (e) { res(null); }
+    });
+  }
   function loadDict() {
-    return dictP || (dictP = Promise.all([getJson('dict.json'), getJson('qidx.json'), getJson('ex.json')]).then(function (a) { DICT = a[0]; QIDX = a[1]; EX = a[2]; return DICT; }));
+    return dictP || (dictP = Promise.all([getJson('dict.json'), getJson('qidx.json'), getJson('ex.json')]).then(function (a) {
+      if (!a[0] || !a[1] || !a[2]) dictP = null;   // ask again on the next lookup
+      DICT = a[0] || DICT || {}; QIDX = a[1] || QIDX; EX = a[2] || EX; return DICT;
+    }));
   }
   chrome.storage.sync.get(CFG, function (o) { CFG = o; loadLang(); if (CFG.color || CFG.ruby) annotateSoon(); });
   chrome.storage.local.get({ words: {}, hist: {} }, function (o) { SAVED = o.words || {}; HIST = o.hist || {}; mergeIntoSite(); });
@@ -103,7 +113,7 @@
     if (mlFor === l) return Promise.resolve();
     mlFor = l; ML = {}; EXL = {};
     if (l === 'zh' || l === 'en') return Promise.resolve();
-    return Promise.all([getJson('m-' + l + '.json'), l === 'zh-TW' ? getJson('ex-zh-TW.json') : Promise.resolve({})]).then(function (a) { if (mlFor === l) { ML = a[0] || {}; EXL = a[1] || {}; } });
+    return Promise.all([getJson('m-' + l + '.json'), l === 'zh-TW' ? getJson('ex-zh-TW.json') : Promise.resolve({})]).then(function (a) { if (mlFor === l) { ML = a[0] || {}; EXL = a[1] || {}; if (!a[0]) mlFor = ''; } });
   }
   function L(key, vars) { return window.jpnL(CFG.lang, key, vars); }
   function meaning(k, e) {
@@ -130,7 +140,7 @@
     }
     var q = QIDX[k];
     $('.q').style.display = q ? '' : 'none';
-    if (q) $('.q').innerHTML = '<a href="' + site() + q[0] + '-practice/#q=' + encodeURIComponent(q[1]) + '" target="_blank" rel="noopener">' + esc(L('practice', { n: q[2], lv: q[0].toUpperCase() })) + '</a>';
+    if (q) $('.q').innerHTML = '<a href="' + site() + q[0] + '-practice/#q=' + encodeURIComponent(q[1]) + '" target="_blank" rel="noopener">' + esc(L('practice', { n: q[2], lv: q[0].toUpperCase(), q: q[2] === 1 ? 'question uses' : 'questions use' })) + '</a>';
     var b = $('.sv');
     b.textContent = saved ? L('saved') : L('save');
     b.classList.toggle('on', !!saved);
@@ -211,7 +221,7 @@
     var b1 = one.getBoundingClientRect();
     if (x < b1.left - 2 || x > b1.right + 2 || y < b1.top - 2 || y > b1.bottom + 2) return hideSoon();
     var from = textFrom(node, off);
-    (DICT ? Promise.resolve(DICT) : loadDict()).then(function () { return withShards(from[0]); }).then(function () {
+    loadDict().then(function () { return withShards(from[0]); }).then(function () {
       var hit = window.jpnLookup(getter, from);
       if (!hit || afterNumber(text, off, hit.len)) return hideSoon();
       clearTimeout(hideTimer);

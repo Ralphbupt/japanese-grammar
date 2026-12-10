@@ -12,7 +12,9 @@ for (const lv of ['n5', 'n4', 'n3', 'n2', 'n1']) {
     if (k in out) continue;
     if (typeof v === 'string') { out[k] = v; continue; }
     const e = en[k];
-    out[k] = [v[0], (v[1] || {}).zh || '', (Array.isArray(e) && e[1] && e[1].en) || '', lv.toUpperCase()];
+    const zhM = (v[1] || {}).zh || '', enM = (Array.isArray(e) && e[1] && e[1].en) || '';
+    if (!zhM && !enM) continue;   // a word the site has no meaning for yet: leave it to the full dictionary
+    out[k] = [v[0], zhM, enM, lv.toUpperCase()];
   }
 }
 // Levels from the community JLPT list (Jonathan Waller, tanos.co.uk, CC BY; via

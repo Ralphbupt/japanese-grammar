@@ -32,7 +32,7 @@
     var keys = Object.keys(WORDS).filter(function (k) { return WORDS[k].t > 0; }).sort(function (a, b) { return WORDS[b].t - WORDS[a].t; });
     el('cnt').textContent = keys.length ? String(keys.length) : '';
     var pend = keys.filter(function (k) { return !WORDS[k].done; }).length;
-    el('t-sync').textContent = pend ? L('pending', { n: pend }) : '';
+    el('t-sync').textContent = pend ? L('pending', { n: pend, q: pend === 1 ? 'word goes' : 'words go' }) : '';
     el('list').innerHTML = '';
     keys.slice(0, 50).forEach(function (k) {
       var w = WORDS[k], li = document.createElement('li'), e = entry(k);
