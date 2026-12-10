@@ -503,6 +503,8 @@ const LANG_REDIRECT_JS = `(function(){
   var want = ('isEn' in prefs) ? (prefs.isEn ? 'en' : 'zh')
     : (page === 'en' && /^zh/i.test(navigator.language || '')) ? 'zh' : page;
   var alt = want !== page && html.getAttribute('data-alt-' + want);
+  // A board thread (/discuss/?t=<id>) exists in one language only: stay on its board.
+  if (/\\/discuss\\/$/.test(location.pathname) && /[?&]t=/.test(location.search)) alt = null;
   if (alt) location.replace(alt + location.search + location.hash);   // keep ?utm_… for GA
 })();`;
 
