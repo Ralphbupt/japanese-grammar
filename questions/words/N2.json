@@ -2243,5 +2243,6 @@
   "オリーブ": {"r":"おりーぶ","zh":"（名）橄榄","en":"(n) olive"},
   "鉢": {"r":"はち","zh":"（名）花盆；钵","en":"(n) pot (for plants); bowl"},
   "ポトス": {"r":"ぽとす","zh":"（名）绿萝","en":"(n) pothos (houseplant)"},
-  "大きめ": {"r":"おおきめ","zh":"（名・形动）稍大一点","en":"(n, adj) slightly large"}
+  "大きめ": {"r":"おおきめ","zh":"（名・形动）稍大一点","en":"(n, adj) slightly large"},
+  "分家": {"skip":true}
 }
