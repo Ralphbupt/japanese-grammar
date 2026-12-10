@@ -1,6 +1,6 @@
 # Chrome Web Store listing
 
-Version 0.4.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
+Version 0.5.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
 
 Category: Education. Default language: English. The name and short description come from `src/_locales/` (en, zh_CN, zh_TW, vi, ko), so the store shows them in the reader's language by itself; the long description and screenshots are entered per language in the dashboard — English and Chinese (Simplified) below, the other three fall back to English.
 Privacy policy URL: https://jpnotes.dev/about/#extension-privacy
@@ -30,8 +30,12 @@ Reading Japanese news, blogs or social media? Rest the mouse on a word and jpnot
 Conjugated forms are understood: 行かなかった, 見ています and 面白かった are looked up as 行く, 見る and 面白い.
 
 Turn on page modes from the toolbar:
-• Mark levels — JLPT words get a coloured underline per level, so you see at a glance how hard an article is and which words are exam vocabulary
-• Furigana — readings over the kanji, from the level you choose upward (e.g. only N3 and above)
+• Mark levels — JLPT words get a coloured underline per level, so you see which words are exam vocabulary
+• Furigana — readings over the kanji
+
+You decide how much help you get. A slider marks the hardest 5–100% of each page's words. Or leave it on Auto: jpnotes marks only the words you probably don't know, judged from the level you are studying for, the words you looked up or saved, and your jpnotes word list. Press “I know it” on a card and that word is never marked again.
+
+The toolbar also tells you how hard a page is before you read it: its words by JLPT level, and the share you probably know.
 
 Press “＋ Word list” to keep a word. Your words go into your free jpnotes.dev word list the next time you open the site, where you can review them with spaced repetition — and if you are signed in, on every device. The toolbar also gives you a 5-question quiz on the words you looked up today.
 
@@ -60,8 +64,12 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 动词、形容词的变形也认得：行かなかった、見ています、面白かった 会按 行く、見る、面白い 来查。
 
 在工具栏里还能打开两个页面模式：
-• 标出级别：JLPT 词按级别画上不同颜色的下划线，一眼看出文章有多难、哪些是考试词汇
-• 注音：给汉字加上假名，可以只给你选的级别以上的词加（比如只给 N3 以上）
+• 标出级别：JLPT 词按级别画上不同颜色的下划线，一眼看出哪些是考试词汇
+• 注音：给汉字加上假名
+
+提示多少由你决定。拖动滑块，只标出每一页里最难的 5%–100% 的词；或者交给「自动」：jpnotes 只标你大概不认识的词，依据是你在学的级别、你查过和存过的词，以及你的 jpnotes 生词本。在卡片上点「已会」，这个词以后就不再标出。
+
+工具栏还会告诉你这一页有多难：各级别的词占多少，你大概认识其中的百分之几。
 
 点「＋ 生词本」存下这个词。下次打开 jpnotes.dev，词会进到你的免费生词本，用间隔重复来背；登录的话，所有设备都同步。工具栏里还有一个 5 题小测验，考你今天查过的词。
 
@@ -76,7 +84,7 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 ## Pictures (`store-shots/`, 1280×800, 24-bit PNG)
 1. `1-hover-{en,zh}.png` — hover card on a news article (meaning, level, example, practice link)
 2. `2-levels-furigana-{en,zh}.png` — Mark levels + furigana on an article
-3. `3-popup-{en,zh}.png` — toolbar popup: switches, today's quiz
+3. `3-popup-{en,zh}.png` — toolbar popup beside a headline: how much help (auto / slider), the page line, today's quiz (made by `ext-test.js` with `SHOTS`, like 1 and 4)
 4. `4-wordlist-{en,zh}.png` — the jpnotes.dev word list with the saved words
 - Small promo tile (440×280, required): `promo-small-440x280-rgb.png` (no alpha channel — the store refuses one).
 - Store icon: `src/icon128.png`.
@@ -84,7 +92,8 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 ## What is different from other hover dictionaries
 For the listing's wording and for answering readers (10ten Japanese Reader is the one they mention; checked against its store page on 2026-12-11):
 - JLPT level on every word, and a page mode that underlines words by level
-- Furigana on the page from a level you choose upward
+- Furigana and level marks for a share of the page: the reader's slider (hardest N %), or auto from their level, lookups, saved and known words
+- How hard a page is: its words by level and the share the reader probably knows
 - A word list with spaced repetition on jpnotes.dev, synced to the account
 - Links to practice questions that use the word
 - Meanings in Chinese, Traditional Chinese, Vietnamese and Korean for the ~7,400 JLPT words
@@ -98,4 +107,4 @@ What 10ten has and this does not: pitch accent, era / unit conversion, WaniKani 
 5. Distribution: public, all regions. Review usually asks about the all-sites host permission — the justification above is the answer.
 6. After it is published: put the store link on `/about/` and in the site's word-list page, and tell readers who asked.
 
-Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 25 checks), rebuild the zip.
+Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 34 checks), rebuild the zip.

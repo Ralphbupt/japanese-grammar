@@ -20,6 +20,7 @@ for (const lv of ['n5', 'n4', 'n3', 'n2', 'n1']) {
 // Levels from the community JLPT list (Jonathan Waller, tanos.co.uk, CC BY; via
 // elzup/jlpt-word-list): a word our banks first meet at N1 may be N3 there (政府).
 // The easiest tag wins when a word has several; words not in it keep our level.
+// Tags are JLPT_1 … JLPT_5, but the N4 rows carry only JLPT_N4.
 function csvRows(text) {
   const rows = []; let row = [], f = '', q = false;
   for (let i = 0; i < text.length; i++) {
@@ -32,7 +33,7 @@ function csvRows(text) {
 }
 const tanos = {}, tanosR = {};
 for (const [w, r, , tags] of csvRows(fs.readFileSync(path.join(__dirname, 'data', 'jlpt-tanos.csv'), 'utf8')).slice(1)) {
-  const lv = Math.max(...((tags || '').match(/JLPT_([1-5])/g) || []).map((x) => +x.slice(-1)));
+  const lv = Math.max(...((tags || '').match(/JLPT_N?([1-5])/g) || []).map((x) => +x.slice(-1)));
   if (!isFinite(lv)) continue;
   for (const k of [w, ...String(w).split(/[;、,]/)]) { const kk = k.trim(); if (kk && !(tanos[kk] >= lv)) tanos[kk] = lv; }
   if (r && !(tanosR[r] >= lv)) tanosR[r] = lv;
@@ -44,6 +45,17 @@ for (const [k, v] of Object.entries(out)) {
   if (lv) { const L = 'N' + lv; if (v[3] !== L) fixed++; v[3] = L; } else { v[4] = 1; kept++; }   // [4] = 1: our estimate, shown as 约 N2
 }
 console.log('levels: community list for', Object.values(out).filter(Array.isArray).length - kept, 'words (' + fixed + ' changed),', kept, 'keep our estimate');
+// lv.json, for words outside the core (the full dictionary has no levels of its own):
+// w: the community list's other words → level number (5 = N5); k: each kanji → the
+// easiest level of a list word written with it, from which hint.js guesses how hard a
+// word with no level is (朝ごはん: 朝 is N5 → easy; 閣議: 閣 is in no list → hard).
+const lvW = {}, lvK = {};
+for (const [k, lv] of Object.entries(tanos)) {
+  if (!Array.isArray(out[k]) && typeof out[k] !== 'string') lvW[k] = lv;
+  for (const ch of k) if (/[\u3400-\u9fff\uf900-\ufaff]/.test(ch) && !(lvK[ch] >= lv)) lvK[ch] = lv;
+}
+fs.writeFileSync(path.join(__dirname, 'src', 'lv.json'), JSON.stringify({ w: lvW, k: lvK }));
+console.log('lv.json:', Object.keys(lvW).length, 'list words outside the core,', Object.keys(lvK).length, 'kanji');
 // Very common words the site leaves out of its lists (extension/basic.json) — they win.
 const basic = JSON.parse(fs.readFileSync(path.join(__dirname, 'basic.json'), 'utf8'));
 for (const [k, v] of Object.entries(basic)) if (k !== '_note') out[k] = v;

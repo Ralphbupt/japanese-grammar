@@ -58,7 +58,7 @@ function update() {
 // content scripts: a script running in a web page cannot fetch the extension's own files
 // unless they are declared web-accessible — and that would let any site see that the
 // extension is installed. So pages ask for a file by message: { op: 'file', f: 'dict.json' }.
-var FILES = { 'dict.json': 1, 'qidx.json': 1, 'ex.json': 1, 'ex-zh-TW.json': 1, 'm-zh-TW.json': 1, 'm-vi.json': 1, 'm-ko.json': 1 }, FMEM = {};
+var FILES = { 'dict.json': 1, 'qidx.json': 1, 'ex.json': 1, 'lv.json': 1, 'ex-zh-TW.json': 1, 'm-zh-TW.json': 1, 'm-vi.json': 1, 'm-ko.json': 1 }, FMEM = {};
 function file(f) {
   if (!FILES[f]) return Promise.resolve(null);
   return FMEM[f] || (FMEM[f] = fetch(chrome.runtime.getURL(f)).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })

@@ -1,7 +1,8 @@
 /* jpnotes extension — toolbar popup: switches, meaning language, today's quiz, saved words.
  * Strings: i18n.js (jpnL). Meanings in zh-TW / vi / ko: m-<lang>.json (core words). */
 (function () {
-  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3' };
+  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '' };
+  var C = { N1: '#d9534f', N2: '#e8912d', N3: '#3c9d5d', N4: '#3f7fd1', N5: '#9aa0a8' }, PG = null;
   var DICT = null, ML = {}, WORDS = {}, HIST = {}, Q = null, DS = null;
   function L(k, v) { return window.jpnL(CFG.lang, k, v); }
   function el(id) { return document.getElementById(id); }
@@ -17,11 +18,39 @@
 
   function labels() {
     el('t-on').textContent = L('hover'); el('t-color').textContent = L('color'); el('t-ruby').textContent = L('ruby');
-    el('t-from').textContent = L('from'); el('t-list').textContent = L('list'); el('open').textContent = L('open');
+    el('t-amount').textContent = L('amount'); el('t-auto').textContent = L('auto'); el('t-me').textContent = L('me');
+    el('t-list').textContent = L('list'); el('open').textContent = L('open');
     el('langnote').textContent = L('langNote');
-    var C = { N1: '#d9534f', N2: '#e8912d', N3: '#3c9d5d', N4: '#3f7fd1', N5: '#9aa0a8' };
     el('legend').innerHTML = Object.keys(C).map(function (k) { return '<span class="lg" style="background:' + C[k] + '"></span>' + k; }).join(' ');
-    drawDict();
+    drawPage(); drawDict();
+  }
+  // How much of a page is marked: the slider, or auto (hint.js decides, at most a quarter).
+  function drawAmount() {
+    el('pct').disabled = !!CFG.auto;
+    // On auto the number is what this page got (once the page has answered).
+    el('pctv').textContent = !CFG.auto ? el('pct').value + '%' : PG && PG.on && PG.n ? Math.round(PG.marked / PG.n * 100) + '%' : '';
+    el('t-note').textContent = CFG.auto ? L('autoNote', { c: 25 }) : L('pctNote', { p: el('pct').value });
+  }
+  // The page in the current tab: its words by level, and how many this reader probably knows.
+  function drawPage() {
+    var p = PG;
+    drawAmount();
+    el('page').hidden = !(p && p.n >= 10);
+    if (!p || p.n < 10) return;
+    var order = ['N5', 'N4', 'N3', 'N2', 'N1', 'x'];
+    el('bar').innerHTML = order.map(function (k) { var w = p.lv[k] / p.n * 100; return w ? '<i style="width:' + w.toFixed(1) + '%;background:' + (C[k] || '#5b6270') + '" title="' + (k === 'x' ? esc(L('other')) : k) + ' ' + Math.round(w) + '%"></i>' : ''; }).join('');
+    var v = { n: p.n, k: Math.round((1 - p.unk / p.n) * 100), m: Math.round(p.marked / p.n * 100) };
+    el('t-page').textContent = L(p.on ? 'pageOn' : 'pageOff', v) + (p.hard ? ' ' + L('pageHard') : '');
+  }
+  // popup.html?tab=<id> names the tab (the end-to-end test opens the popup as a page).
+  var askT = null, TAB = +new URLSearchParams(location.search).get('tab') || 0;
+  function ask(delay) {
+    clearTimeout(askT);
+    askT = setTimeout(function () {
+      function go(id) { try { chrome.tabs.sendMessage(id, { op: 'page' }, function (r) { void chrome.runtime.lastError; PG = r || null; drawPage(); }); } catch (e) {} }
+      if (TAB) return go(TAB);
+      chrome.tabs.query({ active: true, currentWindow: true }, function (t) { if (t && t[0] && t[0].id != null) go(t[0].id); });
+    }, delay || 0);
   }
   function drawDict() {
     var d = DS;
@@ -89,15 +118,20 @@
 
   el('lang').innerHTML = window.JPN_LANGS.map(function (x) { return '<option value="' + x[0] + '">' + x[1] + '</option>'; }).join('');
   chrome.storage.sync.get(CFG, function (o) {
-    CFG = o; el('on').checked = o.on; el('lang').value = o.lang; el('color').checked = o.color; el('ruby').checked = o.ruby; el('from').value = o.from;
+    CFG = o; el('on').checked = o.on; el('lang').value = o.lang; el('color').checked = o.color; el('ruby').checked = o.ruby;
+    el('auto').checked = !!o.auto; el('pct').value = o.pct; el('me').value = o.me || o.from || 'N3';
     chrome.storage.local.get({ words: {}, hist: {}, dictState: null }, function (x) {
       WORDS = x.words || {}; HIST = x.hist || {}; DS = x.dictState;
       Promise.all([fetch('dict.json').then(function (r) { return r.json(); }), loadML()]).then(function (a) { DICT = a[0]; redraw(); });
-      labels(); drawList();
+      labels(); drawList(); ask();
     });
   });
-  ['on', 'color', 'ruby'].forEach(function (k) { el(k).onchange = function () { var o = {}; o[k] = el(k).checked; chrome.storage.sync.set(o); }; });
-  el('from').onchange = function () { chrome.storage.sync.set({ from: el('from').value }); };
+  // A change re-marks the page (content.js); the page line is asked for again once that is done.
+  function put(o) { Object.assign(CFG, o); chrome.storage.sync.set(o); drawAmount(); ask(900); }
+  ['on', 'color', 'ruby', 'auto'].forEach(function (k) { el(k).onchange = function () { var o = {}; o[k] = el(k).checked; put(o); }; });
+  el('pct').oninput = function () { drawAmount(); };          // the number follows the thumb,
+  el('pct').onchange = function () { put({ pct: +el('pct').value }); };   // the page when it is let go
+  el('me').onchange = function () { put({ me: el('me').value }); };
   el('lang').onchange = function () { CFG.lang = el('lang').value; chrome.storage.sync.set({ lang: CFG.lang }); loadML().then(redraw); };
   el('open').onclick = function () { chrome.tabs.create({ url: site() + 'words/' }); };
 })();

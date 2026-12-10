@@ -4,7 +4,10 @@
  * browser's own Japanese voice), an example sentence, how many jpnotes practice
  * questions use the word (link), and ＋ 生词本.
  * Page modes (toolbar popup): 标出级别 underlines JLPT words in a colour per level,
- * 注音 adds furigana over their kanji — both from a chosen level up.
+ * 注音 adds furigana over their kanji — for a share of the page's words: the reader's
+ * slider (the hardest N %), or auto (the words this reader probably doesn't know;
+ * hint.js). What that judgement rests on — lookups, saved words, words marked known,
+ * the jpnotes.dev word list — is kept in chrome.storage.local, in this browser only.
  * Saved words wait in chrome.storage.local; on jpnotes.dev (or the local build at
  * localhost:8765) they go into the site's own word list (localStorage jp_quiz_v1 →
  * words) and the page is told, so a signed-in reader's account syncs.
@@ -13,10 +16,14 @@
   if (window.__jpnExt) return;
   window.__jpnExt = 1;
   var JA = /[぀-ヿ㐀-鿿豈-﫿々〆ヶ]/, KANJI = /[㐀-鿿豈-﫿々]/;
-  var LVN = { N5: 5, N4: 4, N3: 3, N2: 2, N1: 1 };
-  var DICT = null, QIDX = {}, EX = {}, dictP = null;
-  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3' };
+  var DICT = null, QIDX = {}, EX = {}, LVX = { w: {}, k: {} }, dictP = null;
+  // auto / pct: how much of a page is marked; me: the level the reader is studying for
+  // ('' = the old "from" setting, N3 for a new install).
+  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '' };
   var SAVED = {}, HIST = {};
+  // For hint.js: words marked "I know it", the site's word list (1 learning, 2 mastered),
+  // and per word [lookups, day of the last one, days seen marked since, last day seen].
+  var KNOWN = {}, SITE = {}, MEM = {};
   // The full dictionary (JMdict + core) lives in the service worker's IndexedDB, in 256
   // shards by first character (background.js); a page asks for the shards it needs.
   // Until they are downloaded, lookups use the bundled core (JLPT words only).
@@ -29,7 +36,14 @@
       catch (e) { res(null); }
     }));
   }
-  function getter(k) { var sh = SH[bucket(k)]; var v = sh ? sh[k] : undefined; return v !== undefined ? v : DICT[k]; }
+  // A full-dictionary word that is in the community JLPT list gets its level here (lv.json:
+  // the downloaded dictionary carries levels only for the core words).
+  function getter(k) {
+    var sh = SH[bucket(k)], v = sh ? sh[k] : undefined;
+    if (v === undefined) v = DICT[k];
+    if (Array.isArray(v) && !v[3] && LVX.w[k]) v[3] = 'N' + LVX.w[k];
+    return v;
+  }
   function withShards(text) {
     var bs = {}; for (var i = 0; i < text.length; i++) if (JA.test(text[i])) bs[bucket(text[i])] = 1;
     return Promise.all(Object.keys(bs).map(shard));
@@ -44,22 +58,28 @@
     });
   }
   function loadDict() {
-    return dictP || (dictP = Promise.all([getJson('dict.json'), getJson('qidx.json'), getJson('ex.json')]).then(function (a) {
-      if (!a[0] || !a[1] || !a[2]) dictP = null;   // ask again on the next lookup
-      DICT = a[0] || DICT || {}; QIDX = a[1] || QIDX; EX = a[2] || EX; return DICT;
+    return dictP || (dictP = Promise.all([getJson('dict.json'), getJson('qidx.json'), getJson('ex.json'), getJson('lv.json')]).then(function (a) {
+      if (!a[0] || !a[1] || !a[2] || !a[3]) dictP = null;   // ask again on the next lookup
+      DICT = a[0] || DICT || {}; QIDX = a[1] || QIDX; EX = a[2] || EX; if (a[3] && a[3].w && a[3].k) LVX = a[3]; return DICT;
     }));
   }
   chrome.storage.sync.get(CFG, function (o) { CFG = o; loadLang(); if (CFG.color || CFG.ruby) annotateSoon(); });
-  chrome.storage.local.get({ words: {}, hist: {} }, function (o) { SAVED = o.words || {}; HIST = o.hist || {}; mergeIntoSite(); });
+  chrome.storage.local.get({ words: {}, hist: {}, known: {}, site: {}, mem: {} }, function (o) {
+    SAVED = o.words || {}; HIST = o.hist || {}; KNOWN = o.known || {}; SITE = o.site || {}; MEM = o.mem || {};
+    mergeIntoSite(); pullSite();
+  });
   chrome.storage.onChanged.addListener(function (ch, area) {
     if (area === 'sync') {
       var redo = false;
-      Object.keys(ch).forEach(function (k) { if (k in CFG) { if (/^(color|ruby|from)$/.test(k) && CFG[k] !== ch[k].newValue) redo = true; CFG[k] = ch[k].newValue; } });
+      Object.keys(ch).forEach(function (k) { if (k in CFG) { if (/^(color|ruby|auto|pct|me)$/.test(k) && CFG[k] !== ch[k].newValue) redo = true; CFG[k] = ch[k].newValue; } });
       if (ch.lang) loadLang().then(render);
       if (!CFG.on) hide();
       if (redo) { unannotate(); if (CFG.color || CFG.ruby) annotateSoon(); }
     }
-    if (area === 'local') { if (ch.words) SAVED = ch.words.newValue || {}; if (ch.hist) HIST = ch.hist.newValue || {}; }
+    if (area === 'local') {
+      if (ch.words) SAVED = ch.words.newValue || {}; if (ch.hist) HIST = ch.hist.newValue || {};
+      if (ch.known) KNOWN = ch.known.newValue || {}; if (ch.site) SITE = ch.site.newValue || {}; if (ch.mem) MEM = ch.mem.newValue || {};
+    }
   });
   // The site has Chinese and English pages: zh / zh-TW readers get the Chinese ones.
   function site() { return 'https://jpnotes.dev/' + (/^zh/.test(CFG.lang) ? 'zh/' : ''); }
@@ -76,9 +96,9 @@
     '.m{margin:6px 0 6px;color:#d6d7da}.ex{margin:0 0 8px;padding-left:8px;border-left:2px solid #3b4250;font-size:13px}.ex .j{color:#e8e8ea}.ex .t{color:#9aa0a8}' +
     '.q{font-size:12px;margin:0 0 8px}.q a{color:#8fb3ff;text-decoration:none}.q a:hover{text-decoration:underline}' +
     '.f{display:flex;align-items:center;justify-content:space-between;gap:8px}.sv{font:inherit;font-size:13px;padding:3px 10px;border-radius:7px;border:1px solid #4a4e57;background:transparent;color:#e8e8ea;cursor:pointer}.sv.on{background:#e8e8ea;color:#1d1f24;border-color:#e8e8ea}' +
-    '.s{font-size:11px;color:#8a8d94}.s a{color:#8fb3ff;text-decoration:none}' +
-    '@media (prefers-color-scheme:light){.c{background:#fff;color:#1f2329;border-color:#dcdfe5;box-shadow:0 8px 24px rgba(0,0,0,.12)}.r{color:#5f6672}.m{color:#30353d}.ex{border-color:#dcdfe5}.ex .j{color:#1f2329}.ex .t{color:#6b7280}.q a,.s a{color:#1f3a5f}.sv{border-color:#c9cdd4;color:#1f2329}.lv.est{color:#5f6672;border-color:#c9cdd4}.sv.on{background:#1f3a5f;color:#fff;border-color:#1f3a5f}.s{color:#7a808a}}' +
-    '</style><div class="c"><div class="h"><span class="w"></span><span class="r"></span><span class="lv"></span><button type="button" class="sp" title="🔊">🔊</button></div><div class="m"></div><div class="ex"></div><div class="q"></div><div class="f"><button type="button" class="sv"></button><span class="s"></span></div></div>';
+    '.s{font-size:11px;color:#8a8d94}.s a{color:#8fb3ff;text-decoration:none}.g{display:flex;align-items:center;gap:4px}.kn{font:inherit;font-size:12px;border:0;background:none;color:#a9acb3;cursor:pointer;padding:3px 5px;border-radius:6px}.kn:hover{text-decoration:underline}.kn.on{color:#7fd19b}' +
+    '@media (prefers-color-scheme:light){.c{background:#fff;color:#1f2329;border-color:#dcdfe5;box-shadow:0 8px 24px rgba(0,0,0,.12)}.r{color:#5f6672}.m{color:#30353d}.ex{border-color:#dcdfe5}.ex .j{color:#1f2329}.ex .t{color:#6b7280}.q a,.s a{color:#1f3a5f}.sv{border-color:#c9cdd4;color:#1f2329}.lv.est{color:#5f6672;border-color:#c9cdd4}.sv.on{background:#1f3a5f;color:#fff;border-color:#1f3a5f}.s{color:#7a808a}.kn{color:#5f6672}.kn.on{color:#1f7a45}}' +
+    '</style><div class="c"><div class="h"><span class="w"></span><span class="r"></span><span class="lv"></span><button type="button" class="sp" title="🔊">🔊</button></div><div class="m"></div><div class="ex"></div><div class="q"></div><div class="f"><span class="g"><button type="button" class="sv"></button><button type="button" class="kn"></button></span><span class="s"></span></div></div>';
   var $ = function (sel) { return root.querySelector(sel); };
   (document.body || document.documentElement).appendChild(host);
   var cur = null, hideTimer = null, overCard = false;
@@ -145,7 +165,18 @@
     b.textContent = saved ? L('saved') : L('save');
     b.classList.toggle('on', !!saved);
     $('.s').innerHTML = saved ? L('savedNote', { a: '<a href="' + site() + 'words/" target="_blank">', '/a': '</a>' }) : 'jpnotes.dev';
+    // "I know it": the word is never marked again (a saved word is one being learned: no button).
+    var kn = $('.kn'), known = !!KNOWN[k];
+    kn.style.display = saved ? 'none' : '';
+    kn.textContent = known ? L('knowOn') : L('know'); kn.title = L('knowTip');
+    kn.classList.toggle('on', known);
   }
+  $('.kn').addEventListener('click', function () {
+    if (!cur) return;
+    var k = cur.key, K = Object.assign({}, KNOWN);
+    if (K[k]) delete K[k]; else { K[k] = Date.now(); unmark(k); }
+    KNOWN = K; chrome.storage.local.set({ known: K }); render();
+  });
   $('.sv').addEventListener('click', function () {
     if (!cur) return;
     var k = cur.key, e = cur.e, W = Object.assign({}, SAVED), n = Date.now();
@@ -153,6 +184,37 @@
     else W[k] = { t: n, r: e[0] !== k ? e[0] : '', zh: e[1], en: e[2], m: meaning(k, e), lang: CFG.lang, lv: e[3], src: location.hostname.slice(0, 40) };
     SAVED = W; chrome.storage.local.set({ words: W }); render();
   });
+
+  // ─── What the reader probably knows (for hint.js) ───
+  function day() { return Math.floor(Date.now() / 864e5); }
+  function hctx() { return { me: CFG.me || CFG.from || 'N3', today: day(), known: KNOWN, site: SITE, saved: SAVED, mem: MEM, kl: LVX.k }; }
+  function memWrite(fn) {
+    chrome.storage.local.get({ mem: {} }, function (o) {
+      var M = o.mem || {}; fn(M);
+      var ks = Object.keys(M);   // at most 4,000 words: the ones untouched longest go
+      if (ks.length > 4000) ks.sort(function (a, b) { return Math.max(M[a][1], M[a][3]) - Math.max(M[b][1], M[b][3]); }).slice(0, ks.length - 4000).forEach(function (k) { delete M[k]; });
+      MEM = M; chrome.storage.local.set({ mem: M });
+    });
+  }
+  // A lookup counts once the card has stayed up for a moment (a pointer passing over a
+  // word is not one), once a day per word; it also ends the "seen, never looked up" count.
+  var dwell = null;
+  function learnSoon(k) {
+    clearTimeout(dwell);
+    dwell = setTimeout(function () {
+      if (!cur || cur.key !== k || host.style.display !== 'block') return;
+      var d = day(); if (MEM[k] && MEM[k][0] > 0 && MEM[k][1] === d) return;
+      memWrite(function (M) { var m = M[k] || [0, 0, 0, 0]; m[0]++; m[1] = d; m[2] = 0; m[3] = d; M[k] = m; });
+    }, 800);
+  }
+  // Words marked on a page the reader had in front of them: one "seen" a day each.
+  function seenMarked(P) {
+    if (P.seen || P.n < 30 || P !== PAGE) return;
+    if (document.visibilityState !== 'visible') { document.addEventListener('visibilitychange', function once() { document.removeEventListener('visibilitychange', once); seenMarked(P); }); return; }
+    P.seen = true;
+    var d = day(), ks = Object.keys(P.dec).filter(function (k) { return P.dec[k] && !(MEM[k] && MEM[k][3] === d); });
+    if (ks.length) memWrite(function (M) { ks.forEach(function (k) { var m = M[k] || [0, 0, 0, 0]; if (m[3] !== d) { m[2]++; m[3] = d; M[k] = m; } }); });
+  }
 
   // Words looked up (for the popup's daily quiz): last time seen, at most 300.
   var histT = {};
@@ -228,100 +290,215 @@
       var range = document.createRange(); range.setStart(node, off); range.setEnd(node, Math.min(off + hit.len, text.length));
       mark(range);
       var same = cur && cur.key === hit.key && host.style.display === 'block';
-      cur = hit; loadLang().then(render); render(); remember(hit.key);
+      cur = hit; loadLang().then(render); render(); remember(hit.key); learnSoon(hit.key);
       if (!same || lastKey !== hit.key + off) { var rb = range.getBoundingClientRect(); place(rb.left, rb.bottom); }
       lastKey = hit.key + off;
     });
   }
 
-  // ─── Page modes: 标出级别 (colour by level) and 注音 (furigana), from CFG.from up ───
+  // ─── Page modes: 标出级别 (colour by level) and 注音 (furigana) ───
+  // A page is read first (every word, counted), then the words to mark are chosen —
+  // the hardest for this reader until the share asked for is reached (hint.js) — and
+  // only then is the page changed. Content added later is judged by the same line, and
+  // a word keeps its answer for as long as the page lives.
   // Furigana goes over the kanji part only: the dictionary form's kana tail (送り仮名)
   // is stripped from its reading (食べる / たべる → 食 / た), and the surface form's
-  // leading kanji run gets that reading.
+  // leading kanji run gets that reading. A word gets furigana the first two times it
+  // appears on a page; the underline every time.
   function rubyParts(form, key, reading) {
     if (!reading || !KANJI.test(form)) return null;
     var k = key, r = reading;
     while (k.length && r.length && k[k.length - 1] === r[r.length - 1] && !KANJI.test(k[k.length - 1])) { k = k.slice(0, -1); r = r.slice(0, -1); }
     if (!k || !r || !form.startsWith(k)) {
-      var m = form.match(/^[㐀-鿿豈-﫿々]+/);
+      var m = form.match(/^[㐀-鿿豈-﫿々]+/);
       if (!m || m[0] !== k) return null;
     }
     return [k, r, form.slice(k.length)];
   }
   var SKIP = 'script,style,noscript,textarea,input,select,code,pre,rt,rp,ruby,svg,math,[contenteditable=""],[contenteditable="true"]';
-  var annotating = false, mo = null, annT = null;
-  function annotateSoon() { clearTimeout(annT); annT = setTimeout(function () { loadDict().then(function () { annotate(document.body); }); }, 300); }
-  function annotate(rootEl) {
-    if (!rootEl || !(CFG.color || CFG.ruby)) return;
-    annotating = true;
-    var min = LVN[CFG.from] || 3, todo = [];
+  // n / cnt / ent: every word found (what the popup's page line counts); ecnt: the
+  // occurrences that could be marked under the current modes; sc: scores; dec: marked or
+  // not, per word; rb: furigana given so far; done: text nodes already read.
+  function newPage() { return { n: 0, cnt: {}, ecnt: {}, ent: {}, sc: {}, dec: {}, rb: {}, cut: null, nAt: 0, seen: false, busy: false, queue: [], done: new WeakSet() }; }
+  var PAGE = null, mo = null, annT = null;
+  function modes() { return CFG.color || CFG.ruby; }
+  function annotateSoon() {
+    clearTimeout(annT);
+    annT = setTimeout(function () { loadDict().then(function () { if (!modes()) return; if (!PAGE) PAGE = newPage(); pass(PAGE, [document.body]); watch(); }); }, 300);
+  }
+  function textNodes(rootEl, P, out) {
     var w = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, { acceptNode: function (t) {
-      if (!JA.test(t.data)) return NodeFilter.FILTER_REJECT;
+      if (!JA.test(t.data) || P.done.has(t)) return NodeFilter.FILTER_REJECT;
       var p = t.parentElement;
       if (!p || p.closest(SKIP) || p.closest('.jpn-w') || host.contains(p)) return NodeFilter.FILTER_REJECT;
       return NodeFilter.FILTER_ACCEPT;
     } });
-    for (var t = w.nextNode(); t; t = w.nextNode()) todo.push(t);
-    var i = 0;
-    (function chunk() {
-      if (i >= todo.length) { annotating = false; return; }
-      var part = todo.slice(i, i + 100); i += 100;
-      withShards(part.map(function (t) { return t.data; }).join('')).then(function () {
-        annotating = true;
-        part.forEach(function (t) { one(t, min); });
-        setTimeout(chunk, 0);
-      });
-    })();
-    if (!mo && window.MutationObserver) {
-      mo = new MutationObserver(function (ms) {
-        if (annotating || !(CFG.color || CFG.ruby)) return;
-        ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1 && n !== host && !n.classList.contains('jpn-w')) annotate(n); }); });
-      });
-      mo.observe(document.body, { childList: true, subtree: true });
-    }
+    for (var t = w.nextNode(); t; t = w.nextNode()) { P.done.add(t); out.push(t); }
   }
   // A single kanji right after a number is a counter or a date part (1日 にち, 3人 にん):
   // its reading differs from the word alone, so it is neither marked nor looked up.
   var NUM = /[0-9０-９一二三四五六七八九十百千万何数]/;
   function afterNumber(s, i, len) { return len === 1 && i > 0 && NUM.test(s[i - 1]); }
-  function one(node, min) {
-    var s = node.data, out = [], last = 0, i = 0, any = false;
+  // The words of one piece of text. A kana-only match with no JLPT level is left out
+  // altogether: です, なので, a wrong cut across two words — grammar and noise, not
+  // vocabulary. el: could be marked under these modes — a levelled word when levels are
+  // shown, a form with kanji when furigana is on (a word with no level gets furigana but
+  // no colour).
+  function toks(s, colour, ruby) {
+    var out = [], i = 0;
     while (i < s.length) {
       if (!JA.test(s[i])) { i++; continue; }
       var hit = window.jpnLookup(getter, s.slice(i, i + 16));
       if (!hit || afterNumber(s, i, hit.len)) { i++; continue; }
-      // A word with no JLPT level (JMdict only) counts as harder than N1: furigana yes, colour no.
-      var lv = hit.e[3] ? LVN[hit.e[3]] || 5 : 0, colour = CFG.color && !!hit.e[3];
-      if (lv <= min && (colour || (CFG.ruby && KANJI.test(s.slice(i, i + hit.len))))) {
-        var form = s.slice(i, i + hit.len), span = document.createElement('span');
-        span.className = 'jpn-w' + (hit.e[3] ? ' jpn-' + hit.e[3] : '') + (colour ? '' : ' jpn-nc');
-        var rp = CFG.ruby ? rubyParts(form, hit.key, hit.e[0]) : null;
-        if (rp) { var rb = document.createElement('ruby'); rb.className = 'jpn-r'; rb.appendChild(document.createTextNode(rp[0])); var rt = document.createElement('rt'); rt.textContent = rp[1]; rb.appendChild(rt); span.appendChild(rb); if (rp[2]) span.appendChild(document.createTextNode(rp[2])); }
-        else span.textContent = form;
-        if (i > last) out.push(document.createTextNode(s.slice(last, i)));
-        out.push(span); last = i + hit.len; any = true;
-      }
+      var form = s.slice(i, i + hit.len);
+      if (hit.e[3] || KANJI.test(hit.key)) out.push({ i: i, len: hit.len, key: hit.key, e: hit.e, form: form, el: (colour && !!hit.e[3]) || (ruby && KANJI.test(form)) });
       i += hit.len;
     }
-    if (!any || !node.parentNode) return;
-    if (last < s.length) out.push(document.createTextNode(s.slice(last)));
+    return out;
+  }
+  function count(P, tk) {
+    tk.forEach(function (x) { P.n++; P.cnt[x.key] = (P.cnt[x.key] || 0) + 1; if (x.el) P.ecnt[x.key] = (P.ecnt[x.key] || 0) + 1; if (!P.ent[x.key]) P.ent[x.key] = x.e; });
+  }
+  function scoreOf(P, k, c) { return k in P.sc ? P.sc[k] : (P.sc[k] = window.jpnHint.score(k, P.ent[k], c || hctx())); }
+  // Where the line falls: the share is of all the page's words, the candidates are the markable ones.
+  function recut(P) {
+    var c = hctx(), list = Object.keys(P.ecnt).map(function (k) { return { s: scoreOf(P, k, c), n: P.ecnt[k] }; });
+    P.cut = window.jpnHint.cut(list, { auto: CFG.auto, pct: CFG.pct, total: P.n }).cut; P.nAt = P.n;
+  }
+  function chosen(P, k) { return k in P.dec ? P.dec[k] : (P.dec[k] = scoreOf(P, k) > 0 && P.sc[k] >= P.cut); }
+  function pass(P, roots) {
+    if (P !== PAGE) return;
+    if (P.busy) { P.queue = P.queue.concat(roots); return; }
+    P.busy = true;
+    var nodes = [], plan = [], i = 0;
+    roots.forEach(function (r) { if (r && r.isConnected) textNodes(r, P, nodes); });
+    (function chunk() {
+      if (P !== PAGE) return;
+      if (i >= nodes.length) return apply(0);
+      var part = nodes.slice(i, i + 100); i += 100;
+      withShards(part.map(function (t) { return t.data; }).join('')).then(function () {
+        if (P !== PAGE) return;
+        part.forEach(function (t) { var s = t.data, tk = toks(s, CFG.color, CFG.ruby); if (tk.length) { plan.push([t, s, tk]); count(P, tk); } });
+        setTimeout(chunk, 0);
+      });
+    })();
+    function apply(j) {
+      if (P !== PAGE) return;
+      // The line is drawn once the page has been read, and again only when the page has
+      // doubled (an endless feed); words already answered keep their answer.
+      if (j === 0 && (P.cut === null || P.n >= P.nAt * 2)) recut(P);
+      for (var end = Math.min(j + 150, plan.length); j < end; j++) wrap(P, plan[j][0], plan[j][1], plan[j][2]);
+      if (j < plan.length) return setTimeout(function () { apply(j); }, 0);
+      P.busy = false; seenMarked(P);
+      if (P.queue.length) { var q = P.queue; P.queue = []; pass(P, q); }
+    }
+  }
+  function watch() {
+    if (mo || !window.MutationObserver) return;
+    mo = new MutationObserver(function (ms) {
+      var P = PAGE, add = [];
+      if (!P || !modes()) return;
+      ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1 && n !== host && !n.closest('.jpn-w')) add.push(n); }); });
+      if (add.length) pass(P, add);
+    });
+    mo.observe(document.body, { childList: true, subtree: true });
+  }
+  function wrap(P, node, s, tk) {
+    if (!node.parentNode || node.data !== s) return;
+    var out = [], last = 0;
+    function plain(a, b) { var t = document.createTextNode(s.slice(a, b)); P.done.add(t); out.push(t); }
+    tk.forEach(function (x) {
+      if (!x.el || !chosen(P, x.key)) return;
+      var colour = CFG.color && !!x.e[3], rp = null;
+      if (CFG.ruby && (P.rb[x.key] || 0) < 2) { rp = rubyParts(x.form, x.key, x.e[0]); if (rp) P.rb[x.key] = (P.rb[x.key] || 0) + 1; }
+      if (!colour && !rp) return;
+      var span = document.createElement('span');
+      span.className = 'jpn-w' + (x.e[3] ? ' jpn-' + x.e[3] : '') + (colour ? '' : ' jpn-nc');
+      span.setAttribute('data-jpn', x.key);
+      if (rp) { var rb = document.createElement('ruby'); rb.className = 'jpn-r'; rb.appendChild(document.createTextNode(rp[0])); var rt = document.createElement('rt'); rt.textContent = rp[1]; rb.appendChild(rt); span.appendChild(rb); if (rp[2]) span.appendChild(document.createTextNode(rp[2])); }
+      else span.textContent = x.form;
+      if (x.i > last) plain(last, x.i);
+      out.push(span); last = x.i + x.len;
+    });
+    if (!last) return;
+    if (last < s.length) plain(last, s.length);
     var frag = document.createDocumentFragment(); out.forEach(function (n) { frag.appendChild(n); });
     node.parentNode.replaceChild(frag, node);
   }
+  function unwrap(sp) {
+    var t = ''; sp.childNodes.forEach(function (c) { t += c.nodeName === 'RUBY' ? c.firstChild.data : c.textContent; });
+    var tn = document.createTextNode(t); if (PAGE) PAGE.done.add(tn);
+    sp.replaceWith(tn);
+  }
+  // One word off the page (the reader said they know it).
+  function unmark(k) {
+    if (PAGE) PAGE.dec[k] = false;
+    document.querySelectorAll('span.jpn-w').forEach(function (sp) { if (sp.getAttribute('data-jpn') === k) unwrap(sp); });
+  }
   function unannotate() {
-    annotating = true;
-    document.querySelectorAll('span.jpn-w').forEach(function (sp) {
-      var t = ''; sp.childNodes.forEach(function (c) { t += c.nodeName === 'RUBY' ? c.firstChild.data : c.textContent; });
-      sp.replaceWith(document.createTextNode(t));
-    });
+    PAGE = null;
+    document.querySelectorAll('span.jpn-w').forEach(unwrap);
     document.body.normalize();
-    annotating = false;
   }
 
+  // ─── The popup's page line: how many words, which levels, how many probably unknown ───
+  function stats(P, on) {
+    // unk: how many of the words the reader is expected not to know (the scores are
+    // chances); above: words clearly over their level — a fifth of the page makes it hard.
+    var lv = { N5: 0, N4: 0, N3: 0, N2: 0, N1: 0, x: 0 }, unk = 0, above = 0, marked = 0, c = hctx();
+    Object.keys(P.cnt).forEach(function (k) {
+      var n = P.cnt[k], l = P.ent[k][3], s = scoreOf(P, k, c);
+      lv[l in lv ? l : 'x'] += n;
+      unk += n * Math.min(1, s); if (s >= 0.7) above += n;
+      if (on && P.ecnt[k] && chosen(P, k)) marked += P.ecnt[k];
+    });
+    return { n: P.n, lv: lv, unk: Math.round(unk), hard: P.n > 0 && above / P.n > 0.2, marked: marked, on: on, auto: CFG.auto, pct: CFG.pct };
+  }
+  // The same count without touching the page (page modes off).
+  function survey(done) {
+    loadDict().then(function () {
+      var P = newPage(), nodes = [], i = 0;
+      textNodes(document.body, P, nodes);
+      (function chunk() {
+        if (i >= nodes.length) return done(stats(P, false));
+        var part = nodes.slice(i, i + 200); i += 200;
+        withShards(part.map(function (t) { return t.data; }).join('')).then(function () { part.forEach(function (t) { count(P, toks(t.data, true, true)); }); setTimeout(chunk, 0); });
+      })();
+    });
+  }
+  chrome.runtime.onMessage.addListener(function (m, sender, reply) {
+    if (!m || m.op !== 'page' || window !== window.top) return;
+    if (!modes()) { survey(reply); return true; }
+    // Marking may be under way (or about to start again after a setting changed): answer when it is done.
+    (function wait(n) {
+      var P = PAGE;
+      if (P && P.cut !== null && !P.busy) return reply(stats(P, true));
+      if (n > 50) return P ? reply(stats(P, P.cut !== null)) : survey(reply);
+      setTimeout(function () { wait(n + 1); }, 100);
+    })(0);
+    return true;
+  });
+
   // ─── On jpnotes.dev: hand the saved words to the site's word list ───
+  function onSite() { return location.hostname === 'jpnotes.dev' || (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === '8765'); }
+  // The other way round: which words the site's list holds (1 learning, 2 mastered), for
+  // hint.js — read when a site page opens and again when it is left. Nothing is sent.
+  function pullSite() {
+    if (!onSite()) return;
+    function read() {
+      var s = null, S = {};
+      try { s = JSON.parse(localStorage.getItem('jp_quiz_v1')); } catch (e) {}
+      var W = (s && s.words) || {};
+      Object.keys(W).sort().forEach(function (k) { if (W[k] && W[k].t > 0) S[k] = W[k].ok ? 2 : 1; });
+      var old = {}; Object.keys(SITE).sort().forEach(function (k) { old[k] = SITE[k]; });
+      if (JSON.stringify(S) === JSON.stringify(old)) return;
+      SITE = S; try { chrome.storage.local.set({ site: S }); } catch (e) {}
+    }
+    read();
+    window.addEventListener('pagehide', read);
+  }
   function mergeIntoSite() {
-    var siteHost = location.hostname === 'jpnotes.dev' || (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === '8765');
-    if (!siteHost) return;
+    if (!onSite()) return;
     var pend = Object.keys(SAVED).filter(function (k) { return SAVED[k].t > 0 && !SAVED[k].done; });
     if (!pend.length) return;
     var K = 'jp_quiz_v1', s = null;
