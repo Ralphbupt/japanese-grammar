@@ -6,8 +6,8 @@
  * once a day; lookups never go to the network, so no word or page is ever sent.
  * Content scripts ask for one shard at a time: { op: 'shard', b: '3f' } → the shard
  * object, or null while it isn't downloaded (they fall back to the core).
- * Also here: the bundled data files for content scripts, the keyboard shortcut and the
- * "off" badge. */
+ * Also here: the bundled data files for content scripts, the keyboard shortcut, the
+ * "off" badge and the quick-start tab after a fresh install. */
 var BASE = 'https://audio.jpnotes.dev/ext/dict/';
 var DB = null, MEM = {}, busy = false;
 
@@ -72,7 +72,17 @@ function file(f) {
 function badge() { chrome.storage.sync.get({ on: true }, function (o) { try { chrome.action.setBadgeText({ text: o.on ? '' : 'off' }); chrome.action.setBadgeBackgroundColor({ color: '#6b7280' }); } catch (e) {} }); }
 chrome.commands.onCommand.addListener(function (c) { if (c === 'toggle-hover') chrome.storage.sync.get({ on: true }, function (o) { chrome.storage.sync.set({ on: !o.on }); }); });
 chrome.storage.onChanged.addListener(function (ch, area) { if (area === 'sync' && ch.on) badge(); });
-chrome.runtime.onInstalled.addListener(function () { update(); badge(); chrome.alarms.create('dict', { periodInMinutes: 24 * 60 }); });
+// A fresh install opens the quick start on the site once (the reader tries the card there).
+// Not on updates, and not for an unpacked copy loaded by a developer (or the tests).
+function welcomeUrl() {
+  var zh = /^zh\b/i.test(chrome.i18n.getUILanguage() || '');
+  return 'https://jpnotes.dev/' + (zh ? 'zh/' : '') + 'extension/welcome/?utm_source=ext&utm_medium=install';
+}
+function openWelcome() { chrome.tabs.create({ url: welcomeUrl() }); }
+chrome.runtime.onInstalled.addListener(function (d) {
+  update(); badge(); chrome.alarms.create('dict', { periodInMinutes: 24 * 60 });
+  if (d && d.reason === 'install') chrome.management.getSelf(function (me) { if (!me || me.installType !== 'development') openWelcome(); });
+});
 chrome.runtime.onStartup.addListener(function () { update(); badge(); });
 chrome.alarms.onAlarm.addListener(function (a) { if (a.name === 'dict') update(); });
 chrome.runtime.onMessage.addListener(function (m, sender, reply) {

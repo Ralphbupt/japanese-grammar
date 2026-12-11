@@ -1,17 +1,17 @@
 # Chrome Web Store listing
 
-Version 0.6.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
+Version 0.7.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
 
 Category: Education. Default language: English. The name and short description come from `src/_locales/` (en, zh_CN, zh_TW, vi, ko), so the store shows them in the reader's language by itself; the long description and screenshots are entered per language in the dashboard — English and Chinese (Simplified) below, the other three fall back to English.
 Privacy policy URL: https://jpnotes.dev/about/#extension-privacy
-Homepage: https://jpnotes.dev/
+Homepage: https://jpnotes.dev/extension/ (noindex and without an install button until `EXT_STORE_URL` in build.js holds the listing's address — set it the day the listing goes live, then push)
 Single purpose (asked by the store): "Look up Japanese words on web pages with their JLPT level, and save them to a jpnotes.dev word list."
 Permission justification
 - Host permissions (all sites): "The extension looks up the Japanese word under the mouse pointer on whatever page the user is reading, and (when the user turns it on) marks JLPT words and adds furigana on that page. Text is processed locally and never sent anywhere."
 - storage: "Keeps the user's settings and the words they save."
 - alarms: "Checks once a day whether a new version of the dictionary is available."
 - Host permission https://audio.jpnotes.dev/*: "Downloads the full offline dictionary (static files) once and its updates; no user data is sent."
-Data usage: does not collect or transmit any user data (tick "not collected" for every category).
+Data usage: does not collect or transmit any user data (tick "not collected" for every category). After a fresh install the extension opens `https://jpnotes.dev/extension/welcome/` once (an ordinary visit to the site; reviewers may ask — it is the quick start), and on jpnotes.dev pages only it marks the page with its version (`<html data-jpext>`), so the site can say "installed".
 
 ## English
 
@@ -111,4 +111,4 @@ What 10ten has and this does not: pitch accent, era / unit conversion, WaniKani 
 5. Distribution: public, all regions. Review usually asks about the all-sites host permission — the justification above is the answer.
 6. After it is published: put the store link on `/about/` and in the site's word-list page, and tell readers who asked.
 
-Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 39 checks), rebuild the zip.
+Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 48 checks), rebuild the zip.

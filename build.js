@@ -24,6 +24,9 @@ const GRAMMAR_DIRS = [
 const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
 // Sidebar by level: each level's name and its row of pages ([kind, zh, en,
 // path when not /{level}-{kind}/]); "cards" are grammar flashcards.
+// The browser extension's Chrome Web Store listing. Empty = not published yet: /extension/ is
+// built but noindex, out of the sitemap and the footer, and says so instead of an install button.
+const EXT_STORE_URL = "";
 const SB_LV_NAME = { N5: ["入门", "Beginner"], N4: ["初级", "Elementary"], N3: ["中级", "Intermediate"], N2: ["中高级", "Upper-intermediate"], N1: ["高级", "Advanced"] };
 const SB_KINDS = [["practice", "练习题", "Practice"], ["listening", "听力", "Listening"], ["reading", "阅读", "Reading"], ["mock-test", "模拟题", "Mock tests"],
   ["cards", "语法卡片", "Grammar cards"], ["grammar-audio", "语法听读", "Grammar audio"], ["past-exam-grammar", "真题语法", "Past-test grammar", (l) => `jlpt-${l}-past-exam-grammar/`]];
@@ -165,7 +168,7 @@ const listenLine = (level) => {
   const zh = side("zh"), en = side("en");
   return zh || en ? `<p class="listen-line">${zh ? `<span class="lang-zh">🎧 通勤、走路时也能学：${zh}</span>` : ""}${en ? `<span class="lang-en">🎧 Study on the go: ${en}</span>` : ""}</p>` : "";
 };
-const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past", "speak", "survey", "messages"]);
+const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past", "speak", "survey", "messages", "extension/welcome"]);
 const commentBox = (id, kind, has) => NOTES_SRC && !has && /^[a-z0-9][a-z0-9-]{1,60}$/.test(id) ? `<div class="jp-nt jp-nt-page jp-nt-cm" id="discuss" data-nt="p:${id}" data-fb="${kind}"></div>` : "";
 const NOTES_ORIGIN = NOTES_SRC ? " " + new URL(NOTES_SRC).origin : "";
 const NOTES_LOADER = NOTES_SRC ? `<script src="${NOTES_SRC}" defer></script>` : "";
@@ -3154,7 +3157,8 @@ async function main() {
       <a href="${SITE_PATH}about/"><span class="lang-zh">关于</span><span class="lang-en">About</span></a>
       <a href="${SITE_PATH}changelog/"><span class="lang-zh">更新日志</span><span class="lang-en">What's new</span></a>
       <span class="lang-zh"><a href="${podcastUrl(false, "footer")}" target="_blank">播客</a></span><span class="lang-en"><a href="${podcastUrl(true, "footer")}" target="_blank">Podcast</a></span>
-      <a href="${SITE_PATH}contact/"><span class="lang-zh">联系我们</span><span class="lang-en">Contact</span></a>
+${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">浏览器插件</span><span class="lang-en">Browser extension</span></a>
+` : ""}      <a href="${SITE_PATH}contact/"><span class="lang-zh">联系我们</span><span class="lang-en">Contact</span></a>
       <a href="#feedback" class="fb-open"><span class="lang-zh">💬 评论 / 反馈</span><span class="lang-en">💬 Comments &amp; feedback</span></a>
     </nav>
     <nav class="sf-legal" aria-label="legal">
@@ -3731,7 +3735,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", "messages", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -6296,6 +6300,128 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       console.log("  Generated dist/survey/ (reader survey)");
     }
 
+    // /extension/ and /extension/welcome/ (2026-12-11): what the browser extension does and
+    // where to get it, and the page the extension opens once after it is installed (the
+    // reader tries it there: site/ext-page.js ticks the steps). Until EXT_STORE_URL is
+    // set the first is noindex, unlinked, out of the sitemap, and says "not in the store
+    // yet"; the welcome page is always noindex. Pictures are cut from extension/store-shots/.
+    {
+      const EP_JS = fs.readFileSync(path.join(__dirname, "site", "ext-page.js"), "utf-8");
+      fs.writeFileSync(path.join(__dirname, "dist", "ext-page.js"), EP_JS, "utf-8");
+      const epHash = require("crypto").createHash("md5").update(EP_JS).digest("hex").slice(0, 8);
+      const shots = path.join(__dirname, "extension", "store-shots"), imgDir = path.join(__dirname, "dist", "images", "ext");
+      fs.mkdirSync(imgDir, { recursive: true });
+      const CUT = { left: 154, top: 96, width: 972, height: 410 };   // the article in the 1280×800 store pictures
+      const IMG = {};
+      for (const [name, src, cut, w] of [
+        ["hover-en", "1-hover-en.png", CUT], ["hover-zh", "1-hover-zh.png", CUT], ["marks", "2-levels-furigana-en.png", CUT],
+        ["popup-en", "3-popup-en.png", { left: 700, top: 0, width: 420, height: 800 }], ["popup-zh", "3-popup-zh.png", { left: 700, top: 0, width: 420, height: 800 }],
+        ["words-en", "4-wordlist-en.png", null, 1000], ["words-zh", "4-wordlist-zh.png", null, 1000],
+      ]) {
+        let im = sharp(path.join(shots, src));
+        if (cut) im = im.extract(cut);
+        if (w) im = im.resize({ width: w });
+        const { data, info } = await im.webp({ quality: 82 }).toBuffer({ resolveWithObject: true });
+        fs.writeFileSync(path.join(imgDir, `${name}.webp`), data);
+        IMG[name] = { w: info.width, h: info.height, v: require("crypto").createHash("md5").update(data).digest("hex").slice(0, 8) };
+      }
+      const img = (name, alt, cls) => `<img${cls ? ` class="${cls}"` : ""} src="${SITE_PATH}images/ext/${name}.webp?v=${IMG[name].v}" width="${IMG[name].w}" height="${IMG[name].h}" alt="${alt}" loading="lazy" decoding="async">`;
+      const LV_CHIPS = `<ul class="ext-lv" aria-hidden="true">${[["N5", "#b9ecd0"], ["N4", "#b8dcff"], ["N3", "#ffe072"], ["N2", "#ffbe94"], ["N1", "#dcc2ff"]].map(([l, c]) => `<li style="background:${c}">${l}</li>`).join("")}</ul>`;
+      const epCss = `<style>#ext-app{margin-top:.4rem}#ext-app:not([data-ext=on]) .ext-when-on,#ext-app:not([data-ext=off]) .ext-when-off,#ext-app[data-ext=on] .ext-get{display:none}
+.ext-cta{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.2rem;margin:1.1rem 0 .3rem}.ext-btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;font-size:1.05rem;padding:.7rem 1.4rem;border-radius:10px;background:var(--ui);color:var(--ui-on);border:1px solid var(--ui);text-decoration:none}.ext-btn:hover{filter:brightness(1.1);color:var(--ui-on)}
+.ext-soon{display:inline-block;padding:.65rem 1.1rem;border-radius:10px;border:1px dashed var(--border);background:var(--card-bg);font-weight:600}.ext-ok{display:inline-block;padding:.65rem 1.1rem;border-radius:10px;background:var(--ui-soft);font-weight:600}.ext-warn{padding:.7rem 1rem;border-radius:var(--radius);border:1px solid var(--border);background:var(--chip-bg);line-height:1.7}
+.ext-sub{color:var(--text-muted);font-size:.88rem;line-height:1.7;margin:.2rem 0 0}
+.ext-f{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1.4rem 2.4rem;align-items:center;margin:2.8rem 0}.ext-f:nth-of-type(even) figure{order:-1}.ext-f h2{font-size:1.3rem;margin:0 0 .6rem;border:0;padding:0}.ext-f p,.ext-f li,.ext-more li,.ext-more p,.ext-steps p,.ext-steps li li{line-height:1.8}.ext-f ul{padding-left:1.2rem;margin:.5rem 0 0}
+.ext-f figure{margin:0}.ext-f img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:var(--radius);background:#fff}.ext-f img.tall{max-width:290px;margin:0 auto}
+@media(max-width:820px){.ext-f{grid-template-columns:1fr;margin:2rem 0}.ext-f:nth-of-type(even) figure{order:0}}
+.ext-lv{display:flex;flex-wrap:wrap;gap:.4rem;margin:.7rem 0 0!important;padding:0!important;list-style:none}.ext-lv li{font:700 .72rem/1 system-ui,sans-serif;letter-spacing:.04em;color:#16203a;border-radius:3px;padding:.32em .5em .26em}
+.ext-more h2{font-size:1.2rem;margin:2.4rem 0 .6rem}.ext-more h3{font-size:1rem;margin:1.2rem 0 .2rem}.ext-more h3+p{margin-top:0}
+.ext-steps{list-style:none;counter-reset:s;padding:0;margin:1.4rem 0 0}.ext-steps>li{counter-increment:s;position:relative;padding:0 0 1.6rem 2.9rem;border-left:0}.ext-steps>li::before{content:counter(s);position:absolute;left:0;top:.05rem;width:1.9rem;height:1.9rem;display:grid;place-items:center;border-radius:50%;background:var(--chip-bg);font-weight:700;font-size:.95rem}
+.ext-steps>li.done::before{content:"✓";background:var(--ui);color:var(--ui-on)}.ext-steps h2{font-size:1.15rem;margin:0 0 .3rem;border:0;padding:0;line-height:1.9rem}.ext-steps p{margin:.2rem 0 .5rem}.ext-steps ul{margin:.3rem 0 .5rem;padding-left:1.2rem}
+#ext-try{margin:.8rem 0 .2rem;padding:1.3rem 1.4rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:1.3rem;line-height:2.5}#ext-try p{margin:0}
+.ext-ico{vertical-align:-3px;border-radius:4px}
+kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid var(--border);border-bottom-width:2px;border-radius:5px;background:var(--card-bg)}</style>`;
+      const live = !!EXT_STORE_URL;
+      const ICO = `<img class="ext-ico" src="${SITE_PATH}favicon-48.png" width="18" height="18" alt="jpnotes">`;   // the toolbar icon, as a picture (text would get the extension's own furigana)
+      const meta = {
+        en: { title: "jpnotes Extension — JLPT Hover Dictionary & Furigana for Chrome", desc: "A free Chrome extension for reading real Japanese: hover over a word for its reading, meaning and JLPT level, get furigana only where you need it, and save words to your jpnotes word list.",
+          h1: "Read real Japanese with a JLPT hover dictionary", crumb: "Browser extension",
+          lead: "The jpnotes extension works on any web page. Hover over a word to see its reading, meaning and JLPT level; get furigana only on the words you probably don't know; save words to your jpnotes word list. It is free, and nothing you read leaves your browser." },
+        zh: { title: "jpnotes 浏览器插件 | 悬停查词、JLPT 级别、注音（Chrome）", desc: "免费的 Chrome 插件，用来读真实的日语网页：鼠标停在词上就看到读音、释义和 JLPT 级别，只给你大概不认识的词加注音，查到的词一键存进 jpnotes 生词本。",
+          h1: "读真实的日语网页：带 JLPT 级别的悬停词典", crumb: "浏览器插件",
+          lead: "jpnotes 插件在任何网页上都能用。鼠标停在词上，就看到读音、释义和 JLPT 级别；注音只加在你大概不认识的词上；查到的词可以存进 jpnotes 生词本。免费，你看的内容不会离开浏览器。" },
+      };
+      const wmeta = {
+        en: { title: "jpnotes Extension — Quick Start", desc: "The jpnotes browser extension is installed: try the hover dictionary here and set it up in a minute.", h1: "It's installed. Try it right here", crumb: "Quick start",
+          lead: "Four small steps, about a minute. Each one gets a tick when you've done it." },
+        zh: { title: "jpnotes 插件 | 上手指南", desc: "jpnotes 浏览器插件已装好：在这一页试试悬停查词，一分钟设置好。", h1: "插件装好了，就在这一页试一下", crumb: "上手指南",
+          lead: "四小步，大约一分钟。做完一步，前面会打上勾。" },
+      };
+      for (const lang of PAGE_LANGS) {
+        const en = lang.code === "en", L = lang.code, T = (zh, e) => (en ? e : zh), base = `${SITE_PATH}${lang.dir}`;
+        const crumbs = (v, extra) => JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, ...extra.map(([name, item], i) => ({ "@type": "ListItem", position: i + 2, name, item }))] },
+          ...(live && v.id === "extension" ? [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "jpnotes — JLPT Hover Dictionary & Furigana", applicationCategory: "BrowserApplication", operatingSystem: "Chrome", url: v.url, installUrl: EXT_STORE_URL, inLanguage: lang.htmlLang, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }] : [])]).replace(/</g, "\\u003c");
+        // ── /extension/ ──
+        const cta = `<div class="ext-cta ext-get">${live
+          ? `<a class="ext-btn" href="${EXT_STORE_URL}" target="_blank" rel="noopener" data-ext-install="page">${T("添加到 Chrome（免费）", "Add to Chrome — free")}</a>`
+          : `<span class="ext-soon">${T("还没上架 Chrome 应用商店", "Not in the Chrome Web Store yet")}</span>`}</div>
+<div class="ext-cta ext-when-on"><span class="ext-ok">✓ ${T("已安装", "Installed")} <span data-ext-ver></span></span><a href="${base}extension/welcome/">${T("看上手指南 →", "Open the quick start →")}</a></div>
+<p class="ext-sub ext-get">${live ? "" : T("上架后，安装按钮会出现在这里。", "The install button will be here once it is.") + " "}${T("支持 Chrome、Edge、Brave 等电脑版 Chromium 浏览器。界面和释义：简体中文、繁體中文、English、Tiếng Việt、한국어。", "For Chrome, Edge, Brave and other desktop Chromium browsers. Interface and meanings in English, 简体中文, 繁體中文, Tiếng Việt and 한국어.")}</p>`;
+        const body = `${epCss}<div id="ext-app" data-page="page">${cta}
+<section class="ext-f"><div><h2>${T("鼠标一停，答案就在", "Hover over a word, get the answer")}</h2>
+<p>${T("读音、释义、JLPT 级别、一句例句，还有一道用到这个词的 jpnotes 练习题。变形也认得：行かなかった 会按 行く 来查。", "Reading, meaning, JLPT level, an example sentence, and a jpnotes practice question that uses the word. Conjugated forms are understood: 行かなかった is looked up as 行く.")}</p>
+<ul><li>${T("约 29 万词的完整词典，下载一次后离线可用", "About 290,000 words; works offline after the first download")}</li><li>${T("觉得卡片太多？可以设成按住 Shift、Alt 或 Ctrl 才出", "Too many pop-ups? Have the card appear only while you hold Shift, Alt or Ctrl")}</li><li>${T("一个快捷键开关，不想用的网站可以单独关闭", "One shortcut turns it on and off, and you can switch it off per site")}</li></ul></div>
+<figure>${img("hover-" + L, T("悬停在「期待されて」上出现的卡片：读音、N3、释义、例句", "The card over 期待されて: reading, N3, meaning and an example sentence"))}</figure></section>
+<section class="ext-f"><div><h2>${T("只在需要的地方提示", "Help only where you need it")}</h2>
+<p>${T("打开「标出级别」或「注音」，插件会标出这一页的一部分词，最难的优先。标多少由你定：拖滑块，或者交给「自动」，它只标你大概不认识的词，依据是你在学的级别、查过和存过的词，以及你的 jpnotes 生词本。", "Turn on Mark levels or Furigana and the extension marks a share of the page's words, hardest first. You choose how much: drag the slider, or leave it on Auto, which marks only the words you probably don't know, judged from the level you study for, the words you looked up and saved, and your jpnotes word list.")}</p>
+<p>${T("在卡片上点「已会」，这个词以后不再标出。颜色和本站一致：", "Press “I know it” on a card and that word is never marked again. The colours are the ones this site uses:")}</p>${LV_CHIPS}</div>
+<figure>${img("marks", T("一篇新闻：自动模式下，只有较难的词带下划线和注音", "A news article on Auto: only the harder words carry an underline and furigana"))}</figure></section>
+<section class="ext-f"><div><h2>${T("读之前，先看这一页有多难", "See how hard a page is before you read it")}</h2>
+<p>${T("点工具栏图标：这一页各级别的词占多少，你大概认识其中百分之几。同一个面板里还有今天查过的词的小测验。", "Click the toolbar icon: the page's words by JLPT level, and the share you probably know. The same panel has a short quiz on the words you looked up today.")}</p></div>
+<figure>${img("popup-" + L, T("工具栏面板：提示多少、这一页的级别分布、今天的小测验", "The toolbar panel: how much help, the page's words by level, today's quiz"), "tall")}</figure></section>
+<section class="ext-f"><div><h2>${T("查到的词，进你的生词本", "The words you find go to your word list")}</h2>
+<p>${T("在卡片上点「＋ 生词本」。下次打开 jpnotes.dev，这些词已经在<a href=\"" + base + "words/\">生词本</a>里，按间隔复习；登录的话会同步到你的其他设备。", "Press “＋ Word list” on a card. The next time you open jpnotes.dev the words are in your <a href=\"" + base + "words/\">word list</a>, ready for spaced review; if you are signed in they sync to your other devices.")}</p></div>
+<figure>${img("words-" + L, T("jpnotes 生词本里从网页上存下的词", "Words saved from a web page, in the jpnotes word list"))}</figure></section>
+<div class="ext-more">
+<h2>${T("隐私", "Privacy")}</h2>
+<ul><li>${T("查词、标注、注音都在你的浏览器里完成。你看的网页、网址和查过的词不会发给本站，也不会发给任何人。", "Lookups, marks and furigana all happen in your browser. The pages you read, their addresses and the words you look up are never sent to this site or to anyone else.")}</li>
+<li>${T("插件里没有统计代码。它只在本机记着你查过、存过、标为「已会」的词，用来决定该提示哪些词。", "The extension has no analytics. On your device it remembers the words you looked up, saved or marked “I know it”, to decide which words to give a hint for.")}</li>
+<li>${T("完整说明：", "The full text: ")}<a href="${base}about/#extension-privacy">${T("浏览器插件的隐私", "Browser extension privacy")}</a></li></ul>
+<h2>${T("常见问题", "Questions")}</h2>
+<h3>${T("要钱吗？", "Is it free?")}</h3><p>${T("不要钱，也不需要注册账号。", "Yes. No account is needed either.")}</p>
+<h3>${T("支持哪些浏览器？", "Which browsers does it work in?")}</h3><p>${T("电脑上的 Chrome、Edge、Brave 等 Chromium 浏览器。Firefox、Safari 和手机浏览器暂时不支持。", "Chrome, Edge, Brave and other Chromium browsers on a computer. Not Firefox, Safari or phone browsers for now.")}</p>
+<h3>${T("和别的悬停词典有什么不同？", "How is it different from other hover dictionaries?")}</h3><p>${T("10ten、Yomitan 这类通用词典做得很好。这个插件是给备考 JLPT 的人做的：每个词标出级别，只提示超出你水平的词，存下的词直接进入带复习安排的生词本，还能跳到用到这个词的练习题。", "General dictionaries such as 10ten and Yomitan are very good. This one is made for people studying for the JLPT: every word shows its level, hints go only to words above your level, saved words land in a word list with spaced review, and a card links to a practice question that uses the word.")}</p>
+<h3>${T("级别准吗？", "How reliable are the levels?")}</h3><p>${T("JLPT 官方不公布词表。级别来自学习者普遍使用的 Jonathan Waller 词表；不在词表里的词按本站题库估算，显示为「约 N2」。", "The JLPT publishes no official word lists. Levels come from Jonathan Waller's lists, the ones learners commonly use; a word outside them shows a level estimated from this site's questions, marked “~N2”.")}</p>
+<h2>${T("来源", "Credits")}</h2>
+<p>${T("词典：", "Dictionary: ")}<a href="https://www.edrdg.org/jmdict/j_jmdict.html" rel="noopener">JMdict</a> (EDRDG, CC BY-SA 4.0)${T("。JLPT 级别：", ". JLPT levels: ")}Jonathan Waller, <a href="http://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a> (CC BY)${T("。JLPT 核心词的中文释义由本站编写。", ". The Chinese meanings of the JLPT core words are written by this site.")}</p>
+</div></div><script src="${SITE_PATH}ext-page.js?v=${epHash}" defer></script>`;
+        const v = langVariant("extension", lang), m = meta[L];
+        writeLangPage("extension", lang, localizePage(renderQuiz(lang, { ...m, nav: "", ogImage: "og-image.png", noindex: !live, body, about: "", schema: crumbs(v, [[m.crumb, v.url]]) }, v, "", null), lang, localizedPageIds));
+        // ── /extension/welcome/ ──
+        const wm = wmeta[L], wv = langVariant("extension/welcome", lang);
+        const wbody = `${epCss}<div id="ext-app" data-page="welcome">
+<p class="ext-warn ext-when-off">${T("这一页没有检测到插件。刚装好的话，刷新一下这一页；还没装的话，", "This page can't see the extension. If you have just installed it, reload this page; if you haven't installed it yet, ")}<a href="${base}extension/">${T("先看看它能做什么", "see what it does")}</a>${T("。", ".")}</p>
+<p class="ext-when-on"><span class="ext-ok">✓ ${T("插件正在这一页上运行", "The extension is running on this page")} <span data-ext-ver></span></span></p>
+<ol class="ext-steps">
+<li data-step="hover"><h2>${T("把鼠标停在一个词上", "Rest the mouse on a word")}</h2><p>${T("在下面这段话里随便挑一个词，停半秒，卡片就出来：读音、释义、JLPT 级别。", "Pick any word in the text below and wait half a second. A card comes up with its reading, meaning and JLPT level.")}</p>
+<div id="ext-try" lang="ja"><p>週末、友だちと京都へ旅行に行きました。紅葉の季節だったので、有名な寺はどこも観光客で混雑していました。それでも、静かな庭園を眺めながらお茶を飲む時間は、とても贅沢に感じられました。伝統を守り続ける職人の話も聞けて、忘れられない思い出になりました。</p></div></li>
+<li data-step="pin"><h2>${T("把图标固定到工具栏", "Pin the icon to the toolbar")}</h2><p>${T("点浏览器右上角的拼图图标，再点 jpnotes 旁边的图钉。" + ICO + " 就会一直留在工具栏上。", "Click the puzzle-piece icon at the top right of the browser, then the pin next to jpnotes. The " + ICO + " icon then stays on the toolbar.")}</p></li>
+<li data-step="marks"><h2>${T("告诉它你的级别，再打开标注", "Tell it your level, then turn on the marks")}</h2><p>${T("点 " + ICO + " 图标，选「我在学的级别」，然后打开「标出级别」或「注音」。上面那段话里，超出你水平的词会带上下划线和假名。", "Click the " + ICO + " icon, choose “I'm studying for”, then switch on Mark levels or Furigana. In the text above, the words beyond your level get an underline and a reading.")}</p>
+<p>${T("标多少可以调：「自动」只标你大概不认识的词，也可以关掉自动，自己拖滑块。颜色对应级别：", "You can change how much is marked: Auto marks only the words you probably don't know, or switch Auto off and drag the slider. Each colour is a level:")}</p>${LV_CHIPS}</li>
+<li data-step="save"><h2>${T("存一个词", "Save a word")}</h2><p>${T("在卡片上点「＋ 生词本」。这个词会出现在你的 jpnotes <a href=\"" + base + "words/\">生词本</a>里，到时间会提醒你复习。已经认识的词点「已会」，以后不再标出。", "Press “＋ Word list” on a card. The word appears in your jpnotes <a href=\"" + base + "words/\">word list</a> and comes up for review when it is due. For a word you already know, press “I know it” and it is never marked again.")}</p></li>
+</ol>
+<div class="ext-more"><h2>${T("还可以这样用", "Good to know")}</h2>
+<ul><li>${T("<kbd>Alt</kbd> + <kbd>J</kbd>（Mac 是 <kbd>⌥</kbd> + <kbd>J</kbd>）：开关悬停查词。", "<kbd>Alt</kbd> + <kbd>J</kbd> (<kbd>⌥</kbd> + <kbd>J</kbd> on a Mac) turns the hover dictionary on and off.")}</li>
+<li>${T("卡片出得太勤？在面板的「查词方式」里改成按住 Shift、Alt 或 Ctrl 才出。", "Cards coming up too often? Under “Look up” in the panel, choose to show them only while you hold Shift, Alt or Ctrl.")}</li>
+<li>${T("某个网站上不想用：在那个网站上打开面板，勾上「在这个网站上关闭」。", "Don't want it on some site? Open the panel there and tick “Off on this site”.")}</li>
+<li>${T("想在别的设备上也看到存下的词：在 jpnotes.dev 右上角登录，生词本会自动同步。", "To see your saved words on other devices, sign in at the top right of jpnotes.dev; the word list syncs by itself.")}</li>
+<li>${T("插件不上传你看的内容，", "The extension sends nothing you read anywhere: ")}<a href="${base}about/#extension-privacy">${T("隐私说明在这里", "the privacy text is here")}</a>${T("。", ".")}</li></ul>
+<p>${T("哪里不好用、哪个词查错了，在下面留言就行。", "If something doesn't work or a word comes up wrong, leave a note below.")}</p></div></div><script src="${SITE_PATH}ext-page.js?v=${epHash}" defer></script>`;
+        writeLangPage("extension/welcome", lang, localizePage(renderQuiz(lang, { ...wm, nav: "", ogImage: "og-image.png", noindex: true, body: wbody, about: "", schema: crumbs(wv, [[m.crumb, v.url], [wm.crumb, wv.url]]) }, wv, "", null), lang, localizedPageIds));
+      }
+      console.log(`  Generated dist/extension/ and dist/extension/welcome/ (${live ? "live" : "not in the store yet: noindex, unlinked"})`);
+    }
+
     // /speak/: an invite-only page; its script comes from the notes Worker (private), this is only the shell.
     if (NOTES_SRC) {
       const SPEAK_SRC = new URL(NOTES_SRC).origin + "/speak.js?v=5";
@@ -6715,6 +6841,7 @@ ${gaJaOn ? `<li>${L("<b>日语释义：</b>「意思：日本語」把每个语�
   if (aboutPageGenerated) pushLangUrls("about", gitLastModTime("pages/about.md") || today, "yearly", "0.5");
   if (changelogGenerated) pushLangUrls("changelog", gitLastModTime("pages/changelog.md") || today, "weekly", "0.4");
   for (const id of policyPages) pushLangUrls(id, gitLastModTime(`pages/${id}.md`) || today, "yearly", "0.2");
+  if (EXT_STORE_URL) pushLangUrls("extension", gitLastModTime("site/ext-page.js") || today, "monthly", "0.6");
   if (QUIZ_PUBLIC) for (const id of quizPageIds) pushLangUrls(id, gitLastModTime("questions") || today, "weekly", "0.8");
   // Anki landing page (downloadable flashcards). Decks are derived from lesson
   // content, so the page effectively changes when any lesson last changed.

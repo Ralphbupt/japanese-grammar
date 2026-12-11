@@ -189,6 +189,7 @@
     if (W[k] && W[k].t > 0) W[k] = { t: -n };
     else W[k] = { t: n, r: e[0] !== k ? e[0] : '', zh: e[1], en: e[2], m: meaning(k, e), lang: CFG.lang, lv: e[3], src: location.hostname.slice(0, 40) };
     SAVED = W; chrome.storage.local.set({ words: W }); render();
+    if (W[k].t > 0) mergeIntoSite();   // saved on a jpnotes.dev page: into the site's list at once
   });
 
   // ─── What the reader probably knows (for hint.js) ───
@@ -293,6 +294,7 @@
       if (x >= br.left && x <= br.right && y >= br.top && y <= br.bottom) off--;
     }
     if (!JA.test(text[off] || '')) return hideSoon();
+    if (!CFG.key && zhPage() && !jaMask(node)(off)) return hideSoon();   // Chinese text; with a lookup key held the reader asked for it
     var one = document.createRange(); one.setStart(node, off); one.setEnd(node, Math.min(off + 1, text.length));
     var b1 = one.getBoundingClientRect();
     if (x < b1.left - 2 || x > b1.right + 2 || y < b1.top - 2 || y > b1.bottom + 2) return hideSoon();
@@ -349,6 +351,49 @@
     } });
     for (var t = w.nextNode(); t; t = w.nextNode()) { P.done.add(t); out.push(t); }
   }
+  // ─── Chinese pages ───
+  // Chinese is written with the same characters, and a Chinese sentence is full of "words"
+  // the dictionary knows (了 りょう, 固定 こてい). On a page that is Chinese — it says so
+  // (lang="zh…"), or its text does (hardly any kana among the characters) — a clause counts
+  // as Japanese only if it has kana in it or sits inside lang="ja". This holds for the page
+  // modes and for lookups on hover; a lookup with the key held is always answered.
+  var KANA = /[ぁ-ゖァ-ヺ]/, BRK = /[\s、。，．,.!?！？：；:;「」『』（）()\[\]【】…—\/|・]/, INLINE = /^(A|B|I|EM|STRONG|SPAN|MARK|U|FONT|SMALL|RUBY|RB|CODE)$/, zhMemo = { at: 0, v: false };
+  function zhPage() {
+    var now = Date.now();
+    if (now - zhMemo.at < 20000) return zhMemo.v;
+    var lang = (document.documentElement.getAttribute('lang') || '').toLowerCase(), v;
+    if (/^zh/.test(lang)) v = true;
+    else if (/^ja/.test(lang)) v = false;
+    else {
+      var t = ((document.body && document.body.textContent) || '').slice(0, 30000), han = (t.match(/[一-鿿]/g) || []).length;
+      v = han >= 200 && (t.match(/[ぁ-ゖァ-ヺ]/g) || []).length < han * 0.15;
+    }
+    zhMemo = { at: now, v: v };
+    return v;
+  }
+  // The part of a clause that lies in the neighbouring inline node (<b>政府</b>は…).
+  function edge(node, dir) {
+    var n = node, hops = 0, sib = function (x) { return dir > 0 ? x.nextSibling : x.previousSibling; };
+    while (!sib(n)) { n = n.parentNode; if (!n || n.nodeType !== 1 || !INLINE.test(n.nodeName) || ++hops > 3) return ''; }
+    n = sib(n);
+    if (n.nodeType !== 3 && !(n.nodeType === 1 && INLINE.test(n.nodeName))) return '';
+    var t = n.textContent || '';
+    if (dir > 0) { t = t.slice(0, 40); var m = t.search(BRK); return m < 0 ? t : t.slice(0, m); }
+    var parts = t.slice(-40).split(BRK);
+    return parts[parts.length - 1];
+  }
+  // For one text node of a Chinese page: is the character at k in a Japanese clause?
+  function jaMask(node) {
+    var p = node.parentElement, l = p && p.closest('[lang]');
+    if (l && /^ja/i.test(l.getAttribute('lang') || '')) return function () { return true; };
+    var s = node.data, cl = [], a = 0;
+    for (var i = 0; i <= s.length; i++) {
+      if (i < s.length && !BRK.test(s[i])) continue;
+      if (i > a) cl.push([a, i, KANA.test(s.slice(a, i)) || (i === s.length && KANA.test(edge(node, 1))) || (a === 0 && KANA.test(edge(node, -1)))]);
+      a = i + 1;
+    }
+    return function (k) { for (var n = 0; n < cl.length; n++) if (k >= cl[n][0] && k < cl[n][1]) return cl[n][2]; return false; };
+  }
   // A single kanji right after a number is a counter or a date part (1日 にち, 3人 にん):
   // its reading differs from the word alone, so it is neither marked nor looked up.
   var NUM = /[0-9０-９一二三四五六七八九十百千万何数]/;
@@ -358,10 +403,10 @@
   // vocabulary. el: could be marked under these modes — a levelled word when levels are
   // shown, a form with kanji when furigana is on (a word with no level gets furigana but
   // no colour).
-  function toks(s, colour, ruby) {
-    var out = [], i = 0;
+  function toks(s, colour, ruby, node) {
+    var out = [], i = 0, ja = node && zhPage() ? jaMask(node) : null;
     while (i < s.length) {
-      if (!JA.test(s[i])) { i++; continue; }
+      if (!JA.test(s[i]) || (ja && !ja(i))) { i++; continue; }
       var hit = window.jpnLookup(getter, s.slice(i, i + 16));
       if (!hit || afterNumber(s, i, hit.len)) { i++; continue; }
       var form = s.slice(i, i + hit.len);
@@ -392,7 +437,7 @@
       var part = nodes.slice(i, i + 100); i += 100;
       withShards(part.map(function (t) { return t.data; }).join('')).then(function () {
         if (P !== PAGE) return;
-        part.forEach(function (t) { var s = t.data, tk = toks(s, CFG.color, CFG.ruby); if (tk.length) { plan.push([t, s, tk]); count(P, tk); } });
+        part.forEach(function (t) { var s = t.data, tk = toks(s, CFG.color, CFG.ruby, t); if (tk.length) { plan.push([t, s, tk]); count(P, tk); } });
         setTimeout(chunk, 0);
       });
     })();
@@ -476,7 +521,7 @@
       (function chunk() {
         if (i >= nodes.length) return done(stats(P, false));
         var part = nodes.slice(i, i + 200); i += 200;
-        withShards(part.map(function (t) { return t.data; }).join('')).then(function () { part.forEach(function (t) { count(P, toks(t.data, true, true)); }); setTimeout(chunk, 0); });
+        withShards(part.map(function (t) { return t.data; }).join('')).then(function () { part.forEach(function (t) { count(P, toks(t.data, true, true, t)); }); setTimeout(chunk, 0); });
       })();
     });
   }
@@ -495,6 +540,9 @@
 
   // ─── On jpnotes.dev: hand the saved words to the site's word list ───
   function onSite() { return location.hostname === 'jpnotes.dev' || (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === '8765'); }
+  // The site's own pages can tell the extension is here (the /extension/ page shows "installed",
+  // the welcome page its guide). Only on jpnotes.dev; no other site can see the extension.
+  if (onSite()) try { document.documentElement.setAttribute('data-jpext', chrome.runtime.getManifest().version); } catch (e) {}
   // The other way round: which words the site's list holds (1 learning, 2 mastered), for
   // hint.js — read when a site page opens and again when it is left. Nothing is sent.
   function pullSite() {
