@@ -1113,6 +1113,24 @@ const DAY_TO_LESSON = {
 };
 
 // Japanese sidebar titles (keyed by file id)
+// English names for the same places (sidebar, previous / next, level overviews, lesson
+// lists): a reader starting N5 cannot read 判断句・は/が・基礎助詞 yet (a reader's note,
+// 2026-12-14). Taken from the English side of each page's H1 ("# 中文||English"), cut
+// short where it is long; filled as the pages are read. Chinese pages keep the Japanese.
+const EN_TITLES = {};
+function navEn(h1) {
+  let t = (String(h1).split("||")[1] || "").replace(/^Lesson\s+\d+\s*[–—-]\s*/i, "").trim();
+  if (t.length > 46) { const c = t.split(/\s+[—–]\s+|\s*[:：]\s+/)[0]; if (c.length >= 6) t = c; }
+  if (t.length > 46) { const c = t.replace(/\s*\([^)]*\)\s*$/, ""); if (c.length >= 6) t = c; }
+  if (t.length > 46) { const m = t.match(/^[^?]{6,}\?(?=\s)/); if (m) t = m[0]; }
+  return t;
+}
+const escT = (t) => String(t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+// A page's name for both readers: Japanese for the Chinese page, English for the English one.
+function biTitle(id, ja) {
+  ja = ja || JA_TITLES[id] || id;
+  return EN_TITLES[id] ? `<span class="lang-zh">${ja}</span><span class="lang-en">${escT(EN_TITLES[id])}</span>` : ja;
+}
 const JA_TITLES = {
   N5_grammar_list: "N5 文法チェックリスト",
   N4_grammar_list: "N4 文法チェックリスト",
@@ -2850,10 +2868,13 @@ async function main() {
       const lessonMatch = file.id.match(/^lesson(\d+)/);
       const lessonNum = lessonMatch ? lessonMatch[1] : "";
       const jaTitle = JA_TITLES[file.id];
+      const enNav = navEn(title);
+      if (jaTitle && enNav) EN_TITLES[file.id] = enNav;
+      const navTitle = jaTitle ? biTitle(file.id, jaTitle) : shortTitle;
       // Lessons: the number in its own column, so titles align and wrap
       // under themselves instead of under "Lesson".
       const sidebarTitle = jaTitle
-        ? (lessonNum ? `<span class="nav-num">${lessonNum}</span><span class="nav-title">${jaTitle}</span>` : jaTitle)
+        ? (lessonNum ? `<span class="nav-num">${lessonNum}</span><span class="nav-title">${navTitle}</span>` : navTitle)
         : shortTitle;
       groupItems.push(
         `<a class="nav-item" href="${SITE_PATH}${file.id}/" data-target="${file.id}">${sidebarTitle}</a>`
@@ -2865,7 +2886,7 @@ async function main() {
       // reading and meaning win in the dictionary), and the page gets the
       // word-tip script with this lesson's dictionary (one per language).
       if (/^lesson\d/.test(file.id)) html = LESSON_WORDS.page(file.id, group.label, md, html);
-      lessonPages.push({ id: file.id, title, sidebarTitle, html, jaTitle: jaTitle || shortTitle, filePath: file.path, grammarPoints, cleanPoints, cleanPointsEn, level: group.label, md, topLead, firstMeaningZh, topLeadEn, firstMeaningEn, lastMod: lessonLastMod, firstMod: lessonFirstMod, readingMin });
+      lessonPages.push({ id: file.id, title, sidebarTitle, navTitle, html, jaTitle: jaTitle || shortTitle, filePath: file.path, grammarPoints, cleanPoints, cleanPointsEn, level: group.label, md, topLead, firstMeaningZh, topLeadEn, firstMeaningEn, lastMod: lessonLastMod, firstMod: lessonFirstMod, readingMin });
     }
     // A level (sidebar by level, A/B nav launched 2026-11-18): the level tag +
     // its name, a row of the level's pages (practice … overview), then its
@@ -3898,10 +3919,10 @@ ${AI_SCRIPT}
 
     // Prev/next navigation HTML
     const prevHtml = prevLesson
-      ? `<a class="pn-link pn-prev" href="${SITE}${prevLesson.id}/">← ${prevLesson.jaTitle}</a>`
+      ? `<a class="pn-link pn-prev" href="${SITE}${prevLesson.id}/">← ${prevLesson.navTitle}</a>`
       : `<span class="pn-link pn-prev"></span>`;
     const nextHtml = nextLesson
-      ? `<a class="pn-link pn-next" href="${SITE}${nextLesson.id}/">${nextLesson.jaTitle} →</a>`
+      ? `<a class="pn-link pn-next" href="${SITE}${nextLesson.id}/">${nextLesson.navTitle} →</a>`
       : `<span class="pn-link pn-next"></span>`;
 
     // #3: rel prev/next links
@@ -4013,7 +4034,7 @@ ${CSS}
 ${sidebarMarkupHtml}
 <main id="content">
   <nav class="breadcrumb" aria-label="breadcrumb">
-    <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><a href="${SITE}${lesson.level}/">${GROUP_NAMES[lesson.level] ? `<span class="lang-zh">${groupName(lesson.level, "zh")}</span><span class="lang-en">${groupName(lesson.level, "en")}</span>` : `JLPT ${lesson.level}`}</a><span class="sep">›</span><span class="breadcrumb-current" title="${lesson.jaTitle.replace(/"/g, '&quot;')}">${lesson.jaTitle}</span>
+    <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><a href="${SITE}${lesson.level}/">${GROUP_NAMES[lesson.level] ? `<span class="lang-zh">${groupName(lesson.level, "zh")}</span><span class="lang-en">${groupName(lesson.level, "en")}</span>` : `JLPT ${lesson.level}`}</a><span class="sep">›</span><span class="breadcrumb-current">${lesson.navTitle}</span>
   </nav>
   <nav class="prev-next prev-next-top" aria-label="lesson navigation top">
     ${prevHtml}
@@ -4306,7 +4327,7 @@ ${AI_SCRIPT}
       return `<a class="overview-card" href="${SITE}${l.id}/">
         <div class="overview-card-head">
           <span class="overview-day">${dayLabel}</span>
-          <span class="overview-title">${l.jaTitle}</span>
+          <span class="overview-title">${l.navTitle}</span>
         </div>
         ${pointsHtml}
       </a>`;
@@ -4318,7 +4339,7 @@ ${AI_SCRIPT}
       const lessonMatch = l.id.match(/^lesson(\d+)/);
       const dayLabel = lessonMatch ? `Lesson ${lessonMatch[1]}` : l.id;
       for (let i = 0; i < (l.cleanPoints || []).length; i++) {
-        tableRows.push(`<tr><td><a href="${SITE}${l.id}/">${pointLabel(l, i)}</a></td><td>${dayLabel}</td><td>${l.jaTitle}</td></tr>`);
+        tableRows.push(`<tr><td><a href="${SITE}${l.id}/">${pointLabel(l, i)}</a></td><td>${dayLabel}</td><td>${l.navTitle}</td></tr>`);
       }
     }
     const tableHtml = tableRows.length > 0
@@ -4545,7 +4566,7 @@ ${AI_SCRIPT}
       const seo = SEO_TITLES[l.id] || {};
       const tag = seo.level && !/^JLPT/.test(seo.level) ? `JLPT ${seo.level}` : seo.level || "JLPT";
       return `<a class="overview-card" href="${SITE}${l.id}/">
-        <div class="overview-card-head"><span class="overview-day">${tag}</span><span class="overview-title">${l.jaTitle}</span></div>
+        <div class="overview-card-head"><span class="overview-day">${tag}</span><span class="overview-title">${l.navTitle}</span></div>
         <p class="guide-card-desc"><span class="lang-zh">${esc(seo.descZh)}</span><span class="lang-en">${esc(seo.desc)}</span></p>
       </a>`;
     };
@@ -5207,7 +5228,7 @@ ${AI_SCRIPT}
     const L = (zh, e) => (en ? e : zh), cfg = QUIZ_MOCK[level], lv = level.toLowerCase();
     const tName = (k) => `${en ? QUIZ_TYPES[k].en : QUIZ_TYPES[k].zh} · ${QUIZ_TYPES[k].ja}`;
     const lessons = lessonPages.filter((l) => l.level === level && /^lesson\d+/.test(l.id));
-    const lessonList = `<ul class="lesson-list">${lessons.map((l) => `<li><a href="${SITE_PATH}${l.id}/">${l.id.replace("lesson", "Lesson ")} — ${JA_TITLES[l.id] || l.id}</a></li>`).join("")}</ul>`;
+    const lessonList = `<ul class="lesson-list">${lessons.map((l) => `<li><a href="${SITE_PATH}${l.id}/">${l.id.replace("lesson", "Lesson ")} — ${(en && escT(EN_TITLES[l.id])) || JA_TITLES[l.id] || l.id}</a></li>`).join("")}</ul>`;
     const minutes = cfg.sections.filter((x) => !x.listening).reduce((a, x) => a + x.minutes, 0);
     const ck = ckLevels.includes(level), ckSec = cfg.sections.find((x) => x.listening);
     const scoreRows = cfg.scoring.map((x) => `<tr><td>${en ? x.en : x.zh}</td><td>0–${x.max}</td><td>${x.min}</td></tr>`).join("")
@@ -5275,7 +5296,7 @@ ${lessonList}${(() => {
       // Lower-level lessons that teach this level's grammar early (ABOVE_LEVEL): their questions are here too.
       const early = Object.keys(bundle.practice.lessons || {}).filter((id) => !lessons.some((l) => l.id === id)).sort();
       if (!early.length) return "";
-      const li = early.map((id) => `<li><a href="${SITE_PATH}${id}/">${id.replace("lesson", "Lesson ")} — ${JA_TITLES[id] || id}</a></li>`).join("");
+      const li = early.map((id) => `<li><a href="${SITE_PATH}${id}/">${id.replace("lesson", "Lesson ")} — ${(en && escT(EN_TITLES[id])) || JA_TITLES[id] || id}</a></li>`).join("");
       return `<p>${L(`另外，下面这几课在更早的阶段提前教了 ${level} 的语法，它们的题也在这里：`, `These earlier lessons teach some ${level} grammar ahead of time; their questions are here too:`)}</p><ul class="lesson-list">${li}</ul>`;
     })()}</section>`;
     }
@@ -5419,7 +5440,7 @@ ${(() => {
       };
       return `<h2>${L(`这套卡片里的 ${n} 个 ${level} 语法点`, `The ${n} ${level} grammar points in this deck`)}</h2>
 <p>${L(`按课排列，和卡片出现的顺序一致。点语法点跳到课文里讲它的那一节（接续、含义、例句、易混辨析）。`, `In lesson order, the order new cards come in. Click a point to open its section of the lesson: how it attaches, what it means, examples and look-alikes.`)}</p>
-<div class="cards-index">${groups.map((g) => `<section><h3><a href="${SITE_PATH}${g.l.id}/">${g.l.id.replace("lesson", "Lesson ")} · <span lang="ja">${JA_TITLES[g.l.id] || g.l.id}</span></a></h3><ul>${g.pts.map(item).join("")}</ul></section>`).join("\n")}</div>`;
+<div class="cards-index">${groups.map((g) => `<section><h3><a href="${SITE_PATH}${g.l.id}/">${g.l.id.replace("lesson", "Lesson ")} · ${en && EN_TITLES[g.l.id] ? escT(EN_TITLES[g.l.id]) : `<span lang="ja">${JA_TITLES[g.l.id] || g.l.id}</span>`}</a></h3><ul>${g.pts.map(item).join("")}</ul></section>`).join("\n")}</div>`;
     })()}</section>`;
   };
   // The flashcard deck of a level, by lesson: build-anki.js lessonIndex() gives
