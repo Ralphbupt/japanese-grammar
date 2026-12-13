@@ -349,7 +349,8 @@
   function wordEntry(w) {
     var k = wordOf(w), e = WD && WD[k], saved = (S.words || {})[k];
     var r = e && typeof e === 'object' ? e[0] : saved && saved.r, m = e && typeof e === 'object' && e[1] ? (typeof e[1] === 'object' ? bi(e[1]) : e[1]) : saved && saved.m;
-    return { k: k, r: r && r !== k ? r : '', m: m || '' };
+    var o = e && typeof e === 'object' && e[2] ? (typeof e[2] === 'object' ? bi(e[2]) : e[2]) : saved && saved.o;   // a loanword's origin
+    return { k: k, r: r && r !== k ? r : '', m: m || '', o: o || '' };
   }
   var tip = null, tipFor = null, tipHide = 0, looked = {};
   function tipEl() {
@@ -376,6 +377,7 @@
       box.innerHTML = (HOVER ? '' : '<button class="q-wtip-x" data-act="word-close" aria-label="' + t('关闭', 'Close') + '">×</button>') +
         '<div class="q-wtip-w" lang="ja">' + (e.r ? '<ruby>' + esc(e.k) + '<rp>(</rp><rt>' + esc(e.r) + '</rt><rp>)</rp></ruby>' : esc(e.k)) + '</div>' +
         (e.m ? '<div class="q-wtip-m">' + esc(e.m) + '</div>' : '<div class="q-muted">' + t('释义还在补充中', 'Meaning coming soon') + '</div>') +
+        (e.o ? '<div class="q-wtip-o">' + t('词源：', 'Origin: ') + esc(e.o) + '</div>' : '') +
         '<button class="q-btn' + (on ? '' : ' q-btn-primary') + ' q-wtip-add" data-act="word-add" data-k="' + esc(w) + '">' + (on ? t('✓ 已在生词本（点击移除）', '✓ In your word list (remove)') : t('＋ 加入生词本', '＋ Add to word list')) + '</button>' +
         (HOVER && !on ? '<div class="q-wtip-hint q-muted">' + t('也可以直接点这个词', 'or just click the word') + '</div>' : '');
       place(box, el);
@@ -399,6 +401,7 @@
     var e = wordEntry(w), on = hasWord(e.k);
     S.words = S.words || {};
     S.words[e.k] = on ? { t: -Date.now(), q: (S.words[e.k] || {}).q } : { t: Date.now(), a: Date.now(), q: qid || '', r: e.r, m: e.m, k: 0, due: Date.now(), lv: LEVEL };
+    if (!on && e.o) S.words[e.k].o = e.o;   // kept with the word: the word list shows it too
     save();
     track(on ? 'word_remove' : 'word_add', { level: LEVEL, via: HOVER ? 'mouse' : 'touch' });
     app.querySelectorAll('.q-wchip, .q-w').forEach(function (c) { if (wordOf(c.getAttribute('data-k')) === e.k) c.classList.toggle('q-won', !on); });

@@ -1,0 +1,4223 @@
+{
+ "アイス": {
+  "src": "ice cream",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 ice；日语多指冰淇淋（ice cream 的缩略）",
+  "en": "English ice — in Japanese usually ice cream"
+ },
+ "アイスクリーム": {
+  "src": "ice cream",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 ice cream",
+  "en": "English ice cream"
+ },
+ "アイデア": {
+  "src": "idea",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 idea",
+  "en": "English idea"
+ },
+ "アカウント": {
+  "src": "account",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 account",
+  "en": "English account"
+ },
+ "アクセス": {
+  "src": "access",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 access",
+  "en": "English access"
+ },
+ "アスファルト": {
+  "src": "asphalt",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 asphalt",
+  "en": "English asphalt"
+ },
+ "アドバイス": {
+  "src": "advice",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 advice",
+  "en": "English advice"
+ },
+ "アドレス": {
+  "src": "address",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 address",
+  "en": "English address"
+ },
+ "アナウンサー": {
+  "src": "announcer",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 announcer",
+  "en": "English announcer"
+ },
+ "アナウンス": {
+  "src": "announce",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 announce（announcement）",
+  "en": "English announce(ment)"
+ },
+ "アニメ": {
+  "src": "animation",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 animation 的缩略",
+  "en": "Short for English animation"
+ },
+ "アパート": {
+  "src": "apartment house",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 apartment（apartment house 的缩略）",
+  "en": "English “apartment (house)”, shortened"
+ },
+ "アピール": {
+  "src": "appeal",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 appeal",
+  "en": "English appeal"
+ },
+ "アポ": {
+  "src": "appointment",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 appointment 的缩略",
+  "en": "English “appointment”, shortened"
+ },
+ "アマチュア": {
+  "src": "amateur",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 amateur",
+  "en": "English amateur"
+ },
+ "アルバイト": {
+  "src": "Arbeit",
+  "lang": "de",
+  "kind": "shift",
+  "zh": "德语 Arbeit（原义：工作）；日语指打工",
+  "en": "German Arbeit (“work”); in Japanese, a part-time job"
+ },
+ "アルバム": {
+  "src": "album",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 album",
+  "en": "English album"
+ },
+ "アレルギー": {
+  "src": "Allergie",
+  "lang": "de",
+  "kind": "direct",
+  "zh": "德语 Allergie",
+  "en": "German Allergie"
+ },
+ "アレンジ": {
+  "src": "arrange",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 arrange",
+  "en": "English arrange"
+ },
+ "アンケート": {
+  "src": "enquête",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 enquête（调查）",
+  "en": "French enquête (“survey”)"
+ },
+ "アート": {
+  "src": "art",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 art",
+  "en": "English art"
+ },
+ "イエローカード": {
+  "src": "yellow card",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 yellow card",
+  "en": "English yellow card"
+ },
+ "イタリアン": {
+  "src": "Italian",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 Italian（意大利菜/餐厅）",
+  "en": "English Italian (food / restaurant)"
+ },
+ "イニシアチブ": {
+  "src": "initiative",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 initiative",
+  "en": "English initiative"
+ },
+ "イベント": {
+  "src": "event",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 event",
+  "en": "English event"
+ },
+ "イメージ": {
+  "src": "image",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 image",
+  "en": "English image"
+ },
+ "イルカ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "インストラクター": {
+  "src": "instructor",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 instructor",
+  "en": "English instructor"
+ },
+ "インタビュー": {
+  "src": "interview",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 interview",
+  "en": "English interview"
+ },
+ "インターネット": {
+  "src": "internet",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 internet",
+  "en": "English internet"
+ },
+ "インターンシップ": {
+  "src": "internship",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 internship",
+  "en": "English internship"
+ },
+ "インテリア": {
+  "src": "interior",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 interior",
+  "en": "English interior"
+ },
+ "インパクト": {
+  "src": "impact",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 impact",
+  "en": "English impact"
+ },
+ "インフルエンザ": {
+  "src": "influenza",
+  "lang": "it",
+  "kind": "direct",
+  "zh": "意大利语 influenza（原义：影响）",
+  "en": "Italian influenza (“influence”)"
+ },
+ "ウイルス": {
+  "src": "virus",
+  "lang": "la",
+  "kind": "direct",
+  "zh": "拉丁语 virus",
+  "en": "Latin virus"
+ },
+ "エアコン": {
+  "src": "air conditioner",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 air conditioner 的缩略",
+  "en": "English “air con(ditioner)”, shortened"
+ },
+ "エスカレーター": {
+  "src": "escalator",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 escalator",
+  "en": "English escalator"
+ },
+ "エスカレート": {
+  "src": "escalate",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 escalate",
+  "en": "English escalate"
+ },
+ "エッセイ": {
+  "src": "essay",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 essay",
+  "en": "English essay"
+ },
+ "エネルギー": {
+  "src": "Energie",
+  "lang": "de",
+  "kind": "direct",
+  "zh": "德语 Energie",
+  "en": "German Energie"
+ },
+ "エプロン": {
+  "src": "apron",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 apron",
+  "en": "English apron"
+ },
+ "エリア": {
+  "src": "area",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 area",
+  "en": "English area"
+ },
+ "エレベーター": {
+  "src": "elevator",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 elevator",
+  "en": "English elevator"
+ },
+ "エンジニア": {
+  "src": "engineer",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 engineer",
+  "en": "English engineer"
+ },
+ "エンジン": {
+  "src": "engine",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 engine",
+  "en": "English engine"
+ },
+ "エントリー": {
+  "src": "entry",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 entry",
+  "en": "English entry"
+ },
+ "オフィス": {
+  "src": "office",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 office",
+  "en": "English office"
+ },
+ "オプション": {
+  "src": "option",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 option",
+  "en": "English option"
+ },
+ "オリンピック": {
+  "src": "Olympic",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 Olympic",
+  "en": "English Olympic"
+ },
+ "オリーブ": {
+  "src": "olive",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 olive",
+  "en": "English olive"
+ },
+ "オレンジ": {
+  "src": "orange",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 orange",
+  "en": "English orange"
+ },
+ "オンライン": {
+  "src": "online",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 online",
+  "en": "English online"
+ },
+ "オーケストラ": {
+  "src": "orchestra",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 orchestra",
+  "en": "English orchestra"
+ },
+ "オーケー": {
+  "src": "OK",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 OK",
+  "en": "English OK"
+ },
+ "オーバー": {
+  "src": "over",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 over",
+  "en": "English over"
+ },
+ "オーブン": {
+  "src": "oven",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 oven",
+  "en": "English oven"
+ },
+ "オープン": {
+  "src": "open",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 open",
+  "en": "English open"
+ },
+ "オーロラ": {
+  "src": "aurora",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 aurora",
+  "en": "English aurora"
+ },
+ "カウンター": {
+  "src": "counter",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 counter",
+  "en": "English counter"
+ },
+ "カタカナ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "カタログ": {
+  "src": "catalog",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 catalog",
+  "en": "English catalog"
+ },
+ "カット": {
+  "src": "cut",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cut",
+  "en": "English cut"
+ },
+ "カップ": {
+  "src": "cup",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cup",
+  "en": "English cup"
+ },
+ "カテゴリー": {
+  "src": "Kategorie",
+  "lang": "de",
+  "kind": "direct",
+  "zh": "德语 Kategorie",
+  "en": "German Kategorie"
+ },
+ "カニ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "カヌー": {
+  "src": "canoe",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 canoe",
+  "en": "English canoe"
+ },
+ "カフェ": {
+  "src": "café",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 café",
+  "en": "French café"
+ },
+ "カフェイン": {
+  "src": "caffeine",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 caffeine",
+  "en": "English caffeine"
+ },
+ "カフェオレ": {
+  "src": "café au lait",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 café au lait",
+  "en": "French café au lait"
+ },
+ "カメラ": {
+  "src": "camera",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 camera",
+  "en": "English camera"
+ },
+ "カメラマン": {
+  "src": "cameraman",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 cameraman；日语也指摄影师（photographer）",
+  "en": "English cameraman — in Japanese also a photographer"
+ },
+ "カラオケ": {
+  "src": "空 + orchestra",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "日语造词：空（から）＋オケ（orchestra 的缩略）",
+  "en": "Made in Japan: 空 kara “empty” + oke(stra)"
+ },
+ "カラス": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "カラー": {
+  "src": "colour",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 colour",
+  "en": "English colour"
+ },
+ "カルチャー": {
+  "src": "culture",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 culture",
+  "en": "English culture"
+ },
+ "カレイ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "カレンダー": {
+  "src": "calendar",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 calendar",
+  "en": "English calendar"
+ },
+ "カレー": {
+  "src": "curry",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 curry",
+  "en": "English curry"
+ },
+ "カロリー": {
+  "src": "calorie",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 calorie",
+  "en": "English calorie"
+ },
+ "カーテン": {
+  "src": "curtain",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 curtain",
+  "en": "English curtain"
+ },
+ "カード": {
+  "src": "card",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 card",
+  "en": "English card"
+ },
+ "カーナビ": {
+  "src": "car navigation (system)",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 car navigation 的缩略",
+  "en": "English “car navigation (system)”, shortened"
+ },
+ "ガイド": {
+  "src": "guide",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 guide",
+  "en": "English guide"
+ },
+ "ガス": {
+  "src": "gas",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 gas",
+  "en": "Dutch gas"
+ },
+ "ガスコンロ": {
+  "src": "gas + 焜炉",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "日本造词：ガス（gas）+ 日语 焜炉（炉子）",
+  "en": "Made in Japan: gas + Japanese konro (stove)"
+ },
+ "ガソリン": {
+  "src": "gasoline",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 gasoline",
+  "en": "English gasoline"
+ },
+ "ガム": {
+  "src": "chewing gum",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 gum（chewing gum 的缩略）",
+  "en": "English “(chewing) gum”, shortened"
+ },
+ "ガラス": {
+  "src": "glas",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 glas",
+  "en": "Dutch glas"
+ },
+ "キッチン": {
+  "src": "kitchen",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 kitchen",
+  "en": "English kitchen"
+ },
+ "キャッシュ": {
+  "src": "cash",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cash",
+  "en": "English cash"
+ },
+ "キャッチボール": {
+  "src": "catch + ball",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：catch + ball（英语说 play catch）",
+  "en": "Made in Japan: catch + ball (English “play catch”)"
+ },
+ "キャップ": {
+  "src": "cap",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cap",
+  "en": "English cap"
+ },
+ "キャリア": {
+  "src": "career",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 career",
+  "en": "English career"
+ },
+ "キャンセル": {
+  "src": "cancel",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cancel",
+  "en": "English cancel"
+ },
+ "キャンペーン": {
+  "src": "campaign",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 campaign",
+  "en": "English campaign"
+ },
+ "ギガ": {
+  "src": "gigabyte",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 gigabyte 的缩略；口语指手机流量",
+  "en": "English gigabyte, shortened; slang for mobile data"
+ },
+ "ギター": {
+  "src": "guitar",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 guitar",
+  "en": "English guitar"
+ },
+ "ギャラリー": {
+  "src": "gallery",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 gallery",
+  "en": "English gallery"
+ },
+ "ギャンブル": {
+  "src": "gamble",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 gamble",
+  "en": "English gamble"
+ },
+ "ギリギリ": {
+  "src": "",
+  "lang": "ja",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "クジラ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "クッキー": {
+  "src": "cookie",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cookie",
+  "en": "English cookie"
+ },
+ "クビ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "クラス": {
+  "src": "class",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 class",
+  "en": "English class"
+ },
+ "クラブ": {
+  "src": "club",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 club",
+  "en": "English club"
+ },
+ "クリア": {
+  "src": "clear",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 clear",
+  "en": "English clear"
+ },
+ "クリック": {
+  "src": "click",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 click",
+  "en": "English click"
+ },
+ "クリニック": {
+  "src": "clinic",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 clinic",
+  "en": "English clinic"
+ },
+ "クリーニング": {
+  "src": "cleaning",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 cleaning；日语多指洗衣店的干洗服务",
+  "en": "English cleaning — in Japanese, laundry/dry cleaning"
+ },
+ "クリーム": {
+  "src": "cream",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cream",
+  "en": "English cream"
+ },
+ "クリーン": {
+  "src": "clean",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 clean",
+  "en": "English clean"
+ },
+ "クーポン": {
+  "src": "coupon",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 coupon",
+  "en": "French coupon"
+ },
+ "クール": {
+  "src": "cool",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cool",
+  "en": "English cool"
+ },
+ "グラウンド": {
+  "src": "ground",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 ground",
+  "en": "English ground"
+ },
+ "グラス": {
+  "src": "glass",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 glass",
+  "en": "English glass"
+ },
+ "グラフ": {
+  "src": "graph",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 graph",
+  "en": "English graph"
+ },
+ "グリーン": {
+  "src": "green",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 green",
+  "en": "English green"
+ },
+ "グループ": {
+  "src": "group",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 group",
+  "en": "English group"
+ },
+ "グローブ": {
+  "src": "glove",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 glove",
+  "en": "English glove"
+ },
+ "ケチ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ケンカ": {
+  "src": "",
+  "lang": "ja",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ケーキ": {
+  "src": "cake",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cake",
+  "en": "English cake"
+ },
+ "ケース": {
+  "src": "case",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 case",
+  "en": "English case"
+ },
+ "ゲスト": {
+  "src": "guest",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 guest",
+  "en": "English guest"
+ },
+ "ゲーム": {
+  "src": "game",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 game",
+  "en": "English game"
+ },
+ "コイン": {
+  "src": "coin",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 coin",
+  "en": "English coin"
+ },
+ "コインロッカー": {
+  "src": "coin + locker",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：coin + locker",
+  "en": "Made in Japan from coin + locker"
+ },
+ "コスト": {
+  "src": "cost",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cost",
+  "en": "English cost"
+ },
+ "コップ": {
+  "src": "kop",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 kop（一说葡萄牙语 copo）",
+  "en": "Dutch kop (or possibly Portuguese copo)"
+ },
+ "コツ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "コピー": {
+  "src": "copy",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 copy",
+  "en": "English copy"
+ },
+ "コマーシャル": {
+  "src": "commercial",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 commercial",
+  "en": "English commercial"
+ },
+ "コミュニケーション": {
+  "src": "communication",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 communication",
+  "en": "English communication"
+ },
+ "コミュニティ": {
+  "src": "community",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 community",
+  "en": "English community"
+ },
+ "コメント": {
+  "src": "comment",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 comment",
+  "en": "English comment"
+ },
+ "コラム": {
+  "src": "column",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 column",
+  "en": "English column"
+ },
+ "コレクター": {
+  "src": "collector",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 collector",
+  "en": "English collector"
+ },
+ "コロッケ": {
+  "src": "croquette",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 croquette",
+  "en": "French croquette"
+ },
+ "コンサルタント": {
+  "src": "consultant",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 consultant",
+  "en": "English consultant"
+ },
+ "コンサート": {
+  "src": "concert",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 concert",
+  "en": "English concert"
+ },
+ "コンサートホール": {
+  "src": "concert hall",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 concert hall",
+  "en": "English concert hall"
+ },
+ "コンスタント": {
+  "src": "constant",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 constant",
+  "en": "English constant"
+ },
+ "コンセンサス": {
+  "src": "consensus",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 consensus",
+  "en": "English consensus"
+ },
+ "コンセント": {
+  "src": "concentric plug",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语，一说来自 concentric plug",
+  "en": "Made in Japan; possibly from “concentric plug”"
+ },
+ "コンテスト": {
+  "src": "contest",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 contest",
+  "en": "English contest"
+ },
+ "コンパクト": {
+  "src": "compact",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 compact",
+  "en": "English compact"
+ },
+ "コンビニ": {
+  "src": "convenience store",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 convenience store 的缩略",
+  "en": "Short for English convenience store"
+ },
+ "コンビニエンスストア": {
+  "src": "convenience store",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 convenience store",
+  "en": "English convenience store"
+ },
+ "コンピューター": {
+  "src": "computer",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 computer",
+  "en": "English computer"
+ },
+ "コース": {
+  "src": "course",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 course",
+  "en": "English course"
+ },
+ "コート": {
+  "src": "coat",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 coat",
+  "en": "English coat"
+ },
+ "コード": {
+  "src": "cord; code",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cord（电线）/ code（代码）",
+  "en": "English cord / code"
+ },
+ "コーナー": {
+  "src": "corner",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 corner；日语里常指专柜、栏目",
+  "en": "English corner — in Japanese also a store section or segment"
+ },
+ "コーヒー": {
+  "src": "koffie",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 koffie",
+  "en": "Dutch koffie"
+ },
+ "ゴミ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ゴム": {
+  "src": "gom",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 gom",
+  "en": "Dutch gom"
+ },
+ "ゴルフ": {
+  "src": "golf",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 golf",
+  "en": "English golf"
+ },
+ "ゴール": {
+  "src": "goal",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 goal",
+  "en": "English goal"
+ },
+ "サイクル": {
+  "src": "cycle",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cycle",
+  "en": "English cycle"
+ },
+ "サイズ": {
+  "src": "size",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 size",
+  "en": "English size"
+ },
+ "サイト": {
+  "src": "website",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 site（website 的缩略）",
+  "en": "English “(web)site”"
+ },
+ "サイン": {
+  "src": "sign",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 sign；名词签名英语说 signature",
+  "en": "English sign — a signature is “signature” in English"
+ },
+ "サウナ": {
+  "src": "sauna",
+  "lang": "fi",
+  "kind": "direct",
+  "zh": "芬兰语 sauna",
+  "en": "Finnish sauna"
+ },
+ "サッカー": {
+  "src": "soccer",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 soccer",
+  "en": "English soccer"
+ },
+ "サポート": {
+  "src": "support",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 support",
+  "en": "English support"
+ },
+ "サラダ": {
+  "src": "salad",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 salad（一说葡萄牙语 salada）",
+  "en": "English salad (possibly via Portuguese salada)"
+ },
+ "サル": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "サロン": {
+  "src": "salon",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 salon",
+  "en": "French salon"
+ },
+ "サンキュー": {
+  "src": "thank you",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 thank you",
+  "en": "English thank you"
+ },
+ "サンダル": {
+  "src": "sandal",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sandal",
+  "en": "English sandal"
+ },
+ "サンドイッチ": {
+  "src": "sandwich",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sandwich",
+  "en": "English sandwich"
+ },
+ "サークル": {
+  "src": "circle",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 circle；日语多指大学社团",
+  "en": "English “circle” — in Japanese a (student) club"
+ },
+ "サーバー": {
+  "src": "server",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 server",
+  "en": "English server"
+ },
+ "サービス": {
+  "src": "service",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 service；日语还指免费赠送、优惠",
+  "en": "English service — in Japanese also “free, on the house”"
+ },
+ "サービスデー": {
+  "src": "service + day",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：service + day",
+  "en": "Made in Japan from English service + day"
+ },
+ "シェア": {
+  "src": "share",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 share",
+  "en": "English share"
+ },
+ "シェフ": {
+  "src": "chef",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 chef",
+  "en": "French chef"
+ },
+ "システム": {
+  "src": "system",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 system",
+  "en": "English system"
+ },
+ "シチュー": {
+  "src": "stew",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 stew",
+  "en": "English stew"
+ },
+ "シニア": {
+  "src": "senior",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 senior",
+  "en": "English senior"
+ },
+ "シネマ": {
+  "src": "cinéma",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 cinéma",
+  "en": "French cinéma"
+ },
+ "シビア": {
+  "src": "severe",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 severe",
+  "en": "English severe"
+ },
+ "シフト": {
+  "src": "shift",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 shift",
+  "en": "English shift"
+ },
+ "シャッター": {
+  "src": "shutter",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 shutter",
+  "en": "English shutter"
+ },
+ "シャツ": {
+  "src": "shirt",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 shirt",
+  "en": "English shirt"
+ },
+ "シャトル": {
+  "src": "shuttle",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 shuttle",
+  "en": "English shuttle"
+ },
+ "シャワー": {
+  "src": "shower",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 shower",
+  "en": "English shower"
+ },
+ "ショック": {
+  "src": "shock",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 shock",
+  "en": "English shock"
+ },
+ "ショッピング": {
+  "src": "shopping",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 shopping",
+  "en": "English shopping"
+ },
+ "ショップ": {
+  "src": "shop",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 shop",
+  "en": "English shop"
+ },
+ "ショールーム": {
+  "src": "showroom",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 showroom",
+  "en": "English showroom"
+ },
+ "シンプル": {
+  "src": "simple",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 simple",
+  "en": "English simple"
+ },
+ "シンポジウム": {
+  "src": "symposium",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 symposium",
+  "en": "English symposium"
+ },
+ "シーズン": {
+  "src": "season",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 season",
+  "en": "English season"
+ },
+ "シート": {
+  "src": "sheet; seat",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sheet（垫子）或 seat（座位）",
+  "en": "English sheet (mat) or seat"
+ },
+ "シール": {
+  "src": "seal",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 seal；日语里指贴纸（英语说 sticker）",
+  "en": "English “seal” — in Japanese a sticker"
+ },
+ "シーン": {
+  "src": "scene",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 scene",
+  "en": "English scene"
+ },
+ "ジム": {
+  "src": "gym",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 gym",
+  "en": "English gym"
+ },
+ "ジャケット": {
+  "src": "jacket",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 jacket",
+  "en": "English jacket"
+ },
+ "ジャングル": {
+  "src": "jungle",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 jungle",
+  "en": "English jungle"
+ },
+ "ジャンル": {
+  "src": "genre",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 genre",
+  "en": "French genre"
+ },
+ "ジュース": {
+  "src": "juice",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 juice",
+  "en": "English juice"
+ },
+ "ジョギング": {
+  "src": "jogging",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 jogging",
+  "en": "English jogging"
+ },
+ "ジレンマ": {
+  "src": "dilemma",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 dilemma",
+  "en": "English dilemma"
+ },
+ "ジンクス": {
+  "src": "jinx",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 jinx；日语里好坏兆头、迷信说法都可以",
+  "en": "English jinx — in Japanese any superstition, good or bad"
+ },
+ "スイッチ": {
+  "src": "switch",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 switch",
+  "en": "English switch"
+ },
+ "スカート": {
+  "src": "skirt",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 skirt",
+  "en": "English skirt"
+ },
+ "スキル": {
+  "src": "skill",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 skill",
+  "en": "English skill"
+ },
+ "スキー": {
+  "src": "ski",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 ski（源自挪威语）",
+  "en": "English ski (from Norwegian)"
+ },
+ "スギ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "スクリーン": {
+  "src": "screen",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 screen",
+  "en": "English screen"
+ },
+ "スケジュール": {
+  "src": "schedule",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 schedule",
+  "en": "English schedule"
+ },
+ "スコア": {
+  "src": "score",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 score",
+  "en": "English score"
+ },
+ "スズメバチ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "スタイル": {
+  "src": "style",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 style；日语还指身材",
+  "en": "English “style” — also one’s figure in Japanese"
+ },
+ "スタジオ": {
+  "src": "studio",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 studio",
+  "en": "English studio"
+ },
+ "スタッフ": {
+  "src": "staff",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 staff",
+  "en": "English staff"
+ },
+ "スタミナ": {
+  "src": "stamina",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 stamina",
+  "en": "English stamina"
+ },
+ "スタンダード": {
+  "src": "standard",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 standard",
+  "en": "English standard"
+ },
+ "スタンプ": {
+  "src": "stamp",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 stamp；“聊天贴图”是日语里的用法",
+  "en": "English stamp; the “chat sticker” sense is Japanese"
+ },
+ "スター": {
+  "src": "star",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 star",
+  "en": "English star"
+ },
+ "スタート": {
+  "src": "start",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 start",
+  "en": "English start"
+ },
+ "ステップ": {
+  "src": "step",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 step",
+  "en": "English step"
+ },
+ "ステージ": {
+  "src": "stage",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 stage",
+  "en": "English stage"
+ },
+ "ストア": {
+  "src": "store",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 store",
+  "en": "English store"
+ },
+ "ストップ": {
+  "src": "stop",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 stop",
+  "en": "English stop"
+ },
+ "ストライキ": {
+  "src": "strike",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 strike",
+  "en": "English strike"
+ },
+ "ストレス": {
+  "src": "stress",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 stress",
+  "en": "English stress"
+ },
+ "ストレッチ": {
+  "src": "stretch",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 stretch",
+  "en": "English stretch"
+ },
+ "ストーブ": {
+  "src": "stove",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 stove；日语里指取暖炉，不是灶台",
+  "en": "English stove — in Japanese, a room heater"
+ },
+ "ストーリー": {
+  "src": "story",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 story",
+  "en": "English story"
+ },
+ "スパゲッティ": {
+  "src": "spaghetti",
+  "lang": "it",
+  "kind": "direct",
+  "zh": "意大利语 spaghetti",
+  "en": "Italian spaghetti"
+ },
+ "スピーカー": {
+  "src": "speaker",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 speaker",
+  "en": "English speaker"
+ },
+ "スピーチ": {
+  "src": "speech",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 speech",
+  "en": "English speech"
+ },
+ "スピード": {
+  "src": "speed",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 speed",
+  "en": "English speed"
+ },
+ "スプーン": {
+  "src": "spoon",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 spoon",
+  "en": "English spoon"
+ },
+ "スペース": {
+  "src": "space",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 space",
+  "en": "English space"
+ },
+ "スポーツ": {
+  "src": "sport(s)",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sport(s)",
+  "en": "English sport(s)"
+ },
+ "スポーツドリンク": {
+  "src": "sports drink",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sports drink",
+  "en": "English sports drink"
+ },
+ "スポーツマンシップ": {
+  "src": "sportsmanship",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sportsmanship",
+  "en": "English sportsmanship"
+ },
+ "スライド": {
+  "src": "slide",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 slide",
+  "en": "English slide"
+ },
+ "スランプ": {
+  "src": "slump",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 slump",
+  "en": "English slump"
+ },
+ "スリッパ": {
+  "src": "slipper",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 slipper",
+  "en": "English slipper"
+ },
+ "スーツ": {
+  "src": "suit",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 suit",
+  "en": "English suit"
+ },
+ "スーツケース": {
+  "src": "suitcase",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 suitcase",
+  "en": "English suitcase"
+ },
+ "スーパー": {
+  "src": "supermarket",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 supermarket 的缩略",
+  "en": "Short for English supermarket"
+ },
+ "スープ": {
+  "src": "soup",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 soup",
+  "en": "English soup"
+ },
+ "ズボン": {
+  "src": "jupon",
+  "lang": "fr",
+  "kind": "shift",
+  "zh": "一说来自法语 jupon（衬裙）",
+  "en": "Possibly from French jupon (“petticoat”)"
+ },
+ "セダン": {
+  "src": "sedan",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sedan",
+  "en": "English sedan"
+ },
+ "セット": {
+  "src": "set",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 set",
+  "en": "English set"
+ },
+ "セミナー": {
+  "src": "seminar",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 seminar",
+  "en": "English seminar"
+ },
+ "セルフ": {
+  "src": "self-service",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 self（self-service 的缩略）",
+  "en": "English “self(-service)”, shortened"
+ },
+ "センサー": {
+  "src": "sensor",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sensor",
+  "en": "English sensor"
+ },
+ "センター": {
+  "src": "center",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 center",
+  "en": "English center"
+ },
+ "セーター": {
+  "src": "sweater",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sweater",
+  "en": "English sweater"
+ },
+ "セール": {
+  "src": "sale",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sale",
+  "en": "English sale"
+ },
+ "セールス": {
+  "src": "sales",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sales",
+  "en": "English sales"
+ },
+ "ゼミ": {
+  "src": "Seminar",
+  "lang": "de",
+  "kind": "short",
+  "zh": "德语 Seminar（ゼミナール的缩略）",
+  "en": "German Seminar (ゼミナール), shortened"
+ },
+ "ゼンマイ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ソファ": {
+  "src": "sofa",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sofa",
+  "en": "English sofa"
+ },
+ "ソファー": {
+  "src": "sofa",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 sofa",
+  "en": "English sofa"
+ },
+ "ソフト": {
+  "src": "software; soft",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 soft（software 的缩略）",
+  "en": "English “soft(ware)”, shortened"
+ },
+ "ソロ": {
+  "src": "solo",
+  "lang": "it",
+  "kind": "direct",
+  "zh": "意大利语 solo（单独）",
+  "en": "Italian solo (“alone”)"
+ },
+ "タイトル": {
+  "src": "title",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 title",
+  "en": "English title"
+ },
+ "タイプ": {
+  "src": "type",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 type",
+  "en": "English type"
+ },
+ "タイマー": {
+  "src": "timer",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 timer",
+  "en": "English timer"
+ },
+ "タイム": {
+  "src": "time",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 time",
+  "en": "English time"
+ },
+ "タイヤ": {
+  "src": "tire",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 tire",
+  "en": "English tire"
+ },
+ "タオル": {
+  "src": "towel",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 towel",
+  "en": "English towel"
+ },
+ "タクシー": {
+  "src": "taxi",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 taxi",
+  "en": "English taxi"
+ },
+ "タバコ": {
+  "src": "tabaco",
+  "lang": "pt",
+  "kind": "direct",
+  "zh": "葡萄牙语 tabaco",
+  "en": "Portuguese tabaco"
+ },
+ "タブー": {
+  "src": "taboo",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 taboo",
+  "en": "English taboo"
+ },
+ "ダイエット": {
+  "src": "diet",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 diet",
+  "en": "English diet"
+ },
+ "ダイヤ": {
+  "src": "diagram / diamond",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 diagram（时刻表）/ diamond 的缩略",
+  "en": "English “diagram” (timetable) / “diamond”, shortened"
+ },
+ "ダウン": {
+  "src": "down",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 down",
+  "en": "English down"
+ },
+ "ダウンロード": {
+  "src": "download",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 download",
+  "en": "English download"
+ },
+ "ダクト": {
+  "src": "duct",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 duct",
+  "en": "English duct"
+ },
+ "ダム": {
+  "src": "dam",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 dam",
+  "en": "English dam"
+ },
+ "ダンス": {
+  "src": "dance",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 dance",
+  "en": "English dance"
+ },
+ "チェック": {
+  "src": "check",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 check",
+  "en": "English check"
+ },
+ "チェックイン": {
+  "src": "check-in",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 check-in",
+  "en": "English check-in"
+ },
+ "チェロ": {
+  "src": "cello (violoncello)",
+  "lang": "it",
+  "kind": "direct",
+  "zh": "意大利语 cello（violoncello 的缩略）",
+  "en": "Italian cello (short for violoncello)"
+ },
+ "チェーン": {
+  "src": "chain",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 chain",
+  "en": "English chain"
+ },
+ "チケット": {
+  "src": "ticket",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 ticket",
+  "en": "English ticket"
+ },
+ "チャイム": {
+  "src": "chime",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 chime",
+  "en": "English chime"
+ },
+ "チャット": {
+  "src": "chat",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 chat",
+  "en": "English chat"
+ },
+ "チャンス": {
+  "src": "chance",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 chance",
+  "en": "English chance"
+ },
+ "チャージ": {
+  "src": "charge",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 charge",
+  "en": "English charge"
+ },
+ "チューリップ": {
+  "src": "tulip",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 tulip",
+  "en": "English tulip"
+ },
+ "チョコレート": {
+  "src": "chocolate",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 chocolate",
+  "en": "English chocolate"
+ },
+ "チョーク": {
+  "src": "chalk",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 chalk",
+  "en": "English chalk"
+ },
+ "チラシ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "チーズ": {
+  "src": "cheese",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 cheese",
+  "en": "English cheese"
+ },
+ "チーム": {
+  "src": "team",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 team",
+  "en": "English team"
+ },
+ "チームリーダー": {
+  "src": "team leader",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 team leader",
+  "en": "English team leader"
+ },
+ "ツアー": {
+  "src": "tour",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 tour",
+  "en": "English tour"
+ },
+ "ツイン": {
+  "src": "twin room",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 twin（twin room 的缩略）",
+  "en": "English “twin (room)”, shortened"
+ },
+ "ツール": {
+  "src": "tool",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 tool",
+  "en": "English tool"
+ },
+ "テキスト": {
+  "src": "text",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 text（常作 textbook 的缩略）",
+  "en": "English text; often short for textbook"
+ },
+ "テスト": {
+  "src": "test",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 test",
+  "en": "English test"
+ },
+ "テニス": {
+  "src": "tennis",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 tennis",
+  "en": "English tennis"
+ },
+ "テレビ": {
+  "src": "television",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 television 的缩略",
+  "en": "Short for English television"
+ },
+ "テロ": {
+  "src": "terrorism",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 terrorism（テロリズム）的缩略；一说德语 Terror",
+  "en": "Short for テロリズム, from English terrorism (or German Terror)"
+ },
+ "テンション": {
+  "src": "tension",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 tension；日语多指情绪高涨、兴致",
+  "en": "English tension — in Japanese mostly mood, excitement"
+ },
+ "テント": {
+  "src": "tent",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 tent",
+  "en": "English tent"
+ },
+ "テンポ": {
+  "src": "tempo",
+  "lang": "it",
+  "kind": "direct",
+  "zh": "意大利语 tempo",
+  "en": "Italian tempo"
+ },
+ "テーブル": {
+  "src": "table",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 table",
+  "en": "English table"
+ },
+ "テープ": {
+  "src": "tape",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 tape",
+  "en": "English tape"
+ },
+ "テーマ": {
+  "src": "Thema",
+  "lang": "de",
+  "kind": "direct",
+  "zh": "德语 Thema",
+  "en": "German Thema"
+ },
+ "ディレクター": {
+  "src": "director",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 director",
+  "en": "English director"
+ },
+ "デザイン": {
+  "src": "design",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 design",
+  "en": "English design"
+ },
+ "デジタル": {
+  "src": "digital",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 digital",
+  "en": "English digital"
+ },
+ "デスク": {
+  "src": "desk",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 desk；也指报社、电视台的编辑主任",
+  "en": "English desk; also the editor in charge at a newsroom"
+ },
+ "デッキ": {
+  "src": "deck",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 deck",
+  "en": "English deck"
+ },
+ "デッドヒート": {
+  "src": "dead heat",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 dead heat（平局）；日语指激烈角逐",
+  "en": "English dead heat (a tie) — in Japanese a close race"
+ },
+ "デパート": {
+  "src": "department store",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 department store 的缩略",
+  "en": "Short for English department store"
+ },
+ "デビュー": {
+  "src": "début",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 début",
+  "en": "French début"
+ },
+ "データ": {
+  "src": "data",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 data",
+  "en": "English data"
+ },
+ "トイレ": {
+  "src": "toilet",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 toilet 的缩略",
+  "en": "Short for English toilet"
+ },
+ "トップ": {
+  "src": "top",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 top",
+  "en": "English top"
+ },
+ "トマト": {
+  "src": "tomato",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 tomato",
+  "en": "English tomato"
+ },
+ "トラウマ": {
+  "src": "Trauma",
+  "lang": "de",
+  "kind": "direct",
+  "zh": "德语 Trauma（源自希腊语“伤”）",
+  "en": "German Trauma (from Greek “wound”)"
+ },
+ "トラック": {
+  "src": "truck / track",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 truck / track",
+  "en": "English truck / track"
+ },
+ "トラブル": {
+  "src": "trouble",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 trouble",
+  "en": "English trouble"
+ },
+ "トレーナー": {
+  "src": "trainer",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 trainer；“卫衣”义是日语独有",
+  "en": "English “trainer”; “sweatshirt” sense is Japan-only"
+ },
+ "トレーニング": {
+  "src": "training",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 training",
+  "en": "English training"
+ },
+ "ドア": {
+  "src": "door",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 door",
+  "en": "English door"
+ },
+ "ドキュメンタリー": {
+  "src": "documentary",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 documentary",
+  "en": "English documentary"
+ },
+ "ドジョウ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ドライバー": {
+  "src": "driver; screwdriver",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 driver；螺丝刀即 screwdriver",
+  "en": "English driver; screwdriver"
+ },
+ "ドライブ": {
+  "src": "drive",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 drive",
+  "en": "English drive"
+ },
+ "ドラマ": {
+  "src": "drama",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 drama",
+  "en": "English drama"
+ },
+ "ドラム": {
+  "src": "drum",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 drum",
+  "en": "English drum"
+ },
+ "ドル": {
+  "src": "dollar",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 dollar（即英语 dollar）",
+  "en": "Dutch dollar (= English dollar)"
+ },
+ "ドレス": {
+  "src": "dress",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 dress",
+  "en": "English dress"
+ },
+ "ドレッシング": {
+  "src": "dressing",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 dressing",
+  "en": "English dressing"
+ },
+ "ナイト": {
+  "src": "night",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 night",
+  "en": "English night"
+ },
+ "ナイフ": {
+  "src": "knife",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 knife",
+  "en": "English knife"
+ },
+ "ナレーター": {
+  "src": "narrator",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 narrator",
+  "en": "English narrator"
+ },
+ "ナンバー": {
+  "src": "number",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 number",
+  "en": "English number"
+ },
+ "ナンバーワン": {
+  "src": "number one",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 number one",
+  "en": "English number one"
+ },
+ "ニュアンス": {
+  "src": "nuance",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 nuance",
+  "en": "French nuance"
+ },
+ "ニュース": {
+  "src": "news",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 news",
+  "en": "English news"
+ },
+ "ネクタイ": {
+  "src": "necktie",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 necktie",
+  "en": "English necktie"
+ },
+ "ネック": {
+  "src": "bottleneck",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 bottleneck（瓶颈）的缩略",
+  "en": "English bottleneck, shortened to “neck”"
+ },
+ "ネット": {
+  "src": "net",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 net（internet 的缩略）",
+  "en": "English net (short for internet)"
+ },
+ "ノウハウ": {
+  "src": "know-how",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 know-how",
+  "en": "English know-how"
+ },
+ "ノルマ": {
+  "src": "norma",
+  "lang": "ru",
+  "kind": "direct",
+  "zh": "俄语 norma（定额）",
+  "en": "Russian norma (“quota, norm”)"
+ },
+ "ノート": {
+  "src": "notebook",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 notebook 的缩略",
+  "en": "Short for English notebook"
+ },
+ "ハイキング": {
+  "src": "hiking",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 hiking",
+  "en": "English hiking"
+ },
+ "ハイツ": {
+  "src": "heights",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 heights；日语用作公寓楼名",
+  "en": "English “heights” — used for apartment names"
+ },
+ "ハウス": {
+  "src": "house",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 house；日语还指塑料大棚（温室）",
+  "en": "English house — in Japanese also a (plastic) greenhouse"
+ },
+ "ハエ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ハチ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ハンカチ": {
+  "src": "handkerchief",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 handkerchief 的缩略",
+  "en": "Short for English handkerchief"
+ },
+ "ハンデ": {
+  "src": "handicap",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 handicap 的缩略（ハンディキャップ）",
+  "en": "English handicap, shortened"
+ },
+ "ハンドル": {
+  "src": "handle",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 handle；日语指方向盘（英语 steering wheel）",
+  "en": "English “handle” — in Japanese a steering wheel"
+ },
+ "ハンバーグ": {
+  "src": "Hamburg steak",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 Hamburg steak 的缩略；不是汉堡包",
+  "en": "Short for “Hamburg steak” — not a burger"
+ },
+ "ハードル": {
+  "src": "hurdle",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 hurdle",
+  "en": "English hurdle"
+ },
+ "バイク": {
+  "src": "bike",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 bike；日语指摩托车，不是自行车",
+  "en": "English “bike” — in Japanese a motorbike"
+ },
+ "バイト": {
+  "src": "Arbeit",
+  "lang": "de",
+  "kind": "short",
+  "zh": "德语 Arbeit（アルバイト的缩略，原义：工作）",
+  "en": "German Arbeit (“work”), from アルバイト"
+ },
+ "バケツ": {
+  "src": "bucket",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bucket",
+  "en": "English bucket"
+ },
+ "バス": {
+  "src": "bus",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bus",
+  "en": "English bus"
+ },
+ "バスケット": {
+  "src": "basket / basketball",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 basket；“篮球”义是 basketball 的缩略",
+  "en": "English basket; “basketball” sense is shortened"
+ },
+ "バター": {
+  "src": "butter",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 butter",
+  "en": "English butter"
+ },
+ "バッグ": {
+  "src": "bag",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bag",
+  "en": "English bag"
+ },
+ "バット": {
+  "src": "bat",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bat",
+  "en": "English bat"
+ },
+ "バドミントン": {
+  "src": "badminton",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 badminton",
+  "en": "English badminton"
+ },
+ "バナナ": {
+  "src": "banana",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 banana",
+  "en": "English banana"
+ },
+ "バラ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "バランス": {
+  "src": "balance",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 balance",
+  "en": "English balance"
+ },
+ "バルコニー": {
+  "src": "balcony",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 balcony",
+  "en": "English balcony"
+ },
+ "バンク": {
+  "src": "bank",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bank",
+  "en": "English bank"
+ },
+ "バンド": {
+  "src": "band",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 band",
+  "en": "English band"
+ },
+ "バージョン": {
+  "src": "version",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 version",
+  "en": "English version"
+ },
+ "バーベキュー": {
+  "src": "barbecue",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 barbecue",
+  "en": "English barbecue"
+ },
+ "パイ": {
+  "src": "pie",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pie",
+  "en": "English pie"
+ },
+ "パイロット": {
+  "src": "pilot",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pilot",
+  "en": "English pilot"
+ },
+ "パスタ": {
+  "src": "pasta",
+  "lang": "it",
+  "kind": "direct",
+  "zh": "意大利语 pasta",
+  "en": "Italian pasta"
+ },
+ "パスポート": {
+  "src": "passport",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 passport",
+  "en": "English passport"
+ },
+ "パスワード": {
+  "src": "password",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 password",
+  "en": "English password"
+ },
+ "パズル": {
+  "src": "puzzle",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 puzzle",
+  "en": "English puzzle"
+ },
+ "パソコン": {
+  "src": "personal computer",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 personal computer 的缩略",
+  "en": "Short for English personal computer"
+ },
+ "パック": {
+  "src": "pack",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pack",
+  "en": "English pack"
+ },
+ "パッケージ": {
+  "src": "package",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 package",
+  "en": "English package"
+ },
+ "パネル": {
+  "src": "panel",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 panel",
+  "en": "English panel"
+ },
+ "パフォーマンス": {
+  "src": "performance",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 performance",
+  "en": "English performance"
+ },
+ "パン": {
+  "src": "pão",
+  "lang": "pt",
+  "kind": "direct",
+  "zh": "葡萄牙语 pão",
+  "en": "Portuguese pão"
+ },
+ "パンダ": {
+  "src": "panda",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 panda",
+  "en": "English panda"
+ },
+ "パンフレット": {
+  "src": "pamphlet",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pamphlet",
+  "en": "English pamphlet"
+ },
+ "パーソナル": {
+  "src": "personal",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 personal",
+  "en": "English personal"
+ },
+ "パーティー": {
+  "src": "party",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 party",
+  "en": "English party"
+ },
+ "パート": {
+  "src": "part; part-time",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 part；“兼职”义是 part-time 的缩略",
+  "en": "English part; “part-time job” sense is short for part-time"
+ },
+ "ヒット": {
+  "src": "hit",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 hit",
+  "en": "English hit"
+ },
+ "ヒノキ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ヒント": {
+  "src": "hint",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 hint",
+  "en": "English hint"
+ },
+ "ヒーター": {
+  "src": "heater",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 heater",
+  "en": "English heater"
+ },
+ "ビザ": {
+  "src": "visa",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 visa",
+  "en": "English visa"
+ },
+ "ビジネス": {
+  "src": "business",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 business",
+  "en": "English business"
+ },
+ "ビジネスマン": {
+  "src": "businessman",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 businessman；日语泛指上班族",
+  "en": "English businessman — in Japanese any office worker"
+ },
+ "ビデオ": {
+  "src": "video",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 video",
+  "en": "English video"
+ },
+ "ビニール": {
+  "src": "vinyl",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 vinyl；日语泛指塑料薄膜、塑料袋",
+  "en": "English vinyl — in Japanese, any plastic film or bag"
+ },
+ "ビル": {
+  "src": "building",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 building 的缩略",
+  "en": "Short for English building"
+ },
+ "ビール": {
+  "src": "bier",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 bier",
+  "en": "Dutch bier"
+ },
+ "ピアニスト": {
+  "src": "pianist",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pianist",
+  "en": "English pianist"
+ },
+ "ピアノ": {
+  "src": "piano",
+  "lang": "it",
+  "kind": "direct",
+  "zh": "意大利语 piano（pianoforte 的缩略）",
+  "en": "Italian piano (short for pianoforte)"
+ },
+ "ピクニック": {
+  "src": "picnic",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 picnic",
+  "en": "English picnic"
+ },
+ "ピザ": {
+  "src": "pizza",
+  "lang": "it",
+  "kind": "direct",
+  "zh": "意大利语 pizza",
+  "en": "Italian pizza"
+ },
+ "ピント": {
+  "src": "brandpunt",
+  "lang": "nl",
+  "kind": "short",
+  "zh": "荷兰语 brandpunt（焦点）的变形缩略",
+  "en": "From Dutch brandpunt (“focal point”), shortened"
+ },
+ "ファイル": {
+  "src": "file",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 file",
+  "en": "English file"
+ },
+ "ファスナー": {
+  "src": "fastener",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 fastener；日语专指拉链（zipper）",
+  "en": "English “fastener” — in Japanese a zipper"
+ },
+ "ファッション": {
+  "src": "fashion",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 fashion",
+  "en": "English fashion"
+ },
+ "ファン": {
+  "src": "fan",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 fan",
+  "en": "English fan"
+ },
+ "フィルム": {
+  "src": "film",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 film",
+  "en": "English film"
+ },
+ "フォークリフト": {
+  "src": "forklift",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 forklift",
+  "en": "English forklift"
+ },
+ "フライ": {
+  "src": "fry",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 fry；日语专指裹面包糠的炸物",
+  "en": "English fry — in Japanese, breaded deep-fried food"
+ },
+ "フラッシュ": {
+  "src": "flash",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 flash",
+  "en": "English flash"
+ },
+ "フリー": {
+  "src": "free",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 free；也指自由职业、不隶属公司",
+  "en": "English free; also “freelance, not tied to a company”"
+ },
+ "フル": {
+  "src": "full",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 full",
+  "en": "English full"
+ },
+ "フルーツ": {
+  "src": "fruit",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 fruit",
+  "en": "English fruit"
+ },
+ "フレーム": {
+  "src": "frame",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 frame",
+  "en": "English frame"
+ },
+ "フロント": {
+  "src": "front desk",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 front desk 的缩略",
+  "en": "Short for English front desk"
+ },
+ "ブラシ": {
+  "src": "brush",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 brush",
+  "en": "English brush"
+ },
+ "ブラック": {
+  "src": "black",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 black",
+  "en": "English black"
+ },
+ "ブランク": {
+  "src": "blank",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 blank；日语常指中断的空白期",
+  "en": "English blank; in Japanese often a gap, time away"
+ },
+ "ブランコ": {
+  "src": "balanço",
+  "lang": "pt",
+  "kind": "direct",
+  "zh": "一说来自葡萄牙语 balanço（摇荡），未有定论",
+  "en": "Possibly from Portuguese balanço (“swinging”); disputed"
+ },
+ "ブランド": {
+  "src": "brand",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 brand",
+  "en": "English brand"
+ },
+ "ブレンド": {
+  "src": "blend",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 blend",
+  "en": "English blend"
+ },
+ "ブレーキ": {
+  "src": "brake",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 brake",
+  "en": "English brake"
+ },
+ "ブース": {
+  "src": "booth",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 booth",
+  "en": "English booth"
+ },
+ "ブーム": {
+  "src": "boom",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 boom",
+  "en": "English boom"
+ },
+ "プライオリティ": {
+  "src": "priority",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 priority",
+  "en": "English priority"
+ },
+ "プライド": {
+  "src": "pride",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pride",
+  "en": "English pride"
+ },
+ "プライバシー": {
+  "src": "privacy",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 privacy",
+  "en": "English privacy"
+ },
+ "プライベート": {
+  "src": "private",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 private",
+  "en": "English private"
+ },
+ "プラスチック": {
+  "src": "plastic",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 plastic",
+  "en": "English plastic"
+ },
+ "プラネタリウム": {
+  "src": "planetarium",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 planetarium",
+  "en": "English planetarium"
+ },
+ "プラン": {
+  "src": "plan",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 plan",
+  "en": "English plan"
+ },
+ "プランナー": {
+  "src": "planner",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 planner",
+  "en": "English planner"
+ },
+ "プリン": {
+  "src": "pudding",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 pudding；日语专指焦糖布丁",
+  "en": "English pudding — in Japan, caramel custard pudding"
+ },
+ "プリンター": {
+  "src": "printer",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 printer",
+  "en": "English printer"
+ },
+ "プリント": {
+  "src": "print",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 print；日语还指讲义、通知单",
+  "en": "English “print” — also a handout in Japanese"
+ },
+ "プレゼン": {
+  "src": "presentation",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 presentation 的缩略",
+  "en": "English “presen(tation)”, shortened"
+ },
+ "プレゼント": {
+  "src": "present",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 present",
+  "en": "English present"
+ },
+ "プレッシャー": {
+  "src": "pressure",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pressure",
+  "en": "English pressure"
+ },
+ "プレー": {
+  "src": "play",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 play",
+  "en": "English play"
+ },
+ "プレート": {
+  "src": "plate",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 plate",
+  "en": "English plate"
+ },
+ "プロ": {
+  "src": "professional",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 professional 的缩略",
+  "en": "English “pro(fessional)”, shortened"
+ },
+ "プログラミング": {
+  "src": "programming",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 programming",
+  "en": "English programming"
+ },
+ "プロジェクター": {
+  "src": "projector",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 projector",
+  "en": "English projector"
+ },
+ "プロジェクト": {
+  "src": "project",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 project",
+  "en": "English project"
+ },
+ "プロデューサー": {
+  "src": "producer",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 producer",
+  "en": "English producer"
+ },
+ "プール": {
+  "src": "pool",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 pool（swimming pool）",
+  "en": "English pool (swimming pool)"
+ },
+ "ヘアサロン": {
+  "src": "hair salon",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 hair salon",
+  "en": "English hair salon"
+ },
+ "ヘッドホン": {
+  "src": "headphone",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 headphone",
+  "en": "English headphone"
+ },
+ "ヘリコプター": {
+  "src": "helicopter",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 helicopter",
+  "en": "English helicopter"
+ },
+ "ヘルパー": {
+  "src": "helper",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 helper；日语多指上门护工、家政员",
+  "en": "English helper; in Japanese usually a home care worker"
+ },
+ "ヘルメット": {
+  "src": "helmet",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 helmet",
+  "en": "English helmet"
+ },
+ "ベッド": {
+  "src": "bed",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bed",
+  "en": "English bed"
+ },
+ "ベテラン": {
+  "src": "veteran",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 veteran",
+  "en": "English veteran"
+ },
+ "ベビーカー": {
+  "src": "baby + car",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：baby + car（英语说 stroller）",
+  "en": "Made in Japan from baby + car (English: stroller)"
+ },
+ "ベランダ": {
+  "src": "veranda",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 veranda",
+  "en": "English veranda"
+ },
+ "ベル": {
+  "src": "bell",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bell",
+  "en": "English bell"
+ },
+ "ベルト": {
+  "src": "belt",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 belt",
+  "en": "English belt"
+ },
+ "ベンチ": {
+  "src": "bench",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bench",
+  "en": "English bench"
+ },
+ "ペア": {
+  "src": "pair",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pair",
+  "en": "English pair"
+ },
+ "ペット": {
+  "src": "pet",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pet",
+  "en": "English pet"
+ },
+ "ペットボトル": {
+  "src": "PET + bottle",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：PET（聚酯）+ bottle",
+  "en": "Made in Japan from PET (the plastic) + bottle"
+ },
+ "ペラペラ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ペン": {
+  "src": "pen",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pen",
+  "en": "English pen"
+ },
+ "ペンキ": {
+  "src": "pek",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 pek（原指沥青）",
+  "en": "Dutch pek (originally “pitch, tar”)"
+ },
+ "ページ": {
+  "src": "page",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 page",
+  "en": "English page"
+ },
+ "ペース": {
+  "src": "pace",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pace",
+  "en": "English pace"
+ },
+ "ホストファミリー": {
+  "src": "host family",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 host family",
+  "en": "English host family"
+ },
+ "ホテル": {
+  "src": "hotel",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 hotel",
+  "en": "English hotel"
+ },
+ "ホリデー": {
+  "src": "holiday",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 holiday",
+  "en": "English holiday"
+ },
+ "ホワイト": {
+  "src": "white",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 white",
+  "en": "English white"
+ },
+ "ホーム": {
+  "src": "platform",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 platform 的缩略",
+  "en": "Short for English platform"
+ },
+ "ホームステイ": {
+  "src": "homestay",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 homestay",
+  "en": "English homestay"
+ },
+ "ホームセンター": {
+  "src": "home + center",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：home + center",
+  "en": "Made in Japan from English home + center"
+ },
+ "ホームページ": {
+  "src": "home page",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 home page；日语里也指整个网站",
+  "en": "English “home page” — in Japanese also a whole website"
+ },
+ "ホール": {
+  "src": "hall",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 hall",
+  "en": "English hall"
+ },
+ "ボウリング": {
+  "src": "bowling",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bowling",
+  "en": "English bowling"
+ },
+ "ボタン": {
+  "src": "botão",
+  "lang": "pt",
+  "kind": "direct",
+  "zh": "葡萄牙语 botão",
+  "en": "Portuguese botão"
+ },
+ "ボックス": {
+  "src": "box",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 box",
+  "en": "English box"
+ },
+ "ボランティア": {
+  "src": "volunteer",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 volunteer",
+  "en": "English volunteer"
+ },
+ "ボリューム": {
+  "src": "volume",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 volume",
+  "en": "English volume"
+ },
+ "ボーダー": {
+  "src": "border",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 border；日语还指横条纹（ボーダー柄）",
+  "en": "English border — in Japanese also horizontal stripes"
+ },
+ "ボーダーライン": {
+  "src": "borderline",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 borderline",
+  "en": "English borderline"
+ },
+ "ボート": {
+  "src": "boat",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 boat",
+  "en": "English boat"
+ },
+ "ボード": {
+  "src": "board",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 board",
+  "en": "English board"
+ },
+ "ボーナス": {
+  "src": "bonus",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 bonus",
+  "en": "English bonus"
+ },
+ "ボール": {
+  "src": "ball",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 ball",
+  "en": "English ball"
+ },
+ "ボールペン": {
+  "src": "ball(point) pen",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 ball(point) pen",
+  "en": "English ball(point) pen"
+ },
+ "ポイント": {
+  "src": "point",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 point",
+  "en": "English point"
+ },
+ "ポケット": {
+  "src": "pocket",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 pocket",
+  "en": "English pocket"
+ },
+ "ポスター": {
+  "src": "poster",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 poster",
+  "en": "English poster"
+ },
+ "ポスト": {
+  "src": "post",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 post；日语里指邮筒、信箱",
+  "en": "English post — in Japanese, a postbox or mailbox"
+ },
+ "ポテンシャル": {
+  "src": "potential",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 potential",
+  "en": "English potential"
+ },
+ "ポトス": {
+  "src": "Pothos",
+  "lang": "la",
+  "kind": "direct",
+  "zh": "拉丁语 Pothos（植物属名）",
+  "en": "Latin Pothos (plant genus name)"
+ },
+ "マイホーム": {
+  "src": "my + home",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：my + home（自己的房子）",
+  "en": "Made in Japan from my + home (“one’s own house”)"
+ },
+ "マスク": {
+  "src": "mask",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 mask",
+  "en": "English mask"
+ },
+ "マスター": {
+  "src": "master",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 master；日语也指酒吧、咖啡店的老板",
+  "en": "English master — in Japanese also the owner of a bar or café"
+ },
+ "マナー": {
+  "src": "manners",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 manners",
+  "en": "English manners"
+ },
+ "マニュアル": {
+  "src": "manual",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 manual",
+  "en": "English manual"
+ },
+ "マフラー": {
+  "src": "muffler",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 muffler；现代英语多指消音器，围巾说 scarf",
+  "en": "English muffler — now usually “scarf” in English"
+ },
+ "マラソン": {
+  "src": "marathon",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 marathon",
+  "en": "English marathon"
+ },
+ "マンション": {
+  "src": "mansion",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 mansion；日语里指公寓楼，不是豪宅",
+  "en": "English “mansion” — but in Japanese a condo building"
+ },
+ "ミス": {
+  "src": "miss",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 miss；日语指失误（英语说 mistake）",
+  "en": "English “miss” — a mistake is “mistake” in English"
+ },
+ "ミツバチ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "ミニ": {
+  "src": "mini",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 mini",
+  "en": "English mini"
+ },
+ "ミニバン": {
+  "src": "minivan",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 minivan",
+  "en": "English minivan"
+ },
+ "ミルク": {
+  "src": "milk",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 milk",
+  "en": "English milk"
+ },
+ "ミーティング": {
+  "src": "meeting",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 meeting",
+  "en": "English meeting"
+ },
+ "メカニズム": {
+  "src": "mechanism",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 mechanism",
+  "en": "English mechanism"
+ },
+ "メジャー": {
+  "src": "measure",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 measure（指 tape measure 卷尺）",
+  "en": "English “(tape) measure”"
+ },
+ "メダカ": {
+  "src": "",
+  "lang": "",
+  "kind": "none",
+  "zh": "",
+  "en": ""
+ },
+ "メッセージ": {
+  "src": "message",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 message",
+  "en": "English message"
+ },
+ "メディア": {
+  "src": "media",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 media",
+  "en": "English media"
+ },
+ "メニュー": {
+  "src": "menu",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 menu",
+  "en": "English menu"
+ },
+ "メモ": {
+  "src": "memo",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 memo",
+  "en": "English memo"
+ },
+ "メモリ": {
+  "src": "memory",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 memory",
+  "en": "English memory"
+ },
+ "メリット": {
+  "src": "merit",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 merit；日语指好处、优点（advantage）",
+  "en": "English “merit” — in Japanese an advantage"
+ },
+ "メンバー": {
+  "src": "member",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 member",
+  "en": "English member"
+ },
+ "メーカー": {
+  "src": "maker",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 maker",
+  "en": "English maker"
+ },
+ "メートル": {
+  "src": "mètre",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 mètre",
+  "en": "French mètre"
+ },
+ "メール": {
+  "src": "mail",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 mail（e-mail 的缩略）",
+  "en": "English mail (short for e-mail)"
+ },
+ "メールアドレス": {
+  "src": "mail + address",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：mail + address（英语说 email address）",
+  "en": "Made in Japan: mail + address (English “email address”)"
+ },
+ "モデル": {
+  "src": "model",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 model",
+  "en": "English model"
+ },
+ "モニター": {
+  "src": "monitor",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 monitor；日语也指新产品试用者",
+  "en": "English monitor; also a product tester in Japanese"
+ },
+ "モラル": {
+  "src": "moral",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 moral",
+  "en": "English moral"
+ },
+ "モール": {
+  "src": "mall",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 mall",
+  "en": "English mall"
+ },
+ "ユニフォーム": {
+  "src": "uniform",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 uniform",
+  "en": "English uniform"
+ },
+ "ユース": {
+  "src": "youth",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 youth",
+  "en": "English youth"
+ },
+ "ヨガ": {
+  "src": "yoga",
+  "lang": "sa",
+  "kind": "direct",
+  "zh": "梵语 yoga（经英语传入）",
+  "en": "Sanskrit yoga, via English"
+ },
+ "ライオン": {
+  "src": "lion",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 lion",
+  "en": "English lion"
+ },
+ "ライト": {
+  "src": "light",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 light",
+  "en": "English light"
+ },
+ "ライブ": {
+  "src": "live",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 live；日语作名词指现场演出",
+  "en": "English live; as a noun in Japanese, a live show"
+ },
+ "ライン": {
+  "src": "line",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 line",
+  "en": "English line"
+ },
+ "ラグビー": {
+  "src": "rugby",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 rugby",
+  "en": "English rugby"
+ },
+ "ラケット": {
+  "src": "racket",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 racket",
+  "en": "English racket"
+ },
+ "ラジオ": {
+  "src": "radio",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 radio",
+  "en": "English radio"
+ },
+ "ラストシーン": {
+  "src": "last + scene",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：last + scene（英语说 final scene）",
+  "en": "Made in Japan from last + scene (English: final scene)"
+ },
+ "ラック": {
+  "src": "rack",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 rack",
+  "en": "English rack"
+ },
+ "ラベル": {
+  "src": "label",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 label",
+  "en": "English label"
+ },
+ "ランチ": {
+  "src": "lunch",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 lunch",
+  "en": "English lunch"
+ },
+ "ランドセル": {
+  "src": "ransel",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 ransel（背囊）",
+  "en": "Dutch ransel (“knapsack”)"
+ },
+ "ランドリー": {
+  "src": "laundry",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 laundry",
+  "en": "English laundry"
+ },
+ "ランナー": {
+  "src": "runner",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 runner",
+  "en": "English runner"
+ },
+ "ラーメン": {
+  "src": "拉面 lāmiàn",
+  "lang": "zh",
+  "kind": "direct",
+  "zh": "一说来自汉语“拉面”（lāmiàn）",
+  "en": "Possibly from Chinese lāmiàn (拉面)"
+ },
+ "リサイクル": {
+  "src": "recycle",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 recycle",
+  "en": "English recycle"
+ },
+ "リスク": {
+  "src": "risk",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 risk",
+  "en": "English risk"
+ },
+ "リスト": {
+  "src": "list",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 list",
+  "en": "English list"
+ },
+ "リストラ": {
+  "src": "restructuring",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 restructuring 的缩略；日语多指裁员",
+  "en": "English “restructuring”, shortened; usually = layoffs"
+ },
+ "リスナー": {
+  "src": "listener",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 listener",
+  "en": "English listener"
+ },
+ "リズム": {
+  "src": "rhythm",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 rhythm",
+  "en": "English rhythm"
+ },
+ "リセット": {
+  "src": "reset",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 reset",
+  "en": "English reset"
+ },
+ "リハーサル": {
+  "src": "rehearsal",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 rehearsal",
+  "en": "English rehearsal"
+ },
+ "リビング": {
+  "src": "living room",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 living room 的缩略",
+  "en": "English “living (room)”, shortened"
+ },
+ "リフォーム": {
+  "src": "reform",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 reform；日语指房屋翻修（renovation）",
+  "en": "English “reform” — in Japanese a home renovation"
+ },
+ "リボン": {
+  "src": "ribbon",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 ribbon",
+  "en": "English ribbon"
+ },
+ "リムジン": {
+  "src": "limousine",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 limousine；日语常指机场大巴",
+  "en": "English “limousine” — often an airport bus in Japan"
+ },
+ "リモコン": {
+  "src": "remote control",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 remote control 的缩略",
+  "en": "English “remote control”, shortened"
+ },
+ "リモート": {
+  "src": "remote",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 remote",
+  "en": "English remote"
+ },
+ "リュック": {
+  "src": "Rucksack",
+  "lang": "de",
+  "kind": "short",
+  "zh": "德语 Rucksack（リュックサック的缩略）",
+  "en": "German Rucksack (リュックサック), shortened"
+ },
+ "リラックス": {
+  "src": "relax",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 relax",
+  "en": "English relax"
+ },
+ "リリース": {
+  "src": "release",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 release",
+  "en": "English release"
+ },
+ "リーダー": {
+  "src": "leader",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 leader",
+  "en": "English leader"
+ },
+ "リード": {
+  "src": "lead",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 lead",
+  "en": "English lead"
+ },
+ "ルーズ": {
+  "src": "loose",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 loose；日语指散漫、不守时",
+  "en": "English loose — in Japanese sloppy, unpunctual"
+ },
+ "ルート": {
+  "src": "route",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 route",
+  "en": "English route"
+ },
+ "ルーム": {
+  "src": "room",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 room",
+  "en": "English room"
+ },
+ "ルール": {
+  "src": "rule",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 rule",
+  "en": "English rule"
+ },
+ "レイアウト": {
+  "src": "layout",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 layout",
+  "en": "English layout"
+ },
+ "レギュラー": {
+  "src": "regular",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 regular",
+  "en": "English regular"
+ },
+ "レシピ": {
+  "src": "recipe",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 recipe",
+  "en": "English recipe"
+ },
+ "レシート": {
+  "src": "receipt",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 receipt",
+  "en": "English receipt"
+ },
+ "レジ": {
+  "src": "cash register",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 register（cash register 的缩略）",
+  "en": "English “(cash) register”, shortened"
+ },
+ "レジュメ": {
+  "src": "résumé",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 résumé（摘要）；不是英语的“简历”",
+  "en": "French résumé (“summary”), not a CV"
+ },
+ "レストラン": {
+  "src": "restaurant",
+  "lang": "fr",
+  "kind": "direct",
+  "zh": "法语 restaurant",
+  "en": "French restaurant"
+ },
+ "レッスン": {
+  "src": "lesson",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 lesson",
+  "en": "English lesson"
+ },
+ "レベル": {
+  "src": "level",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 level",
+  "en": "English level"
+ },
+ "レポート": {
+  "src": "report",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 report",
+  "en": "English report"
+ },
+ "レモン": {
+  "src": "lemon",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 lemon",
+  "en": "English lemon"
+ },
+ "レンジ": {
+  "src": "range",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 range（炉灶）；日语常指微波炉（電子レンジ）",
+  "en": "English range (cooker) — in Japanese usually a microwave"
+ },
+ "レンズ": {
+  "src": "lens",
+  "lang": "nl",
+  "kind": "direct",
+  "zh": "荷兰语 lens",
+  "en": "Dutch lens"
+ },
+ "レンタカー": {
+  "src": "rent-a-car",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 rent-a-car",
+  "en": "English rent-a-car"
+ },
+ "レンタサイクル": {
+  "src": "rent-a- + cycle",
+  "lang": "ja",
+  "kind": "wasei",
+  "zh": "和制英语：rent-a + cycle",
+  "en": "Made in Japan from English rent-a + cycle"
+ },
+ "レーン": {
+  "src": "lane",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 lane",
+  "en": "English lane"
+ },
+ "ロイヤリティ": {
+  "src": "royalty / loyalty",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 royalty（版税）/ loyalty（忠诚）",
+  "en": "English royalty, or loyalty — two words, one spelling"
+ },
+ "ログイン": {
+  "src": "log in",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 log in",
+  "en": "English log in"
+ },
+ "ロケ": {
+  "src": "location",
+  "lang": "en",
+  "kind": "short",
+  "zh": "英语 location（外景地）的缩略",
+  "en": "English location (shooting), shortened"
+ },
+ "ロッカー": {
+  "src": "locker",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 locker",
+  "en": "English locker"
+ },
+ "ロック": {
+  "src": "lock / rock",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 lock（锁）/ rock（摇滚）",
+  "en": "English lock / rock (music)"
+ },
+ "ロビー": {
+  "src": "lobby",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 lobby",
+  "en": "English lobby"
+ },
+ "ロボット": {
+  "src": "robot",
+  "lang": "cs",
+  "kind": "direct",
+  "zh": "捷克语 robot（作家恰佩克的造词）",
+  "en": "Czech robot (coined in Karel Čapek’s play)"
+ },
+ "ロープ": {
+  "src": "rope",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 rope",
+  "en": "English rope"
+ },
+ "ワイシャツ": {
+  "src": "white shirt",
+  "lang": "en",
+  "kind": "shift",
+  "zh": "英语 white shirt 的讹音；不限白色",
+  "en": "From English “white shirt” — any colour of dress shirt"
+ },
+ "ワイド": {
+  "src": "wide",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 wide",
+  "en": "English wide"
+ },
+ "ワイン": {
+  "src": "wine",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 wine",
+  "en": "English wine"
+ },
+ "ワクチン": {
+  "src": "Vakzin",
+  "lang": "de",
+  "kind": "direct",
+  "zh": "德语 Vakzin",
+  "en": "German Vakzin"
+ },
+ "ワゴン": {
+  "src": "wagon",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 wagon",
+  "en": "English wagon"
+ },
+ "ワーク": {
+  "src": "work",
+  "lang": "en",
+  "kind": "direct",
+  "zh": "英语 work",
+  "en": "English work"
+ }
+}

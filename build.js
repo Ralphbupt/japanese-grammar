@@ -2383,6 +2383,8 @@ function examSeenFor(lesson, term) {
 // language (dist/quiz/w-lessonNN.{zh,en}.json) for site/word-tip.js. Words
 // with no meaning yet are listed in dist/.lesson-words-todo.json (write them
 // into questions/words/{level}.json, then rebuild).
+// a loanword's origin note in one language, as a list to append to a word entry
+const ORIG = (k, code) => { const o = require("./build-words.js").origin(k); return o ? [o[code]] : []; };
 const LESSON_WORDS = (() => {
   const lib = require("./build-words.js"), crypto = require("crypto"), todo = {};
   const WT_HASH = crypto.createHash("md5").update(fs.readFileSync(path.join(__dirname, "site", "word-tip.js"), "utf-8")).digest("hex").slice(0, 8);
@@ -2405,8 +2407,8 @@ const LESSON_WORDS = (() => {
     const d = lib.dictionary(key), seen = lib.SEEN[key] || new Map(), src = {};
     for (const code of ["zh", "en"]) {
       const out = {};
-      for (const [k, v] of Object.entries(d)) out[k] = typeof v === "string" ? v : extra[k] ? [extra[k].r, extra[k][code]] : v[1] ? [v[0], v[1][code]] : [v[0]];
-      for (const [k, x] of Object.entries(extra)) if (!out[k] || typeof out[k] === "string") out[k] = [x.r, x[code]];
+      for (const [k, v] of Object.entries(d)) out[k] = typeof v === "string" ? v : extra[k] ? [extra[k].r, extra[k][code]].concat(ORIG(k, code)) : v[1] ? [v[0], v[1][code]].concat(v[2] ? [v[2][code]] : []) : [v[0]];
+      for (const [k, x] of Object.entries(extra)) if (!out[k] || typeof out[k] === "string") out[k] = [x.r, x[code]].concat(ORIG(k, code));
       const file = `w-${id}.${code}.json`, body = JSON.stringify(out);
       fs.mkdirSync(path.join(__dirname, "dist", "quiz"), { recursive: true });
       fs.writeFileSync(path.join(__dirname, "dist", "quiz", file), body);
@@ -4975,7 +4977,7 @@ ${AI_SCRIPT}
     const d = WORDS_LIB.dictionary(key), src = {};
     for (const code of ["zh", "en"]) {
       const out = {};
-      for (const [k, v] of Object.entries(d)) out[k] = typeof v === "string" ? v : extra[k] ? [extra[k].r, extra[k][code]] : v[1] ? [v[0], v[1][code]] : [v[0]];
+      for (const [k, v] of Object.entries(d)) out[k] = typeof v === "string" ? v : extra[k] ? [extra[k].r, extra[k][code]].concat(ORIG(k, code)) : v[1] ? [v[0], v[1][code]].concat(v[2] ? [v[2][code]] : []) : [v[0]];
       const file = `w-${page}.${code}.json`;
       fs.mkdirSync(path.join(__dirname, "dist", "quiz"), { recursive: true });
       fs.writeFileSync(path.join(__dirname, "dist", "quiz", file), JSON.stringify(out));

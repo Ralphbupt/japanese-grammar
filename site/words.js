@@ -102,7 +102,7 @@
       var k = WS.list[WS.i], x = ld().words[k] || {};
       h += '<div class="wb-card"><p class="wb-card-w" lang="ja">' + (WS.flip ? ruby(k, x.r) : esc(k)) + '</p>';
       if (!WS.flip) h += '<p><button type="button" class="wb-btn wb-primary wb-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wb-muted">' + t('先想想读音和意思（空格键翻面）', 'Recall the reading and meaning first (space flips)') + '</p>';
-      else h += '<p class="wb-card-m">' + esc(x.m || '') + '</p><div class="wb-card-acts"><button type="button" class="wb-btn" data-act="grade" data-g="0">' + t('忘了', 'Forgot') + ' <kbd>1</kbd></button><button type="button" class="wb-btn wb-primary" data-act="grade" data-g="1">' + t('记得', 'Remembered') + ' <kbd>2</kbd></button><button type="button" class="wb-btn" data-act="grade" data-g="2">' + t('太简单', 'Too easy') + ' <kbd>3</kbd></button></div>';
+      else h += '<p class="wb-card-m">' + esc(x.m || '') + '</p>' + (x.o ? '<p class="wb-muted wb-card-o">' + t('词源：', 'Origin: ') + esc(x.o) + '</p>' : '') + '<div class="wb-card-acts"><button type="button" class="wb-btn" data-act="grade" data-g="0">' + t('忘了', 'Forgot') + ' <kbd>1</kbd></button><button type="button" class="wb-btn wb-primary" data-act="grade" data-g="1">' + t('记得', 'Remembered') + ' <kbd>2</kbd></button><button type="button" class="wb-btn" data-act="grade" data-g="2">' + t('太简单', 'Too easy') + ' <kbd>3</kbd></button></div>';
       h += '</div>';
     }
     app.innerHTML = h;

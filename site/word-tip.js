@@ -23,7 +23,7 @@
     '.q-w:hover,.q-w.q-wsel{background:var(--ui-soft,#eef)}.q-w.q-won{text-decoration-style:solid;text-decoration-color:var(--ui,#334)}' +
     '.q-wtip{position:fixed;z-index:95;background:var(--bg,#fff);color:inherit;border:1px solid var(--border,#ddd);border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.18);padding:.7rem .9rem;font-size:.92rem}' +
     '.q-wtip.q-wsheet{left:0!important;right:0;bottom:0;top:auto!important;width:auto!important;border-radius:16px 16px 0 0;padding:1rem 1.1rem calc(1rem + var(--sab,env(safe-area-inset-bottom,0px)))}' +
-    '.q-wtip-w{font-size:1.35rem;font-weight:700}.q-wtip-w rt{font-size:.55em;font-weight:400}.q-wtip-m{margin:.3rem 0 .6rem}.q-wtip-muted{color:var(--text-muted,#888);font-size:.85rem}' +
+    '.q-wtip-w{font-size:1.35rem;font-weight:700}.q-wtip-w rt{font-size:.55em;font-weight:400}.q-wtip-m{margin:.3rem 0 .6rem}.q-wtip-m+.q-wtip-o{margin:-.35rem 0 .6rem;font-size:.82em;color:var(--text-muted,#888)}.q-wtip-muted{color:var(--text-muted,#888);font-size:.85rem}' +
     '.q-wtip-add{font:inherit;font-size:.88rem;padding:.35rem .8rem;border-radius:8px;border:1px solid var(--ui,#334);background:var(--ui,#334);color:var(--ui-on,#fff);cursor:pointer}' +
     '.q-wtip-add.on{background:transparent;color:var(--ui,#334)}.q-wtip-go{color:var(--ui,#334);font-size:.88rem}.q-wtip-x{position:absolute;right:.6rem;top:.4rem;border:0;background:none;color:inherit;font-size:1.3rem;cursor:pointer}';
   document.head.appendChild(css);
@@ -43,7 +43,8 @@
   function entry(w) {
     var k = wordOf(w), e = WD && WD[k], saved = ld().words[k];
     var r = e && typeof e === 'object' ? e[0] : saved && saved.r, m = e && typeof e === 'object' ? e[1] : saved && saved.m;
-    return { k: k, r: r && r !== k ? r : '', m: m || '' };
+    var o = e && typeof e === 'object' && e[2] || saved && saved.o;   // a loanword's origin
+    return { k: k, r: r && r !== k ? r : '', m: m || '', o: o || '' };
   }
 
   // Mark the words in each sentence: wrap [surface, lemma] in order; a boundary
@@ -131,6 +132,7 @@
       box.innerHTML = (HOVER ? '' : '<button class="q-wtip-x" aria-label="' + t('关闭', 'Close') + '">×</button>') +
         '<div class="q-wtip-w" lang="ja">' + (e.r ? '<ruby>' + esc(e.k) + '<rp>(</rp><rt>' + esc(e.r) + '</rt><rp>)</rp></ruby>' : esc(e.k)) + '</div>' +
         (e.m ? '<div class="q-wtip-m">' + esc(e.m) + '</div>' : '<div class="q-wtip-m q-wtip-muted">' + t('释义还在补充中', 'Meaning coming soon') + '</div>') +
+        (e.o ? '<div class="q-wtip-o">' + t('词源：', 'Origin: ') + esc(e.o) + '</div>' : '') +
         '<button class="q-wtip-add' + (on ? ' on' : '') + '">' + (on ? t('✓ 已在生词本（点击移除）', '✓ In your word list (remove)') : t('＋ 加入生词本', '＋ Add to word list')) + '</button>' +
         (HOVER && !on ? '<div class="q-wtip-muted" style="margin-top:.35rem">' + t('也可以直接点这个词', 'or just click the word') + '</div>' : '') +
         // where the list is reviewed: the level's practice page, flashcards (#words)
@@ -141,6 +143,7 @@
   function toggle(w) {
     var e = entry(w), s = ld(), on = !!s.words[e.k] && s.words[e.k].t > 0, n = Date.now();
     s.words[e.k] = on ? { t: -n, q: (s.words[e.k] || {}).q } : { t: n, a: n, q: '', r: e.r, m: e.m, k: 0, due: n, lv: (LV || '').toUpperCase() };
+    if (!on && e.o) s.words[e.k].o = e.o;
     sv(s); paint();
     try { dispatchEvent(new Event('jp-words')); } catch (x) {}
     if (window.gaEvent) window.gaEvent(on ? 'word_remove' : 'word_add', { level: LV, via: VIA });

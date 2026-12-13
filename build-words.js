@@ -101,6 +101,16 @@ function readingOfBase(w) {
 }
 
 let GLOSS;
+// Where a katakana loanword comes from (2026-12-14, a reader's request): word →
+// { src, lang, kind, zh, en }, written by Claude subagents and reviewed; kept in its
+// own folder so glosses() (every .json in DIR) doesn't read it as meanings.
+const ORIGIN_FILE = path.join(DIR, "origins", "loanwords.json");
+let ORIGINS;
+function origin(k) {
+  if (!ORIGINS) ORIGINS = fs.existsSync(ORIGIN_FILE) ? JSON.parse(fs.readFileSync(ORIGIN_FILE, "utf-8")) : {};
+  const o = ORIGINS[k];
+  return o && o.zh && o.en ? { zh: o.zh, en: o.en } : null;
+}
 function glosses() {
   if (GLOSS) return GLOSS;
   GLOSS = {};
@@ -133,7 +143,8 @@ function aliasOf() {
 // written), or → "部屋" (a string: the kana spelling of that entry).
 function dictionary(level) {
   const g = glosses(), out = {}, alias = aliasOf();
-  const entry = (lemma, s) => { const x = g[lemma]; return x && x.zh && x.en ? [x.r || s.r, { zh: x.zh, en: x.en }] : [(x && x.r) || s.r]; };
+  // [reading, meaning, origin?] — the third only for a loanword with a note
+  const entry = (lemma, s) => { const x = g[lemma], o = origin(lemma); return x && x.zh && x.en ? [x.r || s.r, { zh: x.zh, en: x.en }].concat(o ? [o] : []) : [(x && x.r) || s.r]; };
   for (const [lemma, s] of SEEN[level] || []) {
     const to = alias(lemma);
     if (to) {
@@ -145,7 +156,7 @@ function dictionary(level) {
   return out;
 }
 
-module.exports = { init, wordsOf, spansOf, easy, dictionary, glosses, SEEN };
+module.exports = { init, wordsOf, spansOf, easy, dictionary, glosses, origin, SEEN };
 
 // `node build-words.js todo N5 [limit]`: words of a level (first seen at that
 // level, lower levels' words excluded) without a meaning yet, as JSON lines.

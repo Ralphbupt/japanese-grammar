@@ -612,6 +612,7 @@ body.quiz-busy .quiz-about { display: none; }
 .q-wtip { position: fixed; z-index: 60; padding: .7rem .85rem .8rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg); color: var(--text); box-shadow: 0 8px 28px rgba(0,0,0,.22); }
 .q-wtip-w { font-size: 1.35rem; line-height: 1.7; }
 .q-wtip-m { margin: .15rem 0 .6rem; }
+.q-wtip-m + .q-wtip-o { margin: -.35rem 0 .6rem; font-size: .82em; color: var(--text-muted); }
 .q-wtip-add { width: 100%; justify-content: center; }
 .q-wtip-hint { margin-top: .35rem; font-size: .78rem; text-align: center; }
 .q-wsheet { left: 0; right: 0; bottom: 0; border-radius: 16px 16px 0 0; padding: 1rem 1.1rem calc(1rem + var(--sab, env(safe-area-inset-bottom, 0px))); max-width: 640px; margin: 0 auto; }
