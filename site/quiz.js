@@ -351,7 +351,7 @@
     var r = e && typeof e === 'object' ? e[0] : saved && saved.r, m = e && typeof e === 'object' && e[1] ? (typeof e[1] === 'object' ? bi(e[1]) : e[1]) : saved && saved.m;
     return { k: k, r: r && r !== k ? r : '', m: m || '' };
   }
-  var tip = null, tipFor = null, tipHide = 0;
+  var tip = null, tipFor = null, tipHide = 0, looked = {};
   function tipEl() {
     if (tip && app.contains(tip)) return tip;
     tip = document.createElement('div'); tip.className = 'q-wtip' + (HOVER ? '' : ' q-wsheet'); tip.hidden = true; tip.setAttribute('role', 'dialog');
@@ -379,6 +379,11 @@
         '<button class="q-btn' + (on ? '' : ' q-btn-primary') + ' q-wtip-add" data-act="word-add" data-k="' + esc(w) + '">' + (on ? t('✓ 已在生词本（点击移除）', '✓ In your word list (remove)') : t('＋ 加入生词本', '＋ Add to word list')) + '</button>' +
         (HOVER && !on ? '<div class="q-wtip-hint q-muted">' + t('也可以直接点这个词', 'or just click the word') + '</div>' : '');
       place(box, el);
+      // A look-up, saved or not (2026-12-13): the first card per question on this page.
+      // On a mouse one click both shows and saves a word, on touch saving is a second
+      // tap, so word_add alone can't compare phones with computers.
+      var lq = box.getAttribute('data-q') || '?';
+      if (!looked[lq]) { looked[lq] = 1; track('word_look', { level: LEVEL, via: HOVER ? 'mouse' : 'touch' }); }
     });
   }
   // Mouse: a card under (or above) the word. Touch: a sheet at the bottom (CSS).

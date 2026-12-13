@@ -88,8 +88,10 @@
     (function batch() { todo.splice(0, 15).forEach(mark); if (todo.length) idle(batch); })();
   }
   paint();
-  addEventListener('storage', paint);
-  addEventListener('jp-words', paint);
+  // Not paint itself: the listener's argument is the event, and paint(event) threw
+  // "querySelectorAll is not a function" (js_error, ~70 readers 11-16 → 12-11).
+  addEventListener('storage', function () { paint(); });
+  addEventListener('jp-words', function () { paint(); });
 
   var tip = null, tipFor = null, hideT = 0;
   function tipEl() {

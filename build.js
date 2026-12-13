@@ -940,6 +940,15 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
     var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
   }, true);
+  // Links to other sites (2026-12-13): the host only, never the path or query, and the
+  // kind of page it was on. Tells a reader who left for jlpt.jp's PDFs or results page
+  // (the past-papers / results / calendar pages) from one who just closed the tab.
+  // Affiliate cards have their own aff_click and are left out here.
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || !/^https?:$/.test(a.protocol) || a.hostname === location.hostname || a.closest('[data-aff-card], .aff') || /sponsored/.test(a.rel || '')) return;
+    window.gaEvent('out_click', { host: a.hostname.replace(/^www\\./, '').slice(0, 60), from: kindOf(location.pathname) });
+  }, true);
   // Lessons: how far down the reader got (25 / 50 / 75 / 100 %).
   if (/\\/lesson\\d+\\/$/.test(location.pathname)) {
     var marks = [25, 50, 75, 100], hit = 0;
