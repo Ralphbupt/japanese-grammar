@@ -397,6 +397,10 @@ const HOME_PICK_JS = `(function(){
 const HOME_TRY_JS = `(function(){
   var box = document.getElementById('home-try'), note = document.getElementById('hero-note'), go = document.getElementById('home-start');
   if (!box) return;
+  // Also on the exam-guide pages (A/B tryq, 2026-12-13): data-base = site root of
+  // the page's language, data-where = page id for GA, data-lv = the page's level,
+  // data-ab = drawn only when ab.js calls window.jpTryShow().
+  var base = box.getAttribute('data-base') || '', where = box.getAttribute('data-where') || 'home';
   var S = null, last = null, lt = 0;
   try { S = JSON.parse(localStorage.getItem('jp_quiz_v1')); } catch (e) {}
   var A = (S && S.answers) || {};
@@ -404,6 +408,7 @@ const HOME_TRY_JS = `(function(){
   if (last) { if (go) go.href = last + '-practice/'; return; }
   var Q = JSON.parse(document.getElementById('home-try-data').textContent), lv = null, done = false;
   try { lv = localStorage.getItem('jp_home_lv'); } catch (e) {}
+  if (!Q[lv]) lv = box.getAttribute('data-lv');
   if (!Q[lv]) lv = Q.N5 ? 'N5' : Object.keys(Q)[0];
   var b = function (zh, en) { return '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>'; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
@@ -434,11 +439,11 @@ const HOME_TRY_JS = `(function(){
       h += '<div class="try-res" aria-live="polite"><p class="try-verdict ' + (ok ? 'ok' : 'bad') + '">' + (ok ? b('答对了', 'Correct') : b('不对，答案是 ' + (q.answer + 1), 'Not quite — it’s ' + (q.answer + 1))) + '</p>';
       if (!ok && q.wrong[pick]) h += '<p class="try-mine"><b>' + b('你选的 ' + (pick + 1), 'Your pick, ' + (pick + 1)) + '</b>' + b(esc(q.wrong[pick].zh), esc(q.wrong[pick].en)) + '</p>';
       h += why(q);
-      h += '<p class="try-next"><a class="btn-primary" id="try-go" href="' + lo + '-practice/#start=daily">' + b('再做一组 ' + lv + ' 题 →', 'Do a set of ' + lv + ' questions →') + '</a>' +
-        (q.lesson ? '<a class="try-lesson" href="' + q.lesson + '/">' + b('第 ' + q.n + ' 课讲解', 'Lesson ' + q.n + ' explains it') + '</a>' : '') + '</p></div>';
+      h += '<p class="try-next"><a class="btn-primary" id="try-go" href="' + base + lo + '-practice/#start=daily">' + b('再做一组 ' + lv + ' 题 →', 'Do a set of ' + lv + ' questions →') + '</a>' +
+        (q.lesson ? '<a class="try-lesson" href="' + base + q.lesson + '/">' + b('第 ' + q.n + ' 课讲解', 'Lesson ' + q.n + ' explains it') + '</a>' : '') + '</p></div>';
     }
     box.innerHTML = h;
-    if (go) go.href = lo + '-practice/';
+    if (go) go.href = base + lo + '-practice/';
   }
   box.addEventListener('click', function (e) {
     var t = e.target.closest ? e.target.closest('button,a') : null;
@@ -447,21 +452,20 @@ const HOME_TRY_JS = `(function(){
       if (t.getAttribute('data-lv') === lv) return;
       lv = t.getAttribute('data-lv'); done = false;
       try { localStorage.setItem('jp_home_lv', lv); } catch (e2) {}
-      ev('home_try_level', { level: lv });
+      ev('home_try_level', { level: lv, where: where });
       draw(null);
     } else if (t.className.indexOf('try-opt') === 0 && !done) {
       done = true;
       var i = +t.getAttribute('data-i');
-      ev('home_try', { level: lv, id: Q[lv].id, ok: i === Q[lv].answer });
+      ev('home_try', { level: lv, id: Q[lv].id, ok: i === Q[lv].answer, where: where });
       draw(i);
-    } else if (t.id === 'try-go') ev('home_try_next', { level: lv });
+    } else if (t.id === 'try-go') ev('home_try_next', { level: lv, where: where });
   });
-  draw(null);
-  if (note) note.hidden = true;
-  box.hidden = false;
+  function show() { if (!box.hidden) return; draw(null); if (note) note.hidden = true; box.hidden = false; }
+  if (box.hasAttribute('data-ab')) window.jpTryShow = show; else show();
 })();`;
 // bundles = buildQuiz()'s result
-function homeTryHtml(bundles) {
+function homeTryHtml(bundles, attrs = "") {
   const data = {};
   for (const [lv, id] of Object.entries(HOME_TRY_IDS)) {
     const q = bundles[lv] && bundles[lv].practice.questions.find((x) => x.id === id);
@@ -490,7 +494,7 @@ function homeTryHtml(bundles) {
     data[lv] = { id, stem: q.stem, options: q.options, answer: q.answer, full, tr: q.tr, why: q.why, wrong: q.wrong, lesson: m ? m[0] : "", n: m ? +m[1] : 0 };
   }
   if (!Object.keys(data).length) return "";
-  return `<section class="home-try" id="home-try" hidden></section><script type="application/json" id="home-try-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script><script>${HOME_TRY_JS}</script>`;
+  return `<section class="home-try" id="home-try"${attrs} hidden></section><script type="application/json" id="home-try-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script><script>${HOME_TRY_JS}</script>`;
 }
 const progressCardHtml = (level, pageIds) => `<div id="jp-progress" class="jp-progress" hidden${level ? ` data-level="${level}"` : ""} data-pages="${pageIds.join(" ")}"></div><script>${PROGRESS_JS}</script>`;
 
@@ -4859,6 +4863,25 @@ ${AI_SCRIPT}
   {
     const homePath = path.join(__dirname, "dist", "index.html");
     fs.writeFileSync(homePath, fs.readFileSync(homePath, "utf-8").replace(HOME_TRY_SLOT, () => homeTryHtml(quizBundles)), "utf-8");
+    // Exam-guide pages (/jlpt…/): the same card before the article's second
+    // section, shown only to the `new` arm of A/B tryq (ab.js calls jpTryShow)
+    // and only to readers without practice history. GA 11-16 → 12-11: 1,424 new
+    // readers landed on these pages and 7% of them answered a question.
+    let n = 0;
+    for (const g of lessonPages.filter((l) => l.level === "guides" && /^jlpt(-|$)/.test(l.id))) {
+      const lvAttr = (/^jlpt-(n[1-5])-/.exec(g.id) || [])[1];
+      for (const lang of PAGE_LANGS) {
+        const f = path.join(__dirname, "dist", lang.dir, g.id, "index.html");
+        if (!fs.existsSync(f)) continue;
+        const html = fs.readFileSync(f, "utf-8"), a = html.indexOf("<article");
+        const h2 = a < 0 ? -1 : html.indexOf("<h2", html.indexOf("<h2", a) + 3);
+        if (h2 < 0 || html.includes('id="home-try"')) continue;
+        const attrs = ` data-ab="tryq" data-where="${g.id}" data-base="${SITE_PATH}${lang.dir}"${lvAttr ? ` data-lv="${lvAttr.toUpperCase()}"` : ""}`;
+        fs.writeFileSync(f, html.slice(0, h2) + homeTryHtml(quizBundles, attrs) + html.slice(h2), "utf-8");
+        n++;
+      }
+    }
+    console.log(`  Try-one card (A/B tryq) on ${n} exam-guide pages.`);
   }
   // Reading passages' read-aloud audio goes in the same request list as the examples.
   {
@@ -8039,6 +8062,7 @@ body.sidebar-collapsed #content.home {
 .hero-copy { grid-area: copy; }
 .hero-note, .home-try { grid-area: note; }
 .hero-note[hidden], .home-try[hidden] { display: none; }
+article .home-try { margin: 1.6rem 0; }
 .home-try { --try-ok: #1a7f4b; --try-ok-bg: rgba(26,127,75,.10); --try-bad: #c0263e; --try-bad-bg: rgba(192,38,62,.08); padding: 1rem 1.2rem 1.1rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); }
 html.theme-dark .home-try { --try-ok: #4cc98a; --try-ok-bg: rgba(76,201,138,.14); --try-bad: #ff6b81; --try-bad-bg: rgba(255,107,129,.12); }
 @media (prefers-color-scheme: dark) { :root:not(.theme-light) .home-try { --try-ok: #4cc98a; --try-ok-bg: rgba(76,201,138,.14); --try-bad: #ff6b81; --try-bad-bg: rgba(255,107,129,.12); } }
