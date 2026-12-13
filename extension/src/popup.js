@@ -3,7 +3,7 @@
 (function () {
   var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '', key: '', off: [], keys: true };
   var C = { N1: '#8b5bd6', N2: '#e07a2f', N3: '#c79a00', N4: '#3b82d6', N5: '#2e9e68' }, PG = null;   // the site's level colours, as in content.js
-  var DICT = null, ML = {}, WORDS = {}, HIST = {}, Q = null, DS = null;
+  var DICT = null, ML = {}, WORDS = {}, HIST = {}, Q = null, DS = null, ACCT = null;
   function L(k, v) { return window.jpnL(CFG.lang, k, v); }
   function el(id) { return document.getElementById(id); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -65,12 +65,29 @@
     var d = DS;
     el('dict').textContent = !d ? L('dictWait') : d.done < d.total ? L('dictLoading', { p: Math.round(d.done / d.total * 100), w: Math.round(d.words / 1e4), k: Math.round(d.words / 1e3) }) : L('dictDone', { w: Math.round(d.words / 1e4), k: Math.round(d.words / 1e3) });
   }
-  chrome.storage.onChanged.addListener(function (ch, area) { if (area === 'local' && ch.dictState) { DS = ch.dictState.newValue; drawDict(); } });
+  chrome.storage.onChanged.addListener(function (ch, area) {
+    if (area !== 'local') return;
+    if (ch.dictState) { DS = ch.dictState.newValue; drawDict(); }
+    if (ch.acct) { ACCT = ch.acct.newValue; drawAcct(); }
+  });
+  // Signed in on jpnotes.dev or not (the content script notes yes / no on the site's pages):
+  // signed in, the word list follows the account; if not, a link to the site's sign-in.
+  function drawAcct() {
+    var box = el('t-acct'); box.textContent = '';
+    if (ACCT === 1) { box.textContent = L('acctIn'); return; }
+    var a = document.createElement('a');
+    a.id = 'signin'; a.textContent = L('acctOut'); a.tabIndex = 0; a.setAttribute('role', 'link');
+    // to the word list page: it exists in both languages (the home page has no /zh/ copy)
+    a.onclick = function () { chrome.tabs.create({ url: site() + 'words/?signin=ext&utm_source=ext&utm_medium=popup' }); };
+    a.onkeydown = function (ev) { if (ev.key === 'Enter') a.onclick(); };
+    box.appendChild(a);
+  }
   function drawList() {
     var keys = Object.keys(WORDS).filter(function (k) { return WORDS[k].t > 0; }).sort(function (a, b) { return WORDS[b].t - WORDS[a].t; });
     el('cnt').textContent = keys.length ? String(keys.length) : '';
     var pend = keys.filter(function (k) { return !WORDS[k].done; }).length;
     el('t-sync').textContent = pend ? L('pending', { n: pend, q: pend === 1 ? 'word goes' : 'words go' }) : '';
+    drawAcct();
     el('list').innerHTML = '';
     keys.slice(0, 50).forEach(function (k) {
       var w = WORDS[k], li = document.createElement('li'), e = entry(k);
@@ -129,8 +146,8 @@
   chrome.storage.sync.get(CFG, function (o) {
     CFG = o; el('on').checked = o.on; el('lang').value = o.lang; el('color').checked = o.color; el('ruby').checked = o.ruby;
     el('auto').checked = !!o.auto; el('pct').value = o.pct; el('me').value = o.me || o.from || 'N3'; el('key').value = o.key || ''; el('keys').checked = o.keys !== false;
-    chrome.storage.local.get({ words: {}, hist: {}, dictState: null }, function (x) {
-      WORDS = x.words || {}; HIST = x.hist || {}; DS = x.dictState;
+    chrome.storage.local.get({ words: {}, hist: {}, dictState: null, acct: null }, function (x) {
+      WORDS = x.words || {}; HIST = x.hist || {}; DS = x.dictState; ACCT = x.acct;
       Promise.all([fetch('dict.json').then(function (r) { return r.json(); }), loadML()]).then(function (a) { DICT = a[0]; redraw(); });
       labels(); drawList(); ask();
     });

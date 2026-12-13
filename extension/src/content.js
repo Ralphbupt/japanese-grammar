@@ -118,7 +118,7 @@
   chrome.storage.sync.get(CFG, function (o) { CFG = o; loadLang(); if (modes()) annotateSoon(); });
   chrome.storage.local.get({ words: {}, hist: {}, known: {}, site: {}, mem: {} }, function (o) {
     SAVED = o.words || {}; HIST = o.hist || {}; KNOWN = o.known || {}; SITE = o.site || {}; MEM = o.mem || {};
-    mergeIntoSite(); pullSite();
+    mergeIntoSite(); pullSite(); readAcct();
   });
   chrome.storage.onChanged.addListener(function (ch, area) {
     if (area === 'sync') {
@@ -861,6 +861,7 @@
   }
   chrome.runtime.onMessage.addListener(function (m, sender, reply) {
     if (!m || m.op !== 'page' || window !== window.top) return;
+    readAcct();   // the popup is open: its line about the account is as of now
     if (!modes()) { survey(reply); return true; }
     // Marking may be under way (or about to start again after a setting changed): answer when it is done.
     (function wait(n) {
@@ -892,6 +893,23 @@
     }
     read();
     window.addEventListener('pagehide', read);
+  }
+  // Whether the reader is signed in on the site: yes or no, for the popup's line saying
+  // whether saved words follow an account to other devices. Only that — not the address,
+  // not the session; kept in local storage, never sent. Read when a site page opens, when
+  // it is left, when another tab signs in or out, and when the popup asks about this page.
+  var ACCT = null;
+  function readAcct() {
+    if (!onSite()) return;
+    var a = null; try { a = JSON.parse(localStorage.getItem('jp_acct')); } catch (e) {}
+    var v = a && a.token ? 1 : 0;
+    if (v === ACCT) return;
+    ACCT = v; try { chrome.storage.local.set({ acct: v }); } catch (e) {}
+  }
+  if (onSite()) {
+    window.addEventListener('storage', function (ev) { if (!ev.key || ev.key === 'jp_acct') readAcct(); });
+    window.addEventListener('pagehide', readAcct);
+    document.addEventListener('visibilitychange', readAcct);
   }
   function mergeIntoSite() {
     if (!onSite()) return;

@@ -1,6 +1,6 @@
 # Chrome Web Store listing
 
-Version 0.10.1. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
+Version 0.10.2. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
 
 Category: Education. Default language: English. The name and short description come from `src/_locales/` (en, zh_CN, zh_TW, vi, ko), so the store shows them in the reader's language by itself; the long description and screenshots are entered per language in the dashboard — English and Chinese (Simplified) below, the other three fall back to English.
 Privacy policy URL: https://jpnotes.dev/about/#extension-privacy
@@ -125,8 +125,8 @@ What 10ten has and this does not: currency conversion (it fetches exchange rates
 1. Developer account: chromewebstore.google.com/devconsole, one-time US$5, with the address that will own the listing (a contact email is shown publicly — hello@jpnotes.dev).
 2. New item → upload `jpnotes-extension.zip`.
 3. Store listing: long description (above), category Education, language English; add Chinese (Simplified) with its description and the `-zh` screenshots. Screenshots 1–4, small promo tile.
-4. Privacy practices: single purpose, the four permission justifications (above), "no remote code" (all scripts are in the package; the dictionary download is data), data usage = nothing collected, privacy policy URL.
+4. Privacy practices: single purpose, the four permission justifications (above), "no remote code" (all scripts are in the package; the dictionary download is data), data usage = nothing collected (the "signed in on jpnotes.dev: yes / no" flag behind the popup's account line stays in the browser's local storage and is not authentication information: no address, no token), privacy policy URL.
 5. Distribution: public, all regions. Review usually asks about the all-sites host permission — the justification above is the answer.
 6. After it is published: put the store link on `/about/` and in the site's word-list page, and tell readers who asked.
 
-Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 89 checks, against the dictionary built in `extension/out/dict/`), `node extension/test-convert.js`, rebuild the zip. When build-jmdict.js's output changed, upload the new shards and `index.json` to R2 before the upload to the store (README, “Full dictionary”) — a copy with the old dictionary works, but has no names, no kana spellings, no other readings, and pitch accent only for the JLPT core words.
+Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 92 checks, against the dictionary built in `extension/out/dict/`), `node extension/test-convert.js`, rebuild the zip. When build-jmdict.js's output changed, upload the new shards and `index.json` to R2 before the upload to the store (README, “Full dictionary”) — a copy with the old dictionary works, but has no names, no kana spellings, no other readings, and pitch accent only for the JLPT core words.
