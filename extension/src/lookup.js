@@ -61,7 +61,7 @@
     // いい); among forms with the same number of steps the better-known word (して → する,
     // not しる → 知る; 説明し → 説明する, not the rare 説明す), and of two alike the one from
     // the longer ending (きた → くる before きる).
-    var cands = window.jpnDeinflect(part), best = null, bestD = 99, bestS = -1;
+    var cands = window.jpnDeinflect(part), best = null, bestD = 99, bestS = -1, why = null;
     for (var c = 0; c < cands.length; c++) {
       var w = cands[c][0], d = cands[c][1];
       if (d > bestD) break;
@@ -70,16 +70,16 @@
       hit = entry(get, w);
       if (!hit || hit.e[7]) continue;   // a name does not inflect
       var sc = rate(hit, w);
-      if (sc > bestS) { best = hit; bestD = d; bestS = sc; best.hw = hit.key === w; }
+      if (sc > bestS) { best = hit; bestD = d; bestS = sc; best.hw = hit.key === w; why = cands[c][2]; }
     }
     // した, きた, いた: a て / た form of a verb before a noun that merely sounds the same (下, 北, 板).
-    if (best && (bestS > exactS || (bestS === exactS && exact.key !== part && /[てでただ]$/.test(part)))) return { len: len, key: best.key, e: best.e, form: part, x: 0, hw: best.hw };
+    if (best && (bestS > exactS || (bestS === exactS && exact.key !== part && /[てでただ]$/.test(part)))) return { len: len, key: best.key, e: best.e, form: part, x: 0, hw: best.hw, why: why };
     if (exact) return { len: len, key: exact.key, e: exact.e, form: part, x: 1 };
-    if (best) return { len: len, key: best.key, e: best.e, form: part, x: 0, hw: best.hw };
+    if (best) return { len: len, key: best.key, e: best.e, form: part, x: 0, hw: best.hw, why: why };
     return null;
   }
   function getter(dict) { return typeof dict === 'function' ? dict : function (k) { return dict[k]; }; }
-  function out(h) { return h && { len: h.len, key: h.key, e: h.e, form: h.form }; }
+  function out(h) { return h && { len: h.len, key: h.key, e: h.e, form: h.form, why: h.why || null }; }
 
   window.jpnLookupReset = function () { memo = {}; memoN = 0; };
   window.jpnLookup = function (dict, text) {
@@ -124,7 +124,8 @@
     if (L === 1) return near ? 0.4 + b * 0.1 : 1 + b * 0.3;   // two lone kanji never beat the two-kanji word (東京, not 東 + 京)
     return L * L + b + (h.x ? 0.25 : 0);
   }
-  window.jpnSegment = function (dict, text) {
+  // max: no word longer than this (the parts of a compound: the compound itself left out)
+  window.jpnSegment = function (dict, text, max) {
     var get = getter(dict), toks = [], n = text.length, a = 0;
     while (a < n) {
       if (!JA.test(text[a])) { a++; continue; }
@@ -140,7 +141,7 @@
         // kanji followed by a kana word (多 + いかなって, 笑 + おうと) gives most of that word's worth back.
         var nx = pick[i + 1], lone = KANJI1.test(ch) && nx && !KANJI.test(nx.form) && !KATA.test(nx.form) && !func(nx, nx.form) ? 0.8 * worth(nx) : 0;
         best[i] = best[i + 1] + (PRT.test(ch) ? 0.3 : 0) - lone; pick[i] = null;
-        for (len = Math.min(12, m - i); len >= 1; len--) {
+        for (len = Math.min(12, m - i, max || 12); len >= 1; len--) {
           var part = text.slice(a + i, a + i + len);
           if (len === 1 && !KANJI1.test(part)) continue;
           h = cut(get, part);
@@ -159,7 +160,7 @@
         }
       }
       var got = [], cov = new Array(m);   // cov: 0 not in a word, 1 a one-character word, 2 a longer one
-      for (i = 0; i < m;) { h = pick[i]; if (h) { got.push({ i: a + i, len: h.len, key: h.key, e: h.e, form: h.form }); for (len = 0; len < h.len; len++) cov[i + len] = h.len > 1 ? 2 : 1; i += h.len; } else { cov[i] = 0; i++; } }
+      for (i = 0; i < m;) { h = pick[i]; if (h) { got.push({ i: a + i, len: h.len, key: h.key, e: h.e, form: h.form, why: h.why || null }); for (len = 0; len < h.len; len++) cov[i + len] = h.len > 1 ? 2 : 1; i += h.len; } else { cov[i] = 0; i++; } }
       // A run of katakana is one word or several whole ones — never a word plus leftovers
       // (メロス is not メロ + ス): if part of it found no word, the rest of it is none either.
       var drop = {}, j, k;

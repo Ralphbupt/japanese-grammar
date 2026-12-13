@@ -2,7 +2,11 @@
 // once by the extension and kept offline. Source: JMdict (EDRDG, CC BY-SA 4.0) via
 // scriptin/jmdict-simplified (English). Usage: node extension/build-jmdict.js <jmdict-eng.json> [<jmnedict-all.json>]
 // Output: extension/out/dict/{00..ff}.json shards by a hash of the first character —
-// key → [reading, zh, en, level, est, common] — plus index.json {version, shards, words}.
+// key → [reading, zh, en, level, est, common, headword, name kind, other] — plus index.json
+// {version, shards, words}. other ([8]): what else this spelling can be — under a kanji
+// headword its other readings ([reading, meaning]; 市場 いちば → しじょう, 方 かた → ほう; a
+// reading with the same meaning has ''), under a kana spelling other words that sound
+// the same ([headword, meaning]; はし 橋 → 箸, 端). At most three.
 // Words in the extension's own dict.json (JLPT, with Chinese) win over JMdict.
 const fs = require('fs'), path = require('path');
 const src = process.argv[2];
@@ -12,6 +16,9 @@ const core = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'dict.json')
 const LVW = JSON.parse(fs.readFileSync(path.join(__dirname, 'src', 'lv.json'), 'utf8')).w;   // list levels of words outside the core
 const out = {}, rank = {}, own = {};   // own: the entry under this kana key is a word written in kana (no kanji, or usually not used)
 const gloss = (w) => w.sense.slice(0, 3).map((s) => s.gloss.filter((g) => g.lang === 'eng').slice(0, 3).map((g) => g.text).join('; ')).filter(Boolean).join(' / ').slice(0, 160);
+const brief = (w) => ((w.sense[0] || { gloss: [] }).gloss.filter((g) => g.lang === 'eng').slice(0, 2).map((g) => g.text).join('; ')).slice(0, 60);
+const alts = {};   // kanji headword → [[reading, meaning, common], …] from every entry written so
+const rare = (x, re) => (x.tags || []).some((t) => re.test(t));
 const pos = (w) => { const p = (w.sense[0] || {}).partOfSpeech || []; return p.length ? '(' + p.slice(0, 2).join(', ') + ') ' : ''; };
 for (const w of J.words) {
   const en = gloss(w); if (!en) continue;
@@ -25,8 +32,13 @@ for (const w of J.words) {
   // kana, or only has kanji nobody writes (それから: 其れから is a rare form).
   const kana = !keys.length || uk ? w.kana.filter((k) => !(k.tags || []).some((t) => /^(ik|ok|sk)$/.test(t))) : [];
   for (const k of keys) {
+    // the readings this spelling has in this entry (明日: あした, あす, みょうにち), the first as its reading
+    const rs = w.kana.filter((x) => !rare(x, /^(ik|ok|sk)$/) && (x.appliesToKanji[0] === '*' || x.appliesToKanji.includes(k)));
+    const rk = (rs[0] || w.kana[0] || {}).text || '';
+    (alts[k] || (alts[k] = [])).push([rk, brief(w), common ? 1 : 0]);
+    rs.slice(1).forEach((x) => alts[k].push([x.text, '', x.common ? 1 : 0, rk]));
     if (core[k] !== undefined) continue;
-    if (!(k in out) || score > rank[k]) { out[k] = e; rank[k] = score; }
+    if (!(k in out) || score > rank[k]) { out[k] = rk === r ? e : Object.assign(e.slice(), { 0: rk }); rank[k] = score; }
   }
   // Under a kana spelling the reading is that spelling (はし, not the entry's first
   // reading) and "common" is that spelling's own flag; of two words spelled alike the one
@@ -52,7 +64,7 @@ for (const [k, v] of Object.entries(core)) out[k] = v;
 // don't turn every run of hiragana into "words"; among homophones the JLPT word wins, the
 // easier level first, then the common one. The reading shown is the kana as written.
 const lvOf = (k) => { const e = out[k]; return Array.isArray(e) && e[3] ? +e[3].slice(1) : LVW[k] || 0; };
-const alias = {}, aliasS = {};
+const alias = {}, aliasS = {}, sound = {};   // sound: kana → [[headword, score], …] every word a reader meets that sounds so
 for (const w of J.words) {
   if (!w.kanji.length) continue;
   const heads = w.kanji.filter((k) => !(k.tags || []).some((t) => /^(iK|oK|rK|sK)$/.test(t)));
@@ -65,6 +77,7 @@ for (const w of J.words) {
     const lv = lvOf(head.text), common = kn.common || head.common;
     if (!lv && !common) continue;
     const s = (lv ? 10 + lv : 0) + (kn.common ? 2 : 0) + (head.common ? 1 : 0);
+    (sound[k] || (sound[k] = [])).push([head.text, s, brief(w)]);
     if (!(aliasS[k] >= s)) { aliasS[k] = s; alias[k] = head.text; }
   }
 }
@@ -80,6 +93,26 @@ for (const [k, h] of Object.entries(alias)) {
   if (!e[3] && LVW[h]) e[3] = 'N' + LVW[h];
   e[6] = h; out[k] = e; nAlias++;
 }
+// What else a spelling can be ([8]). Other readings of a kanji headword: those with a
+// meaning of their own first (another word), the commoner first; a same-meaning reading
+// is listed once. Under a kana spelling: the other words that sound the same.
+const pad = (e) => { const x = e.slice(); for (let i = 0; i < 8; i++) if (x[i] === undefined || x[i] === null) x[i] = i < 4 ? '' : 0; return x; };
+let nAlt = 0;
+for (const k of Object.keys(alts)) {
+  const e = out[k]; if (!Array.isArray(e) || e[6]) continue;
+  const seen = new Set([e[0]]), list = [];
+  alts[k].filter((a) => a[1]).concat(alts[k].filter((a) => !a[1] && a[3] === e[0])).sort((a, b) => (b[1] ? 2 : 0) + b[2] - (a[1] ? 2 : 0) - a[2])
+    .forEach((a) => { if (a[0] && !seen.has(a[0]) && list.length < 3) { seen.add(a[0]); list.push([a[0], a[1]]); } });
+  if (list.length) { out[k] = pad(e); out[k][8] = list; nAlt++; }
+}
+let nSound = 0;
+for (const k of Object.keys(sound)) {
+  const e = out[k]; if (!Array.isArray(e)) continue;
+  const seen = new Set([e[6] || k]), list = [];
+  sound[k].sort((a, b) => b[1] - a[1]).forEach((a) => { if (!seen.has(a[0]) && list.length < 3) { seen.add(a[0]); list.push([a[0], a[2]]); } });
+  if (list.length) { out[k] = pad(e); out[k][8] = list; nSound++; }
+}
+console.log('other readings:', nAlt, 'kana spellings with other words:', nSound);
 console.log('kana spellings of kanji words:', nAlias);
 // Names (JMnedict, EDRDG, CC BY-SA 4.0 — optional second file): places, stations, people,
 // companies. A text is full of them and the dictionary has none (新宿, 夏目漱石); the

@@ -1,6 +1,6 @@
 # Chrome Web Store listing
 
-Version 0.8.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
+Version 0.9.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
 
 Category: Education. Default language: English. The name and short description come from `src/_locales/` (en, zh_CN, zh_TW, vi, ko), so the store shows them in the reader's language by itself; the long description and screenshots are entered per language in the dashboard — English and Chinese (Simplified) below, the other three fall back to English.
 Privacy policy URL: https://jpnotes.dev/about/#extension-privacy
@@ -45,7 +45,9 @@ Covers everyday Japanese too: after install it downloads a full offline dictiona
 
 Private by design: everything runs in your browser. No page text, addresses or lookups are sent anywhere, and there are no analytics.
 
-Dictionary: JMdict and JMnedict (EDRDG, CC BY-SA 4.0). JLPT levels come from Jonathan Waller's JLPT lists (tanos.co.uk, CC BY); words not in those lists show a level estimated from jpnotes questions, marked “~”.
+The card also says which form a conjugated word is (行かなかった: negative, past), lists a spelling’s other readings (市場: いちば, also しじょう) and the words a compound is made of, with their levels, and shows each kanji’s readings.
+
+Dictionary: JMdict, JMnedict and KANJIDIC (EDRDG, CC BY-SA 4.0). JLPT levels come from Jonathan Waller's JLPT lists (tanos.co.uk, CC BY); words not in those lists show a level estimated from jpnotes questions, marked “~”.
 
 Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, listening and mock tests.
 
@@ -81,7 +83,9 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 
 保护隐私：所有功能都在你的浏览器里运行。不会上传任何网页内容、网址或查词记录，也没有任何统计代码。
 
-词典：JMdict、JMnedict（EDRDG，CC BY-SA 4.0 授权）。JLPT 级别来自 Jonathan Waller 整理的 JLPT 词表（tanos.co.uk，CC BY 授权）；不在这份词表里的词，级别按 jpnotes 题库估算，显示为「约 N2」。
+卡片还会告诉你变形是哪一种（行かなかった：否定、过去），列出同一写法的其他读音（市場：いちば，也读 しじょう）和复合词由哪几个词组成、各是几级。
+
+词典：JMdict、JMnedict、KANJIDIC（EDRDG，CC BY-SA 4.0 授权）。JLPT 级别来自 Jonathan Waller 整理的 JLPT 词表（tanos.co.uk，CC BY 授权）；不在这份词表里的词，级别按 jpnotes 题库估算，显示为「约 N2」。
 
 由 jpnotes.dev 制作：免费的 JLPT N5–N1 语法笔记、练习题、听力和模拟考试。
 
@@ -111,4 +115,4 @@ What 10ten has and this does not: pitch accent, era / unit conversion, WaniKani 
 5. Distribution: public, all regions. Review usually asks about the all-sites host permission — the justification above is the answer.
 6. After it is published: put the store link on `/about/` and in the site's word-list page, and tell readers who asked.
 
-Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 56 checks, against the dictionary built in `extension/out/dict/`), rebuild the zip. When build-jmdict.js's output changed, upload the new shards and `index.json` to R2 before the upload to the store (README, “Full dictionary”) — a copy with the old dictionary works, but has no names and no kana spellings.
+Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 62 checks, against the dictionary built in `extension/out/dict/`), rebuild the zip. When build-jmdict.js's output changed, upload the new shards and `index.json` to R2 before the upload to the store (README, “Full dictionary”) — a copy with the old dictionary works, but has no names and no kana spellings.

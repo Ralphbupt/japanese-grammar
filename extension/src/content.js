@@ -62,7 +62,7 @@
             // a character with no words is remembered only once the whole dictionary is here
             if (v && v.d && (v.d[c] || v.ready) && !(c in SH)) { SH[c] = v.d[c] || {}; shN += (v.n && v.n[c]) || 0; got = true; }
           });
-          if (got) window.jpnLookupReset();   // what was looked up without these words may now come out differently
+          if (got) { window.jpnLookupReset(); partsMemo = {}; }   // what was looked up without these words may now come out differently
           res();
         };
         try { chrome.runtime.sendMessage({ op: 'chars', cs: need.join('') }, function (v) { void chrome.runtime.lastError; done(v); }); }
@@ -119,11 +119,14 @@
     '.h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.w{font-size:20px;font-weight:600}.r{color:#a9acb3}.lv{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;color:#16203a;background:#dfe3ea}.lv.N5{background:#b9ecd0}.lv.N4{background:#b8dcff}.lv.N3{background:#ffe072}.lv.N2{background:#ffbe94}.lv.N1{background:#dcc2ff}.lv.est{background:transparent;color:#a9acb3;border:1px solid #4a4e57}' +
     '.sp{border:0;padding:0 2px;cursor:pointer;background:none;color:inherit;opacity:.7;display:inline-flex;align-self:center}.sp:hover{opacity:1}.sp svg{display:block}' +
     '.m{margin:6px 0 6px;color:#d6d7da}.ex{margin:0 0 8px;padding-left:8px;border-left:2px solid #3b4250;font-size:13px}.ex .j{color:#e8e8ea}.ex .t{color:#9aa0a8}' +
+    '.inf{font-size:12px;color:#a9acb3;margin:1px 0 0}.inf b{font-weight:600;color:#e8e8ea}.alt,.pt{font-size:12.5px;margin:0 0 8px;color:#a9acb3}.alt .lb,.pt .lb{font-size:11px;opacity:.85;margin-right:6px}.alt div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.alt .a,.pt .a{color:#e8e8ea}' +
+    '.pt .p{white-space:nowrap}.pt .l{font-size:10px;font-weight:700;margin-left:3px;opacity:.8}.kj{font-size:12px;margin:0 0 8px;color:#a9acb3;display:grid;grid-template-columns:auto auto 1fr;gap:1px 8px;align-items:baseline}.kj .k{font-size:15px;color:#e8e8ea}.kj span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
+    '.m .sn{display:flex;gap:6px}.m .sn i{font-style:normal;font-size:11px;opacity:.6;min-width:9px;padding-top:2px}' +
     '.q{font-size:12px;margin:0 0 8px}.q a{color:#8fb3ff;text-decoration:none}.q a:hover{text-decoration:underline}' +
     '.f{display:flex;align-items:center;justify-content:space-between;gap:8px}.sv{font:inherit;font-size:13px;padding:3px 10px;border-radius:7px;border:1px solid #4a4e57;background:transparent;color:#e8e8ea;cursor:pointer}.sv.on{background:#e8e8ea;color:#1d1f24;border-color:#e8e8ea}' +
     '.s{font-size:11px;color:#8a8d94}.s a{color:#8fb3ff;text-decoration:none}.g{display:flex;align-items:center;gap:4px}.kn{font:inherit;font-size:12px;border:0;background:none;color:#a9acb3;cursor:pointer;padding:3px 5px;border-radius:6px}.kn:hover{text-decoration:underline}.kn.on{color:#7fd19b}' +
-    '@media (prefers-color-scheme:light){.c{background:#fff;color:#1f2329;border-color:#dcdfe5;box-shadow:0 8px 24px rgba(0,0,0,.12)}.r{color:#5f6672}.m{color:#30353d}.ex{border-color:#dcdfe5}.ex .j{color:#1f2329}.ex .t{color:#6b7280}.q a,.s a{color:#2463d6}.sv{border-color:#c9cdd4;color:#1f2329}.lv.est{color:#5f6672;border-color:#c9cdd4}.sv.on{background:#2463d6;color:#fff;border-color:#2463d6}.s{color:#7a808a}.kn{color:#5f6672}.kn.on{color:#1f7a45}}' +
-    '</style><div class="c"><div class="h"><span class="w"></span><span class="r"></span><span class="lv"></span><button type="button" class="sp"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg></button></div><div class="m"></div><div class="ex"></div><div class="q"></div><div class="f"><span class="g"><button type="button" class="sv"></button><button type="button" class="kn"></button></span><span class="s"></span></div></div>';
+    '@media (prefers-color-scheme:light){.c{background:#fff;color:#1f2329;border-color:#dcdfe5;box-shadow:0 8px 24px rgba(0,0,0,.12)}.r{color:#5f6672}.m{color:#30353d}.ex{border-color:#dcdfe5}.ex .j{color:#1f2329}.ex .t{color:#6b7280}.q a,.s a{color:#2463d6}.sv{border-color:#c9cdd4;color:#1f2329}.lv.est{color:#5f6672;border-color:#c9cdd4}.inf,.alt,.pt,.kj{color:#5f6672}.inf b,.alt .a,.pt .a,.kj .k{color:#1f2329}.sv.on{background:#2463d6;color:#fff;border-color:#2463d6}.s{color:#7a808a}.kn{color:#5f6672}.kn.on{color:#1f7a45}}' +
+    '</style><div class="c"><div class="h"><span class="w"></span><span class="r"></span><span class="lv"></span><button type="button" class="sp"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg></button></div><div class="inf"></div><div class="m"></div><div class="alt"></div><div class="pt"></div><div class="ex"></div><div class="q"></div><div class="kj"></div><div class="f"><span class="g"><button type="button" class="sv"></button><button type="button" class="kn"></button></span><span class="s"></span></div></div>';
   var $ = function (sel) { return root.querySelector(sel); };
   (document.body || document.documentElement).appendChild(host);
   var cur = null, hideTimer = null, overCard = false;
@@ -167,6 +170,20 @@
     if (own) return own;
     return e[2] ? e[2] + L('enOnly') : e[1] || '';
   }
+  var KJ = null, kjAsked = false;   // kanji.json, fetched with the first card that can use it
+  // The words a compound is made of: the best cut of it without the compound itself —
+  // only when it comes apart cleanly into two to four words.
+  var partsMemo = {};
+  function parts(k) {
+    if (k in partsMemo) return partsMemo[k];
+    var r = null;
+    if (k.length >= 3 && (k.match(/[㐀-鿿豈-﫿々]/g) || []).length >= 2) {
+      var seg = window.jpnSegment(getter, k, k.length - 1), n = 0;
+      seg.forEach(function (x) { n += x.len; });
+      if (seg.length >= 2 && seg.length <= 4 && n === k.length && seg.some(function (x) { return x.len > 1; }) && !seg.some(function (x) { return x.e[7]; })) r = seg;
+    }
+    return (partsMemo[k] = r);
+  }
   function nameKind(c) { return Array.from(c).map(function (x) { return L('nm_' + x); }).join(L('nmSep')); }
   function render() {
     if (!cur) return;
@@ -180,7 +197,29 @@
     $('.sp').title = L('play'); $('.sp').setAttribute('aria-label', L('play'));
     $('.lv').title = name ? L('nmTip') : e[4] ? L('estTip') : L('lvTip');
     $('.lv').style.display = e[3] || name ? '' : 'none';
-    $('.m').textContent = name ? e[2] : meaning(k, e);
+    // several senses (JMdict's, joined by " / "): one numbered line each
+    var mt = name ? e[2] : meaning(k, e), sn = name ? [mt] : mt.split(' / ');
+    if (sn.length > 1) $('.m').innerHTML = sn.map(function (x, i) { return '<div class="sn"><i>' + (i + 1) + '</i><span>' + esc(x) + '</span></div>'; }).join('');
+    else $('.m').textContent = mt;
+    // the form on the page and what its endings say: 行かなかった · negative · past
+    var why = (cur.why || []).filter(function (t, i, a) { return a.indexOf(t) === i; }), inf = $('.inf');
+    inf.style.display = why.length && cur.form && cur.form !== k ? '' : 'none';
+    inf.innerHTML = inf.style.display === 'none' ? '' : '<b>' + esc(cur.form) + '</b>' + L('whySep') + why.map(function (t) { return esc(L('why_' + t)); }).join(L('whySep'));
+    // what else the spelling can be: other readings (市場 いちば / しじょう), or other words that sound the same (はし)
+    var o = !name && e[8], alt = $('.alt');
+    alt.style.display = o && o.length ? '' : 'none';
+    alt.innerHTML = !(o && o.length) ? '' : '<span class="lb">' + esc(L(e[6] ? 'sameSound' : 'alsoRead')) + '</span>' + (o.every(function (a) { return !a[1]; })
+      ? '<span class="a">' + o.map(function (a) { return esc(a[0]); }).join('、') + '</span>'
+      : o.map(function (a) { return '<div><span class="a">' + esc(a[0]) + '</span>' + (a[1] ? '　' + esc(a[1]) : '') + '</div>'; }).join(''));
+    // a compound's own words, with their levels (経済対策 = 経済 N3 ＋ 対策 N2)
+    var ps = name ? null : parts(k), pt = $('.pt');
+    pt.style.display = ps ? '' : 'none';
+    pt.innerHTML = !ps ? '' : '<span class="lb">' + esc(L('madeOf')) + '</span>' + ps.map(function (x) { return '<span class="p"><span class="a">' + esc(x.key) + '</span>' + (x.e[3] ? '<span class="l">' + (x.e[4] ? esc(L('est')) : '') + x.e[3] + '</span>' : '') + '</span>'; }).join(' ＋ ');
+    // each kanji's readings and a keyword — for readers who don't read Chinese characters already
+    var kj = $('.kj'), ks = !name && !ps && !/^zh/.test(CFG.lang) && KJ ? Array.from(k).filter(function (c, i, a) { return KJ[c] && a.indexOf(c) === i; }).slice(0, 4) : [];
+    kj.style.display = ks.length ? '' : 'none';
+    kj.innerHTML = ks.map(function (c) { var x = KJ[c]; return '<span class="k">' + esc(c) + '</span><span>' + esc([x[0], x[1]].filter(Boolean).join(' ｜ ')) + '</span><span>' + esc(x[2]) + '</span>'; }).join('');
+    if (!KJ && !kjAsked && !/^zh/.test(CFG.lang) && KANJI.test(k)) { kjAsked = true; getJson('kanji.json').then(function (v) { KJ = v || null; if (!v) kjAsked = false; render(); }); }
     var x = EX[k];
     $('.ex').style.display = x ? '' : 'none';
     if (x) {

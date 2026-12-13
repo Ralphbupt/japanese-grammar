@@ -212,7 +212,7 @@ jpnotes 的浏览器插件（Chrome）在网页上查日语词、标出 JLPT 级
 - **怎么进生词本。** 你下次打开 jpnotes.dev 时（在本站页面上存的词是当场），插件把存下的词写进本站在你浏览器里的生词本（和练习页加词是同一个地方）。如果你登录了，生词本会像平时一样同步到你的账号（见上面「登录与进度同步的隐私」）。
 - **本站能看到什么。** 装好后，插件会打开一次 jpnotes.dev 上的上手指南页，这和你自己打开本站是同样的访问。在 jpnotes.dev 的页面上（只在本站），插件会在页面里留一个带版本号的标记，本站据此显示「已安装」；本站的访问统计会记下介绍页和指南页打开时有没有检测到插件、指南里哪几步做完了，不含任何词，也不含你看过的网页。别的网站看不到这个标记。
 - **发音。** 🔊 用的是浏览器或操作系统自带的日语朗读，不经过本站。
-- **词典来源。** 完整词典基于 [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) 和 [JMnedict](https://www.edrdg.org/enamdict/enamdict_doc.html)（EDRDG，CC BY-SA 4.0 授权），JLPT 核心词的中文释义由本站编写。
+- **词典来源。** 完整词典基于 [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) 、[JMnedict](https://www.edrdg.org/enamdict/enamdict_doc.html) 和 [KANJIDIC](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project)（EDRDG，CC BY-SA 4.0 授权），JLPT 核心词的中文释义由本站编写。
 - **词表来源。** JLPT 级别来自 Jonathan Waller 整理的 JLPT 词表（[tanos.co.uk](http://www.tanos.co.uk/jlpt/)，CC BY 授权）；不在这份词表里的词，级别按本站题库估算，显示为「约 N2」。
 - **权限。** 插件需要「在所有网站上读取页面」的权限，因为要在你正在看的页面上查词；它读取鼠标所在位置附近的文字用于查词，在你打开「标出级别」「注音」或点开工具栏面板时读取页面上的日语文字来数词、标词。页面文字不保存也不发送。
 :::
@@ -225,7 +225,7 @@ The jpnotes browser extension (Chrome) looks up Japanese words on web pages, mar
 - **Getting words into your list.** The next time you open jpnotes.dev (at once for a word saved on a page of this site), the extension writes your saved words into this site's word list in your browser (the same place the practice pages save words). If you are signed in, the list syncs to your account as usual (see "Sign-in and progress sync" above).
 - **What this site can see.** After it is installed, the extension opens the quick-start page on jpnotes.dev once; that is a visit to this site like any other. On jpnotes.dev pages, and only there, the extension leaves a mark with its version number in the page, so the site can show “installed”; the site's visit statistics record whether the extension was detected when the extension page or the quick start was opened, and which steps of the quick start were done — no words, and nothing about the pages you read. No other website can see that mark.
 - **Audio.** 🔊 uses your browser's or operating system's own Japanese voice; nothing goes through this site.
-- **Dictionary.** The full dictionary is based on [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) and [JMnedict](https://www.edrdg.org/enamdict/enamdict_doc.html) (EDRDG, CC BY-SA 4.0); the Chinese meanings of the JLPT core words are written by this site.
+- **Dictionary.** The full dictionary is based on [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html), [JMnedict](https://www.edrdg.org/enamdict/enamdict_doc.html) and [KANJIDIC](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) (EDRDG, CC BY-SA 4.0); the Chinese meanings of the JLPT core words are written by this site.
 - **Word levels.** JLPT levels come from Jonathan Waller's JLPT lists ([tanos.co.uk](http://www.tanos.co.uk/jlpt/), CC BY); words not in those lists show a level estimated from this site's questions, marked “~”.
 - **Permissions.** The extension needs to read pages on all sites because it looks words up on the page you are reading. It reads the text near the mouse pointer to look it up, and — when you turn on “Mark levels” or “Furigana”, or open the toolbar panel — the Japanese text of the page, to count and mark its words. Page text is neither stored nor sent.
 :::
