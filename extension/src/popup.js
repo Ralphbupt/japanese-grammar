@@ -1,7 +1,7 @@
 /* jpnotes extension — toolbar popup: switches, meaning language, today's quiz, saved words.
  * Strings: i18n.js (jpnL). Meanings in zh-TW / vi / ko: m-<lang>.json (core words). */
 (function () {
-  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '', key: '', off: [] };
+  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '', key: '', off: [], keys: true };
   var C = { N1: '#8b5bd6', N2: '#e07a2f', N3: '#c79a00', N4: '#3b82d6', N5: '#2e9e68' }, PG = null;   // the site's level colours, as in content.js
   var DICT = null, ML = {}, WORDS = {}, HIST = {}, Q = null, DS = null;
   function L(k, v) { return window.jpnL(CFG.lang, k, v); }
@@ -21,8 +21,11 @@
     el('t-amount').textContent = L('amount'); el('t-auto').textContent = L('auto'); el('t-me').textContent = L('me');
     el('t-list').textContent = L('list'); el('open').textContent = L('open');
     el('t-trig').textContent = L('trig');
-    var ko = el('key').options; ko[0].textContent = L('trigHover'); ko[1].textContent = L('trigKey', { k: 'Shift' }); ko[2].textContent = L('trigKey', { k: /Mac/.test(navigator.platform) ? '⌥ Option' : 'Alt' }); ko[3].textContent = L('trigKey', { k: 'Ctrl' });
+    var ko = el('key').options, optKey = /Mac/.test(navigator.platform) ? '⌥ Option' : 'Alt';
+    ko[0].textContent = L('trigHover'); ko[1].textContent = L('trigKey', { k: 'Shift' }); ko[2].textContent = L('trigKey', { k: optKey }); ko[3].textContent = L('trigKey', { k: 'Ctrl' });
     try { chrome.commands.getAll(function (cs) { var c = (cs || []).filter(function (x) { return x.name === 'toggle-hover'; })[0]; el('t-short').textContent = c && c.shortcut ? L('shortcut', { s: c.shortcut }) : ''; }); } catch (e) {}
+    el('t-keys').textContent = L('keysOn'); el('t-keyshelp').textContent = L('keysHelp'); el('t-keyshelp').hidden = CFG.keys === false;
+    el('t-althelp').textContent = L('altHelp', { k: CFG.key === 'alt' ? optKey : CFG.key === 'ctrl' ? 'Ctrl' : 'Shift' });
     el('langnote').textContent = L('langNote');
     el('legend').innerHTML = Object.keys(C).map(function (k) { return '<span class="lg" style="background:' + C[k] + '"></span>' + k; }).join(' ');
     drawPage(); drawDict();
@@ -125,7 +128,7 @@
   el('lang').innerHTML = window.JPN_LANGS.map(function (x) { return '<option value="' + x[0] + '">' + x[1] + '</option>'; }).join('');
   chrome.storage.sync.get(CFG, function (o) {
     CFG = o; el('on').checked = o.on; el('lang').value = o.lang; el('color').checked = o.color; el('ruby').checked = o.ruby;
-    el('auto').checked = !!o.auto; el('pct').value = o.pct; el('me').value = o.me || o.from || 'N3'; el('key').value = o.key || '';
+    el('auto').checked = !!o.auto; el('pct').value = o.pct; el('me').value = o.me || o.from || 'N3'; el('key').value = o.key || ''; el('keys').checked = o.keys !== false;
     chrome.storage.local.get({ words: {}, hist: {}, dictState: null }, function (x) {
       WORDS = x.words || {}; HIST = x.hist || {}; DS = x.dictState;
       Promise.all([fetch('dict.json').then(function (r) { return r.json(); }), loadML()]).then(function (a) { DICT = a[0]; redraw(); });
@@ -134,11 +137,12 @@
   });
   // A change re-marks the page (content.js); the page line is asked for again once that is done.
   function put(o) { Object.assign(CFG, o); chrome.storage.sync.set(o); drawAmount(); ask(900); }
+  el('keys').onchange = function () { put({ keys: el('keys').checked }); labels(); };
   ['on', 'color', 'ruby', 'auto'].forEach(function (k) { el(k).onchange = function () { var o = {}; o[k] = el(k).checked; put(o); }; });
   el('pct').oninput = function () { drawAmount(); };          // the number follows the thumb,
   el('pct').onchange = function () { put({ pct: +el('pct').value }); };   // the page when it is let go
   el('me').onchange = function () { put({ me: el('me').value }); };
-  el('key').onchange = function () { put({ key: el('key').value }); };
+  el('key').onchange = function () { put({ key: el('key').value }); labels(); };
   el('offsite').onchange = function () {
     if (!PG || !PG.host) return;
     var off = (CFG.off || []).filter(function (h) { return h !== PG.host; });

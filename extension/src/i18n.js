@@ -63,6 +63,22 @@
     sameSound: { zh: '同音词', 'zh-TW': '同音詞', en: 'Sounds the same', vi: 'Đồng âm', ko: '동음어' },
     madeOf: { zh: '组成', 'zh-TW': '組成', en: 'Made of', vi: 'Gồm', ko: '구성' },
     play: { zh: '朗读', 'zh-TW': '朗讀', en: 'Read aloud', vi: 'Đọc to', ko: '소리 내어 읽기' },
+    // the card: pitch accent, numbers in plain figures, text that is not on the page itself, copying
+    pitch0: { zh: '声调 0（平板型）：第一拍低，之后一直高，不下降', 'zh-TW': '聲調 0（平板型）：第一拍低，之後一直高，不下降', en: 'Pitch accent 0 (heiban): low first mora, then high, with no drop', vi: 'Trọng âm 0 (heiban): phách đầu thấp, sau đó cao, không hạ giọng', ko: '악센트 0(평판형): 첫 박은 낮고 이후 계속 높으며 내려가지 않아요' },
+    pitch1: { zh: '声调 1（头高型）：第一拍高，之后低', 'zh-TW': '聲調 1（頭高型）：第一拍高，之後低', en: 'Pitch accent 1 (atamadaka): high first mora, then low', vi: 'Trọng âm 1 (atamadaka): phách đầu cao, sau đó thấp', ko: '악센트 1(두고형): 첫 박이 높고 이후 낮아요' },
+    pitchN: { zh: '声调 {n}（中高型）：第 {n} 拍之后下降', 'zh-TW': '聲調 {n}（中高型）：第 {n} 拍之後下降', en: 'Pitch accent {n} (nakadaka): the voice drops after mora {n}', vi: 'Trọng âm {n} (nakadaka): hạ giọng sau phách thứ {n}', ko: '악센트 {n}(중고형): {n}번째 박 뒤에서 내려가요' },
+    pitchL: { zh: '声调 {n}（尾高型）：词内一直高，后面的助词变低', 'zh-TW': '聲調 {n}（尾高型）：詞內一直高，後面的助詞變低', en: 'Pitch accent {n} (odaka): high to the end of the word, the particle after it is low', vi: 'Trọng âm {n} (odaka): cao đến hết từ, trợ từ theo sau thì thấp', ko: '악센트 {n}(미고형): 단어 끝까지 높고 뒤의 조사가 낮아져요' },
+    pitchNum: { zh: '声调（东京音）：数字是声音在第几拍之后下降，0 表示不下降', 'zh-TW': '聲調（東京腔）：數字是聲音在第幾拍之後下降，0 表示不下降', en: 'Pitch accent (Tokyo): the mora after which the voice drops; 0 = no drop', vi: 'Trọng âm (Tokyo): số phách mà sau đó giọng hạ xuống; 0 = không hạ', ko: '악센트(도쿄): 몇 번째 박 뒤에서 내려가는지, 0은 내려가지 않음' },
+    cv: { zh: '换算', 'zh-TW': '換算', en: 'In figures', vi: 'Quy đổi', ko: '환산' },
+    cvY: { zh: '{y} 年', 'zh-TW': '{y} 年', en: '{y}', vi: 'năm {y}', ko: '{y}년' },
+    fromAlt: { zh: '图片说明', 'zh-TW': '圖片說明', en: 'Image text', vi: 'Mô tả ảnh', ko: '이미지 설명' },
+    copy: { zh: '复制', 'zh-TW': '複製', en: 'Copy', vi: 'Sao chép', ko: '복사' },
+    copyKeys: { zh: '复制这个词 (C) · 连读音和释义一起 (E)', 'zh-TW': '複製這個詞 (C) · 連讀音和釋義一起 (E)', en: 'Copy the word (C) · with reading and meaning (E)', vi: 'Sao chép từ (C) · kèm cách đọc và nghĩa (E)', ko: '단어 복사 (C) · 읽기와 뜻까지 (E)' },
+    copied: { zh: '✓ 已复制', 'zh-TW': '✓ 已複製', en: '✓ Copied', vi: '✓ Đã sao chép', ko: '✓ 복사했어요' },
+    // popup: the card's keys
+    keysOn: { zh: '卡片快捷键', 'zh-TW': '卡片快速鍵', en: 'Keys on the card', vi: 'Phím tắt trên thẻ', ko: '카드 단축키' },
+    keysHelp: { zh: '卡片出现时：S 存词 · P 朗读 · C 复制 · E 复制整条 · ← → 前后的词 · Esc 关闭', 'zh-TW': '卡片出現時：S 存詞 · P 朗讀 · C 複製 · E 複製整條 · ← → 前後的詞 · Esc 關閉', en: 'While a card is up: S save · P read aloud · C copy · E copy the entry · ← → previous / next word · Esc close', vi: 'Khi thẻ đang hiện: S lưu · P đọc to · C sao chép · E sao chép cả mục · ← → từ trước / sau · Esc đóng', ko: '카드가 떠 있을 때: S 저장 · P 읽기 · C 복사 · E 전체 복사 · ← → 앞뒤 단어 · Esc 닫기' },
+    altHelp: { zh: '图片里的文字说明：按住 {k} 把鼠标停在图片上。输入框里的日文也能查。', 'zh-TW': '圖片裡的文字說明：按住 {k} 把滑鼠停在圖片上。輸入框裡的日文也能查。', en: 'A picture’s description: hold {k} with the pointer on the picture. Japanese inside text boxes is looked up too.', vi: 'Mô tả của ảnh: giữ {k} khi rê chuột lên ảnh. Tiếng Nhật trong ô nhập cũng tra được.', ko: '이미지 설명: {k}를 누른 채 이미지에 마우스를 올리세요. 입력란의 일본어도 찾아볼 수 있어요.' },
     // popup
     trig: { zh: '查词方式：', 'zh-TW': '查詞方式：', en: 'Look up:', vi: 'Tra từ:', ko: '뜻 보기:' },
     trigHover: { zh: '鼠标停在词上', 'zh-TW': '滑鼠停在詞上', en: 'on hover', vi: 'khi rê chuột', ko: '마우스를 올리면' },

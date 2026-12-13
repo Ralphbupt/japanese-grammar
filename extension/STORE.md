@@ -1,15 +1,16 @@
 # Chrome Web Store listing
 
-Version 0.9.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
+Version 0.10.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
 
 Category: Education. Default language: English. The name and short description come from `src/_locales/` (en, zh_CN, zh_TW, vi, ko), so the store shows them in the reader's language by itself; the long description and screenshots are entered per language in the dashboard — English and Chinese (Simplified) below, the other three fall back to English.
 Privacy policy URL: https://jpnotes.dev/about/#extension-privacy
 Homepage: https://jpnotes.dev/extension/ (noindex and without an install button until `EXT_STORE_URL` in build.js holds the listing's address — set it the day the listing goes live, then push)
 Single purpose (asked by the store): "Look up Japanese words on web pages with their JLPT level, and save them to a jpnotes.dev word list."
 Permission justification
-- Host permissions (all sites): "The extension looks up the Japanese word under the mouse pointer on whatever page the user is reading, and (when the user turns it on) marks JLPT words and adds furigana on that page. Text is processed locally and never sent anywhere."
+- Host permissions (all sites): "The extension looks up the Japanese word under the mouse pointer on whatever page the user is reading — including text in frames of the page and in text boxes (never password fields) — and (when the user turns it on) marks JLPT words and adds furigana on that page. Text is processed locally and never sent anywhere."
 - storage: "Keeps the user's settings and the words they save."
 - alarms: "Checks once a day whether a new version of the dictionary is available."
+- (No clipboard permission: the copy key / button writes the word with `navigator.clipboard.writeText` on the user's own key press or click; the clipboard is never read.)
 - Host permission https://audio.jpnotes.dev/*: "Downloads the full offline dictionary (static files) once and its updates; no user data is sent."
 Data usage: does not collect or transmit any user data (tick "not collected" for every category). After a fresh install the extension opens `https://jpnotes.dev/extension/welcome/` once (an ordinary visit to the site; reviewers may ask — it is the quick start), and on jpnotes.dev pages only it marks the page with its version (`<html data-jpext>`), so the site can say "installed".
 
@@ -45,9 +46,15 @@ Covers everyday Japanese too: after install it downloads a full offline dictiona
 
 Private by design: everything runs in your browser. No page text, addresses or lookups are sent anywhere, and there are no analytics.
 
-The card also says which form a conjugated word is (行かなかった: negative, past), lists a spelling’s other readings (市場: いちば, also しじょう) and the words a compound is made of, with their levels, and shows each kanji’s readings.
+The card also says which form a conjugated word is (行かなかった: negative, past), lists a spelling’s other readings (市場: いちば, also しじょう) and the words a compound is made of, with their levels, and shows each kanji’s readings and the word’s pitch accent.
 
-Dictionary: JMdict, JMnedict and KANJIDIC (EDRDG, CC BY-SA 4.0). JLPT levels come from Jonathan Waller's JLPT lists (tanos.co.uk, CC BY); words not in those lists show a level estimated from jpnotes questions, marked “~”.
+Numbers come in plain figures: 令和7年 → 2025, 1億2000万円 → ¥120,000,000, 6畳 → 9.72 m².
+
+Works where the text is: inside frames, inside text boxes, and — with Shift held — on a picture’s description.
+
+Keyboard: with a card up, S saves the word, P reads it aloud, C copies it, and ← → move to the word before and after.
+
+Dictionary: JMdict, JMnedict and KANJIDIC (EDRDG, CC BY-SA 4.0). Pitch accents: Kanjium (CC BY-SA 4.0). JLPT levels come from Jonathan Waller's JLPT lists (tanos.co.uk, CC BY); words not in those lists show a level estimated from jpnotes questions, marked “~”.
 
 Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, listening and mock tests.
 
@@ -83,9 +90,15 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 
 保护隐私：所有功能都在你的浏览器里运行。不会上传任何网页内容、网址或查词记录，也没有任何统计代码。
 
-卡片还会告诉你变形是哪一种（行かなかった：否定、过去），列出同一写法的其他读音（市場：いちば，也读 しじょう）和复合词由哪几个词组成、各是几级。
+卡片还会告诉你变形是哪一种（行かなかった：否定、过去），列出同一写法的其他读音（市場：いちば，也读 しじょう）和复合词由哪几个词组成、各是几级，并标出声调（东京音）。
 
-词典：JMdict、JMnedict、KANJIDIC（EDRDG，CC BY-SA 4.0 授权）。JLPT 级别来自 Jonathan Waller 整理的 JLPT 词表（tanos.co.uk，CC BY 授权）；不在这份词表里的词，级别按 jpnotes 题库估算，显示为「约 N2」。
+数字直接换算：令和7年 → 2025 年，1億2000万円 → ¥120,000,000，6畳 → 9.72 m²。
+
+哪里有日文都能查：页面内嵌的框架、输入框，以及图片的文字说明（按住 Shift 把鼠标停在图片上）。
+
+键盘操作：卡片出现时，S 存词，P 朗读，C 复制，← → 看前一个、后一个词。
+
+词典：JMdict、JMnedict、KANJIDIC（EDRDG，CC BY-SA 4.0 授权）。声调：Kanjium（CC BY-SA 4.0 授权）。JLPT 级别来自 Jonathan Waller 整理的 JLPT 词表（tanos.co.uk，CC BY 授权）；不在这份词表里的词，级别按 jpnotes 题库估算，显示为「约 N2」。
 
 由 jpnotes.dev 制作：免费的 JLPT N5–N1 语法笔记、练习题、听力和模拟考试。
 
@@ -105,7 +118,8 @@ For the listing's wording and for answering readers (10ten Japanese Reader is th
 - A word list with spaced repetition on jpnotes.dev, synced to the account
 - Links to practice questions that use the word
 - Meanings in Chinese, Traditional Chinese, Vietnamese and Korean for the ~7,400 JLPT words
-What 10ten has and this does not: pitch accent, era / unit conversion, WaniKani and Bunpro labels, dictionaries in several European languages.
+Since 0.9 / 0.10 also what 10ten is known for: the conjugation named, every reading of a spelling, kanji readings, pitch accent, era-year and unit conversion, lookups in frames, text boxes and pictures' alt text, keys on the card.
+What 10ten has and this does not: currency conversion (it fetches exchange rates; this extension makes no such request), its card drawn in the top page for text inside a small frame (ours is drawn inside the frame), a touch-screen puck, Firefox / Safari / Edge store builds, WaniKani and Bunpro labels, dictionaries in several European languages. Not measured side by side: 10ten could not be run in the test browser here.
 
 ## Submitting
 1. Developer account: chromewebstore.google.com/devconsole, one-time US$5, with the address that will own the listing (a contact email is shown publicly — hello@jpnotes.dev).
@@ -115,4 +129,4 @@ What 10ten has and this does not: pitch accent, era / unit conversion, WaniKani 
 5. Distribution: public, all regions. Review usually asks about the all-sites host permission — the justification above is the answer.
 6. After it is published: put the store link on `/about/` and in the site's word-list page, and tell readers who asked.
 
-Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 62 checks, against the dictionary built in `extension/out/dict/`), rebuild the zip. When build-jmdict.js's output changed, upload the new shards and `index.json` to R2 before the upload to the store (README, “Full dictionary”) — a copy with the old dictionary works, but has no names and no kana spellings.
+Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 83 checks, against the dictionary built in `extension/out/dict/`), `node extension/test-convert.js`, rebuild the zip. When build-jmdict.js's output changed, upload the new shards and `index.json` to R2 before the upload to the store (README, “Full dictionary”) — a copy with the old dictionary works, but has no names, no kana spellings, no other readings, and pitch accent only for the JLPT core words.

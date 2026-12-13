@@ -1,8 +1,8 @@
 // Full dictionary for the extension, served from jpnotes.dev (dist/ext/dict/), downloaded
 // once by the extension and kept offline. Source: JMdict (EDRDG, CC BY-SA 4.0) via
-// scriptin/jmdict-simplified (English). Usage: node extension/build-jmdict.js <jmdict-eng.json> [<jmnedict-all.json>]
+// scriptin/jmdict-simplified (English). Usage: node extension/build-jmdict.js <jmdict-eng.json> [<jmnedict-all.json> [<accents.txt>]]
 // Output: extension/out/dict/{00..ff}.json shards by a hash of the first character —
-// key → [reading, zh, en, level, est, common, headword, name kind, other] — plus index.json
+// key → [reading, zh, en, level, est, common, headword, name kind, other, pitch] — plus index.json
 // {version, shards, words}. other ([8]): what else this spelling can be — under a kanji
 // headword its other readings ([reading, meaning]; 市場 いちば → しじょう, 方 かた → ほう; a
 // reading with the same meaning has ''), under a kana spelling other words that sound
@@ -113,6 +113,21 @@ for (const k of Object.keys(sound)) {
   if (list.length) { out[k] = pad(e); out[k][8] = list; nSound++; }
 }
 console.log('other readings:', nAlt, 'kana spellings with other words:', nSound);
+// Pitch accent ([9]; Kanjium's accents.txt, optional third file — build-pitch.js): after
+// which mora the voice drops, "0" or "2,0". By word and reading; under a kana spelling of a
+// kanji word, the headword's pattern in that reading. The core's own words are in
+// src/pitch.json (they are bundled), so they carry none here.
+const pitchSrc = process.argv[4];
+let nPitch = 0;
+if (pitchSrc) {
+  const P = require('./build-pitch.js'), M = P.load(pitchSrc);
+  for (const k of Object.keys(out)) {
+    const e = out[k]; if (!Array.isArray(e) || core[k] !== undefined) continue;
+    const p = P.find(M, e[6] || k, e[0] || k);
+    if (p) { const x = pad(e); if (x[8] === undefined) x[8] = 0; x[9] = p; out[k] = x; nPitch++; }
+  }
+  console.log('pitch accent:', nPitch);
+}
 console.log('kana spellings of kanji words:', nAlias);
 // Names (JMnedict, EDRDG, CC BY-SA 4.0 — optional second file): places, stations, people,
 // companies. A text is full of them and the dictionary has none (新宿, 夏目漱石); the
@@ -175,6 +190,6 @@ fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive:
 let bytes = 0;
 for (const [b, d] of Object.entries(shards)) { const s = JSON.stringify(d); bytes += s.length; fs.writeFileSync(path.join(dir, b + '.json'), s); }
 const version = J.dictDate + '-' + require('crypto').createHash('md5').update(JSON.stringify(out)).digest('hex').slice(0, 6);
-fs.writeFileSync(path.join(dir, 'index.json'), JSON.stringify({ version, shards: Object.keys(shards).sort(), words: Object.keys(out).length - nNames, names: nNames, source: 'JMdict' + (nNames ? ' + JMnedict' : '') + ' (EDRDG, CC BY-SA 4.0) ' + J.dictDate + ' + jpnotes JLPT core' }));
+fs.writeFileSync(path.join(dir, 'index.json'), JSON.stringify({ version, shards: Object.keys(shards).sort(), words: Object.keys(out).length - nNames, names: nNames, source: 'JMdict' + (nNames ? ' + JMnedict' : '') + ' (EDRDG, CC BY-SA 4.0) ' + J.dictDate + (nPitch ? ' + Kanjium pitch accents (CC BY-SA 4.0)' : '') + ' + jpnotes JLPT core' }));
 console.log('entries', Object.keys(out).length, 'shards', Object.keys(shards).length, 'raw MB', (bytes / 1e6).toFixed(1), 'version', version);
 }).catch((e) => { console.error(e); process.exit(1); });

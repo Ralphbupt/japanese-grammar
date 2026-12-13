@@ -12,19 +12,29 @@
  * Saved words wait in chrome.storage.local; on jpnotes.dev (or the local build at
  * localhost:8765) they go into the site's own word list (localStorage jp_quiz_v1 →
  * words) and the page is told, so a signed-in reader's account syncs.
+ * Also looked up: text in frames (the script runs in each one), the text of a text box
+ * (not while it is being typed in), a picture's description (alt text — with Shift, or the
+ * reader's lookup key, held). Numbers get a card of their own (convert.js): 令和7年 → 2025,
+ * 1億2000万 → 120,000,000, 6畳 → 9.72 m². With a card up, keys work on it: S save, P read
+ * aloud, C copy the word, E copy the entry, ← → the word before / after, Esc close.
  * Nothing leaves the browser: no analytics, no page text or address is sent. */
 (function () {
-  if (window.__jpnExt) return;
+  if (window.__jpnExt || !document.body) return;
   window.__jpnExt = 1;
   var JA = /[぀-ヿ㐀-鿿豈-﫿々〆ヶ]/, KANJI = /[㐀-鿿豈-﫿々]/;
-  var KATA = /[ァ-ヺー]/;
-  var DICT = null, QIDX = {}, EX = {}, LVX = { w: {}, k: {} }, dictP = null;
+  var KATA = /[ァ-ヺー]/, DIGIT = /[0-9０-９㎡²]/;
+  // In a frame the settings are the page's: "off on this site" goes by the top page's host.
+  var TOPF = window === window.top, HOSTN = location.hostname;
+  try { if (!TOPF && location.ancestorOrigins && location.ancestorOrigins.length) HOSTN = new URL(location.ancestorOrigins[location.ancestorOrigins.length - 1]).hostname; } catch (e) {}
+  // a frame too small for a card (an ad slot, a button): no lookups in it
+  function tiny() { return !TOPF && (innerWidth < 230 || innerHeight < 110); }
+  var DICT = null, QIDX = {}, EX = {}, LVX = { w: {}, k: {} }, PT = {}, dictP = null;   // PT: pitch accent of the core words (pitch.json)
   // auto / pct: how much of a page is marked; me: the level the reader is studying for
   // ('' = the old "from" setting, N3 for a new install).
   // key: '' = look up on hover, or 'shift' / 'alt' / 'ctrl' = only while that key is held;
-  // off: host names where the extension does nothing.
-  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '', key: '', off: [] };
-  function offHere() { return (CFG.off || []).indexOf(location.hostname) >= 0; }
+  // off: host names where the extension does nothing; keys: the card takes keys (S, P, C, E, ← →).
+  var CFG = { on: true, lang: window.jpnLangOf(navigator.language), color: false, ruby: false, from: 'N3', auto: true, pct: 20, me: '', key: '', off: [], keys: true };
+  function offHere() { return (CFG.off || []).indexOf(HOSTN) >= 0; }
   var SAVED = {}, HIST = {};
   // For hint.js: words marked "I know it", the site's word list (1 learning, 2 mastered),
   // and per word [lookups, day of the last one, days seen marked since, last day seen].
@@ -83,9 +93,9 @@
     });
   }
   function loadDict() {
-    return dictP || (dictP = Promise.all([getJson('dict.json'), getJson('qidx.json'), getJson('ex.json'), getJson('lv.json')]).then(function (a) {
-      if (!a[0] || !a[1] || !a[2] || !a[3]) dictP = null;   // ask again on the next lookup
-      DICT = a[0] || DICT || {}; QIDX = a[1] || QIDX; EX = a[2] || EX; if (a[3] && a[3].w && a[3].k) LVX = a[3]; return DICT;
+    return dictP || (dictP = Promise.all([getJson('dict.json'), getJson('qidx.json'), getJson('ex.json'), getJson('lv.json'), getJson('pitch.json')]).then(function (a) {
+      if (!a[0] || !a[1] || !a[2] || !a[3] || !a[4]) dictP = null;   // ask again on the next lookup
+      DICT = a[0] || DICT || {}; QIDX = a[1] || QIDX; EX = a[2] || EX; if (a[3] && a[3].w && a[3].k) LVX = a[3]; PT = a[4] || PT; return DICT;
     }));
   }
   chrome.storage.sync.get(CFG, function (o) { CFG = o; loadLang(); if (modes()) annotateSoon(); });
@@ -115,9 +125,13 @@
   host.style.cssText = 'all:initial;position:fixed;z-index:2147483647;left:0;top:0;display:none';
   var root = host.attachShadow({ mode: 'closed' });
   root.innerHTML = '<style>' +
-    ':host{all:initial}.c{font:14px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;max-width:340px;min-width:200px;background:#1d1f24;color:#e8e8ea;border:1px solid #33363d;border-radius:10px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.3)}' +
+    ':host{all:initial}.c{font:14px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;max-width:min(340px,calc(100vw - 16px));min-width:200px;max-height:calc(100vh - 16px);overflow:auto;box-sizing:border-box;background:#1d1f24;color:#e8e8ea;border:1px solid #33363d;border-radius:10px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.3)}' +
     '.h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.w{font-size:20px;font-weight:600}.r{color:#a9acb3}.lv{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;color:#16203a;background:#dfe3ea}.lv.N5{background:#b9ecd0}.lv.N4{background:#b8dcff}.lv.N3{background:#ffe072}.lv.N2{background:#ffbe94}.lv.N1{background:#dcc2ff}.lv.est{background:transparent;color:#a9acb3;border:1px solid #4a4e57}' +
-    '.sp{border:0;padding:0 2px;cursor:pointer;background:none;color:inherit;opacity:.7;display:inline-flex;align-self:center}.sp:hover{opacity:1}.sp svg{display:block}' +
+    '.sp,.cp{border:0;padding:0 2px;cursor:pointer;background:none;color:inherit;opacity:.7;display:inline-flex;align-self:center}.sp:hover,.cp:hover{opacity:1}.sp svg,.cp svg{display:block}.cp{margin-left:-4px}' +
+    // pitch accent: a line over the high morae, a hook where the voice drops
+    '.pa i{font-style:normal;display:inline-block;line-height:1.25;border-top:1.5px solid transparent}.pa i.hi{border-top-color:currentColor}.pa i.dn{border-right:1.5px solid currentColor;padding-right:1px;margin-right:1px}.pn{font-size:10.5px;color:#a9acb3;margin-left:-5px;align-self:flex-start}' +
+    '.cx{font-size:12.5px;color:#a9acb3;margin:3px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cx b{color:#e8e8ea;font-weight:600;background:rgba(255,196,0,.3);border-radius:3px;padding:0 1px}.cx .lb{font-size:11px;opacity:.85;margin-right:6px}' +
+    '.cv{font-size:19px;font-weight:600;color:#e8e8ea}.cn{font-size:12px;color:#a9acb3}' +
     '.m{margin:6px 0 6px;color:#d6d7da}.ex{margin:0 0 8px;padding-left:8px;border-left:2px solid #3b4250;font-size:13px}.ex .j{color:#e8e8ea}.ex .t{color:#9aa0a8}' +
     '.inf{font-size:12px;color:#a9acb3;margin:1px 0 0}.inf b{font-weight:600;color:#e8e8ea}.alt,.pt{font-size:12.5px;margin:0 0 8px;color:#a9acb3}.alt .lb,.pt .lb{font-size:11px;opacity:.85;margin-right:6px}.alt div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.alt .a,.pt .a{color:#e8e8ea}' +
     '.pt .p{white-space:nowrap}.pt .l{font-size:10px;font-weight:700;margin-left:3px;opacity:.8}.kj{font-size:12px;margin:0 0 8px;color:#a9acb3;display:grid;grid-template-columns:auto auto 1fr;gap:1px 8px;align-items:baseline}.kj .k{font-size:15px;color:#e8e8ea}.kj span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}' +
@@ -125,10 +139,10 @@
     '.q{font-size:12px;margin:0 0 8px}.q a{color:#8fb3ff;text-decoration:none}.q a:hover{text-decoration:underline}' +
     '.f{display:flex;align-items:center;justify-content:space-between;gap:8px}.sv{font:inherit;font-size:13px;padding:3px 10px;border-radius:7px;border:1px solid #4a4e57;background:transparent;color:#e8e8ea;cursor:pointer}.sv.on{background:#e8e8ea;color:#1d1f24;border-color:#e8e8ea}' +
     '.s{font-size:11px;color:#8a8d94}.s a{color:#8fb3ff;text-decoration:none}.g{display:flex;align-items:center;gap:4px}.kn{font:inherit;font-size:12px;border:0;background:none;color:#a9acb3;cursor:pointer;padding:3px 5px;border-radius:6px}.kn:hover{text-decoration:underline}.kn.on{color:#7fd19b}' +
-    '@media (prefers-color-scheme:light){.c{background:#fff;color:#1f2329;border-color:#dcdfe5;box-shadow:0 8px 24px rgba(0,0,0,.12)}.r{color:#5f6672}.m{color:#30353d}.ex{border-color:#dcdfe5}.ex .j{color:#1f2329}.ex .t{color:#6b7280}.q a,.s a{color:#2463d6}.sv{border-color:#c9cdd4;color:#1f2329}.lv.est{color:#5f6672;border-color:#c9cdd4}.inf,.alt,.pt,.kj{color:#5f6672}.inf b,.alt .a,.pt .a,.kj .k{color:#1f2329}.sv.on{background:#2463d6;color:#fff;border-color:#2463d6}.s{color:#7a808a}.kn{color:#5f6672}.kn.on{color:#1f7a45}}' +
-    '</style><div class="c"><div class="h"><span class="w"></span><span class="r"></span><span class="lv"></span><button type="button" class="sp"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg></button></div><div class="inf"></div><div class="m"></div><div class="alt"></div><div class="pt"></div><div class="ex"></div><div class="q"></div><div class="kj"></div><div class="f"><span class="g"><button type="button" class="sv"></button><button type="button" class="kn"></button></span><span class="s"></span></div></div>';
+    '@media (prefers-color-scheme:light){.c{background:#fff;color:#1f2329;border-color:#dcdfe5;box-shadow:0 8px 24px rgba(0,0,0,.12)}.r{color:#5f6672}.m{color:#30353d}.ex{border-color:#dcdfe5}.ex .j{color:#1f2329}.ex .t{color:#6b7280}.q a,.s a{color:#2463d6}.sv{border-color:#c9cdd4;color:#1f2329}.lv.est{color:#5f6672;border-color:#c9cdd4}.inf,.alt,.pt,.kj,.cx,.cn,.pn{color:#5f6672}.inf b,.alt .a,.pt .a,.kj .k,.cx b,.cv{color:#1f2329}.sv.on{background:#2463d6;color:#fff;border-color:#2463d6}.s{color:#7a808a}.kn{color:#5f6672}.kn.on{color:#1f7a45}}' +
+    '</style><div class="c"><div class="h"><span class="w"></span><span class="r"></span><span class="pn"></span><span class="lv"></span><button type="button" class="sp"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg></button><button type="button" class="cp"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button></div><div class="cx"></div><div class="inf"></div><div class="m"></div><div class="alt"></div><div class="pt"></div><div class="ex"></div><div class="q"></div><div class="kj"></div><div class="f"><span class="g"><button type="button" class="sv"></button><button type="button" class="kn"></button></span><span class="s"></span></div></div>';
   var $ = function (sel) { return root.querySelector(sel); };
-  (document.body || document.documentElement).appendChild(host);
+  // (the card joins the page with its first lookup — place() — and again if the page replaced its body)
   var cur = null, hideTimer = null, overCard = false;
   host.addEventListener('mouseenter', function () { overCard = true; clearTimeout(hideTimer); });
   host.addEventListener('mouseleave', function () { overCard = false; hideSoon(); });
@@ -152,7 +166,29 @@
       speechSynthesis.speak(u);
     } catch (e) {}
   }
-  $('.sp').addEventListener('click', function () { if (cur) say(cur.e[0] || cur.key); });
+  function speak() { if (cur) say(cur.meta ? cur.key : cur.e[0] || cur.key); }
+  $('.sp').addEventListener('click', speak);
+  // Copy: the word, or the whole entry (word, reading, meaning). The clipboard is written
+  // to only on the reader's own key press or click.
+  var flashT = null, note = '';
+  function flash(t) { note = t; render(); clearTimeout(flashT); flashT = setTimeout(function () { note = ''; render(); }, 1400); }
+  function copyOld(t) {
+    var ta = document.createElement('textarea'), act = document.activeElement, ok = false;
+    ta.value = t; ta.style.cssText = 'position:fixed;left:-999px;top:0;opacity:0'; root.appendChild(ta);
+    try { ta.select(); ok = document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+    try { if (act && act.focus) act.focus({ preventScroll: true }); } catch (e) {}
+    return ok;
+  }
+  function copy(all) {
+    if (!cur) return;
+    var e = cur.e, k = cur.key, r = e[0] && e[0] !== k ? '（' + e[0] + '）' : '';
+    var t = !all ? k : cur.meta ? k + ' = ' + cur.meta.main : k + r + ' ' + (e[7] ? e[2] : meaning(k, e));
+    var done = function () { flash(L('copied')); };
+    try { if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(t).then(done, function () { if (copyOld(t)) done(); }); return; } } catch (er) {}
+    if (copyOld(t)) done();
+  }
+  $('.cp').addEventListener('click', function (ev) { copy(ev.shiftKey); });
 
   // Meanings in the chosen language: zh → the core's Chinese; zh-TW / vi / ko → m-<lang>.json
   // (core words; i18n.js); en → the core / JMdict English. Missing → English, labelled.
@@ -185,16 +221,53 @@
     return (partsMemo[k] = r);
   }
   function nameKind(c) { return Array.from(c).map(function (x) { return L('nm_' + x); }).join(L('nmSep')); }
+  // Pitch accent (Tokyo): n = the mora after which the voice drops, 0 = it never does.
+  // The first mora is low unless the drop comes right after it; everything up to the drop
+  // is high. → the reading, mora by mora, with a line over the high ones.
+  function pitchHtml(r, p) {
+    var ms = r.match(/.[ゃゅょぁぃぅぇぉゎャュョァィゥェォヮ]?/g) || [], n = parseInt(p, 10);
+    if (!(n >= 0) || n > ms.length || ms.join('') !== r) return esc(r);
+    var tip = L(n === 0 ? 'pitch0' : n === 1 ? 'pitch1' : n === ms.length ? 'pitchL' : 'pitchN', { n: n });
+    return '<span class="pa" title="' + esc(tip) + '">' + ms.map(function (m, i) {
+      var hi = n === 0 ? i > 0 : i < n && (i > 0 || n === 1);
+      return '<i class="' + (hi ? 'hi' : '') + (i + 1 === n ? ' dn' : '') + '">' + esc(m) + '</i>';
+    }).join('') + '</span>';
+  }
+  function show(sel, on) { var x = $(sel); x.style.display = on ? '' : 'none'; if (!on) x.innerHTML = ''; return x; }
   function render() {
     if (!cur) return;
-    var e = cur.e, k = cur.key, saved = SAVED[k] && SAVED[k].t > 0, name = e[7] || '';
-    $('.w').textContent = k;
-    $('.r').textContent = e[0] && e[0] !== k ? e[0] : '';
+    var e = cur.e, k = cur.key, saved = SAVED[k] && SAVED[k].t > 0, name = e[7] || '', meta = cur.meta || null, keys = CFG.keys !== false;
+    var tipK = function (t, key) { return keys ? t + ' (' + key + ')' : t; };
+    $('.sp').title = tipK(L('play'), 'P'); $('.sp').setAttribute('aria-label', L('play'));
+    $('.cp').title = keys ? L('copyKeys') : L('copy'); $('.cp').setAttribute('aria-label', L('copy'));
+    // where the text is when it is not on the page itself: a text box's value, a picture's description
+    var src = cur.src, cx = show('.cx', !!(src && src.el));
+    if (src && src.el) {
+      var t = src.text, a = cur.at, b = a + cur.len;
+      cx.innerHTML = (src.alt ? '<span class="lb">' + esc(L('fromAlt')) + '</span>' : '') + esc((a > 12 ? '…' : '') + t.slice(Math.max(0, a - 12), a)) + '<b>' + esc(t.slice(a, b)) + '</b>' + esc(t.slice(b, b + 18) + (t.length > b + 18 ? '…' : ''));
+    }
+    // a number said in plain figures (convert.js): no dictionary entry behind it
+    if (meta) {
+      $('.w').textContent = k; $('.r').textContent = meta.r; $('.pn').textContent = '';
+      $('.lv').textContent = L('cv'); $('.lv').className = 'lv est'; $('.lv').title = ''; $('.lv').style.display = '';
+      var more = meta.note;
+      if (meta.kind === 'num' && /^(en|vi)$/.test(CFG.lang)) try { more = new Intl.NumberFormat(CFG.lang, { notation: 'compact', compactDisplay: 'long', maximumFractionDigits: 2 }).format(meta.n); } catch (er) {}
+      $('.m').innerHTML = '<div class="cv">' + esc(meta.kind === 'era' ? L('cvY', { y: meta.main }) : meta.main) + '</div>' + (more ? '<div class="cn">' + esc(more) + '</div>' : '');
+      ['.inf', '.alt', '.pt', '.ex', '.q', '.kj'].forEach(function (x) { show(x, false); });
+      $('.sv').style.display = 'none'; $('.kn').style.display = 'none';
+      $('.s').textContent = note || 'jpnotes.dev';
+      return;
+    }
+    // the reading, with its pitch accent when the dictionary has it (over the word itself when it is written in kana)
+    var rd = e[0] && e[0] !== k ? e[0] : '', pa = name ? '' : e[9] || PT[k] || '';
+    if (pa && rd) { $('.w').textContent = k; $('.r').innerHTML = pitchHtml(rd, pa); }
+    else if (pa && !KANJI.test(k)) { $('.w').innerHTML = pitchHtml(k, pa); $('.r').textContent = ''; }
+    else { $('.w').textContent = k; $('.r').textContent = rd; pa = ''; }
+    $('.pn').textContent = pa ? pa.replace(/,/g, '·') : ''; $('.pn').title = pa ? L('pitchNum') : '';
     // e[4]: level estimated from our question banks (word not in the community JLPT list)
     // a name (place, person …) says what it names where a word has its level
     $('.lv').textContent = name ? nameKind(name) : e[3] ? (e[4] ? L('est') + e[3] : e[3]) : '';
     $('.lv').className = 'lv' + (name || e[4] ? ' est' : e[3] ? ' ' + e[3] : '');
-    $('.sp').title = L('play'); $('.sp').setAttribute('aria-label', L('play'));
     $('.lv').title = name ? L('nmTip') : e[4] ? L('estTip') : L('lvTip');
     $('.lv').style.display = e[3] || name ? '' : 'none';
     // several senses (JMdict's, joined by " / "): one numbered line each
@@ -202,55 +275,50 @@
     if (sn.length > 1) $('.m').innerHTML = sn.map(function (x, i) { return '<div class="sn"><i>' + (i + 1) + '</i><span>' + esc(x) + '</span></div>'; }).join('');
     else $('.m').textContent = mt;
     // the form on the page and what its endings say: 行かなかった · negative · past
-    var why = (cur.why || []).filter(function (t, i, a) { return a.indexOf(t) === i; }), inf = $('.inf');
-    inf.style.display = why.length && cur.form && cur.form !== k ? '' : 'none';
-    inf.innerHTML = inf.style.display === 'none' ? '' : '<b>' + esc(cur.form) + '</b>' + L('whySep') + why.map(function (t) { return esc(L('why_' + t)); }).join(L('whySep'));
+    var why = (cur.why || []).filter(function (t, i, a) { return a.indexOf(t) === i; }), inf = show('.inf', why.length && cur.form && cur.form !== k);
+    if (inf.style.display !== 'none') inf.innerHTML = '<b>' + esc(cur.form) + '</b>' + L('whySep') + why.map(function (t) { return esc(L('why_' + t)); }).join(L('whySep'));
     // what else the spelling can be: other readings (市場 いちば / しじょう), or other words that sound the same (はし)
-    var o = !name && e[8], alt = $('.alt');
-    alt.style.display = o && o.length ? '' : 'none';
-    alt.innerHTML = !(o && o.length) ? '' : '<span class="lb">' + esc(L(e[6] ? 'sameSound' : 'alsoRead')) + '</span>' + (o.every(function (a) { return !a[1]; })
+    var o = !name && e[8], alt = show('.alt', o && o.length);
+    if (o && o.length) alt.innerHTML = '<span class="lb">' + esc(L(e[6] ? 'sameSound' : 'alsoRead')) + '</span>' + (o.every(function (a) { return !a[1]; })
       ? '<span class="a">' + o.map(function (a) { return esc(a[0]); }).join('、') + '</span>'
       : o.map(function (a) { return '<div><span class="a">' + esc(a[0]) + '</span>' + (a[1] ? '　' + esc(a[1]) : '') + '</div>'; }).join(''));
     // a compound's own words, with their levels (経済対策 = 経済 N3 ＋ 対策 N2)
-    var ps = name ? null : parts(k), pt = $('.pt');
-    pt.style.display = ps ? '' : 'none';
-    pt.innerHTML = !ps ? '' : '<span class="lb">' + esc(L('madeOf')) + '</span>' + ps.map(function (x) { return '<span class="p"><span class="a">' + esc(x.key) + '</span>' + (x.e[3] ? '<span class="l">' + (x.e[4] ? esc(L('est')) : '') + x.e[3] + '</span>' : '') + '</span>'; }).join(' ＋ ');
+    var ps = name ? null : parts(k), pt = show('.pt', ps);
+    if (ps) pt.innerHTML = '<span class="lb">' + esc(L('madeOf')) + '</span>' + ps.map(function (x) { return '<span class="p"><span class="a">' + esc(x.key) + '</span>' + (x.e[3] ? '<span class="l">' + (x.e[4] ? esc(L('est')) : '') + x.e[3] + '</span>' : '') + '</span>'; }).join(' ＋ ');
     // each kanji's readings and a keyword — for readers who don't read Chinese characters already
-    var kj = $('.kj'), ks = !name && !ps && !/^zh/.test(CFG.lang) && KJ ? Array.from(k).filter(function (c, i, a) { return KJ[c] && a.indexOf(c) === i; }).slice(0, 4) : [];
-    kj.style.display = ks.length ? '' : 'none';
+    var ks = !name && !ps && !/^zh/.test(CFG.lang) && KJ ? Array.from(k).filter(function (c, i, a) { return KJ[c] && a.indexOf(c) === i; }).slice(0, 4) : [], kj = show('.kj', ks.length);
     kj.innerHTML = ks.map(function (c) { var x = KJ[c]; return '<span class="k">' + esc(c) + '</span><span>' + esc([x[0], x[1]].filter(Boolean).join(' ｜ ')) + '</span><span>' + esc(x[2]) + '</span>'; }).join('');
     if (!KJ && !kjAsked && !/^zh/.test(CFG.lang) && KANJI.test(k)) { kjAsked = true; getJson('kanji.json').then(function (v) { KJ = v || null; if (!v) kjAsked = false; render(); }); }
-    var x = EX[k];
-    $('.ex').style.display = x ? '' : 'none';
+    var x = EX[k], ex = show('.ex', x);
     if (x) {
       var tr = CFG.lang === 'zh' ? x[1] : CFG.lang === 'zh-TW' ? EXL[k] || x[1] : x[2] || x[1];
-      $('.ex').innerHTML = '<div class="j">' + esc(x[0]) + '</div><div class="t">' + esc(tr || '') + '</div>';
+      ex.innerHTML = '<div class="j">' + esc(x[0]) + '</div><div class="t">' + esc(tr || '') + '</div>';
     }
-    var q = QIDX[k];
-    $('.q').style.display = q ? '' : 'none';
-    if (q) $('.q').innerHTML = '<a href="' + site() + q[0] + '-practice/?utm_source=ext&utm_medium=card#q=' + encodeURIComponent(q[1]) + '" target="_blank" rel="noopener">' + esc(L('practice', { n: q[2], lv: q[0].toUpperCase(), q: q[2] === 1 ? 'question uses' : 'questions use' })) + '</a>';
-    var b = $('.sv');
-    b.textContent = saved ? L('saved') : L('save');
-    b.classList.toggle('on', !!saved);
-    $('.s').innerHTML = saved ? L('savedNote', { a: '<a href="' + site() + 'words/?utm_source=ext&utm_medium=card" target="_blank">', '/a': '</a>' }) : 'jpnotes.dev';
+    var q = QIDX[k], qe = show('.q', q);
+    if (q) qe.innerHTML = '<a href="' + site() + q[0] + '-practice/?utm_source=ext&utm_medium=card#q=' + encodeURIComponent(q[1]) + '" target="_blank" rel="noopener">' + esc(L('practice', { n: q[2], lv: q[0].toUpperCase(), q: q[2] === 1 ? 'question uses' : 'questions use' })) + '</a>';
+    var bt = $('.sv');
+    bt.textContent = saved ? L('saved') : L('save'); bt.title = keys ? 'S' : '';
+    bt.classList.toggle('on', !!saved);
+    if (note) $('.s').textContent = note;
+    else $('.s').innerHTML = saved ? L('savedNote', { a: '<a href="' + site() + 'words/?utm_source=ext&utm_medium=card" target="_blank">', '/a': '</a>' }) : 'jpnotes.dev';
     // "I know it": the word is never marked again (a saved word is one being learned: no button).
     var kn = $('.kn'), known = !!KNOWN[k];
     kn.style.display = saved || name ? 'none' : '';
-    b.style.display = name ? 'none' : '';   // names are read, not learned as vocabulary
+    bt.style.display = name ? 'none' : '';   // names are read, not learned as vocabulary
     kn.textContent = known ? L('knowOn') : L('know'); kn.title = L('knowTip');
     kn.classList.toggle('on', known);
   }
   $('.kn').addEventListener('click', function () {
-    if (!cur) return;
+    if (!cur || cur.meta) return;
     var k = cur.key, K = Object.assign({}, KNOWN);
     if (K[k]) delete K[k]; else { K[k] = Date.now(); unmark(k); }
     KNOWN = K; chrome.storage.local.set({ known: K }); render();
   });
   $('.sv').addEventListener('click', function () {
-    if (!cur) return;
+    if (!cur || cur.meta || cur.e[7]) return;
     var k = cur.key, e = cur.e, W = Object.assign({}, SAVED), n = Date.now();
     if (W[k] && W[k].t > 0) W[k] = { t: -n };
-    else W[k] = { t: n, r: e[0] !== k ? e[0] : '', zh: e[1], en: e[2], m: meaning(k, e), lang: CFG.lang, lv: e[3], src: location.hostname.slice(0, 40) };
+    else W[k] = { t: n, r: e[0] !== k ? e[0] : '', zh: e[1], en: e[2], m: meaning(k, e), lang: CFG.lang, lv: e[3], src: HOSTN.slice(0, 40) };
     SAVED = W; chrome.storage.local.set({ words: W }); render();
     if (W[k].t > 0) mergeIntoSite();   // saved on a jpnotes.dev page: into the site's list at once
   });
@@ -298,6 +366,7 @@
   }
 
   function place(x, y) {
+    if (!host.isConnected) (document.body || document.documentElement).appendChild(host);
     host.style.display = 'block';
     var r = host.getBoundingClientRect(), w = r.width, h = r.height;
     var left = Math.min(x, innerWidth - w - 8), top = y + 6;
@@ -308,11 +377,18 @@
   function hideSoon() { clearTimeout(hideTimer); hideTimer = setTimeout(function () { if (!overCard) hide(); }, 300); }
 
   // ─── Hover ───
-  var timer = null, lastKey = '', px = -1, py = -1, lookN = 0;
+  var timer = null, lastKey = '', px = -1, py = -1, lookN = 0, quiet = 0;
   var KEYS = { shift: 'Shift', alt: 'Alt', ctrl: 'Control' };
+  // which of the lookup keys are down, and when the reader last typed (text being written is left alone)
+  var mods = { shift: false, alt: false, ctrl: false }, typedAt = 0;
+  function modsOf(ev) { mods.shift = ev.shiftKey; mods.alt = ev.altKey; mods.ctrl = ev.ctrlKey; }
+  function editable(el) { return !!(el && el.closest && el.closest('input,textarea,select,[contenteditable=""],[contenteditable="true"],[contenteditable="plaintext-only"]')); }
+  // a digit, or the punctuation / unit inside a figure (1,200万, 25.5m2): convert.js may have something to say
+  function numish(t, i) { var c = t[i] || ''; return DIGIT.test(c) || (/[,.，．m]/.test(c) && /[0-9０-９]/.test(t.slice(Math.max(0, i - 3), i))); }
+  function isPic(el) { return !!el && (el.nodeName === 'IMG' || el.nodeName === 'AREA' || (el.nodeName === 'INPUT' && el.type === 'image')); }
   document.addEventListener('mousemove', function (ev) {
-    px = ev.clientX; py = ev.clientY;
-    if (!CFG.on || offHere() || overCard || ev.buttons) return;
+    px = ev.clientX; py = ev.clientY; modsOf(ev);
+    if (!CFG.on || offHere() || overCard || ev.buttons || tiny()) return;
     clearTimeout(timer);
     // With a key chosen, nothing pops up unless it is held; a card already up goes when the pointer moves on.
     if (CFG.key && !ev[CFG.key + 'Key']) { if (cur) hideSoon(); return; }
@@ -320,17 +396,27 @@
     timer = setTimeout(function () { look(x, y); }, 120);
   }, { passive: true });
   document.addEventListener('keydown', function (ev) {
-    if (ev.key === 'Escape') return hide();
-    // The key pressed with the pointer already resting on a word.
-    if (CFG.on && CFG.key && ev.key === KEYS[CFG.key] && !ev.repeat && px >= 0 && !overCard && !offHere()) look(px, py);
+    modsOf(ev);
+    var key = ev.key || '';
+    if (key === 'Escape') return hide();
+    if ((key.length === 1 || key === 'Backspace' || key === 'Enter' || key === 'Process') && editable(document.activeElement)) typedAt = Date.now();
+    if (!CFG.on || ev.repeat || px < 0 || overCard || offHere() || tiny()) return;
+    // The lookup key pressed with the pointer already resting on a word; without one, Shift
+    // pressed over a picture asks for its description.
+    if (CFG.key ? key === KEYS[CFG.key] : key === 'Shift' && !editable(document.activeElement) && isPic(document.elementFromPoint(px, py))) look(px, py);
   });
-  document.addEventListener('scroll', function () { if (cur && !overCard) hide(); }, { passive: true, capture: true });
+  document.addEventListener('keyup', modsOf);
+  document.addEventListener('input', function () { typedAt = Date.now(); }, true);
+  document.addEventListener('scroll', function () { if (cur && !overCard && Date.now() > quiet) hide(); }, { passive: true, capture: true });
+  // the pointer has left a frame: its card goes too
+  if (!TOPF) document.documentElement.addEventListener('mouseleave', function () { clearTimeout(timer); if (cur && !overCard) hideSoon(); });
 
   // The text from a place on: the rest of this text node, then following text
   // in the same block (an annotation splits a word over nodes), up to max chars.
+  var BLOCK = 'p,div,li,td,th,h1,h2,h3,h4,h5,h6,dd,dt,blockquote,section,article,body';
   function textFrom(node, off, max) {
     var s = node.data.slice(off), n = node;
-    var block = node.parentElement && node.parentElement.closest('p,div,li,td,th,h1,h2,h3,h4,h5,h6,dd,dt,blockquote,section,article,body');
+    var block = node.parentElement && node.parentElement.closest(BLOCK);
     while (s.length < max && block) {
       n = nextText(n, block);
       if (!n) break;
@@ -338,17 +424,22 @@
     }
     return s.slice(0, max);
   }
-  function nextText(n, block) {
+  function nextText(n, block, dir) {
     var w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, { acceptNode: function (t) { return t.parentElement && t.parentElement.closest('rt,rp') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; } });
     w.currentNode = n;
-    return w.nextNode();
+    return dir < 0 ? w.previousNode() : w.nextNode();
   }
+  // What is under the pointer: page text, the text of a text box, or a picture's description.
   function look(x, y) {
+    var top = document.elementFromPoint(x, y);
+    if (top && top.nodeName === 'TEXTAREA' || (top && top.nodeName === 'INPUT' && /^(text|search|url|email|tel)$/.test(top.type))) return lookField(top, x, y);
+    if (isPic(top)) return lookAlt(top, x, y);
     var pos = document.caretRangeFromPoint ? document.caretRangeFromPoint(x, y) : null;
     var node = pos && pos.startContainer, off = pos ? pos.startOffset : 0;
     if (!node || node.nodeType !== 3) return hideSoon();
     var el = node.parentElement;
-    if (!el || el.closest('input,textarea,[contenteditable=""],[contenteditable="true"],rt,rp')) return hideSoon();
+    if (!el || el.closest('rt,rp') || host.contains(el)) return hideSoon();
+    if (editable(el) && Date.now() - typedAt < 1500) return hideSoon();   // being written right now
     var text = node.data;
     // caretRangeFromPoint gives the gap nearest the pointer: step back if the pointer is on the char before it.
     if (off > 0 && off <= text.length) {
@@ -356,21 +447,96 @@
       var br = probe.getBoundingClientRect();
       if (x >= br.left && x <= br.right && y >= br.top && y <= br.bottom) off--;
     }
-    if (!JA.test(text[off] || '')) return hideSoon();
+    if (!JA.test(text[off] || '') && !numish(text, off)) return hideSoon();
     if (!CFG.key && zhPage() && !jaMask(node)(off)) return hideSoon();   // Chinese text; with a lookup key held the reader asked for it
     var one = document.createRange(); one.setStart(node, off); one.setEnd(node, Math.min(off + 1, text.length));
     var b1 = one.getBoundingClientRect();
     if (x < b1.left - 2 || x > b1.right + 2 || y < b1.top - 2 || y > b1.bottom + 2) return hideSoon();
+    showAt({ node: node, off: off }).then(function (ok) { if (ok === false) hideSoon(); });
+  }
+  // A text box has no text nodes to point at: a copy of it — same place, same type, same
+  // text, invisible — is laid over it for the moment of the question, asked where the
+  // pointer falls in its text, and taken away again. Never a password field.
+  var MIRROR = ['font-family', 'font-size', 'font-weight', 'font-style', 'font-stretch', 'font-kerning', 'font-feature-settings', 'font-variant-ligatures', 'letter-spacing', 'word-spacing', 'line-height', 'text-transform', 'text-indent', 'direction', 'tab-size', 'writing-mode', 'padding-top', 'padding-right', 'padding-bottom', 'padding-left', 'border-top-width', 'border-right-width', 'border-bottom-width', 'border-left-width'];
+  function fieldPoint(el, v, x, y) {
+    var cs = getComputedStyle(el), r = el.getBoundingClientRect(), m = document.createElement('div'), area = el.nodeName === 'TEXTAREA', out = null;
+    var ta = cs.textAlign, css = 'all:initial;position:fixed;z-index:2147483646;opacity:0;box-sizing:border-box;overflow:hidden;border-style:solid;border-color:transparent;' +
+      'left:' + r.left + 'px;top:' + r.top + 'px;width:' + r.width + 'px;height:' + r.height + 'px;' +
+      (area ? 'display:block;white-space:pre-wrap;overflow-wrap:break-word;text-align:' + ta + ';' : 'display:flex;align-items:center;white-space:pre;justify-content:' + (/right|end/.test(ta) ? 'flex-end' : ta === 'center' ? 'center' : 'flex-start') + ';');
+    MIRROR.forEach(function (p) { css += p + ':' + cs.getPropertyValue(p) + ';'; });
+    m.style.cssText = css;
+    // a scroll bar takes its width from the text
+    var bar = el.offsetWidth - el.clientWidth - parseFloat(cs.borderLeftWidth) - parseFloat(cs.borderRightWidth);
+    if (area && bar > 0) m.style.paddingRight = (parseFloat(cs.paddingRight) + bar) + 'px';
+    m.textContent = v;
+    document.documentElement.appendChild(m);
+    try {
+      m.scrollTop = el.scrollTop; m.scrollLeft = el.scrollLeft;
+      var pos = document.caretRangeFromPoint(x, y), t = m.firstChild, rg = document.createRange(), b;
+      if (pos && pos.startContainer === t) {
+        var off = pos.startOffset;
+        if (off > 0) { rg.setStart(t, off - 1); rg.setEnd(t, off); b = rg.getBoundingClientRect(); if (x >= b.left && x <= b.right && y >= b.top && y <= b.bottom) off--; }
+        if (off < v.length) { rg.setStart(t, off); rg.setEnd(t, off + 1); b = rg.getBoundingClientRect(); if (x >= b.left - 2 && x <= b.right + 2 && y >= b.top - 2 && y <= b.bottom + 2) out = { off: off, x: b.left, y: b.bottom }; }
+      }
+    } catch (e) {}
+    m.remove();
+    return out;
+  }
+  function lookField(el, x, y) {
+    var v = el.value || '';
+    if (!v || v.length > 20000 || !(JA.test(v) || /\d/.test(v)) || (document.activeElement === el && Date.now() - typedAt < 1500)) return hideSoon();
+    var at = fieldPoint(el, v, x, y);
+    if (!at || !(JA.test(v[at.off]) || numish(v, at.off))) return hideSoon();
+    showAt({ el: el, text: v, off: at.off }, { x: at.x, y: at.y }).then(function (ok) { if (ok === false) hideSoon(); });
+  }
+  // A picture's description (alt, else title) is text the reader cannot point at: it is
+  // looked up from its first word, the keys ← → step through the rest. Only when asked
+  // for — Shift (or the reader's lookup key) held — since the pointer rests on pictures all the time.
+  function lookAlt(el, x, y) {
+    if (!mods[CFG.key || 'shift']) return hideSoon();
+    var t = (el.getAttribute('alt') || el.getAttribute('title') || '').replace(/\s+/g, ' ').trim().slice(0, 300), i = t.search(JA);
+    if (i < 0) return hideSoon();
+    if (cur && cur.src && cur.src.el === el && host.style.display === 'block') return clearTimeout(hideTimer);   // already on it: stay on the word the reader stepped to
+    showAt({ el: el, text: t, off: i, alt: 1 }, { x: x, y: y + 14 }).then(function (ok) { if (ok === false) hideSoon(); });
+  }
+  // The card for the word at a place. w: { node, off } — page text — or { el, text, off } — a
+  // text box's value, a picture's description. anchor: where the card goes when the text
+  // has no place of its own; nav: reached with ← → (the page may be scrolled to it).
+  // → a promise: true shown, false nothing there, null overtaken by a newer lookup.
+  function showAt(w, anchor, nav) {
+    var text = w.node ? w.node.data : w.text, off = w.off, token = ++lookN;
+    function up(hit, at) {
+      var range = null, rb = null;
+      if (w.node) {
+        range = document.createRange(); range.setStart(w.node, at); range.setEnd(w.node, Math.min(at + hit.len, text.length));
+        rb = range.getBoundingClientRect();
+        if (nav && !rb.width && !rb.height) return false;   // text that is not shown
+        if (nav && (rb.top < 0 || rb.bottom > innerHeight) && w.node.parentElement) { quiet = Date.now() + 400; w.node.parentElement.scrollIntoView({ block: 'center', behavior: 'instant' }); rb = range.getBoundingClientRect(); }
+      }
+      clearTimeout(hideTimer);
+      mark(range);
+      var id = hit.key + '@' + at, same = cur && cur.src && (cur.src.node || cur.src.el) === (w.node || w.el) && lastKey === id && host.style.display === 'block';
+      cur = Object.assign({}, hit, { at: at, src: w });
+      loadLang().then(render); render();
+      if (!hit.e[7] && !hit.meta) { remember(hit.key); learnSoon(hit.key); }   // a name or a number is not a word looked up
+      if (!same) { if (rb) place(rb.left, rb.bottom); else if (anchor) place(anchor.x, anchor.y); }
+      lastKey = id;
+      return true;
+    }
+    // a number that says more in plain figures (令和7年, 1億2000万, 6畳)
+    var cv = window.jpnConvert(text, off);
+    if (cv) return Promise.resolve(up({ key: text.slice(cv.i, cv.i + cv.len), e: [cv.r, '', '', '', 0, 0], len: cv.len, meta: cv }, cv.i));
+    if (!JA.test(text[off] || '')) return Promise.resolve(false);
     // The word the pointer is in, not the word that starts under it: the run of Japanese
-    // around the pointer (back to its start in this text node, at most 24 characters) is
+    // around the pointer (back to its start in this text, at most 24 characters) is
     // cut into words together (lookup.js), and the one that holds the pointer is shown —
     // resting on the 通 of 交通 gives 交通. Where the cut leaves the pointer in no word,
     // the longest word from the pointer on.
     var a = off; while (a > 0 && off - a < 24 && JA.test(text[a - 1])) a--;
-    var from = textFrom(node, a, off - a + 16), token = ++lookN;
+    var from = w.node ? textFrom(w.node, a, off - a + 16) : text.slice(a, off + 16);
     if (!(PAGE && PAGE.busy)) shTrim(40000);
-    loadDict().then(function () { return withShards(from); }).then(function () {
-      if (token !== lookN) return;   // the pointer has moved on
+    return loadDict().then(function () { return withShards(from); }).then(function () {
+      if (token !== lookN) return null;   // the pointer has moved on
       var hit = null, at = off;
       window.jpnSegment(getter, from).forEach(function (t) { if (a + t.i <= off && off < a + t.i + t.len) { hit = t; at = a + t.i; } });
       if (!hit) {
@@ -378,17 +544,45 @@
         // never a piece of a katakana word (メロス is not メロ, nor ロス)
         if (hit && KATA.test(text[off]) && ((off > 0 && KATA.test(text[off - 1])) || KATA.test(from[off - a + hit.len] || ''))) hit = null;
       }
-      if (!hit || afterNumber(text, at, hit.len)) return hideSoon();
-      clearTimeout(hideTimer);
-      var range = document.createRange(); range.setStart(node, at); range.setEnd(node, Math.min(at + hit.len, text.length));
-      mark(range);
-      var same = cur && cur.key === hit.key && host.style.display === 'block';
-      cur = hit; loadLang().then(render); render();
-      if (!hit.e[7]) { remember(hit.key); learnSoon(hit.key); }   // a name is not a word looked up
-      if (!same || lastKey !== hit.key + at) { var rb = range.getBoundingClientRect(); place(rb.left, rb.bottom); }
-      lastKey = hit.key + at;
+      if (!hit || afterNumber(text, at, hit.len)) return false;
+      return up(hit, at);
     });
   }
+
+  // ─── Keys, while a card is up ───
+  // S save / unsave, P read aloud, C copy the word, E copy the entry, ← → the word before /
+  // after this one (on into the neighbouring text of the same paragraph). Not while the
+  // reader is typing in a field, not with Ctrl / Alt / ⌘ (the browser's own shortcuts), and
+  // not at all when switched off in the popup. A key the card takes does not reach the page.
+  function step(dir) {
+    if (!cur || !cur.src) return;
+    var w = cur.src, node = w.node, text = node ? node.data : w.text, i = dir > 0 ? cur.at + cur.len : cur.at - 1, n = 0;
+    (function go() {
+      for (;; i += dir) {
+        if (++n > 300) return;
+        if (i < 0 || i >= text.length) {
+          if (!node) return;
+          var block = node.parentElement && node.parentElement.closest(BLOCK), nb = block && nextText(node, block, dir);
+          if (!nb) return;
+          node = nb; text = nb.data; i = dir > 0 ? 0 : text.length - 1;
+          if (i < 0) continue;
+        }
+        if (JA.test(text[i]) || DIGIT.test(text[i])) break;
+      }
+      showAt(node ? { node: node, off: i } : { el: w.el, text: w.text, off: i, alt: w.alt }, null, dir).then(function (ok) { if (ok === false) { i += dir; go(); } });
+    })();
+  }
+  window.addEventListener('keydown', function (ev) {
+    if (!cur || host.style.display !== 'block' || CFG.keys === false || ev.ctrlKey || ev.metaKey || ev.altKey || ev.isComposing) return;
+    var t = ev.composedPath ? ev.composedPath()[0] : ev.target;
+    if (t && t.nodeType === 1 && editable(t)) return;
+    var act = { arrowright: 'next', arrowleft: 'prev', s: 'save', p: 'play', c: 'copy', e: 'entry' }[String(ev.key || '').toLowerCase()];
+    if (!act) return;
+    ev.preventDefault(); ev.stopImmediatePropagation();
+    if (act === 'next' || act === 'prev') return step(act === 'next' ? 1 : -1);
+    if (ev.repeat) return;
+    if (act === 'save') $('.sv').click(); else if (act === 'play') speak(); else copy(act === 'entry');
+  }, true);
 
   // ─── Page modes: 标出级别 (colour by level) and 注音 (furigana) ───
   // A page is read first (every word, counted), then the words to mark are chosen —
@@ -429,7 +623,11 @@
   function modes() { return (CFG.color || CFG.ruby) && !offHere(); }
   function annotateSoon() {
     clearTimeout(annT);
-    annT = setTimeout(function () { loadDict().then(function () { if (!modes()) return; if (!PAGE) PAGE = newPage(); pass(PAGE, [document.body]); watch(); }); }, 300);
+    annT = setTimeout(function () {
+      // a frame with no Japanese in it (an ad, a widget) loads nothing; it is looked at again when text arrives
+      if (!TOPF && !JA.test((document.body.textContent || '').slice(0, 200000))) return watch();
+      loadDict().then(function () { if (!modes()) return; if (!PAGE) PAGE = newPage(); pass(PAGE, [document.body]); watch(); });
+    }, 300);
   }
   function textNodes(rootEl, P, out) {
     var w = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, { acceptNode: function (t) {
@@ -545,8 +743,9 @@
     if (mo || !window.MutationObserver) return;
     mo = new MutationObserver(function (ms) {
       var P = PAGE, add = [];
-      if (!P || !modes()) return;
+      if (!modes()) return;
       ms.forEach(function (m) { m.addedNodes.forEach(function (n) { if (n.nodeType === 1 && n !== host && !n.closest('.jpn-w')) add.push(n); }); });
+      if (!P) { if (add.some(function (n) { return JA.test(n.textContent || ''); })) annotateSoon(); return; }
       if (add.length) pass(P, add);
     });
     mo.observe(document.body, { childList: true, subtree: true });
@@ -633,7 +832,7 @@
   });
 
   // ─── On jpnotes.dev: hand the saved words to the site's word list ───
-  function onSite() { return location.hostname === 'jpnotes.dev' || (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === '8765'); }
+  function onSite() { return TOPF && (location.hostname === 'jpnotes.dev' || (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === '8765')); }   // the page itself, not a frame of it elsewhere
   // The site's own pages can tell the extension is here (the /extension/ page shows "installed",
   // the welcome page its guide). Only on jpnotes.dev; no other site can see the extension.
   if (onSite()) try { document.documentElement.setAttribute('data-jpext', chrome.runtime.getManifest().version); } catch (e) {}
