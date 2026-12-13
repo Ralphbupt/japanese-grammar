@@ -1,6 +1,6 @@
 # Chrome Web Store listing
 
-Version 0.10.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
+Version 0.10.1. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
 
 Category: Education. Default language: English. The name and short description come from `src/_locales/` (en, zh_CN, zh_TW, vi, ko), so the store shows them in the reader's language by itself; the long description and screenshots are entered per language in the dashboard — English and Chinese (Simplified) below, the other three fall back to English.
 Privacy policy URL: https://jpnotes.dev/about/#extension-privacy
@@ -52,7 +52,7 @@ Numbers come in plain figures: 令和7年 → 2025, 1億2000万円 → ¥120,000
 
 Works where the text is: inside frames, inside text boxes, and — with Shift held — on a picture’s description.
 
-Keyboard: with a card up, S saves the word, P reads it aloud, C copies it, and ← → move to the word before and after.
+Keyboard: with a card up, S saves the word, P reads it aloud, C copies it, and Shift + ← → move to the word before and after.
 
 Dictionary: JMdict, JMnedict and KANJIDIC (EDRDG, CC BY-SA 4.0). Pitch accents: Kanjium (CC BY-SA 4.0). JLPT levels come from Jonathan Waller's JLPT lists (tanos.co.uk, CC BY); words not in those lists show a level estimated from jpnotes questions, marked “~”.
 
@@ -96,7 +96,7 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 
 哪里有日文都能查：页面内嵌的框架、输入框，以及图片的文字说明（按住 Shift 把鼠标停在图片上）。
 
-键盘操作：卡片出现时，S 存词，P 朗读，C 复制，← → 看前一个、后一个词。
+键盘操作：卡片出现时，S 存词，P 朗读，C 复制，Shift + ← → 看前一个、后一个词。
 
 词典：JMdict、JMnedict、KANJIDIC（EDRDG，CC BY-SA 4.0 授权）。声调：Kanjium（CC BY-SA 4.0 授权）。JLPT 级别来自 Jonathan Waller 整理的 JLPT 词表（tanos.co.uk，CC BY 授权）；不在这份词表里的词，级别按 jpnotes 题库估算，显示为「约 N2」。
 
@@ -129,4 +129,4 @@ What 10ten has and this does not: currency conversion (it fetches exchange rates
 5. Distribution: public, all regions. Review usually asks about the all-sites host permission — the justification above is the answer.
 6. After it is published: put the store link on `/about/` and in the site's word-list page, and tell readers who asked.
 
-Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 83 checks, against the dictionary built in `extension/out/dict/`), `node extension/test-convert.js`, rebuild the zip. When build-jmdict.js's output changed, upload the new shards and `index.json` to R2 before the upload to the store (README, “Full dictionary”) — a copy with the old dictionary works, but has no names, no kana spellings, no other readings, and pitch accent only for the JLPT core words.
+Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 89 checks, against the dictionary built in `extension/out/dict/`), `node extension/test-convert.js`, rebuild the zip. When build-jmdict.js's output changed, upload the new shards and `index.json` to R2 before the upload to the store (README, “Full dictionary”) — a copy with the old dictionary works, but has no names, no kana spellings, no other readings, and pitch accent only for the JLPT core words.

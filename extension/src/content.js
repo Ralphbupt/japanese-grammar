@@ -16,7 +16,7 @@
  * (not while it is being typed in), a picture's description (alt text — with Shift, or the
  * reader's lookup key, held). Numbers get a card of their own (convert.js): 令和7年 → 2025,
  * 1億2000万 → 120,000,000, 6畳 → 9.72 m². With a card up, keys work on it: S save, P read
- * aloud, C copy the word, E copy the entry, ← → the word before / after, Esc close.
+ * aloud, C copy the word, E copy the entry, Shift + ← → the word before / after, Esc close.
  * Nothing leaves the browser: no analytics, no page text or address is sent. */
 (function () {
   if (window.__jpnExt || !document.body) return;
@@ -26,6 +26,23 @@
   // In a frame the settings are the page's: "off on this site" goes by the top page's host.
   var TOPF = window === window.top, HOSTN = location.hostname;
   try { if (!TOPF && location.ancestorOrigins && location.ancestorOrigins.length) HOSTN = new URL(location.ancestorOrigins[location.ancestorOrigins.length - 1]).hostname; } catch (e) {}
+  // jpnotes.dev and its podcast mark some words themselves — a tap or a hover there opens
+  // the site's own card (reading, meaning, ＋ word list). On those sites such a word is the
+  // site's: no card of ours over it, and the page modes leave it as it is.
+  var SITE = /(^|\.)jpnotes\.dev$/.test(location.hostname) || (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === '8765');
+  var OWN = SITE ? '.q-w,.q-wchip,.vw,.spw' : '';
+  // The site's questions and flashcards, until they are answered: a reading or a meaning
+  // on hover would be the answer. A practice question, a mock test under way, the sprint
+  // (a stem on screen and no explanation yet), a flashcard not turned over (its "show
+  // answer" button is there), the quick sort's card before it is flipped. Once answered
+  // — the explanation is on screen, the card is turned — everything can be looked up.
+  function sealed(el) {
+    if (!SITE || !el || !el.closest) return false;
+    var a = el.closest('#quiz-app,#wb-app,#mg-app');
+    if (a) return !!(a.querySelector('[data-act="c-show"],[data-act="flip"]') || (a.id === 'quiz-app' && a.querySelector('.q-stem,.q-sub,.q-mockbar') && !a.querySelector('.q-explain')));
+    a = el.closest('#vl-qcard');
+    return !!(a && !a.closest('.vl-flip'));
+  }
   // a frame too small for a card (an ad slot, a button): no lookups in it
   function tiny() { return !TOPF && (innerWidth < 230 || innerHeight < 110); }
   var DICT = null, QIDX = {}, EX = {}, LVX = { w: {}, k: {} }, PT = {}, dictP = null;   // PT: pitch accent of the core words (pitch.json)
@@ -125,7 +142,7 @@
   host.style.cssText = 'all:initial;position:fixed;z-index:2147483647;left:0;top:0;display:none';
   var root = host.attachShadow({ mode: 'closed' });
   root.innerHTML = '<style>' +
-    ':host{all:initial}.c{font:14px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;max-width:min(340px,calc(100vw - 16px));min-width:200px;max-height:calc(100vh - 16px);overflow:auto;box-sizing:border-box;background:#1d1f24;color:#e8e8ea;border:1px solid #33363d;border-radius:10px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.3)}' +
+    ':host{all:initial}.c{font:14px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Hiragino Sans","PingFang SC","Microsoft YaHei",sans-serif;max-width:min(340px,calc(100vw - 16px));min-width:200px;max-height:var(--jpn-mh,calc(100vh - 16px));overflow:auto;box-sizing:border-box;background:#1d1f24;color:#e8e8ea;border:1px solid #33363d;border-radius:10px;padding:10px 12px;box-shadow:0 8px 24px rgba(0,0,0,.3)}' +
     '.h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.w{font-size:20px;font-weight:600}.r{color:#a9acb3}.lv{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px;color:#16203a;background:#dfe3ea}.lv.N5{background:#b9ecd0}.lv.N4{background:#b8dcff}.lv.N3{background:#ffe072}.lv.N2{background:#ffbe94}.lv.N1{background:#dcc2ff}.lv.est{background:transparent;color:#a9acb3;border:1px solid #4a4e57}' +
     '.sp,.cp{border:0;padding:0 2px;cursor:pointer;background:none;color:inherit;opacity:.7;display:inline-flex;align-self:center}.sp:hover,.cp:hover{opacity:1}.sp svg,.cp svg{display:block}.cp{margin-left:-4px}' +
     // pitch accent: a line over the high morae, a hook where the voice drops
@@ -234,7 +251,9 @@
     }).join('') + '</span>';
   }
   function show(sel, on) { var x = $(sel); x.style.display = on ? '' : 'none'; if (!on) x.innerHTML = ''; return x; }
-  function render() {
+  // draw the card, then put it where it fits now (its height changes with what has loaded)
+  function render() { draw(); if (cur && placed && host.style.display === 'block') place(placed[0], placed[1], placed[2]); }
+  function draw() {
     if (!cur) return;
     var e = cur.e, k = cur.key, saved = SAVED[k] && SAVED[k].t > 0, name = e[7] || '', meta = cur.meta || null, keys = CFG.keys !== false;
     var tipK = function (t, key) { return keys ? t + ' (' + key + ')' : t; };
@@ -365,15 +384,30 @@
     HIST = H; chrome.storage.local.set({ hist: H });
   }
 
-  function place(x, y) {
+  // The card goes above the word when there is room: reading runs on to the right and
+  // down, and a card under the word lies over the next line — the pointer moving on to
+  // that line lands on the card instead of the text (measured on a Wikipedia page: 5 of
+  // 12 lookups one line down got no card). Above, it covers what has been read, and going
+  // up to it is going to the card. Held by its bottom edge there (translateY), so a card
+  // that grows when the rest of its data arrives grows away from the word.
+  var placed = null;
+  function place(x, yTop, yBottom) {
+    placed = [x, yTop, yBottom];
     if (!host.isConnected) (document.body || document.documentElement).appendChild(host);
-    host.style.display = 'block';
+    var was = host.style.display === 'block';
+    host.style.display = 'block'; host.style.transform = 'none'; host.style.removeProperty('--jpn-mh');
     var r = host.getBoundingClientRect(), w = r.width, h = r.height;
-    var left = Math.min(x, innerWidth - w - 8), top = y + 6;
-    if (top + h > innerHeight - 8) top = Math.max(8, y - h - 30);
-    host.style.left = Math.max(8, left) + 'px'; host.style.top = top + 'px';
+    // h is the card's own height here (no cap): when the rest of its data arrives and it has
+    // grown, render() places it again — above only while the whole card fits there
+    var above = yTop - 14, below = innerHeight - yBottom - 14, up = above >= h || above > below;
+    host.style.setProperty('--jpn-mh', Math.max(90, up ? above : below) + 'px');
+    host.style.left = Math.max(8, Math.min(x, innerWidth - w - 8)) + 'px';
+    host.style.top = (up ? yTop - 6 : yBottom + 6) + 'px';
+    host.style.transform = up ? 'translateY(-100%)' : 'none';
+    // a card that was not there comes in with a short fade; one that moves to the next word does not blink
+    if (!was && host.animate && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) host.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 90, easing: 'ease-out' });
   }
-  function hide() { host.style.display = 'none'; cur = null; mark(null); }
+  function hide() { host.style.display = 'none'; cur = null; placed = null; mark(null); }
   function hideSoon() { clearTimeout(hideTimer); hideTimer = setTimeout(function () { if (!overCard) hide(); }, 300); }
 
   // ─── Hover ───
@@ -438,7 +472,7 @@
     var node = pos && pos.startContainer, off = pos ? pos.startOffset : 0;
     if (!node || node.nodeType !== 3) return hideSoon();
     var el = node.parentElement;
-    if (!el || el.closest('rt,rp') || host.contains(el)) return hideSoon();
+    if (!el || el.closest('rt,rp') || host.contains(el) || (OWN && el.closest(OWN)) || sealed(el)) return hideSoon();
     if (editable(el) && Date.now() - typedAt < 1500) return hideSoon();   // being written right now
     var text = node.data;
     // caretRangeFromPoint gives the gap nearest the pointer: step back if the pointer is on the char before it.
@@ -490,7 +524,7 @@
     showAt({ el: el, text: v, off: at.off }, { x: at.x, y: at.y }).then(function (ok) { if (ok === false) hideSoon(); });
   }
   // A picture's description (alt, else title) is text the reader cannot point at: it is
-  // looked up from its first word, the keys ← → step through the rest. Only when asked
+  // looked up from its first word, Shift + ← → step through the rest. Only when asked
   // for — Shift (or the reader's lookup key) held — since the pointer rests on pictures all the time.
   function lookAlt(el, x, y) {
     if (!mods[CFG.key || 'shift']) return hideSoon();
@@ -501,7 +535,7 @@
   }
   // The card for the word at a place. w: { node, off } — page text — or { el, text, off } — a
   // text box's value, a picture's description. anchor: where the card goes when the text
-  // has no place of its own; nav: reached with ← → (the page may be scrolled to it).
+  // has no place of its own; nav: reached with Shift + ← → (the page may be scrolled to it).
   // → a promise: true shown, false nothing there, null overtaken by a newer lookup.
   function showAt(w, anchor, nav) {
     var text = w.node ? w.node.data : w.text, off = w.off, token = ++lookN;
@@ -519,7 +553,13 @@
       cur = Object.assign({}, hit, { at: at, src: w });
       loadLang().then(render); render();
       if (!hit.e[7] && !hit.meta) { remember(hit.key); learnSoon(hit.key); }   // a name or a number is not a word looked up
-      if (!same) { if (rb) place(rb.left, rb.bottom); else if (anchor) place(anchor.x, anchor.y); }
+      if (!same) {
+        if (rb) {
+          // furigana over the word is part of it: the card stays clear of that too
+          var rub = w.node.parentElement && w.node.parentElement.closest('ruby'), rr = rub && rub.getBoundingClientRect();
+          place(rb.left, rr ? Math.min(rr.top, rb.top) : rb.top, rr ? Math.max(rr.bottom, rb.bottom) : rb.bottom);
+        } else if (anchor) place(anchor.x, anchor.y - 10, anchor.y + 10);
+      }
       lastKey = id;
       return true;
     }
@@ -550,8 +590,9 @@
   }
 
   // ─── Keys, while a card is up ───
-  // S save / unsave, P read aloud, C copy the word, E copy the entry, ← → the word before /
-  // after this one (on into the neighbouring text of the same paragraph). Not while the
+  // S save / unsave, P read aloud, C copy the word, E copy the entry, Shift + ← → the word
+  // before / after this one (on into the neighbouring text of the same paragraph; the bare
+  // arrows stay the page's — players seek with them, quizzes go back). Not while the
   // reader is typing in a field, not with Ctrl / Alt / ⌘ (the browser's own shortcuts), and
   // not at all when switched off in the popup. A key the card takes does not reach the page.
   function step(dir) {
@@ -577,7 +618,7 @@
     var t = ev.composedPath ? ev.composedPath()[0] : ev.target;
     if (t && t.nodeType === 1 && editable(t)) return;
     var act = { arrowright: 'next', arrowleft: 'prev', s: 'save', p: 'play', c: 'copy', e: 'entry' }[String(ev.key || '').toLowerCase()];
-    if (!act) return;
+    if (!act || ((act === 'next' || act === 'prev') && !ev.shiftKey)) return;
     ev.preventDefault(); ev.stopImmediatePropagation();
     if (act === 'next' || act === 'prev') return step(act === 'next' ? 1 : -1);
     if (ev.repeat) return;
@@ -633,7 +674,7 @@
     var w = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, { acceptNode: function (t) {
       if (!JA.test(t.data) || P.done.has(t)) return NodeFilter.FILTER_REJECT;
       var p = t.parentElement;
-      if (!p || p.closest(SKIP) || p.closest('.jpn-w') || host.contains(p)) return NodeFilter.FILTER_REJECT;
+      if (!p || p.closest(SKIP) || p.closest('.jpn-w') || host.contains(p) || (OWN && p.closest(OWN)) || sealed(p)) return NodeFilter.FILTER_REJECT;
       return NodeFilter.FILTER_ACCEPT;
     } });
     for (var t = w.nextNode(); t; t = w.nextNode()) { P.done.add(t); out.push(t); }

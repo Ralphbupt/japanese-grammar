@@ -77,7 +77,7 @@
     copied: { zh: '✓ 已复制', 'zh-TW': '✓ 已複製', en: '✓ Copied', vi: '✓ Đã sao chép', ko: '✓ 복사했어요' },
     // popup: the card's keys
     keysOn: { zh: '卡片快捷键', 'zh-TW': '卡片快速鍵', en: 'Keys on the card', vi: 'Phím tắt trên thẻ', ko: '카드 단축키' },
-    keysHelp: { zh: '卡片出现时：S 存词 · P 朗读 · C 复制 · E 复制整条 · ← → 前后的词 · Esc 关闭', 'zh-TW': '卡片出現時：S 存詞 · P 朗讀 · C 複製 · E 複製整條 · ← → 前後的詞 · Esc 關閉', en: 'While a card is up: S save · P read aloud · C copy · E copy the entry · ← → previous / next word · Esc close', vi: 'Khi thẻ đang hiện: S lưu · P đọc to · C sao chép · E sao chép cả mục · ← → từ trước / sau · Esc đóng', ko: '카드가 떠 있을 때: S 저장 · P 읽기 · C 복사 · E 전체 복사 · ← → 앞뒤 단어 · Esc 닫기' },
+    keysHelp: { zh: '卡片出现时：S 存词 · P 朗读 · C 复制 · E 复制整条 · Shift+← → 前后的词 · Esc 关闭', 'zh-TW': '卡片出現時：S 存詞 · P 朗讀 · C 複製 · E 複製整條 · Shift+← → 前後的詞 · Esc 關閉', en: 'While a card is up: S save · P read aloud · C copy · E copy the entry · Shift+← → previous / next word · Esc close', vi: 'Khi thẻ đang hiện: S lưu · P đọc to · C sao chép · E sao chép cả mục · Shift+← → từ trước / sau · Esc đóng', ko: '카드가 떠 있을 때: S 저장 · P 읽기 · C 복사 · E 전체 복사 · Shift+← → 앞뒤 단어 · Esc 닫기' },
     altHelp: { zh: '图片里的文字说明：按住 {k} 把鼠标停在图片上。输入框里的日文也能查。', 'zh-TW': '圖片裡的文字說明：按住 {k} 把滑鼠停在圖片上。輸入框裡的日文也能查。', en: 'A picture’s description: hold {k} with the pointer on the picture. Japanese inside text boxes is looked up too.', vi: 'Mô tả của ảnh: giữ {k} khi rê chuột lên ảnh. Tiếng Nhật trong ô nhập cũng tra được.', ko: '이미지 설명: {k}를 누른 채 이미지에 마우스를 올리세요. 입력란의 일본어도 찾아볼 수 있어요.' },
     // popup
     trig: { zh: '查词方式：', 'zh-TW': '查詞方式：', en: 'Look up:', vi: 'Tra từ:', ko: '뜻 보기:' },
