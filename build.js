@@ -1125,6 +1125,27 @@ function navEn(h1) {
   if (t.length > 46) { const m = t.match(/^[^?]{6,}\?(?=\s)/); if (m) t = m[0]; }
   return t;
 }
+// The sidebar's column is narrow (about 18 letters a line): there the English name loses
+// its list of patterns after the dash and a long bracket, so most fit on one or two lines.
+// The fuller name stays in previous / next, the breadcrumb and the overviews.
+const SIDE_EN_FIX = {
+  lesson06: "The ない-form & “Must”",
+  lesson08: "Adjectives & Comparison",
+  lesson13: "Conjecture: でしょう・そうだ",
+  lesson31: "〜すぎる / 〜やすい・にくい",
+  "ai-japanese-speaking-prompts": "AI Speaking Prompts",
+  "japanese-conjunctions": "Japanese Conjunctions",
+  "jlpt-past-papers": "JLPT Past Papers",
+  "i-love-you-in-japanese": "“I Love You” in Japanese",
+};
+function sideEn(id, t) {
+  if (SIDE_EN_FIX[id]) return SIDE_EN_FIX[id];
+  const dash = t.split(/\s+[—–]\s+/)[0]; if (dash.length >= 6) t = dash;
+  const m = t.match(/^(.{6,}?)\s*\(([^)]*)\)\s*$/);
+  if (m && (t.length > 24 || /^(N\d|\d{4})/.test(m[2]))) t = m[1];
+  return t.replace(/\bGrammar Comprehensive Review\b/, "Grammar Review").replace(/\bComprehensive Review\b/, "Review").replace(/^JLPT (N\d) Grammar from Past Tests$/, "$1 Past-Test Grammar");
+}
+const SIDE_EN = {};
 const escT = (t) => String(t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 // A page's name for both readers: Japanese for the Chinese page, English for the English one.
 function biTitle(id, ja) {
@@ -2869,12 +2890,13 @@ async function main() {
       const lessonNum = lessonMatch ? lessonMatch[1] : "";
       const jaTitle = JA_TITLES[file.id];
       const enNav = navEn(title);
-      if (jaTitle && enNav) EN_TITLES[file.id] = enNav;
+      if (jaTitle && enNav) { EN_TITLES[file.id] = enNav; SIDE_EN[file.id] = sideEn(file.id, enNav); }
       const navTitle = jaTitle ? biTitle(file.id, jaTitle) : shortTitle;
+      const sideTitle = jaTitle && enNav ? `<span class="lang-zh">${jaTitle}</span><span class="lang-en">${escT(SIDE_EN[file.id])}</span>` : navTitle;
       // Lessons: the number in its own column, so titles align and wrap
       // under themselves instead of under "Lesson".
       const sidebarTitle = jaTitle
-        ? (lessonNum ? `<span class="nav-num">${lessonNum}</span><span class="nav-title">${navTitle}</span>` : navTitle)
+        ? (lessonNum ? `<span class="nav-num">${lessonNum}</span><span class="nav-title">${sideTitle}</span>` : sideTitle)
         : shortTitle;
       groupItems.push(
         `<a class="nav-item" href="${SITE_PATH}${file.id}/" data-target="${file.id}">${sidebarTitle}</a>`
@@ -7666,6 +7688,8 @@ body:not(.has-ai) .nav-tool-ai {
 }
 .nav-item:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
 .nav-item:has(.nav-num) { display: flex; gap: .55rem; }
+/* an English name with kana in it: break at the spaces, inside the kana only when a word alone is too long */
+.nav-title .lang-en { word-break: keep-all; overflow-wrap: anywhere; }
 .nav-num { flex: none; width: 1.3rem; text-align: right; font-variant-numeric: tabular-nums; }
 .nav-item.active {
   color: var(--sidebar-hover-text); background: var(--ui-soft);
