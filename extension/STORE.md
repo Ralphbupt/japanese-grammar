@@ -1,6 +1,6 @@
 # Chrome Web Store listing
 
-Version 0.7.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
+Version 0.8.0. Package: `extension/jpnotes-extension.zip` (not in git — `cd extension/src && zip -r -q -X ../jpnotes-extension.zip . -x '.DS_Store'`).
 
 Category: Education. Default language: English. The name and short description come from `src/_locales/` (en, zh_CN, zh_TW, vi, ko), so the store shows them in the reader's language by itself; the long description and screenshots are entered per language in the dashboard — English and Chinese (Simplified) below, the other three fall back to English.
 Privacy policy URL: https://jpnotes.dev/about/#extension-privacy
@@ -41,11 +41,11 @@ The toolbar also tells you how hard a page is before you read it: its words by J
 
 Press “＋ Word list” to keep a word. Your words go into your free jpnotes.dev word list the next time you open the site, where you can review them with spaced repetition — and if you are signed in, on every device. The toolbar also gives you a 5-question quiz on the words you looked up today.
 
-Covers everyday Japanese too: after install it downloads a full offline dictionary of about 290,000 words (JMdict), so names, places and news vocabulary are there as well; JLPT words come with Chinese meanings.
+Covers everyday Japanese too: after install it downloads a full offline dictionary of about 300,000 words and 150,000 names of people and places (JMdict, JMnedict), so news vocabulary and names are there as well — a name gets its reading and a “place” / “surname” label and is never marked as a word to learn; JLPT words come with Chinese meanings.
 
 Private by design: everything runs in your browser. No page text, addresses or lookups are sent anywhere, and there are no analytics.
 
-Dictionary: JMdict (EDRDG, CC BY-SA 4.0). JLPT levels come from Jonathan Waller's JLPT lists (tanos.co.uk, CC BY); words not in those lists show a level estimated from jpnotes questions, marked “~”.
+Dictionary: JMdict and JMnedict (EDRDG, CC BY-SA 4.0). JLPT levels come from Jonathan Waller's JLPT lists (tanos.co.uk, CC BY); words not in those lists show a level estimated from jpnotes questions, marked “~”.
 
 Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, listening and mock tests.
 
@@ -77,11 +77,11 @@ Made by jpnotes.dev — free JLPT N5–N1 grammar notes, practice questions, lis
 
 点「＋ 生词本」存下这个词。下次打开 jpnotes.dev，词会进到你的免费生词本，用间隔重复来背；登录的话，所有设备都同步。工具栏里还有一个 5 题小测验，考你今天查过的词。
 
-不只是 JLPT 词：装好后会下载一本约 29 万词的完整离线词典（JMdict），人名、地名、新闻用词都能查；JLPT 词带中文释义，其他词目前是英文释义。
+不只是 JLPT 词：装好后会下载一本完整的离线词典（约 30 万词，外加 15 万个人名、地名，来自 JMdict 和 JMnedict），新闻用词、人名地名都能查——人名地名只给读音和「地名」「姓」这样的标注，不会当成生词标出来；JLPT 词带中文释义，其他词目前是英文释义。
 
 保护隐私：所有功能都在你的浏览器里运行。不会上传任何网页内容、网址或查词记录，也没有任何统计代码。
 
-词典：JMdict（EDRDG，CC BY-SA 4.0 授权）。JLPT 级别来自 Jonathan Waller 整理的 JLPT 词表（tanos.co.uk，CC BY 授权）；不在这份词表里的词，级别按 jpnotes 题库估算，显示为「约 N2」。
+词典：JMdict、JMnedict（EDRDG，CC BY-SA 4.0 授权）。JLPT 级别来自 Jonathan Waller 整理的 JLPT 词表（tanos.co.uk，CC BY 授权）；不在这份词表里的词，级别按 jpnotes 题库估算，显示为「约 N2」。
 
 由 jpnotes.dev 制作：免费的 JLPT N5–N1 语法笔记、练习题、听力和模拟考试。
 
@@ -111,4 +111,4 @@ What 10ten has and this does not: pitch accent, era / unit conversion, WaniKani 
 5. Distribution: public, all regions. Review usually asks about the all-sites host permission — the justification above is the answer.
 6. After it is published: put the store link on `/about/` and in the site's word-list page, and tell readers who asked.
 
-Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 48 checks), rebuild the zip.
+Before each new upload: bump `version` in `src/manifest.json`, `node extension/test-lookup.js`, `node extension/test-hint.js`, `node ~/jpnotes-ops/tools/ext-test.js` (loads the unpacked extension in a headless Chromium; 56 checks, against the dictionary built in `extension/out/dict/`), rebuild the zip. When build-jmdict.js's output changed, upload the new shards and `index.json` to R2 before the upload to the store (README, “Full dictionary”) — a copy with the old dictionary works, but has no names and no kana spellings.

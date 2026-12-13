@@ -17,6 +17,7 @@
   if (window.__jpnExt) return;
   window.__jpnExt = 1;
   var JA = /[぀-ヿ㐀-鿿豈-﫿々〆ヶ]/, KANJI = /[㐀-鿿豈-﫿々]/;
+  var KATA = /[ァ-ヺー]/;
   var DICT = null, QIDX = {}, EX = {}, LVX = { w: {}, k: {} }, dictP = null;
   // auto / pct: how much of a page is marked; me: the level the reader is studying for
   // ('' = the old "from" setting, N3 for a new install).
@@ -28,29 +29,49 @@
   // For hint.js: words marked "I know it", the site's word list (1 learning, 2 mastered),
   // and per word [lookups, day of the last one, days seen marked since, last day seen].
   var KNOWN = {}, SITE = {}, MEM = {};
-  // The full dictionary (JMdict + core) lives in the service worker's IndexedDB, in 256
-  // shards by first character (background.js); a page asks for the shards it needs.
-  // Until they are downloaded, lookups use the bundled core (JLPT words only).
-  var SH = {}, shP = {};
-  function bucket(ch) { return (ch.codePointAt(0) % 256).toString(16).padStart(2, '0'); }
-  function shard(b) {
-    if (b in SH) return Promise.resolve(SH[b]);
-    return shP[b] || (shP[b] = new Promise(function (res) {
-      try { chrome.runtime.sendMessage({ op: 'shard', b: b }, function (v) { void chrome.runtime.lastError; if (v) SH[b] = v; delete shP[b]; res(v || null); }); }
-      catch (e) { res(null); }
-    }));
-  }
+  // The full dictionary (JMdict + names + core) lives in the service worker's IndexedDB,
+  // kept by first character (background.js); a page asks for the characters of the text
+  // in front of it and keeps what it was given. Until the dictionary is downloaded,
+  // lookups use the bundled core (JLPT words only).
+  // A page keeps only so much of it: reading a whole page for the page modes would
+  // otherwise leave most of the dictionary (100 MB) in every tab.
+  var SH = {}, shP = {}, shN = 0;   // character → its words ({} = none); shP: asked for, not here yet; shN: words held
+  function shTrim(limit) { if (shN > limit) { SH = {}; shN = 0; window.jpnLookupReset(); } }
+  function first(k) { return String.fromCodePoint(k.codePointAt(0)); }
   // A full-dictionary word that is in the community JLPT list gets its level here (lv.json:
   // the downloaded dictionary carries levels only for the core words).
   function getter(k) {
-    var sh = SH[bucket(k)], v = sh ? sh[k] : undefined;
+    var sh = SH[first(k)], v = sh ? sh[k] : undefined;
     if (v === undefined) v = DICT[k];
-    if (Array.isArray(v) && !v[3] && LVX.w[k]) v[3] = 'N' + LVX.w[k];
+    if (Array.isArray(v) && !v[3] && !v[7] && LVX.w[k]) v[3] = 'N' + LVX.w[k];
     return v;
   }
   function withShards(text) {
-    var bs = {}; for (var i = 0; i < text.length; i++) if (JA.test(text[i])) bs[bucket(text[i])] = 1;
-    return Promise.all(Object.keys(bs).map(shard));
+    var need = [], wait = [], seen = {};
+    Array.from(text).forEach(function (c) {
+      if (seen[c] || !JA.test(c) || c in SH) return;
+      seen[c] = 1;
+      if (shP[c]) wait.push(shP[c]); else need.push(c);
+    });
+    if (need.length) {
+      var p = new Promise(function (res) {
+        var done = function (v) {
+          var got = false;
+          need.forEach(function (c) {
+            delete shP[c];
+            // a character with no words is remembered only once the whole dictionary is here
+            if (v && v.d && (v.d[c] || v.ready) && !(c in SH)) { SH[c] = v.d[c] || {}; shN += (v.n && v.n[c]) || 0; got = true; }
+          });
+          if (got) window.jpnLookupReset();   // what was looked up without these words may now come out differently
+          res();
+        };
+        try { chrome.runtime.sendMessage({ op: 'chars', cs: need.join('') }, function (v) { void chrome.runtime.lastError; done(v); }); }
+        catch (e) { done(null); }
+      });
+      need.forEach(function (c) { shP[c] = p; });
+      wait.push(p);
+    }
+    return Promise.all(wait);
   }
   // The extension's own data files come through the service worker (background.js, op 'file'):
   // a page script cannot fetch them, and making them web-accessible would let sites detect us.
@@ -146,18 +167,20 @@
     if (own) return own;
     return e[2] ? e[2] + L('enOnly') : e[1] || '';
   }
+  function nameKind(c) { return Array.from(c).map(function (x) { return L('nm_' + x); }).join(L('nmSep')); }
   function render() {
     if (!cur) return;
-    var e = cur.e, k = cur.key, saved = SAVED[k] && SAVED[k].t > 0;
+    var e = cur.e, k = cur.key, saved = SAVED[k] && SAVED[k].t > 0, name = e[7] || '';
     $('.w').textContent = k;
     $('.r').textContent = e[0] && e[0] !== k ? e[0] : '';
     // e[4]: level estimated from our question banks (word not in the community JLPT list)
-    $('.lv').textContent = e[3] ? (e[4] ? L('est') + e[3] : e[3]) : '';
-    $('.lv').className = 'lv' + (e[4] ? ' est' : e[3] ? ' ' + e[3] : '');
+    // a name (place, person …) says what it names where a word has its level
+    $('.lv').textContent = name ? nameKind(name) : e[3] ? (e[4] ? L('est') + e[3] : e[3]) : '';
+    $('.lv').className = 'lv' + (name || e[4] ? ' est' : e[3] ? ' ' + e[3] : '');
     $('.sp').title = L('play'); $('.sp').setAttribute('aria-label', L('play'));
-    $('.lv').title = e[4] ? L('estTip') : L('lvTip');
-    $('.lv').style.display = e[3] ? '' : 'none';
-    $('.m').textContent = meaning(k, e);
+    $('.lv').title = name ? L('nmTip') : e[4] ? L('estTip') : L('lvTip');
+    $('.lv').style.display = e[3] || name ? '' : 'none';
+    $('.m').textContent = name ? e[2] : meaning(k, e);
     var x = EX[k];
     $('.ex').style.display = x ? '' : 'none';
     if (x) {
@@ -173,7 +196,8 @@
     $('.s').innerHTML = saved ? L('savedNote', { a: '<a href="' + site() + 'words/?utm_source=ext&utm_medium=card" target="_blank">', '/a': '</a>' }) : 'jpnotes.dev';
     // "I know it": the word is never marked again (a saved word is one being learned: no button).
     var kn = $('.kn'), known = !!KNOWN[k];
-    kn.style.display = saved ? 'none' : '';
+    kn.style.display = saved || name ? 'none' : '';
+    b.style.display = name ? 'none' : '';   // names are read, not learned as vocabulary
     kn.textContent = known ? L('knowOn') : L('know'); kn.title = L('knowTip');
     kn.classList.toggle('on', known);
   }
@@ -245,7 +269,7 @@
   function hideSoon() { clearTimeout(hideTimer); hideTimer = setTimeout(function () { if (!overCard) hide(); }, 300); }
 
   // ─── Hover ───
-  var timer = null, lastKey = '', px = -1, py = -1;
+  var timer = null, lastKey = '', px = -1, py = -1, lookN = 0;
   var KEYS = { shift: 'Shift', alt: 'Alt', ctrl: 'Control' };
   document.addEventListener('mousemove', function (ev) {
     px = ev.clientX; py = ev.clientY;
@@ -263,17 +287,17 @@
   });
   document.addEventListener('scroll', function () { if (cur && !overCard) hide(); }, { passive: true, capture: true });
 
-  // The text from the pointer on: the rest of this text node, then following text
-  // in the same block (an annotation splits a word over nodes), up to 16 chars.
-  function textFrom(node, off) {
+  // The text from a place on: the rest of this text node, then following text
+  // in the same block (an annotation splits a word over nodes), up to max chars.
+  function textFrom(node, off, max) {
     var s = node.data.slice(off), n = node;
     var block = node.parentElement && node.parentElement.closest('p,div,li,td,th,h1,h2,h3,h4,h5,h6,dd,dt,blockquote,section,article,body');
-    while (s.length < 16 && block) {
+    while (s.length < max && block) {
       n = nextText(n, block);
       if (!n) break;
       s += n.data;
     }
-    return s.slice(0, 16);
+    return s.slice(0, max);
   }
   function nextText(n, block) {
     var w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, { acceptNode: function (t) { return t.parentElement && t.parentElement.closest('rt,rp') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; } });
@@ -298,17 +322,32 @@
     var one = document.createRange(); one.setStart(node, off); one.setEnd(node, Math.min(off + 1, text.length));
     var b1 = one.getBoundingClientRect();
     if (x < b1.left - 2 || x > b1.right + 2 || y < b1.top - 2 || y > b1.bottom + 2) return hideSoon();
-    var from = textFrom(node, off);
-    loadDict().then(function () { return withShards(from[0]); }).then(function () {
-      var hit = window.jpnLookup(getter, from);
-      if (!hit || afterNumber(text, off, hit.len)) return hideSoon();
+    // The word the pointer is in, not the word that starts under it: the run of Japanese
+    // around the pointer (back to its start in this text node, at most 24 characters) is
+    // cut into words together (lookup.js), and the one that holds the pointer is shown —
+    // resting on the 通 of 交通 gives 交通. Where the cut leaves the pointer in no word,
+    // the longest word from the pointer on.
+    var a = off; while (a > 0 && off - a < 24 && JA.test(text[a - 1])) a--;
+    var from = textFrom(node, a, off - a + 16), token = ++lookN;
+    if (!(PAGE && PAGE.busy)) shTrim(40000);
+    loadDict().then(function () { return withShards(from); }).then(function () {
+      if (token !== lookN) return;   // the pointer has moved on
+      var hit = null, at = off;
+      window.jpnSegment(getter, from).forEach(function (t) { if (a + t.i <= off && off < a + t.i + t.len) { hit = t; at = a + t.i; } });
+      if (!hit) {
+        hit = window.jpnLookup(getter, from.slice(off - a)); at = off;
+        // never a piece of a katakana word (メロス is not メロ, nor ロス)
+        if (hit && KATA.test(text[off]) && ((off > 0 && KATA.test(text[off - 1])) || KATA.test(from[off - a + hit.len] || ''))) hit = null;
+      }
+      if (!hit || afterNumber(text, at, hit.len)) return hideSoon();
       clearTimeout(hideTimer);
-      var range = document.createRange(); range.setStart(node, off); range.setEnd(node, Math.min(off + hit.len, text.length));
+      var range = document.createRange(); range.setStart(node, at); range.setEnd(node, Math.min(at + hit.len, text.length));
       mark(range);
       var same = cur && cur.key === hit.key && host.style.display === 'block';
-      cur = hit; loadLang().then(render); render(); remember(hit.key); learnSoon(hit.key);
-      if (!same || lastKey !== hit.key + off) { var rb = range.getBoundingClientRect(); place(rb.left, rb.bottom); }
-      lastKey = hit.key + off;
+      cur = hit; loadLang().then(render); render();
+      if (!hit.e[7]) { remember(hit.key); learnSoon(hit.key); }   // a name is not a word looked up
+      if (!same || lastKey !== hit.key + at) { var rb = range.getBoundingClientRect(); place(rb.left, rb.bottom); }
+      lastKey = hit.key + at;
     });
   }
 
@@ -317,10 +356,14 @@
   // the hardest for this reader until the share asked for is reached (hint.js) — and
   // only then is the page changed. Content added later is judged by the same line, and
   // a word keeps its answer for as long as the page lives.
-  // Furigana goes over the kanji part only: the dictionary form's kana tail (送り仮名)
-  // is stripped from its reading (食べる / たべる → 食 / た), and the surface form's
-  // leading kanji run gets that reading. A word gets furigana the first two times it
+  // Furigana goes over the kanji only: the dictionary form's kana tail (送り仮名) is
+  // stripped from its reading (食べる / たべる → 食 / た), and each run of kanji in what
+  // is left gets its part of it (rubyParts). A word gets furigana the first two times it
   // appears on a page; the underline every time.
+  // → [[text, reading or null], …] covering the form: each run of kanji with its part of
+  // the reading, kana in between as it is (やって来た → やって, 来 / く, た; 刻み込む → 刻 /
+  // きざ, み, 込 / こ, む). null when the reading cannot be laid over the form.
+  function hira(x) { return x.replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }); }
   function rubyParts(form, key, reading) {
     if (!reading || !KANJI.test(form)) return null;
     var k = key, r = reading;
@@ -329,7 +372,14 @@
       var m = form.match(/^[㐀-鿿豈-﫿々]+/);
       if (!m || m[0] !== k) return null;
     }
-    return [k, r, form.slice(k.length)];
+    var runs = k.match(/[㐀-鿿豈-﫿々]+|[^㐀-鿿豈-﫿々]+/g), segs = null;
+    if (runs.length > 1) {
+      var re = new RegExp('^' + runs.map(function (x) { return KANJI.test(x) ? '(.+?)' : hira(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('') + '$'), g = hira(r).match(re), n = 1;
+      if (g) segs = runs.map(function (x) { return KANJI.test(x) ? [x, g[n++]] : [x, null]; });
+    }
+    if (!segs) segs = [[k, r]];
+    if (form.length > k.length) segs.push([form.slice(k.length), null]);
+    return segs;
   }
   var SKIP = 'script,style,noscript,textarea,input,select,code,pre,rt,rp,ruby,svg,math,[contenteditable=""],[contenteditable="true"]';
   // n / cnt / ent: every word found (what the popup's page line counts); ecnt: the
@@ -398,21 +448,20 @@
   // its reading differs from the word alone, so it is neither marked nor looked up.
   var NUM = /[0-9０-９一二三四五六七八九十百千万何数]/;
   function afterNumber(s, i, len) { return len === 1 && i > 0 && NUM.test(s[i - 1]); }
-  // The words of one piece of text. A kana-only match with no JLPT level is left out
-  // altogether: です, なので, a wrong cut across two words — grammar and noise, not
-  // vocabulary. el: could be marked under these modes — a levelled word when levels are
+  // The words of one piece of text, cut together (lookup.js: jpnSegment). A kana-only
+  // match with no JLPT level is left out altogether: です, なので — grammar, not
+  // vocabulary; so are names. el: could be marked under these modes — a levelled word when levels are
   // shown, a form with kanji when furigana is on (a word with no level gets furigana but
   // no colour).
   function toks(s, colour, ruby, node) {
-    var out = [], i = 0, ja = node && zhPage() ? jaMask(node) : null;
-    while (i < s.length) {
-      if (!JA.test(s[i]) || (ja && !ja(i))) { i++; continue; }
-      var hit = window.jpnLookup(getter, s.slice(i, i + 16));
-      if (!hit || afterNumber(s, i, hit.len)) { i++; continue; }
-      var form = s.slice(i, i + hit.len);
-      if (hit.e[3] || KANJI.test(hit.key)) out.push({ i: i, len: hit.len, key: hit.key, e: hit.e, form: form, el: (colour && !!hit.e[3]) || (ruby && KANJI.test(form)) });
-      i += hit.len;
-    }
+    var out = [], ja = node && zhPage() ? jaMask(node) : null;
+    window.jpnSegment(getter, s).forEach(function (hit) {
+      var i = hit.i;
+      if ((ja && !ja(i)) || afterNumber(s, i, hit.len) || hit.e[7]) return;   // a name is not vocabulary
+      // two kana that could be a noun written in kanji (りん 鈴, はな 花): shown on hover, too unsure to mark
+      if (hit.len <= 2 && hit.key !== hit.form && !KANJI.test(hit.form) && !KATA.test(hit.form)) return;
+      if (hit.e[3] || KANJI.test(hit.key)) out.push({ i: i, len: hit.len, key: hit.key, e: hit.e, form: hit.form, el: (colour && !!hit.e[3]) || (ruby && KANJI.test(hit.form)) });
+    });
     return out;
   }
   function count(P, tk) {
@@ -435,6 +484,7 @@
       if (P !== PAGE) return;
       if (i >= nodes.length) return apply(0);
       var part = nodes.slice(i, i + 100); i += 100;
+      shTrim(320000);
       withShards(part.map(function (t) { return t.data; }).join('')).then(function () {
         if (P !== PAGE) return;
         part.forEach(function (t) { var s = t.data, tk = toks(s, CFG.color, CFG.ruby, t); if (tk.length) { plan.push([t, s, tk]); count(P, tk); } });
@@ -449,7 +499,7 @@
       for (var end = Math.min(j + 150, plan.length); j < end; j++) wrap(P, plan[j][0], plan[j][1], plan[j][2]);
       if (j < plan.length) return setTimeout(function () { apply(j); }, 0);
       P.busy = false; seenMarked(P);
-      if (P.queue.length) { var q = P.queue; P.queue = []; pass(P, q); }
+      if (P.queue.length) { var q = P.queue; P.queue = []; pass(P, q); } else shTrim(15000);
     }
   }
   function watch() {
@@ -474,7 +524,11 @@
       var span = document.createElement('span');
       span.className = 'jpn-w' + (x.e[3] ? ' jpn-' + x.e[3] : '') + (colour ? '' : ' jpn-nc');
       span.setAttribute('data-jpn', x.key);
-      if (rp) { var rb = document.createElement('ruby'); rb.className = 'jpn-r'; rb.appendChild(document.createTextNode(rp[0])); var rt = document.createElement('rt'); rt.textContent = rp[1]; rb.appendChild(rt); span.appendChild(rb); if (rp[2]) span.appendChild(document.createTextNode(rp[2])); }
+      if (rp) rp.forEach(function (sg) {
+        if (!sg[1]) return span.appendChild(document.createTextNode(sg[0]));
+        var rb = document.createElement('ruby'); rb.className = 'jpn-r'; rb.appendChild(document.createTextNode(sg[0]));
+        var rt = document.createElement('rt'); rt.textContent = sg[1]; rb.appendChild(rt); span.appendChild(rb);
+      });
       else span.textContent = x.form;
       if (x.i > last) plain(last, x.i);
       out.push(span); last = x.i + x.len;
@@ -519,8 +573,9 @@
       var P = newPage(), nodes = [], i = 0;
       textNodes(document.body, P, nodes);
       (function chunk() {
-        if (i >= nodes.length) return done(stats(P, false));
+        if (i >= nodes.length) { shTrim(15000); return done(stats(P, false)); }
         var part = nodes.slice(i, i + 200); i += 200;
+        shTrim(320000);
         withShards(part.map(function (t) { return t.data; }).join('')).then(function () { part.forEach(function (t) { count(P, toks(t.data, true, true, t)); }); setTimeout(chunk, 0); });
       })();
     });

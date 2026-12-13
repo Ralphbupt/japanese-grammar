@@ -17,6 +17,17 @@
     know: { zh: '已会', 'zh-TW': '已會', en: 'I know it', vi: 'Đã biết', ko: '아는 단어' },
     knowOn: { zh: '✓ 已会', 'zh-TW': '✓ 已會', en: '✓ Known', vi: '✓ Đã biết', ko: '✓ 아는 단어' },
     knowTip: { zh: '认识的词不再标出（再点一次取消）', 'zh-TW': '認識的詞不再標出（再點一次取消）', en: 'Words you know are no longer marked (press again to undo)', vi: 'Từ đã biết sẽ không được đánh dấu nữa (bấm lần nữa để hoàn tác)', ko: '아는 단어는 더 이상 표시하지 않아요(다시 누르면 취소)' },
+    // what a name names (the card's label where a word has its level)
+    nm_f: { zh: '人名', 'zh-TW': '人名', en: 'person', vi: 'tên người', ko: '인명' },
+    nm_u: { zh: '姓', 'zh-TW': '姓', en: 'surname', vi: 'họ', ko: '성' },
+    nm_g: { zh: '名', 'zh-TW': '名', en: 'given name', vi: 'tên', ko: '이름' },
+    nm_s: { zh: '站名', 'zh-TW': '站名', en: 'station', vi: 'ga', ko: '역' },
+    nm_p: { zh: '地名', 'zh-TW': '地名', en: 'place', vi: 'địa danh', ko: '지명' },
+    nm_c: { zh: '公司・机构', 'zh-TW': '公司・機構', en: 'company', vi: 'công ty', ko: '회사・기관' },
+    nm_w: { zh: '作品・产品', 'zh-TW': '作品・產品', en: 'work / product', vi: 'tác phẩm', ko: '작품・제품' },
+    nm_n: { zh: '专有名词', 'zh-TW': '專有名詞', en: 'name', vi: 'tên riêng', ko: '고유명사' },
+    nmSep: { zh: '・', 'zh-TW': '・', en: ' / ', vi: ' / ', ko: '・' },
+    nmTip: { zh: '这是专有名词；读音取最常见的一种，同样的写法也可能有别的读法', 'zh-TW': '這是專有名詞；讀音取最常見的一種，同樣的寫法也可能有別的讀法', en: 'A name. The usual reading is shown; the same spelling can be read in other ways', vi: 'Đây là tên riêng. Hiển thị cách đọc thông dụng; cùng cách viết có thể đọc khác', ko: '고유명사예요. 가장 흔한 읽기를 보여 주며, 같은 표기라도 다르게 읽을 수 있어요' },
     play: { zh: '朗读', 'zh-TW': '朗讀', en: 'Read aloud', vi: 'Đọc to', ko: '소리 내어 읽기' },
     // popup
     trig: { zh: '查词方式：', 'zh-TW': '查詞方式：', en: 'Look up:', vi: 'Tra từ:', ko: '뜻 보기:' },
