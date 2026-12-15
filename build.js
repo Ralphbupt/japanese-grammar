@@ -22,13 +22,22 @@ const GRAMMAR_DIRS = [
 ];
 // Display names for non-level groups (sidebar header, breadcrumb, hub page).
 const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
-// Sidebar: the pages every level has, one row each ([kind, zh, en,
-// path when not /{level}-{kind}/]); "cards" are grammar flashcards.
 // The browser extension's Chrome Web Store listing. Empty = not published yet: /extension/ is
 // built but noindex, out of the sitemap and the footer, and says so instead of an install button.
 const EXT_STORE_URL = "";
-const SB_KINDS = [["practice", "练习题", "Practice"], ["listening", "听力", "Listening"], ["reading", "阅读", "Reading"], ["vocabulary", "词汇", "Vocabulary"], ["mock-test", "模拟题", "Mock tests"],
-  ["past-exam-grammar", "真题语法", "Past-test grammar", (l) => `jlpt-${l}-past-exam-grammar/`], ["cards", "语法卡片", "Grammar cards"], ["grammar-audio", "语法听读", "Grammar audio"]];
+// Sidebar: what a level has, by skill — the way the test and its readers divide it (a
+// collaborator's outline, 2026-12-16). Each row: path, name, then the other ways into the same
+// skill at its right. {l} = n5, {L} = N5; `only` = the levels that have the page. A new page goes
+// beside its skill, not into a row of its own. Mixed practice is the 开始做题 row at the top.
+const SB_KINDS = [
+  { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", more: [["{l}-vocabulary-list/", "单词表", "List"], ["{l}-kanji/", "汉字", "Kanji", ["N5", "N4"]]] },
+  { href: "{L}/", zh: "语法", en: "Grammar", more: [["{l}-cards/", "卡片", "Cards"], ["{l}-grammar-audio/", "听读", "Audio"]] },
+  { href: "{l}-listening/", zh: "听力", en: "Listening", more: [] },
+  { href: "{l}-reading/", zh: "阅读", en: "Reading", more: [] },
+  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", more: [] },
+  { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests", more: [] },
+  { href: "jlpt-past-papers/", zh: "真题", en: "Past papers", more: [["jlpt-{l}-past-exam-grammar/", "语法考点", "Grammar"]] },
+];
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
 // Hand-written per-page <title>s (and optional descriptions) — see seo-titles.js.
 const SEO_TITLES = require("./seo-titles");
@@ -3076,15 +3085,14 @@ async function main() {
       if (/^lesson\d/.test(file.id)) html = LESSON_WORDS.page(file.id, group.label, md, html);
       lessonPages.push({ id: file.id, title, sidebarTitle, navTitle, html, jaTitle: jaTitle || shortTitle, filePath: file.path, grammarPoints, cleanPoints, cleanPointsEn, level: group.label, md, topLead, firstMeaningZh, topLeadEn, firstMeaningEn, lastMod: lessonLastMod, firstMod: lessonFirstMod, readingMin });
     }
-    // A level's panel: its pages one per row (语法课 = the overview page first — the
-    // phone bar's title links to it). The lesson list under them shows on lesson pages only
+    // A level's panel: the rows of SB_KINDS (语法 = the level's
+    // overview page, all lessons on it; the phone bar's title links there). The lesson list under them shows on lesson pages only
     // (a collaborator's request, 12-16). The level buttons above the panels choose which one shows. The checklist is linked from the overview page.
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
-      const row = (href, zh, en) => `<a class="sb-k" data-nav="chip" href="${SITE_PATH}${href}"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`;
-      const nLessons = groupItems.filter((x) => /data-target="lesson\d/.test(x)).length;
-      const rows = row(`${L}/`, `语法课 <span class="sb-n">${nLessons}</span>`, `Grammar lessons <span class="sb-n">${nLessons}</span>`) +
-        SB_KINDS.map(([kind, zh, en, href]) => row(href ? href(l) : `${l}-${kind}/`, zh, en)).join("");
+      // data-nav "chip" = a page of this level (it lights up there); "all" = one page for every level.
+      const link = (cls, href, zh, en) => `<a${cls} data-nav="${/\{l\}/i.test(href) ? "chip" : "all"}" href="${SITE_PATH}${href.replace("{l}", l).replace("{L}", L)}"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`;
+      const rows = SB_KINDS.map((k) => `<div class="sb-r">${link(' class="sb-k"', k.href, k.zh, k.en)}${k.more.filter((m) => !m[3] || m[3].includes(L)).map((m) => link(' class="sb-x"', m[0], m[1], m[2])).join("")}</div>`).join("\n  ");
       sidebarHtml.push(
         `<div class="sb-panel" data-level="${L}">
   ${rows}
@@ -3454,11 +3462,13 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // A level's own page (n3-reading, n3-vocabulary-list, jlpt-n3-past-exam-grammar …).
   var pl = (path.match(/\\/(?:jlpt-)?n([1-5])-/) || [])[1], curLv = pl ? 'N' + pl : null;
   // Mark the current entry: a lesson, a hub, or a page in a level's row (.on).
-  var item = slug ? (sidebar.querySelector('.sb-k[href$="/' + slug + '/"]')
+  var item = slug ? (sidebar.querySelector('.sb-panel [data-nav="chip"][href$="/' + slug + '/"]')
           || sidebar.querySelector('a[data-target="' + slug + '"]')
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
           || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
-  if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
+  if (item) item.classList.add(item.closest('.sb-chips, .sb-r') ? 'on' : 'active');
+  // Mixed practice has no row: the 开始做题 row is that page.
+  var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
   // its sidebar entry, the one being read highlighted (reader request 2026-12-07).
   if (item && item.classList.contains('nav-item') && /^lesson/.test(item.getAttribute('data-target') || '')) {
@@ -3514,7 +3524,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     var lvl = (path.match(/\\/(N[1-5])(?=\\b|\\/|_)/) || [])[1] || (slug && (slug.match(/^(N[1-5])/) || [])[1]);
     if (lvl) {
       activeWrap = sidebar.querySelector('.nav-group-wrap[data-level="' + lvl + '"]');
-      var ov = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]');
+      var ov = sidebar.querySelector('.sb-r [href$="/' + lvl + '/"]');
       if (ov) ov.classList.add('on');
     }
   }
@@ -3528,22 +3538,24 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     sidebar.querySelectorAll('.sb-panel').forEach(function (p) { p.classList.toggle('on', p.getAttribute('data-level') === lv); });
     sidebar.querySelectorAll('.sb-tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lv') === lv ? 'true' : 'false'); });
   }
-  showLv(pageLv || pick || (LV.test(lastLv || '') ? lastLv : 'N5'));
+  if (!LV.test(lastLv || '')) lastLv = null;
+  var curLevel = pageLv || pick || lastLv;
+  showLv(curLevel || 'N5');
   sidebar.addEventListener('click', function (e) {
     var b = e.target.closest('.sb-tabs button');
     if (!b) return;
     var lv = b.getAttribute('data-lv');
-    pick = lv; showLv(lv);
+    curLevel = lv; showLv(lv);
     try { localStorage.setItem('jp_sb_lv', lv); } catch (x) {}
     topRow();
     if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: pageLv || '' });
   });
-  // Top row: the level last practised (quiz.js keeps jp_up), else this page's or the one
-  // picked; "continue" only for someone who has practised. The streak.
+  // Top row: mixed practice of the level shown below ("continue" when it is the one last
+  // practised — quiz.js keeps jp_up), and the streak.
   function topRow() {
     try {
-      var up0 = JSON.parse(localStorage.getItem('jp_up') || 'null') || {}, days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {};
-      var clv = up0.lv || pageLv || pick, been = !!up0.lv || Object.keys(days).length > 0;
+      var days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {};
+      var clv = curLevel, been = !!clv && clv === lastLv;
       var dk = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
       var sk = 0, d = new Date();
       if (!days[dk(d)]) d.setDate(d.getDate() - 1);
@@ -3646,8 +3658,11 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       var span = fl && item.querySelector('.lang-' + fl);
       var label = (span || item).textContent.replace(/\\s+/g, ' ').trim().replace(/^(\\d+)(?=\\S)/, '$1 ');
       mt.textContent = (lvl && /^N[1-5]$/.test(lvl) && label.indexOf(lvl) !== 0 ? lvl + ' · ' : '') + label;
-      var over = (lvl && sidebar.querySelector('.sb-panel[data-level="' + lvl + '"] a[href]')) || (activeWrap && activeWrap.querySelector('a[href]'));
+      var over = (lvl && sidebar.querySelector('.sb-r [href$="/' + lvl + '/"]')) || (activeWrap && activeWrap.querySelector('a[href]'));
       mt.href = over && over !== item ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
+    } else if (atMix) {
+      mt.innerHTML = lvl + ' · <span class="lang-zh">练习题</span><span class="lang-en">Practice</span>';
+      mt.href = sidebar.querySelector('.sb-r [href$="/' + lvl + '/"]').getAttribute('href');
     } else if (head) { mt.innerHTML = head.innerHTML; mt.href = head.getAttribute('href'); }
     // The AI script tag comes later in the page than this one.
     document.addEventListener('DOMContentLoaded', function () {
@@ -7993,12 +8008,15 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-tabs [aria-pressed="true"][data-lv="N1"] { background: #dcc2ff; }
 #sidebar .sb-panel { display: none; }
 #sidebar .sb-panel.on { display: block; }
-#sidebar .sb-k { display: block; padding: .3rem 1.2rem .3rem calc(1.2rem - 3px); border-left: 3px solid transparent; font-size: .8rem; line-height: 1.4; color: var(--sidebar-heading); text-decoration: none; }
-#sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
-#sidebar .sb-k.on { color: var(--sidebar-hover-text); background: var(--ui-soft); border-left-color: var(--ui); font-weight: 600; }
+#sidebar .sb-r { display: flex; align-items: baseline; gap: .1rem; padding-right: .7rem; }
+#sidebar .sb-r a { color: var(--sidebar-text); text-decoration: none; line-height: 1.4; white-space: nowrap; border-radius: var(--radius-sm); }
+#sidebar .sb-r .sb-k { flex: 1 1 auto; padding: .36rem .4rem .36rem 1.2rem; font-size: .84rem; font-weight: 600; color: var(--sidebar-heading); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+#sidebar .sb-r .sb-x { flex: none; padding: .3rem .42rem; font-size: .74rem; }
+#sidebar .sb-r a:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
+#sidebar .sb-r a.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 0 0 0 1px var(--ui); }
+#sidebar .sb-r .sb-k.on { box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar .sb-panel .nav-group-wrap { display: none; }
 #sidebar .sb-panel .nav-group-wrap.here { display: block; margin-top: .4rem; border-top: 1px solid var(--sidebar-border, var(--border)); }
-#sidebar .sb-n { color: var(--sidebar-text); font-size: .9em; margin-left: .2rem; }
 #sidebar .sb-chips { display: flex; flex-wrap: wrap; gap: .3rem; padding: .25rem 1rem .5rem 1.2rem; }
 #sidebar .sb-chips a { font-size: .72rem; padding: .22rem .55rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: 999px; color: var(--sidebar-text); text-decoration: none; }
 #sidebar .sb-chips a:hover { border-color: var(--ui); color: var(--sidebar-heading); }
