@@ -32,7 +32,7 @@ const EXT_STORE_URL = "";
 // `pages`, not into the sidebar. Mixed practice is the card under the level buttons.
 const SB_KINDS = [
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
-  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
+  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]], also: "jlpt-{l}-key-grammar" },
   { href: "{l}-listening/", zh: "听力", en: "Listening" },
   { href: "{l}-reading/", zh: "阅读", en: "Reading" },
   { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["开发中", "Soon"] },
@@ -65,6 +65,15 @@ function skillTabs(id, lang, html) {
   return html.replace(/<p class="(?:quiz-nav|ov-quiz)">.*?<\/p>/s, (row) => pages.reduce((r, m) => r.replace(new RegExp(`<a [^>]*href="${base}${m[0]}/"[^>]*>.*?</a>\\s*`, "s"), ""), row));
 }
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
+// The guides by purpose (guide-groups.js): page id → { g: group, zh, en, n: place in the order }.
+const GUIDE_GROUPS = require("./guide-groups");
+const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
+const GUIDE_AT = {};
+for (const g of GUIDE_GROUPS) {
+  for (const p of g.pages || GUIDE_LEVELS.flatMap((L) => g.levels.map((x) => [x[0].replace("{l}", L.toLowerCase()), `${L} ${x[1]}`, `${L}: ${x[2].toLowerCase()}`]))) {
+    GUIDE_AT[p[0]] = { g: g.id, zh: p[1], en: p[2], n: Object.keys(GUIDE_AT).length };
+  }
+}
 // Hand-written per-page <title>s (and optional descriptions) — see seo-titles.js.
 const SEO_TITLES = require("./seo-titles");
 const OUT = "dist/index.html";
@@ -3145,7 +3154,7 @@ async function main() {
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
       // data-p: the pages this row stands for (it lights up on all of them).
-      const rows = SB_KINDS.map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`).join("\n  ");
+      const rows = SB_KINDS.map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0]), ...(k.also ? [sbFill(k.also, L)] : [])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`).join("\n  ");
       sidebarHtml.push(
         `<div class="sb-panel" data-level="${L}">
   ${rows}
@@ -3181,8 +3190,19 @@ async function main() {
   // 综合练习 (mixed practice of that level) and ONE list of what the chosen level has, 更多. There is no second
   // "by type" list: it led to the same pages. A new kind of page goes into SB_KINDS;
   // anything without a level goes under 更多.
-  const guidesGroup = sidebarHtml.findIndex((g) => g.includes('data-level="guides"'));
-  const guidesHtml = guidesGroup >= 0 ? sidebarHtml.splice(guidesGroup, 1)[0] : "";
+  // The guides are not listed one by one (34 of them): a link per group that has `side`, to its part of /guides/.
+  sidebarHtml.splice(sidebarHtml.findIndex((g) => g.includes('data-level="guides"')), 1);
+  // They follow guide-groups.js from here on: order (previous / next stay in the group) and short names.
+  const guideList = lessonPages.filter((l) => l.level === "guides");
+  for (const l of guideList) {
+    const at = GUIDE_AT[l.id];
+    if (!at) throw new Error(`guide-groups.js: ${l.id} is in no group`);
+    l.guideGroup = at.g;
+    l.navTitle = `<span class="lang-zh">${escT(at.zh)}</span><span class="lang-en">${escT(at.en)}</span>`;
+  }
+  for (const id of Object.keys(GUIDE_AT)) if (!guideList.some((l) => l.id === id)) throw new Error(`guide-groups.js: no page ${id}`);
+  guideList.sort((a, b) => GUIDE_AT[a.id].n - GUIDE_AT[b.id].n);
+  lessonPages.splice(0, lessonPages.length, ...lessonPages.filter((l) => l.level !== "guides"), ...guideList);
   const sbSec = (zh, en) => `<div class="sb-sec"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></div>`;
   const sbChips = (nav, list) => `<div class="sb-chips sb-row">${list.map(([href, zh, en]) => `<a data-nav="${nav}" href="${SITE_PATH}${href}/"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`).join("")}</div>`;
   sidebarHtml.unshift(
@@ -3192,8 +3212,8 @@ async function main() {
     `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`,
     `<a class="sb-today" data-nav="today" href="${SITE_PATH}n5-practice/"><span><b><span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span></b><small><span class="lang-zh">各种题型混着做</span><span class="lang-en">All question types</span></small></span><span class="sb-go">›</span></a>`);
   sidebarHtml.push(sbSec("更多", "More"));
+  for (const g of GUIDE_GROUPS.filter((g) => g.side)) sidebarHtml.push(`<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}"><span class="lang-zh">${g.zh}</span><span class="lang-en">${g.en}</span></a>`);
   if (NOTES_SRC) sidebarHtml.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/"><span class="lang-zh">讨论区</span><span class="lang-en">Discussion</span></a>`);
-  if (guidesHtml) sidebarHtml.push(guidesHtml);
 
   // ─── Cross-link related grammar points between lessons ───
   // Build an index: grammar term → { lessonId, slug }
@@ -3515,7 +3535,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // A level's own page (n3-reading, n3-vocabulary-list, jlpt-n3-past-exam-grammar …).
   var pl = (path.match(/\\/(?:jlpt-)?n([1-5])-/) || [])[1], curLv = pl ? 'N' + pl : null;
   // Mark the current entry: a lesson, a hub, or a page in a level's row (.on).
-  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"]')
+  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"], .sb-link[data-p~="' + slug + '"]')
           || sidebar.querySelector('a[data-target="' + slug + '"]')
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
           || sidebar.querySelector('a[href$="/' + slug + '/"]:not(.sb-today)')) : null;
@@ -4171,8 +4191,8 @@ ${AI_SCRIPT}
   };
   for (let li = 0; li < lessonPages.length; li++) {
     const lesson = lessonPages[li];
-    // Prev/next stay inside the course or inside the guides, never across.
-    const sameKind = (l) => l && (l.level === "guides") === (lesson.level === "guides");
+    // Prev/next stay inside the course or inside the guide's group, never across.
+    const sameKind = (l) => l && (l.level === "guides") === (lesson.level === "guides") && l.guideGroup === lesson.guideGroup;
     const prevLesson = sameKind(lessonPages[li - 1]) ? lessonPages[li - 1] : null;
     const nextLesson = sameKind(lessonPages[li + 1]) ? lessonPages[li + 1] : null;
     // SEO-friendly English-first title & description targeting English-speaking
@@ -4908,21 +4928,17 @@ ${AI_SCRIPT}
   }
 
   // ─── Guides hub (/guides/) ───
-  // Cards for every page in grammar/guides/, exam guides first, then the
-  // A-vs-B comparison pages. Card copy comes from the seo-titles.js entry.
+  // Every page in grammar/guides/ by purpose (guide-groups.js), one short row each.
   const guidePages = lessonPages.filter(l => l.level === "guides");
   if (guidePages.length > 0) {
     const esc = (t) => (t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
-    const card = (l) => {
-      const seo = SEO_TITLES[l.id] || {};
-      const tag = seo.level && !/^JLPT/.test(seo.level) ? `JLPT ${seo.level}` : seo.level || "JLPT";
-      return `<a class="overview-card" href="${SITE}${l.id}/">
-        <div class="overview-card-head"><span class="overview-day">${tag}</span><span class="overview-title">${l.navTitle}</span></div>
-        <p class="guide-card-desc"><span class="lang-zh">${esc(seo.descZh)}</span><span class="lang-en">${esc(seo.desc)}</span></p>
-      </a>`;
-    };
-    const examGuides = guidePages.filter(l => /^jlpt(-|$)/.test(l.id));
-    const compareGuides = guidePages.filter(l => !/^jlpt(-|$)/.test(l.id));
+    // One row per page: a short name and what it answers; 语法考点 = a row per level.
+    const L2 = (zh, en) => `<span class="lang-zh">${esc(zh)}</span><span class="lang-en">${esc(en)}</span>`;
+    const groupHtml = (g) => `<h2 id="${g.id}">${L2(g.zh, g.en)}</h2>
+  <ul class="gd-list${g.levels ? " gd-lv" : ""}">${g.levels
+    ? GUIDE_LEVELS.map((L) => `<li><b>${L}</b>${g.levels.map((x) => `<a href="${SITE}${x[0].replace("{l}", L.toLowerCase())}/">${L2(x[1], x[2])}</a>`).join("")}</li>`).join("")
+    : g.pages.map((p) => `<li><a href="${SITE}${p[0]}/"><b>${L2(p[1], p[2])}</b><small>${L2(p[3], p[4])}</small></a></li>`).join("")}</ul>`;
+    const compareGuides = guidePages.filter((l) => l.guideGroup === "compare");
     const guidesMeta = {
       en: {
         title: "Confusing Japanese Grammar Pairs Explained (は vs が, に vs で …) & JLPT Exam Guide",
@@ -4988,7 +5004,21 @@ ${A2HS_JS}
 <style>
 ${CSS}
 ${OVERVIEW_CSS}
-.guide-card-desc { font-size: .85rem; line-height: 1.6; color: var(--text-muted); margin: .3rem 0 0; }
+.gd-jump { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0 0; }
+.gd-jump a { padding: .3rem .8rem; border: 1px solid var(--border); border-radius: 999px; font-size: .88rem; color: var(--text); text-decoration: none; }
+.gd-jump a:hover { border-color: var(--ui); color: var(--ui); }
+#content h2[id] { scroll-margin-top: 4rem; }
+.gd-list { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: .5rem; }
+.gd-list li { margin: 0; }
+.gd-list:not(.gd-lv) a { display: block; height: 100%; padding: .65rem .9rem; border: 1px solid var(--border); border-radius: var(--radius); color: var(--text); text-decoration: none; }
+.gd-list:not(.gd-lv) a:hover { border-color: var(--ui); }
+.gd-list a b { display: block; color: var(--text-strong); font-size: .98rem; line-height: 1.5; }
+.gd-list a small { display: block; color: var(--text-muted); font-size: .84rem; line-height: 1.5; }
+.gd-lv { display: block; }
+.gd-lv li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.2rem; padding: .5rem 0; border-bottom: 1px solid var(--border); }
+.gd-lv li > b { width: 2rem; }
+.gd-lv a { color: var(--link); text-decoration: none; }
+.gd-lv a:hover { text-decoration: underline; }
 </style>
 </head>
 <body class="sidebar-collapsed">
@@ -4998,12 +5028,9 @@ ${sidebarMarkupHtml}
   <nav class="breadcrumb" aria-label="breadcrumb">
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><span><span class="lang-zh">专题</span><span class="lang-en">Guides</span></span>
   </nav>
-  <h1><span class="lang-zh">专题：易混语法对比 &amp; JLPT 考试指南</span><span class="lang-en">Guides: Confusable Grammar Pairs &amp; the JLPT Exam</span></h1>
-  <p class="overview-intro"><span class="lang-zh">课程是按级别一课一课讲的；这里换个角度——把最容易混的几组语法放在同一页里对比，配判断口诀和自测题，再加一份 12 月 JLPT 考前指南。</span><span class="lang-en">The lessons go level by level; these pages cut across them. Each puts one set of easily confused patterns side by side with a rule of thumb and a self-test, plus a guide to the December JLPT.</span></p>
-  ${examGuides.length ? `<h2><span class="lang-zh">考试指南</span><span class="lang-en">Exam guide</span></h2>
-  <div class="overview-grid">${examGuides.map(card).join("\n")}</div>` : ""}
-  <h2><span class="lang-zh">易混语法对比</span><span class="lang-en">Grammar comparisons</span></h2>
-  <div class="overview-grid">${compareGuides.map(card).join("\n")}</div>
+  <h1><span class="lang-zh">专题</span><span class="lang-en">Guides</span></h1>
+  <p class="gd-jump">${GUIDE_GROUPS.map((g) => `<a href="#${g.id}">${L2(g.zh, g.en)}</a>`).join("")}</p>
+  ${GUIDE_GROUPS.map(groupHtml).join("\n  ")}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -8074,9 +8101,8 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-chips a.on { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
 #sidebar .sb-row { padding-bottom: .2rem; }
 #sidebar .sb-row a { font-size: .78rem; padding: .28rem .7rem; }
-#sidebar .sb-link { display: block; padding: .5rem 1.2rem .4rem; font-size: .8rem; font-weight: 700; color: var(--sidebar-heading); text-decoration: none; }
+#sidebar .sb-link { display: block; padding: .38rem 1.2rem; font-size: .84rem; line-height: 1.4; font-weight: 600; color: var(--sidebar-heading); text-decoration: none; }
 #sidebar .sb-link:hover, #sidebar .sb-link.active { color: var(--ui); }
-#sidebar .sb-link + .nav-group-wrap { border-top: 1px solid var(--sidebar-border, var(--border)); }
 #sidebar .sb-grp { margin: .5rem 1rem .1rem 1.2rem; padding-top: .45rem; border-top: 1px dashed var(--sidebar-border, var(--border)); font-size: .7rem; font-weight: 600; line-height: 1.35; color: var(--sidebar-heading); opacity: .85; }
 #sidebar .nav-group-items > .sb-grp:first-child { margin-top: .15rem; padding-top: .1rem; border-top: 0; }
 #sidebar .nav-group-items .nav-item { padding-top: .22rem; padding-bottom: .22rem; }
