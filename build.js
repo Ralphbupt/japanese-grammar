@@ -7240,7 +7240,7 @@ ${rssItems.join("\n")}
 
   fs.writeFileSync(path.join(__dirname, "dist/llms.txt"), `# jpnotes.dev — Japanese Grammar Notes / 日语语法笔记
 
-> jpnotes.dev is a site for learning Japanese grammar for the JLPT, N5 to N1, free apart from one paid feature (AI speaking practice): ${totalLessons} lessons and ${totalPoints}+ grammar points, each with how it attaches, what it means, example sentences with furigana and audio, and how it differs from look-alike patterns — plus practice questions, timed mock tests and grammar flashcards. English pages at ${SITE}; Chinese copies of each page under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
+> jpnotes.dev is a site for learning Japanese grammar for the JLPT, N5 to N1, free apart from one paid feature (AI speaking practice, in development and not open yet): ${totalLessons} lessons and ${totalPoints}+ grammar points, each with how it attaches, what it means, example sentences with furigana and audio, and how it differs from look-alike patterns — plus practice questions, timed mock tests and grammar flashcards. English pages at ${SITE}; Chinese copies of each page under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
 
 Key facts:
 - Free, no sign-up; progress (review checklists, practice history) stays in the browser.
@@ -7319,7 +7319,7 @@ Each \`/lessonNN/\` page contains:
     background_color: "#fafaf8",
     theme_color: "#1a1a2e",
     id: SITE_PATH,
-    description: "JLPT N5–N1 grammar notes, 4,600+ explained practice questions, listening, mock tests, a word list and AI speaking practice. 日语语法笔记、练习题、听力、模拟题和 AI 口语陪练。",
+    description: "JLPT N5–N1 grammar notes, 4,600+ explained practice questions, listening, mock tests and a word list. 日语语法笔记、练习题、听力、模拟题和生词本。",
     categories: ["education"],
     icons: [
       { src: `${SITE_PATH}favicon-192.png`, sizes: "192x192", type: "image/png", purpose: "any" },
@@ -7332,8 +7332,7 @@ Each \`/lessonNN/\` page contains:
     // carry both; LANG_REDIRECT_JS sends a Chinese reader to the /zh/ copy of each page.
     shortcuts: [
       { name: "Today's practice · 今日练习", short_name: "Practice", url: `${SITE_PATH}practice/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] },
-      { name: "Word list · 背单词", short_name: "Words", url: `${SITE_PATH}words/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] },
-      { name: "AI speaking · 口语陪练", short_name: "Speaking", url: `${SITE_PATH}speak/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] }
+      { name: "Word list · 背单词", short_name: "Words", url: `${SITE_PATH}words/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] }
     ],
     // The richer install dialog (Chrome / Edge): one wide and one narrow screenshot of the live site.
     screenshots: [

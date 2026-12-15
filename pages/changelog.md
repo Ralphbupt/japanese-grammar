@@ -8,16 +8,16 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
-## 2026-12-08 · AI 口语陪练（邀请内测）、价格和条款页||2026-12-08 · AI speaking practice (invited beta), pricing and policy pages
+## 2026-12-08 · AI 口语陪练（开发中）、价格和条款页||2026-12-08 · AI speaking practice (in development), pricing and policy pages
 
 :::zh
-[AI 口语陪练 jpnotes Speaking](/speak/)：按你的级别和场景（便利店、问路、面试……）用日语和 AI 语音对话，结束后给一份文字讲评，可以接着重说练习。目前邀请内测，开始收费前会先公布。开始之前可以先做「设备检查」，确认麦克风、耳机和网络能用。这是本站唯一收费的功能，课文、练习和「问 AI」照旧免费；新增[价格](/pricing/)、[退款政策](/refund/)和[使用规范](/acceptable-use/)页，[使用条款](/terms/)和[隐私政策](/privacy/)同步更新。
+AI 口语陪练 jpnotes Speaking 正在开发中，还没有对外开放：按你的级别和场景（便利店、问路、面试……）用日语和 AI 语音对话，结束后给一份文字讲评，可以接着重说练习。开放和收费前都会先公布。这是本站唯一收费的功能，课文、练习和「问 AI」照旧免费；新增[价格](/pricing/)、[退款政策](/refund/)和[使用规范](/acceptable-use/)页，[使用条款](/terms/)和[隐私政策](/privacy/)同步更新。
 
 新专题 [AI 日语口语提示词](/ai-japanese-speaking-prompts/)：六段可以直接复制到 ChatGPT 语音或 Gemini Live 的提示词。侧栏会列出当前这一课的语法点，正在读的那一个高亮。
 :::
 
 :::en
-[jpnotes Speaking](/speak/), AI speaking practice: talk in Japanese by voice with an AI partner at your level, in everyday scenes (a convenience store, asking the way, a job interview …), then get written feedback and say the fixes again. It is an invited beta for now; plans will be announced before anything is charged. A device check first makes sure your microphone, earphones and connection work. It is the site's one paid feature — lessons, practice and Ask AI are still free. New [pricing](/pricing/), [refund](/refund/) and [acceptable use](/acceptable-use/) pages; the [terms](/terms/) and [privacy policy](/privacy/) are updated to match.
+jpnotes Speaking, AI speaking practice, is in development and not open yet: talk in Japanese by voice with an AI partner at your level, in everyday scenes (a convenience store, asking the way, a job interview …), then get written feedback and say the fixes again. We'll announce it here before it opens and before anything is charged. It is the site's one paid feature — lessons, practice and Ask AI are still free. New [pricing](/pricing/), [refund](/refund/) and [acceptable use](/acceptable-use/) pages; the [terms](/terms/) and [privacy policy](/privacy/) are updated to match.
 
 New guide: [AI prompts for Japanese speaking practice](/ai-japanese-speaking-prompts/) — six prompts to paste into ChatGPT voice or Gemini Live. The sidebar lists the grammar points of the lesson you are reading, with the current one highlighted.
 :::
