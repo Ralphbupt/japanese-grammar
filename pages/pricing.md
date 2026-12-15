@@ -5,7 +5,7 @@
 
 jpnotes.dev 的课文、练习题、听力、模拟考、单词卡、语法音频和「问 AI」都**免费**，不用登录也能用。
 
-唯一收费的是 **jpnotes Speaking（AI 口语陪练）**：按你的 JLPT 级别和场景（便利店、问路、面试、区役所……）用日语和 AI 语音对话，结束后给你一份文字讲评。目前是邀请内测，下面的套餐开放购买时会在这里公布。
+唯一收费的是 **jpnotes Speaking（AI 口语陪练）**：按你的 JLPT 级别和场景（便利店、问路、面试、区役所……）用日语和 AI 语音对话，结束后给你一份文字讲评。目前还在开发中，没有对外开放；下面的套餐什么时候可以购买，会在这里公布。
 :::
 
 :::en
@@ -13,7 +13,7 @@ Last updated: 9 December 2026
 
 Everything on jpnotes.dev — lessons, practice questions, listening, mock tests, flashcards, grammar audio and Ask AI — is **free** and works without an account.
 
-The one paid feature is **jpnotes Speaking (AI speaking practice)**: talk in Japanese by voice with an AI conversation partner at your JLPT level, in everyday scenes (a convenience store, asking the way, a job interview, the city office …), and get written feedback afterwards. It is in invite-only beta now; the plans below will be bought here once they open.
+The one paid feature is **jpnotes Speaking (AI speaking practice)**: talk in Japanese by voice with an AI conversation partner at your JLPT level, in everyday scenes (a convenience store, asking the way, a job interview, the city office …), and get written feedback afterwards. It is still in development and not open yet; this page will say when the plans below can be bought.
 :::
 
 ## jpnotes Speaking 套餐||jpnotes Speaking plans

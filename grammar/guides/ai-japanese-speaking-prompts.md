@@ -377,12 +377,12 @@ Learn these first. They work exactly the same on people.
 ## 不想自己管提示词||If You'd Rather Not Manage Prompts
 
 :::zh
-本站自己的 AI 口语陪练（jpnotes Speaking）把上面这套流程做成了现成的功能：选好 JLPT 级别和场景就能开口；对话结束后自动出一份文字讲评，只挑最值得改的 3 句和 3 个你缺的说法；AI 带你把改好的句子逐句重说、换个情境再用一遍；第二天可以接着上次的说法继续练，也可以带上你在本站刚学的语法点。目前是邀请内测，还没有公开开放。
+本站自己的 AI 口语陪练（jpnotes Speaking）把上面这套流程做成了现成的功能：选好 JLPT 级别和场景就能开口；对话结束后自动出一份文字讲评，只挑最值得改的 3 句和 3 个你缺的说法；AI 带你把改好的句子逐句重说、换个情境再用一遍；第二天可以接着上次的说法继续练，也可以带上你在本站刚学的语法点。目前还在开发中，没有对外开放。
 
 上面的提示词永远免费，随便复制、修改、转发。
 :::
 :::en
-jpnotes has its own AI speaking practice (jpnotes Speaking) with this whole routine built in: pick a JLPT level and a scene and start talking; a written review arrives by itself afterwards, with only the 3 sentences most worth fixing and 3 expressions you were missing; the AI then has you say each corrected sentence and use it in a new situation; the next day you can pick up from those expressions, or bring the grammar points you just studied here. It is in invite-only beta and not open to everyone yet.
+jpnotes has its own AI speaking practice (jpnotes Speaking) with this whole routine built in: pick a JLPT level and a scene and start talking; a written review arrives by itself afterwards, with only the 3 sentences most worth fixing and 3 expressions you were missing; the AI then has you say each corrected sentence and use it in a new situation; the next day you can pick up from those expressions, or bring the grammar points you just studied here. It is still in development and not open yet.
 
 The prompts above stay free. Copy them, change them, pass them on.
 :::

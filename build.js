@@ -35,24 +35,22 @@ const SB_KINDS = [
   { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
   { href: "{l}-listening/", zh: "听力", en: "Listening" },
   { href: "{l}-reading/", zh: "阅读", en: "Reading" },
-  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["即将内测", "Beta soon"] },
+  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["开发中", "In development"] },
   { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests" },
-  { href: "jlpt-past-papers/", zh: "真题", en: "Past papers" },
+  { href: "jlpt-past-papers/", zh: "官方样题", en: "Official samples" },
 ];
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
-// The speaking beta is about to open (owner, 2026-12-16): a card at the top of the page the 口语 row
-// leads to, and the row's `tag`. Asking to join = the page's own comment box (private by default,
-// optional email), read in admin → 反馈. When the beta opens: point the row at /speak/, drop both.
-const SPEAK_SOON = true;
-function speakSoon(id, lang, html) {
-  if (!SPEAK_SOON || id !== "ai-japanese-speaking-prompts") return html;
-  const box = NOTES_SRC ? "#discuss" : "#quiz-feedback";
+// Our own speaking practice is not open yet (owner, 2026-12-16: "写成开发中"): a card at the top of
+// the page the 口语 row leads to, and the row's `tag`. When it opens: point the row at /speak/, drop both.
+const SPEAK_DEV = true;
+function speakDev(id, lang, html) {
+  if (!SPEAK_DEV || id !== "ai-japanese-speaking-prompts") return html;
   const card = lang.code === "en"
-    ? `<aside class="sp-soon"><b>AI speaking practice: beta opening soon</b><p>Talk in Japanese with an AI partner right here on jpnotes. It speaks at your JLPT level, in 31 everyday scenes such as a convenience store, asking the way or a job interview. Afterwards you get feedback on what you said and say the corrected sentences again.</p><p>Want to try it? <a href="${box}">Leave a message at the end of this page</a> with your email and we'll write when it opens. Only we can see it unless you choose to make it public.</p></aside>`
-    : `<aside class="sp-soon"><b>AI 口语陪练即将开启内测</b><p>直接在 jpnotes 上用日语和 AI 语音对话：它按你的 JLPT 级别说话，有便利店、问路、面试等 31 个场景；聊完告诉你哪里可以说得更好，再把改过的句子重说一遍。</p><p>想参加？<a href="${box}">在本页底部留言</a>并留下邮箱，开放时我们写信告诉你。留言默认只有我们看得到。</p></aside>`;
+    ? `<aside class="sp-soon"><b>Our own AI speaking practice is in development</b><p>You'll be able to talk in Japanese with an AI partner right here on jpnotes, at your JLPT level, in scenes such as a convenience store or a job interview, and get feedback afterwards. It isn't open yet. Until then, the prompts below let you practise in ChatGPT or Gemini.</p></aside>`
+    : `<aside class="sp-soon"><b>本站的 AI 口语陪练正在开发中</b><p>以后可以直接在 jpnotes 上用日语和 AI 语音对话：按你的 JLPT 级别说话，有便利店、面试等场景，聊完给你讲评。现在还没有开放，可以先用下面的提示词，在 ChatGPT 或 Gemini 里练。</p></aside>`;
   const at = html.indexOf("</h1>", html.indexOf("<main"));
-  if (at < 0) throw new Error("speakSoon: no h1");
+  if (at < 0) throw new Error("speakDev: no h1");
   return html.slice(0, at + 5) + "\n" + card + html.slice(at + 5);
 }
 // The tabs of a skill's pages, under the breadcrumb; the same links leave the page's flat link row.
@@ -976,9 +974,9 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
   document.addEventListener('click', function(e) {
-    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .sp-soon a[href]');
+    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href]');
     if (!a) return;
-    var el = a.closest('.quiz-nav') ? 'head' : a.closest('.sp-soon') ? 'soon' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
+    var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
   }, true);
   // Links to other sites (2026-12-13): the host only, never the path or query, and the
@@ -1966,7 +1964,7 @@ function writeLangPage(id, lang, html) {
       ? html.replace(/<meta charset="[^"]*">/i, (m) => `${m}\n${meta}`)
       : html.replace(/<head>/i, `<head>\n${meta}`);
   }
-  html = speakSoon(id, lang, skillTabs(id, lang, html));
+  html = speakDev(id, lang, skillTabs(id, lang, html));
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
   let out = ldGraph(iconize(html));
   if (id === "jlpt-test-tips") out = out.replace(/<\/body>/i, () => `<script>${fs.readFileSync(path.join(__dirname, "site", "tips-level.js"), "utf-8")}</script>\n</body>`);
@@ -7325,7 +7323,7 @@ ${rssItems.join("\n")}
 
   fs.writeFileSync(path.join(__dirname, "dist/llms.txt"), `# jpnotes.dev — Japanese Grammar Notes / 日语语法笔记
 
-> jpnotes.dev is a site for learning Japanese grammar for the JLPT, N5 to N1, free apart from one paid feature (AI speaking practice): ${totalLessons} lessons and ${totalPoints}+ grammar points, each with how it attaches, what it means, example sentences with furigana and audio, and how it differs from look-alike patterns — plus practice questions, timed mock tests and grammar flashcards. English pages at ${SITE}; Chinese copies of each page under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
+> jpnotes.dev is a site for learning Japanese grammar for the JLPT, N5 to N1, free apart from one paid feature (AI speaking practice, in development and not open yet): ${totalLessons} lessons and ${totalPoints}+ grammar points, each with how it attaches, what it means, example sentences with furigana and audio, and how it differs from look-alike patterns — plus practice questions, timed mock tests and grammar flashcards. English pages at ${SITE}; Chinese copies of each page under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
 
 Key facts:
 - Free, no sign-up; progress (review checklists, practice history) stays in the browser.
@@ -7404,7 +7402,7 @@ Each \`/lessonNN/\` page contains:
     background_color: "#fafaf8",
     theme_color: "#1a1a2e",
     id: SITE_PATH,
-    description: "JLPT N5–N1 grammar notes, 4,600+ explained practice questions, listening, mock tests, a word list and AI speaking practice. 日语语法笔记、练习题、听力、模拟题和 AI 口语陪练。",
+    description: "JLPT N5–N1 grammar notes, 4,600+ explained practice questions, listening, mock tests and a word list. 日语语法笔记、练习题、听力、模拟题和生词本。",
     categories: ["education"],
     icons: [
       { src: `${SITE_PATH}favicon-192.png`, sizes: "192x192", type: "image/png", purpose: "any" },
@@ -7417,8 +7415,7 @@ Each \`/lessonNN/\` page contains:
     // carry both; LANG_REDIRECT_JS sends a Chinese reader to the /zh/ copy of each page.
     shortcuts: [
       { name: "Today's practice · 今日练习", short_name: "Practice", url: `${SITE_PATH}practice/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] },
-      { name: "Word list · 背单词", short_name: "Words", url: `${SITE_PATH}words/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] },
-      { name: "AI speaking · 口语陪练", short_name: "Speaking", url: `${SITE_PATH}speak/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] }
+      { name: "Word list · 背单词", short_name: "Words", url: `${SITE_PATH}words/?utm_source=pwa_shortcut`, icons: [{ src: `${SITE_PATH}favicon-192.png`, sizes: "192x192" }] }
     ],
     // The richer install dialog (Chrome / Edge): one wide and one narrow screenshot of the live site.
     screenshots: [
@@ -8309,7 +8306,7 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .quiz-cta .quiz-cta-more { margin: .8rem 0 0; font-size: .88rem; color: var(--text-muted); }
 .quiz-cta .quiz-cta-more a { display: inline; padding: 0; border-radius: 0; background: none; color: var(--link); font-weight: 400; text-decoration: underline; }
 .nav-hub { margin: .2rem .6rem .6rem; font-weight: 600; }
-/* The speaking beta's notice (speakSoon()). */
+/* The notice that our speaking practice is in development (speakDev()). */
 .sp-soon { margin: 1rem 0 1.4rem; padding: .9rem 1.1rem; border-left: 3px solid var(--ui); border-radius: var(--radius-sm); background: var(--ui-soft); }
 .sp-soon b { font-size: 1.05rem; color: var(--text-strong); }
 .sp-soon p { margin: .4rem 0 0; font-size: .94rem; line-height: 1.7; }
