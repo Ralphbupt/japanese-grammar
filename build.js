@@ -22,37 +22,14 @@ const GRAMMAR_DIRS = [
 ];
 // Display names for non-level groups (sidebar header, breadcrumb, hub page).
 const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
+// Sidebar by level: each level's name and its row of pages ([kind, zh, en,
+// path when not /{level}-{kind}/]); "cards" are grammar flashcards.
 // The browser extension's Chrome Web Store listing. Empty = not published yet: /extension/ is
 // built but noindex, out of the sitemap and the footer, and says so instead of an install button.
 const EXT_STORE_URL = "";
-// What a level has, by skill — the way the test and its readers divide it (a collaborator's
-// outline, 2026-12-16). The sidebar shows the skills only, one row each; the pages of a skill that
-// has several (`pages`) switch between each other with a row of tabs at their top (skillTabs()).
-// {l} = n5, {L} = N5; a page's 4th item = the levels that have it. A new page goes into its skill's
-// `pages`, not into the sidebar. Mixed practice is the 开始做题 row at the top.
-const SB_KINDS = [
-  { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
-  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
-  { href: "{l}-listening/", zh: "听力", en: "Listening" },
-  { href: "{l}-reading/", zh: "阅读", en: "Reading" },
-  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking" },
-  { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests" },
-  { href: "jlpt-past-papers/", zh: "真题", en: "Past papers" },
-];
-const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
-const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
-// The tabs of a skill's pages, under the breadcrumb; the same links leave the page's flat link row.
-function skillTabs(id, lang, html) {
-  const L = "N" + ((id.match(/^(?:jlpt-)?n([1-5])-/i) || id.match(/^N([1-5])$/) || [])[1] || ""), en = lang.code === "en";
-  const k = L.length === 2 && SB_KINDS.find((x) => sbPages(x, L).some((m) => m[0] === id));
-  if (!k) return html;
-  const pages = sbPages(k, L), base = SITE_PATH + lang.dir;
-  const tabs = `<nav class="sk-tabs" aria-label="${L} ${en ? k.en : k.zh}"><span>${L} ${en ? k.en : k.zh}</span>${pages.map((m) => `<a data-nav="tab" href="${base}${m[0]}/"${m[0] === id ? ' aria-current="page"' : ""}>${en ? m[2] : m[1]}</a>`).join("")}</nav>`;
-  const at = html.indexOf("</nav>", html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")));
-  if (at < 0) throw new Error(`skillTabs: no breadcrumb on ${id}`);
-  html = html.slice(0, at + 6) + "\n  " + tabs + html.slice(at + 6);
-  return html.replace(/<p class="(?:quiz-nav|ov-quiz)">.*?<\/p>/s, (row) => pages.reduce((r, m) => r.replace(new RegExp(`<a [^>]*href="${base}${m[0]}/"[^>]*>.*?</a>\\s*`, "s"), ""), row));
-}
+const SB_LV_NAME = { N5: ["入门", "Beginner"], N4: ["初级", "Elementary"], N3: ["中级", "Intermediate"], N2: ["中高级", "Upper-intermediate"], N1: ["高级", "Advanced"] };
+const SB_KINDS = [["practice", "练习题", "Practice"], ["listening", "听力", "Listening"], ["reading", "阅读", "Reading"], ["mock-test", "模拟题", "Mock tests"],
+  ["cards", "语法卡片", "Grammar cards"], ["grammar-audio", "语法听读", "Grammar audio"], ["past-exam-grammar", "真题语法", "Past-test grammar", (l) => `jlpt-${l}-past-exam-grammar/`]];
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
 // Hand-written per-page <title>s (and optional descriptions) — see seo-titles.js.
 const SEO_TITLES = require("./seo-titles");
@@ -962,7 +939,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
   document.addEventListener('click', function(e) {
-    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href]');
+    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href]');
     if (!a) return;
     var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
@@ -1952,7 +1929,6 @@ function writeLangPage(id, lang, html) {
       ? html.replace(/<meta charset="[^"]*">/i, (m) => `${m}\n${meta}`)
       : html.replace(/<head>/i, `<head>\n${meta}`);
   }
-  html = skillTabs(id, lang, html);
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
   let out = ldGraph(iconize(html));
   if (id === "jlpt-test-tips") out = out.replace(/<\/body>/i, () => `<script>${fs.readFileSync(path.join(__dirname, "site", "tips-level.js"), "utf-8")}</script>\n</body>`);
@@ -3101,26 +3077,25 @@ async function main() {
       if (/^lesson\d/.test(file.id)) html = LESSON_WORDS.page(file.id, group.label, md, html);
       lessonPages.push({ id: file.id, title, sidebarTitle, navTitle, html, jaTitle: jaTitle || shortTitle, filePath: file.path, grammarPoints, cleanPoints, cleanPointsEn, level: group.label, md, topLead, firstMeaningZh, topLeadEn, firstMeaningEn, lastMod: lessonLastMod, firstMod: lessonFirstMod, readingMin });
     }
-    // A level's panel: the rows of SB_KINDS (语法 = the level's
-    // overview page, all lessons on it; the phone bar's title links there). The lesson list under them shows on lesson pages only
-    // (a collaborator's request, 12-16). The level buttons above the panels choose which one shows. The checklist is linked from the overview page.
+    // A level (sidebar by level, A/B nav launched 2026-11-18): the level tag +
+    // its name, a row of the level's pages (practice … overview), then its
+    // lessons. The checklist is linked from the overview page.
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
-      // data-p: the pages this row stands for (it lights up on all of them).
-      const rows = SB_KINDS.map((k) => `<a class="sb-k" data-nav="chip" data-p="${/\{l\}/i.test(k.href) ? [sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0])].join(" ") : ""}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span></a>`).join("\n  ");
+      const chips = SB_KINDS.map(([kind, zh, en, href]) =>
+        `<a data-nav="chip" href="${SITE_PATH}${href ? href(l) : `${l}-${kind}/`}"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`).join("") +
+        `<a data-nav="chip" href="${SITE_PATH}${L}/"><span class="lang-zh">总览</span><span class="lang-en">Overview</span></a>`;
       sidebarHtml.push(
-        `<div class="sb-panel" data-level="${L}">
-  ${rows}
-  <div class="nav-group-wrap" data-level="${L}">
-    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 课文目录</span><span class="lang-en">${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
+        `<div class="nav-group-wrap" data-level="${L}">
+    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="sb-lvrow"><span class="sb-lv">${L}</span><span class="sb-lvname"><span class="lang-zh">${SB_LV_NAME[L][0]}</span><span class="lang-en">${SB_LV_NAME[L][1]}</span></span></span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
     <div class="nav-group-items">
+      <div class="sb-chips">${chips}</div><div class="sb-lessons"><span class="lang-zh">语法课</span><span class="lang-en">Grammar lessons</span></div>
       ${groupItems.filter((x) => !x.includes("_grammar_list/")).map((x) => {
         // N5 / N4: a small heading where each block of lessons starts (lesson-groups.js).
         const id = (x.match(/data-target="([^"]+)"/) || [])[1], g = (LESSON_GROUPS[L] || []).find((g) => g.ids[0] === id);
         return g ? `<div class="sb-grp"><span class="lang-zh">${escT(g.zh)}</span><span class="lang-en">${escT(g.en)}</span></div>\n      ${x}` : x;
       }).join("\n      ")}
     </div>
-  </div>
   </div>`
       );
       continue;
@@ -3139,21 +3114,23 @@ async function main() {
   }
   // 做题 group, like 专题: the practice hub, then each level's practice, mock test and flashcards.
   const practiceItems = QUIZ_LINKS ? QUIZ_LEVELS.flatMap((lv) => quizPages(lv).map((q) => ({ ...q, lv }))) : [];
-  // Sidebar order (2026-12-16, a collaborator's requests): 开始做题, 我的, the level
-  // buttons with ONE list of what the chosen level has, 更多. There is no second
-  // "by type" list: it led to the same pages. A new kind of page goes into SB_KINDS;
-  // anything without a level goes under 更多.
+  // Levels first under 按级别, then 更多: all-level hubs (做题), then 专题.
   const guidesGroup = sidebarHtml.findIndex((g) => g.includes('data-level="guides"'));
   const guidesHtml = guidesGroup >= 0 ? sidebarHtml.splice(guidesGroup, 1)[0] : "";
-  const sbSec = (zh, en) => `<div class="sb-sec"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></div>`;
-  const sbChips = (nav, list) => `<div class="sb-chips sb-row">${list.map(([href, zh, en]) => `<a data-nav="${nav}" href="${SITE_PATH}${href}/"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`).join("")}</div>`;
-  sidebarHtml.unshift(
-    sbSec("我的", "My study"),
-    sbChips("mine", [["words", "生词本", "Word list"], ["my-grammar", "语法卡", "Grammar cards"], ["review", "错题复习", "Mistakes"]]),
-    sbSec("选级别", "Your level"),
-    `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`);
-  sidebarHtml.push(sbSec("更多", "More"));
-  if (NOTES_SRC) sidebarHtml.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/"><span class="lang-zh">讨论区</span><span class="lang-en">Discussion</span></a>`);
+  const hub = (href, zh, en) => `<a class="nav-item nav-overview" href="${SITE_PATH}${href}/"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`;
+  sidebarHtml.unshift(`<div class="sb-sec"><span class="lang-zh">按级别</span><span class="lang-en">By level</span></div>`);
+  sidebarHtml.push(`<div class="sb-sec"><span class="lang-zh">更多</span><span class="lang-en">More</span></div>`);
+  if (practiceItems.length) sidebarHtml.push(`<div class="nav-group-wrap" data-level="practice">
+    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">全部级别</span><span class="lang-en">All levels</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
+    <div class="nav-group-items">
+      ${hub("practice", "各级练习题", "Practice hub")}
+      ${practiceItems.some((q) => q.href.endsWith("-listening/")) ? hub("listening", "听力", "Listening") : ""}
+      ${hub("reading", "阅读", "Reading")}
+      ${hub("vocabulary", "词汇", "Vocabulary")}
+      ${hub("mock-test", "模拟题", "Mock tests")}
+      ${practiceItems.some((q) => q.href.endsWith("-grammar-audio/")) ? hub("grammar-audio", "语法听读", "Grammar audio") : ""}
+    </div>
+  </div>`);
   if (guidesHtml) sidebarHtml.push(guidesHtml);
 
   // ─── Cross-link related grammar points between lessons ───
@@ -3433,13 +3410,14 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
 <nav id="sidebar" class="collapsed" data-ab-nav="1">
   <div class="nav-tools">
     <button id="menu-toggle" type="button" class="nav-tool-btn" aria-label="显示/收起侧栏 / Toggle sidebar" title="显示/收起侧栏 / Toggle sidebar">${ICON_SIDEBAR}</button>
-    <div class="nav-header"><a data-nav="logo" href="${SITE_PATH}"><span class="seal-mark" aria-hidden="true" lang="ja">合格</span><span>jpnotes<span class="logo-tld">.dev</span></span></a></div>
     <button id="search-btn" type="button" class="nav-tool-btn nav-tool-extra" aria-label="搜索 / Search" title="搜索 / Search ( / )">${ICON_SEARCH}</button>
     <button id="ai-btn" type="button" class="nav-tool-btn nav-tool-extra nav-tool-ai" aria-label="问 AI / Ask AI" title="问 AI / Ask AI">${ICON_CHAT}</button>
     <button id="settings-btn" type="button" class="nav-tool-btn nav-tool-extra" aria-label="账号与设置 / Account & settings" title="账号与设置 / Account & settings">${ICON_USER}</button>
   </div>
   <div class="nav-scroll">
+  <div class="nav-header"><a href="${SITE_PATH}" style="color:inherit;text-decoration:none;"><span class="seal-mark" aria-hidden="true" lang="ja">合格</span>jpnotes.dev</a></div>
   <a class="sb-today" data-nav="today" href="${SITE_PATH}practice/"><span><b><span class="lang-zh">开始做题</span><span class="lang-en">Start practising</span></b><small><span class="lang-zh">选一个级别</span><span class="lang-en">Pick a level</span></small></span><span class="sb-go">›</span></a>
+  <div class="sb-chips sb-mine"><a data-nav="mine" href="${SITE_PATH}words/"><span class="lang-zh">生词本</span><span class="lang-en">Word list</span></a><a data-nav="mine" href="${SITE_PATH}my-grammar/"><span class="lang-zh">我的语法卡</span><span class="lang-en">Grammar cards</span></a>${NOTES_SRC ? `<a data-nav="discuss" href="${SITE_PATH}discuss/"><span class="lang-zh">讨论区</span><span class="lang-en">Discussion</span></a>` : ""}</div>
   ${sidebarHtml.join("\n  ")}
   </div>
 </nav>
@@ -3477,13 +3455,10 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // A level's own page (n3-reading, n3-vocabulary-list, jlpt-n3-past-exam-grammar …).
   var pl = (path.match(/\\/(?:jlpt-)?n([1-5])-/) || [])[1], curLv = pl ? 'N' + pl : null;
   // Mark the current entry: a lesson, a hub, or a page in a level's row (.on).
-  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"]')
-          || sidebar.querySelector('a[data-target="' + slug + '"]')
+  var item = slug ? (sidebar.querySelector('a[data-target="' + slug + '"]')
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
           || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
-  if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
-  // Mixed practice has no row: the 开始做题 row is that page.
-  var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
+  if (item) item.classList.add(item.closest('.sb-chips') ? 'on' : 'active');
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
   // its sidebar entry, the one being read highlighted (reader request 2026-12-07).
   if (item && item.classList.contains('nav-item') && /^lesson/.test(item.getAttribute('data-target') || '')) {
@@ -3539,55 +3514,28 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     var lvl = (path.match(/\\/(N[1-5])(?=\\b|\\/|_)/) || [])[1] || (slug && (slug.match(/^(N[1-5])/) || [])[1]);
     if (lvl) {
       activeWrap = sidebar.querySelector('.nav-group-wrap[data-level="' + lvl + '"]');
-      var ov = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]');
+      var ov = activeWrap && activeWrap.querySelector('.sb-chips a[href$="/' + lvl + '/"]');
       if (ov) ov.classList.add('on');
     }
   }
-  // Which level's list shows: the page's own, else the one picked here before,
-  // else the one last practised, else N5.
-  var LV = /^N[1-5]$/, pageLv = activeWrap && activeWrap.getAttribute('data-level'), pick = null, lastLv = null;
-  if (!LV.test(pageLv || '')) pageLv = null;
-  try { pick = localStorage.getItem('jp_sb_lv'); lastLv = (JSON.parse(localStorage.getItem('jp_up') || 'null') || {}).lv; } catch (e) {}
-  if (!LV.test(pick || '')) pick = null;
-  function showLv(lv) {
-    sidebar.querySelectorAll('.sb-panel').forEach(function (p) { p.classList.toggle('on', p.getAttribute('data-level') === lv); });
-    sidebar.querySelectorAll('.sb-tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lv') === lv ? 'true' : 'false'); });
-  }
-  if (!LV.test(lastLv || '')) lastLv = null;
-  var curLevel = pageLv || pick || lastLv;
-  showLv(curLevel || 'N5');
-  sidebar.addEventListener('click', function (e) {
-    var b = e.target.closest('.sb-tabs button');
-    if (!b) return;
-    var lv = b.getAttribute('data-lv');
-    curLevel = lv; showLv(lv);
-    try { localStorage.setItem('jp_sb_lv', lv); } catch (x) {}
-    topRow();
-    if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: pageLv || '' });
-  });
-  // Top row: mixed practice of the level shown below ("continue" when it is the one last
-  // practised — quiz.js keeps jp_up), and the streak.
-  function topRow() {
-    try {
-      var days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {};
-      var clv = curLevel, been = !!clv && clv === lastLv;
-      var dk = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
-      var sk = 0, d = new Date();
-      if (!days[dk(d)]) d.setDate(d.getDate() - 1);
-      while (days[dk(d)]) { sk++; d.setDate(d.getDate() - 1); }
-      var row = sidebar.querySelector('.sb-today'), B = function (zh, en) { return '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>'; };
-      if (!row || !(clv || sk)) return;
+  // Nowhere in particular (the home page): practice is what readers come for.
+  if (!activeWrap && wraps.length) activeWrap = sidebar.querySelector('.nav-group-wrap[data-level="practice"]') || sidebar.querySelector('.nav-group-wrap[data-level="N5"]') || wraps[0];
+  // Continue row: the level last practised (quiz.js keeps jp_up), else this page's; the streak.
+  try {
+    var up0 = JSON.parse(localStorage.getItem('jp_up') || 'null') || {}, days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {};
+    var wl = activeWrap && activeWrap.getAttribute('data-level'), clv = up0.lv || (/^N[1-5]$/.test(wl || '') ? wl : null);
+    var dk = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
+    var sk = 0, d = new Date();
+    if (!days[dk(d)]) d.setDate(d.getDate() - 1);
+    while (days[dk(d)]) { sk++; d.setDate(d.getDate() - 1); }
+    var row = sidebar.querySelector('.sb-today'), B = function (zh, en) { return '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>'; };
+    if (row && (clv || sk)) {
       if (clv) row.href = '${SITE_PATH}' + (/^\\/zh\\//.test(location.pathname) ? 'zh/' : '') + clv.toLowerCase() + '-practice/';
-      row.firstChild.innerHTML = '<b>' + (clv ? (been ? B('继续练习 · ', 'Continue · ') : B('开始做题 · ', 'Start · ')) + clv : B('开始做题', 'Start practising')) + '</b><small>' +
-        (sk ? B('连续 ' + sk + ' 天', sk + '-day streak') : been ? B('今天还没做', 'Not started today') : B('每题都有解析', 'Every answer explained')) + '</small>';
-    } catch (e) {}
-  }
-  topRow();
-  // The lessons open on a lesson page only; 专题 on its own pages.
-  wraps.forEach(function(w){
-    var here = w === activeWrap && (!pageLv || !!(item && w.contains(item)));
-    w.classList.toggle('here', here); setExpanded(w, here);
-  });
+      row.firstChild.innerHTML = '<b>' + (clv ? B('继续练习 · ', 'Continue · ') + clv : B('开始做题', 'Start practising')) + '</b><small>' +
+        (sk ? B('连续 ' + sk + ' 天', sk + '-day streak') : clv ? B('今天还没做', 'Not started today') : B('选一个级别', 'Pick a level')) + '</small>';
+    }
+  } catch (e) {}
+  wraps.forEach(function(w){ setExpanded(w, w === activeWrap); });
   wraps.forEach(function(w){
     var btn = w.querySelector('.nav-group');
     if (btn) btn.addEventListener('click', function(){ setExpanded(w, !w.classList.contains('expanded')); });
@@ -3653,20 +3601,6 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     if (window.gaEvent) window.gaEvent('lesson_answer_open', { sec: sec, page: location.pathname });
   }, true);
 
-  // A skill's tabs wider than the screen (phones): bring the current one into view.
-  document.addEventListener('DOMContentLoaded', function () {
-    var t = document.querySelector('.sk-tabs'), c = t && t.querySelector('[aria-current]');
-    if (c && t.scrollWidth > t.clientWidth) t.scrollLeft = c.offsetLeft - t.offsetLeft - (t.clientWidth - c.offsetWidth) / 2;
-  });
-
-  // Sidebar closed: the logo shows only at the top of the page (CSS .pg-scrolled).
-  var atTop = null, topMark = function () {
-    var t = window.scrollY < 12;
-    if (t !== atTop) { atTop = t; document.documentElement.classList.toggle('pg-scrolled', !t); }
-  };
-  window.addEventListener('scroll', topMark, { passive: true });
-  topMark();
-
   // Phone top bar: where you are (links to the level overview), the tool
   // buttons, and it slides away while scrolling down.
   var mbar = document.getElementById('m-bar');
@@ -3679,11 +3613,8 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       var span = fl && item.querySelector('.lang-' + fl);
       var label = (span || item).textContent.replace(/\\s+/g, ' ').trim().replace(/^(\\d+)(?=\\S)/, '$1 ');
       mt.textContent = (lvl && /^N[1-5]$/.test(lvl) && label.indexOf(lvl) !== 0 ? lvl + ' · ' : '') + label;
-      var over = (lvl && sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]')) || (activeWrap && activeWrap.querySelector('a[href]'));
-      mt.href = over && over.pathname !== location.pathname ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
-    } else if (atMix) {
-      mt.innerHTML = lvl + ' · <span class="lang-zh">练习题</span><span class="lang-en">Practice</span>';
-      mt.href = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]').getAttribute('href');
+      var over = activeWrap && activeWrap.querySelector('a[href]');
+      mt.href = over && over !== item ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
     } else if (head) { mt.innerHTML = head.innerHTML; mt.href = head.getAttribute('href'); }
     // The AI script tag comes later in the page than this one.
     document.addEventListener('DOMContentLoaded', function () {
@@ -3756,7 +3687,7 @@ ${SETTINGS_SCRIPT}`;
     <h2><span class="lang-zh">做题备考</span><span class="lang-en">Practise for the JLPT</span></h2>
     <p class="home-practice-lead"><span class="lang-zh">按真题题型出的练习题、听力和计时模拟考。每题都讲清楚正确答案为什么对、每个错误选项错在哪；做错的题进错题本，过几天再考你。</span><span class="lang-en">Exam-style questions, listening and timed mock tests. Every question explains why the answer is right and what is wrong with each other option; missed ones come back a few days later.</span></p>
     <div class="table-scroll"><table class="practice-index">
-      <thead><tr><th scope="col"><span class="visually-hidden">Level</span></th>${practiceKinds.map((k) => { const name = `<span class="lang-zh">${k[1]}</span><span class="lang-en">${k[2]}</span>`; return `<th scope="col">${k[0] === "cards" ? name : `<a href="${SITE_PATH}${k[0]}/">${name}</a>`}</th>`; }).join("")}</tr></thead>
+      <thead><tr><th scope="col"><span class="visually-hidden">Level</span></th>${practiceKinds.map((k) => `<th scope="col"><span class="lang-zh">${k[1]}</span><span class="lang-en">${k[2]}</span></th>`).join("")}</tr></thead>
       <tbody>${QUIZ_LEVELS.filter((lv) => quizPages(lv).length).map((lv) => {
         const qs = loadQuizLevel(lv).qs, pages = quizPages(lv);
         // Each cell says how much is behind the link: questions, or test sets.
@@ -7945,24 +7876,13 @@ body:not(.has-ai) .nav-tool-ai {
 #sidebar.collapsed .nav-scroll {
   pointer-events: none;
 }
-/* The logo shares the top row with the sidebar button, so it stays in view while
-   the list scrolls. Sidebar closed: it stands at the top of the page and goes away
-   once the reader scrolls (text would run under it); phones have the top bar instead. */
-.nav-header { font-size: 1.1rem; font-weight: 700; color: var(--sidebar-heading); margin-left: .25rem; white-space: nowrap; transition: opacity var(--transition); }
-.nav-header a { display: flex; align-items: center; color: inherit; text-decoration: none; }
-.nav-header .seal-mark { margin-right: .5rem; }
-#sidebar:not(.collapsed) .nav-tools { border-bottom: 1px solid var(--sidebar-border); }
-#sidebar .nav-scroll .sb-today { margin-top: .6rem; }
-#sidebar.collapsed .nav-header { color: var(--text-strong); }
-html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden; pointer-events: none; }
-@media (max-width: 768px) {
-  #sidebar.collapsed .nav-header { display: none; }
-  /* Home: the top bar's title is the logo, in what six buttons leave of the row. */
-  #m-title:has(.seal-mark) { display: flex; align-items: center; }
-  #m-title .seal-mark { flex: none; margin-right: .3rem; }
-  #m-title .logo-tld { display: none; }
+.nav-header {
+  font-size: 1.2rem; font-weight: 700; color: var(--sidebar-heading);
+  padding: .8rem 1.2rem 1rem;
+  border-bottom: 1px solid var(--sidebar-border);
+  margin-bottom: .5rem;
+  white-space: nowrap;
 }
-@media (max-width: 380px) { #m-title .seal-mark { display: none; } }
 /* Accordion level header (a <button> spanning the row) */
 .nav-group {
   display: flex; align-items: center; justify-content: space-between; gap: .5rem;
@@ -8006,40 +7926,32 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .nav-sub .ns-p { flex: none; max-width: 70%; overflow: hidden; text-overflow: ellipsis; }
 #sidebar .nav-sub .ns-g { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; opacity: .75; font-size: .92em; }
 #sidebar.collapsed .nav-sub { display: none; }
-/* Home table: a column's name leads to that kind's page for all levels. */
-.practice-index thead a { color: inherit; text-decoration: none; }
-.practice-index thead a:hover { color: var(--ui); text-decoration: underline; }
-/* Sidebar: continue row, the reader's lists, the level buttons and the chosen
-   level's list, then 更多. */
+/* Sidebar by level (A/B nav, launched 2026-11-18): continue row, the reader's
+   lists, level tag + name, a row of the level's pages, then its lessons. */
 #sidebar .nav-group { font-size: .8rem; letter-spacing: .02em; text-transform: none; padding: .55rem 1.2rem .35rem; }
 #sidebar .nav-group-wrap + .nav-group-wrap { border-top: 1px solid var(--sidebar-border, var(--border)); }
 #sidebar .sb-today { display: flex; align-items: center; gap: .6rem; margin: .1rem .8rem .6rem; padding: .55rem .7rem; border-radius: var(--radius); background: var(--ui-soft); color: var(--sidebar-heading); text-decoration: none; font-size: .82rem; line-height: 1.35; }
 #sidebar .sb-today b { font-weight: 700; }
 #sidebar .sb-today small { display: block; color: var(--sidebar-text); font-size: .74rem; }
 #sidebar .sb-today .sb-go { margin-left: auto; font-size: 1.1rem; color: var(--ui); }
-#sidebar .sb-sec { margin-top: .5rem; border-top: 1px solid var(--sidebar-border, var(--border)); font-size: .7rem; letter-spacing: .06em; color: var(--sidebar-text); padding: .65rem 1.2rem .2rem; font-weight: 600; }
-#sidebar .sb-tabs { display: flex; gap: .25rem; padding: .3rem 1rem .5rem 1.2rem; }
-#sidebar .sb-tabs button { flex: 1; min-width: 0; padding: .42rem 0 .38rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: var(--radius-sm); background: none; color: var(--sidebar-text); font: 700 .74rem/1 system-ui, sans-serif; letter-spacing: .03em; cursor: pointer; }
-#sidebar .sb-tabs button:hover { border-color: var(--ui); color: var(--sidebar-heading); }
-#sidebar .sb-tabs [aria-pressed="true"], #sidebar .sb-tabs [aria-pressed="true"]:hover { color: var(--ui-on); background: var(--ui); border-color: var(--ui); }
-#sidebar .sb-panel { display: none; }
-#sidebar .sb-panel.on { display: block; }
-#sidebar .sb-k { display: block; padding: .38rem 1.2rem; font-size: .84rem; font-weight: 600; line-height: 1.4; color: var(--sidebar-heading); text-decoration: none; }
-#sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
-#sidebar .sb-k.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
-#sidebar .sb-panel .nav-group-wrap { display: none; }
-#sidebar .sb-panel .nav-group-wrap.here { display: block; margin-top: .4rem; border-top: 1px solid var(--sidebar-border, var(--border)); }
+#sidebar .sb-sec { font-size: .66rem; letter-spacing: .08em; color: var(--sidebar-text); opacity: .8; padding: .7rem 1.2rem .15rem; font-weight: 600; }
+#sidebar .sb-lvrow { display: inline-flex; align-items: center; gap: .5rem; }
+#sidebar .sb-lv { font: 700 .7rem/1 system-ui, sans-serif; letter-spacing: .04em; color: #16203a; border-radius: 3px; padding: .28em .4em .22em; }
+#sidebar [data-level="N5"] .sb-lv { background: #b9ecd0; }
+#sidebar [data-level="N4"] .sb-lv { background: #b8dcff; }
+#sidebar [data-level="N3"] .sb-lv { background: #ffe072; }
+#sidebar [data-level="N2"] .sb-lv { background: #ffbe94; }
+#sidebar [data-level="N1"] .sb-lv { background: #dcc2ff; }
+#sidebar .sb-lvname { font-weight: 600; color: var(--sidebar-heading); }
 #sidebar .sb-chips { display: flex; flex-wrap: wrap; gap: .3rem; padding: .25rem 1rem .5rem 1.2rem; }
 #sidebar .sb-chips a { font-size: .72rem; padding: .22rem .55rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: 999px; color: var(--sidebar-text); text-decoration: none; }
 #sidebar .sb-chips a:hover { border-color: var(--ui); color: var(--sidebar-heading); }
 #sidebar .sb-chips a.on { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
-#sidebar .sb-row { padding-bottom: .2rem; }
-#sidebar .sb-row a { font-size: .78rem; padding: .28rem .7rem; }
-#sidebar .sb-link { display: block; padding: .5rem 1.2rem .4rem; font-size: .8rem; font-weight: 700; color: var(--sidebar-heading); text-decoration: none; }
-#sidebar .sb-link:hover, #sidebar .sb-link.active { color: var(--ui); }
-#sidebar .sb-link + .nav-group-wrap { border-top: 1px solid var(--sidebar-border, var(--border)); }
+#sidebar .sb-mine { padding-top: .55rem; padding-bottom: .2rem; }
+#sidebar .sb-mine a { font-size: .78rem; padding: .28rem .7rem; }
+#sidebar .sb-lessons { font-size: .66rem; letter-spacing: .06em; color: var(--sidebar-text); opacity: .8; padding: .2rem 1.2rem .1rem; }
 #sidebar .sb-grp { margin: .5rem 1rem .1rem 1.2rem; padding-top: .45rem; border-top: 1px dashed var(--sidebar-border, var(--border)); font-size: .7rem; font-weight: 600; line-height: 1.35; color: var(--sidebar-heading); opacity: .85; }
-#sidebar .nav-group-items > .sb-grp:first-child { margin-top: .15rem; padding-top: .1rem; border-top: 0; }
+#sidebar .sb-lessons + .sb-grp { margin-top: .15rem; padding-top: .1rem; border-top: 0; }
 #sidebar .nav-group-items .nav-item { padding-top: .22rem; padding-bottom: .22rem; }
 
 /* Main */
@@ -8292,14 +8204,6 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .quiz-cta .quiz-cta-more { margin: .8rem 0 0; font-size: .88rem; color: var(--text-muted); }
 .quiz-cta .quiz-cta-more a { display: inline; padding: 0; border-radius: 0; background: none; color: var(--link); font-weight: 400; text-decoration: underline; }
 .nav-hub { margin: .2rem .6rem .6rem; font-weight: 600; }
-/* A skill's pages (词汇, 语法): tabs under the breadcrumb. */
-.sk-tabs { display: flex; align-items: center; gap: .2rem; margin: .3rem 0 1.4rem; border-bottom: 1px solid var(--border); overflow-x: auto; scrollbar-width: none; }
-.sk-tabs::-webkit-scrollbar { display: none; }
-.sk-tabs span { flex: none; margin-right: .5rem; font-size: .82rem; color: var(--text-muted); }
-.sk-tabs a { flex: none; padding: .5rem .8rem; font-size: .92rem; color: var(--text); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
-.sk-tabs a:hover { color: var(--ui); }
-@media (max-width: 768px) { .sk-tabs span { display: none; } .sk-tabs a { padding: .55rem .7rem; } }
-.sk-tabs a[aria-current] { color: var(--ui); font-weight: 700; border-bottom-color: var(--ui); }
 .quiz-link a, .ov-quiz a { display: inline-block; padding: .35em .95em; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); text-decoration: none; font-size: .92em; }
 .quiz-link a:hover, .ov-quiz a:hover { background: var(--ui); color: var(--ui-on); }
 .ov-quiz { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 1.2rem; }
