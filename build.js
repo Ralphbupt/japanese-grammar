@@ -22,12 +22,11 @@ const GRAMMAR_DIRS = [
 ];
 // Display names for non-level groups (sidebar header, breadcrumb, hub page).
 const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
-// Sidebar by level: each level's name and its row of pages ([kind, zh, en,
+// Sidebar: the pages every level has, one row each ([kind, zh, en,
 // path when not /{level}-{kind}/]); "cards" are grammar flashcards.
 // The browser extension's Chrome Web Store listing. Empty = not published yet: /extension/ is
 // built but noindex, out of the sitemap and the footer, and says so instead of an install button.
 const EXT_STORE_URL = "";
-const SB_LV_NAME = { N5: ["入门", "Beginner"], N4: ["初级", "Elementary"], N3: ["中级", "Intermediate"], N2: ["中高级", "Upper-intermediate"], N1: ["高级", "Advanced"] };
 const SB_KINDS = [["practice", "练习题", "Practice"], ["listening", "听力", "Listening"], ["reading", "阅读", "Reading"], ["vocabulary", "词汇", "Vocabulary"], ["mock-test", "模拟题", "Mock tests"],
   ["past-exam-grammar", "真题语法", "Past-test grammar", (l) => `jlpt-${l}-past-exam-grammar/`], ["cards", "语法卡片", "Grammar cards"], ["grammar-audio", "语法听读", "Grammar audio"]];
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
@@ -3077,20 +3076,20 @@ async function main() {
       if (/^lesson\d/.test(file.id)) html = LESSON_WORDS.page(file.id, group.label, md, html);
       lessonPages.push({ id: file.id, title, sidebarTitle, navTitle, html, jaTitle: jaTitle || shortTitle, filePath: file.path, grammarPoints, cleanPoints, cleanPointsEn, level: group.label, md, topLead, firstMeaningZh, topLeadEn, firstMeaningEn, lastMod: lessonLastMod, firstMod: lessonFirstMod, readingMin });
     }
-    // A level's panel: its pages one per row (overview first — the phone bar's
-    // title links to it), then its lessons, folded. The level buttons above the
-    // panels choose which one shows. The checklist is linked from the overview page.
+    // A level's panel: its pages one per row (语法课 = the overview page first — the
+    // phone bar's title links to it). The lesson list under them shows on lesson pages only
+    // (a collaborator's request, 12-16). The level buttons above the panels choose which one shows. The checklist is linked from the overview page.
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
       const row = (href, zh, en) => `<a class="sb-k" data-nav="chip" href="${SITE_PATH}${href}"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`;
-      const rows = row(`${L}/`, `${L} ${SB_LV_NAME[L][0]} · 总览`, `${L} overview`) +
-        SB_KINDS.map(([kind, zh, en, href]) => row(href ? href(l) : `${l}-${kind}/`, zh, en)).join("");
       const nLessons = groupItems.filter((x) => /data-target="lesson\d/.test(x)).length;
+      const rows = row(`${L}/`, `语法课 <span class="sb-n">${nLessons}</span>`, `Grammar lessons <span class="sb-n">${nLessons}</span>`) +
+        SB_KINDS.map(([kind, zh, en, href]) => row(href ? href(l) : `${l}-${kind}/`, zh, en)).join("");
       sidebarHtml.push(
         `<div class="sb-panel" data-level="${L}">
   ${rows}
   <div class="nav-group-wrap" data-level="${L}">
-    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">语法课</span><span class="lang-en">Grammar lessons</span> <span class="sb-n">${nLessons}</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
+    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 课文目录</span><span class="lang-en">${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
     <div class="nav-group-items">
       ${groupItems.filter((x) => !x.includes("_grammar_list/")).map((x) => {
         // N5 / N4: a small heading where each block of lessons starts (lesson-groups.js).
@@ -3558,7 +3557,10 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   }
   topRow();
   // The lessons open on a lesson page only; 专题 on its own pages.
-  wraps.forEach(function(w){ setExpanded(w, w === activeWrap && (!pageLv || !!(item && w.contains(item)))); });
+  wraps.forEach(function(w){
+    var here = w === activeWrap && (!pageLv || !!(item && w.contains(item)));
+    w.classList.toggle('here', here); setExpanded(w, here);
+  });
   wraps.forEach(function(w){
     var btn = w.querySelector('.nav-group');
     if (btn) btn.addEventListener('click', function(){ setExpanded(w, !w.classList.contains('expanded')); });
@@ -7994,7 +7996,8 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-k { display: block; padding: .3rem 1.2rem .3rem calc(1.2rem - 3px); border-left: 3px solid transparent; font-size: .8rem; line-height: 1.4; color: var(--sidebar-heading); text-decoration: none; }
 #sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
 #sidebar .sb-k.on { color: var(--sidebar-hover-text); background: var(--ui-soft); border-left-color: var(--ui); font-weight: 600; }
-#sidebar .sb-panel .nav-group { font-weight: 400; padding: .3rem 1.2rem; }
+#sidebar .sb-panel .nav-group-wrap { display: none; }
+#sidebar .sb-panel .nav-group-wrap.here { display: block; margin-top: .4rem; border-top: 1px solid var(--sidebar-border, var(--border)); }
 #sidebar .sb-n { color: var(--sidebar-text); font-size: .9em; margin-left: .2rem; }
 #sidebar .sb-chips { display: flex; flex-wrap: wrap; gap: .3rem; padding: .25rem 1rem .5rem 1.2rem; }
 #sidebar .sb-chips a { font-size: .72rem; padding: .22rem .55rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: 999px; color: var(--sidebar-text); text-decoration: none; }
