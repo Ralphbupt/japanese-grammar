@@ -25,19 +25,34 @@ const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
 // The browser extension's Chrome Web Store listing. Empty = not published yet: /extension/ is
 // built but noindex, out of the sitemap and the footer, and says so instead of an install button.
 const EXT_STORE_URL = "";
-// Sidebar: what a level has, by skill — the way the test and its readers divide it (a
-// collaborator's outline, 2026-12-16). Each row: path, name, then the other ways into the same
-// skill at its right. {l} = n5, {L} = N5; `only` = the levels that have the page. A new page goes
-// beside its skill, not into a row of its own. Mixed practice is the 开始做题 row at the top.
+// What a level has, by skill — the way the test and its readers divide it (a collaborator's
+// outline, 2026-12-16). The sidebar shows the skills only, one row each; the pages of a skill that
+// has several (`pages`) switch between each other with a row of tabs at their top (skillTabs()).
+// {l} = n5, {L} = N5; `only` = the levels that have the page. A new page goes into its skill's
+// `pages`, not into the sidebar. Mixed practice is the 开始做题 row at the top.
 const SB_KINDS = [
-  { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", more: [["{l}-vocabulary-list/", "单词表", "List"], ["{l}-kanji/", "汉字", "Kanji", ["N5", "N4"]]] },
-  { href: "{L}/", zh: "语法", en: "Grammar", more: [["{l}-cards/", "卡片", "Cards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "考点", "Exam"]] },
-  { href: "{l}-listening/", zh: "听力", en: "Listening", more: [] },
-  { href: "{l}-reading/", zh: "阅读", en: "Reading", more: [] },
-  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", more: [] },
-  { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests", more: [] },
-  { href: "jlpt-past-papers/", zh: "真题", en: "Past papers", more: [] },
+  { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
+  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
+  { href: "{l}-listening/", zh: "听力", en: "Listening" },
+  { href: "{l}-reading/", zh: "阅读", en: "Reading" },
+  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking" },
+  { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests" },
+  { href: "jlpt-past-papers/", zh: "真题", en: "Past papers" },
 ];
+const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
+const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
+// The tabs of a skill's pages, under the breadcrumb; the same links leave the page's flat link row.
+function skillTabs(id, lang, html) {
+  const L = "N" + ((id.match(/^(?:jlpt-)?n([1-5])-/i) || id.match(/^N([1-5])$/) || [])[1] || ""), en = lang.code === "en";
+  const k = L.length === 2 && SB_KINDS.find((x) => sbPages(x, L).some((m) => m[0] === id));
+  if (!k) return html;
+  const pages = sbPages(k, L), base = SITE_PATH + lang.dir;
+  const tabs = `<nav class="sk-tabs" aria-label="${L} ${en ? k.en : k.zh}"><span>${L} ${en ? k.en : k.zh}</span>${pages.map((m) => `<a data-nav="tab" href="${base}${m[0]}/"${m[0] === id ? ' aria-current="page"' : ""}>${en ? m[2] : m[1]}</a>`).join("")}</nav>`;
+  const at = html.indexOf("</nav>", html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")));
+  if (at < 0) throw new Error(`skillTabs: no breadcrumb on ${id}`);
+  html = html.slice(0, at + 6) + "\n  " + tabs + html.slice(at + 6);
+  return html.replace(/<p class="(?:quiz-nav|ov-quiz)">.*?<\/p>/s, (row) => pages.reduce((r, m) => r.replace(new RegExp(`<a [^>]*href="${base}${m[0]}/"[^>]*>.*?</a>\\s*`, "s"), ""), row));
+}
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
 // Hand-written per-page <title>s (and optional descriptions) — see seo-titles.js.
 const SEO_TITLES = require("./seo-titles");
@@ -947,7 +962,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
   document.addEventListener('click', function(e) {
-    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href]');
+    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href]');
     if (!a) return;
     var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
@@ -1937,6 +1952,7 @@ function writeLangPage(id, lang, html) {
       ? html.replace(/<meta charset="[^"]*">/i, (m) => `${m}\n${meta}`)
       : html.replace(/<head>/i, `<head>\n${meta}`);
   }
+  html = skillTabs(id, lang, html);
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
   let out = ldGraph(iconize(html));
   if (id === "jlpt-test-tips") out = out.replace(/<\/body>/i, () => `<script>${fs.readFileSync(path.join(__dirname, "site", "tips-level.js"), "utf-8")}</script>\n</body>`);
@@ -3090,9 +3106,8 @@ async function main() {
     // (a collaborator's request, 12-16). The level buttons above the panels choose which one shows. The checklist is linked from the overview page.
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
-      // data-nav "chip" = a page of this level (it lights up there); "all" = one page for every level.
-      const link = (cls, href, zh, en) => `<a${cls} data-nav="${/\{l\}/i.test(href) ? "chip" : "all"}" href="${SITE_PATH}${href.replace("{l}", l).replace("{L}", L)}"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`;
-      const rows = SB_KINDS.map((k) => `<div class="sb-r">${link(' class="sb-k"', k.href, k.zh, k.en)}${k.more.filter((m) => !m[3] || m[3].includes(L)).map((m) => link(' class="sb-x"', m[0], m[1], m[2])).join("")}</div>`).join("\n  ");
+      // data-p: the pages this row stands for (it lights up on all of them).
+      const rows = SB_KINDS.map((k) => `<a class="sb-k" data-nav="chip" data-p="${/\{l\}/i.test(k.href) ? [sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0])].join(" ") : ""}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span></a>`).join("\n  ");
       sidebarHtml.push(
         `<div class="sb-panel" data-level="${L}">
   ${rows}
@@ -3462,11 +3477,11 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // A level's own page (n3-reading, n3-vocabulary-list, jlpt-n3-past-exam-grammar …).
   var pl = (path.match(/\\/(?:jlpt-)?n([1-5])-/) || [])[1], curLv = pl ? 'N' + pl : null;
   // Mark the current entry: a lesson, a hub, or a page in a level's row (.on).
-  var item = slug ? (sidebar.querySelector('.sb-panel [data-nav="chip"][href$="/' + slug + '/"]')
+  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"]')
           || sidebar.querySelector('a[data-target="' + slug + '"]')
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
           || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
-  if (item) item.classList.add(item.closest('.sb-chips, .sb-r') ? 'on' : 'active');
+  if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
   // Mixed practice has no row: the 开始做题 row is that page.
   var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
@@ -3524,7 +3539,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     var lvl = (path.match(/\\/(N[1-5])(?=\\b|\\/|_)/) || [])[1] || (slug && (slug.match(/^(N[1-5])/) || [])[1]);
     if (lvl) {
       activeWrap = sidebar.querySelector('.nav-group-wrap[data-level="' + lvl + '"]');
-      var ov = sidebar.querySelector('.sb-r [href$="/' + lvl + '/"]');
+      var ov = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]');
       if (ov) ov.classList.add('on');
     }
   }
@@ -3638,6 +3653,12 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     if (window.gaEvent) window.gaEvent('lesson_answer_open', { sec: sec, page: location.pathname });
   }, true);
 
+  // A skill's tabs wider than the screen (phones): bring the current one into view.
+  document.addEventListener('DOMContentLoaded', function () {
+    var t = document.querySelector('.sk-tabs'), c = t && t.querySelector('[aria-current]');
+    if (c && t.scrollWidth > t.clientWidth) t.scrollLeft = c.offsetLeft - t.offsetLeft - (t.clientWidth - c.offsetWidth) / 2;
+  });
+
   // Sidebar closed: the logo shows only at the top of the page (CSS .pg-scrolled).
   var atTop = null, topMark = function () {
     var t = window.scrollY < 12;
@@ -3658,11 +3679,11 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       var span = fl && item.querySelector('.lang-' + fl);
       var label = (span || item).textContent.replace(/\\s+/g, ' ').trim().replace(/^(\\d+)(?=\\S)/, '$1 ');
       mt.textContent = (lvl && /^N[1-5]$/.test(lvl) && label.indexOf(lvl) !== 0 ? lvl + ' · ' : '') + label;
-      var over = (lvl && sidebar.querySelector('.sb-r [href$="/' + lvl + '/"]')) || (activeWrap && activeWrap.querySelector('a[href]'));
-      mt.href = over && over !== item ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
+      var over = (lvl && sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]')) || (activeWrap && activeWrap.querySelector('a[href]'));
+      mt.href = over && over.pathname !== location.pathname ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
     } else if (atMix) {
       mt.innerHTML = lvl + ' · <span class="lang-zh">练习题</span><span class="lang-en">Practice</span>';
-      mt.href = sidebar.querySelector('.sb-r [href$="/' + lvl + '/"]').getAttribute('href');
+      mt.href = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]').getAttribute('href');
     } else if (head) { mt.innerHTML = head.innerHTML; mt.href = head.getAttribute('href'); }
     // The AI script tag comes later in the page than this one.
     document.addEventListener('DOMContentLoaded', function () {
@@ -8008,16 +8029,9 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-tabs [aria-pressed="true"][data-lv="N1"] { background: #dcc2ff; }
 #sidebar .sb-panel { display: none; }
 #sidebar .sb-panel.on { display: block; }
-#sidebar .sb-r { display: flex; align-items: baseline; gap: .1rem; padding-right: .7rem; }
-#sidebar .sb-r a { color: var(--sidebar-text); text-decoration: none; line-height: 1.4; white-space: nowrap; border-radius: var(--radius-sm); }
-#sidebar .sb-r .sb-k { flex: 1 1 auto; padding: .36rem .2rem .36rem 1.2rem; font-size: .84rem; font-weight: 600; color: var(--sidebar-heading); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
-#sidebar .sb-r .sb-x { flex: none; padding: .3rem .32rem; font-size: .74rem; }
-/* English names are wider: three of them go under the skill's name. */
-body.lang-en #sidebar .sb-r:has(.sb-x + .sb-x + .sb-x) { flex-wrap: wrap; padding-left: calc(1.2rem - .32rem); }
-body.lang-en #sidebar .sb-r:has(.sb-x + .sb-x + .sb-x) .sb-k { flex-basis: 100%; margin-left: calc(.32rem - 1.2rem); padding-bottom: .05rem; }
-#sidebar .sb-r a:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
-#sidebar .sb-r a.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 0 0 0 1px var(--ui); }
-#sidebar .sb-r .sb-k.on { box-shadow: inset 3px 0 0 var(--ui); }
+#sidebar .sb-k { display: block; padding: .38rem 1.2rem; font-size: .84rem; font-weight: 600; line-height: 1.4; color: var(--sidebar-heading); text-decoration: none; }
+#sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
+#sidebar .sb-k.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar .sb-panel .nav-group-wrap { display: none; }
 #sidebar .sb-panel .nav-group-wrap.here { display: block; margin-top: .4rem; border-top: 1px solid var(--sidebar-border, var(--border)); }
 #sidebar .sb-chips { display: flex; flex-wrap: wrap; gap: .3rem; padding: .25rem 1rem .5rem 1.2rem; }
@@ -8283,6 +8297,14 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .quiz-cta .quiz-cta-more { margin: .8rem 0 0; font-size: .88rem; color: var(--text-muted); }
 .quiz-cta .quiz-cta-more a { display: inline; padding: 0; border-radius: 0; background: none; color: var(--link); font-weight: 400; text-decoration: underline; }
 .nav-hub { margin: .2rem .6rem .6rem; font-weight: 600; }
+/* A skill's pages (词汇, 语法): tabs under the breadcrumb. */
+.sk-tabs { display: flex; align-items: center; gap: .2rem; margin: .3rem 0 1.4rem; border-bottom: 1px solid var(--border); overflow-x: auto; scrollbar-width: none; }
+.sk-tabs::-webkit-scrollbar { display: none; }
+.sk-tabs span { flex: none; margin-right: .5rem; font-size: .82rem; color: var(--text-muted); }
+.sk-tabs a { flex: none; padding: .5rem .8rem; font-size: .92rem; color: var(--text); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
+.sk-tabs a:hover { color: var(--ui); }
+@media (max-width: 768px) { .sk-tabs span { display: none; } .sk-tabs a { padding: .55rem .7rem; } }
+.sk-tabs a[aria-current] { color: var(--ui); font-weight: 700; border-bottom-color: var(--ui); }
 .quiz-link a, .ov-quiz a { display: inline-block; padding: .35em .95em; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); text-decoration: none; font-size: .92em; }
 .quiz-link a:hover, .ov-quiz a:hover { background: var(--ui); color: var(--ui-on); }
 .ov-quiz { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 1.2rem; }
