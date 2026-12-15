@@ -97,7 +97,7 @@ Scores are scaled for item difficulty, not a plain count of right answers, so th
 ## 什么时候考、怎么报名||Test Dates and Registration
 
 :::zh
-- **考试日期**：每年 7 月和 12 月，一般是当月第一个星期日。海外有些城市一年只考一次（只在 7 月或只在 12 月）。下一场预定在 **2027 年 7 月 4 日**，日期、报名和备考计划见 [2027 年 7 月 JLPT](/jlpt-july-2027/)。
+- **考试日期**：每年 7 月和 12 月，一般是当月第一个星期日。海外有些城市一年只考一次（只在 7 月或只在 12 月）。下一场预定在 **2027 年 7 月 4 日**。在日本，N1、N2 在上午考（9:10 开考），N3、N4、N5 在下午考（15:10 开考）；各级各科的考试时间、报名时间和出成绩时间见 [JLPT 考试时间速查](/jlpt-july-2027/#考试时间速查)。
 - **在日本考**：在 JEES 的官方报名网站 **MyJLPT** 上网报名，7 月考试一般 3 月到 4 月报名，12 月考试一般 8 月到 9 月报名。
 - **在中国大陆考**：在教育部教育考试院的 JLPT 报名网站报名。
 - **在其他国家和地区考**：通过当地的主办机构报名，各地机构名单在 [jlpt.jp](https://www.jlpt.jp/) 上能查到（这个网站从 2026 年 11 月底起暂时关闭，恢复前请直接看当地主办机构的网站）。热门城市的考场经常很快报满，开放报名后尽早报。
@@ -105,7 +105,7 @@ Scores are scaled for item difficulty, not a plain count of right answers, so th
 报名时间和费用每个国家都不一样，以当地主办机构的公告为准。
 :::
 :::en
-- **Test dates**: every July and December, usually the first Sunday of the month. Some cities outside Japan hold it only once a year (July only or December only). The next test is expected on **4 July 2027**; dates, registration and a study plan are on the [July 2027 JLPT](/jlpt-july-2027/) page.
+- **Test dates**: every July and December, usually the first Sunday of the month. Some cities outside Japan hold it only once a year (July only or December only). The next test is expected on **4 July 2027**. In Japan, N1 and N2 sit in the morning (starting 9:10) and N3, N4 and N5 in the afternoon (starting 15:10); every section's times, registration and results dates are in the [JLPT test times at a glance](/jlpt-july-2027/#考试时间速查).
 - **In Japan**: apply online on JEES's official site **MyJLPT** — usually March–April for the July test and August–September for December.
 - **In mainland China**: apply on the JLPT registration site of the National Education Examinations Authority.
 - **Elsewhere**: apply through your local host institution; the list is on [jlpt.jp](https://www.jlpt.jp/) (temporarily closed since late November 2026 — until it is back, go straight to your local host's site). Popular test centres fill up fast, so register as soon as applications open.
@@ -197,14 +197,14 @@ For jobs and university or graduate study in Japan, N2 is often the minimum and 
 
 :::zh
 - [JLPT 成绩查询：什么时候出分、怎么查、成绩单怎么看](/jlpt-results/)
-- [2027 年 7 月 JLPT：考试日期、报名时间和备考计划](/jlpt-july-2027/)
+- [JLPT 考试时间：2027 年 7 月 4 日，各级时间安排、报名时间和备考计划](/jlpt-july-2027/)
 - [JLPT 估分器](/jlpt-score-calculator/)
 - [JLPT 真题与官方样题下载](/jlpt-past-papers/)
 - [专题：易混语法对比](/guides/)
 :::
 :::en
 - [JLPT results: release dates, how to check, and how to read your score report](/jlpt-results/)
-- [July 2027 JLPT: test date, registration and a study plan](/jlpt-july-2027/)
+- [JLPT July 2027: test date, test times by level, registration and a study plan](/jlpt-july-2027/)
 - [JLPT score calculator](/jlpt-score-calculator/)
 - [JLPT past papers and official sample tests](/jlpt-past-papers/)
 - [Guides: confusable grammar comparisons](/guides/)

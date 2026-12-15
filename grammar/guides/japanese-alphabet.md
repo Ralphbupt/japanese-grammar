@@ -5,7 +5,7 @@
 
 **私はコーヒーを飲みます。**（我喝咖啡。）——「私」「飲」是汉字，「コーヒー」是片假名，「は」「を」「みます」是平假名。
 
-这一页给出带罗马字的平假名表、片假名表（每行都能点 🔊 跟读），讲清三种文字的分工、几个特殊的发音规则，以及最快的记法。
+这一页讲清三种文字的分工、几个特殊的发音规则和最快的记法，也附了带罗马字的平假名表、片假名表。想要每个假名都能点着听、还能做认假名小测验的五十音图，去 [五十音图：平假名片假名对照表](/lesson00/)。
 :::
 :::en
 **Japanese doesn't have one alphabet — it uses three scripts together**: **hiragana** (ひらがな, 46 basic characters), **katakana** (カタカナ, also 46) and **kanji** (漢字, about 2,000 in everyday use). Hiragana and katakana are phonetic — each character is one syllable — so they're the closest thing Japanese has to an alphabet; kanji carry meaning and mostly came from Chinese. An ordinary sentence uses all three:
@@ -235,6 +235,13 @@ Many look the same or similar (Japan uses mostly traditional forms, simplified d
 :::
 :::en
 For your first few days, yes — then switch to kana as soon as you can. Books, signs, websites and the JLPT don't use romaji, and romaji can't show distinctions like long vowels and small っ reliably.
+:::
+
+:::zh
+<div class="next-step"><p class="ns-h">下一步</p><a class="ns-a" href="/lesson01/"><b>N5 第 1 课：判断句与助词基础</b><span>です、は和が——第一句完整的日语</span></a><a class="ns-a" href="/zh/n5-practice/?play=chal"><b>做 5 道 N5 题试试</b><span>今日挑战，2 分钟，不用注册</span></a></div>
+:::
+:::en
+<div class="next-step"><p class="ns-h">Next step</p><a class="ns-a" href="/lesson01/"><b>N5 lesson 1: basic sentences and particles</b><span>です, は and が: your first full Japanese sentence</span></a><a class="ns-a" href="/n5-practice/?play=chal"><b>Try 5 N5 questions</b><span>Today's challenge, 2 minutes, no sign-up</span></a></div>
 :::
 
 ## 讨论||Discussion

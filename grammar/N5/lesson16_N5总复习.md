@@ -1,11 +1,11 @@
-# Lesson 16 – N5 补充语法与总复习||N5 Supplementary Grammar & Review
+# Lesson 16 – 程度・同时与 N5 总复习 — すぎる/やすい・にくい/ながら/方||Degree, “While” & N5 Review — すぎる/やすい・にくい/ながら/方
 
 :::zh
-N5 阶段的总复习课，把前面没单独讲的零散语法（**疑问词 + か / も / でも**、**〜すぎる**、**〜やすい / 〜にくい**、**〜ながら**）一次性串起来，并对整个 N5 范围做总盘点。学完这一课，就有资格去刷 N5 真题了。
+N5 阶段的总复习课。前半讲五个接在动词ます形词干上的常用说法：程度（**〜すぎる** 太……、**〜やすい / 〜にくい** 容易／难……）、同时（**〜ながら** 一边……一边……）、方法（**〜方** ……的做法），外加 **疑问词 + か / も / でも**（什么都、谁也不）；后半对整个 N5 范围做总盘点。学完这一课，就可以去做 N5 的整套题了。
 :::
 
 :::en
-The N5 review lesson, weaving together loose ends (**question words + か / も / でも**, **〜すぎる**, **〜やすい / 〜にくい**, **〜ながら**) and a full N5 review. Finish this and you're ready to grind N5 mock exams.
+The N5 review lesson. The first half covers five everyday patterns, most of them built on the verb's ます-stem: degree (**〜すぎる** too much, **〜やすい / 〜にくい** easy / hard to), doing two things at once (**〜ながら**), how to do something (**〜方**), plus **question words + か / も / でも** (anything, nobody). The second half is a checklist of everything in N5. Finish this and you're ready for full N5 practice tests.
 :::
 
 ## 1. 疑问词 + か/も/でも||1. Question Words + か/も/でも

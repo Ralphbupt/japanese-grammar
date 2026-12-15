@@ -1,4 +1,4 @@
-# 2027 年 7 月 JLPT：考试日期、报名时间和备考计划||July 2027 JLPT: Test Date, Registration and a Study Plan
+# JLPT 考试时间：2027 年 7 月 4 日，各级时间安排、报名时间和备考计划||JLPT July 2027: Test Date, Test Times by Level, Registration and a Study Plan
 
 :::zh
 2027 年第 1 回日本语能力测试（JLPT）预定在 **2027 年 7 月 4 日（星期日）** 举行。这个日期是台湾的主办方预告的，也符合"7 月第一个星期日"的惯例；日本的主办方 JEES 和国际交流基金会还没有公布 2027 年的日程、报名时间和费用（本页内容核对于 2026 年 12 月 11 日，官方公布后更新）。
@@ -9,6 +9,43 @@
 The first JLPT of 2027 is expected on **Sunday, July 4, 2027**. That date was pre-announced by the host institution in Taiwan and matches the usual first Sunday of July; JEES (the organiser in Japan) and the Japan Foundation have not yet published the 2027 schedule, registration period or fee (this page was checked on December 11, 2026 and will be updated when they do).
 
 Until the official schedule is out, this page gathers what can be relied on: last year's registration dates and fee for the same test (a good guide), who can register in Japan, sections and pass marks for each level, and a study plan from now to July.
+:::
+
+## 考试时间速查||Test Times at a Glance
+
+:::zh
+- **下一次考试**：2027 年 7 月 4 日（星期日，预定），之后是 2027 年 12 月的第一个星期日。JLPT 每年考两次：7 月和 12 月的第一个星期日。
+- **N1、N2 考试时间**：上午。8:30–9:10 入场，9:10 开考；N1 大约 13:00 考完，N2 大约 12:50 考完。
+- **N3、N4、N5 考试时间**：下午。14:30–15:10 入场，15:10 开考；N3 大约 19:10 考完，N4 大约 18:45，N5 大约 18:20。
+- **报名时间**：2027 年 7 月这一场还没公布；去年 7 月那一场在日本是 3 月 17 日 – 4 月 7 日，海外大致在 3 月到 4 月。
+- **出成绩时间**：7 月的考试一般 8 月下旬可以上网查分，9 月下旬寄成绩单。刚考完的 2026 年 12 月考试，2027 年 1 月下旬可以查分，2 月下旬寄出成绩单。
+
+| 级别 | 上午 / 下午 | 入场 | 言语知识（文字・词汇） | 言语知识（语法）・阅读 | 听力 |
+|------|------|------|------|------|------|
+| N1 | 上午 | 8:30–9:10 | 9:10–11:20（与语法・阅读同一场，110 分钟） | ← 同一场 | 11:50–13:00（55 分钟） |
+| N2 | 上午 | 8:30–9:10 | 9:10–11:15（与语法・阅读同一场，105 分钟） | ← 同一场 | 11:45–12:50（50 分钟） |
+| N3 | 下午 | 14:30–15:10 | 15:10–16:00（30 分钟） | 16:20–17:45（70 分钟） | 18:15–19:10（40 分钟） |
+| N4 | 下午 | 14:30–15:10 | 15:10–15:55（25 分钟） | 16:15–17:25（55 分钟） | 17:55–18:45（35 分钟） |
+| N5 | 下午 | 14:30–15:10 | 15:10–15:50（20 分钟） | 16:10–17:05（40 分钟） | 17:35–18:20（30 分钟） |
+
+表里是日本国内考场 2026 年两次考试（7 月、12 月）的时间，出自 JEES 的考试实施通知（核对于 2026 年 12 月 15 日）；每段时间包括发卷和说明的时间，括号里的分钟数是实际答题时间。2027 年的时间表还没有公布，公布后在这里更新。**中国大陆和其他海外考点**按当地主办机构的安排，入场和开考时间以准考证为准。开考后迟到，第一科不能进场；第二科起虽然能考，但不计分，算不合格。
+:::
+:::en
+- **Next test**: Sunday, July 4, 2027 (expected), then the first Sunday of December 2027. The JLPT is held twice a year, on the first Sunday of July and of December.
+- **N1 and N2 times**: morning. Entry 8:30–9:10, test starts 9:10; N1 ends around 13:00, N2 around 12:50.
+- **N3, N4 and N5 times**: afternoon. Entry 14:30–15:10, test starts 15:10; N3 ends around 19:10, N4 around 18:45, N5 around 18:20.
+- **Registration**: not yet announced for July 2027; for July 2026 it ran March 17 – April 7 in Japan, and roughly March to April overseas.
+- **Results**: for a July test, online in late August and mailed in late September. For the December 2026 test just taken: online in late January 2027, mailed in late February.
+
+| Level | AM / PM | Entry | Language Knowledge (Vocabulary) | Language Knowledge (Grammar) & Reading | Listening |
+|------|------|------|------|------|------|
+| N1 | Morning | 8:30–9:10 | 9:10–11:20 (one sitting with grammar & reading, 110 min) | ← same sitting | 11:50–13:00 (55 min) |
+| N2 | Morning | 8:30–9:10 | 9:10–11:15 (one sitting with grammar & reading, 105 min) | ← same sitting | 11:45–12:50 (50 min) |
+| N3 | Afternoon | 14:30–15:10 | 15:10–16:00 (30 min) | 16:20–17:45 (70 min) | 18:15–19:10 (40 min) |
+| N4 | Afternoon | 14:30–15:10 | 15:10–15:55 (25 min) | 16:15–17:25 (55 min) | 17:55–18:45 (35 min) |
+| N5 | Afternoon | 14:30–15:10 | 15:10–15:50 (20 min) | 16:10–17:05 (40 min) | 17:35–18:20 (30 min) |
+
+These are the times at test sites in Japan for both 2026 tests (July and December), from JEES's test announcements (checked December 15, 2026). Each slot includes handing out papers and instructions; the minutes in brackets are answering time. The 2027 timetable hasn't been published; this page will be updated when it is. **Overseas sites, mainland China included,** follow their local host's schedule: your test voucher has the entry and start times. If you arrive after the test starts, you can't sit the first section; from the second section on you may sit it, but it isn't scored and counts as a fail.
 :::
 
 ## 日期一览||Key Dates

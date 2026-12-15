@@ -1122,6 +1122,7 @@ const DAY_TO_LESSON = {
 // lists): a reader starting N5 cannot read 判断句・は/が・基礎助詞 yet (a reader's note,
 // 2026-12-14). Taken from the English side of each page's H1 ("# 中文||English"), cut
 // short where it is long; filled as the pages are read. Chinese pages keep the Japanese.
+const { LESSON_GROUPS, POINT_TOPICS } = require("./lesson-groups");
 const EN_TITLES = {};
 function navEn(h1) {
   let t = (String(h1).split("||")[1] || "").replace(/^Lesson\s+\d+\s*[–—-]\s*/i, "").trim();
@@ -1134,10 +1135,13 @@ function navEn(h1) {
 // its list of patterns after the dash and a long bracket, so most fit on one or two lines.
 // The fuller name stays in previous / next, the breadcrumb and the overviews.
 const SIDE_EN_FIX = {
+  lesson04: "The て-form 1: Making It",
+  lesson05: "The て-form 2: Using It",
   lesson06: "The ない-form & “Must”",
+  lesson09: "Conditionals 1: と・ば",
+  lesson10: "Conditionals 2: たら・なら",
   lesson08: "Adjectives & Comparison",
   lesson13: "Conjecture: でしょう・そうだ",
-  lesson31: "〜すぎる / 〜やすい・にくい",
   "ai-japanese-speaking-prompts": "AI Speaking Prompts",
   "japanese-conjunctions": "Japanese Conjunctions",
   "jlpt-past-papers": "JLPT Past Papers",
@@ -1199,40 +1203,40 @@ const JA_TITLES = {
   "aida-ni-vs-uchi-ni": "あいだ vs あいだに vs うちに",
   "japanese-conjunctions": "接続詞 — だから・それで・そこで",
   lesson00: "五十音図（参考）",
-  lesson01: "判断句・は/が・基礎助詞",
-  lesson02: "核心助詞 — に・で・へ・と・から・まで",
+  lesson01: "名詞文と助詞① — です/は/が",
+  lesson02: "助詞② — を/に/で/へ/と/から/まで",
   lesson03: "動詞分類とます形",
-  lesson04: "て形（最重要な動詞活用）",
-  lesson05: "て形応用 — ている・てください・てもいい",
+  lesson04: "て形① — 作り方と基本用法",
+  lesson05: "て形② — ている/てください/てもいい",
   lesson06: "ない形と義務表現",
-  lesson07: "た形・経験・列挙表現",
+  lesson07: "た形と経験・列挙表現",
   lesson08: "形容詞活用と比較表現",
-  lesson09: "条件表現 — と・ば",
-  lesson10: "条件表現 — たら・なら",
+  lesson09: "条件表現① — と/ば",
+  lesson10: "条件表現② — たら/なら",
   lesson11: "可能形と受身形",
   lesson12: "意向形と願望表現",
-  lesson13: "推測 — でしょう・かもしれない・そうだ",
-  lesson14: "様態 — ようだ・らしい・みたいだ・っぽい",
-  lesson15: "N5補充文法 — ことができる・のだ・のに",
-  lesson16: "N5補充文法＋総復習",
-  lesson18: "使役形 — させる・させてあげる",
-  lesson19: "受身形詳解・使役受身形",
+  lesson13: "推測表現 — でしょう/かもしれない/そうだ",
+  lesson14: "様態表現 — ようだ/らしい/みたいだ",
+  lesson15: "説明・理由・時間 — のだ/ので/とき",
+  lesson16: "程度・同時 — すぎる/ながら＋総復習",
+  lesson18: "使役形 — させる/させてあげる",
+  lesson19: "受身形と使役受身形 — られる/させられる",
   lesson20: "授受表現 — あげる/もらう/くれる",
-  lesson21: "ように系列 — ようにする/ようになる",
-  lesson22: "ことにする/ことになる/はずだ",
-  lesson23: "ばかり/ところだ/てしまう",
-  lesson24: "ておく/てある/て以来/にかけて",
-  lesson25: "という/ということ/というより",
-  lesson26: "わけだ/ものだ",
-  lesson27: "敬語入門 — 尊敬語",
-  lesson28: "敬語入門 — 謙譲語",
-  lesson29: "敬語実用 — 商務シーン",
+  lesson21: "「ように」表現 — ようにする/ようになる",
+  lesson22: "決定・予定 — ことにする/ことになる/はずだ",
+  lesson23: "動作の段階 — ばかり/ところだ/てしまう",
+  lesson24: "準備と結果状態 — ておく/てある/たまま",
+  lesson25: "引用・定義 — という/ということ/といえば",
+  lesson26: "説明・感慨 — わけだ/ものだ",
+  lesson27: "敬語① — 尊敬語",
+  lesson28: "敬語② — 謙譲語",
+  lesson29: "敬語③ — ビジネス場面",
   lesson34: "N4文法総復習",
-  lesson30: "〜ても/〜てほしい/〜ていく・てくる",
-  lesson31: "〜すぎる/〜やすい・にくい/〜ことはない",
-  lesson17: "N5補充文法② — がある・に行く・のが好き",
-  lesson32: "引用・思考・比況 — と思う・かどうか・のように",
-  lesson33: "時間と場面 — あいだ・までに・場合は",
+  lesson30: "譲歩・希望・変化 — ても/てほしい/ていく",
+  lesson31: "程度・難易・複合動詞 — すぎる/やすい/出す",
+  lesson17: "存在・好み・限定 — がある/だけ",
+  lesson32: "思考・比況・命令 — と思う/かどうか/なさい",
+  lesson33: "時間と場面 — あいだ/までに/場合は",
   lesson35: "N3書面助詞 — において/に対して",
   lesson36: "書面助詞② — に関して/にとって/に基づいて",
   lesson37: "原因・理由 — おかげで/せいで/からには",
@@ -1314,7 +1318,7 @@ const LESSON_KEYWORDS = {
   lesson12: "意向形, つもり, 予定, たい, volitional form, intention, desire, JLPT N5",
   lesson13: "でしょう, かもしれない, そうだ, 推測, conjecture, hearsay, JLPT N5",
   lesson14: "ようだ, らしい, みたいだ, っぽい, 様態, appearance, seems like, JLPT N5",
-  lesson15: "ことができる, のだ, のに, ので, N5補充, supplementary grammar, JLPT N5",
+  lesson15: "ことができる, のだ, のに, ので, 前に, とき, ために, reason, contrast, time clauses, JLPT N5",
   lesson16: "N5文法, N5 grammar review, 総復習, すぎる, やすい, にくい, ながら, JLPT N5",
   lesson18: "使役形, させる, させてあげる, させてもらう, causative, JLPT N4",
   lesson19: "受身形, 使役受身形, させられる, passive, causative passive, JLPT N4",
@@ -3086,7 +3090,11 @@ async function main() {
     <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="sb-lvrow"><span class="sb-lv">${L}</span><span class="sb-lvname"><span class="lang-zh">${SB_LV_NAME[L][0]}</span><span class="lang-en">${SB_LV_NAME[L][1]}</span></span></span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
     <div class="nav-group-items">
       <div class="sb-chips">${chips}</div><div class="sb-lessons"><span class="lang-zh">语法课</span><span class="lang-en">Grammar lessons</span></div>
-      ${groupItems.filter((x) => !x.includes("_grammar_list/")).join("\n      ")}
+      ${groupItems.filter((x) => !x.includes("_grammar_list/")).map((x) => {
+        // N5 / N4: a small heading where each block of lessons starts (lesson-groups.js).
+        const id = (x.match(/data-target="([^"]+)"/) || [])[1], g = (LESSON_GROUPS[L] || []).find((g) => g.ids[0] === id);
+        return g ? `<div class="sb-grp"><span class="lang-zh">${escT(g.zh)}</span><span class="lang-en">${escT(g.en)}</span></div>\n      ${x}` : x;
+      }).join("\n      ")}
     </div>
   </div>`
       );
@@ -3797,14 +3805,14 @@ ${SETTINGS_SCRIPT}`;
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>jpnotes — Free JLPT N5–N1 Grammar, Practice Tests & Listening</title>
+<title>jpnotes.dev — Free JLPT N5–N1 Grammar, Practice Tests & Listening</title>
 <meta name="description" content="Free JLPT N5–N1 grammar lessons, listening practice and mock tests: examples with audio, explanations for every answer, Anki decks. No sign-up. 中文版免费。">
 <meta name="keywords" content="Japanese grammar, JLPT N2, N5, N4, N3, 日语语法, 日本語文法, grammar notes, spaced repetition, 语法笔记">
 <link rel="canonical" href="${SITE}">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="jpnotes — Free JLPT N5–N1 Grammar, Practice Tests & Listening">
+<meta property="og:title" content="jpnotes.dev — Free JLPT N5–N1 Grammar, Practice Tests & Listening">
 <meta property="og:description" content="Free JLPT N5–N1 practice questions, listening with audio, timed mock tests and grammar lessons. Every answer explained, no sign-up.">
 <meta property="og:url" content="${SITE}">
 <meta property="og:image" content="${SITE}og-image.png">
@@ -3815,7 +3823,7 @@ ${SETTINGS_SCRIPT}`;
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="jpnotes — Free JLPT N5–N1 Grammar, Practice Tests & Listening">
+<meta name="twitter:title" content="jpnotes.dev — Free JLPT N5–N1 Grammar, Practice Tests & Listening">
 <meta name="twitter:description" content="Free JLPT N5–N1 practice questions, listening, mock tests and grammar lessons. Every answer explained.">
 <meta name="twitter:image" content="${SITE}og-image.png">
 
@@ -3844,10 +3852,22 @@ ${SETTINGS_SCRIPT}`;
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "jpnotes",
-  "alternateName": ["jpnotes.dev", "jp notes", "JPNotes", "Japanese Grammar Notes", "日语语法笔记"],
+  "name": "jpnotes.dev",
+  "alternateName": ["jpnotes", "jp notes", "JPNotes", "日语语法笔记"],
   "url": "${SITE}",
-  "inLanguage": ["en", "zh-CN"]
+  "inLanguage": ["en", "zh-CN"],
+  "publisher": { "@id": "${SITE}#org" }
+},
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "${SITE}#org",
+  "name": "jpnotes.dev",
+  "alternateName": "jpnotes",
+  "url": "${SITE}",
+  "logo": "${SITE}favicon-192.png",
+  "email": "hello@jpnotes.dev",
+  "sameAs": ["https://podcast.jpnotes.dev/", "https://github.com/Ralphbupt"]
 }]
 </script>
 
@@ -3856,7 +3876,7 @@ ${SETTINGS_SCRIPT}`;
 <link rel="icon" href="${SITE_PATH}favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="${SITE_PATH}apple-touch-icon.png">
 <link rel="manifest" href="${SITE_PATH}manifest.json">
-<link rel="alternate" type="application/rss+xml" title="Japanese Grammar Notes RSS" href="${SITE}feed.xml">
+<link rel="alternate" type="application/rss+xml" title="jpnotes.dev RSS" href="${SITE}feed.xml">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14141e" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -4071,7 +4091,7 @@ ${AI_SCRIPT}
     } else if (cleanPointsEn.length === 1) {
       lessonTitle = `${cleanPointsEn[0]} — JLPT ${lessonLevel} Japanese Grammar Explained with Examples`;
     } else {
-      lessonTitle = `${enTitle} | JLPT ${lessonLevel} Japanese Grammar Notes`;
+      lessonTitle = `${enTitle} | JLPT ${lessonLevel} Grammar | jpnotes.dev`;
     }
     // Prefer the lesson's hand-written :::en lead as the unique hook, then
     // fall back to the first Meaning section's :::en content. Whichever we get is
@@ -4173,7 +4193,7 @@ ${AI_SCRIPT}
   ]
 }]
 </script>
-<link rel="alternate" type="application/rss+xml" title="Japanese Grammar Notes RSS" href="${SITE}feed.xml">
+<link rel="alternate" type="application/rss+xml" title="jpnotes.dev RSS" href="${SITE}feed.xml">
 <link rel="icon" href="${SITE_PATH}favicon.ico" sizes="32x32">
 <link rel="icon" href="${SITE_PATH}favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="${SITE_PATH}favicon-192.png" type="image/png" sizes="192x192">
@@ -4463,6 +4483,18 @@ ${AI_SCRIPT}
 .overview-title { font-size: .95rem; font-weight: 600; color: var(--text-strong); }
 .overview-points { display: flex; flex-wrap: wrap; gap: .3rem; }
 .grammar-pill { font-size: .75rem; background: var(--chip-bg); color: var(--text-muted); padding: .15rem .5rem; border-radius: var(--radius-sm); }
+.ov-group { display: flex; align-items: baseline; gap: .55rem; margin: 1.6rem 0 0; font-size: 1rem; color: var(--text-strong); }
+.ov-group-n { flex: none; width: 1.45rem; height: 1.45rem; border-radius: 50%; background: var(--ui-soft); color: var(--ui); font-size: .78rem; font-weight: 700; line-height: 1.45rem; text-align: center; }
+.ov-group + .overview-grid { margin: .7rem 0 0; }
+.ov-topics-lead { color: var(--text-muted); font-size: .9rem; margin: .4rem 0 1rem; }
+.ov-topics { margin: 0 0 2.5rem; }
+.ov-topics > div { display: grid; grid-template-columns: 11.5rem 1fr; gap: .2rem 1rem; padding: .7rem 0; border-top: 1px solid var(--border); }
+.ov-topics dt { font-weight: 600; font-size: .92rem; color: var(--text-strong); padding-top: .2rem; }
+.ov-topics dd { margin: 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.ov-topics a { display: inline-flex; align-items: baseline; gap: .35rem; font-size: .88rem; padding: .22rem .6rem; border: 1px solid var(--border); border-radius: 999px; background: var(--card-bg); color: var(--text-strong); text-decoration: none; }
+.ov-topics a:hover { border-color: var(--ui); color: var(--ui); }
+.ov-topic-n { font-size: .7rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .ov-topics > div { grid-template-columns: 1fr; } }
 .overview-table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: .9rem; }
 .overview-table th { background: var(--word-bg); font-weight: 600; padding: .5rem .8rem; text-align: left; border: 1px solid var(--border); }
 .overview-table td { padding: .4rem .8rem; border: 1px solid var(--border); }
@@ -4495,14 +4527,14 @@ ${AI_SCRIPT}
       },
       zh: {
         title: `JLPT ${level} 语法清单 | ${lessons.length} 课 ${totalPoints}+ 语法点速查 - 日语 ${level} 语法总结`,
-        desc: `日语 JLPT ${level} 全部语法点速查清单，系统覆盖 ${lessons.length} 课、${totalPoints}+ 语法点的接续规则、含义用法、例句与易错辨析。免费 JLPT ${level} 备考笔记，适合零基础系统学习与考前冲刺复习，每课均含练习题与答案。`,
+        desc: `JLPT ${level} 语法总览：${lessons.length} 课、${totalPoints}+ 个语法点按课排好，每个点有接续、意思、带发音的例句和易混语法辨析；配套 ${level} 练习题、听力和限时模拟题，免费，不用注册。`,
         name: `JLPT ${level} 语法清单`, home: "jpnotes.dev", keywords: LEVEL_KEYWORDS[level],
       },
     };
     const ovOgImage = `${SITE}${level}/og-image.png`;
 
     // Lesson cards: each shows day, title, grammar points, link
-    const cardsHtml = lessons.map(l => {
+    const lessonCard = (l) => {
       const lessonMatch = l.id.match(/^lesson(\d+)/);
       const dayLabel = lessonMatch ? `Lesson ${lessonMatch[1]}` : l.id;
       const points = (l.cleanPoints || []).slice(0, 4);
@@ -4516,7 +4548,31 @@ ${AI_SCRIPT}
         </div>
         ${pointsHtml}
       </a>`;
-    }).join("\n");
+    };
+    // N5 / N4: the lessons in their blocks (lesson-groups.js), so the level reads as six
+    // steps instead of seventeen names; other levels as one grid.
+    const ovGroups = LESSON_GROUPS[level];
+    if (ovGroups) {
+      const inGroup = new Set(ovGroups.flatMap((g) => g.ids));
+      const miss = lessons.filter((l) => !inGroup.has(l.id)).map((l) => l.id), gone = [...inGroup].filter((id) => !lessons.some((l) => l.id === id));
+      if (miss.length || gone.length) throw new Error(`lesson-groups.js ${level}: not in a group: ${miss.join(", ") || "—"}; no such lesson: ${gone.join(", ") || "—"}`);
+    }
+    const cardsHtml = ovGroups
+      ? ovGroups.map((g, k) => `<h3 class="ov-group"><span class="ov-group-n">${k + 1}</span><span class="lang-zh">${escT(g.zh)}</span><span class="lang-en">${escT(g.en)}</span></h3>
+  <div class="overview-grid">${g.ids.map((id) => lessonCard(lessons.find((l) => l.id === id))).join("\n")}</div>`).join("\n  ")
+      : `<div class="overview-grid">${lessons.map(lessonCard).join("\n")}</div>`;
+
+    // N5 / N4: the same grammar points sorted by what they are for; each links to its
+    // place in a lesson. A point can sit under more than one heading.
+    const topics = POINT_TOPICS[level];
+    const topicsHtml = topics ? `<h2 id="by-function"><span class="lang-zh">按功能查 ${level} 语法</span><span class="lang-en">${level} grammar by function</span></h2>
+  <p class="ov-topics-lead"><span class="lang-zh">课是按学习顺序排的；这里把同样的语法点按“用来表达什么”重新归了类，点一下跳到它在课里的位置。同一个语法点可能出现在两类里（比如 〜ために 既是目的也是意志）。</span><span class="lang-en">The lessons follow the order you learn them in. Here the same grammar points are sorted by what they express; each one opens its place in a lesson. A point can appear under two headings.</span></p>
+  <dl class="ov-topics">${topics.map((t) => `<div><dt><span class="lang-zh">${escT(t.zh)}</span><span class="lang-en">${escT(t.en)}</span></dt><dd>${t.items.map(([label, ref]) => {
+      const [id, k] = ref.split("#"), slug = k ? pointSlug(ref) : "";
+      if (!lessons.some((l) => l.id === id) || (k && !slug)) throw new Error(`lesson-groups.js ${level} "${t.zh}": ${ref} matches no lesson heading`);
+      const text = Array.isArray(label) ? `<span class="lang-zh">${escT(label[0])}</span><span class="lang-en">${escT(label[1])}</span>` : `<span lang="ja">${escT(label)}</span>`;
+      return `<a href="${SITE}${id}/${k ? "#" + encodeURI(slug) : ""}" data-ov-topic>${text}<span class="ov-topic-n">${+id.replace("lesson", "")}</span></a>`;
+    }).join("")}</dd></div>`).join("\n")}</dl>` : "";
 
     // Full grammar points table for fast lookup
     const tableRows = [];
@@ -4577,7 +4633,7 @@ ${AI_SCRIPT}
   ]
 }]
 </script>
-<link rel="alternate" type="application/rss+xml" title="Japanese Grammar Notes RSS" href="${SITE}feed.xml">
+<link rel="alternate" type="application/rss+xml" title="jpnotes.dev RSS" href="${SITE}feed.xml">
 <link rel="icon" href="${SITE_PATH}favicon.ico" sizes="32x32">
 <link rel="icon" href="${SITE_PATH}favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="${SITE_PATH}favicon-192.png" type="image/png" sizes="192x192">
@@ -4611,8 +4667,11 @@ ${sidebarMarkupHtml}
     <div class="level-stat"><strong>${totalPoints}+</strong><span><span class="lang-zh">语法点</span><span class="lang-en">points</span></span></div>
     <div class="level-stat"><strong><span class="lang-zh">免费</span><span class="lang-en">Free</span></strong><span><span class="lang-zh">双语笔记</span><span class="lang-en">bilingual</span></span></div>
   </div>
-  <h2><span class="lang-zh">分课目录</span><span class="lang-en">Lessons</span></h2>
-  <div class="overview-grid">${cardsHtml}</div>
+  <h2><span class="lang-zh">分课目录</span><span class="lang-en">Lessons</span></h2>${topicsHtml ? `
+  <p class="ov-topics-lead"><span class="lang-zh">${ovGroups.length} 个阶段，按顺序学。想按“原因、时间、程度、意志”这样的功能找语法点：<a href="#by-function" data-ov-jump>按功能查 ↓</a></span><span class="lang-en">${ovGroups.length} stages, in order. Looking for a grammar point by what it does — reason, time, degree, intention? <a href="#by-function" data-ov-jump>Grammar by function ↓</a></span></p>` : ""}
+  ${cardsHtml}
+  ${topicsHtml}${topicsHtml ? `
+  <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ov-topic],[data-ov-jump]');if(!a||!window.gaEvent)return;if(a.hasAttribute('data-ov-jump'))window.gaEvent('ov_topic_jump',{lv:'${level}'});else window.gaEvent('ov_topic',{lv:'${level}',to:(a.getAttribute('href').match(/lesson\\d+/)||[''])[0]});});</script>` : ""}
   ${tableHtml}
   ${siteFooterHtml}
 </main>
@@ -4942,7 +5001,7 @@ ${AI_SCRIPT}
   ]
 }]
 </script>
-<link rel="alternate" type="application/rss+xml" title="Japanese Grammar Notes RSS" href="${SITE}feed.xml">
+<link rel="alternate" type="application/rss+xml" title="jpnotes.dev RSS" href="${SITE}feed.xml">
 <link rel="icon" href="${SITE_PATH}favicon.ico" sizes="32x32">
 <link rel="icon" href="${SITE_PATH}favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="${SITE_PATH}favicon-192.png" type="image/png" sizes="192x192">
@@ -5768,7 +5827,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
   ]).replace(/</g, "\\u003c");
   const withAbout = (m, level, kind, en, bundle, url) => {
     const qs = quizSamples(kind, bundle);
-    return { ...m, about: quizSamplesHtml(qs, en, bundle) + quizAbout(level, kind, en, bundle), schema: quizSchema(level, kind, { ...m, lang: en ? "en" : "zh-Hans", home: en ? "Japanese Grammar Notes" : "日语语法笔记" }, url, quizSampleSchema(qs, en, level)) };
+    return { ...m, about: quizSamplesHtml(qs, en, bundle) + quizAbout(level, kind, en, bundle), schema: quizSchema(level, kind, { ...m, lang: en ? "en" : "zh-Hans", home: "jpnotes.dev" }, url, quizSampleSchema(qs, en, level)) };
   };
   // Counts in titles ("800+ Free Questions"): the pages ranking above ours name
   // their size (2026-11-27); rounded down so a few new questions don't churn titles.
@@ -5956,7 +6015,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
             about: { "@type": "Thing", name: "Japanese grammar" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE },
             audio: { "@type": "AudioObject", name: m.h1, contentUrl: /^https?:/.test(AUDIO_BASE) ? `${AUDIO_BASE}/${tr.src}` : `${SITE}${AUDIO_BASE.replace(/^\//, "")}/${tr.src}`, encodingFormat: "audio/mpeg", duration: iso, inLanguage: ["ja", en ? "en" : "zh-Hans"] } },
           { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-            { "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE },
+            { "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE },
             { "@type": "ListItem", position: 2, name: level, item: `${SITE}${level}/` },
             { "@type": "ListItem", position: 3, name: m.crumb, item: v.url }] },
         ]).replace(/</g, "\\u003c");
@@ -6080,7 +6139,7 @@ ${ga.tracks.ja ? `<script type="application/json" id="vl-ja">${JSON.stringify({ 
             teaches: items.slice(0, 30).map((it) => it.term).join(", "),
             about: { "@type": "Thing", name: "Japanese vocabulary" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
           { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-            { "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE },
+            { "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE },
             { "@type": "ListItem", position: 2, name: level, item: `${SITE}${level}/` },
             { "@type": "ListItem", position: 3, name: m.crumb, item: v.url }] },
         ]).replace(/</g, "\\u003c");
@@ -6186,7 +6245,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
             educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, learningResourceType: "Kanji list", teaches: rows.map((r) => r.k).join(""),
             about: { "@type": "Thing", name: "Kanji" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
           { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-            { "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE },
+            { "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE },
             { "@type": "ListItem", position: 2, name: level, item: `${SITE}${level}/` },
             { "@type": "ListItem", position: 3, name: m.crumb, item: v.url }] },
         ]).replace(/</g, "\\u003c");
@@ -6391,7 +6450,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 </section>`;
     const ckHubMeta = {
       en: {
-        title: "JLPT Listening Practice Online — Free N5 to N1 Audio Questions with Transcripts",
+        title: "JLPT Listening Practice: Free N5–N1 Audio with Transcripts",
         desc: `Free JLPT listening practice website: ${total} original recordings from N5 to N1, every item type, with transcripts, translations and explanations. No sign-up.`,
         h1: "JLPT Listening Practice", crumb: "Listening", nav: "",
         lead: "Choose your level. Listen, answer, then read the transcript and see why each option is right or wrong.",
@@ -6412,7 +6471,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         about: about(L),
         schema: JSON.stringify([
           { "@context": "https://schema.org", "@type": "LearningResource", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans", educationalLevel: "JLPT N5–N1", isAccessibleForFree: true, learningResourceType: "Listening practice", about: { "@type": "Thing", name: "Japanese language" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
-          { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
+          { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
         ]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
     }
@@ -6437,7 +6496,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         about: aboutFor(L),
         schema: JSON.stringify([
           { "@context": "https://schema.org", "@type": "LearningResource", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans", educationalLevel: "JLPT N5–N1", isAccessibleForFree: true, learningResourceType: resourceType, about: { "@type": "Thing", name: "Japanese language" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
-          { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
+          { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
         ]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
     }
@@ -6486,7 +6545,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
         body: `${wbCss}${wbSwitch("words", en)}<div id="wb-app" data-levels="${levelsSrc}"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
         about: "",
-        schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+        schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
     }
     console.log("  Generated dist/words/ (word list)");
@@ -6504,7 +6563,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
           ...m, nav: "", ogImage: "og-image.png", noindex: true,
           body: `<div id="jp-messages" style="margin-top:1rem"><p>${en ? "Loading…" : "加载中…"}</p></div>`,
           about: "",
-          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
       }
       console.log("  Generated dist/messages/");
@@ -6532,7 +6591,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
           ...m, nav: "", ogImage: "og-image.png", noindex: true,
           body: `${svCss}<div id="survey-app"><p>${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}survey.js?v=${svHash}" defer></script>`,
           about: "",
-          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
       }
       console.log("  Generated dist/survey/ (reader survey)");
@@ -6597,7 +6656,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       };
       for (const lang of PAGE_LANGS) {
         const en = lang.code === "en", L = lang.code, T = (zh, e) => (en ? e : zh), base = `${SITE_PATH}${lang.dir}`;
-        const crumbs = (v, extra) => JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, ...extra.map(([name, item], i) => ({ "@type": "ListItem", position: i + 2, name, item }))] },
+        const crumbs = (v, extra) => JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, ...extra.map(([name, item], i) => ({ "@type": "ListItem", position: i + 2, name, item }))] },
           ...(live && v.id === "extension" ? [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "jpnotes — JLPT Hover Dictionary & Furigana", applicationCategory: "BrowserApplication", operatingSystem: "Chrome", url: v.url, installUrl: EXT_STORE_URL, inLanguage: lang.htmlLang, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }] : [])]).replace(/</g, "\\u003c");
         // ── /extension/ ──
         const cta = `<div class="ext-cta ext-get">${live
@@ -6692,7 +6751,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
           ...m, nav: "", ogImage: "og-image.png", noindex: true,
           body: `${spCss}<div id="speak-app" data-audio="${AUDIO_BASE}"><p class="sp-hint sp-loading">${en ? "Loading…" : "加载中…"}</p></div><script src="${SPEAK_SRC}" defer></script>`,
           about: "",
-          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
       }
       console.log("  Generated dist/speak/ (invited)");
@@ -6723,7 +6782,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
         body: `${wbCss}${mgCss}${switcher("my-grammar", en)}<div id="mg-app" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-qrefs="${qrefsSrc}"><p class="mg-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}my-grammar.js?v=${mgHash}" defer></script>`,
         about: "",
-        schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+        schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
     }
     console.log("  Generated dist/my-grammar/ (grammar cards)");
@@ -6745,7 +6804,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
           ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
           body: `${wbCss}${wbSwitch("my-notes", en)}<p class="wb-muted" style="margin:.4rem 0 0"><a href="${SITE_PATH}${en ? "" : "zh/"}messages/">${en ? "Messages: replies to your posts and comments →" : "消息：别人对你的帖子、评论的回复 →"}</a></p><div id="jp-my-notes" data-index="${SITE_PATH}quiz/grammar-index.json" data-quiz="${SITE_PATH}quiz/{lv}.{lang}.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div>`,
           about: "",
-          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
       }
       console.log("  Generated dist/my-notes/ (notes)");
@@ -6783,7 +6842,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
           // The pages' own discussions are rows of the same list (notes.js reads data-pages); no JS: plain links.
           body: `${dCss}<div class="jp-nt jp-nt-page ds-board" id="discuss" data-nt="p:discuss" data-pages="${escD(JSON.stringify(dpages.map((id) => { const t = SEO_TITLES[id] || {}; return [id, ((en ? t.en : t.zh) || id).split(/ [—-] |[:：]/)[0]]; })))}" data-more="${escD(JSON.stringify(Object.keys(COMMENT_PAGES).filter((id) => !dpages.includes(id)).map((id) => [id, COMMENT_PAGES[id][lang.code] || id])))}"><div class="ds-pages">${cards}</div>${dsList ? `<ul class="ds-static">${dsList}</ul>` : ""}</div>`,
           about: "",
-          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+          schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
       }
       console.log(`  Generated dist/discuss/ (${dpages.length} pages with a discussion)`);
@@ -6803,7 +6862,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
               author: dsAuthor(th.by, en), inLanguage: lang.htmlLang,
               interactionStatistic: { "@type": "InteractionCounter", interactionType: "https://schema.org/CommentAction", userInteractionCount: rs.length },
               comment: rs.map((r) => ({ "@type": "Comment", text: String(r.b), datePublished: new Date(r.at).toISOString(), author: dsAuthor(r.by, en) })) },
-            { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: boardUrl }, { "@type": "ListItem", position: 3, name: th.ti, item: url }] },
+            { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: boardUrl }, { "@type": "ListItem", position: 3, name: th.ti, item: url }] },
           ];
           // Its own language only: the two boards are different conversations, so no hreflang pair and no language switch target.
           const lv = { id, url, htmlAttrs: ` data-force-lang="${lang.code}"`, hreflang: "" };
@@ -6838,7 +6897,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
         body: `${wbCss}${rvCss}${wbSwitch("review", en)}<div id="rv-app"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
         about: "",
-        schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: en ? "Japanese Grammar Notes" : "日语语法笔记", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+        schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
     }
     console.log("  Generated dist/review/ (review hub)");
@@ -7169,7 +7228,7 @@ Sitemap: ${SITE}sitemap.xml
   fs.writeFileSync(path.join(__dirname, "dist/feed.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Japanese Grammar Notes | 日语语法笔记</title>
+    <title>jpnotes.dev — Japanese Grammar Notes | 日语语法笔记</title>
     <link>${SITE}</link>
     <description>Free structured Japanese grammar notes from N5 to N1. Bilingual with examples and spaced repetition.</description>
     <language>ja</language>
@@ -7179,7 +7238,7 @@ ${rssItems.join("\n")}
 </rss>
 `, "utf-8");
 
-  fs.writeFileSync(path.join(__dirname, "dist/llms.txt"), `# Japanese Grammar Notes / 日语语法笔记
+  fs.writeFileSync(path.join(__dirname, "dist/llms.txt"), `# jpnotes.dev — Japanese Grammar Notes / 日语语法笔记
 
 > jpnotes.dev is a site for learning Japanese grammar for the JLPT, N5 to N1, free apart from one paid feature (AI speaking practice): ${totalLessons} lessons and ${totalPoints}+ grammar points, each with how it attaches, what it means, example sentences with furigana and audio, and how it differs from look-alike patterns — plus practice questions, timed mock tests and grammar flashcards. English pages at ${SITE}; Chinese copies of each page under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
 
@@ -7891,6 +7950,8 @@ body:not(.has-ai) .nav-tool-ai {
 #sidebar .sb-mine { padding-top: .55rem; padding-bottom: .2rem; }
 #sidebar .sb-mine a { font-size: .78rem; padding: .28rem .7rem; }
 #sidebar .sb-lessons { font-size: .66rem; letter-spacing: .06em; color: var(--sidebar-text); opacity: .8; padding: .2rem 1.2rem .1rem; }
+#sidebar .sb-grp { margin: .5rem 1rem .1rem 1.2rem; padding-top: .45rem; border-top: 1px dashed var(--sidebar-border, var(--border)); font-size: .7rem; font-weight: 600; line-height: 1.35; color: var(--sidebar-heading); opacity: .85; }
+#sidebar .sb-lessons + .sb-grp { margin-top: .15rem; padding-top: .1rem; border-top: 0; }
 #sidebar .nav-group-items .nav-item { padding-top: .22rem; padding-bottom: .22rem; }
 
 /* Main */
@@ -8056,6 +8117,12 @@ code {
   font-size: .88em;
 }
 pre code { background: none; padding: 0; }
+.next-step { margin: 2rem 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); }
+.next-step .ns-h { margin: 0 0 .6rem; font-size: .85rem; color: var(--text-muted); }
+.next-step .ns-a { display: block; padding: .7rem .9rem; margin-top: .5rem; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; color: var(--text-strong); }
+.next-step .ns-a:hover { border-color: var(--ui); background: var(--ui-soft); }
+.next-step .ns-a b { display: block; font-size: 1.02rem; }
+.next-step .ns-a span { display: block; font-size: .85rem; color: var(--text-muted); margin-top: .15rem; }
 pre.prompt { position: relative; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.75; padding-top: 2.3rem; }
 pre.prompt code { font-family: inherit; font-size: inherit; white-space: inherit; }
 .prompt-copy { position: absolute; top: .45rem; right: .5rem; font: inherit; font-size: .8rem; line-height: 1.4; padding: .15rem .7rem; border-radius: 12px; border: 1px solid var(--border, #ccc); background: var(--card-bg, transparent); color: var(--ui); cursor: pointer; }
@@ -8068,12 +8135,6 @@ pre.prompt code { font-family: inherit; font-size: inherit; white-space: inherit
 .gotit::before { content: "○ "; }
 .gotit-add::before { content: "＋ "; }
 .gotit-share::before { content: none; }
-.next-step { margin: 2rem 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); }
-.next-step .ns-h { margin: 0 0 .6rem; font-size: .85rem; color: var(--text-muted); }
-.next-step .ns-a { display: block; padding: .7rem .9rem; margin-top: .5rem; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; color: var(--text-strong); }
-.next-step .ns-a:hover { border-color: var(--ui); background: var(--ui-soft); }
-.next-step .ns-a b { display: block; font-size: 1.02rem; }
-.next-step .ns-a span { display: block; font-size: .85rem; color: var(--text-muted); margin-top: .15rem; }
 .gotit-add[aria-pressed="true"]::before { content: "✓ "; }
 .gl-go { text-decoration: none; color: var(--text-muted); font-size: .9em; padding: 0 .25rem; }
 .gl-go:hover { color: var(--ui); }

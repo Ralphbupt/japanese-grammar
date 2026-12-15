@@ -1,11 +1,29 @@
-# Lesson 15 – N5 补充语法（ことができる・のだ・のに・ので）||N5 Supplementary Grammar (ことができる・のだ・のに・ので)
+# Lesson 15 – 说明・原因・转折・时间 — のだ/ので/のに/前に/とき/ために||Explaining, Reasons, Contrast & Time — のだ/ので/のに/前に/とき/ために
 
 :::zh
-补充前面没有覆盖到的N5常用语法（总复习见下一课 Lesson 16）。
+前面十几课学的是动词、形容词怎么变形；这一课学怎么把两句话接起来：说明情况（〜のだ）、讲原因（〜ので／〜から、〜し）、表示转折（〜のに）、交代先后和时间（〜前に／〜後で、〜とき）、说明目的（〜ために），再加上能力和经验的两个正式说法（〜ことができる、〜ことがある）。总复习在下一课 Lesson 16。
 :::
 
 :::en
-Covers commonly used N5 grammar not yet addressed (the full review is the next lesson, Lesson 16).
+The lessons so far were about how verbs and adjectives change form. This one is about joining two clauses: explaining a situation (〜のだ), giving a reason (〜ので／〜から, 〜し), contrast (〜のに), order and time (〜前に／〜後で, 〜とき) and purpose (〜ために) — plus two more formal ways to talk about ability and experience (〜ことができる, 〜ことがある). The full review is the next lesson, Lesson 16.
+:::
+
+:::zh
+本课九个语法点分四块：
+
+- 能力与经验：1. 〜ことができる　2. 〜ことがある／〜ことはない
+- 说明・原因・转折：3. 〜のだ／〜んだ　4. 〜のに　5. 〜ので／〜から　6. 〜し
+- 时间：7. 〜前に／〜後で　9. 〜とき
+- 目的：8. 〜ために —— 和 Lesson 12 的意向形、〜つもりだ 一样，都是说“想做什么”的句型，可以放在一起记
+:::
+
+:::en
+The nine grammar points fall into four blocks:
+
+- Ability and experience: 1. 〜ことができる　2. 〜ことがある／〜ことはない
+- Explaining, reasons, contrast: 3. 〜のだ／〜んだ　4. 〜のに　5. 〜ので／〜から　6. 〜し
+- Time: 7. 〜前に／〜後で　9. 〜とき
+- Purpose: 8. 〜ために — like the volitional form and 〜つもりだ in Lesson 12, it says what someone means to do, so learn them together
 :::
 
 ## 本课单词表||Vocabulary

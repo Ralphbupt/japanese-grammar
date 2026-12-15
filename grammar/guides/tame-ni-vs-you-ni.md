@@ -290,14 +290,14 @@ Fill each blank with ために or ように.
 ## 相关课程||Related Lessons
 
 :::zh
-- [Lesson 15：N5 补充语法（ために 表目的）](/lesson15/)
+- [Lesson 15：说明・原因・转折・时间（ために 表目的）](/lesson15/)
 - [Lesson 21：ように系列 — ようにする・ようになる・ように](/lesson21/)
 - [Lesson 37：原因理由 — おかげで・せいで・ために](/lesson37/)
 - [Lesson 11：可能形与受身形](/lesson11/)
 - [N4 语法清单](/N4_grammar_list/)
 :::
 :::en
-- [Lesson 15: N5 extra grammar (ために for purpose)](/lesson15/)
+- [Lesson 15: explaining, reasons, contrast & time (ために for purpose)](/lesson15/)
 - [Lesson 21: the ように family — ようにする, ようになる, ように](/lesson21/)
 - [Lesson 37: cause and reason — おかげで, せいで, ために](/lesson37/)
 - [Lesson 11: potential and passive forms](/lesson11/)

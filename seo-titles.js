@@ -11,7 +11,9 @@
 module.exports = {
   lesson00: {
     en: "Hiragana & Katakana Chart (Gojūon) — Japanese Syllabary Basics",
-    zh: "五十音图（平假名・片假名）完整对照表 | 日语入门",
+    zh: "日语五十音图：平假名片假名对照表（罗马音・浊音・拗音）",
+    desc: "Hiragana and katakana chart with romaji: all basic kana, voiced sounds (dakuten / handakuten), yōon combinations like きゃ, plus long vowels, small っ, ん, and how the rows drive verb conjugation.",
+    descZh: "日语五十音图（50音图）完整对照表：平假名、片假名、浊音・半浊音、拗音，每个假名标罗马音；附长音、促音、拨音的发音规则，以及五十音和动词变形的关系。零基础入门，免费查阅。",
   },
   lesson01: {
     en: "です, は vs が (wa vs ga) — Basic Japanese Particles | JLPT N5",
@@ -485,13 +487,13 @@ module.exports = {
   },
   "japanese-alphabet": {
     en: "Japanese Alphabet: Hiragana & Katakana Charts with Romaji and Audio",
-    zh: "日语字母表：平假名、片假名、汉字 — 五十音图带罗马音和发音",
+    zh: "日语字母表：平假名、片假名、汉字有什么区别，各用在哪里",
     desc: "The Japanese alphabet explained: hiragana and katakana charts with romaji and audio for every row, dakuten and combined sounds, how kanji fit in, the rules for small っ, long vowels and は / へ / を, and how to learn kana in two weeks.",
-    descZh: "日语的\"字母\"一页看懂：平假名、片假名五十音图（带罗马音，每行可点发音跟读）、浊音和拗音、汉字怎么用、促音长音和助词は・へ・を的读法，以及两周记住假名的方法。",
+    descZh: "日语没有一个字母表，而是平假名、片假名、汉字三种文字一起用：它们各是什么、怎么分工、为什么一句话里三种都有，促音长音和助词は・へ・を的读法，以及两周记住假名的方法。",
     level: "N5",
   },
   "jlpt": {
-    en: "JLPT (Japanese-Language Proficiency Test) — N5–N1 Levels, Test Format, Pass Marks, Dates",
+    en: "What Is the JLPT? Levels N5–N1, Format, Pass Marks, Dates",
     zh: "JLPT 日本语能力考试是什么 — N5–N1 级别、题型、合格线、报名和出成绩时间",
     desc: "The JLPT explained: what N5, N4, N3, N2 and N1 mean, what's on the test and how long each part takes, pass marks, July and December test dates, registration (MyJLPT, overseas), results — and free practice for every level.",
     descZh: "日本语能力考试（JLPT）一页看懂：N5 到 N1 各是什么水平、考什么、每科多长时间、合格线和单科最低分、7 月和 12 月考试、怎么报名、什么时候出成绩，以及每一级的免费练习。",
@@ -547,35 +549,35 @@ module.exports = {
     level: "JLPT",
   },
   "jlpt-n2-past-exam-grammar": {
-    en: "JLPT N2 Grammar from Past Tests (2010–2026) — 247 Patterns by Frequency",
+    en: "JLPT N2 Grammar from Past Tests: 247 Patterns by Frequency",
     zh: "JLPT N2 历年真题语法（2010–2026）— 32 场真题考过的 247 个语法按次数排序",
     desc: "Every grammar pattern the 32 real JLPT N2 tests of 2010–2026 asked, most-tested first: form, meaning, the sittings it came up in, and a lesson for each.",
     descZh: "逐场统计 2010–2026 年 32 场 JLPT N2 真题语法题考过的 247 个语法，按次数排序：接续、意思、哪几次考过，并链接到讲解。N2 高频必考语法一页看完。",
     level: "N2",
   },
   "jlpt-n3-past-exam-grammar": {
-    en: "JLPT N3 Grammar from Past Tests (2010–2026) — 145 Patterns by Frequency",
+    en: "JLPT N3 Grammar from Past Tests: 145 Patterns by Frequency",
     zh: "JLPT N3 历年真题语法（2010–2026）— 31 场真题考过的 145 个语法按次数排序",
     desc: "Every grammar pattern the 31 real JLPT N3 tests of 2010–2026 asked, most-tested first: form, meaning, the sittings it came up in, and a lesson for each.",
     descZh: "逐场统计 2010–2026 年 31 场 JLPT N3 真题语法题考过的 145 个语法，按次数排序：接续、意思、哪几次考过，并链接到讲解。N3 高频必考语法一页看完。",
     level: "N3",
   },
   "jlpt-n1-past-exam-grammar": {
-    en: "JLPT N1 Grammar from Past Tests (2010–2026) — 294 Patterns by Frequency",
+    en: "JLPT N1 Grammar from Past Tests: 294 Patterns by Frequency",
     zh: "JLPT N1 历年真题语法（2010–2026）— 32 场真题考过的 294 个语法按次数排序",
     desc: "Every grammar pattern the 32 real JLPT N1 tests of 2010–2026 asked, most-tested first: form, meaning, the sittings it came up in, and a lesson for each.",
     descZh: "逐场统计 2010–2026 年 32 场 JLPT N1 真题语法题考过的 294 个语法，按次数排序：接续、意思、哪几次考过，并链接到讲解。N1 高频必考语法一页看完。",
     level: "N1",
   },
   "jlpt-n4-past-exam-grammar": {
-    en: "JLPT N4 Grammar from Past Tests — 96 Points from 10 Real Tests, by Frequency",
+    en: "JLPT N4 Grammar from Past Tests: 96 Points by Frequency",
     zh: "JLPT N4 历年真题语法 — 10 场真题考过的 96 个语法考点按次数排序",
     desc: "The grammar points 10 real JLPT N4 tests (2013–2025) asked — patterns, particle uses, conjunctions, forms — most-tested first, with form, meaning, sittings and lessons.",
     descZh: "逐场统计 10 场 JLPT N4 真题（2013–2025）语法题考过的 96 个考点（句型、助词用法、接续词、变形），按次数排序：接续、意思、哪几次考过，并链接到讲解。",
     level: "N4",
   },
   "jlpt-n5-past-exam-grammar": {
-    en: "JLPT N5 Grammar from Past Tests — 57 Points from 7 Real Tests, by Frequency",
+    en: "JLPT N5 Grammar from Past Tests: 57 Points by Frequency",
     zh: "JLPT N5 历年真题语法 — 7 场真题考过的 57 个语法考点按次数排序",
     desc: "The grammar points 7 real JLPT N5 tests (2012–2025) asked — patterns, particle uses, conjunctions, forms — most-tested first, with form, meaning, sittings and lessons.",
     descZh: "逐场统计 7 场 JLPT N5 真题（2012–2025）语法题考过的 57 个考点（句型、助词用法、接续词、变形），按次数排序：接续、意思、哪几次考过，并链接到讲解。",
@@ -595,10 +597,10 @@ module.exports = {
     level: "JLPT",
   },
   "jlpt-july-2027": {
-    en: "JLPT July 2027 (July 4): Test Date, Registration Period, Fee & Study Plan",
-    zh: "2027年7月JLPT（7月4日）— 考试时间、报名时间、报名费和备考计划",
-    desc: "The July 2027 JLPT is expected on Sunday, July 4. What is announced so far, last year's registration dates and fee in Japan, who can apply, section times and pass marks for N5–N1, and a study plan from January.",
-    descZh: "2027 年 7 月 JLPT 预定 7 月 4 日（星期日）：目前公布了什么、去年的报名时间和报名费、在日本报名的条件、各级别考试时长与合格线，以及从 1 月开始的备考计划。",
+    en: "JLPT July 2027 (July 4): Test Times by Level, Registration & Results Dates",
+    zh: "JLPT考试时间（2027年7月4日）：N1–N5各级时间安排、报名时间、出成绩时间",
+    desc: "JLPT July 2027 is expected on Sunday, July 4. N1 and N2 sit in the morning (start 9:10), N3–N5 in the afternoon (15:10): every section's times, registration and results dates, fee, pass marks and a study plan.",
+    descZh: "JLPT 下次考试 2027 年 7 月 4 日（星期日）。N1、N2 上午 9:10 开考，N3、N4、N5 下午 15:10 开考：各级各科考试时间、入场时间、报名时间、出成绩时间、报名费、合格线和备考计划。",
     level: "JLPT",
   },
   "ni-vs-de": {

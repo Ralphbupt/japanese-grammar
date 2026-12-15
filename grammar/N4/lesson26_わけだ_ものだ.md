@@ -1,4 +1,4 @@
-# Lesson 26 – わけだ・ものだ||わけだ・ものだ
+# Lesson 26 – 说明与感慨 — わけだ/ものだ||Explanation & Reflection — わけだ/ものだ
 
 ## 本课单词表||Vocabulary
 

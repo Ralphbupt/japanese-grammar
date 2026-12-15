@@ -281,7 +281,7 @@ Fill each blank with から or ので — choose the most natural one.
 ## 相关课程||Related Lessons
 
 :::zh
-- [Lesson 15：のだ・のに・ので / から 等 N5 补充语法](/lesson15/)
+- [Lesson 15：说明・原因・转折・时间（のだ・のに・ので / から）](/lesson15/)
 - [Lesson 02：から・まで（表示起点的から）](/lesson02/)
 - [Lesson 37：おかげで・せいで・からには 等原因表达](/lesson37/)
 - [Lesson 55：からこそ 等复合表达](/lesson55/)
@@ -291,7 +291,7 @@ Fill each blank with から or ので — choose the most natural one.
 - [N5 语法清单](/N5_grammar_list/)
 :::
 :::en
-- [Lesson 15: のだ, のに, ので / から and other N5 grammar](/lesson15/)
+- [Lesson 15: explaining, reasons, contrast & time (のだ, のに, ので / から)](/lesson15/)
 - [Lesson 02: から and まで (から as a starting point)](/lesson02/)
 - [Lesson 37: おかげで, せいで, からには and other reasons](/lesson37/)
 - [Lesson 55: からこそ and other compound expressions](/lesson55/)

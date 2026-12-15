@@ -1,4 +1,4 @@
-# Lesson 24 – ておく・てある・て以来||ておく・てある・て以来
+# Lesson 24 – 准备与结果状态 — ておく/てある/て以来/たまま||Preparation & Resulting States — ておく/てある/て以来/たまま
 
 ## 本课单词表||Vocabulary
 

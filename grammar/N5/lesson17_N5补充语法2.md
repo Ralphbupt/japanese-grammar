@@ -1,11 +1,23 @@
-# Lesson 17 – N5 补充语法②（がある・にいく・のが好き・くらい）||N5 Supplementary Grammar ② (がある・にいく・のが好き・くらい)
+# Lesson 17 – 存在・喜好・数量与限定 — がある/に行く/のが好き/くらい/だけ||Existence, Likes, Amounts & Limits — がある/に行く/のが好き/くらい/だけ
 
 :::zh
-补充N5阶段尚未覆盖的基础语法：存在表达、目的移动、动词名词化、大约数量、部分列举和限定表达。
+六个 N5 天天用到的基础句型，分三块：有什么、去做什么（〜がある／〜がいる、〜に行く）；喜欢和擅长做什么（〜のが好き／上手）；说数量和范围（〜くらい 大约、〜や〜など 等等、〜だけ 只）。
 :::
 
 :::en
-Supplementary N5 grammar not yet covered: existence expressions, purpose of movement, verb nominalization, approximation, partial listing, and limitation.
+Six basic N5 patterns you use every day, in three blocks: what there is and what you go to do (〜がある／〜がいる, 〜に行く); what you like and are good at doing (〜のが好き／上手); amounts and limits (〜くらい about, 〜や〜など and so on, 〜だけ only).
+:::
+
+:::zh
+- 存在与移动：1. 〜がある／〜がいる　2. 〜に行く／〜に来る／〜に帰る
+- 喜好与能力：3. 〜のが好き／上手／下手／得意／苦手
+- 数量与范围：4. 〜くらい／〜ぐらい　5. 〜や〜（など）　6. 〜だけ
+:::
+
+:::en
+- Existence and movement: 1. 〜がある／〜がいる　2. 〜に行く／〜に来る／〜に帰る
+- Likes and ability: 3. 〜のが好き／上手／下手／得意／苦手
+- Amounts and limits: 4. 〜くらい／〜ぐらい　5. 〜や〜（など）　6. 〜だけ
 :::
 
 ## 本课单词表||Vocabulary
