@@ -1,64 +1,26 @@
 # Lesson 00 – 五十音图（参考速查）||The Japanese Syllabary (Reference Chart)
 
 :::zh
-学语法之前的基础工具，随时查阅。
+学语法之前的基础工具，随时查阅。点表里的假名就能听发音，点行名听整行；表上方可以切换平假名・片假名，也可以先关掉罗马音自测。背得差不多了，去下面的[认假名小测验](#kana-quiz)检查一遍。
 :::
 :::en
-A foundational reference before diving into grammar. Keep this handy for quick lookups.
+A foundational reference before diving into grammar. Tap any kana in the charts to hear it, or a row label to hear the whole row; switch each chart between hiragana and katakana, or hide the romaji to test yourself. When they feel familiar, check yourself with the [kana quiz](#kana-quiz) below.
 :::
 
 ---
 
 ## 清音（基本50音）||Seion — Basic 50 Sounds
 
-:::zh
+```kana
+seion
 ```
-        あ段(a)  い段(i)  う段(u)  え段(e)  お段(o)
-        ─────   ─────   ─────   ─────   ─────
-あ行:    あ(a)   い(i)   う(u)   え(e)   お(o)
-か行:    か(ka)  き(ki)  く(ku)  け(ke)  こ(ko)
-さ行:    さ(sa)  し(shi) す(su)  せ(se)  そ(so)
-た行:    た(ta)  ち(chi) つ(tsu) て(te)  と(to)
-な行:    な(na)  に(ni)  ぬ(nu)  ね(ne)  の(no)
-は行:    は(ha)  ひ(hi)  ふ(fu)  へ(he)  ほ(ho)
-ま行:    ま(ma)  み(mi)  む(mu)  め(me)  も(mo)
-や行:    や(ya)          ゆ(yu)          よ(yo)
-ら行:    ら(ra)  り(ri)  る(ru)  れ(re)  ろ(ro)
-わ行:    わ(wa)                          を(wo)
-拨音:    ん(n)
-```
-:::
-
-:::en
-```
-        あ段(a)  い段(i)  う段(u)  え段(e)  お段(o)
-        ─────   ─────   ─────   ─────   ─────
-あ行:    あ(a)   い(i)   う(u)   え(e)   お(o)
-か行:    か(ka)  き(ki)  く(ku)  け(ke)  こ(ko)
-さ行:    さ(sa)  し(shi) す(su)  せ(se)  そ(so)
-た行:    た(ta)  ち(chi) つ(tsu) て(te)  と(to)
-な行:    な(na)  に(ni)  ぬ(nu)  ね(ne)  の(no)
-は行:    は(ha)  ひ(hi)  ふ(fu)  へ(he)  ほ(ho)
-ま行:    ま(ma)  み(mi)  む(mu)  め(me)  も(mo)
-や行:    や(ya)          ゆ(yu)          よ(yo)
-ら行:    ら(ra)  り(ri)  る(ru)  れ(re)  ろ(ro)
-わ行:    わ(wa)                          を(wo)
-Nasal:   ん(n)
-```
-:::
 
 ---
 
 ## 浊音・半浊音||Dakuon & Handakuon — Voiced & Semi-voiced Sounds
 
-```
-        あ段     い段     う段     え段     お段
-        ─────   ─────   ─────   ─────   ─────
-が行:    が(ga)  ぎ(gi)  ぐ(gu)  げ(ge)  ご(go)
-ざ行:    ざ(za)  じ(ji)  ず(zu)  ぜ(ze)  ぞ(zo)
-だ行:    だ(da)  ぢ(ji)  づ(zu)  で(de)  ど(do)
-ば行:    ば(ba)  び(bi)  ぶ(bu)  べ(be)  ぼ(bo)
-ぱ行:    ぱ(pa)  ぴ(pi)  ぷ(pu)  ぺ(pe)  ぽ(po)
+```kana
+dakuon
 ```
 
 :::zh
@@ -72,43 +34,11 @@ Nasal:   ん(n)
 
 ---
 
-## 片假名||Katakana
+## 片假名表||Katakana Chart
 
-:::zh
+```kana
+seion-kata
 ```
-        ア段(a)  イ段(i)  ウ段(u)  エ段(e)  オ段(o)
-        ─────   ─────   ─────   ─────   ─────
-ア行:    ア(a)   イ(i)   ウ(u)   エ(e)   オ(o)
-カ行:    カ(ka)  キ(ki)  ク(ku)  ケ(ke)  コ(ko)
-サ行:    サ(sa)  シ(shi) ス(su)  セ(se)  ソ(so)
-タ行:    タ(ta)  チ(chi) ツ(tsu) テ(te)  ト(to)
-ナ行:    ナ(na)  ニ(ni)  ヌ(nu)  ネ(ne)  ノ(no)
-ハ行:    ハ(ha)  ヒ(hi)  フ(fu)  ヘ(he)  ホ(ho)
-マ行:    マ(ma)  ミ(mi)  ム(mu)  メ(me)  モ(mo)
-ヤ行:    ヤ(ya)          ユ(yu)          ヨ(yo)
-ラ行:    ラ(ra)  リ(ri)  ル(ru)  レ(re)  ロ(ro)
-ワ行:    ワ(wa)                          ヲ(wo)
-拨音:    ン(n)
-```
-:::
-
-:::en
-```
-        ア段(a)  イ段(i)  ウ段(u)  エ段(e)  オ段(o)
-        ─────   ─────   ─────   ─────   ─────
-ア行:    ア(a)   イ(i)   ウ(u)   エ(e)   オ(o)
-カ行:    カ(ka)  キ(ki)  ク(ku)  ケ(ke)  コ(ko)
-サ行:    サ(sa)  シ(shi) ス(su)  セ(se)  ソ(so)
-タ行:    タ(ta)  チ(chi) ツ(tsu) テ(te)  ト(to)
-ナ行:    ナ(na)  ニ(ni)  ヌ(nu)  ネ(ne)  ノ(no)
-ハ行:    ハ(ha)  ヒ(hi)  フ(fu)  ヘ(he)  ホ(ho)
-マ行:    マ(ma)  ミ(mi)  ム(mu)  メ(me)  モ(mo)
-ヤ行:    ヤ(ya)          ユ(yu)          ヨ(yo)
-ラ行:    ラ(ra)  リ(ri)  ル(ru)  レ(re)  ロ(ro)
-ワ行:    ワ(wa)                          ヲ(wo)
-Nasal:   ン(n)
-```
-:::
 
 :::zh
 > 片假名主要用于：外来词（コーヒー、パソコン）、拟声拟态词、强调。
@@ -128,19 +58,31 @@ Nasal:   ン(n)
 A small や/ゆ/よ is attached after an い-column kana to form a single contracted syllable:
 :::
 
+```kana
+yoon
 ```
-きゃ(kya)  きゅ(kyu)  きょ(kyo)
-しゃ(sha)  しゅ(shu)  しょ(sho)
-ちゃ(cha)  ちゅ(chu)  ちょ(cho)
-にゃ(nya)  にゅ(nyu)  にょ(nyo)
-ひゃ(hya)  ひゅ(hyu)  ひょ(hyo)
-みゃ(mya)  みゅ(myu)  みょ(myo)
-りゃ(rya)  りゅ(ryu)  りょ(ryo)
 
-ぎゃ(gya)  ぎゅ(gyu)  ぎょ(gyo)
-じゃ(ja)   じゅ(ju)   じょ(jo)
-びゃ(bya)  びゅ(byu)  びょ(byo)
-ぴゃ(pya)  ぴゅ(pyu)  ぴょ(pyo)
+:::zh
+<small>笔顺动画改编自 [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。假名和例词发音由 Microsoft Edge 日语女声 Nanami 合成，本站调整了音高、音量和停顿。</small>
+:::
+
+:::en
+<small>Stroke animations adapted from [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)). Kana and example words use Microsoft Edge’s Japanese voice Nanami, with pitch, volume and pauses adjusted for practice.</small>
+:::
+
+---
+
+## 认假名小测验||Kana Quiz
+
+:::zh
+看假名选读音，或者听声音选假名。错的会在这一轮最后再出一次；常错的假名以后出得更多（记录只存在这个浏览器里）。电脑上可以用数字键 1–4 作答，回车下一题，空格再听一遍。
+:::
+:::en
+See a kana and pick its reading, or hear a sound and pick the kana. Missed ones come back once at the end of the round, and the kana you miss often come up more later (kept in this browser only). On a computer: keys 1–4 answer, Enter goes on, Space plays the sound again.
+:::
+
+```kana
+quiz
 ```
 
 ---
@@ -306,6 +248,13 @@ Now look at「飲む」— む is in **row ま, column う**:
 | お | Volitional | 書**こ** | 飲**も** | 話**そ** | 帰**ろ** |
 
 > **This is why Group 1 verbs are called "godan" (五段) verbs** — they hop across all five columns of the syllabary!
+:::
+
+:::zh
+<div class="next-step"><p class="ns-h">下一步</p><a class="ns-a" href="/lesson01/"><b>N5 第 1 课：判断句与助词基础</b><span>です、は和が——第一句完整的日语</span></a><a class="ns-a" href="/zh/n5-practice/?play=chal"><b>做 5 道 N5 题试试</b><span>今日挑战，2 分钟，不用注册</span></a></div>
+:::
+:::en
+<div class="next-step"><p class="ns-h">Next step</p><a class="ns-a" href="/lesson01/"><b>N5 lesson 1: basic sentences and particles</b><span>です, は and が: your first full Japanese sentence</span></a><a class="ns-a" href="/n5-practice/?play=chal"><b>Try 5 N5 questions</b><span>Today's challenge, 2 minutes, no sign-up</span></a></div>
 :::
 
 ## 复习计划||Review Schedule

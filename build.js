@@ -953,6 +953,11 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
     if (!a || !/^https?:$/.test(a.protocol) || a.hostname === location.hostname || a.closest('[data-aff-card], .aff') || /sponsored/.test(a.rel || '')) return;
     window.gaEvent('out_click', { host: a.hostname.replace(/^www\\./, '').slice(0, 60), from: kindOf(location.pathname) });
   }, true);
+  // "Next step" box at the end of the kana pages (2026-12-15): where a beginner goes next.
+  document.addEventListener('click', function(e) {
+    var a = e.target.closest && e.target.closest('.next-step a[href]');
+    if (a) window.gaEvent('next_step', { to: /play=chal/.test(a.search) ? 'chal' : kindOf(a.pathname), page: location.pathname });
+  }, true);
   // Lessons: how far down the reader got (25 / 50 / 75 / 100 %).
   if (/\\/lesson\\d+\\/$/.test(location.pathname)) {
     var marks = [25, 50, 75, 100], hit = 0;
@@ -1928,8 +1933,164 @@ function writeLangPage(id, lang, html) {
     out = out.replace(/<pre><code class="language-prompt">/g, () => `<pre class="prompt"><button type="button" class="prompt-copy">${lang.code === "en" ? "Copy" : "复制"}</button><code>`)
       .replace(/<\/body>/i, () => `<script>${PROMPT_COPY_JS}</script>\n</body>`);
   }
+  if (out.includes('<pre><code class="language-kana">')) out = kanaPage(out, lang);
   fs.writeFileSync(path.join(dir, "index.html"), out, "utf-8");
 }
+
+// ```kana blocks (the syllabary page, lesson00): `seion` / `seion-kata` /
+// `dakuon` / `yoon` → a chart of buttons (tap = hear it, row label = hear the
+// row, あ / ア switch, romaji on / off), `quiz` → the kana quiz. Real tables of
+// real kana, so the page reads the same without its script. Data: lib/kana.js;
+// sounds: audio/kana/index.json (tools/kana-audio.py), a cell gets no sound
+// while its file is missing. Script site/kana.js.
+const KANA = require("./lib/kana.js");
+function kanaPage(html, lang) {
+  const en = lang.code === "en";
+  const T = (zh, e) => (en ? e : zh);
+  let files = {};
+  try { files = JSON.parse(fs.readFileSync(path.join(__dirname, "audio", "kana", "index.json"), "utf-8")); } catch (e) {}
+  const cell = (c, k) => {
+    if (!c) return "<td></td>";
+    const s = KANA.sound(c[0], c[1]);
+    return `<td><button type="button" class="kc" data-h="${c[0]}" data-s="${s}"${files[s] ? "" : " disabled"}><span class="kc-k" lang="ja">${k ? KANA.kata(c[0]) : c[0]}</span><span class="kc-r">${c[1]}</span></button></td>`;
+  };
+  const chart = (name) => {
+    const k = name === "seion-kata";
+    const grid = name === "dakuon" ? KANA.DAKUON : name === "yoon" ? KANA.YOON : KANA.SEION;
+    const w = name === "yoon" ? 3 : 5;
+    const head = name === "yoon"
+      ? ["ya", "yu", "yo"].map((v, i) => `<th scope="col">${T("ゃゅょ"[i], v)}</th>`).join("")
+      : ["a", "i", "u", "e", "o"].map((v, i) => `<th scope="col">${T("あいうえお"[i] + "段", v)}</th>`).join("");
+    let rows = "";
+    for (let i = 0; i < grid.length; i += w) {
+      const r = grid.slice(i, i + w), first = r.find(Boolean);
+      const isN = first[0] === "ん";
+      const h = isN ? "" : name === "yoon" ? first[0] : first[0].slice(0, 1);
+      const label = isN ? T("拨音", "n") : `${k ? KANA.kata(h) : h}${T("行", "")}`;
+      rows += `<tr><th scope="row"><button type="button" class="kr" data-h="${h}" title="${T("听这一行", "Play this row")}"><span class="kr-k" lang="ja">${label}</span> <span class="kr-i" aria-hidden="true">▸</span></button></th>${(isN ? r.slice(0, 1) : r).map((c) => cell(c, k)).join("")}${isN ? `<td colspan="${w - 1}"></td>` : ""}</tr>`;
+    }
+    const sw = (v, t) => `<button type="button" data-act="script" data-k="${v}" aria-pressed="${(v === "k") === k}">${t}</button>`;
+    return `<div class="kana-chart${name === "yoon" ? " kc-yoon" : ""}" data-script="${k ? "k" : "h"}"><div class="kc-bar">`
+      + `<span class="kc-seg" role="group" aria-label="${T("文字", "Script")}">${sw("h", T("平假名 あ", "Hiragana あ"))}${sw("k", T("片假名 ア", "Katakana ア"))}</span>`
+      + `<button type="button" data-act="romaji" aria-pressed="true">${T("罗马音", "Romaji")}</button>`
+      + `<span class="kc-tip">${T("点假名看卡片听发音，点行名听整行", "Tap a kana for its card and sound, a row label for the whole row")}</span></div>`
+      + `<div class="table-scroll"><table class="kc-t"><thead><tr><td></td>${head}</tr></thead><tbody>${rows}</tbody></table></div></div>`;
+  };
+  const quiz = `<div id="kana-quiz" class="kana-quiz"><p class="kq-note">${T("小测验要开启 JavaScript。", "The quiz needs JavaScript.")}</p></div>`;
+  let cards = {};
+  try { cards = JSON.parse(fs.readFileSync(path.join(__dirname, "lib", "kana-cards.json"), "utf-8")); } catch (e) {}
+  // Only this page's language goes to the page.
+  const pick = (o) => (o && typeof o === "object" && "zh" in o && "en" in o ? (en ? o.en : o.zh) : o);
+  for (const k in cards) {
+    const c = cards[k];
+    if (c.t) c.t = pick(c.t);
+    if (c.w) c.w = c.w.map((w) => ({ k: w.k, j: w.j, m: en ? w.en : w.zh, pos: w.pos }));
+  }
+  Object.assign(files, require('./audio/kana/words.json'));
+  const data = { base: AUDIO_BASE, files, strokes: require('./lib/kana-strokes.json').paths, seion: KANA.SEION, dakuon: KANA.DAKUON, yoon: KANA.YOON, cards };
+  return html
+    .replace(/<pre><code class="language-kana">\s*([\w-]+)\s*<\/code><\/pre>/g, (m, name) => (name === "quiz" ? quiz : chart(name)))
+    .replace(/<\/head>/i, () => `<style>${minifyCss(KANA_CSS)}</style>\n</head>`)
+    .replace(/<\/body>/i, () => `<script>window.JP_KANA=${JSON.stringify(data)};\n${fs.readFileSync(path.join(__dirname, "site", "kana.js"), "utf-8")}</script>\n</body>`);
+}
+const KANA_CSS = `
+.kc-card-row td{padding:0!important}
+.kc .sel,.kana-chart .kc.sel{outline:2px solid var(--ui);outline-offset:1px}
+.kcard{position:relative;margin:.2rem 0 .5rem;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.12);padding:1rem 1.2rem .6rem;text-align:left;font-size:1rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:1.6rem;align-items:start}
+.kcard>.kcard-nav{grid-column:1/-1}
+.kcard-r>h4:first-child{margin-top:.2rem}
+.kcard-x{position:absolute;top:.35rem;right:.5rem;font:inherit;font-size:1.4rem;line-height:1;border:0;background:none;color:var(--text-muted);cursor:pointer;padding:.3rem .5rem}
+.kcard-say:focus:not(:focus-visible),.kcard-x:focus:not(:focus-visible){outline:none}
+@media (max-width:640px){.kcard{display:block;padding:.9rem .9rem .5rem}.kcard-r>h4:first-child{margin-top:.7rem}}
+.kcard-top{display:flex;align-items:center;gap:.65rem;color:var(--text-muted);font-size:1.7rem;line-height:1.2}
+.kcard-top strong{color:var(--text);font-size:2rem;font-weight:500}
+.kcard-rom{font-size:1rem}
+.k-writing{display:flex;gap:.75rem}
+.k-write{font:inherit;color:var(--ui);font-size:.85rem;background:none;padding:0;border:none;cursor:pointer;min-width:0;flex:1;max-width:10rem}
+.k-write span{display:flex;background:var(--surface-2);border:1px solid var(--border);border-radius:9px;margin-bottom:.2rem;overflow:hidden}
+.k-write svg{min-width:0;width:100%;max-height:7rem;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.k-write .guides{stroke-dasharray:3 4;stroke-width:1;opacity:.28}
+.k-write .ink{stroke-dasharray:1;stroke-dashoffset:0}
+.k-word{display:grid;place-items:center;cursor:pointer;background:var(--surface-2);border:0;border-radius:50%;width:2.25rem;height:2.25rem;color:var(--ui);padding:0}
+.k-word svg{width:1.15rem;height:1.15rem}
+.k-word.playing,.k-word:hover,.kcard-say:hover{background:var(--ui);color:var(--ui-on)}
+.k-write:hover span{border-color:var(--ui)}
+.kcard-r{padding:0 1.6rem 0 1.4rem;border-left:1px solid var(--border);align-self:stretch}
+@media(max-width:760px){.kcard{display:block}.kcard-r{border:0;padding:0}.kcard-top{padding-right:1.6rem;gap:.4rem;flex-wrap:wrap}.k-writing{justify-content:center}.kcard-top .kcard-say{width:2.6rem;height:2.6rem}.k-write svg{max-height:5.6rem}}
+.kcard-say{margin-left:auto;flex:none;width:3.2rem;height:3.2rem;border-radius:50%;border:1px solid var(--border);background:var(--surface-2);color:var(--ui);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.kcard-say.playing{background:var(--ui);color:var(--ui-on)}
+.kcard-say svg{width:1.4rem;height:1.4rem}
+.kcard h4{margin:.7rem 0 .3rem;font-size:.78rem;font-weight:600;letter-spacing:.04em;color:var(--text-muted);text-transform:uppercase}
+.kcard-tip{margin:.9rem 0 0;padding:.6rem .8rem;border-radius:10px;background:var(--surface-2);font-size:.92rem;line-height:1.55}
+.kcard-tip b{color:var(--ui)}
+.kcard-w{display:flex;flex-direction:column;gap:.35rem}
+.kcard-w div{display:flex;align-items:center;gap:.2rem .5rem;flex-wrap:wrap;padding:.3rem 0;border-bottom:1px solid var(--border)}
+.kcard-w .wj{font-size:1.25rem}
+.kcard-w .wk{color:var(--text-muted);font-size:.9rem}
+.kcard-w .wm{font-size:.92rem}
+.kcard-w mark{background:none;color:var(--accent);font-weight:600}
+.kcard-o{font-size:.95rem;line-height:1.7}
+.kcard-o .oj{font-size:1.2rem}
+.kcard-x2{display:flex;gap:.4rem;flex-wrap:wrap}
+.kcard-x2 button{font:inherit;font-size:1.3rem;min-width:2.8rem;padding:.2rem .6rem;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);cursor:pointer}
+.kcard-nav{display:flex;justify-content:space-between;margin-top:.8rem;padding-top:.4rem;border-top:1px solid var(--border)}
+.kcard-nav button{font:inherit;font-size:.9rem;border:0;background:none;color:var(--ui);cursor:pointer;padding:.3rem .2rem}
+.kcard-nav button:disabled{visibility:hidden}
+.kana-chart{margin:1rem 0 1.4rem}
+.kc-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;margin-bottom:.5rem;font-size:.88rem}
+.kc-seg,.kq-seg{display:inline-flex;border:1px solid var(--border);border-radius:999px;overflow:hidden}
+.kc-bar button,.kq-seg button,.kq-acts button,.kq-quit{font:inherit;font-size:.86rem;padding:.3rem .8rem;border:0;background:transparent;color:var(--text);cursor:pointer}
+.kc-bar>button[data-act=romaji]{border:1px solid var(--border);border-radius:999px}
+.kc-bar button[aria-pressed=true],.kq-seg button[aria-pressed=true]{background:var(--ui);color:var(--ui-on)}
+.kc-tip{color:var(--text-muted);font-size:.82rem}
+.kc-t{border-collapse:separate;border-spacing:6px;margin:0 -6px;width:calc(100% + 12px);max-width:none;table-layout:fixed}
+.kc-t th:first-child,.kc-t td:first-child{width:4.6rem}
+.kc-t tr,.kc-t th,.kc-t td{border:0;padding:0;background:none!important;text-align:center;font-weight:500}
+.kc-t thead th{font-size:.78rem;color:var(--text-muted);padding-bottom:.1rem}
+.kana-chart .kc,.kana-quiz .kc{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:4.6rem;padding:0;border:1px solid var(--border);border-radius:10px;background:var(--surface-2,var(--card-bg));color:var(--text-strong);cursor:pointer;font:inherit;transition:background .12s,border-color .12s,transform .08s}
+.kc-yoon .kc{height:4.2rem}
+.kc:hover{border-color:var(--ui);background:var(--ui-soft)}
+.kc:active{transform:scale(.95)}
+.kc.playing{border-color:var(--ui);background:var(--ui-soft);box-shadow:0 0 0 2px var(--ui) inset}
+.kc:disabled{cursor:default;opacity:.85}
+.kc-k{font-size:1.9rem;line-height:1.15;font-family:var(--font-ja,inherit)}
+.kc-r{font-size:.8rem;color:var(--text-muted);line-height:1.1}
+.kc-nor .kc-r{visibility:hidden}
+.kr{font:inherit;font-size:.85rem;font-weight:400;color:var(--text-muted);background:none;border:0;padding:.2rem .3rem;cursor:pointer;white-space:nowrap;border-radius:6px}
+.kr:hover{color:var(--ui);background:var(--ui-soft)}
+.kr-i{font-size:.7rem}
+@media (max-width:480px){.kana-chart .kc{height:3.3rem}.kc-yoon .kc{height:3.2rem}.kc-k{font-size:1.3rem}.kc-t{border-spacing:3px;margin:0 -3px;width:calc(100% + 6px)}.kc-t th:first-child,.kc-t td:first-child{width:3rem}.kr{font-size:.72rem;padding:.1rem}}
+.kana-quiz{margin:1rem 0 1.6rem;padding:1.1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius,12px);background:var(--card-bg)}
+.kq-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .7rem;margin:.5rem 0}
+.kq-lab{min-width:3.2rem;font-size:.86rem;color:var(--text-muted)}
+.kq-go{font:inherit;margin-top:.7rem;padding:.55rem 1.6rem;border:0;border-radius:999px;background:var(--ui);color:var(--ui-on);font-weight:600;cursor:pointer}
+.kq-note{font-size:.86rem;color:var(--text-muted);margin:.7rem 0 0}
+.kq-weak{font-size:1.05rem;color:var(--text-strong);letter-spacing:.1em}
+.kq-top{display:flex;align-items:center;gap:.7rem;font-size:.85rem;color:var(--text-muted)}
+.kq-bar{flex:1;height:4px;border-radius:2px;background:var(--border);overflow:hidden}
+.kq-bar i{display:block;height:100%;background:var(--ui)}
+.kq-quit{border:1px solid var(--border)!important;border-radius:999px}
+.kq-big{display:block;margin:1rem auto;font-size:4.2rem;line-height:1.2;text-align:center;color:var(--text-strong);font-family:var(--font-ja,inherit)}
+button.kq-big{font-size:2.6rem;width:5.5rem;height:5.5rem;border-radius:50%;border:1px solid var(--border);background:var(--surface-2,transparent);cursor:pointer}
+button.kq-big.playing{box-shadow:0 0 0 3px var(--ui)}
+.kq-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;max-width:26rem;margin:0 auto}
+.kq-opt{position:relative;font:inherit;font-size:1.35rem;padding:.7rem .5rem;border:1px solid var(--border);border-radius:10px;background:var(--surface-2,transparent);color:var(--text-strong);cursor:pointer}
+.kq-opt small{position:absolute;left:.5rem;top:.3rem;font-size:.68rem;color:var(--text-muted)}
+.kq-opt:hover:not(:disabled){border-color:var(--ui)}
+.kq-opt.ok{border-color:#2e8b57;background:rgba(46,139,87,.14)}
+.kq-opt.no{border-color:var(--accent);background:rgba(200,40,40,.1)}
+.kq-opt:disabled{cursor:default}
+.kq-fb{min-height:2.4rem;margin-top:.8rem;text-align:center;font-size:.95rem}
+.kq-fb .ok{color:#2e8b57;font-weight:600}
+.kq-fb .no{color:var(--accent)}
+.kq-next{font:inherit;margin-left:.5rem;padding:.35rem 1rem;border:0;border-radius:999px;background:var(--ui);color:var(--ui-on);cursor:pointer}
+.kq-score{font-size:1.2rem;margin:.2rem 0 .6rem}
+.kq-missed{display:flex;flex-wrap:wrap;gap:.45rem;margin:.4rem 0 .8rem}
+.kq-missed .kc{width:auto;min-width:4.6rem;height:3.6rem;padding:0 .5rem}
+.kq-missed .kc-k{font-size:1.15rem}
+.kq-acts{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.kq-acts button:not(.kq-go){border:1px solid var(--border);border-radius:999px;margin-top:.7rem;padding:.5rem 1.1rem}
+`;
 
 // Copy button of a ```prompt block: the block's text to the clipboard, GA prompt_copy { i, page }.
 const PROMPT_COPY_JS = `document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.prompt-copy');if(!b)return;var pre=b.parentNode,t=pre.querySelector('code').textContent.replace(/\\n$/,''),o=b.textContent;function ok(){b.textContent='\u2713';setTimeout(function(){b.textContent=o},1500)}function old(){try{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}catch(x){}}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,old);else old();if(window.gaEvent)window.gaEvent('prompt_copy',{i:[].indexOf.call(document.querySelectorAll('pre.prompt'),pre)+1,page:location.pathname})});`;
@@ -7907,6 +8068,12 @@ pre.prompt code { font-family: inherit; font-size: inherit; white-space: inherit
 .gotit::before { content: "○ "; }
 .gotit-add::before { content: "＋ "; }
 .gotit-share::before { content: none; }
+.next-step { margin: 2rem 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); }
+.next-step .ns-h { margin: 0 0 .6rem; font-size: .85rem; color: var(--text-muted); }
+.next-step .ns-a { display: block; padding: .7rem .9rem; margin-top: .5rem; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; color: var(--text-strong); }
+.next-step .ns-a:hover { border-color: var(--ui); background: var(--ui-soft); }
+.next-step .ns-a b { display: block; font-size: 1.02rem; }
+.next-step .ns-a span { display: block; font-size: .85rem; color: var(--text-muted); margin-top: .15rem; }
 .gotit-add[aria-pressed="true"]::before { content: "✓ "; }
 .gl-go { text-decoration: none; color: var(--text-muted); font-size: .9em; padding: 0 .25rem; }
 .gl-go:hover { color: var(--ui); }

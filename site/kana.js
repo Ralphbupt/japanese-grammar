@@ -1,0 +1,414 @@
+// The syllabary page (lesson00): tap a kana to hear it, tap a row's label to
+// hear the row, switch a chart between hiragana and katakana, hide the romaji
+// to test yourself; and the kana quiz (#kana-quiz): see a kana → pick its
+// reading, or hear a sound → pick the kana. Data from build.js (window.JP_KANA:
+// { base, files: { sound id → mp3 }, seion, dakuon, yoon } as in lib/kana.js).
+// Per-kana results stay in this browser (localStorage jp_kana), never synced.
+// GA: kana_play {from chart|row|quiz}, kana_card {k, n}, kana_card_nav {via}, kana_script, kana_romaji,
+// kana_quiz_start / kana_quiz_finish {mode, set, script, n, right, sec}.
+(function () {
+  var D = window.JP_KANA;
+  if (!D) return;
+  var EN = !/^zh/.test(document.documentElement.lang);
+  var T = function (zh, en) { return EN ? en : zh; };
+  var ga = function (n, p) { if (window.gaEvent) window.gaEvent(n, p || {}); };
+  var SND = { 'ぢ': 'ji', 'づ': 'zu', 'を': 'o' };
+  var kata = function (s) { return s.replace(/[ぁ-ゖ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) + 0x60); }); };
+  var soundOf = function (h, r) { return SND[h] || r; };
+
+  // ── Store ──
+  var KEY = 'jp_kana';
+  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+  function save(s) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+  var store = load();
+  store.s = store.s || {};
+
+  // ── Audio: one clip at a time, Audio objects kept for reuse ──
+  var cache = {}, cur = null, curEl = null, seq = 0;
+  function clip(id) {
+    var f = D.files[id];
+    if (!f) return null;
+    if (!cache[id]) { cache[id] = new Audio(D.base + '/kana/' + f); cache[id].preload = 'auto'; }
+    return cache[id];
+  }
+  function mark(el, on) { if (el) el.classList.toggle('playing', on); }
+  function stop() { seq++; if (cur) { cur.pause(); cur = null; } mark(curEl, false); curEl = null; }
+  function play(id, el, done) {
+    stop();
+    var a = clip(id), my = seq;
+    if (!a) { if (done) done(); return; }
+    cur = a; curEl = el; mark(el, true);
+    var fin = function () { a.removeEventListener('ended', fin); a.removeEventListener('error', fin); if (my !== seq) return; mark(curEl, false); cur = null; curEl = null; if (done) done(); };
+    a.addEventListener('ended', fin);
+    a.addEventListener('error', fin);
+    try { a.currentTime = 0; } catch (e) {}
+    var p = a.play();
+    if (p && p.catch) p.catch(fin);
+  }
+  function playRow(cells) {
+    var i = 0;
+    (function next() {
+      if (i >= cells.length) return;
+      var c = cells[i++];
+      play(c.getAttribute('data-s'), c, function () {
+        var finished = seq;
+        setTimeout(function () { if (seq === finished) next(); }, 180);
+      });
+    })();
+  }
+
+  // ── Charts ──
+  var romaji = store.r !== 0;
+  function applyRomaji() {
+    document.querySelectorAll('.kana-chart').forEach(function (c) {
+      c.classList.toggle('kc-nor', !romaji);
+      var b = c.querySelector('[data-act="romaji"]');
+      if (b) { b.setAttribute('aria-pressed', romaji ? 'true' : 'false'); }
+    });
+  }
+  function setScript(chart, k) {
+    chart.setAttribute('data-script', k);
+    chart.querySelectorAll('.kc').forEach(function (b) {
+      var h = b.getAttribute('data-h');
+      b.querySelector('.kc-k').textContent = k === 'k' ? kata(h) : h;
+    });
+    chart.querySelectorAll('.kr').forEach(function (b) {
+      var h = b.getAttribute('data-h');
+      if (h) b.querySelector('.kr-k').textContent = (k === 'k' ? kata(h) : h) + (EN ? '' : '行');
+    });
+    chart.querySelectorAll('[data-act="script"]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-k') === k ? 'true' : 'false');
+    });
+  }
+  var played = false;
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('.kana-chart button');
+    if (!t) return;
+    var chart = t.closest('.kana-chart');
+    if (t.classList.contains('kc')) {
+      play(t.getAttribute('data-s'), t);
+      openCard(t.getAttribute('data-h'), chart.getAttribute('data-script') === 'k', t);
+      if (!played) { played = true; ga('kana_play', { from: 'chart' }); }
+    } else if (t.classList.contains('kr')) {
+      playRow([].slice.call(t.closest('tr').querySelectorAll('.kc')));
+      ga('kana_play', { from: 'row' });
+    } else if (t.getAttribute('data-act') === 'script') {
+      setScript(chart, t.getAttribute('data-k'));
+      ga('kana_script', { k: t.getAttribute('data-k') });
+    } else if (t.getAttribute('data-act') === 'romaji') {
+      romaji = !romaji; store.r = romaji ? 1 : 0; save(store); applyRomaji();
+      ga('kana_romaji', { on: romaji ? 1 : 0 });
+    }
+  });
+  // ── Card: tap a kana → its sound, both scripts, a tip, two words, origin, look-alikes ──
+  var CARDS = D.cards || {};
+  var ORDER = [].concat(D.seion, D.dakuon, D.yoon).filter(Boolean);
+  var ROM = {}; ORDER.forEach(function (c) { ROM[c[0]] = c[1]; });
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var SAY_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+  var cardH = null, cardK = false, seen = {};
+  function hl(word, h) {
+    var i = word.indexOf(h), k = kata(h);
+    if (i < 0) { i = word.indexOf(k); h = k; }
+    return i < 0 ? esc(word) : esc(word.slice(0, i)) + '<mark>' + esc(h) + '</mark>' + esc(word.slice(i + h.length));
+  }
+  function writing(text) {
+    var svg = Array.from(text).map(function (ch) {
+      return '<svg viewBox="0 0 109 109" aria-hidden="true"><path class="guides" d="M54.5 0V109M0 54.5H109"/>' +
+        D.strokes[ch].map(function (d) {
+          return '<path opacity=".13" d="' + d + '"/><path class="ink" pathLength="1" d="' + d + '"/>';
+        }).join('') + '</svg>';
+    }).join('');
+    return '<button type="button" class="k-write" data-c="write" aria-label="' + T('重播笔顺 ', 'Replay strokes for ') + text + '">' +
+      '<span>' + svg + '</span>' + text + ' ↻</button>';
+  }
+  function draw(btn) {
+    var delay = 0;
+    btn.querySelectorAll('.ink').forEach(function (path) {
+      if (!path.animate) return;
+      path.getAnimations().forEach(function (a) { a.cancel(); });
+      var duration = Math.min(900, 200 + path.getTotalLength() * 3);
+      path.animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: duration, delay: delay, fill: 'backwards', easing: 'ease-in-out' });
+      delay += duration + 140;
+    });
+  }
+  function cardHtml(h) {
+    var c = CARDS[h] || {}, r = ROM[h] || '', x = '';
+    var first = cardK ? kata(h) : h, second = cardK ? h : kata(h);
+    x += '<div class="kcard-l"><div class="kcard-top"><strong lang="ja">' + first + '</strong><span lang="ja">' + second + '</span><span class="kcard-rom">' + esc(r) + (SND[h] ? ' · ' + T('读作 ', 'said ') + esc(SND[h]) : '') + '</span>'
+      + '<button type="button" class="kcard-say" data-c="say" aria-label="' + T('再听一遍', 'Play again') + '">' + SAY_SVG + '</button></div>';
+    x += '<h4>' + T('笔顺', 'Stroke order') + '</h4><div class="k-writing">' + writing(first) + writing(second) + '</div>';
+    if (c.t) x += '<p class="kcard-tip"><b>' + T('发音要点', 'How to say it') + '</b>　' + esc(c.t) + '</p>';
+    var look = (cardK ? c.xk : c.x) || [];
+    if (look.length) {
+      x += '<h4>' + T('容易认错', 'Easy to mix up with') + '</h4><div class="kcard-x2">' + look.map(function (l) {
+        var hh = cardK ? l.replace(/[ァ-ヶ]/g, function (ch) { return String.fromCharCode(ch.charCodeAt(0) - 0x60); }) : l;
+        return CARDS[hh] ? '<button type="button" data-c="go" data-h="' + hh + '" lang="ja">' + esc(l) + '</button>' : '';
+      }).join('') + '</div>';
+    }
+    x += '</div><div class="kcard-r">';
+    if (c.w && c.w.length) {
+      x += '<h4>' + T('例词', 'Words') + '</h4><div class="kcard-w">' + c.w.map(function (w) {
+        var head = w.j ? '<span class="wj" lang="ja">' + esc(w.j) + '</span><span class="wk" lang="ja">' + hl(w.k, h) + '</span>'
+                       : '<span class="wj" lang="ja">' + hl(w.k, h) + '</span>';
+        return '<div><button class="k-word" type="button" data-c="word" data-s="' + esc(w.k) + '" aria-label="' + T('听例词 ', 'Play word ') + esc(w.k) + '">' + SAY_SVG + '</button>' + head + '<span class="wm">' + esc(w.m) + '</span></div>';
+      }).join('') + '</div>';
+    }
+    if (c.oh || c.d) {
+      x += '<h4>' + T('来历', 'Where it comes from') + '</h4><div class="kcard-o">';
+      if (c.oh) {
+        x += '<span lang="ja"><span class="oj">' + esc(c.oh) + '</span> → ' + h + '</span>' + T('（平假名，草书简化）', ' (hiragana, from cursive)');
+        if (c.ok) x += '<br><span lang="ja"><span class="oj">' + esc(c.ok) + '</span> → ' + kata(h) + '</span>' + T('（片假名，取汉字的一部分）', ' (katakana, part of the character)');
+      } else if (typeof c.d === 'string') {
+        var mk = /[ぱぴぷぺぽ]/.test(h) ? '゜' : '゛';
+        x += '<span lang="ja">' + c.d + ' + ' + mk + ' → ' + h + '</span>' + (mk === '゛' ? T('（加浊点：清音变浊音）', ' (two dots: the sound becomes voiced)') : T('（加半浊点：h 变 p）', ' (small circle: h becomes p)'));
+      } else {
+        x += '<span lang="ja">' + c.d[0] + ' + ' + c.d[1] + ' → ' + h + '</span>' + T('（小写的ゃゅょ，合成一拍）', ' (small ゃゅょ: one beat together)');
+      }
+      x += '</div>';
+    }
+    x += '</div>';
+    var i = -1; ORDER.forEach(function (o, j) { if (o[0] === h) i = j; });
+    var p = ORDER[i - 1], n = ORDER[i + 1];
+    x += '<div class="kcard-nav"><button type="button" data-c="go" data-h="' + (p ? p[0] : '') + '"' + (p ? '' : ' disabled') + '>← <span lang="ja">' + (p ? (cardK ? kata(p[0]) : p[0]) : '') + '</span></button>'
+      + '<button type="button" data-c="go" data-h="' + (n ? n[0] : '') + '"' + (n ? '' : ' disabled') + '><span lang="ja">' + (n ? (cardK ? kata(n[0]) : n[0]) : '') + '</span> →</button></div>';
+    return x;
+  }
+  function sayBtn() { return box2 && box2.querySelector('.kcard-say'); }
+  // The card opens inside the chart, as a row under the tapped kana: nothing is covered.
+  var box2 = null, row = null, selEl = null;
+  function cellFor(h, chart) {
+    var sel = '.kc[data-h="' + h + '"]';
+    if (chart && chart.querySelector(sel)) return chart.querySelector(sel);
+    var all = [].slice.call(document.querySelectorAll('.kana-chart'));
+    for (var i = 0; i < all.length; i++) if ((all[i].getAttribute('data-script') === 'k') === cardK && all[i].querySelector(sel)) return all[i].querySelector(sel);
+    return document.querySelector(sel);
+  }
+  function openCard(h, k, from) {
+    if (!box2) {
+      box2 = document.createElement('div');
+      box2.className = 'kcard'; box2.setAttribute('role', 'region');
+      box2.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-c]');
+        if (!b) return;
+        var c = b.getAttribute('data-c');
+        if (c === 'close') closeCard();
+        else if (c === 'write') draw(b);
+        else if (c === 'word') play(b.dataset.s, b);
+        else if (c === 'say') play(soundOf(cardH, ROM[cardH]), b);
+        else if (c === 'go') goCard(b.getAttribute('data-h'), b.parentNode.className === 'kcard-x2' ? 'look' : 'nav');
+      });
+      document.addEventListener('keydown', function (e) {
+        if (!row || !row.parentNode) return;
+        var tag = (e.target.tagName || '').toLowerCase();
+        if (tag === 'input' || tag === 'textarea' || e.ctrlKey || e.metaKey || e.altKey) return;
+        if (e.key === 'Escape') closeCard();
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+          var b = box2.querySelectorAll('.kcard-nav button')[e.key === 'ArrowLeft' ? 0 : 1];
+          if (b && !b.disabled) { e.preventDefault(); goCard(b.getAttribute('data-h'), 'key'); }
+        }
+      });
+    }
+    var cell = from || cellFor(h, row && row.closest('.kana-chart'));
+    if (row && row.parentNode && selEl === cell) { closeCard(); return; }
+    cardH = h; cardK = !!k;
+    box2.innerHTML = '<button type="button" class="kcard-x" data-c="close" aria-label="' + T('收起', 'Close') + '">×</button>' + cardHtml(h);
+    box2.setAttribute('aria-label', h + ' ' + kata(h));
+    if (selEl) selEl.classList.remove('sel');
+    selEl = cell;
+    if (cell) {
+      cell.classList.add('sel');
+      var tr = cell.closest('tr');
+      if (!row) { row = document.createElement('tr'); row.className = 'kc-card-row'; row.innerHTML = '<td></td>'; }
+      row.firstChild.colSpan = tr.children.length;
+      row.firstChild.appendChild(box2);
+      tr.parentNode.insertBefore(row, tr.nextSibling);
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) draw(box2.querySelector('.k-write'));
+      var r = box2.getBoundingClientRect();
+      if (r.bottom > innerHeight || r.top < 0) box2.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+    if (curEl && curEl.classList.contains('kc')) { mark(curEl, false); curEl = sayBtn(); mark(curEl, true); }
+    if (!seen[h]) { seen[h] = 1; ga('kana_card', { k: h, n: Object.keys(seen).length }); }
+  }
+  function goCard(h, via) {
+    if (!h || !ROM[h]) return;
+    openCard(h, cardK, cellFor(h, row && row.closest('.kana-chart')));
+    play(soundOf(h, ROM[h]), sayBtn());
+    ga('kana_card_nav', { via: via });
+  }
+  function closeCard() {
+    if (!row || !row.parentNode) return;
+    stop();
+    row.parentNode.removeChild(row);
+    if (selEl) { selEl.classList.remove('sel'); selEl.focus({ preventScroll: true }); selEl = null; }
+  }
+
+  // Load a cell's clip when the pointer comes near, so the first tap plays at once.
+  document.addEventListener('pointerover', function (e) {
+    var t = e.target.closest && e.target.closest('.kc');
+    if (t) clip(t.getAttribute('data-s'));
+  });
+  applyRomaji();
+
+  // ── Quiz ──
+  var box = document.getElementById('kana-quiz');
+  if (!box) return;
+  var SETS = {
+    seion: function () { return D.seion.filter(Boolean); },
+    daku: function () { return D.seion.filter(Boolean).concat(D.dakuon); },
+    all: function () { return D.seion.filter(Boolean).concat(D.dakuon, D.yoon); },
+  };
+  var opt = Object.assign({ mode: 'read', set: 'seion', script: 'h', n: 10 }, store.q || {});
+  var q = null;   // the round: { list, i, right, missed, wrong set, t0, queue }
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function show(k, script) { return script === 'k' || (script === 'm' && Math.random() < 0.5) ? kata(k) : k; }
+  function weight(c) { var s = store.s[c[0]] || [0, 0]; return (s[1] + 1) / (s[0] + 1) + (s[0] + s[1] === 0 ? 1 : 0); }
+  function pickRound(pool, n) {
+    // Weighted draw without repeats: kana missed before and never seen come up more.
+    var left = pool.slice(), out = [];
+    n = Math.min(n, left.length);
+    while (out.length < n) {
+      var tot = 0, w = left.map(function (c) { var x = weight(c); tot += x; return x; }), r = Math.random() * tot, i = 0;
+      while (i < left.length - 1 && (r -= w[i]) > 0) i++;
+      out.push(left.splice(i, 1)[0]);
+    }
+    return out;
+  }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  // Three wrong options: kana of the same row or column first (か: き, さ, が …), never one that sounds the same.
+  function options(c, pool) {
+    var r = c[1], snd = soundOf(c[0], c[1]);
+    var cons = r.replace(/[aiueo]$/, ''), vow = r.slice(-1);
+    var near = [], far = [];
+    pool.forEach(function (o) {
+      if (o[0] === c[0] || soundOf(o[0], o[1]) === snd || o[1] === r) return;
+      (o[1].replace(/[aiueo]$/, '') === cons || o[1].slice(-1) === vow ? near : far).push(o);
+    });
+    shuffle(near); shuffle(far);
+    var got = [], seen = {};
+    near.slice(0, 2).concat(far, near.slice(2)).forEach(function (o) { if (got.length < 3 && !seen[o[1]]) { seen[o[1]] = 1; got.push(o); } });
+    return shuffle(got.concat([c]));
+  }
+
+  function home() {
+    stop();
+    var s = store.s, tried = Object.keys(s).length, weak = Object.keys(s).filter(function (k) { return s[k][1] > 0; })
+      .sort(function (a, b) { return (s[b][1] / (s[b][0] + s[b][1])) - (s[a][1] / (s[a][0] + s[a][1])) || s[b][1] - s[a][1]; }).slice(0, 8);
+    var seg = function (name, list) {
+      return '<div class="kq-row"><span class="kq-lab">' + list[0] + '</span><div class="kq-seg" role="group">' + list.slice(1).map(function (o) {
+        return '<button type="button" data-o="' + name + '" data-v="' + o[0] + '" aria-pressed="' + (String(opt[name]) === String(o[0])) + '">' + o[1] + '</button>';
+      }).join('') + '</div></div>';
+    };
+    box.innerHTML = '<div class="kq-setup">'
+      + seg('mode', [T('题型', 'Mode'), ['read', T('看假名选读音', 'See kana → reading')], ['listen', T('听声音选假名', 'Hear it → kana')]])
+      + seg('script', [T('文字', 'Script'), ['h', T('平假名', 'Hiragana')], ['k', T('片假名', 'Katakana')], ['m', T('混合', 'Mixed')]])
+      + seg('set', [T('范围', 'Kana'), ['seion', T('清音 46 个', 'Basic 46')], ['daku', T('+ 浊音', '+ voiced')], ['all', T('+ 拗音', '+ combos')]])
+      + seg('n', [T('题数', 'Questions'), [10, '10'], [20, '20'], [50, '50']])
+      + '<button type="button" class="kq-go" data-a="start">' + T('开始', 'Start') + '</button>'
+      + (tried ? '<p class="kq-note">' + T('已练过 ' + tried + ' 个假名', tried + ' kana practised')
+        + (weak.length ? T('，最容易错：', '; most missed: ') + '<span class="kq-weak">' + weak.map(esc).join(' ') + '</span>' : '') + '</p>' : '')
+      + '</div>';
+  }
+
+  function start(list) {
+    var pool = SETS[opt.set]();
+    list = list || pickRound(pool, +opt.n);
+    q = { pool: pool, list: list.map(function (c) { return { c: c, k: show(c[0], opt.script) }; }), i: 0, right: 0, missed: [], t0: Date.now(), again: [] };
+    store.q = opt; save(store);
+    // Load this round's clips now so each plays the moment it's needed.
+    q.list.forEach(function (x) { clip(soundOf(x.c[0], x.c[1])); });
+    ga('kana_quiz_start', { mode: opt.mode, set: opt.set, script: opt.script, n: q.list.length });
+    ask();
+  }
+
+  function ask() {
+    var x = q.list[q.i];
+    if (!x) return finish();
+    var c = x.c, snd = soundOf(c[0], c[1]);
+    x.opts = options(c, q.pool).map(function (o) { return { c: o, k: opt.mode === 'listen' ? (x.k === c[0] ? o[0] : kata(o[0])) : o[1] }; });
+    var total = q.list.length;
+    box.innerHTML = '<div class="kq-q">'
+      + '<div class="kq-top"><span>' + (q.i + 1) + ' / ' + total + '</span><span class="kq-bar"><i style="width:' + (q.i / total * 100) + '%"></i></span>'
+      + '<button type="button" class="kq-quit" data-a="home">' + T('结束', 'Stop') + '</button></div>'
+      + (opt.mode === 'read'
+        ? '<div class="kq-big" lang="ja">' + esc(x.k) + '</div>'
+        : '<button type="button" class="kq-big kq-play" data-a="replay" aria-label="' + T('再听一遍', 'Play again') + '">🔊</button>')
+      + '<div class="kq-opts">' + x.opts.map(function (o, i) {
+        return '<button type="button" class="kq-opt" data-i="' + i + '"' + (opt.mode === 'listen' ? ' lang="ja"' : '') + '><small>' + (i + 1) + '</small>' + esc(o.k) + '</button>';
+      }).join('') + '</div><div class="kq-fb" aria-live="polite"></div></div>';
+    if (opt.mode === 'listen') play(snd, box.querySelector('.kq-play'));
+  }
+
+  function answer(i) {
+    var x = q.list[q.i];
+    if (!x || x.done) return;
+    x.done = true;
+    var c = x.c, o = x.opts[i], ok = o.c[0] === c[0] || soundOf(o.c[0], o.c[1]) === soundOf(c[0], c[1]);
+    var btns = box.querySelectorAll('.kq-opt');
+    btns.forEach(function (b, j) {
+      b.disabled = true;
+      var oc = x.opts[j].c;
+      if (oc[0] === c[0]) b.classList.add('ok');
+      else if (j === i) b.classList.add('no');
+    });
+    var first = !x.retry;
+    if (first) {
+      var s = store.s[c[0]] = store.s[c[0]] || [0, 0];
+      s[ok ? 0 : 1]++;
+      save(store);
+      if (ok) q.right++; else q.missed.push(c);
+    }
+    if (!ok && !x.retry) q.list.push({ c: c, k: x.k, retry: true });   // missed ones come back once at the end
+    var fb = box.querySelector('.kq-fb'), snd = soundOf(c[0], c[1]);
+    fb.innerHTML = ok ? '<span class="ok">' + T('对了', 'Correct') + '</span>'
+      : '<span class="no">' + T('正确答案：', 'Answer: ') + '<b lang="ja">' + esc(x.k) + '</b> = ' + esc(c[1]) + '</span>'
+        + ' <button type="button" class="kq-next" data-a="next">' + T('下一题', 'Next') + ' →</button>';
+    play(snd, null);
+    if (ok) x.timer = setTimeout(next, opt.mode === 'read' ? 900 : 700);
+    else { var nb = fb.querySelector('.kq-next'); if (nb) nb.focus({ preventScroll: true }); }
+  }
+  function next() { var x = q && q.list[q.i]; if (x) clearTimeout(x.timer); if (q) { q.i++; ask(); } }
+
+  function finish() {
+    var n = q.list.filter(function (x) { return !x.retry; }).length, sec = Math.round((Date.now() - q.t0) / 1000);
+    ga('kana_quiz_finish', { mode: opt.mode, set: opt.set, script: opt.script, n: n, right: q.right, sec: sec });
+    var pct = Math.round(q.right / n * 100);
+    box.innerHTML = '<div class="kq-end"><p class="kq-score"><b>' + q.right + ' / ' + n + '</b> · ' + pct + '% · ' + sec + T(' 秒', ' s') + '</p>'
+      + (q.missed.length ? '<p>' + T('这轮错了：', 'Missed this round:') + '</p><div class="kq-missed">' + q.missed.map(function (c) {
+        return '<button type="button" class="kc" data-s="' + soundOf(c[0], c[1]) + '" data-a="say"><span class="kc-k" lang="ja">' + esc(c[0]) + ' ' + esc(kata(c[0])) + '</span><span class="kc-r">' + esc(c[1]) + '</span></button>';
+      }).join('') + '</div>' : '<p>' + T('全对！可以试试更大的范围，或者换成听音选假名。', 'All correct! Try a bigger set, or the listening mode.') + '</p>')
+      + '<div class="kq-acts"><button type="button" class="kq-go" data-a="start">' + T('再来一轮', 'Another round') + '</button>'
+      + (q.missed.length ? '<button type="button" data-a="missed">' + T('只练错的', 'Just the missed ones') + '</button>' : '')
+      + '<button type="button" data-a="home">' + T('换设置', 'Settings') + '</button></div></div>';
+  }
+
+  box.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    var a = b.getAttribute('data-a');
+    if (b.hasAttribute('data-o')) {
+      var name = b.getAttribute('data-o');
+      opt[name] = name === 'n' ? +b.getAttribute('data-v') : b.getAttribute('data-v');
+      b.parentNode.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    } else if (b.classList.contains('kq-opt')) answer(+b.getAttribute('data-i'));
+    else if (a === 'start') start();
+    else if (a === 'missed') start(shuffle(q.missed.slice()));
+    else if (a === 'home') home();
+    else if (a === 'next') next();
+    else if (a === 'replay') { var x = q.list[q.i]; play(soundOf(x.c[0], x.c[1]), b); }
+    else if (a === 'say') play(b.getAttribute('data-s'), b);
+  });
+  // Keys while a question is up: 1–4 answer, Enter next, Space plays the sound again.
+  document.addEventListener('keydown', function (e) {
+    if (!q || !box.querySelector('.kq-q') || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test((e.target.tagName || '')) || e.target.isContentEditable) return;
+    var r = box.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > innerHeight) return;
+    var x = q.list[q.i];
+    if (/^[1-4]$/.test(e.key) && x && !x.done) { e.preventDefault(); answer(+e.key - 1); }
+    else if (e.key === 'Enter' && x && x.done) { e.preventDefault(); next(); }
+    else if (e.key === ' ' && x && opt.mode === 'listen') { e.preventDefault(); play(soundOf(x.c[0], x.c[1]), box.querySelector('.kq-play')); }
+  });
+  home();
+})();

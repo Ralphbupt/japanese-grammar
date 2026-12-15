@@ -56,7 +56,7 @@ Lessons, practice questions and Ask AI are free; the one paid feature is AI spea
 - **N5–N2 语法课（第 0–75 课）**：2026 年 4–6 月边学边写。每个语法点在我自己的学习中先验证 **2-3 周**（用配套的间隔复习清单），确认讲解清晰、例句到位之后再公开发布。
 - **N1 语法课（第 76–92 课）**：2026 年 10 月由 AI 编写，再由 AI 另做一轮审校。我自己还没学到 N1，这部分没有经过上面那样的亲自验证，使用时请多留个心。
 - **练习题、模拟题、听力题**：原创题，按 JLPT 的题型编写，**不是历年真题**。由 AI 辅助编写；每道题都做过「盲答」检查（先不看答案作答，答不出唯一正确答案的题会被改写），并经过自动校验。
-- **音频**：例句朗读用微软 Edge 的语音合成，听力题用 AI 语音合成，语速按真题调整，不是考试录音。读音都用语音识别转写回文字核对过。
+- **音频**：五十音和例句朗读用微软 Edge 的语音合成，听力题用 AI 语音合成，语速按真题调整，不是考试录音。读音都用语音识别转写回文字核对过。
 
 > 发现讲解、例句、题目或读音有错，或者某个例句直接来自上述资料而没标出处，请在页面底部的评论框告诉我，我会修正。
 :::
@@ -73,7 +73,7 @@ Different parts of the site were made and checked differently:
 - **N5–N2 grammar lessons (0–75)**: written while I studied, April–June 2026. Each grammar point is validated through **2–3 weeks** of my own study (using the built-in spaced-repetition checklist) before being published.
 - **N1 grammar lessons (76–92)**: written by AI in October 2026 and checked by a second AI review. I haven't studied N1 myself yet, so these lessons have not had that first-hand check; use them with a little more caution.
 - **Practice questions, mock tests and listening**: original questions in the JLPT formats, **not past exam papers**. Written with AI assistance; every question went through a blind check (answered without seeing the key; any question without exactly one defensible answer was rewritten) and automated validation.
-- **Audio**: example sentences are read by Microsoft Edge text-to-speech, and listening questions use AI voices paced like the real test, not exam recordings. Readings were checked by transcribing the audio back to text.
+- **Audio**: kana and example sentences are read by Microsoft Edge text-to-speech, and listening questions use AI voices paced like the real test, not exam recordings. Readings were checked by transcribing the audio back to text.
 
 > Found a mistake in an explanation, example, question or reading, or an example taken from a source above without credit? Tell me in the comment box at the bottom of the page and I'll fix it.
 :::
