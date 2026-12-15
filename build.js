@@ -2049,6 +2049,12 @@ function kanaPage(html, lang) {
 }
 const KANA_CSS = `
 .kc-card-row td{padding:0!important}
+/* The card lines up with the kana cells, not with the row labels; on a narrow screen it needs the whole width. */
+.kana-chart{container-type:inline-size}
+@container (min-width:521px){.kc-card-row td{padding-left:calc(4.6rem + 6px)!important}}
+/* Chinese notes in a Chinese font: the page's Japanese font lacks simplified characters, which then came out bolder. */
+html[lang^="zh"] .kcard{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+.kcard [lang="ja"]{font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif}
 .kc .sel,.kana-chart .kc.sel{outline:2px solid var(--ui);outline-offset:1px}
 .kcard{position:relative;margin:.2rem 0 .5rem;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.12);padding:1rem 1.2rem .6rem;text-align:left;font-size:1rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:1.6rem;align-items:start}
 .kcard>.kcard-nav{grid-column:1/-1}
@@ -2070,7 +2076,7 @@ const KANA_CSS = `
 .k-word.playing,.k-word:hover,.kcard-say:hover{background:var(--ui);color:var(--ui-on)}
 .k-write:hover span{border-color:var(--ui)}
 .kcard-r{padding:0 1.6rem 0 1.4rem;border-left:1px solid var(--border);align-self:stretch}
-@media(max-width:760px){.kcard{display:block}.kcard-r{border:0;padding:0}.kcard-top{padding-right:1.6rem;gap:.4rem;flex-wrap:wrap}.k-writing{justify-content:center}.kcard-top .kcard-say{width:2.6rem;height:2.6rem}.k-write svg{max-height:5.6rem}}
+@container (max-width:520px){.kcard{display:block}.kcard-r{border:0;padding:0}.kcard-top{padding-right:1.6rem;gap:.4rem;flex-wrap:wrap}.k-writing{justify-content:center}.kcard-top .kcard-say{width:2.6rem;height:2.6rem}.k-write svg{max-height:5.6rem}}
 .kcard-say{margin-left:auto;flex:none;width:3.2rem;height:3.2rem;border-radius:50%;border:1px solid var(--border);background:var(--surface-2);color:var(--ui);cursor:pointer;display:flex;align-items:center;justify-content:center}
 .kcard-say.playing{background:var(--ui);color:var(--ui-on)}
 .kcard-say svg{width:1.4rem;height:1.4rem}
@@ -3157,12 +3163,13 @@ async function main() {
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
       // data-p: the pages this row stands for (it lights up on all of them).
-      const rows = SB_KINDS.filter((k) => !k.only || k.only.includes(L)).map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0]), ...(k.also ? [sbFill(k.also, L)] : [])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`).join("\n  ");
+      const rowList = SB_KINDS.filter((k) => !k.only || k.only.includes(L)).map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0]), ...(k.also ? [sbFill(k.also, L)] : [])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`);
+      const gAt = rowList.findIndex((r) => r.includes(`href="${SITE_PATH}${L}/"`)) + 1;   // the lesson list sits under 语法
       sidebarHtml.push(
         `<div class="sb-panel" data-level="${L}">
-  ${rows}
+  ${rowList.slice(0, gAt).join("\n  ")}
   <div class="nav-group-wrap" data-level="${L}">
-    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 课文目录</span><span class="lang-en">${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
+    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 全部课文</span><span class="lang-en">All ${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
     <div class="nav-group-items">
       ${groupItems.filter((x) => !x.includes("_grammar_list/")).map((x) => {
         // N5 / N4: a small heading where each block of lessons starts (lesson-groups.js).
@@ -3171,6 +3178,7 @@ async function main() {
       }).join("\n      ")}
     </div>
   </div>
+  ${rowList.slice(gAt).join("\n  ")}
   </div>`
       );
       continue;
@@ -3647,13 +3655,24 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   }
   topRow();
   // The lessons open on a lesson page only; 专题 on its own pages.
+  var tocOpen = false;
+  try { tocOpen = localStorage.getItem('jp_sb_toc') === '1'; } catch (e) {}
   wraps.forEach(function(w){
     var here = w === activeWrap && (!pageLv || !!(item && w.contains(item)));
-    w.classList.toggle('here', here); setExpanded(w, here);
+    w.classList.toggle('here', here);
+    // A lesson page shows the lesson being read and its grammar points under 语法; the whole list
+    // opens on a tap and stays open in this browser (jp_sb_toc).
+    setExpanded(w, here && tocOpen);
+    if (here) { var gr = w.previousElementSibling; if (gr && gr.classList.contains('sb-k')) gr.classList.add('in'); }
   });
   wraps.forEach(function(w){
     var btn = w.querySelector('.nav-group');
-    if (btn) btn.addEventListener('click', function(){ setExpanded(w, !w.classList.contains('expanded')); });
+    if (btn) btn.addEventListener('click', function(){
+      var on = !w.classList.contains('expanded');
+      setExpanded(w, on);
+      try { localStorage.setItem('jp_sb_toc', on ? '1' : '0'); } catch (e) {}
+      if (window.gaEvent) window.gaEvent('sb_toc_all', { on: on ? 1 : 0, lv: w.getAttribute('data-level') });
+    });
   });
 
   // Menu toggle: expand/collapse sidebar + toolbar (same on desktop and mobile).
@@ -4633,9 +4652,6 @@ ${AI_SCRIPT}
 .overview-table td:first-child { font-weight: 500; }
 .overview-table a { color: var(--link); text-decoration: none; }
 .overview-table a:hover { text-decoration: underline; }
-.level-stats { display: flex; gap: 2rem; margin: 1rem 0; padding: 1rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.level-stat strong { display: block; font-size: 1.6rem; color: var(--text-strong); }
-.level-stat span { font-size: .8rem; color: var(--text-muted); }
 `;
   // A lesson's i-th grammar point, one label per language when they differ.
   const pointLabel = (l, i) => {
@@ -4794,11 +4810,6 @@ ${sidebarMarkupHtml}
   <p class="overview-intro"><span class="lang-zh">${LEVEL_INTRO[level]}</span><span class="lang-en">${LEVEL_INTRO_EN[level]}</span></p>${quizPages(level).length ? `
   <p class="ov-quiz">${quizPages(level).map((q) => `<a href="${q.href}"><span class="lang-zh">${quizLinkText(q, level, false)}</span><span class="lang-en">${quizLinkText(q, level, true)}</span></a>`).join("")}${fs.existsSync(path.join(__dirname, "questions", "kanji", `${level.toLowerCase()}.json`)) ? `<a href="${SITE_PATH}${level.toLowerCase()}-kanji/"><span class="lang-zh">漢 JLPT ${level} 汉字表</span><span class="lang-en">漢 JLPT ${level} kanji list</span></a>` : ""}</p>
   ${progressCardHtml(level, quizPages(level).map((q) => q.href.replace(SITE_PATH, "").replace(/\/$/, "")))}` : ""}
-  <div class="level-stats">
-    <div class="level-stat"><strong>${lessons.length}</strong><span><span class="lang-zh">课</span><span class="lang-en">lessons</span></span></div>
-    <div class="level-stat"><strong>${totalPoints}+</strong><span><span class="lang-zh">语法点</span><span class="lang-en">points</span></span></div>
-    <div class="level-stat"><strong><span class="lang-zh">免费</span><span class="lang-en">Free</span></strong><span><span class="lang-zh">双语笔记</span><span class="lang-en">bilingual</span></span></div>
-  </div>
   <h2><span class="lang-zh">分课目录</span><span class="lang-en">Lessons</span></h2>${topicsHtml ? `
   <p class="ov-topics-lead"><span class="lang-zh">${ovGroups.length} 个阶段，按顺序学。想按“原因、时间、程度、意志”这样的功能找语法点：<a href="#by-function" data-ov-jump>按功能查 ↓</a></span><span class="lang-en">${ovGroups.length} stages, in order. Looking for a grammar point by what it does — reason, time, degree, intention? <a href="#by-function" data-ov-jump>Grammar by function ↓</a></span></p>` : ""}
   ${cardsHtml}
@@ -5535,6 +5546,8 @@ ${CSS}
 .quiz-head p { color: var(--text-muted); line-height: 1.7; margin: 0; }
 /* Sibling pages: a row of quiet chips; one scrollable line on phones. */
 .quiz-head .quiz-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; font-size: .8rem; line-height: 1.3; }
+/* The same pages are in the sidebar: the row is for narrow screens only, where the sidebar starts closed. */
+@media (min-width: 1100px) { .quiz-head .quiz-nav, .q-aud { display: none !important; } }
 .quiz-head .quiz-nav a { display: inline-flex; align-items: center; flex: none; padding: .3rem .7rem; border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--card-bg); color: var(--text); text-decoration: none; white-space: nowrap; }
 .quiz-head .quiz-nav a:hover { border-color: var(--ui); color: var(--link); }
 .quiz-head .quiz-nav .ico { margin-right: .3em; }
@@ -8099,7 +8112,10 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-k.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar .sb-tag { margin-left: .5rem; padding: .1rem .4rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .64rem; font-style: normal; font-weight: 600; vertical-align: .08em; white-space: nowrap; }
 #sidebar .sb-panel .nav-group-wrap { display: none; }
-#sidebar .sb-panel .nav-group-wrap.here { display: block; margin-top: .4rem; border-top: 1px solid var(--sidebar-border, var(--border)); }
+#sidebar .sb-panel .nav-group-wrap.here { display: block; margin: 0 0 .4rem; }
+#sidebar .sb-panel .here:not(.expanded) .nav-group-items { display: block; }
+#sidebar .sb-panel .here:not(.expanded) .nav-group-items > :not(.active):not(.nav-sub) { display: none; }
+#sidebar .sb-k.in { color: var(--ui); }
 #sidebar .sb-chips { display: flex; flex-wrap: wrap; gap: .3rem; padding: .25rem 1rem .5rem 1.2rem; }
 #sidebar .sb-chips a { font-size: .72rem; padding: .22rem .55rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: 999px; color: var(--sidebar-text); text-decoration: none; }
 #sidebar .sb-chips a:hover { border-color: var(--ui); color: var(--sidebar-heading); }
@@ -8399,6 +8415,8 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .quiz-link a, .ov-quiz a { display: inline-block; padding: .35em .95em; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); text-decoration: none; font-size: .92em; }
 .quiz-link a:hover, .ov-quiz a:hover { background: var(--ui); color: var(--ui-on); }
 .ov-quiz { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 1.2rem; }
+@media (min-width: 1100px) { .ov-quiz { display: none; } }
+@media (max-width: 768px) { .ov-quiz { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .ov-quiz a { flex: none; } }
 .jp-progress { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin: 1rem 0; padding: .7rem 1rem; border: 1px solid var(--border); border-left: 3px solid var(--ui); border-radius: var(--radius); font-size: .92rem; color: var(--text-muted); }
 .jp-progress[hidden] { display: none; }
 .jp-progress a { color: var(--text-muted); }

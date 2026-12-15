@@ -899,12 +899,11 @@
     if (audLv) {
       var gmBase = (EN ? '/' : '/zh/') + audLv + '-practice/', gmDone = chalGet(jstDay()), gmBest = spBest();
       h += '<nav class="q-gm" aria-label="' + t('挑战', 'Challenges') + '"><span class="q-gm-k">' + t('挑战', 'Challenges') + '</span>' +
-        '<a href="' + gmBase + '?play=chal" data-gm="chal"><b>🎯 ' + t('今日挑战', 'Daily challenge') + '</b><small>' + t('每天 5 题，人人同一组', '5 a day, the same for everyone') + '</small>' +
+        '<a href="' + gmBase + '?play=chal" data-gm="chal"><b>' + t('今日挑战', 'Daily challenge') + '</b><small>' + t('每天 5 题，人人同一组', '5 a day, the same for everyone') + '</small>' +
           (gmDone ? '<i>' + t('今天已完成 ', 'Done today ') + gmDone.reduce(function (a, b) { return a + b; }, 0) + '/' + gmDone.length + '</i>' : '') + '</a>' +
-        '<a href="' + gmBase + '?play=speed" data-gm="speed"><b>⚡ ' + t('60 秒速答', '60-second sprint') + '</b><small>' + t('汉字读音和写法', 'Kanji reading and writing') + '</small>' +
+        '<a href="' + gmBase + '?play=speed" data-gm="speed"><b>' + t('60 秒速答', '60-second sprint') + '</b><small>' + t('汉字读音和写法', 'Kanji reading and writing') + '</small>' +
           (gmBest ? '<i>' + t('最好 ' + gmBest + ' 题', 'Best: ' + gmBest) + '</i>' : '') + '</a></nav>';
     }
-    if (!rv.length) h += '<p class="q-muted q-lists-empty">' + t('答错的题、收藏的题、答完点的生词会进「复习」，按间隔提醒你再看。', 'Questions you miss or save, and words you tap after answering, go to Review and come back at intervals.') + '</p>';
     Object.keys(D.groups).forEach(function (g) {
       var keys = Object.keys(D.types).filter(function (k) { return D.types[k].g === g; });
       if (!keys.length) return;
