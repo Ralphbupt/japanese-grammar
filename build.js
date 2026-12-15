@@ -35,12 +35,26 @@ const SB_KINDS = [
   { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
   { href: "{l}-listening/", zh: "听力", en: "Listening" },
   { href: "{l}-reading/", zh: "阅读", en: "Reading" },
-  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking" },
+  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["即将内测", "Beta soon"] },
   { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests" },
   { href: "jlpt-past-papers/", zh: "真题", en: "Past papers" },
 ];
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
+// The speaking beta is about to open (owner, 2026-12-16): a card at the top of the page the 口语 row
+// leads to, and the row's `tag`. Asking to join = the page's own comment box (private by default,
+// optional email), read in admin → 反馈. When the beta opens: point the row at /speak/, drop both.
+const SPEAK_SOON = true;
+function speakSoon(id, lang, html) {
+  if (!SPEAK_SOON || id !== "ai-japanese-speaking-prompts") return html;
+  const box = NOTES_SRC ? "#discuss" : "#quiz-feedback";
+  const card = lang.code === "en"
+    ? `<aside class="sp-soon"><b>AI speaking practice: beta opening soon</b><p>Talk in Japanese with an AI partner right here on jpnotes. It speaks at your JLPT level, in 31 everyday scenes such as a convenience store, asking the way or a job interview. Afterwards you get feedback on what you said and say the corrected sentences again.</p><p>Want to try it? <a href="${box}">Leave a message at the end of this page</a> with your email and we'll write when it opens. Only we can see it unless you choose to make it public.</p></aside>`
+    : `<aside class="sp-soon"><b>AI 口语陪练即将开启内测</b><p>直接在 jpnotes 上用日语和 AI 语音对话：它按你的 JLPT 级别说话，有便利店、问路、面试等 31 个场景；聊完告诉你哪里可以说得更好，再把改过的句子重说一遍。</p><p>想参加？<a href="${box}">在本页底部留言</a>并留下邮箱，开放时我们写信告诉你。留言默认只有我们看得到。</p></aside>`;
+  const at = html.indexOf("</h1>", html.indexOf("<main"));
+  if (at < 0) throw new Error("speakSoon: no h1");
+  return html.slice(0, at + 5) + "\n" + card + html.slice(at + 5);
+}
 // The tabs of a skill's pages, under the breadcrumb; the same links leave the page's flat link row.
 function skillTabs(id, lang, html) {
   const L = "N" + ((id.match(/^(?:jlpt-)?n([1-5])-/i) || id.match(/^N([1-5])$/) || [])[1] || ""), en = lang.code === "en";
@@ -962,9 +976,9 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
   document.addEventListener('click', function(e) {
-    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href]');
+    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .sp-soon a[href]');
     if (!a) return;
-    var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
+    var el = a.closest('.quiz-nav') ? 'head' : a.closest('.sp-soon') ? 'soon' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
   }, true);
   // Links to other sites (2026-12-13): the host only, never the path or query, and the
@@ -1952,7 +1966,7 @@ function writeLangPage(id, lang, html) {
       ? html.replace(/<meta charset="[^"]*">/i, (m) => `${m}\n${meta}`)
       : html.replace(/<head>/i, `<head>\n${meta}`);
   }
-  html = skillTabs(id, lang, html);
+  html = speakSoon(id, lang, skillTabs(id, lang, html));
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
   let out = ldGraph(iconize(html));
   if (id === "jlpt-test-tips") out = out.replace(/<\/body>/i, () => `<script>${fs.readFileSync(path.join(__dirname, "site", "tips-level.js"), "utf-8")}</script>\n</body>`);
@@ -3107,7 +3121,7 @@ async function main() {
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
       // data-p: the pages this row stands for (it lights up on all of them).
-      const rows = SB_KINDS.map((k) => `<a class="sb-k" data-nav="chip" data-p="${/\{l\}/i.test(k.href) ? [sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0])].join(" ") : ""}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span></a>`).join("\n  ");
+      const rows = SB_KINDS.map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`).join("\n  ");
       sidebarHtml.push(
         `<div class="sb-panel" data-level="${L}">
   ${rows}
@@ -3482,6 +3496,8 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
           || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
   if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
+  // 口语 and 真题 lead to the same page from every level's list: lit in all five.
+  if (item && item.classList.contains('sb-k')) sidebar.querySelectorAll('.sb-k[data-p~="' + slug + '"]').forEach(function (a) { a.classList.add('on'); });
   // Mixed practice has no row: the 开始做题 row is that page.
   var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
@@ -8027,6 +8043,7 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-k { display: block; padding: .38rem 1.2rem; font-size: .84rem; font-weight: 600; line-height: 1.4; color: var(--sidebar-heading); text-decoration: none; }
 #sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
 #sidebar .sb-k.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
+#sidebar .sb-tag { margin-left: .5rem; padding: .1rem .4rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .64rem; font-style: normal; font-weight: 600; vertical-align: .08em; white-space: nowrap; }
 #sidebar .sb-panel .nav-group-wrap { display: none; }
 #sidebar .sb-panel .nav-group-wrap.here { display: block; margin-top: .4rem; border-top: 1px solid var(--sidebar-border, var(--border)); }
 #sidebar .sb-chips { display: flex; flex-wrap: wrap; gap: .3rem; padding: .25rem 1rem .5rem 1.2rem; }
@@ -8292,6 +8309,10 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .quiz-cta .quiz-cta-more { margin: .8rem 0 0; font-size: .88rem; color: var(--text-muted); }
 .quiz-cta .quiz-cta-more a { display: inline; padding: 0; border-radius: 0; background: none; color: var(--link); font-weight: 400; text-decoration: underline; }
 .nav-hub { margin: .2rem .6rem .6rem; font-weight: 600; }
+/* The speaking beta's notice (speakSoon()). */
+.sp-soon { margin: 1rem 0 1.4rem; padding: .9rem 1.1rem; border-left: 3px solid var(--ui); border-radius: var(--radius-sm); background: var(--ui-soft); }
+.sp-soon b { font-size: 1.05rem; color: var(--text-strong); }
+.sp-soon p { margin: .4rem 0 0; font-size: .94rem; line-height: 1.7; }
 /* A skill's pages (词汇, 语法): tabs under the breadcrumb. */
 .sk-tabs { display: flex; align-items: center; gap: .2rem; margin: .3rem 0 1.4rem; border-bottom: 1px solid var(--border); overflow-x: auto; scrollbar-width: none; }
 .sk-tabs::-webkit-scrollbar { display: none; }
