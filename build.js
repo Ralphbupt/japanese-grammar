@@ -37,7 +37,6 @@ const SB_KINDS = [
   { href: "{l}-reading/", zh: "阅读", en: "Reading" },
   { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["开发中", "In development"] },
   { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests" },
-  { href: "jlpt-past-papers/", zh: "官方样题", en: "Official samples" },
 ];
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
@@ -3494,7 +3493,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
           || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
   if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
-  // 口语 and 真题 lead to the same page from every level's list: lit in all five.
+  // 口语 leads to the same page from every level's list: lit in all five.
   if (item && item.classList.contains('sb-k')) sidebar.querySelectorAll('.sb-k[data-p~="' + slug + '"]').forEach(function (a) { a.classList.add('on'); });
   // Mixed practice has no row: the 开始做题 row is that page.
   var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
