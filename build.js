@@ -31,12 +31,12 @@ const EXT_STORE_URL = "";
 // beside its skill, not into a row of its own. Mixed practice is the 开始做题 row at the top.
 const SB_KINDS = [
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", more: [["{l}-vocabulary-list/", "单词表", "List"], ["{l}-kanji/", "汉字", "Kanji", ["N5", "N4"]]] },
-  { href: "{L}/", zh: "语法", en: "Grammar", more: [["{l}-cards/", "卡片", "Cards"], ["{l}-grammar-audio/", "听读", "Audio"]] },
+  { href: "{L}/", zh: "语法", en: "Grammar", more: [["{l}-cards/", "卡片", "Cards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "考点", "Exam"]] },
   { href: "{l}-listening/", zh: "听力", en: "Listening", more: [] },
   { href: "{l}-reading/", zh: "阅读", en: "Reading", more: [] },
   { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", more: [] },
   { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests", more: [] },
-  { href: "jlpt-past-papers/", zh: "真题", en: "Past papers", more: [["jlpt-{l}-past-exam-grammar/", "语法考点", "Grammar"]] },
+  { href: "jlpt-past-papers/", zh: "真题", en: "Past papers", more: [] },
 ];
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
 // Hand-written per-page <title>s (and optional descriptions) — see seo-titles.js.
@@ -8010,8 +8010,11 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-panel.on { display: block; }
 #sidebar .sb-r { display: flex; align-items: baseline; gap: .1rem; padding-right: .7rem; }
 #sidebar .sb-r a { color: var(--sidebar-text); text-decoration: none; line-height: 1.4; white-space: nowrap; border-radius: var(--radius-sm); }
-#sidebar .sb-r .sb-k { flex: 1 1 auto; padding: .36rem .4rem .36rem 1.2rem; font-size: .84rem; font-weight: 600; color: var(--sidebar-heading); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
-#sidebar .sb-r .sb-x { flex: none; padding: .3rem .42rem; font-size: .74rem; }
+#sidebar .sb-r .sb-k { flex: 1 1 auto; padding: .36rem .2rem .36rem 1.2rem; font-size: .84rem; font-weight: 600; color: var(--sidebar-heading); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+#sidebar .sb-r .sb-x { flex: none; padding: .3rem .32rem; font-size: .74rem; }
+/* English names are wider: three of them go under the skill's name. */
+body.lang-en #sidebar .sb-r:has(.sb-x + .sb-x + .sb-x) { flex-wrap: wrap; padding-left: calc(1.2rem - .32rem); }
+body.lang-en #sidebar .sb-r:has(.sb-x + .sb-x + .sb-x) .sb-k { flex-basis: 100%; margin-left: calc(.32rem - 1.2rem); padding-bottom: .05rem; }
 #sidebar .sb-r a:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
 #sidebar .sb-r a.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 0 0 0 1px var(--ui); }
 #sidebar .sb-r .sb-k.on { box-shadow: inset 3px 0 0 var(--ui); }
