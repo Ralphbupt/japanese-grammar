@@ -28,7 +28,7 @@ const EXT_STORE_URL = "";
 // What a level has, by skill — the way the test and its readers divide it (a collaborator's
 // outline, 2026-12-16). The sidebar shows the skills only, one row each; the pages of a skill that
 // has several (`pages`) switch between each other with a row of tabs at their top (skillTabs()).
-// {l} = n5, {L} = N5; `only` = the levels that have the page. A new page goes into its skill's
+// {l} = n5, {L} = N5; a page's 4th item = the levels that have it. A new page goes into its skill's
 // `pages`, not into the sidebar. Mixed practice is the 开始做题 row at the top.
 const SB_KINDS = [
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },

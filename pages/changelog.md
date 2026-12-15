@@ -8,6 +8,16 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-16 · 新的侧栏：先选级别，再选学什么||2026-12-16 · New sidebar: pick your level, then what to study
+
+:::zh
+侧栏重新整理过：先点 N5–N1 选级别，下面是这个级别的词汇、语法、听力、阅读、口语、模拟题和真题，选过的级别会记住。词汇和语法的页面顶部多了一排标签，可以在课程、卡片、听读、真题考点之间，或练习题、单词表、汉字表之间切换。
+:::
+
+:::en
+The sidebar is reorganised: pick N5–N1, and below it is what that level has — vocabulary, grammar, listening, reading, speaking, mock tests and past papers. Your level is remembered. Vocabulary and grammar pages now have tabs at the top: lessons, flashcards, audio and points seen in past tests, or questions, word list and kanji.
+:::
+
 ## 2026-12-08 · AI 口语陪练（邀请内测）、价格和条款页||2026-12-08 · AI speaking practice (invited beta), pricing and policy pages
 
 :::zh
