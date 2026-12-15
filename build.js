@@ -3414,12 +3414,12 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
 <nav id="sidebar" class="collapsed" data-ab-nav="1">
   <div class="nav-tools">
     <button id="menu-toggle" type="button" class="nav-tool-btn" aria-label="显示/收起侧栏 / Toggle sidebar" title="显示/收起侧栏 / Toggle sidebar">${ICON_SIDEBAR}</button>
+    <div class="nav-header"><a data-nav="logo" href="${SITE_PATH}"><span class="seal-mark" aria-hidden="true" lang="ja">合格</span><span>jpnotes<span class="logo-tld">.dev</span></span></a></div>
     <button id="search-btn" type="button" class="nav-tool-btn nav-tool-extra" aria-label="搜索 / Search" title="搜索 / Search ( / )">${ICON_SEARCH}</button>
     <button id="ai-btn" type="button" class="nav-tool-btn nav-tool-extra nav-tool-ai" aria-label="问 AI / Ask AI" title="问 AI / Ask AI">${ICON_CHAT}</button>
     <button id="settings-btn" type="button" class="nav-tool-btn nav-tool-extra" aria-label="账号与设置 / Account & settings" title="账号与设置 / Account & settings">${ICON_USER}</button>
   </div>
   <div class="nav-scroll">
-  <div class="nav-header"><a href="${SITE_PATH}" style="color:inherit;text-decoration:none;"><span class="seal-mark" aria-hidden="true" lang="ja">合格</span>jpnotes.dev</a></div>
   <a class="sb-today" data-nav="today" href="${SITE_PATH}practice/"><span><b><span class="lang-zh">开始做题</span><span class="lang-en">Start practising</span></b><small><span class="lang-zh">选一个级别</span><span class="lang-en">Pick a level</span></small></span><span class="sb-go">›</span></a>
   ${sidebarHtml.join("\n  ")}
   </div>
@@ -3602,6 +3602,14 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     var t = h ? h.textContent.trim() : '', sec = 'ABCDEFGH'.indexOf(t.charAt(0)) >= 0 && '.．'.indexOf(t.charAt(1)) >= 0 ? t.charAt(0) : '';
     if (window.gaEvent) window.gaEvent('lesson_answer_open', { sec: sec, page: location.pathname });
   }, true);
+
+  // Sidebar closed: the logo shows only at the top of the page (CSS .pg-scrolled).
+  var atTop = null, topMark = function () {
+    var t = window.scrollY < 12;
+    if (t !== atTop) { atTop = t; document.documentElement.classList.toggle('pg-scrolled', !t); }
+  };
+  window.addEventListener('scroll', topMark, { passive: true });
+  topMark();
 
   // Phone top bar: where you are (links to the level overview), the tool
   // buttons, and it slides away while scrolling down.
@@ -7878,13 +7886,24 @@ body:not(.has-ai) .nav-tool-ai {
 #sidebar.collapsed .nav-scroll {
   pointer-events: none;
 }
-.nav-header {
-  font-size: 1.2rem; font-weight: 700; color: var(--sidebar-heading);
-  padding: .8rem 1.2rem 1rem;
-  border-bottom: 1px solid var(--sidebar-border);
-  margin-bottom: .5rem;
-  white-space: nowrap;
+/* The logo shares the top row with the sidebar button, so it stays in view while
+   the list scrolls. Sidebar closed: it stands at the top of the page and goes away
+   once the reader scrolls (text would run under it); phones have the top bar instead. */
+.nav-header { font-size: 1.1rem; font-weight: 700; color: var(--sidebar-heading); margin-left: .25rem; white-space: nowrap; transition: opacity var(--transition); }
+.nav-header a { display: flex; align-items: center; color: inherit; text-decoration: none; }
+.nav-header .seal-mark { margin-right: .5rem; }
+#sidebar:not(.collapsed) .nav-tools { border-bottom: 1px solid var(--sidebar-border); }
+#sidebar .nav-scroll .sb-today { margin-top: .6rem; }
+#sidebar.collapsed .nav-header { color: var(--text-strong); }
+html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden; pointer-events: none; }
+@media (max-width: 768px) {
+  #sidebar.collapsed .nav-header { display: none; }
+  /* Home: the top bar's title is the logo, in what six buttons leave of the row. */
+  #m-title:has(.seal-mark) { display: flex; align-items: center; }
+  #m-title .seal-mark { flex: none; margin-right: .3rem; }
+  #m-title .logo-tld { display: none; }
 }
+@media (max-width: 380px) { #m-title .seal-mark { display: none; } }
 /* Accordion level header (a <button> spanning the row) */
 .nav-group {
   display: flex; align-items: center; justify-content: space-between; gap: .5rem;
