@@ -31,6 +31,8 @@ const EXT_STORE_URL = "";
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. A new page goes into its skill's
 // `pages`, not into the sidebar. Mixed practice is the card under the level buttons.
 const SB_KINDS = [
+  // `only`: the levels that have the row. The kana charts come first for a beginner (500 readers a month, the most read lesson).
+  { href: "lesson00/", zh: "五十音图", en: "Kana chart", only: ["N5"] },
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
   { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]], also: "jlpt-{l}-key-grammar" },
   { href: "{l}-listening/", zh: "听力", en: "Listening" },
@@ -410,7 +412,7 @@ const homePickHtml = () => {
   const B = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
   return `<div class="pick"><p class="pick-q">${B("你在准备哪一级？", "Which JLPT level are you studying for?")}</p><div class="pick-lvs">` +
     HOME_PICK_LV.map((l) => `<a class="pick-lv" data-lv="${l[0]}" href="${l[0].toLowerCase()}-practice/#start=daily"><b>${l[0]}</b><span class="pick-n">${B(l[1], l[3])}</span><span class="pick-d">${B(l[2], l[4])}</span></a>`).join("") +
-    `</div><p class="pick-more">${B("点一下直接开始 10 道题，每题都有解析。还不确定？", "One tap starts 10 questions, each explained. Not sure? ")}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a></p></div>`;
+    `</div><p class="pick-more">${B("点一下直接开始 10 道题，每题都有解析。还不确定？", "One tap starts 10 questions, each explained. Not sure? ")}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a><br>${B("还不认识假名？", "Can't read kana yet? ")}<a href="lesson00/">${B("看五十音图，点一下听发音", "Open the kana chart and tap to hear each sound")}</a></p></div>`;
 };
 // Runs inline right after the buttons (before first paint): marks the level
 // the reader practised last; clicks go to the /zh/ pages for Chinese readers.
@@ -3154,7 +3156,7 @@ async function main() {
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
       // data-p: the pages this row stands for (it lights up on all of them).
-      const rows = SB_KINDS.map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0]), ...(k.also ? [sbFill(k.also, L)] : [])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`).join("\n  ");
+      const rows = SB_KINDS.filter((k) => !k.only || k.only.includes(L)).map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0]), ...(k.also ? [sbFill(k.also, L)] : [])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`).join("\n  ");
       sidebarHtml.push(
         `<div class="sb-panel" data-level="${L}">
   ${rows}
@@ -3542,6 +3544,8 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
   // 口语 leads to the same page from every level's list: lit in all five.
   if (item && item.classList.contains('sb-k')) sidebar.querySelectorAll('.sb-k[data-p~="' + slug + '"]').forEach(function (a) { a.classList.add('on'); });
+  // A row only one level has (the kana chart): the page belongs to that level.
+  if (!curLv && slug === 'lesson00') curLv = 'N5';
   // Mixed practice has no row: the card under the level buttons is that page.
   var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
