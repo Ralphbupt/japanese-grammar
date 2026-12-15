@@ -34,7 +34,7 @@ const SB_KINDS = [
   // `only`: the levels that have the row. The kana charts come first for a beginner (500 readers a month, the most read lesson).
   { href: "lesson00/", zh: "五十音图", en: "Kana chart", only: ["N5"] },
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
-  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]], also: "jlpt-{l}-key-grammar" },
+  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-grammar/", "练习题", "Questions"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]], also: "jlpt-{l}-key-grammar" },
   { href: "{l}-listening/", zh: "听力", en: "Listening" },
   { href: "{l}-reading/", zh: "阅读", en: "Reading" },
   { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["开发中", "Soon"] },
@@ -674,8 +674,9 @@ const TTS_JS = `document.addEventListener('DOMContentLoaded', function(){
 // types, a page of its own because that's what people look for ("JLPT N3 reading
 // practice"). To drop a level, take it out of `levels`.
 const SUBSET_PAGES = [
-  { id: "reading", group: "dokkai", levels: ["N5", "N4", "N3", "N2", "N1"] },
-  { id: "vocabulary", group: "moji", levels: ["N5", "N4", "N3", "N2", "N1"] },
+  { id: "reading", group: "dokkai", ic: "📖", zh: "阅读", en: "Reading", levels: ["N5", "N4", "N3", "N2", "N1"] },
+  { id: "vocabulary", group: "moji", ic: "🔤", zh: "词汇", en: "Vocabulary", levels: ["N5", "N4", "N3", "N2", "N1"] },
+  { id: "grammar", group: "bunpou", ic: "✍", zh: "语法", en: "Grammar", levels: ["N5", "N4", "N3", "N2", "N1"] },
 ];
 
 const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
@@ -978,7 +979,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
   // 2026-11-23): what readers open from the navigation, and from what kind of page.
   function kindOf(p) {
     var m;
-    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|kanji|mock-test|cards|grammar-audio)\\/$/)) ? m[1]
+    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|grammar|kanji|mock-test|cards|grammar-audio)\\/$/)) ? m[1]
       : /\\/jlpt-n[1-5]-past-exam-grammar\\/$/.test(p) ? 'past-exam-grammar' : /^\\/(zh\\/)?(words|my-grammar|my-notes|discuss|review)\\/$/.test(p) ? p.replace(/^\\/(zh\\/)?|\\/$/g, '')
       : /\\/N[1-5]\\/$/.test(p) ? 'overview' : /_grammar_list\\/$/.test(p) ? 'checklist' : /^\\/(zh\\/)?(practice|listening|reading|vocabulary|mock-test|guides|grammar-audio)\\/$/.test(p) ? 'hub'
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
@@ -2769,7 +2770,7 @@ async function main() {
       { href: `${SITE_PATH}${lv}-practice/`, zh: "✍ 练习题", en: "✍ Practice questions" },
       loadQuizLevel(level).qs.some((q) => q._kind === "choukai") && { href: `${SITE_PATH}${lv}-listening/`, zh: "🎧 听力练习", en: "🎧 Listening practice" },
       fs.existsSync(path.join(__dirname, "questions", level, "mock-1")) && { href: `${SITE_PATH}${lv}-mock-test/`, zh: "⏱ 模拟题", en: "⏱ Mock test" },
-      ...SUBSET_PAGES.filter((p) => p.levels.includes(level)).map((p) => ({ href: `${SITE_PATH}${lv}-${p.id}/`, zh: p.id === "reading" ? "📖 阅读练习" : "🔤 词汇练习", en: p.id === "reading" ? "📖 Reading practice" : "🔤 Vocabulary practice" })),
+      ...SUBSET_PAGES.filter((p) => p.levels.includes(level)).map((p) => ({ href: `${SITE_PATH}${lv}-${p.id}/`, zh: `${p.ic} ${p.zh}练习`, en: `${p.ic} ${p.en} practice` })),
       { href: `${SITE_PATH}${lv}-cards/`, zh: "🗂 语法卡片", en: "🗂 Grammar flashcards" },
       fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${lv}.json`)) && { href: `${SITE_PATH}${lv}-grammar-audio/`, zh: "🎧 语法听读", en: "🎧 Grammar audio" },
     ].filter(Boolean);
@@ -2780,6 +2781,7 @@ async function main() {
     const kind = (q.href.match(/-([a-z-]+)\/$/) || [])[1];
     const T = { practice: ["✍ JLPT " + level + " 练习题", "✍ JLPT " + level + " practice test"], listening: ["🎧 JLPT " + level + " 听力练习", "🎧 JLPT " + level + " listening practice"],
       reading: ["📖 JLPT " + level + " 阅读练习", "📖 JLPT " + level + " reading practice"], vocabulary: ["🔤 JLPT " + level + " 词汇练习", "🔤 JLPT " + level + " vocabulary practice"],
+      grammar: ["✍ JLPT " + level + " 语法练习", "✍ JLPT " + level + " grammar practice"],
       "mock-test": ["⏱ JLPT " + level + " 模拟题", "⏱ JLPT " + level + " mock test"], cards: ["🗂 " + level + " 语法卡片", "🗂 " + level + " grammar flashcards"],
       "grammar-audio": ["🎧 " + level + " 语法听读", "🎧 " + level + " grammar audio"] }[kind];
     return T ? T[en ? 1 : 0] : en ? q.en : q.zh;
@@ -5643,6 +5645,10 @@ ${AI_SCRIPT}
       bunmyaku: ["选能填进空格的词。空格前后的词决定答案，所以背单词要连搭配的助词和动词一起背。", "Choose the word that fits the blank. The words right next to the blank decide it, so learn words with the particles and verbs they go with."],
       iikae: ["选和画线部分意思最接近的说法。看选项之前，先自己换一种说法。", "Choose the option closest in meaning to the underlined part. Put it in your own words before you read the options."],
       youhou: ["四个句子用了同一个词，只有一句自然。看它和什么搭配（主语、宾语、场合），不只看词典释义。", "Four sentences use the same word and one is natural. Check what the word combines with (subject, object, situation), not just its dictionary meaning."],
+      bunpou: ["选能填进空格的语法。先看空格前后：前面是什么形（て形、辞书形、名词），往往能先排除一部分选项；剩下的再看意思。", "Choose the grammar that fits the blank. Look at what comes right before it (て-form, dictionary form, noun): that often rules out some options. Then decide by meaning."],
+      joshi: ["填助词。看后面的动词要什么助词（〜に会う、〜を出る），再看空格前的词是地点、对象还是工具。", "Fill in the particle. Check which particle the verb takes (〜に会う, 〜を出る), then whether the word before the blank is a place, an object or a tool."],
+      narabe: ["四块排成一句，答★那一格。先把能固定接在一起的两块连上，再看哪块能接句尾，最后通读一遍。", "Put four pieces in order and answer with the one on ★. Join the two that must go together, find the one that fits the end of the sentence, then read it through."],
+      bunshou: ["一篇短文里有几个空格。选项单看都说得通，要看前后句的关系：接续词、指示词和句尾的说法。", "A short text with several blanks. Each option can look right alone; the sentences around it decide: connectives, これ / それ, and sentence endings."],
       short: ["一篇一问。先看问题；答案通常落在一句话上，多半靠近结尾。", "One question per text. Read the question first; the answer usually rests on a single sentence, often near the end."],
       mid: ["几道题按文章顺序出。画线部分和「これ・それ」指的是刚说过的内容，回到前一句去找。", "Several questions, in the order of the text. Underlined words and これ / それ point back to what was just said — reread the sentence before."],
       long: ["先扫一眼问题，再从头读一遍。题目顺着文章走，最后一题多半问作者最想说的话。", "Skim the questions, then read once from the top. The questions follow the text, and the last one usually asks for the writer's main point."],
@@ -5696,8 +5702,8 @@ ${lessonList}${(() => {
       return `<p>${L(`另外，下面这几课在更早的阶段提前教了 ${level} 的语法，它们的题也在这里：`, `These earlier lessons teach some ${level} grammar ahead of time; their questions are here too:`)}</p><ul class="lesson-list">${li}</ul>`;
     })()}</section>`;
     }
-    if (kind === "reading" || kind === "vocabulary") {
-      const reading = kind === "reading", group = reading ? "dokkai" : "moji", t = bundle.practice.types;
+    if (kind === "reading" || kind === "vocabulary" || kind === "grammar") {
+      const reading = kind === "reading", gram = kind === "grammar", group = reading ? "dokkai" : gram ? "bunpou" : "moji", t = bundle.practice.types;
       const qs = bundle.practice.questions.filter((q) => t[q.type] && t[q.type].g === group);
       const keys = Object.keys(t).filter((k) => t[k].g === group && qs.some((q) => q.type === k));
       const nP = new Set(qs.map((q) => q.passage).filter(Boolean)).size;
@@ -5709,10 +5715,12 @@ ${lessonList}${(() => {
       const sit = cfg.sections.find((x) => x.types.includes(keys[0])), alone = cfg.sections.length > 2 && !reading;
       const sitName = en ? sit.en : sit.zh;
       return `<section class="quiz-about">
-<h2>${L(`JLPT ${level} ${reading ? "阅读" : "文字词汇"}考什么`, `What the JLPT ${level} ${reading ? "reading" : "vocabulary"} section tests`)}</h2>
+<h2>${L(`JLPT ${level} ${reading ? "阅读" : gram ? "语法" : "文字词汇"}考什么`, `What the JLPT ${level} ${kind} section tests`)}</h2>
 <p>${reading
   ? L(`阅读在「${sitName}」这一场里，${cfg.sections.length > 2 ? "和语法一起" : "和文字词汇、语法一起"}共 ${sit.minutes} 分钟，时间自己分配，所以要给阅读留够时间。${split ? "阅读单独计分。" : "阅读和言语知识合并计分。"}真考的题型和题数：`,
       `Reading is part of the “${sitName}” sitting: ${sit.minutes} minutes shared with ${cfg.sections.length > 2 ? "grammar" : "vocabulary and grammar"}, and how you divide them is up to you — leave enough for the passages. ${split ? "Reading gets its own score." : "Reading is scored together with language knowledge."} The item types and how many of each are on the test:`)
+  : gram ? L(`语法在「${sitName}」这一场里，${cfg.sections.length > 2 ? "和阅读" : "和文字词汇、阅读"}共 ${sit.minutes} 分钟。语法做得快，阅读才有时间。真考的题型和题数：`,
+      `Grammar is part of the “${sitName}” sitting: ${sit.minutes} minutes shared with ${cfg.sections.length > 2 ? "reading" : "vocabulary and reading"}. Quick grammar answers are what buys time for the passages. The item types and how many of each are on the test:`)
   : L(`文字词汇${alone ? `是第一场，单独 ${sit.minutes} 分钟` : `在「${sitName}」这一场里，和语法、阅读共 ${sit.minutes} 分钟，排在最前面`}。每题只有一个词或一句话，做得快才能把时间留给后面。真考的题型和题数：`,
       `Vocabulary ${alone ? `is the first sitting, ${sit.minutes} minutes on its own` : `opens the “${sitName}” sitting, ${sit.minutes} minutes shared with grammar and reading`}. Each item is one word or one sentence; answering fast is what leaves time for the rest. The item types and how many of each are on the test:`)}</p>
 <table><tr><th>${L("题型", "Item type")}</th><th>${L("真考题数", "On the test")}</th><th>${L("这里的题", "Questions here")}</th></tr>${keys.map((k) => `<tr><td>${tName(k)}</td><td>${onTest[k] || "—"}</td><td>${qs.filter((q) => q.type === k).length}</td></tr>`).join("")}</table>
@@ -5722,8 +5730,9 @@ ${lessonList}${(() => {
 ${typeTips(keys, reading ? "jlpt-reading-tips" : "jlpt-vocabulary-grammar-tips", reading ? "JLPT 阅读做题技巧" : "JLPT 文字词汇・语法做题技巧", reading ? "JLPT reading tips" : "JLPT vocabulary and grammar tips")}
 <h2>${L("怎么用", "How it works")}</h2>
 <ul>
-<li>${L(reading ? "每天一组，或者按题型专练。一篇文章的题连在一起做。" : "每天一组，或者按题型专练，比如只练汉字读音。", reading ? "A daily set, or drill one format. All the questions on a passage come together." : "A daily set, or drill one format, such as kanji readings.")}</li>
+<li>${L(reading ? "每天一组，或者按题型专练。一篇文章的题连在一起做。" : gram ? "每天一组，或者按题型专练，比如只练排序题（★）。" : "每天一组，或者按题型专练，比如只练汉字读音。", reading ? "A daily set, or drill one format. All the questions on a passage come together." : gram ? "A daily set, or drill one format, such as sentence order (★)." : "A daily set, or drill one format, such as kanji readings.")}</li>
 <li>${L("答完马上看正确答案为什么对、每个错误选项为什么错，还可以让 AI 针对你选的选项讲解。", "After each answer, see why the right option is right and why each wrong one is wrong, and ask the AI about the option you picked.")}</li>
+${gram ? `<li>${L(`解析里有链接，直接到讲这个语法点的课文。想先学再练，从 <a href="${SITE_PATH}${level}/">${level} 语法课程</a>开始。`, `Each explanation links to the lesson that teaches the point. To study first, start with the <a href="${SITE_PATH}${level}/">${level} grammar lessons</a>.`)}</li>` : ""}
 ${reading ? `<li>${L("做完一篇的最后一题后，可以看全文翻译。短文、中篇和长篇还能听全文朗读。", "After the last question on a passage, read the full translation. Most passages can also be played aloud.")}</li>` : ""}
 <li>${L("答错或点了「不会」的题会进错题本，过几天再考你。", "Questions you miss or mark “I don’t know” come back a few days later.")}</li>
 <li>${L("进度保存在这个浏览器里，不用注册；想在手机和电脑之间同步，可以在右上角登录。", "Progress stays in this browser, no account needed; sign in (top right) to sync it across your devices.")}</li>
@@ -5732,7 +5741,7 @@ ${reading ? `<li>${L("做完一篇的最后一题后，可以看全文翻译。�
 <dl>
 <dt>${L("免费吗？", "Is it free?")}</dt><dd>${L("完全免费，也不用注册。", "Yes — and no sign-up.")}</dd>
 <dt>${L("是真题吗？", "Are these past papers?")}</dt><dd>${L(`不是。题目全部原创，题型和难度按 ${level} 真题设计。`, `No. Every question is original, written to the real ${level}'s formats and difficulty.`)}</dd>
-<dt>${L("有振假名吗？", "Is there furigana?")}</dt><dd>${reading
+<dt>${L("有振假名吗？", "Is there furigana?")}</dt><dd>${reading || gram
   ? (easy ? L("有，和真考一样。", "Yes, as on the real test.") : level === "N3" ? L("只给基础汉字以外的词加，和真考的做法接近。", "Only on words with less common kanji, close to the real test.") : L("没有，和真考一样。", "No, as on the real test."))
   : L("词汇题没有，和真考一样。", "No, as on the real test.")}</dd>
 ${officialFaq}
@@ -5864,6 +5873,7 @@ ${(() => {
   const SAMPLE_TYPES = {
     practice: ["kanji", "bunpou", "narabe", "short", "kadai|point|sokuji"],
     vocabulary: ["kanji", "hyouki", "bunmyaku", "iikae", "youhou"],
+    grammar: ["bunpou", "joshi", "narabe", "bunpou"],
     reading: ["short", "mid", "info"],
     listening: ["kadai", "point", "sokuji", "hatsuwa|gaiyou"],
     mock: ["bunmyaku", "bunpou", "narabe", "iikae", "short"],
@@ -5877,7 +5887,7 @@ ${(() => {
       for (const type of spec.split("|")) {
         const list = pr.questions.filter((q) => q.type === type && ok(q) && !used.has(q.passage || q.id)).sort((a, b) => (a.id < b.id ? -1 : 1));
         if (!list.length) continue;
-        const q = list[Math.floor(list.length * (kind === "mock" ? 0.71 : 0.37))];
+        const q = list[Math.floor(list.length * (kind === "mock" ? 0.71 : kind === "grammar" ? 0.55 : 0.37))];
         used.add(q.passage || q.id); out.push(q); break;
       }
     }
@@ -5996,13 +6006,11 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
     // The pages link to each other (when the other one exists).
     // Practice-type pages leave out grammar audio and the vocabulary list here: the app's own row links
     // them right under the main button (2026-12-03, no entry twice on one page).
-    const practiceLike = (here) => [practiceId, listeningId, `${lv}-reading`, `${lv}-vocabulary`].includes(here);
+    const practiceLike = (here) => [practiceId, listeningId, `${lv}-reading`, `${lv}-vocabulary`, `${lv}-grammar`].includes(here);
     const navLinks = (here, en) => [
       here !== practiceId && `<a href="${SITE_PATH}${practiceId}/">✍ ${en ? "Practice by question type" : "按题型练习"}</a>`,
       here !== listeningId && hasCk && `<a href="${SITE_PATH}${listeningId}/">🎧 ${en ? `${level} listening practice` : `${level} 听力练习`}</a>`,
-      ...SUBSET_PAGES.filter((p) => p.levels.includes(level) && here !== `${lv}-${p.id}`).map((p) => (p.id === "reading"
-        ? `<a href="${SITE_PATH}${lv}-reading/">📖 ${en ? `${level} reading practice` : `${level} 阅读练习`}</a>`
-        : `<a href="${SITE_PATH}${lv}-vocabulary/">🔤 ${en ? `${level} vocabulary practice` : `${level} 词汇练习`}</a>`)),
+      ...SUBSET_PAGES.filter((p) => p.levels.includes(level) && here !== `${lv}-${p.id}`).map((p) => `<a href="${SITE_PATH}${lv}-${p.id}/">${p.ic} ${en ? `${level} ${p.en.toLowerCase()} practice` : `${level} ${p.zh}练习`}</a>`),
       here !== mockId && mocks.length && `<a href="${SITE_PATH}${mockId}/">⏱ ${en ? `Timed ${level} mock test` : `${level} 模拟题（计时）`}</a>`,
       here !== cardsId && `<a href="${SITE_PATH}${cardsId}/">🗂 ${en ? "Grammar flashcards" : "语法卡片（在线背）"}</a>`,
       here !== gaId && !practiceLike(here) && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
@@ -6076,7 +6084,16 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const pIds = new Set(subQs.map((q) => q.passage).filter(Boolean));
       const subSrc = writeQuizDataByLang(`${pageId}.json`, { ...practice, page: p.id, types: subTypes, questions: subQs,
         passages: Object.fromEntries(Object.entries(practice.passages || {}).filter(([id]) => pIds.has(id))) });
-      const pageMeta = reading ? {
+      const pageMeta = p.id === "grammar" ? {
+        en: { title: `JLPT ${level} Grammar Practice — ${plus(subQs.length)} Free Questions with Explanations`,
+          desc: `Free JLPT ${level} grammar practice: ${subQs.length} exam-style questions — fill in the blank, ${level === "N1" ? "" : "particles, "}sentence order (★) and text grammar — with every option explained. No sign-up.`,
+          h1: `JLPT ${level} Grammar Practice`, crumb: `${level} Grammar practice`,
+          lead: `Every grammar item type of the ${level}. After each answer, see why each option is right or wrong, with a link to the lesson that teaches it.`, nav: navLinks(pageId, true) },
+        zh: { title: `JLPT ${level} 语法练习 - ${plus(subQs.length)} 道在线语法题，附详细解析`,
+          desc: `免费 JLPT ${level} 语法在线练习：${subQs.length} 道仿真题，覆盖语法选择、${level === "N1" ? "" : "助词填空、"}句子排序（★）和文章语法，每个选项都有解析，并链到对应课文。`,
+          h1: `JLPT ${level} 语法练习`, crumb: `${level} 语法练习`,
+          lead: `${level} 语法的全部题型。答完马上看每个选项为什么对、为什么错，并能直接打开讲这个语法点的课文。`, nav: navLinks(pageId, false) },
+      } : reading ? {
         en: { title: `JLPT ${level} Reading Practice — ${pIds.size} Free Passages with Translations`,
           desc: `Free JLPT ${level} reading practice: ${pIds.size} original passages in every test format, with full translations and every option explained. No sign-up.`,
           h1: `JLPT ${level} Reading Practice`, crumb: `${level} Reading`,
@@ -6089,11 +6106,11 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
         en: { title: `JLPT ${level} Vocabulary Practice — ${plus(subQs.length)} Free Kanji & Word Questions`,
           desc: `Free JLPT ${level} vocabulary practice: ${subQs.length} exam-style questions on kanji readings, writing and word use, with every option explained. No sign-up.`,
           h1: `JLPT ${level} Vocabulary Practice`, crumb: `${level} Vocabulary`,
-          lead: `Every vocabulary item type of the ${level}: kanji readings, writing, word choice and more. Answer, then see why each option is right or wrong.${vlLangs.includes("en") ? ` Want the words themselves? The <a href="${SITE_PATH}${vlId}/">${level} vocabulary list</a> has every word the real ${level} tests asked, read aloud.` : ""}`, nav: navLinks(pageId, true) },
+          lead: `Every vocabulary item type of the ${level}: kanji readings, writing, word choice and more. Answer, then see why each option is right or wrong.`, nav: navLinks(pageId, true) },
         zh: { title: `JLPT ${level} 词汇练习 - ${plus(subQs.length)} 道文字词汇在线题，附详细解析`,
           desc: `免费 JLPT ${level} 文字词汇在线练习：${subQs.length} 道仿真题，覆盖汉字读音、汉字写法和词语运用，每个选项都有解析。`,
           h1: `JLPT ${level} 词汇练习`, crumb: `${level} 词汇`,
-          lead: `${level} 文字词汇的全部题型：汉字读音、汉字写法、选词填空等。答完马上看每个选项为什么对、为什么错。${vlLangs.includes("zh") ? `想先背词：<a href="${SITE_PATH}${vlId}/">${level} 高频词汇</a>收了历年真题考过的全部词，带朗读。` : ""}`, nav: navLinks(pageId, false) },
+          lead: `${level} 文字词汇的全部题型：汉字读音、汉字写法、选词填空等。答完马上看每个选项为什么对、为什么错。`, nav: navLinks(pageId, false) },
       };
       for (const lang of PAGE_LANGS) {
         writeLangPage(pageId, lang, localizePage(renderQuiz(lang, withAbout(pageMeta[lang.code], level, p.id, lang.code === "en", quizBundles[level], langVariant(pageId, lang).url), langVariant(pageId, lang), level, `data-src="${subSrc[lang.code]}"`, subSrc[lang.code]), lang, localizedPageIds));
