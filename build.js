@@ -2047,7 +2047,8 @@ const KANA_CSS = `
 .kc-bar>button[data-act=romaji]{border:1px solid var(--border);border-radius:999px}
 .kc-bar button[aria-pressed=true],.kq-seg button[aria-pressed=true]{background:var(--ui);color:var(--ui-on)}
 .kc-tip{color:var(--text-muted);font-size:.82rem}
-.kc-t{border-collapse:separate;border-spacing:6px;margin:0 -6px;width:calc(100% + 12px);max-width:none;table-layout:fixed}
+.table-scroll:has(>.kc-t){margin-left:-6px;margin-right:-6px}
+.kc-t{border-collapse:separate;border-spacing:6px;margin:0;width:100%;max-width:none;table-layout:fixed}
 .kc-t th:first-child,.kc-t td:first-child{width:4.6rem}
 .kc-t tr,.kc-t th,.kc-t td{border:0;padding:0;background:none!important;text-align:center;font-weight:500}
 .kc-t thead th{font-size:.78rem;color:var(--text-muted);padding-bottom:.1rem}
@@ -2063,7 +2064,7 @@ const KANA_CSS = `
 .kr{font:inherit;font-size:.85rem;font-weight:400;color:var(--text-muted);background:none;border:0;padding:.2rem .3rem;cursor:pointer;white-space:nowrap;border-radius:6px}
 .kr:hover{color:var(--ui);background:var(--ui-soft)}
 .kr-i{font-size:.7rem}
-@media (max-width:480px){.kana-chart .kc{height:3.3rem}.kc-yoon .kc{height:3.2rem}.kc-k{font-size:1.3rem}.kc-t{border-spacing:3px;margin:0 -3px;width:calc(100% + 6px)}.kc-t th:first-child,.kc-t td:first-child{width:3rem}.kr{font-size:.72rem;padding:.1rem}}
+@media (max-width:480px){.kana-chart .kc{height:3.3rem}.kc-yoon .kc{height:3.2rem}.kc-k{font-size:1.3rem}.table-scroll:has(>.kc-t){margin-left:-3px;margin-right:-3px}.kc-t{border-spacing:3px}.kc-t th:first-child,.kc-t td:first-child{width:3rem}.kr{font-size:.72rem;padding:.1rem}}
 .kana-quiz{margin:1rem 0 1.6rem;padding:1.1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius,12px);background:var(--card-bg)}
 .kq-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .7rem;margin:.5rem 0}
 .kq-lab{min-width:3.2rem;font-size:.86rem;color:var(--text-muted)}
