@@ -8021,12 +8021,7 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-tabs { display: flex; gap: .25rem; padding: .3rem 1rem .5rem 1.2rem; }
 #sidebar .sb-tabs button { flex: 1; min-width: 0; padding: .42rem 0 .38rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: var(--radius-sm); background: none; color: var(--sidebar-text); font: 700 .74rem/1 system-ui, sans-serif; letter-spacing: .03em; cursor: pointer; }
 #sidebar .sb-tabs button:hover { border-color: var(--ui); color: var(--sidebar-heading); }
-#sidebar .sb-tabs [aria-pressed="true"], #sidebar .sb-tabs [aria-pressed="true"]:hover { color: #16203a; border-color: transparent; }
-#sidebar .sb-tabs [aria-pressed="true"][data-lv="N5"] { background: #b9ecd0; }
-#sidebar .sb-tabs [aria-pressed="true"][data-lv="N4"] { background: #b8dcff; }
-#sidebar .sb-tabs [aria-pressed="true"][data-lv="N3"] { background: #ffe072; }
-#sidebar .sb-tabs [aria-pressed="true"][data-lv="N2"] { background: #ffbe94; }
-#sidebar .sb-tabs [aria-pressed="true"][data-lv="N1"] { background: #dcc2ff; }
+#sidebar .sb-tabs [aria-pressed="true"], #sidebar .sb-tabs [aria-pressed="true"]:hover { color: var(--ui-on); background: var(--ui); border-color: var(--ui); }
 #sidebar .sb-panel { display: none; }
 #sidebar .sb-panel.on { display: block; }
 #sidebar .sb-k { display: block; padding: .38rem 1.2rem; font-size: .84rem; font-weight: 600; line-height: 1.4; color: var(--sidebar-heading); text-decoration: none; }
