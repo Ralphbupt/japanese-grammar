@@ -29,13 +29,13 @@ const EXT_STORE_URL = "";
 // outline, 2026-12-16). The sidebar shows the skills only, one row each; the pages of a skill that
 // has several (`pages`) switch between each other with a row of tabs at their top (skillTabs()).
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. A new page goes into its skill's
-// `pages`, not into the sidebar. Mixed practice is the 开始做题 row at the top.
+// `pages`, not into the sidebar. Mixed practice is the card under the level buttons.
 const SB_KINDS = [
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
   { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
   { href: "{l}-listening/", zh: "听力", en: "Listening" },
   { href: "{l}-reading/", zh: "阅读", en: "Reading" },
-  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["开发中", "In development"] },
+  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["开发中", "Soon"] },
   { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests" },
 ];
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
@@ -45,11 +45,11 @@ const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L
 const SPEAK_DEV = true;
 function speakDev(id, lang, html) {
   if (!SPEAK_DEV || id !== "ai-japanese-speaking-prompts") return html;
-  const card = lang.code === "en"
-    ? `<aside class="sp-soon"><b>Our own AI speaking practice is in development</b><p>You'll be able to talk in Japanese with an AI partner right here on jpnotes, at your JLPT level, in scenes such as a convenience store or a job interview, and get feedback afterwards. It isn't open yet. Until then, the prompts below let you practise in ChatGPT or Gemini.</p></aside>`
-    : `<aside class="sp-soon"><b>本站的 AI 口语陪练正在开发中</b><p>以后可以直接在 jpnotes 上用日语和 AI 语音对话：按你的 JLPT 级别说话，有便利店、面试等场景，聊完给你讲评。现在还没有开放，可以先用下面的提示词，在 ChatGPT 或 Gemini 里练。</p></aside>`;
+  const card = `<aside class="sp-soon">${lang.code === "en" ? "<b>Our own AI speaking practice is in development</b> and not open yet. For now, use the prompts below." : "<b>本站的 AI 口语陪练正在开发中</b>，还没有开放。现在可以先用下面的提示词。"}</aside>`;
   const at = html.indexOf("</h1>", html.indexOf("<main"));
   if (at < 0) throw new Error("speakDev: no h1");
+  // Mostly folded prompts to copy: a reading time says nothing here.
+  html = html.replace(/ · ⏱ (?:阅读约 \d+ 分钟|\d+ min read)/g, "");
   return html.slice(0, at + 5) + "\n" + card + html.slice(at + 5);
 }
 // The tabs of a skill's pages, under the breadcrumb; the same links leave the page's flat link row.
@@ -1970,8 +1970,12 @@ function writeLangPage(id, lang, html) {
   // ```prompt blocks (text to paste into another app, e.g. the AI speaking prompts guide): wrapped lines and a copy button.
   if (out.includes('<pre><code class="language-prompt">')) {
     out = out.replace(/<pre><code class="language-prompt">/g, () => `<pre class="prompt"><button type="button" class="prompt-copy">${lang.code === "en" ? "Copy" : "复制"}</button><code>`)
+      .replace(/<div class="pp-lv" data-pp hidden>/, `<div class="pp-lv" data-pp="${lang.code}" hidden>`)
       .replace(/<\/body>/i, () => `<script>${PROMPT_COPY_JS}</script>\n</body>`);
   }
+  // The speaking prompts page: the copy button sits in each way's row, the prompt opens on demand.
+  if (out.includes('<details class="pp"')) out = out
+    .replace(/(<details class="pp"[^>]*><summary>[\s\S]*?)(<\/summary>\s*<pre class="prompt">)(<button[^>]*>[^<]*<\/button>)/g, (m, a, b, btn) => `${a}${btn}${b}`);
   if (out.includes('<pre><code class="language-kana">')) out = kanaPage(out, lang);
   fs.writeFileSync(path.join(dir, "index.html"), out, "utf-8");
 }
@@ -2132,7 +2136,30 @@ button.kq-big.playing{box-shadow:0 0 0 3px var(--ui)}
 `;
 
 // Copy button of a ```prompt block: the block's text to the clipboard, GA prompt_copy { i, page }.
-const PROMPT_COPY_JS = `document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.prompt-copy');if(!b)return;var pre=b.parentNode,t=pre.querySelector('code').textContent.replace(/\\n$/,''),o=b.textContent;function ok(){b.textContent='\u2713';setTimeout(function(){b.textContent=o},1500)}function old(){try{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}catch(x){}}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,old);else old();if(window.gaEvent)window.gaEvent('prompt_copy',{i:[].indexOf.call(document.querySelectorAll('pre.prompt'),pre)+1,page:location.pathname})});`;
+const PROMPT_COPY_JS = `document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.prompt-copy');if(!b)return;var pre=b.closest('.pp')?b.closest('.pp').querySelector('pre'):b.parentNode,t=pre.querySelector('code').textContent.replace(/\\n$/,''),o=b.textContent;function ok(){b.textContent='\u2713';setTimeout(function(){b.textContent=o},1500)}function old(){try{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}catch(x){}}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,old);else old();if(window.gaEvent)window.gaEvent('prompt_copy',{i:[].indexOf.call(document.querySelectorAll('pre.prompt'),pre)+1,lv:(document.querySelector('.pp-lv [aria-pressed=true]')||{}).textContent||'',page:location.pathname})});` + `
+(function(){
+  // The speaking prompts page: the level buttons fill in the prompts' [JLPT N…] slot; other [slots] are marked as the reader's to change.
+  var box=document.querySelector('.pp-lv');if(!box)return;
+  var L=box.getAttribute('data-pp')==='en'?{
+    N5:'JLPT N5. Use only the most basic words and です・ます, one short sentence per turn, and speak very slowly and clearly',
+    N4:'JLPT N4. Use basic words and grammar, one or two sentences per turn, a little slowly',
+    N3:'JLPT N3. Ordinary everyday Japanese, no difficult kanji compounds or idioms, two or three sentences per turn, slightly slower than normal',
+    N2:'JLPT N2. Normal speed and vocabulary; keigo and slightly formal expressions are fine',
+    N1:'JLPT N1. Talk as Japanese people do with each other: idioms, keigo and casual speech are all fine'}:{
+    N5:'JLPT N5。只用最基本的词和「です・ます」，每次只说一句短句，说得很慢、很清楚',
+    N4:'JLPT N4。用基本的词和语法，每次 1～2 句，说慢一点',
+    N3:'JLPT N3。用日常会话的普通说法，不用难的汉语词和惯用语，每次 2～3 句，比正常语速稍慢',
+    N2:'JLPT N2。正常的语速和用词，可以用敬语和稍微正式的说法',
+    N1:'JLPT N1。像日本人之间聊天一样说，惯用语、敬语、口语体都可以用'};
+  document.querySelectorAll('pre.prompt code').forEach(function(c){
+    var parts=c.textContent.split(/(\\[[^\\]]+\\])/);c.textContent='';
+    parts.forEach(function(p){if(p.charAt(0)!=='['){c.appendChild(document.createTextNode(p));return}var s=document.createElement('span'),lv=/^\\[JLPT N\\d/.test(p);s.className=lv?'pp-lvl':'pp-slot';s.textContent=p;c.appendChild(s)});
+  });
+  function set(v){box.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lv')===v?'true':'false')});document.querySelectorAll('.pp-lvl').forEach(function(s){s.textContent=L[v]})}
+  var v=null;try{v=localStorage.getItem('jp_sb_lv')||(JSON.parse(localStorage.getItem('jp_up')||'null')||{}).lv}catch(e){}
+  set(L[v]?v:'N4');box.hidden=false;
+  box.addEventListener('click',function(e){var b=e.target.closest('button');if(b)set(b.getAttribute('data-lv'))});
+})();`;
 
 // ─── Furigana via kuroshiro ───
 async function initKuroshiro() {
@@ -3150,8 +3177,8 @@ async function main() {
   }
   // 做题 group, like 专题: the practice hub, then each level's practice, mock test and flashcards.
   const practiceItems = QUIZ_LINKS ? QUIZ_LEVELS.flatMap((lv) => quizPages(lv).map((q) => ({ ...q, lv }))) : [];
-  // Sidebar order (2026-12-16, a collaborator's requests): 开始做题, 我的, the level
-  // buttons with ONE list of what the chosen level has, 更多. There is no second
+  // Sidebar order (2026-12-16, a collaborator's requests): 我的, the level buttons with
+  // 综合练习 (mixed practice of that level) and ONE list of what the chosen level has, 更多. There is no second
   // "by type" list: it led to the same pages. A new kind of page goes into SB_KINDS;
   // anything without a level goes under 更多.
   const guidesGroup = sidebarHtml.findIndex((g) => g.includes('data-level="guides"'));
@@ -3162,7 +3189,8 @@ async function main() {
     sbSec("我的", "My study"),
     sbChips("mine", [["words", "生词本", "Word list"], ["my-grammar", "语法卡", "Grammar cards"], ["review", "错题复习", "Mistakes"]]),
     sbSec("选级别", "Your level"),
-    `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`);
+    `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`,
+    `<a class="sb-today" data-nav="today" href="${SITE_PATH}n5-practice/"><span><b><span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span></b><small><span class="lang-zh">各种题型混着做</span><span class="lang-en">All question types</span></small></span><span class="sb-go">›</span></a>`);
   sidebarHtml.push(sbSec("更多", "More"));
   if (NOTES_SRC) sidebarHtml.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/"><span class="lang-zh">讨论区</span><span class="lang-en">Discussion</span></a>`);
   if (guidesHtml) sidebarHtml.push(guidesHtml);
@@ -3450,7 +3478,6 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     <button id="settings-btn" type="button" class="nav-tool-btn nav-tool-extra" aria-label="账号与设置 / Account & settings" title="账号与设置 / Account & settings">${ICON_USER}</button>
   </div>
   <div class="nav-scroll">
-  <a class="sb-today" data-nav="today" href="${SITE_PATH}practice/"><span><b><span class="lang-zh">开始做题</span><span class="lang-en">Start practising</span></b><small><span class="lang-zh">选一个级别</span><span class="lang-en">Pick a level</span></small></span><span class="sb-go">›</span></a>
   ${sidebarHtml.join("\n  ")}
   </div>
 </nav>
@@ -3491,11 +3518,11 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"]')
           || sidebar.querySelector('a[data-target="' + slug + '"]')
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
-          || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
+          || sidebar.querySelector('a[href$="/' + slug + '/"]:not(.sb-today)')) : null;
   if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
   // 口语 leads to the same page from every level's list: lit in all five.
   if (item && item.classList.contains('sb-k')) sidebar.querySelectorAll('.sb-k[data-p~="' + slug + '"]').forEach(function (a) { a.classList.add('on'); });
-  // Mixed practice has no row: the 开始做题 row is that page.
+  // Mixed practice has no row: the card under the level buttons is that page.
   var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
   // its sidebar entry, the one being read highlighted (reader request 2026-12-07).
@@ -3578,21 +3605,19 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     topRow();
     if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: pageLv || '' });
   });
-  // Top row: mixed practice of the level shown below ("continue" when it is the one last
-  // practised — quiz.js keeps jp_up), and the streak.
+  // The card under the level buttons: mixed practice of the level shown, and the streak.
   function topRow() {
     try {
-      var days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {};
-      var clv = curLevel, been = !!clv && clv === lastLv;
+      var days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {}, clv = curLevel || 'N5';
       var dk = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
       var sk = 0, d = new Date();
       if (!days[dk(d)]) d.setDate(d.getDate() - 1);
       while (days[dk(d)]) { sk++; d.setDate(d.getDate() - 1); }
       var row = sidebar.querySelector('.sb-today'), B = function (zh, en) { return '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>'; };
-      if (!row || !(clv || sk)) return;
-      if (clv) row.href = '${SITE_PATH}' + (/^\\/zh\\//.test(location.pathname) ? 'zh/' : '') + clv.toLowerCase() + '-practice/';
-      row.firstChild.innerHTML = '<b>' + (clv ? (been ? B('继续练习 · ', 'Continue · ') : B('开始做题 · ', 'Start · ')) + clv : B('开始做题', 'Start practising')) + '</b><small>' +
-        (sk ? B('连续 ' + sk + ' 天', sk + '-day streak') : been ? B('今天还没做', 'Not started today') : B('每题都有解析', 'Every answer explained')) + '</small>';
+      if (!row) return;
+      row.href = '${SITE_PATH}' + (/^\\/zh\\//.test(location.pathname) ? 'zh/' : '') + clv.toLowerCase() + '-practice/';
+      row.classList.toggle('on', atMix && pageLv === clv);
+      row.firstChild.innerHTML = '<b>' + B('综合练习', 'Mixed practice') + '</b><small>' + (sk ? B('连续 ' + sk + ' 天', sk + '-day streak') : B('各种题型混着做', 'All question types')) + '</small>';
     } catch (e) {}
   }
   topRow();
@@ -3695,7 +3720,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       var over = (lvl && sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]')) || (activeWrap && activeWrap.querySelector('a[href]'));
       mt.href = over && over.pathname !== location.pathname ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
     } else if (atMix) {
-      mt.innerHTML = lvl + ' · <span class="lang-zh">练习题</span><span class="lang-en">Practice</span>';
+      mt.innerHTML = lvl + ' · <span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span>';
       mt.href = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]').getAttribute('href');
     } else if (head) { mt.innerHTML = head.innerHTML; mt.href = head.getAttribute('href'); }
     // The AI script tag comes later in the page than this one.
@@ -7964,7 +7989,8 @@ body:not(.has-ai) .nav-tool-ai {
 .nav-header a { display: flex; align-items: center; color: inherit; text-decoration: none; }
 .nav-header .seal-mark { margin-right: .5rem; }
 #sidebar:not(.collapsed) .nav-tools { border-bottom: 1px solid var(--sidebar-border); }
-#sidebar .nav-scroll .sb-today { margin-top: .6rem; }
+#sidebar .nav-scroll > .sb-sec:first-child { margin-top: 0; border-top: 0; }
+#sidebar .sb-today.on { box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar.collapsed .nav-header { color: var(--text-strong); }
 html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden; pointer-events: none; }
 @media (max-width: 768px) {
@@ -8224,6 +8250,28 @@ pre code { background: none; padding: 0; }
 .next-step .ns-a:hover { border-color: var(--ui); background: var(--ui-soft); }
 .next-step .ns-a b { display: block; font-size: 1.02rem; }
 .next-step .ns-a span { display: block; font-size: .85rem; color: var(--text-muted); margin-top: .15rem; }
+/* The speaking prompts page: level buttons, one way to practise open at a time. */
+.pp-lv { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 1rem; }
+.pp-lv[hidden] { display: none; }
+.pp-lv span { margin-right: .3rem; font-size: .9rem; color: var(--text-muted); }
+.pp-lv button { min-width: 3rem; padding: .4rem .6rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: none; color: var(--text); font: 700 .88rem/1.2 system-ui, sans-serif; cursor: pointer; }
+.pp-lv button:hover { border-color: var(--ui); }
+@media (max-width: 480px) { .pp-lv span { flex-basis: 100%; } .pp-lv button { flex: 1; min-width: 0; } }
+.pp-lv [aria-pressed="true"] { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
+.lesson details.pp { margin: 0 0 .5rem; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); background: none; box-shadow: none; }
+.lesson details.pp > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .7rem; padding: .7rem 1rem; cursor: pointer; list-style: none; font-weight: 400; }
+.lesson details.pp > summary::-webkit-details-marker { display: none; }
+.lesson details.pp > summary::before { content: none; }
+.lesson details.pp > summary b { color: var(--text-strong); }
+.lesson details.pp > summary span { font-size: .88rem; color: var(--text-muted); }
+.lesson details.pp[open] > summary { color: var(--ui); }
+.lesson details.pp[open] > summary b { color: var(--ui); }
+.lesson details.pp > :not(summary) { margin-left: 1rem; margin-right: 1rem; }
+.lesson .pp pre.prompt, .lesson .pp pre.prompt code, .lesson .pp pre.prompt code span { font-family: inherit; }
+.pp pre.prompt { margin-top: 0; padding-top: 1rem; }
+.lesson details.pp:not(.pp-more) > summary { position: relative; flex-direction: column; padding-right: 6.5rem; }
+.pp .prompt-copy { top: 50%; right: .9rem; transform: translateY(-50%); padding: .35rem 1.1rem; background: var(--ui); border-color: var(--ui); color: var(--ui-on); font-weight: 700; }
+.pp-lvl, .pp-slot { color: var(--ui); font-weight: 600; }
 pre.prompt { position: relative; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.75; padding-top: 2.3rem; }
 pre.prompt code { font-family: inherit; font-size: inherit; white-space: inherit; }
 .prompt-copy { position: absolute; top: .45rem; right: .5rem; font: inherit; font-size: .8rem; line-height: 1.4; padding: .15rem .7rem; border-radius: 12px; border: 1px solid var(--border, #ccc); background: var(--card-bg, transparent); color: var(--ui); cursor: pointer; }
