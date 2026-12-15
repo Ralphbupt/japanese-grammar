@@ -55,8 +55,6 @@
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function track(name, p) { try { if (window.gaEvent) window.gaEvent(name, p); } catch (e) {} }
-  var VOCAB_LIST = { n2: 1, n4: 1, n5: 1 };   // levels with a /nX-vocabulary-list/ page
-  app.addEventListener('click', function (e) { var a = e.target.closest('a[data-aud]'); if (a) track('aud_click', { to: a.getAttribute('data-aud'), level: LEVEL.toLowerCase() }); }, true);
   // Entries to the discussion board (2026-11-28): under an explanation and on the result page.
   var DISCUSS = (EN ? '/' : '/zh/') + 'discuss/';
   app.addEventListener('click', function (e) { var a = e.target.closest('a[data-ask]'); if (a) track('discuss_entry', { where: a.getAttribute('data-ask'), el: a.getAttribute('data-ask'), level: LEVEL.toLowerCase() }); }, true);
@@ -885,14 +883,7 @@
     // 今日练习 to the bottom of a phone screen).
     var rush = rushLine();
     if (rush) h += rush;
-    // Grammar audio and the vocabulary list, one row (A/B aud, launched 2026-11-26: pages a reader views +20 %).
     var audLv = (location.pathname.match(/^\/(?:zh\/)?(n[1-5])-/) || [])[1];
-    if (audLv) {
-      var AL = audLv.toUpperCase(), audBase = EN ? '/' : '/zh/';
-      h += '<nav class="q-aud" aria-label="' + t('音频', 'Audio') + '">' +
-        '<a href="' + audBase + audLv + '-grammar-audio/" data-aud="grammar">🎧 ' + t(AL + ' 语法听读', AL + ' grammar audio') + ' <small>' + t('通勤听', 'listen on the go') + '</small></a>' +
-        (VOCAB_LIST[audLv] ? '<a href="' + audBase + audLv + '-vocabulary-list/" data-aud="vocab">📚 ' + t(AL + ' 高频词汇', AL + ' vocabulary list') + ' <small>' + t('真题考过的词', 'words the real tests asked') + '</small></a>' : '') + '</nav>';
-    }
     // On the mixed page only: the listening / reading / vocabulary pages keep to their own list.
     // Daily challenge and 60-second sprint, one quiet line (A/B game, launched 2026-11-24: returning readers 48 % → 65 %).
     if (audLv && !only) {

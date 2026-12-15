@@ -5049,6 +5049,7 @@ ${sidebarMarkupHtml}
   <h1><span class="lang-zh">专题</span><span class="lang-en">Guides</span></h1>
   <p class="gd-jump">${GUIDE_GROUPS.map((g) => `<a href="#${g.id}">${L2(g.zh, g.en)}</a>`).join("")}</p>
   ${GUIDE_GROUPS.map(groupHtml).join("\n  ")}
+  ${NOTES_SRC ? `<p class="gd-ask"><span class="lang-zh">想问的这里没有？<a href="${SITE}discuss/">去讨论区提问</a></span><span class="lang-en">Can't find your question? <a href="${SITE}discuss/">Ask in the forum</a></span></p>` : ""}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -5549,7 +5550,7 @@ ${CSS}
 /* Sibling pages: a row of quiet chips; one scrollable line on phones. */
 .quiz-head .quiz-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; font-size: .8rem; line-height: 1.3; }
 /* The same pages are in the sidebar: the row is for narrow screens only, where the sidebar starts closed. */
-@media (min-width: 1100px) { .quiz-head .quiz-nav, .q-aud { display: none !important; } }
+@media (min-width: 1100px) { .quiz-head .quiz-nav { display: none !important; } }
 .quiz-head .quiz-nav a { display: inline-flex; align-items: center; flex: none; padding: .3rem .7rem; border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--card-bg); color: var(--text); text-decoration: none; white-space: nowrap; }
 .quiz-head .quiz-nav a:hover { border-color: var(--ui); color: var(--link); }
 .quiz-head .quiz-nav .ico { margin-right: .3em; }
@@ -6004,17 +6005,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
     // A language whose track isn't made yet (tools/vocab-audio.py --lang=…) gets no page and no link.
     const vlLangs = hasVl ? Object.keys(JSON.parse(fs.readFileSync(vlFile, "utf-8")).tracks) : [];
     // The pages link to each other (when the other one exists).
-    // Practice-type pages leave out grammar audio and the vocabulary list here: the app's own row links
-    // them right under the main button (2026-12-03, no entry twice on one page).
-    const practiceLike = (here) => [practiceId, listeningId, `${lv}-reading`, `${lv}-vocabulary`, `${lv}-grammar`].includes(here);
     const navLinks = (here, en) => [
       here !== practiceId && `<a href="${SITE_PATH}${practiceId}/">✍ ${en ? "Practice by question type" : "按题型练习"}</a>`,
       here !== listeningId && hasCk && `<a href="${SITE_PATH}${listeningId}/">🎧 ${en ? `${level} listening practice` : `${level} 听力练习`}</a>`,
       ...SUBSET_PAGES.filter((p) => p.levels.includes(level) && here !== `${lv}-${p.id}`).map((p) => `<a href="${SITE_PATH}${lv}-${p.id}/">${p.ic} ${en ? `${level} ${p.en.toLowerCase()} practice` : `${level} ${p.zh}练习`}</a>`),
       here !== mockId && mocks.length && `<a href="${SITE_PATH}${mockId}/">⏱ ${en ? `Timed ${level} mock test` : `${level} 模拟题（计时）`}</a>`,
       here !== cardsId && `<a href="${SITE_PATH}${cardsId}/">🗂 ${en ? "Grammar flashcards" : "语法卡片（在线背）"}</a>`,
-      here !== gaId && !practiceLike(here) && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
-      here !== vlId && !practiceLike(here) && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
+      here !== gaId && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
+      here !== vlId && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
       here !== kjId && hasKj && `<a href="${SITE_PATH}${kjId}/">漢 ${en ? `${level} kanji list` : `${level} 汉字表`}</a>`,
     ].filter(Boolean).join(" ");
     // 生词本 dictionary (build-words.js) in its own file, fetched on the first
@@ -8785,6 +8783,8 @@ ${darkRules('html.theme-dark')}
 .tc-pill:hover { border-color: var(--ui); }
 /* 生词本 entry (settings-modal.js wordsLink): icon + label; the phone bar shows the icon only */
 a.tc-words { display: inline-flex; align-items: center; gap: .3rem; text-decoration: none; color: inherit; }
+/* 复习 is in the open sidebar too (我的 → 错题复习): the top bar has it only while the sidebar is closed. */
+@media (min-width: 769px) { body:not(.sidebar-collapsed) #top-controls .tc-words:not(.tc-disc) { display: none; } }
 .m-words { text-decoration: none; }
 .m-words .tc-words-l { display: none; }
 .tc-pill input { margin: 0 .3rem 0 0; vertical-align: -1px; }
