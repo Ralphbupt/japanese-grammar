@@ -170,7 +170,9 @@
   // the banner is in English, so Chinese pages give these readers italki.
   // PREPLY_ON = false sends everyone to italki (a browser previewed with
   // ?aff=preply, jp_aff_own, still sees Preply).
-  var PREPLY_ON = true;
+  // Off since 2026-12-16: 0 clicks on the banner from 11-29 to 12-15 (~200 shows), italki's
+  // lesson-end card 1.1 %. Everyone gets italki; ?aff=preply still previews the banner.
+  var PREPLY_ON = false;
   var PREPLY_BANNER = { href: 'https://preply.sjv.io/c/8329129/4125218/24422', img: 'https://a.impactradius-go.com/display-ad/24422-4125218', pixel: 'https://imp.pxf.io/i/8329129/4125218/24422' };
   var AFF_ZH_PAGE = document.documentElement.getAttribute('data-force-lang') === 'zh' || /^\/zh\//.test(location.pathname);
   var affProg = (function () {
