@@ -1763,12 +1763,13 @@ const KANA_RE = /[぀-ゟ゠-ヿ]/;
 function presentLessonH1(html, lesson) {
   const num = (lesson.id.match(/^lesson(\d+)/) || [])[1];
   if (!num || !/^N[1-5]$/.test(lesson.level || "")) return html;
+  const kana = num === "00";   // the kana chart is a reference page with its own sidebar row, not a lesson: no number
   return html.replace(/<h1>([\s\S]*?)<\/h1>/, (whole, content) => {
     if (!/^\s*(<span class="lang-zh">)?Lesson\s+\d+\s*[–—-]/.test(content)) return whole;
     const h1 = mapLangSpans(content, (inner) => {
       const pre = inner.match(/^Lesson\s+\d+\s*[–—-]\s*/);
       let rest = pre ? inner.slice(pre[0].length) : inner;
-      const head = pre ? `<span class="visually-hidden">${pre[0]}</span>` : "";
+      const head = pre && !kana ? `<span class="visually-hidden">${pre[0]}</span>` : "";
       const sep = rest.indexOf(" — ");
       if (sep < 0 || !KANA_RE.test(plainOf(rest.slice(sep + 3)))) return `${head}<span class="h1-topic">${rest}</span>`;
       const topic = rest.slice(0, sep);
@@ -1782,7 +1783,7 @@ function presentLessonH1(html, lesson) {
       return `${head}<span class="h1-topic">${topic}</span><span class="visually-hidden"> — </span><span class="h1-pats" lang="ja">${chips}</span>${sub}`;
     });
     const n = String(+num);
-    const kicker = `<p class="lesson-kicker"><span class="lang-zh">第 ${n} 课 · ${lesson.level}</span><span class="lang-en">Lesson ${n} · ${lesson.level}</span></p>`;
+    const kicker = `<p class="lesson-kicker"><span class="lang-zh">${kana ? `${lesson.level} 入门` : `第 ${n} 课 · ${lesson.level}`}</span><span class="lang-en">${kana ? `${lesson.level} basics` : `Lesson ${n} · ${lesson.level}`}</span></p>`;
     return `${kicker}<h1 class="lesson-h1">${h1}</h1>`;
   });
 }
