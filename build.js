@@ -71,7 +71,11 @@ function skillTabs(id, lang, html) {
   const tabs = `<nav class="sk-tabs" aria-label="${L} ${en ? k.en : k.zh}">${pages.map((m) => `<a data-nav="tab" href="${base}${m[0]}/"${m[0] === id ? ' aria-current="page"' : ""}>${en ? m[2] : m[1]}</a>`).join("")}</nav>`;
   const at = html.indexOf("</nav>", html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")));
   if (at < 0) throw new Error(`skillTabs: no breadcrumb on ${id}`);
-  html = html.slice(0, at + 6) + "\n  " + tabs + html.slice(at + 6);
+  if (/^n[1-5]-(listening|news-audio)$/.test(id)) {
+    const end = html.indexOf("</h1>", at);
+    if (end < 0) throw new Error("Missing listening heading on " + id);
+    html = html.slice(0, end + 5) + tabs + html.slice(end + 5);
+  } else html = html.slice(0, at + 6) + "\n  " + tabs + html.slice(at + 6);
   return html.replace(/<p class="(?:quiz-nav|ov-quiz)">.*?<\/p>/s, (row) => pages.reduce((r, m) => r.replace(new RegExp(`<a [^>]*href="${base}${m[0]}/"[^>]*>.*?</a>\\s*`, "s"), ""), row));
 }
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
@@ -6171,14 +6175,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
         en: {
           title: `JLPT ${level} Listening Practice — ${recs} Free Audio Questions with Transcripts`,
           desc: `Free JLPT ${level} listening practice: ${recs} recordings in every test format, with replayable audio, transcripts with furigana, and every option explained. No sign-up.`,
-          h1: `JLPT ${level} Listening Practice`, crumb: `${level} Listening`,
+          h1: `JLPT ${level} Listening`, crumb: `${level} Listening`,
           lead: `Every listening format of the ${level}, with transcripts and explanations.`,
           nav: navLinks(listeningId, true),
         },
         zh: {
           title: `JLPT ${level} 听力练习 - ${recs} 段在线听力题，带音频、原文和解析`,
           desc: `免费 JLPT ${level} 听力在线练习：${recs} 段录音，覆盖真考的全部听力题型，可反复播放，答完看带振假名和翻译的原文，每个选项都有解析。`,
-          h1: `JLPT ${level} 听力练习`, crumb: `${level} 听力`,
+          h1: `JLPT ${level} 听力`, crumb: `${level} 听力`,
           lead: `${level} 听力的全部题型，答完看原文和解析。`,
           nav: navLinks(listeningId, false),
         },
@@ -8571,6 +8575,9 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .sk-tabs::-webkit-scrollbar { display: none; }
 .sk-tabs a { flex: none; padding: .5rem 1.35rem; border-radius: 10px; font-size: 1.02rem; font-weight: 600; line-height: 1.5; color: var(--ui); text-decoration: none; white-space: nowrap; }
 .sk-tabs a:hover { background: var(--ui-soft); }
+h1 + .sk-tabs { width: 100%; gap: 1.4rem; padding: 0; margin: 0 0 .7rem; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: transparent; }
+h1 + .sk-tabs a { padding: .45rem .2rem; border-radius: 0; color: var(--text-muted); }
+h1 + .sk-tabs a[aria-current] { color: var(--ui); background: transparent; box-shadow: inset 0 -3px var(--ui); }
 .sk-tabs + .prev-next-top { display: none; }
 .sk-tabs a[aria-current] { background: var(--ui); color: var(--ui-on); }
 @media (max-width: 768px) { .sk-tabs { width: auto; } .sk-tabs a { flex: 1 0 auto; text-align: center; padding: .5rem .55rem; font-size: .95rem; } }

@@ -863,7 +863,17 @@
       '<label class="q-size q-revmix" title="' + t('勾上：到期的错题会混进今日练习；不勾：今日练习只出新题，错题在复习里做', 'On: due review questions are mixed into today’s set. Off: only new questions; do reviews from the review line below') + '"><input type="checkbox" data-act="revmix"' + (mixReview() ? ' checked' : '') + '> ' + t('今日练习混入错题', 'Mix reviews into today’s set') + '</label></div></details>';
     // Exam week (2026-12-01, until the 12-06 JLPT): a countdown and the three things
     // worth doing in the last days — the review list, a timed mock test, listening.
-    h += '<div class="q-today">' + (resumable
+    if (onlyCk) {
+      var count = resumable ? S.session.ids.length - S.session.i : size;
+      var info = resumable
+        ? t('还剩 ' + count + ' 题', count + ' left') + ' · <button class="q-link" data-act="daily">' + t('新开一组', 'Start a new set') + '</button>'
+        : t(count + ' 题 · 约 ' + count + ' 分钟', count + ' questions · about ' + count + ' min');
+      h += '<div class="q-listen"><div><strong>' + (resumable ? t('上次的练习', 'Your last set') : ONLY.listening) +
+        '</strong><div class="q-muted">' + info + '</div></div>' + settings +
+        '<button class="q-btn q-btn-primary" data-act="' + (resumable ? 'resume' : 'daily') + '">' +
+        (resumable ? t('继续练习', 'Continue') : t('开始练习', 'Start practice')) + ' →</button></div>';
+      if (td || sk) h += '<p class="q-muted">' + bits[bits.length - 1] + '</p>';
+    } else h += '<div class="q-today">' + (resumable
       ? '<button class="q-btn q-btn-primary q-btn-big" data-act="resume">' + t('继续上一组 · 还剩 ', 'Continue your set · ') + (S.session.ids.length - S.session.i) + t(' 题', ' left') + '</button>' +
         '<div class="q-today-line"><span class="q-today-info">' + t('或者 ', 'or ') + '<button class="q-link" data-act="daily">' + t('开始新的', 'start a new one') + '（' + dailyLabel + '）</button> · <button class="q-link" data-act="drop">' + t('放弃上一组', 'discard it') + '</button></span>' + settings + '</div>'
       : '<button class="q-btn q-btn-primary q-btn-big" data-act="daily">' + dailyLabel + '</button>' +
@@ -902,7 +912,8 @@
     Object.keys(D.groups).forEach(function (g) {
       var keys = Object.keys(D.types).filter(function (k) { return D.types[k].g === g; });
       if (!keys.length) return;
-      h += '<section class="q-sec"><h2>' + (only ? t('按题型练', 'Practise by type') : esc(bi(D.groups[g])) + ' <small class="q-muted">' + esc(D.groups[g].ja) + '</small>') + '</h2><ul class="q-rows">';
+      h += '<section class="q-sec' + (onlyCk ? ' q-listen-types' : '') + '"><h2>' + (onlyCk ? t('按题型练习', 'Practise by type') +
+        '<small class="q-muted">' + t('已做 ', 'Done ') + done + ' / ' + LV.length + '</small>' : only ? t('按题型练', 'Practise by type') : esc(bi(D.groups[g])) + ' <small class="q-muted">' + esc(D.groups[g].ja) + '</small>') + '</h2><ul class="q-rows">';
       keys.forEach(function (k) {
         var list = ALL.filter(function (q) { return onLevel(q) && q.type === k; });
         if (!list.length) return;
