@@ -788,5 +788,167 @@
         ]
       }
     ]
+  },
+  {
+    "id": "n2-dk-411",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "会社員の森さん（38歳）は、さくら市に住み、隣のみなみ市にある会社に勤めている。会社は11時に始まるので、来月から平日の朝、9時から1時間ほどプールで泳いでから出勤したいと考えている。泳ぐのは月に8回ほどの予定で、ジムは使わない。また、高校1年生の娘（16歳）が、一度ジムを使ってみたいと言っている。",
+    "passage": "みなみ市総合スポーツセンター　プール・トレーニングジム利用案内\n| 施設 | 利用時間 | 休館日 |\n| プール | 9:00〜21:00 | 毎週月曜日（祝日の場合は翌日） |\n| トレーニングジム | 9:00〜22:00 | 毎週月曜日（祝日の場合は翌日） |\n料金（1回2時間まで）\n| 区分 | プール | ジム | セット（プール＋ジム） |\n| 一般（市内在住・在勤） | 500円 | 400円 | 700円 |\n| 一般（市外） | 700円 | 600円 | 1,000円 |\n| 高校生以下 | 200円 | 200円 | ― |\n| 65歳以上（市内在住） | 250円 | 200円 | 350円 |\n＊平日9:00〜12:00に入場する一般の方は「朝割」として、上の料金から100円引き（セットは200円引き）になります。\n＊月額パス（市内在住・在勤の一般の方のみ）：プール4,000円、ジム3,000円、セット5,500円。期間中は何回でも利用できます。朝割との併用はできません。\n＊2時間を超えて利用する場合は、もう1回分の料金が必要です。\n＊ジムは中学生以下は利用できません。高校生は保護者の同意書が必要です。\n＊初めてジムを利用する方は、必ず利用講習（約30分・無料）を受けてください。講習は毎日10:00、14:00、19:00に始まります。",
+    "tr": {
+      "zh": "南市综合体育中心 游泳池・健身房使用指南\n设施：游泳池 9:00–21:00；健身房 9:00–22:00；休馆日均为每周一（遇节假日则为次日）。\n费用（每次限2小时）\n普通（市内居住・在市内工作）：游泳池500日元，健身房400日元，套票（游泳池＋健身房）700日元。\n普通（市外）：游泳池700日元，健身房600日元，套票1,000日元。\n高中生及以下：游泳池200日元，健身房200日元，无套票。\n65岁以上（市内居住）：游泳池250日元，健身房200日元，套票350日元。\n＊工作日9:00–12:00入场的普通顾客享受“早间优惠”，在上述价格基础上减100日元（套票减200日元）。\n＊月票（仅限市内居住・在市内工作的普通顾客）：游泳池4,000日元，健身房3,000日元，套票5,500日元。有效期内不限次数。不能与早间优惠同时使用。\n＊使用超过2小时，需要再付一次的费用。\n＊初中生及以下不能使用健身房。高中生需要监护人的同意书。\n＊第一次使用健身房的人必须参加使用讲习（约30分钟，免费）。讲习每天10:00、14:00、19:00开始。",
+      "en": "Minami City Sports Centre — guide to the pool and gym\nFacilities: pool 9:00–21:00; gym 9:00–22:00; both closed every Monday (the next day if Monday is a public holiday).\nFees (per visit, up to 2 hours)\nGeneral (living or working in the city): pool ¥500, gym ¥400, combined (pool + gym) ¥700.\nGeneral (from outside the city): pool ¥700, gym ¥600, combined ¥1,000.\nHigh-school students and younger: pool ¥200, gym ¥200, no combined ticket.\n65 and over (city residents): pool ¥250, gym ¥200, combined ¥350.\n* General users entering on weekdays 9:00–12:00 get the 'morning discount': ¥100 off the prices above (¥200 off the combined ticket).\n* Monthly pass (general users living or working in the city only): pool ¥4,000, gym ¥3,000, combined ¥5,500, unlimited use during the period. Cannot be combined with the morning discount.\n* Staying longer than 2 hours costs one more visit's fee.\n* Junior-high pupils and younger may not use the gym. High-school students need a parent's or guardian's consent form.\n* First-time gym users must take the induction session (about 30 minutes, free). Sessions start daily at 10:00, 14:00 and 19:00."
+    },
+    "questions": [
+      {
+        "q": "森さんが来月、プールを8回利用する場合、最も安い払い方とその金額はどれか。",
+        "tr": {
+          "zh": "森先生下个月使用游泳池8次的话，最便宜的付款方式和金额是哪一项？",
+          "en": "If Mr Mori uses the pool eight times next month, what is the cheapest way to pay, and how much?"
+        },
+        "difficulty": 2,
+        "options": [
+          "プールの月額パスを買う。4,000円",
+          "毎回、朝割の料金を払う。合計4,800円",
+          "毎回、朝割の料金を払う。合計3,200円",
+          "毎回、通常の料金を払う。合計5,600円"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「一般（市内在住・在勤）」「500円」；「平日9:00〜12:00に入場する一般の方は「朝割」として、上の料金から100円引き」。\n推理：森先生住市外但在市内上班，按「在勤」算500日元；工作日9点去，享受早间优惠400日元，400×8＝3,200日元，比月票4,000日元便宜。",
+          "en": "Evidence: 「一般（市内在住・在勤）」 「500円」; 「平日9:00〜12:00に入場する一般の方は「朝割」として、上の料金から100円引き」.\nReasoning: He lives outside but works in the city, so ¥500 applies; weekday 9:00 entry gets the morning discount, ¥400 × 8 = ¥3,200, below the ¥4,000 pass."
+        },
+        "wrong": [
+          {
+            "zh": "月票4,000日元比每次付早间优惠价（3,200日元）贵。",
+            "en": "The ¥4,000 pass costs more than paying the morning rate (¥3,200)."
+          },
+          {
+            "zh": "这是按市外价格700日元减100日元算的；他在市内上班，适用「在勤」价格。",
+            "en": "That uses the out-of-city ¥700 rate; working in the city, he gets the 「在勤」 rate."
+          },
+          null,
+          {
+            "zh": "这是市外价格且没减早间优惠；他适用「在勤」价格，且工作日9点入场可享「朝割」。",
+            "en": "That's the out-of-city rate without discount; he gets the 「在勤」 rate and the 「朝割」."
+          }
+        ]
+      },
+      {
+        "q": "森さんは、ある土曜日に娘と二人でセンターへ行き、二人とも初めてジムを使った後、プールでも泳いで、全部で2時間以内に終えるつもりだ。正しいものはどれか。",
+        "tr": {
+          "zh": "森先生打算某个周六和女儿两人去中心，两人都第一次使用健身房，之后还去游泳，总共不超过2小时。正确的是哪一项？",
+          "en": "Mr Mori plans to go to the centre with his daughter one Saturday; both will use the gym for the first time and then swim, all within two hours. Which is correct?"
+        },
+        "difficulty": 3,
+        "options": [
+          "森さんだけが講習を受け、娘は同意書を持っていく。料金は二人で1,100円",
+          "二人とも講習を受け、娘は同意書を持っていく。料金は二人で1,100円",
+          "二人とも講習を受け、娘は同意書を持っていく。料金は二人で900円",
+          "二人とも講習を受け、同意書は持っていかなくてよい。料金は二人で1,400円"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「初めてジムを利用する方は、必ず利用講習」；「高校生は保護者の同意書が必要です」；「セット」「700円」；「高校生以下」「200円」「200円」「―」。\n推理：两人都是第一次，都要讲习；女儿是高中生，要带同意书。周六不是工作日，没有早间优惠。森先生套票700日元，女儿没有套票，游泳池200＋健身房200＝400日元，共1,100日元。",
+          "en": "Evidence: 「初めてジムを利用する方は、必ず利用講習」; 「高校生は保護者の同意書が必要です」; 「セット」 「700円」; 「高校生以下」 「200円」 「200円」 「―」.\nReasoning: Both are first-timers, so both take the session; the daughter is in high school and needs the form. Saturday isn't a weekday, so no morning discount. Mori's combined ¥700 + daughter's ¥200 + ¥200 = ¥1,100."
+        },
+        "wrong": [
+          {
+            "zh": "女儿也是第一次用健身房，同样必须参加讲习。",
+            "en": "The daughter is a first-time gym user too and must take the session."
+          },
+          null,
+          {
+            "zh": "这是用了早间优惠的金额；周六不是「平日」，不能享受。",
+            "en": "That applies the morning discount, but Saturday is not a 「平日」."
+          },
+          {
+            "zh": "高中生需要「保護者の同意書」；1,400日元是把女儿按普通套票算了。",
+            "en": "A high-schooler needs the 「保護者の同意書」; ¥1,400 charges her the adult combined rate."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-412",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "今日は5月10日である。会社員の佐藤さん（40歳）は、妻と小学2年生の息子、5歳の娘の4人で、6月のバスツアーに参加しようと考えている。息子が乗り物に酔いやすいので、片道の乗車時間は2時間以内にしたい。また、昼食付きのツアーがよい。ただし、6月7日は息子の学校の運動会がある。",
+    "passage": "ひかり観光バス　6月の日帰りバスツアー\n| ツアー | 出発日 | 行き先 | 片道の乗車時間 | 昼食 | 大人 | 小学生 |\n| A | 6月7日（土） | 湖畔の散策とさくらんぼ狩り | 約2時間 | あり | 8,900円 | 6,500円 |\n| B | 6月8日（日） | 港の朝市と水族館 | 約1時間半 | なし | 6,800円 | 4,800円 |\n| C | 6月14日（土） | 高原の花畑と温泉 | 約3時間 | あり | 9,800円 | 7,000円 |\n| D | 6月21日（土） | 牧場でバター作り体験 | 約1時間半 | あり | 7,900円 | 5,900円 |\n＊小学校入学前のお子様は、大人1名につき1名まで無料です（座席はご用意しません）。\n＊早割：出発日の30日前までにお申し込みの場合、大人料金が1名につき1,000円引きになります。\n＊お申し込み後に参加を取り消す場合は、1名につき次の取消料がかかります。\n| 取り消しの日 | 取消料 |\n| 出発日の8日前まで | 無料 |\n| 7日前〜2日前 | 旅行代金（割引後）の20％ |\n| 前日 | 旅行代金（割引後）の40％ |\n| 当日・連絡なしの不参加 | 旅行代金（割引後）の100％ |\n＊参加者が20名に満たない場合は、ツアーを中止することがあります。その場合、代金は全額お返しします。",
+    "tr": {
+      "zh": "光观光巴士 6月一日游巴士团\nA：6月7日（周六），湖畔散步和摘樱桃，单程乘车约2小时，含午餐，大人8,900日元，小学生6,500日元。\nB：6月8日（周日），港口早市和水族馆，单程约1个半小时，不含午餐，大人6,800日元，小学生4,800日元。\nC：6月14日（周六），高原花海和温泉，单程约3小时，含午餐，大人9,800日元，小学生7,000日元。\nD：6月21日（周六），在牧场体验做黄油，单程约1个半小时，含午餐，大人7,900日元，小学生5,900日元。\n＊上小学前的儿童，每名大人可免费带1名（不提供座位）。\n＊早鸟优惠：在出发日30天前报名，大人票价每人减1,000日元。\n＊报名后取消参加的，每人收取以下取消费。\n出发日8天前为止：免费\n7天前至2天前：旅行费用（优惠后）的20%\n前一天：旅行费用（优惠后）的40%\n当天・未联系不参加：旅行费用（优惠后）的100%\n＊参加人数不足20人时，可能取消旅行团，届时全额退款。",
+      "en": "Hikari Kanko Bus — one-day bus tours in June\nA: Sat 7 June, lakeside walk and cherry picking, about 2 hours each way, lunch included, adults ¥8,900, primary pupils ¥6,500.\nB: Sun 8 June, harbour morning market and aquarium, about 1.5 hours each way, no lunch, adults ¥6,800, primary pupils ¥4,800.\nC: Sat 14 June, highland flower fields and hot spring, about 3 hours each way, lunch included, adults ¥9,800, primary pupils ¥7,000.\nD: Sat 21 June, butter-making at a farm, about 1.5 hours each way, lunch included, adults ¥7,900, primary pupils ¥5,900.\n* Children not yet at primary school travel free, one per adult (no seat provided).\n* Early booking: book at least 30 days before departure and the adult fare is ¥1,000 less per person.\n* If you cancel after booking, the following fee is charged per person.\nUp to 8 days before departure: free\n7 to 2 days before: 20% of the fare (after discounts)\nThe day before: 40% of the fare (after discounts)\nOn the day / no-show without notice: 100% of the fare (after discounts)\n* If fewer than 20 people take part, the tour may be cancelled; in that case the full fare is refunded."
+    },
+    "questions": [
+      {
+        "q": "佐藤さんたちが、条件に合うツアーに今日申し込む場合、4人の代金は合わせていくらか。",
+        "tr": {
+          "zh": "佐藤一家今天报名符合条件的旅行团的话，4个人的费用一共多少？",
+          "en": "If the Satos book the tour that fits their conditions today, how much is the total for the four?"
+        },
+        "difficulty": 3,
+        "options": [
+          "21,700円",
+          "24,300円",
+          "25,600円",
+          "19,700円"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「片道の乗車時間」「約1時間半」「あり」；「早割：出発日の30日前までにお申し込みの場合、大人料金が1名につき1,000円引き」；「小学校入学前のお子様は、大人1名につき1名まで無料」。\n推理：单程2小时以内且含午餐的是A和D，A是运动会那天，所以选D（6月21日）。今天5月10日，距出发30天以上，大人(7,900−1,000)×2＝13,800，小学生5,900，5岁女儿免费，共19,700日元。",
+          "en": "Evidence: 「片道の乗車時間」 「約1時間半」 「あり」; 「早割：出発日の30日前までにお申し込みの場合、大人料金が1名につき1,000円引き」; 「小学校入学前のお子様は、大人1名につき1名まで無料」.\nReasoning: Within 2 hours with lunch: A and D; A clashes with sports day, so D (21 June). From 10 May that's over 30 days ahead: adults (7,900 − 1,000) × 2 = 13,800, son 5,900, the 5-year-old free: ¥19,700."
+        },
+        "wrong": [
+          {
+            "zh": "这是没有减早鸟优惠的金额；今天报名在出发30天以前，可以减。",
+            "en": "That ignores the early discount, which applies when booking today."
+          },
+          {
+            "zh": "这是A团的价格；6月7日是儿子的运动会。",
+            "en": "That's tour A, but 7 June is the son's sports day."
+          },
+          {
+            "zh": "这是把5岁的女儿按小学生收费了；上小学前的孩子每名大人可免费带1名。",
+            "en": "That charges the 5-year-old; one pre-school child per adult is free."
+          },
+          null
+        ]
+      },
+      {
+        "q": "佐藤さんたちは条件に合うツアーに今日申し込んだが、出発日の5日前に息子が熱を出したため、妻と息子が参加を取り消すことになった。取消料は合わせていくらか。",
+        "tr": {
+          "zh": "佐藤一家今天报名了符合条件的旅行团，但出发前5天儿子发烧，妻子和儿子要取消参加。取消费一共多少？",
+          "en": "The Satos book the suitable tour today, but five days before departure the son has a fever, so the wife and son cancel. What is the total cancellation fee?"
+        },
+        "difficulty": 3,
+        "options": [
+          "2,760円",
+          "5,120円",
+          "2,560円",
+          "1,380円"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「7日前〜2日前」「旅行代金（割引後）の20％」。\n推理：出发前5天属于“7天前至2天前”，收优惠后费用的20%。妻子优惠后6,900日元，20%＝1,380；儿子5,900日元，20%＝1,180；共2,560日元。",
+          "en": "Evidence: 「7日前〜2日前」 「旅行代金（割引後）の20％」.\nReasoning: Five days before falls in '7 to 2 days before': 20% of the discounted fare. Wife ¥6,900 → ¥1,380; son ¥5,900 → ¥1,180; total ¥2,560."
+        },
+        "wrong": [
+          {
+            "zh": "这是按妻子的原价7,900日元算的；取消费按「割引後」的金额计算。",
+            "en": "That uses the wife's full ¥7,900; the fee is on the 「割引後」 fare."
+          },
+          {
+            "zh": "这是按40%算的；40%是「前日」取消的费率。",
+            "en": "That's 40%, the rate for cancelling 「前日」."
+          },
+          null,
+          {
+            "zh": "这只是妻子一个人的取消费，儿子也取消了。",
+            "en": "That's only the wife's fee; the son cancels too."
+          }
+        ]
+      }
+    ]
   }
 ]

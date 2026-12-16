@@ -1,40 +1,13 @@
 # JLPT N2 历年真题语法||JLPT N2 Grammar from Past Tests (2010–2026)
 
 :::zh
-本站逐场统计了 2010–2026 年 32 场 JLPT N2 真题的语法题，一共考过 **247 个语法**。下面按考过的次数排列，每个都写了接续、意思、考过哪几次，并链接到本站的讲解。其中 **48 个考过 3 次以上**，最值得先看；而且有 **128 个其实是 N3 及以下的语法**——N2 并不只考 N2 语法，N3 的基础不牢，语法题照样丢分。
-
-用法建议：先把「考过 3 次以上」的过一遍，点进讲解看例句；再到 [N2 练习题](/n2-practice/) 做题，题目考到的语法如果在真题里出现过，答题后会标出「真题考过几次」。
+2010–2026 年 32 场真题考过的 **247 个语法**，考得多的在前。先看考过 3 次以上的 **48 个**。
 :::
 :::en
-We went through the grammar items of all 32 real JLPT N2 tests from 2010 to 2026: **247 grammar patterns** came up. They're listed by how often each was tested, with its form, meaning, the sittings it appeared in, and a link to the lesson that teaches it. **48 came up three times or more** — start there. And **128 are N3-or-lower grammar**: N2 doesn't only test N2 patterns, so gaps in N3 cost points too.
-
-How to use it: go through the patterns tested 3+ times first and open their lessons for examples; then drill in [N2 practice](/n2-practice/) — a question on a pattern from this list shows how often the real test asked it.
+The **247 grammar patterns** in 32 real tests from 2010–2026, most frequent first. Start with the **48** tested three times or more.
 :::
 
 <div id="gotit-sum"></div>
-
-## 按课文级别统计||Where These Patterns Are Taught
-
-:::zh
-| 课文级别 | 语法数 |
-|------|------|
-| [N5](/N5/) | 13 |
-| [N4](/N4/) | 32 |
-| [N3](/N3/) | 83 |
-| [N2](/N2/) | 49 |
-| [N1](/N1/) | 8 |
-| 本站暂未单独讲 | 62 |
-:::
-:::en
-| Lesson level | Patterns |
-|------|------|
-| [N5](/N5/) | 13 |
-| [N4](/N4/) | 32 |
-| [N3](/N3/) | 83 |
-| [N2](/N2/) | 49 |
-| [N1](/N1/) | 8 |
-| Not a lesson of its own yet | 62 |
-:::
 
 ## 考过 4 次以上（21 个）||Tested 4+ times (21)
 
@@ -302,6 +275,42 @@ How to use it: go through the patterns tested 3+ times first and open their less
 | 245 | 〜に応じて | N ＋ に応じて | 根据……；按照…… // according to …; in response to … | 2010.7 // Jul 2010 | [N2 · L67](/lesson67/#6._〜に応じて（根据……_/_按照……）) | <button type="button" class="gotit" data-g="lesson67#6" data-n="1" aria-pressed="false"></button> |
 | 246 | 〜途中で | V辞書形 ＋ 途中で<br>Nの ＋ 途中で | 在……途中 // on the way …; in the middle of … | 2010.7 // Jul 2010 | — | <button type="button" class="gotit" data-g="x:N2:〜途中で" data-n="1" aria-pressed="false"></button> |
 | 247 | なにも〜ない | なにも ＋ Vない形 | 并没必要……；什么也不…… // there's no need to …; nothing … | 2010.7 // Jul 2010 | — | <button type="button" class="gotit" data-g="x:N2:なにも〜ない" data-n="1" aria-pressed="false"></button> |
+
+## 这份表怎么用||How to Use This List
+
+:::zh
+本站逐场统计了 2010–2026 年 32 场 JLPT N2 真题的语法题，一共考过 **247 个语法**。上面按考过的次数排列，每个都写了接续、意思、考过哪几次，并链接到本站的讲解。其中 **48 个考过 3 次以上**，最值得先看；而且有 **128 个其实是 N3 及以下的语法**——N2 并不只考 N2 语法，N3 的基础不牢，语法题照样丢分。
+
+用法建议：先把「考过 3 次以上」的过一遍，点进讲解看例句；再到 [N2 练习题](/n2-practice/) 做题，题目考到的语法如果在真题里出现过，答题后会标出「真题考过几次」。
+:::
+:::en
+We went through the grammar items of all 32 real JLPT N2 tests from 2010 to 2026: **247 grammar patterns** came up. They're listed by how often each was tested, with its form, meaning, the sittings it appeared in, and a link to the lesson that teaches it. **48 came up three times or more** — start there. And **128 are N3-or-lower grammar**: N2 doesn't only test N2 patterns, so gaps in N3 cost points too.
+
+How to use it: go through the patterns tested 3+ times first and open their lessons for examples; then drill in [N2 practice](/n2-practice/) — a question on a pattern from this list shows how often the real test asked it.
+:::
+
+## 按课文级别统计||Where These Patterns Are Taught
+
+:::zh
+| 课文级别 | 语法数 |
+|------|------|
+| [N5](/N5/) | 13 |
+| [N4](/N4/) | 32 |
+| [N3](/N3/) | 83 |
+| [N2](/N2/) | 49 |
+| [N1](/N1/) | 8 |
+| 本站暂未单独讲 | 62 |
+:::
+:::en
+| Lesson level | Patterns |
+|------|------|
+| [N5](/N5/) | 13 |
+| [N4](/N4/) | 32 |
+| [N3](/N3/) | 83 |
+| [N2](/N2/) | 49 |
+| [N1](/N1/) | 8 |
+| Not a lesson of its own yet | 62 |
+:::
 
 ## 说明||Notes
 

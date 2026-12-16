@@ -634,5 +634,329 @@
         ]
       }
     ]
+  },
+  {
+    "id": "n1-dk-409",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "大学院の博士課程に在籍する田村さんは、日本地域文化学会の学生会員である。11月の年次大会で研究発表をし、大会1日目の懇親会にも参加したいと考えている。",
+    "passage": "日本地域文化学会　第28回年次大会　参加申込のご案内\n会期：11月20日（土）・21日（日）　会場：みなと大学\n| 区分 | 早期申込（9月30日まで） | 通常申込（10月1日〜11月5日） | 当日受付 |\n| 一般会員 | 7,000円 | 9,000円 | 10,000円 |\n| 学生会員 | 3,000円 | 4,000円 | 5,000円 |\n| 非会員（一般） | 10,000円 | 12,000円 | 13,000円 |\n| 非会員（学生） | 5,000円 | 6,000円 | 7,000円 |\n＊懇親会（20日夜）：会費5,000円（学生会員および非会員の学生は3,000円）。参加申込と同時にお申し込みください。当日のお申し込みはできません。\n＊研究発表を希望する方は、8月31日までに発表要旨を提出し、参加申込を早期申込の期間内に済ませてください。発表は会員に限ります。\n＊学生の区分で申し込む方は、学生証の写しを添付してください。大学院生も学生の区分に含みます。\n＊参加申込は学会ホームページの申込フォームから行い、参加費は申込後2週間以内に指定の口座へお振り込みください。\n＊9月30日までに入会手続きを完了した方には、会員の料金を適用します。\n＊お支払いいただいた参加費・懇親会費は、理由のいかんを問わず返金いたしません。\n＊大会のプログラムは、10月中旬に学会ホームページで公開します。",
+    "tr": {
+      "zh": "日本地域文化学会 第28届年会 参会报名指南\n会期：11月20日（周六）、21日（周日）；会场：港大学\n参会费（早期报名：9月30日前／普通报名：10月1日至11月5日／当天受理）：普通会员 7,000／9,000／10,000日元；学生会员 3,000／4,000／5,000日元；非会员（普通） 10,000／12,000／13,000日元；非会员（学生） 5,000／6,000／7,000日元。\n＊恳亲会（20日晚）：会费5,000日元（学生会员及非会员学生为3,000日元）。请在报名参会时一并申请，当天不接受申请。\n＊希望做研究发表者，请于8月31日前提交发表摘要，并在早期报名期间内完成参会报名。发表仅限会员。\n＊按学生类别报名者，请附上学生证复印件。研究生也属于学生类别。\n＊9月30日前完成入会手续者，适用会员价格。\n＊已缴纳的参会费、恳亲会费，无论何种理由均不退还。\n＊参会报名请通过学会网站的报名表进行，参会费请在报名后两周内汇入指定账户。\n＊大会日程将于10月中旬在学会网站公布。",
+      "en": "Japan Society for Regional Culture — 28th Annual Conference: registration\nDates: Saturday 20 and Sunday 21 November; venue: Minato University\nFees (early, by 30 September / regular, 1 October–5 November / on the day): regular members ¥7,000 / ¥9,000 / ¥10,000; student members ¥3,000 / ¥4,000 / ¥5,000; non-members (regular) ¥10,000 / ¥12,000 / ¥13,000; non-members (students) ¥5,000 / ¥6,000 / ¥7,000.\n* Reception (evening of the 20th): ¥5,000 (¥3,000 for student members and non-member students). Apply together with your registration; no applications on the day.\n* Those wishing to present must submit an abstract by 31 August and complete registration within the early period. Only members may present.\n* Those registering as students must attach a copy of their student ID. Graduate students count as students.\n* Those who complete membership procedures by 30 September are charged the member rate.\n* Fees paid for the conference and the reception are not refunded for any reason.\n* Register using the form on the society's website, and pay the fee into the designated account within two weeks of registering.\n* The programme will be published on the society's website in mid-October."
+    },
+    "questions": [
+      {
+        "q": "田村さんが支払う金額は、合計でいくらか。",
+        "tr": {
+          "zh": "田村总共要支付多少钱？",
+          "en": "How much will Tamura pay in total?"
+        },
+        "difficulty": 2,
+        "options": [
+          "9,000円",
+          "7,000円",
+          "6,000円",
+          "8,000円"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「研究発表を希望する方は、8月31日までに発表要旨を提出し、参加申込を早期申込の期間内に済ませてください」「学生会員および非会員の学生は3,000円」\n推理：要发表→必须早期报名，学生会员早期价3,000日元；恳亲会学生会员3,000日元；合计6,000日元。\n容易错：恳亲会不是5,000日元，学生会员有优惠。",
+          "en": "Evidence: 「研究発表を希望する方は、8月31日までに発表要旨を提出し、参加申込を早期申込の期間内に済ませてください」「学生会員および非会員の学生は3,000円」\nReasoning: Presenting means early registration: student member ¥3,000; reception at the student rate ¥3,000; total ¥6,000.\nTrap: The reception is not ¥5,000 for student members."
+        },
+        "wrong": [
+          {
+            "zh": "这是普通报名价4,000日元加恳亲会普通价5,000日元，两处都算错了。",
+            "en": "That is the regular fee ¥4,000 plus the full reception ¥5,000; both are wrong for him."
+          },
+          {
+            "zh": "这是按普通报名价4,000日元计算的，但发表者必须早期报名。",
+            "en": "That uses the regular fee ¥4,000, but presenters must register early."
+          },
+          null,
+          {
+            "zh": "这是把恳亲会费按5,000日元算了，学生会员只需3,000日元。",
+            "en": "That counts the reception at ¥5,000; student members pay ¥3,000."
+          }
+        ]
+      },
+      {
+        "q": "田村さんの研究室の後輩である小林さん（修士課程1年、学会には未入会）も、この大会で発表したいと言っている。小林さんがしなければならないことはどれか。",
+        "tr": {
+          "zh": "田村研究室的学弟小林（硕士一年级，尚未入会）也说想在这次大会上发表。小林必须做的是哪一项？",
+          "en": "Kobayashi, a junior in Tamura's lab (first-year master's student, not a member), also wants to present at this conference. What must Kobayashi do?"
+        },
+        "difficulty": 3,
+        "options": [
+          "8月31日までに要旨を出し、9月30日までに入会して参加を申し込む。",
+          "8月31日までに要旨を出し、非会員（学生）の早期料金で参加を申し込む。",
+          "9月30日までに要旨を出し、入会の手続きは大会当日に会場で済ませる。",
+          "入会はせずに、10月中に通常申込で参加申込と要旨の提出を済ませる。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「8月31日までに発表要旨を提出し、参加申込を早期申込の期間内に済ませてください。発表は会員に限ります」「9月30日までに入会手続きを完了した方には、会員の料金を適用します」\n推理：发表仅限会员→必须入会；摘要8月31日前；报名在早期期间（9月30日前）。所以要在8月31日前交摘要，9月30日前入会并报名。",
+          "en": "Evidence: 「8月31日までに発表要旨を提出し、参加申込を早期申込の期間内に済ませてください。発表は会員に限ります」「9月30日までに入会手続きを完了した方には、会員の料金を適用します」\nReasoning: Only members present, so he must join; abstract by 31 August; registration in the early period, by 30 September."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「発表は会員に限ります」，以非会员身份不能发表。",
+            "en": "「発表は会員に限ります」: a non-member cannot present."
+          },
+          {
+            "zh": "摘要期限是8月31日；当天才入会也无法满足“发表仅限会员”和早期报名的要求。",
+            "en": "The abstract is due 31 August, and joining on the day misses the member and early-registration rules."
+          },
+          {
+            "zh": "发表者必须在早期期间报名、8月31日前交摘要，而且必须是会员。",
+            "en": "Presenters must be members, register early and submit the abstract by 31 August."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-410",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "会社員の西川さん（52歳、女性）は、来月、みなみ総合病院で人間ドックを受けようと考えている。胃の検査は、内視鏡ではなくバリウムによるX線検査を希望している。",
+    "passage": "みなみ総合病院　健診センター　人間ドックのご案内\n| コース | 主な検査内容 | 料金 | 所要時間 |\n| A　基本コース | 身体計測、血液検査、心電図、胸部X線、胃部X線（バリウム） | 38,000円 | 約3時間 |\n| B　胃カメラコース | Aの内容のうち、胃部X線を胃内視鏡に変更 | 45,000円 | 約3時間半 |\n| C　脳ドック付きコース | Aの内容＋頭部MRI | 60,000円 | 約4時間 |\nオプション検査（どのコースにも追加できます）\n| 検査 | 料金 | 対象 |\n| 乳がん検査（マンモグラフィ） | 5,500円 | 女性 |\n| 子宮頸がん検査 | 4,400円 | 女性 |\n| 骨密度検査 | 2,200円 | どなたでも |\n| 腫瘍マーカー検査 | 3,300円 | どなたでも |\n＊50歳以上の方が乳がん検査と骨密度検査を同時にお申し込みの場合、2つ合わせて6,600円となります。\n＊オプション検査は、受診日の7日前までにお申し込みください。\n＊前日の夜9時以降は、水以外の飲食をお控えください。当日の朝は、水も200mlまでとします。\n＊胃部X線検査を受ける方には、検査後に下剤を服用していただきます。\n＊胃内視鏡検査で鎮静剤の使用を希望される方は、当日、車・バイク・自転車の運転はできません。\n＊Cコースは、体内に金属が入っている方は受診できない場合があります。事前にご相談ください。\n＊所要時間は、当日の混雑状況により前後することがあります。",
+    "tr": {
+      "zh": "南综合医院 体检中心 全面体检指南\nA 基本套餐：身体测量、血液检查、心电图、胸部X光、胃部X光（钡餐），38,000日元，约3小时。\nB 胃镜套餐：将A中的胃部X光改为胃内窥镜，45,000日元，约3个半小时。\nC 含脑部检查套餐：A的内容＋头部MRI，60,000日元，约4小时。\n附加检查（任何套餐均可追加）：乳腺癌检查（钼靶）5,500日元，限女性；宫颈癌检查4,400日元，限女性；骨密度检查2,200日元，不限；肿瘤标志物检查3,300日元，不限。\n＊50岁以上者同时申请乳腺癌检查和骨密度检查时，两项合计6,600日元。\n＊附加检查请在体检日7天前申请。\n＊前一天晚上9点以后，除水以外请勿饮食。当天早上，饮水也限200毫升以内。\n＊接受胃部X光检查者，检查后需服用泻药。\n＊胃内窥镜检查希望使用镇静剂者，当天不能驾驶汽车、摩托车、自行车。\n＊体内有金属者可能无法接受C套餐，请事先咨询。\n＊所需时间可能因当天拥挤情况而有所增减。",
+      "en": "Minami General Hospital Health Check Centre — comprehensive check-ups\nA Basic: body measurements, blood tests, ECG, chest X-ray, stomach X-ray (barium); ¥38,000; about 3 hours.\nB Gastroscopy: as A, but the stomach X-ray is replaced by an endoscopy; ¥45,000; about 3.5 hours.\nC With brain check: A plus a head MRI; ¥60,000; about 4 hours.\nOptional tests (can be added to any course): breast cancer screening (mammography) ¥5,500, women; cervical cancer screening ¥4,400, women; bone density ¥2,200, anyone; tumour markers ¥3,300, anyone.\n* For those aged 50 or over who book the breast cancer and bone density tests together, the two cost ¥6,600 in total.\n* Book optional tests at least 7 days before your check-up.\n* From 9 p.m. the evening before, take nothing but water. On the morning of the check-up, no more than 200 ml of water.\n* Those having a stomach X-ray will be given a laxative to take afterwards.\n* Those who choose sedation for an endoscopy cannot drive a car, motorbike or bicycle that day.\n* Course C may not be possible for people with metal in their bodies; please consult us beforehand.\n* Times may vary with how busy the centre is on the day."
+    },
+    "questions": [
+      {
+        "q": "西川さんが希望するコースに、乳がん検査、子宮頸がん検査、骨密度検査の3つを追加した場合、料金は合計でいくらになるか。",
+        "tr": {
+          "zh": "如果西川在她希望的套餐上追加乳腺癌、宫颈癌、骨密度这三项检查，费用合计是多少？",
+          "en": "If Nishikawa adds breast cancer, cervical cancer and bone density tests to the course she wants, what is the total fee?"
+        },
+        "difficulty": 2,
+        "options": [
+          "50,100円",
+          "44,600円",
+          "56,000円",
+          "49,000円"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「胃部X線（バリウム）|38,000円」「50歳以上の方が乳がん検査と骨密度検査を同時にお申し込みの場合、2つ合わせて6,600円となります」\n推理：要钡餐→A套餐38,000；52岁，乳腺癌＋骨密度合计6,600；宫颈癌4,400。38,000＋6,600＋4,400＝49,000日元。\n容易错：分开算5,500＋2,200会得出50,100日元。",
+          "en": "Evidence: 「胃部X線（バリウム）|38,000円」「50歳以上の方が乳がん検査と骨密度検査を同時にお申し込みの場合、2つ合わせて6,600円となります」\nReasoning: Barium means course A, ¥38,000; at 52 the breast and bone tests together cost ¥6,600; cervical ¥4,400. Total ¥49,000.\nTrap: Pricing them separately (5,500 + 2,200) gives ¥50,100."
+        },
+        "wrong": [
+          {
+            "zh": "这是把乳腺癌和骨密度分开计价的结果，52岁可以享受6,600日元的合并价。",
+            "en": "That prices the two tests separately; at 52 she gets the ¥6,600 combined rate."
+          },
+          {
+            "zh": "这只算了A套餐和乳腺癌＋骨密度，漏掉了宫颈癌4,400日元。",
+            "en": "That leaves out the cervical test (¥4,400)."
+          },
+          {
+            "zh": "这是按B套餐45,000日元计算的，但她希望钡餐，应选A。",
+            "en": "That uses course B (¥45,000), but she wants barium, i.e. course A."
+          },
+          null
+        ]
+      },
+      {
+        "q": "西川さんが受診にあたって注意しなければならないことはどれか。",
+        "tr": {
+          "zh": "西川在体检时必须注意的是哪一项？",
+          "en": "What must Nishikawa be careful about for her check-up?"
+        },
+        "difficulty": 2,
+        "options": [
+          "前日の夜9時以降は水しか口にできず、検査の後に下剤を飲むこと。",
+          "前日の夜9時以降は水も飲まず、当日は車を運転して帰らないこと。",
+          "当日の朝は水を自由に飲めるが、検査の後で鎮静剤を服用すること。",
+          "オプション検査は、受診の当日に受付で申し込めば追加できること。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「前日の夜9時以降は、水以外の飲食をお控えください」「胃部X線検査を受ける方には、検査後に下剤を服用していただきます」\n推理：前一晚9点后只能喝水；她选钡餐（胃部X光），检查后要服泻药。\n容易错：不能开车是胃镜用镇静剂的人，和她无关。",
+          "en": "Evidence: 「前日の夜9時以降は、水以外の飲食をお控えください」「胃部X線検査を受ける方には、検査後に下剤を服用していただきます」\nReasoning: After 9 p.m. only water; she is having the barium X-ray, so she takes a laxative afterwards.\nTrap: The no-driving rule is for sedated endoscopy, not her."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "前一晚可以喝水；不能开车只适用于胃镜用镇静剂的人。",
+            "en": "Water is allowed the evening before; the driving ban applies only to sedated endoscopy."
+          },
+          {
+            "zh": "当天早上饮水「200mlまで」，镇静剂也是胃镜的选项，不是她的。",
+            "en": "Morning water is limited to 「200mlまで」, and sedation belongs to endoscopy, not her course."
+          },
+          {
+            "zh": "附加检查要「受診日の7日前までに」申请，当天不行。",
+            "en": "Options must be booked 「受診日の7日前までに」, not on the day."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-411",
+    "type": "info",
+    "difficulty": 3,
+    "intro": "ひがし市に住む山下さんは、築25年の自宅（一戸建て）の窓を断熱性の高いものに取り替え、あわせて屋根に出力4kWの太陽光発電設備を設置したいと考えている。工事費は窓が80万円、太陽光発電が120万円の見込みで、どちらも市内に本店のある業者に依頼するつもりである。",
+    "passage": "ひがし市　住宅省エネ改修補助金のご案内\n対象となる方：市内に住所があり、自ら住んでいる住宅の所有者で、市税の滞納がない方\n| 対象工事 | 補助額 | 上限額 | 主な要件 |\n| ①窓・ドアの断熱改修 | 工事費の3分の1 | 20万円 | 既存の住宅で行う工事 |\n| ②壁・床・天井の断熱改修 | 工事費の3分の1 | 30万円 | 既存の住宅で行う工事 |\n| ③高効率給湯器の設置 | 定額5万円 | 5万円 | ― |\n| ④太陽光発電設備の設置 | 出力1kWあたり2万円 | 10万円 | ①または②と同時に行う場合に限る |\n| ⑤節水型トイレへの交換 | 1台につき2万円 | 4万円 | 既存の住宅で行う工事 |\n＊市内に本店のある施工業者が工事を行う場合は、補助額に5万円を加算します（1回の申請につき1回限り）。\n＊補助額の合計の上限は、1世帯あたり50万円です。\n＊申請は、工事の契約を結ぶ前に行ってください。契約後および着工後の申請は受け付けません。\n＊申請には、工事の見積書、工事前の写真、対象となる製品の性能を証明する書類が必要です。\n＊申請額が予算額に達した時点で、受付を終了します。\n＊工事完了後30日以内に、完了報告書と領収書の写しを提出してください。提出を確認したうえで、補助金を交付します。\n＊同一の住宅について、この補助金を受けられるのは1回限りです。",
+    "tr": {
+      "zh": "东市 住宅节能改造补助金指南\n对象：在市内有住址、为自住住宅的所有者、且无拖欠市税者。\n①门窗隔热改造：工程费的三分之一，上限20万日元，须为在现有住宅进行的工程。\n②墙壁、地板、天花板隔热改造：工程费的三分之一，上限30万日元，须为在现有住宅进行的工程。\n③安装高效热水器：定额5万日元，上限5万日元。\n④安装太阳能发电设备：每1千瓦输出功率2万日元，上限10万日元，仅限与①或②同时进行的情况。\n⑤更换节水型马桶：每台2万日元，上限4万日元，须为在现有住宅进行的工程。\n＊由总店设在市内的施工企业施工时，补助额加算5万日元（每次申请限一次）。\n＊补助额合计上限为每户50万日元。\n＊请在签订工程合同之前申请。签约后及开工后的申请不予受理。\n＊申请额达到预算额时即停止受理。\n＊请在工程完成后30天内提交竣工报告书和收据复印件。确认提交后发放补助金。\n＊申请时需要工程报价单、施工前照片以及证明相关产品性能的文件。\n＊同一住宅只能领取一次本补助金。",
+      "en": "Higashi City — subsidy for energy-saving home renovation\nEligible: owners who live in their own home in the city and have no unpaid city taxes.\n(1) Insulating windows and doors: one third of the cost, up to ¥200,000; work on an existing home.\n(2) Insulating walls, floors and ceilings: one third of the cost, up to ¥300,000; work on an existing home.\n(3) High-efficiency water heater: flat ¥50,000.\n(4) Solar power system: ¥20,000 per kW of output, up to ¥100,000; only when done together with (1) or (2).\n(5) Water-saving toilets: ¥20,000 per toilet, up to ¥40,000; work on an existing home.\n* If the work is done by a contractor with its head office in the city, ¥50,000 is added to the subsidy (once per application).\n* The total subsidy is capped at ¥500,000 per household.\n* Apply before signing the contract for the work. Applications after signing or after work has begun are not accepted.\n* Applications close when the budget is reached.\n* Within 30 days of completion, submit a completion report and copies of the receipts. The subsidy is paid once these are confirmed.\n* An application needs the quotation, photographs taken before the work, and documents certifying the products' performance.\n* A given home can receive this subsidy only once."
+    },
+    "questions": [
+      {
+        "q": "山下さんが予定どおりに工事を行った場合、受け取れる補助金は合計でいくらか。",
+        "tr": {
+          "zh": "如果山下按计划施工，能领到的补助金合计是多少？",
+          "en": "If Yamashita carries out the work as planned, how much subsidy can he receive in total?"
+        },
+        "difficulty": 3,
+        "options": [
+          "33万円",
+          "38万円",
+          "35万円",
+          "28万円"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「工事費の3分の1|20万円」「出力1kWあたり2万円|10万円」「補助額に5万円を加算します（1回の申請につき1回限り）」\n推理：窗80万的三分之一约26.7万，超过上限→20万；太阳能4kW×2万＝8万（未超10万）；市内企业加5万（只加一次）。20＋8＋5＝33万日元。",
+          "en": "Evidence: 「工事費の3分の1|20万円」「出力1kWあたり2万円|10万円」「補助額に5万円を加算します（1回の申請につき1回限り）」\nReasoning: A third of ¥800,000 is about ¥267,000, capped at ¥200,000; solar 4 kW × ¥20,000 = ¥80,000; plus ¥50,000 once for a local contractor. Total ¥330,000."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "这是把5万日元加算算了两次，但规定「1回の申請につき1回限り」。",
+            "en": "That adds the ¥50,000 twice, but it is 「1回の申請につき1回限り」."
+          },
+          {
+            "zh": "这是把太阳能按上限10万计算的，4kW实际是8万。",
+            "en": "That counts solar at the ¥100,000 cap; 4 kW gives ¥80,000."
+          },
+          {
+            "zh": "这是没有加上市内企业加算的5万日元。",
+            "en": "That leaves out the ¥50,000 for a local contractor."
+          }
+        ]
+      },
+      {
+        "q": "この補助金について、山下さんの場合に当てはまるものはどれか。",
+        "tr": {
+          "zh": "关于这项补助金，适用于山下情况的是哪一项？",
+          "en": "Which applies to Yamashita's case regarding this subsidy?"
+        },
+        "difficulty": 3,
+        "options": [
+          "窓の工事を取りやめて太陽光発電だけにすると、補助は受けられなくなる。",
+          "市外の業者に依頼を変えても、受け取れる補助額は今の計画と変わらない。",
+          "工事の契約を済ませてから、契約書を添えて市に申請すればよい。",
+          "工事が終わったら30日以内に、領収書の原本を市に提出する必要がある。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「④太陽光発電設備の設置」「①または②と同時に行う場合に限る」\n推理：太阳能补助只在与门窗或墙体隔热改造同时进行时才给；如果取消窗户工程只装太阳能，就不符合条件。",
+          "en": "Evidence: 「④太陽光発電設備の設置」「①または②と同時に行う場合に限る」\nReasoning: Solar is subsidised only together with insulation work (1) or (2); dropping the windows leaves solar alone, which does not qualify."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "只有总店在市内的企业才加算5万日元，换成市外企业补助会减少。",
+            "en": "The ¥50,000 extra needs a contractor based in the city; using an outside one lowers the subsidy."
+          },
+          {
+            "zh": "文中说「工事の契約を結ぶ前に」申请，签约后不受理。",
+            "en": "Applications must come 「工事の契約を結ぶ前に」; after signing they are refused."
+          },
+          {
+            "zh": "要提交的是「領収書の写し」，不是原件。",
+            "en": "What is required is 「領収書の写し」, a copy, not the original."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-412",
+    "type": "info",
+    "difficulty": 2,
+    "intro": "合唱サークルの代表の森下さんは、2月の日曜日に市民文化センターの小ホールを借りて発表会を開きたいと考えている。午前中に準備とリハーサルをし、午後に本番を行うため、9時から17時まで借り、グランドピアノと音響設備を一日中使う予定である。入場料は取らない。",
+    "passage": "市民文化センター　小ホール（客席200席）　利用料金\n利用のお申し込みは、利用日の6か月前の月の1日から受け付けます。\n| 区分 | 午前（9:00〜12:00） | 午後（13:00〜17:00） | 夜間（18:00〜21:00） |\n| 平日 | 8,000円 | 12,000円 | 12,000円 |\n| 土・日・祝日 | 10,000円 | 15,000円 | 15,000円 |\n付属設備（1区分ごとの料金）\n| 設備 | 料金 |\n| グランドピアノ | 3,000円 |\n| 音響設備一式 | 2,000円 |\n| 照明設備一式 | 2,500円 |\n＊午前と午後を続けて利用する場合は、12:00〜13:00も料金なしでご利用いただけます。\n＊入場料を徴収する催しの場合、ホールの利用料金は上記の1.5倍となります（付属設備の料金は変わりません）。\n＊区分の終了時刻を超えて利用する場合は、事前に延長の申請をしてください。延長は30分単位で、30分につき2,000円です。当日の延長申請はお受けできません。\n＊ピアノの調律を希望する場合は、別途12,000円が必要です。利用日の1か月前までにお申し込みください。\n＊ホールをご利用の方は、控室（2室）を無料でお使いいただけます。\n＊キャンセルの場合、利用日の1か月前までは利用料金の半額を、それ以降は全額を申し受けます。",
+    "tr": {
+      "zh": "市民文化中心 小礼堂（200座）使用费\n使用申请从使用日6个月前那个月的1日起受理。\n平日：上午（9:00—12:00）8,000日元，下午（13:00—17:00）12,000日元，夜间（18:00—21:00）12,000日元。\n周六、周日、节假日：上午10,000日元，下午15,000日元，夜间15,000日元。\n附属设备（每个时段的费用）：三角钢琴3,000日元，音响设备一套2,000日元，灯光设备一套2,500日元。\n＊连续使用上午和下午时，12:00—13:00也可免费使用。\n＊收取门票的活动，礼堂使用费为上述金额的1.5倍（附属设备费用不变）。\n＊超过时段结束时间使用时，请事先申请延长。延长以30分钟为单位，每30分钟2,000日元。当天不受理延长申请。\n＊希望调律钢琴时，另需12,000日元。请在使用日一个月前申请。\n＊使用礼堂者可免费使用休息室（2间）。\n＊取消时，使用日一个月前取消收取使用费的一半，之后取消收取全额。",
+      "en": "Civic Culture Centre, Small Hall (200 seats) — charges\nBookings open on the first day of the month six months before the date of use.\nWeekdays: morning (9:00–12:00) ¥8,000; afternoon (13:00–17:00) ¥12,000; evening (18:00–21:00) ¥12,000.\nSaturdays, Sundays and holidays: morning ¥10,000; afternoon ¥15,000; evening ¥15,000.\nEquipment (per session): grand piano ¥3,000; sound system ¥2,000; lighting ¥2,500.\n* If you use the morning and afternoon consecutively, 12:00–13:00 is included free of charge.\n* For events that charge admission, the hall charge is 1.5 times the above (equipment charges unchanged).\n* To use the hall beyond the end of a session, apply for an extension in advance. Extensions are in 30-minute units at ¥2,000 per 30 minutes. Extensions cannot be requested on the day.\n* Piano tuning costs an extra ¥12,000; book it at least one month before the day.\n* Hall users may use the two dressing rooms free of charge.\n* Cancellations up to one month before the date are charged half the fee; later ones the full fee."
+    },
+    "questions": [
+      {
+        "q": "森下さんが予定どおりに利用した場合、支払う料金は合計でいくらか。",
+        "tr": {
+          "zh": "如果森下按计划使用，总共要支付多少钱？",
+          "en": "If Morishita uses the hall as planned, how much will she pay in total?"
+        },
+        "difficulty": 2,
+        "options": [
+          "30,000円",
+          "35,000円",
+          "39,000円",
+          "47,500円"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「土・日・祝日|10,000円|15,000円」「付属設備（1区分ごとの料金）」「12:00〜13:00も料金なしでご利用いただけます」\n推理：周日上午10,000＋下午15,000＝25,000；钢琴和音响按时段收费，用两个时段：(3,000＋2,000)×2＝10,000；中午一小时免费。合计35,000日元。",
+          "en": "Evidence: 「土・日・祝日|10,000円|15,000円」「付属設備（1区分ごとの料金）」「12:00〜13:00も料金なしでご利用いただけます」\nReasoning: Sunday morning ¥10,000 + afternoon ¥15,000 = ¥25,000; piano and sound are per session, two sessions: (3,000 + 2,000) × 2 = ¥10,000; the noon hour is free. Total ¥35,000."
+        },
+        "wrong": [
+          {
+            "zh": "这是把设备费只算了一次，但设备是「1区分ごとの料金」，两个时段要付两次。",
+            "en": "That charges the equipment once, but it is 「1区分ごとの料金」, so twice."
+          },
+          null,
+          {
+            "zh": "这是把中午12:00—13:00当成延长收费了，连续使用时这一小时免费。",
+            "en": "That charges 12:00–13:00 as an extension, but it is free when sessions are consecutive."
+          },
+          {
+            "zh": "这是按1.5倍计算的，但森下不收门票。",
+            "en": "That applies the 1.5× rate, but Morishita charges no admission."
+          }
+        ]
+      },
+      {
+        "q": "発表会が長引くおそれがあるため、森下さんは17時30分までホールを使えるようにしておきたい。最も安く済ませるには、どうすればよいか。",
+        "tr": {
+          "zh": "因为发表会可能会延长，森下想确保能用礼堂到17点30分。要想最省钱，应该怎么做？",
+          "en": "As the concert may overrun, Morishita wants to be able to use the hall until 17:30. What is the cheapest way to arrange this?"
+        },
+        "difficulty": 2,
+        "options": [
+          "当日、延長が必要になった時点で申し出て、2,000円を支払う。",
+          "あらかじめ延長を申請しておき、4,000円を追加で支払う。",
+          "あらかじめ延長を申請しておき、2,000円を追加で支払う。",
+          "夜間の区分も予約しておき、15,000円を追加で支払う。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「事前に延長の申請をしてください。延長は30分単位で、30分につき2,000円です。当日の延長申請はお受けできません」\n推理：17:00到17:30正好30分钟→2,000日元；而且必须事先申请，当天不受理。\n容易错：夜间时段从18:00开始，既贵又覆盖不了17:00—17:30。",
+          "en": "Evidence: 「事前に延長の申請をしてください。延長は30分単位で、30分につき2,000円です。当日の延長申請はお受けできません」\nReasoning: 17:00–17:30 is one 30-minute unit, ¥2,000, and it must be booked in advance.\nTrap: The evening session starts at 18:00, so it is dearer and does not even cover 17:00–17:30."
+        },
+        "wrong": [
+          {
+            "zh": "「当日の延長申請はお受けできません」，必须事先申请。",
+            "en": "「当日の延長申請はお受けできません」: it must be booked in advance."
+          },
+          {
+            "zh": "延长30分钟只需2,000日元，4,000日元是一个小时的费用。",
+            "en": "Thirty minutes costs ¥2,000; ¥4,000 would be an hour."
+          },
+          null,
+          {
+            "zh": "夜间时段是18:00开始，覆盖不了17:00—17:30，而且费用更高。",
+            "en": "The evening session starts at 18:00, so it does not cover 17:00–17:30 and costs more."
+          }
+        ]
+      }
+    ]
   }
 ]

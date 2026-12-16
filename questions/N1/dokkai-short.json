@@ -1267,5 +1267,934 @@
         ]
       }
     ]
+  },
+  {
+    "id": "n1-dk-229",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、ある協会が会員に送った文書です。",
+    "passage": "会員各位\n\n定時総会の会場変更について\n\n先にご案内いたしました6月12日（土）の定時総会につきまして、予定しておりました市民会館大ホールが設備点検のため使用できなくなりました。つきましては、会場を同館3階の第2会議室に変更いたします。開始時刻に変更はございません。なお、新しい会場は定員が80名となり、事前に出席者数を把握いたしたく存じますので、ご欠席の方は、同封の委任状に必要事項をご記入のうえ、6月4日（金）必着で事務局へご返送ください。すでに委任状をお送りいただいている方は、改めてご提出いただく必要はございません。",
+    "tr": {
+      "zh": "各位会员：\n\n关于定期大会会场变更的通知\n\n关于此前通知的6月12日（周六）定期大会，原定的市民会馆大厅因设备检修无法使用。因此，会场改为该馆三楼的第二会议室。开始时间不变。另外，新会场只能容纳80人，为了事先掌握出席人数，不出席的会员请在随附的委托书上填写必要事项，于6月4日（周五）前寄回事务局（以送达为准）。已经寄出委托书的会员，无需再次提交。",
+      "en": "To all members\n\nChange of venue for the Annual General Meeting\n\nRegarding the Annual General Meeting on Saturday 12 June, of which we notified you earlier: the Main Hall of the Civic Hall, where it was to be held, cannot be used because of an equipment inspection. The venue is therefore changed to Conference Room 2 on the third floor of the same building. The starting time is unchanged. As the new room holds only eighty people and we need to know the attendance in advance, members who will not attend are asked to fill in the enclosed proxy form and return it to the secretariat so that it arrives by Friday 4 June. Members who have already sent a proxy form need not submit another."
+    },
+    "questions": [
+      {
+        "q": "この文書で、総会に出席しない会員に求められていることは何か。",
+        "tr": {
+          "zh": "这份文件要求不出席大会的会员做什么？",
+          "en": "What does this document ask of members who will not attend the meeting?"
+        },
+        "difficulty": 1,
+        "options": [
+          "委任状をまだ出していなければ、記入して期日までに届くように送ること。",
+          "すでに委任状を出していても、新しい会場用のものを書いて送り直すこと。",
+          "定員が限られているので、欠席することを事前に事務局へ電話で伝えること。",
+          "会場が変わったので、委任状を6月12日の当日までに事務局へ持参すること。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「ご欠席の方は、同封の委任状に必要事項をご記入のうえ、6月4日（金）必着で事務局へご返送ください」「すでに委任状をお送りいただいている方は、改めてご提出いただく必要はございません」\n推理：不出席者要填好委托书，6月4日前寄到；已寄过的不用再寄，所以是“还没交的话，填好按期寄到”。\n容易错：「必着」是“必须送达”，不是当天带去。",
+          "en": "Evidence: 「ご欠席の方は、同封の委任状に必要事項をご記入のうえ、6月4日（金）必着で事務局へご返送ください」「すでに委任状をお送りいただいている方は、改めてご提出いただく必要はございません」\nReasoning: Absent members fill in the proxy and make sure it arrives by 4 June; those who already sent one need not resend, so: if you have not sent it yet, fill it in and send it in time.\nTrap: 「必着」 means it must arrive by that date, not be handed in on the day."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中说已寄委托书的人「改めてご提出いただく必要はございません」。",
+            "en": "Those who already sent one are told 「改めてご提出いただく必要はございません」."
+          },
+          {
+            "zh": "文中要求的是寄回委托书，没有提到打电话通知。",
+            "en": "The document asks for the proxy form to be returned, not for a phone call."
+          },
+          {
+            "zh": "期限是「6月4日（金）必着」，方式是寄回，不是大会当天带去。",
+            "en": "The deadline is 「6月4日（金）必着」 by post, not bringing it on the day of the meeting."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-230",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "修復を終えたばかりの古い油絵を、額に入れる前の状態で見せてもらったことがある。壁に立てかけられたその絵はどこか頼りなく、描かれた室内の窓から差す光までが、周りの白い壁へ流れ出してしまっているように見えた。ところが、学芸員が重い金色の額をはめた途端、画面は急に奥行きを取り戻した。額とは絵を飾り立てるためのものだと、私はそれまで考えていた。だが実際には、ここから先は絵の世界だという境界を引き、見る者の視線をその内側に留めておく装置なのだろう。",
+    "tr": {
+      "zh": "我曾经看过一幅刚修复完的旧油画，那时还没有装进画框。靠墙立着的那幅画显得有些单薄，连画中室内从窗口照进来的光，似乎都流散到周围的白墙上去了。然而，学艺员把沉甸甸的金色画框一装上，画面一下子恢复了纵深感。在那之前，我一直以为画框是用来装点画作的。可实际上，它大概是一种装置：划出一道界线，告诉人们从这里开始是画的世界，并把观看者的视线留在界线之内。",
+      "en": "I was once shown an old oil painting, just restored, before it had been put into its frame. Leaning against the wall, it looked somehow insubstantial; even the light falling through the window of the room it depicted seemed to be leaking out onto the white wall around it. But the moment the curator fitted a heavy gilt frame onto it, the picture suddenly regained its depth. Until then I had thought of a frame as something for dressing a painting up. In fact, it is probably a device that draws a border saying 'beyond this point is the painting's world' and keeps the viewer's gaze inside it."
+    },
+    "questions": [
+      {
+        "q": "筆者は、額の役割をどのように考えるようになったか。",
+        "tr": {
+          "zh": "笔者后来是怎样看待画框的作用的？",
+          "en": "How did the writer come to see the role of a frame?"
+        },
+        "difficulty": 2,
+        "options": [
+          "絵と周囲とを区切り、見る人の目を画面の中に向けさせるもの。",
+          "絵に描かれた光を強めて、展示室全体を明るく見せるもの。",
+          "修復した絵を傷みから守り、色が流れ出すのを防ぐもの。",
+          "絵の周りを豪華に見せ、作品そのものの価値を高めるもの。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「ここから先は絵の世界だという境界を引き、見る者の視線をその内側に留めておく装置なのだろう」\n推理：「境界を引き」＝把画和周围隔开；「視線をその内側に留めておく」＝让观看者的目光朝向画面里面。\n容易错：「飾り立てるためのもの」是笔者以前的想法，「だが実際には」之后才是现在的看法。",
+          "en": "Evidence: 「ここから先は絵の世界だという境界を引き、見る者の視線をその内側に留めておく装置なのだろう」\nReasoning: 'Drawing a border' = separating the painting from its surroundings; 'keeping the gaze inside' = turning the viewer's eyes into the picture.\nTrap: 「飾り立てるためのもの」 was the writer's earlier belief; the present view comes after 「だが実際には」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中说的是画面恢复了「奥行き」，没有说让展室变亮。",
+            "en": "The picture regained 「奥行き」 (depth); nothing is said about brightening the room."
+          },
+          {
+            "zh": "「流れ出してしまっている」只是笔者的视觉印象，文中没说画框起保护作用。",
+            "en": "「流れ出してしまっている」 is only how it looked; the text says nothing about protection."
+          },
+          {
+            "zh": "这近于笔者以前以为的「飾り立てるためのもの」，后来被否定了。",
+            "en": "This is close to the earlier belief, 「飾り立てるためのもの」, which the writer gave up."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-231",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "留学生に日本語の冗談を説明するのは、思いのほか骨が折れる。先週も、授業の雑談で口にした駄じゃれが通じなかったので、二つの言葉の音が重なっていることを黒板に書いて丁寧に解説した。学生たちは「なるほど」とうなずいたが、誰一人笑わなかった。考えてみれば当然である。笑いは、聞き手が自分で二つの意味の重なりに気づく、その一瞬の飛躍から生まれる。説明は、その飛躍を聞き手の代わりに済ませてしまう。理解は届いても、笑いが起こる余地はもう残っていないのだ。",
+    "tr": {
+      "zh": "向留学生解释日语里的笑话，比想象中费劲得多。上周也是，我在课上闲聊时说的一个谐音梗没人听懂，于是我在黑板上写出两个词的发音重叠之处，仔细作了讲解。学生们点着头说“原来如此”，却没有一个人笑。想想也理所当然。笑，产生于听者自己察觉到两层意思重叠的那一瞬间的跳跃。而解释则替听者完成了这次跳跃。理解是传达到了，可笑的余地已经不复存在。",
+      "en": "Explaining Japanese jokes to international students is more laborious than you would think. Last week, too, a pun I dropped in small talk during class fell flat, so I wrote on the board how the sounds of two words overlapped and explained it carefully. The students nodded and said 'I see', but not one of them laughed. On reflection, that is only natural. Laughter comes from the momentary leap in which listeners notice for themselves that two meanings overlap. An explanation makes that leap on the listener's behalf. The understanding gets across, but there is no room left for laughter."
+    },
+    "questions": [
+      {
+        "q": "「誰一人笑わなかった」とあるが、なぜか。",
+        "tr": {
+          "zh": "文中说“没有一个人笑”，为什么？",
+          "en": "The text says 'not one of them laughed'. Why?"
+        },
+        "difficulty": 2,
+        "options": [
+          "意味の重なりに自分で気づく機会を、学生が失っていたから。",
+          "解説が長すぎて、学生たちが途中で退屈してしまったから。",
+          "二つの言葉の音が重なることを、学生が理解できなかったから。",
+          "駄じゃれというものは、日本人にしか面白さがわからないから。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「笑いは、聞き手が自分で二つの意味の重なりに気づく、その一瞬の飛躍から生まれる。説明は、その飛躍を聞き手の代わりに済ませてしまう」\n推理：笑来自听者“自己发现”的那一跳，老师的讲解替学生完成了，学生就失去了自己察觉的机会。\n容易错：学生其实听懂了（「なるほど」とうなずいた），不是没理解。",
+          "en": "Evidence: 「笑いは、聞き手が自分で二つの意味の重なりに気づく、その一瞬の飛躍から生まれる。説明は、その飛躍を聞き手の代わりに済ませてしまう」\nReasoning: Laughter needs the listener to make the leap alone; the explanation made it for them, so the students lost the chance to notice it themselves.\nTrap: The students did understand (they nodded, 「なるほど」)."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有说讲解太长、学生无聊，原因在于讲解替学生完成了“跳跃”。",
+            "en": "Nothing says the explanation bored them; the reason is that it made the leap for them."
+          },
+          {
+            "zh": "学生「なるほど」とうなずいた，并且「理解は届いても」，说明他们理解了。",
+            "en": "They nodded 「なるほど」 and 「理解は届いても」 says they understood."
+          },
+          {
+            "zh": "笔者认为笑不起来是讲解造成的，没有说只有日本人才懂谐音梗。",
+            "en": "The writer blames the explanation, not the idea that only Japanese people get puns."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-232",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、出版社の編集者が書き手に送ったメールです。",
+    "passage": "件名：ご投稿原稿について\n\n岡本様\n\nこのたびは、長編原稿『川沿いの家』をお送りいただき、誠にありがとうございました。編集部で慎重に検討いたしましたが、現在の刊行計画との兼ね合いもあり、今回は書籍化を見送らせていただくことになりました。ただ、主人公が亡き祖父の日記を少しずつ読み解いていく第三章は、編集部内でも高く評価されております。あの視点を軸にした短編であれば、来春創刊予定の文芸誌でぜひ拝見したいと考えております。四百字詰めで五十枚程度を考えております。ご検討のほど、どうぞよろしくお願い申し上げます。\n\n港書房　編集部　杉本",
+    "tr": {
+      "zh": "主题：关于您投来的稿件\n\n冈本先生/女士：\n\n此次承蒙寄来长篇稿件《河边的家》，深表感谢。编辑部经过慎重研究，考虑到目前出版计划等因素，决定这次暂不出版成书。不过，主人公一点点解读已故祖父日记的第三章，在编辑部内也获得了很高的评价。如果是以那个视角为核心的短篇，我们非常希望能在预定明年春天创刊的文学杂志上拜读。篇幅约为四百字稿纸五十页，恳请考虑，拜托了。\n\n港书房 编辑部 杉本",
+      "en": "Subject: Your manuscript\n\nDear Okamoto,\n\nThank you very much for sending us your novel manuscript, The House by the River. The editorial department considered it carefully, but partly because of our current publishing schedule, we have decided not to publish it as a book this time. That said, the third chapter, in which the protagonist gradually deciphers his late grandfather's diary, was highly regarded in the department. If you were to write a short story built around that point of view, we would very much like to see it for the literary magazine we plan to launch next spring. We have about fifty 400-character manuscript pages in mind, and would be most grateful if you would consider it.\n\nSugimoto, Editorial Department, Minato Shobo"
+    },
+    "questions": [
+      {
+        "q": "このメールで編集者が最も伝えたいことは何か。",
+        "tr": {
+          "zh": "编辑在这封邮件中最想传达的是什么？",
+          "en": "What does the editor most want to convey in this email?"
+        },
+        "difficulty": 2,
+        "options": [
+          "第三章を書き直せば、長編として改めて書籍化を検討できること。",
+          "原稿の刊行は難しいが、その一部を生かした新作を書いてほしいこと。",
+          "文芸誌に載せるため、送られた長編を五十枚程度に縮めてほしいこと。",
+          "刊行計画が変わったため、書籍化の時期を来春まで待ってほしいこと。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「今回は書籍化を見送らせていただくことになりました」「あの視点を軸にした短編であれば、来春創刊予定の文芸誌でぜひ拝見したい」\n推理：长篇这次不出书；但希望以第三章的视角为核心写一篇短篇＝“利用其中一部分写新作品”。\n容易错：要的是“以那个视角为核心的短篇”，不是把长篇删到五十页。",
+          "en": "Evidence: 「今回は書籍化を見送らせていただくことになりました」「あの視点を軸にした短編であれば、来春創刊予定の文芸誌でぜひ拝見したい」\nReasoning: The novel will not be published, but a short story built on the third chapter's point of view is wanted, i.e. a new work using part of it.\nTrap: The request is for a new short story, not for cutting the novel down to fifty pages."
+        },
+        "wrong": [
+          {
+            "zh": "第三章是受好评的部分，邮件没有说改写后可以再考虑出长篇。",
+            "en": "The third chapter is the part they praised; nothing says a rewrite would revive the book."
+          },
+          null,
+          {
+            "zh": "要的是「あの視点を軸にした短編」，是新写的短篇，不是删短原来的长篇。",
+            "en": "They want 「あの視点を軸にした短編」, a new story, not the novel shortened."
+          },
+          {
+            "zh": "长篇是「見送らせていただく」，不是推迟到明年春天；明年春天是杂志创刊。",
+            "en": "The book is declined (「見送らせていただく」); next spring is when the magazine launches."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-233",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "次の文章は、小説の一節である。",
+    "passage": "合格の知らせを伝えると、父は「そうか」とだけ言って、読みかけの新聞に目を戻した。拍子抜けした私は、黙って自分の部屋に引き上げた。しばらくすると、台所から包丁がまな板を叩く音が聞こえてきた。母が亡くなってから、父が台所に立つのは年に数えるほどしかない。夕食の食卓には、形の不揃いなちらし寿司が大皿に山盛りになっていた。父は相変わらず何も言わず、私の取り皿にだけ、錦糸卵を多めに載せた。",
+    "tr": {
+      "zh": "我告诉父亲自己考上了，他只说了句“是吗”，就又把目光移回读到一半的报纸上。我有点泄气，默默回了自己的房间。过了一会儿，厨房里传来菜刀切在砧板上的声音。母亲去世以后，父亲下厨一年也没几次。晚饭桌上，大盘子里堆满了形状参差不齐的散寿司。父亲依旧一言不发，只往我的小碟子里多放了些蛋丝。",
+      "en": "When I told him I had passed, my father said only 'I see' and went back to the newspaper he had been reading. Deflated, I went off to my room without a word. After a while I heard a knife tapping on a chopping board in the kitchen. Since my mother died, my father has stood at the stove only a handful of times a year. On the dinner table, a big platter was heaped with chirashi sushi, its pieces all uneven. My father still said nothing, but on my plate alone he put an extra helping of shredded omelette."
+    },
+    "questions": [
+      {
+        "q": "この場面の父の気持ちとして、最も適当なものはどれか。",
+        "tr": {
+          "zh": "作为这一场景中父亲的心情，最恰当的是哪一项？",
+          "en": "Which best describes the father's feelings in this scene?"
+        },
+        "difficulty": 2,
+        "options": [
+          "新聞を読むのを邪魔されて不快になり、私と話す気になれない。",
+          "私の合格が意外で、どう祝えばよいのかわからずに戸惑っている。",
+          "私が家を離れることを思うと寂しく、合格を素直に喜べずにいる。",
+          "私の合格を心から喜んでいるが、それを言葉にするのは照れくさい。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「母が亡くなってから、父が台所に立つのは年に数えるほどしかない」「私の取り皿にだけ、錦糸卵を多めに載せた」\n推理：嘴上只说「そうか」，却破例下厨做了散寿司，还只给“我”多放蛋丝——用行动庆祝，说明心里很高兴，只是不好意思说出口。",
+          "en": "Evidence: 「母が亡くなってから、父が台所に立つのは年に数えるほどしかない」「私の取り皿にだけ、錦糸卵を多めに載せた」\nReasoning: He says only 「そうか」, yet cooks a celebration dish he rarely makes and gives her extra topping: he is glad but too shy to say so."
+        },
+        "wrong": [
+          {
+            "zh": "如果不快，就不会特意下厨，还给“我”多放蛋丝。",
+            "en": "Someone annoyed would not cook for her and give her extra omelette."
+          },
+          {
+            "zh": "他立刻去做了庆祝的散寿司，并不是不知道怎么庆祝。",
+            "en": "He promptly makes a celebratory chirashi; he knows how to celebrate."
+          },
+          {
+            "zh": "文中没有提到离家，而且父亲特意做菜庆祝，并非不能坦然高兴。",
+            "en": "Leaving home is never mentioned, and he goes out of his way to celebrate."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-234",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "祖母の煮物の味を残しておきたくて、台所に立つ祖母の隣で、醤油や砂糖の量を一つ一つ計量スプーンで量らせてもらったことがある。書き留めた分量のとおりに作れば、あの味が再現できるはずだった。ところが、何度作ってみても、どこか違う。不思議に思って改めて隣で見ていると、祖母は芋を一切れ、口に入れては、その日によって醤油を足したり、水を差したりしていた。私が記録したのは、たまたまその日の数字にすぎなかったのだ。測れたのは量であって、その量を決めていた祖母の舌ではなかった。",
+    "tr": {
+      "zh": "我想把祖母炖菜的味道留下来，曾在厨房里站在祖母身边，让她允许我用量勺把酱油、砂糖的分量一样一样量下来。照着记下的分量做，按说就能做出那个味道。可是不管做多少次，总觉得哪里不一样。我觉得奇怪，又站到她身边仔细看，发现祖母每次都尝一块芋头，然后根据当天的情况，有时添点酱油，有时兑点水。我记下的，不过是碰巧那一天的数字而已。能量出来的是分量，而不是决定那些分量的祖母的舌头。",
+      "en": "Wanting to preserve the taste of my grandmother's simmered vegetables, I once stood beside her in the kitchen and asked to measure each amount of soy sauce and sugar with measuring spoons. If I cooked it by the amounts I had written down, I should have been able to recreate that taste. Yet however many times I made it, something was different. Puzzled, I watched her again and saw that she would put a piece of potato in her mouth and then, depending on the day, add a little soy sauce or a splash of water. What I had recorded were merely the numbers of that particular day. What I had measured were quantities, not my grandmother's palate, which decided them."
+    },
+    "questions": [
+      {
+        "q": "「どこか違う」とあるが、なぜか。",
+        "tr": {
+          "zh": "文中说“总觉得哪里不一样”，为什么？",
+          "en": "The text says 'something was different'. Why?"
+        },
+        "difficulty": 2,
+        "options": [
+          "筆者が量って書き留めた分量に、記録の誤りがあったから。",
+          "祖母が量らせてくれた分量は、いつもより控えめにしてあったから。",
+          "祖母が使っていた醤油や砂糖が、筆者のものとは種類が違ったから。",
+          "祖母はその都度味見をして調整しており、それが数字に表れないから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「祖母は芋を一切れ、口に入れては、その日によって醤油を足したり、水を差したりしていた」「測れたのは量であって、その量を決めていた祖母の舌ではなかった」\n推理：祖母每次尝味后再加减，记下的只是“那一天的数字”，决定分量的味觉判断量不出来，所以照做也不一样。",
+          "en": "Evidence: 「祖母は芋を一切れ、口に入れては、その日によって醤油を足したり、水を差したりしていた」「測れたのは量であって、その量を決めていた祖母の舌ではなかった」\nReasoning: She tasted and adjusted every time; the writer recorded only one day's numbers, and the judgement behind them cannot be measured."
+        },
+        "wrong": [
+          {
+            "zh": "文中说记下的是「たまたまその日の数字」，问题不在记错。",
+            "en": "The numbers were right for that day (「たまたまその日の数字」); no recording error is mentioned."
+          },
+          {
+            "zh": "文中没有说祖母故意少给分量，而是说她每天根据情况加减。",
+            "en": "Nothing says she held back; she adjusted according to the day."
+          },
+          {
+            "zh": "文中没有提到调料种类不同，原因在于祖母的尝味调整。",
+            "en": "Different ingredients are never mentioned; the cause is her tasting and adjusting."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-235",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "講義の最初の一文を、私は毎年いちばん長く考える。「今日は〜についてお話しします」と始めれば、学生は安心してノートを開く。だがその安心は、話の行き先をもう知ってしまったという安心でもある。ある年、私は教室に入るなり、黒板に問いを一つだけ書き、何も言わずに五秒ほど待ってみた。教室が少しざわつき、うつむいていた何人かが顔を上げた。最初の一文は、内容を知らせるためにあるのではない。聞き手の頭の中に、答えを待つ空白をこしらえるためにあるのだと、そのとき知った。",
+    "tr": {
+      "zh": "每年我想得最久的，是讲课的第一句话。如果以“今天我来讲讲……”开头，学生会安心地翻开笔记本。但那种安心，也是一种已经知道了话题去向的安心。有一年，我一走进教室，就在黑板上只写了一个问题，然后一言不发地等了五秒左右。教室里起了一点骚动，几个低着头的学生抬起了头。那时我才明白，第一句话不是为了告知内容，而是为了在听者脑中造出一块等待答案的空白。",
+      "en": "The first sentence of a lecture is what I spend longest on every year. If I begin with 'Today I'm going to talk about…', the students open their notebooks feeling reassured. But that reassurance is also the reassurance of already knowing where the talk is heading. One year, as soon as I entered the room, I wrote a single question on the board and waited about five seconds without a word. A murmur went round, and several students who had been looking down raised their heads. That was when I learned that the first sentence is not there to announce the content. It is there to make, in the listener's head, a space that waits for an answer."
+    },
+    "questions": [
+      {
+        "q": "筆者によると、講義の最初の一文は何のためにあるか。",
+        "tr": {
+          "zh": "据笔者说，讲课的第一句话是为了什么？",
+          "en": "According to the writer, what is the first sentence of a lecture for?"
+        },
+        "difficulty": 2,
+        "options": [
+          "その日に扱う内容と順序を、前もって学生に示すため。",
+          "学生を安心させ、ノートを取る準備を整えさせるため。",
+          "ざわついた教室を静め、学生を講義に集中させるため。",
+          "答えを知りたいという気持ちを、学生の中に生み出すため。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「最初の一文は、内容を知らせるためにあるのではない。聞き手の頭の中に、答えを待つ空白をこしらえるためにあるのだ」\n推理：「答えを待つ空白」＝让学生处于想知道答案的状态。\n容易错：“告知内容”“让学生安心”正是笔者否定的做法。",
+          "en": "Evidence: 「最初の一文は、内容を知らせるためにあるのではない。聞き手の頭の中に、答えを待つ空白をこしらえるためにあるのだ」\nReasoning: 'A space that waits for an answer' = making students want to know the answer.\nTrap: Announcing the content and reassuring students are what the writer rejects."
+        },
+        "wrong": [
+          {
+            "zh": "笔者明确说「内容を知らせるためにあるのではない」。",
+            "en": "The writer says plainly 「内容を知らせるためにあるのではない」."
+          },
+          {
+            "zh": "让学生安心翻开笔记本是普通开场的效果，笔者认为这种安心并不可取。",
+            "en": "Reassuring students is what the usual opening does, and the writer questions that reassurance."
+          },
+          {
+            "zh": "教室「少しざわつき」是写问题后的结果，并不是第一句话的目的。",
+            "en": "The murmur (「少しざわつき」) was a result of the question, not its purpose."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-236",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、ある市の観光協会のホームページに掲載されたお知らせです。",
+    "passage": "『かもめ市散策ガイド』回収のお願い\n\n4月1日より市内の観光案内所および各駅で配布しております『かもめ市散策ガイド』におきまして、市立郷土博物館の休館日を「月曜日」と記載しておりましたが、正しくは「火曜日」です。ご迷惑をおかけしましたことを、深くお詫び申し上げます。誤りのあるガイドをお持ちの方は、お手数ですが、配布場所に設置した回収箱にお入れください。訂正版は4月20日より同じ場所で配布いたします。なお、郵送による回収および交換は承っておりませんので、ご了承ください。",
+    "tr": {
+      "zh": "关于回收《海鸥市散步指南》的请求\n\n自4月1日起在市内旅游咨询处及各车站发放的《海鸥市散步指南》中，市立乡土博物馆的闭馆日误写为“星期一”，正确的是“星期二”。给大家带来不便，深表歉意。持有错误版本的各位，麻烦您将其投入设在发放地点的回收箱。更正版将于4月20日起在同一地点发放。另外，本会不接受邮寄方式的回收与更换，敬请谅解。",
+      "en": "Request to return the Kamome City Walking Guide\n\nThe Kamome City Walking Guide, distributed since 1 April at tourist information centres and stations in the city, gave the closing day of the City Folk Museum as Monday; the correct day is Tuesday. We sincerely apologise for the inconvenience. If you have a copy of the guide containing the error, please put it in the collection box placed at the distribution points. The corrected edition will be distributed at the same places from 20 April. Please note that we cannot accept returns or exchanges by post."
+    },
+    "questions": [
+      {
+        "q": "このお知らせの内容に合うものはどれか。",
+        "tr": {
+          "zh": "与这则通知内容相符的是哪一项？",
+          "en": "Which matches the content of this notice?"
+        },
+        "difficulty": 1,
+        "options": [
+          "誤ったガイドを郵便で送れば、訂正版と交換してもらえる。",
+          "4月20日までは、博物館は月曜日と火曜日の両方が休みになる。",
+          "訂正版は、誤ったガイドを返した人にだけ渡されることになっている。",
+          "誤ったガイドは、配布場所に置かれた箱に入れて返すことになっている。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「誤りのあるガイドをお持ちの方は、お手数ですが、配布場所に設置した回収箱にお入れください」\n推理：「配布場所」＝当初领取指南的地方；「回収箱にお入れください」＝投入那里的箱子归还。",
+          "en": "Evidence: 「誤りのあるガイドをお持ちの方は、お手数ですが、配布場所に設置した回収箱にお入れください」\nReasoning: 「配布場所」 = where the guide was handed out; the copy goes back into the box there."
+        },
+        "wrong": [
+          {
+            "zh": "文中说「郵送による回収および交換は承っておりません」。",
+            "en": "「郵送による回収および交換は承っておりません」: no exchange by post."
+          },
+          {
+            "zh": "错误只是指南上的印刷，正确的闭馆日一直是星期二，并非两天都休。",
+            "en": "Only the printed guide was wrong; the museum closes on Tuesdays, not on both days."
+          },
+          {
+            "zh": "更正版在同一地点「配布いたします」，没有说只发给归还的人。",
+            "en": "The corrected edition is simply distributed (「配布いたします」), not only to those who return the old one."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-237",
+    "type": "short",
+    "difficulty": 3,
+    "passage": "編集の仕事を始めて間もないころ、ある作家の原稿を三割削るよう言われた。私は一晩悩んだ末、どの段落からも少しずつ言葉を減らして提出した。翌朝、編集長はそれに目を通すと黙って首を振り、元の原稿から第二章をそっくり取り除いてみせた。驚いたことに、残った文章は、私が手を入れたものよりずっと、作家自身の文章らしく響いた。少しずつ削れば、文章の呼吸はどこもかしこも浅くなる。削るとは量を減らすことではなく、何を残すかを決めることなのだと、私はそのとき教わった。",
+    "tr": {
+      "zh": "刚开始做编辑不久，我被要求把一位作家的稿子删掉三成。我苦恼了一整夜，最后从每一段里都删掉一点字句交了上去。第二天早上，总编看了一遍，默默地摇了摇头，从原稿中把第二章整个拿掉给我看。令我吃惊的是，剩下的文字比我改过的那份要更像作家本人的文字。一点一点地删，文章的呼吸就会处处变浅。删减不是减少分量，而是决定留下什么——那时我学到了这一点。",
+      "en": "Not long after I started as an editor, I was told to cut an author's manuscript by thirty per cent. After agonising all night, I handed it in with a few words trimmed from every paragraph. The next morning the editor-in-chief looked it over, silently shook his head, and showed me what he would do: he took the whole of the second chapter out of the original. To my surprise, what remained sounded far more like the author's own writing than my version did. Cut a little everywhere and the prose breathes shallowly throughout. Cutting, I learned then, is not reducing the amount; it is deciding what to keep."
+    },
+    "questions": [
+      {
+        "q": "「作家自身の文章らしく響いた」とあるが、なぜか。",
+        "tr": {
+          "zh": "文中说“更像作家本人的文字”，为什么？",
+          "en": "The text says it 'sounded far more like the author's own writing'. Why?"
+        },
+        "difficulty": 3,
+        "options": [
+          "編集長が削った分量は、筆者が削った分量よりもずっと少なかったから。",
+          "編集長は削る部分を決める前に、作家とよく相談していたから。",
+          "編集長は残した部分には手を付けず、文章本来の調子が保たれたから。",
+          "第二章は、もともと作家以外の人が書き足した部分だったから。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「元の原稿から第二章をそっくり取り除いてみせた」「少しずつ削れば、文章の呼吸はどこもかしこも浅くなる」\n推理：总编整章拿掉，剩下部分一字未动，原有的“呼吸”保住了；笔者处处删字，节奏全被打乱。\n容易错：两人都是删三成，区别在删的方式，不在删的多少。",
+          "en": "Evidence: 「元の原稿から第二章をそっくり取り除いてみせた」「少しずつ削れば、文章の呼吸はどこもかしこも浅くなる」\nReasoning: He removed a whole chapter and left the rest untouched, so its natural rhythm survived; trimming everywhere spoils it.\nTrap: The difference is how they cut, not how much."
+        },
+        "wrong": [
+          {
+            "zh": "任务都是「三割削る」，文中对比的是删法，不是分量。",
+            "en": "Both were cutting 「三割」; the contrast is in the method, not the amount."
+          },
+          {
+            "zh": "总编当场「取り除いてみせた」，文中没有提到和作家商量。",
+            "en": "He cut it on the spot (「取り除いてみせた」); no consultation with the author is mentioned."
+          },
+          null,
+          {
+            "zh": "文中没有说第二章是别人写的。",
+            "en": "Nothing says someone else wrote the second chapter."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-238",
+    "type": "short",
+    "difficulty": 3,
+    "passage": "反対語の辞典を引くと、たいていの形容詞には対になる言葉が載っている。「明るい」には「暗い」、「重い」には「軽い」。ところが、「懐かしい」を引いても何も見つからない。初めて目にするものに抱く気持ちを「珍しい」と呼ぶことはできるが、それは懐かしさの裏返しではない。思うに、懐かしさとは、ものそのものが備えている性質ではなく、それとともに過ごした時間が生む感情なのだろう。そして時間は、一方向にしか積み重ならない。だからこの言葉には、向かい合う相手がいないのである。",
+    "tr": {
+      "zh": "查反义词词典，大多数形容词都能找到与之相对的词：“明亮”对“昏暗”，“重”对“轻”。然而查“怀念”却什么也找不到。对初次看到的东西所抱有的感觉，可以叫作“稀奇”，但那并不是怀念的反面。我想，怀念并不是事物本身具备的性质，而是与之共度的时间所产生的感情吧。而时间只会朝一个方向累积。所以，这个词没有可以与之相对的对象。",
+      "en": "Look in a dictionary of antonyms and most adjectives have a partner: 'bright' has 'dark', 'heavy' has 'light'. But look up natsukashii — the warm feeling for something from one's past — and you find nothing. The feeling we have for something we see for the first time can be called 'rare' or 'novel', but that is not the reverse of nostalgia. Nostalgia, I think, is not a quality the thing itself has; it is a feeling born of the time we have spent with it. And time piles up in one direction only. That is why this word has no counterpart facing it."
+    },
+    "questions": [
+      {
+        "q": "筆者は、「懐かしい」に反対語がない理由をどのように考えているか。",
+        "tr": {
+          "zh": "笔者认为“怀念”没有反义词的原因是什么？",
+          "en": "Why, in the writer's view, does natsukashii have no antonym?"
+        },
+        "difficulty": 3,
+        "options": [
+          "感情を表す形容詞には、もともと反対語が存在しないものだから。",
+          "反対の気持ちは「珍しい」で十分に言い表せて、別の語が要らないから。",
+          "過ぎた時間の積み重ねから生まれる感情で、その逆を考えにくいから。",
+          "比較的新しい言葉なので、まだ反対語の辞典に収められていないから。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「懐かしさとは、ものそのものが備えている性質ではなく、それとともに過ごした時間が生む感情なのだろう。そして時間は、一方向にしか積み重ならない」\n推理：怀念来自时间的累积，而时间不能倒着积累，所以找不到“相反”的状态。\n容易错：笔者明说「珍しい」不是怀念的反面。",
+          "en": "Evidence: 「懐かしさとは、ものそのものが備えている性質ではなく、それとともに過ごした時間が生む感情なのだろう。そして時間は、一方向にしか積み重ならない」\nReasoning: Nostalgia comes from accumulated time, which cannot accumulate backwards, so no opposite state exists.\nTrap: The writer says 「珍しい」 is not its reverse."
+        },
+        "wrong": [
+          {
+            "zh": "笔者的理由是时间只朝一个方向累积，并没有说所有表示感情的形容词都没有反义词。",
+            "en": "The writer's reason is time's one direction, not a claim about all emotion adjectives."
+          },
+          {
+            "zh": "文中说「それは懐かしさの裏返しではない」，「珍しい」不是反义词。",
+            "en": "「それは懐かしさの裏返しではない」: 「珍しい」 is not its opposite."
+          },
+          null,
+          {
+            "zh": "文中没有说这个词新，原因在于时间的单向性。",
+            "en": "Nothing says the word is new; the reason given is that time runs one way."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-239",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "次の文章は、小説の一節である。",
+    "passage": "送別会が終わると、店の前で皆が順に佐伯さんと握手を交わしていった。私の番が来たとき、鞄の中には、三晩かけて書き直したカードが入っていた。けれども私は「お元気で」と言って頭を下げただけで、すぐに列の後ろへ下がった。駅へ向かう人の波が途切れてから、私は鞄からカードを取り出し、街灯の下でもう一度だけ読み返した。それから封筒の角をそっと指でなぞり、手帳のいちばん後ろのページに挟み込んだ。",
+    "tr": {
+      "zh": "欢送会结束后，大家在店门前依次和佐伯先生握手。轮到我的时候，包里装着我花了三个晚上反复改写的卡片。可是，我只说了一句“请多保重”，鞠了个躬，就马上退到了队伍后面。等走向车站的人潮散尽，我从包里拿出卡片，在路灯下又读了最后一遍。然后用手指轻轻摩挲着信封的一角，把它夹进了记事本的最后一页。",
+      "en": "When the farewell party was over, everyone shook hands with Saeki in turn in front of the restaurant. When my turn came, I had in my bag a card I had rewritten over three evenings. But I only said 'Take care', bowed, and stepped straight back behind the line. After the stream of people heading for the station had thinned out, I took the card from my bag and read it through once more under a streetlight. Then I ran a finger gently along the corner of the envelope and slipped it into the very last page of my diary."
+    },
+    "questions": [
+      {
+        "q": "この場面の「私」の気持ちとして、最も適当なものはどれか。",
+        "tr": {
+          "zh": "作为这一场景中“我”的心情，最恰当的是哪一项？",
+          "en": "Which best describes the narrator's feelings in this scene?"
+        },
+        "difficulty": 2,
+        "options": [
+          "思いを伝えられなかった心残りはあるが、カードは大事に取っておきたい。",
+          "送別会で疲れてしまい、カードのことはもう早く忘れてしまいたい。",
+          "カードの出来に満足できず、書き直してから郵便で送ろうと考えている。",
+          "佐伯さんの態度が冷たかったので、カードを渡す気が失せてしまった。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「街灯の下でもう一度だけ読み返した。それから封筒の角をそっと指でなぞり、手帳のいちばん後ろのページに挟み込んだ」\n推理：没能递出卡片，却在人散后再读一遍、轻抚信封、夹进记事本——既有遗憾，又舍不得丢，想好好留着。",
+          "en": "Evidence: 「街灯の下でもう一度だけ読み返した。それから封筒の角をそっと指でなぞり、手帳のいちばん後ろのページに挟み込んだ」\nReasoning: The narrator did not hand it over, yet rereads it, touches the envelope gently and keeps it in the diary: regret, and a wish to treasure it."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「そっと指でなぞり」显示珍惜，不是想忘掉。",
+            "en": "「そっと指でなぞり」 shows tenderness, not a wish to forget."
+          },
+          {
+            "zh": "“我”把卡片「挟み込んだ」收进了记事本，没有要改写后邮寄的迹象。",
+            "en": "The narrator tucks it away (「挟み込んだ」); there is no sign of rewriting or posting it."
+          },
+          {
+            "zh": "文中没有写佐伯先生态度冷淡，是“我”自己没有递出去。",
+            "en": "Saeki is not described as cold; the narrator herself held back."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-240",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、あるサービスの利用者に届いたメールです。",
+    "passage": "件名：「まなびノート」サービス終了に伴う個人情報の取り扱いについて\n\nいつも「まなびノート」をご利用いただき、誠にありがとうございます。すでにお知らせしておりますとおり、本サービスは来年3月31日をもって終了いたします。終了後、お客様の登録情報および保存された学習記録は、6か月間保管したうえで、すべて削除いたします。保管期間中は、ログインして記録をファイルとして書き出すことができます。なお、終了日までに退会手続きをされた場合は、その時点でただちにデータを削除いたしますので、書き出しをご希望の方はご注意ください。",
+    "tr": {
+      "zh": "主题：关于“学习笔记”服务终止后个人信息的处理\n\n感谢您一直以来使用“学习笔记”。正如此前已通知的，本服务将于明年3月31日终止。终止后，您的注册信息及保存的学习记录将保管6个月，之后全部删除。保管期间，您可以登录并将记录导出为文件。另外，如在终止日之前办理注销手续，数据将在办理时立即删除，希望导出的用户请注意。",
+      "en": "Subject: Handling of personal information on the closure of Manabi Note\n\nThank you for using Manabi Note. As already announced, the service will close on 31 March next year. After closure, your registration details and saved study records will be kept for six months and then deleted entirely. During that period you can log in and export your records as a file. Note that if you close your account before the closing date, your data will be deleted immediately at that point, so please take care if you wish to export it."
+    },
+    "questions": [
+      {
+        "q": "このメールの内容に合うものはどれか。",
+        "tr": {
+          "zh": "与这封邮件内容相符的是哪一项？",
+          "en": "Which matches the content of this email?"
+        },
+        "difficulty": 2,
+        "options": [
+          "学習記録は、サービスが終了するのと同時にすべて削除される。",
+          "記録を残したい人は、終了日までに退会の手続きをする必要がある。",
+          "退会しなければ、終了後もしばらくは記録を取り出すことができる。",
+          "退会の手続きをしておけば、終了後も半年間は記録を書き出せる。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「6か月間保管したうえで、すべて削除いたします。保管期間中は、ログインして記録をファイルとして書き出すことができます」「終了日までに退会手続きをされた場合は、その時点でただちにデータを削除いたします」\n推理：不注销的话，终止后保管半年，可在此期间导出；注销则立刻删除。\n容易错：注销反而会让数据立即消失。",
+          "en": "Evidence: 「6か月間保管したうえで、すべて削除いたします。保管期間中は、ログインして記録をファイルとして書き出すことができます」「終了日までに退会手続きをされた場合は、その時点でただちにデータを削除いたします」\nReasoning: Without closing the account, data is kept six months after closure and can be exported meanwhile; closing it deletes data at once.\nTrap: Closing the account makes the data vanish immediately."
+        },
+        "wrong": [
+          {
+            "zh": "终止后要「6か月間保管したうえで」才删除，不是同时删除。",
+            "en": "Data is deleted only after 「6か月間保管したうえで」, not at closure."
+          },
+          {
+            "zh": "正相反，注销会「ただちにデータを削除」，想保留记录就不该注销。",
+            "en": "The opposite: closing the account means 「ただちにデータを削除」."
+          },
+          null,
+          {
+            "zh": "办理注销的人数据当时就删除，无法在终止后导出。",
+            "en": "Those who close their account lose the data at once and cannot export it later."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-241",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "京都のある寺で、苔の庭の手入れをしている人と話したことがある。毎朝、庭に落ちた葉を、一枚ずつ手で拾っているのだという。熊手を使えば早く済むが、苔まで一緒に剥がれてしまうからだ。苔は一年かけてもわずかしか広がらない。それでも、人に踏まれず、落ち葉に覆われず、日差しと湿り気がほどよく保たれていれば、いつの間にか地面を覆っていく。「育てているというより、邪魔をしないようにしているだけなんです」と、その人は笑った。",
+    "tr": {
+      "zh": "我曾在京都的一座寺院里，和照料苔藓庭园的人聊过。他说，每天早上，他都会把落在庭园里的叶子一片一片用手捡起来。用竹耙虽然快，但会连苔藓一起刮掉。苔藓花上一年也只能扩展一点点。尽管如此，只要不被人踩、不被落叶盖住、阳光和湿度保持适宜，它不知不觉间就会覆盖地面。“与其说是在培育，不如说只是尽量不去妨碍它罢了。”那个人笑着说。",
+      "en": "At a temple in Kyoto I once talked with a man who tends its moss garden. Every morning, he said, he picks up the fallen leaves one by one by hand. A rake would be quicker, but it tears up the moss with them. Moss spreads only a little in a whole year. Still, if it is not trodden on, not buried under leaves, and kept in the right balance of sunlight and moisture, before you know it it has covered the ground. 'It's not so much that I grow it — I just try not to get in its way,' he said with a laugh."
+    },
+    "questions": [
+      {
+        "q": "「邪魔をしないようにしているだけ」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说“只是尽量不去妨碍它罢了”，是什么意思？",
+          "en": "What does 'I just try not to get in its way' mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "苔はもともと丈夫なので、ほとんど手入れをしなくてもよいということ。",
+          "苔が早く広がるように、毎日欠かさず水や肥料を与えているということ。",
+          "苔の育つ妨げになるものを取り除き、あとは苔の成長に任せているということ。",
+          "訪れた人が苔を踏まないよう、庭の様子を見張っているだけだということ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「人に踏まれず、落ち葉に覆われず、日差しと湿り気がほどよく保たれていれば、いつの間にか地面を覆っていく」\n推理：他每天捡落叶，是去掉妨碍苔藓生长的东西；条件具备，苔藓自己就会长满——即“除去障碍，其余交给苔藓”。\n容易错：他每天早上都在细心照料，并非不用照料。",
+          "en": "Evidence: 「人に踏まれず、落ち葉に覆われず、日差しと湿り気がほどよく保たれていれば、いつの間にか地面を覆っていく」\nReasoning: Picking up leaves removes what hinders the moss; given the right conditions it spreads by itself.\nTrap: He works carefully every morning, so it is not 'little care needed'."
+        },
+        "wrong": [
+          {
+            "zh": "他「毎朝」一片片捡落叶，并非几乎不用照料。",
+            "en": "He picks up leaves 「毎朝」, so it is far from no care."
+          },
+          {
+            "zh": "文中没有提到施肥浇水，而且苔藓「一年かけてもわずかしか」扩展。",
+            "en": "No feeding is mentioned, and moss spreads only 「一年かけてもわずかしか」."
+          },
+          null,
+          {
+            "zh": "防止踩踏只是条件之一，他实际做的是捡落叶，不只是看守。",
+            "en": "Not being trodden on is one condition; what he actually does is clear leaves, not just keep watch."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-242",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "初めて訪れる街では、何もかもが目に飛び込んでくる。看板の文字も、路面電車のきしむ音も、市場に並ぶ見慣れない果物の匂いも。二度目に同じ街を歩けば、その鮮やかさは確かに薄れる。だが、リスボンを二度目に訪れたとき、私は一度目には素通りした坂の途中の小さな靴屋に足を止めた。最初の旅では、地図と時計ばかり見ていたのだ。道に迷う心配がなくなって初めて、街は案内に従ってたどる道筋から、細部を持った場所へと変わる。二度目の旅は、驚きと引き換えに、余白を手に入れる旅なのだろう。",
+    "tr": {
+      "zh": "在初次造访的城市，一切都会扑面而来：招牌上的文字，有轨电车吱吱嘎嘎的声音，市场上摆着的陌生水果的气味。第二次走在同一座城市里，那种鲜明感的确会淡去。可是，第二次去里斯本时，我在一家第一次路过却没留意的、坡道半中间的小鞋店前停下了脚步。第一次旅行时，我眼里只有地图和时间。只有不再担心迷路，城市才会从一条照着指引走的路线，变成一个有细节的地方。第二次旅行，大概就是用惊喜换来余裕的旅行吧。",
+      "en": "In a city you visit for the first time, everything leaps out at you: the lettering on the signs, the screech of the trams, the smell of unfamiliar fruit in the market. Walk the same city a second time and that vividness does fade. But on my second visit to Lisbon I stopped at a little shoe shop halfway up a hill that I had walked straight past the first time. On that first trip I had looked at nothing but my map and my watch. Only once you stop worrying about getting lost does a city turn from a route you follow by directions into a place with details. A second trip, I suppose, is one where you trade surprise for room to spare."
+    },
+    "questions": [
+      {
+        "q": "筆者は、同じ街を二度目に訪れることについてどのように考えているか。",
+        "tr": {
+          "zh": "笔者对第二次造访同一座城市有什么看法？",
+          "en": "What does the writer think about visiting the same city a second time?"
+        },
+        "difficulty": 2,
+        "options": [
+          "道に迷わなくなる分、一度目よりも多くの場所を効率よく回ることができる。",
+          "一度目に見逃した名所を確かめられるので、旅の目的を果たすことができる。",
+          "初めての時ほどの新鮮さはないが、街の細かな部分に目を向けるゆとりが生まれる。",
+          "一度目の驚きを思い出しながら歩けるので、街の印象がいっそう鮮やかになる。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「その鮮やかさは確かに薄れる」「二度目の旅は、驚きと引き換えに、余白を手に入れる旅なのだろう」\n推理：「驚き」减少＝不如第一次新鲜；「余白」＝不再忙着看地图，有余裕去注意小鞋店这类细节。",
+          "en": "Evidence: 「その鮮やかさは確かに薄れる」「二度目の旅は、驚きと引き換えに、余白を手に入れる旅なのだろう」\nReasoning: Less surprise = less freshness; 「余白」 = freed from the map, room to notice details such as the little shoe shop."
+        },
+        "wrong": [
+          {
+            "zh": "笔者强调的是有余裕看细节、停下脚步，不是高效地多走几个地方。",
+            "en": "The point is room to stop and notice, not covering more places efficiently."
+          },
+          {
+            "zh": "笔者注意到的是坡道上的小鞋店这类细节，不是去确认名胜。",
+            "en": "What the writer noticed was a small shoe shop, not sights missed before."
+          },
+          null,
+          {
+            "zh": "文中说「その鮮やかさは確かに薄れる」，印象不会更鲜明。",
+            "en": "「その鮮やかさは確かに薄れる」: the impression grows less vivid, not more."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-243",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "サッカーの試合を見終えたあと、その日の主審の名前を言える人はまずいない。ゴールを決めた選手や好セーブを見せたゴールキーパーは語り継がれても、審判が話題に上るのは、たいてい判定をめぐって騒ぎが起きたときだけである。裏を返せば、誰の記憶にも残らない審判こそ、最もよい仕事をしたということになる。選手の動きを妨げない位置に立ち、反則は見逃さず、それでいて試合の流れは止めない。九十分の間、自らの存在を感じさせないために、主審は選手に劣らぬ距離を走り続けている。",
+    "tr": {
+      "zh": "看完一场足球比赛后，几乎没有人能说出当天主裁判的名字。进球的球员、做出精彩扑救的守门员会被人们津津乐道，而裁判成为话题，大多只是在判罚引发风波的时候。反过来说，不留在任何人记忆中的裁判，才是把工作做得最好的裁判。站在不妨碍球员跑动的位置，不放过犯规，同时又不打断比赛的节奏。为了在九十分钟里让人感觉不到自己的存在，主裁判一直在奔跑，跑的距离不亚于球员。",
+      "en": "After watching a football match, hardly anyone can name that day's referee. The player who scored and the goalkeeper who made a great save are talked about for years, but referees come up in conversation mostly when a decision has caused an uproar. Put the other way round, the referee nobody remembers is the one who did the best job. He stands where he does not get in the players' way, misses no foul, and yet does not interrupt the flow of the game. To keep his presence unfelt for ninety minutes, the referee keeps running, covering no less ground than the players."
+    },
+    "questions": [
+      {
+        "q": "「誰の記憶にも残らない審判こそ、最もよい仕事をした」とあるが、なぜか。",
+        "tr": {
+          "zh": "文中说“不留在任何人记忆中的裁判，才是把工作做得最好的裁判”，为什么？",
+          "en": "Why is 'the referee nobody remembers' the one who 'did the best job'?"
+        },
+        "difficulty": 2,
+        "options": [
+          "判定が試合の妨げにならず、問題も起こさなかったということだから。",
+          "名前が知られていない審判ほど、どちらにも偏らない判定ができるから。",
+          "審判の判定が試合の勝ち負けを左右することは、ほとんどないから。",
+          "審判は選手ほど走らないので、もともと観客の目に入りにくいから。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「審判が話題に上るのは、たいてい判定をめぐって騒ぎが起きたときだけである」\n推理：裁判被记住，多半是因为判罚出了风波；没人记得＝判罚没引起问题，比赛也顺畅进行。\n容易错：文末说裁判跑得「選手に劣らぬ」，不是跑得少。",
+          "en": "Evidence: 「審判が話題に上るのは、たいてい判定をめぐって騒ぎが起きたときだけである」\nReasoning: Referees are remembered mostly for controversial calls; being forgotten means no trouble and an unbroken game.\nTrap: The referee runs 「選手に劣らぬ」 distances, not less."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有把名气和公正联系起来。",
+            "en": "The text links nothing between fame and fairness."
+          },
+          {
+            "zh": "文中没有说判罚不影响胜负，而是说判罚出问题时裁判才被谈论。",
+            "en": "The text does not say calls rarely decide games; it says referees are discussed when calls cause trouble."
+          },
+          {
+            "zh": "文中说主裁判跑的距离「選手に劣らぬ」，并不比球员少。",
+            "en": "The referee covers 「選手に劣らぬ」 distance, no less than the players."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-244",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、ある会社が取引先に送った文書です。",
+    "passage": "株式会社ひかり食品　購買部御中\n\n納入価格改定のお願い\n\n拝啓　時下ますますご清栄のこととお慶び申し上げます。平素は格別のご高配を賜り、厚く御礼申し上げます。さて、弊社が製造しております紙製容器につきましては、原料となる板紙の価格が昨年来大幅に上昇しております。弊社といたしましても、製造工程の見直し等により上昇分の吸収に努めてまいりましたが、自助努力のみではもはや限界に達しております。つきましては、誠に心苦しいお願いではございますが、来年4月出荷分より、上昇分の一部をご負担いただきたく存じます。詳細につきましては、担当者が改めてご説明に伺います。何卒ご理解を賜りますようお願い申し上げます。　敬具",
+    "tr": {
+      "zh": "光食品股份有限公司 采购部 台鉴\n\n关于调整供货价格的请求\n\n敬启者：时下贵公司日益兴隆，谨此致贺。平日承蒙格外关照，谨致深切谢意。敝公司生产的纸制容器，其原料纸板的价格自去年以来大幅上涨。敝公司也通过重新审视生产工序等努力消化上涨部分，但仅凭自身努力已经到了极限。因此，虽实在难以启齿，仍希望自明年4月出货的产品起，请贵公司承担上涨部分中的一部分。详情将由负责人另行登门说明。敬请予以谅解。谨启",
+      "en": "To the Purchasing Department, Hikari Foods Co., Ltd.\n\nRequest for a revision of our supply prices\n\nDear Sirs, we trust that your business is prospering, and we thank you sincerely for your continued exceptional support. The price of paperboard, the raw material of the paper containers we manufacture for you, has risen sharply since last year. We have tried to absorb the increase ourselves, for example by reviewing our manufacturing processes, but our own efforts alone have now reached their limit. We therefore regret to ask that, from shipments in April next year, you bear part of the increase. A member of our staff will call on you to explain the details. We ask for your kind understanding. Yours faithfully,"
+    },
+    "questions": [
+      {
+        "q": "この文書で最も伝えたいことは何か。",
+        "tr": {
+          "zh": "这份文件最想传达的是什么？",
+          "en": "What does this document most want to convey?"
+        },
+        "difficulty": 2,
+        "options": [
+          "原料の値上がり分の一部を、納入価格に上乗せさせてもらいたいこと。",
+          "原料の値上がり分は、これからも引き続きすべて自社で負担すること。",
+          "工程を見直したため、来年4月から容器の仕様を一部変更すること。",
+          "価格について詳しく知りたい場合は、担当者に連絡してほしいこと。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「来年4月出荷分より、上昇分の一部をご負担いただきたく存じます」\n推理：请对方承担涨价的一部分＝把一部分涨幅加进供货价格，这是标题「納入価格改定のお願い」的主旨。\n容易错：自己消化已「限界に達しております」，不会继续全部承担。",
+          "en": "Evidence: 「来年4月出荷分より、上昇分の一部をご負担いただきたく存じます」\nReasoning: Asking the customer to bear part of the increase = adding it to the supply price, as the title 「納入価格改定のお願い」 says.\nTrap: Absorbing it all has 「限界に達しております」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中说自身努力「もはや限界に達しております」，所以才请对方分担。",
+            "en": "Their own efforts have 「もはや限界に達しております」, hence the request."
+          },
+          {
+            "zh": "重新审视工序是为了消化涨价，文中没有说要改变容器规格。",
+            "en": "The process review was to absorb costs; no change of specifications is mentioned."
+          },
+          {
+            "zh": "文中说负责人会「ご説明に伺います」，是主动登门，不是请对方联系。",
+            "en": "Staff will visit to explain (「ご説明に伺います」); the customer is not asked to call."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-245",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "次の文章は、小説の一節である。",
+    "passage": "地区大会の一回戦で敗れたあと、健太は誰とも口をきかずに着替えを済ませた。帰りのバスでは、窓際の席でラケットケースを膝に抱えたまま、流れていく景色をじっと見ていた。家に着くと、いつもなら玄関に脱ぎ散らかすシューズの泥を、その日は丁寧に落とし、新聞紙の上に揃えて並べた。母が夕食に呼んでも、返事はなかった。夜遅く、台所の明かりを消しに起きた母は、暗い庭の奥から、壁に向かって黙々とボールを打ち続ける音が聞こえてくるのに気づいた。",
+    "tr": {
+      "zh": "在地区大赛第一轮落败之后，健太没和任何人说话，换好了衣服。回程的公交车上，他坐在靠窗的位子，把球拍包抱在膝上，一动不动地望着窗外流过的景色。到家后，平时总是在门口乱扔的球鞋，那天他仔细地把上面的泥刮干净，整整齐齐地摆在报纸上。母亲叫他吃晚饭，他也没有应声。深夜，母亲起来去关厨房的灯，发现从黑暗的院子深处传来对着墙默默不停击球的声音。",
+      "en": "After losing in the first round of the district tournament, Kenta changed without saying a word to anyone. On the bus home he sat by the window, his racket case clutched on his lap, staring at the scenery sliding past. At home, the shoes he usually kicked off anywhere in the entrance he cleaned carefully of mud that day and set side by side on a sheet of newspaper. When his mother called him to dinner, there was no answer. Late at night, getting up to switch off the kitchen light, his mother noticed, from the far end of the dark garden, the sound of a ball being hit against the wall, again and again, in silence."
+    },
+    "questions": [
+      {
+        "q": "この場面の健太の気持ちとして、最も適当なものはどれか。",
+        "tr": {
+          "zh": "作为这一场景中健太的心情，最恰当的是哪一项？",
+          "en": "Which best describes Kenta's feelings in this scene?"
+        },
+        "difficulty": 2,
+        "options": [
+          "負けた悔しさを胸に、もう一度自分を立て直そうとしている。",
+          "負けたことを母に叱られるのが怖くて、顔を合わせないようにしている。",
+          "試合の疲れがひどく、誰かと話す気力さえ残っていない状態である。",
+          "負けたことで自信をなくし、テニスをもうやめようと心に決めている。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「その日は丁寧に落とし、新聞紙の上に揃えて並べた」「壁に向かって黙々とボールを打ち続ける音」\n推理：沉默不语显示懊恼；却认真整理球鞋、深夜对墙练球——说明他咽下不甘，准备从头再来。\n容易错：不说话不是因为累或怕挨骂，深夜还在练球就说明有力气、也没放弃。",
+          "en": "Evidence: 「その日は丁寧に落とし、新聞紙の上に揃えて並べた」「壁に向かって黙々とボールを打ち続ける音」\nReasoning: Silence shows his frustration; cleaning his shoes with care and practising late at night show him pulling himself together.\nTrap: Practising at night rules out exhaustion and giving up."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有任何母亲会责备的迹象。",
+            "en": "There is no hint that his mother would scold him."
+          },
+          {
+            "zh": "深夜还在练球，说明并非累得没力气。",
+            "en": "Practising late at night shows he is not too exhausted."
+          },
+          {
+            "zh": "他深夜还在「ボールを打ち続ける」，不是要放弃网球。",
+            "en": "He is still 「ボールを打ち続ける」 late at night, so he is not quitting."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-246",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "クラシックの演奏会では、交響曲の楽章と楽章の間には拍手をしないのが習わしになっている。初めて演奏会に出かけた晩、私はそれを知らず、第一楽章が終わったところで手を叩きかけ、隣の人の静かな横顔に気づいて慌てて手を下ろした。だが今では、あの数秒の沈黙こそ、演奏会でいちばん好きな時間である。指揮者は腕を下ろしたまま動かず、ホールを埋めた何百人もが、次の音を待って息をひそめている。誰も音を出していないのに、その沈黙はすでに音楽の一部なのだ。",
+    "tr": {
+      "zh": "在古典音乐会上，交响曲乐章与乐章之间不鼓掌，已成惯例。第一次去听音乐会的那个晚上，我不知道这个规矩，第一乐章一结束就差点拍起手来，看到旁边那人安静的侧脸，才慌忙把手放下。可是现在，那几秒钟的沉默，恰恰是我在音乐会上最喜欢的时刻。指挥垂着手臂一动不动，坐满大厅的几百个人屏息等待下一个音。虽然谁都没有发出声音，那沉默却已经是音乐的一部分了。",
+      "en": "At classical concerts it is the custom not to applaud between the movements of a symphony. The first evening I went to a concert I did not know this; when the first movement ended I started to clap, noticed the quiet profile of the person next to me, and hurriedly lowered my hands. But now those few seconds of silence are my favourite moment of a concert. The conductor stands motionless, arms lowered, and the hundreds of people filling the hall hold their breath, waiting for the next note. No one is making a sound, yet that silence is already part of the music."
+    },
+    "questions": [
+      {
+        "q": "筆者は、楽章の間の沈黙をどのように捉えているか。",
+        "tr": {
+          "zh": "笔者如何看待乐章之间的沉默？",
+          "en": "How does the writer regard the silence between movements?"
+        },
+        "difficulty": 2,
+        "options": [
+          "習わしとして守るべきものだが、どこか落ち着かない時間。",
+          "演奏者に拍手で感謝を伝えられない、もどかしい時間。",
+          "指揮者が次の楽章の準備をするのに欠かせない時間。",
+          "聴衆が次の音を待つことで、演奏の一部となっている時間。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「ホールを埋めた何百人もが、次の音を待って息をひそめている。誰も音を出していないのに、その沈黙はすでに音楽の一部なのだ」\n推理：听众屏息等待下一个音，这段沉默本身就成了音乐的一部分。\n容易错：慌忙放手是第一次的经历，「だが今では」之后才是现在的看法。",
+          "en": "Evidence: 「ホールを埋めた何百人もが、次の音を待って息をひそめている。誰も音を出していないのに、その沈黙はすでに音楽の一部なのだ」\nReasoning: With the audience holding its breath for the next note, the silence itself becomes part of the music.\nTrap: The awkward first evening is the past; the present view follows 「だが今では」."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说这是「いちばん好きな時間」，并不觉得不自在。",
+            "en": "It is the writer's 「いちばん好きな時間」, not an uneasy one."
+          },
+          {
+            "zh": "文中没有说因不能鼓掌而着急，笔者很喜欢这段时间。",
+            "en": "No frustration about not clapping is expressed; the writer loves this moment."
+          },
+          {
+            "zh": "指挥只是「動かず」，文中没有说这是为了准备下一乐章。",
+            "en": "The conductor simply stays still (「動かず」); preparation is not mentioned."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-247",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、大学の奨学金係が学生に送ったメールです。",
+    "passage": "件名：【再送】奨学金継続手続きの締切について\n\n奨学金受給者各位\n\n来年度も奨学金の継続を希望する方で、まだ手続きを済ませていない方は、次の二つの締切に注意してください。まず、継続願のオンライン入力は1月31日（金）までです。一方、指導教員の所見を記入した報告書は、紙の原本を2月14日（金）までに奨学金係の窓口へ提出してください。報告書の提出がない場合は、オンライン入力が済んでいても継続は認められません。また、報告書は郵送では受け付けませんので、ご注意ください。",
+    "tr": {
+      "zh": "主题：【重发】关于奖学金续领手续的截止日期\n\n各位奖学金领取者：\n\n下一年度仍希望继续领取奖学金、但尚未办理手续的同学，请注意以下两个截止日期。首先，续领申请的网上填写截止到1月31日（周五）。另外，由指导教师填写意见的报告书，请于2月14日（周五）前将纸质原件提交到奖学金科窗口。如果没有提交报告书，即使已经完成网上填写，也不能获准续领。此外，报告书不接受邮寄，请注意。",
+      "en": "Subject: [Resent] Deadlines for scholarship renewal\n\nTo all scholarship holders\n\nIf you wish to keep your scholarship next year and have not yet completed the procedure, please note the following two deadlines. First, the online renewal application must be entered by Friday 31 January. Separately, the report containing your supervisor's comments must be submitted as a paper original to the Scholarship Office counter by Friday 14 February. Without the report, renewal will not be approved even if the online entry has been made. Please also note that reports cannot be accepted by post."
+    },
+    "questions": [
+      {
+        "q": "来年度も奨学金を受けたい学生は、どうしなければならないか。",
+        "tr": {
+          "zh": "下一年度也想领取奖学金的学生必须怎么做？",
+          "en": "What must students who want the scholarship next year do?"
+        },
+        "difficulty": 2,
+        "options": [
+          "1月31日までに、オンライン入力と報告書の提出の両方を済ませる。",
+          "オンライン入力が済んでいれば、報告書は2月14日までに郵送すればよい。",
+          "1月31日までにオンラインで入力し、報告書は2月14日までに窓口に出す。",
+          "報告書を2月14日までに出せば、オンライン入力はしなくてもよい。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「継続願のオンライン入力は1月31日（金）までです」「紙の原本を2月14日（金）までに奨学金係の窓口へ提出してください」\n推理：两个期限不同：网上填写1月31日，报告书原件2月14日交到窗口，两者都要做。\n容易错：报告书「郵送では受け付けません」。",
+          "en": "Evidence: 「継続願のオンライン入力は1月31日（金）までです」「紙の原本を2月14日（金）までに奨学金係の窓口へ提出してください」\nReasoning: Two different deadlines: online entry by 31 January, the paper report to the counter by 14 February; both are required.\nTrap: Reports 「郵送では受け付けません」."
+        },
+        "wrong": [
+          {
+            "zh": "报告书的期限是2月14日，不是1月31日。",
+            "en": "The report's deadline is 14 February, not 31 January."
+          },
+          {
+            "zh": "文中说报告书「郵送では受け付けません」，必须交到窗口。",
+            "en": "Reports 「郵送では受け付けません」; they must go to the counter."
+          },
+          null,
+          {
+            "zh": "网上填写也是必需的，截止到1月31日，不能省略。",
+            "en": "The online entry is also required, by 31 January."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-248",
+    "type": "short",
+    "difficulty": 3,
+    "passage": "学生のころ、本の脚注はたいてい読み飛ばしていた。本文だけで話の筋はわかるし、ページの下の小さな字を追うのが面倒だったからだ。それが変わったのは、ある歴史の本で、本文では言い切られている事柄に、脚注で「ただし、この点については異説もある」と添えられているのを見つけたときである。本文が著者の語る物語だとすれば、脚注は、その物語がどの資料に支えられ、どこで揺らいでいるのかを明かす舞台裏なのだ。以来、本を手に取ると、まず脚注から開くようになった。",
+    "tr": {
+      "zh": "学生时代，书里的脚注我大多跳过不读。光看正文就能明白来龙去脉，追着页面底部的小字读也嫌麻烦。这一点发生改变，是在一本历史书里，我发现正文中说得斩钉截铁的事情，脚注里却附了一句“不过，关于这一点也有不同的说法”。如果说正文是作者讲述的故事，那么脚注就是揭示这个故事靠哪些资料支撑、又在哪里站不稳的幕后。从那以后，我拿到一本书，总会先翻开脚注。",
+      "en": "As a student I skipped most footnotes. The story was clear enough from the main text, and following the small print at the bottom of the page was a bother. That changed when, in a history book, I found that something stated flatly in the main text came with a footnote adding, 'However, there are other views on this point.' If the main text is the story the author tells, the footnotes are the backstage that reveals which sources hold that story up and where it wobbles. Since then, whenever I pick up a book, I open the footnotes first."
+    },
+    "questions": [
+      {
+        "q": "「舞台裏」とあるが、ここではどのような意味か。",
+        "tr": {
+          "zh": "文中的“幕后”在这里是什么意思？",
+          "en": "What does 'backstage' mean here?"
+        },
+        "difficulty": 3,
+        "options": [
+          "本文には書ききれなかった、著者自身の個人的な体験。",
+          "本文の記述が何に基づき、どこまで確かなのかということ。",
+          "本文の内容を、読者向けにわかりやすく言い換えた説明。",
+          "読者が読み飛ばしても困らない、細かな補足的な情報。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「脚注は、その物語がどの資料に支えられ、どこで揺らいでいるのかを明かす舞台裏なのだ」\n推理：「どの資料に支えられ」＝正文的依据；「どこで揺らいでいるのか」＝可靠到什么程度。\n容易错：“跳过也无妨”是笔者学生时代的看法，后来改变了。",
+          "en": "Evidence: 「脚注は、その物語がどの資料に支えられ、どこで揺らいでいるのかを明かす舞台裏なのだ」\nReasoning: 'Which sources hold it up' = what the text is based on; 'where it wobbles' = how certain it is.\nTrap: 'Safe to skip' was the writer's view as a student, since abandoned."
+        },
+        "wrong": [
+          {
+            "zh": "文中说脚注揭示的是资料和不确定之处，不是作者的个人经历。",
+            "en": "Footnotes reveal sources and uncertainty, not the author's personal experiences."
+          },
+          null,
+          {
+            "zh": "例子中的脚注是补充「異説もある」，不是把正文改写得易懂。",
+            "en": "The example footnote adds 「異説もある」; it does not simplify the main text."
+          },
+          {
+            "zh": "这是笔者学生时代「読み飛ばしていた」时的想法，后来改变了。",
+            "en": "That was the student view (「読み飛ばしていた」), which the writer gave up."
+          }
+        ]
+      }
+    ]
   }
 ]

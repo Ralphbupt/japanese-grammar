@@ -55,8 +55,6 @@
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function track(name, p) { try { if (window.gaEvent) window.gaEvent(name, p); } catch (e) {} }
-  var VOCAB_LIST = { n2: 1, n4: 1, n5: 1 };   // levels with a /nX-vocabulary-list/ page
-  app.addEventListener('click', function (e) { var a = e.target.closest('a[data-aud]'); if (a) track('aud_click', { to: a.getAttribute('data-aud'), level: LEVEL.toLowerCase() }); }, true);
   // Entries to the discussion board (2026-11-28): under an explanation and on the result page.
   var DISCUSS = (EN ? '/' : '/zh/') + 'discuss/';
   app.addEventListener('click', function (e) { var a = e.target.closest('a[data-ask]'); if (a) track('discuss_entry', { where: a.getAttribute('data-ask'), el: a.getAttribute('data-ask'), level: LEVEL.toLowerCase() }); }, true);
@@ -189,7 +187,7 @@
     // page, the only one with every kind of question.
     var pm = location.search.match(/[?&]play=(chal|speed)\b/);
     if (pm) {
-      if (!(pm[1] === 'chal' ? chalPick() : spPool()).length && !/-practice\/$/.test(location.pathname)) { location.replace(location.pathname.replace(/-(listening|reading|vocabulary)\/$/, '-practice/') + location.search); return; }
+      if (!(pm[1] === 'chal' ? chalPick() : spPool()).length && !/-practice\/$/.test(location.pathname)) { location.replace(location.pathname.replace(/-(listening|reading|vocabulary|grammar)\/$/, '-practice/') + location.search); return; }
       history.replaceState(null, '', location.pathname);
       return pm[1] === 'chal' ? chalOpen() : spIntro();
     }
@@ -798,6 +796,11 @@
     // The % is the last RECENT answers, not all of them — say so, or it reads as overall accuracy.
     return '<span class="q-acc' + (a.pct < 60 ? ' q-acc-low' : '') + '" title="' + t('最近 ' + a.n + ' 次作答的正确率', 'Accuracy over the last ' + a.n + ' answers') + '"><small class="q-acc-n">' + t('近 ' + a.n + ' 题', 'last ' + a.n) + '</small><span class="q-bar"><span style="width:' + a.pct + '%"></span></span><span class="q-pct">' + a.pct + '%</span></span>';
   }
+  // A row of 按题型练: the bar is how much of the type is done (as on /progress/), the % beside it the recent accuracy.
+  function typeProg(done, n, acc) {
+    return '<span class="q-prog"><span class="q-prog-acc' + (acc && acc.pct < 60 ? ' q-acc-low' : '') + '"' + (acc ? ' title="' + t('最近 ' + acc.n + ' 次作答的正确率', 'Accuracy over the last ' + acc.n + ' answers') + '"' : '') + '>' + (acc ? t('<small>正确率 </small>' + acc.pct + '%', acc.pct + '%<small> right</small>') : '') + '</span>' +
+      '<span class="q-bar"><span style="width:' + (done ? Math.max(3, Math.round(done * 100 / n)) : 0) + '%"></span></span><span class="q-muted q-row-n">' + done + ' / ' + n + '</span></span>';
+  }
   // Phones: the sticky 下一题 sits over whatever follows the options, which is
   // the verdict (the right answer). Scroll just far enough to clear it. (The AI
   // row now sits near the end of the feedback, so it is not what we keep in view.)
@@ -841,21 +844,20 @@
     // its daily set isn't taken for the mixed one on the practice page.
     var onlyCk = ALL.length && ALL.every(isCk), only = onlyCk ? 'listening' : D.page;
     var ONLY = {
-      listening: [t('今日听力练习', 'Today’s listening'), t('这一页只有听力题。词汇、语法、阅读、听力混合练：', 'Listening questions only on this page. Everything mixed: ')],
-      reading: [t('今日阅读练习', 'Today’s reading'), t('这一页只有阅读题。词汇、语法、阅读、听力混合练：', 'Reading questions only on this page. Everything mixed: ')],
-      vocabulary: [t('今日词汇练习', 'Today’s vocabulary'), t('这一页只有词汇题。词汇、语法、阅读、听力混合练：', 'Vocabulary questions only on this page. Everything mixed: ')],
+      listening: t('今日听力练习', 'Today’s listening'),
+      reading: t('今日阅读练习', 'Today’s reading'),
+      vocabulary: t('今日词汇练习', 'Today’s vocabulary'),
+      grammar: t('今日语法练习', 'Today’s grammar'),
     };
     // Today: the set button, then one line with what matters — due reviews (tap to
     // start them), today's count and streak — and the set size as a small control.
     var td = S.days[today()] || 0, sk = streak(), bits = [];
     if (d) bits.push('<button class="q-link q-due" data-act="review">' + t(d + ' 道错题到期', d + ' due for review') + '</button>');
     if (td || sk) bits.push(t('今天 ' + td + ' 题', 'Today ' + td) + ' · ' + t('连续 ' + sk + ' 天', 'streak ' + sk + (sk === 1 ? ' day' : ' days')));
-    else if (!d) bits.push(only ? (onlyCk ? t('答完马上看原文和解析', 'Transcript and explanations right after each answer') : t('答完马上看解析', 'Explanations right after each answer'))
-      : ALL.some(isCk) ? t('词汇、语法、阅读、听力混合，答完马上看解析', 'Vocabulary, grammar, reading and listening mixed — explanations right after each answer') : t('词汇、语法、阅读混合，答完马上看解析', 'Vocabulary, grammar and reading mixed — explanations right after each answer'));
     // One main action (2026-11-23 tidy-up): an unfinished set → "continue" is the
     // button and a new set is a quiet link; else today's set. Set size and
     // "mix in reviews" live behind a small ⚙ instead of on the page.
-    var dailyLabel = (only ? ONLY[only][0] : t('今日练习', 'Today’s practice')) + ' · ' + size + t(' 题', ' questions');
+    var dailyLabel = (only ? ONLY[only] : t('今日练习', 'Today’s practice')) + ' · ' + size + t(' 题', ' questions');
     var settings = '<details class="q-set"><summary aria-label="' + t('设置', 'Settings') + '">⚙ ' + t('设置', 'Settings') + '</summary><div class="q-set-box">' +
       '<label class="q-size" title="' + t('今日练习和按题型练都按这个数', 'For daily sets and practice by type') + '">' + t('每组', 'Set') + ' <select data-act="size" aria-label="' + t('每组题数', 'Questions per set') + '">' + [5, 10, 20, 50].map(function (n) { return '<option' + (n === size ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select>' + t(' 题', '') + '</label>' +
       '<label class="q-size q-revmix" title="' + t('勾上：到期的错题会混进今日练习；不勾：今日练习只出新题，错题在复习里做', 'On: due review questions are mixed into today’s set. Off: only new questions; do reviews from the review line below') + '"><input type="checkbox" data-act="revmix"' + (mixReview() ? ' checked' : '') + '> ' + t('今日练习混入错题', 'Mix reviews into today’s set') + '</label></div></details>';
@@ -865,14 +867,13 @@
       ? '<button class="q-btn q-btn-primary q-btn-big" data-act="resume">' + t('继续上一组 · 还剩 ', 'Continue your set · ') + (S.session.ids.length - S.session.i) + t(' 题', ' left') + '</button>' +
         '<div class="q-today-line"><span class="q-today-info">' + t('或者 ', 'or ') + '<button class="q-link" data-act="daily">' + t('开始新的', 'start a new one') + '（' + dailyLabel + '）</button> · <button class="q-link" data-act="drop">' + t('放弃上一组', 'discard it') + '</button></span>' + settings + '</div>'
       : '<button class="q-btn q-btn-primary q-btn-big" data-act="daily">' + dailyLabel + '</button>' +
-        '<div class="q-today-line"><span class="q-today-info">' + bits.filter(function (b) { return b.indexOf('q-due') < 0; }).join(' · ') + '</span>' + settings + '</div>') +
-      (only ? '<p class="q-muted q-only">' + ONLY[only][1] + '<a href="' + location.pathname.replace(/-(listening|reading|vocabulary)/, '-practice') + '">' + t('练习题', 'practice questions') + '</a></p>' : '') + '</div>';
+        '<div class="q-today-line"><span class="q-today-info">' + bits.filter(function (b) { return b.indexOf('q-due') < 0; }).join(' · ') + '</span>' + settings + '</div>') + '</div>';
     // Review, words and saved questions: one line (the 复习 page has them all, every level).
     var fv = favs().length, mfv = mockFavs(LEVEL.toLowerCase() + '-m').length, wn = myWords().length, wd = wordsDue().length, rv = [];
     if (r) rv.push('<button class="q-link" data-act="review"' + (d ? '' : ' data-early="1"') + '>' + (d ? t('错题 <b>' + d + '</b> 道到期', '<b>' + d + '</b> reviews due') : t('错题 ' + r + ' 道', r + ' in review')) + '</button>');
     if (wn) rv.push('<button class="q-link" data-act="' + (wd ? 'word-study' : 'word-list') + '">' + (wd ? t('生词 <b>' + wd + '</b> 个到期', '<b>' + wd + '</b> words due') : t('生词 ' + wn + ' 个', wn + ' words')) + '</button>');
     if (fv) rv.push('<button class="q-link" data-act="fav-list">' + t('收藏 ' + fv + ' 题', fv + ' saved') + '</button>');
-    if (mfv) rv.push('<a href="' + location.pathname.replace(/-(practice|listening|reading|vocabulary)\/$/, '-mock-test/') + '">' + t('模拟题收藏 ' + mfv, mfv + ' saved in mock tests') + '</a>');
+    if (mfv) rv.push('<a href="' + location.pathname.replace(/-(practice|listening|reading|vocabulary|grammar)\/$/, '-mock-test/') + '">' + t('模拟题收藏 ' + mfv, mfv + ' saved in mock tests') + '</a>');
     // Right under the main button (2026-12-03): the second thing readers come back for.
     if (rv.length) h += '<p class="q-revline"><span class="q-revline-k">' + t('复习', 'Review') + '</span>' + rv.join(' · ') + ' <a class="q-revline-go" href="/' + (EN ? '' : 'zh/') + 'review/">' + t('全部级别 ›', 'All levels ›') + '</a></p>';
     // Words due in the 生词本 (2026-12-01): readers save many words and rarely come
@@ -887,34 +888,27 @@
     // 今日练习 to the bottom of a phone screen).
     var rush = rushLine();
     if (rush) h += rush;
-    // Grammar audio and the vocabulary list, one row (A/B aud, launched 2026-11-26: pages a reader views +20 %).
     var audLv = (location.pathname.match(/^\/(?:zh\/)?(n[1-5])-/) || [])[1];
-    if (audLv) {
-      var AL = audLv.toUpperCase(), audBase = EN ? '/' : '/zh/';
-      h += '<nav class="q-aud" aria-label="' + t('音频', 'Audio') + '">' +
-        '<a href="' + audBase + audLv + '-grammar-audio/" data-aud="grammar">🎧 ' + t(AL + ' 语法听读', AL + ' grammar audio') + ' <small>' + t('通勤听', 'listen on the go') + '</small></a>' +
-        (VOCAB_LIST[audLv] ? '<a href="' + audBase + audLv + '-vocabulary-list/" data-aud="vocab">📚 ' + t(AL + ' 高频词汇', AL + ' vocabulary list') + ' <small>' + t('真题考过的词', 'words the real tests asked') + '</small></a>' : '') + '</nav>';
-    }
+    // On the mixed page only: the listening / reading / vocabulary pages keep to their own list.
     // Daily challenge and 60-second sprint, one quiet line (A/B game, launched 2026-11-24: returning readers 48 % → 65 %).
-    if (audLv) {
+    if (audLv && !only) {
       var gmBase = (EN ? '/' : '/zh/') + audLv + '-practice/', gmDone = chalGet(jstDay()), gmBest = spBest();
       h += '<nav class="q-gm" aria-label="' + t('挑战', 'Challenges') + '"><span class="q-gm-k">' + t('挑战', 'Challenges') + '</span>' +
-        '<a href="' + gmBase + '?play=chal" data-gm="chal"><b>🎯 ' + t('今日挑战', 'Daily challenge') + '</b><small>' + t('每天 5 题，人人同一组', '5 a day, the same for everyone') + '</small>' +
+        '<a href="' + gmBase + '?play=chal" data-gm="chal"><b>' + t('今日挑战', 'Daily challenge') + '</b><small>' + t('每天 5 题，人人同一组', '5 a day, the same for everyone') + '</small>' +
           (gmDone ? '<i>' + t('今天已完成 ', 'Done today ') + gmDone.reduce(function (a, b) { return a + b; }, 0) + '/' + gmDone.length + '</i>' : '') + '</a>' +
-        '<a href="' + gmBase + '?play=speed" data-gm="speed"><b>⚡ ' + t('60 秒速答', '60-second sprint') + '</b><small>' + t('汉字读音和写法', 'Kanji reading and writing') + '</small>' +
+        '<a href="' + gmBase + '?play=speed" data-gm="speed"><b>' + t('60 秒速答', '60-second sprint') + '</b><small>' + t('汉字读音和写法', 'Kanji reading and writing') + '</small>' +
           (gmBest ? '<i>' + t('最好 ' + gmBest + ' 题', 'Best: ' + gmBest) + '</i>' : '') + '</a></nav>';
     }
-    if (!rv.length) h += '<p class="q-muted q-lists-empty">' + t('答错的题、收藏的题、答完点的生词会进「复习」，按间隔提醒你再看。', 'Questions you miss or save, and words you tap after answering, go to Review and come back at intervals.') + '</p>';
     Object.keys(D.groups).forEach(function (g) {
       var keys = Object.keys(D.types).filter(function (k) { return D.types[k].g === g; });
       if (!keys.length) return;
-      h += '<section class="q-sec"><h2>' + esc(bi(D.groups[g])) + ' <small class="q-muted">' + esc(D.groups[g].ja) + '</small></h2><ul class="q-rows">';
+      h += '<section class="q-sec"><h2>' + (only ? t('按题型练', 'Practise by type') : esc(bi(D.groups[g])) + ' <small class="q-muted">' + esc(D.groups[g].ja) + '</small>') + '</h2><ul class="q-rows">';
       keys.forEach(function (k) {
         var list = ALL.filter(function (q) { return onLevel(q) && q.type === k; });
         if (!list.length) return;
         var done = list.filter(function (q) { return seen(q.id); }).length;
         h += '<li><button class="q-row" data-act="type" data-k="' + k + '"><span class="q-row-name">' + esc(bi(D.types[k])) + ' <small>' + esc(D.types[k].ja) + '</small></span>' +
-          '<span class="q-muted q-row-n">' + done + '/' + list.length + '</span>' + bar(accuracy(function (q) { return q.type === k; })) + '</button></li>';
+          typeProg(done, list.length, done ? accuracy(function (q) { return q.type === k; }) : null) + '</button></li>';
       });
       h += '</ul></section>';
     });
@@ -1878,7 +1872,7 @@
   }
   function chalDays() { var m = chalAll()[LEVEL] || {}; return Object.keys(m).length; }
   function chalMarks(day) { return (chalGet(day) || []).map(function (x) { return x ? '⭕' : '❌'; }).join(''); }
-  function chalUrl() { return location.origin + location.pathname.replace(/-(listening|reading|vocabulary)\/$/, '-practice/') + '?play=chal'; }
+  function chalUrl() { return location.origin + location.pathname.replace(/-(listening|reading|vocabulary|grammar)\/$/, '-practice/') + '?play=chal'; }
   function chalShare(day) {
     var m = chalGet(day) || [], ok = m.reduce(function (x, y) { return x + y; }, 0), d = day.slice(5).replace('-', '/');
     return { url: chalUrl(), src: 'chal',
@@ -1975,7 +1969,7 @@
     var r = SP, best = spBest(), isBest = r.ok > best, bad = r.res.filter(function (x) { return !x.ok; });
     if (isBest) try { var b = JSON.parse(localStorage.getItem(SP_KEY)) || {}; b[LEVEL] = r.ok; localStorage.setItem(SP_KEY, JSON.stringify(b)); } catch (e) {}
     track('speed_finish', { level: LEVEL, ok: r.ok, n: r.res.length, best: isBest ? 1 : 0 });
-    var url = location.origin + location.pathname.replace(/-(listening|reading|vocabulary)\/$/, '-practice/') + '?play=speed';
+    var url = location.origin + location.pathname.replace(/-(listening|reading|vocabulary|grammar)\/$/, '-practice/') + '?play=speed';
     app._share = { url: url, src: 'speed', text: t('JLPT ' + LEVEL + ' 60 秒速答：答对 ' + r.ok + ' 题（汉字读音和写法）。你能答对几题？', 'JLPT ' + LEVEL + ' 60-second sprint: ' + r.ok + ' right (kanji reading and writing). How many can you get?') };
     app._last = { kind: 'speed', label: '', bad: [] };
     var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button></div><div class="q-card q-summary">' +

@@ -220,7 +220,7 @@
       cell.classList.add('sel');
       var tr = cell.closest('tr');
       if (!row) { row = document.createElement('tr'); row.className = 'kc-card-row'; row.innerHTML = '<td></td>'; }
-      row.firstChild.colSpan = tr.children.length;
+      row.firstChild.colSpan = Math.max.apply(null, [].map.call(tr.parentNode.rows, function (x) { return x === row ? 1 : x.children.length; }));   // ん stands alone in its row
       row.firstChild.appendChild(box2);
       tr.parentNode.insertBefore(row, tr.nextSibling);
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches) draw(box2.querySelector('.k-write'));

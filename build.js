@@ -29,31 +29,62 @@ const EXT_STORE_URL = "";
 // outline, 2026-12-16). The sidebar shows the skills only, one row each; the pages of a skill that
 // has several (`pages`) switch between each other with a row of tabs at their top (skillTabs()).
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. A new page goes into its skill's
-// `pages`, not into the sidebar. Mixed practice is the 开始做题 row at the top.
+// `pages`, not into the sidebar. Mixed practice is the card under the level buttons.
 const SB_KINDS = [
+  // `only`: the levels that have the row. The kana charts come first for a beginner (500 readers a month, the most read lesson).
+  { href: "lesson00/", zh: "五十音图", en: "Kana chart", only: ["N5"] },
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
-  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
+  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-grammar/", "练习题", "Questions"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]], also: "jlpt-{l}-key-grammar" },
   { href: "{l}-listening/", zh: "听力", en: "Listening" },
   { href: "{l}-reading/", zh: "阅读", en: "Reading" },
-  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking" },
+  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["开发中", "Soon"] },
   { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests" },
-  { href: "jlpt-past-papers/", zh: "真题", en: "Past papers" },
 ];
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
+// Our own speaking practice is not open yet (owner, 2026-12-16: "写成开发中"): a card at the top of
+// the page the 口语 row leads to, and the row's `tag`. When it opens: point the row at /speak/, drop both.
+const SPEAK_DEV = true;
+function speakDev(id, lang, html) {
+  if (!SPEAK_DEV || id !== "ai-japanese-speaking-prompts") return html;
+  const card = `<aside class="sp-soon">${lang.code === "en" ? "<b>Our own AI speaking practice is in development</b> and not open yet. For now, use the prompts below." : "<b>本站的 AI 口语陪练正在开发中</b>，还没有开放。现在可以先用下面的提示词。"}</aside>`;
+  const at = html.indexOf("</h1>", html.indexOf("<main"));
+  if (at < 0) throw new Error("speakDev: no h1");
+  // Mostly folded prompts to copy: a reading time says nothing here.
+  html = html.replace(/ · ⏱ (?:阅读约 \d+ 分钟|\d+ min read)/g, "");
+  return html.slice(0, at + 5) + "\n" + card + html.slice(at + 5);
+}
 // The tabs of a skill's pages, under the breadcrumb; the same links leave the page's flat link row.
 function skillTabs(id, lang, html) {
   const L = "N" + ((id.match(/^(?:jlpt-)?n([1-5])-/i) || id.match(/^N([1-5])$/) || [])[1] || ""), en = lang.code === "en";
   const k = L.length === 2 && SB_KINDS.find((x) => sbPages(x, L).some((m) => m[0] === id));
   if (!k) return html;
   const pages = sbPages(k, L), base = SITE_PATH + lang.dir;
-  const tabs = `<nav class="sk-tabs" aria-label="${L} ${en ? k.en : k.zh}"><span>${L} ${en ? k.en : k.zh}</span>${pages.map((m) => `<a data-nav="tab" href="${base}${m[0]}/"${m[0] === id ? ' aria-current="page"' : ""}>${en ? m[2] : m[1]}</a>`).join("")}</nav>`;
+  const tabs = `<nav class="sk-tabs" aria-label="${L} ${en ? k.en : k.zh}">${pages.map((m) => `<a data-nav="tab" href="${base}${m[0]}/"${m[0] === id ? ' aria-current="page"' : ""}>${en ? m[2] : m[1]}</a>`).join("")}</nav>`;
   const at = html.indexOf("</nav>", html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")));
   if (at < 0) throw new Error(`skillTabs: no breadcrumb on ${id}`);
   html = html.slice(0, at + 6) + "\n  " + tabs + html.slice(at + 6);
   return html.replace(/<p class="(?:quiz-nav|ov-quiz)">.*?<\/p>/s, (row) => pages.reduce((r, m) => r.replace(new RegExp(`<a [^>]*href="${base}${m[0]}/"[^>]*>.*?</a>\\s*`, "s"), ""), row));
 }
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
+// The guides by purpose (guide-groups.js): page id → { g: group, zh, en, n: place in the order }.
+const GUIDE_GROUPS = require("./guide-groups");
+// /guides/ shows one group at a time (tabs; #exam, #tips …), and the sidebar row of that group is lit. Without the script every group shows.
+const GUIDES_TABS_JS = `(function(){var T=document.querySelectorAll('#gd-tabs a'),S=document.querySelectorAll('.gd-sec');
+function show(user){var id=location.hash.slice(1),ok=[].some.call(S,function(s){return s.getAttribute('data-g')===id});if(!ok)id=S[0].getAttribute('data-g');
+[].forEach.call(S,function(s){s.hidden=s.getAttribute('data-g')!==id});
+[].forEach.call(T,function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+[].forEach.call(document.querySelectorAll('#sidebar .sb-link[href*="guides/#"]'),function(a){a.classList.toggle('active',a.getAttribute('href').split('#')[1]===id)});
+if(user)window.scrollTo(0,0)}
+document.documentElement.classList.add('gd-on');show();window.addEventListener('hashchange',function(){show(true)});
+document.addEventListener('DOMContentLoaded',function(){show()})})();`;
+const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
+const GUIDE_AT = {};
+for (const g of GUIDE_GROUPS) {
+  for (const p of g.pages || GUIDE_LEVELS.flatMap((L) => g.levels.map((x) => [x[0].replace("{l}", L.toLowerCase()), `${L} ${x[1]}`, `${L}: ${x[2].toLowerCase()}`]))) {
+    GUIDE_AT[p[0]] = { g: g.id, zh: p[1], en: p[2], n: Object.keys(GUIDE_AT).length };
+  }
+}
 // Hand-written per-page <title>s (and optional descriptions) — see seo-titles.js.
 const SEO_TITLES = require("./seo-titles");
 const OUT = "dist/index.html";
@@ -191,7 +222,7 @@ const listenLine = (level) => {
   const zh = side("zh"), en = side("en");
   return zh || en ? `<p class="listen-line">${zh ? `<span class="lang-zh">🎧 通勤、走路时也能学：${zh}</span>` : ""}${en ? `<span class="lang-en">🎧 Study on the go: ${en}</span>` : ""}</p>` : "";
 };
-const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "past", "speak", "survey", "messages", "extension/welcome"]);
+const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "progress", "past", "speak", "survey", "messages", "extension/welcome"]);
 const commentBox = (id, kind, has) => NOTES_SRC && !has && /^[a-z0-9][a-z0-9-]{1,60}$/.test(id) ? `<div class="jp-nt jp-nt-page jp-nt-cm" id="discuss" data-nt="p:${id}" data-fb="${kind}"></div>` : "";
 const NOTES_ORIGIN = NOTES_SRC ? " " + new URL(NOTES_SRC).origin : "";
 const NOTES_LOADER = NOTES_SRC ? `<script src="${NOTES_SRC}" defer></script>` : "";
@@ -363,6 +394,7 @@ const PROGRESS_JS = `(function(){
   if (due) h += '<a href="' + base + lo + '-practice/">' + b(due + ' 道错题待复习', due + ' to review') + '</a>';
   if (streak > 1) h += '<span>' + b('连续 ' + streak + ' 天', streak + '-day streak') + '</span>';
   if (left >= 0 && left <= 150) h += '<span>' + (left ? b('距 ${JLPT_EXAM_DATE[1]} 月 ${JLPT_EXAM_DATE[2]} 日考试 ' + left + ' 天', left + ' days to the ' + '${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][JLPT_EXAM_DATE[1] - 1]} ${JLPT_EXAM_DATE[2]}' + ' exam') : b('今天考试，加油！', 'Exam day — good luck!')) + '</span>';
+  h += '<a href="' + base + 'progress/">' + b('全部进度', 'All progress') + '</a>';
   el.innerHTML = h;
   el.hidden = false;
 })();`;
@@ -390,7 +422,7 @@ const homePickHtml = () => {
   const B = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
   return `<div class="pick"><p class="pick-q">${B("你在准备哪一级？", "Which JLPT level are you studying for?")}</p><div class="pick-lvs">` +
     HOME_PICK_LV.map((l) => `<a class="pick-lv" data-lv="${l[0]}" href="${l[0].toLowerCase()}-practice/#start=daily"><b>${l[0]}</b><span class="pick-n">${B(l[1], l[3])}</span><span class="pick-d">${B(l[2], l[4])}</span></a>`).join("") +
-    `</div><p class="pick-more">${B("点一下直接开始 10 道题，每题都有解析。还不确定？", "One tap starts 10 questions, each explained. Not sure? ")}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a></p></div>`;
+    `</div><p class="pick-more">${B("点一下直接开始 10 道题，每题都有解析。还不确定？", "One tap starts 10 questions, each explained. Not sure? ")}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a><br>${B("还不认识假名？", "Can't read kana yet? ")}<a href="lesson00/">${B("看五十音图，点一下听发音", "Open the kana chart and tap to hear each sound")}</a></p></div>`;
 };
 // Runs inline right after the buttons (before first paint): marks the level
 // the reader practised last; clicks go to the /zh/ pages for Chinese readers.
@@ -652,8 +684,9 @@ const TTS_JS = `document.addEventListener('DOMContentLoaded', function(){
 // types, a page of its own because that's what people look for ("JLPT N3 reading
 // practice"). To drop a level, take it out of `levels`.
 const SUBSET_PAGES = [
-  { id: "reading", group: "dokkai", levels: ["N5", "N4", "N3", "N2", "N1"] },
-  { id: "vocabulary", group: "moji", levels: ["N5", "N4", "N3", "N2", "N1"] },
+  { id: "reading", group: "dokkai", ic: "📖", zh: "阅读", en: "Reading", levels: ["N5", "N4", "N3", "N2", "N1"] },
+  { id: "vocabulary", group: "moji", ic: "🔤", zh: "词汇", en: "Vocabulary", levels: ["N5", "N4", "N3", "N2", "N1"] },
+  { id: "grammar", group: "bunpou", ic: "✍", zh: "语法", en: "Grammar", levels: ["N5", "N4", "N3", "N2", "N1"] },
 ];
 
 const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
@@ -956,8 +989,8 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
   // 2026-11-23): what readers open from the navigation, and from what kind of page.
   function kindOf(p) {
     var m;
-    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|kanji|mock-test|cards|grammar-audio)\\/$/)) ? m[1]
-      : /\\/jlpt-n[1-5]-past-exam-grammar\\/$/.test(p) ? 'past-exam-grammar' : /^\\/(zh\\/)?(words|my-grammar|my-notes|discuss|review)\\/$/.test(p) ? p.replace(/^\\/(zh\\/)?|\\/$/g, '')
+    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|grammar|kanji|mock-test|cards|grammar-audio)\\/$/)) ? m[1]
+      : /\\/jlpt-n[1-5]-past-exam-grammar\\/$/.test(p) ? 'past-exam-grammar' : /^\\/(zh\\/)?(words|my-grammar|my-notes|discuss|review|progress)\\/$/.test(p) ? p.replace(/^\\/(zh\\/)?|\\/$/g, '')
       : /\\/N[1-5]\\/$/.test(p) ? 'overview' : /_grammar_list\\/$/.test(p) ? 'checklist' : /^\\/(zh\\/)?(practice|listening|reading|vocabulary|mock-test|guides|grammar-audio)\\/$/.test(p) ? 'hub'
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
@@ -1934,12 +1967,15 @@ function dsLatestHtml() {
     return `<div class="lang-${code}"><h2>${en ? "Latest on the discussion board" : "讨论区最新"}</h2><ul>${li}</ul><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Ask a question or join in →" : "去讨论区提问、聊聊 →"}</a></div>`;
   };
   const h = part("zh") + part("en");
-  return h ? `<style>.ds-latest{margin:2rem 0 1rem;padding:1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.ds-latest h2{font-size:1.05rem;margin:0 0 .5rem}.ds-latest ul{list-style:none;margin:0 0 .6rem;padding:0}.ds-latest li{padding:.35rem 0;border-bottom:1px solid var(--border)}.ds-latest li:last-child{border-bottom:0}.ds-latest li a{color:var(--text-strong);text-decoration:none}.ds-latest li a:hover{color:var(--link)}.ds-latest small{display:block;color:var(--text-muted);font-size:.82rem}.ds-latest .ds-more{font-size:.92rem}</style><section class="ds-latest">${h}</section>` : "";
+  return h ? `<style>body.quiz-busy .ds-latest{display:none}.ds-latest{margin:2rem 0 1rem;padding:1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.ds-latest h2{font-size:1.05rem;margin:0 0 .5rem}.ds-latest ul{list-style:none;margin:0 0 .6rem;padding:0}.ds-latest li{padding:.35rem 0;border-bottom:1px solid var(--border)}.ds-latest li:last-child{border-bottom:0}.ds-latest li a{color:var(--text-strong);text-decoration:none}.ds-latest li a:hover{color:var(--link)}.ds-latest small{display:block;color:var(--text-muted);font-size:.82rem}.ds-latest .ds-more{font-size:.92rem}</style><section class="ds-latest">${h}</section>` : "";
 }
+// The end of a page that is neither a lesson nor a practice page (level overviews, lists): comments + the board.
+function pageTalk(id) { return `${commentBox(id.toLowerCase(), "general")}<div id="quiz-feedback"></div>${NOTES_SRC ? dsLatestHtml() : ""}`; }
 function writeLangPage(id, lang, html) {
-  if (html.includes(`data-nt="p:${id}"`) && id !== "discuss") {
+  const cid = id.toLowerCase();
+  if (html.includes(`data-nt="p:${cid}"`) && id !== "discuss") {
     const tt = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || id;
-    (COMMENT_PAGES[id] = COMMENT_PAGES[id] || {})[lang.code] = tt.replace(/&amp;/g, "&").split(/ [—|–-] | \| |[:：]/)[0].trim().slice(0, 60);
+    (COMMENT_PAGES[cid] = COMMENT_PAGES[cid] || {})[lang.code] = id === "guides" ? (lang.code === "en" ? "Guides" : "专题") : tt.replace(/&amp;/g, "&").split(/ [—|–-] | \| |[:：]/)[0].trim().slice(0, 60);
   }
   const dir = path.join(__dirname, "dist", lang.dir, id);
   fs.mkdirSync(dir, { recursive: true });
@@ -1952,15 +1988,19 @@ function writeLangPage(id, lang, html) {
       ? html.replace(/<meta charset="[^"]*">/i, (m) => `${m}\n${meta}`)
       : html.replace(/<head>/i, `<head>\n${meta}`);
   }
-  html = skillTabs(id, lang, html);
+  html = speakDev(id, lang, skillTabs(id, lang, html));
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
   let out = ldGraph(iconize(html));
   if (id === "jlpt-test-tips") out = out.replace(/<\/body>/i, () => `<script>${fs.readFileSync(path.join(__dirname, "site", "tips-level.js"), "utf-8")}</script>\n</body>`);
   // ```prompt blocks (text to paste into another app, e.g. the AI speaking prompts guide): wrapped lines and a copy button.
   if (out.includes('<pre><code class="language-prompt">')) {
     out = out.replace(/<pre><code class="language-prompt">/g, () => `<pre class="prompt"><button type="button" class="prompt-copy">${lang.code === "en" ? "Copy" : "复制"}</button><code>`)
+      .replace(/<div class="pp-lv" data-pp hidden>/, `<div class="pp-lv" data-pp="${lang.code}" hidden>`)
       .replace(/<\/body>/i, () => `<script>${PROMPT_COPY_JS}</script>\n</body>`);
   }
+  // The speaking prompts page: the copy button sits in each way's row, the prompt opens on demand.
+  if (out.includes('<details class="pp"')) out = out
+    .replace(/(<details class="pp"[^>]*><summary>[\s\S]*?)(<\/summary>\s*<pre class="prompt">)(<button[^>]*>[^<]*<\/button>)/g, (m, a, b, btn) => `${a}${btn}${b}`);
   if (out.includes('<pre><code class="language-kana">')) out = kanaPage(out, lang);
   fs.writeFileSync(path.join(dir, "index.html"), out, "utf-8");
 }
@@ -2023,6 +2063,12 @@ function kanaPage(html, lang) {
 }
 const KANA_CSS = `
 .kc-card-row td{padding:0!important}
+/* The card lines up with the kana cells, not with the row labels; on a narrow screen it needs the whole width. */
+.kana-chart{container-type:inline-size}
+@container (min-width:521px){.kc-card-row td{padding-left:calc(4.6rem + 6px)!important}}
+/* Chinese notes in a Chinese font: the page's Japanese font lacks simplified characters, which then came out bolder. */
+html[lang^="zh"] .kcard{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
+.kcard [lang="ja"]{font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif}
 .kc .sel,.kana-chart .kc.sel{outline:2px solid var(--ui);outline-offset:1px}
 .kcard{position:relative;margin:.2rem 0 .5rem;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.12);padding:1rem 1.2rem .6rem;text-align:left;font-size:1rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:1.6rem;align-items:start}
 .kcard>.kcard-nav{grid-column:1/-1}
@@ -2044,7 +2090,7 @@ const KANA_CSS = `
 .k-word.playing,.k-word:hover,.kcard-say:hover{background:var(--ui);color:var(--ui-on)}
 .k-write:hover span{border-color:var(--ui)}
 .kcard-r{padding:0 1.6rem 0 1.4rem;border-left:1px solid var(--border);align-self:stretch}
-@media(max-width:760px){.kcard{display:block}.kcard-r{border:0;padding:0}.kcard-top{padding-right:1.6rem;gap:.4rem;flex-wrap:wrap}.k-writing{justify-content:center}.kcard-top .kcard-say{width:2.6rem;height:2.6rem}.k-write svg{max-height:5.6rem}}
+@container (max-width:520px){.kcard{display:block}.kcard-r{border:0;padding:0}.kcard-top{padding-right:1.6rem;gap:.4rem;flex-wrap:wrap}.k-writing{justify-content:center}.kcard-top .kcard-say{width:2.6rem;height:2.6rem}.k-write svg{max-height:5.6rem}}
 .kcard-say{margin-left:auto;flex:none;width:3.2rem;height:3.2rem;border-radius:50%;border:1px solid var(--border);background:var(--surface-2);color:var(--ui);cursor:pointer;display:flex;align-items:center;justify-content:center}
 .kcard-say.playing{background:var(--ui);color:var(--ui-on)}
 .kcard-say svg{width:1.4rem;height:1.4rem}
@@ -2122,7 +2168,30 @@ button.kq-big.playing{box-shadow:0 0 0 3px var(--ui)}
 `;
 
 // Copy button of a ```prompt block: the block's text to the clipboard, GA prompt_copy { i, page }.
-const PROMPT_COPY_JS = `document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.prompt-copy');if(!b)return;var pre=b.parentNode,t=pre.querySelector('code').textContent.replace(/\\n$/,''),o=b.textContent;function ok(){b.textContent='\u2713';setTimeout(function(){b.textContent=o},1500)}function old(){try{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}catch(x){}}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,old);else old();if(window.gaEvent)window.gaEvent('prompt_copy',{i:[].indexOf.call(document.querySelectorAll('pre.prompt'),pre)+1,page:location.pathname})});`;
+const PROMPT_COPY_JS = `document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.prompt-copy');if(!b)return;var pre=b.closest('.pp')?b.closest('.pp').querySelector('pre'):b.parentNode,t=pre.querySelector('code').textContent.replace(/\\n$/,''),o=b.textContent;function ok(){b.textContent='\u2713';setTimeout(function(){b.textContent=o},1500)}function old(){try{var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}catch(x){}}if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(ok,old);else old();if(window.gaEvent)window.gaEvent('prompt_copy',{i:[].indexOf.call(document.querySelectorAll('pre.prompt'),pre)+1,lv:(document.querySelector('.pp-lv [aria-pressed=true]')||{}).textContent||'',page:location.pathname})});` + `
+(function(){
+  // The speaking prompts page: the level buttons fill in the prompts' [JLPT N…] slot; other [slots] are marked as the reader's to change.
+  var box=document.querySelector('.pp-lv');if(!box)return;
+  var L=box.getAttribute('data-pp')==='en'?{
+    N5:'JLPT N5. Use only the most basic words and です・ます, one short sentence per turn, and speak very slowly and clearly',
+    N4:'JLPT N4. Use basic words and grammar, one or two sentences per turn, a little slowly',
+    N3:'JLPT N3. Ordinary everyday Japanese, no difficult kanji compounds or idioms, two or three sentences per turn, slightly slower than normal',
+    N2:'JLPT N2. Normal speed and vocabulary; keigo and slightly formal expressions are fine',
+    N1:'JLPT N1. Talk as Japanese people do with each other: idioms, keigo and casual speech are all fine'}:{
+    N5:'JLPT N5。只用最基本的词和「です・ます」，每次只说一句短句，说得很慢、很清楚',
+    N4:'JLPT N4。用基本的词和语法，每次 1～2 句，说慢一点',
+    N3:'JLPT N3。用日常会话的普通说法，不用难的汉语词和惯用语，每次 2～3 句，比正常语速稍慢',
+    N2:'JLPT N2。正常的语速和用词，可以用敬语和稍微正式的说法',
+    N1:'JLPT N1。像日本人之间聊天一样说，惯用语、敬语、口语体都可以用'};
+  document.querySelectorAll('pre.prompt code').forEach(function(c){
+    var parts=c.textContent.split(/(\\[[^\\]]+\\])/);c.textContent='';
+    parts.forEach(function(p){if(p.charAt(0)!=='['){c.appendChild(document.createTextNode(p));return}var s=document.createElement('span'),lv=/^\\[JLPT N\\d/.test(p);s.className=lv?'pp-lvl':'pp-slot';s.textContent=p;c.appendChild(s)});
+  });
+  function set(v){box.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lv')===v?'true':'false')});document.querySelectorAll('.pp-lvl').forEach(function(s){s.textContent=L[v]})}
+  var v=null;try{v=localStorage.getItem('jp_sb_lv')||(JSON.parse(localStorage.getItem('jp_up')||'null')||{}).lv}catch(e){}
+  set(L[v]?v:'N4');box.hidden=false;
+  box.addEventListener('click',function(e){var b=e.target.closest('button');if(b)set(b.getAttribute('data-lv'))});
+})();`;
 
 // ─── Furigana via kuroshiro ───
 async function initKuroshiro() {
@@ -2714,7 +2783,7 @@ async function main() {
       { href: `${SITE_PATH}${lv}-practice/`, zh: "✍ 练习题", en: "✍ Practice questions" },
       loadQuizLevel(level).qs.some((q) => q._kind === "choukai") && { href: `${SITE_PATH}${lv}-listening/`, zh: "🎧 听力练习", en: "🎧 Listening practice" },
       fs.existsSync(path.join(__dirname, "questions", level, "mock-1")) && { href: `${SITE_PATH}${lv}-mock-test/`, zh: "⏱ 模拟题", en: "⏱ Mock test" },
-      ...SUBSET_PAGES.filter((p) => p.levels.includes(level)).map((p) => ({ href: `${SITE_PATH}${lv}-${p.id}/`, zh: p.id === "reading" ? "📖 阅读练习" : "🔤 词汇练习", en: p.id === "reading" ? "📖 Reading practice" : "🔤 Vocabulary practice" })),
+      ...SUBSET_PAGES.filter((p) => p.levels.includes(level)).map((p) => ({ href: `${SITE_PATH}${lv}-${p.id}/`, zh: `${p.ic} ${p.zh}练习`, en: `${p.ic} ${p.en} practice` })),
       { href: `${SITE_PATH}${lv}-cards/`, zh: "🗂 语法卡片", en: "🗂 Grammar flashcards" },
       fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${lv}.json`)) && { href: `${SITE_PATH}${lv}-grammar-audio/`, zh: "🎧 语法听读", en: "🎧 Grammar audio" },
     ].filter(Boolean);
@@ -2725,6 +2794,7 @@ async function main() {
     const kind = (q.href.match(/-([a-z-]+)\/$/) || [])[1];
     const T = { practice: ["✍ JLPT " + level + " 练习题", "✍ JLPT " + level + " practice test"], listening: ["🎧 JLPT " + level + " 听力练习", "🎧 JLPT " + level + " listening practice"],
       reading: ["📖 JLPT " + level + " 阅读练习", "📖 JLPT " + level + " reading practice"], vocabulary: ["🔤 JLPT " + level + " 词汇练习", "🔤 JLPT " + level + " vocabulary practice"],
+      grammar: ["✍ JLPT " + level + " 语法练习", "✍ JLPT " + level + " grammar practice"],
       "mock-test": ["⏱ JLPT " + level + " 模拟题", "⏱ JLPT " + level + " mock test"], cards: ["🗂 " + level + " 语法卡片", "🗂 " + level + " grammar flashcards"],
       "grammar-audio": ["🎧 " + level + " 语法听读", "🎧 " + level + " grammar audio"] }[kind];
     return T ? T[en ? 1 : 0] : en ? q.en : q.zh;
@@ -3108,12 +3178,13 @@ async function main() {
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
       // data-p: the pages this row stands for (it lights up on all of them).
-      const rows = SB_KINDS.map((k) => `<a class="sb-k" data-nav="chip" data-p="${/\{l\}/i.test(k.href) ? [sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0])].join(" ") : ""}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span></a>`).join("\n  ");
+      const rowList = SB_KINDS.filter((k) => !k.only || k.only.includes(L)).map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0]), ...(k.also ? [sbFill(k.also, L)] : [])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`);
+      const gAt = rowList.findIndex((r) => r.includes(`href="${SITE_PATH}${L}/"`)) + 1;   // the lesson list sits under 语法
       sidebarHtml.push(
         `<div class="sb-panel" data-level="${L}">
-  ${rows}
+  ${rowList.slice(0, gAt).join("\n  ")}
   <div class="nav-group-wrap" data-level="${L}">
-    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 课文目录</span><span class="lang-en">${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
+    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 全部课文</span><span class="lang-en">All ${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
     <div class="nav-group-items">
       ${groupItems.filter((x) => !x.includes("_grammar_list/")).map((x) => {
         // N5 / N4: a small heading where each block of lessons starts (lesson-groups.js).
@@ -3122,6 +3193,7 @@ async function main() {
       }).join("\n      ")}
     </div>
   </div>
+  ${rowList.slice(gAt).join("\n  ")}
   </div>`
       );
       continue;
@@ -3140,22 +3212,34 @@ async function main() {
   }
   // 做题 group, like 专题: the practice hub, then each level's practice, mock test and flashcards.
   const practiceItems = QUIZ_LINKS ? QUIZ_LEVELS.flatMap((lv) => quizPages(lv).map((q) => ({ ...q, lv }))) : [];
-  // Sidebar order (2026-12-16, a collaborator's requests): 开始做题, 我的, the level
-  // buttons with ONE list of what the chosen level has, 更多. There is no second
+  // Sidebar order (2026-12-16, a collaborator's requests): 我的, the level buttons with
+  // 综合练习 (mixed practice of that level) and ONE list of what the chosen level has, 更多. There is no second
   // "by type" list: it led to the same pages. A new kind of page goes into SB_KINDS;
   // anything without a level goes under 更多.
-  const guidesGroup = sidebarHtml.findIndex((g) => g.includes('data-level="guides"'));
-  const guidesHtml = guidesGroup >= 0 ? sidebarHtml.splice(guidesGroup, 1)[0] : "";
+  // The guides are not listed one by one (34 of them): a link per group that has `side`, to its part of /guides/.
+  sidebarHtml.splice(sidebarHtml.findIndex((g) => g.includes('data-level="guides"')), 1);
+  // They follow guide-groups.js from here on: order (previous / next stay in the group) and short names.
+  const guideList = lessonPages.filter((l) => l.level === "guides");
+  for (const l of guideList) {
+    const at = GUIDE_AT[l.id];
+    if (!at) throw new Error(`guide-groups.js: ${l.id} is in no group`);
+    l.guideGroup = at.g;
+    l.navTitle = `<span class="lang-zh">${escT(at.zh)}</span><span class="lang-en">${escT(at.en)}</span>`;
+  }
+  for (const id of Object.keys(GUIDE_AT)) if (!guideList.some((l) => l.id === id)) throw new Error(`guide-groups.js: no page ${id}`);
+  guideList.sort((a, b) => GUIDE_AT[a.id].n - GUIDE_AT[b.id].n);
+  lessonPages.splice(0, lessonPages.length, ...lessonPages.filter((l) => l.level !== "guides"), ...guideList);
   const sbSec = (zh, en) => `<div class="sb-sec"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></div>`;
   const sbChips = (nav, list) => `<div class="sb-chips sb-row">${list.map(([href, zh, en]) => `<a data-nav="${nav}" href="${SITE_PATH}${href}/"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`).join("")}</div>`;
   sidebarHtml.unshift(
     sbSec("我的", "My study"),
-    sbChips("mine", [["words", "生词本", "Word list"], ["my-grammar", "语法卡", "Grammar cards"], ["review", "错题复习", "Mistakes"]]),
+    sbChips("mine", [["progress", "我的进度", "Progress"], ["words", "生词本", "Word list"], ["my-grammar", "语法卡", "Grammar cards"], ["review", "错题复习", "Mistakes"]]),
     sbSec("选级别", "Your level"),
-    `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`);
+    `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`,
+    `<a class="sb-today" data-nav="today" href="${SITE_PATH}n5-practice/"><span><b><span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span></b><small><span class="lang-zh">各种题型混着做</span><span class="lang-en">All question types</span></small></span><span class="sb-go">›</span></a>`);
   sidebarHtml.push(sbSec("更多", "More"));
+  for (const g of GUIDE_GROUPS.filter((g) => g.side)) sidebarHtml.push(`<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}"><span class="lang-zh">${g.zh}</span><span class="lang-en">${g.en}</span></a>`);
   if (NOTES_SRC) sidebarHtml.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/"><span class="lang-zh">讨论区</span><span class="lang-en">Discussion</span></a>`);
-  if (guidesHtml) sidebarHtml.push(guidesHtml);
 
   // ─── Cross-link related grammar points between lessons ───
   // Build an index: grammar term → { lessonId, slug }
@@ -3440,7 +3524,6 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     <button id="settings-btn" type="button" class="nav-tool-btn nav-tool-extra" aria-label="账号与设置 / Account & settings" title="账号与设置 / Account & settings">${ICON_USER}</button>
   </div>
   <div class="nav-scroll">
-  <a class="sb-today" data-nav="today" href="${SITE_PATH}practice/"><span><b><span class="lang-zh">开始做题</span><span class="lang-en">Start practising</span></b><small><span class="lang-zh">选一个级别</span><span class="lang-en">Pick a level</span></small></span><span class="sb-go">›</span></a>
   ${sidebarHtml.join("\n  ")}
   </div>
 </nav>
@@ -3478,12 +3561,16 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // A level's own page (n3-reading, n3-vocabulary-list, jlpt-n3-past-exam-grammar …).
   var pl = (path.match(/\\/(?:jlpt-)?n([1-5])-/) || [])[1], curLv = pl ? 'N' + pl : null;
   // Mark the current entry: a lesson, a hub, or a page in a level's row (.on).
-  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"]')
+  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"], .sb-link[data-p~="' + slug + '"]')
           || sidebar.querySelector('a[data-target="' + slug + '"]')
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
-          || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
+          || sidebar.querySelector('a[href$="/' + slug + '/"]:not(.sb-today)')) : null;
   if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
-  // Mixed practice has no row: the 开始做题 row is that page.
+  // 口语 leads to the same page from every level's list: lit in all five.
+  if (item && item.classList.contains('sb-k')) sidebar.querySelectorAll('.sb-k[data-p~="' + slug + '"]').forEach(function (a) { a.classList.add('on'); });
+  // A row only one level has (the kana chart): the page belongs to that level.
+  if (!curLv && slug === 'lesson00') curLv = 'N5';
+  // Mixed practice has no row: the card under the level buttons is that page.
   var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
   // its sidebar entry, the one being read highlighted (reader request 2026-12-07).
@@ -3566,32 +3653,41 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     topRow();
     if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: pageLv || '' });
   });
-  // Top row: mixed practice of the level shown below ("continue" when it is the one last
-  // practised — quiz.js keeps jp_up), and the streak.
+  // The card under the level buttons: mixed practice of the level shown, and the streak.
   function topRow() {
     try {
-      var days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {};
-      var clv = curLevel, been = !!clv && clv === lastLv;
+      var days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {}, clv = curLevel || 'N5';
       var dk = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
       var sk = 0, d = new Date();
       if (!days[dk(d)]) d.setDate(d.getDate() - 1);
       while (days[dk(d)]) { sk++; d.setDate(d.getDate() - 1); }
       var row = sidebar.querySelector('.sb-today'), B = function (zh, en) { return '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>'; };
-      if (!row || !(clv || sk)) return;
-      if (clv) row.href = '${SITE_PATH}' + (/^\\/zh\\//.test(location.pathname) ? 'zh/' : '') + clv.toLowerCase() + '-practice/';
-      row.firstChild.innerHTML = '<b>' + (clv ? (been ? B('继续练习 · ', 'Continue · ') : B('开始做题 · ', 'Start · ')) + clv : B('开始做题', 'Start practising')) + '</b><small>' +
-        (sk ? B('连续 ' + sk + ' 天', sk + '-day streak') : been ? B('今天还没做', 'Not started today') : B('每题都有解析', 'Every answer explained')) + '</small>';
+      if (!row) return;
+      row.href = '${SITE_PATH}' + (/^\\/zh\\//.test(location.pathname) ? 'zh/' : '') + clv.toLowerCase() + '-practice/';
+      row.classList.toggle('on', atMix && pageLv === clv);
+      row.firstChild.innerHTML = '<b>' + B('综合练习', 'Mixed practice') + '</b><small>' + (sk ? B('连续 ' + sk + ' 天', sk + '-day streak') : B('各种题型混着做', 'All question types')) + '</small>';
     } catch (e) {}
   }
   topRow();
   // The lessons open on a lesson page only; 专题 on its own pages.
+  var tocOpen = false;
+  try { tocOpen = localStorage.getItem('jp_sb_toc') === '1'; } catch (e) {}
   wraps.forEach(function(w){
     var here = w === activeWrap && (!pageLv || !!(item && w.contains(item)));
-    w.classList.toggle('here', here); setExpanded(w, here);
+    w.classList.toggle('here', here);
+    // A lesson page shows the lesson being read and its grammar points under 语法; the whole list
+    // opens on a tap and stays open in this browser (jp_sb_toc).
+    setExpanded(w, here && tocOpen);
+    if (here) { var gr = w.previousElementSibling; if (gr && gr.classList.contains('sb-k')) gr.classList.add('in'); }
   });
   wraps.forEach(function(w){
     var btn = w.querySelector('.nav-group');
-    if (btn) btn.addEventListener('click', function(){ setExpanded(w, !w.classList.contains('expanded')); });
+    if (btn) btn.addEventListener('click', function(){
+      var on = !w.classList.contains('expanded');
+      setExpanded(w, on);
+      try { localStorage.setItem('jp_sb_toc', on ? '1' : '0'); } catch (e) {}
+      if (window.gaEvent) window.gaEvent('sb_toc_all', { on: on ? 1 : 0, lv: w.getAttribute('data-level') });
+    });
   });
 
   // Menu toggle: expand/collapse sidebar + toolbar (same on desktop and mobile).
@@ -3683,7 +3779,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       var over = (lvl && sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]')) || (activeWrap && activeWrap.querySelector('a[href]'));
       mt.href = over && over.pathname !== location.pathname ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
     } else if (atMix) {
-      mt.innerHTML = lvl + ' · <span class="lang-zh">练习题</span><span class="lang-en">Practice</span>';
+      mt.innerHTML = lvl + ' · <span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span>';
       mt.href = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]').getAttribute('href');
     } else if (head) { mt.innerHTML = head.innerHTML; mt.href = head.getAttribute('href'); }
     // The AI script tag comes later in the page than this one.
@@ -4044,7 +4140,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "progress", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -4134,8 +4230,8 @@ ${AI_SCRIPT}
   };
   for (let li = 0; li < lessonPages.length; li++) {
     const lesson = lessonPages[li];
-    // Prev/next stay inside the course or inside the guides, never across.
-    const sameKind = (l) => l && (l.level === "guides") === (lesson.level === "guides");
+    // Prev/next stay inside the course or inside the guide's group, never across.
+    const sameKind = (l) => l && (l.level === "guides") === (lesson.level === "guides") && l.guideGroup === lesson.guideGroup;
     const prevLesson = sameKind(lessonPages[li - 1]) ? lessonPages[li - 1] : null;
     const nextLesson = sameKind(lessonPages[li + 1]) ? lessonPages[li + 1] : null;
     // SEO-friendly English-first title & description targeting English-speaking
@@ -4309,7 +4405,7 @@ ${CSS}
 ${sidebarMarkupHtml}
 <main id="content">
   <nav class="breadcrumb" aria-label="breadcrumb">
-    <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><a href="${SITE}${lesson.level}/">${GROUP_NAMES[lesson.level] ? `<span class="lang-zh">${groupName(lesson.level, "zh")}</span><span class="lang-en">${groupName(lesson.level, "en")}</span>` : `JLPT ${lesson.level}`}</a><span class="sep">›</span><span class="breadcrumb-current">${lesson.navTitle}</span>
+    <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><a href="${SITE}${lesson.level}/${lesson.guideGroup ? `#${lesson.guideGroup}` : ""}">${GROUP_NAMES[lesson.level] ? `<span class="lang-zh">${groupName(lesson.level, "zh")}</span><span class="lang-en">${groupName(lesson.level, "en")}</span>` : `JLPT ${lesson.level}`}</a><span class="sep">›</span><span class="breadcrumb-current">${lesson.navTitle}</span>
   </nav>
   <nav class="prev-next prev-next-top" aria-label="lesson navigation top">
     ${prevHtml}
@@ -4571,9 +4667,6 @@ ${AI_SCRIPT}
 .overview-table td:first-child { font-weight: 500; }
 .overview-table a { color: var(--link); text-decoration: none; }
 .overview-table a:hover { text-decoration: underline; }
-.level-stats { display: flex; gap: 2rem; margin: 1rem 0; padding: 1rem 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-.level-stat strong { display: block; font-size: 1.6rem; color: var(--text-strong); }
-.level-stat span { font-size: .8rem; color: var(--text-muted); }
 `;
   // A lesson's i-th grammar point, one label per language when they differ.
   const pointLabel = (l, i) => {
@@ -4728,21 +4821,17 @@ ${sidebarMarkupHtml}
   <nav class="breadcrumb" aria-label="breadcrumb">
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><span>JLPT ${level}</span>
   </nav>
-  <h1><span class="lang-zh">JLPT ${level} 语法清单 - ${lessons.length} 课 ${totalPoints}+ 语法点速查</span><span class="lang-en">JLPT ${level} Grammar — ${lessons.length} Lessons, ${totalPoints}+ Grammar Points</span></h1>
-  <p class="overview-intro"><span class="lang-zh">${LEVEL_INTRO[level]}</span><span class="lang-en">${LEVEL_INTRO_EN[level]}</span></p>${quizPages(level).length ? `
+  <h1><span class="lang-zh">JLPT ${level} 语法清单 - ${lessons.length} 课 ${totalPoints}+ 语法点速查</span><span class="lang-en">JLPT ${level} Grammar — ${lessons.length} Lessons, ${totalPoints}+ Grammar Points</span></h1>${quizPages(level).length ? `
   <p class="ov-quiz">${quizPages(level).map((q) => `<a href="${q.href}"><span class="lang-zh">${quizLinkText(q, level, false)}</span><span class="lang-en">${quizLinkText(q, level, true)}</span></a>`).join("")}${fs.existsSync(path.join(__dirname, "questions", "kanji", `${level.toLowerCase()}.json`)) ? `<a href="${SITE_PATH}${level.toLowerCase()}-kanji/"><span class="lang-zh">漢 JLPT ${level} 汉字表</span><span class="lang-en">漢 JLPT ${level} kanji list</span></a>` : ""}</p>
   ${progressCardHtml(level, quizPages(level).map((q) => q.href.replace(SITE_PATH, "").replace(/\/$/, "")))}` : ""}
-  <div class="level-stats">
-    <div class="level-stat"><strong>${lessons.length}</strong><span><span class="lang-zh">课</span><span class="lang-en">lessons</span></span></div>
-    <div class="level-stat"><strong>${totalPoints}+</strong><span><span class="lang-zh">语法点</span><span class="lang-en">points</span></span></div>
-    <div class="level-stat"><strong><span class="lang-zh">免费</span><span class="lang-en">Free</span></strong><span><span class="lang-zh">双语笔记</span><span class="lang-en">bilingual</span></span></div>
-  </div>
   <h2><span class="lang-zh">分课目录</span><span class="lang-en">Lessons</span></h2>${topicsHtml ? `
   <p class="ov-topics-lead"><span class="lang-zh">${ovGroups.length} 个阶段，按顺序学。想按“原因、时间、程度、意志”这样的功能找语法点：<a href="#by-function" data-ov-jump>按功能查 ↓</a></span><span class="lang-en">${ovGroups.length} stages, in order. Looking for a grammar point by what it does — reason, time, degree, intention? <a href="#by-function" data-ov-jump>Grammar by function ↓</a></span></p>` : ""}
   ${cardsHtml}
   ${topicsHtml}${topicsHtml ? `
   <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ov-topic],[data-ov-jump]');if(!a||!window.gaEvent)return;if(a.hasAttribute('data-ov-jump'))window.gaEvent('ov_topic_jump',{lv:'${level}'});else window.gaEvent('ov_topic',{lv:'${level}',to:(a.getAttribute('href').match(/lesson\\d+/)||[''])[0]});});</script>` : ""}
   ${tableHtml}
+  <p class="overview-intro" style="margin-top:2.5rem"><span class="lang-zh">${LEVEL_INTRO[level]}</span><span class="lang-en">${LEVEL_INTRO_EN[level]}</span></p>
+  ${pageTalk(level)}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -4795,9 +4884,9 @@ ${AI_SCRIPT}
       `<tr><td><a href="${SITE}${r.id}/#${encodeURIComponent(r.slug)}" lang="ja">${esc(r.pattern)}</a>${r.romaji ? `<span class="gl-romaji lang-en">${esc(r.romaji)}</span>` : ""}</td><td><span class="lang-zh">${esc(r.zh)}</span><span class="lang-en">${esc(r.en)}</span></td><td><a href="${SITE}${r.id}/">${r.lesson}</a></td></tr>`).join("")}</tbody></table></div>`;
     const glMeta = {
       en: { title: `Japanese Grammar List — All ${total} JLPT N5 to N1 Grammar Points`, desc: `Every Japanese grammar point from JLPT N5 to N1 on one page: ${total} patterns with romaji and meaning, by level, each linking to a full lesson with audio.`, h1: "Japanese Grammar List: JLPT N5 to N1", crumb: "Grammar list", home: "jpnotes.dev",
-        lead: `All ${total} grammar points taught on this site, from N5 to N1, one row each. Click a pattern for its lesson: how it attaches, what it means, examples with audio and how it differs from look-alikes. For one level as a printable checklist, use the level's checklist page.` },
+        lead: `All ${total} grammar points from N5 to N1. Click one for its lesson.` },
       zh: { title: `日语语法大全 — JLPT N5 到 N1 全部 ${total} 个语法点总结`, desc: `日语语法大全：JLPT N5、N4、N3、N2、N1 全部 ${total} 个语法点一页看完，按级别分组，每个语法点附意思并链接到详细讲解（接续、例句带发音、易混辨析）。`, h1: "日语语法大全：JLPT N5 到 N1", crumb: "语法大全", home: "jpnotes.dev",
-        lead: `本站 N5 到 N1 的全部 ${total} 个语法点，一行一个。点语法名进入对应课文：接续、含义、带发音的例句和易混辨析。想按级别打勾复习，用各级的语法清单。` },
+        lead: `N5 到 N1 的全部 ${total} 个语法点，点语法名看讲解。` },
     };
     const renderGl = (lang, m, lv) => `<!DOCTYPE html>
 <html lang="${lang.htmlLang}"${lv.htmlAttrs}>
@@ -4859,6 +4948,7 @@ ${sidebarMarkupHtml}
   ${levels.map((k) => `<h2 id="${k}">JLPT ${k} <span class="lang-zh">语法（${rows[k].length} 个）</span><span class="lang-en">grammar (${rows[k].length})</span></h2>
   <p><a href="${SITE}${k}/"><span class="lang-zh">${k} 总览</span><span class="lang-en">${k} overview</span></a> · <a href="${SITE}${k}_grammar_list/"><span class="lang-zh">${k} 语法清单（可打勾）</span><span class="lang-en">${k} checklist</span></a>${quizPages(k).length ? ` · <a href="${SITE_PATH}${k.toLowerCase()}-practice/"><span class="lang-zh">${k} 练习题</span><span class="lang-en">${k} practice</span></a>` : ""}${fs.existsSync(path.join(__dirname, "grammar", "guides", `jlpt-${k.toLowerCase()}-key-grammar.md`)) ? ` · <a href="${SITE}jlpt-${k.toLowerCase()}-key-grammar/"><span class="lang-zh">${k} 高频考点</span><span class="lang-en">${k} key grammar</span></a>` : ""}</p>
   ${table(k)}`).join("\n  ")}
+  ${pageTalk("grammar")}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -4871,21 +4961,17 @@ ${AI_SCRIPT}
   }
 
   // ─── Guides hub (/guides/) ───
-  // Cards for every page in grammar/guides/, exam guides first, then the
-  // A-vs-B comparison pages. Card copy comes from the seo-titles.js entry.
+  // Every page in grammar/guides/ by purpose (guide-groups.js), one short row each.
   const guidePages = lessonPages.filter(l => l.level === "guides");
   if (guidePages.length > 0) {
     const esc = (t) => (t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
-    const card = (l) => {
-      const seo = SEO_TITLES[l.id] || {};
-      const tag = seo.level && !/^JLPT/.test(seo.level) ? `JLPT ${seo.level}` : seo.level || "JLPT";
-      return `<a class="overview-card" href="${SITE}${l.id}/">
-        <div class="overview-card-head"><span class="overview-day">${tag}</span><span class="overview-title">${l.navTitle}</span></div>
-        <p class="guide-card-desc"><span class="lang-zh">${esc(seo.descZh)}</span><span class="lang-en">${esc(seo.desc)}</span></p>
-      </a>`;
-    };
-    const examGuides = guidePages.filter(l => /^jlpt(-|$)/.test(l.id));
-    const compareGuides = guidePages.filter(l => !/^jlpt(-|$)/.test(l.id));
+    // One row per page: a short name and what it answers; 语法考点 = a row per level.
+    const L2 = (zh, en) => `<span class="lang-zh">${esc(zh)}</span><span class="lang-en">${esc(en)}</span>`;
+    const groupHtml = (g) => `<h2 id="${g.id}">${L2(g.zh, g.en)}</h2>
+  <ul class="gd-list${g.levels ? " gd-lv" : ""}">${g.levels
+    ? GUIDE_LEVELS.map((L) => `<li><b>${L}</b>${g.levels.map((x) => `<a href="${SITE}${x[0].replace("{l}", L.toLowerCase())}/">${L2(x[1], x[2])}</a>`).join("")}</li>`).join("")
+    : g.pages.map((p) => `<li><a href="${SITE}${p[0]}/"><b>${L2(p[1], p[2])}</b><small>${L2(p[3], p[4])}</small></a></li>`).join("")}</ul>`;
+    const compareGuides = guidePages.filter((l) => l.guideGroup === "compare");
     const guidesMeta = {
       en: {
         title: "Confusing Japanese Grammar Pairs Explained (は vs が, に vs で …) & JLPT Exam Guide",
@@ -4951,7 +5037,20 @@ ${A2HS_JS}
 <style>
 ${CSS}
 ${OVERVIEW_CSS}
-.guide-card-desc { font-size: .85rem; line-height: 1.6; color: var(--text-muted); margin: .3rem 0 0; }
+.gd-on .gd-sec > h2 { display: none; }
+.gd-sec[hidden] { display: none; }
+#content h2[id] { scroll-margin-top: 4rem; }
+.gd-list { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: .5rem; }
+.gd-list li { margin: 0; }
+.gd-list:not(.gd-lv) a { display: block; height: 100%; padding: .65rem .9rem; border: 1px solid var(--border); border-radius: var(--radius); color: var(--text); text-decoration: none; }
+.gd-list:not(.gd-lv) a:hover { border-color: var(--ui); }
+.gd-list a b { display: block; color: var(--text-strong); font-size: .98rem; line-height: 1.5; }
+.gd-list a small { display: block; color: var(--text-muted); font-size: .84rem; line-height: 1.5; }
+.gd-lv { display: block; }
+.gd-lv li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.2rem; padding: .5rem 0; border-bottom: 1px solid var(--border); }
+.gd-lv li > b { width: 2rem; }
+.gd-lv a { color: var(--link); text-decoration: none; }
+.gd-lv a:hover { text-decoration: underline; }
 </style>
 </head>
 <body class="sidebar-collapsed">
@@ -4961,12 +5060,11 @@ ${sidebarMarkupHtml}
   <nav class="breadcrumb" aria-label="breadcrumb">
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><span><span class="lang-zh">专题</span><span class="lang-en">Guides</span></span>
   </nav>
-  <h1><span class="lang-zh">专题：易混语法对比 &amp; JLPT 考试指南</span><span class="lang-en">Guides: Confusable Grammar Pairs &amp; the JLPT Exam</span></h1>
-  <p class="overview-intro"><span class="lang-zh">课程是按级别一课一课讲的；这里换个角度——把最容易混的几组语法放在同一页里对比，配判断口诀和自测题，再加一份 12 月 JLPT 考前指南。</span><span class="lang-en">The lessons go level by level; these pages cut across them. Each puts one set of easily confused patterns side by side with a rule of thumb and a self-test, plus a guide to the December JLPT.</span></p>
-  ${examGuides.length ? `<h2><span class="lang-zh">考试指南</span><span class="lang-en">Exam guide</span></h2>
-  <div class="overview-grid">${examGuides.map(card).join("\n")}</div>` : ""}
-  <h2><span class="lang-zh">易混语法对比</span><span class="lang-en">Grammar comparisons</span></h2>
-  <div class="overview-grid">${compareGuides.map(card).join("\n")}</div>
+  <h1><span class="lang-zh">专题</span><span class="lang-en">Guides</span></h1>
+  <nav class="sk-tabs" id="gd-tabs" aria-label="${lang.code === "en" ? "Guides" : "专题"}">${GUIDE_GROUPS.map((g) => `<a data-nav="tab" href="#${g.id}">${L2(g.zh, g.en)}</a>`).join("")}</nav>
+  ${GUIDE_GROUPS.map((g) => `<section class="gd-sec" data-g="${g.id}">${groupHtml(g)}</section>`).join("\n  ")}
+  <script>${GUIDES_TABS_JS}</script>
+  ${pageTalk("guides")}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -5334,6 +5432,7 @@ ${AI_SCRIPT}
     });
     if (l !== tr.lines.length) throw new Error(`grammar audio ${page}: ${l} lines on the page, ${tr.lines.length} in the ${code} track — rerun tools/grammar-audio.py`);
     return `<style>
+.ga-set{margin:.6rem 0 0;border:1px solid var(--border,#ccc);border-radius:9px;padding:.15rem .7rem}.ga-set>summary{cursor:pointer;font-size:.85rem;color:var(--text-muted);padding:.4rem 0}.ga-set[open]{padding-bottom:.6rem}.ga-groups select{font:inherit;font-size:.9rem;padding:.3rem .5rem;border:1px solid var(--border,#ccc);border-radius:8px;background:var(--card-bg);color:var(--text)}.ga-groups [data-gtog]{margin-left:auto}@media(max-width:600px){.ga-lg{display:none}#ga-ctl .ga-groups button{flex:none}#ga-ctl .ga-groups{flex-wrap:nowrap;margin-top:.8rem}#ga-ctl .ga-groups button,.ga-groups select{padding:.3rem .5rem;font-size:.85rem;white-space:nowrap}}
 #ga-ctl{padding:.2rem 0 .6rem;border-bottom:1px solid var(--border,#ddd);margin-bottom:.4rem}
 #ga-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bg);border-top:1px solid var(--border,#ddd);box-shadow:0 -4px 16px rgba(0,0,0,.06);padding:.5rem max(calc(1rem + var(--sar)),calc((100vw - 760px) / 2)) calc(.5rem + var(--sab)) max(calc(1rem + var(--sal)),calc((100vw - 760px) / 2))}
 #ga{padding-bottom:5rem}.site-footer{padding-bottom:calc(4.5rem + var(--sab))}.ga-it,.ga-lh{scroll-margin-top:4rem}
@@ -5388,7 +5487,7 @@ ${(() => {
 function set(v,user){on=v;var el=document.getElementById('ga');if(el)el.classList.toggle('ga-ja',v);document.querySelectorAll('[data-ga-mja]').forEach(function(b){b.setAttribute('aria-pressed',String((b.getAttribute('data-ga-mja')==='1')===v))});if(user){try{localStorage.setItem('ga_mja',v?'1':'0')}catch(e){}if(window.gaEvent)window.gaEvent('grammar_audio_ja',{on:v?1:0})}}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-ga-mja]');if(b)set(b.getAttribute('data-ga-mja')==='1',true)});
 document.addEventListener('DOMContentLoaded',function(){set(on,false)});if(document.readyState!=='loading')set(on,false);})();</script>` : "";
-  return `<div id="ga-ctl"><div class="ga-row">${modes}\n${trs}${hide}${mja}</div>\n${say}${groups}${tocNav}${o.ctlExtra || ""}</div>`;
+  return `<div id="ga-ctl">${groups}${tocNav}<details class="ga-set"><summary>${t("⚙ 朗读与显示", "⚙ Playback & display")}</summary><div class="ga-row">${modes}</div>\n${say}<div class="ga-row">${trs}${hide}${mja}</div></details>${o.ctlExtra || ""}</div>`;
 })()}
 <div id="ga-bar"><div class="ga-row"><button type="button" id="ga-play" aria-label="${t("播放", "Play")}" data-play="${t("播放", "Play")}" data-pause="${t("暂停", "Pause")}"></button>
 <input id="ga-seek" type="range" min="0" max="1000" value="0" aria-label="${t("进度", "Position")}"><span id="ga-time">0:00 / ${Math.floor(tr.duration / 60)}:${String(Math.floor(tr.duration % 60)).padStart(2, "0")}</span>
@@ -5464,8 +5563,11 @@ ${CSS}
 .breadcrumb .sep { margin: 0 .4em; }
 .quiz-head h1 { font-size: var(--text-2xl); margin: 0 0 .6rem; }
 .quiz-head p { color: var(--text-muted); line-height: 1.7; margin: 0; }
+.quiz-more { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--text-muted); font-size: .9rem; line-height: 1.7; }
 /* Sibling pages: a row of quiet chips; one scrollable line on phones. */
 .quiz-head .quiz-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; font-size: .8rem; line-height: 1.3; }
+/* The same pages are in the sidebar: the row is for narrow screens only, where the sidebar starts closed. */
+@media (min-width: 1100px) { .quiz-head .quiz-nav { display: none !important; } }
 .quiz-head .quiz-nav a { display: inline-flex; align-items: center; flex: none; padding: .3rem .7rem; border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--card-bg); color: var(--text); text-decoration: none; white-space: nowrap; }
 .quiz-head .quiz-nav a:hover { border-color: var(--ui); color: var(--link); }
 .quiz-head .quiz-nav .ico { margin-right: .3em; }
@@ -5525,8 +5627,8 @@ ${sidebarMarkupHtml}
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span>${level ? `<a href="${SITE_PATH}${level}/">${level}</a><span class="sep">›</span>` : ""}<span>${m.crumb}</span>
   </nav>
   <header class="quiz-head"><h1>${m.h1}</h1><p>${m.lead}</p><p class="quiz-nav">${m.nav}</p></header>
-  ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}></div>`}${m.about || ""}
-  ${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>
+  ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}></div>`}${m.about || ""}${m.more ? `<p class="quiz-more">${m.more}</p>` : ""}
+  ${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>${NOTES_SRC && !NO_COMMENTS.has(lv.id) ? dsLatestHtml() : ""}
   ${siteFooterHtml}
 </main>
 ${appAttrs === null ? "" : `<script src="${SITE_PATH}quiz.js?v=${QUIZ_JS_HASH}" defer></script>`}
@@ -5561,6 +5663,10 @@ ${AI_SCRIPT}
       bunmyaku: ["选能填进空格的词。空格前后的词决定答案，所以背单词要连搭配的助词和动词一起背。", "Choose the word that fits the blank. The words right next to the blank decide it, so learn words with the particles and verbs they go with."],
       iikae: ["选和画线部分意思最接近的说法。看选项之前，先自己换一种说法。", "Choose the option closest in meaning to the underlined part. Put it in your own words before you read the options."],
       youhou: ["四个句子用了同一个词，只有一句自然。看它和什么搭配（主语、宾语、场合），不只看词典释义。", "Four sentences use the same word and one is natural. Check what the word combines with (subject, object, situation), not just its dictionary meaning."],
+      bunpou: ["选能填进空格的语法。先看空格前后：前面是什么形（て形、辞书形、名词），往往能先排除一部分选项；剩下的再看意思。", "Choose the grammar that fits the blank. Look at what comes right before it (て-form, dictionary form, noun): that often rules out some options. Then decide by meaning."],
+      joshi: ["填助词。看后面的动词要什么助词（〜に会う、〜を出る），再看空格前的词是地点、对象还是工具。", "Fill in the particle. Check which particle the verb takes (〜に会う, 〜を出る), then whether the word before the blank is a place, an object or a tool."],
+      narabe: ["四块排成一句，答★那一格。先把能固定接在一起的两块连上，再看哪块能接句尾，最后通读一遍。", "Put four pieces in order and answer with the one on ★. Join the two that must go together, find the one that fits the end of the sentence, then read it through."],
+      bunshou: ["一篇短文里有几个空格。选项单看都说得通，要看前后句的关系：接续词、指示词和句尾的说法。", "A short text with several blanks. Each option can look right alone; the sentences around it decide: connectives, これ / それ, and sentence endings."],
       short: ["一篇一问。先看问题；答案通常落在一句话上，多半靠近结尾。", "One question per text. Read the question first; the answer usually rests on a single sentence, often near the end."],
       mid: ["几道题按文章顺序出。画线部分和「これ・それ」指的是刚说过的内容，回到前一句去找。", "Several questions, in the order of the text. Underlined words and これ / それ point back to what was just said — reread the sentence before."],
       long: ["先扫一眼问题，再从头读一遍。题目顺着文章走，最后一题多半问作者最想说的话。", "Skim the questions, then read once from the top. The questions follow the text, and the last one usually asks for the writer's main point."],
@@ -5614,8 +5720,8 @@ ${lessonList}${(() => {
       return `<p>${L(`另外，下面这几课在更早的阶段提前教了 ${level} 的语法，它们的题也在这里：`, `These earlier lessons teach some ${level} grammar ahead of time; their questions are here too:`)}</p><ul class="lesson-list">${li}</ul>`;
     })()}</section>`;
     }
-    if (kind === "reading" || kind === "vocabulary") {
-      const reading = kind === "reading", group = reading ? "dokkai" : "moji", t = bundle.practice.types;
+    if (kind === "reading" || kind === "vocabulary" || kind === "grammar") {
+      const reading = kind === "reading", gram = kind === "grammar", group = reading ? "dokkai" : gram ? "bunpou" : "moji", t = bundle.practice.types;
       const qs = bundle.practice.questions.filter((q) => t[q.type] && t[q.type].g === group);
       const keys = Object.keys(t).filter((k) => t[k].g === group && qs.some((q) => q.type === k));
       const nP = new Set(qs.map((q) => q.passage).filter(Boolean)).size;
@@ -5627,10 +5733,12 @@ ${lessonList}${(() => {
       const sit = cfg.sections.find((x) => x.types.includes(keys[0])), alone = cfg.sections.length > 2 && !reading;
       const sitName = en ? sit.en : sit.zh;
       return `<section class="quiz-about">
-<h2>${L(`JLPT ${level} ${reading ? "阅读" : "文字词汇"}考什么`, `What the JLPT ${level} ${reading ? "reading" : "vocabulary"} section tests`)}</h2>
+<h2>${L(`JLPT ${level} ${reading ? "阅读" : gram ? "语法" : "文字词汇"}考什么`, `What the JLPT ${level} ${kind} section tests`)}</h2>
 <p>${reading
   ? L(`阅读在「${sitName}」这一场里，${cfg.sections.length > 2 ? "和语法一起" : "和文字词汇、语法一起"}共 ${sit.minutes} 分钟，时间自己分配，所以要给阅读留够时间。${split ? "阅读单独计分。" : "阅读和言语知识合并计分。"}真考的题型和题数：`,
       `Reading is part of the “${sitName}” sitting: ${sit.minutes} minutes shared with ${cfg.sections.length > 2 ? "grammar" : "vocabulary and grammar"}, and how you divide them is up to you — leave enough for the passages. ${split ? "Reading gets its own score." : "Reading is scored together with language knowledge."} The item types and how many of each are on the test:`)
+  : gram ? L(`语法在「${sitName}」这一场里，${cfg.sections.length > 2 ? "和阅读" : "和文字词汇、阅读"}共 ${sit.minutes} 分钟。语法做得快，阅读才有时间。真考的题型和题数：`,
+      `Grammar is part of the “${sitName}” sitting: ${sit.minutes} minutes shared with ${cfg.sections.length > 2 ? "reading" : "vocabulary and reading"}. Quick grammar answers are what buys time for the passages. The item types and how many of each are on the test:`)
   : L(`文字词汇${alone ? `是第一场，单独 ${sit.minutes} 分钟` : `在「${sitName}」这一场里，和语法、阅读共 ${sit.minutes} 分钟，排在最前面`}。每题只有一个词或一句话，做得快才能把时间留给后面。真考的题型和题数：`,
       `Vocabulary ${alone ? `is the first sitting, ${sit.minutes} minutes on its own` : `opens the “${sitName}” sitting, ${sit.minutes} minutes shared with grammar and reading`}. Each item is one word or one sentence; answering fast is what leaves time for the rest. The item types and how many of each are on the test:`)}</p>
 <table><tr><th>${L("题型", "Item type")}</th><th>${L("真考题数", "On the test")}</th><th>${L("这里的题", "Questions here")}</th></tr>${keys.map((k) => `<tr><td>${tName(k)}</td><td>${onTest[k] || "—"}</td><td>${qs.filter((q) => q.type === k).length}</td></tr>`).join("")}</table>
@@ -5640,8 +5748,9 @@ ${lessonList}${(() => {
 ${typeTips(keys, reading ? "jlpt-reading-tips" : "jlpt-vocabulary-grammar-tips", reading ? "JLPT 阅读做题技巧" : "JLPT 文字词汇・语法做题技巧", reading ? "JLPT reading tips" : "JLPT vocabulary and grammar tips")}
 <h2>${L("怎么用", "How it works")}</h2>
 <ul>
-<li>${L(reading ? "每天一组，或者按题型专练。一篇文章的题连在一起做。" : "每天一组，或者按题型专练，比如只练汉字读音。", reading ? "A daily set, or drill one format. All the questions on a passage come together." : "A daily set, or drill one format, such as kanji readings.")}</li>
+<li>${L(reading ? "每天一组，或者按题型专练。一篇文章的题连在一起做。" : gram ? "每天一组，或者按题型专练，比如只练排序题（★）。" : "每天一组，或者按题型专练，比如只练汉字读音。", reading ? "A daily set, or drill one format. All the questions on a passage come together." : gram ? "A daily set, or drill one format, such as sentence order (★)." : "A daily set, or drill one format, such as kanji readings.")}</li>
 <li>${L("答完马上看正确答案为什么对、每个错误选项为什么错，还可以让 AI 针对你选的选项讲解。", "After each answer, see why the right option is right and why each wrong one is wrong, and ask the AI about the option you picked.")}</li>
+${gram ? `<li>${L(`解析里有链接，直接到讲这个语法点的课文。想先学再练，从 <a href="${SITE_PATH}${level}/">${level} 语法课程</a>开始。`, `Each explanation links to the lesson that teaches the point. To study first, start with the <a href="${SITE_PATH}${level}/">${level} grammar lessons</a>.`)}</li>` : ""}
 ${reading ? `<li>${L("做完一篇的最后一题后，可以看全文翻译。短文、中篇和长篇还能听全文朗读。", "After the last question on a passage, read the full translation. Most passages can also be played aloud.")}</li>` : ""}
 <li>${L("答错或点了「不会」的题会进错题本，过几天再考你。", "Questions you miss or mark “I don’t know” come back a few days later.")}</li>
 <li>${L("进度保存在这个浏览器里，不用注册；想在手机和电脑之间同步，可以在右上角登录。", "Progress stays in this browser, no account needed; sign in (top right) to sync it across your devices.")}</li>
@@ -5650,7 +5759,7 @@ ${reading ? `<li>${L("做完一篇的最后一题后，可以看全文翻译。�
 <dl>
 <dt>${L("免费吗？", "Is it free?")}</dt><dd>${L("完全免费，也不用注册。", "Yes — and no sign-up.")}</dd>
 <dt>${L("是真题吗？", "Are these past papers?")}</dt><dd>${L(`不是。题目全部原创，题型和难度按 ${level} 真题设计。`, `No. Every question is original, written to the real ${level}'s formats and difficulty.`)}</dd>
-<dt>${L("有振假名吗？", "Is there furigana?")}</dt><dd>${reading
+<dt>${L("有振假名吗？", "Is there furigana?")}</dt><dd>${reading || gram
   ? (easy ? L("有，和真考一样。", "Yes, as on the real test.") : level === "N3" ? L("只给基础汉字以外的词加，和真考的做法接近。", "Only on words with less common kanji, close to the real test.") : L("没有，和真考一样。", "No, as on the real test."))
   : L("词汇题没有，和真考一样。", "No, as on the real test.")}</dd>
 ${officialFaq}
@@ -5782,6 +5891,7 @@ ${(() => {
   const SAMPLE_TYPES = {
     practice: ["kanji", "bunpou", "narabe", "short", "kadai|point|sokuji"],
     vocabulary: ["kanji", "hyouki", "bunmyaku", "iikae", "youhou"],
+    grammar: ["bunpou", "joshi", "narabe", "bunpou"],
     reading: ["short", "mid", "info"],
     listening: ["kadai", "point", "sokuji", "hatsuwa|gaiyou"],
     mock: ["bunmyaku", "bunpou", "narabe", "iikae", "short"],
@@ -5795,7 +5905,7 @@ ${(() => {
       for (const type of spec.split("|")) {
         const list = pr.questions.filter((q) => q.type === type && ok(q) && !used.has(q.passage || q.id)).sort((a, b) => (a.id < b.id ? -1 : 1));
         if (!list.length) continue;
-        const q = list[Math.floor(list.length * (kind === "mock" ? 0.71 : 0.37))];
+        const q = list[Math.floor(list.length * (kind === "mock" ? 0.71 : kind === "grammar" ? 0.55 : 0.37))];
         used.add(q.passage || q.id); out.push(q); break;
       }
     }
@@ -5912,19 +6022,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
     // A language whose track isn't made yet (tools/vocab-audio.py --lang=…) gets no page and no link.
     const vlLangs = hasVl ? Object.keys(JSON.parse(fs.readFileSync(vlFile, "utf-8")).tracks) : [];
     // The pages link to each other (when the other one exists).
-    // Practice-type pages leave out grammar audio and the vocabulary list here: the app's own row links
-    // them right under the main button (2026-12-03, no entry twice on one page).
-    const practiceLike = (here) => [practiceId, listeningId, `${lv}-reading`, `${lv}-vocabulary`].includes(here);
     const navLinks = (here, en) => [
       here !== practiceId && `<a href="${SITE_PATH}${practiceId}/">✍ ${en ? "Practice by question type" : "按题型练习"}</a>`,
       here !== listeningId && hasCk && `<a href="${SITE_PATH}${listeningId}/">🎧 ${en ? `${level} listening practice` : `${level} 听力练习`}</a>`,
-      ...SUBSET_PAGES.filter((p) => p.levels.includes(level) && here !== `${lv}-${p.id}`).map((p) => (p.id === "reading"
-        ? `<a href="${SITE_PATH}${lv}-reading/">📖 ${en ? `${level} reading practice` : `${level} 阅读练习`}</a>`
-        : `<a href="${SITE_PATH}${lv}-vocabulary/">🔤 ${en ? `${level} vocabulary practice` : `${level} 词汇练习`}</a>`)),
+      ...SUBSET_PAGES.filter((p) => p.levels.includes(level) && here !== `${lv}-${p.id}`).map((p) => `<a href="${SITE_PATH}${lv}-${p.id}/">${p.ic} ${en ? `${level} ${p.en.toLowerCase()} practice` : `${level} ${p.zh}练习`}</a>`),
       here !== mockId && mocks.length && `<a href="${SITE_PATH}${mockId}/">⏱ ${en ? `Timed ${level} mock test` : `${level} 模拟题（计时）`}</a>`,
       here !== cardsId && `<a href="${SITE_PATH}${cardsId}/">🗂 ${en ? "Grammar flashcards" : "语法卡片（在线背）"}</a>`,
-      here !== gaId && !practiceLike(here) && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
-      here !== vlId && !practiceLike(here) && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
+      here !== gaId && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
+      here !== vlId && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
       here !== kjId && hasKj && `<a href="${SITE_PATH}${kjId}/">漢 ${en ? `${level} kanji list` : `${level} 汉字表`}</a>`,
     ].filter(Boolean).join(" ");
     // 生词本 dictionary (build-words.js) in its own file, fetched on the first
@@ -5940,14 +6045,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
         title: `JLPT ${level} Practice Test — ${plus(count)} Free Questions, No Sign-up`,
         desc: `Free JLPT ${level} practice: ${count} exam-style questions — ${ckLevels.includes(level) ? "listening with audio, " : ""}kanji, vocabulary, grammar and reading — with an explanation for every option.`,
         h1: `JLPT ${level} Practice Test`, crumb: `${level} Practice`,
-        lead: `Exam-style ${level} questions in every format of the test${ckLevels.includes(level) ? ", listening included" : " except listening"}. Answer, see why each option is right or wrong, and the ones you miss come back a few days later.`,
+        lead: `Exam-style ${level} questions in every format of the test${ckLevels.includes(level) ? ", listening included" : " except listening"}. The ones you miss come back a few days later.`,
         nav: navLinks(practiceId, true),
       },
       zh: {
         title: `JLPT ${level} 练习题在线做（免费 ${plus(count)} 道）- 题型同真题${ckLevels.includes(level) ? "，含听力" : ""}，免注册`,
         desc: `免费 JLPT ${level} 练习：${count} 道仿真题，覆盖${ckLevels.includes(level) ? "听力（带音频）、" : ""}汉字读音、词汇、语法、句子排序和阅读，即时判分，每个错误选项都有解析，错题本按间隔重复自动复习。`,
         h1: `JLPT ${level} 练习题`, crumb: `${level} 练习`,
-        lead: `${ckLevels.includes(level) ? "覆盖" : "除听力外覆盖 "}${level} 考试的全部题型${ckLevels.includes(level) ? "（含听力）" : ""}。答完马上看每个选项为什么对、为什么错，答错的题过几天会再考你一次。`,
+        lead: `${ckLevels.includes(level) ? "覆盖" : "除听力外覆盖 "}${level} 考试的全部题型${ckLevels.includes(level) ? "（含听力）" : ""}，每题都有解析，答错的过几天再考你一次。`,
         nav: navLinks(practiceId, false),
       },
     };
@@ -5970,14 +6075,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
           title: `JLPT ${level} Listening Practice — ${recs} Free Audio Questions with Transcripts`,
           desc: `Free JLPT ${level} listening practice: ${recs} recordings in every test format, with replayable audio, transcripts with furigana, and every option explained. No sign-up.`,
           h1: `JLPT ${level} Listening Practice`, crumb: `${level} Listening`,
-          lead: `Every listening format of the ${level}, in original recordings. Play, answer, then read the transcript and see why each option is right or wrong.`,
+          lead: `Every listening format of the ${level}, with transcripts and explanations.`,
           nav: navLinks(listeningId, true),
         },
         zh: {
           title: `JLPT ${level} 听力练习 - ${recs} 段在线听力题，带音频、原文和解析`,
           desc: `免费 JLPT ${level} 听力在线练习：${recs} 段录音，覆盖真考的全部听力题型，可反复播放，答完看带振假名和翻译的原文，每个选项都有解析。`,
           h1: `JLPT ${level} 听力练习`, crumb: `${level} 听力`,
-          lead: `${level} 听力的全部题型，录音原创。听完作答，再看原文和每个选项为什么对、为什么错。`,
+          lead: `${level} 听力的全部题型，答完看原文和解析。`,
           nav: navLinks(listeningId, false),
         },
       };
@@ -5994,24 +6099,33 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const pIds = new Set(subQs.map((q) => q.passage).filter(Boolean));
       const subSrc = writeQuizDataByLang(`${pageId}.json`, { ...practice, page: p.id, types: subTypes, questions: subQs,
         passages: Object.fromEntries(Object.entries(practice.passages || {}).filter(([id]) => pIds.has(id))) });
-      const pageMeta = reading ? {
+      const pageMeta = p.id === "grammar" ? {
+        en: { title: `JLPT ${level} Grammar Practice — ${plus(subQs.length)} Free Questions with Explanations`,
+          desc: `Free JLPT ${level} grammar practice: ${subQs.length} exam-style questions — fill in the blank, ${level === "N1" ? "" : "particles, "}sentence order (★) and text grammar — with every option explained. No sign-up.`,
+          h1: `JLPT ${level} Grammar Practice`, crumb: `${level} Grammar practice`,
+          lead: `Every grammar item type of the ${level}, each explained and linked to its lesson.`, nav: navLinks(pageId, true) },
+        zh: { title: `JLPT ${level} 语法练习 - ${plus(subQs.length)} 道在线语法题，附详细解析`,
+          desc: `免费 JLPT ${level} 语法在线练习：${subQs.length} 道仿真题，覆盖语法选择、${level === "N1" ? "" : "助词填空、"}句子排序（★）和文章语法，每个选项都有解析，并链到对应课文。`,
+          h1: `JLPT ${level} 语法练习`, crumb: `${level} 语法练习`,
+          lead: `${level} 语法的全部题型，每题都有解析，并链到对应的课文。`, nav: navLinks(pageId, false) },
+      } : reading ? {
         en: { title: `JLPT ${level} Reading Practice — ${pIds.size} Free Passages with Translations`,
           desc: `Free JLPT ${level} reading practice: ${pIds.size} original passages in every test format, with full translations and every option explained. No sign-up.`,
           h1: `JLPT ${level} Reading Practice`, crumb: `${level} Reading`,
-          lead: `Every reading format of the ${level}, in original passages. Answer, see why each option is right or wrong, then read the full translation.`, nav: navLinks(pageId, true) },
+          lead: `Every reading format of the ${level}, with explanations and full translations.`, nav: navLinks(pageId, true) },
         zh: { title: `JLPT ${level} 阅读练习 - ${pIds.size} 篇在线阅读题，带全文翻译和解析`,
           desc: `免费 JLPT ${level} 阅读在线练习：${pIds.size} 篇原创文章，覆盖真考的全部阅读题型，答完看全文翻译，每个选项都有解析。`,
           h1: `JLPT ${level} 阅读练习`, crumb: `${level} 阅读`,
-          lead: `${level} 阅读的全部题型，文章原创。答完看每个选项为什么对、为什么错，再看全文翻译。`, nav: navLinks(pageId, false) },
+          lead: `${level} 阅读的全部题型，答完看解析和全文翻译。`, nav: navLinks(pageId, false) },
       } : {
         en: { title: `JLPT ${level} Vocabulary Practice — ${plus(subQs.length)} Free Kanji & Word Questions`,
           desc: `Free JLPT ${level} vocabulary practice: ${subQs.length} exam-style questions on kanji readings, writing and word use, with every option explained. No sign-up.`,
           h1: `JLPT ${level} Vocabulary Practice`, crumb: `${level} Vocabulary`,
-          lead: `Every vocabulary item type of the ${level}: kanji readings, writing, word choice and more. Answer, then see why each option is right or wrong.${vlLangs.includes("en") ? ` Want the words themselves? The <a href="${SITE_PATH}${vlId}/">${level} vocabulary list</a> has every word the real ${level} tests asked, read aloud.` : ""}`, nav: navLinks(pageId, true) },
+          lead: `Kanji readings, writing, word choice and more, every option explained.`, nav: navLinks(pageId, true) },
         zh: { title: `JLPT ${level} 词汇练习 - ${plus(subQs.length)} 道文字词汇在线题，附详细解析`,
           desc: `免费 JLPT ${level} 文字词汇在线练习：${subQs.length} 道仿真题，覆盖汉字读音、汉字写法和词语运用，每个选项都有解析。`,
           h1: `JLPT ${level} 词汇练习`, crumb: `${level} 词汇`,
-          lead: `${level} 文字词汇的全部题型：汉字读音、汉字写法、选词填空等。答完马上看每个选项为什么对、为什么错。${vlLangs.includes("zh") ? `想先背词：<a href="${SITE_PATH}${vlId}/">${level} 高频词汇</a>收了历年真题考过的全部词，带朗读。` : ""}`, nav: navLinks(pageId, false) },
+          lead: `汉字读音、写法、选词等全部题型，每题都有解析。`, nav: navLinks(pageId, false) },
       };
       for (const lang of PAGE_LANGS) {
         writeLangPage(pageId, lang, localizePage(renderQuiz(lang, withAbout(pageMeta[lang.code], level, p.id, lang.code === "en", quizBundles[level], langVariant(pageId, lang).url), langVariant(pageId, lang), level, `data-src="${subSrc[lang.code]}"`, subSrc[lang.code]), lang, localizedPageIds));
@@ -6025,14 +6139,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
         title: `JLPT ${level} Grammar Flashcards Online — Spaced Repetition, Free`,
         desc: `Free JLPT ${level} grammar flashcards: meaning, examples with furigana and audio, and Anki-style spaced repetition in your browser. No app or account.`,
         h1: `JLPT ${level} Grammar Flashcards`, crumb: `${level} Flashcards`,
-        lead: `One card per grammar point in the lessons. Recall it, check the meaning and examples, rate yourself — cards come back just before you'd forget them.`,
+        lead: `One card per grammar point. They come back just before you'd forget them.`,
         nav: navLinks(cardsId, true),
       },
       zh: {
         title: `JLPT ${level} 语法卡片在线背 - 间隔重复，免费`,
         desc: `在线背 JLPT ${level} 全部语法点：含义、带振假名和发音的例句，按 Anki 式间隔重复安排复习，浏览器里直接用，无需下载 App、无需注册。`,
         h1: `JLPT ${level} 语法卡片`, crumb: `${level} 卡片`,
-        lead: `课文里每个语法点一张卡。先回想，再看含义和例句，给自己打分——快忘的时候它会再出现。`,
+        lead: `每个语法点一张卡，快忘的时候会再出现。`,
         nav: navLinks(cardsId, false),
       },
     };
@@ -6063,14 +6177,16 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
           title: `JLPT ${level} Grammar Audio — All ${n} Patterns with Example Sentences, Free`,
           desc: `Listen to every JLPT ${level} grammar point: the pattern, its meaning in English and two example sentences with translations, read aloud. Play it all like a podcast, or one sentence at a time.`,
           h1: `JLPT ${level} Grammar Audio`, crumb: `${level} Grammar audio`,
-          lead: `All ${n} grammar points of the ${level} lessons, read aloud: pattern → meaning → example → translation, two examples each, with how it attaches and what it's confused with. Play it all on the way to work, or tap any line to hear just that one.`,
+          lead: `${n} grammar points, read aloud with examples. Tap any line to start there.`,
+          more: `All ${n} grammar points of the ${level} lessons, read aloud: pattern → meaning → example → translation, two examples each, with how it attaches and what it's confused with. Play it all on the way to work, or tap any line to hear just that one.`,
           nav: navLinks(gaId, true),
         },
         zh: {
           title: `JLPT ${level} 语法听读 - ${n} 个语法点带例句朗读，可整体播放`,
           desc: `JLPT ${level} 全部 ${n} 个语法点的朗读：语法、中文意思、两个例句和翻译，像播客一样整体连播，也可以一句一句听、单句循环。免费，无需注册。`,
           h1: `JLPT ${level} 语法听读`, crumb: `${level} 语法听读`,
-          lead: `${level} 课程里的全部 ${n} 个语法点，按「语法 → 意思 → 例句 → 翻译」朗读，每个语法点两个例句，附接续和易混语法。通勤时整体连播，或者点任意一句只听那一句。`,
+          lead: `${n} 个语法点，连例句一起朗读。点任意一行，从那里开始听。`,
+          more: `${level} 课程里的全部 ${n} 个语法点，按「语法 → 意思 → 例句 → 翻译」朗读，每个语法点两个例句，附接续和易混语法。通勤时整体连播，或者点任意一句只听那一句。`,
           nav: navLinks(gaId, false),
         },
       };
@@ -6148,14 +6264,16 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
           title: `JLPT ${level} Vocabulary List — ${n} Words from Real Past Tests, with Audio`,
           desc: `The ${n} words real JLPT ${level} tests have asked in the vocabulary section (2010–2026), most-tested first: reading, meaning, an example sentence with translation, all read aloud. Add any word to your word list.`,
           h1: `JLPT ${level} Vocabulary List`, crumb: `${level} Vocabulary list`,
-          lead: `Every word the ${level} vocabulary section has tested since 2010, ${n} in all, grouped by how often it came up. Each has its reading, meaning and an example sentence, all read aloud. Start with Quick sort: one card per word, the ones you don't know go into your word list. Then play only those, like a podcast, and review them with flashcards.`,
+          lead: `All ${n} words the real ${level} tests have asked since 2010, most frequent first.`,
+          more: `Every word the ${level} vocabulary section has tested since 2010, ${n} in all, grouped by how often it came up. Each has its reading, meaning and an example sentence, all read aloud. Start with Quick sort: one card per word, the ones you don't know go into your word list. Then play only those, like a podcast, and review them with flashcards.`,
           nav: navLinks(vlId, true),
         },
         zh: {
           title: `JLPT ${level} 高频词汇表 - 历年真题考过的 ${n} 个词，带例句朗读`,
           desc: `JLPT ${level} 文字词汇部分 2010–2026 年真题考过的 ${n} 个词，按考过次数排序：读音、中文意思、例句和翻译，全部可以朗读连播，一键加入生词本背诵。`,
           h1: `JLPT ${level} 高频词汇`, crumb: `${level} 高频词汇`,
-          lead: `2010 年以来 ${level} 文字词汇部分考过的全部 ${n} 个词，按考过的次数分组。每个词有读音、意思和例句，全部朗读。先用「快速筛词」一张卡一张卡过，不认识的自动进生词本；再只连播这些生词，像听播客一样，最后用背单词巩固。`,
+          lead: `2010 年以来真题考过的 ${n} 个词，考得多的在前。`,
+          more: `2010 年以来 ${level} 文字词汇部分考过的全部 ${n} 个词，按考过的次数分组。每个词有读音、意思和例句，全部朗读。先用「快速筛词」一张卡一张卡过，不认识的自动进生词本；再只连播这些生词，像听播客一样，最后用背单词巩固。`,
           nav: navLinks(vlId, false),
         },
       };
@@ -6234,12 +6352,14 @@ ${ga.tracks.ja ? `<script type="application/json" id="vl-ja">${JSON.stringify({ 
         en: { title: `JLPT ${level} Kanji List — All ${n} Kanji with Readings, Meanings & Example Words`,
           desc: `The ${n} JLPT ${level} kanji: on'yomi and kun'yomi, meaning and three example words each, and which kanji appeared in real ${level} test vocabulary (2010–2026). Free, printable.`,
           h1: `JLPT ${level} Kanji List`, crumb: `${level} Kanji`,
-          lead: `All ${n} kanji usually listed for ${level}, each with its readings, meaning and three everyday example words. ${tested} of them appear in words the real tests have asked since 2010 — marked with the words and how often. Learn those first.`,
+          lead: `${n} kanji. The ${tested} that real tests have used are marked — learn those first.`,
+          more: `All ${n} kanji usually listed for ${level}, each with its readings, meaning and three everyday example words. ${tested} of them appear in words the real tests have asked since 2010 — marked with the words and how often. Learn those first.`,
           nav: navLinks(kjId, true) },
         zh: { title: `JLPT ${level} 汉字表 - 全部 ${n} 个汉字：音读训读、意思和例词`,
           desc: `JLPT ${level} 的 ${n} 个汉字：音读、训读、中文意思和三个常用例词，并标出哪些字出现在 2010–2026 年 ${level} 真题的词汇里。免费，可打印。`,
           h1: `JLPT ${level} 汉字表`, crumb: `${level} 汉字表`,
-          lead: `通行 ${level} 汉字表里的全部 ${n} 个字，每个字有读音、意思和三个常用例词。其中 ${tested} 个字出现在 2010 年以来真题考过的词里，标出了是哪些词、考过几次，建议先背这些。`,
+          lead: `共 ${n} 个字，其中 ${tested} 个真题考过，已经标出来，先背这些。`,
+          more: `通行 ${level} 汉字表里的全部 ${n} 个字，每个字有读音、意思和三个常用例词。其中 ${tested} 个字出现在 2010 年以来真题考过的词里，标出了是哪些词、考过几次，建议先背这些。`,
           nav: navLinks(kjId, false) },
       };
       const kjCss = `<style>.kj-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.kj-tools button{font:inherit;font-size:.85rem;padding:.3rem .8rem;border-radius:14px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer}.kj-tools button[aria-pressed=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
@@ -6346,14 +6466,14 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         title: `JLPT ${level} Mock Test — ${mockTitle(true)}`,
         desc: `Free timed JLPT ${level} mock test in the real format${hasCk ? ", listening included" : ""}: an estimated score against the pass marks and every question explained.`,
         h1: `JLPT ${level} Mock Test`, crumb: `${level} Mock test`,
-        lead: `Original questions in the real test's order and timing, not in the practice bank. No answers until you submit; then an estimated score, where the time went, and an explanation for every question.`,
+        lead: `The real test's order and timing. Submit for an estimated score and every explanation.`,
         nav: navLinks(mockId, true),
       },
       zh: {
         title: `JLPT ${level} 模拟题在线测试（免费）- ${mockTitle(false)}`,
         desc: `免费 JLPT ${level} 在线模拟考：按真题结构和时间出题（文字词汇、语法、阅读${hasCk ? "、听力" : ""}），交卷后估算分数、对照合格线，按题型分析，每道题都有解析。`,
         h1: `JLPT ${level} 模拟题`, crumb: `${level} 模拟题`,
-        lead: `原创题目，按真考的顺序和时间作答，和练习题不重复。交卷前不显示答案；交卷后估算分数、看时间花在哪里、逐题看解析。`,
+        lead: `按真考的顺序和时间作答，交卷后估分、看解析。`,
         nav: navLinks(mockId, false),
       },
     };
@@ -6397,15 +6517,6 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       <td>${b.mocks.length ? `<a class="hub-go" href="${SITE_PATH}${lv}-mock-test/"><b>${L("模拟题", "Mock test")}</b><span>${L(`${b.mocks.length} 套 · ${minutes} 分钟`, `${b.mocks.length} test${b.mocks.length > 1 ? "s" : ""} · ${minutes} min`)}</span></a>` : ""}</td>
       <td><a class="hub-go" href="${SITE_PATH}${lv}-cards/"><b>${L("语法卡片", "Flashcards")}</b><span>${L("每个语法点一张", "one per grammar point")}</span></a></td></tr>`;
   };
-  const hubIntro = (en) => {
-    const L = (zh, e) => (en ? e : zh);
-    return `<ul class="hub-modes">
-      <li><b>✍ ${L("练习题", "Practice")}</b>${ckLevels.length === 5 ? L("全部题型（含听力）。今日练习、按题型练、错题本；每题答完马上看解析。", "Every item type, listening included. Daily sets, by type, a review list; explanations after each answer.") : ckLevels.length ? L(`全部题型；听力目前有 ${ckLevels.join("、")}。今日练习、按题型练、错题本；每题答完马上看解析。`, `Every item type; listening so far at ${ckLevels.join(", ")}. Daily sets, by type, a review list; explanations after each answer.`) : L("除听力外的全部题型。今日练习、按题型练、错题本；每题答完马上看解析。", "Every item type but listening. Daily sets, by type, a review list; explanations after each answer.")}</li>
-      ${ckLevels.length ? `<li><b>🎧 ${L("听力", "Listening")}</b>${L("只练听力：每级全部听力题型，可重听，答完看带振假名和翻译的原文。", "Listening only: every listening item type, replay as often as you like, then a transcript with furigana and translation.")}</li>` : ""}
-      <li><b>⏱ ${L("模拟题", "Mock test")}</b>${L("按真考的结构和时间计时，交卷后估分、对照合格线。", "The real test's structure and timing; an estimated score against the pass marks.")}</li>
-      <li><b>🗂 ${L("语法卡片", "Flashcards")}</b>${L("每个语法点一张卡，间隔复习，认卡和填空卡两种。", "A card per grammar point with spaced repetition, recognition or fill-in.")}</li>
-    </ul>`;
-  };
   // Answered-question counts per level, from this browser's localStorage.
   const HUB_PROGRESS_JS = `(function(){try{var a=(JSON.parse(localStorage.getItem('jp_quiz_v1'))||{}).answers||{},c={};Object.keys(a).forEach(function(id){var l=id.slice(0,2);c[l]=(c[l]||0)+1;});document.querySelectorAll('.hub-done').forEach(function(el){var n=c[el.getAttribute('data-lv')];if(n){el.textContent=el.getAttribute('data-t').replace('N',n);el.hidden=false;}});}catch(e){}})();`;
   const hubMeta = {
@@ -6413,13 +6524,13 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       title: "JLPT Practice Tests Online — N5 to N1 Questions, Mock Tests & Flashcards",
       desc: "Free JLPT practice in your browser: exam-style questions with listening, timed mock tests with estimated scores, and grammar flashcards. No sign-up.",
       h1: "Practice", crumb: "Practice", nav: "",
-      lead: "Everything on this site you do rather than read. Pick your level; progress stays in this browser.",
+      lead: "Pick your level.",
     },
     zh: {
       title: "JLPT 在线练习题 - N5 到 N1 练习、模拟题、语法卡片",
       desc: "免费在线做 JLPT 题：含听力的全部题型仿真练习题、计时模拟题（交卷估分）、语法卡片间隔复习，打开即用，无需注册。",
       h1: "做题", crumb: "做题", nav: "",
-      lead: "这里是本站所有“动手”的部分：练习、模拟、背卡。选你的级别开始，进度保存在这个浏览器里。",
+      lead: "选你的级别开始。",
     },
   };
   // Readable text under the hubs (2026-11-24): what each level's pages hold,
@@ -6458,7 +6569,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
   };
   for (const lang of PAGE_LANGS) {
     const en = lang.code === "en";
-    const m = { ...hubMeta[lang.code], ogImage: "practice/og-image.png", body: `${hubIntro(en)}<div class="table-scroll"><table class="hub-table"><tbody>${["N5", "N4", "N3", "N2", "N1"].map((l) => hubRow(l, en)).join("")}</tbody></table></div>
+    const m = { ...hubMeta[lang.code], ogImage: "practice/og-image.png", body: `<div class="table-scroll"><table class="hub-table"><tbody>${["N5", "N4", "N3", "N2", "N1"].map((l) => hubRow(l, en)).join("")}</tbody></table></div>
       <script>${HUB_PROGRESS_JS}</script>
       <p class="hub-listen">${en
         ? ckLevels.length ? `🎧 <b><a href="${SITE_PATH}listening/">Listening practice for every level</a>.</b> For real Japanese, the <a href="${podcastUrl(true, "practice-hub")}" target="_blank">Japanese Daily News podcast</a> has a real Japanese news story every day, with transcripts.` : `🎧 <b>Listening questions are planned, not built yet.</b> If you want them, <a href="#feedback" class="fb-open">say so</a> — demand decides what comes first. Meanwhile the <a href="${podcastUrl(true, "practice-hub")}" target="_blank">Japanese Daily News podcast</a> has a real Japanese news story every day, with transcripts.`
@@ -6585,7 +6696,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     }
     const levelsSrc = writeQuizData("word-levels.json", levels);
     // The 复习 pages' tab bar: 错题 | 生词本 | 语法卡, the current one filled.
-    const wbSwitch = (cur, en) => `<nav class="wb-switch" aria-label="${en ? "Review" : "复习"}">${[["review", "✍", en ? "Mistakes" : "错题"], ["words", "📖", en ? "Word list" : "生词本"], ["my-grammar", "🗂", en ? "Grammar cards" : "语法卡"], ...(NOTES_SRC ? [["my-notes", "✎", en ? "Notes" : "笔记"]] : [])].map(([id, ico, l]) =>
+    const wbSwitch = (cur, en) => `<nav class="wb-switch" aria-label="${en ? "Review" : "复习"}">${[["progress", `<svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6M12 21V9M19 21V3"/></svg>`, en ? "Progress" : "进度"], ["review", "✍", en ? "Mistakes" : "错题"], ["words", "📖", en ? "Word list" : "生词本"], ["my-grammar", "🗂", en ? "Grammar cards" : "语法卡"], ...(NOTES_SRC ? [["my-notes", "✎", en ? "Notes" : "笔记"]] : [])].map(([id, ico, l]) =>
       id === cur ? `<b aria-current="page"><span aria-hidden="true">${ico}</span>${l}</b>` : `<a href="${SITE_PATH}${en ? "" : "zh/"}${id}/"><span aria-hidden="true">${ico}</span>${l}</a>`).join("")}</nav>`;
     const WB_JS = fs.readFileSync(path.join(__dirname, "site", "words.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "words.js"), WB_JS, "utf-8");
@@ -6594,7 +6705,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 .wb-switch{display:inline-flex;gap:4px;margin:1.2rem 0 .2rem;padding:4px;border:1px solid var(--border);border-radius:14px;background:var(--card-bg)}
 .wb-switch a,.wb-switch b{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.5rem;border-radius:10px;font-size:1.05rem;font-weight:600;text-decoration:none;color:var(--ui)}
 .wb-switch b{background:var(--ui);color:var(--ui-on)}.wb-switch a:hover{background:var(--ui-soft)}.wb-switch small{font-weight:400;opacity:.75;font-size:.8em}
-@media (max-width:600px){.wb-switch{display:flex}.wb-switch a,.wb-switch b{flex:1;justify-content:center;padding:.55rem .6rem}}.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
+@media (max-width:600px){.wb-switch{display:flex}.wb-switch a,.wb-switch b{flex:1 1 auto;justify-content:center;padding:.55rem .3rem;font-size:.95rem;white-space:nowrap}.wb-switch span{display:none}}.wb-switch .ico{color:inherit;margin:0}.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
 .wb-sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem .9rem;border-radius:var(--radius);background:var(--chip-bg);margin:0 0 1rem}
 .wb-btn{font:inherit;font-size:.88rem;padding:.35rem .8rem;border-radius:8px;border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer;white-space:nowrap}.wb-primary{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-big{font-size:1.05rem;padding:.6rem 1.6rem}
 .wb-list{list-style:none;padding:0;margin:0}.wb-list li{display:grid;grid-template-columns:minmax(6rem,auto) 1fr auto;gap:.3rem 1rem;align-items:center;padding:.65rem .2rem;border-bottom:1px solid var(--border)}
@@ -6605,9 +6716,9 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 @media (max-width:600px){.wb-list li{grid-template-columns:1fr auto}.wb-acts{grid-column:1/-1}}</style>`;
     const meta = {
       en: { title: "My Japanese Word List — Review Saved Words with Flashcards", desc: "Every Japanese word you saved on jpnotes.dev, from lessons, practice questions and audio pages, sorted by JLPT level, with spaced-repetition flashcards.", h1: "My word list", crumb: "Word list",
-        lead: "Every word you added anywhere on the site — lesson examples, practice questions, grammar audio, vocabulary lists — in one place, sorted by JLPT level. Study the ones due today with flashcards; a word you keep remembering moves to “learned”." },
+        lead: "Every word you saved on the site. Review the ones due today with flashcards." },
       zh: { title: "我的生词本 - 全站收藏的日语单词，按级别背", desc: "你在 jpnotes.dev 课文、练习题、语法听读页加入的所有日语单词，按 JLPT 级别分开，用间隔重复的单词卡背。", h1: "我的生词本", crumb: "生词本",
-        lead: "你在全站加入的单词都在这里：课文例句、练习题、语法听读、高频词汇……按 JLPT 级别分开。每天背到期的词，一直记得的会移到「已掌握」。登录后在各设备同步。" },
+        lead: "你在全站存的单词都在这里，每天背到期的就好。" },
     };
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("words", lang), m = meta[lang.code];
@@ -6841,9 +6952,9 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
 .mg-plan .wb-sum{margin:0}</style>`;
     const mgMeta = {
       en: { title: "My Japanese Grammar Cards — Review the Points You Miss", desc: "The grammar points you saved or keep missing in practice on jpnotes.dev, sorted by JLPT level, with flashcards; the ones you've learned in a list of their own.", h1: "My grammar cards", crumb: "Grammar cards",
-        lead: "The grammar points you added from the lessons, plus the ones you keep missing in practice, sorted by JLPT level — study them with flashcards. Points you ticked “Got it” are listed as learned." },
+        lead: "Points you saved from lessons and the ones you miss in practice, as flashcards." },
       zh: { title: "我的语法卡 - 收藏和做错的日语语法，按级别背", desc: "你在 jpnotes.dev 课文里加入的语法点、练习里常做错的语法点，按 JLPT 级别分开，用卡片背；标了已掌握的单独列出。", h1: "我的语法卡", crumb: "语法卡",
-        lead: "你从课文里加入的语法点，加上练习里做错的语法点，按 JLPT 级别分开，用卡片背。标了「已掌握」的单独列在下面。登录后在各设备同步。" },
+        lead: "你从课文里存的语法点，加上练习里做错的，用卡片背。" },
     };
     const switcher = wbSwitch;
     for (const lang of PAGE_LANGS) {
@@ -6949,6 +7060,39 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       if (dsN) console.log(`  Generated ${dsN} /discuss/ thread pages (${DISCUSS_THREADS.length} indexable)`);
     }
 
+    // /progress/: 我的进度 — every level and skill on one page (site/progress.js; asked for on 2026-12-17: progress
+    // was split over the practice pages, the review pages and the account dialog).
+    const PG_JS = fs.readFileSync(path.join(__dirname, "site", "progress.js"), "utf-8");
+    fs.writeFileSync(path.join(__dirname, "dist", "progress.js"), PG_JS, "utf-8");
+    const pgHash = require("crypto").createHash("md5").update(PG_JS).digest("hex").slice(0, 8);
+    const pgSrc = writeQuizData("progress-index.json", Object.fromEntries(Object.entries(quizBundles).map(([L, b]) => {
+      const q = {};
+      for (const x of b.practice.questions) if (!x.pre) (q[b.practice.types[x.type].g] = q[b.practice.types[x.type].g] || []).push(x.id);   // 预习 questions count on the level they belong to
+      return [L, { q, m: b.mocks.map((m) => m.test.id) }];
+    })));
+    const pgMeta = {
+      en: { title: "Your Progress — Every JLPT Level and Skill on One Page", desc: "What you have done on jpnotes.dev: questions answered and accuracy by level and skill, grammar points, mock tests, streak and reviews due.", h1: "Your progress", crumb: "Progress", lead: "" },
+      zh: { title: "我的进度 - 各级别、各项目学到哪了", desc: "在 jpnotes.dev 学到哪了：各级别词汇、语法、听力、阅读做了多少题、正确率多少，掌握了多少语法点，模拟题几分，今天该复习什么。", h1: "我的进度", crumb: "我的进度", lead: "" },
+    };
+    const pgCss = `<style>.quiz-head>p:empty{display:none}#pg-app{margin-top:1.2rem}.pg-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.4rem,1fr));gap:.6rem;margin:0 0 1.6rem}
+.pg-sum>*{display:block;padding:.7rem .9rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg);color:var(--text-muted);font-size:.84rem;line-height:1.45;text-decoration:none}
+.pg-sum b{display:block;font-size:1.7rem;line-height:1.25;color:var(--text-strong);font-variant-numeric:tabular-nums}.pg-sum a:hover{border-color:var(--ui)}.pg-sum a b{color:var(--ui)}
+.pg-lv{margin:0 0 1.6rem}.pg-lv h2{margin:0 0 .3rem;font-size:1.25rem}.pg-lv h2 small{font-size:.82rem;font-weight:400;color:var(--text-muted);margin-left:.4rem}
+.pg-lv ul{list-style:none;margin:0;padding:0}.pg-lv li{margin:0;border-bottom:1px solid var(--border)}
+.pg-lv a{display:grid;grid-template-columns:5.6rem minmax(0,1fr) 7.6rem 7.2rem;align-items:center;gap:.2rem 1rem;padding:.6rem .3rem;color:var(--text);text-decoration:none}html[lang="en"] .pg-lv a{grid-template-columns:9.4rem minmax(0,1fr) 5.6rem 7.6rem}
+.pg-lv a:hover{background:var(--ui-soft)}.pg-lv a b{font-weight:600}.pg-bar{height:8px;border-radius:4px;background:var(--border);overflow:hidden}.pg-bar i{display:block;height:100%;background:var(--ui);border-radius:4px}
+.pg-n,.pg-r{font-size:.88rem;color:var(--text-muted);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.pg-note{font-size:.85rem}
+@media(max-width:600px){.pg-sum{grid-template-columns:1fr 1fr}.pg-sum>:first-child{grid-column:1/-1}.pg-lv a,html[lang="en"] .pg-lv a{grid-template-columns:1fr auto;gap:.15rem .8rem}.pg-lv a b{grid-row:1}.pg-bar{grid-row:2;grid-column:1/-1;height:6px}.pg-n{grid-row:1;grid-column:2}.pg-r{grid-row:3;grid-column:1/-1;text-align:left}.pg-r:empty{display:none}}</style>`;
+    for (const lang of PAGE_LANGS) {
+      const en = lang.code === "en", v = langVariant("progress", lang), m = pgMeta[lang.code];
+      writeLangPage("progress", lang, localizePage(renderQuiz(lang, {
+        ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler
+        body: `${wbCss}${pgCss}${wbSwitch("progress", en)}<div id="pg-app" data-src="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}progress.js?v=${pgHash}" defer></script>`,
+        about: "",
+        schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+      }, v, "", null), lang, localizedPageIds));
+    }
+
     // /review/: 复习 › 错题 — every level's review list (site/review.js); the
     // questions are done on the practice pages (#review / #reviewlist).
     const RV_JS = fs.readFileSync(path.join(__dirname, "site", "review.js"), "utf-8");
@@ -6956,9 +7100,9 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     const rvHash = require("crypto").createHash("md5").update(RV_JS).digest("hex").slice(0, 8);
     const rvMeta = {
       en: { title: "Review — Your JLPT Mistakes, Word List and Grammar Cards", desc: "Everything to review on jpnotes.dev in one place: the practice questions you missed, by level and due date, plus your word list and grammar cards.", h1: "Review", crumb: "Review",
-        lead: "The practice questions you missed, by level — each comes back at growing intervals until you have it. Your word list, grammar cards and notes are in the tabs." },
+        lead: "Questions you missed. Each comes back until you have it." },
       zh: { title: "复习 - 错题、生词本、语法卡一页看完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法卡。", h1: "复习", crumb: "复习",
-        lead: "各级别练习里做错的题，按间隔提醒你再做一遍，直到真的会了。生词本、语法卡和笔记在上面的标签里。登录后在各设备同步。" },
+        lead: "做错的题会隔几天再来一遍，直到真的会了。" },
     };
     const rvCss = `<style>.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
     for (const lang of PAGE_LANGS) {
@@ -7597,6 +7741,8 @@ Each \`/lessonNN/\` page contains:
     // The home page is one bilingual page at /; there is no /zh/ copy of it, but
     // people trim a /zh/… address down to /zh/ and should not land on the 404.
     rules.push("/zh / 302", "/zh/ / 302");
+    // A level overview typed (or linked from its comments, whose ids are lower-case) as /n2/.
+    for (const l of ["5", "4", "3", "2", "1"]) for (const z of ["", "/zh"]) rules.push(`${z}/n${l} ${z}/N${l}/ 301`, `${z}/n${l}/ ${z}/N${l}/ 301`);
     if (rules.length > 2000) throw new Error(`_redirects: ${rules.length} rules, Cloudflare allows 2,000 static ones`);
     fs.writeFileSync(path.join(dist, "_redirects"), rules.join("\n") + "\n", "utf-8");
     // Pages say UTF-8 in the header too: Cloudflare sends a bare "text/html", and
@@ -7952,7 +8098,8 @@ body:not(.has-ai) .nav-tool-ai {
 .nav-header a { display: flex; align-items: center; color: inherit; text-decoration: none; }
 .nav-header .seal-mark { margin-right: .5rem; }
 #sidebar:not(.collapsed) .nav-tools { border-bottom: 1px solid var(--sidebar-border); }
-#sidebar .nav-scroll .sb-today { margin-top: .6rem; }
+#sidebar .nav-scroll > .sb-sec:first-child { margin-top: 0; border-top: 0; }
+#sidebar .sb-today.on { box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar.collapsed .nav-header { color: var(--text-strong); }
 html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden; pointer-events: none; }
 @media (max-width: 768px) {
@@ -8027,17 +8174,20 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-k { display: block; padding: .38rem 1.2rem; font-size: .84rem; font-weight: 600; line-height: 1.4; color: var(--sidebar-heading); text-decoration: none; }
 #sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
 #sidebar .sb-k.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
+#sidebar .sb-tag { margin-left: .5rem; padding: .1rem .4rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .64rem; font-style: normal; font-weight: 600; vertical-align: .08em; white-space: nowrap; }
 #sidebar .sb-panel .nav-group-wrap { display: none; }
-#sidebar .sb-panel .nav-group-wrap.here { display: block; margin-top: .4rem; border-top: 1px solid var(--sidebar-border, var(--border)); }
+#sidebar .sb-panel .nav-group-wrap.here { display: block; margin: 0 0 .4rem; }
+#sidebar .sb-panel .here:not(.expanded) .nav-group-items { display: block; }
+#sidebar .sb-panel .here:not(.expanded) .nav-group-items > :not(.active):not(.nav-sub) { display: none; }
+#sidebar .sb-k.in { color: var(--ui); }
 #sidebar .sb-chips { display: flex; flex-wrap: wrap; gap: .3rem; padding: .25rem 1rem .5rem 1.2rem; }
 #sidebar .sb-chips a { font-size: .72rem; padding: .22rem .55rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: 999px; color: var(--sidebar-text); text-decoration: none; }
 #sidebar .sb-chips a:hover { border-color: var(--ui); color: var(--sidebar-heading); }
 #sidebar .sb-chips a.on { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
 #sidebar .sb-row { padding-bottom: .2rem; }
 #sidebar .sb-row a { font-size: .78rem; padding: .28rem .7rem; }
-#sidebar .sb-link { display: block; padding: .5rem 1.2rem .4rem; font-size: .8rem; font-weight: 700; color: var(--sidebar-heading); text-decoration: none; }
+#sidebar .sb-link { display: block; padding: .38rem 1.2rem; font-size: .84rem; line-height: 1.4; font-weight: 600; color: var(--sidebar-heading); text-decoration: none; }
 #sidebar .sb-link:hover, #sidebar .sb-link.active { color: var(--ui); }
-#sidebar .sb-link + .nav-group-wrap { border-top: 1px solid var(--sidebar-border, var(--border)); }
 #sidebar .sb-grp { margin: .5rem 1rem .1rem 1.2rem; padding-top: .45rem; border-top: 1px dashed var(--sidebar-border, var(--border)); font-size: .7rem; font-weight: 600; line-height: 1.35; color: var(--sidebar-heading); opacity: .85; }
 #sidebar .nav-group-items > .sb-grp:first-child { margin-top: .15rem; padding-top: .1rem; border-top: 0; }
 #sidebar .nav-group-items .nav-item { padding-top: .22rem; padding-bottom: .22rem; }
@@ -8211,6 +8361,28 @@ pre code { background: none; padding: 0; }
 .next-step .ns-a:hover { border-color: var(--ui); background: var(--ui-soft); }
 .next-step .ns-a b { display: block; font-size: 1.02rem; }
 .next-step .ns-a span { display: block; font-size: .85rem; color: var(--text-muted); margin-top: .15rem; }
+/* The speaking prompts page: level buttons, one way to practise open at a time. */
+.pp-lv { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 1rem; }
+.pp-lv[hidden] { display: none; }
+.pp-lv span { margin-right: .3rem; font-size: .9rem; color: var(--text-muted); }
+.pp-lv button { min-width: 3rem; padding: .4rem .6rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: none; color: var(--text); font: 700 .88rem/1.2 system-ui, sans-serif; cursor: pointer; }
+.pp-lv button:hover { border-color: var(--ui); }
+@media (max-width: 480px) { .pp-lv span { flex-basis: 100%; } .pp-lv button { flex: 1; min-width: 0; } }
+.pp-lv [aria-pressed="true"] { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
+.lesson details.pp { margin: 0 0 .5rem; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); background: none; box-shadow: none; }
+.lesson details.pp > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .7rem; padding: .7rem 1rem; cursor: pointer; list-style: none; font-weight: 400; }
+.lesson details.pp > summary::-webkit-details-marker { display: none; }
+.lesson details.pp > summary::before { content: none; }
+.lesson details.pp > summary b { color: var(--text-strong); }
+.lesson details.pp > summary span { font-size: .88rem; color: var(--text-muted); }
+.lesson details.pp[open] > summary { color: var(--ui); }
+.lesson details.pp[open] > summary b { color: var(--ui); }
+.lesson details.pp > :not(summary) { margin-left: 1rem; margin-right: 1rem; }
+.lesson .pp pre.prompt, .lesson .pp pre.prompt code, .lesson .pp pre.prompt code span { font-family: inherit; }
+.pp pre.prompt { margin-top: 0; padding-top: 1rem; }
+.lesson details.pp:not(.pp-more) > summary { position: relative; flex-direction: column; padding-right: 6.5rem; }
+.pp .prompt-copy { top: 50%; right: .9rem; transform: translateY(-50%); padding: .35rem 1.1rem; background: var(--ui); border-color: var(--ui); color: var(--ui-on); font-weight: 700; }
+.pp-lvl, .pp-slot { color: var(--ui); font-weight: 600; }
 pre.prompt { position: relative; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.75; padding-top: 2.3rem; }
 pre.prompt code { font-family: inherit; font-size: inherit; white-space: inherit; }
 .prompt-copy { position: absolute; top: .45rem; right: .5rem; font: inherit; font-size: .8rem; line-height: 1.4; padding: .15rem .7rem; border-radius: 12px; border: 1px solid var(--border, #ccc); background: var(--card-bg, transparent); color: var(--ui); cursor: pointer; }
@@ -8292,17 +8464,23 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .quiz-cta .quiz-cta-more { margin: .8rem 0 0; font-size: .88rem; color: var(--text-muted); }
 .quiz-cta .quiz-cta-more a { display: inline; padding: 0; border-radius: 0; background: none; color: var(--link); font-weight: 400; text-decoration: underline; }
 .nav-hub { margin: .2rem .6rem .6rem; font-weight: 600; }
+/* The notice that our speaking practice is in development (speakDev()). */
+.sp-soon { margin: 1rem 0 1.4rem; padding: .9rem 1.1rem; border-left: 3px solid var(--ui); border-radius: var(--radius-sm); background: var(--ui-soft); }
+.sp-soon b { font-size: 1.05rem; color: var(--text-strong); }
+.sp-soon p { margin: .4rem 0 0; font-size: .94rem; line-height: 1.7; }
 /* A skill's pages (词汇, 语法): tabs under the breadcrumb. */
-.sk-tabs { display: flex; align-items: center; gap: .2rem; margin: .3rem 0 1.4rem; border-bottom: 1px solid var(--border); overflow-x: auto; scrollbar-width: none; }
+.sk-tabs { display: flex; width: fit-content; max-width: 100%; box-sizing: border-box; gap: 4px; margin: .4rem 0 1.5rem; padding: 4px; border: 1px solid var(--border); border-radius: 14px; background: var(--card-bg); overflow-x: auto; scrollbar-width: none; }
 .sk-tabs::-webkit-scrollbar { display: none; }
-.sk-tabs span { flex: none; margin-right: .5rem; font-size: .82rem; color: var(--text-muted); }
-.sk-tabs a { flex: none; padding: .5rem .8rem; font-size: .92rem; color: var(--text); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
-.sk-tabs a:hover { color: var(--ui); }
-@media (max-width: 768px) { .sk-tabs span { display: none; } .sk-tabs a { padding: .55rem .7rem; } }
-.sk-tabs a[aria-current] { color: var(--ui); font-weight: 700; border-bottom-color: var(--ui); }
+.sk-tabs a { flex: none; padding: .5rem 1.35rem; border-radius: 10px; font-size: 1.02rem; font-weight: 600; line-height: 1.5; color: var(--ui); text-decoration: none; white-space: nowrap; }
+.sk-tabs a:hover { background: var(--ui-soft); }
+.sk-tabs + .prev-next-top { display: none; }
+.sk-tabs a[aria-current] { background: var(--ui); color: var(--ui-on); }
+@media (max-width: 768px) { .sk-tabs { width: auto; } .sk-tabs a { flex: 1 0 auto; text-align: center; padding: .5rem .55rem; font-size: .95rem; } }
 .quiz-link a, .ov-quiz a { display: inline-block; padding: .35em .95em; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); text-decoration: none; font-size: .92em; }
 .quiz-link a:hover, .ov-quiz a:hover { background: var(--ui); color: var(--ui-on); }
 .ov-quiz { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 1.2rem; }
+@media (min-width: 1100px) { .ov-quiz { display: none; } }
+@media (max-width: 768px) { .ov-quiz { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .ov-quiz a { flex: none; } }
 .jp-progress { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin: 1rem 0; padding: .7rem 1rem; border: 1px solid var(--border); border-left: 3px solid var(--ui); border-radius: var(--radius); font-size: .92rem; color: var(--text-muted); }
 .jp-progress[hidden] { display: none; }
 .jp-progress a { color: var(--text-muted); }
@@ -8654,6 +8832,8 @@ ${darkRules('html.theme-dark')}
 .tc-pill:hover { border-color: var(--ui); }
 /* 生词本 entry (settings-modal.js wordsLink): icon + label; the phone bar shows the icon only */
 a.tc-words { display: inline-flex; align-items: center; gap: .3rem; text-decoration: none; color: inherit; }
+/* 复习 is in the open sidebar too (我的 → 错题复习): the top bar has it only while the sidebar is closed. */
+@media (min-width: 769px) { body:not(.sidebar-collapsed) #top-controls .tc-words:not(.tc-disc) { display: none; } }
 .m-words { text-decoration: none; }
 .m-words .tc-words-l { display: none; }
 .tc-pill input { margin: 0 .3rem 0 0; vertical-align: -1px; }

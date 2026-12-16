@@ -1334,5 +1334,2285 @@
         ]
       }
     ]
+  },
+  {
+    "id": "n1-dk-313",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "同時通訳では、話し手の言葉を聞きながら、ほぼ同時に訳していきます。そう説明すると、たいていの人は、耳に入った言葉を片端から別の言葉に置き換えていく作業を思い浮かべるようです。けれども、ブースの中で私がしているのは、むしろ待つことです。\n日本語から英語に訳す場面を考えてみてください。日本語では、文の最後まで聞かなければ、肯定なのか否定なのか、賛成なのか反対なのかがわかりません。「この案についてはさまざまなご意見があることを承知しておりますが」と始まった発言が、「進めます」で終わるのか「見送ります」で終わるのかによって、英語の文の組み立てはまるで違ってきます。かといって最後まで黙っていれば、次の文がもう始まってしまう。そこで通訳者は、話し手から数秒遅れてついていきながら、その数秒のあいだに、話の流れや話し手の立場から結論の見当をつけ、どちらに転んでも言い直さずに済む言い出し方を選んでいるのです。\n見当が外れることもあります。それでも聞き手の耳には、訳が途切れずに流れていくように聞こえなければなりません。私が若い通訳者に「訳す前に、その人の顔を見なさい」と言うのはそのためです。数秒先を読む手がかりは、言葉そのものよりも、その人がこの会議で何を守ろうとしているのかというところにあることが多いからです。",
+    "tr": {
+      "zh": "同声传译是一边听讲话人的话，一边几乎同时译出来。这么一说，大多数人想到的似乎是把听到的词一个接一个换成另一种语言。可是，我在同传箱里做的，其实更多是等待。\n请想想把日语译成英语的情形。日语不听到句末，就不知道是肯定还是否定、是赞成还是反对。一段发言以「关于这个方案，我们了解各方有不同意见，但是」开头，结尾是「推进」还是「暂缓」，英语句子的搭法就完全不同。可要是一直沉默到最后，下一句又已经开始了。所以译员会比讲话人慢几秒跟着走，在这几秒里根据话的走向和讲话人的立场推测结论，选一个不论结论往哪边走都不必改口的开头。\n推测也会落空。即便如此，在听众耳中，译文也必须听起来流畅不断。我对年轻译员说「翻译之前，先看那个人的脸」，就是这个缘故。因为预判几秒之后的线索，往往不在词句本身，而在于那个人想在这次会议上守住什么。",
+      "en": "In simultaneous interpreting, you translate almost at the same moment as you listen to the speaker. Put that way, most people seem to imagine a job of swapping each word that enters your ear for a word in another language. But what I actually do in the booth is, if anything, wait.\nThink of interpreting from Japanese into English. In Japanese you cannot tell whether a sentence is affirmative or negative, for or against, until you have heard it to the end. A remark that begins \"We are aware that there are various views on this proposal, but\" may end with \"we will proceed\" or \"we will hold off\", and the English sentence has to be built entirely differently depending on which. Yet if you stay silent until the end, the next sentence has already begun. So the interpreter follows a few seconds behind the speaker and, in those few seconds, guesses the conclusion from the flow of the talk and the speaker's position, choosing a way to begin that will not need correcting whichever way it goes.\nSometimes the guess is wrong. Even so, to the listeners the interpretation must sound as if it flows without a break. That is why I tell young interpreters, \"Before you interpret, look at the person's face.\" The clue for reading a few seconds ahead often lies less in the words themselves than in what that person is trying to protect at this meeting."
+    },
+    "questions": [
+      {
+        "q": "「むしろ待つことです」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「其实更多是等待」，是什么意思？",
+          "en": "The writer says \"if anything, wait\". What does this mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "話し手が話し終えるのを待ち、文全体を聞いてから訳し始めるということ。",
+          "耳に入った言葉を、一つずつ順番に別の言葉に置き換えていくということ。",
+          "数秒遅れて聞きながら結論を予測し、訳の出だしを選んでいるということ。",
+          "聞き手が訳の内容を理解するのを待ってから、次の文を訳すということ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「話し手から数秒遅れてついていきながら、その数秒のあいだに、話の流れや話し手の立場から結論の見当をつけ、どちらに転んでも言い直さずに済む言い出し方を選んでいる」\n推理：「待つ」不是等说完，而是落后几秒，在这几秒里推测结论、决定开头。",
+          "en": "Evidence: 「話し手から数秒遅れてついていきながら、その数秒のあいだに、話の流れや話し手の立場から結論の見当をつけ、どちらに転んでも言い直さずに済む言い出し方を選んでいる」\nReasoning: \"Waiting\" is not waiting for the end; it is staying a few seconds behind and using them to guess the conclusion and choose an opening."
+        },
+        "wrong": [
+          {
+            "zh": "文中说「最後まで黙っていれば、次の文がもう始まってしまう」，所以不能等到说完。",
+            "en": "The text says that waiting until the end means 「次の文がもう始まってしまう」."
+          },
+          {
+            "zh": "这是一般人的想象，笔者用「けれども」否定了它。",
+            "en": "That is what most people imagine; the writer rejects it with 「けれども」."
+          },
+          null,
+          {
+            "zh": "文中没有说要等听众理解，反而要求译文「途切れずに流れていく」。",
+            "en": "Nothing says to wait for listeners; the interpretation must 「途切れずに流れていく」."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、日本語から英語に訳すとき、なぜ困難が生じるのか。",
+        "tr": {
+          "zh": "根据作者的说法，把日语译成英语时为什么会有困难？",
+          "en": "According to the writer, why is interpreting from Japanese into English difficult?"
+        },
+        "difficulty": 2,
+        "options": [
+          "通訳者はブースの中にいて、話し手の顔がよく見えないことが多いから。",
+          "日本語の発言は英語より長くなりがちで、数秒では訳しきれないから。",
+          "日本語を話す人は、賛成か反対かをはっきり言わないことが多いから。",
+          "文末まで聞かないと発言の向きがわからず、英文の形が決まらないから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「日本語では、文の最後まで聞かなければ、肯定なのか否定なのか、賛成なのか反対なのかがわかりません」「英語の文の組み立てはまるで違ってきます」\n推理：结论在句末，而英语句子的搭法取决于结论，所以难以开口。\n容易错：「はっきり言わない」是一般印象，文中说的是语序。",
+          "en": "Evidence: 「日本語では、文の最後まで聞かなければ、肯定なのか否定なのか、賛成なのか反対なのかがわかりません」「英語の文の組み立てはまるで違ってきます」\nReasoning: The stance comes at the end, and the English sentence depends on it.\nTrap: \"Japanese speakers are vague\" is a common belief; the text is about word order."
+        },
+        "wrong": [
+          {
+            "zh": "文中反而让译员去看讲话人的脸，没有说看不见。",
+            "en": "The writer tells interpreters to look at the speaker's face; nothing says they can't see it."
+          },
+          {
+            "zh": "文中没有比较日语和英语发言的长短。",
+            "en": "The text never compares the length of Japanese and English remarks."
+          },
+          {
+            "zh": "文中说的是要听到句末才知道，不是说话人不明说。",
+            "en": "The text says the stance comes at the end, not that speakers avoid stating it."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者が若い通訳者に「訳す前に、その人の顔を見なさい」と言うのはなぜか。",
+        "tr": {
+          "zh": "作者为什么对年轻译员说「翻译之前，先看那个人的脸」？",
+          "en": "Why does the writer tell young interpreters \"Before you interpret, look at the person's face\"?"
+        },
+        "difficulty": 3,
+        "options": [
+          "表情をよく見ておけば、見当が外れたときにも言い直さずに済むから。",
+          "話し手がその会議で譲れないものが、次の展開を予想するよりどころになるから。",
+          "顔を見ていれば、聞き手に訳が途切れていないと思わせられるから。",
+          "話し手の表情のほうが、言葉よりも正確に発言の意味を伝えるから。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「数秒先を読む手がかりは、言葉そのものよりも、その人がこの会議で何を守ろうとしているのかというところにあることが多いからです」\n推理：「何を守ろうとしているのか」＝「何を大事にしているか」，「数秒先を読む手がかり」＝「先の展開を読むよりどころ」。",
+          "en": "Evidence: 「数秒先を読む手がかりは、言葉そのものよりも、その人がこの会議で何を守ろうとしているのかというところにあることが多いからです」\nReasoning: What the speaker is trying to protect is the clue for predicting what comes next."
+        },
+        "wrong": [
+          {
+            "zh": "文中承认「見当が外れることもあります」，看脸是为了预判，不是让人不必改口。",
+            "en": "The writer admits 「見当が外れることもあります」; the face helps guessing, it doesn't remove corrections."
+          },
+          null,
+          {
+            "zh": "「途切れずに」是对译文的要求，和看脸的理由不是一回事。",
+            "en": "Sounding unbroken is a requirement on the output, not the reason for looking at the face."
+          },
+          {
+            "zh": "文中说的是线索在于对方想守住什么，不是表情比语言更准确。",
+            "en": "The clue is what the speaker wants to protect, not that faces are more accurate than words."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-314",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "山の持ち主に案内されて、杉林に入った。昼前だというのに、林の中は夕方のように薄暗い。まっすぐに伸びた幹が隙間なく並び、見上げても空はわずかしか見えない。足もとには草一本なく、むき出しの土に枯れ枝が散らばっているだけだった。ときおり、どこかで乾いた枝の折れる音がした。\n人の手が入らない森こそ、自然のままの健全な森だ。私は漠然とそう思っていた。だが、この林はそもそも自然にできたものではない。戦後、木材の需要を見込んで、全国の山に杉や檜が植えられた。苗は、育つ途中で枯れるものを見越して密に植えられ、成長に合わせて間引く、つまり間伐することが前提になっていた。ところが、安い輸入材に押されて国産材の値が下がると、手間をかけても採算が合わなくなり、間伐されないまま放置された林が各地に残った。\n間伐されない林では、木々が光を奪い合い、幹ばかりが細く伸びて、根は浅くなる。地面に光が届かないから下草も育たず、雨が降れば表土が流されていく。斜面のあちこちで、木の根が地面から浮き上がっているのが見えた。案内してくれた人は、「放っておいたら森に戻る、というわけにはいかないんですよ」と言った。人が植えた林は、人が手を入れ続けることで、はじめて森として立っていられるのだという。手つかずであることと健全であることを、私はいつのまにか同じものと考えていたらしい。",
+    "tr": {
+      "zh": "在山林主人的带领下，我走进了一片杉树林。明明还不到中午，林子里却像傍晚一样昏暗。笔直的树干密密地排着，抬头也只能看到一点点天空。脚下寸草不生，裸露的泥土上只散落着枯枝。不时从什么地方传来干树枝折断的声音。\n没有人插手的森林才是保持自然的健康森林——我一直模模糊糊地这么想。可是，这片林子本来就不是自然形成的。战后，人们预计木材需求会增长，在全国的山上种下了杉树和桧树。树苗是考虑到生长途中会有枯死的而种得很密，前提是要随着生长把树间掉，也就是间伐。然而，国产木材被便宜的进口木材挤压，价格下跌，花了功夫也不划算，于是各地留下了许多没有间伐、被弃之不管的林子。\n不间伐的林子里，树木互相争夺阳光，只有树干又细又高地往上长，根却扎得很浅。光照不到地面，林下的草也长不起来，一下雨，表层土壤就被冲走。斜坡上到处可以看到树根从地面露了出来。带路的人说：「可不是放着不管就能变回森林的。」他说，人种下的林子，只有人持续打理，才能作为森林立得住。看来我不知不觉中，把「没被人动过」和「健康」当成了一回事。",
+      "en": "The owner of the mountain took me into a cedar plantation. Though it was not yet noon, inside it was as dim as evening. Straight trunks stood packed together, and looking up I could see only scraps of sky. Not a blade of grass grew underfoot; there were only dead twigs scattered over bare soil. Now and then, somewhere, a dry branch snapped.\nA forest untouched by human hands is a natural, healthy forest: that was my vague belief. But this plantation was never natural in the first place. After the war, expecting demand for timber, people planted cedar and cypress on mountains all over Japan. The seedlings were planted densely, allowing for those that would die along the way, on the assumption that they would be thinned out as they grew. But when cheap imported timber pushed down the price of domestic wood, the work no longer paid, and plantations left unthinned remained all over the country.\nIn an unthinned plantation the trees fight over the light; only their trunks shoot up, thin, and their roots stay shallow. With no light reaching the ground, no undergrowth grows, and when it rains the topsoil washes away. All over the slope I could see roots lifted out of the ground. \"It's not as if it turns back into a forest if you leave it alone,\" my guide said. A plantation that people planted, he explained, can stand as a forest only if people keep tending it. Somewhere along the way, it seems, I had come to treat \"untouched\" and \"healthy\" as the same thing."
+    },
+    "questions": [
+      {
+        "q": "筆者が入った林の中が暗かったのはなぜか。",
+        "tr": {
+          "zh": "作者走进的林子里为什么很暗？",
+          "en": "Why was it dark inside the plantation the writer entered?"
+        },
+        "difficulty": 2,
+        "options": [
+          "杉や檜は葉が厚く、ほかの木より光を通しにくい種類だから。",
+          "多めに植えられた木が間引かれずに育ち、日の光をさえぎっているから。",
+          "下草が育たないため、地面が黒っぽい土のまま残っているから。",
+          "木材にするため、持ち主が枝を切らずにそのままにしているから。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「苗は、育つ途中で枯れるものを見越して密に植えられ」「間伐されないまま放置された林」「木々が光を奪い合い」\n推理：种得密，又没有间伐，树木挤在一起挡住阳光，所以林中昏暗。",
+          "en": "Evidence: 「苗は、育つ途中で枯れるものを見越して密に植えられ」「間伐されないまま放置された林」「木々が光を奪い合い」\nReasoning: Planted densely and never thinned, the trees crowd together and block the light."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有谈杉、桧的叶子性质，原因是没间伐。",
+            "en": "The text says nothing about the leaves of cedar or cypress; the cause is the lack of thinning."
+          },
+          null,
+          {
+            "zh": "因果颠倒：是光照不到，下草才长不起来。",
+            "en": "Cause and effect reversed: no light reaches the ground, so no undergrowth grows."
+          },
+          {
+            "zh": "文中说的是没有间伐（把树间掉），不是不修枝。",
+            "en": "The text is about trees not being thinned, not about branches being left on."
+          }
+        ]
+      },
+      {
+        "q": "「放っておいたら森に戻る、というわけにはいかない」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「可不是放着不管就能变回森林的」，是什么意思？",
+          "en": "What does \"It's not as if it turns back into a forest if you leave it alone\" mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "人が植えた林は、手入れをやめても自然の森にはならず、むしろ弱っていくということ。",
+          "手入れをしても採算が合わないので、林は結局放っておかれてしまうということ。",
+          "自然の森は人の手を必要としないので、木を植えること自体を避けるべきだということ。",
+          "放置された林を元に戻すには、植えた杉や檜を全部切る必要があるということ。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「人が植えた林は、人が手を入れ続けることで、はじめて森として立っていられる」，以及前文「根は浅くなる」「表土が流されていく」\n推理：放着不管不会自然变成森林，反而根浅、土流失，越来越弱。",
+          "en": "Evidence: 「人が植えた林は、人が手を入れ続けることで、はじめて森として立っていられる」 and before it 「根は浅くなる」「表土が流されていく」\nReasoning: Left alone, a plantation does not become a natural forest; it weakens, with shallow roots and lost soil."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "这是林子被弃置的原因，不是这句话的意思。",
+            "en": "That is why plantations were abandoned, not what the remark means."
+          },
+          {
+            "zh": "文中没有主张不该种树。",
+            "en": "The text never argues against planting trees."
+          },
+          {
+            "zh": "文中没有说要全部砍掉，说的是要持续打理。",
+            "en": "The text never says all the trees must be cut; it says they need ongoing care."
+          }
+        ]
+      },
+      {
+        "q": "筆者がこの林を訪れて気づいたことは何か。",
+        "tr": {
+          "zh": "作者走访这片林子后意识到了什么？",
+          "en": "What did the writer realize from visiting the plantation?"
+        },
+        "difficulty": 2,
+        "options": [
+          "人の手が加わっていないことが、森が健やかであることを意味するとは限らない。",
+          "戦後に植えられた杉や檜は質が悪く、国産材として価値が低いということ。",
+          "森を健全に保つには、できるだけ人が立ち入らないようにすることが大切だ。",
+          "間伐が行われなくなったのは、輸入材の量を減らせば解決する問題だ。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「手つかずであることと健全であることを、私はいつのまにか同じものと考えていたらしい」\n推理：作者原以为没人动过＝健康，参观后发现两者并不相同。\n容易错：「人が入らないようにする」是作者以前的看法。",
+          "en": "Evidence: 「手つかずであることと健全であることを、私はいつのまにか同じものと考えていたらしい」\nReasoning: He had equated untouched with healthy and found they are not the same.\nTrap: Keeping people out is the view he held before."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "价格下跌是因为进口木材，文中没有说木材质量差。",
+            "en": "Prices fell because of imports; the text never says the wood is poor."
+          },
+          {
+            "zh": "这是作者原来的想法，参观后被推翻了。",
+            "en": "That was the writer's earlier belief, which the visit overturned."
+          },
+          {
+            "zh": "文中没有提出减少进口木材的办法。",
+            "en": "The text proposes no cut in imports."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-315",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "新しいスナック菓子の試作品を、社内外の百人に食べてもらったことがある。五段階で評価してもらうと、平均は三・八。上司は「悪くない数字だ」と満足そうだったが、私は採点票を一枚ずつめくりながら、嫌な予感がしていた。「五」をつけた人が、ほとんどいなかったのである。\n食品の開発では、多くの人の好みを集めて、その真ん中を狙うのが定石とされる。塩気が強すぎるという声があれば控え、物足りないという声があれば足す。試作を重ねるたびに、私たちは点数の推移を表にして確かめた。そうして調整を重ねるほど点数は上がり、文句は減っていく。だが、文句が出ないことと、また買いたくなることとは別の話だ。誰にも嫌われない味は、誰にとっても一番ではない味でもある。あの菓子は、発売から一か月ほどはよく売れたものの、二度目に手に取る人が少なく、一年もたたずに店頭から消えた。\nそれ以来、私は平均点よりも、点数の散らばり方を見るようになった。「一」と「五」が両方いる試作品は扱いにくいが、少なくとも誰かの一番になる見込みがある。同じ商品でも、地域によってだしの味を変えたカップ麺が昔から売られているのも、似た考え方だろう。一つの「みんなの好み」があると思い込むから、私たちは真ん中を探してしまう。実際の好みは、平均のまわりに集まっているのではなく、いくつもの山に分かれているのかもしれない。",
+    "tr": {
+      "zh": "我曾经请公司内外一百个人试吃一款新零食的样品。按五档打分，平均是三点八分。上司说「数字不错」，看起来很满意，我却一张张翻着评分表，心里有种不好的预感——几乎没有人打「五」分。\n在食品开发中，收集众多人的口味、瞄准正中间，被视为常规做法。有人说太咸就减盐，有人说不够味就加。每做一版样品，我们都把分数的变化做成表格来核对。这样一次次调整，分数越来越高，抱怨越来越少。可是，没人抱怨和让人想再买，是两回事。谁都不讨厌的味道，也是对谁来说都不是最爱的味道。那款零食上市后头一个月左右卖得不错，可再次买它的人很少，不到一年就从货架上消失了。\n从那以后，我比起平均分，更看分数的分布。既有人打「一」又有人打「五」的样品不好处理，但至少有成为某个人最爱的希望。同一款杯面，很早就有按地区改变汤底口味来卖的，大概也是类似的想法。正因为我们认定存在一个「大家的口味」，才会去找正中间。实际的口味，也许并不聚在平均值周围，而是分成了好几座山峰。",
+      "en": "I once had a hundred people, inside and outside the company, try a prototype of a new snack. Rated on a five-point scale, it averaged 3.8. My boss, saying the figure wasn't bad, looked pleased, but as I leafed through the score sheets one by one I had a bad feeling: hardly anyone had given it a five.\nIn food development, the standard approach is to gather many people's tastes and aim for the middle. If people say it is too salty, you cut back; if they say it lacks something, you add. With each new prototype we charted the scores to check their progress. The more you adjust, the higher the scores go and the fewer the complaints. But drawing no complaints and making people want to buy it again are different things. A taste nobody dislikes is also a taste that is nobody's favourite. That snack sold well for about a month after launch, but few people picked it up a second time, and within a year it had vanished from the shelves.\nSince then I look less at the average than at how the scores are spread. A prototype that gets both ones and fives is hard to handle, but at least it has a chance of being someone's favourite. That cup noodles have long been sold with a different broth for different regions probably comes from a similar idea. It is because we assume there is one \"everyone's taste\" that we go looking for the middle. Real tastes may not cluster around the average at all, but split into several peaks."
+    },
+    "questions": [
+      {
+        "q": "筆者が「嫌な予感がしていた」のはなぜか。",
+        "tr": {
+          "zh": "作者为什么「心里有种不好的预感」？",
+          "en": "Why did the writer have a bad feeling?"
+        },
+        "difficulty": 2,
+        "options": [
+          "百人という人数では少なすぎて、評価が当てにならないと思ったから。",
+          "平均点は悪くなかったが、強く気に入った人がほとんどいなかったから。",
+          "上司が平均点に満足せず、作り直しを命じるだろうと思ったから。",
+          "塩気が強すぎるという意見が多く、調整が必要だと思ったから。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「平均は三・八」「「五」をつけた人が、ほとんどいなかったのである」\n推理：平均分不差，但几乎没人打最高分，即没有人特别喜欢——这正是后来卖不动的原因。",
+          "en": "Evidence: 「平均は三・八」「「五」をつけた人が、ほとんどいなかったのである」\nReasoning: The average was fine, but almost no one loved it, which is why it later failed."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有怀疑人数是否够。",
+            "en": "The writer never doubts the number of testers."
+          },
+          null,
+          {
+            "zh": "正相反：上司「満足そうだった」。",
+            "en": "The opposite: the boss 「満足そうだった」."
+          },
+          {
+            "zh": "「塩気が強すぎる」是一般调整的例子，不是这次的预感来源。",
+            "en": "The salt comment is a general example of adjusting, not the cause here."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、好みの真ん中を狙って調整を重ねると、どうなりやすいか。",
+        "tr": {
+          "zh": "根据作者的说法，瞄准口味的正中间反复调整，容易出现什么结果？",
+          "en": "According to the writer, what tends to happen when you keep adjusting toward the middle of people's tastes?"
+        },
+        "difficulty": 2,
+        "options": [
+          "点数はあまり上がらないが、長く買い続けてくれる人が増える。",
+          "不満は少なくなるが、繰り返し買いたいと思われる味にはなりにくい。",
+          "塩気を控えることになるので、どの地域でも同じ薄い味になる。",
+          "不満の声が減るので、発売後も長いあいだ売れ続ける商品になる。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「調整を重ねるほど点数は上がり、文句は減っていく。だが、文句が出ないことと、また買いたくなることとは別の話だ」\n推理：「文句は減る」＝不满变少；「また買いたくなる」不一定＝不容易让人想回购。",
+          "en": "Evidence: 「調整を重ねるほど点数は上がり、文句は減っていく。だが、文句が出ないことと、また買いたくなることとは別の話だ」\nReasoning: Complaints fall, but that does not make people want to buy again."
+        },
+        "wrong": [
+          {
+            "zh": "正相反：分数会上升，回购的人却少。",
+            "en": "The opposite: scores rise, but few people buy again."
+          },
+          null,
+          {
+            "zh": "文中没有说味道会变淡、各地一样。",
+            "en": "The text never says the taste becomes bland or uniform."
+          },
+          {
+            "zh": "那款零食「一年もたたずに店頭から消えた」。",
+            "en": "That snack 「一年もたたずに店頭から消えた」."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が述べていることに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者在文中所述的是哪一项？",
+          "en": "Which agrees with what the writer says?"
+        },
+        "difficulty": 3,
+        "options": [
+          "人々の好みは一つの中心に集まるとは限らず、いくつかに分かれていることもある。",
+          "評価が大きく分かれる試作品は扱いにくいので、早めに候補から外したほうがよい。",
+          "地域によってだしの味を変えれば、どのような商品でも必ず売れるようになる。",
+          "平均点を上げるためには、低い点をつけた人の意見をまず聞くべきである。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「実際の好みは、平均のまわりに集まっているのではなく、いくつもの山に分かれているのかもしれない」\n推理：「平均のまわりに集まっていない」＝不一定集中在一个中心；「いくつもの山」＝分成几块。",
+          "en": "Evidence: 「実際の好みは、平均のまわりに集まっているのではなく、いくつもの山に分かれているのかもしれない」\nReasoning: Tastes need not gather around one centre; they may split into several peaks."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "正相反：作者认为这种样品「誰かの一番になる見込みがある」。",
+            "en": "The opposite: such a prototype 「誰かの一番になる見込みがある」."
+          },
+          {
+            "zh": "「必ず」太绝对；杯面只是作为类似想法举的例子。",
+            "en": "「必ず」 is too strong; the noodles are only an example of a similar idea."
+          },
+          {
+            "zh": "作者的意思是不要只看平均分，并非要提高平均分。",
+            "en": "The writer's point is not to rely on the average, not how to raise it."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-316",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "伯父の葬儀で、弔辞を読むことになった。松江に生まれ、一度も故郷を離れなかった伯父は、何かしてもらうと必ず「だんだん」と言った。出雲地方の言葉で、ありがとうという意味である。\n原稿を書き始めて、私はすぐにつまずいた。伯父がどんな人だったかを伝えようとすると、あの「だんだん」に触れないわけにはいかない。けれども参列者の中には、遠方から来る伯父の仕事仲間もいる。その人たちにもわかるようにと考えて、私は「いつも『ありがとう』と言う人でした」と書いた。読み返して、何かが抜け落ちたと感じた。文としては何の問題もないのに、そこに伯父がいない。\n意味は同じはずである。だが、伯父の「だんだん」は、言葉というより声だった。少しうつむいて、語尾をのばすように言う。新聞を取ってきてやったときも、入院先で水を飲ませたときも、同じ調子だった。「ありがとう」と書いた途端、その声が聞こえなくなった。標準語に置き換えられるのは辞書に載っている意味までで、伯父が長い年月をかけてあの言葉にしみこませたものは、置き換えようがなかったのだ。\n結局、私は原稿を「だんだん」に戻し、すぐ後に短く意味を添えた。当日、声が震えないよう気をつけながらその箇所を読んだとき、仕事仲間たちの並ぶ席で、何人かが小さくうなずくのが見えた。遠くから来た人たちにも、何かは届いたのだと思う。",
+    "tr": {
+      "zh": "我要在伯父的葬礼上读悼词。伯父生在松江，一辈子没离开过家乡，别人帮他做点什么，他一定会说「だんだん」。这是出云地区的方言，意思是谢谢。\n一开始写稿，我就卡住了。要讲伯父是个什么样的人，就不能不提那句「だんだん」。可是来吊唁的人里，也有从远方赶来的伯父的同事。为了让他们也听得懂，我写下了「他是个总把『谢谢』挂在嘴边的人」。重读一遍，觉得漏掉了什么。句子本身毫无问题，可伯父不在里面。\n意思应该是一样的。可是，伯父的「だんだん」与其说是一个词，不如说是一种声音。他微微低着头，把尾音拖长着说。我替他把报纸拿来时，在医院喂他喝水时，都是同一个腔调。写下「谢谢」的那一刻，那个声音就听不见了。能换成标准语的，只到词典上写的意思为止；伯父花了漫长岁月渗进那个词里的东西，是没法替换的。\n最后，我把稿子改回「だんだん」，紧接着简短地加上了意思。当天，我努力不让声音发抖，念到那里时，我看到伯父的同事们坐的那几排，有几个人轻轻点头。我想，对远道而来的人们，也有些什么传达到了。",
+      "en": "I was to read the eulogy at my uncle's funeral. Born in Matsue and never once leaving his hometown, my uncle always said \"dandan\" when someone did something for him. It is a word of the Izumo region meaning \"thank you\".\nAs soon as I began the draft I stumbled. To convey what kind of man he was, I could not avoid that \"dandan\". But among the mourners would be colleagues of his coming from far away. Thinking they should be able to follow too, I wrote, \"He was a man who always said 'thank you'.\" Reading it back, I felt something had dropped out. There was nothing wrong with the sentence, yet my uncle was not in it.\nThe meaning should have been the same. But my uncle's \"dandan\" was less a word than a voice. He would say it with his head slightly lowered, drawing out the end. It was the same tone when I fetched his newspaper and when I gave him water in hospital. The moment I wrote \"thank you\", I could no longer hear that voice. Standard Japanese could replace only the meaning in the dictionary; what he had steeped into the word over long years could not be replaced.\nIn the end I put \"dandan\" back into the draft and added its meaning briefly right after. When I read that part on the day, trying to keep my voice from shaking, I saw a few people nod slightly in the rows where his colleagues sat. I think something reached even those who had come from far away."
+    },
+    "questions": [
+      {
+        "q": "筆者が最初、原稿に「ありがとう」と書いたのはなぜか。",
+        "tr": {
+          "zh": "作者一开始为什么在稿子里写「谢谢」？",
+          "en": "Why did the writer at first write \"thank you\" in the draft?"
+        },
+        "difficulty": 1,
+        "options": [
+          "弔辞では方言を使わないのが決まりだと、筆者が考えていたから。",
+          "出雲地方の言葉を知らない参列者にも、通じるようにしたかったから。",
+          "「だんだん」の正確な意味を、筆者自身がよく知らなかったから。",
+          "伯父が、人前では標準語で話すことを大切にしていたから。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「参列者の中には、遠方から来る伯父の仕事仲間もいる。その人たちにもわかるようにと考えて」\n推理：从远方来的同事可能听不懂方言，所以先换成了「ありがとう」。",
+          "en": "Evidence: 「参列者の中には、遠方から来る伯父の仕事仲間もいる。その人たちにもわかるようにと考えて」\nReasoning: Colleagues from afar might not know the dialect word, so he swapped it for 「ありがとう」."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有提到这样的规矩。",
+            "en": "No such rule is mentioned."
+          },
+          null,
+          {
+            "zh": "作者在第一段就解释了这个词的意思。",
+            "en": "The writer explains the word's meaning in the first paragraph."
+          },
+          {
+            "zh": "伯父一辈子没离开家乡，总说「だんだん」，文中没有这层意思。",
+            "en": "The uncle always said 「だんだん」; nothing suggests he valued standard Japanese."
+          }
+        ]
+      },
+      {
+        "q": "「何かが抜け落ちた」とあるが、何が抜け落ちたと筆者は感じたのか。",
+        "tr": {
+          "zh": "文中说「漏掉了什么」，作者觉得漏掉的是什么？",
+          "en": "The writer felt \"something had dropped out\". What did he feel was missing?"
+        },
+        "difficulty": 3,
+        "options": [
+          "故郷の言葉で弔辞を読んでほしいという、生前の伯父から託された願い。",
+          "「ありがとう」という言葉が持っている、辞書に書かれたとおりの意味。",
+          "遠方から来た仕事仲間に対して伯父が抱いていた、深い感謝の気持ち。",
+          "伯父がその言葉を言うときの声の調子や、長年の暮らしがそこに残したもの。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「伯父の「だんだん」は、言葉というより声だった」「伯父が長い年月をかけてあの言葉にしみこませたもの」\n推理：丢掉的是说话的声音、腔调，以及多年渗进这个词的东西，不是意思本身。\n容易错：「辞書に載っている意味」恰恰是能保留的。",
+          "en": "Evidence: 「伯父の「だんだん」は、言葉というより声だった」「伯父が長い年月をかけてあの言葉にしみこませたもの」\nReasoning: What was lost was his tone and what years had put into the word, not its meaning.\nTrap: The dictionary meaning is exactly what survived."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有伯父生前的这种嘱托。",
+            "en": "The uncle never asked for this."
+          },
+          {
+            "zh": "正相反：词典上的意思是能替换的部分，没有丢。",
+            "en": "The opposite: the dictionary meaning is the part that could be carried over."
+          },
+          {
+            "zh": "文中没有谈伯父对同事的感谢。",
+            "en": "The text says nothing about his gratitude to colleagues."
+          },
+          null
+        ]
+      },
+      {
+        "q": "この文章の内容に合うのはどれか。",
+        "tr": {
+          "zh": "符合本文内容的是哪一项？",
+          "en": "Which agrees with the passage?"
+        },
+        "difficulty": 2,
+        "options": [
+          "弔辞では、参列者の誰もが意味をわかる言葉を選ぶことが何より大切だ。",
+          "方言の言葉は、意味を添えないかぎり、遠方の人には何ひとつ伝わらない。",
+          "方言を標準語に言い換えても、その人の言葉が持っていた響きまでは移せない。",
+          "「だんだん」は、「ありがとう」よりも深い感謝を表す特別な言葉だ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「標準語に置き換えられるのは辞書に載っている意味までで、伯父が長い年月をかけてあの言葉にしみこませたものは、置き換えようがなかったのだ」\n推理：能换的只是意思；伯父说这个词时的声音与积累，换成标准语就没了。",
+          "en": "Evidence: 「標準語に置き換えられるのは辞書に載っている意味までで、伯父が長い年月をかけてあの言葉にしみこませたものは、置き換えようがなかったのだ」\nReasoning: Only the meaning carries over; the voice and years behind the word do not."
+        },
+        "wrong": [
+          {
+            "zh": "作者最后改回了方言，并非把听懂放在首位。",
+            "en": "He went back to the dialect word, so clarity was not his first concern."
+          },
+          {
+            "zh": "太绝对；作者只是觉得「何かは届いた」。",
+            "en": "Too strong; he only says 「何かは届いた」."
+          },
+          null,
+          {
+            "zh": "作者说「意味は同じはずである」，差别在伯父的声音，不在词义深浅。",
+            "en": "He says 「意味は同じはずである」; the difference is his uncle's voice, not depth of meaning."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-317",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "退屈とは何かと問われれば、多くの人は「することがない状態」と答えるだろう。だが、私がこれまでで最もひどい退屈を味わったのは、することが山ほどある日だった。締め切りの迫った原稿を前にして、書く気も起きず、かといって休む気にもなれず、私は一日じゅう、ニュースを開いては閉じ、メールを見ては閉じしていた。コーヒーを三杯いれ、机の上を二度片づけた。手もとには刺激がいくらでもあった。足りないものは何もなかったのである。\nそう考えると、退屈とは何かが欠けていることではなく、注意がどこにも着地できずにいる状態だと言ったほうが実情に近い。目の前のものに関心が向かず、かといって他に向かう先もない。だから、刺激を足せば片づくとは限らない。むしろ、刺激を次々に取り替えることは、注意をいっそう落ち着かなくさせ、退屈を長引かせることさえある。あの日の私がそうだった。\n子どものころ、雨の日の午後に、することがなくて窓の外ばかり眺めていたことがある。テレビは父が見ていたし、家にある本はもう読み尽くしていた。退屈でたまらなかったはずなのに、ガラスを伝う雨粒の速さが一粒ずつ違うことに気づくと、どれが先に下まで着くかを夢中で見比べていた。あのとき私を退屈から連れ出したのは、新しい何かではなかった。とうに見飽きていたはずの窓に、注意がふと引っかかった、その一瞬だったのである。",
+    "tr": {
+      "zh": "如果被问到无聊是什么，很多人会回答「无事可做的状态」。可是，我至今尝过的最严重的无聊，是在一个有一大堆事要做的日子。面对截稿日期迫近的稿子，我既提不起劲写，又没心思休息，一整天都在打开新闻又关上、查看邮件又关上。泡了三杯咖啡，收拾了两次桌子。手边的刺激要多少有多少。什么都不缺。\n这样想来，与其说无聊是缺了什么，不如说是注意力无处落脚的状态，这更接近实际情况。对眼前的东西提不起兴趣，可又没有别的去处。所以，增加刺激未必能解决问题。倒不如说，一个接一个地更换刺激，会让注意力更加不安定，甚至让无聊拖得更久。那一天的我就是这样。\n小时候，有一个下雨天的午后，我无事可做，一直望着窗外。电视被父亲占着，家里的书也早已读遍了。本该无聊得不行，可一发现顺着玻璃流下的雨滴每一颗速度都不一样，我就入迷地比较起哪一颗先到底。那时把我从无聊中带出来的，并不是什么新东西。而是注意力忽然被那扇早该看腻了的窗户勾住的那一瞬间。",
+      "en": "Ask people what boredom is, and most will say \"having nothing to do\". But the worst boredom I have ever felt came on a day when I had mountains to do. Faced with a manuscript whose deadline was close, I had no will to write and no heart to rest, and all day I kept opening the news and closing it, checking my mail and closing it. I made three cups of coffee and tidied my desk twice. Stimulation was everywhere within reach. Nothing was lacking.\nSeen this way, it is closer to the truth to say that boredom is not a lack of something but a state in which attention cannot land anywhere. It does not turn to what is in front of you, and it has nowhere else to go. So adding stimulation does not necessarily settle it. If anything, swapping one stimulus for another unsettles attention further and can even prolong the boredom. That is what I was like that day.\nAs a child, one rainy afternoon, I had nothing to do and just stared out of the window. My father had the television, and I had read every book in the house. I must have been bored stiff, yet once I noticed that each raindrop ran down the glass at a different speed, I was absorbed in comparing which would reach the bottom first. What led me out of boredom then was nothing new. It was the moment my attention suddenly caught on a window I should long since have tired of."
+    },
+    "questions": [
+      {
+        "q": "筆者が「足りないものは何もなかった」と述べているのは、何を示すためか。",
+        "tr": {
+          "zh": "作者说「什么都不缺」，是为了说明什么？",
+          "en": "What does the writer mean to show by saying \"Nothing was lacking\"?"
+        },
+        "difficulty": 2,
+        "options": [
+          "退屈は、することや刺激がないから起こるとは限らないということ。",
+          "刺激が多すぎると、それだけで疲れて何もできなくなること。",
+          "締め切りが迫ると、かえって仕事がはかどるものだということ。",
+          "することが多い日ほど、時間が早く過ぎるように感じること。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「最もひどい退屈を味わったのは、することが山ほどある日だった」「手もとには刺激がいくらでもあった」\n推理：事情和刺激都不缺却最无聊，说明「无事可做＝无聊」这个一般看法不对。",
+          "en": "Evidence: 「最もひどい退屈を味わったのは、することが山ほどある日だった」「手もとには刺激がいくらでもあった」\nReasoning: He had plenty to do and plenty of stimulation, yet was most bored, so boredom is not simply having nothing."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有说因刺激太多而疲惫。",
+            "en": "Nothing says too much stimulation tired him out."
+          },
+          {
+            "zh": "正相反：作者那天「書く気も起きず」。",
+            "en": "The opposite: that day he 「書く気も起きず」."
+          },
+          {
+            "zh": "文中没有谈时间过得快慢。",
+            "en": "The text says nothing about time passing quickly."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、刺激を足しても退屈が片づくとは限らないのはなぜか。",
+        "tr": {
+          "zh": "根据作者的说法，为什么增加刺激未必能解决无聊？",
+          "en": "According to the writer, why does adding stimulation not necessarily cure boredom?"
+        },
+        "difficulty": 2,
+        "options": [
+          "刺激を次々に替えると、注意がますます一つのところに定まらなくなるから。",
+          "人によって退屈の感じ方が違い、効き目のある刺激もそれぞれ異なるから。",
+          "刺激が多いと、目の前の仕事をいつまでも後回しにしてしまうから。",
+          "新しい刺激を足しても、注意がそれに向くまでに長い時間がかかるから。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「刺激を次々に取り替えることは、注意をいっそう落ち着かなくさせ、退屈を長引かせることさえある」\n推理：「注意をいっそう落ち着かなくさせ」＝注意力更难定在一处，所以加刺激不一定有用。",
+          "en": "Evidence: 「刺激を次々に取り替えることは、注意をいっそう落ち着かなくさせ、退屈を長引かせることさえある」\nReasoning: Switching stimuli makes attention even less able to settle on one thing."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有谈个人差异。",
+            "en": "Individual differences are not discussed."
+          },
+          {
+            "zh": "拖延工作是那天的情景，作者给出的原因是注意力更不安定。",
+            "en": "Putting off work is part of the scene; the stated reason is that attention gets more unsettled."
+          },
+          {
+            "zh": "文中没有说注意转向需要很长时间。",
+            "en": "Nothing says attention takes a long time to turn."
+          }
+        ]
+      },
+      {
+        "q": "雨の日の思い出を通して、筆者が言いたいことは何か。",
+        "tr": {
+          "zh": "作者想通过下雨天的回忆说明什么？",
+          "en": "What does the writer want to say through the memory of the rainy day?"
+        },
+        "difficulty": 3,
+        "options": [
+          "子どもは大人と違って、何もなくても自分で遊びを見つけられる。",
+          "退屈から抜け出すきっかけは、見慣れたものに注意が向かうところにある。",
+          "退屈な時間をなくすには、外の景色を眺める習慣を持つのがよい。",
+          "新しい発見をするためには、ときには退屈を我慢することも必要だ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「私を退屈から連れ出したのは、新しい何かではなかった。とうに見飽きていたはずの窓に、注意がふと引っかかった、その一瞬だったのである」\n推理：「見飽きていたはずの窓」＝看惯的东西；「注意がふと引っかかった」＝注意转向它。",
+          "en": "Evidence: 「私を退屈から連れ出したのは、新しい何かではなかった。とうに見飽きていたはずの窓に、注意がふと引っかかった、その一瞬だったのである」\nReasoning: Not something new but attention catching on something familiar ended the boredom."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有比较孩子和大人的能力。",
+            "en": "The text does not compare children and adults."
+          },
+          null,
+          {
+            "zh": "看窗外只是当时的情景，作者没有推荐这种习惯。",
+            "en": "Looking outside is only the scene; no habit is recommended."
+          },
+          {
+            "zh": "作者说的是注意被勾住的那一瞬间，不是忍耐无聊的价值。",
+            "en": "The point is the moment attention catches, not the value of enduring boredom."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-318",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "本の巻末についている索引を、私たちはごく当たり前の道具として使っている。調べたい語を探し、示されたページを開き、必要な数行だけを読んで本を閉じる。だが、この読み方が成り立つには一つの条件がいる。どの一冊を開いても、同じ語が同じページにあることである。\n手で書き写された本の時代には、その条件が満たされなかった。写す人によって一行の字数も一ページの行数も違うから、ある写本で何ページ目にあった言葉が、別の写本ではまったく違うところにある。語句の一覧を作る工夫は早くからあったものの、ページを指し示す索引が広く使われるようになったのは、同じ版面の本を大量に刷る印刷が普及してからである。\n索引は、本を頭から終わりまでたどるものから、必要なところを引くものへと変えた。読者は著者の並べた順序に従わなくても、自分の問いを携えて本の中に入っていけるようになったのである。一方で、それを危ぶむ声もあった。十八世紀のイギリスでは、索引だけを拾い読みして学者のような顔をする者を皮肉る言葉が、文人たちの書いたものにしばしば現れる。\n今日、検索窓に一語を打ち込めば、膨大な文書の中から該当する箇所が瞬時に示される。それは、索引という発明が行き着いた一つの姿だと言えるだろう。そして、当時の文人たちの皮肉もまた、形を変えて今に引き継がれているように思われる。",
+    "tr": {
+      "zh": "书末附的索引，我们把它当作再平常不过的工具来用。找到想查的词，翻到标出的页码，只读需要的几行就合上书。可是，这种读法要成立，需要一个条件：不论打开哪一本，同一个词都在同一页上。\n在手抄书的时代，这个条件无法满足。抄写的人不同，每行字数、每页行数也不同，在某个抄本第几页的词，到了另一个抄本里就在完全不同的地方。编制词句一览的办法很早就有，但指向页码的索引得到广泛使用，是在能大量印刷同样版面的书的印刷术普及之后。\n索引把书从从头读到尾的东西，变成了查需要之处的东西。读者即使不按作者排定的顺序，也能带着自己的问题走进书里。另一方面，也有人对此感到担忧。在十八世纪的英国，文人们的作品里经常出现讽刺那些只翻索引、却摆出学者面孔的人的话。\n如今，只要在搜索框里输入一个词，就能瞬间从海量文献中找出相应的段落。可以说，这是索引这项发明走到的一种形态。而当年文人们的讽刺，似乎也换了一种形式延续到了今天。",
+      "en": "We use the index at the back of a book as the most ordinary of tools. We look up the word we want, open the page it gives, read just the few lines we need and close the book. But this way of reading depends on one condition: whichever copy you open, the same word is on the same page.\nIn the age of hand-copied books, that condition was not met. Different copyists put different numbers of characters on a line and lines on a page, so a word on a certain page in one manuscript would be somewhere quite different in another. Lists of words and phrases were devised early on, but indexes pointing to pages came into wide use only after printing, which produced many copies with identical pages, had spread.\nThe index turned the book from something you follow from beginning to end into something you consult where you need it. Readers no longer had to follow the order the author had set; they could enter a book carrying their own questions. Some, however, were uneasy about this. In eighteenth-century England, gibes at people who skim only the index and then pose as scholars appear again and again in the writings of men of letters.\nToday, type a single word into a search box and the relevant passages among vast numbers of documents appear instantly. This could be called one form the invention of the index has finally taken. And the gibes of those writers, too, seem to have come down to us in another form."
+    },
+    "questions": [
+      {
+        "q": "「一つの条件」とあるが、どのような条件か。",
+        "tr": {
+          "zh": "文中说「一个条件」，是什么样的条件？",
+          "en": "What is \"one condition\"?"
+        },
+        "difficulty": 2,
+        "options": [
+          "読者が、調べたい語をあらかじめはっきりと知っていること。",
+          "同じ本なら、どの一冊でも中身がページ単位で同じ位置にあること。",
+          "巻末の索引が、本文を書いた著者自身の手で作られていること。",
+          "本が、頭から順に読まれることを前提にして書かれていること。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「どの一冊を開いても、同じ語が同じページにあることである」\n推理：「どの一冊を開いても」＝同一本书的任何一册；「同じ語が同じページ」＝内容的位置按页一致。",
+          "en": "Evidence: 「どの一冊を開いても、同じ語が同じページにあることである」\nReasoning: Every copy of the same book must have its contents on the same pages."
+        },
+        "wrong": [
+          {
+            "zh": "查词的读者确实知道要查什么，但文中说的条件是页码一致。",
+            "en": "Readers do know what they look up, but the stated condition is about matching pages."
+          },
+          null,
+          {
+            "zh": "文中没有谈索引由谁编。",
+            "en": "The text never says who makes the index."
+          },
+          {
+            "zh": "正相反：索引让人不必从头读。",
+            "en": "The opposite: the index lets readers skip the order."
+          }
+        ]
+      },
+      {
+        "q": "写本の時代に、ページを示す索引が広く使われなかったのはなぜか。",
+        "tr": {
+          "zh": "在抄本时代，标页码的索引为什么没有被广泛使用？",
+          "en": "Why were page-based indexes not widely used in the age of manuscripts?"
+        },
+        "difficulty": 2,
+        "options": [
+          "写す人が手間を惜しんで、索引の部分を写さずに省いたから。",
+          "語句の一覧を作るという考えが、まだ生まれていなかったから。",
+          "写本は数が少なく、必要な箇所を引いて読む人もいなかったから。",
+          "写すたびに文字の並び方が変わり、ページで場所を示せなかったから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「写す人によって一行の字数も一ページの行数も違うから、ある写本で何ページ目にあった言葉が、別の写本ではまったく違うところにある」\n推理：每抄一次排版就变，同一个词不在同一页，按页指示就行不通。\n容易错：词句一览「早くからあった」，缺的是固定页码。",
+          "en": "Evidence: 「写す人によって一行の字数も一ページの行数も違うから、ある写本で何ページ目にあった言葉が、別の写本ではまったく違うところにある」\nReasoning: Each copy laid out text differently, so a page number pointed nowhere fixed.\nTrap: Word lists 「早くからあった」; fixed pages were missing."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说抄写者省略索引。",
+            "en": "Nothing says copyists skipped the index."
+          },
+          {
+            "zh": "正相反：这种办法「早くからあった」。",
+            "en": "The opposite: such lists existed 「早くからあった」."
+          },
+          {
+            "zh": "文中没有谈抄本数量或读者。",
+            "en": "Nothing is said about how few manuscripts or readers there were."
+          },
+          null
+        ]
+      },
+      {
+        "q": "この文章で筆者が述べていることに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者在文中所述的是哪一项？",
+          "en": "Which agrees with what the writer says?"
+        },
+        "difficulty": 3,
+        "options": [
+          "索引は印刷とともに生まれ、それ以前には本の中を調べる手段は何もなかった。",
+          "索引による拾い読みは学問を損なうので、本は初めから通して読むべきだ。",
+          "検索がこれほど広まった今、本の索引はもはや役目を終えつつある。",
+          "索引は本の読み方を変え、それに向けられた疑いも今の検索の時代まで続いている。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「索引は、本を頭から終わりまでたどるものから、必要なところを引くものへと変えた」「当時の文人たちの皮肉もまた、形を変えて今に引き継がれているように思われる」\n推理：前半＝索引改变了读法；后半＝当年的怀疑延续到搜索时代。",
+          "en": "Evidence: 「索引は、本を頭から終わりまでたどるものから、必要なところを引くものへと変えた」「当時の文人たちの皮肉もまた、形を変えて今に引き継がれているように思われる」\nReasoning: The index changed reading, and the old doubts about it live on in the search era."
+        },
+        "wrong": [
+          {
+            "zh": "文中说印刷之前就有「語句の一覧を作る工夫」。",
+            "en": "Before printing there were already 「語句の一覧を作る工夫」."
+          },
+          {
+            "zh": "这是十八世纪文人的讽刺，作者本人没有这样主张。",
+            "en": "That is the 18th-century writers' gibe; the writer himself doesn't argue it."
+          },
+          {
+            "zh": "作者说搜索是索引「行き着いた一つの姿」，没说索引过时。",
+            "en": "He calls search 「行き着いた一つの姿」 of the index, not its end."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-319",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "年に三回、薪で窯を焚きます。四日四晩、仲間と交代で火の番をして、窯を開けるのは火を止めてから一週間ほどたってからです。\n窯を開けると、毎回何点か、思ってもみない焼き上がりのものが出てきます。炎の通り道に置いた壺に灰が降りかかり、溶けて緑色のガラスのように流れていたり、片側だけが焦げて黒くなっていたり。釉薬をかけたわけではありません。燃えた薪の灰が高い温度で溶けて、器の肌にくっついたものです。焼き物の世界ではこうした表情を「景色」と呼びますが、お客さんにいちばん喜ばれるのは、たいていこういう器です。\n正直に言うと、若いころはこの褒め言葉が居心地悪かった。自分が作ったのは形までで、いちばん褒められているところは、窯が勝手にやったことなんですから。同じものをもう一度、と頼まれても作れません。窯のどこに置けば灰がかかりやすいか、くらいはわかりますが、どこにどう流れるかまでは決められない。\n今は少し考えが変わりました。灰がきれいに流れるのは、それを受け止められる形と土があってのことです。肩の張り方が少し違えば、灰はたまらずに落ちてしまう。偶然を起こすことはできないけれど、偶然が起きたときに、それが生きる器を作っておくことはできる。私の仕事はたぶんそこまでで、でも、そこまでは確かに私の仕事なんだと思うようになりました。",
+    "tr": {
+      "zh": "我一年用柴窑烧三次窑。四天四夜和伙伴们轮流看火，熄火之后大约过一个星期才开窑。\n一开窑，每次都会出来几件意想不到的成品。放在火焰通道上的罐子落满了灰，熔化后像绿色的玻璃一样流淌下来；或者只有一侧被熏得焦黑。这些都不是上了釉。是烧过的柴灰在高温下熔化，粘在了器物的表面。陶艺界把这种面貌称作「景色」，而最受客人欢迎的，往往就是这样的器物。\n说实话，年轻时这样的夸奖让我很不自在。我做的只是造型，最受夸奖的部分，却是窑自己弄出来的。就算有人请我再做一个一样的，我也做不出来。放在窑的哪个位置容易落灰，这点我还知道，可灰往哪里流、怎么流，我决定不了。\n现在想法有些变了。灰能流得漂亮，是因为有能接住它的造型和泥土。器肩的弧度稍有不同，灰就存不住，掉下去了。偶然我造不出来，但我能先做好一件器物，让偶然发生时能够出彩。我的工作大概就到这里为止，不过我开始觉得，到这里为止，确实是我的工作。",
+      "en": "Three times a year I fire my kiln with wood. For four days and nights my fellow potters and I take turns watching the fire, and we open the kiln about a week after the fire is put out.\nWhen we open it, every time there are a few pieces that have come out in ways I never imagined. Ash has fallen on a jar placed in the path of the flames and melted, running down it like green glass, or one side has been scorched black. No glaze was applied. It is the ash of the burnt wood, melted by the heat and fused to the surface of the piece. In pottery these effects are called keshiki, \"landscape\", and the pieces customers like best are usually ones like these.\nTo be honest, when I was young this praise made me uncomfortable. All I had made was the shape; the part praised most was something the kiln did by itself. If someone asks me for the same piece again, I can't make it. I know roughly where in the kiln the ash is likely to fall, but I can't decide where it will run or how.\nNow I think a little differently. Ash runs beautifully only because there is a shape and a clay that can catch it. If the shoulder of a pot curves just a little differently, the ash won't collect and simply falls off. I can't make accidents happen, but I can make a pot in which an accident, when it happens, comes to life. That is probably as far as my work goes, but I have come to think that, up to there, it really is my work."
+    },
+    "questions": [
+      {
+        "q": "この文章でいう「景色」とは、どのようなものか。",
+        "tr": {
+          "zh": "本文所说的「景色」是什么？",
+          "en": "What is \"keshiki\" in this passage?"
+        },
+        "difficulty": 1,
+        "options": [
+          "窯に入れる前に、職人が器の表面に描いておく山や川の絵。",
+          "炎の通り道を避けて焼き上げた、焦げ跡のないなめらかな肌。",
+          "焼いている間に薪の灰が溶けて器についた、思いがけない色や流れ。",
+          "お客の好みに合わせて、釉薬で付けた緑や黒のあざやかな色。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「燃えた薪の灰が高い温度で溶けて、器の肌にくっついたものです。焼き物の世界ではこうした表情を「景色」と呼びます」\n推理：景色＝柴灰熔化粘在器物上形成的、事先想不到的面貌。",
+          "en": "Evidence: 「燃えた薪の灰が高い温度で溶けて、器の肌にくっついたものです。焼き物の世界ではこうした表情を「景色」と呼びます」\nReasoning: Keshiki is the unexpected look made by wood ash melting onto the pot."
+        },
+        "wrong": [
+          {
+            "zh": "「景色」是烧成时出现的，不是事先画上去的。",
+            "en": "Keshiki appears in the firing; it is not painted beforehand."
+          },
+          {
+            "zh": "正相反：景色出现在火焰通道上，也包括焦黑。",
+            "en": "The opposite: it appears in the flame's path and includes scorching."
+          },
+          null,
+          {
+            "zh": "文中说「釉薬をかけたわけではありません」。",
+            "en": "The text says 「釉薬をかけたわけではありません」."
+          }
+        ]
+      },
+      {
+        "q": "若いころの筆者が、客の褒め言葉を居心地悪く感じたのはなぜか。",
+        "tr": {
+          "zh": "年轻时的作者为什么对客人的夸奖感到不自在？",
+          "en": "Why did the young writer feel uncomfortable with customers' praise?"
+        },
+        "difficulty": 2,
+        "options": [
+          "客が器の形ばかりを見て、焼き上がりの色を見てくれなかったから。",
+          "焦げたり灰が流れたりした器は、失敗作だと自分では思っていたから。",
+          "自分の器が、ほかの職人の器と比べられるのがいやだったから。",
+          "褒められているところが、自分の腕や狙いで生まれたものではなかったから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「自分が作ったのは形までで、いちばん褒められているところは、窯が勝手にやったことなんですから」\n推理：「窯が勝手にやった」＝不是自己的手艺或意图造成的。",
+          "en": "Evidence: 「自分が作ったのは形までで、いちばん褒められているところは、窯が勝手にやったことなんですから」\nReasoning: The praised part was the kiln's doing, not his skill or intention."
+        },
+        "wrong": [
+          {
+            "zh": "正相反：客最喜欢的正是窑烧出的面貌。",
+            "en": "The opposite: customers loved the kiln effects most."
+          },
+          {
+            "zh": "文中没有说作者把它们当失败品。",
+            "en": "He never calls them failures."
+          },
+          {
+            "zh": "文中没有提和别的匠人比较。",
+            "en": "Comparison with other potters is never mentioned."
+          },
+          null
+        ]
+      },
+      {
+        "q": "現在の筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者现在想法的是哪一项？",
+          "en": "Which matches the writer's present view?"
+        },
+        "difficulty": 2,
+        "options": [
+          "置き場所や灰のかけ方を工夫すれば、景色も思いどおりに作れるようになる。",
+          "偶然に左右される薪の窯より、仕上がりが安定する窯を使うべきだ。",
+          "景色は窯が作るものなので、器の形にまで細かくこだわる必要はない。",
+          "偶然そのものは決められないが、偶然を生かせる器を用意するのは自分の仕事だ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「偶然を起こすことはできないけれど、偶然が起きたときに、それが生きる器を作っておくことはできる」「そこまでは確かに私の仕事なんだ」\n推理：偶然造不出，但能先做好让偶然出彩的器物，这一部分是自己的工作。",
+          "en": "Evidence: 「偶然を起こすことはできないけれど、偶然が起きたときに、それが生きる器を作っておくことはできる」「そこまでは確かに私の仕事なんだ」\nReasoning: He cannot cause the accident but can make the pot that lets it shine, and that is his work."
+        },
+        "wrong": [
+          {
+            "zh": "作者说灰「どこにどう流れるかまでは決められない」。",
+            "en": "He says he 「どこにどう流れるかまでは決められない」."
+          },
+          {
+            "zh": "文中没有主张换窑。",
+            "en": "He never suggests changing kilns."
+          },
+          {
+            "zh": "正相反：形稍有不同，灰就存不住。",
+            "en": "The opposite: a slightly different shape and the ash won't collect."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-320",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "新人のころ、注文した品が届かないというお客様からの電話を受けたことがある。調べてみると、倉庫で伝票の取り違えがあり、発送が三日遅れていた。原因がわかったことに安心した私は、「実は倉庫のほうで伝票の取り違えがございまして」と説明を始めた。言い終わらないうちに、「それで、あなたは何が言いたいの」と遮られた。\n説明の中身に誤りはなかった。それでもお客様には、私の話が言い訳にしか聞こえなかったのだろう。謝罪より先に事情を聞かされると、聞き手はそれを「自分たちのせいではない」という主張として受け取る。どれほど正確な説明でも、順序を誤れば、責任を逃れようとする話に変わってしまうのである。\n反対に、まず迷惑をかけたことをはっきり詫び、そのうえで経緯を伝えると、同じ説明が相手への報告として聞こえるようになる。お客様が知りたいのは、なぜそうなったかだけではない。自分が受けた不便を、相手がわかっているかどうかである。それが確かめられてはじめて、事情に耳を傾ける余裕が生まれる。\nただし、謝罪を先にすれば済むという話でもない。詫びたあとに説明を省けば、今度は「何がまずかったのか、わかっていないのではないか」という不安が残る。謝ることと説明することは、どちらか一方を選ぶものではない。順序を正しくしてはじめて、その両方が相手に届くのだ。",
+    "tr": {
+      "zh": "刚入职时，我接到过一位客人的电话，说订的东西没送到。一查，是仓库弄错了单据，发货晚了三天。查明原因让我松了一口气，便开始解释：「其实是仓库那边把单据弄错了……」话还没说完，就被打断了：「所以呢？你到底想说什么？」\n解释的内容没有错。尽管如此，在客人听来，我的话恐怕只是借口。如果在道歉之前先听到缘由，听的一方会把它当成「不是我们的错」这样的辩解。再准确的说明，顺序一错，就会变成想推卸责任的话。\n反过来，先明确地为添了麻烦道歉，然后再讲经过，同样的说明听起来就成了给对方的报告。客人想知道的，不只是为什么会这样，还有对方是否明白自己受到的不便。只有确认了这一点，才有心思听缘由。\n不过，这也不是说先道歉就万事大吉。道歉之后如果省掉说明，又会留下「他们是不是根本不知道哪里出了问题」的不安。道歉和说明，不是二选一的事。只有顺序对了，两者才都能传达给对方。",
+      "en": "When I was new, I took a call from a customer whose order had not arrived. Looking into it, I found that the warehouse had mixed up the slips and shipping was three days late. Relieved to have found the cause, I began to explain: \"Actually, there was a mix-up with the slips at the warehouse...\" Before I could finish, I was cut off: \"So what are you trying to say?\"\nThere was nothing wrong with what I said. Even so, to the customer it must have sounded like nothing but an excuse. When listeners hear the circumstances before an apology, they take it as a claim that \"it isn't our fault\". However accurate an explanation is, put in the wrong order it turns into an attempt to dodge responsibility.\nIf, on the other hand, you first clearly apologize for the trouble and then give the details, the same explanation sounds like a report to the other person. What customers want to know is not only why it happened. It is whether you understand the inconvenience they have suffered. Only once they are sure of that do they have room to listen to the circumstances.\nThat does not mean an apology first is enough. Apologize and then skip the explanation, and the worry remains that \"perhaps they don't understand what went wrong\". Apologizing and explaining are not a choice of one or the other. Only in the right order do both reach the other person."
+    },
+    "questions": [
+      {
+        "q": "お客様に「それで、あなたは何が言いたいの」と言われたのはなぜだと筆者は考えているか。",
+        "tr": {
+          "zh": "作者认为，客人为什么会说「所以呢？你到底想说什么？」",
+          "en": "Why does the writer think the customer said \"So what are you trying to say?\""
+        },
+        "difficulty": 2,
+        "options": [
+          "発送が遅れた原因を、電話の時点ではまだ調べ終えていなかったから。",
+          "倉庫での伝票の取り違えという説明の内容に、誤りが含まれていたから。",
+          "説明が長くて回りくどく、何が要点なのかがなかなか伝わらなかったから。",
+          "謝る前に事情を話したため、責任逃れをしようとしていると思われたから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「謝罪より先に事情を聞かされると、聞き手はそれを「自分たちのせいではない」という主張として受け取る」\n推理：作者没道歉就先讲原因，客人听成了推卸责任的借口。",
+          "en": "Evidence: 「謝罪より先に事情を聞かされると、聞き手はそれを「自分たちのせいではない」という主張として受け取る」\nReasoning: He gave the cause before apologizing, so it sounded like dodging blame."
+        },
+        "wrong": [
+          {
+            "zh": "作者在电话前已经「調べてみると」查明了原因。",
+            "en": "He had already found the cause before explaining."
+          },
+          {
+            "zh": "作者说「説明の中身に誤りはなかった」。",
+            "en": "He says 「説明の中身に誤りはなかった」."
+          },
+          {
+            "zh": "文中问题在于顺序，不在于说明太长。",
+            "en": "The problem was order, not length."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者によると、お客様が事情に耳を傾けられるようになるのはどのようなときか。",
+        "tr": {
+          "zh": "根据作者的说法，客人在什么时候才能听进缘由？",
+          "en": "According to the writer, when does a customer become ready to listen to the circumstances?"
+        },
+        "difficulty": 2,
+        "options": [
+          "自分が困ったことを、相手がきちんと理解していると感じられたとき。",
+          "遅れた原因が、相手の会社の外にあったことがはっきりしたとき。",
+          "相手が経緯を、できるかぎり詳しく正確に説明してくれたとき。",
+          "届かなかった品物を、すぐに送り直すと約束してもらえたとき。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「自分が受けた不便を、相手がわかっているかどうかである。それが確かめられてはじめて、事情に耳を傾ける余裕が生まれる」\n推理：「自分が受けた不便を相手がわかっている」＝对方理解自己的困扰；确认这一点后才肯听。",
+          "en": "Evidence: 「自分が受けた不便を、相手がわかっているかどうかである。それが確かめられてはじめて、事情に耳を傾ける余裕が生まれる」\nReasoning: Once they feel their trouble is understood, they can listen."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有说原因在公司外面才肯听。",
+            "en": "Nothing says the cause must lie outside the company."
+          },
+          {
+            "zh": "准确的说明顺序不对也会被当成借口。",
+            "en": "Even an accurate explanation sounds like an excuse in the wrong order."
+          },
+          {
+            "zh": "文中没有谈重新发货的承诺。",
+            "en": "Re-sending the goods is never mentioned."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在本文中最想说的是什么？",
+          "en": "What does the writer most want to say?"
+        },
+        "difficulty": 2,
+        "options": [
+          "謝罪さえ先にしておけば、経緯の説明は省いてもかまわない。",
+          "説明が正確でありさえすれば、謝る順序はそれほど問題にならない。",
+          "謝罪と説明はどちらも欠かせず、謝罪を先にしてこそ両方が相手に伝わる。",
+          "苦情の電話には、原因を突き止めてから折り返すようにするべきだ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「謝ることと説明することは、どちらか一方を選ぶものではない。順序を正しくしてはじめて、その両方が相手に届くのだ」\n推理：两者都需要；「順序を正しく」＝先道歉后说明。\n容易错：只道歉不说明也不行。",
+          "en": "Evidence: 「謝ることと説明することは、どちらか一方を選ぶものではない。順序を正しくしてはじめて、その両方が相手に届くのだ」\nReasoning: Both are needed, and the right order is apology first.\nTrap: An apology without explanation also fails."
+        },
+        "wrong": [
+          {
+            "zh": "作者说省掉说明会留下「不安」。",
+            "en": "He says skipping the explanation leaves 「不安」."
+          },
+          {
+            "zh": "正相反：「順序を誤れば」准确的说明也会变味。",
+            "en": "The opposite: 「順序を誤れば」 even an accurate account goes wrong."
+          },
+          null,
+          {
+            "zh": "文中没有谈回电的时机。",
+            "en": "When to call back is not discussed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-321",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "休日の動物園で、ライオンの檻の前に人だかりができていた。ライオンは岩の上で腹を見せて眠っている。「なんだ、寝てるだけか」とつぶやいて、家族連れが次々に去っていく。残ったのは、カメラを構えたまま寝返りを待っている若者が一人だけだった。檻の脇の解説板には、ライオンは一日の大半を寝て過ごす動物だと書いてあった。つまり、そのとき人々の前にいたのは、きわめてライオンらしいライオンだったのである。\n私たちは、動物園には動物を見に行くのだと思っている。だが、本当に見たいのは、動物そのものというより、動物が何かをしているところではないか。走る、跳ぶ、獲物に飛びかかる。テレビの映像で見慣れた、そうした場面の続きを期待して檻の前に立つ。そして期待どおりにならないと、退屈の責任を動物の側に負わせてしまう。\n北海道の旭山動物園は、動物が本来持っている動きを引き出す展示で知られるようになった。水中を飛ぶように泳ぐペンギンを下から見上げる水槽などは、確かに見る者を驚かせる。それは、動物の暮らしに寄り添う工夫であると同時に、動く姿を見たいという客の望みにも応えるものだったのだろう。\nそれでも私は、寝ているライオンの前で足を止める人がもう少しいてもいいと思う。眠り続けるのもまたライオンの姿であり、その退屈さも含めて見ることが、動物を見るということなのかもしれないからだ。",
+    "tr": {
+      "zh": "假日的动物园里，狮子笼前围了一群人。狮子露着肚皮在岩石上睡觉。「什么嘛，就是在睡觉啊。」一家家游客嘟囔着接连离开。留下来的，只有一个举着相机、等它翻身的年轻人。笼子旁的说明牌上写着，狮子是一天大部分时间都在睡觉的动物。也就是说，那时出现在人们面前的，是一头再像狮子不过的狮子。\n我们以为自己去动物园是去看动物。可是，我们真正想看的，与其说是动物本身，不如说是动物在做些什么的样子吧。奔跑、跳跃、扑向猎物。我们站在笼前，期待看到电视画面里看惯的那种场景的后续。一旦不如所愿，就把无聊的责任推给了动物。\n北海道的旭山动物园，因为引出动物本来就有的动作的展示而出了名。从下方仰望在水中像飞一样游动的企鹅的水槽之类，确实让观者惊叹。这既是贴近动物生活的巧思，大概同时也回应了游客想看动物动起来的愿望。\n即便如此，我仍然觉得，在睡着的狮子面前停下脚步的人再多一些也无妨。因为一直睡着也是狮子的样子，连同那份无聊一起去看，或许才是看动物。",
+      "en": "On a holiday at the zoo, a crowd had gathered in front of the lion enclosure. The lion lay asleep on a rock, belly up. \"Oh, it's just sleeping,\" families muttered, drifting off one after another. The only one left was a young man, camera raised, waiting for it to roll over. The sign beside the enclosure said that lions spend most of the day asleep. In other words, what stood before those people was a lion being as lion-like as a lion can be.\nWe think we go to the zoo to see animals. But what we really want to see is perhaps not so much the animals themselves as animals doing something. Running, leaping, pouncing on prey. We stand at the enclosure hoping for the next instalment of the scenes we know from television. And when it does not happen, we lay the blame for our boredom on the animal.\nAsahiyama Zoo in Hokkaido became known for displays that draw out the movements animals naturally have. A tank where you look up from below at penguins swimming as if flying through the water certainly astonishes those who see it. It was, no doubt, a way of staying close to the animals' lives and, at the same time, a response to visitors' wish to see them move.\nEven so, I think it would be fine if a few more people stopped in front of a sleeping lion. Sleeping on and on is also what a lion is, and seeing it, boredom included, may be what it means to look at an animal."
+    },
+    "questions": [
+      {
+        "q": "「きわめてライオンらしいライオン」とあるが、どういう意味か。",
+        "tr": {
+          "zh": "文中说「再像狮子不过的狮子」，是什么意思？",
+          "en": "What does \"a lion being as lion-like as a lion can be\" mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "腹を見せて眠る姿が、百獣の王としての強さをよく表しているということ。",
+          "人に慣れておらず、野生のライオンに近い性質を残しているということ。",
+          "眠っていることこそ、ライオンのふだんの過ごし方に合っているということ。",
+          "眠っていても、人が近づけばすぐに飛びかかる危ない動物だということ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「ライオンは一日の大半を寝て過ごす動物だと書いてあった。つまり」\n推理：狮子本来大半天在睡，所以睡着的狮子正是它平常的样子。",
+          "en": "Evidence: 「ライオンは一日の大半を寝て過ごす動物だと書いてあった。つまり」\nReasoning: Lions sleep most of the day, so a sleeping lion is a lion behaving normally."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有谈狮子的强大。",
+            "en": "Nothing is said about the lion's strength."
+          },
+          {
+            "zh": "文中没有谈驯化与野性。",
+            "en": "Tameness and wildness are not discussed."
+          },
+          null,
+          {
+            "zh": "文中没有这样的描写。",
+            "en": "Nothing like this is described."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、多くの客が動物園で本当に見たいと思っているのはどのようなものか。",
+        "tr": {
+          "zh": "根据作者的说法，很多游客在动物园真正想看的是什么？",
+          "en": "According to the writer, what do many visitors really want to see at the zoo?"
+        },
+        "difficulty": 2,
+        "options": [
+          "解説板に書かれている、動物の暮らしのありのままの姿",
+          "檻の中でゆったりと体を休めている、動物の穏やかな様子",
+          "映像でなじみのある、動物が活発に動き回っている場面",
+          "野生では決して見られない、人によく慣れた動物の芸"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「本当に見たいのは、動物そのものというより、動物が何かをしているところではないか。走る、跳ぶ、獲物に飛びかかる。テレビの映像で見慣れた」\n推理：「何かをしているところ」「走る、跳ぶ」＝活跃地动；「テレビの映像で見慣れた」＝在影像里熟悉的。",
+          "en": "Evidence: 「本当に見たいのは、動物そのものというより、動物が何かをしているところではないか。走る、跳ぶ、獲物に飛びかかる。テレビの映像で見慣れた」\nReasoning: Animals doing things, running and leaping, as familiar from TV."
+        },
+        "wrong": [
+          {
+            "zh": "正相反：说明牌写的是狮子大半天在睡，游客却离开了。",
+            "en": "The opposite: the sign says lions sleep, and visitors left."
+          },
+          {
+            "zh": "游客看到睡觉的狮子就走了，说明他们不想看这个。",
+            "en": "Visitors walked away from the resting lion."
+          },
+          null,
+          {
+            "zh": "文中没有提到动物表演。",
+            "en": "Animal tricks are never mentioned."
+          }
+        ]
+      },
+      {
+        "q": "この文章で筆者が述べていることに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者在文中所述的是哪一项？",
+          "en": "Which agrees with what the writer says?"
+        },
+        "difficulty": 3,
+        "options": [
+          "動きを引き出す展示は客に合わせたもので、動物のためにはなっていない。",
+          "動かずにいる時間も、その動物の本来の姿として見てよいのではないか。",
+          "客を退屈させないよう、動物園は動物の動く姿をもっと見せるべきだ。",
+          "ライオンのように寝てばかりいる動物は、動物園で飼うのに向いていない。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「眠り続けるのもまたライオンの姿であり、その退屈さも含めて見ることが、動物を見るということなのかもしれない」\n推理：不动、睡觉也是动物本来的样子，作者希望人们连这些一起看。\n容易错：旭山动物园的例子作者是肯定的，但结论不在那里。",
+          "en": "Evidence: 「眠り続けるのもまたライオンの姿であり、その退屈さも含めて見ることが、動物を見るということなのかもしれない」\nReasoning: Stillness is also the animal's true self, worth watching.\nTrap: He praises Asahiyama, but his conclusion lies elsewhere."
+        },
+        "wrong": [
+          {
+            "zh": "作者说那既是贴近动物生活的巧思，「同時に」也回应了游客。",
+            "en": "He says it serves the animals and, 「同時に」, the visitors."
+          },
+          null,
+          {
+            "zh": "作者的结论正相反，希望人们也看睡着的狮子。",
+            "en": "His conclusion is the opposite: look at the sleeping lion too."
+          },
+          {
+            "zh": "文中没有这样的主张。",
+            "en": "He makes no such claim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-322",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "一人になりたいとき、私は部屋にこもるより、駅前の混んだ喫茶店に行く。周りには何十人もいるのに、そのほうがずっと一人になれる気がするのだ。\n部屋に一人でいると、静かすぎて、かえって自分以外の誰かのことばかり考えてしまう。返事の来ないメッセージ、明日会う人の顔、言わなければよかった一言。壁に囲まれた空間には、そこにいない人たちが次々に入り込んでくる。ところが喫茶店では、隣の客は私に何の関心も払わない。私も彼らが誰なのかを知らない。互いに相手を風景として扱うことで、誰もが一人でいることを許されている。見知らぬ人に囲まれていることが、かえって私を、誰の目にもさらされていない状態にしてくれるのである。\nもっとも、人混みの中の一人がいつも心地よいわけではない。この町に引っ越してきたばかりのころ、休日の繁華街を一人で歩いていて、急にたまらなく寂しくなったことがある。すれ違う人たちはみな誰かと連れ立って、笑いながら話していた。あのときの私は風景の一部ではなく、輪の外に一人だけはじき出された人だった。\n同じ人混みでも、誰もがばらばらに一人でいる場所では一人が守られ、人々がつながり合っている場所では一人がむき出しになる。寂しさを決めるのは、周りに何人いるかではなく、周りの人たちがどのように一緒にいるかなのだろう。",
+    "tr": {
+      "zh": "想一个人待着的时候，比起闷在房间里，我更愿意去车站前人多的咖啡馆。明明周围有几十个人，在那里却觉得能更彻底地一个人。\n一个人待在房间里，太安静了，反而总在想自己以外的什么人。没有回音的消息，明天要见的人的脸，不该说出口的一句话。被墙围起来的空间里，不在场的人一个接一个地挤进来。可是在咖啡馆，邻座的客人对我毫不关心。我也不知道他们是谁。彼此把对方当成风景，每个人都被允许一个人待着。被陌生人包围，反而让我处在不暴露于任何人目光下的状态。\n不过，人群中的一个人并不总是舒服的。刚搬到这座城市时，有一次我在假日的闹市里一个人走着，忽然寂寞得受不了。擦肩而过的人都有人陪着，有说有笑。那时的我不是风景的一部分，而是一个被独自甩出圈外的人。\n同样是人群，在每个人都各自独处的地方，一个人的状态受到保护；在人们彼此相连的地方，一个人的状态就暴露无遗。决定寂寞的，不是周围有多少人，而是周围的人以怎样的方式在一起吧。",
+      "en": "When I want to be alone, rather than shutting myself in my room I go to a crowded café by the station. There are dozens of people around me, yet there I feel far more alone.\nAlone in my room, it is too quiet, and I end up thinking about nobody but other people. A message with no reply, the face of someone I am meeting tomorrow, a remark I wish I had not made. Into a space enclosed by walls, people who are not there come crowding in one after another. In a café, though, the customer at the next table pays me no attention at all. I do not know who they are either. By treating one another as scenery, everyone is allowed to be alone. Being surrounded by strangers puts me, of all things, in a state where no one's eyes are on me.\nStill, being alone in a crowd is not always comfortable. When I had just moved to this town, I was walking alone through the busy shopping streets one holiday and suddenly felt unbearably lonely. Everyone I passed was with someone, laughing and talking. At that moment I was not part of the scenery but someone thrown out of the circle, alone.\nIn the same kind of crowd, a place where everyone is separately alone protects your solitude, while a place where people are linked to each other leaves it exposed. What decides loneliness is not how many people are around you, but how those people are together."
+    },
+    "questions": [
+      {
+        "q": "部屋に一人でいるとき、筆者はどのような状態になると述べているか。",
+        "tr": {
+          "zh": "作者说一个人待在房间里时会处于什么状态？",
+          "en": "What does the writer say happens when he is alone in his room?"
+        },
+        "difficulty": 2,
+        "options": [
+          "誰にも邪魔されないので、自分のことだけに集中して考えられる。",
+          "誰からも連絡が来ないので、自分は一人きりだと感じて落ち込む。",
+          "あたりが静かなせいで、その場にいない人に気持ちが向いてしまう。",
+          "壁に囲まれているため、外の小さな物音がかえって気になってしまう。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「静かすぎて、かえって自分以外の誰かのことばかり考えてしまう」「そこにいない人たちが次々に入り込んでくる」\n推理：因为安静，心思反而转向不在场的人。",
+          "en": "Evidence: 「静かすぎて、かえって自分以外の誰かのことばかり考えてしまう」「そこにいない人たちが次々に入り込んでくる」\nReasoning: The quiet turns his mind to people who aren't there."
+        },
+        "wrong": [
+          {
+            "zh": "正相反：作者「自分以外の誰かのことばかり考えてしまう」。",
+            "en": "The opposite: he 「自分以外の誰かのことばかり考えてしまう」."
+          },
+          {
+            "zh": "「返事の来ないメッセージ」只是想到的事情之一，不是在说没人联系而消沉。",
+            "en": "The unanswered message is one thing on his mind, not a lack of contact."
+          },
+          null,
+          {
+            "zh": "文中「入り込んでくる」的是不在场的人，不是声音。",
+            "en": "What comes in is absent people, not noises."
+          }
+        ]
+      },
+      {
+        "q": "「輪の外に一人だけはじき出された人」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「一个被独自甩出圈外的人」，是什么意思？",
+          "en": "What does \"someone thrown out of the circle, alone\" mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "引っ越してきたばかりで、繁華街の道や店の場所がまだよくわからなかったということ。",
+          "すれ違う人たちが、一人で歩いている筆者をわざと避けて通っていたということ。",
+          "休日を一人で過ごすことに慣れておらず、時間をどう使えばいいか困ったということ。",
+          "周りが連れ同士で楽しむ中、自分だけがどこにも属していないと感じたということ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「すれ違う人たちはみな誰かと連れ立って、笑いながら話していた。あのときの私は風景の一部ではなく」\n推理：周围的人彼此相连，只有自己不属于任何一伙，所以觉得被排除在外。",
+          "en": "Evidence: 「すれ違う人たちはみな誰かと連れ立って、笑いながら話していた。あのときの私は風景の一部ではなく」\nReasoning: Everyone else belonged to someone; he alone belonged nowhere."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有谈不认路。",
+            "en": "Not knowing the streets is never mentioned."
+          },
+          {
+            "zh": "文中没有说别人回避作者。",
+            "en": "Nobody avoided him in the text."
+          },
+          {
+            "zh": "文中没有谈不知如何打发时间。",
+            "en": "Not knowing how to spend the day is not mentioned."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "符合作者想法的是哪一项？",
+          "en": "Which matches the writer's view?"
+        },
+        "difficulty": 3,
+        "options": [
+          "一人になりたいときは、静かな部屋より人の多い場所に行くほうがよい。",
+          "寂しさを感じるかどうかは、人の数より、周りの人どうしのあり方で決まる。",
+          "見知らぬ人に囲まれてさえいれば、寂しさを感じることはまずない。",
+          "人混みの中にいれば、誰もがいつでも一人でいることを許されている。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「寂しさを決めるのは、周りに何人いるかではなく、周りの人たちがどのように一緒にいるかなのだろう」\n推理：「どのように一緒にいるか」＝周围人之间的关系方式。\n容易错：去咖啡馆只是作者个人的做法，文章并不普遍推荐。",
+          "en": "Evidence: 「寂しさを決めるのは、周りに何人いるかではなく、周りの人たちがどのように一緒にいるかなのだろう」\nReasoning: How the people around relate to each other matters, not their number.\nTrap: The café is his own habit, not general advice."
+        },
+        "wrong": [
+          {
+            "zh": "这只是作者的习惯，他也说人群中的独处「いつも心地よいわけではない」。",
+            "en": "That is his habit; he also says it is 「いつも心地よいわけではない」."
+          },
+          null,
+          {
+            "zh": "作者在陌生人中间也感到过「たまらなく寂しく」。",
+            "en": "He felt 「たまらなく寂しく」 among strangers too."
+          },
+          {
+            "zh": "闹市的例子说明并非总是如此。",
+            "en": "The shopping-street episode shows this is not always so."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-323",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "歌舞伎の舞台には、頭から足の先まで黒ずくめの人物が現れる。役者に小道具を手渡し、脱いだ衣装を受け取り、ときには役者の背後にうずくまって、台詞に詰まった役者にそっと言葉を伝えることもある。黒衣と呼ばれる人たちである。\n初めて歌舞伎を見たとき、私は彼らが気になって仕方がなかった。舞台の真ん中を平気で横切っていく人間を、どうして誰も気にしないのか。だが二幕目に入るころには、私もまた、彼らを見なくなっていた。黒は「そこには何もない」ことを表す色であり、黒衣は舞台にいないものとして扱われる。観客はその約束を、誰に教わるでもなく受け入れていくのである。\n興味深いのは、その約束が色によって保たれていることだ。雪の場面になると黒衣は白い衣装に替わり、海や川の場面では水の色に近い衣装をまとう。いないことにするためには、背景に溶け込んでいなければならない。逆に言えば、観客は本当に見えていないわけではない。目に入っているものを、見なかったことにしているのである。\n世間では、表に出ずに人を支える働きを「黒子に徹する」と言う。ほめ言葉として使われることが多いが、舞台の黒衣を思うと、見えないでいることは本人の慎みだけで成り立つものではないとわかる。黒衣が消えていられるのは、客席の側もまた、見ないという役を引き受けているからなのだ。",
+    "tr": {
+      "zh": "歌舞伎的舞台上，会出现从头到脚一身黑的人。他们把小道具递给演员，接过演员脱下的戏服，有时还蹲在演员身后，悄悄给忘了台词的演员提词。这些人被称为「黑衣」。\n第一次看歌舞伎时，我总忍不住在意他们。一个大活人若无其事地从舞台正中间走过，为什么谁都不在意？可是到第二幕时，我也已经不再看他们了。黑色是表示「那里什么都没有」的颜色，黑衣被当作不在舞台上。观众不用谁教，就渐渐接受了这个约定。\n有意思的是，这个约定是靠颜色维持的。到了雪景，黑衣换上白色的衣服；到了海边、河边的场景，就穿上接近水色的衣服。要当作不存在，就必须融入背景。反过来说，观众并不是真的看不见。他们是把映入眼帘的东西，当作没看见。\n人们常把不露面而默默支持他人的做法说成「甘当黑衣」。这多半是一句夸奖，但想到舞台上的黑衣，就会明白，让自己隐形并不只靠本人的谦逊。黑衣之所以能消失，是因为观众席这一方，也承担起了「不去看」的角色。",
+      "en": "On the kabuki stage there appear figures dressed in black from head to toe. They hand actors their props, take the costumes they shed, and sometimes crouch behind an actor to whisper a line to one who has forgotten it. They are called kurogo.\nThe first time I saw kabuki, I could not stop noticing them. Why did nobody mind a person walking unconcernedly across the middle of the stage? Yet by the second act, I too had stopped seeing them. Black is the colour that means \"there is nothing there\", and the kurogo are treated as not being on stage. The audience comes to accept this convention without anyone teaching it.\nWhat is interesting is that the convention is kept up by colour. In snow scenes the kurogo change into white, and in scenes by the sea or a river they wear something close to the colour of water. To be treated as absent, they must blend into the background. Put the other way round, the audience does not really fail to see them. They decide not to have seen what is in front of their eyes.\nPeople say of someone who supports others without coming forward that they \"play the kurogo to the full\". It is usually meant as praise, but thinking of the kurogo on stage, you realize that staying invisible does not rest on the person's modesty alone. The kurogo can vanish because the audience, too, has taken on the role of not seeing."
+    },
+    "questions": [
+      {
+        "q": "初めて歌舞伎を見た筆者が、黒衣のことが「気になって仕方がなかった」のはなぜか。",
+        "tr": {
+          "zh": "第一次看歌舞伎的作者，为什么「总忍不住在意」黑衣？",
+          "en": "Why could the writer, at his first kabuki, \"not stop noticing\" the kurogo?"
+        },
+        "difficulty": 2,
+        "options": [
+          "黒ずくめの衣装が、舞台の華やかな色とどうしてもそぐわなかったから。",
+          "台詞に詰まった役者に、黒衣が言葉を伝える声がはっきり聞こえたから。",
+          "人が目に見える形で舞台を歩いているのに、誰も気に留めなかったから。",
+          "黒衣がどのような役の人物なのか、劇の中で何も説明されなかったから。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「舞台の真ん中を平気で横切っていく人間を、どうして誰も気にしないのか」\n推理：「平気で横切っていく」＝明明看得见地走动；「誰も気にしない」＝没人在意。",
+          "en": "Evidence: 「舞台の真ん中を平気で横切っていく人間を、どうして誰も気にしないのか」\nReasoning: A clearly visible person crossed the stage, yet no one paid attention."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说黑衣与舞台色彩不协调。",
+            "en": "Nothing says the black clashed with the stage."
+          },
+          {
+            "zh": "文中说的是「そっと」提词，没有说听得清楚。",
+            "en": "The text says they whisper 「そっと」; nothing says it was audible."
+          },
+          null,
+          {
+            "zh": "作者在意的是没人在意他们，不是缺少说明。",
+            "en": "His puzzle was that nobody minded them, not a lack of explanation."
+          }
+        ]
+      },
+      {
+        "q": "「見なかったことにしている」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「当作没看见」，是什么意思？",
+          "en": "What does \"decide not to have seen\" mean?"
+        },
+        "difficulty": 3,
+        "options": [
+          "衣装の色のおかげで、観客の目には黒衣の姿がまったく映らないということ。",
+          "観客は黒衣が目に入っていても、舞台にいないものとして扱っているということ。",
+          "観客は黒衣を見ないように、役者だけを目で追う訓練をしているということ。",
+          "黒衣が観客に見られないように、背景の陰に隠れて動いているということ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「観客は本当に見えていないわけではない。目に入っているものを、見なかったことにしているのである」\n推理：看得见，但按约定当作不存在。\n容易错：颜色是为了融入背景，并不是让人真的看不见。",
+          "en": "Evidence: 「観客は本当に見えていないわけではない。目に入っているものを、見なかったことにしているのである」\nReasoning: They do see the kurogo but treat them, by convention, as absent.\nTrap: The colours help them blend in; they do not make them truly invisible."
+        },
+        "wrong": [
+          {
+            "zh": "正相反：文中说「本当に見えていないわけではない」。",
+            "en": "The opposite: 「本当に見えていないわけではない」."
+          },
+          null,
+          {
+            "zh": "文中说观众「誰に教わるでもなく」接受了约定，不是训练。",
+            "en": "They accept it 「誰に教わるでもなく」, not by training."
+          },
+          {
+            "zh": "黑衣在舞台中间「平気で横切っていく」，并不躲藏。",
+            "en": "They cross the stage 「堂々と」; they do not hide."
+          }
+        ]
+      },
+      {
+        "q": "筆者がこの文章で最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在本文中最想说的是什么？",
+          "en": "What does the writer most want to say?"
+        },
+        "difficulty": 3,
+        "options": [
+          "黒衣が目立たないのは、表に出ようとしない慎み深い人柄によるものだ。",
+          "「黒子に徹する」という言い方は、ほめ言葉として使うべきではない。",
+          "観客は、黒衣の存在について説明を受けてはじめて気にしなくなる。",
+          "黒衣が見えないままでいられるのは、観客もその約束に加わっているからだ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「黒衣が消えていられるのは、客席の側もまた、見ないという役を引き受けているからなのだ」\n推理：「客席の側も…役を引き受けている」＝观众也参与了这个约定。",
+          "en": "Evidence: 「黒衣が消えていられるのは、客席の側もまた、見ないという役を引き受けているからなのだ」\nReasoning: The audience also takes part in the convention by agreeing not to see."
+        },
+        "wrong": [
+          {
+            "zh": "作者说「本人の慎みだけで成り立つものではない」。",
+            "en": "He says it 「本人の慎みだけで成り立つものではない」."
+          },
+          {
+            "zh": "作者只是补充了一个视角，并没有反对这种用法。",
+            "en": "He adds a perspective; he does not object to the usage."
+          },
+          {
+            "zh": "文中说观众「誰に教わるでもなく」接受。",
+            "en": "The audience accepts it 「誰に教わるでもなく」."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-324",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "「様子を見ましょう」と言うと、患者さんの表情がふっと曇ることがあります。せっかく仕事を休んで来たのに、何もしてもらえなかった。そう受け取られても無理はありません。実のところ、若い頃の私はこの言葉を、診断がつかないときの逃げ口上のように使っていた気がします。\nけれども、開業して二十年近くたった今では、これは医者の手もとにある検査のなかで最も安上がりで、しかも案外確かなものだと考えています。熱や咳の多くは、数日のうちに自然に治まっていきます。逆に、本当に手を打つべき病気は、時間がたつにつれて、その正体を現してくることが少なくありません。初診の時点ですべてを見抜こうとして検査を重ねれば、患者さんの体にも財布にも負担をかけるうえ、たまたま見つかった小さな異常に振り回されることにもなりかねません。時間を味方につけるというのは、そういうことです。\nただし、この「検査」には条件があります。見ているのが医者ではなく、患者さん本人やご家族だということです。何を見ればいいのか分からないまま家に帰されたのでは、待つことは放っておかれることと変わりません。ですから私は今、この言葉を口にしたあと、必ず二つのことを付け加えるようにしています。どんな変化があったら予定を待たずに来てほしいか。そして、変化がなくても何日目にもう一度顔を見せてほしいか。\n「様子を見る」の主語は、診察室を出たとたん、患者さんに替わります。その引き継ぎを怠らないかぎり、これは決して手抜きの言葉ではないのです。",
+    "tr": {
+      "zh": "我一说“先观察一下吧”，有时病人的脸色就一下子沉了下来。特意请了假来看病，结果什么都没给做——会这么理解也不奇怪。说实话，年轻时的我，好像也是把这句话当作诊断不出来时的托词来用的。\n不过，开业将近二十年的现在，我认为这是医生手头所有检查中最便宜、而且意外可靠的一种。发烧、咳嗽大多会在几天内自然好转；反过来，真正需要处理的病，往往会随着时间推移露出真面目。如果想在初诊时就看透一切而做一项又一项检查，不仅会给病人的身体和钱包添负担，还可能被偶然发现的小异常牵着鼻子走。所谓让时间站在自己这边，就是这个意思。\n但是，这种“检查”有一个条件：负责观察的不是医生，而是病人本人或家属。如果连该看什么都不知道就被打发回家，那么等待就和被置之不理没有两样。所以现在我说完这句话之后，一定会补充两件事：出现什么样的变化时，不必等到约定的日子就来；以及即使没有变化，第几天再来让我看一看。\n“观察”的主语，在走出诊室的那一刻就换成了病人。只要不疏忽这次交接，这句话就绝不是偷懒的话。",
+      "en": "When I say 'Let's wait and see,' a patient's face sometimes clouds over. They took time off work to come, and nothing was done for them: no wonder they take it that way. To be honest, I think that when I was young I used the phrase as an evasion for the times I couldn't reach a diagnosis.\nNow, though, after nearly twenty years in my own practice, I consider it the cheapest test a doctor has, and a surprisingly reliable one. Most fevers and coughs settle by themselves within a few days. Conversely, the illnesses that really need treatment often reveal what they are as time passes. Try to see through everything at the first visit by ordering test after test, and you burden the patient's body and wallet, and may even end up chasing some small abnormality found by chance. That is what it means to have time on your side.\nThis 'test' has one condition, however: the one doing the watching is not the doctor but the patient or their family. Sent home without knowing what to look for, waiting is no different from being left alone. So now, whenever I say the phrase, I always add two things: what kind of change should bring them back without waiting for the appointment, and on which day they should come back to see me even if nothing has changed.\nThe subject of 'watch' changes to the patient the moment they leave the consulting room. As long as that handover isn't neglected, these are never the words of someone cutting corners."
+    },
+    "questions": [
+      {
+        "q": "「時間を味方につける」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「時間を味方につける」，是什么意思？",
+          "en": "What is meant by 「時間を味方につける」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "患者が仕事を休まずに済むよう、次の診察を数日後に回してもらうこと",
+          "日がたつにつれて病気の正体がはっきりしてくることを、診断に生かすこと",
+          "初診のうちに検査を重ねておき、結果が出るまでの日数を有効に使うこと",
+          "たまたま見つかった小さな異常が消えるのを待ち、詳しい検査をし直すこと"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「熱や咳の多くは、数日のうちに自然に治まっていきます」「本当に手を打つべき病気は、時間がたつにつれて、その正体を現してくることが少なくありません」。\n推理：轻病随时间自愈、重病随时间显形，于是等待本身就起到检查作用，对应“日がたつにつれて正体がはっきりする→用于诊断”。",
+          "en": "Evidence: 「熱や咳の多くは、数日のうちに自然に治まっていきます」「本当に手を打つべき病気は、時間がたつにつれて、その正体を現してくることが少なくありません」.\nReasoning: Mild illness fades and serious illness shows itself with time, so waiting works as a test: the option's 'using what becomes clear over the days for the diagnosis'."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说的是靠时间看清病情，没有说为了病人方便而推迟复诊。",
+            "en": "The point is that time reveals the illness, not that visits are put off for the patient's convenience."
+          },
+          null,
+          {
+            "zh": "笔者恰恰反对初诊时「検査を重ねれば」，说那会增加负担。",
+            "en": "The writer argues against 「検査を重ねれば」 at the first visit."
+          },
+          {
+            "zh": "文中说被小异常「振り回される」是多做检查的坏处，不是要等它消失再查。",
+            "en": "Being 「振り回される」 by small abnormalities is a cost of over-testing, not a plan to retest."
+          }
+        ]
+      },
+      {
+        "q": "筆者によれば、「待つことは放っておかれることと変わりません」となるのは、どのような場合か。",
+        "tr": {
+          "zh": "据笔者说，什么情况下会「待つことは放っておかれることと変わりません」？",
+          "en": "According to the writer, when does 「待つことは放っておかれることと変わりません」 apply?"
+        },
+        "difficulty": 2,
+        "options": [
+          "医者が患者の変化を自分の目で確かめないまま、診察を終えた場合",
+          "患者が予定の日を待たずに、何度も診察室に来てしまう場合",
+          "家で何に気をつければよいかを、患者や家族が知らされていない場合",
+          "数日たっても熱や咳が治まらず、病気の正体が分からない場合"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「何を見ればいいのか分からないまま家に帰されたのでは、待つことは放っておかれることと変わりません」。\n推理：条件是「何を見ればいいのか分からない」，即病人方没被告知该注意什么，对应选项。",
+          "en": "Evidence: 「何を見ればいいのか分からないまま家に帰されたのでは、待つことは放っておかれることと変わりません」.\nReasoning: The condition is 「何を見ればいいのか分からない」: the patient side has not been told what to watch for."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说观察的人本来就是病人和家属，「見ているのが医者ではなく」。",
+            "en": "The writer says the watcher is meant to be the patient: 「見ているのが医者ではなく」."
+          },
+          {
+            "zh": "笔者反而希望出现变化时「予定を待たずに来てほしい」。",
+            "en": "The writer actually wants them 「予定を待たずに来て」 when something changes."
+          },
+          null,
+          {
+            "zh": "这是观察的结果之一，与「放っておかれる」的条件无关。",
+            "en": "That is one possible result of watching, not the condition the phrase describes."
+          }
+        ]
+      },
+      {
+        "q": "筆者がこの文章で最も言いたいことは何か。",
+        "tr": {
+          "zh": "笔者在这篇文章中最想说的是什么？",
+          "en": "What does the writer most want to say?"
+        },
+        "difficulty": 3,
+        "options": [
+          "「様子を見ましょう」は、患者の負担を減らすために多用すべき言葉である。",
+          "「様子を見ましょう」と言われた患者は、遠慮せずに検査を求めるべきである。",
+          "「様子を見ましょう」は、見るべき点と次に来る日を伝えてはじめて意味を持つ。",
+          "「様子を見ましょう」は誤解を招くので、別の言い方に改めるべきである。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「必ず二つのことを付け加えるようにしています」「その引き継ぎを怠らないかぎり、これは決して手抜きの言葉ではないのです」。\n推理：两件事＝何种变化时来、第几天再来；「引き継ぎを怠らないかぎり」＝只有交代清楚才成立，对应“传达了要看的点和下次来的日子才有意义”。\n容易错：前文虽提到减轻负担，但那只是理由之一。",
+          "en": "Evidence: 「必ず二つのことを付け加えるようにしています」「その引き継ぎを怠らないかぎり、これは決して手抜きの言葉ではないのです」.\nReasoning: The two things are which changes to come back for and on which day to return; 「引き継ぎを怠らないかぎり」 means the phrase works only with that handover.\nTrap: Lighter burdens are mentioned, but only as one reason."
+        },
+        "wrong": [
+          {
+            "zh": "笔者没有主张多用；他强调的是附带说明，否则就等于放任不管。",
+            "en": "The writer doesn't urge using it more; without the added instructions it equals neglect."
+          },
+          {
+            "zh": "笔者认为初诊时多做检查有坏处，没有劝病人要求检查。",
+            "en": "The writer sees costs in extra tests and never urges patients to demand them."
+          },
+          null,
+          {
+            "zh": "笔者继续用这句话，只是一定「二つのことを付け加える」。",
+            "en": "He keeps the phrase and always 「二つのことを付け加える」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-325",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "歩道橋の真ん中で立ち止まっていると、人が駆け抜けていくたびに、足もとがかすかに揺れるのが分かる。初めて気づいたときは落ち着かなかったが、橋を設計する側から見れば、これはむしろ当然のことらしい。\nどんなに太い鋼材を使っても、外から加わる力をまったく受けずに済む構造物というものは造れない。風、車の重さ、地震、気温による伸び縮み。こうした力に正面から逆らおうとすれば、部材のどこかに力が集中し、そこからひびが入る。そこで橋は、あらかじめ動くことを前提に設計される。長い吊り橋になると、強風の日には橋桁が横に大きく振れることまで計算に入れてあるという。継ぎ目に設けられた、櫛の歯を互い違いに組み合わせたような金具も、橋が伸び縮みしても路面が途切れないための工夫である。\nもっとも、揺れさえすればよいというわけではない。一九四〇年、アメリカで完成したばかりの吊り橋が、それほど強くもない風を受けて大きくねじれ始め、ついには崩れ落ちた。命取りになったのは揺れそのものではない。風と橋の動きがかみ合い、揺れが収まらずに膨らみ続けたことである。以来、大きな橋の設計では、模型に風を当てて、揺れがどう育っていくかを確かめることが欠かせなくなった。\n動くことは許し、しかし揺れを増やさない。橋の強さとは、どれだけ硬いかではなく、受けた力をどう逃がし、どう鎮めるかという、ふるまいの問題なのだろう。",
+    "tr": {
+      "zh": "站在过街天桥中间不动，就能感觉到每当有人跑过，脚下都会微微晃动。第一次注意到时心里有点不踏实，但从设计桥梁的人看来，这反倒是理所当然的事。\n不管用多粗的钢材，也造不出完全不受外力的构造物。风、车辆的重量、地震、气温引起的热胀冷缩——如果要正面对抗这些力，力就会集中在构件的某个地方，裂缝便从那里产生。所以桥在设计时就以“会动”为前提。长的悬索桥，据说连大风天桥面会大幅横向摆动都计算在内。接缝处那种像梳齿交错咬合的金属件，也是为了让桥伸缩时路面不至于断开而下的功夫。\n不过，并不是只要会晃就行。1940年，美国一座刚刚建成的悬索桥，在并不算强的风中开始剧烈扭动，最后垮塌了。致命的不是摇晃本身，而是风和桥的运动相互咬合，摇晃停不下来、不断变大。从那以后，在大桥的设计中，用模型吹风、确认摇晃会如何发展，就成了不可缺少的步骤。\n允许它动，但不让摇晃加剧。桥的强度不在于有多硬，而在于如何把受到的力卸掉、如何让它平息——是一个关于“举止”的问题吧。",
+      "en": "If you stand still in the middle of a pedestrian bridge, you can feel the deck tremble slightly each time someone runs past. The first time I noticed it I felt uneasy, but to those who design bridges this is apparently only to be expected.\nHowever thick the steel, no structure can be built that escapes the forces acting on it altogether. Wind, the weight of vehicles, earthquakes, expansion and contraction with the temperature: try to resist them head-on, and the force gathers at some point in a member, and a crack starts there. So bridges are designed on the assumption that they will move. With long suspension bridges, it is said, even the deck swinging far to the side on a stormy day is built into the calculations. The joints fitted with metal pieces like interlocking comb teeth are another device, there so that the road surface stays continuous as the bridge expands and contracts.\nThat does not mean, though, that swaying is all it takes. In 1940 a newly finished suspension bridge in America began to twist violently in a wind that was not especially strong, and in the end it collapsed. What proved fatal was not the movement itself: the wind and the bridge's motion locked together, and the swaying never died down but kept growing. Since then, testing models in wind to see how a sway develops has become indispensable in designing large bridges.\nAllow it to move, but don't let the swaying build up. The strength of a bridge, it seems, lies not in how stiff it is but in its behaviour: how it lets the forces it takes escape, and how it calms them."
+    },
+    "questions": [
+      {
+        "q": "「これはむしろ当然のことらしい」とあるが、なぜ当然なのか。",
+        "tr": {
+          "zh": "文中说「これはむしろ当然のことらしい」，为什么是理所当然的？",
+          "en": "Why is it 「これはむしろ当然のことらしい」?"
+        },
+        "difficulty": 1,
+        "options": [
+          "気温による伸び縮みで、路面の継ぎ目が少しずつずれていくから",
+          "歩道橋は、人が走って渡ることを想定せずに造られているから",
+          "鋼材を細くするほど橋全体が軽くなり、揺れが小さく抑えられるから",
+          "力に逆らわずにある程度動くよう、もともと橋が設計されているから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「こうした力に正面から逆らおうとすれば、部材のどこかに力が集中し、そこからひびが入る」「そこで橋は、あらかじめ動くことを前提に設計される」。\n推理：脚下晃动是“会动”这一设计前提的表现；「正面から逆らおうとすれば」坏处大，所以选“不对抗、适度地动”。",
+          "en": "Evidence: 「こうした力に正面から逆らおうとすれば、部材のどこかに力が集中し、そこからひびが入る」「そこで橋は、あらかじめ動くことを前提に設計される」.\nReasoning: The deck's trembling shows the design premise that bridges move; resisting 「正面から」 causes cracks, hence 'moving somewhat instead of resisting'."
+        },
+        "wrong": [
+          {
+            "zh": "接缝处的金属件正是为了让路面不断开，不是晃动的原因。",
+            "en": "The joints keep the surface continuous; they are not why the deck trembles."
+          },
+          {
+            "zh": "文中没有这样说；晃动是设计时就预料到的现象。",
+            "en": "The text says no such thing; the movement is expected by design."
+          },
+          {
+            "zh": "文中说的是再粗的钢材也无法不受力，没提到用细钢材减轻晃动。",
+            "en": "The text says even thick steel can't avoid forces; thinner steel is never mentioned."
+          },
+          null
+        ]
+      },
+      {
+        "q": "一九四〇年の吊り橋が崩れ落ちた原因について、本文に合うものはどれか。",
+        "tr": {
+          "zh": "关于1940年那座悬索桥垮塌的原因，哪一项符合本文？",
+          "en": "Which agrees with the text about why the 1940 suspension bridge collapsed?"
+        },
+        "difficulty": 2,
+        "options": [
+          "想定をはるかに超える強風を受けて、部材の一か所に力が集中したこと",
+          "動くことを許さない硬い造りだったため、継ぎ目からひびが入ったこと",
+          "完成を急いだために、継ぎ目の金具が橋の伸び縮みに追いつかなかったこと",
+          "風と橋の動きが同調し、揺れが鎮まらずに大きくなっていったこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「風と橋の動きがかみ合い、揺れが収まらずに膨らみ続けたことである」。\n推理：「かみ合い」＝同调，「収まらずに膨らみ続けた」＝平息不下来、越来越大。\n容易错：「命取りになったのは揺れそのものではない」，所以并非“晃动本身/风太强”。",
+          "en": "Evidence: 「風と橋の動きがかみ合い、揺れが収まらずに膨らみ続けたことである」.\nReasoning: 「かみ合い」 = moving in step; 「収まらずに膨らみ続けた」 = not settling but growing.\nTrap: 「命取りになったのは揺れそのものではない」, so neither the sway itself nor a very strong wind is the cause."
+        },
+        "wrong": [
+          {
+            "zh": "文中说风「それほど強くもない」。",
+            "en": "The text says the wind was 「それほど強くもない」."
+          },
+          {
+            "zh": "文中说「命取りになったのは揺れそのものではない」，问题在摇晃不断变大，并非太硬。",
+            "en": "The text blames the growing sway, not stiffness: 「命取りになったのは揺れそのものではない」."
+          },
+          {
+            "zh": "文中没有提到赶工或接缝金属件出问题。",
+            "en": "Nothing is said about haste or the joints failing."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者は、橋の強さをどのようなものだと考えているか。",
+        "tr": {
+          "zh": "笔者认为桥的强度是什么样的东西？",
+          "en": "What does the writer think the strength of a bridge is?"
+        },
+        "difficulty": 2,
+        "options": [
+          "風や地震を受けてもほとんど動かない、部材の硬さと太さ",
+          "揺れることで、風や車の重さをすべて受け流してしまう柔らかさ",
+          "どんな揺れにも耐えられるように、あらかじめ計算された重さ",
+          "力を受けて動きながらも、その揺れを大きくさせないふるまい"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「動くことは許し、しかし揺れを増やさない」「受けた力をどう逃がし、どう鎮めるかという、ふるまいの問題」。\n推理：既要「逃がし」（动），又要「鎮める」（不让摇晃加剧），两半都要有。",
+          "en": "Evidence: 「動くことは許し、しかし揺れを増やさない」「受けた力をどう逃がし、どう鎮めるかという、ふるまいの問題」.\nReasoning: Both halves are needed: letting force escape by moving, and calming it so the sway doesn't grow."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说强度「どれだけ硬いかではなく」。",
+            "en": "The writer says strength is 「どれだけ硬いかではなく」."
+          },
+          {
+            "zh": "只会晃不够，「揺れさえすればよいというわけではない」，还要不让摇晃增大。",
+            "en": "Swaying alone isn't enough: 「揺れさえすればよいというわけではない」."
+          },
+          {
+            "zh": "文中计算的是可能的摆动，没说靠重量来承受一切摇晃。",
+            "en": "What is calculated is the expected swing, not a weight to withstand every sway."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-326",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "教師になって三年目の冬、私は答案の読み方を変えた。それまでは、正解と不正解に仕分けて点数をつけ、返却すれば仕事は終わりだと思っていた。きっかけは、二次方程式の文章題だった。四十人のうち十二人が、そろって同じ間違った答えを書いてきたのである。\n単なる計算ミスなら、間違い方は人によってばらばらになるはずだ。十二人が同じ数字にたどり着いたということは、どこかに共通の道筋があったことになる。答案を並べて途中式を追ってみると、全員が、方程式の二つの解のうち、問題の条件に合わない方を消さずに残していた。そこで思い当たった。私は授業で、解を求めるところまでは丁寧に説明しながら、その解が問題の答えとして意味を持つかどうかを確かめる手順を、「あとは当たり前だから」と省いていたのだ。\n以来、私は採点の前に、まず誤答を集めることにしている。正解からは、生徒がどこまで分かっているかはあまり見えてこない。誤答には、生徒が頭の中でどう考えたかが、そのまま残っている。とりわけ、何人もが同じところでつまずいているなら、それは生徒の不注意というより、私の説明の穴を示していると考えたほうがいい。\n同僚には、採点に時間をかけすぎだと笑われる。だが、×をつけるだけなら機械にもできる。誤答を読むのは、教える側が自分の授業の答え合わせをする時間なのだと、私は思っている。",
+    "tr": {
+      "zh": "当老师第三年的冬天，我改变了读答卷的方式。在那之前，我以为把答卷分成对和错、打上分数发回去，工作就结束了。契机是一道一元二次方程的应用题。四十个人里有十二个人，写了一模一样的错误答案。\n如果只是计算失误，错法应该因人而异。十二个人得出同一个数字，说明某处有一条共同的思路。我把答卷排开，顺着中间步骤看下去，发现所有人都把方程两个解中不符合题目条件的那一个留着没有舍去。这时我想到了：我在课上把求解的过程讲得很仔细，却以“剩下的理所当然”为由，省掉了检验这个解作为题目答案是否有意义的步骤。\n从那以后，我在批改之前都会先把错误答案收集起来。从正确答案里，看不太出学生懂到什么程度；错误答案里，却原原本本地留着学生在脑子里是怎么想的。尤其是好几个人在同一个地方栽跟头时，与其说是学生粗心，不如认为那暴露了我讲解中的漏洞。\n同事笑我批卷花的时间太多。可是，光打叉的话机器也能做。读错误答案，是教的一方给自己的课对答案的时间——我是这么想的。",
+      "en": "In the winter of my third year as a teacher, I changed the way I read answer sheets. Until then I had thought my job was done once I had sorted the answers into right and wrong, marked them and handed them back. What changed things was a word problem with a quadratic equation. Twelve of my forty students had all written the same wrong answer.\nIf it were simply a slip in calculation, the mistakes ought to vary from student to student. Twelve students arriving at the same number meant they had followed a common path somewhere. When I laid the sheets side by side and traced their working, I found that every one of them had kept the solution of the equation that did not fit the problem's conditions instead of discarding it. Then it dawned on me. In class I had explained carefully how to find the solutions, but I had skipped the step of checking whether a solution made sense as an answer to the problem, saying 'the rest is obvious.'\nSince then I gather the wrong answers first, before marking. Right answers don't reveal much about how far a student understands; wrong ones keep intact how the student was thinking. Above all, when several students stumble in the same place, I had better take it as a hole in my explanation rather than as their carelessness.\nMy colleagues laugh that I spend too long on marking. But a machine can put crosses on wrong answers. Reading the wrong answers, I think, is the time when the one who teaches checks the answers to their own lessons."
+    },
+    "questions": [
+      {
+        "q": "筆者が、十二人の答えを単なる計算ミスではないと考えたのはなぜか。",
+        "tr": {
+          "zh": "笔者为什么认为那十二个人的答案不只是计算失误？",
+          "en": "Why did the writer think the twelve answers were not just slips in calculation?"
+        },
+        "difficulty": 2,
+        "options": [
+          "十二人とも、途中式を書かずに答えだけを書いてきていたから",
+          "四十人のうち十二人という人数が、不注意では片づけられないほど多かったから",
+          "間違えた十二人が皆、ふだんは計算を得意としている生徒だったから",
+          "計算ミスであれば、間違った答えは生徒ごとに違ってくるはずだから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「単なる計算ミスなら、間違い方は人によってばらばらになるはずだ」「十二人が同じ数字にたどり着いた」。\n推理：「ばらばらになるはず」＝“应该因人而异”，而实际答案相同，所以不是偶然失误。\n容易错：不是因为人数多，而是因为答案一致。",
+          "en": "Evidence: 「単なる計算ミスなら、間違い方は人によってばらばらになるはずだ」「十二人が同じ数字にたどり着いた」.\nReasoning: 「ばらばらになるはず」 = should differ from person to person; the answers were identical, so they were not random slips.\nTrap: The point is the identical answer, not the number of students."
+        },
+        "wrong": [
+          {
+            "zh": "笔者是「途中式を追ってみる」才找到原因，说明学生写了中间步骤。",
+            "en": "The writer 「途中式を追ってみる」, so the students did write their working."
+          },
+          {
+            "zh": "笔者看重的是答案「同じ数字」，不是人数多。",
+            "en": "What mattered was 「同じ数字」, not how many students there were."
+          },
+          {
+            "zh": "文中没有提到这些学生平时擅长计算。",
+            "en": "Nothing is said about these students being good at calculation."
+          },
+          null
+        ]
+      },
+      {
+        "q": "この例で、「私の説明の穴」にあたるのはどのようなことか。",
+        "tr": {
+          "zh": "在这个例子中，相当于「私の説明の穴」的是什么？",
+          "en": "In this example, what corresponds to 「私の説明の穴」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "解を求めるまでの計算の手順を、時間がなくて急いで省いてしまったこと",
+          "二次方程式の解き方を、文章題に当てはめずに説明してしまったこと",
+          "方程式の二つの解のうち、片方を消す理由を詳しく説明しすぎたこと",
+          "出てきた解が問題の条件に合うかどうかを確かめる手順を、教えていなかったこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「その解が問題の答えとして意味を持つかどうかを確かめる手順を……省いていたのだ」。\n推理：「省いていた」＝没教；「問題の答えとして意味を持つか」＝是否符合题目条件。漏洞就在验根这一步。",
+          "en": "Evidence: 「その解が問題の答えとして意味を持つかどうかを確かめる手順を……省いていたのだ」.\nReasoning: 「省いていた」 = didn't teach; 「問題の答えとして意味を持つか」 = whether it fits the problem's conditions. The hole is that checking step."
+        },
+        "wrong": [
+          {
+            "zh": "求解过程笔者是「丁寧に説明しながら」讲的。",
+            "en": "He explained finding the solutions 「丁寧に説明しながら」."
+          },
+          {
+            "zh": "文中没有说讲解脱离了应用题；漏掉的是验根这一步。",
+            "en": "Nothing says the method was taught apart from word problems; the missing step was checking."
+          },
+          {
+            "zh": "恰恰相反，笔者省略了这一步，学生才没有舍去不合的解。",
+            "en": "The opposite: he skipped that step, so students didn't discard the wrong solution."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者は、誤答を読むことをどのようなものだと考えているか。",
+        "tr": {
+          "zh": "笔者认为读错误答案是一件怎样的事？",
+          "en": "How does the writer see reading wrong answers?"
+        },
+        "difficulty": 2,
+        "options": [
+          "生徒の不注意を見つけ、一人一人に注意を与えるための作業",
+          "生徒の考え方をたどり、教える側が自分の授業を点検する作業",
+          "機械による採点では見落とされる、計算ミスを拾うための作業",
+          "同僚より時間をかけて、生徒に丁寧な評価を返すための作業"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「誤答を読むのは、教える側が自分の授業の答え合わせをする時間なのだ」。\n推理：「自分の授業の答え合わせ」＝检查自己的课；「頭の中でどう考えたかが、そのまま残っている」＝能顺着学生的思路看。",
+          "en": "Evidence: 「誤答を読むのは、教える側が自分の授業の答え合わせをする時間なのだ」.\nReasoning: 「自分の授業の答え合わせ」 = checking one's own teaching; wrong answers keep 「頭の中でどう考えたか」, so the teacher follows the students' thinking."
+        },
+        "wrong": [
+          {
+            "zh": "笔者认为大家在同一处出错，「生徒の不注意というより」是讲解的问题。",
+            "en": "He sees shared mistakes as his own gap, 「生徒の不注意というより」."
+          },
+          null,
+          {
+            "zh": "笔者说「×をつけるだけなら機械にもできる」，重点不在找计算错误。",
+            "en": "He says 「×をつけるだけなら機械にもできる」; finding slips isn't the point."
+          },
+          {
+            "zh": "花时间是同事笑他的地方，不是读错答的目的。",
+            "en": "Taking longer is what colleagues tease him about, not the purpose."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-327",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "博物館の展示室に並んでいるのは、所蔵品のごく一部にすぎない。館によって差はあるものの、収蔵品の大半は、来館者の目に触れることのない収蔵庫で眠っている。見学会でそう説明すると、決まって「では、見せないものを何のために持っているのか」という質問が出る。もっともな疑問である。\n私が勤める自然史系の博物館の収蔵庫には、同じ種類の鳥の標本が何百羽分も収められた引き出しがある。展示に使うだけなら、形のよいものが一羽あれば足りる。それでも同じものを集め続けるのは、一羽では分からないことが、数がそろってはじめて見えてくるからだ。採集された年代や場所の異なる標本を比べれば、体の大きさや羽の色が、時代とともにどう移り変わってきたかをたどることができる。\nさらに言えば、標本は、それを集めた人々が想像もしなかった使われ方をすることも珍しくない。百年前の研究者は、遺伝子を調べる技術など知るよしもなかった。それでも彼らが残した標本から、いまでは当時の生き物の遺伝子が読み取られ、環境の変化を知る手がかりになっている。収蔵品の価値は、集めた時点で決まるものではないのである。\nその意味で、収蔵庫は倉庫というより、まだ立てられていない問いへの答えを預かっておく場所だと言えよう。展示室が今の来館者のためにあるとすれば、収蔵庫は、まだ生まれていない研究者のためにある。見せないものを持ち続ける理由は、そこにある。",
+    "tr": {
+      "zh": "博物馆展厅里陈列的，不过是馆藏的极小一部分。虽然各馆情况不同，但大部分藏品都沉睡在参观者看不到的库房里。在参观活动中这样一讲，必定会有人问：“那么，不展示的东西是为了什么而收着呢？”这是很合理的疑问。\n我工作的自然史博物馆的库房里，有一些抽屉里放着同一种鸟的标本，多达几百只。如果只是为了展览，有一只形态好的就够了。之所以还要不断收集同样的东西，是因为有些事情一只看不出来，数量凑齐了才能看清。比较采集年代和地点不同的标本，就能追溯体形大小和羽毛颜色是怎样随着时代变化的。\n再进一步说，标本被以收集者完全没想到的方式利用，也并不稀奇。一百年前的研究者无从知道还有调查基因的技术。尽管如此，如今人们却能从他们留下的标本中读取当时生物的基因，作为了解环境变化的线索。藏品的价值，并不是在收集的那一刻就确定的。\n从这个意义上说，与其说库房是仓库，不如说它是替尚未被提出的问题保管答案的地方。如果说展厅是为现在的参观者而存在的，那么库房就是为尚未出生的研究者而存在的。一直收藏着不展示的东西，理由就在这里。",
+      "en": "What is on show in a museum's galleries is only a tiny part of its holdings. It varies from museum to museum, but most of the collection lies asleep in storerooms that visitors never see. Whenever I explain this on a guided tour, someone always asks, 'Then what are you keeping things nobody sees for?' It is a fair question.\nIn the storeroom of the natural history museum where I work there are drawers holding specimens of a single species of bird, several hundred of them. For display, one well-shaped bird would be enough. We go on collecting the same thing because some things can't be seen in one bird and only become visible once you have many. Compare specimens collected in different years and places, and you can trace how body size or plumage colour has shifted over time.\nWhat is more, specimens are often used in ways the people who collected them never imagined. Researchers a hundred years ago could not have known of any technique for examining genes. Yet today the genes of creatures of that time are read from the specimens they left, and serve as clues to how the environment has changed. The value of a collection is not settled at the time it is gathered.\nIn that sense the storeroom is less a warehouse than a place that holds answers to questions not yet asked. If the galleries exist for today's visitors, the storeroom exists for researchers who have not yet been born. That is why we go on keeping what we never show."
+    },
+    "questions": [
+      {
+        "q": "筆者の博物館が、同じ種類の鳥の標本を何百羽分も持っているのはなぜか。",
+        "tr": {
+          "zh": "笔者所在的博物馆为什么收藏着几百只同一种鸟的标本？",
+          "en": "Why does the writer's museum keep several hundred specimens of one bird species?"
+        },
+        "difficulty": 1,
+        "options": [
+          "展示に使う形のよい一羽を、その中から選び出すため",
+          "遺伝子を調べる技術が生まれる前に、数を確保しておくため",
+          "多くの標本を比べて、時代による変化をたどるため",
+          "その種類の鳥が減っていることを、来館者に示すため"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「一羽では分からないことが、数がそろってはじめて見えてくるからだ」「時代とともにどう移り変わってきたかをたどることができる」。\n推理：「数がそろって」＝比较大量标本；「時代とともにどう移り変わってきたか」＝随时代的变化。",
+          "en": "Evidence: 「一羽では分からないことが、数がそろってはじめて見えてくるからだ」「時代とともにどう移り変わってきたかをたどることができる」.\nReasoning: 「数がそろって」 = comparing many specimens; 「時代とともにどう移り変わってきたか」 = change over time."
+        },
+        "wrong": [
+          {
+            "zh": "文中说展示用「一羽あれば足りる」，收集很多不是为了挑选展品。",
+            "en": "For display 「一羽あれば足りる」; the many are not for choosing an exhibit."
+          },
+          {
+            "zh": "基因技术是后来才有的用途，收集者当初「知るよしもなかった」。",
+            "en": "Gene techniques came later; collectors 「知るよしもなかった」 of them."
+          },
+          null,
+          {
+            "zh": "这些标本放在库房里，不给参观者看，文中也没提鸟在减少。",
+            "en": "These are kept in storage, unseen, and no decline is mentioned."
+          }
+        ]
+      },
+      {
+        "q": "「収蔵品の価値は、集めた時点で決まるものではない」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「収蔵品の価値は、集めた時点で決まるものではない」，是什么意思？",
+          "en": "What is meant by 「収蔵品の価値は、集めた時点で決まるものではない」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "標本は年月がたって古くなるほど、珍しくなって値打ちが上がるということ",
+          "展示室に出されるかどうかによって、収蔵品の価値が大きく変わるということ",
+          "集めた研究者の名声によって、標本の価値が後になって決まるということ",
+          "後の時代の技術によって、集めた人の思いもよらない調べ方が可能になるということ"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「百年前の研究者は、遺伝子を調べる技術など知るよしもなかった」「いまでは当時の生き物の遺伝子が読み取られ」。\n推理：当初想不到的技术，后来让标本有了新用途，所以价值不是收集时就定下的，对应“后世技术使意想不到的调查成为可能”。",
+          "en": "Evidence: 「百年前の研究者は、遺伝子を調べる技術など知るよしもなかった」「いまでは当時の生き物の遺伝子が読み取られ」.\nReasoning: A technique no one foresaw later gave the specimens a new use, so their value wasn't fixed when they were gathered."
+        },
+        "wrong": [
+          {
+            "zh": "文中说的是新技术带来新用途，不是年代久远本身使其值钱。",
+            "en": "The point is new uses from new techniques, not age making things rarer."
+          },
+          {
+            "zh": "笔者恰恰在说不展示的藏品也有价值。",
+            "en": "The writer argues that unshown items have value too."
+          },
+          {
+            "zh": "文中没有提到研究者的名声。",
+            "en": "The collectors' fame is never mentioned."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者は、収蔵庫をどのような場所だと考えているか。",
+        "tr": {
+          "zh": "笔者认为库房是什么样的地方？",
+          "en": "What kind of place does the writer think the storeroom is?"
+        },
+        "difficulty": 2,
+        "options": [
+          "今の来館者には見せられない、貴重な品を守っておく場所",
+          "展示しきれない収蔵品を、傷まないように保管しておく倉庫",
+          "将来の研究者が抱く問いに備えて、資料を手放さずにおく場所",
+          "研究者だけが立ち入って、次の展示の準備を進める場所"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「まだ立てられていない問いへの答えを預かっておく場所」「収蔵庫は、まだ生まれていない研究者のためにある」。\n推理：「まだ立てられていない問い」＝将来的人会提出的问题；「預かっておく」＝保留不丢。\n容易错：「倉庫」是笔者否定的说法。",
+          "en": "Evidence: 「まだ立てられていない問いへの答えを預かっておく場所」「収蔵庫は、まだ生まれていない研究者のためにある」.\nReasoning: 「まだ立てられていない問い」 = questions future people will ask; 「預かっておく」 = keep hold of.\nTrap: 「倉庫」 is the view the writer sets aside."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说展厅才是为「今の来館者」的，库房为未来的研究者。",
+            "en": "The galleries are for 「今の来館者」; the storeroom is for future researchers."
+          },
+          {
+            "zh": "笔者说收藏库「倉庫というより」是别的东西。",
+            "en": "The writer says it is something other than a warehouse: 「倉庫というより」."
+          },
+          null,
+          {
+            "zh": "文中没有说库房是准备展览的地方。",
+            "en": "Nothing says the storeroom is for preparing exhibitions."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-328",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "年末の大掃除で、机のいちばん下の引き出しから封筒の束が出てきた。宛名はすべて父である。切手まで貼ったものが二通あったが、どれも封をしたまま、一度も投函されていなかった。\n書いたのは、二十代の終わりの数年間だ。進路をめぐって父と口論になって以来、ほとんど口をきかない時期が続いていた。言い返せなかったこと、本当は分かってほしかったこと、それに、言い過ぎたと悔やんでいること。手紙はいつも腹が立ったときに書き始められ、書き終えるころには、決まって出す気が失せていた。\n久しぶりに読み返して、妙なことに気づいた。古い手紙ほど父を責める言葉が長く、新しいものほど短いのである。最後の一通は便箋一枚にも満たず、ほとんどが自分の近況だった。父に向かって話しているつもりで、私は実のところ、自分の言い分を一つずつ確かめては手放していたのかもしれない。出さなかったのではない。出す必要がなくなるまで書いていた、と言ったほうが近い気がする。\nその後、父とはいつの間にか、何事もなかったように話すようになった。手紙のことは今も知らせていない。仲直りのきっかけを人に聞かれても、うまく答えられない。ただ、口をきかなかったあの数年間も、私の中では父との会話がずっと続いていた。届かなかった手紙は、その記録なのだと思う。\n束は結局、捨てずに元の引き出しへ戻した。次に開けるのがいつになるかは分からない。",
+    "tr": {
+      "zh": "年底大扫除时，从书桌最底层的抽屉里翻出一沓信封。收信人全是父亲。其中有两封连邮票都贴好了，但每一封都封着口，一次也没有寄出去过。\n那是我快三十岁时那几年写的。自从因为前途问题和父亲吵了一架，我们有很长一段时间几乎不说话。没能顶回去的话，其实很希望他理解的事，还有后悔自己说得太过分的话。信总是在生气的时候开始写，而写完的时候，寄出去的念头总会消失。\n隔了很久重读，我发现了一件怪事：越早的信，责备父亲的话越长；越晚的信，越短。最后一封连一张信纸都没写满，几乎都是我自己的近况。我以为自己是在对父亲说话，其实也许是在把自己的理由一条条确认，然后一条条放下。与其说没有寄出，不如说是一直写到不再需要寄出为止——这样说好像更贴切。\n后来，不知不觉间，我和父亲又像什么都没发生过一样说起话来。信的事，至今没有告诉他。别人问起我们和好的契机，我也答不上来。只是，在不说话的那几年里，我心里和父亲的对话一直没有停过。没有寄到的信，就是那段对话的记录吧。\n那沓信最终没有扔，我把它放回了原来的抽屉。下一次打开会是什么时候，我也不知道。",
+      "en": "During the year-end cleaning, a bundle of envelopes turned up in the bottom drawer of my desk. Every one was addressed to my father. Two even had stamps on them, but all were sealed, and not one had ever been posted.\nI wrote them over a few years at the end of my twenties. Since a quarrel with my father over my career, we had gone through a long stretch of barely speaking. What I hadn't managed to say back, what I really wanted him to understand, and what I regretted having said too harshly. The letters were always begun when I was angry, and by the time I finished one, the wish to send it had invariably gone.\nReading them again after so long, I noticed something odd. The older the letter, the longer its reproaches to my father; the newer, the shorter. The last one didn't fill a single sheet and was mostly news about myself. Thinking I was talking to my father, perhaps I was actually checking my grievances one by one and letting each of them go. It wasn't that I didn't send them. It seems closer to say that I wrote until there was no longer any need to send them.\nAfterwards, without my noticing when, my father and I started talking again as if nothing had happened. I still haven't told him about the letters. When people ask what brought us back together, I can't really answer. All I know is that even in those years of silence, the conversation with my father went on inside me. The letters that never arrived are, I think, the record of it.\nIn the end I didn't throw the bundle away but put it back in the same drawer. I don't know when I will next open it."
+    },
+    "questions": [
+      {
+        "q": "「妙なこと」とは、どのようなことか。",
+        "tr": {
+          "zh": "「妙なこと」指的是什么事？",
+          "en": "What is the 「妙なこと」?"
+        },
+        "difficulty": 1,
+        "options": [
+          "古い手紙ほど、自分の近況について多く書かれていたこと",
+          "切手を貼った手紙が、一通も投函されずに残っていたこと",
+          "最後の一通だけが、父への非難で埋め尽くされていたこと",
+          "手紙が新しくなるにつれて、父を責める部分が短くなっていたこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「古い手紙ほど父を責める言葉が長く、新しいものほど短いのである」。\n推理：「〜ほど…、〜ほど…」＝越旧越长、越新越短；「父を責める言葉」＝责备父亲的部分。",
+          "en": "Evidence: 「古い手紙ほど父を責める言葉が長く、新しいものほど短いのである」.\nReasoning: The paired 「〜ほど」 = the older, the longer; the newer, the shorter. 「父を責める言葉」 = the reproaching part."
+        },
+        "wrong": [
+          {
+            "zh": "近况占大部分的是「最後の一通」，即最新的一封。",
+            "en": "It was 「最後の一通」, the newest, that was mostly personal news."
+          },
+          {
+            "zh": "这是第一段提到的事实，不是重读时才发现的怪事。",
+            "en": "That was noted in paragraph one, not discovered on rereading."
+          },
+          {
+            "zh": "最后一封恰恰几乎都是近况。",
+            "en": "The last letter was in fact mostly personal news."
+          },
+          null
+        ]
+      },
+      {
+        "q": "「出す必要がなくなるまで書いていた」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「出す必要がなくなるまで書いていた」，是什么意思？",
+          "en": "What is meant by 「出す必要がなくなるまで書いていた」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "書くことで自分の気持ちに区切りがつき、父に伝えなくてもよくなったということ",
+          "父のほうから謝ってくるまで、手紙を書き続けていたということ",
+          "父とまた話せるようになったので、手紙を書くのをやめたということ",
+          "父に読まれても困らない内容になるまで、何度も書き直していたということ"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「自分の言い分を一つずつ確かめては手放していたのかもしれない」。\n推理：「確かめては手放して」＝写的过程中整理并放下自己的不满；放下了，自然就「出す必要がなくなる」，对应“心里有了了结，不用再告诉父亲”。",
+          "en": "Evidence: 「自分の言い分を一つずつ確かめては手放していたのかもしれない」.\nReasoning: 「確かめては手放して」 = sorting out and letting go of his grievances while writing; once they were let go, there was 「出す必要がなくなる」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有说父亲道歉；和好是「いつの間にか」的。",
+            "en": "No apology is mentioned; they made up 「いつの間にか」."
+          },
+          {
+            "zh": "和好是「その後」的事，手纸不寄出是在那之前。",
+            "en": "Reconciling came 「その後」, after the letters."
+          },
+          {
+            "zh": "笔者是每次生气写新的信，不是反复修改同一封。",
+            "en": "He wrote new letters each time he was angry, not drafts of one letter."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、出さなかった手紙をどのようなものだと考えているか。",
+        "tr": {
+          "zh": "笔者认为那些没寄出的信是什么样的东西？",
+          "en": "How does the writer see the letters he never sent?"
+        },
+        "difficulty": 2,
+        "options": [
+          "父と仲直りするきっかけになった、思い出深い手紙",
+          "口をきかずにいた間も、心の中で父と交わしていた会話の跡",
+          "いつか父に読んでもらうために、大切にしまっておく手紙",
+          "父に言えなかった非難を、いつか確かめるための証拠"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「私の中では父との会話がずっと続いていた。届かなかった手紙は、その記録なのだと思う」。\n推理：「その記録」的「その」＝心中与父亲持续的对话；「記録」＝“痕迹”。",
+          "en": "Evidence: 「私の中では父との会話がずっと続いていた。届かなかった手紙は、その記録なのだと思う」.\nReasoning: 「その」 in 「その記録」 is the conversation with his father that went on inside him; 「記録」 = the trace of it."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说被问到和好的契机时「うまく答えられない」。",
+            "en": "Asked what brought them together, he 「うまく答えられない」."
+          },
+          null,
+          {
+            "zh": "笔者「手紙のことは今も知らせていない」，也不知何时再打开。",
+            "en": "He 「手紙のことは今も知らせていない」 and has no plan to show them."
+          },
+          {
+            "zh": "笔者把它看作对话的记录，并没有要拿来追究。",
+            "en": "He sees them as a record of a conversation, not evidence to use."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-329",
+    "type": "mid",
+    "difficulty": 3,
+    "passage": "港の風景を一変させたのは、何の変哲もない鉄の箱だった。一九五〇年代のアメリカで、ある運送業者が、トラックの荷台ごと船に載せてしまえば荷物を積み替える手間が省けると考えたのが始まりだとされる。やがて箱の寸法が国際的にそろえられると、同じ箱が、船からトレーラーへ、さらに貨車へと、中身に一度も手を触れられないまま世界中を行き来するようになった。\nそれ以前の港では、袋や樽や木箱を、港湾労働者が一つ一つ担いで船に積み込んでいた。一隻の荷役に何日もかかり、その間、船は岸壁につながれたままだった。コンテナはこの時間を劇的に縮め、運賃を押し下げた。遠い国で作られた品物を私たちが安く手にできるのは、この箱のおかげだと言っても過言ではない。\nしかし、変わったのは物の流れだけではない。巨大なクレーンと、箱を何段にも積んでおく広大な土地が必要になったため、港は古い市街地の岸壁を離れ、郊外の埋め立て地へと移っていった。大勢の労働者も要らなくなった。かつて船乗りや荷役の人々でにぎわった港町の酒場や食堂、宿屋は客を失い、店を閉じたところも少なくない。取り残された古い倉庫や桟橋が、商業施設や公園として生まれ変わり、観光客を集めるようになったのは、ずっと後のことである。\n港と町は、長いあいだ一つの生き物のように結びついていた。規格をそろえた箱は、物を運ぶ効率と引き換えに、その結びつきを静かにほどいてしまったのである。",
+    "tr": {
+      "zh": "让港口面貌彻底改变的，是一个毫不起眼的铁箱子。据说起源于20世纪50年代的美国：一位运输业者想到，如果把卡车的货厢整个装上船，就能省去倒换货物的工夫。后来箱子的尺寸在国际上统一起来，同一个箱子从船上到拖车、再到火车货车，里面的东西一次也不被碰，就在全世界来来往往。\n在那之前的港口，是由码头工人把袋子、木桶、木箱一件件扛上船的。装卸一艘船要花好几天，这段时间里船一直拴在码头上。集装箱把这段时间大幅缩短，压低了运费。说我们能便宜地买到远方国家生产的东西是多亏了这个箱子，也不为过。\n然而，改变的并不只是物流。因为需要巨大的起重机和能把箱子堆好几层的广阔土地，港口离开了旧市区的码头，迁到了郊外的填海地上。也不再需要大批工人。过去因船员和装卸工人而热闹的港口小镇的酒馆、食堂、旅店失去了客人，关门的也不少。被遗留下来的旧仓库和栈桥改造成商业设施和公园、吸引游客，那是很久以后的事了。\n长久以来，港口和城镇像一个生命体一样紧密相连。统一了规格的箱子，以运输效率为代价，悄悄地解开了这种联系。",
+      "en": "What transformed the look of harbours was an utterly ordinary steel box. It is said to have begun in 1950s America, when a trucking man reasoned that loading the trailer itself onto the ship would save the trouble of reloading the cargo. Once the boxes' dimensions were standardised internationally, the same box began travelling the world from ship to trailer to railway wagon without its contents ever being touched.\nBefore that, dockworkers carried sacks, barrels and crates onto ships one at a time. Loading a single ship took days, and all that time it stayed tied up at the quay. The container cut this time dramatically and pushed freight rates down. It is no exaggeration to say that we can buy goods made in faraway countries cheaply thanks to this box.\nBut it was not only the flow of goods that changed. Because huge cranes and vast areas of land to stack the boxes several high were needed, ports left the quays of the old town centres and moved to reclaimed land on the outskirts. Crowds of workers were no longer needed either. The bars, eateries and inns of port towns, once busy with sailors and dockhands, lost their customers, and many closed. It was only much later that the old warehouses and piers left behind were reborn as shopping complexes and parks and began to draw tourists.\nFor a long time, port and town had been bound together like a single living thing. In exchange for efficiency in moving goods, the standardised box quietly undid that bond."
+    },
+    "questions": [
+      {
+        "q": "コンテナが使われる前の港について、本文に合うものはどれか。",
+        "tr": {
+          "zh": "关于使用集装箱以前的港口，哪一项符合本文？",
+          "en": "Which agrees with the text about ports before containers?"
+        },
+        "difficulty": 2,
+        "options": [
+          "荷物の積み下ろしに日数がかかり、船が長く港にとどまっていた。",
+          "トラックの荷台ごと船に載せていたため、多くの人手が必要だった。",
+          "箱の寸法が国ごとに違ったため、積み替えのたびに中身を出していた。",
+          "古い市街地から離れた埋め立て地で、袋や樽が積み込まれていた。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「一隻の荷役に何日もかかり、その間、船は岸壁につながれたままだった」。\n推理：「荷役に何日もかかり」＝装卸要好几天；「岸壁につながれたまま」＝船长时间停在港里。",
+          "en": "Evidence: 「一隻の荷役に何日もかかり、その間、船は岸壁につながれたままだった」.\nReasoning: 「荷役に何日もかかり」 = loading took days; 「岸壁につながれたまま」 = the ship stayed in port."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "把货厢整个装船是集装箱的起点，不是之前的做法。",
+            "en": "Loading the trailer whole was how containers began, not the earlier practice."
+          },
+          {
+            "zh": "文中说以前是工人扛袋子、木桶，没有说有尺寸不一的箱子。",
+            "en": "Before, workers carried sacks and barrels; mismatched boxes aren't mentioned."
+          },
+          {
+            "zh": "迁到郊外填海地是集装箱化之后的事。",
+            "en": "The move to reclaimed land came after containers."
+          }
+        ]
+      },
+      {
+        "q": "「変わったのは物の流れだけではない」とあるが、ほかに何が変わったのか。",
+        "tr": {
+          "zh": "文中说「変わったのは物の流れだけではない」，此外还有什么改变了？",
+          "en": "「変わったのは物の流れだけではない」: what else changed?"
+        },
+        "difficulty": 3,
+        "options": [
+          "港が町の中心から遠のき、港で働く人々を相手にしていた店が寂れた。",
+          "古い倉庫や桟橋がすぐに取り壊され、港町の面影が消えてしまった。",
+          "港湾労働者がクレーンを動かす仕事に移り、町の人口が増えていった。",
+          "品物が安くなったことで、港町の酒場や宿屋がかえってにぎわった。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「港は古い市街地の岸壁を離れ、郊外の埋め立て地へと移っていった」「港町の酒場や食堂、宿屋は客を失い、店を閉じたところも少なくない」。\n推理：「市街地の岸壁を離れ」＝离开市中心；「客を失い、店を閉じた」＝靠港口工人的店衰落。\n容易错：改造成观光设施是「ずっと後」，并非当时的变化。",
+          "en": "Evidence: 「港は古い市街地の岸壁を離れ、郊外の埋め立て地へと移っていった」「港町の酒場や食堂、宿屋は客を失い、店を閉じたところも少なくない」.\nReasoning: Leaving the town-centre quays = moving away from the centre; losing customers and closing = the shops serving port workers declined.\nTrap: The tourist reuse came 「ずっと後」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "旧仓库和栈桥被留下，「ずっと後」改成商业设施和公园。",
+            "en": "The old buildings were left and reused 「ずっと後」, not torn down at once."
+          },
+          {
+            "zh": "文中说「大勢の労働者も要らなくなった」，没说人口增加。",
+            "en": "The text says 「大勢の労働者も要らなくなった」; no population growth."
+          },
+          {
+            "zh": "文中说这些店「客を失い」，很多关门了。",
+            "en": "These places 「客を失い」, and many closed."
+          }
+        ]
+      },
+      {
+        "q": "筆者がこの文章で最も言いたいことは何か。",
+        "tr": {
+          "zh": "笔者在这篇文章中最想说的是什么？",
+          "en": "What does the writer most want to say?"
+        },
+        "difficulty": 3,
+        "options": [
+          "コンテナは運賃を下げ、遠い国の品物を誰もが安く買えるようにした。",
+          "輸送を効率化した規格の箱は、港と町の深い結びつきを断ち切った。",
+          "コンテナの普及で失われた港町のにぎわいを、取り戻すべきである。",
+          "古い倉庫を観光に生かしたことで、港と町は新しく結びつき直した。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「規格をそろえた箱は、物を運ぶ効率と引き換えに、その結びつきを静かにほどいてしまったのである」。\n推理：「規格をそろえた箱」＝规格统一的箱子，「ほどいてしまった」＝解开、断开，「その結びつき」＝港口与城镇的联系。",
+          "en": "Evidence: 「規格をそろえた箱は、物を運ぶ効率と引き換えに、その結びつきを静かにほどいてしまったのである」.\nReasoning: 「ほどいてしまった」 = undid, severed; 「その結びつき」 = the bond between port and town."
+        },
+        "wrong": [
+          {
+            "zh": "这是文中提到的事实，但笔者用「しかし」转向了港口与城镇的关系。",
+            "en": "True in the text, but 「しかし」 turns to the bond between port and town."
+          },
+          null,
+          {
+            "zh": "笔者只是陈述变化，没有主张恢复昔日的热闹。",
+            "en": "The writer describes the change; he never calls for restoring it."
+          },
+          {
+            "zh": "文末说联系被「ほどいてしまった」，没有说重新结合。",
+            "en": "The ending says the bond was 「ほどいてしまった」, not renewed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-330",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "夜の電車で、向かいの席の若い女性が声を殺して泣いていた。車内の誰もが、それに気づいていたはずだ。だが、声をかける人はいない。皆、手もとの画面か窓の外に目をやっている。冷たい光景に見えるかもしれない。けれども私は、あれはあれで一つの思いやりだったと思う。泣いている理由を見知らぬ他人に問われたくはないだろうし、見つめられること自体が、本人にはつらいに違いないからだ。\n「見て見ぬふり」という言葉は、たいてい非難の意味で使われる。しかし、気づいていることをあえて表に出さない振る舞いは、狭い場所で大勢が暮らすための作法として、長く大切にされてきたのではないか。相手の体面を守り、恥をかかせない。それは無関心とはむしろ逆の、よく見ているからこそできる気づかいである。\n厄介なのは、この作法がいつの間にか別のものにすり替わるときだ。隣の家の郵便受けに、新聞がたまり続けている。夜中に、子どもの泣き声と大人の怒鳴り声が何日も聞こえてくる。こうしたとき、「よその家のことだから」と目をそらすのは、もはや礼儀ではない。電車の女性は、助けが要るとなれば、自分でそう言うことができた。だが、声を上げられない状態にある人の前で黙っていても、その人の尊厳を守ることにはならない。ただ置き去りにするだけである。\n見ないふりが思いやりになるか、見捨てることになるか。その分かれ目は、見る側の心がけよりも、相手が自分で助けを求められるかどうかにあるのだと思う。",
+    "tr": {
+      "zh": "夜里的电车上，对面座位上的年轻女子压着声音在哭。车厢里的每个人应该都注意到了。可是没有人去搭话，大家都把目光投向手里的屏幕或窗外。这也许看起来是很冷漠的一幕。但我认为，那本身也是一种体贴。她大概不想被陌生人问哭的原因，而被人盯着看这件事本身，对她来说一定也很难受。\n“视而不见”这个词，一般用于批评。但是，明明注意到了却刻意不表露出来的举止，难道不是作为许多人在狭小空间里生活的礼法，长久以来一直被珍视的吗？维护对方的体面，不让对方难堪。这与漠不关心恰恰相反，是正因为看得仔细才能做到的体贴。\n麻烦的是，这种礼法不知不觉间被偷换成别的东西的时候。邻居家的信箱里报纸越积越多。半夜里，好几天都传来孩子的哭声和大人的怒吼声。这种时候，以“那是别人家的事”为由移开视线，就已经不是礼貌了。电车上的女子如果需要帮助，可以自己说出来。但是，在一个无法发出求救声的人面前保持沉默，并不能维护那个人的尊严，只是把他丢下不管而已。\n视而不见是成为体贴，还是成为抛弃？我认为分界线与其说在于看的一方的用心，不如说在于对方能否自己求助。",
+      "en": "On a late train, the young woman in the seat opposite me was crying, trying not to make a sound. Everyone in the carriage must have noticed. Yet no one spoke to her. They all kept their eyes on the screens in their hands or on the window. It may look like a cold scene. But I think it was, in its way, a kind of consideration. She would hardly want strangers asking why she was crying, and being stared at must itself have been painful for her.\nThe phrase 'pretending not to see' is usually used as a reproach. Yet the conduct of deliberately not showing that one has noticed has surely long been valued as a manner for many people living in cramped spaces. It saves the other person's face and spares them shame. Far from indifference, it is a thoughtfulness that comes precisely from watching closely.\nThe trouble comes when this manner turns, before anyone notices, into something else. Newspapers keep piling up in the neighbour's letterbox. For days, a child's crying and an adult's shouting are heard in the middle of the night. At such times, looking away because 'it's someone else's family' is no longer courtesy. The woman on the train could have said so herself if she needed help. But keeping silent in front of someone who is in no state to call out does nothing to protect their dignity. It simply abandons them.\nWhether looking away becomes consideration or desertion: the dividing line, I think, lies less in the onlooker's intentions than in whether the other person can ask for help themselves."
+    },
+    "questions": [
+      {
+        "q": "筆者は、電車の乗客たちの態度をどのように見ているか。",
+        "tr": {
+          "zh": "笔者如何看待电车上乘客们的态度？",
+          "en": "How does the writer view the passengers' behaviour on the train?"
+        },
+        "difficulty": 1,
+        "options": [
+          "声をかける勇気を持てない、気の弱さの表れだと見ている。",
+          "他人の涙に関心を持たない、都会の冷たさの表れだと見ている。",
+          "泣いている人をそっとしておく、相手への配慮だと見ている。",
+          "本来は声をかけるべき場面での、作法の誤りだと見ている。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「あれはあれで一つの思いやりだったと思う」「見つめられること自体が、本人にはつらいに違いないからだ」。\n推理：「思いやり」＝体贴、照顾对方；不打扰、不盯着看＝“让她静一静”。\n容易错：「冷たい光景」是笔者先承认、后否定的看法。",
+          "en": "Evidence: 「あれはあれで一つの思いやりだったと思う」「見つめられること自体が、本人にはつらいに違いないからだ」.\nReasoning: 「思いやり」 = consideration; not intruding or staring = leaving her be.\nTrap: 「冷たい光景」 is the view the writer grants and then rejects."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有把沉默归因于胆小。",
+            "en": "The text never puts the silence down to timidity."
+          },
+          {
+            "zh": "笔者说「冷たい光景に見えるかもしれない」，随即用「けれども」否定了这种看法。",
+            "en": "The writer grants 「冷たい光景に見えるかもしれない」 and then rejects it with 「けれども」."
+          },
+          null,
+          {
+            "zh": "笔者认为这种场合不搭话是恰当的作法。",
+            "en": "The writer thinks not speaking was the right manner here."
+          }
+        ]
+      },
+      {
+        "q": "「別のもの」とは何か。",
+        "tr": {
+          "zh": "「別のもの」指的是什么？",
+          "en": "What is 「別のもの」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "相手の体面を守り、恥をかかせないための気づかい",
+          "狭い場所で大勢が暮らすための、昔からの作法",
+          "助けを必要としている人を、黙って放っておくこと",
+          "よその家の事情に、むやみに口を出すこと"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「と目をそらすのは、もはや礼儀ではない」「ただ置き去りにするだけである」。\n推理：作法被偷换成的东西＝对需要帮助的人移开视线、「置き去りにする」，即“默默放着不管”。",
+          "en": "Evidence: 「と目をそらすのは、もはや礼儀ではない」「ただ置き去りにするだけである」.\nReasoning: What the manner turns into is looking away from someone in need, 「置き去りにする」: leaving them alone in silence."
+        },
+        "wrong": [
+          {
+            "zh": "这是原本的作法，不是被偷换成的东西。",
+            "en": "This is the original manner, not what it turns into."
+          },
+          {
+            "zh": "这也是原本的作法本身。",
+            "en": "This too is the manner itself, not what it becomes."
+          },
+          null,
+          {
+            "zh": "方向相反；笔者批评的是「目をそらす」。",
+            "en": "The opposite: the writer criticises 「目をそらす」."
+          }
+        ]
+      },
+      {
+        "q": "筆者によれば、見ないふりが許されるかどうかは何によって決まるか。",
+        "tr": {
+          "zh": "据笔者说，视而不见能否被允许由什么决定？",
+          "en": "According to the writer, what decides whether looking away is acceptable?"
+        },
+        "difficulty": 2,
+        "options": [
+          "見ないふりをする側に、相手を思う気持ちがあるかどうか",
+          "相手が、必要なときに自ら助けを求められる状態にあるかどうか",
+          "相手が見知らぬ他人か、近所に住む顔見知りかどうか",
+          "その場にいる大勢の人が、皆同じ態度をとっているかどうか"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「その分かれ目は、見る側の心がけよりも、相手が自分で助けを求められるかどうかにあるのだと思う」。\n推理：「自分で助けを求められるか」＝“能否自己求助”。\n容易错：「見る側の心がけ」是被「よりも」比下去的一方。",
+          "en": "Evidence: 「その分かれ目は、見る側の心がけよりも、相手が自分で助けを求められるかどうかにあるのだと思う」.\nReasoning: 「自分で助けを求められるか」 = whether they can ask for help themselves.\nTrap: 「見る側の心がけ」 is the side ranked lower by 「よりも」."
+        },
+        "wrong": [
+          {
+            "zh": "笔者说分界线「見る側の心がけよりも」在于对方。",
+            "en": "The line lies 「見る側の心がけよりも」 with the other person."
+          },
+          null,
+          {
+            "zh": "文中对比的是能否求助，不是陌生人与邻居的区别。",
+            "en": "The contrast is about asking for help, not strangers versus neighbours."
+          },
+          {
+            "zh": "文中没有以周围人的态度作为标准。",
+            "en": "Other people's behaviour is never the criterion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-331",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "夕方、翌日の天気図を見て、ため息が出ることがある。前線が下りてきて、明日の稜線は風も雨も強まる。そういう晩、私は食堂を回り、縦走を予定している客に一人ずつ声をかける。\n小屋番の仕事で、これほど気の重い役目はない。客の多くは何か月も前から休みを取り、夜行バスを乗り継いで遠くから来ている。「明日はやめたほうがいい」と言えば、露骨に嫌な顔をされる。あんたに決められる筋合いはない、と言われたこともある。\n小屋番になったばかりの頃は、何とか引き返させようとして、天気の悪さを大げさに語ったものだ。ところが、そうして説き伏せたはずの客ほど、翌朝、思ったほど崩れていない空を見ると、さっさと出ていってしまう。脅しは、一度外れたとたんに信用を失うのである。\nそれからやり方を変えた。今は予報をできるだけそのまま伝えたうえで、一つだけ約束してもらう。「何時までにあの岩場を越えられなかったら、そこで引き返す」。行くか行かないかは客が決めればいい。ただ、引き返す時刻だけは、気持ちの落ち着いている今夜のうちに決めておく。山の上で、せっかくここまで来たのだからと先を急ぐ人の判断は、下界にいるときほど当てにならないからだ。\n悪い知らせを伝えるとは、相手の楽しみを取り上げることではない。決断を迫られるその場所へ、前の晩の冷静な自分を連れていってもらうことなのだと、今は思っている。",
+    "tr": {
+      "zh": "傍晚看到第二天的天气图，有时会忍不住叹气。锋面南下，明天山脊上风雨都会变强。这样的晚上，我会在食堂里转一圈，跟打算纵走的客人一个个打招呼。\n在山屋管理员的工作里，没有比这更让人心情沉重的差事了。很多客人几个月前就请好了假，换乘夜班大巴从远方赶来。一说“明天还是别去了”，对方就会毫不掩饰地露出不高兴的脸色。我还被人说过：轮不到你来替我决定。\n刚当上管理员的时候，我想方设法要让人折返，会把天气的恶劣说得很夸张。可是，越是我以为已经说服了的客人，第二天早上看到天并没有想象中那么糟，就越是一溜烟出发了。吓唬人的话，一旦落空一次，就失去了信用。\n从那以后我改变了做法。现在我会尽量照实转达预报，然后只请对方答应一件事：“如果到几点还没能越过那片岩场，就在那里折返。”去不去由客人自己决定。只是折返的时间，要趁心情平静的今晚定下来。因为在山上，想着“好不容易走到这里”而急着往前赶的人，他的判断不像在山下时那么可靠。\n传达坏消息，并不是夺走对方的乐趣，而是请对方把前一晚冷静的自己，带到那个不得不做决定的地方去——我现在是这么想的。",
+      "en": "In the evening there are times when the next day's weather map makes me sigh. A front is coming down, and tomorrow on the ridges both wind and rain will strengthen. On such nights I go round the dining room and speak, one by one, to the guests who plan to traverse the ridge.\nNo duty in a hut keeper's work weighs on me more. Many guests booked their time off months ago and travelled from far away by a chain of night buses. Tell them 'You'd better not go tomorrow,' and they look openly annoyed. Once I was told it was none of my business to decide for them.\nWhen I was new to the job, I tried every way to make people turn back and exaggerated how bad the weather would be. But the very guests I thought I had talked round were the ones who, on seeing next morning that the sky hadn't turned as bad as they'd feared, set off without a second thought. A scare loses all credibility the moment it misses once.\nAfter that I changed my approach. Now I pass on the forecast as faithfully as I can and ask for just one promise: 'If you haven't got past that rocky section by such-and-such an hour, you turn back there.' Whether to go or not is for the guest to decide. But the turning-back time is settled tonight, while they are calm. Up on the mountain, the judgement of someone pressing on because 'I've come all this way' is far less reliable than it is down below.\nGiving bad news is not taking someone's pleasure away. I now think it means asking them to take the calm self of the night before with them to the place where they will have to decide."
+    },
+    "questions": [
+      {
+        "q": "筆者が説き伏せたはずの客ほど、翌朝出ていってしまったのはなぜか。",
+        "tr": {
+          "zh": "为什么越是笔者以为说服了的客人，第二天早上越会出发？",
+          "en": "Why were the guests the writer thought he had persuaded the very ones who set off next morning?"
+        },
+        "difficulty": 2,
+        "options": [
+          "何か月も前から休みを取っていて、予定を変えられなかったから",
+          "小屋番に決められる筋合いはないと、初めから反発していたから",
+          "前の晩の予報が外れて、朝には前線が通り過ぎていたから",
+          "天気を大げさに語っていたため、空を見て話を信じなくなったから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「天気の悪さを大げさに語ったものだ」「脅しは、一度外れたとたんに信用を失うのである」。\n推理：夸大→早上天没那么坏→「脅し」落空→不再相信，所以出发了。「大げさに語って」＝夸大，「信用を失う」＝不再相信。",
+          "en": "Evidence: 「天気の悪さを大げさに語ったものだ」「脅しは、一度外れたとたんに信用を失うのである」.\nReasoning: He exaggerated, the morning wasn't that bad, the scare missed, and the guests stopped believing him."
+        },
+        "wrong": [
+          {
+            "zh": "这是客人不高兴的背景，文中给出的原因是夸大的话落空。",
+            "en": "That explains their annoyance; the stated reason is that the exaggeration missed."
+          },
+          {
+            "zh": "那是某一位客人说的话，不是被说服的客人出发的原因。",
+            "en": "That was one guest's remark, not why the persuaded ones left."
+          },
+          {
+            "zh": "文中说天「思ったほど崩れていない」，没说锋面已过、预报落空。",
+            "en": "The sky was 「思ったほど崩れていない」; the forecast passing is not stated."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者が、引き返す時刻を前の晩に決めさせるのはなぜか。",
+        "tr": {
+          "zh": "笔者为什么让客人在前一天晚上决定折返时间？",
+          "en": "Why does the writer have guests set their turning-back time the night before?"
+        },
+        "difficulty": 2,
+        "options": [
+          "夜のうちに決めておけば、翌朝早く出発できるから",
+          "山の上では、先へ進みたい気持ちが判断を狂わせやすいから",
+          "天気の予報は、夜のうちのほうが正確に分かるから",
+          "客に約束させれば、小屋番が責任を負わずに済むから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「山の上で、せっかくここまで来たのだからと先を急ぐ人の判断は、下界にいるときほど当てにならないからだ」。\n推理：「先を急ぐ」＝想往前走的心情，「当てにならない」＝判断不可靠，对应“想前进的心情容易打乱判断”。",
+          "en": "Evidence: 「山の上で、せっかくここまで来たのだからと先を急ぐ人の判断は、下界にいるときほど当てにならないからだ」.\nReasoning: 「先を急ぐ」 = the urge to press on; 「当てにならない」 = unreliable judgement."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说为了早出发。",
+            "en": "Nothing is said about leaving early."
+          },
+          null,
+          {
+            "zh": "笔者看重的是心情平静，不是预报的准确度。",
+            "en": "The point is calmness, not forecast accuracy."
+          },
+          {
+            "zh": "文中没有提到逃避责任。",
+            "en": "Avoiding responsibility is never mentioned."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、悪い天気の知らせを伝えることをどのように考えているか。",
+        "tr": {
+          "zh": "笔者如何看待传达坏天气的消息？",
+          "en": "How does the writer see giving news of bad weather?"
+        },
+        "difficulty": 3,
+        "options": [
+          "天気の悪さを分かりやすく語って、客の不安を和らげることだ。",
+          "客の安全のためには、楽しみを奪ってでも山行をやめさせることだ。",
+          "正確な予報を伝え、行くかどうかの判断を客にすべて任せることだ。",
+          "冷静なうちに決めたことを、山の上での決断に生かしてもらうことだ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「決断を迫られるその場所へ、前の晩の冷静な自分を連れていってもらうことなのだ」。\n推理：「前の晩の冷静な自分」＝前一晚冷静时定下的折返时间；「決断を迫られるその場所」＝山上。\n容易错：「行くか行かないかは客が決めればいい」只是一半，还有约定。",
+          "en": "Evidence: 「決断を迫られるその場所へ、前の晩の冷静な自分を連れていってもらうことなのだ」.\nReasoning: 「前の晩の冷静な自分」 = the turning-back time set calmly the night before; 「決断を迫られるその場所」 = up on the mountain.\nTrap: Leaving the choice to the guest is only half of it; there is also the promise."
+        },
+        "wrong": [
+          {
+            "zh": "夸大天气是他以前的做法，也不是为了缓解不安。",
+            "en": "Talking up the bad weather was his old way, and it wasn't about easing worry."
+          },
+          {
+            "zh": "笔者说这「楽しみを取り上げることではない」，而且去不去由客人决定。",
+            "en": "He says it is 「楽しみを取り上げることではない」, and guests decide whether to go."
+          },
+          {
+            "zh": "只对了一半；笔者还要客人约定折返时间，并非全部交给客人。",
+            "en": "Only half: he also asks for a turning-back time, so not everything is left to them."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n1-dk-332",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "推理小説を買うと、私はまず最後の数ページを開く。犯人の名前を確かめてから、安心して一ページ目に戻るのである。この癖を打ち明けると、たいていの人にあきれられる。結末を先に知ってしまったら、読む楽しみがなくなるではないか、と。\nだが、本当にそうだろうか。シェイクスピアの『ロミオとジュリエット』では、幕が開くとすぐ、口上役が、二人の恋人が命を落とすことを観客に告げてしまう。それでも四百年以上にわたって、観客は二人の行く末を息をのんで見守ってきた。何度も聞いた昔話を、子どもが飽きもせずにせがむのも同じことだろう。結末が分かっていても、いや、分かっているからこそ味わえる楽しみというものがある。\n私の場合、それは「どうやって」に目が向くことだ。犯人を知らずに読んでいると、次に何が起こるかばかりが気になって、ページを急いでめくってしまう。ところが犯人を知っていると、何気ない会話の一言や、描写の隅に置かれた小物が、急に意味を帯びて立ち上がってくる。作者がどこで読者の目をそらし、どこに手がかりを忍ばせたのか。その手さばきを、種を知ったうえで手品を見る客のように味わうことができるのだ。\nもっとも、この読み方で失うものがないとは言わない。最後の一行で世界がひっくり返る、あの驚きだけは二度と味わえない。だから私は、本当に好きな作家の新作に限っては、最後のページへ伸びそうになる指を押さえて、一ページ目から読む。それが、私なりの作家への敬意の表し方である。",
+    "tr": {
+      "zh": "买了推理小说，我总是先翻开最后几页。确认了凶手的名字，再安心地回到第一页。说出这个习惯，大多数人都会目瞪口呆：先知道了结局，读书的乐趣不就没了吗？\n可真是这样吗？莎士比亚的《罗密欧与朱丽叶》一开幕，致辞人就告诉观众这对恋人会丧命。尽管如此，四百多年来，观众一直屏息注视着两人的结局。孩子对听过好多遍的故事百听不厌、一再央求，也是同样的道理吧。有一种乐趣，是即使知道结局——不，正因为知道结局——才能品味的。\n对我来说，那就是把目光转向“怎么做到的”。不知道凶手时读，只顾着在意接下来会发生什么，页子翻得飞快。可要是知道了凶手，不经意的一句对话、放在描写角落里的小物件，就会突然带上意义、浮现出来。作者在哪里引开读者的视线，又在哪里藏下了线索？我可以像知道了机关再看魔术的观众那样，品味那份手法。\n当然，我也不是说这种读法没有任何损失。最后一行让整个世界翻转过来的那种惊讶，是再也尝不到了。所以，只有真正喜欢的作家的新作，我会按住想伸向最后一页的手指，从第一页读起。这是我表达对作家敬意的方式。",
+      "en": "When I buy a detective novel, I open the last few pages first. Having checked the culprit's name, I go back to page one with my mind at ease. When I confess this habit, most people are appalled: if you know the ending first, isn't the pleasure of reading gone?\nBut is that really so? In Shakespeare's Romeo and Juliet, as soon as the curtain rises the Chorus tells the audience that the two lovers will lose their lives. Even so, for more than four hundred years audiences have watched breathlessly to see how things turn out for them. It is the same when children beg, never tiring, for a story they have heard many times. There is a pleasure one can enjoy even knowing the ending — no, precisely because one knows it.\nFor me, it lies in turning my attention to the 'how'. Reading without knowing the culprit, I care only about what happens next and turn the pages in a hurry. But when I know who did it, a casual line of dialogue or a small object placed in a corner of a description suddenly takes on meaning and stands out. Where did the author draw the reader's eye away, and where did they slip in the clues? I can savour that sleight of hand like someone watching a magic trick while knowing how it is done.\nI don't claim, though, that this way of reading costs nothing. The surprise of the last line turning the whole world upside down is something I can never have. So with the new books of the writers I truly love, and only those, I hold back the finger that wants to reach for the last page and read from page one. That is my own way of paying respect to a writer."
+    },
+    "questions": [
+      {
+        "q": "『ロミオとジュリエット』の例は、何を示すために挙げられているか。",
+        "tr": {
+          "zh": "举《罗密欧与朱丽叶》的例子是为了说明什么？",
+          "en": "What is the example of Romeo and Juliet given to show?"
+        },
+        "difficulty": 2,
+        "options": [
+          "結末を先に明かすのは、昔の劇ではよく使われた手法だったこと",
+          "悲しい結末の物語ほど、長い年月にわたって愛されてきたこと",
+          "観客に結末を予想させないよう、作者が工夫を凝らしていたこと",
+          "結末を先に知らされても、観客は物語を楽しみ続けてきたこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「口上役が、二人の恋人が命を落とすことを観客に告げてしまう。それでも四百年以上にわたって、観客は二人の行く末を息をのんで見守ってきた」。\n推理：「告げてしまう」＝先被告知结局；「それでも…息をのんで見守ってきた」＝仍然看得入迷，用来反驳“知道结局就没乐趣”。",
+          "en": "Evidence: 「口上役が、二人の恋人が命を落とすことを観客に告げてしまう。それでも四百年以上にわたって、観客は二人の行く末を息をのんで見守ってきた」.\nReasoning: The ending is told first, yet audiences still watch spellbound: this answers the objection that knowing the end spoils the pleasure."
+        },
+        "wrong": [
+          {
+            "zh": "文中只举了这一部作品，没有说这是古代戏剧的常用手法。",
+            "en": "Only this one play is cited; no claim about old drama in general."
+          },
+          {
+            "zh": "例子的重点是结局被提前告知，不是悲剧更受欢迎。",
+            "en": "The point is that the ending is told first, not that tragedies are loved more."
+          },
+          {
+            "zh": "恰恰相反，开幕就把结局告诉了观众。",
+            "en": "The opposite: the ending is announced at the start."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者は、犯人を知ってから読むと、どのような楽しみがあると述べているか。",
+        "tr": {
+          "zh": "笔者说知道凶手之后再读，有什么样的乐趣？",
+          "en": "What pleasure does the writer say comes from reading after knowing the culprit?"
+        },
+        "difficulty": 2,
+        "options": [
+          "次に何が起こるかを気にせず、早く読み終えられること",
+          "犯人がなぜ罪を犯したのかを、落ち着いて考えられること",
+          "作者が手がかりをどこに隠し、読者をどう欺いたかが見えてくること",
+          "手品の種を見破るように、自分で犯人を推理できること"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「作者がどこで読者の目をそらし、どこに手がかりを忍ばせたのか。その手さばきを……味わうことができるのだ」。\n推理：「目をそらし」＝引开读者视线（欺骗），「手がかりを忍ばせた」＝藏下线索，对应选项。\n容易错：手品比喻是“知道机关后欣赏”，不是“识破机关”。",
+          "en": "Evidence: 「作者がどこで読者の目をそらし、どこに手がかりを忍ばせたのか。その手さばきを……味わうことができるのだ」.\nReasoning: 「目をそらし」 = drawing the reader's eye away; 「手がかりを忍ばせた」 = hiding clues.\nTrap: The magic image is about enjoying a trick already known, not seeing through it."
+        },
+        "wrong": [
+          {
+            "zh": "急着翻页恰恰是不知道凶手时的读法。",
+            "en": "Hurrying through the pages is how he reads when he doesn't know."
+          },
+          {
+            "zh": "笔者关注的是作者的写法「どうやって」，不是犯罪动机。",
+            "en": "His interest is the author's 「どうやって」, not the motive."
+          },
+          null,
+          {
+            "zh": "他已经知道凶手，不是自己推理；手品比喻指欣赏手法。",
+            "en": "He already knows the culprit; the magic image is about enjoying the technique."
+          }
+        ]
+      },
+      {
+        "q": "筆者について、本文の内容に合うものはどれか。",
+        "tr": {
+          "zh": "关于笔者，哪一项符合本文内容？",
+          "en": "Which agrees with the text about the writer?"
+        },
+        "difficulty": 2,
+        "options": [
+          "結末を先に読む楽しみは、最後の驚きにも勝ると考えている。",
+          "結末を先に読んでも、失うものは何もないと考えている。",
+          "好きな作家の新作に限っては、結末を見ずに最初から読む。",
+          "人にあきれられるので、この癖を直そうと努めている。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「本当に好きな作家の新作に限っては、最後のページへ伸びそうになる指を押さえて、一ページ目から読む」。\n推理：「に限っては」＝只有……的时候，「一ページ目から読む」＝不看结局从头读。",
+          "en": "Evidence: 「本当に好きな作家の新作に限っては、最後のページへ伸びそうになる指を押さえて、一ページ目から読む」.\nReasoning: 「に限っては」 = only in this case; 「一ページ目から読む」 = reads from the start without looking at the ending."
+        },
+        "wrong": [
+          {
+            "zh": "笔者承认那份惊讶「二度と味わえない」，所以对喜欢的作家特意不先看结局，并没说哪个更胜一筹。",
+            "en": "He grants that surprise is lost for good and protects it for favourite writers; he doesn't rank one above the other."
+          },
+          {
+            "zh": "笔者说「失うものがないとは言わない」。",
+            "en": "He says 「失うものがないとは言わない」."
+          },
+          null,
+          {
+            "zh": "文中没有说要改掉这个习惯。",
+            "en": "He never says he is trying to break the habit."
+          }
+        ]
+      }
+    ]
   }
 ]
