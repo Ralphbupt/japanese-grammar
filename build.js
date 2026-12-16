@@ -60,7 +60,7 @@ function skillTabs(id, lang, html) {
   const k = L.length === 2 && SB_KINDS.find((x) => sbPages(x, L).some((m) => m[0] === id));
   if (!k) return html;
   const pages = sbPages(k, L), base = SITE_PATH + lang.dir;
-  const tabs = `<nav class="sk-tabs" aria-label="${L} ${en ? k.en : k.zh}"><span>${L} ${en ? k.en : k.zh}</span>${pages.map((m) => `<a data-nav="tab" href="${base}${m[0]}/"${m[0] === id ? ' aria-current="page"' : ""}>${en ? m[2] : m[1]}</a>`).join("")}</nav>`;
+  const tabs = `<nav class="sk-tabs" aria-label="${L} ${en ? k.en : k.zh}">${pages.map((m) => `<a data-nav="tab" href="${base}${m[0]}/"${m[0] === id ? ' aria-current="page"' : ""}>${en ? m[2] : m[1]}</a>`).join("")}</nav>`;
   const at = html.indexOf("</nav>", html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")));
   if (at < 0) throw new Error(`skillTabs: no breadcrumb on ${id}`);
   html = html.slice(0, at + 6) + "\n  " + tabs + html.slice(at + 6);
@@ -8454,13 +8454,12 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .sp-soon b { font-size: 1.05rem; color: var(--text-strong); }
 .sp-soon p { margin: .4rem 0 0; font-size: .94rem; line-height: 1.7; }
 /* A skill's pages (词汇, 语法): tabs under the breadcrumb. */
-.sk-tabs { display: flex; align-items: center; gap: .2rem; margin: .3rem 0 1.4rem; border-bottom: 1px solid var(--border); overflow-x: auto; scrollbar-width: none; }
+.sk-tabs { display: flex; width: fit-content; max-width: 100%; box-sizing: border-box; gap: 4px; margin: .4rem 0 1.5rem; padding: 4px; border: 1px solid var(--border); border-radius: 14px; background: var(--card-bg); overflow-x: auto; scrollbar-width: none; }
 .sk-tabs::-webkit-scrollbar { display: none; }
-.sk-tabs span { flex: none; margin-right: .5rem; font-size: .82rem; color: var(--text-muted); }
-.sk-tabs a { flex: none; padding: .5rem .8rem; font-size: .92rem; color: var(--text); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
-.sk-tabs a:hover { color: var(--ui); }
-@media (max-width: 768px) { .sk-tabs span { display: none; } .sk-tabs a { padding: .55rem .7rem; } }
-.sk-tabs a[aria-current] { color: var(--ui); font-weight: 700; border-bottom-color: var(--ui); }
+.sk-tabs a { flex: none; padding: .5rem 1.35rem; border-radius: 10px; font-size: 1.02rem; font-weight: 600; line-height: 1.5; color: var(--ui); text-decoration: none; white-space: nowrap; }
+.sk-tabs a:hover { background: var(--ui-soft); }
+.sk-tabs a[aria-current] { background: var(--ui); color: var(--ui-on); }
+@media (max-width: 768px) { .sk-tabs { width: auto; } .sk-tabs a { flex: 1 0 auto; text-align: center; padding: .5rem .55rem; font-size: .95rem; } }
 .quiz-link a, .ov-quiz a { display: inline-block; padding: .35em .95em; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); text-decoration: none; font-size: .92em; }
 .quiz-link a:hover, .ov-quiz a:hover { background: var(--ui); color: var(--ui-on); }
 .ov-quiz { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 1.2rem; }
