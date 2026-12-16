@@ -796,6 +796,11 @@
     // The % is the last RECENT answers, not all of them — say so, or it reads as overall accuracy.
     return '<span class="q-acc' + (a.pct < 60 ? ' q-acc-low' : '') + '" title="' + t('最近 ' + a.n + ' 次作答的正确率', 'Accuracy over the last ' + a.n + ' answers') + '"><small class="q-acc-n">' + t('近 ' + a.n + ' 题', 'last ' + a.n) + '</small><span class="q-bar"><span style="width:' + a.pct + '%"></span></span><span class="q-pct">' + a.pct + '%</span></span>';
   }
+  // A row of 按题型练: the bar is how much of the type is done (as on /progress/), the % beside it the recent accuracy.
+  function typeProg(done, n, acc) {
+    return '<span class="q-prog"><span class="q-prog-acc' + (acc && acc.pct < 60 ? ' q-acc-low' : '') + '"' + (acc ? ' title="' + t('最近 ' + acc.n + ' 次作答的正确率', 'Accuracy over the last ' + acc.n + ' answers') + '"' : '') + '>' + (acc ? t('<small>正确率 </small>' + acc.pct + '%', acc.pct + '%<small> right</small>') : '') + '</span>' +
+      '<span class="q-bar"><span style="width:' + (done ? Math.max(3, Math.round(done * 100 / n)) : 0) + '%"></span></span><span class="q-muted q-row-n">' + done + ' / ' + n + '</span></span>';
+  }
   // Phones: the sticky 下一题 sits over whatever follows the options, which is
   // the verdict (the right answer). Scroll just far enough to clear it. (The AI
   // row now sits near the end of the feedback, so it is not what we keep in view.)
@@ -903,8 +908,7 @@
         if (!list.length) return;
         var done = list.filter(function (q) { return seen(q.id); }).length;
         h += '<li><button class="q-row" data-act="type" data-k="' + k + '"><span class="q-row-name">' + esc(bi(D.types[k])) + ' <small>' + esc(D.types[k].ja) + '</small></span>' +
-          (done ? '<span class="q-muted q-row-n">' + done + '/' + list.length + '</span>' + bar(accuracy(function (q) { return q.type === k; }))
-            : '<span class="q-muted q-row-n">' + list.length + t(' 题', ' questions') + '</span>') + '</button></li>';   // no empty bar before the first answer
+          typeProg(done, list.length, done ? accuracy(function (q) { return q.type === k; }) : null) + '</button></li>';
       });
       h += '</ul></section>';
     });

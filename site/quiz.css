@@ -77,6 +77,18 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
 .q-row small { color: var(--text-muted); font-weight: 400; }
 .q-rows:not(.q-an-types) .q-row-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .q-row-n { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.q-prog { display: grid; grid-template-columns: 6rem 9rem 5.2rem; align-items: center; gap: .8rem; text-align: right; font-size: .9em; font-variant-numeric: tabular-nums; }
+.q-prog .q-bar { width: auto; }
+.q-prog .q-bar span { background: var(--ui); }
+.q-prog-acc small { font-size: .92em; }
+.q-prog-acc.q-acc-low small { color: var(--text-muted); }
+/* Phones: name, % and count on one line, the bar as a thin line under them. */
+@media (max-width: 600px) {
+  .q-prog { display: contents; }
+  .q-prog-acc, .q-prog .q-row-n { font-size: .88em; }
+  .q-prog-acc small { display: none; }
+  .q-prog .q-bar { grid-row: 2; grid-column: 1 / -1; height: 4px; }
+}
 .q-acc { display: flex; align-items: center; gap: .4rem; justify-content: flex-end; font-size: .88em; font-variant-numeric: tabular-nums; }
 .q-acc-low { color: var(--q-bad); }
 .q-acc-n { color: var(--text-muted); font-size: .85em; white-space: nowrap; }
