@@ -37,7 +37,6 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
 
 .q-today { margin-bottom: 1.2rem; }
 .q-today .q-muted { text-align: center; margin: .5rem 0 0; }
-.q-today-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem; margin-top: .55rem; font-size: .88rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .q-due { color: var(--link); font-weight: 600; }
 .q-due:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* Review list + saved: compact rows, or one quiet line while both are empty */
@@ -310,7 +309,7 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 .q-scoreline b { font-size: 2rem; font-variant-numeric: tabular-nums; }
 .q-scoreline b small { font-size: .5em; color: var(--text-muted); }
 .q-scoreline > span:last-child { grid-column: 1 / -1; font-weight: 600; }
-.q-listen { margin: 1rem 0 .3rem; line-height: 1.7; }
+.q-day { margin: 1rem 0 .3rem; line-height: 1.7; }
 .q-small { font-size: .85em; }
 .q-result h3 { font-size: var(--text-md); margin: 1.4rem 0 .4rem; }
 .q-bytype { width: 100%; }
@@ -458,7 +457,7 @@ body.quiz-busy .quiz-about { display: none; }
 .q-total-line b { color: var(--text); margin-right: .3rem; }
 .q-total-bar { height: 6px; border-radius: 3px; background: var(--border); overflow: hidden; }
 .q-total-bar span { display: block; height: 100%; background: var(--ui); }
-.q-listen { margin: .8rem 0 0; }
+.q-day { margin: .8rem 0 0; }
 .q-rl-more { margin-top: .35rem; }
 .q-rl-more summary { cursor: pointer; color: var(--link); font-size: .9em; }
 .q-rl-more .q-btn { margin-top: .4rem; }
@@ -668,25 +667,26 @@ body.quiz-busy .quiz-about { display: none; }
 :where(#quiz-app) a { color: var(--link); }
 /* ⚙ 设置 next to 开始新的 / 放弃上一组 on phones too (2026-12-03: the site's details box style made it a
    big button on a line of its own). The text wraps beside it; the settings stay a small link at the right. */
-#quiz-app .q-today-line { flex-wrap: nowrap; align-items: flex-start; }
-#quiz-app .q-today-info { flex: 1 1 auto; min-width: 0; }
 #quiz-app details.q-set { flex: none; margin: 0 0 0 auto; padding: 0; border: 0; background: none; box-shadow: none; }
 #quiz-app details.q-set > summary { padding: .1rem 0 .1rem .4rem; margin: 0; border: 0; background: none; font-weight: 400; font-size: .85rem; white-space: nowrap; }
 .q-tag-done { border-color: var(--border); color: var(--text-muted); font-weight: 500; margin-left: .4em; }
 
-.q-listen { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; padding: 1rem 1.2rem; background: var(--ui-soft); border-radius: 12px; }
-.q-listen strong { font-size: 1.15rem; }
-.q-listen .q-muted { font-size: .9rem; margin-top: .2rem; }
-.q-listen summary { padding: .6rem 0; }
-.q-listen .q-set-box { top: 100%; }
-.q-listen .q-btn { min-height: 44px; padding-inline: 1.3rem; }
-.q-listen-types h2 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .35rem; }
-.q-listen-types h2 small { font-size: .85rem; font-weight: 400; }
-.q-listen-types .q-row { position: relative; padding-right: 2rem; }
-.q-listen-types .q-row::after { content: ''; position: absolute; right: 1rem; width: .4rem; height: .4rem; border: solid var(--text-muted); border-width: 2px 2px 0 0; transform: rotate(45deg); }
-.q-listen-types .q-row:is(:hover,:focus-visible) { background: var(--ui-soft); }
+.q-day { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; padding: 1rem 1.2rem; background: var(--ui-soft); border-radius: 12px; }
+.q-day strong { font-size: 1.15rem; }
+.q-day .q-muted { font-size: .9rem; margin-top: .2rem; }
+.q-day summary { padding: .6rem 0; }
+.q-day .q-set-box { top: 100%; }
+.q-day .q-btn { min-height: 44px; padding-inline: 1.3rem; }
+.q-types h2 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem; }
+.q-types h2 .q-types-n { margin-left: auto; }
+.q-day-n { margin: 0 0 1rem; font-size: .88rem; }
+.q-day .q-day-t { min-width: 0; }
+.q-types h2 small { font-size: .85rem; font-weight: 400; }
+.q-types .q-row { position: relative; padding-right: 2rem; }
+.q-types .q-row::after { content: ''; position: absolute; right: 1rem; width: .4rem; height: .4rem; border: solid var(--text-muted); border-width: 2px 2px 0 0; transform: rotate(45deg); }
+.q-types .q-row:is(:hover,:focus-visible) { background: var(--ui-soft); }
 @media (max-width: 620px) {
-  .q-listen { flex-wrap: wrap; gap: .65rem; padding: .85rem; }
-  .q-listen .q-btn { width: 100%; }
-  .q-listen-types .q-row-name small { display: block; }
+  .q-day { flex-wrap: wrap; gap: .65rem; padding: .85rem; }
+  .q-day .q-btn { width: 100%; justify-content: center; text-align: center; }
+  .q-types .q-row-name small { display: block; }
 }
