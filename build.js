@@ -43,6 +43,10 @@ const SB_KINDS = [
 // The 新闻 tab of 阅读 and 听力: our podcasts' texts (questions/articles/, import-articles.js), by the band
 // they are written for. N3 and up read the all-Japanese show (news + talk + questions; owner, 2026-12-17).
 // Not 每日新闻: that is the name of a newspaper (毎日新聞).
+// NEWS_RATE: the speed a level starts at. As recorded the easy stories run at 241 (N5) and 257 (N4) kana a
+// minute and the all-Japanese show at 412: with these, about 300, 320, 370, 410 and 475
+// (1.25 for N5: the owner's ear, 2026-12-17).
+const NEWS_RATE = { n5: 1.25, n4: 1.25, n3: 0.9, n2: 1, n1: 1.15 };
 const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1: "N3-N2" };
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
@@ -5362,7 +5366,7 @@ ${AI_SCRIPT}
     for (const f of files) fs.copyFileSync(path.join(QUIZ_CK_IMG_DIR, f), path.join(out, f));
     if (files.size) console.log(`  Copied ${files.size} listening pictures.`);
   }
-  const quizPageIds = [];
+  const quizPageIds = [], newsDate = {};   // newsDate: date of the newest story on a 新闻 page
   // Grammar audio pages (see "Grammar audio" in the level loop): the list is in the
   // HTML (readable without JS, and by search engines); each line carries data-l,
   // its index in the track's timing, which is the same order for both languages.
@@ -6074,25 +6078,26 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
     if (!n) throw new Error(`no articles for ${level}`);
     for (const mode of ["read", "listen"]) for (const lang of PAGE_LANGS) {
       const listen = mode === "listen", id = listen ? `${lv}-news-audio` : `${lv}-news`, en = lang.code !== "zh", code = en ? "en" : "zh", T = (a, b) => (en ? b : a), v = langVariant(id, lang);
-      const min = (a) => { const s = Math.round(a.s[a.s.length - 1].t[1] - a.s[0].t[0]); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+      const min = (a) => { const s = Math.round((a.s[a.s.length - 1].t[1] - a.s[0].t[0]) / NEWS_RATE[lv]); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
       const chars = (a) => a.s.reduce((c, x) => c + x.ja.replace(/<rt>.*?<\/rt>/g, "").replace(/<[^>]+>/g, "").length, 0);
       const rowOf = (a) => `<li data-id="${a.id}"><a href="#${a.id}"><span class="ar-t" lang="ja">${a.titleHtml}</span><span class="ar-s">${gaEsc(a[code])}</span><span class="ar-m">${[a.date.replace(/-/g, "."), listen ? min(a) : T(`${chars(a)} 字`, `${chars(a)} characters`)].join(" · ")}</span></a></li>`;
       fs.writeFileSync(path.join(__dirname, "dist", "articles", `${id}.${code}.json`), JSON.stringify(list.map((a) => [a.id, rowOf(a)])));
       const hash = require("crypto").createHash("md5").update(list.map(rowOf).join("")).digest("hex").slice(0, 8);
       const aud = T(jaOnly ? "全日语" : "慢速朗读", jaOnly ? "all in Japanese" : "read slowly");
+      const N = n >= 20 ? `${Math.floor(n / 10) * 10}+` : n;   // the list grows every day; the titles shouldn't change with it
       const m = listen ? {
-        title: T(`${level} 日语新闻听力 - ${n} 篇，${aud}，先听再看原文`, `${level} Japanese News Listening — ${n} Stories with Text and Audio`),
-        desc: T(`${n} 篇适合 ${level} 的日语新闻，${aud}，每篇${jaOnly ? "三四" : "两"}分钟左右。先听，再对照带假名的原文和中文翻译。`, `${n} Japanese news stories for ${level}, ${aud}, about ${jaOnly ? "four" : "two"} minutes each. Listen first, then check the text with furigana and English.`),
+        title: T(`${level} 日语新闻听力 - ${N} 篇，${aud}，先听再看原文`, `${level} Japanese News Listening — ${N} Stories with Text and Audio`),
+        desc: T(`${N} 篇适合 ${level} 的日语新闻，${aud}，每篇${jaOnly ? "三四" : "两"}分钟左右。先听，再对照带假名的原文和中文翻译。`, `${N} Japanese news stories for ${level}, ${aud}, about ${jaOnly ? "four" : "two"} minutes each. Listen first, then check the text with furigana and English.`),
         h1: T(`${level} 听新闻`, `${level} news listening`), crumb: T(`${level} 听新闻`, `${level} news (audio)`),
         lead: jaOnly ? T("新闻加解说，全程日语，三四分钟一篇。先听一遍，再打开文字对照。", "The news and a talk about it, all in Japanese, about four minutes each. Listen once, then open the text.") : T("每篇两分钟左右。先听一遍，再打开文字对照。", "About two minutes each. Listen once, then open the text."),
       } : {
-        title: T(`${level} 日语新闻阅读 - ${n} 篇，带假名、翻译和朗读`, `${jaOnly ? "" : "Easy "}Japanese News for ${level} Reading — ${n} Stories with Furigana & Audio`),
-        desc: T(`${n} 篇适合 ${level} 的日语新闻：汉字标假名，逐句中文翻译，有朗读，生词点一下就能查、能收藏。${jaOnly ? "每篇还有日语解说和三道问答。" : ""}免费。`, `${n} Japanese news stories for ${level}: furigana, a translation for every sentence, audio, and tap-to-look-up words.${jaOnly ? " Each comes with a talk in Japanese and three questions." : ""} Free.`),
+        title: T(`${level} 日语新闻阅读 - ${N} 篇，带假名、翻译和朗读`, `${jaOnly ? "" : "Easy "}Japanese News for ${level} Reading — ${N} Stories with Furigana & Audio`),
+        desc: T(`${N} 篇适合 ${level} 的日语新闻：汉字标假名，逐句中文翻译，有朗读，生词点一下就能查、能收藏。${jaOnly ? "每篇还有日语解说和三道问答。" : ""}免费。`, `${N} Japanese news stories for ${level}: furigana, a translation for every sentence, audio, and tap-to-look-up words.${jaOnly ? " Each comes with a talk in Japanese and three questions." : ""} Free.`),
         h1: T(`${level} 读新闻`, `${level} news reading`), crumb: T(`${level} 读新闻`, `${level} news`),
         lead: jaOnly ? T("真实新闻加日语解说，最后用日语答三道题。", "Real news with a talk about it in Japanese, then three questions to answer.") : T("用简单日语写的真实新闻，两三分钟读完一篇。", "Real news in easy Japanese, two or three minutes each."),
       };
       const chips = [["", T("全部", "All")], ["new", T("没读过", "Unread")]];
-      const body = `<div id="ar" data-mode="${mode}" data-lv="${level}" data-en="${en ? 1 : 0}" data-src="${SITE_PATH}articles/" data-list="${SITE_PATH}articles/${id}.${code}.json?v=${hash}" data-mp3="https://audio.jpnotes.dev/podcast/" data-pod="https://podcast.jpnotes.dev/${en ? "" : "zh/"}" data-n="${n}">
+      const body = `<div id="ar" data-mode="${mode}" data-lv="${level}" data-rate="${NEWS_RATE[lv]}" data-en="${en ? 1 : 0}" data-src="${SITE_PATH}articles/" data-list="${SITE_PATH}articles/${id}.${code}.json?v=${hash}" data-mp3="https://audio.jpnotes.dev/podcast/" data-pod="https://podcast.jpnotes.dev/${en ? "" : "zh/"}" data-n="${n}">
 <div id="ar-list"><div class="ar-f" role="group" aria-label="${T("筛选", "Filter")}">${chips.map((c, i) => `<button type="button" data-f="${c[0]}" aria-pressed="${i === 0}">${c[1]}</button>`).join("")}</div>
 <ol class="ar-l">${list.slice(0, FIRST).map(rowOf).join("\n")}</ol>${n > FIRST ? `<button type="button" class="ar-more">${T("再显示 20 篇", "Show 20 more")}</button>` : ""}</div>
 <article id="ar-view" hidden></article></div>
@@ -6100,7 +6105,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const more = T(`文章来自本站的播客 <a href="https://podcast.jpnotes.dev/zh/${jaOnly ? "nihongo/" : ""}">${jaOnly ? "日本語で聞くニュース" : "Japanese Daily News"}</a>。${jaOnly ? "" : "想听逐句讲解，点文章末尾的链接。"}`, `The stories come from our podcast <a href="https://podcast.jpnotes.dev/${jaOnly ? "nihongo/" : ""}">${jaOnly ? "日本語で聞くニュース" : "Japanese Daily News"}</a>.${jaOnly ? "" : " Each one links to its episode, which explains it sentence by sentence."}`);
       const schema = JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["jpnotes.dev", SITE], [level, `${SITE}${level}/`], [m.crumb, v.url]].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[0], item: x[1] })) });
       writeLangPage(id, lang, localizePage(renderQuiz(lang, { ...m, nav: navLinks(id, en), body, more, schema, noindex: listen || lv === "n2" || lv === "n1" }, v, level, null).replace("</style>", `${minifyCss(AR_CSS)}</style>`), lang, localizedPageIds));
-      if (!listen && lv !== "n2" && lv !== "n1" && lang === PAGE_LANGS[0]) quizPageIds.push(id);   // N2 / N1: N3's list again
+      if (!listen && lv !== "n2" && lv !== "n1" && lang === PAGE_LANGS[0]) { quizPageIds.push(id); newsDate[id] = list[0].date; }   // N2 / N1: N3's list again
     }
     console.log(`  Generated dist/${lv}-news/ + ${lv}-news-audio/ (${n} articles)`);
   };
@@ -7452,7 +7457,7 @@ ${gaJaOn ? `<li>${L("<b>日语释义：</b>「意思：日本語」把每个语�
   if (changelogGenerated) pushLangUrls("changelog", gitLastModTime("pages/changelog.md") || today, "weekly", "0.4");
   for (const id of policyPages) pushLangUrls(id, gitLastModTime(`pages/${id}.md`) || today, "yearly", "0.2");
   if (EXT_STORE_URL) pushLangUrls("extension", gitLastModTime("site/ext-page.js") || today, "monthly", "0.6");
-  if (QUIZ_PUBLIC) for (const id of quizPageIds) pushLangUrls(id, gitLastModTime("questions") || today, "weekly", "0.8");
+  if (QUIZ_PUBLIC) for (const id of quizPageIds) newsDate[id] ? pushLangUrls(id, newsDate[id], "daily", "0.8") : pushLangUrls(id, gitLastModTime("questions") || today, "weekly", "0.8");
   // Anki landing page (downloadable flashcards). Decks are derived from lesson
   // content, so the page effectively changes when any lesson last changed.
   sitemapUrls.push(`  <url>

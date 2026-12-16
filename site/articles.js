@@ -3,7 +3,7 @@
  * translation, start, end, [[surface, lemma] …]] …], w: dictionary, k: first sentence of
  * the talk after the news (0 = none), q: [[question, answer] …] }. Audio = the podcast episode's mp3,
  * played from the first sentence to the last. Read marks: localStorage jp_articles { id: ms }.
- * GA: article_open {id, lv, mode, from}, article_play, article_tr, article_show, article_quiz, article_done, article_podcast. */
+ * GA: article_open {id, lv, mode, from}, article_play, article_rate, article_tr, article_show, article_quiz, article_done, article_podcast. */
 (function () {
   var B = document.getElementById('ar'); if (!B) return;
   var D = function (k) { return B.getAttribute('data-' + k); }, EN = D('en') === '1', LISTEN = D('mode') === 'listen', LV = D('lv'), LANG = EN ? 'en' : 'zh', K = 'jp_articles';
@@ -31,9 +31,10 @@
   marks();
 
   // ─── One article ───
-  var cur = null, A = null, at = -1, stopAt = 0, scroll0 = 0, rate = 1, from = 'link';
-  try { rate = +localStorage.getItem('jp_ar_rate') || 1; } catch (e) {}
+  var cur = null, A = null, at = -1, stopAt = 0, scroll0 = 0, rate = +D('rate') || 1, RK = 'jp_ar_rate_' + LV.toLowerCase(), from = 'link';   // each level has its own speed
+  try { rate = +localStorage.getItem(RK) || rate; } catch (e) {}
   var clock = function (s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); };
+  var total = function () { return clock((cur.s[cur.s.length - 1][3] - cur.s[0][2]) / rate); };   // at the speed chosen
   var play = function (on) { var b = V.querySelector('.ar-play'); if (b) { b.textContent = on ? t('❚❚ 暂停', '❚❚ Pause') : t('▶ 朗读', '▶ Listen'); b.setAttribute('aria-pressed', String(!!on)); } };
   function mark(i) { if (i === at) return; at = i; [].forEach.call(V.querySelectorAll('.ar-p'), function (p, k) { p.classList.toggle('ar-on', k === i); });
     var p = V.querySelectorAll('.ar-p')[i]; if (p && A && !A.paused) { var r = p.getBoundingClientRect(); if (r.bottom > innerHeight - 20 || r.top < 120) p.scrollIntoView({ block: 'center', behavior: 'smooth' }); } }
@@ -41,7 +42,7 @@
     if (!cur || !A) return; var s = cur.s, n = A.currentTime, i;
     if (n >= stopAt) { A.pause(); var end = stopAt === s[s.length - 1][3]; mark(-1); if (end) { A.currentTime = s[0][2]; setDone(cur.id); } return; }
     for (i = s.length - 1; i > 0 && n < s[i][2] - .15; i--);
-    mark(i); V.querySelector('.ar-time').textContent = clock(n - s[0][2]) + ' / ' + clock(s[s.length - 1][3] - s[0][2]);
+    mark(i); V.querySelector('.ar-time').textContent = clock((n - s[0][2]) / rate) + ' / ' + total();
   }
   function start(i) {
     var s = cur.s, to = i == null ? (A && A.currentTime >= s[0][2] && A.currentTime < s[s.length - 1][3] ? A.currentTime : s[0][2]) : s[i][2];
@@ -61,8 +62,8 @@
     var nh = /^nh/.test(a.id), no = a.id.slice(2), pod = D('pod') + (nh ? 'nihongo/ep/' : 'ep/') + no + '/?utm_source=jpnotes&utm_medium=web&utm_campaign=articles';
     V.className = LISTEN ? 'ar-cover ar-listen' : '';
     V.innerHTML = '<button type="button" class="ar-back">← ' + t('全部新闻', 'All news') + '</button><h2 lang="ja">' + a.t + '</h2><p class="ar-sub">' + esc(a.tr) + '</p>' +
-      '<div class="ar-bar"><button type="button" class="ar-play"></button><select class="ar-rate" aria-label="' + t('语速', 'Speed') + '">' + [.75, 1, 1.25, 1.5].map(function (r) { return '<option value="' + r + '"' + (r === rate ? ' selected' : '') + '>' + r + '×</option>'; }).join('') + '</select>' +
-      (LISTEN ? '<button type="button" class="ar-show" aria-pressed="false">' + t('显示文字', 'Text') + '</button>' : '') + '<button type="button" class="ar-trs" aria-pressed="false">' + (LISTEN ? t('翻译', 'Translate') : t('全部翻译', 'Translate all')) + '</button><span class="ar-time">' + clock(a.s[a.s.length - 1][3] - a.s[0][2]) + '</span></div>' +
+      '<div class="ar-bar"><button type="button" class="ar-play"></button><select class="ar-rate" aria-label="' + t('语速', 'Speed') + '">' + [.75, .9, 1, 1.15, 1.25, 1.4, 1.6].map(function (r) { return '<option value="' + r + '"' + (r === rate ? ' selected' : '') + '>' + r + '×</option>'; }).join('') + '</select>' +
+      (LISTEN ? '<button type="button" class="ar-show" aria-pressed="false">' + t('显示文字', 'Text') + '</button>' : '') + '<button type="button" class="ar-trs" aria-pressed="false">' + (LISTEN ? t('翻译', 'Translate') : t('全部翻译', 'Translate all')) + '</button><span class="ar-time">' + total() + '</span></div>' +
       a.s.map(function (s, i) { return (a.k && i === a.k ? '<p class="ar-h" lang="ja">解説</p>' : '') + '<div class="ar-p"><button type="button" class="ar-b" data-i="' + i + '" aria-label="' + t('从这句开始听', 'Listen from here') + '">▶</button><p class="ar-ja" lang="ja"><span class="ar-q" data-wsp="' + esc(JSON.stringify(s[4])) + '">' + s[0] + '</span></p><div class="ar-tr"><button type="button" class="ar-tb">' + t('翻译', 'Translate') + '</button><span hidden>' + esc(s[1]) + '</span></div></div>'; }).join('') +
       '<div class="ar-end">' + (a.q.length ? '<h3>' + t('读懂了吗？用日语答一答', 'Did you get it? Answer in Japanese') + '</h3><ol class="ar-qz">' + a.q.map(function (q) { return '<li><span lang="ja">' + esc(q[0]) + '</span><button type="button" class="ar-ans">' + t('看答案', 'Answer') + '</button><b lang="ja" hidden>' + esc(q[1]) + '</b></li>'; }).join('') + '</ol>' : '') + (a.v.length ? '<h3>' + t('这篇的生词', 'Words in this article') + '</h3><ul class="ar-v">' + a.v.map(function (w) { var e = a.w[w] || ['', '']; return '<li><span lang="ja" data-wsp="' + esc(JSON.stringify([[w, w]])) + '">' + (e[0] && e[0] !== w ? '<ruby>' + esc(w) + '<rt>' + esc(e[0]) + '</rt></ruby>' : esc(w)) + '</span><span>' + esc(e[1]) + '</span></li>'; }).join('') + '</ul>' : '') +
       '<div class="ar-go"><button type="button" class="ar-next">' + (LISTEN ? t('听完了，下一篇 →', 'Done, next article →') : t('读完了，下一篇 →', 'Done, next article →')) + '</button><a class="ar-pod" href="' + pod + '" target="_blank" rel="noopener">' + (nh ? t('听这一期播客（全日语）', 'The podcast episode (all in Japanese)') : t('听播客逐句讲解（英语）', 'Sentence-by-sentence podcast episode')) + '</a></div></div>';
@@ -96,7 +97,7 @@
     else if (p && q('.ar-ja') && V.classList.contains('ar-cover')) p.classList.add('ar-open');
   });
   function cover(on) { V.classList.toggle('ar-cover', on); var b = V.querySelector('.ar-show'); if (b) { b.setAttribute('aria-pressed', String(!on)); b.textContent = on ? t('显示文字', 'Text') : t('盖住文字', 'Text'); } if (!on) ga('article_show', { id: cur.id }); }
-  V.addEventListener('change', function (e) { if (!e.target.matches('.ar-rate')) return; rate = +e.target.value; if (A) A.playbackRate = rate; try { localStorage.setItem('jp_ar_rate', String(rate)); } catch (x) {} });
+  V.addEventListener('change', function (e) { if (!e.target.matches('.ar-rate')) return; rate = +e.target.value; if (A && A.getAttribute('src')) { A.playbackRate = rate; tick(); } else V.querySelector('.ar-time').textContent = total(); try { localStorage.setItem(RK, String(rate)); } catch (x) {} ga('article_rate', { rate: rate }); });
   window.addEventListener('hashchange', route);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', route); else route();
 })();
