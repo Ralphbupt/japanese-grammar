@@ -8,6 +8,20 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-17 · N2 和 N1 新增 209 道阅读题||2026-12-17 · 209 new reading questions for N2 and N1
+
+:::zh
+[N2 阅读](/n2-reading/)新增 97 题，[N1 阅读](/n1-reading/)新增 112 题，短文、中长文、主张理解和信息检索都有，每题有依据和解析，做完可以听全文朗读（表格题除外），文章里的生词点一下能看释义。
+
+每个级别多了单独的语法练习页（例如 [N2 语法练习](/n2-grammar/)），新的「[我的进度](/progress/)」把各级别做过的题放在一页里看。专题按用途分了组，几个文字太多的页面也精简了。
+:::
+
+:::en
+97 new [N2 reading](/n2-reading/) questions and 112 for [N1](/n1-reading/): short, mid-length and long passages, opinion pieces and notices to search. Every question is explained with the line that gives the answer; afterwards you can listen to the passage (except the notices with tables) and tap its words for their meaning.
+
+Each level also has its own page of grammar questions ([N2 grammar practice](/n2-grammar/), for example), and [My progress](/progress/) shows what you have done at every level on one page. The guides are grouped by what they are for, and several wordy pages are shorter.
+:::
+
 ## 2026-12-16 · 新的侧栏：先选级别，再选学什么||2026-12-16 · New sidebar: pick your level, then what to study
 
 :::zh
