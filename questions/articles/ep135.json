@@ -1,0 +1,85 @@
+{
+ "id": "ep135",
+ "lv": "N5-N4",
+ "date": "2026-08-23",
+ "title": "日本の探査機「MMX」、火星の月へ出発へ",
+ "zh": "日本探测器“MMX”即将飞往火星卫星",
+ "en": "Japan's MMX probe set to depart for a moon of Mars",
+ "words": [
+  ["探査機", "たんさき", "探测器", "space probe"],
+  ["打ち上げる", "うちあげる", "发射", "to launch"],
+  ["発表する", "はっぴょうする", "宣布；发表", "to announce"],
+  ["火星", "かせい", "火星", "Mars"],
+  ["月", "つき", "月亮；卫星", "moon"],
+  ["隣", "となり", "旁边；相邻", "next to; neighboring"],
+  ["宇宙", "うちゅう", "宇宙；太空", "space; the universe"],
+  ["出発する", "しゅっぱつする", "出发", "to depart; to set off"],
+  ["砂", "すな", "沙子", "sand"],
+  ["地球", "ちきゅう", "地球", "the Earth"],
+  ["予定", "よてい", "预定；计划", "plan; schedule"],
+  ["科学者", "かがくしゃ", "科学家", "scientist"],
+  ["旅", "たび", "旅程；旅行", "journey; trip"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>宇宙<rt>うちゅう</rt></ruby><ruby>機関<rt>きかん</rt></ruby>、JAXAが、<ruby>新<rt>あたら</rt></ruby>しい<ruby>探査機<rt>たんさき</rt></ruby>「MMX」を、10<ruby>月<rt>がつ</rt></ruby>20<ruby>日<rt>にち</rt></ruby>に<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "日本的宇宙机构JAXA宣布，将于10月20日发射新的探测器「MMX」。",
+   "en": "JAXA, Japan's space agency, announced that it will launch its new probe, \"MMX,\" on October 20th.",
+   "t": [21.78, 33.9]
+  },
+  {
+   "ja": "「MMX」は、<ruby>火星<rt>かせい</rt></ruby>の<ruby>月<rt>つき</rt></ruby>「フォボス」へ<ruby>行<rt>い</rt></ruby>く<ruby>探査機<rt>たんさき</rt></ruby>です。",
+   "zh": "「MMX」是前往火星的卫星「火卫一」的探测器。",
+   "en": "\"MMX\" is a probe that will travel to Phobos, a moon of Mars.",
+   "t": [34.6, 42.28]
+  },
+  {
+   "ja": "<ruby>火星<rt>かせい</rt></ruby>は、<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>隣<rt>となり</rt></ruby>にある、<ruby>赤<rt>あか</rt></ruby>い<ruby>星<rt>ほし</rt></ruby>です。<ruby>火星<rt>かせい</rt></ruby>には、「フォボス」と「ダイモス」という、<ruby>二<rt>ふた</rt></ruby>つの<ruby>月<rt>つき</rt></ruby>があります。",
+   "zh": "火星是地球旁边的红色行星。火星有「火卫一」和「火卫二」两个卫星。",
+   "en": "Mars is the red planet next to Earth. Mars has two moons, called Phobos and Deimos.",
+   "t": [42.98, 56.64]
+  },
+  {
+   "ja": "<ruby>探査機<rt>たんさき</rt></ruby>は、<ruby>鹿児島県<rt>かごしまけん</rt></ruby>の<ruby>種子島<rt>たねがしま</rt></ruby>から、「H3」という<ruby>大<rt>おお</rt></ruby>きいロケットで、<ruby>宇宙<rt>うちゅう</rt></ruby>へ<ruby>出発<rt>しゅっぱつ</rt></ruby>します。",
+   "zh": "探测器将从鹿儿岛县的种子岛，乘坐名为「H3」的大型火箭飞向太空。",
+   "en": "The probe will leave for space on a large rocket called \"H3\" from Tanegashima in Kagoshima Prefecture.",
+   "t": [57.34, 68.5]
+  },
+  {
+   "ja": "「MMX」は、<ruby>来年<rt>らいねん</rt></ruby>、<ruby>火星<rt>かせい</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きます。そして、フォボスに<ruby>降<rt>お</rt></ruby>りて、<ruby>砂<rt>すな</rt></ruby>を<ruby>取<rt>と</rt></ruby>ります。",
+   "zh": "「MMX」明年到达火星。然后降落在火卫一上，采集沙子。",
+   "en": "\"MMX\" will arrive at Mars next year. Then it will land on Phobos and collect sand.",
+   "t": [69.2, 80.36]
+  },
+  {
+   "ja": "<ruby>火星<rt>かせい</rt></ruby>の<ruby>月<rt>つき</rt></ruby>の<ruby>砂<rt>すな</rt></ruby>を<ruby>地球<rt>ちきゅう</rt></ruby>に<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>るのは、<ruby>世界<rt>せかい</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めての<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "把火星卫星的沙子带回地球，是世界上第一个这样的计划。",
+   "en": "Bringing sand from a moon of Mars back to Earth is a world-first plan.",
+   "t": [81.06, 89.41]
+  },
+  {
+   "ja": "<ruby>探査機<rt>たんさき</rt></ruby>が<ruby>地球<rt>ちきゅう</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>るのは、2031<ruby>年<rt>ねん</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>です。5<ruby>年<rt>ねん</rt></ruby>ぐらいの、<ruby>長<rt>なが</rt></ruby>い<ruby>旅<rt>たび</rt></ruby>になります。",
+   "zh": "探测器预定2031年返回地球。这将是一段大约5年的漫长旅程。",
+   "en": "The probe is scheduled to return to Earth in 2031. It will be a long journey of about 5 years.",
+   "t": [90.11, 101.68]
+  },
+  {
+   "ja": "<ruby>科学者<rt>かがくしゃ</rt></ruby>たちが<ruby>砂<rt>すな</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べると、<ruby>火星<rt>かせい</rt></ruby>の<ruby>月<rt>つき</rt></ruby>がどうやってできたのか、<ruby>分<rt>わ</rt></ruby>かるかもしれません。",
+   "zh": "科学家研究这些沙子后，也许能弄清火星的卫星是怎么形成的。",
+   "en": "When scientists study the sand, they may learn how the moons of Mars were formed.",
+   "t": [102.38, 111.67]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>探査機<rt>たんさき</rt></ruby>「はやぶさ2」も、<ruby>前<rt>まえ</rt></ruby>に、<ruby>遠<rt>とお</rt></ruby>い<ruby>星<rt>ほし</rt></ruby>の<ruby>砂<rt>すな</rt></ruby>を<ruby>地球<rt>ちきゅう</rt></ruby>に<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>りました。",
+   "zh": "日本的探测器「隼鸟2号」以前也曾把遥远星球的沙子带回地球。",
+   "en": "Japan's probe \"Hayabusa2\" also previously brought sand from a distant asteroid back to Earth.",
+   "t": [112.37, 122.35]
+  },
+  {
+   "ja": "<ruby>今度<rt>こんど</rt></ruby>は、<ruby>火星<rt>かせい</rt></ruby>の<ruby>月<rt>つき</rt></ruby>の<ruby>砂<rt>すな</rt></ruby>です。<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が、<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げの<ruby>日<rt>ひ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみにしています。",
+   "zh": "这次是火星卫星的沙子。许多人都在期待发射的那一天。",
+   "en": "This time, it will be sand from a moon of Mars. Many people are looking forward to the launch day.",
+   "t": [123.05, 133.44]
+  }
+ ]
+}

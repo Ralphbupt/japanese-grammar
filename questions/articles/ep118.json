@@ -1,0 +1,78 @@
+{
+ "id": "ep118",
+ "lv": "N5-N4",
+ "date": "2026-08-14",
+ "title": "夏の夜空に流れ星、ペルセウス座流星群が見ごろ",
+ "zh": "夏夜流星划过 英仙座流星雨进入最佳观赏期",
+ "en": "Perseid meteor shower at its peak in summer night sky",
+ "words": [
+  ["流れ星", "ながれぼし", "流星", "shooting star"],
+  ["流星群", "りゅうせいぐん", "流星群；流星雨", "meteor shower"],
+  ["夜空", "よぞら", "夜空", "night sky"],
+  ["星", "ほし", "星星", "star"],
+  ["新月", "しんげつ", "新月", "new moon"],
+  ["光", "ひかり", "光", "light"],
+  ["見ごろ", "みごろ", "最佳观赏时期", "the best time to see"],
+  ["暗い", "くらい", "暗；黑暗", "dark"],
+  ["場所", "ばしょ", "地方；场所", "place"],
+  ["夜中", "よなか", "半夜", "middle of the night"],
+  ["慣れる", "なれる", "习惯；适应", "to get used to"],
+  ["楽しむ", "たのしむ", "享受；欣赏", "to enjoy"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>夏<rt>なつ</rt></ruby>の<ruby>夜空<rt>よぞら</rt></ruby>で、たくさんの<ruby>流<rt>なが</rt></ruby>れ<ruby>星<rt>ぼし</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができます。「ペルセウス<ruby>座<rt>ざ</rt></ruby><ruby>流星群<rt>りゅうせいぐん</rt></ruby>」です。",
+   "zh": "现在，在夏天的夜空中可以看到很多流星。这就是「英仙座流星雨」。",
+   "en": "Right now, you can see many shooting stars in the summer night sky. It is the \"Perseid meteor shower.\"",
+   "t": [22.74, 33.98]
+  },
+  {
+   "ja": "ペルセウス<ruby>座<rt>ざ</rt></ruby><ruby>流星群<rt>りゅうせいぐん</rt></ruby>は、<ruby>一年<rt>いちねん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>流星群<rt>りゅうせいぐん</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。<ruby>毎年<rt>まいとし</rt></ruby>、8<ruby>月<rt>がつ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>ごろに、たくさんの<ruby>流<rt>なが</rt></ruby>れ<ruby>星<rt>ぼし</rt></ruby>が<ruby>見<rt>み</rt></ruby>えます。",
+   "zh": "英仙座流星雨是一年中最有名的流星群之一。每年8月中旬都能看到很多流星。",
+   "en": "The Perseid meteor shower is one of the most famous meteor showers of the year. Every year, in mid-August, many shooting stars can be seen.",
+   "t": [34.68, 50.4]
+  },
+  {
+   "ja": "<ruby>国立天文台<rt>こくりつてんもんだい</rt></ruby>によると、<ruby>今年<rt>ことし</rt></ruby>は、8<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>に、<ruby>流<rt>なが</rt></ruby>れ<ruby>星<rt>ぼし</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "据国立天文台介绍，今年流星数量在8月13日白天达到最多。",
+   "en": "According to the National Astronomical Observatory of Japan, this year, the number of shooting stars peaked around noon on August 13.",
+   "t": [51.1, 63.07]
+  },
+  {
+   "ja": "<ruby>見<rt>み</rt></ruby>ごろは、12<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>から13<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>と、13<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>から<ruby>14日<rt>じゅうよっか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>です。",
+   "zh": "最佳观赏时间是12日晚上到13日早晨，以及13日晚上到14日早晨。",
+   "en": "The best times to see them are from the night of the 12th to the morning of the 13th, and from the night of the 13th to the morning of the 14th.",
+   "t": [63.77, 74.45]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、13<ruby>日<rt>にち</rt></ruby>が<ruby>新月<rt>しんげつ</rt></ruby>です。<ruby>月<rt>つき</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>がないので、<ruby>星<rt>ほし</rt></ruby>がとてもよく<ruby>見<rt>み</rt></ruby>えます。",
+   "zh": "今年13日正好是新月。因为没有月光，星星看得非常清楚。",
+   "en": "This year, the 13th is a new moon. Because there is no moonlight, the stars can be seen very well.",
+   "t": [75.15, 85.98]
+  },
+  {
+   "ja": "<ruby>空<rt>そら</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>では、1<ruby>時間<rt>じかん</rt></ruby>に35<ruby>個<rt>こ</rt></ruby>ぐらいの<ruby>流<rt>なが</rt></ruby>れ<ruby>星<rt>ぼし</rt></ruby>が<ruby>見<rt>み</rt></ruby>えるかもしれません。",
+   "zh": "在天空黑暗的地方，一小时也许能看到35颗左右的流星。",
+   "en": "In places where the sky is dark, you may be able to see about 35 shooting stars per hour.",
+   "t": [86.68, 95.8]
+  },
+  {
+   "ja": "<ruby>流<rt>なが</rt></ruby>れ<ruby>星<rt>ぼし</rt></ruby>は、<ruby>夜<rt>よる</rt></ruby>9<ruby>時<rt>じ</rt></ruby>ごろから<ruby>見<rt>み</rt></ruby>え<ruby>始<rt>はじ</rt></ruby>めます。<ruby>夜中<rt>よなか</rt></ruby>を<ruby>過<rt>す</rt></ruby>ぎると、<ruby>数<rt>かず</rt></ruby>はもっと<ruby>多<rt>おお</rt></ruby>くなります。",
+   "zh": "流星从晚上9点左右开始出现。过了半夜，数量会更多。",
+   "en": "Shooting stars start to appear around 9 p.m. After midnight, their number increases even more.",
+   "t": [96.5, 107.75]
+  },
+  {
+   "ja": "<ruby>国立天文台<rt>こくりつてんもんだい</rt></ruby>は、「<ruby>空<rt>そら</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>いところを、ゆっくり<ruby>見<rt>み</rt></ruby>てください。<ruby>目<rt>め</rt></ruby>が<ruby>暗<rt>くら</rt></ruby>さに<ruby>慣<rt>な</rt></ruby>れるまで、15<ruby>分<rt>ふん</rt></ruby>ぐらいかかります」と<ruby>言<rt>い</rt></ruby>っています。",
+   "zh": "国立天文台表示：「请慢慢地看向广阔的天空。眼睛适应黑暗大约需要15分钟。」",
+   "en": "The National Astronomical Observatory of Japan says, \"Please look slowly at a wide area of the sky. It takes about 15 minutes for your eyes to get used to the dark.\"",
+   "t": [108.45, 123.14]
+  },
+  {
+   "ja": "<ruby>町<rt>まち</rt></ruby>の<ruby>明<rt>あか</rt></ruby>るい<ruby>場所<rt>ばしょ</rt></ruby>では、<ruby>流<rt>なが</rt></ruby>れ<ruby>星<rt>ぼし</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>ししか<ruby>見<rt>み</rt></ruby>えません。<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>暗<rt>くら</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>で、<ruby>夏<rt>なつ</rt></ruby>の<ruby>夜空<rt>よぞら</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しんでください。",
+   "zh": "在城市明亮的地方，只能看到很少的流星。请在安全、黑暗的地方欣赏夏天的夜空。",
+   "en": "In bright places in town, you can see only a few shooting stars. Please enjoy the summer night sky in a safe, dark place.",
+   "t": [123.84, 137.16]
+  }
+ ]
+}

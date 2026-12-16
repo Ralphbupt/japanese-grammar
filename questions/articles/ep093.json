@@ -1,0 +1,107 @@
+{
+ "id": "ep093",
+ "lv": "N4-N3",
+ "date": "2026-08-01",
+ "title": "情報活動の司令塔「国家情報局」が発足",
+ "zh": "情报工作指挥中枢“国家情报局”成立",
+ "en": "Japan launches National Intelligence Agency as command center",
+ "words": [
+  ["発足", "ほっそく", "成立、启动", "launch; inauguration (of an organization)"],
+  ["安全保障", "あんぜんほしょう", "安全保障", "national security"],
+  ["外交", "がいこう", "外交", "diplomacy"],
+  ["分析", "ぶんせき", "分析", "analysis"],
+  ["組織", "そしき", "组织", "organization; body"],
+  ["改組", "かいそ", "改组", "reorganization (of an institution)"],
+  ["共有", "きょうゆう", "共享", "sharing (information, etc.)"],
+  ["指摘", "してき", "指出", "pointing out (a problem)"],
+  ["司令塔", "しれいとう", "司令塔；指挥中枢", "command center; control tower (figurative)"],
+  ["職員", "しょくいん", "职员", "staff member; personnel"],
+  ["担当", "たんとう", "负责", "being in charge of"],
+  ["人工衛星", "じんこうえいせい", "人造卫星", "artificial satellite"],
+  ["初代", "しょだい", "首任、第一代", "first (director, president, etc.)"],
+  ["就任", "しゅうにん", "就任", "assuming a post"],
+  ["方針", "ほうしん", "方针", "policy; course of action"],
+  ["偽情報", "にせじょうほう", "虚假信息", "false information; disinformation"],
+  ["生かす", "いかす", "活用、有效利用", "to make good use of"]
+ ],
+ "s": [
+  {
+   "ja": "きのう7<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>、<ruby>国<rt>くに</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby><ruby>保障<rt>ほしょう</rt></ruby>や<ruby>外交<rt>がいこう</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めて<ruby>分析<rt>ぶんせき</rt></ruby>する、<ruby>新<rt>あたら</rt></ruby>しい<ruby>組織<rt>そしき</rt></ruby>「<ruby>国家<rt>こっか</rt></ruby><ruby>情報局<rt>じょうほうきょく</rt></ruby>」が<ruby>発足<rt>ほっそく</rt></ruby>しました。",
+   "zh": "昨天7月31日，收集并分析国家安全保障和外交相关信息的新组织“国家情报局”正式成立。",
+   "en": "Yesterday, July 31, a new organization called the \"National Intelligence Bureau,\" which collects and analyzes information on national security and diplomacy, was launched.",
+   "t": [23.66, 39.5]
+  },
+  {
+   "ja": "<ruby>国家<rt>こっか</rt></ruby><ruby>情報局<rt>じょうほうきょく</rt></ruby>は、これまでの「<ruby>内閣<rt>ないかく</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby><ruby>調査室<rt>ちょうさしつ</rt></ruby>」という<ruby>組織<rt>そしき</rt></ruby>を<ruby>改組<rt>かいそ</rt></ruby>してつくられ、<ruby>内閣<rt>ないかく</rt></ruby><ruby>官房<rt>かんぼう</rt></ruby>に<ruby>置<rt>お</rt></ruby>かれます。",
+   "zh": "国家情报局由原来的“内阁情报调查室”改组而成，设在内阁官房。",
+   "en": "The National Intelligence Bureau was created by reorganizing the previous organization called the \"Cabinet Intelligence and Research Office,\" and will be placed in the Cabinet Secretariat.",
+   "t": [40.2, 53.3]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>ではこれまで、<ruby>外交<rt>がいこう</rt></ruby>や<ruby>安全<rt>あんぜん</rt></ruby><ruby>保障<rt>ほしょう</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を、<ruby>外務省<rt>がいむしょう</rt></ruby>や<ruby>防衛<rt>ぼうえい</rt></ruby><ruby>省<rt>しょう</rt></ruby>、<ruby>警察庁<rt>けいさつちょう</rt></ruby>など、<ruby>多<rt>おお</rt></ruby>くの<ruby>組織<rt>そしき</rt></ruby>がべつべつに<ruby>集<rt>あつ</rt></ruby>めてきました。",
+   "zh": "在日本，一直以来外交和安全保障的信息由外务省、防卫省、警察厅等许多组织分别收集。",
+   "en": "Until now in Japan, many organizations, such as the Ministry of Foreign Affairs, the Ministry of Defense, and the National Police Agency, have each separately collected information on diplomacy and security.",
+   "t": [54, 68.66]
+  },
+  {
+   "ja": "しかし、<ruby>組織<rt>そしき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で<ruby>情報<rt>じょうほう</rt></ruby>がうまく<ruby>共有<rt>きょうゆう</rt></ruby>されず、<ruby>大事<rt>だいじ</rt></ruby>な<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>総理大臣<rt>そうりだいじん</rt></ruby>に<ruby>早<rt>はや</rt></ruby>く<ruby>届<rt>とど</rt></ruby>かないおそれがあると、<ruby>指摘<rt>してき</rt></ruby>されてきました。",
+   "zh": "但是，组织之间信息共享不畅，有人指出重要信息可能无法及时送达首相。",
+   "en": "However, it has been pointed out that information was not shared well between organizations, and there was a risk that important information would not reach the prime minister quickly.",
+   "t": [69.36, 84.03]
+  },
+  {
+   "ja": "そこで<ruby>政府<rt>せいふ</rt></ruby>は、ばらばらだった<ruby>情報<rt>じょうほう</rt></ruby>をひとつにまとめる「<ruby>司令<rt>しれい</rt></ruby><ruby>塔<rt>とう</rt></ruby>」として、<ruby>国家<rt>こっか</rt></ruby><ruby>情報局<rt>じょうほうきょく</rt></ruby>をつくることを<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "因此，政府决定设立国家情报局，作为把分散的信息汇总起来的“司令塔”。",
+   "en": "So the government decided to create the National Intelligence Bureau as a \"control tower\" to bring together the scattered information into one.",
+   "t": [84.73, 97.02]
+  },
+  {
+   "ja": "<ruby>国家<rt>こっか</rt></ruby><ruby>情報局<rt>じょうほうきょく</rt></ruby>の<ruby>職員<rt>しょくいん</rt></ruby>は、およそ730<ruby>人<rt>にん</rt></ruby>です。<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>分析<rt>ぶんせき</rt></ruby>する<ruby>部<rt>ぶ</rt></ruby>や、<ruby>経済<rt>けいざい</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>担当<rt>たんとう</rt></ruby>する<ruby>部<rt>ぶ</rt></ruby>など、7つの<ruby>部<rt>ぶ</rt></ruby>があります。",
+   "zh": "国家情报局约有730名职员，设有分析信息的部门和负责经济信息的部门等7个部。",
+   "en": "The National Intelligence Bureau has about 730 staff. It has seven departments, including a department that analyzes information and a department in charge of economic information.",
+   "t": [97.72, 114.25]
+  },
+  {
+   "ja": "<ruby>人工衛星<rt>じんこうえいせい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って、ほかの<ruby>国<rt>くに</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べる「<ruby>内閣<rt>ないかく</rt></ruby><ruby>衛星<rt>えいせい</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>センター」も、<ruby>国家<rt>こっか</rt></ruby><ruby>情報局<rt>じょうほうきょく</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>になりました。",
+   "zh": "利用人造卫星观察其他国家情况的“内阁卫星情报中心”也成为国家情报局的一部分。",
+   "en": "The \"Cabinet Satellite Intelligence Center,\" which uses satellites to investigate the situation in other countries, also became part of the National Intelligence Bureau.",
+   "t": [114.95, 128.1]
+  },
+  {
+   "ja": "<ruby>初代<rt>しょだい</rt></ruby>の<ruby>局長<rt>きょくちょう</rt></ruby>には、これまで<ruby>内閣<rt>ないかく</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby><ruby>官<rt>かん</rt></ruby>を<ruby>務<rt>つと</rt></ruby>めてきた、<ruby>警察庁<rt>けいさつちょう</rt></ruby><ruby>出身<rt>しゅっしん</rt></ruby>の<ruby>原<rt>はら</rt></ruby><ruby>和也<rt>かずや</rt></ruby><ruby>氏<rt>し</rt></ruby>が<ruby>就任<rt>しゅうにん</rt></ruby>しました。",
+   "zh": "曾任内阁情报官、出身警察厅的原和也先生就任首任局长。",
+   "en": "Kazuya Hara, who came from the National Police Agency and had served as Director of Cabinet Intelligence, took office as the first director-general.",
+   "t": [128.8, 140.76]
+  },
+  {
+   "ja": "また、<ruby>同<rt>おな</rt></ruby>じ31<ruby>日<rt>にち</rt></ruby>には、<ruby>総理大臣<rt>そうりだいじん</rt></ruby>がトップを<ruby>務<rt>つと</rt></ruby>める「<ruby>国家<rt>こっか</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby><ruby>会議<rt>かいぎ</rt></ruby>」の<ruby>初<rt>はじ</rt></ruby>めての<ruby>会議<rt>かいぎ</rt></ruby>も<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "同一天31日，由首相担任最高负责人的“国家情报会议”也召开了首次会议。",
+   "en": "Also on the same day, the 31st, the first meeting of the \"National Intelligence Council,\" headed by the prime minister, was held.",
+   "t": [141.46, 154.75]
+  },
+  {
+   "ja": "<ruby>国家<rt>こっか</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby><ruby>会議<rt>かいぎ</rt></ruby>には、<ruby>官房<rt>かんぼう</rt></ruby><ruby>長官<rt>ちょうかん</rt></ruby>や<ruby>外務大臣<rt>がいむだいじん</rt></ruby>、<ruby>防衛大臣<rt>ぼうえいだいじん</rt></ruby>など、<ruby>安全<rt>あんぜん</rt></ruby><ruby>保障<rt>ほしょう</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>する<ruby>大臣<rt>だいじん</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>します。",
+   "zh": "国家情报会议由官房长官、外务大臣、防卫大臣等与安全保障相关的大臣参加。",
+   "en": "Ministers related to security, such as the Chief Cabinet Secretary, the Foreign Minister, and the Defense Minister, take part in the National Intelligence Council.",
+   "t": [155.45, 168.7]
+  },
+  {
+   "ja": "この<ruby>会議<rt>かいぎ</rt></ruby>は、<ruby>国家<rt>こっか</rt></ruby><ruby>情報局<rt>じょうほうきょく</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>めて<ruby>分析<rt>ぶんせき</rt></ruby>した<ruby>情報<rt>じょうほう</rt></ruby>をもとに、<ruby>国<rt>くに</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby><ruby>保障<rt>ほしょう</rt></ruby>や<ruby>外交<rt>がいこう</rt></ruby>の<ruby>大事<rt>だいじ</rt></ruby>な<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>います。",
+   "zh": "该会议将基于国家情报局收集分析的信息，讨论国家安全保障和外交的重要方针。",
+   "en": "This council will discuss important national security and diplomatic policies based on the information collected and analyzed by the National Intelligence Bureau.",
+   "t": [169.4, 182.96]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>経済<rt>けいざい</rt></ruby><ruby>安全<rt>あんぜん</rt></ruby><ruby>保障<rt>ほしょう</rt></ruby>や、インターネット<ruby>上<rt>うえ</rt></ruby>の<ruby>偽<rt>にせ</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>への<ruby>対策<rt>たいさく</rt></ruby>などの<ruby>分野<rt>ぶんや</rt></ruby>でも、<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>める<ruby>力<rt>ちから</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>めていく<ruby>方針<rt>ほうしん</rt></ruby>です。",
+   "zh": "政府计划在经济安全保障、网络虚假信息对策等领域也加强信息收集能力。",
+   "en": "The government plans to strengthen its ability to gather information in areas such as economic security and countermeasures against false information on the internet.",
+   "t": [183.66, 198.56]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>組織<rt>そしき</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>めた<ruby>情報<rt>じょうほう</rt></ruby>を、<ruby>政府<rt>せいふ</rt></ruby>がどのように<ruby>政策<rt>せいさく</rt></ruby>に<ruby>生<rt>い</rt></ruby>かしていくのか、これからの<ruby>働<rt>はたら</rt></ruby>きが<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
+   "zh": "新组织收集的信息，政府将如何运用到政策中，其今后的表现备受关注。",
+   "en": "Attention is on the new organization's work ahead, and on how the government will use the information it collects in its policies.",
+   "t": [199.26, 211.98]
+  }
+ ]
+}

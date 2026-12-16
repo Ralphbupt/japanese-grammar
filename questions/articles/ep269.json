@@ -1,0 +1,78 @@
+{
+ "id": "ep269",
+ "lv": "N5-N4",
+ "date": "2026-11-07",
+ "title": "ズワイガニ漁が解禁、初競りで1匹50万円",
+ "zh": "松叶蟹捕捞解禁，首拍一只50万日元",
+ "en": "Snow crab season opens, top crab sells for 500,000 yen",
+ "words": [
+  ["漁", "りょう", "捕鱼，渔业", "fishing"],
+  ["港", "みなと", "港口", "port, harbor"],
+  ["値段", "ねだん", "价格", "price"],
+  ["売れる", "うれる", "卖出，畅销", "to sell, to be sold"],
+  ["並ぶ", "ならぶ", "排列，（商品）上架", "to line up, to be on display"],
+  ["続く", "つづく", "持续，继续", "to continue"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>冬<rt>ふゆ</rt></ruby>においしい「ズワイガニ」の<ruby>漁<rt>りょう</rt></ruby>が、11<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "捕捞冬季美味“松叶蟹（雪蟹）”的渔期于11月6日开始了。",
+   "en": "Fishing for snow crab, a winter delicacy, began on November 6.",
+   "t": [19.1, 26.87]
+  },
+  {
+   "ja": "<ruby>兵庫県<rt>ひょうごけん</rt></ruby>の<ruby>浜坂<rt>はまさか</rt></ruby>の<ruby>港<rt>みなと</rt></ruby>には、<ruby>朝<rt>あさ</rt></ruby>、カニをたくさんのせた<ruby>船<rt>ふね</rt></ruby>が<ruby>帰<rt>かえ</rt></ruby>ってきました。",
+   "zh": "早上，满载螃蟹的渔船回到了兵库县的滨坂港。",
+   "en": "In the morning, boats loaded with crabs came back to the port of Hamasaka in Hyogo Prefecture.",
+   "t": [27.57, 36.69]
+  },
+  {
+   "ja": "ズワイガニの<ruby>漁<rt>りょう</rt></ruby>は、<ruby>毎年<rt>まいとし</rt></ruby>11<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まると<ruby>決<rt>き</rt></ruby>まっています。",
+   "zh": "按照规定，松叶蟹的捕捞每年从11月6日开始。",
+   "en": "By rule, snow crab fishing starts on November 6 every year.",
+   "t": [37.39, 45.48]
+  },
+  {
+   "ja": "<ruby>港<rt>みなと</rt></ruby>では、カニの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>決<rt>き</rt></ruby>める「<ruby>競<rt>せ</rt></ruby>り」がありました。",
+   "zh": "港口举行了决定螃蟹价格的“拍卖”。",
+   "en": "At the port, there was an auction to decide the crabs' prices.",
+   "t": [46.18, 52.52]
+  },
+  {
+   "ja": "いちばん<ruby>高<rt>たか</rt></ruby>いカニは、<ruby>1匹<rt>いっぴき</rt></ruby>50<ruby>万円<rt>まんえん</rt></ruby>で<ruby>売<rt>う</rt></ruby>れました。",
+   "zh": "最贵的一只螃蟹以50万日元卖出。",
+   "en": "The most expensive crab sold for 500,000 yen.",
+   "t": [53.22, 59.6]
+  },
+  {
+   "ja": "<ruby>買<rt>か</rt></ruby>ったのは、<ruby>神戸<rt>こうべ</rt></ruby>にある<ruby>和食<rt>わしょく</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>です。",
+   "zh": "买下它的是神户一家日本料理店的人。",
+   "en": "The buyer was someone from a Japanese restaurant in Kobe.",
+   "t": [60.3, 65.87]
+  },
+  {
+   "ja": "<ruby>石川県<rt>いしかわけん</rt></ruby>では、<ruby>天気<rt>てんき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くて、<ruby>金沢<rt>かなざわ</rt></ruby>の<ruby>港<rt>みなと</rt></ruby>の<ruby>船<rt>ふね</rt></ruby>だけが<ruby>漁<rt>りょう</rt></ruby>に<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "在石川县，由于天气不好，只有金泽港的渔船出海捕捞。",
+   "en": "In Ishikawa Prefecture, the weather was bad, so only the boats from Kanazawa's port went out fishing.",
+   "t": [66.57, 75.5]
+  },
+  {
+   "ja": "<ruby>金沢<rt>かなざわ</rt></ruby>でも、いちばん<ruby>高<rt>たか</rt></ruby>いカニは26<ruby>万円<rt>まんえん</rt></ruby>で<ruby>売<rt>う</rt></ruby>れました。",
+   "zh": "在金泽，最贵的螃蟹也卖到了26万日元。",
+   "en": "In Kanazawa too, the most expensive crab sold for 260,000 yen.",
+   "t": [76.2, 83.13]
+  },
+  {
+   "ja": "<ruby>金沢<rt>かなざわ</rt></ruby>でとれたカニは、<ruby>7日<rt>なのか</rt></ruby>から<ruby>店<rt>みせ</rt></ruby>に<ruby>並<rt>なら</rt></ruby>ぶ<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "在金泽捕获的螃蟹预计从7日开始在店里上架。",
+   "en": "The crabs caught in Kanazawa are expected to be in shops from the 7th.",
+   "t": [83.83, 90.48]
+  },
+  {
+   "ja": "オスのカニの<ruby>漁<rt>りょう</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby><ruby>20日<rt>はつか</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "雄蟹的捕捞将持续到明年3月20日。",
+   "en": "Fishing for male crabs will continue until March 20 next year.",
+   "t": [91.18, 97.85]
+  }
+ ]
+}

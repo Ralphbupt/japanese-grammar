@@ -1,0 +1,78 @@
+{
+ "id": "ep309",
+ "lv": "N5-N4",
+ "date": "2026-11-27",
+ "title": "丸亀製麺がうどんを値下げ、かけうどんは390円に",
+ "zh": "丸龟制面乌冬面降价，清汤乌冬面降至390日元",
+ "en": "Marugame Seimen cuts udon prices, with kake udon now 390 yen",
+ "words": [
+  ["下げる", "さげる", "降低；下调", "to lower; to bring down"],
+  ["人気", "にんき", "人气；受欢迎", "popularity; popular (人気の)"],
+  ["量", "りょう", "量；分量", "amount; quantity"],
+  ["変わる", "かわる", "变化；改变", "to change"],
+  ["選ぶ", "えらぶ", "选择；挑选", "to choose"],
+  ["無料", "むりょう", "免费", "free of charge"]
+ ],
+ "s": [
+  {
+   "ja": "うどんの<ruby>店<rt>みせ</rt></ruby>「<ruby>丸亀<rt>まるがめ</rt></ruby><ruby>製麺<rt>せいめん</rt></ruby>」は、11<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>から、うどんの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げました。",
+   "zh": "乌冬面连锁店丸龟制面从11月25日起下调了乌冬面的价格。",
+   "en": "The udon restaurant chain Marugame Seimen lowered the prices of its udon from November 25.",
+   "t": [13.48, 23.41]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなったのは、<ruby>人気<rt>にんき</rt></ruby>のうどん5つです。",
+   "zh": "降价的是5款人气乌冬面。",
+   "en": "The cheaper dishes are five of its popular udon.",
+   "t": [24.11, 29.82]
+  },
+  {
+   "ja": "いちばん<ruby>人気<rt>にんき</rt></ruby>の「かけうどん」は、<ruby>普通<rt>ふつう</rt></ruby>のサイズで、440<ruby>円<rt>えん</rt></ruby>から390<ruby>円<rt>えん</rt></ruby>になりました。",
+   "zh": "最受欢迎的“清汤乌冬面”普通份从440日元降到了390日元。",
+   "en": "Its most popular dish, kake udon, went from 440 yen to 390 yen for the regular size.",
+   "t": [30.52, 41.28]
+  },
+  {
+   "ja": "「<ruby>釜玉<rt>かまたま</rt></ruby>うどん」は、550<ruby>円<rt>えん</rt></ruby>から490<ruby>円<rt>えん</rt></ruby>になりました。",
+   "zh": "“釜玉乌冬面”从550日元降到了490日元。",
+   "en": "Kamatama udon went from 550 yen to 490 yen.",
+   "t": [41.98, 49.63]
+  },
+  {
+   "ja": "「きつねうどん」も、640<ruby>円<rt>えん</rt></ruby>から590<ruby>円<rt>えん</rt></ruby>に<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "“油豆腐乌冬面”也从640日元降到了590日元。",
+   "en": "Kitsune udon also went down, from 640 yen to 590 yen.",
+   "t": [50.33, 58.08]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げても、うどんの<ruby>量<rt>りょう</rt></ruby>や<ruby>材料<rt>ざいりょう</rt></ruby>、<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>は<ruby>変<rt>か</rt></ruby>わりません。",
+   "zh": "虽然降价，但乌冬面的分量、原料和做法都不变。",
+   "en": "Even with the lower prices, the amount of udon, the ingredients and the way it is made will not change.",
+   "t": [58.78, 66.34]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や<ruby>電気<rt>でんき</rt></ruby>など、いろいろな<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっています。",
+   "zh": "现在，食品和电费等各种东西的价格都在上涨。",
+   "en": "Right now, the prices of many things, such as food and electricity, are rising.",
+   "t": [67.04, 74.41]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>社長<rt>しゃちょう</rt></ruby>は、そのため、<ruby>外<rt>そと</rt></ruby>で<ruby>食事<rt>しょくじ</rt></ruby>をしにくくなっていると<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "公司社长表示，因此人们越来越难去外面吃饭了。",
+   "en": "The company's president says that because of this, it has become harder for people to eat out.",
+   "t": [75.11, 83.94]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、うどんが<ruby>安<rt>やす</rt></ruby>くなった<ruby>分<rt>ぶん</rt></ruby>、<ruby>好<rt>す</rt></ruby>きな<ruby>天<rt>てん</rt></ruby>ぷらを<ruby>選<rt>えら</rt></ruby>んでほしいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "公司表示，希望顾客用乌冬面省下的钱挑选自己喜欢的天妇罗。",
+   "en": "The company says it wants customers to use the money saved on udon to choose the tempura they like.",
+   "t": [84.64, 93.55]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>にある<ruby>無料<rt>むりょう</rt></ruby>のねぎなども、たくさん<ruby>使<rt>つか</rt></ruby>ってほしいそうです。",
+   "zh": "公司还希望顾客多多使用店里免费提供的葱等配料。",
+   "en": "It also wants them to use plenty of the free green onions and other toppings in the shop.",
+   "t": [94.25, 101.06]
+  }
+ ]
+}

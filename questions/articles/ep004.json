@@ -1,0 +1,66 @@
+{
+ "id": "ep004",
+ "lv": "N4-N3",
+ "date": "2026-05-26",
+ "title": "食料品の消費税がゼロに？",
+ "zh": "日本食品消费税或降至零",
+ "en": "Consumption tax on food may be cut to zero",
+ "words": [
+  ["食料品", "しょくりょうひん", "食品、杂货", "food products, groceries"],
+  ["消費税", "しょうひぜい", "消费税", "consumption tax, sales tax"],
+  ["方針", "ほうしん", "方针、政策方向", "policy, plan, direction"],
+  ["軽減税率", "けいげんぜいりつ", "减税税率", "reduced tax rate"],
+  ["軽減", "けいげん", "减轻、缓解", "reduction, alleviation"],
+  ["税率", "ぜいりつ", "税率", "tax rate"],
+  ["物価", "ぶっか", "物价", "price level, cost of living"],
+  ["苦しい", "くるしい", "痛苦的、困难的", "tough, difficult, painful"],
+  ["今まで", "いままで", "到目前为止", "until now"],
+  ["ただし", "ただし", "但是、不过", "however, provided that"],
+  ["対象外", "たいしょうがい", "不在范围内", "excluded, outside the scope"],
+  ["対象", "たいしょう", "对象、适用范围", "target, subject, covered"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本政府<rt>にほんせいふ</rt></ruby>は、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>をゼロパーセントにする<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "日本政府公布了将食品消费税降为零的方针。",
+   "en": "The Japanese government announced a plan to cut the consumption tax on food to zero percent.",
+   "t": [19.24, 27.9]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>は10パーセントです。<ruby>食料品<rt>しょくりょうひん</rt></ruby>は8パーセントの<ruby>軽減<rt>けいげん</rt></ruby><ruby>税率<rt>ぜいりつ</rt></ruby>が<ruby>適用<rt>てきよう</rt></ruby>されています。これをゼロにする<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "现在，日本的消费税是10%，食品适用8%的减轻税率。计划将其降为零。",
+   "en": "Currently, Japan's consumption tax is 10 percent. A reduced rate of 8 percent is applied to food. The plan is to make this zero.",
+   "t": [28.6, 44.37]
+  },
+  {
+   "ja": "<ruby>高市<rt>たかいち</rt></ruby><ruby>早苗<rt>さなえ</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は、「<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなって、<ruby>国民<rt>こくみん</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>が<ruby>苦<rt>くる</rt></ruby>しくなっている。<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>の<ruby>税金<rt>ぜいきん</rt></ruby>をなくすことで、<ruby>家計<rt>かけい</rt></ruby>を<ruby>助<rt>たす</rt></ruby>けたい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "高市早苗首相表示：“物价上涨，国民的生活越来越困难。希望通过取消食品的税来帮助家庭开支。”",
+   "en": "Prime Minister Sanae Takaichi said, \"Prices have gone up, and people's lives have become hard. By eliminating the tax on food, we want to help household budgets.\"",
+   "t": [45.07, 60.69]
+  },
+  {
+   "ja": "この<ruby>減税<rt>げんぜい</rt></ruby>は<ruby>二年間<rt>にねんかん</rt></ruby>の<ruby>期間限定<rt>きかんげんてい</rt></ruby>です。まず、<ruby>国会<rt>こっかい</rt></ruby>で<ruby>法案<rt>ほうあん</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>して、<ruby>早<rt>はや</rt></ruby>ければ2026<ruby>年度<rt>ねんど</rt></ruby><ruby>中<rt>なか</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "这次减税是为期两年的限时措施。首先将向国会提交法案，最早计划在2026年度内开始实施。",
+   "en": "This tax cut is limited to a period of two years. First, a bill will be submitted to the Diet, and it is expected to start as early as within fiscal 2026.",
+   "t": [61.39, 75.96]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、<ruby>今<rt>いま</rt></ruby>まで108<ruby>円<rt>えん</rt></ruby>だったおにぎりが、100<ruby>円<rt>えん</rt></ruby>になります。1080<ruby>円<rt>えん</rt></ruby>だった<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>が、1000<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "例如，以前108日元的饭团将变成100日元。以前1080日元的食品购物将变成1000日元。",
+   "en": "For example, a rice ball that used to cost 108 yen will cost 100 yen. Food shopping that cost 1,080 yen will cost 1,000 yen.",
+   "t": [76.66, 90.34]
+  },
+  {
+   "ja": "ただし、お<ruby>酒<rt>さけ</rt></ruby>と<ruby>外食<rt>がいしょく</rt></ruby>は<ruby>対象外<rt>たいしょうがい</rt></ruby>です。スーパーやコンビニで<ruby>買<rt>か</rt></ruby>う<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>と<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>だけが<ruby>対象<rt>たいしょう</rt></ruby>になります。",
+   "zh": "不过，酒类和外出就餐不在对象范围内。只有在超市和便利店购买的食品和饮料才是对象。",
+   "en": "However, alcohol and eating out are not covered. Only food and drinks bought at supermarkets and convenience stores will be covered.",
+   "t": [91.04, 102.8]
+  },
+  {
+   "ja": "<ruby>野党<rt>やとう</rt></ruby>からは、「ゼロではなく、すべての<ruby>消費税<rt>しょうひぜい</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げるべきだ」という<ruby>意見<rt>いけん</rt></ruby>も<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "在野党也提出了“不应只是降为零，而应该下调所有消费税”的意见。",
+   "en": "Some in the opposition parties say, \"Instead of zero, the consumption tax should be lowered on everything.\"",
+   "t": [103.5, 112.84]
+  }
+ ]
+}

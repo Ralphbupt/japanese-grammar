@@ -1,0 +1,113 @@
+{
+ "id": "ep340",
+ "lv": "N4-N3",
+ "date": "2026-12-12",
+ "title": "ぬいぐるみを母親代わりにした子ザル「パンチ」が死ぬ",
+ "zh": "把毛绒玩具当妈妈的小猴Punch死亡",
+ "en": "Punch, the baby monkey with a stuffed-toy mother, dies",
+ "words": [
+  ["育てる", "そだてる", "养育；培养", "to raise; to bring up"],
+  ["代わり", "かわり", "代替；替代品", "substitute; in place of"],
+  ["抱く", "だく", "抱", "to hold in one's arms; to hug"],
+  ["話題", "わだい", "话题", "topic of conversation; talk of the town"],
+  ["届く", "とどく", "送到；寄到", "to arrive; to be delivered"],
+  ["えさ", "えさ", "饲料；（动物的）食物", "animal feed; food for animals"],
+  ["治療", "ちりょう", "治疗", "medical treatment"],
+  ["そっと", "そっと", "轻轻地；悄悄地", "gently; quietly"],
+  ["並ぶ", "ならぶ", "排队；排列", "to line up; to stand in a row"],
+  ["惜しむ", "おしむ", "惋惜；舍不得", "to regret; to be sad to lose"],
+  ["信じる", "しんじる", "相信", "to believe"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>千葉県<rt>ちばけん</rt></ruby>の<ruby>市川市<rt>いちかわし</rt></ruby><ruby>動植物<rt>どうしょくぶつ</rt></ruby><ruby>園<rt>えん</rt></ruby>で、<ruby>人気<rt>にんき</rt></ruby>だったニホンザルの「パンチ」が、1<ruby>1日<rt>いちにち</rt></ruby>に<ruby>死<rt>し</rt></ruby>にました。",
+   "zh": "千叶县市川市动植物园里很受欢迎的日本猕猴“Punch（パンチ）”于11日死亡。",
+   "en": "Punch, a popular Japanese macaque at the Ichikawa City Zoo and Botanical Garden in Chiba Prefecture, died on the 11th.",
+   "t": [13.86, 24.59]
+  },
+  {
+   "ja": "パンチは1<ruby>歳<rt>さい</rt></ruby>のオスで、<ruby>去年<rt>きょねん</rt></ruby>の7<ruby>月<rt>がつ</rt></ruby>に、この<ruby>動物園<rt>どうぶつえん</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "Punch是一只1岁的雄猴，去年7月在这家动物园出生。",
+   "en": "Punch was a one-year-old male, born at this zoo in July last year.",
+   "t": [25.29, 33.71]
+  },
+  {
+   "ja": "お<ruby>母<rt>かあ</rt></ruby>さんのサルが<ruby>子育<rt>こそだ</rt></ruby>てをしなかったため、<ruby>飼育員<rt>しいくいん</rt></ruby>がミルクをあげて<ruby>育<rt>そだ</rt></ruby>てました。",
+   "zh": "因为猴妈妈没有养育它，所以由饲养员喂奶把它养大。",
+   "en": "Because his mother did not raise him, the keepers fed him milk and raised him.",
+   "t": [34.41, 43.2]
+  },
+  {
+   "ja": "パンチは、オランウータンのぬいぐるみを、お<ruby>母<rt>かあ</rt></ruby>さんの<ruby>代<rt>か</rt></ruby>わりにして<ruby>大<rt>おお</rt></ruby>きくなりました。",
+   "zh": "Punch把一个猩猩毛绒玩具当作妈妈，渐渐长大。",
+   "en": "Punch grew up with an orangutan stuffed toy as a substitute for his mother.",
+   "t": [43.9, 52.7]
+  },
+  {
+   "ja": "ぬいぐるみを<ruby>抱<rt>だ</rt></ruby>いて、ほかのサルの<ruby>仲間<rt>なかま</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ろうとする<ruby>姿<rt>すがた</rt></ruby>が、SNSで<ruby>広<rt>ひろ</rt></ruby>がりました。",
+   "zh": "它抱着毛绒玩具、努力融入其他猴子群体的样子在社交媒体上传开了。",
+   "en": "Videos of him holding the toy and trying to join the other monkeys spread on social media.",
+   "t": [53.4, 63.24]
+  },
+  {
+   "ja": "<ruby>動画<rt>どうが</rt></ruby>は<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>話題<rt>わだい</rt></ruby>になり、<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来<rt>く</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、<ruby>1日<rt>いちにち</rt></ruby><ruby>数百人<rt>すうひゃくにん</rt></ruby>から<ruby>数千人<rt>すうせんにん</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "视频在全世界引起热议，来动物园的人从每天几百人增加到几千人。",
+   "en": "The videos became a hit around the world, and visitors to the zoo grew from a few hundred to several thousand a day.",
+   "t": [63.94, 75.37]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>に1<ruby>歳<rt>さい</rt></ruby>になったときは、<ruby>世界中<rt>せかいじゅう</rt></ruby>から<ruby>約<rt>やく</rt></ruby>2500<ruby>枚<rt>まい</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>カードが<ruby>届<rt>とど</rt></ruby>きました。",
+   "zh": "7月它满1岁时，从世界各地寄来了约2500张生日卡。",
+   "en": "When he turned one in July, about 2,500 birthday cards arrived from all over the world.",
+   "t": [76.07, 86.17]
+  },
+  {
+   "ja": "しかし、12<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>に、パンチは<ruby>急<rt>きゅう</rt></ruby>にえさを<ruby>食<rt>た</rt></ruby>べなくなりました。",
+   "zh": "但是，12月9日，Punch突然不吃东西了。",
+   "en": "But on December 9, Punch suddenly stopped eating his food.",
+   "t": [86.87, 95.2]
+  },
+  {
+   "ja": "<ruby>調<rt>しら</rt></ruby>べると、<ruby>寄生虫<rt>きせいちゅう</rt></ruby>が<ruby>原因<rt>げんいん</rt></ruby>の<ruby>腸<rt>ちょう</rt></ruby>の<ruby>病気<rt>びょうき</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかりました。",
+   "zh": "检查后发现，它患上了由寄生虫引起的肠道疾病。",
+   "en": "Tests found an intestinal illness caused by a parasite.",
+   "t": [95.9, 102.93]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>病院<rt>びょういん</rt></ruby>で、<ruby>薬<rt>くすり</rt></ruby>や<ruby>点滴<rt>てんてき</rt></ruby>の<ruby>治療<rt>ちりょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けましたが、<ruby>助<rt>たす</rt></ruby>かりませんでした。",
+   "zh": "动物园的医院一直给它用药、打点滴进行治疗，但没能救回来。",
+   "en": "The zoo's hospital kept treating him with medicine and IV drips, but he could not be saved.",
+   "t": [103.63, 113.02]
+  },
+  {
+   "ja": "パンチのそばには、お<ruby>母<rt>かあ</rt></ruby>さん<ruby>代<rt>か</rt></ruby>わりのぬいぐるみが、そっと<ruby>置<rt>お</rt></ruby>かれていたということです。",
+   "zh": "据说，Punch的身边轻轻放着那个代替妈妈的毛绒玩具。",
+   "en": "The stuffed toy that was like a mother to him was gently placed beside Punch.",
+   "t": [113.72, 122.76]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は「パンチ。<ruby>最後<rt>さいご</rt></ruby>までがんばったね」というコメントを<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "动物园发表评论说：“Punch，你坚持到了最后呢。”",
+   "en": "The zoo released a message saying, \"Punch, you fought hard to the very end.\"",
+   "t": [123.46, 132.87]
+  },
+  {
+   "ja": "12<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>には、<ruby>動物園<rt>どうぶつえん</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>から、<ruby>約<rt>やく</rt></ruby>100<ruby>人<rt>にん</rt></ruby>のファンが<ruby>並<rt>なら</rt></ruby>びました。",
+   "zh": "12日早上，动物园开门之前就有大约100名粉丝排起了队。",
+   "en": "On the morning of the 12th, about 100 fans lined up even before the zoo opened.",
+   "t": [133.57, 142.81]
+  },
+  {
+   "ja": "サル<ruby>山<rt>やま</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>などには<ruby>花<rt>はな</rt></ruby>を<ruby>置<rt>お</rt></ruby>く<ruby>台<rt>だい</rt></ruby>が<ruby>作<rt>つく</rt></ruby>られ、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>別<rt>わか</rt></ruby>れを<ruby>惜<rt>お</rt></ruby>しみました。",
+   "zh": "猴山前等地设置了献花台，很多人前来送别，依依不舍。",
+   "en": "Stands for flowers were set up in front of the monkey mountain and elsewhere, and many people said a sad goodbye.",
+   "t": [143.51, 152.2]
+  },
+  {
+   "ja": "<ruby>毎晩<rt>まいばん</rt></ruby>パンチの<ruby>動画<rt>どうが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ていたという<ruby>女性<rt>じょせい</rt></ruby>は、「もう<ruby>会<rt>あ</rt></ruby>えないのが<ruby>信<rt>しん</rt></ruby>じられない」と<ruby>涙<rt>なみだ</rt></ruby>を<ruby>流<rt>なが</rt></ruby>しました。",
+   "zh": "一位说每晚都看Punch视频的女性流着泪说：“真不敢相信再也见不到它了。”",
+   "en": "A woman who said she watched Punch's videos every night cried, saying, \"I can't believe I'll never see him again.\"",
+   "t": [152.9, 163.68]
+  }
+ ]
+}

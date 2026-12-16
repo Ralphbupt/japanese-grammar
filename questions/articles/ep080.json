@@ -1,0 +1,109 @@
+{
+ "id": "ep080",
+ "lv": "N4-N3",
+ "date": "2026-07-21",
+ "title": "慶応大学のiPS脊髄損傷治療、最長4年で長期の安全性を確認",
+ "zh": "庆应大学iPS细胞治疗脊髓损伤 4年随访证实长期安全",
+ "en": "Keio's iPS spinal cord treatment proves safe for up to 4 years",
+ "words": [
+  ["脊髄損傷", "せきずいそんしょう", "脊髓损伤", "spinal cord injury"],
+  ["移植", "いしょく", "移植", "transplant"],
+  ["臨床研究", "りんしょうけんきゅう", "临床研究", "clinical study"],
+  ["副作用", "ふくさよう", "副作用", "side effect"],
+  ["試み", "こころみ", "尝试", "attempt; trial"],
+  ["亜急性期", "あきゅうせいき", "亚急性期", "subacute phase"],
+  ["経過", "けいか", "经过；病程", "progress; course"],
+  ["腫瘍", "しゅよう", "肿瘤", "tumor"],
+  ["安全性", "あんぜんせい", "安全性", "safety"],
+  ["感覚", "かんかく", "感觉", "feeling; sensation"],
+  ["効果", "こうか", "效果", "effect; effectiveness"],
+  ["治験", "ちけん", "临床试验（药物审批）", "clinical trial (for approval)"],
+  ["慢性期", "まんせいき", "慢性期", "chronic phase"]
+ ],
+ "s": [
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>、<ruby>慶応義塾大学<rt>けいおうぎじゅくだいがく</rt></ruby>のグループが、iPS<ruby>細胞<rt>さいぼう</rt></ruby>から<ruby>作<rt>つく</rt></ruby>った<ruby>細胞<rt>さいぼう</rt></ruby>を<ruby>脊髄<rt>せきずい</rt></ruby><ruby>損傷<rt>そんしょう</rt></ruby>の<ruby>患者<rt>かんじゃ</rt></ruby>に<ruby>移植<rt>いしょく</rt></ruby>する<ruby>臨床研<rt>りんしょうけん</rt></ruby><ruby>究<rt>きゅう</rt></ruby>で、<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>重<rt>おも</rt></ruby>い<ruby>副作用<rt>ふくさよう</rt></ruby>が<ruby>見<rt>み</rt></ruby>られなかったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "7月21日，庆应义塾大学的团队宣布，在将iPS细胞制成的细胞移植给脊髓损伤患者的临床研究中，长期未出现严重的副作用。",
+   "en": "On July 21st, a group at Keio University announced that, in a clinical study transplanting cells made from iPS cells into spinal cord injury patients, no serious side effects were seen over a long period.",
+   "t": [27.74, 49.29]
+  },
+  {
+   "ja": "<ruby>脊髄<rt>せきずい</rt></ruby><ruby>損傷<rt>そんしょう</rt></ruby>は、<ruby>事故<rt>じこ</rt></ruby>や<ruby>病気<rt>びょうき</rt></ruby>で<ruby>背骨<rt>せぼね</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>神経<rt>しんけい</rt></ruby>が<ruby>傷<rt>きず</rt></ruby>つき、<ruby>体<rt>からだ</rt></ruby>が<ruby>動<rt>うご</rt></ruby>かなくなったり、<ruby>感覚<rt>かんかく</rt></ruby>がなくなったりする、<ruby>治<rt>なお</rt></ruby>すことがとても<ruby>難<rt>むずか</rt></ruby>しい<ruby>怪我<rt>けが</rt></ruby>です。",
+   "zh": "脊髓损伤是指因事故或疾病使脊柱内的神经受损，身体无法活动、失去感觉，是非常难以治愈的伤。",
+   "en": "A spinal cord injury is an injury that is very difficult to treat, in which the nerves inside the spine are damaged by an accident or illness, and the body can no longer move or loses feeling.",
+   "t": [49.99, 66.91]
+  },
+  {
+   "ja": "<ruby>研究<rt>けんきゅう</rt></ruby>のグループは、iPS<ruby>細胞<rt>さいぼう</rt></ruby>から<ruby>神経<rt>しんけい</rt></ruby>のもとになる<ruby>細胞<rt>さいぼう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>り、<ruby>大<rt>おお</rt></ruby>きく<ruby>傷<rt>きず</rt></ruby>ついた4<ruby>人<rt>にん</rt></ruby>の<ruby>患者<rt>かんじゃ</rt></ruby>に<ruby>移植<rt>いしょく</rt></ruby>しました。",
+   "zh": "研究团队用iPS细胞制作成为神经基础的细胞，移植给了严重受伤的4名患者。",
+   "en": "The research group made cells that become nerves from iPS cells and transplanted them into four patients with severe injuries.",
+   "t": [67.61, 80.81]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>移植<rt>いしょく</rt></ruby>は2021<ruby>年<rt>ねん</rt></ruby>12<ruby>月<rt>がつ</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われ、これは<ruby>世界<rt>せかい</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めての<ruby>試<rt>こころ</rt></ruby>みでした。",
+   "zh": "首次移植于2021年12月进行，这是世界上首次的尝试。",
+   "en": "The first transplant was carried out in December 2021, and it was the first attempt of its kind in the world.",
+   "t": [81.51, 91.73]
+  },
+  {
+   "ja": "<ruby>細胞<rt>さいぼう</rt></ruby>を<ruby>移植<rt>いしょく</rt></ruby>したのは、<ruby>怪我<rt>けが</rt></ruby>をしてから2<ruby>週間<rt>しゅうかん</rt></ruby>から4<ruby>週間<rt>しゅうかん</rt></ruby>ほどの「<ruby>亜急性<rt>あきゅうせい</rt></ruby><ruby>期<rt>き</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>時期<rt>じき</rt></ruby>です。",
+   "zh": "移植细胞是在受伤后约2到4周、被称为「亚急性期」的时期。",
+   "en": "The cells were transplanted during a period called the \"subacute phase,\" about two to four weeks after the injury.",
+   "t": [92.43, 103.93]
+  },
+  {
+   "ja": "その<ruby>後<rt>ご</rt></ruby>、<ruby>患者<rt>かんじゃ</rt></ruby>はリハビリを<ruby>続<rt>つづ</rt></ruby>けながら、<ruby>長<rt>なが</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>で4<ruby>年間<rt>ねんかん</rt></ruby>、<ruby>体<rt>からだ</rt></ruby>の<ruby>経過<rt>けいか</rt></ruby>を<ruby>観察<rt>かんさつ</rt></ruby>されました。",
+   "zh": "之后，患者一边持续康复训练，长者被观察了4年的身体经过。",
+   "en": "After that, the patients continued rehabilitation while their bodies were monitored for up to four years.",
+   "t": [104.63, 115.43]
+  },
+  {
+   "ja": "その<ruby>結果<rt>けっか</rt></ruby>、<ruby>移植<rt>いしょく</rt></ruby>した<ruby>細胞<rt>さいぼう</rt></ruby>ががんのような<ruby>腫瘍<rt>しゅよう</rt></ruby>に<ruby>変<rt>か</rt></ruby>わることはなく、<ruby>神経<rt>しんけい</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなることもありませんでした。",
+   "zh": "结果，移植的细胞没有变成像癌症那样的肿瘤，神经的状态也没有恶化。",
+   "en": "As a result, the transplanted cells did not turn into tumors like cancer, and the condition of the nerves did not get worse.",
+   "t": [116.13, 128.25]
+  },
+  {
+   "ja": "<ruby>研究<rt>けんきゅう</rt></ruby>をまとめた<ruby>岡野<rt>おかの</rt></ruby><ruby>栄之<rt>ひでゆき</rt></ruby><ruby>教授<rt>きょうじゅ</rt></ruby>は、「<ruby>長期的<rt>ちょうきてき</rt></ruby>な<ruby>安全性<rt>あんぜんせい</rt></ruby>が<ruby>確認<rt>かくにん</rt></ruby>できた」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "汇总该研究的冈野荣之教授表示：「已确认了长期的安全性。」",
+   "en": "Professor Hideyuki Okano, who led the research, says, \"We were able to confirm long-term safety.\"",
+   "t": [128.95, 139.65]
+  },
+  {
+   "ja": "4<ruby>人<rt>にん</rt></ruby>のうち<ruby>何人<rt>なんにん</rt></ruby>かは、<ruby>手足<rt>てあし</rt></ruby>を<ruby>少<rt>すこ</rt></ruby>し<ruby>動<rt>うご</rt></ruby>かせるようになるなど、<ruby>感覚<rt>かんかく</rt></ruby>や<ruby>体<rt>からだ</rt></ruby>の<ruby>働<rt>はたら</rt></ruby>きが<ruby>良<rt>よ</rt></ruby>くなる<ruby>様子<rt>ようす</rt></ruby>も<ruby>見<rt>み</rt></ruby>られました。",
+   "zh": "4人中有几人变得能稍微活动手脚，也可见到感觉和身体机能变好的样子。",
+   "en": "Some of the four also showed improvements in feeling and body function, such as becoming able to move their arms and legs a little.",
+   "t": [140.35, 152.86]
+  },
+  {
+   "ja": "ただし、<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が4<ruby>人<rt>にん</rt></ruby>と<ruby>少<rt>すく</rt></ruby>ないため、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>効果<rt>こうか</rt></ruby>があるかどうかは、まだはっきりとは<ruby>分<rt>わ</rt></ruby>かっていません。",
+   "zh": "不过，由于患者人数只有4人较少，是否真的有效果目前尚不清楚。",
+   "en": "However, because there were only four patients, it is not yet clear whether the treatment really works.",
+   "t": [153.56, 165.56]
+  },
+  {
+   "ja": "この<ruby>研究<rt>けんきゅう</rt></ruby>の<ruby>成果<rt>せいか</rt></ruby>は、<ruby>国際的<rt>こくさいてき</rt></ruby>な<ruby>科学雑誌<rt>かがくざっし</rt></ruby>「ネイチャー・メディシン」に<ruby>論文<rt>ろんぶん</rt></ruby>として<ruby>発表<rt>はっぴょう</rt></ruby>されました。",
+   "zh": "这项研究的成果作为论文发表在了国际科学杂志《自然·医学》上。",
+   "en": "The results of this research were published as a paper in the international scientific journal \"Nature Medicine.\"",
+   "t": [166.26, 177.63]
+  },
+  {
+   "ja": "これからは、<ruby>慶応大学<rt>けいおうだいがく</rt></ruby>から<ruby>生<rt>う</rt></ruby>まれた<ruby>会社<rt>かいしゃ</rt></ruby>が、<ruby>国<rt>くに</rt></ruby>の<ruby>許可<rt>きょか</rt></ruby>を<ruby>得<rt>え</rt></ruby>るための<ruby>治験<rt>ちけん</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>き<ruby>継<rt>つ</rt></ruby>ぐ<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "今后，由庆应大学孕育出的公司将接手为获得国家批准而进行的临床试验。",
+   "en": "From now on, a company that started at Keio University plans to take over the clinical trials to get government approval.",
+   "t": [178.33, 188.99]
+  },
+  {
+   "ja": "さらに2027<ruby>年<rt>ねん</rt></ruby><ruby>以降<rt>いこう</rt></ruby>には、<ruby>怪我<rt>けが</rt></ruby>をしてから<ruby>時間<rt>じかん</rt></ruby>がたった「<ruby>慢性<rt>まんせい</rt></ruby><ruby>期<rt>き</rt></ruby>」の<ruby>患者<rt>かんじゃ</rt></ruby>を<ruby>対象<rt>たいしょう</rt></ruby>にした、<ruby>新<rt>あたら</rt></ruby>しい<ruby>臨床<rt>りんしょう</rt></ruby><ruby>試験<rt>しけん</rt></ruby>も<ruby>計画<rt>けいかく</rt></ruby>されています。",
+   "zh": "此外，自2027年起，还计划开展以受伤后已过一段时间的「慢性期」患者为对象的新临床试验。",
+   "en": "In addition, from 2027 onward, a new clinical trial is planned for patients in the \"chronic phase,\" when a long time has passed since the injury.",
+   "t": [189.69, 205.02]
+  },
+  {
+   "ja": "<ruby>多<rt>おお</rt></ruby>くの<ruby>患者<rt>かんじゃ</rt></ruby>や<ruby>家族<rt>かぞく</rt></ruby>が、この<ruby>新<rt>あたら</rt></ruby>しい<ruby>治療<rt>ちりょう</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>く<ruby>使<rt>つか</rt></ruby>えるようになる<ruby>日<rt>ひ</rt></ruby>を<ruby>待<rt>ま</rt></ruby>っています。",
+   "zh": "许多患者和家属都在等待这种新治疗能够被广泛使用的那一天。",
+   "en": "Many patients and their families are waiting for the day this new treatment can be widely used.",
+   "t": [205.72, 215.11]
+  }
+ ]
+}

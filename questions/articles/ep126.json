@@ -1,0 +1,78 @@
+{
+ "id": "ep126",
+ "lv": "N5-N4",
+ "date": "2026-08-18",
+ "title": "徳島の夏の祭り「阿波おどり」が閉幕",
+ "zh": "德岛夏日祭典“阿波舞”闭幕",
+ "en": "Tokushima's Awa Odori summer festival comes to a close",
+ "words": [
+  ["祭り", "まつり", "节日；祭典", "festival"],
+  ["踊る", "おどる", "跳舞", "to dance"],
+  ["踊り手", "おどりて", "舞者", "dancer"],
+  ["歴史", "れきし", "历史", "history"],
+  ["参加する", "さんかする", "参加", "to participate"],
+  ["音楽", "おんがく", "音乐", "music"],
+  ["太鼓", "たいこ", "太鼓；鼓", "drum"],
+  ["着物", "きもの", "和服", "kimono"],
+  ["最後", "さいご", "最后", "last; final"],
+  ["一緒に", "いっしょに", "一起", "together"],
+  ["観光客", "かんこうきゃく", "游客", "tourist"],
+  ["片付け", "かたづけ", "收拾；清理", "cleanup; tidying up"]
+ ],
+ "s": [
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>徳<rt>とく</rt></ruby><ruby>島<rt>しま</rt></ruby><ruby>市<rt>し</rt></ruby>で、<ruby>夏<rt>なつ</rt></ruby>の<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>祭<rt>まつ</rt></ruby>り「<ruby>阿波<rt>あわ</rt></ruby>おどり」が<ruby>終<rt>お</rt></ruby>わりました。",
+   "zh": "8月15日晚上，德岛市有名的夏季祭典「阿波舞」落下了帷幕。",
+   "en": "On the night of August 15, the famous summer festival \"Awa Odori\" ended in Tokushima City.",
+   "t": [22.22, 32.22]
+  },
+  {
+   "ja": "「<ruby>阿波<rt>あわ</rt></ruby>おどり」は、<ruby>徳<rt>とく</rt></ruby><ruby>島<rt>しま</rt></ruby>のお<ruby>盆<rt>ぼん</rt></ruby>の<ruby>踊<rt>おど</rt></ruby>りの<ruby>祭<rt>まつ</rt></ruby>りです。400<ruby>年以上<rt>ねんいじょう</rt></ruby>の<ruby>長<rt>なが</rt></ruby>い<ruby>歴史<rt>れきし</rt></ruby>があります。",
+   "zh": "「阿波舞」是德岛在盂兰盆节期间举行的舞蹈祭典。它有400年以上的悠久历史。",
+   "en": "\"Awa Odori\" is Tokushima's Obon dance festival. It has a long history of more than 400 years.",
+   "t": [32.92, 43.72]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、8<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>から15<ruby>日<rt>にち</rt></ruby>まで、<ruby>5日間<rt>いつかかん</rt></ruby><ruby>行<rt>おこな</rt></ruby>われました。<ruby>街<rt>まち</rt></ruby>のいろいろな<ruby>場所<rt>ばしょ</rt></ruby>で、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>踊<rt>おど</rt></ruby>りました。",
+   "zh": "今年从8月11日到15日举行了5天。在城市的各个地方，很多人跳起了舞。",
+   "en": "This year, it was held for five days, from August 11 to 15. Many people danced in various places around the city.",
+   "t": [44.42, 58.87]
+  },
+  {
+   "ja": "<ruby>踊<rt>おど</rt></ruby>りのグループは、「<ruby>連<rt>れん</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれます。<ruby>今年<rt>ことし</rt></ruby>も、たくさんの<ruby>連<rt>れん</rt></ruby>が<ruby>祭<rt>まつ</rt></ruby>りに<ruby>参加<rt>さんか</rt></ruby>しました。",
+   "zh": "舞蹈的队伍被称为「连」。今年也有很多「连」参加了祭典。",
+   "en": "Dance groups are called \"ren.\" This year, too, many ren took part in the festival.",
+   "t": [59.57, 69.99]
+  },
+  {
+   "ja": "<ruby>踊<rt>おど</rt></ruby>り<ruby>手<rt>て</rt></ruby>は、<ruby>三味線<rt>しゃみせん</rt></ruby>や<ruby>太鼓<rt>たいこ</rt></ruby>、<ruby>笛<rt>ふえ</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて、<ruby>元気<rt>げんき</rt></ruby>に<ruby>踊<rt>おど</rt></ruby>ります。",
+   "zh": "舞者们随着三味线、太鼓和笛子的音乐，充满活力地跳舞。",
+   "en": "The dancers dance energetically to the music of shamisen, drums, and flutes.",
+   "t": [70.69, 79.42]
+  },
+  {
+   "ja": "<ruby>女性<rt>じょせい</rt></ruby>は、きれいな<ruby>着物<rt>きもの</rt></ruby>とまるい<ruby>笠<rt>かさ</rt></ruby>をかぶって、ゆっくり<ruby>踊<rt>おど</rt></ruby>ります。<ruby>男性<rt>だんせい</rt></ruby>は、<ruby>体<rt>からだ</rt></ruby>を<ruby>低<rt>ひく</rt></ruby>くして、<ruby>元気<rt>げんき</rt></ruby>に<ruby>踊<rt>おど</rt></ruby>ります。",
+   "zh": "女性穿着漂亮的和服、戴着圆斗笠，缓缓起舞。男性则压低身体，充满活力地跳舞。",
+   "en": "Women wear beautiful kimonos and round straw hats and dance slowly. Men keep their bodies low and dance energetically.",
+   "t": [80.12, 93.83]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>には、「<ruby>総<rt>そう</rt></ruby>おどり」がありました。たくさんの<ruby>踊<rt>おど</rt></ruby>り<ruby>手<rt>て</rt></ruby>が、<ruby>一<rt>ひと</rt></ruby>つになって、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>踊<rt>おど</rt></ruby>りました。",
+   "zh": "最后一晚举行了「总舞」。众多舞者融为一体，一起跳舞。",
+   "en": "On the last night, there was a \"So-odori,\" a grand finale dance. Many dancers came together as one and danced together.",
+   "t": [94.53, 106.07]
+  },
+  {
+   "ja": "<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>や<ruby>外国<rt>がいこく</rt></ruby>から、たくさんの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>徳<rt>とく</rt></ruby><ruby>島<rt>しま</rt></ruby>に<ruby>来<rt>き</rt></ruby>ます。<ruby>街<rt>まち</rt></ruby>は、<ruby>音楽<rt>おんがく</rt></ruby>と<ruby>踊<rt>おど</rt></ruby>りでいっぱいになりました。",
+   "zh": "每年都有很多游客从日本各地和海外来到德岛。城市里充满了音乐和舞蹈。",
+   "en": "Every year, many tourists come to Tokushima from within Japan and abroad. The city was filled with music and dancing.",
+   "t": [106.77, 121.29]
+  },
+  {
+   "ja": "16<ruby>日<rt>にち</rt></ruby>から、<ruby>会場<rt>かいじょう</rt></ruby>の<ruby>片付<rt>かたづ</rt></ruby>けが<ruby>始<rt>はじ</rt></ruby>まりました。<ruby>徳<rt>とく</rt></ruby><ruby>島<rt>しま</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>の<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きな<ruby>祭<rt>まつ</rt></ruby>りが、<ruby>今年<rt>ことし</rt></ruby>も<ruby>終<rt>お</rt></ruby>わりました。",
+   "zh": "从16日开始，会场的清理工作开始了。德岛夏天最大的祭典今年也落下了帷幕。",
+   "en": "From the 16th, the cleanup of the venues began. Tokushima's biggest summer festival has ended for another year.",
+   "t": [121.99, 134.81]
+  }
+ ]
+}

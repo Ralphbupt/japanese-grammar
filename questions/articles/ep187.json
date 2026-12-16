@@ -1,0 +1,87 @@
+{
+ "id": "ep187",
+ "lv": "N5-N4",
+ "date": "2026-09-27",
+ "title": "「都民の日」、東京の動物園や庭園が無料に",
+ "zh": "“都民日”东京动物园和庭园免费开放",
+ "en": "Tokyo Citizens' Day brings free entry to zoos and gardens",
+ "words": [
+  ["都民", "とみん", "东京都民", "Tokyo citizen"],
+  ["特別", "とくべつ", "特别", "special"],
+  ["記念日", "きねんび", "纪念日", "anniversary, commemorative day"],
+  ["施設", "しせつ", "设施", "facility"],
+  ["無料", "むりょう", "免费", "free of charge"],
+  ["お金", "おかね", "钱", "money"],
+  ["いる", "いる", "需要", "to need"],
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["入る", "はいる", "进入", "to enter"],
+  ["庭園", "ていえん", "庭园", "garden (traditional)"],
+  ["美術館", "びじゅつかん", "美术馆", "art museum"],
+  ["博物館", "はくぶつかん", "博物馆", "museum"],
+  ["歴史", "れきし", "历史", "history"],
+  ["古い", "ふるい", "古老的", "old"],
+  ["生まれる", "うまれる", "诞生", "to be born"],
+  ["記念", "きねん", "纪念", "commemoration"],
+  ["公立", "こうりつ", "公立", "public (school etc.)"],
+  ["学校", "がっこう", "学校", "school"],
+  ["お休み", "おやすみ", "休息日", "day off, holiday"],
+  ["予約", "よやく", "预约", "reservation"],
+  ["秋", "あき", "秋天", "autumn"]
+ ],
+ "s": [
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>は、「<ruby>都民<rt>とみん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」です。<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>記念日<rt>きねんび</rt></ruby>です。",
+   "zh": "10月1日是\"都民之日\"，是东京特别的纪念日。",
+   "en": "October 1 is Tokyo Citizens' Day. It is a special day of commemoration for Tokyo.",
+   "t": [22.89, 31.79]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>、<ruby>東京都<rt>とうきょうと</rt></ruby>の20<ruby>以上<rt>いじょう</rt></ruby>の<ruby>施設<rt>しせつ</rt></ruby>が、<ruby>無料<rt>むりょう</rt></ruby>になります。お<ruby>金<rt>かね</rt></ruby>がいりません。",
+   "zh": "这一天，东京都的20多个设施将免费开放，不需要花钱。",
+   "en": "On this day, more than 20 Tokyo Metropolitan facilities are free. You don't need any money.",
+   "t": [32.49, 42.36]
+  },
+  {
+   "ja": "<ruby>上野動物園<rt>うえのどうぶつえん</rt></ruby>や<ruby>多摩<rt>たま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>、<ruby>葛西<rt>かさい</rt></ruby><ruby>臨海<rt>りんかい</rt></ruby><ruby>水族園<rt>すいぞくえん</rt></ruby>に、<ruby>無料<rt>むりょう</rt></ruby>で<ruby>入<rt>はい</rt></ruby>ることができます。",
+   "zh": "可以免费进入上野动物园、多摩动物公园和葛西临海水族园。",
+   "en": "You can enter Ueno Zoo, Tama Zoological Park and Kasai Rinkai Aquarium for free.",
+   "t": [43.06, 53.52]
+  },
+  {
+   "ja": "<ruby>浜離宮<rt>はまりきゅう</rt></ruby><ruby>恩賜<rt>おんし</rt></ruby><ruby>庭園<rt>ていえん</rt></ruby>や<ruby>六義園<rt>りくぎえん</rt></ruby>など、9つの<ruby>庭園<rt>ていえん</rt></ruby>も、<ruby>無料<rt>むりょう</rt></ruby>になります。",
+   "zh": "滨离宫恩赐庭园和六义园等9个庭园也将免费开放。",
+   "en": "Nine gardens, including Hama-rikyu Gardens and Rikugien Garden, are also free.",
+   "t": [54.22, 62.72]
+  },
+  {
+   "ja": "<ruby>美術館<rt>びじゅつかん</rt></ruby>や<ruby>博物館<rt>はくぶつかん</rt></ruby>も、<ruby>無料<rt>むりょう</rt></ruby>で<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "美术馆和博物馆也可以免费参观。",
+   "en": "You can also visit art museums and museums for free.",
+   "t": [63.42, 69.99]
+  },
+  {
+   "ja": "「<ruby>都民<rt>とみん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」の<ruby>歴史<rt>れきし</rt></ruby>は、<ruby>古<rt>ふる</rt></ruby>いです。1898<ruby>年<rt>ねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>に、「<ruby>東京<rt>とうきょう</rt></ruby><ruby>市<rt>し</rt></ruby>」が<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "\"都民之日\"的历史很悠久。1898年10月1日，\"东京市\"诞生了。",
+   "en": "Tokyo Citizens' Day has a long history. On October 1, 1898, \"Tokyo City\" was born.",
+   "t": [70.69, 83.15]
+  },
+  {
+   "ja": "それを<ruby>記念<rt>きねん</rt></ruby>して、1952<ruby>年<rt>ねん</rt></ruby>に「<ruby>都民<rt>とみん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」ができました。",
+   "zh": "为了纪念这件事，1952年设立了\"都民之日\"。",
+   "en": "To commemorate this, Tokyo Citizens' Day was created in 1952.",
+   "t": [83.85, 92.15]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>公立学校<rt>こうりつがっこう</rt></ruby>は、この<ruby>日<rt>ひ</rt></ruby>、お<ruby>休<rt>やす</rt></ruby>みになります。",
+   "zh": "东京的许多公立学校在这一天放假。",
+   "en": "Many public schools in Tokyo are closed on this day.",
+   "t": [92.85, 100.17]
+  },
+  {
+   "ja": "<ruby>予約<rt>よやく</rt></ruby>はいりません。<ruby>秋<rt>あき</rt></ruby>の<ruby>一日<rt>いちにち</rt></ruby>、<ruby>動物園<rt>どうぶつえん</rt></ruby>や<ruby>庭園<rt>ていえん</rt></ruby>に<ruby>行<rt>い</rt></ruby>ってみませんか。",
+   "zh": "不需要预约。要不要在秋天的一天去动物园或庭园看看呢？",
+   "en": "No reservations are needed. Why not visit a zoo or a garden on an autumn day?",
+   "t": [100.87, 110.21]
+  }
+ ]
+}

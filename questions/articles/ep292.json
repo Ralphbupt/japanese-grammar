@@ -1,0 +1,114 @@
+{
+ "id": "ep292",
+ "lv": "N4-N3",
+ "date": "2026-11-18",
+ "title": "岩手県のクマ出没、去年の20分の1に　ブナが豊作",
+ "zh": "岩手县熊出没骤减至去年的二十分之一",
+ "en": "Bear sightings in Iwate fall to a twentieth of last year",
+ "words": [
+  ["減る", "へる", "减少", "to decrease; to go down"],
+  ["およそ", "およそ", "大约", "about; roughly"],
+  ["実", "み", "果实", "nut; fruit (of a tree)"],
+  ["ほとんど", "ほとんど", "几乎（不）", "almost (none, with a negative)"],
+  ["豊作", "ほうさく", "丰收", "good harvest"],
+  ["襲う", "おそう", "袭击", "to attack"],
+  ["被害", "ひがい", "受害，损害", "harm; damage"],
+  ["亡くなる", "なくなる", "去世", "to pass away"],
+  ["油断", "ゆだん", "大意，疏忽", "carelessness; letting one's guard down"],
+  ["慣れる", "なれる", "习惯", "to get used to"],
+  ["冬眠", "とうみん", "冬眠", "hibernation"],
+  ["連れる", "つれる", "带着", "to bring (someone) along"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>岩手県<rt>いわてけん</rt></ruby>で、クマが<ruby>出<rt>で</rt></ruby>てくる<ruby>件数<rt>けんすう</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>減<rt>へ</rt></ruby>っています。",
+   "zh": "岩手县出现熊的次数大幅减少。",
+   "en": "In Iwate Prefecture, the number of bear sightings has dropped sharply.",
+   "t": [13.36, 20.12]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の10<ruby>月<rt>がつ</rt></ruby>、クマが<ruby>出<rt>で</rt></ruby>たという<ruby>知<rt>し</rt></ruby>らせは146<ruby>件<rt>けん</rt></ruby>でした。",
+   "zh": "今年10月，熊出没的报告有146起。",
+   "en": "This October, there were 146 reports of bears appearing.",
+   "t": [20.82, 28.67]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の10<ruby>月<rt>がつ</rt></ruby>は3088<ruby>件<rt>けん</rt></ruby>だったので、およそ20<ruby>分<rt>ぶん</rt></ruby>の1です。",
+   "zh": "去年10月有3088起，所以大约只有去年的20分之1。",
+   "en": "Last October there were 3,088, so it is about 1/20.",
+   "t": [29.37, 38.06]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>山<rt>やま</rt></ruby>でブナの<ruby>実<rt>み</rt></ruby>がたくさんできたことです。",
+   "zh": "原因是山里结了很多山毛榉的果实。",
+   "en": "The reason is that beech trees in the mountains produced a lot of nuts.",
+   "t": [38.76, 44.69]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>は、ブナの<ruby>実<rt>み</rt></ruby>がほとんどできませんでした。",
+   "zh": "去年，山毛榉几乎没有结果。",
+   "en": "Last year, the beech trees produced almost no nuts.",
+   "t": [45.39, 50.96]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、この11<ruby>年<rt>ねん</rt></ruby>でいちばんの<ruby>豊作<rt>ほうさく</rt></ruby>になりました。",
+   "zh": "今年是这11年来收成最好的一年。",
+   "en": "This year, it was the best crop in 11 years.",
+   "t": [51.66, 58.14]
+  },
+  {
+   "ja": "クマは<ruby>山<rt>やま</rt></ruby>で<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけられるので、<ruby>人<rt>ひと</rt></ruby>の<ruby>住<rt>す</rt></ruby>む<ruby>所<rt>ところ</rt></ruby>に<ruby>来<rt>こ</rt></ruby>なくなりました。",
+   "zh": "因为熊在山里能找到食物，所以不再来人住的地方了。",
+   "en": "Because bears can find food in the mountains, they stopped coming to places where people live.",
+   "t": [58.84, 66.8]
+  },
+  {
+   "ja": "クマに<ruby>襲<rt>おそ</rt></ruby>われた<ruby>人<rt>ひと</rt></ruby>も<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "被熊袭击的人也减少了。",
+   "en": "The number of people attacked by bears has also gone down.",
+   "t": [67.5, 71.66]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>は40<ruby>人<rt>にん</rt></ruby>が<ruby>被害<rt>ひがい</rt></ruby>にあって、5<ruby>人<rt>にん</rt></ruby>が<ruby>亡<rt>な</rt></ruby>くなりました。",
+   "zh": "去年有40人受害，其中5人死亡。",
+   "en": "Last year, 40 people were harmed, and 5 of them died.",
+   "t": [72.36, 79.03]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は12<ruby>人<rt>にん</rt></ruby>で、<ruby>亡<rt>な</rt></ruby>くなった<ruby>人<rt>ひと</rt></ruby>は3<ruby>人<rt>にん</rt></ruby>でした。",
+   "zh": "今年是12人，死亡的有3人。",
+   "en": "This year it was 12 people, and 3 of them died.",
+   "t": [79.73, 85.87]
+  },
+  {
+   "ja": "しかし、<ruby>岩手大学<rt>いわてだいがく</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>は、まだ<ruby>油断<rt>ゆだん</rt></ruby>できないと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "但是，岩手大学的老师说，现在还不能大意。",
+   "en": "However, a professor at Iwate University says people still cannot let their guard down.",
+   "t": [86.57, 94.66]
+  },
+  {
+   "ja": "<ruby>人<rt>ひと</rt></ruby>の<ruby>住<rt>す</rt></ruby>む<ruby>所<rt>ところ</rt></ruby>に<ruby>慣<rt>な</rt></ruby>れたクマは、これからも<ruby>出<rt>で</rt></ruby>てくるかもしれません。",
+   "zh": "习惯了人类居住地的熊，今后也可能会出现。",
+   "en": "Bears that have gotten used to places where people live may keep appearing.",
+   "t": [95.36, 102.46]
+  },
+  {
+   "ja": "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いので、<ruby>冬眠<rt>とうみん</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れるクマもいるかもしれないということです。",
+   "zh": "据说因为食物多，有些熊可能会推迟冬眠。",
+   "en": "Because there is a lot of food, some bears may start hibernating late.",
+   "t": [103.16, 111.23]
+  },
+  {
+   "ja": "<ruby>来年<rt>らいねん</rt></ruby>は、<ruby>子<rt>こ</rt></ruby>どもを<ruby>連<rt>つ</rt></ruby>れたクマが<ruby>増<rt>ふ</rt></ruby>えるかもしれません。",
+   "zh": "明年，带着小熊的熊可能会增多。",
+   "en": "Next year, there may be more bears with cubs.",
+   "t": [111.93, 118.05]
+  },
+  {
+   "ja": "<ruby>先生<rt>せんせい</rt></ruby>は、<ruby>家<rt>いえ</rt></ruby>のかぎをかけることや、クマよけのスプレーを<ruby>持<rt>も</rt></ruby>つことが<ruby>大切<rt>たいせつ</rt></ruby>だと<ruby>言<rt>い</rt></ruby>っています。",
+   "zh": "老师说，锁好家门、随身携带防熊喷雾很重要。",
+   "en": "The professor says it is important to lock your house and to carry bear spray.",
+   "t": [118.75, 128.73]
+  }
+ ]
+}

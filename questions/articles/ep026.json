@@ -1,0 +1,76 @@
+{
+ "id": "ep026",
+ "lv": "N4-N3",
+ "date": "2026-06-17",
+ "title": "鶏肉の値段が過去最高に、円安が原因",
+ "zh": "日元贬值致鸡肉价格创历史新高",
+ "en": "Chicken prices hit record high on weak yen",
+ "words": [
+  ["鶏肉", "とりにく", "鸡肉", "chicken (meat)"],
+  ["値段", "ねだん", "价格", "price"],
+  ["調査", "ちょうさ", "调查", "survey; investigation"],
+  ["平均", "へいきん", "平均", "average"],
+  ["記録", "きろく", "记录", "record; data"],
+  ["円安", "えんやす", "日元贬值", "weak yen"],
+  ["エサ", "えさ", "饲料", "feed; food for animals"],
+  ["牛肉", "ぎゅうにく", "牛肉", "beef"],
+  ["厳しい", "きびしい", "严峻、严厉", "strict; harsh; tough"],
+  ["選ぶ", "えらぶ", "选择", "to choose; to pick"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>鶏肉<rt>とりにく</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "鸡肉的价格涨到了有史以来最高。",
+   "en": "The price of chicken has become the highest ever.",
+   "t": [20.25, 26.03]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>によると、<ruby>鶏肉<rt>とりにく</rt></ruby>100グラムの<ruby>平均<rt>へいきん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は、157<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "据国家调查，鸡肉100克的平均价格为157日元。",
+   "en": "According to a government survey, the average price of 100 grams of chicken was 157 yen.",
+   "t": [26.73, 35.71]
+  },
+  {
+   "ja": "これは、2015<ruby>年<rt>ねん</rt></ruby>に<ruby>記録<rt>きろく</rt></ruby>をとり<ruby>始<rt>はじ</rt></ruby>めてから、<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>値段<rt>ねだん</rt></ruby>です。",
+   "zh": "这是自2015年开始记录以来的最高价。",
+   "en": "This is the highest price since records began in 2015.",
+   "t": [36.41, 44.23]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つは、<ruby>円安<rt>えんやす</rt></ruby>です。",
+   "zh": "价格上涨的原因之一是日元贬值。",
+   "en": "One reason the price has gone up is the weak yen.",
+   "t": [44.93, 50.16]
+  },
+  {
+   "ja": "<ruby>円<rt>えん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>いと、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>買<rt>か</rt></ruby>うニワトリのエサが<ruby>高<rt>たか</rt></ruby>くなります。",
+   "zh": "日元一便宜，从国外购买的鸡饲料就会变贵。",
+   "en": "When the yen is weak, the chicken feed bought from abroad becomes more expensive.",
+   "t": [50.86, 57.63]
+  },
+  {
+   "ja": "エサが<ruby>高<rt>たか</rt></ruby>くなると、<ruby>鶏肉<rt>とりにく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るお<ruby>金<rt>かね</rt></ruby>も<ruby>増<rt>ふ</rt></ruby>えて、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "饲料变贵的话，生产鸡肉的成本也会增加，价格就会上涨。",
+   "en": "When feed becomes more expensive, the cost of producing chicken also rises, and prices go up.",
+   "t": [58.33, 65.68]
+  },
+  {
+   "ja": "<ruby>牛肉<rt>ぎゅうにく</rt></ruby>や、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>運<rt>はこ</rt></ruby>ばれる<ruby>肉<rt>にく</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>も、<ruby>高<rt>たか</rt></ruby>くなっています。",
+   "zh": "牛肉以及从国外运来的肉，价格也在上涨。",
+   "en": "The prices of beef and meat shipped from abroad are also rising.",
+   "t": [66.38, 73.65]
+  },
+  {
+   "ja": "<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>家庭<rt>かてい</rt></ruby>にとって、<ruby>厳<rt>きび</rt></ruby>しい<ruby>状況<rt>じょうきょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "对每天做饭的家庭来说，严峻的状况仍在持续。",
+   "en": "The situation continues to be tough for households that cook meals every day.",
+   "t": [74.35, 81.72]
+  },
+  {
+   "ja": "お<ruby>店<rt>みせ</rt></ruby>では、<ruby>少<rt>すこ</rt></ruby>しでも<ruby>安<rt>やす</rt></ruby>い<ruby>肉<rt>にく</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶお<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>増<rt>ふ</rt></ruby>えているそうです。",
+   "zh": "据说在店里，挑选稍微便宜一点的肉的顾客在增多。",
+   "en": "At stores, more and more customers are reportedly choosing meat that is even a little cheaper.",
+   "t": [82.42, 89.76]
+  }
+ ]
+}

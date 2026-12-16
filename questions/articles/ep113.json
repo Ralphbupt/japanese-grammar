@@ -1,0 +1,108 @@
+{
+ "id": "ep113",
+ "lv": "N4-N3",
+ "date": "2026-08-11",
+ "title": "H3ロケット9号機、「みちびき7号機」の打ち上げに成功",
+ "zh": "H3火箭9号机成功发射“引路7号”卫星",
+ "en": "H3 rocket No. 9 successfully launches Michibiki 7 satellite",
+ "words": [
+  ["大型", "おおがた", "大型", "large-sized"],
+  ["打ち上げる", "うちあげる", "发射", "to launch"],
+  ["発射", "はっしゃ", "发射", "launch; firing"],
+  ["測位", "そくい", "定位", "positioning; position-fixing"],
+  ["衛星", "えいせい", "卫星", "satellite"],
+  ["搭載", "とうさい", "搭载", "carried on board"],
+  ["分離", "ぶんり", "分离", "separation"],
+  ["成功", "せいこう", "成功", "success"],
+  ["準天頂衛星", "じゅんてんちょうえいせい", "准天顶卫星", "quasi-zenith satellite"],
+  ["真上", "まうえ", "正上方", "directly above"],
+  ["軌道", "きどう", "轨道", "orbit"],
+  ["電波", "でんぱ", "电波；信号", "radio wave; signal"],
+  ["届く", "とどく", "到达；传到", "to reach; to arrive"],
+  ["特長", "とくちょう", "特长；优点", "strong point; feature"],
+  ["体制", "たいせい", "体制；体系", "system; setup"],
+  ["頼る", "たよる", "依靠", "to rely on"],
+  ["位置", "いち", "位置", "position; location"],
+  ["測る", "はかる", "测量", "to measure"],
+  ["地図", "ちず", "地图", "map"],
+  ["農業", "のうぎょう", "农业", "agriculture"],
+  ["自動運転", "じどううんてん", "自动驾驶", "self-driving"],
+  ["配達", "はいたつ", "配送", "delivery"],
+  ["誤差", "ごさ", "误差", "margin of error"],
+  ["正確", "せいかく", "准确", "accurate; precise"],
+  ["見込み", "みこみ", "预计；前景", "outlook; expectation"],
+  ["宇宙開発", "うちゅうかいはつ", "航天开发", "space development"],
+  ["後継", "こうけい", "后继；接班", "successor"],
+  ["主力", "しゅりょく", "主力", "main force; flagship"],
+  ["拍手", "はくしゅ", "鼓掌", "applause"],
+  ["歓声", "かんせい", "欢呼声", "cheers"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>大型<rt>おおがた</rt></ruby>ロケット「H3」の9<ruby>号機<rt>ごうき</rt></ruby>が、<ruby>今日<rt>きょう</rt></ruby>の<ruby>朝早<rt>あさはや</rt></ruby>く、<ruby>鹿児島県<rt>かごしまけん</rt></ruby>の<ruby>種子島<rt>たねがしま</rt></ruby><ruby>宇宙<rt>うちゅう</rt></ruby>センターから<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げられました。",
+   "zh": "今天清晨，日本新型大型火箭“H3”9号机从鹿儿岛县的种子岛宇宙中心发射升空。",
+   "en": "The ninth H3, Japan's new large rocket, was launched early this morning from the Tanegashima Space Center in Kagoshima Prefecture.",
+   "t": [21.88, 36.18]
+  },
+  {
+   "ja": "ロケットは<ruby>午前<rt>ごぜん</rt></ruby>4<ruby>時<rt>じ</rt></ruby>23<ruby>分<rt>ふん</rt></ruby>に<ruby>発射<rt>はっしゃ</rt></ruby>され、<ruby>大<rt>おお</rt></ruby>きな<ruby>音<rt>おと</rt></ruby>とともに、まだ<ruby>暗<rt>くら</rt></ruby>い<ruby>夜<rt>よる</rt></ruby>の<ruby>空<rt>そら</rt></ruby>へのぼっていきました。",
+   "zh": "火箭于凌晨4点23分点火发射，伴随着巨大的轰鸣声，升入尚未破晓的夜空。",
+   "en": "The rocket lifted off at 4:23 a.m. and rose with a loud roar into the still-dark night sky.",
+   "t": [36.88, 48.28]
+  },
+  {
+   "ja": "H3ロケットには、<ruby>政府<rt>せいふ</rt></ruby>の<ruby>測位<rt>そくい</rt></ruby><ruby>衛星<rt>えいせい</rt></ruby>「みちびき7<ruby>号機<rt>ごうき</rt></ruby>」が<ruby>搭載<rt>とうさい</rt></ruby>されていました。",
+   "zh": "H3火箭上搭载着政府的定位卫星“引路”7号机。",
+   "en": "The H3 rocket carried the government's positioning satellite \"Michibiki No. 7.\"",
+   "t": [48.98, 58.7]
+  },
+  {
+   "ja": "<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げからおよそ30<ruby>分後<rt>ふんご</rt></ruby>、<ruby>衛星<rt>えいせい</rt></ruby>は<ruby>予定<rt>よてい</rt></ruby>どおり<ruby>分離<rt>ぶんり</rt></ruby>され、<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げは<ruby>成功<rt>せいこう</rt></ruby>しました。",
+   "zh": "发射约30分钟后，卫星按计划分离，发射取得成功。",
+   "en": "About 30 minutes after liftoff, the satellite separated as planned, and the launch was a success.",
+   "t": [59.4, 69.6]
+  },
+  {
+   "ja": "「みちびき」は、「<ruby>日本版<rt>にほんばん</rt></ruby>GPS」とも<ruby>呼<rt>よ</rt></ruby>ばれる、<ruby>準<rt>じゅん</rt></ruby><ruby>天頂<rt>てんちょう</rt></ruby><ruby>衛星<rt>えいせい</rt></ruby>システムの<ruby>衛星<rt>えいせい</rt></ruby>です。",
+   "zh": "“引路”是被称为“日本版GPS”的准天顶卫星系统的卫星。",
+   "en": "\"Michibiki\" is a satellite of the Quasi-Zenith Satellite System, also called \"Japan's version of GPS.\"",
+   "t": [70.3, 80.12]
+  },
+  {
+   "ja": "<ruby>準<rt>じゅん</rt></ruby><ruby>天頂<rt>てんちょう</rt></ruby><ruby>衛星<rt>えいせい</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>のほぼ<ruby>真上<rt>まうえ</rt></ruby>を<ruby>長<rt>なが</rt></ruby>く<ruby>飛<rt>と</rt></ruby>ぶ<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>軌道<rt>きどう</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>るため、<ruby>高<rt>たか</rt></ruby>いビルや<ruby>山<rt>やま</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>でも<ruby>電波<rt>でんぱ</rt></ruby>が<ruby>届<rt>とど</rt></ruby>きやすいという<ruby>特長<rt>とくちょう</rt></ruby>があります。",
+   "zh": "准天顶卫星沿着长时间位于日本正上方的特殊轨道运行，因此即使在高楼和山地多的地方，信号也容易到达。",
+   "en": "Because quasi-zenith satellites travel in a special orbit that keeps them almost directly above Japan for a long time, they have the advantage that their signals reach easily even in places with many tall buildings and mountains.",
+   "t": [80.82, 96.68]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の7<ruby>号機<rt>ごうき</rt></ruby>で、システムは7<ruby>機<rt>き</rt></ruby><ruby>体制<rt>たいせい</rt></ruby>になり、<ruby>外国<rt>がいこく</rt></ruby>の<ruby>衛星<rt>えいせい</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>らずに、<ruby>日本<rt>にほん</rt></ruby>だけで<ruby>位置<rt>いち</rt></ruby>を<ruby>測<rt>はか</rt></ruby>ることができるようになります。",
+   "zh": "随着这次7号机的加入，系统形成7星体制，日本无需依靠外国卫星就能独立进行定位。",
+   "en": "With this No. 7, the system will have seven satellites, and Japan will be able to determine positions on its own, without relying on foreign satellites.",
+   "t": [97.38, 111.28]
+  },
+  {
+   "ja": "みちびきの<ruby>位置情報<rt>いちじょうほう</rt></ruby>は、スマートフォンの<ruby>地図<rt>ちず</rt></ruby>や<ruby>車<rt>くるま</rt></ruby>のカーナビのほか、<ruby>農業<rt>のうぎょう</rt></ruby>の<ruby>自動運転<rt>じどううんてん</rt></ruby>トラクターや、ドローンの<ruby>配達<rt>はいたつ</rt></ruby>などにも<ruby>使<rt>つか</rt></ruby>われています。",
+   "zh": "“引路”的位置信息除了用于智能手机地图和汽车导航外，还用于农业自动驾驶拖拉机和无人机配送等。",
+   "en": "Michibiki's location information is used not only for smartphone maps and car navigation systems but also for self-driving tractors in farming and drone deliveries.",
+   "t": [111.98, 127.05]
+  },
+  {
+   "ja": "<ruby>誤差<rt>ごさ</rt></ruby>わずか<ruby>数<rt>すう</rt></ruby>センチという、<ruby>正確<rt>せいかく</rt></ruby>な<ruby>位置情報<rt>いちじょうほう</rt></ruby>を<ruby>届<rt>とど</rt></ruby>けるサービスもあり、<ruby>利用<rt>りよう</rt></ruby>はさらに<ruby>広<rt>ひろ</rt></ruby>がる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "还有误差仅几厘米的高精度定位服务，预计应用范围将进一步扩大。",
+   "en": "There is also a service that provides accurate location information with an error of only a few centimeters, and its use is expected to spread further.",
+   "t": [127.75, 138.79]
+  },
+  {
+   "ja": "H3は、<ruby>長<rt>なが</rt></ruby>く<ruby>日本<rt>にほん</rt></ruby>の<ruby>宇宙開発<rt>うちゅうかいはつ</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>えた「H2A」の<ruby>後継<rt>こうけい</rt></ruby>として<ruby>開発<rt>かいはつ</rt></ruby>された、<ruby>新<rt>あたら</rt></ruby>しい<ruby>主力<rt>しゅりょく</rt></ruby>ロケットです。",
+   "zh": "H3是作为长期支撑日本航天开发的“H2A”的后继型号而研制的新型主力火箭。",
+   "en": "The H3 is a new main rocket developed as the successor to the \"H2A,\" which supported Japan's space development for a long time.",
+   "t": [139.49, 153.15]
+  },
+  {
+   "ja": "<ruby>種子島<rt>たねがしま</rt></ruby>の<ruby>見学<rt>けんがく</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>には<ruby>朝早<rt>あさはや</rt></ruby>くから<ruby>多<rt>おお</rt></ruby>くのファンが<ruby>集<rt>あつ</rt></ruby>まり、<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げが<ruby>成功<rt>せいこう</rt></ruby>すると、<ruby>大<rt>おお</rt></ruby>きな<ruby>拍手<rt>はくしゅ</rt></ruby>と<ruby>歓声<rt>かんせい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きました。",
+   "zh": "种子岛的参观地点从一大早就聚集了许多爱好者，发射成功后，响起了热烈的掌声和欢呼声。",
+   "en": "Many fans gathered at the viewing spots on Tanegashima from early in the morning, and when the launch succeeded, there was loud applause and cheering.",
+   "t": [153.85, 167.02]
+  }
+ ]
+}

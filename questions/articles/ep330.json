@@ -1,0 +1,111 @@
+{
+ "id": "ep330",
+ "lv": "N4-N3",
+ "date": "2026-12-07",
+ "title": "大阪・海遊館でラッコ4頭の公開始まる、9年ぶり",
+ "zh": "大阪海游馆时隔9年再展海獭，4只来自阿拉斯加",
+ "en": "Osaka's Kaiyukan shows sea otters again after nine years",
+ "words": [
+  ["公開", "こうかい", "公开；展出", "public display; showing to the public"],
+  ["保護する", "ほごする", "保护；救护", "to protect; to rescue and take care of"],
+  ["はぐれる", "はぐれる", "走散；失散", "to get separated (from someone)"],
+  ["制限する", "せいげんする", "限制", "to restrict; to limit"],
+  ["受け入れる", "うけいれる", "接收；接纳", "to accept; to take in"],
+  ["飼育員", "しいくいん", "饲养员", "(zoo / aquarium) keeper"],
+  ["姿", "すがた", "样子；身姿", "figure; appearance; the way someone looks"],
+  ["珍しい", "めずらしい", "难得；罕见", "rare; unusual"],
+  ["たくましい", "たくましい", "顽强；坚强", "strong; tough; resilient"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>大阪市<rt>おおさかし</rt></ruby>の<ruby>水族館<rt>すいぞくかん</rt></ruby>「<ruby>海遊館<rt>かいゆうかん</rt></ruby>」で、<ruby>7日<rt>なのか</rt></ruby>から、ラッコの<ruby>一般公開<rt>いっぱんこうかい</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "大阪市的水族馆“海游馆”从7日起开始向公众展出海獭。",
+   "en": "At Kaiyukan, an aquarium in Osaka City, sea otters went on public display from the 7th.",
+   "t": [15.18, 25.24]
+  },
+  {
+   "ja": "<ruby>海遊館<rt>かいゆうかん</rt></ruby>でラッコが<ruby>見<rt>み</rt></ruby>られるのは、およそ9<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "在海游馆能看到海獭，时隔大约9年。",
+   "en": "It is the first time in about 9 years that sea otters can be seen at Kaiyukan.",
+   "t": [25.94, 32.54]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>でラッコがいる<ruby>水族館<rt>すいぞくかん</rt></ruby>は、<ruby>海遊館<rt>かいゆうかん</rt></ruby>のほかには、<ruby>三重県<rt>みえけん</rt></ruby>の<ruby>鳥羽<rt>とば</rt></ruby><ruby>水族館<rt>すいぞくかん</rt></ruby>だけです。",
+   "zh": "在日本，除了海游馆以外，有海獭的水族馆只有三重县的鸟羽水族馆。",
+   "en": "In Japan, the only other aquarium with sea otters besides Kaiyukan is Toba Aquarium in Mie Prefecture.",
+   "t": [33.24, 43.27]
+  },
+  {
+   "ja": "<ruby>公開<rt>こうかい</rt></ruby>されたのは、アメリカのアラスカ<ruby>州<rt>しゅう</rt></ruby>で<ruby>保護<rt>ほご</rt></ruby>された4<ruby>頭<rt>とう</rt></ruby>のラッコです。",
+   "zh": "展出的是在美国阿拉斯加州获救的4只海獭。",
+   "en": "The animals on display are 4 sea otters that were rescued in the US state of Alaska.",
+   "t": [43.97, 51.94]
+  },
+  {
+   "ja": "4<ruby>頭<rt>とう</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>、アラスカの<ruby>海岸<rt>かいがん</rt></ruby>で、お<ruby>母<rt>かあ</rt></ruby>さんとはぐれて、<ruby>弱<rt>よわ</rt></ruby>っていたところを<ruby>助<rt>たす</rt></ruby>けられました。",
+   "zh": "这4只海獭去年在阿拉斯加的海岸与妈妈走散，在身体虚弱时被救了下来。",
+   "en": "Last year, the 4 were found on the coast of Alaska, separated from their mothers and weak, and were saved.",
+   "t": [52.64, 63.05]
+  },
+  {
+   "ja": "どのラッコも、1<ruby>歳<rt>さい</rt></ruby>を<ruby>少<rt>すこ</rt></ruby>し<ruby>過<rt>す</rt></ruby>ぎたばかりの、<ruby>若<rt>わか</rt></ruby>いラッコです。",
+   "zh": "每只海獭都是刚满1岁多一点的年轻海獭。",
+   "en": "All of them are young sea otters, just a little over 1 year old.",
+   "t": [63.75, 71.05]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>は、アラスカに<ruby>昔<rt>むかし</rt></ruby>から<ruby>住<rt>す</rt></ruby>んでいる<ruby>人<rt>ひと</rt></ruby>たちの<ruby>言葉<rt>ことば</rt></ruby>から<ruby>付<rt>つ</rt></ruby>けられました。",
+   "zh": "它们的名字取自阿拉斯加原住民的语言。",
+   "en": "Their names come from the languages of the people who have long lived in Alaska.",
+   "t": [71.75, 79.67]
+  },
+  {
+   "ja": "オスは「ニピ」と「イマック」、メスは「ウーナ」と「チャリィ」です。",
+   "zh": "雄性的是“尼皮”和“伊马克”，雌性的是“乌娜”和“查莉”。",
+   "en": "The males are Nipi and Imakk, and the females are Uuna and Charii.",
+   "t": [80.37, 87.14]
+  },
+  {
+   "ja": "ラッコは、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>輸入<rt>ゆにゅう</rt></ruby>することが、<ruby>厳<rt>きび</rt></ruby>しく<ruby>制限<rt>せいげん</rt></ruby>されています。",
+   "zh": "海獭从国外进口受到严格限制。",
+   "en": "Importing sea otters from other countries is strictly restricted.",
+   "t": [87.84, 95.54]
+  },
+  {
+   "ja": "<ruby>海遊館<rt>かいゆうかん</rt></ruby>は2022<ruby>年<rt>ねん</rt></ruby>から、アラスカの<ruby>施設<rt>しせつ</rt></ruby>と<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いを<ruby>続<rt>つづ</rt></ruby>けて、<ruby>今年<rt>ことし</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>に4<ruby>頭<rt>とう</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>入<rt>い</rt></ruby>れました。",
+   "zh": "海游馆从2022年起持续与阿拉斯加的机构商谈，今年4月接收了这4只海獭。",
+   "en": "Kaiyukan had continued talks with a facility in Alaska since 2022, and took in the 4 otters in April this year.",
+   "t": [96.24, 108.14]
+  },
+  {
+   "ja": "<ruby>担当<rt>たんとう</rt></ruby>の<ruby>飼育員<rt>しいくいん</rt></ruby>は、<ruby>準備<rt>じゅんび</rt></ruby>のために、3<ruby>回<rt>かい</rt></ruby>アラスカへ<ruby>行<rt>い</rt></ruby>きました。",
+   "zh": "负责的饲养员为了做准备，去了3次阿拉斯加。",
+   "en": "The keeper in charge went to Alaska 3 times to prepare.",
+   "t": [108.84, 116.74]
+  },
+  {
+   "ja": "<ruby>7日<rt>なのか</rt></ruby>はたくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まって、<ruby>幅<rt>はば</rt></ruby>およそ5メートルの<ruby>大<rt>おお</rt></ruby>きなガラスの<ruby>前<rt>まえ</rt></ruby>で、ラッコを<ruby>見<rt>み</rt></ruby>ていました。",
+   "zh": "7日有很多人聚集在一起，在宽约5米的大玻璃前观看海獭。",
+   "en": "On the 7th, many people gathered and watched the sea otters in front of a large glass window about 5 meters wide.",
+   "t": [117.44, 128.19]
+  },
+  {
+   "ja": "ラッコたちは、えさや<ruby>氷<rt>こおり</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる<ruby>元気<rt>げんき</rt></ruby>な<ruby>姿<rt>すがた</rt></ruby>を<ruby>見<rt>み</rt></ruby>せていました。",
+   "zh": "海獭们展现出吃饲料和冰块的活泼样子。",
+   "en": "The sea otters looked lively as they ate their food and ice.",
+   "t": [128.89, 136.04]
+  },
+  {
+   "ja": "<ruby>見<rt>み</rt></ruby>に<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は「4<ruby>頭<rt>とう</rt></ruby>をまとめて<ruby>見<rt>み</rt></ruby>られることは<ruby>珍<rt>めずら</rt></ruby>しいので、とてもうれしいです」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "来参观的人说：“能一次看到4只海獭很难得，所以非常开心。”",
+   "en": "A visitor said, \"It's rare to be able to see 4 of them together, so I'm very happy.\"",
+   "t": [136.74, 147.62]
+  },
+  {
+   "ja": "<ruby>飼育員<rt>しいくいん</rt></ruby>は「ラッコのかわいさだけでなく、たくましく<ruby>生<rt>い</rt></ruby>きる<ruby>姿<rt>すがた</rt></ruby>を、<ruby>世界<rt>せかい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちに<ruby>伝<rt>つた</rt></ruby>えたい」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "饲养员说：“不仅是海獭的可爱，还想把它们顽强生活的样子传达给世界上的人们。”",
+   "en": "The keeper says, \"I want to show people around the world not only how cute sea otters are, but also how strongly they live.\"",
+   "t": [148.32, 160.65]
+  }
+ ]
+}

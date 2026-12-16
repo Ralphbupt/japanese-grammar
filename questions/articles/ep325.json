@@ -1,0 +1,79 @@
+{
+ "id": "ep325",
+ "lv": "N5-N4",
+ "date": "2026-12-05",
+ "title": "ダイソーに不正アクセス、お客さんの情報26万件が外に",
+ "zh": "大创遭非法访问，约26万条顾客信息外泄",
+ "en": "Daiso hacked, about 266,000 customer records leaked",
+ "words": [
+  ["取り寄せる", "とりよせる", "调货；让人寄来", "to order in; to have something sent"],
+  ["一部", "いちぶ", "一部分", "a part; some"],
+  ["もともと", "もともと", "原本；本来", "originally; from the start"],
+  ["調子", "ちょうし", "状态；情况", "condition; how something is working"],
+  ["受け付け", "うけつけ", "受理；接待处", "accepting (requests); reception"],
+  ["いつもどおり", "いつもどおり", "照常；和平时一样", "as usual"],
+  ["あやしい", "あやしい", "可疑的", "suspicious; fishy"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>百円<rt>ひゃくえん</rt></ruby>ショップ「ダイソー」の<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>4日<rt>よっか</rt></ruby>、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>てしまったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "百元店“大创（DAISO）”的运营公司4日宣布，顾客信息发生了外泄。",
+   "en": "On the 4th, the company behind the 100-yen shop Daiso announced that customer information had gotten out.",
+   "t": [17.51, 28.04]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>にない<ruby>商品<rt>しょうひん</rt></ruby>を、<ruby>店<rt>みせ</rt></ruby>で<ruby>注文<rt>ちゅうもん</rt></ruby>して<ruby>取<rt>と</rt></ruby>り<ruby>寄<rt>よ</rt></ruby>せるためのシステムに、<ruby>不正<rt>ふせい</rt></ruby>アクセスがありました。",
+   "zh": "用于在店里下单、调货购买店内没有的商品的系统，遭到了非法访问。",
+   "en": "There was unauthorized access to the system used to order in products that are not in the store, by ordering them at the store.",
+   "t": [28.74, 38.68]
+  },
+  {
+   "ja": "<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>た<ruby>情報<rt>じょうほう</rt></ruby>は、およそ26<ruby>万<rt>まん</rt></ruby>6000<ruby>件<rt>けん</rt></ruby>です。",
+   "zh": "外泄的信息约有26万6000条。",
+   "en": "About 266,000 records got out.",
+   "t": [39.38, 46.39]
+  },
+  {
+   "ja": "お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>や<ruby>電話番号<rt>でんわばんごう</rt></ruby>、<ruby>一部<rt>いちぶ</rt></ruby>のメールアドレス、そして<ruby>注文<rt>ちゅうもん</rt></ruby>した<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。",
+   "zh": "包括顾客的姓名、电话号码、部分电子邮箱地址，以及所订购商品的信息。",
+   "en": "They are customers' names, phone numbers, some email addresses, and information on the products they ordered.",
+   "t": [47.09, 57.82]
+  },
+  {
+   "ja": "2021<ruby>年<rt>ねん</rt></ruby>2<ruby>月<rt>がつ</rt></ruby>から<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>までに、<ruby>店<rt>みせ</rt></ruby>で<ruby>取<rt>と</rt></ruby>り<ruby>寄<rt>よ</rt></ruby>せを<ruby>頼<rt>たの</rt></ruby>んだ<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。",
+   "zh": "这些是2021年2月到上月30日期间，在店里申请调货的人的信息。",
+   "en": "It is the information of people who asked for an order-in at a store from February 2021 to the 30th of last month.",
+   "t": [58.52, 68.67]
+  },
+  {
+   "ja": "クレジットカードの<ruby>番号<rt>ばんごう</rt></ruby>や<ruby>住所<rt>じゅうしょ</rt></ruby>は、もともと<ruby>記録<rt>きろく</rt></ruby>していなかったので、<ruby>出<rt>で</rt></ruby>ていません。",
+   "zh": "信用卡号码和住址原本就没有记录，所以没有外泄。",
+   "en": "Credit card numbers and addresses were never recorded in the first place, so they did not get out.",
+   "t": [69.37, 78.25]
+  },
+  {
+   "ja": "<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>にシステムの<ruby>調子<rt>ちょうし</rt></ruby>がおかしくなって、<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>調<rt>しら</rt></ruby>べていました。",
+   "zh": "上月30日系统出现异常，公司一直在进行调查。",
+   "en": "On the 30th of last month the system started acting strangely, and the company was looking into it.",
+   "t": [78.95, 87.61]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、すべての<ruby>店<rt>みせ</rt></ruby>で、<ruby>新<rt>あたら</rt></ruby>しい<ruby>取<rt>と</rt></ruby>り<ruby>寄<rt>よ</rt></ruby>せの<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けを<ruby>止<rt>と</rt></ruby>めています。",
+   "zh": "目前，所有门店都已暂停受理新的调货申请。",
+   "en": "Now, all stores have stopped taking new order-in requests.",
+   "t": [88.31, 95.8]
+  },
+  {
+   "ja": "ふつうの<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>や、ネットストアは、いつもどおり<ruby>使<rt>つか</rt></ruby>うことができます。",
+   "zh": "平常购物和网店可以照常使用。",
+   "en": "Regular shopping and the online store can be used as usual.",
+   "t": [96.5, 104.4]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は「<ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った、あやしいメールやメッセージに<ruby>気<rt>き</rt></ruby>をつけてください」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "公司表示：“请小心利用订单信息的可疑邮件和短信。”",
+   "en": "The company says, \"Please be careful of suspicious emails and messages that use order information.\"",
+   "t": [105.1, 116.21]
+  }
+ ]
+}

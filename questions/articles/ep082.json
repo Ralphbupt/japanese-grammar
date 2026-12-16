@@ -1,0 +1,111 @@
+{
+ "id": "ep082",
+ "lv": "N4-N3",
+ "date": "2026-07-22",
+ "title": "スピードスケートの高木美帆さんに国民栄誉賞",
+ "zh": "速滑名将高木美帆获国民荣誉奖",
+ "en": "Speed skater Miho Takagi to receive People's Honor Award",
+ "words": [
+  ["国民栄誉賞", "こくみんえいよしょう", "国民荣誉奖", "People's Honor Award"],
+  ["政府", "せいふ", "政府", "government"],
+  ["正式に", "せいしきに", "正式地", "officially; formally"],
+  ["贈る", "おくる", "授予；赠送", "to give; to award"],
+  ["与える", "あたえる", "给予", "to give (dreams, hope, influence)"],
+  ["活躍", "かつやく", "活跃；大显身手", "playing an active part; great performance"],
+  ["出場", "しゅつじょう", "出场；参赛", "taking part (in a competition)"],
+  ["獲得", "かくとく", "获得", "winning; obtaining"],
+  ["記録", "きろく", "纪录", "record"],
+  ["合計", "ごうけい", "合计", "total"],
+  ["引退", "いんたい", "退役；引退", "retirement (from competition)"],
+  ["感動", "かんどう", "感动", "deep emotion; being moved"],
+  ["受賞", "じゅしょう", "获奖", "receiving an award"],
+  ["授与式", "じゅよしき", "颁奖仪式", "award ceremony"],
+  ["地元", "じもと", "当地；家乡", "hometown; local area"]
+ ],
+ "s": [
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>、<ruby>政府<rt>せいふ</rt></ruby>は、スピードスケート<ruby>女子<rt>じょし</rt></ruby>の<ruby>高木<rt>たかぎ</rt></ruby><ruby>美帆<rt>みほ</rt></ruby>さんに、<ruby>国民<rt>こくみん</rt></ruby><ruby>栄誉<rt>えいよ</rt></ruby><ruby>賞<rt>しょう</rt></ruby>を<ruby>贈<rt>おく</rt></ruby>ることを<ruby>正式<rt>せいしき</rt></ruby>に<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "7月22日，政府正式决定向速度滑冰女子选手高木美帆授予国民荣誉奖。",
+   "en": "On July 22nd, the government officially decided to give the People's Honor Award to speed skater Miho Takagi.",
+   "t": [28.48, 41.58]
+  },
+  {
+   "ja": "<ruby>国民<rt>こくみん</rt></ruby><ruby>栄誉<rt>えいよ</rt></ruby><ruby>賞<rt>しょう</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>くの<ruby>国民<rt>こくみん</rt></ruby>に<ruby>夢<rt>ゆめ</rt></ruby>や<ruby>希望<rt>きぼう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えた<ruby>人<rt>ひと</rt></ruby>に、<ruby>国<rt>くに</rt></ruby>から<ruby>贈<rt>おく</rt></ruby>られる<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>賞<rt>しょう</rt></ruby>です。",
+   "zh": "国民荣誉奖是国家授予给广大国民带来梦想和希望的人的特别奖项。",
+   "en": "The People's Honor Award is a special award given by the country to people who have given dreams and hope to many citizens.",
+   "t": [42.28, 53.25]
+  },
+  {
+   "ja": "<ruby>高木<rt>たかぎ</rt></ruby>さんは<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>出身<rt>しゅっしん</rt></ruby>で、<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、スピードスケートの<ruby>世界<rt>せかい</rt></ruby>のトップで<ruby>活躍<rt>かつやく</rt></ruby>してきました。",
+   "zh": "高木出身于北海道，长期活跃在速度滑冰世界的顶尖水平。",
+   "en": "Takagi is from Hokkaido and has been at the top of the speed skating world for a long time.",
+   "t": [53.95, 64.75]
+  },
+  {
+   "ja": "15<ruby>歳<rt>さい</rt></ruby>のときには、<ruby>中学生<rt>ちゅうがくせい</rt></ruby>としてバンクーバーオリンピックに<ruby>初<rt>はじ</rt></ruby>めて<ruby>出場<rt>しゅつじょう</rt></ruby>し、<ruby>大<rt>おお</rt></ruby>きな<ruby>話題<rt>わだい</rt></ruby>になりました。",
+   "zh": "15岁时，她作为初中生首次出战温哥华冬奥会，引起了广泛关注。",
+   "en": "At age 15, she competed in the Vancouver Olympics for the first time as a junior high school student, which drew a lot of attention.",
+   "t": [65.45, 76.92]
+  },
+  {
+   "ja": "2018<ruby>年<rt>ねん</rt></ruby>のピョンチャンオリンピックでは、<ruby>団体<rt>だんたい</rt></ruby>パシュートで<ruby>金<rt>きん</rt></ruby>メダルを<ruby>獲得<rt>かくとく</rt></ruby>しました。",
+   "zh": "在2018年平昌冬奥会上，她在团体追逐赛中获得了金牌。",
+   "en": "At the 2018 Pyeongchang Olympics, she won a gold medal in the team pursuit.",
+   "t": [77.62, 87.1]
+  },
+  {
+   "ja": "2022<ruby>年<rt>ねん</rt></ruby>のペキンオリンピックでは、1000メートルでオリンピック<ruby>記録<rt>きろく</rt></ruby>を<ruby>出<rt>だ</rt></ruby>して、<ruby>金<rt>きん</rt></ruby>メダルに<ruby>輝<rt>かがや</rt></ruby>きました。",
+   "zh": "在2022年北京冬奥会上，她在1000米比赛中创造奥运纪录并夺得金牌。",
+   "en": "At the 2022 Beijing Olympics, she set an Olympic record in the 1,000 meters and won the gold medal.",
+   "t": [87.8, 99.2]
+  },
+  {
+   "ja": "<ruby>高木<rt>たかぎ</rt></ruby>さんがオリンピックで<ruby>獲得<rt>かくとく</rt></ruby>したメダルは<ruby>合計<rt>ごうけい</rt></ruby>10<ruby>個<rt>こ</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>の<ruby>女子選手<rt>じょしせんしゅ</rt></ruby>として<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>い<ruby>数<rt>かず</rt></ruby>です。",
+   "zh": "高木在奥运会上获得的奖牌共计10枚，是日本女子选手中最多的。",
+   "en": "Takagi won a total of 10 Olympic medals, the most for a Japanese female athlete.",
+   "t": [99.9, 111.18]
+  },
+  {
+   "ja": "<ruby>高木<rt>たかぎ</rt></ruby>さんは<ruby>今年<rt>ことし</rt></ruby>、<ruby>長<rt>なが</rt></ruby>い<ruby>現役<rt>げんえき</rt></ruby><ruby>生活<rt>せいかつ</rt></ruby>を<ruby>終<rt>お</rt></ruby>えて、<ruby>引退<rt>いんたい</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "高木今年结束了漫长的现役生涯，宣布退役。",
+   "en": "This year, Takagi ended her long competitive career and announced her retirement.",
+   "t": [111.88, 120.52]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は5<ruby>月<rt>がつ</rt></ruby>から、<ruby>高木<rt>たかぎ</rt></ruby>さんに<ruby>賞<rt>しょう</rt></ruby>を<ruby>贈<rt>おく</rt></ruby>ることを<ruby>検討<rt>けんとう</rt></ruby>してきました。",
+   "zh": "政府从5月开始一直在研究向高木授奖的事宜。",
+   "en": "The government had been considering giving her the award since May.",
+   "t": [121.22, 128.9]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は「<ruby>国民<rt>こくみん</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>く<ruby>夢<rt>ゆめ</rt></ruby>と<ruby>感動<rt>かんどう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>え、<ruby>社会<rt>しゃかい</rt></ruby>に<ruby>明<rt>あか</rt></ruby>るい<ruby>希望<rt>きぼう</rt></ruby>と<ruby>勇気<rt>ゆうき</rt></ruby>をもたらした」と、<ruby>贈<rt>おく</rt></ruby>る<ruby>理由<rt>りゆう</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "政府解释授奖理由称：“她广泛地给国民带来梦想和感动，为社会带来光明的希望和勇气。”",
+   "en": "The government explains the reason for the award, saying she \"gave dreams and inspiration widely to the people and brought bright hope and courage to society.\"",
+   "t": [129.6, 143.19]
+  },
+  {
+   "ja": "<ruby>国民<rt>こくみん</rt></ruby><ruby>栄誉<rt>えいよ</rt></ruby><ruby>賞<rt>しょう</rt></ruby>は1977<ruby>年<rt>ねん</rt></ruby>に<ruby>作<rt>つく</rt></ruby>られた<ruby>賞<rt>しょう</rt></ruby>で、これまでに<ruby>野球<rt>やきゅう</rt></ruby>の<ruby>王貞治<rt>おうさだはる</rt></ruby>さんや、フィギュアスケートの<ruby>羽生<rt>はにゅう</rt></ruby><ruby>結弦<rt>ゆづる</rt></ruby>さんなどが<ruby>受賞<rt>じゅしょう</rt></ruby>しています。",
+   "zh": "国民荣誉奖设立于1977年，此前棒球的王贞治、花样滑冰的羽生结弦等人曾获奖。",
+   "en": "The People's Honor Award was created in 1977, and past recipients include baseball's Sadaharu Oh and figure skating's Yuzuru Hanyu.",
+   "t": [143.89, 159.42]
+  },
+  {
+   "ja": "<ruby>授与式<rt>じゅよしき</rt></ruby>は、<ruby>来週<rt>らいしゅう</rt></ruby>の7<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われる<ruby>方向<rt>ほうこう</rt></ruby>で、<ruby>調整<rt>ちょうせい</rt></ruby>が<ruby>進<rt>すす</rt></ruby>められています。",
+   "zh": "颁奖仪式正在协调中，计划于下周7月28日举行。",
+   "en": "Arrangements are underway to hold the award ceremony next week, on July 28th.",
+   "t": [160.12, 170.56]
+  },
+  {
+   "ja": "<ruby>地元<rt>じもと</rt></ruby>の<ruby>北海道<rt>ほっかいどう</rt></ruby>では、「<ruby>本当<rt>ほんとう</rt></ruby>にうれしい」と<ruby>喜<rt>よろこ</rt></ruby>びの<ruby>声<rt>こえ</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がっています。",
+   "zh": "在她的家乡北海道，“真的很高兴”的喜悦之声不断传开。",
+   "en": "In her home of Hokkaido, voices of joy are spreading, saying, \"We are truly happy.\"",
+   "t": [171.26, 179.9]
+  },
+  {
+   "ja": "<ruby>高木<rt>たかぎ</rt></ruby>さんの<ruby>受賞<rt>じゅしょう</rt></ruby>は、スポーツを<ruby>頑張<rt>がんば</rt></ruby>る<ruby>子<rt>こ</rt></ruby>どもたちにも、<ruby>大<rt>おお</rt></ruby>きな<ruby>夢<rt>ゆめ</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えそうです。",
+   "zh": "高木获奖看来也会给努力运动的孩子们带来巨大的梦想。",
+   "en": "Takagi's award looks set to give big dreams to children working hard at sports too.",
+   "t": [180.6, 189.74]
+  }
+ ]
+}

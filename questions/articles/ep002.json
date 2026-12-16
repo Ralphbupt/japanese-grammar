@@ -1,0 +1,72 @@
+{
+ "id": "ep002",
+ "lv": "N5-N4",
+ "date": "2026-05-25",
+ "title": "東京の電車、24時間になる？",
+ "zh": "东京电车或将24小时运行",
+ "en": "Tokyo trains may run 24 hours a day",
+ "words": [
+  ["電車", "でんしゃ", "电车", "train"],
+  ["走らせる", "はしらせる", "使……运行", "to make run (causative)"],
+  ["考えています", "かんがえています", "正在考虑", "is considering"],
+  ["夜", "よる", "夜晚", "night"],
+  ["ごろ", "ごろ", "大约（时间）", "around (time)"],
+  ["止まります", "とまります", "停止", "stops"],
+  ["働く", "はたらく", "工作", "to work"],
+  ["旅行者", "りょこうしゃ", "旅行者", "traveler"],
+  ["不便", "ふべん", "不方便", "inconvenient"],
+  ["まず", "まず", "首先", "first, to begin with"],
+  ["試してみる", "ためしてみる", "试试看", "to try doing"],
+  ["予定", "よてい", "计划、预定", "plan, schedule"],
+  ["路線", "ろせん", "线路", "train line, route"],
+  ["安全", "あんぜん", "安全", "safety"],
+  ["問題", "もんだい", "问题", "problem, issue"],
+  ["一番", "いちばん", "最、第一", "number one, the most"],
+  ["大切", "たいせつ", "重要的", "important, precious"],
+  ["決めます", "きめます", "决定", "to decide"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京都<rt>とうきょうと</rt></ruby>は、<ruby>電車<rt>でんしゃ</rt></ruby>を24<ruby>時間<rt>じかん</rt></ruby><ruby>走<rt>はし</rt></ruby>らせることを<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "东京都正在考虑让电车24小时运行。",
+   "en": "The Tokyo Metropolitan Government is considering running trains 24 hours a day.",
+   "t": [18.23, 25.79]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>は<ruby>夜<rt>よる</rt></ruby>12<ruby>時<rt>じ</rt></ruby>ごろに<ruby>止<rt>と</rt></ruby>まります。<ruby>朝<rt>あさ</rt></ruby>5<ruby>時<rt>じ</rt></ruby>まで<ruby>電車<rt>でんしゃ</rt></ruby>はありません。",
+   "zh": "现在，东京的电车在夜里12点左右停运，到早上5点都没有电车。",
+   "en": "Right now, Tokyo's trains stop around midnight. There are no trains until 5 a.m.",
+   "t": [26.49, 36.71]
+  },
+  {
+   "ja": "<ruby>夜遅<rt>よるおそ</rt></ruby>くまで<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>や、<ruby>外国<rt>がいこく</rt></ruby>からの<ruby>旅行者<rt>りょこうしゃ</rt></ruby>にとって、これは<ruby>不便<rt>ふべん</rt></ruby>です。",
+   "zh": "对于工作到深夜的人和来自外国的游客来说，这很不方便。",
+   "en": "This is inconvenient for people who work late at night and for travelers from abroad.",
+   "t": [37.41, 46.08]
+  },
+  {
+   "ja": "まず、<ruby>金曜日<rt>きんようび</rt></ruby>と<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>だけ、<ruby>試<rt>ため</rt></ruby>してみる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "首先，计划只在星期五和星期六的夜间进行试运行。",
+   "en": "First, they plan to try it only on Friday and Saturday nights.",
+   "t": [46.78, 54.05]
+  },
+  {
+   "ja": "<ruby>使<rt>つか</rt></ruby>う<ruby>路線<rt>ろせん</rt></ruby>は、<ruby>山手線<rt>やまのてせん</rt></ruby>と<ruby>中央線<rt>ちゅうおうせん</rt></ruby>です。",
+   "zh": "使用的线路是山手线和中央线。",
+   "en": "The lines to be used are the Yamanote Line and the Chuo Line.",
+   "t": [54.75, 60.53]
+  },
+  {
+   "ja": "でも、<ruby>夜<rt>よる</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>線路<rt>せんろ</rt></ruby>の<ruby>点検<rt>てんけん</rt></ruby>をしているので、<ruby>安全<rt>あんぜん</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>があります。",
+   "zh": "但是，因为夜间要检修线路，所以存在安全问题。",
+   "en": "But because the tracks are inspected during the night, there is a safety problem.",
+   "t": [61.23, 69.82]
+  },
+  {
+   "ja": "<ruby>東京都<rt>とうきょうと</rt></ruby>の<ruby>担当者<rt>たんとうしゃ</rt></ruby>は、「<ruby>安全<rt>あんぜん</rt></ruby>が<ruby>一番大切<rt>いちばんたいせつ</rt></ruby>です。よく<ruby>調<rt>しら</rt></ruby>べてから<ruby>決<rt>き</rt></ruby>めます」と<ruby>言<rt>い</rt></ruby>いました。",
+   "zh": "东京都的负责人说：“安全是最重要的。我们会仔细调查之后再做决定。”",
+   "en": "An official in charge at the Tokyo Metropolitan Government said, \"Safety is the most important thing. We will decide after looking into it carefully.\"",
+   "t": [70.52, 81.76]
+  }
+ ]
+}

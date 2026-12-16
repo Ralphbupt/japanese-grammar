@@ -1,0 +1,102 @@
+{
+ "id": "ep276",
+ "lv": "N4-N3",
+ "date": "2026-11-10",
+ "title": "女子ゴルフ・佐久間朱莉、アメリカツアーで初優勝",
+ "zh": "女子高尔夫佐久间朱莉逆转夺得美巡赛首冠",
+ "en": "Golfer Shuri Sakuma comes from behind for her first LPGA win",
+ "words": [
+  ["逆転", "ぎゃくてん", "逆转", "comeback, reversal"],
+  ["差", "さ", "差距，差别", "difference, gap, margin"],
+  ["一気に", "いっきに", "一口气，一举", "all at once, in one go"],
+  ["賞金", "しょうきん", "奖金", "prize money"],
+  ["資格", "しかく", "资格", "qualification, eligibility"],
+  ["半々", "はんはん", "一半一半", "half and half, fifty-fifty"]
+ ],
+ "s": [
+  {
+   "ja": "アメリカの<ruby>女子<rt>じょし</rt></ruby>ゴルフツアーの<ruby>大会<rt>たいかい</rt></ruby>「TOTOジャパンクラシック」が、<ruby>茨城県<rt>いばらきけん</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "美国女子高尔夫巡回赛的赛事“TOTO日本精英赛”在茨城县举行。",
+   "en": "The U.S. women's golf tour event, the TOTO Japan Classic, was held in Ibaraki Prefecture.",
+   "t": [15.18, 25.21]
+  },
+  {
+   "ja": "<ruby>8日<rt>ようか</rt></ruby>の<ruby>最終日<rt>さいしゅうび</rt></ruby>、23<ruby>歳<rt>さい</rt></ruby>の<ruby>佐久間<rt>さくま</rt></ruby><ruby>朱莉<rt>しゅり</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が、<ruby>逆転<rt>ぎゃくてん</rt></ruby>で<ruby>優勝<rt>ゆうしょう</rt></ruby>しました。",
+   "zh": "在8日的最后一轮，23岁的佐久间朱莉选手逆转夺冠。",
+   "en": "On the final day, the 8th, 23-year-old Shuri Sakuma came from behind to win.",
+   "t": [25.91, 35.15]
+  },
+  {
+   "ja": "<ruby>佐久間<rt>さくま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>にとって、アメリカのツアーで<ruby>初<rt>はじ</rt></ruby>めての<ruby>優勝<rt>ゆうしょう</rt></ruby>です。",
+   "zh": "这是佐久间选手在美国巡回赛上的首个冠军。",
+   "en": "It is Sakuma's first win on the U.S. tour.",
+   "t": [35.85, 43.08]
+  },
+  {
+   "ja": "<ruby>佐久間<rt>さくま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、1<ruby>位<rt>い</rt></ruby>と3<ruby>打差<rt>ださ</rt></ruby>の5<ruby>位<rt>い</rt></ruby>で、<ruby>最終日<rt>さいしゅうび</rt></ruby>をスタートしました。",
+   "zh": "佐久间选手以落后第一名3杆、排名第5的位置开始了最后一轮。",
+   "en": "Sakuma started the final day in 5th place, three shots behind the leader.",
+   "t": [43.78, 51.98]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>はボギーが<ruby>一<rt>ひと</rt></ruby>つもなく、バーディーを8つ<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "这一天她没有一个柏忌，抓下了8只小鸟。",
+   "en": "That day she made no bogeys at all and made eight birdies.",
+   "t": [52.68, 59.07]
+  },
+  {
+   "ja": "<ruby>特<rt>とく</rt></ruby>に<ruby>後半<rt>こうはん</rt></ruby>は、11<ruby>番<rt>ばん</rt></ruby>から5つのホールで<ruby>続<rt>つづ</rt></ruby>けてバーディーを<ruby>取<rt>と</rt></ruby>り、<ruby>一気<rt>いっき</rt></ruby>にトップに<ruby>立<rt>た</rt></ruby>ちました。",
+   "zh": "尤其是后半程，她从11号洞起连续5个洞抓到小鸟，一举升至首位。",
+   "en": "On the back nine in particular, she birdied five holes in a row from the 11th and shot to the top in one go.",
+   "t": [59.77, 70.23]
+  },
+  {
+   "ja": "<ruby>通算<rt>つうさん</rt></ruby>20アンダーで、2<ruby>位<rt>い</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>に4<ruby>打<rt>だ</rt></ruby>の<ruby>差<rt>さ</rt></ruby>をつけて<ruby>優勝<rt>ゆうしょう</rt></ruby>しました。",
+   "zh": "她以总成绩低于标准杆20杆，领先第二名4杆夺冠。",
+   "en": "She won at 20 under par in total, four shots ahead of the runner-up.",
+   "t": [70.93, 78.95]
+  },
+  {
+   "ja": "2<ruby>位<rt>い</rt></ruby>から4<ruby>位<rt>い</rt></ruby>も、<ruby>全員<rt>ぜんいん</rt></ruby><ruby>日本<rt>にほん</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>でした。",
+   "zh": "第2名到第4名也全都是日本选手。",
+   "en": "Second through fourth places were also all Japanese players.",
+   "t": [79.65, 85.36]
+  },
+  {
+   "ja": "<ruby>佐久間<rt>さくま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>のツアーでも<ruby>前<rt>まえ</rt></ruby>の<ruby>週<rt>しゅう</rt></ruby>に<ruby>優勝<rt>ゆうしょう</rt></ruby>していて、2<ruby>週<rt>しゅう</rt></ruby><ruby>続<rt>つづ</rt></ruby>けての<ruby>優勝<rt>ゆうしょう</rt></ruby>です。",
+   "zh": "佐久间选手前一周也在日本巡回赛上夺冠，这是她连续两周夺冠。",
+   "en": "Sakuma had also won on the Japanese tour the week before, making it two wins in a row.",
+   "t": [86.06, 96.21]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>のツアーでは、<ruby>今<rt>いま</rt></ruby>シーズン5<ruby>回目<rt>かいめ</rt></ruby>の<ruby>優勝<rt>ゆうしょう</rt></ruby>になりました。",
+   "zh": "在日本巡回赛上，这是她本赛季第5个冠军。",
+   "en": "On the Japanese tour, it is her 5th win this season.",
+   "t": [96.91, 103.73]
+  },
+  {
+   "ja": "<ruby>佐久間<rt>さくま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>賞金<rt>しょうきん</rt></ruby>31<ruby>万<rt>まん</rt></ruby>5000ドル、<ruby>日本円<rt>にほんえん</rt></ruby>でおよそ4990<ruby>万円<rt>まんえん</rt></ruby>を<ruby>手<rt>て</rt></ruby>にしました。",
+   "zh": "佐久间选手获得了31万5000美元的奖金，约合4990万日元。",
+   "en": "Sakuma received prize money of 315,000 dollars, about 49.9 million yen.",
+   "t": [104.43, 116.55]
+  },
+  {
+   "ja": "また、<ruby>来年<rt>らいねん</rt></ruby>のアメリカのツアーに<ruby>出<rt>で</rt></ruby>る<ruby>資格<rt>しかく</rt></ruby>も<ruby>得<rt>え</rt></ruby>ました。",
+   "zh": "同时，她还获得了明年参加美国巡回赛的资格。",
+   "en": "She also earned the right to play on the U.S. tour next year.",
+   "t": [117.25, 123.46]
+  },
+  {
+   "ja": "<ruby>佐久間<rt>さくま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は「<ruby>去年<rt>きょねん</rt></ruby>できなかった5<ruby>勝目<rt>しょうめ</rt></ruby>を、1<ruby>年<rt>ねん</rt></ruby>で<ruby>挙<rt>あ</rt></ruby>げることができて、うれしいです」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "佐久间选手说：“去年没能实现的一年5胜，今年做到了，我很高兴。”",
+   "en": "Sakuma said, \"I'm happy I was able to get the fifth win in one year, which I couldn't do last year.\"",
+   "t": [124.16, 135.68]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、アメリカに<ruby>行<rt>い</rt></ruby>くかどうかについては「<ruby>今<rt>いま</rt></ruby>は<ruby>半々<rt>はんはん</rt></ruby>ぐらい」と<ruby>話<rt>はな</rt></ruby>し、まだ<ruby>決<rt>き</rt></ruby>めていないということです。",
+   "zh": "另一方面，关于是否去美国，她表示“现在大概一半一半”，据说还没有做出决定。",
+   "en": "On whether she will go to America, however, she said \"right now it's about fifty-fifty,\" and reportedly has not decided yet.",
+   "t": [136.38, 147.93]
+  }
+ ]
+}

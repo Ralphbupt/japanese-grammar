@@ -1,0 +1,89 @@
+{
+ "id": "ep133",
+ "lv": "N5-N4",
+ "date": "2026-08-22",
+ "title": "秋の味覚のサンマ、今年は「高級魚」に？",
+ "zh": "秋季美味秋刀鱼今年成“高级鱼”？",
+ "en": "Is Pacific saury, a taste of autumn, a luxury fish this year?",
+ "words": [
+  ["秋", "あき", "秋天", "autumn"],
+  ["魚", "さかな", "鱼", "fish"],
+  ["味", "あじ", "味道", "taste; flavor"],
+  ["焼く", "やく", "烤", "to grill; to bake"],
+  ["昔", "むかし", "从前；很久以前", "long ago; old times"],
+  ["港", "みなと", "港口", "port; harbor"],
+  ["船", "ふね", "船", "boat; ship"],
+  ["値段", "ねだん", "价格", "price"],
+  ["高い", "たかい", "贵；高", "expensive; high"],
+  ["去年", "きょねん", "去年", "last year"],
+  ["少ない", "すくない", "少", "few; little"],
+  ["数", "かず", "数量", "number; amount"],
+  ["調査", "ちょうさ", "调查", "survey; investigation"],
+  ["脂", "あぶら", "脂肪；油脂", "fat; oil"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["下がる", "さがる", "下降", "to go down; to fall"],
+  ["一度", "いちど", "一次", "once; one time"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>秋<rt>あき</rt></ruby>になると、サンマという<ruby>魚<rt>さかな</rt></ruby>をよく<ruby>食<rt>た</rt></ruby>べます。サンマは「<ruby>秋<rt>あき</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>」です。",
+   "zh": "在日本，一到秋天，人们就常吃一种叫秋刀鱼的鱼。秋刀鱼是「秋天的味道」。",
+   "en": "In Japan, people often eat a fish called sanma, or Pacific saury, in the fall. Sanma is \"the taste of autumn.\"",
+   "t": [23.56, 34.91]
+  },
+  {
+   "ja": "サンマは、<ruby>焼<rt>や</rt></ruby>いて<ruby>食<rt>た</rt></ruby>べると、とてもおいしいです。<ruby>昔<rt>むかし</rt></ruby>から、みんなが<ruby>大好<rt>だいす</rt></ruby>きな<ruby>魚<rt>さかな</rt></ruby>です。",
+   "zh": "秋刀鱼烤着吃非常好吃。从很久以前开始就是大家最喜欢的鱼。",
+   "en": "Sanma is very delicious when grilled. It has long been a fish that everyone loves.",
+   "t": [35.61, 46.44]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>も、サンマの<ruby>漁<rt>りょう</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>港<rt>みなと</rt></ruby>から、たくさんの<ruby>船<rt>ふね</rt></ruby>が<ruby>海<rt>うみ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "今年秋刀鱼的捕捞也开始了。许多渔船从北海道的港口出海。",
+   "en": "This year, too, the sanma fishing season has begun. Many boats are heading out to sea from ports in Hokkaido.",
+   "t": [47.14, 58.54]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>には、<ruby>今年<rt>ことし</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しいサンマが<ruby>並<rt>なら</rt></ruby>び<ruby>始<rt>はじ</rt></ruby>めました。しかし、<ruby>値段<rt>ねだん</rt></ruby>がとても<ruby>高<rt>たか</rt></ruby>いです。",
+   "zh": "店里开始摆上了今年的新秋刀鱼。但是价格非常贵。",
+   "en": "This year's new sanma have started to appear in stores. However, the prices are very high.",
+   "t": [59.24, 69.96]
+  },
+  {
+   "ja": "<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>では、1<ruby>匹<rt>ひき</rt></ruby>500<ruby>円<rt>えん</rt></ruby>より<ruby>高<rt>たか</rt></ruby>いサンマもありました。<ruby>去年<rt>きょねん</rt></ruby>は、1<ruby>匹<rt>ひき</rt></ruby>300<ruby>円<rt>えん</rt></ruby>ぐらいでした。",
+   "zh": "在大阪的商店，有的秋刀鱼一条卖500日元以上。去年一条大约300日元。",
+   "en": "At a store in Osaka, some sanma cost more than 500 yen each. Last year, they were about 300 yen each.",
+   "t": [70.66, 83.22]
+  },
+  {
+   "ja": "どうしてでしょうか。<ruby>今年<rt>ことし</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>海<rt>うみ</rt></ruby>に<ruby>来<rt>く</rt></ruby>るサンマが、とても<ruby>少<rt>すく</rt></ruby>ないからです。",
+   "zh": "这是为什么呢？因为今年来到日本附近海域的秋刀鱼非常少。",
+   "en": "Why is that? It is because very few sanma are coming to the seas near Japan this year.",
+   "t": [83.92, 94.36]
+  },
+  {
+   "ja": "<ruby>魚<rt>さかな</rt></ruby>の<ruby>研究所<rt>けんきゅうしょ</rt></ruby>によると、<ruby>今年<rt>ことし</rt></ruby>のサンマの<ruby>数<rt>かず</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>より<ruby>約<rt>やく</rt></ruby>60%<ruby>少<rt>すく</rt></ruby>ないです。<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めてから、いちばん<ruby>少<rt>すく</rt></ruby>ない<ruby>数<rt>かず</rt></ruby>です。",
+   "zh": "据鱼类研究机构介绍，今年秋刀鱼的数量比去年少约60%。是开始调查以来最少的数量。",
+   "en": "According to a fisheries research institute, the number of sanma this year is about 60% lower than last year. It is the lowest number since the survey began.",
+   "t": [95.06, 110.87]
+  },
+  {
+   "ja": "でも、いいニュースもあります。<ruby>今年<rt>ことし</rt></ruby>のサンマは、<ruby>大<rt>おお</rt></ruby>きくて、<ruby>脂<rt>あぶら</rt></ruby>がのっていて、おいしいそうです。",
+   "zh": "不过也有好消息。据说今年的秋刀鱼又大又肥美，非常好吃。",
+   "en": "But there is also good news. This year's sanma are said to be large, fatty, and delicious.",
+   "t": [111.57, 123.33]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>になると、とれるサンマが<ruby>増<rt>ふ</rt></ruby>えて、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>下<rt>さ</rt></ruby>がるかもしれません。",
+   "zh": "到了9月，捕到的秋刀鱼增多，价格也许会稍微下降。",
+   "en": "In September, the sanma catch may increase, and prices may fall a little.",
+   "t": [124.03, 132.31]
+  },
+  {
+   "ja": "「<ruby>高<rt>たか</rt></ruby>いけれど、<ruby>秋<rt>あき</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby>は<ruby>食<rt>た</rt></ruby>べたい」と<ruby>話<rt>はな</rt></ruby>す<ruby>人<rt>ひと</rt></ruby>もいました。",
+   "zh": "也有人说：「虽然贵，但秋天还是想吃一次。」",
+   "en": "One person said, \"They're expensive, but I want to eat them at least once in the fall.\"",
+   "t": [133.01, 140.16]
+  }
+ ]
+}

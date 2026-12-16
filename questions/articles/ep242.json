@@ -1,0 +1,104 @@
+{
+ "id": "ep242",
+ "lv": "N4-N3",
+ "date": "2026-10-24",
+ "title": "「マリオ」の宮本茂さんに文化勲章、ゲーム界で初",
+ "zh": "“马里奥之父”宫本茂获文化勋章 游戏界首位",
+ "en": "Mario creator Miyamoto gets Order of Culture, a first for video games",
+ "words": [
+  ["政府", "せいふ", "政府", "government"],
+  ["贈る", "おくる", "赠送", "to give, to present"],
+  ["任天堂", "にんてんどう", "任天堂", "Nintendo"],
+  ["文化", "ぶんか", "文化", "culture"],
+  ["初めて", "はじめて", "第一次", "for the first time"],
+  ["研究者", "けんきゅうしゃ", "研究人员", "researcher"],
+  ["卒業", "そつぎょう", "毕业", "graduation"],
+  ["人気", "にんき", "受欢迎", "popular, popularity"],
+  ["最近", "さいきん", "最近", "recently"],
+  ["漫画家", "まんがか", "漫画家", "manga artist"],
+  ["光栄", "こうえい", "荣幸", "honor, privilege"],
+  ["考える", "かんがえる", "思考", "to think, to consider"],
+  ["皇居", "こうきょ", "皇居", "Imperial Palace"],
+  ["式", "しき", "仪式", "ceremony"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby>の<ruby>文化勲章<rt>ぶんかくんしょう</rt></ruby>を8<ruby>人<rt>にん</rt></ruby>に<ruby>贈<rt>おく</rt></ruby>ると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "政府宣布，将向8人授予今年的文化勋章。",
+   "en": "The government announced that this year's Order of Culture will be awarded to eight people.",
+   "t": [17.27, 24.76]
+  },
+  {
+   "ja": "その<ruby>中<rt>なか</rt></ruby>に、<ruby>任天堂<rt>にんてんどう</rt></ruby>の<ruby>宮本<rt>みやもと</rt></ruby><ruby>茂<rt>しげる</rt></ruby>さん、73<ruby>歳<rt>さい</rt></ruby>がいます。",
+   "zh": "其中有任天堂的宫本茂先生，73岁。",
+   "en": "Among them is Shigeru Miyamoto of Nintendo, 73.",
+   "t": [25.46, 33.38]
+  },
+  {
+   "ja": "<ruby>文化勲章<rt>ぶんかくんしょう</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>文化<rt>ぶんか</rt></ruby>のために<ruby>大<rt>おお</rt></ruby>きな<ruby>仕事<rt>しごと</rt></ruby>をした<ruby>人<rt>ひと</rt></ruby>に<ruby>贈<rt>おく</rt></ruby>られます。",
+   "zh": "文化勋章授予为日本文化做出巨大贡献的人。",
+   "en": "The Order of Culture is awarded to people who have done great work for Japanese culture.",
+   "t": [34.08, 42.43]
+  },
+  {
+   "ja": "ゲームを<ruby>作<rt>つく</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>が<ruby>文化勲章<rt>ぶんかくんしょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けるのは、<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "制作游戏的人获得文化勋章，这是第一次。",
+   "en": "This is the first time a game creator will receive the Order of Culture.",
+   "t": [43.13, 49.83]
+  },
+  {
+   "ja": "ノーベル<ruby>化学賞<rt>かがくしょう</rt></ruby>に<ruby>決<rt>き</rt></ruby>まった<ruby>東京理科大学<rt>とうきょうりかだいがく</rt></ruby>の<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>も、<ruby>選<rt>えら</rt></ruby>ばれました。",
+   "zh": "已确定获得诺贝尔化学奖的东京理科大学研究人员也入选了。",
+   "en": "A researcher at Tokyo University of Science who was chosen for the Nobel Prize in Chemistry was also selected.",
+   "t": [50.53, 58.62]
+  },
+  {
+   "ja": "<ruby>宮本<rt>みやもと</rt></ruby>さんは、1977<ruby>年<rt>ねん</rt></ruby>に<ruby>大学<rt>だいがく</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>して、<ruby>任天堂<rt>にんてんどう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りました。",
+   "zh": "宫本先生1977年大学毕业后进入任天堂。",
+   "en": "Miyamoto graduated from university in 1977 and joined Nintendo.",
+   "t": [59.32, 69.37]
+  },
+  {
+   "ja": "そして、「ドンキーコング」や「スーパーマリオブラザーズ」を<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "然后制作了《大金刚》和《超级马力欧兄弟》。",
+   "en": "He then created \"Donkey Kong\" and \"Super Mario Bros.\"",
+   "t": [70.07, 77.68]
+  },
+  {
+   "ja": "「ゼルダの<ruby>伝説<rt>でんせつ</rt></ruby>」など、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>人気<rt>にんき</rt></ruby>のゲームも<ruby>作<rt>つく</rt></ruby>っています。",
+   "zh": "他还制作了《塞尔达传说》等风靡全世界的游戏。",
+   "en": "He has also created games that are popular around the world, such as \"The Legend of Zelda.\"",
+   "t": [78.38, 85.56]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>は、テーマパークや<ruby>映画<rt>えいが</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>もしています。",
+   "zh": "最近，他也从事主题公园和电影的工作。",
+   "en": "Recently, he has also been working on theme parks and movies.",
+   "t": [86.26, 92.5]
+  },
+  {
+   "ja": "<ruby>宮本<rt>みやもと</rt></ruby>さんは、<ruby>子<rt>こ</rt></ruby>どものころ、<ruby>漫画家<rt>まんがか</rt></ruby>になりたいと<ruby>思<rt>おも</rt></ruby>っていました。",
+   "zh": "宫本先生小时候想成为漫画家。",
+   "en": "As a child, Miyamoto wanted to become a manga artist.",
+   "t": [93.2, 100.61]
+  },
+  {
+   "ja": "<ruby>京都<rt>きょうと</rt></ruby>にある<ruby>任天堂<rt>にんてんどう</rt></ruby>の<ruby>本社<rt>ほんしゃ</rt></ruby>で、<ruby>宮本<rt>みやもと</rt></ruby>さんは「<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>光栄<rt>こうえい</rt></ruby>です」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "在位于京都的任天堂总部，宫本先生说：“真的很荣幸。”",
+   "en": "At Nintendo's headquarters in Kyoto, Miyamoto said, \"I am truly honored.\"",
+   "t": [101.31, 111.01]
+  },
+  {
+   "ja": "AIについては、「<ruby>作<rt>つく</rt></ruby>るとは<ruby>何<rt>なに</rt></ruby>かを、みんなが<ruby>考<rt>かんが</rt></ruby>えるようになる」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "关于AI，他说：“大家会开始思考‘创作’到底是什么。”",
+   "en": "About AI, he said, \"Everyone will start thinking about what it means to create.\"",
+   "t": [111.71, 120.85]
+  },
+  {
+   "ja": "<ruby>文化勲章<rt>ぶんかくんしょう</rt></ruby>を<ruby>渡<rt>わた</rt></ruby>す<ruby>式<rt>しき</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>に<ruby>皇居<rt>こうきょ</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "文化勋章的授予仪式将于11月3日在皇居举行。",
+   "en": "The ceremony to present the Order of Culture will be held at the Imperial Palace on November 3.",
+   "t": [121.55, 129.38]
+  }
+ ]
+}

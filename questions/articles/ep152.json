@@ -1,0 +1,104 @@
+{
+ "id": "ep152",
+ "lv": "N4-N3",
+ "date": "2026-09-09",
+ "title": "「Suicaのペンギン」の後継を決める投票が始まる",
+ "zh": "“Suica企鹅”继任形象投票开始",
+ "en": "Voting begins to choose successor to the Suica penguin",
+ "words": [
+  ["投票", "とうひょう", "投票", "vote; voting"],
+  ["親しむ", "したしむ", "喜爱，亲近", "to hold dear; to be familiar with"],
+  ["卒業", "そつぎょう", "毕业", "graduation"],
+  ["交代", "こうたい", "交替，换班", "changeover; replacement"],
+  ["候補", "こうほ", "候选，候补", "candidate"],
+  ["国籍", "こくせき", "国籍", "nationality"],
+  ["特設", "とくせつ", "特设", "specially set up"],
+  ["票", "ひょう", "票，选票", "vote; ballot"],
+  ["集める", "あつめる", "收集，汇集", "to gather; to collect"],
+  ["誕生", "たんじょう", "诞生", "birth"],
+  ["発表", "はっぴょう", "发表，公布", "announcement"],
+  ["愛称", "あいしょう", "爱称，昵称", "nickname"],
+  ["選考", "せんこう", "选拔，评选", "selection; screening"],
+  ["感謝", "かんしゃ", "感谢", "gratitude"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は<ruby>8日<rt>ようか</rt></ruby>、ICカード「Suica」の<ruby>新<rt>あたら</rt></ruby>しいイメージキャラクターを<ruby>決<rt>き</rt></ruby>める<ruby>投票<rt>とうひょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "JR东日本8日开始了决定IC卡「Suica」新形象角色的投票。",
+   "en": "On the 8th, JR East started a vote to choose a new image character for its \"Suica\" IC card.",
+   "t": [21.4, 33.18]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>のキャラクター「Suicaのペンギン」は、2001<ruby>年<rt>ねん</rt></ruby>にSuicaが<ruby>生<rt>う</rt></ruby>まれたときから、25<ruby>年<rt>ねん</rt></ruby><ruby>近<rt>ちか</rt></ruby>く<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>に<ruby>親<rt>した</rt></ruby>しまれてきました。",
+   "zh": "现在的角色「Suica企鹅」自2001年Suica诞生以来，近25年来深受人们喜爱。",
+   "en": "The current character, the \"Suica Penguin,\" has been loved by many people for nearly 25 years, ever since Suica was launched in 2001.",
+   "t": [33.88, 46.96]
+  },
+  {
+   "ja": "ペンギンは2027<ruby>年<rt>ねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>でSuicaのキャラクターを<ruby>卒業<rt>そつぎょう</rt></ruby>し、<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しいキャラクターと<ruby>交代<rt>こうたい</rt></ruby>します。",
+   "zh": "企鹅将于2027年3月31日从Suica的角色「毕业」，次日4月1日与新角色交接。",
+   "en": "The penguin will graduate as Suica's character on March 31st, 2027, and will be replaced by the new character the next day, April 1st.",
+   "t": [47.66, 62.59]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいキャラクターの<ruby>候補<rt>こうほ</rt></ruby>は、リスのような「A」、ウサギのような「B」、モグラの「C」の3つです。",
+   "zh": "新角色的候选有三个：像松鼠的「A」、像兔子的「B」和鼹鼠「C」。",
+   "en": "The three candidates for the new character are \"A,\" which looks like a squirrel, \"B,\" which looks like a rabbit, and \"C,\" a mole.",
+   "t": [63.29, 74.24]
+  },
+  {
+   "ja": "3つのデザインは、<ruby>若<rt>わか</rt></ruby>いクリエイターたちが<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "三个设计都出自年轻创作者之手。",
+   "en": "The three designs were created by young creators.",
+   "t": [74.94, 81.39]
+  },
+  {
+   "ja": "<ruby>投票<rt>とうひょう</rt></ruby>は<ruby>特設<rt>とくせつ</rt></ruby>サイトで<ruby>行<rt>おこな</rt></ruby>われ、<ruby>期間<rt>きかん</rt></ruby>は9<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>までです。",
+   "zh": "投票在特设网站上进行，截止到9月23日。",
+   "en": "Voting is taking place on a special website and runs until September 23rd.",
+   "t": [82.09, 90.23]
+  },
+  {
+   "ja": "<ruby>国籍<rt>こくせき</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>なく、だれでも<ruby>1人<rt>ひとり</rt></ruby>1<ruby>回<rt>かい</rt></ruby>、<ruby>投票<rt>とうひょう</rt></ruby>することができます。",
+   "zh": "无论国籍，任何人都可以投一次票。",
+   "en": "Anyone, regardless of nationality, can vote once per person.",
+   "t": [90.93, 99.26]
+  },
+  {
+   "ja": "<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くの<ruby>票<rt>ひょう</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めたキャラクターが、<ruby>次<rt>つぎ</rt></ruby>の「Suicaの<ruby>顔<rt>かお</rt></ruby>」になります。",
+   "zh": "获得最多票数的角色将成为下一个「Suica的门面」。",
+   "en": "The character that receives the most votes will become the next \"face of Suica.\"",
+   "t": [99.96, 108.31]
+  },
+  {
+   "ja": "<ruby>結果<rt>けっか</rt></ruby>は、Suicaの<ruby>誕生<rt>たんじょう</rt></ruby>から25<ruby>年<rt>ねん</rt></ruby>になることしの11<ruby>月<rt>がつ</rt></ruby>18<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>されます。",
+   "zh": "结果将于今年11月18日、也就是Suica诞生25周年之日公布。",
+   "en": "The results will be announced on November 18th this year, 25 years after Suica was born.",
+   "t": [109.01, 119.21]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいキャラクターの<ruby>愛称<rt>あいしょう</rt></ruby>は、みんなからアイデアを<ruby>集<rt>あつ</rt></ruby>めて、<ruby>選考委員会<rt>せんこういいんかい</rt></ruby>が<ruby>決<rt>き</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "新角色的爱称将向大家征集创意，由评选委员会决定。",
+   "en": "The new character's nickname is set to be decided by a selection committee after gathering ideas from the public.",
+   "t": [119.91, 130.28]
+  },
+  {
+   "ja": "また、JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、ペンギンに<ruby>感謝<rt>かんしゃ</rt></ruby>するキャンペーン「ペンギンイヤーズ」を<ruby>行<rt>おこな</rt></ruby>います。",
+   "zh": "此外，JR东日本将开展感谢企鹅的活动「企鹅岁月（Penguin Years）」。",
+   "en": "JR East will also hold a campaign called \"Penguin Years\" to thank the penguin.",
+   "t": [130.98, 140.79]
+  },
+  {
+   "ja": "デジタルスタンプラリーやファンのためのイベント、<ruby>特別<rt>とくべつ</rt></ruby>なデザインの<ruby>電車<rt>でんしゃ</rt></ruby>などが<ruby>予定<rt>よてい</rt></ruby>されています。",
+   "zh": "还计划举办数字集章活动、粉丝活动以及特别涂装的列车等。",
+   "en": "A digital stamp rally, events for fans, specially designed trains, and more are planned.",
+   "t": [141.49, 151.33]
+  },
+  {
+   "ja": "そして、2027<ruby>年<rt>ねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>には、ペンギンの<ruby>卒業<rt>そつぎょう</rt></ruby>イベントが<ruby>開<rt>ひら</rt></ruby>かれる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "而且，2027年3月31日还将举办企鹅的毕业活动。",
+   "en": "And on March 31st, 2027, a graduation event for the penguin is scheduled to be held.",
+   "t": [152.03, 162.88]
+  }
+ ]
+}

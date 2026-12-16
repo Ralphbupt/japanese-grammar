@@ -1,0 +1,203 @@
+{
+ "id": "nh029",
+ "lv": "N3-N2",
+ "date": "2026-12-04",
+ "title": "ガソリン補助が縮小へ　目安は春先まで毎月5円ずつ上がる",
+ "zh": "日本汽油补贴开始缩减，基准价每月上调5日元",
+ "en": "Japan starts cutting gasoline subsidy, target price to rise 5 yen a month",
+ "words": [
+  ["補助", "ほじょ", "补贴，补助", "subsidy, assistance"],
+  ["抑える", "おさえる", "抑制，压低", "to hold down, keep in check"],
+  ["目安", "めやす", "标准，基准", "target, rough guide"],
+  ["段階的", "だんかいてき", "分阶段的，逐步的", "in stages, step by step"],
+  ["引き上げる", "ひきあげる", "提高，上调", "to raise (a price, a level)"],
+  ["負担", "ふたん", "负担", "burden, cost one bears"],
+  ["値引き", "ねびき", "打折，减价", "discount, price reduction"],
+  ["控える", "ひかえる", "控制，节制，避免", "to refrain from, cut back on"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "これまで、ガソリンの値段は、1リットル何円ほどになるようにしてきましたか。",
+   "170円ほどです。"
+  ],
+  [
+   "12月の間に、補助はあわせて何円分小さくなりますか。",
+   "5円分です。"
+  ],
+  [
+   "政府は、補助を減らす分のお金を、何に使いますか。",
+   "電気とガスの値引きを手厚くするために使います。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "ガソリンの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>抑<rt>おさ</rt></ruby>えるための<ruby>国<rt>くに</rt></ruby>の<ruby>補助<rt>ほじょ</rt></ruby>が、12<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>から<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>減<rt>へ</rt></ruby>らされています。",
+   "zh": "为抑制汽油价格而实施的国家补贴，从12月3日起正在逐步减少。",
+   "en": "The government subsidy that keeps gasoline prices down has been gradually reduced since December 3.",
+   "t": [14.11, 19.91]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>から、<ruby>中東<rt>ちゅうとう</rt></ruby>の<ruby>情勢<rt>じょうせい</rt></ruby>で<ruby>原油<rt>げんゆ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がったことを<ruby>受<rt>う</rt></ruby>けて、ガソリンへの<ruby>補助<rt>ほじょ</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けてきました。",
+   "zh": "政府自今年3月起，因中东局势导致原油价格上涨，一直对汽油提供补贴。",
+   "en": "Since March this year, the government has subsidized gasoline after the situation in the Middle East pushed up crude oil prices.",
+   "t": [20.91, 28.61]
+  },
+  {
+   "ja": "これまでは、レギュラーガソリン1リットルの<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、170<ruby>円<rt>えん</rt></ruby>ほどになるようにしてきました。",
+   "zh": "此前，政府一直让普通汽油每升的全国平均价格保持在170日元左右。",
+   "en": "Until now, it has kept the national average price of regular gasoline at about 170 yen a liter.",
+   "t": [29.41, 36.11]
+  },
+  {
+   "ja": "この<ruby>目安<rt>めやす</rt></ruby>を、<ruby>3日<rt>みっか</rt></ruby>に172<ruby>円<rt>えん</rt></ruby>、<ruby>10日<rt>とおか</rt></ruby>に174<ruby>円<rt>えん</rt></ruby>、<ruby>17日<rt>じゅうしちにち</rt></ruby>に175<ruby>円<rt>えん</rt></ruby>と、<ruby>段階的<rt>だんかいてき</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げます。",
+   "zh": "这一基准价将分阶段上调：3日为172日元，10日为174日元，17日为175日元。",
+   "en": "This target will be raised in stages: 172 yen on the 3rd, 174 yen on the 10th and 175 yen on the 17th.",
+   "t": [37.01, 45.91]
+  },
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に、あわせて5<ruby>円<rt>えん</rt></ruby><ruby>分<rt>ぶん</rt></ruby>、<ruby>補助<rt>ほじょ</rt></ruby>が<ruby>小<rt>ちい</rt></ruby>さくなります。",
+   "zh": "12月期间，补贴合计减少5日元。",
+   "en": "Over December, the subsidy will shrink by 5 yen in total.",
+   "t": [46.81, 50.51]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>春先<rt>はるさき</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて、<ruby>毎月<rt>まいつき</rt></ruby>5<ruby>円<rt>えん</rt></ruby>ずつ<ruby>目安<rt>めやす</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げることを<ruby>基本<rt>きほん</rt></ruby>にするとしています。",
+   "zh": "政府表示，到明年初春，基本上每月将基准价上调5日元。",
+   "en": "The government says its basic plan is to raise the target by 5 yen every month toward early spring.",
+   "t": [51.51, 57.21]
+  },
+  {
+   "ja": "<ruby>補助<rt>ほじょ</rt></ruby>をいつまで<ruby>続<rt>つづ</rt></ruby>けるかは、まだ<ruby>示<rt>しめ</rt></ruby>されていません。",
+   "zh": "补贴将持续到什么时候，目前尚未公布。",
+   "en": "It has not yet said how long the subsidy will continue.",
+   "t": [58.01, 61.21]
+  },
+  {
+   "ja": "<ruby>軽油<rt>けいゆ</rt></ruby>や<ruby>灯油<rt>とうゆ</rt></ruby>などへの<ruby>補助<rt>ほじょ</rt></ruby>も、<ruby>同<rt>おな</rt></ruby>じように<ruby>減<rt>へ</rt></ruby>らされます。",
+   "zh": "对柴油和煤油等的补贴也将同样减少。",
+   "en": "Subsidies for diesel, kerosene and other fuels will be cut in the same way.",
+   "t": [62.11, 65.31]
+  },
+  {
+   "ja": "<ruby>灯油<rt>とうゆ</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に1リットルあたり5<ruby>円<rt>えん</rt></ruby>、18リットルの<ruby>缶<rt>かん</rt></ruby>で<ruby>約<rt>やく</rt></ruby>90<ruby>円<rt>えん</rt></ruby>、<ruby>負担<rt>ふたん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "煤油在12月期间预计每升负担增加5日元，一桶18升约增加90日元。",
+   "en": "For kerosene, the cost is expected to rise by 5 yen a liter in December, or about 90 yen for an 18-liter can.",
+   "t": [66.31, 74.11]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>電気<rt>でんき</rt></ruby>とガスの<ruby>値引<rt>ねび</rt></ruby>きを<ruby>手厚<rt>てあつ</rt></ruby>くするために、<ruby>同<rt>おな</rt></ruby>じお<ruby>金<rt>かね</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うガソリンなどの<ruby>補助<rt>ほじょ</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らすと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "政府解释说，为了加大电费和燃气费的优惠力度，将减少使用同一笔资金的汽油等补贴。",
+   "en": "The government explains that it is cutting the gasoline and other fuel subsidies, which use the same money, to give bigger discounts on electricity and gas.",
+   "t": [74.91, 82.11]
+  },
+  {
+   "ja": "<ruby>電気<rt>でんき</rt></ruby>とガスの<ruby>値引<rt>ねび</rt></ruby>きは、12<ruby>月<rt>がつ</rt></ruby>から2<ruby>月<rt>がつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>分<rt>ぶん</rt></ruby>が<ruby>対象<rt>たいしょう</rt></ruby>です。",
+   "zh": "电费和燃气费的优惠，以12月至2月的使用量为对象。",
+   "en": "The electricity and gas discounts cover use from December to February.",
+   "t": [83.01, 86.91]
+  },
+  {
+   "ja": "<ruby>標準的<rt>ひょうじゅんてき</rt></ruby>な<ruby>家庭<rt>かてい</rt></ruby>では、3か<ruby>月<rt>げつ</rt></ruby>で<ruby>約<rt>やく</rt></ruby>7000<ruby>円<rt>えん</rt></ruby>、<ruby>負担<rt>ふたん</rt></ruby>が<ruby>軽<rt>かる</rt></ruby>くなるということです。",
+   "zh": "据说，标准家庭3个月的负担将减轻约7000日元。",
+   "en": "A typical household will reportedly pay about 7,000 yen less over the three months.",
+   "t": [87.81, 92.81]
+  },
+  {
+   "ja": "<ruby>鹿児島<rt>かごしま</rt></ruby><ruby>県<rt>けん</rt></ruby>のガソリンスタンドでは、「<ruby>仕事<rt>しごと</rt></ruby>で<ruby>車<rt>くるま</rt></ruby>に<ruby>乗<rt>の</rt></ruby>るから<ruby>困<rt>こま</rt></ruby>る」という<ruby>声<rt>こえ</rt></ruby>が<ruby>聞<rt>き</rt></ruby>かれました。",
+   "zh": "在鹿儿岛县的加油站，听到了“因为工作要开车，很困扰”的声音。",
+   "en": "At a gas station in Kagoshima Prefecture, one driver said, \"I drive for work, so this is a problem.\"",
+   "t": [93.91, 99.11]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、ガソリン<ruby>代<rt>だい</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がると<ruby>遠<rt>とお</rt></ruby>くへ<ruby>出<rt>で</rt></ruby>かけるのを<ruby>控<rt>ひか</rt></ruby>える<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いので、<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げへの<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>心配<rt>しんぱい</rt></ruby>しています。",
+   "zh": "店员担心，汽油费一上涨，很多人就会减少远行，从而影响销售额。",
+   "en": "Station staff worry about sales, because many people cut back on long trips when gasoline costs go up.",
+   "t": [99.91, 106.81]
+  },
+  {
+   "ja": "<ruby>車<rt>くるま</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>にとっては、<ruby>気<rt>き</rt></ruby>になるニュースですね。",
+   "zh": "对开车的人来说，这是一条让人在意的新闻。",
+   "en": "For people who drive, this is news to keep an eye on.",
+   "t": [109.12, 111.52]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>春<rt>はる</rt></ruby>から、ガソリンの<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>国<rt>くに</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>で170<ruby>円<rt>えん</rt></ruby>ほどに<ruby>抑<rt>おさ</rt></ruby>えられてきました。",
+   "zh": "从今年春天起，汽油价格一直靠国家的钱被压在170日元左右。",
+   "en": "Since this spring, gasoline prices have been held at about 170 yen with government money.",
+   "t": [112.52, 117.82]
+  },
+  {
+   "ja": "その<ruby>補助<rt>ほじょ</rt></ruby>が、12<ruby>月<rt>がつ</rt></ruby>から<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>小<rt>ちい</rt></ruby>さくなります。",
+   "zh": "这项补贴从12月起将一点点变小。",
+   "en": "That subsidy is getting smaller, little by little, from December.",
+   "t": [118.62, 122.02]
+  },
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby>だけで5<ruby>円<rt>えん</rt></ruby>。<ruby>春先<rt>はるさき</rt></ruby>まで<ruby>毎月<rt>まいつき</rt></ruby>5<ruby>円<rt>えん</rt></ruby>ずつとなると、<ruby>目安<rt>めやす</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>上<rt>あ</rt></ruby>がっていきます。",
+   "zh": "光12月就是5日元。如果到初春每月都上调5日元，基准价就会一点点往上涨。",
+   "en": "Five yen in December alone. If it is 5 yen a month until early spring, the target price will keep creeping up.",
+   "t": [123.02, 130.02]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、40リットル<ruby>入<rt>い</rt></ruby>れると、5<ruby>円<rt>えん</rt></ruby>の<ruby>違<rt>ちが</rt></ruby>いで200<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "比如说，加40升油，每升差5日元就是200日元。",
+   "en": "For example, if you put in 40 liters, a 5-yen difference comes to 200 yen.",
+   "t": [131.02, 134.92]
+  },
+  {
+   "ja": "<ruby>仕事<rt>しごと</rt></ruby>で<ruby>毎日<rt>まいにち</rt></ruby><ruby>車<rt>くるま</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>には、<ruby>小<rt>ちい</rt></ruby>さくない<ruby>金額<rt>きんがく</rt></ruby>です。",
+   "zh": "对每天因工作而开车的人来说，这可不是小数目。",
+   "en": "For people who use a car for work every day, that is not a small amount.",
+   "t": [135.82, 139.22]
+  },
+  {
+   "ja": "<ruby>灯油<rt>とうゆ</rt></ruby>も<ruby>同<rt>おな</rt></ruby>じです。<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>灯油<rt>とうゆ</rt></ruby>のストーブで<ruby>部屋<rt>へや</rt></ruby>を<ruby>暖<rt>あたた</rt></ruby>める<ruby>家<rt>いえ</rt></ruby>も<ruby>多<rt>おお</rt></ruby>いですね。",
+   "zh": "煤油也一样。冬天用煤油炉取暖的家庭也很多吧。",
+   "en": "Kerosene is the same. Many homes heat their rooms with kerosene heaters in winter.",
+   "t": [140.52, 145.02]
+  },
+  {
+   "ja": "18リットルの<ruby>缶<rt>かん</rt></ruby>で、<ruby>約<rt>やく</rt></ruby>90<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "一桶18升预计要涨约90日元。",
+   "en": "An 18-liter can is expected to cost about 90 yen more.",
+   "t": [146.12, 149.42]
+  },
+  {
+   "ja": "その<ruby>代<rt>か</rt></ruby>わりに、<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>電気<rt>でんき</rt></ruby>とガスの<ruby>値引<rt>ねび</rt></ruby>きを<ruby>手厚<rt>てあつ</rt></ruby>くします。",
+   "zh": "作为替代，政府将加大电费和燃气费的优惠。",
+   "en": "In return, the government will give bigger discounts on electricity and gas.",
+   "t": [150.62, 154.12]
+  },
+  {
+   "ja": "<ruby>電気<rt>でんき</rt></ruby>の<ruby>値引<rt>ねび</rt></ruby>きは、12<ruby>月<rt>がつ</rt></ruby>は1キロワット<ruby>時<rt>じ</rt></ruby>あたり1<ruby>円<rt>えん</rt></ruby>ですが、1<ruby>月<rt>がつ</rt></ruby>と2<ruby>月<rt>がつ</rt></ruby>は4.5<ruby>円<rt>えん</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えます。",
+   "zh": "电费优惠12月为每千瓦时1日元，1月和2月将增加到4.5日元。",
+   "en": "The electricity discount is 1 yen per kilowatt-hour in December, rising to 4.5 yen in January and February.",
+   "t": [155.02, 161.62]
+  },
+  {
+   "ja": "<ruby>標準的<rt>ひょうじゅんてき</rt></ruby>な<ruby>家庭<rt>かてい</rt></ruby>で、3か<ruby>月<rt>げつ</rt></ruby>で<ruby>約<rt>やく</rt></ruby>7000<ruby>円<rt>えん</rt></ruby>、<ruby>負担<rt>ふたん</rt></ruby>が<ruby>軽<rt>かる</rt></ruby>くなるということです。",
+   "zh": "据说标准家庭3个月负担可减轻约7000日元。",
+   "en": "A typical household will reportedly save about 7,000 yen over three months.",
+   "t": [162.52, 167.12]
+  },
+  {
+   "ja": "つまり、<ruby>国<rt>くに</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>道<rt>みち</rt></ruby>を、ガソリンから、<ruby>電気<rt>でんき</rt></ruby>とガスに<ruby>移<rt>うつ</rt></ruby>すということですね。",
+   "zh": "也就是说，把国家资金的用途，从汽油转向电和燃气。",
+   "en": "In other words, the government is moving its money from gasoline to electricity and gas.",
+   "t": [168.02, 173.42]
+  },
+  {
+   "ja": "<ruby>車<rt>くるま</rt></ruby>をよく<ruby>使<rt>つか</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>と、あまり<ruby>使<rt>つか</rt></ruby>わない<ruby>人<rt>ひと</rt></ruby>では、<ruby>感<rt>かん</rt></ruby>じ<ruby>方<rt>かた</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>うかもしれません。",
+   "zh": "经常开车的人和不怎么开车的人，感受可能不一样。",
+   "en": "People who drive a lot and people who rarely drive may feel differently about this.",
+   "t": [174.62, 179.12]
+  },
+  {
+   "ja": "<ruby>補助<rt>ほじょ</rt></ruby>をいつまで<ruby>続<rt>つづ</rt></ruby>けるかは、まだ<ruby>示<rt>しめ</rt></ruby>されていません。これからの<ruby>値段<rt>ねだん</rt></ruby>にも<ruby>注目<rt>ちゅうもく</rt></ruby>です。",
+   "zh": "补贴会持续到什么时候还没有公布。今后的价格也值得关注。",
+   "en": "How long the subsidy will last has not been announced yet. Watch where prices go from here.",
+   "t": [180.22, 185.02]
+  }
+ ]
+}

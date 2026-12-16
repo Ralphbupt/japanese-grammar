@@ -1,0 +1,93 @@
+{
+ "id": "ep153",
+ "lv": "N5-N4",
+ "date": "2026-09-10",
+ "title": "東海道新幹線に新しい豪華シート「スプリームクラス」",
+ "zh": "东海道新干线推出豪华新座席“Supreme Class”",
+ "en": "Tokaido Shinkansen adds new luxury Supreme Class seats",
+ "words": [
+  ["新幹線", "しんかんせん", "新干线", "bullet train; shinkansen"],
+  ["特別", "とくべつ", "特别", "special"],
+  ["シート", "シート", "座椅", "seat (train seat)"],
+  ["名前", "なまえ", "名字", "name"],
+  ["駅", "えき", "车站", "station"],
+  ["イベント", "イベント", "活动", "event"],
+  ["開く", "ひらく", "打开；举办", "to open; to hold (an event)"],
+  ["個室", "こしつ", "单间；包间", "private room"],
+  ["半個室", "はんこしつ", "半包间", "semi-private room"],
+  ["号車", "ごうしゃ", "（第几号）车厢", "car number (of a train)"],
+  ["席", "せき", "座位", "seat"],
+  ["壁", "かべ", "墙壁", "wall"],
+  ["静か", "しずか", "安静", "quiet"],
+  ["休む", "やすむ", "休息", "to rest"],
+  ["広い", "ひろい", "宽敞的", "spacious; wide"],
+  ["伸ばす", "のばす", "伸展", "to stretch (out)"],
+  ["明かり", "あかり", "灯光", "light; lamp"],
+  ["エアコン", "エアコン", "空调", "air conditioner"],
+  ["変える", "かえる", "改变；调整", "to change (something)"],
+  ["飲み物", "のみもの", "饮料", "drink"],
+  ["お菓子", "おかし", "点心；零食", "sweets; snacks"],
+  ["値段", "ねだん", "价格", "price"],
+  ["来年度", "らいねんど", "下一年度", "next fiscal year"],
+  ["予定", "よてい", "预定；计划", "plan; schedule"],
+  ["人気", "にんき", "受欢迎", "popular"],
+  ["予約", "よやく", "预约", "reservation"],
+  ["いっぱい", "いっぱい", "满", "full"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>特別<rt>とくべつ</rt></ruby>なシートができます。<ruby>名前<rt>なまえ</rt></ruby>は「スプリームクラス」です。",
+   "zh": "东海道新干线将推出新的特别座椅，名字叫“Supreme Class（至尊舱）”。",
+   "en": "A new special seat is coming to the Tokaido Shinkansen. It is called \"Supreme Class.\"",
+   "t": [19.26, 30.59]
+  },
+  {
+   "ja": "JR<ruby>東海<rt>とうかい</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、<ruby>東京駅<rt>とうきょうえき</rt></ruby>で、<ruby>新<rt>あたら</rt></ruby>しいシートを<ruby>見<rt>み</rt></ruby>ることができるイベントを<ruby>開<rt>ひら</rt></ruby>いています。",
+   "zh": "JR东海从9月1日起在东京站举办可以参观新座椅的活动。",
+   "en": "Since September 1st, JR Central has been holding an event at Tokyo Station where people can see the new seats.",
+   "t": [31.29, 43.22]
+  },
+  {
+   "ja": "スプリームクラスには、<ruby>二<rt>ふた</rt></ruby>つのタイプがあります。<ruby>個室<rt>こしつ</rt></ruby>の「キャビン」と、<ruby>半<rt>はん</rt></ruby><ruby>個室<rt>こしつ</rt></ruby>の「シート」です。",
+   "zh": "至尊舱有两种类型：全包间的“Cabin”和半包间的“Seat”。",
+   "en": "Supreme Class comes in two types: the private-room \"Cabin\" and the semi-private \"Seat.\"",
+   "t": [43.92, 55.03]
+  },
+  {
+   "ja": "<ruby>半<rt>はん</rt></ruby><ruby>個室<rt>こしつ</rt></ruby>の「シート」は、10<ruby>号車<rt>ごうしゃ</rt></ruby>に、6<ruby>席<rt>せき</rt></ruby>だけあります。",
+   "zh": "半包间座椅只有6个，全部位于10号车厢。",
+   "en": "The semi-private \"Seat\" has only 6 seats, in Car 10.",
+   "t": [55.73, 62.76]
+  },
+  {
+   "ja": "<ruby>席<rt>せき</rt></ruby>のまわりには、<ruby>大<rt>おお</rt></ruby>きな<ruby>壁<rt>かべ</rt></ruby>があります。<ruby>静<rt>しず</rt></ruby>かに、ゆっくり<ruby>休<rt>やす</rt></ruby>むことができます。",
+   "zh": "座位四周有高大的隔板，可以安静、悠闲地休息。",
+   "en": "There are large walls around the seats. Passengers can rest quietly and comfortably.",
+   "t": [63.46, 73.57]
+  },
+  {
+   "ja": "<ruby>席<rt>せき</rt></ruby>はとても<ruby>広<rt>ひろ</rt></ruby>いです。<ruby>足<rt>あし</rt></ruby>を<ruby>伸<rt>の</rt></ruby>ばして、<ruby>座<rt>すわ</rt></ruby>ることができます。",
+   "zh": "座位非常宽敞，可以伸直双腿坐着。",
+   "en": "The seats are very spacious. You can sit with your legs stretched out.",
+   "t": [74.27, 82.64]
+  },
+  {
+   "ja": "タブレットで、<ruby>明<rt>あ</rt></ruby>かりやエアコンを、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>変<rt>か</rt></ruby>えることができます。<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>やお<ruby>菓子<rt>かし</rt></ruby>のサービスもあります。",
+   "zh": "可以用平板电脑自己调节灯光和空调，还有饮料和点心服务。",
+   "en": "You can adjust the lighting and air conditioning yourself with a tablet. There is also a drink and snack service.",
+   "t": [83.34, 95.01]
+  },
+  {
+   "ja": "<ruby>個室<rt>こしつ</rt></ruby>の「キャビン」は、<ruby>今年<rt>ことし</rt></ruby>の10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>新大阪<rt>しんおおさか</rt></ruby>まで、<ruby>値段<rt>ねだん</rt></ruby>は4<ruby>万<rt>まん</rt></ruby>2100<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "全包间“Cabin”将于今年10月1日启用。东京到新大阪的价格是42,100日元。",
+   "en": "The private-room \"Cabin\" will start on October 1st this year. The price from Tokyo to Shin-Osaka is 42,100 yen.",
+   "t": [95.71, 109.96]
+  },
+  {
+   "ja": "<ruby>半<rt>はん</rt></ruby><ruby>個室<rt>こしつ</rt></ruby>の「シート」は、<ruby>来年度<rt>らいねんど</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まる<ruby>予定<rt>よてい</rt></ruby>です。イベントは<ruby>人気<rt>にんき</rt></ruby>で、<ruby>予約<rt>よやく</rt></ruby>はすぐにいっぱいになりました。",
+   "zh": "半包间座椅预定于下一年度启用。体验活动很受欢迎，预约很快就满了。",
+   "en": "The semi-private \"Seat\" is scheduled to start next fiscal year. The event was popular, and reservations filled up quickly.",
+   "t": [110.66, 123.17]
+  }
+ ]
+}

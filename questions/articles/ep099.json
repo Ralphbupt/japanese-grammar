@@ -1,0 +1,118 @@
+{
+ "id": "ep099",
+ "lv": "N4-N3",
+ "date": "2026-08-04",
+ "title": "日産自動車の決算、2年ぶりに黒字転換",
+ "zh": "日产汽车财报2年来首次扭亏为盈",
+ "en": "Nissan returns to profit for first time in 2 years",
+ "words": [
+  ["決算", "けっさん", "财务结算；财报", "financial results; settlement of accounts"],
+  ["黒字", "くろじ", "盈余；黑字", "surplus; in the black"],
+  ["赤字", "あかじ", "亏损；赤字", "deficit; in the red"],
+  ["黒字転換", "くろじてんかん", "扭亏为盈", "return to profitability"],
+  ["不振", "ふしん", "低迷；不振", "slump; poor performance"],
+  ["経営", "けいえい", "经营", "management; running a business"],
+  ["売り上げ", "うりあげ", "销售额", "sales; revenue"],
+  ["営業利益", "えいぎょうりえき", "营业利润", "operating profit"],
+  ["構造改革", "こうぞうかいかく", "结构改革", "structural reform"],
+  ["関税", "かんぜい", "关税", "tariff; customs duty"],
+  ["負担", "ふたん", "负担", "burden"],
+  ["円安", "えんやす", "日元贬值", "weak yen"],
+  ["押し上げる", "おしあげる", "推高", "to push up"],
+  ["販売台数", "はんばいだいすう", "销售数量", "number of vehicles sold"],
+  ["電気自動車", "でんきじどうしゃ", "电动汽车", "electric vehicle"],
+  ["好調", "こうちょう", "势头良好", "strong; doing well"],
+  ["見通し", "みとおし", "前景；预测", "outlook; forecast"],
+  ["引き下げる", "ひきさげる", "下调", "to lower; to cut (a figure)"],
+  ["需要", "じゅよう", "需求", "demand"],
+  ["情勢", "じょうせい", "局势", "situation; state of affairs"],
+  ["混乱", "こんらん", "混乱", "turmoil; confusion"],
+  ["立て直し", "たてなおし", "重振；重建", "rebuilding; turnaround"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>自動車<rt>じどうしゃ</rt></ruby>メーカーの<ruby>日産自動車<rt>にっさんじどうしゃ</rt></ruby>は<ruby>3日<rt>みっか</rt></ruby>、<ruby>今年<rt>ことし</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から6<ruby>月<rt>がつ</rt></ruby>までの3か<ruby>月間<rt>げつかん</rt></ruby>の<ruby>決算<rt>けっさん</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "汽车制造商日产汽车于3日公布了今年4月至6月三个月的财报。",
+   "en": "The automaker Nissan Motor announced on the 3rd its financial results for the three months from April to June this year.",
+   "t": [21.42, 32.82]
+  },
+  {
+   "ja": "<ruby>決算<rt>けっさん</rt></ruby>の<ruby>説明会<rt>せつめいかい</rt></ruby>は、<ruby>横浜市<rt>よこはまし</rt></ruby>にある<ruby>日産<rt>にっさん</rt></ruby>のグローバル<ruby>本社<rt>ほんしゃ</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "财报说明会在位于横滨市的日产全球总部举行。",
+   "en": "The briefing on the results was held at Nissan's global headquarters in Yokohama.",
+   "t": [33.52, 42.09]
+  },
+  {
+   "ja": "<ruby>最終的<rt>さいしゅうてき</rt></ruby>な<ruby>利益<rt>りえき</rt></ruby>は37<ruby>億円<rt>おくえん</rt></ruby>の<ruby>黒字<rt>くろじ</rt></ruby>で、2<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>黒字<rt>くろじ</rt></ruby><ruby>転換<rt>てんかん</rt></ruby>となりました。",
+   "zh": "最终利润为37亿日元的盈余，实现了两年来首次扭亏为盈。",
+   "en": "Net profit was 3.7 billion yen, a return to profit for the first time in two years.",
+   "t": [42.79, 52.2]
+  },
+  {
+   "ja": "<ruby>日産<rt>にっさん</rt></ruby>はこれまで、<ruby>販売<rt>はんばい</rt></ruby>の<ruby>不振<rt>ふしん</rt></ruby>などで<ruby>赤字<rt>あかじ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>き、<ruby>厳<rt>きび</rt></ruby>しい<ruby>経営<rt>けいえい</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>でした。",
+   "zh": "日产此前因销售低迷等原因持续亏损，经营状况严峻。",
+   "en": "Until now, Nissan had been in a difficult business situation, with continued losses due to weak sales and other factors.",
+   "t": [52.9, 62.67]
+  },
+  {
+   "ja": "<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げは2<ruby>兆<rt>ちょう</rt></ruby>9600<ruby>億円<rt>おくえん</rt></ruby>あまりで、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>時期<rt>じき</rt></ruby>より9.5%<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "销售额超过2万9600亿日元，比去年同期增长9.5%。",
+   "en": "Sales were a little over 2.96 trillion yen, up 9.5% from the same period last year.",
+   "t": [63.37, 73.81]
+  },
+  {
+   "ja": "<ruby>本業<rt>ほんぎょう</rt></ruby>のもうけを<ruby>示<rt>しめ</rt></ruby>す<ruby>営業利益<rt>えいぎょうりえき</rt></ruby>も、778<ruby>億円<rt>おくえん</rt></ruby>の<ruby>黒字<rt>くろじ</rt></ruby>となりました。",
+   "zh": "显示主营业务盈利的营业利润也实现了778亿日元的盈余。",
+   "en": "Operating profit, which shows earnings from the core business, was also 77.8 billion yen in the black.",
+   "t": [74.51, 83.6]
+  },
+  {
+   "ja": "<ruby>黒字<rt>くろじ</rt></ruby>になった<ruby>大<rt>おお</rt></ruby>きな<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>工場<rt>こうじょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らすなどの「<ruby>構造<rt>こうぞう</rt></ruby><ruby>改革<rt>かいかく</rt></ruby>」で、コストを<ruby>大<rt>おお</rt></ruby>きく<ruby>下<rt>さ</rt></ruby>げたことです。",
+   "zh": "实现盈利的主要原因是通过削减工厂等\"结构改革\"大幅降低了成本。",
+   "en": "A major reason for the profit was that it greatly cut costs through \"restructuring,\" such as reducing factories.",
+   "t": [84.3, 95.27]
+  },
+  {
+   "ja": "また、アメリカの<ruby>関税<rt>かんぜい</rt></ruby>の<ruby>負担<rt>ふたん</rt></ruby>が<ruby>軽<rt>かる</rt></ruby>くなったことや、<ruby>円安<rt>えんやす</rt></ruby>も、<ruby>利益<rt>りえき</rt></ruby>を<ruby>押<rt>お</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げました。",
+   "zh": "此外，美国关税负担的减轻和日元贬值也推高了利润。",
+   "en": "In addition, a lighter burden from U.S. tariffs and the weak yen also boosted profits.",
+   "t": [95.97, 105.74]
+  },
+  {
+   "ja": "<ruby>世界全体<rt>せかいぜんたい</rt></ruby>での<ruby>販売台数<rt>はんばいだいすう</rt></ruby>は、70<ruby>万<rt>まん</rt></ruby>1000<ruby>台<rt>だい</rt></ruby>でした。",
+   "zh": "全球销量为70万1000辆。",
+   "en": "The number of vehicles sold worldwide was 701,000.",
+   "t": [106.44, 113.69]
+  },
+  {
+   "ja": "<ruby>中国<rt>ちゅうごく</rt></ruby>では、<ruby>電気自動車<rt>でんきじどうしゃ</rt></ruby>などの「<ruby>新<rt>しん</rt></ruby>エネルギー<ruby>車<rt>しゃ</rt></ruby>」の<ruby>販売<rt>はんばい</rt></ruby>が<ruby>好調<rt>こうちょう</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>時期<rt>じき</rt></ruby>より7.2%<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "在中国，电动汽车等\"新能源车\"销售强劲，比去年同期增长7.2%。",
+   "en": "In China, sales of \"new energy vehicles,\" such as electric vehicles, were strong, rising 7.2% from the same period last year.",
+   "t": [114.39, 127.35]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>でも、<ruby>新型<rt>しんがた</rt></ruby>の「キックス」が<ruby>人気<rt>にんき</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>め、<ruby>販売<rt>はんばい</rt></ruby>は1.3%<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "在日本，新款\"Kicks\"也很受欢迎，销量增长1.3%。",
+   "en": "In Japan, too, the new \"Kicks\" became popular, and sales rose 1.3%.",
+   "t": [128.05, 137.98]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>日産<rt>にっさん</rt></ruby>は、<ruby>今年度<rt>こんねんど</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>での<ruby>販売台数<rt>はんばいだいすう</rt></ruby>の<ruby>見通<rt>みとお</rt></ruby>しを、15<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby><ruby>引<rt>ひ</rt></ruby>き<ruby>下<rt>さ</rt></ruby>げました。",
+   "zh": "另一方面，日产将本年度全球销量预期下调了15万辆。",
+   "en": "On the other hand, Nissan lowered its forecast for worldwide sales this fiscal year by 150,000 vehicles.",
+   "t": [138.68, 149.34]
+  },
+  {
+   "ja": "<ruby>中国<rt>ちゅうごく</rt></ruby>での<ruby>需要<rt>じゅよう</rt></ruby>の<ruby>減少<rt>げんしょう</rt></ruby>や、<ruby>中東情勢<rt>ちゅうとうじょうせい</rt></ruby>の<ruby>混乱<rt>こんらん</rt></ruby>を<ruby>見込<rt>みこ</rt></ruby>んでいるためです。",
+   "zh": "这是因为预计中国需求减少以及中东局势混乱。",
+   "en": "This is because it expects lower demand in China and turmoil in the Middle East.",
+   "t": [150.04, 158.54]
+  },
+  {
+   "ja": "2<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>黒字<rt>くろじ</rt></ruby>となりましたが、<ruby>通期<rt>つうき</rt></ruby>の<ruby>見通<rt>みとお</rt></ruby>しは<ruby>厳<rt>きび</rt></ruby>しく、<ruby>経営<rt>けいえい</rt></ruby>の<ruby>立<rt>た</rt></ruby>て<ruby>直<rt>なお</rt></ruby>しは、これからも<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "虽然实现了两年来的首次盈利，但全年前景依然严峻，经营重整仍将继续。",
+   "en": "It returned to profit for the first time in two years, but the full-year outlook is tough, and the effort to rebuild the business will continue.",
+   "t": [159.24, 170.56]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "id": "ep154",
+ "lv": "N4-N3",
+ "date": "2026-09-10",
+ "title": "サムスン電子、横浜に半導体の研究拠点を開所",
+ "zh": "三星电子在横滨设立半导体研发基地",
+ "en": "Samsung Electronics opens chip research center in Yokohama",
+ "words": [
+  ["半導体", "はんどうたい", "半导体", "semiconductor"],
+  ["大手", "おおて", "大企业，龙头企业", "major company; leading firm"],
+  ["拠点", "きょてん", "据点，基地", "base; hub"],
+  ["開所式", "かいしょしき", "开业典礼，落成仪式", "opening ceremony"],
+  ["複数", "ふくすう", "多个，复数", "multiple; several"],
+  ["製品", "せいひん", "产品", "product"],
+  ["段階", "だんかい", "阶段", "stage; step"],
+  ["性能", "せいのう", "性能", "performance"],
+  ["需要", "じゅよう", "需求", "demand"],
+  ["左右する", "さゆうする", "左右，决定", "to determine; to have a big influence on"],
+  ["投資", "とうし", "投资", "investment"],
+  ["補助", "ほじょ", "补助，补贴", "subsidy; assistance"],
+  ["材料", "ざいりょう", "材料", "material"],
+  ["製造装置", "せいぞうそうち", "制造设备", "manufacturing equipment"],
+  ["協力", "きょうりょく", "合作，协力", "cooperation"],
+  ["優秀", "ゆうしゅう", "优秀", "excellent; talented"],
+  ["技術者", "ぎじゅつしゃ", "技术人员，工程师", "engineer"],
+  ["競争", "きょうそう", "竞争", "competition"],
+  ["注目", "ちゅうもく", "关注，瞩目", "attention"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>韓国<rt>かんこく</rt></ruby>の<ruby>半導体<rt>はんどうたい</rt></ruby><ruby>大手<rt>おおて</rt></ruby>、サムスン<ruby>電子<rt>でんし</rt></ruby>は<ruby>8日<rt>ようか</rt></ruby>、<ruby>横浜市<rt>よこはまし</rt></ruby>に<ruby>作<rt>つく</rt></ruby>った<ruby>半導体<rt>はんどうたい</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby><ruby>拠点<rt>きょてん</rt></ruby>の<ruby>開所式<rt>かいしょしき</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>いました。",
+   "zh": "韩国半导体巨头三星电子8日为其在横滨市设立的半导体研究基地举行了开业典礼。",
+   "en": "On the 8th, South Korean semiconductor giant Samsung Electronics held an opening ceremony for a semiconductor research center it built in Yokohama City.",
+   "t": [23.37, 36.45]
+  },
+  {
+   "ja": "<ruby>研究<rt>けんきゅう</rt></ruby><ruby>拠点<rt>きょてん</rt></ruby>は、<ruby>横浜市<rt>よこはまし</rt></ruby>の「みなとみらい」<ruby>地区<rt>ちく</rt></ruby>にあり、ことしから<ruby>本格的<rt>ほんかくてき</rt></ruby>に<ruby>動<rt>うご</rt></ruby>き<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "研究基地位于横滨市的「港未来」地区，今年开始正式投入运营。",
+   "en": "The research center is located in the \"Minato Mirai\" district of Yokohama and began full operations this year.",
+   "t": [37.15, 47.76]
+  },
+  {
+   "ja": "この<ruby>拠点<rt>きょてん</rt></ruby>では、<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>半導体<rt>はんどうたい</rt></ruby>チップを<ruby>一<rt>ひと</rt></ruby>つにまとめて<ruby>製品<rt>せいひん</rt></ruby>にする「パッケージ」という<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>研究<rt>けんきゅう</rt></ruby>します。",
+   "zh": "该基地将研究把多个半导体芯片整合为一个产品的「封装」技术。",
+   "en": "At this center, the company will research a technology called \"packaging,\" which combines multiple semiconductor chips into one product.",
+   "t": [48.46, 60.84]
+  },
+  {
+   "ja": "パッケージは、<ruby>半導体<rt>はんどうたい</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>の<ruby>最後<rt>さいご</rt></ruby>の<ruby>段階<rt>だんかい</rt></ruby>で、「<ruby>後工程<rt>あとこうてい</rt></ruby>」とも<ruby>呼<rt>よ</rt></ruby>ばれています。",
+   "zh": "封装是半导体制造的最后阶段，也被称为「后道工序」。",
+   "en": "Packaging is the final stage of semiconductor manufacturing and is also called the \"back-end process.\"",
+   "t": [61.54, 71.48]
+  },
+  {
+   "ja": "<ruby>人工知能<rt>じんこうちのう</rt></ruby>、AIの<ruby>広<rt>ひろ</rt></ruby>がりで、<ruby>性能<rt>せいのう</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>半導体<rt>はんどうたい</rt></ruby>の<ruby>需要<rt>じゅよう</rt></ruby>が<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>高<rt>たか</rt></ruby>まっています。",
+   "zh": "随着人工智能（AI）的普及，高性能半导体的需求在全世界不断增长。",
+   "en": "With the spread of AI, artificial intelligence, demand for high-performance semiconductors is rising around the world.",
+   "t": [72.18, 82.64]
+  },
+  {
+   "ja": "AI<ruby>向<rt>む</rt></ruby>けの<ruby>半導体<rt>はんどうたい</rt></ruby>では、このパッケージの<ruby>技術<rt>ぎじゅつ</rt></ruby>が、<ruby>性能<rt>せいのう</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きく<ruby>左右<rt>さゆう</rt></ruby>すると<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说在AI芯片领域，封装技术在很大程度上决定着性能。",
+   "en": "For AI semiconductors, this packaging technology is said to greatly affect performance.",
+   "t": [83.34, 93.97]
+  },
+  {
+   "ja": "サムスン<ruby>電子<rt>でんし</rt></ruby>は、2024<ruby>年<rt>ねん</rt></ruby>からの5<ruby>年間<rt>ねんかん</rt></ruby>で、この<ruby>拠点<rt>きょてん</rt></ruby>におよそ400<ruby>億円<rt>おくえん</rt></ruby>を<ruby>投資<rt>とうし</rt></ruby>する<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "三星电子计划从2024年起的5年间向该基地投资约400亿日元。",
+   "en": "Samsung Electronics plans to invest about 40 billion yen in this center over 5 years starting in 2024.",
+   "t": [94.67, 106.72]
+  },
+  {
+   "ja": "このうち、<ruby>日本政府<rt>にほんせいふ</rt></ruby>が<ruby>最大<rt>さいだい</rt></ruby>200<ruby>億円<rt>おくえん</rt></ruby>、<ruby>横浜市<rt>よこはまし</rt></ruby>が25<ruby>億円<rt>おくえん</rt></ruby>を<ruby>補助<rt>ほじょ</rt></ruby>します。",
+   "zh": "其中，日本政府将补助最多200亿日元，横滨市补助25亿日元。",
+   "en": "Of this, the Japanese government will provide subsidies of up to 20 billion yen, and Yokohama City 2.5 billion yen.",
+   "t": [107.42, 117.12]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>には、<ruby>半導体<rt>はんどうたい</rt></ruby>の<ruby>材料<rt>ざいりょう</rt></ruby>や<ruby>製造<rt>せいぞう</rt></ruby><ruby>装置<rt>そうち</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>い<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くあります。",
+   "zh": "日本有很多在半导体材料和制造设备方面实力雄厚的公司。",
+   "en": "Japan has many companies that are strong in semiconductor materials and manufacturing equipment.",
+   "t": [117.82, 126.53]
+  },
+  {
+   "ja": "サムスン<ruby>電子<rt>でんし</rt></ruby>は、こうした<ruby>日本<rt>にほん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>と<ruby>協力<rt>きょうりょく</rt></ruby>して、<ruby>新<rt>あたら</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>の<ruby>開発<rt>かいはつ</rt></ruby>を<ruby>速<rt>はや</rt></ruby>く<ruby>進<rt>すす</rt></ruby>めたい<ruby>考<rt>かんが</rt></ruby>えです。",
+   "zh": "三星电子希望与这些日本公司合作，加快新技术的开发。",
+   "en": "Samsung Electronics wants to work with these Japanese companies to speed up the development of new technologies.",
+   "t": [127.23, 139.11]
+  },
+  {
+   "ja": "また、<ruby>横浜<rt>よこはま</rt></ruby>のまわりには<ruby>半導体<rt>はんどうたい</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっていて、<ruby>優秀<rt>ゆうしゅう</rt></ruby>な<ruby>技術者<rt>ぎじゅつしゃ</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めやすいことも、この<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んだ<ruby>理由<rt>りゆう</rt></ruby>です。",
+   "zh": "此外，横滨周边聚集着许多半导体相关企业，容易招募优秀的技术人员，这也是选址于此的原因。",
+   "en": "Another reason for choosing this location is that many semiconductor-related companies are clustered around Yokohama, making it easy to recruit talented engineers.",
+   "t": [139.81, 154.81]
+  },
+  {
+   "ja": "<ruby>8日<rt>ようか</rt></ruby>の<ruby>開所式<rt>かいしょしき</rt></ruby>には、サムスン<ruby>電子<rt>でんし</rt></ruby>の<ruby>半導体<rt>はんどうたい</rt></ruby><ruby>部門<rt>ぶもん</rt></ruby>のトップなどが<ruby>参加<rt>さんか</rt></ruby>し、テープカットで<ruby>完成<rt>かんせい</rt></ruby>を<ruby>祝<rt>いわ</rt></ruby>いました。",
+   "zh": "在8日的开业典礼上，三星电子半导体部门的负责人等出席，并以剪彩庆祝落成。",
+   "en": "At the opening ceremony on the 8th, the head of Samsung Electronics' semiconductor division and others attended and celebrated the completion with a ribbon cutting.",
+   "t": [155.51, 167.41]
+  },
+  {
+   "ja": "<ruby>半導体<rt>はんどうたい</rt></ruby>をめぐる<ruby>世界<rt>せかい</rt></ruby>の<ruby>競争<rt>きょうそう</rt></ruby>が<ruby>厳<rt>きび</rt></ruby>しくなる<ruby>中<rt>なか</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>と<ruby>韓国<rt>かんこく</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>協力<rt>きょうりょく</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>として、<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
+   "zh": "在围绕半导体的全球竞争日益激烈之际，这作为日韩合作的新形式而备受关注。",
+   "en": "As global competition over semiconductors becomes fiercer, it is drawing attention as a new form of cooperation between Japan and South Korea.",
+   "t": [168.11, 180.81]
+  }
+ ]
+}

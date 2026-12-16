@@ -1,0 +1,113 @@
+{
+ "id": "ep226",
+ "lv": "N4-N3",
+ "date": "2026-10-16",
+ "title": "バーガーキングのアプリ、会員情報1118万件が漏えい",
+ "zh": "汉堡王App泄露1118万条会员信息",
+ "en": "Burger King app leaks data of 11.18 million members",
+ "words": [
+  ["経営する", "けいえいする", "经营", "to run (a business)"],
+  ["公式", "こうしき", "官方，正式", "official"],
+  ["会員", "かいいん", "会员", "member"],
+  ["漏れる", "もれる", "泄露，漏出", "to leak"],
+  ["含む", "ふくむ", "包含", "to include"],
+  ["管理する", "かんりする", "管理", "to manage"],
+  ["不正", "ふせい", "不正当，非法", "illegal, improper"],
+  ["止める", "とめる", "停止，阻止", "to stop"],
+  ["保存する", "ほぞんする", "保存", "to save, to store"],
+  ["確認する", "かくにんする", "确认", "to confirm"],
+  ["被害", "ひがい", "损害，受害", "damage, harm"],
+  ["報告する", "ほうこくする", "报告", "to report"],
+  ["原因", "げんいん", "原因", "cause"],
+  ["怪しい", "あやしい", "可疑的", "suspicious"],
+  ["呼びかける", "よびかける", "呼吁", "to call on, to appeal"],
+  ["順番に", "じゅんばんに", "依次，按顺序", "in order, one by one"],
+  ["相次ぐ", "あいつぐ", "接连发生", "to happen one after another"]
+ ],
+ "s": [
+  {
+   "ja": "ハンバーガーの<ruby>店<rt>みせ</rt></ruby>「バーガーキング」を<ruby>日本<rt>にっぽん</rt></ruby>で<ruby>経営<rt>けいえい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>が、10<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>問題<rt>もんだい</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "“汉堡王”在日本的运营公司于10月15日公布了一个重大问题。",
+   "en": "The company that runs the hamburger chain \"Burger King\" in Japan announced a serious problem on October 15.",
+   "t": [17.63, 29.7]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>公式<rt>こうしき</rt></ruby>アプリの<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が、<ruby>外<rt>そと</rt></ruby>に<ruby>漏<rt>も</rt></ruby>れてしまったということです。",
+   "zh": "该公司官方应用的会员信息泄露了。",
+   "en": "It said that information about members of the company's official app had been leaked.",
+   "t": [30.4, 38.78]
+  },
+  {
+   "ja": "<ruby>漏<rt>も</rt></ruby>れた<ruby>情報<rt>じょうほう</rt></ruby>は、およそ1118<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>です。",
+   "zh": "泄露的信息约有1118万条。",
+   "en": "About 11.18 million records of information were leaked.",
+   "t": [39.48, 46.22]
+  },
+  {
+   "ja": "<ruby>会員<rt>かいいん</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>やメールアドレス、<ruby>電話番号<rt>でんわばんごう</rt></ruby>、<ruby>生年月日<rt>せいねんがっぴ</rt></ruby>、<ruby>性別<rt>せいべつ</rt></ruby>などが<ruby>含<rt>ふく</rt></ruby>まれていました。",
+   "zh": "其中包括会员的姓名、电子邮箱、电话号码、出生日期、性别等。",
+   "en": "They included members' names, email addresses, phone numbers, dates of birth, genders, and more.",
+   "t": [46.92, 57.15]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>によると、10<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>から<ruby>7日<rt>なのか</rt></ruby>にかけて、<ruby>誰<rt>だれ</rt></ruby>かが<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>管理<rt>かんり</rt></ruby>するシステムに<ruby>不正<rt>ふせい</rt></ruby>にアクセスしました。",
+   "zh": "据公司称，10月2日至7日期间，有人非法访问了管理会员信息的系统。",
+   "en": "According to the company, someone illegally accessed the system that manages member information between October 2 and 7.",
+   "t": [57.85, 70.28]
+  },
+  {
+   "ja": "<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたことは、10<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>にわかりました。",
+   "zh": "信息泄露是在10月13日发现的。",
+   "en": "The leak was discovered on October 13.",
+   "t": [70.98, 77.58]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>はすぐに、そのアクセスを<ruby>止<rt>と</rt></ruby>めました。",
+   "zh": "公司立即阻断了该访问。",
+   "en": "The company immediately stopped that access.",
+   "t": [78.28, 83.51]
+  },
+  {
+   "ja": "アプリではクレジットカードの<ruby>番号<rt>ばんごう</rt></ruby>を<ruby>保存<rt>ほぞん</rt></ruby>していなかったため、カードの<ruby>番号<rt>ばんごう</rt></ruby>は<ruby>漏<rt>も</rt></ruby>れていないということです。",
+   "zh": "由于应用没有保存信用卡号码，所以卡号没有泄露。",
+   "en": "Because the app did not store credit card numbers, card numbers were not leaked.",
+   "t": [84.21, 94.58]
+  },
+  {
+   "ja": "ログインのパスワードが<ruby>漏<rt>も</rt></ruby>れたことも、<ruby>確認<rt>かくにん</rt></ruby>されていません。",
+   "zh": "也没有确认到登录密码泄露。",
+   "en": "It has also not been confirmed that any login passwords were leaked.",
+   "t": [95.28, 101.66]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>のところ、<ruby>漏<rt>も</rt></ruby>れた<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いことに<ruby>使<rt>つか</rt></ruby>われたという<ruby>被害<rt>ひがい</rt></ruby>は<ruby>見<rt>み</rt></ruby>つかっていません。",
+   "zh": "目前还没有发现泄露的信息被滥用的损失。",
+   "en": "So far, no damage from the leaked information being misused has been found.",
+   "t": [102.36, 110.98]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>国<rt>くに</rt></ruby>の<ruby>個人情報<rt>こじんじょうほう</rt></ruby><ruby>保護<rt>ほご</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>に<ruby>報告<rt>ほうこく</rt></ruby>して、<ruby>専門<rt>せんもん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べています。",
+   "zh": "公司已向国家个人信息保护委员会报告，并正和专业公司一起调查原因。",
+   "en": "The company reported to the national Personal Information Protection Commission and is investigating the cause together with a specialist company.",
+   "t": [111.68, 122.43]
+  },
+  {
+   "ja": "そして、バーガーキングのふりをした<ruby>怪<rt>あや</rt></ruby>しいメールや<ruby>電話<rt>でんわ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけるよう、<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "同时，公司呼吁大家注意冒充汉堡王的可疑邮件和电话。",
+   "en": "It is also calling on people to watch out for suspicious emails and phone calls pretending to be from Burger King.",
+   "t": [123.13, 133.02]
+  },
+  {
+   "ja": "<ruby>会員<rt>かいいん</rt></ruby>には、これからメールで<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>知<rt>し</rt></ruby>らせるということです。",
+   "zh": "据说今后会通过邮件依次通知会员。",
+   "en": "The company says it will notify members by email one after another.",
+   "t": [133.72, 140.44]
+  },
+  {
+   "ja": "<ruby>日本<rt>にっぽん</rt></ruby>では<ruby>最近<rt>さいきん</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>やお<ruby>店<rt>みせ</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>をねらった<ruby>不正<rt>ふせい</rt></ruby>アクセスが<ruby>相次<rt>あいつぎ</rt></ruby>いでいます。",
+   "zh": "最近在日本，针对企业和商店信息的非法访问接连发生。",
+   "en": "In Japan, there has recently been a series of illegal accesses targeting the information of companies and stores.",
+   "t": [141.14, 150.21]
+  }
+ ]
+}

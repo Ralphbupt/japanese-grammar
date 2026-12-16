@@ -1,0 +1,104 @@
+{
+ "id": "ep202",
+ "lv": "N4-N3",
+ "date": "2026-10-04",
+ "title": "佐川急便、宅配便の料金を平均13.8%値上げへ",
+ "zh": "佐川急便快递费将平均上涨13.8%",
+ "en": "Sagawa Express to raise delivery rates by 13.8% on average",
+ "words": [
+  ["宅配便", "たくはいびん", "快递，宅配", "parcel delivery service"],
+  ["発表", "はっぴょう", "发表，宣布", "announcement; to announce (する)"],
+  ["平均", "へいきん", "平均", "average"],
+  ["以来", "いらい", "以来，自从", "since"],
+  ["運ぶ", "はこぶ", "运送，搬运", "to carry, to transport"],
+  ["借りる", "かりる", "借，租", "to borrow, to rent"],
+  ["払う", "はらう", "支付，付钱", "to pay"],
+  ["足りない", "たりない", "不够，不足", "not enough, insufficient"],
+  ["効率", "こうりつ", "效率", "efficiency"],
+  ["距離", "きょり", "距离", "distance"],
+  ["送る", "おくる", "寄，送", "to send"],
+  ["場合", "ばあい", "场合，情况", "case, situation"],
+  ["荷物", "にもつ", "包裹，行李", "package, luggage"],
+  ["値上げ", "ねあげ", "涨价", "price increase"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>宅配便<rt>たくはいびん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>会社<rt>かいしゃ</rt></ruby>、<ruby>佐川急便<rt>さがわきゅうびん</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、<ruby>宅配便<rt>たくはいびん</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "大型快递公司佐川急便宣布，从明年1月1日起上调快递费用。",
+   "en": "Sagawa Express, a major parcel delivery company, announced that it will raise its parcel delivery rates from January 1 next year.",
+   "t": [17.13, 30.18]
+  },
+  {
+   "ja": "<ruby>料金<rt>りょうきん</rt></ruby>は、<ruby>平均<rt>へいきん</rt></ruby>でおよそ13.8%<ruby>高<rt>たか</rt></ruby>くなります。",
+   "zh": "费用平均将上涨约13.8%。",
+   "en": "Rates will go up by an average of about 13.8%.",
+   "t": [30.88, 38.47]
+  },
+  {
+   "ja": "<ruby>佐川急便<rt>さがわきゅうびん</rt></ruby>が<ruby>宅配便<rt>たくはいびん</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げるのは、2024<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>です。",
+   "zh": "这是佐川急便自2024年4月以来再次上调快递费用。",
+   "en": "This is Sagawa Express's first increase in parcel delivery rates since April 2024.",
+   "t": [39.17, 48.41]
+  },
+  {
+   "ja": "<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>ぶためのお<ruby>金<rt>かね</rt></ruby>が、いろいろ<ruby>高<rt>たか</rt></ruby>くなっているからです。",
+   "zh": "这是因为运送包裹的各种费用都在上涨。",
+   "en": "This is because the various costs of transporting parcels have been rising.",
+   "t": [49.11, 56.04]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>置<rt>お</rt></ruby>く<ruby>建物<rt>たてもの</rt></ruby>を<ruby>借<rt>か</rt></ruby>りるお<ruby>金<rt>かね</rt></ruby>や、<ruby>資材<rt>しざい</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっています。",
+   "zh": "例如，租用存放包裹的建筑的费用和材料的价格都在上涨。",
+   "en": "For example, the cost of renting buildings to store parcels and the prices of materials are going up.",
+   "t": [56.74, 65.29]
+  },
+  {
+   "ja": "<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>に<ruby>払<rt>はら</rt></ruby>うお<ruby>金<rt>かね</rt></ruby>も、<ruby>高<rt>たか</rt></ruby>くなっています。",
+   "zh": "支付给员工的工资也在上涨。",
+   "en": "The money paid to workers is also rising.",
+   "t": [65.99, 71.72]
+  },
+  {
+   "ja": "また、<ruby>運転手<rt>うんてんしゅ</rt></ruby>など、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくなっています。",
+   "zh": "另外，司机等工作人员也越来越不够了。",
+   "en": "In addition, there are not enough workers, such as drivers.",
+   "t": [72.42, 79.22]
+  },
+  {
+   "ja": "<ruby>佐川急便<rt>さがわきゅうびん</rt></ruby>は、<ruby>少<rt>すく</rt></ruby>ない<ruby>人<rt>ひと</rt></ruby>でも<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>効率<rt>こうりつ</rt></ruby>よく<ruby>運<rt>はこ</rt></ruby>べるように、これからもお<ruby>金<rt>かね</rt></ruby>を<ruby>使<rt>つか</rt></ruby>わなければなりません。",
+   "zh": "为了让较少的人也能高效地运送包裹，佐川急便今后也必须继续投入资金。",
+   "en": "Sagawa Express will have to keep spending money so that it can carry parcels efficiently even with fewer people.",
+   "t": [79.92, 91.46]
+  },
+  {
+   "ja": "<ruby>料金<rt>りょうきん</rt></ruby>がどのくらい<ruby>上<rt>あ</rt></ruby>がるかは、<ruby>荷物<rt>にもつ</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きさや、<ruby>運<rt>はこ</rt></ruby>ぶ<ruby>距離<rt>きょり</rt></ruby>によって<ruby>違<rt>ちが</rt></ruby>います。",
+   "zh": "费用上涨多少，取决于包裹的大小和运送距离。",
+   "en": "How much rates will go up depends on the size of the parcel and the distance it is carried.",
+   "t": [92.16, 101.04]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、<ruby>関東<rt>かんとう</rt></ruby>から<ruby>関西<rt>かんさい</rt></ruby>へ、<ruby>小<rt>ちい</rt></ruby>さい「60サイズ」の<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ります。",
+   "zh": "例如，从关东向关西寄一个小的“60尺寸”包裹。",
+   "en": "For example, say you send a small \"60-size\" parcel from Kanto to Kansai.",
+   "t": [101.74, 110.91]
+  },
+  {
+   "ja": "この<ruby>場合<rt>ばあい</rt></ruby>、<ruby>今<rt>いま</rt></ruby>は1040<ruby>円<rt>えん</rt></ruby>ですが、1<ruby>月<rt>がつ</rt></ruby>からは1060<ruby>円<rt>えん</rt></ruby>になって、20<ruby>円<rt>えん</rt></ruby><ruby>高<rt>たか</rt></ruby>くなります。",
+   "zh": "这种情况下，现在是1040日元，从1月起变成1060日元，贵20日元。",
+   "en": "In this case, it costs 1,040 yen now, but from January it will be 1,060 yen, 20 yen more.",
+   "t": [111.61, 123.01]
+  },
+  {
+   "ja": "いちばん<ruby>大<rt>おお</rt></ruby>きい「260サイズ」の<ruby>荷物<rt>にもつ</rt></ruby>は、8420<ruby>円<rt>えん</rt></ruby>から1<ruby>万<rt>まん</rt></ruby>100<ruby>円<rt>えん</rt></ruby>になって、1680<ruby>円<rt>えん</rt></ruby><ruby>高<rt>たか</rt></ruby>くなります。",
+   "zh": "最大的“260尺寸”包裹从8420日元变成10100日元，贵1680日元。",
+   "en": "The largest \"260-size\" parcel will go from 8,420 yen to 10,100 yen, 1,680 yen more.",
+   "t": [123.71, 138.08]
+  },
+  {
+   "ja": "<ruby>大<rt>おお</rt></ruby>きい<ruby>荷物<rt>にもつ</rt></ruby>ほど、<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>幅<rt>はば</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きくなります。",
+   "zh": "包裹越大，涨价幅度就越大。",
+   "en": "The bigger the parcel, the bigger the price increase.",
+   "t": [138.78, 144.83]
+  }
+ ]
+}

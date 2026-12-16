@@ -1,0 +1,76 @@
+{
+ "id": "ep028",
+ "lv": "N5-N4",
+ "date": "2026-06-19",
+ "title": "民泊のルールが変わります、近所のトラブル増えて",
+ "zh": "邻里纠纷增多 日本民宿规则将调整",
+ "en": "Japan changes private lodging rules as neighbor complaints rise",
+ "words": [
+  ["民泊", "みんぱく", "民宿、家庭式短租", "private lodging (renting a home to travelers)"],
+  ["旅行者", "りょこうしゃ", "旅行者", "traveler"],
+  ["観光庁", "かんこうちょう", "（日本）观光厅", "Japan Tourism Agency"],
+  ["近所", "きんじょ", "附近、邻里", "neighborhood; nearby"],
+  ["うるさい", "うるさい", "吵闹、烦人", "noisy; loud"],
+  ["感じる", "かんじる", "感觉、觉得", "to feel; to sense"],
+  ["変える", "かえる", "改变、更改", "to change (something)"],
+  ["制限", "せいげん", "限制", "restriction; limit"],
+  ["泊める", "とめる", "让……留宿", "to put (someone) up; lodge"],
+  ["住宅", "じゅうたく", "住宅", "housing; residence"]
+ ],
+ "s": [
+  {
+   "ja": "「<ruby>民泊<rt>みんぱく</rt></ruby>」は、ふつうの<ruby>家<rt>いえ</rt></ruby>やマンションに、<ruby>旅行者<rt>りょこうしゃ</rt></ruby>をお<ruby>金<rt>かね</rt></ruby>をもらって<ruby>泊<rt>と</rt></ruby>めることです。",
+   "zh": "所谓「民宿(民泊)」，就是收钱让旅行者住进普通的住宅或公寓。",
+   "en": "\"Minpaku\" means letting travelers stay in an ordinary house or apartment for money.",
+   "t": [20.44, 28.72]
+  },
+  {
+   "ja": "<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来<rt>く</rt></ruby>る<ruby>旅行者<rt>りょこうしゃ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えて、<ruby>民泊<rt>みんぱく</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "从国外来的旅行者增多，使用民宿的人也变多了。",
+   "en": "As the number of travelers from abroad has increased, more people are using minpaku.",
+   "t": [29.42, 36.69]
+  },
+  {
+   "ja": "でも、<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>とのトラブルも<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "但是，与邻居之间的纠纷也在增多。",
+   "en": "But trouble with neighbors is also increasing.",
+   "t": [37.39, 42.65]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>おそくまでうるさかったり、ゴミの<ruby>出<rt>だ</rt></ruby>し<ruby>方<rt>かた</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かったりするからです。",
+   "zh": "因为会有深夜吵闹、垃圾乱扔之类的情况。",
+   "en": "This is because guests are noisy late at night or put out their trash the wrong way.",
+   "t": [43.35, 50.52]
+  },
+  {
+   "ja": "<ruby>知<rt>し</rt></ruby>らない<ruby>人<rt>ひと</rt></ruby>が<ruby>家<rt>いえ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くを<ruby>歩<rt>ある</rt></ruby>くので、こわいと<ruby>感<rt>かん</rt></ruby>じる<ruby>人<rt>ひと</rt></ruby>もいます。",
+   "zh": "因为陌生人在家附近走动，也有人会觉得害怕。",
+   "en": "Some people feel scared because strangers walk near their homes.",
+   "t": [51.22, 58.21]
+  },
+  {
+   "ja": "そこで、<ruby>観光<rt>かんこう</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>は、ルールを<ruby>変<rt>か</rt></ruby>えることにしました。",
+   "zh": "于是，观光厅决定修改规定。",
+   "en": "So the Japan Tourism Agency decided to change the rules.",
+   "t": [58.91, 65.03]
+  },
+  {
+   "ja": "これからは、<ruby>市<rt>し</rt></ruby>や<ruby>町<rt>まち</rt></ruby>が、<ruby>住宅<rt>じゅうたく</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>民泊<rt>みんぱく</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>く<ruby>制限<rt>せいげん</rt></ruby>できます。",
+   "zh": "今后，市、镇可以在住宅密集的地方对民宿严格限制。",
+   "en": "From now on, cities and towns can strictly restrict minpaku in areas with many homes.",
+   "t": [65.73, 74.25]
+  },
+  {
+   "ja": "<ruby>旅行者<rt>りょこうしゃ</rt></ruby>を<ruby>泊<rt>と</rt></ruby>めてもよい<ruby>日<rt>ひ</rt></ruby>を、<ruby>一年<rt>いちねん</rt></ruby>でとても<ruby>少<rt>すく</rt></ruby>なくすることもできます。",
+   "zh": "甚至可以把允许留宿旅客的天数，一年缩减到很少。",
+   "en": "They can also make the number of days a year when travelers may stay very small.",
+   "t": [74.95, 82.46]
+  },
+  {
+   "ja": "<ruby>観光<rt>かんこう</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>は、<ruby>旅行者<rt>りょこうしゃ</rt></ruby>も<ruby>近所<rt>きんじょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>も、<ruby>安心<rt>あんしん</rt></ruby>できるようにしたいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "观光厅表示，希望让游客和附近的居民都能放心。",
+   "en": "The Japan Tourism Agency says it wants both travelers and neighbors to feel at ease.",
+   "t": [83.16, 91.82]
+  }
+ ]
+}

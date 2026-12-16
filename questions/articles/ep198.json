@@ -1,0 +1,103 @@
+{
+ "id": "ep198",
+ "lv": "N4-N3",
+ "date": "2026-10-02",
+ "title": "マクドナルドの「ドナルド」が「ロナルド」に名前を変更",
+ "zh": "麦当劳“唐纳德”更名为“罗纳德”",
+ "en": "McDonald's Japan renames its clown from Donald to Ronald",
+ "words": [
+  ["キャラクター", "きゃらくたー", "角色，吉祥物", "character, mascot"],
+  ["髪", "かみ", "头发", "hair"],
+  ["もともと", "もともと", "本来，原本", "originally"],
+  ["呼ぶ", "よぶ", "称呼", "to call, to name"],
+  ["発音", "はつおん", "发音", "pronunciation"],
+  ["親しむ", "したしむ", "亲近，喜爱", "to be familiar with, to be fond of"],
+  ["支援する", "しえんする", "支援，援助", "to support"],
+  ["施設", "しせつ", "设施", "facility"],
+  ["入院する", "にゅういんする", "住院", "to be hospitalized"],
+  ["最初", "さいしょ", "最初，第一个", "first"],
+  ["役割", "やくわり", "作用，角色", "role"],
+  ["性格", "せいかく", "性格", "personality"],
+  ["話題", "わだい", "话题", "topic of conversation"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>マクドナルドのキャラクター「ドナルド」の<ruby>名前<rt>なまえ</rt></ruby>が、10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から「ロナルド」に<ruby>変<rt>か</rt></ruby>わりました。",
+   "zh": "日本麦当劳的角色「唐纳德」的名字从10月1日起改为「罗纳德」。",
+   "en": "The name of McDonald's Japan's character \"Donald\" changed to \"Ronald\" on October 1.",
+   "t": [18.06, 28.5]
+  },
+  {
+   "ja": "このキャラクターは、<ruby>赤<rt>あか</rt></ruby>い<ruby>髪<rt>かみ</rt></ruby>と<ruby>黄色<rt>きいろ</rt></ruby>い<ruby>服<rt>ふく</rt></ruby>の、ピエロのような<ruby>姿<rt>すがた</rt></ruby>をしています。",
+   "zh": "这个角色是红头发、穿黄色衣服、像小丑一样的形象。",
+   "en": "This character has red hair and yellow clothes and looks like a clown.",
+   "t": [29.2, 37.89]
+  },
+  {
+   "ja": "<ruby>英語<rt>えいご</rt></ruby>を<ruby>話<rt>はな</rt></ruby>す<ruby>国<rt>くに</rt></ruby>では、もともと「ロナルド・マクドナルド」という<ruby>名前<rt>なまえ</rt></ruby>でした。",
+   "zh": "在说英语的国家，他原本就叫「罗纳德·麦当劳」。",
+   "en": "In English-speaking countries, his name was originally \"Ronald McDonald.\"",
+   "t": [38.59, 47.38]
+  },
+  {
+   "ja": "しかし<ruby>日本<rt>にほん</rt></ruby>では、1971<ruby>年<rt>ねん</rt></ruby>にマクドナルドが<ruby>始<rt>はじ</rt></ruby>まったときから、「ドナルド」と<ruby>呼<rt>よ</rt></ruby>ばれてきました。",
+   "zh": "但在日本，从1971年麦当劳开业起，他一直被叫作「唐纳德」。",
+   "en": "In Japan, however, he has been called \"Donald\" ever since McDonald's started in 1971.",
+   "t": [48.08, 59.84]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にとって、「ロナルド」という<ruby>言葉<rt>ことば</rt></ruby>は、<ruby>発音<rt>はつおん</rt></ruby>しにくいと<ruby>考<rt>かんが</rt></ruby>えられたためです。",
+   "zh": "这是因为人们认为「罗纳德」这个词对日本人来说不好发音。",
+   "en": "This was because the word \"Ronald\" was thought to be hard for Japanese people to pronounce.",
+   "t": [60.54, 70.35]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、55<ruby>年間<rt>ねんかん</rt></ruby>、「ドナルド」という<ruby>名前<rt>なまえ</rt></ruby>で<ruby>親<rt>した</rt></ruby>しまれてきました。",
+   "zh": "在日本，「唐纳德」这个名字55年来一直深受喜爱。",
+   "en": "In Japan, he has been loved under the name \"Donald\" for 55 years.",
+   "t": [71.05, 79.45]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じ<ruby>日<rt>ひ</rt></ruby>に、<ruby>病気<rt>びょうき</rt></ruby>の<ruby>子<rt>こ</rt></ruby>どもとその<ruby>家族<rt>かぞく</rt></ruby>を<ruby>支援<rt>しえん</rt></ruby>する<ruby>団体<rt>だんたい</rt></ruby>も、<ruby>名前<rt>なまえ</rt></ruby>を<ruby>変<rt>か</rt></ruby>えました。",
+   "zh": "同一天，支援患病儿童及其家人的团体也更改了名称。",
+   "en": "On the same day, a charity that supports sick children and their families also changed its name.",
+   "t": [80.15, 89.32]
+  },
+  {
+   "ja": "<ruby>団体<rt>だんたい</rt></ruby>が<ruby>運営<rt>うんえい</rt></ruby>する<ruby>施設<rt>しせつ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>も、「ロナルド・マクドナルド・ハウス」になりました。",
+   "zh": "该团体运营的设施名称也改为「罗纳德·麦当劳之家」。",
+   "en": "The name of the facilities the charity runs also became \"Ronald McDonald House.\"",
+   "t": [90.02, 99.24]
+  },
+  {
+   "ja": "このハウスは<ruby>病院<rt>びょういん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにあって、<ruby>入院<rt>にゅういん</rt></ruby>している<ruby>子<rt>こ</rt></ruby>どもの<ruby>家族<rt>かぞく</rt></ruby>が、<ruby>泊<rt>と</rt></ruby>まることができます。",
+   "zh": "这些之家位于医院附近，住院儿童的家人可以在这里住宿。",
+   "en": "These houses are near hospitals, and families of hospitalized children can stay there.",
+   "t": [99.94, 109.63]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>最初<rt>さいしょ</rt></ruby>のハウスは、2001<ruby>年<rt>ねん</rt></ruby>に<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>世田谷<rt>せたがや</rt></ruby>にできて、<ruby>今年<rt>ことし</rt></ruby>で25<ruby>年<rt>ねん</rt></ruby>になります。",
+   "zh": "日本第一家之家于2001年在东京世田谷开设，今年已是第25年。",
+   "en": "Japan's first house opened in Setagaya, Tokyo, in 2001, and this year marks 25 years.",
+   "t": [110.33, 121.06]
+  },
+  {
+   "ja": "<ruby>団体<rt>だんたい</rt></ruby>によると、<ruby>名前<rt>なまえ</rt></ruby>は<ruby>変<rt>か</rt></ruby>わっても、<ruby>家族<rt>かぞく</rt></ruby>の「<ruby>第二<rt>だいに</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>」という<ruby>役割<rt>やくわり</rt></ruby>は<ruby>変<rt>か</rt></ruby>わらないということです。",
+   "zh": "据该团体说，即使名字变了，作为家人「第二个家」的作用也不会改变。",
+   "en": "According to the charity, even though the name has changed, the house's role as a \"second home\" for families will not change.",
+   "t": [121.76, 132.78]
+  },
+  {
+   "ja": "キャラクターの<ruby>見<rt>み</rt></ruby>た<ruby>目<rt>め</rt></ruby>や<ruby>明<rt>あか</rt></ruby>るい<ruby>性格<rt>せいかく</rt></ruby>も、これまでと<ruby>変<rt>か</rt></ruby>わりません。",
+   "zh": "角色的外表和开朗的性格也和以前一样。",
+   "en": "The character's appearance and cheerful personality are also the same as before.",
+   "t": [133.48, 140.53]
+  },
+  {
+   "ja": "SNSでは、このニュースが<ruby>大<rt>おお</rt></ruby>きな<ruby>話題<rt>わだい</rt></ruby>になりました。",
+   "zh": "在社交媒体上，这条新闻成了热门话题。",
+   "en": "On social media, this news became a big topic.",
+   "t": [141.23, 147.69]
+  }
+ ]
+}

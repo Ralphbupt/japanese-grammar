@@ -1,0 +1,64 @@
+{
+ "id": "ep005",
+ "lv": "N4-N3",
+ "date": "2026-05-27",
+ "title": "「ドラゴンクエスト」が40周年",
+ "zh": "《勇者斗恶龙》迎来40周年",
+ "en": "Dragon Quest turns 40",
+ "words": [
+  ["発売", "はつばい", "发售、上市", "release, launch (of a product)"],
+  ["周年", "しゅうねん", "周年", "anniversary"],
+  ["人気", "にんき", "人气、受欢迎", "popular, popularity"],
+  ["世界中", "せかいじゅう", "全世界", "around the world, worldwide"],
+  ["記念", "きねん", "纪念", "commemoration, memorial"],
+  ["支える", "ささえる", "支持、支撑", "to support"],
+  ["勇者", "ゆうしゃ", "勇者", "hero, brave person"],
+  ["冒険", "ぼうけん", "冒险", "adventure"],
+  ["愛する", "あいする", "爱", "to love"],
+  ["愛される", "あいされる", "被喜爱", "to be loved"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>、5<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>は「ドラゴンクエストの<ruby>日<rt>ひ</rt></ruby>」です。<ruby>最初<rt>さいしょ</rt></ruby>のゲームが<ruby>発売<rt>はつばい</rt></ruby>されたのは1986<ruby>年<rt>ねん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby>で40<ruby>周年<rt>しゅうねん</rt></ruby>になりました。",
+   "zh": "今天，5月27日是“勇者斗恶龙之日”。第一款游戏发售于1986年，今年迎来了40周年。",
+   "en": "Today, May 27, is \"Dragon Quest Day.\" The first game was released in 1986, and this year marks its 40th anniversary.",
+   "t": [18.2, 34.5]
+  },
+  {
+   "ja": "ドラゴンクエストは<ruby>日本<rt>にほん</rt></ruby>でとても<ruby>人気<rt>にんき</rt></ruby>があるゲームです。<ruby>世界中<rt>せかいじゅう</rt></ruby>にたくさんのファンがいます。",
+   "zh": "《勇者斗恶龙》是在日本非常受欢迎的游戏，在全世界有很多粉丝。",
+   "en": "Dragon Quest is a very popular game in Japan. It has many fans all over the world.",
+   "t": [35.2, 44.85]
+  },
+  {
+   "ja": "40<ruby>周年<rt>しゅうねん</rt></ruby>を<ruby>記念<rt>きねん</rt></ruby>して、ゲーム<ruby>会社<rt>かいしゃ</rt></ruby>のスクウェア・エニックスはいろいろなイベントやセールを<ruby>行<rt>い</rt></ruby>っています。",
+   "zh": "为纪念40周年，游戏公司史克威尔艾尼克斯正在举办各种活动和促销。",
+   "en": "To celebrate the 40th anniversary, the game company Square Enix is holding various events and sales.",
+   "t": [45.55, 56.06]
+  },
+  {
+   "ja": "ゲームを<ruby>作<rt>つく</rt></ruby>った<ruby>堀井<rt>ほりい</rt></ruby><ruby>雄二<rt>ゆうじ</rt></ruby>さんは、「40<ruby>年間<rt>ねんかん</rt></ruby>、ファンの<ruby>皆<rt>みな</rt></ruby>さんに<ruby>支<rt>ささ</rt></ruby>えられてきました。ありがとうございます」とメッセージを<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "制作这款游戏的堀井雄二先生发表了留言：“40年来，一直受到各位粉丝的支持。非常感谢。”",
+   "en": "Yuji Horii, who created the game, released a message saying, \"For 40 years, we have been supported by all of our fans. Thank you very much.\"",
+   "t": [56.76, 70.44]
+  },
+  {
+   "ja": "ドラゴンクエストは<ruby>勇者<rt>ゆうしゃ</rt></ruby>が<ruby>冒険<rt>ぼうけん</rt></ruby>をするゲームです。スライムというモンスターは<ruby>日本<rt>にほん</rt></ruby>でとても<ruby>有名<rt>ゆうめい</rt></ruby>です。",
+   "zh": "《勇者斗恶龙》是一款勇者去冒险的游戏。名叫史莱姆的怪物在日本非常有名。",
+   "en": "Dragon Quest is a game in which a hero goes on adventures. A monster called the Slime is very famous in Japan.",
+   "t": [71.14, 82.04]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>新<rt>あたら</rt></ruby>しいドラゴンクエストが<ruby>出<rt>で</rt></ruby>ると、<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んで<ruby>遊<rt>あそ</rt></ruby>ぶ<ruby>人<rt>ひと</rt></ruby>がたくさんいます。",
+   "zh": "在日本，每当新的《勇者斗恶龙》发售，就有很多人向公司请假去玩。",
+   "en": "In Japan, when a new Dragon Quest comes out, many people take time off work to play it.",
+   "t": [82.74, 91.9]
+  },
+  {
+   "ja": "40<ruby>年前<rt>ねんまえ</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さなゲームが、<ruby>今<rt>いま</rt></ruby>では<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>愛<rt>あい</rt></ruby>されるシリーズになりました。",
+   "zh": "40年前的一款小游戏，如今已成为在全世界深受喜爱的系列。",
+   "en": "A small game from 40 years ago has now become a series loved all over the world.",
+   "t": [92.6, 100.96]
+  }
+ ]
+}

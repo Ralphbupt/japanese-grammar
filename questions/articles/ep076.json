@@ -1,0 +1,108 @@
+{
+ "id": "ep076",
+ "lv": "N4-N3",
+ "date": "2026-07-19",
+ "title": "日本初の「水素ハイブリッド電車」HYBARIが2027年度末に営業運転へ",
+ "zh": "日本首款氢混合动力电车HYBARI将于2027财年末投运",
+ "en": "Japan's first hydrogen hybrid train HYBARI to run by end of FY2027",
+ "words": [
+  ["発表", "はっぴょう", "发表；宣布", "announcement; to announce"],
+  ["営業運転", "えいぎょううんてん", "商业运营；正式运行", "commercial (passenger) service"],
+  ["水素", "すいそ", "氢", "hydrogen"],
+  ["燃料電池", "ねんりょうでんち", "燃料电池", "fuel cell"],
+  ["蓄電池", "ちくでんち", "蓄电池", "storage battery"],
+  ["酸素", "さんそ", "氧气", "oxygen"],
+  ["二酸化炭素", "にさんかたんそ", "二氧化碳", "carbon dioxide"],
+  ["地球温暖化", "ちきゅうおんだんか", "全球变暖", "global warming"],
+  ["環境", "かんきょう", "环境", "environment"],
+  ["実用化", "じつようか", "实用化；投入实用", "putting into practical use"],
+  ["前倒し", "まえだおし", "提前", "moving up (a schedule); bringing forward"],
+  ["次世代", "じせだい", "下一代；新一代", "next generation"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は7<ruby>月<rt>がつ</rt></ruby>14<ruby>日<rt>にち</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めての「<ruby>水素<rt>すいそ</rt></ruby>ハイブリッド<ruby>電車<rt>でんしゃ</rt></ruby>」について<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JR东日本7月14日就日本首列「氢混合动力电车」进行了发布。",
+   "en": "On July 14th, JR East announced Japan's first \"hydrogen hybrid train.\"",
+   "t": [19.79, 32.03]
+  },
+  {
+   "ja": "この<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は「HYBARI」です。2027<ruby>年度<rt>ねんど</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろから、<ruby>営業運転<rt>えいぎょううんてん</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "这列电车的名字是「HYBARI」。计划从2027财年末左右开始正式运营。",
+   "en": "This train is named \"HYBARI.\" It is scheduled to begin commercial service around the end of fiscal 2027.",
+   "t": [32.73, 45.55]
+  },
+  {
+   "ja": "HYBARIは、<ruby>神奈川県<rt>かながわけん</rt></ruby>を<ruby>走<rt>はし</rt></ruby>る<ruby>鶴見線<rt>つるみせん</rt></ruby>と、<ruby>南武線<rt>なんぶせん</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>で<ruby>使<rt>つか</rt></ruby>われます。",
+   "zh": "HYBARI将用于行驶在神奈川县的鹤见线和南武线的部分区间。",
+   "en": "HYBARI will be used on the Tsurumi Line, which runs in Kanagawa Prefecture, and on part of the Nambu Line.",
+   "t": [46.25, 55.13]
+  },
+  {
+   "ja": "この<ruby>電車<rt>でんしゃ</rt></ruby>は、<ruby>水素<rt>すいそ</rt></ruby>で<ruby>電気<rt>でんき</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る「<ruby>燃料<rt>ねんりょう</rt></ruby><ruby>電池<rt>でんち</rt></ruby>」と、<ruby>電気<rt>でんき</rt></ruby>をためる「<ruby>蓄電池<rt>ちくでんち</rt></ruby>」を<ruby>組<rt>く</rt></ruby>み<ruby>合<rt>あ</rt></ruby>わせています。",
+   "zh": "这列电车把用氢发电的「燃料电池」和储电的「蓄电池」组合在一起。",
+   "en": "This train combines a \"fuel cell,\" which makes electricity from hydrogen, and a \"storage battery,\" which stores electricity.",
+   "t": [55.83, 67.61]
+  },
+  {
+   "ja": "<ruby>水素<rt>すいそ</rt></ruby>と、<ruby>空気<rt>くうき</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>酸素<rt>さんそ</rt></ruby>を<ruby>化学反応<rt>かがくはんのう</rt></ruby>させて、<ruby>電気<rt>でんき</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ります。",
+   "zh": "让氢和空气中的氧气发生化学反应来发电。",
+   "en": "It makes electricity through a chemical reaction between hydrogen and oxygen in the air.",
+   "t": [68.31, 76.83]
+  },
+  {
+   "ja": "だから、<ruby>走<rt>はし</rt></ruby>るときに<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しません。",
+   "zh": "所以行驶时不排放二氧化碳。",
+   "en": "So it does not emit carbon dioxide when it runs.",
+   "t": [77.53, 83.39]
+  },
+  {
+   "ja": "<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>は、<ruby>地球温暖化<rt>ちきゅうおんだんか</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>原因<rt>げんいん</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "二氧化碳是全球变暖的一大原因之一。",
+   "en": "Carbon dioxide is one of the major causes of global warming.",
+   "t": [84.09, 91.29]
+  },
+  {
+   "ja": "HYBARIは、<ruby>環境<rt>かんきょう</rt></ruby>にやさしい<ruby>電車<rt>でんしゃ</rt></ruby>として<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "HYBARI作为对环境友好的电车受到期待。",
+   "en": "HYBARI is expected to be an environmentally friendly train.",
+   "t": [91.99, 98.97]
+  },
+  {
+   "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>水素<rt>すいそ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れるのは、<ruby>神奈川県<rt>かながわけん</rt></ruby>にある<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>基地<rt>きち</rt></ruby>です。<ruby>一回<rt>いっかい</rt></ruby><ruby>入<rt>い</rt></ruby>れると、<ruby>約<rt>やく</rt></ruby>70キロメートル<ruby>走<rt>はし</rt></ruby>れます。",
+   "zh": "给电车加氢的地方是位于神奈川县的车辆基地。加一次可行驶约70公里。",
+   "en": "The train is filled with hydrogen at a rail depot in Kanagawa Prefecture. One fill lets it run about 70 kilometers.",
+   "t": [99.67, 112.66]
+  },
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、5<ruby>年<rt>ねん</rt></ruby>ほど<ruby>前<rt>まえ</rt></ruby>から<ruby>試験用<rt>しけんよう</rt></ruby>の<ruby>車両<rt>しゃりょう</rt></ruby>で<ruby>実験<rt>じっけん</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けてきました。",
+   "zh": "JR东日本从大约5年前开始，一直用试验车辆进行实验。",
+   "en": "JR East has been carrying out experiments with a test train for about five years.",
+   "t": [113.36, 122.48]
+  },
+  {
+   "ja": "<ruby>初<rt>はじ</rt></ruby>めは2030<ruby>年<rt>ねん</rt></ruby>ごろの<ruby>実用化<rt>じつようか</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>していましたが、<ruby>今回<rt>こんかい</rt></ruby>、その<ruby>計画<rt>けいかく</rt></ruby>を<ruby>前倒<rt>まえだお</rt></ruby>しにしました。",
+   "zh": "起初以2030年左右投入实用为目标，这次把计划提前了。",
+   "en": "At first it aimed for practical use around 2030, but this time it moved the plan forward.",
+   "t": [123.18, 134.14]
+  },
+  {
+   "ja": "さらにJR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、もっと<ruby>長<rt>なが</rt></ruby>い<ruby>距離<rt>きょり</rt></ruby>を<ruby>走<rt>はし</rt></ruby>れる「<ruby>次世代<rt>じせだい</rt></ruby>」の<ruby>水素<rt>すいそ</rt></ruby>ハイブリッド<ruby>電車<rt>でんしゃ</rt></ruby>も<ruby>開発<rt>かいはつ</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JR东日本还宣布将开发能行驶更长距离的「下一代」氢混合动力电车。",
+   "en": "JR East also announced that it will develop a \"next-generation\" hydrogen hybrid train that can run longer distances.",
+   "t": [134.84, 147.83]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>電車<rt>でんしゃ</rt></ruby>は、<ruby>坂道<rt>さかみち</rt></ruby>の<ruby>多<rt>おお</rt></ruby>い<ruby>区間<rt>くかん</rt></ruby>でも<ruby>走<rt>はし</rt></ruby>れるようにして、2030<ruby>年度<rt>ねんど</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろの<ruby>営業運転<rt>えいぎょううんてん</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>します。",
+   "zh": "新电车将做到即使在坡道多的路段也能行驶，力争在2030财年末左右正式运营。",
+   "en": "The new train will be able to run even on sections with many slopes, and it is aimed for commercial service around the end of fiscal 2030.",
+   "t": [148.53, 161.18]
+  },
+  {
+   "ja": "<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>さない<ruby>電車<rt>でんしゃ</rt></ruby>が、これから<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>増<rt>ふ</rt></ruby>えていきそうです。",
+   "zh": "不排放二氧化碳的电车，今后可能会逐渐增加。",
+   "en": "Trains that do not emit carbon dioxide look set to gradually increase from now on.",
+   "t": [161.88, 169.65]
+  }
+ ]
+}

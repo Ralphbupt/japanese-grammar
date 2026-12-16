@@ -1,0 +1,104 @@
+{
+ "id": "ep050",
+ "lv": "N4-N3",
+ "date": "2026-07-05",
+ "title": "2026年の路線価が発表、全国平均が2.9%上昇で現行方式で過去最大の伸び　地方やリゾート地にも波及",
+ "zh": "2026年路线价公布 全国平均上涨2.9%创最大涨幅",
+ "en": "2026 land prices up 2.9% nationwide, biggest rise under current method",
+ "words": [
+  ["路線価", "ろせんか", "路线价（沿路土地评估价，用于计税）", "roadside land value (used for tax)"],
+  ["土地", "とち", "土地", "land; a plot of ground"],
+  ["値段", "ねだん", "价格", "price"],
+  ["税金", "ぜいきん", "税金；税款", "tax"],
+  ["平均", "へいきん", "平均", "average"],
+  ["方法", "ほうほう", "方法", "method; way"],
+  ["連続", "れんぞく", "连续", "in a row; consecutive; continuous"],
+  ["集まる", "あつまる", "聚集；汇集", "to gather; to collect; to come together"],
+  ["観光客", "かんこうきゃく", "观光客；游客", "tourist; sightseer"],
+  ["影響", "えいきょう", "影响", "influence; effect; impact"],
+  ["超える", "こえる", "超过；超出", "to exceed; to go over"],
+  ["下がる", "さがる", "下降；下跌", "to fall; to go down; to drop"],
+  ["温泉", "おんせん", "温泉", "hot spring"],
+  ["広がる", "ひろがる", "扩大；蔓延；扩散", "to spread; to widen"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>国税庁<rt>こくぜいちょう</rt></ruby>は7<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>、<ruby>今年<rt>ことし</rt></ruby>の「<ruby>路線価<rt>ろせんか</rt></ruby>」を<ruby>発表<rt>はっぴょう</rt></ruby>しました。<ruby>路線価<rt>ろせんか</rt></ruby>は、<ruby>道<rt>みち</rt></ruby>に<ruby>面<rt>めん</rt></ruby>した<ruby>土地<rt>とち</rt></ruby>の1<ruby>平方<rt>へいほう</rt></ruby>メートルあたりの<ruby>値段<rt>ねだん</rt></ruby>です。",
+   "zh": "国税厅于7月1日公布了今年的「路线价」。路线价是面向道路的土地每平方米的价格。",
+   "en": "On July 1st, the National Tax Agency announced this year's \"rosenka\" road prices. Rosenka is the price per square meter of land facing a road.",
+   "t": [21.95, 37.07]
+  },
+  {
+   "ja": "<ruby>路線価<rt>ろせんか</rt></ruby>は、<ruby>人<rt>ひと</rt></ruby>が<ruby>亡<rt>な</rt></ruby>くなったときにかかる<ruby>税金<rt>ぜいきん</rt></ruby>などを<ruby>計算<rt>けいさん</rt></ruby>するときに<ruby>使<rt>つか</rt></ruby>われます。<ruby>毎年<rt>まいとし</rt></ruby>1<ruby>回<rt>かい</rt></ruby>、<ruby>発表<rt>はっぴょう</rt></ruby>されます。",
+   "zh": "路线价用于计算人去世时产生的税金等，每年公布一次。",
+   "en": "Rosenka is used when calculating things like the tax charged when a person dies. It is announced once a year.",
+   "t": [37.77, 50.88]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>路線価<rt>ろせんか</rt></ruby>は、<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>が、<ruby>去年<rt>きょねん</rt></ruby>より2.9パーセント<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "今年的路线价，全国平均比去年上涨了2.9%。",
+   "en": "This year's national average rosenka rose 2.9 percent from last year.",
+   "t": [51.58, 60.91]
+  },
+  {
+   "ja": "この<ruby>上<rt>あ</rt></ruby>がり<ruby>方<rt>かた</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>の<ruby>計算方法<rt>けいさんほうほう</rt></ruby>になった2010<ruby>年<rt>ねん</rt></ruby>からで、いちばん<ruby>大<rt>おお</rt></ruby>きいです。",
+   "zh": "这一涨幅是自采用现行计算方法的2010年以来最大的。",
+   "en": "This is the largest rise since 2010, when the current calculation method began.",
+   "t": [61.61, 71.14]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がったのは、これで5<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>です。",
+   "zh": "全国平均上涨，这已是连续第5年。",
+   "en": "This is the fifth year in a row that the national average has risen.",
+   "t": [71.84, 78.27]
+  },
+  {
+   "ja": "<ruby>土地<rt>とち</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった<ruby>理由<rt>りゆう</rt></ruby>は、いくつかあります。",
+   "zh": "土地价格上涨的原因有好几个。",
+   "en": "There are several reasons land prices have risen.",
+   "t": [78.97, 84.49]
+  },
+  {
+   "ja": "<ruby>一<rt>ひと</rt></ruby>つは、<ruby>日本<rt>にほん</rt></ruby>や<ruby>外国<rt>がいこく</rt></ruby>から、<ruby>土地<rt>とち</rt></ruby>を<ruby>買<rt>か</rt></ruby>うためのお<ruby>金<rt>かね</rt></ruby>がたくさん<ruby>集<rt>あつ</rt></ruby>まっていることです。",
+   "zh": "其中之一是，来自日本国内和国外、用于购买土地的资金大量涌入。",
+   "en": "One is that a lot of money for buying land is coming in from Japan and abroad.",
+   "t": [85.19, 94.53]
+  },
+  {
+   "ja": "また、<ruby>町<rt>まち</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>住<rt>す</rt></ruby>みたい<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いことや、<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>く</rt></ruby>る<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えていることも、<ruby>影響<rt>えいきょう</rt></ruby>しています。",
+   "zh": "此外，想住在市中心的人多，以及来日本的游客增加，也有影响。",
+   "en": "Also, the many people who want to live in cities and the growing number of tourists coming to Japan are having an effect.",
+   "t": [95.23, 106.72]
+  },
+  {
+   "ja": "<ruby>都道府県<rt>とどうふけん</rt></ruby><ruby>別<rt>べつ</rt></ruby>で<ruby>見<rt>み</rt></ruby>ると、<ruby>東京都<rt>とうきょうと</rt></ruby>がいちばん<ruby>高<rt>たか</rt></ruby>く、<ruby>去年<rt>きょねん</rt></ruby>より9.4パーセント<ruby>上<rt>あ</rt></ruby>がりました。<ruby>沖縄県<rt>おきなわけん</rt></ruby>や<ruby>大阪府<rt>おおさかふ</rt></ruby>も、5パーセントを<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "按都道府县来看，东京都最高，比去年上涨了9.4%。冲绳县和大阪府也超过了5%。",
+   "en": "By prefecture, Tokyo was the highest, up 9.4 percent from last year. Okinawa Prefecture and Osaka Prefecture also rose more than 5 percent.",
+   "t": [107.42, 123.96]
+  },
+  {
+   "ja": "<ruby>県庁<rt>けんちょう</rt></ruby>がある<ruby>市<rt>し</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でいちばん<ruby>高<rt>たか</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>去年<rt>きょねん</rt></ruby>より<ruby>値段<rt>ねだん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がった<ruby>市<rt>し</rt></ruby>は、<ruby>一<rt>ひと</rt></ruby>つもありませんでした。",
+   "zh": "在有县政府的城市中，看最高的地点，比去年价格下跌的城市一个也没有。",
+   "en": "Looking at the highest-priced spot in each city with a prefectural government office, there was not a single city where the price fell from last year.",
+   "t": [124.66, 136.06]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がった<ruby>市<rt>し</rt></ruby>がなかったのは、バブルのころの1991<ruby>年<rt>ねん</rt></ruby>からで、35<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "没有城市价格下跌，这是自泡沫时期的1991年以来、时隔35年的事。",
+   "en": "It is the first time in 35 years, since 1991 during the bubble era, that no city saw its price fall.",
+   "t": [136.76, 147.99]
+  },
+  {
+   "ja": "<ruby>特<rt>とく</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がったのは、<ruby>外国<rt>がいこく</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>があるスキー<ruby>場<rt>ば</rt></ruby>や<ruby>温泉<rt>おんせん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くです。<ruby>長野県<rt>ながのけん</rt></ruby>の<ruby>白馬<rt>はくば</rt></ruby><ruby>村<rt>むら</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>より32.7パーセントも<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "涨幅特别大的是在国外也很有人气的滑雪场和温泉附近。长野县的白马村比去年竟上涨了32.7%。",
+   "en": "Prices rose especially sharply near ski resorts and hot springs that are popular overseas too. Hakuba Village in Nagano Prefecture rose as much as 32.7 percent from last year.",
+   "t": [148.69, 166.07]
+  },
+  {
+   "ja": "<ruby>国税庁<rt>こくぜいちょう</rt></ruby>は、「<ruby>土地<rt>とち</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる<ruby>強<rt>つよ</rt></ruby>い<ruby>流<rt>なが</rt></ruby>れが、<ruby>地方<rt>ちほう</rt></ruby>にも<ruby>広<rt>ひろ</rt></ruby>がっている」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "国税厅表示：「土地价格上涨的强劲趋势正在向地方扩散。」",
+   "en": "The National Tax Agency says, \"The strong trend of rising land prices is spreading to regional areas too.\"",
+   "t": [166.77, 177.02]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "ep022",
+ "lv": "N4-N3",
+ "date": "2026-06-13",
+ "title": "スペースX、史上最大のIPOで上場",
+ "zh": "SpaceX上市 创史上最大规模IPO",
+ "en": "SpaceX goes public in the largest IPO ever",
+ "words": [
+  ["上場", "じょうじょう", "上市", "(stock market) listing; going public"],
+  ["金額", "きんがく", "金额", "amount of money; sum"],
+  ["歴史", "れきし", "历史", "history"],
+  ["宇宙", "うちゅう", "宇宙、太空", "space; the universe"],
+  ["有名", "ゆうめい", "有名、著名", "famous; well-known"],
+  ["届ける", "とどける", "送达、传送", "to deliver; to get something to someone"],
+  ["開発", "かいはつ", "开发、研发", "development"],
+  ["値段", "ねだん", "价格", "price"],
+  ["投資家", "とうしか", "投资者", "investor"],
+  ["株式市場", "かぶしきしじょう", "股票市场", "stock market"]
+ ],
+ "s": [
+  {
+   "ja": "アメリカの<ruby>会社<rt>かいしゃ</rt></ruby>「スペースX」が、6<ruby>月<rt>がつ</rt></ruby>12<ruby>日<rt>にち</rt></ruby>にアメリカの<ruby>株式市場<rt>かぶしきしじょう</rt></ruby>に<ruby>上場<rt>じょうじょう</rt></ruby>しました。",
+   "zh": "美国公司「SpaceX」于6月12日在美国股票市场上市了。",
+   "en": "The American company SpaceX listed on the U.S. stock market on June 12.",
+   "t": [24.3, 34.36]
+  },
+  {
+   "ja": "この<ruby>上場<rt>じょうじょう</rt></ruby>で<ruby>集<rt>あつ</rt></ruby>めたお<ruby>金<rt>かね</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>は、<ruby>約<rt>やく</rt></ruby>12<ruby>兆円<rt>ちょうえん</rt></ruby>でした。",
+   "zh": "通过这次上市筹集的资金金额约为12万亿日元。",
+   "en": "The amount of money raised in this listing was about 12 trillion yen.",
+   "t": [35.06, 41.97]
+  },
+  {
+   "ja": "これは、<ruby>世界<rt>せかい</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、いちばん<ruby>大<rt>おお</rt></ruby>きな<ruby>金額<rt>きんがく</rt></ruby>です。",
+   "zh": "这是世界历史上最大的金额。",
+   "en": "This is the largest amount in the history of the world.",
+   "t": [42.67, 49.46]
+  },
+  {
+   "ja": "スペースXは、ロケットを<ruby>使<rt>つか</rt></ruby>って、<ruby>人<rt>ひと</rt></ruby>や<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>宇宙<rt>うちゅう</rt></ruby>に<ruby>運<rt>はこ</rt></ruby>ぶ<ruby>会社<rt>かいしゃ</rt></ruby>です。",
+   "zh": "SpaceX是用火箭把人和货物运往宇宙的公司。",
+   "en": "SpaceX is a company that uses rockets to carry people and cargo into space.",
+   "t": [50.16, 58.52]
+  },
+  {
+   "ja": "イーロン・マスクさんがつくった<ruby>会社<rt>かいしゃ</rt></ruby>で、<ruby>世界<rt>せかい</rt></ruby>でとても<ruby>有名<rt>ゆうめい</rt></ruby>です。",
+   "zh": "这是埃隆·马斯克创立的公司，在世界上非常有名。",
+   "en": "It is a company founded by Elon Musk, and it is very famous around the world.",
+   "t": [59.22, 66.22]
+  },
+  {
+   "ja": "また、「スターリンク」という、<ruby>宇宙<rt>うちゅう</rt></ruby>からインターネットを<ruby>届<rt>とど</rt></ruby>けるサービスもしています。",
+   "zh": "此外，还经营着叫做「星链」的、从太空传送互联网的服务。",
+   "en": "It also runs a service called \"Starlink,\" which delivers the internet from space.",
+   "t": [66.92, 75.3]
+  },
+  {
+   "ja": "<ruby>集<rt>あつ</rt></ruby>めたお<ruby>金<rt>かね</rt></ruby>は、<ruby>新<rt>あたら</rt></ruby>しいロケットやAIの<ruby>開発<rt>かいはつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "筹集到的资金计划用于新火箭和AI的开发。",
+   "en": "The money raised will be used to develop new rockets and AI.",
+   "t": [76, 83.68]
+  },
+  {
+   "ja": "<ruby>上場<rt>じょうじょう</rt></ruby>した<ruby>日<rt>ひ</rt></ruby>、<ruby>株<rt>かぶ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>より11%<ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "上市当天，股票价格比最初的价格上涨了11%。",
+   "en": "On the day of the listing, the share price rose 11% above the initial price.",
+   "t": [84.38, 93.4]
+  },
+  {
+   "ja": "<ruby>多<rt>おお</rt></ruby>くの<ruby>投資家<rt>とうしか</rt></ruby>が、この<ruby>会社<rt>かいしゃ</rt></ruby>のこれからに<ruby>期待<rt>きたい</rt></ruby>しています。",
+   "zh": "很多投资者对这家公司的未来抱有期待。",
+   "en": "Many investors have high hopes for this company's future.",
+   "t": [94.1, 100.25]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "ep085",
+ "lv": "N5-N4",
+ "date": "2026-07-24",
+ "title": "皇居千鳥ヶ淵で夏の夜の「灯ろう流し」",
+ "zh": "皇居千鸟渊举行夏夜“放河灯”",
+ "en": "Lanterns float at Chidorigafuchi by the Imperial Palace",
+ "words": [
+  ["灯ろう", "とうろう", "灯笼", "lantern"],
+  ["お堀", "おほり", "护城河", "moat"],
+  ["明かり", "あかり", "灯光；亮光", "light; lamp"],
+  ["うかぶ", "うかぶ", "漂浮；浮起", "to float"],
+  ["平和", "へいわ", "和平", "peace"],
+  ["願い", "ねがい", "愿望；心愿", "wish; hope"],
+  ["無料", "むりょう", "免费", "free of charge"],
+  ["前もって", "まえもって", "事先；提前", "in advance"],
+  ["案内", "あんない", "向导；引导", "guidance; showing around"],
+  ["有名", "ゆうめい", "有名；著名", "famous"],
+  ["集まる", "あつまる", "聚集；汇集", "to gather"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>皇居<rt>こうきょ</rt></ruby>のお<ruby>堀<rt>ほり</rt></ruby>「<ruby>千鳥ヶ淵<rt>ちどりがふち</rt></ruby>」で、7<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>と23<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、「<ruby>灯<rt>とう</rt></ruby>ろう<ruby>流<rt>なが</rt></ruby>し」がありました。",
+   "zh": "7月22日和23日的夜晚，在东京皇居的护城河「千鸟渊」举行了「放灯笼」活动。",
+   "en": "At \"Chidorigafuchi,\" a moat of the Imperial Palace in Tokyo, a \"lantern floating\" event took place on the nights of July 22nd and 23rd.",
+   "t": [21.02, 33.21]
+  },
+  {
+   "ja": "<ruby>灯<rt>とう</rt></ruby>ろうは、<ruby>紙<rt>かみ</rt></ruby>などで<ruby>作<rt>つく</rt></ruby>った<ruby>小<rt>ちい</rt></ruby>さな<ruby>明<rt>あ</rt></ruby>かりです。<ruby>中<rt>なか</rt></ruby>に<ruby>光<rt>ひかり</rt></ruby>を<ruby>入<rt>い</rt></ruby>れて、<ruby>夜<rt>よる</rt></ruby>、<ruby>水<rt>みず</rt></ruby>にうかべます。",
+   "zh": "灯笼是用纸等做成的小灯。人们把光放进里面，晚上让它漂在水上。",
+   "en": "Lanterns are small lights made of paper and other materials. A light is placed inside, and they are floated on the water at night.",
+   "t": [33.91, 45.36]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>約<rt>やく</rt></ruby>2000<ruby>個<rt>こ</rt></ruby>の<ruby>灯<rt>とう</rt></ruby>ろうが<ruby>水<rt>みず</rt></ruby>にうかびました。あたりは、きれいな<ruby>光<rt>ひかり</rt></ruby>でいっぱいになりました。",
+   "zh": "今年约有2000个灯笼漂浮在水面上。四周充满了美丽的光。",
+   "en": "This year, about 2,000 lanterns floated on the water. The area was filled with beautiful light.",
+   "t": [46.06, 57.46]
+  },
+  {
+   "ja": "<ruby>灯<rt>とう</rt></ruby>ろうには、<ruby>人々<rt>ひとびと</rt></ruby>が「ありがとう」の<ruby>気持<rt>きも</rt></ruby>ちや、<ruby>平和<rt>へいわ</rt></ruby>への<ruby>願<rt>ねが</rt></ruby>いを<ruby>書<rt>か</rt></ruby>きました。",
+   "zh": "人们在灯笼上写下了感谢的心情和对和平的愿望。",
+   "en": "On the lanterns, people wrote their feelings of \"thank you\" and their wishes for peace.",
+   "t": [58.16, 66.8]
+  },
+  {
+   "ja": "<ruby>灯<rt>とう</rt></ruby>ろう<ruby>流<rt>なが</rt></ruby>しは、<ruby>午後<rt>ごご</rt></ruby>7<ruby>時<rt>じ</rt></ruby>から8<ruby>時<rt>じ</rt></ruby>ごろまでありました。<ruby>見<rt>み</rt></ruby>るのは<ruby>無料<rt>むりょう</rt></ruby>でした。",
+   "zh": "放灯笼活动从晚上7点持续到8点左右。观看是免费的。",
+   "en": "The lantern floating took place from 7 p.m. until about 8 p.m. It was free to watch.",
+   "t": [67.5, 77.05]
+  },
+  {
+   "ja": "<ruby>灯<rt>とう</rt></ruby>ろうを<ruby>流<rt>なが</rt></ruby>したい<ruby>人<rt>ひと</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>もって1<ruby>個<rt>こ</rt></ruby>2000<ruby>円<rt>えん</rt></ruby>で<ruby>買<rt>か</rt></ruby>いました。<ruby>当日<rt>とうじつ</rt></ruby>は<ruby>買<rt>か</rt></ruby>うことができませんでした。",
+   "zh": "想放灯笼的人要事先以每个2000日元购买。当天不能购买。",
+   "en": "People who wanted to float a lantern bought one in advance for 2,000 yen each. They could not be bought on the day.",
+   "t": [77.75, 89.34]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>では、<ruby>約<rt>やく</rt></ruby>30<ruby>人<rt>にん</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>ボランティアが、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>を<ruby>英語<rt>えいご</rt></ruby>などで<ruby>案内<rt>あんない</rt></ruby>しました。",
+   "zh": "在会场，约30名学生志愿者用英语等语言为外国游客做向导。",
+   "en": "At the venue, about 30 student volunteers guided visitors from abroad in English and other languages.",
+   "t": [90.04, 100.84]
+  },
+  {
+   "ja": "このイベントは、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>千代田区<rt>ちよだく</rt></ruby>などが<ruby>行<rt>おこな</rt></ruby>いました。<ruby>千鳥ヶ淵<rt>ちどりがふち</rt></ruby>は、<ruby>春<rt>はる</rt></ruby>は<ruby>桜<rt>さくら</rt></ruby>でとても<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>です。",
+   "zh": "这个活动由东京的千代田区等主办。千鸟渊在春天是以樱花闻名的地方。",
+   "en": "This event was held by Tokyo's Chiyoda Ward and others. Chidorigafuchi is a place very famous for its cherry blossoms in spring.",
+   "t": [101.54, 114.55]
+  },
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>の<ruby>美<rt>うつく</rt></ruby>しい<ruby>光<rt>ひかり</rt></ruby>を<ruby>見<rt>み</rt></ruby>に、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "许多人聚集而来，观赏夏夜美丽的灯光。",
+   "en": "Many people gathered to see the beautiful lights on a summer night.",
+   "t": [115.25, 122.45]
+  }
+ ]
+}

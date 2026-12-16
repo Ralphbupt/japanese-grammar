@@ -1,0 +1,79 @@
+{
+ "id": "ep090",
+ "lv": "N5-N4",
+ "date": "2026-07-31",
+ "title": "沖縄美ら海水族館がアカマンボウの人工ふ化に世界で初めて成功",
+ "zh": "冲绳美丽海水族馆全球首次成功人工孵化月鱼",
+ "en": "Okinawa Churaumi Aquarium is first in world to hatch opah",
+ "words": [
+  ["アカマンボウ", "あかまんぼう", "月鱼", "opah (fish)"],
+  ["水族館", "すいぞくかん", "水族馆", "aquarium"],
+  ["卵", "たまご", "蛋；卵", "egg"],
+  ["かえす", "かえす", "孵化", "to hatch (an egg)"],
+  ["成功", "せいこう", "成功", "success"],
+  ["丸い", "まるい", "圆的", "round"],
+  ["銀色", "ぎんいろ", "银色", "silver color"],
+  ["深さ", "ふかさ", "深度", "depth"],
+  ["温かい", "あたたかい", "温暖的", "warm"],
+  ["育てる", "そだてる", "培育；养育", "to raise; to bring up"],
+  ["世話", "せわ", "照顾", "care; looking after"],
+  ["透明", "とうめい", "透明", "transparent"],
+  ["研究", "けんきゅう", "研究", "research"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>沖縄県<rt>おきなわけん</rt></ruby>の<ruby>美<rt>ちゅ</rt></ruby>ら<ruby>海<rt>うみ</rt></ruby><ruby>水族館<rt>すいぞくかん</rt></ruby>が、「アカマンボウ」という<ruby>魚<rt>さかな</rt></ruby>の<ruby>赤<rt>あか</rt></ruby>ちゃんを、<ruby>人<rt>ひと</rt></ruby>の<ruby>手<rt>て</rt></ruby>で<ruby>卵<rt>たまご</rt></ruby>からかえすことに、<ruby>世界<rt>せかい</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めて<ruby>成功<rt>せいこう</rt></ruby>しました。",
+   "zh": "冲绳县的美丽海水族馆在世界上首次成功地用人工方法孵化出了名为「月鱼」的鱼的宝宝。",
+   "en": "Okinawa's Churaumi Aquarium has succeeded, for the first time in the world, in hatching baby fish called opah from eggs by human hands.",
+   "t": [22.34, 37.34]
+  },
+  {
+   "ja": "アカマンボウは、<ruby>丸<rt>まる</rt></ruby>い<ruby>形<rt>かたち</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きい<ruby>魚<rt>さかな</rt></ruby>です。<ruby>体<rt>からだ</rt></ruby>は<ruby>銀色<rt>ぎんいろ</rt></ruby>で、ひれは<ruby>赤<rt>あか</rt></ruby>くて、とてもきれいです。",
+   "zh": "月鱼是一种体形圆圆的大鱼。身体是银色的，鱼鳍是红色的，非常漂亮。",
+   "en": "The opah is a large, round fish. Its body is silver and its fins are red, and it is very beautiful.",
+   "t": [38.04, 50.25]
+  },
+  {
+   "ja": "アカマンボウは、<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>のほうから、<ruby>深<rt>ふか</rt></ruby>さ500メートルくらいの<ruby>所<rt>ところ</rt></ruby>まで<ruby>泳<rt>およ</rt></ruby>いでいます。",
+   "zh": "月鱼从海的上层一直游到大约500米深的地方。",
+   "en": "The opah swims from near the surface of the sea down to a depth of about 500 meters.",
+   "t": [50.95, 60.38]
+  },
+  {
+   "ja": "そして、アカマンボウは、<ruby>体<rt>からだ</rt></ruby>の<ruby>全部<rt>ぜんぶ</rt></ruby>が<ruby>海<rt>うみ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>より<ruby>温<rt>あたた</rt></ruby>かい、<ruby>世界<rt>せかい</rt></ruby>でただ<ruby>一<rt>ひと</rt></ruby>つの<ruby>魚<rt>さかな</rt></ruby>です。",
+   "zh": "而且，月鱼是世界上唯一一种全身都比海水温暖的鱼。",
+   "en": "And the opah is the only fish in the world whose whole body is warmer than the seawater.",
+   "t": [61.08, 71.93]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>海<rt>うみ</rt></ruby>でとれたアカマンボウから、<ruby>卵<rt>たまご</rt></ruby>をとりました。",
+   "zh": "水族馆的工作人员从冲绳附近海域捕获的月鱼身上取出了卵。",
+   "en": "The aquarium staff took eggs from an opah caught in the sea near Okinawa.",
+   "t": [72.63, 82.62]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、その<ruby>卵<rt>たまご</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>育<rt>そだ</rt></ruby>てて、<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれるまで、<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>世話<rt>せわ</rt></ruby>をしました。",
+   "zh": "水族馆的工作人员精心培育这些卵，每天照顾它们，直到宝宝出生。",
+   "en": "The aquarium staff carefully raised the eggs and took care of them every day until the babies were born.",
+   "t": [83.32, 95.08]
+  },
+  {
+   "ja": "<ruby>生<rt>う</rt></ruby>まれた<ruby>赤<rt>あか</rt></ruby>ちゃんは、<ruby>大<rt>おお</rt></ruby>きさが7ミリくらいで、<ruby>体<rt>からだ</rt></ruby>は<ruby>細<rt>ほそ</rt></ruby>くて、<ruby>透明<rt>とうめい</rt></ruby>です。",
+   "zh": "出生的宝宝大约7毫米长，身体细细的，而且是透明的。",
+   "en": "The babies that were born are about 7 millimeters long, with thin, transparent bodies.",
+   "t": [95.78, 104.63]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは<ruby>今<rt>いま</rt></ruby>、<ruby>水族館<rt>すいぞくかん</rt></ruby>の1<ruby>階<rt>かい</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>で、<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "现在可以在水族馆一楼的展厅里看到这些宝宝。",
+   "en": "The babies can now be seen in a room on the first floor of the aquarium.",
+   "t": [105.33, 112.94]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>は、「<ruby>大<rt>おお</rt></ruby>きな<ruby>海<rt>うみ</rt></ruby>の<ruby>魚<rt>さかな</rt></ruby>のことは、まだ<ruby>分<rt>わ</rt></ruby>からないことが<ruby>多<rt>おお</rt></ruby>いです。この<ruby>研究<rt>けんきゅう</rt></ruby>は、とても<ruby>大切<rt>たいせつ</rt></ruby>です」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "水族馆表示：「关于大型海洋鱼类，还有很多不了解的地方。这项研究非常重要。」",
+   "en": "The aquarium says, \"There is still a lot we don't know about large ocean fish. This research is very important.\"",
+   "t": [113.64, 128.86]
+  }
+ ]
+}

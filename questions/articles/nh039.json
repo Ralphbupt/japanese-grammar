@@ -1,0 +1,203 @@
+{
+ "id": "nh039",
+ "lv": "N3-N2",
+ "date": "2026-12-14",
+ "title": "食べ物の消費税、8%から1%へ？　今日の午後、1票差の採決",
+ "zh": "食品消费税或从8%降至1% 参议院今天下午表决",
+ "en": "Food tax cut from 8% to 1% faces a knife-edge upper house vote",
+ "words": [
+  ["採決", "さいけつ", "表决", "vote (on a bill)"],
+  ["否決", "ひけつ", "否决", "rejection (by vote)"],
+  ["可決", "かけつ", "通过（表决）", "approval (by vote)"],
+  ["与党", "よとう", "执政党", "ruling party"],
+  ["野党", "やとう", "在野党", "opposition party"],
+  ["無所属", "むしょぞく", "无党派", "independent (not in a party)"],
+  ["延長", "えんちょう", "延长", "extension"],
+  ["反発", "はんぱつ", "反对，抵触", "pushback, opposition"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "法案では、いつから何年間、食料品の消費税を1%にしますか。",
+   "2027年4月から2年間です。"
+  ],
+  [
+   "消費税が下がらず、10%のままなのは、何ですか。",
+   "外食とお酒です。"
+  ],
+  [
+   "特別委員会では、何票の差で否決されましたか。",
+   "1票の差です。賛成19、反対20でした。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>食料品<rt>しょくりょうひん</rt></ruby>にかかる<ruby>消費税<rt>しょうひぜい</rt></ruby>を、<ruby>今<rt>いま</rt></ruby>の8%から1%に<ruby>下<rt>さ</rt></ruby>げる<ruby>法案<rt>ほうあん</rt></ruby>が、14<ruby>日<rt>か</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、<ruby>参議院<rt>さんぎいん</rt></ruby>の<ruby>本会議<rt>ほんかいぎ</rt></ruby>で<ruby>採決<rt>さいけつ</rt></ruby>されます。",
+   "zh": "将食品消费税从现在的8%下调至1%的法案，将于14日下午在参议院全体会议上表决。",
+   "en": "A bill to cut the consumption tax on food from the current 8% to 1% will be put to a vote in the upper house plenary session on the afternoon of the 14th.",
+   "t": [16.62, 25.52]
+  },
+  {
+   "ja": "<ruby>法案<rt>ほうあん</rt></ruby>では、2027<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から2<ruby>年間<rt>ねんかん</rt></ruby>、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>を1%にします。",
+   "zh": "根据法案，从2027年4月起的两年间，食品和饮料的消费税将降为1%。",
+   "en": "Under the bill, the consumption tax on food and drinks would be 1% for two years from April 2027.",
+   "t": [26.32, 33.22]
+  },
+  {
+   "ja": "ただし、<ruby>外食<rt>がいしょく</rt></ruby>とお<ruby>酒<rt>さけ</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じ10%のままです。",
+   "zh": "不过，在外就餐和酒类仍维持现在的10%。",
+   "en": "However, eating out and alcohol would stay at 10%, as now.",
+   "t": [33.92, 38.02]
+  },
+  {
+   "ja": "<ruby>消費税<rt>しょうひぜい</rt></ruby>は1989<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりましたが、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>税率<rt>ぜいりつ</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がることになれば、37<ruby>年<rt>ねん</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "消费税始于1989年，如果食品税率下调，将是37年来的第一次。",
+   "en": "The consumption tax began in 1989; if the rate on food is lowered, it will be the first time in 37 years.",
+   "t": [38.72, 46.12]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>負担<rt>ふたん</rt></ruby>を<ruby>軽<rt>かる</rt></ruby>くするための<ruby>新<rt>あたら</rt></ruby>しい<ruby>給付<rt>きゅうふ</rt></ruby>も、2027<ruby>年度<rt>ねんど</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "政府还计划从2027财年起，开始发放减轻劳动者负担的新补助。",
+   "en": "The government also plans to start a new payment to ease the burden on working people from fiscal 2027.",
+   "t": [46.92, 53.52]
+  },
+  {
+   "ja": "この<ruby>法案<rt>ほうあん</rt></ruby>は、11<ruby>日<rt>にち</rt></ruby>の<ruby>参議院<rt>さんぎいん</rt></ruby>の<ruby>特別<rt>とくべつ</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>で、<ruby>賛成<rt>さんせい</rt></ruby>19、<ruby>反対<rt>はんたい</rt></ruby>20の、1<ruby>票<rt>ひょう</rt></ruby>の<ruby>差<rt>さ</rt></ruby>で<ruby>否決<rt>ひけつ</rt></ruby>されました。",
+   "zh": "该法案在11日的参议院特别委员会上，以19票赞成、20票反对，一票之差被否决。",
+   "en": "On the 11th, the bill was voted down in an upper house special committee by one vote, 19 to 20.",
+   "t": [54.12, 62.32]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>が<ruby>出<rt>だ</rt></ruby>した<ruby>法案<rt>ほうあん</rt></ruby>が<ruby>委員会<rt>いいんかい</rt></ruby>で<ruby>否決<rt>ひけつ</rt></ruby>されるのは、2009<ruby>年<rt>ねん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、17<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "政府提交的法案在委员会被否决，是2009年以来、时隔17年的第一次。",
+   "en": "It is the first time in 17 years, since 2009, that a government bill has been voted down in committee.",
+   "t": [63.02, 68.52]
+  },
+  {
+   "ja": "<ruby>参議院<rt>さんぎいん</rt></ruby>では、<ruby>自民党<rt>じみんとう</rt></ruby>と<ruby>日本<rt>にっぽん</rt></ruby><ruby>維新<rt>いしん</rt></ruby>の<ruby>会<rt>かい</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせても、<ruby>議員<rt>ぎいん</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>半分<rt>はんぶん</rt></ruby>に<ruby>届<rt>とど</rt></ruby>いていません。",
+   "zh": "在参议院，自民党和日本维新会加起来，议员人数也不到半数。",
+   "en": "In the upper house, the Liberal Democratic Party and Nippon Ishin together do not make up half of the members.",
+   "t": [69.12, 74.82]
+  },
+  {
+   "ja": "このため、<ruby>与党<rt>よとう</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby><ruby>保守党<rt>ほしゅとう</rt></ruby>や<ruby>無所属<rt>むしょぞく</rt></ruby>の<ruby>議員<rt>ぎいん</rt></ruby>の<ruby>賛成<rt>さんせい</rt></ruby>を<ruby>得<rt>え</rt></ruby>て、<ruby>本会議<rt>ほんかいぎ</rt></ruby>で「<ruby>逆転<rt>ぎゃくてん</rt></ruby><ruby>可決<rt>かけつ</rt></ruby>」することを<ruby>目指<rt>めざ</rt></ruby>しています。",
+   "zh": "因此，执政党希望获得日本保守党和无党派议员的支持，在全体会议上实现“逆转通过”。",
+   "en": "So the ruling parties aim to win the support of the Conservative Party of Japan and independent lawmakers and pass it in the plenary session, reversing the committee vote.",
+   "t": [75.42, 82.72]
+  },
+  {
+   "ja": "<ruby>無所属<rt>むしょぞく</rt></ruby>の<ruby>議員<rt>ぎいん</rt></ruby>2<ruby>人<rt>ひと</rt></ruby>が、<ruby>賛成<rt>さんせい</rt></ruby>する<ruby>考<rt>かんが</rt></ruby>えを<ruby>示<rt>しめ</rt></ruby>していて、<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>賛成<rt>さんせい</rt></ruby>すれば、<ruby>半分<rt>はんぶん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>える<ruby>計算<rt>けいさん</rt></ruby>です。",
+   "zh": "两名无党派议员已表示将投赞成票，如果全部赞成，按计算将超过半数。",
+   "en": "Two independent lawmakers have said they will vote for it, and if all of them do, the count would pass half.",
+   "t": [83.42, 89.92]
+  },
+  {
+   "ja": "<ruby>委員会<rt>いいんかい</rt></ruby>で<ruby>否決<rt>ひけつ</rt></ruby>された<ruby>法案<rt>ほうあん</rt></ruby>が、<ruby>本会議<rt>ほんかいぎ</rt></ruby>で<ruby>逆転<rt>ぎゃくてん</rt></ruby>して<ruby>可決<rt>かけつ</rt></ruby>されれば、1979<ruby>年<rt>ねん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、47<ruby>年<rt>ねん</rt></ruby>ぶりになります。",
+   "zh": "在委员会被否决的法案如果在全体会议上逆转通过，将是1979年以来、时隔47年的第一次。",
+   "en": "If a bill rejected in committee is passed in the plenary session, it will be the first time in 47 years, since 1979.",
+   "t": [90.62, 98.42]
+  },
+  {
+   "ja": "<ruby>国会<rt>こっかい</rt></ruby>は、12<ruby>日<rt>にち</rt></ruby>までの<ruby>予定<rt>よてい</rt></ruby>でしたが、23<ruby>日<rt>にち</rt></ruby>まで<ruby>延長<rt>えんちょう</rt></ruby>されました。",
+   "zh": "国会原定到12日结束，现已延长至23日。",
+   "en": "The Diet session was due to end on the 12th but has been extended to the 23rd.",
+   "t": [99.02, 103.22]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>野党<rt>やとう</rt></ruby>は、こうした<ruby>進<rt>すす</rt></ruby>め<ruby>方<rt>かた</rt></ruby>を「<ruby>異例<rt>いれい</rt></ruby>だ」として、<ruby>反発<rt>はんぱつ</rt></ruby>しています。",
+   "zh": "另一方面，在野党批评这种做法“不同寻常”，表示反对。",
+   "en": "Meanwhile, the opposition parties are pushing back, calling this way of proceeding \"unusual.\"",
+   "t": [103.92, 107.92]
+  },
+  {
+   "ja": "<ruby>法案<rt>ほうあん</rt></ruby>が<ruby>成立<rt>せいりつ</rt></ruby>すれば、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>から、スーパーなどで<ruby>買<rt>か</rt></ruby>う<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>税金<rt>ぜいきん</rt></ruby>が、<ruby>大<rt>おお</rt></ruby>きく<ruby>下<rt>さ</rt></ruby>がることになります。",
+   "zh": "如果法案获得通过，从明年春天起，在超市等购买的食品税负将大幅下降。",
+   "en": "If the bill becomes law, the tax on food bought at supermarkets and other stores will fall sharply from next spring.",
+   "t": [108.42, 115.02]
+  },
+  {
+   "ja": "<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>は8%です。",
+   "zh": "食品的消费税目前是8%。",
+   "en": "The consumption tax on food is now 8%.",
+   "t": [116.66, 119.86]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、スーパーで1000<ruby>円<rt>えん</rt></ruby>の<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をすると、<ruby>税金<rt>ぜいきん</rt></ruby>は80<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "比如，在超市买1000日元的东西，税是80日元。",
+   "en": "For example, if you buy 1,000 yen of groceries at a supermarket, the tax is 80 yen.",
+   "t": [120.86, 125.26]
+  },
+  {
+   "ja": "これが1%になれば、<ruby>税金<rt>ぜいきん</rt></ruby>は10<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "如果变成1%，税就只有10日元。",
+   "en": "If it becomes 1%, the tax would be 10 yen.",
+   "t": [126.26, 129.56]
+  },
+  {
+   "ja": "<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きい<ruby>家<rt>いえ</rt></ruby>ほど、<ruby>違<rt>ちが</rt></ruby>いを<ruby>感<rt>かん</rt></ruby>じやすいでしょう。",
+   "zh": "每天买东西花得越多的家庭，越容易感受到差别吧。",
+   "en": "The more a household spends on daily shopping, the more it will probably feel the difference.",
+   "t": [130.86, 135.16]
+  },
+  {
+   "ja": "ただ、レストランで<ruby>食<rt>た</rt></ruby>べる<ruby>外食<rt>がいしょく</rt></ruby>や、お<ruby>酒<rt>さけ</rt></ruby>は、10%のまま<ruby>変<rt>か</rt></ruby>わりません。",
+   "zh": "不过，在餐厅吃饭的外食和酒类，仍然是10%不变。",
+   "en": "But eating out at restaurants and alcohol stay at 10%, unchanged.",
+   "t": [136.46, 141.26]
+  },
+  {
+   "ja": "お<ruby>店<rt>みせ</rt></ruby>で<ruby>買<rt>か</rt></ruby>ったお<ruby>弁当<rt>べんとう</rt></ruby>も、<ruby>家<rt>いえ</rt></ruby>に<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>って<ruby>食<rt>た</rt></ruby>べれば<ruby>食料品<rt>しょくりょうひん</rt></ruby>ですが、お<ruby>店<rt>みせ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>食<rt>た</rt></ruby>べると<ruby>外食<rt>がいしょく</rt></ruby>になります。",
+   "zh": "在店里买的便当，带回家吃算食品，但在店内吃就算外食。",
+   "en": "A boxed lunch bought at a shop counts as food if you take it home, but if you eat it in the shop it counts as eating out.",
+   "t": [142.46, 149.46]
+  },
+  {
+   "ja": "それに、<ruby>下<rt>さ</rt></ruby>がるのは2<ruby>年間<rt>ねんかん</rt></ruby>だけの<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "而且，下调预计只持续两年。",
+   "en": "And the cut is planned for only two years.",
+   "t": [150.66, 153.46]
+  },
+  {
+   "ja": "<ruby>予定<rt>よてい</rt></ruby>では、1%になるのは、2029<ruby>年<rt>ねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>までです。",
+   "zh": "按计划，1%的税率持续到2029年3月。",
+   "en": "Under the plan, the 1% rate lasts until March 2029.",
+   "t": [154.86, 159.26]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>は、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げが<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "最近，食品价格持续上涨。",
+   "en": "Food prices have been going up lately.",
+   "t": [160.66, 163.16]
+  },
+  {
+   "ja": "<ruby>民間<rt>みんかん</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>によると、<ruby>来年<rt>らいねん</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>までに<ruby>値上<rt>ねあ</rt></ruby>げが<ruby>決<rt>き</rt></ruby>まった<ruby>食品<rt>しょくひん</rt></ruby>は、もう4000<ruby>品目<rt>ひんもく</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えています。",
+   "zh": "据民间调查公司统计，到明年4月为止已确定涨价的食品已超过4000种。",
+   "en": "According to a private research firm, more than 4,000 food items are already set to rise in price by next April.",
+   "t": [164.36, 171.16]
+  },
+  {
+   "ja": "ですから、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が、この<ruby>法案<rt>ほうあん</rt></ruby>の<ruby>行方<rt>ゆくえ</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>しています。",
+   "zh": "所以，很多人都在关注这项法案的走向。",
+   "en": "That's why many people are watching what happens to this bill.",
+   "t": [172.46, 176.56]
+  },
+  {
+   "ja": "<ruby>参議院<rt>さんぎいん</rt></ruby>では、<ruby>与党<rt>よとう</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないため、<ruby>最後<rt>さいご</rt></ruby>は<ruby>数人<rt>すうにん</rt></ruby>の<ruby>議員<rt>ぎいん</rt></ruby>の1<ruby>票<rt>ひょう</rt></ruby>が、<ruby>結果<rt>けっか</rt></ruby>を<ruby>決<rt>き</rt></ruby>めることになりそうです。",
+   "zh": "在参议院，由于执政党人数不足，最后可能要由几位议员的一票来决定结果。",
+   "en": "In the upper house the ruling parties are short of votes, so in the end a few lawmakers' votes will likely decide the result.",
+   "t": [178.06, 184.86]
+  },
+  {
+   "ja": "<ruby>委員会<rt>いいんかい</rt></ruby>では、たった1<ruby>票<rt>ひょう</rt></ruby>の<ruby>差<rt>さ</rt></ruby>で<ruby>否決<rt>ひけつ</rt></ruby>されました。",
+   "zh": "在委员会上，法案仅以一票之差被否决。",
+   "en": "In committee, it was rejected by just one vote.",
+   "t": [186.26, 189.36]
+  },
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、<ruby>本会議<rt>ほんかいぎ</rt></ruby>でどうなるのか。<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>にかかわる、<ruby>大切<rt>たいせつ</rt></ruby>な1<ruby>票<rt>ひょう</rt></ruby>です。",
+   "zh": "今天下午的全体会议结果会如何？这是关系到食品价格的重要一票。",
+   "en": "What will happen in today's plenary session? It's an important vote that affects food prices.",
+   "t": [190.66, 196.86]
+  }
+ ]
+}

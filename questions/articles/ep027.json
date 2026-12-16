@@ -1,0 +1,76 @@
+{
+ "id": "ep027",
+ "lv": "N5-N4",
+ "date": "2026-06-18",
+ "title": "日本銀行が金利を1%に上げました",
+ "zh": "日本央行加息至1%",
+ "en": "Bank of Japan raises interest rate to 1%",
+ "words": [
+  ["日本銀行", "にほんぎんこう", "日本银行", "Bank of Japan"],
+  ["金利", "きんり", "利率", "interest rate"],
+  ["借りる", "かりる", "借（入）", "to borrow"],
+  ["久しぶり", "ひさしぶり", "时隔很久、好久", "after a long time"],
+  ["値段", "ねだん", "价格", "price"],
+  ["上げる", "あげる", "提高、上调", "to raise; lift up"],
+  ["貯金", "ちょきん", "存款、储蓄", "savings; saving money"],
+  ["返す", "かえす", "归还、偿还", "to return; pay back"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["生活", "せいかつ", "生活", "daily life"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本銀行<rt>にっぽんぎんこう</rt></ruby>が、<ruby>金利<rt>きんり</rt></ruby>を1%に<ruby>上<rt>あ</rt></ruby>げました。",
+   "zh": "日本银行把利率上调到了1%。",
+   "en": "The Bank of Japan raised its interest rate to 1%.",
+   "t": [19.48, 25.26]
+  },
+  {
+   "ja": "<ruby>金利<rt>きんり</rt></ruby>は、お<ruby>金<rt>かね</rt></ruby>を<ruby>借<rt>か</rt></ruby>りるときにはらう、お<ruby>金<rt>かね</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>のことです。",
+   "zh": "利率，就是借钱时要付的「钱的价格」。",
+   "en": "The interest rate is the price of money that you pay when you borrow money.",
+   "t": [25.96, 32.78]
+  },
+  {
+   "ja": "<ruby>金利<rt>きんり</rt></ruby>が1%になるのは、とても<ruby>久<rt>ひさ</rt></ruby>しぶりです。",
+   "zh": "利率达到1%，已经很久没有过了。",
+   "en": "It has been a very long time since the interest rate was 1%.",
+   "t": [33.48, 39.41]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>、いろいろな<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなっています。",
+   "zh": "最近，各种东西的价格都在上涨。",
+   "en": "Recently, the prices of all kinds of things have been rising.",
+   "t": [40.11, 45.53]
+  },
+  {
+   "ja": "それで、<ruby>日本銀行<rt>にっぽんぎんこう</rt></ruby>は<ruby>金利<rt>きんり</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げることにしました。",
+   "zh": "于是，日本银行决定上调利率。",
+   "en": "So the Bank of Japan decided to raise the interest rate.",
+   "t": [46.23, 52.26]
+  },
+  {
+   "ja": "<ruby>金利<rt>きんり</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がると、<ruby>銀行<rt>ぎんこう</rt></ruby>に<ruby>貯金<rt>ちょきん</rt></ruby>している<ruby>人<rt>ひと</rt></ruby>は、もらえるお<ruby>金<rt>かね</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>増<rt>ふ</rt></ruby>えます。",
+   "zh": "利率一涨，在银行存钱的人能拿到的钱就会稍微增加。",
+   "en": "When interest rates rise, people who keep savings in the bank receive a little more money.",
+   "t": [52.96, 61.28]
+  },
+  {
+   "ja": "でも、お<ruby>金<rt>かね</rt></ruby>を<ruby>借<rt>か</rt></ruby>りている<ruby>人<rt>ひと</rt></ruby>は、<ruby>返<rt>かえ</rt></ruby>すお<ruby>金<rt>かね</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えます。",
+   "zh": "但是，借了钱的人，要还的钱会变多。",
+   "en": "But people who have borrowed money will have to pay back more.",
+   "t": [61.98, 67.94]
+  },
+  {
+   "ja": "<ruby>家<rt>いえ</rt></ruby>を<ruby>買<rt>か</rt></ruby>うためにお<ruby>金<rt>かね</rt></ruby>を<ruby>借<rt>か</rt></ruby>りた<ruby>家庭<rt>かてい</rt></ruby>は、<ruby>毎月<rt>まいつき</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるかもしれません。",
+   "zh": "为买房而借钱的家庭，每月要付的钱可能会增加。",
+   "en": "Households that borrowed money to buy a home may have to pay more each month.",
+   "t": [68.64, 76.63]
+  },
+  {
+   "ja": "これから、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>生活<rt>せいかつ</rt></ruby>がどうなるか、みんなが<ruby>見<rt>み</rt></ruby>ています。",
+   "zh": "今后我们的生活会变成什么样，大家都在关注。",
+   "en": "Everyone is watching to see how our lives will change from now on.",
+   "t": [77.33, 84.1]
+  }
+ ]
+}

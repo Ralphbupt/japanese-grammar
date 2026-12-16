@@ -1,0 +1,102 @@
+{
+ "id": "ep236",
+ "lv": "N4-N3",
+ "date": "2026-10-21",
+ "title": "東京・大阪・名古屋で、観測史上最も遅い真夏日",
+ "zh": "东京、大阪、名古屋迎来观测史上最晚盛夏日",
+ "en": "Tokyo, Osaka and Nagoya see their latest 30-degree day on record",
+ "words": [
+  ["季節外れ", "きせつはずれ", "不合时节，反常", "out of season, unseasonable"],
+  ["最高気温", "さいこうきおん", "最高气温", "highest temperature of the day"],
+  ["真夏日", "まなつび", "盛夏日（气温30度以上的日子）", "a day of 30°C or more"],
+  ["観測", "かんそく", "观测", "observation (of weather)"],
+  ["記録", "きろく", "纪录", "record"],
+  ["地点", "ちてん", "地点", "point, location"],
+  ["暖かい", "あたたかい", "温暖的", "warm"],
+  ["一方", "いっぽう", "另一方面", "on the other hand"],
+  ["冷たい", "つめたい", "冷的，凉的", "cold (to the touch, air)"],
+  ["予想", "よそう", "预测，预想", "forecast, prediction"],
+  ["体調", "たいちょう", "身体状况", "physical condition, health"],
+  ["見込み", "みこみ", "预计，估计", "expectation, forecast"]
+ ],
+ "s": [
+  {
+   "ja": "21<ruby>日<rt>にち</rt></ruby>、<ruby>西日本<rt>にしにほん</rt></ruby>と<ruby>東日本<rt>ひがしにほん</rt></ruby>の<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>で、<ruby>季節外<rt>きせつはず</rt></ruby>れの<ruby>暑<rt>あつ</rt></ruby>さになりました。",
+   "zh": "21日，西日本和东日本的太平洋一侧出现了反常的炎热天气。",
+   "en": "On the 21st, unseasonable heat hit the Pacific side of western and eastern Japan.",
+   "t": [17.3, 27.54]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>では、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が30.3<ruby>度<rt>ど</rt></ruby>まで<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "东京市中心的最高气温升到了30.3度。",
+   "en": "In central Tokyo, the high temperature rose to 30.3 degrees.",
+   "t": [28.24, 35.8]
+  },
+  {
+   "ja": "30<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は「<ruby>真夏日<rt>まなつび</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれます。",
+   "zh": "30度以上的日子被称为“盛夏日”。",
+   "en": "Days of 30 degrees or more are called \"manatsubi,\" or midsummer days.",
+   "t": [36.5, 42.14]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>では、<ruby>観測<rt>かんそく</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めてから、<ruby>最<rt>もっと</rt></ruby>も<ruby>遅<rt>おそ</rt></ruby>い<ruby>真夏日<rt>まなつび</rt></ruby>になりました。",
+   "zh": "东京市中心迎来了有观测以来最晚的盛夏日。",
+   "en": "In central Tokyo, it was the latest midsummer day since records began.",
+   "t": [42.84, 51.53]
+  },
+  {
+   "ja": "<ruby>大阪市<rt>おおさかし</rt></ruby>は31.2<ruby>度<rt>ど</rt></ruby>、<ruby>名古屋市<rt>なごやし</rt></ruby>は31.4<ruby>度<rt>ど</rt></ruby>で、どちらも<ruby>最<rt>もっと</rt></ruby>も<ruby>遅<rt>おそ</rt></ruby>い<ruby>真夏日<rt>まなつび</rt></ruby>の<ruby>記録<rt>きろく</rt></ruby>です。",
+   "zh": "大阪市31.2度，名古屋市31.4度，都创下了最晚盛夏日的纪录。",
+   "en": "Osaka City reached 31.2 degrees and Nagoya City 31.4 degrees, both records for the latest midsummer day.",
+   "t": [52.23, 64.14]
+  },
+  {
+   "ja": "<ruby>大阪<rt>おおさか</rt></ruby>では、93<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>記録<rt>きろく</rt></ruby>が<ruby>変<rt>か</rt></ruby>わりました。",
+   "zh": "大阪的纪录时隔93年被改写。",
+   "en": "In Osaka, the record changed for the first time in 93 years.",
+   "t": [64.84, 71.32]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の150<ruby>以上<rt>いじょう</rt></ruby>の<ruby>地点<rt>ちてん</rt></ruby>で、<ruby>気温<rt>きおん</rt></ruby>が30<ruby>度<rt>ど</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "全国150多个地点气温超过了30度。",
+   "en": "Temperatures went above 30 degrees at more than 150 locations nationwide.",
+   "t": [72.02, 79.5]
+  },
+  {
+   "ja": "<ruby>宮崎県<rt>みやざきけん</rt></ruby><ruby>日向<rt>ひゅうが</rt></ruby><ruby>市<rt>し</rt></ruby>では33.6<ruby>度<rt>ど</rt></ruby>まで<ruby>上<rt>あ</rt></ruby>がり、10<ruby>月<rt>がつ</rt></ruby><ruby>下旬<rt>げじゅん</rt></ruby>として<ruby>国内<rt>こくない</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>高<rt>たか</rt></ruby>い<ruby>気温<rt>きおん</rt></ruby>になりました。",
+   "zh": "宫崎县日向市升到33.6度，成为国内10月下旬的最高气温。",
+   "en": "In Hyuga City, Miyazaki Prefecture, the temperature rose to 33.6 degrees, the highest temperature in Japan for late October.",
+   "t": [80.2, 92.4]
+  },
+  {
+   "ja": "<ruby>南<rt>みなみ</rt></ruby>から<ruby>暖<rt>あたた</rt></ruby>かい<ruby>空気<rt>くうき</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れ<ruby>込<rt>こ</rt></ruby>んだことが、<ruby>原因<rt>げんいん</rt></ruby>です。",
+   "zh": "原因是从南方流入的暖空气。",
+   "en": "The cause was warm air flowing in from the south.",
+   "t": [93.1, 99.65]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>北海道<rt>ほっかいどう</rt></ruby>では<ruby>寒<rt>さむ</rt></ruby>くて、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が10<ruby>度<rt>ど</rt></ruby>に<ruby>届<rt>とど</rt></ruby>かない<ruby>所<rt>ところ</rt></ruby>もありました。",
+   "zh": "另一方面，北海道很冷，也有地方最高气温不到10度。",
+   "en": "Meanwhile, it was cold in Hokkaido, and in some places the high temperature did not reach 10 degrees.",
+   "t": [100.35, 109.52]
+  },
+  {
+   "ja": "22<ruby>日<rt>にち</rt></ruby>は<ruby>北<rt>きた</rt></ruby>から<ruby>冷<rt>つめ</rt></ruby>たい<ruby>空気<rt>くうき</rt></ruby>が<ruby>入<rt>はい</rt></ruby>って、<ruby>気温<rt>きおん</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>下<rt>さ</rt></ruby>がる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "22日冷空气从北方进入，预计气温将大幅下降。",
+   "en": "On the 22nd, cold air is expected to come in from the north, and temperatures are expected to drop sharply.",
+   "t": [110.22, 118.81]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>や<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>最高気温<rt>さいこうきおん</rt></ruby>は、23<ruby>度<rt>ど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>です。",
+   "zh": "东京和大阪的最高气温预计为23度。",
+   "en": "The high temperatures in Tokyo and Osaka are forecast to be 23 degrees.",
+   "t": [119.51, 126.59]
+  },
+  {
+   "ja": "<ruby>急<rt>きゅう</rt></ruby>に<ruby>気温<rt>きおん</rt></ruby>が<ruby>変<rt>か</rt></ruby>わるので、<ruby>体調<rt>たいちょう</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "气温变化很快，请注意身体。",
+   "en": "The temperature will change suddenly, so please take care of your health.",
+   "t": [127.29, 133.46]
+  }
+ ]
+}

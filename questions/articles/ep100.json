@@ -1,0 +1,81 @@
+{
+ "id": "ep100",
+ "lv": "N5-N4",
+ "date": "2026-08-05",
+ "title": "秋田の夏祭り「竿燈まつり」が始まる",
+ "zh": "秋田夏日祭典“竿灯祭”开幕",
+ "en": "Akita Kanto Festival kicks off",
+ "words": [
+  ["祭り", "まつり", "节日；祭典", "festival"],
+  ["続く", "つづく", "持续", "to continue"],
+  ["竹", "たけ", "竹子", "bamboo"],
+  ["棒", "ぼう", "棍子；杆", "pole; stick"],
+  ["提灯", "ちょうちん", "灯笼", "paper lantern"],
+  ["ろうそく", "ろうそく", "蜡烛", "candle"],
+  ["重さ", "おもさ", "重量", "weight"],
+  ["額", "ひたい", "额头", "forehead"],
+  ["肩", "かた", "肩膀", "shoulder"],
+  ["腰", "こし", "腰", "hip; lower back"],
+  ["技", "わざ", "技巧；绝技", "skill; technique"],
+  ["米", "こめ", "大米", "rice"],
+  ["穂", "ほ", "稻穗", "ear of rice; head of grain"],
+  ["願い", "ねがい", "愿望", "wish"],
+  ["描く", "かく", "画", "to draw"]
+ ],
+ "s": [
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>、<ruby>秋田県<rt>あきたけん</rt></ruby>の<ruby>秋田市<rt>あきたし</rt></ruby>で、<ruby>夏<rt>なつ</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きい<ruby>祭<rt>まつ</rt></ruby>り「<ruby>竿燈<rt>かんとう</rt></ruby>まつり」が<ruby>始<rt>はじ</rt></ruby>まりました。<ruby>祭<rt>まつ</rt></ruby>りは、8<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "8月3日，在秋田县秋田市，盛大的夏日祭典「竿灯祭」开幕了。祭典将持续到8月6日。",
+   "en": "On August 3, the big summer festival \"Kanto Festival\" began in Akita City, Akita Prefecture. The festival continues until August 6.",
+   "t": [25.48, 40.84]
+  },
+  {
+   "ja": "「<ruby>竿燈<rt>かんとう</rt></ruby>」は、<ruby>長<rt>なが</rt></ruby>い<ruby>竹<rt>たけ</rt></ruby>の<ruby>棒<rt>ぼう</rt></ruby>に、たくさんの<ruby>提灯<rt>ちょうちん</rt></ruby>をつけたものです。<ruby>提灯<rt>ちょうちん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、ろうそくの<ruby>火<rt>ひ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っています。",
+   "zh": "「竿灯」是在长长的竹竿上挂满灯笼的东西。灯笼里点着蜡烛的火。",
+   "en": "A \"kanto\" is a long bamboo pole with many lanterns attached. Inside the lanterns are candle flames.",
+   "t": [41.54, 55.03]
+  },
+  {
+   "ja": "<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きい<ruby>竿燈<rt>かんとう</rt></ruby>は、<ruby>長<rt>なが</rt></ruby>さが<ruby>約<rt>やく</rt></ruby>12メートル、<ruby>重<rt>おも</rt></ruby>さが<ruby>約<rt>やく</rt></ruby>50キロです。<ruby>提灯<rt>ちょうちん</rt></ruby>が46<ruby>個<rt>こ</rt></ruby>ついています。",
+   "zh": "最大的竿灯长约12米，重约50公斤。上面挂着46个灯笼。",
+   "en": "The biggest kanto is about 12 meters long and weighs about 50 kilograms. It has 46 lanterns attached.",
+   "t": [55.73, 69.43]
+  },
+  {
+   "ja": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちが、<ruby>竿燈<rt>かんとう</rt></ruby>を<ruby>手<rt>て</rt></ruby>のひらや<ruby>額<rt>ひたい</rt></ruby>、<ruby>肩<rt>かた</rt></ruby>、<ruby>腰<rt>こし</rt></ruby>にのせて、バランスを<ruby>取<rt>と</rt></ruby>ります。とても<ruby>難<rt>むずか</rt></ruby>しい<ruby>技<rt>わざ</rt></ruby>です。",
+   "zh": "男人们把竿灯放在手掌、额头、肩膀和腰上保持平衡。这是非常难的技巧。",
+   "en": "Men balance the kanto on their palms, foreheads, shoulders, and hips. It is a very difficult skill.",
+   "t": [70.13, 83.64]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>になると、たくさんの<ruby>竿燈<rt>かんとう</rt></ruby>が<ruby>空<rt>そら</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がります。その<ruby>光<rt>ひかり</rt></ruby>は、<ruby>米<rt>こめ</rt></ruby>の<ruby>穂<rt>ほ</rt></ruby>のように<ruby>見<rt>み</rt></ruby>えます。",
+   "zh": "到了晚上，许多竿灯升上夜空。那些灯光看起来就像稻穗一样。",
+   "en": "At night, many kanto rise into the sky. Their light looks like ears of rice.",
+   "t": [84.34, 95.34]
+  },
+  {
+   "ja": "この<ruby>祭<rt>まつ</rt></ruby>りには、「<ruby>今年<rt>ことし</rt></ruby>も<ruby>米<rt>こめ</rt></ruby>がたくさんとれますように」という<ruby>願<rt>ねが</rt></ruby>いがあります。",
+   "zh": "这个祭典寄托着「希望今年也能收获很多大米」的愿望。",
+   "en": "This festival carries the wish, \"May we harvest a lot of rice this year too.\"",
+   "t": [96.04, 104.68]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、273<ruby>本<rt>ほん</rt></ruby>の<ruby>竿燈<rt>かんとう</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>します。<ruby>去年<rt>きょねん</rt></ruby>より7<ruby>本<rt>ほん</rt></ruby><ruby>多<rt>おお</rt></ruby>いです。<ruby>子<rt>こ</rt></ruby>どもたちも、<ruby>小<rt>ちい</rt></ruby>さい<ruby>竿燈<rt>かんとう</rt></ruby>で<ruby>参加<rt>さんか</rt></ruby>します。",
+   "zh": "今年有273根竿灯参加，比去年多7根。孩子们也拿着小竿灯参加。",
+   "en": "This year, 273 kanto will take part. That is 7 more than last year. Children also take part with small kanto.",
+   "t": [105.38, 121.17]
+  },
+  {
+   "ja": "<ruby>竿燈<rt>かんとう</rt></ruby>まつりは、<ruby>江戸時代<rt>えどじだい</rt></ruby>から<ruby>続<rt>つづ</rt></ruby>いています。<ruby>青森<rt>あおもり</rt></ruby>の「ねぶた<ruby>祭<rt>まつり</rt></ruby>」と<ruby>同<rt>おな</rt></ruby>じ、<ruby>東北<rt>とうほく</rt></ruby>の<ruby>三<rt>みっ</rt></ruby>つの<ruby>大<rt>おお</rt></ruby>きい<ruby>夏祭<rt>なつまつ</rt></ruby>りの<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "竿灯祭从江户时代延续至今。它和青森的「睡魔祭」一样，是东北三大夏日祭典之一。",
+   "en": "The Kanto Festival has continued since the Edo period. Like Aomori's \"Nebuta Festival,\" it is one of the three big summer festivals of Tohoku.",
+   "t": [121.87, 136.17]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>夜<rt>よる</rt></ruby>、ドローンのショーもあります。500<ruby>機<rt>き</rt></ruby>のドローンが、<ruby>空<rt>そら</rt></ruby>に<ruby>秋田<rt>あきた</rt></ruby>の<ruby>絵<rt>え</rt></ruby>を<ruby>描<rt>えが</rt></ruby>きます。",
+   "zh": "今年晚上还有无人机表演。500架无人机在夜空中画出秋田的图案。",
+   "en": "This year, there is also a drone show at night. 500 drones will draw pictures of Akita in the sky.",
+   "t": [136.87, 148.27]
+  }
+ ]
+}

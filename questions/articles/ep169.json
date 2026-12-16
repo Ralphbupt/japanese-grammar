@@ -1,0 +1,89 @@
+{
+ "id": "ep169",
+ "lv": "N5-N4",
+ "date": "2026-09-18",
+ "title": "11年ぶりの5連休「シルバーウィーク」が始まる",
+ "zh": "时隔11年的5天连休“白银周”开始",
+ "en": "Five-day Silver Week holiday begins, first in 11 years",
+ "words": [
+  ["シルバーウィーク", "シルバーウィーク", "银周（秋季长假）", "Silver Week (autumn holiday week)"],
+  ["連休", "れんきゅう", "连休", "consecutive holidays"],
+  ["祝日", "しゅくじつ", "法定节假日", "national holiday"],
+  ["敬老の日", "けいろうのひ", "敬老日", "Respect for the Aged Day"],
+  ["秋分の日", "しゅうぶんのひ", "秋分日", "Autumnal Equinox Day"],
+  ["国民の休日", "こくみんのきゅうじつ", "国民假日", "Citizens' Holiday"],
+  ["間", "あいだ", "之间", "between, interval"],
+  ["ルール", "ルール", "规则", "rule"],
+  ["久しぶり", "ひさしぶり", "久违", "after a long time"],
+  ["旅行", "りょこう", "旅行", "travel, trip"],
+  ["予約", "よやく", "预约", "reservation, booking"],
+  ["新幹線", "しんかんせん", "新干线", "Shinkansen, bullet train"],
+  ["倍", "ばい", "倍", "times, -fold"],
+  ["混む", "こむ", "拥挤", "to be crowded"],
+  ["旅行会社", "りょこうがいしゃ", "旅行社", "travel agency"],
+  ["海外旅行", "かいがいりょこう", "海外旅行", "overseas travel"],
+  ["人気", "にんき", "受欢迎", "popular"],
+  ["場所", "ばしょ", "地方", "place"],
+  ["国内", "こくない", "国内", "domestic, within the country"],
+  ["温泉", "おんせん", "温泉", "hot spring"],
+  ["自然", "しぜん", "自然", "nature"],
+  ["楽しむ", "たのしむ", "享受", "to enjoy"],
+  ["過ごす", "すごす", "度过", "to spend (time)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>明日<rt>あした</rt></ruby>、9<ruby>月<rt>がつ</rt></ruby>19<ruby>日<rt>にち</rt></ruby>から、<ruby>日本<rt>にほん</rt></ruby>は「シルバーウィーク」の<ruby>連休<rt>れんきゅう</rt></ruby>に<ruby>入<rt>い</rt></ruby>ります。23<ruby>日<rt>にち</rt></ruby>まで、5<ruby>日間<rt>にちかん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きい<ruby>連休<rt>れんきゅう</rt></ruby>です。",
+   "zh": "从明天9月19日开始，日本进入\"银周\"连休，一直到23日，是长达5天的大型连休。",
+   "en": "Starting tomorrow, September 19th, Japan enters the \"Silver Week\" holidays. It is a big 5-day holiday lasting until the 23rd.",
+   "t": [23.42, 38.18]
+  },
+  {
+   "ja": "5<ruby>日間<rt>にちかん</rt></ruby>のシルバーウィークは、2015<ruby>年<rt>ねん</rt></ruby>から11<ruby>年<rt>ねん</rt></ruby>ぶりです。<ruby>次<rt>つぎ</rt></ruby>は2032<ruby>年<rt>ねん</rt></ruby>ごろまでありません。",
+   "zh": "5天的银周是自2015年以来时隔11年的第一次。下一次要等到2032年前后。",
+   "en": "This is the first 5-day Silver Week in 11 years, since 2015. The next one will not come until around 2032.",
+   "t": [38.88, 51.72]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>は「<ruby>敬老<rt>けいろう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」、23<ruby>日<rt>にち</rt></ruby>の<ruby>水曜日<rt>すいようび</rt></ruby>は「<ruby>秋分<rt>しゅうぶん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」で、<ruby>祝日<rt>しゅくじつ</rt></ruby>です。",
+   "zh": "9月21日星期一是\"敬老日\"，23日星期三是\"秋分日\"，都是法定节假日。",
+   "en": "Monday, September 21st, is \"Respect for the Aged Day,\" and Wednesday the 23rd is the \"Autumnal Equinox Day,\" and both are national holidays.",
+   "t": [52.42, 64.58]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>には、<ruby>祝日<rt>しゅくじつ</rt></ruby>と<ruby>祝日<rt>しゅくじつ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>が<ruby>休<rt>やす</rt></ruby>みになるルールがあります。そのため、<ruby>間<rt>あいだ</rt></ruby>の22<ruby>日<rt>にち</rt></ruby>も「<ruby>国民<rt>こくみん</rt></ruby>の<ruby>休日<rt>きゅうじつ</rt></ruby>」になります。",
+   "zh": "在日本，有一条规则：夹在两个节假日之间的日子也会变成休息日。因此，中间的22日也成为\"国民假日\"。",
+   "en": "Japan has a rule that a day between two national holidays becomes a day off. Because of this, the 22nd in between also becomes a \"citizens' holiday.\"",
+   "t": [65.28, 80.43]
+  },
+  {
+   "ja": "<ruby>久<rt>ひさ</rt></ruby>しぶりの<ruby>大<rt>おお</rt></ruby>きい<ruby>連休<rt>れんきゅう</rt></ruby>なので、<ruby>旅行<rt>りょこう</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>がとても<ruby>多<rt>おお</rt></ruby>いです。",
+   "zh": "因为是久违的大型连休，去旅行的人非常多。",
+   "en": "Because it is the first big holiday in a long time, very many people are traveling.",
+   "t": [81.13, 88.42]
+  },
+  {
+   "ja": "JRによると、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>の<ruby>予約<rt>よやく</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>約<rt>やく</rt></ruby>1.7<ruby>倍<rt>ばい</rt></ruby>です。<ruby>新幹線<rt>しんかんせん</rt></ruby>は、19<ruby>日<rt>にち</rt></ruby>と22<ruby>日<rt>にち</rt></ruby>にとても<ruby>混<rt>こ</rt></ruby>みそうです。",
+   "zh": "据JR介绍，东海道新干线的预订量约是去年的1.7倍。新干线在19日和22日看样子会非常拥挤。",
+   "en": "According to JR, reservations for the Tokaido Shinkansen are about 1.7 times last year's. The Shinkansen is expected to be very crowded on the 19th and 22nd.",
+   "t": [89.12, 106]
+  },
+  {
+   "ja": "<ruby>旅行会社<rt>りょこうがいしゃ</rt></ruby>によると、<ruby>海外旅行<rt>かいがいりょこう</rt></ruby>で<ruby>一番人気<rt>いちばんにんき</rt></ruby>がある<ruby>場所<rt>ばしょ</rt></ruby>は、ハワイです。<ruby>台湾<rt>たいわん</rt></ruby>や<ruby>韓国<rt>かんこく</rt></ruby>も<ruby>人気<rt>にんき</rt></ruby>です。",
+   "zh": "据旅行社介绍，海外旅行最受欢迎的地方是夏威夷。台湾和韩国也很受欢迎。",
+   "en": "According to travel agencies, the most popular overseas destination is Hawaii. Taiwan and South Korea are also popular.",
+   "t": [106.7, 119.08]
+  },
+  {
+   "ja": "<ruby>国内<rt>こくない</rt></ruby>では、<ruby>山<rt>やま</rt></ruby>や<ruby>温泉<rt>おんせん</rt></ruby>など、<ruby>秋<rt>あき</rt></ruby>の<ruby>自然<rt>しぜん</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しむ<ruby>旅行<rt>りょこう</rt></ruby>が<ruby>人気<rt>にんき</rt></ruby>です。",
+   "zh": "在国内，去山里、温泉等享受秋天大自然的旅行很受欢迎。",
+   "en": "In Japan, trips to enjoy autumn nature, such as mountains and hot springs, are popular.",
+   "t": [119.78, 128.49]
+  },
+  {
+   "ja": "みなさんは、この<ruby>連休<rt>れんきゅう</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をしますか。よい<ruby>休<rt>やす</rt></ruby>みを<ruby>過<rt>す</rt></ruby>ごしてください。",
+   "zh": "大家在这个连休打算做什么呢？祝大家度过一个愉快的假期。",
+   "en": "What will you do this holiday? Please have a good break.",
+   "t": [129.19, 138.31]
+  }
+ ]
+}

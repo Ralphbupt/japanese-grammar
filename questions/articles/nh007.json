@@ -1,0 +1,190 @@
+{
+ "id": "nh007",
+ "lv": "N3-N2",
+ "date": "2026-11-12",
+ "title": "奈良のシカでけが、救急搬送51人で過去最多　7割以上が外国人",
+ "zh": "奈良鹿致伤送医51人创新高，七成以上是外国游客",
+ "en": "Deer injuries in Nara send a record 51 people to hospital, most from abroad",
+ "words": [
+  ["上回る", "うわまわる", "超过", "to exceed"],
+  ["突く", "つく", "顶，戳", "to poke, to butt"],
+  ["背景", "はいけい", "背景", "background (cause)"],
+  ["与える", "あたえる", "给予", "to give"],
+  ["栄養", "えいよう", "营养", "nutrition"],
+  ["寄付", "きふ", "捐款", "donation"],
+  ["整備", "せいび", "修整，完善", "improvement, maintenance (of facilities)"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "今年、シカのけがで運ばれた人は、11月5日までに何人でしたか。",
+   "51人です。"
+  ],
+  [
+   "運ばれた人のうち、外国から来た人はどのくらいですか。",
+   "7割以上です。"
+  ],
+  [
+   "奈良県は、クラウドファンディングで集めたお金を、何に使う予定ですか。",
+   "シカが休む場所の整備などに使う予定です。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>奈良<rt>なら</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>の<ruby>周辺<rt>しゅうへん</rt></ruby>で、シカにけがをさせられて、<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>で<ruby>運<rt>はこ</rt></ruby>ばれる<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "在奈良公园周边，被鹿弄伤后用救护车送医的人越来越多。",
+   "en": "More and more people around Nara Park are being hurt by deer and taken away by ambulance.",
+   "t": [16.82, 22.62]
+  },
+  {
+   "ja": "<ruby>市立<rt>しりつ</rt></ruby><ruby>奈良<rt>なら</rt></ruby><ruby>病院<rt>びょういん</rt></ruby>によりますと、シカによるけがで<ruby>運<rt>はこ</rt></ruby>ばれた<ruby>人<rt>ひと</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby>は11<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>までに51<ruby>人<rt>にん</rt></ruby>になりました。",
+   "zh": "据奈良市立医院介绍，今年截至11月5日，因被鹿弄伤而送医的人达到51人。",
+   "en": "According to Nara City Hospital, 51 people had been taken there with deer injuries this year as of November 5.",
+   "t": [23.72, 31.62]
+  },
+  {
+   "ja": "すでに<ruby>去年<rt>きょねん</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby>の<ruby>人数<rt>にんずう</rt></ruby>を<ruby>上回<rt>うわまわ</rt></ruby>り、これまでで<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなっています。",
+   "zh": "这已经超过了去年全年的人数，创下历史新高。",
+   "en": "That is already more than in all of last year, and the most on record.",
+   "t": [32.52, 37.32]
+  },
+  {
+   "ja": "2023<ruby>年<rt>ねん</rt></ruby>は23<ruby>人<rt>にん</rt></ruby>で、その<ruby>後<rt>ご</rt></ruby>の2<ruby>年間<rt>ねんかん</rt></ruby>は、40<ruby>人台<rt>にんだい</rt></ruby>でした。",
+   "zh": "2023年为23人，之后两年都是40多人。",
+   "en": "In 2023 the number was 23, and in the two years after that it was in the 40s.",
+   "t": [38.02, 43.22]
+  },
+  {
+   "ja": "<ruby>運<rt>はこ</rt></ruby>ばれた<ruby>人<rt>ひと</rt></ruby>の7<ruby>割<rt>わり</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>は、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>です。",
+   "zh": "送医者中七成以上是外国游客。",
+   "en": "More than 70% of those taken to hospital were visitors from abroad.",
+   "t": [44.02, 47.52]
+  },
+  {
+   "ja": "シカの<ruby>角<rt>つの</rt></ruby>で<ruby>突<rt>つ</rt></ruby>かれたり、かまれたりして、けがをしています。",
+   "zh": "他们是被鹿角顶伤或被鹿咬伤的。",
+   "en": "They were hurt by being butted with antlers or bitten.",
+   "t": [48.12, 51.52]
+  },
+  {
+   "ja": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、シカせんべいを<ruby>持<rt>も</rt></ruby>っていて、かまれたという<ruby>人<rt>ひと</rt></ruby>もいます。",
+   "zh": "有游客说，自己因为拿着鹿饼干而被咬了。",
+   "en": "One tourist said they were bitten while holding deer crackers.",
+   "t": [52.32, 57.02]
+  },
+  {
+   "ja": "<ruby>背景<rt>はいけい</rt></ruby>には、<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたことと、シカの<ruby>数<rt>かず</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたことがあるとみられています。",
+   "zh": "外界认为，背后的原因是游客增加和鹿的数量增加。",
+   "en": "The rise is thought to be due to more tourists and more deer.",
+   "t": [57.72, 62.82]
+  },
+  {
+   "ja": "<ruby>奈良<rt>なら</rt></ruby>の<ruby>鹿<rt>しか</rt></ruby><ruby>愛護<rt>あいご</rt></ruby><ruby>会<rt>かい</rt></ruby>が7<ruby>月<rt>がつ</rt></ruby>に<ruby>行<rt>い</rt></ruby>った<ruby>調査<rt>ちょうさ</rt></ruby>では、シカの<ruby>数<rt>かず</rt></ruby>は1687<ruby>頭<rt>とう</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>でした。",
+   "zh": "奈良鹿爱护会7月进行的调查显示，鹿的数量为1687头，创历史新高。",
+   "en": "A survey by the Nara Deer Preservation Foundation in July counted 1,687 deer, the most on record.",
+   "t": [63.62, 71.12]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>より222<ruby>頭<rt>とう</rt></ruby><ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "比去年增加了222头。",
+   "en": "That is 222 more than last year.",
+   "t": [71.92, 74.12]
+  },
+  {
+   "ja": "<ruby>愛護<rt>あいご</rt></ruby><ruby>会<rt>かい</rt></ruby>は、せんべい<ruby>以外<rt>いがい</rt></ruby>の<ruby>野菜<rt>やさい</rt></ruby>や<ruby>食<rt>た</rt></ruby>べ<ruby>残<rt>のこ</rt></ruby>しなどが<ruby>与<rt>あた</rt></ruby>えられ、<ruby>栄養<rt>えいよう</rt></ruby>がよくなったことも、<ruby>増<rt>ふ</rt></ruby>えた<ruby>原因<rt>げんいん</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つだとしています。",
+   "zh": "爱护会认为，有人喂给鹿饼干以外的蔬菜和剩饭等，使鹿的营养变好，这也是数量增加的原因之一。",
+   "en": "The foundation says one reason for the rise is that deer are being given vegetables, leftovers and other food besides deer crackers, which has improved their nutrition.",
+   "t": [75.02, 82.42]
+  },
+  {
+   "ja": "<ruby>公園<rt>こうえん</rt></ruby>を<ruby>出<rt>で</rt></ruby>て、<ruby>近<rt>ちか</rt></ruby>くの<ruby>住宅地<rt>じゅうたくち</rt></ruby>や<ruby>畑<rt>はたけ</rt></ruby>で、えさを<ruby>探<rt>さが</rt></ruby>すシカも<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "也有鹿离开公园，到附近的住宅区和农田里找食物。",
+   "en": "Some deer are leaving the park to look for food in nearby neighborhoods and fields.",
+   "t": [83.22, 87.62]
+  },
+  {
+   "ja": "<ruby>奈良県<rt>ならけん</rt></ruby>は、<ruby>人<rt>ひと</rt></ruby>とシカが<ruby>共<rt>とも</rt></ruby>に<ruby>暮<rt>く</rt></ruby>らせる<ruby>環境<rt>かんきょう</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るため、クラウドファンディングで3000<ruby>万円<rt>まんえん</rt></ruby>を<ruby>目標<rt>もくひょう</rt></ruby>に<ruby>寄付<rt>きふ</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。",
+   "zh": "奈良县为了打造人与鹿共生的环境，正通过众筹募集捐款，目标为3000万日元。",
+   "en": "Nara Prefecture is raising donations through crowdfunding, with a goal of 30 million yen, to create an environment where people and deer can live together.",
+   "t": [88.32, 96.52]
+  },
+  {
+   "ja": "<ruby>集<rt>あつ</rt></ruby>めたお<ruby>金<rt>かね</rt></ruby>は、シカが<ruby>休<rt>やす</rt></ruby>む<ruby>場所<rt>ばしょ</rt></ruby>の<ruby>整備<rt>せいび</rt></ruby>などに<ruby>使<rt>つか</rt></ruby>う<ruby>予定<rt>よてい</rt></ruby>で、<ruby>募集<rt>ぼしゅう</rt></ruby>は12<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>までです。",
+   "zh": "募集的资金计划用于修整鹿休息的场所等，募集截止到12月4日。",
+   "en": "The money will be used for things like improving places for the deer to rest, and donations are accepted until December 4.",
+   "t": [97.02, 103.22]
+  },
+  {
+   "ja": "<ruby>奈良<rt>なら</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>のシカは、<ruby>海外<rt>かいがい</rt></ruby>から<ruby>来<rt>く</rt></ruby>る<ruby>観光客<rt>かんこうきゃく</rt></ruby>にも、とても<ruby>人気<rt>にんき</rt></ruby>があります。",
+   "zh": "奈良公园的鹿也很受海外游客欢迎。",
+   "en": "The deer of Nara Park are very popular with visitors from abroad too.",
+   "t": [105.22, 109.92]
+  },
+  {
+   "ja": "でも、シカは<ruby>野生<rt>やせい</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>です。かわいく<ruby>見<rt>み</rt></ruby>えても、<ruby>角<rt>つの</rt></ruby>で<ruby>突<rt>つ</rt></ruby>かれたら、<ruby>大<rt>おお</rt></ruby>きなけがになります。",
+   "zh": "但鹿是野生动物。即使看起来很可爱，被鹿角顶到也可能受重伤。",
+   "en": "But deer are wild animals. They may look cute, but being butted by antlers can cause serious injuries.",
+   "t": [110.72, 117.22]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>、<ruby>救急車<rt>きゅうきゅうしゃ</rt></ruby>で<ruby>運<rt>はこ</rt></ruby>ばれた<ruby>人<rt>ひと</rt></ruby>は51<ruby>人<rt>にん</rt></ruby>。2023<ruby>年<rt>ねん</rt></ruby>の2<ruby>倍以上<rt>ばいいじょう</rt></ruby>です。",
+   "zh": "今年用救护车送医的人有51人，是2023年的两倍多。",
+   "en": "This year, 51 people were taken by ambulance. That's more than twice as many as in 2023.",
+   "t": [118.22, 124.52]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>二<rt>ふた</rt></ruby>つあるとみられています。<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたこと。そして、シカ<ruby>自体<rt>じたい</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたことです。",
+   "zh": "原因被认为有两个：游客增加了，鹿本身也增加了。",
+   "en": "There seem to be two reasons: more tourists, and more deer.",
+   "t": [125.42, 132.62]
+  },
+  {
+   "ja": "シカは<ruby>今<rt>いま</rt></ruby>、1687<ruby>頭<rt>とう</rt></ruby>。たった1<ruby>年<rt>ねん</rt></ruby>で、222<ruby>頭<rt>とう</rt></ruby>も<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "现在鹿有1687头，仅仅一年就增加了222头。",
+   "en": "There are now 1,687 deer, 222 more in just one year.",
+   "t": [133.92, 140.12]
+  },
+  {
+   "ja": "シカは、せんべいを<ruby>買<rt>か</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>をよく<ruby>覚<rt>おぼ</rt></ruby>えていて、ずっと<ruby>後<rt>あと</rt></ruby>をついてくる、と<ruby>話<rt>はな</rt></ruby>す<ruby>観光客<rt>かんこうきゃく</rt></ruby>もいました。",
+   "zh": "有游客说，鹿很会记住买了鹿饼干的人，会一直跟在后面。",
+   "en": "One tourist said the deer remember who bought crackers and keep following them.",
+   "t": [141.42, 146.82]
+  },
+  {
+   "ja": "せんべいを<ruby>持<rt>も</rt></ruby>っていると、たくさんのシカが<ruby>集<rt>あつ</rt></ruby>まってきます。そこで、かまれてしまうこともあるようです。",
+   "zh": "手里拿着鹿饼干，就会有很多鹿聚过来，有时就会在这时被咬。",
+   "en": "If you're holding crackers, lots of deer gather around, and that's apparently when people sometimes get bitten.",
+   "t": [148.32, 153.82]
+  },
+  {
+   "ja": "それに、せんべい<ruby>以外<rt>いがい</rt></ruby>の<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>をあげる<ruby>人<rt>ひと</rt></ruby>もいます。それが、シカが<ruby>増<rt>ふ</rt></ruby>える<ruby>原因<rt>げんいん</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つになっている、ということでした。",
+   "zh": "此外，还有人喂鹿饼干以外的食物，这也成了鹿增加的原因之一。",
+   "en": "On top of that, some people feed them food other than crackers, and that is said to be one reason the deer are increasing.",
+   "t": [154.82, 162.22]
+  },
+  {
+   "ja": "シカが<ruby>増<rt>ふ</rt></ruby>えると、<ruby>公園<rt>こうえん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>だけでは、えさが<ruby>足<rt>た</rt></ruby>りなくなります。だから、<ruby>住宅地<rt>じゅうたくち</rt></ruby>や<ruby>畑<rt>はたけ</rt></ruby>にまで<ruby>出<rt>で</rt></ruby>ていくのですね。",
+   "zh": "鹿多了，公园里的食物就不够了，所以它们才会跑到住宅区和农田去。",
+   "en": "With more deer, there isn't enough food in the park alone. That's why they go out into neighborhoods and fields.",
+   "t": [163.42, 170.62]
+  },
+  {
+   "ja": "<ruby>運<rt>はこ</rt></ruby>ばれた<ruby>人<rt>ひと</rt></ruby>の7<ruby>割<rt>わり</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が<ruby>外国人<rt>がいこくじん</rt></ruby>、というのも<ruby>気<rt>き</rt></ruby>になる<ruby>数字<rt>すうじ</rt></ruby>です。シカが<ruby>野生<rt>やせい</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>だということが、まだあまり<ruby>伝<rt>つた</rt></ruby>わっていないのかもしれません。",
+   "zh": "送医者七成以上是外国人，这个数字也值得关注。也许“鹿是野生动物”这一点还没有被充分了解。",
+   "en": "It's also striking that more than 70% of them were foreigners. Perhaps people don't yet realize that the deer are wild animals.",
+   "t": [171.62, 181.02]
+  },
+  {
+   "ja": "<ruby>奈良県<rt>ならけん</rt></ruby>は、<ruby>寄付<rt>きふ</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めて、シカが<ruby>休<rt>やす</rt></ruby>める<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>えようとしています。",
+   "zh": "奈良县正在募集捐款，打算修整鹿可以休息的地方。",
+   "en": "Nara Prefecture is collecting donations to improve places where the deer can rest.",
+   "t": [182.12, 186.02]
+  },
+  {
+   "ja": "シカに<ruby>会<rt>あ</rt></ruby>いに<ruby>行<rt>い</rt></ruby>くときは、<ruby>少<rt>すこ</rt></ruby>し<ruby>距離<rt>きょり</rt></ruby>をとって、せんべいはすぐにあげる。それだけでも、けがは<ruby>減<rt>へ</rt></ruby>らせるかもしれませんね。",
+   "zh": "去看鹿的时候，保持一点距离，鹿饼干拿到就马上喂掉。光是这样，也许就能减少受伤。",
+   "en": "When you go to see the deer, keep a little distance and hand over the crackers right away. That alone might cut down on injuries.",
+   "t": [187.12, 194.32]
+  }
+ ]
+}

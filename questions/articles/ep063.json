@@ -1,0 +1,113 @@
+{
+ "id": "ep063",
+ "lv": "N5-N4",
+ "date": "2026-07-13",
+ "title": "和歌山・白浜のアドベンチャーワールドがコウテイペンギン19羽の名前を募集",
+ "zh": "和歌山白滨冒险大世界为19只帝企鹅征名",
+ "en": "Adventure World in Shirahama seeks names for 19 emperor penguins",
+ "words": [
+  ["動物", "どうぶつ", "动物", "animal"],
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["名前", "なまえ", "名字", "name"],
+  ["募集", "ぼしゅう", "招募；征集", "recruiting; inviting applications"],
+  ["全部", "ぜんぶ", "全部；总共", "all; in total"],
+  ["世界", "せかい", "世界", "world"],
+  ["大きい", "おおきい", "大", "big; large"],
+  ["育てる", "そだてる", "养育；培育", "to raise; to bring up"],
+  ["上手", "じょうず", "擅长；拿手", "good at; skilled"],
+  ["赤ちゃん", "あかちゃん", "婴儿；宝宝", "baby"],
+  ["番号", "ばんごう", "号码；编号", "number; ID number"],
+  ["考える", "かんがえる", "思考；想出", "to think about; to come up with"],
+  ["応募", "おうぼ", "报名；应征", "application; entry"],
+  ["発表", "はっぴょう", "发表；公布", "announcement"],
+  ["絶滅危惧種", "ぜつめつきぐしゅ", "濒危物种", "endangered species"],
+  ["すてき", "すてき", "美好的；很棒的", "lovely; wonderful"],
+  ["つける", "つける", "取（名字）；附上", "to give (a name); to attach"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>動物<rt>どうぶつ</rt></ruby>のかわいいニュースです。",
+   "zh": "这是一条关于动物的可爱新闻。",
+   "en": "This is cute news about animals.",
+   "t": [20.58, 24.52]
+  },
+  {
+   "ja": "<ruby>和歌山県<rt>わかやまけん</rt></ruby>のアドベンチャーワールドで、コウテイペンギンの<ruby>名前<rt>なまえ</rt></ruby>を<ruby>募集<rt>ぼしゅう</rt></ruby>しています。",
+   "zh": "在和歌山县的冒险大世界，正在为帝企鹅征集名字。",
+   "en": "Adventure World in Wakayama Prefecture is asking for name ideas for its emperor penguins.",
+   "t": [25.22, 33.57]
+  },
+  {
+   "ja": "コウテイペンギンは、<ruby>全部<rt>ぜんぶ</rt></ruby>で19<ruby>羽<rt>わ</rt></ruby>います。",
+   "zh": "帝企鹅一共有19只。",
+   "en": "There are 19 emperor penguins in total.",
+   "t": [34.27, 39.72]
+  },
+  {
+   "ja": "アドベンチャーワールドは、<ruby>白浜町<rt>しらはまちょう</rt></ruby>にある<ruby>動物園<rt>どうぶつえん</rt></ruby>です。",
+   "zh": "冒险大世界是位于白浜町的一座动物园。",
+   "en": "Adventure World is a zoo in Shirahama Town.",
+   "t": [40.42, 46.92]
+  },
+  {
+   "ja": "コウテイペンギンは、<ruby>世界<rt>せかい</rt></ruby>でいちばん<ruby>大<rt>おお</rt></ruby>きいペンギンです。",
+   "zh": "帝企鹅是世界上最大的企鹅。",
+   "en": "The emperor penguin is the largest penguin in the world.",
+   "t": [47.62, 54.15]
+  },
+  {
+   "ja": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>は、コウテイペンギンを<ruby>育<rt>そだ</rt></ruby>てるのが、とても<ruby>上手<rt>じょうず</rt></ruby>です。",
+   "zh": "这座动物园非常擅长养育帝企鹅。",
+   "en": "This zoo is very good at raising emperor penguins.",
+   "t": [54.85, 62.63]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>でいちばん<ruby>多<rt>おお</rt></ruby>く、<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby>育<rt>そだ</rt></ruby>てています。",
+   "zh": "它养育的宝宝在日本最多。",
+   "en": "It has raised the most chicks in Japan.",
+   "t": [63.33, 69.14]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>まで、ペンギンには「E005」のような<ruby>番号<rt>ばんごう</rt></ruby>がついていました。",
+   "zh": "到目前为止，企鹅都用像“E005”这样的编号称呼。",
+   "en": "Until now, the penguins have had numbers like \"E005.\"",
+   "t": [69.84, 77.83]
+  },
+  {
+   "ja": "<ruby>番号<rt>ばんごう</rt></ruby>ではなく、すてきな<ruby>名前<rt>なまえ</rt></ruby>をつけたいと<ruby>考<rt>かんが</rt></ruby>えました。",
+   "zh": "他们想不用编号，而是取一个美好的名字。",
+   "en": "They thought they wanted to give them nice names instead of numbers.",
+   "t": [78.53, 85.08]
+  },
+  {
+   "ja": "だから、みんなに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えてほしいと<ruby>思<rt>おも</rt></ruby>っています。",
+   "zh": "所以，他们希望大家来想名字。",
+   "en": "So they want everyone to think of names.",
+   "t": [85.78, 92.12]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>の<ruby>応募<rt>おうぼ</rt></ruby>は、7<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>までできます。",
+   "zh": "名字的报名可以持续到7月31日。",
+   "en": "Name entries can be submitted until July 31st.",
+   "t": [92.82, 99.03]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>名前<rt>なまえ</rt></ruby>は、8<ruby>月<rt>がつ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>ごろに<ruby>発表<rt>はっぴょう</rt></ruby>されます。",
+   "zh": "新名字将在8月中旬公布。",
+   "en": "The new names will be announced in mid-August.",
+   "t": [99.73, 106.31]
+  },
+  {
+   "ja": "コウテイペンギンは、<ruby>今年<rt>ことし</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>に<ruby>絶滅<rt>ぜつめつ</rt></ruby><ruby>危惧<rt>きぐ</rt></ruby><ruby>種<rt>しゅ</rt></ruby>になりました。",
+   "zh": "帝企鹅在今年4月成为了濒危物种。",
+   "en": "The emperor penguin became an endangered species in April this year.",
+   "t": [107.01, 114.11]
+  },
+  {
+   "ja": "<ruby>好<rt>す</rt></ruby>きなペンギンに、すてきな<ruby>名前<rt>なまえ</rt></ruby>をつけてあげてください。",
+   "zh": "请给你喜欢的企鹅取一个美好的名字吧。",
+   "en": "Please give your favorite penguin a nice name.",
+   "t": [114.81, 120.98]
+  }
+ ]
+}

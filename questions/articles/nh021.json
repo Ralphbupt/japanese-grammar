@@ -1,0 +1,203 @@
+{
+ "id": "nh021",
+ "lv": "N3-N2",
+ "date": "2026-11-26",
+ "title": "子ども食堂、過去最多の1万3879か所　でも450か所が休止や廃止に",
+ "zh": "儿童食堂达13879处创新高，约450处却已停办",
+ "en": "Children's cafeterias hit a record 13,879, but about 450 closed or paused",
+ "words": [
+  ["過去最多", "かこさいた", "历史最多", "the most ever, a record high"],
+  ["推計", "すいけい", "推算，估算", "estimate"],
+  ["居場所", "いばしょ", "容身之处，可以待的地方", "a place where one belongs, somewhere to be"],
+  ["休止", "きゅうし", "暂停", "suspension, pause"],
+  ["廃止", "はいし", "废止，关闭", "abolition, closing down"],
+  ["運営", "うんえい", "运营，经营", "running, operation (of an organization)"],
+  ["妨げ", "さまたげ", "妨碍，阻碍", "obstacle, hindrance"],
+  ["人手", "ひとで", "人手", "workers, helping hands"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "全国の子ども食堂は、何か所になりましたか。",
+   "1万3879か所です。"
+  ],
+  [
+   "休止や廃止になった子ども食堂は、およそ何か所ですか。",
+   "およそ450か所です。"
+  ],
+  [
+   "運営の妨げになっているのは、何ですか。",
+   "食料品の値上がりです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どもたちに<ruby>無料<rt>むりょう</rt></ruby>や<ruby>安<rt>やす</rt></ruby>い<ruby>値段<rt>ねだん</rt></ruby>で<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す「<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>」が、<ruby>全国<rt>ぜんこく</rt></ruby>で1<ruby>万<rt>まん</rt></ruby>3879か<ruby>所<rt>しょ</rt></ruby>になり、これまでで<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "以免费或低价为孩子们提供饭菜的“儿童食堂”，全国已达1万3879处，创下历史新高。",
+   "en": "Children's cafeterias, which serve meals to children for free or at low prices, now number 13,879 across Japan, the most ever.",
+   "t": [20.44, 30.74]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>を<ruby>支援<rt>しえん</rt></ruby>しているNPO<ruby>法人<rt>ほうじん</rt></ruby>「むすびえ」が、11<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "支援全国儿童食堂的NPO法人“むすびえ”于11月25日公布了这一结果。",
+   "en": "Musubie, a nonprofit that supports children's cafeterias nationwide, announced the figure on November 25th.",
+   "t": [31.64, 38.54]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>は、ことしの6<ruby>月<rt>がつ</rt></ruby>から10<ruby>月<rt>がつ</rt></ruby>にかけて、<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>自治体<rt>じちたい</rt></ruby>や<ruby>社会福祉<rt>しゃかいふくし</rt></ruby><ruby>協議会<rt>きょうぎかい</rt></ruby>などを<ruby>通<rt>つう</rt></ruby>じて<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "调查于今年6月至10月间，通过全国各地方政府和社会福利协议会等进行。",
+   "en": "The survey was carried out from June to October this year through local governments and social welfare councils across the country.",
+   "t": [39.74, 47.14]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>の<ruby>年度<rt>ねんど</rt></ruby>より1277か<ruby>所<rt>しょ</rt></ruby><ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "儿童食堂的数量比上一年度增加了1277处。",
+   "en": "The number of children's cafeterias rose by 1,277 from the previous fiscal year.",
+   "t": [48.24, 53.14]
+  },
+  {
+   "ja": "2018<ruby>年度<rt>ねんど</rt></ruby>に<ruby>調査<rt>ちょうさ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まってから、<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>い<ruby>数<rt>かず</rt></ruby>です。",
+   "zh": "这是自2018年度开始调查以来的最高数字。",
+   "en": "It is the highest number since the survey began in fiscal 2018.",
+   "t": [54.04, 57.74]
+  },
+  {
+   "ja": "<ruby>公立<rt>こうりつ</rt></ruby>の<ruby>小学校<rt>しょうがっこう</rt></ruby>の<ruby>学区<rt>がっく</rt></ruby>で<ruby>見<rt>み</rt></ruby>ると、4<ruby>割<rt>わり</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>学区<rt>がっく</rt></ruby>に<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>があります。",
+   "zh": "按公立小学的学区来看，四成以上的学区有儿童食堂。",
+   "en": "Looking at public elementary school districts, more than 40% of them have a children's cafeteria.",
+   "t": [58.64, 63.54]
+  },
+  {
+   "ja": "<ruby>市区町村<rt>しくちょうそん</rt></ruby>で<ruby>見<rt>み</rt></ruby>ると、およそ8<ruby>割<rt>わり</rt></ruby>に<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>があるということです。",
+   "zh": "按市区町村来看，约八成有儿童食堂。",
+   "en": "By city, ward, town and village, about 80% have one.",
+   "t": [64.44, 68.54]
+  },
+  {
+   "ja": "<ruby>都道府県<rt>とどうふけん</rt></ruby><ruby>別<rt>べつ</rt></ruby>では、<ruby>東京都<rt>とうきょうと</rt></ruby>が1403か<ruby>所<rt>しょ</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>く、<ruby>次<rt>つ</rt></ruby>いで<ruby>大阪府<rt>おおさかふ</rt></ruby>が1174か<ruby>所<rt>しょ</rt></ruby>でした。",
+   "zh": "按都道府县来看，东京都最多，有1403处，其次是大阪府，有1174处。",
+   "en": "By prefecture, Tokyo has the most with 1,403, followed by Osaka with 1,174.",
+   "t": [69.64, 77.54]
+  },
+  {
+   "ja": "1<ruby>年間<rt>ねんかん</rt></ruby>に<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>を<ruby>利用<rt>りよう</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>は、のべ2789<ruby>万人<rt>まんにん</rt></ruby>と<ruby>推計<rt>すいけい</rt></ruby>されています。",
+   "zh": "据推算，一年内利用儿童食堂的人次累计达2789万。",
+   "en": "An estimated 27.89 million visits were made to children's cafeterias in a year.",
+   "t": [78.54, 84.84]
+  },
+  {
+   "ja": "このうち、<ruby>子<rt>こ</rt></ruby>どもは、のべ1908<ruby>万人<rt>まんにん</rt></ruby>でした。",
+   "zh": "其中儿童累计1908万人次。",
+   "en": "Of these, 19.08 million visits were by children.",
+   "t": [85.64, 88.84]
+  },
+  {
+   "ja": "<ruby>増<rt>ふ</rt></ruby>えた<ruby>理由<rt>りゆう</rt></ruby>について、<ruby>企業<rt>きぎょう</rt></ruby>や<ruby>行政<rt>ぎょうせい</rt></ruby>の<ruby>支援<rt>しえん</rt></ruby>に<ruby>加<rt>くわ</rt></ruby>えて、<ruby>子<rt>こ</rt></ruby>どもやお<ruby>年寄<rt>としよ</rt></ruby>りなど、いろいろな<ruby>世代<rt>せだい</rt></ruby>の<ruby>居場所<rt>いばしょ</rt></ruby>になっていることがあるとみられています。",
+   "zh": "关于增加的原因，外界认为，除了企业和行政部门的支援之外，儿童食堂也成了孩子、老人等各个年龄层的容身之处。",
+   "en": "As for why the number grew, besides support from companies and the government, the cafeterias are seen as having become a place for many generations, including children and older people.",
+   "t": [89.94, 99.04]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、2025<ruby>年度<rt>ねんど</rt></ruby>に<ruby>活動<rt>かつどう</rt></ruby>していたおよそ450か<ruby>所<rt>しょ</rt></ruby>が、<ruby>休止<rt>きゅうし</rt></ruby>や<ruby>廃止<rt>はいし</rt></ruby>になりました。",
+   "zh": "另一方面，2025年度还在运营的约450处已暂停或关闭。",
+   "en": "Meanwhile, about 450 cafeterias that were running in fiscal 2025 have paused or closed.",
+   "t": [100.04, 106.84]
+  },
+  {
+   "ja": "<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>がりが、<ruby>運営<rt>うんえい</rt></ruby>の<ruby>妨<rt>さまた</rt></ruby>げになっているということです。",
+   "zh": "据称，食品涨价正在妨碍食堂的运营。",
+   "en": "Rising food prices are said to be getting in the way of running them.",
+   "t": [107.84, 111.54]
+  },
+  {
+   "ja": "また、<ruby>地域<rt>ちいき</rt></ruby>で<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>える<ruby>団体<rt>だんたい</rt></ruby>のおよそ8<ruby>割<rt>わり</rt></ruby>が、<ruby>人手<rt>ひとで</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないと<ruby>感<rt>かん</rt></ruby>じていて、お<ruby>金<rt>かね</rt></ruby>や<ruby>人<rt>ひと</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めることが<ruby>課題<rt>かだい</rt></ruby>になっています。",
+   "zh": "此外，在各地支持儿童食堂的团体中，约八成感到人手不足，筹集资金和人员成了课题。",
+   "en": "Also, about 80% of the local groups that support children's cafeterias feel they are short of hands, and raising money and finding people are challenges.",
+   "t": [112.44, 121.54]
+  },
+  {
+   "ja": "1<ruby>万<rt>まん</rt></ruby>3879か<ruby>所<rt>しょ</rt></ruby>。とても<ruby>大<rt>おお</rt></ruby>きな<ruby>数字<rt>すうじ</rt></ruby>ですね。",
+   "zh": "1万3879处，这是个很大的数字。",
+   "en": "13,879. That's a really big number.",
+   "t": [123.42, 127.72]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>というと、<ruby>家<rt>いえ</rt></ruby>が<ruby>大変<rt>たいへん</rt></ruby>な<ruby>子<rt>こ</rt></ruby>どものための<ruby>場所<rt>ばしょ</rt></ruby>、というイメージがあるかもしれません。",
+   "zh": "说到儿童食堂，大家可能会想到这是给家里困难的孩子准备的地方。",
+   "en": "When you hear \"children's cafeteria,\" you might picture a place for children whose families are struggling.",
+   "t": [128.62, 134.12]
+  },
+  {
+   "ja": "でも<ruby>今<rt>いま</rt></ruby>は、それだけではありません。",
+   "zh": "但现在不仅仅是这样。",
+   "en": "But today, it's more than that.",
+   "t": [135.02, 136.52]
+  },
+  {
+   "ja": "ニュースにもあったように、<ruby>子<rt>こ</rt></ruby>どももお<ruby>年寄<rt>としよ</rt></ruby>りも<ruby>集<rt>あつ</rt></ruby>まる、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>居場所<rt>いばしょ</rt></ruby>になっています。",
+   "zh": "正如新闻里说的，它已成为孩子和老人都会聚集的社区容身之处。",
+   "en": "As the news said, they have become places in the community where both children and older people gather.",
+   "t": [137.22, 142.52]
+  },
+  {
+   "ja": "1<ruby>年間<rt>ねんかん</rt></ruby>に、のべ2789<ruby>万人<rt>まんにん</rt></ruby>が<ruby>利用<rt>りよう</rt></ruby>したという<ruby>数字<rt>すうじ</rt></ruby>からも、その<ruby>広<rt>ひろ</rt></ruby>がりが<ruby>分<rt>わ</rt></ruby>かります。",
+   "zh": "一年累计2789万人次利用，从这个数字也能看出它有多普及。",
+   "en": "The figure of 27.89 million visits in a year also shows how widespread they've become.",
+   "t": [143.42, 149.52]
+  },
+  {
+   "ja": "ただ、うれしいニュースだけではありません。",
+   "zh": "不过，并不全是好消息。",
+   "en": "But it's not all good news.",
+   "t": [150.72, 152.52]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じころ、およそ450か<ruby>所<rt>しょ</rt></ruby>が、<ruby>休<rt>やす</rt></ruby>んだり、やめたりしています。",
+   "zh": "同一时期，约450处暂停或停止了运营。",
+   "en": "Around the same time, about 450 have paused or shut down.",
+   "t": [153.22, 157.32]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つは、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっていることです。",
+   "zh": "原因之一是食品价格上涨。",
+   "en": "One reason is that food prices are going up.",
+   "t": [158.12, 161.22]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>は、<ruby>無料<rt>むりょう</rt></ruby>や<ruby>安<rt>やす</rt></ruby>い<ruby>値段<rt>ねだん</rt></ruby>で<ruby>食事<rt>しょくじ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しています。<ruby>材料<rt>ざいりょう</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなると、<ruby>続<rt>つづ</rt></ruby>けるのが<ruby>難<rt>むずか</rt></ruby>しくなります。",
+   "zh": "儿童食堂以免费或低价提供饭菜，食材一贵，就很难继续下去。",
+   "en": "Children's cafeterias serve meals for free or cheaply. When ingredients get expensive, it becomes hard to keep going.",
+   "t": [162.22, 169.12]
+  },
+  {
+   "ja": "それに、<ruby>手伝<rt>てつだ</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>も<ruby>足<rt>た</rt></ruby>りません。<ruby>支<rt>ささ</rt></ruby>える<ruby>団体<rt>だんたい</rt></ruby>の8<ruby>割<rt>わり</rt></ruby>が、<ruby>人手不足<rt>ひとでぶそく</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じています。",
+   "zh": "而且帮忙的人也不够。八成支援团体感到人手不足。",
+   "en": "On top of that, there aren't enough helpers. 80% of the support groups feel short-staffed.",
+   "t": [170.02, 175.52]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>支<rt>ささ</rt></ruby>えようという<ruby>動<rt>うご</rt></ruby>きも<ruby>広<rt>ひろ</rt></ruby>がっています。",
+   "zh": "另一方面，支持儿童食堂的行动也在扩大。",
+   "en": "On the other hand, efforts to support them are spreading too.",
+   "t": [176.52, 179.12]
+  },
+  {
+   "ja": "むすびえによると、<ruby>国<rt>くに</rt></ruby>の<ruby>事業<rt>じぎょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>などを<ruby>支<rt>ささ</rt></ruby>える<ruby>自治体<rt>じちたい</rt></ruby>は、2023<ruby>年度<rt>ねんど</rt></ruby>の6から、2025<ruby>年度<rt>ねんど</rt></ruby>には421に<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "据むすびえ介绍，利用国家项目支持儿童食堂等的地方政府，从2023年度的6个增加到2025年度的421个。",
+   "en": "According to Musubie, the number of local governments using a national program to support children's cafeterias and similar places grew from 6 in fiscal 2023 to 421 in fiscal 2025.",
+   "t": [180.22, 190.12]
+  },
+  {
+   "ja": "それでも、<ruby>小学校<rt>しょうがっこう</rt></ruby>の<ruby>学区<rt>がっく</rt></ruby>で<ruby>見<rt>み</rt></ruby>ると、まだ<ruby>半分以上<rt>はんぶんいじょう</rt></ruby>の<ruby>学区<rt>がっく</rt></ruby>には<ruby>子<rt>こ</rt></ruby>ども<ruby>食堂<rt>しょくどう</rt></ruby>がありません。",
+   "zh": "即便如此，按小学学区来看，仍有一半以上的学区没有儿童食堂。",
+   "en": "Even so, more than half of elementary school districts still don't have one.",
+   "t": [191.02, 196.72]
+  },
+  {
+   "ja": "<ruby>数<rt>かず</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすことと、<ruby>長<rt>なが</rt></ruby>く<ruby>続<rt>つづ</rt></ruby>けること。この<ruby>二<rt>ふた</rt></ruby>つが、これからの<ruby>大<rt>おお</rt></ruby>きな<ruby>課題<rt>かだい</rt></ruby>になりそうです。",
+   "zh": "增加数量和长期维持，这两点今后将是很大的课题。",
+   "en": "Increasing the number, and keeping them going for a long time: these two look set to be the big challenges ahead.",
+   "t": [197.62, 203.72]
+  }
+ ]
+}

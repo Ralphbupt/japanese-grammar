@@ -1,0 +1,80 @@
+{
+ "id": "ep307",
+ "lv": "N5-N4",
+ "date": "2026-11-26",
+ "title": "ケチャップが来年値上げ、カゴメは409の商品",
+ "zh": "可果美等明年上调番茄酱价格",
+ "en": "Kagome and Kikkoman will raise ketchup prices next year",
+ "words": [
+  ["値段", "ねだん", "价格", "price"],
+  ["発表", "はっぴょう", "发表；宣布", "announcement; to announce (発表する)"],
+  ["届ける", "とどける", "送到；递送", "to deliver; to send to"],
+  ["値上げ", "ねあげ", "涨价", "price increase; to raise prices (値上げする)"],
+  ["材料", "ざいりょう", "原料；材料", "ingredients; materials"],
+  ["入れ物", "いれもの", "容器", "container"],
+  ["運ぶ", "はこぶ", "搬运；运输", "to carry; to transport"],
+  ["努力", "どりょく", "努力", "effort"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>食品<rt>しょくひん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>「カゴメ」は、トマトケチャップなどの<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "食品公司可果美宣布，将上调番茄酱等商品的价格。",
+   "en": "The food company Kagome announced that it will raise the prices of tomato ketchup and other products.",
+   "t": [13.76, 22.84]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がるのは、<ruby>来年<rt>らいねん</rt></ruby>2<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>に<ruby>店<rt>みせ</rt></ruby>などに<ruby>届<rt>とど</rt></ruby>ける<ruby>商品<rt>しょうひん</rt></ruby>からです。",
+   "zh": "涨价从明年2月1日起送到商店等处的商品开始。",
+   "en": "The higher prices start with products delivered to stores and other buyers from February 1 next year.",
+   "t": [23.54, 31.91]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げするのは、<ruby>家<rt>いえ</rt></ruby>で<ruby>使<rt>つか</rt></ruby>う<ruby>商品<rt>しょうひん</rt></ruby>と、レストランなどで<ruby>使<rt>つか</rt></ruby>う<ruby>商品<rt>しょうひん</rt></ruby>、<ruby>合<rt>あ</rt></ruby>わせて409の<ruby>商品<rt>しょうひん</rt></ruby>です。",
+   "zh": "涨价的是家庭用商品和餐厅等使用的商品，一共409种。",
+   "en": "The price increase covers 409 products in total, both for use at home and for use at restaurants and other businesses.",
+   "t": [32.61, 43.96]
+  },
+  {
+   "ja": "その<ruby>中<rt>なか</rt></ruby>には、500グラムのトマトケチャップも<ruby>入<rt>はい</rt></ruby>っています。",
+   "zh": "其中也包括500克装的番茄酱。",
+   "en": "They include its 500-gram tomato ketchup.",
+   "t": [44.66, 51.62]
+  },
+  {
+   "ja": "<ruby>家<rt>いえ</rt></ruby>で<ruby>使<rt>つか</rt></ruby>う<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は、<ruby>最大<rt>さいだい</rt></ruby>で13.1%<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "家庭用食品的价格最多上涨13.1%。",
+   "en": "Food for home use will go up in price by up to 13.1%.",
+   "t": [52.32, 60.63]
+  },
+  {
+   "ja": "<ruby>家<rt>いえ</rt></ruby>で<ruby>飲<rt>の</rt></ruby>むジュースなどの<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>は、<ruby>最大<rt>さいだい</rt></ruby>で14.6%<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "家庭用果汁等饮料最多上涨14.6%。",
+   "en": "Drinks for home, such as juice, will go up by up to 14.6%.",
+   "t": [61.33, 69.8]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>野菜<rt>やさい</rt></ruby>などの<ruby>材料<rt>ざいりょう</rt></ruby>や、<ruby>入<rt>い</rt></ruby>れ<ruby>物<rt>もの</rt></ruby>、<ruby>運<rt>はこ</rt></ruby>ぶお<ruby>金<rt>かね</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなっていると<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "公司解释说，蔬菜等原料、包装容器以及运输费用都在上涨。",
+   "en": "The company explains that ingredients such as vegetables, containers, and the cost of transporting goods have become more expensive.",
+   "t": [70.5, 80.75]
+  },
+  {
+   "ja": "そして、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>努力<rt>どりょく</rt></ruby>だけでは、もう<ruby>難<rt>むずか</rt></ruby>しいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "公司还表示，仅靠企业自身的努力已经很难应对。",
+   "en": "It also says that its own efforts alone are no longer enough.",
+   "t": [81.45, 89.03]
+  },
+  {
+   "ja": "「キッコーマン<ruby>食品<rt>しょくひん</rt></ruby>」も、「デルモンテ」のケチャップなど58の<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>を、<ruby>来年<rt>らいねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から<ruby>上<rt>あ</rt></ruby>げます。",
+   "zh": "龟甲万食品也将从明年3月1日起，上调“德尔蒙”番茄酱等58种商品的价格。",
+   "en": "Kikkoman Foods will also raise the prices of 58 products, including Del Monte ketchup, from March 1 next year.",
+   "t": [89.73, 102.02]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>で<ruby>売<rt>う</rt></ruby>る<ruby>値段<rt>ねだん</rt></ruby>は、5%から15%ぐらい<ruby>高<rt>たか</rt></ruby>くなりそうです。",
+   "zh": "店里的售价预计将上涨约5%到15%。",
+   "en": "Store prices are likely to go up by about 5% to 15%.",
+   "t": [102.72, 110.81]
+  }
+ ]
+}

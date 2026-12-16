@@ -1,0 +1,82 @@
+{
+ "id": "ep020",
+ "lv": "N4-N3",
+ "date": "2026-06-11",
+ "title": "日本の多くの場所で梅雨入り",
+ "zh": "日本多地进入梅雨季",
+ "en": "Rainy season begins across much of Japan",
+ "words": [
+  ["梅雨", "つゆ", "梅雨", "rainy season"],
+  ["梅雨入り", "つゆいり", "入梅", "start of the rainy season"],
+  ["季節", "きせつ", "季节", "season"],
+  ["梅", "うめ", "梅子、梅树", "plum"],
+  ["湿度", "しつど", "湿度", "humidity"],
+  ["蒸し暑い", "むしあつい", "闷热", "hot and humid"],
+  ["洗濯物", "せんたくもの", "要洗的衣物、洗好的衣物", "laundry"],
+  ["大雨", "おおあめ", "大雨、暴雨", "heavy rain"],
+  ["天気予報", "てんきよほう", "天气预报", "weather forecast"],
+  ["本格的", "ほんかくてき", "正式的、真正的", "full-scale; real"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>で、<ruby>雨<rt>あめ</rt></ruby>の<ruby>多<rt>おお</rt></ruby>い「<ruby>梅雨<rt>つゆ</rt></ruby>」の<ruby>季節<rt>きせつ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "在日本，多雨的「梅雨」季节开始了。",
+   "en": "The rainy \"tsuyu\" season has begun in Japan.",
+   "t": [21.9, 28.05]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によると、<ruby>関東<rt>かんとう</rt></ruby><ruby>甲信<rt>こうしん</rt></ruby>と<ruby>東海<rt>とうかい</rt></ruby>は、<ruby>今月<rt>こんげつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>ごろに<ruby>梅雨入<rt>つゆい</rt></ruby>りしました。",
+   "zh": "据气象厅消息，关东甲信和东海地区在本月7日前后入梅了。",
+   "en": "According to the Japan Meteorological Agency, the Kanto-Koshin and Tokai regions entered the rainy season around the 7th of this month.",
+   "t": [28.75, 37.51]
+  },
+  {
+   "ja": "<ruby>近畿<rt>きんき</rt></ruby>や<ruby>中国<rt>ちゅうごく</rt></ruby>、<ruby>九州<rt>きゅうしゅう</rt></ruby>など、ほかの<ruby>多<rt>おお</rt></ruby>くの<ruby>場所<rt>ばしょ</rt></ruby>も、<ruby>今月<rt>こんげつ</rt></ruby>の<ruby>初<rt>はじ</rt></ruby>めに<ruby>梅雨入<rt>つゆい</rt></ruby>りしています。",
+   "zh": "近畿、中国地区、九州等其他许多地方也在本月初入梅了。",
+   "en": "Many other areas, such as Kinki, Chugoku, and Kyushu, also entered the rainy season at the beginning of this month.",
+   "t": [38.21, 48.1]
+  },
+  {
+   "ja": "<ruby>梅雨<rt>つゆ</rt></ruby>は、6<ruby>月<rt>がつ</rt></ruby>から7<ruby>月<rt>がつ</rt></ruby>にかけて、<ruby>雨<rt>あめ</rt></ruby>や<ruby>曇<rt>くも</rt></ruby>りの<ruby>日<rt>ひ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなる<ruby>季節<rt>きせつ</rt></ruby>です。",
+   "zh": "梅雨是从6月到7月期间雨天和阴天增多的季节。",
+   "en": "Tsuyu is the season from June to July when there are many rainy and cloudy days.",
+   "t": [48.8, 57.08]
+  },
+  {
+   "ja": "「<ruby>梅雨<rt>つゆ</rt></ruby>」という<ruby>言葉<rt>ことば</rt></ruby>は、「<ruby>梅<rt>うめ</rt></ruby>」と「<ruby>雨<rt>あめ</rt></ruby>」の<ruby>漢字<rt>かんじ</rt></ruby>で<ruby>書<rt>か</rt></ruby>きます。<ruby>梅<rt>うめ</rt></ruby>の<ruby>実<rt>み</rt></ruby>ができる<ruby>時期<rt>じき</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>だから、と<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "「梅雨」这个词用「梅」和「雨」两个汉字书写。据说是因为这是梅子结果时节下的雨。",
+   "en": "The word \"tsuyu\" is written with the kanji for \"plum\" and \"rain.\" It is said this is because it is the rain of the season when plums ripen.",
+   "t": [57.78, 69.87]
+  },
+  {
+   "ja": "<ruby>梅雨<rt>つゆ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>は、<ruby>湿度<rt>しつど</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くて、<ruby>蒸<rt>む</rt></ruby>し<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "梅雨期间湿度很高，闷热的日子持续不断。",
+   "en": "During the rainy season, humidity is high and hot, muggy days continue.",
+   "t": [70.57, 77.27]
+  },
+  {
+   "ja": "<ruby>毎日<rt>まいにち</rt></ruby>のように<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るので、<ruby>洗濯物<rt>せんたくもの</rt></ruby>が<ruby>乾<rt>かわ</rt></ruby>きにくくなります。",
+   "zh": "几乎每天都下雨，所以洗的衣服变得很难晾干。",
+   "en": "Because it rains almost every day, laundry is hard to dry.",
+   "t": [77.97, 84.93]
+  },
+  {
+   "ja": "<ruby>大雨<rt>おおあめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ることもあるので、<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>最新<rt>さいしん</rt></ruby>の<ruby>天気予報<rt>てんきよほう</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>してほしいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "有时还会下大雨，所以气象厅呼吁大家留意最新的天气预报。",
+   "en": "Because there can be heavy rain, the Japan Meteorological Agency is asking people to pay attention to the latest weather forecasts.",
+   "t": [85.63, 95.49]
+  },
+  {
+   "ja": "<ruby>梅雨<rt>つゆ</rt></ruby>が<ruby>終<rt>お</rt></ruby>わると、<ruby>本格的<rt>ほんかくてき</rt></ruby>な<ruby>夏<rt>なつ</rt></ruby>が<ruby>来<rt>き</rt></ruby>ます。",
+   "zh": "梅雨一结束，真正的夏天就来了。",
+   "en": "When the rainy season ends, full-fledged summer arrives.",
+   "t": [96.19, 101.26]
+  },
+  {
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>の<ruby>季節<rt>きせつ</rt></ruby>には、あじさいの<ruby>花<rt>はな</rt></ruby>など、<ruby>楽<rt>たの</rt></ruby>しみもたくさんあります。",
+   "zh": "在雨季，也有绣球花等许多乐趣。",
+   "en": "In the rainy season, there are also many things to enjoy, such as hydrangea flowers.",
+   "t": [101.96, 109.13]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ep108",
+ "lv": "N5-N4",
+ "date": "2026-08-09",
+ "title": "「8」が三つ並ぶ縁起のいい日、婚姻届の窓口に行列",
+ "zh": "三个“8”相连的吉日 婚姻登记窗口排长队",
+ "en": "Couples line up to marry on lucky triple-8 day",
+ "words": [
+  ["並ぶ", "ならぶ", "排列；排队", "to line up; to be in a row"],
+  ["数字", "すうじ", "数字", "number; figure"],
+  ["縁起", "えんぎ", "吉利；兆头", "luck; omen"],
+  ["形", "かたち", "形状", "shape; form"],
+  ["結婚する", "けっこんする", "结婚", "to get married"],
+  ["婚姻届", "こんいんとどけ", "结婚登记表", "marriage registration"],
+  ["役所", "やくしょ", "政府机关；市政厅", "government office; city office"],
+  ["窓口", "まどぐち", "窗口", "service window; counter"],
+  ["行列", "ぎょうれつ", "队伍；长队", "line; queue"],
+  ["特別", "とくべつ", "特别", "special"],
+  ["記念品", "きねんひん", "纪念品", "commemorative gift"],
+  ["渡す", "わたす", "交给；递给", "to hand over; to give"],
+  ["愛", "あい", "爱", "love"],
+  ["選ぶ", "えらぶ", "选择", "to choose"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>、8<ruby>月<rt>がつ</rt></ruby><ruby>8日<rt>ようか</rt></ruby>は、<ruby>令和<rt>れいわ</rt></ruby>8<ruby>年<rt>ねん</rt></ruby>8<ruby>月<rt>がつ</rt></ruby><ruby>8日<rt>ようか</rt></ruby>でした。「8」が<ruby>三<rt>みっ</rt></ruby>つ<ruby>並<rt>なら</rt></ruby>ぶ、<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>日<rt>ひ</rt></ruby>でした。",
+   "zh": "昨天8月8日，是令和8年8月8日。这是「8」三连排的特别日子。",
+   "en": "Yesterday, August 8, was August 8 of Reiwa 8. It was a special day with three \"8s\" in a row.",
+   "t": [23.15, 35.68]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、「<ruby>八<rt>はち</rt></ruby>」という<ruby>字<rt>じ</rt></ruby>は、<ruby>下<rt>した</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がる<ruby>形<rt>かたち</rt></ruby>です。ですから、「<ruby>八<rt>はち</rt></ruby>」は<ruby>縁起<rt>えんぎ</rt></ruby>がいい<ruby>数字<rt>すうじ</rt></ruby>です。",
+   "zh": "在日本，「八」这个字是向下展开的形状。因此，「八」被认为是吉利的数字。",
+   "en": "In Japan, the character for \"eight\" has a shape that spreads out at the bottom. That is why \"eight\" is a lucky number.",
+   "t": [36.38, 48.45]
+  },
+  {
+   "ja": "この<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>日<rt>ひ</rt></ruby>に、<ruby>結婚<rt>けっこん</rt></ruby>したいカップルがたくさんいました。<ruby>朝<rt>あさ</rt></ruby>から、<ruby>役所<rt>やくしょ</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>に、<ruby>婚姻届<rt>こんいんとどけ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す<ruby>人<rt>ひと</rt></ruby>の<ruby>行列<rt>ぎょうれつ</rt></ruby>ができました。",
+   "zh": "在这个特别的日子，有许多想结婚的情侣。从早上开始，政府窗口前排起了提交结婚登记表的长队。",
+   "en": "On this special day, many couples wanted to get married. From the morning, lines formed at city office windows of people submitting marriage registration forms.",
+   "t": [49.15, 64.42]
+  },
+  {
+   "ja": "<ruby>婚姻届<rt>こんいんとどけ</rt></ruby>は、<ruby>結婚<rt>けっこん</rt></ruby>するときに、<ruby>役所<rt>やくしょ</rt></ruby>に<ruby>出<rt>だ</rt></ruby>す<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>紙<rt>かみ</rt></ruby>です。<ruby>昨日<rt>きのう</rt></ruby>だけの<ruby>特別<rt>とくべつ</rt></ruby>なデザインの<ruby>婚姻届<rt>こんいんとどけ</rt></ruby>もありました。",
+   "zh": "结婚登记表是结婚时向政府机关提交的重要文件。还有仅限昨天的特别设计的登记表。",
+   "en": "A marriage registration form is an important paper you submit to the city office when you get married. There were also marriage registration forms with a special design just for yesterday.",
+   "t": [65.12, 79.08]
+  },
+  {
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>で、<ruby>役所<rt>やくしょ</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>でした。でも、<ruby>多<rt>おお</rt></ruby>くの<ruby>役所<rt>やくしょ</rt></ruby>が、<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>窓口<rt>まどぐち</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けました。",
+   "zh": "昨天是星期六，政府机关本来休息。但是，许多机关开设了特别窗口。",
+   "en": "Yesterday was a Saturday, a day when city offices are closed. But many offices opened special windows.",
+   "t": [79.78, 91.66]
+  },
+  {
+   "ja": "<ruby>東京都<rt>とうきょうと</rt></ruby>は、<ruby>結婚<rt>けっこん</rt></ruby>したカップルに、アプリで8888ポイントをプレゼントしました。",
+   "zh": "东京都通过应用程序向结婚的情侣赠送了8888积分。",
+   "en": "The Tokyo Metropolitan Government gave couples who got married 8,888 points through an app.",
+   "t": [92.36, 103.07]
+  },
+  {
+   "ja": "<ruby>名古屋市<rt>なごやし</rt></ruby>の<ruby>南区<rt>みなみく</rt></ruby>は、<ruby>先着<rt>せんちゃく</rt></ruby>88<ruby>組<rt>くみ</rt></ruby>のカップルに、<ruby>記念品<rt>きねんひん</rt></ruby>を<ruby>渡<rt>わた</rt></ruby>しました。<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>る<ruby>特別<rt>とくべつ</rt></ruby>なコーナーもありました。",
+   "zh": "名古屋市南区向先到的88对情侣赠送了纪念品。还设置了拍照的特别角落。",
+   "en": "Minami Ward in Nagoya City gave commemorative gifts to the first 88 couples. There was also a special corner for taking photos.",
+   "t": [103.77, 117.95]
+  },
+  {
+   "ja": "「8」を<ruby>横<rt>よこ</rt></ruby>にすると、「<ruby>無限大<rt>むげんだい</rt></ruby>」のマークになります。「<ruby>二人<rt>ふたり</rt></ruby>の<ruby>愛<rt>あい</rt></ruby>がずっと<ruby>続<rt>つづ</rt></ruby>くように」と<ruby>考<rt>かんが</rt></ruby>えて、この<ruby>日<rt>ひ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んだ<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>いです。",
+   "zh": "把「8」横过来，就变成「无限大」的符号。许多人希望「两人的爱能永远持续」而选择了这一天。",
+   "en": "When you turn an \"8\" on its side, it becomes the \"infinity\" symbol. Many people chose this day, thinking, \"May our love last forever.\"",
+   "t": [118.65, 133.1]
+  },
+  {
+   "ja": "<ruby>結婚<rt>けっこん</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>たちは、「いい<ruby>日<rt>ひ</rt></ruby>に<ruby>結婚<rt>けっこん</rt></ruby>できて、とてもうれしいです」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "结婚的人们说：「能在好日子结婚，非常开心。」",
+   "en": "The people who got married said, \"We are very happy that we could get married on a good day.\"",
+   "t": [133.8, 143.54]
+  }
+ ]
+}

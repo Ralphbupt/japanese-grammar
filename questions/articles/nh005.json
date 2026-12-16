@@ -1,0 +1,203 @@
+{
+ "id": "nh005",
+ "lv": "N3-N2",
+ "date": "2026-11-10",
+ "title": "家計の支出6.8%減、10か月連続　給料は増えても使わない？",
+ "zh": "家庭消费支出减6.8%，连续10个月下降",
+ "en": "Household spending falls 6.8%, down for a 10th straight month",
+ "words": [
+  ["家計", "かけい", "家庭收支，家计", "household finances"],
+  ["世帯", "せたい", "家庭，户", "household"],
+  ["下回る", "したまわる", "低于", "to fall below"],
+  ["停滞", "ていたい", "停滞", "stalling, stagnation"],
+  ["控える", "ひかえる", "控制，节制，避免", "to refrain from, to cut back on"],
+  ["機会", "きかい", "机会", "opportunity, chance"],
+  ["支出", "ししゅつ", "支出", "spending, expenditure"],
+  ["好調", "こうちょう", "势头良好", "doing well, going strong"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "9月に家庭が使ったお金は、去年の同じ月と比べて、実質でどうなりましたか。",
+   "6.8%減りました。前の年を下回るのは10か月連続です。"
+  ],
+  [
+   "総務省は、お金を使う人が減った理由を何だと説明していますか。",
+   "天候です。雨が多く、外出を控える人が多くなりました。"
+  ],
+  [
+   "天気が悪くても増えていたのは、何への支出ですか。",
+   "外食です。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は<ruby>10日<rt>とおか</rt></ruby>、9<ruby>月<rt>がつ</rt></ruby>の<ruby>家計<rt>かけい</rt></ruby><ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "总务省10日公布了9月家庭收支调查的结果。",
+   "en": "On the 10th, the Ministry of Internal Affairs and Communications released the results of its household survey for September.",
+   "t": [15.98, 20.18]
+  },
+  {
+   "ja": "それによりますと、2<ruby>人<rt>ひと</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>世帯<rt>せたい</rt></ruby>が<ruby>使<rt>つか</rt></ruby>ったお<ruby>金<rt>かね</rt></ruby>は、1<ruby>世帯<rt>せたい</rt></ruby>あたり28<ruby>万<rt>まん</rt></ruby>9536<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "据此，两人以上家庭的消费支出为每户28万9536日元。",
+   "en": "According to the survey, households of two or more people spent 289,536 yen per household.",
+   "t": [21.48, 29.38]
+  },
+  {
+   "ja": "<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>変動<rt>へんどう</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>除<rt>のぞ</rt></ruby>いた<ruby>実質<rt>じっしつ</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>がつ</rt></ruby>より6.8%<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "剔除物价变动影响后，实际比去年同月减少6.8%。",
+   "en": "In real terms, excluding the effect of price changes, that was down 6.8% from the same month last year.",
+   "t": [30.58, 37.08]
+  },
+  {
+   "ja": "<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>を<ruby>下回<rt>したまわ</rt></ruby>るのは、10か<ruby>月<rt>げつ</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>です。",
+   "zh": "这是连续10个月低于上一年。",
+   "en": "It is the 10th month in a row that spending has been below the previous year.",
+   "t": [38.08, 41.08]
+  },
+  {
+   "ja": "<ruby>減<rt>へ</rt></ruby>り<ruby>方<rt>かた</rt></ruby>は、コロナ<ruby>禍<rt>か</rt></ruby>だった2020<ruby>年<rt>ねん</rt></ruby>9<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きさです。",
+   "zh": "降幅是新冠疫情期间的2020年9月以来最大的。",
+   "en": "The drop is the largest since September 2020, during the COVID-19 pandemic.",
+   "t": [42.08, 46.18]
+  },
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>天候<rt>てんこう</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きかったと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "总务省解释说，天气的影响很大。",
+   "en": "The ministry explained that the weather had a big impact.",
+   "t": [47.18, 51.08]
+  },
+  {
+   "ja": "<ruby>秋雨<rt>あきさめ</rt></ruby><ruby>前線<rt>ぜんせん</rt></ruby>が<ruby>停滞<rt>ていたい</rt></ruby>したうえ、<ruby>三<rt>みっ</rt></ruby>つの<ruby>台風<rt>たいふう</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>し、<ruby>雨<rt>あめ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "秋雨锋面停滞不前，又生成了三个台风，降雨增多。",
+   "en": "An autumn rain front stalled, and on top of that three typhoons formed, bringing a lot of rain.",
+   "t": [52.08, 57.48]
+  },
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>によりますと、8<ruby>月<rt>がつ</rt></ruby>と9<ruby>月<rt>がつ</rt></ruby>は<ruby>大雨<rt>おおあめ</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>外出<rt>がいしゅつ</rt></ruby>を<ruby>控<rt>ひか</rt></ruby>える<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "据总务省说，8月和9月受暴雨影响，减少外出的人增多了。",
+   "en": "According to the ministry, heavy rain in August and September led many people to stay home.",
+   "t": [58.48, 64.68]
+  },
+  {
+   "ja": "そのため、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をする<ruby>機会<rt>きかい</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ったということです。",
+   "zh": "据说因此购物的机会减少了。",
+   "en": "As a result, there were fewer chances to go shopping.",
+   "t": [65.68, 68.78]
+  },
+  {
+   "ja": "<ruby>気温<rt>きおん</rt></ruby>も<ruby>例年<rt>れいねん</rt></ruby>より<ruby>低<rt>ひく</rt></ruby>く、<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>や<ruby>電気代<rt>でんきだい</rt></ruby>、エアコンなどへの<ruby>支出<rt>ししゅつ</rt></ruby>は、10%を<ruby>超<rt>こ</rt></ruby>えて<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "气温也比往年低，饮料、电费、空调等方面的支出减少了10%以上。",
+   "en": "Temperatures were also lower than usual, and spending on drinks, electricity and air conditioners fell by more than 10%.",
+   "t": [69.58, 76.08]
+  },
+  {
+   "ja": "<ruby>消費<rt>しょうひ</rt></ruby>の<ruby>大部分<rt>だいぶぶん</rt></ruby>を<ruby>占<rt>し</rt></ruby>める<ruby>食料<rt>しょくりょう</rt></ruby>は、2.5%<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "占消费大部分的食品减少了2.5%。",
+   "en": "Food, which makes up most of spending, fell 2.5%.",
+   "t": [77.18, 81.18]
+  },
+  {
+   "ja": "<ruby>教養<rt>きょうよう</rt></ruby><ruby>娯楽<rt>ごらく</rt></ruby>への<ruby>支出<rt>ししゅつ</rt></ruby>も、8.7%<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "文化娱乐方面的支出也减少了8.7%。",
+   "en": "Spending on culture and recreation also fell 8.7%.",
+   "t": [82.18, 85.48]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>外食<rt>がいしょく</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>えていて、<ruby>好調<rt>こうちょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "另一方面，在外就餐有所增加，势头持续良好。",
+   "en": "On the other hand, eating out increased and continues to do well.",
+   "t": [86.48, 89.98]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>などで<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>世帯<rt>せたい</rt></ruby>では、<ruby>収入<rt>しゅうにゅう</rt></ruby>は<ruby>実質<rt>じっしつ</rt></ruby>で0.9%<ruby>増<rt>ふ</rt></ruby>えて、52<ruby>万<rt>まん</rt></ruby>8074<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "在公司等单位工作者的家庭中，实际收入增长0.9%，为52万8074日元。",
+   "en": "Among households of salaried workers, income rose 0.9% in real terms to 528,074 yen.",
+   "t": [90.88, 98.98]
+  },
+  {
+   "ja": "しかし、<ruby>使<rt>つか</rt></ruby>ったお<ruby>金<rt>かね</rt></ruby>は10.0%<ruby>減<rt>へ</rt></ruby>って、31<ruby>万<rt>まん</rt></ruby>3391<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "但消费支出减少了10.0%，为31万3391日元。",
+   "en": "But their spending fell 10.0% to 313,391 yen.",
+   "t": [99.88, 106.38]
+  },
+  {
+   "ja": "6.8%<ruby>減<rt>げん</rt></ruby>と<ruby>聞<rt>き</rt></ruby>いても、どのくらいなのか、<ruby>分<rt>わ</rt></ruby>かりにくいかもしれませんね。でも、コロナの<ruby>時以来<rt>ときいらい</rt></ruby>の、<ruby>大<rt>おお</rt></ruby>きな<ruby>減<rt>へ</rt></ruby>り<ruby>方<rt>かた</rt></ruby>なんです。",
+   "zh": "听到减少6.8%，也许很难想象到底有多少吧。不过，这是新冠疫情以来最大的降幅。",
+   "en": "Hearing 6.8% down may not tell you much. But it is the biggest drop since the pandemic.",
+   "t": [108.46, 118.06]
+  },
+  {
+   "ja": "<ruby>家計<rt>かけい</rt></ruby><ruby>調査<rt>ちょうさ</rt></ruby>というのは、<ruby>家庭<rt>かてい</rt></ruby>が<ruby>毎月<rt>まいつき</rt></ruby>、<ruby>何<rt>なに</rt></ruby>にいくら<ruby>使<rt>つか</rt></ruby>ったかを<ruby>調<rt>しら</rt></ruby>べるものです。<ruby>国<rt>くに</rt></ruby>の<ruby>景気<rt>けいき</rt></ruby>を<ruby>見<rt>み</rt></ruby>るときの、<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>数字<rt>すうじ</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "家庭收支调查，就是调查家庭每个月在什么上花了多少钱。这是观察国家经济景气的重要数据之一。",
+   "en": "The household survey looks at what families spend their money on each month. It is one of the key numbers for judging the economy.",
+   "t": [119.46, 128.66]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった<ruby>分<rt>ぶん</rt></ruby>を<ruby>除<rt>のぞ</rt></ruby>いて<ruby>比<rt>くら</rt></ruby>べています。それでも、はっきり<ruby>減<rt>へ</rt></ruby>っていました。",
+   "zh": "这次是剔除物价上涨部分后进行比较的。即便如此，支出也明显减少了。",
+   "en": "This time the comparison takes out the rise in prices. Even so, spending clearly went down.",
+   "t": [129.36, 135.56]
+  },
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>が<ruby>理由<rt>りゆう</rt></ruby>に<ruby>挙<rt>あ</rt></ruby>げたのは、<ruby>天気<rt>てんき</rt></ruby>です。<ruby>秋雨<rt>あきさめ</rt></ruby><ruby>前線<rt>ぜんせん</rt></ruby>や<ruby>台風<rt>たいふう</rt></ruby>で、<ruby>雨<rt>あめ</rt></ruby>がとても<ruby>多<rt>おお</rt></ruby>かったんです。",
+   "zh": "总务省列举的原因是天气。由于秋雨锋面和台风，雨水特别多。",
+   "en": "The reason the ministry gave was the weather. The autumn rain front and typhoons brought a lot of rain.",
+   "t": [136.66, 143.56]
+  },
+  {
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>くと、<ruby>出<rt>で</rt></ruby>かけるのが<ruby>面倒<rt>めんどう</rt></ruby>になりますよね。<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>に<ruby>行<rt>い</rt></ruby>く<ruby>回数<rt>かいすう</rt></ruby>も<ruby>減<rt>へ</rt></ruby>ります。",
+   "zh": "下雨天一多，就懒得出门了吧。去购物的次数也会减少。",
+   "en": "When rainy days keep coming, going out feels like a hassle. You go shopping less often too.",
+   "t": [144.66, 149.96]
+  },
+  {
+   "ja": "<ruby>涼<rt>すず</rt></ruby>しかったので、<ruby>冷<rt>つめ</rt></ruby>たい<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>やエアコンも、あまり<ruby>買<rt>か</rt></ruby>われなかったようです。",
+   "zh": "因为天气凉快，冷饮和空调好像也没怎么卖出去。",
+   "en": "Since it was cool, people apparently didn't buy many cold drinks or air conditioners either.",
+   "t": [150.86, 155.36]
+  },
+  {
+   "ja": "おもしろいのは<ruby>外食<rt>がいしょく</rt></ruby>です。<ruby>天気<rt>てんき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くても、<ruby>外<rt>そと</rt></ruby>で<ruby>食<rt>た</rt></ruby>べるお<ruby>金<rt>かね</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>えていました。",
+   "zh": "有意思的是在外就餐。即使天气不好，在外吃饭的花费却增加了。",
+   "en": "What's interesting is eating out. Even in bad weather, spending on eating out went up.",
+   "t": [156.36, 161.36]
+  },
+  {
+   "ja": "ただ、マイナスは9<ruby>月<rt>がつ</rt></ruby>だけではありません。もう10か<ruby>月<rt>げつ</rt></ruby>も<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "不过，负增长不只是9月。已经持续了10个月。",
+   "en": "But the drop isn't just in September. It has gone on for 10 months now.",
+   "t": [162.16, 167.16]
+  },
+  {
+   "ja": "<ruby>先週<rt>せんしゅう</rt></ruby>、この<ruby>番組<rt>ばんぐみ</rt></ruby>では、<ruby>給料<rt>きゅうりょう</rt></ruby>の<ruby>伸<rt>の</rt></ruby>びが<ruby>約<rt>やく</rt></ruby>30<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>高<rt>たか</rt></ruby>さだというニュースを<ruby>伝<rt>つた</rt></ruby>えました。",
+   "zh": "上周，本节目报道了工资增幅创近30年新高的新闻。",
+   "en": "Last week on this show, we reported that pay growth was at its highest in about 30 years.",
+   "t": [167.96, 173.76]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>でも、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>世帯<rt>せたい</rt></ruby>の<ruby>収入<rt>しゅうにゅう</rt></ruby>は、0.9%<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "在这次调查中，工薪家庭的收入也增长了0.9%。",
+   "en": "In this survey too, the income of working households rose 0.9%.",
+   "t": [174.56, 179.66]
+  },
+  {
+   "ja": "それなのに、<ruby>使<rt>つか</rt></ruby>ったお<ruby>金<rt>かね</rt></ruby>は10%も<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "尽管如此，消费支出却减少了多达10%。",
+   "en": "Even so, their spending fell by as much as 10%.",
+   "t": [180.46, 183.46]
+  },
+  {
+   "ja": "<ruby>収入<rt>しゅうにゅう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えても、すぐにお<ruby>金<rt>かね</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うとは<ruby>限<rt>かぎ</rt></ruby>らない、ということかもしれません。",
+   "zh": "这或许说明，即使收入增加，也不一定会马上花钱。",
+   "en": "Maybe it means that even when income rises, people don't necessarily spend right away.",
+   "t": [184.46, 189.06]
+  },
+  {
+   "ja": "<ruby>家庭<rt>かてい</rt></ruby>がお<ruby>金<rt>かね</rt></ruby>を<ruby>使<rt>つか</rt></ruby>わないと、お<ruby>店<rt>みせ</rt></ruby>や<ruby>会社<rt>かいしゃ</rt></ruby>のもうけも<ruby>増<rt>ふ</rt></ruby>えにくくなります。だから、この<ruby>数字<rt>すうじ</rt></ruby>は<ruby>注目<rt>ちゅうもく</rt></ruby>されているんです。",
+   "zh": "家庭不花钱的话，商店和企业的利润也难以增加。所以这个数字备受关注。",
+   "en": "If families don't spend, it's harder for shops and companies to earn more. That's why people watch this number closely.",
+   "t": [189.96, 197.16]
+  }
+ ]
+}

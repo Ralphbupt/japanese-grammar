@@ -1,0 +1,81 @@
+{
+ "id": "ep110",
+ "lv": "N5-N4",
+ "date": "2026-08-10",
+ "title": "横浜の動物園で国内初のオオアリクイの双子が誕生",
+ "zh": "横滨动物园诞生日本首对大食蚁兽双胞胎",
+ "en": "Japan's first giant anteater twins born at Yokohama zoo",
+ "words": [
+  ["双子", "ふたご", "双胞胎", "twins"],
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["生まれる", "うまれる", "出生", "to be born"],
+  ["初めて", "はじめて", "第一次", "for the first time"],
+  ["しっぽ", "しっぽ", "尾巴", "tail"],
+  ["舌", "した", "舌头", "tongue"],
+  ["弱い", "よわい", "虚弱；弱", "weak"],
+  ["半分", "はんぶん", "一半", "half"],
+  ["子育て", "こそだて", "育儿", "raising children; parenting"],
+  ["育てる", "そだてる", "养育；培育", "to raise; to bring up"],
+  ["重さ", "おもさ", "重量", "weight"],
+  ["性格", "せいかく", "性格", "personality; character"],
+  ["公開", "こうかい", "公开；开放参观", "opening to the public"],
+  ["投票", "とうひょう", "投票", "vote; voting"],
+  ["発表する", "はっぴょうする", "发表；宣布", "to announce"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>横浜市<rt>よこはまし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>「ズーラシア」で、オオアリクイの<ruby>双子<rt>ふたご</rt></ruby>の<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれました。オオアリクイの<ruby>双子<rt>ふたご</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "在横滨市的动物园「ZOORASIA」，大食蚁兽双胞胎宝宝出生了。大食蚁兽双胞胎在日本还是第一次。",
+   "en": "At \"Zoorasia,\" a zoo in Yokohama City, twin baby giant anteaters were born. They are the first giant anteater twins in Japan.",
+   "t": [23.51, 37.72]
+  },
+  {
+   "ja": "オオアリクイは、<ruby>南<rt>みなみ</rt></ruby>アメリカの<ruby>動物<rt>どうぶつ</rt></ruby>です。<ruby>口<rt>くち</rt></ruby>が<ruby>長<rt>なが</rt></ruby>くて、しっぽが<ruby>大<rt>おお</rt></ruby>きいです。<ruby>長<rt>なが</rt></ruby>い<ruby>舌<rt>した</rt></ruby>で、アリを<ruby>食<rt>た</rt></ruby>べます。",
+   "zh": "大食蚁兽是南美洲的动物。嘴巴很长，尾巴很大。用长长的舌头吃蚂蚁。",
+   "en": "The giant anteater is an animal from South America. It has a long mouth and a big tail. It eats ants with its long tongue.",
+   "t": [38.42, 52.6]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは、5<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれました。この<ruby>動物園<rt>どうぶつえん</rt></ruby>でオオアリクイの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれたのは、23<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "宝宝在5月2日晚上出生。这家动物园时隔23年再次迎来大食蚁兽宝宝。",
+   "en": "The babies were born on the night of May 2. It is the first time in 23 years that a giant anteater baby has been born at this zoo.",
+   "t": [53.3, 67.06]
+  },
+  {
+   "ja": "<ruby>生<rt>う</rt></ruby>まれたとき、<ruby>赤<rt>あか</rt></ruby>ちゃんは<ruby>小<rt>ちい</rt></ruby>さくて、<ruby>体<rt>からだ</rt></ruby>が<ruby>弱<rt>よわ</rt></ruby>かったです。<ruby>大<rt>おお</rt></ruby>きさは、<ruby>普通<rt>ふつう</rt></ruby>の<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>半分<rt>はんぶん</rt></ruby>ぐらいでした。",
+   "zh": "出生的时候，宝宝很小，身体很弱。大小只有普通宝宝的一半左右。",
+   "en": "When they were born, the babies were small and weak. They were about half the size of a normal baby.",
+   "t": [67.76, 80.69]
+  },
+  {
+   "ja": "お<ruby>母<rt>かあ</rt></ruby>さんは、<ruby>初<rt>はじ</rt></ruby>めての<ruby>子育<rt>こそだ</rt></ruby>てで、<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby>育<rt>そだ</rt></ruby>てることが<ruby>難<rt>むずか</rt></ruby>しかったです。ですから、<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>がミルクをあげて、<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby>育<rt>そだ</rt></ruby>てました。",
+   "zh": "妈妈是第一次育儿，养育宝宝很困难。因此，动物园的工作人员喂奶，把宝宝养大。",
+   "en": "It was the mother's first time raising young, and it was hard for her to raise the babies. So the zoo staff gave them milk and raised them.",
+   "t": [81.39, 97.93]
+  },
+  {
+   "ja": "2<ruby>匹<rt>ひき</rt></ruby>は、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>元気<rt>げんき</rt></ruby>になりました。<ruby>今<rt>いま</rt></ruby>、<ruby>体<rt>からだ</rt></ruby>の<ruby>重<rt>おも</rt></ruby>さは、<ruby>生<rt>う</rt></ruby>まれたときの2<ruby>倍以上<rt>ばいいじょう</rt></ruby>です。",
+   "zh": "两只宝宝一点一点地恢复了健康。现在体重是出生时的2倍以上。",
+   "en": "The two gradually became healthier. Now, they weigh more than twice as much as when they were born.",
+   "t": [98.63, 110.03]
+  },
+  {
+   "ja": "2<ruby>匹<rt>ひき</rt></ruby>の<ruby>性格<rt>せいかく</rt></ruby>は<ruby>違<rt>ちが</rt></ruby>います。1<ruby>匹<rt>ひき</rt></ruby>は、<ruby>静<rt>しず</rt></ruby>かでよく<ruby>寝<rt>ね</rt></ruby>ます。もう1<ruby>匹<rt>ひき</rt></ruby>は、<ruby>元気<rt>げんき</rt></ruby>でよく<ruby>動<rt>うご</rt></ruby>きます。",
+   "zh": "两只宝宝的性格不同。一只很安静，经常睡觉。另一只很活泼，经常活动。",
+   "en": "The two have different personalities. One is quiet and sleeps a lot. The other is energetic and moves around a lot.",
+   "t": [110.73, 123.86]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、8<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>に、「<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby>特別<rt>とくべつ</rt></ruby>に<ruby>公開<rt>こうかい</rt></ruby>します」と<ruby>発表<rt>はっぴょう</rt></ruby>しました。<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>名前<rt>なまえ</rt></ruby>を<ruby>決<rt>き</rt></ruby>める<ruby>投票<rt>とうひょう</rt></ruby>もあります。",
+   "zh": "动物园在8月6日宣布：「将特别公开宝宝。」还有决定宝宝名字的投票。",
+   "en": "On August 6, the zoo announced, \"We will specially show the babies to the public.\" There is also a vote to decide the babies' names.",
+   "t": [124.56, 139.15]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、「<ruby>元気<rt>げんき</rt></ruby>に<ruby>育<rt>そだ</rt></ruby>ってくれて、うれしいです。ぜひ、<ruby>会<rt>あ</rt></ruby>いに<ruby>来<rt>き</rt></ruby>てください」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "动物园的工作人员说：「它们健康地长大，我们很高兴。请一定来看看它们。」",
+   "en": "The zoo staff say, \"We are happy that they have grown up healthy. Please come and see them.\"",
+   "t": [139.85, 152.14]
+  }
+ ]
+}

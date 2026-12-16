@@ -1,0 +1,78 @@
+{
+ "id": "ep120",
+ "lv": "N5-N4",
+ "date": "2026-08-15",
+ "title": "名古屋・東山動物園でコビトカバの赤ちゃんが誕生",
+ "zh": "名古屋东山动物园诞生侏儒河马宝宝",
+ "en": "Baby pygmy hippo born at Nagoya's Higashiyama Zoo",
+ "words": [
+  ["赤ちゃん", "あかちゃん", "婴儿；（动物的）宝宝", "baby"],
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["珍しい", "めずらしい", "珍稀；罕见", "rare; unusual"],
+  ["生まれる", "うまれる", "出生；诞生", "to be born"],
+  ["次の日", "つぎのひ", "第二天", "the next day"],
+  ["元気", "げんき", "健康；有活力", "healthy; full of energy"],
+  ["そば", "そば", "旁边；身边", "beside; near"],
+  ["育つ", "そだつ", "成长；长大", "to grow up"],
+  ["建物", "たてもの", "建筑物", "building"],
+  ["静か", "しずか", "安静", "quiet"],
+  ["場所", "ばしょ", "地方；场所", "place"],
+  ["お知らせ", "おしらせ", "通知；告示", "notice; announcement"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>名古屋市<rt>なごやし</rt></ruby>の<ruby>東山<rt>ひがしやま</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>で、コビトカバの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "在爱知县名古屋市的东山动物园，一只倭河马宝宝出生了。",
+   "en": "At Higashiyama Zoo in Nagoya City, Aichi Prefecture, a baby pygmy hippopotamus was born.",
+   "t": [19.17, 27.74]
+  },
+  {
+   "ja": "コビトカバは、<ruby>体<rt>からだ</rt></ruby>が<ruby>小<rt>ちい</rt></ruby>さい、<ruby>珍<rt>めずら</rt></ruby>しいカバです。ジャイアントパンダやオカピと<ruby>一緒<rt>いっしょ</rt></ruby>に、「<ruby>世界<rt>せかい</rt></ruby><ruby>三大<rt>さんだい</rt></ruby><ruby>珍獣<rt>ちんじゅう</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれています。",
+   "zh": "倭河马是体型很小的珍稀河马。它和大熊猫、㺢㹢狓一起被称为「世界三大珍兽」。",
+   "en": "The pygmy hippopotamus is a rare hippo with a small body. Together with the giant panda and the okapi, it is called one of the \"world's three great rare animals.\"",
+   "t": [28.44, 43.12]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは、8<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれました。<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>確認<rt>かくにん</rt></ruby>しました。",
+   "zh": "宝宝在8月11日出生。第二天早上，动物园的工作人员进行了确认。",
+   "en": "The baby was born on August 11. Zoo staff confirmed it the next morning.",
+   "t": [43.82, 55.58]
+  },
+  {
+   "ja": "お<ruby>母<rt>かあ</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>はコユリで、17<ruby>歳<rt>さい</rt></ruby>です。お<ruby>父<rt>とう</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>はミライで、9<ruby>歳<rt>さい</rt></ruby>です。",
+   "zh": "妈妈的名字叫コユリ，17岁。爸爸的名字叫ミライ，9岁。",
+   "en": "The mother's name is Koyuri, and she is 17 years old. The father's name is Mirai, and he is 9 years old.",
+   "t": [56.28, 67.06]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは、お<ruby>母<rt>かあ</rt></ruby>さんのそばで、<ruby>元気<rt>げんき</rt></ruby>に<ruby>動<rt>うご</rt></ruby>いています。<ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby>か<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>かは、まだわかりません。",
+   "zh": "宝宝在妈妈身边充满活力地活动着。是男孩还是女孩，现在还不知道。",
+   "en": "The baby is moving around actively beside its mother. It is not yet known whether it is a boy or a girl.",
+   "t": [67.76, 80]
+  },
+  {
+   "ja": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>でコビトカバの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれたのは、3<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "这家动物园时隔3年再次迎来倭河马宝宝的诞生。",
+   "en": "It is the first time in three years that a baby pygmy hippopotamus has been born at this zoo.",
+   "t": [80.7, 88.24]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>元気<rt>げんき</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きく<ruby>育<rt>そだ</rt></ruby>てば、この<ruby>動物園<rt>どうぶつえん</rt></ruby>では1994<ruby>年<rt>ねん</rt></ruby>から<ruby>初<rt>はじ</rt></ruby>めてのことになります。",
+   "zh": "如果宝宝能健康长大，这将是这家动物园自1994年以来的第一次。",
+   "en": "If the baby grows up big and healthy, it will be the first time at this zoo since 1994.",
+   "t": [88.94, 100.31]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、お<ruby>母<rt>かあ</rt></ruby>さんと<ruby>赤<rt>あか</rt></ruby>ちゃんは、<ruby>建物<rt>たてもの</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>静<rt>しず</rt></ruby>かな<ruby>場所<rt>ばしょ</rt></ruby>にいます。お<ruby>客<rt>きゃく</rt></ruby>さんは、まだ<ruby>見<rt>み</rt></ruby>ることができません。",
+   "zh": "现在，妈妈和宝宝待在建筑物里一个安静的地方。游客还不能参观。",
+   "en": "Right now, the mother and baby are in a quiet place inside a building. Visitors cannot see them yet.",
+   "t": [101.01, 113.78]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、「<ruby>見<rt>み</rt></ruby>ることができる<ruby>日<rt>ひ</rt></ruby>が<ruby>決<rt>き</rt></ruby>まったら、お<ruby>知<rt>し</rt></ruby>らせします」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "动物园表示：「等到可以参观的日期确定后，我们会通知大家。」",
+   "en": "The zoo says, \"When the day you can see them is decided, we will let you know.\"",
+   "t": [114.48, 123.6]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "ep079",
+ "lv": "N5-N4",
+ "date": "2026-07-21",
+ "title": "東京・池袋の「サンシャイン水族館」が『熱中症対策2026』を発表",
+ "zh": "东京池袋阳光水族馆发布“2026防中暑对策”",
+ "en": "Sunshine Aquarium in Ikebukuro unveils 2026 heatstroke measures",
+ "words": [
+  ["熱中症", "ねっちゅうしょう", "中暑", "heat stroke"],
+  ["対策", "たいさく", "对策；措施", "measures; countermeasure"],
+  ["発表", "はっぴょう", "发表；公布", "announcement; to make public"],
+  ["屋上", "おくじょう", "屋顶；楼顶", "rooftop"],
+  ["生き物", "いきもの", "生物；动物", "living creature"],
+  ["超える", "こえる", "超过", "to exceed; go over"],
+  ["日陰", "ひかげ", "阴凉处；背阴处", "shade"],
+  ["呼吸", "こきゅう", "呼吸", "breathing"],
+  ["氷", "こおり", "冰", "ice"],
+  ["飼育員", "しいくいん", "饲养员", "animal keeper"],
+  ["体温", "たいおん", "体温", "body temperature"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>・<ruby>池袋<rt>いけぶくろ</rt></ruby>にある「サンシャイン<ruby>水族館<rt>すいぞくかん</rt></ruby>」が、<ruby>生<rt>い</rt></ruby>き<ruby>物<rt>もの</rt></ruby>を<ruby>暑<rt>あつ</rt></ruby>さから<ruby>守<rt>まも</rt></ruby>る「<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>2026」を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "位于东京·池袋的「阳光水族馆」发表了保护生物免受炎热之苦的「中暑对策2026」。",
+   "en": "\"Sunshine Aquarium\" in Ikebukuro, Tokyo, announced its \"Heatstroke Measures 2026\" to protect its animals from the heat.",
+   "t": [22.05, 36.33]
+  },
+  {
+   "ja": "この<ruby>水族館<rt>すいぞくかん</rt></ruby>は、<ruby>高<rt>たか</rt></ruby>いビルの<ruby>屋上<rt>おくじょう</rt></ruby>にあります。<ruby>屋上<rt>おくじょう</rt></ruby>には、<ruby>外<rt>そと</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らすペンギンやアシカがいます。",
+   "zh": "这家水族馆位于高楼的屋顶。屋顶上有在户外生活的企鹅和海狮。",
+   "en": "This aquarium is on the roof of a tall building. On the roof, there are penguins and sea lions that live outdoors.",
+   "t": [37.03, 48.98]
+  },
+  {
+   "ja": "<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>には、<ruby>水族館<rt>すいぞくかん</rt></ruby>の<ruby>生<rt>い</rt></ruby>き<ruby>物<rt>もの</rt></ruby>も、<ruby>人<rt>ひと</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じように<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>になることがあります。",
+   "zh": "炎热的日子里，水族馆的生物也会像人一样中暑。",
+   "en": "On hot days, the aquarium's animals can also get heatstroke, just like people.",
+   "t": [49.68, 59.38]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は40<ruby>度<rt>ど</rt></ruby>を<ruby>超<rt>こ</rt></ruby>える「<ruby>酷暑<rt>こくしょ</rt></ruby><ruby>日<rt>び</rt></ruby>」も<ruby>観測<rt>かんそく</rt></ruby>されるため、<ruby>水族館<rt>すいぞくかん</rt></ruby>は<ruby>例年<rt>れいねん</rt></ruby>より<ruby>早<rt>はや</rt></ruby>い5<ruby>月<rt>がつ</rt></ruby>から<ruby>対策<rt>たいさく</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "今年也观测到超过40度的「酷暑日」，所以水族馆比往年更早，从5月就开始采取对策。",
+   "en": "This year, \"extreme heat days\" above 40 degrees have also been recorded, so the aquarium started its measures in May, earlier than usual.",
+   "t": [60.08, 72.94]
+  },
+  {
+   "ja": "ケープペンギンには、<ruby>日陰<rt>ひかげ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ったり、ミストで<ruby>冷<rt>ひ</rt></ruby>やしたり、<ruby>水<rt>みず</rt></ruby>を<ruby>冷<rt>つめ</rt></ruby>たくしたりしています。",
+   "zh": "对于凯普企鹅，会做出阴凉处、用喷雾降温、把水弄凉等等。",
+   "en": "For the African penguins, they make shade, cool them with mist, and make the water cold.",
+   "t": [73.64, 83.46]
+  },
+  {
+   "ja": "ペンギンは、<ruby>暑<rt>あつ</rt></ruby>いと<ruby>目<rt>め</rt></ruby>のまわりのピンク<ruby>色<rt>いろ</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>くなり、<ruby>口<rt>くち</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けて<ruby>呼吸<rt>こきゅう</rt></ruby>します。それが<ruby>暑<rt>あつ</rt></ruby>さのサインです。",
+   "zh": "企鹅一热，眼睛周围的粉红色就会变红，并张开嘴呼吸。那就是炎热的信号。",
+   "en": "When penguins are hot, the pink around their eyes turns red, and they breathe with their mouths open. That is a sign of heat.",
+   "t": [84.16, 96.78]
+  },
+  {
+   "ja": "カリフォルニアアシカは<ruby>氷<rt>こおり</rt></ruby>が<ruby>好<rt>す</rt></ruby>きなので、<ruby>飼育員<rt>しいくいん</rt></ruby>が<ruby>水分<rt>すいぶん</rt></ruby><ruby>補給<rt>ほきゅう</rt></ruby>と<ruby>遊<rt>あそ</rt></ruby>びをかねて、<ruby>氷<rt>こおり</rt></ruby>をあげることもあります。",
+   "zh": "加州海狮喜欢冰，所以饲养员有时会给它们冰，既补充水分又当作玩耍。",
+   "en": "California sea lions like ice, so zookeepers sometimes give them ice, both for hydration and for play.",
+   "t": [97.48, 109.46]
+  },
+  {
+   "ja": "モモイロペリカンは、<ruby>水<rt>みず</rt></ruby>かきやのどの<ruby>袋<rt>ふくろ</rt></ruby>から<ruby>熱<rt>ねつ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>して、<ruby>体温<rt>たいおん</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げます。",
+   "zh": "粉红背鹈鹕通过脚蹼和喉囊散热，来降低体温。",
+   "en": "Great white pelicans lower their body temperature by releasing heat from their webbed feet and throat pouches.",
+   "t": [110.16, 119.01]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>は、<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>生<rt>い</rt></ruby>き<ruby>物<rt>もの</rt></ruby>が<ruby>元気<rt>げんき</rt></ruby>に<ruby>夏<rt>なつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごせるように、いろいろな<ruby>工夫<rt>くふう</rt></ruby>をしています。",
+   "zh": "水族馆为了让珍贵的生物能健康地度过夏天，下了各种各样的功夫。",
+   "en": "The aquarium is coming up with many ideas so that its precious animals can spend the summer in good health.",
+   "t": [119.71, 129.96]
+  }
+ ]
+}

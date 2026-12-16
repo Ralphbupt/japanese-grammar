@@ -1,0 +1,90 @@
+{
+ "id": "ep065",
+ "lv": "N5-N4",
+ "date": "2026-07-14",
+ "title": "広島市の安佐動物公園で初めてチーターの赤ちゃんが誕生",
+ "zh": "广岛安佐动物公园首次诞生猎豹宝宝",
+ "en": "Cheetah cubs born for first time at Hiroshima's Asa Zoo",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["初めて", "はじめて", "第一次；初次", "for the first time"],
+  ["赤ちゃん", "あかちゃん", "婴儿；宝宝", "baby"],
+  ["生まれる", "うまれる", "出生；诞生", "to be born"],
+  ["産む", "うむ", "生（孩子）；产", "to give birth"],
+  ["動物", "どうぶつ", "动物", "animal"],
+  ["体重", "たいじゅう", "体重", "body weight"],
+  ["速い", "はやい", "快", "fast; quick"],
+  ["走る", "はしる", "跑；奔跑", "to run"],
+  ["数", "かず", "数量；数目", "number; count"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["絶滅", "ぜつめつ", "灭绝；绝种", "extinction"],
+  ["心配", "しんぱい", "担心；忧虑", "worry; concern"],
+  ["施設", "しせつ", "设施", "facility"],
+  ["飼う", "かう", "饲养", "to keep (an animal)"],
+  ["育てる", "そだてる", "养育；抚养", "to raise; to bring up"],
+  ["大切", "たいせつ", "珍贵；珍惜", "precious; carefully"],
+  ["元気", "げんき", "健康；有精神", "healthy; energetic"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>安佐<rt>あさ</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>で、<ruby>初<rt>はじ</rt></ruby>めてチーターの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "在广岛市的安佐动物园，第一次有小猎豹出生了。",
+   "en": "At Asa Zoological Park in Hiroshima City, cheetah cubs have been born for the first time.",
+   "t": [20.85, 29.25]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは4<ruby>頭<rt>とう</rt></ruby>で、6<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>から29<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>にかけて<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "宝宝一共4只，从6月28日夜里到29日早上陆续出生。",
+   "en": "There are four cubs, born between the night of June 28th and the morning of the 29th.",
+   "t": [29.95, 39.84]
+  },
+  {
+   "ja": "お<ruby>母<rt>かあ</rt></ruby>さんチーターの<ruby>名前<rt>なまえ</rt></ruby>は「ルーシー」です。ルーシーは、<ruby>約<rt>やく</rt></ruby>11<ruby>時間<rt>じかん</rt></ruby>かけて4<ruby>頭<rt>とう</rt></ruby>を<ruby>産<rt>う</rt></ruby>みました。",
+   "zh": "猎豹妈妈的名字叫“露西”。露西花了大约11个小时生下了4只宝宝。",
+   "en": "The mother cheetah's name is \"Lucy.\" Lucy took about 11 hours to give birth to the four cubs.",
+   "t": [40.54, 52.3]
+  },
+  {
+   "ja": "お<ruby>父<rt>とう</rt></ruby>さんチーターの<ruby>名前<rt>なまえ</rt></ruby>は「ジルコ」で、14<ruby>歳<rt>さい</rt></ruby>です。",
+   "zh": "猎豹爸爸名叫“吉尔科”，14岁。",
+   "en": "The father cheetah's name is \"Zirko,\" and he is 14 years old.",
+   "t": [53, 59.64]
+  },
+  {
+   "ja": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>でチーターの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれたのは、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "这座动物园里出生小猎豹，这还是第一次。",
+   "en": "This is the first time cheetah cubs have been born at this zoo.",
+   "t": [60.34, 68.48]
+  },
+  {
+   "ja": "いま、<ruby>赤<rt>あか</rt></ruby>ちゃんはお<ruby>母<rt>かあ</rt></ruby>さんといっしょに<ruby>部屋<rt>へや</rt></ruby>にいて、おっぱいを<ruby>飲<rt>の</rt></ruby>んでいます。",
+   "zh": "现在，宝宝和妈妈一起待在房间里，正在喝奶。",
+   "en": "Right now, the cubs are in a room with their mother, drinking her milk.",
+   "t": [69.18, 77.22]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>体重<rt>たいじゅう</rt></ruby>や、オスかメスかは、まだわかっていません。",
+   "zh": "宝宝的体重、是公是母，目前还不清楚。",
+   "en": "The cubs' weights and whether they are male or female are not yet known.",
+   "t": [77.92, 85.05]
+  },
+  {
+   "ja": "チーターは、<ruby>走<rt>はし</rt></ruby>るのが<ruby>世界<rt>せかい</rt></ruby>でいちばん<ruby>速<rt>はや</rt></ruby>い<ruby>動物<rt>どうぶつ</rt></ruby>として<ruby>知<rt>し</rt></ruby>られています。",
+   "zh": "猎豹作为世界上跑得最快的动物而广为人知。",
+   "en": "The cheetah is known as the fastest-running animal in the world.",
+   "t": [85.75, 93.55]
+  },
+  {
+   "ja": "でも、<ruby>数<rt>かず</rt></ruby>が<ruby>減<rt>へ</rt></ruby>っていて、<ruby>絶滅<rt>ぜつめつ</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>される<ruby>動物<rt>どうぶつ</rt></ruby>です。<ruby>日本<rt>にほん</rt></ruby>では、13の<ruby>施設<rt>しせつ</rt></ruby>で82<ruby>頭<rt>とう</rt></ruby>のチーターが<ruby>飼<rt>か</rt></ruby>われています。",
+   "zh": "但是，它们的数量正在减少，是令人担心会灭绝的动物。在日本，有13家设施饲养着82头猎豹。",
+   "en": "But its numbers are decreasing, and it is an animal at risk of extinction. In Japan, 82 cheetahs are kept at 13 facilities.",
+   "t": [94.25, 109.39]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんはまだ<ruby>小<rt>ちい</rt></ruby>さいので、しばらくは<ruby>人<rt>ひと</rt></ruby>に<ruby>見<rt>み</rt></ruby>せないで、<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>育<rt>そだ</rt></ruby>てます。<ruby>元気<rt>げんき</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きくなってほしいですね。",
+   "zh": "宝宝还很小，所以暂时不对外展示，会精心养育。希望它健康长大。",
+   "en": "Because the cubs are still small, they will not be shown to the public for a while and will be raised with care. We hope they grow up big and healthy.",
+   "t": [110.09, 122.81]
+  }
+ ]
+}

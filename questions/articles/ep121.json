@@ -1,0 +1,115 @@
+{
+ "id": "ep121",
+ "lv": "N4-N3",
+ "date": "2026-08-15",
+ "title": "戦後81年の終戦の日、全国戦没者追悼式が行われる",
+ "zh": "战后81年终战纪念日 举行全国战殁者追悼仪式",
+ "en": "National memorial service held on 81st anniversary of war's end",
+ "words": [
+  ["終戦", "しゅうせん", "终战；战争结束", "end of the war"],
+  ["主催", "しゅさい", "主办", "hosting; organizing"],
+  ["戦没者", "せんぼつしゃ", "战争死难者", "war dead"],
+  ["追悼式", "ついとうしき", "追悼仪式", "memorial ceremony"],
+  ["両陛下", "りょうへいか", "天皇皇后两陛下", "Their Majesties the Emperor and Empress"],
+  ["遺族", "いぞく", "遗属", "bereaved family"],
+  ["参列", "さんれつ", "出席；列席", "attendance (at a ceremony)"],
+  ["大戦", "たいせん", "大战", "great war; world war"],
+  ["悼む", "いたむ", "哀悼", "to mourn"],
+  ["軍人", "ぐんじん", "军人", "soldier; military personnel"],
+  ["空襲", "くうしゅう", "空袭", "air raid"],
+  ["原爆", "げんばく", "原子弹", "atomic bomb"],
+  ["民間人", "みんかんじん", "平民", "civilian"],
+  ["正午", "しょうご", "正午", "noon"],
+  ["黙とう", "もくとう", "默哀", "silent prayer"],
+  ["祈り", "いのり", "祈祷", "prayer"],
+  ["式辞", "しきじ", "致辞", "ceremonial address"],
+  ["半数", "はんすう", "半数", "half (the number)"],
+  ["高齢", "こうれい", "高龄", "advanced age"],
+  ["年々", "ねんねん", "逐年", "year by year"],
+  ["記憶", "きおく", "记忆", "memory"],
+  ["世代", "せだい", "世代；一代人", "generation"],
+  ["課題", "かだい", "课题；难题", "challenge; issue"],
+  ["行事", "ぎょうじ", "活动；仪式", "event; observance"],
+  ["平和", "へいわ", "和平", "peace"]
+ ],
+ "s": [
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>は「<ruby>終戦<rt>しゅうせん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」です。<ruby>戦争<rt>せんそう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってから、<ruby>今年<rt>ことし</rt></ruby>で81<ruby>年<rt>ねん</rt></ruby>になります。",
+   "zh": "8月15日是“终战日”。战争结束以来，到今年已经81年了。",
+   "en": "August 15 is \"End of War Day.\" This year marks 81 years since the war ended.",
+   "t": [24.09, 35.9]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>が<ruby>主催<rt>しゅさい</rt></ruby>する「<ruby>全国<rt>ぜんこく</rt></ruby><ruby>戦没者<rt>せんぼつしゃ</rt></ruby><ruby>追悼式<rt>ついとうしき</rt></ruby>」が、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>日本武道館<rt>にっぽんぶどうかん</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "由政府主办的“全国战殁者追悼仪式”在东京的日本武道馆举行。",
+   "en": "The government-hosted \"National Memorial Service for the War Dead\" was held at the Nippon Budokan in Tokyo.",
+   "t": [36.6, 46.58]
+  },
+  {
+   "ja": "<ruby>式<rt>しき</rt></ruby>には、<ruby>天皇皇后<rt>てんのうこうごう</rt></ruby><ruby>両<rt>りょう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>や、<ruby>全国<rt>ぜんこく</rt></ruby>から<ruby>集<rt>あつ</rt></ruby>まった<ruby>戦没者<rt>せんぼつしゃ</rt></ruby>の<ruby>遺族<rt>いぞく</rt></ruby>などが<ruby>参列<rt>さんれつ</rt></ruby>しました。",
+   "zh": "天皇皇后两陛下以及从全国各地赶来的战殁者遗属等出席了仪式。",
+   "en": "The Emperor and Empress, as well as bereaved families of the war dead who gathered from across the country, attended the ceremony.",
+   "t": [47.28, 57.96]
+  },
+  {
+   "ja": "<ruby>参列<rt>さんれつ</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>先<rt>さき</rt></ruby>の<ruby>大戦<rt>たいせん</rt></ruby>で<ruby>亡<rt>な</rt></ruby>くなった<ruby>約<rt>やく</rt></ruby>310<ruby>万人<rt>まんにん</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>を<ruby>悼<rt>いた</rt></ruby>みました。",
+   "zh": "出席者哀悼了在二战中去世的约310万人。",
+   "en": "The attendees mourned the approximately 3.1 million people who died in the last great war.",
+   "t": [58.66, 68.4]
+  },
+  {
+   "ja": "<ruby>約<rt>やく</rt></ruby>310<ruby>万人<rt>まんにん</rt></ruby>のうち、<ruby>軍人<rt>ぐんじん</rt></ruby>などは<ruby>約<rt>やく</rt></ruby>230<ruby>万人<rt>まんにん</rt></ruby>で、<ruby>空襲<rt>くうしゅう</rt></ruby>や<ruby>原爆<rt>げんばく</rt></ruby>などで<ruby>亡<rt>な</rt></ruby>くなった<ruby>民間人<rt>みんかんじん</rt></ruby>は<ruby>約<rt>やく</rt></ruby>80<ruby>万人<rt>まんにん</rt></ruby>です。",
+   "zh": "在约310万人中，军人等约230万人，因空袭和原子弹等去世的平民约80万人。",
+   "en": "Of the approximately 3.1 million, about 2.3 million were soldiers and others, and about 800,000 were civilians who died in air raids, the atomic bombings, and so on.",
+   "t": [69.1, 84.1]
+  },
+  {
+   "ja": "<ruby>正午<rt>しょうご</rt></ruby>には、<ruby>参列<rt>さんれつ</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>たち<ruby>全員<rt>ぜんいん</rt></ruby>が1<ruby>分間<rt>ぷんかん</rt></ruby>の<ruby>黙<rt>もく</rt></ruby>とうをして、<ruby>静<rt>しず</rt></ruby>かに<ruby>祈<rt>いの</rt></ruby>りをささげました。",
+   "zh": "正午时分，全体出席者默哀一分钟，静静地献上祈祷。",
+   "en": "At noon, all the attendees observed a one-minute moment of silence and quietly offered prayers.",
+   "t": [84.8, 95.75]
+  },
+  {
+   "ja": "<ruby>天皇陛下<rt>てんのうへいか</rt></ruby>は、おことばの<ruby>中<rt>なか</rt></ruby>で、<ruby>平和<rt>へいわ</rt></ruby>への<ruby>強<rt>つよ</rt></ruby>い<ruby>願<rt>ねが</rt></ruby>いを<ruby>述<rt>の</rt></ruby>べられました。",
+   "zh": "天皇陛下在致辞中表达了对和平的强烈愿望。",
+   "en": "In his remarks, the Emperor expressed a strong wish for peace.",
+   "t": [96.45, 104.75]
+  },
+  {
+   "ja": "<ruby>高市<rt>たかいち</rt></ruby><ruby>総理大臣<rt>そうりだいじん</rt></ruby>は、<ruby>総理大臣<rt>そうりだいじん</rt></ruby>になってから<ruby>初<rt>はじ</rt></ruby>めて<ruby>式<rt>しき</rt></ruby>に<ruby>出席<rt>しゅっせき</rt></ruby>し、<ruby>式辞<rt>しきじ</rt></ruby>を<ruby>述<rt>の</rt></ruby>べました。",
+   "zh": "高市首相就任首相后首次出席仪式并致辞。",
+   "en": "Prime Minister Takaichi attended the ceremony for the first time since becoming prime minister and gave an address.",
+   "t": [105.45, 115.72]
+  },
+  {
+   "ja": "<ruby>式<rt>しき</rt></ruby>に<ruby>参列<rt>さんれつ</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>の<ruby>遺族<rt>いぞく</rt></ruby>は3270<ruby>人<rt>にん</rt></ruby>で、<ruby>戦後<rt>せんご</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれた<ruby>人<rt>ひと</rt></ruby>が、<ruby>去年<rt>きょねん</rt></ruby>に<ruby>続<rt>つづ</rt></ruby>いて<ruby>半数<rt>はんすう</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "预定出席仪式的遗属为3270人，继去年之后，战后出生的人再次超过半数。",
+   "en": "There were 3,270 bereaved family members scheduled to attend the ceremony, and for the second year in a row, more than half were born after the war.",
+   "t": [116.42, 129.31]
+  },
+  {
+   "ja": "<ruby>戦後<rt>せんご</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれた<ruby>遺族<rt>いぞく</rt></ruby>は1840<ruby>人<rt>にん</rt></ruby>で、これまでで<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "战后出生的遗属为1840人，创历史新高。",
+   "en": "There were 1,840 bereaved family members born after the war, the most ever.",
+   "t": [130.01, 139.16]
+  },
+  {
+   "ja": "<ruby>戦争<rt>せんそう</rt></ruby>を<ruby>経験<rt>けいけん</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>たちは<ruby>高齢<rt>こうれい</rt></ruby>になり、その<ruby>数<rt>かず</rt></ruby>は<ruby>年々<rt>ねんねん</rt></ruby><ruby>少<rt>すく</rt></ruby>なくなっています。",
+   "zh": "经历过战争的人们已届高龄，人数逐年减少。",
+   "en": "People who experienced the war are getting older, and their numbers are decreasing year by year.",
+   "t": [139.86, 148.71]
+  },
+  {
+   "ja": "<ruby>戦争<rt>せんそう</rt></ruby>の<ruby>記憶<rt>きおく</rt></ruby>を、どのように<ruby>若<rt>わか</rt></ruby>い<ruby>世代<rt>せだい</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>えていくかが、<ruby>大<rt>おお</rt></ruby>きな<ruby>課題<rt>かだい</rt></ruby>になっています。",
+   "zh": "如何把战争的记忆传给年轻一代，已成为一大课题。",
+   "en": "How to pass on the memory of the war to younger generations has become a major issue.",
+   "t": [149.41, 158.8]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>各地<rt>かくち</rt></ruby>では、<ruby>平和<rt>へいわ</rt></ruby>を<ruby>祈<rt>いの</rt></ruby>るさまざまな<ruby>行事<rt>ぎょうじ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "这一天，日本各地举行了各种祈愿和平的活动。",
+   "en": "On this day, various events to pray for peace were held in many parts of Japan.",
+   "t": [159.5, 167.85]
+  }
+ ]
+}

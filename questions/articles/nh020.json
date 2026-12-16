@@ -1,0 +1,190 @@
+{
+ "id": "nh020",
+ "lv": "N3-N2",
+ "date": "2026-11-25",
+ "title": "「親離れできた」若い社会人、7割が親から援助　食費や家事も",
+ "zh": "自认“已独立”的年轻上班族，7成仍受父母援助",
+ "en": "7 in 10 young workers who feel independent still get help from their parents",
+ "words": [
+  ["援助", "えんじょ", "援助，资助", "help, support (often financial)"],
+  ["親離れ", "おやばなれ", "离开父母独立", "becoming independent of one's parents"],
+  ["自立", "じりつ", "自立，独立", "independence, standing on one's own"],
+  ["対象", "たいしょう", "对象", "target, subject (of a survey)"],
+  ["中身", "なかみ", "内容，内容物", "contents, what something is made of"],
+  ["分析", "ぶんせき", "分析", "analysis"],
+  ["距離感", "きょりかん", "距离感", "sense of distance (in a relationship)"]
+ ],
+ "talk": 13,
+ "quiz": [
+  [
+   "「親離れできている」と答えた人のうち、親から援助を受けていた人は、何%でしたか。",
+   "70.8%です。"
+  ],
+  [
+   "援助の中身で、最も多かったのは何ですか。",
+   "「食費」です。"
+  ],
+  [
+   "マイナビは、こうした若い人たちを、どんな状態だと分析していますか。",
+   "心の面では自立しているものの、お金の面では「半自立」の状態だと分析しています。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>社会人<rt>しゃかいじん</rt></ruby>になって1<ruby>年目<rt>ねんめ</rt></ruby>から3<ruby>年目<rt>ねんめ</rt></ruby>の<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くが、<ruby>親<rt>おや</rt></ruby>から<ruby>食費<rt>しょくひ</rt></ruby>や<ruby>家事<rt>かじ</rt></ruby>などの<ruby>援助<rt>えんじょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けていることが、<ruby>民間<rt>みんかん</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>で<ruby>分<rt>わ</rt></ruby>かりました。",
+   "zh": "一项民间调查显示，工作第1到第3年的年轻人中，很多人在伙食费、家务等方面接受父母的援助。",
+   "en": "A private survey has found that many young people in their first to third year of work get help from their parents, with things like food costs and housework.",
+   "t": [15.72, 25.72]
+  },
+  {
+   "ja": "<ruby>就職情報<rt>しゅうしょくじょうほう</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>のマイナビが、ことしの7<ruby>月<rt>がつ</rt></ruby>から8<ruby>月<rt>がつ</rt></ruby>にかけて、インターネットで<ruby>調査<rt>ちょうさ</rt></ruby>しました。",
+   "zh": "就业信息公司Mynavi于今年7月至8月通过网络进行了调查。",
+   "en": "The job information company Mynavi carried out the survey online from July to August this year.",
+   "t": [26.52, 33.22]
+  },
+  {
+   "ja": "<ruby>対象<rt>たいしょう</rt></ruby>は、1997<ruby>年<rt>ねん</rt></ruby>から2004<ruby>年<rt>ねん</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれ、<ruby>大学<rt>だいがく</rt></ruby>や<ruby>大学院<rt>だいがくいん</rt></ruby>を<ruby>出<rt>で</rt></ruby>て<ruby>働<rt>はたら</rt></ruby>いている<ruby>人<rt>ひと</rt></ruby>たちで、306<ruby>人<rt>にん</rt></ruby>が<ruby>答<rt>こた</rt></ruby>えました。",
+   "zh": "调查对象是1997年至2004年出生、大学或研究生毕业后参加工作的人，共有306人作答。",
+   "en": "It covered people born between 1997 and 2004 who are working after finishing university or graduate school; 306 people responded.",
+   "t": [34.02, 43.52]
+  },
+  {
+   "ja": "「<ruby>親<rt>おや</rt></ruby><ruby>離<rt>はな</rt></ruby>れできていると<ruby>思<rt>おも</rt></ruby>うか」という<ruby>質問<rt>しつもん</rt></ruby>に、「とても<ruby>思<rt>おも</rt></ruby>う」か「やや<ruby>思<rt>おも</rt></ruby>う」と<ruby>答<rt>こた</rt></ruby>えた<ruby>人<rt>ひと</rt></ruby>は、<ruby>合<rt>あ</rt></ruby>わせて62.8%でした。",
+   "zh": "对于“你认为自己已经离开父母独立了吗”这个问题，回答“非常这样认为”或“有点这样认为”的人合计占62.8%。",
+   "en": "Asked whether they felt they had become independent of their parents, 62.8% in total answered \"very much\" or \"somewhat.\"",
+   "t": [44.22, 53.22]
+  },
+  {
+   "ja": "しかし、そのうちの70.8%が、<ruby>親<rt>おや</rt></ruby>から<ruby>何<rt>なん</rt></ruby>らかの<ruby>援助<rt>えんじょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けていました。",
+   "zh": "但是，其中70.8%的人在接受父母某种形式的援助。",
+   "en": "But 70.8% of them were getting some kind of help from their parents.",
+   "t": [53.92, 59.62]
+  },
+  {
+   "ja": "<ruby>全体<rt>ぜんたい</rt></ruby>で<ruby>見<rt>み</rt></ruby>ると、<ruby>親<rt>おや</rt></ruby>から<ruby>援助<rt>えんじょ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けている<ruby>人<rt>ひと</rt></ruby>は68.6%でした。",
+   "zh": "从整体来看，接受父母援助的人占68.6%。",
+   "en": "Overall, 68.6% were getting help from their parents.",
+   "t": [60.42, 65.72]
+  },
+  {
+   "ja": "<ruby>援助<rt>えんじょ</rt></ruby>の<ruby>中身<rt>なかみ</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>かったのは「<ruby>食費<rt>しょくひ</rt></ruby>」で、44.8%でした。",
+   "zh": "援助内容中最多的是“伙食费”，占44.8%。",
+   "en": "The most common kind of help was food costs, at 44.8%.",
+   "t": [66.42, 71.72]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>に<ruby>多<rt>おお</rt></ruby>かったのは「<ruby>家事<rt>かじ</rt></ruby>」で、41.0%でした。",
+   "zh": "其次是“家务”，占41.0%。",
+   "en": "Next came housework, at 41.0%.",
+   "t": [72.42, 76.32]
+  },
+  {
+   "ja": "「スマートフォン<ruby>代<rt>だい</rt></ruby>やサブスク、<ruby>保険料<rt>ほけんりょう</rt></ruby>」を<ruby>親<rt>おや</rt></ruby>が<ruby>払<rt>はら</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>も、34.8%いました。",
+   "zh": "父母代付“手机费、订阅服务费和保险费”的人也有34.8%。",
+   "en": "For 34.8%, their parents were paying for things like their smartphone, subscriptions or insurance.",
+   "t": [77.02, 83.32]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>現金<rt>げんきん</rt></ruby>をもらっている<ruby>人<rt>ひと</rt></ruby>は、18.6%でした。",
+   "zh": "另一方面，直接从父母那里拿现金的人占18.6%。",
+   "en": "On the other hand, 18.6% were receiving cash.",
+   "t": [84.12, 88.32]
+  },
+  {
+   "ja": "マイナビは、こうした<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>たちを、「<ruby>心<rt>こころ</rt></ruby>の<ruby>面<rt>めん</rt></ruby>では<ruby>自立<rt>じりつ</rt></ruby>しているものの、お<ruby>金<rt>かね</rt></ruby>の<ruby>面<rt>めん</rt></ruby>では『<ruby>半<rt>はん</rt></ruby><ruby>自立<rt>じりつ</rt></ruby>』の<ruby>状態<rt>じょうたい</rt></ruby>だ」と<ruby>分析<rt>ぶんせき</rt></ruby>しています。",
+   "zh": "Mynavi分析认为，这些年轻人“在心理上已经独立，但在经济上处于‘半独立’状态”。",
+   "en": "Mynavi describes these young people as \"independent in their minds, but only semi-independent when it comes to money.\"",
+   "t": [89.02, 97.62]
+  },
+  {
+   "ja": "そして、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっていることなどを<ruby>背景<rt>はいけい</rt></ruby>に、「<ruby>就職<rt>しゅうしょく</rt></ruby>したら<ruby>親<rt>おや</rt></ruby>から<ruby>独立<rt>どくりつ</rt></ruby>する」という<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>が、<ruby>親<rt>おや</rt></ruby>と<ruby>子<rt>こ</rt></ruby>どもの<ruby>両方<rt>りょうほう</rt></ruby>で<ruby>変<rt>か</rt></ruby>わってきている<ruby>可能性<rt>かのうせい</rt></ruby>があるとしています。",
+   "zh": "并指出，在物价上涨等背景下，“工作后就要从父母那里独立”这一观念，可能在父母和子女双方都正在发生变化。",
+   "en": "It adds that, against a background of rising prices and other factors, the idea that \"once you get a job, you become independent of your parents\" may be changing for both parents and children.",
+   "t": [98.32, 109.02]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>担当者<rt>たんとうしゃ</rt></ruby>は、「<ruby>物価<rt>ぶっか</rt></ruby><ruby>上昇<rt>じょうしょう</rt></ruby>などの<ruby>影響<rt>えいきょう</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きいものの、そもそも<ruby>親<rt>おや</rt></ruby>との<ruby>距離感<rt>きょりかん</rt></ruby>が<ruby>変<rt>か</rt></ruby>わってきていると<ruby>考<rt>かんが</rt></ruby>えられる」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "调查负责人表示：“物价上涨等因素的影响虽然很大，但本来与父母之间的距离感就在发生变化。”",
+   "en": "The person in charge of the survey says, \"Rising prices and other factors have a big effect, but the sense of distance between young people and their parents seems to be changing in the first place.\"",
+   "t": [109.72, 118.02]
+  },
+  {
+   "ja": "「<ruby>自立<rt>じりつ</rt></ruby>している」と<ruby>思<rt>おも</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>の7<ruby>割<rt>わり</rt></ruby>が、<ruby>親<rt>おや</rt></ruby>に<ruby>助<rt>たす</rt></ruby>けてもらっている。<ruby>少<rt>すこ</rt></ruby>し<ruby>不思議<rt>ふしぎ</rt></ruby>な<ruby>数字<rt>すうじ</rt></ruby>ですね。",
+   "zh": "“认为自己已经独立”的人中有7成在接受父母帮助。这个数字有点不可思议呢。",
+   "en": "Seventy percent of people who think they are independent are getting help from their parents. It is a slightly puzzling number.",
+   "t": [120.06, 126.36]
+  },
+  {
+   "ja": "でも、<ruby>中身<rt>なかみ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>少<rt>すこ</rt></ruby>しイメージが<ruby>変<rt>か</rt></ruby>わります。",
+   "zh": "不过，看了具体内容，印象会有些改变。",
+   "en": "But when you look at the details, the picture changes a little.",
+   "t": [127.06, 129.76]
+  },
+  {
+   "ja": "<ruby>多<rt>おお</rt></ruby>いのは、<ruby>食費<rt>しょくひ</rt></ruby>や<ruby>家事<rt>かじ</rt></ruby>、スマホ<ruby>代<rt>だい</rt></ruby>など、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>助<rt>たす</rt></ruby>けです。",
+   "zh": "比较多的是伙食费、家务、手机费等日常生活中的帮助。",
+   "en": "Most of it is help in everyday life: food costs, housework, phone bills and so on.",
+   "t": [130.36, 135.46]
+  },
+  {
+   "ja": "<ruby>現金<rt>げんきん</rt></ruby>をもらっている<ruby>人<rt>ひと</rt></ruby>は、2<ruby>割<rt>わり</rt></ruby>もいません。",
+   "zh": "直接拿现金的人还不到2成。",
+   "en": "Fewer than 2 in 10 receive cash.",
+   "t": [136.16, 138.66]
+  },
+  {
+   "ja": "マイナビによると、<ruby>昔<rt>むかし</rt></ruby>は「<ruby>社会人<rt>しゃかいじん</rt></ruby>になったら、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>自分<rt>じぶん</rt></ruby>で<ruby>払<rt>はら</rt></ruby>う」というのが、<ruby>当<rt>あ</rt></ruby>たり<ruby>前<rt>まえ</rt></ruby>の<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>でした。",
+   "zh": "据Mynavi介绍，过去“工作以后一切都自己付”是理所当然的想法。",
+   "en": "According to Mynavi, the usual idea used to be \"once you start working, you pay for everything yourself.\"",
+   "t": [139.86, 145.76]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>は、「これまで<ruby>親<rt>おや</rt></ruby>が<ruby>払<rt>はら</rt></ruby>ってくれていたものは<ruby>続<rt>つづ</rt></ruby>けてもらって、<ruby>新<rt>あたら</rt></ruby>しい<ruby>出費<rt>しゅっぴ</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>で<ruby>考<rt>かんが</rt></ruby>える」という<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えているそうです。",
+   "zh": "而现在，越来越多的人认为“以前父母帮忙付的继续让父母付，新的开销自己考虑”。",
+   "en": "Now, more people reportedly think, \"Whatever my parents were already paying for, they keep paying, and I decide on new expenses myself.\"",
+   "t": [146.66, 154.36]
+  },
+  {
+   "ja": "たとえば、<ruby>学生<rt>がくせい</rt></ruby>のころから<ruby>親<rt>おや</rt></ruby>が<ruby>払<rt>はら</rt></ruby>っていたスマホ<ruby>代<rt>だい</rt></ruby>を、そのまま<ruby>払<rt>はら</rt></ruby>ってもらう、という<ruby>形<rt>かたち</rt></ruby>です。",
+   "zh": "比如，学生时代就由父母付的手机费，工作后照样让父母付，就是这种形式。",
+   "en": "For example, parents who paid the phone bill in student days simply keep paying it.",
+   "t": [155.16, 160.56]
+  },
+  {
+   "ja": "<ruby>背景<rt>はいけい</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つには、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっていることがあります。",
+   "zh": "背景之一是物价上涨。",
+   "en": "One reason behind this is rising prices.",
+   "t": [161.36, 164.16]
+  },
+  {
+   "ja": "でも<ruby>担当者<rt>たんとうしゃ</rt></ruby>は、それだけではなく、<ruby>親<rt>おや</rt></ruby>と<ruby>子<rt>こ</rt></ruby>どもの<ruby>距離感<rt>きょりかん</rt></ruby>そのものが<ruby>変<rt>か</rt></ruby>わってきていると<ruby>見<rt>み</rt></ruby>ています。",
+   "zh": "但负责人认为不仅如此，父母和子女之间的距离感本身也在发生变化。",
+   "en": "But the person in charge thinks it is not only that: the sense of distance between parents and children itself is changing.",
+   "t": [164.76, 170.26]
+  },
+  {
+   "ja": "しかも、<ruby>変<rt>か</rt></ruby>わってきているのは、<ruby>子<rt>こ</rt></ruby>どもだけではありません。<ruby>親<rt>おや</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>も、<ruby>同<rt>おな</rt></ruby>じだと<ruby>考<rt>かんが</rt></ruby>えられています。",
+   "zh": "而且，发生变化的不只是子女，父母一方也被认为同样如此。",
+   "en": "And it is not only the children who are changing. Parents are thought to be changing too.",
+   "t": [171.06, 176.46]
+  },
+  {
+   "ja": "<ruby>心<rt>こころ</rt></ruby>は<ruby>自立<rt>じりつ</rt></ruby>、お<ruby>金<rt>かね</rt></ruby>は<ruby>半<rt>はん</rt></ruby><ruby>自立<rt>じりつ</rt></ruby>。これを「<ruby>甘<rt>あま</rt></ruby>え」と<ruby>見<rt>み</rt></ruby>るか、「<ruby>家族<rt>かぞく</rt></ruby>の<ruby>助<rt>たす</rt></ruby>け<ruby>合<rt>あ</rt></ruby>い」と<ruby>見<rt>み</rt></ruby>るかは、<ruby>人<rt>ひと</rt></ruby>によって<ruby>違<rt>ちが</rt></ruby>いそうです。",
+   "zh": "心理上独立，经济上半独立。把这看作“撒娇依赖”还是“家人互相帮助”，大概因人而异。",
+   "en": "Independent at heart, semi-independent with money. Whether you see this as leaning on your parents or as family helping each other probably depends on the person.",
+   "t": [177.46, 185.76]
+  },
+  {
+   "ja": "ただ、この<ruby>調査<rt>ちょうさ</rt></ruby>に<ruby>答<rt>こた</rt></ruby>えたのは306<ruby>人<rt>にん</rt></ruby>で、<ruby>大学<rt>だいがく</rt></ruby>を<ruby>出<rt>で</rt></ruby>て<ruby>働<rt>はたら</rt></ruby>いている<ruby>人<rt>ひと</rt></ruby>たちだけです。",
+   "zh": "不过，参与这项调查的只有306人，而且都是大学毕业后参加工作的人。",
+   "en": "That said, only 306 people answered this survey, all of them university graduates who are working.",
+   "t": [186.86, 192.46]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>がみんな<ruby>同<rt>おな</rt></ruby>じだとは<ruby>限<rt>かぎ</rt></ruby>りませんが、<ruby>今<rt>いま</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>見<rt>み</rt></ruby>えてくる<ruby>数字<rt>すうじ</rt></ruby>です。",
+   "zh": "日本的年轻人不一定都是这样，但这些数字能让人稍微看到如今家庭的样子。",
+   "en": "Not every young person in Japan is necessarily the same, but these numbers give a glimpse of what families look like today.",
+   "t": [193.16, 198.86]
+  }
+ ]
+}

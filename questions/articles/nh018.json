@@ -1,0 +1,197 @@
+{
+ "id": "nh018",
+ "lv": "N3-N2",
+ "date": "2026-11-23",
+ "title": "「スーパーカップ」が205円に　明治、アイスやチーズなど65品目値上げ",
+ "zh": "明治超级杯涨至205日元，冰淇淋奶酪等65种商品涨价",
+ "en": "Meiji's Super Cup ice cream goes to ¥205 as 65 products get pricier",
+ "words": [
+  ["品目", "ひんもく", "品种，品类", "item, product line"],
+  ["値上がり", "ねあがり", "涨价", "price rise"],
+  ["希望小売価格", "きぼうこうりかかく", "建议零售价", "suggested retail price"],
+  ["対象", "たいしょう", "对象", "target, subject (of)"],
+  ["下旬", "げじゅん", "下旬", "last ten days of a month"],
+  ["原材料", "げんざいりょう", "原材料", "raw materials"],
+  ["手ごろ", "てごろ", "价格合适，实惠", "reasonable, affordable"],
+  ["積み重なる", "つみかさなる", "累积，堆积", "to pile up, to accumulate"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "スーパーカップ超バニラの希望小売価格は、いくらになりますか。",
+   "194円から205円になります。"
+  ],
+  [
+   "明治は、値上げの主な理由を何だと説明していますか。",
+   "原材料やエネルギーなどのコストが上がっていることです。"
+  ],
+  [
+   "ヨーグルトのデザートは、どう変わりますか。",
+   "1月下旬から、量が85ミリリットルから80ミリリットルに減ります。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>明治<rt>めいじ</rt></ruby>は、アイスクリームやチーズなど、<ruby>合<rt>あ</rt></ruby>わせて65<ruby>品目<rt>ひんもく</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "明治宣布，将上调冰淇淋、奶酪等共65种商品的价格。",
+   "en": "Meiji announced it will raise the prices of 65 products in total, including ice cream and cheese.",
+   "t": [16.1, 23.2]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げは、<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "涨价将从明年1月1日起依次实施。",
+   "en": "The price increases will take effect in stages from January 1st next year.",
+   "t": [24.1, 28.4]
+  },
+  {
+   "ja": "これは、<ruby>明治<rt>めいじ</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>の、およそ1<ruby>割<rt>わり</rt></ruby>にあたります。",
+   "zh": "这相当于明治全部商品的约一成。",
+   "en": "This is equivalent to about 10% of all Meiji's products.",
+   "t": [29.1, 33.7]
+  },
+  {
+   "ja": "アイスクリームは、5%から12%ほど<ruby>値上<rt>ねあ</rt></ruby>がりします。",
+   "zh": "冰淇淋将上涨约5%到12%。",
+   "en": "Ice cream prices will rise by about 5% to 12%.",
+   "t": [34.5, 38.8]
+  },
+  {
+   "ja": "<ruby>人気<rt>にんき</rt></ruby>の「エッセル スーパーカップ <ruby>超<rt>ちょう</rt></ruby>バニラ」は、<ruby>希望小売価格<rt>きぼうこうりかかく</rt></ruby>が194<ruby>円<rt>えん</rt></ruby>から205<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "人气商品「Essel超级杯 超香草」的建议零售价将从194日元涨到205日元。",
+   "en": "The popular Essel Super Cup Super Vanilla will go from a suggested retail price of 194 yen to 205 yen.",
+   "t": [39.7, 47.9]
+  },
+  {
+   "ja": "11<ruby>円<rt>えん</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げで、200<ruby>円<rt>えん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えることになります。",
+   "zh": "涨价11日元，价格将超过200日元。",
+   "en": "That is an 11-yen increase, which takes it over 200 yen.",
+   "t": [48.6, 52.1]
+  },
+  {
+   "ja": "チーズは20<ruby>品目<rt>ひんもく</rt></ruby>、バターなどは14<ruby>品目<rt>ひんもく</rt></ruby>が、<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>対象<rt>たいしょう</rt></ruby>です。",
+   "zh": "涨价对象包括20种奶酪和14种黄油等产品。",
+   "en": "Twenty cheese products and fourteen butter and similar products are subject to the increase.",
+   "t": [52.9, 58.2]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>十勝<rt>とかち</rt></ruby>のカマンベールチーズの<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つは、30<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がって689<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "例如，北海道十胜的一款卡门贝尔奶酪将上涨30日元，变成689日元。",
+   "en": "For example, one Camembert cheese product from Tokachi, Hokkaido, will go up 30 yen to 689 yen.",
+   "t": [58.9, 67.2]
+  },
+  {
+   "ja": "レトルトカレー6<ruby>品目<rt>ひんもく</rt></ruby>は、2<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、およそ12%<ruby>値上<rt>ねあ</rt></ruby>がりします。",
+   "zh": "6种速食咖喱将从2月1日起上涨约12%。",
+   "en": "Six retort curry products will rise about 12% from February 1st.",
+   "t": [67.9, 73.7]
+  },
+  {
+   "ja": "また、<ruby>凍<rt>こお</rt></ruby>らせたヨーグルトのデザートは、1<ruby>月<rt>がつ</rt></ruby><ruby>下旬<rt>げじゅん</rt></ruby>から、<ruby>量<rt>りょう</rt></ruby>が85ミリリットルから80ミリリットルに<ruby>減<rt>へ</rt></ruby>ります。",
+   "zh": "另外，冷冻酸奶甜点将从1月下旬起，容量从85毫升减少到80毫升。",
+   "en": "Also, a frozen yogurt dessert will shrink from 85 milliliters to 80 milliliters from late January.",
+   "t": [74.4, 83]
+  },
+  {
+   "ja": "<ruby>明治<rt>めいじ</rt></ruby>は、<ruby>原材料<rt>げんざいりょう</rt></ruby>やエネルギーなどのコストが<ruby>上<rt>あ</rt></ruby>がっていることが、<ruby>主<rt>おも</rt></ruby>な<ruby>理由<rt>りゆう</rt></ruby>だと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "明治解释说，主要原因是原材料和能源等成本上涨。",
+   "en": "Meiji explained that the main reason is rising costs for raw materials, energy and other things.",
+   "t": [83.7, 89.9]
+  },
+  {
+   "ja": "そして、「<ruby>今<rt>いま</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>のままで<ruby>売<rt>う</rt></ruby>り<ruby>続<rt>つづ</rt></ruby>けるのは<ruby>難<rt>むずか</rt></ruby>しくなった」としています。",
+   "zh": "并表示「以现在的价格继续销售已经很困难了」。",
+   "en": "It also said that \"continuing to sell at the current prices has become difficult.\"",
+   "t": [90.6, 95.4]
+  },
+  {
+   "ja": "<ruby>帝国<rt>ていこく</rt></ruby>データバンクによりますと、<ruby>今年<rt>ことし</rt></ruby><ruby>値上<rt>ねあ</rt></ruby>げされた<ruby>食品<rt>しょくひん</rt></ruby>や<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>は、2<ruby>万<rt>まん</rt></ruby>327<ruby>品目<rt>ひんもく</rt></ruby>になりました。",
+   "zh": "据帝国数据银行统计，今年涨价的食品和饮料达到2万327种。",
+   "en": "According to Teikoku Databank, 20,327 food and drink items have had price increases this year.",
+   "t": [96.2, 103.7]
+  },
+  {
+   "ja": "1<ruby>年<rt>ねん</rt></ruby>で2<ruby>万<rt>まん</rt></ruby><ruby>品目<rt>ひんもく</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えるのは、2<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けてです。",
+   "zh": "一年超过2万种，这已经是连续第2年。",
+   "en": "It is the second year in a row that the number has topped 20,000 in a year.",
+   "t": [104.5, 108.2]
+  },
+  {
+   "ja": "スーパーカップは、<ruby>量<rt>りょう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて<ruby>手<rt>て</rt></ruby>ごろなアイスとして、<ruby>長<rt>なが</rt></ruby>く<ruby>親<rt>した</rt></ruby>しまれてきました。",
+   "zh": "超级杯冰淇淋量大又实惠，长期以来深受大家喜爱。",
+   "en": "Super Cup has long been loved as a big, affordable ice cream.",
+   "t": [110.24, 114.64]
+  },
+  {
+   "ja": "その<ruby>値段<rt>ねだん</rt></ruby>が、194<ruby>円<rt>えん</rt></ruby>から205<ruby>円<rt>えん</rt></ruby>になります。11<ruby>円<rt>えん</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げです。",
+   "zh": "它的价格将从194日元变成205日元，涨了11日元。",
+   "en": "Its price will go from 194 yen to 205 yen. That's an 11-yen increase.",
+   "t": [115.34, 122.44]
+  },
+  {
+   "ja": "たった11<ruby>円<rt>えん</rt></ruby>、と<ruby>思<rt>おも</rt></ruby>うかもしれません。でも、200<ruby>円<rt>えん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えると、なんだか<ruby>急<rt>きゅう</rt></ruby>に<ruby>高<rt>たか</rt></ruby>くなった<ruby>気<rt>き</rt></ruby>がしますよね。",
+   "zh": "也许你会觉得只是11日元而已。但是一超过200日元，总感觉一下子变贵了。",
+   "en": "You might think it's only 11 yen. But once it goes over 200 yen, it somehow feels a lot more expensive, doesn't it?",
+   "t": [123.44, 131.24]
+  },
+  {
+   "ja": "しかも、<ruby>値上<rt>ねあ</rt></ruby>げはアイスだけではありません。チーズやバター、カレーも<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "而且涨价的不只是冰淇淋，奶酪、黄油和咖喱也要涨。",
+   "en": "And it's not just ice cream. Cheese, butter and curry are going up too.",
+   "t": [132.24, 137.94]
+  },
+  {
+   "ja": "<ruby>明治<rt>めいじ</rt></ruby>は、<ruby>材料<rt>ざいりょう</rt></ruby>やエネルギーの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がって、<ruby>今<rt>いま</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>では<ruby>続<rt>つづ</rt></ruby>けられないと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "明治解释说，材料和能源价格上涨，以现在的价格无法继续下去。",
+   "en": "Meiji says the prices of ingredients and energy have risen, so it can't keep its current prices.",
+   "t": [139.04, 144.94]
+  },
+  {
+   "ja": "これは、<ruby>明治<rt>めいじ</rt></ruby>だけの<ruby>話<rt>はなし</rt></ruby>ではありません。",
+   "zh": "这不只是明治一家的事。",
+   "en": "This isn't just about Meiji.",
+   "t": [145.84, 147.94]
+  },
+  {
+   "ja": "<ruby>帝国<rt>ていこく</rt></ruby>データバンクによると、11<ruby>月<rt>がつ</rt></ruby>に<ruby>値上<rt>ねあ</rt></ruby>げされた<ruby>食品<rt>しょくひん</rt></ruby>は1477<ruby>品目<rt>ひんもく</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>のおよそ10<ruby>倍<rt>ばい</rt></ruby>でした。",
+   "zh": "据帝国数据银行统计，11月涨价的食品有1477种，约为去年11月的10倍。",
+   "en": "According to Teikoku Databank, 1,477 food items went up in price in November, about ten times as many as last November.",
+   "t": [148.74, 159.14]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>として<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>いのは<ruby>材料<rt>ざいりょう</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>ですが、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>、つまり<ruby>人件費<rt>じんけんひ</rt></ruby>を<ruby>理由<rt>りゆう</rt></ruby>にした<ruby>値上<rt>ねあ</rt></ruby>げも、<ruby>半分<rt>はんぶん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えて、<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>割合<rt>わりあい</rt></ruby>になっています。",
+   "zh": "最常见的原因是原材料价格，但以员工工资，也就是人工费为理由的涨价也超过一半，比例创下新高。",
+   "en": "The most common reason is ingredient costs, but price rises blamed on workers' pay, that is labor costs, now make up more than half, the highest share ever.",
+   "t": [160.24, 171.74]
+  },
+  {
+   "ja": "もう<ruby>一<rt>ひと</rt></ruby>つ<ruby>気<rt>き</rt></ruby>になるのは、ヨーグルトのデザートです。こちらは、<ruby>量<rt>りょう</rt></ruby>が5ミリリットル<ruby>減<rt>へ</rt></ruby>ります。",
+   "zh": "还有一点值得注意的是酸奶甜点，它的容量减少5毫升。",
+   "en": "Another thing to watch is the yogurt dessert. Its amount shrinks by 5 milliliters.",
+   "t": [172.54, 179.14]
+  },
+  {
+   "ja": "<ruby>量<rt>りょう</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>減<rt>へ</rt></ruby>るのは、<ruby>買<rt>か</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>が<ruby>気<rt>き</rt></ruby>づきにくい<ruby>形<rt>かたち</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げと<ruby>言<rt>い</rt></ruby>えますね。",
+   "zh": "分量稍微减少，可以说是一种消费者不容易察觉的涨价方式。",
+   "en": "A small cut in quantity is a kind of price rise that shoppers find hard to notice.",
+   "t": [179.94, 184.54]
+  },
+  {
+   "ja": "<ruby>来年<rt>らいねん</rt></ruby>は、<ruby>輸入<rt>ゆにゅう</rt></ruby>する<ruby>小麦<rt>こむぎ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がって、パンなども<ruby>値上<rt>ねあ</rt></ruby>がりしそうだと<ruby>見<rt>み</rt></ruby>られています。",
+   "zh": "预计明年进口小麦价格上涨，面包等也可能涨价。",
+   "en": "Next year, imported wheat is getting pricier, and bread and other foods are expected to go up too.",
+   "t": [185.24, 190.54]
+  },
+  {
+   "ja": "1<ruby>月<rt>がつ</rt></ruby>になる<ruby>前<rt>まえ</rt></ruby>に、<ruby>今<rt>いま</rt></ruby>のうちに<ruby>買<rt>か</rt></ruby>っておこう、という<ruby>人<rt>ひと</rt></ruby>もいるかもしれませんね。",
+   "zh": "也许有人会想趁1月之前赶紧买一些。",
+   "en": "Some people might want to stock up before January.",
+   "t": [191.34, 195.54]
+  },
+  {
+   "ja": "<ruby>一<rt>ひと</rt></ruby>つ<ruby>一<rt>ひと</rt></ruby>つは<ruby>小<rt>ちい</rt></ruby>さな<ruby>値上<rt>ねあ</rt></ruby>げでも、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>では、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>積<rt>つ</rt></ruby>み<ruby>重<rt>かさ</rt></ruby>なっていきます。",
+   "zh": "每一次涨价虽小，但在日常购物中会一点点累积起来。",
+   "en": "Each price rise may be small, but in everyday shopping they add up little by little.",
+   "t": [196.54, 201.74]
+  }
+ ]
+}

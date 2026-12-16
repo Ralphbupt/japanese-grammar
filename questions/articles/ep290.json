@@ -1,0 +1,111 @@
+{
+ "id": "ep290",
+ "lv": "N4-N3",
+ "date": "2026-11-17",
+ "title": "ドコモの「5G SA」で通信障害、今月3回目",
+ "zh": "NTT DOCOMO“5G SA”又出故障，本月第3次",
+ "en": "Docomo's 5G network goes down for the third time this month",
+ "words": [
+  ["障害", "しょうがい", "故障，障碍", "failure; outage (通信障害 = network outage)"],
+  ["圏外", "けんがい", "无信号，不在服务区", "out of range; no signal"],
+  ["表示", "ひょうじ", "显示", "display; 表示される = to be shown"],
+  ["直る", "なおる", "修好，恢复", "to be fixed; to be repaired"],
+  ["影響", "えいきょう", "影响", "effect; influence"],
+  ["状態", "じょうたい", "状态", "state; condition"],
+  ["設定", "せってい", "设置", "settings"],
+  ["再起動", "さいきどう", "重启", "restart (a device)"],
+  ["支える", "ささえる", "支撑，支持", "to support; to hold up"]
+ ],
+ "s": [
+  {
+   "ja": "NTTドコモの<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>で、16<ruby>日<rt>にち</rt></ruby>、<ruby>大<rt>おお</rt></ruby>きな<ruby>通信障害<rt>つうしんしょうがい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きました。",
+   "zh": "NTT DOCOMO的手机网络16日发生了大规模通信故障。",
+   "en": "A major network outage hit NTT Docomo mobile phones on the 16th.",
+   "t": [14.82, 24.11]
+  },
+  {
+   "ja": "<ruby>障害<rt>しょうがい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きたのは、「5G SA」という<ruby>新<rt>あたら</rt></ruby>しいサービスを<ruby>使<rt>つか</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>たちです。",
+   "zh": "受影响的是使用名为“5G SA”的新服务的用户。",
+   "en": "It affected people using a new service called 5G SA.",
+   "t": [24.81, 34.46]
+  },
+  {
+   "ja": "<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時<rt>じ</rt></ruby>ごろから、<ruby>電話<rt>でんわ</rt></ruby>やインターネットが<ruby>使<rt>つか</rt></ruby>いにくくなりました。",
+   "zh": "从上午10点左右开始，电话和上网变得难以使用。",
+   "en": "From around 10 a.m., phone calls and the internet became hard to use.",
+   "t": [35.16, 42.48]
+  },
+  {
+   "ja": "メッセージを<ruby>送<rt>おく</rt></ruby>ることも、<ruby>難<rt>むずか</rt></ruby>しくなりました。",
+   "zh": "发送短信也变得困难。",
+   "en": "Sending text messages also became difficult.",
+   "t": [43.18, 48.72]
+  },
+  {
+   "ja": "スマートフォンの<ruby>画面<rt>がめん</rt></ruby>に、「<ruby>圏外<rt>けんがい</rt></ruby>」と<ruby>表示<rt>ひょうじ</rt></ruby>された<ruby>人<rt>ひと</rt></ruby>もいました。",
+   "zh": "有些人的手机屏幕上显示“无信号”。",
+   "en": "Some people's smartphone screens showed \"no service.\"",
+   "t": [49.42, 56.38]
+  },
+  {
+   "ja": "<ruby>障害<rt>しょうがい</rt></ruby>は<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>起<rt>お</rt></ruby>きて、すべて<ruby>直<rt>なお</rt></ruby>ったのは<ruby>午後<rt>ごご</rt></ruby>4<ruby>時<rt>じ</rt></ruby>ごろでした。",
+   "zh": "故障发生在全国各地，直到下午4点左右才全部恢复。",
+   "en": "The outage happened nationwide, and it was fully fixed at around 4 p.m.",
+   "t": [57.08, 64.26]
+  },
+  {
+   "ja": "4Gや、ふつうの5Gを<ruby>使<rt>つか</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>には、<ruby>影響<rt>えいきょう</rt></ruby>はありませんでした。",
+   "zh": "使用4G或普通5G的用户没有受到影响。",
+   "en": "People using 4G or regular 5G were not affected.",
+   "t": [64.96, 73.45]
+  },
+  {
+   "ja": "ドコモの「5G SA」で<ruby>障害<rt>しょうがい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きたのは、<ruby>今月<rt>こんげつ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って3<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "这是DOCOMO的“5G SA”本月第3次发生故障。",
+   "en": "This is the third outage on Docomo's 5G SA service this month.",
+   "t": [74.15, 83.44]
+  },
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>の<ruby>障害<rt>しょうがい</rt></ruby>は、<ruby>直<rt>なお</rt></ruby>るまでに14<ruby>時間<rt>じかん</rt></ruby>ほどかかりました。",
+   "zh": "11月5日的故障花了大约14个小时才恢复。",
+   "en": "The outage on November 5 took about 14 hours to fix.",
+   "t": [84.14, 92.01]
+  },
+  {
+   "ja": "11<ruby>日<rt>にち</rt></ruby>にも、9<ruby>時間<rt>じかん</rt></ruby>ほどつながりにくい<ruby>状態<rt>じょうたい</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>きました。",
+   "zh": "11日也出现了约9个小时难以连接的状况。",
+   "en": "On the 11th, too, connections were poor for about 9 hours.",
+   "t": [92.71, 99.91]
+  },
+  {
+   "ja": "ドコモによりますと、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受<rt>う</rt></ruby>けたようすはないということです。",
+   "zh": "据DOCOMO称，没有发现遭到网络攻击的迹象。",
+   "en": "According to Docomo, there are no signs of a cyberattack.",
+   "t": [100.61, 108.41]
+  },
+  {
+   "ja": "ドコモは、つながらない<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>設定<rt>せってい</rt></ruby>で「4G」を<ruby>選<rt>えら</rt></ruby>ぶと、<ruby>使<rt>つか</rt></ruby>えることがあると<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "DOCOMO表示，无法连接时，在设置中选择“4G”，有时就能使用。",
+   "en": "Docomo says that if you can't connect, choosing 4G in your settings may let you use your phone.",
+   "t": [109.11, 120.13]
+  },
+  {
+   "ja": "スマートフォンを<ruby>再起動<rt>さいきどう</rt></ruby>したり、<ruby>機内<rt>きない</rt></ruby>モードをオンにしてからオフにしたりする<ruby>方法<rt>ほうほう</rt></ruby>もあります。",
+   "zh": "也可以重启手机，或者打开飞行模式后再关闭。",
+   "en": "You can also restart your smartphone, or turn airplane mode on and then off.",
+   "t": [120.83, 130.76]
+  },
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>は17<ruby>日<rt>にち</rt></ruby>、<ruby>短<rt>みじか</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>に3<ruby>回<rt>かい</rt></ruby>も<ruby>障害<rt>しょうがい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きたことは、<ruby>大変残念<rt>たいへんざんねん</rt></ruby>だと<ruby>述<rt>の</rt></ruby>べました。",
+   "zh": "总务大臣17日表示，短时间内发生3次故障，非常遗憾。",
+   "en": "On the 17th, the internal affairs minister said it was very regrettable that three outages happened in a short time.",
+   "t": [131.46, 142.84]
+  },
+  {
+   "ja": "<ruby>大臣<rt>だいじん</rt></ruby>は、<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>は<ruby>暮<rt>く</rt></ruby>らしや<ruby>経済<rt>けいざい</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>える<ruby>大切<rt>たいせつ</rt></ruby>なものだと<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "大臣表示，手机是支撑生活和经济的重要设施。",
+   "en": "The minister said mobile phones are an important part of what supports daily life and the economy.",
+   "t": [143.54, 152.61]
+  }
+ ]
+}

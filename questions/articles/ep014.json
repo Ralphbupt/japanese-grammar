@@ -1,0 +1,112 @@
+{
+ "id": "ep014",
+ "lv": "N5-N4",
+ "date": "2026-06-05",
+ "title": "6月5日は「環境の日」",
+ "zh": "6月5日是“环境日”",
+ "en": "June 5 is Environment Day",
+ "words": [
+  ["環境", "かんきょう", "环境", "environment"],
+  ["自然", "しぜん", "自然、大自然", "nature"],
+  ["地球", "ちきゅう", "地球", "the Earth"],
+  ["ごみ", "ごみ", "垃圾", "trash; garbage"],
+  ["植える", "うえる", "栽种、种植", "to plant"],
+  ["世界", "せかい", "世界", "world"],
+  ["問題", "もんだい", "问题", "problem; issue"],
+  ["減らす", "へらす", "减少", "to reduce; to cut down"],
+  ["大切", "たいせつ", "重要、珍惜", "important; precious"],
+  ["考える", "かんがえる", "思考、考虑", "to think; to consider"]
+ ],
+ "s": [
+  {
+   "ja": "6<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>は、「<ruby>環境<rt>かんきょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」です。",
+   "zh": "6月5日是「环境日」。",
+   "en": "June 5 is \"Environment Day.\"",
+   "t": [22.77, 27.57]
+  },
+  {
+   "ja": "<ruby>環境<rt>かんきょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>自然<rt>しぜん</rt></ruby>について<ruby>考<rt>かんが</rt></ruby>える<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "环境日是思考地球自然环境的日子。",
+   "en": "Environment Day is a day to think about the Earth's nature.",
+   "t": [28.27, 34.27]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、6<ruby>月<rt>がつ</rt></ruby>を「<ruby>環境<rt>かんきょう</rt></ruby><ruby>月間<rt>げっかん</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>んでいます。",
+   "zh": "在日本，6月被称为“环境月”。",
+   "en": "In Japan, June is called \"Environment Month.\"",
+   "t": [34.97, 41.26]
+  },
+  {
+   "ja": "この1か<ruby>月<rt>げつ</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>のいろいろな<ruby>所<rt>ところ</rt></ruby>で、イベントがあります。",
+   "zh": "在这1个月里，日本各地都有活动。",
+   "en": "During this month, there are events in various places in Japan.",
+   "t": [41.96, 48.65]
+  },
+  {
+   "ja": "たとえば、<ruby>町<rt>まち</rt></ruby>のごみを<ruby>拾<rt>ひろ</rt></ruby>う<ruby>活動<rt>かつどう</rt></ruby>があります。",
+   "zh": "比如，有捡拾街上垃圾的活动。",
+   "en": "For example, there are activities to pick up trash in towns.",
+   "t": [49.35, 54.51]
+  },
+  {
+   "ja": "<ruby>木<rt>き</rt></ruby>を<ruby>植<rt>う</rt></ruby>えるイベントもあります。",
+   "zh": "也有植树的活动。",
+   "en": "There are also tree-planting events.",
+   "t": [55.21, 58.64]
+  },
+  {
+   "ja": "<ruby>川<rt>かわ</rt></ruby>や<ruby>海<rt>うみ</rt></ruby>をきれいにする<ruby>活動<rt>かつどう</rt></ruby>も、<ruby>人気<rt>にんき</rt></ruby>があります。",
+   "zh": "清洁河流和大海的活动也很受欢迎。",
+   "en": "Activities to clean up rivers and the sea are also popular.",
+   "t": [59.34, 65.06]
+  },
+  {
+   "ja": "<ruby>学校<rt>がっこう</rt></ruby>でも、<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>環境<rt>かんきょう</rt></ruby>について<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+   "zh": "在学校里，孩子们也会学习有关环境的知识。",
+   "en": "At schools, too, children study about the environment.",
+   "t": [65.76, 71.9]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>世界<rt>せかい</rt></ruby>では、<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "如今，全世界炎热的日子正在增多。",
+   "en": "Now, around the world, hot days are increasing.",
+   "t": [72.6, 77.81]
+  },
+  {
+   "ja": "プラスチックのごみも、<ruby>大<rt>おお</rt></ruby>きな<ruby>問題<rt>もんだい</rt></ruby>です。",
+   "zh": "塑料垃圾也是一个大问题。",
+   "en": "Plastic waste is also a big problem.",
+   "t": [78.51, 83.19]
+  },
+  {
+   "ja": "レジ<ruby>袋<rt>ふくろ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>わない<ruby>人<rt>ひと</rt></ruby>も、<ruby>増<rt>ふ</rt></ruby>えてきました。",
+   "zh": "不使用塑料购物袋的人也越来越多了。",
+   "en": "More and more people are not using plastic shopping bags.",
+   "t": [83.89, 88.98]
+  },
+  {
+   "ja": "<ruby>一人一人<rt>ひとりひとり</rt></ruby>ができることは、<ruby>小<rt>ちい</rt></ruby>さいかもしれません。",
+   "zh": "每个人能做的事情也许很小。",
+   "en": "What each person can do may be small.",
+   "t": [89.68, 95.15]
+  },
+  {
+   "ja": "でも、ごみを<ruby>減<rt>へ</rt></ruby>らしたり、<ruby>電気<rt>でんき</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>ったりできます。",
+   "zh": "不过，我们可以减少垃圾、节约用电等等。",
+   "en": "But we can reduce trash and use electricity carefully.",
+   "t": [95.85, 102.64]
+  },
+  {
+   "ja": "<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>には、<ruby>自分<rt>じぶん</rt></ruby>のかばんを<ruby>持<rt>も</rt></ruby>っていきましょう。",
+   "zh": "购物的时候，带上自己的包吧。",
+   "en": "Let's take our own bags when we go shopping.",
+   "t": [103.34, 108.5]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、「みんなで<ruby>環境<rt>かんきょう</rt></ruby>のことを<ruby>考<rt>かんが</rt></ruby>えましょう」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "政府表示「让我们大家一起来思考环境问题吧」。",
+   "en": "The government says, \"Let's all think about the environment together.\"",
+   "t": [109.2, 116.14]
+  }
+ ]
+}

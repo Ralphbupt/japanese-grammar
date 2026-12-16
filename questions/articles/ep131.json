@@ -1,0 +1,88 @@
+{
+ "id": "ep131",
+ "lv": "N5-N4",
+ "date": "2026-08-21",
+ "title": "旭山動物園でアムールヒョウの赤ちゃんが誕生",
+ "zh": "旭山动物园诞生远东豹宝宝",
+ "en": "Baby Amur leopard born at Asahiyama Zoo",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["有名", "ゆうめい", "有名", "famous"],
+  ["赤ちゃん", "あかちゃん", "婴儿；幼崽", "baby"],
+  ["生まれる", "うまれる", "出生", "to be born"],
+  ["夜", "よる", "夜晚", "night"],
+  ["発表する", "はっぴょうする", "宣布；公布", "to announce"],
+  ["元気", "げんき", "健康；有精神", "healthy; full of energy"],
+  ["寒い", "さむい", "寒冷", "cold"],
+  ["仲間", "なかま", "伙伴；同类", "companion; member of a group"],
+  ["野生", "やせい", "野生", "wild; the wild"],
+  ["珍しい", "めずらしい", "珍稀；罕见", "rare; unusual"],
+  ["世界", "せかい", "世界", "world"],
+  ["大切", "たいせつ", "重要；珍贵", "important; precious"],
+  ["決まる", "きまる", "定下来；被决定", "to be decided"],
+  ["名前", "なまえ", "名字", "name"],
+  ["楽しみにする", "たのしみにする", "期待", "to look forward to"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>旭川市<rt>あさひかわし</rt></ruby>に、<ruby>旭山<rt>あさひやま</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>があります。<ruby>日本<rt>にほん</rt></ruby>でとても<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>動物園<rt>どうぶつえん</rt></ruby>です。",
+   "zh": "北海道的旭川市有旭山动物园。这是在日本非常有名的动物园。",
+   "en": "Asahiyama Zoo is in Asahikawa City, Hokkaido. It is a very famous zoo in Japan.",
+   "t": [20.08, 31.65]
+  },
+  {
+   "ja": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>で、8<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、アムールヒョウの<ruby>赤<rt>あか</rt></ruby>ちゃんが1<ruby>頭<rt>とう</rt></ruby>、<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "8月4日晚上，在这家动物园，一只远东豹幼崽出生了。",
+   "en": "At this zoo, on the night of August 4, one Amur leopard baby was born.",
+   "t": [32.35, 42]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、8<ruby>月<rt>がつ</rt></ruby><ruby>14日<rt>じゅうよっか</rt></ruby>に、このうれしいニュースを<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "动物园在8月14日公布了这个好消息。",
+   "en": "The zoo announced this happy news on August 14.",
+   "t": [42.7, 51.26]
+  },
+  {
+   "ja": "お<ruby>母<rt>かあ</rt></ruby>さんは、9<ruby>歳<rt>さい</rt></ruby>の「みらい」です。お<ruby>父<rt>とう</rt></ruby>さんは、3<ruby>歳<rt>さい</rt></ruby>の「デン」で、デンマークから<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "妈妈是9岁的「Mirai」。爸爸是3岁的「Den」，来自丹麦。",
+   "en": "The mother is 9-year-old \"Mirai.\" The father is 3-year-old \"Den,\" who came from Denmark.",
+   "t": [51.96, 63.2]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは、<ruby>元気<rt>げんき</rt></ruby>です。<ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby>か、<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>かは、まだわかりません。",
+   "zh": "幼崽很健康。是男孩还是女孩，还不知道。",
+   "en": "The baby is healthy. It is not yet known whether it is a boy or a girl.",
+   "t": [63.9, 73.64]
+  },
+  {
+   "ja": "アムールヒョウは、ロシアなどの<ruby>寒<rt>さむ</rt></ruby>いところにすんでいる、<ruby>大<rt>おお</rt></ruby>きいネコの<ruby>仲間<rt>なかま</rt></ruby>です。",
+   "zh": "远东豹是生活在俄罗斯等寒冷地区的大型猫科动物。",
+   "en": "The Amur leopard is a member of the big cat family that lives in cold places such as Russia.",
+   "t": [74.34, 82.86]
+  },
+  {
+   "ja": "<ruby>野生<rt>やせい</rt></ruby>のアムールヒョウは、<ruby>世界<rt>せかい</rt></ruby>に<ruby>約<rt>やく</rt></ruby>100<ruby>頭<rt>とう</rt></ruby>しかいません。とても<ruby>珍<rt>めずら</rt></ruby>しい<ruby>動物<rt>どうぶつ</rt></ruby>です。",
+   "zh": "野生的远东豹全世界只有约100只。是非常珍稀的动物。",
+   "en": "There are only about 100 wild Amur leopards in the world. It is a very rare animal.",
+   "t": [83.56, 93.86]
+  },
+  {
+   "ja": "<ruby>世界<rt>せかい</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>には、<ruby>約<rt>やく</rt></ruby>250<ruby>頭<rt>とう</rt></ruby>います。ですから、この<ruby>赤<rt>あか</rt></ruby>ちゃんは、とても<ruby>大切<rt>たいせつ</rt></ruby>です。",
+   "zh": "世界各地的动物园里约有250只。所以，这只幼崽非常珍贵。",
+   "en": "There are about 250 in zoos around the world. So this baby is very important.",
+   "t": [94.56, 106.7]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby>見<rt>み</rt></ruby>ることができる<ruby>日<rt>ひ</rt></ruby>は、まだ<ruby>決<rt>き</rt></ruby>まっていません。<ruby>名前<rt>なまえ</rt></ruby>は、これから<ruby>決<rt>き</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "能看到幼崽的日子还没有定下来。名字打算今后再决定。",
+   "en": "The day when people can see the baby has not been decided yet. Its name will be decided later.",
+   "t": [107.4, 118.13]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>のみんなが、<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>大<rt>おお</rt></ruby>きくなるのを、<ruby>楽<rt>たの</rt></ruby>しみにしています。",
+   "zh": "动物园的大家都很期待幼崽长大。",
+   "en": "Everyone at the zoo is looking forward to seeing the baby grow up.",
+   "t": [118.83, 126.75]
+  }
+ ]
+}

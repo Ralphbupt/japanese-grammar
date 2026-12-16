@@ -1,0 +1,76 @@
+{
+ "id": "ep023",
+ "lv": "N4-N3",
+ "date": "2026-06-14",
+ "title": "全日本大学野球、関西大が54年ぶり優勝",
+ "zh": "全日本大学棒球赛 关西大学时隔54年夺冠",
+ "en": "Kansai University wins college baseball title, first in 54 years",
+ "words": [
+  ["決勝", "けっしょう", "决赛", "final (match)"],
+  ["対戦", "たいせん", "对战、交手", "to face off; to compete against"],
+  ["試合", "しあい", "比赛", "game; match"],
+  ["優勝", "ゆうしょう", "夺冠、冠军", "winning the championship; victory"],
+  ["点", "てん", "分、得分", "point; score"],
+  ["選手", "せんしゅ", "选手、运动员", "athlete; player"],
+  ["投手", "とうしゅ", "投手", "pitcher"],
+  ["追いつく", "おいつく", "追上、追平", "to catch up; to draw level"],
+  ["大会", "たいかい", "大赛、大会", "tournament; big event"],
+  ["返す", "かえす", "扳回、归还", "to return; to get (a point) back"]
+ ],
+ "s": [
+  {
+   "ja": "6<ruby>月<rt>がつ</rt></ruby>14<ruby>日<rt>にち</rt></ruby>、<ruby>大学野球<rt>だいがくやきゅう</rt></ruby>の<ruby>日本一<rt>にほんいち</rt></ruby>を<ruby>決<rt>き</rt></ruby>める<ruby>大会<rt>たいかい</rt></ruby>の<ruby>決勝<rt>けっしょう</rt></ruby>が、<ruby>東京<rt>とうきょう</rt></ruby>でありました。",
+   "zh": "6月14日，决定大学棒球全日本第一的大赛决赛在东京举行。",
+   "en": "On June 14, the final of the tournament to decide Japan's top university baseball team was held in Tokyo.",
+   "t": [21.5, 30.95]
+  },
+  {
+   "ja": "<ruby>決勝<rt>けっしょう</rt></ruby>では、<ruby>関西大学<rt>かんさいだいがく</rt></ruby>と<ruby>慶応大学<rt>けいおうだいがく</rt></ruby>が<ruby>対戦<rt>たいせん</rt></ruby>しました。",
+   "zh": "决赛中，关西大学和庆应大学交手了。",
+   "en": "In the final, Kansai University and Keio University faced each other.",
+   "t": [31.65, 38.56]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>は、<ruby>関西大学<rt>かんさいだいがく</rt></ruby>が2<ruby>対<rt>たい</rt></ruby>1で<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "比赛中，关西大学以2比1获胜。",
+   "en": "Kansai University won the game 2 to 1.",
+   "t": [39.26, 45.02]
+  },
+  {
+   "ja": "<ruby>関西大学<rt>かんさいだいがく</rt></ruby>の<ruby>優勝<rt>ゆうしょう</rt></ruby>は、54<ruby>年<rt>ねん</rt></ruby>ぶりで、3<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "关西大学的夺冠是时隔54年，也是第3次。",
+   "en": "This is Kansai University's first championship in 54 years, and its third overall.",
+   "t": [45.72, 52.64]
+  },
+  {
+   "ja": "<ruby>関西大学<rt>かんさいだいがく</rt></ruby>は、4<ruby>回<rt>かい</rt></ruby>に1<ruby>点<rt>てん</rt></ruby>を<ruby>取<rt>と</rt></ruby>って、<ruby>先<rt>さき</rt></ruby>に<ruby>点<rt>てん</rt></ruby>を<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "关西大学在第4局拿下1分，率先得分。",
+   "en": "Kansai University scored 1 run in the 4th inning to take the lead.",
+   "t": [53.34, 60.78]
+  },
+  {
+   "ja": "5<ruby>回<rt>かい</rt></ruby>には、<ruby>山本<rt>やまもと</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>がホームランを<ruby>打<rt>う</rt></ruby>って、<ruby>点<rt>てん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やしました。",
+   "zh": "第5局，山本选手打出本垒打，扩大了比分。",
+   "en": "In the 5th inning, Yamamoto hit a home run to add to the lead.",
+   "t": [61.48, 68.6]
+  },
+  {
+   "ja": "<ruby>先発<rt>せんぱつ</rt></ruby>の<ruby>米澤<rt>よねざわ</rt></ruby><ruby>投手<rt>とうしゅ</rt></ruby>は、5<ruby>回<rt>かい</rt></ruby>を<ruby>投<rt>な</rt></ruby>げて、<ruby>相手<rt>あいて</rt></ruby>に<ruby>点<rt>てん</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えませんでした。",
+   "zh": "先发投手米泽投了5局，没有让对手得分。",
+   "en": "Starting pitcher Yonezawa pitched 5 innings and did not give up a run.",
+   "t": [69.3, 77.42]
+  },
+  {
+   "ja": "<ruby>慶応大学<rt>けいおうだいがく</rt></ruby>は、8<ruby>回<rt>かい</rt></ruby>に1<ruby>点<rt>てん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>しましたが、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>追<rt>お</rt></ruby>いつけませんでした。",
+   "zh": "庆应大学在第8局扳回1分，但最终没能追上。",
+   "en": "Keio University got 1 run back in the 8th inning, but could not catch up by the end.",
+   "t": [78.12, 86.85]
+  },
+  {
+   "ja": "<ruby>優勝<rt>ゆうしょう</rt></ruby>した<ruby>選手<rt>せんしゅ</rt></ruby>たちは、グラウンドでとても<ruby>喜<rt>よろこ</rt></ruby>んでいました。",
+   "zh": "获得冠军的选手们在球场上非常高兴。",
+   "en": "The players who won the championship were overjoyed on the field.",
+   "t": [87.55, 94.1]
+  }
+ ]
+}

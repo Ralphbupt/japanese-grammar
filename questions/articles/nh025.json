@@ -1,0 +1,185 @@
+{
+ "id": "nh025",
+ "lv": "N3-N2",
+ "date": "2026-11-30",
+ "title": "無痛分娩の助成、申請は想定の1.5倍　東京では出産の4割以上",
+ "zh": "东京无痛分娩补助申请达预想1.5倍，占分娩四成以上",
+ "en": "Tokyo's painless birth subsidy draws 1.5 times the expected applications",
+ "words": [
+  ["無痛分娩", "むつうぶんべん", "无痛分娩", "painless childbirth (with an epidural)"],
+  ["助成", "じょせい", "补助，资助", "subsidy, financial aid"],
+  ["申請", "しんせい", "申请", "application (for something official)"],
+  ["想定", "そうてい", "预想，设想", "assumption, forecast"],
+  ["和らげる", "やわらげる", "缓和，减轻", "to ease, to soften"],
+  ["見込む", "みこむ", "预计，估计", "to expect, to estimate"],
+  ["医療機関", "いりょうきかん", "医疗机构", "medical institution"],
+  ["割合", "わりあい", "比例", "proportion, share"]
+ ],
+ "talk": 13,
+ "quiz": [
+  [
+   "1年間の申請の件数は、都の想定の何倍でしたか。",
+   "1.5倍でした。"
+  ],
+  [
+   "東京都の助成は、一人につき最大いくらですか。",
+   "最大10万円です。"
+  ],
+  [
+   "無痛分娩が急に増えていることについて、どんな心配がありますか。",
+   "麻酔科の医師などが足りない中で増えていることです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京都<rt>とうきょうと</rt></ruby>が<ruby>去年<rt>きょねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>めた<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>の<ruby>費用<rt>ひよう</rt></ruby>の<ruby>助成<rt>じょせい</rt></ruby>について、1<ruby>年間<rt>ねんかん</rt></ruby>の<ruby>申請<rt>しんせい</rt></ruby>の<ruby>件数<rt>けんすう</rt></ruby>が、<ruby>都<rt>と</rt></ruby>の<ruby>想定<rt>そうてい</rt></ruby>の1.5<ruby>倍<rt>ばい</rt></ruby>になったことがわかりました。",
+   "zh": "东京都去年10月开始对无痛分娩费用进行补助，据悉，一年来的申请件数达到了东京都预想的1.5倍。",
+   "en": "Applications for Tokyo's subsidy for painless childbirth, which began last October, reached 1.5 times what the city expected in the first year.",
+   "t": [18.25, 30.25]
+  },
+  {
+   "ja": "<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>は、<ruby>麻酔<rt>ますい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って、<ruby>出産<rt>しゅっさん</rt></ruby>のときの<ruby>痛<rt>いた</rt></ruby>みを<ruby>和<rt>やわ</rt></ruby>らげる<ruby>方法<rt>ほうほう</rt></ruby>です。",
+   "zh": "无痛分娩是使用麻醉来减轻分娩时疼痛的方法。",
+   "en": "Painless childbirth is a way of easing the pain of giving birth by using anesthesia.",
+   "t": [31.45, 36.95]
+  },
+  {
+   "ja": "<ruby>東京都<rt>とうきょうと</rt></ruby>の<ruby>助成<rt>じょせい</rt></ruby>は、<ruby>一人<rt>ひとり</rt></ruby>につき、<ruby>最大<rt>さいだい</rt></ruby>10<ruby>万円<rt>まんえん</rt></ruby>です。",
+   "zh": "东京都的补助每人最多10万日元。",
+   "en": "Tokyo's subsidy is up to 100,000 yen per person.",
+   "t": [37.95, 41.85]
+  },
+  {
+   "ja": "<ruby>都内<rt>とない</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいて、<ruby>都<rt>と</rt></ruby>が<ruby>決<rt>き</rt></ruby>めた<ruby>医療機関<rt>いりょうきかん</rt></ruby>で<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>をした<ruby>人<rt>ひと</rt></ruby>が<ruby>対象<rt>たいしょう</rt></ruby>です。",
+   "zh": "对象是住在东京都内、并在东京都指定的医疗机构进行无痛分娩的人。",
+   "en": "It covers people who live in Tokyo and had a painless birth at a medical facility designated by the city.",
+   "t": [42.65, 47.75]
+  },
+  {
+   "ja": "<ruby>申請<rt>しんせい</rt></ruby>は、<ruby>出産<rt>しゅっさん</rt></ruby>した<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>から1<ruby>年<rt>ねん</rt></ruby><ruby>以内<rt>いない</rt></ruby>に、インターネットで<ruby>行<rt>おこな</rt></ruby>います。",
+   "zh": "申请需在分娩次日起一年以内通过网络办理。",
+   "en": "Applications are made online within one year from the day after giving birth.",
+   "t": [48.75, 53.85]
+  },
+  {
+   "ja": "<ruby>都<rt>と</rt></ruby>は、<ruby>過去<rt>かこ</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>をもとに、<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>半年<rt>はんとし</rt></ruby>の<ruby>申請<rt>しんせい</rt></ruby>を、およそ9500<ruby>件<rt>けん</rt></ruby>と<ruby>見込<rt>みこ</rt></ruby>んでいました。",
+   "zh": "东京都根据过去的调查，预计最初半年的申请约为9500件。",
+   "en": "Based on past surveys, the city had expected about 9,500 applications in the first six months.",
+   "t": [54.85, 61.65]
+  },
+  {
+   "ja": "しかし、<ruby>今年<rt>ことし</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>までの<ruby>半年<rt>はんとし</rt></ruby>で、1<ruby>万<rt>まん</rt></ruby>2059<ruby>件<rt>けん</rt></ruby>の<ruby>申請<rt>しんせい</rt></ruby>がありました。",
+   "zh": "但是，到今年3月为止的半年里，共收到了12059件申请。",
+   "en": "But in the six months up to March this year, there were 12,059 applications.",
+   "t": [62.55, 68.65]
+  },
+  {
+   "ja": "<ruby>申請<rt>しんせい</rt></ruby>が<ruby>想定<rt>そうてい</rt></ruby>より<ruby>多<rt>おお</rt></ruby>かったため、<ruby>助成金<rt>じょせいきん</rt></ruby>の<ruby>支払<rt>しはら</rt></ruby>いに<ruby>遅<rt>おく</rt></ruby>れも<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "由于申请比预想的多，补助金的发放也出现了延迟。",
+   "en": "Because there were more applications than expected, some subsidy payments were also delayed.",
+   "t": [69.65, 74.15]
+  },
+  {
+   "ja": "1<ruby>年間<rt>ねんかん</rt></ruby>の<ruby>申請<rt>しんせい</rt></ruby>は、2<ruby>万<rt>まん</rt></ruby>8600<ruby>件<rt>けん</rt></ruby>にのぼると<ruby>報<rt>ほう</rt></ruby>じられています。",
+   "zh": "据报道，一年间的申请达到了28600件。",
+   "en": "Applications over the year are reported to have reached 28,600.",
+   "t": [75.25, 79.95]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>では、<ruby>出産<rt>しゅっさん</rt></ruby>のうち<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>の<ruby>割合<rt>わりあい</rt></ruby>が40%を<ruby>超<rt>こ</rt></ruby>え、<ruby>全国<rt>ぜんこく</rt></ruby>でいちばん<ruby>高<rt>たか</rt></ruby>くなっています。",
+   "zh": "在东京，无痛分娩在分娩中所占的比例超过40%，是全国最高的。",
+   "en": "In Tokyo, painless births make up more than 40% of all births, the highest share in the country.",
+   "t": [81.05, 88.25]
+  },
+  {
+   "ja": "<ruby>助成<rt>じょせい</rt></ruby>の<ruby>対象<rt>たいしょう</rt></ruby>になっている<ruby>医療機関<rt>いりょうきかん</rt></ruby>は130か<ruby>所<rt>しょ</rt></ruby>で、<ruby>都内<rt>とない</rt></ruby>で<ruby>出産<rt>しゅっさん</rt></ruby>ができる<ruby>施設<rt>しせつ</rt></ruby>の8<ruby>割<rt>わり</rt></ruby>にあたります。",
+   "zh": "补助对象医疗机构有130家，相当于东京都内可以分娩的设施的八成。",
+   "en": "There are 130 medical facilities covered by the subsidy, which is 80% of the places in Tokyo where you can give birth.",
+   "t": [89.55, 96.15]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>麻酔科<rt>ますいか</rt></ruby>の<ruby>医師<rt>いし</rt></ruby>などが<ruby>足<rt>た</rt></ruby>りない<ruby>中<rt>なか</rt></ruby>で、<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えていることを<ruby>心配<rt>しんぱい</rt></ruby>する<ruby>声<rt>こえ</rt></ruby>もあります。",
+   "zh": "另一方面，也有声音担心在麻醉科医生等人手不足的情况下，无痛分娩急剧增加。",
+   "en": "On the other hand, some are worried that painless births are rising fast while anesthesiologists and other staff are in short supply.",
+   "t": [97.15, 104.05]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>は、「<ruby>都内<rt>とない</rt></ruby>では、<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>をしないと、<ruby>出産<rt>しゅっさん</rt></ruby>する<ruby>施設<rt>しせつ</rt></ruby>として<ruby>選<rt>えら</rt></ruby>んでもらえなくなってきている」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "专家表示：“在东京都内，不提供无痛分娩的话，就越来越难被选为分娩的地方了。”",
+   "en": "An expert says, \"In Tokyo, if a facility doesn't offer painless births, it is starting not to be chosen as a place to give birth.\"",
+   "t": [105.05, 112.45]
+  },
+  {
+   "ja": "<ruby>出産<rt>しゅっさん</rt></ruby>は、とても<ruby>痛<rt>いた</rt></ruby>い。そんなイメージがありますよね。",
+   "zh": "分娩非常疼——大家都有这样的印象吧。",
+   "en": "Giving birth hurts a lot. That's the image many of us have, right?",
+   "t": [114.26, 117.66]
+  },
+  {
+   "ja": "<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>は、その<ruby>痛<rt>いた</rt></ruby>みを、<ruby>麻酔<rt>ますい</rt></ruby>で<ruby>和<rt>やわ</rt></ruby>らげる<ruby>方法<rt>ほうほう</rt></ruby>です。",
+   "zh": "无痛分娩就是用麻醉来减轻这种疼痛的方法。",
+   "en": "Painless childbirth eases that pain with anesthesia.",
+   "t": [118.56, 122.46]
+  },
+  {
+   "ja": "でも、<ruby>麻酔<rt>ますい</rt></ruby>をするので、そのぶん<ruby>費用<rt>ひよう</rt></ruby>がかかります。そこで<ruby>東京都<rt>とうきょうと</rt></ruby>は、<ruby>最大<rt>さいだい</rt></ruby>10<ruby>万円<rt>まんえん</rt></ruby>を<ruby>助成<rt>じょせい</rt></ruby>することにしました。",
+   "zh": "但因为要打麻醉，相应地就要多花钱。所以东京都决定最多补助10万日元。",
+   "en": "But because it uses anesthesia, it costs more. So Tokyo decided to give up to 100,000 yen.",
+   "t": [123.26, 131.36]
+  },
+  {
+   "ja": "<ruby>結果<rt>けっか</rt></ruby>は、<ruby>想定<rt>そうてい</rt></ruby>の1.5<ruby>倍<rt>ばい</rt></ruby>。<ruby>思<rt>おも</rt></ruby>っていたより、ずっと<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>申請<rt>しんせい</rt></ruby>したわけです。",
+   "zh": "结果是预想的1.5倍。也就是说，申请的人比想象的多得多。",
+   "en": "The result: 1.5 times the forecast. Far more people applied than the city thought.",
+   "t": [132.36, 138.76]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>半年<rt>はんとし</rt></ruby>だけでも、<ruby>見込<rt>みこ</rt></ruby>みより2500<ruby>件<rt>けん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>多<rt>おお</rt></ruby>い<ruby>申請<rt>しんせい</rt></ruby>がありました。",
+   "zh": "光是最初的半年，申请就比预计多了2500件以上。",
+   "en": "In the first six months alone, there were over 2,500 more applications than expected.",
+   "t": [139.46, 144.46]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>では、もう<ruby>出産<rt>しゅっさん</rt></ruby>の4<ruby>割<rt>わり</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>です。",
+   "zh": "在东京，已经有四成以上的分娩是无痛分娩了。",
+   "en": "In Tokyo, more than 40% of births are already painless births.",
+   "t": [145.26, 148.86]
+  },
+  {
+   "ja": "<ruby>日本産<rt>にほんさん</rt></ruby><ruby>婦人<rt>ふじん</rt></ruby><ruby>科<rt>か</rt></ruby><ruby>医<rt>い</rt></ruby><ruby>会<rt>かい</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>では、<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>割合<rt>わりあい</rt></ruby>は、2024<ruby>年<rt>ねん</rt></ruby>で、およそ14%です。<ruby>東京<rt>とうきょう</rt></ruby>は、ずいぶん<ruby>高<rt>たか</rt></ruby>いですね。",
+   "zh": "根据日本妇产科医会的调查，2024年全国的比例约为14%。东京可真高啊。",
+   "en": "According to the Japan Association of Obstetricians and Gynecologists, the national share was about 14% in 2024. Tokyo is much higher.",
+   "t": [149.76, 158.76]
+  },
+  {
+   "ja": "<ruby>痛<rt>いた</rt></ruby>みの<ruby>少<rt>すく</rt></ruby>ないお<ruby>産<rt>さん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>びたい<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いことが、<ruby>数字<rt>すうじ</rt></ruby>からもよく<ruby>分<rt>わ</rt></ruby>かります。",
+   "zh": "从数字也能清楚地看出，想选择疼痛较少的分娩方式的人很多。",
+   "en": "The numbers show clearly that many people want a birth with less pain.",
+   "t": [159.46, 163.46]
+  },
+  {
+   "ja": "ただ、<ruby>心配<rt>しんぱい</rt></ruby>もあります。<ruby>麻酔<rt>ますい</rt></ruby>をする<ruby>医師<rt>いし</rt></ruby>などが<ruby>足<rt>た</rt></ruby>りない<ruby>中<rt>なか</rt></ruby>で、<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えているからです。",
+   "zh": "不过也有担忧。因为在负责麻醉的医生等人手不足的情况下，无痛分娩急剧增加。",
+   "en": "But there are worries too, because painless births are rising fast while the doctors who give anesthesia are in short supply.",
+   "t": [164.36, 171.06]
+  },
+  {
+   "ja": "<ruby>病院<rt>びょういん</rt></ruby>の<ruby>側<rt>がわ</rt></ruby>から<ruby>見<rt>み</rt></ruby>ると、<ruby>無痛<rt>むつう</rt></ruby><ruby>分娩<rt>ぶんべん</rt></ruby>ができないと、<ruby>選<rt>えら</rt></ruby>ばれにくくなっているそうです。",
+   "zh": "从医院的角度来看，据说如果不能做无痛分娩，就越来越难被选择了。",
+   "en": "From the hospitals' side, places that can't offer painless births are reportedly finding it harder to be chosen.",
+   "t": [172.06, 176.56]
+  },
+  {
+   "ja": "<ruby>助成<rt>じょせい</rt></ruby>のおかげで、お<ruby>金<rt>かね</rt></ruby>のことを<ruby>心配<rt>しんぱい</rt></ruby>せずに<ruby>選<rt>えら</rt></ruby>べる<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるのは、いいことです。",
+   "zh": "多亏了补助，能够不用担心钱而做出选择的人变多了，这是好事。",
+   "en": "It's a good thing that, thanks to the subsidy, more people can choose without worrying about money.",
+   "t": [177.76, 181.96]
+  },
+  {
+   "ja": "ただ、<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>続<rt>つづ</rt></ruby>けていくためには、<ruby>医師<rt>いし</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やして、<ruby>体制<rt>たいせい</rt></ruby>をしっかり<ruby>整<rt>ととの</rt></ruby>えることも<ruby>大切<rt>たいせつ</rt></ruby>になりそうです。",
+   "zh": "不过，要想安全地持续下去，增加医生、完善体制也会很重要。",
+   "en": "But to keep it safe, it will also be important to add doctors and properly build up the system.",
+   "t": [182.76, 188.96]
+  }
+ ]
+}

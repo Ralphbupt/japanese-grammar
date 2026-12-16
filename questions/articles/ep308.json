@@ -1,0 +1,101 @@
+{
+ "id": "ep308",
+ "lv": "N4-N3",
+ "date": "2026-11-26",
+ "title": "京王グループに攻撃、1100万人分の個人情報漏れたおそれ",
+ "zh": "京王集团遭网络攻击，约1100万人信息或泄露",
+ "en": "Keio Group cyberattack may have leaked data on 11 million people",
+ "words": [
+  ["漏れる", "もれる", "泄露；漏出", "to leak"],
+  ["おそれ", "おそれ", "恐怕；有……的危险", "risk, fear (that something bad may happen)"],
+  ["攻撃", "こうげき", "攻击", "attack"],
+  ["要求する", "ようきゅうする", "要求；索要", "to demand"],
+  ["被害", "ひがい", "受害；损失", "damage, harm"],
+  ["取引先", "とりひきさき", "交易方；客户", "business partner, client"],
+  ["含まれる", "ふくまれる", "被包含", "to be included"],
+  ["書類", "しょるい", "文件；材料", "documents, papers"],
+  ["主張する", "しゅちょうする", "主张；声称", "to claim, to insist"],
+  ["勝手に", "かってに", "擅自；随便", "without permission; on one's own"],
+  ["呼びかける", "よびかける", "呼吁", "to call on, to urge"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>私鉄<rt>してつ</rt></ruby>「<ruby>京王<rt>けいおう</rt></ruby><ruby>電鉄<rt>でんてつ</rt></ruby>」は、グループの<ruby>会社<rt>かいしゃ</rt></ruby>がサイバー<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受<rt>う</rt></ruby>けて、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "东京的私营铁路公司京王电铁宣布，其集团公司遭到网络攻击，个人信息可能已经泄露。",
+   "en": "Keio Corporation, a private railway in Tokyo, announced that its group companies were hit by a cyberattack and that personal information may have leaked.",
+   "t": [16.04, 29.8]
+  },
+  {
+   "ja": "<ruby>漏<rt>も</rt></ruby>れたおそれがあるのは、のべ<ruby>約<rt>やく</rt></ruby>1108<ruby>万人<rt>まんにん</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。",
+   "zh": "可能泄露的信息累计约1108万人。",
+   "en": "The information that may have leaked covers a total of about 11.08 million people.",
+   "t": [30.5, 38.37]
+  },
+  {
+   "ja": "<ruby>攻撃<rt>こうげき</rt></ruby>があったのは、9<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>の<ruby>朝早<rt>あさはや</rt></ruby>くでした。",
+   "zh": "攻击发生在9月26日清晨。",
+   "en": "The attack took place early in the morning on September 26.",
+   "t": [39.07, 46.17]
+  },
+  {
+   "ja": "<ruby>使<rt>つか</rt></ruby>われたのは「ランサムウェア」という、データを<ruby>人質<rt>ひとじち</rt></ruby>にしてお<ruby>金<rt>かね</rt></ruby>を<ruby>要求<rt>ようきゅう</rt></ruby>するコンピューターウイルスです。",
+   "zh": "攻击使用的是“勒索软件”，一种把数据当作人质来索要钱财的电脑病毒。",
+   "en": "It used ransomware, a computer virus that holds data hostage and demands money.",
+   "t": [46.87, 57.55]
+  },
+  {
+   "ja": "<ruby>被害<rt>ひがい</rt></ruby>を<ruby>受<rt>う</rt></ruby>けたのは、ホテルや<ruby>不動産<rt>ふどうさん</rt></ruby>、<ruby>旅行<rt>りょこう</rt></ruby>などの<ruby>仕事<rt>しごと</rt></ruby>をするグループの<ruby>会社<rt>かいしゃ</rt></ruby>です。",
+   "zh": "受害的是从事酒店、房地产、旅游等业务的集团公司。",
+   "en": "The companies hit were group companies that run hotels, real estate, travel and other businesses.",
+   "t": [58.25, 67.42]
+  },
+  {
+   "ja": "<ruby>客<rt>きゃく</rt></ruby>や<ruby>取引先<rt>とりひきさき</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>、<ruby>電話番号<rt>でんわばんごう</rt></ruby>などは、<ruby>約<rt>やく</rt></ruby>1063<ruby>万人<rt>まんにん</rt></ruby><ruby>分<rt>ぶん</rt></ruby>にのぼります。",
+   "zh": "顾客和交易方的姓名、地址、电话号码等多达约1063万人。",
+   "en": "Names, addresses, phone numbers and other details of customers and business partners amount to about 10.63 million people.",
+   "t": [68.12, 79.4]
+  },
+  {
+   "ja": "ホテルに<ruby>泊<rt>と</rt></ruby>まった<ruby>客<rt>きゃく</rt></ruby>のパスポートのコピーも、<ruby>約<rt>やく</rt></ruby>160<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby><ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "其中还包括约160万份酒店住客的护照复印件。",
+   "en": "They also include about 1.6 million copies of passports of hotel guests.",
+   "t": [80.1, 88.88]
+  },
+  {
+   "ja": "その<ruby>多<rt>おお</rt></ruby>くは、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>客<rt>きゃく</rt></ruby>のものです。",
+   "zh": "其中大部分属于来自国外的客人。",
+   "en": "Most of them belong to guests from abroad.",
+   "t": [89.58, 95.2]
+  },
+  {
+   "ja": "<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>客<rt>きゃく</rt></ruby>のクレジットカードの<ruby>番号<rt>ばんごう</rt></ruby>も、<ruby>約<rt>やく</rt></ruby>2<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby><ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "还包括部分顾客的信用卡号码约2万条。",
+   "en": "About 20,000 credit card numbers of some customers are also included.",
+   "t": [95.9, 103.92]
+  },
+  {
+   "ja": "<ruby>不動産<rt>ふどうさん</rt></ruby>の<ruby>契約<rt>けいやく</rt></ruby>に<ruby>使<rt>つか</rt></ruby>った<ruby>免許証<rt>めんきょしょう</rt></ruby>やマイナンバーカードなど、<ruby>本人<rt>ほんにん</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>の<ruby>書類<rt>しょるい</rt></ruby>も<ruby>約<rt>やく</rt></ruby>4<ruby>万<rt>まん</rt></ruby>6000<ruby>件<rt>けん</rt></ruby>ありました。",
+   "zh": "还有约4万6000份用于房地产合同的驾照、个人编号卡等身份证明文件。",
+   "en": "There were also about 46,000 identity documents, such as driver's licenses and My Number cards, used for real estate contracts.",
+   "t": [104.62, 117]
+  },
+  {
+   "ja": "<ruby>海外<rt>かいがい</rt></ruby>のハッカーのグループが、<ruby>自分<rt>じぶん</rt></ruby>たちがやったと<ruby>主張<rt>しゅちょう</rt></ruby>しています。",
+   "zh": "一个海外黑客组织声称是他们所为。",
+   "en": "An overseas hacker group has claimed it was behind the attack.",
+   "t": [117.7, 125.02]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>のところ、カードが<ruby>勝手<rt>かって</rt></ruby>に<ruby>使<rt>つか</rt></ruby>われるなどの<ruby>被害<rt>ひがい</rt></ruby>は<ruby>確認<rt>かくにん</rt></ruby>されていないということです。",
+   "zh": "据称，目前尚未发现信用卡被盗刷等损失。",
+   "en": "So far, no damage such as cards being used without permission has been confirmed, the company says.",
+   "t": [125.72, 135.03]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>覚<rt>おぼ</rt></ruby>えのないカードの<ruby>利用<rt>りよう</rt></ruby>があったら、カード<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "公司呼吁，如果发现自己不记得的刷卡记录，请联系信用卡公司。",
+   "en": "The company is urging people to contact their card company if they see card charges they don't recognize.",
+   "t": [135.73, 145.62]
+  }
+ ]
+}

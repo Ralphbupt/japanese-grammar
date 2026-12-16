@@ -1,0 +1,76 @@
+{
+ "id": "ep261",
+ "lv": "N5-N4",
+ "date": "2026-11-03",
+ "title": "山梨で初めての「桃ソムリエ」試験",
+ "zh": "山梨举行首届“桃子品鉴师”考试",
+ "en": "Yamanashi holds its first peach sommelier exam",
+ "words": [
+  ["桃", "もも", "桃子", "peach"],
+  ["認める", "みとめる", "认可，承认", "to recognize or approve"],
+  ["試験", "しけん", "考试", "an exam or test"],
+  ["無料", "むりょう", "免费", "free of charge"],
+  ["増やす", "ふやす", "增加", "to increase something"],
+  ["選ぶ", "えらぶ", "选择", "to choose"],
+  ["種類", "しゅるい", "种类", "a kind or variety"],
+  ["育て方", "そだてかた", "培育方法", "how to grow or raise something"],
+  ["結果", "けっか", "结果", "result"],
+  ["伝える", "つたえる", "传达，告诉", "to tell or pass on"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>山梨県<rt>やまなしけん</rt></ruby>は、<ruby>桃<rt>もも</rt></ruby>をつくる<ruby>量<rt>りょう</rt></ruby>が<ruby>全国<rt>ぜんこく</rt></ruby>で1<ruby>番<rt>ばん</rt></ruby>です。",
+   "zh": "山梨县的桃子产量全国第一。",
+   "en": "Yamanashi Prefecture produces the most peaches in Japan.",
+   "t": [18.38, 24.88]
+  },
+  {
+   "ja": "<ruby>山梨県<rt>やまなしけん</rt></ruby>は、<ruby>桃<rt>もも</rt></ruby>のことをよく<ruby>知<rt>し</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>を、「<ruby>桃<rt>もも</rt></ruby>ソムリエ」として<ruby>認<rt>みと</rt></ruby>める<ruby>制度<rt>せいど</rt></ruby>をつくりました。",
+   "zh": "山梨县建立了把非常了解桃子的人认定为“桃子侍酒师”的制度。",
+   "en": "Yamanashi Prefecture has created a system to certify people who know a lot about peaches as \"peach sommeliers.\"",
+   "t": [25.58, 36.07]
+  },
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>、<ruby>甲府市<rt>こうふし</rt></ruby>の<ruby>山梨大学<rt>やまなしだいがく</rt></ruby>で、<ruby>初<rt>はじ</rt></ruby>めての「<ruby>桃<rt>もも</rt></ruby>ソムリエ」の<ruby>試験<rt>しけん</rt></ruby>がありました。",
+   "zh": "11月1日，在甲府市的山梨大学举行了第一次“桃子侍酒师”考试。",
+   "en": "On November 1, the first \"peach sommelier\" exam was held at the University of Yamanashi in Kofu City.",
+   "t": [36.77, 47.45]
+  },
+  {
+   "ja": "<ruby>試験<rt>しけん</rt></ruby>は<ruby>無料<rt>むりょう</rt></ruby>で、<ruby>年齢<rt>ねんれい</rt></ruby>や<ruby>住<rt>す</rt></ruby>んでいる<ruby>所<rt>ところ</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>なく、だれでも<ruby>受<rt>う</rt></ruby>けることができます。",
+   "zh": "考试免费，不论年龄和住在哪里，谁都可以参加。",
+   "en": "The exam is free, and anyone can take it regardless of age or where they live.",
+   "t": [48.15, 57.58]
+  },
+  {
+   "ja": "はじめは100<ruby>人<rt>にん</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>でしたが、<ruby>全国<rt>ぜんこく</rt></ruby>から<ruby>問<rt>と</rt></ruby>い<ruby>合<rt>あ</rt></ruby>わせが<ruby>多<rt>おお</rt></ruby>かったので、300<ruby>人<rt>にん</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>やしました。",
+   "zh": "起初计划100人，但因为来自全国的咨询很多，所以增加到了300人。",
+   "en": "At first, it was planned for 100 people, but because there were many inquiries from all over the country, it was increased to 300.",
+   "t": [58.28, 68.84]
+  },
+  {
+   "ja": "<ruby>問題<rt>もんだい</rt></ruby>は40<ruby>問<rt>もん</rt></ruby>で、4つの<ruby>答<rt>こた</rt></ruby>えから1つを<ruby>選<rt>えら</rt></ruby>びます。",
+   "zh": "题目有40道，从4个答案中选1个。",
+   "en": "There are 40 questions, and you choose one answer out of four.",
+   "t": [69.54, 76.43]
+  },
+  {
+   "ja": "<ruby>桃<rt>もも</rt></ruby>の<ruby>種類<rt>しゅるい</rt></ruby>や<ruby>歴史<rt>れきし</rt></ruby>、<ruby>育<rt>そだ</rt></ruby>て<ruby>方<rt>かた</rt></ruby>、<ruby>栄養<rt>えいよう</rt></ruby>、<ruby>保存<rt>ほぞん</rt></ruby>のしかたなどについて、<ruby>問題<rt>もんだい</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "考了关于桃子的种类、历史、培育方法、营养、保存方法等问题。",
+   "en": "Questions were asked about peach varieties, history, how to grow them, nutrition, how to store them, and more.",
+   "t": [77.13, 87.45]
+  },
+  {
+   "ja": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>ごろに<ruby>発表<rt>はっぴょう</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "考试结果预定在12月中旬公布。",
+   "en": "The exam results are scheduled to be announced in mid-December.",
+   "t": [88.15, 95.37]
+  },
+  {
+   "ja": "<ruby>県<rt>けん</rt></ruby>は、<ruby>桃<rt>もも</rt></ruby>ソムリエに、<ruby>桃<rt>もも</rt></ruby>のおいしさを<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>えてほしいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "县里希望桃子侍酒师们把桃子的美味传达给更多的人。",
+   "en": "The prefecture hopes that peach sommeliers will tell many people about how delicious peaches are.",
+   "t": [96.07, 105.46]
+  }
+ ]
+}

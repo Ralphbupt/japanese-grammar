@@ -1,0 +1,79 @@
+{
+ "id": "ep289",
+ "lv": "N5-N4",
+ "date": "2026-11-17",
+ "title": "新幹線「のぞみ」、3連休は全部の席が指定席に",
+ "zh": "新干线“希望号”三连休期间全部改为对号座",
+ "en": "All Nozomi bullet train seats reserved-only this long weekend",
+ "words": [
+  ["指定席", "していせき", "对号座，指定座位", "reserved seat"],
+  ["連休", "れんきゅう", "连休，连续假期", "consecutive holidays; long weekend"],
+  ["期間", "きかん", "期间", "period; term"],
+  ["自由席", "じゆうせき", "自由席，非对号座", "unreserved seat"],
+  ["切符", "きっぷ", "车票，票", "ticket"],
+  ["通路", "つうろ", "过道，通道", "aisle; passage"],
+  ["年末年始", "ねんまつねんし", "年末年初", "year-end and New Year holidays"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>と<ruby>山陽新幹線<rt>さんようしんかんせん</rt></ruby>の「のぞみ」は、<ruby>今週末<rt>こんしゅうまつ</rt></ruby>の3<ruby>連休<rt>れんきゅう</rt></ruby>、<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>席<rt>せき</rt></ruby>が<ruby>指定席<rt>していせき</rt></ruby>になります。",
+   "zh": "东海道新干线和山阳新干线的“希望号”，在本周末的三连休期间，所有座位都将改为对号座。",
+   "en": "On the Tokaido and Sanyo Shinkansen, all seats on Nozomi trains will be reserved this coming three-day weekend.",
+   "t": [13.69, 26.46]
+  },
+  {
+   "ja": "<ruby>期間<rt>きかん</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>から23<ruby>日<rt>にち</rt></ruby>までの<ruby>3日間<rt>みっかかん</rt></ruby>です。",
+   "zh": "时间是11月21日到23日这3天。",
+   "en": "The period is the 3 days from November 21st to the 23rd.",
+   "t": [27.16, 35.25]
+  },
+  {
+   "ja": "23<ruby>日<rt>にち</rt></ruby>は「<ruby>勤労感謝<rt>きんろうかんしゃ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」で、<ruby>休<rt>やす</rt></ruby>みの<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "23日是“勤劳感谢日”，是假日。",
+   "en": "The 23rd is Labor Thanksgiving Day, a holiday.",
+   "t": [35.95, 42.93]
+  },
+  {
+   "ja": "いつもは、「のぞみ」の1<ruby>号車<rt>ごうしゃ</rt></ruby>と2<ruby>号車<rt>ごうしゃ</rt></ruby>は<ruby>自由席<rt>じゆうせき</rt></ruby>です。",
+   "zh": "平时，“希望号”的1号车厢和2号车厢是自由席。",
+   "en": "Usually, cars 1 and 2 of Nozomi trains have unreserved seats.",
+   "t": [43.63, 50.23]
+  },
+  {
+   "ja": "でも、この<ruby>3日間<rt>みっかかん</rt></ruby>は、<ruby>自由席<rt>じゆうせき</rt></ruby>がありません。",
+   "zh": "但是，这3天没有自由席。",
+   "en": "But for these 3 days, there will be no unreserved seats.",
+   "t": [50.93, 56.98]
+  },
+  {
+   "ja": "<ruby>自由席<rt>じゆうせき</rt></ruby>の<ruby>切符<rt>きっぷ</rt></ruby>でも「のぞみ」に<ruby>乗<rt>の</rt></ruby>ることはできますが、<ruby>席<rt>せき</rt></ruby>に<ruby>座<rt>すわ</rt></ruby>ることはできません。",
+   "zh": "持自由席车票也可以乘坐“希望号”，但不能坐在座位上。",
+   "en": "You can still ride a Nozomi with an unreserved ticket, but you cannot sit in a seat.",
+   "t": [57.68, 66.66]
+  },
+  {
+   "ja": "ドアの<ruby>近<rt>ちか</rt></ruby>くや<ruby>通路<rt>つうろ</rt></ruby>に<ruby>立<rt>た</rt></ruby>って<ruby>乗<rt>の</rt></ruby>ります。",
+   "zh": "要站在车门附近或过道里乘车。",
+   "en": "You ride standing near the doors or in the aisle.",
+   "t": [67.36, 72.16]
+  },
+  {
+   "ja": "「ひかり」や「こだま」は、いつもと<ruby>同<rt>おな</rt></ruby>じで、<ruby>自由席<rt>じゆうせき</rt></ruby>があります。",
+   "zh": "“光号”和“回声号”和平时一样，有自由席。",
+   "en": "Hikari and Kodama trains have unreserved seats as usual.",
+   "t": [72.86, 80.44]
+  },
+  {
+   "ja": "<ruby>指定席<rt>していせき</rt></ruby>の<ruby>切符<rt>きっぷ</rt></ruby>は、<ruby>乗<rt>の</rt></ruby>る<ruby>日<rt>ひ</rt></ruby>の1か<ruby>月前<rt>げつまえ</rt></ruby>から<ruby>買<rt>か</rt></ruby>うことができます。",
+   "zh": "对号座车票从乘车日的1个月前开始可以购买。",
+   "en": "Reserved-seat tickets can be bought from 1 month before the day you ride.",
+   "t": [81.14, 88.53]
+  },
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>から1<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>までの<ruby>年末年始<rt>ねんまつねんし</rt></ruby>も、「のぞみ」は<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>席<rt>せき</rt></ruby>が<ruby>指定席<rt>していせき</rt></ruby>になります。",
+   "zh": "从12月25日到1月5日的年末年初期间，“希望号”也将全部为对号座。",
+   "en": "Over the year-end and New Year holidays, from December 25th to January 5th, all seats on Nozomi trains will also be reserved.",
+   "t": [89.23, 100.7]
+  }
+ ]
+}

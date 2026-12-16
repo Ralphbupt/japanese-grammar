@@ -1,0 +1,123 @@
+{
+ "id": "ep162",
+ "lv": "N4-N3",
+ "date": "2026-09-14",
+ "title": "沖縄県知事選、古謝玄太氏が初当選",
+ "zh": "冲绳县知事选举 古谢玄太首次当选",
+ "en": "Genta Koja wins first term as Okinawa governor",
+ "words": [
+  ["知事", "ちじ", "知事（都道府县长官）", "governor (of a prefecture)"],
+  ["選挙", "せんきょ", "选举", "election"],
+  ["新人", "しんじん", "新人，首次参选者", "newcomer; first-time candidate"],
+  ["官僚", "かんりょう", "官僚，政府官员", "bureaucrat"],
+  ["現職", "げんしょく", "现任（者）", "incumbent"],
+  ["破る", "やぶる", "打败，战胜", "to defeat"],
+  ["当選", "とうせん", "当选", "winning an election"],
+  ["出身", "しゅっしん", "出身，籍贯", "origin; hometown"],
+  ["推薦", "すいせん", "推荐，推举", "endorsement; recommendation"],
+  ["獲得", "かくとく", "获得", "winning; gaining"],
+  ["票", "ひょう", "票，选票", "vote"],
+  ["投票率", "とうひょうりつ", "投票率", "voter turnout"],
+  ["卒業", "そつぎょう", "毕业", "graduation"],
+  ["副市長", "ふくしちょう", "副市长", "deputy mayor"],
+  ["務める", "つとめる", "担任", "to serve as"],
+  ["立て直し", "たてなおし", "重建，重振", "rebuilding; turnaround"],
+  ["子育て支援", "こそだてしえん", "育儿支援", "childcare support"],
+  ["拡充", "かくじゅう", "扩充，充实", "expansion; enhancement"],
+  ["訴える", "うったえる", "呼吁，主张", "to appeal; to campaign on"],
+  ["産業", "さんぎょう", "产业", "industry"],
+  ["所得", "しょとく", "所得，收入", "income"],
+  ["基地", "きち", "（军事）基地", "military base"],
+  ["移設", "いせつ", "迁移，搬迁", "relocation (of a facility)"],
+  ["県政", "けんせい", "县政", "prefectural government"],
+  ["転換", "てんかん", "转变，转换", "shift; turnaround"],
+  ["復帰", "ふっき", "回归，复归", "return; reversion"],
+  ["注目", "ちゅうもく", "关注，瞩目", "attention"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>沖縄県<rt>おきなわけん</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>知事<rt>ちじ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶ<ruby>選挙<rt>せんきょ</rt></ruby>が、13<ruby>日<rt>にち</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "选举冲绳县新知事的选举于13日举行。",
+   "en": "An election to choose a new governor of Okinawa Prefecture was held on the 13th.",
+   "t": [19.77, 28.05]
+  },
+  {
+   "ja": "<ruby>新人<rt>しんじん</rt></ruby>で<ruby>元<rt>もと</rt></ruby><ruby>官僚<rt>かんりょう</rt></ruby>の<ruby>古謝<rt>こじゃ</rt></ruby><ruby>玄太<rt>げんた</rt></ruby>さんが、<ruby>現職<rt>げんしょく</rt></ruby>などを<ruby>破<rt>やぶ</rt></ruby>って、<ruby>初<rt>はじ</rt></ruby>めて<ruby>当選<rt>とうせん</rt></ruby>しました。",
+   "zh": "新人、前官僚古谢玄太击败现任知事等人，首次当选。",
+   "en": "Newcomer and former bureaucrat Genta Koja defeated the incumbent and others to win for the first time.",
+   "t": [28.75, 38.8]
+  },
+  {
+   "ja": "<ruby>古謝<rt>こじゃ</rt></ruby>さんは42<ruby>歳<rt>さい</rt></ruby>で、<ruby>那覇<rt>なは</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>出身<rt>しゅっしん</rt></ruby>です。",
+   "zh": "古谢先生42岁，出生于那霸市。",
+   "en": "Koja is 42 years old and from Naha City.",
+   "t": [39.5, 45.46]
+  },
+  {
+   "ja": "<ruby>自民党<rt>じみんとう</rt></ruby>や<ruby>日本<rt>にっぽん</rt></ruby><ruby>維新<rt>いしん</rt></ruby>の<ruby>会<rt>かい</rt></ruby>、<ruby>公明党<rt>こうめいとう</rt></ruby>など、6つの<ruby>党<rt>とう</rt></ruby>が<ruby>古謝<rt>こじゃ</rt></ruby>さんを<ruby>推薦<rt>すいせん</rt></ruby>しました。",
+   "zh": "自民党、日本维新会、公明党等6个政党推荐了古谢先生。",
+   "en": "Six parties, including the Liberal Democratic Party, Nippon Ishin no Kai, and Komeito, endorsed Koja.",
+   "t": [46.16, 56.04]
+  },
+  {
+   "ja": "<ruby>古謝<rt>こじゃ</rt></ruby>さんは、42<ruby>万<rt>まん</rt></ruby><ruby>票<rt>ひょう</rt></ruby>あまりを<ruby>獲得<rt>かくとく</rt></ruby>しました。",
+   "zh": "古谢先生获得了42万多张选票。",
+   "en": "Koja won just over 420,000 votes.",
+   "t": [56.74, 63.1]
+  },
+  {
+   "ja": "3<ruby>回目<rt>かいめ</rt></ruby>の<ruby>当選<rt>とうせん</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>した<ruby>現職<rt>げんしょく</rt></ruby>の<ruby>玉城<rt>たまき</rt></ruby>デニーさんとの<ruby>差<rt>さ</rt></ruby>は、<ruby>約<rt>やく</rt></ruby>14<ruby>万<rt>まん</rt></ruby>7000<ruby>票<rt>ひょう</rt></ruby>でした。",
+   "zh": "与力争第三次当选的现任知事玉城丹尼的差距约为14万7000票。",
+   "en": "The margin over incumbent Denny Tamaki, who was seeking a third term, was about 147,000 votes.",
+   "t": [63.8, 74.44]
+  },
+  {
+   "ja": "<ruby>投票率<rt>とうひょうりつ</rt></ruby>は61.57%で、<ruby>前回<rt>ぜんかい</rt></ruby>の<ruby>選挙<rt>せんきょ</rt></ruby>より3.65ポイント<ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "投票率为61.57%，比上次选举高出3.65个百分点。",
+   "en": "Voter turnout was 61.57%, 3.65 points higher than in the previous election.",
+   "t": [75.14, 86.2]
+  },
+  {
+   "ja": "<ruby>古謝<rt>こじゃ</rt></ruby>さんは、<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>したあと、<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>き、<ruby>那覇<rt>なは</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>副<rt>ふく</rt></ruby><ruby>市長<rt>しちょう</rt></ruby>も<ruby>務<rt>つと</rt></ruby>めました。",
+   "zh": "古谢先生从东京大学毕业后，在总务省工作，还担任过那霸市副市长。",
+   "en": "After graduating from the University of Tokyo, Koja worked at the Ministry of Internal Affairs and Communications and also served as deputy mayor of Naha City.",
+   "t": [86.9, 97.99]
+  },
+  {
+   "ja": "<ruby>選挙<rt>せんきょ</rt></ruby>で<ruby>古謝<rt>こじゃ</rt></ruby>さんは、<ruby>経済<rt>けいざい</rt></ruby>の<ruby>立<rt>た</rt></ruby>て<ruby>直<rt>なお</rt></ruby>しと、<ruby>子育<rt>こそだ</rt></ruby>て<ruby>支援<rt>しえん</rt></ruby>の<ruby>拡充<rt>かくじゅう</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>く<ruby>訴<rt>うった</rt></ruby>えました。",
+   "zh": "在选举中，古谢先生强烈主张重振经济和扩充育儿支援。",
+   "en": "In the election, Koja strongly called for rebuilding the economy and expanding support for raising children.",
+   "t": [98.69, 108.53]
+  },
+  {
+   "ja": "<ruby>観光<rt>かんこう</rt></ruby>や<ruby>医療<rt>いりょう</rt></ruby>などの<ruby>産業<rt>さんぎょう</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てて、<ruby>県民<rt>けんみん</rt></ruby>の<ruby>所得<rt>しょとく</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすと<ruby>約束<rt>やくそく</rt></ruby>しています。",
+   "zh": "他承诺发展旅游、医疗等产业，增加县民收入。",
+   "en": "He has promised to increase residents' incomes by developing industries such as tourism and medical care.",
+   "t": [109.23, 118.25]
+  },
+  {
+   "ja": "アメリカ<ruby>軍<rt>ぐん</rt></ruby>の<ruby>普天間<rt>ふてんま</rt></ruby><ruby>基地<rt>きち</rt></ruby>を<ruby>名護<rt>なご</rt></ruby><ruby>市<rt>し</rt></ruby><ruby>辺野古<rt>へのこ</rt></ruby>に<ruby>移設<rt>いせつ</rt></ruby>する<ruby>計画<rt>けいかく</rt></ruby>については、<ruby>認<rt>みと</rt></ruby>める<ruby>考<rt>かんが</rt></ruby>えです。",
+   "zh": "关于将美军普天间基地迁至名护市边野古的计划，他持认可态度。",
+   "en": "He intends to accept the plan to relocate the U.S. military's Futenma base to Henoko in Nago City.",
+   "t": [118.95, 128.62]
+  },
+  {
+   "ja": "<ruby>移設<rt>いせつ</rt></ruby>に<ruby>反対<rt>はんたい</rt></ruby>してきた<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>県政<rt>けんせい</rt></ruby>は、12<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>大<rt>おお</rt></ruby>きく<ruby>転換<rt>てんかん</rt></ruby>することになります。",
+   "zh": "一直反对搬迁的冲绳县政，时隔12年将发生重大转变。",
+   "en": "This will be a major shift for Okinawa's prefectural government, which had opposed the relocation, for the first time in 12 years.",
+   "t": [129.32, 139.36]
+  },
+  {
+   "ja": "<ruby>古謝<rt>こじゃ</rt></ruby>さんは、1972<ruby>年<rt>ねん</rt></ruby>に<ruby>沖縄<rt>おきなわ</rt></ruby>が<ruby>日本<rt>にほん</rt></ruby>に<ruby>復帰<rt>ふっき</rt></ruby>したあとに<ruby>生<rt>う</rt></ruby>まれた、<ruby>初<rt>はじ</rt></ruby>めての<ruby>知事<rt>ちじ</rt></ruby>です。",
+   "zh": "古谢先生是1972年冲绳回归日本之后出生的第一位知事。",
+   "en": "Koja is the first governor born after Okinawa's return to Japan in 1972.",
+   "t": [140.06, 150.88]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>知事<rt>ちじ</rt></ruby>のもとで、<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>経済<rt>けいざい</rt></ruby>や<ruby>基地<rt>きち</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>がどう<ruby>動<rt>うご</rt></ruby>くのか、<ruby>注目<rt>ちゅうもく</rt></ruby>されます。",
+   "zh": "在新知事的领导下，冲绳的经济和基地问题将如何发展，备受关注。",
+   "en": "Attention will be on how Okinawa's economy and base issues develop under the new governor.",
+   "t": [151.58, 161.42]
+  }
+ ]
+}

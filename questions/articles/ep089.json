@@ -1,0 +1,112 @@
+{
+ "id": "ep089",
+ "lv": "N4-N3",
+ "date": "2026-07-30",
+ "title": "熊本県で震度7の大地震、避難生活が続く",
+ "zh": "熊本县发生震度7强震 避难生活仍在持续",
+ "en": "Intensity-7 quake hits Kumamoto, evacuations continue",
+ "words": [
+  ["観測", "かんそく", "观测", "observation; recording (of data)"],
+  ["震源", "しんげん", "震源", "epicenter; hypocenter"],
+  ["揺れ", "ゆれ", "摇晃；震动", "shaking; tremor"],
+  ["亡くなる", "なくなる", "去世", "to pass away"],
+  ["余震", "よしん", "余震", "aftershock"],
+  ["避難", "ひなん", "避难", "evacuation"],
+  ["避難所", "ひなんじょ", "避难所", "evacuation shelter"],
+  ["断水", "だんすい", "停水", "water outage; water supply cut"],
+  ["停電", "ていでん", "停电", "power outage"],
+  ["復旧", "ふっきゅう", "修复；恢复", "restoration; recovery (of services)"],
+  ["見合わせる", "みあわせる", "暂停；停运", "to suspend; to hold off"],
+  ["熱中症", "ねっちゅうしょう", "中暑", "heatstroke"],
+  ["対策", "たいさく", "对策；措施", "countermeasure; measures"],
+  ["設置", "せっち", "设置；安装", "installation; setting up"],
+  ["支援", "しえん", "支援", "support; aid"],
+  ["呼びかける", "よびかける", "呼吁", "to call on; to urge"]
+ ],
+ "s": [
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>4<ruby>時<rt>じ</rt></ruby>27<ruby>分<rt>ふん</rt></ruby>ごろ、<ruby>熊本県<rt>くまもとけん</rt></ruby>で、マグニチュード7.1の<ruby>大<rt>おお</rt></ruby>きな<ruby>地震<rt>じしん</rt></ruby>がありました。<ruby>宇城<rt>うき</rt></ruby><ruby>市<rt>し</rt></ruby>と<ruby>氷川<rt>ひかわ</rt></ruby><ruby>町<rt>ちょう</rt></ruby>では、<ruby>震度<rt>しんど</rt></ruby>7の<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>い<ruby>揺<rt>ゆ</rt></ruby>れを<ruby>観測<rt>かんそく</rt></ruby>しました。",
+   "zh": "7月28日下午4点27分左右，熊本县发生了7.1级大地震。宇城市和冰川町观测到震度7的极强摇晃。",
+   "en": "At around 4:27 p.m. on July 28, a large magnitude 7.1 earthquake struck Kumamoto Prefecture. In Uki City and Hikawa Town, very strong shaking of seismic intensity 7 was observed.",
+   "t": [25.26, 46.17]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によりますと、<ruby>震源<rt>しんげん</rt></ruby>は<ruby>熊本県<rt>くまもとけん</rt></ruby>の<ruby>熊本<rt>くまもと</rt></ruby><ruby>地方<rt>ちほう</rt></ruby>で、<ruby>深<rt>ふか</rt></ruby>さはおよそ10キロでした。<ruby>八代<rt>やつしろ</rt></ruby><ruby>市<rt>し</rt></ruby>や<ruby>宇土<rt>うと</rt></ruby><ruby>市<rt>し</rt></ruby>などでも、<ruby>震度<rt>しんど</rt></ruby>6<ruby>強<rt>きょう</rt></ruby>の<ruby>強<rt>つよ</rt></ruby>い<ruby>揺<rt>ゆ</rt></ruby>れがありました。",
+   "zh": "据气象厅消息，震源位于熊本县熊本地方，深度约10公里。八代市和宇土市等地也出现了震度6强的强烈摇晃。",
+   "en": "According to the Japan Meteorological Agency, the epicenter was in the Kumamoto area of Kumamoto Prefecture, at a depth of about 10 kilometers. Strong shaking of upper 6 was also recorded in Yatsushiro City, Uto City, and other places.",
+   "t": [46.87, 64.82]
+  },
+  {
+   "ja": "この<ruby>地震<rt>じしん</rt></ruby>で、<ruby>建物<rt>たてもの</rt></ruby>が<ruby>壊<rt>こわ</rt></ruby>れたり、<ruby>家具<rt>かぐ</rt></ruby>が<ruby>倒<rt>たお</rt></ruby>れたりして、これまでに34<ruby>人<rt>にん</rt></ruby>が<ruby>亡<rt>な</rt></ruby>くなりました。けがをした<ruby>人<rt>ひと</rt></ruby>も<ruby>大勢<rt>おおぜい</rt></ruby>います。",
+   "zh": "这次地震造成建筑物损坏、家具倒塌，目前已有34人遇难，还有许多人受伤。",
+   "en": "In this earthquake, buildings collapsed and furniture fell over, and 34 people have died so far. Many people were also injured.",
+   "t": [65.52, 80.26]
+  },
+  {
+   "ja": "<ruby>亡<rt>な</rt></ruby>くなった<ruby>人<rt>ひと</rt></ruby>は、<ruby>八代<rt>やつしろ</rt></ruby><ruby>市<rt>し</rt></ruby>で11<ruby>人<rt>にん</rt></ruby>、<ruby>嘉<rt>か</rt></ruby><ruby>島<rt>しま</rt></ruby><ruby>町<rt>まち</rt></ruby>で7<ruby>人<rt>にん</rt></ruby>、<ruby>氷川<rt>ひかわ</rt></ruby><ruby>町<rt>ちょう</rt></ruby>で4<ruby>人<rt>にん</rt></ruby>などとなっています。",
+   "zh": "遇难者中，八代市11人，嘉岛町7人，冰川町4人。",
+   "en": "Among those who died, 11 were in Yatsushiro City, 7 in Kashima Town, and 4 in Hikawa Town, among other places.",
+   "t": [80.96, 91.92]
+  },
+  {
+   "ja": "<ruby>地震<rt>じしん</rt></ruby>のあとも<ruby>揺<rt>ゆ</rt></ruby>れが<ruby>続<rt>つづ</rt></ruby>いていて、<ruby>震度<rt>しんど</rt></ruby>1<ruby>以上<rt>いじょう</rt></ruby>の<ruby>余震<rt>よしん</rt></ruby>は、これまでに270<ruby>回<rt>かい</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "地震之后摇晃仍在继续，震度1以上的余震已超过270次。",
+   "en": "The shaking has continued since the earthquake, and aftershocks of intensity 1 or higher have exceeded 270 so far.",
+   "t": [92.62, 103.52]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>も、およそ9500<ruby>人<rt>にん</rt></ruby>が、<ruby>県内<rt>けんない</rt></ruby>の400か<ruby>所<rt>しょ</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>避難所<rt>ひなんじょ</rt></ruby>で、<ruby>避難<rt>ひなん</rt></ruby><ruby>生活<rt>せいかつ</rt></ruby>を<ruby>送<rt>おく</rt></ruby>っています。",
+   "zh": "现在仍有约9500人在县内400多处避难所过着避难生活。",
+   "en": "About 9,500 people are still living in more than 400 evacuation shelters in the prefecture.",
+   "t": [104.22, 115.48]
+  },
+  {
+   "ja": "<ruby>水道<rt>すいどう</rt></ruby>や<ruby>電気<rt>でんき</rt></ruby>にも<ruby>大<rt>おお</rt></ruby>きな<ruby>被害<rt>ひがい</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。<ruby>少<rt>すく</rt></ruby>なくともおよそ8<ruby>万<rt>まん</rt></ruby><ruby>戸<rt>こ</rt></ruby>で<ruby>断水<rt>だんすい</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>き、およそ1<ruby>万<rt>まん</rt></ruby>2000<ruby>戸<rt>こ</rt></ruby>で<ruby>停電<rt>ていでん</rt></ruby>しています。",
+   "zh": "供水和供电也遭受重大损失。至少约8万户停水，约1万2000户停电。",
+   "en": "Water and electricity have also suffered major damage. Water is still cut off for at least about 80,000 households, and about 12,000 households are without power.",
+   "t": [116.18, 130.94]
+  },
+  {
+   "ja": "<ruby>電気<rt>でんき</rt></ruby>は、31<ruby>日<rt>にち</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>までに<ruby>復旧<rt>ふっきゅう</rt></ruby>する<ruby>見込<rt>みこ</rt></ruby>みですが、<ruby>水道<rt>すいどう</rt></ruby>の<ruby>復旧<rt>ふっきゅう</rt></ruby>には、まだ<ruby>時間<rt>じかん</rt></ruby>がかかりそうです。",
+   "zh": "电力预计在31日傍晚前恢复，但供水的恢复还需要时间。",
+   "en": "Electricity is expected to be restored by the evening of the 31st, but restoring the water supply seems likely to take more time.",
+   "t": [131.64, 143.85]
+  },
+  {
+   "ja": "<ruby>交通<rt>こうつう</rt></ruby>にも<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。<ruby>九州新幹線<rt>きゅうしゅうしんかんせん</rt></ruby>は、レールが<ruby>折<rt>お</rt></ruby>れるなど、200か<ruby>所<rt>しょ</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>で<ruby>被害<rt>ひがい</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかり、<ruby>運転<rt>うんてん</rt></ruby>を<ruby>見合<rt>みあ</rt></ruby>わせています。",
+   "zh": "交通也受到影响。九州新干线发现钢轨断裂等200多处损坏，目前停运。",
+   "en": "Transportation has also been affected. The Kyushu Shinkansen has found damage in more than 200 places, including broken rails, and has suspended service.",
+   "t": [144.55, 159.89]
+  },
+  {
+   "ja": "<ruby>熊本県<rt>くまもとけん</rt></ruby>では、<ruby>連日<rt>れんじつ</rt></ruby>、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が35<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>になる、<ruby>厳<rt>きび</rt></ruby>しい<ruby>暑<rt>あつ</rt></ruby>さが<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "熊本县连日来最高气温超过35度，酷暑持续。",
+   "en": "In Kumamoto Prefecture, severe heat continues day after day, with high temperatures of 35 degrees or more.",
+   "t": [160.59, 171.46]
+  },
+  {
+   "ja": "このため、<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>避難所<rt>ひなんじょ</rt></ruby>に<ruby>簡易型<rt>かんいがた</rt></ruby>のクーラーを<ruby>設置<rt>せっち</rt></ruby>するなど、<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐための<ruby>対策<rt>たいさく</rt></ruby>を<ruby>急<rt>いそ</rt></ruby>いでいます。",
+   "zh": "因此，政府正抓紧采取防暑措施，比如在避难所安装简易空调。",
+   "en": "Because of this, the government is hurrying to take measures to prevent heatstroke, such as installing portable air conditioners in evacuation shelters.",
+   "t": [172.16, 184.5]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>熊本県<rt>くまもとけん</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>に<ruby>現地<rt>げんち</rt></ruby><ruby>対策<rt>たいさく</rt></ruby><ruby>本部<rt>ほんぶ</rt></ruby>を<ruby>設置<rt>せっち</rt></ruby>して、<ruby>救助<rt>きゅうじょ</rt></ruby>や<ruby>支援<rt>しえん</rt></ruby>に<ruby>全力<rt>ぜんりょく</rt></ruby>で<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>むとしています。",
+   "zh": "政府在熊本县厅设立了当地对策本部，表示将全力开展救援和支援。",
+   "en": "The government has set up a local emergency headquarters at the Kumamoto Prefectural Government office and says it will do everything it can for rescue and support.",
+   "t": [185.2, 196.76]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>今後<rt>こんご</rt></ruby>1<ruby>週間<rt>しゅうかん</rt></ruby>ほどは、<ruby>同<rt>おな</rt></ruby>じくらいの<ruby>強<rt>つよ</rt></ruby>い<ruby>地震<rt>じしん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きるおそれがあるとして、<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象厅呼吁注意，今后一周左右仍可能发生同等强度的地震。",
+   "en": "The Japan Meteorological Agency is calling for caution, saying an equally strong earthquake could occur over about the next week.",
+   "t": [197.46, 209.85]
+  },
+  {
+   "ja": "<ruby>暑<rt>あつ</rt></ruby>さの<ruby>中<rt>なか</rt></ruby>での<ruby>避難<rt>ひなん</rt></ruby><ruby>生活<rt>せいかつ</rt></ruby>が<ruby>長<rt>なが</rt></ruby>くなっていて、<ruby>一日<rt>いちにち</rt></ruby>も<ruby>早<rt>はや</rt></ruby>い<ruby>復旧<rt>ふっきゅう</rt></ruby>が<ruby>求<rt>もと</rt></ruby>められています。",
+   "zh": "酷暑中的避难生活正在变长，人们期盼早日恢复。",
+   "en": "Life in evacuation shelters in the heat is getting longer, and a recovery as soon as possible is needed.",
+   "t": [210.55, 220.12]
+  }
+ ]
+}

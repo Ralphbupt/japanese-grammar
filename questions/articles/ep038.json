@@ -1,0 +1,92 @@
+{
+ "id": "ep038",
+ "lv": "N4-N3",
+ "date": "2026-06-30",
+ "title": "日本がワールドカップでブラジルに逆転負け、近鉄京都線が全線再開、九州南部で激しい雨のおそれ",
+ "zh": "日本世界杯遭巴西逆转、近铁京都线全线恢复、九州南部或有暴雨",
+ "en": "Brazil come back to beat Japan, Kintetsu line reopens, rain in Kyushu",
+ "words": [
+  ["逆転", "ぎゃくてん", "逆转", "reversal; turnaround (of a score)"],
+  ["敗退する", "はいたいする", "败退；被淘汰", "to be eliminated; to lose and drop out"],
+  ["先制点", "せんせいてん", "首个进球；先得分", "the opening goal; the first point"],
+  ["再開する", "さいかいする", "重新开始；恢复", "to resume; to restart"],
+  ["全線", "ぜんせん", "全线", "the entire (rail) line"],
+  ["梅雨前線", "ばいうぜんせん", "梅雨锋面", "the rainy-season front"],
+  ["激しい", "はげしい", "激烈的；猛烈的", "intense; violent; heavy"],
+  ["警戒する", "けいかいする", "警戒；防范", "to be on guard; to watch out for"]
+ ],
+ "s": [
+  {
+   "ja": "サッカーのワールドカップで、<ruby>日本代表<rt>にほんだいひょう</rt></ruby>がブラジルに<ruby>負<rt>ま</rt></ruby>けました。",
+   "zh": "在足球世界杯上，日本国家队输给了巴西。",
+   "en": "At the soccer World Cup, Japan's national team lost to Brazil.",
+   "t": [21.78, 28.17]
+  },
+  {
+   "ja": "<ruby>日本時間<rt>にほんじかん</rt></ruby>の30<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>はブラジルと<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントの1<ruby>回戦<rt>かいせん</rt></ruby>を<ruby>戦<rt>たたか</rt></ruby>いました。",
+   "zh": "日本时间30日早上，日本与巴西进行了淘汰赛第1轮。",
+   "en": "On the morning of the 30th Japan time, Japan played Brazil in the first round of the knockout stage.",
+   "t": [28.87, 38.54]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>は1<ruby>対<rt>つい</rt></ruby>2で、<ruby>日本<rt>にほん</rt></ruby>が<ruby>逆転負<rt>ぎゃくてんま</rt></ruby>けしました。",
+   "zh": "比赛1比2，日本被逆转输掉了。",
+   "en": "The game ended 1 to 2, with Japan losing after giving up the lead.",
+   "t": [39.24, 44.98]
+  },
+  {
+   "ja": "<ruby>前半<rt>ぜんはん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>佐野<rt>さの</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>先制点<rt>せんせいてん</rt></ruby>を<ruby>決<rt>き</rt></ruby>めて、1<ruby>対<rt>つい</rt></ruby>0とリードしました。",
+   "zh": "上半场，日本的佐野球员打进首球，以1比0领先。",
+   "en": "In the first half, Japan's Sano scored the opening goal, giving Japan a 1–0 lead.",
+   "t": [45.68, 54.05]
+  },
+  {
+   "ja": "しかし<ruby>後半<rt>こうはん</rt></ruby>に<ruby>追<rt>お</rt></ruby>いつかれ、<ruby>最後<rt>さいご</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>に2<ruby>点目<rt>てんめ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れられました。",
+   "zh": "但下半场被追平，在最后时刻被攻入第2球。",
+   "en": "But in the second half, Brazil equalized and scored a second goal in the final minutes.",
+   "t": [54.75, 62.07]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は3<ruby>大会<rt>たいかい</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントに<ruby>進<rt>すす</rt></ruby>みましたが、ベスト16には<ruby>届<rt>とど</rt></ruby>きませんでした。",
+   "zh": "日本连续3届晋级淘汰赛，但未能进入16强。",
+   "en": "Japan reached the knockout stage for the third tournament in a row, but did not make it to the round of 16.",
+   "t": [62.77, 72.56]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>のニュースです。<ruby>近鉄京都線<rt>きんてつきょうとせん</rt></ruby>が、<ruby>全線<rt>ぜんせん</rt></ruby>で<ruby>運転<rt>うんてん</rt></ruby>を<ruby>再開<rt>さいかい</rt></ruby>しました。",
+   "zh": "下一条新闻。近铁京都线全线恢复运行。",
+   "en": "Next news. The Kintetsu Kyoto Line has resumed service on the entire line.",
+   "t": [73.26, 82.02]
+  },
+  {
+   "ja": "きのうの<ruby>脱線事故<rt>だっせんじこ</rt></ruby>のあと、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>区間<rt>くかん</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まっていました。",
+   "zh": "昨天的脱轨事故之后，部分区间的电车一直停运。",
+   "en": "After yesterday's derailment, trains had been stopped on some sections.",
+   "t": [82.72, 89.71]
+  },
+  {
+   "ja": "30<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>近鉄<rt>きんてつ</rt></ruby>は<ruby>点検<rt>てんけん</rt></ruby>を<ruby>終<rt>お</rt></ruby>えて、<ruby>全線<rt>ぜんせん</rt></ruby>で<ruby>運転<rt>うんてん</rt></ruby>を<ruby>再開<rt>さいかい</rt></ruby>しました。",
+   "zh": "30日早上，近铁完成检查后，全线恢复运行。",
+   "en": "On the morning of the 30th, Kintetsu finished its inspections and resumed service on the entire line.",
+   "t": [90.41, 99.14]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>のニュースです。<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>で、<ruby>激<rt>はげ</rt></ruby>しい<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るおそれがあります。",
+   "zh": "最后一条新闻。九州南部可能会下猛烈的雨。",
+   "en": "Last news. There is a risk of torrential rain in southern Kyushu.",
+   "t": [99.84, 108.6]
+  },
+  {
+   "ja": "<ruby>梅雨前線<rt>ばいうぜんせん</rt></ruby>が<ruby>北<rt>きた</rt></ruby>へ<ruby>動<rt>うご</rt></ruby>いていて、<ruby>九州<rt>きゅうしゅう</rt></ruby><ruby>南部<rt>なんぶ</rt></ruby>に<ruby>湿<rt>しめ</rt></ruby>った<ruby>空気<rt>くうき</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れ<ruby>込<rt>こ</rt></ruby>んでいます。",
+   "zh": "梅雨锋正在向北移动，潮湿的空气正流入九州南部。",
+   "en": "The rainy season front is moving north, and humid air is flowing into southern Kyushu.",
+   "t": [109.3, 117.54]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>土砂<rt>どしゃ</rt></ruby><ruby>災害<rt>さいがい</rt></ruby>に<ruby>警戒<rt>けいかい</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象厅呼吁警惕泥石流灾害。",
+   "en": "The Japan Meteorological Agency is calling on people to be on alert for landslides.",
+   "t": [118.24, 124.67]
+  }
+ ]
+}

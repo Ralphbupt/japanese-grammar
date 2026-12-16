@@ -1,0 +1,209 @@
+{
+ "id": "nh017",
+ "lv": "N3-N2",
+ "date": "2026-11-22",
+ "title": "首里城の正殿、火事から7年で元の姿に　入場料は1000円に",
+ "zh": "首里城正殿火灾7年后复原，门票涨至1000日元",
+ "en": "Shuri Castle's main hall is rebuilt 7 years after the fire, and entry rises to 1,000 yen",
+ "words": [
+  ["復元", "ふくげん", "复原", "restoration (to original form)"],
+  ["焼ける", "やける", "烧毁，被烧", "to burn (down)"],
+  ["正午", "しょうご", "正午，中午12点", "noon"],
+  ["原因", "げんいん", "原因", "cause"],
+  ["寄付", "きふ", "捐款，捐赠", "donation"],
+  ["前もって", "まえもって", "提前，事先", "in advance"],
+  ["象徴", "しょうちょう", "象征", "symbol"],
+  ["設備", "せつび", "设备，设施", "equipment, facilities"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "首里城の正殿が焼けた火事は、何年に起きましたか。",
+   "2019年に起きました。"
+  ],
+  [
+   "新しい正殿には、火事を防ぐために何がつけられましたか。",
+   "スプリンクラーや、火や煙を見つけるセンサーがつけられました。"
+  ],
+  [
+   "公開のあと、大人の入場料はいくらになりますか。",
+   "1000円になります（今までは400円でした）。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "7<ruby>年前<rt>ねんまえ</rt></ruby>の<ruby>火事<rt>かじ</rt></ruby>で<ruby>焼<rt>や</rt></ruby>けた<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>首里城<rt>しゅりじょう</rt></ruby>の<ruby>正殿<rt>せいでん</rt></ruby>が、<ruby>元<rt>もと</rt></ruby>の<ruby>姿<rt>すがた</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>りました。",
+   "zh": "7年前在火灾中烧毁的冲绳首里城正殿，恢复了原来的样子。",
+   "en": "The main hall of Okinawa's Shuri Castle, which burned down in a fire seven years ago, has been restored to its original form.",
+   "t": [16.76, 22.96]
+  },
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>22<ruby>日<rt>にち</rt></ruby>、<ruby>国<rt>くに</rt></ruby>が<ruby>完成<rt>かんせい</rt></ruby>を<ruby>祝<rt>いわ</rt></ruby>う<ruby>式<rt>しき</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>き、<ruby>明日<rt>あした</rt></ruby>23<ruby>日<rt>にち</rt></ruby>の<ruby>正午<rt>しょうご</rt></ruby>から、<ruby>一般<rt>いっぱん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>も<ruby>見<rt>み</rt></ruby>られるようになります。",
+   "zh": "今天22日，国家举行庆祝竣工的仪式，从明天23日中午起，普通民众也可以参观。",
+   "en": "Today, the 22nd, the national government holds a ceremony to celebrate its completion, and from noon tomorrow, the 23rd, the public will be able to see it.",
+   "t": [23.96, 33.36]
+  },
+  {
+   "ja": "<ruby>首里城<rt>しゅりじょう</rt></ruby>は<ruby>那覇<rt>なは</rt></ruby><ruby>市<rt>し</rt></ruby>にあって、<ruby>昔<rt>むかし</rt></ruby>の<ruby>琉球<rt>りゅうきゅう</rt></ruby><ruby>王国<rt>おうこく</rt></ruby>の<ruby>中心<rt>ちゅうしん</rt></ruby>だった<ruby>城<rt>しろ</rt></ruby>です。",
+   "zh": "首里城位于那霸市，是过去琉球王国的中心之城。",
+   "en": "Shuri Castle is in Naha City and was the center of the former Ryukyu Kingdom.",
+   "t": [34.06, 38.76]
+  },
+  {
+   "ja": "<ruby>首里城<rt>しゅりじょう</rt></ruby>は、14<ruby>世紀<rt>せいき</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろに<ruby>建<rt>た</rt></ruby>てられたと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说首里城建于14世纪末左右。",
+   "en": "Shuri Castle is said to have been built around the end of the 14th century.",
+   "t": [39.26, 43.26]
+  },
+  {
+   "ja": "2019<ruby>年<rt>ねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>の<ruby>朝早<rt>あさはや</rt></ruby>く、<ruby>火事<rt>かじ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きて、<ruby>正殿<rt>せいでん</rt></ruby>など<ruby>多<rt>おお</rt></ruby>くの<ruby>建物<rt>たてもの</rt></ruby>が<ruby>焼<rt>や</rt></ruby>けました。",
+   "zh": "2019年10月31日清晨发生火灾，正殿等许多建筑被烧毁。",
+   "en": "Early in the morning on October 31, 2019, a fire broke out, and many buildings, including the main hall, burned down.",
+   "t": [43.96, 51.86]
+  },
+  {
+   "ja": "<ruby>火事<rt>かじ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>分<rt>わ</rt></ruby>かっていません。",
+   "zh": "火灾原因尚不清楚。",
+   "en": "The cause of the fire is not known.",
+   "t": [52.46, 54.16]
+  },
+  {
+   "ja": "<ruby>工事<rt>こうじ</rt></ruby>は2022<ruby>年<rt>ねん</rt></ruby>11<ruby>月<rt>がつ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まり、<ruby>昔<rt>むかし</rt></ruby>からの<ruby>木<rt>き</rt></ruby>の<ruby>建物<rt>たてもの</rt></ruby>の<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>で<ruby>進<rt>すす</rt></ruby>められました。",
+   "zh": "工程于2022年11月开工，用传统的木结构建筑方法进行。",
+   "en": "Construction began in November 2022 and was carried out using traditional methods for wooden buildings.",
+   "t": [54.76, 62.06]
+  },
+  {
+   "ja": "<ruby>正殿<rt>せいでん</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>にかかるお<ruby>金<rt>かね</rt></ruby>は、<ruby>計画<rt>けいかく</rt></ruby>で<ruby>約<rt>やく</rt></ruby>120<ruby>億円<rt>おくえん</rt></ruby>です。",
+   "zh": "正殿工程的费用，按计划约为120亿日元。",
+   "en": "The cost of the main hall work is about 12 billion yen, according to the plan.",
+   "t": [62.76, 67.56]
+  },
+  {
+   "ja": "<ruby>国内<rt>こくない</rt></ruby>や<ruby>海外<rt>かいがい</rt></ruby>から、60<ruby>億円<rt>おくえん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>える<ruby>寄付<rt>きふ</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "来自国内外的捐款超过了60亿日元。",
+   "en": "Donations of more than 6 billion yen came in from Japan and overseas.",
+   "t": [68.06, 72.16]
+  },
+  {
+   "ja": "<ruby>寄付<rt>きふ</rt></ruby>は、<ruby>赤<rt>あか</rt></ruby>い<ruby>瓦<rt>かわら</rt></ruby>や、<ruby>大<rt>おお</rt></ruby>きな<ruby>龍<rt>りゅう</rt></ruby>の<ruby>柱<rt>はしら</rt></ruby>などに<ruby>使<rt>つか</rt></ruby>われました。",
+   "zh": "捐款被用于红瓦和巨大的龙柱等。",
+   "en": "The donations were used for things like the red roof tiles and the large dragon pillars.",
+   "t": [72.76, 77.06]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>正殿<rt>せいでん</rt></ruby>には、スプリンクラーや、<ruby>火<rt>ひ</rt></ruby>や<ruby>煙<rt>けむり</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけるセンサーがつけられました。",
+   "zh": "新的正殿安装了洒水器以及探测火焰和烟雾的传感器。",
+   "en": "The new main hall has been fitted with sprinklers and sensors that detect fire and smoke.",
+   "t": [77.66, 83.16]
+  },
+  {
+   "ja": "<ruby>公開<rt>こうかい</rt></ruby>にあわせて、<ruby>入場料<rt>にゅうじょうりょう</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "配合开放，门票价格将上涨。",
+   "en": "With the opening, the admission fee is going up.",
+   "t": [83.76, 86.26]
+  },
+  {
+   "ja": "<ruby>大人<rt>おとな</rt></ruby>は400<ruby>円<rt>えん</rt></ruby>から1000<ruby>円<rt>えん</rt></ruby>に、<ruby>高校生<rt>こうこうせい</rt></ruby>は300<ruby>円<rt>えん</rt></ruby>から760<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "成人从400日元涨到1000日元，高中生从300日元涨到760日元。",
+   "en": "Adults will pay 1,000 yen instead of 400, and high school students 760 yen instead of 300.",
+   "t": [86.86, 93.76]
+  },
+  {
+   "ja": "<ruby>正殿<rt>せいでん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>見<rt>み</rt></ruby>るには、<ruby>時間<rt>じかん</rt></ruby>を<ruby>決<rt>き</rt></ruby>めて、<ruby>前<rt>まえ</rt></ruby>もって<ruby>予約<rt>よやく</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>があります。",
+   "zh": "要参观正殿内部，需要选定时间并提前预约。",
+   "en": "To see inside the main hall, you need to choose a time and book in advance.",
+   "t": [94.36, 99.06]
+  },
+  {
+   "ja": "<ruby>首里城<rt>しゅりじょう</rt></ruby>では、これからも、ほかの<ruby>建物<rt>たてもの</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "首里城今后还将继续其他建筑的工程。",
+   "en": "At Shuri Castle, work on other buildings will continue.",
+   "t": [99.56, 103.16]
+  },
+  {
+   "ja": "<ruby>首里城<rt>しゅりじょう</rt></ruby>は、<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>にとって、とても<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>です。",
+   "zh": "首里城对冲绳人来说是非常重要的地方。",
+   "en": "Shuri Castle is a very important place for the people of Okinawa.",
+   "t": [105.34, 109.24]
+  },
+  {
+   "ja": "<ruby>琉球<rt>りゅうきゅう</rt></ruby><ruby>王国<rt>おうこく</rt></ruby>の<ruby>時代<rt>じだい</rt></ruby>には、およそ450<ruby>年<rt>ねん</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>政治<rt>せいじ</rt></ruby>や<ruby>文化<rt>ぶんか</rt></ruby>の<ruby>中心<rt>ちゅうしん</rt></ruby>でした。<ruby>中国<rt>ちゅうごく</rt></ruby>と<ruby>日本<rt>にっぽん</rt></ruby>の<ruby>建物<rt>たてもの</rt></ruby>のスタイルがまざった、めずらしい<ruby>城<rt>しろ</rt></ruby>です。",
+   "zh": "在琉球王国时代，大约450年间，它是政治和文化的中心。这是一座融合了中国和日本建筑风格的少见的城。",
+   "en": "In the days of the Ryukyu Kingdom, it was the center of politics and culture for about 450 years. It is an unusual castle that mixes Chinese and Japanese building styles.",
+   "t": [110.34, 120.74]
+  },
+  {
+   "ja": "<ruby>実<rt>じつ</rt></ruby>は、<ruby>首里城<rt>しゅりじょう</rt></ruby>が<ruby>焼<rt>や</rt></ruby>けたのは、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてではありません。",
+   "zh": "其实，首里城被烧毁，这次并不是第一次。",
+   "en": "In fact, this was not the first time Shuri Castle burned down.",
+   "t": [121.64, 125.24]
+  },
+  {
+   "ja": "<ruby>戦争<rt>せんそう</rt></ruby>のときにも<ruby>焼<rt>や</rt></ruby>けてしまい、1992<ruby>年<rt>ねん</rt></ruby>に、もう<ruby>一度<rt>いちど</rt></ruby><ruby>建<rt>た</rt></ruby>てられました。",
+   "zh": "战争时也被烧毁，1992年重新建造。",
+   "en": "It also burned down during the war, and was rebuilt in 1992.",
+   "t": [126.14, 130.84]
+  },
+  {
+   "ja": "その<ruby>正殿<rt>せいでん</rt></ruby>が、2019<ruby>年<rt>ねん</rt></ruby>の<ruby>火事<rt>かじ</rt></ruby>で、また<ruby>焼<rt>や</rt></ruby>けてしまったんです。",
+   "zh": "而那座正殿又在2019年的火灾中被烧毁了。",
+   "en": "And that main hall burned down again in the 2019 fire.",
+   "t": [131.94, 136.04]
+  },
+  {
+   "ja": "<ruby>地元<rt>じもと</rt></ruby>のタクシーの<ruby>運転手<rt>うんてんしゅ</rt></ruby>は、「<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>象徴<rt>しょうちょう</rt></ruby>。もう<ruby>二度<rt>にど</rt></ruby>と<ruby>燃<rt>も</rt></ruby>えないでほしい」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "当地一位出租车司机说：“它真的是冲绳的象征，希望再也不要烧了。”",
+   "en": "A local taxi driver says, \"It truly is the symbol of Okinawa. I hope it never burns again.\"",
+   "t": [137.14, 143.34]
+  },
+  {
+   "ja": "ですから、<ruby>新<rt>あたら</rt></ruby>しい<ruby>正殿<rt>せいでん</rt></ruby>には、<ruby>火<rt>ひ</rt></ruby>を<ruby>早<rt>はや</rt></ruby>く<ruby>見<rt>み</rt></ruby>つけて<ruby>消<rt>け</rt></ruby>すための<ruby>設備<rt>せつび</rt></ruby>が、たくさんつけられました。<ruby>火事<rt>かじ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きると、<ruby>自動<rt>じどう</rt></ruby>で<ruby>消防<rt>しょうぼう</rt></ruby>に<ruby>知<rt>し</rt></ruby>らせる<ruby>仕組<rt>しく</rt></ruby>みもあります。",
+   "zh": "所以，新的正殿安装了很多能尽早发现并扑灭火灾的设备。一旦发生火灾，还有自动通知消防的系统。",
+   "en": "That is why the new main hall has a lot of equipment to find and put out fires quickly. There is also a system that automatically alerts the fire department if a fire starts.",
+   "t": [144.34, 154.04]
+  },
+  {
+   "ja": "<ruby>工事<rt>こうじ</rt></ruby>は「<ruby>見<rt>み</rt></ruby>せる<ruby>復興<rt>ふっこう</rt></ruby>」として、<ruby>作<rt>つく</rt></ruby>っているところを<ruby>見学<rt>けんがく</rt></ruby>できるようにしていました。",
+   "zh": "工程以“展示重建”为理念，让人们可以参观施工过程。",
+   "en": "The work was done as a \"visible reconstruction,\" so people could watch it being built.",
+   "t": [155.14, 159.74]
+  },
+  {
+   "ja": "<ruby>近<rt>ちか</rt></ruby>くのカフェで<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>は、「<ruby>火事<rt>かじ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>は、あるのが<ruby>当<rt>あ</rt></ruby>たり<ruby>前<rt>まえ</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>っていた」と<ruby>話<rt>はな</rt></ruby>しています。なくなって<ruby>初<rt>はじ</rt></ruby>めて、<ruby>大切<rt>たいせつ</rt></ruby>さに<ruby>気<rt>き</rt></ruby>づいたんですね。",
+   "zh": "附近一家咖啡馆的员工说：“火灾之前，我一直觉得它在那里是理所当然的。”失去之后才第一次意识到它的珍贵。",
+   "en": "Someone working at a nearby café says, \"Before the fire, I took it for granted that it was there.\" Only after losing it did they realize how precious it was.",
+   "t": [160.84, 170.04]
+  },
+  {
+   "ja": "<ruby>寄付<rt>きふ</rt></ruby>も60<ruby>億円<rt>おくえん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>集<rt>あつ</rt></ruby>まりました。<ruby>日本中<rt>にほんじゅう</rt></ruby>や<ruby>海外<rt>かいがい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が、<ruby>応援<rt>おうえん</rt></ruby>したということです。",
+   "zh": "捐款也超过了60亿日元，这说明日本各地和海外的人都在支持。",
+   "en": "More than 6 billion yen in donations came in, which means people all over Japan and abroad supported it.",
+   "t": [171.34, 177.34]
+  },
+  {
+   "ja": "<ruby>気<rt>き</rt></ruby>になるのは、<ruby>入場料<rt>にゅうじょうりょう</rt></ruby>ですね。<ruby>大人<rt>おとな</rt></ruby>は400<ruby>円<rt>えん</rt></ruby>から1000<ruby>円<rt>えん</rt></ruby>。2<ruby>倍以上<rt>ばいいじょう</rt></ruby>になります。",
+   "zh": "让人在意的是门票。成人从400日元变成1000日元，涨了两倍多。",
+   "en": "What catches the eye is the admission fee. For adults it goes from 400 yen to 1,000 yen, more than double.",
+   "t": [178.64, 183.64]
+  },
+  {
+   "ja": "<ruby>正殿<rt>せいでん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>見<rt>み</rt></ruby>るには<ruby>予約<rt>よやく</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>なので、<ruby>行<rt>い</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>したほうがよさそうです。",
+   "zh": "参观正殿内部需要预约，所以去之前最好确认一下。",
+   "en": "You need a reservation to see inside the main hall, so it seems best to check before you go.",
+   "t": [184.54, 189.34]
+  },
+  {
+   "ja": "<ruby>沖縄<rt>おきなわ</rt></ruby>に<ruby>旅行<rt>りょこう</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>にとっては、<ruby>楽<rt>たの</rt></ruby>しみが<ruby>一<rt>ひと</rt></ruby>つ<ruby>増<rt>ふ</rt></ruby>えましたね。",
+   "zh": "对去冲绳旅行的人来说，又多了一个乐趣。",
+   "en": "For people traveling to Okinawa, there is now one more thing to look forward to.",
+   "t": [190.34, 193.74]
+  },
+  {
+   "ja": "でも、ほかの<ruby>建物<rt>たてもの</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>は、まだ<ruby>続<rt>つづ</rt></ruby>きます。<ruby>首里城<rt>しゅりじょう</rt></ruby>の<ruby>復元<rt>ふくげん</rt></ruby>は、ここで<ruby>終<rt>お</rt></ruby>わりではないんですね。",
+   "zh": "不过，其他建筑的工程还在继续。首里城的复原到这里还没有结束。",
+   "en": "But work on the other buildings is still going on. The restoration of Shuri Castle doesn't end here.",
+   "t": [194.54, 200.94]
+  }
+ ]
+}

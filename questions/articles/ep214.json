@@ -1,0 +1,105 @@
+{
+ "id": "ep214",
+ "lv": "N4-N3",
+ "date": "2026-10-10",
+ "title": "ブックオフ、最大643万件の会員情報が漏えいか",
+ "zh": "BOOKOFF最多643万条会员信息或遭泄露",
+ "en": "Book Off says data of up to 6.43 million members may have leaked",
+ "words": [
+  ["中古", "ちゅうこ", "二手", "secondhand, used"],
+  ["会員", "かいいん", "会员", "member"],
+  ["漏れる", "もれる", "泄露，漏出", "to leak"],
+  ["おそれ", "おそれ", "恐怕，可能（发生坏事）", "risk, possibility (of something bad)"],
+  ["管理", "かんり", "管理", "management, control"],
+  ["不正アクセス", "ふせいアクセス", "非法访问", "unauthorized access"],
+  ["最大", "さいだい", "最多，最大", "maximum, up to"],
+  ["含まれる", "ふくまれる", "包含在内", "to be included"],
+  ["変換", "へんかん", "转换", "conversion"],
+  ["一方", "いっぽう", "另一方面", "on the other hand"],
+  ["保存", "ほぞん", "保存", "storage, saving"],
+  ["気づく", "きづく", "注意到，发觉", "to notice"],
+  ["攻撃", "こうげき", "攻击", "attack"],
+  ["通信", "つうしん", "通信", "communication, connection"],
+  ["報告", "ほうこく", "报告", "report"],
+  ["点検", "てんけん", "检查，检修", "inspection, check"],
+  ["連絡", "れんらく", "联系", "contact"],
+  ["怪しい", "あやしい", "可疑的", "suspicious"],
+  ["呼びかける", "よびかける", "呼吁", "to call on, to urge"],
+  ["相次ぐ", "あいつぐ", "接连发生", "to happen one after another"],
+  ["対策", "たいさく", "对策", "countermeasure"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>中古<rt>ちゅうこ</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>などを<ruby>売<rt>う</rt></ruby>る「ブックオフ」は<ruby>9日<rt>ここのか</rt></ruby>、<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>漏<rt>も</rt></ruby>れたおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "9日，销售二手书等商品的“BOOKOFF”宣布，会员信息可能已经外泄。",
+   "en": "On the 9th, Book Off, which sells used books and other goods, announced that its members' information may have been leaked.",
+   "t": [18.4, 29.54]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>によりますと、<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>管理<rt>かんり</rt></ruby>するシステムに、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>アクセスがあったということです。",
+   "zh": "据该公司称，管理会员信息的系统遭到了来自外部的非法访问。",
+   "en": "According to the company, there was unauthorized access from outside to the system that manages members' information.",
+   "t": [30.24, 41.11]
+  },
+  {
+   "ja": "<ruby>漏<rt>も</rt></ruby>れたおそれがあるのは、<ruby>最大<rt>さいだい</rt></ruby>でおよそ643<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>の<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>です。",
+   "zh": "可能泄露的会员信息最多约有643万条。",
+   "en": "The information that may have been leaked belongs to up to about 6.43 million members.",
+   "t": [41.81, 51.34]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>生年月日<rt>せいねんがっぴ</rt></ruby>、<ruby>性別<rt>せいべつ</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>、<ruby>電話番号<rt>でんわばんごう</rt></ruby>、メールアドレスなどが<ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "其中包括姓名、出生日期、性别、住址、电话号码和电子邮箱等。",
+   "en": "It includes names, dates of birth, gender, addresses, phone numbers and email addresses.",
+   "t": [52.04, 62.43]
+  },
+  {
+   "ja": "パスワードも、そのままではなく、<ruby>別<rt>べつ</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>に<ruby>変換<rt>へんかん</rt></ruby>したものが<ruby>含<rt>ふく</rt></ruby>まれているということです。",
+   "zh": "据说密码也包含在内，但不是原样，而是转换成了别的形式。",
+   "en": "Passwords are also included, not as they are, but converted into a different form.",
+   "t": [63.13, 73.06]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、クレジットカードなどの<ruby>情報<rt>じょうほう</rt></ruby>は、このシステムには<ruby>保存<rt>ほぞん</rt></ruby>されていなかったということです。",
+   "zh": "另一方面，据说信用卡等信息并没有保存在这个系统中。",
+   "en": "On the other hand, information such as credit card details was not stored in this system.",
+   "t": [73.76, 84.01]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>不正<rt>ふせい</rt></ruby>アクセスに<ruby>気<rt>き</rt></ruby>づいたのは、<ruby>今月<rt>こんげつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>でした。",
+   "zh": "公司发现非法访问是在本月6日。",
+   "en": "The company noticed the unauthorized access on the 6th of this month.",
+   "t": [84.71, 91.43]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>はすぐに<ruby>攻撃<rt>こうげき</rt></ruby><ruby>元<rt>もと</rt></ruby>との<ruby>通信<rt>つうしん</rt></ruby>を<ruby>止<rt>と</rt></ruby>めて、<ruby>外<rt>そと</rt></ruby>からシステムに<ruby>入<rt>い</rt></ruby>れないようにしました。",
+   "zh": "公司立即切断了与攻击来源的通信，使外部无法进入系统。",
+   "en": "The company immediately cut off communication with the source of the attack and blocked access to the system from outside.",
+   "t": [92.13, 101.8]
+  },
+  {
+   "ja": "また、<ruby>個人情報<rt>こじんじょうほう</rt></ruby><ruby>保護<rt>ほご</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>に<ruby>報告<rt>ほうこく</rt></ruby>し、すべてのシステムを<ruby>緊急<rt>きんきゅう</rt></ruby>に<ruby>点検<rt>てんけん</rt></ruby>しています。",
+   "zh": "此外，公司已向个人信息保护委员会报告，并正在紧急检查所有系统。",
+   "en": "It also reported to the Personal Information Protection Commission and is urgently inspecting all of its systems.",
+   "t": [102.5, 112.78]
+  },
+  {
+   "ja": "<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたおそれがある<ruby>人<rt>ひと</rt></ruby>には、これから<ruby>一人一人<rt>ひとりひとり</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>するということです。",
+   "zh": "据说今后将逐一联系信息可能泄露的人。",
+   "en": "The company says it will contact each person whose information may have been leaked.",
+   "t": [113.48, 122.28]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、ブックオフのふりをした<ruby>怪<rt>あや</rt></ruby>しいメールや<ruby>電話<rt>でんわ</rt></ruby>、SMSに<ruby>気<rt>き</rt></ruby>をつけるよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "公司呼吁大家注意冒充BOOKOFF的可疑邮件、电话和短信。",
+   "en": "The company is urging people to watch out for suspicious emails, phone calls and SMS messages pretending to be from Book Off.",
+   "t": [122.98, 133.78]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>では<ruby>企業<rt>きぎょう</rt></ruby>への<ruby>不正<rt>ふせい</rt></ruby>アクセスが<ruby>相次<rt>あいつ</rt></ruby>いでいて、<ruby>対策<rt>たいさく</rt></ruby>が<ruby>急<rt>いそ</rt></ruby>がれています。",
+   "zh": "最近，日本企业接连遭到非法访问，急需采取对策。",
+   "en": "Recently in Japan there has been a series of cyberattacks on companies, and countermeasures are urgently needed.",
+   "t": [134.48, 144.35]
+  }
+ ]
+}

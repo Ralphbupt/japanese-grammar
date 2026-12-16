@@ -1,0 +1,203 @@
+{
+ "id": "nh028",
+ "lv": "N3-N2",
+ "date": "2026-12-03",
+ "title": "高速道路の休憩所280か所、ごみ箱がなくなる　ごみは年間2万トン",
+ "zh": "高速公路280处休息区将撤垃圾箱，年垃圾量达2万吨",
+ "en": "Trash bins to vanish from 280 expressway rest areas in Japan",
+ "words": [
+  ["撤去", "てっきょ", "撤除，拆除", "removal, taking away"],
+  ["休憩所", "きゅうけいじょ", "休息处，休息区", "rest area, rest stop"],
+  ["管理", "かんり", "管理", "management, administration"],
+  ["持ち込む", "もちこむ", "带入，带进来", "to bring in"],
+  ["空き缶", "あきかん", "空罐", "empty can"],
+  ["あふれる", "あふれる", "溢出，满出来", "to overflow"],
+  ["衛生", "えいせい", "卫生", "hygiene, sanitation"],
+  ["不法投棄", "ふほうとうき", "非法丢弃（垃圾）", "illegal dumping"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "ごみ箱がなくなるのは、どんな休憩所ですか。",
+   "レストランや売店がない休憩所です。"
+  ],
+  [
+   "高速道路の休憩所で集めるごみは、1年間にどのくらいですか。",
+   "約2万トンで、ごみ収集車およそ1万台分です。"
+  ],
+  [
+   "ごみ箱を撤去する前に、どうやって知らせますか。",
+   "1か月ほど前から、ポスターなどで知らせます。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>高速道路<rt>こうそくどうろ</rt></ruby>のパーキングエリアやサービスエリアで、ごみ<ruby>箱<rt>はこ</rt></ruby>をなくす<ruby>動<rt>うご</rt></ruby>きが<ruby>進<rt>すす</rt></ruby>んでいます。",
+   "zh": "高速公路的停车区和服务区，正在推进撤除垃圾箱。",
+   "en": "Expressway parking areas and service areas are moving to get rid of their trash bins.",
+   "t": [16.66, 22.26]
+  },
+  {
+   "ja": "NEXCO<ruby>東日本<rt>ひがしにほん</rt></ruby>など<ruby>高速道路<rt>こうそくどうろ</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>4<ruby>社<rt>しゃ</rt></ruby>は、レストランや<ruby>売店<rt>ばいてん</rt></ruby>がない<ruby>休憩所<rt>きゅうけいじょ</rt></ruby>のごみ<ruby>箱<rt>はこ</rt></ruby>を、<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>から<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>撤去<rt>てっきょ</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "NEXCO东日本等四家高速公路公司宣布，将从明年1月起，依次撤除没有餐厅和商店的休息区的垃圾箱。",
+   "en": "NEXCO East Japan and three other expressway companies announced they will remove, one after another from January next year, the trash bins at rest areas with no restaurant or shop.",
+   "t": [23.36, 33.96]
+  },
+  {
+   "ja": "<ruby>対象<rt>たいしょう</rt></ruby>は、4<ruby>社<rt>しゃ</rt></ruby>が<ruby>管理<rt>かんり</rt></ruby>する<ruby>全国<rt>ぜんこく</rt></ruby>852か<ruby>所<rt>ところ</rt></ruby>の<ruby>休憩所<rt>きゅうけいじょ</rt></ruby>のうち、280か<ruby>所<rt>ところ</rt></ruby>です。",
+   "zh": "对象是四家公司管理的全国852处休息区中的280处。",
+   "en": "This covers 280 of the 852 rest areas the four companies manage across Japan.",
+   "t": [34.96, 41.36]
+  },
+  {
+   "ja": "この<ruby>中<rt>なか</rt></ruby>には、すでにごみ<ruby>箱<rt>はこ</rt></ruby>をなくした<ruby>場所<rt>ばしょ</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "其中也包括已经撤掉垃圾箱的地方。",
+   "en": "This includes places that have already removed their bins.",
+   "t": [42.16, 45.76]
+  },
+  {
+   "ja": "4<ruby>社<rt>しゃ</rt></ruby>によりますと、<ruby>高速道路<rt>こうそくどうろ</rt></ruby>の<ruby>休憩所<rt>きゅうけいじょ</rt></ruby>で<ruby>集<rt>あつ</rt></ruby>めるごみは、1<ruby>年間<rt>ねんかん</rt></ruby>に<ruby>約<rt>やく</rt></ruby>2<ruby>万<rt>まん</rt></ruby>トンに<ruby>上<rt>のぼ</rt></ruby>ります。",
+   "zh": "据四家公司介绍，高速公路休息区收集的垃圾一年约达2万吨。",
+   "en": "According to the four companies, the trash collected at expressway rest areas comes to about 20,000 tons a year.",
+   "t": [46.96, 53.86]
+  },
+  {
+   "ja": "これは、ごみ<ruby>収集車<rt>しゅうしゅうしゃ</rt></ruby>でおよそ1<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby><ruby>分<rt>ぶん</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>だということです。",
+   "zh": "据说这相当于大约1万辆垃圾车的量。",
+   "en": "That is said to be about 10,000 garbage trucks' worth.",
+   "t": [54.66, 59.06]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>は、<ruby>家庭<rt>かてい</rt></ruby>のごみを<ruby>持<rt>も</rt></ruby>ち<ruby>込<rt>こ</rt></ruby>む<ruby>人<rt>ひと</rt></ruby>や、お<ruby>酒<rt>さけ</rt></ruby>の<ruby>空<rt>あ</rt></ruby>き<ruby>缶<rt>かん</rt></ruby>を<ruby>捨<rt>す</rt></ruby>てていく<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "最近，把家里的垃圾带来扔、或者扔下酒类空罐的人越来越多。",
+   "en": "Lately, more people have been bringing in household trash or leaving empty alcohol cans.",
+   "t": [60.06, 65.46]
+  },
+  {
+   "ja": "<ruby>注射器<rt>ちゅうしゃき</rt></ruby>など、<ruby>医療<rt>いりょう</rt></ruby>のごみが<ruby>捨<rt>す</rt></ruby>てられていることもあります。",
+   "zh": "有时还会有注射器等医疗垃圾被丢弃。",
+   "en": "Medical waste such as syringes is sometimes dumped too.",
+   "t": [66.46, 69.66]
+  },
+  {
+   "ja": "<ruby>年末年始<rt>ねんまつねんし</rt></ruby>の<ruby>帰省<rt>きせい</rt></ruby>やUターンの<ruby>時期<rt>じき</rt></ruby>には、ごみ<ruby>箱<rt>はこ</rt></ruby>があふれることもあるということです。",
+   "zh": "据说在年末年初回乡和返程高峰时期，垃圾箱有时会被塞满溢出。",
+   "en": "During the year-end and New Year homecoming and return rush, the bins sometimes overflow.",
+   "t": [70.56, 75.96]
+  },
+  {
+   "ja": "4<ruby>社<rt>しゃ</rt></ruby>は、<ruby>衛生<rt>えいせい</rt></ruby>をよくすることや、<ruby>不法投棄<rt>ふほうとうき</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐことが<ruby>目的<rt>もくてき</rt></ruby>だとしています。",
+   "zh": "四家公司表示，目的是改善卫生状况、防止非法丢弃垃圾。",
+   "en": "The companies say the aim is to improve hygiene and prevent illegal dumping.",
+   "t": [76.96, 82.46]
+  },
+  {
+   "ja": "<ruby>利用<rt>りよう</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>や、そこで<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るためでもあるということです。",
+   "zh": "据说这也是为了保护使用者和在那里工作的人的安全。",
+   "en": "It is also meant to protect the safety of the people who use the areas and those who work there.",
+   "t": [83.46, 87.96]
+  },
+  {
+   "ja": "ごみ<ruby>箱<rt>はこ</rt></ruby>を<ruby>撤去<rt>てっきょ</rt></ruby>する1か<ruby>月<rt>げつ</rt></ruby>ほど<ruby>前<rt>まえ</rt></ruby>から、ポスターなどで<ruby>知<rt>し</rt></ruby>らせるということです。",
+   "zh": "在撤除垃圾箱的大约一个月前，会通过海报等进行告知。",
+   "en": "They will give notice with posters and the like about a month before the bins are removed.",
+   "t": [88.86, 93.56]
+  },
+  {
+   "ja": "NEXCO<ruby>中日本<rt>なかにほん</rt></ruby>では、<ruby>東名高速道路<rt>とうめいこうそくどうろ</rt></ruby>や<ruby>名神<rt>めいしん</rt></ruby><ruby>高速道路<rt>こうそくどうろ</rt></ruby>などの42か<ruby>所<rt>ところ</rt></ruby>が<ruby>対象<rt>たいしょう</rt></ruby>です。",
+   "zh": "在NEXCO中日本，东名高速公路、名神高速公路等42处属于对象。",
+   "en": "At NEXCO Central Japan, 42 places, on roads such as the Tomei and Meishin expressways, are covered.",
+   "t": [94.66, 101.06]
+  },
+  {
+   "ja": "レストランや<ruby>売店<rt>ばいてん</rt></ruby>があるサービスエリアなどでは、これまでどおり、ごみ<ruby>箱<rt>はこ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うことができます。",
+   "zh": "有餐厅和商店的服务区等地，仍可以像以前一样使用垃圾箱。",
+   "en": "At service areas and other places with a restaurant or shop, the bins can still be used as before.",
+   "t": [102.16, 107.36]
+  },
+  {
+   "ja": "<ruby>車<rt>くるま</rt></ruby>で<ruby>長<rt>なが</rt></ruby>い<ruby>時間<rt>じかん</rt></ruby><ruby>走<rt>はし</rt></ruby>ると、<ruby>途中<rt>とちゅう</rt></ruby>の<ruby>休憩所<rt>きゅうけいじょ</rt></ruby>で、ちょっと<ruby>休<rt>やす</rt></ruby>みますよね。",
+   "zh": "开车开久了，会在途中的休息区稍微休息一下吧。",
+   "en": "On a long drive, you stop for a short rest at a rest area along the way, right?",
+   "t": [109.28, 113.68]
+  },
+  {
+   "ja": "トイレに<ruby>行<rt>い</rt></ruby>って、<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んで、ごみを<ruby>捨<rt>す</rt></ruby>てる。そんな<ruby>当<rt>あ</rt></ruby>たり<ruby>前<rt>まえ</rt></ruby>のことが、できない<ruby>場所<rt>ばしょ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えていきます。",
+   "zh": "上个厕所，喝点饮料，扔掉垃圾。这样理所当然的事，今后在越来越多的地方做不到了。",
+   "en": "Use the toilet, have a drink, throw away your trash. More and more places will no longer let you do that everyday thing.",
+   "t": [114.48, 121.38]
+  },
+  {
+   "ja": "<ruby>対象<rt>たいしょう</rt></ruby>になるのは、お<ruby>店<rt>みせ</rt></ruby>がなくて、トイレなどがあるだけの、<ruby>小<rt>ちい</rt></ruby>さな<ruby>休憩所<rt>きゅうけいじょ</rt></ruby>です。",
+   "zh": "对象是没有商店、只有厕所等设施的小型休息区。",
+   "en": "The ones affected are small rest areas with no shop, just toilets and the like.",
+   "t": [122.48, 127.78]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>休憩所<rt>きゅうけいじょ</rt></ruby>の、だいたい3つに1つで、ごみ<ruby>箱<rt>はこ</rt></ruby>がなくなる<ruby>計算<rt>けいさん</rt></ruby>です。",
+   "zh": "算下来，全国大约每三处休息区中就有一处将没有垃圾箱。",
+   "en": "That works out to roughly one in three rest areas nationwide losing their bins.",
+   "t": [128.88, 133.68]
+  },
+  {
+   "ja": "<ruby>大<rt>おお</rt></ruby>きなサービスエリアのように、レストランや<ruby>売店<rt>ばいてん</rt></ruby>がある<ruby>所<rt>ところ</rt></ruby>では、<ruby>今<rt>いま</rt></ruby>までどおり、ごみを<ruby>捨<rt>す</rt></ruby>てられます。",
+   "zh": "像大型服务区那样有餐厅和商店的地方，还能像以前一样扔垃圾。",
+   "en": "At places with a restaurant or shop, like the big service areas, you can still throw trash away as before.",
+   "t": [134.38, 140.18]
+  },
+  {
+   "ja": "<ruby>問題<rt>もんだい</rt></ruby>になっているのは、<ruby>旅<rt>たび</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>で<ruby>出<rt>で</rt></ruby>たごみではなく、<ruby>家<rt>いえ</rt></ruby>から<ruby>持<rt>も</rt></ruby>ってきたごみです。",
+   "zh": "成为问题的不是旅途中产生的垃圾，而是从家里带来的垃圾。",
+   "en": "The problem is not trash made during the trip but trash brought from home.",
+   "t": [141.08, 146.08]
+  },
+  {
+   "ja": "1<ruby>年間<rt>ねんかん</rt></ruby>に2<ruby>万<rt>まん</rt></ruby>トン。ごみ<ruby>収集車<rt>しゅうしゅうしゃ</rt></ruby>1<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby><ruby>分<rt>ぶん</rt></ruby>と<ruby>聞<rt>き</rt></ruby>くと、すごい<ruby>量<rt>りょう</rt></ruby>ですね。",
+   "zh": "一年2万吨。听说相当于1万辆垃圾车，真是很大的量。",
+   "en": "Twenty thousand tons a year. Ten thousand garbage trucks' worth is a huge amount.",
+   "t": [146.78, 152.48]
+  },
+  {
+   "ja": "<ruby>中<rt>なか</rt></ruby>には、<ruby>注射器<rt>ちゅうしゃき</rt></ruby>のような<ruby>危<rt>あぶ</rt></ruby>ない<ruby>物<rt>もの</rt></ruby>もあります。<ruby>片付<rt>かたづ</rt></ruby>ける<ruby>人<rt>ひと</rt></ruby>がけがをするかもしれません。",
+   "zh": "其中还有注射器这样的危险物品。收拾的人可能会受伤。",
+   "en": "Some of it is dangerous, like syringes. The people who clean up could get hurt.",
+   "t": [153.28, 158.78]
+  },
+  {
+   "ja": "お<ruby>正月<rt>しょうがつ</rt></ruby>の<ruby>帰省<rt>きせい</rt></ruby>のころには、ごみ<ruby>箱<rt>はこ</rt></ruby>があふれてしまうこともあるそうです。",
+   "zh": "据说在新年回乡的时候，垃圾箱有时会满得溢出来。",
+   "en": "Around the New Year homecoming, the bins sometimes even overflow.",
+   "t": [159.48, 163.38]
+  },
+  {
+   "ja": "ごみ<ruby>箱<rt>はこ</rt></ruby>がない<ruby>休憩所<rt>きゅうけいじょ</rt></ruby>では、<ruby>車<rt>くるま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>出<rt>で</rt></ruby>たごみは、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>ることになります。",
+   "zh": "在没有垃圾箱的休息区，车里产生的垃圾就得自己带回家了。",
+   "en": "At rest areas without bins, you will have to take the trash from your car home yourself.",
+   "t": [164.08, 169.08]
+  },
+  {
+   "ja": "<ruby>撤去<rt>てっきょ</rt></ruby>は<ruby>来年<rt>らいねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>から、<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>進<rt>すす</rt></ruby>みます。<ruby>始<rt>はじ</rt></ruby>まる1か<ruby>月<rt>げつ</rt></ruby>ほど<ruby>前<rt>まえ</rt></ruby>には、ポスターなどで<ruby>知<rt>し</rt></ruby>らせてくれるそうです。",
+   "zh": "撤除将从明年1月起依次进行。据说开始前一个月左右会用海报等告知。",
+   "en": "The removals go ahead in turn from January. About a month before, they will put up posters and such to let people know.",
+   "t": [169.68, 177.28]
+  },
+  {
+   "ja": "ごみ<ruby>箱<rt>はこ</rt></ruby>がなくなった<ruby>後<rt>あと</rt></ruby>も、<ruby>看板<rt>かんばん</rt></ruby>などで<ruby>知<rt>し</rt></ruby>らせていくということです。",
+   "zh": "据说垃圾箱撤除后，也会继续通过告示牌等进行提醒。",
+   "en": "Even after the bins are gone, signs and the like will keep letting people know.",
+   "t": [177.88, 181.38]
+  },
+  {
+   "ja": "<ruby>車<rt>くるま</rt></ruby>に<ruby>小<rt>ちい</rt></ruby>さなごみ<ruby>袋<rt>ふくろ</rt></ruby>を<ruby>一<rt>ひと</rt></ruby>つ<ruby>入<rt>い</rt></ruby>れておくと、<ruby>安心<rt>あんしん</rt></ruby>かもしれませんね。",
+   "zh": "在车里放一个小垃圾袋，也许会比较安心。",
+   "en": "Keeping a small trash bag in the car might give you peace of mind.",
+   "t": [182.08, 186.18]
+  },
+  {
+   "ja": "<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>のマナーのせいで、みんなが<ruby>使<rt>つか</rt></ruby>えたごみ<ruby>箱<rt>はこ</rt></ruby>がなくなってしまう。<ruby>少<rt>すこ</rt></ruby>し<ruby>残念<rt>ざんねん</rt></ruby>な<ruby>話<rt>はなし</rt></ruby>です。",
+   "zh": "因为一部分人的不良习惯，大家都能用的垃圾箱就这样没了。真是有点遗憾。",
+   "en": "Because of some people's bad manners, bins everyone could use are disappearing. It's a little sad.",
+   "t": [186.88, 193.78]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "ep219",
+ "lv": "N5-N4",
+ "date": "2026-10-13",
+ "title": "「スポーツの日」、各地で子どもたちがスポーツ体験",
+ "zh": "“体育日”各地儿童体验运动",
+ "en": "Children try out sports across Japan on Sports Day",
+ "words": [
+  ["祝日", "しゅくじつ", "national holiday", "holiday"],
+  ["体験", "たいけん", "体验", "experience, trying something"],
+  ["選手", "せんしゅ", "选手，运动员", "player, athlete"],
+  ["教わる", "おそわる", "向……学习，受教", "to learn from someone"],
+  ["汗", "あせ", "汗", "sweat"],
+  ["武道", "ぶどう", "武道，日本传统武术", "martial arts"],
+  ["親子連れ", "おやこづれ", "带着孩子的父母，亲子", "parents with their children"],
+  ["始まる", "はじまる", "开始", "to begin"],
+  ["記念", "きねん", "纪念", "commemoration, remembering an event"],
+  ["変わる", "かわる", "改变，变化", "to change"],
+  ["月曜日", "げつようび", "星期一", "Monday"]
+ ],
+ "s": [
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>12<ruby>日<rt>にち</rt></ruby>は「スポーツの<ruby>日<rt>ひ</rt></ruby>」でした。",
+   "zh": "10月12日是“体育日”。",
+   "en": "October 12 was Sports Day.",
+   "t": [19.08, 22.53]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>のいろいろな<ruby>所<rt>ところ</rt></ruby>で、スポーツを<ruby>体験<rt>たいけん</rt></ruby>するイベントがありました。",
+   "zh": "这一天，日本各地举办了体验运动的活动。",
+   "en": "On this day, there were events in various places in Japan where people could try sports.",
+   "t": [23.23, 29.68]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>足立区<rt>あだちく</rt></ruby>では、<ruby>子<rt>こ</rt></ruby>どもたちがプロの<ruby>選手<rt>せんしゅ</rt></ruby>からバスケットボールを<ruby>教<rt>おそ</rt></ruby>わりました。",
+   "zh": "在东京足立区，孩子们向职业选手学习了篮球。",
+   "en": "In Adachi Ward, Tokyo, children were taught basketball by professional players.",
+   "t": [30.38, 36.92]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どもたちは、<ruby>楽<rt>たの</rt></ruby>しく<ruby>汗<rt>あせ</rt></ruby>を<ruby>流<rt>なが</rt></ruby>しました。",
+   "zh": "孩子们开心地挥洒了汗水。",
+   "en": "The children had fun working up a sweat.",
+   "t": [37.62, 41.4]
+  },
+  {
+   "ja": "<ruby>足立区<rt>あだちく</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby><ruby>武道館<rt>ぶどうかん</rt></ruby>では、<ruby>剣道<rt>けんどう</rt></ruby>や<ruby>空手<rt>からて</rt></ruby>など、9つの<ruby>武道<rt>ぶどう</rt></ruby>などを<ruby>体験<rt>たいけん</rt></ruby>することができました。",
+   "zh": "在足立区的东京武道馆，可以体验剑道、空手道等9种武道等项目。",
+   "en": "At the Tokyo Budokan in Adachi Ward, people could try nine martial arts and other activities, including kendo and karate.",
+   "t": [42.1, 50.55]
+  },
+  {
+   "ja": "<ruby>神戸市<rt>こうべし</rt></ruby>や<ruby>岐阜県<rt>ぎふけん</rt></ruby>のイベントも、<ruby>親子<rt>おやこ</rt></ruby><ruby>連<rt>づ</rt></ruby>れでにぎわいました。",
+   "zh": "神户市和岐阜县的活动也有很多亲子家庭，非常热闹。",
+   "en": "Events in Kobe and Gifu Prefecture were also crowded with parents and children.",
+   "t": [51.25, 55.97]
+  },
+  {
+   "ja": "1964<ruby>年<rt>ねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>に、<ruby>東京<rt>とうきょう</rt></ruby>オリンピックが<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "1964年10月10日，东京奥运会开幕。",
+   "en": "On October 10, 1964, the Tokyo Olympics began.",
+   "t": [56.67, 63.22]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>を<ruby>記念<rt>きねん</rt></ruby>して、「<ruby>体育<rt>たいいく</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」という<ruby>祝日<rt>しゅくじつ</rt></ruby>ができました。",
+   "zh": "为了纪念这一天，设立了名为“体育之日”的节日。",
+   "en": "To commemorate this day, a national holiday called \"Health and Sports Day\" was created.",
+   "t": [63.92, 69.31]
+  },
+  {
+   "ja": "2020<ruby>年<rt>ねん</rt></ruby>に、<ruby>名前<rt>なまえ</rt></ruby>が「スポーツの<ruby>日<rt>ひ</rt></ruby>」に<ruby>変<rt>か</rt></ruby>わりました。",
+   "zh": "2020年，名称改为了“体育日”。",
+   "en": "In 2020, its name was changed to \"Sports Day.\"",
+   "t": [70.01, 75.69]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>の<ruby>第<rt>だい</rt></ruby>2<ruby>月曜日<rt>げつようび</rt></ruby>がスポーツの<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "现在，10月的第二个星期一是体育日。",
+   "en": "Today, Sports Day is the second Monday of October.",
+   "t": [76.39, 80.88]
+  }
+ ]
+}

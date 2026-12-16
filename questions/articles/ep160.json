@@ -1,0 +1,120 @@
+{
+ "id": "ep160",
+ "lv": "N4-N3",
+ "date": "2026-09-13",
+ "title": "中部電力、浜岡原発の再稼働審査を取り下げへ",
+ "zh": "中部电力将撤回滨冈核电站重启审查申请",
+ "en": "Chubu Electric to withdraw Hamaoka nuclear restart application",
+ "words": [
+  ["再稼働", "さいかどう", "重启，重新运转", "restart (of a plant or reactor)"],
+  ["原子力発電所", "げんしりょくはつでんしょ", "核电站", "nuclear power plant"],
+  ["審査", "しんさ", "审查", "screening; review"],
+  ["申請", "しんせい", "申请", "application; formal request"],
+  ["取り下げる", "とりさげる", "撤回", "to withdraw; to take back"],
+  ["方針", "ほうしん", "方针", "policy; course of action"],
+  ["対象", "たいしょう", "对象", "target; subject"],
+  ["揺れ", "ゆれ", "摇晃，震动", "shaking; tremor"],
+  ["不正", "ふせい", "舞弊，不正当行为", "wrongdoing; fraud"],
+  ["計算", "けいさん", "计算", "calculation"],
+  ["実際", "じっさい", "实际", "reality; in fact"],
+  ["都合", "つごう", "方便，（对自己）有利", "convenience"],
+  ["外部", "がいぶ", "外部", "outside; external"],
+  ["専門家", "せんもんか", "专家", "expert"],
+  ["報告書", "ほうこくしょ", "报告书", "written report"],
+  ["提出", "ていしゅつ", "提交", "submission; handing in"],
+  ["責任", "せきにん", "责任", "responsibility"],
+  ["辞任", "じにん", "辞职，辞任", "resignation (from a post)"],
+  ["意向", "いこう", "意向", "intention"],
+  ["原子炉", "げんしろ", "核反应堆", "nuclear reactor"],
+  ["可能性", "かのうせい", "可能性", "possibility"],
+  ["記者会見", "きしゃかいけん", "记者会", "press conference"],
+  ["信頼", "しんらい", "信赖", "trust; confidence"],
+  ["取り戻す", "とりもどす", "恢复，夺回", "to regain; to get back"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>中部電力<rt>ちゅうぶでんりょく</rt></ruby>は、<ruby>静岡県<rt>しずおかけん</rt></ruby>にある<ruby>浜岡<rt>はまおか</rt></ruby><ruby>原子力発電所<rt>げんしりょくはつでんしょ</rt></ruby>の<ruby>再<rt>さい</rt></ruby><ruby>稼働<rt>かどう</rt></ruby>に<ruby>向<rt>む</rt></ruby>けた<ruby>審査<rt>しんさ</rt></ruby>の<ruby>申請<rt>しんせい</rt></ruby>を、<ruby>取<rt>と</rt></ruby>り<ruby>下<rt>さ</rt></ruby>げる<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>固<rt>かた</rt></ruby>めました。",
+   "zh": "中部电力决定撤回为重启位于静冈县的滨冈核电站而提出的审查申请。",
+   "en": "Chubu Electric Power has decided to withdraw its application for a safety review aimed at restarting the Hamaoka Nuclear Power Plant in Shizuoka Prefecture.",
+   "t": [19.65, 33.26]
+  },
+  {
+   "ja": "<ruby>対象<rt>たいしょう</rt></ruby>は、<ruby>御前崎<rt>おまえざき</rt></ruby><ruby>市<rt>し</rt></ruby>にある<ruby>浜岡<rt>はまおか</rt></ruby><ruby>原発<rt>げんぱつ</rt></ruby>の3<ruby>号機<rt>ごうき</rt></ruby>と4<ruby>号機<rt>ごうき</rt></ruby>です。",
+   "zh": "对象是位于御前崎市的滨冈核电站3号机组和4号机组。",
+   "en": "The application covers Units 3 and 4 of the Hamaoka plant in Omaezaki City.",
+   "t": [33.96, 42.09]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>審査<rt>しんさ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>地震<rt>じしん</rt></ruby>の<ruby>揺<rt>ゆ</rt></ruby>れに<ruby>関<rt>かん</rt></ruby>するデータに、<ruby>不正<rt>ふせい</rt></ruby>があったことです。",
+   "zh": "理由是审查中使用的与地震震动有关的数据存在舞弊行为。",
+   "en": "The reason is that there was misconduct involving data on earthquake shaking used in the review.",
+   "t": [42.79, 51.46]
+  },
+  {
+   "ja": "この<ruby>不正<rt>ふせい</rt></ruby>は、ことし1<ruby>月<rt>がつ</rt></ruby>に<ruby>明<rt>あき</rt></ruby>らかになりました。",
+   "zh": "这一舞弊行为是在今年1月被曝光的。",
+   "en": "This misconduct came to light in January this year.",
+   "t": [52.16, 58.18]
+  },
+  {
+   "ja": "<ruby>中部電力<rt>ちゅうぶでんりょく</rt></ruby>は、<ruby>地震<rt>じしん</rt></ruby>の<ruby>揺<rt>ゆ</rt></ruby>れを<ruby>計算<rt>けいさん</rt></ruby>するとき、ルールの<ruby>通<rt>とお</rt></ruby>りにデータを<ruby>選<rt>えら</rt></ruby>んだと<ruby>説明<rt>せつめい</rt></ruby>していました。",
+   "zh": "中部电力曾解释说，在计算地震震动时是按照规则选择数据的。",
+   "en": "Chubu Electric Power had explained that it selected data according to the rules when calculating earthquake shaking.",
+   "t": [58.88, 69.63]
+  },
+  {
+   "ja": "しかし<ruby>実際<rt>じっさい</rt></ruby>には、<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>都合<rt>つごう</rt></ruby>のいいデータを、わざと<ruby>選<rt>えら</rt></ruby>んでいました。",
+   "zh": "但实际上，公司故意选择了对自己有利的数据。",
+   "en": "But in reality, it had deliberately chosen data that was convenient for the company.",
+   "t": [70.33, 78.42]
+  },
+  {
+   "ja": "<ruby>外部<rt>がいぶ</rt></ruby>の<ruby>専門家<rt>せんもんか</rt></ruby>による<ruby>調査<rt>ちょうさ</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>は、11<ruby>日<rt>にち</rt></ruby>、<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>をまとめた<ruby>報告書<rt>ほうこくしょ</rt></ruby>を<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>提出<rt>ていしゅつ</rt></ruby>しました。",
+   "zh": "由外部专家组成的调查委员会于11日向公司提交了汇总调查结果的报告书。",
+   "en": "On the 11th, an investigative committee of outside experts submitted a report summarizing the results of its investigation to the company.",
+   "t": [79.12, 90.93]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>のトップである<ruby>会長<rt>かいちょう</rt></ruby>と<ruby>社長<rt>しゃちょう</rt></ruby>は、<ruby>不正<rt>ふせい</rt></ruby>の<ruby>責任<rt>せきにん</rt></ruby>を<ruby>取<rt>と</rt></ruby>って、<ruby>辞任<rt>じにん</rt></ruby>する<ruby>意向<rt>いこう</rt></ruby>です。",
+   "zh": "公司高层的会长和社长打算为舞弊承担责任而辞职。",
+   "en": "The company's top executives, the chairman and the president, intend to resign to take responsibility for the misconduct.",
+   "t": [91.63, 100.89]
+  },
+  {
+   "ja": "<ruby>浜岡<rt>はまおか</rt></ruby><ruby>原発<rt>げんぱつ</rt></ruby>では、2011<ruby>年<rt>ねん</rt></ruby>に、<ruby>政府<rt>せいふ</rt></ruby>の<ruby>求<rt>もと</rt></ruby>めで、すべての<ruby>原子炉<rt>げんしろ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まりました。",
+   "zh": "在滨冈核电站，2011年应政府要求，所有核反应堆都停止了运转。",
+   "en": "At the Hamaoka plant, all reactors were shut down in 2011 at the request of the government.",
+   "t": [101.59, 111.84]
+  },
+  {
+   "ja": "<ruby>近<rt>ちか</rt></ruby>くで<ruby>大<rt>おお</rt></ruby>きな<ruby>地震<rt>じしん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きる<ruby>可能性<rt>かのうせい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いと<ruby>考<rt>かんが</rt></ruby>えられているためです。",
+   "zh": "这是因为人们认为附近发生大地震的可能性很高。",
+   "en": "This is because a large earthquake is thought to be highly likely to occur nearby.",
+   "t": [112.54, 120.12]
+  },
+  {
+   "ja": "<ruby>中部電力<rt>ちゅうぶでんりょく</rt></ruby>は、2014<ruby>年<rt>ねん</rt></ruby>と2015<ruby>年<rt>ねん</rt></ruby>に<ruby>再<rt>さい</rt></ruby><ruby>稼働<rt>かどう</rt></ruby>を<ruby>申請<rt>しんせい</rt></ruby>し、<ruby>審査<rt>しんさ</rt></ruby>は10<ruby>年以上<rt>ねんいじょう</rt></ruby><ruby>続<rt>つづ</rt></ruby>いていました。",
+   "zh": "中部电力在2014年和2015年申请重启，审查持续了10年以上。",
+   "en": "Chubu Electric Power applied for restarts in 2014 and 2015, and the review had continued for more than 10 years.",
+   "t": [120.82, 133.02]
+  },
+  {
+   "ja": "<ruby>申請<rt>しんせい</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>下<rt>さ</rt></ruby>げると、<ruby>再<rt>さい</rt></ruby><ruby>稼働<rt>かどう</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>は、さらに<ruby>遠<rt>とお</rt></ruby>くなります。",
+   "zh": "一旦撤回申请，重启的时间将变得更加遥远。",
+   "en": "If the application is withdrawn, a restart will be pushed even further into the future.",
+   "t": [133.72, 141.2]
+  },
+  {
+   "ja": "<ruby>中部電力<rt>ちゅうぶでんりょく</rt></ruby>は、14<ruby>日<rt>にち</rt></ruby>に<ruby>記者会見<rt>きしゃかいけん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>いて、<ruby>詳<rt>くわ</rt></ruby>しく<ruby>説明<rt>せつめい</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "中部电力计划于14日召开记者会，进行详细说明。",
+   "en": "Chubu Electric Power plans to hold a press conference on the 14th to explain in detail.",
+   "t": [141.9, 151.38]
+  },
+  {
+   "ja": "<ruby>原子力発電<rt>げんしりょくはつでん</rt></ruby>への<ruby>信頼<rt>しんらい</rt></ruby>を、どう<ruby>取<rt>と</rt></ruby>り<ruby>戻<rt>もど</rt></ruby>すかが<ruby>問<rt>と</rt></ruby>われています。",
+   "zh": "如何恢复对核能发电的信任，正受到考验。",
+   "en": "The question now is how to restore trust in nuclear power.",
+   "t": [152.08, 159.43]
+  }
+ ]
+}

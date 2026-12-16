@@ -1,0 +1,94 @@
+{
+ "id": "ep151",
+ "lv": "N5-N4",
+ "date": "2026-09-09",
+ "title": "生活道路の速度、時速60キロから30キロに",
+ "zh": "生活道路限速从60公里降至30公里",
+ "en": "Speed limit on residential roads cut from 60 to 30 km/h",
+ "words": [
+  ["狭い", "せまい", "窄的", "narrow"],
+  ["道", "みち", "道路", "road; street"],
+  ["スピード", "スピード", "速度", "speed"],
+  ["時速", "じそく", "时速", "speed per hour"],
+  ["ルール", "ルール", "规则", "rule"],
+  ["変わる", "かわる", "改变", "to change"],
+  ["標識", "ひょうしき", "交通标志", "road sign"],
+  ["走る", "はしる", "行驶；跑", "to drive; to run"],
+  ["中央線", "ちゅうおうせん", "中央线（道路中线）", "center line"],
+  ["生活道路", "せいかつどうろ", "生活道路（住宅区道路）", "residential street; living road"],
+  ["歩く", "あるく", "走路", "to walk"],
+  ["自転車", "じてんしゃ", "自行车", "bicycle"],
+  ["通る", "とおる", "通过；经过", "to pass through"],
+  ["対象", "たいしょう", "对象；适用范围", "target; subject (of a rule)"],
+  ["遅い", "おそい", "慢的", "slow"],
+  ["事故", "じこ", "事故", "accident"],
+  ["けが", "けが", "受伤", "injury"],
+  ["軽い", "かるい", "轻的", "light; minor"],
+  ["守る", "まもる", "遵守；保护", "to obey; to protect"],
+  ["罰金", "ばっきん", "罚款", "fine; penalty money"],
+  ["払う", "はらう", "支付", "to pay"],
+  ["警察", "けいさつ", "警察", "police"]
+ ],
+ "s": [
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、<ruby>日本<rt>にほん</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>のルールが<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>わりました。",
+   "zh": "从9月1日起，日本的汽车规则发生了很大变化。",
+   "en": "From September 1st, Japan's traffic rules for cars changed significantly.",
+   "t": [21.54, 28.55]
+  },
+  {
+   "ja": "<ruby>狭<rt>せま</rt></ruby>い<ruby>道<rt>みち</rt></ruby>では、<ruby>車<rt>くるま</rt></ruby>のスピードは、<ruby>時速<rt>じそく</rt></ruby>30キロまでになりました。",
+   "zh": "在狭窄的道路上，汽车速度限制为每小时30公里。",
+   "en": "On narrow roads, the speed limit for cars is now 30 kilometers per hour.",
+   "t": [29.25, 37.22]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>までは、<ruby>標識<rt>ひょうしき</rt></ruby>がない<ruby>道<rt>みち</rt></ruby>では、<ruby>時速<rt>じそく</rt></ruby>60キロまで<ruby>走<rt>はし</rt></ruby>ることができました。",
+   "zh": "在此之前，在没有交通标志的道路上，汽车最高可以行驶每小时60公里。",
+   "en": "Until now, on roads without signs, cars could drive up to 60 kilometers per hour.",
+   "t": [37.92, 46.92]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいルールの<ruby>対象<rt>たいしょう</rt></ruby>は、<ruby>中央線<rt>ちゅうおうせん</rt></ruby>がない<ruby>狭<rt>せま</rt></ruby>い<ruby>道<rt>みち</rt></ruby>です。「<ruby>生活<rt>せいかつ</rt></ruby><ruby>道路<rt>どうろ</rt></ruby>」と<ruby>言<rt>い</rt></ruby>います。",
+   "zh": "新规则的对象是没有中央线的狭窄道路，这种路被称为“生活道路”。",
+   "en": "The new rule applies to narrow roads without a center line. These are called \"residential roads.\"",
+   "t": [47.62, 58.06]
+  },
+  {
+   "ja": "<ruby>生活<rt>せいかつ</rt></ruby><ruby>道路<rt>どうろ</rt></ruby>は、<ruby>家<rt>いえ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにある<ruby>道<rt>みち</rt></ruby>です。<ruby>歩<rt>ある</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>や<ruby>自転車<rt>じてんしゃ</rt></ruby>がたくさん<ruby>通<rt>とお</rt></ruby>ります。",
+   "zh": "生活道路是住家附近的道路。许多行人和自行车经过这里。",
+   "en": "Residential roads are roads near people's homes. Many pedestrians and bicycles use them.",
+   "t": [58.76, 69.03]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>道<rt>みち</rt></ruby>の6<ruby>割<rt>わり</rt></ruby>から7<ruby>割<rt>わり</rt></ruby>が、<ruby>新<rt>あたら</rt></ruby>しいルールの<ruby>対象<rt>たいしょう</rt></ruby>になります。",
+   "zh": "日本60%到70%的道路都属于新规则的适用范围。",
+   "en": "60% to 70% of roads in Japan will be covered by the new rule.",
+   "t": [69.73, 77.44]
+  },
+  {
+   "ja": "<ruby>車<rt>くるま</rt></ruby>のスピードが<ruby>遅<rt>おそ</rt></ruby>いと、<ruby>事故<rt>じこ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きても、けがが<ruby>軽<rt>かる</rt></ruby>くなります。",
+   "zh": "汽车速度慢的话，即使发生事故，伤势也会更轻。",
+   "en": "When cars drive slowly, injuries are less serious even if an accident happens.",
+   "t": [78.14, 85.79]
+  },
+  {
+   "ja": "スピードを<ruby>守<rt>まも</rt></ruby>らない<ruby>人<rt>ひと</rt></ruby>は、<ruby>罰金<rt>ばっきん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>わなければなりません。",
+   "zh": "不遵守限速的人必须缴纳罚款。",
+   "en": "People who do not obey the speed limit must pay a fine.",
+   "t": [86.49, 93.26]
+  },
+  {
+   "ja": "<ruby>警察<rt>けいさつ</rt></ruby>は、「<ruby>標識<rt>ひょうしき</rt></ruby>がなくても、<ruby>狭<rt>せま</rt></ruby>い<ruby>道<rt>みち</rt></ruby>では、ゆっくり<ruby>走<rt>はし</rt></ruby>ってください」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "警方表示：“即使没有标志，在狭窄的道路上也请慢速行驶。”",
+   "en": "The police said, \"Even if there are no signs, please drive slowly on narrow roads.\"",
+   "t": [93.96, 104.35]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいルールで、<ruby>子<rt>こ</rt></ruby>どもやお<ruby>年寄<rt>としよ</rt></ruby>りも、<ruby>安心<rt>あんしん</rt></ruby>して<ruby>歩<rt>ある</rt></ruby>くことができます。",
+   "zh": "有了新规则，孩子和老人也能安心地走路了。",
+   "en": "With the new rule, children and elderly people can also walk safely.",
+   "t": [105.05, 113.28]
+  }
+ ]
+}

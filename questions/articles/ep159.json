@@ -1,0 +1,90 @@
+{
+ "id": "ep159",
+ "lv": "N5-N4",
+ "date": "2026-09-13",
+ "title": "野球のU18日本代表、アジア選手権の決勝へ",
+ "zh": "U18棒球日本队晋级亚锦赛决赛",
+ "en": "Japan's U18 baseball team reaches Asian Championship final",
+ "words": [
+  ["野球", "やきゅう", "棒球", "baseball"],
+  ["選手権", "せんしゅけん", "锦标赛", "championship"],
+  ["行われる", "おこなわれる", "举行", "to be held"],
+  ["若い", "わかい", "年轻", "young"],
+  ["選手", "せんしゅ", "选手", "player, athlete"],
+  ["大会", "たいかい", "大赛", "tournament, competition"],
+  ["高校生", "こうこうせい", "高中生", "high school student"],
+  ["代表", "だいひょう", "代表队", "national team, representative"],
+  ["チーム", "チーム", "队伍", "team"],
+  ["試合", "しあい", "比赛", "game, match"],
+  ["勝つ", "かつ", "赢", "to win"],
+  ["決勝", "けっしょう", "决赛", "the final (game)"],
+  ["進む", "すすむ", "晋级", "to advance, to go forward"],
+  ["先に", "さきに", "先", "first, ahead"],
+  ["点", "てん", "分", "point, score"],
+  ["取る", "とる", "得（分）", "to take, to score"],
+  ["逆転", "ぎゃくてん", "逆转", "comeback, turnaround"],
+  ["ピッチャー", "ピッチャー", "投手", "pitcher"],
+  ["一番", "いちばん", "最，第一", "number one, the most"],
+  ["速い", "はやい", "快", "fast"],
+  ["時速", "じそく", "时速", "speed per hour"],
+  ["投げる", "なげる", "投球", "to throw, to pitch"],
+  ["負ける", "まける", "输", "to lose"],
+  ["相手", "あいて", "对手", "opponent"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>野球<rt>やきゅう</rt></ruby>のU18アジア<ruby>選手権<rt>せんしゅけん</rt></ruby>が、<ruby>台湾<rt>たいわん</rt></ruby>の<ruby>台北<rt>タイペイ</rt></ruby>ドームで<ruby>行<rt>おこな</rt></ruby>われています。18<ruby>歳<rt>さい</rt></ruby><ruby>以下<rt>いか</rt></ruby>の<ruby>若<rt>わか</rt></ruby>い<ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>です。",
+   "zh": "棒球U18亚洲锦标赛正在台湾的台北大巨蛋举行，这是18岁以下年轻选手的大赛。",
+   "en": "The U18 Asian Baseball Championship is being held at the Taipei Dome in Taiwan. It is a tournament for young players aged 18 and under.",
+   "t": [20.7, 34.46]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>12<ruby>日<rt>にち</rt></ruby>、<ruby>高校生<rt>こうこうせい</rt></ruby>の<ruby>日本代表<rt>にほんだいひょう</rt></ruby>は、<ruby>台湾<rt>たいわん</rt></ruby>のチームと<ruby>試合<rt>しあい</rt></ruby>をしました。",
+   "zh": "9月12日，由高中生组成的日本代表队和台湾队进行了比赛。",
+   "en": "On September 12th, Japan's national team of high school students played against Taiwan's team.",
+   "t": [35.16, 44.52]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は2<ruby>対<rt>たい</rt></ruby>1で<ruby>勝<rt>か</rt></ruby>って、<ruby>決勝<rt>けっしょう</rt></ruby>に<ruby>進<rt>すす</rt></ruby>みました。",
+   "zh": "日本以2比1获胜，晋级决赛。",
+   "en": "Japan won 2 to 1 and advanced to the final.",
+   "t": [45.22, 51.24]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>では、<ruby>台湾<rt>たいわん</rt></ruby>が<ruby>先<rt>さき</rt></ruby>に1<ruby>点<rt>てん</rt></ruby>を<ruby>取<rt>と</rt></ruby>りました。しかし、<ruby>日本<rt>にほん</rt></ruby>はすぐに2<ruby>点<rt>てん</rt></ruby>を<ruby>取<rt>と</rt></ruby>って、<ruby>逆転<rt>ぎゃくてん</rt></ruby>しました。",
+   "zh": "比赛中台湾先得了1分，但日本很快得了2分，实现逆转。",
+   "en": "In the game, Taiwan scored 1 run first. However, Japan quickly scored 2 runs and came from behind.",
+   "t": [51.94, 64.52]
+  },
+  {
+   "ja": "ピッチャーの<ruby>織田<rt>おだ</rt></ruby><ruby>翔希<rt>しょうき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>横浜<rt>よこはま</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>の3<ruby>年生<rt>ねんせい</rt></ruby>です。<ruby>一番<rt>いちばん</rt></ruby><ruby>速<rt>はや</rt></ruby>いボールは、<ruby>時速<rt>じそく</rt></ruby>157キロです。",
+   "zh": "投手织田翔希是横滨高中的三年级学生，他最快的球时速157公里。",
+   "en": "Pitcher Shoki Oda is a third-year student at Yokohama High School. His fastest pitch is 157 kilometers per hour.",
+   "t": [65.22, 78.7]
+  },
+  {
+   "ja": "<ruby>織田<rt>おだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、1<ruby>回<rt>かい</rt></ruby>から6<ruby>回<rt>かい</rt></ruby>まで<ruby>投<rt>な</rt></ruby>げました。<ruby>取<rt>と</rt></ruby>られた<ruby>点<rt>てん</rt></ruby>は、1<ruby>点<rt>てん</rt></ruby>だけでした。",
+   "zh": "织田选手从第1局投到第6局，只失了1分。",
+   "en": "Oda pitched from the 1st inning to the 6th inning. He gave up only 1 run.",
+   "t": [79.4, 89.48]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>で、<ruby>韓国<rt>かんこく</rt></ruby>に2<ruby>対<rt>たい</rt></ruby>3で<ruby>負<rt>ま</rt></ruby>けました。",
+   "zh": "前一天的比赛中，日本以2比3输给了韩国。",
+   "en": "In the game the day before, Japan lost to South Korea 2 to 3.",
+   "t": [90.18, 97.79]
+  },
+  {
+   "ja": "<ruby>決勝<rt>けっしょう</rt></ruby>の<ruby>相手<rt>あいて</rt></ruby>は、その<ruby>韓国<rt>かんこく</rt></ruby>です。<ruby>試合<rt>しあい</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>、9<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "决赛的对手正是那支韩国队，比赛于今天9月13日举行。",
+   "en": "Their opponent in the final is that same South Korea. The game will be played today, September 13th.",
+   "t": [98.49, 109.24]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>が<ruby>勝<rt>か</rt></ruby>つと、アジアで<ruby>一番<rt>いちばん</rt></ruby>になります。",
+   "zh": "如果日本获胜，就将成为亚洲第一。",
+   "en": "If Japan wins, it will be number one in Asia.",
+   "t": [109.94, 115.1]
+  }
+ ]
+}

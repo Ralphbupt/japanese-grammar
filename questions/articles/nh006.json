@@ -1,0 +1,197 @@
+{
+ "id": "nh006",
+ "lv": "N3-N2",
+ "date": "2026-11-11",
+ "title": "子どものSNS、何歳から任せる？　国が初めて年齢別の目安",
+ "zh": "孩子用社交媒体几岁能放手？日本首发分龄指南",
+ "en": "Japan issues first age-based guide for parents on kids' social media",
+ "words": [
+  ["目安", "めやす", "参考标准，大致目标", "guideline, rough standard"],
+  ["段階", "だんかい", "阶段", "stage, step"],
+  ["関わる", "かかわる", "参与，有关", "to be involved in"],
+  ["取り入れる", "とりいれる", "采纳，吸收", "to take in, to adopt"],
+  ["助言", "じょげん", "建议，忠告", "advice"],
+  ["尊重", "そんちょう", "尊重", "respect"],
+  ["大詰め", "おおづめ", "最后阶段，尾声", "final stage"],
+  ["一律", "いちりつ", "一律，一刀切", "uniform, across the board"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "こども家庭庁の目安は、0歳から18歳までを、いくつの段階に分けていますか。",
+   "六つの段階に分けています。"
+  ],
+  [
+   "10歳から12歳では、家庭でルールを作るとき、何を求めていますか。",
+   "子どもの意見も取り入れることです。"
+  ],
+  [
+   "専門家の会議は、いつごろ最終的な報告書をまとめる予定ですか。",
+   "12月にもまとめる予定です。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "こども<ruby>家庭<rt>かてい</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>は<ruby>10日<rt>とおか</rt></ruby>、<ruby>専門家<rt>せんもんか</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>きました。",
+   "zh": "儿童家庭厅10日召开了专家会议。",
+   "en": "On the 10th, the Children and Families Agency held a meeting of experts.",
+   "t": [17.76, 31.06]
+  },
+  {
+   "ja": "<ruby>会議<rt>かいぎ</rt></ruby>では、SNSを<ruby>含<rt>ふく</rt></ruby>む<ruby>子<rt>こ</rt></ruby>どものインターネットの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>について、<ruby>親<rt>おや</rt></ruby>がどう<ruby>関<rt>かか</rt></ruby>わればいいか、<ruby>目安<rt>めやす</rt></ruby>が<ruby>示<rt>しめ</rt></ruby>されました。",
+   "zh": "会上就包括社交媒体在内的儿童上网问题，提出了家长应如何参与的参考标准。",
+   "en": "At the meeting, guidelines were presented on how parents should be involved in children's use of the internet, including social media.",
+   "t": [22.06, 30.06]
+  },
+  {
+   "ja": "<ruby>年齢<rt>ねんれい</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせた<ruby>目安<rt>めやす</rt></ruby>を<ruby>国<rt>くに</rt></ruby>が<ruby>示<rt>しめ</rt></ruby>すのは、<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "这是国家首次提出按年龄划分的参考标准。",
+   "en": "It is the first time the government has presented age-based guidelines.",
+   "t": [30.96, 34.06]
+  },
+  {
+   "ja": "<ruby>目安<rt>めやす</rt></ruby>は、0<ruby>歳<rt>さい</rt></ruby>から18<ruby>歳<rt>さい</rt></ruby>までを、<ruby>六<rt>むっ</rt></ruby>つの<ruby>段階<rt>だんかい</rt></ruby>に<ruby>分<rt>わ</rt></ruby>けています。",
+   "zh": "该标准把0岁到18岁分为六个阶段。",
+   "en": "The guidelines divide ages 0 to 18 into six stages.",
+   "t": [34.96, 39.36]
+  },
+  {
+   "ja": "<ruby>年齢<rt>ねんれい</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がるにつれて、<ruby>子<rt>こ</rt></ruby>どもが<ruby>自分<rt>じぶん</rt></ruby>で<ruby>決<rt>き</rt></ruby>められる<ruby>範囲<rt>はんい</rt></ruby>を、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>広<rt>ひろ</rt></ruby>げていく<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>です。",
+   "zh": "其思路是随着年龄增长，逐步扩大孩子可以自己做决定的范围。",
+   "en": "The idea is to gradually widen what children can decide for themselves as they get older.",
+   "t": [40.06, 45.76]
+  },
+  {
+   "ja": "0<ruby>歳<rt>さい</rt></ruby>から2<ruby>歳<rt>さい</rt></ruby>までは、<ruby>保護者<rt>ほごしゃ</rt></ruby>が<ruby>見<rt>み</rt></ruby>る<ruby>内容<rt>ないよう</rt></ruby>を<ruby>選<rt>えら</rt></ruby>び、<ruby>長<rt>なが</rt></ruby>い<ruby>時間<rt>じかん</rt></ruby><ruby>使<rt>つか</rt></ruby>わないようにする<ruby>必要<rt>ひつよう</rt></ruby>があるとしています。",
+   "zh": "0岁到2岁，需要由监护人挑选观看内容，并避免长时间使用。",
+   "en": "For ages 0 to 2, it says parents need to choose what children watch and avoid long periods of use.",
+   "t": [46.56, 53.16]
+  },
+  {
+   "ja": "この<ruby>時期<rt>じき</rt></ruby>は、<ruby>睡眠<rt>すいみん</rt></ruby>や<ruby>食事<rt>しょくじ</rt></ruby>、<ruby>人<rt>ひと</rt></ruby>と<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>関<rt>かか</rt></ruby>わることを<ruby>大切<rt>たいせつ</rt></ruby>にするよう<ruby>求<rt>もと</rt></ruby>めています。",
+   "zh": "这个时期要重视睡眠、饮食以及与人的直接接触。",
+   "en": "At this age, it calls for putting sleep, meals and direct contact with people first.",
+   "t": [54.06, 59.56]
+  },
+  {
+   "ja": "10<ruby>歳<rt>さい</rt></ruby>から12<ruby>歳<rt>さい</rt></ruby>では、<ruby>家庭<rt>かてい</rt></ruby>でルールを<ruby>作<rt>つく</rt></ruby>るときに、<ruby>子<rt>こ</rt></ruby>どもの<ruby>意見<rt>いけん</rt></ruby>も<ruby>取<rt>と</rt></ruby>り<ruby>入<rt>い</rt></ruby>れるよう<ruby>求<rt>もと</rt></ruby>めています。",
+   "zh": "10岁到12岁，要求在家里制定规则时也要听取孩子的意见。",
+   "en": "For ages 10 to 12, it asks families to include children's opinions when making house rules.",
+   "t": [60.46, 66.16]
+  },
+  {
+   "ja": "ルールの<ruby>内容<rt>ないよう</rt></ruby>や<ruby>理由<rt>りゆう</rt></ruby>を、<ruby>親子<rt>おやこ</rt></ruby>で<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>えることが<ruby>大切<rt>たいせつ</rt></ruby>だとしています。",
+   "zh": "认为父母和孩子一起思考规则的内容和理由很重要。",
+   "en": "It says it is important for parents and children to think together about what the rules are and why.",
+   "t": [66.86, 71.06]
+  },
+  {
+   "ja": "SNSをよく<ruby>使<rt>つか</rt></ruby>う<ruby>中学生<rt>ちゅうがくせい</rt></ruby>や<ruby>高校生<rt>こうこうせい</rt></ruby>については、<ruby>管理<rt>かんり</rt></ruby>するよりも、<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いや<ruby>助言<rt>じょげん</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>にすることが<ruby>望<rt>のぞ</rt></ruby>ましいとしています。",
+   "zh": "对于经常使用社交媒体的初中生和高中生，认为与其管控，不如以沟通和建议为主。",
+   "en": "For junior high and high school students, who use social media a lot, it says talking and giving advice is better than controlling them.",
+   "t": [71.96, 80.16]
+  },
+  {
+   "ja": "<ruby>投稿<rt>とうこう</rt></ruby>することの<ruby>危険<rt>きけん</rt></ruby>を<ruby>伝<rt>つた</rt></ruby>えながら、<ruby>本人<rt>ほんにん</rt></ruby>の<ruby>主体性<rt>しゅたいせい</rt></ruby>やプライバシーを<ruby>尊重<rt>そんちょう</rt></ruby>するということです。",
+   "zh": "一边告诉孩子发帖的风险，一边尊重本人的自主性和隐私。",
+   "en": "Parents should explain the risks of posting while respecting the child's independence and privacy.",
+   "t": [80.96, 86.36]
+  },
+  {
+   "ja": "16<ruby>歳<rt>さい</rt></ruby>から18<ruby>歳<rt>さい</rt></ruby>では、<ruby>本人<rt>ほんにん</rt></ruby>の<ruby>判断<rt>はんだん</rt></ruby>を<ruby>基本<rt>きほん</rt></ruby>にして、<ruby>親<rt>おや</rt></ruby>は<ruby>求<rt>もと</rt></ruby>められたときに<ruby>助言<rt>じょげん</rt></ruby>や<ruby>支援<rt>しえん</rt></ruby>をするとしています。",
+   "zh": "16岁到18岁，以本人的判断为基础，家长在被需要时提供建议和支持。",
+   "en": "For ages 16 to 18, the teen's own judgment comes first, and parents give advice and support when asked.",
+   "t": [87.36, 94.66]
+  },
+  {
+   "ja": "SNSへの<ruby>投稿<rt>とうこう</rt></ruby>がどんな<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>持<rt>も</rt></ruby>つか、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>判断<rt>はんだん</rt></ruby>できる<ruby>力<rt>ちから</rt></ruby>を<ruby>育<rt>そだ</rt></ruby>てることを<ruby>重視<rt>じゅうし</rt></ruby>しています。",
+   "zh": "重视培养孩子自己判断社交媒体上的发帖会带来什么影响的能力。",
+   "en": "It puts weight on building the ability to judge for themselves what effects their social media posts can have.",
+   "t": [95.36, 101.26]
+  },
+  {
+   "ja": "<ruby>国内<rt>こくない</rt></ruby>では、<ruby>子<rt>こ</rt></ruby>どものSNS<ruby>利用<rt>りよう</rt></ruby>を<ruby>年齢<rt>ねんれい</rt></ruby>で<ruby>制限<rt>せいげん</rt></ruby>するかどうか、<ruby>議論<rt>ぎろん</rt></ruby>が<ruby>大詰<rt>おおづ</rt></ruby>めを<ruby>迎<rt>むか</rt></ruby>えています。",
+   "zh": "在日本国内，是否按年龄限制儿童使用社交媒体的讨论已进入最后阶段。",
+   "en": "In Japan, the debate over whether to limit children's social media use by age is entering its final stage.",
+   "t": [102.26, 108.16]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>は、この<ruby>目安<rt>めやす</rt></ruby>も<ruby>踏<rt>ふ</rt></ruby>まえて、<ruby>年齢<rt>ねんれい</rt></ruby>による<ruby>一律<rt>いちりつ</rt></ruby>の<ruby>制限<rt>せいげん</rt></ruby>を<ruby>導入<rt>どうにゅう</rt></ruby>するかどうか<ruby>議論<rt>ぎろん</rt></ruby>し、12<ruby>月<rt>がつ</rt></ruby>にも<ruby>最終的<rt>さいしゅうてき</rt></ruby>な<ruby>報告書<rt>ほうこくしょ</rt></ruby>をまとめる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "专家会议将参考这一标准，讨论是否引入按年龄一刀切的限制，最快于12月汇总最终报告。",
+   "en": "The expert panel will take these guidelines into account as it discusses whether to bring in a uniform age limit, and plans to compile a final report as early as December.",
+   "t": [108.86, 118.16]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どもにスマホを<ruby>何歳<rt>なんさい</rt></ruby>から<ruby>持<rt>も</rt></ruby>たせるか。SNSをいつから<ruby>使<rt>つか</rt></ruby>わせるか。<ruby>悩<rt>なや</rt></ruby>んでいる<ruby>家庭<rt>かてい</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>います。",
+   "zh": "几岁给孩子买手机？什么时候让孩子用社交媒体？很多家庭都在为此烦恼吧。",
+   "en": "At what age to give a child a smartphone, when to let them use social media: many families must be wondering.",
+   "t": [120.24, 127.14]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>、<ruby>国<rt>くに</rt></ruby>は、<ruby>年齢<rt>ねんれい</rt></ruby>ごとに、<ruby>親<rt>おや</rt></ruby>がどう<ruby>関<rt>かか</rt></ruby>わればいいかの<ruby>目安<rt>めやす</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "这次，国家按年龄提出了家长该如何参与的参考标准。",
+   "en": "This time, the government has put out guidelines for how parents should be involved at each age.",
+   "t": [128.24, 133.14]
+  },
+  {
+   "ja": "ポイントは、すぐに<ruby>禁止<rt>きんし</rt></ruby>するのではなく、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>任<rt>まか</rt></ruby>せていく、という<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>です。",
+   "zh": "重点在于不是一下子禁止，而是一点一点放手。",
+   "en": "The key idea is not to ban right away, but to hand over little by little.",
+   "t": [134.14, 139.24]
+  },
+  {
+   "ja": "<ruby>小<rt>ちい</rt></ruby>さい<ruby>子<rt>こ</rt></ruby>どもには、まず<ruby>親<rt>おや</rt></ruby>が<ruby>見<rt>み</rt></ruby>るものを<ruby>選<rt>えら</rt></ruby>んであげます。そして、<ruby>長<rt>なが</rt></ruby>い<ruby>時間<rt>じかん</rt></ruby>、<ruby>見<rt>み</rt></ruby>せすぎないようにします。",
+   "zh": "对小孩子，首先由父母帮他们挑选看的内容，并且不让他们看太久。",
+   "en": "For little children, parents first choose what they watch, and make sure they don't watch for too long.",
+   "t": [140.44, 147.34]
+  },
+  {
+   "ja": "<ruby>小学校<rt>しょうがっこう</rt></ruby>の<ruby>高学年<rt>こうがくねん</rt></ruby>くらいになったら、ルールを<ruby>親<rt>おや</rt></ruby>だけで<ruby>決<rt>き</rt></ruby>めないで、<ruby>子<rt>こ</rt></ruby>どもの<ruby>意見<rt>いけん</rt></ruby>も<ruby>聞<rt>き</rt></ruby>きます。",
+   "zh": "到了小学高年级左右，规则不再由父母单方面决定，也要听孩子的意见。",
+   "en": "Around the upper grades of elementary school, parents don't make the rules alone; they listen to the child too.",
+   "t": [148.34, 153.84]
+  },
+  {
+   "ja": "そして<ruby>高校生<rt>こうこうせい</rt></ruby>くらいになったら、<ruby>基本<rt>きほん</rt></ruby>は<ruby>本人<rt>ほんにん</rt></ruby>に<ruby>任<rt>まか</rt></ruby>せます。<ruby>親<rt>おや</rt></ruby>は、<ruby>困<rt>こま</rt></ruby>ったときに<ruby>相談<rt>そうだん</rt></ruby>できる<ruby>相手<rt>あいて</rt></ruby>になる、ということですね。",
+   "zh": "到了高中生左右，基本就交给本人。父母则成为孩子遇到困难时可以商量的人。",
+   "en": "And by around high school, it is basically up to the teen. Parents become someone to talk to when there's a problem.",
+   "t": [154.74, 163.14]
+  },
+  {
+   "ja": "<ruby>中学生<rt>ちゅうがくせい</rt></ruby>や<ruby>高校生<rt>こうこうせい</rt></ruby>にとって、SNSは、<ruby>友<rt>とも</rt></ruby>だちとつながる<ruby>場所<rt>ばしょ</rt></ruby>でもあります。<ruby>目安<rt>めやす</rt></ruby>が、<ruby>管理<rt>かんり</rt></ruby>よりも<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いを<ruby>大切<rt>たいせつ</rt></ruby>にしているのは、そのためかもしれません。",
+   "zh": "对初中生和高中生来说，社交媒体也是与朋友联系的地方。标准重视沟通而非管控，或许正是这个原因。",
+   "en": "For junior high and high school students, social media is also where they connect with friends. That may be why the guidelines value talking over control.",
+   "t": [164.14, 173.84]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>海外<rt>かいがい</rt></ruby>には、もっと<ruby>厳<rt>きび</rt></ruby>しいルールを<ruby>作<rt>つく</rt></ruby>った<ruby>国<rt>くに</rt></ruby>もあります。",
+   "zh": "另一方面，海外也有国家制定了更严格的规定。",
+   "en": "On the other hand, some countries abroad have made much stricter rules.",
+   "t": [174.64, 178.14]
+  },
+  {
+   "ja": "オーストラリアでは、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>から、16<ruby>歳<rt>さい</rt></ruby><ruby>未満<rt>みまん</rt></ruby>の<ruby>子<rt>こ</rt></ruby>どもが、<ruby>大<rt>おお</rt></ruby>きなSNSのアカウントを<ruby>持<rt>も</rt></ruby>てないようにする<ruby>法律<rt>ほうりつ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "在澳大利亚，从去年12月起，开始实施禁止16岁以下儿童在大型社交媒体上拥有账号的法律。",
+   "en": "In Australia, a law started last December to keep children under 16 from having accounts on major social media.",
+   "t": [179.14, 187.14]
+  },
+  {
+   "ja": "ヨーロッパの<ruby>議会<rt>ぎかい</rt></ruby>でも、SNSを<ruby>使<rt>つか</rt></ruby>える<ruby>年齢<rt>ねんれい</rt></ruby>を16<ruby>歳<rt>さい</rt></ruby>からにしよう、という<ruby>決議<rt>けつぎ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "欧洲议会也通过了把可使用社交媒体的年龄定为16岁以上的决议。",
+   "en": "The European Parliament has also passed a resolution calling for social media use to start at 16.",
+   "t": [187.94, 193.54]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>でも、<ruby>同<rt>おな</rt></ruby>じように<ruby>年齢<rt>ねんれい</rt></ruby>で<ruby>一律<rt>いちりつ</rt></ruby>に<ruby>区切<rt>くぎ</rt></ruby>るのかどうか、これから<ruby>決<rt>き</rt></ruby>めることになります。",
+   "zh": "日本是否也同样按年龄一刀切，今后将作出决定。",
+   "en": "Japan will now decide whether it, too, should draw one line by age for everyone.",
+   "t": [194.24, 199.44]
+  },
+  {
+   "ja": "<ruby>年齢<rt>ねんれい</rt></ruby>で<ruby>線<rt>せん</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>くのか。それとも、<ruby>家庭<rt>かてい</rt></ruby>での<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いを<ruby>大切<rt>たいせつ</rt></ruby>にするのか。12<ruby>月<rt>がつ</rt></ruby>の<ruby>報告書<rt>ほうこくしょ</rt></ruby>に<ruby>注目<rt>ちゅうもく</rt></ruby>したいですね。",
+   "zh": "是按年龄划线，还是重视家庭内的沟通？让我们关注12月的报告。",
+   "en": "Draw a line by age, or rely on talking it through at home? Let's keep an eye on the report in December.",
+   "t": [200.34, 207.74]
+  }
+ ]
+}

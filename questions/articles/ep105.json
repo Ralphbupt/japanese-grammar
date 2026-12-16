@@ -1,0 +1,121 @@
+{
+ "id": "ep105",
+ "lv": "N4-N3",
+ "date": "2026-08-07",
+ "title": "秋田市に国内最大級のAIデータセンター建設へ",
+ "zh": "秋田市将建日本最大级AI数据中心",
+ "en": "One of Japan's largest AI data centers to be built in Akita City",
+ "words": [
+  ["建設", "けんせつ", "建设", "construction"],
+  ["人工知能", "じんこうちのう", "人工智能", "artificial intelligence"],
+  ["施設", "しせつ", "设施", "facility"],
+  ["整備", "せいび", "建设；整备", "development; building up (infrastructure)"],
+  ["工業団地", "こうぎょうだんち", "工业园区", "industrial park"],
+  ["建設費", "けんせつひ", "建设费用", "construction cost"],
+  ["見込み", "みこみ", "预计；预期", "outlook; expectation"],
+  ["規模", "きぼ", "规模", "scale; size"],
+  ["稼働", "かどう", "运转；投入运营", "operation (of a facility)"],
+  ["沖合", "おきあい", "近海；海面上", "offshore waters"],
+  ["洋上風力発電", "ようじょうふうりょくはつでん", "海上风力发电", "offshore wind power generation"],
+  ["風車", "ふうしゃ", "风车；风力涡轮机", "wind turbine; windmill"],
+  ["仕組み", "しくみ", "机制；构造", "mechanism; system"],
+  ["急速に", "きゅうそくに", "迅速地", "rapidly"],
+  ["協議", "きょうぎ", "协商；磋商", "talks; consultation"],
+  ["投資", "とうし", "投资", "investment"],
+  ["安全性", "あんぜんせい", "安全性", "safety"],
+  ["再生可能エネルギー", "さいせいかのうエネルギー", "可再生能源", "renewable energy"],
+  ["評価", "ひょうか", "评价；认可", "evaluation; recognition"],
+  ["大使", "たいし", "大使", "ambassador"],
+  ["会談", "かいだん", "会谈", "talks; official meeting"],
+  ["雇用", "こよう", "就业；雇用", "employment"],
+  ["効果", "こうか", "效果", "effect; benefit"],
+  ["人口減少", "じんこうげんしょう", "人口减少", "population decline"],
+  ["産業", "さんぎょう", "产业", "industry"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>秋田市<rt>あきたし</rt></ruby>のIT<ruby>企業<rt>きぎょう</rt></ruby>「エスツー」とアメリカのAI<ruby>企業<rt>きぎょう</rt></ruby>「ビットグリット」は<ruby>6日<rt>むいか</rt></ruby>、<ruby>秋田市<rt>あきたし</rt></ruby>に<ruby>国内<rt>こくない</rt></ruby><ruby>最大級<rt>さいだいきゅう</rt></ruby>のAIデータセンターを<ruby>建設<rt>けんせつ</rt></ruby>する<ruby>計画<rt>けいかく</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "秋田市IT企业\"S2\"和美国AI企业\"bitgrit\"6日宣布，计划在秋田市建设日本国内最大级别的AI数据中心。",
+   "en": "On the 6th, the Akita City IT company \"S2\" and the American AI company \"Bitgrit\" announced a plan to build one of the largest AI data centers in Japan in Akita City.",
+   "t": [25.5, 43.55]
+  },
+  {
+   "ja": "データセンターは、AI、<ruby>人工知能<rt>じんこうちのう</rt></ruby>などの<ruby>計算<rt>けいさん</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う、たくさんのコンピューターを<ruby>集<rt>あつ</rt></ruby>めた<ruby>施設<rt>しせつ</rt></ruby>です。",
+   "zh": "数据中心是汇集大量计算机、用于AI（人工智能）等计算的设施。",
+   "en": "A data center is a facility that gathers many computers used for calculations for AI, artificial intelligence, and other purposes.",
+   "t": [44.25, 55.44]
+  },
+  {
+   "ja": "<ruby>建設<rt>けんせつ</rt></ruby>される<ruby>場所<rt>ばしょ</rt></ruby>は、<ruby>秋田県<rt>あきたけん</rt></ruby>と<ruby>秋田市<rt>あきたし</rt></ruby>が<ruby>整備<rt>せいび</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めている、<ruby>秋田市<rt>あきたし</rt></ruby><ruby>北部<rt>ほくぶ</rt></ruby>の<ruby>工業<rt>こうぎょう</rt></ruby><ruby>団地<rt>だんち</rt></ruby>です。",
+   "zh": "建设地点是秋田县和秋田市正在推进建设的秋田市北部工业园区。",
+   "en": "The construction site is an industrial park in the northern part of Akita City that Akita Prefecture and Akita City are developing.",
+   "t": [56.14, 67.06]
+  },
+  {
+   "ja": "<ruby>建設費<rt>けんせつひ</rt></ruby>は2<ruby>兆円<rt>ちょうえん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>になる<ruby>見込<rt>みこ</rt></ruby>みで、データセンターとしては<ruby>国内<rt>こくない</rt></ruby>で<ruby>最大級<rt>さいだいきゅう</rt></ruby>の<ruby>規模<rt>きぼ</rt></ruby>です。",
+   "zh": "建设费用预计将超过2万亿日元，作为数据中心是日本国内最大级别的规模。",
+   "en": "The construction cost is expected to be more than 2 trillion yen, one of the largest in scale for a data center in Japan.",
+   "t": [67.76, 78.24]
+  },
+  {
+   "ja": "2つの<ruby>会社<rt>かいしゃ</rt></ruby>は、2030<ruby>年代前半<rt>ねんだいぜんはん</rt></ruby>の<ruby>稼働<rt>かどう</rt></ruby><ruby>開始<rt>かいし</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>しています。",
+   "zh": "两家公司力争在2030年代前半期开始运营。",
+   "en": "The two companies are aiming to start operations in the early 2030s.",
+   "t": [78.94, 87.3]
+  },
+  {
+   "ja": "<ruby>電力<rt>でんりょく</rt></ruby>には、<ruby>秋田県<rt>あきたけん</rt></ruby>の<ruby>沖合<rt>おきあい</rt></ruby>で<ruby>進<rt>すす</rt></ruby>んでいる<ruby>洋上<rt>ようじょう</rt></ruby><ruby>風力発電<rt>ふうりょくはつでん</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>を<ruby>活用<rt>かつよう</rt></ruby>する<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "电力方面，计划利用秋田县近海正在推进的海上风力发电的电力。",
+   "en": "For power, they plan to use electricity from offshore wind power being developed off the coast of Akita Prefecture.",
+   "t": [88, 98.46]
+  },
+  {
+   "ja": "<ruby>洋上<rt>ようじょう</rt></ruby><ruby>風力発電<rt>ふうりょくはつでん</rt></ruby>は、<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>風車<rt>ふうしゃ</rt></ruby>を<ruby>建<rt>た</rt></ruby>てて、<ruby>風<rt>かぜ</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>電気<rt>でんき</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>仕組<rt>しく</rt></ruby>みです。",
+   "zh": "海上风力发电是在海上建造大型风车、利用风力发电的机制。",
+   "en": "Offshore wind power is a system that builds large windmills on the sea and makes electricity with the power of the wind.",
+   "t": [99.16, 109.94]
+  },
+  {
+   "ja": "AIの<ruby>利用<rt>りよう</rt></ruby>が<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>急速<rt>きゅうそく</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がり、<ruby>計算<rt>けいさん</rt></ruby>のための<ruby>電力<rt>でんりょく</rt></ruby>とデータセンターが<ruby>足<rt>た</rt></ruby>りなくなっています。",
+   "zh": "AI的应用正在全世界迅速普及，用于计算的电力和数据中心正变得不够用。",
+   "en": "The use of AI is spreading rapidly around the world, and there is a shortage of power and data centers for calculations.",
+   "t": [110.64, 121.6]
+  },
+  {
+   "ja": "この<ruby>計画<rt>けいかく</rt></ruby>には、<ruby>中東<rt>ちゅうとう</rt></ruby>のアラブ<ruby>首長国連邦<rt>しゅちょうこくれんぽう</rt></ruby>が<ruby>投資<rt>とうし</rt></ruby>する<ruby>方向<rt>ほうこう</rt></ruby>で、<ruby>協議<rt>きょうぎ</rt></ruby>が<ruby>進<rt>すす</rt></ruby>められています。",
+   "zh": "中东的阿拉伯联合酋长国正朝着向该计划投资的方向推进协商。",
+   "en": "Discussions are underway with the United Arab Emirates in the Middle East moving toward investing in this plan.",
+   "t": [122.3, 133.3]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>安全性<rt>あんぜんせい</rt></ruby>や、<ruby>再生可能<rt>さいせいかのう</rt></ruby>エネルギーを<ruby>活用<rt>かつよう</rt></ruby>できることが、<ruby>評価<rt>ひょうか</rt></ruby>されたということです。",
+   "zh": "据悉，日本的安全性以及能够利用可再生能源这一点得到了认可。",
+   "en": "It is said that Japan's safety and the ability to use renewable energy were valued.",
+   "t": [134, 144.17]
+  },
+  {
+   "ja": "<ruby>今月<rt>こんげつ</rt></ruby>19<ruby>日<rt>にち</rt></ruby>には、アラブ<ruby>首長国連邦<rt>しゅちょうこくれんぽう</rt></ruby>の<ruby>大使<rt>たいし</rt></ruby>らが<ruby>秋田県<rt>あきたけん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れ、<ruby>知事<rt>ちじ</rt></ruby>や<ruby>市長<rt>しちょう</rt></ruby>と<ruby>会談<rt>かいだん</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "本月19日，阿拉伯联合酋长国大使等人将访问秋田县，与知事和市长举行会谈。",
+   "en": "On the 19th of this month, the UAE ambassador and others are scheduled to visit Akita Prefecture and hold talks with the governor and the mayor.",
+   "t": [144.87, 157.16]
+  },
+  {
+   "ja": "<ruby>秋田県<rt>あきたけん</rt></ruby>は、<ruby>国<rt>くに</rt></ruby>がデータセンターの<ruby>整備<rt>せいび</rt></ruby>に<ruby>適<rt>てき</rt></ruby>しているとして<ruby>選<rt>えら</rt></ruby>んだ、<ruby>全国<rt>ぜんこく</rt></ruby>9つの<ruby>地域<rt>ちいき</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "秋田县是国家选定的适合建设数据中心的全国9个地区之一。",
+   "en": "Akita Prefecture is one of nine regions nationwide that the government selected as suitable for developing data centers.",
+   "t": [157.86, 169.21]
+  },
+  {
+   "ja": "<ruby>建設<rt>けんせつ</rt></ruby>が<ruby>実現<rt>じつげん</rt></ruby>すれば、<ruby>多<rt>おお</rt></ruby>くの<ruby>雇用<rt>こよう</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれ、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>経済<rt>けいざい</rt></ruby>への<ruby>大<rt>おお</rt></ruby>きな<ruby>効果<rt>こうか</rt></ruby>が<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "如果建设得以实现，将创造大量就业，预计会对当地经济产生巨大效果。",
+   "en": "If the construction is realized, many jobs will be created, and a big effect on the local economy is expected.",
+   "t": [169.91, 180.52]
+  },
+  {
+   "ja": "<ruby>県<rt>けん</rt></ruby>と<ruby>市<rt>し</rt></ruby>は、この<ruby>計画<rt>けいかく</rt></ruby>を、<ruby>人口<rt>じんこう</rt></ruby><ruby>減少<rt>げんしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く<ruby>秋田<rt>あきた</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>産業<rt>さんぎょう</rt></ruby>のチャンスにしたいとしています。",
+   "zh": "县和市表示，希望把该计划变成人口持续减少的秋田的新产业机会。",
+   "en": "The prefecture and the city say they want to make this plan a chance for a new industry in Akita, where the population continues to decline.",
+   "t": [181.22, 192.19]
+  }
+ ]
+}

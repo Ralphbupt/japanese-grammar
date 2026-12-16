@@ -1,0 +1,80 @@
+{
+ "id": "ep295",
+ "lv": "N5-N4",
+ "date": "2026-11-20",
+ "title": "ボージョレ・ヌーボーが解禁、今年はアルコールが過去最高",
+ "zh": "博若莱新酒解禁，今年酒精度创新高",
+ "en": "Beaujolais Nouveau goes on sale, with record-high alcohol",
+ "words": [
+  ["販売", "はんばい", "销售；出售", "sale; selling"],
+  ["とれる", "とれる", "收获；采摘到", "to be harvested; to be picked"],
+  ["夜中", "よなか", "半夜；深夜", "the middle of the night"],
+  ["感じる", "かんじる", "感觉；感受到", "to feel; to sense"],
+  ["熟す", "じゅくす", "成熟；熟透", "to ripen"],
+  ["今までで一番", "いままでで いちばん", "迄今为止最……", "the most ever; the highest so far"],
+  ["値段", "ねだん", "价格", "price"],
+  ["酔う", "よう", "喝醉", "to get drunk"]
+ ],
+ "s": [
+  {
+   "ja": "フランスのワインの<ruby>新<rt>あたら</rt></ruby>しいお<ruby>酒<rt>さけ</rt></ruby>、「ボージョレ・ヌーボー」の<ruby>販売<rt>はんばい</rt></ruby>が、11<ruby>月<rt>がつ</rt></ruby>19<ruby>日<rt>にち</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "法国葡萄酒的新酒“博若莱新酒”于11月19日开始销售。",
+   "en": "Sales of Beaujolais Nouveau, the new wine from France, began on November 19th.",
+   "t": [15.54, 26.72]
+  },
+  {
+   "ja": "ボージョレ・ヌーボーは、その<ruby>年<rt>ねん</rt></ruby>にとれたブドウで<ruby>作<rt>つく</rt></ruby>るワインです。",
+   "zh": "博若莱新酒是用当年收获的葡萄酿造的葡萄酒。",
+   "en": "Beaujolais Nouveau is wine made from grapes picked that year.",
+   "t": [27.42, 34.84]
+  },
+  {
+   "ja": "<ruby>毎年<rt>まいとし</rt></ruby>11<ruby>月<rt>がつ</rt></ruby>の3<ruby>回目<rt>かいめ</rt></ruby>の<ruby>木曜日<rt>もくようび</rt></ruby>に、<ruby>世界<rt>せかい</rt></ruby>で<ruby>同<rt>おな</rt></ruby>じ<ruby>日<rt>ひ</rt></ruby>に<ruby>売<rt>う</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めます。",
+   "zh": "每年11月的第3个星期四，全世界在同一天开始销售。",
+   "en": "Every year, it goes on sale on the same day around the world, on the third Thursday of November.",
+   "t": [35.54, 44.2]
+  },
+  {
+   "ja": "<ruby>札幌<rt>さっぽろ</rt></ruby>のコンビニでは、<ruby>夜中<rt>よなか</rt></ruby>の0<ruby>時<rt>じ</rt></ruby>に<ruby>売<rt>う</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めて、ワインを<ruby>少<rt>すこ</rt></ruby>し<ruby>飲<rt>の</rt></ruby>んでみる<ruby>会<rt>かい</rt></ruby>も<ruby>開<rt>ひら</rt></ruby>きました。",
+   "zh": "札幌的一家便利店在半夜0点开始销售，还举办了试饮会。",
+   "en": "A convenience store in Sapporo started selling it at midnight and also held a tasting event.",
+   "t": [44.9, 55.1]
+  },
+  {
+   "ja": "ソムリエは、「<ruby>甘<rt>あま</rt></ruby>さを<ruby>感<rt>かん</rt></ruby>じる、<ruby>果物<rt>くだもの</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>がいっぱいのワインです」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "侍酒师说：“这是一款能感受到甜味、果味十足的葡萄酒。”",
+   "en": "A sommelier said, \"It's a wine full of fruit flavor, where you can feel the sweetness.\"",
+   "t": [55.8, 65.28]
+  },
+  {
+   "ja": "このコンビニでは、1<ruby>本<rt>ほん</rt></ruby>2000<ruby>円<rt>えん</rt></ruby>ぐらいで<ruby>売<rt>う</rt></ruby>っています。",
+   "zh": "这家便利店的售价约为每瓶2000日元。",
+   "en": "This convenience store sells it for about 2,000 yen a bottle.",
+   "t": [65.98, 72.27]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>のフランスはとても<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いたため、ブドウがよく<ruby>熟<rt>じゅく</rt></ruby>しました。",
+   "zh": "今年法国持续炎热，所以葡萄熟得很好。",
+   "en": "This year France had a long run of very hot days, so the grapes ripened well.",
+   "t": [72.97, 81.11]
+  },
+  {
+   "ja": "アルコールの<ruby>強<rt>つよ</rt></ruby>さは、<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby>です。",
+   "zh": "酒精度是迄今为止最高的。",
+   "en": "Its alcohol strength is the highest ever.",
+   "t": [81.81, 87.47]
+  },
+  {
+   "ja": "<ruby>作<rt>つく</rt></ruby>るお<ruby>金<rt>かね</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなっていますが、<ruby>大阪<rt>おおさか</rt></ruby>のデパートでは、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>去年<rt>きょねん</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じにしました。",
+   "zh": "虽然生产成本在上涨，但大阪的一家百货店把价格定得和去年一样。",
+   "en": "Production costs are rising, but a department store in Osaka kept its prices the same as last year.",
+   "t": [88.17, 97.89]
+  },
+  {
+   "ja": "<ruby>飲<rt>の</rt></ruby>んだ<ruby>人<rt>ひと</rt></ruby>は、「おいしいです。<ruby>酔<rt>よ</rt></ruby>うのが<ruby>早<rt>はや</rt></ruby>いような<ruby>感<rt>かん</rt></ruby>じがします」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "喝过的人说：“很好喝。感觉醉得好像比较快。”",
+   "en": "A person who drank it said, \"It's delicious. I feel like I'm getting drunk faster.\"",
+   "t": [98.59, 108.79]
+  }
+ ]
+}

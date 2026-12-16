@@ -1,0 +1,110 @@
+{
+ "id": "ep302",
+ "lv": "N4-N3",
+ "date": "2026-11-23",
+ "title": "タワーレコードに不正アクセス、個人情報1100万件が流出",
+ "zh": "淘儿唱片网店遭非法访问，1100万条个人信息外泄",
+ "en": "Tower Records online shop hacked, 11 million customer records leaked",
+ "words": [
+  ["不正", "ふせい", "非法；不正当", "illegal; unauthorized; dishonest"],
+  ["漏れる", "もれる", "泄露；漏出", "to leak; to get out"],
+  ["届ける", "とどける", "送到；递送", "to deliver; to bring to someone"],
+  ["含まれる", "ふくまれる", "被包含；包括在内", "to be included"],
+  ["再開する", "さいかいする", "重新开始；恢复", "to restart; to reopen"],
+  ["怪しい", "あやしい", "可疑的", "suspicious; fishy"],
+  ["入力する", "にゅうりょくする", "输入（数据）", "to enter; to type in (data)"],
+  ["勧める", "すすめる", "建议；劝", "to recommend; to advise"]
+ ],
+ "s": [
+  {
+   "ja": "CDや<ruby>音楽<rt>おんがく</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>売<rt>う</rt></ruby>っている「タワーレコード」は、<ruby>通信販売<rt>つうしんはんばい</rt></ruby>のサイトが<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>にアクセスされたと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "销售CD等音乐商品的“淘儿唱片”（Tower Records）宣布，其网购网站遭到了外部的非法访问。",
+   "en": "Tower Records, which sells CDs and other music products, announced that its online shopping site was illegally accessed from outside.",
+   "t": [16.24, 29.53]
+  },
+  {
+   "ja": "タワーレコードは、<ruby>全国<rt>ぜんこく</rt></ruby>に<ruby>店<rt>みせ</rt></ruby>がある、<ruby>大<rt>おお</rt></ruby>きな<ruby>音楽<rt>おんがく</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>です。",
+   "zh": "淘儿唱片是在全国都有门店的大型音乐商店。",
+   "en": "Tower Records is a large music store chain with shops across the country.",
+   "t": [30.23, 37.77]
+  },
+  {
+   "ja": "お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>個人情報<rt>こじんじょうほう</rt></ruby>、およそ1100<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が、<ruby>外<rt>そと</rt></ruby>に<ruby>漏<rt>も</rt></ruby>れたということです。",
+   "zh": "据称，顾客的个人信息约1100万条泄露到了外部。",
+   "en": "About 11 million items of customers' personal information are said to have leaked out.",
+   "t": [38.47, 47.8]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>によると、19<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>5<ruby>時<rt>じ</rt></ruby>10<ruby>分<rt>ふん</rt></ruby>ごろ、<ruby>不正<rt>ふせい</rt></ruby>なアクセスに<ruby>気<rt>き</rt></ruby>がつきました。",
+   "zh": "据公司称，19日下午5点10分左右，他们发现了非法访问。",
+   "en": "According to the company, it noticed the unauthorized access at about 5:10 p.m. on the 19th.",
+   "t": [48.5, 57.6]
+  },
+  {
+   "ja": "そして、すぐにサイトを<ruby>止<rt>と</rt></ruby>めて、<ruby>調<rt>しら</rt></ruby>べ<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "随后，公司立即关闭了网站，开始进行调查。",
+   "en": "It then immediately shut down the site and started investigating.",
+   "t": [58.3, 64.64]
+  },
+  {
+   "ja": "<ruby>漏<rt>も</rt></ruby>れた<ruby>情報<rt>じょうほう</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>いのは、メールアドレスや<ruby>会員<rt>かいいん</rt></ruby>のIDなど、ログインに<ruby>使<rt>つか</rt></ruby>う<ruby>情報<rt>じょうほう</rt></ruby>で、およそ1021<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>です。",
+   "zh": "泄露的信息中最多的是邮箱地址、会员ID等登录用的信息，约1021万条。",
+   "en": "The largest group of leaked data is login information such as email addresses and member IDs, about 10.21 million items.",
+   "t": [65.34, 79.52]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>生<rt>う</rt></ruby>まれた<ruby>日<rt>ひ</rt></ruby>などの<ruby>情報<rt>じょうほう</rt></ruby>も、およそ278<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby><ruby>漏<rt>も</rt></ruby>れました。",
+   "zh": "姓名、出生日期等信息也泄露了约278万条。",
+   "en": "Information such as names and dates of birth, about 2.78 million items, also leaked.",
+   "t": [80.22, 88.69]
+  },
+  {
+   "ja": "また、<ruby>住所<rt>じゅうしょ</rt></ruby>や<ruby>電話番号<rt>でんわばんごう</rt></ruby>など、<ruby>品物<rt>しなもの</rt></ruby>を<ruby>届<rt>とど</rt></ruby>けるための<ruby>情報<rt>じょうほう</rt></ruby>も、およそ78<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>ありました。",
+   "zh": "此外，还有住址、电话号码等用于配送商品的信息约78万条。",
+   "en": "There were also about 780,000 items of delivery information, such as addresses and phone numbers.",
+   "t": [89.39, 100.79]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>会員<rt>かいいん</rt></ruby>だけでなく、やめてから3<ruby>年<rt>ねん</rt></ruby><ruby>以内<rt>いない</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "不仅是现在的会员，退会3年以内的人的信息也包含在内。",
+   "en": "It includes not only current members but also people who quit within the last three years.",
+   "t": [101.49, 110.18]
+  },
+  {
+   "ja": "クレジットカードの<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>漏<rt>も</rt></ruby>れていないということです。",
+   "zh": "据称，信用卡信息没有泄露。",
+   "en": "Credit card information reportedly did not leak.",
+   "t": [110.88, 117.19]
+  },
+  {
+   "ja": "<ruby>通信販売<rt>つうしんはんばい</rt></ruby>のサイトは<ruby>今<rt>いま</rt></ruby>も<ruby>止<rt>と</rt></ruby>まっていて、いつ<ruby>再開<rt>さいかい</rt></ruby>するかは、まだ<ruby>決<rt>き</rt></ruby>まっていません。",
+   "zh": "网购网站目前仍处于停止状态，何时恢复还没有确定。",
+   "en": "The online shopping site is still down, and it has not yet been decided when it will reopen.",
+   "t": [117.89, 127.71]
+  },
+  {
+   "ja": "すでに<ruby>注文<rt>ちゅうもん</rt></ruby>された<ruby>商品<rt>しょうひん</rt></ruby>は、23<ruby>日<rt>にち</rt></ruby>から<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>送<rt>おく</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めるということです。",
+   "zh": "据称，已经下单的商品将从23日起依次开始发货。",
+   "en": "Products that have already been ordered will be shipped in turn starting on the 23rd.",
+   "t": [128.41, 137.84]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、タワーレコードのふりをした<ruby>怪<rt>あや</rt></ruby>しいメールに、<ruby>気<rt>き</rt></ruby>をつけるよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "公司呼吁大家注意冒充淘儿唱片的可疑邮件。",
+   "en": "The company is urging people to watch out for suspicious emails pretending to be from Tower Records.",
+   "t": [138.54, 148.04]
+  },
+  {
+   "ja": "メールの<ruby>中<rt>なか</rt></ruby>のリンクを<ruby>開<rt>ひら</rt></ruby>いたり、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>を<ruby>入力<rt>にゅうりょく</rt></ruby>したりしないでほしいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "公司表示，希望大家不要打开邮件中的链接，也不要输入个人信息。",
+   "en": "It says it wants people not to open links in such emails or enter their personal information.",
+   "t": [148.74, 158.42]
+  },
+  {
+   "ja": "また、ほかのサイトで<ruby>同<rt>おな</rt></ruby>じパスワードを<ruby>使<rt>つか</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>には、すぐに<ruby>変<rt>か</rt></ruby>えるよう<ruby>勧<rt>すす</rt></ruby>めています。",
+   "zh": "此外，公司还建议在其他网站使用相同密码的人立即更改密码。",
+   "en": "It also recommends that people who use the same password on other sites change it right away.",
+   "t": [159.12, 168.96]
+  }
+ ]
+}

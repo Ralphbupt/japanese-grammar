@@ -1,0 +1,76 @@
+{
+ "id": "ep030",
+ "lv": "N5-N4",
+ "date": "2026-06-21",
+ "title": "高校生の就職が好調、仕事の数が過去最高に",
+ "zh": "高中生就业形势向好 岗位数创历史新高",
+ "en": "High school job market booms with record openings",
+ "words": [
+  ["就職", "しゅうしょく", "就业、找工作", "getting a job; employment"],
+  ["卒業", "そつぎょう", "毕业", "graduation"],
+  ["働く", "はたらく", "工作、劳动", "to work"],
+  ["仕事", "しごと", "工作", "job; work"],
+  ["数", "かず", "数量、数目", "number; count"],
+  ["人手", "ひとで", "人手、劳动力", "manpower; helping hands"],
+  ["若い", "わかい", "年轻", "young"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["思う", "おもう", "想、认为", "to think; to feel"],
+  ["給料", "きゅうりょう", "工资、薪水", "salary; pay"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>に<ruby>高校<rt>こうこう</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>の<ruby>就職<rt>しゅうしょく</rt></ruby>が、とても<ruby>良<rt>よ</rt></ruby>い<ruby>状況<rt>じょうきょう</rt></ruby>です。",
+   "zh": "明年春天高中毕业的人，就业形势非常好。",
+   "en": "The job situation for people graduating from high school next spring is very good.",
+   "t": [20.15, 27.83]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>が「<ruby>働<rt>はたら</rt></ruby>いてほしい」と<ruby>言<rt>い</rt></ruby>う<ruby>数<rt>かず</rt></ruby>が、<ruby>高校生<rt>こうこうせい</rt></ruby><ruby>一人<rt>ひとり</rt></ruby>に<ruby>対<rt>たい</rt></ruby>してたくさんあります。",
+   "zh": "企业说「希望你来工作」的数量，对每一个高中生来说都很多。",
+   "en": "There are many job offers from companies saying \"we want you to work for us\" for each high school student.",
+   "t": [28.53, 36.79]
+  },
+  {
+   "ja": "<ruby>一人<rt>ひとり</rt></ruby>の<ruby>高校生<rt>こうこうせい</rt></ruby>に、<ruby>平均<rt>へいきん</rt></ruby>で4つ<ruby>以上<rt>いじょう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>があるそうです。",
+   "zh": "据说每个高中生平均有4个以上的工作机会。",
+   "en": "Reportedly, there are on average more than 4 jobs for each high school student.",
+   "t": [37.49, 44.5]
+  },
+  {
+   "ja": "これは、<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた1988<ruby>年<rt>ねん</rt></ruby>から、<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>い<ruby>数<rt>かず</rt></ruby>です。",
+   "zh": "这是自1988年开始调查以来最多的数字。",
+   "en": "This is the highest number since the survey began in 1988.",
+   "t": [45.2, 53.62]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>くの<ruby>会社<rt>かいしゃ</rt></ruby>で、<ruby>人手<rt>ひとで</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないからです。",
+   "zh": "原因是很多公司人手不足。",
+   "en": "The reason is that many companies do not have enough workers.",
+   "t": [54.32, 60.34]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>減<rt>へ</rt></ruby>っています。",
+   "zh": "在日本，年轻人的数量正在一点点减少。",
+   "en": "In Japan, the number of young people is gradually decreasing.",
+   "t": [61.04, 67.12]
+  },
+  {
+   "ja": "だから、<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>高校生<rt>こうこうせい</rt></ruby>にも、<ruby>来<rt>き</rt></ruby>てほしいと<ruby>思<rt>おも</rt></ruby>っています。",
+   "zh": "所以，公司也希望高中生能来（工作）。",
+   "en": "So companies want high school students to come to them, too.",
+   "t": [67.82, 74.51]
+  },
+  {
+   "ja": "<ruby>給料<rt>きゅうりょう</rt></ruby>を、<ruby>大学<rt>だいがく</rt></ruby>を<ruby>出<rt>で</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じくらいに<ruby>上<rt>あ</rt></ruby>げる<ruby>会社<rt>かいしゃ</rt></ruby>も<ruby>出<rt>で</rt></ruby>てきました。",
+   "zh": "也出现了把工资提高到与大学毕业生差不多的公司。",
+   "en": "Some companies have even raised salaries to about the same level as for university graduates.",
+   "t": [75.21, 82.44]
+  },
+  {
+   "ja": "<ruby>高校生<rt>こうこうせい</rt></ruby>にとっては、<ruby>仕事<rt>しごと</rt></ruby>を<ruby>選<rt>えら</rt></ruby>びやすい、うれしいニュースです。",
+   "zh": "对高中生来说，这是一条更容易选择工作的好消息。",
+   "en": "For high school students, it is happy news that makes it easier to choose a job.",
+   "t": [83.14, 90.1]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "ep206",
+ "lv": "N4-N3",
+ "date": "2026-10-06",
+ "title": "ノーベル生理学・医学賞、「光遺伝学」の米独3氏に",
+ "zh": "诺贝尔生理学或医学奖授予“光遗传学”美德3位学者",
+ "en": "Nobel medicine prize goes to 3 US and German optogenetics scientists",
+ "words": [
+  ["研究者", "けんきゅうしゃ", "研究人员", "researcher"],
+  ["発表", "はっぴょう", "发表，公布", "announcement, to announce"],
+  ["教授", "きょうじゅ", "教授", "professor"],
+  ["受賞", "じゅしょう", "获奖", "winning a prize"],
+  ["操作", "そうさ", "操作，控制", "operation, control"],
+  ["反応", "はんのう", "反应", "reaction, to react"],
+  ["開発", "かいはつ", "开发，研制", "development, to develop"],
+  ["当てる", "あてる", "照射，碰上", "to shine on, to hit"],
+  ["関係", "かんけい", "关系", "relationship, connection"],
+  ["脳", "のう", "脑", "brain"],
+  ["期待", "きたい", "期待", "hope, expectation"],
+  ["盛ん", "さかん", "兴盛，活跃", "active, thriving"],
+  ["授賞式", "じゅしょうしき", "颁奖典礼", "award ceremony"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>のノーベル<ruby>生理学<rt>せいりがく</rt></ruby>・<ruby>医学<rt>いがく</rt></ruby><ruby>賞<rt>しょう</rt></ruby>に、アメリカとドイツの<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>3<ruby>人<rt>にん</rt></ruby>が<ruby>選<rt>えら</rt></ruby>ばれました。",
+   "zh": "今年的诺贝尔生理学或医学奖授予了美国和德国的三名研究人员。",
+   "en": "This year's Nobel Prize in Physiology or Medicine has been awarded to three researchers from the United States and Germany.",
+   "t": [16.77, 26.8]
+  },
+  {
+   "ja": "スウェーデンのカロリンスカ<ruby>研究所<rt>けんきゅうしょ</rt></ruby>が、<ruby>5日<rt>いつか</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "瑞典卡罗林斯卡医学院于5日宣布了这一消息。",
+   "en": "Sweden's Karolinska Institute announced it on the 5th.",
+   "t": [27.5, 34.44]
+  },
+  {
+   "ja": "<ruby>選<rt>えら</rt></ruby>ばれたのは、アメリカのスタンフォード<ruby>大学<rt>だいがく</rt></ruby>のカール・ダイセロス<ruby>教授<rt>きょうじゅ</rt></ruby>たちです。",
+   "zh": "获奖者包括美国斯坦福大学的卡尔·戴瑟罗斯教授等人。",
+   "en": "The winners are Professor Karl Deisseroth of Stanford University in the United States and his colleagues.",
+   "t": [35.14, 43.87]
+  },
+  {
+   "ja": "ドイツのペーター・ヘーゲマンさんとゲオルク・ナーゲルさんも、いっしょに<ruby>受賞<rt>じゅしょう</rt></ruby>します。",
+   "zh": "德国的彼得·黑格曼和格奥尔格·纳格尔也将一同获奖。",
+   "en": "Peter Hegemann and Georg Nagel of Germany will share the prize.",
+   "t": [44.57, 53.62]
+  },
+  {
+   "ja": "3<ruby>人<rt>にん</rt></ruby>は、<ruby>光<rt>ひかり</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って<ruby>細胞<rt>さいぼう</rt></ruby>の<ruby>働<rt>はたら</rt></ruby>きを<ruby>操作<rt>そうさ</rt></ruby>する「<ruby>光<rt>ひかり</rt></ruby><ruby>遺伝学<rt>いでんがく</rt></ruby>」という<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "三人创造了一种利用光来控制细胞活动的技术，叫做“光遗传学”。",
+   "en": "The three created a technique called \"optogenetics,\" which uses light to control how cells work.",
+   "t": [54.32, 65.22]
+  },
+  {
+   "ja": "ヘーゲマンさんとナーゲルさんは、<ruby>藻<rt>も</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に、<ruby>光<rt>ひかり</rt></ruby>に<ruby>反応<rt>はんのう</rt></ruby>するたんぱく<ruby>質<rt>しつ</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけました。",
+   "zh": "黑格曼和纳格尔在藻类中发现了一种对光有反应的蛋白质。",
+   "en": "Hegemann and Nagel found proteins in algae that respond to light.",
+   "t": [65.92, 75.47]
+  },
+  {
+   "ja": "ダイセロス<ruby>教授<rt>きょうじゅ</rt></ruby>は、このたんぱく<ruby>質<rt>しつ</rt></ruby>を<ruby>脳<rt>のう</rt></ruby>の<ruby>神経細胞<rt>しんけいさいぼう</rt></ruby>に<ruby>入<rt>い</rt></ruby>れる<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>開発<rt>かいはつ</rt></ruby>しました。",
+   "zh": "戴瑟罗斯教授开发了把这种蛋白质导入大脑神经细胞的方法。",
+   "en": "Professor Deisseroth developed a method for putting these proteins into nerve cells in the brain.",
+   "t": [76.17, 85.94]
+  },
+  {
+   "ja": "<ruby>光<rt>ひかり</rt></ruby>を<ruby>当<rt>あ</rt></ruby>てると、<ruby>神経細胞<rt>しんけいさいぼう</rt></ruby>のスイッチを<ruby>入<rt>い</rt></ruby>れたり<ruby>切<rt>き</rt></ruby>ったりすることができます。",
+   "zh": "用光照射，就可以打开或关闭神经细胞的开关。",
+   "en": "When light is shone on them, nerve cells can be switched on and off.",
+   "t": [86.64, 95.2]
+  },
+  {
+   "ja": "この<ruby>技術<rt>ぎじゅつ</rt></ruby>によって、<ruby>特定<rt>とくてい</rt></ruby>の<ruby>神経<rt>しんけい</rt></ruby>の<ruby>働<rt>はたら</rt></ruby>きと<ruby>行動<rt>こうどう</rt></ruby>の<ruby>関係<rt>かんけい</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かるようになりました。",
+   "zh": "通过这项技术，人们弄清了特定神经的活动与行为之间的关系。",
+   "en": "This technique has made it possible to understand the relationship between the activity of specific nerves and behavior.",
+   "t": [95.9, 105.38]
+  },
+  {
+   "ja": "<ruby>光<rt>ひかり</rt></ruby><ruby>遺伝学<rt>いでんがく</rt></ruby>は、<ruby>脳<rt>のう</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>えたと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说光遗传学大大改变了脑科学研究。",
+   "en": "Optogenetics is said to have greatly changed brain research.",
+   "t": [106.08, 113.14]
+  },
+  {
+   "ja": "また、<ruby>目<rt>め</rt></ruby>の<ruby>病気<rt>びょうき</rt></ruby>の<ruby>治療<rt>ちりょう</rt></ruby>にも<ruby>使<rt>つか</rt></ruby>えると<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "此外，人们还期待它能用于治疗眼部疾病。",
+   "en": "It is also expected to be useful in treating eye diseases.",
+   "t": [113.84, 120.63]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>日本人<rt>にほんじん</rt></ruby>の<ruby>受賞<rt>じゅしょう</rt></ruby>はありませんでしたが、<ruby>日本<rt>にほん</rt></ruby>でも<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>などで<ruby>研究<rt>けんきゅう</rt></ruby>が<ruby>盛<rt>さか</rt></ruby>んです。",
+   "zh": "今年没有日本人获奖，但在日本，东京大学等机构的相关研究也很活跃。",
+   "en": "No Japanese person won this year, but research in this field is also active in Japan, at places such as the University of Tokyo.",
+   "t": [121.33, 131.63]
+  },
+  {
+   "ja": "<ruby>授賞式<rt>じゅしょうしき</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>にスウェーデンのストックホルムで<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "颁奖典礼将于12月10日在瑞典斯德哥尔摩举行。",
+   "en": "The award ceremony will be held on December 10 in Stockholm, Sweden.",
+   "t": [132.33, 140.2]
+  }
+ ]
+}

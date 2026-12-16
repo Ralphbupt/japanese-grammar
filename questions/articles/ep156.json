@@ -1,0 +1,118 @@
+{
+ "id": "ep156",
+ "lv": "N4-N3",
+ "date": "2026-09-11",
+ "title": "コメ農家の廃業・倒産が過去最多ペース",
+ "zh": "稻农停业和破产数量创历史最快速度",
+ "en": "Rice farmers quitting and going bankrupt at record pace",
+ "words": [
+  ["廃業", "はいぎょう", "歇业，停业", "closing a business for good"],
+  ["倒産", "とうさん", "破产，倒闭", "bankruptcy"],
+  ["休業", "きゅうぎょう", "暂停营业", "suspension of business"],
+  ["調査会社", "ちょうさがいしゃ", "调查公司", "research company"],
+  ["連続", "れんぞく", "连续", "consecutive; in a row"],
+  ["可能性", "かのうせい", "可能性", "possibility"],
+  ["利益", "りえき", "利润，收益", "profit"],
+  ["経営", "けいえい", "经营", "management; running a business"],
+  ["経営者", "けいえいしゃ", "经营者", "business owner; manager"],
+  ["高齢化", "こうれいか", "老龄化", "aging (of a population)"],
+  ["平均年齢", "へいきんねんれい", "平均年龄", "average age"],
+  ["買い替える", "かいかえる", "换购，买新的替换", "to replace with a new one"],
+  ["肥料", "ひりょう", "肥料", "fertilizer"],
+  ["農薬", "のうやく", "农药", "agricultural chemicals; pesticide"],
+  ["費用", "ひよう", "费用", "cost; expense"],
+  ["農協", "のうきょう", "农协", "agricultural cooperative"],
+  ["買い取る", "かいとる", "收购", "to buy up; to purchase"],
+  ["見通し", "みとおし", "前景，预期", "outlook; forecast"],
+  ["成り立つ", "なりたつ", "成立，维持下去", "to be viable; to hold together"],
+  ["猛暑", "もうしょ", "酷暑", "intense heat"],
+  ["仕組み", "しくみ", "机制，体制", "system; mechanism"],
+  ["指摘", "してき", "指出", "pointing out"]
+ ],
+ "s": [
+  {
+   "ja": "コメを<ruby>作<rt>つく</rt></ruby>る<ruby>農家<rt>のうか</rt></ruby>の<ruby>廃業<rt>はいぎょう</rt></ruby>や<ruby>倒産<rt>とうさん</rt></ruby>が、ことしも<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>のペースで<ruby>増<rt>ふ</rt></ruby>えていることが<ruby>分<rt>わ</rt></ruby>かりました。",
+   "zh": "据悉，种植水稻的农户的歇业和破产，今年再次以历史最多的速度增加。",
+   "en": "It has been found that closures and bankruptcies of rice farms are increasing again this year at a record pace.",
+   "t": [19.5, 29.8]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>の<ruby>帝国<rt>ていこく</rt></ruby>データバンクが、<ruby>9日<rt>ここのか</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "调查公司帝国数据银行于9日发布了这一消息。",
+   "en": "The research firm Teikoku Databank announced this on the 9th.",
+   "t": [30.5, 37.6]
+  },
+  {
+   "ja": "ことし1<ruby>月<rt>がつ</rt></ruby>から8<ruby>月<rt>がつ</rt></ruby>までに、<ruby>廃業<rt>はいぎょう</rt></ruby>や<ruby>休業<rt>きゅうぎょう</rt></ruby>をしたコメ<ruby>農家<rt>のうか</rt></ruby>は28<ruby>件<rt>けん</rt></ruby>、<ruby>倒産<rt>とうさん</rt></ruby>は4<ruby>件<rt>けん</rt></ruby>で、<ruby>合<rt>あ</rt></ruby>わせて32<ruby>件<rt>けん</rt></ruby>になりました。",
+   "zh": "今年1月至8月，歇业或暂停营业的稻农有28家，破产4家，共计32家。",
+   "en": "From January to August this year, 28 rice farms closed or suspended operations and 4 went bankrupt, for a total of 32 cases.",
+   "t": [38.3, 52.73]
+  },
+  {
+   "ja": "このままのペースが<ruby>続<rt>つづ</rt></ruby>くと、<ruby>去年<rt>きょねん</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby>の37<ruby>件<rt>けん</rt></ruby>を<ruby>上回<rt>うわまわ</rt></ruby>り、4<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>になる<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
+   "zh": "如果照此速度继续下去，将超过去年全年的37家，有可能连续4年刷新历史最多纪录。",
+   "en": "If this pace continues, the number may exceed last year's full-year total of 37 cases and hit a record high for the 4th year in a row.",
+   "t": [53.43, 66.36]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>はコメの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がり、8<ruby>割<rt>わり</rt></ruby><ruby>近<rt>ちか</rt></ruby>くのコメ<ruby>農家<rt>のうか</rt></ruby>で<ruby>利益<rt>りえき</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "去年大米价格大幅上涨，近八成稻农的利润有所增加。",
+   "en": "Last year, rice prices rose sharply, and profits increased for nearly 80% of rice farms.",
+   "t": [67.06, 76.11]
+  },
+  {
+   "ja": "しかし、<ruby>経営<rt>けいえい</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby>がよくなっても、コメ<ruby>作<rt>つく</rt></ruby>りをやめる<ruby>農家<rt>のうか</rt></ruby>は<ruby>減<rt>へ</rt></ruby>っていません。",
+   "zh": "然而，即使经营环境有所好转，放弃种稻的农户并没有减少。",
+   "en": "However, even though the business environment has improved, the number of farms giving up rice farming has not decreased.",
+   "t": [76.81, 85.76]
+  },
+  {
+   "ja": "<ruby>大<rt>おお</rt></ruby>きな<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つは<ruby>高齢化<rt>こうれいか</rt></ruby>で、<ruby>経営者<rt>けいえいしゃ</rt></ruby>の<ruby>平均年齢<rt>へいきんねんれい</rt></ruby>は60<ruby>歳<rt>さい</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えています。",
+   "zh": "主要原因之一是老龄化，经营者的平均年龄已超过60岁。",
+   "en": "One of the major reasons is aging, and the average age of farm owners is over 60.",
+   "t": [86.46, 96.33]
+  },
+  {
+   "ja": "<ruby>廃業<rt>はいぎょう</rt></ruby>した<ruby>農家<rt>のうか</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、70<ruby>代<rt>だい</rt></ruby><ruby>後半<rt>こうはん</rt></ruby>の<ruby>高齢<rt>こうれい</rt></ruby>の<ruby>経営者<rt>けいえいしゃ</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くいます。",
+   "zh": "在歇业的农户中，也有很多75岁以上的高龄经营者。",
+   "en": "Among the farms that closed, many had elderly owners in their late 70s.",
+   "t": [97.03, 105.86]
+  },
+  {
+   "ja": "トラクターやコンバインなどの<ruby>機械<rt>きかい</rt></ruby>が<ruby>古<rt>ふる</rt></ruby>くなり、<ruby>買<rt>か</rt></ruby>い<ruby>替<rt>か</rt></ruby>えるお<ruby>金<rt>かね</rt></ruby>がないという<ruby>問題<rt>もんだい</rt></ruby>もあります。",
+   "zh": "还存在拖拉机、联合收割机等机械老化、却没有钱更新换代的问题。",
+   "en": "There is also the problem that machines such as tractors and combines have become old, and farmers do not have the money to replace them.",
+   "t": [106.56, 116.09]
+  },
+  {
+   "ja": "<ruby>肥料<rt>ひりょう</rt></ruby>や<ruby>農薬<rt>のうやく</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>も<ruby>上<rt>あ</rt></ruby>がり、コメを<ruby>作<rt>つく</rt></ruby>るための<ruby>費用<rt>ひよう</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>え<ruby>続<rt>つづ</rt></ruby>けています。",
+   "zh": "肥料和农药的价格也在上涨，种稻的成本持续增加。",
+   "en": "Prices of fertilizer and pesticides have also risen, and the cost of growing rice continues to increase.",
+   "t": [116.79, 125.62]
+  },
+  {
+   "ja": "さらに、ことしの<ruby>新米<rt>しんまい</rt></ruby>を<ruby>農協<rt>のうきょう</rt></ruby>が<ruby>買<rt>か</rt></ruby>い<ruby>取<rt>と</rt></ruby>る<ruby>価格<rt>かかく</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>より2<ruby>割<rt>わり</rt></ruby>から4<ruby>割<rt>わり</rt></ruby>ほど<ruby>安<rt>やす</rt></ruby>くなる<ruby>見通<rt>みとお</rt></ruby>しです。",
+   "zh": "此外，预计今年农协收购新米的价格将比去年低两到四成。",
+   "en": "Furthermore, the price at which agricultural cooperatives buy this year's new rice is expected to be about 20% to 40% lower than last year.",
+   "t": [126.32, 137.67]
+  },
+  {
+   "ja": "<ruby>農家<rt>のうか</rt></ruby>からは「これではコメ<ruby>作<rt>つく</rt></ruby>りの<ruby>経営<rt>けいえい</rt></ruby>が<ruby>成<rt>な</rt></ruby>り<ruby>立<rt>た</rt></ruby>たない」という<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "有农户表示：'这样下去，种稻的经营无法维持。'",
+   "en": "Farmers are saying, \"At this rate, rice farming cannot survive as a business.\"",
+   "t": [138.37, 147.18]
+  },
+  {
+   "ja": "<ruby>猛暑<rt>もうしょ</rt></ruby>や<ruby>台風<rt>たいふう</rt></ruby>などの<ruby>天気<rt>てんき</rt></ruby>のリスクもあり、<ruby>将来<rt>しょうらい</rt></ruby>が<ruby>不安<rt>ふあん</rt></ruby>で、コメ<ruby>作<rt>つく</rt></ruby>りをやめる<ruby>農家<rt>のうか</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "再加上酷暑、台风等天气风险，出于对未来的不安，放弃种稻的农户越来越多。",
+   "en": "With weather risks such as extreme heat and typhoons, more farmers are worried about the future and giving up rice farming.",
+   "t": [147.88, 158.66]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>は、<ruby>若<rt>わか</rt></ruby>い<ruby>世代<rt>せだい</rt></ruby>が<ruby>安心<rt>あんしん</rt></ruby>してコメ<ruby>作<rt>つく</rt></ruby>りを<ruby>続<rt>つづ</rt></ruby>けられる<ruby>仕組<rt>しく</rt></ruby>みが<ruby>必要<rt>ひつよう</rt></ruby>だと<ruby>指摘<rt>してき</rt></ruby>しています。",
+   "zh": "专家指出，需要建立让年轻一代能够安心持续种稻的机制。",
+   "en": "Experts point out that a system is needed so that the younger generation can continue rice farming with peace of mind.",
+   "t": [159.36, 169.7]
+  }
+ ]
+}

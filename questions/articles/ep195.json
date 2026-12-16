@@ -1,0 +1,86 @@
+{
+ "id": "ep195",
+ "lv": "N5-N4",
+ "date": "2026-10-01",
+ "title": "王子動物園のアジアゾウ「マック」が死ぬ、34歳",
+ "zh": "王子动物园亚洲象“麦克”去世 享年34岁",
+ "en": "Oji Zoo's Asian elephant Mac dies at 34",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["死ぬ", "しぬ", "死", "to die"],
+  ["オス", "オス", "雄性、公的", "male (animal)"],
+  ["夜", "よる", "夜晚", "night"],
+  ["歳", "さい", "岁", "years old"],
+  ["来る", "くる", "来", "to come"],
+  ["地震", "じしん", "地震", "earthquake"],
+  ["震災", "しんさい", "震灾", "earthquake disaster"],
+  ["復興", "ふっこう", "复兴", "recovery, reconstruction"],
+  ["愛する", "あいする", "爱", "to love"],
+  ["去年", "きょねん", "去年", "last year"],
+  ["春", "はる", "春天", "spring"],
+  ["足", "あし", "腿、脚", "leg, foot"],
+  ["悪い", "わるい", "坏的、不好的", "bad"],
+  ["治療", "ちりょう", "治疗", "medical treatment"],
+  ["受ける", "うける", "接受", "to receive"],
+  ["立つ", "たつ", "站立", "to stand"],
+  ["原因", "げんいん", "原因", "cause"],
+  ["調べる", "しらべる", "调查", "to investigate, to look into"],
+  ["休み", "やすみ", "休息、休园", "day off, closed"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>神戸市<rt>こうべし</rt></ruby>の<ruby>王子<rt>おうじ</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>で、アジアゾウの「マック」が<ruby>死<rt>し</rt></ruby>にました。",
+   "zh": "神户市的王子动物园里，一头名叫\"马克\"的亚洲象去世了。",
+   "en": "Mac, an Asian elephant at Oji Zoo in Kobe, has died.",
+   "t": [20.8, 27.98]
+  },
+  {
+   "ja": "マックはオスのゾウで、29<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>11<ruby>時<rt>じ</rt></ruby>ごろ、34<ruby>歳<rt>さい</rt></ruby>で<ruby>死<rt>し</rt></ruby>にました。",
+   "zh": "马克是一头公象，于29日晚上11点左右去世，享年34岁。",
+   "en": "Mac was a male elephant, and he died at about 11 p.m. on the 29th at the age of 34.",
+   "t": [28.68, 37.99]
+  },
+  {
+   "ja": "マックは、1995<ruby>年<rt>ねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>に、スイスから<ruby>王子<rt>おうじ</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "马克于1995年3月从瑞士来到王子动物园。",
+   "en": "Mac came to Oji Zoo from Switzerland in March 1995.",
+   "t": [38.69, 48.38]
+  },
+  {
+   "ja": "その<ruby>年<rt>とし</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>、<ruby>神戸<rt>こうべ</rt></ruby>では、<ruby>阪神<rt>はんしん</rt></ruby><ruby>淡路<rt>あわじ</rt></ruby><ruby>大震災<rt>だいしんさい</rt></ruby>という<ruby>大<rt>おお</rt></ruby>きな<ruby>地震<rt>じしん</rt></ruby>がありました。",
+   "zh": "那年1月，神户发生了名为阪神淡路大地震的大地震。",
+   "en": "In January of that year, a big earthquake called the Great Hanshin-Awaji Earthquake struck Kobe.",
+   "t": [49.08, 58.95]
+  },
+  {
+   "ja": "マックは、およそ31<ruby>年間<rt>ねんかん</rt></ruby>、<ruby>震災<rt>しんさい</rt></ruby>からの<ruby>復興<rt>ふっこう</rt></ruby>のシンボルとして、たくさんの<ruby>人<rt>ひと</rt></ruby>に<ruby>愛<rt>あい</rt></ruby>されてきました。",
+   "zh": "约31年来，马克作为震灾复兴的象征，一直受到许多人的喜爱。",
+   "en": "For about 31 years, Mac was loved by many people as a symbol of recovery from the disaster.",
+   "t": [59.65, 71.22]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>ごろから、マックは<ruby>足<rt>あし</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなって、<ruby>治療<rt>ちりょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けていました。",
+   "zh": "从去年春天左右开始，马克的腿出了问题，一直在接受治疗。",
+   "en": "From around spring last year, Mac had problems with his legs and was receiving treatment.",
+   "t": [71.92, 79.93]
+  },
+  {
+   "ja": "29<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>7<ruby>時<rt>じ</rt></ruby>ごろからは、<ruby>立<rt>た</rt></ruby>つことができなくなりました。",
+   "zh": "从29日晚上7点左右起，它就再也站不起来了。",
+   "en": "From about 7 p.m. on the 29th, he was no longer able to stand.",
+   "t": [80.63, 87.88]
+  },
+  {
+   "ja": "<ruby>死<rt>し</rt></ruby>んだ<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>、<ruby>調<rt>しら</rt></ruby>べています。",
+   "zh": "目前正在调查它的死因。",
+   "en": "The cause of death is now being investigated.",
+   "t": [88.58, 93.6]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>を<ruby>休<rt>やす</rt></ruby>みにします。",
+   "zh": "动物园将于10月1日临时闭园。",
+   "en": "The zoo will close on October 1.",
+   "t": [94.3, 100.25]
+  }
+ ]
+}

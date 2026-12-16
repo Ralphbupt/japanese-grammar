@@ -1,0 +1,76 @@
+{
+ "id": "ep029",
+ "lv": "N5-N4",
+ "date": "2026-06-20",
+ "title": "中国がタングステンの輸出を制限、日本に影響",
+ "zh": "中国限制钨出口 波及日本",
+ "en": "China restricts tungsten exports, affecting Japan",
+ "words": [
+  ["タングステン", "タングステン", "钨", "tungsten"],
+  ["金属", "きんぞく", "金属", "metal"],
+  ["半導体", "はんどうたい", "半导体", "semiconductor"],
+  ["熱", "ねつ", "热、发烧", "heat; fever"],
+  ["道具", "どうぐ", "工具", "tool; instrument"],
+  ["世界", "せかい", "世界", "world"],
+  ["困る", "こまる", "为难、困扰", "to be in trouble; be at a loss"],
+  ["会社", "かいしゃ", "公司", "company; firm"],
+  ["探す", "さがす", "寻找", "to look for; search"],
+  ["研究", "けんきゅう", "研究", "research; study"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>中国<rt>ちゅうごく</rt></ruby>が、「タングステン」という<ruby>金属<rt>きんぞく</rt></ruby>を、<ruby>外国<rt>がいこく</rt></ruby>に<ruby>売<rt>う</rt></ruby>るのを<ruby>制限<rt>せいげん</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "中国宣布将限制向外国出售一种叫「钨」的金属。",
+   "en": "China announced that it will restrict sales of a metal called \"tungsten\" to other countries.",
+   "t": [20.34, 29.44]
+  },
+  {
+   "ja": "タングステンは、とてもかたくて、<ruby>熱<rt>ねつ</rt></ruby>につよい<ruby>金属<rt>きんぞく</rt></ruby>です。",
+   "zh": "钨是一种非常坚硬、耐热的金属。",
+   "en": "Tungsten is a metal that is very hard and resistant to heat.",
+   "t": [30.14, 36.69]
+  },
+  {
+   "ja": "スマートフォンや、<ruby>半導体<rt>はんどうたい</rt></ruby>や、<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>道具<rt>どうぐ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るときに<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "它用于制造智能手机、半导体、工厂工具等。",
+   "en": "It is used to make smartphones, semiconductors, and factory tools.",
+   "t": [37.39, 45.07]
+  },
+  {
+   "ja": "<ruby>世界<rt>せかい</rt></ruby>のタングステンの<ruby>多<rt>おお</rt></ruby>くは、<ruby>中国<rt>ちゅうごく</rt></ruby>で<ruby>作<rt>つく</rt></ruby>られています。",
+   "zh": "全世界的钨大多在中国生产。",
+   "en": "Much of the world's tungsten is produced in China.",
+   "t": [45.77, 51.96]
+  },
+  {
+   "ja": "だから、<ruby>中国<rt>ちゅうごく</rt></ruby>がこの<ruby>金属<rt>きんぞく</rt></ruby>を<ruby>売<rt>う</rt></ruby>らないと、ほかの<ruby>国<rt>くに</rt></ruby>はとても<ruby>困<rt>こま</rt></ruby>ります。",
+   "zh": "所以，中国如果不卖这种金属，其他国家就会很为难。",
+   "en": "So if China does not sell this metal, other countries will be in serious trouble.",
+   "t": [52.66, 60.66]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>も、タングステンの<ruby>多<rt>おお</rt></ruby>くを<ruby>中国<rt>ちゅうごく</rt></ruby>から<ruby>買<rt>か</rt></ruby>っています。",
+   "zh": "日本的公司也大多从中国购买钨。",
+   "en": "Japanese companies also buy much of their tungsten from China.",
+   "t": [61.36, 68.1]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>は、ほかの<ruby>国<rt>くに</rt></ruby>から<ruby>買<rt>か</rt></ruby>う<ruby>方法<rt>ほうほう</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しています。",
+   "zh": "现在，日本企业正在寻找从其他国家购买的办法。",
+   "en": "Now, Japanese companies are looking for ways to buy it from other countries.",
+   "t": [68.8, 76.02]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じ<ruby>金属<rt>きんぞく</rt></ruby>を、<ruby>何度<rt>なんど</rt></ruby>も<ruby>使<rt>つか</rt></ruby>えるようにする<ruby>研究<rt>けんきゅう</rt></ruby>も<ruby>進<rt>すす</rt></ruby>んでいます。",
+   "zh": "让同一种金属能反复使用的研究也在推进。",
+   "en": "Research is also progressing on making it possible to use the same metal many times.",
+   "t": [76.72, 83.54]
+  },
+  {
+   "ja": "<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>金属<rt>きんぞく</rt></ruby>を<ruby>安定<rt>あんてい</rt></ruby>して<ruby>手<rt>て</rt></ruby>に<ruby>入<rt>い</rt></ruby>れることが、これからの<ruby>大<rt>おお</rt></ruby>きな<ruby>課題<rt>かだい</rt></ruby>です。",
+   "zh": "稳定地获得重要的金属，是今后的一大课题。",
+   "en": "Obtaining important metals in a stable way is a big challenge for the future.",
+   "t": [84.24, 92.14]
+  }
+ ]
+}

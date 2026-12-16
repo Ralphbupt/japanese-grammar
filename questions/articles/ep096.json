@@ -1,0 +1,81 @@
+{
+ "id": "ep096",
+ "lv": "N5-N4",
+ "date": "2026-08-03",
+ "title": "東北の夏の祭り「青森ねぶた祭」が始まる",
+ "zh": "东北夏日祭典“青森睡魔祭”开幕",
+ "en": "Aomori Nebuta Festival, a Tohoku summer festival, begins",
+ "words": [
+  ["祭り", "まつり", "节日；祭典", "festival"],
+  ["続く", "つづく", "持续", "to continue"],
+  ["紙", "かみ", "纸", "paper"],
+  ["人形", "にんぎょう", "人偶", "doll; figure"],
+  ["光る", "ひかる", "发光", "to shine"],
+  ["横", "よこ", "宽度；横向", "width; side"],
+  ["高さ", "たかさ", "高度", "height"],
+  ["進む", "すすむ", "前进", "to move forward; to advance"],
+  ["昔", "むかし", "从前；很久以前", "old times; long ago"],
+  ["武士", "ぶし", "武士", "samurai; warrior"],
+  ["跳ぶ", "とぶ", "跳", "to jump"],
+  ["踊る", "おどる", "跳舞", "to dance"],
+  ["衣装", "いしょう", "服装；戏服", "costume"],
+  ["参加する", "さんかする", "参加", "to participate"],
+  ["花火", "はなび", "烟花", "fireworks"]
+ ],
+ "s": [
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>、<ruby>青森県<rt>あおもりけん</rt></ruby>の<ruby>青森市<rt>あおもりし</rt></ruby>で、<ruby>大<rt>おお</rt></ruby>きい<ruby>夏<rt>なつ</rt></ruby>の<ruby>祭<rt>まつ</rt></ruby>り「<ruby>青森<rt>あおもり</rt></ruby>ねぶた<ruby>祭<rt>まつり</rt></ruby>」が<ruby>始<rt>はじ</rt></ruby>まりました。<ruby>祭<rt>まつ</rt></ruby>りは、8<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "8月2日，在青森县青森市，盛大的夏日祭典「青森睡魔祭」开幕了。祭典将持续到8月7日。",
+   "en": "On August 2, the big summer festival \"Aomori Nebuta Festival\" began in Aomori City, Aomori Prefecture. The festival continues until August 7.",
+   "t": [24.21, 40.91]
+  },
+  {
+   "ja": "「ねぶた」は、<ruby>紙<rt>かみ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>った、<ruby>大<rt>おお</rt></ruby>きい<ruby>人形<rt>にんぎょう</rt></ruby>です。<ruby>中<rt>なか</rt></ruby>に<ruby>電気<rt>でんき</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていて、<ruby>夜<rt>よる</rt></ruby>、<ruby>明<rt>あか</rt></ruby>るく<ruby>光<rt>ひか</rt></ruby>ります。",
+   "zh": "「睡魔灯笼」是用纸做的巨大人偶。里面装有灯，夜晚会明亮地发光。",
+   "en": "\"Nebuta\" are big figures made of paper. They have lights inside and glow brightly at night.",
+   "t": [41.61, 53.8]
+  },
+  {
+   "ja": "ねぶたは、とても<ruby>大<rt>おお</rt></ruby>きいです。<ruby>横<rt>よこ</rt></ruby>は<ruby>約<rt>やく</rt></ruby>9メートル、<ruby>高<rt>たか</rt></ruby>さは<ruby>約<rt>やく</rt></ruby>5メートルあります。",
+   "zh": "睡魔灯笼非常大。宽约9米，高约5米。",
+   "en": "Nebuta are very big. They are about 9 meters wide and about 5 meters tall.",
+   "t": [54.5, 65.16]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>約<rt>やく</rt></ruby>20<ruby>台<rt>だい</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きいねぶたが、<ruby>夜<rt>よる</rt></ruby>の<ruby>町<rt>まち</rt></ruby>をゆっくり<ruby>進<rt>すす</rt></ruby>みます。",
+   "zh": "今年，约20台大型睡魔灯笼将在夜晚的街道上缓缓前行。",
+   "en": "This year, about 20 big nebuta will move slowly through the town at night.",
+   "t": [65.86, 74.6]
+  },
+  {
+   "ja": "ねぶたの<ruby>絵<rt>え</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>昔<rt>むかし</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>や、<ruby>強<rt>つよ</rt></ruby>い<ruby>武士<rt>ぶし</rt></ruby>などです。<ruby>色<rt>いろ</rt></ruby>は<ruby>赤<rt>あか</rt></ruby>や<ruby>青<rt>あお</rt></ruby>などで、とてもきれいです。",
+   "zh": "睡魔灯笼上画的是日本古老的故事和强大的武士等。颜色有红色、蓝色等，非常漂亮。",
+   "en": "The pictures on the nebuta show old Japanese stories, strong samurai, and so on. The colors are red, blue, and others, and they are very beautiful.",
+   "t": [75.3, 87.49]
+  },
+  {
+   "ja": "ねぶたの<ruby>周<rt>まわ</rt></ruby>りでは、たくさんの<ruby>人<rt>ひと</rt></ruby>が「ラッセラー」と<ruby>言<rt>い</rt></ruby>いながら、<ruby>跳<rt>と</rt></ruby>んで<ruby>踊<rt>おど</rt></ruby>ります。この<ruby>人<rt>ひと</rt></ruby>たちは「ハネト」と<ruby>呼<rt>よ</rt></ruby>ばれます。",
+   "zh": "在睡魔灯笼的周围，很多人一边喊着「拉塞拉」，一边跳跃舞蹈。这些人被称为「跳人」。",
+   "en": "Around the nebuta, many people jump and dance while shouting \"Rasserah.\" These people are called \"haneto.\"",
+   "t": [88.19, 101.8]
+  },
+  {
+   "ja": "<ruby>祭<rt>まつ</rt></ruby>りの<ruby>衣装<rt>いしょう</rt></ruby>を<ruby>着<rt>き</rt></ruby>れば、<ruby>誰<rt>だれ</rt></ruby>でもハネトになって、<ruby>祭<rt>まつ</rt></ruby>りに<ruby>参加<rt>さんか</rt></ruby>できます。",
+   "zh": "只要穿上祭典的服装，任何人都可以成为「跳人」，参加祭典。",
+   "en": "Anyone who wears the festival costume can become a haneto and join the festival.",
+   "t": [102.5, 110.56]
+  },
+  {
+   "ja": "<ruby>青森<rt>あおもり</rt></ruby>ねぶた<ruby>祭<rt>まつり</rt></ruby>は、<ruby>東北<rt>とうほく</rt></ruby>の<ruby>三<rt>みっ</rt></ruby>つの<ruby>大<rt>おお</rt></ruby>きい<ruby>夏祭<rt>なつまつ</rt></ruby>りの<ruby>一<rt>ひと</rt></ruby>つです。<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>や<ruby>外国<rt>がいこく</rt></ruby>から、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>見<rt>み</rt></ruby>に<ruby>来<rt>き</rt></ruby>ます。",
+   "zh": "青森睡魔祭是东北三大夏日祭典之一。每年都有很多人从日本各地和国外前来观看。",
+   "en": "The Aomori Nebuta Festival is one of the three big summer festivals of Tohoku. Every year, many people come from Japan and abroad to see it.",
+   "t": [111.26, 126.21]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の8<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>は、<ruby>昼<rt>ひる</rt></ruby>に、ねぶたが<ruby>町<rt>まち</rt></ruby>を<ruby>進<rt>すす</rt></ruby>みます。<ruby>夜<rt>よる</rt></ruby>は、<ruby>花火<rt>はなび</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がって、ねぶたは<ruby>船<rt>ふね</rt></ruby>で<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>を<ruby>進<rt>すす</rt></ruby>みます。",
+   "zh": "最后一天8月7日，白天睡魔灯笼在街上巡游。晚上燃放烟花，睡魔灯笼乘船在海上巡游。",
+   "en": "On the last day, August 7, the nebuta move through the town in the daytime. At night, fireworks go up, and the nebuta move across the sea on boats.",
+   "t": [126.91, 142.3]
+  }
+ ]
+}

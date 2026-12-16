@@ -1,0 +1,190 @@
+{
+ "id": "nh010",
+ "lv": "N3-N2",
+ "date": "2026-11-15",
+ "title": "サッカー日本代表、ブラジルに3対2　最後の最後に決勝ゴール",
+ "zh": "日本男足3比2击败巴西，补时绝杀",
+ "en": "Japan beats Brazil 3-2 with a stoppage-time winner",
+ "words": [
+  ["敗れる", "やぶれる", "败，输", "to be defeated, to lose"],
+  ["雪辱", "せつじょく", "雪耻，报一箭之仇", "revenge for a defeat, making up for a loss"],
+  ["同点", "どうてん", "同分，平局", "a tie, the same score"],
+  ["追いつく", "おいつく", "追上，扳平", "to catch up"],
+  ["重ねる", "かさねる", "积累，反复", "to build up, to pile up"],
+  ["率いる", "ひきいる", "率领，带领", "to lead (a team, a group)"],
+  ["見通し", "みとおし", "预计，前景", "outlook, expectation"]
+ ],
+ "talk": 13,
+ "quiz": [
+  [
+   "試合は、どちらが、何対何で勝ちましたか。",
+   "日本が、3対2で勝ちました。"
+  ],
+  [
+   "日本の決勝ゴールは、いつ、だれが決めましたか。",
+   "後半のアディショナルタイムに、坂元達裕選手が決めました。"
+  ],
+  [
+   "森保監督にとって最後の指揮になる見通しの試合は、何ですか。",
+   "17日のパラグアイとの試合です。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "サッカーの<ruby>日本代表<rt>にほんだいひょう</rt></ruby>が、14<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、シンガポールで<ruby>強化<rt>きょうか</rt></ruby><ruby>試合<rt>しあい</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>い、ブラジルに3<ruby>対<rt>たい</rt></ruby>2で<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "日本国家足球队14日晚在新加坡进行热身赛，以3比2战胜巴西队。",
+   "en": "Japan's national soccer team played a friendly in Singapore on the night of the 14th and beat Brazil 3-2.",
+   "t": [17.84, 25.74]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby>6<ruby>月<rt>がつ</rt></ruby>、ワールドカップの<ruby>決勝<rt>けっしょう</rt></ruby>トーナメント1<ruby>回戦<rt>かいせん</rt></ruby>で、ブラジルに<ruby>敗<rt>やぶ</rt></ruby>れていました。",
+   "zh": "今年6月，日本在世界杯淘汰赛首轮负于巴西。",
+   "en": "In June this year, Japan lost to Brazil in the first knockout round of the World Cup.",
+   "t": [26.84, 33.04]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、それ<ruby>以来<rt>いらい</rt></ruby>の<ruby>対戦<rt>たいせん</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>はワールドカップの<ruby>雪辱<rt>せつじょく</rt></ruby>を<ruby>果<rt>は</rt></ruby>たしました。",
+   "zh": "这次是那之后两队首次交手，日本报了世界杯的一箭之仇。",
+   "en": "This was their first meeting since then, and Japan avenged its World Cup defeat.",
+   "t": [24.04, 38.84]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は<ruby>前半<rt>ぜんはん</rt></ruby>、<ruby>久保<rt>くぼ</rt></ruby><ruby>建英<rt>たけふさ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>がゴールを<ruby>決<rt>き</rt></ruby>めて、<ruby>先<rt>さき</rt></ruby>に1<ruby>点<rt>てん</rt></ruby>を<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "日本在上半场由久保建英进球，率先得到1分。",
+   "en": "In the first half, Takefusa Kubo scored to give Japan the first goal.",
+   "t": [40.14, 45.24]
+  },
+  {
+   "ja": "<ruby>続<rt>つづ</rt></ruby>いて、<ruby>中村<rt>なかむら</rt></ruby><ruby>敬斗<rt>けいと</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>もゴールを<ruby>決<rt>き</rt></ruby>めて、2<ruby>対<rt>たい</rt></ruby>0とリードしました。",
+   "zh": "紧接着，中村敬斗也破门得分，日本以2比0领先。",
+   "en": "Then Keito Nakamura also scored, putting Japan 2-0 up.",
+   "t": [46.14, 50.74]
+  },
+  {
+   "ja": "しかし、ブラジルはヴィニシウス<ruby>選手<rt>せんしゅ</rt></ruby>が2<ruby>点<rt>てん</rt></ruby>を<ruby>決<rt>き</rt></ruby>めて、2<ruby>対<rt>たい</rt></ruby>2の<ruby>同点<rt>どうてん</rt></ruby>に<ruby>追<rt>お</rt></ruby>いつきました。",
+   "zh": "但巴西队的维尼修斯攻入2球，将比分扳平为2比2。",
+   "en": "But Brazil's Vinícius scored twice to pull level at 2-2.",
+   "t": [51.84, 57.24]
+  },
+  {
+   "ja": "そして、<ruby>後半<rt>こうはん</rt></ruby>のアディショナルタイムに、<ruby>坂元<rt>さかもと</rt></ruby><ruby>達裕<rt>たつひろ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>決勝<rt>けっしょう</rt></ruby>ゴールを<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "随后在下半场补时阶段，坂元达裕打进了制胜球。",
+   "en": "Then, in second-half stoppage time, Tatsuhiro Sakamoto scored the winning goal.",
+   "t": [58.34, 63.44]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>がブラジルに<ruby>勝<rt>か</rt></ruby>ったのは、<ruby>去年<rt>きょねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>で、これが2<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "这是日本自去年10月以来再次战胜巴西，也是第2次获胜。",
+   "en": "It was Japan's first win over Brazil since last October, and only its second ever.",
+   "t": [64.54, 69.04]
+  },
+  {
+   "ja": "これで、<ruby>日本<rt>にほん</rt></ruby>のブラジルとの<ruby>成績<rt>せいせき</rt></ruby>は、2<ruby>勝<rt>しょう</rt></ruby>2<ruby>分<rt>わ</rt></ruby>け12<ruby>敗<rt>はい</rt></ruby>になりました。",
+   "zh": "至此，日本对巴西的战绩为2胜2平12负。",
+   "en": "That makes Japan's record against Brazil 2 wins, 2 draws and 12 losses.",
+   "t": [70.14, 75.54]
+  },
+  {
+   "ja": "<ruby>森保<rt>もりやす</rt></ruby><ruby>一<rt>はじめ</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は<ruby>試合<rt>しあい</rt></ruby>のあと、「<ruby>選手<rt>せんしゅ</rt></ruby>たちが、<ruby>世界<rt>せかい</rt></ruby>トップの<ruby>基準<rt>きじゅん</rt></ruby>でやり<ruby>遂<rt>と</rt></ruby>げてくれた」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "主教练森保一赛后表示：“球员们以世界顶级的标准完成了比赛。”",
+   "en": "After the match, head coach Hajime Moriyasu said, \"The players got it done to a world-class standard.\"",
+   "t": [76.64, 83.64]
+  },
+  {
+   "ja": "そして、こうした<ruby>勝利<rt>しょうり</rt></ruby>や<ruby>経験<rt>けいけん</rt></ruby>を<ruby>重<rt>かさ</rt></ruby>ねていけば、ワールドカップの<ruby>舞台<rt>ぶたい</rt></ruby>でも<ruby>勝<rt>か</rt></ruby>てると<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "他还表示，只要不断积累这样的胜利和经验，在世界杯的舞台上也能取胜。",
+   "en": "He added that by building up wins and experience like this, Japan can win on the World Cup stage too.",
+   "t": [84.64, 90.34]
+  },
+  {
+   "ja": "<ruby>森保<rt>もりやす</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は、8<ruby>年<rt>ねん</rt></ruby>あまり、<ruby>日本代表<rt>にほんだいひょう</rt></ruby>を<ruby>率<rt>ひき</rt></ruby>いてきました。",
+   "zh": "森保教练执教日本国家队已有8年多。",
+   "en": "Moriyasu has led the Japan national team for more than eight years.",
+   "t": [91.54, 95.44]
+  },
+  {
+   "ja": "17<ruby>日<rt>にち</rt></ruby>のパラグアイとの<ruby>試合<rt>しあい</rt></ruby>が、<ruby>森保<rt>もりやす</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>にとって<ruby>最後<rt>さいご</rt></ruby>の<ruby>指揮<rt>しき</rt></ruby>になる<ruby>見通<rt>みとお</rt></ruby>しです。",
+   "zh": "17日对阵巴拉圭的比赛，预计将是森保教练的最后一次执教。",
+   "en": "The match against Paraguay on the 17th is expected to be Moriyasu's last in charge.",
+   "t": [96.54, 101.84]
+  },
+  {
+   "ja": "ブラジルは、サッカーがとても<ruby>強<rt>つよ</rt></ruby>い<ruby>国<rt>くに</rt></ruby>として<ruby>知<rt>し</rt></ruby>られています。<ruby>日本<rt>にほん</rt></ruby>は<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、なかなか<ruby>勝<rt>か</rt></ruby>てませんでした。",
+   "zh": "巴西是公认的足球强国。很长时间里，日本一直很难赢他们。",
+   "en": "Brazil is known as a very strong soccer country. For a long time, Japan just couldn't beat them.",
+   "t": [103.66, 110.96]
+  },
+  {
+   "ja": "これまで16<ruby>回<rt>かい</rt></ruby><ruby>試合<rt>しあい</rt></ruby>をして、<ruby>勝<rt>か</rt></ruby>ったのは、たった2<ruby>回<rt>かい</rt></ruby>。12<ruby>回<rt>かい</rt></ruby>は<ruby>負<rt>ま</rt></ruby>けています。",
+   "zh": "到目前为止两队交手16次，日本只赢了2次，输了12次。",
+   "en": "They have played 16 times, and Japan has won only twice. It has lost 12 times.",
+   "t": [111.76, 117.26]
+  },
+  {
+   "ja": "<ruby>初<rt>はじ</rt></ruby>めて<ruby>勝<rt>か</rt></ruby>ったのは、<ruby>去年<rt>きょねん</rt></ruby>の10<ruby>月<rt>がつ</rt></ruby>でした。でも、<ruby>今年<rt>ことし</rt></ruby>のワールドカップでは、またブラジルに<ruby>負<rt>ま</rt></ruby>けて、<ruby>大会<rt>たいかい</rt></ruby>が<ruby>終<rt>お</rt></ruby>わってしまいました。",
+   "zh": "第一次获胜是在去年10月。可是在今年的世界杯上，日本又输给巴西，就此结束了比赛。",
+   "en": "Japan's first win came last October. But at this year's World Cup, it lost to Brazil again, and that ended its tournament.",
+   "t": [118.16, 126.16]
+  },
+  {
+   "ja": "だから<ruby>今回<rt>こんかい</rt></ruby>は、そのくやしさを<ruby>晴<rt>は</rt></ruby>らす、<ruby>大事<rt>だいじ</rt></ruby>な<ruby>試合<rt>しあい</rt></ruby>だったんです。",
+   "zh": "所以这次是一场一雪前耻的重要比赛。",
+   "en": "So this time it was an important match, a chance to make up for that disappointment.",
+   "t": [127.36, 131.16]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>が<ruby>先<rt>さき</rt></ruby>に2<ruby>点<rt>てん</rt></ruby>を<ruby>取<rt>と</rt></ruby>って、いい<ruby>流<rt>なが</rt></ruby>れで<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "比赛开始后日本先进2球，势头很好。",
+   "en": "The match started well, with Japan scoring the first two goals.",
+   "t": [132.06, 136.16]
+  },
+  {
+   "ja": "でも、<ruby>相手<rt>あいて</rt></ruby>はやっぱりブラジルです。ヴィニシウス<ruby>選手<rt>せんしゅ</rt></ruby>の2つのゴールで、<ruby>同点<rt>どうてん</rt></ruby>にされてしまいました。",
+   "zh": "但对手毕竟是巴西。维尼修斯的两个进球让日本被扳平了。",
+   "en": "But the opponent was Brazil after all. Two goals from Vinícius brought them level.",
+   "t": [136.96, 143.06]
+  },
+  {
+   "ja": "アディショナルタイムは、<ruby>試合<rt>しあい</rt></ruby>の<ruby>最後<rt>さいご</rt></ruby>に<ruby>足<rt>た</rt></ruby>される<ruby>時間<rt>じかん</rt></ruby>です。<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>最後<rt>さいご</rt></ruby>の<ruby>最後<rt>さいご</rt></ruby>に、<ruby>坂元<rt>さかもと</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>決<rt>き</rt></ruby>めたんです。",
+   "zh": "补时是比赛最后追加的时间。坂元真的是在最后的最后打进了这一球。",
+   "en": "Stoppage time is the time added at the end of a match. Sakamoto scored at the very, very end.",
+   "t": [143.96, 151.96]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>まで、<ruby>何<rt>なに</rt></ruby>が<ruby>起<rt>お</rt></ruby>こるか<ruby>分<rt>わ</rt></ruby>からない。それが、サッカーの<ruby>面白<rt>おもしろ</rt></ruby>さですね。",
+   "zh": "直到最后一刻都不知道会发生什么。这正是足球的魅力所在。",
+   "en": "You never know what will happen until the very end. That's what makes soccer fun.",
+   "t": [153.06, 157.16]
+  },
+  {
+   "ja": "ゴールを<ruby>決<rt>き</rt></ruby>めた3<ruby>人<rt>にん</rt></ruby>は、みんな、ヨーロッパのチームでプレーしている<ruby>選手<rt>せんしゅ</rt></ruby>です。",
+   "zh": "打进进球的三个人，都是在欧洲球队踢球的球员。",
+   "en": "The three goal scorers all play for European clubs.",
+   "t": [158.06, 162.16]
+  },
+  {
+   "ja": "<ruby>負<rt>ま</rt></ruby>けたままでは<ruby>終<rt>お</rt></ruby>わらない。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>勝利<rt>しょうり</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>い<ruby>相手<rt>あいて</rt></ruby>とも<ruby>戦<rt>たたか</rt></ruby>えることを、もう<ruby>一度<rt>いちど</rt></ruby><ruby>見<rt>み</rt></ruby>せた<ruby>試合<rt>しあい</rt></ruby>だったと<ruby>言<rt>い</rt></ruby>えそうです。",
+   "zh": "不会就这样输下去。可以说，这场胜利再次证明了日本也能和强队一较高下。",
+   "en": "Japan wasn't going to leave it at a loss. This win seems to have shown once more that Japan can compete with strong teams.",
+   "t": [163.06, 171.16]
+  },
+  {
+   "ja": "<ruby>森保<rt>もりやす</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は、こうした<ruby>勝利<rt>しょうり</rt></ruby>や<ruby>経験<rt>けいけん</rt></ruby>を<ruby>重<rt>かさ</rt></ruby>ねることが、ワールドカップで<ruby>勝<rt>か</rt></ruby>つことにつながると<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "森保教练认为，积累这样的胜利和经验，将有助于在世界杯上取胜。",
+   "en": "Moriyasu believes that building up wins and experience like this will lead to winning at the World Cup.",
+   "t": [172.06, 178.66]
+  },
+  {
+   "ja": "その<ruby>森保<rt>もりやす</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は、8<ruby>年<rt>ねん</rt></ruby>あまり<ruby>日本代表<rt>にほんだいひょう</rt></ruby>を<ruby>率<rt>ひき</rt></ruby>いてきましたが、17<ruby>日<rt>にち</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>が<ruby>最後<rt>さいご</rt></ruby>になる<ruby>見通<rt>みとお</rt></ruby>しです。",
+   "zh": "这位森保教练执教日本队8年多，17日的比赛预计将是他的最后一战。",
+   "en": "Moriyasu has led the team for more than eight years, but the match on the 17th is expected to be his last.",
+   "t": [179.36, 186.56]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>の2<ruby>試合<rt>しあい</rt></ruby>の1<ruby>試合<rt>しあい</rt></ruby><ruby>目<rt>め</rt></ruby>で、<ruby>強<rt>つよ</rt></ruby>いブラジルに<ruby>勝<rt>か</rt></ruby>てたことは、<ruby>選手<rt>せんしゅ</rt></ruby>たちにとっても、<ruby>大<rt>おお</rt></ruby>きな<ruby>自信<rt>じしん</rt></ruby>になるかもしれません。",
+   "zh": "在最后两场比赛的第一场中战胜强大的巴西，对球员们来说或许也会成为很大的信心。",
+   "en": "Beating a strong Brazil in the first of his last two matches may give the players a lot of confidence too.",
+   "t": [187.56, 194.56]
+  }
+ ]
+}

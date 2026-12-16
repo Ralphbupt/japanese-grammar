@@ -1,0 +1,202 @@
+{
+ "id": "nh038",
+ "lv": "N3-N2",
+ "date": "2026-12-13",
+ "title": "クルーズ船「飛鳥II」、夜の海で7時間以上動けず　1341人が乗船",
+ "zh": "邮轮“飞鸟II”夜间海上漂流7小时 船上1341人无人受伤",
+ "en": "Cruise ship Asuka II drifts for 7 hours in Sagami Bay after generator room fire",
+ "words": [
+  ["漂流", "ひょうりゅう", "漂流", "drifting"],
+  ["運航", "うんこう", "（船、飞机）运营，航行", "operation (of ships or planes)"],
+  ["発電機", "はつでんき", "发电机", "generator"],
+  ["乗組員", "のりくみいん", "船员，机组人员", "crew member"],
+  ["巡視船", "じゅんしせん", "巡逻船", "patrol ship"],
+  ["警戒", "けいかい", "警戒，戒备", "watch, vigilance"],
+  ["原因", "げんいん", "原因", "cause"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "船にはおよそ何人が乗っていましたか。",
+   "1341人です。乗客が832人、乗組員が509人でした。"
+  ],
+  [
+   "火は、船のどこから出ましたか。",
+   "主発電機のある部屋から出ました。"
+  ],
+  [
+   "エンジンが直ったのは、いつごろですか。",
+   "13日の午前5時ごろです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>横浜港<rt>よこはまこう</rt></ruby>を<ruby>出<rt>で</rt></ruby>たクルーズ<ruby>船<rt>ふね</rt></ruby>「<ruby>飛鳥<rt>あすか</rt></ruby>II」が、12<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>神奈川県<rt>かながわけん</rt></ruby>の<ruby>相模湾<rt>さがみわん</rt></ruby>で、<ruby>一時<rt>いちじ</rt></ruby>、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>進<rt>すす</rt></ruby>めなくなりました。",
+   "zh": "从横滨港出发的邮轮“飞鸟II”，12日夜间在神奈川县的相模湾一度无法依靠自身动力航行。",
+   "en": "The cruise ship Asuka II, which left Yokohama Port, was for a time unable to move under its own power in Sagami Bay, Kanagawa Prefecture, on the night of the 12th.",
+   "t": [18.14, 27.64]
+  },
+  {
+   "ja": "<ruby>飛鳥<rt>あすか</rt></ruby>IIは、11<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>5<ruby>時<rt>じ</rt></ruby>に<ruby>横浜港<rt>よこはまこう</rt></ruby>を<ruby>出<rt>で</rt></ruby>て、13<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>9<ruby>時<rt>じ</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>でした。",
+   "zh": "飞鸟II于11日下午5点从横滨港出发，原定13日上午9点返回。",
+   "en": "Asuka II left Yokohama Port at 5 p.m. on the 11th and was due back at 9 a.m. on the 13th.",
+   "t": [28.94, 36.04]
+  },
+  {
+   "ja": "12<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>9<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろ、<ruby>船<rt>ふね</rt></ruby>から<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>に、「エンジンが<ruby>使<rt>つか</rt></ruby>えず、<ruby>漂流<rt>ひょうりゅう</rt></ruby>している」と<ruby>連絡<rt>れんらく</rt></ruby>がありました。",
+   "zh": "12日晚上9点40分左右，船方向海上保安部报告称“引擎无法使用，正在漂流”。",
+   "en": "At around 9:40 p.m. on the 12th, the ship told the coast guard, \"Our engines can't be used and we are drifting.\"",
+   "t": [37.44, 45.54]
+  },
+  {
+   "ja": "<ruby>場所<rt>ばしょ</rt></ruby>は、<ruby>江<rt>え</rt></ruby>の<ruby>島<rt>しま</rt></ruby>から<ruby>南西<rt>なんせい</rt></ruby>におよそ24キロの<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>です。",
+   "zh": "地点位于江之岛西南方向约24公里的海面上。",
+   "en": "The location was at sea about 24 kilometers southwest of Enoshima.",
+   "t": [46.84, 51.34]
+  },
+  {
+   "ja": "<ruby>船<rt>ふね</rt></ruby>を<ruby>運航<rt>うんこう</rt></ruby>する<ruby>郵船<rt>ゆうせん</rt></ruby>クルーズによりますと、<ruby>同<rt>おな</rt></ruby>じころ、<ruby>主<rt>しゅ</rt></ruby><ruby>発電機<rt>はつでんき</rt></ruby>のある<ruby>部屋<rt>へや</rt></ruby>から<ruby>火<rt>ひ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "据运营该船的邮船邮轮公司介绍，大约同一时间，主发电机所在的舱室起火。",
+   "en": "According to the operator, Yusen Cruise, a fire broke out at around the same time in the room housing the main generators.",
+   "t": [53.24, 59.54]
+  },
+  {
+   "ja": "このため、<ruby>船<rt>ふね</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>が<ruby>使<rt>つか</rt></ruby>えなくなったということです。",
+   "zh": "因此，船上部分电力无法使用。",
+   "en": "Because of this, part of the ship's power could not be used.",
+   "t": [60.54, 64.64]
+  },
+  {
+   "ja": "<ruby>火<rt>ひ</rt></ruby>は、<ruby>乗組員<rt>のりくみいん</rt></ruby>が<ruby>消<rt>け</rt></ruby>して、もう<ruby>消<rt>き</rt></ruby>えています。",
+   "zh": "火已由船员扑灭。",
+   "en": "The crew put out the fire, and it is now out.",
+   "t": [65.94, 68.84]
+  },
+  {
+   "ja": "<ruby>船<rt>ふね</rt></ruby>には、<ruby>乗客<rt>じょうきゃく</rt></ruby>832<ruby>人<rt>にん</rt></ruby>と<ruby>乗組員<rt>のりくみいん</rt></ruby>509<ruby>人<rt>にん</rt></ruby>の、<ruby>合<rt>あ</rt></ruby>わせて1341<ruby>人<rt>ひと</rt></ruby>が<ruby>乗<rt>の</rt></ruby>っていました。",
+   "zh": "船上共有1341人，其中乘客832人、船员509人。",
+   "en": "There were 1,341 people on board: 832 passengers and 509 crew members.",
+   "t": [69.94, 78.04]
+  },
+  {
+   "ja": "けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。",
+   "zh": "没有人受伤。",
+   "en": "No one was injured.",
+   "t": [79.24, 80.54]
+  },
+  {
+   "ja": "<ruby>海<rt>うみ</rt></ruby>に<ruby>油<rt>あぶら</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れ<ruby>出<rt>で</rt></ruby>ることもありませんでした。",
+   "zh": "也没有燃油流入海中。",
+   "en": "No oil leaked into the sea either.",
+   "t": [82.24, 84.84]
+  },
+  {
+   "ja": "<ruby>現場<rt>げんば</rt></ruby>には、<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>の<ruby>巡視<rt>じゅんし</rt></ruby><ruby>船<rt>ふね</rt></ruby>が<ruby>向<rt>む</rt></ruby>かい、<ruby>警戒<rt>けいかい</rt></ruby>にあたりました。",
+   "zh": "海上保安部的巡逻船赶赴现场进行警戒。",
+   "en": "A coast guard patrol ship went to the scene to keep watch.",
+   "t": [86.44, 90.54]
+  },
+  {
+   "ja": "エンジンは13<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>5<ruby>時<rt>じ</rt></ruby>ごろに<ruby>直<rt>なお</rt></ruby>り、<ruby>船<rt>ふね</rt></ruby>は、また<ruby>自分<rt>じぶん</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>進<rt>すす</rt></ruby>めるようになりました。",
+   "zh": "引擎于13日上午5点左右修复，船再次能够依靠自身动力航行。",
+   "en": "The engines were fixed at around 5 a.m. on the 13th, and the ship could move under its own power again.",
+   "t": [91.94, 98.24]
+  },
+  {
+   "ja": "<ruby>船<rt>ふね</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>横浜港<rt>よこはまこう</rt></ruby>に<ruby>着<rt>つ</rt></ruby>くための<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めているということです。",
+   "zh": "据悉，该船目前正在为停靠横滨港做准备。",
+   "en": "The ship is now preparing to dock at Yokohama Port.",
+   "t": [99.54, 103.74]
+  },
+  {
+   "ja": "<ruby>火<rt>ひ</rt></ruby>が<ruby>出<rt>で</rt></ruby>た<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>と<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>調<rt>しら</rt></ruby>べています。",
+   "zh": "起火原因正在由海上保安部和公司进行调查。",
+   "en": "The coast guard and the company are investigating the cause of the fire.",
+   "t": [105.34, 108.84]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、「ご<ruby>心配<rt>しんぱい</rt></ruby>とご<ruby>迷惑<rt>めいわく</rt></ruby>をおかけしていることを、おわび<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます」とコメントしています。",
+   "zh": "公司发表评论称：“对于给大家带来的担心和不便，我们深表歉意。”",
+   "en": "The company said in a comment, \"We apologize for the worry and inconvenience we have caused.\"",
+   "t": [110.04, 116.04]
+  },
+  {
+   "ja": "<ruby>飛鳥<rt>あすか</rt></ruby>IIは、<ruby>横浜港<rt>よこはまこう</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、<ruby>日本<rt>にほん</rt></ruby>のいろいろな<ruby>港<rt>みなと</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>る、<ruby>大<rt>おお</rt></ruby>きなクルーズ<ruby>船<rt>ふね</rt></ruby>です。",
+   "zh": "飞鸟II是一艘以横滨港为中心、往返日本各地港口的大型邮轮。",
+   "en": "Asuka II is a large cruise ship that sails to ports around Japan, mainly from Yokohama.",
+   "t": [117.61, 123.81]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、11<ruby>日<rt>にち</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>に<ruby>出<rt>で</rt></ruby>て、13<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ってくる、<ruby>短<rt>みじか</rt></ruby>い<ruby>船<rt>ふね</rt></ruby>の<ruby>旅<rt>たび</rt></ruby>でした。",
+   "zh": "这次是11日傍晚出发、13日早上返回的短途航行。",
+   "en": "This time it was a short trip, leaving on the evening of the 11th and coming back on the morning of the 13th.",
+   "t": [125.01, 132.01]
+  },
+  {
+   "ja": "その<ruby>二日目<rt>ふつかめ</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>に、<ruby>電気<rt>でんき</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>発電機<rt>はつでんき</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>から、<ruby>火<rt>ひ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "就在第二天夜里，发电的发电机舱起了火。",
+   "en": "On the second night, a fire started in the room with the generators that make electricity.",
+   "t": [132.91, 137.91]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じころ、エンジンも<ruby>動<rt>うご</rt></ruby>かなくなって、<ruby>船<rt>ふね</rt></ruby>は<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>で<ruby>流<rt>なが</rt></ruby>されていました。",
+   "zh": "大约同时，引擎也停了，船在海上随波漂流。",
+   "en": "Around the same time the engines stopped too, and the ship was drifting on the sea.",
+   "t": [139.31, 144.31]
+  },
+  {
+   "ja": "エンジンが<ruby>直<rt>なお</rt></ruby>ったのは、<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>5<ruby>時<rt>じ</rt></ruby>ごろです。",
+   "zh": "引擎修好时，已经是第二天早上5点左右。",
+   "en": "The engines were not fixed until around 5 the next morning.",
+   "t": [145.91, 149.21]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>の9<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろからですから、7<ruby>時間<rt>じかん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>では<ruby>進<rt>すす</rt></ruby>めなかったことになります。",
+   "zh": "从晚上9点40分左右算起，也就是说有7个多小时无法依靠自身动力前进。",
+   "en": "Since it started around 9:40 at night, that means the ship couldn't move on its own for more than seven hours.",
+   "t": [150.31, 156.81]
+  },
+  {
+   "ja": "<ruby>船<rt>ふね</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では、<ruby>明<rt>あ</rt></ruby>かりも、<ruby>料理<rt>りょうり</rt></ruby>も、エアコンも、<ruby>電気<rt>でんき</rt></ruby>がなければ<ruby>使<rt>つか</rt></ruby>えません。",
+   "zh": "在船上，照明、做饭、空调，没有电都用不了。",
+   "en": "On a ship, lights, cooking and air conditioning all need electricity.",
+   "t": [158.91, 164.51]
+  },
+  {
+   "ja": "それに、<ruby>海<rt>うみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>では、ほかの<ruby>場所<rt>ばしょ</rt></ruby>へすぐに<ruby>移<rt>うつ</rt></ruby>ることもできません。",
+   "zh": "而且在海上，也无法马上转移到别的地方。",
+   "en": "And at sea, you can't quickly move somewhere else.",
+   "t": [165.11, 169.31]
+  },
+  {
+   "ja": "1341<ruby>人<rt>ひと</rt></ruby>が<ruby>乗<rt>の</rt></ruby>っていた<ruby>船<rt>ふね</rt></ruby>で、けがをした<ruby>人<rt>ひと</rt></ruby>が<ruby>一人<rt>ひとり</rt></ruby>もいなかったのは、<ruby>本当<rt>ほんとう</rt></ruby>によかったです。",
+   "zh": "载有1341人的船上，没有一个人受伤，真是万幸。",
+   "en": "It's a real relief that no one was hurt on a ship carrying 1,341 people.",
+   "t": [170.91, 177.11]
+  },
+  {
+   "ja": "<ruby>火<rt>ひ</rt></ruby>は<ruby>乗組員<rt>のりくみいん</rt></ruby>が<ruby>消<rt>け</rt></ruby>して、<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>の<ruby>巡視<rt>じゅんし</rt></ruby><ruby>船<rt>ふね</rt></ruby>も、<ruby>近<rt>ちか</rt></ruby>くで<ruby>見守<rt>みまも</rt></ruby>っていました。",
+   "zh": "火由船员扑灭，海上保安部的巡逻船也在附近守护。",
+   "en": "The crew put out the fire, and a coast guard patrol ship watched over from nearby.",
+   "t": [178.51, 183.71]
+  },
+  {
+   "ja": "ただ、なぜ<ruby>火<rt>ひ</rt></ruby>が<ruby>出<rt>で</rt></ruby>たのかは、まだ<ruby>分<rt>わ</rt></ruby>かっていません。",
+   "zh": "不过，起火原因目前还不清楚。",
+   "en": "But why the fire started is still unknown.",
+   "t": [185.11, 188.31]
+  },
+  {
+   "ja": "<ruby>楽<rt>たの</rt></ruby>しみにしていた<ruby>旅<rt>たび</rt></ruby>が、こんな<ruby>夜<rt>よる</rt></ruby>になるとは、<ruby>乗<rt>の</rt></ruby>っていた<ruby>人<rt>ひと</rt></ruby>たちも<ruby>思<rt>おも</rt></ruby>っていなかったでしょう。",
+   "zh": "船上的人们恐怕也没想到，期待已久的旅行会变成这样的一夜。",
+   "en": "The people on board probably never imagined the trip they had looked forward to would turn into a night like this.",
+   "t": [189.61, 194.81]
+  },
+  {
+   "ja": "<ruby>原因<rt>げんいん</rt></ruby>がはっきりすれば、ほかの<ruby>船<rt>ふね</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby>にも<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>つはずです。",
+   "zh": "如果查明原因，应该也能为其他船只的安全提供帮助。",
+   "en": "Once the cause is clear, it should help make other ships safer too.",
+   "t": [196.11, 200.01]
+  }
+ ]
+}

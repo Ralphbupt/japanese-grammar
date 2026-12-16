@@ -1,0 +1,103 @@
+{
+ "id": "ep048",
+ "lv": "N4-N3",
+ "date": "2026-07-04",
+ "title": "大企業の今年の夏のボーナスが平均100万円を超え、初めて大台突破で過去最高に　経団連第1回集計",
+ "zh": "日本大企业夏季奖金平均首超100万日元 创新高",
+ "en": "Big firms' summer bonuses top 1 million yen on average for first time",
+ "words": [
+  ["給料", "きゅうりょう", "工资；薪水", "salary; wages; pay"],
+  ["団体", "だんたい", "团体；组织", "group; organization; association"],
+  ["発表する", "はっぴょうする", "发表；公布", "to announce; to make public"],
+  ["平均", "へいきん", "平均", "average"],
+  ["金額", "きんがく", "金额", "amount of money; sum"],
+  ["超える", "こえる", "超过；超出", "to exceed; to go over"],
+  ["連続", "れんぞく", "连续", "in a row; consecutive; continuous"],
+  ["業種", "ぎょうしゅ", "行业；业种", "type of industry; line of business"],
+  ["製造業", "せいぞうぎょう", "制造业", "manufacturing industry"],
+  ["金属", "きんぞく", "金属", "metal"],
+  ["業績", "ぎょうせき", "业绩；经营成果", "business results; performance"],
+  ["影響", "えいきょう", "影响", "influence; effect; impact"],
+  ["賃金", "ちんぎん", "工资；报酬", "wages; pay"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くは、<ruby>夏<rt>なつ</rt></ruby>と<ruby>冬<rt>ふゆ</rt></ruby>に「ボーナス」をもらいます。ボーナスは、<ruby>毎月<rt>まいつき</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>とは<ruby>別<rt>べつ</rt></ruby>に、<ruby>会社<rt>かいしゃ</rt></ruby>からもらうお<ruby>金<rt>かね</rt></ruby>です。",
+   "zh": "在日本公司工作的人，大多在夏天和冬天会拿到「奖金」。奖金是与每月工资分开、由公司发放的钱。",
+   "en": "Many people who work at Japanese companies receive a \"bonus\" in summer and winter. A bonus is money from the company, separate from the monthly salary.",
+   "t": [21.35, 37.41]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>2<ruby>日<rt>ふつか</rt></ruby>、<ruby>大<rt>おお</rt></ruby>きな<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まる<ruby>団体<rt>だんたい</rt></ruby>「<ruby>経団連<rt>けいだんれん</rt></ruby>」が、<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>のボーナスについて<ruby>調<rt>しら</rt></ruby>べた<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "7月2日，由大企业组成的团体「经团连」公布了对今年夏季奖金的调查结果。",
+   "en": "On July 2nd, \"Keidanren,\" an organization of large companies, announced the results of its survey on this year's summer bonuses.",
+   "t": [38.11, 50.92]
+  },
+  {
+   "ja": "それによると、<ruby>大企業<rt>だいきぎょう</rt></ruby>の<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>のボーナスは、<ruby>平均<rt>へいきん</rt></ruby>で100<ruby>万<rt>まん</rt></ruby>8706<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "据此，大企业今年的夏季奖金平均为100万8706日元。",
+   "en": "According to it, the average summer bonus at large companies this year was 1,008,706 yen.",
+   "t": [51.62, 62.26]
+  },
+  {
+   "ja": "これは、<ruby>去年<rt>きょねん</rt></ruby>より1.88パーセント<ruby>高<rt>たか</rt></ruby>い<ruby>金額<rt>きんがく</rt></ruby>です。",
+   "zh": "这比去年高出1.88%。",
+   "en": "This is 1.88 percent higher than last year.",
+   "t": [62.96, 70.13]
+  },
+  {
+   "ja": "<ruby>大企業<rt>だいきぎょう</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>のボーナスが100<ruby>万円<rt>まんえん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えたのは、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてです。<ruby>今<rt>いま</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>で<ruby>比<rt>くら</rt></ruby>べられる1981<ruby>年<rt>ねん</rt></ruby>からで、いちばん<ruby>高<rt>たか</rt></ruby>い<ruby>金額<rt>きんがく</rt></ruby>になりました。",
+   "zh": "大企业的夏季奖金超过100万日元，这是首次。这是自可比较的1981年以来的最高金额。",
+   "en": "This is the first time the summer bonus at large companies has exceeded 1 million yen. It is the highest amount since 1981, when comparisons with the current method began.",
+   "t": [70.83, 88.83]
+  },
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>のボーナスが<ruby>増<rt>ふ</rt></ruby>えたのは、これで5<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>です。",
+   "zh": "夏季奖金增加，这已是连续第5年。",
+   "en": "This is the fifth year in a row that summer bonuses have increased.",
+   "t": [89.53, 95.77]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>集計<rt>しゅうけい</rt></ruby>は、19の<ruby>業種<rt>ぎょうしゅ</rt></ruby>、112の<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>対象<rt>たいしょう</rt></ruby>です。",
+   "zh": "本次统计以19个行业、112家公司为对象。",
+   "en": "This survey covered 112 companies in 19 industries.",
+   "t": [96.47, 104.94]
+  },
+  {
+   "ja": "<ruby>工場<rt>こうじょう</rt></ruby>などの「<ruby>製造業<rt>せいぞうぎょう</rt></ruby>」は1.63パーセント、それ<ruby>以外<rt>いがい</rt></ruby>の「<ruby>非<rt>ひ</rt></ruby><ruby>製造業<rt>せいぞうぎょう</rt></ruby>」は4.01パーセント<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "工厂等「制造业」增加了1.63%，其他「非制造业」增加了4.01%。",
+   "en": "\"Manufacturing,\" such as factories, rose 1.63 percent, and other \"non-manufacturing\" industries rose 4.01 percent.",
+   "t": [105.64, 118.75]
+  },
+  {
+   "ja": "<ruby>業種<rt>ぎょうしゅ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でいちばん<ruby>増<rt>ふ</rt></ruby>えたのは、<ruby>金属<rt>きんぞく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>仕事<rt>しごと</rt></ruby>で、18パーセントも<ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "各行业中增幅最大的是金属制造业，竟高出18%。",
+   "en": "The industry that rose the most was metal production, which was as much as 18 percent higher.",
+   "t": [119.45, 129.65]
+  },
+  {
+   "ja": "<ruby>反対<rt>はんたい</rt></ruby>に、いちばん<ruby>減<rt>へ</rt></ruby>ったのは<ruby>自動車<rt>じどうしゃ</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より9パーセントほど<ruby>低<rt>ひく</rt></ruby>くなりました。",
+   "zh": "相反，减少最多的是汽车公司，比去年低了约9%。",
+   "en": "On the other hand, the biggest drop was at car companies, about 9 percent lower than last year.",
+   "t": [130.35, 140.4]
+  },
+  {
+   "ja": "ボーナスが<ruby>増<rt>ふ</rt></ruby>えた<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>くの<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>業績<rt>ぎょうせき</rt></ruby>が<ruby>良<rt>よ</rt></ruby>かったことです。",
+   "zh": "奖金增加的原因是很多公司的业绩良好。",
+   "en": "The reason bonuses rose is that many companies had good business results.",
+   "t": [141.1, 148.74]
+  },
+  {
+   "ja": "また、<ruby>今年<rt>ことし</rt></ruby>の<ruby>春<rt>はる</rt></ruby>、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>毎月<rt>まいつき</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げる<ruby>動<rt>うご</rt></ruby>きが<ruby>強<rt>つよ</rt></ruby>かったことも、<ruby>影響<rt>えいきょう</rt></ruby>しています。",
+   "zh": "另外，今年春天提高劳动者每月工资的势头强劲，也产生了影响。",
+   "en": "Also, the strong push this spring to raise workers' monthly salaries had an effect.",
+   "t": [149.44, 160.6]
+  },
+  {
+   "ja": "<ruby>経団連<rt>けいだんれん</rt></ruby>は、「<ruby>賃金<rt>ちんぎん</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げる<ruby>強<rt>つよ</rt></ruby>い<ruby>流<rt>なが</rt></ruby>れが<ruby>続<rt>つづ</rt></ruby>いている」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "经团连表示：「上调工资的强劲趋势正在持续。」",
+   "en": "Keidanren says, \"The strong trend of raising wages is continuing.\"",
+   "t": [161.3, 169.7]
+  }
+ ]
+}

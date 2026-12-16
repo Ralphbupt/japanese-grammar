@@ -1,0 +1,76 @@
+{
+ "id": "ep025",
+ "lv": "N4-N3",
+ "date": "2026-06-16",
+ "title": "群馬・埼玉で震度5弱の地震、津波の心配なし",
+ "zh": "群马、埼玉发生5弱级地震 无海啸风险",
+ "en": "Lower 5 quake hits Gunma and Saitama, no tsunami risk",
+ "words": [
+  ["地震", "じしん", "地震", "earthquake"],
+  ["震源", "しんげん", "震源", "epicenter; focus of a quake"],
+  ["震度", "しんど", "震度（日本0-7级烈度）", "seismic intensity (Japan's 0-7 scale)"],
+  ["揺れ", "ゆれ", "摇晃、震动", "shaking; tremor"],
+  ["観測", "かんそく", "观测、监测", "observation; to measure/observe"],
+  ["津波", "つなみ", "海啸", "tsunami"],
+  ["被害", "ひがい", "受害、损失", "damage; harm"],
+  ["呼びかける", "よびかける", "呼吁、号召", "to call on; to urge"],
+  ["安全", "あんぜん", "安全", "safety; safe"],
+  ["気象庁", "きしょうちょう", "气象厅", "Japan Meteorological Agency"]
+ ],
+ "s": [
+  {
+   "ja": "16<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>関東地方<rt>かんとうちほう</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きな<ruby>地震<rt>じしん</rt></ruby>がありました。",
+   "zh": "16日晚上，关东地区发生了大地震。",
+   "en": "On the night of the 16th, there was a large earthquake in the Kanto region.",
+   "t": [23.99, 30.54]
+  },
+  {
+   "ja": "<ruby>午後<rt>ごご</rt></ruby>7<ruby>時<rt>じ</rt></ruby>46<ruby>分<rt>ふん</rt></ruby>ごろ、<ruby>茨城県<rt>いばらきけん</rt></ruby>の<ruby>南部<rt>なんぶ</rt></ruby>を<ruby>震源<rt>しんげん</rt></ruby>とする<ruby>地震<rt>じしん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きました。",
+   "zh": "下午7点46分左右，发生了以茨城县南部为震源的地震。",
+   "en": "At around 7:46 p.m., an earthquake centered in southern Ibaraki Prefecture occurred.",
+   "t": [31.24, 39.6]
+  },
+  {
+   "ja": "<ruby>群馬県<rt>ぐんまけん</rt></ruby>と<ruby>埼玉県<rt>さいたまけん</rt></ruby>では、<ruby>最大<rt>さいだい</rt></ruby>で<ruby>震度<rt>しんど</rt></ruby>5<ruby>弱<rt>じゃく</rt></ruby>を<ruby>観測<rt>かんそく</rt></ruby>しました。",
+   "zh": "群马县和埼玉县观测到最大震度5弱。",
+   "en": "In Gunma and Saitama Prefectures, a maximum seismic intensity of lower 5 was observed.",
+   "t": [40.3, 47.59]
+  },
+  {
+   "ja": "<ruby>強<rt>つよ</rt></ruby>い<ruby>揺<rt>ゆ</rt></ruby>れで、<ruby>棚<rt>たな</rt></ruby>から<ruby>物<rt>もの</rt></ruby>が<ruby>落<rt>お</rt></ruby>ちた<ruby>家<rt>いえ</rt></ruby>もありました。",
+   "zh": "由于强烈摇晃，有些人家东西从架子上掉了下来。",
+   "en": "Due to the strong shaking, things fell off shelves in some homes.",
+   "t": [48.29, 53.86]
+  },
+  {
+   "ja": "<ruby>地震<rt>じしん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きさを<ruby>表<rt>あらわ</rt></ruby>すマグニチュードは、5.5でした。",
+   "zh": "表示地震大小的震级是5.5。",
+   "en": "The magnitude, which shows the size of the earthquake, was 5.5.",
+   "t": [54.56, 60.9]
+  },
+  {
+   "ja": "この<ruby>地震<rt>じしん</rt></ruby>による<ruby>津波<rt>つなみ</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>はありません。",
+   "zh": "这次地震没有引发海啸的担忧。",
+   "en": "There is no danger of a tsunami from this earthquake.",
+   "t": [61.6, 66.44]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>のところ、<ruby>大<rt>おお</rt></ruby>きなけがや、<ruby>建物<rt>たてもの</rt></ruby>の<ruby>被害<rt>ひがい</rt></ruby>は<ruby>報告<rt>ほうこく</rt></ruby>されていません。",
+   "zh": "目前尚未收到重大伤亡或建筑受损的报告。",
+   "en": "So far, no serious injuries or damage to buildings have been reported.",
+   "t": [67.14, 74.51]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、これから1<ruby>週間<rt>しゅうかん</rt></ruby>ほど、<ruby>強<rt>つよ</rt></ruby>い<ruby>地震<rt>じしん</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>するように<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象厅呼吁今后一周左右注意强震。",
+   "en": "The Japan Meteorological Agency is calling on people to watch out for strong earthquakes for about a week.",
+   "t": [75.21, 84.04]
+  },
+  {
+   "ja": "<ruby>揺<rt>ゆ</rt></ruby>れの<ruby>強<rt>つよ</rt></ruby>かった<ruby>地域<rt>ちいき</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "摇晃强烈地区的居民请注意安全。",
+   "en": "People in the areas where the shaking was strong, please be careful about your safety.",
+   "t": [84.74, 91.2]
+  }
+ ]
+}

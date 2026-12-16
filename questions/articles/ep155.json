@@ -1,0 +1,95 @@
+{
+ "id": "ep155",
+ "lv": "N5-N4",
+ "date": "2026-09-11",
+ "title": "東京駅前に新しい高層ビル「トフロム八重洲」が開業",
+ "zh": "东京站前新摩天大楼“TOFROM八重洲”开业",
+ "en": "New skyscraper Tofrom Yaesu opens in front of Tokyo Station",
+ "words": [
+  ["ビル", "ビル", "大楼", "building"],
+  ["駅", "えき", "车站", "station"],
+  ["オープン", "オープン", "开业", "to open (a shop, a building)"],
+  ["名前", "なまえ", "名字", "name"],
+  ["地上", "ちじょう", "地上", "above ground"],
+  ["階", "かい", "层", "floor; story (of a building)"],
+  ["高さ", "たかさ", "高度", "height"],
+  ["メートル", "メートル", "米", "meter"],
+  ["高い", "たかい", "高的", "tall; high"],
+  ["店", "みせ", "店铺", "shop; store"],
+  ["レストラン", "レストラン", "餐厅", "restaurant"],
+  ["最初", "さいしょ", "最初", "first; the beginning"],
+  ["冬", "ふゆ", "冬天", "winter"],
+  ["予定", "よてい", "预定；计划", "plan; schedule"],
+  ["昔", "むかし", "从前", "long ago; old times"],
+  ["有名", "ゆうめい", "有名", "famous"],
+  ["歴史", "れきし", "历史", "history"],
+  ["地下", "ちか", "地下", "underground; basement"],
+  ["つながる", "つながる", "连接", "to be connected"],
+  ["雨", "あめ", "雨", "rain"],
+  ["濡れる", "ぬれる", "淋湿", "to get wet"],
+  ["バスターミナル", "バスターミナル", "巴士总站", "bus terminal"],
+  ["一番", "いちばん", "最；第一", "number one; the most"],
+  ["劇場", "げきじょう", "剧场", "theater"],
+  ["オフィス", "オフィス", "办公室", "office"],
+  ["クリニック", "クリニック", "诊所", "clinic"],
+  ["英語", "えいご", "英语", "English (language)"],
+  ["作る", "つくる", "制作", "to make"],
+  ["意味", "いみ", "意思", "meaning"]
+ ],
+ "s": [
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>、<ruby>東京駅<rt>とうきょうえき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>大<rt>おお</rt></ruby>きなビルがオープンしました。<ruby>名前<rt>なまえ</rt></ruby>は「トフロム<ruby>八重洲<rt>やえす</rt></ruby>タワー」です。",
+   "zh": "9月10日，东京站前一座崭新的大楼开业了，名字叫“TOFROM八重洲塔”。",
+   "en": "On September 10th, a big new building opened in front of Tokyo Station. It is called \"TOFROM YAESU TOWER.\"",
+   "t": [22.17, 35.39]
+  },
+  {
+   "ja": "ビルは、<ruby>地上<rt>ちじょう</rt></ruby>51<ruby>階<rt>かい</rt></ruby>で、<ruby>高<rt>たか</rt></ruby>さは<ruby>約<rt>やく</rt></ruby>250メートルです。とても<ruby>高<rt>たか</rt></ruby>いビルです。",
+   "zh": "大楼地上有51层，高约250米，是一座非常高的大楼。",
+   "en": "The building has 51 floors above ground and is about 250 meters tall. It is a very tall building.",
+   "t": [36.09, 47.32]
+  },
+  {
+   "ja": "ビルの<ruby>中<rt>なか</rt></ruby>には、68の<ruby>店<rt>みせ</rt></ruby>が<ruby>入<rt>い</rt></ruby>ります。レストランが<ruby>多<rt>おお</rt></ruby>いです。",
+   "zh": "大楼里将有68家店铺入驻，其中餐厅很多。",
+   "en": "There will be 68 shops in the building. Many of them are restaurants.",
+   "t": [48.02, 56.93]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、55の<ruby>店<rt>みせ</rt></ruby>がオープンしました。ほかの<ruby>店<rt>みせ</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>からオープンする<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "开业第一天有55家店开门营业，其余店铺预定从今年冬天起陆续开业。",
+   "en": "On the first day, 55 shops opened. The other shops are scheduled to open from this winter.",
+   "t": [57.63, 69.7]
+  },
+  {
+   "ja": "<ruby>昔<rt>むかし</rt></ruby>からある<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>店<rt>みせ</rt></ruby>も<ruby>入<rt>はい</rt></ruby>っています。170<ruby>年以上<rt>ねんいじょう</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>がある<ruby>店<rt>みせ</rt></ruby>もあります。",
+   "zh": "很多老字号名店也入驻了，其中一家有170多年的历史。",
+   "en": "Famous long-established shops are also included. Some shops have more than 170 years of history.",
+   "t": [70.4, 80.94]
+  },
+  {
+   "ja": "ビルは、<ruby>地下<rt>ちか</rt></ruby>で<ruby>東京駅<rt>とうきょうえき</rt></ruby>とつながっています。<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>も、<ruby>濡<rt>ぬ</rt></ruby>れないで<ruby>行<rt>い</rt></ruby>くことができます。",
+   "zh": "大楼通过地下通道与东京站相连，下雨天也不会淋湿就能到达。",
+   "en": "The building is connected to Tokyo Station underground. Even on rainy days, you can get there without getting wet.",
+   "t": [81.64, 92.17]
+  },
+  {
+   "ja": "<ruby>地下<rt>ちか</rt></ruby>には、<ruby>大<rt>おお</rt></ruby>きなバスターミナルがあります。<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きいバスターミナルになる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "地下有一个大型巴士总站，预定成为日本最大的巴士总站。",
+   "en": "There is a large bus terminal underground. It is set to become the largest bus terminal in Japan.",
+   "t": [92.87, 103.84]
+  },
+  {
+   "ja": "ビルの<ruby>中<rt>なか</rt></ruby>には、<ruby>新<rt>あたら</rt></ruby>しい<ruby>劇場<rt>げきじょう</rt></ruby>や、オフィス、クリニックもあります。",
+   "zh": "大楼里还有新剧场、办公室和诊所。",
+   "en": "The building also has a new theater, offices, and clinics.",
+   "t": [104.54, 112.68]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>の「トフロム」は、<ruby>英語<rt>えいご</rt></ruby>の「トゥー」と「フロム」から<ruby>作<rt>つく</rt></ruby>りました。「<ruby>八重洲<rt>やえす</rt></ruby>へ<ruby>来<rt>く</rt></ruby>る」「<ruby>八重洲<rt>やえす</rt></ruby>から<ruby>行<rt>い</rt></ruby>く」という<ruby>意味<rt>いみ</rt></ruby>です。",
+   "zh": "名字“TOFROM”来自英语的“to”和“from”，意思是“来到八重洲”和“从八重洲出发”。",
+   "en": "The name \"TOFROM\" was made from the English words \"to\" and \"from.\" It means \"coming to Yaesu\" and \"going from Yaesu.\"",
+   "t": [113.38, 126.53]
+  }
+ ]
+}

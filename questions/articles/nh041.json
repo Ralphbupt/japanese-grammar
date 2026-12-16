@@ -1,0 +1,191 @@
+{
+ "id": "nh041",
+ "lv": "N3-N2",
+ "date": "2026-12-16",
+ "title": "負債93億円のトキエア、民事再生へ　飛行機は通常どおり飛ぶ",
+ "zh": "朱鹮航空负债93亿日元申请民事再生 航班照常运营",
+ "en": "Toki Air files for rehabilitation with ¥9.3 billion in debt, but keeps flying",
+ "words": [
+  ["拠点", "きょてん", "据点，基地", "base, hub"],
+  ["負債", "ふさい", "负债", "debts, liabilities"],
+  ["申請", "しんせい", "申请", "application, to apply for"],
+  ["立て直す", "たてなおす", "重建，重振", "to rebuild, to put back on its feet"],
+  ["航空券", "こうくうけん", "机票", "plane ticket"],
+  ["割合", "わりあい", "比例，比率", "proportion, rate"],
+  ["実現", "じつげん", "实现", "realization, to come true"],
+  ["支援", "しえん", "支援，援助", "support, assistance"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "トキエアの負債は、どのくらいですか。",
+   "およそ93億円です。"
+  ],
+  [
+   "トキエアの3つの路線は、これからどうなりますか。",
+   "これまでどおり運航を続けます。買った航空券も、そのまま使えます。"
+  ],
+  [
+   "4機で飛ぶ計画が実現しなかったのは、なぜですか。",
+   "予定していた新しい飛行機の開発が中止になったからです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>新潟<rt>にいがた</rt></ruby><ruby>空港<rt>くうこう</rt></ruby>を<ruby>拠点<rt>きょてん</rt></ruby>にする<ruby>地域<rt>ちいき</rt></ruby>の<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>「トキエア」が、15<ruby>日<rt>にち</rt></ruby>、<ruby>東京地方<rt>とうきょうちほう</rt></ruby><ruby>裁判所<rt>さいばんしょ</rt></ruby>に<ruby>民事<rt>みんじ</rt></ruby><ruby>再生<rt>さいせい</rt></ruby><ruby>法<rt>ほう</rt></ruby>の<ruby>適用<rt>てきよう</rt></ruby>を<ruby>申請<rt>しんせい</rt></ruby>しました。",
+   "zh": "以新潟机场为基地的地方航空公司“朱鹮航空（Toki Air）”于15日向东京地方法院申请适用《民事再生法》。",
+   "en": "Toki Air, a regional airline based at Niigata Airport, applied to the Tokyo District Court on the 15th for proceedings under the Civil Rehabilitation Act.",
+   "t": [17.24, 26.84]
+  },
+  {
+   "ja": "<ruby>負債<rt>ふさい</rt></ruby>は、およそ93<ruby>億円<rt>おくえん</rt></ruby>です。",
+   "zh": "负债约为93亿日元。",
+   "en": "Its debts total about 9.3 billion yen.",
+   "t": [27.94, 30.24]
+  },
+  {
+   "ja": "<ruby>民事<rt>みんじ</rt></ruby><ruby>再生<rt>さいせい</rt></ruby><ruby>法<rt>ほう</rt></ruby>は、<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けながら、<ruby>借金<rt>しゃっきん</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らして、<ruby>経営<rt>けいえい</rt></ruby>を<ruby>立<rt>た</rt></ruby>て<ruby>直<rt>なお</rt></ruby>すための<ruby>法律<rt>ほうりつ</rt></ruby>です。",
+   "zh": "《民事再生法》是一部让企业在继续经营的同时减少债务、重建经营的法律。",
+   "en": "The Civil Rehabilitation Act is a law that lets a company keep operating while it cuts its debts and rebuilds its business.",
+   "t": [31.24, 37.14]
+  },
+  {
+   "ja": "<ruby>国内<rt>こくない</rt></ruby>の<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>が<ruby>民事<rt>みんじ</rt></ruby><ruby>再生<rt>さいせい</rt></ruby><ruby>法<rt>ほう</rt></ruby>の<ruby>適用<rt>てきよう</rt></ruby>を<ruby>申請<rt>しんせい</rt></ruby>するのは、2015<ruby>年<rt>ねん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>です。",
+   "zh": "国内航空公司申请适用《民事再生法》，这是2015年以来的首次。",
+   "en": "It is the first time since 2015 that a Japanese airline has applied under the Civil Rehabilitation Act.",
+   "t": [38.04, 43.74]
+  },
+  {
+   "ja": "トキエアは2020<ruby>年<rt>ねん</rt></ruby>に<ruby>作<rt>つく</rt></ruby>られ、2024<ruby>年<rt>ねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>に、<ruby>新潟<rt>にいがた</rt></ruby>と<ruby>札幌<rt>さっぽろ</rt></ruby>の<ruby>丘珠<rt>おかだま</rt></ruby><ruby>空港<rt>くうこう</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ<ruby>路線<rt>ろせん</rt></ruby>で、<ruby>初<rt>はじ</rt></ruby>めて<ruby>飛<rt>と</rt></ruby>びました。",
+   "zh": "朱鹮航空成立于2020年，2024年1月首次开通了连接新潟和札幌丘珠机场的航线。",
+   "en": "Toki Air was founded in 2020 and made its first flight in January 2024, on a route linking Niigata and Sapporo's Okadama Airport.",
+   "t": [44.74, 53.74]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>は、プロペラ<ruby>機<rt>き</rt></ruby>3<ruby>機<rt>き</rt></ruby>で、<ruby>札幌<rt>さっぽろ</rt></ruby>、<ruby>名古屋<rt>なごや</rt></ruby>、<ruby>神戸<rt>こうべ</rt></ruby>の3つの<ruby>路線<rt>ろせん</rt></ruby>を<ruby>飛<rt>と</rt></ruby>んでいます。",
+   "zh": "目前，公司用3架螺旋桨飞机运营札幌、名古屋、神户3条航线。",
+   "en": "It now flies three routes, to Sapporo, Nagoya and Kobe, with three propeller planes.",
+   "t": [54.94, 60.34]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>によりますと、この3つの<ruby>路線<rt>ろせん</rt></ruby>は、これまでどおり<ruby>運航<rt>うんこう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けます。",
+   "zh": "据公司介绍，这3条航线将照常运营。",
+   "en": "According to the company, these three routes will keep operating as before.",
+   "t": [61.34, 65.34]
+  },
+  {
+   "ja": "すでに<ruby>予約<rt>よやく</rt></ruby>したり<ruby>買<rt>か</rt></ruby>ったりした<ruby>航空券<rt>こうくうけん</rt></ruby>も、そのまま<ruby>使<rt>つか</rt></ruby>えるということです。",
+   "zh": "已经预订或购买的机票也可以照常使用。",
+   "en": "Tickets that people have already booked or bought can still be used as they are.",
+   "t": [66.24, 70.24]
+  },
+  {
+   "ja": "しかし、<ruby>初<rt>はじ</rt></ruby>めて<ruby>飛<rt>と</rt></ruby>んでから、お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>乗<rt>の</rt></ruby>る<ruby>割合<rt>わりあい</rt></ruby>は<ruby>低<rt>ひく</rt></ruby>く、<ruby>飛行機<rt>ひこうき</rt></ruby>を<ruby>飛<rt>と</rt></ruby>ばせる<ruby>回数<rt>かいすう</rt></ruby>も、<ruby>思<rt>おも</rt></ruby>うように<ruby>増<rt>ふ</rt></ruby>えませんでした。",
+   "zh": "但是，自开航以来，乘客的上座率一直很低，飞机能够飞行的次数也没能像预期那样增加。",
+   "en": "But since its first flight, the share of seats filled has been low, and the number of times it could fly its planes did not grow as hoped.",
+   "t": [71.34, 78.44]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>航空<rt>こうくう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をする<ruby>人<rt>ひと</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなかったことや、<ruby>飛<rt>と</rt></ruby>ぶ<ruby>前<rt>まえ</rt></ruby>から<ruby>準備<rt>じゅんび</rt></ruby>に<ruby>多<rt>おお</rt></ruby>くのお<ruby>金<rt>きん</rt></ruby>がかかったことを、<ruby>理由<rt>りゆう</rt></ruby>に<ruby>挙<rt>あ</rt></ruby>げています。",
+   "zh": "公司列举的原因包括航空从业人员不足，以及开航前就在筹备上花费了大量资金。",
+   "en": "The company cites a shortage of aviation staff and the large sums spent on preparation before it even started flying.",
+   "t": [79.54, 86.84]
+  },
+  {
+   "ja": "また、<ruby>予定<rt>よてい</rt></ruby>していた<ruby>新<rt>あたら</rt></ruby>しい<ruby>飛行機<rt>ひこうき</rt></ruby>の<ruby>開発<rt>かいはつ</rt></ruby>が<ruby>中止<rt>ちゅうし</rt></ruby>になり、4<ruby>機<rt>き</rt></ruby>で<ruby>飛<rt>と</rt></ruby>ぶ<ruby>計画<rt>けいかく</rt></ruby>や、<ruby>路線<rt>ろせん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やす<ruby>計画<rt>けいかく</rt></ruby>も、<ruby>実現<rt>じつげん</rt></ruby>しませんでした。",
+   "zh": "此外，原定的新飞机研发被中止，用4架飞机运营的计划和增加航线的计划也都没能实现。",
+   "en": "Also, the development of a new plane it had planned on was cancelled, so its plans to fly four planes and add routes did not come true.",
+   "t": [87.94, 95.84]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>までの1<ruby>年間<rt>ねんかん</rt></ruby>の<ruby>赤字<rt>あかじ</rt></ruby>は、およそ24<ruby>億円<rt>おくえん</rt></ruby>でした。",
+   "zh": "截至今年3月的一年里，公司亏损约24亿日元。",
+   "en": "Its loss for the year to this March was about 2.4 billion yen.",
+   "t": [96.84, 100.94]
+  },
+  {
+   "ja": "<ruby>新潟県<rt>にいがたけん</rt></ruby>も、この<ruby>会社<rt>かいしゃ</rt></ruby>に、11<ruby>億<rt>おく</rt></ruby>6000<ruby>万円<rt>まんえん</rt></ruby>を<ruby>貸<rt>か</rt></ruby>していました。",
+   "zh": "新潟县也曾向这家公司提供了11亿6000万日元的贷款。",
+   "en": "Niigata Prefecture had also lent the company 1.16 billion yen.",
+   "t": [102.04, 106.24]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>新潟県<rt>にいがたけん</rt></ruby><ruby>内<rt>ない</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>から<ruby>支援<rt>しえん</rt></ruby>を<ruby>受<rt>う</rt></ruby>けながら、<ruby>新<rt>あたら</rt></ruby>しいスポンサーを<ruby>探<rt>さが</rt></ruby>すとしています。",
+   "zh": "公司表示，将一边接受新潟县内企业的支援，一边寻找新的赞助方。",
+   "en": "The company says it will look for a new sponsor while receiving support from companies in Niigata Prefecture.",
+   "t": [107.34, 112.74]
+  },
+  {
+   "ja": "トキエアは、<ruby>新潟<rt>にいがた</rt></ruby>の<ruby>空港<rt>くうこう</rt></ruby>を<ruby>拠点<rt>きょてん</rt></ruby>にする、まだ<ruby>新<rt>あたら</rt></ruby>しい<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>です。",
+   "zh": "朱鹮航空是一家以新潟机场为基地、还很年轻的航空公司。",
+   "en": "Toki Air is a still-young airline based at Niigata's airport.",
+   "t": [114.38, 119.08]
+  },
+  {
+   "ja": "<ruby>新潟<rt>にいがた</rt></ruby>から<ruby>札幌<rt>さっぽろ</rt></ruby>や<ruby>名古屋<rt>なごや</rt></ruby>、<ruby>神戸<rt>こうべ</rt></ruby>へ、<ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>えなしで<ruby>行<rt>い</rt></ruby>ける<ruby>便<rt>びん</rt></ruby>を<ruby>飛<rt>と</rt></ruby>ばしています。",
+   "zh": "它运营从新潟直飞札幌、名古屋和神户的航班。",
+   "en": "It flies routes from Niigata to Sapporo, Nagoya and Kobe with no change of plane.",
+   "t": [119.98, 125.58]
+  },
+  {
+   "ja": "「<ruby>民事<rt>みんじ</rt></ruby><ruby>再生<rt>さいせい</rt></ruby>」と<ruby>聞<rt>き</rt></ruby>くと、<ruby>会社<rt>かいしゃ</rt></ruby>がなくなってしまうように<ruby>聞<rt>き</rt></ruby>こえるかもしれません。",
+   "zh": "一听到“民事再生”，也许会觉得公司要倒闭消失了。",
+   "en": "Hearing \"civil rehabilitation\", you might think the company is going to disappear.",
+   "t": [126.78, 130.98]
+  },
+  {
+   "ja": "でも、<ruby>民事<rt>みんじ</rt></ruby><ruby>再生<rt>さいせい</rt></ruby>は、<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けながら、<ruby>立<rt>た</rt></ruby>て<ruby>直<rt>なお</rt></ruby>しを<ruby>目指<rt>めざ</rt></ruby>す<ruby>方法<rt>ほうほう</rt></ruby>です。",
+   "zh": "但是，民事再生是在继续经营的同时争取重建的方式。",
+   "en": "But civil rehabilitation is a way to aim for a recovery while the company keeps going.",
+   "t": [131.58, 136.48]
+  },
+  {
+   "ja": "だから、<ruby>飛行機<rt>ひこうき</rt></ruby>は、これまでどおり<ruby>飛<rt>と</rt></ruby>びますし、<ruby>買<rt>か</rt></ruby>ったチケットも<ruby>使<rt>つか</rt></ruby>えます。",
+   "zh": "所以，飞机会照常飞行，买好的机票也能用。",
+   "en": "So the planes keep flying as before, and tickets already bought can be used.",
+   "t": [137.28, 141.88]
+  },
+  {
+   "ja": "<ruby>問題<rt>もんだい</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>思<rt>おも</rt></ruby>ったほど<ruby>乗<rt>の</rt></ruby>らなかったことと、<ruby>飛行機<rt>ひこうき</rt></ruby>を<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>飛<rt>と</rt></ruby>ばせなかったことです。",
+   "zh": "问题在于，乘客没有预想的那么多，飞机也没能充分飞起来。",
+   "en": "The problem was that fewer passengers flew than expected, and the planes could not be flown enough.",
+   "t": [143.08, 148.98]
+  },
+  {
+   "ja": "<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>は、<ruby>飛行機<rt>ひこうき</rt></ruby>や<ruby>人<rt>ひと</rt></ruby>をそろえるために、<ruby>飛<rt>と</rt></ruby>ぶ<ruby>前<rt>まえ</rt></ruby>から、たくさんのお<ruby>金<rt>きん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "航空公司为了备齐飞机和人员，在开航之前就需要大量资金。",
+   "en": "An airline needs a lot of money even before it flies, to get its planes and people in place.",
+   "t": [150.28, 155.88]
+  },
+  {
+   "ja": "それなのに、4<ruby>機<rt>き</rt></ruby>にする<ruby>計画<rt>けいかく</rt></ruby>も、<ruby>路線<rt>ろせん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やす<ruby>計画<rt>けいかく</rt></ruby>も、うまくいきませんでした。",
+   "zh": "可是，增加到4架飞机的计划和增加航线的计划都没能顺利实现。",
+   "en": "Yet both the plan to have four planes and the plan to add routes did not work out.",
+   "t": [156.78, 162.08]
+  },
+  {
+   "ja": "<ruby>新潟県<rt>にいがたけん</rt></ruby>も、11<ruby>億<rt>おく</rt></ruby>6000<ruby>万円<rt>まんえん</rt></ruby>を<ruby>貸<rt>か</rt></ruby>していたので、<ruby>県<rt>けん</rt></ruby>のお<ruby>金<rt>きん</rt></ruby>がどうなるのかも<ruby>気<rt>き</rt></ruby>になります。",
+   "zh": "新潟县也借出了11亿6000万日元，所以县里的这笔钱会怎样也令人关注。",
+   "en": "Niigata Prefecture had lent 1.16 billion yen too, so what happens to the prefecture's money is also a concern.",
+   "t": [163.18, 168.78]
+  },
+  {
+   "ja": "これから<ruby>大切<rt>たいせつ</rt></ruby>なのは、<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>える<ruby>新<rt>あたら</rt></ruby>しいスポンサーが<ruby>見<rt>み</rt></ruby>つかるかどうかです。",
+   "zh": "今后的关键是能否找到支持公司的新赞助方。",
+   "en": "What matters now is whether a new sponsor can be found to support the company.",
+   "t": [170.18, 175.08]
+  },
+  {
+   "ja": "<ruby>小<rt>ちい</rt></ruby>さな<ruby>地域<rt>ちいき</rt></ruby>の<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>が<ruby>飛行機<rt>ひこうき</rt></ruby>を<ruby>飛<rt>と</rt></ruby>ばし<ruby>続<rt>つづ</rt></ruby>けるのは、<ruby>簡単<rt>かんたん</rt></ruby>ではないことが<ruby>分<rt>わ</rt></ruby>かります。",
+   "zh": "由此可以看出，小型地方航空公司要持续运营航班并不容易。",
+   "en": "It shows that it is not easy for a small regional airline to keep its planes flying.",
+   "t": [176.38, 181.68]
+  },
+  {
+   "ja": "<ruby>予約<rt>よやく</rt></ruby>がある<ruby>人<rt>ひと</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>のところ、そのまま<ruby>乗<rt>の</rt></ruby>ることができます。",
+   "zh": "已经有预订的人，目前可以照常乘坐。",
+   "en": "For now, people with bookings can fly as planned.",
+   "t": [182.98, 186.08]
+  }
+ ]
+}

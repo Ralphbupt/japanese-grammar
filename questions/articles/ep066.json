@@ -1,0 +1,111 @@
+{
+ "id": "ep066",
+ "lv": "N4-N3",
+ "date": "2026-07-14",
+ "title": "三菱UFJの時価総額が初めて日本一に",
+ "zh": "三菱UFJ市值首次登顶日本第一",
+ "en": "Mitsubishi UFJ becomes Japan's most valuable company for first time",
+ "words": [
+  ["株式市場", "かぶしきしじょう", "股票市场", "stock market"],
+  ["株価", "かぶか", "股价", "stock price"],
+  ["時価総額", "じかそうがく", "市值；总市值", "market capitalization; market value"],
+  ["金額", "きんがく", "金额", "amount of money"],
+  ["抜く", "ぬく", "超过；赶超", "to overtake; to pass"],
+  ["金融機関", "きんゆうきかん", "金融机构", "financial institution"],
+  ["上場", "じょうじょう", "上市", "listing (on a stock exchange)"],
+  ["金利", "きんり", "利率", "interest rate"],
+  ["長期金利", "ちょうききんり", "长期利率", "long-term interest rate"],
+  ["利息", "りそく", "利息", "interest (on money)"],
+  ["投資家", "とうしか", "投资者", "investor"],
+  ["見方", "みかた", "看法；观点", "view; outlook"],
+  ["期待", "きたい", "期待；期望", "expectation; hope"],
+  ["変わり目", "かわりめ", "转折点；转变期", "turning point"],
+  ["注目", "ちゅうもく", "关注；瞩目", "attention"]
+ ],
+ "s": [
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>株式市場<rt>かぶしきしじょう</rt></ruby>で、<ruby>三菱<rt>みつびし</rt></ruby>UFJフィナンシャル・グループの<ruby>株価<rt>かぶか</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "7月13日的东京股票市场上，三菱UFJ金融集团的股价大幅上涨。",
+   "en": "On the Tokyo stock market on July 13th, the share price of Mitsubishi UFJ Financial Group rose sharply.",
+   "t": [20.44, 33.09]
+  },
+  {
+   "ja": "その<ruby>結果<rt>けっか</rt></ruby>、この<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>時価<rt>じか</rt></ruby><ruby>総額<rt>そうがく</rt></ruby>が、<ruby>初<rt>はじ</rt></ruby>めて<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby>になりました。",
+   "zh": "结果，这家公司的市值首次成为日本第一。",
+   "en": "As a result, the company's market capitalization became the largest in Japan for the first time.",
+   "t": [33.79, 42.4]
+  },
+  {
+   "ja": "<ruby>時価<rt>じか</rt></ruby><ruby>総額<rt>そうがく</rt></ruby>とは、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>を<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>合<rt>あ</rt></ruby>わせた<ruby>金額<rt>きんがく</rt></ruby>のことです。",
+   "zh": "所谓市值，就是把公司的股票全部加在一起的金额。",
+   "en": "Market capitalization is the total value of all of a company's shares.",
+   "t": [43.1, 50.35]
+  },
+  {
+   "ja": "<ruby>三菱<rt>みつびし</rt></ruby>UFJの<ruby>時価<rt>じか</rt></ruby><ruby>総額<rt>そうがく</rt></ruby>は、およそ42<ruby>兆円<rt>ちょうえん</rt></ruby>になりました。",
+   "zh": "三菱UFJ的市值达到了约42万亿日元。",
+   "en": "Mitsubishi UFJ's market capitalization reached about 42 trillion yen.",
+   "t": [51.05, 59.28]
+  },
+  {
+   "ja": "これまで<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby>だったトヨタ<ruby>自動車<rt>じどうしゃ</rt></ruby>や、ソフトバンクグループを<ruby>抜<rt>ぬ</rt></ruby>きました。",
+   "zh": "它超过了此前一直是日本第一的丰田汽车和软银集团。",
+   "en": "It passed Toyota Motor, which had been number one in Japan, and SoftBank Group.",
+   "t": [59.98, 68.34]
+  },
+  {
+   "ja": "<ruby>銀行<rt>ぎんこう</rt></ruby>などの<ruby>金融機関<rt>きんゆうきかん</rt></ruby>が<ruby>時価<rt>じか</rt></ruby><ruby>総額<rt>そうがく</rt></ruby>で<ruby>日本一<rt>にほんいち</rt></ruby>になるのは、とてもめずらしいことです。",
+   "zh": "银行等金融机构在市值上成为日本第一，是非常罕见的事。",
+   "en": "It is very rare for a financial institution such as a bank to become number one in Japan by market capitalization.",
+   "t": [69.04, 78.49]
+  },
+  {
+   "ja": "<ruby>前<rt>まえ</rt></ruby>に<ruby>金融機関<rt>きんゆうきかん</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>だったのは1986<ruby>年<rt>ねん</rt></ruby>で、およそ40<ruby>年<rt>ねん</rt></ruby>ぶりのことです。",
+   "zh": "上一次金融机构位居第一是在1986年，时隔约40年。",
+   "en": "The last time a financial institution was number one was in 1986, so this is the first time in about 40 years.",
+   "t": [79.19, 89.99]
+  },
+  {
+   "ja": "13<ruby>日<rt>にち</rt></ruby>の<ruby>株価<rt>かぶか</rt></ruby>は、<ruby>一時<rt>いちじ</rt></ruby>、3564<ruby>円<rt>えん</rt></ruby>まで<ruby>上<rt>あ</rt></ruby>がって、<ruby>上場<rt>じょうじょう</rt></ruby>してから<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>値段<rt>ねだん</rt></ruby>になりました。",
+   "zh": "13日的股价一度上涨到3564日元，创下上市以来的最高价。",
+   "en": "On the 13th, the share price briefly rose to 3,564 yen, the highest price since it was listed.",
+   "t": [90.69, 103.41]
+  },
+  {
+   "ja": "<ruby>株価<rt>かぶか</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>金利<rt>きんり</rt></ruby>がこれから<ruby>上<rt>あ</rt></ruby>がりそうだという<ruby>見方<rt>みかた</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>まったからです。",
+   "zh": "股价上涨的原因是，认为日本利率今后会上升的看法增强了。",
+   "en": "The reason the share price rose is that the view grew stronger that Japanese interest rates are likely to rise.",
+   "t": [104.11, 113.66]
+  },
+  {
+   "ja": "<ruby>長期<rt>ちょうき</rt></ruby><ruby>金利<rt>きんり</rt></ruby>は<ruby>一時<rt>いちじ</rt></ruby>2.9%まで<ruby>上<rt>あ</rt></ruby>がり、1996<ruby>年<rt>ねん</rt></ruby>11<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、およそ29<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>高<rt>たか</rt></ruby>さになりました。",
+   "zh": "长期利率一度升至2.9%，创下1996年11月以来、约29年来的最高水平。",
+   "en": "The long-term interest rate briefly rose to 2.9%, the highest in about 29 years, since November 1996.",
+   "t": [114.36, 128.64]
+  },
+  {
+   "ja": "<ruby>金利<rt>きんり</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がると、<ruby>銀行<rt>ぎんこう</rt></ruby>はお<ruby>金<rt>かね</rt></ruby>を<ruby>貸<rt>か</rt></ruby>して<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る<ruby>利息<rt>りそく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>え、もうけが<ruby>大<rt>おお</rt></ruby>きくなると<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "利率上升后，银行放贷收取的利息会增加，预计利润也会变大。",
+   "en": "It is expected that when interest rates rise, banks will receive more interest from lending money, and their profits will grow.",
+   "t": [129.34, 140.29]
+  },
+  {
+   "ja": "そのため、<ruby>多<rt>おお</rt></ruby>くの<ruby>投資家<rt>とうしか</rt></ruby>が<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>を<ruby>買<rt>か</rt></ruby>い、<ruby>株価<rt>かぶか</rt></ruby>がさらに<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "因此，许多投资者买入银行股票，股价进一步上涨。",
+   "en": "Because of this, many investors bought bank shares, and share prices rose further.",
+   "t": [140.99, 149.6]
+  },
+  {
+   "ja": "<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby>はメーカーが<ruby>多<rt>おお</rt></ruby>かったので、<ruby>今回<rt>こんかい</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>は<ruby>時代<rt>じだい</rt></ruby>の<ruby>変<rt>か</rt></ruby>わり<ruby>目<rt>め</rt></ruby>だと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "长期以来，日本排名第一的公司多为制造商，因此此次变化被认为是时代的转折点。",
+   "en": "For a long time, manufacturers were usually number one among Japanese companies, so this change is said to be a turning point of an era.",
+   "t": [150.3, 162.14]
+  },
+  {
+   "ja": "<ruby>私<rt>わたし</rt></ruby>たちの<ruby>暮<rt>く</rt></ruby>らしにも<ruby>関<rt>かか</rt></ruby>わるお<ruby>金<rt>かね</rt></ruby>と<ruby>金利<rt>きんり</rt></ruby>の<ruby>動<rt>うご</rt></ruby>きに、これから<ruby>注目<rt>ちゅうもく</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まりそうです。",
+   "zh": "与我们生活也息息相关的资金和利率动向，今后可能会受到关注。",
+   "en": "Movements in money and interest rates, which also affect our daily lives, are likely to draw attention from now on.",
+   "t": [162.84, 172.15]
+  }
+ ]
+}

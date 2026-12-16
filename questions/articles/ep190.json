@@ -1,0 +1,104 @@
+{
+ "id": "ep190",
+ "lv": "N4-N3",
+ "date": "2026-09-28",
+ "title": "ビール系飲料の酒税が一本化へ",
+ "zh": "日本啤酒类饮料酒税将统一",
+ "en": "Japan to unify liquor tax on beer-type drinks",
+ "words": [
+  ["酒税", "しゅぜい", "酒税", "liquor tax"],
+  ["一本化", "いっぽんか", "统一；一体化", "unification; consolidation into one"],
+  ["缶", "かん", "罐", "can"],
+  ["税率", "ぜいりつ", "税率", "tax rate"],
+  ["減税", "げんぜい", "减税", "tax cut"],
+  ["増税", "ぞうぜい", "增税", "tax increase"],
+  ["チューハイ", "チューハイ", "罐装烧酒鸡尾酒", "chuhai; canned shochu cocktail"],
+  ["段階", "だんかい", "阶段", "stage; step"],
+  ["公平", "こうへい", "公平", "fair; fairness"],
+  ["開発", "かいはつ", "开发", "development"],
+  ["勝負", "しょうぶ", "较量；比拼", "contest; competing on something"],
+  ["リニューアル", "リニューアル", "翻新；重新推出", "renewal; relaunch"],
+  ["発泡酒", "はっぽうしゅ", "发泡酒（低麦芽啤酒类饮料）", "happoshu; low-malt beer-like drink"],
+  ["見込み", "みこみ", "预计；预期", "outlook; expectation"]
+ ],
+ "s": [
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、ビールなどのお<ruby>酒<rt>さけ</rt></ruby>にかかる<ruby>税金<rt>ぜいきん</rt></ruby>、「<ruby>酒税<rt>しゅぜい</rt></ruby>」のルールが<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>わります。",
+   "zh": "从10月1日起，啤酒等酒类的税——“酒税”的规则将发生很大变化。",
+   "en": "From October 1, the rules for the tax on beer and other alcoholic drinks, the \"liquor tax,\" will change significantly.",
+   "t": [21.88, 31.77]
+  },
+  {
+   "ja": "ビール、<ruby>発泡酒<rt>はっぽうしゅ</rt></ruby>、「<ruby>第<rt>だい</rt></ruby>3のビール」と<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>新<rt>しん</rt></ruby>ジャンルの<ruby>税率<rt>ぜいりつ</rt></ruby>が、<ruby>一本化<rt>いっぽんか</rt></ruby>されます。",
+   "zh": "啤酒、发泡酒和被称为“第三类啤酒”的新品类的税率将被统一。",
+   "en": "The tax rates on beer, happoshu, and the new genre called \"third beer\" will be unified.",
+   "t": [32.47, 42.16]
+  },
+  {
+   "ja": "350ミリリットルの<ruby>缶<rt>かん</rt></ruby>で、<ruby>税金<rt>ぜいきん</rt></ruby>はどれも54.25<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "以350毫升的罐装计算，税金都将是54.25日元。",
+   "en": "For a 350-milliliter can, the tax will be 54.25 yen for all of them.",
+   "t": [42.86, 51.89]
+  },
+  {
+   "ja": "これまで、ビールの<ruby>税率<rt>ぜいりつ</rt></ruby>は<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>く、<ruby>発泡酒<rt>はっぽうしゅ</rt></ruby>や<ruby>新<rt>しん</rt></ruby>ジャンルの<ruby>税率<rt>ぜいりつ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>くなっていました。",
+   "zh": "以前，啤酒的税率最高，发泡酒和新类型啤酒的税率较低。",
+   "en": "Until now, the tax rate on beer was the highest, and the tax rates on happoshu and the new genre were lower.",
+   "t": [52.59, 63.08]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>改正<rt>かいせい</rt></ruby>で、ビールは<ruby>約<rt>やく</rt></ruby>9<ruby>円<rt>えん</rt></ruby>の<ruby>減税<rt>げんぜい</rt></ruby>になり、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>安<rt>やす</rt></ruby>くなる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "通过这次改革，啤酒将减税约9日元，价格预计会稍微便宜一些。",
+   "en": "With this revision, the tax on beer will be cut by about 9 yen, and prices are expected to fall slightly.",
+   "t": [63.78, 73.93]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>発泡酒<rt>はっぽうしゅ</rt></ruby>や<ruby>新<rt>しん</rt></ruby>ジャンルは<ruby>約<rt>やく</rt></ruby>7<ruby>円<rt>えん</rt></ruby>の<ruby>増税<rt>ぞうぜい</rt></ruby>になり、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "另一方面，发泡酒和新品类将增税约7日元，价格预计会上涨。",
+   "en": "On the other hand, the tax on happoshu and the new genre will rise by about 7 yen, and prices are expected to go up.",
+   "t": [74.63, 84.06]
+  },
+  {
+   "ja": "レモンサワーなどのチューハイも、<ruby>税金<rt>ぜいきん</rt></ruby>が28<ruby>円<rt>えん</rt></ruby>から35<ruby>円<rt>えん</rt></ruby>に、7<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "柠檬沙瓦等酎嗨的税金也将从28日元上调7日元，变为35日元。",
+   "en": "The tax on chuhai such as lemon sours will also rise by 7 yen, from 28 yen to 35 yen.",
+   "t": [84.76, 94.74]
+  },
+  {
+   "ja": "この<ruby>改正<rt>かいせい</rt></ruby>は2017<ruby>年<rt>ねん</rt></ruby>に<ruby>決<rt>き</rt></ruby>まり、2020<ruby>年<rt>ねん</rt></ruby>と2023<ruby>年<rt>ねん</rt></ruby>に<ruby>続<rt>つづ</rt></ruby>いて、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>最後<rt>さいご</rt></ruby>の<ruby>段階<rt>だんかい</rt></ruby>です。",
+   "zh": "这项改革于2017年决定，继2020年和2023年之后，这次是最后一个阶段。",
+   "en": "This revision was decided in 2017, and following 2020 and 2023, this is the final stage.",
+   "t": [95.44, 107.97]
+  },
+  {
+   "ja": "<ruby>種類<rt>しゅるい</rt></ruby>によって<ruby>税率<rt>ぜいりつ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>違<rt>ちが</rt></ruby>うのは<ruby>公平<rt>こうへい</rt></ruby>ではないとして、<ruby>国<rt>くに</rt></ruby>が<ruby>統一<rt>とういつ</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めてきました。",
+   "zh": "国家认为不同种类税率差别过大有失公平，因此一直在推进统一。",
+   "en": "The government has been pushing for unification, saying it is unfair for tax rates to differ greatly by type.",
+   "t": [108.67, 118.78]
+  },
+  {
+   "ja": "<ruby>昔<rt>むかし</rt></ruby>はビールの<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>高<rt>た</rt></ruby>かったため、メーカーは<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>い<ruby>発泡酒<rt>はっぽうしゅ</rt></ruby>や<ruby>新<rt>しん</rt></ruby>ジャンルを<ruby>開発<rt>かいはつ</rt></ruby>してきました。",
+   "zh": "过去由于啤酒的税金很高，厂商一直在开发税金较低的发泡酒和新类型啤酒。",
+   "en": "Because the tax on beer used to be high, manufacturers have developed happoshu and new-genre drinks with lower taxes.",
+   "t": [119.48, 130.83]
+  },
+  {
+   "ja": "<ruby>税率<rt>ぜいりつ</rt></ruby>が<ruby>同<rt>おな</rt></ruby>じになると、これからは<ruby>値段<rt>ねだん</rt></ruby>ではなく、<ruby>味<rt>あじ</rt></ruby>で<ruby>勝負<rt>しょうぶ</rt></ruby>する<ruby>競争<rt>きょうそう</rt></ruby>になります。",
+   "zh": "税率相同之后，今后的竞争将不再拼价格，而是拼味道。",
+   "en": "Once the tax rates are the same, competition from now on will be based on taste rather than price.",
+   "t": [131.53, 140.94]
+  },
+  {
+   "ja": "サントリーは「<ruby>金麦<rt>きんむぎ</rt></ruby>」を、キリンは「<ruby>本<rt>ほん</rt></ruby><ruby>麒麟<rt>きりん</rt></ruby>」を、ビールとしてリニューアルする<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "三得利计划将“金麦”、麒麟计划将“本麒麟”作为啤酒进行更新换代。",
+   "en": "Suntory plans to relaunch \"Kinmugi\" and Kirin plans to relaunch \"Hon Kirin\" as beers.",
+   "t": [141.64, 151.6]
+  },
+  {
+   "ja": "<ruby>大手<rt>おおて</rt></ruby>メーカー<ruby>各社<rt>かくしゃ</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>からの<ruby>新<rt>あたら</rt></ruby>しい<ruby>競争<rt>きょうそう</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて、ビールの<ruby>新商品<rt>しんしょうひん</rt></ruby>に<ruby>力<rt>ちから</rt></ruby>を<ruby>入<rt>い</rt></ruby>れています。",
+   "zh": "各大厂商为了迎接10月开始的新竞争，正在大力推出啤酒新品。",
+   "en": "The major manufacturers are focusing on new beer products for the new competition starting in October.",
+   "t": [152.3, 163.55]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "ep199",
+ "lv": "N5-N4",
+ "date": "2026-10-03",
+ "title": "上司を「さん」で呼ぶのがいい、4人に1人",
+ "zh": "调查：四分之一的人认为称呼上司用“桑”更好",
+ "en": "1 in 4 say it's best to call bosses by name with san",
+ "words": [
+  ["発表する", "はっぴょうする", "发表，公布", "to announce"],
+  ["調査", "ちょうさ", "调查", "survey, investigation"],
+  ["答える", "こたえる", "回答", "to answer"],
+  ["上司", "じょうし", "上司", "boss, superior"],
+  ["呼ぶ", "よぶ", "称呼，叫", "to call (someone)"],
+  ["つける", "つける", "加上，附上", "to attach, to add"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["字", "じ", "字", "character, handwriting"],
+  ["生活", "せいかつ", "生活", "daily life"],
+  ["習慣", "しゅうかん", "习惯", "habit, custom"],
+  ["大切", "たいせつ", "重要，珍惜", "important, precious"],
+  ["個性", "こせい", "个性", "personality, individuality"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>文化庁<rt>ぶんかちょう</rt></ruby>は10<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>についての<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "文化厅于10月2日公布了关于日语的调查结果。",
+   "en": "On October 2, the Agency for Cultural Affairs announced the results of a survey on the Japanese language.",
+   "t": [20.01, 28.41]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>から3<ruby>月<rt>がつ</rt></ruby>まで<ruby>行<rt>おこな</rt></ruby>われ、16<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の3777<ruby>人<rt>ひと</rt></ruby>が<ruby>答<rt>こた</rt></ruby>えました。",
+   "zh": "调查在今年1月到3月进行，16岁以上的3777人作答。",
+   "en": "The survey was conducted from January to March this year, and 3,777 people aged 16 and over responded.",
+   "t": [29.11, 40.68]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>上司<rt>じょうし</rt></ruby>を<ruby>何<rt>なん</rt></ruby>と<ruby>呼<rt>よ</rt></ruby>ぶのがいいか、という<ruby>質問<rt>しつもん</rt></ruby>がありました。",
+   "zh": "调查中有一个问题：怎样称呼公司的上司比较好。",
+   "en": "There was a question about what is the best way to address your boss at work.",
+   "t": [41.38, 48.36]
+  },
+  {
+   "ja": "「<ruby>課長<rt>かちょう</rt></ruby>」などではなく、「<ruby>山田<rt>やまだ</rt></ruby>さん」のように、<ruby>名前<rt>なまえ</rt></ruby>に「さん」をつけて<ruby>呼<rt>よ</rt></ruby>ぶのがいいと<ruby>答<rt>こた</rt></ruby>えた<ruby>人<rt>ひと</rt></ruby>は、25%でした。",
+   "zh": "回答不用「课长」等职务名，而是像「山田先生」那样在名字后加「さん」来称呼比较好的人占25%。",
+   "en": "25% of people answered that it is best to address them by name with \"san,\" as in \"Yamada-san,\" rather than by a title such as \"section chief.\"",
+   "t": [49.06, 61.71]
+  },
+  {
+   "ja": "30<ruby>年前<rt>ねんまえ</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>より、17ポイントぐらい<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "比30年前的调查增加了约17个百分点。",
+   "en": "That is about 17 points more than in a survey 30 years ago.",
+   "t": [62.41, 69.34]
+  },
+  {
+   "ja": "<ruby>手<rt>て</rt></ruby>で<ruby>字<rt>じ</rt></ruby>を<ruby>書<rt>か</rt></ruby>くことについても<ruby>聞<rt>き</rt></ruby>きました。",
+   "zh": "调查还问了关于手写文字的问题。",
+   "en": "The survey also asked about writing by hand.",
+   "t": [70.04, 74.72]
+  },
+  {
+   "ja": "<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>で、<ruby>手<rt>て</rt></ruby>で<ruby>字<rt>じ</rt></ruby>を<ruby>書<rt>か</rt></ruby>くことが「ある」と<ruby>答<rt>こた</rt></ruby>えた<ruby>人<rt>ひと</rt></ruby>は、69.6%でした。",
+   "zh": "回答在日常生活中「有」手写文字机会的人占69.6%。",
+   "en": "69.6% of people answered that they do write by hand in their daily lives.",
+   "t": [75.42, 86.61]
+  },
+  {
+   "ja": "そして、80.4%の<ruby>人<rt>ひと</rt></ruby>が、<ruby>手<rt>て</rt></ruby>で<ruby>書<rt>か</rt></ruby>く<ruby>習慣<rt>しゅうかん</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にしたほうがいいと<ruby>答<rt>こた</rt></ruby>えました。",
+   "zh": "而且，80.4%的人回答最好珍惜手写的习惯。",
+   "en": "And 80.4% of people answered that the habit of writing by hand should be valued.",
+   "t": [87.31, 97.63]
+  },
+  {
+   "ja": "<ruby>文化庁<rt>ぶんかちょう</rt></ruby>は、<ruby>手<rt>て</rt></ruby>で<ruby>書<rt>か</rt></ruby>いた<ruby>字<rt>じ</rt></ruby>には、<ruby>書<rt>か</rt></ruby>いた<ruby>人<rt>ひと</rt></ruby>の<ruby>個性<rt>こせい</rt></ruby>が<ruby>出<rt>で</rt></ruby>るからだろうと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "文化厅表示，这大概是因为手写的字能体现书写者的个性。",
+   "en": "The Agency for Cultural Affairs says this is probably because handwritten characters show the writer's personality.",
+   "t": [98.33, 107.28]
+  }
+ ]
+}

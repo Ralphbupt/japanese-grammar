@@ -1,0 +1,102 @@
+{
+ "id": "ep166",
+ "lv": "N4-N3",
+ "date": "2026-09-16",
+ "title": "102歳で富士山登頂、最高齢のギネス世界記録に認定",
+ "zh": "102岁登顶富士山 获认证最年长吉尼斯世界纪录",
+ "en": "102-year-old certified by Guinness as oldest to climb Mount Fuji",
+ "words": [
+  ["登頂", "とうちょう", "登顶", "reaching the summit"],
+  ["最高齢", "さいこうれい", "最高龄", "oldest; most advanced age"],
+  ["認定", "にんてい", "认定", "certification; official recognition"],
+  ["記録", "きろく", "纪录", "record"],
+  ["経験", "けいけん", "经验", "experience"],
+  ["挑戦", "ちょうせん", "挑战", "challenge; attempt"],
+  ["転ぶ", "ころぶ", "摔倒", "to fall down"],
+  ["体力", "たいりょく", "体力", "physical strength; stamina"],
+  ["取り戻す", "とりもどす", "恢复；夺回", "to regain; to get back"],
+  ["励ます", "はげます", "鼓励", "to encourage"],
+  ["おかげ", "おかげ", "多亏；托…的福", "thanks to; owing to"],
+  ["報告", "ほうこく", "报告", "report"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>群馬県<rt>ぐんまけん</rt></ruby><ruby>前橋市<rt>まえばしし</rt></ruby>の<ruby>阿久澤<rt>あくざわ</rt></ruby><ruby>幸吉<rt>こうきち</rt></ruby>さんが、102<ruby>歳<rt>さい</rt></ruby>で<ruby>富士山<rt>ふじさん</rt></ruby>に<ruby>登頂<rt>とうちょう</rt></ruby>し、「<ruby>富士山<rt>ふじさん</rt></ruby>に<ruby>登頂<rt>とうちょう</rt></ruby>した<ruby>最高<rt>さいこう</rt></ruby><ruby>齢<rt>れい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>」としてギネス<ruby>世界記録<rt>せかいきろく</rt></ruby>に<ruby>認定<rt>にんてい</rt></ruby>されました。",
+   "zh": "群马县前桥市的阿久泽幸吉先生102岁登顶富士山，被认定为“登顶富士山的最高龄男性”吉尼斯世界纪录。",
+   "en": "Kokichi Akuzawa of Maebashi City, Gunma Prefecture, climbed to the summit of Mount Fuji at the age of 102 and was recognized by Guinness World Records as \"the oldest man to reach the summit of Mount Fuji.\"",
+   "t": [21.88, 38.73]
+  },
+  {
+   "ja": "<ruby>阿久澤<rt>あくざわ</rt></ruby>さんは8<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>、<ruby>標高<rt>ひょうこう</rt></ruby>3776メートルの<ruby>富士山<rt>ふじさん</rt></ruby>の<ruby>頂上<rt>ちょうじょう</rt></ruby>に<ruby>立<rt>た</rt></ruby>ちました。",
+   "zh": "阿久泽先生于8月5日上午11点，站上了海拔3776米的富士山山顶。",
+   "en": "Akuzawa stood at the summit of Mount Fuji, 3,776 meters above sea level, at 11 a.m. on August 5th.",
+   "t": [39.43, 52.34]
+  },
+  {
+   "ja": "<ruby>山小屋<rt>やまごや</rt></ruby>に2<ruby>泊<rt>はく</rt></ruby>しながら、<ruby>吉田<rt>よしだ</rt></ruby>ルートを<ruby>3日<rt>みっか</rt></ruby>かけてゆっくり<ruby>登<rt>のぼ</rt></ruby>ったということです。",
+   "zh": "据说他在山中小屋住了2晚，沿着吉田路线花了3天时间慢慢登顶。",
+   "en": "He reportedly climbed slowly up the Yoshida Trail over 3 days, staying 2 nights at mountain huts.",
+   "t": [53.04, 61.82]
+  },
+  {
+   "ja": "これまでの<ruby>記録<rt>きろく</rt></ruby>は、1988<ruby>年<rt>ねん</rt></ruby>に101<ruby>歳<rt>さい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>が<ruby>作<rt>つく</rt></ruby>ったもので、37<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>更新<rt>こうしん</rt></ruby>となりました。",
+   "zh": "之前的纪录是1988年由一位101岁的男性创造的，时隔37年被刷新。",
+   "en": "The previous record was set in 1988 by a 101-year-old man, so this is the first time in 37 years that it has been broken.",
+   "t": [62.52, 75.56]
+  },
+  {
+   "ja": "<ruby>阿久澤<rt>あくざわ</rt></ruby>さんは<ruby>登山<rt>とざん</rt></ruby>の<ruby>経験<rt>けいけん</rt></ruby>がおよそ90<ruby>年<rt>ねん</rt></ruby>あり、<ruby>地元<rt>じもと</rt></ruby>の<ruby>登山<rt>とざん</rt></ruby>クラブの<ruby>名誉会長<rt>めいよかいちょう</rt></ruby>を<ruby>務<rt>つと</rt></ruby>めています。",
+   "zh": "阿久泽先生有大约90年的登山经验，担任当地登山俱乐部的名誉会长。",
+   "en": "Akuzawa has about 90 years of mountain climbing experience and serves as honorary president of a local mountaineering club.",
+   "t": [76.26, 87.18]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>には、<ruby>山<rt>やま</rt></ruby>で<ruby>転<rt>ころ</rt></ruby>んで<ruby>大<rt>おお</rt></ruby>きなけがをし、その<ruby>後<rt>ご</rt></ruby>、<ruby>心臓<rt>しんぞう</rt></ruby>の<ruby>病気<rt>びょうき</rt></ruby>にもなりました。",
+   "zh": "今年1月，他在山上摔倒受了重伤，之后又患上了心脏病。",
+   "en": "In January this year, he fell on a mountain and was seriously injured, and after that he also developed a heart condition.",
+   "t": [87.88, 98.34]
+  },
+  {
+   "ja": "それでも、<ruby>毎日<rt>まいにち</rt></ruby>1<ruby>時間<rt>じかん</rt></ruby>の<ruby>散歩<rt>さんぽ</rt></ruby>と、<ruby>週<rt>しゅう</rt></ruby>に1<ruby>回<rt>かい</rt></ruby>の<ruby>山登<rt>やまのぼ</rt></ruby>りを<ruby>続<rt>つづ</rt></ruby>けて、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>体力<rt>たいりょく</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>戻<rt>もど</rt></ruby>しました。",
+   "zh": "即便如此，他坚持每天散步1小时、每周爬一次山，一点一点地恢复了体力。",
+   "en": "Even so, he kept up a one-hour walk every day and a mountain climb once a week, and little by little he regained his strength.",
+   "t": [99.04, 111.21]
+  },
+  {
+   "ja": "<ruby>挑戦<rt>ちょうせん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、70<ruby>歳<rt>さい</rt></ruby>の<ruby>娘<rt>むすめ</rt></ruby>の<ruby>基恵<rt>もとえ</rt></ruby>さんや<ruby>孫<rt>まご</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>、<ruby>登山<rt>とざん</rt></ruby>クラブの<ruby>仲間<rt>なかま</rt></ruby>が<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>りました。",
+   "zh": "挑战当天，70岁的女儿基惠女士、孙辈一家以及登山俱乐部的伙伴们和他一起登山。",
+   "en": "On the day of the challenge, his 70-year-old daughter Motoe, his grandchild's family, and friends from the mountaineering club climbed with him.",
+   "t": [111.91, 123.04]
+  },
+  {
+   "ja": "<ruby>頂上<rt>ちょうじょう</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>い9<ruby>合目<rt>ごうめ</rt></ruby>で、<ruby>阿久澤<rt>あくざわ</rt></ruby>さんは<ruby>一度<rt>いちど</rt></ruby>、あきらめようと<ruby>考<rt>かんが</rt></ruby>えたそうです。",
+   "zh": "据说在接近山顶的9合目，阿久泽先生曾一度想要放弃。",
+   "en": "At the 9th station near the summit, Akuzawa reportedly thought about giving up once.",
+   "t": [123.74, 132.46]
+  },
+  {
+   "ja": "そのとき、<ruby>娘<rt>むすめ</rt></ruby>の<ruby>基恵<rt>もとえ</rt></ruby>さんが「<ruby>一歩<rt>いっぽ</rt></ruby>ずつでいいから、<ruby>頂上<rt>ちょうじょう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>しましょう」と<ruby>励<rt>はげ</rt></ruby>ましました。",
+   "zh": "那时，女儿基惠鼓励他：“一步一步来也可以，我们朝着山顶前进吧。”",
+   "en": "At that moment, his daughter Motoe encouraged him, saying, \"Even one step at a time is fine, so let's aim for the summit.\"",
+   "t": [133.16, 143.69]
+  },
+  {
+   "ja": "<ruby>認定証<rt>にんていしょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>った<ruby>阿久澤<rt>あくざわ</rt></ruby>さんは、「<ruby>満足<rt>まんぞく</rt></ruby>しています。<ruby>周<rt>まわ</rt></ruby>りのみんなのおかげです」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "接过认定证书的阿久泽先生说：“我很满足。多亏了身边的大家。”",
+   "en": "After receiving the certificate, Akuzawa said, \"I'm satisfied. It's thanks to everyone around me.\"",
+   "t": [144.39, 156.15]
+  },
+  {
+   "ja": "また<ruby>登<rt>のぼ</rt></ruby>りたいかと<ruby>聞<rt>き</rt></ruby>かれると、「もう<ruby>無理<rt>むり</rt></ruby>ですね。でも、<ruby>来年<rt>らいねん</rt></ruby>のことはわかりません」と<ruby>笑<rt>わら</rt></ruby>って<ruby>答<rt>こた</rt></ruby>えました。",
+   "zh": "被问到还想不想再登时，他笑着回答：“已经不行了吧。不过，明年的事谁也说不准。”",
+   "en": "When asked if he wanted to climb again, he laughed and answered, \"I think that's no longer possible. But I don't know about next year.\"",
+   "t": [156.85, 168.97]
+  },
+  {
+   "ja": "<ruby>今週<rt>こんしゅう</rt></ruby>、<ruby>阿久澤<rt>あくざわ</rt></ruby>さんは<ruby>前橋市<rt>まえばしし</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れ、この<ruby>世界記録<rt>せかいきろく</rt></ruby>を<ruby>報告<rt>ほうこく</rt></ruby>しました。",
+   "zh": "本周，阿久泽先生访问了前桥市，报告了这项世界纪录。",
+   "en": "This week, Akuzawa visited Maebashi City and reported this world record.",
+   "t": [169.67, 178.82]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "ep223",
+ "lv": "N5-N4",
+ "date": "2026-10-15",
+ "title": "日本モンキーセンター、建物が古くなり長い休みへ",
+ "zh": "日本猴子中心因建筑老化将长期闭园",
+ "en": "Japan Monkey Centre to close for years as buildings age",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["サル", "さる", "猴子", "monkey"],
+  ["種類", "しゅるい", "种类", "kind, type"],
+  ["頭", "とう", "头（大型动物的量词）", "counter for large animals"],
+  ["以上", "いじょう", "以上", "more than, over"],
+  ["古い", "ふるい", "旧的，古老的", "old"],
+  ["工事", "こうじ", "工程，施工", "construction work"],
+  ["暮らす", "くらす", "生活，过日子", "to live (one's daily life)"],
+  ["休み", "やすみ", "休息，休假", "break, day off"],
+  ["最後", "さいご", "最后", "last, final"],
+  ["記念日", "きねんび", "纪念日", "anniversary"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"],
+  ["長い", "ながい", "长的", "long"],
+  ["会員", "かいいん", "会员", "member"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>犬山市<rt>いぬやまし</rt></ruby>に、「<ruby>日本<rt>にほん</rt></ruby>モンキーセンター」という<ruby>動物園<rt>どうぶつえん</rt></ruby>があります。",
+   "zh": "爱知县犬山市有一家叫“日本猴子中心”的动物园。",
+   "en": "In Inuyama City, Aichi Prefecture, there is a zoo called the \"Japan Monkey Centre.\"",
+   "t": [17.87, 25.72]
+  },
+  {
+   "ja": "ここは、サルがとても<ruby>多<rt>おお</rt></ruby>い<ruby>動物園<rt>どうぶつえん</rt></ruby>で、52<ruby>種類<rt>しゅるい</rt></ruby>、<ruby>約<rt>やく</rt></ruby>680<ruby>頭<rt>とう</rt></ruby>のサルがいます。",
+   "zh": "这里是猴子非常多的动物园，有52种、约680只猴子。",
+   "en": "This zoo has a very large number of monkeys, with about 680 monkeys of 52 species.",
+   "t": [26.42, 36.96]
+  },
+  {
+   "ja": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>が<ruby>今<rt>いま</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>にできたのは1962<ruby>年<rt>ねん</rt></ruby>で、60<ruby>年以上<rt>ねんいじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>です。",
+   "zh": "这家动物园在现在的地方开园是1962年，已经60多年了。",
+   "en": "The zoo opened at its current location in 1962, more than 60 years ago.",
+   "t": [37.66, 47.86]
+  },
+  {
+   "ja": "<ruby>建物<rt>たてもの</rt></ruby>がとても<ruby>古<rt>ふる</rt></ruby>くなったので、<ruby>大<rt>おお</rt></ruby>きな<ruby>工事<rt>こうじ</rt></ruby>をすることになりました。",
+   "zh": "因为建筑物变得非常老旧，所以决定进行大规模施工。",
+   "en": "Because the buildings have become very old, it has been decided to do major construction work.",
+   "t": [48.56, 56.07]
+  },
+  {
+   "ja": "サルたちが、もっと<ruby>気持<rt>きも</rt></ruby>ちよく<ruby>暮<rt>く</rt></ruby>らすことができるように、<ruby>新<rt>あたら</rt></ruby>しくします。",
+   "zh": "为了让猴子们能生活得更舒适，将进行翻新。",
+   "en": "The zoo will be renewed so that the monkeys can live more comfortably.",
+   "t": [56.77, 64.69]
+  },
+  {
+   "ja": "それで、10<ruby>月<rt>がつ</rt></ruby>19<ruby>日<rt>にち</rt></ruby>から、<ruby>動物園<rt>どうぶつえん</rt></ruby>は<ruby>長<rt>なが</rt></ruby>い<ruby>休<rt>やす</rt></ruby>みに<ruby>入<rt>はい</rt></ruby>ります。",
+   "zh": "因此，从10月19日起，动物园将进入长期休园。",
+   "en": "So, from October 19, the zoo will close for a long break.",
+   "t": [65.39, 73.52]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>に<ruby>開<rt>ひら</rt></ruby>く<ruby>日<rt>ひ</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>18<ruby>日<rt>にち</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>です。",
+   "zh": "最后开放的日子是10月18日星期日。",
+   "en": "The last day it will be open is Sunday, October 18.",
+   "t": [74.22, 81.04]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>17<ruby>日<rt>にち</rt></ruby>は、モンキーセンターの70<ruby>回目<rt>かいめ</rt></ruby>の<ruby>記念日<rt>きねんび</rt></ruby>で、<ruby>休<rt>やす</rt></ruby>む<ruby>前<rt>まえ</rt></ruby>にいろいろなイベントがあります。",
+   "zh": "10月17日是猴子中心的70周年纪念日，休园前有各种活动。",
+   "en": "October 17 is the Monkey Centre's 70th anniversary, and there will be various events before the closure.",
+   "t": [81.74, 93.16]
+  },
+  {
+   "ja": "<ruby>休<rt>やす</rt></ruby>みは3<ruby>年<rt>ねん</rt></ruby>から4<ruby>年<rt>ねん</rt></ruby>ぐらいの<ruby>予定<rt>よてい</rt></ruby>ですが、もっと<ruby>長<rt>なが</rt></ruby>くなるかもしれません。",
+   "zh": "休园预计3到4年左右，但也可能会更长。",
+   "en": "The closure is planned to last about three to four years, but it may be longer.",
+   "t": [93.86, 102.14]
+  },
+  {
+   "ja": "<ruby>休<rt>やす</rt></ruby>みの<ruby>間<rt>あいだ</rt></ruby>も、「<ruby>友<rt>とも</rt></ruby>の<ruby>会<rt>かい</rt></ruby>」の<ruby>会員<rt>かいいん</rt></ruby>は、<ruby>月<rt>がつ</rt></ruby>に<ruby>何回<rt>なんかい</rt></ruby>か<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることができます。",
+   "zh": "休园期间，“友之会”的会员每月也可以进园几次。",
+   "en": "Even during the closure, members of the \"Friends Association\" can enter the zoo a few times a month.",
+   "t": [102.84, 112.76]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "ep280",
+ "lv": "N4-N3",
+ "date": "2026-11-12",
+ "title": "「5万人」のはずの鳥取のグルメイベント、客は1000人以下",
+ "zh": "号称5万人的鸟取美食节，游客不到1000人",
+ "en": "Tottori food festival promised 50,000 visitors, but fewer than 1,000 came",
+ "words": [
+  ["競う", "きそう", "竞争，比拼", "to compete"],
+  ["分かれる", "わかれる", "分开，分成", "to be divided; to split"],
+  ["主催者", "しゅさいしゃ", "主办方", "organizer; host of an event"],
+  ["実際に", "じっさいに", "实际上", "actually; in reality"],
+  ["会場", "かいじょう", "会场", "venue; event site"],
+  ["足りない", "たりない", "不够", "not enough"],
+  ["用意する", "よういする", "准备", "to prepare; to get ready"],
+  ["赤字", "あかじ", "赤字，亏损", "a loss; being in the red"],
+  ["きちんと", "きちんと", "好好地，规规矩矩地", "properly; neatly"],
+  ["非常に", "ひじょうに", "非常", "extremely; very"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>鳥取県<rt>とっとりけん</rt></ruby><ruby>倉吉<rt>くらよし</rt></ruby><ruby>市<rt>し</rt></ruby>で、11<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>と<ruby>8日<rt>ようか</rt></ruby>に、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>のイベントが<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "11月7日和8日，鸟取县仓吉市举办了一场美食活动。",
+   "en": "A food event was held in Kurayoshi, Tottori Prefecture, on November 7 and 8.",
+   "t": [13.69, 23.46]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>のご<ruby>当地<rt>とうち</rt></ruby>グルメが<ruby>集<rt>あつ</rt></ruby>まって、<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げを<ruby>競<rt>きそ</rt></ruby>うイベントです。",
+   "zh": "这是一场全国各地特色美食聚在一起、比拼销售额的活动。",
+   "en": "It was an event where local specialty foods from all over Japan gathered and competed on sales.",
+   "t": [24.16, 31.43]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>はおよそ50あって、<ruby>東<rt>ひがし</rt></ruby>と<ruby>西<rt>にし</rt></ruby>の2つのチームに<ruby>分<rt>わ</rt></ruby>かれました。",
+   "zh": "大约有50家店铺，分成了东、西两支队伍。",
+   "en": "There were about 50 stalls, split into two teams, East and West.",
+   "t": [32.13, 39.98]
+  },
+  {
+   "ja": "<ruby>主催者<rt>しゅさいしゃ</rt></ruby>は、チラシに「5<ruby>万人<rt>まんにん</rt></ruby>が<ruby>来<rt>く</rt></ruby>る」と<ruby>書<rt>か</rt></ruby>いていました。",
+   "zh": "主办方在传单上写着“会有5万人来”。",
+   "en": "The organizer had written on flyers that 50,000 people would come.",
+   "t": [40.68, 47.74]
+  },
+  {
+   "ja": "「<ruby>経済効果<rt>けいざいこうか</rt></ruby>は10<ruby>億円<rt>おくえん</rt></ruby>」とも<ruby>書<rt>か</rt></ruby>いていました。",
+   "zh": "传单上还写着“经济效益达10亿日元”。",
+   "en": "The flyers also said the economic effect would be 1 billion yen.",
+   "t": [48.44, 54.1]
+  },
+  {
+   "ja": "しかし、<ruby>実際<rt>じっさい</rt></ruby>に<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、1000<ruby>人<rt>にん</rt></ruby>に<ruby>届<rt>とど</rt></ruby>かなかったとみられています。",
+   "zh": "然而，实际来的人估计不到1000人。",
+   "en": "However, the number of people who actually came is believed to have been under 1,000.",
+   "t": [54.8, 62.98]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>すために、5<ruby>万円<rt>まんえん</rt></ruby>や10<ruby>万円<rt>まんえん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>もいました。",
+   "zh": "还有人为了摆摊支付了5万日元或10万日元。",
+   "en": "Some people paid 50,000 or 100,000 yen to open a stall.",
+   "t": [63.68, 70.88]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>には、<ruby>始<rt>はじ</rt></ruby>まる1<ruby>時間前<rt>じかんまえ</rt></ruby>まで、<ruby>電気<rt>でんき</rt></ruby>がありませんでした。",
+   "zh": "直到活动开始前1小时，会场都没有通电。",
+   "en": "Until one hour before the start, there was no electricity at the venue.",
+   "t": [71.58, 79.12]
+  },
+  {
+   "ja": "テントや<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>も、<ruby>足<rt>た</rt></ruby>りなかったということです。",
+   "zh": "据说帐篷和冰箱也不够。",
+   "en": "Tents and refrigerators were also in short supply, it is reported.",
+   "t": [79.82, 85.58]
+  },
+  {
+   "ja": "からあげの<ruby>店<rt>みせ</rt></ruby>は、<ruby>鶏肉<rt>とりにく</rt></ruby>を200キロ<ruby>用意<rt>ようい</rt></ruby>しましたが、<ruby>客<rt>きゃく</rt></ruby>は4<ruby>人<rt>にん</rt></ruby>か5<ruby>人<rt>にん</rt></ruby>だけでした。",
+   "zh": "一家炸鸡店准备了200公斤鸡肉，但客人只有四五个。",
+   "en": "A fried chicken stall prepared 200 kilograms of chicken, but had only four or five customers.",
+   "t": [86.28, 95.71]
+  },
+  {
+   "ja": "この<ruby>店<rt>みせ</rt></ruby>は、33<ruby>万円<rt>まんえん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>赤字<rt>あかじ</rt></ruby>になりました。",
+   "zh": "这家店亏损了33万日元以上。",
+   "en": "This stall lost more than 330,000 yen.",
+   "t": [96.41, 103.08]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、たくさん<ruby>売<rt>う</rt></ruby>るつもりだったので、とても<ruby>驚<rt>おどろ</rt></ruby>いたと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "店主说，本来打算大卖一场，所以非常震惊。",
+   "en": "The stall owner says they had planned to sell a lot, so they were very shocked.",
+   "t": [103.78, 112.14]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>主催者<rt>しゅさいしゃ</rt></ruby>にきちんと<ruby>説明<rt>せつめい</rt></ruby>してほしいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "摆摊的人们表示，希望主办方好好解释清楚。",
+   "en": "The people who ran stalls say they want the organizer to explain properly.",
+   "t": [112.84, 121.36]
+  },
+  {
+   "ja": "<ruby>倉吉<rt>くらよし</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>市長<rt>しちょう</rt></ruby>は、「<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>残念<rt>ざんねん</rt></ruby>に<ruby>思<rt>おも</rt></ruby>っている」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "仓吉市市长表示“感到非常遗憾”。",
+   "en": "The mayor of Kurayoshi said, \"I find it extremely regrettable.\"",
+   "t": [122.06, 129.9]
+  }
+ ]
+}

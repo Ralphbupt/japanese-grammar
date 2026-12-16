@@ -1,0 +1,110 @@
+{
+ "id": "ep268",
+ "lv": "N4-N3",
+ "date": "2026-11-06",
+ "title": "食料品の消費税を1%に、減税法案が衆議院で可決",
+ "zh": "食品消费税降至1%，减税法案获众议院通过",
+ "en": "Lower house passes bill cutting food consumption tax to 1%",
+ "words": [
+  ["法案", "ほうあん", "法案", "bill (draft law)"],
+  ["可決", "かけつ", "（议案）通过", "passing, approval (of a bill)"],
+  ["配る", "くばる", "分发，发放", "to hand out, to distribute"],
+  ["収入", "しゅうにゅう", "收入", "income"],
+  ["実質", "じっしつ", "实际上，实质", "in effect, substantially"],
+  ["賛成", "さんせい", "赞成", "agreement, voting for"],
+  ["野党", "やとう", "在野党", "opposition party"],
+  ["話し合う", "はなしあう", "商量，讨论", "to discuss, to talk over"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げるための<ruby>法案<rt>ほうあん</rt></ruby>が、<ruby>6日<rt>むいか</rt></ruby>、<ruby>衆議院<rt>しゅうぎいん</rt></ruby>で<ruby>可決<rt>かけつ</rt></ruby>されました。",
+   "zh": "6日，为降低食品消费税的法案在众议院获得通过。",
+   "en": "On the 6th, a bill to lower the consumption tax on food was passed in the House of Representatives.",
+   "t": [16.41, 25.6]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、スーパーなどで<ruby>買<rt>か</rt></ruby>う<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>は、8%です。",
+   "zh": "目前，在超市等处购买的食品的消费税是8%。",
+   "en": "Right now, the consumption tax on food bought at supermarkets and other stores is 8%.",
+   "t": [26.3, 34.36]
+  },
+  {
+   "ja": "<ruby>法案<rt>ほうあん</rt></ruby>では、これを2027<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から2<ruby>年間<rt>ねんかん</rt></ruby>、1%に<ruby>下<rt>さ</rt></ruby>げます。",
+   "zh": "根据法案，从2027年4月起的2年间，这一税率将降到1%。",
+   "en": "Under the bill, this will be lowered to 1% for two years from April 2027.",
+   "t": [35.06, 44.45]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、<ruby>今<rt>いま</rt></ruby>1080<ruby>円<rt>えん</rt></ruby>の<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>は、1010<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "例如，现在1080日元的购物将变成1010日元。",
+   "en": "For example, shopping that costs 1,080 yen now would cost 1,010 yen.",
+   "t": [45.15, 52.66]
+  },
+  {
+   "ja": "<ruby>残<rt>のこ</rt></ruby>りの1%の<ruby>分<rt>ぶん</rt></ruby>は、お<ruby>金<rt>かね</rt></ruby>を<ruby>配<rt>くば</rt></ruby>って<ruby>助<rt>たす</rt></ruby>けます。",
+   "zh": "剩下的1%部分，将通过发放现金来帮助大家。",
+   "en": "For the remaining 1%, people will be helped by handing out money.",
+   "t": [53.36, 60.1]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、6000<ruby>億円<rt>おくえん</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>を、<ruby>収入<rt>しゅうにゅう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>配<rt>くば</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "政府计划根据收入发放6000亿日元。",
+   "en": "The government plans to hand out 600 billion yen based on people's income.",
+   "t": [60.8, 68.99]
+  },
+  {
+   "ja": "このお<ruby>金<rt>かね</rt></ruby>は、<ruby>収入<rt>しゅうにゅう</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない<ruby>人<rt>ひと</rt></ruby>や、<ruby>真<rt>ま</rt></ruby>ん<ruby>中<rt>なか</rt></ruby>ぐらいの<ruby>人<rt>ひと</rt></ruby>に<ruby>配<rt>くば</rt></ruby>られます。",
+   "zh": "这笔钱将发给收入较低和中等收入的人。",
+   "en": "This money will go to people with low or middle incomes.",
+   "t": [69.69, 77.75]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、これで、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>を「<ruby>実質<rt>じっしつ</rt></ruby>ゼロ」にしたいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "政府希望借此让食品消费税“实际上为零”。",
+   "en": "With this, the government wants to make the consumption tax on food \"effectively zero.\"",
+   "t": [78.45, 87.79]
+  },
+  {
+   "ja": "<ruby>高市<rt>たかいち</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は、お<ruby>金<rt>かね</rt></ruby>をもらう<ruby>人<rt>ひと</rt></ruby>を、<ruby>働<rt>はたら</rt></ruby>いている<ruby>人<rt>ひと</rt></ruby>の3<ruby>割<rt>わり</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>にしたいと<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "高市首相表示，希望领取这笔钱的人达到就业人口的3成以上。",
+   "en": "Prime Minister Takaichi said she wants the people receiving the money to be at least 30% of working people.",
+   "t": [88.49, 98.47]
+  },
+  {
+   "ja": "<ruby>法案<rt>ほうあん</rt></ruby>には、<ruby>自民党<rt>じみんとう</rt></ruby>と<ruby>日本<rt>にっぽん</rt></ruby><ruby>維新<rt>いしん</rt></ruby>の<ruby>会<rt>かい</rt></ruby>が<ruby>賛成<rt>さんせい</rt></ruby>し、<ruby>野党<rt>やとう</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>党<rt>とう</rt></ruby>が<ruby>反対<rt>はんたい</rt></ruby>しました。",
+   "zh": "自民党和日本维新会赞成该法案，在野党则全部反对。",
+   "en": "The Liberal Democratic Party and the Japan Innovation Party voted for the bill, and every opposition party voted against it.",
+   "t": [99.17, 109.59]
+  },
+  {
+   "ja": "<ruby>野党<rt>やとう</rt></ruby>は、「<ruby>減税<rt>げんぜい</rt></ruby>のためのお<ruby>金<rt>かね</rt></ruby>をどこから<ruby>出<rt>だ</rt></ruby>すのか、<ruby>政府<rt>せいふ</rt></ruby>は<ruby>説明<rt>せつめい</rt></ruby>していない」と<ruby>言<rt>い</rt></ruby>っています。",
+   "zh": "在野党表示：“政府没有说明减税的钱从哪里来。”",
+   "en": "The opposition parties say, \"The government has not explained where the money for the tax cut will come from.\"",
+   "t": [110.29, 120.58]
+  },
+  {
+   "ja": "<ruby>自民党<rt>じみんとう</rt></ruby>でも、<ruby>石破<rt>いしば</rt></ruby><ruby>前首相<rt>ぜんしゅしょう</rt></ruby>など<ruby>4人<rt>よにん</rt></ruby>が、<ruby>投票<rt>とうひょう</rt></ruby>しないで<ruby>席<rt>せき</rt></ruby>を<ruby>立<rt>た</rt></ruby>ちました。",
+   "zh": "在自民党内，前首相石破等4人也没有投票就离席了。",
+   "en": "Even in the Liberal Democratic Party, four members, including former Prime Minister Ishiba, left their seats without voting.",
+   "t": [121.28, 130.19]
+  },
+  {
+   "ja": "<ruby>法案<rt>ほうあん</rt></ruby>は、<ruby>来週<rt>らいしゅう</rt></ruby>から<ruby>参議院<rt>さんぎいん</rt></ruby>で<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>われます。",
+   "zh": "法案将从下周起在参议院进行讨论。",
+   "en": "The bill will be discussed in the House of Councillors from next week.",
+   "t": [130.89, 136.86]
+  },
+  {
+   "ja": "<ruby>参議院<rt>さんぎいん</rt></ruby>では、<ruby>与党<rt>よとう</rt></ruby>の<ruby>議員<rt>ぎいん</rt></ruby>が<ruby>半分<rt>はんぶん</rt></ruby>より<ruby>少<rt>すく</rt></ruby>ないため、<ruby>法案<rt>ほうあん</rt></ruby>が<ruby>通<rt>とお</rt></ruby>るかどうかは、まだわかりません。",
+   "zh": "在参议院，执政党议员不到半数，因此法案能否通过还不清楚。",
+   "en": "In the House of Councillors, the ruling parties have less than half of the members, so it is not yet clear whether the bill will pass.",
+   "t": [137.56, 148.7]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>の<ruby>国会<rt>こっかい</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に、この<ruby>法律<rt>ほうりつ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りたいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "政府希望在本届国会期间制定这部法律。",
+   "en": "The government wants to make this law during the current session of the Diet.",
+   "t": [149.4, 158.06]
+  }
+ ]
+}

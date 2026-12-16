@@ -1,0 +1,111 @@
+{
+ "id": "ep262",
+ "lv": "N4-N3",
+ "date": "2026-11-03",
+ "title": "皇居三の丸尚蔵館が全面開館、皇居に初のカフェも",
+ "zh": "皇居三之丸尚藏馆全面开馆，皇居首家咖啡馆开业",
+ "en": "Imperial Palace art museum fully reopens, with the palace's first café",
+ "words": [
+  ["伝わる", "つたわる", "流传，传下来", "to be passed down"],
+  ["寄贈", "きぞう", "捐赠", "donation"],
+  ["工事", "こうじ", "施工，工程", "construction work"],
+  ["展示", "てんじ", "展示，陈列", "display, exhibition"],
+  ["含む", "ふくむ", "包含", "to include"],
+  ["記念", "きねん", "纪念", "commemoration"],
+  ["休憩所", "きゅうけいじょ", "休息处", "a rest area, a place to take a break"],
+  ["映す", "うつす", "放映，映出", "to show on a screen, to reflect"],
+  ["対応", "たいおう", "对应，支持", "support, handling"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>皇居<rt>こうきょ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にある<ruby>美術館<rt>びじゅつかん</rt></ruby>「<ruby>皇居<rt>こうきょ</rt></ruby><ruby>三<rt>さん</rt></ruby>の<ruby>丸<rt>まる</rt></ruby><ruby>尚蔵館<rt>しょうぞうかん</rt></ruby>」が、11<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>、<ruby>全面的<rt>ぜんめんてき</rt></ruby>にオープンしました。",
+   "zh": "位于皇居内的美术馆“皇居三之丸尚藏馆”于11月3日全面开馆。",
+   "en": "The art museum inside the Imperial Palace, the Museum of the Imperial Collections, Sannomaru Shozokan, fully opened on November 3.",
+   "t": [18.38, 30.11]
+  },
+  {
+   "ja": "この<ruby>美術館<rt>びじゅつかん</rt></ruby>には、<ruby>皇室<rt>こうしつ</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>わってきた<ruby>絵<rt>え</rt></ruby>や<ruby>書<rt>しょ</rt></ruby>などの<ruby>美術品<rt>びじゅつひん</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>められています。",
+   "zh": "这座美术馆收藏着皇室代代相传的绘画、书法等美术品。",
+   "en": "The museum holds artworks such as paintings and calligraphy that have been passed down in the imperial family.",
+   "t": [30.81, 39.67]
+  },
+  {
+   "ja": "1993<ruby>年<rt>ねん</rt></ruby>、<ruby>上皇<rt>じょうこう</rt></ruby>さまなどが<ruby>国<rt>くに</rt></ruby>に<ruby>寄贈<rt>きぞう</rt></ruby>した<ruby>美術品<rt>びじゅつひん</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るために<ruby>作<rt>つく</rt></ruby>られました。",
+   "zh": "它建于1993年，是为了保护上皇等人捐赠给国家的美术品。",
+   "en": "It was built in 1993 to protect artworks that the Emperor Emeritus and others donated to the state.",
+   "t": [40.37, 50.78]
+  },
+  {
+   "ja": "しかし、<ruby>展示<rt>てんじ</rt></ruby>する<ruby>場所<rt>ばしょ</rt></ruby>が<ruby>狭<rt>せま</rt></ruby>かったため、2019<ruby>年<rt>ねん</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しい<ruby>建物<rt>たてもの</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>工事<rt>こうじ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いていました。",
+   "zh": "但是由于展示空间狭小，从2019年起一直在进行新建筑的施工。",
+   "en": "But because the display space was small, construction of a new building had been going on since 2019.",
+   "t": [51.48, 63.24]
+  },
+  {
+   "ja": "<ruby>工事<rt>こうじ</rt></ruby>には、およそ155<ruby>億円<rt>おくえん</rt></ruby>かかりました。",
+   "zh": "工程花费了大约155亿日元。",
+   "en": "The construction cost about 15.5 billion yen.",
+   "t": [63.94, 70.06]
+  },
+  {
+   "ja": "<ruby>展示<rt>てんじ</rt></ruby>できる<ruby>広<rt>ひろ</rt></ruby>さは、<ruby>前<rt>まえ</rt></ruby>のおよそ8<ruby>倍<rt>ばい</rt></ruby>になりました。",
+   "zh": "可展示的面积扩大到了原来的大约8倍。",
+   "en": "The exhibition space is now about 8 times larger than before.",
+   "t": [70.76, 77.12]
+  },
+  {
+   "ja": "<ruby>美術館<rt>びじゅつかん</rt></ruby>には、<ruby>国宝<rt>こくほう</rt></ruby>10<ruby>件<rt>けん</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>む、およそ6300<ruby>件<rt>けん</rt></ruby>の<ruby>作品<rt>さくひん</rt></ruby>があります。",
+   "zh": "美术馆藏有包括10件国宝在内的大约6300件作品。",
+   "en": "The museum has about 6,300 works, including 10 National Treasures.",
+   "t": [77.82, 87.33]
+  },
+  {
+   "ja": "<ruby>開館<rt>かいかん</rt></ruby>を<ruby>記念<rt>きねん</rt></ruby>して、これから<ruby>半年<rt>はんとし</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に、3つの<ruby>展覧会<rt>てんらんかい</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "为纪念开馆，今后半年内将举办3场展览。",
+   "en": "To mark the opening, three exhibitions will be held over the next six months.",
+   "t": [88.03, 97.08]
+  },
+  {
+   "ja": "その<ruby>中<rt>なか</rt></ruby>で、<ruby>江戸時代<rt>えどじだい</rt></ruby>の<ruby>画家<rt>がか</rt></ruby>、<ruby>伊藤<rt>いとう</rt></ruby><ruby>若冲<rt>じゃくちゅう</rt></ruby>の<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>絵<rt>え</rt></ruby>30<ruby>枚<rt>まい</rt></ruby>が、すべて<ruby>並<rt>なら</rt></ruby>べて<ruby>展示<rt>てんじ</rt></ruby>されます。",
+   "zh": "其中，江户时代画家伊藤若冲的30幅名画将全部并排展出。",
+   "en": "Among them, all 30 famous paintings by the Edo-period painter Ito Jakuchu will be shown side by side.",
+   "t": [97.78, 109.03]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じ<ruby>日<rt>ひ</rt></ruby>、<ruby>美術館<rt>びじゅつかん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに、<ruby>新<rt>あたら</rt></ruby>しい<ruby>休憩所<rt>きゅうけいじょ</rt></ruby>もできました。",
+   "zh": "同一天，美术馆附近还新建了一座休息处。",
+   "en": "On the same day, a new rest house also opened near the museum.",
+   "t": [109.73, 117.36]
+  },
+  {
+   "ja": "<ruby>木<rt>き</rt></ruby>で<ruby>作<rt>つく</rt></ruby>られた<ruby>建物<rt>たてもの</rt></ruby>で、<ruby>広<rt>ひろ</rt></ruby>さはおよそ2800<ruby>平方<rt>へいほう</rt></ruby>メートルです。",
+   "zh": "这是一座木造建筑，面积约2800平方米。",
+   "en": "It is a wooden building of about 2,800 square meters.",
+   "t": [118.06, 126.51]
+  },
+  {
+   "ja": "<ruby>中<rt>なか</rt></ruby>には、<ruby>皇居<rt>こうきょ</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてのカフェがあります。",
+   "zh": "里面有皇居里的第一家咖啡馆。",
+   "en": "Inside is the first café ever in the Imperial Palace.",
+   "t": [127.21, 132.73]
+  },
+  {
+   "ja": "<ruby>皇居<rt>こうきょ</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>を<ruby>壊<rt>こわ</rt></ruby>さないように、<ruby>建物<rt>たてもの</rt></ruby>は<ruby>低<rt>ひく</rt></ruby>く<ruby>作<rt>つく</rt></ruby>られています。",
+   "zh": "为了不破坏皇居的景观，建筑物建得很低。",
+   "en": "The building was made low so as not to spoil the scenery of the Imperial Palace.",
+   "t": [133.43, 140.92]
+  },
+  {
+   "ja": "また、<ruby>日本各地<rt>にほんかくち</rt></ruby>の<ruby>四季<rt>しき</rt></ruby>を<ruby>映<rt>うつ</rt></ruby>すスクリーンや、<ruby>皇室<rt>こうしつ</rt></ruby>の<ruby>活動<rt>かつどう</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>するコーナーもあります。",
+   "zh": "此外，还有放映日本各地四季景色的屏幕，以及介绍皇室活动的专区。",
+   "en": "There are also screens showing the four seasons across Japan, and a corner introducing the activities of the imperial family.",
+   "t": [141.62, 151.48]
+  },
+  {
+   "ja": "<ruby>説明<rt>せつめい</rt></ruby>は、<ruby>英語<rt>えいご</rt></ruby>や<ruby>中国語<rt>ちゅうごくご</rt></ruby>など、いくつかの<ruby>言葉<rt>ことば</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>しています。",
+   "zh": "说明支持英语、中文等多种语言。",
+   "en": "The explanations are available in several languages, such as English and Chinese.",
+   "t": [152.18, 160.51]
+  }
+ ]
+}

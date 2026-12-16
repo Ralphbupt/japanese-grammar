@@ -1,0 +1,197 @@
+{
+ "id": "nh022",
+ "lv": "N3-N2",
+ "date": "2026-11-27",
+ "title": "学校のいじめ79万件で過去最多　ネットいじめは初の3万件超",
+ "zh": "日本校园霸凌达79万件创新高，网络霸凌首超3万件",
+ "en": "School bullying hits a record 790,000; online bullying tops 30,000",
+ "words": [
+  ["占める", "しめる", "占", "to make up, account for"],
+  ["重大", "じゅうだい", "重大，严重", "serious, grave"],
+  ["把握", "はあく", "掌握，了解", "grasp, recognize (a situation)"],
+  ["積極的", "せっきょくてき", "积极的", "active, proactive"],
+  ["端末", "たんまつ", "终端设备", "device (tablet, PC)"],
+  ["解消", "かいしょう", "解决，消除", "resolving, clearing up"],
+  ["受け止める", "うけとめる", "（认真）对待，接受", "to take (something seriously), accept"],
+  ["仲間外れ", "なかまはずれ", "排挤，孤立", "leaving someone out, exclusion"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "2025年度に確認されたいじめは、およそ何件でしたか。",
+   "およそ79万件（79万1784件）で、過去最多でした。"
+  ],
+  [
+   "初めて3万件を超えたのは、どんないじめですか。",
+   "パソコンやスマートフォンを使ったネットのいじめです。"
+  ],
+  [
+   "文部科学省は、件数が増えた理由をどう説明していますか。",
+   "小さなことでもいじめとして積極的に見つける考え方が広がったためだとしています。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>学校<rt>がっこう</rt></ruby>で、2025<ruby>年度<rt>ねんど</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>されたいじめは79<ruby>万<rt>まん</rt></ruby>1784<ruby>件<rt>けん</rt></ruby>で、これまでで<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "2025年度全国各学校确认的霸凌事件为79万1784件，创下历史新高。",
+   "en": "Schools across Japan confirmed 791,784 cases of bullying in fiscal 2025, the most ever.",
+   "t": [16.85, 26.95]
+  },
+  {
+   "ja": "<ruby>文部<rt>もんぶ</rt></ruby><ruby>科学<rt>かがく</rt></ruby><ruby>省<rt>しょう</rt></ruby>が、11<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>に<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "文部科学省于11月26日公布了调查结果。",
+   "en": "The education ministry announced the survey results on November 26.",
+   "t": [27.95, 32.35]
+  },
+  {
+   "ja": "<ruby>小学校<rt>しょうがっこう</rt></ruby>、<ruby>中学校<rt>ちゅうがっこう</rt></ruby>、<ruby>高校<rt>こうこう</rt></ruby>、<ruby>特別<rt>とくべつ</rt></ruby><ruby>支援<rt>しえん</rt></ruby><ruby>学校<rt>がっこう</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせた<ruby>数<rt>かず</rt></ruby>で、<ruby>前<rt>まえ</rt></ruby>の<ruby>年度<rt>ねんど</rt></ruby>より2<ruby>万<rt>まん</rt></ruby>2762<ruby>件<rt>けん</rt></ruby><ruby>増<rt>ふ</rt></ruby>え、5<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>になりました。",
+   "zh": "这是小学、初中、高中和特别支援学校的合计数字，比上一年度增加2万2762件，连续5年创历史新高。",
+   "en": "The figure covers elementary, junior high, high and special-needs schools; it rose by 22,762 from the previous year, a record for the fifth year in a row.",
+   "t": [33.15, 44.65]
+  },
+  {
+   "ja": "<ruby>学校<rt>がっこう</rt></ruby><ruby>別<rt>べつ</rt></ruby>では、<ruby>小学校<rt>しょうがっこう</rt></ruby>が62<ruby>万<rt>まん</rt></ruby>774<ruby>件<rt>けん</rt></ruby>で、<ruby>全体<rt>ぜんたい</rt></ruby>のおよそ8<ruby>割<rt>わり</rt></ruby>を<ruby>占<rt>し</rt></ruby>めています。",
+   "zh": "按学校类别看，小学为62万774件，约占总数的8成。",
+   "en": "By type of school, elementary schools had 620,774 cases, about 80% of the total.",
+   "t": [45.45, 52.95]
+  },
+  {
+   "ja": "パソコンやスマートフォンを<ruby>使<rt>つか</rt></ruby>ったネットのいじめは3<ruby>万<rt>まん</rt></ruby>471<ruby>件<rt>けん</rt></ruby>で、<ruby>初<rt>はじ</rt></ruby>めて3<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "利用电脑和智能手机的网络霸凌为3万471件，首次超过3万件。",
+   "en": "Online bullying using computers and smartphones came to 30,471 cases, topping 30,000 for the first time.",
+   "t": [53.85, 61.05]
+  },
+  {
+   "ja": "<ruby>今回初<rt>こんかいはじ</rt></ruby>めて<ruby>調<rt>しら</rt></ruby>べた「<ruby>性的<rt>せいてき</rt></ruby>ないじめ」は、8158<ruby>件<rt>けん</rt></ruby>でした。",
+   "zh": "本次首次调查的“性霸凌”为8158件。",
+   "en": "Sexual bullying, surveyed for the first time, came to 8,158 cases.",
+   "t": [61.95, 66.95]
+  },
+  {
+   "ja": "<ruby>体<rt>からだ</rt></ruby>を<ruby>触<rt>さわ</rt></ruby>ることや、<ruby>性的<rt>せいてき</rt></ruby>な<ruby>画像<rt>がぞう</rt></ruby>や<ruby>動画<rt>どうが</rt></ruby>を<ruby>撮<rt>と</rt></ruby>って<ruby>送<rt>おく</rt></ruby>ることなどが<ruby>含<rt>ふく</rt></ruby>まれます。",
+   "zh": "其中包括触摸身体，以及拍摄并发送性图片或视频等行为。",
+   "en": "It includes touching someone's body and taking and sending sexual photos or videos.",
+   "t": [67.75, 72.65]
+  },
+  {
+   "ja": "<ruby>体<rt>からだ</rt></ruby>や<ruby>心<rt>こころ</rt></ruby>に<ruby>重<rt>おも</rt></ruby>い<ruby>被害<rt>ひがい</rt></ruby>が<ruby>出<rt>で</rt></ruby>たおそれがある「<ruby>重大<rt>じゅうだい</rt></ruby><ruby>事態<rt>じたい</rt></ruby>」も1798<ruby>件<rt>けん</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>でした。",
+   "zh": "身心可能受到严重伤害的“重大事态”也有1798件，创历史新高。",
+   "en": "Serious cases, where there may have been grave harm to body or mind, also hit a record 1,798.",
+   "t": [73.45, 80.55]
+  },
+  {
+   "ja": "このうち3<ruby>分<rt>ぶん</rt></ruby>の1<ruby>以上<rt>いじょう</rt></ruby>は、それまで<ruby>学校<rt>がっこう</rt></ruby>がいじめとして<ruby>把握<rt>はあく</rt></ruby>していませんでした。",
+   "zh": "其中3分之1以上，学校此前并未将其掌握为霸凌。",
+   "en": "More than a third of them had not been recognized as bullying by the school beforehand.",
+   "t": [81.35, 86.75]
+  },
+  {
+   "ja": "<ruby>文部<rt>もんぶ</rt></ruby><ruby>科学<rt>かがく</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>件数<rt>けんすう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えた<ruby>理由<rt>りゆう</rt></ruby>について、<ruby>小<rt>ちい</rt></ruby>さなことでもいじめとして<ruby>積極的<rt>せっきょくてき</rt></ruby>に<ruby>見<rt>み</rt></ruby>つける<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がったためだとしています。",
+   "zh": "关于件数增加的原因，文部科学省认为，是因为“即使是小事也要积极地发现为霸凌”的观念得到了普及。",
+   "en": "The ministry says the number rose because the idea of actively identifying even small incidents as bullying has spread.",
+   "t": [87.55, 96.15]
+  },
+  {
+   "ja": "また、<ruby>1人<rt>ひとり</rt></ruby>1<ruby>台<rt>だい</rt></ruby>の<ruby>端末<rt>たんまつ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って、<ruby>子<rt>こ</rt></ruby>どもの<ruby>心<rt>こころ</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめる<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みも、<ruby>理由<rt>りゆう</rt></ruby>に<ruby>挙<rt>あ</rt></ruby>げています。",
+   "zh": "此外，文部科学省还把利用人手一台的终端设备确认孩子心理状态的做法列为原因之一。",
+   "en": "It also cites efforts to check on children's state of mind using the devices each student has.",
+   "t": [96.95, 103.45]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>年度<rt>ねんど</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりまでに<ruby>解消<rt>かいしょう</rt></ruby>したいじめは74.1%で、<ruby>前<rt>まえ</rt></ruby>の<ruby>年度<rt>ねんど</rt></ruby>より2ポイント<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "另一方面，到年度末已解决的霸凌占74.1%，比上一年度下降了2个百分点。",
+   "en": "On the other hand, 74.1% of bullying cases had been resolved by the end of the year, down 2 points from the previous year.",
+   "t": [104.15, 112.05]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じ<ruby>調査<rt>ちょうさ</rt></ruby>で、<ruby>学校<rt>がっこう</rt></ruby>を30<ruby>日<rt>にち</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>休<rt>やす</rt></ruby>んだ<ruby>小中学生<rt>しょうちゅうがくせい</rt></ruby>、いわゆる<ruby>不登<rt>ふとう</rt></ruby><ruby>校<rt>こう</rt></ruby>は35<ruby>万<rt>まん</rt></ruby>9424<ruby>人<rt>にん</rt></ruby>で、これも<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>でした。",
+   "zh": "同一调查显示，缺课30天以上的中小学生，即所谓的“不登校”学生为35万9424人，也创下历史新高。",
+   "en": "The same survey found 359,424 elementary and junior high students who missed 30 or more days of school, known as school refusal, also a record.",
+   "t": [112.95, 123.25]
+  },
+  {
+   "ja": "<ruby>文部<rt>もんぶ</rt></ruby><ruby>科学<rt>かがく</rt></ruby><ruby>省<rt>しょう</rt></ruby>の<ruby>担当者<rt>たんとうしゃ</rt></ruby>は、79<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>という<ruby>数<rt>かず</rt></ruby>を<ruby>重<rt>おも</rt></ruby>く<ruby>受<rt>う</rt></ruby>け<ruby>止<rt>と</rt></ruby>めていると<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "文部科学省的负责人表示，对79万件这一数字深感严重。",
+   "en": "A ministry official said they take the figure of 790,000 cases seriously.",
+   "t": [124.25, 130.05]
+  },
+  {
+   "ja": "79<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>。<ruby>数字<rt>すうじ</rt></ruby>だけ<ruby>聞<rt>き</rt></ruby>くと、びっくりしますね。",
+   "zh": "79万件。光听数字，就让人吃惊吧。",
+   "en": "790,000 cases. The number alone is startling, isn't it?",
+   "t": [131.85, 135.35]
+  },
+  {
+   "ja": "でも、この<ruby>数字<rt>すうじ</rt></ruby>は、いじめが<ruby>本当<rt>ほんとう</rt></ruby>にそれだけ<ruby>増<rt>ふ</rt></ruby>えた、ということだけを<ruby>表<rt>あらわ</rt></ruby>しているわけではありません。",
+   "zh": "不过，这个数字并不只是表示霸凌真的增加了这么多。",
+   "en": "But this number doesn't only mean that bullying really increased that much.",
+   "t": [136.25, 142.45]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>学校<rt>がっこう</rt></ruby>は、<ruby>小<rt>ちい</rt></ruby>さなからかいや<ruby>仲間外<rt>なかまはず</rt></ruby>れも、<ruby>早<rt>はや</rt></ruby>いうちにいじめとして<ruby>数<rt>かぞ</rt></ruby>えるようになっています。",
+   "zh": "现在的学校，即使是小小的捉弄或排挤，也会尽早算作霸凌。",
+   "en": "Schools now count even small teasing or leaving someone out as bullying, early on.",
+   "t": [143.45, 149.65]
+  },
+  {
+   "ja": "<ruby>見<rt>み</rt></ruby>つけて、<ruby>数<rt>かぞ</rt></ruby>えなければ、<ruby>助<rt>たす</rt></ruby>けることもできないからです。",
+   "zh": "因为不发现、不统计，就无法帮助孩子。",
+   "en": "Because if you don't find and count it, you can't help.",
+   "t": [150.45, 153.35]
+  },
+  {
+   "ja": "<ruby>実際<rt>じっさい</rt></ruby>、<ruby>重大<rt>じゅうだい</rt></ruby><ruby>事態<rt>じたい</rt></ruby>になったケースの3<ruby>分<rt>ぶん</rt></ruby>の1<ruby>以上<rt>いじょう</rt></ruby>は、その<ruby>前<rt>まえ</rt></ruby>に、いじめとして<ruby>気<rt>き</rt></ruby>づかれていませんでした。",
+   "zh": "实际上，发展成重大事态的案例中，3分之1以上在那之前都没有被察觉为霸凌。",
+   "en": "In fact, more than a third of the cases that became serious had not been noticed as bullying before.",
+   "t": [154.25, 160.35]
+  },
+  {
+   "ja": "<ruby>早<rt>はや</rt></ruby>く<ruby>気<rt>き</rt></ruby>づくことが、どれだけ<ruby>大切<rt>たいせつ</rt></ruby>か<ruby>分<rt>わ</rt></ruby>かりますね。",
+   "zh": "可见及早察觉有多么重要。",
+   "en": "It shows how important it is to notice early.",
+   "t": [161.15, 164.15]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>心配<rt>しんぱい</rt></ruby>な<ruby>変化<rt>へんか</rt></ruby>もあります。ネットのいじめが、<ruby>初<rt>はじ</rt></ruby>めて3<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "另一方面，也有令人担忧的变化。网络霸凌首次超过了3万件。",
+   "en": "On the other hand, there are worrying changes too. Online bullying topped 30,000 cases for the first time.",
+   "t": [164.85, 170.55]
+  },
+  {
+   "ja": "スマホの<ruby>中<rt>なか</rt></ruby>のいじめは、<ruby>大人<rt>おとな</rt></ruby>から<ruby>見<rt>み</rt></ruby>えにくいですし、<ruby>終<rt>お</rt></ruby>わったかどうかも<ruby>確<rt>たし</rt></ruby>かめにくいです。",
+   "zh": "手机里的霸凌，大人很难看到，也很难确认是否已经结束。",
+   "en": "Bullying inside a smartphone is hard for adults to see, and it's hard to confirm whether it has ended.",
+   "t": [171.25, 176.55]
+  },
+  {
+   "ja": "<ruby>解消<rt>かいしょう</rt></ruby>したいじめの<ruby>割合<rt>わりあい</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がった<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つにも、こうしたSNSのいじめが<ruby>挙<rt>あ</rt></ruby>げられています。",
+   "zh": "已解决霸凌比例下降的原因之一，也被认为是这类社交媒体上的霸凌。",
+   "en": "This kind of social media bullying is also given as one reason the share of resolved cases fell.",
+   "t": [177.35, 182.85]
+  },
+  {
+   "ja": "そして<ruby>今回<rt>こんかい</rt></ruby>は、<ruby>初<rt>はじ</rt></ruby>めて<ruby>性的<rt>せいてき</rt></ruby>ないじめも<ruby>調<rt>しら</rt></ruby>べました。",
+   "zh": "而且这次还首次调查了性霸凌。",
+   "en": "And this time, sexual bullying was surveyed for the first time.",
+   "t": [183.55, 187.05]
+  },
+  {
+   "ja": "<ruby>文部<rt>もんぶ</rt></ruby><ruby>科学<rt>かがく</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、AIを<ruby>使<rt>つか</rt></ruby>って、<ruby>同級生<rt>どうきゅうせい</rt></ruby>の<ruby>顔<rt>かお</rt></ruby>をほかの<ruby>人<rt>ひと</rt></ruby>の<ruby>体<rt>からだ</rt></ruby>と<ruby>合成<rt>ごうせい</rt></ruby>した<ruby>画像<rt>がぞう</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がる<ruby>問題<rt>もんだい</rt></ruby>も、<ruby>背景<rt>はいけい</rt></ruby>にあると<ruby>見<rt>み</rt></ruby>ています。",
+   "zh": "文部科学省认为，用AI把同学的脸和别人的身体合成，再传播出去的问题，也是背景之一。",
+   "en": "The ministry sees the spread of AI images that put classmates' faces on other people's bodies as part of the background.",
+   "t": [187.75, 196.05]
+  },
+  {
+   "ja": "<ruby>道具<rt>どうぐ</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しくなると、いじめの<ruby>形<rt>かたち</rt></ruby>も<ruby>変<rt>か</rt></ruby>わります。",
+   "zh": "工具变新了，霸凌的形式也会改变。",
+   "en": "When the tools change, the shape of bullying changes too.",
+   "t": [196.65, 199.45]
+  },
+  {
+   "ja": "<ruby>文部<rt>もんぶ</rt></ruby><ruby>科学<rt>かがく</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>警察<rt>けいさつ</rt></ruby>との<ruby>協力<rt>きょうりょく</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>めるとしています。<ruby>学校<rt>がっこう</rt></ruby>の<ruby>中<rt>なか</rt></ruby>だけでは、<ruby>解決<rt>かいけつ</rt></ruby>できない<ruby>問題<rt>もんだい</rt></ruby>になってきているんですね。",
+   "zh": "文部科学省表示将加强与警察的合作。这已经成了仅靠学校内部无法解决的问题。",
+   "en": "The ministry says it will work more closely with the police. It's becoming a problem that schools can't solve on their own.",
+   "t": [199.95, 207.35]
+  }
+ ]
+}

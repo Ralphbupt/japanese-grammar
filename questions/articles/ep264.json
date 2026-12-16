@@ -1,0 +1,113 @@
+{
+ "id": "ep264",
+ "lv": "N4-N3",
+ "date": "2026-11-04",
+ "title": "無印良品、クレジットカード番号109万件が漏えいのおそれ",
+ "zh": "无印良品约109万条信用卡号或遭泄露",
+ "en": "MUJI says 1.09 million credit card numbers may have leaked",
+ "words": [
+  ["運営する", "うんえいする", "经营，运营", "to run, to operate (a business)"],
+  ["不正", "ふせい", "非法，不正当", "illegal, unauthorized"],
+  ["漏れる", "もれる", "泄露，漏出", "to leak"],
+  ["対象", "たいしょう", "对象", "target, those affected"],
+  ["桁", "けた", "位数", "digit (of a number)"],
+  ["有効期限", "ゆうこうきげん", "有效期", "expiry date"],
+  ["特典", "とくてん", "优惠，特别待遇", "special benefit, perk"],
+  ["最大", "さいだい", "最多，最大", "maximum, at most"],
+  ["被害", "ひがい", "损失，受害", "damage, harm"],
+  ["呼びかける", "よびかける", "呼吁", "to call on, to urge"],
+  ["支払い", "しはらい", "付款，支付", "payment"]
+ ],
+ "s": [
+  {
+   "ja": "「<ruby>無印良品<rt>むじるしりょうひん</rt></ruby>」を<ruby>運営<rt>うんえい</rt></ruby>する「<ruby>良品<rt>りょうひん</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>」は、11<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>、<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>について<ruby>新<rt>あたら</rt></ruby>しい<ruby>発表<rt>はっぴょう</rt></ruby>をしました。",
+   "zh": "经营“无印良品”的良品计画于11月4日发布了有关会员信息的新消息。",
+   "en": "Ryohin Keikaku, which runs MUJI, made a new announcement about its members' information on November 4.",
+   "t": [17.63, 30.76]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>のシステムに、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>なアクセスがあったということです。",
+   "zh": "据称，公司系统遭到了来自外部的非法访问。",
+   "en": "The company says there was unauthorized access to its system from outside.",
+   "t": [31.46, 38.73]
+  },
+  {
+   "ja": "このため、クレジットカードの<ruby>番号<rt>ばんごう</rt></ruby>、およそ109<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたおそれがあります。",
+   "zh": "因此，约109万条信用卡号码可能已经泄露。",
+   "en": "Because of this, about 1.09 million credit card numbers may have leaked.",
+   "t": [39.43, 48.5]
+  },
+  {
+   "ja": "<ruby>対象<rt>たいしょう</rt></ruby>は、2021<ruby>年<rt>ねん</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>までに「MUJI Card」を<ruby>作<rt>つく</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>です。",
+   "zh": "涉及的是2021年7月之前办理“MUJI Card”的人。",
+   "en": "Those affected are people who got a MUJI Card by July 2021.",
+   "t": [49.2, 57.8]
+  },
+  {
+   "ja": "カードの<ruby>番号<rt>ばんごう</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>桁<rt>けた</rt></ruby>が<ruby>見<rt>み</rt></ruby>られた<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
+   "zh": "信用卡号码的所有位数都可能被看到了。",
+   "en": "All the digits of the card numbers may have been seen.",
+   "t": [58.5, 65.24]
+  },
+  {
+   "ja": "カードのIDや<ruby>生年月日<rt>せいねんがっぴ</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>まれていました。",
+   "zh": "其中还包括卡的ID和出生日期。",
+   "en": "Card IDs and dates of birth were also included.",
+   "t": [65.94, 71.6]
+  },
+  {
+   "ja": "ただ、カードの<ruby>有効期限<rt>ゆうこうきげん</rt></ruby>やセキュリティコードは<ruby>含<rt>ふく</rt></ruby>まれていません。",
+   "zh": "不过，其中不包括卡的有效期和安全码。",
+   "en": "However, card expiry dates and security codes were not included.",
+   "t": [72.3, 79.79]
+  },
+  {
+   "ja": "109<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>のうち、<ruby>今<rt>いま</rt></ruby>も<ruby>使<rt>つか</rt></ruby>えるカードは、およそ34<ruby>万<rt>まん</rt></ruby>5000<ruby>件<rt>けん</rt></ruby>です。",
+   "zh": "在109万条中，目前仍可使用的卡约有34万5000张。",
+   "en": "Of the 1.09 million, about 345,000 cards can still be used.",
+   "t": [80.49, 89.88]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>会員<rt>かいいん</rt></ruby>に<ruby>特典<rt>とくてん</rt></ruby>をあげるために、カードの<ruby>番号<rt>ばんごう</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>っていました。",
+   "zh": "公司为了给会员提供优惠，曾获取了信用卡号码。",
+   "en": "The company had received the card numbers in order to give members special benefits.",
+   "t": [90.58, 99.26]
+  },
+  {
+   "ja": "その<ruby>番号<rt>ばんごう</rt></ruby>が、システムの<ruby>中<rt>なか</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>っていたということです。",
+   "zh": "据称，这些号码一直留在系统里。",
+   "en": "Those numbers had remained in the system, the company says.",
+   "t": [99.96, 106.73]
+  },
+  {
+   "ja": "<ruby>良品<rt>りょうひん</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>にも、<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>、<ruby>最大<rt>さいだい</rt></ruby>およそ2726<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>していました。",
+   "zh": "良品计画在10月30日也曾宣布，最多约2726万条会员信息可能已经泄露。",
+   "en": "On October 30, Ryohin Keikaku had also announced that up to about 27.26 million records of member information may have leaked.",
+   "t": [107.43, 122.82]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>不正<rt>ふせい</rt></ruby>なアクセスはもう<ruby>止<rt>と</rt></ruby>めたと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "公司表示，已经阻止了非法访问。",
+   "en": "The company says it has already stopped the unauthorized access.",
+   "t": [123.52, 130.16]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>のところ、カードが<ruby>不正<rt>ふせい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>われた<ruby>被害<rt>ひがい</rt></ruby>は<ruby>見<rt>み</rt></ruby>つかっていません。",
+   "zh": "目前还没有发现信用卡被盗用的损失。",
+   "en": "So far, no damage from cards being used fraudulently has been found.",
+   "t": [130.86, 138.06]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、カードの<ruby>利用明細<rt>りようめいさい</rt></ruby>をよく<ruby>確認<rt>かくにん</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "公司呼吁大家仔细确认信用卡的消费明细。",
+   "en": "The company is urging people to check their card statements carefully.",
+   "t": [138.76, 146.59]
+  },
+  {
+   "ja": "<ruby>知<rt>し</rt></ruby>らない<ruby>支払<rt>しはら</rt></ruby>いがあったら、カードの<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>してほしいということです。",
+   "zh": "如果有不认识的付款，希望联系信用卡公司。",
+   "en": "If there is a payment they don't recognize, it asks them to contact the card company.",
+   "t": [147.29, 155.38]
+  }
+ ]
+}

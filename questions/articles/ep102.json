@@ -1,0 +1,79 @@
+{
+ "id": "ep102",
+ "lv": "N5-N4",
+ "date": "2026-08-06",
+ "title": "日本一の七夕、仙台七夕まつりが始まる",
+ "zh": "日本第一的七夕 仙台七夕祭开幕",
+ "en": "Sendai Tanabata Festival, Japan's biggest star festival, begins",
+ "words": [
+  ["七夕", "たなばた", "七夕", "Tanabata; the Star Festival"],
+  ["始まる", "はじまる", "开始", "to begin"],
+  ["続く", "つづく", "持续", "to continue"],
+  ["飾り", "かざり", "装饰", "decoration"],
+  ["紙", "かみ", "纸", "paper"],
+  ["風", "かぜ", "风", "wind"],
+  ["和紙", "わし", "和纸（日本纸）", "Japanese paper"],
+  ["作る", "つくる", "制作", "to make"],
+  ["願い", "ねがい", "愿望", "wish"],
+  ["花火", "はなび", "烟花", "fireworks"],
+  ["夜空", "よぞら", "夜空", "night sky"],
+  ["昔", "むかし", "从前；很久以前", "old times; long ago"],
+  ["観光客", "かんこうきゃく", "游客", "tourist"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>8<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>、<ruby>宮城県<rt>みやぎけん</rt></ruby>の<ruby>仙台市<rt>せんだいし</rt></ruby>で、<ruby>夏<rt>なつ</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きい<ruby>祭<rt>まつ</rt></ruby>り「<ruby>仙台七夕<rt>せんだいたなばた</rt></ruby>まつり」が<ruby>始<rt>はじ</rt></ruby>まります。<ruby>祭<rt>まつ</rt></ruby>りは、8<ruby>月<rt>がつ</rt></ruby><ruby>8日<rt>ようか</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "今天8月6日，在宫城县仙台市，盛大的夏日祭典「仙台七夕祭」开幕。祭典将持续到8月8日。",
+   "en": "Today, August 6, the big summer festival \"Sendai Tanabata Festival\" begins in Sendai City, Miyagi Prefecture. The festival continues until August 8.",
+   "t": [23.03, 40.14]
+  },
+  {
+   "ja": "<ruby>仙台七夕<rt>せんだいたなばた</rt></ruby>まつりは、<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きい<ruby>七夕<rt>たなばた</rt></ruby>の<ruby>祭<rt>まつ</rt></ruby>りです。<ruby>今<rt>いま</rt></ruby>から<ruby>約<rt>やく</rt></ruby>400<ruby>年前<rt>ねんまえ</rt></ruby>の<ruby>江戸時代<rt>えどじだい</rt></ruby>から<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "仙台七夕祭是日本最大的七夕祭典。从大约400年前的江户时代延续至今。",
+   "en": "The Sendai Tanabata Festival is the biggest Tanabata festival in Japan. It has continued since the Edo period, about 400 years ago.",
+   "t": [40.84, 54.67]
+  },
+  {
+   "ja": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くのアーケードの<ruby>通<rt>とお</rt></ruby>りに、<ruby>約<rt>やく</rt></ruby>3000<ruby>本<rt>ほん</rt></ruby>の<ruby>七夕<rt>たなばた</rt></ruby>の<ruby>飾<rt>かざ</rt></ruby>りがあります。<ruby>長<rt>なが</rt></ruby>い<ruby>紙<rt>かみ</rt></ruby>が<ruby>風<rt>かぜ</rt></ruby>でゆれて、とてもきれいです。",
+   "zh": "在车站附近的拱廊商店街上，挂着约3000件七夕装饰。长长的纸条随风摇曳，非常漂亮。",
+   "en": "On the arcade streets near the station, there are about 3,000 Tanabata decorations. The long paper streamers sway in the wind and are very beautiful.",
+   "t": [55.37, 69.26]
+  },
+  {
+   "ja": "<ruby>飾<rt>かざ</rt></ruby>りは、<ruby>和紙<rt>わし</rt></ruby>と<ruby>竹<rt>たけ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ります。お<ruby>店<rt>みせ</rt></ruby>や<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちが、<ruby>何<rt>なん</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>もかけて、<ruby>手<rt>て</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ります。",
+   "zh": "装饰是用和纸和竹子做的。商店和公司的人们花好几个月的时间手工制作。",
+   "en": "The decorations are made of Japanese paper and bamboo. People from shops and companies make them by hand, spending many months.",
+   "t": [69.96, 81.99]
+  },
+  {
+   "ja": "<ruby>飾<rt>かざ</rt></ruby>りには、<ruby>七<rt>なな</rt></ruby>つの<ruby>種類<rt>しゅるい</rt></ruby>があります。それぞれに、「<ruby>勉強<rt>べんきょう</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>になりますように」などの<ruby>願<rt>ねが</rt></ruby>いがあります。",
+   "zh": "装饰有七种。每一种都寄托着「希望学习进步」等愿望。",
+   "en": "There are seven kinds of decorations. Each one carries a wish, such as \"May I get better at studying.\"",
+   "t": [82.69, 95.1]
+  },
+  {
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>は、<ruby>前夜祭<rt>ぜんやさい</rt></ruby>の<ruby>花火大会<rt>はなびたいかい</rt></ruby>がありました。<ruby>約<rt>やく</rt></ruby>1<ruby>万<rt>まん</rt></ruby>6000<ruby>発<rt>はつ</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby>が、<ruby>仙台<rt>せんだい</rt></ruby>の<ruby>夜空<rt>よぞら</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "昨天晚上举行了前夜祭的烟花大会。约1万6000发烟花升上了仙台的夜空。",
+   "en": "Last night, there was an eve-of-festival fireworks display. About 16,000 fireworks went up into Sendai's night sky.",
+   "t": [95.8, 109.12]
+  },
+  {
+   "ja": "<ruby>七夕<rt>たなばた</rt></ruby>は、<ruby>普通<rt>ふつう</rt></ruby>は7<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>の<ruby>行事<rt>ぎょうじ</rt></ruby>です。でも、<ruby>仙台<rt>せんだい</rt></ruby>では、<ruby>昔<rt>むかし</rt></ruby>のカレンダーに<ruby>近<rt>ちか</rt></ruby>い8<ruby>月<rt>がつ</rt></ruby>に<ruby>祭<rt>まつ</rt></ruby>りをします。",
+   "zh": "七夕通常是7月7日的节日。但是在仙台，祭典在接近旧历的8月举行。",
+   "en": "Tanabata is usually an event on July 7. But in Sendai, the festival is held in August, which is closer to the old calendar.",
+   "t": [109.82, 123.69]
+  },
+  {
+   "ja": "<ruby>祭<rt>まつ</rt></ruby>りの<ruby>三日間<rt>みっかかん</rt></ruby>で、<ruby>約<rt>やく</rt></ruby>200<ruby>万人<rt>まんにん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>来<rt>き</rt></ruby>ます。<ruby>外国<rt>がいこく</rt></ruby>からの<ruby>観光客<rt>かんこうきゃく</rt></ruby>も、たくさん<ruby>来<rt>き</rt></ruby>ます。",
+   "zh": "祭典三天里约有200万人前来。也有很多来自外国的游客。",
+   "en": "About 2 million people come during the three days of the festival. Many tourists also come from abroad.",
+   "t": [124.39, 136.15]
+  },
+  {
+   "ja": "<ruby>仙台七夕<rt>せんだいたなばた</rt></ruby>まつりは、<ruby>青森<rt>あおもり</rt></ruby>の「ねぶた<ruby>祭<rt>まつり</rt></ruby>」、<ruby>秋田<rt>あきた</rt></ruby>の「<ruby>竿燈<rt>かんとう</rt></ruby>まつり」と<ruby>同<rt>おな</rt></ruby>じ、<ruby>東北<rt>とうほく</rt></ruby>の<ruby>三<rt>みっ</rt></ruby>つの<ruby>大<rt>おお</rt></ruby>きい<ruby>夏祭<rt>なつまつ</rt></ruby>りの<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "仙台七夕祭和青森的「睡魔祭」、秋田的「竿灯祭」一样，是东北三大夏日祭典之一。",
+   "en": "Like Aomori's \"Nebuta Festival\" and Akita's \"Kanto Festival,\" the Sendai Tanabata Festival is one of the three big summer festivals of Tohoku.",
+   "t": [136.85, 150.55]
+  }
+ ]
+}

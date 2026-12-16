@@ -1,0 +1,104 @@
+{
+ "id": "ep338",
+ "lv": "N4-N3",
+ "date": "2026-12-11",
+ "title": "年末年始の新幹線予約、ピークは12月29日と1月3日",
+ "zh": "年末年初新干线预订高峰：12月29日和1月3日",
+ "en": "New Year shinkansen bookings peak on December 29 and January 3",
+ "words": [
+  ["年末年始", "ねんまつねんし", "年末年初", "year-end and New Year holidays"],
+  ["混雑", "こんざつ", "拥挤", "crowding; congestion"],
+  ["見込み", "みこみ", "预计；预期", "expectation; forecast"],
+  ["一方で", "いっぽうで", "另一方面", "on the other hand"],
+  ["除く", "のぞく", "除去；除外", "to exclude; to leave out"],
+  ["満席", "まんせき", "满座", "fully booked; all seats taken"],
+  ["ずらす", "ずらす", "错开；挪开", "to shift; to stagger"],
+  ["呼びかける", "よびかける", "呼吁；号召", "to call on; to urge"]
+ ],
+ "s": [
+  {
+   "ja": "JRの<ruby>旅客<rt>りょきゃく</rt></ruby>6<ruby>社<rt>しゃ</rt></ruby>は、<ruby>年末年始<rt>ねんまつねんし</rt></ruby>の<ruby>新幹線<rt>しんかんせん</rt></ruby>や<ruby>在来線<rt>ざいらいせん</rt></ruby>の、<ruby>指定席<rt>していせき</rt></ruby>の<ruby>予約<rt>よやく</rt></ruby>の<ruby>状況<rt>じょうきょう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JR六家客运公司公布了年末年初新干线和普通线路的对号座位预订情况。",
+   "en": "Japan's six JR passenger rail companies announced the reservation numbers for reserved seats on shinkansen and conventional lines over the New Year holidays.",
+   "t": [15.04, 27.2]
+  },
+  {
+   "ja": "<ruby>期間<rt>きかん</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>から<ruby>来年<rt>らいねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>までの12<ruby>日間<rt>にちかん</rt></ruby>です。",
+   "zh": "统计期间为12月25日到明年1月5日的12天。",
+   "en": "The period is the 12 days from December 25 to January 5 next year.",
+   "t": [27.9, 37]
+  },
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>までに<ruby>予約<rt>よやく</rt></ruby>された<ruby>指定席<rt>していせき</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で502<ruby>万<rt>まん</rt></ruby><ruby>席<rt>せき</rt></ruby>でした。",
+   "zh": "截至12月9日，已预订的对号座位共计502万个。",
+   "en": "As of December 9, a total of 5.02 million reserved seats had been booked.",
+   "t": [37.7, 46.27]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>時期<rt>じき</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べて、2%<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "与去年同期相比，增加了2%。",
+   "en": "That is up 2% from the same time last year.",
+   "t": [46.97, 53.26]
+  },
+  {
+   "ja": "このうち<ruby>新幹線<rt>しんかんせん</rt></ruby>は412<ruby>万<rt>まん</rt></ruby><ruby>席<rt>せき</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より1%<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "其中新干线为412万个座位，比去年多了1%。",
+   "en": "Of these, 4.12 million were shinkansen seats, 1% more than last year.",
+   "t": [53.96, 63.2]
+  },
+  {
+   "ja": "<ruby>混雑<rt>こんざつ</rt></ruby>のピークは、<ruby>東京<rt>とうきょう</rt></ruby>などから<ruby>地方<rt>ちほう</rt></ruby>へ<ruby>向<rt>む</rt></ruby>かう<ruby>下<rt>くだ</rt></ruby>りが12<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>、<ruby>地方<rt>ちほう</rt></ruby>から<ruby>戻<rt>もど</rt></ruby>る<ruby>上<rt>のぼ</rt></ruby>りが1<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>の<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "预计拥挤高峰是：从东京等地前往地方的下行线在12月29日，从地方返回的上行线在1月3日。",
+   "en": "Crowds are expected to peak on December 29 for trains heading out from Tokyo and other cities, and on January 3 for trains coming back.",
+   "t": [63.9, 77.43]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>はカレンダーの<ruby>日<rt>ひ</rt></ruby>の<ruby>並<rt>なら</rt></ruby>びがよくないため、ピークの<ruby>日<rt>ひ</rt></ruby>に<ruby>予約<rt>よやく</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
+   "zh": "今年因为日历上的日子排列不好，预订集中在高峰日。",
+   "en": "Because of how the holidays fall on the calendar this year, bookings are concentrated on the peak days.",
+   "t": [78.13, 87.13]
+  },
+  {
+   "ja": "<ruby>路線別<rt>ろせんべつ</rt></ruby>に<ruby>見<rt>み</rt></ruby>ると、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>や、<ruby>秋田<rt>あきた</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>、<ruby>山形新幹線<rt>やまがたしんかんせん</rt></ruby>で<ruby>予約<rt>よやく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "按线路来看，东海道新干线、秋田新干线和山形新干线的预订增加了。",
+   "en": "By line, bookings rose on the Tokaido, Akita and Yamagata shinkansen.",
+   "t": [87.83, 99.62]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>は9%、<ruby>東北新幹線<rt>とうほくしんかんせん</rt></ruby>は4%、<ruby>予約<rt>よやく</rt></ruby>が<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "另一方面，北海道新干线的预订减少了9%，东北新干线减少了4%。",
+   "en": "On the other hand, bookings fell 9% on the Hokkaido Shinkansen and 4% on the Tohoku Shinkansen.",
+   "t": [100.32, 112.36]
+  },
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>によると、12<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>と30<ruby>日<rt>にち</rt></ruby>の<ruby>下<rt>くだ</rt></ruby>りの<ruby>新幹線<rt>しんかんせん</rt></ruby>は、<ruby>夕方<rt>ゆうがた</rt></ruby>と<ruby>夜<rt>よる</rt></ruby>を<ruby>除<rt>のぞ</rt></ruby>いて、ほぼ<ruby>満席<rt>まんせき</rt></ruby>です。",
+   "zh": "据JR东日本介绍，12月29日和30日的下行新干线，除傍晚和夜间以外，几乎都已满座。",
+   "en": "According to JR East, outbound shinkansen on December 29 and 30 are almost full, except in the evening and at night.",
+   "t": [113.06, 127.39]
+  },
+  {
+   "ja": "1<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>と<ruby>3日<rt>みっか</rt></ruby>の<ruby>上<rt>のぼ</rt></ruby>りは、<ruby>一日中<rt>いちにちじゅう</rt></ruby>ほぼ<ruby>満席<rt>まんせき</rt></ruby>になっています。",
+   "zh": "1月2日和3日的上行线全天几乎满座。",
+   "en": "Return trains on January 2 and 3 are almost full all day.",
+   "t": [128.09, 136.18]
+  },
+  {
+   "ja": "JR<ruby>東海<rt>とうかい</rt></ruby>は、1<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>に、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>を<ruby>上<rt>のぼ</rt></ruby>りと<ruby>下<rt>くだ</rt></ruby>り<ruby>合<rt>あ</rt></ruby>わせて486<ruby>本<rt>ほん</rt></ruby><ruby>走<rt>はし</rt></ruby>らせます。",
+   "zh": "JR东海将在1月3日开行东海道新干线上下行合计486班。",
+   "en": "JR Central will run a total of 486 Tokaido Shinkansen trains in both directions on January 3.",
+   "t": [136.88, 149.86]
+  },
+  {
+   "ja": "これは、<ruby>年末年始<rt>ねんまつねんし</rt></ruby>の<ruby>一日<rt>いちにち</rt></ruby>の<ruby>本数<rt>ほんすう</rt></ruby>としては、これまでで<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>いということです。",
+   "zh": "这是年末年初期间单日开行班次中历来最多的。",
+   "en": "That is the most trains ever for a single day over the New Year holidays.",
+   "t": [150.56, 160.31]
+  },
+  {
+   "ja": "JRの<ruby>各社<rt>かくしゃ</rt></ruby>は、<ruby>早<rt>はや</rt></ruby>めに<ruby>予約<rt>よやく</rt></ruby>をして、<ruby>日<rt>ひ</rt></ruby>にちや<ruby>時間<rt>じかん</rt></ruby>をずらして<ruby>利用<rt>りよう</rt></ruby>してほしいと<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "JR各公司呼吁乘客尽早预订，并错开日期和时间出行。",
+   "en": "The JR companies are urging people to book early and to travel on different days or at different times.",
+   "t": [161.01, 171.74]
+  }
+ ]
+}

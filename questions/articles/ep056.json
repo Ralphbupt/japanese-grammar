@@ -1,0 +1,115 @@
+{
+ "id": "ep056",
+ "lv": "N4-N3",
+ "date": "2026-07-09",
+ "title": "日本を出るときに払う「出国税」が7月1日から3000円に　1000円から3倍に値上げ、観光地の混雑対策の財源へ",
+ "zh": "日本出境税7月1日起涨至3000日元",
+ "en": "Japan's departure tax triples to 3,000 yen from July 1",
+ "words": [
+  ["税金", "ぜいきん", "税；税金", "tax"],
+  ["出国税", "しゅっこくぜい", "出国税", "departure tax"],
+  ["旅行", "りょこう", "旅行", "trip; travel"],
+  ["払う", "はらう", "支付；缴纳", "to pay"],
+  ["上がる", "あがる", "上升；上涨", "to rise; to go up"],
+  ["あたり", "あたり", "每（人、个等）", "per; each"],
+  ["倍", "ばい", "倍", "times; -fold"],
+  ["外国", "がいこく", "外国", "foreign country"],
+  ["目的", "もくてき", "目的", "purpose; aim"],
+  ["関係", "かんけい", "关系", "relation; connection"],
+  ["料金", "りょうきん", "费用；收费", "fee; charge"],
+  ["含まれる", "ふくまれる", "被包含；含在内", "to be included"],
+  ["気づく", "きづく", "注意到；察觉", "to notice; to realize"],
+  ["政府", "せいふ", "政府", "government"],
+  ["収入", "しゅうにゅう", "收入", "income; revenue"],
+  ["見込む", "みこむ", "预计；估计", "to expect; to anticipate"],
+  ["観光地", "かんこうち", "观光地；景点", "tourist spot"],
+  ["混雑", "こんざつ", "拥挤；混杂", "congestion; crowding"],
+  ["金額", "きんがく", "金额", "amount of money"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>旅行<rt>りょこう</rt></ruby>と<ruby>税金<rt>ぜいきん</rt></ruby>のニュースです。",
+   "zh": "这是一条关于旅行和税金的新闻。",
+   "en": "This is news about travel and taxes.",
+   "t": [20.7, 24.64]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>1<ruby>日<rt>ついたち</rt></ruby>から、<ruby>日本<rt>にほん</rt></ruby>を<ruby>出<rt>で</rt></ruby>るときに<ruby>払<rt>はら</rt></ruby>う<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "从7月1日起，离开日本时缴纳的税金上涨了。",
+   "en": "From July 1st, the tax you pay when leaving Japan went up.",
+   "t": [25.34, 32.59]
+  },
+  {
+   "ja": "この<ruby>税金<rt>ぜいきん</rt></ruby>は、<ruby>国際<rt>こくさい</rt></ruby><ruby>観光<rt>かんこう</rt></ruby><ruby>旅客<rt>りょきゃく</rt></ruby><ruby>税<rt>ぜい</rt></ruby>といいます。<ruby>出国税<rt>しゅっこくぜい</rt></ruby>とも<ruby>呼<rt>よ</rt></ruby>ばれています。",
+   "zh": "这个税叫作国际观光旅客税，也被称为出国税。",
+   "en": "This tax is called the International Tourist Tax. It is also called the departure tax.",
+   "t": [33.29, 43.22]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>までは、1<ruby>人<rt>ひとり</rt></ruby>あたり1000<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "到目前为止，每人是1000日元。",
+   "en": "Until now, it was 1,000 yen per person.",
+   "t": [43.92, 48.8]
+  },
+  {
+   "ja": "でも、7<ruby>月<rt>がつ</rt></ruby>からは3000<ruby>円<rt>えん</rt></ruby>になりました。",
+   "zh": "但是，从7月起变成了3000日元。",
+   "en": "But from July, it became 3,000 yen.",
+   "t": [49.5, 54.87]
+  },
+  {
+   "ja": "つまり、<ruby>税金<rt>ぜいきん</rt></ruby>は3<ruby>倍<rt>ばい</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "也就是说，税金涨到了3倍。",
+   "en": "In other words, the tax tripled.",
+   "t": [55.57, 60.66]
+  },
+  {
+   "ja": "この<ruby>税金<rt>ぜいきん</rt></ruby>は、<ruby>日本人<rt>にほんじん</rt></ruby>でも<ruby>外国人<rt>がいこくじん</rt></ruby>でも、<ruby>日本<rt>にほん</rt></ruby>から<ruby>外国<rt>がいこく</rt></ruby>へ<ruby>出<rt>で</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>がみんな<ruby>払<rt>はら</rt></ruby>います。",
+   "zh": "这个税，不论日本人还是外国人，凡是离开日本去外国的人都要缴纳。",
+   "en": "Everyone who leaves Japan for another country pays this tax, whether they are Japanese or foreign.",
+   "t": [61.36, 71.22]
+  },
+  {
+   "ja": "<ruby>旅行<rt>りょこう</rt></ruby>でも、<ruby>仕事<rt>しごと</rt></ruby>でも、<ruby>目的<rt>もくてき</rt></ruby>は<ruby>関係<rt>かんけい</rt></ruby>ありません。",
+   "zh": "无论是旅行还是工作，与目的无关。",
+   "en": "The purpose does not matter, whether it is travel or work.",
+   "t": [71.92, 78.26]
+  },
+  {
+   "ja": "<ruby>税金<rt>ぜいきん</rt></ruby>は、<ruby>飛行機<rt>ひこうき</rt></ruby>や<ruby>船<rt>ふね</rt></ruby>のチケットの<ruby>料金<rt>りょうきん</rt></ruby>に<ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "税金已包含在飞机或船票的费用里。",
+   "en": "The tax is included in the price of plane and ship tickets.",
+   "t": [78.96, 86.33]
+  },
+  {
+   "ja": "だから、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>で<ruby>払<rt>はら</rt></ruby>っていることに<ruby>気<rt>き</rt></ruby>づきません。",
+   "zh": "所以，很多人没有察觉到自己在缴纳。",
+   "en": "So many people do not notice that they are paying it.",
+   "t": [87.03, 93.75]
+  },
+  {
+   "ja": "ただし、6<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>までにチケットを<ruby>買<rt>か</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>の1000<ruby>円<rt>えん</rt></ruby>のままです。",
+   "zh": "不过，在6月30日之前购票的人，仍按之前的1000日元。",
+   "en": "However, people who bought their tickets by June 30th still pay the old 1,000 yen.",
+   "t": [94.45, 103.71]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、この<ruby>税金<rt>ぜいきん</rt></ruby>で1<ruby>年<rt>ねん</rt></ruby>におよそ1300<ruby>億円<rt>おくえん</rt></ruby>の<ruby>収入<rt>しゅうにゅう</rt></ruby>を<ruby>見込<rt>みこ</rt></ruby>んでいます。",
+   "zh": "政府预计这项税每年带来约1300亿日元的收入。",
+   "en": "The government expects about 130 billion yen in revenue a year from this tax.",
+   "t": [104.41, 113.99]
+  },
+  {
+   "ja": "<ruby>集<rt>あつ</rt></ruby>めたお<ruby>金<rt>かね</rt></ruby>は、<ruby>観光地<rt>かんこうち</rt></ruby>の<ruby>混雑<rt>こんざつ</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らすことなどに<ruby>使<rt>つか</rt></ruby>われます。",
+   "zh": "收上来的钱将用于减少景点拥挤等方面。",
+   "en": "The money collected will be used for things like reducing crowding at tourist spots.",
+   "t": [114.69, 122.22]
+  },
+  {
+   "ja": "<ruby>出国税<rt>しゅっこくぜい</rt></ruby>は2019<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりました。<ruby>金額<rt>きんがく</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がるのは、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "出国税始于2019年。金额上调，这是第一次。",
+   "en": "The departure tax started in 2019. This is the first time the amount has gone up.",
+   "t": [122.92, 133.6]
+  }
+ ]
+}

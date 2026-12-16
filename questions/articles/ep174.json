@@ -1,0 +1,103 @@
+{
+ "id": "ep174",
+ "lv": "N4-N3",
+ "date": "2026-09-20",
+ "title": "日銀が政策金利を1.25%に引き上げ、31年ぶりの高水準",
+ "zh": "日本央行将政策利率上调至1.25% 创31年新高",
+ "en": "Bank of Japan raises policy rate to 1.25%, highest in 31 years",
+ "words": [
+  ["政策金利", "せいさくきんり", "政策利率", "policy interest rate"],
+  ["利上げ", "りあげ", "加息；上调利率", "interest rate hike"],
+  ["水準", "すいじゅん", "水平；水准", "level; standard"],
+  ["賛成", "さんせい", "赞成", "agreement; voting in favor"],
+  ["反対", "はんたい", "反对", "opposition; voting against"],
+  ["物価", "ぶっか", "物价", "prices (of goods)"],
+  ["円安", "えんやす", "日元贬值", "weak yen"],
+  ["輸入品", "ゆにゅうひん", "进口商品", "imported goods"],
+  ["総裁", "そうさい", "总裁；（央行）行长", "governor (of a central bank)"],
+  ["局面", "きょくめん", "局面；阶段", "phase; situation"],
+  ["返済", "へんさい", "还款；偿还", "repayment"],
+  ["預金", "よきん", "存款", "bank deposit"],
+  ["円相場", "えんそうば", "日元汇率", "yen exchange rate"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本銀行<rt>にっぽんぎんこう</rt></ruby>は9<ruby>月<rt>がつ</rt></ruby>18<ruby>日<rt>にち</rt></ruby>、<ruby>金融<rt>きんゆう</rt></ruby><ruby>政策<rt>せいさく</rt></ruby>を<ruby>決<rt>き</rt></ruby>める<ruby>会合<rt>かいごう</rt></ruby>で、<ruby>政策<rt>せいさく</rt></ruby><ruby>金利<rt>きんり</rt></ruby>を0.25%<ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げて、1.25%<ruby>程度<rt>ていど</rt></ruby>にすることを<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "日本银行9月18日在决定货币政策的会议上，决定将政策利率上调0.25%，达到1.25%左右。",
+   "en": "On September 18th, at a meeting to decide monetary policy, the Bank of Japan decided to raise its policy interest rate by 0.25% to around 1.25%.",
+   "t": [18.81, 36.26]
+  },
+  {
+   "ja": "<ruby>政策<rt>せいさく</rt></ruby><ruby>金利<rt>きんり</rt></ruby>が1.25%になるのは、<ruby>約<rt>やく</rt></ruby>31<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>高<rt>たか</rt></ruby>い<ruby>水準<rt>すいじゅん</rt></ruby>です。",
+   "zh": "政策利率达到1.25%，是时隔约31年的高水平。",
+   "en": "A policy rate of 1.25% is the highest level in about 31 years.",
+   "t": [36.96, 46.72]
+  },
+  {
+   "ja": "<ruby>利上<rt>りあ</rt></ruby>げは、ことし6<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、3か<ruby>月<rt>げつ</rt></ruby>ぶりです。",
+   "zh": "这次加息是继今年6月之后，时隔3个月。",
+   "en": "It is the first rate hike in 3 months, since June this year.",
+   "t": [47.42, 53.78]
+  },
+  {
+   "ja": "<ruby>会合<rt>かいごう</rt></ruby>では、9<ruby>人<rt>にん</rt></ruby>のメンバーのうち、7<ruby>人<rt>にん</rt></ruby>が<ruby>賛成<rt>さんせい</rt></ruby>し、2<ruby>人<rt>にん</rt></ruby>が<ruby>反対<rt>はんたい</rt></ruby>しました。",
+   "zh": "会议上，9名成员中有7人赞成，2人反对。",
+   "en": "At the meeting, 7 of the 9 members voted in favor and 2 voted against.",
+   "t": [54.48, 63.94]
+  },
+  {
+   "ja": "<ruby>日本銀行<rt>にっぽんぎんこう</rt></ruby>が<ruby>利上<rt>りあ</rt></ruby>げを<ruby>決<rt>き</rt></ruby>めた<ruby>大<rt>おお</rt></ruby>きな<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がるリスクです。",
+   "zh": "日本银行决定加息的主要原因，是物价大幅上涨的风险。",
+   "en": "A major reason the Bank of Japan decided to raise rates is the risk of prices rising sharply.",
+   "t": [64.64, 73.23]
+  },
+  {
+   "ja": "<ruby>原油<rt>げんゆ</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>や<ruby>円安<rt>えんやす</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>輸入品<rt>ゆにゅうひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりやすくなっています。",
+   "zh": "受原油价格上涨和日元贬值的影响，进口商品的价格容易上涨。",
+   "en": "Due to rising crude oil prices and the weak yen, the prices of imported goods are likely to rise.",
+   "t": [73.93, 83.39]
+  },
+  {
+   "ja": "<ruby>日本銀行<rt>にっぽんぎんこう</rt></ruby>の<ruby>植田<rt>うえだ</rt></ruby><ruby>総裁<rt>そうさい</rt></ruby>は、<ruby>記者会見<rt>きしゃかいけん</rt></ruby>で「<ruby>政策<rt>せいさく</rt></ruby>の<ruby>局面<rt>きょくめん</rt></ruby>が<ruby>変化<rt>へんか</rt></ruby>した」と<ruby>述<rt>の</rt></ruby>べました。",
+   "zh": "日本银行行长植田在记者会上表示：“政策的局面发生了变化。”",
+   "en": "Bank of Japan Governor Ueda said at a press conference, \"The policy phase has changed.\"",
+   "t": [84.09, 94.24]
+  },
+  {
+   "ja": "そして、<ruby>物価<rt>ぶっか</rt></ruby>を<ruby>安定<rt>あんてい</rt></ruby>させるために、<ruby>今後<rt>こんご</rt></ruby>も<ruby>利上<rt>りあ</rt></ruby>げを<ruby>続<rt>つづ</rt></ruby>ける<ruby>考<rt>かんが</rt></ruby>えを<ruby>示<rt>しめ</rt></ruby>しました。",
+   "zh": "并且表示，为了稳定物价，今后也将继续加息。",
+   "en": "He also indicated that the bank intends to keep raising rates in order to stabilize prices.",
+   "t": [94.94, 104.11]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>利上<rt>りあ</rt></ruby>げは、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>生活<rt>せいかつ</rt></ruby>にも<ruby>影響<rt>えいきょう</rt></ruby>します。",
+   "zh": "这次加息也会影响到我们的生活。",
+   "en": "This rate hike will also affect our daily lives.",
+   "t": [104.81, 111.53]
+  },
+  {
+   "ja": "<ruby>変動<rt>へんどう</rt></ruby><ruby>金利<rt>きんり</rt></ruby>で<ruby>住宅<rt>じゅうたく</rt></ruby>ローンを<ruby>借<rt>か</rt></ruby>りている<ruby>人<rt>ひと</rt></ruby>は、<ruby>毎月<rt>まいつき</rt></ruby>の<ruby>返済<rt>へんさい</rt></ruby><ruby>額<rt>がく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>える<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
+   "zh": "以浮动利率借房贷的人，每月的还款额有可能增加。",
+   "en": "People with variable-rate home loans may see their monthly payments increase.",
+   "t": [112.23, 122.04]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>銀行<rt>ぎんこう</rt></ruby>にお<ruby>金<rt>かね</rt></ruby>を<ruby>預<rt>あず</rt></ruby>けたときの<ruby>預金<rt>よきん</rt></ruby>の<ruby>金利<rt>きんり</rt></ruby>は、<ruby>上<rt>あ</rt></ruby>がると<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "另一方面，银行存款的利率预计会上升。",
+   "en": "On the other hand, interest rates on bank deposits are expected to rise.",
+   "t": [122.74, 132.13]
+  },
+  {
+   "ja": "<ruby>会見<rt>かいけん</rt></ruby>のあと、<ruby>円相場<rt>えんそうば</rt></ruby>は<ruby>一時<rt>いちじ</rt></ruby>1ドル158<ruby>円<rt>えん</rt></ruby>まで<ruby>円安<rt>えんやす</rt></ruby>が<ruby>進<rt>すす</rt></ruby>みました。",
+   "zh": "记者会之后，日元汇率一度贬值到1美元兑158日元。",
+   "en": "After the press conference, the yen weakened to as low as 158 yen to the dollar at one point.",
+   "t": [132.83, 142.4]
+  },
+  {
+   "ja": "<ruby>市場<rt>しじょう</rt></ruby>は、<ruby>次<rt>つぎ</rt></ruby>の<ruby>利上<rt>りあ</rt></ruby>げがいつになるのか、<ruby>注目<rt>ちゅうもく</rt></ruby>しています。",
+   "zh": "市场正在关注下一次加息会在什么时候。",
+   "en": "The market is watching to see when the next rate hike will come.",
+   "t": [143.1, 150.33]
+  }
+ ]
+}

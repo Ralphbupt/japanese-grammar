@@ -1,0 +1,209 @@
+{
+ "id": "nh030",
+ "lv": "N3-N2",
+ "date": "2026-12-05",
+ "title": "「VIVANT」の映画、初日だけで17億円　「鬼滅」を超えて歴代1位へ",
+ "zh": "电影《VIVANT》首日票房17亿日元，超越《鬼灭》创纪录",
+ "en": "VIVANT movie takes ¥1.7 billion on day one, beating Demon Slayer's record",
+ "words": [
+  ["興行収入", "こうぎょうしゅうにゅう", "票房收入", "box office takings"],
+  ["公開", "こうかい", "（电影）上映，公开", "release (of a film), opening to the public"],
+  ["観客", "かんきゃく", "观众", "audience, spectators"],
+  ["歴代", "れきだい", "历代，有史以来", "all-time, of all generations"],
+  ["確実", "かくじつ", "确定，确实", "certain, sure"],
+  ["相次ぐ", "あいつぐ", "接连发生", "to happen one after another"],
+  ["主演", "しゅえん", "主演", "starring, leading role"],
+  ["視聴率", "しちょうりつ", "收视率", "TV viewer rating"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "映画「VIVANT」の初日の興行収入は、いくらでしたか。",
+   "17億円です。"
+  ],
+  [
+   "これまで、初日の興行収入の1位だった映画は何ですか。",
+   "アニメ映画「鬼滅の刃」無限城編です。"
+  ],
+  [
+   "映画は、ドラマが終わってからどのくらいで公開されましたか。",
+   "1か月もたたないうちに公開されました。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>人気<rt>にんき</rt></ruby>ドラマ「VIVANT」の<ruby>映画<rt>えいが</rt></ruby>が<ruby>4日<rt>よっか</rt></ruby>に<ruby>公開<rt>こうかい</rt></ruby>され、<ruby>初日<rt>しょにち</rt></ruby>の<ruby>興行<rt>こうぎょう</rt></ruby><ruby>収入<rt>しゅうにゅう</rt></ruby>が17<ruby>億円<rt>おくえん</rt></ruby>になりました。",
+   "zh": "人气电视剧《VIVANT》的电影于4日上映，首日票房达到17亿日元。",
+   "en": "The movie of the hit TV drama VIVANT opened on the 4th, taking 1.7 billion yen on its first day.",
+   "t": [15.77, 22.57]
+  },
+  {
+   "ja": "<ruby>観客<rt>かんきゃく</rt></ruby>の<ruby>数<rt>かず</rt></ruby>も、<ruby>初日<rt>しょにち</rt></ruby>だけで100<ruby>万人<rt>まんにん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "观众人数仅首日就超过了100万人。",
+   "en": "The audience also topped 1 million on the first day alone.",
+   "t": [23.47, 27.07]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>公開<rt>こうかい</rt></ruby>された<ruby>映画<rt>えいが</rt></ruby>の<ruby>初日<rt>しょにち</rt></ruby>の<ruby>興行<rt>こうぎょう</rt></ruby><ruby>収入<rt>しゅうにゅう</rt></ruby>としては、<ruby>歴代<rt>れきだい</rt></ruby>1<ruby>位<rt>い</rt></ruby>になることが<ruby>確実<rt>かくじつ</rt></ruby>です。",
+   "zh": "作为在日本上映电影的首日票房，它确定将成为历史第一。",
+   "en": "As a first-day box office for a film released in Japan, it is certain to be the highest ever.",
+   "t": [27.97, 33.97]
+  },
+  {
+   "ja": "これまでの1<ruby>位<rt>い</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby><ruby>公開<rt>こうかい</rt></ruby>されたアニメ<ruby>映画<rt>えいが</rt></ruby>「<ruby>鬼滅<rt>きめつ</rt></ruby>の<ruby>刃<rt>やいば</rt></ruby>」<ruby>無限城編<rt>むげんじょうへん</rt></ruby>の、<ruby>約<rt>やく</rt></ruby>16<ruby>億<rt>おく</rt></ruby>4000<ruby>万円<rt>まんえん</rt></ruby>でした。",
+   "zh": "此前的第一名是去年上映的动画电影《鬼灭之刃》无限城篇，约16亿4000万日元。",
+   "en": "The previous record was about 1.64 billion yen, set by last year's anime film Demon Slayer: Infinity Castle.",
+   "t": [34.87, 43.07]
+  },
+  {
+   "ja": "<ruby>映画<rt>えいが</rt></ruby>は、<ruby>全国<rt>ぜんこく</rt></ruby>の443の<ruby>映画館<rt>えいがかん</rt></ruby>で<ruby>上映<rt>じょうえい</rt></ruby>されています。",
+   "zh": "电影正在全国443家电影院上映。",
+   "en": "The film is showing at 443 cinemas across the country.",
+   "t": [44.07, 48.27]
+  },
+  {
+   "ja": "チケットは<ruby>公開<rt>こうかい</rt></ruby>の<ruby>約<rt>やく</rt></ruby>1か<ruby>月前<rt>げつまえ</rt></ruby>から<ruby>売<rt>う</rt></ruby>られ、すぐに<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れる<ruby>映画館<rt>えいがかん</rt></ruby>が<ruby>相次<rt>あいつ</rt></ruby>ぎました。",
+   "zh": "电影票在上映前约1个月开始发售，很多电影院接连迅速售罄。",
+   "en": "Tickets went on sale about a month before the opening, and one cinema after another quickly sold out.",
+   "t": [49.07, 54.67]
+  },
+  {
+   "ja": "「VIVANT」は、<ruby>堺<rt>さかい</rt></ruby><ruby>雅人<rt>まさと</rt></ruby>さんが<ruby>主演<rt>しゅえん</rt></ruby>するTBSのドラマです。",
+   "zh": "《VIVANT》是由堺雅人主演的TBS电视剧。",
+   "en": "VIVANT is a TBS drama starring Masato Sakai.",
+   "t": [55.57, 59.47]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>のシリーズは、2023<ruby>年<rt>ねん</rt></ruby>に<ruby>放送<rt>ほうそう</rt></ruby>されて、<ruby>大<rt>おお</rt></ruby>きな<ruby>話題<rt>わだい</rt></ruby>になりました。",
+   "zh": "第一部于2023年播出，引起了很大反响。",
+   "en": "The first series aired in 2023 and became a big talking point.",
+   "t": [60.17, 64.97]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby><ruby>放送<rt>ほうそう</rt></ruby>された<ruby>第<rt>だい</rt></ruby>2シーズンは、11<ruby>月<rt>がつ</rt></ruby><ruby>8日<rt>ようか</rt></ruby>の<ruby>最終回<rt>さいしゅうかい</rt></ruby>で、<ruby>関東地区<rt>かんとうちく</rt></ruby>の<ruby>世帯<rt>せたい</rt></ruby><ruby>視聴率<rt>しちょうりつ</rt></ruby>が21.8%でした。",
+   "zh": "今年播出的第二季在11月8日的大结局中，关东地区家庭收视率为21.8%。",
+   "en": "The second season, aired this year, drew a household rating of 21.8% in the Kanto region for its final episode on November 8.",
+   "t": [65.77, 74.27]
+  },
+  {
+   "ja": "これは、<ruby>今年<rt>ことし</rt></ruby>のドラマの<ruby>中<rt>なか</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>数字<rt>すうじ</rt></ruby>です。",
+   "zh": "这是今年电视剧中最高的数字。",
+   "en": "That is the highest figure of any drama this year.",
+   "t": [74.97, 78.37]
+  },
+  {
+   "ja": "<ruby>映画<rt>えいが</rt></ruby>は、ドラマの<ruby>最終回<rt>さいしゅうかい</rt></ruby>に<ruby>続<rt>つづ</rt></ruby>く<ruby>物語<rt>ものがたり</rt></ruby>です。",
+   "zh": "电影讲述的是紧接电视剧大结局的故事。",
+   "en": "The movie tells the story that follows the drama's final episode.",
+   "t": [79.27, 82.27]
+  },
+  {
+   "ja": "ドラマで<ruby>残<rt>のこ</rt></ruby>された<ruby>謎<rt>なぞ</rt></ruby>が、<ruby>映画<rt>えいが</rt></ruby>でどう<ruby>明<rt>あき</rt></ruby>らかになるのかも、<ruby>注目<rt>ちゅうもく</rt></ruby>されていました。",
+   "zh": "电视剧留下的谜团会在电影中如何揭开，也一直备受关注。",
+   "en": "There was also great interest in how the film would solve the mysteries the drama left open.",
+   "t": [82.97, 87.57]
+  },
+  {
+   "ja": "ドラマが<ruby>終<rt>お</rt></ruby>わってから、1か<ruby>月<rt>げつ</rt></ruby>もたたないうちに<ruby>公開<rt>こうかい</rt></ruby>されました。",
+   "zh": "电视剧结束后不到1个月，电影就上映了。",
+   "en": "It opened less than a month after the drama ended.",
+   "t": [88.47, 92.07]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれたイベントで、<ruby>堺<rt>さかい</rt></ruby>さんは「100<ruby>万人<rt>まんにん</rt></ruby>と<ruby>聞<rt>き</rt></ruby>いてもよく<ruby>分<rt>わ</rt></ruby>からない」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "在东京举行的活动上，堺雅人说：“听到100万人也不太有实感。”",
+   "en": "At an event in Tokyo, Sakai said that even hearing \"1 million people\" didn't really sink in.",
+   "t": [93.07, 98.77]
+  },
+  {
+   "ja": "そのうえで、「<ruby>目<rt>め</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんのニコニコしている<ruby>顔<rt>かお</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、よかったと<ruby>思<rt>おも</rt></ruby>った」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "他接着说：“看到眼前观众笑眯眯的脸，觉得真好。”",
+   "en": "He added that seeing the smiling faces of the audience in front of him made him glad.",
+   "t": [99.57, 105.37]
+  },
+  {
+   "ja": "<ruby>1日<rt>いちにち</rt></ruby>で17<ruby>億円<rt>おくえん</rt></ruby>、そして100<ruby>万人<rt>まんにん</rt></ruby>。すごい<ruby>数字<rt>すうじ</rt></ruby>ですね。",
+   "zh": "1天17亿日元，还有100万人。真是惊人的数字啊。",
+   "en": "1.7 billion yen and 1 million people in one day. Amazing numbers, aren't they?",
+   "t": [107.33, 112.13]
+  },
+  {
+   "ja": "これまでの<ruby>記録<rt>きろく</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby><ruby>公開<rt>こうかい</rt></ruby>されたアニメ<ruby>映画<rt>えいが</rt></ruby>の「<ruby>鬼滅<rt>きめつ</rt></ruby>の<ruby>刃<rt>やいば</rt></ruby>」でした。",
+   "zh": "此前的纪录是去年上映的动画电影《鬼灭之刃》。",
+   "en": "The previous record belonged to last year's anime film Demon Slayer.",
+   "t": [113.03, 117.53]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、テレビドラマから<ruby>生<rt>う</rt></ruby>まれた<ruby>映画<rt>えいが</rt></ruby>が、それを<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "这次，一部由电视剧衍生的电影超越了它。",
+   "en": "This time, a film born from a TV drama has gone past it.",
+   "t": [118.53, 122.33]
+  },
+  {
+   "ja": "では、どうしてこんなに<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まったのでしょうか。",
+   "zh": "那么，为什么会有这么多人去看呢？",
+   "en": "So why did so many people turn out?",
+   "t": [123.43, 126.03]
+  },
+  {
+   "ja": "<ruby>一<rt>ひと</rt></ruby>つは、ドラマの<ruby>人気<rt>にんき</rt></ruby>です。<ruby>最終回<rt>さいしゅうかい</rt></ruby>は21.8%で、<ruby>今年<rt>ことし</rt></ruby>のドラマで<ruby>一番<rt>いちばん</rt></ruby>でした。",
+   "zh": "一是电视剧的人气。大结局收视率21.8%，是今年电视剧中最高的。",
+   "en": "One reason is the drama's popularity. The finale scored 21.8%, the top drama this year.",
+   "t": [127.53, 134.43]
+  },
+  {
+   "ja": "もう<ruby>一<rt>ひと</rt></ruby>つは、タイミングです。ドラマが<ruby>終<rt>お</rt></ruby>わって、1か<ruby>月<rt>げつ</rt></ruby>もたたないうちに、<ruby>映画<rt>えいが</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "另一个是时机。电视剧结束后不到1个月，电影就开始上映了。",
+   "en": "Another is timing. The film opened less than a month after the drama ended.",
+   "t": [135.63, 141.93]
+  },
+  {
+   "ja": "しかも、<ruby>映画<rt>えいが</rt></ruby>は<ruby>最終回<rt>さいしゅうかい</rt></ruby>の<ruby>続<rt>つづ</rt></ruby>きの<ruby>物語<rt>ものがたり</rt></ruby>です。",
+   "zh": "而且，电影讲的是大结局之后的故事。",
+   "en": "On top of that, the movie continues the story from the finale.",
+   "t": [142.83, 146.13]
+  },
+  {
+   "ja": "ドラマを<ruby>見<rt>み</rt></ruby>ていた<ruby>人<rt>ひと</rt></ruby>は、<ruby>続<rt>つづ</rt></ruby>きを<ruby>早<rt>はや</rt></ruby>く<ruby>知<rt>し</rt></ruby>りたいですよね。",
+   "zh": "看过电视剧的人，肯定想早点知道后续吧。",
+   "en": "People who watched the drama would want to know what happens next as soon as possible.",
+   "t": [147.13, 150.33]
+  },
+  {
+   "ja": "ドラマで<ruby>残<rt>のこ</rt></ruby>された<ruby>謎<rt>なぞ</rt></ruby>の<ruby>答<rt>こた</rt></ruby>えも、<ruby>映画<rt>えいが</rt></ruby>で<ruby>見<rt>み</rt></ruby>られるかもしれません。",
+   "zh": "电视剧留下的谜团，答案说不定也能在电影里看到。",
+   "en": "The answers to the mysteries the drama left behind may be in the film, too.",
+   "t": [151.43, 154.83]
+  },
+  {
+   "ja": "チケットも、<ruby>公開<rt>こうかい</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>ほど<ruby>前<rt>まえ</rt></ruby>から<ruby>売<rt>う</rt></ruby>られて、すぐに<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れる<ruby>映画館<rt>えいがかん</rt></ruby>が<ruby>相次<rt>あいつ</rt></ruby>ぎました。",
+   "zh": "电影票也是在上映前1个月左右开售，很多电影院接连迅速售罄。",
+   "en": "Tickets went on sale about a month early, and cinema after cinema quickly sold out.",
+   "t": [156.23, 161.53]
+  },
+  {
+   "ja": "<ruby>家<rt>いえ</rt></ruby>で<ruby>見<rt>み</rt></ruby>るより、<ruby>映画館<rt>えいがかん</rt></ruby>で、<ruby>早<rt>はや</rt></ruby>く、みんなと<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>見<rt>み</rt></ruby>たい。そう<ruby>思<rt>おも</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったのかもしれません。",
+   "zh": "比起在家看，更想早点在电影院和大家一起看。也许很多人都是这么想的。",
+   "en": "Rather than at home, they wanted to see it early, at the cinema, with everyone. Maybe many people felt that way.",
+   "t": [162.83, 169.43]
+  },
+  {
+   "ja": "<ruby>堺<rt>さかい</rt></ruby>さんの「100<ruby>万人<rt>まんにん</rt></ruby>と<ruby>聞<rt>き</rt></ruby>いてもよく<ruby>分<rt>わ</rt></ruby>からない」という<ruby>言葉<rt>ことば</rt></ruby>も、<ruby>正直<rt>しょうじき</rt></ruby>でいいですね。",
+   "zh": "堺雅人那句“听到100万人也不太有实感”，也很坦率，挺好的。",
+   "en": "Sakai's remark that \"1 million people\" didn't really sink in is refreshingly honest, too.",
+   "t": [171.73, 175.83]
+  },
+  {
+   "ja": "<ruby>大<rt>おお</rt></ruby>きな<ruby>数字<rt>すうじ</rt></ruby>より、<ruby>目<rt>め</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>笑顔<rt>えがお</rt></ruby>がうれしかったようです。",
+   "zh": "比起庞大的数字，眼前观众的笑脸似乎更让他高兴。",
+   "en": "It seems the smiles of the audience in front of him meant more than the big number.",
+   "t": [176.83, 180.13]
+  },
+  {
+   "ja": "<ruby>初日<rt>しょにち</rt></ruby>の<ruby>記録<rt>きろく</rt></ruby>の<ruby>次<rt>つぎ</rt></ruby>は、この<ruby>映画<rt>えいが</rt></ruby>がどこまで<ruby>伸<rt>の</rt></ruby>びるのかに<ruby>注目<rt>ちゅうもく</rt></ruby>です。",
+   "zh": "继首日纪录之后，值得关注的是这部电影的票房能涨到多少。",
+   "en": "After the opening-day record, all eyes are on how far this film will go.",
+   "t": [181.63, 185.63]
+  }
+ ]
+}

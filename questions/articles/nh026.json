@@ -1,0 +1,197 @@
+{
+ "id": "nh026",
+ "lv": "N3-N2",
+ "date": "2026-12-01",
+ "title": "iDeCo、会社員の上限が月6万2000円に　最大約2.7倍",
+ "zh": "iDeCo上限提高，公司职员每月最多6.2万日元",
+ "en": "iDeCo pension limit rises to ¥62,000 a month for employees",
+ "words": [
+  ["老後", "ろうご", "晚年，养老", "old age, retirement years"],
+  ["積み立てる", "つみたてる", "定期存钱，积攒", "to save up regularly"],
+  ["上限", "じょうげん", "上限", "upper limit, cap"],
+  ["引き上げる", "ひきあげる", "提高，上调", "to raise (a price or limit)"],
+  ["掛け金", "かけきん", "缴费，定期缴纳的钱", "contribution, installment"],
+  ["扶養", "ふよう", "抚养，赡养", "support (of a dependent)"],
+  ["後押し", "あとおし", "支持，推动", "backing, support"],
+  ["引き落とす", "ひきおとす", "（从账户）扣款", "to debit (from an account)"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "企業年金に入っていない会社員の上限は、月いくらになりますか。",
+   "月6万2000円です。"
+  ],
+  [
+   "加入できる年齢の上限は、何歳未満に広がりますか。",
+   "条件付きで、70歳未満に広がります。"
+  ],
+  [
+   "12月分の掛け金は、いつ口座から引き落とされますか。",
+   "来年1月です。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>老後<rt>ろうご</rt></ruby>のためのお<ruby>金<rt>かね</rt></ruby>を<ruby>自分<rt>じぶん</rt></ruby>で<ruby>積<rt>つ</rt></ruby>み<ruby>立<rt>た</rt></ruby>てる「iDeCo」の<ruby>制度<rt>せいど</rt></ruby>が、12<ruby>月<rt>がつ</rt></ruby>から<ruby>変<rt>か</rt></ruby>わります。",
+   "zh": "自己为养老存钱的「iDeCo」制度将从12月起发生变化。",
+   "en": "iDeCo, the system for saving money for your own retirement, changes from December.",
+   "t": [16.1, 21.5]
+  },
+  {
+   "ja": "iDeCoは、<ruby>個人<rt>こじん</rt></ruby><ruby>型<rt>がた</rt></ruby><ruby>確定<rt>かくてい</rt></ruby><ruby>拠出<rt>きょしゅつ</rt></ruby><ruby>年金<rt>ねんきん</rt></ruby>とも<ruby>呼<rt>よ</rt></ruby>ばれる、<ruby>国<rt>くに</rt></ruby>の<ruby>制度<rt>せいど</rt></ruby>です。",
+   "zh": "iDeCo也叫个人型确定缴费养老金，是国家的制度。",
+   "en": "iDeCo, also called the individual-type defined contribution pension, is a national system.",
+   "t": [23.1, 27.4]
+  },
+  {
+   "ja": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>は、12<ruby>月分<rt>がつぶん</rt></ruby>の<ruby>掛<rt>か</rt></ruby>け<ruby>金<rt>きん</rt></ruby>から、<ruby>毎月<rt>まいつき</rt></ruby><ruby>積<rt>つ</rt></ruby>み<ruby>立<rt>た</rt></ruby>てられる<ruby>金額<rt>きんがく</rt></ruby>の<ruby>上限<rt>じょうげん</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げます。",
+   "zh": "厚生劳动省将从12月份的缴费起，提高每月可存入金额的上限。",
+   "en": "The health and labor ministry is raising the limit on how much can be saved each month, starting with December's contributions.",
+   "t": [28.5, 35.1]
+  },
+  {
+   "ja": "<ruby>企業<rt>きぎょう</rt></ruby><ruby>年金<rt>ねんきん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っていない<ruby>会社員<rt>かいしゃいん</rt></ruby>は、<ruby>上限<rt>じょうげん</rt></ruby>が<ruby>月<rt>つき</rt></ruby>2<ruby>万<rt>まん</rt></ruby>3000<ruby>円<rt>えん</rt></ruby>から6<ruby>万<rt>まん</rt></ruby>2000<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "没有参加企业年金的公司职员，上限将从每月2万3000日元提高到6万2000日元。",
+   "en": "For company employees without a company pension, the limit goes from 23,000 yen to 62,000 yen a month.",
+   "t": [36.2, 43.4]
+  },
+  {
+   "ja": "およそ2.7<ruby>倍<rt>ばい</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えることになります。",
+   "zh": "相当于增加到约2.7倍。",
+   "en": "That is an increase of about 2.7 times.",
+   "t": [44.3, 47]
+  },
+  {
+   "ja": "<ruby>企業<rt>きぎょう</rt></ruby><ruby>年金<rt>ねんきん</rt></ruby>がある<ruby>会社員<rt>かいしゃいん</rt></ruby>は、これまで、<ruby>企業<rt>きぎょう</rt></ruby><ruby>年金<rt>ねんきん</rt></ruby>と<ruby>合<rt>あ</rt></ruby>わせて<ruby>月<rt>つき</rt></ruby>5<ruby>万<rt>まん</rt></ruby>5000<ruby>円<rt>えん</rt></ruby>が<ruby>上限<rt>じょうげん</rt></ruby>でした。",
+   "zh": "参加了企业年金的公司职员，此前与企业年金合计每月上限为5万5000日元。",
+   "en": "For employees with a company pension, the limit until now was 55,000 yen a month, combined with the company pension.",
+   "t": [48.3, 55.2]
+  },
+  {
+   "ja": "そのうち、iDeCoは<ruby>月<rt>つき</rt></ruby>2<ruby>万円<rt>まんえん</rt></ruby>までと<ruby>決<rt>き</rt></ruby>まっていましたが、この<ruby>上限<rt>じょうげん</rt></ruby>はなくなります。",
+   "zh": "其中iDeCo规定每月最多2万日元，这一上限将被取消。",
+   "en": "Of that, iDeCo was capped at 20,000 yen a month, but this cap will be removed.",
+   "t": [56.2, 61.7]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>上限<rt>じょうげん</rt></ruby>は、<ruby>企業<rt>きぎょう</rt></ruby><ruby>年金<rt>ねんきん</rt></ruby>と<ruby>合<rt>あ</rt></ruby>わせて<ruby>月<rt>つき</rt></ruby>6<ruby>万<rt>まん</rt></ruby>2000<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "新的上限是与企业年金合计每月6万2000日元。",
+   "en": "The new limit is 62,000 yen a month, combined with the company pension.",
+   "t": [62.7, 67.3]
+  },
+  {
+   "ja": "<ruby>自営業<rt>じえいぎょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>などは、<ruby>国民年金<rt>こくみんねんきん</rt></ruby><ruby>基金<rt>ききん</rt></ruby>と<ruby>合<rt>あ</rt></ruby>わせて、<ruby>月<rt>つき</rt></ruby>6<ruby>万<rt>まん</rt></ruby>8000<ruby>円<rt>えん</rt></ruby>から7<ruby>万<rt>まん</rt></ruby>5000<ruby>円<rt>えん</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "个体经营者等人，与国民年金基金合计的上限将从每月6万8000日元提高到7万5000日元。",
+   "en": "For the self-employed and others, the limit combined with the National Pension Fund rises from 68,000 yen to 75,000 yen a month.",
+   "t": [68.5, 76]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>会社員<rt>かいしゃいん</rt></ruby>などに<ruby>扶養<rt>ふよう</rt></ruby>されている<ruby>主婦<rt>しゅふ</rt></ruby>などは、<ruby>月<rt>つき</rt></ruby>2<ruby>万<rt>まん</rt></ruby>3000<ruby>円<rt>えん</rt></ruby>のまま<ruby>変<rt>か</rt></ruby>わりません。",
+   "zh": "另一方面，由公司职员等抚养的家庭主妇等人，仍维持每月2万3000日元不变。",
+   "en": "Meanwhile, homemakers and others supported by an employee or similar stay at 23,000 yen a month.",
+   "t": [77.3, 83.4]
+  },
+  {
+   "ja": "また、<ruby>加入<rt>かにゅう</rt></ruby>できる<ruby>年齢<rt>ねんれい</rt></ruby>の<ruby>上限<rt>じょうげん</rt></ruby>も、<ruby>条件付<rt>じょうけんつ</rt></ruby>きで、65<ruby>歳<rt>さい</rt></ruby><ruby>未満<rt>みまん</rt></ruby>から70<ruby>歳<rt>さい</rt></ruby><ruby>未満<rt>みまん</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がります。",
+   "zh": "此外，可加入的年龄上限也将有条件地从未满65岁扩大到未满70岁。",
+   "en": "The upper age limit for joining also widens, with conditions, from under 65 to under 70.",
+   "t": [84.8, 92]
+  },
+  {
+   "ja": "<ruby>働<rt>はたら</rt></ruby>く<ruby>高齢者<rt>こうれいしゃ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えていることに<ruby>合<rt>あ</rt></ruby>わせて、<ruby>老後<rt>ろうご</rt></ruby>の<ruby>資産<rt>しさん</rt></ruby>づくりを<ruby>後押<rt>あとお</rt></ruby>しするのがねらいです。",
+   "zh": "目的是配合工作的老年人增多的情况，支持人们为养老积累资产。",
+   "en": "The aim is to support building savings for old age, in step with the growing number of older people who work.",
+   "t": [93.3, 99]
+  },
+  {
+   "ja": "12<ruby>月分<rt>がつぶん</rt></ruby>の<ruby>掛<rt>か</rt></ruby>け<ruby>金<rt>きん</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>に<ruby>口座<rt>こうざ</rt></ruby>から<ruby>引<rt>ひ</rt></ruby>き<ruby>落<rt>お</rt></ruby>とされます。",
+   "zh": "12月份的缴费将在明年1月从账户中扣除。",
+   "en": "December's contributions will be taken from bank accounts in January next year.",
+   "t": [100.4, 105.3]
+  },
+  {
+   "ja": "<ruby>掛<rt>か</rt></ruby>け<ruby>金<rt>きん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やしたい<ruby>人<rt>ひと</rt></ruby>は、<ruby>金融機関<rt>きんゆうきかん</rt></ruby>で<ruby>手続<rt>てつづ</rt></ruby>きが<ruby>必要<rt>ひつよう</rt></ruby>になる<ruby>場合<rt>ばあい</rt></ruby>があります。",
+   "zh": "想增加缴费的人，可能需要在金融机构办理手续。",
+   "en": "People who want to raise their contributions may need to go through procedures with their financial institution.",
+   "t": [106.4, 111.2]
+  },
+  {
+   "ja": "<ruby>老後<rt>ろうご</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>、<ruby>心配<rt>しんぱい</rt></ruby>ですよね。",
+   "zh": "养老的钱，让人担心吧。",
+   "en": "Money for old age is a worry, isn't it?",
+   "t": [112.94, 114.94]
+  },
+  {
+   "ja": "iDeCoは、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>毎月<rt>まいつき</rt></ruby>お<ruby>金<rt>かね</rt></ruby>を<ruby>積<rt>つ</rt></ruby>み<ruby>立<rt>た</rt></ruby>てて、<ruby>年<rt>とし</rt></ruby>をとってから<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>る<ruby>仕組<rt>しく</rt></ruby>みです。",
+   "zh": "iDeCo是自己每月存钱、上了年纪后再领取的机制。",
+   "en": "iDeCo is a system where you save money yourself every month and receive it when you're older.",
+   "t": [116.14, 120.14]
+  },
+  {
+   "ja": "いちばんのポイントは、<ruby>税金<rt>ぜいきん</rt></ruby>です。<ruby>積<rt>つ</rt></ruby>み<ruby>立<rt>た</rt></ruby>てたお<ruby>金<rt>かね</rt></ruby>は<ruby>全額<rt>ぜんがく</rt></ruby>、<ruby>所得<rt>しょとく</rt></ruby>から<ruby>差<rt>さ</rt></ruby>し<ruby>引<rt>ひ</rt></ruby>かれるので、<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなります。",
+   "zh": "最大的好处是税。存入的钱可以全额从所得中扣除，所以税会变少。",
+   "en": "The biggest point is tax. All the money you put in is deducted from your income, so your taxes go down.",
+   "t": [121.54, 127.84]
+  },
+  {
+   "ja": "<ruby>上限<rt>じょうげん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がれば、そのぶん、<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなる<ruby>金額<rt>きんがく</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きくなります。",
+   "zh": "上限提高了，相应地，少交的税也会变多。",
+   "en": "If the limit goes up, the amount of tax you save grows accordingly.",
+   "t": [128.64, 132.34]
+  },
+  {
+   "ja": "<ruby>企業<rt>きぎょう</rt></ruby><ruby>年金<rt>ねんきん</rt></ruby>のない<ruby>会社員<rt>かいしゃいん</rt></ruby>なら、1<ruby>年<rt>ねん</rt></ruby>で<ruby>積<rt>つ</rt></ruby>み<ruby>立<rt>た</rt></ruby>てられる<ruby>額<rt>がく</rt></ruby>は、27<ruby>万<rt>まん</rt></ruby>6000<ruby>円<rt>えん</rt></ruby>から74<ruby>万<rt>まん</rt></ruby>4000<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "如果是没有企业年金的公司职员，一年可以存入的金额将从27万6000日元变为74万4000日元。",
+   "en": "For an employee without a company pension, the amount you can save in a year goes from 276,000 yen to 744,000 yen.",
+   "t": [133.14, 140.54]
+  },
+  {
+   "ja": "1か<ruby>月<rt>げつ</rt></ruby>で<ruby>見<rt>み</rt></ruby>ると、<ruby>今<rt>いま</rt></ruby>までより3<ruby>万<rt>まん</rt></ruby>9000<ruby>円<rt>えん</rt></ruby>も<ruby>多<rt>おお</rt></ruby>く<ruby>積<rt>つ</rt></ruby>み<ruby>立<rt>た</rt></ruby>てられるわけです。",
+   "zh": "按一个月来看，就是可以比以前多存3万9000日元。",
+   "en": "Per month, that means you can save 39,000 yen more than before.",
+   "t": [141.44, 146.14]
+  },
+  {
+   "ja": "<ruby>自営業<rt>じえいぎょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>も、<ruby>上限<rt>じょうげん</rt></ruby>が<ruby>月<rt>つき</rt></ruby>7000<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "个体经营者的上限也每月提高7000日元。",
+   "en": "For the self-employed, too, the limit rises by 7,000 yen a month.",
+   "t": [146.84, 149.94]
+  },
+  {
+   "ja": "それに、60<ruby>代<rt>だい</rt></ruby>になっても<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。70<ruby>歳<rt>さい</rt></ruby>になる<ruby>前<rt>まえ</rt></ruby>まで<ruby>積<rt>つ</rt></ruby>み<ruby>立<rt>た</rt></ruby>てられるのは、そういう<ruby>人<rt>ひと</rt></ruby>にはうれしい<ruby>変化<rt>へんか</rt></ruby>です。",
+   "zh": "而且，到了60多岁还在工作的人越来越多。可以一直存到70岁之前，对这些人来说是令人高兴的变化。",
+   "en": "Also, more people keep working into their sixties. Being able to save until just before 70 is a welcome change for them.",
+   "t": [150.74, 158.54]
+  },
+  {
+   "ja": "ただ、<ruby>気<rt>き</rt></ruby>をつけたいこともあります。<ruby>積<rt>つ</rt></ruby>み<ruby>立<rt>た</rt></ruby>てたお<ruby>金<rt>かね</rt></ruby>は、<ruby>原則<rt>げんそく</rt></ruby>として60<ruby>歳<rt>さい</rt></ruby>まで<ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>せません。",
+   "zh": "不过，也有需要注意的地方。存入的钱原则上到60岁之前不能取出。",
+   "en": "But there are things to watch out for. In principle, you can't take the money out until you're 60.",
+   "t": [159.34, 165.44]
+  },
+  {
+   "ja": "<ruby>家<rt>いえ</rt></ruby>を<ruby>買<rt>か</rt></ruby>うお<ruby>金<rt>かね</rt></ruby>や、<ruby>子<rt>こ</rt></ruby>どもの<ruby>教育<rt>きょういく</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>まで<ruby>回<rt>まわ</rt></ruby>してしまうと、<ruby>生活<rt>せいかつ</rt></ruby>が<ruby>苦<rt>くる</rt></ruby>しくなるかもしれません。",
+   "zh": "如果把买房的钱、孩子教育的钱也投进去，生活可能会变得拮据。",
+   "en": "If you put in even the money for buying a home or your children's education, life could get tight.",
+   "t": [166.34, 171.54]
+  },
+  {
+   "ja": "いつ<ruby>使<rt>つか</rt></ruby>うお<ruby>金<rt>かね</rt></ruby>なのかを<ruby>分<rt>わ</rt></ruby>けて<ruby>考<rt>かんが</rt></ruby>えて、<ruby>無理<rt>むり</rt></ruby>のない<ruby>金額<rt>きんがく</rt></ruby>にすることが<ruby>大切<rt>たいせつ</rt></ruby>です。",
+   "zh": "重要的是区分这些钱什么时候要用，设定一个不勉强的金额。",
+   "en": "It's important to think separately about when you'll need each sum, and choose an amount you can manage.",
+   "t": [172.44, 176.64]
+  },
+  {
+   "ja": "それから、<ruby>上限<rt>じょうげん</rt></ruby>まで<ruby>増<rt>ふ</rt></ruby>やしたい<ruby>人<rt>ひと</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>手続<rt>てつづ</rt></ruby>きをしないといけない<ruby>場合<rt>ばあい</rt></ruby>があります。",
+   "zh": "另外，想增加到上限的人，有时需要自己办理手续。",
+   "en": "Also, people who want to raise their contributions to the limit may have to do the paperwork themselves.",
+   "t": [177.34, 181.94]
+  },
+  {
+   "ja": "<ruby>何<rt>なに</rt></ruby>もしなければ、<ruby>今<rt>いま</rt></ruby>までと<ruby>同<rt>おな</rt></ruby>じ<ruby>金額<rt>きんがく</rt></ruby>のままかもしれません。<ruby>早<rt>はや</rt></ruby>めに<ruby>確認<rt>かくにん</rt></ruby>しておくと<ruby>安心<rt>あんしん</rt></ruby>ですね。",
+   "zh": "如果什么都不做，金额可能还和以前一样。早点确认一下会比较放心。",
+   "en": "If you do nothing, the amount may stay the same as before. Checking early will give you peace of mind.",
+   "t": [182.54, 188.04]
+  }
+ ]
+}

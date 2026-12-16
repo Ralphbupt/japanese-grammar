@@ -1,0 +1,111 @@
+{
+ "id": "ep324",
+ "lv": "N4-N3",
+ "date": "2026-12-04",
+ "title": "山陽新幹線「こだま」、瀬戸内海をイメージした青い新デザインに",
+ "zh": "山阳新干线“回声号”换上濑户内海蓝新涂装",
+ "en": "Sanyo Shinkansen Kodama trains get a new sea-blue design",
+ "words": [
+  ["車両", "しゃりょう", "车辆", "railway car; rolling stock"],
+  ["公開", "こうかい", "公开", "opening to the public; showing"],
+  ["おだやか", "おだやか", "平静；温和", "calm; gentle"],
+  ["模様", "もよう", "花纹；图案", "pattern; design"],
+  ["工夫する", "くふうする", "下功夫；想办法", "to devise; to work out a clever way"],
+  ["移り変わり", "うつりかわり", "变迁；变化", "change; transition"],
+  ["ゆったり", "ゆったり", "宽敞舒适；悠闲", "roomy; relaxed"],
+  ["点検", "てんけん", "检修；检查", "inspection; check"],
+  ["沿線", "えんせん", "沿线", "along a railway line"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>西日本<rt>にしにほん</rt></ruby>は、<ruby>山陽新幹線<rt>さんようしんかんせん</rt></ruby>の「こだま」の<ruby>車両<rt>しゃりょう</rt></ruby>を、<ruby>新<rt>あたら</rt></ruby>しいデザインに<ruby>変<rt>か</rt></ruby>えました。",
+   "zh": "JR西日本将山阳新干线“回声号”的车辆换上了新设计。",
+   "en": "JR West has given the cars of its Sanyo Shinkansen Kodama trains a new design.",
+   "t": [14.08, 24.56]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい「こだま」は、<ruby>4日<rt>よっか</rt></ruby>から、<ruby>新大阪<rt>しんおおさか</rt></ruby>と<ruby>博多<rt>はかた</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>などで、<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>走<rt>はし</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めます。",
+   "zh": "新的“回声号”从4日起，将在新大阪至博多之间等区间陆续开始运行。",
+   "en": "The new Kodama trains start running one after another from the 4th, between Shin-Osaka and Hakata and on other sections.",
+   "t": [25.26, 36.02]
+  },
+  {
+   "ja": "「こだま」は、<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>に<ruby>止<rt>と</rt></ruby>まる<ruby>新幹線<rt>しんかんせん</rt></ruby>です。",
+   "zh": "“回声号”是每站都停的新干线。",
+   "en": "The Kodama is a shinkansen that stops at every station.",
+   "t": [36.72, 42.64]
+  },
+  {
+   "ja": "<ruby>2日<rt>ふつか</rt></ruby>には、<ruby>福岡県<rt>ふくおかけん</rt></ruby>にある<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>基地<rt>きち</rt></ruby>で、<ruby>新<rt>あたら</rt></ruby>しい<ruby>車両<rt>しゃりょう</rt></ruby>が、<ruby>新聞<rt>しんぶん</rt></ruby>やテレビの<ruby>記者<rt>きしゃ</rt></ruby>に<ruby>公開<rt>こうかい</rt></ruby>されました。",
+   "zh": "2日，新车辆在福冈县的车辆基地向报纸和电视记者公开亮相。",
+   "en": "On the 2nd, the new train was shown to newspaper and TV reporters at a train depot in Fukuoka Prefecture.",
+   "t": [43.34, 55.01]
+  },
+  {
+   "ja": "<ruby>車体<rt>しゃたい</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>は、「<ruby>山陽<rt>さんよう</rt></ruby>ブルー」という<ruby>青<rt>あお</rt></ruby>です。",
+   "zh": "车身颜色是名为“山阳蓝”的蓝色。",
+   "en": "The body color is a blue called \"Sanyo Blue\".",
+   "t": [55.71, 61.71]
+  },
+  {
+   "ja": "<ruby>静<rt>しず</rt></ruby>かで、おだやかな<ruby>瀬戸内海<rt>せとないかい</rt></ruby>をイメージした<ruby>色<rt>いろ</rt></ruby>です。",
+   "zh": "这个颜色的灵感来自平静、温和的濑户内海。",
+   "en": "The color was inspired by the quiet, calm Seto Inland Sea.",
+   "t": [62.41, 68.84]
+  },
+  {
+   "ja": "<ruby>車体<rt>しゃたい</rt></ruby>の<ruby>横<rt>よこ</rt></ruby>には、<ruby>点<rt>てん</rt></ruby>と<ruby>線<rt>せん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った<ruby>模様<rt>もよう</rt></ruby>があります。",
+   "zh": "车身侧面有用点和线组成的图案。",
+   "en": "On the side of the body, there is a pattern made of dots and lines.",
+   "t": [69.54, 75.88]
+  },
+  {
+   "ja": "<ruby>走<rt>はし</rt></ruby>っているときは<ruby>線<rt>せん</rt></ruby>がはっきり<ruby>見<rt>み</rt></ruby>えて、<ruby>駅<rt>えき</rt></ruby>に<ruby>止<rt>と</rt></ruby>まっているときは<ruby>波<rt>なみ</rt></ruby>の<ruby>模様<rt>もよう</rt></ruby>が<ruby>見<rt>み</rt></ruby>えるように、<ruby>工夫<rt>くふう</rt></ruby>しました。",
+   "zh": "设计上下了功夫，让列车行驶时线条清晰可见，停在车站时则能看到波浪图案。",
+   "en": "It was designed so that the lines stand out while the train is running, and a wave pattern can be seen when it is stopped at a station.",
+   "t": [76.58, 87.76]
+  },
+  {
+   "ja": "デザインのテーマは「ゆらり」で、<ruby>景色<rt>けしき</rt></ruby>の<ruby>移<rt>うつ</rt></ruby>り<ruby>変<rt>か</rt></ruby>わりを、ゆっくり<ruby>楽<rt>たの</rt></ruby>しむ<ruby>旅<rt>たび</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>しています。",
+   "zh": "设计主题是“悠然”，表现了慢慢欣赏景色变化的旅行。",
+   "en": "The design theme is \"Yurari\", expressing a trip where you slowly enjoy the changing scenery.",
+   "t": [88.46, 98.78]
+  },
+  {
+   "ja": "このデザインは、<ruby>京都<rt>きょうと</rt></ruby>の<ruby>大学<rt>だいがく</rt></ruby>でデザインを<ruby>勉強<rt>べんきょう</rt></ruby>している<ruby>学生<rt>がくせい</rt></ruby>たちと<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>考<rt>かんが</rt></ruby>えました。",
+   "zh": "这个设计是和在京都的大学学习设计的学生们一起构思的。",
+   "en": "The design was worked out together with students studying design at a university in Kyoto.",
+   "t": [99.48, 108.94]
+  },
+  {
+   "ja": "JR<ruby>西日本<rt>にしにほん</rt></ruby>が、<ruby>大学<rt>だいがく</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>外<rt>そと</rt></ruby>のデザインを<ruby>作<rt>つく</rt></ruby>ったのは、<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "这是JR西日本首次与大学合作设计车辆外观。",
+   "en": "It is the first time JR West has created the exterior design of a train together with a university.",
+   "t": [109.64, 119.38]
+  },
+  {
+   "ja": "この<ruby>車両<rt>しゃりょう</rt></ruby>は8<ruby>両<rt>りょう</rt></ruby>で、4<ruby>号車<rt>ごうしゃ</rt></ruby>から6<ruby>号車<rt>ごうしゃ</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>はグリーン<ruby>車<rt>しゃ</rt></ruby>だった<ruby>車両<rt>しゃりょう</rt></ruby>です。",
+   "zh": "这列车共8节车厢，4号至6号车厢以前是绿色车厢（头等车厢）。",
+   "en": "The train has 8 cars, and cars 4 to 6 used to be Green Cars, the first-class cars.",
+   "t": [120.08, 129.68]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>は<ruby>普通<rt>ふつう</rt></ruby>の<ruby>指定席<rt>していせき</rt></ruby>ですが、グリーン<ruby>車<rt>しゃ</rt></ruby>の<ruby>座席<rt>ざせき</rt></ruby>をそのまま<ruby>使<rt>つか</rt></ruby>っているので、ゆったり<ruby>座<rt>すわ</rt></ruby>れます。",
+   "zh": "现在是普通指定座席，但因为直接沿用了绿色车厢的座位，所以可以坐得很宽敞舒适。",
+   "en": "They are now ordinary reserved seats, but because the Green Car seats are still used as they were, you can sit comfortably.",
+   "t": [130.38, 140.53]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じ<ruby>種類<rt>しゅるい</rt></ruby>の「こだま」はほかに<ruby>3本<rt>さんぼん</rt></ruby>あり、これらも<ruby>点検<rt>てんけん</rt></ruby>のときに、<ruby>新<rt>あたら</rt></ruby>しいデザインに<ruby>変<rt>か</rt></ruby>える<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "同类型的“回声号”另外还有3列，这些列车也计划在检修时换成新设计。",
+   "en": "There are 3 other Kodama trains of the same type, and they are also due to get the new design when they are inspected.",
+   "t": [141.23, 152.39]
+  },
+  {
+   "ja": "JR<ruby>西日本<rt>にしにほん</rt></ruby>の<ruby>担当者<rt>たんとうしゃ</rt></ruby>は、「<ruby>沿線<rt>えんせん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に、このこだまに<ruby>乗<rt>の</rt></ruby>ってみたいと<ruby>思<rt>おも</rt></ruby>ってもらいたい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "JR西日本的负责人说：“希望沿线的人们会想来乘坐这辆回声号。”",
+   "en": "A JR West official said, \"We want people along the line to feel like riding this Kodama.\"",
+   "t": [153.09, 165]
+  }
+ ]
+}

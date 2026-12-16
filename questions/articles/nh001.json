@@ -1,0 +1,184 @@
+{
+ "id": "nh001",
+ "lv": "N3-N2",
+ "date": "2026-11-06",
+ "title": "夏のボーナス平均44万円、給料の伸びは約30年ぶりの高さ",
+ "zh": "夏季奖金平均44万日元，工资增幅近30年最高",
+ "en": "Summer bonuses average ¥440,000 as pay growth hits a near 30-year high",
+ "words": [
+  ["実質賃金", "じっしつちんぎん", "实际工资", "real wages (adjusted for prices)"],
+  ["反映", "はんえい", "反映", "reflection, to be reflected in"],
+  ["伸び率", "のびりつ", "增长率，增幅", "growth rate"],
+  ["賃上げ", "ちんあげ", "涨工资", "wage increase"],
+  ["抑える", "おさえる", "抑制，控制", "to hold down, to restrain"],
+  ["上回る", "うわまわる", "超过，高于", "to exceed"],
+  ["言い切る", "いいきる", "断言", "to say definitely"]
+ ],
+ "talk": 13,
+ "quiz": [
+  [
+   "実質賃金は、何か月連続でプラスになりましたか。",
+   "9か月連続です。"
+  ],
+  [
+   "担当者は、給料が増えた理由を何だと説明していますか。",
+   "春闘での賃上げです。"
+  ],
+  [
+   "9月の消費者物価は、去年の同じ月と比べてどうなりましたか。",
+   "2.4%上がりました。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>変動<rt>へんどう</rt></ruby>を<ruby>反映<rt>はんえい</rt></ruby>した<ruby>実質<rt>じっしつ</rt></ruby><ruby>賃金<rt>ちんぎん</rt></ruby>が、9か<ruby>月<rt>げつ</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>でプラスとなりました。",
+   "zh": "反映物价变动后的实际工资，连续9个月同比增长。",
+   "en": "Real wages, adjusted for prices, rose for the ninth month in a row.",
+   "t": [19.54, 24.34]
+  },
+  {
+   "ja": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>が<ruby>6日<rt>むいか</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>した<ruby>毎月<rt>まいつき</rt></ruby><ruby>勤労<rt>きんろう</rt></ruby><ruby>統計調査<rt>とうけいちょうさ</rt></ruby>によりますと、9<ruby>月<rt>がつ</rt></ruby>の<ruby>実質<rt>じっしつ</rt></ruby><ruby>賃金<rt>ちんぎん</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>がつ</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べて2.2%<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "据厚生劳动省6日公布的每月劳动统计调查，9月实际工资比去年同月增长2.2%。",
+   "en": "According to a monthly labor survey released by the health and labor ministry on the 6th, real wages in September were up 2.2% from a year earlier.",
+   "t": [25.14, 35.04]
+  },
+  {
+   "ja": "9か<ruby>月<rt>げつ</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>続<rt>つづ</rt></ruby>けてプラスになるのは、2016<ruby>年<rt>ねん</rt></ruby>から2017<ruby>年<rt>ねん</rt></ruby>にかけて12か<ruby>月<rt>げつ</rt></ruby><ruby>続<rt>つづ</rt></ruby>いて<ruby>以来<rt>いらい</rt></ruby>です。",
+   "zh": "连续9个月以上增长，是2016年至2017年连续12个月增长以来的首次。",
+   "en": "It is the first run of nine months or more since a twelve-month streak from 2016 to 2017.",
+   "t": [35.84, 43.14]
+  },
+  {
+   "ja": "<ruby>従業員<rt>じゅうぎょういん</rt></ruby>が5<ruby>人以上<rt>にんいじょう</rt></ruby>の<ruby>事業所<rt>じぎょうしょ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>の<ruby>総額<rt>そうがく</rt></ruby>は、<ruby>1人<rt>ひとり</rt></ruby>あたり<ruby>平均<rt>へいきん</rt></ruby>で31<ruby>万<rt>まん</rt></ruby>1409<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "在员工5人以上的企业工作的人，人均工资总额为31万1409日元。",
+   "en": "Total pay per worker at businesses with five or more employees averaged 311,409 yen.",
+   "t": [44.34, 52.34]
+  },
+  {
+   "ja": "これは<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>がつ</rt></ruby>より4.6%<ruby>多<rt>おお</rt></ruby>く、<ruby>伸<rt>の</rt></ruby>び<ruby>率<rt>りつ</rt></ruby>としては1997<ruby>年<rt>ねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>の<ruby>高<rt>たか</rt></ruby>さです。",
+   "zh": "这比去年同月多4.6%，增幅是1997年1月以来的最高水平。",
+   "en": "That is 4.6% more than a year earlier, the highest growth rate since January 1997.",
+   "t": [53.24, 61.14]
+  },
+  {
+   "ja": "このうち、<ruby>基本給<rt>きほんきゅう</rt></ruby>にあたる<ruby>部分<rt>ぶぶん</rt></ruby>は3.7%<ruby>増<rt>ふ</rt></ruby>えて、27<ruby>万<rt>まん</rt></ruby>9182<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "其中相当于基本工资的部分增长3.7%，为27万9182日元。",
+   "en": "Of that, the portion equivalent to base pay rose 3.7% to 279,182 yen.",
+   "t": [62.14, 69.14]
+  },
+  {
+   "ja": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>の<ruby>担当者<rt>たんとうしゃ</rt></ruby>は、<ruby>春闘<rt>しゅんとう</rt></ruby>での<ruby>賃上<rt>ちんあ</rt></ruby>げが<ruby>影響<rt>えいきょう</rt></ruby>していると<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "厚生劳动省负责人解释说，这是春季劳资谈判涨薪带来的影响。",
+   "en": "A ministry official said the wage increases from the spring labor talks had an effect.",
+   "t": [70.04, 75.04]
+  },
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>のボーナスも、<ruby>平均<rt>へいきん</rt></ruby>で44<ruby>万<rt>まん</rt></ruby>8765<ruby>円<rt>えん</rt></ruby>と、<ruby>去年<rt>きょねん</rt></ruby>より5.3%<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "夏季奖金平均为44万8765日元，也比去年增加5.3%。",
+   "en": "Summer bonuses also rose 5.3% from last year, to an average of 448,765 yen.",
+   "t": [76.04, 83.04]
+  },
+  {
+   "ja": "<ruby>増<rt>ふ</rt></ruby>えるのは、これで5<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>です。",
+   "zh": "这已经是连续第5年增长。",
+   "en": "It is the fifth straight year of increases.",
+   "t": [83.84, 85.94]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>も<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "另一方面，物价也在持续上涨。",
+   "en": "Meanwhile, prices are still rising.",
+   "t": [86.74, 89.24]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>の<ruby>消費者<rt>しょうひしゃ</rt></ruby><ruby>物価<rt>ぶっか</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>がつ</rt></ruby>より2.4%<ruby>上<rt>あ</rt></ruby>がり、8<ruby>月<rt>がつ</rt></ruby>の2.2%より<ruby>伸<rt>の</rt></ruby>びが<ruby>大<rt>おお</rt></ruby>きくなりました。",
+   "zh": "9月消费者物价比去年同月上涨2.4%，涨幅高于8月的2.2%。",
+   "en": "Consumer prices in September rose 2.4% from a year earlier, a bigger increase than August's 2.2%.",
+   "t": [90.04, 98.44]
+  },
+  {
+   "ja": "ガソリンの<ruby>税金<rt>ぜいきん</rt></ruby>の<ruby>廃止<rt>はいし</rt></ruby>や、<ruby>電気代<rt>でんきだい</rt></ruby>とガス<ruby>代<rt>だい</rt></ruby>の<ruby>補助<rt>ほじょ</rt></ruby>が、<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>を<ruby>抑<rt>おさ</rt></ruby>えています。",
+   "zh": "取消部分汽油税以及电费、燃气费补贴，抑制了物价上涨。",
+   "en": "Scrapping a gasoline tax and subsidies for electricity and gas bills are holding down the rise in prices.",
+   "t": [99.34, 104.64]
+  },
+  {
+   "ja": "こうした<ruby>政策<rt>せいさく</rt></ruby>が、<ruby>実質<rt>じっしつ</rt></ruby><ruby>賃金<rt>ちんぎん</rt></ruby>の<ruby>伸<rt>の</rt></ruby>びを<ruby>大<rt>おお</rt></ruby>きくした<ruby>面<rt>めん</rt></ruby>もあるとみられています。",
+   "zh": "外界认为，这些政策也在一定程度上推高了实际工资的增幅。",
+   "en": "These policies are also seen as having made the growth in real wages larger.",
+   "t": [105.34, 109.64]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>のニュースで、<ruby>一番大事<rt>いちばんだいじ</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>は、<ruby>実質<rt>じっしつ</rt></ruby><ruby>賃金<rt>ちんぎん</rt></ruby>です。",
+   "zh": "刚才的新闻里，最重要的词是“实际工资”。",
+   "en": "The most important term in that story is real wages.",
+   "t": [111.72, 115.62]
+  },
+  {
+   "ja": "<ruby>実質<rt>じっしつ</rt></ruby><ruby>賃金<rt>ちんぎん</rt></ruby>というのは、もらったお<ruby>金<rt>かね</rt></ruby>の<ruby>額<rt>がく</rt></ruby>ではなく、そのお<ruby>金<rt>かね</rt></ruby>でどれだけ<ruby>物<rt>もの</rt></ruby>が<ruby>買<rt>か</rt></ruby>えるかを<ruby>表<rt>あらわ</rt></ruby>す<ruby>数字<rt>すうじ</rt></ruby>です。",
+   "zh": "实际工资不是指拿到多少钱，而是表示用这些钱能买到多少东西的数字。",
+   "en": "Real wages aren't the amount of money you receive. They show how much that money can actually buy.",
+   "t": [116.62, 123.72]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、<ruby>給料<rt>きゅうりょう</rt></ruby>が3%<ruby>増<rt>ふ</rt></ruby>えても、<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が5%<ruby>上<rt>あ</rt></ruby>がれば、<ruby>買<rt>か</rt></ruby>える<ruby>物<rt>もの</rt></ruby>は<ruby>減<rt>へ</rt></ruby>ってしまいますよね。その<ruby>場合<rt>ばあい</rt></ruby>、<ruby>実質<rt>じっしつ</rt></ruby><ruby>賃金<rt>ちんぎん</rt></ruby>はマイナスになります。",
+   "zh": "比如，工资涨了3%，但物价涨了5%，能买到的东西就变少了，对吧？这种情况下，实际工资就是负增长。",
+   "en": "For example, if pay rises 3% but prices rise 5%, you can buy less, right? In that case, real wages fall.",
+   "t": [124.52, 135.32]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、<ruby>給料<rt>きゅうりょう</rt></ruby>が4.6%<ruby>増<rt>ふ</rt></ruby>えて、<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>を<ruby>上回<rt>うわまわ</rt></ruby>りました。だから、プラスになったわけです。",
+   "zh": "这次工资涨了4.6%，超过了物价的涨幅，所以才是正增长。",
+   "en": "This time pay rose 4.6%, more than prices did. That is why the figure is positive.",
+   "t": [136.42, 143.72]
+  },
+  {
+   "ja": "では、なぜ<ruby>給料<rt>きゅうりょう</rt></ruby>がこんなに<ruby>増<rt>ふ</rt></ruby>えたのでしょうか。",
+   "zh": "那么，工资为什么涨了这么多呢？",
+   "en": "So why has pay risen this much?",
+   "t": [144.52, 147.12]
+  },
+  {
+   "ja": "<ruby>担当者<rt>たんとうしゃ</rt></ruby>が<ruby>挙<rt>あ</rt></ruby>げたのは、<ruby>春闘<rt>しゅんとう</rt></ruby>です。<ruby>春闘<rt>しゅんとう</rt></ruby>というのは、<ruby>毎年<rt>まいとし</rt></ruby><ruby>春<rt>はる</rt></ruby>に、<ruby>労働組合<rt>ろうどうくみあい</rt></ruby>が<ruby>会社<rt>かいしゃ</rt></ruby>と<ruby>給料<rt>きゅうりょう</rt></ruby>について<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>うことです。",
+   "zh": "负责人提到的是“春斗”。春斗就是每年春天，工会和公司就工资进行谈判。",
+   "en": "The official pointed to shunto, the talks held every spring between labor unions and companies about pay.",
+   "t": [148.22, 156.52]
+  },
+  {
+   "ja": "そこで<ruby>決<rt>き</rt></ruby>まった<ruby>賃上<rt>ちんあ</rt></ruby>げ、つまり<ruby>給料<rt>きゅうりょう</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げたことが、<ruby>影響<rt>えいきょう</rt></ruby>していると<ruby>見<rt>み</rt></ruby>ているわけです。<ruby>去年<rt>きょねん</rt></ruby>、<ruby>最低賃金<rt>さいていちんぎん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がったことも、<ruby>影響<rt>えいきょう</rt></ruby>したとみられています。",
+   "zh": "也就是说，他们认为春斗中谈定的加薪，也就是提高工资，起了作用。去年最低工资上调，据认为也有影响。",
+   "en": "In other words, they see the raises agreed there as a factor. Last year's rise in the minimum wage is also thought to have had an effect.",
+   "t": [157.52, 167.22]
+  },
+  {
+   "ja": "ただ、このニュースには、もう<ruby>一<rt>ひと</rt></ruby>つ<ruby>見<rt>み</rt></ruby>ておきたい<ruby>点<rt>てん</rt></ruby>があります。",
+   "zh": "不过，这条新闻还有一点值得留意。",
+   "en": "But there is one more point worth noting in this story.",
+   "t": [168.12, 171.52]
+  },
+  {
+   "ja": "<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>が、<ruby>国<rt>くに</rt></ruby>の<ruby>対策<rt>たいさく</rt></ruby>で<ruby>抑<rt>おさ</rt></ruby>えられているということです。ガソリンの<ruby>税金<rt>ぜいきん</rt></ruby>をなくしたり、<ruby>電気代<rt>でんきだい</rt></ruby>やガス<ruby>代<rt>だい</rt></ruby>を<ruby>補助<rt>ほじょ</rt></ruby>したりして、<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりにくくなっているんです。",
+   "zh": "那就是物价上涨被国家的措施压住了。通过取消汽油税、补贴电费和燃气费，物价变得不容易上涨。",
+   "en": "Rising prices are being held down by government measures. Scrapping the gasoline tax and subsidizing electricity and gas bills is making prices rise more slowly.",
+   "t": [172.52, 183.62]
+  },
+  {
+   "ja": "もしこの<ruby>対策<rt>たいさく</rt></ruby>がなければ、<ruby>物価<rt>ぶっか</rt></ruby>はもっと<ruby>上<rt>あ</rt></ruby>がって、<ruby>実質<rt>じっしつ</rt></ruby><ruby>賃金<rt>ちんぎん</rt></ruby>の<ruby>伸<rt>の</rt></ruby>びは、もっと<ruby>小<rt>ちい</rt></ruby>さかったかもしれません。",
+   "zh": "如果没有这些措施，物价可能涨得更多，实际工资的增幅也可能更小。",
+   "en": "Without these measures, prices might have risen further, and real wage growth might have been smaller.",
+   "t": [184.62, 190.92]
+  },
+  {
+   "ja": "つまり、<ruby>数字<rt>すうじ</rt></ruby>はプラスでも、<ruby>給料<rt>きゅうりょう</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>だけで<ruby>暮<rt>く</rt></ruby>らしが<ruby>良<rt>よ</rt></ruby>くなったとは<ruby>言<rt>い</rt></ruby>い<ruby>切<rt>き</rt></ruby>れない、ということです。",
+   "zh": "也就是说，虽然数字是正的，但不能断言生活变好全靠工资的力量。",
+   "en": "So even though the figure is positive, we can't say life improved through pay alone.",
+   "t": [191.92, 197.72]
+  },
+  {
+   "ja": "<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えているのは、<ruby>確<rt>たし</rt></ruby>かに<ruby>良<rt>よ</rt></ruby>いニュースです。ただ、<ruby>生活<rt>せいかつ</rt></ruby>が<ruby>楽<rt>らく</rt></ruby>になったかどうかは、これからも<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>動<rt>うご</rt></ruby>きを<ruby>見<rt>み</rt></ruby>ていく<ruby>必要<rt>ひつよう</rt></ruby>がありそうです。",
+   "zh": "工资在涨，确实是好消息。不过，生活是否变轻松，看来还要继续观察物价的走势。",
+   "en": "Rising pay is certainly good news. But whether life is getting easier will depend on how prices move from here.",
+   "t": [198.62, 206.72]
+  }
+ ]
+}

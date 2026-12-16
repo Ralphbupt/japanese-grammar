@@ -1,0 +1,114 @@
+{
+ "id": "ep058",
+ "lv": "N4-N3",
+ "date": "2026-07-10",
+ "title": "大型で非常に強い台風9号が沖縄・先島諸島に接近",
+ "zh": "强台风9号逼近冲绳先岛群岛",
+ "en": "Large, very strong Typhoon No. 9 nears Okinawa's Sakishima Islands",
+ "words": [
+  ["台風", "たいふう", "台风", "typhoon"],
+  ["大型", "おおがた", "大型", "large in scale"],
+  ["非常に", "ひじょうに", "非常；极其", "extremely; very"],
+  ["近づく", "ちかづく", "靠近；接近", "to approach; to come closer"],
+  ["接近", "せっきん", "接近；逼近", "close approach"],
+  ["見込み", "みこみ", "预计；预料", "expectation; forecast"],
+  ["気象庁", "きしょうちょう", "气象厅", "Japan Meteorological Agency"],
+  ["厳重に", "げんじゅうに", "严密地；严格地", "strictly; severely"],
+  ["警戒", "けいかい", "警戒；戒备", "caution; vigilance"],
+  ["呼びかける", "よびかける", "呼吁；号召", "to call on; to urge"],
+  ["最大風速", "さいだいふうそく", "最大风速", "maximum sustained wind speed"],
+  ["猛烈", "もうれつ", "猛烈；剧烈", "fierce; violent"],
+  ["壊れる", "こわれる", "损坏；坏掉", "to break; to be destroyed"],
+  ["おそれ", "おそれ", "有…之虞；危险", "risk; fear that something may happen"],
+  ["波", "なみ", "波浪；海浪", "wave"],
+  ["高潮", "たかしお", "风暴潮", "storm surge"],
+  ["土砂災害", "どしゃさいがい", "泥石流灾害；山体滑坡", "landslide; sediment disaster"],
+  ["氾濫", "はんらん", "泛滥；决堤", "flooding; overflow"],
+  ["欠航", "けっこう", "停航；停飞", "cancellation of a flight or ferry"],
+  ["影響", "えいきょう", "影响", "effect; impact"],
+  ["避難", "ひなん", "避难；疏散", "evacuation"],
+  ["丈夫", "じょうぶ", "结实；坚固", "sturdy; solidly built"],
+  ["建物", "たてもの", "建筑物；楼房", "building"],
+  ["危険", "きけん", "危险", "danger; dangerous"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>のニュースです。",
+   "zh": "这是一条关于台风的新闻。",
+   "en": "This is news about a typhoon.",
+   "t": [23.56, 26.8]
+  },
+  {
+   "ja": "<ruby>大型<rt>おおがた</rt></ruby>で<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>い<ruby>台風<rt>たいふう</rt></ruby>9<ruby>号<rt>ごう</rt></ruby>が、<ruby>沖縄<rt>おきなわ</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づいています。",
+   "zh": "大型且非常强的9号台风正在靠近冲绳。",
+   "en": "Typhoon No. 9, large and very strong, is approaching Okinawa.",
+   "t": [27.5, 35.13]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>は、11<ruby>日<rt>にち</rt></ruby>の<ruby>午前中<rt>ごぜんちゅう</rt></ruby>に、<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>先島諸島<rt>さきしましょとう</rt></ruby>にかなり<ruby>接近<rt>せっきん</rt></ruby>する<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "预计台风将于11日上午相当靠近冲绳的先岛诸岛。",
+   "en": "The typhoon is expected to come quite close to Okinawa's Sakishima Islands on the morning of the 11th.",
+   "t": [35.83, 46.2]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>宮古島<rt>みやこじま</rt></ruby>などの<ruby>地域<rt>ちいき</rt></ruby>に、<ruby>厳重<rt>げんじゅう</rt></ruby>に<ruby>警戒<rt>けいかい</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象厅呼吁宫古岛等地区严加戒备。",
+   "en": "The Japan Meteorological Agency is calling on areas such as Miyako Island to be on high alert.",
+   "t": [46.9, 56.02]
+  },
+  {
+   "ja": "11<ruby>日<rt>にち</rt></ruby>に<ruby>予想<rt>よそう</rt></ruby>される<ruby>最大<rt>さいだい</rt></ruby><ruby>風速<rt>ふうそく</rt></ruby>は45メートル、<ruby>最大<rt>さいだい</rt></ruby><ruby>瞬間<rt>しゅんかん</rt></ruby><ruby>風速<rt>ふうそく</rt></ruby>は60メートルです。",
+   "zh": "预计11日的最大风速为45米，最大瞬时风速为60米。",
+   "en": "The maximum wind speed expected on the 11th is 45 meters per second, and the maximum gust is 60 meters per second.",
+   "t": [56.72, 68.41]
+  },
+  {
+   "ja": "これは、<ruby>人<rt>ひと</rt></ruby>が<ruby>外<rt>そと</rt></ruby>で<ruby>立<rt>た</rt></ruby>っていられないほどの、<ruby>猛烈<rt>もうれつ</rt></ruby>な<ruby>風<rt>かぜ</rt></ruby>です。",
+   "zh": "这是让人无法在户外站立的猛烈的风。",
+   "en": "This is a violent wind, so strong that people cannot stay standing outside.",
+   "t": [69.11, 76.24]
+  },
+  {
+   "ja": "<ruby>先島諸島<rt>さきしましょとう</rt></ruby>では、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>が<ruby>壊<rt>こわ</rt></ruby>れるおそれもあります。",
+   "zh": "在先岛诸岛，部分房屋甚至有损坏的危险。",
+   "en": "On the Sakishima Islands, some houses may be destroyed.",
+   "t": [76.94, 83.68]
+  },
+  {
+   "ja": "<ruby>海<rt>うみ</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きく<ruby>荒<rt>あ</rt></ruby>れて、<ruby>高<rt>たか</rt></ruby>い<ruby>波<rt>なみ</rt></ruby>や<ruby>高潮<rt>たかしお</rt></ruby>にも<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "海面也大幅波涛汹涌，需要注意巨浪和风暴潮。",
+   "en": "The sea will also be very rough, so caution is needed for high waves and storm surges.",
+   "t": [84.38, 92.3]
+  },
+  {
+   "ja": "<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>き、<ruby>土砂<rt>どしゃ</rt></ruby><ruby>災害<rt>さいがい</rt></ruby>や<ruby>川<rt>かわ</rt></ruby>の<ruby>氾濫<rt>はんらん</rt></ruby>の<ruby>危険<rt>きけん</rt></ruby>もあります。",
+   "zh": "强降雨持续，也有泥石流灾害和河川泛滥的危险。",
+   "en": "Heavy rain will continue, and there is also a danger of landslides and flooding rivers.",
+   "t": [93, 100.58]
+  },
+  {
+   "ja": "<ruby>飛行機<rt>ひこうき</rt></ruby>や<ruby>船<rt>ふね</rt></ruby>が<ruby>欠航<rt>けっこう</rt></ruby>するなど、<ruby>交通<rt>こうつう</rt></ruby>への<ruby>影響<rt>えいきょう</rt></ruby>も<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "飞机和船只停航等，也对交通造成了影响。",
+   "en": "There are also effects on transportation, such as canceled flights and ferries.",
+   "t": [101.28, 108.77]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>早<rt>はや</rt></ruby>めに<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>へ<ruby>避難<rt>ひなん</rt></ruby>するよう<ruby>伝<rt>つた</rt></ruby>えています。",
+   "zh": "气象厅呼吁人们尽早前往安全的地方避难。",
+   "en": "The Japan Meteorological Agency is telling people to evacuate to a safe place early.",
+   "t": [109.47, 116.96]
+  },
+  {
+   "ja": "<ruby>危険<rt>きけん</rt></ruby>なので、<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>ないで、<ruby>丈夫<rt>じょうぶ</rt></ruby>な<ruby>建物<rt>たてもの</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごしてください。",
+   "zh": "因为危险，请不要外出，在结实的建筑物内度过。",
+   "en": "It is dangerous, so please do not go outside and stay inside a sturdy building.",
+   "t": [117.66, 125.82]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>はそのあと、<ruby>東<rt>ひがし</rt></ruby>シナ<ruby>海<rt>うみ</rt></ruby>を<ruby>進<rt>すす</rt></ruby>んで、<ruby>台湾<rt>たいわん</rt></ruby>に<ruby>向<rt>む</rt></ruby>かう<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "台风之后预计将经过东海，向台湾方向移动。",
+   "en": "After that, the typhoon is expected to move across the East China Sea toward Taiwan.",
+   "t": [126.52, 134.87]
+  }
+ ]
+}

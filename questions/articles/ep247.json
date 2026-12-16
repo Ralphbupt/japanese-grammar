@@ -1,0 +1,90 @@
+{
+ "id": "ep247",
+ "lv": "N5-N4",
+ "date": "2026-10-27",
+ "title": "東京国際映画祭が開幕、大雨のレッドカーペット",
+ "zh": "东京国际电影节开幕 红毯遭遇大雨",
+ "en": "Tokyo International Film Festival opens with a rainy red carpet",
+ "words": [
+  ["映画祭", "えいがさい", "电影节", "film festival"],
+  ["始まる", "はじまる", "开始", "to start, to begin"],
+  ["大きい", "おおきい", "大的", "big"],
+  ["39回目", "さんじゅうきゅうかいめ", "第39届", "the 39th time"],
+  ["開く", "ひらく", "举办，打开", "to hold (an event), to open"],
+  ["映画館", "えいがかん", "电影院", "movie theater"],
+  ["見られる", "みられる", "能看到", "can see, can watch"],
+  ["最初", "さいしょ", "最初，第一个", "the first, the beginning"],
+  ["夕方", "ゆうがた", "傍晚", "early evening"],
+  ["外国", "がいこく", "外国", "foreign country, abroad"],
+  ["俳優", "はいゆう", "演员", "actor, actress"],
+  ["監督", "かんとく", "导演", "(film) director"],
+  ["強い", "つよい", "强的，大的（雨）", "strong, heavy (rain)"],
+  ["恵みの雨", "めぐみのあめ", "及时雨，恩惠之雨", "blessing rain, welcome rain"],
+  ["上映", "じょうえい", "上映", "screening (of a film)"],
+  ["有名", "ゆうめい", "有名", "famous"],
+  ["歌", "うた", "歌", "song"],
+  ["作る", "つくる", "制作，创作", "to make, to create"]
+ ],
+ "s": [
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>で「<ruby>東京国際<rt>とうきょうこくさい</rt></ruby><ruby>映画祭<rt>えいがさい</rt></ruby>」が<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "10月26日，“东京国际电影节”在东京开幕了。",
+   "en": "On October 26, the \"Tokyo International Film Festival\" began in Tokyo.",
+   "t": [17.42, 26.08]
+  },
+  {
+   "ja": "この<ruby>映画祭<rt>えいがさい</rt></ruby>は、アジアでいちばん<ruby>大<rt>おお</rt></ruby>きい<ruby>映画祭<rt>えいがさい</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "这个电影节是亚洲最大的电影节之一。",
+   "en": "This film festival is one of the largest film festivals in Asia.",
+   "t": [26.78, 34.15]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>で39<ruby>回目<rt>かいめ</rt></ruby>で、11<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>まで<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "今年是第39届，将举办到11月4日。",
+   "en": "This year is the 39th edition, and it will be held until November 4.",
+   "t": [34.85, 42.17]
+  },
+  {
+   "ja": "<ruby>日比谷<rt>ひびや</rt></ruby>や<ruby>銀座<rt>ぎんざ</rt></ruby>などの<ruby>映画館<rt>えいがかん</rt></ruby>で、204<ruby>本<rt>ほん</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>が<ruby>見<rt>み</rt></ruby>られます。",
+   "zh": "在日比谷、银座等地的电影院，可以看到204部电影。",
+   "en": "204 films can be seen at movie theaters in Hibiya, Ginza, and other areas.",
+   "t": [42.87, 50.4]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>、レッドカーペットのイベントがありました。",
+   "zh": "第一天傍晚，举行了红毯活动。",
+   "en": "On the evening of the first day, there was a red carpet event.",
+   "t": [51.1, 57.75]
+  },
+  {
+   "ja": "<ruby>国内<rt>こくない</rt></ruby>や<ruby>外国<rt>がいこく</rt></ruby>から、およそ270<ruby>人<rt>にん</rt></ruby>の<ruby>俳優<rt>はいゆう</rt></ruby>や<ruby>監督<rt>かんとく</rt></ruby>が<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "来自国内外的约270名演员和导演到场。",
+   "en": "About 270 actors and directors came from Japan and abroad.",
+   "t": [58.45, 67.02]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>は、<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っていました。",
+   "zh": "这一天下着大雨。",
+   "en": "It was raining heavily that day.",
+   "t": [67.72, 72.57]
+  },
+  {
+   "ja": "<ruby>俳優<rt>はいゆう</rt></ruby>の<ruby>中島<rt>なかじま</rt></ruby><ruby>健人<rt>けんと</rt></ruby>さんは、「<ruby>映画<rt>えいが</rt></ruby>にとっては<ruby>恵<rt>めぐ</rt></ruby>みの<ruby>雨<rt>あめ</rt></ruby>です」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "演员中岛健人说：“对电影来说，这是恩惠之雨。”",
+   "en": "Actor Kento Nakajima said, \"For movies, this is a blessed rain.\"",
+   "t": [73.27, 82.12]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>に<ruby>上映<rt>じょうえい</rt></ruby>される<ruby>映画<rt>えいが</rt></ruby>は、「スキヤキ　<ruby>上<rt>うえ</rt></ruby>を<ruby>向<rt>む</rt></ruby>いて<ruby>歩<rt>ある</rt></ruby>こう」です。",
+   "zh": "最先上映的电影是《SUKIYAKI 昂首向前走》。",
+   "en": "The first film to be screened is \"Sukiyaki: Ue o Muite Aruko.\"",
+   "t": [82.82, 89.93]
+  },
+  {
+   "ja": "<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>歌<rt>うた</rt></ruby>「<ruby>上<rt>うえ</rt></ruby>を<ruby>向<rt>む</rt></ruby>いて<ruby>歩<rt>ある</rt></ruby>こう」を<ruby>作<rt>つく</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>たちの<ruby>話<rt>はなし</rt></ruby>です。",
+   "zh": "这是关于创作名曲《昂首向前走》的人们的故事。",
+   "en": "It is the story of the people who created the famous song \"Ue o Muite Aruko.\"",
+   "t": [90.63, 97.66]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "ep189",
+ "lv": "N5-N4",
+ "date": "2026-09-28",
+ "title": "昭和記念公園で400万本のコスモスが見ごろ",
+ "zh": "昭和纪念公园400万株波斯菊迎来最佳观赏期",
+ "en": "4 million cosmos flowers in full bloom at Showa Kinen Park",
+ "words": [
+  ["公園", "こうえん", "公园", "park"],
+  ["秋", "あき", "秋天", "autumn"],
+  ["花", "はな", "花", "flower"],
+  ["桜", "さくら", "樱花", "cherry blossom"],
+  ["丘", "おか", "小山丘", "hill"],
+  ["黄色い", "きいろい", "黄色的", "yellow"],
+  ["見ごろ", "みごろ", "最佳观赏期", "best time to see"],
+  ["名前", "なまえ", "名字", "name"],
+  ["明るい", "あかるい", "明亮的", "bright"],
+  ["全体", "ぜんたい", "整体", "the whole"],
+  ["写真", "しゃしん", "照片", "photo"],
+  ["撮る", "とる", "拍（照）", "to take (a photo)"],
+  ["花畑", "はなばたけ", "花田", "flower field"],
+  ["白", "しろ", "白色", "white"],
+  ["約", "やく", "大约", "approximately"],
+  ["種類", "しゅるい", "种类", "kind, type"],
+  ["咲く", "さく", "开花", "to bloom"],
+  ["続く", "つづく", "持续", "to continue"],
+  ["日曜日", "にちようび", "星期天", "Sunday"],
+  ["見る", "みる", "看", "to see"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>立川市<rt>たちかわし</rt></ruby>にある「<ruby>国営<rt>こくえい</rt></ruby><ruby>昭和記念公園<rt>しょうわきねんこうえん</rt></ruby>」で、「コスモスまつり」が<ruby>開<rt>ひら</rt></ruby>かれています。",
+   "zh": "位于东京立川市的\"国营昭和纪念公园\"正在举办\"波斯菊节\"。",
+   "en": "The Cosmos Festival is being held at Showa Kinen Park, a national government park in Tachikawa, Tokyo.",
+   "t": [20.97, 30.86]
+  },
+  {
+   "ja": "コスモスは、<ruby>秋<rt>あき</rt></ruby>の<ruby>花<rt>はな</rt></ruby>です。「<ruby>秋<rt>あき</rt></ruby>の<ruby>桜<rt>さくら</rt></ruby>」とも<ruby>言<rt>い</rt></ruby>います。",
+   "zh": "波斯菊是秋天的花，也被称为\"秋天的樱花\"。",
+   "en": "Cosmos are autumn flowers. They are also called \"autumn cherry blossoms.\"",
+   "t": [31.56, 39.24]
+  },
+  {
+   "ja": "<ruby>公園<rt>こうえん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の「<ruby>花<rt>はな</rt></ruby>の<ruby>丘<rt>おか</rt></ruby>」で、400<ruby>万<rt>まん</rt></ruby><ruby>本<rt>ほん</rt></ruby>の<ruby>黄色<rt>きいろ</rt></ruby>いコスモスが、<ruby>今<rt>いま</rt></ruby>、<ruby>見<rt>み</rt></ruby>ごろです。",
+   "zh": "公园里的\"花之丘\"上，400万株黄色波斯菊现在正值最佳观赏期。",
+   "en": "At the \"Flower Hill\" in the park, 4 million yellow cosmos are now at their best.",
+   "t": [39.94, 49.54]
+  },
+  {
+   "ja": "<ruby>花<rt>はな</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は、「レモンブライト」です。レモンのような、<ruby>明<rt>あか</rt></ruby>るい<ruby>黄色<rt>きいろ</rt></ruby>です。",
+   "zh": "这种花的名字叫\"柠檬亮黄\"，是像柠檬一样明亮的黄色。",
+   "en": "The flower's name is \"Lemon Bright.\" It is a bright yellow, like a lemon.",
+   "t": [50.24, 59.21]
+  },
+  {
+   "ja": "<ruby>丘<rt>おか</rt></ruby>の<ruby>全体<rt>ぜんたい</rt></ruby>が<ruby>黄色<rt>きいろ</rt></ruby>になって、とてもきれいです。<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>がたくさんいます。",
+   "zh": "整个山丘变成一片金黄，非常漂亮。很多人在拍照。",
+   "en": "The whole hill has turned yellow and is very beautiful. Many people are taking photos.",
+   "t": [59.91, 69.94]
+  },
+  {
+   "ja": "ほかの<ruby>花畑<rt>はなばたけ</rt></ruby>では、ピンクや<ruby>白<rt>しろ</rt></ruby>のコスモスも<ruby>見<rt>み</rt></ruby>ることができます。<ruby>約<rt>やく</rt></ruby>20<ruby>種類<rt>しゅるい</rt></ruby>の<ruby>花<rt>はな</rt></ruby>があります。",
+   "zh": "在其他花田里，还可以看到粉色和白色的波斯菊，大约有20个品种。",
+   "en": "In other flower fields, you can also see pink and white cosmos. There are about 20 varieties of flowers.",
+   "t": [70.64, 82.09]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>には、「センセーション」というピンクのコスモスも<ruby>咲<rt>さ</rt></ruby>きます。",
+   "zh": "到了10月，名为\"Sensation\"的粉色波斯菊也会开放。",
+   "en": "In October, a pink cosmos called \"Sensation\" will also bloom.",
+   "t": [82.79, 90.16]
+  },
+  {
+   "ja": "コスモスまつりは、10<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "波斯菊节将持续到10月25日星期天。",
+   "en": "The Cosmos Festival continues until Sunday, October 25.",
+   "t": [90.86, 98.3]
+  },
+  {
+   "ja": "<ruby>秋<rt>あき</rt></ruby>の<ruby>一日<rt>いちにち</rt></ruby>、<ruby>公園<rt>こうえん</rt></ruby>にコスモスを<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>きませんか。",
+   "zh": "在秋天的一天，要不要去公园看看波斯菊呢？",
+   "en": "Why not go to the park to see the cosmos on an autumn day?",
+   "t": [99, 105.48]
+  }
+ ]
+}

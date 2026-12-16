@@ -1,0 +1,112 @@
+{
+ "id": "ep144",
+ "lv": "N4-N3",
+ "date": "2026-08-27",
+ "title": "水玉の芸術家・草間彌生さん死去",
+ "zh": "波点艺术家草间弥生去世",
+ "en": "Polka-dot artist Yayoi Kusama dies",
+ "words": [
+  ["芸術家", "げいじゅつか", "艺术家", "artist"],
+  ["水玉", "みずたま", "圆点花纹；波点", "polka dots"],
+  ["亡くなる", "なくなる", "去世", "to pass away"],
+  ["死因", "しいん", "死因", "cause of death"],
+  ["幻覚", "げんかく", "幻觉", "hallucination"],
+  ["描く", "えがく", "画；描绘", "to draw; to paint"],
+  ["渡る", "わたる", "远赴（国外）", "to go over to (a country)"],
+  ["前衛", "ぜんえい", "前卫", "avant-garde"],
+  ["彫刻", "ちょうこく", "雕塑", "sculpture"],
+  ["幅広い", "はばひろい", "广泛的", "wide-ranging"],
+  ["個展", "こてん", "个人展览", "solo exhibition"],
+  ["代表作", "だいひょうさく", "代表作", "representative work; signature work"],
+  ["観光名所", "かんこうめいしょ", "旅游名胜", "tourist attraction"],
+  ["展覧会", "てんらんかい", "展览会", "exhibition"],
+  ["行列", "ぎょうれつ", "长队", "line; queue"],
+  ["手放す", "てばなす", "放开；放下", "to let go of"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>水玉<rt>みずたま</rt></ruby>の<ruby>絵<rt>え</rt></ruby>やかぼちゃの<ruby>作品<rt>さくひん</rt></ruby>で<ruby>世界的<rt>せかいてき</rt></ruby>に<ruby>知<rt>し</rt></ruby>られる<ruby>芸術家<rt>げいじゅつか</rt></ruby>の<ruby>草間<rt>くさま</rt></ruby><ruby>彌生<rt>やよい</rt></ruby>さんが、<ruby>今月<rt>こんげつ</rt></ruby>14<ruby>日<rt>にち</rt></ruby>、<ruby>東京都内<rt>とうきょうとない</rt></ruby>の<ruby>病院<rt>びょういん</rt></ruby>で<ruby>亡<rt>な</rt></ruby>くなりました。97<ruby>歳<rt>さい</rt></ruby>でした。",
+   "zh": "以圆点画和南瓜作品闻名世界的艺术家草间弥生，本月14日在东京都内的医院去世，享年97岁。",
+   "en": "Yayoi Kusama, the artist known worldwide for her polka-dot paintings and pumpkin works, died on the 14th of this month at a hospital in Tokyo. She was 97.",
+   "t": [21.74, 39.3]
+  },
+  {
+   "ja": "<ruby>草間<rt>くさま</rt></ruby>さんの<ruby>公式<rt>こうしき</rt></ruby>サイトが27<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。<ruby>死因<rt>しいん</rt></ruby>は<ruby>多<rt>た</rt></ruby><ruby>臓器<rt>ぞうき</rt></ruby><ruby>不全<rt>ふぜん</rt></ruby>だったということです。",
+   "zh": "草间女士的官方网站27日发布了消息。据称死因是多器官衰竭。",
+   "en": "Kusama's official website announced this on the 27th. The cause of death was multiple organ failure.",
+   "t": [40, 51.57]
+  },
+  {
+   "ja": "<ruby>草間<rt>くさま</rt></ruby>さんは<ruby>長野県<rt>ながのけん</rt></ruby><ruby>松本市<rt>まつもとし</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれました。<ruby>子<rt>こ</rt></ruby>どものころから、<ruby>水玉<rt>みずたま</rt></ruby>や<ruby>網<rt>あみ</rt></ruby>の<ruby>目<rt>め</rt></ruby>が<ruby>見<rt>み</rt></ruby>える<ruby>幻覚<rt>げんかく</rt></ruby>があり、その<ruby>不思議<rt>ふしぎ</rt></ruby>な<ruby>世界<rt>せかい</rt></ruby>を<ruby>絵<rt>え</rt></ruby>に<ruby>描<rt>えが</rt></ruby>き<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "草间女士出生于长野县松本市。从小就有能看见圆点和网眼的幻觉，并开始把那个不可思议的世界画下来。",
+   "en": "Kusama was born in Matsumoto City, Nagano Prefecture. Since childhood, she had hallucinations in which she saw polka dots and nets, and she began painting that mysterious world.",
+   "t": [52.27, 68.16]
+  },
+  {
+   "ja": "1957<ruby>年<rt>ねん</rt></ruby>にアメリカに<ruby>渡<rt>わた</rt></ruby>り、ニューヨークを<ruby>中心<rt>ちゅうしん</rt></ruby>に、<ruby>前衛<rt>ぜんえい</rt></ruby><ruby>芸術家<rt>げいじゅつか</rt></ruby>として<ruby>活動<rt>かつどう</rt></ruby>しました。",
+   "zh": "1957年她远赴美国，以纽约为中心作为前卫艺术家开展活动。",
+   "en": "In 1957, she moved to the United States and worked as an avant-garde artist, mainly in New York.",
+   "t": [68.86, 80.21]
+  },
+  {
+   "ja": "<ruby>大<rt>おお</rt></ruby>きなキャンバスに<ruby>網<rt>あみ</rt></ruby>の<ruby>目<rt>め</rt></ruby>を<ruby>描<rt>えが</rt></ruby>いた<ruby>作品<rt>さくひん</rt></ruby>や、<ruby>水玉<rt>みずたま</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ったパフォーマンスで、<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めました。",
+   "zh": "她凭借在大画布上描绘网眼的作品和运用圆点的行为艺术，受到了广泛关注。",
+   "en": "She drew attention with works of nets painted on large canvases and with performances using polka dots.",
+   "t": [80.91, 91.78]
+  },
+  {
+   "ja": "1973<ruby>年<rt>ねん</rt></ruby>に<ruby>日本<rt>にほん</rt></ruby>に<ruby>帰国<rt>きこく</rt></ruby>した<ruby>後<rt>あと</rt></ruby>も、<ruby>絵画<rt>かいが</rt></ruby>や<ruby>彫刻<rt>ちょうこく</rt></ruby>、<ruby>小説<rt>しょうせつ</rt></ruby>など、<ruby>幅広<rt>はばひろ</rt></ruby>い<ruby>分野<rt>ぶんや</rt></ruby>で<ruby>作品<rt>さくひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>り<ruby>続<rt>つづ</rt></ruby>けました。",
+   "zh": "1973年回到日本后，她仍在绘画、雕塑、小说等广泛领域持续创作。",
+   "en": "After returning to Japan in 1973, she continued to create works in a wide range of fields, including painting, sculpture, and novels.",
+   "t": [92.48, 106.5]
+  },
+  {
+   "ja": "1993<ruby>年<rt>ねん</rt></ruby>には、<ruby>世界的<rt>せかいてき</rt></ruby>な<ruby>美術展<rt>びじゅつてん</rt></ruby>「ベネチア・ビエンナーレ」に<ruby>日本<rt>にほん</rt></ruby>の<ruby>代表<rt>だいひょう</rt></ruby>として<ruby>参加<rt>さんか</rt></ruby>しました。",
+   "zh": "1993年，她作为日本代表参加了世界性美术展「威尼斯双年展」。",
+   "en": "In 1993, she took part in the world-famous art exhibition, the \"Venice Biennale,\" as Japan's representative.",
+   "t": [107.2, 119.85]
+  },
+  {
+   "ja": "1998<ruby>年<rt>ねん</rt></ruby>にはニューヨーク<ruby>近代美術<rt>きんだいびじゅつ</rt></ruby><ruby>館<rt>かん</rt></ruby>で<ruby>個展<rt>こてん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>き、<ruby>世界<rt>せかい</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>人気<rt>にんき</rt></ruby>のある<ruby>芸術家<rt>げいじゅつか</rt></ruby>の<ruby>一人<rt>ひとり</rt></ruby>になりました。",
+   "zh": "1998年她在纽约现代艺术博物馆举办个展，成为世界上最受欢迎的艺术家之一。",
+   "en": "In 1998, she held a solo exhibition at the Museum of Modern Art in New York, and she became one of the most popular artists in the world.",
+   "t": [120.55, 133.89]
+  },
+  {
+   "ja": "<ruby>黄色<rt>きいろ</rt></ruby>いかぼちゃに<ruby>黒<rt>くろ</rt></ruby>い<ruby>水玉<rt>みずたま</rt></ruby>を<ruby>描<rt>えが</rt></ruby>いた<ruby>彫刻<rt>ちょうこく</rt></ruby>は、<ruby>草間<rt>くさま</rt></ruby>さんの<ruby>代表作<rt>だいひょうさく</rt></ruby>として<ruby>特<rt>とく</rt></ruby>に<ruby>有名<rt>ゆうめい</rt></ruby>です。",
+   "zh": "在黄色南瓜上画黑色圆点的雕塑，作为草间女士的代表作尤为有名。",
+   "en": "Her sculptures of yellow pumpkins painted with black polka dots are especially famous as her signature works.",
+   "t": [134.59, 144.89]
+  },
+  {
+   "ja": "<ruby>香川県<rt>かがわけん</rt></ruby>の<ruby>直島<rt>なおしま</rt></ruby>にあるかぼちゃの<ruby>作品<rt>さくひん</rt></ruby>は、<ruby>海外<rt>かいがい</rt></ruby>からも<ruby>多<rt>おお</rt></ruby>くのファンが<ruby>訪<rt>おとず</rt></ruby>れる<ruby>観光名所<rt>かんこうめいしょ</rt></ruby>になっています。",
+   "zh": "位于香川县直岛的南瓜作品，已成为吸引众多海外粉丝到访的旅游名胜。",
+   "en": "Her pumpkin work on Naoshima in Kagawa Prefecture has become a tourist attraction visited by many fans from overseas as well.",
+   "t": [145.59, 156.75]
+  },
+  {
+   "ja": "<ruby>草間<rt>くさま</rt></ruby>さんの<ruby>展覧会<rt>てんらんかい</rt></ruby>は<ruby>世界各地<rt>せかいかくち</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれ、<ruby>会場<rt>かいじょう</rt></ruby>に<ruby>長<rt>なが</rt></ruby>い<ruby>行列<rt>ぎょうれつ</rt></ruby>ができるほどの<ruby>人気<rt>にんき</rt></ruby>でした。",
+   "zh": "草间女士的展览在世界各地举办，人气之高甚至会场外排起长队。",
+   "en": "Kusama's exhibitions were held around the world and were so popular that long lines formed at the venues.",
+   "t": [157.45, 167.67]
+  },
+  {
+   "ja": "<ruby>公式<rt>こうしき</rt></ruby>サイトによると、<ruby>草間<rt>くさま</rt></ruby>さんは<ruby>亡<rt>な</rt></ruby>くなる<ruby>直前<rt>ちょくぜん</rt></ruby>まで<ruby>絵筆<rt>えふで</rt></ruby>を<ruby>手放<rt>てばな</rt></ruby>さず、<ruby>作品<rt>さくひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>り<ruby>続<rt>つづ</rt></ruby>けていたということです。",
+   "zh": "据官方网站称，草间女士直到去世前都没有放下画笔，一直在坚持创作。",
+   "en": "According to the official website, Kusama never put down her paintbrush and continued to create works until just before her death.",
+   "t": [168.37, 180.44]
+  },
+  {
+   "ja": "<ruby>草間<rt>くさま</rt></ruby>さんが<ruby>亡<rt>な</rt></ruby>くなったニュースは<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>伝<rt>つた</rt></ruby>えられ、<ruby>多<rt>おお</rt></ruby>くのファンや<ruby>美術館<rt>びじゅつかん</rt></ruby>が<ruby>悲<rt>かな</rt></ruby>しみの<ruby>声<rt>こえ</rt></ruby>を<ruby>寄<rt>よ</rt></ruby>せています。",
+   "zh": "草间女士去世的消息传遍世界，众多粉丝和美术馆纷纷表达哀悼。",
+   "en": "The news of Kusama's death was reported around the world, and many fans and museums have expressed their sorrow.",
+   "t": [181.14, 192.35]
+  },
+  {
+   "ja": "<ruby>草間<rt>くさま</rt></ruby>さんが<ruby>残<rt>のこ</rt></ruby>したたくさんの<ruby>作品<rt>さくひん</rt></ruby>は、これからも<ruby>世界中<rt>せかいじゅう</rt></ruby>の<ruby>美術館<rt>びじゅつかん</rt></ruby>で<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "草间女士留下的众多作品，今后仍能在世界各地的美术馆看到。",
+   "en": "The many works Kusama left behind can continue to be seen at museums around the world.",
+   "t": [193.05, 202.82]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "ep001",
+ "lv": "N5-N4",
+ "date": "2026-05-24",
+ "title": "日本に来る外国人が3000万人を超えた",
+ "zh": "访日外国游客突破3000万人次",
+ "en": "Foreign visitors to Japan top 30 million",
+ "words": [
+  ["去年", "きょねん", "去年", "last year"],
+  ["外国人", "がいこくじん", "外国人", "foreigner"],
+  ["超えました", "こえました", "超过了", "exceeded, passed"],
+  ["一番多い", "いちばんおおい", "最多的", "the most"],
+  ["次", "つぎ", "其次", "next"],
+  ["人気がある", "にんきがある", "受欢迎的", "popular"],
+  ["場所", "ばしょ", "地方", "place"],
+  ["最近", "さいきん", "最近", "recently"],
+  ["増えています", "ふえています", "正在增加", "is increasing"],
+  ["たくさん", "たくさん", "很多", "a lot, many"],
+  ["値段", "ねだん", "价格", "price"],
+  ["分からない", "わからない", "不明白", "don't understand"],
+  ["困る", "こまる", "为难、困扰", "to be in trouble"],
+  ["案内", "あんない", "指南、引导", "guide, information"],
+  ["もっと", "もっと", "更多", "more, even more"],
+  ["来てほしい", "きてほしい", "希望（别人）来", "want (someone) to come"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>た<ruby>外国人<rt>がいこくじん</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が3000<ruby>万人<rt>まんにん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "去年，来日本的外国人数量超过了3000万人。",
+   "en": "Last year, the number of foreigners who came to Japan exceeded 30 million.",
+   "t": [20.03, 27.56]
+  },
+  {
+   "ja": "<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>い<ruby>国<rt>くに</rt></ruby>は<ruby>中国<rt>ちゅうごく</rt></ruby>です。<ruby>次<rt>つぎ</rt></ruby>は<ruby>韓国<rt>かんこく</rt></ruby>、そしてアメリカです。",
+   "zh": "最多的国家是中国，其次是韩国，然后是美国。",
+   "en": "The country with the most is China. Next is South Korea, and then the United States.",
+   "t": [28.26, 37.38]
+  },
+  {
+   "ja": "<ruby>外国人<rt>がいこくじん</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>がある<ruby>場所<rt>ばしょ</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>、<ruby>大阪<rt>おおさか</rt></ruby>、<ruby>京都<rt>きょうと</rt></ruby>です。",
+   "zh": "受外国人欢迎的地方是东京、大阪和京都。",
+   "en": "The places popular with foreigners are Tokyo, Osaka, and Kyoto.",
+   "t": [38.08, 45.84]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>は、<ruby>北海道<rt>ほっかいどう</rt></ruby>や<ruby>沖縄<rt>おきなわ</rt></ruby>に<ruby>行<rt>い</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>も<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "最近，去北海道和冲绳的人也在增加。",
+   "en": "Recently, the number of people going to Hokkaido and Okinawa is also increasing.",
+   "t": [46.54, 53.5]
+  },
+  {
+   "ja": "<ruby>外国人<rt>がいこくじん</rt></ruby>がたくさん<ruby>来<rt>く</rt></ruby>るので、ホテルの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなっています。",
+   "zh": "因为来的外国人很多，酒店的价格越来越高。",
+   "en": "Because so many foreigners are coming, hotel prices are rising.",
+   "t": [54.2, 61.4]
+  },
+  {
+   "ja": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からなくて<ruby>困<rt>こま</rt></ruby>る<ruby>外国人<rt>がいこくじん</rt></ruby>もいます。<ruby>駅<rt>えき</rt></ruby>やレストランで、<ruby>英語<rt>えいご</rt></ruby>のメニューや<ruby>案内<rt>あんない</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "也有外国人因为不懂日语而感到困扰。车站和餐厅里的英文菜单和指引正在增加。",
+   "en": "Some foreigners have trouble because they don't understand Japanese. At stations and restaurants, English menus and signs are increasing.",
+   "t": [62.1, 74.22]
+  },
+  {
+   "ja": "<ruby>日本政府<rt>にほんせいふ</rt></ruby>は、「もっと<ruby>多<rt>おお</rt></ruby>くの<ruby>外国人<rt>がいこくじん</rt></ruby>に<ruby>来<rt>き</rt></ruby>てほしい」と<ruby>言<rt>い</rt></ruby>っています。",
+   "zh": "日本政府表示：“希望更多的外国人来日本。”",
+   "en": "The Japanese government says, \"We want even more foreigners to come.\"",
+   "t": [74.92, 82.76]
+  }
+ ]
+}

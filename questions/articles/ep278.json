@@ -1,0 +1,102 @@
+{
+ "id": "ep278",
+ "lv": "N4-N3",
+ "date": "2026-11-11",
+ "title": "小田急の新型ロマンスカー、直径1.8メートルの丸い窓",
+ "zh": "小田急新型浪漫特快亮相，车内设直径1.8米圆窗",
+ "en": "Odakyu's new Romancecar to feature a giant round window",
+ "words": [
+  ["結ぶ", "むすぶ", "连接，系", "to link; to connect"],
+  ["しずく", "しずく", "水滴，滴", "drop (of water)"],
+  ["特徴", "とくちょう", "特征，特点", "feature; characteristic"],
+  ["景色", "けしき", "风景，景色", "scenery; view"],
+  ["幅", "はば", "宽度，幅度", "width"],
+  ["目指す", "めざす", "以……为目标", "to aim for"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>小田急<rt>おだきゅう</rt></ruby><ruby>電鉄<rt>でんてつ</rt></ruby>は、<ruby>新<rt>あたら</rt></ruby>しいロマンスカーのデザインと、<ruby>車内<rt>しゃない</rt></ruby>の<ruby>座席<rt>ざせき</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "小田急电铁公布了新型浪漫特快的设计和车内座位。",
+   "en": "Odakyu Electric Railway announced the design and the seats of its new Romancecar.",
+   "t": [14.72, 24.11]
+  },
+  {
+   "ja": "ロマンスカーは、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>新宿<rt>しんじゅく</rt></ruby>と、<ruby>温泉<rt>おんせん</rt></ruby>で<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>箱根<rt>はこね</rt></ruby>などを<ruby>結<rt>むす</rt></ruby>ぶ<ruby>特急<rt>とっきゅう</rt></ruby>です。",
+   "zh": "浪漫特快是连接东京新宿和以温泉闻名的箱根等地的特快列车。",
+   "en": "The Romancecar is a limited express that links Shinjuku in Tokyo with places such as Hakone, famous for its hot springs.",
+   "t": [24.81, 33.98]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいロマンスカーは「80000<ruby>形<rt>がた</rt></ruby>」という<ruby>車両<rt>しゃりょう</rt></ruby>で、2029<ruby>年<rt>ねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>に<ruby>走<rt>はし</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "新型浪漫特快是名为“80000型”的车辆，预计于2029年3月开始运行。",
+   "en": "The new Romancecar is a train model called the \"80000 series,\" and it is scheduled to start running in March 2029.",
+   "t": [34.68, 46.41]
+  },
+  {
+   "ja": "デザインのテーマは「<ruby>水<rt>みず</rt></ruby>」です。",
+   "zh": "设计主题是“水”。",
+   "en": "The theme of the design is \"water.\"",
+   "t": [47.11, 51.36]
+  },
+  {
+   "ja": "<ruby>光<rt>ひか</rt></ruby>る<ruby>水<rt>みず</rt></ruby>の<ruby>表面<rt>ひょうめん</rt></ruby>や、<ruby>水<rt>みず</rt></ruby>のしずくをイメージして、<ruby>明<rt>あか</rt></ruby>るい<ruby>青緑<rt>あおみどり</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>っています。",
+   "zh": "以闪闪发光的水面和水滴为意象，采用了明亮的蓝绿色。",
+   "en": "Inspired by the shining surface of water and water drops, it uses a bright blue-green color.",
+   "t": [52.06, 61.88]
+  },
+  {
+   "ja": "いちばんの<ruby>特徴<rt>とくちょう</rt></ruby>は、4<ruby>号車<rt>ごうしゃ</rt></ruby>にある、<ruby>直径<rt>ちょっけい</rt></ruby>およそ1.8メートルの<ruby>丸<rt>まる</rt></ruby>い<ruby>窓<rt>まど</rt></ruby>です。",
+   "zh": "最大的特点是4号车厢里一扇直径约1.8米的圆形窗户。",
+   "en": "Its biggest feature is a round window about 1.8 meters across in car No. 4.",
+   "t": [62.58, 72.01]
+  },
+  {
+   "ja": "この<ruby>大<rt>おお</rt></ruby>きな<ruby>窓<rt>まど</rt></ruby>は、<ruby>天井<rt>てんじょう</rt></ruby>から<ruby>足元<rt>あしもと</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くまで<ruby>広<rt>ひろ</rt></ruby>がっていて、<ruby>外<rt>そと</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しむことができます。",
+   "zh": "这扇大窗户从天花板一直延伸到脚边附近，可以欣赏外面的风景。",
+   "en": "This big window stretches from the ceiling to near your feet, so you can enjoy the scenery outside.",
+   "t": [72.71, 83.77]
+  },
+  {
+   "ja": "<ruby>窓<rt>まど</rt></ruby>に<ruby>沿<rt>そ</rt></ruby>って、4<ruby>人<rt>にん</rt></ruby>で<ruby>座<rt>すわ</rt></ruby>れる<ruby>席<rt>せき</rt></ruby>が<ruby>二<rt>ふた</rt></ruby>つ<ruby>作<rt>つく</rt></ruby>られます。",
+   "zh": "沿着窗户，将设置两个可供4人乘坐的座位区。",
+   "en": "Along the window, there will be two areas of seats where four people can sit together.",
+   "t": [84.47, 90.98]
+  },
+  {
+   "ja": "1<ruby>号車<rt>ごうしゃ</rt></ruby>と7<ruby>号車<rt>ごうしゃ</rt></ruby>には、ロマンスカーで<ruby>人気<rt>にんき</rt></ruby>の、<ruby>前<rt>まえ</rt></ruby>の<ruby>景色<rt>けしき</rt></ruby>が<ruby>見<rt>み</rt></ruby>える「<ruby>展望席<rt>てんぼうせき</rt></ruby>」が、それぞれ16<ruby>席<rt>せき</rt></ruby>あります。",
+   "zh": "1号车厢和7号车厢各有16个浪漫特快很受欢迎的、能看到前方风景的“展望席”。",
+   "en": "Cars No. 1 and No. 7 each have 16 \"observation seats,\" a popular Romancecar feature from which you can see the view ahead.",
+   "t": [91.68, 103.89]
+  },
+  {
+   "ja": "<ruby>前<rt>まえ</rt></ruby>の<ruby>窓<rt>まど</rt></ruby>は<ruby>今<rt>いま</rt></ruby>までより<ruby>広<rt>ひろ</rt></ruby>くなり、<ruby>後<rt>うし</rt></ruby>ろの<ruby>席<rt>せき</rt></ruby>からも<ruby>景色<rt>けしき</rt></ruby>が<ruby>見<rt>み</rt></ruby>やすくなります。",
+   "zh": "前窗比以前更宽，从后排座位也更容易看到风景。",
+   "en": "The front window will be wider than before, making the view easier to see from the back seats too.",
+   "t": [104.59, 113.11]
+  },
+  {
+   "ja": "また、1<ruby>号車<rt>ごうしゃ</rt></ruby>と7<ruby>号車<rt>ごうしゃ</rt></ruby>には、<ruby>座席<rt>ざせき</rt></ruby>の<ruby>幅<rt>はば</rt></ruby>がおよそ60センチの「ゆったりシート」も<ruby>作<rt>つく</rt></ruby>られます。",
+   "zh": "另外，1号车厢和7号车厢还将设置座位宽约60厘米的“宽松座椅”。",
+   "en": "Cars No. 1 and No. 7 will also have \"roomy seats\" about 60 centimeters wide.",
+   "t": [113.81, 125.31]
+  },
+  {
+   "ja": "<ruby>小田急<rt>おだきゅう</rt></ruby>によると、<ruby>日本<rt>にほん</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>最<rt>もっと</rt></ruby>も<ruby>広<rt>ひろ</rt></ruby>い<ruby>席<rt>せき</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つだということです。",
+   "zh": "据小田急介绍，这是日本列车中最宽的座位之一。",
+   "en": "According to Odakyu, they are among the widest seats on any train in Japan.",
+   "t": [126.01, 135.22]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいロマンスカーは、7<ruby>両<rt>りょう</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>を3<ruby>本<rt>ぼん</rt></ruby>、<ruby>全部<rt>ぜんぶ</rt></ruby>で21<ruby>両<rt>りょう</rt></ruby><ruby>作<rt>つく</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "新型浪漫特快计划制造3列7节编组的列车，共21节车厢。",
+   "en": "Odakyu plans to build three seven-car trains, 21 cars in total.",
+   "t": [135.92, 145.6]
+  },
+  {
+   "ja": "<ruby>小田急<rt>おだきゅう</rt></ruby>は、<ruby>乗<rt>の</rt></ruby>るたびに<ruby>新<rt>あたら</rt></ruby>しい<ruby>発見<rt>はっけん</rt></ruby>や<ruby>楽<rt>たの</rt></ruby>しさに<ruby>出会<rt>であ</rt></ruby>える<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>しているということです。",
+   "zh": "据悉，小田急的目标是打造每次乘坐都能遇到新发现和新乐趣的列车。",
+   "en": "Odakyu says it is aiming for a train where you find something new and fun every time you ride.",
+   "t": [146.3, 156.11]
+  }
+ ]
+}

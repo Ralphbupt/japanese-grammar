@@ -1,0 +1,115 @@
+{
+ "id": "ep055",
+ "lv": "N5-N4",
+ "date": "2026-07-09",
+ "title": "近畿・中国・九州北部で梅雨明け　気象庁が発表、平年より11日早く　これから本格的な夏へ、熱中症に注意",
+ "zh": "近畿、中国、九州北部出梅 比往年早11天",
+ "en": "Kinki, Chugoku and northern Kyushu exit rainy season 11 days early",
+ "words": [
+  ["梅雨明け", "つゆあけ", "出梅；梅雨结束", "end of the rainy season"],
+  ["梅雨", "つゆ", "梅雨", "rainy season"],
+  ["気象庁", "きしょうちょう", "气象厅", "Japan Meteorological Agency"],
+  ["発表", "はっぴょう", "公布；发表", "announcement"],
+  ["平年", "へいねん", "常年；平年", "a normal year; average year"],
+  ["遅い", "おそい", "晚；迟", "late; slow"],
+  ["時期", "じき", "时期", "time; season; period"],
+  ["降る", "ふる", "下（雨、雪）", "to fall (rain, snow)"],
+  ["倍", "ばい", "倍", "times; double"],
+  ["東日本", "ひがしにほん", "东日本", "eastern Japan"],
+  ["本格的", "ほんかくてき", "正式的；真正的", "full-scale; in earnest"],
+  ["続く", "つづく", "持续；延续", "to continue; to last"],
+  ["気温", "きおん", "气温", "(air) temperature"],
+  ["上がる", "あがる", "上升；升高", "to rise; to go up"],
+  ["予想", "よそう", "预测；预想", "forecast; prediction"],
+  ["熱中症", "ねっちゅうしょう", "中暑", "heatstroke"],
+  ["気をつける", "きをつける", "注意；小心", "to be careful; to take care"],
+  ["呼びかける", "よびかける", "呼吁；号召", "to call on; to urge"],
+  ["過ごす", "すごす", "度过", "to spend (time)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>天気<rt>てんき</rt></ruby>のニュースです。",
+   "zh": "这是一条天气新闻。",
+   "en": "This is weather news.",
+   "t": [25.7, 28.82]
+  },
+  {
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>、7<ruby>月<rt>がつ</rt></ruby>8<ruby>日<rt>ようか</rt></ruby>、<ruby>近畿<rt>きんき</rt></ruby>、<ruby>中国<rt>ちゅうごく</rt></ruby>、<ruby>九州北部<rt>きゅうしゅうほくぶ</rt></ruby>で<ruby>梅雨明<rt>つゆあ</rt></ruby>けしました。",
+   "zh": "昨天，7月8日，近畿、中国、九州北部地区出梅了。",
+   "en": "Yesterday, July 8th, the rainy season ended in the Kinki region, the Chugoku region, and northern Kyushu.",
+   "t": [29.52, 38.9]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>が、そう<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "气象厅这样公布了。",
+   "en": "The Japan Meteorological Agency announced this.",
+   "t": [39.6, 44.18]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>梅雨明<rt>つゆあ</rt></ruby>けは、<ruby>平年<rt>へいねん</rt></ruby>より11<ruby>日<rt>にち</rt></ruby><ruby>早<rt>はや</rt></ruby>いです。",
+   "zh": "今年的出梅比常年早了11天。",
+   "en": "This year's end of the rainy season is 11 days earlier than usual.",
+   "t": [44.88, 51.29]
+  },
+  {
+   "ja": "でも、<ruby>去年<rt>きょねん</rt></ruby>より11<ruby>日<rt>にち</rt></ruby><ruby>遅<rt>おそ</rt></ruby>い<ruby>梅雨明<rt>つゆあ</rt></ruby>けです。",
+   "zh": "不过，比去年晚了11天出梅。",
+   "en": "But it is 11 days later than last year.",
+   "t": [51.99, 57.9]
+  },
+  {
+   "ja": "<ruby>梅雨<rt>つゆ</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>は、<ruby>雨<rt>あめ</rt></ruby>がたくさん<ruby>降<rt>ふ</rt></ruby>りました。",
+   "zh": "梅雨时期下了很多雨。",
+   "en": "During the rainy season, a lot of rain fell.",
+   "t": [58.6, 63.76]
+  },
+  {
+   "ja": "<ruby>特<rt>とく</rt></ruby>に<ruby>佐賀県<rt>さがけん</rt></ruby>では、<ruby>平年<rt>へいねん</rt></ruby>の2<ruby>倍以上<rt>ばいいじょう</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りました。",
+   "zh": "尤其是佐贺县，下了常年2倍以上的雨。",
+   "en": "Especially in Saga Prefecture, more than twice the usual amount of rain fell.",
+   "t": [64.46, 71.42]
+  },
+  {
+   "ja": "<ruby>東日本<rt>ひがしにほん</rt></ruby>では、まだ<ruby>梅雨<rt>つゆ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "在东日本，梅雨仍在持续。",
+   "en": "In eastern Japan, the rainy season is still continuing.",
+   "t": [72.12, 77.73]
+  },
+  {
+   "ja": "これから、<ruby>本格的<rt>ほんかくてき</rt></ruby>な<ruby>夏<rt>なつ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "从现在起，真正的夏天开始了。",
+   "en": "From now on, real summer begins.",
+   "t": [78.43, 83.62]
+  },
+  {
+   "ja": "<ruby>梅雨明<rt>つゆあ</rt></ruby>けのあとは、<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "出梅之后，炎热的日子会持续。",
+   "en": "After the rainy season ends, hot days continue.",
+   "t": [84.32, 89.45]
+  },
+  {
+   "ja": "9<ruby>日<rt>ここのか</rt></ruby>は、さらに<ruby>気温<rt>きおん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる<ruby>予想<rt>よそう</rt></ruby>です。",
+   "zh": "预计9日气温会进一步上升。",
+   "en": "On the 9th, temperatures are expected to rise even further.",
+   "t": [90.15, 95.62]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけるように<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象厅呼吁大家注意中暑。",
+   "en": "The Japan Meteorological Agency is calling on people to be careful of heatstroke.",
+   "t": [96.32, 103.09]
+  },
+  {
+   "ja": "<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>るときは、<ruby>水<rt>みず</rt></ruby>やお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みましょう。",
+   "zh": "外出的时候，喝点水或茶吧。",
+   "en": "When you go outside, drink water or tea.",
+   "t": [103.79, 109.14]
+  },
+  {
+   "ja": "<ruby>水<rt>みず</rt></ruby>をたくさん<ruby>飲<rt>の</rt></ruby>んで、<ruby>元気<rt>げんき</rt></ruby>に<ruby>夏<rt>なつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしましょう。",
+   "zh": "多喝水，精神饱满地度过夏天吧。",
+   "en": "Drink plenty of water and stay healthy this summer.",
+   "t": [109.84, 115.82]
+  }
+ ]
+}

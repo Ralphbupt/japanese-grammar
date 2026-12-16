@@ -1,0 +1,209 @@
+{
+ "id": "nh040",
+ "lv": "N3-N2",
+ "date": "2026-12-15",
+ "title": "就活の選考は「大学3年の3月」から　内定も3か月早く7月に",
+ "zh": "求职选拔提前到大三3月 录用通知也提前至7月",
+ "en": "Job hunting moves three months earlier: interviews from March of third year",
+ "words": [
+  ["就職活動", "しゅうしょくかつどう", "求职活动", "job hunting"],
+  ["採用", "さいよう", "录用，招聘", "hiring, employment"],
+  ["選考", "せんこう", "选拔，筛选", "selection, screening"],
+  ["前倒し", "まえだおし", "提前", "moving forward (in time), bringing earlier"],
+  ["内定", "ないてい", "（工作）内定", "informal job offer, job offer"],
+  ["要請", "ようせい", "要求，请求", "request, demand"],
+  ["目安", "めやす", "大致标准，参考", "rough standard, guide"],
+  ["実態", "じったい", "实际情况", "actual situation, reality"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "新しいガイドラインでは、採用選考は、いつから始められますか。",
+   "3月1日以降です。今の6月1日以降より、3か月早くなります。"
+  ],
+  [
+   "正式な内定は、いつ以降になりますか。",
+   "7月1日以降です。"
+  ],
+  [
+   "新しい日程は、どの学生から始まりますか。",
+   "2029年の春に卒業する、今の大学2年生からです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は15<ruby>日<rt>にち</rt></ruby>、<ruby>大学生<rt>だいがくせい</rt></ruby>の<ruby>就職活動<rt>しゅうしょくかつどう</rt></ruby>の<ruby>日程<rt>にってい</rt></ruby>について、<ruby>新<rt>あたら</rt></ruby>しいガイドラインを<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "政府15日发布了关于大学生求职活动日程的新指导方针。",
+   "en": "On the 15th, the government announced new guidelines on the schedule for university students' job hunting.",
+   "t": [15.09, 21.69]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>面接<rt>めんせつ</rt></ruby>などの<ruby>採用<rt>さいよう</rt></ruby><ruby>選考<rt>せんこう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>時期<rt>じき</rt></ruby>を、<ruby>今<rt>いま</rt></ruby>の「6<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby><ruby>以降<rt>いこう</rt></ruby>」から「3<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby><ruby>以降<rt>いこう</rt></ruby>」に、3か<ruby>月<rt>げつ</rt></ruby><ruby>前倒<rt>まえだお</rt></ruby>しします。",
+   "zh": "企业开始面试等招聘选拔的时间，将从现在的“6月1日以后”提前3个月，改为“3月1日以后”。",
+   "en": "The start of hiring selection, such as interviews, moves three months earlier, from \"June 1 or later\" to \"March 1 or later\".",
+   "t": [22.69, 31.59]
+  },
+  {
+   "ja": "この3<ruby>月<rt>がつ</rt></ruby>は、<ruby>卒業<rt>そつぎょう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>で、<ruby>大学<rt>だいがく</rt></ruby>3<ruby>年生<rt>ねんせい</rt></ruby>の<ruby>春休<rt>はるやす</rt></ruby>みにあたる<ruby>時期<rt>じき</rt></ruby>です。",
+   "zh": "这个3月是毕业前一年的3月，相当于大学三年级的春假期间。",
+   "en": "This March is the one in the year before graduation, which falls in third-year students' spring break.",
+   "t": [32.59, 38.69]
+  },
+  {
+   "ja": "<ruby>正式<rt>せいしき</rt></ruby>な<ruby>内定<rt>ないてい</rt></ruby>も、<ruby>今<rt>いま</rt></ruby>の「10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby><ruby>以降<rt>いこう</rt></ruby>」から「7<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby><ruby>以降<rt>いこう</rt></ruby>」に<ruby>早<rt>はや</rt></ruby>めます。",
+   "zh": "正式录用通知也将从现在的“10月1日以后”提前到“7月1日以后”。",
+   "en": "Formal job offers also move earlier, from \"October 1 or later\" to \"July 1 or later\".",
+   "t": [39.79, 45.29]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>日程<rt>にってい</rt></ruby>は、2029<ruby>年<rt>ねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>に<ruby>卒業<rt>そつぎょう</rt></ruby>する<ruby>学生<rt>がくせい</rt></ruby>、つまり、<ruby>今<rt>いま</rt></ruby>の<ruby>大学<rt>だいがく</rt></ruby>2<ruby>年生<rt>ねんせい</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "新日程将从2029年春季毕业的学生，也就是现在的大学二年级学生开始实行。",
+   "en": "The new schedule starts with students graduating in spring 2029, that is, today's second-year university students.",
+   "t": [46.59, 53.99]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>選考<rt>せんこう</rt></ruby>を<ruby>春休<rt>はるやす</rt></ruby>みに<ruby>行<rt>おこな</rt></ruby>うことで、<ruby>学生<rt>がくせい</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>のじゃまにならないようにしたい<ruby>考<rt>かんが</rt></ruby>えです。",
+   "zh": "政府希望通过在春假期间进行选拔，避免影响学生的学业。",
+   "en": "By holding selection during spring break, the government hopes to keep it from getting in the way of students' studies.",
+   "t": [55.29, 61.29]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>説明会<rt>せつめいかい</rt></ruby>などの「<ruby>広報<rt>こうほう</rt></ruby>」については、<ruby>始<rt>はじ</rt></ruby>める<ruby>時期<rt>じき</rt></ruby>を<ruby>決<rt>き</rt></ruby>めませんでした。",
+   "zh": "另一方面，对于企业说明会等“宣传”活动，没有规定开始时间。",
+   "en": "On the other hand, no start date was set for \"publicity\" such as company information sessions.",
+   "t": [62.49, 67.99]
+  },
+  {
+   "ja": "これまで「3<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby><ruby>以降<rt>いこう</rt></ruby>」とされていた<ruby>広報<rt>こうほう</rt></ruby>は、<ruby>時期<rt>じき</rt></ruby>が<ruby>限<rt>かぎ</rt></ruby>られなくなります。",
+   "zh": "此前规定在“3月1日以后”进行的宣传活动，将不再限定时间。",
+   "en": "Publicity, which used to be set for \"March 1 or later\", will no longer be limited to a period.",
+   "t": [68.79, 73.69]
+  },
+  {
+   "ja": "また、インターンシップという<ruby>名前<rt>なまえ</rt></ruby>で、<ruby>実際<rt>じっさい</rt></ruby>には<ruby>選考<rt>せんこう</rt></ruby>をすることは、しないよう<ruby>求<rt>もと</rt></ruby>めています。",
+   "zh": "此外，还要求企业不要以实习为名，实际进行选拔。",
+   "en": "It also asks companies not to run what is really selection under the name of an internship.",
+   "t": [74.89, 80.69]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>には、<ruby>選考<rt>せんこう</rt></ruby>の<ruby>日程<rt>にってい</rt></ruby>を、<ruby>前<rt>まえ</rt></ruby>もって<ruby>学生<rt>がくせい</rt></ruby>に<ruby>示<rt>しめ</rt></ruby>すことも<ruby>求<rt>もと</rt></ruby>めました。",
+   "zh": "政府还要求企业提前向学生公布选拔日程。",
+   "en": "Companies were also asked to show students their selection schedule in advance.",
+   "t": [81.59, 85.89]
+  },
+  {
+   "ja": "これまで<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>経済<rt>けいざい</rt></ruby><ruby>団体<rt>だんたい</rt></ruby>などに、<ruby>日程<rt>にってい</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るよう<ruby>要請<rt>ようせい</rt></ruby>してきました。",
+   "zh": "此前，政府每年都要求经济团体等遵守日程。",
+   "en": "Until now, the government has requested every year that business groups and others keep to the schedule.",
+   "t": [86.89, 92.49]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>からは、<ruby>要請<rt>ようせい</rt></ruby>をやめて、<ruby>政府<rt>せいふ</rt></ruby>の<ruby>指針<rt>ししん</rt></ruby>、つまり<ruby>目安<rt>めやす</rt></ruby>にします。",
+   "zh": "从这次起，政府不再提出要求，而是改为政府的指针，也就是一个参考标准。",
+   "en": "From this time, it stops making requests and turns the schedule into a government guideline, in other words a rough standard.",
+   "t": [93.49, 98.39]
+  },
+  {
+   "ja": "これまでの<ruby>日程<rt>にってい</rt></ruby>は、<ruby>実際<rt>じっさい</rt></ruby>には、あまり<ruby>守<rt>まも</rt></ruby>られていない<ruby>面<rt>めん</rt></ruby>がありました。",
+   "zh": "以往的日程，实际上有不太被遵守的一面。",
+   "en": "In practice, the old schedule was in some ways not really followed.",
+   "t": [99.09, 103.39]
+  },
+  {
+   "ja": "そこで<ruby>政府<rt>せいふ</rt></ruby>は、ルールを、<ruby>今<rt>いま</rt></ruby>の<ruby>採用<rt>さいよう</rt></ruby>の<ruby>実態<rt>じったい</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>見直<rt>みなお</rt></ruby>しました。",
+   "zh": "因此，政府根据当前招聘的实际情况重新修订了规则。",
+   "en": "So the government revised the rules to match how hiring actually works now.",
+   "t": [104.49, 108.79]
+  },
+  {
+   "ja": "そして、<ruby>大学<rt>だいがく</rt></ruby>や<ruby>学生<rt>がくせい</rt></ruby>にも<ruby>目安<rt>めやす</rt></ruby>を<ruby>知<rt>し</rt></ruby>らせて、<ruby>就職活動<rt>しゅうしょくかつどう</rt></ruby>がこれ<ruby>以上<rt>いじょう</rt></ruby><ruby>早<rt>はや</rt></ruby>くなるのを<ruby>防<rt>ふせ</rt></ruby>ぎたいとしています。",
+   "zh": "同时，政府也要向大学和学生告知这一标准，希望防止求职活动进一步提前。",
+   "en": "It also wants to tell universities and students about the standard, to stop job hunting from starting any earlier.",
+   "t": [109.69, 116.39]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>多<rt>おお</rt></ruby>くの<ruby>大学生<rt>だいがくせい</rt></ruby>が、<ruby>卒業<rt>そつぎょう</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に、<ruby>働<rt>はたら</rt></ruby>く<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>決<rt>き</rt></ruby>めます。",
+   "zh": "在日本，很多大学生在毕业前就决定了工作的公司。",
+   "en": "In Japan, many university students decide on the company they will work for before they graduate.",
+   "t": [117.95, 123.05]
+  },
+  {
+   "ja": "そのため、<ruby>大学<rt>だいがく</rt></ruby>3<ruby>年生<rt>ねんせい</rt></ruby>や4<ruby>年生<rt>ねんせい</rt></ruby>は、<ruby>勉強<rt>べんきょう</rt></ruby>と<ruby>就職活動<rt>しゅうしょくかつどう</rt></ruby>を<ruby>同時<rt>どうじ</rt></ruby>に<ruby>進<rt>すす</rt></ruby>めることになります。",
+   "zh": "因此，大学三、四年级的学生要同时兼顾学习和求职。",
+   "en": "So third- and fourth-year students end up doing their studies and job hunting at the same time.",
+   "t": [123.85, 130.15]
+  },
+  {
+   "ja": "これまでのルールでは、<ruby>面接<rt>めんせつ</rt></ruby>などの<ruby>選考<rt>せんこう</rt></ruby>は、4<ruby>年生<rt>ねんせい</rt></ruby>の6<ruby>月<rt>がつ</rt></ruby>からでした。",
+   "zh": "按以往的规则，面试等选拔从四年级的6月开始。",
+   "en": "Under the old rules, selection such as interviews began in June of the fourth year.",
+   "t": [131.25, 136.05]
+  },
+  {
+   "ja": "そして、<ruby>正式<rt>せいしき</rt></ruby>な<ruby>内定<rt>ないてい</rt></ruby>は、4<ruby>年生<rt>ねんせい</rt></ruby>の10<ruby>月<rt>がつ</rt></ruby>からでした。",
+   "zh": "而正式录用通知是从四年级的10月开始。",
+   "en": "And formal job offers came from October of the fourth year.",
+   "t": [136.85, 140.65]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>日程<rt>にってい</rt></ruby>では、3<ruby>年生<rt>ねんせい</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>に<ruby>選考<rt>せんこう</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まって、4<ruby>年生<rt>ねんせい</rt></ruby>の7<ruby>月<rt>がつ</rt></ruby>には、<ruby>内定<rt>ないてい</rt></ruby>を<ruby>出<rt>だ</rt></ruby>せるようになります。",
+   "zh": "按新日程，三年级的3月开始选拔，到四年级的7月就可以发出录用通知。",
+   "en": "Under the new schedule, selection begins in March of the third year, and offers can be made by July of the fourth year.",
+   "t": [141.75, 149.05]
+  },
+  {
+   "ja": "でも、<ruby>実際<rt>じっさい</rt></ruby>には、それより<ruby>早<rt>はや</rt></ruby>く<ruby>面接<rt>めんせつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>ける<ruby>学生<rt>がくせい</rt></ruby>も<ruby>多<rt>おお</rt></ruby>かったと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "但据说实际上，比这更早参加面试的学生也很多。",
+   "en": "But in reality, many students are said to have had interviews earlier than that.",
+   "t": [150.05, 154.85]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>は、ルールのほうを、<ruby>実際<rt>じっさい</rt></ruby>の<ruby>就職活動<rt>しゅうしょくかつどう</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づけたものです。",
+   "zh": "这次的变更，是让规则去贴近实际的求职活动。",
+   "en": "This change brings the rules closer to how job hunting actually happens.",
+   "t": [155.75, 160.95]
+  },
+  {
+   "ja": "3<ruby>月<rt>がつ</rt></ruby>は<ruby>春休<rt>はるやす</rt></ruby>みなので、<ruby>授業<rt>じゅぎょう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>まなくても、<ruby>面接<rt>めんせつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けやすくなります。",
+   "zh": "3月是春假，所以不用缺课也更容易参加面试。",
+   "en": "March is spring break, so students can go to interviews more easily without missing classes.",
+   "t": [161.95, 166.65]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>学生<rt>がくせい</rt></ruby>が<ruby>勉強<rt>べんきょう</rt></ruby>に<ruby>集中<rt>しゅうちゅう</rt></ruby>できることや、<ruby>就職活動<rt>しゅうしょくかつどう</rt></ruby>が<ruby>長<rt>なが</rt></ruby>くなりすぎないことが<ruby>大切<rt>たいせつ</rt></ruby>だとしています。",
+   "zh": "政府认为，让学生能专心学习、不让求职活动拖得太长很重要。",
+   "en": "The government says it matters that students can focus on their studies and that job hunting does not drag on too long.",
+   "t": [167.75, 174.55]
+  },
+  {
+   "ja": "ただ、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>説明会<rt>せつめいかい</rt></ruby>などには、<ruby>始<rt>はじ</rt></ruby>まる<ruby>時期<rt>じき</rt></ruby>の<ruby>決<rt>き</rt></ruby>まりがありません。",
+   "zh": "不过，企业说明会等并没有规定开始时间。",
+   "en": "However, there is no rule on when things like company information sessions can begin.",
+   "t": [175.35, 179.45]
+  },
+  {
+   "ja": "それに、<ruby>新<rt>あたら</rt></ruby>しい<ruby>日程<rt>にってい</rt></ruby>は、<ruby>決<rt>き</rt></ruby>まりではなく、<ruby>目安<rt>めやす</rt></ruby>です。",
+   "zh": "而且，新日程不是硬性规定，而是一个参考标准。",
+   "en": "Also, the new schedule is not a rule but a rough standard.",
+   "t": [180.25, 183.65]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>がどこまで<ruby>日程<rt>にってい</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るのか、これから<ruby>注目<rt>ちゅうもく</rt></ruby>されます。",
+   "zh": "企业会在多大程度上遵守这个日程，今后备受关注。",
+   "en": "How far companies will keep to the schedule will be watched from now on.",
+   "t": [184.85, 188.35]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>大学<rt>だいがく</rt></ruby>2<ruby>年生<rt>ねんせい</rt></ruby>にとっては、あと1<ruby>年<rt>ねん</rt></ruby>と3か<ruby>月<rt>げつ</rt></ruby>ほどで、<ruby>選考<rt>せんこう</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まることになります。",
+   "zh": "对现在的大学二年级学生来说，再过大约1年零3个月，选拔就要开始了。",
+   "en": "For today's second-year students, selection will begin in about a year and three months.",
+   "t": [189.15, 194.75]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>きたい<ruby>留学生<rt>りゅうがくせい</rt></ruby>にとっても、<ruby>知<rt>し</rt></ruby>っておきたい<ruby>日程<rt>にってい</rt></ruby>です。",
+   "zh": "对于想在日本工作的留学生来说，这也是需要了解的日程。",
+   "en": "It is also a schedule worth knowing for international students who want to work in Japan.",
+   "t": [195.55, 198.95]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "ep310",
+ "lv": "N4-N3",
+ "date": "2026-11-27",
+ "title": "北海道新幹線の札幌延伸、工事費が3兆4130億円に",
+ "zh": "北海道新干线延伸札幌，工程费增至3.4万亿日元",
+ "en": "Hokkaido Shinkansen extension to Sapporo now to cost 3.4 trillion yen",
+ "words": [
+  ["のばす", "のばす", "延长；延伸", "to extend; to lengthen"],
+  ["報告書", "ほうこくしょ", "报告书", "written report"],
+  ["線路", "せんろ", "铁轨；线路", "railway track"],
+  ["見込み", "みこみ", "预计；估计", "expectation; forecast (〜見込みです = is expected to)"],
+  ["材料", "ざいりょう", "材料", "materials"],
+  ["遅れる", "おくれる", "迟到；延误", "to be late; to be delayed"],
+  ["開業", "かいぎょう", "开业；开通", "opening (of a business or line)"],
+  ["負担", "ふたん", "负担", "burden; share (of a cost)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>を<ruby>札幌<rt>さっぽろ</rt></ruby>までのばす<ruby>工事<rt>こうじ</rt></ruby>について、<ruby>国<rt>くに</rt></ruby>の<ruby>専門家<rt>せんもんか</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>が11<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>、<ruby>報告書<rt>ほうこくしょ</rt></ruby>をまとめました。",
+   "zh": "关于把北海道新干线延伸到札幌的工程，国家专家会议于11月27日汇总了一份报告。",
+   "en": "On November 27, a national panel of experts put together a report on the work to extend the Hokkaido Shinkansen to Sapporo.",
+   "t": [14.29, 28.19]
+  },
+  {
+   "ja": "<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>青森県<rt>あおもりけん</rt></ruby>の<ruby>新青森駅<rt>しんあおもりえき</rt></ruby>から、<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>新<rt>しん</rt></ruby><ruby>函館<rt>はこだて</rt></ruby><ruby>北斗<rt>ほくと</rt></ruby><ruby>駅<rt>えき</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>っています。",
+   "zh": "北海道新干线目前从青森县的新青森站开到北海道的新函馆北斗站。",
+   "en": "The Hokkaido Shinkansen now runs from Shin-Aomori Station in Aomori Prefecture to Shin-Hakodate-Hokuto Station in Hokkaido.",
+   "t": [28.89, 41.32]
+  },
+  {
+   "ja": "この<ruby>先<rt>さき</rt></ruby>の<ruby>札幌<rt>さっぽろ</rt></ruby>まで、<ruby>約<rt>やく</rt></ruby>212キロの<ruby>線路<rt>せんろ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>工事<rt>こうじ</rt></ruby>が<ruby>進<rt>すす</rt></ruby>んでいます。",
+   "zh": "目前正在修建从那里通往札幌、全长约212公里的线路。",
+   "en": "Work is under way to build about 212 kilometers of track from there on to Sapporo.",
+   "t": [42.02, 51.07]
+  },
+  {
+   "ja": "<ruby>工事<rt>こうじ</rt></ruby>にかかるお<ruby>金<rt>かね</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>の<ruby>計画<rt>けいかく</rt></ruby>より1<ruby>兆<rt>ちょう</rt></ruby>978<ruby>億円<rt>おくえん</rt></ruby><ruby>増<rt>ふ</rt></ruby>えて、<ruby>全部<rt>ぜんぶ</rt></ruby>で<ruby>約<rt>やく</rt></ruby>3<ruby>兆<rt>ちょう</rt></ruby>4130<ruby>億円<rt>おくえん</rt></ruby>になる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "工程费用预计将比现行计划增加1兆978亿日元，总额约3兆4130亿日元。",
+   "en": "The cost of the work is expected to rise by 1.0978 trillion yen over the current plan, to about 3.413 trillion yen in total.",
+   "t": [51.77, 66.89]
+  },
+  {
+   "ja": "2012<ruby>年<rt>ねん</rt></ruby>に<ruby>工事<rt>こうじ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めたときは、<ruby>約<rt>やく</rt></ruby>1<ruby>兆<rt>ちょう</rt></ruby>6700<ruby>億円<rt>おくえん</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>でした。",
+   "zh": "2012年开工时，预计费用约为1兆6700亿日元。",
+   "en": "When work began in 2012, it was planned to cost about 1.67 trillion yen.",
+   "t": [67.59, 77.28]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>は、そのときの2<ruby>倍以上<rt>ばいいじょう</rt></ruby>です。",
+   "zh": "这次的金额是当时的2倍以上。",
+   "en": "The new figure is more than twice that amount.",
+   "t": [77.98, 83.86]
+  },
+  {
+   "ja": "お<ruby>金<rt>かね</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えた<ruby>主<rt>おも</rt></ruby>な<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>工事<rt>こうじ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>材料<rt>ざいりょう</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>や、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がったことです。",
+   "zh": "费用增加的主要原因是工程所用材料的价格和工人的工资上涨了。",
+   "en": "The main reasons for the higher cost are that the prices of building materials and workers' wages have gone up.",
+   "t": [84.56, 95.27]
+  },
+  {
+   "ja": "また、トンネルの<ruby>工事<rt>こうじ</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きな<ruby>岩<rt>いわ</rt></ruby>などが<ruby>見<rt>み</rt></ruby>つかって、<ruby>工事<rt>こうじ</rt></ruby>が<ruby>予定<rt>よてい</rt></ruby>より<ruby>遅<rt>おく</rt></ruby>れています。",
+   "zh": "此外，隧道施工中发现了巨大的岩石等，工程比计划延迟了。",
+   "en": "Also, huge rocks and other problems were found during tunnel work, and construction is behind schedule.",
+   "t": [95.97, 105.4]
+  },
+  {
+   "ja": "はじめは2030<ruby>年度<rt>ねんど</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりに<ruby>開業<rt>かいぎょう</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>でしたが、<ruby>今<rt>いま</rt></ruby>は2038<ruby>年度<rt>ねんど</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろになる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "原本计划在2030年度末开通，现在预计要到2038年度末前后。",
+   "en": "It was first planned to open at the end of fiscal 2030, but it is now expected to open around the end of fiscal 2038.",
+   "t": [106.1, 118.27]
+  },
+  {
+   "ja": "<ruby>増<rt>ふ</rt></ruby>える<ruby>金額<rt>きんがく</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>試算<rt>しさん</rt></ruby>では、<ruby>最大<rt>さいだい</rt></ruby>で<ruby>約<rt>やく</rt></ruby>1<ruby>兆<rt>ちょう</rt></ruby>2000<ruby>億円<rt>おくえん</rt></ruby>でした。",
+   "zh": "去年的估算中，增加的金额最多约为1兆2000亿日元。",
+   "en": "In last year's estimate, the increase was put at up to about 1.2 trillion yen.",
+   "t": [118.97, 127.87]
+  },
+  {
+   "ja": "<ruby>報告書<rt>ほうこくしょ</rt></ruby>によると、<ruby>工事<rt>こうじ</rt></ruby>で<ruby>出<rt>で</rt></ruby>た<ruby>土<rt>つち</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>ぶ<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>変<rt>か</rt></ruby>えるなどして、<ruby>約<rt>やく</rt></ruby>1000<ruby>億円<rt>おくえん</rt></ruby><ruby>少<rt>すく</rt></ruby>なくできるということです。",
+   "zh": "报告称，通过更改工程挖出的土的运送地点等措施，可以减少约1000亿日元。",
+   "en": "According to the report, it can be cut by about 100 billion yen by doing things like changing where the soil dug up in the work is taken.",
+   "t": [128.57, 140.28]
+  },
+  {
+   "ja": "<ruby>工事<rt>こうじ</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>は、3<ruby>分<rt>ぶん</rt></ruby>の2を<ruby>国<rt>くに</rt></ruby>が、3<ruby>分<rt>ぶん</rt></ruby>の1を<ruby>北海道<rt>ほっかいどう</rt></ruby>や<ruby>札幌市<rt>さっぽろし</rt></ruby>などの<ruby>地元<rt>じもと</rt></ruby>が<ruby>払<rt>はら</rt></ruby>います。",
+   "zh": "工程费用由国家承担3分之2，北海道和札幌市等地方承担3分之1。",
+   "en": "Two-thirds of the cost is paid by the national government, and one-third by local governments such as Hokkaido and Sapporo City.",
+   "t": [140.98, 151.86]
+  },
+  {
+   "ja": "このため、<ruby>地元<rt>じもと</rt></ruby>の<ruby>負担<rt>ふたん</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きく<ruby>増<rt>ふ</rt></ruby>えることになります。",
+   "zh": "因此，地方的负担也将大幅增加。",
+   "en": "Because of this, the burden on local governments will also rise sharply.",
+   "t": [152.56, 158.99]
+  },
+  {
+   "ja": "<ruby>報告書<rt>ほうこくしょ</rt></ruby>は、トンネルがつながったあとで、<ruby>工事<rt>こうじ</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby>よく<ruby>調<rt>しら</rt></ruby>べるように<ruby>求<rt>もと</rt></ruby>めています。",
+   "zh": "报告要求在隧道打通之后，再次仔细核查工程进度安排。",
+   "en": "The report asks that the construction schedule be carefully checked again after the tunnels are connected.",
+   "t": [159.69, 170.2]
+  }
+ ]
+}

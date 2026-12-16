@@ -1,0 +1,106 @@
+{
+ "id": "ep218",
+ "lv": "N4-N3",
+ "date": "2026-10-12",
+ "title": "新聞の購読率、初めて5割を下回る",
+ "zh": "日本报纸订阅率首次跌破50%",
+ "en": "Newspaper subscription rate falls below 50% for the first time",
+ "words": [
+  ["割合", "わりあい", "比例", "proportion, percentage"],
+  ["下回る", "したまわる", "低于，跌破", "to fall below"],
+  ["世論調査", "よろんちょうさ", "舆论调查，民意调查", "opinion poll"],
+  ["全国", "ぜんこく", "全国", "the whole country, nationwide"],
+  ["購読", "こうどく", "订阅", "subscription"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["民放", "みんぽう", "民营广播电视", "commercial broadcasting"],
+  ["次", "つぎ", "下一个，其次", "next"],
+  ["番目", "ばんめ", "第……个", "(ordinal) -th"],
+  ["無料", "むりょう", "免费", "free of charge"],
+  ["十分", "じゅうぶん", "足够，充分", "enough, sufficient"],
+  ["理由", "りゆう", "理由，原因", "reason"],
+  ["地方", "ちほう", "地方", "region, local area"],
+  ["信頼", "しんらい", "信赖，信任", "trust"],
+  ["結果", "けっか", "结果", "result"],
+  ["課題", "かだい", "课题", "issue, challenge"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>毎月<rt>まいつき</rt></ruby>とっている<ruby>人<rt>ひと</rt></ruby>の<ruby>割合<rt>わりあい</rt></ruby>が、<ruby>初<rt>はじ</rt></ruby>めて5<ruby>割<rt>わり</rt></ruby>を<ruby>下回<rt>したまわ</rt></ruby>りました。",
+   "zh": "每月订阅报纸的人的比例首次跌破五成。",
+   "en": "The proportion of people who subscribe to a newspaper every month has fallen below 50% for the first time.",
+   "t": [18.69, 26.73]
+  },
+  {
+   "ja": "「<ruby>新聞<rt>しんぶん</rt></ruby><ruby>通信<rt>つうしん</rt></ruby><ruby>調査会<rt>ちょうさかい</rt></ruby>」が<ruby>10日<rt>とおか</rt></ruby>、<ruby>世論調査<rt>よろんちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "10日，“新闻通信调查会”公布了舆论调查的结果。",
+   "en": "The Japan Press Research Institute announced the results of a public opinion survey on the 10th.",
+   "t": [27.43, 35.76]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>は7<ruby>月<rt>がつ</rt></ruby>から8<ruby>月<rt>がつ</rt></ruby>にかけて<ruby>行<rt>おこな</rt></ruby>われ、<ruby>全国<rt>ぜんこく</rt></ruby>の18<ruby>歳<rt>とし</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の2676<ruby>人<rt>にん</rt></ruby>が<ruby>答<rt>こた</rt></ruby>えました。",
+   "zh": "调查于7月至8月进行，全国2676名18岁以上的人作了回答。",
+   "en": "The survey was conducted from July to August, and 2,676 people aged 18 and over nationwide responded.",
+   "t": [36.46, 48.53]
+  },
+  {
+   "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>購読<rt>こうどく</rt></ruby>している<ruby>人<rt>ひと</rt></ruby>は49.8%で、<ruby>去年<rt>きょねん</rt></ruby>より0.3ポイント<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "订阅报纸的人占49.8%，比去年减少了0.3个百分点。",
+   "en": "49.8% subscribe to a newspaper, down 0.3 points from last year.",
+   "t": [49.23, 59.86]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた2008<ruby>年度<rt>ねんど</rt></ruby>は88.6%だったので、20<ruby>年<rt>ねん</rt></ruby><ruby>近<rt>ちか</rt></ruby>くで<ruby>大<rt>おお</rt></ruby>きく<ruby>減<rt>へ</rt></ruby>ったことになります。",
+   "zh": "开始调查的2008年度是88.6%，也就是说近20年来大幅减少了。",
+   "en": "In fiscal 2008, when the survey began, it was 88.6%, so it has fallen sharply over nearly 20 years.",
+   "t": [60.56, 72.85]
+  },
+  {
+   "ja": "1<ruby>週間<rt>しゅうかん</rt></ruby>にニュースを<ruby>見<rt>み</rt></ruby>たり<ruby>読<rt>よ</rt></ruby>んだりしたメディアを<ruby>聞<rt>き</rt></ruby>くと、<ruby>民放<rt>みんぽう</rt></ruby>のテレビが84.2%で<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "询问一周内看过或读过新闻的媒体，民营电视台最多，占84.2%。",
+   "en": "When asked which media they had used to watch or read news in a week, commercial TV was the most common, at 84.2%.",
+   "t": [73.55, 86]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>はインターネットで74.4%、NHKのテレビが69.7%でした。",
+   "zh": "其次是互联网，占74.4%，NHK电视占69.7%。",
+   "en": "Next was the internet at 74.4%, and NHK TV at 69.7%.",
+   "t": [86.7, 97.7]
+  },
+  {
+   "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>は49.7%で、4<ruby>番目<rt>ばんめ</rt></ruby>でした。",
+   "zh": "报纸占49.7%，排在第四位。",
+   "en": "Newspapers were 4th, at 49.7%.",
+   "t": [98.4, 105.26]
+  },
+  {
+   "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>をとらない<ruby>理由<rt>りゆう</rt></ruby>では、「<ruby>図書館<rt>としょかん</rt></ruby>やインターネットなど、<ruby>無料<rt>むりょう</rt></ruby>のもので<ruby>十分<rt>じゅうぶん</rt></ruby>だ」という<ruby>答<rt>こた</rt></ruby>えが29.9%で<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "在不订报纸的理由中，回答“图书馆和互联网等免费的东西就足够了”的最多，占29.9%。",
+   "en": "Among reasons for not taking a newspaper, the most common answer, at 29.9%, was \"free sources such as libraries and the internet are enough.\"",
+   "t": [105.96, 121.42]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>全国紙<rt>ぜんこくし</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ったのに<ruby>対<rt>たい</rt></ruby>して、<ruby>地方<rt>ちほう</rt></ruby>の<ruby>新聞<rt>しんぶん</rt></ruby>は<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>より<ruby>少<rt>すこ</rt></ruby>し<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "另一方面，全国性报纸减少了，而地方报纸比前一年略有增加。",
+   "en": "On the other hand, while national newspapers declined, local newspapers increased slightly from the previous year.",
+   "t": [122.12, 132.29]
+  },
+  {
+   "ja": "また、<ruby>情報<rt>じょうほう</rt></ruby>の<ruby>信頼度<rt>しんらいど</rt></ruby>を100<ruby>点<rt>てん</rt></ruby><ruby>満点<rt>まんてん</rt></ruby>で<ruby>聞<rt>き</rt></ruby>くと、NHKのテレビが66.1<ruby>点<rt>てん</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>高<rt>たか</rt></ruby>く、<ruby>新聞<rt>しんぶん</rt></ruby>は64.6<ruby>点<rt>てん</rt></ruby>でした。",
+   "zh": "另外，以满分100分询问信息的可信度，NHK电视最高，为66.1分，报纸为64.6分。",
+   "en": "In addition, when asked to rate the reliability of information out of 100 points, NHK TV was highest at 66.1 points, and newspapers scored 64.6 points.",
+   "t": [132.99, 148.45]
+  },
+  {
+   "ja": "インターネットは46.9<ruby>点<rt>てん</rt></ruby>で、<ruby>新聞<rt>しんぶん</rt></ruby>より<ruby>低<rt>ひく</rt></ruby>い<ruby>結果<rt>けっか</rt></ruby>になりました。",
+   "zh": "互联网为46.9分，结果比报纸低。",
+   "en": "The internet scored 46.9 points, lower than newspapers.",
+   "t": [149.15, 157.72]
+  },
+  {
+   "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む<ruby>人<rt>ひと</rt></ruby>が<ruby>減<rt>へ</rt></ruby>る<ruby>中<rt>なか</rt></ruby>で、どうやって<ruby>読者<rt>どくしゃ</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすかが<ruby>課題<rt>かだい</rt></ruby>になっています。",
+   "zh": "在读报的人不断减少的情况下，如何增加读者成为了课题。",
+   "en": "As the number of newspaper readers falls, how to gain more readers has become a challenge.",
+   "t": [158.42, 167.06]
+  }
+ ]
+}

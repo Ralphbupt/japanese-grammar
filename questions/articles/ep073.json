@@ -1,0 +1,78 @@
+{
+ "id": "ep073",
+ "lv": "N5-N4",
+ "date": "2026-07-18",
+ "title": "日本の広い範囲で梅雨明け、厳しい暑さに",
+ "zh": "日本大范围出梅 酷暑来袭",
+ "en": "Rainy season ends across much of Japan, bringing intense heat",
+ "words": [
+  ["梅雨", "つゆ", "梅雨（季）", "the rainy season"],
+  ["梅雨明け", "つゆあけ", "出梅；梅雨结束", "the end of the rainy season"],
+  ["季節", "きせつ", "季节", "season"],
+  ["気象庁", "きしょうちょう", "气象厅", "the Japan Meteorological Agency"],
+  ["気温", "きおん", "气温", "(air) temperature"],
+  ["予想", "よそう", "预测；预料", "forecast; prediction"],
+  ["猛暑", "もうしょ", "酷暑", "intense heat"],
+  ["熱帯夜", "ねったいや", "热带夜（夜间气温不低于25度）", "tropical night (staying above 25°C)"],
+  ["熱中症", "ねっちゅうしょう", "中暑", "heatstroke"],
+  ["呼びかける", "よびかける", "呼吁；号召", "to call on; urge"],
+  ["夏休み", "なつやすみ", "暑假", "summer vacation"],
+  ["過ごす", "すごす", "度过", "to spend (time)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では<ruby>今<rt>いま</rt></ruby>、とても<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。<ruby>西日本<rt>にしにほん</rt></ruby>では、7<ruby>月<rt>がつ</rt></ruby>8<ruby>日<rt>ようか</rt></ruby>に「<ruby>梅雨<rt>つゆ</rt></ruby>」が<ruby>明<rt>あ</rt></ruby>けました。",
+   "zh": "日本现在持续着非常炎热的日子。西日本在7月8日「梅雨」结束了。",
+   "en": "In Japan, very hot days are continuing now. In western Japan, the \"tsuyu\" rainy season ended on July 8th.",
+   "t": [22.96, 35.25]
+  },
+  {
+   "ja": "「<ruby>梅雨<rt>つゆ</rt></ruby>」は、6<ruby>月<rt>がつ</rt></ruby>ごろから<ruby>続<rt>つづ</rt></ruby>く、<ruby>雨<rt>あめ</rt></ruby>の<ruby>多<rt>おお</rt></ruby>い<ruby>季節<rt>きせつ</rt></ruby>です。<ruby>今年<rt>ことし</rt></ruby>の<ruby>梅雨明<rt>つゆあ</rt></ruby>けは、いつもの<ruby>年<rt>ねん</rt></ruby>より11<ruby>日<rt>にち</rt></ruby><ruby>早<rt>はや</rt></ruby>いということです。",
+   "zh": "「梅雨」是从6月左右开始、多雨的季节。今年出梅比往年早了11天。",
+   "en": "\"Tsuyu\" is a rainy season that lasts from around June. This year, the rainy season ended 11 days earlier than in a usual year.",
+   "t": [35.95, 50.8]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は7<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>、「<ruby>高温<rt>こうおん</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>早期<rt>そうき</rt></ruby><ruby>天候<rt>てんこう</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>」を<ruby>発表<rt>はっぴょう</rt></ruby>しました。<ruby>北海道<rt>ほっかいどう</rt></ruby>から<ruby>沖縄<rt>おきなわ</rt></ruby>まで、<ruby>日本<rt>にほん</rt></ruby>のほとんどの<ruby>場所<rt>ばしょ</rt></ruby>が<ruby>対象<rt>たいしょう</rt></ruby>です。",
+   "zh": "气象厅在7月16日发布了「关于高温的早期天气信息」。从北海道到冲绳，日本几乎所有地方都是对象。",
+   "en": "On July 16th, the Japan Meteorological Agency issued an \"early weather information on high temperatures.\" It covers almost all of Japan, from Hokkaido to Okinawa.",
+   "t": [51.5, 68.16]
+  },
+  {
+   "ja": "これから<ruby>約<rt>やく</rt></ruby>1か<ruby>月<rt>げつ</rt></ruby>、<ruby>気温<rt>きおん</rt></ruby>はいつもの<ruby>年<rt>ねん</rt></ruby>よりかなり<ruby>高<rt>たか</rt></ruby>くなる<ruby>予想<rt>よそう</rt></ruby>です。「10<ruby>年<rt>ねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby>」のレベルの<ruby>暑<rt>あつ</rt></ruby>さになるかもしれません。",
+   "zh": "今后约1个月，气温预计会比往年高很多。也许会成为「十年一遇」级别的炎热。",
+   "en": "For about the next month, temperatures are expected to be much higher than in a usual year. The heat may reach a \"once in 10 years\" level.",
+   "t": [68.86, 83]
+  },
+  {
+   "ja": "<ruby>特<rt>とく</rt></ruby>に、7<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろから、<ruby>猛暑<rt>もうしょ</rt></ruby>がピークになります。<ruby>名古屋<rt>なごや</rt></ruby>などでは、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が40<ruby>度<rt>ど</rt></ruby><ruby>近<rt>ちか</rt></ruby>くまで<ruby>上<rt>あ</rt></ruby>がる<ruby>日<rt>ひ</rt></ruby>もありそうです。",
+   "zh": "特别是从7月底左右起，酷暑将达到顶峰。在名古屋等地，最高气温也可能有接近40度的日子。",
+   "en": "In particular, the intense heat will peak from around the end of July. In places such as Nagoya, there may be days when the high temperature rises to nearly 40 degrees.",
+   "t": [83.7, 98.77]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>も<ruby>気温<rt>きおん</rt></ruby>が25<ruby>度<rt>ど</rt></ruby>より<ruby>下<rt>さ</rt></ruby>がらない「<ruby>熱帯夜<rt>ねったいや</rt></ruby>」が<ruby>増<rt>ふ</rt></ruby>えて、<ruby>体<rt>からだ</rt></ruby>を<ruby>休<rt>やす</rt></ruby>めるのが<ruby>難<rt>むずか</rt></ruby>しくなります。",
+   "zh": "夜间气温也不低于25度的「热带夜」增多，让身体休息变得困难。",
+   "en": "\"Tropical nights,\" when the temperature does not drop below 25 degrees even at night, will increase, making it hard to rest the body.",
+   "t": [99.47, 109.96]
+  },
+  {
+   "ja": "こんなに<ruby>暑<rt>あつ</rt></ruby>いと、<ruby>心配<rt>しんぱい</rt></ruby>なのが「<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>」です。<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、こまめに<ruby>水<rt>みず</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んで、<ruby>休<rt>やす</rt></ruby>むように<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "这么热，令人担心的就是「中暑」。气象厅呼吁大家勤喝水、多休息。",
+   "en": "When it is this hot, \"heatstroke\" is a worry. The Japan Meteorological Agency is calling on people to drink water often and take breaks.",
+   "t": [110.66, 124.19]
+  },
+  {
+   "ja": "ちょうど<ruby>今<rt>いま</rt></ruby>は、<ruby>子<rt>こ</rt></ruby>どもたちの<ruby>夏休<rt>なつやす</rt></ruby>みが<ruby>始<rt>はじ</rt></ruby>まる<ruby>時期<rt>じき</rt></ruby>です。<ruby>外<rt>そと</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>ぶときは、<ruby>無理<rt>むり</rt></ruby>をしないことが<ruby>大切<rt>たいせつ</rt></ruby>です。",
+   "zh": "现在正是孩子们暑假开始的时期。在外面玩的时候，不勉强很重要。",
+   "en": "Right now is just when children's summer vacation begins. When playing outside, it is important not to overdo it.",
+   "t": [124.89, 137.4]
+  },
+  {
+   "ja": "<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>は、エアコンを<ruby>上手<rt>じょうず</rt></ruby>に<ruby>使<rt>つか</rt></ruby>って、<ruby>元気<rt>げんき</rt></ruby>に<ruby>夏<rt>なつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしましょう。",
+   "zh": "炎热的日子，好好利用空调，精神地度过夏天吧。",
+   "en": "On hot days, let's use air conditioners wisely and stay healthy this summer.",
+   "t": [138.1, 146.09]
+  }
+ ]
+}

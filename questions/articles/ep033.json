@@ -1,0 +1,98 @@
+{
+ "id": "ep033",
+ "lv": "N4-N3",
+ "date": "2026-06-25",
+ "title": "青森県でM6地震、新幹線が中断、日経平均が反発、モロッコがワールドカップで勝利",
+ "zh": "青森6级地震新干线停运 日经反弹 摩洛哥世界杯获胜",
+ "en": "M6 quake in Aomori halts Shinkansen, Nikkei rebounds, Morocco wins",
+ "words": [
+  ["地震", "じしん", "地震", "earthquake"],
+  ["マグニチュード", "まぐにちゅーど", "震级；里氏震级", "magnitude (of an earthquake)"],
+  ["新幹線", "しんかんせん", "新干线（日本的高铁）", "bullet train; shinkansen"],
+  ["株価", "かぶか", "股价", "stock price"],
+  ["反発する", "はんぱつする", "反弹；反发", "to bounce back; to rebound"],
+  ["決勝トーナメント", "けっしょうとーなめんと", "决赛阶段；淘汰赛", "knockout stage; final tournament"],
+  ["後半", "こうはん", "下半场；后半部分", "second half; latter half"],
+  ["運休する", "うんきゅうする", "停运；暂停运行", "to suspend service"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>青森県<rt>あおもりけん</rt></ruby>で<ruby>強<rt>つよ</rt></ruby>い<ruby>地震<rt>じしん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きました。",
+   "zh": "青森县发生了强烈地震。",
+   "en": "A strong earthquake struck Aomori Prefecture.",
+   "t": [22.19, 26.56]
+  },
+  {
+   "ja": "<ruby>午後<rt>ごご</rt></ruby>3<ruby>時<rt>じ</rt></ruby>ごろ、<ruby>青森県<rt>あおもりけん</rt></ruby>の<ruby>南部<rt>なんぶ</rt></ruby>で<ruby>強<rt>つよ</rt></ruby>い<ruby>地震<rt>じしん</rt></ruby>が<ruby>起<rt>お</rt></ruby>こりました。",
+   "zh": "大约下午3点左右，青森县南部发生了强烈地震。",
+   "en": "At around 3 p.m., a strong earthquake occurred in southern Aomori Prefecture.",
+   "t": [27.26, 33.76]
+  },
+  {
+   "ja": "<ruby>地震<rt>じしん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きさはマグニチュード6.2で、<ruby>揺<rt>ゆ</rt></ruby>れの<ruby>強<rt>つよ</rt></ruby>さは6<ruby>強<rt>きょう</rt></ruby>でした。",
+   "zh": "地震的大小是里氏6.2级，震动强度是6强。",
+   "en": "The earthquake had a magnitude of 6.2, and the shaking was upper 6 in intensity.",
+   "t": [34.46, 42.31]
+  },
+  {
+   "ja": "この<ruby>地震<rt>じしん</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>東北新幹線<rt>とうほくしんかんせん</rt></ruby>と<ruby>秋田<rt>あきた</rt></ruby><ruby>新幹線<rt>しんかんせん</rt></ruby>が<ruby>一時<rt>いちじ</rt></ruby><ruby>運休<rt>うんきゅう</rt></ruby>しました。",
+   "zh": "由于这场地震的影响，东北新干线和秋田新干线暂时停运。",
+   "en": "Because of this earthquake, the Tohoku Shinkansen and Akita Shinkansen were temporarily suspended.",
+   "t": [43.01, 52.25]
+  },
+  {
+   "ja": "また、<ruby>高速道路<rt>こうそくどうろ</rt></ruby>も<ruby>交通<rt>こうつう</rt></ruby>が<ruby>止<rt>と</rt></ruby>まりました。",
+   "zh": "另外，高速公路的交通也中断了。",
+   "en": "Traffic on the expressways also stopped.",
+   "t": [52.95, 58.11]
+  },
+  {
+   "ja": "<ruby>八戸<rt>はちのへ</rt></ruby><ruby>市<rt>し</rt></ruby>と<ruby>上北<rt>かみきた</rt></ruby><ruby>郡<rt>ぐん</rt></ruby>では、すべての<ruby>小学校<rt>しょうがっこう</rt></ruby>と<ruby>中学校<rt>ちゅうがっこう</rt></ruby>が<ruby>休校<rt>きゅうこう</rt></ruby>になりました。",
+   "zh": "在八户市和上北郡，所有小学和初中都停课了。",
+   "en": "In Hachinohe City and Kamikita District, all elementary and junior high schools were closed.",
+   "t": [58.81, 67.43]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>のニュースです。<ruby>日経平均<rt>にっけいへいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>が<ruby>反発<rt>はんぱつ</rt></ruby>しました。",
+   "zh": "下一条新闻。日经平均股价出现反弹。",
+   "en": "Next news. The Nikkei Stock Average has rebounded.",
+   "t": [68.13, 75.33]
+  },
+  {
+   "ja": "25<ruby>日<rt>にち</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby><ruby>株式市場<rt>かぶしきしじょう</rt></ruby>で、<ruby>日経平均<rt>にっけいへいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>は2000<ruby>円<rt>えん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "25日的东京股市中，日经平均股价上涨了2000日元以上。",
+   "en": "On the Tokyo stock market on the 25th, the Nikkei Stock Average rose by more than 2,000 yen.",
+   "t": [76.03, 84.91]
+  },
+  {
+   "ja": "<ruby>株価<rt>かぶか</rt></ruby>は71000<ruby>円<rt>えん</rt></ruby>の<ruby>付近<rt>ふきん</rt></ruby>まで<ruby>回復<rt>かいふく</rt></ruby>しました。",
+   "zh": "股价恢复到71000日元左右。",
+   "en": "Stock prices recovered to around 71,000 yen.",
+   "t": [85.61, 91.22]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>のニュースです。ワールドカップでモロッコが<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "最后一条新闻。摩洛哥在世界杯上获胜。",
+   "en": "Last news. Morocco won at the World Cup.",
+   "t": [91.92, 98.88]
+  },
+  {
+   "ja": "モロッコがハイチに<ruby>勝<rt>か</rt></ruby>って、<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントに<ruby>進<rt>すす</rt></ruby>みました。",
+   "zh": "摩洛哥战胜了海地，晋级到决赛阶段。",
+   "en": "Morocco beat Haiti and advanced to the knockout stage.",
+   "t": [99.58, 105.97]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>は2<ruby>対<rt>つい</rt></ruby>2で<ruby>同点<rt>どうてん</rt></ruby>になっていました。",
+   "zh": "比赛当时是2比2打成平手。",
+   "en": "The game had been tied 2 to 2.",
+   "t": [106.67, 111.44]
+  },
+  {
+   "ja": "しかし、モロッコが<ruby>後半<rt>こうはん</rt></ruby>で3<ruby>点<rt>てん</rt></ruby>を<ruby>入<rt>い</rt></ruby>れて、<ruby>最終的<rt>さいしゅうてき</rt></ruby>に5<ruby>対<rt>つい</rt></ruby>2で<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "但是，摩洛哥在下半场打进3球，最终以5比2获胜。",
+   "en": "However, Morocco scored 3 goals in the second half and finally won 5 to 2.",
+   "t": [112.14, 120.64]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "ep059",
+ "lv": "N5-N4",
+ "date": "2026-07-11",
+ "title": "富山市ファミリーパークで、国の特別天然記念物ニホンライチョウのひな7羽がふ化",
+ "zh": "富山家庭公园7只特别天然纪念物日本雷鸟雏鸟孵化",
+ "en": "7 rare Japanese rock ptarmigan chicks hatch at Toyama Family Park",
+ "words": [
+  ["動物", "どうぶつ", "动物", "animal"],
+  ["赤ちゃん", "あかちゃん", "婴儿；宝宝", "baby"],
+  ["生まれる", "うまれる", "出生；诞生", "to be born"],
+  ["特別天然記念物", "とくべつてんねんきねんぶつ", "特别天然纪念物", "special natural monument"],
+  ["鳥", "とり", "鸟", "bird"],
+  ["めずらしい", "めずらしい", "稀有的；罕见的", "rare; unusual"],
+  ["数", "かず", "数量", "number; count"],
+  ["少ない", "すくない", "少", "few; scarce"],
+  ["絶滅", "ぜつめつ", "灭绝", "extinction"],
+  ["心配", "しんぱい", "担心", "worry; concern"],
+  ["体", "からだ", "身体", "body"],
+  ["重さ", "おもさ", "重量", "weight"],
+  ["卵", "たまご", "蛋；卵", "egg"],
+  ["人工授精", "じんこうじゅせい", "人工授精", "artificial insemination"],
+  ["2年ぶり", "にねんぶり", "时隔两年", "first time in two years"],
+  ["弱い", "よわい", "弱；虚弱", "weak"],
+  ["大切に", "たいせつに", "珍重地；小心地", "carefully; with care"],
+  ["育てる", "そだてる", "养育；培育", "to raise; to bring up"],
+  ["育つ", "そだつ", "成长", "to grow up"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>動物<rt>どうぶつ</rt></ruby>のうれしいニュースです。",
+   "zh": "这是一条关于动物的好消息。",
+   "en": "This is happy news about animals.",
+   "t": [22.31, 26.2]
+  },
+  {
+   "ja": "<ruby>富山市<rt>とやまし</rt></ruby>ファミリーパークで、ライチョウの<ruby>赤<rt>あか</rt></ruby>ちゃんが7<ruby>羽<rt>わ</rt></ruby><ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "在富山市家庭公园，出生了7只雷鸟宝宝。",
+   "en": "Seven rock ptarmigan chicks were born at Toyama Municipal Family Park.",
+   "t": [26.9, 34.05]
+  },
+  {
+   "ja": "ライチョウは、<ruby>国<rt>くに</rt></ruby>の<ruby>特別<rt>とくべつ</rt></ruby><ruby>天然記念物<rt>てんねんきねんぶつ</rt></ruby>です。",
+   "zh": "雷鸟是国家的特别天然纪念物。",
+   "en": "The rock ptarmigan is a nationally designated special natural monument.",
+   "t": [34.75, 40.54]
+  },
+  {
+   "ja": "<ruby>高<rt>たか</rt></ruby>い<ruby>山<rt>やま</rt></ruby>にすむ、めずらしい<ruby>鳥<rt>とり</rt></ruby>です。",
+   "zh": "它是一种生活在高山上的稀有鸟类。",
+   "en": "It is a rare bird that lives in high mountains.",
+   "t": [41.24, 46.18]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>数<rt>かず</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なくなっていて、<ruby>絶滅<rt>ぜつめつ</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>されています。",
+   "zh": "如今数量在减少，人们担心它会灭绝。",
+   "en": "Its numbers are now low, and there are worries it could go extinct.",
+   "t": [46.88, 54.25]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは、7<ruby>月<rt>がつ</rt></ruby>6<ruby>日<rt>むいか</rt></ruby>から7<ruby>日<rt>なのか</rt></ruby>にかけて<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "宝宝们是在7月6日到7日之间出生的。",
+   "en": "The chicks were born between July 6th and 7th.",
+   "t": [54.95, 61.43]
+  },
+  {
+   "ja": "<ruby>体<rt>からだ</rt></ruby>の<ruby>重<rt>おも</rt></ruby>さは、16グラムから19グラムぐらいです。",
+   "zh": "体重大约在16克到19克之间。",
+   "en": "They weigh about 16 to 19 grams.",
+   "t": [62.13, 68.94]
+  },
+  {
+   "ja": "とても<ruby>小<rt>ちい</rt></ruby>さくて、かわいいです。",
+   "zh": "非常小，很可爱。",
+   "en": "They are very small and cute.",
+   "t": [69.64, 74.01]
+  },
+  {
+   "ja": "6<ruby>羽<rt>わ</rt></ruby>は、お<ruby>父<rt>とう</rt></ruby>さんとお<ruby>母<rt>かあ</rt></ruby>さんの<ruby>卵<rt>たまご</rt></ruby>から<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "有6只是从爸爸和妈妈的蛋里出生的。",
+   "en": "Six were born from eggs laid by a father and mother.",
+   "t": [74.71, 81.26]
+  },
+  {
+   "ja": "1<ruby>羽<rt>わ</rt></ruby>は、<ruby>人工<rt>じんこう</rt></ruby><ruby>授精<rt>じゅせい</rt></ruby>の<ruby>卵<rt>たまご</rt></ruby>から<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "有1只是从人工授精的蛋里出生的。",
+   "en": "One was born from an egg produced by artificial insemination.",
+   "t": [81.96, 87.8]
+  },
+  {
+   "ja": "このパークで<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれたのは、2<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "这个公园里出生宝宝，还是时隔两年。",
+   "en": "This is the first time in two years that chicks have been born at this park.",
+   "t": [88.5, 94.47]
+  },
+  {
+   "ja": "<ruby>生<rt>う</rt></ruby>まれてから2<ruby>週間<rt>しゅうかん</rt></ruby>は、<ruby>体<rt>からだ</rt></ruby>がとても<ruby>弱<rt>よわ</rt></ruby>いです。",
+   "zh": "出生后的两周里，身体非常虚弱。",
+   "en": "For two weeks after they are born, their bodies are very weak.",
+   "t": [95.17, 101.29]
+  },
+  {
+   "ja": "パークの<ruby>人<rt>ひと</rt></ruby>は、<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>育<rt>そだ</rt></ruby>てています。",
+   "zh": "公园的工作人员正在精心养育宝宝们。",
+   "en": "People at the park are carefully raising the chicks.",
+   "t": [101.99, 108.11]
+  },
+  {
+   "ja": "みんな、<ruby>元気<rt>げんき</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きく<ruby>育<rt>そだ</rt></ruby>ってほしいです。",
+   "zh": "希望它们都能健康茁壮地长大。",
+   "en": "Everyone hopes they will grow up big and healthy.",
+   "t": [108.81, 114.09]
+  }
+ ]
+}

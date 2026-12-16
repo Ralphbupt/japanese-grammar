@@ -1,0 +1,98 @@
+{
+ "id": "ep274",
+ "lv": "N4-N3",
+ "date": "2026-11-09",
+ "title": "銀座で車に「にせの基地局」、スマホ1万台が圏外に",
+ "zh": "银座车载“伪基站”致上万部手机断信号",
+ "en": "Fake phone tower in a car knocks out 10,000 phones in Ginza",
+ "words": [
+  ["逮捕", "たいほ", "逮捕", "arrest"],
+  ["疑い", "うたがい", "嫌疑，怀疑", "suspicion, doubt"],
+  ["圏外", "けんがい", "不在服务区，无信号", "out of range, no signal"],
+  ["にせ", "にせ", "假的，冒牌", "fake, counterfeit"],
+  ["仕組み", "しくみ", "结构，机制，原理", "system, mechanism, how something works"],
+  ["誘導", "ゆうどう", "引导，诱导", "guiding, leading (someone somewhere)"],
+  ["ねらう", "ねらう", "瞄准，以……为目标", "to aim at, to target"],
+  ["被害", "ひがい", "受害，损失", "damage, harm; being a victim"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>警視庁<rt>けいしちょう</rt></ruby>は<ruby>9日<rt>ここのか</rt></ruby>、<ruby>中国籍<rt>ちゅうごくせき</rt></ruby>の31<ruby>歳<rt>さい</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>を<ruby>逮捕<rt>たいほ</rt></ruby>したと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "东京警视厅9日宣布，逮捕了一名31岁的中国籍男子。",
+   "en": "On the 9th, the Tokyo Metropolitan Police announced the arrest of a 31-year-old Chinese man.",
+   "t": [13.96, 23.34]
+  },
+  {
+   "ja": "<ruby>男<rt>おとこ</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>銀座<rt>ぎんざ</rt></ruby>で、<ruby>車<rt>くるま</rt></ruby>に<ruby>積<rt>つ</rt></ruby>んだ<ruby>機械<rt>きかい</rt></ruby>から、<ruby>許可<rt>きょか</rt></ruby>なく<ruby>強<rt>つよ</rt></ruby>い<ruby>電波<rt>でんぱ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>した<ruby>疑<rt>うたが</rt></ruby>いがもたれています。",
+   "zh": "该男子涉嫌在东京银座，未经许可从车上装载的设备发出强电波。",
+   "en": "The man is suspected of sending out strong radio waves without permission from a device loaded in a car in Ginza, Tokyo.",
+   "t": [24.04, 35.61]
+  },
+  {
+   "ja": "<ruby>7日<rt>なのか</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>3<ruby>時半<rt>じはん</rt></ruby>ごろ、<ruby>銀座<rt>ぎんざ</rt></ruby>4<ruby>丁目<rt>ちょうめ</rt></ruby>の<ruby>交差点<rt>こうさてん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くで、<ruby>警戒<rt>けいかい</rt></ruby>していた<ruby>警察官<rt>けいさつかん</rt></ruby>が<ruby>男<rt>おとこ</rt></ruby>を<ruby>捕<rt>つか</rt></ruby>まえました。",
+   "zh": "7日下午3点半左右，在银座四丁目十字路口附近，正在巡逻戒备的警察抓住了该男子。",
+   "en": "Around 3:30 p.m. on the 7th, police officers on patrol caught the man near the Ginza 4-chome intersection.",
+   "t": [36.31, 48.52]
+  },
+  {
+   "ja": "この<ruby>電波<rt>でんぱ</rt></ruby>のせいで、<ruby>周<rt>まわ</rt></ruby>りにあった1<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>のスマートフォンが、およそ1<ruby>時間<rt>じかん</rt></ruby>、「<ruby>圏外<rt>けんがい</rt></ruby>」になりました。",
+   "zh": "由于这些电波，周围一万多部智能手机在大约1小时内处于“无信号”状态。",
+   "en": "Because of these radio waves, more than 10,000 smartphones nearby were \"out of service\" for about an hour.",
+   "t": [49.22, 61.03]
+  },
+  {
+   "ja": "<ruby>車<rt>くるま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>機械<rt>きかい</rt></ruby>は、<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>の「にせの<ruby>基地局<rt>きちきょく</rt></ruby>」として<ruby>使<rt>つか</rt></ruby>われていたとみられています。",
+   "zh": "车内的设备被认为是被当作手机的“伪基站”使用的。",
+   "en": "The device in the car is believed to have been used as a fake mobile phone base station.",
+   "t": [61.73, 72.15]
+  },
+  {
+   "ja": "<ruby>電波<rt>でんぱ</rt></ruby>は、<ruby>少<rt>すく</rt></ruby>なくとも<ruby>半径<rt>はんけい</rt></ruby>500メートルまで<ruby>届<rt>とど</rt></ruby>いていました。",
+   "zh": "电波至少覆盖了半径500米的范围。",
+   "en": "The radio waves reached at least a 500-meter radius.",
+   "t": [72.85, 79.98]
+  },
+  {
+   "ja": "<ruby>機械<rt>きかい</rt></ruby>は、「2G」という<ruby>古<rt>ふる</rt></ruby>い<ruby>通信<rt>つうしん</rt></ruby>の<ruby>仕組<rt>しく</rt></ruby>みを<ruby>使<rt>つか</rt></ruby>っていました。",
+   "zh": "该设备使用的是名为“2G”的旧通信方式。",
+   "en": "The device used an old communication system called \"2G.\"",
+   "t": [80.68, 87.83]
+  },
+  {
+   "ja": "<ruby>男<rt>おとこ</rt></ruby>は、この<ruby>車<rt>くるま</rt></ruby>で、<ruby>銀座<rt>ぎんざ</rt></ruby>や<ruby>新宿<rt>しんじゅく</rt></ruby>など、<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い<ruby>町<rt>まち</rt></ruby>を<ruby>走<rt>はし</rt></ruby>っていたということです。",
+   "zh": "据说，该男子曾开着这辆车在银座、新宿等人多的街区行驶。",
+   "en": "The man reportedly drove this car around crowded areas such as Ginza and Shinjuku.",
+   "t": [88.53, 98.78]
+  },
+  {
+   "ja": "<ruby>近<rt>ちか</rt></ruby>くにいた<ruby>人<rt>ひと</rt></ruby>のスマートフォンには、「クレジットカードの<ruby>支払<rt>しはら</rt></ruby>いが<ruby>止<rt>と</rt></ruby>まっている」という<ruby>中国語<rt>ちゅうごくご</rt></ruby>のメッセージが<ruby>届<rt>とど</rt></ruby>き、にせのサイトに<ruby>誘導<rt>ゆうどう</rt></ruby>していました。",
+   "zh": "附近的人的智能手机收到了写着“信用卡付款已被暂停”的中文短信，把人引导到虚假网站。",
+   "en": "Smartphones of people nearby received Chinese messages saying \"your credit card payments have been stopped,\" which led them to fake websites.",
+   "t": [99.48, 114.21]
+  },
+  {
+   "ja": "<ruby>警視庁<rt>けいしちょう</rt></ruby>は、<ruby>中国人<rt>ちゅうごくじん</rt></ruby>の<ruby>観光客<rt>かんこうきゃく</rt></ruby>などをねらった<ruby>詐欺<rt>さぎ</rt></ruby>だとみて<ruby>調<rt>しら</rt></ruby>べています。",
+   "zh": "警视厅认为这是针对中国游客等人的诈骗，正在进行调查。",
+   "en": "The police believe it was a scam targeting Chinese tourists and others, and are investigating.",
+   "t": [114.91, 123.43]
+  },
+  {
+   "ja": "これまでに18<ruby>人<rt>にん</rt></ruby>が<ruby>被害<rt>ひがい</rt></ruby>にあい、カードを<ruby>勝手<rt>かって</rt></ruby>に<ruby>使<rt>つか</rt></ruby>われた<ruby>被害<rt>ひがい</rt></ruby>は、およそ400<ruby>万円<rt>まんえん</rt></ruby>にのぼるということです。",
+   "zh": "据说，迄今已有18人受害，信用卡被盗刷的损失约达400万日元。",
+   "en": "So far 18 people have been victims, and the losses from cards used without permission reportedly reach about 4 million yen.",
+   "t": [124.13, 135.96]
+  },
+  {
+   "ja": "<ruby>調<rt>しら</rt></ruby>べに<ruby>対<rt>たい</rt></ruby>し、<ruby>男<rt>おとこ</rt></ruby>は「<ruby>車<rt>くるま</rt></ruby>に<ruby>無線機<rt>むせんき</rt></ruby>は<ruby>積<rt>つ</rt></ruby>んでいないし、<ruby>知<rt>し</rt></ruby>らない」と<ruby>話<rt>はな</rt></ruby>し、<ruby>疑<rt>うたが</rt></ruby>いを<ruby>否認<rt>ひにん</rt></ruby>しています。",
+   "zh": "面对调查，该男子称“车上没有装无线电设备，我不知道”，否认了嫌疑。",
+   "en": "Under questioning, the man said, \"I didn't have a radio in the car, and I don't know about it,\" denying the allegations.",
+   "t": [136.66, 148.42]
+  },
+  {
+   "ja": "<ruby>携帯電話<rt>けいたいでんわ</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>電波<rt>でんぱ</rt></ruby>をじゃまする<ruby>事件<rt>じけん</rt></ruby>で、<ruby>警察<rt>けいさつ</rt></ruby>が<ruby>取<rt>と</rt></ruby>り<ruby>締<rt>し</rt></ruby>まったのは、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてだということです。",
+   "zh": "据说，这是全国首次由警方查处干扰手机运营商电波的案件。",
+   "en": "This is reportedly the first time in Japan that police have cracked down on a case of interfering with a mobile carrier's radio waves.",
+   "t": [149.12, 160.52]
+  }
+ ]
+}

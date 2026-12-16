@@ -1,0 +1,109 @@
+{
+ "id": "ep332",
+ "lv": "N4-N3",
+ "date": "2026-12-08",
+ "title": "京都市バス、観光客は360円・市民は200円に　全国初の「二重価格」",
+ "zh": "京都市营公交将实行双重价格：游客360日元，市民200日元",
+ "en": "Kyoto city buses to charge visitors 360 yen, residents 200 yen",
+ "words": [
+  ["運賃", "うんちん", "车费；票价", "fare (for a bus, train, etc.)"],
+  ["可決する", "かけつする", "表决通过", "to pass (a bill or plan) by vote"],
+  ["一方", "いっぽう", "另一方面", "on the other hand; meanwhile"],
+  ["混雑する", "こんざつする", "拥挤；混杂", "to be crowded; to be congested"],
+  ["確認する", "かくにんする", "确认", "to check; to confirm"],
+  ["割引", "わりびき", "折扣；打折", "discount"],
+  ["目指す", "めざす", "以……为目标", "to aim for"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>京都市<rt>きょうとし</rt></ruby>の<ruby>議会<rt>ぎかい</rt></ruby>は<ruby>8日<rt>ようか</rt></ruby>、<ruby>市<rt>し</rt></ruby>バスの<ruby>運賃<rt>うんちん</rt></ruby>を、<ruby>市民<rt>しみん</rt></ruby>とそれ<ruby>以外<rt>いがい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>で<ruby>変<rt>か</rt></ruby>える「<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>」の<ruby>案<rt>あん</rt></ruby>を<ruby>可決<rt>かけつ</rt></ruby>しました。",
+   "zh": "京都市议会8日通过了一项方案，对市营公交车实行“双重价格”，市民与非市民的票价不同。",
+   "en": "On the 8th, the Kyoto city council passed a plan for \"dual pricing\" that sets different city bus fares for residents and everyone else.",
+   "t": [13.5, 26.15]
+  },
+  {
+   "ja": "<ruby>公共<rt>こうきょう</rt></ruby>の<ruby>交通<rt>こうつう</rt></ruby>で<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まれば、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "如果公共交通开始实行双重价格，这将是全国首例。",
+   "en": "If dual pricing starts on public transport, it will be the first time in Japan.",
+   "t": [26.85, 34.36]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>市<rt>し</rt></ruby>バスの<ruby>運賃<rt>うんちん</rt></ruby>は、<ruby>大人<rt>おとな</rt></ruby>1<ruby>回<rt>かい</rt></ruby>230<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "目前，市营公交车的票价是成人每次230日元。",
+   "en": "Right now, the city bus fare is 230 yen per ride for adults.",
+   "t": [35.06, 42.57]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>運賃<rt>うんちん</rt></ruby>では、<ruby>京都市民<rt>きょうとしみん</rt></ruby>は200<ruby>円<rt>えん</rt></ruby>に<ruby>安<rt>やす</rt></ruby>くなります。",
+   "zh": "按照新票价，京都市民的票价将降到200日元。",
+   "en": "Under the new fares, Kyoto residents will pay less: 200 yen.",
+   "t": [43.27, 50.69]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>観光客<rt>かんこうきゃく</rt></ruby>など、<ruby>市民<rt>しみん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>は360<ruby>円<rt>えん</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "另一方面，游客等非市民的票价将涨到360日元。",
+   "en": "On the other hand, tourists and others who are not residents will pay more: 360 yen.",
+   "t": [51.39, 60.24]
+  },
+  {
+   "ja": "<ruby>市民<rt>しみん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>の<ruby>運賃<rt>うんちん</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>の1.8<ruby>倍<rt>ばい</rt></ruby>になります。",
+   "zh": "非市民的票价将是市民的1.8倍。",
+   "en": "The fare for non-residents will be 1.8 times the resident fare.",
+   "t": [60.94, 68.31]
+  },
+  {
+   "ja": "<ruby>京都<rt>きょうと</rt></ruby>では<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えて、バスが<ruby>混雑<rt>こんざつ</rt></ruby>し、<ruby>市民<rt>しみん</rt></ruby>が<ruby>乗<rt>の</rt></ruby>りにくくなっていました。",
+   "zh": "在京都，游客增多导致公交车拥挤，市民越来越难坐上车。",
+   "en": "In Kyoto, tourists have increased, buses have become crowded, and it has become hard for residents to ride.",
+   "t": [69.01, 78.28]
+  },
+  {
+   "ja": "<ruby>市<rt>し</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>の<ruby>運賃<rt>うんちん</rt></ruby>を<ruby>安<rt>やす</rt></ruby>くして、<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>来<rt>く</rt></ruby>ることのよさを<ruby>市民<rt>しみん</rt></ruby>に<ruby>感<rt>かん</rt></ruby>じてもらいたいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "市政府希望通过降低市民票价，让市民感受到游客到来带来的好处。",
+   "en": "The city hopes that by lowering residents' fares, residents will feel the benefits of tourists coming.",
+   "t": [78.98, 90.52]
+  },
+  {
+   "ja": "<ruby>市民<rt>しみん</rt></ruby>かどうかは、<ruby>前<rt>まえ</rt></ruby>もってマイナンバーカードを<ruby>交通<rt>こうつう</rt></ruby><ruby>系<rt>けい</rt></ruby>ICカードなどと<ruby>結<rt>むす</rt></ruby>びつけて、<ruby>確認<rt>かくにん</rt></ruby>します。",
+   "zh": "是否为市民，将通过事先把“个人编号卡”与交通IC卡等绑定来确认。",
+   "en": "Whether someone is a resident will be checked by linking their My Number card in advance to a transit IC card or similar.",
+   "t": [91.22, 102.16]
+  },
+  {
+   "ja": "ただし、<ruby>現金<rt>げんきん</rt></ruby>で<ruby>払<rt>はら</rt></ruby>うと、<ruby>市民<rt>しみん</rt></ruby>も200<ruby>円<rt>えん</rt></ruby>にはなりません。",
+   "zh": "不过，如果用现金支付，市民也不能享受200日元的票价。",
+   "en": "However, if you pay in cash, even residents will not get the 200-yen fare.",
+   "t": [102.86, 110.14]
+  },
+  {
+   "ja": "<ruby>市<rt>し</rt></ruby>の<ruby>外<rt>そと</rt></ruby>から<ruby>学校<rt>がっこう</rt></ruby>に<ruby>通<rt>かよ</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>のためには、<ruby>割引<rt>わりびき</rt></ruby>の<ruby>乗車券<rt>じょうしゃけん</rt></ruby>も<ruby>売<rt>う</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "对于从市外来上学的人，还计划出售打折乘车券。",
+   "en": "For people who come from outside the city to go to school, the city also plans to sell discount tickets.",
+   "t": [110.84, 119.38]
+  },
+  {
+   "ja": "<ruby>市<rt>し</rt></ruby>は、<ruby>来年度<rt>らいねんど</rt></ruby>のうちに<ruby>新<rt>あたら</rt></ruby>しい<ruby>運賃<rt>うんちん</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めることを<ruby>目指<rt>めざ</rt></ruby>しています。",
+   "zh": "市政府的目标是在下个年度内开始实行新票价。",
+   "en": "The city aims to start the new fares within the next fiscal year.",
+   "t": [120.08, 128.1]
+  },
+  {
+   "ja": "また、<ruby>京都市<rt>きょうとし</rt></ruby>は、<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>観光地<rt>かんこうち</rt></ruby>の<ruby>二条城<rt>にじょうじょう</rt></ruby>でも、<ruby>二重<rt>にじゅう</rt></ruby><ruby>価格<rt>かかく</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めます。",
+   "zh": "此外，京都市还将在著名景点二条城实行双重价格。",
+   "en": "Kyoto City will also start dual pricing at Nijo Castle, a famous tourist spot.",
+   "t": [128.8, 138.13]
+  },
+  {
+   "ja": "<ruby>来年<rt>らいねん</rt></ruby>6<ruby>月<rt>がつ</rt></ruby>から、<ruby>二条城<rt>にじょうじょう</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>は、<ruby>市民<rt>しみん</rt></ruby>が1000<ruby>円<rt>えん</rt></ruby>、<ruby>市民<rt>しみん</rt></ruby><ruby>以外<rt>いがい</rt></ruby>は2000<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "从明年6月起，二条城的门票价格将变为市民1000日元、非市民2000日元。",
+   "en": "From June next year, the Nijo Castle fee will be 1,000 yen for residents and 2,000 yen for everyone else.",
+   "t": [138.83, 149.49]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>は1300<ruby>円<rt>えん</rt></ruby>で、<ruby>増<rt>ふ</rt></ruby>えたお<ruby>金<rt>かね</rt></ruby>は、<ruby>古<rt>ふる</rt></ruby>い<ruby>建物<rt>たてもの</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ることなどに<ruby>使<rt>つか</rt></ruby>われます。",
+   "zh": "现在的价格是1300日元，增加的收入将用于保护古老建筑等。",
+   "en": "The current fee is 1,300 yen, and the extra money will be used for things like protecting the old buildings.",
+   "t": [150.19, 160.51]
+  }
+ ]
+}

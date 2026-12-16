@@ -1,0 +1,96 @@
+{
+ "id": "ep212",
+ "lv": "N4-N3",
+ "date": "2026-10-09",
+ "title": "エルニーニョ現象、観測史上最強に",
+ "zh": "厄尔尼诺现象达观测史上最强",
+ "en": "El Nino reaches its strongest level on record",
+ "words": [
+  ["現象", "げんしょう", "现象", "phenomenon"],
+  ["沖", "おき", "海上，近海", "offshore, open sea"],
+  ["基準", "きじゅん", "基准，标准", "standard, baseline"],
+  ["統計", "とうけい", "统计", "statistics"],
+  ["記録", "きろく", "记录", "record"],
+  ["見込み", "みこみ", "预计，估计", "expectation, outlook"],
+  ["確率", "かくりつ", "概率", "probability"],
+  ["各地", "かくち", "各地", "various places"],
+  ["暖冬", "だんとう", "暖冬", "mild winter"],
+  ["遅れる", "おくれる", "迟到，推迟", "to be late, to be delayed"],
+  ["低気圧", "ていきあつ", "低气压", "low pressure (system)"],
+  ["呼びかける", "よびかける", "呼吁", "to call on, to urge"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>9日<rt>ここのか</rt></ruby>、「エルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>」が、これまででいちばん<ruby>強<rt>つよ</rt></ruby>くなったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "9日，日本气象厅宣布，“厄尔尼诺现象”达到了有史以来最强的程度。",
+   "en": "On the 9th, the Japan Meteorological Agency announced that the El Nino phenomenon has become the strongest ever.",
+   "t": [16.31, 26.08]
+  },
+  {
+   "ja": "エルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>は、<ruby>南<rt>みなみ</rt></ruby>アメリカのペルーの<ruby>沖<rt>おき</rt></ruby>で、<ruby>海<rt>うみ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>の<ruby>温度<rt>おんど</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなる<ruby>現象<rt>げんしょう</rt></ruby>です。",
+   "zh": "厄尔尼诺现象是南美洲秘鲁近海海水温度升高的现象。",
+   "en": "El Nino is a phenomenon in which the temperature of the sea water rises off the coast of Peru in South America.",
+   "t": [26.78, 37.15]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>のペルー<ruby>沖<rt>おき</rt></ruby>の<ruby>海面<rt>かいめん</rt></ruby><ruby>水温<rt>すいおん</rt></ruby>は28.9<ruby>度<rt>ど</rt></ruby>で、<ruby>基準<rt>きじゅん</rt></ruby>の<ruby>値<rt>あたい</rt></ruby>より4.0<ruby>度<rt>ど</rt></ruby><ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "9月秘鲁近海的海面水温为28.9度，比基准值高出4.0度。",
+   "en": "In September, the sea surface temperature off Peru was 28.9 degrees, 4.0 degrees higher than the reference value.",
+   "t": [37.85, 48.82]
+  },
+  {
+   "ja": "これは、<ruby>統計<rt>とうけい</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた1949<ruby>年<rt>ねん</rt></ruby><ruby>以降<rt>いこう</rt></ruby>で、<ruby>最<rt>もっと</rt></ruby>も<ruby>高<rt>たか</rt></ruby>い<ruby>値<rt>あたい</rt></ruby>です。",
+   "zh": "这是自1949年开始统计以来的最高值。",
+   "en": "This is the highest value since statistics began in 1949.",
+   "t": [49.52, 59.33]
+  },
+  {
+   "ja": "これまでの<ruby>記録<rt>きろく</rt></ruby>は、1997<ruby>年<rt>ねん</rt></ruby>12<ruby>月<rt>がつ</rt></ruby>の、プラス3.6<ruby>度<rt>ど</rt></ruby>でした。",
+   "zh": "此前的纪录是1997年12月的高出3.6度。",
+   "en": "The previous record was plus 3.6 degrees, in December 1997.",
+   "t": [60.03, 69.56]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によると、<ruby>海<rt>うみ</rt></ruby>の<ruby>水温<rt>すいおん</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby>から12<ruby>月<rt>がつ</rt></ruby>ごろにピークを<ruby>迎<rt>むか</rt></ruby>える<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "据气象厅称，海水温度预计将在11月至12月左右达到峰值。",
+   "en": "According to the Japan Meteorological Agency, sea temperatures are expected to peak around November to December.",
+   "t": [70.26, 80.68]
+  },
+  {
+   "ja": "<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>も、エルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く<ruby>確率<rt>かくりつ</rt></ruby>は、100パーセントだということです。",
+   "zh": "据说整个冬天厄尔尼诺现象持续的概率为100%。",
+   "en": "The agency says the probability that El Nino will continue through the winter is 100 percent.",
+   "t": [81.38, 90.45]
+  },
+  {
+   "ja": "エルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>が<ruby>起<rt>お</rt></ruby>きると、<ruby>世界<rt>せかい</rt></ruby>の<ruby>各地<rt>かくち</rt></ruby>で、いつもと<ruby>違<rt>ちが</rt></ruby>う<ruby>天気<rt>てんき</rt></ruby>になりやすくなります。",
+   "zh": "厄尔尼诺现象发生时，世界各地容易出现与平时不同的天气。",
+   "en": "When El Nino occurs, unusual weather tends to occur in various parts of the world.",
+   "t": [91.15, 100.72]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、この<ruby>冬<rt>ふゆ</rt></ruby>は、<ruby>平年<rt>へいねん</rt></ruby>より<ruby>気温<rt>きおん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い「<ruby>暖冬<rt>だんとう</rt></ruby>」になる<ruby>可能性<rt>かのうせい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いとみられています。",
+   "zh": "在日本，今年冬天很可能成为气温高于常年的“暖冬”。",
+   "en": "In Japan, this winter is considered likely to be a \"warm winter,\" with temperatures higher than normal.",
+   "t": [101.42, 112.34]
+  },
+  {
+   "ja": "1997<ruby>年<rt>ねん</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>いエルニーニョ<ruby>現象<rt>げんしょう</rt></ruby>が<ruby>起<rt>お</rt></ruby>きたときも、<ruby>冬<rt>ふゆ</rt></ruby>が<ruby>来<rt>く</rt></ruby>るのが<ruby>遅<rt>おく</rt></ruby>れました。",
+   "zh": "1997年发生强厄尔尼诺现象时，冬天的到来也推迟了。",
+   "en": "When a strong El Nino occurred in 1997, the arrival of winter was also delayed.",
+   "t": [113.04, 122.72]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>低気圧<rt>ていきあつ</rt></ruby>の<ruby>活動<rt>かつどう</rt></ruby>が<ruby>活発<rt>かっぱつ</rt></ruby>になりやすく、<ruby>大雨<rt>おおあめ</rt></ruby>や<ruby>大雪<rt>おおゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るおそれもあります。",
+   "zh": "另一方面，低气压活动容易变得活跃，也有可能下大雨或大雪。",
+   "en": "On the other hand, low-pressure systems tend to become more active, and there is a risk of heavy rain and heavy snow.",
+   "t": [123.42, 133.59]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>最新<rt>さいしん</rt></ruby>の<ruby>気象情報<rt>きしょうじょうほう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象厅呼吁大家确认最新的气象信息。",
+   "en": "The Japan Meteorological Agency is urging people to check the latest weather information.",
+   "t": [134.29, 142.26]
+  }
+ ]
+}

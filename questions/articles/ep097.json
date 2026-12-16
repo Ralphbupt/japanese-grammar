@@ -1,0 +1,118 @@
+{
+ "id": "ep097",
+ "lv": "N4-N3",
+ "date": "2026-08-03",
+ "title": "円安是正へ、日米が15年ぶりの協調介入",
+ "zh": "为纠正日元贬值 日美15年来首次联合干预汇市",
+ "en": "Japan and US jointly intervene to curb weak yen, first in 15 years",
+ "words": [
+  ["為替介入", "かわせかいにゅう", "外汇干预", "currency intervention"],
+  ["財務省", "ざいむしょう", "财务省（财政部）", "Ministry of Finance"],
+  ["協調", "きょうちょう", "协调、协同", "coordination; cooperation"],
+  ["実施", "じっし", "实施", "implementation; carrying out"],
+  ["通貨", "つうか", "货币", "currency"],
+  ["安定", "あんてい", "稳定", "stability"],
+  ["中央銀行", "ちゅうおうぎんこう", "中央银行", "central bank"],
+  ["価値", "かち", "价值", "value; worth"],
+  ["円安", "えんやす", "日元贬值", "weak yen"],
+  ["円高", "えんだか", "日元升值", "strong yen"],
+  ["輸入品", "ゆにゅうひん", "进口商品", "imported goods"],
+  ["行き過ぎる", "いきすぎる", "过度、过头", "to go too far"],
+  ["相場", "そうば", "行情、汇率", "market rate; exchange rate"],
+  ["ちゅうちょ", "ちゅうちょ", "犹豫", "hesitation"],
+  ["共同", "きょうどう", "共同", "joint; shared"],
+  ["声明", "せいめい", "声明", "statement; declaration"],
+  ["輸出", "ゆしゅつ", "出口", "export"],
+  ["企業", "きぎょう", "企业", "company; enterprise"],
+  ["利益", "りえき", "利润", "profit"],
+  ["株価", "かぶか", "股价", "stock price"],
+  ["専門家", "せんもんか", "专家", "expert"],
+  ["危機", "きき", "危机", "crisis"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>片山<rt>かたやま</rt></ruby><ruby>財務<rt>ざいむ</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>は<ruby>今日<rt>きょう</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>とアメリカが<ruby>協力<rt>きょうりょく</rt></ruby>して、<ruby>円<rt>えん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う「<ruby>為替<rt>かわせ</rt></ruby><ruby>介入<rt>かいにゅう</rt></ruby>」を<ruby>行<rt>おこな</rt></ruby>ったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "片山财务大臣今天宣布，日本与美国合作实施了买入日元的“外汇干预”。",
+   "en": "Finance Minister Katayama announced today that Japan and the United States cooperated in a \"currency intervention\" to buy yen.",
+   "t": [22.6, 35.39]
+  },
+  {
+   "ja": "<ruby>介入<rt>かいにゅう</rt></ruby>は、アメリカの<ruby>時間<rt>じかん</rt></ruby>で7<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>に、<ruby>日本<rt>にほん</rt></ruby>の<ruby>財務<rt>ざいむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>が、アメリカの<ruby>財務<rt>ざいむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>と<ruby>協調<rt>きょうちょう</rt></ruby>して<ruby>実施<rt>じっし</rt></ruby>しました。",
+   "zh": "此次干预于美国时间7月31日，由日本财务省与美国财政部协调实施。",
+   "en": "The intervention was carried out by Japan's Ministry of Finance in coordination with the U.S. Treasury Department on July 31, U.S. time.",
+   "t": [36.09, 48.98]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>とアメリカが<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>為替<rt>かわせ</rt></ruby><ruby>介入<rt>かいにゅう</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>うのは、<ruby>東日本<rt>ひがしにほん</rt></ruby><ruby>大震災<rt>だいしんさい</rt></ruby>があった2011<ruby>年<rt>ねん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、15<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "日美两国联合实施外汇干预，是自2011年东日本大地震以来15年来的首次。",
+   "en": "It is the first time in 15 years, since 2011, the year of the Great East Japan Earthquake, that Japan and the United States have intervened in currency markets together.",
+   "t": [49.68, 62.78]
+  },
+  {
+   "ja": "<ruby>為替<rt>かわせ</rt></ruby><ruby>介入<rt>かいにゅう</rt></ruby>とは、<ruby>通貨<rt>つうか</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>を<ruby>安定<rt>あんてい</rt></ruby>させるために、<ruby>政府<rt>せいふ</rt></ruby>や<ruby>中央<rt>ちゅうおう</rt></ruby><ruby>銀行<rt>ぎんこう</rt></ruby>が、<ruby>市場<rt>しじょう</rt></ruby>でお<ruby>金<rt>かね</rt></ruby>を<ruby>売<rt>う</rt></ruby>ったり<ruby>買<rt>か</rt></ruby>ったりすることです。",
+   "zh": "所谓外汇干预，是指政府或中央银行为稳定货币价格而在市场上买卖货币。",
+   "en": "A currency intervention is when a government or central bank sells or buys money in the market to stabilize the value of a currency.",
+   "t": [63.48, 77.24]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>は、<ruby>円<rt>えん</rt></ruby>の<ruby>価値<rt>かち</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>下<rt>さ</rt></ruby>がる、<ruby>記録的<rt>きろくてき</rt></ruby>な<ruby>円安<rt>えんやす</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いていました。",
+   "zh": "最近，日元价值大幅下跌，创纪录的日元贬值持续。",
+   "en": "Recently, a record weak yen, with the value of the yen falling sharply, had continued.",
+   "t": [77.94, 86.67]
+  },
+  {
+   "ja": "<ruby>円安<rt>えんやす</rt></ruby>になると、<ruby>輸入品<rt>ゆにゅうひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がるため、<ruby>食料品<rt>しょくりょうひん</rt></ruby>やエネルギーなど、<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>必要<rt>ひつよう</rt></ruby>なものが<ruby>高<rt>たか</rt></ruby>くなります。",
+   "zh": "日元贬值后进口商品涨价，食品、能源等生活必需品变得更贵。",
+   "en": "When the yen gets weaker, the prices of imported goods go up, so things needed for daily life, such as food and energy, become more expensive.",
+   "t": [87.37, 99.76]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、「<ruby>行<rt>い</rt></ruby>き<ruby>過<rt>す</rt></ruby>ぎた<ruby>動<rt>うご</rt></ruby>きを<ruby>直<rt>なお</rt></ruby>すため」、ドルを<ruby>売<rt>う</rt></ruby>って<ruby>円<rt>えん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>介入<rt>かいにゅう</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>ったと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "政府解释说，为纠正“过度的波动”，实施了卖出美元、买入日元的干预。",
+   "en": "The government explains that it carried out an intervention to sell dollars and buy yen \"to correct excessive movements.\"",
+   "t": [100.46, 110.99]
+  },
+  {
+   "ja": "<ruby>介入<rt>かいにゅう</rt></ruby>の<ruby>後<rt>あと</rt></ruby>、<ruby>円<rt>えん</rt></ruby>の<ruby>価値<rt>かち</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がり、<ruby>円相場<rt>えんそうば</rt></ruby>は1ドル155<ruby>円台<rt>えんだい</rt></ruby>まで<ruby>円高<rt>えんだか</rt></ruby>が<ruby>進<rt>すす</rt></ruby>みました。",
+   "zh": "干预之后日元升值，汇率升至1美元兑155日元左右。",
+   "en": "After the intervention, the value of the yen rose, and the yen strengthened to the 155-yen range against the dollar.",
+   "t": [111.69, 122.23]
+  },
+  {
+   "ja": "<ruby>片山<rt>かたやま</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>は、「<ruby>必要<rt>ひつよう</rt></ruby>があれば、さらなる<ruby>協調<rt>きょうちょう</rt></ruby><ruby>介入<rt>かいにゅう</rt></ruby>も、ちゅうちょせず<ruby>実施<rt>じっし</rt></ruby>する」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "片山大臣表示：“如有必要，将毫不犹豫地实施进一步的协调干预。”",
+   "en": "Minister Katayama said, \"If necessary, we will not hesitate to carry out further coordinated intervention.\"",
+   "t": [122.93, 134.28]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>とアメリカの<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>今日<rt>きょう</rt></ruby>、<ruby>共同<rt>きょうどう</rt></ruby>の<ruby>声明<rt>せいめい</rt></ruby>も<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "日美两国政府今天还发表了共同声明。",
+   "en": "The Japanese and U.S. governments also released a joint statement today.",
+   "t": [134.98, 143.07]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>円高<rt>えんだか</rt></ruby>が<ruby>進<rt>すす</rt></ruby>むと、<ruby>輸出<rt>ゆしゅつ</rt></ruby><ruby>企業<rt>きぎょう</rt></ruby>の<ruby>利益<rt>りえき</rt></ruby>が<ruby>減<rt>へ</rt></ruby>るため、<ruby>株式市場<rt>かぶしきしじょう</rt></ruby>では<ruby>株<rt>かぶ</rt></ruby>が<ruby>売<rt>う</rt></ruby>られました。",
+   "zh": "另一方面，日元升值会减少出口企业的利润，股市上股票遭到抛售。",
+   "en": "Meanwhile, as a stronger yen reduces the profits of exporting companies, shares were sold on the stock market.",
+   "t": [143.77, 154.52]
+  },
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby><ruby>株式市場<rt>かぶしきしじょう</rt></ruby>では、<ruby>日経平均<rt>にっけいへいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>が<ruby>先週末<rt>せんしゅうまつ</rt></ruby>より607<ruby>円<rt>えん</rt></ruby><ruby>下<rt>さ</rt></ruby>がり、6<ruby>万<rt>まん</rt></ruby>3754<ruby>円<rt>えん</rt></ruby>90<ruby>銭<rt>せん</rt></ruby>で<ruby>取<rt>と</rt></ruby>り<ruby>引<rt>ひ</rt></ruby>きを<ruby>終<rt>お</rt></ruby>えました。",
+   "zh": "今天东京股市日经平均指数比上周末下跌607日元，以63754.90日元收盘。",
+   "en": "On the Tokyo stock market today, the Nikkei Stock Average fell 607 yen from the end of last week, closing at 63,754.90 yen.",
+   "t": [155.22, 171.66]
+  },
+  {
+   "ja": "<ruby>為替<rt>かわせ</rt></ruby><ruby>介入<rt>かいにゅう</rt></ruby>には<ruby>多<rt>おお</rt></ruby>くのお<ruby>金<rt>かね</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>なため、<ruby>二<rt>ふた</rt></ruby>つの<ruby>国<rt>くに</rt></ruby>が<ruby>協力<rt>きょうりょく</rt></ruby>するほうが、<ruby>効果<rt>こうか</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きいと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说外汇干预需要巨额资金，两国合作的效果更大。",
+   "en": "Because currency intervention requires a lot of money, it is said to be more effective when two countries cooperate.",
+   "t": [172.36, 184.02]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>は、「<ruby>危機<rt>きき</rt></ruby>のとき<ruby>以外<rt>いがい</rt></ruby>の<ruby>協調<rt>きょうちょう</rt></ruby><ruby>介入<rt>かいにゅう</rt></ruby>はとても<ruby>珍<rt>めずら</rt></ruby>しく、<ruby>日米<rt>にちべい</rt></ruby>の<ruby>強<rt>つよ</rt></ruby>い<ruby>協力関係<rt>きょうりょくかんけい</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>すものだ」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "专家表示：“非危机时期的协调干预非常罕见，显示了日美之间牢固的合作关系。”",
+   "en": "An expert says, \"Coordinated intervention outside of a crisis is very rare, and it shows the strong cooperative relationship between Japan and the United States.\"",
+   "t": [184.72, 198.48]
+  }
+ ]
+}

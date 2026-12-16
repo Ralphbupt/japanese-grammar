@@ -1,0 +1,92 @@
+{
+ "id": "ep037",
+ "lv": "N4-N3",
+ "date": "2026-06-29",
+ "title": "沖縄が梅雨明け、ワールドカップ決勝トーナメントの32チーム決定、京都駅で電車が脱線",
+ "zh": "冲绳出梅、世界杯32强确定、京都站电车脱轨",
+ "en": "Okinawa rainy season ends, World Cup last 32 set, Kyoto train derails",
+ "words": [
+  ["梅雨明け", "つゆあけ", "出梅；梅雨季结束", "end of the rainy season"],
+  ["高気圧", "こうきあつ", "高气压", "high-pressure system"],
+  ["組み合わせ", "くみあわせ", "对阵组合；搭配", "matchup; pairing; combination"],
+  ["対戦する", "たいせんする", "对战；交手", "to play against; to compete with"],
+  ["脱線", "だっせん", "脱轨；出轨", "derailment"],
+  ["けが人", "けがにん", "受伤者；伤者", "injured person"],
+  ["監督", "かんとく", "主教练；监督", "manager; head coach; director"],
+  ["復旧する", "ふっきゅうする", "恢复（运行）；复原", "to restore; to recover (service)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>沖縄<rt>おきなわ</rt></ruby>で<ruby>梅雨<rt>つゆ</rt></ruby>が<ruby>明<rt>あ</rt></ruby>けました。",
+   "zh": "冲绳的梅雨季结束了。",
+   "en": "The rainy season has ended in Okinawa.",
+   "t": [25.22, 28.7]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は29<ruby>日<rt>にち</rt></ruby>、<ruby>沖縄<rt>おきなわ</rt></ruby><ruby>地方<rt>ちほう</rt></ruby>が<ruby>梅雨明<rt>つゆあ</rt></ruby>けしたとみられると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "气象厅在29日发布，据推测冲绳地区已经出梅。",
+   "en": "On the 29th, the Japan Meteorological Agency announced that the rainy season appears to have ended in the Okinawa region.",
+   "t": [29.4, 37.8]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>梅雨明<rt>つゆあ</rt></ruby>けは、<ruby>平年<rt>へいねん</rt></ruby>より8<ruby>日<rt>ようか</rt></ruby><ruby>遅<rt>おそ</rt></ruby>く、<ruby>去年<rt>きょねん</rt></ruby>より22<ruby>日<rt>にち</rt></ruby><ruby>遅<rt>おそ</rt></ruby>いです。",
+   "zh": "今年的出梅比往年晚8天，比去年晚22天。",
+   "en": "This year's end of the rainy season is 8 days later than average and 22 days later than last year.",
+   "t": [38.5, 46.9]
+  },
+  {
+   "ja": "これから<ruby>沖縄<rt>おきなわ</rt></ruby>では、<ruby>太平洋<rt>たいへいよう</rt></ruby><ruby>高気圧<rt>こうきあつ</rt></ruby>に<ruby>覆<rt>おお</rt></ruby>われて、<ruby>暑<rt>あつ</rt></ruby>い<ruby>夏<rt>なつ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>きそうです。",
+   "zh": "接下来冲绳将被太平洋高气压笼罩，看起来炎热的夏天会持续下去。",
+   "en": "From now on, Okinawa will be covered by the Pacific high-pressure system, and a hot summer is likely to continue.",
+   "t": [47.6, 56.31]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>のニュースです。サッカーのワールドカップで、<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントに<ruby>進<rt>すす</rt></ruby>む32チームが<ruby>出<rt>だ</rt></ruby>そろいました。",
+   "zh": "下一条新闻。足球世界杯晋级淘汰赛的32支球队全部产生。",
+   "en": "Next news. At the soccer World Cup, the 32 teams advancing to the knockout stage have been decided.",
+   "t": [57.01, 68.12]
+  },
+  {
+   "ja": "グループステージが<ruby>終<rt>お</rt></ruby>わり、<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントの<ruby>組<rt>く</rt></ruby>み<ruby>合<rt>あ</rt></ruby>わせが<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "小组赛结束，淘汰赛的对阵已经确定。",
+   "en": "The group stage has ended, and the knockout stage matchups have been set.",
+   "t": [68.82, 76.09]
+  },
+  {
+   "ja": "<ruby>日本代表<rt>にほんだいひょう</rt></ruby>は、<ruby>次<rt>つぎ</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>でブラジルと<ruby>対戦<rt>たいせん</rt></ruby>します。",
+   "zh": "日本国家队下一场比赛将对阵巴西。",
+   "en": "Japan's national team will face Brazil in its next match.",
+   "t": [76.79, 82.98]
+  },
+  {
+   "ja": "<ruby>森保<rt>もりやす</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は「<ruby>勝<rt>か</rt></ruby>って<ruby>歴史<rt>れきし</rt></ruby>を<ruby>変<rt>か</rt></ruby>えたい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "森保教练说：“想要赢球，改写历史。”",
+   "en": "Coach Moriyasu said, \"We want to win and change history.\"",
+   "t": [83.68, 89.92]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>のニュースです。<ruby>京都駅<rt>きょうとえき</rt></ruby>で<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>脱線<rt>だっせん</rt></ruby>しました。",
+   "zh": "最后一条新闻。京都站发生了电车脱轨事故。",
+   "en": "Last news. A train derailed at Kyoto Station.",
+   "t": [90.62, 97.68]
+  },
+  {
+   "ja": "29<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>近鉄京都線<rt>きんてつきょうとせん</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>京都駅<rt>きょうとえき</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>脱線<rt>だっせん</rt></ruby>しました。",
+   "zh": "29日早上，近铁京都线的电车在京都站内脱轨了。",
+   "en": "On the morning of the 29th, a Kintetsu Kyoto Line train derailed inside Kyoto Station.",
+   "t": [98.38, 106.73]
+  },
+  {
+   "ja": "この<ruby>事故<rt>じこ</rt></ruby>で、<ruby>乗客<rt>じょうきゃく</rt></ruby>や<ruby>乗務員<rt>じょうむいん</rt></ruby>にけが<ruby>人<rt>にん</rt></ruby>はいませんでした。",
+   "zh": "这起事故中，乘客和乘务员都没有人受伤。",
+   "en": "No passengers or crew members were injured in this accident.",
+   "t": [107.43, 113.91]
+  },
+  {
+   "ja": "<ruby>近鉄<rt>きんてつ</rt></ruby>は<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べて、<ruby>早<rt>はや</rt></ruby>く<ruby>復旧<rt>ふっきゅう</rt></ruby>したいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "近铁表示，将调查原因，希望尽快恢复运行。",
+   "en": "Kintetsu says it will investigate the cause and wants to restore service quickly.",
+   "t": [114.61, 121.52]
+  }
+ ]
+}

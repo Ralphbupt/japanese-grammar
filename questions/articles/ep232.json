@@ -1,0 +1,96 @@
+{
+ "id": "ep232",
+ "lv": "N4-N3",
+ "date": "2026-10-19",
+ "title": "アジアパラ競技大会が名古屋で開幕、日本で初開催",
+ "zh": "亚洲残运会在名古屋开幕 日本首次举办",
+ "en": "Asian Para Games open in Nagoya, the first ever held in Japan",
+ "words": [
+  ["競技", "きょうぎ", "比赛，竞技", "competition, sporting event"],
+  ["初めて", "はじめて", "第一次", "for the first time"],
+  ["障害者", "しょうがいしゃ", "残疾人，残障人士", "person with a disability"],
+  ["開会式", "かいかいしき", "开幕式", "opening ceremony"],
+  ["参加", "さんか", "参加", "participation, to take part"],
+  ["出場", "しゅつじょう", "出场，参赛", "to compete (in a competition)"],
+  ["行進", "こうしん", "行进，入场游行", "march, parade"],
+  ["会場", "かいじょう", "会场，场馆", "venue"],
+  ["優勝", "ゆうしょう", "夺冠，冠军", "championship, to win first place"],
+  ["出し切る", "だしきる", "全部发挥出来，竭尽全力", "to give everything, to use up fully"],
+  ["応援", "おうえん", "加油，支持", "cheering, support"],
+  ["願う", "ねがう", "希望，祈愿", "to hope, to wish"]
+ ],
+ "s": [
+  {
+   "ja": "アジアのパラスポーツの<ruby>大会<rt>たいかい</rt></ruby>「アジアパラ<ruby>競技大会<rt>きょうぎたいかい</rt></ruby>」が、18<ruby>日<rt>にち</rt></ruby>、<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>名古屋市<rt>なごやし</rt></ruby>で<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "亚洲残疾人体育盛会“亚洲残疾人运动会”于18日在爱知县名古屋市开幕。",
+   "en": "The Asian Para Games, Asia's para sports competition, began on the 18th in Nagoya City, Aichi Prefecture.",
+   "t": [18.5, 29.85]
+  },
+  {
+   "ja": "この<ruby>大会<rt>たいかい</rt></ruby>が<ruby>日本<rt>にほん</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれるのは、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "这是该运动会第一次在日本举办。",
+   "en": "This is the first time the games are being held in Japan.",
+   "t": [30.55, 37.15]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>パラリンピックなどに<ruby>続<rt>つづ</rt></ruby>く、<ruby>大<rt>おお</rt></ruby>きな<ruby>障害者<rt>しょうがいしゃ</rt></ruby>スポーツの<ruby>大会<rt>たいかい</rt></ruby>です。",
+   "zh": "这是继东京残奥会等之后的又一大型残疾人体育赛事。",
+   "en": "It is a big sports event for people with disabilities, following the Tokyo Paralympics and others.",
+   "t": [37.85, 45.77]
+  },
+  {
+   "ja": "<ruby>名古屋市<rt>なごやし</rt></ruby>のパロマ<ruby>瑞穂<rt>みずほ</rt></ruby>スタジアムで<ruby>開会式<rt>かいかいしき</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われ、<ruby>天皇陛下<rt>てんのうへいか</rt></ruby>が<ruby>開会<rt>かいかい</rt></ruby>を<ruby>宣言<rt>せんげん</rt></ruby>されました。",
+   "zh": "开幕式在名古屋市的Paloma瑞穗体育场举行，天皇陛下宣布运动会开幕。",
+   "en": "The opening ceremony was held at Paloma Mizuho Stadium in Nagoya, and His Majesty the Emperor declared the games open.",
+   "t": [46.47, 56.86]
+  },
+  {
+   "ja": "<ruby>大会<rt>たいかい</rt></ruby>には、これまでで<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>い45の<ruby>国<rt>くに</rt></ruby>と<ruby>地域<rt>ちいき</rt></ruby>から、<ruby>選手<rt>せんしゅ</rt></ruby>や<ruby>役員<rt>やくいん</rt></ruby>およそ4000<ruby>人<rt>にん</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>します。",
+   "zh": "来自史上最多的45个国家和地区的约4000名运动员和官员参加本届运动会。",
+   "en": "About 4,000 athletes and officials from 45 countries and regions, the most ever, will take part in the games.",
+   "t": [57.56, 69.61]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>からは、およそ280<ruby>人<rt>にん</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>が、すべての<ruby>競技<rt>きょうぎ</rt></ruby>に<ruby>出場<rt>しゅつじょう</rt></ruby>します。",
+   "zh": "日本约有280名运动员参加全部项目的比赛。",
+   "en": "From Japan, about 280 athletes will compete in all of the sports.",
+   "t": [70.31, 79.48]
+  },
+  {
+   "ja": "<ruby>開会式<rt>かいかいしき</rt></ruby>では、<ruby>車<rt>くるま</rt></ruby>いすラグビーの<ruby>橋本<rt>はしもと</rt></ruby><ruby>勝也<rt>かつや</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>と、<ruby>陸上<rt>りくじょう</rt></ruby>の<ruby>中川<rt>なかがわ</rt></ruby>もえ<ruby>選手<rt>せんしゅ</rt></ruby>が、<ruby>日本<rt>にほん</rt></ruby>の<ruby>旗<rt>はた</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>行進<rt>こうしん</rt></ruby>しました。",
+   "zh": "开幕式上，轮椅橄榄球的桥本胜也选手和田径的中川萌选手手持日本国旗入场。",
+   "en": "At the opening ceremony, wheelchair rugby player Katsuya Hashimoto and track and field athlete Moe Nakagawa marched carrying the Japanese flag.",
+   "t": [80.18, 93.59]
+  },
+  {
+   "ja": "<ruby>大会<rt>たいかい</rt></ruby>は<ruby>24日<rt>にじゅうよっか</rt></ruby>までの<ruby>7日間<rt>なのかかん</rt></ruby>で、<ruby>愛知県<rt>あいちけん</rt></ruby>と<ruby>静岡県<rt>しずおかけん</rt></ruby>の<ruby>会場<rt>かいじょう</rt></ruby>で、18の<ruby>競技<rt>きょうぎ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "运动会为期7天，到24日结束，将在爱知县和静冈县的场馆举行18个大项的比赛。",
+   "en": "The games will last seven days until the 24th, with 18 sports held at venues in Aichi and Shizuoka prefectures.",
+   "t": [94.29, 106.03]
+  },
+  {
+   "ja": "<ruby>車<rt>くるま</rt></ruby>いすテニスでは、<ruby>男子<rt>だんし</rt></ruby>と<ruby>女子<rt>じょし</rt></ruby>のシングルスで<ruby>優勝<rt>ゆうしょう</rt></ruby>した<ruby>選手<rt>せんしゅ</rt></ruby>が、2028<ruby>年<rt>ねん</rt></ruby>のロサンゼルス・パラリンピックに<ruby>出場<rt>しゅつじょう</rt></ruby>できます。",
+   "zh": "轮椅网球男女单打的冠军可以参加2028年洛杉矶残奥会。",
+   "en": "In wheelchair tennis, the winners of the men's and women's singles can compete in the 2028 Los Angeles Paralympics.",
+   "t": [106.73, 121.06]
+  },
+  {
+   "ja": "<ruby>世界<rt>せかい</rt></ruby>ランキング1<ruby>位<rt>くらい</rt></ruby>の<ruby>小田<rt>おだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>愛知県<rt>あいちけん</rt></ruby>の<ruby>出身<rt>しゅっしん</rt></ruby>で、「<ruby>持<rt>も</rt></ruby>てる<ruby>力<rt>ちから</rt></ruby>をすべて<ruby>出<rt>だ</rt></ruby>し<ruby>切<rt>き</rt></ruby>って<ruby>優勝<rt>ゆうしょう</rt></ruby>したい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "世界排名第一的小田选手来自爱知县，他说：“想把全部力量发挥出来，拿下冠军。”",
+   "en": "World No. 1 Oda, who is from Aichi Prefecture, said, \"I want to give it everything I have and win.\"",
+   "t": [121.76, 134.21]
+  },
+  {
+   "ja": "パラバドミントンの<ruby>里見<rt>さとみ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>応援<rt>おうえん</rt></ruby>してくれる<ruby>人<rt>ひと</rt></ruby>たちのために、いいプレーを<ruby>見<rt>み</rt></ruby>せたいと<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "残疾人羽毛球的里见选手说，想为支持自己的人们打出好的比赛。",
+   "en": "Para badminton player Satomi said she wants to show good play for the people who support her.",
+   "t": [134.91, 145.42]
+  },
+  {
+   "ja": "<ruby>天皇陛下<rt>てんのうへいか</rt></ruby>は<ruby>開会式<rt>かいかいしき</rt></ruby>のあと、パラスポーツへの<ruby>理解<rt>りかい</rt></ruby>が<ruby>深<rt>ふか</rt></ruby>まることを<ruby>願<rt>ねが</rt></ruby>っていると<ruby>話<rt>はな</rt></ruby>されました。",
+   "zh": "开幕式后，天皇陛下表示，希望人们对残疾人体育的理解能够加深。",
+   "en": "After the opening ceremony, the Emperor said he hopes understanding of para sports will deepen.",
+   "t": [146.12, 156.3]
+  }
+ ]
+}

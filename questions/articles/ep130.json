@@ -1,0 +1,107 @@
+{
+ "id": "ep130",
+ "lv": "N4-N3",
+ "date": "2026-08-20",
+ "title": "首都圏の新築マンション平均価格が過去最高に",
+ "zh": "首都圈新建公寓均价创历史新高",
+ "en": "Average price of new condos in Tokyo area hits record high",
+ "words": [
+  ["新築", "しんちく", "新建", "newly built"],
+  ["マンション", "マンション", "公寓（高层住宅）", "condominium"],
+  ["平均", "へいきん", "平均", "average"],
+  ["価格", "かかく", "价格", "price"],
+  ["過去最高", "かこさいこう", "历史最高", "record high"],
+  ["更新する", "こうしんする", "刷新（纪录）", "to break (a record); to renew"],
+  ["首都圏", "しゅとけん", "首都圈", "greater Tokyo area"],
+  ["発売する", "はつばいする", "发售", "to put on sale"],
+  ["都心", "としん", "市中心", "city center"],
+  ["大規模", "だいきぼ", "大规模", "large-scale"],
+  ["押し上げる", "おしあげる", "推高", "to push up"],
+  ["建設費", "けんせつひ", "建设费用", "construction cost"],
+  ["高騰", "こうとう", "高涨；飞涨", "sharp rise; soaring"],
+  ["資材", "しざい", "建筑材料", "(building) materials"],
+  ["人手不足", "ひとでぶそく", "人手不足", "labor shortage"],
+  ["購入", "こうにゅう", "购买", "purchase"],
+  ["今後", "こんご", "今后", "from now on"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>に<ruby>首都圏<rt>しゅとけん</rt></ruby>で<ruby>発売<rt>はつばい</rt></ruby>された<ruby>新築<rt>しんちく</rt></ruby>マンションの<ruby>平均<rt>へいきん</rt></ruby><ruby>価格<rt>かかく</rt></ruby>が、1<ruby>億<rt>おく</rt></ruby>6493<ruby>万円<rt>まんえん</rt></ruby>になりました。",
+   "zh": "今年7月在首都圈发售的新建公寓平均价格达到了1亿6493万日元。",
+   "en": "The average price of new condominiums released in the Tokyo metropolitan area in July this year reached 164.93 million yen.",
+   "t": [18.14, 31.34]
+  },
+  {
+   "ja": "これは<ruby>調査<rt>ちょうさ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まってから<ruby>最<rt>もっと</rt></ruby>も<ruby>高<rt>たか</rt></ruby>い<ruby>価格<rt>かかく</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最高<rt>さいこう</rt></ruby>を<ruby>更新<rt>こうしん</rt></ruby>しました。",
+   "zh": "这是调查开始以来的最高价格，刷新了历史最高纪录。",
+   "en": "This is the highest price since the survey began, setting a new record.",
+   "t": [32.04, 40.94]
+  },
+  {
+   "ja": "「<ruby>首都圏<rt>しゅとけん</rt></ruby>」とは、<ruby>東京都<rt>とうきょうと</rt></ruby>、<ruby>神奈川県<rt>かながわけん</rt></ruby>、<ruby>埼玉県<rt>さいたまけん</rt></ruby>、<ruby>千葉県<rt>ちばけん</rt></ruby>の1<ruby>都<rt>と</rt></ruby>3<ruby>県<rt>けん</rt></ruby>のことです。",
+   "zh": "所谓「首都圈」，指的是东京都、神奈川县、埼玉县、千叶县这一都三县。",
+   "en": "The \"Tokyo metropolitan area\" refers to the four prefectures of Tokyo, Kanagawa, Saitama, and Chiba.",
+   "t": [41.64, 52.3]
+  },
+  {
+   "ja": "この<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>は、<ruby>不動産<rt>ふどうさん</rt></ruby><ruby>経済研究所<rt>けいざいけんきゅうしょ</rt></ruby>が20<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "这项调查结果由不动产经济研究所于20日发布。",
+   "en": "The results of this survey were announced by the Real Estate Economic Institute on the 20th.",
+   "t": [53, 61.18]
+  },
+  {
+   "ja": "<ruby>平均<rt>へいきん</rt></ruby><ruby>価格<rt>かかく</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>がつ</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べて63.7%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "平均价格与去年同月相比上涨了63.7%。",
+   "en": "The average price rose 63.7% compared with the same month last year.",
+   "t": [61.88, 71]
+  },
+  {
+   "ja": "<ruby>特<rt>とく</rt></ruby>に<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby><ruby>価格<rt>かかく</rt></ruby>は2<ruby>億<rt>おく</rt></ruby>6520<ruby>万円<rt>まんえん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>がつ</rt></ruby>のほぼ2<ruby>倍<rt>ばい</rt></ruby>になりました。",
+   "zh": "特别是东京23区的平均价格为2亿6520万日元，几乎是去年同月的2倍。",
+   "en": "In particular, the average price in Tokyo's 23 wards was 265.2 million yen, almost double the same month last year.",
+   "t": [71.7, 83.94]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で、<ruby>価格<rt>かかく</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>大規模<rt>だいきぼ</rt></ruby>なマンションが<ruby>売<rt>う</rt></ruby>り<ruby>出<rt>だ</rt></ruby>されたことが、<ruby>平均<rt>へいきん</rt></ruby><ruby>価格<rt>かかく</rt></ruby>を<ruby>押<rt>お</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げました。",
+   "zh": "在东京市中心，高价的大规模公寓开盘出售，推高了平均价格。",
+   "en": "Sales of large, high-priced condominiums in central Tokyo pushed up the average price.",
+   "t": [84.64, 95.2]
+  },
+  {
+   "ja": "<ruby>神奈川県<rt>かながわけん</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>は7234<ruby>万円<rt>まんえん</rt></ruby>、<ruby>千葉県<rt>ちばけん</rt></ruby>は7693<ruby>万円<rt>まんえん</rt></ruby>でした。<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>埼玉県<rt>さいたまけん</rt></ruby>は5937<ruby>万円<rt>まんえん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より<ruby>安<rt>やす</rt></ruby>くなりました。",
+   "zh": "神奈川县的平均价格为7234万日元，千叶县为7693万日元。另一方面，埼玉县为5937万日元，比去年便宜了。",
+   "en": "The average in Kanagawa Prefecture was 72.34 million yen, and in Chiba Prefecture 76.93 million yen. Meanwhile, in Saitama Prefecture it was 59.37 million yen, cheaper than last year.",
+   "t": [95.9, 116.83]
+  },
+  {
+   "ja": "<ruby>価格<rt>かかく</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっている<ruby>背景<rt>はいけい</rt></ruby>には、<ruby>建設費<rt>けんせつひ</rt></ruby>の<ruby>高騰<rt>こうとう</rt></ruby>があります。",
+   "zh": "价格上涨的背景是建设费用的高涨。",
+   "en": "Behind the rising prices is the soaring cost of construction.",
+   "t": [117.53, 124.51]
+  },
+  {
+   "ja": "<ruby>資材<rt>しざい</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>がりや、<ruby>人手不足<rt>ひとでぶそく</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、マンションを<ruby>建<rt>た</rt></ruby>てる<ruby>費用<rt>ひよう</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなっているのです。",
+   "zh": "受建筑材料价格上涨和人手不足的影响，建造公寓的费用越来越高。",
+   "en": "Because of rising prices of materials and labor shortages, the cost of building condominiums is getting higher.",
+   "t": [125.21, 135.63]
+  },
+  {
+   "ja": "<ruby>首都圏<rt>しゅとけん</rt></ruby>のマンションの<ruby>価格<rt>かかく</rt></ruby>は、この<ruby>数年<rt>すうねん</rt></ruby>、<ruby>上<rt>あ</rt></ruby>がり<ruby>続<rt>つづ</rt></ruby>けています。",
+   "zh": "首都圈的公寓价格这几年持续上涨。",
+   "en": "Condominium prices in the Tokyo metropolitan area have kept rising for the past several years.",
+   "t": [136.33, 143.62]
+  },
+  {
+   "ja": "このため、<ruby>家<rt>いえ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いたい<ruby>人<rt>ひと</rt></ruby>にとっては、<ruby>住宅<rt>じゅうたく</rt></ruby>の<ruby>購入<rt>こうにゅう</rt></ruby>がますます<ruby>難<rt>むずか</rt></ruby>しくなっています。",
+   "zh": "因此，对想买房的人来说，购买住宅变得越来越难。",
+   "en": "As a result, buying a home is becoming increasingly difficult for people who want to buy one.",
+   "t": [144.32, 153.85]
+  },
+  {
+   "ja": "<ruby>建設費<rt>けんせつひ</rt></ruby>の<ruby>高騰<rt>こうとう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いているため、<ruby>価格<rt>かかく</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>は<ruby>今後<rt>こんご</rt></ruby>も<ruby>続<rt>つづ</rt></ruby>くと<ruby>見<rt>み</rt></ruby>られています。",
+   "zh": "由于建设费用持续高涨，预计价格今后还会继续上升。",
+   "en": "Because construction costs continue to soar, prices are expected to keep rising in the future.",
+   "t": [154.55, 163.86]
+  }
+ ]
+}

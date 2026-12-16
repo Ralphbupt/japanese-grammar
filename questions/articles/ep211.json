@@ -1,0 +1,75 @@
+{
+ "id": "ep211",
+ "lv": "N5-N4",
+ "date": "2026-10-09",
+ "title": "奥日光で、この秋初めての霜と氷",
+ "zh": "奥日光迎来今秋首次霜冻和结冰",
+ "en": "Oku-Nikko sees first frost and ice of the autumn",
+ "words": [
+  ["霜", "しも", "霜", "frost"],
+  ["寒さ", "さむさ", "寒冷", "cold, coldness"],
+  ["高さ", "たかさ", "高度", "height"],
+  ["凍る", "こおる", "结冰，冻", "to freeze"],
+  ["白い", "しろい", "白色的", "white"],
+  ["すべて", "すべて", "全部，所有", "all, every"],
+  ["下がる", "さがる", "下降", "to go down, to drop"],
+  ["景色", "けしき", "景色，风景", "scenery, view"],
+  ["思う", "おもう", "想，认为", "to think"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>栃木県<rt>とちぎけん</rt></ruby>の<ruby>奥<rt>おく</rt></ruby><ruby>日光<rt>にっこう</rt></ruby>で、この<ruby>秋<rt>あき</rt></ruby><ruby>初<rt>はじ</rt></ruby>めて、<ruby>霜<rt>しも</rt></ruby>と<ruby>氷<rt>こおり</rt></ruby>が<ruby>見<rt>み</rt></ruby>られました。",
+   "zh": "栃木县的奥日光今年秋天第一次出现了霜和冰。",
+   "en": "In Oku-Nikko, Tochigi Prefecture, frost and ice were seen for the first time this autumn.",
+   "t": [18.74, 26.94]
+  },
+  {
+   "ja": "<ruby>8日<rt>ようか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>栃木県<rt>とちぎけん</rt></ruby>では、この<ruby>秋<rt>あき</rt></ruby>いちばんの<ruby>寒<rt>さむ</rt></ruby>さになりました。",
+   "zh": "8日早上，栃木县迎来了今年秋天最冷的天气。",
+   "en": "On the morning of the 8th, Tochigi Prefecture had its coldest weather of the autumn so far.",
+   "t": [27.64, 35.49]
+  },
+  {
+   "ja": "<ruby>奥<rt>おく</rt></ruby><ruby>日光<rt>にっこう</rt></ruby>の<ruby>戦場ヶ原<rt>せんじょうがはら</rt></ruby>は、<ruby>高<rt>たか</rt></ruby>さがおよそ1400メートルのところにあります。",
+   "zh": "奥日光的战场原位于海拔约1400米的地方。",
+   "en": "Senjogahara in Oku-Nikko is located at an altitude of about 1,400 meters.",
+   "t": [36.19, 45.1]
+  },
+  {
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>5<ruby>時半<rt>じはん</rt></ruby>ごろ、<ruby>店<rt>みせ</rt></ruby>のうらに<ruby>置<rt>お</rt></ruby>いてあったバケツの<ruby>水<rt>みず</rt></ruby>が<ruby>凍<rt>こお</rt></ruby>っていました。",
+   "zh": "早上5点半左右，放在店铺后面的水桶里的水结冰了。",
+   "en": "At around 5:30 a.m., water in a bucket left behind a shop had frozen.",
+   "t": [45.8, 53.6]
+  },
+  {
+   "ja": "<ruby>近<rt>ちか</rt></ruby>くの<ruby>草<rt>くさ</rt></ruby>や<ruby>木<rt>き</rt></ruby>も、<ruby>霜<rt>しも</rt></ruby>で<ruby>白<rt>しろ</rt></ruby>くなっていました。",
+   "zh": "附近的草和树也被霜染白了。",
+   "en": "Nearby grass and trees were also white with frost.",
+   "t": [54.3, 60.01]
+  },
+  {
+   "ja": "<ruby>栃木県<rt>とちぎけん</rt></ruby>の14か<ruby>所<rt>ところ</rt></ruby>すべてで、この<ruby>秋<rt>あき</rt></ruby>いちばん<ruby>低<rt>ひく</rt></ruby>い<ruby>気温<rt>きおん</rt></ruby>になりました。",
+   "zh": "栃木县全部14个地点都出现了今年秋天的最低气温。",
+   "en": "All 14 locations in Tochigi Prefecture recorded their lowest temperatures of the autumn so far.",
+   "t": [60.71, 68.89]
+  },
+  {
+   "ja": "<ruby>那須<rt>なす</rt></ruby><ruby>町<rt>まち</rt></ruby>の<ruby>那須<rt>なす</rt></ruby><ruby>高原<rt>こうげん</rt></ruby>では、<ruby>気温<rt>きおん</rt></ruby>が6.2<ruby>度<rt>ど</rt></ruby>まで<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "那须町的那须高原气温降到了6.2度。",
+   "en": "In the Nasu Highlands in Nasu Town, the temperature dropped to 6.2 degrees.",
+   "t": [69.59, 76.72]
+  },
+  {
+   "ja": "<ruby>朝早<rt>あさはや</rt></ruby>く、たくさんの<ruby>人<rt>ひと</rt></ruby>が、きれいな<ruby>景色<rt>けしき</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>をとりに<ruby>来<rt>き</rt></ruby>ていました。",
+   "zh": "一大早，很多人来拍摄美丽的景色。",
+   "en": "Early in the morning, many people came to take photos of the beautiful scenery.",
+   "t": [77.42, 85.89]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>来<rt>き</rt></ruby>た81<ruby>歳<rt>さい</rt></ruby>の<ruby>男性<rt>だんせい</rt></ruby>は「こんなに<ruby>寒<rt>さむ</rt></ruby>くなるとは<ruby>思<rt>おも</rt></ruby>いませんでした」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "从东京来的一位81岁男性说：“没想到会这么冷。”",
+   "en": "An 81-year-old man from Tokyo said, \"I didn't think it would get this cold.\"",
+   "t": [86.59, 97.46]
+  }
+ ]
+}

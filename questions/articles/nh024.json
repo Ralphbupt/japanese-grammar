@@ -1,0 +1,209 @@
+{
+ "id": "nh024",
+ "lv": "N3-N2",
+ "date": "2026-11-29",
+ "title": "サーティワン、シングルが460円に　12月から最大24%値上げ",
+ "zh": "31冰淇淋单球涨到460日元，12月起最高涨24%",
+ "en": "Baskin-Robbins Japan single scoop rises to ¥460 as prices go up from December",
+ "words": [
+  ["値上げ", "ねあげ", "涨价", "price increase"],
+  ["幅", "はば", "幅度", "range, margin (of a change)"],
+  ["平均", "へいきん", "平均", "average"],
+  ["主力", "しゅりょく", "主力，主打", "main, flagship"],
+  ["対象", "たいしょう", "对象，范围", "target, subject (of a rule)"],
+  ["原材料", "げんざいりょう", "原材料", "raw materials"],
+  ["物流", "ぶつりゅう", "物流", "logistics, distribution"],
+  ["挙げる", "あげる", "列举，举出", "to give (a reason, an example)"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "「レギュラーシングル」は、いくらからいくらになりますか。",
+   "420円から460円になります。"
+  ],
+  [
+   "値上げの対象に入っていないのは、どんな商品ですか。",
+   "クリスマス向けの商品です。"
+  ],
+  [
+   "会社は、値上げの理由に何を挙げていますか。",
+   "原材料やエネルギー、物流の費用が上がっていることです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "アイスクリームのチェーン「サーティワン アイスクリーム」は、12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、63の<ruby>商品<rt>しょうひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "冰淇淋连锁店「31冰淇淋」宣布，从12月1日起上调63种商品的价格。",
+   "en": "The ice cream chain Baskin-Robbins Japan, known as Thirty One, announced it will raise prices on 63 items from December 1.",
+   "t": [15.87, 24.87]
+  },
+  {
+   "ja": "アイスクリームの<ruby>商品<rt>しょうひん</rt></ruby>は、ほとんどすべてが<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>対象<rt>たいしょう</rt></ruby>です。",
+   "zh": "冰淇淋类商品几乎全部在涨价之列。",
+   "en": "Almost all of its ice cream products are subject to the price increase.",
+   "t": [25.77, 29.87]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>幅<rt>はば</rt></ruby>は、およそ3%から24%で、<ruby>平均<rt>へいきん</rt></ruby>すると、およそ1<ruby>割<rt>わり</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げになります。",
+   "zh": "涨幅约为3%到24%，平均下来约涨一成。",
+   "en": "The increases range from about 3% to 24%, or about 10% on average.",
+   "t": [30.57, 38.07]
+  },
+  {
+   "ja": "<ruby>主力<rt>しゅりょく</rt></ruby>の「レギュラーシングル」は、<ruby>今<rt>いま</rt></ruby>の420<ruby>円<rt>えん</rt></ruby>から460<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "主打商品「标准单球」将从现在的420日元涨到460日元。",
+   "en": "Its main item, the Regular Single, will go from 420 yen now to 460 yen.",
+   "t": [38.87, 44.77]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>ども<ruby>向<rt>む</rt></ruby>けの「キッズ」は、340<ruby>円<rt>えん</rt></ruby>から390<ruby>円<rt>えん</rt></ruby>になり、50<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "面向儿童的「儿童杯」从340日元涨到390日元，上涨50日元。",
+   "en": "The Kids size for children will go from 340 yen to 390 yen, up 50 yen.",
+   "t": [45.67, 51.77]
+  },
+  {
+   "ja": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>味<rt>あじ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>べる「レギュラーダブル」は、760<ruby>円<rt>えん</rt></ruby>から790<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "可选两种口味的「标准双球」从760日元涨到790日元。",
+   "en": "The Regular Double, where you choose two flavors, will go from 760 yen to 790 yen.",
+   "t": [52.67, 58.67]
+  },
+  {
+   "ja": "アイスを4つ<ruby>選<rt>えら</rt></ruby>べる<ruby>箱<rt>はこ</rt></ruby>は、1680<ruby>円<rt>えん</rt></ruby>から1840<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "可选4个冰淇淋的盒装从1680日元涨到1840日元。",
+   "en": "A box where you choose four ice creams will go from 1,680 yen to 1,840 yen.",
+   "t": [59.27, 65.47]
+  },
+  {
+   "ja": "<ruby>持<rt>も</rt></ruby>ち<ruby>帰<rt>かえ</rt></ruby>り<ruby>用<rt>よう</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きなカップ「フレッシュパック」は、1900<ruby>円<rt>えん</rt></ruby>から2100<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "外带用的大杯装「Fresh Pack」从1900日元涨到2100日元。",
+   "en": "The large takeaway tub, the Fresh Pack, will go from 1,900 yen to 2,100 yen.",
+   "t": [66.17, 72.77]
+  },
+  {
+   "ja": "アイスクリームのケーキも<ruby>値上<rt>ねあ</rt></ruby>がりし、ピカチュウのケーキは、3800<ruby>円<rt>えん</rt></ruby>から4300<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "冰淇淋蛋糕也将涨价，皮卡丘蛋糕从3800日元涨到4300日元。",
+   "en": "Ice cream cakes will also cost more: the Pikachu cake will go from 3,800 yen to 4,300 yen.",
+   "t": [73.47, 80.27]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>幅<rt>はば</rt></ruby>がいちばん<ruby>大<rt>おお</rt></ruby>きいのは「31パティスリー」というケーキで、2500<ruby>円<rt>えん</rt></ruby>から3100<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "涨幅最大的是名为「31 Patisserie」的蛋糕，从2500日元涨到3100日元。",
+   "en": "The biggest increase is for a cake called 31 Patisserie, which will go from 2,500 yen to 3,100 yen.",
+   "t": [80.97, 88.47]
+  },
+  {
+   "ja": "クレープやシェイクなども<ruby>値上<rt>ねあ</rt></ruby>げされ、シェイクは、610<ruby>円<rt>えん</rt></ruby>から650<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "可丽饼和奶昔等也将涨价，奶昔从610日元涨到650日元。",
+   "en": "Crepes, shakes and more will also go up; a shake will go from 610 yen to 650 yen.",
+   "t": [89.17, 95.37]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、クリスマス<ruby>向<rt>む</rt></ruby>けの<ruby>商品<rt>しょうひん</rt></ruby>は、<ruby>今回<rt>こんかい</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>対象<rt>たいしょう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>っていません。",
+   "zh": "另一方面，圣诞节商品不在这次涨价范围内。",
+   "en": "On the other hand, Christmas products are not included in this price increase.",
+   "t": [96.07, 100.77]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>店<rt>みせ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>食<rt>た</rt></ruby>べても、<ruby>持<rt>も</rt></ruby>ち<ruby>帰<rt>かえ</rt></ruby>っても<ruby>同<rt>おな</rt></ruby>じです。",
+   "zh": "无论在店内吃还是外带，价格都一样。",
+   "en": "The price is the same whether you eat in the shop or take it home.",
+   "t": [101.57, 105.07]
+  },
+  {
+   "ja": "ただし、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>では、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>う<ruby>場合<rt>ばあい</rt></ruby>があります。",
+   "zh": "不过，部分门店的价格可能有所不同。",
+   "en": "However, prices may differ at some shops.",
+   "t": [105.77, 109.27]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>原材料<rt>げんざいりょう</rt></ruby>やエネルギー、<ruby>物流<rt>ぶつりゅう</rt></ruby>の<ruby>費用<rt>ひよう</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっていることを、<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>理由<rt>りゆう</rt></ruby>に<ruby>挙<rt>あ</rt></ruby>げています。",
+   "zh": "公司把原材料、能源和物流费用上涨列为涨价的理由。",
+   "en": "The company cites rising costs for raw materials, energy and logistics as the reasons for the increase.",
+   "t": [110.07, 116.07]
+  },
+  {
+   "ja": "サーティワンは、たくさんの<ruby>味<rt>あじ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>から<ruby>選<rt>えら</rt></ruby>べるのが<ruby>楽<rt>たの</rt></ruby>しいお<ruby>店<rt>みせ</rt></ruby>ですよね。",
+   "zh": "31冰淇淋是一家可以从很多口味里挑选、很有乐趣的店吧。",
+   "en": "Thirty One is a fun shop where you get to choose from lots of flavors, isn't it?",
+   "t": [117.98, 122.38]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>、いちばん<ruby>気<rt>き</rt></ruby>になるのは、やっぱりシングルの<ruby>値段<rt>ねだん</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>います。",
+   "zh": "这次最让人在意的，应该还是单球的价格吧。",
+   "en": "This time, what people care about most is probably the price of a single scoop.",
+   "t": [123.28, 127.28]
+  },
+  {
+   "ja": "420<ruby>円<rt>えん</rt></ruby>が460<ruby>円<rt>えん</rt></ruby>。<ruby>差<rt>さ</rt></ruby>は40<ruby>円<rt>えん</rt></ruby>ですが、<ruby>割合<rt>わりあい</rt></ruby>にすると、およそ1<ruby>割<rt>わり</rt></ruby>です。",
+   "zh": "420日元变成460日元。差价是40日元，但换算成比例大约是一成。",
+   "en": "420 yen becomes 460 yen. The difference is 40 yen, but as a percentage it is about 10%.",
+   "t": [128.28, 135.18]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どもの「キッズ」は50<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がります。シングルより、<ruby>上<rt>あ</rt></ruby>がる<ruby>金額<rt>きんがく</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きいんです。",
+   "zh": "儿童杯涨50日元，涨的金额比单球还多。",
+   "en": "The Kids size goes up 50 yen. That is a bigger increase than the single.",
+   "t": [136.38, 141.68]
+  },
+  {
+   "ja": "おもしろいのは、ダブルです。<ruby>上<rt>あ</rt></ruby>がるのは30<ruby>円<rt>えん</rt></ruby>で、シングルより<ruby>小<rt>ちい</rt></ruby>さいんです。",
+   "zh": "有意思的是双球。只涨30日元，比单球涨得还少。",
+   "en": "Interestingly, the double goes up only 30 yen, less than the single.",
+   "t": [142.48, 147.78]
+  },
+  {
+   "ja": "<ruby>家族<rt>かぞく</rt></ruby>みんなで<ruby>行<rt>い</rt></ruby>くと、<ruby>一人一人<rt>ひとりひとり</rt></ruby>の<ruby>差<rt>さ</rt></ruby>が<ruby>合<rt>あ</rt></ruby>わさって、けっこう<ruby>大<rt>おお</rt></ruby>きくなりますね。",
+   "zh": "全家一起去的话，每个人的差价加起来就相当可观了。",
+   "en": "If the whole family goes, each person's difference adds up to quite a lot.",
+   "t": [148.58, 152.68]
+  },
+  {
+   "ja": "ケーキは、もっと<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がります。ピカチュウのケーキは500<ruby>円<rt>えん</rt></ruby>、「31パティスリー」は600<ruby>円<rt>えん</rt></ruby>も<ruby>高<rt>たか</rt></ruby>くなります。",
+   "zh": "蛋糕涨得更多。皮卡丘蛋糕涨500日元，「31 Patisserie」更是涨600日元。",
+   "en": "Cakes go up even more: 500 yen for the Pikachu cake, and as much as 600 yen for the 31 Patisserie.",
+   "t": [153.88, 161.58]
+  },
+  {
+   "ja": "<ruby>誕生日<rt>たんじょうび</rt></ruby>のお<ruby>祝<rt>いわ</rt></ruby>いなどで、アイスのケーキを<ruby>買<rt>か</rt></ruby>う<ruby>家族<rt>かぞく</rt></ruby>には、うれしくない<ruby>知<rt>し</rt></ruby>らせですね。",
+   "zh": "对于过生日等场合会买冰淇淋蛋糕的家庭来说，这可不是好消息。",
+   "en": "For families who buy an ice cream cake for birthdays and such, that's unwelcome news.",
+   "t": [162.58, 166.88]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>材料<rt>ざいりょう</rt></ruby>やエネルギー、<ruby>運<rt>はこ</rt></ruby>ぶためのお<ruby>金<rt>かね</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっていることで、<ruby>最近<rt>さいきん</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げのニュースで、<ruby>本当<rt>ほんとう</rt></ruby>によく<ruby>聞<rt>き</rt></ruby>く<ruby>理由<rt>りゆう</rt></ruby>です。",
+   "zh": "理由是原料、能源和运输费用在上涨，这是最近涨价新闻里真的经常听到的理由。",
+   "en": "The reasons are rising costs for ingredients, energy and transport, which we hear really often in price-hike news lately.",
+   "t": [167.58, 175.28]
+  },
+  {
+   "ja": "ほかの<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>でも、<ruby>来年<rt>らいねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>から3<ruby>月<rt>がつ</rt></ruby>にかけて、<ruby>値上<rt>ねあ</rt></ruby>げが<ruby>続<rt>つづ</rt></ruby>くと<ruby>伝<rt>つた</rt></ruby>えられています。",
+   "zh": "据报道，其他食品从明年1月到3月也将接连涨价。",
+   "en": "Reports say other foods will keep going up in price from January to March next year.",
+   "t": [176.28, 181.28]
+  },
+  {
+   "ja": "ただ、クリスマス<ruby>向<rt>む</rt></ruby>けの<ruby>商品<rt>しょうひん</rt></ruby>は、<ruby>値上<rt>ねあ</rt></ruby>げしません。",
+   "zh": "不过，圣诞节商品不涨价。",
+   "en": "However, Christmas products won't go up.",
+   "t": [181.98, 184.98]
+  },
+  {
+   "ja": "クリスマスにアイスのケーキを<ruby>買<rt>か</rt></ruby>おうと<ruby>思<rt>おも</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>には、<ruby>少<rt>すこ</rt></ruby>しほっとするニュースです。",
+   "zh": "对打算在圣诞节买冰淇淋蛋糕的人来说，这是个让人稍微松口气的消息。",
+   "en": "For people planning to buy an ice cream cake for Christmas, that's a bit of a relief.",
+   "t": [185.88, 190.28]
+  },
+  {
+   "ja": "<ruby>冬<rt>ふゆ</rt></ruby>にアイス？と<ruby>思<rt>おも</rt></ruby>うかもしれませんが、<ruby>暖<rt>あたた</rt></ruby>かい<ruby>部屋<rt>へや</rt></ruby>で<ruby>食<rt>た</rt></ruby>べる<ruby>冷<rt>つめ</rt></ruby>たいアイスも、おいしいですよね。",
+   "zh": "也许你会想“冬天吃冰淇淋？”，不过在暖和的屋子里吃冰凉的冰淇淋也很好吃呢。",
+   "en": "Ice cream in winter? you might think, but cold ice cream in a warm room is delicious too.",
+   "t": [190.98, 196.48]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げは12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>からです。<ruby>今<rt>いま</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>で<ruby>食<rt>た</rt></ruby>べたい<ruby>人<rt>ひと</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>のうちに<ruby>行<rt>い</rt></ruby>っておくのもいいかもしれません。",
+   "zh": "涨价从12月1日开始。想按现价吃的人，也许可以趁现在去一趟。",
+   "en": "The increase starts December 1. If you want it at today's price, it may be a good idea to go while you can.",
+   "t": [197.28, 203.78]
+  }
+ ]
+}

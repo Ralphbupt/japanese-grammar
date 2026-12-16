@@ -1,0 +1,114 @@
+{
+ "id": "ep240",
+ "lv": "N4-N3",
+ "date": "2026-10-23",
+ "title": "松井秀喜さん、プロ野球・巨人の新しい監督に",
+ "zh": "松井秀喜出任读卖巨人队新主帅",
+ "en": "Hideki Matsui named new manager of the Yomiuri Giants",
+ "words": [
+  ["監督", "かんとく", "教练、领队", "manager (of a team)"],
+  ["発表", "はっぴょう", "发表、公布", "announcement"],
+  ["出身", "しゅっしん", "出身、籍贯", "hometown, origin"],
+  ["打つ", "うつ", "打、击", "to hit"],
+  ["大リーグ", "だいリーグ", "美国职棒大联盟", "Major League Baseball"],
+  ["選ばれる", "えらばれる", "被选为", "to be chosen"],
+  ["合わせて", "あわせて", "合计、加起来", "in total, combined"],
+  ["戻る", "もどる", "回到、返回", "to return"],
+  ["ぶり", "ぶり", "时隔……", "for the first time in (a period)"],
+  ["契約", "けいやく", "合同、签约", "contract"],
+  ["背番号", "せばんごう", "球衣号码", "uniform number"],
+  ["亡くなる", "なくなる", "去世", "to pass away"],
+  ["恩師", "おんし", "恩师", "mentor, respected teacher"],
+  ["会見", "かいけん", "记者会", "press conference"],
+  ["黄金時代", "おうごんじだい", "黄金时代", "golden age"],
+  ["訪れる", "おとずれる", "到来", "to come, to arrive (of a time)"],
+  ["姿", "すがた", "身姿、样子", "figure, appearance"],
+  ["指揮", "しき", "指挥", "command, leading"]
+ ],
+ "s": [
+  {
+   "ja": "プロ<ruby>野球<rt>やきゅう</rt></ruby>の<ruby>巨人<rt>きょじん</rt></ruby>は、23<ruby>日<rt>にち</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しい<ruby>監督<rt>かんとく</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "职业棒球巨人队23日公布了新教练。",
+   "en": "On the 23rd, the professional baseball team the Giants announced a new manager.",
+   "t": [17.78, 26.08]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>監督<rt>かんとく</rt></ruby>は、<ruby>松井<rt>まつい</rt></ruby><ruby>秀喜<rt>ひでき</rt></ruby>さんです。",
+   "zh": "新教练是松井秀喜。",
+   "en": "The new manager is Hideki Matsui.",
+   "t": [26.78, 32.13]
+  },
+  {
+   "ja": "<ruby>松井<rt>まつい</rt></ruby>さんは52<ruby>歳<rt>さい</rt></ruby>で、<ruby>石川県<rt>いしかわけん</rt></ruby>の<ruby>出身<rt>しゅっしん</rt></ruby>です。",
+   "zh": "松井52岁，出身于石川县。",
+   "en": "Matsui is 52 years old and is from Ishikawa Prefecture.",
+   "t": [32.83, 39.1]
+  },
+  {
+   "ja": "1993<ruby>年<rt>ねん</rt></ruby>に<ruby>巨人<rt>きょじん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>って、ホームランをたくさん<ruby>打<rt>う</rt></ruby>ちました。",
+   "zh": "他1993年加入巨人队，打出了很多本垒打。",
+   "en": "He joined the Giants in 1993 and hit many home runs.",
+   "t": [39.8, 47.98]
+  },
+  {
+   "ja": "2003<ruby>年<rt>ねん</rt></ruby>からは、アメリカの<ruby>大<rt>だい</rt></ruby>リーグでプレーしました。",
+   "zh": "从2003年起，他在美国大联盟打球。",
+   "en": "From 2003, he played in Major League Baseball in the United States.",
+   "t": [48.68, 55.16]
+  },
+  {
+   "ja": "ヤンキースでは、2009<ruby>年<rt>ねん</rt></ruby>のワールドシリーズでMVPに<ruby>選<rt>えら</rt></ruby>ばれました。",
+   "zh": "在洋基队时，他被选为2009年世界大赛MVP。",
+   "en": "With the Yankees, he was named MVP of the 2009 World Series.",
+   "t": [55.86, 64.02]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>とアメリカで<ruby>打<rt>う</rt></ruby>ったホームランは、<ruby>合<rt>あ</rt></ruby>わせて507<ruby>本<rt>ほん</rt></ruby>です。",
+   "zh": "他在日本和美国打出的本垒打合计507支。",
+   "en": "He hit a total of 507 home runs in Japan and the United States.",
+   "t": [64.72, 71.8]
+  },
+  {
+   "ja": "<ruby>松井<rt>まつい</rt></ruby>さんが<ruby>巨人<rt>きょじん</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>るのは、24<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "松井时隔24年重返巨人队。",
+   "en": "It will be the first time in 24 years that Matsui returns to the Giants.",
+   "t": [72.5, 78.62]
+  },
+  {
+   "ja": "<ruby>契約<rt>けいやく</rt></ruby>は3<ruby>年<rt>ねん</rt></ruby>で、<ruby>背番号<rt>せばんごう</rt></ruby>は「90」です。",
+   "zh": "合同为3年，球衣号码是“90”。",
+   "en": "His contract is for three years, and his uniform number is \"90.\"",
+   "t": [79.32, 85.37]
+  },
+  {
+   "ja": "「90」は、<ruby>去年<rt>きょねん</rt></ruby><ruby>亡<rt>な</rt></ruby>くなった<ruby>長嶋茂雄<rt>ながしましげお</rt></ruby>さんが、<ruby>監督<rt>かんとく</rt></ruby>のときにつけていた<ruby>番号<rt>ばんごう</rt></ruby>です。",
+   "zh": "“90”是去年去世的长岛茂雄担任教练时所穿的号码。",
+   "en": "\"90\" is the number that Shigeo Nagashima, who died last year, wore when he was manager.",
+   "t": [86.07, 95.79]
+  },
+  {
+   "ja": "<ruby>長嶋<rt>ながしま</rt></ruby>さんは、<ruby>松井<rt>まつい</rt></ruby>さんにとって<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>恩師<rt>おんし</rt></ruby>でした。",
+   "zh": "对松井来说，长岛是重要的恩师。",
+   "en": "Nagashima was an important mentor to Matsui.",
+   "t": [96.49, 103.04]
+  },
+  {
+   "ja": "<ruby>会見<rt>かいけん</rt></ruby>で<ruby>松井<rt>まつい</rt></ruby>さんは、「ジャイアンツに<ruby>新<rt>あら</rt></ruby>たな<ruby>黄金時代<rt>おうごんじだい</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れるよう、きょうここからスタートしたい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "在记者会上，松井说：“为了让巨人迎来新的黄金时代，我想从今天这里开始。”",
+   "en": "At the press conference, Matsui said, \"I want to start here today so that a new golden age comes to the Giants.\"",
+   "t": [103.74, 115.98]
+  },
+  {
+   "ja": "また、「<ruby>本当<rt>ほんとう</rt></ruby>は、<ruby>長嶋監督<rt>ながしまかんとく</rt></ruby>にもこの<ruby>姿<rt>すがた</rt></ruby>を<ruby>見<rt>み</rt></ruby>ていただきたかった」とも<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "他还说：“其实真希望长岛教练也能看到我现在的样子。”",
+   "en": "He also said, \"Honestly, I wish Manager Nagashima could have seen me like this.\"",
+   "t": [116.68, 126.66]
+  },
+  {
+   "ja": "<ruby>松井<rt>まつい</rt></ruby>さんは、30<ruby>日<rt>にち</rt></ruby>からチームを<ruby>指揮<rt>しき</rt></ruby>します。",
+   "zh": "松井将从30日开始指挥球队。",
+   "en": "Matsui will lead the team from the 30th.",
+   "t": [127.36, 133.36]
+  }
+ ]
+}

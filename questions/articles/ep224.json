@@ -1,0 +1,120 @@
+{
+ "id": "ep224",
+ "lv": "N4-N3",
+ "date": "2026-10-15",
+ "title": "弘前大学、ロボットで国内初の「遠隔手術」",
+ "zh": "弘前大学用机器人完成日本首例远程手术",
+ "en": "Hirosaki University performs Japan's first remote robotic surgery",
+ "words": [
+  ["遠隔手術", "えんかくしゅじゅつ", "远程手术", "remote surgery"],
+  ["国内", "こくない", "国内", "within the country, domestic"],
+  ["発表", "はっぴょう", "发表，宣布", "announcement"],
+  ["離れた", "はなれた", "相隔的，远离的", "distant, far apart"],
+  ["操作", "そうさ", "操作", "operation (of a machine)"],
+  ["通信回線", "つうしんかいせん", "通信线路", "communication line"],
+  ["つながって", "つながって", "连接着", "to be connected"],
+  ["手術支援ロボット", "しゅじゅつしえんロボット", "手术辅助机器人", "surgical support robot"],
+  ["患者", "かんじゃ", "患者，病人", "patient"],
+  ["専門", "せんもん", "专业，专门", "specialty, specialist"],
+  ["手伝ったり", "てつだったり", "帮忙（等）", "to help (and so on)"],
+  ["大腸がん", "だいちょうがん", "大肠癌", "colorectal cancer"],
+  ["経過", "けいか", "（病情）经过，恢复情况", "progress, recovery course"],
+  ["良好", "りょうこう", "良好", "good, favorable"],
+  ["外科医", "げかい", "外科医生", "surgeon"],
+  ["足りない", "たりない", "不够，不足", "to be not enough, lacking"],
+  ["地域", "ちいき", "地区，地域", "region, area"],
+  ["地元", "じもと", "当地，本地", "one's home area"],
+  ["委員長", "いいんちょう", "委员长", "committee chair"],
+  ["差", "さ", "差距", "difference, gap"],
+  ["目的", "もくてき", "目的", "purpose, goal"],
+  ["確かめる", "たしかめる", "确认", "to confirm, to check"],
+  ["実際", "じっさい", "实际", "actual, in practice"],
+  ["目指して", "めざして", "以……为目标", "to aim for"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>青森県<rt>あおもりけん</rt></ruby>の<ruby>弘前大学<rt>ひろさきだいがく</rt></ruby>などは、14<ruby>日<rt>か</rt></ruby>、ロボットを<ruby>使<rt>つか</rt></ruby>った「<ruby>遠隔<rt>えんかく</rt></ruby><ruby>手術<rt>しゅじゅつ</rt></ruby>」を<ruby>国内<rt>こくない</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めて<ruby>実施<rt>じっし</rt></ruby>したと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "青森县弘前大学等14日宣布，在国内首次进行了使用机器人的“远程手术”。",
+   "en": "On the 14th, Hirosaki University in Aomori Prefecture and others announced that they had carried out \"remote surgery\" using a robot for the first time in Japan.",
+   "t": [18.86, 32.99]
+  },
+  {
+   "ja": "<ruby>遠隔<rt>えんかく</rt></ruby><ruby>手術<rt>しゅじゅつ</rt></ruby>は、<ruby>離<rt>はな</rt></ruby>れた<ruby>場所<rt>ばしょ</rt></ruby>にいる<ruby>医師<rt>いし</rt></ruby>が、ロボットを<ruby>操作<rt>そうさ</rt></ruby>して<ruby>手術<rt>しゅじゅつ</rt></ruby>をする<ruby>方法<rt>ほうほう</rt></ruby>です。",
+   "zh": "远程手术是指身处远方的医生操作机器人进行手术的方法。",
+   "en": "Remote surgery is a method in which a doctor in a distant place operates a robot to perform surgery.",
+   "t": [33.69, 43.41]
+  },
+  {
+   "ja": "<ruby>手術<rt>しゅじゅつ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われたのは、<ruby>弘前市<rt>ひろさきし</rt></ruby>にある<ruby>大学<rt>だいがく</rt></ruby>の<ruby>病院<rt>びょういん</rt></ruby>と、<ruby>五所川原<rt>ごしょがわら</rt></ruby><ruby>市<rt>し</rt></ruby>にあるつがる<ruby>総合病院<rt>そうごうびょういん</rt></ruby>です。",
+   "zh": "进行手术的是位于弘前市的大学医院和位于五所川原市的津轻综合医院。",
+   "en": "The surgeries were performed at the university hospital in Hirosaki City and Tsugaru General Hospital in Goshogawara City.",
+   "t": [44.11, 55.18]
+  },
+  {
+   "ja": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>病院<rt>びょういん</rt></ruby>は、およそ30キロ<ruby>離<rt>はな</rt></ruby>れていて、<ruby>通信回線<rt>つうしんかいせん</rt></ruby>でつながっています。",
+   "zh": "两家医院相距约30公里，通过通信线路连接。",
+   "en": "The two hospitals are about 30 kilometers apart and are connected by a communication line.",
+   "t": [55.88, 65.31]
+  },
+  {
+   "ja": "<ruby>使<rt>つか</rt></ruby>われたのは、<ruby>神戸市<rt>こうべし</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>作<rt>つく</rt></ruby>った「ヒノトリ」という<ruby>手術<rt>しゅじゅつ</rt></ruby><ruby>支援<rt>しえん</rt></ruby>ロボットです。",
+   "zh": "使用的是神户市一家公司制造的名为“hinotori”的手术辅助机器人。",
+   "en": "The robot used was a surgical support robot called \"hinotori,\" made by a company in Kobe.",
+   "t": [66.01, 75.13]
+  },
+  {
+   "ja": "<ruby>患者<rt>かんじゃ</rt></ruby>のそばにいる<ruby>医師<rt>いし</rt></ruby>と、<ruby>別<rt>べつ</rt></ruby>の<ruby>病院<rt>びょういん</rt></ruby>にいる<ruby>専門<rt>せんもん</rt></ruby>の<ruby>医師<rt>いし</rt></ruby>が、<ruby>同<rt>おな</rt></ruby>じロボットを<ruby>操作<rt>そうさ</rt></ruby>します。",
+   "zh": "患者身边的医生和另一家医院的专科医生操作同一台机器人。",
+   "en": "A doctor next to the patient and a specialist doctor at another hospital operate the same robot.",
+   "t": [75.83, 85.57]
+  },
+  {
+   "ja": "<ruby>専門<rt>せんもん</rt></ruby>の<ruby>医師<rt>いし</rt></ruby>は、<ruby>遠<rt>とお</rt></ruby>くからロボットを<ruby>動<rt>うご</rt></ruby>かして、<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>手伝<rt>てつだ</rt></ruby>ったり、<ruby>教<rt>おし</rt></ruby>えたりします。",
+   "zh": "专科医生从远处操作机器人，帮忙做手术、进行指导等。",
+   "en": "The specialist doctor moves the robot from far away to help with the surgery and to teach.",
+   "t": [86.27, 95.92]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>から、<ruby>大腸<rt>だいちょう</rt></ruby>がんの<ruby>患者<rt>かんじゃ</rt></ruby>5<ruby>人<rt>にん</rt></ruby>が、この<ruby>方法<rt>ほうほう</rt></ruby>で<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けました。",
+   "zh": "从8月起，5名大肠癌患者用这种方法接受了手术。",
+   "en": "Since August, five patients with colon cancer have had surgery using this method.",
+   "t": [96.62, 105.09]
+  },
+  {
+   "ja": "5<ruby>人<rt>にん</rt></ruby>とも、<ruby>手術<rt>しゅじゅつ</rt></ruby>のあとの<ruby>経過<rt>けいか</rt></ruby>は<ruby>良好<rt>りょうこう</rt></ruby>だということです。",
+   "zh": "据说5人术后恢复情况都很好。",
+   "en": "All five are said to be recovering well after their surgery.",
+   "t": [105.79, 112.54]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>外科医<rt>げかい</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないことや、<ruby>専門<rt>せんもん</rt></ruby>の<ruby>医師<rt>いし</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ない<ruby>地域<rt>ちいき</rt></ruby>があることが<ruby>問題<rt>もんだい</rt></ruby>になっています。",
+   "zh": "在日本，外科医生不足以及有些地区专科医生很少，已成为问题。",
+   "en": "In Japan, the shortage of surgeons and the fact that some areas have few specialist doctors have become problems.",
+   "t": [113.24, 123.65]
+  },
+  {
+   "ja": "<ruby>遠隔<rt>えんかく</rt></ruby><ruby>手術<rt>しゅじゅつ</rt></ruby>ができれば、<ruby>患者<rt>かんじゃ</rt></ruby>は<ruby>遠<rt>とお</rt></ruby>くの<ruby>大<rt>おお</rt></ruby>きな<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>かなくても、<ruby>地元<rt>じもと</rt></ruby>で<ruby>手術<rt>しゅじゅつ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けられます。",
+   "zh": "如果能进行远程手术，患者即使不去远处的大医院，也能在当地接受手术。",
+   "en": "If remote surgery is possible, patients can have surgery in their local area without going to a big hospital far away.",
+   "t": [124.35, 134.94]
+  },
+  {
+   "ja": "<ruby>学会<rt>がっかい</rt></ruby>の<ruby>森<rt>もり</rt></ruby><ruby>正樹<rt>まさき</rt></ruby><ruby>委員長<rt>いいんちょう</rt></ruby>は、「<ruby>地域<rt>ちいき</rt></ruby>による<ruby>手術<rt>しゅじゅつ</rt></ruby>の<ruby>差<rt>さ</rt></ruby>をなくすことが、<ruby>一番<rt>いちばん</rt></ruby>の<ruby>目的<rt>もくてき</rt></ruby>だ」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "学会的森正树委员长说：“消除地区之间的手术差距是最主要的目的。”",
+   "en": "Masaki Mori, the chairman of the academic society's committee, said, \"The main goal is to eliminate regional differences in surgery.\"",
+   "t": [135.64, 147.18]
+  },
+  {
+   "ja": "<ruby>大学<rt>だいがく</rt></ruby>などは、<ruby>来年<rt>らいねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>までに、あと5<ruby>人<rt>にん</rt></ruby>ほどの<ruby>手術<rt>しゅじゅつ</rt></ruby>で<ruby>安全<rt>あんぜん</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "大学等计划在本年度内，再通过约5名患者的手术来确认安全性。",
+   "en": "The university and others plan to confirm its safety with about five more surgeries by March next year.",
+   "t": [147.88, 158.25]
+  },
+  {
+   "ja": "そして、およそ2<ruby>年後<rt>ねんご</rt></ruby>に、<ruby>実際<rt>じっさい</rt></ruby>に<ruby>使<rt>つか</rt></ruby>えるようにすることを<ruby>目指<rt>めざ</rt></ruby>しています。",
+   "zh": "并且，目标是在大约2年后投入实际使用。",
+   "en": "They aim to make it available for actual use in about two years.",
+   "t": [158.95, 167.08]
+  }
+ ]
+}

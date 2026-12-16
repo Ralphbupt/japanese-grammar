@@ -1,0 +1,87 @@
+{
+ "id": "ep177",
+ "lv": "N5-N4",
+ "date": "2026-09-22",
+ "title": "すみだ水族館でアオウミガメの赤ちゃん「星」と「空」を公開",
+ "zh": "墨田水族馆公开绿海龟宝宝“星”和“空”",
+ "en": "Sumida Aquarium debuts baby green sea turtles Star and Sky",
+ "words": [
+  ["水族館", "すいぞくかん", "水族馆", "aquarium"],
+  ["カメ", "カメ", "龟", "turtle"],
+  ["赤ちゃん", "あかちゃん", "宝宝", "baby"],
+  ["公開", "こうかい", "公开展出", "public display, opening to the public"],
+  ["始まる", "はじまる", "开始", "to begin"],
+  ["名前", "なまえ", "名字", "name"],
+  ["考える", "かんがえる", "想出", "to think, to think of"],
+  ["砂浜", "すなはま", "沙滩", "sandy beach"],
+  ["生まれる", "うまれる", "出生", "to be born"],
+  ["甲羅", "こうら", "龟壳", "shell (of a turtle)"],
+  ["長さ", "ながさ", "长度", "length"],
+  ["数", "かず", "数量", "number, amount"],
+  ["少ない", "すくない", "少", "few, little"],
+  ["大切", "たいせつ", "重要，珍贵", "important, precious"],
+  ["鳥", "とり", "鸟", "bird"],
+  ["魚", "さかな", "鱼", "fish"],
+  ["育てる", "そだてる", "养育", "to raise, to bring up"],
+  ["帰す", "かえす", "送回", "to send back, to return"],
+  ["続ける", "つづける", "继续", "to continue"],
+  ["泳ぐ", "およぐ", "游泳", "to swim"],
+  ["姿", "すがた", "身姿", "figure, appearance"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の「すみだ<ruby>水族館<rt>すいぞくかん</rt></ruby>」で、アオウミガメの<ruby>赤<rt>あか</rt></ruby>ちゃん2<ruby>頭<rt>とう</rt></ruby>の<ruby>公開<rt>こうかい</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "在东京的\"墨田水族馆\"，两只绿海龟宝宝开始与公众见面了。",
+   "en": "At Sumida Aquarium in Tokyo, two baby green sea turtles have gone on public display.",
+   "t": [21.5, 31.02]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>名前<rt>なまえ</rt></ruby>は「<ruby>星<rt>ほし</rt></ruby>」と「<ruby>空<rt>そら</rt></ruby>」です。<ruby>小笠原<rt>おがさわら</rt></ruby>の<ruby>小学校<rt>しょうがっこう</rt></ruby>の<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>考<rt>かんが</rt></ruby>えました。",
+   "zh": "宝宝的名字是\"星\"和\"空\"，是小笠原小学的孩子们想出来的。",
+   "en": "The babies are named Hoshi (Star) and Sora (Sky). The names were chosen by children at an elementary school in Ogasawara.",
+   "t": [31.72, 42.48]
+  },
+  {
+   "ja": "2<ruby>頭<rt>とう</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>南<rt>みなみ</rt></ruby>に<ruby>約<rt>やく</rt></ruby>1000キロはなれた<ruby>小笠原<rt>おがさわら</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>の<ruby>砂浜<rt>すなはま</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "这两只小海龟今年夏天出生在距东京以南约1000公里的小笠原群岛的沙滩上。",
+   "en": "The two were born this summer on a sandy beach in the Ogasawara Islands, about 1,000 kilometers south of Tokyo.",
+   "t": [43.18, 53.57]
+  },
+  {
+   "ja": "<ruby>体<rt>からだ</rt></ruby>はまだ<ruby>小<rt>ちい</rt></ruby>さくて、<ruby>甲羅<rt>こうら</rt></ruby>の<ruby>長<rt>なが</rt></ruby>さは<ruby>約<rt>やく</rt></ruby>8センチしかありません。",
+   "zh": "它们的身体还很小，龟壳只有约8厘米长。",
+   "en": "They are still small, and their shells are only about 8 centimeters long.",
+   "t": [54.27, 61.97]
+  },
+  {
+   "ja": "アオウミガメは、<ruby>数<rt>かず</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なくなっている、<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>動物<rt>どうぶつ</rt></ruby>です。",
+   "zh": "绿海龟是数量正在减少的珍贵动物。",
+   "en": "Green sea turtles are precious animals whose numbers are declining.",
+   "t": [62.67, 70.04]
+  },
+  {
+   "ja": "<ruby>小<rt>ちい</rt></ruby>さい<ruby>赤<rt>あか</rt></ruby>ちゃんは、<ruby>海<rt>うみ</rt></ruby>では<ruby>鳥<rt>とり</rt></ruby>や<ruby>大<rt>おお</rt></ruby>きな<ruby>魚<rt>さかな</rt></ruby>に<ruby>食<rt>た</rt></ruby>べられることがあります。",
+   "zh": "小海龟宝宝在海里有时会被鸟和大鱼吃掉。",
+   "en": "In the sea, small babies are sometimes eaten by birds and large fish.",
+   "t": [70.74, 78.88]
+  },
+  {
+   "ja": "だから<ruby>水族館<rt>すいぞくかん</rt></ruby>は、<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby>約<rt>やく</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby><ruby>育<rt>そだ</rt></ruby>てます。<ruby>大<rt>おお</rt></ruby>きくなったら、<ruby>小笠原<rt>おがさわら</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>します。",
+   "zh": "因此水族馆会把宝宝养育约一年，等长大了以后送回小笠原的大海。",
+   "en": "That is why the aquarium raises the babies for about a year. When they have grown bigger, it returns them to the sea around Ogasawara.",
+   "t": [79.58, 91.89]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>は、この<ruby>活動<rt>かつどう</rt></ruby>を2012<ruby>年<rt>ねん</rt></ruby>から<ruby>続<rt>つづ</rt></ruby>けています。<ruby>今<rt>いま</rt></ruby>までに40<ruby>頭<rt>とう</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>のカメを<ruby>海<rt>うみ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>しました。",
+   "zh": "水族馆从2012年起一直坚持这项活动，至今已把40多只海龟送回了大海。",
+   "en": "The aquarium has continued this activity since 2012. So far it has returned more than 40 turtles to the sea.",
+   "t": [92.59, 105.79]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は「<ruby>小<rt>ちい</rt></ruby>さいカメが<ruby>元気<rt>げんき</rt></ruby>に<ruby>泳<rt>およ</rt></ruby>ぐ<ruby>姿<rt>すがた</rt></ruby>を、ぜひ<ruby>見<rt>み</rt></ruby>に<ruby>来<rt>き</rt></ruby>てください」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "水族馆的工作人员说：\"请一定来看看小海龟们精神饱满地游泳的样子。\"",
+   "en": "An aquarium staff member said, \"Please come and see the little turtles swimming energetically.\"",
+   "t": [106.49, 117.22]
+  }
+ ]
+}

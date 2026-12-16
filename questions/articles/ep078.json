@@ -1,0 +1,108 @@
+{
+ "id": "ep078",
+ "lv": "N4-N3",
+ "date": "2026-07-20",
+ "title": "日本の小惑星探査機「はやぶさ2」が小惑星「トリフネ」のフライバイに成功",
+ "zh": "日本“隼鸟2号”成功飞掠小行星“鸟船”",
+ "en": "Japan's Hayabusa2 completes flyby of asteroid Torifune",
+ "words": [
+  ["探査機", "たんさき", "探测器", "space probe"],
+  ["小惑星", "しょうわくせい", "小行星", "asteroid"],
+  ["離れる", "はなれる", "离开；相距", "to be far; separated"],
+  ["正式", "せいしき", "正式", "official; formal"],
+  ["回る", "まわる", "旋转；转动", "to spin; turn"],
+  ["判断", "はんだん", "判断", "judgment; decision"],
+  ["近づく", "ちかづく", "靠近；接近", "to approach; come closer"],
+  ["観測", "かんそく", "观测", "observation"],
+  ["証明", "しょうめい", "证明", "proof; to prove"],
+  ["防衛", "ぼうえい", "防卫；防御", "defense"],
+  ["届ける", "とどける", "送到；送达", "to deliver"],
+  ["到着", "とうちゃく", "到达", "arrival"]
+ ],
+ "s": [
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>小惑星<rt>しょうわくせい</rt></ruby><ruby>探査機<rt>たんさき</rt></ruby>「はやぶさ2」が、<ruby>小惑星<rt>しょうわくせい</rt></ruby>「トリフネ」のすぐそばを<ruby>通<rt>とお</rt></ruby>り<ruby>過<rt>す</rt></ruby>ぎる「フライバイ」に<ruby>成功<rt>せいこう</rt></ruby>しました。",
+   "zh": "7月5日，日本的小行星探测器「隼鸟2号」成功完成了从小行星「Torifune」旁边掠过的「飞掠（flyby）」。",
+   "en": "On July 5th, Japan's asteroid probe \"Hayabusa2\" succeeded in a \"flyby,\" passing right next to the asteroid \"Torifune.\"",
+   "t": [24.26, 39.5]
+  },
+  {
+   "ja": "トリフネは、<ruby>地球<rt>ちきゅう</rt></ruby>から<ruby>約<rt>やく</rt></ruby>700<ruby>万<rt>まん</rt></ruby>キロ<ruby>離<rt>はな</rt></ruby>れたところにある<ruby>小惑星<rt>しょうわくせい</rt></ruby>です。2024<ruby>年<rt>ねん</rt></ruby>に「トリフネ」という<ruby>正式<rt>せいしき</rt></ruby>な<ruby>名前<rt>なまえ</rt></ruby>がつけられました。",
+   "zh": "Torifune是一颗位于距地球约700万公里处的小行星。2024年被正式命名为「Torifune」。",
+   "en": "Torifune is an asteroid about 7 million kilometers away from Earth. It was given the official name \"Torifune\" in 2024.",
+   "t": [40.2, 56.3]
+  },
+  {
+   "ja": "<ruby>大<rt>おお</rt></ruby>きさは<ruby>長<rt>なが</rt></ruby>さ<ruby>約<rt>やく</rt></ruby>700メートルで、<ruby>細長<rt>ほそなが</rt></ruby>い<ruby>形<rt>かたち</rt></ruby>をしています。<ruby>約<rt>やく</rt></ruby>5<ruby>時間<rt>じかん</rt></ruby>に1<ruby>回<rt>かい</rt></ruby>、くるくると<ruby>回<rt>まわ</rt></ruby>っていると<ruby>考<rt>かんが</rt></ruby>えられています。",
+   "zh": "它的大小约长700米，形状细长。据认为大约每5小时自转一圈。",
+   "en": "It is about 700 meters long and has a long, thin shape. It is thought to spin around about once every 5 hours.",
+   "t": [57, 71.74]
+  },
+  {
+   "ja": "はやぶさ2は、<ruby>最接近<rt>さいせっきん</rt></ruby>の3<ruby>時間前<rt>じかんまえ</rt></ruby>まで、<ruby>地上<rt>ちじょう</rt></ruby>の<ruby>管制室<rt>かんせいしつ</rt></ruby>から<ruby>指示<rt>しじ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けて<ruby>飛<rt>と</rt></ruby>びました。",
+   "zh": "隼鸟2号在最接近的3小时前，一直接受地面控制室的指令飞行。",
+   "en": "Until 3 hours before its closest approach, Hayabusa2 flew while receiving instructions from a control room on the ground.",
+   "t": [72.44, 82.49]
+  },
+  {
+   "ja": "そして2<ruby>時間前<rt>じかんまえ</rt></ruby>からは、<ruby>探査機<rt>たんさき</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>で<ruby>判断<rt>はんだん</rt></ruby>して<ruby>進<rt>すす</rt></ruby>む「<ruby>自律<rt>じりつ</rt></ruby><ruby>航法<rt>こうほう</rt></ruby>」に<ruby>切<rt>き</rt></ruby>り<ruby>替<rt>か</rt></ruby>えました。",
+   "zh": "然后从2小时前开始，切换为探测器自行判断前进的「自主导航」。",
+   "en": "Then from 2 hours before, it switched to \"autonomous navigation,\" in which the probe decides on its own how to proceed.",
+   "t": [83.19, 93.3]
+  },
+  {
+   "ja": "<ruby>日本時間<rt>にほんじかん</rt></ruby>の7<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby><ruby>午後<rt>ごご</rt></ruby>6<ruby>時半<rt>じはん</rt></ruby>ごろ、はやぶさ2はトリフネのすぐ<ruby>近<rt>ちか</rt></ruby>くを<ruby>通<rt>とお</rt></ruby>り<ruby>過<rt>す</rt></ruby>ぎました。",
+   "zh": "日本时间7月5日下午6点半左右，隼鸟2号从Torifune的近旁掠过。",
+   "en": "At around 6:30 p.m. Japan time on July 5th, Hayabusa2 passed right near Torifune.",
+   "t": [94, 104.29]
+  },
+  {
+   "ja": "このとき、はやぶさ2はトリフネの<ruby>中心<rt>ちゅうしん</rt></ruby>から<ruby>約<rt>やく</rt></ruby>800メートルまで<ruby>近<rt>ちか</rt></ruby>づく<ruby>予定<rt>よてい</rt></ruby>でした。",
+   "zh": "此时，隼鸟2号预定接近到距Torifune中心约800米处。",
+   "en": "At this time, Hayabusa2 was scheduled to come within about 800 meters of Torifune's center.",
+   "t": [104.99, 114.4]
+  },
+  {
+   "ja": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>相対速度<rt>そうたいそくど</rt></ruby>は<ruby>秒速<rt>びょうそく</rt></ruby><ruby>約<rt>やく</rt></ruby>5キロで、とても<ruby>速<rt>はや</rt></ruby>いスピードでした。",
+   "zh": "两者的相对速度约为每秒5公里，是非常快的速度。",
+   "en": "The relative speed of the two was about 5 kilometers per second, a very high speed.",
+   "t": [115.1, 123.12]
+  },
+  {
+   "ja": "これだけ<ruby>速<rt>はや</rt></ruby>く、これだけ<ruby>近<rt>ちか</rt></ruby>くを<ruby>通<rt>とお</rt></ruby>る「<ruby>超<rt>ちょう</rt></ruby><ruby>近接<rt>きんせつ</rt></ruby>フライバイ」は、とても<ruby>難<rt>むずか</rt></ruby>しい<ruby>技術<rt>ぎじゅつ</rt></ruby>です。",
+   "zh": "以如此快的速度、如此近的距离通过的「超近距飞掠」，是非常困难的技术。",
+   "en": "An \"ultra-close flyby,\" passing this fast and this close, is a very difficult technique.",
+   "t": [123.82, 134.5]
+  },
+  {
+   "ja": "はやぶさ2は、カメラや<ruby>赤外線<rt>せきがいせん</rt></ruby>の<ruby>装置<rt>そうち</rt></ruby>など、4つの<ruby>機器<rt>きき</rt></ruby>すべてで<ruby>観測<rt>かんそく</rt></ruby>データを<ruby>取<rt>と</rt></ruby>ることに<ruby>成功<rt>せいこう</rt></ruby>しました。",
+   "zh": "隼鸟2号用相机、红外线装置等全部4台仪器，都成功获取了观测数据。",
+   "en": "Hayabusa2 succeeded in collecting observation data with all four of its instruments, including its cameras and infrared device.",
+   "t": [135.2, 146.76]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>成功<rt>せいこう</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>は<ruby>数百<rt>すうひゃく</rt></ruby>メートルほどの<ruby>小惑星<rt>しょうわくせい</rt></ruby>に、<ruby>探査機<rt>たんさき</rt></ruby>を<ruby>正確<rt>せいかく</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づける<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>証明<rt>しょうめい</rt></ruby>しました。",
+   "zh": "通过这次成功，日本证明了能将探测器精确接近数百米大小的小行星的技术。",
+   "en": "With this success, Japan proved its technology for accurately bringing a probe close to an asteroid only a few hundred meters in size.",
+   "t": [147.46, 159.8]
+  },
+  {
+   "ja": "この<ruby>技術<rt>ぎじゅつ</rt></ruby>は、<ruby>将来<rt>しょうらい</rt></ruby>、<ruby>地球<rt>ちきゅう</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づく<ruby>危険<rt>きけん</rt></ruby>な<ruby>小惑星<rt>しょうわくせい</rt></ruby>の<ruby>進<rt>すす</rt></ruby>む<ruby>道<rt>みち</rt></ruby>を<ruby>変<rt>か</rt></ruby>える「<ruby>地球防衛<rt>ちきゅうぼうえい</rt></ruby>」に<ruby>役立<rt>やくた</rt></ruby>つと<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "人们期待这项技术将来能用于改变靠近地球的危险小行星轨道的「行星防御」。",
+   "en": "This technology is expected to be useful in the future for \"planetary defense,\" changing the path of dangerous asteroids approaching Earth.",
+   "t": [160.5, 174.04]
+  },
+  {
+   "ja": "はやぶさ2は、2020<ruby>年<rt>ねん</rt></ruby>に<ruby>小惑星<rt>しょうわくせい</rt></ruby>「リュウグウ」の<ruby>砂<rt>すな</rt></ruby>を<ruby>地球<rt>ちきゅう</rt></ruby>に<ruby>届<rt>とど</rt></ruby>けたあと、<ruby>新<rt>あたら</rt></ruby>しいミッションを<ruby>続<rt>つづ</rt></ruby>けています。",
+   "zh": "隼鸟2号在2020年将小行星「龙宫」的砂子送回地球后，仍在继续新的任务。",
+   "en": "After delivering sand from the asteroid \"Ryugu\" to Earth in 2020, Hayabusa2 has continued on a new mission.",
+   "t": [174.74, 187.05]
+  },
+  {
+   "ja": "これからは、2027<ruby>年<rt>ねん</rt></ruby>から2028<ruby>年<rt>ねん</rt></ruby>に<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くを<ruby>通<rt>とお</rt></ruby>り、2031<ruby>年<rt>ねん</rt></ruby>には<ruby>別<rt>べつ</rt></ruby>の<ruby>小惑星<rt>しょうわくせい</rt></ruby>に<ruby>到着<rt>とうちゃく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "今后计划在2027年至2028年经过地球附近，2031年到达另一颗小行星。",
+   "en": "Next, it is scheduled to pass near Earth in 2027 to 2028 and arrive at another asteroid in 2031.",
+   "t": [187.75, 202.89]
+  }
+ ]
+}

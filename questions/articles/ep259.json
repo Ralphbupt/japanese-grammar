@@ -1,0 +1,84 @@
+{
+ "id": "ep259",
+ "lv": "N5-N4",
+ "date": "2026-11-02",
+ "title": "トヨタ「カローラ」、発売から60年",
+ "zh": "丰田“卡罗拉”上市60周年",
+ "en": "Toyota Corolla marks 60 years since launch",
+ "words": [
+  ["発売", "はつばい", "发售，上市", "start of sales, release"],
+  ["お祝い", "おいわい", "庆祝，祝贺", "celebration"],
+  ["工場", "こうじょう", "工厂", "factory"],
+  ["およそ", "およそ", "大约", "about, roughly"],
+  ["並ぶ", "ならぶ", "排列，并排", "to line up, to stand in a row"],
+  ["時代", "じだい", "时代", "era, the times"],
+  ["意味", "いみ", "意思，含义", "meaning"],
+  ["花", "はな", "花", "flower"],
+  ["地域", "ちいき", "地区", "region, area"],
+  ["売れる", "うれる", "畅销，卖出", "to sell, to be sold"],
+  ["続けて", "つづけて", "连续，接连", "in a row, continuously"],
+  ["歴史", "れきし", "历史", "history"]
+ ],
+ "s": [
+  {
+   "ja": "トヨタ<ruby>自動車<rt>じどうしゃ</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>「カローラ」が、<ruby>発売<rt>はつばい</rt></ruby>から60<ruby>年<rt>ねん</rt></ruby>になりました。",
+   "zh": "丰田汽车的车“卡罗拉”，自发售以来已经60年了。",
+   "en": "Toyota Motor's car, the \"Corolla,\" has reached 60 years since its launch.",
+   "t": [18.23, 26.25]
+  },
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>、<ruby>愛知県<rt>あいちけん</rt></ruby>にある<ruby>工場<rt>こうじょう</rt></ruby>で、お<ruby>祝<rt>いわ</rt></ruby>いの<ruby>式<rt>しき</rt></ruby>がありました。",
+   "zh": "11月1日，在爱知县的工厂举行了庆祝仪式。",
+   "en": "On November 1, a celebration ceremony was held at a factory in Aichi Prefecture.",
+   "t": [26.95, 35.25]
+  },
+  {
+   "ja": "<ruby>式<rt>しき</rt></ruby>には、<ruby>車<rt>くるま</rt></ruby>を<ruby>売<rt>う</rt></ruby>る<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>やファンなど、およそ130<ruby>人<rt>にん</rt></ruby>が<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "卖车的店员和车迷等大约130人参加了仪式。",
+   "en": "About 130 people, including car dealers and fans, came to the ceremony.",
+   "t": [35.95, 44.3]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>には、1966<ruby>年<rt>ねん</rt></ruby>の<ruby>最初<rt>さいしょ</rt></ruby>のカローラから<ruby>今<rt>いま</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>まで、14<ruby>台<rt>だい</rt></ruby>が<ruby>並<rt>なら</rt></ruby>びました。",
+   "zh": "会场上，从1966年的第一代卡罗拉到现在的车，共排列了14辆。",
+   "en": "At the venue, 14 cars were lined up, from the first Corolla of 1966 to the current model.",
+   "t": [45, 56.28]
+  },
+  {
+   "ja": "これからの<ruby>時代<rt>じだい</rt></ruby>のための、<ruby>新<rt>あたら</rt></ruby>しいコンセプトカーもありました。",
+   "zh": "还有一辆为了未来时代的新概念车。",
+   "en": "There was also a new concept car for the coming era.",
+   "t": [56.98, 63.75]
+  },
+  {
+   "ja": "「カローラ」という<ruby>名前<rt>なまえ</rt></ruby>は、「<ruby>花<rt>はな</rt></ruby>のかんむり」という<ruby>意味<rt>いみ</rt></ruby>です。",
+   "zh": "“卡罗拉”这个名字的意思是“花冠”。",
+   "en": "The name \"Corolla\" means \"a crown of flowers.\"",
+   "t": [64.45, 71.15]
+  },
+  {
+   "ja": "カローラは、<ruby>今<rt>いま</rt></ruby>、150<ruby>以上<rt>いじょう</rt></ruby>の<ruby>国<rt>くに</rt></ruby>や<ruby>地域<rt>ちいき</rt></ruby>で<ruby>売<rt>う</rt></ruby>られています。",
+   "zh": "卡罗拉现在在150多个国家和地区销售。",
+   "en": "The Corolla is now sold in more than 150 countries and regions.",
+   "t": [71.85, 79.48]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりまでに、<ruby>全部<rt>ぜんぶ</rt></ruby>で5700<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>売<rt>う</rt></ruby>れました。",
+   "zh": "到去年年底，总共卖出了5700万辆以上。",
+   "en": "By the end of last year, more than 57 million had been sold in total.",
+   "t": [80.18, 87.43]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、1969<ruby>年<rt>ねん</rt></ruby>から33<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて、いちばん<ruby>売<rt>う</rt></ruby>れた<ruby>車<rt>くるま</rt></ruby>でした。",
+   "zh": "在日本，从1969年起连续33年都是最畅销的车。",
+   "en": "In Japan, it was the best-selling car for 33 years in a row from 1969.",
+   "t": [88.13, 98.11]
+  },
+  {
+   "ja": "<ruby>昔<rt>むかし</rt></ruby>の<ruby>開発<rt>かいはつ</rt></ruby>の<ruby>責任者<rt>せきにんしゃ</rt></ruby>たちは、カローラの<ruby>歴史<rt>れきし</rt></ruby>について<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "过去的开发负责人们讲述了卡罗拉的历史。",
+   "en": "Former chief developers talked about the history of the Corolla.",
+   "t": [98.81, 106.92]
+  }
+ ]
+}

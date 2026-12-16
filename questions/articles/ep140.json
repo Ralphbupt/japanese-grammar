@@ -1,0 +1,110 @@
+{
+ "id": "ep140",
+ "lv": "N4-N3",
+ "date": "2026-08-25",
+ "title": "首里城の正殿、火災から7年で復元完成へ",
+ "zh": "首里城正殿火灾7年后即将修复完成",
+ "en": "Shuri Castle main hall to be fully restored 7 years after fire",
+ "words": [
+  ["復元", "ふくげん", "复原；修复", "restoration (to original form)"],
+  ["王国", "おうこく", "王国", "kingdom"],
+  ["火事", "かじ", "火灾", "fire (disaster)"],
+  ["焼ける", "やける", "烧毁；被烧", "to burn (down)"],
+  ["伝統的", "でんとうてき", "传统的", "traditional"],
+  ["赤瓦", "あかがわら", "红瓦", "red roof tile"],
+  ["漆", "うるし", "漆；生漆", "lacquer"],
+  ["職人", "しょくにん", "工匠；匠人", "craftsman; artisan"],
+  ["彫刻", "ちょうこく", "雕刻", "carving; sculpture"],
+  ["復興", "ふっこう", "复兴；重建", "recovery; reconstruction"],
+  ["見学", "けんがく", "参观", "visit to observe; tour"],
+  ["祝日", "しゅくじつ", "法定节假日", "national holiday"],
+  ["予約", "よやく", "预约", "reservation; booking"],
+  ["姿", "すがた", "身姿；样子", "figure; appearance"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>沖縄<rt>おきなわ</rt></ruby>のシンボル、<ruby>首里城<rt>しゅりじょう</rt></ruby>の<ruby>正殿<rt>せいでん</rt></ruby>の<ruby>復元<rt>ふくげん</rt></ruby><ruby>工事<rt>こうじ</rt></ruby>がこの<ruby>秋<rt>あき</rt></ruby>に<ruby>完成<rt>かんせい</rt></ruby>し、11<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>から<ruby>一般公開<rt>いっぱんこうかい</rt></ruby>されることになりました。",
+   "zh": "冲绳的象征——首里城正殿的复原工程将于今年秋天完工，并定于11月23日起向公众开放。",
+   "en": "Restoration work on the main hall of Shuri Castle, a symbol of Okinawa, will be completed this fall, and it will open to the public from November 23rd.",
+   "t": [21.93, 36.33]
+  },
+  {
+   "ja": "<ruby>首里城<rt>しゅりじょう</rt></ruby>は、<ruby>沖縄県<rt>おきなわけん</rt></ruby><ruby>那覇<rt>なは</rt></ruby><ruby>市<rt>し</rt></ruby>にある<ruby>城<rt>しろ</rt></ruby>で、<ruby>約<rt>やく</rt></ruby>450<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>いた<ruby>琉球<rt>りゅうきゅう</rt></ruby><ruby>王国<rt>おうこく</rt></ruby>の<ruby>政治<rt>せいじ</rt></ruby>と<ruby>文化<rt>ぶんか</rt></ruby>の<ruby>中心<rt>ちゅうしん</rt></ruby>でした。",
+   "zh": "首里城位于冲绳县那霸市，曾是延续约450年的琉球王国的政治和文化中心。",
+   "en": "Shuri Castle is a castle in Naha City, Okinawa Prefecture, and it was the center of politics and culture of the Ryukyu Kingdom, which lasted about 450 years.",
+   "t": [37.03, 49.8]
+  },
+  {
+   "ja": "2019<ruby>年<rt>ねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby>、<ruby>大<rt>おお</rt></ruby>きな<ruby>火事<rt>かじ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きて、<ruby>正殿<rt>せいでん</rt></ruby>など8つの<ruby>建物<rt>たてもの</rt></ruby>が<ruby>焼<rt>や</rt></ruby>けてしまいました。",
+   "zh": "2019年10月发生大火，正殿等8栋建筑被烧毁。",
+   "en": "In October 2019, a large fire broke out, and 8 buildings, including the main hall, burned down.",
+   "t": [50.5, 60.82]
+  },
+  {
+   "ja": "<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>にとって<ruby>首里城<rt>しゅりじょう</rt></ruby>は<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>で、<ruby>火事<rt>かじ</rt></ruby>のニュースは<ruby>日本中<rt>にほんじゅう</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きなショックを<ruby>与<rt>あた</rt></ruby>えました。",
+   "zh": "对冲绳人来说，首里城是特别的地方，火灾的消息给整个日本带来了巨大的震动。",
+   "en": "Shuri Castle is a special place for the people of Okinawa, and the news of the fire was a great shock across Japan.",
+   "t": [61.52, 72.77]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>は<ruby>正殿<rt>せいでん</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby><ruby>建<rt>た</rt></ruby>てることを<ruby>決<rt>き</rt></ruby>め、2022<ruby>年<rt>ねん</rt></ruby>11<ruby>月<rt>がつ</rt></ruby>から<ruby>復元<rt>ふくげん</rt></ruby><ruby>工事<rt>こうじ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "国家决定重建正殿，复原工程于2022年11月开始。",
+   "en": "The national government decided to rebuild the main hall, and restoration work began in November 2022.",
+   "t": [73.47, 84.22]
+  },
+  {
+   "ja": "<ruby>復元<rt>ふくげん</rt></ruby>には、<ruby>昔<rt>むかし</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じ<ruby>伝統的<rt>でんとうてき</rt></ruby>な<ruby>方法<rt>ほうほう</rt></ruby>が<ruby>使<rt>つか</rt></ruby>われています。",
+   "zh": "复原工作采用了和过去一样的传统方法。",
+   "en": "The restoration uses the same traditional methods as long ago.",
+   "t": [84.92, 92.27]
+  },
+  {
+   "ja": "<ruby>屋根<rt>やね</rt></ruby>には、<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>材料<rt>ざいりょう</rt></ruby>で<ruby>作<rt>つく</rt></ruby>られた<ruby>約<rt>やく</rt></ruby>6<ruby>万枚<rt>まんまい</rt></ruby>の<ruby>赤瓦<rt>あかがわら</rt></ruby>がのせられました。",
+   "zh": "屋顶铺上了约6万块用冲绳当地材料制作的红瓦。",
+   "en": "About 60,000 red roof tiles made from Okinawan materials were placed on the roof.",
+   "t": [92.97, 101.87]
+  },
+  {
+   "ja": "<ruby>壁<rt>かべ</rt></ruby>や<ruby>柱<rt>はしら</rt></ruby>には<ruby>漆<rt>うるし</rt></ruby>が<ruby>塗<rt>ぬ</rt></ruby>られ、<ruby>職人<rt>しょくにん</rt></ruby>たちが<ruby>細<rt>こま</rt></ruby>かい<ruby>彫刻<rt>ちょうこく</rt></ruby>や<ruby>色<rt>いろ</rt></ruby>をつける<ruby>仕事<rt>しごと</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けてきました。",
+   "zh": "墙壁和柱子涂上了漆，工匠们一直在进行精细的雕刻和上色工作。",
+   "en": "The walls and pillars were coated with lacquer, and craftsmen have continued the work of adding fine carvings and colors.",
+   "t": [102.57, 113.11]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>復元<rt>ふくげん</rt></ruby>のテーマは「<ruby>見<rt>み</rt></ruby>せる<ruby>復興<rt>ふっこう</rt></ruby>」で、<ruby>工事<rt>こうじ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>も、<ruby>観光客<rt>かんこうきゃく</rt></ruby>は<ruby>見学<rt>けんがく</rt></ruby>エリアから<ruby>作業<rt>さぎょう</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができました。",
+   "zh": "这次复原的主题是“看得见的复兴”，施工期间游客也可以从参观区观看作业的情形。",
+   "en": "The theme of this restoration is \"showing the recovery,\" and even during construction, tourists could watch the work from a viewing area.",
+   "t": [113.81, 127.56]
+  },
+  {
+   "ja": "<ruby>完成<rt>かんせい</rt></ruby><ruby>式<rt>しき</rt></ruby>は11<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>に<ruby>首里城<rt>しゅりじょう</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われ、<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>祝日<rt>しゅくじつ</rt></ruby>から、<ruby>予約<rt>よやく</rt></ruby>をした<ruby>人<rt>ひと</rt></ruby>が<ruby>正殿<rt>せいでん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>入<rt>はい</rt></ruby>れるようになります。",
+   "zh": "落成仪式将于11月22日在首里城公园举行，从第二天的节假日起，预约的人就可以进入正殿内部了。",
+   "en": "The completion ceremony will be held at Shuri Castle Park on November 22nd, and from the holiday the next day, people with reservations will be able to enter the main hall.",
+   "t": [128.26, 142.95]
+  },
+  {
+   "ja": "<ruby>完成<rt>かんせい</rt></ruby>を<ruby>祝<rt>いわ</rt></ruby>うイベントは<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>外<rt>そと</rt></ruby>でも<ruby>行<rt>おこな</rt></ruby>われ、<ruby>大阪<rt>おおさか</rt></ruby>では11<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>に<ruby>記念<rt>きねん</rt></ruby>のフェスティバルが<ruby>開<rt>ひら</rt></ruby>かれる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "庆祝落成的活动也将在冲绳以外的地方举行，大阪定于11月21日举办纪念音乐节。",
+   "en": "Events celebrating the completion will also be held outside Okinawa, and a commemorative festival is scheduled to be held in Osaka on November 21st.",
+   "t": [143.65, 157.28]
+  },
+  {
+   "ja": "フェスティバルでは、<ruby>琉球<rt>りゅうきゅう</rt></ruby>の<ruby>伝統的<rt>でんとうてき</rt></ruby>な<ruby>音楽<rt>おんがく</rt></ruby>や<ruby>踊<rt>おど</rt></ruby>りが<ruby>披露<rt>ひろう</rt></ruby>されます。",
+   "zh": "在节日活动上，将表演琉球的传统音乐和舞蹈。",
+   "en": "At the festival, traditional Ryukyuan music and dances will be performed.",
+   "t": [157.98, 165.9]
+  },
+  {
+   "ja": "<ruby>正殿<rt>せいでん</rt></ruby>の<ruby>後<rt>あと</rt></ruby>は、<ruby>北殿<rt>ほくでん</rt></ruby>や<ruby>南殿<rt>なんでん</rt></ruby>など、ほかの<ruby>建物<rt>たてもの</rt></ruby>の<ruby>復元<rt>ふくげん</rt></ruby>も<ruby>続<rt>つづ</rt></ruby>く<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "正殿之后，还计划继续复原北殿、南殿等其他建筑。",
+   "en": "After the main hall, restoration of other buildings, such as the North Hall and South Hall, is scheduled to continue.",
+   "t": [166.6, 175.77]
+  },
+  {
+   "ja": "<ruby>沖縄<rt>おきなわ</rt></ruby>の<ruby>人々<rt>ひとびと</rt></ruby>は、<ruby>首里城<rt>しゅりじょう</rt></ruby>がもう<ruby>一度<rt>いちど</rt></ruby><ruby>美<rt>うつく</rt></ruby>しい<ruby>姿<rt>すがた</rt></ruby>を<ruby>見<rt>み</rt></ruby>せてくれる<ruby>日<rt>ひ</rt></ruby>を、<ruby>楽<rt>たの</rt></ruby>しみに<ruby>待<rt>ま</rt></ruby>っています。",
+   "zh": "冲绳人正期待着首里城再次展现美丽身姿的那一天。",
+   "en": "The people of Okinawa are looking forward to the day when Shuri Castle shows its beautiful form once again.",
+   "t": [176.47, 187]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "ep019",
+ "lv": "N4-N3",
+ "date": "2026-06-10",
+ "title": "サッカーワールドカップ、あす開幕",
+ "zh": "足球世界杯明日开幕",
+ "en": "Soccer World Cup kicks off tomorrow",
+ "words": [
+  ["大会", "たいかい", "大赛、大会", "tournament; big event"],
+  ["一緒に", "いっしょに", "一起", "together"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["歴史", "れきし", "历史", "history"],
+  ["首都", "しゅと", "首都", "capital city"],
+  ["試合", "しあい", "比赛", "match; game"],
+  ["最初", "さいしょ", "最初、第一个", "the first; the beginning"],
+  ["続く", "つづく", "持续、继续", "to continue"],
+  ["初めて", "はじめて", "第一次、初次", "for the first time"],
+  ["数", "かず", "数量", "number; amount"]
+ ],
+ "s": [
+  {
+   "ja": "サッカーのワールドカップが、あす、6<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "足球世界杯将于明天6月11日开幕。",
+   "en": "The soccer World Cup starts tomorrow, June 11.",
+   "t": [19, 26.27]
+  },
+  {
+   "ja": "<ruby>今度<rt>こんど</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>は、アメリカとカナダとメキシコの3つの<ruby>国<rt>くに</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "这次大赛将在美国、加拿大、墨西哥三个国家举行。",
+   "en": "The upcoming tournament will be held in three countries: the United States, Canada, and Mexico.",
+   "t": [26.97, 34.68]
+  },
+  {
+   "ja": "3つの<ruby>国<rt>くに</rt></ruby>が<ruby>一緒<rt>いっしょ</rt></ruby>にワールドカップを<ruby>開<rt>ひら</rt></ruby>くのは、<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "三个国家一起举办世界杯还是第一次。",
+   "en": "This is the first time three countries have hosted the World Cup together.",
+   "t": [35.38, 41.86]
+  },
+  {
+   "ja": "<ruby>出<rt>で</rt></ruby>るチームの<ruby>数<rt>かず</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>までの32から48に<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "参赛球队的数量从以往的32支增加到了48支。",
+   "en": "The number of participating teams has increased from 32 to 48.",
+   "t": [42.56, 49.88]
+  },
+  {
+   "ja": "<ruby>歴史<rt>れきし</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きい<ruby>大会<rt>たいかい</rt></ruby>になります。",
+   "zh": "这将成为历史上规模最大的一届大赛。",
+   "en": "It will be the biggest tournament in history.",
+   "t": [50.58, 56.02]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は、メキシコの<ruby>首都<rt>しゅと</rt></ruby>、メキシコシティで<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "首场比赛将在墨西哥首都墨西哥城举行。",
+   "en": "The first match will be held in Mexico City, the capital of Mexico.",
+   "t": [56.72, 63.88]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は、グループFで、オランダ、チュニジア、スウェーデンと<ruby>試合<rt>しあい</rt></ruby>をします。",
+   "zh": "日本队在F组，将与荷兰、突尼斯、瑞典交手。",
+   "en": "Japan is in Group F and will play the Netherlands, Tunisia, and Sweden.",
+   "t": [64.58, 72.76]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は、オランダとの<ruby>試合<rt>しあい</rt></ruby>で、<ruby>日本時間<rt>にほんじかん</rt></ruby>の6<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>5<ruby>時<rt>じ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "日本队的首场比赛对阵荷兰，日本时间6月15日早上5点开始。",
+   "en": "Japan's first match is against the Netherlands and starts at 5 a.m. Japan time on June 15.",
+   "t": [73.46, 84.09]
+  },
+  {
+   "ja": "<ruby>大会<rt>たいかい</rt></ruby>は、7<ruby>月<rt>がつ</rt></ruby>19<ruby>日<rt>にち</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "大赛将持续到7月19日。",
+   "en": "The tournament will continue until July 19.",
+   "t": [84.79, 89.95]
+  },
+  {
+   "ja": "<ruby>世界中<rt>せかいじゅう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちが、とても<ruby>楽<rt>たの</rt></ruby>しみにしています。",
+   "zh": "全世界的人都非常期待。",
+   "en": "People all over the world are really looking forward to it.",
+   "t": [90.65, 96.29]
+  }
+ ]
+}

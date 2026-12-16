@@ -1,0 +1,73 @@
+{
+ "id": "ep273",
+ "lv": "N5-N4",
+ "date": "2026-11-09",
+ "title": "海の底の「ゴジラ」、世界の地質遺産に",
+ "zh": "海底“哥斯拉”地形入选世界地质遗产",
+ "en": "Undersea \"Godzilla\" landform named a world geological heritage site",
+ "words": [
+  ["底", "そこ", "底，底部", "bottom"],
+  ["見つける", "みつける", "找到，发现", "to find, to discover"],
+  ["幅", "はば", "宽度", "width"],
+  ["倍", "ばい", "倍", "times (as in three times), double"],
+  ["つける", "つける", "附上；（名前を〜）起名字", "to attach; (名前を〜) to give a name"],
+  ["選ぶ", "えらぶ", "选择，挑选", "to choose, to select"],
+  ["歴史", "れきし", "历史", "history"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>太平洋<rt>たいへいよう</rt></ruby>の<ruby>深<rt>ふか</rt></ruby>い<ruby>海<rt>うみ</rt></ruby>の<ruby>底<rt>そこ</rt></ruby>に、「ゴジラ」という<ruby>名前<rt>なまえ</rt></ruby>の<ruby>地形<rt>ちけい</rt></ruby>があります。",
+   "zh": "在太平洋深深的海底，有一处名叫“哥斯拉”的地形。",
+   "en": "Deep at the bottom of the Pacific Ocean, there is a landform named \"Godzilla.\"",
+   "t": [20.18, 27.98]
+  },
+  {
+   "ja": "<ruby>海上保安庁<rt>かいじょうほあんちょう</rt></ruby>が、2001<ruby>年<rt>ねん</rt></ruby>に、<ruby>沖<rt>おき</rt></ruby>ノ<ruby>鳥<rt>とり</rt></ruby><ruby>島<rt>しま</rt></ruby>の<ruby>南東<rt>なんとう</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>で、この<ruby>地形<rt>ちけい</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけました。",
+   "zh": "日本海上保安厅于2001年在冲之鸟岛东南方的海域发现了这处地形。",
+   "en": "The Japan Coast Guard found this landform in 2001, in the sea southeast of Okinotorishima.",
+   "t": [28.68, 39.19]
+  },
+  {
+   "ja": "この<ruby>地形<rt>ちけい</rt></ruby>は、<ruby>長<rt>なが</rt></ruby>さがおよそ125キロ、<ruby>幅<rt>はば</rt></ruby>がおよそ55キロあります。",
+   "zh": "这处地形长约125公里，宽约55公里。",
+   "en": "The landform is about 125 kilometers long and about 55 kilometers wide.",
+   "t": [39.89, 49.15]
+  },
+  {
+   "ja": "<ruby>東京都<rt>とうきょうと</rt></ruby>の3<ruby>倍<rt>ばい</rt></ruby>ぐらいの<ruby>大<rt>おお</rt></ruby>きさで、<ruby>同<rt>おな</rt></ruby>じ<ruby>形<rt>かたち</rt></ruby>の<ruby>地形<rt>ちけい</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>世界<rt>せかい</rt></ruby>でいちばん<ruby>大<rt>おお</rt></ruby>きいです。",
+   "zh": "它的面积约为东京都的3倍，是世界上同类地形中最大的。",
+   "en": "It is about 3 times the size of Tokyo, and the largest landform of its kind in the world.",
+   "t": [49.85, 60.05]
+  },
+  {
+   "ja": "とても<ruby>大<rt>おお</rt></ruby>きいので、<ruby>怪獣<rt>かいじゅう</rt></ruby>の「ゴジラ」から<ruby>名前<rt>なまえ</rt></ruby>をつけました。",
+   "zh": "因为它非常大，所以用怪兽“哥斯拉”来命名。",
+   "en": "Because it is so big, it was named after the monster Godzilla.",
+   "t": [60.75, 67.52]
+  },
+  {
+   "ja": "<ruby>地形<rt>ちけい</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>山<rt>やま</rt></ruby>などにも、ゴジラの「<ruby>腕<rt>うで</rt></ruby>」や「<ruby>足<rt>あし</rt></ruby>」、「<ruby>背骨<rt>せぼね</rt></ruby>」という<ruby>名前<rt>なまえ</rt></ruby>がついています。",
+   "zh": "地形中的山等处也分别被命名为哥斯拉的“手臂”“腿”和“脊梁骨”。",
+   "en": "Parts of it, such as its mountains, are also named Godzilla's \"arms,\" \"legs\" and \"spine.\"",
+   "t": [68.22, 77.41]
+  },
+  {
+   "ja": "<ruby>今月<rt>こんげつ</rt></ruby>、この<ruby>地形<rt>ちけい</rt></ruby>が、<ruby>世界<rt>せかい</rt></ruby>の「<ruby>地質<rt>ちしつ</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>100<ruby>選<rt>せん</rt></ruby>」に<ruby>選<rt>えら</rt></ruby>ばれました。",
+   "zh": "本月，这处地形入选了世界“地质遗产100选”。",
+   "en": "This month, the landform was chosen as one of the world's \"100 Geological Heritage Sites.\"",
+   "t": [78.11, 86.51]
+  },
+  {
+   "ja": "<ruby>地質<rt>ちしつ</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>は、<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>を<ruby>知<rt>し</rt></ruby>るために、<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>です。",
+   "zh": "地质遗产是了解地球历史的重要地点。",
+   "en": "Geological heritage sites are important places for learning about the history of the Earth.",
+   "t": [87.21, 94.75]
+  },
+  {
+   "ja": "<ruby>海<rt>うみ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>が<ruby>選<rt>えら</rt></ruby>ばれたのは、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "这是第一次有海洋中的地点入选。",
+   "en": "This is the first time a place in the ocean has been chosen.",
+   "t": [95.45, 101.95]
+  }
+ ]
+}

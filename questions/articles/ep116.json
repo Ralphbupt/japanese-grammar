@@ -1,0 +1,78 @@
+{
+ "id": "ep116",
+ "lv": "N5-N4",
+ "date": "2026-08-13",
+ "title": "海を越えたふすま絵、東京で150年ぶりの再会",
+ "zh": "漂洋过海的隔扇画 150年后在东京重聚",
+ "en": "Fusuma paintings separated by the sea reunite in Tokyo after 150 years",
+ "words": [
+  ["美術館", "びじゅつかん", "美术馆", "art museum"],
+  ["博物館", "はくぶつかん", "博物馆", "museum"],
+  ["絵", "え", "画", "picture; painting"],
+  ["描く", "えがく", "画（画）", "to draw; to paint"],
+  ["昔", "むかし", "从前；很久以前", "long ago; the old days"],
+  ["神社", "じんじゃ", "神社", "Shinto shrine"],
+  ["守る", "まもる", "守护；保护", "to protect"],
+  ["海を越える", "うみをこえる", "跨越大海", "to cross the sea"],
+  ["調査", "ちょうさ", "调查", "survey; investigation"],
+  ["作品", "さくひん", "作品", "work (of art)"],
+  ["展覧会", "てんらんかい", "展览会", "exhibition"],
+  ["再会", "さいかい", "重逢；再会", "reunion; meeting again"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>美術館<rt>びじゅつかん</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>とイギリスとアメリカにある<ruby>古<rt>ふる</rt></ruby>い「ふすま<ruby>絵<rt>え</rt></ruby>」が、<ruby>約<rt>やく</rt></ruby>150<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>並<rt>なら</rt></ruby>びました。",
+   "zh": "在东京的美术馆，分别收藏于日本、英国和美国的古老「隔扇画」时隔约150年再次并排展出。",
+   "en": "At a museum in Tokyo, old \"fusuma paintings\" from Japan, Britain, and the United States have been displayed together for the first time in about 150 years.",
+   "t": [25.94, 38.32]
+  },
+  {
+   "ja": "ふすま<ruby>絵<rt>え</rt></ruby>は、「ふすま」という<ruby>日本<rt>にほん</rt></ruby>の<ruby>家<rt>いえ</rt></ruby>の<ruby>戸<rt>と</rt></ruby>に<ruby>描<rt>えが</rt></ruby>いた<ruby>絵<rt>え</rt></ruby>です。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>絵<rt>え</rt></ruby>は、<ruby>江戸時代<rt>えどじだい</rt></ruby>に、「<ruby>狩野<rt>かのう</rt></ruby><ruby>派<rt>は</rt></ruby>」という<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>絵師<rt>えし</rt></ruby>のグループが<ruby>描<rt>えが</rt></ruby>きました。",
+   "zh": "隔扇画是画在日本房屋的「隔扇」门上的画。这次的画是江户时代由著名画师流派「狩野派」绘制的。",
+   "en": "Fusuma paintings are paintings on \"fusuma,\" the sliding doors of Japanese houses. These paintings were painted during the Edo period by a famous group of painters called the \"Kano school.\"",
+   "t": [39.02, 54.88]
+  },
+  {
+   "ja": "<ruby>絵<rt>え</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>、<ruby>奈良県<rt>ならけん</rt></ruby>の<ruby>神社<rt>じんじゃ</rt></ruby>にありました。しかし、<ruby>約<rt>やく</rt></ruby>150<ruby>年前<rt>ねんまえ</rt></ruby>の<ruby>明治時代<rt>めいじじだい</rt></ruby>に、ばらばらになりました。",
+   "zh": "这些画从前在奈良县的神社里。但是在约150年前的明治时代，它们被分散了。",
+   "en": "The paintings were once at a shrine in Nara Prefecture. However, about 150 years ago, in the Meiji period, they were scattered.",
+   "t": [55.58, 69]
+  },
+  {
+   "ja": "<ruby>一<rt>ひと</rt></ruby>つは、<ruby>青森県<rt>あおもりけん</rt></ruby><ruby>中泊<rt>なかどまり</rt></ruby><ruby>町<rt>まち</rt></ruby>の「<ruby>宮越<rt>みやこし</rt></ruby><ruby>家<rt>け</rt></ruby>」という<ruby>古<rt>ふる</rt></ruby>い<ruby>家<rt>いえ</rt></ruby>が、100<ruby>年以上<rt>ねんいじょう</rt></ruby>、<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>守<rt>まも</rt></ruby>ってきました。<ruby>春<rt>はる</rt></ruby>の<ruby>花<rt>はな</rt></ruby>と<ruby>鳥<rt>とり</rt></ruby>の<ruby>絵<rt>え</rt></ruby>です。",
+   "zh": "其中一幅由青森县中泊町的旧家「宫越家」珍藏守护了100多年，是描绘春天花鸟的画。",
+   "en": "One has been carefully kept for more than 100 years by an old family called the \"Miyakoshi family\" in Nakadomari Town, Aomori Prefecture. It is a painting of spring flowers and birds.",
+   "t": [69.7, 85.92]
+  },
+  {
+   "ja": "ほかの<ruby>二<rt>ふた</rt></ruby>つの<ruby>絵<rt>え</rt></ruby>は、<ruby>海<rt>うみ</rt></ruby>を<ruby>越<rt>こ</rt></ruby>えて、イギリスの<ruby>大英博物館<rt>だいえいはくぶつかん</rt></ruby>と、アメリカのシアトル<ruby>美術館<rt>びじゅつかん</rt></ruby>に<ruby>渡<rt>わた</rt></ruby>りました。",
+   "zh": "另外两幅画漂洋过海，分别流传到了英国的大英博物馆和美国的西雅图艺术博物馆。",
+   "en": "The other two paintings crossed the sea to the British Museum in Britain and the Seattle Art Museum in the United States.",
+   "t": [86.62, 98.5]
+  },
+  {
+   "ja": "2024<ruby>年<rt>ねん</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>で、この<ruby>三<rt>みっ</rt></ruby>つの<ruby>絵<rt>え</rt></ruby>は、もともと<ruby>同<rt>おな</rt></ruby>じ<ruby>一連<rt>いちれん</rt></ruby>の<ruby>作品<rt>さくひん</rt></ruby>だったことがわかりました。",
+   "zh": "通过2024年的调查，人们发现这三幅画原本是同一组作品。",
+   "en": "A 2024 study found that these three paintings were originally part of the same series of works.",
+   "t": [99.2, 109.74]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>三<rt>みっ</rt></ruby>つの<ruby>絵<rt>え</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>・<ruby>上野<rt>うえの</rt></ruby>の<ruby>東京都<rt>とうきょうと</rt></ruby><ruby>美術館<rt>びじゅつかん</rt></ruby>の<ruby>展覧会<rt>てんらんかい</rt></ruby>で、<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>展示<rt>てんじ</rt></ruby>されています。<ruby>展覧会<rt>てんらんかい</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>18<ruby>日<rt>にち</rt></ruby>までです。",
+   "zh": "现在，这三幅画正在东京上野的东京都美术馆的展览会上一同展出。展览会持续到10月18日。",
+   "en": "Now, the three paintings are being displayed together at an exhibition at the Tokyo Metropolitan Art Museum in Ueno, Tokyo. The exhibition runs until October 18.",
+   "t": [110.44, 127.17]
+  },
+  {
+   "ja": "<ruby>中泊<rt>なかどまり</rt></ruby><ruby>町<rt>まち</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、「150<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>奇跡<rt>きせき</rt></ruby>の<ruby>再会<rt>さいかい</rt></ruby>です。とてもうれしいです」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "中泊町的人们说：「这是时隔150年的奇迹重逢，我们非常高兴。」",
+   "en": "The people of Nakadomari Town say, \"It is a miraculous reunion after 150 years. We are very happy.\"",
+   "t": [127.87, 139.96]
+  },
+  {
+   "ja": "<ruby>展覧会<rt>てんらんかい</rt></ruby>は、そのあと、<ruby>大阪<rt>おおさか</rt></ruby>でも<ruby>開<rt>ひら</rt></ruby>かれる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "展览会之后还计划在大阪举办。",
+   "en": "After that, the exhibition is also scheduled to be held in Osaka.",
+   "t": [140.66, 147.22]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "ep104",
+ "lv": "N5-N4",
+ "date": "2026-08-07",
+ "title": "今日は「立秋」、暦の上では秋が始まる",
+ "zh": "今日“立秋” 历法上秋天开始",
+ "en": "Today is Risshu, the first day of autumn on the calendar",
+ "words": [
+  ["立秋", "りっしゅう", "立秋", "the first day of autumn on the traditional calendar"],
+  ["暦", "こよみ", "历法；日历", "calendar (traditional)"],
+  ["秋", "あき", "秋天", "autumn"],
+  ["始まる", "はじまる", "开始", "to begin"],
+  ["暑い", "あつい", "热", "hot"],
+  ["残暑", "ざんしょ", "残暑；立秋后的余热", "lingering summer heat"],
+  ["残る", "のこる", "剩下；留下", "to remain; to be left over"],
+  ["手紙", "てがみ", "信", "letter"],
+  ["あいさつ", "あいさつ", "问候；寒暄", "greeting"],
+  ["熱中症", "ねっちゅうしょう", "中暑", "heatstroke"],
+  ["夕方", "ゆうがた", "傍晚", "early evening"],
+  ["セミ", "せみ", "蝉", "cicada"],
+  ["トンボ", "とんぼ", "蜻蜓", "dragonfly"],
+  ["飛ぶ", "とぶ", "飞", "to fly"],
+  ["近づく", "ちかづく", "靠近；临近", "to come closer"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>8<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>は、「<ruby>立秋<rt>りっしゅう</rt></ruby>」です。<ruby>暦<rt>こよみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>では、<ruby>今日<rt>きょう</rt></ruby>から<ruby>秋<rt>あき</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "今天8月7日是「立秋」。在历法上，秋天从今天开始。",
+   "en": "Today, August 7, is \"Risshu.\" On the calendar, autumn begins today.",
+   "t": [20.68, 31.12]
+  },
+  {
+   "ja": "「<ruby>立秋<rt>りっしゅう</rt></ruby>」は、「<ruby>二十四<rt>にじゅうし</rt></ruby><ruby>節気<rt>せっき</rt></ruby>」の<ruby>一<rt>ひと</rt></ruby>つです。<ruby>二十四<rt>にじゅうし</rt></ruby><ruby>節気<rt>せっき</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>のカレンダーで、<ruby>一年<rt>いちねん</rt></ruby>を24に<ruby>分<rt>わ</rt></ruby>けたものです。",
+   "zh": "「立秋」是「二十四节气」之一。二十四节气是旧历中把一年分成24份的方法。",
+   "en": "\"Risshu\" is one of the \"24 solar terms.\" The 24 solar terms are an old calendar that divides the year into 24 parts.",
+   "t": [31.82, 45.69]
+  },
+  {
+   "ja": "<ruby>二十四<rt>にじゅうし</rt></ruby><ruby>節気<rt>せっき</rt></ruby>には、「<ruby>立春<rt>りっしゅん</rt></ruby>」や「<ruby>立夏<rt>りっか</rt></ruby>」、「<ruby>立冬<rt>りっとう</rt></ruby>」もあります。「<ruby>立<rt>りつ</rt></ruby>」には、「<ruby>始<rt>はじ</rt></ruby>まる」という<ruby>意味<rt>いみ</rt></ruby>があります。",
+   "zh": "二十四节气中还有「立春」「立夏」「立冬」。「立」有「开始」的意思。",
+   "en": "The 24 solar terms also include \"Risshun,\" \"Rikka,\" and \"Ritto.\" The character \"ritsu\" means \"to begin.\"",
+   "t": [46.39, 59.23]
+  },
+  {
+   "ja": "でも、<ruby>本当<rt>ほんとう</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>が<ruby>一年<rt>いちねん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>暑<rt>あつ</rt></ruby>いときです。<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>もとても<ruby>暑<rt>あつ</rt></ruby>くて、35<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "但实际上，现在是一年中最热的时候。今年夏天也非常热，35度以上的天气持续不断。",
+   "en": "But in reality, now is the hottest time of the year. This summer is also very hot, and days of 35 degrees or more continue.",
+   "t": [59.93, 74.67]
+  },
+  {
+   "ja": "<ruby>立秋<rt>りっしゅう</rt></ruby>のあとの<ruby>暑<rt>あつ</rt></ruby>さを、「<ruby>残暑<rt>ざんしょ</rt></ruby>」と<ruby>言<rt>い</rt></ruby>います。「<ruby>残<rt>のこ</rt></ruby>った<ruby>暑<rt>あつ</rt></ruby>さ」という<ruby>意味<rt>いみ</rt></ruby>です。",
+   "zh": "立秋之后的炎热叫做「残暑」。意思是「残留的炎热」。",
+   "en": "The heat after Risshu is called \"zansho.\" It means \"remaining heat.\"",
+   "t": [75.37, 84.97]
+  },
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>から、<ruby>手紙<rt>てがみ</rt></ruby>のあいさつも<ruby>変<rt>か</rt></ruby>わります。「<ruby>暑中見舞<rt>しょちゅうみま</rt></ruby>い」ではなくて、「<ruby>残暑見舞<rt>ざんしょみま</rt></ruby>い」を<ruby>送<rt>おく</rt></ruby>ります。",
+   "zh": "从今天起，书信中的问候语也会改变。寄的不再是「暑中见舞」，而是「残暑见舞」。",
+   "en": "From today, the greetings in letters also change. Instead of \"shochu mimai,\" people send \"zansho mimai.\"",
+   "t": [85.67, 96.52]
+  },
+  {
+   "ja": "<ruby>残暑<rt>ざんしょ</rt></ruby>はまだ<ruby>厳<rt>きび</rt></ruby>しいです。<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけて、<ruby>水<rt>みず</rt></ruby>をたくさん<ruby>飲<rt>の</rt></ruby>んでください。",
+   "zh": "残暑依然严酷。请注意预防中暑，多喝水。",
+   "en": "The lingering heat is still severe. Be careful of heatstroke and drink plenty of water.",
+   "t": [97.22, 107.13]
+  },
+  {
+   "ja": "でも、<ruby>少<rt>すこ</rt></ruby>しずつ、<ruby>秋<rt>あき</rt></ruby>は<ruby>近<rt>ちか</rt></ruby>づいています。<ruby>夕方<rt>ゆうがた</rt></ruby>には、ヒグラシというセミが、<ruby>涼<rt>すず</rt></ruby>しい<ruby>声<rt>こえ</rt></ruby>で<ruby>鳴<rt>な</rt></ruby>きます。",
+   "zh": "不过，秋天正在一点点临近。傍晚时分，一种叫「日暮蝉」的蝉会用清凉的声音鸣叫。",
+   "en": "But little by little, autumn is getting closer. In the evening, cicadas called higurashi sing with cool voices.",
+   "t": [107.83, 120.43]
+  },
+  {
+   "ja": "<ruby>空<rt>そら</rt></ruby>には、トンボが<ruby>飛<rt>と</rt></ruby>びはじめます。<ruby>日<rt>ひ</rt></ruby>が<ruby>沈<rt>しず</rt></ruby>む<ruby>時間<rt>じかん</rt></ruby>も、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>早<rt>はや</rt></ruby>くなります。",
+   "zh": "蜻蜓开始在天空中飞舞。太阳落山的时间也一点点变早。",
+   "en": "Dragonflies begin to fly in the sky. The time the sun sets also gets a little earlier.",
+   "t": [121.13, 131.28]
+  },
+  {
+   "ja": "<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>はまだ<ruby>続<rt>つづ</rt></ruby>きますが、<ruby>暦<rt>こよみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>では、<ruby>今日<rt>きょう</rt></ruby>から<ruby>秋<rt>あき</rt></ruby>です。あなたも、<ruby>小<rt>ちい</rt></ruby>さい<ruby>秋<rt>あき</rt></ruby>を<ruby>探<rt>さが</rt></ruby>してみませんか。",
+   "zh": "炎热的日子还会继续，但在历法上，秋天从今天开始了。你也来找找身边小小的秋意吧？",
+   "en": "Hot days will still continue, but on the calendar, autumn starts today. Why don't you try looking for a little bit of autumn too?",
+   "t": [131.98, 144.75]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "ep088",
+ "lv": "N5-N4",
+ "date": "2026-07-30",
+ "title": "多摩動物公園でトキのひな7羽が元気に育つ",
+ "zh": "多摩动物公园7只朱鹮雏鸟健康成长",
+ "en": "7 crested ibis chicks growing up healthy at Tama Zoo",
+ "words": [
+  ["トキ", "とき", "朱鹮", "crested ibis"],
+  ["ひな", "ひな", "雏鸟", "chick; baby bird"],
+  ["育つ", "そだつ", "成长", "to grow up"],
+  ["羽", "はね", "羽毛；翅膀", "feather; wing"],
+  ["数", "かず", "数量", "number; amount"],
+  ["増やす", "ふやす", "增加", "to increase"],
+  ["卵", "たまご", "蛋；卵", "egg"],
+  ["産む", "うむ", "产（卵）；生", "to lay (an egg); to give birth"],
+  ["施設", "しせつ", "设施", "facility"],
+  ["野生", "やせい", "野生", "wild (animal)"],
+  ["守る", "まもる", "保护", "to protect"],
+  ["静か", "しずか", "安静", "quiet"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>多摩<rt>たま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby><ruby>生<rt>う</rt></ruby>まれたトキのひなが、7<ruby>羽<rt>わ</rt></ruby>、<ruby>元気<rt>げんき</rt></ruby>に<ruby>育<rt>そだ</rt></ruby>っています。",
+   "zh": "在东京的多摩动物公园，今年出生的7只朱鹮雏鸟正在健康成长。",
+   "en": "At Tama Zoological Park in Tokyo, seven crested ibis chicks born this year are growing up healthy.",
+   "t": [23.15, 33.33]
+  },
+  {
+   "ja": "トキは、うすいピンク<ruby>色<rt>いろ</rt></ruby>のきれいな<ruby>羽<rt>はね</rt></ruby>を<ruby>持<rt>も</rt></ruby>つ<ruby>鳥<rt>とり</rt></ruby>です。<ruby>学名<rt>がくめい</rt></ruby>は「ニッポニア・ニッポン」です。",
+   "zh": "朱鹮是一种拥有淡粉色美丽羽毛的鸟。学名是「Nipponia nippon」。",
+   "en": "The crested ibis is a bird with beautiful pale pink feathers. Its scientific name is \"Nipponia nippon.\"",
+   "t": [34.03, 45.04]
+  },
+  {
+   "ja": "トキは、<ruby>昔<rt>むかし</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>のいろいろな<ruby>場所<rt>ばしょ</rt></ruby>にいました。しかし、<ruby>数<rt>かず</rt></ruby>がとても<ruby>少<rt>すく</rt></ruby>なくなりました。",
+   "zh": "朱鹮从前生活在日本的许多地方。但是，数量变得非常少。",
+   "en": "Long ago, crested ibises lived in many places in Japan. However, their numbers became very small.",
+   "t": [45.74, 57.12]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>国<rt>くに</rt></ruby>は、<ruby>動物園<rt>どうぶつえん</rt></ruby>などと<ruby>一緒<rt>いっしょ</rt></ruby>に、トキを<ruby>増<rt>ふ</rt></ruby>やす<ruby>仕事<rt>しごと</rt></ruby>をしています。",
+   "zh": "现在，国家正与动物园等一起，进行增加朱鹮数量的工作。",
+   "en": "Now, the government is working together with zoos and others to increase the number of crested ibises.",
+   "t": [57.82, 66.48]
+  },
+  {
+   "ja": "<ruby>多摩<rt>たま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>では、3<ruby>組<rt>くみ</rt></ruby>のトキのペアが<ruby>卵<rt>たまご</rt></ruby>を<ruby>産<rt>う</rt></ruby>みました。ひなは、3<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>から4<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "在多摩动物公园，3对朱鹮产了卵。雏鸟在3月31日至4月27日之间出生。",
+   "en": "At Tama Zoological Park, three pairs of crested ibises laid eggs. The chicks were born between March 31 and April 27.",
+   "t": [67.18, 82.9]
+  },
+  {
+   "ja": "7<ruby>羽<rt>わ</rt></ruby>のひなは、<ruby>毎日<rt>まいにち</rt></ruby>たくさん<ruby>食<rt>た</rt></ruby>べて、<ruby>大<rt>おお</rt></ruby>きくなりました。<ruby>今<rt>いま</rt></ruby>は、<ruby>親<rt>おや</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じくらいの<ruby>大<rt>おお</rt></ruby>きさです。",
+   "zh": "7只雏鸟每天吃很多东西，长大了。现在已经和父母差不多大了。",
+   "en": "The seven chicks ate a lot every day and grew big. Now they are about the same size as their parents.",
+   "t": [83.6, 95.6]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>多摩<rt>たま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>を<ruby>入<rt>い</rt></ruby>れて、7つの<ruby>施設<rt>しせつ</rt></ruby>がトキを<ruby>育<rt>そだ</rt></ruby>てています。<ruby>今年<rt>ことし</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で32<ruby>羽<rt>わ</rt></ruby>のひなが<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "在日本，包括多摩动物公园在内，共有7个设施在饲养朱鹮。今年总共出生了32只雏鸟。",
+   "en": "In Japan, seven facilities, including Tama Zoological Park, are raising crested ibises. This year, a total of 32 chicks were born.",
+   "t": [96.3, 110.82]
+  },
+  {
+   "ja": "<ruby>施設<rt>しせつ</rt></ruby>のトキは、<ruby>全部<rt>ぜんぶ</rt></ruby>で173<ruby>羽<rt>わ</rt></ruby>です。<ruby>野生<rt>やせい</rt></ruby>のトキは、<ruby>新潟県<rt>にいがたけん</rt></ruby>の<ruby>佐渡島<rt>さどがしま</rt></ruby>などに<ruby>住<rt>す</rt></ruby>んでいます。",
+   "zh": "设施里的朱鹮总共有173只。野生的朱鹮生活在新潟县的佐渡岛等地。",
+   "en": "There are 173 crested ibises in facilities in total. Wild crested ibises live on Sado Island in Niigata Prefecture and other places.",
+   "t": [111.52, 124.03]
+  },
+  {
+   "ja": "<ruby>多摩<rt>たま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>のトキは、<ruby>病気<rt>びょうき</rt></ruby>から<ruby>守<rt>まも</rt></ruby>るため、お<ruby>客<rt>きゃく</rt></ruby>さんは<ruby>見<rt>み</rt></ruby>ることができません。<ruby>静<rt>しず</rt></ruby>かな<ruby>場所<rt>ばしょ</rt></ruby>で、<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>育<rt>そだ</rt></ruby>てられています。",
+   "zh": "为了防止疾病，游客不能参观多摩动物公园的朱鹮。它们在安静的地方被精心饲养着。",
+   "en": "To protect them from disease, visitors cannot see the crested ibises at Tama Zoological Park. They are being carefully raised in a quiet place.",
+   "t": [124.73, 139.2]
+  }
+ ]
+}

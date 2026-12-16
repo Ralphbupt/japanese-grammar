@@ -1,0 +1,95 @@
+{
+ "id": "ep207",
+ "lv": "N5-N4",
+ "date": "2026-10-07",
+ "title": "ズーラシアでオカピの赤ちゃんが誕生",
+ "zh": "Zoorasia动物园霍加狓宝宝诞生",
+ "en": "Baby okapi born at Zoorasia",
+ "words": [
+  ["生まれる", "うまれる", "出生", "to be born"],
+  ["女の子", "おんなのこ", "女孩", "girl"],
+  ["産む", "うむ", "生（孩子），分娩", "to give birth"],
+  ["仲間", "なかま", "同类，伙伴", "relative, member of the same group"],
+  ["同じ", "おなじ", "相同，一样", "same"],
+  ["足", "あし", "腿，脚", "leg, foot"],
+  ["珍しい", "めずらしい", "稀有，罕见", "rare, unusual"],
+  ["少しずつ", "すこしずつ", "一点一点地，逐渐", "little by little"],
+  ["決まる", "きまる", "决定，定下来", "to be decided"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"],
+  ["知らせる", "しらせる", "通知，告知", "to let know, to announce"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>横浜市<rt>よこはまし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>「ズーラシア」で、オカピの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "横滨市的动物园“Zoorasia”诞生了一只霍加狓宝宝。",
+   "en": "A baby okapi has been born at ZOORASIA, a zoo in Yokohama.",
+   "t": [17.37, 25.12]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>で、9<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "宝宝是女孩，9月3日出生。",
+   "en": "The baby is a girl and was born on September 3.",
+   "t": [25.82, 31.72]
+  },
+  {
+   "ja": "お<ruby>母<rt>かあ</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>は「ララ」で、11<ruby>歳<rt>さい</rt></ruby>です。",
+   "zh": "妈妈名叫“拉拉”，11岁。",
+   "en": "Her mother's name is Lala, and she is 11 years old.",
+   "t": [32.42, 38.06]
+  },
+  {
+   "ja": "お<ruby>父<rt>とう</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>は「バカーリ」で、お<ruby>母<rt>かあ</rt></ruby>さんと<ruby>同<rt>おな</rt></ruby>じ11<ruby>歳<rt>さい</rt></ruby>です。",
+   "zh": "爸爸的名字叫“巴卡里”，和妈妈一样11岁。",
+   "en": "Her father's name is Bakari, and he is 11 years old, the same as the mother.",
+   "t": [38.76, 46.49]
+  },
+  {
+   "ja": "ララが<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby>産<rt>う</rt></ruby>んだのは、<ruby>今回<rt>こんかい</rt></ruby>で3<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "这是拉拉第三次生宝宝。",
+   "en": "This is the third time Lala has given birth.",
+   "t": [47.19, 53.31]
+  },
+  {
+   "ja": "オカピはキリンの<ruby>仲間<rt>なかま</rt></ruby>で、アフリカの<ruby>森<rt>もり</rt></ruby>にすんでいます。",
+   "zh": "霍加狓是长颈鹿的同类，生活在非洲的森林里。",
+   "en": "Okapis are relatives of the giraffe and live in the forests of Africa.",
+   "t": [54.01, 60.44]
+  },
+  {
+   "ja": "<ruby>足<rt>あし</rt></ruby>には、シマウマのようなしまのもようがあります。",
+   "zh": "它的腿上有像斑马一样的条纹。",
+   "en": "They have zebra-like stripes on their legs.",
+   "t": [61.14, 66.93]
+  },
+  {
+   "ja": "オカピはとても<ruby>珍<rt>めずら</rt></ruby>しい<ruby>動物<rt>どうぶつ</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>ではあまり<ruby>見<rt>み</rt></ruby>ることができません。",
+   "zh": "霍加狓是非常稀有的动物，在日本很少能见到。",
+   "en": "The okapi is a very rare animal and cannot often be seen in Japan.",
+   "t": [67.63, 75.43]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>元気<rt>げんき</rt></ruby>に<ruby>動<rt>うご</rt></ruby>くようになっています。",
+   "zh": "宝宝渐渐地开始活泼地活动了。",
+   "en": "The baby is gradually becoming more active.",
+   "t": [76.13, 82.42]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>名前<rt>なまえ</rt></ruby>は、まだ<ruby>決<rt>き</rt></ruby>まっていません。",
+   "zh": "宝宝的名字还没有决定。",
+   "en": "The baby's name has not been decided yet.",
+   "t": [83.12, 88.25]
+  },
+  {
+   "ja": "<ruby>見<rt>み</rt></ruby>ることができるまでは、SNSなどで<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>様子<rt>ようす</rt></ruby>を<ruby>伝<rt>つた</rt></ruby>えていく<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "在可以见到宝宝之前，园方计划通过社交媒体等介绍宝宝的近况。",
+   "en": "Until she can be seen, the zoo plans to share updates on the baby on social media and elsewhere.",
+   "t": [88.95, 97.86]
+  },
+  {
+   "ja": "いつ<ruby>見<rt>み</rt></ruby>ることができるかは、<ruby>決<rt>き</rt></ruby>まったらホームページで<ruby>知<rt>し</rt></ruby>らせるということです。",
+   "zh": "什么时候能见到宝宝，决定后会在官网上通知。",
+   "en": "The zoo says it will announce on its website when visitors can see her, once that is decided.",
+   "t": [98.56, 106.62]
+  }
+ ]
+}

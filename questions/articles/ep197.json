@@ -1,0 +1,81 @@
+{
+ "id": "ep197",
+ "lv": "N5-N4",
+ "date": "2026-10-02",
+ "title": "ビールの税金が下がり、1本9円ほど安く",
+ "zh": "啤酒税下调 每罐便宜约9日元",
+ "en": "Beer tax cut makes each can about 9 yen cheaper",
+ "words": [
+  ["税金", "ぜいきん", "税金", "tax"],
+  ["缶", "かん", "罐", "can"],
+  ["安くなる", "やすくなる", "变便宜", "to become cheaper"],
+  ["発泡酒", "はっぽうしゅ", "发泡酒", "low-malt beer"],
+  ["仲間", "なかま", "同类，伙伴", "group, same kind"],
+  ["全部", "ぜんぶ", "全部", "all"],
+  ["同じ", "おなじ", "相同", "same"],
+  ["国", "くに", "国家", "country, government"],
+  ["少しずつ", "すこしずつ", "一点一点地", "little by little"],
+  ["違う", "ちがう", "不同", "to differ"],
+  ["コンビニ", "こんびに", "便利店", "convenience store"],
+  ["値段", "ねだん", "价格", "price"],
+  ["チューハイ", "ちゅーはい", "烧酒嗨棒（罐装果味酒）", "canned shochu highball"],
+  ["日本酒", "にほんしゅ", "日本酒，清酒", "sake"],
+  ["変わる", "かわる", "改变，变化", "to change"]
+ ],
+ "s": [
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、ビールの<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなりました。",
+   "zh": "从10月1日起，啤酒的税变便宜了。",
+   "en": "From October 1, the tax on beer went down.",
+   "t": [17.01, 23.39]
+  },
+  {
+   "ja": "350ミリリットルの<ruby>缶<rt>かん</rt></ruby>1<ruby>本<rt>ほん</rt></ruby>の<ruby>税金<rt>ぜいきん</rt></ruby>は、およそ63<ruby>円<rt>えん</rt></ruby>から54<ruby>円<rt>えん</rt></ruby>になりました。",
+   "zh": "一罐350毫升啤酒的税从约63日元降到了54日元。",
+   "en": "The tax on one 350-milliliter can went from about 63 yen to 54 yen.",
+   "t": [24.09, 34.53]
+  },
+  {
+   "ja": "1<ruby>本<rt>ほん</rt></ruby>で、9<ruby>円<rt>えん</rt></ruby>ぐらい<ruby>安<rt>やす</rt></ruby>くなりました。",
+   "zh": "每罐便宜了大约9日元。",
+   "en": "That is about 9 yen cheaper per can.",
+   "t": [35.23, 40.51]
+  },
+  {
+   "ja": "<ruby>発泡<rt>はっぽう</rt></ruby><ruby>酒<rt>さけ</rt></ruby>や「<ruby>第<rt>だい</rt></ruby>3のビール」は、ビールより<ruby>安<rt>やす</rt></ruby>いお<ruby>酒<rt>さけ</rt></ruby>ですが、<ruby>税金<rt>ぜいきん</rt></ruby>は7<ruby>円<rt>えん</rt></ruby>ぐらい<ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "发泡酒和\"第三类啤酒\"是比啤酒便宜的酒，但税提高了大约7日元。",
+   "en": "Happoshu and \"third beer\" are drinks that are cheaper than beer, but their tax went up by about 7 yen.",
+   "t": [41.21, 52.13]
+  },
+  {
+   "ja": "これで、ビールと<ruby>発泡<rt>はっぽう</rt></ruby><ruby>酒<rt>さけ</rt></ruby>と「<ruby>第<rt>だい</rt></ruby>3のビール」の<ruby>税金<rt>ぜいきん</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>同<rt>おな</rt></ruby>じになりました。",
+   "zh": "这样一来，啤酒、发泡酒和\"第三类啤酒\"的税全部相同了。",
+   "en": "With this, the taxes on beer, happoshu and \"third beer\" are now all the same.",
+   "t": [52.83, 62.1]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>は、<ruby>同<rt>おな</rt></ruby>じようなお<ruby>酒<rt>さけ</rt></ruby>なのに<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>うのはよくないと<ruby>考<rt>かんが</rt></ruby>えて、2020<ruby>年<rt>ねん</rt></ruby>から<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>税金<rt>ぜいきん</rt></ruby>を<ruby>変<rt>か</rt></ruby>えてきました。",
+   "zh": "国家认为相似的酒税却不同是不好的，所以从2020年起一点一点地调整了税率。",
+   "en": "The government thought it was wrong for similar drinks to have different taxes, and has been changing the taxes little by little since 2020.",
+   "t": [62.8, 75.95]
+  },
+  {
+   "ja": "コンビニでは、「スーパードライ」や「<ruby>一番<rt>いちばん</rt></ruby><ruby>搾<rt>しぼ</rt></ruby>り」などのビールの<ruby>値段<rt>ねだん</rt></ruby>が、1<ruby>本<rt>ほん</rt></ruby>10<ruby>円<rt>えん</rt></ruby>ぐらい<ruby>安<rt>やす</rt></ruby>くなりそうです。",
+   "zh": "在便利店，\"Super Dry\"\"一番榨\"等啤酒的价格每罐可能会便宜大约10日元。",
+   "en": "At convenience stores, the prices of beers such as \"Super Dry\" and \"Ichiban Shibori\" are likely to fall by about 10 yen per can.",
+   "t": [76.65, 88.36]
+  },
+  {
+   "ja": "チューハイの<ruby>税金<rt>ぜいきん</rt></ruby>も、1<ruby>本<rt>ほん</rt></ruby>7<ruby>円高<rt>えんだか</rt></ruby>くなりました。",
+   "zh": "烧酒嗨棒的税每罐也提高了7日元。",
+   "en": "The tax on chuhai also went up by 7 yen per can.",
+   "t": [89.06, 95.16]
+  },
+  {
+   "ja": "<ruby>日本酒<rt>にほんしゅ</rt></ruby>の<ruby>税金<rt>ぜいきん</rt></ruby>は、<ruby>変<rt>か</rt></ruby>わりません。",
+   "zh": "日本酒的税不变。",
+   "en": "The tax on sake has not changed.",
+   "t": [95.86, 100.44]
+  }
+ ]
+}

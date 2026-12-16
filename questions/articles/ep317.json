@@ -1,0 +1,78 @@
+{
+ "id": "ep317",
+ "lv": "N5-N4",
+ "date": "2026-12-01",
+ "title": "津軽鉄道の「ストーブ列車」、12月1日からまた走る",
+ "zh": "津轻铁道“暖炉列车”12月1日起恢复运行",
+ "en": "Tsugaru Railway's stove train runs again from December 1",
+ "words": [
+  ["焼く", "やく", "烤；烧", "to grill; to bake; to roast"],
+  ["つなぐ", "つなぐ", "连接；接上", "to connect; to join"],
+  ["減る", "へる", "减少", "to decrease; to go down"],
+  ["原因", "げんいん", "原因", "cause; reason"],
+  ["往復", "おうふく", "往返", "round trip; there and back"],
+  ["必要", "ひつよう", "必要；需要", "necessary; needed"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>青森県<rt>あおもりけん</rt></ruby>の<ruby>津軽<rt>つがる</rt></ruby><ruby>鉄道<rt>てつどう</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から「ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>」がまた<ruby>走<rt>はし</rt></ruby>ります。",
+   "zh": "青森县的津轻铁道从12月1日起，“暖炉列车”将再次运行。",
+   "en": "On the Tsugaru Railway in Aomori Prefecture, the \"stove train\" runs again from December 1.",
+   "t": [15.54, 24.88]
+  },
+  {
+   "ja": "ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>古<rt>ふる</rt></ruby>い<ruby>客車<rt>きゃくしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に、<ruby>石炭<rt>せきたん</rt></ruby>のストーブがある<ruby>列車<rt>れっしゃ</rt></ruby>です。",
+   "zh": "暖炉列车是一种在老式客车车厢里装有烧煤暖炉的列车。",
+   "en": "The stove train is a train with coal stoves inside its old passenger cars.",
+   "t": [25.58, 33.88]
+  },
+  {
+   "ja": "<ruby>乗<rt>の</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>は、ストーブで<ruby>焼<rt>や</rt></ruby>いたスルメを<ruby>食<rt>た</rt></ruby>べることができます。",
+   "zh": "乘客可以吃到在暖炉上烤的鱿鱼干。",
+   "en": "Passengers can eat dried squid grilled on the stove.",
+   "t": [34.58, 41.08]
+  },
+  {
+   "ja": "でも、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりに、<ruby>車両<rt>しゃりょう</rt></ruby>と<ruby>車両<rt>しゃりょう</rt></ruby>をつなぐところで、トラブルがありました。",
+   "zh": "但是，去年12月底，车厢与车厢之间的连接处出了故障。",
+   "en": "But at the end of last December, there was a problem where the cars are connected to each other.",
+   "t": [41.78, 51.67]
+  },
+  {
+   "ja": "そのため、ストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は3か<ruby>月<rt>げつ</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>、<ruby>走<rt>はし</rt></ruby>ることができませんでした。",
+   "zh": "因此，暖炉列车三个多月都无法运行。",
+   "en": "Because of that, the stove train could not run for more than 3 months.",
+   "t": [52.37, 60.56]
+  },
+  {
+   "ja": "<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くのある<ruby>店<rt>みせ</rt></ruby>では、<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げが、いつもより3<ruby>割<rt>わり</rt></ruby>ぐらい<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "车站附近的一家店，销售额比平时减少了大约三成。",
+   "en": "At one shop near a station, sales fell by about 30% compared with usual.",
+   "t": [61.26, 69.66]
+  },
+  {
+   "ja": "<ruby>鉄道会社<rt>てつどうがいしゃ</rt></ruby>は、トラブルの<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べて、<ruby>安全<rt>あんぜん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
+   "zh": "铁路公司调查了故障原因，并确认了安全。",
+   "en": "The railway company looked into the cause of the problem and checked that the train was safe.",
+   "t": [70.36, 78.59]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>のストーブ<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>まで、<ruby>毎日<rt>まいにち</rt></ruby>3<ruby>往復<rt>おうふく</rt></ruby><ruby>走<rt>はし</rt></ruby>ります。",
+   "zh": "今年的暖炉列车将运行到明年3月31日，每天往返3趟。",
+   "en": "This season's stove train will run 3 round trips every day until March 31 next year.",
+   "t": [79.29, 89.34]
+  },
+  {
+   "ja": "<ruby>乗<rt>の</rt></ruby>るときは、ふつうの<ruby>運賃<rt>うんちん</rt></ruby>のほかに、1000<ruby>円<rt>えん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "乘坐时，除了普通车费以外，还需要1000日元。",
+   "en": "To ride it, you need 1,000 yen on top of the regular fare.",
+   "t": [90.04, 97.22]
+  },
+  {
+   "ja": "<ruby>1日<rt>ついたち</rt></ruby>は、<ruby>列車<rt>れっしゃ</rt></ruby>が<ruby>出発<rt>しゅっぱつ</rt></ruby>する<ruby>駅<rt>えき</rt></ruby>で、<ruby>津軽三味線<rt>つがるじゃみせん</rt></ruby>の<ruby>演奏<rt>えんそう</rt></ruby>などがあります。",
+   "zh": "1日，在列车出发的车站，将有津轻三味线演奏等活动。",
+   "en": "On the 1st, there will be Tsugaru shamisen music and more at the station where the train departs.",
+   "t": [97.92, 106.51]
+  }
+ ]
+}

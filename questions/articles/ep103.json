@@ -1,0 +1,114 @@
+{
+ "id": "ep103",
+ "lv": "N4-N3",
+ "date": "2026-08-06",
+ "title": "広島は原爆投下から81年、平和記念式典で平和宣言",
+ "zh": "广岛原子弹爆炸81周年 和平纪念仪式发表和平宣言",
+ "en": "Hiroshima marks 81 years since atomic bombing with peace declaration",
+ "words": [
+  ["原爆", "げんばく", "原子弹", "atomic bomb"],
+  ["投下", "とうか", "投下", "dropping (a bomb)"],
+  ["式典", "しきてん", "仪式；典礼", "ceremony"],
+  ["慰霊", "いれい", "慰灵；悼念", "consoling the spirits of the dead"],
+  ["被爆者", "ひばくしゃ", "核爆幸存者", "survivor of the atomic bombing"],
+  ["遺族", "いぞく", "遗属", "bereaved family"],
+  ["過去最多", "かこさいた", "历史最多", "record high (number)"],
+  ["参列", "さんれつ", "出席（仪式）", "attendance (at a ceremony)"],
+  ["黙とう", "もくとう", "默哀", "silent prayer"],
+  ["名簿", "めいぼ", "名册", "register; name list"],
+  ["慰霊碑", "いれいひ", "慰灵碑", "memorial monument; cenotaph"],
+  ["納める", "おさめる", "供奉；放入", "to place inside; to dedicate"],
+  ["死没者", "しぼつしゃ", "死难者", "the deceased"],
+  ["平和宣言", "へいわせんげん", "和平宣言", "peace declaration"],
+  ["核兵器", "かくへいき", "核武器", "nuclear weapons"],
+  ["廃絶", "はいぜつ", "废除；根除", "abolition"],
+  ["呼びかける", "よびかける", "呼吁", "to call on; to appeal to"],
+  ["条約", "じょうやく", "条约", "treaty"],
+  ["誓い", "ちかい", "誓言", "pledge; vow"],
+  ["読み上げる", "よみあげる", "宣读", "to read aloud"],
+  ["平均年齢", "へいきんねんれい", "平均年龄", "average age"],
+  ["体験", "たいけん", "亲身经历", "personal experience"],
+  ["世代", "せだい", "世代", "generation"],
+  ["手を合わせる", "てをあわせる", "合掌祈祷", "to put one's hands together in prayer"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>広島<rt>ひろしま</rt></ruby>は<ruby>6日<rt>むいか</rt></ruby>、アメリカによる<ruby>原爆投下<rt>げんばくとうか</rt></ruby>から81<ruby>年<rt>ねん</rt></ruby>となる「<ruby>原爆<rt>げんばく</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」を<ruby>迎<rt>むか</rt></ruby>えました。",
+   "zh": "6日，广岛迎来了美国投下原子弹81周年的\"原爆之日\"。",
+   "en": "On the 6th, Hiroshima marked \"Atomic Bomb Day,\" 81 years since the atomic bombing by the United States.",
+   "t": [25.1, 36.38]
+  },
+  {
+   "ja": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>平和記念公園<rt>へいわきねんこうえん</rt></ruby>では、<ruby>午前<rt>ごぜん</rt></ruby>8<ruby>時<rt>じ</rt></ruby>から、<ruby>原爆<rt>げんばく</rt></ruby>で<ruby>亡<rt>な</rt></ruby>くなった<ruby>人<rt>ひと</rt></ruby>を<ruby>慰霊<rt>いれい</rt></ruby>する<ruby>平和<rt>へいわ</rt></ruby><ruby>記念式典<rt>きねんしきてん</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "在广岛市和平纪念公园，上午8点起举行了悼念原子弹死难者的和平纪念仪式。",
+   "en": "At the Peace Memorial Park in Hiroshima City, the Peace Memorial Ceremony to console those who died in the atomic bombing was held from 8 a.m.",
+   "t": [37.08, 49.92]
+  },
+  {
+   "ja": "<ruby>式典<rt>しきてん</rt></ruby>には、<ruby>被爆者<rt>ひばくしゃ</rt></ruby>や<ruby>遺族<rt>いぞく</rt></ruby>のほか、<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>となる123の<ruby>国<rt>くに</rt></ruby>と<ruby>地域<rt>ちいき</rt></ruby>と、EUの<ruby>代表<rt>だいひょう</rt></ruby>が<ruby>参列<rt>さんれつ</rt></ruby>しました。",
+   "zh": "除核爆幸存者和遗属外，创历史最多的123个国家和地区以及欧盟的代表出席了仪式。",
+   "en": "In addition to atomic bomb survivors and bereaved families, representatives of a record 123 countries and regions and the EU attended the ceremony.",
+   "t": [50.62, 63.67]
+  },
+  {
+   "ja": "<ruby>原爆<rt>げんばく</rt></ruby>が<ruby>投下<rt>とうか</rt></ruby>された<ruby>午前<rt>ごぜん</rt></ruby>8<ruby>時<rt>じ</rt></ruby>15<ruby>分<rt>ふん</rt></ruby>、「<ruby>平和<rt>へいわ</rt></ruby>の<ruby>鐘<rt>かね</rt></ruby>」の<ruby>音<rt>おと</rt></ruby>とともに、<ruby>参列<rt>さんれつ</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>たちは<ruby>黙<rt>もく</rt></ruby>とうをささげました。",
+   "zh": "在原子弹投下的上午8点15分，随着\"和平之钟\"的钟声，出席者进行了默哀。",
+   "en": "At 8:15 a.m., the time the atomic bomb was dropped, the attendees offered a moment of silence to the sound of the \"Peace Bell.\"",
+   "t": [64.37, 77.04]
+  },
+  {
+   "ja": "この1<ruby>年間<rt>ねんかん</rt></ruby>に<ruby>亡<rt>な</rt></ruby>くなったことが<ruby>確認<rt>かくにん</rt></ruby>された<ruby>広島<rt>ひろしま</rt></ruby>の<ruby>被爆者<rt>ひばくしゃ</rt></ruby>は、4393<ruby>人<rt>にん</rt></ruby>でした。",
+   "zh": "这一年间确认去世的广岛核爆幸存者有4393人。",
+   "en": "The number of Hiroshima atomic bomb survivors confirmed to have died in the past year was 4,393.",
+   "t": [77.74, 88.66]
+  },
+  {
+   "ja": "<ruby>亡<rt>な</rt></ruby>くなった<ruby>人<rt>ひと</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いた<ruby>名簿<rt>めいぼ</rt></ruby>は、<ruby>式典<rt>しきてん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>原爆<rt>げんばく</rt></ruby><ruby>慰霊碑<rt>いれいひ</rt></ruby>に<ruby>納<rt>おさ</rt></ruby>められました。",
+   "zh": "写有逝者姓名的名册在仪式中被供奉到原爆慰灵碑内。",
+   "en": "During the ceremony, the register with the names of those who died was placed in the Cenotaph for the A-bomb Victims.",
+   "t": [89.36, 98.72]
+  },
+  {
+   "ja": "<ruby>名簿<rt>めいぼ</rt></ruby>に<ruby>記<rt>しる</rt></ruby>された<ruby>死没者<rt>しぼつしゃ</rt></ruby>は、これで<ruby>合<rt>あ</rt></ruby>わせて35<ruby>万<rt>まん</rt></ruby>3639<ruby>人<rt>にん</rt></ruby>になりました。",
+   "zh": "名册上记载的死难者由此共计达到35万3639人。",
+   "en": "With this, the number of the dead recorded in the registers totals 353,639.",
+   "t": [99.42, 109.84]
+  },
+  {
+   "ja": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>松井<rt>まつい</rt></ruby><ruby>市長<rt>しちょう</rt></ruby>は「<ruby>平和<rt>へいわ</rt></ruby><ruby>宣言<rt>せんげん</rt></ruby>」を<ruby>読<rt>よ</rt></ruby>み<ruby>上<rt>あ</rt></ruby>げ、<ruby>核兵器<rt>かくへいき</rt></ruby>の<ruby>廃絶<rt>はいぜつ</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて<ruby>行動<rt>こうどう</rt></ruby>するよう、<ruby>世界<rt>せかい</rt></ruby>のリーダーに<ruby>呼<rt>よ</rt></ruby>びかけました。",
+   "zh": "广岛市松井市长宣读了\"和平宣言\"，呼吁世界领导人为废除核武器采取行动。",
+   "en": "Hiroshima Mayor Matsui read the \"Peace Declaration\" and called on world leaders to take action toward the abolition of nuclear weapons.",
+   "t": [110.54, 124.24]
+  },
+  {
+   "ja": "また、<ruby>日本政府<rt>にほんせいふ</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して、<ruby>核兵器<rt>かくへいき</rt></ruby><ruby>禁止<rt>きんし</rt></ruby><ruby>条約<rt>じょうやく</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>にオブザーバーとして<ruby>参加<rt>さんか</rt></ruby>し、<ruby>早<rt>はや</rt></ruby>く<ruby>条約<rt>じょうやく</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るよう<ruby>求<rt>もと</rt></ruby>めました。",
+   "zh": "此外，还要求日本政府以观察员身份参加《禁止核武器条约》会议，并尽早加入条约。",
+   "en": "He also asked the Japanese government to take part in the meeting of the Treaty on the Prohibition of Nuclear Weapons as an observer and to join the treaty soon.",
+   "t": [124.94, 138.41]
+  },
+  {
+   "ja": "<ruby>式典<rt>しきてん</rt></ruby>では、<ruby>子<rt>こ</rt></ruby>どもの<ruby>代表<rt>だいひょう</rt></ruby>の<ruby>小学生<rt>しょうがくせい</rt></ruby><ruby>2人<rt>ふたり</rt></ruby>が、「<ruby>平和<rt>へいわ</rt></ruby>への<ruby>誓<rt>ちか</rt></ruby>い」を<ruby>読<rt>よ</rt></ruby>み<ruby>上<rt>あ</rt></ruby>げました。",
+   "zh": "仪式上，作为儿童代表的两名小学生宣读了\"和平誓言\"。",
+   "en": "At the ceremony, two elementary school students representing children read the \"Commitment to Peace.\"",
+   "t": [139.11, 148.71]
+  },
+  {
+   "ja": "<ruby>被爆者<rt>ひばくしゃ</rt></ruby>の<ruby>平均年齢<rt>へいきんねんれい</rt></ruby>は86<ruby>歳<rt>さい</rt></ruby>を<ruby>超<rt>こ</rt></ruby>え、<ruby>戦争<rt>せんそう</rt></ruby>の<ruby>体験<rt>たいけん</rt></ruby>を<ruby>直接<rt>ちょくせつ</rt></ruby><ruby>聞<rt>き</rt></ruby>くことは、<ruby>年々<rt>ねんねん</rt></ruby><ruby>難<rt>むずか</rt></ruby>しくなっています。",
+   "zh": "核爆幸存者的平均年龄已超过86岁，直接聆听战争经历正变得一年比一年困难。",
+   "en": "The average age of atomic bomb survivors has exceeded 86, and it is becoming harder every year to hear about experiences of the war directly.",
+   "t": [149.41, 161.96]
+  },
+  {
+   "ja": "<ruby>平和記念公園<rt>へいわきねんこうえん</rt></ruby>には<ruby>朝早<rt>あさはや</rt></ruby>くから<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れ、<ruby>慰霊碑<rt>いれいひ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>で<ruby>静<rt>しず</rt></ruby>かに<ruby>手<rt>て</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせました。",
+   "zh": "和平纪念公园从清晨起就有许多人前来，在慰灵碑前静静合掌祈祷。",
+   "en": "Many people visited the Peace Memorial Park from early in the morning and quietly put their hands together in front of the cenotaph.",
+   "t": [162.66, 173.75]
+  },
+  {
+   "ja": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>は、<ruby>被爆<rt>ひばく</rt></ruby>の<ruby>体験<rt>たいけん</rt></ruby>と<ruby>平和<rt>へいわ</rt></ruby>への<ruby>願<rt>ねが</rt></ruby>いを、<ruby>次<rt>つぎ</rt></ruby>の<ruby>世代<rt>せだい</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>え<ruby>続<rt>つづ</rt></ruby>けたいとしています。",
+   "zh": "广岛市表示，希望将核爆的经历和对和平的祈愿继续传递给下一代。",
+   "en": "Hiroshima City says it wants to keep passing on the experience of the atomic bombing and the wish for peace to the next generation.",
+   "t": [174.45, 184.72]
+  }
+ ]
+}

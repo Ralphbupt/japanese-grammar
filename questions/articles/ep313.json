@@ -1,0 +1,80 @@
+{
+ "id": "ep313",
+ "lv": "N5-N4",
+ "date": "2026-11-29",
+ "title": "東京の物価2.9%上がる、お米は過去最大の値下がり",
+ "zh": "东京物价上涨2.9%，大米创最大降幅",
+ "en": "Tokyo prices up 2.9%, while rice sees its biggest drop on record",
+ "words": [
+  ["物価", "ぶっか", "物价", "prices; cost of living"],
+  ["除く", "のぞく", "除去；不算", "to leave out; to exclude"],
+  ["続ける", "つづける", "继续；连续", "to continue"],
+  ["理由", "りゆう", "理由；原因", "reason"],
+  ["補助", "ほじょ", "补贴；补助", "financial help; subsidy"],
+  ["一方で", "いっぽうで", "另一方面", "on the other hand"],
+  ["比べる", "くらべる", "比较", "to compare"],
+  ["残る", "のこる", "剩下；留下", "to remain; to be left over"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>23<ruby>区<rt>く</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>の<ruby>物価<rt>ぶっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "总务省于11月27日公布了东京23区11月的物价。",
+   "en": "On November 27, the Ministry of Internal Affairs and Communications announced prices for November in Tokyo's 23 wards.",
+   "t": [13.84, 24.59]
+  },
+  {
+   "ja": "<ruby>野菜<rt>やさい</rt></ruby>や<ruby>魚<rt>さかな</rt></ruby>など、<ruby>値段<rt>ねだん</rt></ruby>がよく<ruby>変<rt>か</rt></ruby>わる<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>を<ruby>除<rt>のぞ</rt></ruby>くと、<ruby>物価<rt>ぶっか</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>より2.9%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "除去蔬菜、鱼等价格经常变动的食品后，物价比去年11月上涨了2.9%。",
+   "en": "Leaving out foods whose prices often change, such as vegetables and fish, prices rose 2.9% from November last year.",
+   "t": [25.29, 37.94]
+  },
+  {
+   "ja": "2%より<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がったのは、これで3か<ruby>月<rt>げつ</rt></ruby><ruby>続<rt>つづ</rt></ruby>けてです。",
+   "zh": "涨幅超过2%，这已经是连续第3个月了。",
+   "en": "This is the 3rd month in a row that prices have risen by more than 2%.",
+   "t": [38.64, 46.2]
+  },
+  {
+   "ja": "いちばん<ruby>大<rt>おお</rt></ruby>きな<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>電気代<rt>でんきだい</rt></ruby>とガス<ruby>代<rt>だい</rt></ruby>です。",
+   "zh": "最主要的原因是电费和燃气费。",
+   "en": "The biggest reason is electricity and gas bills.",
+   "t": [46.9, 52.8]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>の<ruby>補助<rt>ほじょ</rt></ruby>が<ruby>終<rt>お</rt></ruby>わったため、ガス<ruby>代<rt>だい</rt></ruby>は13.7%、<ruby>電気代<rt>でんきだい</rt></ruby>は9.5%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "由于国家的补贴结束，燃气费上涨了13.7%，电费上涨了9.5%。",
+   "en": "Because the government's subsidies ended, gas bills rose 13.7% and electricity bills rose 9.5%.",
+   "t": [53.5, 64.76]
+  },
+  {
+   "ja": "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>では、から<ruby>揚<rt>あ</rt></ruby>げ<ruby>弁当<rt>べんとう</rt></ruby>が44%も<ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "食品方面，炸鸡便当贵了多达44%。",
+   "en": "Among foods, fried chicken bento boxes became as much as 44% more expensive.",
+   "t": [65.46, 73.3]
+  },
+  {
+   "ja": "ハンバーガーも、16.4%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "汉堡也上涨了16.4%。",
+   "en": "Hamburgers also rose 16.4%.",
+   "t": [74, 80]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、お<ruby>米<rt>こめ</rt></ruby>は33.8%<ruby>安<rt>やす</rt></ruby>くなりました。",
+   "zh": "另一方面，大米便宜了33.8%。",
+   "en": "On the other hand, rice became 33.8% cheaper.",
+   "t": [80.7, 88]
+  },
+  {
+   "ja": "<ruby>比<rt>くら</rt></ruby>べることができる1971<ruby>年<rt>ねん</rt></ruby>からで、いちばん<ruby>大<rt>おお</rt></ruby>きく<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "这是自有可比数据的1971年以来最大的降幅。",
+   "en": "It was the biggest fall since 1971, when comparable records began.",
+   "t": [88.7, 97.34]
+  },
+  {
+   "ja": "お<ruby>米<rt>こめ</rt></ruby>がたくさん<ruby>残<rt>のこ</rt></ruby>っていて、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がっているためです。",
+   "zh": "这是因为大米库存很多，价格在下降。",
+   "en": "This is because a lot of rice is left over, and its price is going down.",
+   "t": [98.04, 104.47]
+  }
+ ]
+}

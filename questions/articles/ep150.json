@@ -1,0 +1,113 @@
+{
+ "id": "ep150",
+ "lv": "N4-N3",
+ "date": "2026-09-08",
+ "title": "国際学力調査、日本がOECD加盟国で初の全分野1位",
+ "zh": "国际学力测试 日本首次在经合组织国家中全科第一",
+ "en": "Japan tops OECD countries in every subject in global student survey",
+ "words": [
+  ["調査", "ちょうさ", "调查", "survey; investigation"],
+  ["対象", "たいしょう", "对象", "target; subject (of a survey)"],
+  ["生徒", "せいと", "学生", "student"],
+  ["加盟", "かめい", "加盟，成员", "membership (in an organization)"],
+  ["分野", "ぶんや", "领域", "field; area"],
+  ["読解力", "どっかいりょく", "阅读理解能力", "reading comprehension"],
+  ["水準", "すいじゅん", "水平", "level; standard"],
+  ["得点", "とくてん", "得分", "score; points"],
+  ["内容", "ないよう", "内容", "content"],
+  ["理解", "りかい", "理解", "understanding"],
+  ["割合", "わりあい", "比例", "ratio; proportion"],
+  ["学力", "がくりょく", "学力，学习能力", "academic ability"],
+  ["格差", "かくさ", "差距", "gap; disparity"],
+  ["平均", "へいきん", "平均", "average"],
+  ["頻度", "ひんど", "频率", "frequency"],
+  ["下回る", "したまわる", "低于", "to fall below"],
+  ["指摘", "してき", "指出", "pointing out"]
+ ],
+ "s": [
+  {
+   "ja": "OECD、<ruby>経済<rt>けいざい</rt></ruby><ruby>協力<rt>きょうりょく</rt></ruby><ruby>開発<rt>かいはつ</rt></ruby><ruby>機構<rt>きこう</rt></ruby>は<ruby>8日<rt>ようか</rt></ruby>、<ruby>世界<rt>せかい</rt></ruby>の15<ruby>歳<rt>さい</rt></ruby>を<ruby>対象<rt>たいしょう</rt></ruby>にした<ruby>国際<rt>こくさい</rt></ruby><ruby>学力<rt>がくりょく</rt></ruby><ruby>調査<rt>ちょうさ</rt></ruby>「PISA」の<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "OECD（经济合作与发展组织）8日发布了以全世界15岁学生为对象的国际学力调查「PISA」的结果。",
+   "en": "On the 8th, the OECD, the Organisation for Economic Co-operation and Development, released the results of \"PISA,\" an international assessment of academic ability targeting 15-year-olds around the world.",
+   "t": [21.06, 36.04]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby><ruby>行<rt>おこな</rt></ruby>われ、91の<ruby>国<rt>くに</rt></ruby>と<ruby>地域<rt>ちいき</rt></ruby>から、およそ76<ruby>万人<rt>まんにん</rt></ruby>の<ruby>生徒<rt>せいと</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました。<ruby>日本<rt>にほん</rt></ruby>からは、<ruby>高校<rt>こうこう</rt></ruby>1<ruby>年生<rt>ねんせい</rt></ruby>およそ6500<ruby>人<rt>にん</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました。",
+   "zh": "调查于去年进行，来自91个国家和地区的约76万名学生参加。日本约有6500名高中一年级学生参加。",
+   "en": "The survey was conducted last year, and about 760,000 students from 91 countries and regions took part. From Japan, about 6,500 first-year high school students took part.",
+   "t": [36.74, 55.96]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は、「<ruby>科学<rt>かがく</rt></ruby>」「<ruby>数学<rt>すうがく</rt></ruby>」「<ruby>読解力<rt>どっかいりょく</rt></ruby>」の<ruby>主要<rt>しゅよう</rt></ruby>3<ruby>分野<rt>ぶんや</rt></ruby>すべてで、OECDに<ruby>加盟<rt>かめい</rt></ruby>する38か<ruby>国<rt>こく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で1<ruby>位<rt>い</rt></ruby>になりました。",
+   "zh": "日本在「科学」「数学」「阅读理解」三大主要领域，全部位居38个OECD成员国之首。",
+   "en": "Japan ranked 1st among the 38 OECD member countries in all three main areas: \"science,\" \"mathematics,\" and \"reading.\"",
+   "t": [56.66, 71.02]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>が<ruby>全<rt>ぜん</rt></ruby><ruby>分野<rt>ぶんや</rt></ruby>で<ruby>加盟国<rt>かめいこく</rt></ruby>のトップになったのは、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "日本在所有领域都位居成员国第一，这是首次。",
+   "en": "This is the first time Japan has ranked top among member countries in all areas.",
+   "t": [71.72, 79.8]
+  },
+  {
+   "ja": "<ruby>世界全体<rt>せかいぜんたい</rt></ruby>の<ruby>順位<rt>じゅんい</rt></ruby>でも、<ruby>科学<rt>かがく</rt></ruby>は5<ruby>位<rt>い</rt></ruby>、<ruby>数学<rt>すうがく</rt></ruby>は5<ruby>位<rt>い</rt></ruby>、<ruby>読解力<rt>どっかいりょく</rt></ruby>は4<ruby>位<rt>い</rt></ruby>と、<ruby>高<rt>たか</rt></ruby>い<ruby>水準<rt>すいじゅん</rt></ruby>でした。",
+   "zh": "在全球排名中，科学第5位、数学第5位、阅读理解第4位，也处于很高的水平。",
+   "en": "In the overall world rankings, too, Japan was at a high level, ranking 5th in science, 5th in math, and 4th in reading.",
+   "t": [80.5, 91.9]
+  },
+  {
+   "ja": "また、<ruby>今回<rt>こんかい</rt></ruby><ruby>新<rt>あたら</rt></ruby>しく<ruby>調<rt>しら</rt></ruby>べた「デジタル<ruby>世界<rt>せかい</rt></ruby>での<ruby>学習<rt>がくしゅう</rt></ruby>」の<ruby>分野<rt>ぶんや</rt></ruby>でも、<ruby>日本<rt>にほん</rt></ruby>は557<ruby>点<rt>てん</rt></ruby>で、<ruby>加盟国<rt>かめいこく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で1<ruby>位<rt>い</rt></ruby>でした。",
+   "zh": "此外，在本次新增的「数字世界中的学习」领域，日本以557分位居成员国第一。",
+   "en": "Also, in the newly surveyed area of \"learning in the digital world,\" Japan scored 557 points, ranking 1st among member countries.",
+   "t": [92.6, 106.96]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>得点<rt>とくてん</rt></ruby>は<ruby>前回<rt>ぜんかい</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>より<ruby>下<rt>さ</rt></ruby>がりました。<ruby>読解力<rt>どっかいりょく</rt></ruby>は13<ruby>点<rt>てん</rt></ruby>、<ruby>数学<rt>すうがく</rt></ruby>は11<ruby>点<rt>てん</rt></ruby>、<ruby>科学<rt>かがく</rt></ruby>は9<ruby>点<rt>てん</rt></ruby><ruby>低<rt>ひく</rt></ruby>くなりました。",
+   "zh": "另一方面，得分比上次调查有所下降。阅读理解下降13分，数学下降11分，科学下降9分。",
+   "en": "On the other hand, scores fell from the previous survey. Reading fell by 13 points, math by 11 points, and science by 9 points.",
+   "t": [107.66, 122.82]
+  },
+  {
+   "ja": "<ruby>特<rt>とく</rt></ruby>に、<ruby>短<rt>みじか</rt></ruby>い<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んで<ruby>内容<rt>ないよう</rt></ruby>を<ruby>理解<rt>りかい</rt></ruby>する<ruby>問題<rt>もんだい</rt></ruby>で、<ruby>正<rt>ただ</rt></ruby>しく<ruby>答<rt>こた</rt></ruby>えられる<ruby>割合<rt>わりあい</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がっています。",
+   "zh": "尤其是在阅读短文并理解内容的题目上，答对的比例在下降。",
+   "en": "In particular, the rate of correct answers has fallen on questions that involve reading short texts and understanding their content.",
+   "t": [123.52, 134.28]
+  },
+  {
+   "ja": "さらに、3<ruby>分野<rt>ぶんや</rt></ruby>すべてで、<ruby>得点<rt>とくてん</rt></ruby>の<ruby>低<rt>ひく</rt></ruby>い<ruby>生徒<rt>せいと</rt></ruby>の<ruby>割合<rt>わりあい</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>え、<ruby>学力<rt>がくりょく</rt></ruby>の<ruby>格差<rt>かくさ</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がっています。",
+   "zh": "而且，在三个领域中，低分学生的比例都在增加，学力差距正在扩大。",
+   "en": "Furthermore, in all three areas, the proportion of low-scoring students has increased, and the gap in academic ability is widening.",
+   "t": [134.98, 146.21]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>では、<ruby>生徒<rt>せいと</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>についても<ruby>聞<rt>き</rt></ruby>きました。",
+   "zh": "调查中还询问了学生的生活情况。",
+   "en": "The survey also asked students about their daily lives.",
+   "t": [146.91, 152.91]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>生徒<rt>せいと</rt></ruby>が<ruby>平日<rt>へいじつ</rt></ruby>にSNSを<ruby>見<rt>み</rt></ruby>る<ruby>時間<rt>じかん</rt></ruby>は<ruby>平均<rt>へいきん</rt></ruby>2.3<ruby>時間<rt>じかん</rt></ruby>で、<ruby>調査<rt>ちょうさ</rt></ruby>した<ruby>国<rt>くに</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>短<rt>みじか</rt></ruby>いという<ruby>結果<rt>けっか</rt></ruby>でした。",
+   "zh": "日本学生工作日看社交媒体的时间平均为2.3小时，是被调查国家中最短的。",
+   "en": "Japanese students spend an average of 2.3 hours on social media on weekdays, the shortest among the countries surveyed.",
+   "t": [153.61, 167.22]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>授業<rt>じゅぎょう</rt></ruby>で<ruby>生成<rt>せいせい</rt></ruby>AIを<ruby>学習<rt>がくしゅう</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>頻度<rt>ひんど</rt></ruby>は、38か<ruby>国<rt>こく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>低<rt>ひく</rt></ruby>いことが<ruby>分<rt>わ</rt></ruby>かりました。",
+   "zh": "另一方面，在课堂上使用生成式AI辅助学习的频率，在38个国家中是最低的。",
+   "en": "On the other hand, it was found that the frequency of using generative AI for learning in class was the lowest among the 38 countries.",
+   "t": [167.92, 180.01]
+  },
+  {
+   "ja": "「ほとんど<ruby>毎日<rt>まいにち</rt></ruby>、AIを<ruby>学習<rt>がくしゅう</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う」と<ruby>答<rt>こた</rt></ruby>えた<ruby>日本<rt>にほん</rt></ruby>の<ruby>生徒<rt>せいと</rt></ruby>は7%で、<ruby>平均<rt>へいきん</rt></ruby>の19.1%を<ruby>大<rt>おお</rt></ruby>きく<ruby>下回<rt>したまわ</rt></ruby>りました。",
+   "zh": "回答「几乎每天都用AI学习」的日本学生只有7%，远低于19.1%的平均水平。",
+   "en": "7% of Japanese students answered that they \"use AI for learning almost every day,\" far below the average of 19.1%.",
+   "t": [180.71, 195.98]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>は、SNSやAIの<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>が<ruby>読解力<rt>どっかいりょく</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>している<ruby>可能性<rt>かのうせい</rt></ruby>があるとして、<ruby>学校<rt>がっこう</rt></ruby>で<ruby>正<rt>ただ</rt></ruby>しい<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えることが<ruby>大切<rt>たいせつ</rt></ruby>だと<ruby>指摘<rt>してき</rt></ruby>しています。",
+   "zh": "专家指出，社交媒体和AI的使用方式可能影响阅读理解能力，因此在学校教授正确的使用方法很重要。",
+   "en": "Experts point out that how students use social media and AI may be affecting reading ability, and that it is important for schools to teach the correct way to use them.",
+   "t": [196.68, 213.26]
+  }
+ ]
+}

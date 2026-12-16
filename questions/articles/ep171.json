@@ -1,0 +1,88 @@
+{
+ "id": "ep171",
+ "lv": "N5-N4",
+ "date": "2026-09-19",
+ "title": "九州新幹線が52日ぶりに全線で運行再開",
+ "zh": "九州新干线时隔52天全线恢复运行",
+ "en": "Kyushu Shinkansen resumes full service after 52 days",
+ "words": [
+  ["新幹線", "しんかんせん", "新干线", "Shinkansen, bullet train"],
+  ["全線", "ぜんせん", "全线", "the whole line (railway)"],
+  ["運行", "うんこう", "运行", "operation (of trains, buses)"],
+  ["再開", "さいかい", "重新开始", "restart, resumption"],
+  ["駅", "えき", "车站", "station"],
+  ["結ぶ", "むすぶ", "连接", "to connect, to link"],
+  ["地震", "じしん", "地震", "earthquake"],
+  ["壊れる", "こわれる", "损坏", "to break, to be damaged"],
+  ["電車", "でんしゃ", "电车", "train"],
+  ["復旧", "ふっきゅう", "修复", "restoration, recovery"],
+  ["工事", "こうじ", "施工", "construction work"],
+  ["被害", "ひがい", "受灾，损失", "damage"],
+  ["スピード", "スピード", "速度", "speed"],
+  ["本数", "ほんすう", "班次数量", "number of trains"],
+  ["喜ぶ", "よろこぶ", "高兴", "to be happy, to be delighted"],
+  ["待つ", "まつ", "等待", "to wait"],
+  ["連休", "れんきゅう", "连休", "consecutive holidays"],
+  ["観光客", "かんこうきゃく", "游客", "tourist"],
+  ["旅行", "りょこう", "旅行", "travel, trip"],
+  ["安い", "やすい", "便宜", "cheap, inexpensive"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"],
+  ["にぎやか", "にぎやか", "热闹", "lively, bustling"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>、9<ruby>月<rt>がつ</rt></ruby>18<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>6<ruby>時<rt>じ</rt></ruby>、<ruby>九州新幹線<rt>きゅうしゅうしんかんせん</rt></ruby>が52<ruby>日<rt>にち</rt></ruby>ぶりに、<ruby>全線<rt>ぜんせん</rt></ruby>で<ruby>運行<rt>うんこう</rt></ruby>を<ruby>再開<rt>さいかい</rt></ruby>しました。",
+   "zh": "昨天9月18日早上6点，九州新干线时隔52天在全线恢复了运行。",
+   "en": "Yesterday, September 18th, at 6 a.m., the Kyushu Shinkansen resumed operations on its entire line for the first time in 52 days.",
+   "t": [23.46, 36.4]
+  },
+  {
+   "ja": "<ruby>九州新幹線<rt>きゅうしゅうしんかんせん</rt></ruby>は、<ruby>福岡<rt>ふくおか</rt></ruby>の<ruby>博多駅<rt>はかたえき</rt></ruby>と<ruby>鹿児島中央<rt>かごしまちゅうおう</rt></ruby><ruby>駅<rt>えき</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ<ruby>新幹線<rt>しんかんせん</rt></ruby>です。",
+   "zh": "九州新干线是连接福冈博多站和鹿儿岛中央站的新干线。",
+   "en": "The Kyushu Shinkansen is the Shinkansen line connecting Hakata Station in Fukuoka and Kagoshima-Chuo Station.",
+   "t": [37.1, 46.99]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>の<ruby>熊本<rt>くまもと</rt></ruby><ruby>地震<rt>じしん</rt></ruby>で、<ruby>熊本<rt>くまもと</rt></ruby><ruby>駅<rt>えき</rt></ruby>と<ruby>新<rt>しん</rt></ruby><ruby>水俣<rt>みなまた</rt></ruby><ruby>駅<rt>えき</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>が<ruby>壊<rt>こわ</rt></ruby>れて、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>走<rt>はし</rt></ruby>れなくなっていました。",
+   "zh": "因为今年7月的熊本地震，熊本站和新水俣站之间受损，电车一直无法行驶。",
+   "en": "In the Kumamoto earthquake in July this year, the section between Kumamoto Station and Shin-Minamata Station was damaged, and trains could not run.",
+   "t": [47.69, 59.95]
+  },
+  {
+   "ja": "JR<ruby>九州<rt>きゅうしゅう</rt></ruby>は、<ruby>約<rt>やく</rt></ruby>2か<ruby>月間<rt>げつかん</rt></ruby>、<ruby>復旧<rt>ふっきゅう</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>をしてきました。",
+   "zh": "JR九州进行了大约两个月的修复施工。",
+   "en": "JR Kyushu has been carrying out restoration work for about 2 months.",
+   "t": [60.65, 68.79]
+  },
+  {
+   "ja": "しばらくの<ruby>間<rt>あいだ</rt></ruby>、<ruby>被害<rt>ひがい</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きかった<ruby>新八代<rt>しんやつしろ</rt></ruby><ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くでは、<ruby>電車<rt>でんしゃ</rt></ruby>はスピードを<ruby>落<rt>お</rt></ruby>として<ruby>走<rt>はし</rt></ruby>ります。<ruby>本数<rt>ほんすう</rt></ruby>も<ruby>少<rt>すく</rt></ruby>ないです。",
+   "zh": "在一段时间内，受灾严重的新八代站附近，电车会减速行驶，班次也比较少。",
+   "en": "For a while, near Shin-Yatsushiro Station, where the damage was severe, trains will run at reduced speed. There will also be fewer trains.",
+   "t": [69.49, 83.7]
+  },
+  {
+   "ja": "<ruby>駅<rt>えき</rt></ruby>では、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>喜<rt>よろこ</rt></ruby>びました。「とてもうれしい。ずっと<ruby>待<rt>ま</rt></ruby>っていました」と<ruby>話<rt>はな</rt></ruby>す<ruby>人<rt>ひと</rt></ruby>もいました。",
+   "zh": "在车站，很多人都很高兴。有人说：\"太开心了，我一直在等这一天。\"",
+   "en": "Many people at the stations were happy. One person said, \"I'm very happy. I've been waiting all this time.\"",
+   "t": [84.4, 97.48]
+  },
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>からは、5<ruby>連休<rt>れんきゅう</rt></ruby>の「シルバーウィーク」です。JR<ruby>九州<rt>きゅうしゅう</rt></ruby>は、たくさんの<ruby>観光客<rt>かんこうきゃく</rt></ruby>に<ruby>来<rt>き</rt></ruby>てほしいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "从今天开始是5连休的\"银周\"。JR九州希望有很多游客前来。",
+   "en": "From today, it is the 5-day \"Silver Week\" holiday. JR Kyushu hopes many tourists will come.",
+   "t": [98.18, 112]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>も10<ruby>月<rt>がつ</rt></ruby>から、<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>旅行<rt>りょこう</rt></ruby>やホテルが<ruby>安<rt>やす</rt></ruby>くなる「<ruby>九州<rt>きゅうしゅう</rt></ruby>ふっこう<ruby>応援<rt>おうえん</rt></ruby><ruby>割<rt>わり</rt></ruby>」を<ruby>始<rt>はじ</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "国家也预定从10月开始实施让九州的旅行和酒店变便宜的\"九州复兴应援折扣\"。",
+   "en": "The national government also plans to start the \"Kyushu Recovery Support Discount\" from October, which will make travel and hotels in Kyushu cheaper.",
+   "t": [112.7, 124.39]
+  },
+  {
+   "ja": "<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>秋<rt>あき</rt></ruby>の<ruby>旅行<rt>りょこう</rt></ruby>は、これからにぎやかになりそうです。",
+   "zh": "九州的秋季旅行看样子接下来会热闹起来。",
+   "en": "Autumn travel in Kyushu looks set to get lively from now on.",
+   "t": [125.09, 131.59]
+  }
+ ]
+}

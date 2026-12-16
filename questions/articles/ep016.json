@@ -1,0 +1,106 @@
+{
+ "id": "ep016",
+ "lv": "N5-N4",
+ "date": "2026-06-07",
+ "title": "梅雨の花、あじさいが見ごろ",
+ "zh": "梅雨时节的绣球花进入最佳观赏期",
+ "en": "Hydrangeas, the flower of the rainy season, in full bloom",
+ "words": [
+  ["花", "はな", "花", "flower"],
+  ["咲く", "さく", "开（花）", "to bloom"],
+  ["色", "いろ", "颜色", "color"],
+  ["似合う", "にあう", "相配、合适", "to suit; to match"],
+  ["有名", "ゆうめい", "有名、闻名", "famous"],
+  ["時期", "じき", "时期、时节", "period; time of year; season"],
+  ["傘", "かさ", "伞", "umbrella"],
+  ["短い", "みじかい", "短", "short"],
+  ["公園", "こうえん", "公园", "park"],
+  ["散歩", "さんぽ", "散步", "a walk; a stroll"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>では、あじさいの<ruby>花<rt>はな</rt></ruby>がきれいです。",
+   "zh": "现在在日本，绣球花开得很漂亮。",
+   "en": "Now in Japan, the hydrangea flowers are beautiful.",
+   "t": [24.26, 29.7]
+  },
+  {
+   "ja": "あじさいは、6<ruby>月<rt>がつ</rt></ruby>によく<ruby>咲<rt>さ</rt></ruby>く<ruby>花<rt>はな</rt></ruby>です。",
+   "zh": "绣球花是6月常开的花。",
+   "en": "Hydrangeas are flowers that often bloom in June.",
+   "t": [30.4, 35.35]
+  },
+  {
+   "ja": "<ruby>色<rt>いろ</rt></ruby>は、<ruby>青<rt>あお</rt></ruby>やむらさき、ピンクや<ruby>白<rt>しろ</rt></ruby>があります。",
+   "zh": "颜色有蓝色、紫色、粉色和白色等。",
+   "en": "Their colors include blue, purple, pink, and white.",
+   "t": [36.05, 42]
+  },
+  {
+   "ja": "あじさいは、<ruby>雨<rt>あめ</rt></ruby>がよく<ruby>似合<rt>にあ</rt></ruby>う<ruby>花<rt>はな</rt></ruby>です。",
+   "zh": "绣球花是很配雨的花。",
+   "en": "Hydrangeas are flowers that suit the rain well.",
+   "t": [42.7, 47.5]
+  },
+  {
+   "ja": "<ruby>梅雨<rt>つゆ</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>に、たくさん<ruby>咲<rt>さ</rt></ruby>きます。",
+   "zh": "在梅雨时节会大量开放。",
+   "en": "They bloom in large numbers during the rainy season.",
+   "t": [48.2, 52.38]
+  },
+  {
+   "ja": "あじさいの<ruby>花<rt>はな</rt></ruby>は、<ruby>雨<rt>あめ</rt></ruby>にぬれると、もっときれいに<ruby>見<rt>み</rt></ruby>えます。",
+   "zh": "绣球花被雨淋湿后，看起来更美了。",
+   "en": "Hydrangea flowers look even more beautiful when they are wet with rain.",
+   "t": [53.08, 59.63]
+  },
+  {
+   "ja": "あじさいは、<ruby>土<rt>つち</rt></ruby>によって<ruby>色<rt>いろ</rt></ruby>が<ruby>変<rt>か</rt></ruby>わることもあります。",
+   "zh": "绣球花有时也会因土壤不同而改变颜色。",
+   "en": "Hydrangeas can also change color depending on the soil.",
+   "t": [60.33, 66.04]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くの<ruby>場所<rt>ばしょ</rt></ruby>に、あじさいで<ruby>有名<rt>ゆうめい</rt></ruby>なお<ruby>寺<rt>てら</rt></ruby>や<ruby>公園<rt>こうえん</rt></ruby>があります。",
+   "zh": "在日本很多地方，都有以绣球花闻名的寺院和公园。",
+   "en": "In many places in Japan, there are temples and parks famous for hydrangeas.",
+   "t": [66.74, 73.82]
+  },
+  {
+   "ja": "<ruby>鎌倉<rt>かまくら</rt></ruby>のお<ruby>寺<rt>てら</rt></ruby>は、あじさいでとても<ruby>人気<rt>にんき</rt></ruby>です。",
+   "zh": "镰仓的寺庙因绣球花而非常受欢迎。",
+   "en": "Temples in Kamakura are very popular for their hydrangeas.",
+   "t": [74.52, 79.94]
+  },
+  {
+   "ja": "<ruby>葉<rt>は</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>で、かたつむりを<ruby>見<rt>み</rt></ruby>つけることもあります。",
+   "zh": "有时还能在叶子上发现蜗牛。",
+   "en": "You may also find snails on the leaves.",
+   "t": [80.64, 85.95]
+  },
+  {
+   "ja": "この<ruby>時期<rt>じき</rt></ruby>、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>花<rt>はな</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+   "zh": "这个时节，很多人去赏花。",
+   "en": "At this time of year, many people go to see the flowers.",
+   "t": [86.65, 92.12]
+  },
+  {
+   "ja": "<ruby>写真<rt>しゃしん</rt></ruby>をとる<ruby>人<rt>ひと</rt></ruby>も、たくさんいます。",
+   "zh": "拍照的人也有很多。",
+   "en": "There are also many people who take photos.",
+   "t": [92.82, 97.31]
+  },
+  {
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>も、<ruby>傘<rt>かさ</rt></ruby>をさして<ruby>散歩<rt>さんぽ</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>がいます。",
+   "zh": "即使下雨天，也有人撑着伞散步。",
+   "en": "Even on rainy days, some people go for walks with umbrellas.",
+   "t": [98.01, 103.58]
+  },
+  {
+   "ja": "<ruby>短<rt>みじか</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>しか<ruby>見<rt>み</rt></ruby>られないので、<ruby>今<rt>いま</rt></ruby>がいちばんいい<ruby>時期<rt>じき</rt></ruby>です。",
+   "zh": "因为只能看很短一段时间，所以现在是最好的时节。",
+   "en": "They can only be seen for a short time, so now is the best time.",
+   "t": [104.28, 110.71]
+  }
+ ]
+}

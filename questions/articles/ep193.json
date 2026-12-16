@@ -1,0 +1,86 @@
+{
+ "id": "ep193",
+ "lv": "N5-N4",
+ "date": "2026-09-30",
+ "title": "両陛下がジブリパークで「ネコバス」に笑顔",
+ "zh": "天皇皇后在吉卜力公园“猫巴士”中展露笑容",
+ "en": "Emperor and Empress smile from the Catbus at Ghibli Park",
+ "words": [
+  ["訪れる", "おとずれる", "访问", "to visit"],
+  ["映画", "えいが", "电影", "movie"],
+  ["世界", "せかい", "世界", "world"],
+  ["楽しむ", "たのしむ", "享受", "to enjoy"],
+  ["公園", "こうえん", "公园", "park"],
+  ["開会式", "かいかいしき", "开幕式", "opening ceremony"],
+  ["乗る", "のる", "乘坐", "to ride, to get on"],
+  ["窓", "まど", "窗户", "window"],
+  ["笑顔", "えがお", "笑容", "smiling face"],
+  ["見せる", "みせる", "给……看", "to show"],
+  ["横", "よこ", "旁边", "next to, beside"],
+  ["座る", "すわる", "坐", "to sit down"],
+  ["写真", "しゃしん", "照片", "photo"],
+  ["そば", "そば", "身边", "beside, near"],
+  ["撮る", "とる", "拍（照）", "to take (a photo)"],
+  ["公開", "こうかい", "公开", "making public, release"],
+  ["楽しい", "たのしい", "开心的", "fun, enjoyable"],
+  ["声", "こえ", "声音、留言", "voice, comment"],
+  ["集まる", "あつまる", "聚集", "to gather"],
+  ["すてき", "すてき", "极好的", "lovely, wonderful"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>天皇皇后<rt>てんのうこうごう</rt></ruby><ruby>両<rt>りょう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>が、<ruby>今月<rt>こんげつ</rt></ruby>20<ruby>日<rt>にち</rt></ruby>、<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>長久手<rt>ながくて</rt></ruby><ruby>市<rt>し</rt></ruby>の「ジブリパーク」を<ruby>訪<rt>おとず</rt></ruby>れました。",
+   "zh": "天皇皇后两陛下于本月20日访问了位于爱知县长久手市的\"吉卜力公园\"。",
+   "en": "On the 20th of this month, the Emperor and Empress visited Ghibli Park in Nagakute, Aichi Prefecture.",
+   "t": [23.87, 34.5]
+  },
+  {
+   "ja": "ジブリパークは、スタジオジブリの<ruby>映画<rt>えいが</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しむことができる<ruby>公園<rt>こうえん</rt></ruby>です。",
+   "zh": "吉卜力公园是一座可以享受吉卜力工作室电影世界的公园。",
+   "en": "Ghibli Park is a park where visitors can enjoy the world of Studio Ghibli films.",
+   "t": [35.2, 43.8]
+  },
+  {
+   "ja": "<ruby>両<rt>りょう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>は、アジア<ruby>大会<rt>たいかい</rt></ruby>の<ruby>開会式<rt>かいかいしき</rt></ruby>に<ruby>出<rt>で</rt></ruby>るために、<ruby>愛知県<rt>あいちけん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れていました。",
+   "zh": "两陛下是为了出席亚运会开幕式而访问爱知县的。",
+   "en": "The Emperor and Empress were visiting Aichi Prefecture to attend the opening ceremony of the Asian Games.",
+   "t": [44.5, 53.83]
+  },
+  {
+   "ja": "<ruby>両<rt>りょう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>は、<ruby>映画<rt>えいが</rt></ruby>「となりのトトロ」の「ネコバス」に<ruby>乗<rt>の</rt></ruby>って、<ruby>窓<rt>まど</rt></ruby>から<ruby>笑顔<rt>えがお</rt></ruby>を<ruby>見<rt>み</rt></ruby>せました。",
+   "zh": "两陛下坐上了电影《龙猫》中的\"猫巴士\"，从车窗露出了笑容。",
+   "en": "The Emperor and Empress rode the Catbus from the film \"My Neighbor Totoro\" and smiled from the window.",
+   "t": [54.53, 63.7]
+  },
+  {
+   "ja": "<ruby>映画<rt>えいが</rt></ruby>「<ruby>千<rt>せん</rt></ruby>と<ruby>千尋<rt>ちひろ</rt></ruby>の<ruby>神隠<rt>かみかく</rt></ruby>し」の「カオナシ」の<ruby>横<rt>よこ</rt></ruby>にも、<ruby>座<rt>すわ</rt></ruby>りました。",
+   "zh": "他们还坐在了电影《千与千寻》中\"无脸男\"的旁边。",
+   "en": "They also sat next to No-Face from the film \"Spirited Away.\"",
+   "t": [64.4, 72.2]
+  },
+  {
+   "ja": "<ruby>写真<rt>しゃしん</rt></ruby>は、<ruby>天皇陛下<rt>てんのうへいか</rt></ruby>のスマートフォンで、そばにいた<ruby>人<rt>ひと</rt></ruby>が<ruby>撮<rt>と</rt></ruby>りました。",
+   "zh": "照片是身边的人用天皇陛下的智能手机拍摄的。",
+   "en": "The photos were taken on the Emperor's smartphone by someone who was nearby.",
+   "t": [72.9, 80.72]
+  },
+  {
+   "ja": "<ruby>宮内庁<rt>くないちょう</rt></ruby>は、28<ruby>日<rt>にち</rt></ruby>、この2<ruby>枚<rt>まい</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>公開<rt>こうかい</rt></ruby>しました。",
+   "zh": "宫内厅于28日公开了这两张照片。",
+   "en": "On the 28th, the Imperial Household Agency released these two photos.",
+   "t": [81.42, 89.34]
+  },
+  {
+   "ja": "<ruby>写真<rt>しゃしん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>両<rt>りょう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>は、とても<ruby>楽<rt>たの</rt></ruby>しそうです。",
+   "zh": "照片中的两陛下看起来非常开心。",
+   "en": "In the photos, the Emperor and Empress look like they are having a great time.",
+   "t": [90.04, 96.04]
+  },
+  {
+   "ja": "SNSでは、「すてきな<ruby>笑顔<rt>えがお</rt></ruby>ですね」という<ruby>声<rt>こえ</rt></ruby>が、たくさん<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "在社交媒体上，聚集了许多\"笑容真美好\"的留言。",
+   "en": "On social media, many people commented, \"What lovely smiles.\"",
+   "t": [96.74, 105.34]
+  }
+ ]
+}

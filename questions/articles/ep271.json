@@ -1,0 +1,72 @@
+{
+ "id": "ep271",
+ "lv": "N5-N4",
+ "date": "2026-11-08",
+ "title": "愛知県で震度5強の地震、津波の心配なし",
+ "zh": "爱知县发生5强地震，无海啸风险",
+ "en": "Strong quake shakes Aichi at night, no tsunami risk",
+ "words": [
+  ["表す", "あらわす", "表示，表现", "to show, to express"],
+  ["揺れ", "ゆれ", "摇晃，震动", "shaking, tremor"],
+  ["心配", "しんぱい", "担心，担忧", "worry, concern"],
+  ["転ぶ", "ころぶ", "摔倒，跌倒", "to fall down, to trip and fall"],
+  ["割れる", "われる", "碎，裂开", "to break, to crack (glass, dishes)"],
+  ["一時", "いちじ", "一时，暂时", "for a while, temporarily"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>8日<rt>ようか</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>1<ruby>時<rt>じ</rt></ruby>ごろ、<ruby>静岡県<rt>しずおかけん</rt></ruby>の<ruby>西<rt>にし</rt></ruby>のほうで、<ruby>強<rt>つよ</rt></ruby>い<ruby>地震<rt>じしん</rt></ruby>がありました。",
+   "zh": "8日凌晨1点左右，静冈县西部发生了强烈地震。",
+   "en": "At around 1 a.m. on the 8th, a strong earthquake struck the western part of Shizuoka Prefecture.",
+   "t": [16.89, 25.62]
+  },
+  {
+   "ja": "<ruby>地震<rt>じしん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きさを<ruby>表<rt>あらわ</rt></ruby>すマグニチュードは、5.7でした。",
+   "zh": "表示地震规模的震级为5.7级。",
+   "en": "The magnitude, which shows the size of the earthquake, was 5.7.",
+   "t": [26.32, 32.83]
+  },
+  {
+   "ja": "<ruby>愛知県<rt>あいちけん</rt></ruby>の<ruby>知多市<rt>ちたし</rt></ruby>では、<ruby>震度<rt>しんど</rt></ruby>5<ruby>強<rt>きょう</rt></ruby>の、<ruby>強<rt>つよ</rt></ruby>い<ruby>揺<rt>ゆ</rt></ruby>れがありました。",
+   "zh": "爱知县知多市观测到5强的强烈震感。",
+   "en": "In Chita City, Aichi Prefecture, there was strong shaking of upper 5 on Japan's intensity scale.",
+   "t": [33.53, 40.78]
+  },
+  {
+   "ja": "<ruby>長野県<rt>ながのけん</rt></ruby>や<ruby>岐阜県<rt>ぎふけん</rt></ruby>、<ruby>静岡県<rt>しずおかけん</rt></ruby>でも、<ruby>震度<rt>しんど</rt></ruby>5<ruby>弱<rt>じゃく</rt></ruby>の<ruby>揺<rt>ゆ</rt></ruby>れがありました。",
+   "zh": "长野县、岐阜县和静冈县也观测到5弱的震感。",
+   "en": "Nagano, Gifu and Shizuoka prefectures also had shaking of lower 5.",
+   "t": [41.48, 49.4]
+  },
+  {
+   "ja": "この<ruby>地震<rt>じしん</rt></ruby>で、<ruby>津波<rt>つなみ</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>はありません。",
+   "zh": "这次地震没有引发海啸的担忧。",
+   "en": "There is no danger of a tsunami from this earthquake.",
+   "t": [50.1, 55.42]
+  },
+  {
+   "ja": "<ruby>愛知県<rt>あいちけん</rt></ruby>では、<ruby>転<rt>ころ</rt></ruby>んだり、<ruby>落<rt>お</rt></ruby>ちてきた<ruby>物<rt>もの</rt></ruby>に<ruby>当<rt>あ</rt></ruby>たったりして、20<ruby>人<rt>にん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>がけがをしました。",
+   "zh": "在爱知县，有20多人因摔倒或被掉落的东西砸到而受伤。",
+   "en": "In Aichi, more than 20 people were hurt, for example by falling down or being hit by falling objects.",
+   "t": [56.12, 66.28]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>の<ruby>窓<rt>まど</rt></ruby>ガラスが<ruby>割<rt>わ</rt></ruby>れたり、<ruby>本屋<rt>ほんや</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>が<ruby>落<rt>お</rt></ruby>ちたりしました。",
+   "zh": "有商店的窗玻璃碎了，书店的书也掉了下来。",
+   "en": "Shop windows broke, and books fell in a bookstore.",
+   "t": [66.98, 73.67]
+  },
+  {
+   "ja": "<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>は<ruby>一時<rt>いちじ</rt></ruby><ruby>止<rt>と</rt></ruby>まりましたが、<ruby>朝<rt>あさ</rt></ruby>8<ruby>時前<rt>じまえ</rt></ruby>に、また<ruby>動<rt>うご</rt></ruby>き<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "东海道新干线一度停运，但在早上8点前恢复了运行。",
+   "en": "The Tokaido Shinkansen stopped for a while, but started running again before 8 a.m.",
+   "t": [74.37, 83.8]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、この<ruby>地震<rt>じしん</rt></ruby>は「<ruby>南海<rt>なんかい</rt></ruby>トラフ<ruby>地震<rt>じしん</rt></ruby>」とは、<ruby>起<rt>お</rt></ruby>こり<ruby>方<rt>かた</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>うと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "气象厅表示，这次地震与“南海海槽地震”的发生方式不同。",
+   "en": "The Japan Meteorological Agency says this earthquake happened in a different way from a \"Nankai Trough earthquake.\"",
+   "t": [84.5, 94.66]
+  }
+ ]
+}

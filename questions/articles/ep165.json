@@ -1,0 +1,94 @@
+{
+ "id": "ep165",
+ "lv": "N5-N4",
+ "date": "2026-09-16",
+ "title": "山形の新しいお米「ゆきまんてん」、知事と小学生が稲刈り",
+ "zh": "山形新品种大米“雪满天” 知事与小学生收割稻谷",
+ "en": "Yamagata governor and pupils harvest new Yukimanten rice",
+ "words": [
+  ["お米", "おこめ", "大米", "rice"],
+  ["稲刈り", "いねかり", "割稻，收割水稻", "rice harvesting"],
+  ["秋", "あき", "秋天", "autumn"],
+  ["育つ", "そだつ", "生长", "to grow"],
+  ["切る", "きる", "切，割", "to cut"],
+  ["仕事", "しごと", "工作", "work, job"],
+  ["知事", "ちじ", "知事（地方长官）", "governor"],
+  ["小学5年生", "しょうがくごねんせい", "小学五年级学生", "fifth grader"],
+  ["子ども", "こども", "孩子", "child"],
+  ["作る", "つくる", "制作，培育", "to make"],
+  ["新しい", "あたらしい", "新的", "new"],
+  ["来年", "らいねん", "明年", "next year"],
+  ["売る", "うる", "卖", "to sell"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"],
+  ["つぶ", "つぶ", "颗粒", "grain"],
+  ["暑さ", "あつさ", "炎热", "heat"],
+  ["強い", "つよい", "强的", "strong"],
+  ["くき", "くき", "茎，秆", "stalk, stem"],
+  ["太い", "ふとい", "粗的", "thick"],
+  ["大変", "たいへん", "辛苦，不容易", "hard, tough"],
+  ["白い", "しろい", "白色的", "white"],
+  ["ごはん", "ごはん", "米饭", "cooked rice, meal"],
+  ["食べる", "たべる", "吃", "to eat"],
+  ["天気", "てんき", "天气", "weather"],
+  ["話す", "はなす", "说", "to speak, to say"],
+  ["来月", "らいげつ", "下个月", "next month"],
+  ["紹介する", "しょうかいする", "介绍", "to introduce"],
+  ["イベント", "イベント", "活动", "event"]
+ ],
+ "s": [
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>14<ruby>日<rt>にち</rt></ruby>、<ruby>山形市<rt>やまがたし</rt></ruby>で、<ruby>新<rt>あたら</rt></ruby>しいお<ruby>米<rt>こめ</rt></ruby>「ゆきまんてん」の<ruby>稲刈<rt>いねか</rt></ruby>りがありました。",
+   "zh": "9月14日，在山形市举行了新品种大米\"雪满天\"的收割活动。",
+   "en": "On September 14th, in Yamagata City, there was a rice harvest of a new rice variety called \"Yuki Manten.\"",
+   "t": [22.31, 31.77]
+  },
+  {
+   "ja": "<ruby>稲刈<rt>いねか</rt></ruby>りは、<ruby>秋<rt>あき</rt></ruby>に、<ruby>育<rt>そだ</rt></ruby>ったお<ruby>米<rt>こめ</rt></ruby>を<ruby>切<rt>き</rt></ruby>って、とる<ruby>仕事<rt>しごと</rt></ruby>です。",
+   "zh": "割稻是在秋天把长好的水稻割下来收获的工作。",
+   "en": "Rice harvesting is the work of cutting and collecting the grown rice in the fall.",
+   "t": [32.47, 39.96]
+  },
+  {
+   "ja": "<ruby>山形県<rt>やまがたけん</rt></ruby>の<ruby>吉村<rt>よしむら</rt></ruby><ruby>知事<rt>ちじ</rt></ruby>と、<ruby>小学<rt>しょうがく</rt></ruby>5<ruby>年生<rt>ねんせい</rt></ruby>の<ruby>子<rt>こ</rt></ruby>どもたちが、いっしょに<ruby>稲刈<rt>いねか</rt></ruby>りをしました。",
+   "zh": "山形县的吉村知事和小学五年级的孩子们一起割了稻子。",
+   "en": "Yamagata Prefecture's Governor Yoshimura and fifth-grade elementary school children harvested the rice together.",
+   "t": [40.66, 50.74]
+  },
+  {
+   "ja": "「ゆきまんてん」は、<ruby>山形県<rt>やまがたけん</rt></ruby>が<ruby>作<rt>つく</rt></ruby>った、<ruby>新<rt>あたら</rt></ruby>しいお<ruby>米<rt>こめ</rt></ruby>です。<ruby>来年<rt>らいねん</rt></ruby>、お<ruby>店<rt>みせ</rt></ruby>で<ruby>売<rt>う</rt></ruby>られる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "\"雪满天\"是山形县培育的新品种大米，预定明年在商店销售。",
+   "en": "\"Yuki Manten\" is a new rice developed by Yamagata Prefecture. It is scheduled to be sold in stores next year.",
+   "t": [51.44, 63.1]
+  },
+  {
+   "ja": "このお<ruby>米<rt>こめ</rt></ruby>は、つぶが<ruby>大<rt>おお</rt></ruby>きくて、<ruby>暑<rt>あつ</rt></ruby>さに<ruby>強<rt>つよ</rt></ruby>いです。",
+   "zh": "这种大米颗粒大，而且耐热。",
+   "en": "This rice has large grains and is resistant to heat.",
+   "t": [63.8, 70.4]
+  },
+  {
+   "ja": "10<ruby>歳<rt>さい</rt></ruby>の<ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby>は、「くきが<ruby>太<rt>ふと</rt></ruby>くて、<ruby>切<rt>き</rt></ruby>るのが<ruby>大変<rt>たいへん</rt></ruby>でした」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "一位10岁的男孩说：\"稻秆很粗，割起来很辛苦。\"",
+   "en": "A 10-year-old boy said, \"The stalks were thick, so it was hard to cut them.\"",
+   "t": [71.1, 79.76]
+  },
+  {
+   "ja": "<ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby>は、「<ruby>白<rt>しろ</rt></ruby>いごはんにして、<ruby>食<rt>た</rt></ruby>べてみたいです」とも<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "男孩还说：\"想煮成白米饭尝尝看。\"",
+   "en": "The boy also said, \"I want to try eating it as white rice.\"",
+   "t": [80.46, 88.67]
+  },
+  {
+   "ja": "<ruby>知事<rt>ちじ</rt></ruby>は、「<ruby>今年<rt>ことし</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がよくて、お<ruby>米<rt>こめ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>育<rt>そだ</rt></ruby>ちました」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "知事说：\"今年天气很好，稻子长得很大。\"",
+   "en": "The governor said, \"The weather was good this year, so the rice grew big.\"",
+   "t": [89.37, 98.37]
+  },
+  {
+   "ja": "<ruby>来月<rt>らいげつ</rt></ruby>、この<ruby>新<rt>あたら</rt></ruby>しいお<ruby>米<rt>こめ</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>するイベントがある<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "下个月预定举办介绍这种新大米的活动。",
+   "en": "Next month, an event to introduce this new rice is planned.",
+   "t": [99.07, 106.61]
+  }
+ ]
+}

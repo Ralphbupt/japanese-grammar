@@ -1,0 +1,102 @@
+{
+ "id": "ep168",
+ "lv": "N4-N3",
+ "date": "2026-09-17",
+ "title": "「東京ゲームショウ2026」が幕張メッセで開幕",
+ "zh": "“东京电玩展2026”在幕张展览馆开幕",
+ "en": "Tokyo Game Show 2026 opens at Makuhari Messe",
+ "words": [
+  ["祭典", "さいてん", "盛典；庆典", "festival; big celebration event"],
+  ["開幕", "かいまく", "开幕", "opening (of a big event)"],
+  ["出展", "しゅってん", "参展", "exhibiting (at a show)"],
+  ["過去最多", "かこさいた", "史上最多", "record-high number"],
+  ["会期", "かいき", "会期", "duration of an event"],
+  ["見込む", "みこむ", "预计", "to expect; to estimate"],
+  ["関係者", "かんけいしゃ", "相关人士", "people involved; insiders"],
+  ["入場", "にゅうじょう", "入场", "entry; admission"],
+  ["新作", "しんさく", "新作", "new title; new work"],
+  ["業界", "ぎょうかい", "业界；行业", "industry; business field"],
+  ["混雑", "こんざつ", "拥挤", "congestion; crowding"],
+  ["制限", "せいげん", "限制", "limit; restriction"]
+ ],
+ "s": [
+  {
+   "ja": "ゲームの<ruby>祭典<rt>さいてん</rt></ruby>「<ruby>東京<rt>とうきょう</rt></ruby>ゲームショウ2026」が、<ruby>今日<rt>きょう</rt></ruby>、<ruby>千葉市<rt>ちばし</rt></ruby>の<ruby>幕張<rt>まくはり</rt></ruby>メッセで<ruby>開幕<rt>かいまく</rt></ruby>しました。",
+   "zh": "游戏盛典“东京电玩展2026”今天在千叶市幕张展览馆开幕。",
+   "en": "The video game festival \"Tokyo Game Show 2026\" opened today at Makuhari Messe in Chiba City.",
+   "t": [22.14, 33.16]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は30<ruby>回目<rt>かいめ</rt></ruby>の<ruby>記念<rt>きねん</rt></ruby>の<ruby>開催<rt>かいさい</rt></ruby>で、<ruby>出展<rt>しゅってん</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>の1138<ruby>社<rt>しゃ</rt></ruby>になりました。",
+   "zh": "今年是第30届纪念性举办，参展公司数量达到史上最多的1138家。",
+   "en": "This year marks the 30th, commemorative edition, and the number of exhibiting companies reached a record 1,138.",
+   "t": [33.86, 45.69]
+  },
+  {
+   "ja": "<ruby>国内<rt>こくない</rt></ruby>から540<ruby>社<rt>しゃ</rt></ruby>、<ruby>海外<rt>かいがい</rt></ruby>からは<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>となる53の<ruby>国<rt>くに</rt></ruby>と<ruby>地域<rt>ちいき</rt></ruby>から598<ruby>社<rt>しゃ</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しています。",
+   "zh": "国内有540家公司参展，海外则有来自创纪录的53个国家和地区的598家公司参展。",
+   "en": "540 companies from Japan and 598 companies from overseas, from a record 53 countries and regions, are taking part.",
+   "t": [46.39, 59.35]
+  },
+  {
+   "ja": "<ruby>会期<rt>かいき</rt></ruby>はこれまでで<ruby>最<rt>もっと</rt></ruby>も<ruby>長<rt>なが</rt></ruby>い<ruby>5日間<rt>いつかかん</rt></ruby>で、9<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>まで<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "展期是迄今为止最长的5天，将持续到9月21日。",
+   "en": "The show runs for 5 days, the longest ever, and will be held until September 21st.",
+   "t": [60.05, 68.96]
+  },
+  {
+   "ja": "<ruby>期間中<rt>きかんちゅう</rt></ruby>の<ruby>来場者<rt>らいじょうしゃ</rt></ruby>は、およそ30<ruby>万人<rt>まんにん</rt></ruby>と<ruby>見込<rt>みこ</rt></ruby>まれています。",
+   "zh": "预计展会期间将有约30万人到场参观。",
+   "en": "About 300,000 visitors are expected during the show.",
+   "t": [69.66, 77.02]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>2日間<rt>ふつかかん</rt></ruby>はビジネスデイで、ゲーム<ruby>業界<rt>ぎょうかい</rt></ruby>の<ruby>関係者<rt>かんけいしゃ</rt></ruby>などが<ruby>対象<rt>たいしょう</rt></ruby>です。",
+   "zh": "最初的2天是商务日，面向游戏行业的相关人士等。",
+   "en": "The first 2 days are business days, for people in the game industry and others.",
+   "t": [77.72, 86.24]
+  },
+  {
+   "ja": "19<ruby>日<rt>にち</rt></ruby>からの<ruby>一般公開日<rt>いっぱんこうかいび</rt></ruby>には、チケットを<ruby>買<rt>か</rt></ruby>えばだれでも<ruby>入場<rt>にゅうじょう</rt></ruby>できます。",
+   "zh": "从19日开始的公众开放日，只要买票任何人都可以入场。",
+   "en": "On the public days starting on the 19th, anyone can enter by buying a ticket.",
+   "t": [86.94, 95.46]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>には、<ruby>発売前<rt>はつばいまえ</rt></ruby>の<ruby>新作<rt>しんさく</rt></ruby>ゲームを<ruby>一足<rt>ひとあし</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>遊<rt>あそ</rt></ruby>べるコーナーがたくさん<ruby>並<rt>なら</rt></ruby>んでいます。",
+   "zh": "会场里有很多可以抢先试玩尚未发售的新作游戏的区域。",
+   "en": "At the venue, there are many corners where people can play new games before their release.",
+   "t": [96.16, 106.58]
+  },
+  {
+   "ja": "<ruby>個人<rt>こじん</rt></ruby>や<ruby>小<rt>ちい</rt></ruby>さな<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>作<rt>つく</rt></ruby>る「インディーゲーム」のコーナーには、292の<ruby>会社<rt>かいしゃ</rt></ruby>や<ruby>団体<rt>だんたい</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "由个人或小公司制作的“独立游戏”区域，聚集了292家公司和团体。",
+   "en": "292 companies and groups have gathered in the corner for \"indie games,\" made by individuals and small companies.",
+   "t": [107.28, 118.73]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、ゲーム<ruby>以外<rt>いがい</rt></ruby>の<ruby>業界<rt>ぎょうかい</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>出展<rt>しゅってん</rt></ruby>も<ruby>目立<rt>めだ</rt></ruby>っています。",
+   "zh": "今年，游戏以外行业的公司参展也很引人注目。",
+   "en": "This year, exhibits from companies in industries other than games are also standing out.",
+   "t": [119.43, 126.84]
+  },
+  {
+   "ja": "<ruby>混雑<rt>こんざつ</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>として、<ruby>会場<rt>かいじょう</rt></ruby>の<ruby>各<rt>かく</rt></ruby>エリアにセンサーを<ruby>置<rt>お</rt></ruby>いて、リアルタイムで<ruby>人<rt>ひと</rt></ruby>の<ruby>数<rt>かず</rt></ruby>を<ruby>管理<rt>かんり</rt></ruby>します。",
+   "zh": "作为防拥挤措施，会场各区域设置传感器，实时管理人数。",
+   "en": "To deal with crowding, sensors will be placed in each area of the venue to manage the number of people in real time.",
+   "t": [127.54, 138.42]
+  },
+  {
+   "ja": "<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まりすぎた<ruby>場合<rt>ばあい</rt></ruby>には、<ruby>入場<rt>にゅうじょう</rt></ruby>を<ruby>制限<rt>せいげん</rt></ruby>することもあるということです。",
+   "zh": "据悉，如果聚集的人过多，有时会限制入场。",
+   "en": "If too many people gather, entry may be restricted.",
+   "t": [139.12, 147.49]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>ゲームショウは1996<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まり、<ruby>日本<rt>にほん</rt></ruby>のゲーム<ruby>文化<rt>ぶんか</rt></ruby>を<ruby>世界<rt>せかい</rt></ruby>に<ruby>発信<rt>はっしん</rt></ruby>する<ruby>場<rt>ば</rt></ruby>となっています。",
+   "zh": "东京电玩展始于1996年，已成为向世界传播日本游戏文化的平台。",
+   "en": "The Tokyo Game Show began in 1996 and has become a place for sharing Japanese game culture with the world.",
+   "t": [148.19, 160.05]
+  }
+ ]
+}

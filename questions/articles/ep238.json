@@ -1,0 +1,114 @@
+{
+ "id": "ep238",
+ "lv": "N4-N3",
+ "date": "2026-10-22",
+ "title": "体操世界選手権、日本が男子団体で金メダル",
+ "zh": "体操世锦赛日本夺得男子团体金牌",
+ "en": "Japan wins men's team gold at gymnastics World Championships",
+ "words": [
+  ["体操", "たいそう", "体操", "gymnastics"],
+  ["世界選手権", "せかいせんしゅけん", "世界锦标赛", "world championships"],
+  ["行われる", "おこなわれる", "举行", "to be held"],
+  ["団体", "だんたい", "团体", "team (event)"],
+  ["決勝", "けっしょう", "决赛", "final (round)"],
+  ["金メダル", "きんメダル", "金牌", "gold medal"],
+  ["取る", "とる", "取得，获得", "to take; to win"],
+  ["種目", "しゅもく", "比赛项目", "event (in sports)"],
+  ["合計", "ごうけい", "合计，总计", "total"],
+  ["選手", "せんしゅ", "选手，运动员", "athlete, player"],
+  ["差", "さ", "差距", "difference, gap"],
+  ["積み重ねる", "つみかさねる", "积累", "to pile up, to build up"],
+  ["鉄棒", "てつぼう", "单杠", "horizontal bar"],
+  ["優勝", "ゆうしょう", "冠军，夺冠", "victory, championship"],
+  ["連続", "れんぞく", "连续", "consecutive, in a row"],
+  ["出る", "でる", "参加，出场", "to take part; to appear"],
+  ["決まる", "きまる", "决定，确定", "to be decided"],
+  ["一人", "ひとり", "一个人", "one person"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>体操<rt>たいそう</rt></ruby>の<ruby>世界選手権<rt>せかいせんしゅけん</rt></ruby>が、オランダのロッテルダムで<ruby>行<rt>おこな</rt></ruby>われています。",
+   "zh": "体操世界锦标赛正在荷兰鹿特丹举行。",
+   "en": "The World Gymnastics Championships are being held in Rotterdam, the Netherlands.",
+   "t": [18.45, 25.86]
+  },
+  {
+   "ja": "<ruby>20日<rt>はつか</rt></ruby>、<ruby>男子<rt>だんし</rt></ruby>の<ruby>団体<rt>だんたい</rt></ruby>の<ruby>決勝<rt>けっしょう</rt></ruby>がありました。",
+   "zh": "20日举行了男子团体决赛。",
+   "en": "On the 20th, the men's team final took place.",
+   "t": [26.56, 31.99]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は、この<ruby>決勝<rt>けっしょう</rt></ruby>で<ruby>金<rt>きん</rt></ruby>メダルを<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "日本在这场决赛中获得了金牌。",
+   "en": "Japan won the gold medal in this final.",
+   "t": [32.69, 38.26]
+  },
+  {
+   "ja": "6つの<ruby>種目<rt>しゅもく</rt></ruby>の<ruby>合計<rt>ごうけい</rt></ruby>は、251.928<ruby>点<rt>てん</rt></ruby>でした。",
+   "zh": "6个项目的总分是251.928分。",
+   "en": "Its total for the six events was 251.928 points.",
+   "t": [38.96, 46.42]
+  },
+  {
+   "ja": "2<ruby>位<rt>い</rt></ruby>はロシアの<ruby>選手<rt>せんしゅ</rt></ruby>のチーム、3<ruby>位<rt>い</rt></ruby>は<ruby>中国<rt>ちゅうごく</rt></ruby>でした。",
+   "zh": "第2名是俄罗斯选手队，第3名是中国。",
+   "en": "Second place went to a team of Russian athletes, and third place to China.",
+   "t": [47.12, 53.5]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>と2<ruby>位<rt>い</rt></ruby>の<ruby>差<rt>さ</rt></ruby>は、1.599<ruby>点<rt>てん</rt></ruby>でした。",
+   "zh": "日本与第2名的差距是1.599分。",
+   "en": "The gap between Japan and second place was 1.599 points.",
+   "t": [54.2, 60.28]
+  },
+  {
+   "ja": "チームの<ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>橋本<rt>はしもと</rt></ruby><ruby>大輝<rt>だいき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>や<ruby>岡<rt>おか</rt></ruby><ruby>慎之助<rt>しんのすけ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>など5<ruby>人<rt>にん</rt></ruby>です。",
+   "zh": "队伍的选手有桥本大辉、冈慎之助等5人。",
+   "en": "The team has five athletes, including Daiki Hashimoto and Shinnosuke Oka.",
+   "t": [60.98, 69.52]
+  },
+  {
+   "ja": "<ruby>一人<rt>ひとり</rt></ruby>だけでなく、みんなで<ruby>点<rt>てん</rt></ruby>を<ruby>積<rt>つ</rt></ruby>み<ruby>重<rt>かさ</rt></ruby>ねて<ruby>戦<rt>たたか</rt></ruby>いました。",
+   "zh": "不是靠一个人，而是大家一起积累分数来比赛。",
+   "en": "They competed by building up points together, not relying on just one person.",
+   "t": [70.22, 76.82]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>種目<rt>しゅもく</rt></ruby>は、<ruby>鉄棒<rt>てつぼう</rt></ruby>でした。",
+   "zh": "最后一个项目是单杠。",
+   "en": "The last event was the horizontal bar.",
+   "t": [77.52, 81.89]
+  },
+  {
+   "ja": "<ruby>橋本<rt>はしもと</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>鉄棒<rt>てつぼう</rt></ruby>で14.866<ruby>点<rt>てん</rt></ruby>を<ruby>取<rt>と</rt></ruby>って、<ruby>優勝<rt>ゆうしょう</rt></ruby>が<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "桥本选手在单杠上拿到14.866分，冠军随之确定。",
+   "en": "Hashimoto scored 14.866 points on the horizontal bar, and the victory was decided.",
+   "t": [82.59, 91.47]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>が<ruby>世界選手権<rt>せかいせんしゅけん</rt></ruby>の<ruby>団体<rt>だんたい</rt></ruby>で<ruby>勝<rt>か</rt></ruby>つのは、2023<ruby>年<rt>ねん</rt></ruby>に<ruby>続<rt>つづ</rt></ruby>いて2<ruby>回<rt>かい</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>です。",
+   "zh": "日本在世锦赛团体项目中夺冠，继2023年之后已是连续第2次。",
+   "en": "This is the second World Championships team title in a row for Japan, following 2023.",
+   "t": [92.17, 101.94]
+  },
+  {
+   "ja": "2024<ruby>年<rt>ねん</rt></ruby>のパリオリンピックでも、<ruby>日本<rt>にほん</rt></ruby>は<ruby>団体<rt>だんたい</rt></ruby>で<ruby>金<rt>きん</rt></ruby>メダルを<ruby>取<rt>と</rt></ruby>っています。",
+   "zh": "在2024年巴黎奥运会上，日本也获得了团体金牌。",
+   "en": "Japan also won the team gold medal at the 2024 Paris Olympics.",
+   "t": [102.64, 111.37]
+  },
+  {
+   "ja": "3<ruby>位<rt>い</rt></ruby>までに<ruby>入<rt>はい</rt></ruby>ったチームは、2028<ruby>年<rt>ねん</rt></ruby>のロサンゼルスオリンピックに<ruby>出<rt>で</rt></ruby>ることができます。",
+   "zh": "进入前3名的队伍可以参加2028年洛杉矶奥运会。",
+   "en": "The teams that finish in the top three can compete in the 2028 Los Angeles Olympics.",
+   "t": [112.07, 121.96]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は、ロサンゼルスオリンピックに<ruby>出<rt>で</rt></ruby>ることが<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "日本已确定参加洛杉矶奥运会。",
+   "en": "Japan has secured a place at the Los Angeles Olympics.",
+   "t": [122.66, 129.07]
+  }
+ ]
+}

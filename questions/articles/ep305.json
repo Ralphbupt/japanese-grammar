@@ -1,0 +1,78 @@
+{
+ "id": "ep305",
+ "lv": "N5-N4",
+ "date": "2026-11-25",
+ "title": "北九州の「旦過市場」、火事から4年で新しい建物",
+ "zh": "北九州“旦过市场”火灾4年后新楼开业",
+ "en": "Kitakyushu's Tanga Market opens a new building four years after fires",
+ "words": [
+  ["歴史", "れきし", "历史", "history"],
+  ["台所", "だいどころ", "厨房", "kitchen"],
+  ["火事", "かじ", "火灾", "fire (a building on fire)"],
+  ["広がる", "ひろがる", "扩大；蔓延", "to spread; to widen"],
+  ["焼ける", "やける", "烧毁；被烧", "to burn; to be burned"],
+  ["気持ち", "きもち", "心情；感受", "feeling"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>福岡県<rt>ふくおかけん</rt></ruby><ruby>北九州市<rt>きたきゅうしゅうし</rt></ruby>にある「<ruby>旦過<rt>たんが</rt></ruby><ruby>市場<rt>いちば</rt></ruby>」は、100<ruby>年以上<rt>ねんいじょう</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>がある<ruby>市場<rt>いちば</rt></ruby>です。",
+   "zh": "福冈县北九州市的“旦过市场”是一个有100多年历史的市场。",
+   "en": "Tanga Market in Kitakyushu, Fukuoka Prefecture, is a market with more than 100 years of history.",
+   "t": [17.6, 27.18]
+  },
+  {
+   "ja": "<ruby>魚<rt>さかな</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>、<ruby>肉<rt>にく</rt></ruby>などの<ruby>店<rt>みせ</rt></ruby>がたくさんあって、「<ruby>北九州<rt>きたきゅうしゅう</rt></ruby>の<ruby>台所<rt>だいどころ</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれています。",
+   "zh": "这里有很多卖鱼、蔬菜、肉等的店，被称为“北九州的厨房”。",
+   "en": "It has many shops selling fish, vegetables, meat and more, and it is called \"Kitakyushu's kitchen.\"",
+   "t": [27.88, 37.79]
+  },
+  {
+   "ja": "でも、2022<ruby>年<rt>ねん</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>と8<ruby>月<rt>がつ</rt></ruby>に、<ruby>大<rt>おお</rt></ruby>きな<ruby>火事<rt>かじ</rt></ruby>が2<ruby>回<rt>かい</rt></ruby><ruby>起<rt>お</rt></ruby>きました。",
+   "zh": "但是，2022年4月和8月，这里发生了两次大火。",
+   "en": "But in April and August 2022, two big fires broke out.",
+   "t": [38.49, 47.49]
+  },
+  {
+   "ja": "<ruby>古<rt>ふる</rt></ruby>い<ruby>木<rt>き</rt></ruby>の<ruby>建物<rt>たてもの</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>くに<ruby>集<rt>あつ</rt></ruby>まっていたので、<ruby>火<rt>ひ</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がって、<ruby>合<rt>あ</rt></ruby>わせて87の<ruby>店<rt>みせ</rt></ruby>が<ruby>焼<rt>や</rt></ruby>けてしまいました。",
+   "zh": "因为老旧的木造建筑挤在一起，火势蔓延，一共烧毁了87家店。",
+   "en": "Because the old wooden buildings were packed close together, the fire spread, and a total of 87 shops burned down.",
+   "t": [48.19, 59.71]
+  },
+  {
+   "ja": "24<ruby>日<rt>にち</rt></ruby>、この<ruby>市場<rt>いちば</rt></ruby>に、4<ruby>階建<rt>かいだ</rt></ruby>ての<ruby>新<rt>あたら</rt></ruby>しい<ruby>建物<rt>たてもの</rt></ruby>「いちばん<ruby>館<rt>かん</rt></ruby>」ができました。",
+   "zh": "24日，这个市场里一栋4层的新楼“一番馆”建成开业了。",
+   "en": "On the 24th, a new four-story building, \"Ichibankan,\" opened at the market.",
+   "t": [60.41, 70.11]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>建物<rt>たてもの</rt></ruby>には、<ruby>火<rt>ひ</rt></ruby>を<ruby>消<rt>け</rt></ruby>すスプリンクラーや、<ruby>燃<rt>も</rt></ruby>えにくい<ruby>壁<rt>かべ</rt></ruby>があります。",
+   "zh": "新楼里装有灭火用的自动喷水装置和不易燃烧的墙壁。",
+   "en": "The new building has sprinklers to put out fires and walls that are hard to burn.",
+   "t": [70.81, 79.11]
+  },
+  {
+   "ja": "24<ruby>日<rt>にち</rt></ruby>に<ruby>開<rt>ひら</rt></ruby>いたのは1<ruby>階<rt>かい</rt></ruby>だけで、<ruby>食事<rt>しょくじ</rt></ruby>ができる<ruby>店<rt>みせ</rt></ruby>や<ruby>野菜<rt>やさい</rt></ruby>を<ruby>売<rt>う</rt></ruby>る<ruby>店<rt>みせ</rt></ruby>など、19の<ruby>店<rt>みせ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>りました。",
+   "zh": "24日开放的只有1楼，入驻了餐馆和蔬菜店等19家店。",
+   "en": "Only the first floor opened on the 24th, with 19 shops, including places to eat and shops selling vegetables.",
+   "t": [79.81, 91.5]
+  },
+  {
+   "ja": "そのうち16の<ruby>店<rt>みせ</rt></ruby>は、<ruby>火事<rt>かじ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>からこの<ruby>市場<rt>いちば</rt></ruby>にあった<ruby>店<rt>みせ</rt></ruby>です。",
+   "zh": "其中16家店是火灾之前就在这个市场里的店。",
+   "en": "16 of them are shops that were in this market before the fires.",
+   "t": [92.2, 99.95]
+  },
+  {
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>、<ruby>店<rt>みせ</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に、およそ300<ruby>人<rt>ひと</rt></ruby>が<ruby>並<rt>なら</rt></ruby>びました。",
+   "zh": "早上开门之前，大约有300人排队等候。",
+   "en": "In the morning, about 300 people lined up before the shops opened.",
+   "t": [100.65, 107.73]
+  },
+  {
+   "ja": "<ruby>火事<rt>かじ</rt></ruby>で<ruby>店<rt>みせ</rt></ruby>が<ruby>焼<rt>や</rt></ruby>けた<ruby>人<rt>ひと</rt></ruby>は、もう<ruby>一度<rt>いちど</rt></ruby><ruby>始<rt>はじ</rt></ruby>める<ruby>気持<rt>きも</rt></ruby>ちでがんばると<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "因火灾失去店铺的人说，会抱着重新出发的心情努力。",
+   "en": "A shop owner whose shop burned in the fire said they would work hard with the feeling of starting over.",
+   "t": [108.43, 116.78]
+  }
+ ]
+}

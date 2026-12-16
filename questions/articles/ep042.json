@@ -1,0 +1,112 @@
+{
+ "id": "ep042",
+ "lv": "N4-N3",
+ "date": "2026-07-01",
+ "title": "2025年の出生数が過去最少の67万人、出生率も過去最低の1.14に",
+ "zh": "2025年日本出生人数67万创新低 生育率降至1.14",
+ "en": "Japan's 2025 births hit record low 670,000, fertility rate 1.14",
+ "words": [
+  ["厚生労働省", "こうせいろうどうしょう", "厚生劳动省", "Ministry of Health, Labour and Welfare"],
+  ["発表する", "はっぴょうする", "公布；宣布", "to announce; to make public"],
+  ["生まれる", "うまれる", "出生；诞生", "to be born"],
+  ["赤ちゃん", "あかちゃん", "婴儿", "baby"],
+  ["減る", "へる", "减少", "to decrease; to go down"],
+  ["統計", "とうけい", "统计", "statistics"],
+  ["合計特殊出生率", "ごうけいとくしゅしゅっしょうりつ", "总和生育率", "total fertility rate"],
+  ["出生率", "しゅっしょうりつ", "出生率", "birth rate"],
+  ["過去最低", "かこさいてい", "历史最低", "record low; lowest ever"],
+  ["夫婦", "ふうふ", "夫妻；夫妇", "married couple"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["傾向", "けいこう", "倾向；趋势", "tendency; trend"],
+  ["下回る", "したまわる", "低于；不足", "to fall below; to be under"],
+  ["育てる", "そだてる", "养育；培养", "to raise; to bring up"],
+  ["専門家", "せんもんか", "专家", "expert; specialist"],
+  ["支援", "しえん", "支援；扶持", "support; aid"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>、2025<ruby>年<rt>ねん</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれた<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>数<rt>かず</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "厚生劳动省公布了去年、也就是2025年出生的婴儿数量。",
+   "en": "The Ministry of Health, Labour and Welfare announced the number of babies born last year, in 2025.",
+   "t": [19.12, 28.89]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれた<ruby>子<rt>こ</rt></ruby>どもは、67<ruby>万<rt>まん</rt></ruby>1236<ruby>人<rt>にん</rt></ruby>でした。",
+   "zh": "去年在日本出生的孩子是67万1236人。",
+   "en": "Last year, 671,236 children were born in Japan.",
+   "t": [29.59, 38.66]
+  },
+  {
+   "ja": "これは、<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>より1<ruby>万<rt>まん</rt></ruby>4937<ruby>人<rt>にん</rt></ruby><ruby>少<rt>すく</rt></ruby>なく、2.2パーセント<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "这比前一年少了1万4937人，减少了2.2%。",
+   "en": "This is 14,937 fewer than the previous year, a decrease of 2.2 percent.",
+   "t": [39.36, 50.09]
+  },
+  {
+   "ja": "1899<ruby>年<rt>ねん</rt></ruby>に<ruby>統計<rt>とうけい</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めてから、<ruby>一番<rt>いちばん</rt></ruby><ruby>少<rt>すく</rt></ruby>ない<ruby>数<rt>かず</rt></ruby>です。",
+   "zh": "这是自1899年开始统计以来最少的数字。",
+   "en": "It is the lowest number since statistics began in 1899.",
+   "t": [50.79, 59.14]
+  },
+  {
+   "ja": "<ruby>一人<rt>ひとり</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby>が<ruby>一生<rt>いっしょう</rt></ruby>に<ruby>産<rt>う</rt></ruby>む<ruby>子<rt>こ</rt></ruby>どもの<ruby>数<rt>かず</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>す「<ruby>合計<rt>ごうけい</rt></ruby><ruby>特殊<rt>とくしゅ</rt></ruby><ruby>出生率<rt>しゅっしょうりつ</rt></ruby>」は、1.14でした。",
+   "zh": "表示一名女性一生所生孩子数量的「总和生育率」为1.14。",
+   "en": "The \"total fertility rate,\" which shows the number of children a woman has in her lifetime, was 1.14.",
+   "t": [59.84, 70.62]
+  },
+  {
+   "ja": "これは、<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>の1.15より<ruby>下<rt>さ</rt></ruby>がって、<ruby>過去最低<rt>かこさいてい</rt></ruby>になりました。",
+   "zh": "这比前一年的1.15下降，创下历史最低。",
+   "en": "This fell from 1.15 the previous year and reached a record low.",
+   "t": [71.32, 79.67]
+  },
+  {
+   "ja": "<ruby>出生率<rt>しゅっしょうりつ</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がるのは、10<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けてです。",
+   "zh": "出生率下降已是连续第10年。",
+   "en": "The fertility rate has fallen for 10 years in a row.",
+   "t": [80.37, 86.06]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>結婚<rt>けっこん</rt></ruby>した<ruby>夫婦<rt>ふうふ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、48<ruby>万<rt>まん</rt></ruby>9119<ruby>組<rt>くみ</rt></ruby>で、0.8パーセント<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "另一方面，结婚的夫妻数为48万9119对，增加了0.8%。",
+   "en": "On the other hand, the number of married couples was 489,119, an increase of 0.8 percent.",
+   "t": [86.76, 99.12]
+  },
+  {
+   "ja": "<ruby>結婚<rt>けっこん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたのは、2<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けてです。",
+   "zh": "结婚数增加已是连续第2年。",
+   "en": "Marriages have increased for 2 years in a row.",
+   "t": [99.82, 104.9]
+  },
+  {
+   "ja": "<ruby>都道府県<rt>とどうふけん</rt></ruby>で<ruby>見<rt>み</rt></ruby>ると、<ruby>出生率<rt>しゅっしょうりつ</rt></ruby>には「<ruby>西高東低<rt>せいこうとうてい</rt></ruby>」の<ruby>傾向<rt>けいこう</rt></ruby>があります。",
+   "zh": "从各都道府县来看，出生率呈现「西高东低」的趋势。",
+   "en": "Looking at each prefecture, fertility rates show a \"high in the west, low in the east\" trend.",
+   "t": [105.6, 113.98]
+  },
+  {
+   "ja": "<ruby>東京都<rt>とうきょうと</rt></ruby>は0.96で、3<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて「1」を<ruby>下回<rt>したまわ</rt></ruby>りました。",
+   "zh": "东京都为0.96，连续3年低于「1」。",
+   "en": "Tokyo was 0.96, falling below 1 for 3 years in a row.",
+   "t": [114.68, 122.65]
+  },
+  {
+   "ja": "<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>いのは<ruby>沖縄県<rt>おきなわけん</rt></ruby>で、1.52でした。",
+   "zh": "最高的是冲绳县，为1.52。",
+   "en": "The highest was Okinawa Prefecture, at 1.52.",
+   "t": [123.35, 129.73]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>は、<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>が<ruby>結婚<rt>けっこん</rt></ruby>しやすく、<ruby>子<rt>こ</rt></ruby>どもを<ruby>育<rt>そだ</rt></ruby>てやすい<ruby>社会<rt>しゃかい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>だと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "专家表示，需要一个让年轻人容易结婚、容易养育孩子的社会。",
+   "en": "Experts say a society is needed where it is easier for young people to marry and raise children.",
+   "t": [130.43, 140.82]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、これからも<ruby>子育<rt>こそだ</rt></ruby>ての<ruby>支援<rt>しえん</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めたいとしています。",
+   "zh": "政府表示，今后也希望继续推进育儿支援。",
+   "en": "The government says it wants to continue promoting support for raising children.",
+   "t": [141.52, 148.51]
+  }
+ ]
+}

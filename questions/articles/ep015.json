@@ -1,0 +1,88 @@
+{
+ "id": "ep015",
+ "lv": "N4-N3",
+ "date": "2026-06-06",
+ "title": "奈良「飛鳥・藤原の宮都」世界遺産へ勧告",
+ "zh": "奈良“飞鸟·藤原宫都”获推荐列入世界遗产",
+ "en": "Nara's Asuka-Fujiwara capital sites recommended for World Heritage",
+ "words": [
+  ["世界遺産", "せかいいさん", "世界遗产", "World Heritage Site"],
+  ["登録", "とうろく", "登记、注册、列入（名录）", "registration; listing"],
+  ["宮殿", "きゅうでん", "宫殿", "palace"],
+  ["都", "みやこ", "都城、京城（古）", "capital (old/classical)"],
+  ["残る", "のこる", "留下、残存", "to remain; to be left"],
+  ["候補", "こうほ", "候选、候补", "candidate"],
+  ["決まる", "きまる", "（被）决定（自动词）", "to be decided; to be settled"],
+  ["地元", "じもと", "当地、本地", "local area; one's hometown"],
+  ["天皇", "てんのう", "天皇", "emperor (of Japan)"],
+  ["古墳", "こふん", "古坟、古墓", "ancient burial mound; kofun"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>奈良県<rt>ならけん</rt></ruby>の「<ruby>飛鳥<rt>あすか</rt></ruby>・<ruby>藤原<rt>ふじわら</rt></ruby>の<ruby>宮都<rt>きゅうと</rt></ruby>」が、<ruby>世界<rt>せかい</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>になりそうです。",
+   "zh": "奈良县的「飞鸟·藤原宫都」看来要成为世界遗产了。",
+   "en": "\"the Asuka-Fujiwara palace capitals\" in Nara Prefecture looks set to become a World Heritage site.",
+   "t": [26.32, 33.54]
+  },
+  {
+   "ja": "6<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>、ユネスコの<ruby>専門家<rt>せんもんか</rt></ruby>のグループが、<ruby>登録<rt>とうろく</rt></ruby>するように<ruby>勧<rt>すす</rt></ruby>めました。",
+   "zh": "6月6日，联合国教科文组织的专家小组建议将其列入名录。",
+   "en": "On June 6, a group of UNESCO experts recommended that it be registered.",
+   "t": [34.24, 42.4]
+  },
+  {
+   "ja": "<ruby>飛鳥<rt>あすか</rt></ruby>・<ruby>藤原<rt>ふじわら</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>の<ruby>奈良県<rt>ならけん</rt></ruby>にあります。",
+   "zh": "飞鸟·藤原位于现在的奈良县。",
+   "en": "Asuka-Fujiwara is located in present-day Nara Prefecture.",
+   "t": [43.1, 48.62]
+  },
+  {
+   "ja": "<ruby>橿原<rt>かしはら</rt></ruby><ruby>市<rt>し</rt></ruby>、<ruby>桜井<rt>さくらい</rt></ruby><ruby>市<rt>し</rt></ruby>、<ruby>明日香<rt>あすか</rt></ruby><ruby>村<rt>むら</rt></ruby>の<ruby>三<rt>みっ</rt></ruby>つの<ruby>場所<rt>ばしょ</rt></ruby>です。",
+   "zh": "是橿原市、樱井市、明日香村这三个地方。",
+   "en": "It covers three places: Kashihara City, Sakurai City, and Asuka Village.",
+   "t": [49.32, 55.56]
+  },
+  {
+   "ja": "6<ruby>世紀<rt>せいき</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりから8<ruby>世紀<rt>せいき</rt></ruby>の<ruby>初<rt>はじ</rt></ruby>めごろ、ここに<ruby>天皇<rt>てんのう</rt></ruby>の<ruby>宮殿<rt>きゅうでん</rt></ruby>がありました。",
+   "zh": "从6世纪末到8世纪初前后，这里曾有天皇的宫殿。",
+   "en": "From the end of the 6th century to around the beginning of the 8th century, the emperor's palaces were here.",
+   "t": [56.26, 64.33]
+  },
+  {
+   "ja": "<ruby>当時<rt>とうじ</rt></ruby>、ここは<ruby>日本<rt>にほん</rt></ruby>の<ruby>都<rt>みやこ</rt></ruby>でした。",
+   "zh": "当时，这里是日本的都城。",
+   "en": "At that time, this was Japan's capital.",
+   "t": [65.03, 69.42]
+  },
+  {
+   "ja": "<ruby>飛鳥<rt>あすか</rt></ruby><ruby>寺<rt>てら</rt></ruby>などの<ruby>古<rt>ふる</rt></ruby>いお<ruby>寺<rt>てら</rt></ruby>の<ruby>跡<rt>あと</rt></ruby>や、<ruby>高松<rt>たかまつ</rt></ruby><ruby>塚<rt>づか</rt></ruby><ruby>古墳<rt>こふん</rt></ruby>などの<ruby>古<rt>ふる</rt></ruby>いお<ruby>墓<rt>はか</rt></ruby>も<ruby>残<rt>のこ</rt></ruby>っています。",
+   "zh": "飞鸟寺等古老寺院的遗迹，以及高松塚古坟等古墓也都留存着。",
+   "en": "The remains of old temples such as Asuka-dera, and old tombs such as the Takamatsuzuka Tumulus, also survive.",
+   "t": [70.12, 78.95]
+  },
+  {
+   "ja": "<ruby>全部<rt>ぜんぶ</rt></ruby>で19の<ruby>資産<rt>しさん</rt></ruby>が、<ruby>世界<rt>せかい</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>の<ruby>候補<rt>こうほ</rt></ruby>です。",
+   "zh": "总共19处资产是世界遗产的候选。",
+   "en": "In total, 19 properties are candidates for World Heritage.",
+   "t": [79.65, 85.72]
+  },
+  {
+   "ja": "<ruby>正式<rt>せいしき</rt></ruby>な<ruby>登録<rt>とうろく</rt></ruby>は、7<ruby>月<rt>がつ</rt></ruby>に<ruby>韓国<rt>かんこく</rt></ruby>のプサンで<ruby>決<rt>き</rt></ruby>まる<ruby>見通<rt>みとお</rt></ruby>しです。",
+   "zh": "正式列入预计将于7月在韩国釜山决定。",
+   "en": "The official registration is expected to be decided in July in Busan, South Korea.",
+   "t": [86.42, 93.6]
+  },
+  {
+   "ja": "<ruby>登録<rt>とうろく</rt></ruby>されれば、<ruby>日本<rt>にほん</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby>で27<ruby>件<rt>けん</rt></ruby>になります。",
+   "zh": "如果列入名录，日本的世界遗产将共计27处。",
+   "en": "If it is registered, Japan will have a total of 27 World Heritage sites.",
+   "t": [94.3, 101.48]
+  },
+  {
+   "ja": "<ruby>地元<rt>じもと</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、「とてもうれしい」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "当地居民表示「非常高兴」。",
+   "en": "Local people say, \"We are very happy.\"",
+   "t": [102.18, 107.94]
+  }
+ ]
+}

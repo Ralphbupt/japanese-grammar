@@ -1,0 +1,82 @@
+{
+ "id": "ep141",
+ "lv": "N5-N4",
+ "date": "2026-08-26",
+ "title": "愛媛のとべ動物園でジャガーの双子の赤ちゃんを公開",
+ "zh": "爱媛砥部动物园公开美洲豹双胞胎宝宝",
+ "en": "Ehime's Tobe Zoo shows off twin baby jaguars",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["ジャガー", "じゃがー", "美洲豹", "jaguar"],
+  ["双子", "ふたご", "双胞胎", "twins"],
+  ["赤ちゃん", "あかちゃん", "婴儿；幼崽", "baby"],
+  ["生まれる", "うまれる", "出生", "to be born"],
+  ["仲間", "なかま", "同类；伙伴", "member of a group; kind"],
+  ["泳ぐ", "およぐ", "游泳", "to swim"],
+  ["上手", "じょうず", "擅长", "good at; skillful"],
+  ["模様", "もよう", "花纹；图案", "pattern; markings"],
+  ["黄色", "きいろ", "黄色", "yellow"],
+  ["黒", "くろ", "黑色", "black"],
+  ["公開", "こうかい", "公开；开放参观", "opening to the public"],
+  ["名前", "なまえ", "名字", "name"],
+  ["募集", "ぼしゅう", "征集；招募", "collecting (ideas); recruitment"],
+  ["投票", "とうひょう", "投票", "vote; voting"],
+  ["決まる", "きまる", "决定；定下来", "to be decided"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>四国<rt>しこく</rt></ruby>の<ruby>愛媛県<rt>えひめけん</rt></ruby>に、「とべ<ruby>動物園<rt>どうぶつえん</rt></ruby>」という<ruby>動物園<rt>どうぶつえん</rt></ruby>があります。",
+   "zh": "在四国的爱媛县，有一家叫「砥部动物园」的动物园。",
+   "en": "In Ehime Prefecture in Shikoku, there is a zoo called \"Tobe Zoo.\"",
+   "t": [19.38, 26.8]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の6<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>、この<ruby>動物園<rt>どうぶつえん</rt></ruby>で、ジャガーの<ruby>双子<rt>ふたご</rt></ruby>の<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれました。<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>と<ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby>です。",
+   "zh": "今年6月16日，这家动物园里出生了一对美洲豹双胞胎宝宝。是一个女孩和一个男孩。",
+   "en": "On June 16th this year, twin jaguar cubs were born at this zoo. They are a girl and a boy.",
+   "t": [27.5, 40.65]
+  },
+  {
+   "ja": "ジャガーは、<ruby>南<rt>みなみ</rt></ruby>アメリカにすむ、<ruby>大<rt>おお</rt></ruby>きいネコの<ruby>仲間<rt>なかま</rt></ruby>です。<ruby>泳<rt>およ</rt></ruby>ぐことが<ruby>上手<rt>じょうず</rt></ruby>です。",
+   "zh": "美洲豹是生活在南美洲的大型猫科动物。它很擅长游泳。",
+   "en": "Jaguars are large members of the cat family that live in South America. They are good swimmers.",
+   "t": [41.35, 51.6]
+  },
+  {
+   "ja": "<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>の<ruby>体<rt>からだ</rt></ruby>は、お<ruby>父<rt>とう</rt></ruby>さんと<ruby>同<rt>おな</rt></ruby>じ<ruby>黄色<rt>きいろ</rt></ruby>で、<ruby>黒<rt>くろ</rt></ruby>い<ruby>模様<rt>もよう</rt></ruby>があります。<ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby>の<ruby>体<rt>からだ</rt></ruby>は、お<ruby>母<rt>かあ</rt></ruby>さんと<ruby>同<rt>おな</rt></ruby>じ<ruby>黒<rt>くろ</rt></ruby>です。",
+   "zh": "女孩的身体和爸爸一样是黄色的，带有黑色花纹。男孩的身体和妈妈一样是黑色的。",
+   "en": "The girl's body is yellow with black markings, like her father's. The boy's body is black, like his mother's.",
+   "t": [52.3, 66.03]
+  },
+  {
+   "ja": "2<ruby>匹<rt>ひき</rt></ruby>は<ruby>元気<rt>げんき</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きくなりました。8<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>から、お<ruby>客<rt>きゃく</rt></ruby>さんに<ruby>公開<rt>こうかい</rt></ruby>されています。",
+   "zh": "两只宝宝健康地长大了。从8月25日起向游客公开展出。",
+   "en": "The two have grown up healthy. They have been on display to visitors since August 25th.",
+   "t": [66.73, 77.72]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは、<ruby>外<rt>そと</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>い<ruby>場所<rt>ばしょ</rt></ruby>で、<ruby>元気<rt>げんき</rt></ruby>に<ruby>走<rt>はし</rt></ruby>ったり、<ruby>遊<rt>あそ</rt></ruby>んだりしています。",
+   "zh": "宝宝们在外面宽敞的场地里，精神十足地跑来跑去、玩耍嬉戏。",
+   "en": "The cubs are running around and playing energetically in a large outdoor area.",
+   "t": [78.42, 86.82]
+  },
+  {
+   "ja": "2<ruby>匹<rt>ひき</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は、まだありません。<ruby>動物園<rt>どうぶつえん</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>まで、<ruby>名前<rt>なまえ</rt></ruby>を<ruby>募集<rt>ぼしゅう</rt></ruby>しています。",
+   "zh": "两只宝宝还没有名字。动物园在9月6日之前征集名字。",
+   "en": "The two do not have names yet. The zoo is accepting name suggestions until September 6th.",
+   "t": [87.52, 98.97]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby>に、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>投票<rt>とうひょう</rt></ruby>で<ruby>決<rt>き</rt></ruby>まります。",
+   "zh": "名字将在9月由游客投票决定。",
+   "en": "The names will be decided in September by a visitor vote.",
+   "t": [99.67, 106.22]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、「かわいい<ruby>双子<rt>ふたご</rt></ruby>に、ぜひ<ruby>会<rt>あ</rt></ruby>いに<ruby>来<rt>き</rt></ruby>てください」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "动物园表示：「请一定来看看这对可爱的双胞胎。」",
+   "en": "The zoo said, \"Please come and see the cute twins.\"",
+   "t": [106.92, 115.56]
+  }
+ ]
+}

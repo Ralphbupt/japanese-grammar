@@ -1,0 +1,76 @@
+{
+ "id": "ep031",
+ "lv": "N5-N4",
+ "date": "2026-06-22",
+ "title": "ベルギーの国王夫妻が来日、皇居で晩餐会",
+ "zh": "比利时国王夫妇访日 皇宫举行晚宴",
+ "en": "Belgium's king and queen visit Japan for palace banquet",
+ "words": [
+  ["国王", "こくおう", "国王", "king"],
+  ["王妃", "おうひ", "王后", "queen (king's wife)"],
+  ["天皇", "てんのう", "（日本）天皇", "Emperor (of Japan)"],
+  ["迎える", "むかえる", "迎接", "to welcome; greet; receive"],
+  ["特別", "とくべつ", "特别", "special"],
+  ["集まる", "あつまる", "聚集", "to gather; come together"],
+  ["友好", "ゆうこう", "友好", "friendship (between nations)"],
+  ["関係", "かんけい", "关系", "relationship; relations"],
+  ["付き合う", "つきあう", "交往、来往", "to associate with; keep company"],
+  ["予定", "よてい", "计划、预定", "plan; schedule"]
+ ],
+ "s": [
+  {
+   "ja": "ベルギーの<ruby>国王<rt>こくおう</rt></ruby>と<ruby>王妃<rt>おうひ</rt></ruby>が、<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>ています。",
+   "zh": "比利时的国王和王后正在访问日本。",
+   "en": "The King and Queen of Belgium are visiting Japan.",
+   "t": [19.7, 25.12]
+  },
+  {
+   "ja": "<ruby>天皇陛下<rt>てんのうへいか</rt></ruby>と<ruby>皇后<rt>こうごう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>が、<ruby>二人<rt>ふたり</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えました。",
+   "zh": "天皇陛下和皇后陛下迎接了两位。",
+   "en": "The Emperor and Empress welcomed the two.",
+   "t": [25.82, 31.46]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>には、<ruby>皇居<rt>こうきょ</rt></ruby>で<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>晩餐会<rt>ばんさんかい</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "晚上，在皇居举行了特别的晚宴。",
+   "en": "In the evening, a special state banquet was held at the Imperial Palace.",
+   "t": [32.16, 38.3]
+  },
+  {
+   "ja": "<ruby>晩餐会<rt>ばんさんかい</rt></ruby>には、<ruby>国王<rt>こくおう</rt></ruby>の<ruby>家族<rt>かぞく</rt></ruby>や、たくさんの<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>客<rt>きゃく</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "晚宴上，国王的家人以及众多贵宾齐聚一堂。",
+   "en": "The king's family and many important guests gathered at the banquet.",
+   "t": [39, 47.16]
+  },
+  {
+   "ja": "<ruby>天皇陛下<rt>てんのうへいか</rt></ruby>は、「<ruby>両国<rt>りょうごく</rt></ruby>の<ruby>友好<rt>ゆうこう</rt></ruby>が、これからも<ruby>続<rt>つづ</rt></ruby>くことを<ruby>願<rt>ねが</rt></ruby>っています」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "天皇陛下说：「希望两国的友好今后也能延续下去。」",
+   "en": "The Emperor said, \"I hope that the friendship between our two countries will continue in the future.\"",
+   "t": [47.86, 57.1]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>とベルギーは、<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>仲<rt>なか</rt></ruby>の<ruby>良<rt>よ</rt></ruby>い<ruby>関係<rt>かんけい</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けてきました。",
+   "zh": "日本和比利时长期保持着良好的关系。",
+   "en": "Japan and Belgium have maintained good relations for a long time.",
+   "t": [57.8, 65.1]
+  },
+  {
+   "ja": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>国<rt>くに</rt></ruby>は、これまで150<ruby>年以上<rt>ねんいじょう</rt></ruby>、<ruby>付<rt>つ</rt></ruby>き<ruby>合<rt>あ</rt></ruby>ってきました。",
+   "zh": "两国至今已交往了150年以上。",
+   "en": "The two countries have had relations for more than 150 years.",
+   "t": [65.8, 72.93]
+  },
+  {
+   "ja": "<ruby>国王<rt>こくおう</rt></ruby>たちは、これから<ruby>日本<rt>にほん</rt></ruby>のいろいろな<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "国王一行接下来预定到访日本各地。",
+   "en": "The king and his party plan to visit various places in Japan.",
+   "t": [73.63, 80.73]
+  },
+  {
+   "ja": "<ruby>二<rt>ふた</rt></ruby>つの<ruby>国<rt>くに</rt></ruby>の<ruby>友好<rt>ゆうこう</rt></ruby>が、もっと<ruby>深<rt>ふか</rt></ruby>くなることが<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "人们期待两国的友好关系更加深厚。",
+   "en": "It is hoped that the friendship between the two countries will grow even deeper.",
+   "t": [81.43, 88.27]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "ep345",
+ "lv": "N5-N4",
+ "date": "2026-12-15",
+ "title": "今年の漢字は「嵐」、2番目は「高」",
+ "zh": "2026年度汉字是“岚”，第二名是“高”",
+ "en": "Japan's kanji of the year for 2026 is \"storm\"",
+ "words": [
+  ["表す", "あらわす", "表示；表达", "to express; to show"],
+  ["筆", "ふで", "毛笔", "(writing) brush"],
+  ["投票", "とうひょう", "投票", "vote; voting"],
+  ["理由", "りゆう", "理由；原因", "reason"],
+  ["被害", "ひがい", "受害；损失", "damage; harm"],
+  ["値段", "ねだん", "价格", "price"],
+  ["足りない", "たりない", "不够；不足", "not enough; short of"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>1<ruby>年<rt>ねん</rt></ruby>を<ruby>漢字<rt>かんじ</rt></ruby>1つで<ruby>表<rt>あらわ</rt></ruby>す「<ruby>今年<rt>ことし</rt></ruby>の<ruby>漢字<rt>かんじ</rt></ruby>」が、<ruby>14日<rt>じゅうよっか</rt></ruby>、<ruby>京都<rt>きょうと</rt></ruby>の<ruby>清水寺<rt>きよみずでら</rt></ruby>で<ruby>発表<rt>はっぴょう</rt></ruby>されました。",
+   "zh": "用一个汉字来表示这一年的“年度汉字”，于14日在京都清水寺公布。",
+   "en": "The \"Kanji of the Year,\" which sums up the year in a single kanji, was announced on the 14th at Kiyomizu-dera temple in Kyoto.",
+   "t": [15.56, 27.37]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>漢字<rt>かんじ</rt></ruby>は、「あらし」と<ruby>読<rt>よ</rt></ruby>む「<ruby>嵐<rt>あらし</rt></ruby>」です。",
+   "zh": "今年的汉字是读作“あらし”的“岚”（暴风雨）。",
+   "en": "This year's kanji is 嵐, read \"arashi,\" meaning storm.",
+   "t": [28.07, 33.71]
+  },
+  {
+   "ja": "<ruby>清水寺<rt>きよみずでら</rt></ruby>のお<ruby>坊<rt>ぼう</rt></ruby>さんが、<ruby>大<rt>おお</rt></ruby>きな<ruby>紙<rt>かみ</rt></ruby>に<ruby>筆<rt>ふで</rt></ruby>で「<ruby>嵐<rt>あらし</rt></ruby>」と<ruby>書<rt>か</rt></ruby>きました。",
+   "zh": "清水寺的住持在一张大纸上用毛笔写下了“岚”字。",
+   "en": "A Buddhist priest at Kiyomizu-dera wrote 嵐 with a brush on a large sheet of paper.",
+   "t": [34.41, 42.12]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>漢字<rt>かんじ</rt></ruby>は<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>の<ruby>投票<rt>とうひょう</rt></ruby>で<ruby>選<rt>えら</rt></ruby>ばれ、<ruby>今年<rt>ことし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>22<ruby>万<rt>まん</rt></ruby><ruby>票<rt>ひょう</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "年度汉字由全国民众投票选出，今年共收到约22万票。",
+   "en": "The Kanji of the Year is chosen by votes from people all over Japan, and this year about 220,000 votes came in.",
+   "t": [42.82, 52.78]
+  },
+  {
+   "ja": "<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>かったのは「<ruby>嵐<rt>あらし</rt></ruby>」で、<ruby>約<rt>やく</rt></ruby>4<ruby>万<rt>まん</rt></ruby>5000<ruby>票<rt>ひょう</rt></ruby>でした。",
+   "zh": "得票最多的是“岚”，约4万5000票。",
+   "en": "The most votes went to 嵐, with about 45,000.",
+   "t": [53.48, 60.77]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つは、<ruby>人気<rt>にんき</rt></ruby>のアイドルグループ「<ruby>嵐<rt>あらし</rt></ruby>」が、<ruby>今年<rt>ことし</rt></ruby>、<ruby>活動<rt>かつどう</rt></ruby>を<ruby>終<rt>お</rt></ruby>えたことです。",
+   "zh": "原因之一是人气偶像组合“岚”今年结束了活动。",
+   "en": "One reason is that the popular idol group Arashi ended its activities this year.",
+   "t": [61.47, 71.34]
+  },
+  {
+   "ja": "また、<ruby>各地<rt>かくち</rt></ruby>で<ruby>台風<rt>たいふう</rt></ruby>や<ruby>大雨<rt>おおあめ</rt></ruby>の<ruby>被害<rt>ひがい</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いたことも、<ruby>理由<rt>りゆう</rt></ruby>になりました。",
+   "zh": "另外，各地接连遭受台风和暴雨灾害，也是原因之一。",
+   "en": "Another reason was the damage from typhoons and heavy rain in many places, one after another.",
+   "t": [72.04, 80.53]
+  },
+  {
+   "ja": "2<ruby>番目<rt>ばんめ</rt></ruby>は「<ruby>高<rt>たか</rt></ruby>い」の「<ruby>高<rt>こう</rt></ruby>」で、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や<ruby>電気<rt>でんき</rt></ruby>、ガスの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がったことなどが<ruby>理由<rt>りゆう</rt></ruby>です。",
+   "zh": "第二名是“高”，原因包括食品、电费和燃气费等价格上涨。",
+   "en": "Second place went to 高, as in \"high,\" because the prices of food, electricity and gas went up, among other reasons.",
+   "t": [81.23, 91.26]
+  },
+  {
+   "ja": "3<ruby>番目<rt>ばんめ</rt></ruby>は「<ruby>雨<rt>あめ</rt></ruby>」でした。<ruby>大雨<rt>おおあめ</rt></ruby>の<ruby>所<rt>ところ</rt></ruby>もあれば、<ruby>雨<rt>あめ</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なくて<ruby>水<rt>みず</rt></ruby>が<ruby>足<rt>た</rt></ruby>りない<ruby>所<rt>ところ</rt></ruby>もありました。",
+   "zh": "第三名是“雨”。有的地方下了暴雨，也有的地方雨水少、缺水。",
+   "en": "Third place went to 雨, rain. Some places had heavy rain, while others had so little rain that water ran short.",
+   "t": [91.96, 103.48]
+  },
+  {
+   "ja": "「<ruby>今年<rt>ことし</rt></ruby>の<ruby>漢字<rt>かんじ</rt></ruby>」は1995<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まって、<ruby>毎年<rt>まいとし</rt></ruby>この<ruby>時期<rt>じき</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>されています。",
+   "zh": "“年度汉字”始于1995年，每年都在这个时候公布。",
+   "en": "The Kanji of the Year began in 1995 and is announced at this time every year.",
+   "t": [104.18, 114.14]
+  }
+ ]
+}

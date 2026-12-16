@@ -1,0 +1,80 @@
+{
+ "id": "ep287",
+ "lv": "N5-N4",
+ "date": "2026-11-16",
+ "title": "11月15日は七五三、神社で子どもの成長を祝う",
+ "zh": "七五三节，日本各地神社挤满祈愿孩子成长的家庭",
+ "en": "Families visit shrines across Japan for Seven-Five-Three",
+ "words": [
+  ["お祝い", "おいわい", "庆祝，祝贺", "celebration; お祝いする = to celebrate"],
+  ["にぎわう", "にぎわう", "热闹，人多", "to be lively; to be crowded"],
+  ["着物", "きもの", "和服", "kimono; traditional Japanese clothing"],
+  ["お参り", "おまいり", "参拜", "visiting a shrine or temple to pray"],
+  ["育つ", "そだつ", "成长，长大", "to grow up"],
+  ["笑顔", "えがお", "笑脸，笑容", "smiling face; smile"],
+  ["大変", "たいへん", "辛苦，不容易", "hard; tough"],
+  ["将来", "しょうらい", "将来", "future"]
+ ],
+ "s": [
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>は「<ruby>七五三<rt>しちごさん</rt></ruby>」の<ruby>日<rt>ひ</rt></ruby>でした。",
+   "zh": "11月15日是“七五三”节。",
+   "en": "November 15th was the day of Seven-Five-Three.",
+   "t": [15.71, 21.37]
+  },
+  {
+   "ja": "<ruby>七五三<rt>しちごさん</rt></ruby>は、3<ruby>歳<rt>さい</rt></ruby>、5<ruby>歳<rt>さい</rt></ruby>、7<ruby>歳<rt>さい</rt></ruby>の<ruby>子<rt>こ</rt></ruby>どもが、<ruby>元気<rt>げんき</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きくなったことをお<ruby>祝<rt>いわ</rt></ruby>いする<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "七五三是庆祝3岁、5岁、7岁的孩子健康长大的日子。",
+   "en": "Seven-Five-Three is a day to celebrate 3-, 5- and 7-year-old children growing up healthy.",
+   "t": [22.07, 33.28]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>各地<rt>かくち</rt></ruby>の<ruby>神社<rt>じんじゃ</rt></ruby>は、たくさんの<ruby>家族<rt>かぞく</rt></ruby>でにぎわいました。",
+   "zh": "这一天，日本各地的神社挤满了许多家庭，十分热闹。",
+   "en": "On this day, shrines around Japan were busy with many families.",
+   "t": [33.98, 41.68]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どもたちは、きれいな<ruby>着物<rt>きもの</rt></ruby>を<ruby>着<rt>き</rt></ruby>て、<ruby>神社<rt>じんじゃ</rt></ruby>にお<ruby>参<rt>まい</rt></ruby>りしました。",
+   "zh": "孩子们穿着漂亮的和服去神社参拜。",
+   "en": "The children put on beautiful kimonos and visited the shrines to pray.",
+   "t": [42.38, 49.58]
+  },
+  {
+   "ja": "<ruby>家族<rt>かぞく</rt></ruby>は、<ruby>子<rt>こ</rt></ruby>どもがこれからも<ruby>元気<rt>げんき</rt></ruby>に<ruby>育<rt>そだ</rt></ruby>つように、お<ruby>願<rt>ねが</rt></ruby>いしました。",
+   "zh": "家人祈求孩子今后也能健康成长。",
+   "en": "The families prayed that their children would keep growing up healthy.",
+   "t": [50.28, 57.92]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どもたちは、「<ruby>千歳<rt>ちとせ</rt></ruby>あめ」という、<ruby>細<rt>ほそ</rt></ruby>くて<ruby>長<rt>なが</rt></ruby>いあめをもらいました。",
+   "zh": "孩子们得到了一种叫“千岁糖”的细长糖果。",
+   "en": "The children received a thin, long candy called chitose-ame.",
+   "t": [58.62, 66.18]
+  },
+  {
+   "ja": "<ruby>鹿児島<rt>かごしま</rt></ruby><ruby>市<rt>し</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れて、<ruby>家族<rt>かぞく</rt></ruby>は<ruby>笑顔<rt>えがお</rt></ruby>で<ruby>写真<rt>しゃしん</rt></ruby>をとっていました。",
+   "zh": "鹿儿岛市天气晴朗，家人们面带笑容拍照。",
+   "en": "In Kagoshima City it was sunny, and families smiled as they took photos.",
+   "t": [66.88, 73.69]
+  },
+  {
+   "ja": "<ruby>山形市<rt>やまがたし</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>でしたが、<ruby>神社<rt>じんじゃ</rt></ruby>には<ruby>1日<rt>いちにち</rt></ruby>に<ruby>約<rt>やく</rt></ruby>50の<ruby>家族<rt>かぞく</rt></ruby>が<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "山形市虽然下雨，但一天里约有50个家庭来到神社。",
+   "en": "In Yamagata City it rained, but about 50 families came to the shrine in one day.",
+   "t": [74.39, 82.84]
+  },
+  {
+   "ja": "<ruby>着物<rt>きもの</rt></ruby>とぞうりで<ruby>歩<rt>ある</rt></ruby>くのが、<ruby>少<rt>すこ</rt></ruby>し<ruby>大変<rt>たいへん</rt></ruby>な<ruby>子<rt>こ</rt></ruby>どももいました。",
+   "zh": "也有孩子穿着和服和草履走路有点吃力。",
+   "en": "For some children, walking in a kimono and sandals was a little hard.",
+   "t": [83.54, 90.26]
+  },
+  {
+   "ja": "<ruby>将来<rt>しょうらい</rt></ruby>の<ruby>夢<rt>ゆめ</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くと、「ケーキを<ruby>作<rt>つく</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>になりたい」と<ruby>答<rt>こた</rt></ruby>えた<ruby>子<rt>こ</rt></ruby>どももいました。",
+   "zh": "问到将来的梦想时，也有孩子回答“想成为做蛋糕的人”。",
+   "en": "When asked about their dreams for the future, one child answered, \"I want to be someone who makes cakes.\"",
+   "t": [90.96, 99.6]
+  }
+ ]
+}

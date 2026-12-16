@@ -1,0 +1,87 @@
+{
+ "id": "ep281",
+ "lv": "N5-N4",
+ "date": "2026-11-13",
+ "title": "旭山動物園で冬の営業が始まる",
+ "zh": "旭山动物园开始冬季营业",
+ "en": "Asahiyama Zoo opens for the winter season",
+ "words": [
+  ["営業", "えいぎょう", "营业", "business; being open (for business)"],
+  ["寒さ", "さむさ", "寒冷，冷", "cold; coldness"],
+  ["観光客", "かんこうきゃく", "游客", "tourist"],
+  ["続く", "つづく", "持续，继续", "to continue"],
+  ["積もる", "つもる", "堆积，积（雪）", "to pile up (snow etc.)"],
+  ["運動", "うんどう", "运动", "exercise"],
+  ["足りない", "たりない", "不够，不足", "not enough"],
+  ["坂", "さか", "坡，坡道", "slope; hill"],
+  ["すべりやすい", "すべりやすい", "容易滑，滑", "slippery; easy to slip on"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>旭川市<rt>あさひかわし</rt></ruby>の<ruby>旭山<rt>あさひやま</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>で、11<ruby>日<rt>にち</rt></ruby>から<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>営業<rt>えいぎょう</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "北海道旭川市的旭山动物园从11日起开始了冬季营业。",
+   "en": "Winter opening began on the 11th at Asahiyama Zoo in Asahikawa, Hokkaido.",
+   "t": [13.26, 23.39]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>、<ruby>旭川市<rt>あさひかわし</rt></ruby>は<ruby>今<rt>こん</rt></ruby>シーズンいちばんの<ruby>寒<rt>さむ</rt></ruby>さになりました。",
+   "zh": "这一天，旭川市迎来了本季最冷的天气。",
+   "en": "That day, Asahikawa had its coldest weather of the season so far.",
+   "t": [24.09, 31.14]
+  },
+  {
+   "ja": "それでも、<ruby>朝<rt>あさ</rt></ruby>からたくさんの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "尽管如此，从早上起就有很多游客来到动物园。",
+   "en": "Even so, many tourists came to the zoo from the morning.",
+   "t": [31.84, 39.16]
+  },
+  {
+   "ja": "<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>は、<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時半<rt>じはん</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby>3<ruby>時半<rt>じはん</rt></ruby>まで<ruby>開<rt>ひら</rt></ruby>いています。",
+   "zh": "冬季的动物园从上午10点半开放到下午3点半。",
+   "en": "In winter, the zoo is open from 10:30 a.m. to 3:30 p.m.",
+   "t": [39.86, 48]
+  },
+  {
+   "ja": "<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>営業<rt>えいぎょう</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "冬季营业将持续到明年4月7日。",
+   "en": "The winter season continues until April 7 next year.",
+   "t": [48.7, 54.99]
+  },
+  {
+   "ja": "<ruby>冬<rt>ふゆ</rt></ruby>には、「ペンギンの<ruby>散歩<rt>さんぽ</rt></ruby>」があります。",
+   "zh": "冬天有“企鹅散步”活动。",
+   "en": "In winter, there is the \"penguin walk.\"",
+   "t": [55.69, 60.75]
+  },
+  {
+   "ja": "ペンギンの<ruby>散歩<rt>さんぽ</rt></ruby>は、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つ</rt></ruby>もる12<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろから<ruby>始<rt>はじ</rt></ruby>まる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "企鹅散步预计从积雪的12月底左右开始。",
+   "en": "The penguin walk is planned to start around the end of December, when snow piles up.",
+   "t": [61.45, 69.9]
+  },
+  {
+   "ja": "<ruby>散歩<rt>さんぽ</rt></ruby>は<ruby>1日<rt>いちにち</rt></ruby>に2<ruby>回<rt>かい</rt></ruby>、<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時<rt>じ</rt></ruby>と<ruby>午後<rt>ごご</rt></ruby>2<ruby>時半<rt>じはん</rt></ruby>です。",
+   "zh": "散步每天两次，分别在上午11点和下午2点半。",
+   "en": "The walk takes place twice a day, at 11 a.m. and 2:30 p.m.",
+   "t": [70.6, 77.54]
+  },
+  {
+   "ja": "ペンギンたちは、<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>運動<rt>うんどう</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくならないように、およそ500メートル<ruby>歩<rt>ある</rt></ruby>きます。",
+   "zh": "为了冬天不缺乏运动，企鹅们会走大约500米。",
+   "en": "The penguins walk about 500 meters so they don't get too little exercise in winter.",
+   "t": [78.24, 87.67]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>は<ruby>坂<rt>さか</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて、<ruby>雪<rt>ゆき</rt></ruby>ですべりやすいです。",
+   "zh": "动物园里坡道很多，下雪后很容易滑。",
+   "en": "There are many slopes inside the zoo, and they get slippery with snow.",
+   "t": [88.37, 95.33]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、「すべりにくい<ruby>靴<rt>くつ</rt></ruby>で<ruby>来<rt>き</rt></ruby>てください」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "动物园表示：“请穿不易打滑的鞋子来。”",
+   "en": "The zoo says, \"Please come in shoes that don't slip easily.\"",
+   "t": [96.03, 103.35]
+  }
+ ]
+}

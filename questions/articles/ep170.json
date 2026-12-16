@@ -1,0 +1,109 @@
+{
+ "id": "ep170",
+ "lv": "N4-N3",
+ "date": "2026-09-18",
+ "title": "高市首相が内閣改造、第2次改造内閣が発足",
+ "zh": "高市首相改组内阁 第2次改组内阁成立",
+ "en": "PM Takaichi reshuffles cabinet, launching 2nd reshuffled lineup",
+ "words": [
+  ["内閣改造", "ないかくかいぞう", "内阁改组", "cabinet reshuffle"],
+  ["発足", "ほっそく", "成立；启动", "launch; inauguration (of an organization)"],
+  ["留任", "りゅうにん", "留任", "staying on in one's post"],
+  ["顔ぶれ", "かおぶれ", "阵容；成员", "lineup; members of a group"],
+  ["起用", "きよう", "起用；任用", "appointing someone to a role"],
+  ["初入閣", "はつにゅうかく", "首次入阁", "joining the cabinet for the first time"],
+  ["記者会見", "きしゃかいけん", "记者会", "press conference"],
+  ["強調", "きょうちょう", "强调", "emphasis; stressing a point"],
+  ["人選", "じんせん", "人选；选人", "selection of people (for posts)"],
+  ["実行力", "じっこうりょく", "执行力", "ability to get things done"],
+  ["課題", "かだい", "课题；难题", "challenge; issue to solve"],
+  ["物価高", "ぶっかだか", "物价高涨", "high prices; rising cost of living"],
+  ["始動", "しどう", "启动", "starting up; getting into motion"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>高市<rt>たかいち</rt></ruby><ruby>早苗<rt>さなえ</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby>17<ruby>日<rt>にち</rt></ruby>、<ruby>内閣<rt>ないかく</rt></ruby><ruby>改造<rt>かいぞう</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>い、<ruby>第<rt>だい</rt></ruby>2<ruby>次<rt>じ</rt></ruby><ruby>高市<rt>たかいち</rt></ruby><ruby>改造<rt>かいぞう</rt></ruby><ruby>内閣<rt>ないかく</rt></ruby>が<ruby>発足<rt>ほっそく</rt></ruby>しました。",
+   "zh": "高市早苗首相于9月17日进行内阁改组，第二次高市改组内阁正式成立。",
+   "en": "On September 17th, Prime Minister Sanae Takaichi reshuffled her cabinet, and the second Takaichi reshuffled cabinet was launched.",
+   "t": [20.58, 33.09]
+  },
+  {
+   "ja": "<ruby>内閣<rt>ないかく</rt></ruby><ruby>改造<rt>かいぞう</rt></ruby>とは、<ruby>首相<rt>しゅしょう</rt></ruby>が<ruby>大臣<rt>だいじん</rt></ruby>を<ruby>入<rt>い</rt></ruby>れかえて、<ruby>内閣<rt>ないかく</rt></ruby>を<ruby>新<rt>あたら</rt></ruby>しくすることです。",
+   "zh": "内阁改组是指首相更换大臣，使内阁焕然一新。",
+   "en": "A cabinet reshuffle is when the prime minister replaces ministers and renews the cabinet.",
+   "t": [33.79, 43.05]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>改造<rt>かいぞう</rt></ruby>では、<ruby>政権<rt>せいけん</rt></ruby>の<ruby>中心<rt>ちゅうしん</rt></ruby>となる<ruby>大臣<rt>だいじん</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くが<ruby>留任<rt>りゅうにん</rt></ruby>しました。",
+   "zh": "在这次改组中，政权核心的多位大臣留任。",
+   "en": "In this reshuffle, many of the ministers at the core of the administration stayed on.",
+   "t": [43.75, 52.27]
+  },
+  {
+   "ja": "<ruby>木原<rt>きはら</rt></ruby><ruby>官房<rt>かんぼう</rt></ruby><ruby>長官<rt>ちょうかん</rt></ruby>や<ruby>片山<rt>かたやま</rt></ruby><ruby>財務<rt>ざいむ</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>、<ruby>茂木<rt>もてぎ</rt></ruby><ruby>外務大臣<rt>がいむだいじん</rt></ruby>、<ruby>小泉<rt>こいずみ</rt></ruby><ruby>防衛大臣<rt>ぼうえいだいじん</rt></ruby>などが、そのまま<ruby>仕事<rt>しごと</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けます。",
+   "zh": "木原官房长官、片山财务大臣、茂木外务大臣、小泉防卫大臣等人将继续留任原职。",
+   "en": "Chief Cabinet Secretary Kihara, Finance Minister Katayama, Foreign Minister Motegi, Defense Minister Koizumi, and others will continue in their posts.",
+   "t": [52.97, 66.08]
+  },
+  {
+   "ja": "<ruby>経済<rt>けいざい</rt></ruby><ruby>安全<rt>あんぜん</rt></ruby><ruby>保障<rt>ほしょう</rt></ruby><ruby>担当<rt>たんとう</rt></ruby>の<ruby>小野田<rt>おのだ</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>や、<ruby>赤澤<rt>あかざわ</rt></ruby><ruby>経済<rt>けいざい</rt></ruby><ruby>産業<rt>さんぎょう</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>も<ruby>留任<rt>りゅうにん</rt></ruby>しました。",
+   "zh": "负责经济安全保障的小野田大臣和赤泽经济产业大臣也留任了。",
+   "en": "Economic Security Minister Onoda and Economy, Trade and Industry Minister Akazawa also stayed on.",
+   "t": [66.78, 76.66]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>新<rt>あたら</rt></ruby>しい<ruby>顔<rt>かお</rt></ruby>ぶれも<ruby>加<rt>くわ</rt></ruby>わりました。",
+   "zh": "另一方面，也有新面孔加入。",
+   "en": "On the other hand, new faces have also joined.",
+   "t": [77.36, 82.96]
+  },
+  {
+   "ja": "<ruby>復興<rt>ふっこう</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>には、<ruby>元<rt>もと</rt></ruby><ruby>環境<rt>かんきょう</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>の<ruby>細野<rt>ほその</rt></ruby><ruby>豪志<rt>ごうし</rt></ruby><ruby>氏<rt>し</rt></ruby>が<ruby>起用<rt>きよう</rt></ruby>されました。",
+   "zh": "前环境大臣细野豪志被起用为复兴大臣。",
+   "en": "Former Environment Minister Goshi Hosono was appointed Reconstruction Minister.",
+   "t": [83.66, 91.7]
+  },
+  {
+   "ja": "また、<ruby>今回<rt>こんかい</rt></ruby><ruby>初<rt>はじ</rt></ruby>めて<ruby>大臣<rt>だいじん</rt></ruby>になる、「<ruby>初入閣<rt>はつにゅうかく</rt></ruby>」の<ruby>議員<rt>ぎいん</rt></ruby>もいます。",
+   "zh": "另外，还有这次首次担任大臣、即“首次入阁”的议员。",
+   "en": "There are also lawmakers who are becoming ministers for the first time this time, which is called \"first entry into the cabinet.\"",
+   "t": [92.4, 100.15]
+  },
+  {
+   "ja": "<ruby>高市<rt>たかいち</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は、17<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>記者会見<rt>きしゃかいけん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>きました。",
+   "zh": "高市首相于17日晚上召开了记者会。",
+   "en": "Prime Minister Takaichi held a press conference on the evening of the 17th.",
+   "t": [100.85, 108.5]
+  },
+  {
+   "ja": "<ruby>首相<rt>しゅしょう</rt></ruby>は、「<ruby>強<rt>つよ</rt></ruby>い<ruby>経済<rt>けいざい</rt></ruby>」の<ruby>実現<rt>じつげん</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて、<ruby>政策<rt>せいさく</rt></ruby>を<ruby>加速<rt>かそく</rt></ruby>させたいと<ruby>強調<rt>きょうちょう</rt></ruby>しました。",
+   "zh": "首相强调，要朝着实现“强大经济”的目标加快推进政策。",
+   "en": "The prime minister emphasized that she wants to accelerate policies toward achieving a \"strong economy.\"",
+   "t": [109.2, 118.8]
+  },
+  {
+   "ja": "<ruby>大臣<rt>だいじん</rt></ruby>の<ruby>人選<rt>じんせん</rt></ruby>については、「<ruby>政策<rt>せいさく</rt></ruby>の<ruby>実行力<rt>じっこうりょく</rt></ruby>を<ruby>重視<rt>じゅうし</rt></ruby>した」と<ruby>説明<rt>せつめい</rt></ruby>しました。",
+   "zh": "关于大臣人选，她解释说“重视了政策的执行力”。",
+   "en": "Regarding the choice of ministers, she explained, \"We emphasized the ability to carry out policies.\"",
+   "t": [119.5, 128.7]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>内閣<rt>ないかく</rt></ruby>は、<ruby>物価高<rt>ぶっかだか</rt></ruby><ruby>対策<rt>たいさく</rt></ruby>や<ruby>経済成長<rt>けいざいせいちょう</rt></ruby>などの<ruby>課題<rt>かだい</rt></ruby>に<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みます。",
+   "zh": "新内阁将着手解决物价高涨对策和经济增长等课题。",
+   "en": "The new cabinet will tackle issues such as measures against high prices and economic growth.",
+   "t": [129.4, 138.42]
+  },
+  {
+   "ja": "<ruby>経済界<rt>けいざいかい</rt></ruby>からは、「<ruby>継続<rt>けいぞく</rt></ruby>は<ruby>力<rt>ちから</rt></ruby>なり」と、<ruby>改造<rt>かいぞう</rt></ruby>を<ruby>評価<rt>ひょうか</rt></ruby>する<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "经济界有人评价这次改组，称“坚持就是力量”。",
+   "en": "From the business community, there are voices praising the reshuffle, saying \"continuity is strength.\"",
+   "t": [139.12, 148.34]
+  },
+  {
+   "ja": "<ruby>改造<rt>かいぞう</rt></ruby><ruby>内閣<rt>ないかく</rt></ruby>は、18<ruby>日<rt>にち</rt></ruby>から<ruby>本格的<rt>ほんかくてき</rt></ruby>に<ruby>始動<rt>しどう</rt></ruby>しました。",
+   "zh": "改组后的内阁从18日起正式启动。",
+   "en": "The reshuffled cabinet started full operations on the 18th.",
+   "t": [149.04, 156.38]
+  }
+ ]
+}

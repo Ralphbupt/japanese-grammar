@@ -1,0 +1,81 @@
+{
+ "id": "ep112",
+ "lv": "N5-N4",
+ "date": "2026-08-11",
+ "title": "今日は「山の日」、記念の全国大会が飛騨高山で開催",
+ "zh": "今天是“山之日” 纪念全国大会在飞騨高山举行",
+ "en": "Mountain Day national event held in Hida-Takayama",
+ "words": [
+  ["祝日", "しゅくじつ", "法定节日", "national holiday"],
+  ["山", "やま", "山", "mountain"],
+  ["親しむ", "したしむ", "亲近", "to get close to; to become familiar with"],
+  ["恵み", "めぐみ", "恩惠", "blessing; bounty"],
+  ["感謝する", "かんしゃする", "感谢", "to thank; to be grateful"],
+  ["漢字", "かんじ", "汉字", "kanji; Chinese character"],
+  ["形", "かたち", "形状", "shape; form"],
+  ["記念", "きねん", "纪念", "commemoration"],
+  ["大会", "たいかい", "大会", "big event; convention"],
+  ["体験", "たいけん", "体验", "experience (hands-on)"],
+  ["町並み", "まちなみ", "街道景观", "townscape; row of old streets"],
+  ["観光客", "かんこうきゃく", "游客", "tourist"],
+  ["登る", "のぼる", "攀登；爬（山）", "to climb"],
+  ["熱中症", "ねっちゅうしょう", "中暑", "heatstroke"],
+  ["気をつける", "きをつける", "小心；注意", "to be careful"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>、8<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>は「<ruby>山<rt>やま</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」です。「<ruby>山<rt>やま</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」は、2016<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まった、<ruby>一番<rt>いちばん</rt></ruby><ruby>新<rt>あたら</rt></ruby>しい<ruby>国民<rt>こくみん</rt></ruby>の<ruby>祝日<rt>しゅくじつ</rt></ruby>です。",
+   "zh": "今天8月11日是「山之日」。「山之日」是2016年开始的、最新的国民节日。",
+   "en": "Today, August 11, is \"Mountain Day.\" \"Mountain Day,\" which started in 2016, is the newest national holiday.",
+   "t": [16.98, 32.27]
+  },
+  {
+   "ja": "「<ruby>山<rt>やま</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」は、<ruby>山<rt>やま</rt></ruby>に<ruby>親<rt>した</rt></ruby>しんで、<ruby>山<rt>やま</rt></ruby>の<ruby>恵<rt>めぐ</rt></ruby>みに<ruby>感謝<rt>かんしゃ</rt></ruby>する<ruby>日<rt>ひ</rt></ruby>です。<ruby>日本<rt>にほん</rt></ruby>は、<ruby>国<rt>くに</rt></ruby>の<ruby>約<rt>やく</rt></ruby>70%が<ruby>山<rt>やま</rt></ruby>で、<ruby>山<rt>やま</rt></ruby>は<ruby>生活<rt>せいかつ</rt></ruby>にとても<ruby>近<rt>ちか</rt></ruby>いです。",
+   "zh": "「山之日」是亲近山、感谢山的恩惠的日子。日本约70%的国土是山，山与生活非常贴近。",
+   "en": "\"Mountain Day\" is a day to get close to the mountains and be thankful for their blessings. About 70% of Japan is mountains, and mountains are very close to daily life.",
+   "t": [32.97, 49.8]
+  },
+  {
+   "ja": "なぜ8<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>でしょうか。<ruby>漢字<rt>かんじ</rt></ruby>の「<ruby>八<rt>はち</rt></ruby>」は<ruby>山<rt>やま</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>に<ruby>見<rt>み</rt></ruby>えて、「11」は<ruby>木<rt>き</rt></ruby>が<ruby>並<rt>なら</rt></ruby>んでいる<ruby>形<rt>かたち</rt></ruby>に<ruby>見<rt>み</rt></ruby>えるから、と<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "为什么是8月11日呢？据说是因为汉字的「八」看起来像山的形状，「11」看起来像树木并排站立的样子。",
+   "en": "Why August 11? It is said that the kanji for \"eight\" looks like the shape of a mountain, and \"11\" looks like trees standing in a row.",
+   "t": [50.5, 65.14]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>で10<ruby>回目<rt>かいめ</rt></ruby>の「<ruby>山<rt>やま</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」<ruby>記念<rt>きねん</rt></ruby><ruby>全国大会<rt>ぜんこくたいかい</rt></ruby>が、<ruby>岐阜県<rt>ぎふけん</rt></ruby><ruby>高山<rt>たかやま</rt></ruby><ruby>市<rt>し</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれています。<ruby>大会<rt>たいかい</rt></ruby>は、<ruby>昨日<rt>きのう</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "今年第10届「山之日」纪念全国大会正在岐阜县高山市举行。大会从昨天开始了。",
+   "en": "The 10th national \"Mountain Day\" commemorative convention is being held in Takayama City, Gifu Prefecture. The convention started yesterday.",
+   "t": [65.84, 80.52]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>では、<ruby>自然<rt>しぜん</rt></ruby>の<ruby>体験<rt>たいけん</rt></ruby>や、<ruby>山<rt>やま</rt></ruby>の<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>のお<ruby>店<rt>みせ</rt></ruby>など、いろいろなイベントがあります。<ruby>家族<rt>かぞく</rt></ruby>で<ruby>楽<rt>たの</rt></ruby>しむことができます。",
+   "zh": "会场上有自然体验、山区美食摊位等各种活动。全家人都可以尽情享受。",
+   "en": "At the venue, there are various events, such as nature experiences and shops selling mountain food. Families can enjoy it together.",
+   "t": [81.22, 95.05]
+  },
+  {
+   "ja": "<ruby>高山<rt>たかやま</rt></ruby><ruby>市<rt>し</rt></ruby>は、<ruby>岐阜県<rt>ぎふけん</rt></ruby>の<ruby>山<rt>やま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にある<ruby>町<rt>まち</rt></ruby>です。<ruby>古<rt>ふる</rt></ruby>い<ruby>町並<rt>まちな</rt></ruby>みが<ruby>有名<rt>ゆうめい</rt></ruby>で、<ruby>外国人<rt>がいこくじん</rt></ruby>の<ruby>観光客<rt>かんこうきゃく</rt></ruby>にも<ruby>人気<rt>にんき</rt></ruby>があります。",
+   "zh": "高山市是位于岐阜县山中的城市。以古老的街道闻名，在外国游客中也很有人气。",
+   "en": "Takayama City is a town in the mountains of Gifu Prefecture. Its old streets are famous, and it is also popular with foreign tourists.",
+   "t": [95.75, 109.52]
+  },
+  {
+   "ja": "「<ruby>山<rt>やま</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」は、お<ruby>盆<rt>ぼん</rt></ruby>の<ruby>休<rt>やす</rt></ruby>みと<ruby>近<rt>ちか</rt></ruby>いです。ですから、<ruby>家族<rt>かぞく</rt></ruby>や<ruby>友<rt>とも</rt></ruby>だちと、<ruby>山<rt>やま</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>がたくさんいます。",
+   "zh": "「山之日」和盂兰盆节假期很近。因此，很多人和家人朋友一起去爬山。",
+   "en": "\"Mountain Day\" is close to the Obon holidays. That is why many people climb mountains with family and friends.",
+   "t": [110.22, 122.75]
+  },
+  {
+   "ja": "しかし、<ruby>夏<rt>なつ</rt></ruby>の<ruby>山<rt>やま</rt></ruby>は、<ruby>天気<rt>てんき</rt></ruby>が<ruby>変<rt>か</rt></ruby>わりやすいです。<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>は、<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>もあります。<ruby>水<rt>みず</rt></ruby>を<ruby>持<rt>も</rt></ruby>って、<ruby>気<rt>き</rt></ruby>をつけて<ruby>登<rt>のぼ</rt></ruby>ってください。",
+   "zh": "但是，夏天的山天气多变。炎热的日子还有中暑的危险。请带上水，小心地爬山。",
+   "en": "However, the weather in the mountains in summer changes easily. On hot days, there is also a risk of heatstroke. Please bring water and climb carefully.",
+   "t": [123.45, 140.06]
+  },
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>は、<ruby>近<rt>ちか</rt></ruby>くの<ruby>山<rt>やま</rt></ruby>や<ruby>公園<rt>こうえん</rt></ruby>で、<ruby>自然<rt>しぜん</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しんでみませんか。<ruby>山<rt>やま</rt></ruby>の<ruby>空気<rt>くうき</rt></ruby>は、きっと<ruby>気持<rt>きも</rt></ruby>ちがいいですよ。",
+   "zh": "今天，要不要在附近的山或公园里享受大自然呢？山里的空气一定很舒服哦。",
+   "en": "Why not enjoy nature at a nearby mountain or park today? The mountain air is sure to feel good.",
+   "t": [140.76, 153.43]
+  }
+ ]
+}

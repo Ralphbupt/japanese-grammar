@@ -1,0 +1,208 @@
+{
+ "id": "nh035",
+ "lv": "N3-N2",
+ "date": "2026-12-10",
+ "title": "空港でシステム障害、JALは116便欠航　原因は「設定の変更」",
+ "zh": "机场系统故障，日航取消116个航班，原因是“设置变更”",
+ "en": "Airport system glitch cancels 116 JAL flights, blamed on a settings change",
+ "words": [
+  ["障害", "しょうがい", "故障", "failure, breakdown (of a system)"],
+  ["相次ぐ", "あいつぐ", "接连发生", "to happen one after another"],
+  ["手作業", "てさぎょう", "手工操作", "manual work, by hand"],
+  ["欠航", "けっこう", "（航班）停飞，取消", "flight cancellation"],
+  ["不具合", "ふぐあい", "故障，毛病", "malfunction, defect"],
+  ["復旧", "ふっきゅう", "恢复", "restoration (after a failure)"],
+  ["払い戻し", "はらいもどし", "退款", "refund"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "日本航空は、国内線を何便欠航にしましたか。",
+   "116便です。およそ1万4000人に影響が出ました。"
+  ],
+  [
+   "トラブルが起きた5社には、どんな共通点がありますか。",
+   "どれもスペインの「アマデウス」という会社のシステムを使っています。"
+  ],
+  [
+   "アマデウスは、不具合の原因を何だと説明していますか。",
+   "システムの設定を変えたことに関係する不具合だと説明しています。サイバー攻撃などではないということです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>9日<rt>ここのか</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>ごろ、<ruby>羽田空港<rt>はねだくうこう</rt></ruby>など<ruby>国内<rt>こくない</rt></ruby>の<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>空港<rt>くうこう</rt></ruby>で、<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>のシステムに<ruby>障害<rt>しょうがい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きました。",
+   "zh": "9日中午前后，羽田机场等日本国内多个机场的航空公司系统发生故障。",
+   "en": "Around midday on the 9th, airline systems failed at several airports in Japan, including Haneda.",
+   "t": [14.16, 21.16]
+  },
+  {
+   "ja": "<ruby>保安<rt>ほあん</rt></ruby><ruby>検査場<rt>けんさじょう</rt></ruby>や<ruby>搭乗口<rt>とうじょうぐち</rt></ruby>では、QRコードが<ruby>読<rt>よ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>めなくなるなどのトラブルが<ruby>相次<rt>あいつ</rt></ruby>ぎました。",
+   "zh": "在安检口和登机口，接连出现无法读取二维码等问题。",
+   "en": "At security checkpoints and boarding gates, there was one problem after another, such as QR codes that could not be read.",
+   "t": [22.46, 28.16]
+  },
+  {
+   "ja": "<ruby>空港<rt>くうこう</rt></ruby>では、<ruby>係員<rt>かかりいん</rt></ruby>が<ruby>手作業<rt>てさぎょう</rt></ruby>で<ruby>確認<rt>かくにん</rt></ruby>する<ruby>対応<rt>たいおう</rt></ruby>に<ruby>切<rt>き</rt></ruby>り<ruby>替<rt>か</rt></ruby>えました。",
+   "zh": "机场改为由工作人员手动确认。",
+   "en": "The airports switched to staff checking passengers by hand.",
+   "t": [29.46, 33.46]
+  },
+  {
+   "ja": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>では、<ruby>搭乗<rt>とうじょう</rt></ruby><ruby>手続<rt>てつづ</rt></ruby>きなどに<ruby>時間<rt>じかん</rt></ruby>がかかり、<ruby>国内線<rt>こくないせん</rt></ruby>の<ruby>出発<rt>しゅっぱつ</rt></ruby>が<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れました。",
+   "zh": "日本航空的登机手续等耗费时间，国内航班接连延误起飞。",
+   "en": "At Japan Airlines, boarding procedures and other steps took time, and domestic departures were delayed one after another.",
+   "t": [34.66, 40.96]
+  },
+  {
+   "ja": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は、<ruby>国内線<rt>こくないせん</rt></ruby>116<ruby>便<rt>びん</rt></ruby>を<ruby>欠航<rt>けっこう</rt></ruby>にし、およそ1<ruby>万<rt>まん</rt></ruby>4000<ruby>人<rt>にん</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "日本航空取消了116个国内航班，约1万4000人受到影响。",
+   "en": "Japan Airlines cancelled 116 domestic flights, affecting about 14,000 people.",
+   "t": [42.26, 48.96]
+  },
+  {
+   "ja": "<ruby>欠航<rt>けっこう</rt></ruby>になった<ruby>便<rt>びん</rt></ruby>には、<ruby>羽田<rt>はねだ</rt></ruby>と<ruby>福岡<rt>ふくおか</rt></ruby>や、<ruby>羽田<rt>はねだ</rt></ruby>と<ruby>札幌<rt>さっぽろ</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ<ruby>便<rt>びん</rt></ruby>などが<ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "被取消的航班包括连接羽田与福冈、羽田与札幌的航班等。",
+   "en": "The cancelled flights include ones linking Haneda with Fukuoka and Haneda with Sapporo.",
+   "t": [50.06, 55.86]
+  },
+  {
+   "ja": "<ruby>全日空<rt>ぜんにっくう</rt></ruby>でも、<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>預<rt>あず</rt></ruby>けるシステムや、<ruby>搭乗口<rt>とうじょうぐち</rt></ruby>の<ruby>機械<rt>きかい</rt></ruby>に<ruby>不具合<rt>ふぐあい</rt></ruby>が<ruby>出<rt>で</rt></ruby>て、2<ruby>便<rt>びん</rt></ruby>が<ruby>欠航<rt>けっこう</rt></ruby>しました。",
+   "zh": "全日空的行李托运系统和登机口设备也出现故障，2个航班被取消。",
+   "en": "At ANA too, the baggage check-in system and the machines at boarding gates malfunctioned, and 2 flights were cancelled.",
+   "t": [56.96, 63.46]
+  },
+  {
+   "ja": "このほかの<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>めて、あわせて5<ruby>社<rt>しゃ</rt></ruby>でトラブルが<ruby>起<rt>お</rt></ruby>きました。",
+   "zh": "包括其他航空公司在内，共有5家公司出现了问题。",
+   "en": "Including other airlines, problems occurred at 5 companies in total.",
+   "t": [64.66, 68.66]
+  },
+  {
+   "ja": "5<ruby>社<rt>しゃ</rt></ruby>は、どれもスペインの「アマデウス」という<ruby>会社<rt>かいしゃ</rt></ruby>のシステムを<ruby>使<rt>つか</rt></ruby>っています。",
+   "zh": "这5家公司都使用西班牙一家名为“Amadeus”的公司的系统。",
+   "en": "All 5 companies use systems from a Spanish company called Amadeus.",
+   "t": [69.76, 73.96]
+  },
+  {
+   "ja": "アマデウスは、システムの<ruby>設定<rt>せってい</rt></ruby>を<ruby>変<rt>か</rt></ruby>えたことに<ruby>関係<rt>かんけい</rt></ruby>する<ruby>不具合<rt>ふぐあい</rt></ruby>があったと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "Amadeus解释说，出现了与系统设置变更有关的故障。",
+   "en": "Amadeus explains that there was a malfunction related to a change it made to the system's settings.",
+   "t": [74.86, 80.16]
+  },
+  {
+   "ja": "アマデウスによりますと、サイバー<ruby>攻撃<rt>こうげき</rt></ruby>などではないということです。",
+   "zh": "据Amadeus表示，这并不是网络攻击之类的事件。",
+   "en": "According to Amadeus, it was not a cyberattack or anything like that.",
+   "t": [81.26, 84.96]
+  },
+  {
+   "ja": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>のシステムは<ruby>午後<rt>ごご</rt></ruby>4<ruby>時<rt>じ</rt></ruby>15<ruby>分<rt>ふん</rt></ruby>に、<ruby>全日空<rt>ぜんにっくう</rt></ruby>のシステムは<ruby>午後<rt>ごご</rt></ruby>5<ruby>時半<rt>じはん</rt></ruby>に<ruby>復旧<rt>ふっきゅう</rt></ruby>しました。",
+   "zh": "日本航空的系统于下午4点15分恢复，全日空的系统于下午5点半恢复。",
+   "en": "Japan Airlines' system was restored at 4:15 p.m., and ANA's at 5:30 p.m.",
+   "t": [86.26, 92.76]
+  },
+  {
+   "ja": "しかし、<ruby>復旧<rt>ふっきゅう</rt></ruby>したあとも、<ruby>遅<rt>おく</rt></ruby>れなどの<ruby>影響<rt>えいきょう</rt></ruby>がしばらく<ruby>続<rt>つづ</rt></ruby>きました。",
+   "zh": "但是，恢复之后，延误等影响仍持续了一段时间。",
+   "en": "But even after the systems were restored, delays and other effects continued for a while.",
+   "t": [93.96, 98.36]
+  },
+  {
+   "ja": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は、<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>た<ruby>空港<rt>くうこう</rt></ruby>を<ruby>発着<rt>はっちゃく</rt></ruby>する<ruby>便<rt>びん</rt></ruby>について、<ruby>手数料<rt>てすうりょう</rt></ruby>なしで<ruby>予約<rt>よやく</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>や<ruby>払<rt>はら</rt></ruby>い<ruby>戻<rt>もど</rt></ruby>しに<ruby>応<rt>おう</rt></ruby>じています。",
+   "zh": "对于在受影响机场起降的航班，日本航空免手续费受理改签和退款。",
+   "en": "For flights to and from the affected airports, Japan Airlines is accepting booking changes and refunds without a fee.",
+   "t": [99.66, 107.16]
+  },
+  {
+   "ja": "<ruby>全日空<rt>ぜんにっくう</rt></ruby>も、<ruby>午後<rt>ごご</rt></ruby>2<ruby>時以降<rt>じいこう</rt></ruby>の<ruby>国内線<rt>こくないせん</rt></ruby>の<ruby>便<rt>びん</rt></ruby>について、<ruby>予約<rt>よやく</rt></ruby>の<ruby>変更<rt>へんこう</rt></ruby>や<ruby>払<rt>はら</rt></ruby>い<ruby>戻<rt>もど</rt></ruby>しに<ruby>応<rt>おう</rt></ruby>じています。",
+   "zh": "全日空也对下午2点以后的国内航班受理改签和退款。",
+   "en": "ANA is also accepting booking changes and refunds for domestic flights from 2 p.m. onward.",
+   "t": [108.16, 114.46]
+  },
+  {
+   "ja": "<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>乗<rt>の</rt></ruby>るとき、<ruby>保安<rt>ほあん</rt></ruby><ruby>検査場<rt>けんさじょう</rt></ruby>や<ruby>搭乗口<rt>とうじょうぐち</rt></ruby>で、QRコードを<ruby>機械<rt>きかい</rt></ruby>にかざしますよね。",
+   "zh": "坐飞机时，我们会在安检口和登机口把二维码对准机器扫描，对吧。",
+   "en": "When you take a plane, you hold a QR code up to a machine at security and at the gate, right?",
+   "t": [116.06, 122.76]
+  },
+  {
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>は、その<ruby>機械<rt>きかい</rt></ruby>が、うまく<ruby>読<rt>よ</rt></ruby>み<ruby>込<rt>こ</rt></ruby>めなくなりました。",
+   "zh": "昨天，那些机器没法正常读取了。",
+   "en": "Yesterday, those machines stopped reading them properly.",
+   "t": [123.66, 126.86]
+  },
+  {
+   "ja": "<ruby>係員<rt>かかりいん</rt></ruby>が<ruby>一人<rt>ひとり</rt></ruby>ずつ<ruby>手<rt>て</rt></ruby>で<ruby>確認<rt>かくにん</rt></ruby>したので、とても<ruby>時間<rt>じかん</rt></ruby>がかかりました。",
+   "zh": "工作人员只能一个一个手动确认，所以花了很长时间。",
+   "en": "Staff had to check people one by one by hand, so it took a very long time.",
+   "t": [127.76, 132.26]
+  },
+  {
+   "ja": "<ruby>空港<rt>くうこう</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いてから、<ruby>急<rt>きゅう</rt></ruby>に「あなたの<ruby>便<rt>びん</rt></ruby>は<ruby>欠航<rt>けっこう</rt></ruby>です」と<ruby>知<rt>し</rt></ruby>らされて、びっくりした<ruby>人<rt>ひと</rt></ruby>もいたそうです。",
+   "zh": "据说有人到了机场才突然被告知“您的航班取消了”，吓了一跳。",
+   "en": "Some people were apparently surprised to be told suddenly, after arriving at the airport, that their flight was cancelled.",
+   "t": [133.36, 140.06]
+  },
+  {
+   "ja": "<ruby>驚<rt>おどろ</rt></ruby>くのは、<ruby>原因<rt>げんいん</rt></ruby>が、<ruby>一<rt>ひと</rt></ruby>つの<ruby>会社<rt>かいしゃ</rt></ruby>のシステムだったことです。",
+   "zh": "令人吃惊的是，原因出在一家公司的系统上。",
+   "en": "What's surprising is that the cause was one company's system.",
+   "t": [141.26, 145.46]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の5つの<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>が、<ruby>同<rt>おな</rt></ruby>じスペインの<ruby>会社<rt>かいしゃ</rt></ruby>のシステムを<ruby>使<rt>つか</rt></ruby>っていました。",
+   "zh": "日本的5家航空公司使用的是同一家西班牙公司的系统。",
+   "en": "Five Japanese airlines were using the same Spanish company's system.",
+   "t": [146.66, 151.76]
+  },
+  {
+   "ja": "このシステムは、<ruby>航空業界<rt>こうくうぎょうかい</rt></ruby>で<ruby>広<rt>ひろ</rt></ruby>く<ruby>使<rt>つか</rt></ruby>われているものです。",
+   "zh": "这个系统在航空业被广泛使用。",
+   "en": "This system is widely used across the airline industry.",
+   "t": [153.26, 157.16]
+  },
+  {
+   "ja": "そして、その<ruby>会社<rt>かいしゃ</rt></ruby>がシステムの<ruby>設定<rt>せってい</rt></ruby>を<ruby>変<rt>か</rt></ruby>えたことで、<ruby>問題<rt>もんだい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きたと<ruby>説明<rt>せつめい</rt></ruby>されています。",
+   "zh": "据解释，问题是因为那家公司更改了系统设置而引起的。",
+   "en": "And it's been explained that the problem came from that company changing the system's settings.",
+   "t": [157.96, 164.06]
+  },
+  {
+   "ja": "みんなで<ruby>同<rt>おな</rt></ruby>じ<ruby>便利<rt>べんり</rt></ruby>な<ruby>仕組<rt>しく</rt></ruby>みを<ruby>使<rt>つか</rt></ruby>うと、<ruby>一<rt>いっ</rt></ruby>か<ruby>所<rt>しょ</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>が、<ruby>一度<rt>いちど</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がってしまうんですね。",
+   "zh": "大家都用同一个方便的系统，一个地方出问题，就会一下子扩散开来。",
+   "en": "When everyone uses the same convenient system, a problem in one place spreads everywhere at once.",
+   "t": [164.96, 170.46]
+  },
+  {
+   "ja": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>だけでも、およそ1<ruby>万<rt>まん</rt></ruby>4000<ruby>人<rt>にん</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "仅日本航空一家，就有约1万4000人受到影响。",
+   "en": "At Japan Airlines alone, about 14,000 people were affected.",
+   "t": [171.56, 175.66]
+  },
+  {
+   "ja": "これから<ruby>年末年始<rt>ねんまつねんし</rt></ruby>になると、<ruby>旅行<rt>りょこう</rt></ruby>や<ruby>帰省<rt>きせい</rt></ruby>で、<ruby>空港<rt>くうこう</rt></ruby>はもっと<ruby>混<rt>こ</rt></ruby>みます。",
+   "zh": "接下来到了年末年初，因为旅行和回老家，机场会更加拥挤。",
+   "en": "As the New Year holidays approach, airports will get even more crowded with travel and trips home.",
+   "t": [176.86, 181.86]
+  },
+  {
+   "ja": "<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る<ruby>日<rt>ひ</rt></ruby>は、<ruby>出<rt>で</rt></ruby>かける<ruby>前<rt>まえ</rt></ruby>に、<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>のホームページやアプリで、<ruby>運航<rt>うんこう</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>確<rt>たし</rt></ruby>かめておくと<ruby>安心<rt>あんしん</rt></ruby>です。",
+   "zh": "坐飞机那天，出门前先在航空公司的网站或App上确认一下航班信息，会比较放心。",
+   "en": "On the day you fly, it's reassuring to check flight information on the airline's website or app before you leave.",
+   "t": [182.76, 190.36]
+  },
+  {
+   "ja": "それに、<ruby>今回<rt>こんかい</rt></ruby>のように、<ruby>手数料<rt>てすうりょう</rt></ruby>なしで<ruby>予約<rt>よやく</rt></ruby>を<ruby>変<rt>か</rt></ruby>えられることもあります。",
+   "zh": "而且，像这次一样，有时也可以免手续费改签。",
+   "en": "And, like this time, you may be able to change your booking without a fee.",
+   "t": [191.56, 195.96]
+  },
+  {
+   "ja": "<ruby>困<rt>こま</rt></ruby>ったときは、あきらめずに、<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>の<ruby>案内<rt>あんない</rt></ruby>を<ruby>見<rt>み</rt></ruby>てみてください。",
+   "zh": "遇到麻烦时，别轻易放弃，看看航空公司的通知吧。",
+   "en": "When you're in trouble, don't give up: take a look at the airline's notices.",
+   "t": [196.76, 200.96]
+  }
+ ]
+}

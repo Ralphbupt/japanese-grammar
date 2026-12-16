@@ -1,0 +1,81 @@
+{
+ "id": "ep283",
+ "lv": "N5-N4",
+ "date": "2026-11-14",
+ "title": "紅白歌合戦の出場歌手が決定、初出場は7組",
+ "zh": "红白歌会出场歌手公布，7组首次登台",
+ "en": "Kohaku singers announced, with 7 first-time acts",
+ "words": [
+  ["大みそか", "おおみそか", "除夕（12月31日）", "New Year's Eve (December 31st)"],
+  ["決まる", "きまる", "决定，定下来", "to be decided"],
+  ["発表する", "はっぴょうする", "发表，公布", "to announce"],
+  ["歌手", "かしゅ", "歌手", "singer"],
+  ["全部で", "ぜんぶで", "一共，总共", "in total; all together"],
+  ["助ける", "たすける", "帮助，救助", "to help; to save"],
+  ["お返し", "おかえし", "回报，回礼", "something given back; repaying a kindness"],
+  ["出場", "しゅつじょう", "出场，参加（比赛、演出）", "appearance; taking part (in a show or contest)"],
+  ["放送する", "ほうそうする", "播出，播放", "to broadcast"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>大<rt>おお</rt></ruby>みそかの「<ruby>紅白歌合戦<rt>こうはくうたがっせん</rt></ruby>」に<ruby>出<rt>で</rt></ruby>る<ruby>歌手<rt>かしゅ</rt></ruby>が<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "今年除夕夜《红白歌会》的出场歌手已经确定。",
+   "en": "The singers for this year's New Year's Eve Kohaku song contest have been decided.",
+   "t": [13.14, 20.27]
+  },
+  {
+   "ja": "NHKが13<ruby>日<rt>にち</rt></ruby>に、<ruby>出<rt>で</rt></ruby>る<ruby>歌手<rt>かしゅ</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "NHK于13日公布了出场歌手。",
+   "en": "NHK announced the singers on the 13th.",
+   "t": [20.97, 27.64]
+  },
+  {
+   "ja": "<ruby>出<rt>で</rt></ruby>る<ruby>歌手<rt>かしゅ</rt></ruby>やグループは、<ruby>全部<rt>ぜんぶ</rt></ruby>で41<ruby>組<rt>くみ</rt></ruby>です。",
+   "zh": "出场的歌手和组合一共有41组。",
+   "en": "There are 41 acts in total, singers and groups.",
+   "t": [28.34, 34.48]
+  },
+  {
+   "ja": "そのうち7<ruby>組<rt>くみ</rt></ruby>が、<ruby>初<rt>はじ</rt></ruby>めて<ruby>紅白<rt>こうはく</rt></ruby>に<ruby>出<rt>で</rt></ruby>ます。",
+   "zh": "其中7组是首次登上红白。",
+   "en": "Of those, 7 acts will appear on Kohaku for the first time.",
+   "t": [35.18, 40.97]
+  },
+  {
+   "ja": "<ruby>初<rt>はじ</rt></ruby>めて<ruby>出<rt>で</rt></ruby>るグループの<ruby>中<rt>なか</rt></ruby>には、4<ruby>月<rt>がつ</rt></ruby>にデビューしたばかりの「モナキ」もいます。",
+   "zh": "首次出场的组合中，还有今年4月刚刚出道的“Monaki”。",
+   "en": "Among the first-timers is Monaki, a group that only debuted in April.",
+   "t": [41.67, 49.66]
+  },
+  {
+   "ja": "デビューしてから、まだ8か<ruby>月<rt>げつ</rt></ruby>ですが、<ruby>紅白<rt>こうはく</rt></ruby>に<ruby>出<rt>で</rt></ruby>ることが<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "他们出道才8个月，就确定登上红白了。",
+   "en": "It has been only 8 months since their debut, but they will be on Kohaku.",
+   "t": [50.36, 58.45]
+  },
+  {
+   "ja": "メンバーは「<ruby>助<rt>たす</rt></ruby>けてくれた<ruby>人<rt>ひと</rt></ruby>たちに、このステージでお<ruby>返<rt>かえ</rt></ruby>しをしたいです」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "成员表示：“想在这个舞台上回报帮助过我们的人。”",
+   "en": "A member said, \"We want to repay the people who helped us on this stage.\"",
+   "t": [59.15, 68.87]
+  },
+  {
+   "ja": "<ruby>演歌歌手<rt>えんかかしゅ</rt></ruby>の<ruby>石川<rt>いしかわ</rt></ruby>さゆりさんは、<ruby>今年<rt>ことし</rt></ruby>で49<ruby>回目<rt>かいめ</rt></ruby>の<ruby>出場<rt>しゅつじょう</rt></ruby>です。",
+   "zh": "演歌歌手石川小百合今年是第49次出场。",
+   "en": "Enka singer Sayuri Ishikawa will appear for the 49th time this year.",
+   "t": [69.57, 77.73]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>のテーマは、「こえていこう、<ruby>歌<rt>うた</rt></ruby>とともに」です。",
+   "zh": "今年的主题是“一起跨越吧，与歌同行”。",
+   "en": "This year's theme is \"Let's go beyond, together with songs.\"",
+   "t": [78.43, 84.6]
+  },
+  {
+   "ja": "<ruby>紅白歌合戦<rt>こうはくうたがっせん</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>7<ruby>時<rt>じ</rt></ruby>20<ruby>分<rt>ぷん</rt></ruby>から<ruby>放送<rt>ほうそう</rt></ruby>されます。",
+   "zh": "红白歌会将于12月31日晚上7点20分开始播出。",
+   "en": "The Kohaku song contest will be broadcast from 7:20 p.m. on December 31st.",
+   "t": [85.3, 95.23]
+  }
+ ]
+}

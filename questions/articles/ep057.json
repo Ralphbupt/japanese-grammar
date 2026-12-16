@@ -1,0 +1,99 @@
+{
+ "id": "ep057",
+ "lv": "N5-N4",
+ "date": "2026-07-10",
+ "title": "東京の夏の風物詩「第49回 隅田川花火大会」が7月25日に開催",
+ "zh": "第49届隅田川烟花大会7月25日举行",
+ "en": "49th Sumida River Fireworks Festival set for July 25",
+ "words": [
+  ["花火", "はなび", "烟花；烟火", "fireworks"],
+  ["花火大会", "はなびたいかい", "烟花大会", "fireworks festival"],
+  ["お祭り", "おまつり", "节日；祭典", "festival"],
+  ["有名", "ゆうめい", "有名；著名", "famous"],
+  ["今年", "ことし", "今年", "this year"],
+  ["土曜日", "どようび", "星期六", "Saturday"],
+  ["行われる", "おこなわれる", "举行；举办", "to be held; to take place"],
+  ["夜", "よる", "夜晚；晚上", "night; evening"],
+  ["近く", "ちかく", "附近", "nearby; the vicinity"],
+  ["場所", "ばしょ", "地方；场所", "place; location"],
+  ["打ち上げる", "うちあげる", "燃放；发射", "to launch; to set off"],
+  ["全部で", "ぜんぶで", "总共；一共", "in total; all together"],
+  ["発", "はつ", "发（烟花等的量词）", "counter for shots/rounds"],
+  ["毎年", "まいとし", "每年", "every year"],
+  ["浴衣", "ゆかた", "浴衣（夏季和服）", "yukata (light summer kimono)"],
+  ["着る", "きる", "穿", "to wear; to put on"],
+  ["楽しむ", "たのしむ", "享受；玩得开心", "to enjoy"],
+  ["会場", "かいじょう", "会场", "venue; event site"],
+  ["混雑", "こんざつ", "拥挤；混杂", "congestion; crowding"],
+  ["中止", "ちゅうし", "取消；停办", "cancellation; calling off"],
+  ["強い", "つよい", "强；猛烈", "strong"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>のお<ruby>祭<rt>まつ</rt></ruby>りのニュースです。",
+   "zh": "这是一条关于夏日祭典的新闻。",
+   "en": "This is news about summer festivals.",
+   "t": [23.32, 27.09]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>で、<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>花火大会<rt>はなびたいかい</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "在东京，将举办一场有名的烟花大会。",
+   "en": "A famous fireworks festival will be held in Tokyo.",
+   "t": [27.79, 33.52]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>は「<ruby>隅田川<rt>すみだがわ</rt></ruby><ruby>花火大会<rt>はなびたいかい</rt></ruby>」です。<ruby>今年<rt>ことし</rt></ruby>で49<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "名字叫“隅田川烟花大会”。今年是第49届。",
+   "en": "It is called the \"Sumida River Fireworks Festival.\" This year is the 49th time.",
+   "t": [34.22, 43.39]
+  },
+  {
+   "ja": "この<ruby>花火大会<rt>はなびたいかい</rt></ruby>は、7<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "这场烟花大会将于7月25日星期六举行。",
+   "en": "This fireworks festival will be held on Saturday, July 25th.",
+   "t": [44.09, 51.68]
+  },
+  {
+   "ja": "<ruby>時間<rt>じかん</rt></ruby>は、<ruby>夜<rt>よる</rt></ruby>の7<ruby>時<rt>じ</rt></ruby>から8<ruby>時半<rt>じはん</rt></ruby>までです。",
+   "zh": "时间是从晚上7点到8点半。",
+   "en": "The time is from 7 to 8:30 in the evening.",
+   "t": [52.38, 58.3]
+  },
+  {
+   "ja": "<ruby>花火<rt>はなび</rt></ruby>は、<ruby>隅田川<rt>すみだがわ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの2つの<ruby>場所<rt>ばしょ</rt></ruby>から<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げられます。",
+   "zh": "烟花将从隅田川附近的两个地点燃放。",
+   "en": "The fireworks are launched from two places near the Sumida River.",
+   "t": [59, 66.11]
+  },
+  {
+   "ja": "<ruby>全部<rt>ぜんぶ</rt></ruby>で、およそ2<ruby>万<rt>まん</rt></ruby><ruby>発<rt>はつ</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "总共将燃放约2万发烟花。",
+   "en": "In total, about 20,000 fireworks will go up.",
+   "t": [66.81, 72.47]
+  },
+  {
+   "ja": "<ruby>毎年<rt>まいとし</rt></ruby>、100<ruby>万人<rt>まんにん</rt></ruby>くらいの<ruby>人<rt>ひと</rt></ruby>が<ruby>花火<rt>はなび</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>来<rt>き</rt></ruby>ます。",
+   "zh": "每年大约有100万人前来观看烟花。",
+   "en": "Every year, about 1 million people come to see the fireworks.",
+   "t": [73.17, 79.6]
+  },
+  {
+   "ja": "<ruby>浴衣<rt>ゆかた</rt></ruby>を<ruby>着<rt>き</rt></ruby>て、お<ruby>祭<rt>まつ</rt></ruby>りを<ruby>楽<rt>たの</rt></ruby>しむ<ruby>人<rt>ひと</rt></ruby>もたくさんいます。",
+   "zh": "也有很多人穿着浴衣，享受这场祭典。",
+   "en": "Many people also wear yukata and enjoy the festival.",
+   "t": [80.3, 86.69]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くは、とても<ruby>混雑<rt>こんざつ</rt></ruby>します。<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "会场附近会非常拥挤。请注意安全。",
+   "en": "The area near the venue gets very crowded. Please be careful.",
+   "t": [87.39, 95.5]
+  },
+  {
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>や<ruby>風<rt>かぜ</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>いときは、<ruby>中止<rt>ちゅうし</rt></ruby>になります。",
+   "zh": "遇到大雨或大风时，将会取消。",
+   "en": "It will be canceled if the rain or wind is strong.",
+   "t": [96.2, 101.72]
+  }
+ ]
+}

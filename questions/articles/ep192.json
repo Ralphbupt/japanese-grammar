@@ -1,0 +1,104 @@
+{
+ "id": "ep192",
+ "lv": "N4-N3",
+ "date": "2026-09-29",
+ "title": "東京大学に初めての女性総長が誕生へ",
+ "zh": "东京大学将迎来首位女校长",
+ "en": "University of Tokyo to get its first female president",
+ "words": [
+  ["総長", "そうちょう", "总长（东京大学对校长的称呼）", "university president (title used at UTokyo)"],
+  ["創立", "そうりつ", "创立", "founding; establishment"],
+  ["学長", "がくちょう", "大学校长", "university president"],
+  ["専門", "せんもん", "专业；专长", "specialty; professional field"],
+  ["教授", "きょうじゅ", "教授", "professor"],
+  ["卒業", "そつぎょう", "毕业", "graduation"],
+  ["担当", "たんとう", "负责；担任", "being in charge of"],
+  ["任期", "にんき", "任期", "term of office"],
+  ["記者会見", "きしゃかいけん", "记者会", "press conference"],
+  ["役割", "やくわり", "作用；职责", "role; function"],
+  ["信頼", "しんらい", "信赖；信任", "trust; confidence"],
+  ["現状", "げんじょう", "现状", "current situation"],
+  ["割合", "わりあい", "比例", "ratio; proportion"],
+  ["活躍", "かつやく", "活跃；大显身手", "playing an active role; success"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>は9<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>、<ruby>次<rt>つぎ</rt></ruby>の<ruby>総長<rt>そうちょう</rt></ruby>に、<ruby>藤垣<rt>ふじがき</rt></ruby><ruby>裕子<rt>ゆうこ</rt></ruby>さんを<ruby>選<rt>えら</rt></ruby>んだと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "东京大学9月28日宣布，选出藤垣裕子女士担任下一任总长。",
+   "en": "On September 28, the University of Tokyo announced that it had chosen Yuko Fujigaki as its next president.",
+   "t": [22.29, 33.5]
+  },
+  {
+   "ja": "<ruby>女性<rt>じょせい</rt></ruby>が<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>の<ruby>総長<rt>そうちょう</rt></ruby>になるのは、1877<ruby>年<rt>ねん</rt></ruby>の<ruby>創立<rt>そうりつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "女性出任东京大学总长，是自1877年建校以来的第一次。",
+   "en": "This is the first time since its founding in 1877 that a woman will become president of the University of Tokyo.",
+   "t": [34.2, 45.02]
+  },
+  {
+   "ja": "「<ruby>総長<rt>そうちょう</rt></ruby>」とは、<ruby>大学<rt>だいがく</rt></ruby>のトップのことで、ほかの<ruby>大学<rt>だいがく</rt></ruby>の「<ruby>学長<rt>がくちょう</rt></ruby>」と<ruby>同<rt>おな</rt></ruby>じ<ruby>意味<rt>いみ</rt></ruby>です。",
+   "zh": "“总长”是指大学的最高领导，与其他大学的“学长”（校长）意思相同。",
+   "en": "\"Socho\" means the head of a university, and it has the same meaning as \"gakucho\" at other universities.",
+   "t": [45.72, 55.37]
+  },
+  {
+   "ja": "<ruby>藤垣<rt>ふじがき</rt></ruby>さんは64<ruby>歳<rt>さい</rt></ruby>で、<ruby>専門<rt>せんもん</rt></ruby>は、<ruby>科学<rt>かがく</rt></ruby>と<ruby>社会<rt>しゃかい</rt></ruby>の<ruby>関係<rt>かんけい</rt></ruby>を<ruby>研究<rt>けんきゅう</rt></ruby>する「<ruby>科学技術<rt>かがくぎじゅつ</rt></ruby><ruby>社会<rt>しゃかい</rt></ruby><ruby>論<rt>ろん</rt></ruby>」です。",
+   "zh": "藤垣女士64岁，专业是研究科学与社会关系的“科学技术社会论”。",
+   "en": "Fujigaki is 64 years old, and her specialty is science, technology and society studies, which examines the relationship between science and society.",
+   "t": [56.07, 67.97]
+  },
+  {
+   "ja": "1985<ruby>年<rt>ねん</rt></ruby>に<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>を<ruby>卒業<rt>そつぎょう</rt></ruby>し、<ruby>研究所<rt>けんきゅうしょ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いたあと、2010<ruby>年<rt>ねん</rt></ruby>から<ruby>教授<rt>きょうじゅ</rt></ruby>を<ruby>務<rt>つと</rt></ruby>めています。",
+   "zh": "她于1985年从东京大学毕业，在研究所工作后，从2010年起担任教授。",
+   "en": "She graduated from the University of Tokyo in 1985, worked at a research institute, and has served as a professor since 2010.",
+   "t": [68.67, 81.61]
+  },
+  {
+   "ja": "2021<ruby>年<rt>ねん</rt></ruby>からは、<ruby>副学長<rt>ふくがくちょう</rt></ruby>として、<ruby>学生<rt>がくせい</rt></ruby>の<ruby>支援<rt>しえん</rt></ruby>や<ruby>入学試験<rt>にゅうがくしけん</rt></ruby>などを<ruby>担当<rt>たんとう</rt></ruby>してきました。",
+   "zh": "从2021年起，她作为副校长，一直负责学生支援和入学考试等工作。",
+   "en": "Since 2021, as an executive vice president, she has been in charge of student support, entrance exams and other areas.",
+   "t": [82.31, 93.16]
+  },
+  {
+   "ja": "<ruby>任期<rt>にんき</rt></ruby>は2027<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から6<ruby>年間<rt>ねんかん</rt></ruby>で、<ruby>藤垣<rt>ふじがき</rt></ruby>さんは32<ruby>代目<rt>だいめ</rt></ruby>の<ruby>総長<rt>そうちょう</rt></ruby>になります。",
+   "zh": "任期从2027年4月1日起共6年，藤垣女士将成为第32任总长。",
+   "en": "Her term will be six years starting April 1, 2027, and Fujigaki will be the 32nd president.",
+   "t": [93.86, 105.14]
+  },
+  {
+   "ja": "ちょうど2027<ruby>年<rt>ねん</rt></ruby>に、<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>は<ruby>創立<rt>そうりつ</rt></ruby>150<ruby>年<rt>ねん</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えます。",
+   "zh": "正好在2027年，东京大学将迎来建校150周年。",
+   "en": "In 2027, the University of Tokyo will mark the 150th anniversary of its founding.",
+   "t": [105.84, 114.96]
+  },
+  {
+   "ja": "<ruby>藤垣<rt>ふじがき</rt></ruby>さんは<ruby>記者会見<rt>きしゃかいけん</rt></ruby>で、「<ruby>大学<rt>だいがく</rt></ruby>の<ruby>役割<rt>やくわり</rt></ruby>は、<ruby>学問<rt>がくもん</rt></ruby>への<ruby>信頼<rt>しんらい</rt></ruby>を<ruby>未来<rt>みらい</rt></ruby>につなぐことだ」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "藤垣女士在记者会上表示：“大学的作用是把对学问的信任传递到未来。”",
+   "en": "At a press conference, Fujigaki said, \"The role of a university is to carry trust in scholarship into the future.\"",
+   "t": [115.66, 127.34]
+  },
+  {
+   "ja": "また、<ruby>初<rt>はじ</rt></ruby>めての<ruby>女性<rt>じょせい</rt></ruby><ruby>総長<rt>そうちょう</rt></ruby>として、「<ruby>社会<rt>しゃかい</rt></ruby>に<ruby>大切<rt>たいせつ</rt></ruby>なメッセージを<ruby>送<rt>おく</rt></ruby>ることになる」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "另外，作为首位女性总长，她表示：“这将向社会传递一个重要的信息。”",
+   "en": "She also said that, as the first female president, \"it will send an important message to society.\"",
+   "t": [128.04, 139.01]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>大学<rt>だいがく</rt></ruby>のトップに<ruby>女性<rt>じょせい</rt></ruby>が<ruby>就<rt>つ</rt></ruby>くことは、まだ<ruby>少<rt>すく</rt></ruby>ないのが<ruby>現状<rt>げんじょう</rt></ruby>です。",
+   "zh": "在日本，女性担任大学最高领导的情况目前还很少。",
+   "en": "In Japan, it is still rare for women to become heads of universities.",
+   "t": [139.71, 148.59]
+  },
+  {
+   "ja": "<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>でも、<ruby>学生<rt>がくせい</rt></ruby>に<ruby>占<rt>し</rt></ruby>める<ruby>女性<rt>じょせい</rt></ruby>の<ruby>割合<rt>わりあい</rt></ruby>は、<ruby>約<rt>やく</rt></ruby>2<ruby>割<rt>わり</rt></ruby>にとどまっています。",
+   "zh": "在东京大学，女性在学生中所占比例也只有约2成。",
+   "en": "At the University of Tokyo, too, women make up only about 20% of students.",
+   "t": [149.29, 158.51]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>決定<rt>けってい</rt></ruby>が、<ruby>社会<rt>しゃかい</rt></ruby>で<ruby>女性<rt>じょせい</rt></ruby>の<ruby>活躍<rt>かつやく</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がるきっかけになると<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "人们期待这次决定能成为女性在社会上更加活跃的契机。",
+   "en": "It is hoped that this decision will be a catalyst for expanding women's roles in society.",
+   "t": [159.21, 168.86]
+  }
+ ]
+}

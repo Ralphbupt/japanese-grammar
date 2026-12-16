@@ -1,0 +1,191 @@
+{
+ "id": "nh012",
+ "lv": "N3-N2",
+ "date": "2026-11-17",
+ "title": "GDP、4期ぶりマイナス　物価高で歯ブラシや服も買い控え",
+ "zh": "日本GDP时隔4季度负增长，物价高涨下牙刷衣服也少买",
+ "en": "Japan's economy shrinks for the first time in a year as shoppers cut back",
+ "words": [
+  ["速報値", "そくほうち", "初步统计值，速报值", "preliminary figure"],
+  ["実質", "じっしつ", "实际（剔除物价因素）", "real (adjusted for prices)"],
+  ["個人消費", "こじんしょうひ", "个人消费", "personal consumption"],
+  ["占める", "しめる", "占", "to make up, to account for"],
+  ["相次ぐ", "あいつぐ", "接连发生", "to happen one after another"],
+  ["反動", "はんどう", "反作用，回落", "reaction, backlash"],
+  ["設備投資", "せつびとうし", "设备投资", "capital investment"],
+  ["控える", "ひかえる", "节制，暂缓", "to hold back from"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "7月から9月のGDPは、その前の3か月と比べて、どうなりましたか。",
+   "0.02%減って、4期ぶりのマイナスになりました。"
+  ],
+  [
+   "個人消費で減ったものには、どんなものがありますか。",
+   "歯ブラシなどの日用品や服、お米やお菓子、魚などです。"
+  ],
+  [
+   "企業の設備投資は、どうなりましたか。",
+   "1.6%増えて、3期ぶりのプラスになりました。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>内閣府<rt>ないかくふ</rt></ruby>は16<ruby>日<rt>にち</rt></ruby>、<ruby>今年<rt>ことし</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>から9<ruby>月<rt>がつ</rt></ruby>までの、<ruby>国内<rt>こくない</rt></ruby><ruby>総生産<rt>そうせいさん</rt></ruby>、GDPの<ruby>速報値<rt>そくほうち</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "内阁府16日公布了今年7月至9月国内生产总值（GDP）的初步统计值。",
+   "en": "On the 16th, the Cabinet Office released preliminary figures for gross domestic product, or GDP, for July through September this year.",
+   "t": [18.7, 26.7]
+  },
+  {
+   "ja": "<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>変動<rt>へんどう</rt></ruby>を<ruby>除<rt>のぞ</rt></ruby>いた<ruby>実質<rt>じっしつ</rt></ruby>で、その<ruby>前<rt>まえ</rt></ruby>の3か<ruby>月<rt>げつ</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べて、0.02%<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "剔除物价变动后的实际GDP，比前3个月减少了0.02%。",
+   "en": "In real terms, excluding price changes, it fell 0.02% from the previous three months.",
+   "t": [27.8, 34.4]
+  },
+  {
+   "ja": "この<ruby>状態<rt>じょうたい</rt></ruby>が1<ruby>年間<rt>ねんかん</rt></ruby><ruby>続<rt>つづ</rt></ruby>いた<ruby>場合<rt>ばあい</rt></ruby>に<ruby>換算<rt>かんさん</rt></ruby>した<ruby>年率<rt>ねんりつ</rt></ruby>では、0.1%のマイナスです。",
+   "zh": "按这种状态持续1年换算的年率为负0.1%。",
+   "en": "At an annualized rate, assuming this pace continued for a year, that is a 0.1% decline.",
+   "t": [35.4, 41.3]
+  },
+  {
+   "ja": "GDPがマイナスになったのは、4<ruby>期<rt>き</rt></ruby>ぶりです。",
+   "zh": "这是GDP时隔4个季度再次出现负增长。",
+   "en": "It is the first time in four quarters that GDP has shrunk.",
+   "t": [42.4, 45.1]
+  },
+  {
+   "ja": "<ruby>市場<rt>しじょう</rt></ruby>では、プラスになるという<ruby>予想<rt>よそう</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く、それを<ruby>下回<rt>したまわ</rt></ruby>る<ruby>結果<rt>けっか</rt></ruby>となりました。",
+   "zh": "市场上很多人预测会是正增长，结果低于预期。",
+   "en": "Many in the market had expected growth, so the result fell short of forecasts.",
+   "t": [46.3, 51.2]
+  },
+  {
+   "ja": "GDPの<ruby>半分以上<rt>はんぶんいじょう</rt></ruby>を<ruby>占<rt>し</rt></ruby>める<ruby>個人消費<rt>こじんしょうひ</rt></ruby>は、0.3%<ruby>減<rt>へ</rt></ruby>って、2<ruby>期<rt>き</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>のマイナスとなりました。",
+   "zh": "占GDP一半以上的个人消费减少了0.3%，连续2个季度负增长。",
+   "en": "Personal consumption, which makes up more than half of GDP, fell 0.3%, declining for a second straight quarter.",
+   "t": [52.3, 59.1]
+  },
+  {
+   "ja": "<ruby>歯ブラシ<rt>はぶらし</rt></ruby>などの<ruby>日用品<rt>にちようひん</rt></ruby>や、<ruby>服<rt>ふく</rt></ruby>の<ruby>消費<rt>しょうひ</rt></ruby>が<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "牙刷等日用品和服装的消费减少了。",
+   "en": "Spending on everyday goods such as toothbrushes, and on clothes, went down.",
+   "t": [60, 63.1]
+  },
+  {
+   "ja": "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>では、お<ruby>米<rt>こめ</rt></ruby>やお<ruby>菓子<rt>かし</rt></ruby>、<ruby>魚<rt>さかな</rt></ruby>などが<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "食品方面，大米、点心零食和鱼类等减少了。",
+   "en": "Among foods, spending on rice, sweets and fish fell.",
+   "t": [64.2, 67.7]
+  },
+  {
+   "ja": "<ruby>相次<rt>あいつ</rt></ruby>ぐ<ruby>値上<rt>ねあ</rt></ruby>げに<ruby>加<rt>くわ</rt></ruby>えて、<ruby>天気<rt>てんき</rt></ruby>の<ruby>悪<rt>わる</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>や<ruby>災害<rt>さいがい</rt></ruby>で、<ruby>出<rt>で</rt></ruby>かける<ruby>機会<rt>きかい</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ったことも<ruby>影響<rt>えいきょう</rt></ruby>しました。",
+   "zh": "除了接连涨价，坏天气和灾害导致外出机会减少，也产生了影响。",
+   "en": "Besides one price rise after another, fewer chances to go out because of bad weather and disasters also had an effect.",
+   "t": [68.8, 74.8]
+  },
+  {
+   "ja": "また、エアコンと<ruby>車<rt>くるま</rt></ruby>は、4<ruby>月<rt>がつ</rt></ruby>から6<ruby>月<rt>がつ</rt></ruby>によく<ruby>売<rt>う</rt></ruby>れた<ruby>反動<rt>はんどう</rt></ruby>で、<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "另外，空调和汽车因4月至6月卖得很好，出现了回落。",
+   "en": "Air conditioners and cars also dropped, as a reaction after selling well from April to June.",
+   "t": [75.9, 80.9]
+  },
+  {
+   "ja": "エアコンは、<ruby>来年<rt>らいねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>に<ruby>省エネ<rt>しょうえね</rt></ruby>の<ruby>基準<rt>きじゅん</rt></ruby>が<ruby>厳<rt>きび</rt></ruby>しくなって<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる<ruby>前<rt>まえ</rt></ruby>に、<ruby>買<rt>か</rt></ruby>い<ruby>替<rt>か</rt></ruby>える<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったということです。",
+   "zh": "据说很多人赶在明年4月节能标准变严、价格上涨之前换购了空调。",
+   "en": "Many people replaced their air conditioners before energy-saving standards get stricter next April and prices go up.",
+   "t": [81.8, 88.8]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>企業<rt>きぎょう</rt></ruby>の<ruby>設備投資<rt>せつびとうし</rt></ruby>は1.6%<ruby>増<rt>ふ</rt></ruby>えて、3<ruby>期<rt>き</rt></ruby>ぶりのプラスでした。",
+   "zh": "另一方面，企业设备投资增长1.6%，时隔3个季度转为正增长。",
+   "en": "Meanwhile, business investment in equipment rose 1.6%, growing for the first time in three quarters.",
+   "t": [89.8, 94.8]
+  },
+  {
+   "ja": "<ruby>人手不足<rt>ひとでぶそく</rt></ruby>への<ruby>対応<rt>たいおう</rt></ruby>や、AIなど、デジタルへの<ruby>投資<rt>とうし</rt></ruby>が<ruby>伸<rt>の</rt></ruby>びています。",
+   "zh": "应对人手不足以及AI等数字化方面的投资在增加。",
+   "en": "Investment to cope with labor shortages and in digital areas such as AI is growing.",
+   "t": [95.8, 100]
+  },
+  {
+   "ja": "<ruby>住宅<rt>じゅうたく</rt></ruby>への<ruby>投資<rt>とうし</rt></ruby>は、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなって<ruby>買<rt>か</rt></ruby>うのを<ruby>控<rt>ひか</rt></ruby>える<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>え、1.1%<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "住宅投资因价格上涨、推迟购买的人增多，减少了1.1%。",
+   "en": "Housing investment fell 1.1%, as more people held off buying because of high prices.",
+   "t": [101.1, 106.9]
+  },
+  {
+   "ja": "GDPは、<ruby>国<rt>くに</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、ある<ruby>期間<rt>きかん</rt></ruby>に<ruby>生<rt>う</rt></ruby>み<ruby>出<rt>だ</rt></ruby>された、ものやサービスの<ruby>価値<rt>かち</rt></ruby>を、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>足<rt>た</rt></ruby>したものです。",
+   "zh": "GDP是一个国家在一定时期内创造的商品和服务价值的总和。",
+   "en": "GDP is the total value of all the goods and services produced in a country over a certain period.",
+   "t": [108.96, 115.86]
+  },
+  {
+   "ja": "<ruby>簡単<rt>かんたん</rt></ruby>に<ruby>言<rt>い</rt></ruby>うと、<ruby>日本<rt>にほん</rt></ruby>の<ruby>経済<rt>けいざい</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きさを<ruby>表<rt>あらわ</rt></ruby>す<ruby>数字<rt>すうじ</rt></ruby>ですね。",
+   "zh": "简单来说，就是表示日本经济规模的数字。",
+   "en": "Simply put, it is a number that shows the size of Japan's economy.",
+   "t": [116.56, 120.46]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、0.02%のマイナス。<ruby>数字<rt>すうじ</rt></ruby>だけ<ruby>見<rt>み</rt></ruby>ると、ほとんど<ruby>変<rt>か</rt></ruby>わっていません。",
+   "zh": "这次是负0.02%。光看数字，几乎没有变化。",
+   "en": "This time it was minus 0.02%. Looking at the number alone, hardly anything changed.",
+   "t": [121.56, 126.66]
+  },
+  {
+   "ja": "でも、<ruby>中身<rt>なかみ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>気<rt>き</rt></ruby>になるところがあります。<ruby>私<rt>わたし</rt></ruby>たちの<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>、<ruby>個人消費<rt>こじんしょうひ</rt></ruby>です。",
+   "zh": "但是看看内容，有让人在意的地方，那就是我们每天的购物，也就是个人消费。",
+   "en": "But look inside and something stands out: our everyday shopping, personal consumption.",
+   "t": [127.56, 133.96]
+  },
+  {
+   "ja": "<ruby>個人消費<rt>こじんしょうひ</rt></ruby>は、GDPの<ruby>半分以上<rt>はんぶんいじょう</rt></ruby>を<ruby>占<rt>し</rt></ruby>めています。そこが、2<ruby>期<rt>き</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "个人消费占GDP的一半以上，这部分连续两个季度减少了。",
+   "en": "Personal consumption makes up more than half of GDP, and it has fallen for two quarters in a row.",
+   "t": [135.06, 141.06]
+  },
+  {
+   "ja": "<ruby>減<rt>へ</rt></ruby>ったものは、<ruby>歯ブラシ<rt>はぶらし</rt></ruby>、<ruby>服<rt>ふく</rt></ruby>、お<ruby>米<rt>こめ</rt></ruby>、お<ruby>菓子<rt>かし</rt></ruby>。<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>暮<rt>く</rt></ruby>らしに<ruby>近<rt>ちか</rt></ruby>いものばかりです。",
+   "zh": "减少的是牙刷、衣服、大米、零食，全都是贴近日常生活的东西。",
+   "en": "What fell were toothbrushes, clothes, rice and sweets: all things close to daily life.",
+   "t": [141.96, 148.56]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げが<ruby>続<rt>つづ</rt></ruby>くと、「<ruby>今月<rt>こんげつ</rt></ruby>はやめておこう」「<ruby>安<rt>やす</rt></ruby>いもので<ruby>我慢<rt>がまん</rt></ruby>しよう」と<ruby>考<rt>かんが</rt></ruby>える<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えますよね。",
+   "zh": "涨价持续下去，想着“这个月就算了吧”“用便宜的凑合一下吧”的人就会变多。",
+   "en": "When prices keep rising, more people think, \"I'll skip it this month,\" or \"I'll make do with something cheaper.\"",
+   "t": [149.36, 154.96]
+  },
+  {
+   "ja": "それに、7<ruby>月<rt>がつ</rt></ruby>から9<ruby>月<rt>がつ</rt></ruby>は、<ruby>天気<rt>てんき</rt></ruby>の<ruby>悪<rt>わる</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>や<ruby>災害<rt>さいがい</rt></ruby>もあって、<ruby>出<rt>で</rt></ruby>かける<ruby>機会<rt>きかい</rt></ruby>が<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "而且7月到9月有坏天气和灾害，外出的机会减少了。",
+   "en": "On top of that, from July to September, bad weather and disasters meant fewer chances to go out.",
+   "t": [155.86, 161.66]
+  },
+  {
+   "ja": "<ruby>出<rt>で</rt></ruby>かけなければ、<ruby>服<rt>ふく</rt></ruby>を<ruby>買<rt>か</rt></ruby>ったり、ホテルに<ruby>泊<rt>と</rt></ruby>まったりすることも、<ruby>少<rt>すく</rt></ruby>なくなりますね。",
+   "zh": "不出门的话，买衣服、住酒店的情况也会变少。",
+   "en": "If you don't go out, you also buy fewer clothes and stay in hotels less.",
+   "t": [162.56, 167.06]
+  },
+  {
+   "ja": "エアコンが<ruby>減<rt>へ</rt></ruby>ったのは、<ruby>少<rt>すこ</rt></ruby>し<ruby>理由<rt>りゆう</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>います。その<ruby>前<rt>まえ</rt></ruby>の3か<ruby>月<rt>げつ</rt></ruby>に、<ruby>値上<rt>ねあ</rt></ruby>がりする<ruby>前<rt>まえ</rt></ruby>に<ruby>買<rt>か</rt></ruby>い<ruby>替<rt>か</rt></ruby>えた<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったからです。",
+   "zh": "空调减少的原因有点不同，是因为在之前的3个月里，很多人赶在涨价前换购了。",
+   "en": "Air conditioners fell for a slightly different reason: many people had replaced theirs in the previous three months, before prices go up.",
+   "t": [167.76, 174.96]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>会社<rt>かいしゃ</rt></ruby>は、AIなどへの<ruby>投資<rt>とうし</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やしています。<ruby>足<rt>た</rt></ruby>りない<ruby>人<rt>ひと</rt></ruby>の<ruby>手<rt>て</rt></ruby>を、デジタルで<ruby>補<rt>おぎな</rt></ruby>おうとしているんですね。",
+   "zh": "另一方面，企业在增加对AI等的投资，想用数字技术弥补人手的不足。",
+   "en": "Companies, on the other hand, are investing more in things like AI. They are trying to make up for the shortage of workers with digital tools.",
+   "t": [175.86, 182.86]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>投資<rt>とうし</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やしているのに、<ruby>家庭<rt>かてい</rt></ruby>の<ruby>財布<rt>さいふ</rt></ruby>のひもは、かたくなっている。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>数字<rt>すうじ</rt></ruby>からは、そんな<ruby>姿<rt>すがた</rt></ruby>が<ruby>見<rt>み</rt></ruby>えてきます。",
+   "zh": "企业在增加投资，家庭却捂紧了钱包。从这次的数字中，可以看到这样的景象。",
+   "en": "Companies are investing more, while households are tightening their purse strings. That is the picture these numbers show.",
+   "t": [183.86, 191.46]
+  }
+ ]
+}

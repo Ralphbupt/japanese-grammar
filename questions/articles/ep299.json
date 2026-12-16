@@ -1,0 +1,79 @@
+{
+ "id": "ep299",
+ "lv": "N5-N4",
+ "date": "2026-11-22",
+ "title": "四ツ谷駅の草を食べるヤギ、仕事が早すぎて早めに退職",
+ "zh": "四谷站除草山羊工作太出色，提前“退休”",
+ "en": "Yotsuya Station's weeding goats retire early after eating all the grass",
+ "words": [
+  ["予定", "よてい", "预定；计划", "plan; schedule"],
+  ["環境", "かんきょう", "环境", "environment"],
+  ["呼ぶ", "よぶ", "叫；称呼", "to call; to name"],
+  ["立ち止まる", "たちどまる", "停下脚步；站住", "to stop (walking); to stand still"],
+  ["ほとんど", "ほとんど", "几乎；大部分", "almost; hardly (with a negative)"],
+  ["えさ", "えさ", "饲料；饵食", "animal food; feed"],
+  ["過ごす", "すごす", "度过；过（日子）", "to spend (time)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>のJR<ruby>四ツ谷<rt>よつや</rt></ruby><ruby>駅<rt>えき</rt></ruby>で、<ruby>草<rt>くさ</rt></ruby>を<ruby>食<rt>た</rt></ruby>べる<ruby>仕事<rt>しごと</rt></ruby>をしていた2<ruby>匹<rt>ひき</rt></ruby>のヤギが、<ruby>予定<rt>よてい</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>仕事<rt>しごと</rt></ruby>をやめることになりました。",
+   "zh": "在东京JR四谷站从事吃草工作的两只山羊，将比原计划提前结束工作。",
+   "en": "Two goats that had been working at JR Yotsuya Station in Tokyo, eating grass, will stop working earlier than planned.",
+   "t": [16.55, 29.32]
+  },
+  {
+   "ja": "ヤギは、<ruby>1歳<rt>いっさい</rt></ruby>のオスの「ナギ」と、<ruby>2歳<rt>にさい</rt></ruby>のメスの「ポッケ」です。",
+   "zh": "这两只山羊是1岁的公羊“凪”（Nagi）和2岁的母羊“口袋”（Pocke）。",
+   "en": "The goats are Nagi, a one-year-old male, and Pocke, a two-year-old female.",
+   "t": [30.02, 37.6]
+  },
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>から、<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>の<ruby>草<rt>くさ</rt></ruby>をヤギに<ruby>食<rt>た</rt></ruby>べてもらっていました。",
+   "zh": "JR东日本从10月9日起，一直让山羊吃车站前的草。",
+   "en": "Since October 9, JR East had been having the goats eat the grass in front of the station.",
+   "t": [38.3, 48.26]
+  },
+  {
+   "ja": "<ruby>機械<rt>きかい</rt></ruby>を<ruby>使<rt>つか</rt></ruby>わないで<ruby>草<rt>くさ</rt></ruby>を<ruby>取<rt>と</rt></ruby>るので、<ruby>環境<rt>かんきょう</rt></ruby>にやさしい<ruby>方法<rt>ほうほう</rt></ruby>です。",
+   "zh": "这是不用机器除草的方法，所以对环境很友好。",
+   "en": "It is an eco-friendly way, because the grass is removed without using machines.",
+   "t": [48.96, 56.33]
+  },
+  {
+   "ja": "2<ruby>匹<rt>ひき</rt></ruby>は「よつやぎ」と<ruby>呼<rt>よ</rt></ruby>ばれて、<ruby>駅<rt>えき</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>たちに<ruby>人気<rt>にんき</rt></ruby>になりました。",
+   "zh": "这两只山羊被称为“四谷羊”，在乘坐车站的人们中很受欢迎。",
+   "en": "The two were called \"Yotsuyagi\" and became popular with people who use the station.",
+   "t": [57.03, 65.14]
+  },
+  {
+   "ja": "たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>立<rt>た</rt></ruby>ち<ruby>止<rt>と</rt></ruby>まって、ヤギの<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>っていました。",
+   "zh": "很多人停下脚步，给山羊拍照。",
+   "en": "Many people stopped to take photos of the goats.",
+   "t": [65.84, 72.49]
+  },
+  {
+   "ja": "<ruby>仕事<rt>しごと</rt></ruby>は3か<ruby>月<rt>げつ</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>でしたが、ヤギは<ruby>思<rt>おも</rt></ruby>っていたよりずっと<ruby>速<rt>はや</rt></ruby>く<ruby>草<rt>くさ</rt></ruby>を<ruby>食<rt>た</rt></ruby>べました。",
+   "zh": "工作原计划为3个月，但山羊吃草的速度比预想的快得多。",
+   "en": "The job was planned for three months, but the goats ate the grass much faster than expected.",
+   "t": [73.19, 82.48]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>は、<ruby>食<rt>た</rt></ruby>べられる<ruby>草<rt>くさ</rt></ruby>がほとんどなくなって、<ruby>牧草<rt>ぼくそう</rt></ruby>などのえさをあげているということです。",
+   "zh": "据说现在能吃的草几乎没有了，所以在喂它们牧草等饲料。",
+   "en": "Now there is almost no grass left for them to eat, so they are being given feed such as hay.",
+   "t": [83.18, 92.73]
+  },
+  {
+   "ja": "そのため、2<ruby>匹<rt>ひき</rt></ruby>は12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>に<ruby>仕事<rt>しごと</rt></ruby>をやめて、<ruby>牧場<rt>ぼくじょう</rt></ruby>で<ruby>冬休<rt>ふゆやす</rt></ruby>みを<ruby>過<rt>す</rt></ruby>ごします。",
+   "zh": "因此，两只山羊将在12月1日结束工作，到牧场度过寒假。",
+   "en": "So the two will stop working on December 1 and spend their winter break on a farm.",
+   "t": [93.43, 103.1]
+  },
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>もヤギに<ruby>草<rt>くさ</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてもらう<ruby>予定<rt>よてい</rt></ruby>ですが、<ruby>同<rt>おな</rt></ruby>じ2<ruby>匹<rt>ひき</rt></ruby>かどうかはわからないということです。",
+   "zh": "JR东日本计划明年春天也让山羊来吃草，但据说还不知道是不是同样的两只。",
+   "en": "JR East plans to have goats eat the grass again next spring, but it is not known whether they will be the same two.",
+   "t": [103.8, 116.4]
+  }
+ ]
+}

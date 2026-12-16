@@ -1,0 +1,107 @@
+{
+ "id": "ep010",
+ "lv": "N5-N4",
+ "date": "2026-06-01",
+ "title": "6月1日は「衣替え」の日",
+ "zh": "6月1日是日本“换季换装”日",
+ "en": "June 1 is Japan's seasonal wardrobe change day",
+ "words": [
+  ["今日", "きょう", "今天", "today"],
+  ["衣替え", "ころもがえ", "换季换装", "seasonal change of clothing"],
+  ["服", "ふく", "衣服", "clothes"],
+  ["暑い", "あつい", "热", "hot (weather)"],
+  ["夏", "なつ", "夏天", "summer"],
+  ["涼しい", "すずしい", "凉爽", "cool (pleasant)"],
+  ["制服", "せいふく", "制服", "uniform"],
+  ["着る", "きる", "穿", "to wear"],
+  ["習慣", "しゅうかん", "习惯", "custom; habit"],
+  ["始まる", "はじまる", "开始", "to begin"],
+  ["季節", "きせつ", "季节", "season"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>は、<ruby>6月<rt>ろくがつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>です。",
+   "zh": "今天是6月1日。",
+   "en": "Today is June 1.",
+   "t": [19.29, 23.3]
+  },
+  {
+   "ja": "<ruby>6月<rt>ろくがつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>は、「<ruby>衣<rt>ころも</rt></ruby><ruby>替<rt>か</rt></ruby>え」の<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "6月1日是「换装」之日。",
+   "en": "June 1 is the day of \"koromogae.\"",
+   "t": [24, 28.89]
+  },
+  {
+   "ja": "「<ruby>衣<rt>ころも</rt></ruby><ruby>替<rt>か</rt></ruby>え」は、<ruby>服<rt>ふく</rt></ruby>を<ruby>変<rt>か</rt></ruby>えることです。",
+   "zh": "「换装」就是更换衣服这件事。",
+   "en": "\"Koromogae\" means changing your clothes.",
+   "t": [29.59, 34.1]
+  },
+  {
+   "ja": "<ruby>暑<rt>あつ</rt></ruby>い<ruby>季節<rt>きせつ</rt></ruby>になりました。",
+   "zh": "到了炎热的季节。",
+   "en": "The hot season has arrived.",
+   "t": [34.8, 38.19]
+  },
+  {
+   "ja": "だから、<ruby>夏<rt>なつ</rt></ruby>の<ruby>服<rt>ふく</rt></ruby>に<ruby>変<rt>か</rt></ruby>えます。",
+   "zh": "所以要换成夏天的衣服。",
+   "en": "So people change to summer clothes.",
+   "t": [38.89, 42.87]
+  },
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>服<rt>ふく</rt></ruby>は、すずしいです。",
+   "zh": "夏天的衣服很凉爽。",
+   "en": "Summer clothes are cool.",
+   "t": [43.57, 47.41]
+  },
+  {
+   "ja": "<ruby>多<rt>おお</rt></ruby>くの<ruby>学校<rt>がっこう</rt></ruby>で、<ruby>夏<rt>なつ</rt></ruby>の<ruby>制服<rt>せいふく</rt></ruby>になります。",
+   "zh": "在很多学校，制服会换成夏季制服。",
+   "en": "At many schools, students switch to summer uniforms.",
+   "t": [48.11, 53.01]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>でも、<ruby>夏<rt>なつ</rt></ruby>の<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いです。",
+   "zh": "在公司里，穿夏装的人也很多。",
+   "en": "At companies, too, many people wear summer clothes.",
+   "t": [53.71, 58.84]
+  },
+  {
+   "ja": "「<ruby>衣<rt>ころも</rt></ruby><ruby>替<rt>か</rt></ruby>え」は、<ruby>昔<rt>むかし</rt></ruby>から<ruby>続<rt>つづ</rt></ruby>く<ruby>習慣<rt>しゅうかん</rt></ruby>です。",
+   "zh": "「换装」是从很久以前延续下来的习惯。",
+   "en": "\"Koromogae\" is a custom that has continued since long ago.",
+   "t": [59.54, 64.8]
+  },
+  {
+   "ja": "<ruby>平安時代<rt>へいあんじだい</rt></ruby>に、<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "它始于平安时代。",
+   "en": "It began in the Heian period.",
+   "t": [65.5, 69.46]
+  },
+  {
+   "ja": "<ruby>10月<rt>じゅうがつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>は、<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>服<rt>ふく</rt></ruby>に<ruby>変<rt>か</rt></ruby>えます。",
+   "zh": "10月1日要换成冬季的衣服。",
+   "en": "On October 1, people change to winter clothes.",
+   "t": [70.16, 75.22]
+  },
+  {
+   "ja": "<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>も、<ruby>寒<rt>さむ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>も、あります。",
+   "zh": "既有热的日子，也有冷的日子。",
+   "en": "There are hot days and cold days.",
+   "t": [75.92, 80.1]
+  },
+  {
+   "ja": "だから、ゆっくり<ruby>変<rt>か</rt></ruby>える<ruby>学校<rt>がっこう</rt></ruby>もあります。",
+   "zh": "所以，也有学校慢慢地更换。",
+   "en": "So some schools make the change gradually.",
+   "t": [80.8, 85.5]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の、<ruby>季節<rt>きせつ</rt></ruby>を<ruby>感<rt>かん</rt></ruby>じる<ruby>習慣<rt>しゅうかん</rt></ruby>です。",
+   "zh": "这是一个能感受日本季节的习惯。",
+   "en": "It is a Japanese custom for feeling the seasons.",
+   "t": [86.2, 90.88]
+  }
+ ]
+}

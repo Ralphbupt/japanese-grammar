@@ -1,0 +1,88 @@
+{
+ "id": "ep257",
+ "lv": "N5-N4",
+ "date": "2026-11-01",
+ "title": "富士山で初冠雪、今年から新しい方法で観測",
+ "zh": "富士山初冠雪 今年起采用新观测方法",
+ "en": "Mount Fuji gets first snowcap, measured a new way this year",
+ "words": [
+  ["初冠雪", "はつかんせつ", "初冠雪（山顶首次积雪）", "first snowcap of the season"],
+  ["雪", "ゆき", "雪", "snow"],
+  ["積もる", "つもる", "积，堆积", "to pile up (snow)"],
+  ["白い", "しろい", "白色的", "white"],
+  ["発表する", "はっぴょうする", "发表，公布", "to announce"],
+  ["1センチ以上", "いっセンチいじょう", "一厘米以上", "one centimeter or more"],
+  ["去年", "きょねん", "去年", "last year"],
+  ["決める", "きめる", "决定", "to decide"],
+  ["使う", "つかう", "使用", "to use"],
+  ["方法", "ほうほう", "方法", "method, way"],
+  ["雲", "くも", "云", "cloud"],
+  ["夜", "よる", "夜晚", "night"],
+  ["遅い", "おそい", "晚，迟", "late"],
+  ["外国", "がいこく", "外国", "foreign country"],
+  ["写真を撮る", "しゃしんをとる", "拍照", "to take a photo"],
+  ["初めて", "はじめて", "第一次", "for the first time"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>初<rt>はじ</rt></ruby>めて<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つ</rt></ruby>もって、<ruby>白<rt>しろ</rt></ruby>く<ruby>見<rt>み</rt></ruby>えることを、「<ruby>初冠雪<rt>はつかんせつ</rt></ruby>」といいます。",
+   "zh": "山顶第一次积雪、看起来变白，叫做“初冠雪”。",
+   "en": "When snow piles up on a mountaintop for the first time and it looks white, it is called \"hatsukansetsu.\"",
+   "t": [18.21, 27.66]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>、<ruby>気象庁<rt>きしょうちょう</rt></ruby>が、<ruby>富士山<rt>ふじさん</rt></ruby>の<ruby>初冠雪<rt>はつかんせつ</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "10月30日，气象厅发布了富士山的初冠雪。",
+   "en": "On October 30, the Japan Meteorological Agency announced the first snowcap on Mount Fuji.",
+   "t": [28.36, 36.96]
+  },
+  {
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>8<ruby>時<rt>じ</rt></ruby>に、<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に1センチ<ruby>以上<rt>いじょう</rt></ruby>の<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つ</rt></ruby>もっていました。",
+   "zh": "早上8点，山顶积了1厘米以上的雪。",
+   "en": "At 8 a.m., more than 1 centimeter of snow had piled up on the top of the mountain.",
+   "t": [37.66, 45.31]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>までは、<ruby>甲府<rt>こうふ</rt></ruby>の<ruby>気象台<rt>きしょうだい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が、<ruby>目<rt>め</rt></ruby>で<ruby>山<rt>やま</rt></ruby>を<ruby>見<rt>み</rt></ruby>て<ruby>決<rt>き</rt></ruby>めていました。",
+   "zh": "到去年为止，都是甲府气象台的人用眼睛看山来判断。",
+   "en": "Until last year, staff at the Kofu weather observatory decided by looking at the mountain with their own eyes.",
+   "t": [46.01, 54.08]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>からは、レーダーや<ruby>人工衛星<rt>じんこうえいせい</rt></ruby>のデータを<ruby>使<rt>つか</rt></ruby>って<ruby>決<rt>き</rt></ruby>めます。",
+   "zh": "从今年开始，用雷达和人造卫星的数据来判断。",
+   "en": "From this year, it is decided using data from radar and satellites.",
+   "t": [54.78, 62.02]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>方法<rt>ほうほう</rt></ruby>では、<ruby>雲<rt>くも</rt></ruby>が<ruby>多<rt>おお</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>や<ruby>夜<rt>よる</rt></ruby>でも、<ruby>雪<rt>ゆき</rt></ruby>のことがわかります。",
+   "zh": "用新方法的话，即使是多云的日子或夜晚，也能知道积雪情况。",
+   "en": "With the new method, snow can be detected even on cloudy days or at night.",
+   "t": [62.72, 70.88]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>初冠雪<rt>はつかんせつ</rt></ruby>は10<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>で、いつもの<ruby>年<rt>とし</rt></ruby>は10<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>ごろでした。",
+   "zh": "去年的初冠雪是10月23日，往年是10月2日左右。",
+   "en": "Last year's first snowcap was on October 23, and in an average year it is around October 2.",
+   "t": [71.58, 81.06]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、とても<ruby>遅<rt>おそ</rt></ruby>い<ruby>初冠雪<rt>はつかんせつ</rt></ruby>になりました。",
+   "zh": "今年的初冠雪来得很晚。",
+   "en": "This year, the first snowcap came very late.",
+   "t": [81.76, 87.38]
+  },
+  {
+   "ja": "4<ruby>合目<rt>ごうめ</rt></ruby>の<ruby>駐車場<rt>ちゅうしゃじょう</rt></ruby>では、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>たちが、<ruby>白<rt>しろ</rt></ruby>い<ruby>富士山<rt>ふじさん</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>っていました。",
+   "zh": "在四合目的停车场，从外国来的人们在拍白色富士山的照片。",
+   "en": "At the parking lot at the fourth station, people from abroad were taking photos of the white Mount Fuji.",
+   "t": [88.08, 98.02]
+  },
+  {
+   "ja": "フィリピンから<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、「<ruby>富士山<rt>ふじさん</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>を<ruby>見<rt>み</rt></ruby>るのは<ruby>初<rt>はじ</rt></ruby>めてです」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "从菲律宾来的人说：“在富士山看到雪是第一次。”",
+   "en": "A person from the Philippines said, \"This is my first time seeing snow on Mount Fuji.\"",
+   "t": [98.72, 107.52]
+  }
+ ]
+}

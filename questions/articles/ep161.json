@@ -1,0 +1,90 @@
+{
+ "id": "ep161",
+ "lv": "N5-N4",
+ "date": "2026-09-14",
+ "title": "バレー男子日本代表がアジア選手権で優勝、ロス五輪へ",
+ "zh": "日本男排夺得亚锦赛冠军 晋级洛杉矶奥运会",
+ "en": "Japan men's volleyball wins Asian title, qualifies for LA Olympics",
+ "words": [
+  ["バレーボール", "バレーボール", "排球", "volleyball"],
+  ["男子", "だんし", "男子", "men's, male"],
+  ["選手権", "せんしゅけん", "锦标赛", "championship"],
+  ["行われる", "おこなわれる", "举行", "to be held"],
+  ["強い", "つよい", "强", "strong"],
+  ["決める", "きめる", "决定", "to decide"],
+  ["大会", "たいかい", "大赛", "tournament, competition"],
+  ["代表", "だいひょう", "代表队", "national team, representative"],
+  ["決勝", "けっしょう", "决赛", "the final (game)"],
+  ["試合", "しあい", "比赛", "game, match"],
+  ["セット", "セット", "局，盘", "set (in volleyball)"],
+  ["勝つ", "かつ", "赢", "to win"],
+  ["優勝", "ゆうしょう", "夺冠", "winning the championship"],
+  ["連続", "れんぞく", "连续", "consecutive, in a row"],
+  ["点数", "てんすう", "分数", "score, points"],
+  ["小さい", "ちいさい", "小", "small"],
+  ["近い", "ちかい", "接近", "close, near"],
+  ["決まる", "きまる", "定下来", "to be decided"],
+  ["キャプテン", "キャプテン", "队长", "captain"],
+  ["選手", "せんしゅ", "选手", "player, athlete"],
+  ["メダル", "メダル", "奖牌", "medal"],
+  ["取る", "とる", "获得", "to take, to win (a medal)"],
+  ["最後", "さいご", "最后", "the last"],
+  ["目標", "もくひょう", "目标", "goal, target"]
+ ],
+ "s": [
+  {
+   "ja": "バレーボール<ruby>男子<rt>だんし</rt></ruby>のアジア<ruby>選手権<rt>せんしゅけん</rt></ruby>が、<ruby>福岡県<rt>ふくおかけん</rt></ruby>の<ruby>北九州市<rt>きたきゅうしゅうし</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われました。アジアで<ruby>一番<rt>いちばん</rt></ruby><ruby>強<rt>つよ</rt></ruby>いチームを<ruby>決<rt>き</rt></ruby>める<ruby>大会<rt>たいかい</rt></ruby>です。",
+   "zh": "男子排球亚洲锦标赛在福冈县北九州市举行，这是决定亚洲最强队伍的大赛。",
+   "en": "The Asian Men's Volleyball Championship was held in Kitakyushu City, Fukuoka Prefecture. It is a tournament to decide the strongest team in Asia.",
+   "t": [21.06, 35.37]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>、<ruby>日本代表<rt>にほんだいひょう</rt></ruby>は<ruby>決勝<rt>けっしょう</rt></ruby>で、イランと<ruby>試合<rt>しあい</rt></ruby>をしました。",
+   "zh": "9月13日，日本代表队在决赛中和伊朗进行了比赛。",
+   "en": "On September 13th, Japan's national team played Iran in the final.",
+   "t": [36.07, 44.37]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>はセットカウント3<ruby>対<rt>たい</rt></ruby>0で<ruby>勝<rt>か</rt></ruby>って、<ruby>優勝<rt>ゆうしょう</rt></ruby>しました。",
+   "zh": "日本以3比0的局分获胜，夺得冠军。",
+   "en": "Japan won 3 sets to 0 and took the championship.",
+   "t": [45.07, 51.7]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>優勝<rt>ゆうしょう</rt></ruby>は、2<ruby>大会<rt>たいかい</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で、<ruby>全部<rt>ぜんぶ</rt></ruby>で11<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "这是日本连续第2届夺冠，总共第11次。",
+   "en": "It is Japan's second consecutive title and its 11th overall.",
+   "t": [52.4, 60.17]
+  },
+  {
+   "ja": "どのセットも<ruby>点数<rt>てんすう</rt></ruby>の<ruby>差<rt>さ</rt></ruby>が<ruby>小<rt>ちい</rt></ruby>さくて、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>近<rt>ちか</rt></ruby>い<ruby>試合<rt>しあい</rt></ruby>でした。",
+   "zh": "每一局的分差都很小，比赛到最后都十分胶着。",
+   "en": "Every set had a small point difference, and it was a close game until the end.",
+   "t": [60.87, 68.41]
+  },
+  {
+   "ja": "この<ruby>優勝<rt>ゆうしょう</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>は2028<ruby>年<rt>ねん</rt></ruby>のロサンゼルスオリンピックに<ruby>出<rt>で</rt></ruby>ることが<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "凭借这次夺冠，日本确定获得2028年洛杉矶奥运会的参赛资格。",
+   "en": "With this win, Japan qualified for the 2028 Los Angeles Olympics.",
+   "t": [69.11, 78.73]
+  },
+  {
+   "ja": "キャプテンの<ruby>石川<rt>いしかわ</rt></ruby><ruby>祐希<rt>ゆうき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は30<ruby>歳<rt>さい</rt></ruby>で、オリンピックは3<ruby>回目<rt>かいめ</rt></ruby>になります。",
+   "zh": "队长石川祐希选手今年30岁，这将是他第三次参加奥运会。",
+   "en": "Captain Yuki Ishikawa is 30, and these will be his third Olympics.",
+   "t": [79.43, 88.26]
+  },
+  {
+   "ja": "<ruby>石川<rt>いしかわ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は「オリンピックでメダルを<ruby>取<rt>と</rt></ruby>れるチームになりたい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "石川选手说：\"想成为能在奥运会上拿到奖牌的队伍。\"",
+   "en": "Ishikawa said, \"I want us to become a team that can win a medal at the Olympics.\"",
+   "t": [88.96, 97.51]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>男子<rt>だんし</rt></ruby>バレーボールがオリンピックでメダルを<ruby>取<rt>と</rt></ruby>ったのは、1972<ruby>年<rt>ねん</rt></ruby>が<ruby>最後<rt>さいご</rt></ruby>です。<ruby>次<rt>つぎ</rt></ruby>の<ruby>目標<rt>もくひょう</rt></ruby>は、ロサンゼルスでのメダルです。",
+   "zh": "日本男排上一次在奥运会上获得奖牌是1972年，下一个目标是在洛杉矶拿到奖牌。",
+   "en": "The last time Japan's men's volleyball team won an Olympic medal was in 1972. The next goal is a medal in Los Angeles.",
+   "t": [98.21, 113.59]
+  }
+ ]
+}

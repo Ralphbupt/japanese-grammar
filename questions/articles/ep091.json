@@ -1,0 +1,108 @@
+{
+ "id": "ep091",
+ "lv": "N4-N3",
+ "date": "2026-07-31",
+ "title": "日本人の人口、42年ぶりに1億2000万人を下回る",
+ "zh": "日本人口42年来首次跌破1.2亿",
+ "en": "Japanese population falls below 120 million for first time in 42 years",
+ "words": [
+  ["人口", "じんこう", "人口", "population"],
+  ["発表", "はっぴょう", "发表；公布", "announcement; to announce"],
+  ["下回る", "したまわる", "低于；跌破", "to fall below"],
+  ["減少", "げんしょう", "减少", "decrease; decline"],
+  ["割合", "わりあい", "比例；比率", "ratio; rate"],
+  ["自然減", "しぜんげん", "自然减少", "natural population decrease"],
+  ["過去最少", "かこさいしょう", "历史最少", "record low"],
+  ["過去最多", "かこさいた", "历史最多", "record high (number)"],
+  ["都道府県", "とどうふけん", "都道府县", "prefectures (of Japan)"],
+  ["超える", "こえる", "超过", "to exceed; to go over"],
+  ["支える", "ささえる", "支撑；支持", "to support; to sustain"],
+  ["高齢者", "こうれいしゃ", "老年人", "elderly people"],
+  ["不足", "ふそく", "不足；短缺", "shortage; lack"],
+  ["課題", "かだい", "课题；难题", "challenge; issue"],
+  ["支援", "しえん", "支援", "support; aid"],
+  ["環境", "かんきょう", "环境", "environment; conditions"],
+  ["影響", "えいきょう", "影响", "influence; effect"],
+  ["注目", "ちゅうもく", "关注", "attention; interest"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、7<ruby>月<rt>がつ</rt></ruby>29<ruby>日<rt>にち</rt></ruby>、<ruby>住民基本台帳<rt>じゅうみんきほんだいちょう</rt></ruby>をもとに、<ruby>今年<rt>ことし</rt></ruby>1<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby><ruby>現在<rt>げんざい</rt></ruby>の<ruby>日本<rt>にほん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "7月29日，总务省根据居民基本台帐，公布了今年1月1日时点的日本人口。",
+   "en": "On July 29, the Ministry of Internal Affairs and Communications announced Japan's population as of January 1 this year, based on the Basic Resident Register.",
+   "t": [23.99, 37.7]
+  },
+  {
+   "ja": "それによりますと、<ruby>日本人<rt>にほんじん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は、1<ruby>億<rt>おく</rt></ruby>1973<ruby>万<rt>まん</rt></ruby>6483<ruby>人<rt>にん</rt></ruby>でした。1<ruby>億<rt>おく</rt></ruby>2000<ruby>万人<rt>まんにん</rt></ruby>を<ruby>下回<rt>したまわ</rt></ruby>るのは、1984<ruby>年<rt>ねん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、42<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "据此，日本人的人口为1亿1973万6483人。跌破1亿2000万人是自1984年以来、时隔42年的第一次。",
+   "en": "According to it, the Japanese population was 119,736,483. This is the first time in 42 years, since 1984, that it has fallen below 120 million.",
+   "t": [38.4, 60.69]
+  },
+  {
+   "ja": "<ruby>日本人<rt>にほんじん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>より、およそ91<ruby>万<rt>まん</rt></ruby>7000<ruby>人<rt>にん</rt></ruby><ruby>減<rt>へ</rt></ruby>りました。<ruby>減少<rt>げんしょう</rt></ruby>は17<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で、<ruby>減<rt>へ</rt></ruby>った<ruby>人数<rt>にんずう</rt></ruby>も<ruby>割合<rt>わりあい</rt></ruby>も、<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた1968<ruby>年<rt>ねん</rt></ruby><ruby>以降<rt>いこう</rt></ruby>で<ruby>最大<rt>さいだい</rt></ruby>です。",
+   "zh": "日本人的人口比去年减少了约91万7000人。已连续17年减少，减少的人数和比例都是1968年开始调查以来最大的。",
+   "en": "The Japanese population fell by about 917,000 from last year. It is the 17th straight year of decline, and both the number and the rate of decrease were the largest since the survey began in 1968.",
+   "t": [61.39, 82.54]
+  },
+  {
+   "ja": "<ruby>人口<rt>じんこう</rt></ruby>が<ruby>減<rt>へ</rt></ruby>った<ruby>一番<rt>いちばん</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>生<rt>う</rt></ruby>まれる<ruby>子<rt>こ</rt></ruby>どもより、<ruby>亡<rt>な</rt></ruby>くなる<ruby>人<rt>ひと</rt></ruby>のほうが<ruby>多<rt>おお</rt></ruby>い「<ruby>自然<rt>しぜん</rt></ruby><ruby>減<rt>げん</rt></ruby>」です。",
+   "zh": "人口减少的最主要原因是去世的人比出生的孩子多的“自然减少”。",
+   "en": "The main reason the population fell is \"natural decrease,\" where more people die than children are born.",
+   "t": [83.24, 93.22]
+  },
+  {
+   "ja": "この1<ruby>年間<rt>ねんかん</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれた<ruby>子<rt>こ</rt></ruby>どもは、およそ67<ruby>万人<rt>まんにん</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最少<rt>さいしょう</rt></ruby>でした。<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>亡<rt>な</rt></ruby>くなった<ruby>人<rt>ひと</rt></ruby>は、およそ159<ruby>万人<rt>まんにん</rt></ruby>でした。",
+   "zh": "这一年出生的孩子约67万人，创历史最少。另一方面，去世的人约159万人。",
+   "en": "About 670,000 children were born in this one year, the fewest on record. Meanwhile, about 1.59 million people died.",
+   "t": [93.92, 110.34]
+  },
+  {
+   "ja": "その<ruby>結果<rt>けっか</rt></ruby>、<ruby>自然<rt>しぜん</rt></ruby><ruby>減<rt>げん</rt></ruby>は、およそ92<ruby>万<rt>まん</rt></ruby>3000<ruby>人<rt>にん</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最大<rt>さいだい</rt></ruby>になりました。",
+   "zh": "结果，自然减少约92万3000人，创历史最大。",
+   "en": "As a result, the natural decrease was about 923,000, the largest on record.",
+   "t": [111.04, 120.54]
+  },
+  {
+   "ja": "<ruby>都道府県<rt>とどうふけん</rt></ruby><ruby>別<rt>べつ</rt></ruby>に<ruby>見<rt>み</rt></ruby>ると、<ruby>日本人<rt>にほんじん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたのは<ruby>東京都<rt>とうきょうと</rt></ruby>だけで、<ruby>残<rt>のこ</rt></ruby>りの46の<ruby>道府県<rt>どうふけん</rt></ruby>では、すべて<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "按都道府县来看，日本人人口增加的只有东京都，其余46个道府县全部减少。",
+   "en": "Looking at each prefecture, Tokyo was the only one where the Japanese population increased, and it decreased in all of the remaining 46 prefectures.",
+   "t": [121.24, 134.61]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>に<ruby>住<rt>す</rt></ruby>む<ruby>外国人<rt>がいこくじん</rt></ruby>は、403<ruby>万<rt>まん</rt></ruby>1159<ruby>人<rt>にん</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>になりました。400<ruby>万人<rt>まんにん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えたのは、<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "另一方面，住在日本的外国人为403万1159人，创历史最多。超过400万人尚属首次。",
+   "en": "Meanwhile, the number of foreigners living in Japan was 4,031,159, the highest on record. It is the first time it has exceeded 4 million.",
+   "t": [135.31, 151.75]
+  },
+  {
+   "ja": "<ruby>外国人<rt>がいこくじん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>より、およそ35<ruby>万人<rt>まんにん</rt></ruby><ruby>増<rt>ふ</rt></ruby>えました。すべての<ruby>都道府県<rt>とどうふけん</rt></ruby>で<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "外国人人口比去年增加了约35万人。在所有都道府县都在增加。",
+   "en": "The foreign population increased by about 350,000 from last year. It increased in every prefecture.",
+   "t": [152.45, 164.93]
+  },
+  {
+   "ja": "<ruby>外国人<rt>がいこくじん</rt></ruby>は、<ruby>働<rt>はたら</rt></ruby>く<ruby>世代<rt>せだい</rt></ruby>の<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く、<ruby>工場<rt>こうじょう</rt></ruby>やお<ruby>店<rt>みせ</rt></ruby>、<ruby>介護<rt>かいご</rt></ruby>の<ruby>現場<rt>げんば</rt></ruby>など、さまざまな<ruby>仕事<rt>しごと</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>えています。",
+   "zh": "外国人中处于劳动年龄的年轻人很多，支撑着工厂、商店、护理一线等各种工作。",
+   "en": "Many foreigners are young people of working age, and they support a variety of jobs, such as in factories, shops, and nursing care.",
+   "t": [165.63, 178.95]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>生<rt>う</rt></ruby>まれる<ruby>子<rt>こ</rt></ruby>どもが<ruby>減<rt>へ</rt></ruby>って、<ruby>高齢者<rt>こうれいしゃ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えているため、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>不足<rt>ふそく</rt></ruby>が、ますます<ruby>大<rt>おお</rt></ruby>きな<ruby>課題<rt>かだい</rt></ruby>になっています。",
+   "zh": "在日本，出生的孩子在减少，老年人在增加，劳动力不足正成为越来越大的课题。",
+   "en": "In Japan, because fewer children are being born and the number of elderly people is growing, the shortage of workers is becoming an increasingly big issue.",
+   "t": [179.65, 192.78]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>子育<rt>こそだ</rt></ruby>ての<ruby>支援<rt>しえん</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>めるとともに、<ruby>外国人<rt>がいこくじん</rt></ruby>が<ruby>安心<rt>あんしん</rt></ruby>して<ruby>働<rt>はたら</rt></ruby>き、<ruby>暮<rt>く</rt></ruby>らせる<ruby>環境<rt>かんきょう</rt></ruby>づくりを<ruby>進<rt>すす</rt></ruby>めるとしています。",
+   "zh": "政府表示，将在加强育儿支援的同时，推进让外国人能安心工作和生活的环境建设。",
+   "en": "The government says it will strengthen support for raising children and also work to create an environment where foreigners can work and live with peace of mind.",
+   "t": [193.48, 206.75]
+  },
+  {
+   "ja": "<ruby>人口<rt>じんこう</rt></ruby>の<ruby>減少<rt>げんしょう</rt></ruby>は、<ruby>社会<rt>しゃかい</rt></ruby>や<ruby>経済<rt>けいざい</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>与<rt>あた</rt></ruby>えるため、<ruby>今後<rt>こんご</rt></ruby>の<ruby>対策<rt>たいさく</rt></ruby>が<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
+   "zh": "人口减少将对社会和经济产生重大影响，今后的对策备受关注。",
+   "en": "Because population decline has a big impact on society and the economy, attention is on future measures.",
+   "t": [207.45, 218.8]
+  }
+ ]
+}
