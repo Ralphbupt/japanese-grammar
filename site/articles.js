@@ -117,7 +117,7 @@
     else if (q('.ar-pod')) ga('article_podcast', { id: cur.id });
     else if (p && q('.ar-ja') && V.classList.contains('ar-cover')) p.classList.add('ar-open');
   });
-  function cover(on) { V.classList.toggle('ar-cover', on); var b = V.querySelector('.ar-show'); if (b) { b.setAttribute('aria-pressed', String(!on)); b.textContent = on ? t('显示文字', 'Text') : t('盖住文字', 'Text'); } if (!on) ga('article_show', { id: cur.id }); }
+  function cover(on) { if (V.classList.contains('ar-cover') === on) return; V.classList.toggle('ar-cover', on); var b = V.querySelector('.ar-show'); if (b) { b.setAttribute('aria-pressed', String(!on)); b.textContent = on ? t('显示文字', 'Text') : t('盖住文字', 'Text'); } if (!on) ga('article_show', { id: cur.id }); }
   V.addEventListener('change', function (e) { if (!e.target.matches('.ar-rate')) return; rate = +e.target.value; if (A && A.getAttribute('src')) { A.playbackRate = BASE * rate; tick(); } else V.querySelector('.ar-time').textContent = total(); try { localStorage.setItem(RK, String(rate)); } catch (x) {} ga('article_rate', { rate: rate }); });
   window.addEventListener('hashchange', route);
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', route); else route();
