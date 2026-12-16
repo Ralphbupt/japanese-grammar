@@ -1361,5 +1361,1395 @@
         ]
       }
     ]
+  },
+  {
+    "id": "n2-dk-231",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "これは、取引先から届いたメールです。",
+    "passage": "株式会社青山デザイン\n企画部　松田様\n\nいつもお世話になっております。丸井印刷の岡本です。\nこのたびは、会社案内パンフレット5,000部のお見積もりをご依頼いただき、ありがとうございました。\nさっそく社内で検討いたしましたが、ご希望の11月10日の納品となりますと、その時期は当社の印刷機がすでにほかの仕事で埋まっており、今回はお引き受けすることができません。せっかくお声をかけていただいたのに、誠に申し訳ございません。\nなお、納期に余裕のあるお仕事でしたら、ぜひまたお手伝いさせていただければと存じます。\n\n丸井印刷　岡本",
+    "tr": {
+      "zh": "青山设计股份有限公司\n企划部 松田先生/女士\n\n承蒙一直以来的关照。我是丸井印刷的冈本。\n这次承蒙您委托我们为5,000份公司简介册子报价，非常感谢。\n我们立即在公司内部进行了研究，但如果要在您希望的11月10日交货，那段时间本公司的印刷机已经被其他工作排满，这次无法承接。难得您找到我们，实在非常抱歉。\n另外，如果是交期比较宽裕的工作，我们很希望今后还能为您效劳。\n\n丸井印刷 冈本",
+      "en": "Aoyama Design Co., Ltd.\nMr/Ms Matsuda, Planning Department\n\nThank you for your continued business. This is Okamoto of Marui Printing.\nThank you for asking us for an estimate for 5,000 copies of your company brochure.\nWe looked into it at once, but for delivery on 10 November, as you wish, our presses are already fully booked with other work at that time, so we are unable to take on the job this time. We are very sorry, as you were kind enough to approach us.\nIf you have work with a less tight deadline, we would be glad to help you again.\n\nOkamoto, Marui Printing"
+    },
+    "questions": [
+      {
+        "q": "このメールで岡本さんが最も伝えたいことは何か。",
+        "tr": {
+          "zh": "冈本在这封邮件里最想传达的是什么？",
+          "en": "What does Okamoto most want to say in this email?"
+        },
+        "difficulty": 1,
+        "options": [
+          "印刷機が空くまで、見積もりの返事を待ってほしいということ。",
+          "部数を減らしてもらえれば、11月10日に間に合うということ。",
+          "希望の日までには印刷できないので、今回の仕事は断るということ。",
+          "次からは、納期をもっと早めに知らせてほしいということ。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「ご希望の11月10日の納品となりますと、その時期は当社の印刷機がすでにほかの仕事で埋まっており、今回はお引き受けすることができません」。\n推理：这封邮件是对报价委托的回复，核心是因为交期赶不上而谢绝这次工作，最后一句只是客套。",
+          "en": "Evidence: 「ご希望の11月10日の納品となりますと、その時期は当社の印刷機がすでにほかの仕事で埋まっており、今回はお引き受けすることができません」.\nReasoning: The mail answers a request for an estimate; its point is turning the job down because the deadline cannot be met. The last line is only courtesy."
+        },
+        "wrong": [
+          {
+            "zh": "邮件没有让对方等待，而是明确说「今回はお引き受けすることができません」。",
+            "en": "It doesn't ask them to wait; it says plainly 「今回はお引き受けすることができません」."
+          },
+          {
+            "zh": "邮件没有提出减少份数的方案，只说印刷机已经排满。",
+            "en": "No smaller print run is offered; it only says the presses are booked."
+          },
+          null,
+          {
+            "zh": "最后只说交期宽裕的工作愿意承接，并没有要求对方早点通知交期。",
+            "en": "The end only says they'd welcome work with an easier deadline; it doesn't ask to be told deadlines earlier."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-232",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "これは、市民センターから講座の申込者に届いたメールです。",
+    "passage": "「はじめてのパソコン講座」にお申し込みの皆様\n\n先日お送りしたご案内で、第2回の日付を「6月14日（土）」とお知らせしましたが、正しくは「6月15日（日）」でした。大変失礼いたしました。時間と会場は、ご案内のとおりです。\nこの訂正により第2回に出席できなくなった方は、お手数ですが、6月8日までに市民センターの窓口かお電話でお知らせください。第3回の講座の際に、第2回で使った資料をお渡しします。\nなお、第1回と第3回の日程に変更はありません。\n\nみどり市民センター",
+    "tr": {
+      "zh": "报名“初次学电脑讲座”的各位：\n\n前几天发送的通知中，我们把第2讲的日期写成了“6月14日（周六）”，正确的是“6月15日（周日）”。非常抱歉。时间和地点与通知相同。\n因这次更正而无法出席第2讲的人，麻烦您在6月8日之前到市民中心窗口或打电话告知。我们会在第3讲时把第2讲用过的资料交给您。\n另外，第1讲和第3讲的日程没有变化。\n\n绿市民中心",
+      "en": "To everyone who has applied for 'PC Course for Beginners'\n\nIn the notice we sent the other day, we gave the date of the second session as Saturday 14 June; the correct date is Sunday 15 June. We apologise. The time and place are as stated in the notice.\nIf this correction means you can no longer attend the second session, please let us know at the Civic Centre counter or by phone by 8 June. We will give you the handouts from the second session at the third session.\nThe dates of the first and third sessions have not changed.\n\nMidori Civic Centre"
+    },
+    "questions": [
+      {
+        "q": "6月15日に用事があって講座に行けない人は、どうしなければならないか。",
+        "tr": {
+          "zh": "6月15日有事不能去上课的人，必须怎么做？",
+          "en": "What must someone do who has plans on 15 June and cannot go to the course?"
+        },
+        "difficulty": 1,
+        "options": [
+          "6月14日に、第2回の講座を代わりに受けに行く。",
+          "6月15日のうちに、センターへ資料を取りに行く。",
+          "第3回の講座の申し込みを、電話でやり直す。",
+          "6月8日までに、センターに来られないことを伝える。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「この訂正により第2回に出席できなくなった方は、お手数ですが、6月8日までに市民センターの窓口かお電話でお知らせください」。\n推理：6月15日是第2讲的正确日期，那天去不了就属于「出席できなくなった方」，要在8日前通知中心。\n容易错：14日是写错的日期，那天并没有课。",
+          "en": "Evidence: 「この訂正により第2回に出席できなくなった方は、お手数ですが、6月8日までに市民センターの窓口かお電話でお知らせください」.\nReasoning: The 15th is the real date of session 2, so such a person must tell the centre by the 8th.\nTrap: The 14th was the wrong date; there is no class then."
+        },
+        "wrong": [
+          {
+            "zh": "14日是之前写错的日期，那天没有课。",
+            "en": "The 14th was the misprinted date; there is no session that day."
+          },
+          {
+            "zh": "资料是在第3讲时交给本人，不用当天去取。",
+            "en": "The handouts are given out at the third session, not collected on the 15th."
+          },
+          {
+            "zh": "第3讲的日程没有变化，不需要重新报名。",
+            "en": "The third session is unchanged; no new application is needed."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-233",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "これは、通信販売の会社から客に届いたメールです。",
+    "passage": "山本様\n\nこのたびは「さくらモール」をご利用いただき、ありがとうございます。\nご注文の電気ポット（白）は、メーカーからの入荷が遅れており、お届けが12月20日ごろになる見込みです。お約束の日にお届けできず、誠に申し訳ございません。\nつきましては、次のどちらかをお選びください。\n①このまま20日ごろのお届けをお待ちいただく\n②同じ型の黒に変更し、すぐに発送する\n①の場合、ご連絡は不要です。②をご希望の場合は、12月5日までにこのメールにご返信ください。ご注文の取り消しも、同じ方法で承ります。\n\nさくらモール",
+    "tr": {
+      "zh": "山本先生/女士：\n\n感谢您这次使用“樱花商城”。\n您订购的电热水壶（白色）因厂家到货延迟，预计12月20日左右才能送达。没能在约定的日期送到，实在非常抱歉。\n因此，请从以下两种方式中选择一种。\n①就这样等待20日左右送达\n②换成同型号的黑色，马上发货\n选①的话，不需要联系我们。如果希望选②，请在12月5日之前回复这封邮件。取消订单也用同样的方法受理。\n\n樱花商城",
+      "en": "Dear Mr/Ms Yamamoto,\n\nThank you for shopping at Sakura Mall.\nThe electric kettle (white) you ordered has been delayed by the maker and is now expected to reach you around 20 December. We are very sorry not to deliver it on the promised date.\nPlease choose one of the following.\n(1) Wait for delivery around the 20th as things are\n(2) Change to the same model in black, sent out at once\nFor (1) you need not contact us. If you would like (2), please reply to this email by 5 December. Cancellations are accepted the same way.\n\nSakura Mall"
+    },
+    "questions": [
+      {
+        "q": "白いポットを、予定より遅れても受け取りたい人は、どうすればいいか。",
+        "tr": {
+          "zh": "即使比预定晚也想收到白色热水壶的人，应该怎么做？",
+          "en": "What should someone do who wants the white kettle even if it comes late?"
+        },
+        "difficulty": 1,
+        "options": [
+          "一度注文を取り消して、改めて注文する。",
+          "12月5日までに、このメールに返信する。",
+          "色を変えずに送るよう、店に電話で頼む。",
+          "店には何も連絡せず、品物が届くのを待つ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「①このまま20日ごろのお届けをお待ちいただく」「①の場合、ご連絡は不要です」。\n推理：要白色的、愿意等，就是方案①，不需要联系，只要等着就行。\n容易错：「12月5日までに返信」只针对换黑色或取消订单的人。",
+          "en": "Evidence: 「①このまま20日ごろのお届けをお待ちいただく」「①の場合、ご連絡は不要です」.\nReasoning: Keeping the white one and waiting is option (1), which needs no contact at all.\nTrap: Replying by the 5th is only for switching to black or cancelling."
+        },
+        "wrong": [
+          {
+            "zh": "取消订单就收不到这台热水壶了，没有必要重新下单。",
+            "en": "Cancelling would lose the order; there is no need to order again."
+          },
+          {
+            "zh": "回复邮件是换黑色或取消订单时才需要做的。",
+            "en": "Replying is only needed to switch to black or to cancel."
+          },
+          {
+            "zh": "选①不需要任何联系，而且联系方式是回复邮件，不是打电话。",
+            "en": "Option (1) needs no contact, and contact is by replying to the email, not by phone."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-234",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、同じ会社の人から届いたメールです。",
+    "passage": "吉田さん\n\nお疲れさまです。広報課の中川です。\n先月お貸ししたデジタルカメラの件で、ご連絡しました。実は、来週18日（水）の新商品の撮影で、あのカメラを使うことになりました。お忙しいところ恐縮ですが、17日（火）の夕方までに、広報課の私の机まで返していただけないでしょうか。充電器も一緒にお願いします。\nまだお使いになる予定がある場合は、撮影が終わったあと、19日以降にまたお貸しできますので、遠慮なくおっしゃってください。\n\n中川",
+    "tr": {
+      "zh": "吉田：\n\n辛苦了。我是宣传科的中川。\n关于上个月借给你的数码相机，跟你联系一下。是这样的，下周18日（周三）拍摄新产品时要用那台相机。百忙之中不好意思，能不能请你在17日（周二）傍晚之前还到宣传科我的桌子上？充电器也请一起还回来。\n如果你还打算用，拍摄结束后，19日以后可以再借给你，请不用客气，跟我说一声。\n\n中川",
+      "en": "Yoshida-san,\n\nThanks for your hard work. This is Nakagawa from PR.\nI'm writing about the digital camera I lent you last month. As it happens, we will be using it for the new-product shoot next Wednesday, the 18th. I'm sorry to trouble you when you're busy, but could you return it to my desk in PR by Tuesday evening, the 17th? The charger too, please.\nIf you still need it, I can lend it to you again from the 19th, after the shoot, so just let me know.\n\nNakagawa"
+    },
+    "questions": [
+      {
+        "q": "このメールの内容と合うものはどれか。",
+        "tr": {
+          "zh": "哪一项符合这封邮件的内容？",
+          "en": "Which of the following matches the email?"
+        },
+        "difficulty": 2,
+        "options": [
+          "吉田さんは、必要なら撮影の翌日からまたカメラを借りられる。",
+          "中川さんは、17日の夕方に吉田さんの席までカメラを取りに行く。",
+          "吉田さんは、18日の撮影にカメラを持って参加することになった。",
+          "中川さんは、カメラより先に充電器を返してほしいと思っている。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「まだお使いになる予定がある場合は、撮影が終わったあと、19日以降にまたお貸しできます」。\n推理：拍摄在18日，「19日以降」就是拍摄的第二天以后；「まだお使いになる予定がある場合」等于「必要なら」。",
+          "en": "Evidence: 「まだお使いになる予定がある場合は、撮影が終わったあと、19日以降にまたお貸しできます」.\nReasoning: The shoot is on the 18th, so 'from the 19th' is the day after; 'if you still plan to use it' equals 'if needed'."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "是请吉田「私の机まで返して」，中川不会去取。",
+            "en": "Yoshida is asked to bring it 「私の机まで」; Nakagawa won't come for it."
+          },
+          {
+            "zh": "要拍摄的是中川他们，吉田只需要在17日前把相机还回去。",
+            "en": "Nakagawa's team does the shoot; Yoshida only has to return the camera by the 17th."
+          },
+          {
+            "zh": "邮件说充电器「一緒に」还，不是先还。",
+            "en": "The charger is to come 「一緒に」, with the camera, not first."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-235",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、小学校から保護者に配られたお知らせです。",
+    "passage": "保護者の皆様\n\n10月24日（金）の遠足について、お知らせします。\n当日の朝6時の時点で雨が降っている場合は、遠足を中止し、学校で通常の授業を行います。その際も給食はありませんので、お弁当と水筒は忘れずに持たせてください。あわせて、時間割どおりの教科書もご用意ください。中止の場合は、6時半までに学校のホームページでお知らせします。\nなお、朝の時点で雨が降っていなければ、予報が雨でも予定どおり出発します。念のため、雨具を必ず持たせてください。\n\n東小学校",
+    "tr": {
+      "zh": "各位家长：\n\n关于10月24日（周五）的远足，现通知如下。\n当天早上6点时如果在下雨，远足取消，在学校照常上课。那种情况下也没有学校供餐，所以请一定让孩子带上便当和水壶。同时也请准备好按课程表要用的课本。如果取消，会在6点半之前在学校网站上通知。\n另外，如果早上那时没有下雨，即使预报有雨，也会按原计划出发。为防万一，请务必让孩子带上雨具。\n\n东小学",
+      "en": "Dear Parents,\n\nThis is about the school trip on Friday 24 October.\nIf it is raining at 6 a.m. that day, the trip will be cancelled and ordinary lessons held at school. There will be no school lunch even then, so please make sure your child brings a packed lunch and a water bottle. Please also prepare the textbooks for that day's timetable. A cancellation will be announced on the school website by 6:30.\nIf it is not raining in the morning, we will set off as planned even if rain is forecast. Please be sure to send your child with rain gear, just in case.\n\nHigashi Elementary School"
+    },
+    "questions": [
+      {
+        "q": "当日の朝6時に雨が降っていた場合、保護者は子どもに何を持たせなければならないか。",
+        "tr": {
+          "zh": "如果当天早上6点在下雨，家长必须让孩子带什么？",
+          "en": "If it is raining at 6 a.m. that day, what must parents send with their child?"
+        },
+        "difficulty": 2,
+        "options": [
+          "給食があるので、その日の授業の教科書だけを持たせる。",
+          "弁当と水筒のほかに、その日の授業の教科書を持たせる。",
+          "遠足の荷物に加えて、雨具を忘れずに持たせる。",
+          "ホームページを見て、遠足の荷物か教科書を選ぶ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「その際も給食はありませんので、お弁当と水筒は忘れずに持たせてください。あわせて、時間割どおりの教科書もご用意ください」。\n推理：下雨→远足取消、照常上课；没有供餐所以要带便当和水壶，「あわせて」再加上当天的课本。\n容易错：雨具是不下雨照常出发时的要求。",
+          "en": "Evidence: 「その際も給食はありませんので、お弁当と水筒は忘れずに持たせてください。あわせて、時間割どおりの教科書もご用意ください」.\nReasoning: Rain means no trip and normal lessons; no school lunch, so lunch and a bottle, plus 「あわせて」 the day's textbooks.\nTrap: The rain gear rule is for when the trip goes ahead."
+        },
+        "wrong": [
+          {
+            "zh": "通知说「その際も給食はありません」，所以还要带便当和水壶。",
+            "en": "The notice says 「その際も給食はありません」, so lunch and a bottle are needed too."
+          },
+          null,
+          {
+            "zh": "下雨时远足取消，「雨具を必ず」是针对照常出发的情况。",
+            "en": "In rain the trip is off; 「雨具を必ず」 is for the case where it goes ahead."
+          },
+          {
+            "zh": "6点已在下雨就一定取消，不需要看网站再选，要带的东西已经定了。",
+            "en": "Rain at 6 means certain cancellation; what to bring is fixed, nothing to choose from the website."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-236",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "これは、ホテルの客室に置かれたお知らせです。",
+    "passage": "ご宿泊のお客様へ\n\n本日、1階大浴場の給湯設備に不具合が見つかりました。修理のため、本日に限り、大浴場の営業を22時で終了させていただきます（通常は24時まで）。明朝は6時から通常どおりご利用いただけます。\nご不便をおかけするおわびとして、22時以降に入浴をご希望のお客様には、徒歩3分の日帰り温泉「ゆらり」の入浴券をお渡しいたします。お部屋の鍵をお持ちのうえ、フロントまでお越しください。なお、客室のお風呂は通常どおりお使いいただけます。\n\nホテル港の風　支配人",
+    "tr": {
+      "zh": "致各位住店客人：\n\n今天发现1楼大浴场的热水设备出现故障。为进行维修，仅限今天，大浴场营业到22点结束（平时到24点）。明早6点起可照常使用。\n为表示给您带来不便的歉意，22点以后希望洗浴的客人，我们将送上步行3分钟的当日温泉“由良里”的入浴券。请带上房间钥匙到前台来。另外，客房内的浴室可照常使用。\n\n港之风酒店 经理",
+      "en": "To our guests\n\nToday a fault was found in the hot-water system of the large bath on the first floor. For repairs, today only, the large bath will close at 10 p.m. (normally midnight). From 6 a.m. tomorrow it can be used as usual.\nTo apologise for the inconvenience, guests who wish to bathe after 10 p.m. will be given a ticket for Yurari, a day-use hot spring three minutes' walk away. Please come to the front desk with your room key. The baths in the guest rooms can be used as usual.\n\nManager, Hotel Minato no Kaze"
+    },
+    "questions": [
+      {
+        "q": "今夜23時ごろ、大きなお風呂に入りたい客は、どうすればいいか。",
+        "tr": {
+          "zh": "今晚23点左右想泡大浴池的客人，应该怎么做？",
+          "en": "What should a guest do who wants a big bath at about 11 tonight?"
+        },
+        "difficulty": 1,
+        "options": [
+          "大浴場の入り口で、部屋の鍵を見せてから入る。",
+          "明日の朝6時になるまで待ち、大浴場に入る。",
+          "部屋の鍵を持って、温泉施設へ直接行って入る。",
+          "部屋の鍵を持って、まずフロントで券を受け取る。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「22時以降に入浴をご希望のお客様には、徒歩3分の日帰り温泉「ゆらり」の入浴券をお渡しいたします。お部屋の鍵をお持ちのうえ、フロントまでお越しください」。\n推理：大浴场今晚22点关门，23点想泡大浴池只能去温泉，但要先带钥匙去前台领券。\n容易错：钥匙是给前台看的，不是直接拿去温泉。",
+          "en": "Evidence: 「22時以降に入浴をご希望のお客様には、徒歩3分の日帰り温泉「ゆらり」の入浴券をお渡しいたします。お部屋の鍵をお持ちのうえ、フロントまでお越しください」.\nReasoning: The hotel bath closes at 10 tonight, so at 11 the way is the hot spring, with a ticket picked up at the front desk first.\nTrap: The key is shown at the desk, not at the hot spring."
+        },
+        "wrong": [
+          {
+            "zh": "今晚大浴场22点就关门了，23点进不去。",
+            "en": "The large bath closes at 10 tonight; it can't be used at 11."
+          },
+          {
+            "zh": "明早6点可以用，但问题问的是今晚想泡的人，今晚有温泉券的办法。",
+            "en": "It reopens at 6, but the question is about tonight, and tonight there is the hot-spring ticket."
+          },
+          {
+            "zh": "需要先在前台领入浴券，钥匙是在前台出示的。",
+            "en": "A ticket must be picked up at the front desk first; the key is shown there."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-237",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、市民ホールのホームページに掲載されたお知らせです。",
+    "passage": "忘れ物についてのお知らせ\n\n11月3日（月）の「市民音楽祭」の会場で、次の忘れ物をお預かりしています。黒い折りたたみ傘、青いマフラー、子ども用の手袋（片方）などです。\n心当たりのある方は、1階の事務室までお越しください。品物の色や特徴、なくした場所などをお聞きしたうえでお返しします。ご本人がお越しになれない場合は、ご家族の方でもかまいません。\n保管期間は11月30日までです。期間を過ぎたものは、警察に届けます。お電話での取り置きのご依頼はお受けしておりませんので、ご了承ください。\n\nみなと市民ホール",
+    "tr": {
+      "zh": "关于遗失物品的通知\n\n在11月3日（周一）“市民音乐节”的会场，我们保管着以下遗失物品：黑色折叠伞、蓝色围巾、儿童手套（一只）等。\n如有线索，请到1楼办公室来。我们会询问物品的颜色、特征以及遗失地点等之后归还。本人不能前来的话，家人也可以。\n保管期限到11月30日。过了期限的物品将交给警察。我们不接受电话预留，敬请谅解。\n\n港市民会馆",
+      "en": "Lost property\n\nThe following items left at the Citizens' Music Festival on Monday 3 November are being kept: a black folding umbrella, a blue scarf, a child's glove (one only) and others.\nIf you think something is yours, please come to the office on the first floor. We will return it after asking about its colour, features, where you lost it and so on. If you cannot come yourself, a member of your family may come instead.\nItems are kept until 30 November. After that they will be handed to the police. Please note that we cannot hold items for you on request by phone.\n\nMinato Civic Hall"
+    },
+    "questions": [
+      {
+        "q": "このお知らせの内容と合うものはどれか。",
+        "tr": {
+          "zh": "哪一项符合这则通知的内容？",
+          "en": "Which of the following matches the notice?"
+        },
+        "difficulty": 2,
+        "options": [
+          "電話をしておけば、12月以降も取っておいてもらえる。",
+          "受け取るときは、身分を示す書類を見せる必要がある。",
+          "11月30日を過ぎると、忘れ物はホールで処分される。",
+          "本人が行けなくても、家族に受け取りに行ってもらえる。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「ご本人がお越しになれない場合は、ご家族の方でもかまいません」。\n推理：本人来不了，家人去也可以，就是可以请家人代领。\n容易错：过期的物品是「警察に届けます」，不是在会馆处理掉。",
+          "en": "Evidence: 「ご本人がお越しになれない場合は、ご家族の方でもかまいません」.\nReasoning: If you can't come, a family member may come, i.e. collect it for you.\nTrap: Unclaimed items go to the police (「警察に届けます」), not thrown away by the hall."
+        },
+        "wrong": [
+          {
+            "zh": "通知说「お電話での取り置きのご依頼はお受けしておりません」。",
+            "en": "The notice says 「お電話での取り置きのご依頼はお受けしておりません」."
+          },
+          {
+            "zh": "领取时会问颜色、特征和遗失地点，没有提到要出示证件。",
+            "en": "They ask about colour, features and place; no ID document is mentioned."
+          },
+          {
+            "zh": "过期的物品「警察に届けます」，不是由会馆处理。",
+            "en": "After the period items 「警察に届けます」; the hall doesn't dispose of them."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-238",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、就職の面接を受けた人が会社に送ったメールです。",
+    "passage": "株式会社ひだまり出版\n人事部　森本様\n\n本日、編集職の面接を受けました大野美咲と申します。\nお忙しい中、お時間をいただき、誠にありがとうございました。編集長のお話から、一冊の本ができるまでに多くの人が関わっていることがよく分かり、御社で働きたいという気持ちがいっそう強くなりました。\n一点、確認させていただけますでしょうか。面接の際、次の選考では作文があるとうかがいました。テーマは当日に発表されるのでしょうか。事前に準備しておくべきことがございましたら、教えていただけますと幸いです。\n\n大野美咲",
+    "tr": {
+      "zh": "日光出版股份有限公司\n人事部 森本先生/女士\n\n我是今天参加了编辑岗位面试的大野美咲。\n百忙之中抽出时间，非常感谢。听了总编的介绍，我深刻地了解到一本书的诞生需要很多人参与，想在贵公司工作的心情更加强烈了。\n有一点想确认一下。面试时听说下一轮选拔有作文。题目是当天公布的吗？如果有需要事先准备的事情，能告诉我的话就太好了。\n\n大野美咲",
+      "en": "Hidamari Publishing Co., Ltd.\nMr/Ms Morimoto, Human Resources\n\nMy name is Misaki Ono; I had an interview for an editorial position today.\nThank you very much for taking the time to see me when you are so busy. Listening to the chief editor, I came to see how many people are involved before a single book is finished, and my wish to work for your company has grown even stronger.\nMay I check one thing? At the interview I was told there will be an essay in the next stage of selection. Will the topic be announced on the day? If there is anything I should prepare in advance, I would be grateful if you could let me know.\n\nMisaki Ono"
+    },
+    "questions": [
+      {
+        "q": "このメールの目的として、最も適当なものはどれか。",
+        "tr": {
+          "zh": "作为这封邮件的目的，最合适的是哪一项？",
+          "en": "Which best describes the purpose of this email?"
+        },
+        "difficulty": 2,
+        "options": [
+          "面接のお礼を述べ、次の選考の作文について尋ねること",
+          "面接のお礼を述べ、選考の結果がいつ出るか尋ねること",
+          "面接で十分に話せなかった、自分の長所を伝えること",
+          "編集長の話について、感想と疑問点を伝えること"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「お忙しい中、お時間をいただき、誠にありがとうございました」；「次の選考では作文があるとうかがいました。テーマは当日に発表されるのでしょうか」。\n推理：邮件先感谢面试，再询问下一轮作文的题目和准备，两部分合起来就是目的。",
+          "en": "Evidence: 「お忙しい中、お時間をいただき、誠にありがとうございました」; 「次の選考では作文があるとうかがいました。テーマは当日に発表されるのでしょうか」.\nReasoning: The mail first thanks them for the interview, then asks about the essay topic and preparation; together that is its purpose."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "她问的是作文题目和准备，没有问选拔结果什么时候出来。",
+            "en": "She asks about the essay topic and preparation, not when results come out."
+          },
+          {
+            "zh": "邮件里没有补充介绍自己的长处。",
+            "en": "The mail adds nothing about her strengths."
+          },
+          {
+            "zh": "她对总编的话只说了感想，提问是关于下一轮的作文。",
+            "en": "About the editor's talk she only gives her impression; her question is about the essay."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-239",
+    "type": "short",
+    "difficulty": 2,
+    "intro": "これは、クリーニング店に貼られたお知らせです。",
+    "passage": "料金改定のお知らせ\n\n日ごろより白鳥クリーニングをご利用いただき、ありがとうございます。\n燃料費などの値上がりが続いており、大変心苦しいのですが、4月1日のお預かり分より、ワイシャツ1枚の料金を180円から220円に改めさせていただきます。その他の品物の料金は変わりません。\nただし、ポイントカード会員の方は、4月中にお預かりするワイシャツに限り、これまでの料金で承ります。\nなお、3月中にお預かりした品物は、お受け取りが4月以降になっても旧料金です。\n\n白鳥クリーニング",
+    "tr": {
+      "zh": "价格调整通知\n\n感谢您一直以来光顾白鸟洗衣店。\n由于燃料费等持续上涨，非常过意不去，从4月1日收的衣物起，衬衫每件的价格由180日元调整为220日元。其他物品的价格不变。\n但是，积分卡会员仅限4月内送洗的衬衫，按原来的价格收取。\n另外，3月内送洗的物品，即使4月以后才取，也按旧价格。\n\n白鸟洗衣店",
+      "en": "Notice of price change\n\nThank you for always using Shiratori Cleaning.\nFuel and other costs keep rising, and with great regret we will change the price of a shirt from ¥180 to ¥220 for items left with us from 1 April. Prices for other items are unchanged.\nHowever, for point-card members, shirts left with us during April only will still be charged the old price.\nItems left with us in March will be charged the old price even if collected in April or later.\n\nShiratori Cleaning"
+    },
+    "questions": [
+      {
+        "q": "次のうち、ワイシャツ1枚が220円になるのはどれか。",
+        "tr": {
+          "zh": "以下哪种情况，衬衫每件是220日元？",
+          "en": "In which case does one shirt cost ¥220?"
+        },
+        "difficulty": 2,
+        "options": [
+          "会員ではない人が、3月30日に預けて4月5日に受け取る。",
+          "会員の人が、4月10日に預けて4月15日に受け取る。",
+          "会員の人が、3月25日に預けて4月3日に受け取る。",
+          "会員ではない人が、4月2日に預けて4月6日に受け取る。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「4月1日のお預かり分より、ワイシャツ1枚の料金を180円から220円に」；「3月中にお預かりした品物は、お受け取りが4月以降になっても旧料金です」。\n推理：价格看送洗日，不看取件日。4月送洗的非会员是220日元；会员4月内送洗仍是旧价。",
+          "en": "Evidence: 「4月1日のお預かり分より、ワイシャツ1枚の料金を180円から220円に」; 「3月中にお預かりした品物は、お受け取りが4月以降になっても旧料金です」.\nReasoning: The price depends on the drop-off date, not pick-up. A non-member leaving it in April pays ¥220; members keep the old price for April drop-offs."
+        },
+        "wrong": [
+          {
+            "zh": "3月送洗的物品即使4月取也是旧价格180日元。",
+            "en": "Shirts left in March cost the old ¥180 even if collected in April."
+          },
+          {
+            "zh": "会员4月内送洗的衬衫仍按原来的价格。",
+            "en": "Members still pay the old price for shirts left during April."
+          },
+          {
+            "zh": "3月送洗，而且是会员，按旧价格。",
+            "en": "Left in March, and by a member: the old price."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-240",
+    "type": "short",
+    "difficulty": 1,
+    "intro": "これは、社内で送られたメールです。",
+    "passage": "技術部　石川さん\n\nお疲れさまです。総務部の西田です。\n社内報12月号に載せる「新しい検査装置の紹介」の原稿ができましたので、添付いたします。専門的な内容が多いため、説明に誤りがないか、確認していただけないでしょうか。\n印刷会社への入稿が12月5日ですので、お手数ですが、12月2日（月）までにご返信いただけると助かります。修正がある場合は、原稿に直接書き込んでいただいてかまいません。特に問題がなければ、「問題なし」の一言だけで結構です。\n\n西田",
+    "tr": {
+      "zh": "技术部 石川：\n\n辛苦了。我是总务部的西田。\n刊登在内部刊物12月号上的《新检测装置介绍》的稿子写好了，附在邮件里。因为专业内容很多，能不能请你确认一下说明有没有错误？\n交给印刷公司的截稿日是12月5日，麻烦你在12月2日（周一）之前回复，就帮大忙了。如果有要修改的地方，直接写在稿子上也没关系。如果没什么问题，只回一句“没问题”就可以。\n\n西田",
+      "en": "Ishikawa-san, Engineering\n\nThanks for your hard work. This is Nishida from General Affairs.\nThe draft of 'Introducing Our New Inspection Equipment' for the December issue of the company newsletter is ready, and I've attached it. There's a lot of technical content, so could you check whether the explanations contain any mistakes?\nIt goes to the printer on 5 December, so I'd be grateful if you could reply by Monday 2 December. If anything needs correcting, feel free to write directly on the draft. If there's no problem, just 'no problems' is enough.\n\nNishida"
+    },
+    "questions": [
+      {
+        "q": "石川さんがしなければならないことは何か。",
+        "tr": {
+          "zh": "石川必须做的是什么？",
+          "en": "What does Ishikawa have to do?"
+        },
+        "difficulty": 1,
+        "options": [
+          "5日までに原稿を直して、印刷会社に直接送る。",
+          "2日までに内容に誤りがないか見て、西田さんに返事をする。",
+          "2日までに、検査装置についての原稿を書いて送る。",
+          "原稿に問題があれば、西田さんに会って直し方を説明する。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「説明に誤りがないか、確認していただけないでしょうか」「12月2日（月）までにご返信いただけると助かります」。\n推理：稿子已经写好，石川要做的是检查说明有没有错，并在2日前回复西田（没问题也要回一句）。",
+          "en": "Evidence: 「説明に誤りがないか、確認していただけないでしょうか」「12月2日（月）までにご返信いただけると助かります」.\nReasoning: The draft already exists; Ishikawa must check it for errors and reply to Nishida by the 2nd, even if only 'no problems'."
+        },
+        "wrong": [
+          {
+            "zh": "5日是总务部交给印刷公司的日子，石川是在2日前回复西田。",
+            "en": "The 5th is when General Affairs sends it to the printer; Ishikawa replies to Nishida by the 2nd."
+          },
+          null,
+          {
+            "zh": "稿子已经写好并附上了，石川只需要检查。",
+            "en": "The draft is already written and attached; Ishikawa only checks it."
+          },
+          {
+            "zh": "要修改的话「原稿に直接書き込んで」就行，不需要见面说明。",
+            "en": "Corrections can be written 「原稿に直接」; no meeting is needed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-241",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "パン屋を始めて十年になる。開店したころは、トレーとトングを店の奥のレジの横に置いていた。ところが、入ってきた客の多くは、何も持たずに棚を一回りし、そのまま出て行ってしまう。そこで試しに入り口のすぐ横に移してみると、売り上げがはっきり伸びた。客はトレーを手にしたとたん、「買う人」になるのだ。トレーを持っていると、パンが一つだけではなんとなく寂しく、もう一つ載せたくなる。今では、トレーも少し大きめのものを選んでいる。パンを並べる棚と同じくらい、トレーの置き場所も大事な売り場なのである。",
+    "tr": {
+      "zh": "我开面包店已经十年了。刚开店时，托盘和夹子放在店里面收银台的旁边。可是，进店的客人大多什么都不拿，在货架间转一圈就直接走了。于是我试着把它们挪到入口旁边，结果营业额明显上升了。客人一拿起托盘，就成了“要买东西的人”。拿着托盘的话，只放一个面包总觉得有点冷清，就想再放一个。现在，我连托盘也选稍大一点的。和摆面包的货架一样，托盘放在哪里也是重要的卖场。",
+      "en": "I have run a bakery for ten years. When I opened, the trays and tongs were at the back, next to the till. But many customers walked once round the shelves without picking anything up and went straight out again. So I tried moving them right next to the entrance, and sales clearly rose. The moment customers take a tray, they become 'people who buy'. With a tray in your hands, a single roll looks somehow lonely, and you want to add another. These days I even choose slightly larger trays. Where the trays are kept is as much a part of the shop floor as the shelves the bread sits on."
+    },
+    "questions": [
+      {
+        "q": "「買う人」になるとあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说成了“要买东西的人”，是什么意思？",
+          "en": "What does 'become people who buy' mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "トレーを持つと、たくさんのパンを買わなければならないと感じるようになる。",
+          "トレーを持った客は、店の人から買い物客として丁寧に扱われるようになる。",
+          "トレーを持つと、ただ見るのではなく、買うつもりで棚を見るようになる。",
+          "トレーを持った客は、何も買わずに店を出ることが許されなくなる。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「入ってきた客の多くは、何も持たずに棚を一回りし、そのまま出て行ってしまう」；「客はトレーを手にしたとたん、「買う人」になるのだ」。\n推理：没拿托盘时只是看看就走，拿了托盘就进入了要买的状态。「買う人」指客人自己的心态变成买东西的人。",
+          "en": "Evidence: 「入ってきた客の多くは、何も持たずに棚を一回りし、そのまま出て行ってしまう」; 「客はトレーを手にしたとたん、「買う人」になるのだ」.\nReasoning: Without a tray people just looked and left; holding one puts them in the mood to buy. It is about the customer's own frame of mind."
+        },
+        "wrong": [
+          {
+            "zh": "文中只说想「もう一つ」，不是觉得「必须」买很多。",
+            "en": "The text only says one wants 「もう一つ」, not that one feels obliged to buy a lot."
+          },
+          {
+            "zh": "文中讲的是客人自己的变化，没有提店员怎么对待客人。",
+            "en": "The text is about the customer's own change, not how staff treat them."
+          },
+          null,
+          {
+            "zh": "文中没有说拿了托盘就不能空手离开，这太绝对了。",
+            "en": "Nothing says a customer with a tray may not leave without buying; too strong."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-242",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "包丁は、よく切れるものほど危ないと思っていた。だから、切れ味が落ちても、しばらくはそのまま使っていた。ところが、商店街の刃物店で研ぎ方を教わったとき、店主に「けがをするのは、切れない包丁のほうですよ」と言われた。切れない刃でトマトを切ろうとすると、皮の上で刃がすべる。そこで思わず力を入れると、刃が予想しない方向へ動き、指を切ってしまうのだという。それ以来、月に一度は自分で包丁を研ぐようになった。研いだばかりの刃は、トマトに軽く当てるだけで、すっと入っていく。",
+    "tr": {
+      "zh": "我一直以为菜刀越快越危险。所以刀变钝了，也照样用了很久。可是，在商店街的刀具店学磨刀时，店主对我说：“容易伤到手的，是不快的刀。”用钝刀切番茄，刀刃会在皮上打滑。这时不由得一用力，刀就会往意想不到的方向走，切到手指。从那以后，我每个月都会自己磨一次刀。刚磨好的刀，只要轻轻碰到番茄，就会一下子切进去。",
+      "en": "I used to think the sharper a kitchen knife, the more dangerous it was. So even when it got dull, I kept using it as it was for a long time. But when I learned how to sharpen at a cutlery shop in the shopping street, the owner told me, 'It's the blunt knife that cuts you.' When you try to cut a tomato with a blunt blade, it slides on the skin. Without thinking you press harder, and the blade moves where you didn't expect and cuts your finger, he said. Since then I sharpen my knife myself once a month. A freshly sharpened blade slips into a tomato as soon as you touch it lightly."
+    },
+    "questions": [
+      {
+        "q": "刃物店の店主の考えに合うのはどれか。",
+        "tr": {
+          "zh": "哪一项符合刀具店店主的想法？",
+          "en": "Which matches the cutlery shop owner's view?"
+        },
+        "difficulty": 2,
+        "options": [
+          "トマトのような柔らかい物は、切れない包丁で切るほうが安全だ。",
+          "よく切れる包丁は、少しの力でも指まで切れてしまうので危ない。",
+          "包丁は、月に一度は専門の店で研いでもらうのが安全だ。",
+          "切れない包丁は、余計な力が必要になるので、かえって危ない。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「けがをするのは、切れない包丁のほうですよ」；「そこで思わず力を入れると、刃が予想しない方向へ動き、指を切ってしまう」。\n推理：钝刀会打滑，人就会用力，刀就乱走伤到手，所以「余計な力が必要」→「かえって危ない」。\n容易错：“越快越危险”是作者以前的想法。",
+          "en": "Evidence: 「けがをするのは、切れない包丁のほうですよ」; 「そこで思わず力を入れると、刃が予想しない方向へ動き、指を切ってしまう」.\nReasoning: A blunt blade slips, you push harder, it goes astray and cuts you, so needing extra force makes it more dangerous.\nTrap: 'Sharper is more dangerous' was the writer's old belief."
+        },
+        "wrong": [
+          {
+            "zh": "店主正是用切番茄的例子说明钝刀危险。",
+            "en": "The owner uses the tomato precisely to show that a blunt knife is dangerous."
+          },
+          {
+            "zh": "这是作者以前的想法，店主正好说相反的话。",
+            "en": "That was the writer's former belief; the owner says the opposite."
+          },
+          {
+            "zh": "作者是「自分で」磨刀，店主也没说要请专门的店磨。",
+            "en": "The writer sharpens it 「自分で」; the owner never says to have a shop do it."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-243",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "夕方、五歳の息子と公園から帰る途中、「ぼくの影、お昼より大きくなった」と言われた。長くなったんだよ、と言いかけて、答えに詰まった。では、なぜ夕方の影は長いのか。それを、私は本当に説明できるだろうか。家に帰り、懐中電灯と人形で二人で試してみた。電灯を真上から当てると影は足元に小さくまとまり、横から低く当てると壁まで届くほど伸びる。息子は大喜びで何度も繰り返した。翌日から、彼は影を見るたびに太陽がどこにあるかを探している。私が言葉で説明していたら、こうはならなかっただろう。",
+    "tr": {
+      "zh": "傍晚，和五岁的儿子从公园回家的路上，他对我说：“我的影子比中午变大了。”我正要说“那是变长了”，却一下子答不上来了。那么，为什么傍晚的影子很长呢？这一点我真的能解释清楚吗？回到家，我和他两个人用手电筒和玩偶试了试。手电筒从正上方照下来，影子就小小地缩在脚下；从侧面低低地照过去，影子就伸长到能碰到墙。儿子高兴极了，一遍又一遍地试。从第二天起，他每次看到影子都会去找太阳在哪儿。要是我当时用嘴解释，大概就不会这样了。",
+      "en": "In the evening, on the way home from the park, my five-year-old son said, 'My shadow got bigger than at lunchtime.' I started to say, 'It got longer,' and then I was stuck for an answer. Why, then, are shadows long in the evening? Could I really explain that? At home the two of us tried it with a torch and a doll. With the light straight above, the shadow gathers small at the feet; shone low from the side, it stretches until it reaches the wall. My son was delighted and did it again and again. Since the next day, whenever he sees a shadow, he looks for where the sun is. If I had explained it in words, it would not have turned out like this."
+    },
+    "questions": [
+      {
+        "q": "筆者が「答えに詰まった」のはなぜか。",
+        "tr": {
+          "zh": "作者为什么“答不上来”？",
+          "en": "Why was the writer stuck for an answer?"
+        },
+        "difficulty": 2,
+        "options": [
+          "息子の言い方を直せても、影が長くなる理由を説明できる自信がなかったから。",
+          "公園からの帰り道で、自分の影がどうなっているか見ていなかったから。",
+          "息子の「大きくなった」という言い方が、正しいかどうか分からなかったから。",
+          "懐中電灯と人形がなければ、息子には分からないだろうと思ったから。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「長くなったんだよ、と言いかけて、答えに詰まった。では、なぜ夕方の影は長いのか。それを、私は本当に説明できるだろうか」。\n推理：作者能把“变大”纠正为“变长”，但想到为什么会变长时，没把握自己能解释清楚。",
+          "en": "Evidence: 「長くなったんだよ、と言いかけて、答えに詰まった。では、なぜ夕方の影は長いのか。それを、私は本当に説明できるだろうか」.\nReasoning: The writer could correct 'bigger' to 'longer', but doubted being able to explain why shadows get long."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有提到作者没看自己的影子。",
+            "en": "Nothing says the writer hadn't looked at the shadows."
+          },
+          {
+            "zh": "作者马上想说「長くなった」，可见知道该怎么说，卡住的是理由。",
+            "en": "The writer was about to say 「長くなった」, so knew the right word; the reason was the problem."
+          },
+          {
+            "zh": "手电筒和玩偶是之后回家才想到的，不是卡住的原因。",
+            "en": "The torch and doll came later at home; they are not why the writer got stuck."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-244",
+    "type": "short",
+    "difficulty": 1,
+    "passage": "近所の八百屋の店先には、段ボールを切った札が並んでいる。「今朝とれました」「甘いけど少し小さい」。どれも店主の手書きで、字は決して上手ではない。駅前のスーパーなら、同じ野菜にもきれいに印刷された値札が付いている。それでも私は、つい八百屋の札の前で足を止めてしまう。印刷された札は値段を伝えるが、手書きの札からは、その野菜を店主がどう見ているかが伝わってくる。「少し小さい」と弱いところまで書いてあるから、「甘い」という言葉も信じられるのだ。",
+    "tr": {
+      "zh": "附近蔬菜店的门口，摆着用纸箱剪成的牌子。“今早刚摘的”“很甜但有点小”。每块都是店主亲手写的，字一点也不好看。车站前的超市里，同样的蔬菜也贴着印得很漂亮的价签。尽管如此，我还是会不由得在蔬菜店的牌子前停下脚步。印刷的牌子传达的是价格，而手写的牌子能让人感到店主是怎么看待这些蔬菜的。正因为连“有点小”这种缺点都写了出来，“甜”这个词也让人信得过。",
+      "en": "In front of the greengrocer near me stand little signs cut from cardboard. 'Picked this morning.' 'Sweet but a bit small.' All are handwritten by the owner, and his writing is far from neat. At the supermarket by the station, the same vegetables carry neatly printed price tags. Even so, I find myself stopping in front of the greengrocer's signs. A printed tag tells you the price; a handwritten sign tells you how the owner sees that vegetable. Because he writes even its weak point, 'a bit small', you can believe the word 'sweet' too."
+    },
+    "questions": [
+      {
+        "q": "筆者が八百屋の札の前で足を止めてしまうのはなぜか。",
+        "tr": {
+          "zh": "作者为什么会在蔬菜店的牌子前停下脚步？",
+          "en": "Why does the writer stop in front of the greengrocer's signs?"
+        },
+        "difficulty": 1,
+        "options": [
+          "字が上手ではないので、何が書いてあるのか読んでみたくなるから。",
+          "野菜の悪い点が書いてあり、買わずに済ませる理由になるから。",
+          "スーパーより値段が安いことが、札を見るとすぐに分かるから。",
+          "店主自身が野菜をどう評価しているかが分かり、信用できるから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「手書きの札からは、その野菜を店主がどう見ているかが伝わってくる」「弱いところまで書いてあるから、「甘い」という言葉も信じられるのだ」。\n推理：「店主がどう見ているか」＝店主的评价；连缺点都写，所以可信。",
+          "en": "Evidence: 「手書きの札からは、その野菜を店主がどう見ているかが伝わってくる」「弱いところまで書いてあるから、「甘い」という言葉も信じられるのだ」.\nReasoning: 'How the owner sees it' is his own judgement, and writing the weak point makes it believable."
+        },
+        "wrong": [
+          {
+            "zh": "字写得不好只是描述，作者停下来是因为能看到店主的看法。",
+            "en": "The poor handwriting is only description; the writer stops because the owner's view shows."
+          },
+          {
+            "zh": "写出缺点反而让作者相信「甘い」，不是让人不买。",
+            "en": "Writing the weak point makes 「甘い」 believable; it isn't a reason not to buy."
+          },
+          {
+            "zh": "文中没有比较蔬菜店和超市的价格。",
+            "en": "The text never compares prices with the supermarket."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-245",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "祖母の台所には、新聞紙で折った小さな箱がいつも積んであった。野菜の皮や魚の骨を入れ、いっぱいになったら箱ごと丸めて捨てる。子どものころの私は、ごみ袋があるのに、どうしてわざわざ折るのかと不思議に思っていた。今、一人で暮らしてみて、その理由がよく分かる。新聞紙は水分を吸うので、生ごみのにおいが出にくく、袋の中も汚れない。祖母は「もったいないから」としか言わなかったが、あの箱は、読み終えた新聞を最後まで役に立てる、小さな工夫だったのだ。",
+    "tr": {
+      "zh": "奶奶的厨房里，总是堆着用报纸折的小盒子。把菜皮和鱼骨放进去，满了就连盒子一起团起来扔掉。小时候的我很奇怪：明明有垃圾袋，为什么还要特意折盒子呢？现在自己一个人生活，才真正明白了其中的理由。报纸能吸水分，所以厨余垃圾不容易有异味，袋子里面也不会弄脏。奶奶只说过“因为浪费”，但那些盒子其实是让看完的报纸物尽其用的小窍门。",
+      "en": "In my grandmother's kitchen there was always a pile of little boxes folded from newspaper. Vegetable peel and fish bones went in, and when one was full she crumpled it up, box and all, and threw it away. As a child I wondered why she took the trouble to fold them when there were rubbish bags. Living alone now, I understand the reason well. Newspaper soaks up moisture, so kitchen waste smells less and the inside of the bag stays clean. My grandmother only ever said, 'It would be a waste,' but those boxes were a small trick for making the finished paper useful to the very end."
+    },
+    "questions": [
+      {
+        "q": "「その理由」とは何の理由か。",
+        "tr": {
+          "zh": "“其中的理由”是指什么的理由？",
+          "en": "The reason for what?"
+        },
+        "difficulty": 2,
+        "options": [
+          "新聞紙が水分を吸って、生ごみのにおいを出にくくする理由",
+          "祖母が、読み終えた新聞をすぐには捨てずに積んでいた理由",
+          "祖母が、生ごみを入れる箱を新聞紙でわざわざ折っていた理由",
+          "祖母が「もったいないから」としか言わなかった理由"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「ごみ袋があるのに、どうしてわざわざ折るのかと不思議に思っていた。今、一人で暮らしてみて、その理由がよく分かる」。\n推理：「その」承接前一句的疑问：明明有垃圾袋，奶奶为什么还特意用报纸折盒子装厨余垃圾。",
+          "en": "Evidence: 「ごみ袋があるのに、どうしてわざわざ折るのかと不思議に思っていた。今、一人で暮らしてみて、その理由がよく分かる」.\nReasoning: 「その」 picks up the question just before: why she folded newspaper boxes for kitchen waste when bags existed."
+        },
+        "wrong": [
+          {
+            "zh": "吸水是理由的内容本身，不是「その理由」所指的对象。",
+            "en": "Soaking up moisture is the content of the reason, not what the reason is for."
+          },
+          {
+            "zh": "文中堆着的是折好的盒子，不是没扔的报纸，疑问也不是这个。",
+            "en": "What was piled up were folded boxes, not unused papers, and that wasn't the puzzle."
+          },
+          null,
+          {
+            "zh": "作者没有探讨奶奶为什么只这么说。",
+            "en": "The writer doesn't ask why she only said that."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-246",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "四十五歳で、初めて水泳教室に通い始めた。泳げないまま大人になったことが、ずっと恥ずかしかったのだ。最初の日、コーチに言われたのは「まず、浮こうとするのをやめてください」という意外な言葉だった。沈まないように必死で手足を動かすから、体に力が入り、かえって沈む。息をゆっくり吐きながら力を抜けば、人の体は自然に浮くのだという。言われたとおりにすると、本当に背中が水面に出た。頭で考えすぎる大人ほど、これが難しいらしい。三か月たった今、ようやく二十五メートル泳げるようになった。",
+    "tr": {
+      "zh": "我四十五岁时，第一次开始上游泳班。一直不会游泳就长大成人，这件事让我一直觉得很丢脸。第一天，教练对我说的是一句出乎意料的话：“首先，请不要再想着浮起来。”因为拼命划动手脚想不沉下去，身体就会用力，反而会下沉。据说一边慢慢吐气一边放松，人的身体自然就会浮起来。照着做了以后，背真的露出了水面。听说越是想得太多的大人，越难做到这一点。三个月后的现在，我终于能游二十五米了。",
+      "en": "At forty-five I started going to swimming lessons for the first time. I had always been ashamed of having grown up without being able to swim. On the first day the coach said something unexpected: 'First, stop trying to float.' Because you move your arms and legs desperately so as not to sink, your body tenses up and actually sinks. If you relax while slowly breathing out, the human body floats by itself, he said. When I did as I was told, my back really did come up to the surface. Apparently this is hardest for adults who think too much. Now, three months on, I can at last swim twenty-five metres."
+    },
+    "questions": [
+      {
+        "q": "「まず、浮こうとするのをやめてください」とあるが、コーチは何を伝えようとしたのか。",
+        "tr": {
+          "zh": "文中说“首先，请不要再想着浮起来”，教练想传达什么？",
+          "en": "What was the coach trying to tell the writer with 'First, stop trying to float'?"
+        },
+        "difficulty": 2,
+        "options": [
+          "浮く練習より、手足を速く動かす練習を先にするべきだということ",
+          "浮こうとして力を入れずに、体を楽にすれば自然に浮くということ",
+          "沈むことを怖がらずに、まずプールの底まで潜ってみるということ",
+          "大人は体が重いので、浮く練習をしてもあまり意味がないということ"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「沈まないように必死で手足を動かすから、体に力が入り、かえって沈む。息をゆっくり吐きながら力を抜けば、人の体は自然に浮く」。\n推理：拼命想浮→用力→下沉；放松→自然浮起。教练是说不要刻意用力，放松就行。",
+          "en": "Evidence: 「沈まないように必死で手足を動かすから、体に力が入り、かえって沈む。息をゆっくり吐きながら力を抜けば、人の体は自然に浮く」.\nReasoning: Trying hard to float makes you tense and sink; relaxing lets you float. The coach means: don't force it, relax."
+        },
+        "wrong": [
+          {
+            "zh": "拼命划动手脚正是会下沉的原因，教练不是让人快划。",
+            "en": "Frantic arm and leg movement is exactly what makes you sink; the coach isn't asking for speed."
+          },
+          null,
+          {
+            "zh": "文中没有提到潜到池底。",
+            "en": "Diving to the bottom is never mentioned."
+          },
+          {
+            "zh": "文中说人的身体放松就会「自然に浮く」，大人也一样能浮。",
+            "en": "The text says the body floats 「自然に浮く」 when relaxed, adults included."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-247",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "山小屋に泊まった晩、一晩中、雨の音を聞いていた。屋根はトタンで、大粒の雨が当たるたびに、太鼓をたたくような音が響く。初めはとても眠れないと思ったが、そのうち、音の強弱で雨の降り方が分かるようになった。強くなった、少し弱まった、また来た。都会のマンションでは、窓を閉めてしまえば、雨が降っていることにさえ気づかない。それは快適には違いないが、天気を耳で感じる機会を失ってもいるのだろう。翌朝、小屋の主人に「うるさかったでしょう」と言われ、私は「いいえ、楽しかったです」と答えた。",
+    "tr": {
+      "zh": "在山间小屋住的那天晚上，我听了一整夜的雨声。屋顶是铁皮的，每当大颗的雨点打上去，就响起敲鼓一样的声音。一开始我以为根本睡不着，可渐渐地，我能从声音的强弱听出雨是怎么下的了。变大了，稍微小了，又来了。在城市的公寓里，只要关上窗，连下没下雨都察觉不到。那当然很舒适，但大概也失去了用耳朵感受天气的机会。第二天早上，小屋的主人对我说：“很吵吧？”我回答：“不，很开心。”",
+      "en": "The night I stayed in a mountain hut, I listened to the rain all night long. The roof was corrugated iron, and every time big drops hit it, it rang like a drum. At first I thought I would never sleep, but before long I could tell from the loudness how the rain was falling. Heavier now, a little lighter, here it comes again. In a city flat, once you close the windows, you don't even notice it is raining. That is certainly comfortable, but we are probably also losing the chance to feel the weather with our ears. The next morning the hut's owner said, 'It must have been noisy,' and I answered, 'No, I enjoyed it.'"
+    },
+    "questions": [
+      {
+        "q": "筆者は、マンションで雨の音が聞こえないことについてどう考えているか。",
+        "tr": {
+          "zh": "作者怎么看待在公寓里听不到雨声这件事？",
+          "en": "What does the writer think about not hearing the rain in a city flat?"
+        },
+        "difficulty": 2,
+        "options": [
+          "快適ではあるが、天気を音で感じる楽しみがなくなっている。",
+          "快適なので、山小屋の屋根もそのように作り直すべきだ。",
+          "雨の音が聞こえないので、天気の変化に気づかず危険だ。",
+          "雨の音は眠りを妨げるので、聞こえないほうがありがたい。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「それは快適には違いないが、天気を耳で感じる機会を失ってもいるのだろう」。\n推理：「快適には違いないが」先承认舒适，后半句「耳で感じる機会を失って」才是作者的看法；结尾说「楽しかった」也说明听雨是乐趣。",
+          "en": "Evidence: 「それは快適には違いないが、天気を耳で感じる機会を失ってもいるのだろう」.\nReasoning: The writer grants it is comfortable, then says we lose the chance to feel weather by ear; 「楽しかった」 at the end shows hearing rain was a pleasure."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者很享受铁皮屋顶的雨声，没有说要改造小屋。",
+            "en": "The writer enjoyed the noisy roof and never suggests rebuilding it."
+          },
+          {
+            "zh": "作者说的是失去了感受天气的乐趣，没有说危险。",
+            "en": "The writer speaks of losing a pleasure, not of danger."
+          },
+          {
+            "zh": "作者一开始担心睡不着，但最后说「楽しかったです」。",
+            "en": "The writer first feared not sleeping but ended up saying 「楽しかったです」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-248",
+    "type": "short",
+    "difficulty": 1,
+    "passage": "美術館の展示室は、なぜあんなに暗いのでしょうか。来館者からよくいただく質問です。理由は、作品を光から守るためです。光は、絵の具や紙、布の色を少しずつあせさせます。特に日本画や版画、着物などは光に弱く、一度あせた色は二度と元に戻りません。そのため、こうした作品は照明をかなり暗く抑え、展示する期間も短く限っています。「暗くてよく見えない」というお声もいただきます。けれども、人の目はしばらくすると暗さに慣れてきます。展示室に入ったら、すぐには見始めず、少し立ち止まってから作品の前に進んでみてください。",
+    "tr": {
+      "zh": "美术馆的展厅为什么那么暗呢？这是参观者常问的问题。原因是为了保护作品不受光的伤害。光会让颜料、纸和布的颜色一点点褪去。特别是日本画、版画和和服等很怕光，颜色一旦褪了就再也恢复不了。因此，这类作品的照明压得相当暗，展出的时间也限制得很短。我们也听到过“太暗了看不清”的意见。不过，人的眼睛过一会儿就会适应黑暗。进入展厅后，请不要马上开始看，先停一停，再走到作品前面看看。",
+      "en": "Why are museum galleries so dark? It is a question visitors often ask us. The reason is to protect the works from light. Light slowly fades the colours of paint, paper and cloth. Japanese-style paintings, woodblock prints and kimono are especially sensitive to it, and once a colour has faded it never comes back. So for such works the lighting is kept quite low and the display period is kept short. We also hear people say, 'It's too dark to see well.' But after a while the human eye gets used to the dark. When you enter a gallery, please don't start looking at once; stop for a moment first, and then go up to the works."
+    },
+    "questions": [
+      {
+        "q": "筆者が来館者に勧めていることは何か。",
+        "tr": {
+          "zh": "作者建议参观者做什么？",
+          "en": "What does the writer recommend to visitors?"
+        },
+        "difficulty": 1,
+        "options": [
+          "展示室に入ったら、目が暗さに慣れるまで少し待つこと",
+          "光に弱い作品は、展示期間が終わらないうちに早めに見に行くこと",
+          "作品がよく見えないときは、係の人に照明を明るくしてもらうこと",
+          "作品を守るために、展示室にはなるべく短い時間だけいること"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「人の目はしばらくすると暗さに慣れてきます。展示室に入ったら、すぐには見始めず、少し立ち止まってから作品の前に進んでみてください」。\n推理：「少し立ち止まって」就是等眼睛适应黑暗，再去看作品。",
+          "en": "Evidence: 「人の目はしばらくすると暗さに慣れてきます。展示室に入ったら、すぐには見始めず、少し立ち止まってから作品の前に進んでみてください」.\nReasoning: 'Stop for a moment' means wait until your eyes adjust, then look."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "展出期短是事实，但作者没有劝人早点去看。",
+            "en": "Short display periods are mentioned, but the writer doesn't urge going early."
+          },
+          {
+            "zh": "照明是为了保护作品而故意调暗的，不能调亮。",
+            "en": "The light is kept low on purpose to protect the works; it won't be turned up."
+          },
+          {
+            "zh": "伤害作品的是光，不是参观者停留的时间。",
+            "en": "Light harms the works, not how long visitors stay."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-249",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "駅の忘れ物の窓口で働く友人から、こんな話を聞いた。朝のうち雨が降って昼すぎにやんだ日は、傘の忘れ物が一気に増えるという。降っている間は手から離さないのに、晴れたとたん、傘はただの荷物になる。座席の横に立てかけたまま、持ち主は身軽な気分で降りていく。しかも、取りに来る人は少ない。安いビニール傘なら、新しく買ったほうが早いと考えるのだろう。友人は「必要なときだけ大事にされる道具なんだよ」と笑った。その話を聞いてから、私は晴れた日の帰りの電車では、まず自分の傘を手に持つようにしている。",
+    "tr": {
+      "zh": "我从在车站失物招领窗口工作的朋友那里听到这样一件事。上午下雨、过了中午就停了的日子，遗忘的雨伞会一下子增多。下雨的时候一直握在手里，可天一放晴，伞就成了单纯的行李。把它靠在座位旁边，主人就一身轻松地下车了。而且，来取的人很少。如果是便宜的塑料伞，大概觉得重新买一把更省事吧。朋友笑着说：“这是一种只在需要的时候才被珍惜的东西啊。”听了这件事以后，天晴的日子坐电车回家时，我都会先把自己的伞拿在手里。",
+      "en": "A friend who works at a station's lost-property counter told me this. On days when it rains in the morning and stops after noon, the number of umbrellas left behind shoots up. While it is raining, people never let go of them, but the moment it clears, an umbrella becomes just one more thing to carry. Leaving it propped beside the seat, the owner gets off feeling unburdened. What's more, few people come to collect them. With a cheap plastic umbrella, they probably think it is quicker to buy a new one. 'It's a tool that's only valued when it's needed,' my friend laughed. Since hearing that, on the train home on a fine day I make a point of first taking my umbrella in my hand."
+    },
+    "questions": [
+      {
+        "q": "「必要なときだけ大事にされる道具」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说“只在需要的时候才被珍惜的东西”，是什么意思？",
+          "en": "What is meant by 'a tool that's only valued when it's needed'?"
+        },
+        "difficulty": 2,
+        "options": [
+          "雨の日には、新しい傘を買う人が急に多くなるということ",
+          "雨の間は手放さないが、雨がやむと気にかけられなくなるということ",
+          "高い傘は大切にされるが、安い傘はすぐに捨てられるということ",
+          "晴れた日には、傘を持って出かける人がほとんどいないということ"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「降っている間は手から離さないのに、晴れたとたん、傘はただの荷物になる」。\n推理：「必要なとき」＝下雨时，「大事にされる」＝不离手；雨停了就成了「ただの荷物」，被忘在车上。",
+          "en": "Evidence: 「降っている間は手から離さないのに、晴れたとたん、傘はただの荷物になる」.\nReasoning: 'When needed' is while it rains, when people never let go; once it stops it is 「ただの荷物」 and gets forgotten."
+        },
+        "wrong": [
+          {
+            "zh": "文中说的是雨停后容易被忘，没有说雨天买伞的人多。",
+            "en": "The text is about umbrellas forgotten after rain, not people buying umbrellas."
+          },
+          null,
+          {
+            "zh": "文中只说便宜的伞很少有人来取，没有拿贵的伞来对比。",
+            "en": "Only cheap umbrellas going unclaimed is mentioned; no contrast with expensive ones."
+          },
+          {
+            "zh": "问题在于上午下雨带出门的伞，雨停后被忘掉，不是晴天不带伞。",
+            "en": "The point is umbrellas taken out in morning rain and forgotten later, not people leaving them home on fine days."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-250",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "日記は三日と続いたことがなかった。ある年の正月、「一日一行だけ」と決めて書き始めたところ、それが五年続いている。「雨。駅で傘を貸した」「歯医者。痛くなかった」。どれも短く、読み返しても特別なことは何もない。ところが、去年の同じ日、おととしの同じ日の一行を並べて読むと、その日の空気や気分までよみがえってくることがある。たった一行でも、書いたときに選んだ言葉が、記憶を引き出す糸口になるのだろう。長く書けないことは、続けられない理由にはならなかったのである。",
+    "tr": {
+      "zh": "我写日记从来没有坚持过三天。有一年正月，我决定“一天只写一行”，开始写起来，结果坚持了五年。“雨。在车站把伞借给了别人。”“看牙医。不疼。”每条都很短，重读起来也没有什么特别的。可是，把去年同一天、前年同一天的那一行放在一起读，有时连那天的气氛和心情都会重新浮现出来。哪怕只有一行，写的时候选的词语也会成为唤起记忆的线头吧。写不长，并没有成为坚持不下去的理由。",
+      "en": "I had never kept a diary going for even three days. One New Year I started writing with the rule 'one line a day', and it has now lasted five years. 'Rain. Lent my umbrella at the station.' 'Dentist. Didn't hurt.' They are all short, and reading them again there is nothing special in them. Yet when I read side by side the lines for the same day last year and the year before, sometimes even the air and mood of that day come back. Even a single line — the words I chose when I wrote it probably become a thread that pulls the memory out. Not being able to write much turned out to be no reason for not keeping it up."
+    },
+    "questions": [
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "哪一项符合作者的想法？",
+          "en": "Which matches the writer's view?"
+        },
+        "difficulty": 2,
+        "options": [
+          "一行だけの日記は、読み返しても特別なことが分からない。",
+          "短い記録でも、後で読むとその日を思い出す手がかりになる。",
+          "一行の日記には、その日の気分を必ず書いておくべきだ。",
+          "日記を長く続けるには、毎年同じ日に読み返す必要がある。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「たった一行でも、書いたときに選んだ言葉が、記憶を引き出す糸口になるのだろう」。\n推理：「たった一行」＝短い記録，「記憶を引き出す糸口」＝思い出す手がかり。\n容易错：「特別なことは何もない」只是单读一条时的印象，后面用「ところが」转折。",
+          "en": "Evidence: 「たった一行でも、書いたときに選んだ言葉が、記憶を引き出す糸口になるのだろう」.\nReasoning: 'Just one line' is a short record; 'a thread that pulls out memory' is a clue for remembering.\nTrap: 「特別なことは何もない」 is the impression of one line alone; 「ところが」 turns it round."
+        },
+        "wrong": [
+          {
+            "zh": "「特別なことは何もない」后面接「ところが」，作者的看法是能唤起记忆。",
+            "en": "「特別なことは何もない」 is followed by 「ところが」; the writer's point is that they bring memories back."
+          },
+          null,
+          {
+            "zh": "作者举的例子只写了事情，没有说必须写心情。",
+            "en": "The writer's examples record events; nothing says mood must be written."
+          },
+          {
+            "zh": "一起读同一天是作者发现的乐趣，不是坚持写日记的条件。",
+            "en": "Reading the same day together is a pleasure found, not a condition for keeping it up."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-251",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "先日乗ったタクシーの運転手さんは、客が降りるとき、必ず「後ろから自転車が来ていないか見ますので、少々お待ちください」と言う。そして自分で振り返り、確かめてからドアを開ける。聞けば、若いころ、客が開けたドアに後ろから来た自転車がぶつかる事故を見たことがあるそうだ。「降りるお客さんは、もう次の用事で頭がいっぱいですから」と彼は言った。確かに私も、降りるときは財布や荷物のことしか考えていない。その数秒の確認を、彼は運転と同じくらい大切な仕事だと考えているのだろう。",
+    "tr": {
+      "zh": "前几天我坐的出租车，司机在客人下车时一定会说：“我看一下后面有没有自行车过来，请稍等。”然后自己回头确认之后才开门。一问才知道，他年轻时曾经见过一起事故：客人打开的车门被后面来的自行车撞上了。他说：“下车的客人，脑子里已经全是接下来的事了。”的确，我下车时也只想着钱包和行李。那几秒钟的确认，他大概认为是和开车一样重要的工作吧。",
+      "en": "The taxi driver I rode with the other day always says, as a passenger is getting out, 'I'll check that no bicycle is coming from behind, so please wait a moment.' Then he turns round himself and checks before opening the door. When I asked, he said that when he was young he had seen an accident in which a bicycle coming from behind hit a door a passenger had opened. 'Passengers getting out are already full of their next errand,' he said. It's true: when I get out, I think only of my wallet and bags. He probably sees those few seconds of checking as work as important as the driving itself."
+    },
+    "questions": [
+      {
+        "q": "運転手さんが、ドアを開ける前に自分で後ろを確かめるのはなぜか。",
+        "tr": {
+          "zh": "司机为什么在开门前亲自确认后方？",
+          "en": "Why does the driver check behind himself before opening the door?"
+        },
+        "difficulty": 2,
+        "options": [
+          "自分の運転するタクシーで、以前に事故を起こしたことがあるから。",
+          "急いでいる客を、少しでも早く安全に降ろしてあげたいから。",
+          "降りる客は次のことを考えていて、後ろに注意が向かないから。",
+          "客が自分でドアを開けると、車が傷つくことが多いから。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「降りるお客さんは、もう次の用事で頭がいっぱいですから」。\n推理：「次の用事で頭がいっぱい」＝在想接下来的事，所以客人不会留意后面，司机就替他确认。\n容易错：事故是他「見た」的，不是他自己引起的。",
+          "en": "Evidence: 「降りるお客さんは、もう次の用事で頭がいっぱいですから」.\nReasoning: 'Full of their next errand' means passengers aren't watching behind, so he checks for them.\nTrap: He 「見た」 the accident; he didn't cause it."
+        },
+        "wrong": [
+          {
+            "zh": "文中说他年轻时「見たことがある」事故，不是自己引起的。",
+            "en": "He says he once 「見たことがある」 such an accident, not that he caused one."
+          },
+          {
+            "zh": "确认反而要让客人「少々お待ちください」，目的不是让客人早点下车。",
+            "en": "Checking makes passengers 「少々お待ちください」; speed is not the aim."
+          },
+          null,
+          {
+            "zh": "文中担心的是自行车撞上车门的事故，没有提车被弄伤。",
+            "en": "The worry is bicycles hitting the door, not damage to the car."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-252",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "古本屋で買った小説に、鉛筆の線が何本も引いてあった。初めは損をしたと思った。だが、読み進めるうちに、前の持ち主がどこで線を引いたかが気になり始めた。私なら素通りしてしまう何でもない一文に、二重線が引いてある。逆に、私がいちばん好きな場面には何の印もない。同じ本を読みながら、この人と私は、まったく違うところで立ち止まっていたのだ。最後のページの余白には、小さく日付だけが書いてあった。三十年前の日付だった。今では、書き込みのある本を見つけると、少し得をした気分になる。",
+    "tr": {
+      "zh": "在旧书店买的小说里，用铅笔画了好几条线。一开始我觉得吃亏了。可是，读着读着，我开始在意前一位主人在哪里画了线。在我会一扫而过的普普通通的一句话下面，画着双线。反过来，我最喜欢的场景却没有任何记号。读着同一本书，这个人和我却在完全不同的地方停下了脚步。最后一页的空白处，只小小地写着一个日期，是三十年前的日期。现在，一发现有写画痕迹的书，我就会觉得有点赚到了。",
+      "en": "The novel I bought at a second-hand bookshop had pencil lines drawn in many places. At first I felt I had got a bad deal. But as I read on, I began to wonder where the previous owner had drawn the lines. An ordinary sentence I would have skimmed past was double-underlined. My favourite scene, on the other hand, had no mark at all. Reading the same book, this person and I had stopped at completely different places. In the margin of the last page there was only a date, written small. It was thirty years ago. Now, when I find a book with notes in it, I feel I have got a little something extra."
+    },
+    "questions": [
+      {
+        "q": "筆者が、書き込みのある本を見つけると「少し得をした気分になる」のはなぜだと考えられるか。",
+        "tr": {
+          "zh": "作者一发现有写画痕迹的书就“觉得有点赚到了”，可以认为是为什么？",
+          "en": "Why, it seems, does the writer feel they have got something extra when finding a book with notes?"
+        },
+        "difficulty": 2,
+        "options": [
+          "書き込みのある本は、ない本よりも安い値段で買えることが多いから。",
+          "書き込みから、自分とは違う読み方をした人の存在が感じられるから。",
+          "大事な一文に線が引いてあるので、内容を早く理解できるから。",
+          "前の持ち主と好きな場面が同じだと分かり、うれしくなるから。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「同じ本を読みながら、この人と私は、まったく違うところで立ち止まっていたのだ」。\n推理：通过线条看到另一位读者在不同的地方停留，即感到一个“读法不同的人”的存在，这成了额外的收获。\n容易错：「損をした」是作者一开始的想法。",
+          "en": "Evidence: 「同じ本を読みながら、この人と私は、まったく違うところで立ち止まっていたのだ」.\nReasoning: The lines reveal another reader who paused in different places; sensing that person is the 'something extra'.\nTrap: 「損をした」 was only the first reaction."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有提到书的价格。",
+            "en": "The price of the book is never mentioned."
+          },
+          null,
+          {
+            "zh": "画线的地方是作者会「素通り」的普通句子，不是帮助理解的重点。",
+            "en": "The lines mark sentences the writer would 「素通り」, not key points that speed understanding."
+          },
+          {
+            "zh": "作者最喜欢的场景「何の印もない」，两人停留的地方不同。",
+            "en": "The writer's favourite scene has 「何の印もない」; they stopped at different places."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-253",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "シャツを買いに行って、ボタンの位置が男性用と女性用で左右逆になっていることに、初めて気がついた。男性用は右側にボタンが付き、女性用は左側に付いている。理由を調べてみると、いくつかの説があるらしい。昔、身分の高い女性は自分で服を着ず、向かい合った使用人に留めてもらっていたので、その人が留めやすい側にしたという説も、その一つだ。ただ、どれも決め手はないという。毎日何気なく留めているボタンにも、はっきりしない歴史があるわけだ。そう思うと、朝の着替えが少しおもしろくなった。",
+    "tr": {
+      "zh": "去买衬衫时，我第一次注意到男款和女款的纽扣位置是左右相反的。男款的纽扣钉在右边，女款钉在左边。查了一下原因，好像有好几种说法。从前地位高的女性不自己穿衣服，而是让面对面的仆人帮忙扣扣子，所以把纽扣放在了仆人容易扣的一边——这也是其中一种说法。不过，据说哪一种都没有定论。原来每天随手扣上的纽扣，也有一段说不清楚的历史。这么一想，早上换衣服也变得有点意思了。",
+      "en": "When I went to buy a shirt, I noticed for the first time that buttons are on opposite sides on men's and women's shirts. Men's have the buttons on the right, women's on the left. Looking into why, it seems there are several theories. One of them is that in the past high-ranking women didn't dress themselves but had a servant facing them do up their buttons, so the buttons were put on the side easiest for that person. But apparently none of them is conclusive. So even the buttons we do up every day without a thought have an unclear history. Thinking that, I've come to find getting dressed in the morning a little more interesting."
+    },
+    "questions": [
+      {
+        "q": "この文章の内容と合うものはどれか。",
+        "tr": {
+          "zh": "哪一项符合这篇文章的内容？",
+          "en": "Which matches the passage?"
+        },
+        "difficulty": 2,
+        "options": [
+          "ボタンの位置が男女で違う理由は、はっきりとは分かっていない。",
+          "男性用のボタンは、右側にあるほうが自分で留めやすい。",
+          "今では、男女同じ側にボタンが付いたシャツが増えている。",
+          "女性用のボタンは、使用人が留めやすいように付けられている。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「いくつかの説があるらしい」「ただ、どれも決め手はないという」。\n推理：有几种说法但都没有定论＝原因并不清楚。\n容易错：仆人的说法只是「その一つ」的说法，不能当成事实。",
+          "en": "Evidence: 「いくつかの説があるらしい」「ただ、どれも決め手はないという」.\nReasoning: Several theories, none conclusive, means the reason isn't really known.\nTrap: The servant story is only 「その一つ」 of the theories, not established fact."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有说男款右边的纽扣更容易自己扣。",
+            "en": "The text doesn't say right-side buttons are easier for men to do up."
+          },
+          {
+            "zh": "文中没有提到男女同侧的衬衫在增加。",
+            "en": "Nothing is said about shirts with buttons on the same side increasing."
+          },
+          {
+            "zh": "这只是几种说法中的一种，而且「どれも決め手はない」。",
+            "en": "That is only one theory, and 「どれも決め手はない」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-254",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "庭に植える花の種を、秋にまき忘れたことがある。春になってからまいてみたが、いくら待っても芽が出ない。園芸店で聞くと、その花の種は、冬の寒さを一度経験しないと芽を出さない性質なのだという。暖かくなったら芽を出す、というわけではないらしい。寒い季節を越えたことを確かめてから動き出すことで、冬の前にうっかり芽を出して枯れてしまうのを防いでいるのだ。春にまくなら、種をしばらく冷蔵庫に入れておくといいと教わった。冷たい箱の中で、冬を過ごしたことにするのである。",
+    "tr": {
+      "zh": "我曾经忘了在秋天播种要种在院子里的花。到了春天才播下去，可怎么等也不发芽。到园艺店一问，才知道这种花的种子有一种特性：不经历一次冬天的寒冷就不发芽。好像并不是天暖和了就会发芽。它们要先确认已经度过了寒冷的季节才开始行动，以此防止在冬天之前一不小心发了芽、然后冻死。店员告诉我，要是春天播种，可以先把种子在冰箱里放一段时间。就是让它在冰冷的箱子里，当作已经过了冬天。",
+      "en": "Once I forgot to sow seeds for my garden flowers in autumn. I sowed them in spring instead, but however long I waited, nothing came up. When I asked at a garden shop, I was told that the seeds of that flower will not sprout unless they have been through the cold of winter once. It seems they don't simply sprout when it gets warm. By waiting until they are sure the cold season is over, they avoid sprouting carelessly before winter and dying. If I sow in spring, I was told, I should put the seeds in the fridge for a while. In that cold box they are treated as if they had spent the winter."
+    },
+    "questions": [
+      {
+        "q": "「冬を過ごしたことにする」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说“当作已经过了冬天”，是什么意思？",
+          "en": "What is meant by 'treated as if they had spent the winter'?"
+        },
+        "difficulty": 2,
+        "options": [
+          "種を冷やして、冬が来る前に芽が出ないようにする。",
+          "冬の間は種を冷蔵庫に入れて、寒さから守ってやる。",
+          "種を冷やして、寒い季節を越えたのと同じ状態にしてやる。",
+          "秋のうちに冷蔵庫へ入れて、春まで芽を出させない。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「春にまくなら、種をしばらく冷蔵庫に入れておくといいと教わった。冷たい箱の中で、冬を過ごしたことにするのである」。\n推理：种子要经历寒冷才发芽；春天播种前放冰箱冷一阵，就等于让它“经历”了冬天。「〜ことにする」是“当作”。",
+          "en": "Evidence: 「春にまくなら、種をしばらく冷蔵庫に入れておくといいと教わった。冷たい箱の中で、冬を過ごしたことにするのである」.\nReasoning: The seeds need cold to sprout; chilling them for a while before spring sowing counts as having had winter. 「〜ことにする」 here means 'treat as'."
+        },
+        "wrong": [
+          {
+            "zh": "冬前不发芽是种子本来的特性，放冰箱是为了让它春天发芽。",
+            "en": "Not sprouting before winter is the seeds' own nature; the fridge is to make them sprout in spring."
+          },
+          {
+            "zh": "意思正好相反：放进冰箱是为了让种子「冬の寒さを一度経験」，不是为它挡寒。",
+            "en": "The opposite: the fridge is there so that the seed goes through the cold once (「冬の寒さを一度経験」), not to shelter it from the cold."
+          },
+          null,
+          {
+            "zh": "放冰箱是春天播种时的办法，目的是让它发芽，不是阻止发芽。",
+            "en": "The fridge is for spring sowing, to make them sprout, not to stop them."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-255",
+    "type": "short",
+    "difficulty": 1,
+    "passage": "学生のころから、ノートを最後まで使い切ったことがほとんどない。新しいノートの一ページ目は、いつも特別にていねいな字で書き始める。ところが、字が乱れたり書き間違えたりすると、そのノート全体が急に汚れたものに思えて、新しいのが欲しくなってしまう。先日、引き出しを整理していたら、そんなノートが十冊以上出てきた。どれも後ろの半分は真っ白だ。もったいないので、今はそうしたノートを、最後のページから逆向きに使っている。きれいな一ページ目がないノートは、なぜか気楽に書ける。",
+    "tr": {
+      "zh": "从学生时代起，我几乎从来没有把一本笔记本用到最后。新本子的第一页，我总是用格外工整的字开始写。可是，一旦字写乱了或写错了，就会突然觉得整个本子都脏了，想要一本新的。前几天整理抽屉，翻出了十多本这样的笔记本，每一本后半都是一片空白。因为可惜，现在我把这些本子从最后一页倒着用。没有漂亮第一页的本子，不知为什么写起来很轻松。",
+      "en": "Since my student days, I have hardly ever used a notebook to the end. I always begin the first page of a new notebook in especially careful handwriting. But once my writing gets messy or I make a mistake, the whole notebook suddenly seems spoiled, and I want a new one. The other day, tidying a drawer, I found more than ten such notebooks. In every one, the back half was completely blank. As it seems a waste, I now use them backwards, starting from the last page. A notebook without a neat first page is, somehow, easy to write in."
+    },
+    "questions": [
+      {
+        "q": "筆者がノートを最後まで使い切れなかったのはなぜか。",
+        "tr": {
+          "zh": "作者为什么没能把笔记本用到最后？",
+          "en": "Why couldn't the writer use notebooks to the end?"
+        },
+        "difficulty": 1,
+        "options": [
+          "一ページ目をていねいに書くのに、時間がかかりすぎたから。",
+          "字が乱れると、ノート全体がだめになったように感じたから。",
+          "使いかけのノートを引き出しにしまい、忘れてしまったから。",
+          "後ろのページから書くほうが、気楽に書けると思ったから。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「字が乱れたり書き間違えたりすると、そのノート全体が急に汚れたものに思えて、新しいのが欲しくなってしまう」。\n推理：「汚れたものに思えて」＝觉得整本都毁了，于是换新本子，所以用不到最后。",
+          "en": "Evidence: 「字が乱れたり書き間違えたりすると、そのノート全体が急に汚れたものに思えて、新しいのが欲しくなってしまう」.\nReasoning: Feeling the whole book is spoiled makes the writer switch to a new one, so none is finished."
+        },
+        "wrong": [
+          {
+            "zh": "文中只说第一页写得很工整，没有说花太多时间。",
+            "en": "The text says the first page is written carefully, not that it takes too long."
+          },
+          null,
+          {
+            "zh": "本子在抽屉里是用不下去之后的结果，不是原因。",
+            "en": "The notebooks ended up in the drawer because they were abandoned, not the other way round."
+          },
+          {
+            "zh": "倒着写是作者现在的做法，不是以前用不完的原因。",
+            "en": "Writing from the back is what the writer does now, not why notebooks went unfinished."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-256",
+    "type": "short",
+    "difficulty": 1,
+    "passage": "保護施設から子猫を引き取って一週間になるが、まだ名前が決まらない。家族それぞれに候補があり、娘は「モカ」、夫は「とら」、私は「ふく」を推している。話し合いは平行線のままで、仕方なく、めいめいが呼びたい名前で呼んでいる。おもしろいのは、猫のほうだ。娘が「モカ」と呼んでも、夫が「とら」と呼んでも、同じように走ってくる。名前そのものではなく、声の調子や、呼ばれたあとにえさがもらえるかどうかで判断しているのだろう。名前が必要なのは、猫ではなく、私たち家族のほうなのかもしれない。",
+    "tr": {
+      "zh": "从收容所领养小猫已经一个星期了，名字还没定下来。家里每个人都有自己的候选，女儿推“摩卡”，丈夫推“虎子”，我推“福福”。商量来商量去始终谈不拢，只好各自用自己想叫的名字叫它。有意思的是猫那边。不管女儿叫“摩卡”，还是丈夫叫“虎子”，它都一样跑过来。它大概不是靠名字本身，而是靠声音的语气，或者被叫之后能不能得到吃的来判断的吧。需要名字的，也许不是猫，而是我们一家人。",
+      "en": "It has been a week since we took the kitten from the shelter, and we still haven't decided on a name. Everyone in the family has a favourite: my daughter wants Moka, my husband Tora and I Fuku. The discussion has gone nowhere, so for now each of us calls it by the name we like. The funny thing is the cat. Whether my daughter calls 'Moka' or my husband calls 'Tora', it comes running just the same. It is probably judging not by the name itself but by the tone of voice, or by whether food follows being called. Perhaps it is not the cat that needs a name, but us, the family."
+    },
+    "questions": [
+      {
+        "q": "「おもしろいのは、猫のほうだ」とあるが、何がおもしろいのか。",
+        "tr": {
+          "zh": "文中说“有意思的是猫那边”，什么有意思？",
+          "en": "What is funny about the cat?"
+        },
+        "difficulty": 1,
+        "options": [
+          "どの名前で呼ばれても、猫が区別せずに同じように来ること",
+          "猫が、えさをくれる人の声にだけ反応して走ってくること",
+          "猫が、家族の中でいちばん気に入った名前にだけ来ること",
+          "家族が、それぞれ違う名前で一匹の猫を呼んでいること"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「娘が「モカ」と呼んでも、夫が「とら」と呼んでも、同じように走ってくる」。\n推理：叫什么名字它都一样跑来＝不区分名字。\n容易错：各叫各的是家人这边的情况，不是「猫のほう」。",
+          "en": "Evidence: 「娘が「モカ」と呼んでも、夫が「とら」と呼んでも、同じように走ってくる」.\nReasoning: It comes the same way whatever name is used, i.e. it doesn't tell the names apart.\nTrap: Each calling it by a different name is the family's side, not 「猫のほう」."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "用吃的判断只是作者的推测，而且文中没有说「だけ」。",
+            "en": "Food is only the writer's guess, and nothing says it reacts 'only' to that."
+          },
+          {
+            "zh": "猫对哪个名字都「同じように」跑来，没有偏爱。",
+            "en": "It comes 「同じように」 to every name; it has no favourite."
+          },
+          {
+            "zh": "这是家人那边的情况，「おもしろいのは、猫のほうだ」说的是猫的反应。",
+            "en": "That is the family's side; the sentence is about the cat's reaction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-257",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "近所の床屋に、もう二十年通っている。店主はよく話す人で、天気から野球、町のうわさまで、話が尽きない。ところが、私が仕事のことで疲れきっていたある時期、店主はほとんど話しかけてこなかった。鏡越しに私の顔を見て、今日は話したくない日だと分かったのだろう。はさみの音だけが続く三十分は、不思議と気持ちが休まった。帰りぎわに「また来月」と言われただけだったが、それで十分だった。店主のおしゃべりは、ただの話好きから来るものではなかったのだと、そのとき初めて気づいた。",
+    "tr": {
+      "zh": "我在附近的理发店理发已经二十年了。店主很健谈，从天气到棒球，再到镇上的传闻，话总是说不完。可是，在我因为工作累得筋疲力尽的那段时间，店主几乎没怎么跟我搭话。大概是从镜子里看了我的脸，知道我今天不想说话吧。只有剪刀声响着的三十分钟，不可思议地让我的心情得到了休息。临走时他只说了一句“下个月再来”，但那就足够了。那时我才第一次意识到，店主的闲聊并不只是出于爱说话。",
+      "en": "I have been going to the barber near my home for twenty years now. The owner is a talker, never running out of things to say, from the weather to baseball to town gossip. But during one period when I was worn out by work, he hardly spoke to me. He must have seen my face in the mirror and known it was a day I didn't want to talk. Those thirty minutes with only the sound of the scissors were strangely restful. As I left he said only 'See you next month', and that was enough. Only then did I realise that his chatter did not come simply from loving to talk."
+    },
+    "questions": [
+      {
+        "q": "筆者が、そのとき初めて気づいたことは何か。",
+        "tr": {
+          "zh": "作者那时第一次意识到的是什么？",
+          "en": "What did the writer realise for the first time then?"
+        },
+        "difficulty": 2,
+        "options": [
+          "店主は、客の様子を見て話すかどうかを決めているということ",
+          "店主は本当は話好きではなく、仕事として話しているということ",
+          "床屋で何も話さずに過ごす時間も、案外楽しいものだということ",
+          "疲れているときは、髪を切ると気持ちが軽くなるということ"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「鏡越しに私の顔を見て、今日は話したくない日だと分かったのだろう」「店主のおしゃべりは、ただの話好きから来るものではなかった」。\n推理：店主看客人的脸色决定说不说话，所以他的闲聊不只是因为爱说话。\n容易错：「ただの〜ではなかった」不等于“其实不爱说话”。",
+          "en": "Evidence: 「鏡越しに私の顔を見て、今日は話したくない日だと分かったのだろう」「店主のおしゃべりは、ただの話好きから来るものではなかった」.\nReasoning: He reads the customer's face to decide whether to talk, so the chatter isn't just love of talking.\nTrap: 'Not simply from loving to talk' doesn't mean he dislikes talking."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "「ただの話好きから来るものではなかった」是说不只是爱说话，并没有否定他爱说话。",
+            "en": "「ただの話好きから来るものではなかった」 means not only that; it doesn't deny he likes talking."
+          },
+          {
+            "zh": "安静的时间让心情放松是作者的感受，但「気づいた」的内容是关于店主的。",
+            "en": "The calm was the writer's feeling, but what he 「気づいた」 is about the owner."
+          },
+          {
+            "zh": "放松的是只有剪刀声的安静，而不是剪头发本身。",
+            "en": "What relaxed him was the quiet, not the haircut itself."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-258",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "子どものころ通った町の図書館には、独特のにおいがあった。少し甘くて、ほこりっぽい、古い紙のにおいだ。古い本の紙は、時間がたつにつれて少しずつ変化し、甘いようなにおいを出すと聞いたことがある。先日、何十年かぶりにその図書館を訪ねると、建物は建て替えられ、明るい窓辺には新しい本が並んでいた。あのにおいは、もうしない。少し寂しく思いながら奥の書庫の前を通ったとき、ふっと懐かしいにおいがした。古い本は、ちゃんとそこに残っていたのである。",
+    "tr": {
+      "zh": "小时候常去的镇图书馆里，有一种独特的气味。有点甜、有点像灰尘的旧纸的气味。我曾听说，旧书的纸会随着时间一点点变化，散发出一种甜甜的气味。前几天，隔了几十年再去那家图书馆，建筑已经重建，明亮的窗边摆满了新书。那种气味已经没有了。我有点失落地从里面的书库前走过时，忽然闻到了令人怀念的气味。旧书好好地留在了那里。",
+      "en": "The town library I went to as a child had a smell all its own: the slightly sweet, dusty smell of old paper. I have heard that the paper of old books slowly changes over time and gives off a sweetish smell. The other day, visiting that library for the first time in decades, I found the building rebuilt, with new books lined up along bright windows. That smell was gone. Feeling a little sad, I passed the stacks at the back, and suddenly there was the smell I remembered. The old books were still there after all."
+    },
+    "questions": [
+      {
+        "q": "「ちゃんとそこに残っていた」とあるが、筆者は何が分かったのか。",
+        "tr": {
+          "zh": "文中说“好好地留在了那里”，作者明白了什么？",
+          "en": "What did the writer realise with 'still there after all'?"
+        },
+        "difficulty": 2,
+        "options": [
+          "古い本の紙は、時間がたつと甘いにおいを出すということ",
+          "建物が新しくなっても、図書館のにおいは変わらなかったこと",
+          "子どものころに読んだ本が、明るい窓辺に並んでいたこと",
+          "建物が新しくなっても、古い本は奥にしまわれていたこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「奥の書庫の前を通ったとき、ふっと懐かしいにおいがした。古い本は、ちゃんとそこに残っていたのである」。\n推理：在里面的书库闻到旧纸的味道，由此知道旧书没被处理掉，收在书库里。\n容易错：明亮的阅览区「あのにおいは、もうしない」。",
+          "en": "Evidence: 「奥の書庫の前を通ったとき、ふっと懐かしいにおいがした。古い本は、ちゃんとそこに残っていたのである」.\nReasoning: Smelling old paper by the back stacks told the writer the old books had been kept there.\nTrap: In the bright new area 「あのにおいは、もうしない」."
+        },
+        "wrong": [
+          {
+            "zh": "这是作者以前听说的知识，不是这次才知道的事。",
+            "en": "That is something heard long ago, not what the writer found out this time."
+          },
+          {
+            "zh": "文中说「あのにおいは、もうしない」，只有书库前才有。",
+            "en": "The text says 「あのにおいは、もうしない」; only by the stacks was it there."
+          },
+          {
+            "zh": "窗边摆的是「新しい本」。",
+            "en": "The window shelves held 「新しい本」."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-259",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "旅行の荷造りが苦手だった。「もしも」に備えて、雨具、予備の靴、薬、読みきれないほどの本まで詰め込み、重いかばんを引きずって歩いた。ところが、ある出張で、預けた荷物が別の空港に送られてしまい、二日間、着ている服と財布だけで過ごすことになった。困ったのは最初の数時間だけで、必要な物は近くの店ですぐにそろった。そのとき、私が運んでいたのは物ではなく、不安だったのだと思った。それ以来、旅行かばんは半分の大きさになった。足りない物は、たいてい行った先で何とかなる。",
+    "tr": {
+      "zh": "我以前很不擅长收拾行李。为了防备“万一”，雨具、备用的鞋、药，甚至多得读不完的书都塞进去，拖着沉重的包走路。可是，有一次出差，托运的行李被送到了别的机场，我只好穿着身上的衣服、带着钱包过了两天。为难的只是最初几个小时，需要的东西在附近的店里很快就买齐了。那时我想，我一直带着的不是东西，而是不安。从那以后，我的旅行包变成了原来的一半大。缺的东西，到了当地大多总有办法。",
+      "en": "I used to be bad at packing. To be ready for 'just in case', I stuffed in rain gear, spare shoes, medicine and even more books than I could read, and dragged a heavy bag around. But on one business trip my checked bag was sent to another airport, and I spent two days with only the clothes I was wearing and my wallet. I was stuck only for the first few hours; what I needed I soon got together at nearby shops. Then I thought: what I had been carrying was not things but worry. Since then my travel bag has shrunk to half the size. Whatever is missing can usually be sorted out where you go."
+    },
+    "questions": [
+      {
+        "q": "「私が運んでいたのは物ではなく、不安だった」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说“我一直带着的不是东西，而是不安”，是什么意思？",
+          "en": "What is meant by 'what I had been carrying was not things but worry'?"
+        },
+        "difficulty": 2,
+        "options": [
+          "荷物が届かないことが心配で、旅行中ずっと落ち着かなかった。",
+          "重いかばんを持ち歩くことが、旅行でいちばんの悩みだった。",
+          "心配だから多くの物を持ち歩いていたが、なくても困らなかった。",
+          "必要な物を持たずに出かけたので、旅行の間不安だった。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「「もしも」に備えて、雨具、予備の靴、薬…詰め込み」「困ったのは最初の数時間だけで、必要な物は近くの店ですぐにそろった」。\n推理：东西是因为担心“万一”才带的，没有它们也没什么麻烦，所以沉重的行李其实装的是不安。",
+          "en": "Evidence: 「「もしも」に備えて、雨具、予備の靴、薬…詰め込み」「困ったのは最初の数時間だけで、必要な物は近くの店ですぐにそろった」.\nReasoning: The things were packed out of worry about 'just in case', yet doing without them caused little trouble, so the heavy bag was really full of worry."
+        },
+        "wrong": [
+          {
+            "zh": "行李丢了只让作者「最初の数時間だけ」为难，不是一直不安。",
+            "en": "Losing the bag troubled the writer only 「最初の数時間だけ」, not the whole time."
+          },
+          {
+            "zh": "重是结果，作者想说的是带那么多东西的原因是担心。",
+            "en": "The weight is the result; the point is that worry was the reason for carrying so much."
+          },
+          null,
+          {
+            "zh": "以前作者是带太多，而不是没带必要的东西。",
+            "en": "The writer used to take too much, not set off without necessities."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-260",
+    "type": "short",
+    "difficulty": 2,
+    "passage": "友人の家の壁に、南が上になった世界地図が貼ってあった。見た瞬間、日本がどこにあるのか分からなかった。形は同じはずなのに、上下が逆になるだけで、見慣れた国々がまるで知らない島のように見える。友人に聞くと、わざわざ取り寄せたのだという。「北を上にするのは、昔そう決めた人がいたからでしょう。地球には上も下もないのに」。確かに、宇宙から見れば、どちらが上ということはない。私たちが当たり前だと思っている向きは、ただの約束事にすぎないのだ。家に帰ってから、私は自分の地図を逆さにして、しばらく眺めていた。",
+    "tr": {
+      "zh": "朋友家的墙上，贴着一张南边朝上的世界地图。看到的一瞬间，我竟找不到日本在哪里。形状明明一样，只是上下颠倒，看惯了的国家就像陌生的岛屿一样。问了朋友，原来是特意订购来的。“把北放在上面，是因为以前有人这么定了吧。地球明明没有上下之分。”的确，从太空看，哪边都谈不上是上。我们认为理所当然的方向，不过是一种约定而已。回到家后，我把自己的地图倒过来，看了好一会儿。",
+      "en": "On the wall of a friend's house hung a world map with south at the top. The moment I saw it, I couldn't find Japan. The shapes must be the same, yet just turning it upside down made familiar countries look like unknown islands. When I asked, my friend said they had ordered it specially. 'North is on top only because someone decided so long ago, isn't it? The earth has no up or down.' True enough: seen from space, no side is up. The direction we take for granted is nothing more than a convention. When I got home, I turned my own map upside down and looked at it for a while."
+    },
+    "questions": [
+      {
+        "q": "「ただの約束事にすぎない」とあるが、何がそうなのか。",
+        "tr": {
+          "zh": "文中说“不过是一种约定而已”，指的是什么？",
+          "en": "What is 'nothing more than a convention'?"
+        },
+        "difficulty": 2,
+        "options": [
+          "世界地図で、日本を真ん中に描くこと",
+          "宇宙から見て、地球に上下がないこと",
+          "地図を、北が上になるように描くこと",
+          "南が上の地図を、わざわざ壁に貼ること"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「北を上にするのは、昔そう決めた人がいたからでしょう」「私たちが当たり前だと思っている向きは、ただの約束事にすぎないのだ」。\n推理：「当たり前だと思っている向き」就是北在上，这只是以前有人决定的约定。",
+          "en": "Evidence: 「北を上にするのは、昔そう決めた人がいたからでしょう」「私たちが当たり前だと思っている向きは、ただの約束事にすぎないのだ」.\nReasoning: The direction we take for granted is north on top, which someone once decided: a convention."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有提到把日本画在中间。",
+            "en": "Putting Japan in the centre is never mentioned."
+          },
+          {
+            "zh": "地球没有上下是事实依据，不是「約束事」本身。",
+            "en": "The earth having no up or down is the supporting fact, not the convention itself."
+          },
+          null,
+          {
+            "zh": "贴南在上的地图是朋友的个人选择，不是大家习以为常的约定。",
+            "en": "Hanging a south-up map is the friend's own choice, not the convention everyone takes for granted."
+          }
+        ]
+      }
+    ]
   }
 ]

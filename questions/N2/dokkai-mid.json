@@ -1666,5 +1666,1943 @@
         ]
       }
     ]
+  },
+  {
+    "id": "n2-dk-316",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "市立図書館の作業室には、「修理をお願いします」と書かれた箱が置いてある。週に二回、私はそこから本を取り出し、破れたページや外れかけた表紙を直している。定年退職後に始めたボランティアで、今年で六年目になる。\n始めたころ一番驚いたのは、セロハンテープを使ってはいけないと教わったことだ。テープは手軽だが、何年かたつと黄色く変色し、のりが紙にしみ込んで、かえってページを傷めてしまう。そのため、破れた部分には薄い和紙を細く切って貼り、のりも水で溶いたでんぷんのりを使う。こうしておけば、将来もっとよい方法が見つかったとき、はがしてやり直すことができる。直す人の都合ではなく、次に直す人のことを考えておくのだと、指導してくれた先輩は言った。\n修理がうまくいったかどうかは、利用者が気づくかどうかで分かる。「ここ、直してあるね」と言われるようでは、まだ未熟なのだ。手をかけた跡が見えないほどよいというのは、少し寂しい仕事でもある。\nそれでも続けているのは、箱の中の本から見えてくるものがあるからだ。絵本の同じページばかりが破れているのは、子どもが何度もそこを開いたからだろう。料理の本には油のしみがついている。破れた本は、乱暴に扱われた本というより、よく読まれた本なのだ。最近はそう思えるようになり、もっと本を大切にしてほしいと腹を立てることは少なくなった。",
+    "tr": {
+      "zh": "市立图书馆的工作间里放着一个箱子，上面写着“请帮忙修理”。我每周两次从里面取出书，修补破了的书页和快要脱落的封面。这是我退休后开始做的志愿工作，今年已是第六年。\n刚开始时最让我吃惊的，是被告知不能用透明胶带。胶带虽然方便，但过几年就会发黄，胶渗进纸里，反而损伤书页。所以破损处要贴上剪成细条的薄和纸，浆糊也用水调的淀粉浆糊。这样一来，将来找到更好的方法时，还可以揭下来重新修。带我入门的前辈说，不是图修的人自己省事，而是要事先替下一个修的人着想。\n修得成不成功，看读者有没有察觉就知道。要是被人说“这里修过了啊”，那就说明功夫还不到家。动过手的痕迹越看不出来越好——这也是一份有点寂寞的工作。\n即便如此我仍在坚持，是因为从箱子里的书上能看到一些东西。绘本总是同一页破，大概是孩子一遍又一遍地翻开那一页吧。菜谱上沾着油渍。破了的书，与其说是被粗暴对待的书，不如说是被好好读过的书。最近我渐渐能这样想了，为“希望大家更爱惜书”而生气的时候也少了。",
+      "en": "In the workroom of the city library there is a box marked “Repairs, please.” Twice a week I take books out of it and mend torn pages and covers that are coming loose. It is volunteer work I took up after retiring, and this is my sixth year.\nWhat surprised me most at the start was being told never to use sticky tape. Tape is handy, but after a few years it turns yellow and its glue soaks into the paper, damaging the page instead of saving it. So we mend tears with thin strips of washi and use wheat-starch paste mixed with water. That way, if a better method is found in the future, the repair can be peeled off and redone. The volunteer who trained me said the point is not the convenience of the person mending now but to think ahead for the next person who mends it.\nWhether a repair has gone well shows in whether readers notice it. If someone says, “Oh, this has been fixed,” you still have a lot to learn. It is a slightly lonely job: the less your work shows, the better.\nI keep at it anyway because the books in that box tell me things. When a picture book is always torn on the same page, it must be because a child opened it there again and again. Cookbooks come with oil stains. A torn book is less a book that was treated roughly than a book that was read a lot. Lately I have come to see it that way, and I seldom get angry wishing people would take more care of books."
+    },
+    "questions": [
+      {
+        "q": "「次に直す人のことを考えておく」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「次に直す人のことを考えておく」，是什么意思？",
+          "en": "What does 「次に直す人のことを考えておく」 mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "修理した日付と使った材料を、次の担当者のために記録しておくこと",
+          "次の担当者が作業しやすいように、作業室をいつも片付けておくこと",
+          "誰でもすぐに直せるように、テープのような手軽な方法を選ぶこと",
+          "後でよりよい方法で直せるように、はがせる材料で修理しておくこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「こうしておけば、将来もっとよい方法が見つかったとき、はがしてやり直すことができる」。\n推理：用和纸和淀粉浆糊修，是为了将来能「はがしてやり直す」，即“用揭得下来的材料修，方便以后用更好的方法重修”。\n容易错：记录日期和材料听起来合理，但文中没有提到。",
+          "en": "Evidence: 「こうしておけば、将来もっとよい方法が見つかったとき、はがしてやり直すことができる」.\nReasoning: Washi and starch paste are used so the repair can be peeled off and redone later, i.e. repairing with removable materials for a better method in the future.\nTrap: Keeping a record sounds sensible, but the text never mentions it."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说要记录修理日期和材料。",
+            "en": "Recording dates and materials is not mentioned."
+          },
+          {
+            "zh": "文中没有提到整理工作间。",
+            "en": "Tidying the workroom is not mentioned."
+          },
+          {
+            "zh": "文中说不能用胶带，正好相反。",
+            "en": "The text says tape must not be used, the opposite."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者は、よい修理とはどのようなものだと考えているか。",
+        "tr": {
+          "zh": "作者认为好的修补是什么样的？",
+          "en": "What does the writer think a good repair is?"
+        },
+        "difficulty": 1,
+        "options": [
+          "直した後に、本を借りる人から感謝されるもの",
+          "直したところに、本を借りる人が気づかないもの",
+          "一度直せば、その後二度と直す必要がないもの",
+          "直す前よりも、ページや表紙が丈夫になるもの"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「修理がうまくいったかどうかは、利用者が気づくかどうかで分かる」「手をかけた跡が見えないほどよい」。\n推理：被读者说“这里修过了”就是还不够好，所以好的修补是读者看不出修过的痕迹。",
+          "en": "Evidence: 「修理がうまくいったかどうかは、利用者が気づくかどうかで分かる」 and 「手をかけた跡が見えないほどよい」.\nReasoning: Being told a page has been fixed means you are still learning, so a good repair is one readers do not notice."
+        },
+        "wrong": [
+          {
+            "zh": "作者说好的修补是读者察觉不到的，谈不上被感谢。",
+            "en": "A good repair goes unnoticed, so it is not about being thanked."
+          },
+          null,
+          {
+            "zh": "文中特意让修补将来能揭下重修，并不追求永不再修。",
+            "en": "Repairs are made so they can be redone later, not so they never need redoing."
+          },
+          {
+            "zh": "文中没有说修补后要比原来更结实。",
+            "en": "Nothing says the book should end up stronger than before."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考え方は、どのように変わったか。",
+        "tr": {
+          "zh": "作者的想法发生了怎样的变化？",
+          "en": "How has the writer's way of thinking changed?"
+        },
+        "difficulty": 2,
+        "options": [
+          "子どもが絵本を乱暴に扱わないよう、注意したいと思うようになった。",
+          "修理の仕事は寂しいので、続けるかどうか迷うようになった。",
+          "本が破れているのは、それだけ多く読まれたしるしだと思うようになった。",
+          "破れやすい絵本や料理の本は、貸すのを控えるべきだと思うようになった。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「破れた本は、乱暴に扱われた本というより、よく読まれた本なのだ。最近はそう思えるようになり」。\n推理：作者以前会因“希望大家爱惜书”而生气，现在把破损看作“被读得多”的证据。\n容易错：“想提醒孩子别粗暴对待”是作者以前的心态，现在已经很少这样了。",
+          "en": "Evidence: 「破れた本は、乱暴に扱われた本というより、よく読まれた本なのだ。最近はそう思えるようになり」.\nReasoning: The writer used to get angry; now a torn book is seen as a sign it was read a lot.\nTrap: Wanting to warn children reflects the old attitude, which has faded."
+        },
+        "wrong": [
+          {
+            "zh": "这是作者以前的心情，文中说现在很少为此生气了。",
+            "en": "That was the old attitude; the writer now seldom gets angry about it."
+          },
+          {
+            "zh": "作者说工作有点寂寞，但「それでも続けている」，没有犹豫。",
+            "en": "The writer says 「それでも続けている」, with no doubt about continuing."
+          },
+          null,
+          {
+            "zh": "文中没有提出限制借阅。",
+            "en": "No restriction on lending is suggested."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-317",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "私の住む通りでは、ごみ集積所がカラスに荒らされるのが長年の悩みでした。朝になると袋が破られ、生ごみが道路に散らばっている。片付けるのは、たいてい集積所の前の家の人です。\n最初に試したのは、町内会で青いネットを買い、袋の上からかぶせることでした。しかし、カラスはすぐにネットの端をくちばしで持ち上げ、すき間から袋を引き出すようになりました。次に、ネットの端に重りをつけました。しばらくは効果があったものの、ネットのかけ方が雑な人がいると、そこから破られてしまいます。カラスは、人のわずかなすきをよく見ているのです。\nあるとき、早起きの住人が、何時ごろ荒らされるのかを観察してくれました。すると、被害が出るのは決まって朝の五時から六時ごろで、破られるのは前の晩のうちに出された袋がほとんどだと分かりました。収集車が来るのは八時半です。袋は一晩中、長いものでは半日以上、そこに置かれていたことになります。\nそこで、ごみは当日の朝、八時までに出すという決まりを、回覧板で改めて確認しました。夜勤などでどうしても前の晩に出したい人のためには、ふたつきの箱を一つ置きました。対策と呼べるほどのことではありませんが、それ以来、道路が汚れる日はほとんどなくなりました。\nカラスは今も、朝になると電線にとまって集積所を見下ろしています。ただ、何もないと分かると、しばらくして飛んでいきます。カラスと知恵比べをしているつもりでしたが、相手にしていたのは、実は自分たちの習慣だったのかもしれません。",
+    "tr": {
+      "zh": "在我住的这条街上，垃圾站被乌鸦翻得乱七八糟，是多年来的烦恼。一到早上，袋子被啄破，厨余垃圾撒满马路。收拾的大多是垃圾站对面那户人家。\n我们最先试的办法，是由町内会买来蓝色的网，罩在垃圾袋上面。可是乌鸦很快就学会用嘴叼起网的边缘，从缝隙里把袋子拖出来。接着我们在网边挂上了重物。有一段时间确实有效，但只要有人网罩得马虎，乌鸦就会从那里下手。乌鸦把人一丁点的疏忽都看在眼里。\n有一次，一位早起的居民帮忙观察了垃圾是几点被翻的。结果发现，出事总是在早上五点到六点之间，被啄破的几乎都是前一天晚上就扔出来的袋子。垃圾车八点半才来。也就是说，这些袋子在那里放了一整夜，长的超过半天。\n于是，我们通过传阅板重新确认了“垃圾要在当天早上八点前扔”的规定。为了那些因为上夜班等原因无论如何都得前一晚扔的人，我们放了一个带盖的箱子。这算不上什么对策，但从那以后，马路几乎再没被弄脏过。\n现在每天早上，乌鸦依然停在电线上俯视着垃圾站。只是发现什么都没有，过一会儿就飞走了。我原以为自己是在和乌鸦斗智，其实我们较劲的对象，也许是我们自己的习惯。",
+      "en": "On my street, crows tearing into the rubbish collection point had been a headache for years. In the morning the bags would be ripped open and kitchen scraps scattered across the road. The people who cleaned it up were usually the household opposite the collection point.\nThe first thing we tried was a blue net, bought by the neighbourhood association, laid over the bags. But the crows soon learned to lift the edge of the net with their beaks and pull bags out through the gap. Next we attached weights to the edges. That worked for a while, but whenever someone put the net down carelessly, the crows broke in there. Crows keep a close eye on the smallest lapse people make.\nThen an early-rising neighbour watched to see what time the damage happened. It turned out it always happened between five and six in the morning, and the bags torn open were almost all ones put out the night before. The collection truck comes at eight thirty. So the bags had been sitting there all night, some of them for more than half a day.\nSo we used the circulating noticeboard to remind everyone of the rule: put rubbish out on the morning of collection, by eight. For people who really have to put it out the night before, because of night shifts and the like, we set out one box with a lid. It hardly counts as a countermeasure, but since then there has hardly been a day when the road got dirty.\nThe crows still perch on the electric wires every morning, looking down at the collection point. But once they see there is nothing there, they fly off after a while. I thought we were in a battle of wits with the crows, but what we were really up against may have been our own habits."
+    },
+    "questions": [
+      {
+        "q": "「人のわずかなすき」とは、ここではどのようなことか。",
+        "tr": {
+          "zh": "「人のわずかなすき」在这里指的是什么？",
+          "en": "What does 「人のわずかなすき」 refer to here?"
+        },
+        "difficulty": 2,
+        "options": [
+          "集積所の前の家の人が、片付けを怠ること",
+          "重りが軽すぎて、ネットが風で飛ばされてしまうこと",
+          "町内会が、ネットを十分な数だけ用意していないこと",
+          "住人の中に、ネットをきちんとかけない人がいること"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「ネットのかけ方が雑な人がいると、そこから破られてしまいます」。\n推理：紧接着说乌鸦在看「人のわずかなすき」，指的就是“有人网罩得马虎”这一点。",
+          "en": "Evidence: 「ネットのかけ方が雑な人がいると、そこから破られてしまいます」.\nReasoning: The next sentence about crows watching for 「人のわずかなすき」 refers to this: some residents put the net on carelessly."
+        },
+        "wrong": [
+          {
+            "zh": "文中只说收拾的人是谁，没有说他们偷懒。",
+            "en": "The text says who cleans up, not that they neglect it."
+          },
+          {
+            "zh": "文中说加重物后「しばらくは効果があった」，没有提到被风吹走。",
+            "en": "The weights 「しばらくは効果があった」; wind blowing the net away is not mentioned."
+          },
+          {
+            "zh": "文中没有说网的数量不够。",
+            "en": "Nothing says there were too few nets."
+          },
+          null
+        ]
+      },
+      {
+        "q": "住人が観察して分かったことは何か。",
+        "tr": {
+          "zh": "居民通过观察弄清了什么？",
+          "en": "What did the neighbour's observation reveal?"
+        },
+        "difficulty": 2,
+        "options": [
+          "カラスは収集車が来る直前の時間に集まってくること",
+          "夜の間に袋が破られ、朝には道路が汚れていたこと",
+          "早起きの住人が出した袋ばかりが、ねらわれていたこと",
+          "荒らされる袋の多くは、収集の何時間も前に出されていたこと"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「破られるのは前の晩のうちに出された袋がほとんどだと分かりました。収集車が来るのは八時半です」。\n推理：被啄破的多是前一晚扔的袋子，而垃圾车八点半才来，即这些袋子在收集前好几个小时就放在那里了。\n容易错：被翻是在早上五六点，不是夜里。",
+          "en": "Evidence: 「破られるのは前の晩のうちに出された袋がほとんどだと分かりました。収集車が来るのは八時半です」.\nReasoning: Most torn bags were put out the night before, and the truck comes at 8:30, so they had sat there hours before collection.\nTrap: The damage happened at five to six in the morning, not during the night."
+        },
+        "wrong": [
+          {
+            "zh": "被翻是在五点到六点，垃圾车八点半才来，不是“快来之前”。",
+            "en": "The damage was at five to six, well before the 8:30 truck."
+          },
+          {
+            "zh": "文中说出事在「朝の五時から六時ごろ」，不是夜里。",
+            "en": "It happened 「朝の五時から六時ごろ」, not at night."
+          },
+          {
+            "zh": "早起的居民只是负责观察，文中没说他的袋子被盯上。",
+            "en": "The early riser only observed; nothing says his bags were targeted."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者がこの文章で最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在这篇文章中最想说的是什么？",
+          "en": "What does the writer most want to say?"
+        },
+        "difficulty": 2,
+        "options": [
+          "問題の原因は、カラスよりも、ごみを早く出しておく住人の側にあった。",
+          "カラスは頭がいいので、どんな対策をしても完全に防ぐことはできない。",
+          "ネットに重りをつけ、かけ方に気をつければ、被害はほとんどなくなる。",
+          "カラスを追い払うには、住人が交代で朝早く見張るのがいちばんよい。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「相手にしていたのは、実は自分たちの習慣だったのかもしれません」。\n推理：改成当天早上扔垃圾后问题几乎消失，说明问题出在居民提前扔垃圾的习惯上，而不在乌鸦本身。",
+          "en": "Evidence: 「相手にしていたのは、実は自分たちの習慣だったのかもしれません」.\nReasoning: Once rubbish went out on the morning itself the problem nearly vanished, so the cause was residents putting bags out early, not the crows."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中说改规定后道路「ほとんどなくなりました」被弄脏，并非无法防住。",
+            "en": "After the rule change dirty days 「ほとんどなくなりました」, so it could be prevented."
+          },
+          {
+            "zh": "挂重物只是一时有效，真正起作用的是改扔垃圾的时间。",
+            "en": "Weights only helped for a while; changing the time is what worked."
+          },
+          {
+            "zh": "居民只观察过一次时间，文中没有轮流看守的做法。",
+            "en": "A neighbour watched once to learn the time; no rota of guards is mentioned."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-318",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "「風邪をひくと、料理人は困るんですよ」。駅の裏で二十年以上、小さな洋食屋を営む店主は、そう言って笑った。\n鼻が詰まると、食べ物の味は驚くほど分からなくなる。舌が感じ取れるのは塩味や甘味、酸味などに限られていて、私たちが「味」と呼んでいるものの多くは、実は鼻で感じる香りだからだ。風邪の日に何を食べても同じように感じるのは、そのためである。\n店主も若いころ、風邪をひいた日にスープに塩を入れすぎ、常連客に「今日はしょっぱいね」と言われたことがあるという。自分ではちょうどよいと思っていたので、言われるまで少しも気づかなかったそうだ。味が薄く感じられるので、つい足してしまったのだ。それ以来、彼は体調の悪い日には自分の舌を信じないことにした。塩は一回ごとにはかりで量り、最後の味見は弟子に任せる。\n面白いのはその先である。何年か続けるうちに、元気な日もはかりを使うようになったというのだ。量った数字をノートに書いておくと、同じ料理の味が日によってぶれていたことに気づいた。忙しい日や疲れている日には、無意識に濃くしていたらしい。毎日来る客なら、その違いに気づいていたかもしれない。「風邪の日のほうが、かえって味が安定していたんです」。\n今では、そのノートが弟子に料理を教えるときの教科書になっている。自分の感覚を疑うきっかけをくれたのは、毎年冬にやってくる、あのやっかいな風邪だった。",
+    "tr": {
+      "zh": "“一感冒，厨师可就头疼了。”在车站后面经营一家小西餐馆二十多年的店主笑着这样说。\n鼻子一堵，食物的味道就会变得出奇地难以分辨。因为舌头能感受到的只限于咸、甜、酸等，我们所说的“味道”，其实很大一部分是用鼻子感受到的香气。感冒时吃什么都觉得一个样，就是这个缘故。\n据说店主年轻时，也曾在感冒那天往汤里放多了盐，被老顾客说“今天有点咸啊”。他自己觉得正合适，被人说之前一点也没察觉。因为尝起来味道淡，就不知不觉多加了。从那以后，他决定身体不舒服的日子不相信自己的舌头。盐每次都用秤称，最后的试味交给徒弟。\n有意思的是后来的事。据说坚持几年之后，他在身体好的日子也用起了秤。把称出的数字记在本子上，他发现同一道菜的味道每天都有起伏。忙的日子、累的日子，他似乎会不自觉地把味道做得更重。天天来的客人，说不定早就察觉到了这种差别。“反倒是感冒的日子，味道更稳定。”\n如今，那本笔记成了他教徒弟做菜时的教科书。让他开始怀疑自己感觉的，正是每年冬天都会找上门来的那场烦人的感冒。",
+      "en": "“A cold is a real problem for a cook,” said the owner of a small Western-style restaurant behind the station, laughing. He has run it for more than twenty years.\nWhen your nose is blocked, you can barely make out the taste of food. The tongue can only sense things like saltiness, sweetness and sourness; much of what we call “taste” is actually aroma, sensed through the nose. That is why everything seems to taste the same when you have a cold.\nWhen he was young, he says, he once put too much salt in the soup on a day he had a cold, and a regular told him, “It's salty today.” He had thought it was just right and had not noticed at all until he was told. The soup had tasted weak to him, so he kept adding more. From then on he decided not to trust his own tongue on days he felt unwell. He weighs the salt on a scale every time and leaves the final tasting to his apprentice.\nThe interesting part comes after that. After a few years of doing this, he says, he began using the scale on healthy days too. Writing the weighed amounts in a notebook, he noticed that the same dish had been tasting different from day to day. On busy days or when he was tired, he seems to have made things stronger without realising it. Customers who came every day may well have noticed the difference. “It turned out the flavour was steadier on the days I had a cold.”\nNow that notebook is the textbook he uses to teach his apprentice. What made him start doubting his own senses was that troublesome cold that comes around every winter."
+    },
+    "questions": [
+      {
+        "q": "店主が若いころ、風邪の日にスープに塩を入れすぎたのはなぜか。",
+        "tr": {
+          "zh": "店主年轻时，为什么在感冒那天往汤里放多了盐？",
+          "en": "Why did the owner, when young, put too much salt in the soup on a day he had a cold?"
+        },
+        "difficulty": 1,
+        "options": [
+          "常連客が、濃い味のスープを好むと聞いていたから",
+          "熱のせいで、はかりの数字を読み間違えてしまったから",
+          "味見を弟子に任せて、自分では確かめなかったから",
+          "香りが分からず、スープの味が薄いように感じたから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「味が薄く感じられるので、つい足してしまったのだ」。\n推理：前文说鼻塞时闻不到香气，味道就难以分辨；所以他觉得汤淡，多加了盐。\n容易错：用秤和交给徒弟试味，是这件事之后才开始的做法。",
+          "en": "Evidence: 「味が薄く感じられるので、つい足してしまったのだ」.\nReasoning: With a blocked nose the aroma is lost, so the soup seemed weak and he added more salt.\nTrap: Using a scale and letting the apprentice taste came only after this incident."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说老顾客喜欢重口味，反而被说太咸。",
+            "en": "No such preference is mentioned; the regular said it was too salty."
+          },
+          {
+            "zh": "用秤是那以后才开始的，当时并没有用。",
+            "en": "He only started using a scale after this."
+          },
+          {
+            "zh": "让徒弟试味也是这件事之后的做法。",
+            "en": "Leaving the tasting to the apprentice also came later."
+          },
+          null
+        ]
+      },
+      {
+        "q": "「風邪の日のほうが、かえって味が安定していた」とあるが、なぜか。",
+        "tr": {
+          "zh": "文中说「風邪の日のほうが、かえって味が安定していた」，为什么？",
+          "en": "Why does he say 「風邪の日のほうが、かえって味が安定していた」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "体調の悪い日は、感覚に頼らずに塩の量を量っていたから",
+          "風邪の日は香りが分からないので、塩を控えめにしていたから",
+          "風邪の日は客が少なくて、落ち着いて料理ができたから",
+          "忙しい日や疲れた日には、店を休むようにしていたから"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「塩は一回ごとにはかりで量り」「忙しい日や疲れている日には、無意識に濃くしていたらしい」。\n推理：感冒时他不信舌头、每次用秤称盐，所以味道一致；平时凭感觉，忙或累时就会不自觉做重。",
+          "en": "Evidence: 「塩は一回ごとにはかりで量り」 and 「忙しい日や疲れている日には、無意識に濃くしていたらしい」.\nReasoning: On sick days he weighed the salt instead of trusting his tongue, so the taste was consistent; on other days his senses drifted."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中说的是用秤称量，不是少放盐。",
+            "en": "The text says he weighed it, not that he used less."
+          },
+          {
+            "zh": "文中没有提到感冒时客人少。",
+            "en": "Fewer customers on sick days is not mentioned."
+          },
+          {
+            "zh": "文中说忙、累的日子味道会变重，说明那些日子照常营业。",
+            "en": "He cooked on busy, tired days; that is when the taste drifted."
+          }
+        ]
+      },
+      {
+        "q": "筆者がこの話で特に面白いと感じているのは、どのような点か。",
+        "tr": {
+          "zh": "作者在这件事中觉得特别有意思的是哪一点？",
+          "en": "What does the writer find especially interesting in this story?"
+        },
+        "difficulty": 2,
+        "options": [
+          "不調の日のための工夫が、普段の料理を見直す役に立った点",
+          "経験の長い料理人でも、風邪の日は客に気づかれる点",
+          "料理の味の多くが、舌ではなく鼻で感じられている点",
+          "店主よりも弟子のほうが、味の違いに敏感だった点"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「面白いのはその先である。何年か続けるうちに、元気な日もはかりを使うようになった」。\n推理：作者说有意思的是“后来”：为生病的日子想的办法，让店主发现平时的味道也有起伏，进而用笔记教徒弟。\n容易错：味道多靠鼻子是前面的一般说明，不是作者说的「面白い」之处。",
+          "en": "Evidence: 「面白いのはその先である。何年か続けるうちに、元気な日もはかりを使うようになった」.\nReasoning: The interesting part is what followed: a habit for sick days revealed that his everyday cooking varied too.\nTrap: That taste is mostly smell is background, not what the writer calls interesting."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "被顾客说咸只是店主年轻时的一次经历，不是作者觉得有趣的重点。",
+            "en": "The salty soup was one early episode, not the point the writer finds interesting."
+          },
+          {
+            "zh": "这是前面的一般知识说明，作者说「面白いのはその先」。",
+            "en": "That is background; the writer says 「面白いのはその先」."
+          },
+          {
+            "zh": "文中只说徒弟负责最后试味，没有比较两人谁更敏感。",
+            "en": "The apprentice only does the final tasting; no one's sensitivity is compared."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-319",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "「西の岬に雲がかかったら、昼から風が出る」。漁師の松本さんは、港に着くとまずそう言って、海の向こうを指さした。\nこの町に移り住んで二年目の春から、私は松本さんの船で週に三日、手伝いをしている。初めのうち、私は天気予報を見てから港に行っていた。ところが、予報が「一日晴れ」でも、松本さんが「今日は早めに戻る」と言う日がある。そして実際、午後になると急に波が高くなるのだ。\nどうして分かるのかと聞くと、岬の雲のほか、海鳥の飛び方や、向こう岸の山がいつもよりはっきり見えるかどうかを見ているのだという。山が近くに見える日は空気に湿り気が多く、天気が崩れやすいらしい。私は教わったことを手帳に書き留め、一つずつ覚えようとした。\nしかし、松本さんは笑って、「それはこの湾の話だ。よその港では役に立たんよ」と言った。岬の雲が風の合図になるのは、この土地の地形と風の通り道がそうなっているからで、隣の町の漁師は別の山を見ているのだそうだ。\n意外だったのは、松本さんが天気予報も毎朝欠かさず確認していることだ。「予報は大きな天気を教えてくれる。目で見るのは、この湾の小さな天気だ」。どちらか一方ではなく、両方を重ねて判断しているのである。\n天気を読む力とは、空についての知識というより、一つの場所を長い間見続けてきた人の記憶なのかもしれない。手帳の書き込みは増えたが、私はまだ岬の雲を見ても、それが何を意味するのか、すぐには分からない。",
+    "tr": {
+      "zh": "“西边岬角上挂了云，中午起就会起风。”渔民松本先生一到港口，先这么说了一句，指向海的那一边。\n搬到这个镇的第二年春天起，我每周三天在松本先生的船上帮忙。起初，我都是看了天气预报再去港口。可是有些日子，预报明明是“全天晴”，松本先生却说“今天早点回去”。而且到了下午，浪真的会突然变高。\n我问他怎么知道的，他说除了岬角的云，还看海鸟怎么飞、对岸的山是不是比平时看得更清楚。据说山看起来离得近的日子，空气湿气重，天气容易变坏。我把学到的东西记在手账上，想一条一条记住。\n可是松本先生笑着说：“那是这片海湾的事，到别的港口可就不管用了。”据说岬角的云之所以成为起风的信号，是因为这里的地形和风道就是那样，邻镇的渔民看的是另一座山。\n出乎我意料的是，松本先生每天早上也一定会看天气预报。“预报告诉你大的天气，用眼睛看的是这片海湾的小天气。”他不是只靠其中一个，而是把两者叠在一起判断。\n读天气的能力，与其说是关于天空的知识，也许更是长年盯着同一个地方看的人的记忆。手账上记的东西越来越多，可我看到岬角的云，还是不能马上明白它意味着什么。",
+      "en": "“When a cloud sits on the western cape, the wind gets up from midday.” That was the first thing Mr Matsumoto, a fisherman, said when he reached the harbour, pointing out across the sea.\nSince the spring of my second year in this town, I have been helping on Mr Matsumoto's boat three days a week. At first I would check the weather forecast before going to the harbour. But there were days when the forecast said “clear all day” and Mr Matsumoto still said, “We're heading back early today.” And sure enough, in the afternoon the waves would suddenly rise.\nWhen I asked how he knew, he said that besides the cloud on the cape he watches how the seabirds fly and whether the mountains on the far shore look clearer than usual. On days when the mountains look close, the air holds a lot of moisture and the weather tends to turn. I wrote what he taught me in my notebook and tried to memorise it point by point.\nBut Mr Matsumoto laughed and said, “That's this bay. It's no use at another harbour.” The cloud on the cape signals wind because of the lie of the land and the way the wind runs here; the fishermen in the next town watch a different mountain.\nWhat surprised me was that Mr Matsumoto also checks the forecast every morning without fail. “The forecast tells you the big weather. What you see with your eyes is the small weather of this bay.” He does not rely on one or the other but puts the two together.\nPerhaps the ability to read the weather is less knowledge about the sky than the memory of someone who has watched one place for a very long time. My notebook has filled up, but I still cannot tell at once what a cloud on the cape means."
+    },
+    "questions": [
+      {
+        "q": "筆者が初めのうち驚いたのは、どのようなことか。",
+        "tr": {
+          "zh": "作者起初感到吃惊的是什么事？",
+          "en": "What surprised the writer at first?"
+        },
+        "difficulty": 1,
+        "options": [
+          "予報では雨なのに、松本さんが船を出して一日中よい天気が続いたこと",
+          "予報では晴れなのに、松本さんの言葉どおり午後に海が荒れたこと",
+          "松本さんが天気予報をまったく見ないで、毎日漁に出ていたこと",
+          "天気が崩れそうな日でも、松本さんが早く港に戻らなかったこと"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：预报说全天晴的日子，松本先生也会说要早点回去，「そして実際、午後になると急に波が高くなるのだ」。\n推理：预报是晴天，松本先生却说早点回，结果下午真的起浪，即“照他说的，下午海上变坏了”。",
+          "en": "Evidence: 「そして実際、午後になると急に波が高くなるのだ」, right after the forecast says clear and he says they will head back early.\nReasoning: The forecast said clear, he said head back early, and the sea did get rough in the afternoon."
+        },
+        "wrong": [
+          {
+            "zh": "文中是预报晴天而实际变坏，情况正好相反。",
+            "en": "It was the reverse: a clear forecast and worse weather."
+          },
+          null,
+          {
+            "zh": "文中说他「天気予報も毎朝欠かさず確認している」。",
+            "en": "He 「天気予報も毎朝欠かさず確認している」."
+          },
+          {
+            "zh": "文中说他会说「今日は早めに戻る」，并且是对的。",
+            "en": "He says 「今日は早めに戻る」, and rightly so."
+          }
+        ]
+      },
+      {
+        "q": "「それはこの湾の話だ」とあるが、どういう意味か。",
+        "tr": {
+          "zh": "文中说「それはこの湾の話だ」，是什么意思？",
+          "en": "What does 「それはこの湾の話だ」 mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "教えた見方はこの土地の地形によるもので、ほかの場所では通用しない。",
+          "天気の見方は漁師によって違うので、手帳に書いてもあまり意味がない。",
+          "隣の町の漁師のほうが、この湾の漁師より天気を読むのがうまい。",
+          "この湾の天気は変わりやすいので、昔からの言い伝えは当てにならない。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「岬の雲が風の合図になるのは、この土地の地形と風の通り道がそうなっているからで、隣の町の漁師は別の山を見ているのだそうだ」。\n推理：他教的看法是由这里的地形和风道决定的，「よその港では役に立たん」，即在别处不适用。\n容易错：邻镇渔民看别的山，是因为地形不同，不是因为“人不同”或“谁更厉害”。",
+          "en": "Evidence: 「岬の雲が風の合図になるのは、この土地の地形と風の通り道がそうなっているからで、隣の町の漁師は別の山を見ているのだそうだ」.\nReasoning: The signs depend on this place's terrain and wind, so they do not work elsewhere.\nTrap: The next town uses another mountain because the land differs, not because people differ or are better."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "差别来自地形，不是来自每个渔民的个人看法。",
+            "en": "The difference comes from the land, not from each fisherman's personal view."
+          },
+          {
+            "zh": "文中没有比较哪里的渔民更会看天气。",
+            "en": "No one is said to be better at it."
+          },
+          {
+            "zh": "松本先生的看法在这片海湾是管用的，文中没说不可靠。",
+            "en": "His signs work in this bay; nothing says they are unreliable."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、天気を読む力をどのようなものだと考えているか。",
+        "tr": {
+          "zh": "作者认为读天气的能力是什么样的？",
+          "en": "What does the writer think the ability to read the weather is?"
+        },
+        "difficulty": 2,
+        "options": [
+          "手帳に書き留めて覚えれば、誰にでも身につけられるもの",
+          "同じ場所を長い間見続けてきた経験から生まれるもの",
+          "天気予報よりも正確に、広い地域の天気を当てられるもの",
+          "海鳥や雲についての、科学的な知識にもとづいたもの"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「天気を読む力とは、空についての知識というより、一つの場所を長い間見続けてきた人の記憶なのかもしれない」。\n推理：「一つの場所を長い間見続けてきた人の記憶」即“长年观察同一个地方的经验”。",
+          "en": "Evidence: 「天気を読む力とは、空についての知識というより、一つの場所を長い間見続けてきた人の記憶なのかもしれない」.\nReasoning: The memory of someone who has watched one place for years equals experience from long observation of the same place."
+        },
+        "wrong": [
+          {
+            "zh": "作者记了很多笔记，仍「すぐには分からない」。",
+            "en": "Despite many notes, the writer still 「すぐには分からない」."
+          },
+          null,
+          {
+            "zh": "文中说预报管的是「大きな天気」，眼睛看的只是这片海湾。",
+            "en": "The forecast covers 「大きな天気」; the eye covers only this bay."
+          },
+          {
+            "zh": "作者说它与其说是「空についての知識」，不如说是记忆。",
+            "en": "The writer says it is memory rather than 「空についての知識」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-320",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "春から一人暮らしを始める息子のために、洗濯機の使い方を紙に書くことにした。息子はこれまで、洗濯機のふたを開けたことすらない。最初に書いたのは次のようなものだった。「洗濯物を入れる。洗剤を入れる。いつものコースでスタート」。\n書き終えてから、試しに夫に読んでもらった。夫も家の洗濯をしたことはほとんどない。紙を手にした夫は、洗濯機の前でしばらく動かなかった。洗剤はどこに入れるのか。どのくらい入れるのか。そもそも「いつものコース」とはどれなのか。私が当たり前だと思っていたことは、紙の上には一つも書かれていなかったのである。\n書き直すうちに、もう一つ気づいたことがあった。私は洗濯機に入れる前に、必ずポケットの中を確かめている。ティッシュが一枚入っていただけで、黒い服が白い紙くずだらけになるからだ。色の濃い服と白い服を分けるのも、ネットに入れる服を選ぶのも、考えずに手が動いていた。こうした手順は、洗濯機の説明書にも書かれていない。\n結局、紙は三枚になった。最初の一行は「洗う前にポケットを全部見る」である。洗剤の入れ口は、洗濯機の写真に矢印をつけて示した。\n引っ越して一か月後、息子から電話があった。「セーターって洗濯機で洗っていいの」。三枚の紙のどこにも、セーターのことは書いていなかった。知らない人に向けて書くというのは、自分の知っていることを全部書き出すことではなく、相手がどこで立ち止まるかを想像することなのだと思う。ただ、それを全部想像するのは、やはり難しい。",
+    "tr": {
+      "zh": "为了春天开始一个人生活的儿子，我决定把洗衣机的用法写在纸上。儿子到现在连洗衣机的盖子都没掀开过。我最初写的是这样的：“放进要洗的衣服。放洗衣液。用平常的模式启动。”\n写完以后，我先让丈夫读了一遍试试。丈夫也几乎没洗过家里的衣服。他拿着纸，在洗衣机前好一会儿没动。洗衣液放在哪儿？放多少？说到底，“平常的模式”是哪一个？我认为理所当然的事，纸上一件也没写。\n在重写的过程中，我又发现了一件事。我在把衣服放进洗衣机之前，一定会检查口袋。因为哪怕只有一张纸巾，黑衣服也会沾满白色纸屑。把深色衣服和白衣服分开、挑出要装进洗衣网的衣服，这些我都是不假思索、手自己就动了。这样的步骤，洗衣机的说明书上也没有写。\n结果，写了整整三页。第一行是“洗之前把口袋全看一遍”。洗衣液的投放口，我在洗衣机的照片上加了箭头标出来。\n搬走一个月后，儿子打来电话：“毛衣能用洗衣机洗吗？”三页纸上哪儿都没写毛衣的事。我想，为不懂的人写说明，不是把自己知道的全部写出来，而是去想象对方会在哪里停下来不知所措。只是，要把这些全都想到，果然还是很难。",
+      "en": "For my son, who starts living on his own this spring, I decided to write out how to use the washing machine. He has never so much as opened its lid. The first thing I wrote went like this: “Put the laundry in. Put the detergent in. Start on the usual setting.”\nWhen I had finished, I asked my husband to read it as a test. He has hardly ever done the laundry either. Paper in hand, he stood in front of the machine without moving for some time. Where does the detergent go? How much? And which one is “the usual setting” anyway? Not one of the things I took for granted was written on the page.\nWhile rewriting it I noticed something else. Before anything goes into the machine, I always check the pockets, because a single tissue is enough to cover black clothes in white bits of paper. Separating dark clothes from white ones, choosing which clothes go in a laundry net: my hands did all this without my thinking. Steps like these are not in the machine's manual either.\nIn the end it came to three pages. The first line is “Check every pocket before washing.” For the detergent compartment I used a photo of the machine with an arrow.\nA month after he moved out, my son called. “Can I put a sweater in the washing machine?” Nowhere on those three pages had I said anything about sweaters. Writing for someone who doesn't know, I think, is not writing down everything you know but imagining where they will get stuck. Still, imagining all of that really is hard."
+    },
+    "questions": [
+      {
+        "q": "夫に読んでもらって、筆者は何に気づいたか。",
+        "tr": {
+          "zh": "让丈夫读过之后，作者发现了什么？",
+          "en": "What did the writer realise after her husband read it?"
+        },
+        "difficulty": 1,
+        "options": [
+          "夫のほうが、自分より洗濯機の使い方をよく知っていること",
+          "洗濯機の説明書のほうが、自分の説明より分かりやすいこと",
+          "自分には当然のことが、説明から抜け落ちていること",
+          "夫には字が読みにくく、説明の意味が伝わらないこと"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「私が当たり前だと思っていたことは、紙の上には一つも書かれていなかったのである」。\n推理：丈夫不知道洗衣液放哪、放多少、哪个是平常模式，说明作者觉得理所当然的事都没写进去。",
+          "en": "Evidence: 「私が当たり前だと思っていたことは、紙の上には一つも書かれていなかったのである」.\nReasoning: Her husband could not tell where or how much detergent or which setting, showing that what she took for granted was missing."
+        },
+        "wrong": [
+          {
+            "zh": "文中说丈夫「洗濯をしたことはほとんどない」。",
+            "en": "He 「洗濯をしたことはほとんどない」."
+          },
+          {
+            "zh": "文中说说明书上也没写那些步骤，没有说说明书更好懂。",
+            "en": "The manual also lacks those steps; it is not said to be clearer."
+          },
+          null,
+          {
+            "zh": "丈夫不懂是因为内容缺失，不是因为字难认。",
+            "en": "He was stuck because things were missing, not because of the handwriting."
+          }
+        ]
+      },
+      {
+        "q": "「こうした手順」とは、どのようなものか。",
+        "tr": {
+          "zh": "「こうした手順」指的是什么样的步骤？",
+          "en": "What kind of steps are 「こうした手順」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "洗剤をどこに、どのくらい入れればいいかを決める作業",
+          "洗濯物を洗う前に、習慣として何も考えずにしている作業",
+          "紙くずだらけになった黒い服を、元どおりにきれいにする作業",
+          "洗濯機の写真に矢印をつけて、入れ口を示しておく作業"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「色の濃い服と白い服を分けるのも、ネットに入れる服を選ぶのも、考えずに手が動いていた」。\n推理：「こうした手順」指检查口袋、分颜色、挑出装网的衣服等，是洗前凭习惯、不假思索做的事。",
+          "en": "Evidence: 「色の濃い服と白い服を分けるのも、ネットに入れる服を選ぶのも、考えずに手が動いていた」.\nReasoning: 「こうした手順」 are checking pockets, sorting colours, choosing net items: things done before washing by habit, without thought."
+        },
+        "wrong": [
+          {
+            "zh": "洗衣液的位置和用量是丈夫第二段里的疑问，不是这一段说的步骤。",
+            "en": "Detergent questions come from the husband in paragraph two, not these steps."
+          },
+          null,
+          {
+            "zh": "文中说的是为了避免沾纸屑而检查口袋，不是事后清理。",
+            "en": "The point is checking pockets to avoid paper bits, not cleaning afterwards."
+          },
+          {
+            "zh": "加箭头是作者重写说明时的做法，不是洗衣的步骤。",
+            "en": "The arrow is how she rewrote the sheet, not a washing step."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、知らない人に向けて書くことについて、どう考えているか。",
+        "tr": {
+          "zh": "关于为不懂的人写说明，作者是怎么想的？",
+          "en": "What does the writer think about writing for someone who doesn't know?"
+        },
+        "difficulty": 2,
+        "options": [
+          "自分の知っていることを、残らず書き出すのがいちばん確実だ。",
+          "写真や矢印を使えば、誰にでも分かる説明が書けるようになる。",
+          "紙に書いて渡すより、電話で直接教えたほうが確実に伝わる。",
+          "相手が迷う所を想像することが大切だが、それは簡単ではない。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「相手がどこで立ち止まるかを想像することなのだと思う。ただ、それを全部想像するのは、やはり難しい」。\n推理：「どこで立ち止まるか」＝对方会在哪里卡住、迷惑；「やはり難しい」＝不容易。\n容易错：“全部写出来”正是作者否定的说法。",
+          "en": "Evidence: 「相手がどこで立ち止まるかを想像することなのだと思う。ただ、それを全部想像するのは、やはり難しい」.\nReasoning: Where they will stop = where they get stuck; 「やはり難しい」 = not easy.\nTrap: Writing out everything is exactly what the writer rejects."
+        },
+        "wrong": [
+          {
+            "zh": "作者明确说不是「自分の知っていることを全部書き出すこと」。",
+            "en": "She says it is not 「自分の知っていることを全部書き出すこと」."
+          },
+          {
+            "zh": "用了照片和箭头，儿子还是打电话问毛衣，说明并非人人都懂。",
+            "en": "Even with photos and arrows her son still had to call about the sweater."
+          },
+          {
+            "zh": "儿子来电话只是举例，作者没有说打电话教更好。",
+            "en": "The call is an example; she never says phoning is better."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-321",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "手帳を開くと、自分の字がいくつもの顔を持っていることに気づく。会議中に書いたメモは線が崩れ、ひらがなはほとんど一本の線になっている。一方、同じ手帳に書いた取引先の住所は、一字一字がはっきりしている。後で封筒に書き写すとき、間違えたら困るからだ。\n字の丁寧さは、気分や時間の余裕だけで決まるのではない。誰が読むかによって変わる。年賀状の宛名を書くときは、郵便局の人が読み間違えないように書く。子どもの連絡帳に返事を書くときは、担任の先生に失礼のないよう、普段より少し大きく、とめやはねにまで気をつける。祖母に手紙を書いたときは、目の悪い祖母のために、さらに大きな字にした。字は、読む人に合わせて形を変えているのである。\nでは、自分しか読まないメモはどうか。読む人が自分なら、どれだけ崩しても構わないはずだ。ところが先日、五年前の手帳を見返したところ、半分ほどが読めなかった。書いたときには一目で分かったはずの字が、今の私にはただの線にしか見えない。\n考えてみれば、書いた日の私は、その日の会議の内容も、自分の字の癖も覚えていた。だから略しても読めたのだ。五年後の私は、もうそのどちらも持っていない。自分のためのメモにも、実は読み手がいる。そしてその読み手は、時間とともに少しずつ他人になっていく。最近、手帳に書く私の字は、以前より少しだけ丁寧になった。",
+    "tr": {
+      "zh": "翻开手账，我发现自己的字有好几副面孔。开会时写的笔记，笔画走了样，平假名几乎连成一条线。而同一本手账上写的客户地址，却一笔一画清清楚楚。因为之后要抄到信封上，抄错了就麻烦了。\n字写得是否工整，并不只由心情或时间是否宽裕决定，而是随着由谁来读而变化。写贺年卡的收件人时，我会写得让邮局的人不至于看错。在孩子的联络本上回话时，为了不对班主任失礼，我会写得比平时稍大，连“顿笔”“钩”都很注意。给奶奶写信时，因为她眼睛不好，我把字写得更大。字是在配合读的人改变着自己的样子。\n那么，只有自己读的笔记又如何呢？既然读的人是自己，写得再潦草也无所谓才对。可是前几天，我翻看五年前的手账，竟有一半左右看不懂。写的时候应该一眼就认得出的字，在现在的我看来只是一些线条。\n想想看，写下它的那天的我，记得当天会议的内容，也记得自己写字的习惯，所以就算省略也读得懂。五年后的我，这两样都已经没有了。为自己写的笔记，其实也有读者。而那个读者，会随着时间一点点变成别人。最近，我在手账上写的字，比以前稍微工整了一点。",
+      "en": "When I open my planner, I notice that my handwriting has several faces. Notes taken during meetings are lopsided, the hiragana run together into almost a single line. Yet a client's address written in the same planner is clear, every character distinct, because I will copy it onto an envelope later and a mistake would be a nuisance.\nHow carefully I write is not decided only by my mood or how much time I have. It changes with who will read it. When I address New Year cards, I write so the post office will not misread them. When I answer in my child's contact notebook, I write a little larger than usual and mind every stroke ending, so as not to be rude to the teacher. When I wrote to my grandmother, whose eyesight was poor, I made the characters larger still. Handwriting changes its shape to suit its reader.\nWhat, then, of notes only I will read? If the reader is me, I should be able to scrawl as much as I like. Yet the other day, looking back through a planner from five years ago, I could not read about half of it. Characters I must have recognised at a glance when I wrote them now look to me like nothing but lines.\nCome to think of it, on the day I wrote them I remembered what the meeting was about and knew the quirks of my own hand. That is why I could read them even abbreviated. Five years on, I have neither. Even notes for myself have a reader, and that reader slowly becomes someone else as time passes. Lately my writing in the planner has become a little more careful than before."
+    },
+    "questions": [
+      {
+        "q": "筆者が取引先の住所をはっきり書いたのは、なぜか。",
+        "tr": {
+          "zh": "作者为什么把客户的地址写得很清楚？",
+          "en": "Why did the writer write the client's address clearly?"
+        },
+        "difficulty": 1,
+        "options": [
+          "取引先の人に手帳を見せるので、失礼がないようにするため",
+          "後で封筒に書き写すとき、自分が読み間違えないようにするため",
+          "郵便局の人が、宛名を読み間違えないようにするため",
+          "会議中と違って、書く時間に余裕があったため"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「後で封筒に書き写すとき、間違えたら困るからだ」。\n推理：地址之后要由作者自己抄到信封上，所以写清楚是为了到时自己不看错。\n容易错：“不让邮局的人看错”是写贺年卡收件人时的情况。",
+          "en": "Evidence: 「後で封筒に書き写すとき、間違えたら困るからだ」.\nReasoning: The writer will copy it onto an envelope later, so it is written clearly so the writer will not misread it then.\nTrap: Not letting the post office misread is about New Year cards."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说要把手账给客户看。",
+            "en": "Nothing says the planner is shown to the client."
+          },
+          null,
+          {
+            "zh": "这是写贺年卡收件人时的考虑，不是写手账上地址的理由。",
+            "en": "That is about New Year cards, not the planner address."
+          },
+          {
+            "zh": "文中说工整程度并非「時間の余裕だけで決まる」，理由是之后要抄写。",
+            "en": "The text says neatness is not decided by 「時間の余裕」 alone; the reason is copying later."
+          }
+        ]
+      },
+      {
+        "q": "「そのどちらも」とは、何を指すか。",
+        "tr": {
+          "zh": "「そのどちらも」指的是什么？",
+          "en": "What does 「そのどちらも」 refer to?"
+        },
+        "difficulty": 2,
+        "options": [
+          "五年前の手帳と、それをじっくり見返すための時間",
+          "書いたときの気分と、ゆっくり書くための時間の余裕",
+          "読む人への気づかいと、丁寧な字を書こうとする意識",
+          "書いた日の会議の内容と、自分の字の癖についての記憶"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「書いた日の私は、その日の会議の内容も、自分の字の癖も覚えていた」。\n推理：紧接着说五年后的自己「もうそのどちらも持っていない」，所以指的是会议内容和自己字的习惯这两样记忆。",
+          "en": "Evidence: 「書いた日の私は、その日の会議の内容も、自分の字の癖も覚えていた」.\nReasoning: The next sentence says the writer five years on no longer has either, so it means the memory of the meeting and of the writer's own quirks."
+        },
+        "wrong": [
+          {
+            "zh": "五年前的手账作者现在仍有，并且翻看了。",
+            "en": "The writer still has the old planner and did look through it."
+          },
+          {
+            "zh": "心情和时间是第二段说的，和这里无关。",
+            "en": "Mood and time come from paragraph two, not here."
+          },
+          {
+            "zh": "为读者着想是第二段写信时的态度，不是这里说的两样东西。",
+            "en": "Care for the reader belongs to paragraph two."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者の手帳の字が以前より丁寧になったのは、なぜだと考えられるか。",
+        "tr": {
+          "zh": "作者手账上的字比以前工整了，可以认为是为什么？",
+          "en": "Why has the writer's handwriting in the planner probably become more careful?"
+        },
+        "difficulty": 2,
+        "options": [
+          "他人に手帳を見られても、恥ずかしくないようにしたいから",
+          "将来の自分は、今の自分とは違う読み手になると気づいたから",
+          "会議のメモを、後で同僚に見せることが増えてきたから",
+          "年をとって、小さな字や崩れた字が読みにくくなったから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「自分のためのメモにも、実は読み手がいる。そしてその読み手は、時間とともに少しずつ他人になっていく」。\n推理：作者意识到将来读笔记的自己已不记得当时的事，就像“别人”一样，所以为了这个读者写得工整些。",
+          "en": "Evidence: 「自分のためのメモにも、実は読み手がいる。そしてその読み手は、時間とともに少しずつ他人になっていく」.\nReasoning: The future self who reads the notes will have forgotten the context, like another person, so the writer now writes more carefully for that reader."
+        },
+        "wrong": [
+          {
+            "zh": "文中说的读者是将来的自己，不是别人。",
+            "en": "The reader in question is the future self, not other people."
+          },
+          null,
+          {
+            "zh": "文中没有提到给同事看笔记。",
+            "en": "Showing notes to colleagues is not mentioned."
+          },
+          {
+            "zh": "看不懂是因为忘了内容和习惯，不是因为视力。",
+            "en": "The notes were unreadable because context was forgotten, not because of eyesight."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-322",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "開演から一時間ほどたったころだった。客席が八十ほどの小さな劇場で、舞台では主人公の兄弟が言い争う場面が続いていた。そのとき、ぱちんという音とともに、舞台も客席も真っ暗になった。見えるのは、出口の上の緑色の明かりだけだった。\n客席がざわつき始めたが、舞台の上の二人は芝居をやめなかった。暗闇の中から、兄の声が続いた。台本どおりなのか、そうでないのか、私たちには分からなかった。三十秒ほどして、劇場の人が懐中電灯を持って現れ、「機械の故障です。申し訳ありません」と頭を下げた。\nすると、前の列の誰かが、携帯電話のライトをつけて舞台に向けた。一つ、また一つと光が増え、やがて二十ほどの白い光が二人の役者を照らした。役者は一瞬客席を見て小さくうなずき、場面の初めからもう一度演じ始めた。\n本来の照明に比べれば、ひどい明かりだったはずだ。光はゆれ、役者の顔の半分は影になった。それなのに、あの十分ほどの場面を、私は今でもはっきりと覚えている。ライトを持つ腕がしびれても、誰も下ろそうとしなかった。私たちはもう、ただ見ているだけの客ではなかった。\n後で聞くと、故障の原因は古い配線だったそうだ。劇場はその後、照明の設備を新しくした。それはもちろんよいことだ。ただ、あの夜のような舞台には、もう出会えないだろうとも思う。芝居は舞台の上だけで作られるのではないということを、私はあの暗闇で知った。",
+    "tr": {
+      "zh": "那是开演后大约一个小时的时候。在一家只有八十来个座位的小剧场里，舞台上主人公兄弟争吵的戏正在进行。就在这时，“啪”的一声，舞台和观众席一下子全黑了。能看见的只有出口上方的绿灯。\n观众席开始骚动，可台上的两个人没有停下表演。黑暗中，哥哥的声音继续着。这是剧本里写好的，还是意外，我们分辨不出来。大约三十秒后，剧场的工作人员拿着手电筒出来，低头说：“是设备故障，非常抱歉。”\n这时，前排有人打开手机的灯，照向舞台。一束、又一束，光越来越多，最后有二十来道白光照着两位演员。演员朝观众席看了一眼，轻轻点了点头，从这场戏的开头重新演起。\n和原本的灯光比起来，那光应该糟透了。光在晃，演员的脸有一半在阴影里。可是，那十分钟左右的一场戏，我至今记得清清楚楚。举着灯的胳膊麻了，也没有一个人放下来。我们已经不再是只是看戏的观众了。\n后来听说，故障的原因是老化的线路。剧场之后更新了灯光设备。这当然是好事。只是我也觉得，像那天晚上那样的舞台，恐怕再也遇不到了。戏不只是在舞台上做出来的——这是我在那片黑暗里明白的。",
+      "en": "It was about an hour after the curtain went up. In a small theatre of some eighty seats, a scene was under way in which the two brothers at the centre of the play were quarrelling. Then, with a snap, the stage and the auditorium went completely dark. All we could see was the green light above the exit.\nThe audience began to stir, but the two on stage did not stop. Out of the darkness the older brother's voice went on. Whether this was in the script or not, we could not tell. About thirty seconds later a member of staff appeared with a torch, bowed, and said, “It's an equipment fault. We are very sorry.”\nThen someone in the front row switched on their phone's light and pointed it at the stage. One light after another came on, until about twenty white beams were shining on the two actors. They glanced at the audience, gave a small nod, and began the scene again from the start.\nCompared with the real lighting, it must have been dreadful light. The beams wobbled, and half of each actor's face was in shadow. Yet I still remember those ten or so minutes vividly. Even when our arms went numb holding up the lights, nobody lowered them. We were no longer an audience that merely watched.\nI heard later that the fault was caused by old wiring. The theatre has since replaced its lighting. That is a good thing, of course. Still, I doubt I will ever see a performance like that night's again. In that darkness I learned that a play is not made on the stage alone."
+    },
+    "questions": [
+      {
+        "q": "「台本どおりなのか、そうでないのか、私たちには分からなかった」とあるが、なぜか。",
+        "tr": {
+          "zh": "文中说「台本どおりなのか、そうでないのか、私たちには分からなかった」，为什么？",
+          "en": "Why could the audience not tell whether it was in the script?"
+        },
+        "difficulty": 2,
+        "options": [
+          "劇場の人が、すぐに機械の故障だと説明してくれたから",
+          "明かりが消えても、役者が何事もないように演じ続けたから",
+          "客席がざわついて、役者の台詞が聞き取れなかったから",
+          "暗くなる場面が、初めから台本にあると聞いていたから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「舞台の上の二人は芝居をやめなかった。暗闇の中から、兄の声が続いた」。\n推理：灯灭了演员却照常演下去，所以观众无法判断黑暗是剧本安排还是意外。\n容易错：工作人员说明是故障，是在这之后三十秒左右。",
+          "en": "Evidence: 「舞台の上の二人は芝居をやめなかった。暗闇の中から、兄の声が続いた」.\nReasoning: The actors carried on as if nothing had happened, so the audience could not tell if the darkness was planned.\nTrap: The staff explained it was a fault only about thirty seconds later."
+        },
+        "wrong": [
+          {
+            "zh": "说明是故障是在三十秒后，而且有了说明就知道不是剧本了。",
+            "en": "The explanation came later, and once given, it settled the question."
+          },
+          null,
+          {
+            "zh": "文中说「兄の声が続いた」，观众听得见。",
+            "en": "「兄の声が続いた」: the audience could hear him."
+          },
+          {
+            "zh": "文中没有说事先听说过黑暗的场景。",
+            "en": "Nobody had been told of a dark scene beforehand."
+          }
+        ]
+      },
+      {
+        "q": "「ただ見ているだけの客ではなかった」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「ただ見ているだけの客ではなかった」，是什么意思？",
+          "en": "What does 「ただ見ているだけの客ではなかった」 mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "客が舞台に上がり、役者と一緒に芝居を演じていた。",
+          "客が劇場の人に代わって、故障の原因を調べていた。",
+          "客が役者に声をかけて、芝居の続きを変えさせていた。",
+          "客が自ら明かりを差し出し、芝居を支える側に回っていた。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「やがて二十ほどの白い光が二人の役者を照らした」「ライトを持つ腕がしびれても、誰も下ろそうとしなかった」。\n推理：观众自己举起手机灯当照明，成了让戏演下去的一方，而不只是看。",
+          "en": "Evidence: 「やがて二十ほどの白い光が二人の役者を照らした」 and 「ライトを持つ腕がしびれても、誰も下ろそうとしなかった」.\nReasoning: The audience held up their own lights as stage lighting, helping the play go on instead of just watching."
+        },
+        "wrong": [
+          {
+            "zh": "观众只是在座位上举灯，没有上台表演。",
+            "en": "They held lights from their seats; nobody went on stage."
+          },
+          {
+            "zh": "故障原因是后来听说的，观众没有去调查。",
+            "en": "The cause was heard about later; the audience did not investigate."
+          },
+          {
+            "zh": "文中说演员是自己点头重演，观众没有让他们改剧情。",
+            "en": "The actors chose to restart; nobody changed the play."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者の考えに合うものはどれか。",
+        "tr": {
+          "zh": "下列哪一项符合作者的想法？",
+          "en": "Which matches the writer's view?"
+        },
+        "difficulty": 2,
+        "options": [
+          "古い設備を残しておけば、あの夜のような舞台をまた見られるはずだ。",
+          "照明が故障したときは、危ないのですぐに芝居を中止すべきだった。",
+          "設備の更新はよいことだが、あの夜の舞台は客と共に作った特別なものだ。",
+          "携帯電話のライトのほうが、本来の照明より芝居に合っていた。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「それはもちろんよいことだ。ただ、あの夜のような舞台には、もう出会えないだろうとも思う。芝居は舞台の上だけで作られるのではない」。\n推理：作者肯定更新设备，同时认为那晚观众也参与其中、是难以再遇的演出。\n容易错：作者说手机灯「ひどい明かりだったはずだ」，并没说它更好。",
+          "en": "Evidence: 「それはもちろんよいことだ。ただ、あの夜のような舞台には、もう出会えないだろうとも思う。芝居は舞台の上だけで作られるのではない」.\nReasoning: The writer welcomes the new lighting but sees that night, made with the audience, as unrepeatable.\nTrap: The phone lights 「ひどい明かりだったはずだ」; they were not better."
+        },
+        "wrong": [
+          {
+            "zh": "作者认为那样的舞台「もう出会えない」，没有说保留旧设备就能再现。",
+            "en": "The writer says such a night 「もう出会えない」, not that old equipment would bring it back."
+          },
+          {
+            "zh": "作者把那十分钟当成难忘的经历，没有说应该中止。",
+            "en": "The writer treasures those minutes and never says the play should have stopped."
+          },
+          null,
+          {
+            "zh": "文中说手机灯「ひどい明かりだったはずだ」。",
+            "en": "The text calls it 「ひどい明かりだったはずだ」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-323",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "私は日本人の両親のもとに生まれましたが、十四歳までカナダで育ちました。向こうの家でも玄関で靴は脱いでいましたが、脱いだ靴はそのままにしておくのが普通でした。\n日本に戻って間もないころ、同級生の家に遊びに行きました。夕方、帰ろうとして玄関に出ると、私の靴はつま先を外に向けて、きちんとそろえてありました。友人のお母さんが、いつの間にか直してくれていたのです。私は顔が熱くなりました。何も言われなかったのに、注意されたような気がしたのです。\nしばらくして、図書館で読んだマナーの本に、靴のそろえ方が書いてありました。客は家の人におしりを向けないよう、前を向いたまま上がり、その後で体を少し斜めにしてしゃがみ、靴の向きを変えて端に寄せる、とありました。靴をそろえるだけで、これほど細かい手順があるのかと驚きました。ところが、日本で育った友人たちに聞いても、誰に教わったのか覚えていないと言います。気づいたときには、もう体が覚えていたそうです。\n今では私も、人の家に上がるときは自然に靴をそろえます。そして、自分の部屋に友人を招いたときには、相手が奥に入ってから、そっと靴の向きを直しておきます。目の前で直せば、あの日の私のように、相手が恥ずかしく思うかもしれないからです。\nあのときのお母さんも、だから私が見ていないうちに直してくれたのでしょう。注意されたと思ったのは、私の思い違いでした。習慣の中には、相手に気づかれないようにすることまで含めて、一つの作法になっているものがあるのだと思います。",
+    "tr": {
+      "zh": "我出生在日本人父母的家庭，但十四岁之前是在加拿大长大的。那边家里在门口也要脱鞋，不过脱下的鞋随手放着是很平常的事。\n回到日本不久，我去同学家玩。傍晚准备回家，走到门口时，发现我的鞋已经鞋尖朝外、整整齐齐地摆好了。是朋友的妈妈不知什么时候帮我摆好的。我的脸一下子发烫。明明什么也没说，我却觉得像是被提醒了。\n过了一阵子，我在图书馆读到一本礼仪书，上面写了摆鞋的方法：客人为了不把屁股对着主人，要面朝前进屋，然后稍微侧过身蹲下，把鞋转过来靠到边上。我很吃惊，光是摆个鞋，竟有这么细的步骤。可是问在日本长大的朋友们，他们都说不记得是谁教的，发觉的时候，身体早就记住了。\n如今我到别人家进门时，也会自然地把鞋摆好。而当我请朋友来自己房间时，会等对方进了屋，再悄悄把鞋转过来。因为要是当着面摆，对方也许会像那天的我一样感到难为情。\n那时朋友的妈妈，大概也正是因此才趁我没看见的时候摆好的吧。以为自己被提醒了，是我的误会。我想，有些习惯连“不让对方察觉”这一点都包含在内，才构成一套礼法。",
+      "en": "I was born to Japanese parents but grew up in Canada until I was fourteen. There too we took our shoes off at the door, but it was normal just to leave them where they fell.\nNot long after coming back to Japan, I went to play at a classmate's house. In the evening, when I went to the entrance to leave, my shoes had been neatly lined up with the toes pointing out. My friend's mother had straightened them at some point without my noticing. My face went hot. Nobody had said a word, yet I felt as if I had been told off.\nA while later, a book on manners I read in the library explained how to line up shoes. A guest steps up facing forward, so as not to turn their back on the host, then crouches turned slightly sideways, turns the shoes around and moves them to the side. I was surprised that merely lining up shoes involved such detailed steps. Yet when I asked friends who grew up in Japan, none of them remembered who had taught them. By the time they noticed, their bodies already knew it.\nNow I line up my shoes naturally when I go into someone's home. And when I have friends over to my flat, I wait until they have gone inside before quietly turning their shoes around. If I did it in front of them, they might feel embarrassed, as I did that day.\nThat must be why my friend's mother straightened my shoes while I was not looking. Thinking I had been told off was my misunderstanding. Some customs, I think, form a single manner only when they include not letting the other person notice."
+    },
+    "questions": [
+      {
+        "q": "同級生の家で靴がそろえてあるのを見たとき、筆者はどう感じたか。",
+        "tr": {
+          "zh": "在同学家看到鞋被摆好时，作者有什么感受？",
+          "en": "How did the writer feel on seeing the shoes lined up at the classmate's house?"
+        },
+        "difficulty": 1,
+        "options": [
+          "日本の習慣を教えてもらえて、ありがたく思った。",
+          "親切にしてもらったと思い、うれしい気持ちになった。",
+          "自分のやり方を注意されたように思い、恥ずかしくなった。",
+          "理由が分からず、友人のお母さんに直接たずねた。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「私は顔が熱くなりました。何も言われなかったのに、注意されたような気がしたのです」。\n推理：「顔が熱くなる」＝难为情；「注意されたような気がした」＝觉得像被提醒了。\n容易错：作者后来才明白那是体贴，当时并没有这么想。",
+          "en": "Evidence: 「私は顔が熱くなりました。何も言われなかったのに、注意されたような気がしたのです」.\nReasoning: A hot face = embarrassment; felt as if told off.\nTrap: Only later did the writer see it as kindness; not at the time."
+        },
+        "wrong": [
+          {
+            "zh": "当时作者感到难为情，感激之情文中没有写。",
+            "en": "The writer felt embarrassed; gratitude is not mentioned."
+          },
+          {
+            "zh": "作者当时觉得像被提醒了，不是高兴。",
+            "en": "At the time it felt like being told off, not pleasant."
+          },
+          null,
+          {
+            "zh": "文中没有说去问朋友的妈妈。",
+            "en": "The writer never asked the mother."
+          }
+        ]
+      },
+      {
+        "q": "マナーの本を読んで、筆者が驚いたのはどのようなことか。",
+        "tr": {
+          "zh": "读了礼仪书后，作者感到吃惊的是什么？",
+          "en": "What surprised the writer in the book on manners?"
+        },
+        "difficulty": 2,
+        "options": [
+          "日本で育った人の多くが、靴のそろえ方を知らないこと",
+          "カナダと日本とでは、玄関で靴を脱ぐかどうかが違うこと",
+          "客の靴は、家の人がそろえるのが正しい作法であること",
+          "靴をそろえるという動作にも、細かい手順が決まっていること"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「靴をそろえるだけで、これほど細かい手順があるのかと驚きました」。\n推理：书上写了面朝前进门、侧身蹲下、把鞋转向靠边等步骤，作者惊讶于光摆鞋就有这么细的步骤。\n容易错：日本长大的朋友不是不会，而是不记得谁教的。",
+          "en": "Evidence: 「靴をそろえるだけで、これほど細かい手順があるのかと驚きました」.\nReasoning: The book lists facing forward, crouching sideways, turning the shoes; the writer was surprised such a simple act had detailed steps.\nTrap: Friends raised in Japan do know how; they just don't remember who taught them."
+        },
+        "wrong": [
+          {
+            "zh": "朋友们会摆，只是「誰に教わったのか覚えていない」。",
+            "en": "They know how; they just 「誰に教わったのか覚えていない」."
+          },
+          {
+            "zh": "文中说加拿大家里也「玄関で靴は脱いでいました」。",
+            "en": "In Canada too 「玄関で靴は脱いでいました」."
+          },
+          {
+            "zh": "书上写的是客人自己摆鞋的方法。",
+            "en": "The book describes how the guest does it."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者が、部屋に招いた友人の靴を、相手が奥に入ってから直すのはなぜか。",
+        "tr": {
+          "zh": "作者为什么等朋友进了屋才去摆鞋？",
+          "en": "Why does the writer wait until guests have gone inside before straightening their shoes?"
+        },
+        "difficulty": 2,
+        "options": [
+          "友人に、日本の作法を自然に覚えてもらいたいから",
+          "目の前で直すと、相手に恥ずかしい思いをさせかねないから",
+          "友人が自分で靴をそろえるかどうか、確かめたいから",
+          "靴を直しているところを見られるのが、恥ずかしいから"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「目の前で直せば、あの日の私のように、相手が恥ずかしく思うかもしれないからです」。\n推理：当着面摆鞋，对方可能像作者当年一样觉得被提醒而难为情，所以趁对方看不见时摆。\n容易错：难为情的是对方，不是作者自己。",
+          "en": "Evidence: 「目の前で直せば、あの日の私のように、相手が恥ずかしく思うかもしれないからです」.\nReasoning: Doing it in front of guests could embarrass them as the writer once was, so it is done out of sight.\nTrap: It is the guest who might feel embarrassed, not the writer."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说想让朋友学习礼法。",
+            "en": "Teaching friends manners is not the aim."
+          },
+          null,
+          {
+            "zh": "作者等对方进屋后自己摆，并不是在观察对方。",
+            "en": "The writer straightens them unseen, not to test the guest."
+          },
+          {
+            "zh": "怕难为情的是对方，不是作者本人。",
+            "en": "It is the guest, not the writer, who might be embarrassed."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-324",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "家具店で働いて十五年になりますが、椅子売り場でお客様を見ていると、多くの方が同じ選び方をされます。何脚かに順番に腰かけ、一分もたたないうちに立ち上がって、「これが一番楽だ」と、座面のやわらかい椅子を指さすのです。\n座った瞬間の心地よさは、たしかに大事です。ただ、それと一時間座ったときの楽さは、必ずしも一致しません。やわらかいクッションは体を包んでくれますが、長く座っていると腰が沈み、背中が丸くなってきます。すると、かえって腰や肩が疲れてしまう。少し硬めに感じる椅子のほうが、長時間の作業には向いていることが多いのです。\nもう一つ見落とされがちなのが、机との組み合わせです。売り場では椅子だけを試しますが、家では机に向かって使います。椅子だけなら快適でも、机が高すぎれば肩が上がり、低すぎれば前かがみになります。ですから私は、ご自宅の机の高さを測ってきていただくようお願いしています。\nでは、最初の印象はあてにならないのかというと、そうとも言い切れません。体に合っているはずの椅子でも、座るたびに「なんだか硬いな」と感じていれば、だんだん座らなくなります。結局ソファで仕事をするようになった、という話もよく聞きます。毎日座りたくなるかどうかも、快適さのうちなのです。\n売り場では、ぜひ十分ほど座ってみてください。いつも読む本やパソコンを持ってきていただいても構いません。最初の一分で気に入り、十分たっても立ちたくならない椅子なら、まず間違いはないと思います。",
+    "tr": {
+      "zh": "我在家具店工作十五年了，观察椅子柜台的顾客，发现很多人选法都一样。他们依次在几把椅子上坐一坐，不到一分钟就站起来，指着座面柔软的那把说：“这把最舒服。”\n刚坐下那一刻的舒适感确实重要。但它和坐上一个小时的舒服程度，并不一定一致。柔软的坐垫会把身体包住，可坐久了腰会陷下去，背会弓起来。这样一来，腰和肩反而会累。坐上去感觉稍硬一点的椅子，往往更适合长时间工作。\n另一个容易被忽略的，是和桌子的搭配。在店里只试椅子，可在家是对着桌子用的。只看椅子再舒服，桌子太高肩膀就会耸起，太低就会往前弓身。所以我会请顾客把家里桌子的高度量好再来。\n那么，第一印象就靠不住了吗？也不能这么说。即使是本该合身的椅子，如果每次坐都觉得“总有点硬”，人就会渐渐不去坐它。最后跑到沙发上去工作——这样的事也常听说。会不会每天都想去坐，也是舒适的一部分。\n在店里，请一定坐上十分钟左右试试。把平时读的书或电脑带来也没关系。第一分钟就喜欢、过了十分钟也不想站起来的椅子，我想基本上就不会错了。",
+      "en": "I have worked in a furniture shop for fifteen years, and watching customers in the chair section, I see most of them choose the same way. They sit in a few chairs in turn, get up in less than a minute, and point to one with a soft seat: “This is the most comfortable.”\nHow a chair feels the moment you sit down certainly matters. But it does not always match how comfortable it is after an hour. A soft cushion wraps around you, but sit for long and your hips sink and your back starts to round. Then your lower back and shoulders end up more tired, not less. A chair that feels a little firm is often better suited to long hours of work.\nAnother thing people tend to overlook is the desk. In the shop you try the chair on its own, but at home you use it at a desk. Even if the chair is comfortable by itself, a desk that is too high will raise your shoulders and one that is too low will hunch you forward. So I ask customers to measure the height of their desk at home before they come.\nDoes that mean first impressions are worthless? I wouldn't go that far. Even a chair that should suit your body will gradually go unused if it feels a bit hard every time you sit in it. I often hear of people who end up working on the sofa. Whether you want to sit in it every day is part of comfort too.\nIn the shop, please do sit for ten minutes or so. You are welcome to bring a book you usually read, or your computer. A chair you like in the first minute and still don't want to get up from after ten is, I think, hardly ever a mistake."
+    },
+    "questions": [
+      {
+        "q": "「それと一時間座ったときの楽さは、必ずしも一致しません」とあるが、なぜか。",
+        "tr": {
+          "zh": "文中说「それと一時間座ったときの楽さは、必ずしも一致しません」，为什么？",
+          "en": "Why does the writer say 「それと一時間座ったときの楽さは、必ずしも一致しません」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "売り場の椅子は、家で使う椅子より高く作られているから",
+          "クッションがやわらかいほど、腰がしっかり支えられるから",
+          "一時間も座れば、どんな椅子でも腰や肩が痛くなるから",
+          "やわらかい椅子は、長く座ると姿勢が崩れて疲れやすいから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「長く座っていると腰が沈み、背中が丸くなってきます。すると、かえって腰や肩が疲れてしまう」。\n推理：柔软的椅子刚坐时舒服，坐久了腰陷背弓，即“姿势走样、容易累”，所以两种舒服不一致。",
+          "en": "Evidence: 「長く座っていると腰が沈み、背中が丸くなってきます。すると、かえって腰や肩が疲れてしまう」.\nReasoning: A soft chair feels good at first, but over time the hips sink and the back rounds, so posture fails and you tire."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有比较店里和家里椅子的高度。",
+            "en": "Shop and home chair heights are not compared."
+          },
+          {
+            "zh": "文中说柔软坐垫会让腰「沈み」，正好相反。",
+            "en": "The text says the hips 「沈み」 in a soft cushion: the opposite."
+          },
+          {
+            "zh": "文中说稍硬的椅子适合长时间工作，并非所有椅子都会累。",
+            "en": "Firmer chairs suit long work; not every chair tires you."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者が、客に自宅の机の高さを測ってきてもらうのはなぜか。",
+        "tr": {
+          "zh": "作者为什么请顾客量好家里桌子的高度再来？",
+          "en": "Why does the writer ask customers to measure their desk at home?"
+        },
+        "difficulty": 1,
+        "options": [
+          "机が高すぎると、椅子に座っている時間が短くなるから",
+          "机の高さに合わせて、椅子の脚を短く切ることができるから",
+          "家に届けるとき、玄関を通るかどうかを確かめたいから",
+          "椅子の座り心地は、一緒に使う机の高さによっても変わるから"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「椅子だけなら快適でも、机が高すぎれば肩が上がり、低すぎれば前かがみになります」。\n推理：椅子本身再舒服，桌子高度不合也会让姿势变差，所以舒适度还取决于搭配使用的桌子。",
+          "en": "Evidence: 「椅子だけなら快適でも、机が高すぎれば肩が上がり、低すぎれば前かがみになります」.\nReasoning: However comfortable the chair, the wrong desk height spoils posture, so comfort also depends on the desk it is used with."
+        },
+        "wrong": [
+          {
+            "zh": "文中说的是桌子太高会耸肩，不是坐的时间变短。",
+            "en": "A high desk raises the shoulders; sitting time is not mentioned."
+          },
+          {
+            "zh": "文中没有提到截短椅子腿。",
+            "en": "Cutting chair legs is not mentioned."
+          },
+          {
+            "zh": "文中没有提到送货或门口的宽度。",
+            "en": "Delivery and doorways are not mentioned."
+          },
+          null
+        ]
+      },
+      {
+        "q": "筆者の考えに合うものはどれか。",
+        "tr": {
+          "zh": "下列哪一项符合作者的想法？",
+          "en": "Which matches the writer's view?"
+        },
+        "difficulty": 2,
+        "options": [
+          "最初の印象はあてにならないので、硬めの椅子を選ぶべきだ。",
+          "疲れにくさだけでなく、毎日座りたくなるかどうかも大切だ。",
+          "座った瞬間に心地よい椅子なら、長く座っても疲れない。",
+          "椅子は売り場で試すより、家で使ってから選ぶべきだ。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「毎日座りたくなるかどうかも、快適さのうちなのです」。\n推理：作者既说坐久不累重要，又说「そうとも言い切れません」，第一印象也有意义，所以两方面都要看。\n容易错：作者没有全盘否定第一印象。",
+          "en": "Evidence: 「毎日座りたくなるかどうかも、快適さのうちなのです」.\nReasoning: The writer stresses comfort over long sitting but also says 「そうとも言い切れません」 about first impressions, so both count.\nTrap: First impressions are not dismissed."
+        },
+        "wrong": [
+          {
+            "zh": "作者说第一印象「そうとも言い切れません」，并非靠不住。",
+            "en": "The writer says 「そうとも言い切れません」: first impressions still count."
+          },
+          null,
+          {
+            "zh": "文中说刚坐时的舒适和坐一小时后「必ずしも一致しません」。",
+            "en": "The text says the two 「必ずしも一致しません」."
+          },
+          {
+            "zh": "作者建议在店里坐十分钟左右试，而不是买回家再选。",
+            "en": "The writer recommends ten minutes in the shop, not deciding at home."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-325",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "私が勤める小学校では、昨年度、六年生に一日分の給食の献立を考えてもらった。給食の献立は、ふだんは栄養士の私が、国の基準に沿って、栄養のバランスや予算を考えながら作っている。それを子どもたちに任せてみようというのである。\n最初に出てきた案は、予想どおりだった。カレーライスにハンバーグ、フライドポテト、デザートにはプリン。好きなものを全部並べたのだ。私はそれを否定せず、栄養の計算表に数字を入れてもらった。すると、脂肪は多すぎ、野菜はほとんどないことが、表の上ではっきりした。子どもたちは自分で計算した数字を前に、しばらく考え込んでいた。\n次に、調理員さんに教室へ来てもらった。この学校の給食は、四人の調理員が約六百人分を、朝から昼までの限られた時間で作っている。「ポテトを六百人分揚げるには、うちの揚げ物の機械では時間が足りないんです」と聞いて、子どもたちは黙りこんだ。好きかどうかだけでは決められないことが、思った以上に多かったのである。\n何度も話し合いを重ね、最終的な献立は、カレーライスと海藻サラダ、野菜たっぷりのスープ、それに果物になった。ハンバーグとポテトは消え、プリンは果物に変わった。それでも当日、子どもたちは誇らしげに配膳していた。\n変化はその後に表れた。それまで献立表を見て「また魚か」と言っていた子どもが、「今日はなぜこの組み合わせなのか」と聞きに来るようになったのだ。嫌いなものが好きになったわけではない。ただ、献立の向こうに、計算する人や作る人がいることを知ったのだと思う。",
+    "tr": {
+      "zh": "在我工作的小学，上一学年请六年级学生设计了一天的午餐菜单。学校午餐的菜单，平时是由我这个营养师按照国家的标准，一边考虑营养均衡和预算一边制定的。这次要试着交给孩子们。\n最先拿出来的方案，和预想的一样：咖喱饭、汉堡肉饼、炸薯条，甜点是布丁。把喜欢的东西全摆了上去。我没有否定，而是让他们把数字填进营养计算表。结果表上清清楚楚地显示：脂肪太多，蔬菜几乎没有。孩子们对着自己算出来的数字，想了好一阵子。\n接着，我请厨房的工作人员来到教室。这所学校的午餐，是由四位厨工在早上到中午有限的时间里做出大约六百人份。听到“要炸六百人份的薯条，用我们的油炸机，时间不够”，孩子们都不说话了。光凭喜不喜欢定不下来的事，比想象中多得多。\n经过多次讨论，最终的菜单是咖喱饭、海藻沙拉、加了很多蔬菜的汤，再加水果。汉堡肉饼和薯条没了，布丁换成了水果。即便如此，那天孩子们还是很自豪地给大家盛饭。\n变化出现在那之后。以前看着菜单说“又是鱼啊”的孩子，开始跑来问“今天为什么是这样搭配”。并不是讨厌的东西变得喜欢了。我想，只是他们知道了，在菜单的背后，有计算的人，也有做饭的人。",
+      "en": "At the primary school where I work, last school year we had the sixth-graders plan one day's school lunch. Normally I, the school dietitian, draw up the menus following the national standards, balancing nutrition and the budget. This time we would hand the job to the children.\nThe first proposal was what I expected: curry rice with a hamburger steak, chips, and pudding for dessert. They had lined up everything they liked. I didn't reject it; instead I had them enter the figures in a nutrition chart. The chart showed clearly that there was far too much fat and almost no vegetables. Faced with figures they had worked out themselves, the children sat thinking for a while.\nNext I invited the kitchen staff to the classroom. At this school, four cooks make about six hundred lunches in the limited time between morning and noon. When they heard, “Our fryer doesn't have time to fry chips for six hundred,” the children fell silent. There turned out to be far more that couldn't be decided just by what they liked.\nAfter many discussions, the final menu was curry rice, seaweed salad, a soup full of vegetables, and fruit. The hamburger steak and the chips were gone, and the pudding had become fruit. Even so, on the day the children served it with pride.\nThe change came afterwards. Children who used to look at the menu and say, “Fish again?” began coming to ask, “Why this combination today?” It isn't that they have come to like what they disliked. I think they simply learned that behind the menu there are people who calculate and people who cook."
+    },
+    "questions": [
+      {
+        "q": "筆者が子どもたちに栄養の計算表を使わせたことには、どのような効果があったか。",
+        "tr": {
+          "zh": "作者让孩子们使用营养计算表，起到了什么效果？",
+          "en": "What effect did having the children use the nutrition chart have?"
+        },
+        "difficulty": 2,
+        "options": [
+          "栄養士の作る献立のほうが、おいしいことが分かった。",
+          "好きな料理ほど、栄養が多く含まれていると分かった。",
+          "好きなものを並べた案の問題点が、数字で見えてきた。",
+          "計算の得意な子どもが、話し合いを進めるようになった。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「すると、脂肪は多すぎ、野菜はほとんどないことが、表の上ではっきりした」。\n推理：作者没有直接否定，而是让孩子把数字填进表里，结果脂肪过多、蔬菜太少的问题通过数字显现出来。",
+          "en": "Evidence: 「すると、脂肪は多すぎ、野菜はほとんどないことが、表の上ではっきりした」.\nReasoning: Instead of rejecting the plan, the writer let the figures show its problems: too much fat, almost no vegetables."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有比较谁的菜单更好吃。",
+            "en": "Taste is not compared."
+          },
+          {
+            "zh": "表上显示的是脂肪过多、蔬菜太少，不是营养更丰富。",
+            "en": "The chart showed too much fat and few vegetables, not more nutrition."
+          },
+          null,
+          {
+            "zh": "文中没有提到擅长计算的孩子。",
+            "en": "No child good at sums is mentioned."
+          }
+        ]
+      },
+      {
+        "q": "「好きかどうかだけでは決められないこと」とは、どのようなことか。",
+        "tr": {
+          "zh": "「好きかどうかだけでは決められないこと」指的是什么？",
+          "en": "What are 「好きかどうかだけでは決められないこと」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "学年によって、好きな料理が違うことなど",
+          "調理員さんの好みに合わせた、料理の選び方など",
+          "栄養の偏りや、調理にかかる人手と時間など",
+          "教室で配膳するときの、順番や役割の分け方など"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「脂肪は多すぎ、野菜はほとんどない」「四人の調理員が約六百人分を、朝から昼までの限られた時間で作っている」。\n推理：营养计算表和厨工的话让孩子们知道，菜单还受营养均衡、人手和时间的限制。",
+          "en": "Evidence: 「脂肪は多すぎ、野菜はほとんどない」 and 「四人の調理員が約六百人分を、朝から昼までの限られた時間で作っている」.\nReasoning: The chart and the cooks showed the menu is limited by nutritional balance, staff and time."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有比较不同年级的喜好。",
+            "en": "Different grades' tastes are not discussed."
+          },
+          {
+            "zh": "厨工说的是时间和设备不够，不是个人喜好。",
+            "en": "The cooks spoke of time and equipment, not their tastes."
+          },
+          null,
+          {
+            "zh": "盛饭只在当天的场景里出现，与此无关。",
+            "en": "Serving appears only on the day itself and is unrelated."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、この取り組みの後、子どもたちにどのような変化があったと述べているか。",
+        "tr": {
+          "zh": "作者说这次活动之后，孩子们发生了什么变化？",
+          "en": "What change in the children does the writer describe after this project?"
+        },
+        "difficulty": 2,
+        "options": [
+          "嫌いだった魚を、喜んで食べるようになった。",
+          "献立の組み合わせの理由を、知りたがるようになった。",
+          "給食を、ほとんど残さずに食べるようになった。",
+          "次の献立も、自分たちで作りたいと言い出した。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：以前说「また魚か」的孩子，「と聞きに来るようになったのだ」，来问今天为什么这样搭配。\n推理：孩子们开始来问搭配的理由，即对菜单背后的考虑产生了兴趣。\n容易错：作者明说「嫌いなものが好きになったわけではない」。",
+          "en": "Evidence: The children 「聞きに来るようになったのだ」 about why today's combination was chosen.\nReasoning: They began asking the reason behind the menu, i.e. became curious about how it is planned.\nTrap: The writer says 「嫌いなものが好きになったわけではない」."
+        },
+        "wrong": [
+          {
+            "zh": "作者说「嫌いなものが好きになったわけではない」。",
+            "en": "The writer says 「嫌いなものが好きになったわけではない」."
+          },
+          null,
+          {
+            "zh": "文中没有提到剩饭变少。",
+            "en": "Less leftover food is not mentioned."
+          },
+          {
+            "zh": "文中没有说孩子们想再做菜单。",
+            "en": "Nobody asks to plan another menu."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-326",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "週末になると、古い地図を手に近所の道を歩いている。なぜ昔の道は、あんなに曲がっているのだろう。それが知りたくて始めた散歩だが、もう十年近く続いている。\n理由の一つは、坂である。荷物を背負い、歩いて移動していた時代、人はできるだけ急な坂を避けた。そこで道は、斜面を横切るように、等高線に沿ってゆるやかに曲がっていく。地図の等高線と重ねてみると、そのことがよく分かる。\n川も道を曲げる。川沿いの道は、川の曲がりに合わせて曲がる。面白いのは、川そのものがもう見えない場合だ。都市部では、多くの小さな川にふたがされ、地下を流れるようになった。その上が道になると、くねくねと曲がった細い道だけが残る。理由もなく曲がっている道があったら、下に川が流れていないか考えてみるといい。\nさらに、境目に沿った道もある。昔の田畑や村の境に沿ってできた道は、土地の持ち主が変わり、田畑が住宅地になった後も、そのまま残っていることが多い。城下町には、敵がまっすぐ攻め込めないよう、わざと直角に曲げた道もある。\n反対に、まっすぐな道の多くは新しい。机の上で地図に線を引いて造られた道である。それに対して、昔からの曲がった道の多くは、人が実際に歩いた足の跡が積み重なってできたものだ。\n曲がり角に立つと、私はそこにかつてあったものを想像する。川や田んぼや村の境は、多くがすでに消えた。だが、道の曲がり方だけが、今もそれを覚えているのである。",
+    "tr": {
+      "zh": "一到周末，我就拿着旧地图在附近的路上走。为什么老路会弯成那样呢？为了弄明白这个才开始散步，如今已坚持了将近十年。\n原因之一是坡。在背着行李、靠步行移动的年代，人们会尽量避开陡坡。于是路像是横穿斜坡一样，沿着等高线缓缓地弯曲。和地图上的等高线叠在一起看，这一点就看得很清楚。\n河流也会让路拐弯。沿河的路，随着河道的弯曲而弯曲。有意思的是河本身已经看不见的情况。在城市里，许多小河被加上盖子，变成在地下流淌。上面成了路之后，就只剩下弯弯曲曲的窄路。如果看到一条无缘无故弯着的路，不妨想想它下面是不是流着一条河。\n此外，还有沿着边界的路。沿着从前田地或村子边界形成的路，即使土地换了主人、田地变成了住宅区，往往也原样保留着。城下町里，还有为了不让敌人笔直攻进来而故意拐成直角的路。\n相反，笔直的路大多是新的，是在桌上往地图上画线修出来的路。与此相对，自古以来那些弯曲的路，多半是人们实际走过的脚印一层层累积而成的。\n站在拐角处，我会想象那里曾经有过的东西。河流、稻田、村界，很多都已经消失了。但只有路的弯法，至今还记得它们。",
+      "en": "Every weekend I walk the streets near my home with an old map in hand. Why do old roads bend so much? I started these walks to find out, and I have kept them up for nearly ten years.\nOne reason is slopes. In the days when people travelled on foot with loads on their backs, they avoided steep slopes as much as they could. So roads cut across hillsides, curving gently along the contour lines. Lay a road over the contours on a map and you can see this clearly.\nRivers bend roads too. A riverside road bends with the river. The interesting cases are those where the river itself can no longer be seen. In cities, many small rivers have been covered over and now flow underground. When a road is built on top, only a narrow, winding lane is left. If you find a road that bends for no apparent reason, it is worth wondering whether a river runs beneath it.\nThen there are roads that follow boundaries. Roads that grew up along the edges of old fields or villages often survive unchanged even after the land changes hands and the fields become housing. Castle towns also have roads deliberately bent at right angles so that enemies could not charge straight in.\nStraight roads, by contrast, are mostly new: roads built by drawing lines on a map at a desk. Most of the bending roads handed down from the past, on the other hand, were formed by the footsteps of people who actually walked them, laid down one upon another.\nStanding at a bend, I imagine what was once there. Rivers, rice fields and village boundaries have mostly vanished. Yet the way the road bends still remembers them."
+    },
+    "questions": [
+      {
+        "q": "「理由もなく曲がっている道」について、筆者はどう考えてみるといいと言っているか。",
+        "tr": {
+          "zh": "对于「理由もなく曲がっている道」，作者说不妨怎么想？",
+          "en": "What does the writer suggest considering about 「理由もなく曲がっている道」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "敵が攻め込めないよう、わざと曲げたのかもしれない。",
+          "地下に、ふたをされた川が流れているかもしれない。",
+          "昔の田畑の境に沿ってできたのかもしれない。",
+          "急な坂を避け、斜面に沿って造られたのかもしれない。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「理由もなく曲がっている道があったら、下に川が流れていないか考えてみるといい」。\n推理：这句话在讲河流被加盖、转入地下的段落里，所以作者建议想想“下面是不是有被盖住的河”。\n容易错：坡、边界、城下町也是路弯曲的原因，但不是这句话的建议。",
+          "en": "Evidence: 「理由もなく曲がっている道があったら、下に川が流れていないか考えてみるといい」.\nReasoning: The sentence sits in the paragraph about rivers covered and sent underground, so the suggestion is that a covered river may lie beneath.\nTrap: Slopes, boundaries and castle towns also bend roads, but they are not this suggestion."
+        },
+        "wrong": [
+          {
+            "zh": "城下町的直角路是另一个原因，是故意为之，并非“无缘无故”。",
+            "en": "Castle-town bends are a separate, deliberate cause."
+          },
+          null,
+          {
+            "zh": "田地边界是第四段的另一个原因。",
+            "en": "Field boundaries are a separate cause in paragraph four."
+          },
+          {
+            "zh": "避开陡坡是第二段的原因，与这句话无关。",
+            "en": "Avoiding slopes is the cause in paragraph two, not this one."
+          }
+        ]
+      },
+      {
+        "q": "筆者によると、まっすぐな道と曲がった道の違いは何か。",
+        "tr": {
+          "zh": "据作者说，笔直的路和弯曲的路有什么不同？",
+          "en": "According to the writer, how do straight roads and bending roads differ?"
+        },
+        "difficulty": 2,
+        "options": [
+          "まっすぐな道は古く、曲がった道は比較的新しい。",
+          "まっすぐな道は計画して引かれ、曲がった道は歩いた跡からできた。",
+          "まっすぐな道は車のため、曲がった道は人のために造られた。",
+          "まっすぐな道は平地に、曲がった道は山の中に多く残っている。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「机の上で地図に線を引いて造られた道である」「人が実際に歩いた足の跡が積み重なってできたものだ」。\n推理：“在桌上往地图画线”＝事先规划；“走过的脚印累积”＝由人走出来。\n容易错：文中说笔直的路「多くは新しい」，新旧关系不要弄反。",
+          "en": "Evidence: 「机の上で地図に線を引いて造られた道である」 and 「人が実際に歩いた足の跡が積み重なってできたものだ」.\nReasoning: Lines drawn on a map = planned; footsteps piling up = made by walking.\nTrap: Straight roads are 「多くは新しい」; don't reverse old and new."
+        },
+        "wrong": [
+          {
+            "zh": "文中说笔直的路「多くは新しい」，正好相反。",
+            "en": "Straight roads are 「多くは新しい」: the reverse."
+          },
+          null,
+          {
+            "zh": "文中没有提到汽车。",
+            "en": "Cars are not mentioned."
+          },
+          {
+            "zh": "城市里也有弯路，文中没有按平地和山地区分。",
+            "en": "Winding lanes exist in cities too; flat land versus mountains is not the contrast."
+          }
+        ]
+      },
+      {
+        "q": "「それを覚えている」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说「それを覚えている」，是什么意思？",
+          "en": "What does 「それを覚えている」 mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "道を歩く人々が、昔の景色を今もよく覚えている。",
+          "古い地図が、昔の道の形を正確に記録している。",
+          "道の形に、今はなくなった川や田畑の跡が残っている。",
+          "地元の人が、道が曲がった理由を今も語り継いでいる。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「川や田んぼや村の境は、多くがすでに消えた。だが、道の曲がり方だけが、今もそれを覚えているのである」。\n推理：「それ」指已消失的河流、稻田和村界；路的弯法“记得”它们，即这些东西的痕迹留在道路的形状里。",
+          "en": "Evidence: 「川や田んぼや村の境は、多くがすでに消えた。だが、道の曲がり方だけが、今もそれを覚えているのである」.\nReasoning: 「それ」 is the vanished rivers, fields and boundaries; the road's bends keep their trace."
+        },
+        "wrong": [
+          {
+            "zh": "“记得”的主体是路的弯法，不是走路的人。",
+            "en": "It is the bends that remember, not walkers."
+          },
+          {
+            "zh": "旧地图是作者散步的工具，不是这里说的“记得”。",
+            "en": "The old map is the writer's tool, not what remembers."
+          },
+          null,
+          {
+            "zh": "文中没有提到当地人讲述。",
+            "en": "Local people's stories are not mentioned."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-327",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "調律の仕事を始めて二十年になる。家庭のピアノを一台調律するのに、だいたい二時間かかる。作業が終わると、弾く人にその場で何曲か弾いてもらい、気になるところがないかを聞くことにしている。\n若いころは、この時間が苦手だった。「もう少し明るい音にしてほしい」「高い音がきつい」と言われても、測定器で見るかぎり音の高さは正確に合っているのだ。正しく合わせたものをなぜ直さなければならないのか、と内心不満に思っていた。\n考えが変わったのは、ある年配の女性の家を訪ねたときだ。調律を終えると、彼女は一曲弾いて、「なんだか知らない人のピアノみたい」と言った。聞けば、亡くなったご主人が毎晩弾いていた曲だという。前の調律師は何十年も同じ人で、全体を少しだけ高めに合わせる癖があったらしい。私が直したのは、まさにその「ずれ」だった。\nそれ以来、私は弾く人の注文を、音の高さの話としてではなく、その人がピアノと過ごしてきた時間の話として聞くようになった。「明るく」と言う人が本当に求めているのは、昔通っていた教室のピアノの音かもしれない。「きつい」と言う人は、部屋が狭くて響きすぎるのかもしれない。\nもちろん、注文をすべてそのまま受け入れるわけではない。弦に無理な力をかければ、ピアノそのものを傷めてしまう。ただ、測定器が示す正しさは、ゴールではなく出発点にすぎないと今は思っている。",
+    "tr": {
+      "zh": "我从事调音工作已经二十年了。给家里的一台钢琴调音，大约需要两个小时。调完之后，我总会请弹琴的人当场弹几首，问问有没有哪里不满意。\n年轻时，我很怕这个环节。就算对方说“希望声音再明亮一点”“高音有点刺耳”，从测音仪上看，音高明明是准确的。调得正确的东西为什么非改不可呢？我心里一直不服气。\n让我改变想法的，是去一位老太太家的那次。调完音后，她弹了一首曲子，说：“怎么像是别人家的钢琴。”一问才知道，那是她去世的丈夫每晚都弹的曲子。之前的调音师几十年都是同一个人，似乎习惯把整体调得稍微偏高一点。而我调正的，恰恰就是那份“偏差”。\n从那以后，我听弹琴人的要求时，不再把它当作音高的问题，而是当作那个人和钢琴共同度过的时光来听。说要“明亮一点”的人，真正想要的也许是从前上课的琴房里那架钢琴的声音；说“刺耳”的人，也许是因为房间太小，回声太大。\n当然，我并不会把所有要求都原样接受。如果给琴弦施加过大的力，会损伤钢琴本身。不过，现在我认为，测音仪显示的“正确”，不是终点，只不过是起点而已。",
+      "en": "I have been tuning pianos for twenty years. Tuning one household piano takes about two hours. When I finish, I always ask the person who plays it to play a few pieces on the spot and tell me if anything bothers them.\nWhen I was young, I disliked this part. People would say 'I'd like it a little brighter' or 'the high notes are harsh', yet as far as my meter showed, the pitch was exactly right. Why should I change something I had set correctly? I was quietly resentful.\nWhat changed my mind was a visit to the home of an elderly woman. After the tuning she played a piece and said, 'Somehow it's like a stranger's piano.' It turned out to be the piece her late husband had played every evening. Her previous tuner had been the same person for decades and apparently had a habit of setting the whole instrument slightly high. What I had corrected was precisely that 'deviation'.\nSince then I have listened to players' requests not as a matter of pitch but as a matter of the time they have spent with their piano. Someone who asks for 'brighter' may really want the sound of the piano at the lessons they once took. Someone who says 'harsh' may have a small room that echoes too much.\nOf course, I don't simply accept every request. Putting excessive force on the strings would damage the piano itself. But I now think the correctness a meter shows is not the goal, only the starting point."
+    },
+    "questions": [
+      {
+        "q": "「この時間が苦手だった」とあるが、なぜか。",
+        "tr": {
+          "zh": "为什么说「この時間が苦手だった」？",
+          "en": "Why did the writer dislike 「この時間」?"
+        },
+        "difficulty": 2,
+        "options": [
+          "客の前で何曲も弾いて聞かせるのが、恥ずかしかったから。",
+          "正確に合わせた音を、客の言葉で変えることに納得できなかったから。",
+          "客の言う音の違いが、自分の耳では聞き分けられなかったから。",
+          "客の注文に応えようとすると、ピアノを傷めてしまうから。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「測定器で見るかぎり音の高さは正確に合っているのだ。正しく合わせたものをなぜ直さなければならないのか、と内心不満に思っていた」。\n推理：「この時間」指调完后请客人弹琴、听意见的时间。音高已经调准，却被要求改，作者不服气，所以怕这个环节。\n容易错：伤琴的话出现在最后一段，是现在的看法，不是年轻时怕的原因。",
+          "en": "Evidence: 「測定器で見るかぎり音の高さは正確に合っているのだ。正しく合わせたものをなぜ直さなければならないのか、と内心不満に思っていた」.\nReasoning: 「この時間」 is the time after tuning when the player tries the piano and comments. The pitch was already right, so being asked to change it felt unfair.\nTrap: damaging the strings comes from the last paragraph, his present view, not why he disliked this time."
+        },
+        "wrong": [
+          {
+            "zh": "弹琴的是客人（「弾く人にその場で何曲か弾いてもらい」），不是作者。",
+            "en": "The customer plays (「弾く人にその場で何曲か弾いてもらい」), not the writer."
+          },
+          null,
+          {
+            "zh": "文中没有说他听不出差别；他是认为测音仪显示音高「正確に合っている」。",
+            "en": "He doesn't say he couldn't hear it; the meter showed the pitch 「正確に合っている」."
+          },
+          {
+            "zh": "损伤钢琴是最后一段讲的限度，不是年轻时讨厌这段时间的理由。",
+            "en": "Damaging the piano is a limit from the last paragraph, not why he disliked this as a young man."
+          }
+        ]
+      },
+      {
+        "q": "文中の「ずれ」とは、何のことか。",
+        "tr": {
+          "zh": "文中的「ずれ」指的是什么？",
+          "en": "What does 「ずれ」 in the text refer to?"
+        },
+        "difficulty": 2,
+        "options": [
+          "前の調律師が、長年わずかに高めに合わせてきた音",
+          "ご主人が亡くなった後、弾かれずに狂ってしまった音",
+          "筆者が測定器を読み違えて、高く合わせてしまった音",
+          "女性が毎晩弾くうちに、弦がゆるんで低くなった音"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「前の調律師は何十年も同じ人で、全体を少しだけ高めに合わせる癖があったらしい。私が直したのは、まさにその「ずれ」だった」。\n推理：「ずれ」就是前任调音师几十年来习惯性地把音调得稍高。作者把它调准，老太太就觉得不像自己的琴了。",
+          "en": "Evidence: 「前の調律師は何十年も同じ人で、全体を少しだけ高めに合わせる癖があったらしい。私が直したのは、まさにその「ずれ」だった」.\nReasoning: The 「ずれ」 is the slightly high pitch the previous tuner set for decades. Correcting it made the piano sound like a stranger's."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "文中没有说钢琴因为没人弹而走音；偏差来自前任调音师的习惯。",
+            "en": "Nothing says the piano went out of tune from disuse; the deviation came from the previous tuner's habit."
+          },
+          {
+            "zh": "作者是把音调准了，问题在于他「直した」了原来的偏高，并不是读错仪器。",
+            "en": "He tuned it correctly; the point is he 「直した」 the old high setting, not that he misread the meter."
+          },
+          {
+            "zh": "文中说的是「高めに」，不是弦松了变低。",
+            "en": "The text says 「高めに」 (high), not lower from slack strings."
+          }
+        ]
+      },
+      {
+        "q": "筆者は今、調律についてどのように考えているか。",
+        "tr": {
+          "zh": "作者现在对调音是怎么想的？",
+          "en": "How does the writer now think about tuning?"
+        },
+        "difficulty": 2,
+        "options": [
+          "測定器で正しく合わせるのは、調律の最後の目標ではない。",
+          "弾く人の思い出に合わせるには、測定器はあまり役に立たない。",
+          "同じ調律師に長く任せると、ピアノの音は正確さを失ってしまう。",
+          "弾く人の好みよりも、測定器が示す正しさを大切にするべきだ。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「ただ、測定器が示す正しさは、ゴールではなく出発点にすぎないと今は思っている」。\n推理：「ゴールではなく出発点」＝测音仪上调准并不是调音的最终目标，之后还要听弹琴人的需要。\n容易错：只看重仪器是他年轻时的想法，现在的看法在最后一句。",
+          "en": "Evidence: 「ただ、測定器が示す正しさは、ゴールではなく出発点にすぎないと今は思っている」.\nReasoning: 「ゴールではなく出発点」 = getting it right on the meter is not the final aim; the player's needs come after.\nTrap: trusting the meter above all was his view when young; his present view is in the last sentence."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "作者说测音仪的正确是「出発点」，说明它仍然有用，并非没用。",
+            "en": "He calls the meter's correctness the 「出発点」, so it is still useful."
+          },
+          {
+            "zh": "前任调音师的偏高只是这一个例子，作者并没有得出这样的一般结论。",
+            "en": "The previous tuner's high setting is one case; the writer draws no such general rule."
+          },
+          {
+            "zh": "这是作者年轻时的想法；现在他把正确的音高看作「出発点にすぎない」。",
+            "en": "That was his view when young; now correct pitch is 「出発点にすぎない」."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-328",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "私の住む町の駅前には、古い時計台があります。この時計は、昔から三分進んでいました。町の人はみな知っていて、「時計台で八時なら、本当はまだ七時五十七分」と頭の中で引き算をするのが当たり前になっていました。\n数年前、時計台の修理が行われました。役場で担当になったのは私です。業者の方が「せっかくなので正確に合わせておきます」と言うので、深く考えずにお願いしました。修理には二週間かかり、その間、時計台には大きな布がかけられていました。\nところが、修理の翌週から、役場に電話がかかってくるようになりました。「時計台を見て間に合うと思ったのに、電車が出た後だった」というのです。駅まであと少しのところで時計台を見上げ、まだ三分あると思って歩くのをゆるめた人が、何人もいたのでした。正確になったはずの時計が、かえって人を遅らせていたのです。\n話を聞いて回ると、昔の駅長さんが、乗り遅れる客が少しでも減るようにとわざと進めたのだ、と言う人もいました。本当かどうかは分かりません。ただ、町の人がこの三分を、間違いではなく「おまけの時間」として使ってきたことは確かでした。\n結局、時計台は元の三分進んだ状態に戻されました。時計の役目は正しい時刻を示すことだと私は思っていましたが、町の人にとって、あの時計は毎日の暮らしのリズムの一部だったのです。今でも、時計台の下で走り出す人を見ると、少しほっとします。",
+    "tr": {
+      "zh": "我住的镇子的车站前，有一座老钟楼。这座钟从很早以前就快三分钟。镇上的人都知道，“钟楼上是八点，其实才七点五十七分”——在脑子里做减法已经成了理所当然的事。\n几年前，钟楼进行了维修，镇政府负责这件事的是我。维修的师傅说“难得修一次，顺便给您调准”，我没多想就拜托他了。维修花了两周，这期间钟楼上一直罩着一大块布。\n可是，从维修后的第二周起，镇政府就开始接到电话。对方说：“看了钟楼以为来得及，结果电车已经开走了。”好几个人在快到车站的时候抬头看钟，以为还有三分钟，就放慢了脚步。本该变准的钟，反而让人迟到了。\n我四处打听，有人说，是从前的站长为了尽量减少误车的乘客，故意把钟调快的。是不是真的不得而知。不过可以肯定的是，镇上的人一直把这三分钟当作“多出来的时间”来用，而不是当作错误。\n最后，钟楼又被调回了原来快三分钟的状态。我原以为钟的职责就是显示正确的时间，但对镇上的人来说，那座钟是日常生活节奏的一部分。现在每当看到有人在钟楼下拔腿就跑，我都会有点安心。",
+      "en": "In front of the station in my town stands an old clock tower. For as long as anyone remembers, the clock ran three minutes fast. Everyone in town knew it, and doing the subtraction in your head — 'if the tower says eight, it's really only 7:57' — had become second nature.\nA few years ago the clock tower was repaired, and I was the official at the town office in charge. The repairer said, 'Since we're at it, I'll set it exactly right,' and without much thought I asked him to go ahead. The repair took two weeks, and all that time the tower was covered with a large cloth.\nBut from the week after the repair, the office began getting phone calls. 'I looked at the clock tower and thought I was in time, but the train had already left,' people said. Several people, close to the station, had looked up at the tower, thought they still had three minutes, and slowed down. The clock that should now have been accurate was actually making people late.\nWhen I went round asking, some said a stationmaster long ago had deliberately set it fast so that fewer passengers would miss their trains. Whether that's true, I don't know. But it was certain that the townspeople had been using those three minutes not as an error but as 'bonus time'.\nIn the end the clock tower was set back to its old three minutes fast. I had thought a clock's job was to show the correct time, but for the people of the town, that clock was part of the rhythm of daily life. Even now, when I see someone break into a run beneath the tower, I feel a little relieved."
+    },
+    "questions": [
+      {
+        "q": "「正確になったはずの時計が、かえって人を遅らせていた」とあるが、どういうことか。",
+        "tr": {
+          "zh": "「正確になったはずの時計が、かえって人を遅らせていた」是什么意思？",
+          "en": "What does 「正確になったはずの時計が、かえって人を遅らせていた」 mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "修理の後、時計が前より少しずつ遅れて動くようになったということ",
+          "電車の時刻が変わったのを、町の人が知らずにいたということ",
+          "町の人がいつもの習慣で三分引き、まだ時間があると思ったということ",
+          "時計台に布がかけられ、時刻を確かめられなかったということ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「「時計台で八時なら、本当はまだ七時五十七分」と頭の中で引き算をする」；「まだ三分あると思って歩くのをゆるめた人が、何人もいた」。\n推理：钟已经调准，但大家照旧减三分钟，以为还有时间而放慢脚步，结果误了车。",
+          "en": "Evidence: 「「時計台で八時なら、本当はまだ七時五十七分」と頭の中で引き算をする」; 「まだ三分あると思って歩くのをゆるめた人が、何人もいた」.\nReasoning: The clock was now right, but people still subtracted three minutes out of habit, thought they had time, slowed down and missed the train."
+        },
+        "wrong": [
+          {
+            "zh": "修好后的钟是「正確に」的，没有说它变慢。",
+            "en": "After the repair the clock was set 「正確に」; nothing says it ran slow."
+          },
+          {
+            "zh": "文中没有提到电车时刻变更；原因是大家照旧减三分钟。",
+            "en": "No timetable change is mentioned; people were still subtracting three minutes."
+          },
+          null,
+          {
+            "zh": "罩布是在维修的两周里；电话是「修理の翌週から」打来的，那时已经能看到钟。",
+            "en": "The cloth was during the repair; the calls came 「修理の翌週から」, when the clock was visible."
+          }
+        ]
+      },
+      {
+        "q": "時計台が三分進んでいた理由について、文章から分かることはどれか。",
+        "tr": {
+          "zh": "关于钟楼快三分钟的原因，从文章中可以知道什么？",
+          "en": "What does the text tell us about why the clock was three minutes fast?"
+        },
+        "difficulty": 3,
+        "options": [
+          "役場が町の人の頼みを受けて、毎年少しずつ進めていった。",
+          "修理を頼まれた業者が、町の人のためにわざと三分進めていた。",
+          "客のために昔の駅長が進めたという話があるが、確かめられていない。",
+          "古い型の時計なので、少しずつ進んでしまうのは避けられなかった。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「昔の駅長さんが、乗り遅れる客が少しでも減るようにとわざと進めたのだ、と言う人もいました。本当かどうかは分かりません」。\n推理：只有“有人这么说”的传闻，作者自己也说「本当かどうかは分かりません」，所以是未经证实的说法。\n容易错：维修的师傅是把钟调准了，并没有调快。",
+          "en": "Evidence: 「昔の駅長さんが、乗り遅れる客が少しでも減るようにとわざと進めたのだ、と言う人もいました。本当かどうかは分かりません」.\nReasoning: It is only something some people say, and the writer adds 「本当かどうかは分かりません」, so it is unconfirmed.\nTrap: the repairer set the clock exactly right; he did not make it fast."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有镇政府每年调快的说法。",
+            "en": "Nothing says the town office moved it forward each year."
+          },
+          {
+            "zh": "维修师傅说的是「正確に合わせておきます」，是把钟调准。",
+            "en": "The repairer said 「正確に合わせておきます」 — he set it right."
+          },
+          null,
+          {
+            "zh": "文中没有说是因为钟老旧才变快；只提到站长的传闻。",
+            "en": "The text doesn't blame the clock's age; it only reports the stationmaster story."
+          }
+        ]
+      },
+      {
+        "q": "筆者がこの文章で最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在这篇文章中最想说的是什么？",
+          "en": "What does the writer most want to say?"
+        },
+        "difficulty": 2,
+        "options": [
+          "時計の価値は、町の人の暮らし方と結びついて決まることもある。",
+          "公共の時計は、どんな事情があっても正確に合わせておくべきだ。",
+          "古い時計台は、修理をせずにそのまま残しておくほうがよい。",
+          "電車に乗り遅れないためには、時計に頼らず早めに出るべきだ。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「時計の役目は正しい時刻を示すことだと私は思っていましたが、町の人にとって、あの時計は毎日の暮らしのリズムの一部だったのです」。\n推理：作者原以为钟只要准就好，后来明白：对镇上的人来说，快三分钟的钟已经融入生活。钟的意义由人们怎么用它来决定。",
+          "en": "Evidence: 「時計の役目は正しい時刻を示すことだと私は思っていましたが、町の人にとって、あの時計は毎日の暮らしのリズムの一部だったのです」.\nReasoning: He thought a clock just had to be accurate, then saw that the fast clock was part of how people lived; its worth came from how they used it."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "这正是作者原来的想法，结果钟又被调回快三分钟。",
+            "en": "That was his earlier view; the clock was set fast again."
+          },
+          {
+            "zh": "钟楼是修了的，问题在于调准，不在于维修本身。",
+            "en": "The tower was repaired; the issue was setting it exact, not the repair itself."
+          },
+          {
+            "zh": "文中没有这样的建议；作者反而看到有人在钟下跑而感到安心。",
+            "en": "No such advice; he is relieved to see people run beneath the clock."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-329",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "絵本の翻訳を仕事にしている。英語の絵本を日本語にするのだが、原稿ができあがると、私は必ずそれを子どもたちの前で読むことにしている。近所の図書館のおはなし会に頼んで、時間をもらうのだ。\n始めたのは、十年ほど前の失敗がきっかけだった。ある絵本の訳を、意味の正確さには自信を持って出版社に渡した。ところが、出版された本を図書館で読み聞かせてみると、子どもたちが途中でそわそわし始めた。原因はすぐに分かった。一つの文が長すぎて、読んでいる私自身が息継ぎに困るのだ。目で読めば何の問題もない文が、声に出すと聞き手を置いていってしまう。\n絵本は、多くの場合、大人が子どもに読んで聞かせるものだ。字を読むのは大人で、子どもは耳で聞きながら絵を見ている。つまり、絵本の訳文は、紙の上ではなく、空気の中で完成するのである。\nそれ以来、子どもたちの反応から学ぶことは多い。ページをめくる直前に笑わせる文を置くと、めくった瞬間にもう一度笑いが起きる。逆に、めくった後まで文が続くと、子どもの目はもう次の絵に移っていて、言葉は届かない。ある男の子からは、「このクマ、さっきと話し方が違う」と言われたこともある。確かに、前のページで「ぼく」と言っていたクマが、そこでは「おれ」になっていた。\n子どもは遠慮なく退屈し、遠慮なく笑う。だからこそ、どんな編集者よりも厳しい読者なのだ。",
+    "tr": {
+      "zh": "我的工作是翻译绘本，把英文绘本译成日文。每次译稿完成，我一定会在孩子们面前读一遍。我会拜托附近图书馆的故事会，借一点时间。\n起因是大约十年前的一次失败。当时我对某本绘本译文的意思准确性很有信心，就交给了出版社。可是，书出版后我在图书馆给孩子们读，他们读到一半就开始坐不住了。原因我马上就明白了：一句话太长，连读的我自己都不知道在哪儿换气。用眼睛看毫无问题的句子，一念出声，就把听的人甩在了后面。\n绘本大多是大人读给孩子听的。看字的是大人，孩子一边用耳朵听，一边看画。也就是说，绘本的译文不是在纸上，而是在空气中完成的。\n从那以后，我从孩子们的反应里学到了很多。在翻页之前放一句逗笑的话，翻页的瞬间会再笑一次。反过来，如果句子延续到翻页之后，孩子的眼睛早已移到下一幅画上，话就传不到了。还有个男孩对我说过：“这只熊，说话和刚才不一样。”确实，前一页自称“ぼく”的熊，到这一页变成了“おれ”。\n孩子会毫不客气地觉得无聊，也会毫不客气地大笑。正因如此，他们是比任何编辑都严格的读者。",
+      "en": "I translate picture books, turning English picture books into Japanese. Whenever a draft is finished, I always read it aloud to children. I ask the story time at the local library to give me some time.\nIt began with a failure about ten years ago. I handed a translation of a picture book to the publisher, confident it was accurate in meaning. But when I read the published book aloud at the library, the children grew restless halfway through. I saw why at once: the sentences were so long that I myself, reading them, didn't know where to breathe. Sentences that pose no problem to the eye leave the listener behind once spoken.\nPicture books are, most of the time, read aloud by adults to children. The adult reads the words; the child listens and looks at the pictures. In other words, a picture-book translation is completed not on paper but in the air.\nSince then I have learned a great deal from the children's reactions. Put a funny line just before a page turn, and there is a second laugh the moment the page turns. If instead a sentence runs on past the turn, the child's eyes have already moved to the next picture and the words don't reach them. Once a boy told me, 'This bear talks differently from before.' Sure enough, the bear that called itself 'boku' on the previous page had become 'ore' there.\nChildren are bored without reserve and laugh without reserve. That is exactly why they are stricter readers than any editor."
+    },
+    "questions": [
+      {
+        "q": "子どもたちが途中でそわそわし始めたのは、なぜか。",
+        "tr": {
+          "zh": "孩子们读到一半开始坐不住，是为什么？",
+          "en": "Why did the children grow restless halfway through?"
+        },
+        "difficulty": 1,
+        "options": [
+          "訳した言葉の意味が、子どもには難しすぎたから。",
+          "ページをめくる前に、笑わせる文がなかったから。",
+          "原作の絵本が、もともと子ども向けではなかったから。",
+          "一つ一つの文が長く、声に出すと聞きにくかったから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「一つの文が長すぎて、読んでいる私自身が息継ぎに困るのだ。目で読めば何の問題もない文が、声に出すと聞き手を置いていってしまう」。\n推理：问题不在意思，而在句子太长，念出来听的人跟不上。",
+          "en": "Evidence: 「一つの文が長すぎて、読んでいる私自身が息継ぎに困るのだ。目で読めば何の問題もない文が、声に出すと聞き手を置いていってしまう」.\nReasoning: The problem was not meaning but length: read aloud, the long sentences left listeners behind."
+        },
+        "wrong": [
+          {
+            "zh": "作者对意思的准确性「自信を持って」，文中说原因是句子太长。",
+            "en": "She was 「自信を持って」 about the meaning; the cause given is sentence length."
+          },
+          {
+            "zh": "翻页前放笑点是后来从孩子反应中学到的技巧，不是这次失败的原因。",
+            "en": "The page-turn joke is something she learned later, not the cause of this failure."
+          },
+          {
+            "zh": "文中没有说原作不适合孩子。",
+            "en": "Nothing says the original wasn't for children."
+          },
+          null
+        ]
+      },
+      {
+        "q": "「空気の中で完成する」とあるが、どういうことか。",
+        "tr": {
+          "zh": "「空気の中で完成する」是什么意思？",
+          "en": "What does 「空気の中で完成する」 mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "訳した文章は、出版された後も読む人が自由に変えてよいということ",
+          "訳した文章は、紙に書く前に頭の中で何度も読んでおくべきだということ",
+          "訳した文章は、声で読まれて子どもの耳に届いたときに仕上がるということ",
+          "訳した文章より、絵のほうが子どもの印象に強く残るということ"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「字を読むのは大人で、子どもは耳で聞きながら絵を見ている。つまり、絵本の訳文は、紙の上ではなく、空気の中で完成するのである」。\n推理：孩子是“听”绘本的，所以译文要被念出来、传到孩子耳朵里才算完成。「空気の中」＝声音传达的过程。",
+          "en": "Evidence: 「字を読むのは大人で、子どもは耳で聞きながら絵を見ている。つまり、絵本の訳文は、紙の上ではなく、空気の中で完成するのである」.\nReasoning: Children hear picture books, so a translation is finished only when it is read aloud and reaches their ears; 'in the air' = as sound."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有说读的人可以随意改译文。",
+            "en": "Nothing says readers may change the text freely."
+          },
+          {
+            "zh": "作者是在孩子面前实际念，不是在脑子里念。",
+            "en": "She reads it aloud to real children, not in her head."
+          },
+          null,
+          {
+            "zh": "文中没有比较画和文字哪个印象更深；说的是文字要以声音传达。",
+            "en": "There's no comparison of pictures and words; the point is the words arrive as sound."
+          }
+        ]
+      },
+      {
+        "q": "筆者は、子どもたちのことをどのように考えているか。",
+        "tr": {
+          "zh": "作者是怎么看待孩子们的？",
+          "en": "How does the writer regard the children?"
+        },
+        "difficulty": 2,
+        "options": [
+          "大人の読む言葉の意味より、絵のほうにしか関心がない。",
+          "反応を隠さないので、訳文の欠点をはっきり教えてくれる。",
+          "同じ話し方が長く続くと、すぐに退屈してしまう。",
+          "訳の正確さについて、編集者よりも多くのことを知っている。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「子どもは遠慮なく退屈し、遠慮なく笑う。だからこそ、どんな編集者よりも厳しい読者なのだ」。\n推理：孩子无聊就坐不住、好笑就笑，连熊的说话方式不一致也会指出，所以能直接暴露译文的问题。\n容易错：「編集者よりも厳しい」是说严格，不是说更懂翻译的准确性。",
+          "en": "Evidence: 「子どもは遠慮なく退屈し、遠慮なく笑う。だからこそ、どんな編集者よりも厳しい読者なのだ」.\nReasoning: Children show boredom and laughter openly and even point out the bear's changed speech, so they reveal a translation's faults directly.\nTrap: 「編集者よりも厳しい」 means stricter, not more knowledgeable about accuracy."
+        },
+        "wrong": [
+          {
+            "zh": "「しか」说过头了；孩子会听，句子太长才听不进去，也会注意到熊的说话方式。",
+            "en": "「しか」 is too strong; they listen, and even notice how the bear talks."
+          },
+          null,
+          {
+            "zh": "男孩指出的是熊的说法前后「違う」，不是同一种说法让人无聊。",
+            "en": "The boy pointed out the bear talked 「違う」 (inconsistently), not that sameness bored him."
+          },
+          {
+            "zh": "文中说的是「厳しい読者」，不是说孩子更懂翻译的准确性。",
+            "en": "The text says 「厳しい読者」 (strict), not that they know more about accuracy."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-330",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "同じ会社に八年も勤めていれば、社内で迷うことなどないと思っていた。この春、営業部から企画部に移った初日のことである。企画部は本社ビルの九階にある。毎日出入りしていたビルだが、営業部のある二階より上には、ほとんど行ったことがなかった。\n朝の会議に出ようとして、私はさっそく迷った。会議室の番号を頼りに廊下を進むと、行き止まりになっている。九階は途中で壁に仕切られていて、反対側へ行くには一度八階に下りなければならなかったのだ。会議には五分遅れた。\nその日の午後、隣の席の先輩が、一枚の紙を黙って私の机に置いていった。手書きの九階の地図だった。会議室や給湯室の場所だけではない。「この会議室、午後は西日で暑い」「コピー機は奥のほうが速い」「経費のことは吉田さん、印刷のことは中村さん」と、小さな字で書き込みがしてあった。\n後で聞くと、先輩も異動してきたとき、同じように迷ったのだそうだ。地図は、そのとき自分のために作ったものに、少しずつ書き足してきたものだという。\n使ってみて分かったのは、役に立ったのは部屋の場所より書き込みのほうだったということだ。部屋はそのうち覚える。しかし、誰に何を聞けばいいかは、何か月いても分からないことがある。あの紙は、九階の地図であると同時に、職場の人の地図でもあった。\n今年、私の課に新人が来た。私も地図を描いてみたが、書き込みはまだ先輩の半分にも足りない。",
+    "tr": {
+      "zh": "我原以为，在同一家公司干了八年，不可能在公司里迷路。那是今年春天，我从销售部调到企划部的第一天。企划部在总部大楼的九楼。这栋楼我每天进进出出，可销售部所在的二楼以上，我几乎没去过。\n我要去参加早上的会议，一上去就迷了路。照着会议室的编号沿走廊往前走，却走到了尽头。原来九楼中间被墙隔开了，要去另一侧，得先下到八楼再绕过去。开会我迟到了五分钟。\n那天下午，邻座的前辈一声不响地在我桌上放了一张纸。是一张手绘的九楼地图。上面不只有会议室和茶水间的位置，还用小字写着：“这间会议室下午西晒很热”“里面那台复印机更快”“报销的事找吉田，印刷的事找中村”。\n后来一问才知道，前辈调过来的时候也同样迷过路。这张地图是她当时为自己画的，之后一点点补充起来的。\n用过之后我才发现，真正有用的不是房间的位置，而是那些批注。房间迟早会记住。但是有什么事该问谁，有时待上几个月也弄不清楚。那张纸既是九楼的地图，也是一张职场里“人”的地图。\n今年，我们科来了新人。我也试着画了一张地图，可上面的批注连前辈的一半都不到。",
+      "en": "I had assumed that after eight years at the same company, I could never get lost inside it. This was on my first day after moving from sales to planning this spring. Planning is on the ninth floor of the head-office building. I had gone in and out of that building every day, but I had hardly ever been above the second floor, where sales is.\nTrying to get to the morning meeting, I got lost straight away. Following the meeting-room numbers along the corridor, I hit a dead end. The ninth floor was divided by a wall partway, and to reach the other side you had to go down to the eighth floor first. I was five minutes late for the meeting.\nThat afternoon, the senior colleague at the next desk silently put a sheet of paper on my desk. It was a hand-drawn map of the ninth floor. It showed not only where the meeting rooms and the kitchenette were; in small writing it also said things like 'This room is hot in the afternoon sun', 'The copier at the back is faster', 'Expenses: ask Yoshida; printing: ask Nakamura'.\nI later learned that she too had got lost the same way when she transferred there. The map was one she had made for herself then and added to bit by bit.\nUsing it, I found that what helped was not the room locations but the notes. You learn the rooms soon enough. But who to ask about what can stay unclear for months. That sheet was a map of the ninth floor and, at the same time, a map of the people at work.\nThis year a newcomer joined my section. I tried drawing a map too, but my notes don't come to half of hers yet."
+    },
+    "questions": [
+      {
+        "q": "筆者が会議に遅れたのは、なぜか。",
+        "tr": {
+          "zh": "作者开会迟到，是为什么？",
+          "en": "Why was the writer late for the meeting?"
+        },
+        "difficulty": 1,
+        "options": [
+          "会議室の番号が、前の年から変わっていたから。",
+          "二階の営業部に寄ってから、九階へ向かったから。",
+          "エレベーターが混んでいて、なかなか乗れなかったから。",
+          "九階の廊下が途中で仕切られ、回り道が必要だったから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「九階は途中で壁に仕切られていて、反対側へ行くには一度八階に下りなければならなかったのだ。会議には五分遅れた」。\n推理：走廊中间被墙隔开，必须下到八楼绕过去，所以迟到。「回り道」＝「一度八階に下りなければならなかった」。",
+          "en": "Evidence: 「九階は途中で壁に仕切られていて、反対側へ行くには一度八階に下りなければならなかったのだ。会議には五分遅れた」.\nReasoning: A wall split the corridor and the writer had to go down to the eighth floor and round; 'a detour' = 「一度八階に下りなければならなかった」."
+        },
+        "wrong": [
+          {
+            "zh": "作者是「会議室の番号を頼りに」走的，没说编号变了。",
+            "en": "The writer followed 「会議室の番号を頼りに」; nothing says the numbers changed."
+          },
+          {
+            "zh": "文中没有说作者先去了二楼；二楼只是说明作者很少上楼。",
+            "en": "The writer didn't stop at the second floor; it only explains the writer rarely went upstairs."
+          },
+          {
+            "zh": "文中没有提到电梯拥挤。",
+            "en": "No crowded lift is mentioned."
+          },
+          null
+        ]
+      },
+      {
+        "q": "先輩の地図について、文章の内容と合うのはどれか。",
+        "tr": {
+          "zh": "关于前辈的地图，与文章内容相符的是哪一项？",
+          "en": "Which matches the text about the senior colleague's map?"
+        },
+        "difficulty": 2,
+        "options": [
+          "吉田さんと中村さんが、先輩と相談しながら作ったものだ。",
+          "先輩が筆者の迷う姿を見て、その日のうちに初めて作ったものだ。",
+          "会社が、新しく来た社員のために毎年用意しているものだ。",
+          "先輩が自分の異動のときに作り、その後も書き加えてきたものだ。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「地図は、そのとき自分のために作ったものに、少しずつ書き足してきたものだという」。\n推理：「そのとき」指前辈自己调过来迷路的时候。为自己画的、之后一点点补充＝「自分の異動のときに作り、その後も書き加えてきた」。\n容易错：前辈当天下午把地图给了作者，但地图不是当天才画的。",
+          "en": "Evidence: 「地図は、そのとき自分のために作ったものに、少しずつ書き足してきたものだという」.\nReasoning: 「そのとき」 is when the colleague transferred and got lost; made for personal use and added to since.\nTrap: the colleague gave it that afternoon, but it was not drawn that day."
+        },
+        "wrong": [
+          {
+            "zh": "吉田和中村只是写在地图上的人名，不是作者。",
+            "en": "Yoshida and Nakamura are names written on it, not its makers."
+          },
+          {
+            "zh": "地图是前辈自己调来时「自分のために作った」，不是当天才画的。",
+            "en": "The colleague made it 「自分のために」 after being transferred, not that day."
+          },
+          {
+            "zh": "地图是前辈手绘的个人物品，不是公司发的。",
+            "en": "It's a hand-drawn map, not a company handout."
+          },
+          null
+        ]
+      },
+      {
+        "q": "「職場の人の地図」とあるが、どういう意味か。",
+        "tr": {
+          "zh": "「職場の人の地図」是什么意思？",
+          "en": "What does 「職場の人の地図」 mean?"
+        },
+        "difficulty": 2,
+        "options": [
+          "職場で働く人の席の位置を、細かく書き込んだ地図だということ",
+          "新しく来た人が、ほかの人と話すきっかけになる地図だということ",
+          "職場の人みんなが、少しずつ書き足していく地図だということ",
+          "どんなことを誰に聞けばよいかが分かる地図だということ"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「部屋はそのうち覚える。しかし、誰に何を聞けばいいかは、何か月いても分からないことがある」。\n推理：前一句讲最有用的是批注，比如「経費のことは吉田さん」。所以这张图告诉人“什么事找谁”，是关于人的地图。",
+          "en": "Evidence: 「部屋はそのうち覚える。しかし、誰に何を聞けばいいかは、何か月いても分からないことがある」.\nReasoning: The useful part was the notes, such as 「経費のことは吉田さん」, so the map shows who to ask about what — a map of people."
+        },
+        "wrong": [
+          {
+            "zh": "地图上写的是该找谁办什么事，没有说标了每个人的座位。",
+            "en": "It notes who handles what, not where everyone sits."
+          },
+          {
+            "zh": "文中没有说地图成了和别人聊天的契机。",
+            "en": "Nothing says the map started conversations."
+          },
+          {
+            "zh": "是前辈一个人「書き足してきた」的，不是大家一起补。",
+            "en": "She alone 「書き足してきた」; it wasn't added to by everyone."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-331",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "ベランダでトマトを育て始めて四年になる。最初の年は、毎朝欠かさずたっぷり水をやった。苗はぐんぐん伸び、葉もよく茂ったが、実は水っぽく、ほとんど味がしなかった。皮が割れてしまったものも多く、近所に分けるのも気が引けるほどだった。\n翌年、本を読んで、トマトの原産地は南米の、雨の少ない高地だと知った。水を控えめにすると、実は小さくなるが甘くなるという。店に並ぶ甘いトマトの中にも、そうやって作られているものがあるらしい。\nそこで二年目は、水やりをぐっと減らした。ところが、その夏は暑さが厳しかった。三日ほど水をやらずにいたら、苗はすっかりしおれ、下の葉から枯れていった。慌ててたっぷり水をやったが、もう遅かった。何とか持ち直した株もあったが、実はほとんど取れなかった。水を減らすことと、放っておくことを、私は同じだと考えていたのだ。\n三年目からは、やり方を変えた。毎朝、水やりの前に葉の様子を見る。夕方ではなく朝のうちから葉が下を向いていたら、そのときだけ水をやる。土の表面ではなく、指を入れて中の乾き具合を確かめる。毎日たっぷりやっていたころより、水の量はずっと少ないのに、ベランダにいる時間はかえって長くなった。\n今年のトマトは、小さいが、かじると驚くほど甘かった。少ない水で育てるというのは、手を抜くことではなく、よく見ることだったのだ。",
+    "tr": {
+      "zh": "我在阳台上种番茄已经四年了。第一年，我每天早上都不落下地浇足水。苗长得飞快，叶子也很茂盛，可结出的果实水水的，几乎没有味道。还有很多果皮裂开了，都不好意思分给邻居。\n第二年，我读了书才知道，番茄的原产地是南美雨水稀少的高原。据说控制浇水，果实会变小，但会变甜。店里卖的甜番茄中，好像也有用这种方法种出来的。\n于是第二年，我大幅减少了浇水。没想到那年夏天格外炎热。大约三天没浇水，苗就彻底蔫了，从下面的叶子开始枯萎。我慌忙浇了很多水，但已经晚了。有几株总算缓了过来，可几乎没结果。我把“少浇水”和“放着不管”当成了一回事。\n从第三年起，我改变了做法。每天早上浇水之前先看叶子。如果不是傍晚，而是早上叶子就已经耷拉下来，只有这时才浇水。不看土的表面，而是把手指插进去确认里面干到什么程度。比起每天浇足水的时候，水量少了很多，待在阳台上的时间反而变长了。\n今年的番茄虽然小，咬一口却甜得惊人。用很少的水种番茄，不是偷懒，而是要仔细看。",
+      "en": "I have been growing tomatoes on my balcony for four years. The first year, I gave them plenty of water every morning without fail. The plants shot up and the leaves grew thick, but the fruit was watery and had almost no taste. Many had split skins too, so I hardly liked to give them to the neighbours.\nThe next year I read in a book that the tomato comes from dry highlands in South America. Holding back water, it said, makes the fruit smaller but sweeter. Some of the sweet tomatoes sold in shops are apparently grown that way.\nSo the second year I cut watering sharply. But that summer was fiercely hot. After about three days without water, the plants wilted completely and began to wither from the lower leaves. I hurriedly gave them plenty of water, but it was too late. Some plants pulled through, but I got almost no fruit. I had treated giving less water and leaving them alone as the same thing.\nFrom the third year I changed my method. Every morning, before watering, I look at the leaves. Only if they are already drooping in the morning, not just in the evening, do I water. I check how dry the soil is by putting a finger into it, not by looking at the surface. I use far less water than when I watered heavily every day, yet I spend longer on the balcony.\nThis year's tomatoes were small, but astonishingly sweet when I bit into them. Growing with little water turned out to mean not cutting corners but watching closely."
+    },
+    "questions": [
+      {
+        "q": "最初の年のトマトについて、文章の内容と合うのはどれか。",
+        "tr": {
+          "zh": "关于第一年的番茄，与文章内容相符的是哪一项？",
+          "en": "Which matches the text about the first year's tomatoes?"
+        },
+        "difficulty": 1,
+        "options": [
+          "実は小さかったが、近所の人に驚かれるほど甘かった。",
+          "暑さで苗がしおれてしまい、実はほとんど取れなかった。",
+          "葉はよく茂ったが、実は味が薄く、割れたものも多かった。",
+          "下の葉から枯れ始めたので、慌てて水を増やした。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「苗はぐんぐん伸び、葉もよく茂ったが、実は水っぽく、ほとんど味がしなかった。皮が割れてしまったものも多く」。\n推理：叶子茂盛但果实水水的、没味道、很多裂开＝「味が薄く、割れたものも多かった」。\n容易错：蔫掉、枯萎、慌忙浇水都是第二年的事；又小又甜是今年。",
+          "en": "Evidence: 「苗はぐんぐん伸び、葉もよく茂ったが、実は水っぽく、ほとんど味がしなかった。皮が割れてしまったものも多く」.\nReasoning: Thick leaves but watery, tasteless, often split fruit.\nTrap: wilting and frantic watering belong to year two; small and sweet is this year."
+        },
+        "wrong": [
+          {
+            "zh": "又小又甜是今年的番茄；第一年几乎没味道，也不好意思分给邻居。",
+            "en": "Small and sweet is this year; year one's fruit was tasteless and not fit to give away."
+          },
+          {
+            "zh": "蔫掉、几乎没结果是第二年减水后发生的。",
+            "en": "Wilting and almost no fruit happened in year two."
+          },
+          null,
+          {
+            "zh": "从下面的叶子开始枯萎、慌忙浇水是第二年的事。",
+            "en": "Withering from the lower leaves and panicked watering were in year two."
+          }
+        ]
+      },
+      {
+        "q": "二年目にうまくいかなかったのは、なぜか。",
+        "tr": {
+          "zh": "第二年失败，是为什么？",
+          "en": "Why did the second year go badly?"
+        },
+        "difficulty": 2,
+        "options": [
+          "本で知った育て方が、日本の夏には合わなかったから。",
+          "水を控えたために、実が小さくなりすぎたから。",
+          "朝ではなく夕方に、葉の様子を見て水をやったから。",
+          "水を減らすことを、世話をしないことと取り違えたから。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「三日ほど水をやらずにいたら、苗はすっかりしおれ」；「水を減らすことと、放っておくことを、私は同じだと考えていたのだ」。\n推理：作者自己总结了失败原因：把少浇水和放着不管当成一回事，酷暑中三天不浇。\n容易错：书上的方法本身没错，第三年少浇水就成功了。",
+          "en": "Evidence: 「三日ほど水をやらずにいたら、苗はすっかりしおれ」; 「水を減らすことと、放っておくことを、私は同じだと考えていたのだ」.\nReasoning: The writer names the cause: treating less water as no care, leaving the plants three days in a heatwave.\nTrap: the book's idea wasn't wrong — less water worked from year three."
+        },
+        "wrong": [
+          {
+            "zh": "书上的方法本身没错；第三年同样少浇水却成功了。",
+            "en": "The method itself was fine; less water worked from year three."
+          },
+          {
+            "zh": "问题是几乎「実はほとんど取れなかった」，不是果实太小。",
+            "en": "The problem was 「実はほとんど取れなかった」, not small fruit."
+          },
+          {
+            "zh": "看叶子是第三年开始的做法，第二年没有这么做。",
+            "en": "Checking the leaves began in year three, not year two."
+          },
+          null
+        ]
+      },
+      {
+        "q": "三年目からのやり方について、文章の内容と合うのはどれか。",
+        "tr": {
+          "zh": "关于第三年起的做法，与文章内容相符的是哪一项？",
+          "en": "Which matches the text about the method from year three on?"
+        },
+        "difficulty": 2,
+        "options": [
+          "水の量を最初の年に戻し、毎朝決まった量をやるようにした。",
+          "夕方に葉が下を向いていれば、その日の夜に水をやった。",
+          "土の表面がよく乾いているのを確かめてから、水をやった。",
+          "水の量は少なくなったが、トマトを見る手間はかえって増えた。"
+        ],
+        "answer": 3,
+        "why": {
+          "zh": "依据：「毎日たっぷりやっていたころより、水の量はずっと少ないのに、ベランダにいる時間はかえって長くなった」。\n推理：水少了，但每天早上看叶子、用手指查土，花在阳台上的时间更长＝「見る手間はかえって増えた」。",
+          "en": "Evidence: 「毎日たっぷりやっていたころより、水の量はずっと少ないのに、ベランダにいる時間はかえって長くなった」.\nReasoning: Less water, but checking leaves and soil each morning means more time on the balcony = more effort spent watching."
+        },
+        "wrong": [
+          {
+            "zh": "水量比第一年「ずっと少ない」，也是看情况才浇，不是每天定量。",
+            "en": "The water is 「ずっと少ない」 than year one, and only given when needed."
+          },
+          {
+            "zh": "看的是早上的叶子：「夕方ではなく朝のうちから」耷拉才浇。",
+            "en": "It's the morning leaves that count: 「夕方ではなく朝のうちから」."
+          },
+          {
+            "zh": "作者说的是「土の表面ではなく」，要用手指查里面。",
+            "en": "She says 「土の表面ではなく」 — she checks inside with a finger."
+          },
+          null
+        ]
+      }
+    ]
+  },
+  {
+    "id": "n2-dk-332",
+    "type": "mid",
+    "difficulty": 2,
+    "passage": "秋に、ある渓谷を歩く半日のツアーに参加した。ガイドは六十代くらいの男性で、歩き始めから実によく話した。足元の草の名前、岩に残る昔の川の跡、この谷に橋がかかるまで村の人がどうやって向こう岸へ渡っていたか。話はどれも面白く、二時間はすぐに過ぎた。\nところが、ツアーでいちばんの見どころである展望台に着くと、ガイドは「ここでは五分間、何も説明しません」と言って、本当に黙ってしまった。正直に言うと、私は少し不満だった。説明を聞くためにお金を払ったのに、と思ったのだ。\nしかし、黙って立っているうちに、それまで聞こえなかったものが聞こえてきた。谷の底を流れる水の音、風が木の葉を揺らす音。雲が動いて、向こうの山の斜面の色が明るくなったり暗くなったりするのも見えた。五分は、思ったより長かった。\n帰り道、ガイドに理由を聞いてみた。彼によると、展望台で説明をすると、客は説明された山や木を探して確かめ、写真を撮って、満足して帰ってしまうのだという。「私が言ったものしか見なくなるんですよ」と彼は笑った。\n考えてみると、彼がそれまで話してくれたことが無駄になったわけではない。昔の川の跡の話を聞いていたから、私は谷の深さを、ただの景色としてではなく、長い時間をかけて水が削った跡として眺めることができた。あの二時間の話は、五分の沈黙のための準備だったのかもしれない。",
+    "tr": {
+      "zh": "秋天，我参加了一个在溪谷里徒步半天的旅行团。导游是一位六十岁上下的男性，从出发起就讲个不停：脚下草的名字，岩石上留下的古河道痕迹，这条山谷架桥之前村里人是怎么过到对岸的。每个话题都很有意思，两个小时一晃就过去了。\n可是，到了旅行团里最大的看点——观景台，导游却说“在这里，我五分钟什么都不讲解”，然后真的不说话了。老实说，我有点不满，心想：我可是花钱来听讲解的。\n然而，默默站着的时候，我渐渐听到了之前听不到的声音：谷底的流水声，风吹动树叶的声音。云在移动，对面山坡的颜色一会儿亮一会儿暗，这我也看到了。五分钟比想象的要长。\n回去的路上，我问导游为什么这样做。他说，在观景台讲解的话，游客就会去找他讲到的山和树，确认一下，拍张照，就心满意足地走了。“他们就只看我说的东西了。”他笑着说。\n想来，他之前讲的那些并没有白费。正因为听了古河道的故事，我看山谷的深度时，看到的不只是风景，而是流水花了漫长岁月切削出来的痕迹。那两个小时的讲解，或许正是为了那五分钟的沉默所做的准备。",
+      "en": "One autumn I joined a half-day walking tour of a gorge. The guide was a man of about sixty, and from the moment we set off he talked a great deal: the names of the plants underfoot, the traces of an ancient river on the rocks, how villagers had crossed to the far bank before the valley had a bridge. Every story was interesting, and the two hours flew by.\nBut when we reached the lookout, the high point of the tour, the guide said, 'Here I won't explain anything for five minutes,' and really did fall silent. To be honest, I was a little dissatisfied. I had paid to hear explanations, I thought.\nYet as I stood there in silence, I began to hear things I hadn't heard before: the water running at the bottom of the gorge, the wind stirring the leaves. I also saw the clouds move and the slopes of the mountain opposite brighten and darken. Five minutes was longer than I'd expected.\nOn the way back I asked the guide why. According to him, if he explains things at the lookout, people look for the mountains and trees he names, check them, take a photo and leave satisfied. 'They end up seeing only what I've told them about,' he laughed.\nThinking about it, what he had told us before was not wasted. Because I had heard about the ancient river, I could see the depth of the gorge not as mere scenery but as the mark of water cutting over a long time. Those two hours of talk may have been preparation for the five minutes of silence."
+    },
+    "questions": [
+      {
+        "q": "「私は少し不満だった」とあるが、なぜか。",
+        "tr": {
+          "zh": "为什么说「私は少し不満だった」？",
+          "en": "Why was the writer 「少し不満」?"
+        },
+        "difficulty": 1,
+        "options": [
+          "ガイドの説明が、展望台に着く前より短くなったから。",
+          "ガイドの説明も、払った料金に含まれていると考えていたから。",
+          "展望台が混んでいて、景色がよく見えなかったから。",
+          "五分間では、写真を撮る時間が足りなかったから。"
+        ],
+        "answer": 1,
+        "why": {
+          "zh": "依据：「正直に言うと、私は少し不満だった。説明を聞くためにお金を払ったのに、と思ったのだ」。\n推理：作者认为讲解是付了钱应得的，导游却在最大看点不讲，所以不满。「説明を聞くためにお金を払った」＝讲解包含在费用里。",
+          "en": "Evidence: 「正直に言うと、私は少し不満だった。説明を聞くためにお金を払ったのに、と思ったのだ」.\nReasoning: She felt the explanations were what she'd paid for, yet the guide went silent at the highlight."
+        },
+        "wrong": [
+          {
+            "zh": "导游不是讲得变短，而是五分钟「何も説明しません」。",
+            "en": "He didn't shorten them; he said 「何も説明しません」 for five minutes."
+          },
+          null,
+          {
+            "zh": "文中没有说观景台人多、看不清。",
+            "en": "Nothing says the lookout was crowded."
+          },
+          {
+            "zh": "拍照是导游说讲解后游客会做的事，不是作者不满的原因。",
+            "en": "Photos come up in the guide's reason, not as her complaint."
+          }
+        ]
+      },
+      {
+        "q": "ガイドが展望台で説明をしないのは、なぜか。",
+        "tr": {
+          "zh": "导游在观景台不讲解，是为什么？",
+          "en": "Why does the guide give no explanation at the lookout?"
+        },
+        "difficulty": 2,
+        "options": [
+          "長い時間歩いた後なので、客を静かに休ませたいから。",
+          "展望台からの景色は、言葉ではうまく説明できないから。",
+          "説明すると、客は説明されたものだけ見て満足してしまうから。",
+          "それまでに、伝えるべきことはすべて話し終えていたから。"
+        ],
+        "answer": 2,
+        "why": {
+          "zh": "依据：「客は説明された山や木を探して確かめ、写真を撮って、満足して帰ってしまうのだという。「私が言ったものしか見なくなるんですよ」」。\n推理：一讲解，游客就只找、只看被讲到的东西，然后满足地离开。",
+          "en": "Evidence: 「客は説明された山や木を探して確かめ、写真を撮って、満足して帰ってしまうのだという。「私が言ったものしか見なくなるんですよ」」.\nReasoning: If he explains, people look only for what he names and leave satisfied."
+        },
+        "wrong": [
+          {
+            "zh": "文中没有提到让游客休息。",
+            "en": "Rest is never mentioned."
+          },
+          {
+            "zh": "导游没有说景色难以用语言说明；理由是游客只看他说的东西。",
+            "en": "He doesn't say the view can't be put into words; his reason is people only see what he names."
+          },
+          null,
+          {
+            "zh": "作者说之前的讲解是「準備」，但导游的理由并不是讲完了。",
+            "en": "She calls the earlier talk 「準備」, but the guide's reason isn't that he'd run out."
+          }
+        ]
+      },
+      {
+        "q": "筆者の考えに合うのはどれか。",
+        "tr": {
+          "zh": "与作者的想法相符的是哪一项？",
+          "en": "Which fits the writer's view?"
+        },
+        "difficulty": 2,
+        "options": [
+          "それまでのガイドの話が、景色を深く味わう助けになった。",
+          "ガイドは、いちばんの見どころでこそ詳しく説明すべきだ。",
+          "黙っている時間は、客を不満にさせるだけで役に立たない。",
+          "景色を見るときは、前もって何も知らないほうがよく見える。"
+        ],
+        "answer": 0,
+        "why": {
+          "zh": "依据：「昔の川の跡の話を聞いていたから、私は谷の深さを、ただの景色としてではなく、長い時間をかけて水が削った跡として眺めることができた」。\n推理：之前的讲解让作者在沉默的五分钟里看懂了山谷的深度＝「深く味わう助けになった」。\n容易错：作者肯定沉默，但并不是说什么都不知道更好。",
+          "en": "Evidence: 「昔の川の跡の話を聞いていたから、私は谷の深さを、ただの景色としてではなく、長い時間をかけて水が削った跡として眺めることができた」.\nReasoning: The earlier talk let the writer understand the gorge's depth during the silence.\nTrap: the writer values the silence, but not because knowing nothing is better."
+        },
+        "wrong": [
+          null,
+          {
+            "zh": "这与导游的做法和作者最后的看法相反。",
+            "en": "That's the opposite of the guide's practice and the writer's conclusion."
+          },
+          {
+            "zh": "沉默时作者听到、看到了之前没注意的东西，所以并非无用。",
+            "en": "In the silence the writer heard and saw new things, so it wasn't useless."
+          },
+          {
+            "zh": "作者说之前的讲解「無駄になったわけではない」，知识帮作者看得更深。",
+            "en": "The writer says the earlier talk was not 「無駄」; knowledge helped the writer see more."
+          }
+        ]
+      }
+    ]
   }
 ]
