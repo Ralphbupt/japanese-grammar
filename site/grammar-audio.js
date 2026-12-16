@@ -226,7 +226,7 @@
       if (on) {
         h += '<button type="button" data-gstep="-1" aria-label="' + T2('上一组', 'Previous group') + '"' + (grp ? '' : ' disabled') + '>‹</button><select data-gsel aria-label="' + T2('选一组', 'Group') + '">';
         for (var k = 0; k < ng; k++) h += '<option value="' + k + '"' + (k === grp ? ' selected' : '') + '>' + (k * G + 1) + '–' + Math.min(its.length, k * G + G) + '</option>';
-        h += '</select><button type="button" data-gstep="1" aria-label="' + T2('下一组', 'Next group') + '"' + (grp < ng - 1 ? '' : ' disabled') + '>›</button><button type="button" class="ga-gplay" data-gplay>▶ ' + T2('播放本组', 'Play this group') + '</button>';
+        h += '</select><button type="button" data-gstep="1" aria-label="' + T2('下一组', 'Next group') + '"' + (grp < ng - 1 ? '' : ' disabled') + '>›</button><button type="button" class="ga-gplay" data-gplay>▶ ' + T2('播放<span class="ga-lg">本组</span>', 'Play<span class="ga-lg"> this group</span>') + '</button>';
       }
       h += tog;
       gbox.innerHTML = h;

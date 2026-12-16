@@ -69,6 +69,15 @@ function skillTabs(id, lang, html) {
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
 // The guides by purpose (guide-groups.js): page id → { g: group, zh, en, n: place in the order }.
 const GUIDE_GROUPS = require("./guide-groups");
+// /guides/ shows one group at a time (tabs; #exam, #tips …), and the sidebar row of that group is lit. Without the script every group shows.
+const GUIDES_TABS_JS = `(function(){var T=document.querySelectorAll('#gd-tabs a'),S=document.querySelectorAll('.gd-sec');
+function show(user){var id=location.hash.slice(1),ok=[].some.call(S,function(s){return s.getAttribute('data-g')===id});if(!ok)id=S[0].getAttribute('data-g');
+[].forEach.call(S,function(s){s.hidden=s.getAttribute('data-g')!==id});
+[].forEach.call(T,function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+[].forEach.call(document.querySelectorAll('#sidebar .sb-link[href*="guides/#"]'),function(a){a.classList.toggle('active',a.getAttribute('href').split('#')[1]===id)});
+if(user)window.scrollTo(0,0)}
+document.documentElement.classList.add('gd-on');show();window.addEventListener('hashchange',function(){show(true)});
+document.addEventListener('DOMContentLoaded',function(){show()})})();`;
 const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 const GUIDE_AT = {};
 for (const g of GUIDE_GROUPS) {
@@ -4396,7 +4405,7 @@ ${CSS}
 ${sidebarMarkupHtml}
 <main id="content">
   <nav class="breadcrumb" aria-label="breadcrumb">
-    <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><a href="${SITE}${lesson.level}/">${GROUP_NAMES[lesson.level] ? `<span class="lang-zh">${groupName(lesson.level, "zh")}</span><span class="lang-en">${groupName(lesson.level, "en")}</span>` : `JLPT ${lesson.level}`}</a><span class="sep">›</span><span class="breadcrumb-current">${lesson.navTitle}</span>
+    <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><a href="${SITE}${lesson.level}/${lesson.guideGroup ? `#${lesson.guideGroup}` : ""}">${GROUP_NAMES[lesson.level] ? `<span class="lang-zh">${groupName(lesson.level, "zh")}</span><span class="lang-en">${groupName(lesson.level, "en")}</span>` : `JLPT ${lesson.level}`}</a><span class="sep">›</span><span class="breadcrumb-current">${lesson.navTitle}</span>
   </nav>
   <nav class="prev-next prev-next-top" aria-label="lesson navigation top">
     ${prevHtml}
@@ -5028,9 +5037,8 @@ ${A2HS_JS}
 <style>
 ${CSS}
 ${OVERVIEW_CSS}
-.gd-jump { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0 0; }
-.gd-jump a { padding: .3rem .8rem; border: 1px solid var(--border); border-radius: 999px; font-size: .88rem; color: var(--text); text-decoration: none; }
-.gd-jump a:hover { border-color: var(--ui); color: var(--ui); }
+.gd-on .gd-sec > h2 { display: none; }
+.gd-sec[hidden] { display: none; }
 #content h2[id] { scroll-margin-top: 4rem; }
 .gd-list { list-style: none; margin: .4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: .5rem; }
 .gd-list li { margin: 0; }
@@ -5053,8 +5061,9 @@ ${sidebarMarkupHtml}
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><span><span class="lang-zh">专题</span><span class="lang-en">Guides</span></span>
   </nav>
   <h1><span class="lang-zh">专题</span><span class="lang-en">Guides</span></h1>
-  <p class="gd-jump">${GUIDE_GROUPS.map((g) => `<a href="#${g.id}">${L2(g.zh, g.en)}</a>`).join("")}</p>
-  ${GUIDE_GROUPS.map(groupHtml).join("\n  ")}
+  <nav class="sk-tabs" id="gd-tabs" aria-label="${lang.code === "en" ? "Guides" : "专题"}">${GUIDE_GROUPS.map((g) => `<a data-nav="tab" href="#${g.id}">${L2(g.zh, g.en)}</a>`).join("")}</nav>
+  ${GUIDE_GROUPS.map((g) => `<section class="gd-sec" data-g="${g.id}">${groupHtml(g)}</section>`).join("\n  ")}
+  <script>${GUIDES_TABS_JS}</script>
   ${pageTalk("guides")}
   ${siteFooterHtml}
 </main>
@@ -5423,7 +5432,7 @@ ${AI_SCRIPT}
     });
     if (l !== tr.lines.length) throw new Error(`grammar audio ${page}: ${l} lines on the page, ${tr.lines.length} in the ${code} track — rerun tools/grammar-audio.py`);
     return `<style>
-.ga-set{margin:.6rem 0 0;border:1px solid var(--border,#ccc);border-radius:9px;padding:.15rem .7rem}.ga-set>summary{cursor:pointer;font-size:.85rem;color:var(--text-muted);padding:.4rem 0}.ga-set[open]{padding-bottom:.6rem}.ga-groups select{font:inherit;font-size:.9rem;padding:.3rem .5rem;border:1px solid var(--border,#ccc);border-radius:8px;background:var(--card-bg);color:var(--text)}.ga-groups [data-gtog]{margin-left:auto}@media(max-width:600px){#ga-ctl .ga-groups{flex-wrap:nowrap;margin-top:.8rem}#ga-ctl .ga-groups button,.ga-groups select{padding:.3rem .5rem;font-size:.85rem;white-space:nowrap}}
+.ga-set{margin:.6rem 0 0;border:1px solid var(--border,#ccc);border-radius:9px;padding:.15rem .7rem}.ga-set>summary{cursor:pointer;font-size:.85rem;color:var(--text-muted);padding:.4rem 0}.ga-set[open]{padding-bottom:.6rem}.ga-groups select{font:inherit;font-size:.9rem;padding:.3rem .5rem;border:1px solid var(--border,#ccc);border-radius:8px;background:var(--card-bg);color:var(--text)}.ga-groups [data-gtog]{margin-left:auto}@media(max-width:600px){.ga-lg{display:none}#ga-ctl .ga-groups button{flex:none}#ga-ctl .ga-groups{flex-wrap:nowrap;margin-top:.8rem}#ga-ctl .ga-groups button,.ga-groups select{padding:.3rem .5rem;font-size:.85rem;white-space:nowrap}}
 #ga-ctl{padding:.2rem 0 .6rem;border-bottom:1px solid var(--border,#ddd);margin-bottom:.4rem}
 #ga-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bg);border-top:1px solid var(--border,#ddd);box-shadow:0 -4px 16px rgba(0,0,0,.06);padding:.5rem max(calc(1rem + var(--sar)),calc((100vw - 760px) / 2)) calc(.5rem + var(--sab)) max(calc(1rem + var(--sal)),calc((100vw - 760px) / 2))}
 #ga{padding-bottom:5rem}.site-footer{padding-bottom:calc(4.5rem + var(--sab))}.ga-it,.ga-lh{scroll-margin-top:4rem}
