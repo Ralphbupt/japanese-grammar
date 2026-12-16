@@ -43,7 +43,7 @@ const SB_KINDS = [
 // The 新闻 tab of 阅读 and 听力: our podcasts' texts (questions/articles/, import-articles.js), by the band
 // they are written for. N3 and up read the all-Japanese show (news + talk + questions; owner, 2026-12-17).
 // Not 每日新闻: that is the name of a newspaper (毎日新聞).
-// NEWS_RATE: the speed a level starts at. As recorded the easy stories run at 241 (N5) and 257 (N4) kana a
+// NEWS_RATE: how fast a level's recording is played at what the page calls 1×. As recorded the easy stories run at 241 (N5) and 257 (N4) kana a
 // minute and the all-Japanese show at 412: with these, about 300, 320, 370, 410 and 475
 // (1.25 for N5: the owner's ear, 2026-12-17).
 const NEWS_RATE = { n5: 1.25, n4: 1.25, n3: 0.9, n2: 1, n1: 1.15 };
