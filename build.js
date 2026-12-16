@@ -4812,8 +4812,7 @@ ${sidebarMarkupHtml}
   <nav class="breadcrumb" aria-label="breadcrumb">
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><span>JLPT ${level}</span>
   </nav>
-  <h1><span class="lang-zh">JLPT ${level} 语法清单 - ${lessons.length} 课 ${totalPoints}+ 语法点速查</span><span class="lang-en">JLPT ${level} Grammar — ${lessons.length} Lessons, ${totalPoints}+ Grammar Points</span></h1>
-  <p class="overview-intro"><span class="lang-zh">${LEVEL_INTRO[level]}</span><span class="lang-en">${LEVEL_INTRO_EN[level]}</span></p>${quizPages(level).length ? `
+  <h1><span class="lang-zh">JLPT ${level} 语法清单 - ${lessons.length} 课 ${totalPoints}+ 语法点速查</span><span class="lang-en">JLPT ${level} Grammar — ${lessons.length} Lessons, ${totalPoints}+ Grammar Points</span></h1>${quizPages(level).length ? `
   <p class="ov-quiz">${quizPages(level).map((q) => `<a href="${q.href}"><span class="lang-zh">${quizLinkText(q, level, false)}</span><span class="lang-en">${quizLinkText(q, level, true)}</span></a>`).join("")}${fs.existsSync(path.join(__dirname, "questions", "kanji", `${level.toLowerCase()}.json`)) ? `<a href="${SITE_PATH}${level.toLowerCase()}-kanji/"><span class="lang-zh">漢 JLPT ${level} 汉字表</span><span class="lang-en">漢 JLPT ${level} kanji list</span></a>` : ""}</p>
   ${progressCardHtml(level, quizPages(level).map((q) => q.href.replace(SITE_PATH, "").replace(/\/$/, "")))}` : ""}
   <h2><span class="lang-zh">分课目录</span><span class="lang-en">Lessons</span></h2>${topicsHtml ? `
@@ -4822,6 +4821,7 @@ ${sidebarMarkupHtml}
   ${topicsHtml}${topicsHtml ? `
   <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ov-topic],[data-ov-jump]');if(!a||!window.gaEvent)return;if(a.hasAttribute('data-ov-jump'))window.gaEvent('ov_topic_jump',{lv:'${level}'});else window.gaEvent('ov_topic',{lv:'${level}',to:(a.getAttribute('href').match(/lesson\\d+/)||[''])[0]});});</script>` : ""}
   ${tableHtml}
+  <p class="overview-intro" style="margin-top:2.5rem"><span class="lang-zh">${LEVEL_INTRO[level]}</span><span class="lang-en">${LEVEL_INTRO_EN[level]}</span></p>
   ${pageTalk(level)}
   ${siteFooterHtml}
 </main>
@@ -4875,9 +4875,9 @@ ${AI_SCRIPT}
       `<tr><td><a href="${SITE}${r.id}/#${encodeURIComponent(r.slug)}" lang="ja">${esc(r.pattern)}</a>${r.romaji ? `<span class="gl-romaji lang-en">${esc(r.romaji)}</span>` : ""}</td><td><span class="lang-zh">${esc(r.zh)}</span><span class="lang-en">${esc(r.en)}</span></td><td><a href="${SITE}${r.id}/">${r.lesson}</a></td></tr>`).join("")}</tbody></table></div>`;
     const glMeta = {
       en: { title: `Japanese Grammar List — All ${total} JLPT N5 to N1 Grammar Points`, desc: `Every Japanese grammar point from JLPT N5 to N1 on one page: ${total} patterns with romaji and meaning, by level, each linking to a full lesson with audio.`, h1: "Japanese Grammar List: JLPT N5 to N1", crumb: "Grammar list", home: "jpnotes.dev",
-        lead: `All ${total} grammar points taught on this site, from N5 to N1, one row each. Click a pattern for its lesson: how it attaches, what it means, examples with audio and how it differs from look-alikes. For one level as a printable checklist, use the level's checklist page.` },
+        lead: `All ${total} grammar points from N5 to N1. Click one for its lesson.` },
       zh: { title: `日语语法大全 — JLPT N5 到 N1 全部 ${total} 个语法点总结`, desc: `日语语法大全：JLPT N5、N4、N3、N2、N1 全部 ${total} 个语法点一页看完，按级别分组，每个语法点附意思并链接到详细讲解（接续、例句带发音、易混辨析）。`, h1: "日语语法大全：JLPT N5 到 N1", crumb: "语法大全", home: "jpnotes.dev",
-        lead: `本站 N5 到 N1 的全部 ${total} 个语法点，一行一个。点语法名进入对应课文：接续、含义、带发音的例句和易混辨析。想按级别打勾复习，用各级的语法清单。` },
+        lead: `N5 到 N1 的全部 ${total} 个语法点，点语法名看讲解。` },
     };
     const renderGl = (lang, m, lv) => `<!DOCTYPE html>
 <html lang="${lang.htmlLang}"${lv.htmlAttrs}>
@@ -5423,6 +5423,7 @@ ${AI_SCRIPT}
     });
     if (l !== tr.lines.length) throw new Error(`grammar audio ${page}: ${l} lines on the page, ${tr.lines.length} in the ${code} track — rerun tools/grammar-audio.py`);
     return `<style>
+.ga-set{margin:.6rem 0 0;border:1px solid var(--border,#ccc);border-radius:9px;padding:.15rem .7rem}.ga-set>summary{cursor:pointer;font-size:.85rem;color:var(--text-muted);padding:.4rem 0}.ga-set[open]{padding-bottom:.6rem}.ga-groups select{font:inherit;font-size:.9rem;padding:.3rem .5rem;border:1px solid var(--border,#ccc);border-radius:8px;background:var(--card-bg);color:var(--text)}.ga-groups [data-gtog]{margin-left:auto}@media(max-width:600px){#ga-ctl .ga-groups{flex-wrap:nowrap;margin-top:.8rem}#ga-ctl .ga-groups button,.ga-groups select{padding:.3rem .5rem;font-size:.85rem;white-space:nowrap}}
 #ga-ctl{padding:.2rem 0 .6rem;border-bottom:1px solid var(--border,#ddd);margin-bottom:.4rem}
 #ga-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--bg);border-top:1px solid var(--border,#ddd);box-shadow:0 -4px 16px rgba(0,0,0,.06);padding:.5rem max(calc(1rem + var(--sar)),calc((100vw - 760px) / 2)) calc(.5rem + var(--sab)) max(calc(1rem + var(--sal)),calc((100vw - 760px) / 2))}
 #ga{padding-bottom:5rem}.site-footer{padding-bottom:calc(4.5rem + var(--sab))}.ga-it,.ga-lh{scroll-margin-top:4rem}
@@ -5477,7 +5478,7 @@ ${(() => {
 function set(v,user){on=v;var el=document.getElementById('ga');if(el)el.classList.toggle('ga-ja',v);document.querySelectorAll('[data-ga-mja]').forEach(function(b){b.setAttribute('aria-pressed',String((b.getAttribute('data-ga-mja')==='1')===v))});if(user){try{localStorage.setItem('ga_mja',v?'1':'0')}catch(e){}if(window.gaEvent)window.gaEvent('grammar_audio_ja',{on:v?1:0})}}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-ga-mja]');if(b)set(b.getAttribute('data-ga-mja')==='1',true)});
 document.addEventListener('DOMContentLoaded',function(){set(on,false)});if(document.readyState!=='loading')set(on,false);})();</script>` : "";
-  return `<div id="ga-ctl"><div class="ga-row">${modes}\n${trs}${hide}${mja}</div>\n${say}${groups}${tocNav}${o.ctlExtra || ""}</div>`;
+  return `<div id="ga-ctl">${groups}${tocNav}<details class="ga-set"><summary>${t("⚙ 朗读与显示", "⚙ Playback & display")}</summary><div class="ga-row">${modes}</div>\n${say}<div class="ga-row">${trs}${hide}${mja}</div></details>${o.ctlExtra || ""}</div>`;
 })()}
 <div id="ga-bar"><div class="ga-row"><button type="button" id="ga-play" aria-label="${t("播放", "Play")}" data-play="${t("播放", "Play")}" data-pause="${t("暂停", "Pause")}"></button>
 <input id="ga-seek" type="range" min="0" max="1000" value="0" aria-label="${t("进度", "Position")}"><span id="ga-time">0:00 / ${Math.floor(tr.duration / 60)}:${String(Math.floor(tr.duration % 60)).padStart(2, "0")}</span>
@@ -5553,6 +5554,7 @@ ${CSS}
 .breadcrumb .sep { margin: 0 .4em; }
 .quiz-head h1 { font-size: var(--text-2xl); margin: 0 0 .6rem; }
 .quiz-head p { color: var(--text-muted); line-height: 1.7; margin: 0; }
+.quiz-more { margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--text-muted); font-size: .9rem; line-height: 1.7; }
 /* Sibling pages: a row of quiet chips; one scrollable line on phones. */
 .quiz-head .quiz-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; font-size: .8rem; line-height: 1.3; }
 /* The same pages are in the sidebar: the row is for narrow screens only, where the sidebar starts closed. */
@@ -5616,7 +5618,7 @@ ${sidebarMarkupHtml}
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span>${level ? `<a href="${SITE_PATH}${level}/">${level}</a><span class="sep">›</span>` : ""}<span>${m.crumb}</span>
   </nav>
   <header class="quiz-head"><h1>${m.h1}</h1><p>${m.lead}</p><p class="quiz-nav">${m.nav}</p></header>
-  ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}></div>`}${m.about || ""}
+  ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}></div>`}${m.about || ""}${m.more ? `<p class="quiz-more">${m.more}</p>` : ""}
   ${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>${NOTES_SRC && !NO_COMMENTS.has(lv.id) ? dsLatestHtml() : ""}
   ${siteFooterHtml}
 </main>
@@ -6034,14 +6036,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
         title: `JLPT ${level} Practice Test — ${plus(count)} Free Questions, No Sign-up`,
         desc: `Free JLPT ${level} practice: ${count} exam-style questions — ${ckLevels.includes(level) ? "listening with audio, " : ""}kanji, vocabulary, grammar and reading — with an explanation for every option.`,
         h1: `JLPT ${level} Practice Test`, crumb: `${level} Practice`,
-        lead: `Exam-style ${level} questions in every format of the test${ckLevels.includes(level) ? ", listening included" : " except listening"}. Answer, see why each option is right or wrong, and the ones you miss come back a few days later.`,
+        lead: `Exam-style ${level} questions in every format of the test${ckLevels.includes(level) ? ", listening included" : " except listening"}. The ones you miss come back a few days later.`,
         nav: navLinks(practiceId, true),
       },
       zh: {
         title: `JLPT ${level} 练习题在线做（免费 ${plus(count)} 道）- 题型同真题${ckLevels.includes(level) ? "，含听力" : ""}，免注册`,
         desc: `免费 JLPT ${level} 练习：${count} 道仿真题，覆盖${ckLevels.includes(level) ? "听力（带音频）、" : ""}汉字读音、词汇、语法、句子排序和阅读，即时判分，每个错误选项都有解析，错题本按间隔重复自动复习。`,
         h1: `JLPT ${level} 练习题`, crumb: `${level} 练习`,
-        lead: `${ckLevels.includes(level) ? "覆盖" : "除听力外覆盖 "}${level} 考试的全部题型${ckLevels.includes(level) ? "（含听力）" : ""}。答完马上看每个选项为什么对、为什么错，答错的题过几天会再考你一次。`,
+        lead: `${ckLevels.includes(level) ? "覆盖" : "除听力外覆盖 "}${level} 考试的全部题型${ckLevels.includes(level) ? "（含听力）" : ""}，每题都有解析，答错的过几天再考你一次。`,
         nav: navLinks(practiceId, false),
       },
     };
@@ -6064,14 +6066,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
           title: `JLPT ${level} Listening Practice — ${recs} Free Audio Questions with Transcripts`,
           desc: `Free JLPT ${level} listening practice: ${recs} recordings in every test format, with replayable audio, transcripts with furigana, and every option explained. No sign-up.`,
           h1: `JLPT ${level} Listening Practice`, crumb: `${level} Listening`,
-          lead: `Every listening format of the ${level}, in original recordings. Play, answer, then read the transcript and see why each option is right or wrong.`,
+          lead: `Every listening format of the ${level}, with transcripts and explanations.`,
           nav: navLinks(listeningId, true),
         },
         zh: {
           title: `JLPT ${level} 听力练习 - ${recs} 段在线听力题，带音频、原文和解析`,
           desc: `免费 JLPT ${level} 听力在线练习：${recs} 段录音，覆盖真考的全部听力题型，可反复播放，答完看带振假名和翻译的原文，每个选项都有解析。`,
           h1: `JLPT ${level} 听力练习`, crumb: `${level} 听力`,
-          lead: `${level} 听力的全部题型，录音原创。听完作答，再看原文和每个选项为什么对、为什么错。`,
+          lead: `${level} 听力的全部题型，答完看原文和解析。`,
           nav: navLinks(listeningId, false),
         },
       };
@@ -6092,29 +6094,29 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
         en: { title: `JLPT ${level} Grammar Practice — ${plus(subQs.length)} Free Questions with Explanations`,
           desc: `Free JLPT ${level} grammar practice: ${subQs.length} exam-style questions — fill in the blank, ${level === "N1" ? "" : "particles, "}sentence order (★) and text grammar — with every option explained. No sign-up.`,
           h1: `JLPT ${level} Grammar Practice`, crumb: `${level} Grammar practice`,
-          lead: `Every grammar item type of the ${level}. After each answer, see why each option is right or wrong, with a link to the lesson that teaches it.`, nav: navLinks(pageId, true) },
+          lead: `Every grammar item type of the ${level}, each explained and linked to its lesson.`, nav: navLinks(pageId, true) },
         zh: { title: `JLPT ${level} 语法练习 - ${plus(subQs.length)} 道在线语法题，附详细解析`,
           desc: `免费 JLPT ${level} 语法在线练习：${subQs.length} 道仿真题，覆盖语法选择、${level === "N1" ? "" : "助词填空、"}句子排序（★）和文章语法，每个选项都有解析，并链到对应课文。`,
           h1: `JLPT ${level} 语法练习`, crumb: `${level} 语法练习`,
-          lead: `${level} 语法的全部题型。答完马上看每个选项为什么对、为什么错，并能直接打开讲这个语法点的课文。`, nav: navLinks(pageId, false) },
+          lead: `${level} 语法的全部题型，每题都有解析，并链到对应的课文。`, nav: navLinks(pageId, false) },
       } : reading ? {
         en: { title: `JLPT ${level} Reading Practice — ${pIds.size} Free Passages with Translations`,
           desc: `Free JLPT ${level} reading practice: ${pIds.size} original passages in every test format, with full translations and every option explained. No sign-up.`,
           h1: `JLPT ${level} Reading Practice`, crumb: `${level} Reading`,
-          lead: `Every reading format of the ${level}, in original passages. Answer, see why each option is right or wrong, then read the full translation.`, nav: navLinks(pageId, true) },
+          lead: `Every reading format of the ${level}, with explanations and full translations.`, nav: navLinks(pageId, true) },
         zh: { title: `JLPT ${level} 阅读练习 - ${pIds.size} 篇在线阅读题，带全文翻译和解析`,
           desc: `免费 JLPT ${level} 阅读在线练习：${pIds.size} 篇原创文章，覆盖真考的全部阅读题型，答完看全文翻译，每个选项都有解析。`,
           h1: `JLPT ${level} 阅读练习`, crumb: `${level} 阅读`,
-          lead: `${level} 阅读的全部题型，文章原创。答完看每个选项为什么对、为什么错，再看全文翻译。`, nav: navLinks(pageId, false) },
+          lead: `${level} 阅读的全部题型，答完看解析和全文翻译。`, nav: navLinks(pageId, false) },
       } : {
         en: { title: `JLPT ${level} Vocabulary Practice — ${plus(subQs.length)} Free Kanji & Word Questions`,
           desc: `Free JLPT ${level} vocabulary practice: ${subQs.length} exam-style questions on kanji readings, writing and word use, with every option explained. No sign-up.`,
           h1: `JLPT ${level} Vocabulary Practice`, crumb: `${level} Vocabulary`,
-          lead: `Every vocabulary item type of the ${level}: kanji readings, writing, word choice and more. Answer, then see why each option is right or wrong.`, nav: navLinks(pageId, true) },
+          lead: `Kanji readings, writing, word choice and more, every option explained.`, nav: navLinks(pageId, true) },
         zh: { title: `JLPT ${level} 词汇练习 - ${plus(subQs.length)} 道文字词汇在线题，附详细解析`,
           desc: `免费 JLPT ${level} 文字词汇在线练习：${subQs.length} 道仿真题，覆盖汉字读音、汉字写法和词语运用，每个选项都有解析。`,
           h1: `JLPT ${level} 词汇练习`, crumb: `${level} 词汇`,
-          lead: `${level} 文字词汇的全部题型：汉字读音、汉字写法、选词填空等。答完马上看每个选项为什么对、为什么错。`, nav: navLinks(pageId, false) },
+          lead: `汉字读音、写法、选词等全部题型，每题都有解析。`, nav: navLinks(pageId, false) },
       };
       for (const lang of PAGE_LANGS) {
         writeLangPage(pageId, lang, localizePage(renderQuiz(lang, withAbout(pageMeta[lang.code], level, p.id, lang.code === "en", quizBundles[level], langVariant(pageId, lang).url), langVariant(pageId, lang), level, `data-src="${subSrc[lang.code]}"`, subSrc[lang.code]), lang, localizedPageIds));
@@ -6128,14 +6130,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
         title: `JLPT ${level} Grammar Flashcards Online — Spaced Repetition, Free`,
         desc: `Free JLPT ${level} grammar flashcards: meaning, examples with furigana and audio, and Anki-style spaced repetition in your browser. No app or account.`,
         h1: `JLPT ${level} Grammar Flashcards`, crumb: `${level} Flashcards`,
-        lead: `One card per grammar point in the lessons. Recall it, check the meaning and examples, rate yourself — cards come back just before you'd forget them.`,
+        lead: `One card per grammar point. They come back just before you'd forget them.`,
         nav: navLinks(cardsId, true),
       },
       zh: {
         title: `JLPT ${level} 语法卡片在线背 - 间隔重复，免费`,
         desc: `在线背 JLPT ${level} 全部语法点：含义、带振假名和发音的例句，按 Anki 式间隔重复安排复习，浏览器里直接用，无需下载 App、无需注册。`,
         h1: `JLPT ${level} 语法卡片`, crumb: `${level} 卡片`,
-        lead: `课文里每个语法点一张卡。先回想，再看含义和例句，给自己打分——快忘的时候它会再出现。`,
+        lead: `每个语法点一张卡，快忘的时候会再出现。`,
         nav: navLinks(cardsId, false),
       },
     };
@@ -6166,14 +6168,16 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
           title: `JLPT ${level} Grammar Audio — All ${n} Patterns with Example Sentences, Free`,
           desc: `Listen to every JLPT ${level} grammar point: the pattern, its meaning in English and two example sentences with translations, read aloud. Play it all like a podcast, or one sentence at a time.`,
           h1: `JLPT ${level} Grammar Audio`, crumb: `${level} Grammar audio`,
-          lead: `All ${n} grammar points of the ${level} lessons, read aloud: pattern → meaning → example → translation, two examples each, with how it attaches and what it's confused with. Play it all on the way to work, or tap any line to hear just that one.`,
+          lead: `${n} grammar points, read aloud with examples. Tap any line to start there.`,
+          more: `All ${n} grammar points of the ${level} lessons, read aloud: pattern → meaning → example → translation, two examples each, with how it attaches and what it's confused with. Play it all on the way to work, or tap any line to hear just that one.`,
           nav: navLinks(gaId, true),
         },
         zh: {
           title: `JLPT ${level} 语法听读 - ${n} 个语法点带例句朗读，可整体播放`,
           desc: `JLPT ${level} 全部 ${n} 个语法点的朗读：语法、中文意思、两个例句和翻译，像播客一样整体连播，也可以一句一句听、单句循环。免费，无需注册。`,
           h1: `JLPT ${level} 语法听读`, crumb: `${level} 语法听读`,
-          lead: `${level} 课程里的全部 ${n} 个语法点，按「语法 → 意思 → 例句 → 翻译」朗读，每个语法点两个例句，附接续和易混语法。通勤时整体连播，或者点任意一句只听那一句。`,
+          lead: `${n} 个语法点，连例句一起朗读。点任意一行，从那里开始听。`,
+          more: `${level} 课程里的全部 ${n} 个语法点，按「语法 → 意思 → 例句 → 翻译」朗读，每个语法点两个例句，附接续和易混语法。通勤时整体连播，或者点任意一句只听那一句。`,
           nav: navLinks(gaId, false),
         },
       };
@@ -6251,14 +6255,16 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
           title: `JLPT ${level} Vocabulary List — ${n} Words from Real Past Tests, with Audio`,
           desc: `The ${n} words real JLPT ${level} tests have asked in the vocabulary section (2010–2026), most-tested first: reading, meaning, an example sentence with translation, all read aloud. Add any word to your word list.`,
           h1: `JLPT ${level} Vocabulary List`, crumb: `${level} Vocabulary list`,
-          lead: `Every word the ${level} vocabulary section has tested since 2010, ${n} in all, grouped by how often it came up. Each has its reading, meaning and an example sentence, all read aloud. Start with Quick sort: one card per word, the ones you don't know go into your word list. Then play only those, like a podcast, and review them with flashcards.`,
+          lead: `All ${n} words the real ${level} tests have asked since 2010, most frequent first.`,
+          more: `Every word the ${level} vocabulary section has tested since 2010, ${n} in all, grouped by how often it came up. Each has its reading, meaning and an example sentence, all read aloud. Start with Quick sort: one card per word, the ones you don't know go into your word list. Then play only those, like a podcast, and review them with flashcards.`,
           nav: navLinks(vlId, true),
         },
         zh: {
           title: `JLPT ${level} 高频词汇表 - 历年真题考过的 ${n} 个词，带例句朗读`,
           desc: `JLPT ${level} 文字词汇部分 2010–2026 年真题考过的 ${n} 个词，按考过次数排序：读音、中文意思、例句和翻译，全部可以朗读连播，一键加入生词本背诵。`,
           h1: `JLPT ${level} 高频词汇`, crumb: `${level} 高频词汇`,
-          lead: `2010 年以来 ${level} 文字词汇部分考过的全部 ${n} 个词，按考过的次数分组。每个词有读音、意思和例句，全部朗读。先用「快速筛词」一张卡一张卡过，不认识的自动进生词本；再只连播这些生词，像听播客一样，最后用背单词巩固。`,
+          lead: `2010 年以来真题考过的 ${n} 个词，考得多的在前。`,
+          more: `2010 年以来 ${level} 文字词汇部分考过的全部 ${n} 个词，按考过的次数分组。每个词有读音、意思和例句，全部朗读。先用「快速筛词」一张卡一张卡过，不认识的自动进生词本；再只连播这些生词，像听播客一样，最后用背单词巩固。`,
           nav: navLinks(vlId, false),
         },
       };
@@ -6337,12 +6343,14 @@ ${ga.tracks.ja ? `<script type="application/json" id="vl-ja">${JSON.stringify({ 
         en: { title: `JLPT ${level} Kanji List — All ${n} Kanji with Readings, Meanings & Example Words`,
           desc: `The ${n} JLPT ${level} kanji: on'yomi and kun'yomi, meaning and three example words each, and which kanji appeared in real ${level} test vocabulary (2010–2026). Free, printable.`,
           h1: `JLPT ${level} Kanji List`, crumb: `${level} Kanji`,
-          lead: `All ${n} kanji usually listed for ${level}, each with its readings, meaning and three everyday example words. ${tested} of them appear in words the real tests have asked since 2010 — marked with the words and how often. Learn those first.`,
+          lead: `${n} kanji. The ${tested} that real tests have used are marked — learn those first.`,
+          more: `All ${n} kanji usually listed for ${level}, each with its readings, meaning and three everyday example words. ${tested} of them appear in words the real tests have asked since 2010 — marked with the words and how often. Learn those first.`,
           nav: navLinks(kjId, true) },
         zh: { title: `JLPT ${level} 汉字表 - 全部 ${n} 个汉字：音读训读、意思和例词`,
           desc: `JLPT ${level} 的 ${n} 个汉字：音读、训读、中文意思和三个常用例词，并标出哪些字出现在 2010–2026 年 ${level} 真题的词汇里。免费，可打印。`,
           h1: `JLPT ${level} 汉字表`, crumb: `${level} 汉字表`,
-          lead: `通行 ${level} 汉字表里的全部 ${n} 个字，每个字有读音、意思和三个常用例词。其中 ${tested} 个字出现在 2010 年以来真题考过的词里，标出了是哪些词、考过几次，建议先背这些。`,
+          lead: `共 ${n} 个字，其中 ${tested} 个真题考过，已经标出来，先背这些。`,
+          more: `通行 ${level} 汉字表里的全部 ${n} 个字，每个字有读音、意思和三个常用例词。其中 ${tested} 个字出现在 2010 年以来真题考过的词里，标出了是哪些词、考过几次，建议先背这些。`,
           nav: navLinks(kjId, false) },
       };
       const kjCss = `<style>.kj-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.kj-tools button{font:inherit;font-size:.85rem;padding:.3rem .8rem;border-radius:14px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer}.kj-tools button[aria-pressed=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
@@ -6449,14 +6457,14 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         title: `JLPT ${level} Mock Test — ${mockTitle(true)}`,
         desc: `Free timed JLPT ${level} mock test in the real format${hasCk ? ", listening included" : ""}: an estimated score against the pass marks and every question explained.`,
         h1: `JLPT ${level} Mock Test`, crumb: `${level} Mock test`,
-        lead: `Original questions in the real test's order and timing, not in the practice bank. No answers until you submit; then an estimated score, where the time went, and an explanation for every question.`,
+        lead: `The real test's order and timing. Submit for an estimated score and every explanation.`,
         nav: navLinks(mockId, true),
       },
       zh: {
         title: `JLPT ${level} 模拟题在线测试（免费）- ${mockTitle(false)}`,
         desc: `免费 JLPT ${level} 在线模拟考：按真题结构和时间出题（文字词汇、语法、阅读${hasCk ? "、听力" : ""}），交卷后估算分数、对照合格线，按题型分析，每道题都有解析。`,
         h1: `JLPT ${level} 模拟题`, crumb: `${level} 模拟题`,
-        lead: `原创题目，按真考的顺序和时间作答，和练习题不重复。交卷前不显示答案；交卷后估算分数、看时间花在哪里、逐题看解析。`,
+        lead: `按真考的顺序和时间作答，交卷后估分、看解析。`,
         nav: navLinks(mockId, false),
       },
     };
@@ -6500,15 +6508,6 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       <td>${b.mocks.length ? `<a class="hub-go" href="${SITE_PATH}${lv}-mock-test/"><b>${L("模拟题", "Mock test")}</b><span>${L(`${b.mocks.length} 套 · ${minutes} 分钟`, `${b.mocks.length} test${b.mocks.length > 1 ? "s" : ""} · ${minutes} min`)}</span></a>` : ""}</td>
       <td><a class="hub-go" href="${SITE_PATH}${lv}-cards/"><b>${L("语法卡片", "Flashcards")}</b><span>${L("每个语法点一张", "one per grammar point")}</span></a></td></tr>`;
   };
-  const hubIntro = (en) => {
-    const L = (zh, e) => (en ? e : zh);
-    return `<ul class="hub-modes">
-      <li><b>✍ ${L("练习题", "Practice")}</b>${ckLevels.length === 5 ? L("全部题型（含听力）。今日练习、按题型练、错题本；每题答完马上看解析。", "Every item type, listening included. Daily sets, by type, a review list; explanations after each answer.") : ckLevels.length ? L(`全部题型；听力目前有 ${ckLevels.join("、")}。今日练习、按题型练、错题本；每题答完马上看解析。`, `Every item type; listening so far at ${ckLevels.join(", ")}. Daily sets, by type, a review list; explanations after each answer.`) : L("除听力外的全部题型。今日练习、按题型练、错题本；每题答完马上看解析。", "Every item type but listening. Daily sets, by type, a review list; explanations after each answer.")}</li>
-      ${ckLevels.length ? `<li><b>🎧 ${L("听力", "Listening")}</b>${L("只练听力：每级全部听力题型，可重听，答完看带振假名和翻译的原文。", "Listening only: every listening item type, replay as often as you like, then a transcript with furigana and translation.")}</li>` : ""}
-      <li><b>⏱ ${L("模拟题", "Mock test")}</b>${L("按真考的结构和时间计时，交卷后估分、对照合格线。", "The real test's structure and timing; an estimated score against the pass marks.")}</li>
-      <li><b>🗂 ${L("语法卡片", "Flashcards")}</b>${L("每个语法点一张卡，间隔复习，认卡和填空卡两种。", "A card per grammar point with spaced repetition, recognition or fill-in.")}</li>
-    </ul>`;
-  };
   // Answered-question counts per level, from this browser's localStorage.
   const HUB_PROGRESS_JS = `(function(){try{var a=(JSON.parse(localStorage.getItem('jp_quiz_v1'))||{}).answers||{},c={};Object.keys(a).forEach(function(id){var l=id.slice(0,2);c[l]=(c[l]||0)+1;});document.querySelectorAll('.hub-done').forEach(function(el){var n=c[el.getAttribute('data-lv')];if(n){el.textContent=el.getAttribute('data-t').replace('N',n);el.hidden=false;}});}catch(e){}})();`;
   const hubMeta = {
@@ -6516,13 +6515,13 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       title: "JLPT Practice Tests Online — N5 to N1 Questions, Mock Tests & Flashcards",
       desc: "Free JLPT practice in your browser: exam-style questions with listening, timed mock tests with estimated scores, and grammar flashcards. No sign-up.",
       h1: "Practice", crumb: "Practice", nav: "",
-      lead: "Everything on this site you do rather than read. Pick your level; progress stays in this browser.",
+      lead: "Pick your level.",
     },
     zh: {
       title: "JLPT 在线练习题 - N5 到 N1 练习、模拟题、语法卡片",
       desc: "免费在线做 JLPT 题：含听力的全部题型仿真练习题、计时模拟题（交卷估分）、语法卡片间隔复习，打开即用，无需注册。",
       h1: "做题", crumb: "做题", nav: "",
-      lead: "这里是本站所有“动手”的部分：练习、模拟、背卡。选你的级别开始，进度保存在这个浏览器里。",
+      lead: "选你的级别开始。",
     },
   };
   // Readable text under the hubs (2026-11-24): what each level's pages hold,
@@ -6561,7 +6560,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
   };
   for (const lang of PAGE_LANGS) {
     const en = lang.code === "en";
-    const m = { ...hubMeta[lang.code], ogImage: "practice/og-image.png", body: `${hubIntro(en)}<div class="table-scroll"><table class="hub-table"><tbody>${["N5", "N4", "N3", "N2", "N1"].map((l) => hubRow(l, en)).join("")}</tbody></table></div>
+    const m = { ...hubMeta[lang.code], ogImage: "practice/og-image.png", body: `<div class="table-scroll"><table class="hub-table"><tbody>${["N5", "N4", "N3", "N2", "N1"].map((l) => hubRow(l, en)).join("")}</tbody></table></div>
       <script>${HUB_PROGRESS_JS}</script>
       <p class="hub-listen">${en
         ? ckLevels.length ? `🎧 <b><a href="${SITE_PATH}listening/">Listening practice for every level</a>.</b> For real Japanese, the <a href="${podcastUrl(true, "practice-hub")}" target="_blank">Japanese Daily News podcast</a> has a real Japanese news story every day, with transcripts.` : `🎧 <b>Listening questions are planned, not built yet.</b> If you want them, <a href="#feedback" class="fb-open">say so</a> — demand decides what comes first. Meanwhile the <a href="${podcastUrl(true, "practice-hub")}" target="_blank">Japanese Daily News podcast</a> has a real Japanese news story every day, with transcripts.`
@@ -6708,9 +6707,9 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 @media (max-width:600px){.wb-list li{grid-template-columns:1fr auto}.wb-acts{grid-column:1/-1}}</style>`;
     const meta = {
       en: { title: "My Japanese Word List — Review Saved Words with Flashcards", desc: "Every Japanese word you saved on jpnotes.dev, from lessons, practice questions and audio pages, sorted by JLPT level, with spaced-repetition flashcards.", h1: "My word list", crumb: "Word list",
-        lead: "Every word you added anywhere on the site — lesson examples, practice questions, grammar audio, vocabulary lists — in one place, sorted by JLPT level. Study the ones due today with flashcards; a word you keep remembering moves to “learned”." },
+        lead: "Every word you saved on the site. Review the ones due today with flashcards." },
       zh: { title: "我的生词本 - 全站收藏的日语单词，按级别背", desc: "你在 jpnotes.dev 课文、练习题、语法听读页加入的所有日语单词，按 JLPT 级别分开，用间隔重复的单词卡背。", h1: "我的生词本", crumb: "生词本",
-        lead: "你在全站加入的单词都在这里：课文例句、练习题、语法听读、高频词汇……按 JLPT 级别分开。每天背到期的词，一直记得的会移到「已掌握」。登录后在各设备同步。" },
+        lead: "你在全站存的单词都在这里，每天背到期的就好。" },
     };
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("words", lang), m = meta[lang.code];
@@ -6944,9 +6943,9 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
 .mg-plan .wb-sum{margin:0}</style>`;
     const mgMeta = {
       en: { title: "My Japanese Grammar Cards — Review the Points You Miss", desc: "The grammar points you saved or keep missing in practice on jpnotes.dev, sorted by JLPT level, with flashcards; the ones you've learned in a list of their own.", h1: "My grammar cards", crumb: "Grammar cards",
-        lead: "The grammar points you added from the lessons, plus the ones you keep missing in practice, sorted by JLPT level — study them with flashcards. Points you ticked “Got it” are listed as learned." },
+        lead: "Points you saved from lessons and the ones you miss in practice, as flashcards." },
       zh: { title: "我的语法卡 - 收藏和做错的日语语法，按级别背", desc: "你在 jpnotes.dev 课文里加入的语法点、练习里常做错的语法点，按 JLPT 级别分开，用卡片背；标了已掌握的单独列出。", h1: "我的语法卡", crumb: "语法卡",
-        lead: "你从课文里加入的语法点，加上练习里做错的语法点，按 JLPT 级别分开，用卡片背。标了「已掌握」的单独列在下面。登录后在各设备同步。" },
+        lead: "你从课文里存的语法点，加上练习里做错的，用卡片背。" },
     };
     const switcher = wbSwitch;
     for (const lang of PAGE_LANGS) {
@@ -7092,9 +7091,9 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     const rvHash = require("crypto").createHash("md5").update(RV_JS).digest("hex").slice(0, 8);
     const rvMeta = {
       en: { title: "Review — Your JLPT Mistakes, Word List and Grammar Cards", desc: "Everything to review on jpnotes.dev in one place: the practice questions you missed, by level and due date, plus your word list and grammar cards.", h1: "Review", crumb: "Review",
-        lead: "The practice questions you missed, by level — each comes back at growing intervals until you have it. Your word list, grammar cards and notes are in the tabs." },
+        lead: "Questions you missed. Each comes back until you have it." },
       zh: { title: "复习 - 错题、生词本、语法卡一页看完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法卡。", h1: "复习", crumb: "复习",
-        lead: "各级别练习里做错的题，按间隔提醒你再做一遍，直到真的会了。生词本、语法卡和笔记在上面的标签里。登录后在各设备同步。" },
+        lead: "做错的题会隔几天再来一遍，直到真的会了。" },
     };
     const rvCss = `<style>.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
     for (const lang of PAGE_LANGS) {
@@ -8465,6 +8464,7 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .sk-tabs::-webkit-scrollbar { display: none; }
 .sk-tabs a { flex: none; padding: .5rem 1.35rem; border-radius: 10px; font-size: 1.02rem; font-weight: 600; line-height: 1.5; color: var(--ui); text-decoration: none; white-space: nowrap; }
 .sk-tabs a:hover { background: var(--ui-soft); }
+.sk-tabs + .prev-next-top { display: none; }
 .sk-tabs a[aria-current] { background: var(--ui); color: var(--ui-on); }
 @media (max-width: 768px) { .sk-tabs { width: auto; } .sk-tabs a { flex: 1 0 auto; text-align: center; padding: .5rem .55rem; font-size: .95rem; } }
 .quiz-link a, .ov-quiz a { display: inline-block; padding: .35em .95em; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); text-decoration: none; font-size: .92em; }

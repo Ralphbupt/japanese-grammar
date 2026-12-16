@@ -1,36 +1,13 @@
 # JLPT N4 历年真题语法||JLPT N4 Grammar from Past Tests (2013–2025)
 
 :::zh
-本站收集到 2013–2025 年间 10 场 JLPT N4 真题（不是每一场都有，场次见文末说明），逐场统计了语法题，一共考过 **63 个语法**。下面按考过的次数排列，每个都写了接续、意思、考过哪几次，并链接到本站的讲解。其中 **17 个考过 3 次以上**，最值得先看；而且有 **25 个其实是 N5 及以下的语法**——N4 并不只考 N4 语法，N5 的基础不牢，语法题照样丢分。另外还有 **33 个其他考点**（助词用法、接续词、动词变形、副词等），列在后面单独一张表里。
-
-用法建议：先把「考过 3 次以上」的过一遍，点进讲解看例句；再到 [N4 练习题](/n4-practice/) 做题，题目考到的语法如果在真题里出现过，答题后会标出「真题考过几次」。
+2013–2025 年 10 场真题考过的 **63 个语法**，考得多的在前。先看考过 3 次以上的 **17 个**。
 :::
 :::en
-We have 10 real JLPT N4 tests from 2013–2025 (not every sitting; the list is in the notes) and went through their grammar items: **63 grammar patterns** came up. They're listed by how often each was tested, with its form, meaning, the sittings it appeared in, and a link to the lesson that teaches it. **17 came up three times or more** — start there. And **25 are N5-or-lower grammar**: N4 doesn't only test N4 patterns, so gaps in N5 cost points too. There are also **33 other test points** (particle uses, conjunctions, conjugation forms, adverbs and the like) in a separate table after them.
-
-How to use it: go through the patterns tested 3+ times first and open their lessons for examples; then drill in [N4 practice](/n4-practice/) — a question on a pattern from this list shows how often the real test asked it.
+The **63 grammar patterns** in 10 real tests from 2013–2025, most frequent first. Start with the **17** tested three times or more.
 :::
 
 <div id="gotit-sum"></div>
-
-## 按课文级别统计||Where These Patterns Are Taught
-
-:::zh
-| 课文级别 | 语法数 |
-|------|------|
-| [N5](/N5/) | 25 |
-| [N4](/N4/) | 21 |
-| [N3](/N3/) | 6 |
-| 本站暂未单独讲 | 11 |
-:::
-:::en
-| Lesson level | Patterns |
-|------|------|
-| [N5](/N5/) | 25 |
-| [N4](/N4/) | 21 |
-| [N3](/N3/) | 6 |
-| Not a lesson of its own yet | 11 |
-:::
 
 ## 考过 4 次以上（10 个）||Tested 4+ times (10)
 
@@ -159,6 +136,38 @@ These items test no named pattern but a particular use of a particle, which conj
 | 94 | は（主題） | N ＋ は | 提示话题：关于… // marks the topic: as for … | 2014.7 // Jul 2014 | [N5 · L01](/lesson01/#2._は_—_主题助词) | <button type="button" class="gotit" data-g="lesson01#2" data-n="1" aria-pressed="false"></button> |
 | 95 | は（対比） | N ＋ は | 表示对比：…倒是…（别的不一定） // contrast: X, at least (unlike other things) | 2016.12 // Dec 2016 | [N5 · L01](/lesson01/#2._は_—_主题助词) | <button type="button" class="gotit" data-g="lesson01#2" data-n="1" aria-pressed="false"></button> |
 | 96 | 受身形 | Vない形 ＋ れる／られる | 被动：被… // passive: be done (by someone) | 2021.12 // Dec 2021 | [N4 · L19](/lesson19/#1._受身形详解（N4深化）) | <button type="button" class="gotit" data-g="lesson19#1" data-n="1" aria-pressed="false"></button> |
+
+## 这份表怎么用||How to Use This List
+
+:::zh
+本站收集到 2013–2025 年间 10 场 JLPT N4 真题（不是每一场都有，场次见下面的说明），逐场统计了语法题，一共考过 **63 个语法**。上面按考过的次数排列，每个都写了接续、意思、考过哪几次，并链接到本站的讲解。其中 **17 个考过 3 次以上**，最值得先看；而且有 **25 个其实是 N5 及以下的语法**——N4 并不只考 N4 语法，N5 的基础不牢，语法题照样丢分。另外还有 **33 个其他考点**（助词用法、接续词、动词变形、副词等），列在上面单独一张表里。
+
+用法建议：先把「考过 3 次以上」的过一遍，点进讲解看例句；再到 [N4 练习题](/n4-practice/) 做题，题目考到的语法如果在真题里出现过，答题后会标出「真题考过几次」。
+:::
+:::en
+We have 10 real JLPT N4 tests from 2013–2025 (not every sitting; the list is in the notes) and went through their grammar items: **63 grammar patterns** came up. They're listed by how often each was tested, with its form, meaning, the sittings it appeared in, and a link to the lesson that teaches it. **17 came up three times or more** — start there. And **25 are N5-or-lower grammar**: N4 doesn't only test N4 patterns, so gaps in N5 cost points too. There are also **33 other test points** (particle uses, conjunctions, conjugation forms, adverbs and the like) in a separate table after them.
+
+How to use it: go through the patterns tested 3+ times first and open their lessons for examples; then drill in [N4 practice](/n4-practice/) — a question on a pattern from this list shows how often the real test asked it.
+:::
+
+## 按课文级别统计||Where These Patterns Are Taught
+
+:::zh
+| 课文级别 | 语法数 |
+|------|------|
+| [N5](/N5/) | 25 |
+| [N4](/N4/) | 21 |
+| [N3](/N3/) | 6 |
+| 本站暂未单独讲 | 11 |
+:::
+:::en
+| Lesson level | Patterns |
+|------|------|
+| [N5](/N5/) | 25 |
+| [N4](/N4/) | 21 |
+| [N3](/N3/) | 6 |
+| Not a lesson of its own yet | 11 |
+:::
 
 ## 说明||Notes
 

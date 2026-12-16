@@ -1,34 +1,13 @@
 # JLPT N5 历年真题语法||JLPT N5 Grammar from Past Tests (2012–2025)
 
 :::zh
-本站收集到 2012–2025 年间 7 场 JLPT N5 真题（不是每一场都有，场次见文末说明），逐场统计了语法题，一共考过 **45 个语法**。下面按考过的次数排列，每个都写了接续、意思、考过哪几次，并链接到本站的讲解。其中 **9 个考过 3 次以上**，最值得先看；另外还有 **12 个其他考点**（助词用法、接续词、动词变形、副词等），列在后面单独一张表里。
-
-用法建议：先把「考过 3 次以上」的过一遍，点进讲解看例句；再到 [N5 练习题](/n5-practice/) 做题，题目考到的语法如果在真题里出现过，答题后会标出「真题考过几次」。
+2012–2025 年 7 场真题考过的 **45 个语法**，考得多的在前。先看考过 3 次以上的 **9 个**。
 :::
 :::en
-We have 7 real JLPT N5 tests from 2012–2025 (not every sitting; the list is in the notes) and went through their grammar items: **45 grammar patterns** came up. They're listed by how often each was tested, with its form, meaning, the sittings it appeared in, and a link to the lesson that teaches it. **9 came up three times or more** — start there. There are also **12 other test points** (particle uses, conjunctions, conjugation forms, adverbs and the like) in a separate table after them.
-
-How to use it: go through the patterns tested 3+ times first and open their lessons for examples; then drill in [N5 practice](/n5-practice/) — a question on a pattern from this list shows how often the real test asked it.
+The **45 grammar patterns** in 7 real tests from 2012–2025, most frequent first. Start with the **9** tested three times or more.
 :::
 
 <div id="gotit-sum"></div>
-
-## 按课文级别统计||Where These Patterns Are Taught
-
-:::zh
-| 课文级别 | 语法数 |
-|------|------|
-| [N5](/N5/) | 33 |
-| [N4](/N4/) | 2 |
-| 本站暂未单独讲 | 10 |
-:::
-:::en
-| Lesson level | Patterns |
-|------|------|
-| [N5](/N5/) | 33 |
-| [N4](/N4/) | 2 |
-| Not a lesson of its own yet | 10 |
-:::
 
 ## 考过 4 次以上（6 个）||Tested 4+ times (6)
 
@@ -118,6 +97,36 @@ These items test no named pattern but a particular use of a particle, which conj
 | 55 | い形容詞の過去否定 | いA（〜い→〜くなかった） | 形容词的过去否定：过去不… // was not … (past negative of i-adjectives) | 2025.12 // Dec 2025 | [N5 · L08](/lesson08/#1._い形容词_完整活用表) | <button type="button" class="gotit" data-g="lesson08#1" data-n="1" aria-pressed="false"></button> |
 | 56 | い形容詞の過去形 | いA（〜い→〜かった） | 形容词的过去式 // past tense of i-adjectives | 2025.7 // Jul 2025 | [N5 · L08](/lesson08/#1._い形容词_完整活用表) | <button type="button" class="gotit" data-g="lesson08#1" data-n="1" aria-pressed="false"></button> |
 | 57 | そして | — | 然后；而且（顺接） // and; and then | 2025.12 // Dec 2025 | — | <button type="button" class="gotit" data-g="x:N5:そして" data-n="1" aria-pressed="false"></button> |
+
+## 这份表怎么用||How to Use This List
+
+:::zh
+本站收集到 2012–2025 年间 7 场 JLPT N5 真题（不是每一场都有，场次见下面的说明），逐场统计了语法题，一共考过 **45 个语法**。上面按考过的次数排列，每个都写了接续、意思、考过哪几次，并链接到本站的讲解。其中 **9 个考过 3 次以上**，最值得先看；另外还有 **12 个其他考点**（助词用法、接续词、动词变形、副词等），列在上面单独一张表里。
+
+用法建议：先把「考过 3 次以上」的过一遍，点进讲解看例句；再到 [N5 练习题](/n5-practice/) 做题，题目考到的语法如果在真题里出现过，答题后会标出「真题考过几次」。
+:::
+:::en
+We have 7 real JLPT N5 tests from 2012–2025 (not every sitting; the list is in the notes) and went through their grammar items: **45 grammar patterns** came up. They're listed by how often each was tested, with its form, meaning, the sittings it appeared in, and a link to the lesson that teaches it. **9 came up three times or more** — start there. There are also **12 other test points** (particle uses, conjunctions, conjugation forms, adverbs and the like) in a separate table after them.
+
+How to use it: go through the patterns tested 3+ times first and open their lessons for examples; then drill in [N5 practice](/n5-practice/) — a question on a pattern from this list shows how often the real test asked it.
+:::
+
+## 按课文级别统计||Where These Patterns Are Taught
+
+:::zh
+| 课文级别 | 语法数 |
+|------|------|
+| [N5](/N5/) | 33 |
+| [N4](/N4/) | 2 |
+| 本站暂未单独讲 | 10 |
+:::
+:::en
+| Lesson level | Patterns |
+|------|------|
+| [N5](/N5/) | 33 |
+| [N4](/N4/) | 2 |
+| Not a lesson of its own yet | 10 |
+:::
 
 ## 说明||Notes
 

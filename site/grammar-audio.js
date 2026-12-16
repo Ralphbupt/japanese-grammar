@@ -222,13 +222,13 @@
     function draw() {
       root.classList.toggle('ga-grouped', on); if (ctl) ctl.classList.toggle('ga-grouped', on);
       its.forEach(function (s, k) { s.hidden = on && Math.floor(k / G) !== grp; });
-      var h = '<button type="button" data-gtog aria-pressed="' + on + '">' + (on ? T2('每组 10 个', '10 at a time') : T2('按课看', 'By lesson')) + '</button>';
+      var h = '', tog = '<button type="button" data-gtog>' + (on ? T2('按课看', 'By lesson') : T2('每组 10 个', '10 at a time')) + '</button>';
       if (on) {
-        h += '<span class="ga-gl">' + T2('组：', 'Group:') + '</span>';
-        for (var k = 0; k < ng; k++) h += '<button type="button" data-g="' + k + '"' + (k === grp ? ' class="on" aria-current="true"' : '') + '>' + (k * G + 1) + '–' + Math.min(its.length, k * G + G) + '</button>';
-        h += '<button type="button" class="ga-gplay" data-gplay>▶ ' + T2('播放本组', 'Play this group') + '</button>' +
-          (grp < ng - 1 ? '<button type="button" data-gnext>' + T2('下一组 →', 'Next group →') + '</button>' : '');
+        h += '<button type="button" data-gstep="-1" aria-label="' + T2('上一组', 'Previous group') + '"' + (grp ? '' : ' disabled') + '>‹</button><select data-gsel aria-label="' + T2('选一组', 'Group') + '">';
+        for (var k = 0; k < ng; k++) h += '<option value="' + k + '"' + (k === grp ? ' selected' : '') + '>' + (k * G + 1) + '–' + Math.min(its.length, k * G + G) + '</option>';
+        h += '</select><button type="button" data-gstep="1" aria-label="' + T2('下一组', 'Next group') + '"' + (grp < ng - 1 ? '' : ' disabled') + '>›</button><button type="button" class="ga-gplay" data-gplay>▶ ' + T2('播放本组', 'Play this group') + '</button>';
       }
+      h += tog;
       gbox.innerHTML = h;
     }
     function turn(g, scroll) {
@@ -236,11 +236,11 @@
       if (scroll) root.scrollIntoView({ block: 'start' });
     }
     window.jpGaShowLine = function (i) { if (on && lineGroup[i] != null && lineGroup[i] !== grp) turn(lineGroup[i], false); };
+    gbox.addEventListener('change', function (e) { if (e.target.matches('[data-gsel]')) { a.pause(); turn(+e.target.value, true); } });
     gbox.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
       if (b.hasAttribute('data-gtog')) { on = !on; ls.set('jp_ga_grp', on ? '1' : '0'); if (on && cur >= 0 && lineGroup[cur] != null) grp = lineGroup[cur]; draw(); return; }
-      if (b.hasAttribute('data-g')) { a.pause(); return turn(+b.getAttribute('data-g'), true); }
-      if (b.hasAttribute('data-gnext')) { a.pause(); turn(grp + 1, true); }
+      if (b.hasAttribute('data-gstep')) { a.pause(); return turn(grp + +b.getAttribute('data-gstep'), true); }
       // play the group once: its first line … its last
       window.jpGaPlay(ranges[grp][0], ranges[grp][1]);
       if (window.gaEvent) window.gaEvent('grammar_audio_group', { page: page, g: grp + 1 });
