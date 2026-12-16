@@ -1958,12 +1958,15 @@ function dsLatestHtml() {
     return `<div class="lang-${code}"><h2>${en ? "Latest on the discussion board" : "讨论区最新"}</h2><ul>${li}</ul><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Ask a question or join in →" : "去讨论区提问、聊聊 →"}</a></div>`;
   };
   const h = part("zh") + part("en");
-  return h ? `<style>.ds-latest{margin:2rem 0 1rem;padding:1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.ds-latest h2{font-size:1.05rem;margin:0 0 .5rem}.ds-latest ul{list-style:none;margin:0 0 .6rem;padding:0}.ds-latest li{padding:.35rem 0;border-bottom:1px solid var(--border)}.ds-latest li:last-child{border-bottom:0}.ds-latest li a{color:var(--text-strong);text-decoration:none}.ds-latest li a:hover{color:var(--link)}.ds-latest small{display:block;color:var(--text-muted);font-size:.82rem}.ds-latest .ds-more{font-size:.92rem}</style><section class="ds-latest">${h}</section>` : "";
+  return h ? `<style>body.quiz-busy .ds-latest{display:none}.ds-latest{margin:2rem 0 1rem;padding:1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.ds-latest h2{font-size:1.05rem;margin:0 0 .5rem}.ds-latest ul{list-style:none;margin:0 0 .6rem;padding:0}.ds-latest li{padding:.35rem 0;border-bottom:1px solid var(--border)}.ds-latest li:last-child{border-bottom:0}.ds-latest li a{color:var(--text-strong);text-decoration:none}.ds-latest li a:hover{color:var(--link)}.ds-latest small{display:block;color:var(--text-muted);font-size:.82rem}.ds-latest .ds-more{font-size:.92rem}</style><section class="ds-latest">${h}</section>` : "";
 }
+// The end of a page that is neither a lesson nor a practice page (level overviews, lists): comments + the board.
+function pageTalk(id) { return `${commentBox(id.toLowerCase(), "general")}<div id="quiz-feedback"></div>${NOTES_SRC ? dsLatestHtml() : ""}`; }
 function writeLangPage(id, lang, html) {
-  if (html.includes(`data-nt="p:${id}"`) && id !== "discuss") {
+  const cid = id.toLowerCase();
+  if (html.includes(`data-nt="p:${cid}"`) && id !== "discuss") {
     const tt = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || id;
-    (COMMENT_PAGES[id] = COMMENT_PAGES[id] || {})[lang.code] = tt.replace(/&amp;/g, "&").split(/ [—|–-] | \| |[:：]/)[0].trim().slice(0, 60);
+    (COMMENT_PAGES[cid] = COMMENT_PAGES[cid] || {})[lang.code] = id === "guides" ? (lang.code === "en" ? "Guides" : "专题") : tt.replace(/&amp;/g, "&").split(/ [—|–-] | \| |[:：]/)[0].trim().slice(0, 60);
   }
   const dir = path.join(__dirname, "dist", lang.dir, id);
   fs.mkdirSync(dir, { recursive: true });
@@ -4819,6 +4822,7 @@ ${sidebarMarkupHtml}
   ${topicsHtml}${topicsHtml ? `
   <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ov-topic],[data-ov-jump]');if(!a||!window.gaEvent)return;if(a.hasAttribute('data-ov-jump'))window.gaEvent('ov_topic_jump',{lv:'${level}'});else window.gaEvent('ov_topic',{lv:'${level}',to:(a.getAttribute('href').match(/lesson\\d+/)||[''])[0]});});</script>` : ""}
   ${tableHtml}
+  ${pageTalk(level)}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -4935,6 +4939,7 @@ ${sidebarMarkupHtml}
   ${levels.map((k) => `<h2 id="${k}">JLPT ${k} <span class="lang-zh">语法（${rows[k].length} 个）</span><span class="lang-en">grammar (${rows[k].length})</span></h2>
   <p><a href="${SITE}${k}/"><span class="lang-zh">${k} 总览</span><span class="lang-en">${k} overview</span></a> · <a href="${SITE}${k}_grammar_list/"><span class="lang-zh">${k} 语法清单（可打勾）</span><span class="lang-en">${k} checklist</span></a>${quizPages(k).length ? ` · <a href="${SITE_PATH}${k.toLowerCase()}-practice/"><span class="lang-zh">${k} 练习题</span><span class="lang-en">${k} practice</span></a>` : ""}${fs.existsSync(path.join(__dirname, "grammar", "guides", `jlpt-${k.toLowerCase()}-key-grammar.md`)) ? ` · <a href="${SITE}jlpt-${k.toLowerCase()}-key-grammar/"><span class="lang-zh">${k} 高频考点</span><span class="lang-en">${k} key grammar</span></a>` : ""}</p>
   ${table(k)}`).join("\n  ")}
+  ${pageTalk("grammar")}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -5050,7 +5055,7 @@ ${sidebarMarkupHtml}
   <h1><span class="lang-zh">专题</span><span class="lang-en">Guides</span></h1>
   <p class="gd-jump">${GUIDE_GROUPS.map((g) => `<a href="#${g.id}">${L2(g.zh, g.en)}</a>`).join("")}</p>
   ${GUIDE_GROUPS.map(groupHtml).join("\n  ")}
-  ${NOTES_SRC ? `<p class="gd-ask"><span class="lang-zh">想问的这里没有？<a href="${SITE}discuss/">去讨论区提问</a></span><span class="lang-en">Can't find your question? <a href="${SITE}discuss/">Ask in the forum</a></span></p>` : ""}
+  ${pageTalk("guides")}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -5612,7 +5617,7 @@ ${sidebarMarkupHtml}
   </nav>
   <header class="quiz-head"><h1>${m.h1}</h1><p>${m.lead}</p><p class="quiz-nav">${m.nav}</p></header>
   ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}></div>`}${m.about || ""}
-  ${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>
+  ${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>${NOTES_SRC && !NO_COMMENTS.has(lv.id) ? dsLatestHtml() : ""}
   ${siteFooterHtml}
 </main>
 ${appAttrs === null ? "" : `<script src="${SITE_PATH}quiz.js?v=${QUIZ_JS_HASH}" defer></script>`}
@@ -7728,6 +7733,8 @@ Each \`/lessonNN/\` page contains:
     // The home page is one bilingual page at /; there is no /zh/ copy of it, but
     // people trim a /zh/… address down to /zh/ and should not land on the 404.
     rules.push("/zh / 302", "/zh/ / 302");
+    // A level overview typed (or linked from its comments, whose ids are lower-case) as /n2/.
+    for (const l of ["5", "4", "3", "2", "1"]) for (const z of ["", "/zh"]) rules.push(`${z}/n${l} ${z}/N${l}/ 301`, `${z}/n${l}/ ${z}/N${l}/ 301`);
     if (rules.length > 2000) throw new Error(`_redirects: ${rules.length} rules, Cloudflare allows 2,000 static ones`);
     fs.writeFileSync(path.join(dist, "_redirects"), rules.join("\n") + "\n", "utf-8");
     // Pages say UTF-8 in the header too: Cloudflare sends a bare "text/html", and
