@@ -1,0 +1,81 @@
+{
+ "id": "ep039",
+ "lv": "N5-N4",
+ "date": "2026-06-30",
+ "title": "明日7月1日、富士山が山開き、今年も全ルートで入山料4000円",
+ "zh": "富士山7月1日开山 所有路线收取4000日元入山费",
+ "en": "Mount Fuji opens July 1 with 4,000 yen fee on all routes",
+ "words": [
+  ["山開き", "やまびらき", "开山（登山季开始）", "opening of a mountain for the climbing season"],
+  ["富士山", "ふじさん", "富士山", "Mount Fuji"],
+  ["高さ", "たかさ", "高度；高", "height"],
+  ["入山料", "にゅうざんりょう", "入山费", "mountain entry fee"],
+  ["登る", "のぼる", "攀登；登（山）", "to climb"],
+  ["山小屋", "やまごや", "山间小屋", "mountain hut; lodge"],
+  ["世界文化遺産", "せかいぶんかいさん", "世界文化遗产", "World Cultural Heritage (site)"],
+  ["守る", "まもる", "遵守；保护", "to follow (rules); to protect"],
+  ["予約", "よやく", "预约；预订", "reservation; booking"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>明日<rt>あした</rt></ruby>、7<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>、<ruby>富士山<rt>ふじさん</rt></ruby>が<ruby>山開<rt>やまびら</rt></ruby>きします。",
+   "zh": "明天，7月1日，富士山开山（登山季开始）。",
+   "en": "Tomorrow, July 1, Mount Fuji opens for the climbing season.",
+   "t": [21.06, 27.26]
+  },
+  {
+   "ja": "<ruby>富士山<rt>ふじさん</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>山<rt>やま</rt></ruby>で、<ruby>高<rt>たか</rt></ruby>さは3776メートルです。",
+   "zh": "富士山是日本最高的山，高度为3776米。",
+   "en": "Mount Fuji is the highest mountain in Japan, with a height of 3,776 meters.",
+   "t": [27.96, 36.67]
+  },
+  {
+   "ja": "<ruby>山梨県側<rt>やまなしけんがわ</rt></ruby>の<ruby>吉田<rt>よしだ</rt></ruby>ルートは、7<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から9<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>まで<ruby>登<rt>のぼ</rt></ruby>ることができます。",
+   "zh": "山梨县一侧的吉田路线，从7月1日到9月10日可以攀登。",
+   "en": "The Yoshida Trail on the Yamanashi Prefecture side can be climbed from July 1 to September 10.",
+   "t": [37.37, 46.15]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、4つのすべてのルートで、<ruby>入山<rt>にゅうざん</rt></ruby><ruby>料<rt>りょう</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "今年，全部4条路线都需要入山费。",
+   "en": "This year, an entry fee is required on all four trails.",
+   "t": [46.85, 53.74]
+  },
+  {
+   "ja": "<ruby>入山<rt>にゅうざん</rt></ruby><ruby>料<rt>りょう</rt></ruby>は、<ruby>一人<rt>ひとり</rt></ruby>4000<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "入山费每人4000日元。",
+   "en": "The entry fee is 4,000 yen per person.",
+   "t": [54.44, 59.02]
+  },
+  {
+   "ja": "<ruby>吉田<rt>よしだ</rt></ruby>ルートでは、<ruby>1日<rt>いちにち</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>れる<ruby>人<rt>ひと</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が4000<ruby>人<rt>にん</rt></ruby>までと<ruby>決<rt>き</rt></ruby>められています。",
+   "zh": "吉田路线规定，每天可攀登的人数最多4000人。",
+   "en": "On the Yoshida Trail, the number of people who can climb in a day is limited to 4,000.",
+   "t": [59.72, 68.08]
+  },
+  {
+   "ja": "また、<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>じ</rt></ruby>から<ruby>朝<rt>あさ</rt></ruby>3<ruby>時<rt>じ</rt></ruby>までは、<ruby>山小屋<rt>やまごや</rt></ruby>に<ruby>泊<rt>と</rt></ruby>まる<ruby>人<rt>ひと</rt></ruby>のほかは<ruby>登<rt>のぼ</rt></ruby>れません。",
+   "zh": "另外，从下午2点到凌晨3点，除了住山间小屋的人以外不能攀登。",
+   "en": "Also, from 2 p.m. to 3 a.m., no one can climb except people staying at mountain huts.",
+   "t": [68.78, 77.18]
+  },
+  {
+   "ja": "<ruby>富士山<rt>ふじさん</rt></ruby>は、2013<ruby>年<rt>ねん</rt></ruby>に<ruby>世界<rt>せかい</rt></ruby><ruby>文化<rt>ぶんか</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>になりました。",
+   "zh": "富士山在2013年成为世界文化遗产。",
+   "en": "Mount Fuji became a World Cultural Heritage site in 2013.",
+   "t": [77.88, 84.43]
+  },
+  {
+   "ja": "<ruby>山梨県<rt>やまなしけん</rt></ruby>は、ホームページで<ruby>通行<rt>つうこう</rt></ruby>の<ruby>予約<rt>よやく</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けています。",
+   "zh": "山梨县正在网站上受理通行预约。",
+   "en": "Yamanashi Prefecture is accepting trail reservations on its website.",
+   "t": [85.13, 91.97]
+  },
+  {
+   "ja": "<ruby>山梨県<rt>やまなしけん</rt></ruby>は、ルールを<ruby>守<rt>まも</rt></ruby>って、<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>ってほしいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "山梨县表示，希望大家遵守规则、安全地攀登。",
+   "en": "Yamanashi Prefecture says it wants people to follow the rules and climb safely.",
+   "t": [92.67, 100.35]
+  }
+ ]
+}

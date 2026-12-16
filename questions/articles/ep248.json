@@ -1,0 +1,111 @@
+{
+ "id": "ep248",
+ "lv": "N4-N3",
+ "date": "2026-10-27",
+ "title": "「あしたのジョー」の漫画家、ちばてつやさん死去",
+ "zh": "《明日之丈》漫画家千叶彻弥去世",
+ "en": "Tetsuya Chiba, manga artist of Ashita no Joe, dies",
+ "words": [
+  ["知られる", "しられる", "以……闻名，被人知道", "to be known (for)"],
+  ["亡くなる", "なくなる", "去世", "to pass away"],
+  ["87歳", "はちじゅうななさい", "87岁", "87 years old"],
+  ["病院", "びょういん", "医院", "hospital"],
+  ["過ごす", "すごす", "度过", "to spend (time)"],
+  ["戦争", "せんそう", "战争", "war"],
+  ["漫画家", "まんがか", "漫画家", "manga artist"],
+  ["かき始める", "かきはじめる", "开始画", "to start drawing"],
+  ["大人気", "だいにんき", "非常受欢迎", "hugely popular"],
+  ["お葬式", "おそうしき", "葬礼", "funeral"],
+  ["相撲", "すもう", "相扑", "sumo wrestling"],
+  ["務める", "つとめる", "担任", "to serve (in a role)"],
+  ["教える", "おしえる", "教", "to teach"],
+  ["文化勲章", "ぶんかくんしょう", "文化勋章", "Order of Culture"],
+  ["続ける", "つづける", "继续", "to continue"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>漫画<rt>まんが</rt></ruby>「あしたのジョー」で<ruby>知<rt>し</rt></ruby>られる、<ruby>漫画家<rt>まんがか</rt></ruby>のちばてつやさんが<ruby>亡<rt>な</rt></ruby>くなりました。",
+   "zh": "以漫画《明日之丈》闻名的漫画家千叶彻弥去世了。",
+   "en": "Manga artist Tetsuya Chiba, known for the manga \"Ashita no Joe,\" has died.",
+   "t": [17.78, 25.7]
+  },
+  {
+   "ja": "87<ruby>歳<rt>さい</rt></ruby>でした。",
+   "zh": "享年87岁。",
+   "en": "He was 87 years old.",
+   "t": [26.4, 29.73]
+  },
+  {
+   "ja": "ちばさんは、10<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>に、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>病院<rt>びょういん</rt></ruby>で<ruby>亡<rt>な</rt></ruby>くなりました。",
+   "zh": "千叶先生于10月22日在东京的医院去世。",
+   "en": "Chiba died on October 22 at a hospital in Tokyo.",
+   "t": [30.43, 38.52]
+  },
+  {
+   "ja": "ちばさんは1939<ruby>年<rt>ねん</rt></ruby>に<ruby>東京<rt>とうきょう</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれ、<ruby>子<rt>こ</rt></ruby>どものころを<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>東北<rt>とうほく</rt></ruby><ruby>部<rt>ぶ</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごしました。",
+   "zh": "千叶先生1939年出生于东京，童年是在中国东北度过的。",
+   "en": "Chiba was born in Tokyo in 1939 and spent his childhood in northeastern China.",
+   "t": [39.22, 49.85]
+  },
+  {
+   "ja": "<ruby>戦争<rt>せんそう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わった<ruby>次<rt>つぎ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>、1946<ruby>年<rt>ねん</rt></ruby>に、<ruby>日本<rt>にほん</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ってきました。",
+   "zh": "战争结束后的第二年，也就是1946年，他回到了日本。",
+   "en": "He returned to Japan in 1946, the year after the war ended.",
+   "t": [50.55, 59.91]
+  },
+  {
+   "ja": "17<ruby>歳<rt>さい</rt></ruby>のときに、<ruby>漫画家<rt>まんがか</rt></ruby>としてデビューしました。",
+   "zh": "17岁时，他作为漫画家出道。",
+   "en": "He debuted as a manga artist at the age of 17.",
+   "t": [60.61, 66.59]
+  },
+  {
+   "ja": "1968<ruby>年<rt>ねん</rt></ruby>から、ボクシングの<ruby>漫画<rt>まんが</rt></ruby>「あしたのジョー」をかき<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "从1968年起，他开始画拳击漫画《明日之丈》。",
+   "en": "In 1968, he began drawing the boxing manga \"Ashita no Joe.\"",
+   "t": [67.29, 76.29]
+  },
+  {
+   "ja": "この<ruby>漫画<rt>まんが</rt></ruby>はアニメにもなって、<ruby>大人気<rt>だいにんき</rt></ruby>になりました。",
+   "zh": "这部漫画还被改编成动画，大受欢迎。",
+   "en": "This manga was also made into an anime and became hugely popular.",
+   "t": [76.99, 83.2]
+  },
+  {
+   "ja": "<ruby>物語<rt>ものがたり</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、ライバルの<ruby>力石<rt>りきいし</rt></ruby><ruby>徹<rt>とおる</rt></ruby>が<ruby>死<rt>し</rt></ruby>んだとき、<ruby>本当<rt>ほんとう</rt></ruby>にお<ruby>葬式<rt>そうしき</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "故事中对手力石彻死去时，现实中真的为他举办了葬礼。",
+   "en": "When the rival Toru Rikiishi died in the story, a real funeral was held.",
+   "t": [83.9, 93.77]
+  },
+  {
+   "ja": "ちばさんは、<ruby>相撲<rt>すもう</rt></ruby>やゴルフ、<ruby>剣道<rt>けんどう</rt></ruby>など、ほかのスポーツの<ruby>漫画<rt>まんが</rt></ruby>もたくさんかきました。",
+   "zh": "千叶先生还画了很多相扑、高尔夫、剑道等其他运动的漫画。",
+   "en": "Chiba also drew many manga about other sports, such as sumo, golf, and kendo.",
+   "t": [94.47, 104.36]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby><ruby>漫画家<rt>まんがか</rt></ruby><ruby>協会<rt>きょうかい</rt></ruby>の<ruby>会長<rt>かいちょう</rt></ruby>も<ruby>務<rt>つと</rt></ruby>めました。",
+   "zh": "他还担任过日本漫画家协会的会长。",
+   "en": "He also served as chairman of the Japan Cartoonists Association.",
+   "t": [105.06, 110.41]
+  },
+  {
+   "ja": "<ruby>大学<rt>だいがく</rt></ruby>で、<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>たちに<ruby>漫画<rt>まんが</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えることもしました。",
+   "zh": "他也曾在大学里教年轻人画漫画。",
+   "en": "He also taught manga to young people at a university.",
+   "t": [111.11, 117.61]
+  },
+  {
+   "ja": "2024<ruby>年<rt>ねん</rt></ruby>には、<ruby>漫画家<rt>まんがか</rt></ruby>として<ruby>初<rt>はじ</rt></ruby>めて、<ruby>文化勲章<rt>ぶんかくんしょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けました。",
+   "zh": "2024年，他成为第一位获得文化勋章的漫画家。",
+   "en": "In 2024, he became the first manga artist to receive the Order of Culture.",
+   "t": [118.31, 126.76]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>まで、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>毎日<rt>まいにち</rt></ruby>をかいたエッセー<ruby>漫画<rt>まんが</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けていました。",
+   "zh": "直到最近，他还一直在画描写自己日常生活的随笔漫画。",
+   "en": "Until recently, he had continued an essay manga drawing his own daily life.",
+   "t": [127.46, 134.97]
+  }
+ ]
+}

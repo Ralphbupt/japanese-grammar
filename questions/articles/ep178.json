@@ -1,0 +1,106 @@
+{
+ "id": "ep178",
+ "lv": "N4-N3",
+ "date": "2026-09-22",
+ "title": "バスケの新リーグ「Bプレミア」が開幕",
+ "zh": "日本篮球新联赛“B Premier”开幕",
+ "en": "New basketball league B Premier tips off",
+ "words": [
+  ["開幕", "かいまく", "开幕", "opening (of a season)"],
+  ["開幕戦", "かいまくせん", "揭幕战", "opening game"],
+  ["対戦", "たいせん", "对战", "to play against; matchup"],
+  ["組み合わせ", "くみあわせ", "组合；对阵", "combination; matchup"],
+  ["記念", "きねん", "纪念", "commemoration"],
+  ["成績", "せいせき", "成绩", "results; record"],
+  ["昇格", "しょうかく", "升级", "promotion (to a higher division)"],
+  ["降格", "こうかく", "降级", "relegation (to a lower division)"],
+  ["廃止", "はいし", "废除", "abolition"],
+  ["観客", "かんきゃく", "观众", "spectators; audience"],
+  ["経営", "けいえい", "经营", "management; business"],
+  ["基準", "きじゅん", "标准；基准", "standard; criterion"],
+  ["審査", "しんさ", "审查", "screening; examination"],
+  ["投資", "とうし", "投资", "investment"],
+  ["建設", "けんせつ", "建设", "construction"],
+  ["踏み出す", "ふみだす", "迈出（第一步）", "to step forward"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>男子<rt>だんし</rt></ruby>バスケットボールの<ruby>新<rt>あたら</rt></ruby>しいトップリーグ「Bプレミア」が、<ruby>今日<rt>きょう</rt></ruby>、<ruby>開幕<rt>かいまく</rt></ruby>しました。",
+   "zh": "日本男子篮球的新顶级联赛\"B超级联赛\"今天开幕了。",
+   "en": "B.League Premier, Japan's new top men's basketball league, opened today.",
+   "t": [22.62, 32.51]
+  },
+  {
+   "ja": "<ruby>開幕戦<rt>かいまくせん</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>会場<rt>かいじょう</rt></ruby>「トヨタアリーナ<ruby>東京<rt>とうきょう</rt></ruby>」で<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "揭幕战在东京的新场馆“丰田竞技场东京”举行。",
+   "en": "The opening game was held at Toyota Arena Tokyo, a new venue in Tokyo.",
+   "t": [33.21, 42.6]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>は、アルバルク<ruby>東京<rt>とうきょう</rt></ruby>と<ruby>琉球<rt>りゅうきゅう</rt></ruby>ゴールデンキングスが<ruby>対戦<rt>たいせん</rt></ruby>しました。",
+   "zh": "比赛由阿尔瓦克东京对阵琉球黄金国王。",
+   "en": "The game was played between Alvark Tokyo and the Ryukyu Golden Kings.",
+   "t": [43.3, 51.26]
+  },
+  {
+   "ja": "この2チームは、ちょうど10<ruby>年前<rt>ねんまえ</rt></ruby>のBリーグの<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>と、<ruby>同<rt>おな</rt></ruby>じ<ruby>組<rt>く</rt></ruby>み<ruby>合<rt>あ</rt></ruby>わせです。",
+   "zh": "这两支球队与整整10年前B联赛的首场比赛是相同的对阵组合。",
+   "en": "These two teams are the same matchup as the very first B.League game exactly 10 years ago.",
+   "t": [51.96, 61.37]
+  },
+  {
+   "ja": "<ruby>記念<rt>きねん</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は、アルバルク<ruby>東京<rt>とうきょう</rt></ruby>が84<ruby>対<rt>たい</rt></ruby>73で<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "在这场纪念性的比赛中，东京阿尔瓦克队以84比73获胜。",
+   "en": "Alvark Tokyo won the commemorative game 84 to 73.",
+   "t": [62.07, 70.45]
+  },
+  {
+   "ja": "Bプレミアは、これまでのB1リーグに<ruby>代<rt>か</rt></ruby>わる、<ruby>日本<rt>にほん</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しいトップリーグです。",
+   "zh": "B Premier是取代以往B1联赛的日本新顶级联赛。",
+   "en": "B.League Premier is Japan's new top league, replacing the previous B1 League.",
+   "t": [71.15, 80.29]
+  },
+  {
+   "ja": "<ruby>初<rt>はじ</rt></ruby>めてのシーズンには、<ruby>全国<rt>ぜんこく</rt></ruby>から26のクラブが<ruby>参加<rt>さんか</rt></ruby>します。",
+   "zh": "首个赛季将有来自全国的26家俱乐部参加。",
+   "en": "In its first season, 26 clubs from across the country will take part.",
+   "t": [80.99, 88.65]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいリーグでは、<ruby>試合<rt>しあい</rt></ruby>の<ruby>成績<rt>せいせき</rt></ruby>による<ruby>昇格<rt>しょうかく</rt></ruby>や<ruby>降格<rt>こうかく</rt></ruby>が<ruby>廃止<rt>はいし</rt></ruby>されました。",
+   "zh": "在新联赛中，基于比赛成绩的升降级制度被废除了。",
+   "en": "In the new league, promotion and relegation based on game results have been abolished.",
+   "t": [89.35, 97.84]
+  },
+  {
+   "ja": "その<ruby>代<rt>か</rt></ruby>わり、クラブは<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げや<ruby>観客数<rt>かんきゃくすう</rt></ruby>、アリーナなどの<ruby>経営<rt>けいえい</rt></ruby>の<ruby>基準<rt>きじゅん</rt></ruby>で<ruby>審査<rt>しんさ</rt></ruby>されます。",
+   "zh": "作为替代，俱乐部将根据营业额、观众人数、场馆等经营标准接受审查。",
+   "en": "Instead, clubs will be assessed on business standards such as revenue, attendance and arenas.",
+   "t": [98.54, 108.65]
+  },
+  {
+   "ja": "<ruby>基準<rt>きじゅん</rt></ruby>は、<ruby>平均<rt>へいきん</rt></ruby>4000<ruby>人<rt>にん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>観客<rt>かんきゃく</rt></ruby>や、12<ruby>億円<rt>おくえん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げなどです。",
+   "zh": "标准包括平均观众4000人以上、营业额12亿日元以上等。",
+   "en": "The standards include an average attendance of 4,000 or more and revenue of 1.2 billion yen or more.",
+   "t": [109.35, 118.9]
+  },
+  {
+   "ja": "<ruby>降格<rt>こうかく</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>がなくなるため、クラブは<ruby>長期的<rt>ちょうきてき</rt></ruby>な<ruby>投資<rt>とうし</rt></ruby>がしやすくなります。",
+   "zh": "因为不再担心降级，俱乐部更容易进行长期投资。",
+   "en": "Because there is no longer any worry about relegation, it will be easier for clubs to make long-term investments.",
+   "t": [119.6, 128.26]
+  },
+  {
+   "ja": "<ruby>各地<rt>かくち</rt></ruby>では、バスケットボール<ruby>用<rt>よう</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しいアリーナの<ruby>建設<rt>けんせつ</rt></ruby>も<ruby>進<rt>すす</rt></ruby>んでいます。",
+   "zh": "各地也在推进篮球专用新场馆的建设。",
+   "en": "Construction of new basketball arenas is also under way in various places.",
+   "t": [128.96, 137.29]
+  },
+  {
+   "ja": "リーグは「<ruby>世界<rt>せかい</rt></ruby>のトップリーグ」を<ruby>目指<rt>めざ</rt></ruby>して、<ruby>新<rt>あたら</rt></ruby>しい<ruby>一歩<rt>いっぽ</rt></ruby>を<ruby>踏<rt>ふ</rt></ruby>み<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "联赛以\"世界顶级联赛\"为目标，迈出了新的一步。",
+   "en": "The league has taken a new step forward, aiming to become one of the world's top leagues.",
+   "t": [137.99, 146.34]
+  }
+ ]
+}

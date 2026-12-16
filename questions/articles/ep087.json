@@ -1,0 +1,77 @@
+{
+ "id": "ep087",
+ "lv": "N5-N4",
+ "date": "2026-07-25",
+ "title": "日本三大祭りの一つ「天神祭」が大阪で開催",
+ "zh": "日本三大祭之一“天神祭”在大阪举行",
+ "en": "Osaka holds Tenjin Festival, one of Japan's 3 great festivals",
+ "words": [
+  ["お祭り", "おまつり", "节日；祭典", "festival"],
+  ["にぎやか", "にぎやか", "热闹", "lively; bustling"],
+  ["神社", "じんじゃ", "神社", "shrine"],
+  ["歴史", "れきし", "历史", "history"],
+  ["神様", "かみさま", "神；神明", "god"],
+  ["学者", "がくしゃ", "学者", "scholar"],
+  ["進む", "すすむ", "前进；行进", "to move forward; to advance"],
+  ["花火", "はなび", "烟花", "fireworks"],
+  ["いつも", "いつも", "平时；总是", "always; usual"],
+  ["屋台", "やたい", "小吃摊；路边摊", "food stall"],
+  ["並ぶ", "ならぶ", "排列；排队", "to line up"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>大阪<rt>おおさか</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby><ruby>三大<rt>さんだい</rt></ruby><ruby>祭<rt>まつ</rt></ruby>りの<ruby>一<rt>ひと</rt></ruby>つ「<ruby>天神<rt>てんじん</rt></ruby><ruby>祭<rt>まつり</rt></ruby>」が<ruby>始<rt>はじ</rt></ruby>まりました。<ruby>今日<rt>きょう</rt></ruby>、7<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby>にぎやかな<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "日本三大祭典之一的「天神祭」在大阪开始了。今天7月25日是最热闹的一天。",
+   "en": "In Osaka, the \"Tenjin Festival,\" one of Japan's three great festivals, has begun. Today, July 25th, is the liveliest day.",
+   "t": [24.3, 38.99]
+  },
+  {
+   "ja": "<ruby>天神<rt>てんじん</rt></ruby><ruby>祭<rt>まつり</rt></ruby>は、<ruby>大阪<rt>おおさか</rt></ruby><ruby>天満宮<rt>てんまんぐう</rt></ruby>という<ruby>神社<rt>じんじゃ</rt></ruby>のお<ruby>祭<rt>まつ</rt></ruby>りです。<ruby>約<rt>やく</rt></ruby>1000<ruby>年<rt>ねん</rt></ruby>の<ruby>長<rt>なが</rt></ruby>い<ruby>歴史<rt>れきし</rt></ruby>があります。",
+   "zh": "天神祭是名为大阪天满宫的神社的祭典。它有大约1000年的悠久历史。",
+   "en": "The Tenjin Festival is the festival of a shrine called Osaka Tenmangu. It has a long history of about 1,000 years.",
+   "t": [39.69, 51.07]
+  },
+  {
+   "ja": "<ruby>天神<rt>てんじん</rt></ruby><ruby>祭<rt>まつり</rt></ruby>の<ruby>神様<rt>かみさま</rt></ruby>は、<ruby>菅原<rt>すがわら</rt></ruby><ruby>道真<rt>みちざね</rt></ruby>という<ruby>昔<rt>むかし</rt></ruby>の<ruby>学者<rt>がくしゃ</rt></ruby>です。<ruby>勉強<rt>べんきょう</rt></ruby>の<ruby>神様<rt>かみさま</rt></ruby>として<ruby>有名<rt>ゆうめい</rt></ruby>です。",
+   "zh": "天神祭供奉的神明是古代学者菅原道真。他作为学问之神而闻名。",
+   "en": "The god of the Tenjin Festival is Sugawara no Michizane, a scholar from long ago. He is famous as the god of learning.",
+   "t": [51.77, 63.96]
+  },
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>は、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>昔<rt>むかし</rt></ruby>の<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>て<ruby>町<rt>まち</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>く「<ruby>陸<rt>りく</rt></ruby><ruby>渡御<rt>とぎょ</rt></ruby>」があります。",
+   "zh": "今天下午有「陆渡御」游行，许多人穿着古装在街上行进。",
+   "en": "This afternoon, there is the \"land procession,\" in which many people walk through the town wearing old-fashioned clothes.",
+   "t": [64.66, 73.66]
+  },
+  {
+   "ja": "<ruby>夕方<rt>ゆうがた</rt></ruby>からは「<ruby>船渡御<rt>ふなとぎょ</rt></ruby>」です。<ruby>約<rt>やく</rt></ruby>100<ruby>隻<rt>せき</rt></ruby>の<ruby>船<rt>ふね</rt></ruby>が、<ruby>大川<rt>おおかわ</rt></ruby>という<ruby>川<rt>かわ</rt></ruby>をゆっくり<ruby>進<rt>すす</rt></ruby>みます。",
+   "zh": "傍晚开始是「船渡御」。约100艘船在名为大川的河上缓缓前进。",
+   "en": "From the evening, there is the \"boat procession.\" About 100 boats slowly move along a river called the Okawa.",
+   "t": [74.36, 85.76]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>7<ruby>時<rt>じ</rt></ruby>30<ruby>分<rt>ふん</rt></ruby>ごろからは、<ruby>約<rt>やく</rt></ruby>3000<ruby>発<rt>はつ</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がります。<ruby>梅<rt>うめ</rt></ruby>の<ruby>花<rt>はな</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby>が<ruby>有名<rt>ゆうめい</rt></ruby>です。",
+   "zh": "晚上7点30分左右开始，约3000发烟花升空。梅花形状的烟花很有名。",
+   "en": "From around 7:30 p.m., about 3,000 fireworks will go up. Fireworks in the shape of plum blossoms are famous.",
+   "t": [86.46, 99.08]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>なので、<ruby>約<rt>やく</rt></ruby>130<ruby>万人<rt>まんにん</rt></ruby>が<ruby>来<rt>く</rt></ruby>ると<ruby>言<rt>い</rt></ruby>われています。いつもの<ruby>年<rt>とし</rt></ruby>より<ruby>多<rt>おお</rt></ruby>いです。",
+   "zh": "因为今年正逢星期六，据说约有130万人前来，比平常年份更多。",
+   "en": "This year it falls on a Saturday, so about 1.3 million people are said to be coming. That is more than in a usual year.",
+   "t": [99.78, 110.97]
+  },
+  {
+   "ja": "<ruby>神社<rt>じんじゃ</rt></ruby>のまわりには、たこ<ruby>焼<rt>や</rt></ruby>きやかき<ruby>氷<rt>こおり</rt></ruby>などの<ruby>屋台<rt>やたい</rt></ruby>がたくさん<ruby>並<rt>なら</rt></ruby>びます。",
+   "zh": "神社周围排列着许多小吃摊，卖章鱼烧、刨冰等。",
+   "en": "Many food stalls selling takoyaki, shaved ice, and more line up around the shrine.",
+   "t": [111.67, 119.59]
+  },
+  {
+   "ja": "<ruby>川<rt>かわ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>の<ruby>船<rt>ふね</rt></ruby>の<ruby>明<rt>あ</rt></ruby>かりと、<ruby>夜空<rt>よぞら</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby>。<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>の<ruby>一番<rt>いちばん</rt></ruby><ruby>熱<rt>あつ</rt></ruby>い<ruby>夜<rt>よる</rt></ruby>になります。",
+   "zh": "河上船只的灯光与夜空中的烟花。这将是大阪夏天最热烈的一夜。",
+   "en": "The lights of the boats on the river and the fireworks in the night sky. It will be the hottest night of Osaka's summer.",
+   "t": [120.29, 130.87]
+  }
+ ]
+}

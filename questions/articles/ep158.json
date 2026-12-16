@@ -1,0 +1,120 @@
+{
+ "id": "ep158",
+ "lv": "N4-N3",
+ "date": "2026-09-12",
+ "title": "睡眠研究の柳沢正史さんに米ラスカー賞",
+ "zh": "睡眠研究者柳泽正史获美国拉斯克奖",
+ "en": "Sleep researcher Masashi Yanagisawa wins Lasker Award",
+ "words": [
+  ["権威", "けんい", "权威", "authority; prestige"],
+  ["医学", "いがく", "医学", "medicine (the field of study)"],
+  ["教授", "きょうじゅ", "教授", "professor"],
+  ["財団", "ざいだん", "财团，基金会", "foundation (organization)"],
+  ["受賞者", "じゅしょうしゃ", "获奖者", "prize winner"],
+  ["睡眠", "すいみん", "睡眠", "sleep"],
+  ["目覚め", "めざめ", "睡醒，觉醒", "waking; awakening"],
+  ["物質", "ぶっしつ", "物质", "substance"],
+  ["発見", "はっけん", "发现", "discovery"],
+  ["報告", "ほうこく", "报告", "report"],
+  ["保つ", "たもつ", "保持", "to keep; to maintain"],
+  ["状態", "じょうたい", "状态", "state; condition"],
+  ["突然", "とつぜん", "突然", "suddenly"],
+  ["日中", "にっちゅう", "白天", "during the day; daytime"],
+  ["開発", "かいはつ", "开发", "development"],
+  ["抑える", "おさえる", "抑制", "to suppress; to hold down"],
+  ["不眠症", "ふみんしょう", "失眠症", "insomnia"],
+  ["治療薬", "ちりょうやく", "治疗药物", "therapeutic drug; medicine for treatment"],
+  ["患者", "かんじゃ", "患者，病人", "patient"],
+  ["承認", "しょうにん", "批准，认可", "approval"],
+  ["共同", "きょうどう", "共同", "joint; shared"],
+  ["基礎研究", "きそけんきゅう", "基础研究", "basic research"],
+  ["授賞式", "じゅしょうしき", "颁奖典礼", "award ceremony"],
+  ["期待", "きたい", "期待", "expectation; hope"]
+ ],
+ "s": [
+  {
+   "ja": "アメリカで<ruby>最<rt>もっと</rt></ruby>も<ruby>権威<rt>けんい</rt></ruby>のある<ruby>医学<rt>いがく</rt></ruby>の<ruby>賞<rt>しょう</rt></ruby>「ラスカー<ruby>賞<rt>しょう</rt></ruby>」に、<ruby>筑波大学<rt>つくばだいがく</rt></ruby>の<ruby>柳沢<rt>やなぎさわ</rt></ruby><ruby>正史<rt>まさし</rt></ruby><ruby>教授<rt>きょうじゅ</rt></ruby>が<ruby>選<rt>えら</rt></ruby>ばれました。",
+   "zh": "筑波大学的柳泽正史教授被选为美国最具权威的医学奖“拉斯克奖”的获奖者。",
+   "en": "Professor Masashi Yanagisawa of the University of Tsukuba has been selected for the \"Lasker Award,\" America's most prestigious medical award.",
+   "t": [18.95, 30.23]
+  },
+  {
+   "ja": "アメリカのラスカー<ruby>財団<rt>ざいだん</rt></ruby>が、<ruby>9日<rt>ここのか</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "美国的拉斯克基金会于9日宣布了这一消息。",
+   "en": "The Lasker Foundation in the United States announced this on the 9th.",
+   "t": [30.93, 37.22]
+  },
+  {
+   "ja": "ラスカー<ruby>賞<rt>しょう</rt></ruby>は「アメリカのノーベル<ruby>賞<rt>しょう</rt></ruby>」とも<ruby>呼<rt>よ</rt></ruby>ばれ、<ruby>受賞者<rt>じゅしょうしゃ</rt></ruby>の<ruby>多<rt>おお</rt></ruby>くが、その<ruby>後<rt>ご</rt></ruby>ノーベル<ruby>賞<rt>しょう</rt></ruby>も<ruby>受賞<rt>じゅしょう</rt></ruby>しています。",
+   "zh": "拉斯克奖也被称为“美国的诺贝尔奖”，许多获奖者后来也获得了诺贝尔奖。",
+   "en": "The Lasker Award is also called \"America's Nobel Prize,\" and many of its winners have later won the Nobel Prize as well.",
+   "t": [37.92, 49.61]
+  },
+  {
+   "ja": "<ruby>柳沢<rt>やなぎさわ</rt></ruby><ruby>教授<rt>きょうじゅ</rt></ruby>は66<ruby>歳<rt>さい</rt></ruby>。<ruby>筑波大学<rt>つくばだいがく</rt></ruby>で、<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>睡眠<rt>すいみん</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けてきました。",
+   "zh": "柳泽教授66岁，长期在筑波大学从事睡眠研究。",
+   "en": "Professor Yanagisawa is 66. He has long continued his research on sleep at the University of Tsukuba.",
+   "t": [50.31, 62.6]
+  },
+  {
+   "ja": "<ruby>受賞<rt>じゅしょう</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>脳<rt>のう</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>眠<rt>ねむ</rt></ruby>りと<ruby>目覚<rt>めざ</rt></ruby>めをコントロールする<ruby>物質<rt>ぶっしつ</rt></ruby>「オレキシン」を<ruby>発見<rt>はっけん</rt></ruby>したことです。",
+   "zh": "获奖理由是发现了在大脑中控制睡眠与觉醒的物质“食欲素（Orexin）”。",
+   "en": "The award recognizes his discovery of \"orexin,\" a substance in the brain that controls sleep and wakefulness.",
+   "t": [63.3, 74.31]
+  },
+  {
+   "ja": "<ruby>柳沢<rt>やなぎさわ</rt></ruby><ruby>教授<rt>きょうじゅ</rt></ruby>は1998<ruby>年<rt>ねん</rt></ruby>に、オレキシンが<ruby>脳<rt>のう</rt></ruby>を<ruby>目覚<rt>めざ</rt></ruby>めた<ruby>状態<rt>じょうたい</rt></ruby>に<ruby>保<rt>たも</rt></ruby>つ<ruby>働<rt>はたら</rt></ruby>きをすることを、<ruby>世界<rt>せかい</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めて<ruby>報告<rt>ほうこく</rt></ruby>しました。",
+   "zh": "柳泽教授于1998年在世界上首次报告：食欲素具有让大脑保持清醒状态的功能。",
+   "en": "In 1998, Professor Yanagisawa was the first in the world to report that orexin works to keep the brain in a waking state.",
+   "t": [75.01, 89.8]
+  },
+  {
+   "ja": "さらに、オレキシンが<ruby>足<rt>た</rt></ruby>りなくなると、<ruby>日中<rt>にっちゅう</rt></ruby>に<ruby>突然<rt>とつぜん</rt></ruby><ruby>眠<rt>ねむ</rt></ruby>ってしまう<ruby>病気<rt>びょうき</rt></ruby>「ナルコレプシー」が<ruby>起<rt>お</rt></ruby>きることも<ruby>分<rt>わ</rt></ruby>かりました。",
+   "zh": "此外还发现，当食欲素不足时，会引发白天突然入睡的疾病“发作性睡病”。",
+   "en": "Furthermore, it was found that a lack of orexin causes \"narcolepsy,\" a disease in which people suddenly fall asleep during the day.",
+   "t": [90.5, 102.98]
+  },
+  {
+   "ja": "この<ruby>発見<rt>はっけん</rt></ruby>は、<ruby>新<rt>あたら</rt></ruby>しい<ruby>薬<rt>くすり</rt></ruby>の<ruby>開発<rt>かいはつ</rt></ruby>にもつながりました。",
+   "zh": "这一发现也促成了新药的开发。",
+   "en": "This discovery also led to the development of new drugs.",
+   "t": [103.68, 110.47]
+  },
+  {
+   "ja": "オレキシンの<ruby>働<rt>はたら</rt></ruby>きを<ruby>抑<rt>おさ</rt></ruby>える<ruby>薬<rt>くすり</rt></ruby>は、<ruby>不眠症<rt>ふみんしょう</rt></ruby>の<ruby>治療薬<rt>ちりょうやく</rt></ruby>として、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>使<rt>つか</rt></ruby>われています。",
+   "zh": "抑制食欲素作用的药物，作为失眠症的治疗药，正在全世界使用。",
+   "en": "Drugs that suppress the action of orexin are used around the world to treat insomnia.",
+   "t": [111.17, 121.68]
+  },
+  {
+   "ja": "また、ことしは、ナルコレプシーの<ruby>患者<rt>かんじゃ</rt></ruby>のための<ruby>新<rt>あたら</rt></ruby>しい<ruby>薬<rt>くすり</rt></ruby>も<ruby>承認<rt>しょうにん</rt></ruby>されました。",
+   "zh": "另外，今年还批准了一种用于发作性睡病患者的新药。",
+   "en": "Also, this year, a new drug for patients with narcolepsy was approved.",
+   "t": [122.38, 131.76]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、アメリカ・スタンフォード<ruby>大学<rt>だいがく</rt></ruby>のエマニュエル・ミニョー<ruby>教授<rt>きょうじゅ</rt></ruby>との<ruby>共同受賞<rt>きょうどうじゅしょう</rt></ruby>です。",
+   "zh": "此次是与美国斯坦福大学的伊曼纽尔·米格诺教授共同获奖。",
+   "en": "This time, he shares the award with Professor Emmanuel Mignot of Stanford University in the United States.",
+   "t": [132.46, 142.42]
+  },
+  {
+   "ja": "<ruby>柳沢<rt>やなぎさわ</rt></ruby><ruby>教授<rt>きょうじゅ</rt></ruby>は「<ruby>睡眠<rt>すいみん</rt></ruby>の<ruby>基礎研究<rt>きそけんきゅう</rt></ruby>が<ruby>日<rt>ひ</rt></ruby>の<ruby>目<rt>め</rt></ruby>を<ruby>見<rt>み</rt></ruby>る<ruby>時代<rt>じだい</rt></ruby>になった」と<ruby>喜<rt>よろこ</rt></ruby>びを<ruby>語<rt>かた</rt></ruby>りました。",
+   "zh": "柳泽教授高兴地表示：“睡眠基础研究终于迎来了受到关注的时代。”",
+   "en": "Professor Yanagisawa expressed his joy, saying, \"The era has come when basic research on sleep sees the light of day.\"",
+   "t": [143.12, 153.54]
+  },
+  {
+   "ja": "<ruby>授賞式<rt>じゅしょうしき</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby>17<ruby>日<rt>にち</rt></ruby>にニューヨークで<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "颁奖典礼将于9月17日在纽约举行。",
+   "en": "The award ceremony will be held in New York on September 17th.",
+   "t": [154.24, 161.15]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>次<rt>つぎ</rt></ruby>のノーベル<ruby>賞<rt>しょう</rt></ruby>の<ruby>受賞<rt>じゅしょう</rt></ruby>にも<ruby>期待<rt>きたい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっています。",
+   "zh": "在日本，人们对下一个诺贝尔奖的期待也在不断升温。",
+   "en": "In Japan, hopes are also rising for a future Nobel Prize.",
+   "t": [161.85, 169.44]
+  }
+ ]
+}

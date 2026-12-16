@@ -1,0 +1,77 @@
+{
+ "id": "ep021",
+ "lv": "N4-N3",
+ "date": "2026-06-12",
+ "title": "イランへの攻撃中止で、株価が大きく上がる",
+ "zh": "对伊朗攻击取消 日本股市大涨",
+ "en": "Stocks surge as attack on Iran is called off",
+ "words": [
+  ["株価", "かぶか", "股价", "stock price"],
+  ["株式市場", "かぶしきしじょう", "股票市场", "stock market"],
+  ["一時", "いちじ", "一时、一度", "for a time; at one point"],
+  ["発表", "はっぴょう", "发表、公布", "announcement"],
+  ["攻撃", "こうげき", "攻击", "attack"],
+  ["中止", "ちゅうし", "中止、取消", "cancellation; calling off"],
+  ["期待", "きたい", "期待", "expectation; hope"],
+  ["安心感", "あんしんかん", "安心感、放心的感觉", "sense of relief"],
+  ["半導体", "はんどうたい", "半导体", "semiconductor"],
+  ["動き", "うごき", "动向、动态", "movement; trend"],
+  ["状況", "じょうきょう", "状况、局势", "situation"]
+ ],
+ "s": [
+  {
+   "ja": "6<ruby>月<rt>がつ</rt></ruby>12<ruby>日<rt>にち</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>株式市場<rt>かぶしきしじょう</rt></ruby>で、<ruby>日経平均<rt>にっけいへいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "6月12日，在东京股票市场，日经平均股价大幅上涨。",
+   "en": "On June 12, the Nikkei Stock Average rose sharply on the Tokyo stock market.",
+   "t": [25.6, 34.98]
+  },
+  {
+   "ja": "<ruby>株価<rt>かぶか</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>比<rt>くら</rt></ruby>べて、<ruby>一時<rt>いちじ</rt></ruby>2500<ruby>円<rt>えん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "股价与前一天相比，一度上涨了2500日元以上。",
+   "en": "Compared with the previous day, stock prices were at one point more than 2,500 yen higher.",
+   "t": [35.68, 43.82]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>は、アメリカのトランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>の<ruby>発表<rt>はっぴょう</rt></ruby>です。",
+   "zh": "原因是美国特朗普总统的声明。",
+   "en": "The reason was an announcement by U.S. President Trump.",
+   "t": [44.52, 50.5]
+  },
+  {
+   "ja": "トランプ<ruby>大統領<rt>だいとうりょう</rt></ruby>は11<ruby>日<rt>にち</rt></ruby>、<ruby>予定<rt>よてい</rt></ruby>していたイランへの<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>したと、<ruby>自分<rt>じぶん</rt></ruby>のSNSで<ruby>明<rt>あき</rt></ruby>らかにしました。",
+   "zh": "特朗普总统11日在自己的社交媒体上公开表示，已中止了原定对伊朗的攻击。",
+   "en": "On the 11th, President Trump revealed on his social media that he had called off a planned attack on Iran.",
+   "t": [51.2, 62.72]
+  },
+  {
+   "ja": "<ruby>戦<rt>たたか</rt></ruby>いが<ruby>終<rt>お</rt></ruby>わるかもしれないという<ruby>期待<rt>きたい</rt></ruby>から、<ruby>世界<rt>せかい</rt></ruby>の<ruby>市場<rt>しじょう</rt></ruby>に<ruby>安心感<rt>あんしんかん</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がりました。",
+   "zh": "出于「战斗也许会结束」的期待，安心感在世界市场上蔓延开来。",
+   "en": "Hopes that the fighting might end spread a sense of relief through the world's markets.",
+   "t": [63.42, 72.3]
+  },
+  {
+   "ja": "アメリカの<ruby>市場<rt>しじょう</rt></ruby>では、<ruby>半導体<rt>はんどうたい</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "在美国市场，半导体公司的股票大幅上涨。",
+   "en": "In the U.S. market, shares of semiconductor companies rose sharply.",
+   "t": [73, 80.2]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>市場<rt>しじょう</rt></ruby>でも、<ruby>半導体<rt>はんどうたい</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>動<rt>うご</rt></ruby>きが<ruby>強<rt>つよ</rt></ruby>まりました。",
+   "zh": "在东京市场，购买半导体相关公司股票的动向也增强了。",
+   "en": "In the Tokyo market, too, buying of shares in semiconductor-related companies grew stronger.",
+   "t": [80.9, 89.49]
+  },
+  {
+   "ja": "<ruby>日経平均<rt>にっけいへいきん</rt></ruby><ruby>株価<rt>かぶか</rt></ruby>は、<ruby>一時<rt>いちじ</rt></ruby>6<ruby>万<rt>まん</rt></ruby>6800<ruby>円<rt>えん</rt></ruby>くらいまで<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "日经平均股价一度涨到了6万6800日元左右。",
+   "en": "The Nikkei Stock Average rose at one point to around 66,800 yen.",
+   "t": [90.19, 98.08]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>は、「<ruby>中東<rt>ちゅうとう</rt></ruby>の<ruby>状況<rt>じょうきょう</rt></ruby>を、これからも<ruby>注意<rt>ちゅうい</rt></ruby>して<ruby>見<rt>み</rt></ruby>る<ruby>必要<rt>ひつよう</rt></ruby>があります」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "专家表示：「今后仍有必要密切关注中东局势。」",
+   "en": "Experts say, \"We need to keep watching the situation in the Middle East carefully.\"",
+   "t": [98.78, 108.41]
+  }
+ ]
+}

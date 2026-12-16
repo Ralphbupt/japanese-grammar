@@ -1,0 +1,111 @@
+{
+ "id": "ep184",
+ "lv": "N4-N3",
+ "date": "2026-09-25",
+ "title": "ドコモが携帯電話の料金プランを値上げへ",
+ "zh": "NTT Docomo将上调手机资费套餐",
+ "en": "Docomo to raise mobile phone plan prices",
+ "words": [
+  ["値上げ", "ねあげ", "涨价", "price increase"],
+  ["料金", "りょうきん", "费用；资费", "fee; charge"],
+  ["幅", "はば", "幅度；范围", "width; range"],
+  ["専用", "せんよう", "专用", "exclusive use; dedicated"],
+  ["量", "りょう", "量；数量", "amount; quantity"],
+  ["契約者", "けいやくしゃ", "签约用户", "subscriber; contract holder"],
+  ["対象", "たいしょう", "对象；适用范围", "target; subject to"],
+  ["平均", "へいきん", "平均", "average"],
+  ["物価", "ぶっか", "物价", "prices (of goods); cost of living"],
+  ["人件費", "じんけんひ", "人工费；人力成本", "labor costs"],
+  ["基地局", "きちきょく", "（通信）基站", "(mobile) base station"],
+  ["設備投資", "せつびとうし", "设备投资", "capital investment (in equipment)"],
+  ["政府", "せいふ", "政府", "government"],
+  ["業界", "ぎょうかい", "行业；业界", "industry; business world"],
+  ["見直す", "みなおす", "重新审视；重新考虑", "to review; to take another look"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>の<ruby>大手<rt>おおて</rt></ruby>、NTTドコモは、<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>プランを<ruby>値上<rt>ねあ</rt></ruby>げすると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "手机行业巨头NTT都科摩宣布将上调手机资费套餐的价格。",
+   "en": "Major mobile phone company NTT Docomo announced that it will raise the prices of its mobile phone plans.",
+   "t": [18.95, 29.66]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げされるのは、<ruby>今<rt>いま</rt></ruby>あるプランのうち、50<ruby>以上<rt>いじょう</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>プランです。",
+   "zh": "涨价的是现有套餐中的50多种资费套餐。",
+   "en": "More than 50 of its current price plans will go up.",
+   "t": [30.36, 38.64]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>料金<rt>りょうきん</rt></ruby>は、ことし12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "新资费将从今年12月1日开始实施。",
+   "en": "The new prices will start on December 1 this year.",
+   "t": [39.34, 46.44]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>幅<rt>はば</rt></ruby>は、プランによって、1か<ruby>月<rt>げつ</rt></ruby>に110<ruby>円<rt>えん</rt></ruby>から550<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "涨价幅度根据套餐不同，每月为110日元至550日元。",
+   "en": "Depending on the plan, the increase will be from 110 yen to 550 yen a month.",
+   "t": [47.14, 56.14]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、データをたくさん<ruby>使<rt>つか</rt></ruby>える「eximo」というプランは、<ruby>月<rt>つき</rt></ruby>に550<ruby>円<rt>えん</rt></ruby><ruby>高<rt>たか</rt></ruby>くなります。",
+   "zh": "例如，可以大量使用流量的“eximo”套餐，每月将贵550日元。",
+   "en": "For example, a plan called \"eximo,\" which lets you use a lot of data, will cost 550 yen more a month.",
+   "t": [56.84, 67.33]
+  },
+  {
+   "ja": "データが<ruby>少<rt>すく</rt></ruby>ないプランや、<ruby>子<rt>こ</rt></ruby>ども<ruby>向<rt>む</rt></ruby>けのプランは、110<ruby>円<rt>えん</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げです。",
+   "zh": "流量较少的套餐和面向儿童的套餐，涨价110日元。",
+   "en": "Plans with less data and plans for children will go up by 110 yen.",
+   "t": [68.03, 76.21]
+  },
+  {
+   "ja": "<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>のオンライン<ruby>専用<rt>せんよう</rt></ruby>プラン「ahamo」も、<ruby>新<rt>あたら</rt></ruby>しくなります。",
+   "zh": "受年轻人欢迎的线上专用套餐“ahamo”也将更新。",
+   "en": "\"ahamo,\" an online-only plan popular with young people, will also change.",
+   "t": [76.91, 84.62]
+  },
+  {
+   "ja": "「ahamo」は12<ruby>月<rt>がつ</rt></ruby>から、データの<ruby>量<rt>りょう</rt></ruby>によって、3つのコースに<ruby>分<rt>わ</rt></ruby>かれます。",
+   "zh": "“ahamo”从12月起将根据流量的多少分为三档。",
+   "en": "From December, \"ahamo\" will be divided into three courses depending on the amount of data.",
+   "t": [85.32, 93.5]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げで、ドコモの<ruby>契約者<rt>けいやくしゃ</rt></ruby>のおよそ7<ruby>割<rt>わり</rt></ruby>が<ruby>対象<rt>たいしょう</rt></ruby>になります。",
+   "zh": "此次涨价将波及都科摩约七成的签约用户。",
+   "en": "About 70% of Docomo's subscribers will be affected by this price increase.",
+   "t": [94.2, 102.22]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>平均<rt>へいきん</rt></ruby>は、およそ7%です。",
+   "zh": "平均涨幅约为7%。",
+   "en": "The average increase is about 7%.",
+   "t": [102.92, 108.6]
+  },
+  {
+   "ja": "ドコモは<ruby>理由<rt>りゆう</rt></ruby>について、<ruby>物価<rt>ぶっか</rt></ruby>や<ruby>人件費<rt>じんけんひ</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>と、<ruby>基地局<rt>きちきょく</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすための<ruby>設備投資<rt>せつびとうし</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>なためだと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "关于原因，都科摩解释称是由于物价和人工费上涨，以及增设基站所需的设备投资。",
+   "en": "Docomo explained that the reasons are rising prices and labor costs, and the need for capital investment to add more base stations.",
+   "t": [109.3, 122.43]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では<ruby>約<rt>やく</rt></ruby>5<ruby>年前<rt>ねんまえ</rt></ruby>、<ruby>政府<rt>せいふ</rt></ruby>の<ruby>求<rt>もと</rt></ruby>めで、<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "在日本，大约五年前，应政府的要求，手机资费曾大幅下降。",
+   "en": "In Japan about 5 years ago, mobile phone fees dropped sharply at the government's request.",
+   "t": [123.13, 132.9]
+  },
+  {
+   "ja": "しかし<ruby>最近<rt>さいきん</rt></ruby>は、<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>で、<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>動<rt>うご</rt></ruby>きが<ruby>業界全体<rt>ぎょうかいぜんたい</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がっています。",
+   "zh": "但是最近，由于物价上涨，涨价的趋势正在整个行业蔓延。",
+   "en": "Recently, however, because of rising prices, moves to raise prices have spread across the whole industry.",
+   "t": [133.6, 142.96]
+  },
+  {
+   "ja": "<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>を<ruby>安<rt>やす</rt></ruby>くしたい<ruby>人<rt>ひと</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>のプランを<ruby>見直<rt>みなお</rt></ruby>す<ruby>必要<rt>ひつよう</rt></ruby>がありそうです。",
+   "zh": "想降低手机费用的人，似乎有必要重新审视一下自己的套餐。",
+   "en": "People who want to lower their mobile phone bills may need to review their plans.",
+   "t": [143.66, 152.97]
+  }
+ ]
+}

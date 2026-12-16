@@ -1,0 +1,92 @@
+{
+ "id": "ep036",
+ "lv": "N4-N3",
+ "date": "2026-06-28",
+ "title": "ワールドカップの32チームが決定、狛江市長選で松原氏が3選、自衛隊が南鳥島にミサイル配備",
+ "zh": "世界杯32强出炉 松原三连任狛江市长 自卫队南鸟岛部署导弹",
+ "en": "World Cup last 32 set, Komae mayor wins 3rd term, SDF deploys missiles",
+ "words": [
+  ["出場する", "しゅつじょうする", "参赛；出场", "to take part in; to appear (in a match/event)"],
+  ["グループステージ", "ぐるーぷすてーじ", "小组赛阶段", "group stage"],
+  ["選挙", "せんきょ", "选举", "election"],
+  ["当選する", "とうせんする", "当选", "to win an election; to be elected"],
+  ["市長", "しちょう", "市长", "mayor"],
+  ["自衛隊", "じえいたい", "自卫队", "the Self-Defense Forces"],
+  ["配備する", "はいびする", "部署；配置", "to deploy; to station"],
+  ["守る", "まもる", "保护；守卫", "to protect; to defend"]
+ ],
+ "s": [
+  {
+   "ja": "サッカーのワールドカップで、グループステージが<ruby>終<rt>お</rt></ruby>わりました。",
+   "zh": "足球世界杯的小组赛阶段结束了。",
+   "en": "The group stage of the soccer World Cup has ended.",
+   "t": [25.17, 31]
+  },
+  {
+   "ja": "<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントに<ruby>進<rt>すす</rt></ruby>む32チームが<ruby>出<rt>で</rt></ruby>そろいました。",
+   "zh": "晋级淘汰赛的32支球队全部产生了。",
+   "en": "All 32 teams advancing to the knockout stage have been decided.",
+   "t": [31.7, 37.7]
+  },
+  {
+   "ja": "<ruby>日本代表<rt>にほんだいひょう</rt></ruby>も、<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントに<ruby>進<rt>すす</rt></ruby>んでいます。",
+   "zh": "日本国家队也晋级了淘汰赛。",
+   "en": "Japan's national team has also advanced to the knockout stage.",
+   "t": [38.4, 44.33]
+  },
+  {
+   "ja": "32チームは、29<ruby>日<rt>にち</rt></ruby>から<ruby>決勝<rt>けっしょう</rt></ruby>トーナメントに<ruby>出場<rt>しゅつじょう</rt></ruby>します。",
+   "zh": "32支球队将从29日开始参加淘汰赛。",
+   "en": "The 32 teams will play in the knockout stage from the 29th.",
+   "t": [45.03, 52.49]
+  },
+  {
+   "ja": "これからは、<ruby>負<rt>ま</rt></ruby>けたら<ruby>終<rt>お</rt></ruby>わりの<ruby>厳<rt>きび</rt></ruby>しい<ruby>戦<rt>たたか</rt></ruby>いになります。",
+   "zh": "接下来将是输了就结束的残酷比赛。",
+   "en": "From now on, it will be a tough fight where a loss means it is over.",
+   "t": [53.19, 59.17]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>のニュースです。<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>狛江市<rt>こまえし</rt></ruby>で、<ruby>市長<rt>しちょう</rt></ruby>を<ruby>決<rt>き</rt></ruby>める<ruby>選挙<rt>せんきょ</rt></ruby>がありました。",
+   "zh": "下一条新闻。东京的狛江市举行了选举市长的选举。",
+   "en": "Next news. There was an election for mayor in Komae City, Tokyo.",
+   "t": [59.87, 68.34]
+  },
+  {
+   "ja": "<ruby>選挙<rt>せんきょ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>、<ruby>松原<rt>まつばら</rt></ruby>さんが3<ruby>回目<rt>かいめ</rt></ruby>の<ruby>当選<rt>とうせん</rt></ruby>をしました。",
+   "zh": "选举结果，松原先生第3次当选。",
+   "en": "As a result of the election, Mr. Matsubara was elected for the third time.",
+   "t": [69.04, 75.5]
+  },
+  {
+   "ja": "<ruby>松原<rt>まつばら</rt></ruby>さんは、これから4<ruby>年間<rt>ねんかん</rt></ruby>、<ruby>狛江市<rt>こまえし</rt></ruby>の<ruby>市長<rt>しちょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けます。",
+   "zh": "松原先生今后4年将继续担任狛江市市长。",
+   "en": "Mr. Matsubara will continue as mayor of Komae City for the next four years.",
+   "t": [76.2, 83.23]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>のニュースです。<ruby>自衛隊<rt>じえいたい</rt></ruby>が<ruby>南<rt>みなみ</rt></ruby><ruby>鳥<rt>とり</rt></ruby><ruby>島<rt>しま</rt></ruby>にミサイルを<ruby>配備<rt>はいび</rt></ruby>しました。",
+   "zh": "最后一条新闻。自卫队在南鸟岛部署了导弹。",
+   "en": "Last news. The Self-Defense Forces have deployed missiles on Minamitorishima.",
+   "t": [83.93, 92.23]
+  },
+  {
+   "ja": "<ruby>南<rt>みなみ</rt></ruby><ruby>鳥<rt>とり</rt></ruby><ruby>島<rt>しま</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>遠<rt>とお</rt></ruby>く<ruby>離<rt>はな</rt></ruby>れた、<ruby>太平洋<rt>たいへいよう</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さな<ruby>島<rt>しま</rt></ruby>です。",
+   "zh": "南鸟岛是远离东京的太平洋上的一个小岛。",
+   "en": "Minamitorishima is a small island in the Pacific Ocean, far away from Tokyo.",
+   "t": [92.93, 100.97]
+  },
+  {
+   "ja": "<ruby>自衛隊<rt>じえいたい</rt></ruby>は、この<ruby>島<rt>しま</rt></ruby>に<ruby>地対<rt>ちたい</rt></ruby><ruby>艦<rt>かん</rt></ruby>ミサイルを<ruby>初<rt>はじ</rt></ruby>めて<ruby>置<rt>お</rt></ruby>きました。",
+   "zh": "自卫队首次在这个岛上部署了岸舰导弹。",
+   "en": "The Self-Defense Forces placed surface-to-ship missiles on this island for the first time.",
+   "t": [101.67, 108.27]
+  },
+  {
+   "ja": "これは、<ruby>日本<rt>にほん</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るための<ruby>配備<rt>はいび</rt></ruby>だと、<ruby>防衛<rt>ぼうえい</rt></ruby><ruby>省<rt>しょう</rt></ruby>は<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "防卫省说明，这是为了守卫日本南部海域而进行的部署。",
+   "en": "The Ministry of Defense explains that this deployment is to protect the seas south of Japan.",
+   "t": [108.97, 117.64]
+  }
+ ]
+}

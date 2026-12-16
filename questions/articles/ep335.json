@@ -1,0 +1,78 @@
+{
+ "id": "ep335",
+ "lv": "N5-N4",
+ "date": "2026-12-10",
+ "title": "岩手サファリパーク、来年8月で閉園へ　動物は約480頭",
+ "zh": "岩手野生动物园明年8月闭园，约480头动物将转移",
+ "en": "Iwate Safari Park, home to about 480 animals, to close next August",
+ "words": [
+  ["閉園", "へいえん", "闭园；关闭（动物园、公园等）", "closing (of a zoo or park)"],
+  ["戻る", "もどる", "回来；返回", "to come back; to return"],
+  ["えさ", "えさ", "饲料；（动物的）食物", "(animal) feed; food for animals"],
+  ["減る", "へる", "减少", "to decrease; to go down"],
+  ["移る", "うつる", "转移；搬到", "to move (to another place)"],
+  ["相談する", "そうだんする", "商量；商谈", "to talk over; to consult"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>岩手県<rt>いわてけん</rt></ruby><ruby>一関<rt>いちのせき</rt></ruby><ruby>市<rt>し</rt></ruby>にある「<ruby>岩手<rt>いわて</rt></ruby>サファリパーク」が、<ruby>来年<rt>らいねん</rt></ruby>の8<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>で<ruby>閉園<rt>へいえん</rt></ruby>することになりました。",
+   "zh": "位于岩手县一关市的“岩手野生动物园”将于明年8月31日闭园。",
+   "en": "Iwate Safari Park in Ichinoseki City, Iwate Prefecture, will close on August 31 next year.",
+   "t": [15.23, 26.82]
+  },
+  {
+   "ja": "このサファリパークは、2008<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>にオープンしました。",
+   "zh": "这座野生动物园于2008年4月开业。",
+   "en": "The safari park opened in April 2008.",
+   "t": [27.52, 34.43]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、ライオンやキリン、ゾウなど、およそ480<ruby>頭<rt>とう</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>がいます。",
+   "zh": "目前园内有狮子、长颈鹿、大象等约480头动物。",
+   "en": "It now has about 480 animals, including lions, giraffes and elephants.",
+   "t": [35.13, 44.01]
+  },
+  {
+   "ja": "お<ruby>客<rt>きゃく</rt></ruby>さんは、バスに<ruby>乗<rt>の</rt></ruby>って、<ruby>近<rt>ちか</rt></ruby>くから<ruby>動物<rt>どうぶつ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "游客可以乘坐巴士，近距离观看动物。",
+   "en": "Visitors can ride a bus and see the animals up close.",
+   "t": [44.71, 52.51]
+  },
+  {
+   "ja": "しかし、<ruby>東日本<rt>ひがしにほん</rt></ruby><ruby>大震災<rt>だいしんさい</rt></ruby>やコロナのあと、お<ruby>客<rt>きゃく</rt></ruby>さんがあまり<ruby>戻<rt>もど</rt></ruby>りませんでした。",
+   "zh": "但是，在东日本大地震和新冠疫情之后，游客一直没怎么回来。",
+   "en": "But after the Great East Japan Earthquake and COVID, visitors did not really come back.",
+   "t": [53.21, 62.72]
+  },
+  {
+   "ja": "それに、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がって、<ruby>動物<rt>どうぶつ</rt></ruby>のえさや<ruby>燃料<rt>ねんりょう</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "而且，物价上涨，动物饲料和燃料的费用都变贵了。",
+   "en": "On top of that, prices rose, and the cost of animal feed and fuel went up.",
+   "t": [63.42, 72.03]
+  },
+  {
+   "ja": "<ruby>支配人<rt>しはいにん</rt></ruby>は、まわりの<ruby>地域<rt>ちいき</rt></ruby>で<ruby>子<rt>こ</rt></ruby>どもや<ruby>住<rt>す</rt></ruby>む<ruby>人<rt>ひと</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ったことが、<ruby>特<rt>とく</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きかったと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "园长说，周边地区儿童和居民减少的影响尤其大。",
+   "en": "The manager says the drop in children and residents in the surrounding area had an especially big effect.",
+   "t": [72.73, 83.22]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりまで<ruby>開<rt>あ</rt></ruby>けるのは、<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>来<rt>こ</rt></ruby>られるようにするためです。",
+   "zh": "之所以开到8月底，是为了让孩子们暑假期间还能来玩。",
+   "en": "It will stay open until the end of August so that children can visit during the summer vacation.",
+   "t": [83.92, 92.82]
+  },
+  {
+   "ja": "<ruby>動物<rt>どうぶつ</rt></ruby>たちは、<ruby>同<rt>おな</rt></ruby>じグループのほかのサファリパークなどに<ruby>移<rt>うつ</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "动物们预计将转移到同一集团旗下的其他野生动物园等地。",
+   "en": "The animals are expected to move to other safari parks and facilities in the same group.",
+   "t": [93.52, 101.49]
+  },
+  {
+   "ja": "ここで<ruby>働<rt>はたら</rt></ruby>くおよそ35<ruby>人<rt>にん</rt></ruby>については、ほかの<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>移<rt>うつ</rt></ruby>ることなどを、これから<ruby>相談<rt>そうだん</rt></ruby>します。",
+   "zh": "对于在这里工作的约35名员工，园方将与他们商量调往其他地方等事宜。",
+   "en": "For the roughly 35 people who work there, the company will discuss options such as moving to other workplaces.",
+   "t": [102.19, 112.82]
+  }
+ ]
+}

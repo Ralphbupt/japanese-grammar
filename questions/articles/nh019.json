@@ -1,0 +1,215 @@
+{
+ "id": "nh019",
+ "lv": "N3-N2",
+ "date": "2026-11-24",
+ "title": "探査機「みお」、8年かけて水星に到着　旅は約100億キロ",
+ "zh": "探测器Mio历时8年抵达水星，旅程约100亿公里",
+ "en": "Japan's Mio probe reaches Mercury after an 8-year, 10-billion-km trip",
+ "words": [
+  ["探査機", "たんさき", "探测器", "space probe"],
+  ["軌道", "きどう", "轨道", "orbit"],
+  ["打ち上げる", "うちあげる", "发射", "to launch"],
+  ["重力", "じゅうりょく", "引力，重力", "gravity"],
+  ["噴射", "ふんしゃ", "喷射", "firing (of an engine), jet"],
+  ["切り離す", "きりはなす", "分离，断开", "to separate, to detach"],
+  ["本格的", "ほんかくてき", "正式的，真正的", "full-scale, in earnest"],
+  ["たどり着く", "たどりつく", "好不容易到达", "to finally reach"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "「みお」は、水星の何を調べますか。",
+   "水星の磁場や、薄い大気などを調べます。"
+  ],
+  [
+   "水星を回る軌道に入るのが難しいのは、なぜですか。",
+   "探査機が太陽の強い重力に引っ張られて、どんどん速くなってしまうからです。"
+  ],
+  [
+   "到着が予定より遅れたのは、なぜですか。",
+   "途中でエンジンにトラブルが起きたからです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>とヨーロッパが<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>進<rt>すす</rt></ruby>めている<ruby>水星<rt>すいせい</rt></ruby>の<ruby>探査<rt>たんさ</rt></ruby>で、2<ruby>機<rt>き</rt></ruby>の<ruby>探査機<rt>たんさき</rt></ruby>が、<ruby>水星<rt>すいせい</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>る<ruby>軌道<rt>きどう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りました。",
+   "zh": "在日本和欧洲共同推进的水星探测中，2个探测器进入了环绕水星的轨道。",
+   "en": "In a Mercury mission run jointly by Japan and Europe, two probes have entered orbit around Mercury.",
+   "t": [15.76, 23.16]
+  },
+  {
+   "ja": "ヨーロッパ<ruby>宇宙<rt>うちゅう</rt></ruby><ruby>機関<rt>きかん</rt></ruby>が、22<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "欧洲航天局于22日宣布了这一消息。",
+   "en": "The European Space Agency announced it on the 22nd.",
+   "t": [23.96, 26.76]
+  },
+  {
+   "ja": "1<ruby>機<rt>き</rt></ruby>は、JAXAの<ruby>探査機<rt>たんさき</rt></ruby>「みお」で、<ruby>水星<rt>すいせい</rt></ruby>の<ruby>磁場<rt>じば</rt></ruby>や、<ruby>薄<rt>うす</rt></ruby>い<ruby>大気<rt>たいき</rt></ruby>などを<ruby>調<rt>しら</rt></ruby>べます。",
+   "zh": "其中1个是JAXA的探测器「Mio」，将调查水星的磁场和稀薄的大气等。",
+   "en": "One is JAXA's probe Mio, which will study Mercury's magnetic field, its thin atmosphere and more.",
+   "t": [27.76, 33.36]
+  },
+  {
+   "ja": "もう1<ruby>機<rt>き</rt></ruby>は、ヨーロッパの<ruby>探査機<rt>たんさき</rt></ruby>「MPO」で、<ruby>水星<rt>すいせい</rt></ruby>の<ruby>表面<rt>ひょうめん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べます。",
+   "zh": "另1个是欧洲的探测器「MPO」，将调查水星的表面。",
+   "en": "The other is Europe's probe MPO, which will study Mercury's surface.",
+   "t": [34.16, 38.96]
+  },
+  {
+   "ja": "2<ruby>機<rt>き</rt></ruby>は、つながった<ruby>状態<rt>じょうたい</rt></ruby>で、2018<ruby>年<rt>ねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby>に<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げられました。",
+   "zh": "2个探测器以连接在一起的状态，于2018年10月发射升空。",
+   "en": "The two were launched together, joined as one, in October 2018.",
+   "t": [39.76, 44.26]
+  },
+  {
+   "ja": "それから8<ruby>年<rt>ねん</rt></ruby>かけて、およそ100<ruby>億<rt>おく</rt></ruby>キロの<ruby>長<rt>なが</rt></ruby>い<ruby>旅<rt>たび</rt></ruby>をしてきました。",
+   "zh": "此后历时8年，完成了约100亿公里的漫长旅程。",
+   "en": "Since then they have traveled for eight years, a long journey of about 10 billion kilometers.",
+   "t": [45.16, 49.66]
+  },
+  {
+   "ja": "<ruby>途中<rt>とちゅう</rt></ruby>で、<ruby>地球<rt>ちきゅう</rt></ruby>や<ruby>金星<rt>きんせい</rt></ruby>、<ruby>水星<rt>すいせい</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くを<ruby>合<rt>あ</rt></ruby>わせて9<ruby>回<rt>かい</rt></ruby><ruby>通<rt>とお</rt></ruby>り、<ruby>少<rt>すこ</rt></ruby>しずつスピードを<ruby>落<rt>お</rt></ruby>としてきました。",
+   "zh": "途中它们共9次从地球、金星和水星附近飞过，一点点降低了速度。",
+   "en": "Along the way they flew past Earth, Venus and Mercury nine times in total, slowing down little by little.",
+   "t": [50.56, 57.36]
+  },
+  {
+   "ja": "そして、<ruby>日本時間<rt>にほんじかん</rt></ruby>の22<ruby>日<rt>にち</rt></ruby><ruby>午前<rt>ごぜん</rt></ruby>3<ruby>時<rt>じ</rt></ruby>24<ruby>分<rt>ふん</rt></ruby>から、およそ37<ruby>分間<rt>ふんかん</rt></ruby>エンジンを<ruby>噴射<rt>ふんしゃ</rt></ruby>して、<ruby>水星<rt>すいせい</rt></ruby>の<ruby>軌道<rt>きどう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りました。",
+   "zh": "然后从日本时间22日凌晨3点24分开始，发动机喷射约37分钟，进入了水星轨道。",
+   "en": "Then, from 3:24 a.m. Japan time on the 22nd, they fired their engines for about 37 minutes and entered Mercury's orbit.",
+   "t": [58.26, 67.26]
+  },
+  {
+   "ja": "<ruby>水星<rt>すいせい</rt></ruby>は<ruby>太陽<rt>たいよう</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>いため、<ruby>探査機<rt>たんさき</rt></ruby>は<ruby>太陽<rt>たいよう</rt></ruby>の<ruby>強<rt>つよ</rt></ruby>い<ruby>重力<rt>じゅうりょく</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>っ<ruby>張<rt>ぱ</rt></ruby>られて、どんどん<ruby>速<rt>はや</rt></ruby>くなってしまいます。",
+   "zh": "由于水星离太阳很近，探测器会被太阳强大的引力拉扯，速度越来越快。",
+   "en": "Because Mercury is close to the Sun, a probe is pulled by the Sun's strong gravity and keeps speeding up.",
+   "t": [68.16, 74.66]
+  },
+  {
+   "ja": "そのため、<ruby>水星<rt>すいせい</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>る<ruby>軌道<rt>きどう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るのは、とても<ruby>難<rt>むずか</rt></ruby>しいとされています。",
+   "zh": "因此，进入环绕水星的轨道被认为非常困难。",
+   "en": "That is why getting into orbit around Mercury is considered very difficult.",
+   "t": [75.46, 79.86]
+  },
+  {
+   "ja": "<ruby>探査機<rt>たんさき</rt></ruby>が<ruby>水星<rt>すいせい</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>る<ruby>軌道<rt>きどう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ったのは、2011<ruby>年<rt>ねん</rt></ruby>のアメリカの<ruby>探査機<rt>たんさき</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、2<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "探测器进入环绕水星的轨道，这是继2011年美国探测器之后的第2次。",
+   "en": "It is the second time a probe has entered orbit around Mercury, after an American probe in 2011.",
+   "t": [80.66, 86.76]
+  },
+  {
+   "ja": "<ruby>到着<rt>とうちゃく</rt></ruby>は、<ruby>途中<rt>とちゅう</rt></ruby>でエンジンにトラブルが<ruby>起<rt>お</rt></ruby>きたため、<ruby>予定<rt>よてい</rt></ruby>より1<ruby>年<rt>ねん</rt></ruby>ほど<ruby>遅<rt>おく</rt></ruby>れました。",
+   "zh": "由于途中发动机出了故障，到达时间比原计划晚了约1年。",
+   "en": "The arrival came about a year later than planned, because of engine trouble along the way.",
+   "t": [87.46, 92.36]
+  },
+  {
+   "ja": "2<ruby>機<rt>き</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>ごろに<ruby>切<rt>き</rt></ruby>り<ruby>離<rt>はな</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "2个探测器预计将于12月10日前后分离。",
+   "en": "The two probes are scheduled to separate around December 10th.",
+   "t": [93.26, 96.36]
+  },
+  {
+   "ja": "そして、<ruby>来年<rt>らいねん</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>ごろから、<ruby>本格的<rt>ほんかくてき</rt></ruby>な<ruby>観測<rt>かんそく</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "并计划从明年4月前后开始正式观测。",
+   "en": "Then they plan to begin full-scale observations around April next year.",
+   "t": [97.06, 100.76]
+  },
+  {
+   "ja": "<ruby>水星<rt>すいせい</rt></ruby>は、<ruby>太陽<rt>たいよう</rt></ruby>に<ruby>一番近<rt>いちばんちか</rt></ruby>い<ruby>惑星<rt>わくせい</rt></ruby>です。",
+   "zh": "水星是离太阳最近的行星。",
+   "en": "Mercury is the planet closest to the Sun.",
+   "t": [103, 105.8]
+  },
+  {
+   "ja": "<ruby>地球<rt>ちきゅう</rt></ruby>から<ruby>見<rt>み</rt></ruby>ると、それほど<ruby>遠<rt>とお</rt></ruby>くないように<ruby>思<rt>おも</rt></ruby>えますが、<ruby>行<rt>い</rt></ruby>くのはとても<ruby>大変<rt>たいへん</rt></ruby>です。",
+   "zh": "从地球来看似乎并不算远，但要去那里非常困难。",
+   "en": "From Earth it might not seem that far, but getting there is very hard.",
+   "t": [106.8, 111.7]
+  },
+  {
+   "ja": "<ruby>太陽<rt>たいよう</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって<ruby>進<rt>すす</rt></ruby>むと、<ruby>坂道<rt>さかみち</rt></ruby>を<ruby>下<rt>くだ</rt></ruby>るように、スピードがどんどん<ruby>上<rt>あ</rt></ruby>がってしまうからです。",
+   "zh": "因为朝太阳前进时，就像下坡一样，速度会越来越快。",
+   "en": "That's because heading toward the Sun, a probe keeps speeding up, like rolling down a hill.",
+   "t": [112.8, 118.3]
+  },
+  {
+   "ja": "<ruby>速<rt>はや</rt></ruby>すぎると、<ruby>水星<rt>すいせい</rt></ruby>のそばを<ruby>通<rt>とお</rt></ruby>り<ruby>過<rt>す</rt></ruby>ぎてしまいます。",
+   "zh": "速度太快的话，就会从水星旁边飞过去。",
+   "en": "If it's going too fast, it just flies past Mercury.",
+   "t": [119.5, 122.7]
+  },
+  {
+   "ja": "だから「みお」は、8<ruby>年<rt>ねん</rt></ruby>もかけて、ほかの<ruby>星<rt>ほし</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くを<ruby>何度<rt>なんど</rt></ruby>も<ruby>通<rt>とお</rt></ruby>り、<ruby>少<rt>すこ</rt></ruby>しずつブレーキをかけてきたんです。",
+   "zh": "所以「Mio」花了整整8年，多次从其他星球附近飞过，一点点地刹车减速。",
+   "en": "So Mio spent eight whole years flying past other planets again and again, braking little by little.",
+   "t": [123.7, 130.7]
+  },
+  {
+   "ja": "<ruby>途中<rt>とちゅう</rt></ruby>ではエンジンのトラブルもあって、<ruby>到着<rt>とうちゃく</rt></ruby>は1<ruby>年<rt>ねん</rt></ruby>ほど<ruby>遅<rt>おく</rt></ruby>れました。",
+   "zh": "途中还遇到了发动机故障，到达晚了大约1年。",
+   "en": "There was engine trouble along the way too, and the arrival was about a year late.",
+   "t": [131.5, 135.5]
+  },
+  {
+   "ja": "もともとは、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>く<ruby>予定<rt>よてい</rt></ruby>でした。<ruby>電気<rt>でんき</rt></ruby>で<ruby>動<rt>うご</rt></ruby>くエンジンが、<ruby>予定<rt>よてい</rt></ruby>どおりの<ruby>力<rt>ちから</rt></ruby>を<ruby>出<rt>だ</rt></ruby>せなくなったんです。",
+   "zh": "原本计划去年12月到达。但靠电力驱动的发动机无法发挥预定的推力了。",
+   "en": "It was originally supposed to arrive last December. Its electric engine could no longer run at its planned power.",
+   "t": [137.1, 143.9]
+  },
+  {
+   "ja": "それでも<ruby>旅<rt>たび</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けて、ついに<ruby>水星<rt>すいせい</rt></ruby>にたどり<ruby>着<rt>つ</rt></ruby>いたわけです。",
+   "zh": "即便如此它还是继续旅程，终于抵达了水星。",
+   "en": "Even so, it kept going and finally made it to Mercury.",
+   "t": [144.9, 148.5]
+  },
+  {
+   "ja": "2018<ruby>年<rt>ねん</rt></ruby>に<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げられたとき、<ruby>小学<rt>しょうがく</rt></ruby>1<ruby>年生<rt>ねんせい</rt></ruby>だった<ruby>子<rt>こ</rt></ruby>どもは、<ruby>今<rt>いま</rt></ruby>はもう<ruby>中学<rt>ちゅうがく</rt></ruby>2<ruby>年生<rt>ねんせい</rt></ruby>ですね。",
+   "zh": "2018年发射时还是小学一年级的孩子，现在已经是初中二年级了。",
+   "en": "A child who was in first grade when it launched in 2018 is already in the second year of junior high now.",
+   "t": [149.7, 156.3]
+  },
+  {
+   "ja": "<ruby>水星<rt>すいせい</rt></ruby>は、<ruby>太陽系<rt>たいようけい</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でも、まだあまり<ruby>調<rt>しら</rt></ruby>べられていない<ruby>星<rt>ほし</rt></ruby>です。",
+   "zh": "水星是太阳系中至今还很少被研究的星球。",
+   "en": "Mercury is one of the least explored places in the solar system.",
+   "t": [157.3, 161.4]
+  },
+  {
+   "ja": "<ruby>人間<rt>にんげん</rt></ruby>が<ruby>水星<rt>すいせい</rt></ruby>に<ruby>探査機<rt>たんさき</rt></ruby>を<ruby>送<rt>おく</rt></ruby>るのは、<ruby>今回<rt>こんかい</rt></ruby>で3<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "人类向水星发送探测器，这次是第3次。",
+   "en": "This is only the third time humans have sent a probe to Mercury.",
+   "t": [162.4, 166.3]
+  },
+  {
+   "ja": "しかも<ruby>今回<rt>こんかい</rt></ruby>は、2<ruby>機<rt>き</rt></ruby>が<ruby>同時<rt>どうじ</rt></ruby>に<ruby>水星<rt>すいせい</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>りながら<ruby>観測<rt>かんそく</rt></ruby>します。これは<ruby>初<rt>はじ</rt></ruby>めての<ruby>試<rt>こころ</rt></ruby>みです。",
+   "zh": "而且这次是2个探测器同时环绕水星进行观测，这是首次尝试。",
+   "en": "And this time, two probes will orbit Mercury and observe it at the same time. That has never been tried before.",
+   "t": [167.1, 173.8]
+  },
+  {
+   "ja": "「みお」は、<ruby>水星<rt>すいせい</rt></ruby>のまわりの<ruby>磁場<rt>じば</rt></ruby>や、<ruby>太陽<rt>たいよう</rt></ruby>から<ruby>吹<rt>ふ</rt></ruby>いてくる<ruby>粒子<rt>りゅうし</rt></ruby>の<ruby>流<rt>なが</rt></ruby>れを<ruby>調<rt>しら</rt></ruby>べます。",
+   "zh": "「Mio」将调查水星周围的磁场，以及从太阳吹来的粒子流。",
+   "en": "Mio will study the magnetic field around Mercury and the stream of particles blowing from the Sun.",
+   "t": [174.7, 179.9]
+  },
+  {
+   "ja": "2<ruby>機<rt>き</rt></ruby>が<ruby>別々<rt>べつべつ</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>同時<rt>どうじ</rt></ruby>に<ruby>磁場<rt>じば</rt></ruby>を<ruby>測<rt>はか</rt></ruby>ると、<ruby>水星<rt>すいせい</rt></ruby>そのものの<ruby>磁場<rt>じば</rt></ruby>と、<ruby>太陽<rt>たいよう</rt></ruby>から<ruby>吹<rt>ふ</rt></ruby>いてくる<ruby>風<rt>かぜ</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>を、<ruby>分<rt>わ</rt></ruby>けて<ruby>考<rt>かんが</rt></ruby>えやすくなるそうです。",
+   "zh": "据说2个探测器在不同位置同时测量磁场，就更容易区分水星自身的磁场和太阳吹来的风的影响。",
+   "en": "Measuring the magnetic field from two places at once reportedly makes it easier to tell Mercury's own field apart from the effects of the wind blowing from the Sun.",
+   "t": [181.1, 190.4]
+  },
+  {
+   "ja": "そうすれば、<ruby>水星<rt>すいせい</rt></ruby>の<ruby>中<rt>なか</rt></ruby>がどうなっているのかも、もっと<ruby>詳<rt>くわ</rt></ruby>しく<ruby>分<rt>わ</rt></ruby>かるかもしれません。",
+   "zh": "这样一来，或许也能更详细地了解水星内部的情况。",
+   "en": "That could also tell us much more about what Mercury is like inside.",
+   "t": [191.3, 196.2]
+  },
+  {
+   "ja": "<ruby>本格的<rt>ほんかくてき</rt></ruby>な<ruby>観測<rt>かんそく</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まるのは、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>です。",
+   "zh": "正式观测将于明年春天开始。",
+   "en": "Full-scale observations begin next spring.",
+   "t": [197.3, 200.5]
+  }
+ ]
+}

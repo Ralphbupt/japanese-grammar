@@ -1,0 +1,96 @@
+{
+ "id": "ep216",
+ "lv": "N4-N3",
+ "date": "2026-10-11",
+ "title": "金融庁、プルデンシャル生命に業務停止命令",
+ "zh": "金融厅对保德信人寿下达停业命令",
+ "en": "FSA orders Prudential Life to suspend business",
+ "words": [
+  ["命令", "めいれい", "命令", "order, command"],
+  ["売る", "うる", "卖，销售", "to sell"],
+  ["支払い", "しはらい", "支付", "payment"],
+  ["だまし取る", "だましとる", "骗取", "to swindle, to cheat out of"],
+  ["処分", "しょぶん", "处分", "disciplinary action, punishment"],
+  ["投資", "とうし", "投资", "investment"],
+  ["希望", "きぼう", "希望，愿望", "wish, hope"],
+  ["仕組み", "しくみ", "机制，结构", "system, structure"],
+  ["放置", "ほうち", "放置，搁置不管", "leaving something alone, neglect"],
+  ["改善", "かいぜん", "改善", "improvement"],
+  ["以来", "いらい", "以来", "since"],
+  ["信頼", "しんらい", "信赖，信任", "trust"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>金融<rt>きんゆう</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>は<ruby>9日<rt>ここのか</rt></ruby>、「プルデンシャル<ruby>生命<rt>せいめい</rt></ruby>」と「ジブラルタ<ruby>生命<rt>せいめい</rt></ruby>」に、<ruby>仕事<rt>しごと</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>を<ruby>止<rt>と</rt></ruby>めるよう<ruby>命令<rt>めいれい</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "9日，金融厅命令“保德信人寿”和“直布罗陀人寿”停止部分业务。",
+   "en": "On the 9th, the Financial Services Agency ordered Prudential Life and Gibraltar Life to suspend part of their business.",
+   "t": [18.38, 30.38]
+  },
+  {
+   "ja": "2つの<ruby>会社<rt>かいしゃ</rt></ruby>は、13<ruby>日<rt>にち</rt></ruby>から<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月末<rt>げつまつ</rt></ruby>まで、<ruby>新<rt>あたら</rt></ruby>しく<ruby>保険<rt>ほけん</rt></ruby>を<ruby>売<rt>う</rt></ruby>ることができなくなります。",
+   "zh": "两家公司从13日到明年1月底，将不能销售新的保险。",
+   "en": "The two companies will not be able to sell new insurance from the 13th until the end of January next year.",
+   "t": [31.08, 42]
+  },
+  {
+   "ja": "ただし、<ruby>保険金<rt>ほけんきん</rt></ruby>の<ruby>支払<rt>しはら</rt></ruby>いなどは<ruby>続<rt>つづ</rt></ruby>けられます。",
+   "zh": "不过，保险金的支付等业务将继续进行。",
+   "en": "However, they can continue things such as paying insurance claims.",
+   "t": [42.7, 48.6]
+  },
+  {
+   "ja": "プルデンシャル<ruby>生命<rt>せいめい</rt></ruby>では、<ruby>元社員<rt>もとしゃいん</rt></ruby>などが、<ruby>客<rt>きゃく</rt></ruby>から60<ruby>億円<rt>おくえん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>をだまし<ruby>取<rt>と</rt></ruby>っていました。",
+   "zh": "在保德信人寿，前员工等人从客户那里骗取了60亿日元以上。",
+   "en": "At Prudential Life, former employees and others swindled more than 6 billion yen from customers.",
+   "t": [49.3, 59.14]
+  },
+  {
+   "ja": "この<ruby>問題<rt>もんだい</rt></ruby>で、これまでに<ruby>社員<rt>しゃいん</rt></ruby>157<ruby>人<rt>にん</rt></ruby>が<ruby>処分<rt>しょぶん</rt></ruby>されています。",
+   "zh": "因为这个问题，到目前为止已有157名员工受到处分。",
+   "en": "Over this problem, 157 employees have been disciplined so far.",
+   "t": [59.84, 67.78]
+  },
+  {
+   "ja": "ジブラルタ<ruby>生命<rt>せいめい</rt></ruby>でも、<ruby>元社員<rt>もとしゃいん</rt></ruby>が<ruby>投資<rt>とうし</rt></ruby>のためと<ruby>言<rt>い</rt></ruby>って、<ruby>客<rt>きゃく</rt></ruby>からお<ruby>金<rt>かね</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>っていたことがわかりました。",
+   "zh": "在直布罗陀人寿，也发现前员工以投资为名从客户那里收钱。",
+   "en": "At Gibraltar Life, too, it was found that a former employee had taken money from customers, saying it was for investment.",
+   "t": [68.48, 79.28]
+  },
+  {
+   "ja": "<ruby>客<rt>きゃく</rt></ruby>の<ruby>希望<rt>きぼう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わない<ruby>売<rt>う</rt></ruby>り<ruby>方<rt>かた</rt></ruby>も、およそ4000<ruby>件<rt>けん</rt></ruby><ruby>見<rt>み</rt></ruby>つかりました。",
+   "zh": "还发现了约4000件不符合客户意愿的销售方式。",
+   "en": "About 4,000 cases of sales methods that did not match customers' wishes were also found.",
+   "t": [79.98, 87.06]
+  },
+  {
+   "ja": "<ruby>金融<rt>きんゆう</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>は、<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げによって<ruby>給料<rt>きゅうりょう</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>わる<ruby>仕組<rt>しく</rt></ruby>みが、<ruby>問題<rt>もんだい</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>になったと<ruby>指摘<rt>してき</rt></ruby>しています。",
+   "zh": "金融厅指出，工资根据销售额大幅变化的机制是问题的原因。",
+   "en": "The Financial Services Agency pointed out that a system in which pay changes greatly depending on sales was the cause of the problems.",
+   "t": [87.76, 98.8]
+  },
+  {
+   "ja": "また、「<ruby>経営陣<rt>けいえいじん</rt></ruby>は<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げを<ruby>優先<rt>ゆうせん</rt></ruby>して、<ruby>問題<rt>もんだい</rt></ruby>を<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby><ruby>放置<rt>ほうち</rt></ruby>してきた」と<ruby>批判<rt>ひはん</rt></ruby>しました。",
+   "zh": "金融厅还批评说：“经营层优先考虑销售额，长期放任问题不管。”",
+   "en": "It also criticized the companies, saying, \"Management prioritized sales and left the problems unaddressed for a long time.\"",
+   "t": [99.5, 110.28]
+  },
+  {
+   "ja": "<ruby>親会社<rt>おやがいしゃ</rt></ruby>には、<ruby>仕事<rt>しごと</rt></ruby>のやり<ruby>方<rt>かた</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>するよう<ruby>命令<rt>めいれい</rt></ruby>が<ruby>出<rt>だ</rt></ruby>されました。",
+   "zh": "母公司则被命令改善业务方式。",
+   "en": "The parent company was ordered to improve the way it does business.",
+   "t": [110.98, 118.56]
+  },
+  {
+   "ja": "<ruby>生命保険会社<rt>せいめいほけんがいしゃ</rt></ruby>に<ruby>仕事<rt>しごと</rt></ruby>を<ruby>止<rt>と</rt></ruby>める<ruby>命令<rt>めいれい</rt></ruby>が<ruby>出<rt>だ</rt></ruby>されるのは、2019<ruby>年<rt>ねん</rt></ruby>のかんぽ<ruby>生命<rt>せいめい</rt></ruby><ruby>以来<rt>いらい</rt></ruby>です。",
+   "zh": "人寿保险公司被命令停止业务，这是自2019年的简保人寿以来的第一次。",
+   "en": "This is the first time a life insurance company has been ordered to suspend business since Japan Post Insurance in 2019.",
+   "t": [119.26, 129.68]
+  },
+  {
+   "ja": "<ruby>客<rt>きゃく</rt></ruby>の<ruby>信頼<rt>しんらい</rt></ruby>をどう<ruby>取<rt>と</rt></ruby>り<ruby>戻<rt>もど</rt></ruby>すかが<ruby>問<rt>と</rt></ruby>われています。",
+   "zh": "如何挽回客户的信任，正受到考验。",
+   "en": "The question now is how they will win back customers' trust.",
+   "t": [130.38, 135.9]
+  }
+ ]
+}

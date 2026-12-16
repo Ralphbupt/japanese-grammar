@@ -1,0 +1,78 @@
+{
+ "id": "ep215",
+ "lv": "N5-N4",
+ "date": "2026-10-11",
+ "title": "「目黒のさんま祭」、不漁で去年のサンマを提供",
+ "zh": "“目黑秋刀鱼节”因歉收改用去年的秋刀鱼",
+ "en": "Meguro Sanma Festival serves last year's saury after poor catch",
+ "words": [
+  ["開く", "ひらく", "举办，召开", "to open, to hold (an event)"],
+  ["祭り", "まつり", "节日，庆典", "festival"],
+  ["焼く", "やく", "烤", "to grill, to bake"],
+  ["届く", "とどく", "送到，到达", "to arrive, to be delivered"],
+  ["少ない", "すくない", "少", "few, not many"],
+  ["生", "なま", "生的，新鲜的", "raw, fresh"],
+  ["冷凍", "れいとう", "冷冻", "freezing, frozen"],
+  ["住む", "すむ", "居住", "to live (somewhere)"],
+  ["いっしょに", "いっしょに", "一起", "together"],
+  ["話", "はなし", "故事，话", "story, talk"],
+  ["去年", "きょねん", "去年", "last year"],
+  ["落語", "らくご", "落语（日本传统单口相声）", "rakugo (traditional comic storytelling)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>目黒区<rt>めぐろく</rt></ruby>で、11<ruby>日<rt>にち</rt></ruby>、<ruby>秋<rt>あき</rt></ruby>の<ruby>祭<rt>まつ</rt></ruby>り「<ruby>目黒<rt>めぐろ</rt></ruby>のさんま<ruby>祭<rt>まつり</rt></ruby>」が<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "东京目黑区11日将举办“目黑秋刀鱼节”。",
+   "en": "On the 11th, the autumn festival \"Meguro Sanma Festival\" will be held in Meguro Ward, Tokyo.",
+   "t": [17.2, 26.75]
+  },
+  {
+   "ja": "この<ruby>祭<rt>まつ</rt></ruby>りでは、<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>焼<rt>や</rt></ruby>いたサンマを<ruby>食<rt>た</rt></ruby>べることができます。",
+   "zh": "在这个节日上，每年都可以吃到烤秋刀鱼。",
+   "en": "At this festival, people can eat grilled saury every year.",
+   "t": [27.45, 34.65]
+  },
+  {
+   "ja": "サンマは、<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>宮城県<rt>みやぎけん</rt></ruby>の<ruby>気仙沼<rt>けせんぬま</rt></ruby><ruby>市<rt>し</rt></ruby>から<ruby>届<rt>とど</rt></ruby>きます。",
+   "zh": "秋刀鱼从宫城县气仙沼市送来。",
+   "en": "The saury comes from Kesennuma City in Miyagi Prefecture every year.",
+   "t": [35.35, 42.53]
+  },
+  {
+   "ja": "しかし、<ruby>今年<rt>ことし</rt></ruby>は、<ruby>海<rt>うみ</rt></ruby>でとれるサンマがとても<ruby>少<rt>すく</rt></ruby>ないです。",
+   "zh": "但是，今年海里捕到的秋刀鱼非常少。",
+   "en": "However, this year very few saury have been caught in the sea.",
+   "t": [43.23, 50.24]
+  },
+  {
+   "ja": "そのため、<ruby>今年<rt>ことし</rt></ruby>は、<ruby>生<rt>なま</rt></ruby>のサンマではありません。",
+   "zh": "因此，今年不是新鲜的秋刀鱼。",
+   "en": "So this year, the saury will not be fresh.",
+   "t": [50.94, 56.86]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>とれて、<ruby>冷凍<rt>れいとう</rt></ruby>したサンマを<ruby>出<rt>だ</rt></ruby>すことになりました。",
+   "zh": "决定提供去年捕捞后冷冻的秋刀鱼。",
+   "en": "It was decided to serve saury that was caught last year and frozen.",
+   "t": [57.56, 63.68]
+  },
+  {
+   "ja": "<ruby>焼<rt>や</rt></ruby>いたサンマを<ruby>食<rt>た</rt></ruby>べることができるのは、<ruby>目黒区<rt>めぐろく</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいる2500<ruby>人<rt>にん</rt></ruby>です。",
+   "zh": "可以吃到烤秋刀鱼的，是住在目黑区的2500人。",
+   "en": "The grilled saury can be eaten by 2,500 people who live in Meguro Ward.",
+   "t": [64.38, 72.81]
+  },
+  {
+   "ja": "<ruby>大分県<rt>おおいたけん</rt></ruby>のすだちや<ruby>大根<rt>だいこん</rt></ruby>おろしも、いっしょに<ruby>食<rt>た</rt></ruby>べることができます。",
+   "zh": "还可以和大分县的酸橘、萝卜泥一起吃。",
+   "en": "Sudachi citrus from Oita Prefecture and grated daikon radish can also be eaten with it.",
+   "t": [73.51, 80.95]
+  },
+  {
+   "ja": "この<ruby>祭<rt>まつ</rt></ruby>りは、<ruby>落語<rt>らくご</rt></ruby>の「<ruby>目黒<rt>めぐろ</rt></ruby>のさんま」という<ruby>話<rt>はなし</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "这个节日起源于落语《目黑的秋刀鱼》这个故事。",
+   "en": "This festival started from a rakugo story called \"Meguro no Sanma.\"",
+   "t": [81.65, 89.81]
+  }
+ ]
+}

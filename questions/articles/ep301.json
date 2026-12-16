@@ -1,0 +1,79 @@
+{
+ "id": "ep301",
+ "lv": "N5-N4",
+ "date": "2026-11-23",
+ "title": "各地で今シーズン一番の冷え込み、東京は4.9度",
+ "zh": "日本多地迎来入冬最冷早晨，东京4.9度",
+ "en": "Coldest morning of the season across Japan, Tokyo hits 4.9°C",
+ "words": [
+  ["範囲", "はんい", "范围（広い範囲＝大范围）", "range; area (広い範囲 = a wide area)"],
+  ["気温", "きおん", "气温", "air temperature"],
+  ["下がる", "さがる", "下降；降低", "to go down; to drop"],
+  ["都心", "としん", "市中心（多指东京市中心）", "city center; central Tokyo"],
+  ["予想", "よそう", "预测；预想", "forecast; expectation; to expect"],
+  ["差", "さ", "差；差距", "difference; gap"],
+  ["気をつける", "きをつける", "注意；小心", "to be careful; to take care"]
+ ],
+ "s": [
+  {
+   "ja": "3<ruby>連休<rt>れんきゅう</rt></ruby>の<ruby>2日目<rt>ふつかめ</rt></ruby>の22<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>い<ruby>範囲<rt>はんい</rt></ruby>で、とても<ruby>寒<rt>さむ</rt></ruby>くなりました。",
+   "zh": "三连休第二天的22日早上，日本大范围地区都非常寒冷。",
+   "en": "On the morning of the 22nd, the second day of the three-day weekend, it was very cold across a wide area of Japan.",
+   "t": [17.08, 26.96]
+  },
+  {
+   "ja": "<ruby>空<rt>そら</rt></ruby>が<ruby>晴<rt>は</rt></ruby>れて、<ruby>風<rt>かぜ</rt></ruby>も<ruby>弱<rt>よわ</rt></ruby>かったので、<ruby>夜<rt>よる</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>気温<rt>きおん</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "因为天空晴朗、风也很弱，夜间气温大幅下降。",
+   "en": "Because the sky was clear and the wind was weak, the temperature dropped a lot during the night.",
+   "t": [27.66, 36.62]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>では、<ruby>午前<rt>ごぜん</rt></ruby>4<ruby>時<rt>じ</rt></ruby>19<ruby>分<rt>ふん</rt></ruby>に、<ruby>気温<rt>きおん</rt></ruby>が4.9<ruby>度<rt>ど</rt></ruby>になりました。",
+   "zh": "东京市中心在凌晨4点19分，气温降到了4.9度。",
+   "en": "In central Tokyo, the temperature fell to 4.9 degrees at 4:19 a.m.",
+   "t": [37.32, 46.46]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で5<ruby>度<rt>ど</rt></ruby>より<ruby>低<rt>ひく</rt></ruby>くなったのは、<ruby>今<rt>いま</rt></ruby>シーズン<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "东京市中心气温低于5度，这是本季第一次。",
+   "en": "It was the first time this season that central Tokyo went below 5 degrees.",
+   "t": [47.16, 54.58]
+  },
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby>に5<ruby>度<rt>ど</rt></ruby>より<ruby>低<rt>ひく</rt></ruby>くなったのは、5<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "11月气温低于5度，是5年来的第一次。",
+   "en": "It was the first time in 5 years that it went below 5 degrees in November.",
+   "t": [55.28, 61.4]
+  },
+  {
+   "ja": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>市<rt>し</rt></ruby>でも3<ruby>度<rt>ど</rt></ruby>になって、12<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろのような<ruby>寒<rt>さむ</rt></ruby>さになりました。",
+   "zh": "广岛市气温也降到了3度，冷得像12月下旬一样。",
+   "en": "Hiroshima City also fell to 3 degrees, as cold as late December.",
+   "t": [62.1, 70.4]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じ<ruby>広島<rt>ひろしま</rt></ruby><ruby>県<rt>けん</rt></ruby>の<ruby>山<rt>やま</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>では、マイナス2.4<ruby>度<rt>ど</rt></ruby>になった<ruby>所<rt>ところ</rt></ruby>もありました。",
+   "zh": "同在广岛县的山区，有的地方降到了零下2.4度。",
+   "en": "In the mountains of the same Hiroshima Prefecture, some places fell to minus 2.4 degrees.",
+   "t": [71.1, 79.84]
+  },
+  {
+   "ja": "でも、<ruby>昼<rt>ひる</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れて<ruby>暖<rt>あたた</rt></ruby>かくなり、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>では14.7<ruby>度<rt>ど</rt></ruby>まで<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "不过白天天气晴朗、变得暖和，东京市中心气温升到了14.7度。",
+   "en": "But in the daytime it was sunny and warm, and central Tokyo rose to 14.7 degrees.",
+   "t": [80.54, 90.3]
+  },
+  {
+   "ja": "23<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>も、<ruby>関東<rt>かんとう</rt></ruby>から<ruby>西<rt>にし</rt></ruby>の<ruby>地方<rt>ちほう</rt></ruby>では、22<ruby>日<rt>にち</rt></ruby>より<ruby>寒<rt>さむ</rt></ruby>くなる<ruby>所<rt>ところ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いと<ruby>予想<rt>よそう</rt></ruby>されています。",
+   "zh": "预计23日早上，关东以西的地区也有很多地方会比22日更冷。",
+   "en": "On the morning of the 23rd too, many places from Kanto westward are expected to be colder than on the 22nd.",
+   "t": [91, 102.74]
+  },
+  {
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>と<ruby>昼<rt>ひる</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>の<ruby>差<rt>さ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きいので、<ruby>体<rt>からだ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "早上和白天的温差很大，请注意身体。",
+   "en": "The difference between morning and daytime temperatures is large, so please take care of your health.",
+   "t": [103.44, 110.71]
+  }
+ ]
+}

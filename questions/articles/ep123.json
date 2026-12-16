@@ -1,0 +1,104 @@
+{
+ "id": "ep123",
+ "lv": "N4-N3",
+ "date": "2026-08-16",
+ "title": "上野動物園のパンダ舎が解体へ、40年の歴史に幕",
+ "zh": "上野动物园熊猫馆将拆除 40年历史落幕",
+ "en": "Ueno Zoo panda house to be demolished, ending 40 years of history",
+ "words": [
+  ["解体", "かいたい", "拆除；解体", "demolition; dismantling"],
+  ["別れ", "わかれ", "离别；告别", "parting; farewell"],
+  ["生まれ育つ", "うまれそだつ", "出生并长大", "to be born and raised"],
+  ["返還", "へんかん", "归还；返还", "return; giving back"],
+  ["行列", "ぎょうれつ", "队列；长队", "line; queue"],
+  ["人気者", "にんきもの", "红人；宠儿", "popular favorite; star"],
+  ["引っ越す", "ひっこす", "搬家；搬迁", "to move (to a new home)"],
+  ["工事", "こうじ", "施工；工程", "construction work"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>上野動物園<rt>うえのどうぶつえん</rt></ruby>で、<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>パンダが<ruby>暮<rt>く</rt></ruby>らした「パンダ<ruby>舎<rt>しゃ</rt></ruby>」が、あす17<ruby>日<rt>にち</rt></ruby>から<ruby>解体<rt>かいたい</rt></ruby>されることになりました。",
+   "zh": "在东京的上野动物园，熊猫长期生活过的“熊猫馆”将从明天17日起开始拆除。",
+   "en": "At Ueno Zoo in Tokyo, the \"Panda House,\" where pandas lived for a long time, will be demolished starting tomorrow, the 17th.",
+   "t": [18.9, 31.26]
+  },
+  {
+   "ja": "<ruby>解体<rt>かいたい</rt></ruby>を<ruby>前<rt>まえ</rt></ruby>にした16<ruby>日<rt>にち</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby>から<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>動物園<rt>どうぶつえん</rt></ruby>を<ruby>訪<rt>おとず</rt></ruby>れて、<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>最後<rt>さいご</rt></ruby>の<ruby>別<rt>わか</rt></ruby>れを<ruby>告<rt>つ</rt></ruby>げました。",
+   "zh": "拆除前一天的16日，许多人从早上就来到动物园，向充满回忆的地方做最后的告别。",
+   "en": "On the 16th, ahead of the demolition, many people visited the zoo from the morning to say a final goodbye to a place full of memories.",
+   "t": [31.96, 44.35]
+  },
+  {
+   "ja": "このパンダ<ruby>舎<rt>しゃ</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>から<ruby>約<rt>やく</rt></ruby>40<ruby>年前<rt>ねんまえ</rt></ruby>に、<ruby>東園<rt>ひがしえん</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられました。",
+   "zh": "这座熊猫馆建于约40年前，位于东园。",
+   "en": "This Panda House was built in the East Garden about 40 years ago.",
+   "t": [45.05, 53.33]
+  },
+  {
+   "ja": "これまでに、<ruby>合<rt>あ</rt></ruby>わせて10<ruby>頭<rt>とう</rt></ruby>のパンダが、このパンダ<ruby>舎<rt>しゃ</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らしました。",
+   "zh": "到目前为止，共有10只熊猫在这座熊猫馆生活过。",
+   "en": "So far, a total of 10 pandas have lived in this Panda House.",
+   "t": [54.03, 61.49]
+  },
+  {
+   "ja": "2017<ruby>年<rt>ねん</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれて、<ruby>大<rt>おお</rt></ruby>きな<ruby>人気<rt>にんき</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めた「シャンシャン」も、ここで<ruby>生<rt>う</rt></ruby>まれ<ruby>育<rt>そだ</rt></ruby>ちました。",
+   "zh": "2017年出生、深受欢迎的“香香”也是在这里出生长大的。",
+   "en": "\"Xiang Xiang,\" who was born in 2017 and became hugely popular, was also born and raised here.",
+   "t": [62.19, 72.18]
+  },
+  {
+   "ja": "シャンシャンは2023<ruby>年<rt>ねん</rt></ruby>に<ruby>中国<rt>ちゅうごく</rt></ruby>に<ruby>返還<rt>へんかん</rt></ruby>されて、<ruby>今<rt>いま</rt></ruby>は<ruby>中国<rt>ちゅうごく</rt></ruby>で<ruby>暮<rt>く</rt></ruby>らしています。",
+   "zh": "香香于2023年被归还中国，现在生活在中国。",
+   "en": "Xiang Xiang was returned to China in 2023 and now lives in China.",
+   "t": [72.88, 82.38]
+  },
+  {
+   "ja": "<ruby>上野動物園<rt>うえのどうぶつえん</rt></ruby>に、<ruby>日本<rt>にほん</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてのパンダが<ruby>来<rt>き</rt></ruby>たのは、1972<ruby>年<rt>ねん</rt></ruby>のことです。",
+   "zh": "日本第一批熊猫来到上野动物园，是在1972年。",
+   "en": "It was in 1972 that the first pandas in Japan came to Ueno Zoo.",
+   "t": [83.08, 93.18]
+  },
+  {
+   "ja": "<ruby>中国<rt>ちゅうごく</rt></ruby>から<ruby>贈<rt>おく</rt></ruby>られた「カンカン」と「ランラン」を<ruby>見<rt>み</rt></ruby>るために、<ruby>動物園<rt>どうぶつえん</rt></ruby>には<ruby>毎日<rt>まいにち</rt></ruby><ruby>長<rt>なが</rt></ruby>い<ruby>行列<rt>ぎょうれつ</rt></ruby>ができました。",
+   "zh": "为了看中国赠送的“康康”和“兰兰”，动物园每天都排起了长队。",
+   "en": "Long lines formed at the zoo every day to see \"Kang Kang\" and \"Lan Lan,\" who were given by China.",
+   "t": [93.88, 105.26]
+  },
+  {
+   "ja": "それから50<ruby>年<rt>ねん</rt></ruby><ruby>余<rt>あま</rt></ruby>り、パンダはずっと<ruby>動物園<rt>どうぶつえん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby>の<ruby>人気者<rt>にんきもの</rt></ruby>でした。",
+   "zh": "此后50多年来，熊猫一直是动物园里最受欢迎的明星。",
+   "en": "For more than 50 years since then, pandas have always been the most popular animals at the zoo.",
+   "t": [105.96, 114.43]
+  },
+  {
+   "ja": "パンダたちは、2020<ruby>年<rt>ねん</rt></ruby>に、<ruby>西園<rt>にしえん</rt></ruby>にできた<ruby>新<rt>あたら</rt></ruby>しい<ruby>施設<rt>しせつ</rt></ruby>「パンダのもり」に<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しました。",
+   "zh": "熊猫们于2020年搬到了西园新建的设施“熊猫森林”。",
+   "en": "In 2020, the pandas moved to \"Panda no Mori,\" a new facility built in the West Garden.",
+   "t": [115.13, 125.72]
+  },
+  {
+   "ja": "そのあと、<ruby>東園<rt>ひがしえん</rt></ruby>の<ruby>古<rt>ふる</rt></ruby>いパンダ<ruby>舎<rt>しゃ</rt></ruby>は、<ruby>使<rt>つか</rt></ruby>われていませんでした。",
+   "zh": "那之后，东园的旧熊猫馆一直没有使用。",
+   "en": "After that, the old Panda House in the East Garden was not used.",
+   "t": [126.42, 134]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、パンダ<ruby>舎<rt>しゃ</rt></ruby>の<ruby>半世紀<rt>はんせいき</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>するパネル<ruby>展<rt>てん</rt></ruby>を、16<ruby>日<rt>にち</rt></ruby>まで<ruby>開<rt>ひら</rt></ruby>きました。",
+   "zh": "动物园举办了介绍熊猫馆半个世纪历史的展板展览，一直持续到16日。",
+   "en": "The zoo held a panel exhibition introducing the half-century history of the Panda House until the 16th.",
+   "t": [134.7, 145.19]
+  },
+  {
+   "ja": "<ruby>訪<rt>おとず</rt></ruby>れた<ruby>人<rt>ひと</rt></ruby>は、「<ruby>最後<rt>さいご</rt></ruby>に<ruby>見<rt>み</rt></ruby>ることができてよかった」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "来访的人说：“最后能看到真是太好了。”",
+   "en": "Visitors said, \"I'm glad I could see it one last time.\"",
+   "t": [145.89, 153.88]
+  },
+  {
+   "ja": "<ruby>解体<rt>かいたい</rt></ruby>の<ruby>工事<rt>こうじ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の2<ruby>月<rt>がつ</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>く<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "拆除工程预计将持续到明年2月。",
+   "en": "The demolition work is scheduled to continue until February next year.",
+   "t": [154.58, 161.01]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "ep203",
+ "lv": "N5-N4",
+ "date": "2026-10-05",
+ "title": "柔道世界選手権、古賀若菜が初の金メダル",
+ "zh": "柔道世锦赛古贺若菜首夺金牌",
+ "en": "Wakana Koga wins her first judo world title",
+ "words": [
+  ["始まる", "はじまる", "开始", "to begin, to start"],
+  ["大会", "たいかい", "大赛，比赛大会", "tournament, competition"],
+  ["金メダル", "きんメダル", "金牌", "gold medal"],
+  ["出身", "しゅっしん", "出身，籍贯", "hometown, coming from"],
+  ["今回", "こんかい", "这次", "this time"],
+  ["優勝", "ゆうしょう", "冠军，夺冠", "winning first place, championship"],
+  ["技", "わざ", "招数，技巧", "technique, skill"],
+  ["準決勝", "じゅんけっしょう", "半决赛", "semifinal"],
+  ["決勝", "けっしょう", "决赛", "final (match)"],
+  ["銅メダル", "どうメダル", "铜牌", "bronze medal"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>柔道<rt>じゅうどう</rt></ruby>の<ruby>世界選手権<rt>せかいせんしゅけん</rt></ruby>が、<ruby>4日<rt>よっか</rt></ruby>、アゼルバイジャンのバクーで<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "柔道世界锦标赛4日在阿塞拜疆的巴库开幕了。",
+   "en": "The World Judo Championships began on the 4th in Baku, Azerbaijan.",
+   "t": [16.74, 25.12]
+  },
+  {
+   "ja": "<ruby>大会<rt>たいかい</rt></ruby>は<ruby>8日間<rt>ようかかん</rt></ruby>で、<ruby>世界<rt>せかい</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>試合<rt>しあい</rt></ruby>をします。",
+   "zh": "大赛为期8天，世界各地的选手将进行比赛。",
+   "en": "The tournament lasts 8 days, and athletes from around the world will compete.",
+   "t": [25.82, 32.3]
+  },
+  {
+   "ja": "<ruby>女子<rt>じょし</rt></ruby>48キロ<ruby>級<rt>きゅう</rt></ruby>で、<ruby>古賀<rt>こが</rt></ruby><ruby>若菜<rt>わかな</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>金<rt>きん</rt></ruby>メダルを<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "在女子48公斤级比赛中，古贺若菜选手获得了金牌。",
+   "en": "In the women's 48-kilogram class, Wakana Koga won the gold medal.",
+   "t": [33, 40.58]
+  },
+  {
+   "ja": "<ruby>古賀<rt>こが</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は25<ruby>歳<rt>さい</rt></ruby>で、<ruby>福岡県<rt>ふくおかけん</rt></ruby>の<ruby>出身<rt>しゅっしん</rt></ruby>です。",
+   "zh": "古贺选手25岁，来自福冈县。",
+   "en": "Koga is 25 years old and is from Fukuoka Prefecture.",
+   "t": [41.28, 47.72]
+  },
+  {
+   "ja": "<ruby>古賀<rt>こが</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>世界選手権<rt>せかいせんしゅけん</rt></ruby>に<ruby>出<rt>で</rt></ruby>たのは、<ruby>今回<rt>こんかい</rt></ruby>で5<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "古贺选手参加世界锦标赛，这次是第5次。",
+   "en": "This is the 5th time Koga has competed at the World Championships.",
+   "t": [48.42, 55.52]
+  },
+  {
+   "ja": "<ruby>古賀<rt>こが</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>まで<ruby>一度<rt>いちど</rt></ruby>も<ruby>世界選手権<rt>せかいせんしゅけん</rt></ruby>で<ruby>優勝<rt>ゆうしょう</rt></ruby>したことがありませんでした。",
+   "zh": "古贺选手以前一次也没有在世界锦标赛上夺冠过。",
+   "en": "Koga had never won a World Championship before.",
+   "t": [56.22, 65.05]
+  },
+  {
+   "ja": "<ruby>古賀<rt>こが</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>得意<rt>とくい</rt></ruby>な<ruby>足<rt>あし</rt></ruby>の<ruby>技<rt>わざ</rt></ruby>などを<ruby>使<rt>つか</rt></ruby>って、5つの<ruby>試合<rt>しあい</rt></ruby>に<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "古贺选手运用擅长的脚上技术等，赢下了全部5场比赛。",
+   "en": "Koga won all five of her matches, using techniques such as her favorite foot techniques.",
+   "t": [65.75, 74.75]
+  },
+  {
+   "ja": "<ruby>準決勝<rt>じゅんけっしょう</rt></ruby>では、パリオリンピックで<ruby>銀<rt>ぎん</rt></ruby>メダルを<ruby>取<rt>と</rt></ruby>ったモンゴルの<ruby>選手<rt>せんしゅ</rt></ruby>に<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "在半决赛中，她战胜了在巴黎奥运会上获得银牌的蒙古选手。",
+   "en": "In the semifinal, she beat a Mongolian athlete who won a silver medal at the Paris Olympics.",
+   "t": [75.45, 84.07]
+  },
+  {
+   "ja": "<ruby>決勝<rt>けっしょう</rt></ruby>の<ruby>相手<rt>あいて</rt></ruby>は、イタリアの<ruby>選手<rt>せんしゅ</rt></ruby>でした。",
+   "zh": "决赛的对手是意大利选手。",
+   "en": "Her opponent in the final was an athlete from Italy.",
+   "t": [84.77, 90.12]
+  },
+  {
+   "ja": "<ruby>男子<rt>だんし</rt></ruby>60キロ<ruby>級<rt>きゅう</rt></ruby>では、<ruby>永山<rt>ながやま</rt></ruby><ruby>竜樹<rt>りゅうじゅ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>銅<rt>どう</rt></ruby>メダルを<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "在男子60公斤级比赛中，永山龙树选手获得了铜牌。",
+   "en": "In the men's 60-kilogram class, Ryuju Nagayama won the bronze medal.",
+   "t": [90.82, 98.67]
+  }
+ ]
+}

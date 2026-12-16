@@ -1,0 +1,113 @@
+{
+ "id": "ep009",
+ "lv": "N5-N4",
+ "date": "2026-05-30",
+ "title": "名探偵コナンの映画、大ヒット",
+ "zh": "《名侦探柯南》新剧场版票房大卖",
+ "en": "New Detective Conan movie is a big hit",
+ "words": [
+  ["人気", "にんき", "人气；受欢迎", "popular; popularity"],
+  ["大人", "おとな", "大人；成年人", "adult"],
+  ["続く", "つづく", "持续；继续", "to continue; to last"],
+  ["新しい", "あたらしい", "新的", "new"],
+  ["映画館", "えいがかん", "电影院", "movie theater"],
+  ["映画", "えいが", "电影", "movie; film"],
+  ["超える", "こえる", "超过", "to exceed; to go over"],
+  ["数字", "すうじ", "数字", "number; figure"],
+  ["初めて", "はじめて", "第一次；首次", "for the first time"],
+  ["世界", "せかい", "世界", "the world"],
+  ["楽しみ", "たのしみ", "期待；乐趣", "looking forward to; pleasure"]
+ ],
+ "s": [
+  {
+   "ja": "アニメ「<ruby>名探偵<rt>めいたんてい</rt></ruby>コナン」の、<ruby>映画<rt>えいが</rt></ruby>のニュースです。",
+   "zh": "这是关于动画《名侦探柯南》电影的新闻。",
+   "en": "This is news about a movie of the anime \"Detective Conan.\"",
+   "t": [15.56, 21.04]
+  },
+  {
+   "ja": "コナンは、とても<ruby>人気<rt>にんき</rt></ruby>があるアニメです。",
+   "zh": "柯南是非常有人气的动画。",
+   "en": "Conan is a very popular anime.",
+   "t": [21.74, 26.42]
+  },
+  {
+   "ja": "<ruby>子供<rt>こども</rt></ruby>から<ruby>大人<rt>おとな</rt></ruby>まで、みんなが<ruby>好<rt>す</rt></ruby>きです。",
+   "zh": "从小孩到大人，大家都喜欢。",
+   "en": "Everyone, from children to adults, loves it.",
+   "t": [27.12, 31.68]
+  },
+  {
+   "ja": "コナンのアニメは、30<ruby>年以上<rt>ねんいじょう</rt></ruby>、<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "柯南的动画已经持续了30多年。",
+   "en": "The Conan anime has continued for more than 30 years.",
+   "t": [32.38, 38.18]
+  },
+  {
+   "ja": "<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>春<rt>はる</rt></ruby>に、<ruby>新<rt>あたら</rt></ruby>しい<ruby>映画<rt>えいが</rt></ruby>が<ruby>出<rt>で</rt></ruby>ます。",
+   "zh": "每年春天都会推出新的电影。",
+   "en": "Every year, a new movie comes out in the spring.",
+   "t": [38.88, 44.14]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>も、<ruby>新<rt>あたら</rt></ruby>しい<ruby>映画<rt>えいが</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "今年也推出了新电影。",
+   "en": "This year, too, a new movie came out.",
+   "t": [44.84, 49.06]
+  },
+  {
+   "ja": "<ruby>4月<rt>しがつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>から、<ruby>映画館<rt>えいがかん</rt></ruby>で<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "从4月10日起在电影院上映了。",
+   "en": "It opened in movie theaters on April 10.",
+   "t": [49.76, 54.73]
+  },
+  {
+   "ja": "たくさんの<ruby>人<rt>ひと</rt></ruby>が、<ruby>映画館<rt>えいがかん</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。",
+   "zh": "很多人去了电影院。",
+   "en": "Many people went to the movie theaters.",
+   "t": [55.43, 60.11]
+  },
+  {
+   "ja": "この<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、740<ruby>万人<rt>まんにん</rt></ruby>です。",
+   "zh": "看过这部电影的人有740万人。",
+   "en": "7.4 million people have seen this movie.",
+   "t": [60.81, 66.5]
+  },
+  {
+   "ja": "お<ruby>金<rt>かね</rt></ruby>は、108<ruby>億円<rt>おくえん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "票房收入超过了108亿日元。",
+   "en": "It has earned more than 10.8 billion yen.",
+   "t": [67.2, 71.95]
+  },
+  {
+   "ja": "これは、とても<ruby>大<rt>おお</rt></ruby>きい<ruby>数字<rt>すうじ</rt></ruby>です。",
+   "zh": "这是一个非常大的数字。",
+   "en": "This is a very big number.",
+   "t": [72.65, 76.92]
+  },
+  {
+   "ja": "コナンの<ruby>映画<rt>えいが</rt></ruby>は、4<ruby>年<rt>ねん</rt></ruby>、<ruby>続<rt>つづ</rt></ruby>けて100<ruby>億円<rt>おくえん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "柯南的电影连续4年票房超过了100亿日元。",
+   "en": "The Conan movies have exceeded 10 billion yen for four years in a row.",
+   "t": [77.62, 84.13]
+  },
+  {
+   "ja": "これは、<ruby>日本<rt>にほん</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>で、<ruby>初<rt>はじ</rt></ruby>めてのことです。",
+   "zh": "这在日本电影中是头一次。",
+   "en": "This is the first time this has happened for a Japanese movie.",
+   "t": [84.83, 90.42]
+  },
+  {
+   "ja": "コナンは、<ruby>世界<rt>せかい</rt></ruby>でも<ruby>人気<rt>にんき</rt></ruby>があります。",
+   "zh": "柯南在世界上也很有人气。",
+   "en": "Conan is also popular around the world.",
+   "t": [91.12, 95.56]
+  },
+  {
+   "ja": "ファンは、<ruby>次<rt>つぎ</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>も<ruby>楽<rt>たの</rt></ruby>しみにしています。",
+   "zh": "粉丝们也很期待下一部电影。",
+   "en": "Fans are looking forward to the next movie too.",
+   "t": [96.26, 101.42]
+  }
+ ]
+}

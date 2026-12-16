@@ -1,0 +1,102 @@
+{
+ "id": "ep254",
+ "lv": "N4-N3",
+ "date": "2026-10-30",
+ "title": "「千鳥饅頭」の千鳥屋本家、破産へ",
+ "zh": "“千鸟馒头”千鸟屋本家将破产",
+ "en": "Chidoriya Honke, maker of Chidori Manju, heads for bankruptcy",
+ "words": [
+  ["破産", "はさん", "破产", "bankruptcy"],
+  ["歴史", "れきし", "历史", "history"],
+  ["老舗", "しにせ", "老字号", "long-established shop"],
+  ["おみやげ", "おみやげ", "伴手礼，特产", "souvenir"],
+  ["経営", "けいえい", "经营", "business management"],
+  ["原因", "げんいん", "原因", "cause"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["立て直す", "たてなおす", "重建，重整", "to rebuild, to restore"],
+  ["裁判所", "さいばんしょ", "法院", "court of law"],
+  ["手続き", "てつづき", "手续，程序", "procedure"],
+  ["借金", "しゃっきん", "债务，欠款", "debt"],
+  ["引き継ぐ", "ひきつぐ", "接手，继承", "to take over"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>福岡県<rt>ふくおかけん</rt></ruby>の<ruby>有名<rt>ゆうめい</rt></ruby>なお<ruby>菓子<rt>かし</rt></ruby>「<ruby>千鳥<rt>ちどり</rt></ruby><ruby>饅頭<rt>まんじゅう</rt></ruby>」を<ruby>作<rt>つく</rt></ruby>っている<ruby>会社<rt>かいしゃ</rt></ruby>が、<ruby>破産<rt>はさん</rt></ruby>することになりそうです。",
+   "zh": "福冈县的著名点心“千鸟馒头”的制造公司看来将要破产。",
+   "en": "The company that makes \"Chidori Manju,\" a famous sweet from Fukuoka Prefecture, is likely to go bankrupt.",
+   "t": [20.01, 30.33]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は「<ruby>千鳥<rt>ちどり</rt></ruby><ruby>屋<rt>や</rt></ruby><ruby>本家<rt>ほんけ</rt></ruby>」で、<ruby>福岡県<rt>ふくおかけん</rt></ruby>の<ruby>飯塚市<rt>いいづかし</rt></ruby>にあります。",
+   "zh": "公司名叫“千鸟屋本家”，位于福冈县饭塚市。",
+   "en": "The company's name is \"Chidoriya Honke,\" and it is in Iizuka City, Fukuoka Prefecture.",
+   "t": [31.03, 38.97]
+  },
+  {
+   "ja": "<ruby>千鳥<rt>ちどり</rt></ruby><ruby>屋<rt>や</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>はとても<ruby>古<rt>ふる</rt></ruby>く、<ruby>始<rt>はじ</rt></ruby>まりは1630<ruby>年<rt>ねん</rt></ruby>です。",
+   "zh": "千鸟屋历史悠久，始于1630年。",
+   "en": "Chidoriya has a very long history, beginning in 1630.",
+   "t": [39.67, 47.5]
+  },
+  {
+   "ja": "およそ400<ruby>年<rt>ねん</rt></ruby>も<ruby>続<rt>つづ</rt></ruby>いてきた、<ruby>老舗<rt>しにせ</rt></ruby>のお<ruby>菓子屋<rt>かしや</rt></ruby>さんです。",
+   "zh": "这是一家延续了大约400年的老字号点心店。",
+   "en": "It is a long-established sweets shop that has continued for about 400 years.",
+   "t": [48.2, 55.11]
+  },
+  {
+   "ja": "<ruby>千鳥<rt>ちどり</rt></ruby><ruby>饅頭<rt>まんじゅう</rt></ruby>は、<ruby>福岡<rt>ふくおか</rt></ruby>のおみやげとして、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>に<ruby>知<rt>し</rt></ruby>られています。",
+   "zh": "千鸟馒头作为福冈的伴手礼，广为人知。",
+   "en": "Chidori Manju is known to many people as a souvenir from Fukuoka.",
+   "t": [55.81, 63.9]
+  },
+  {
+   "ja": "しかし、コロナの<ruby>間<rt>あいだ</rt></ruby>に<ruby>借<rt>か</rt></ruby>りたお<ruby>金<rt>かね</rt></ruby>で、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>経営<rt>けいえい</rt></ruby>が<ruby>苦<rt>くる</rt></ruby>しくなりました。",
+   "zh": "但是，由于新冠期间借的钱，公司经营变得困难。",
+   "en": "However, because of money it borrowed during the COVID period, the company's business became difficult.",
+   "t": [64.6, 73.21]
+  },
+  {
+   "ja": "<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がったことや、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をする<ruby>人<rt>ひと</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ったことも、<ruby>原因<rt>げんいん</rt></ruby>だと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说物价上涨、购物的人减少也是原因。",
+   "en": "Rising prices and fewer people shopping are also said to be causes.",
+   "t": [73.91, 83.2]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>い<ruby>時<rt>とき</rt></ruby>は65ありましたが、44まで<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "店铺数量最多时有65家，后来减少到44家。",
+   "en": "At its peak, it had 65 shops, but the number fell to 44.",
+   "t": [83.9, 92.42]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby>の2<ruby>月<rt>がつ</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>立<rt>た</rt></ruby>て<ruby>直<rt>なお</rt></ruby>すための<ruby>手続<rt>てつづ</rt></ruby>きを、<ruby>裁判所<rt>さいばんしょ</rt></ruby>に<ruby>申<rt>もう</rt></ruby>し<ruby>立<rt>た</rt></ruby>てていました。",
+   "zh": "公司今年2月曾向法院申请了重整公司的手续。",
+   "en": "In February this year, the company had applied to the court for a procedure to rebuild the company.",
+   "t": [93.12, 103.06]
+  },
+  {
+   "ja": "しかし、<ruby>福岡<rt>ふくおか</rt></ruby>の<ruby>裁判所<rt>さいばんしょ</rt></ruby>は10<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>、この<ruby>手続<rt>てつづ</rt></ruby>きをやめると<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "但是，福冈的法院在10月13日决定终止这一手续。",
+   "en": "However, on October 13, the court in Fukuoka decided to end this procedure.",
+   "t": [103.76, 113.26]
+  },
+  {
+   "ja": "<ruby>借金<rt>しゃっきん</rt></ruby>は、グループの4つの<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせて、およそ22<ruby>億<rt>おく</rt></ruby>7000<ruby>万円<rt>まんえん</rt></ruby>です。",
+   "zh": "集团4家公司的债务合计约22亿7000万日元。",
+   "en": "The debt totals about 2.27 billion yen across the group's four companies.",
+   "t": [113.96, 123.56]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>は、<ruby>親<rt>しん</rt></ruby>せきが<ruby>経営<rt>けいえい</rt></ruby>する<ruby>別<rt>べつ</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>「<ruby>千鳥<rt>ちどり</rt></ruby><ruby>屋<rt>や</rt></ruby><ruby>宗家<rt>そうけ</rt></ruby>」が、<ruby>店<rt>みせ</rt></ruby>や<ruby>工場<rt>こうじょう</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>き<ruby>継<rt>つ</rt></ruby>いで、<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けています。",
+   "zh": "现在，由亲属经营的另一家公司“千鸟屋宗家”接手了店铺和工厂，继续营业。",
+   "en": "Now, a separate company run by relatives, \"Chidoriya Soke,\" has taken over the shops and factory and is continuing business.",
+   "t": [124.26, 137.03]
+  },
+  {
+   "ja": "そのため、<ruby>店<rt>みせ</rt></ruby>では<ruby>今<rt>いま</rt></ruby>も、いつもどおり<ruby>千鳥<rt>ちどり</rt></ruby><ruby>饅頭<rt>まんじゅう</rt></ruby>を<ruby>買<rt>か</rt></ruby>うことができます。",
+   "zh": "因此，现在在店里仍然可以像往常一样买到千鸟馒头。",
+   "en": "Because of that, Chidori Manju can still be bought at the shops as usual.",
+   "t": [137.73, 146.1]
+  }
+ ]
+}

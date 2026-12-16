@@ -1,0 +1,90 @@
+{
+ "id": "ep237",
+ "lv": "N5-N4",
+ "date": "2026-10-22",
+ "title": "JR東日本、スマホで払う「テッペイ」が始まる",
+ "zh": "JR东日本手机支付“Teppay”上线",
+ "en": "JR East launches Teppay smartphone payment",
+ "words": [
+  ["払う", "はらう", "付款，支付", "to pay"],
+  ["名前", "なまえ", "名字，名称", "name"],
+  ["使う", "つかう", "使用", "to use"],
+  ["入れる", "いれる", "放入；安装", "to put in; to install"],
+  ["店", "みせ", "商店", "shop, store"],
+  ["見せる", "みせる", "给……看，出示", "to show"],
+  ["万", "まん", "万", "ten thousand"],
+  ["高い", "たかい", "贵；高", "expensive; high"],
+  ["買い物", "かいもの", "购物", "shopping"],
+  ["確認", "かくにん", "确认", "confirmation, check"],
+  ["家族", "かぞく", "家人，家庭", "family"],
+  ["友達", "ともだち", "朋友", "friend"],
+  ["送る", "おくる", "发送，寄", "to send"],
+  ["以上", "いじょう", "以上", "or more, at least"],
+  ["もらう", "もらう", "得到，收到", "to receive"],
+  ["来年", "らいねん", "明年", "next year"],
+  ["春", "はる", "春天", "spring"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>20日<rt>はつか</rt></ruby>から、<ruby>新<rt>あたら</rt></ruby>しいお<ruby>金<rt>かね</rt></ruby>の<ruby>払<rt>はら</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "JR东日本从20日开始推出了新的付款方式。",
+   "en": "JR East started a new way to pay from the 20th.",
+   "t": [18.02, 26.7]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>は「テッペイ」です。スマートフォンのアプリで<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "名字叫“テッペイ（teppay）”，用智能手机的应用程序使用。",
+   "en": "It is called \"teppay.\" It is used with a smartphone app.",
+   "t": [27.4, 34.94]
+  },
+  {
+   "ja": "モバイルSuicaのアプリを<ruby>使<rt>つか</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>は、<ruby>新<rt>あたら</rt></ruby>しいアプリを<ruby>入<rt>い</rt></ruby>れなくてもいいです。",
+   "zh": "正在使用Mobile Suica应用的人，不用安装新的应用。",
+   "en": "People who use the Mobile Suica app do not need to install a new app.",
+   "t": [35.64, 44.02]
+  },
+  {
+   "ja": "お<ruby>店<rt>みせ</rt></ruby>でスマートフォンの<ruby>画面<rt>がめん</rt></ruby>のコードを<ruby>見<rt>み</rt></ruby>せて、お<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>います。",
+   "zh": "在店里出示手机屏幕上的二维码来付款。",
+   "en": "At stores, you pay by showing a code on your smartphone screen.",
+   "t": [44.72, 51.84]
+  },
+  {
+   "ja": "Suicaでは、2<ruby>万円<rt>まんえん</rt></ruby>までしかお<ruby>金<rt>かね</rt></ruby>を<ruby>入<rt>い</rt></ruby>れることができません。",
+   "zh": "Suica里最多只能存2万日元。",
+   "en": "With Suica, you can only load up to 20,000 yen.",
+   "t": [52.54, 59.22]
+  },
+  {
+   "ja": "テッペイでは、2<ruby>万円<rt>まんえん</rt></ruby>より<ruby>高<rt>たか</rt></ruby>い<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>もできるようになりました。",
+   "zh": "用テッペイ，现在也可以买2万日元以上的东西了。",
+   "en": "With teppay, you can now make purchases of more than 20,000 yen.",
+   "t": [59.92, 67.02]
+  },
+  {
+   "ja": "マイナンバーカードで<ruby>確認<rt>かくにん</rt></ruby>すると、30<ruby>万円<rt>まんえん</rt></ruby>まで<ruby>使<rt>つか</rt></ruby>うことができます。",
+   "zh": "用个人编号卡（My Number卡）确认身份后，最多可以使用30万日元。",
+   "en": "If you verify your identity with your My Number Card, you can use up to 300,000 yen.",
+   "t": [67.72, 75.59]
+  },
+  {
+   "ja": "<ruby>家族<rt>かぞく</rt></ruby>や<ruby>友達<rt>ともだち</rt></ruby>に、お<ruby>金<rt>かね</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ることもできます。",
+   "zh": "还可以给家人和朋友转钱。",
+   "en": "You can also send money to family and friends.",
+   "t": [76.29, 82.15]
+  },
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>からは、500<ruby>円<rt>えん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をすると、20%のポイントがもらえます。",
+   "zh": "从11月4日起，购物满500日元以上可以获得20%的积分。",
+   "en": "From November 4, if you shop for 500 yen or more, you will get 20% in points.",
+   "t": [82.85, 93.07]
+  },
+  {
+   "ja": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>には、PASMOのアプリでも<ruby>使<rt>つか</rt></ruby>えるようになる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "预计明年春天在PASMO的应用里也可以使用。",
+   "en": "It is scheduled to become usable in the PASMO app next spring as well.",
+   "t": [93.77, 100.88]
+  }
+ ]
+}

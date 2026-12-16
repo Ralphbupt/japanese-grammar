@@ -1,0 +1,105 @@
+{
+ "id": "ep306",
+ "lv": "N4-N3",
+ "date": "2026-11-25",
+ "title": "JR芸備線の一部、国が初の「バス転換」案",
+ "zh": "JR艺备线部分区间，政府首次提出改为巴士",
+ "en": "Japan proposes buses for part of the JR Geibi Line, a first",
+ "words": [
+  ["結ぶ", "むすぶ", "连接", "to connect; to link"],
+  ["区間", "くかん", "区间", "section (of a line or road)"],
+  ["適当", "てきとう", "适当；合适", "suitable; appropriate"],
+  ["平均", "へいきん", "平均", "average"],
+  ["話し合い", "はなしあい", "商谈；协商", "discussion; talks"],
+  ["足りない", "たりない", "不够；不足", "not enough; to be short of"],
+  ["災害", "さいがい", "灾害", "disaster"],
+  ["本数", "ほんすう", "班次数", "number of runs (trains, buses)"],
+  ["方針", "ほうしん", "方针", "policy; plan of action"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>県<rt>けん</rt></ruby>と<ruby>岡山県<rt>おかやまけん</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶJR<ruby>芸備線<rt>げいびせん</rt></ruby>について、<ruby>国<rt>くに</rt></ruby>は<ruby>24日<rt>にじゅうよっか</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しい<ruby>案<rt>あん</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>しました。",
+   "zh": "关于连接广岛县和冈山县的JR艺备线，日本政府24日提出了一项新方案。",
+   "en": "On the 24th, the national government presented a new plan for the JR Geibi Line, which links Hiroshima and Okayama prefectures.",
+   "t": [15.42, 27.3]
+  },
+  {
+   "ja": "<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>区間<rt>くかん</rt></ruby>を、<ruby>鉄道<rt>てつどう</rt></ruby>からバスに<ruby>変<rt>か</rt></ruby>えるのが<ruby>適当<rt>てきとう</rt></ruby>だという<ruby>案<rt>あん</rt></ruby>です。",
+   "zh": "方案认为，部分区间由铁路改为巴士比较合适。",
+   "en": "The plan says it would be appropriate to change part of the line from rail to buses.",
+   "t": [28, 35.8]
+  },
+  {
+   "ja": "<ruby>対象<rt>たいしょう</rt></ruby>は、<ruby>岡山県<rt>おかやまけん</rt></ruby><ruby>新見<rt>にいみ</rt></ruby><ruby>市<rt>し</rt></ruby>から<ruby>広島<rt>ひろしま</rt></ruby><ruby>県<rt>けん</rt></ruby><ruby>庄原市<rt>しょうばらし</rt></ruby>までの68.5キロの<ruby>区間<rt>くかん</rt></ruby>です。",
+   "zh": "对象是从冈山县新见市到广岛县庄原市的68.5公里区间。",
+   "en": "It covers a 68.5-kilometer section from Niimi in Okayama Prefecture to Shobara in Hiroshima Prefecture.",
+   "t": [36.5, 46.8]
+  },
+  {
+   "ja": "この<ruby>区間<rt>くかん</rt></ruby>は<ruby>山<rt>やま</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>走<rt>はし</rt></ruby>っていて、<ruby>乗<rt>の</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>がとても<ruby>少<rt>すく</rt></ruby>なくなっています。",
+   "zh": "这一区间在山里行驶，乘客已经变得非常少。",
+   "en": "This section runs through the mountains, and very few people ride it now.",
+   "t": [47.5, 55.56]
+  },
+  {
+   "ja": "<ruby>1日<rt>いちにち</rt></ruby>の<ruby>乗客<rt>じょうきゃく</rt></ruby>は、<ruby>平均<rt>へいきん</rt></ruby>で62<ruby>人<rt>にん</rt></ruby>だけです。",
+   "zh": "每天的乘客平均只有62人。",
+   "en": "On average, it carries only 62 passengers a day.",
+   "t": [56.26, 62.6]
+  },
+  {
+   "ja": "この<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いは、JR<ruby>西日本<rt>にしにほん</rt></ruby>が<ruby>国<rt>くに</rt></ruby>に<ruby>求<rt>もと</rt></ruby>めて、2024<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "这场协商是JR西日本向政府提出要求后，于2024年开始的。",
+   "en": "These talks began in 2024 after JR West asked the government for them.",
+   "t": [63.3, 73.11]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ったこの<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いで、バスに<ruby>変<rt>か</rt></ruby>える<ruby>案<rt>あん</rt></ruby>が<ruby>出<rt>で</rt></ruby>たのは、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "在有政府参与的这类协商中，提出改为巴士的方案，在全国还是第一次。",
+   "en": "It is the first time in Japan that a plan to switch to buses has come out of talks like these that include the government.",
+   "t": [73.81, 82.76]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>の<ruby>計算<rt>けいさん</rt></ruby>では、バスにすると、1<ruby>年<rt>ねん</rt></ruby>にかかるお<ruby>金<rt>かね</rt></ruby>が、<ruby>鉄道<rt>てつどう</rt></ruby>より5<ruby>億<rt>おく</rt></ruby>3000<ruby>万円<rt>まんえん</rt></ruby>ぐらい<ruby>少<rt>すく</rt></ruby>なくなります。",
+   "zh": "根据政府的估算，改成巴士的话，每年的费用比铁路少大约5亿3000万日元。",
+   "en": "By the government's calculation, switching to buses would cost about 530 million yen less a year than the railway.",
+   "t": [83.46, 95.78]
+  },
+  {
+   "ja": "また、<ruby>線路<rt>せんろ</rt></ruby>や<ruby>設備<rt>せつび</rt></ruby>を<ruby>直<rt>なお</rt></ruby>す<ruby>人<rt>ひと</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくなっていることも、<ruby>理由<rt>りゆう</rt></ruby>に<ruby>挙<rt>あ</rt></ruby>げました。",
+   "zh": "此外，政府还把修理铁轨和设备的人手越来越不足也列为理由。",
+   "en": "It also gave as a reason that there are no longer enough people to repair the tracks and equipment.",
+   "t": [96.48, 105.19]
+  },
+  {
+   "ja": "<ruby>大雨<rt>おおあめ</rt></ruby>などの<ruby>災害<rt>さいがい</rt></ruby>のときも、バスのほうが<ruby>早<rt>はや</rt></ruby>く<ruby>動<rt>うご</rt></ruby>けると<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "政府还说明，在暴雨等灾害发生时，巴士也能更快地恢复运行。",
+   "en": "It also explains that in disasters such as heavy rain, buses can get moving again sooner.",
+   "t": [105.89, 114.34]
+  },
+  {
+   "ja": "JR<ruby>西日本<rt>にしにほん</rt></ruby>は、バスに<ruby>変<rt>か</rt></ruby>わる<ruby>場合<rt>ばあい</rt></ruby>、<ruby>地元<rt>じもと</rt></ruby>の<ruby>市<rt>し</rt></ruby>に、<ruby>合<rt>あ</rt></ruby>わせて<ruby>約<rt>やく</rt></ruby>19<ruby>億円<rt>おくえん</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す<ruby>考<rt>かんが</rt></ruby>えを<ruby>示<rt>しめ</rt></ruby>しました。",
+   "zh": "JR西日本表示，如果改为巴士，将向当地的市共提供约19亿日元。",
+   "en": "JR West said that if the line switches to buses, it plans to give the local cities about 1.9 billion yen in total.",
+   "t": [115.04, 127.16]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>地元<rt>じもと</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、<ruby>鉄道<rt>てつどう</rt></ruby>を<ruby>残<rt>のこ</rt></ruby>してほしいという<ruby>声<rt>こえ</rt></ruby>もあります。",
+   "zh": "另一方面，当地也有人希望保留铁路。",
+   "en": "Meanwhile, some local people want the railway to stay.",
+   "t": [127.86, 136.54]
+  },
+  {
+   "ja": "「バスになったら、あとで<ruby>本数<rt>ほんすう</rt></ruby>が<ruby>減<rt>へ</rt></ruby>るのではないか」と<ruby>心配<rt>しんぱい</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>もいます。",
+   "zh": "也有人担心：“改成巴士以后，班次会不会慢慢减少？”",
+   "en": "Some also worry, \"If it becomes a bus, won't the number of runs be cut later?\"",
+   "t": [137.24, 145.88]
+  },
+  {
+   "ja": "<ruby>最終的<rt>さいしゅうてき</rt></ruby>な<ruby>方針<rt>ほうしん</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>までに<ruby>決<rt>き</rt></ruby>まる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "最终方针预计在明年3月之前决定。",
+   "en": "The final policy is scheduled to be decided by next March.",
+   "t": [146.58, 153.95]
+  }
+ ]
+}

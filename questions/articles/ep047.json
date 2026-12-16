@@ -1,0 +1,77 @@
+{
+ "id": "ep047",
+ "lv": "N5-N4",
+ "date": "2026-07-04",
+ "title": "埼玉・飯能のムーミンバレーパークで夏の水遊びイベント開幕、「ニョロニョロ」のスコールで涼しく",
+ "zh": "埼玉饭能姆明山谷乐园夏季玩水活动开幕",
+ "en": "Moominvalley Park in Saitama opens summer water play event",
+ "words": [
+  ["北欧", "ほくおう", "北欧", "Northern Europe; the Nordic region"],
+  ["夏", "なつ", "夏天", "summer"],
+  ["続く", "つづく", "持续；继续", "to continue; to go on"],
+  ["広さ", "ひろさ", "面积；大小", "size; area; width"],
+  ["仲間", "なかま", "伙伴；同伴", "friend; companion; fellow member"],
+  ["かみなり", "かみなり", "雷", "thunder"],
+  ["涼しい", "すずしい", "凉爽", "cool (pleasantly)"],
+  ["雪", "ゆき", "雪", "snow"],
+  ["過ごす", "すごす", "度过", "to spend (time); to pass (time)"],
+  ["浴びる", "あびる", "淋；浴", "to be showered with; to bathe in"],
+  ["夕立", "ゆうだち", "（夏日）傍晚阵雨", "sudden evening shower (summer)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>の<ruby>飯能<rt>はんのう</rt></ruby><ruby>市<rt>し</rt></ruby>に、「ムーミンバレーパーク」というテーマパークがあります。<ruby>北欧<rt>ほくおう</rt></ruby>のお<ruby>話<rt>はなし</rt></ruby>「ムーミン」のパークです。",
+   "zh": "在埼玉县饭能市，有一座名为「姆明谷乐园」的主题公园。它是以北欧故事「姆明」为主题的乐园。",
+   "en": "In Hanno City, Saitama Prefecture, there is a theme park called \"Moomin Valley Park.\" It is a park based on \"Moomin,\" a story from Northern Europe.",
+   "t": [25.17, 38.92]
+  },
+  {
+   "ja": "このパークで、<ruby>昨日<rt>きのう</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>3<ruby>日<rt>みっか</rt></ruby>から、<ruby>夏<rt>なつ</rt></ruby>のイベント「ムーミン<ruby>谷<rt>たに</rt></ruby>でみずあそび」が<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "在这座乐园，从昨天7月3日起，夏季活动「在姆明谷玩水」拉开帷幕。",
+   "en": "At this park, a summer event, \"Water Play in Moomin Valley,\" started yesterday, July 3rd.",
+   "t": [39.62, 50.08]
+  },
+  {
+   "ja": "このイベントは、7<ruby>月<rt>がつ</rt></ruby>3<ruby>日<rt>みっか</rt></ruby>から9<ruby>月<rt>がつ</rt></ruby>6<ruby>日<rt>むいか</rt></ruby>まで、<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "这个活动从7月3日持续到9月6日。",
+   "en": "This event will run from July 3rd to September 6th.",
+   "t": [50.78, 58.25]
+  },
+  {
+   "ja": "パークの<ruby>中<rt>なか</rt></ruby>の<ruby>宮沢<rt>みやざわ</rt></ruby><ruby>湖<rt>こ</rt></ruby>には、<ruby>大<rt>おお</rt></ruby>きなテラスがあります。<ruby>広<rt>ひろ</rt></ruby>さは、16メートル×20メートルです。",
+   "zh": "乐园内的宫泽湖上有一个大露台，面积为16米×20米。",
+   "en": "There is a large terrace on Lake Miyazawa inside the park. It measures 16 meters by 20 meters.",
+   "t": [58.95, 71.07]
+  },
+  {
+   "ja": "テラスには、ムーミンの<ruby>仲間<rt>なかま</rt></ruby>の「ニョロニョロ」が、たくさん<ruby>飾<rt>かざ</rt></ruby>られています。",
+   "zh": "露台上装饰着许多姆明的伙伴「聂柔聂柔（Hattifatteners）」。",
+   "en": "The terrace is decorated with many \"Hattifatteners,\" friends of the Moomins.",
+   "t": [71.77, 80.1]
+  },
+  {
+   "ja": "かみなりのような<ruby>音<rt>おと</rt></ruby>のあとで、<ruby>上<rt>うえ</rt></ruby>からたくさんの<ruby>水<rt>みず</rt></ruby>が、<ruby>急<rt>きゅう</rt></ruby>に<ruby>降<rt>ふ</rt></ruby>ってきます。",
+   "zh": "在类似打雷的声音之后，大量的水会突然从上方倾泻而下。",
+   "en": "After a sound like thunder, a lot of water suddenly pours down from above.",
+   "t": [80.8, 88.93]
+  },
+  {
+   "ja": "これは、<ruby>夏<rt>なつ</rt></ruby>の<ruby>夕立<rt>ゆうだち</rt></ruby>のようで、<ruby>子<rt>こ</rt></ruby>どもも<ruby>大人<rt>おとな</rt></ruby>も、<ruby>水<rt>みず</rt></ruby>を<ruby>浴<rt>あ</rt></ruby>びて、<ruby>涼<rt>すず</rt></ruby>しく<ruby>遊<rt>あそ</rt></ruby>べます。",
+   "zh": "这就像夏天的傍晚阵雨，无论大人小孩都能淋着水、凉爽地玩耍。",
+   "en": "This is like a summer evening shower, and both children and adults can get splashed with water and play in the cool.",
+   "t": [89.63, 99.23]
+  },
+  {
+   "ja": "ほかにも、<ruby>雪<rt>ゆき</rt></ruby>と<ruby>水<rt>みず</rt></ruby>が<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>降<rt>ふ</rt></ruby>る、<ruby>新<rt>あたら</rt></ruby>しいショーもあります。1<ruby>日<rt>いちにち</rt></ruby>に3<ruby>回<rt>かい</rt></ruby>、<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "此外还有雪和水一起落下的新演出，每天举行3次。",
+   "en": "There is also a new show where snow and water fall together. It is held three times a day.",
+   "t": [99.93, 111.57]
+  },
+  {
+   "ja": "パークの<ruby>人<rt>ひと</rt></ruby>は、「<ruby>暑<rt>あつ</rt></ruby>い<ruby>夏<rt>なつ</rt></ruby>を、<ruby>楽<rt>たの</rt></ruby>しく<ruby>涼<rt>すず</rt></ruby>しく<ruby>過<rt>す</rt></ruby>ごしてほしい」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "乐园的工作人员表示：「希望大家能开心又凉爽地度过炎热的夏天。」",
+   "en": "People at the park say, \"We hope you will spend the hot summer having fun and staying cool.\"",
+   "t": [112.27, 121.32]
+  }
+ ]
+}

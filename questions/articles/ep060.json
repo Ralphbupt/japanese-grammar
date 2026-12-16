@@ -1,0 +1,125 @@
+{
+ "id": "ep060",
+ "lv": "N4-N3",
+ "date": "2026-07-11",
+ "title": "使わなくなったスマホやパソコンを宅配便・引っ越し業者が回収",
+ "zh": "快递和搬家公司回收闲置手机和电脑",
+ "en": "Delivery and moving firms to collect unused phones and PCs",
+ "words": [
+  ["資源", "しげん", "资源", "resource"],
+  ["実証実験", "じっしょうじっけん", "实证实验；试点", "demonstration test; pilot"],
+  ["宅配便", "たくはいびん", "快递；宅配", "home delivery service"],
+  ["引っ越し", "ひっこし", "搬家", "moving (house)"],
+  ["環境省", "かんきょうしょう", "环境省", "Ministry of the Environment"],
+  ["取り組み", "とりくみ", "举措；努力", "effort; initiative"],
+  ["地域", "ちいき", "地区；区域", "region; area"],
+  ["荷物", "にもつ", "行李；货物", "luggage; parcel"],
+  ["家電", "かでん", "家电", "home appliance"],
+  ["運ぶ", "はこぶ", "搬运；运送", "to carry; to transport"],
+  ["認める", "みとめる", "认可；承认", "to approve; to recognize"],
+  ["貴重", "きちょう", "珍贵；宝贵", "precious; valuable"],
+  ["金属", "きんぞく", "金属", "metal"],
+  ["電子機器", "でんしきき", "电子设备", "electronic device"],
+  ["都市鉱山", "としこうざん", "城市矿山", "urban mine"],
+  ["背景", "はいけい", "背景", "background"],
+  ["狙い", "ねらい", "目的；意图", "aim; goal"],
+  ["輸出", "ゆしゅつ", "出口；输出", "export"],
+  ["管理", "かんり", "管理；管控", "control; management"],
+  ["循環", "じゅんかん", "循环", "circulation"],
+  ["個人情報", "こじんじょうほう", "个人信息", "personal information"],
+  ["課題", "かだい", "课题；难题", "issue; challenge"],
+  ["広げる", "ひろげる", "扩大；推广", "to expand; to spread"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>環境<rt>かんきょう</rt></ruby>と<ruby>資源<rt>しげん</rt></ruby>についてのニュースです。",
+   "zh": "这是一条关于环境和资源的新闻。",
+   "en": "This is news about the environment and resources.",
+   "t": [21.69, 26.22]
+  },
+  {
+   "ja": "<ruby>使<rt>つか</rt></ruby>わなくなったスマートフォンやパソコンを、<ruby>宅配便<rt>たくはいびん</rt></ruby>や<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しの<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>める<ruby>実証<rt>じっしょう</rt></ruby><ruby>実験<rt>じっけん</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "快递公司和搬家公司收集人们不再使用的智能手机和电脑的试点实验即将开始。",
+   "en": "A trial will begin in which delivery and moving companies collect smartphones and computers that are no longer used.",
+   "t": [26.92, 38.16]
+  },
+  {
+   "ja": "これは、<ruby>日本<rt>にほん</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>う<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みです。",
+   "zh": "这是日本环境省开展的一项举措。",
+   "en": "This is an initiative by Japan's Ministry of the Environment.",
+   "t": [38.86, 44.78]
+  },
+  {
+   "ja": "<ruby>今月<rt>こんげつ</rt></ruby>から<ruby>来年<rt>らいねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>まで、<ruby>北海道<rt>ほっかいどう</rt></ruby>、<ruby>関東<rt>かんとう</rt></ruby>、<ruby>九州<rt>きゅうしゅう</rt></ruby>、<ruby>四国<rt>しこく</rt></ruby>の4つの<ruby>地域<rt>ちいき</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "从本月起到明年1月，将在北海道、关东、九州、四国四个地区进行。",
+   "en": "It will be carried out from this month until January next year in four regions: Hokkaido, Kanto, Kyushu, and Shikoku.",
+   "t": [45.48, 57.15]
+  },
+  {
+   "ja": "トラックの<ruby>空<rt>あ</rt></ruby>いているスペースを<ruby>使<rt>つか</rt></ruby>って、<ruby>荷物<rt>にもつ</rt></ruby>と<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>古<rt>ふる</rt></ruby>い<ruby>家電<rt>かでん</rt></ruby>も<ruby>運<rt>はこ</rt></ruby>びます。",
+   "zh": "利用卡车空着的空间，把旧家电和货物一起运送。",
+   "en": "Using empty space in trucks, they will carry old electronics along with packages.",
+   "t": [57.85, 66.15]
+  },
+  {
+   "ja": "たとえば、<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>届<rt>とど</rt></ruby>けた<ruby>帰<rt>かえ</rt></ruby>りのトラックに、いらなくなった<ruby>家電<rt>かでん</rt></ruby>を<ruby>乗<rt>の</rt></ruby>せます。",
+   "zh": "例如，把不需要的家电装到送完货返程的卡车上。",
+   "en": "For example, unwanted electronics will be loaded onto trucks returning after delivering packages.",
+   "t": [66.85, 75.2]
+  },
+  {
+   "ja": "こうすれば、<ruby>新<rt>あたら</rt></ruby>しく<ruby>車<rt>くるま</rt></ruby>を<ruby>走<rt>はし</rt></ruby>らせなくても、<ruby>家電<rt>かでん</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めることができます。",
+   "zh": "这样一来，即使不额外派车，也能收集家电。",
+   "en": "This way, electronics can be collected without running additional vehicles.",
+   "t": [75.9, 84.35]
+  },
+  {
+   "ja": "<ruby>集<rt>あつ</rt></ruby>めた<ruby>家電<rt>かでん</rt></ruby>は、<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>が<ruby>認<rt>みと</rt></ruby>めたリサイクルの<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>送<rt>おく</rt></ruby>られます。",
+   "zh": "收集来的家电会被送到环境省认可的回收公司。",
+   "en": "The collected electronics will be sent to recycling companies approved by the Ministry of the Environment.",
+   "t": [85.05, 92.83]
+  },
+  {
+   "ja": "スマートフォンやパソコンの<ruby>中<rt>なか</rt></ruby>には、<ruby>金<rt>きん</rt></ruby>や<ruby>銀<rt>ぎん</rt></ruby>、そしてレアメタルと<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>貴重<rt>きちょう</rt></ruby>な<ruby>金属<rt>きんぞく</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っています。",
+   "zh": "智能手机和电脑里含有金、银以及被称为稀有金属的珍贵金属。",
+   "en": "Smartphones and computers contain gold, silver, and valuable metals called rare metals.",
+   "t": [93.53, 104.66]
+  },
+  {
+   "ja": "たくさんの<ruby>古<rt>ふる</rt></ruby>い<ruby>電子機器<rt>でんしきき</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まる<ruby>場所<rt>ばしょ</rt></ruby>は、「<ruby>都市<rt>とし</rt></ruby><ruby>鉱山<rt>こうざん</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれています。",
+   "zh": "聚集大量旧电子设备的地方被称为“城市矿山”。",
+   "en": "Places where many old electronic devices gather are called \"urban mines.\"",
+   "t": [105.36, 113.52]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>都市<rt>とし</rt></ruby><ruby>鉱山<rt>こうざん</rt></ruby>には、<ruby>世界<rt>せかい</rt></ruby>のおよそ16パーセントにあたる<ruby>金<rt>きん</rt></ruby>があると<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说日本的城市矿山里，含有相当于全球约16%的黄金。",
+   "en": "Japan's urban mines are said to contain about 16 percent of the world's gold.",
+   "t": [114.22, 123.78]
+  },
+  {
+   "ja": "この<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みの<ruby>背景<rt>はいけい</rt></ruby>には、<ruby>資源<rt>しげん</rt></ruby>を<ruby>安定<rt>あんてい</rt></ruby>して<ruby>手<rt>て</rt></ruby>に<ruby>入<rt>い</rt></ruby>れたいという<ruby>狙<rt>ねら</rt></ruby>いがあります。",
+   "zh": "这项举措的背景，是希望稳定地获得资源这一意图。",
+   "en": "Behind this initiative is the aim of obtaining resources in a stable way.",
+   "t": [124.48, 133.07]
+  },
+  {
+   "ja": "<ruby>中国<rt>ちゅうごく</rt></ruby>が<ruby>今年<rt>ことし</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>、レアアースの<ruby>輸出<rt>ゆしゅつ</rt></ruby>の<ruby>管理<rt>かんり</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>くしたため、<ruby>日本<rt>にほん</rt></ruby>は<ruby>国内<rt>こくない</rt></ruby>で<ruby>資源<rt>しげん</rt></ruby>を<ruby>循環<rt>じゅんかん</rt></ruby>させようとしています。",
+   "zh": "由于中国在今年1月加强了稀土出口管理，日本正试图在国内实现资源循环。",
+   "en": "Because China tightened controls on rare earth exports in January this year, Japan is trying to recycle resources within the country.",
+   "t": [133.77, 146.54]
+  },
+  {
+   "ja": "ただ、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>で、<ruby>古<rt>ふる</rt></ruby>いスマートフォンを<ruby>手放<rt>てばな</rt></ruby>せない<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>く、これが<ruby>課題<rt>かだい</rt></ruby>です。",
+   "zh": "不过，由于担心个人信息，许多人无法放手旧智能手机，这是一个难题。",
+   "en": "However, many people cannot part with their old smartphones because they worry about their personal information, and this is a challenge.",
+   "t": [147.24, 157.84]
+  },
+  {
+   "ja": "<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、この<ruby>実験<rt>じっけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>全国<rt>ぜんこく</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>げるかどうかを<ruby>考<rt>かんが</rt></ruby>えます。",
+   "zh": "环境省将根据这次实验的结果，考虑是否推广到全国。",
+   "en": "The Ministry of the Environment will look at the results of this trial and consider whether to expand it nationwide.",
+   "t": [158.54, 167.64]
+  }
+ ]
+}

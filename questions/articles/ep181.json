@@ -1,0 +1,89 @@
+{
+ "id": "ep181",
+ "lv": "N5-N4",
+ "date": "2026-09-24",
+ "title": "よこはま動物園ズーラシア、来園者3000万人を達成",
+ "zh": "横滨动物园Zoorasia游客突破3000万人次",
+ "en": "Yokohama's Zoorasia welcomes its 30 millionth visitor",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["全部で", "ぜんぶで", "总共", "in total"],
+  ["数", "かず", "数量", "number, amount"],
+  ["人口", "じんこう", "人口", "population"],
+  ["同じ", "おなじ", "相同", "same"],
+  ["開園", "かいえん", "开园", "opening (of a zoo or park)"],
+  ["かかる", "かかる", "花费（时间、金钱）", "to take (time or money)"],
+  ["お客さん", "おきゃくさん", "客人", "visitor, customer"],
+  ["連休", "れんきゅう", "连休", "consecutive holidays"],
+  ["家族", "かぞく", "家人", "family"],
+  ["お祝い", "おいわい", "庆祝", "celebration"],
+  ["特別", "とくべつ", "特别", "special"],
+  ["一番", "いちばん", "最，第一", "the most, number one"],
+  ["有名", "ゆうめい", "有名", "famous"],
+  ["自然", "しぜん", "自然", "nature"],
+  ["場所", "ばしょ", "地方", "place"],
+  ["仲間", "なかま", "同类，伙伴", "member of the same group, kin"],
+  ["もよう", "もよう", "花纹", "pattern, design"],
+  ["めずらしい", "めずらしい", "珍稀，罕见", "rare, unusual"],
+  ["森", "もり", "森林", "forest"],
+  ["初めて", "はじめて", "第一次", "for the first time"],
+  ["見せる", "みせる", "展示", "to show"],
+  ["会う", "あう", "见面", "to meet"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>横浜市<rt>よこはまし</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>「よこはま<ruby>動物園<rt>どうぶつえん</rt></ruby>ズーラシア」に<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>が、<ruby>全部<rt>ぜんぶ</rt></ruby>で3000<ruby>万人<rt>まんにん</rt></ruby>になりました。",
+   "zh": "来到横滨市\"横滨动物园Zoorasia\"的游客总数达到了3000万人。",
+   "en": "The number of visitors to Yokohama Zoological Gardens ZOORASIA, a zoo in Yokohama, has reached a total of 30 million.",
+   "t": [18.59, 29.13]
+  },
+  {
+   "ja": "3000<ruby>万人<rt>まんにん</rt></ruby>は、とても<ruby>大<rt>おお</rt></ruby>きい<ruby>数<rt>かず</rt></ruby>です。<ruby>日本<rt>にほん</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>の<ruby>約<rt>やく</rt></ruby>4<ruby>分<rt>ぶん</rt></ruby>の1と<ruby>同<rt>おな</rt></ruby>じくらいです。",
+   "zh": "3000万是一个非常大的数字，大约相当于日本人口的四分之一。",
+   "en": "30 million is a very large number. It is about the same as one quarter of Japan's population.",
+   "t": [29.83, 41.25]
+  },
+  {
+   "ja": "ズーラシアは1999<ruby>年<rt>ねん</rt></ruby>に<ruby>開園<rt>かいえん</rt></ruby>しました。3000<ruby>万人<rt>まんにん</rt></ruby>まで、<ruby>約<rt>やく</rt></ruby>27<ruby>年<rt>ねん</rt></ruby>かかりました。",
+   "zh": "Zoorasia于1999年开园，达到3000万人用了大约27年。",
+   "en": "ZOORASIA opened in 1999. It took about 27 years to reach 30 million.",
+   "t": [41.95, 54.6]
+  },
+  {
+   "ja": "3000<ruby>万人<rt>まんにん</rt></ruby><ruby>目<rt>め</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>来<rt>き</rt></ruby>たのは、<ruby>連休<rt>れんきゅう</rt></ruby>「シルバーウィーク」の9<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>でした。",
+   "zh": "第3000万名游客到来的那天，是\"白银周\"连休中的9月22日。",
+   "en": "The 30 millionth visitor came on September 22, during the Silver Week holidays.",
+   "t": [55.3, 65.24]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>、<ruby>動物園<rt>どうぶつえん</rt></ruby>には<ruby>朝<rt>あさ</rt></ruby>からたくさんの<ruby>家族<rt>かぞく</rt></ruby>が<ruby>来<rt>き</rt></ruby>ました。お<ruby>祝<rt>いわ</rt></ruby>いの<ruby>特別<rt>とくべつ</rt></ruby>なイベントも<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "这一天，从早上开始就有许多家庭来到动物园，还举行了特别的庆祝活动。",
+   "en": "That day, many families came to the zoo from the morning. A special celebration event was also held.",
+   "t": [65.94, 78.08]
+  },
+  {
+   "ja": "ズーラシアは、<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きい<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。<ruby>世界<rt>せかい</rt></ruby>のいろいろな<ruby>場所<rt>ばしょ</rt></ruby>の<ruby>自然<rt>しぜん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>動物<rt>どうぶつ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "Zoorasia是日本最大的动物园之一，可以在再现世界各地自然环境的园区里观赏动物。",
+   "en": "ZOORASIA is one of the largest zoos in Japan. Visitors can see animals in natural settings from various parts of the world.",
+   "t": [78.78, 92.96]
+  },
+  {
+   "ja": "<ruby>一番<rt>いちばん</rt></ruby><ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>動物<rt>どうぶつ</rt></ruby>は「オカピ」です。オカピはキリンの<ruby>仲間<rt>なかま</rt></ruby>で、<ruby>足<rt>あし</rt></ruby>にしまのもようがあります。",
+   "zh": "最有名的动物是\"㺢㹢狓\"（okapi）。它是长颈鹿的同类，腿上有条纹。",
+   "en": "The most famous animal is the okapi. The okapi is a relative of the giraffe and has striped markings on its legs.",
+   "t": [93.66, 105.14]
+  },
+  {
+   "ja": "オカピはとてもめずらしい<ruby>動物<rt>どうぶつ</rt></ruby>で、「<ruby>森<rt>もり</rt></ruby>の<ruby>貴婦人<rt>きふじん</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれています。ズーラシアは、<ruby>日本<rt>にほん</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてオカピを<ruby>見<rt>み</rt></ruby>せた<ruby>動物園<rt>どうぶつえん</rt></ruby>です。",
+   "zh": "㺢㹢狓是非常珍稀的动物，被称为\"森林中的贵妇人\"。Zoorasia是日本第一个展出㺢㹢狓的动物园。",
+   "en": "The okapi is a very rare animal and is called \"the lady of the forest.\" ZOORASIA was the first zoo in Japan to show okapis.",
+   "t": [105.84, 120.21]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は「これからも、たくさんの<ruby>人<rt>ひと</rt></ruby>に、<ruby>動物<rt>どうぶつ</rt></ruby>たちに<ruby>会<rt>あ</rt></ruby>いに<ruby>来<rt>き</rt></ruby>てほしいです」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "动物园的工作人员说：\"希望今后也有很多人来见动物们。\"",
+   "en": "A zoo staff member said, \"We hope many people will keep coming to see the animals.\"",
+   "t": [120.91, 132.48]
+  }
+ ]
+}

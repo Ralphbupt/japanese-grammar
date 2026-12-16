@@ -1,0 +1,82 @@
+{
+ "id": "ep007",
+ "lv": "N5-N4",
+ "date": "2026-05-28",
+ "title": "上野動物園、土曜の夜のどうぶつえんが始まる",
+ "zh": "上野动物园推出周六夜间开园活动",
+ "en": "Ueno Zoo starts Saturday night openings",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["夜", "よる", "夜晚、晚上", "night"],
+  ["始まる", "はじまる", "开始（自动词）", "to start, to begin (intransitive)"],
+  ["楽しい", "たのしい", "快乐的、有趣的", "fun, enjoyable"],
+  ["大人", "おとな", "大人、成人", "adult"],
+  ["子供", "こども", "小孩、儿童", "child"],
+  ["美しい", "うつくしい", "美丽的", "beautiful"],
+  ["鳥", "とり", "鸟", "bird"],
+  ["違う", "ちがう", "不同、不一样", "to be different"],
+  ["予約", "よやく", "预约、预订", "reservation, booking"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>楽<rt>たの</rt></ruby>しいニュースです。<ruby>上野動物園<rt>うえのどうぶつえん</rt></ruby>で、<ruby>新<rt>あたら</rt></ruby>しいイベントが<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "今天是一条开心的新闻。上野动物园开始了一项新活动。",
+   "en": "Today we have some fun news. A new event has started at Ueno Zoo.",
+   "t": [15.49, 24.85]
+  },
+  {
+   "ja": "イベントの<ruby>名前<rt>なまえ</rt></ruby>は「<ruby>土曜<rt>どよう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>のどうぶつえん」です。<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>だけ、<ruby>動物園<rt>どうぶつえん</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ることができます。",
+   "zh": "活动的名字叫“星期六夜晚的动物园”。只有星期六的晚上可以进入动物园。",
+   "en": "The event is called \"The Zoo on Saturday Night.\" Only on Saturday nights, you can enter the zoo.",
+   "t": [25.55, 36.98]
+  },
+  {
+   "ja": "<ruby>時間<rt>じかん</rt></ruby>は<ruby>夜<rt>よる</rt></ruby>の6<ruby>時<rt>じ</rt></ruby>から9<ruby>時<rt>じ</rt></ruby>までです。5<ruby>月<rt>がつ</rt></ruby>と6<ruby>月<rt>がつ</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>、<ruby>4日間<rt>よっかかん</rt></ruby>あります。",
+   "zh": "时间是晚上6点到9点。在5月和6月的星期六，共有4天。",
+   "en": "The hours are from 6 to 9 p.m. It takes place on four Saturdays in May and June.",
+   "t": [37.68, 47.35]
+  },
+  {
+   "ja": "<ruby>一日<rt>いちにち</rt></ruby>に1000<ruby>人<rt>にん</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ることができます。みんな、はやく<ruby>予約<rt>よやく</rt></ruby>しています。",
+   "zh": "一天可以进入1000人。大家都在早早地预约。",
+   "en": "1,000 people can enter per day. Everyone is making reservations quickly.",
+   "t": [48.05, 56.66]
+  },
+  {
+   "ja": "<ruby>入園料<rt>にゅうえんりょう</rt></ruby>は<ruby>大人<rt>おとな</rt></ruby>600<ruby>円<rt>えん</rt></ruby>、<ruby>子供<rt>こども</rt></ruby>は200<ruby>円<rt>えん</rt></ruby>です。65<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>のお<ruby>年寄<rt>としよ</rt></ruby>りは300<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "门票成人600日元，儿童200日元。65岁以上的老人是300日元。",
+   "en": "Admission is 600 yen for adults and 200 yen for children. Seniors aged 65 and over pay 300 yen.",
+   "t": [57.36, 69.03]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>の<ruby>動物園<rt>どうぶつえん</rt></ruby>では、<ruby>昼間<rt>ひるま</rt></ruby>と<ruby>違<rt>ちが</rt></ruby>う<ruby>動物<rt>どうぶつ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "在夜晚的动物园，能看到和白天不同的动物。",
+   "en": "At the zoo at night, you can see different animals than in the daytime.",
+   "t": [69.73, 76.52]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には<ruby>美<rt>うつく</rt></ruby>しいライトがあります。<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>を<ruby>売<rt>う</rt></ruby>るお<ruby>店<rt>みせ</rt></ruby>もあります。",
+   "zh": "动物园里有美丽的灯光，也有卖食物的店。",
+   "en": "There are beautiful lights inside the zoo. There are also shops selling food.",
+   "t": [77.22, 86.15]
+  },
+  {
+   "ja": "<ruby>上野動物園<rt>うえのどうぶつえん</rt></ruby>には<ruby>新<rt>あたら</rt></ruby>しい「ハシビロカート」もあります。<ruby>鳥<rt>とり</rt></ruby>のハシビロコウのデザインの、<ruby>小<rt>ちい</rt></ruby>さい<ruby>電気<rt>でんき</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>です。",
+   "zh": "上野动物园还有新的“鲸头鹳车”。这是一种以鲸头鹳这种鸟为设计的小型电动车。",
+   "en": "Ueno Zoo also has the new \"Hashibiro Cart.\" It is a small electric car designed like a shoebill bird.",
+   "t": [86.85, 99.14]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>上野動物園<rt>うえのどうぶつえん</rt></ruby>にパンダはいませんが、ほかにもたくさん<ruby>面白<rt>おもしろ</rt></ruby>い<ruby>動物<rt>どうぶつ</rt></ruby>がいます。",
+   "zh": "现在上野动物园没有大熊猫，但还有很多其他有趣的动物。",
+   "en": "There are no pandas at Ueno Zoo now, but there are many other interesting animals.",
+   "t": [99.84, 108.72]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、「<ruby>子供<rt>こども</rt></ruby>も<ruby>大人<rt>おとな</rt></ruby>も<ruby>楽<rt>たの</rt></ruby>しい<ruby>夜<rt>よる</rt></ruby>になります」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "动物园表示：“这将是一个孩子和大人都能享受的夜晚。”",
+   "en": "The zoo says, \"It will be a fun night for both children and adults.\"",
+   "t": [109.42, 116.93]
+  }
+ ]
+}

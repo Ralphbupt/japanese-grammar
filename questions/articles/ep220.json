@@ -1,0 +1,105 @@
+{
+ "id": "ep220",
+ "lv": "N4-N3",
+ "date": "2026-10-13",
+ "title": "栃木の工場で火事、30時間燃え続ける",
+ "zh": "栃木工厂火灾持续燃烧30小时",
+ "en": "Tochigi factory fire burns for 30 hours",
+ "words": [
+  ["火事", "かじ", "火灾", "fire (building fire)"],
+  ["製品", "せいひん", "产品，制品", "product, manufactured goods"],
+  ["煙", "けむり", "烟", "smoke"],
+  ["通報", "つうほう", "报警，通报", "report (to police/fire dept.)"],
+  ["倉庫", "そうこ", "仓库", "warehouse"],
+  ["避難", "ひなん", "避难，疏散", "evacuation"],
+  ["けが人", "けがにん", "受伤者，伤员", "injured person"],
+  ["燃え広がる", "もえひろがる", "（火势）蔓延", "(fire) to spread"],
+  ["消防車", "しょうぼうしゃ", "消防车", "fire engine"],
+  ["夜通し", "よどおし", "通宵，整夜", "all night long"],
+  ["塊", "かたまり", "块，团", "lump, mass"],
+  ["鎮圧", "ちんあつ", "（火势）被控制住", "bringing (a fire) under control"],
+  ["最初", "さいしょ", "最初，第一次", "first, beginning"],
+  ["燃え移る", "もえうつる", "（火）蔓延到，延烧到", "(fire) to catch onto / jump to"],
+  ["原因", "げんいん", "原因", "cause"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>栃木県<rt>とちぎけん</rt></ruby><ruby>那珂川<rt>なかがわ</rt></ruby><ruby>町<rt>まち</rt></ruby>にある<ruby>工場<rt>こうじょう</rt></ruby>で、12<ruby>日<rt>にち</rt></ruby>の<ruby>朝早<rt>あさはや</rt></ruby>く、<ruby>大<rt>おお</rt></ruby>きな<ruby>火事<rt>かじ</rt></ruby>がありました。",
+   "zh": "12日清晨，栃木县那珂川町的一家工厂发生了大火。",
+   "en": "Early in the morning on the 12th, there was a big fire at a factory in Nakagawa Town, Tochigi Prefecture.",
+   "t": [19.07, 28.67]
+  },
+  {
+   "ja": "<ruby>火事<rt>かじ</rt></ruby>があったのは、プラスチック<ruby>製品<rt>せいひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る「<ruby>吉野<rt>よしの</rt></ruby><ruby>工業<rt>こうぎょう</rt></ruby><ruby>所<rt>ところ</rt></ruby>」の<ruby>工場<rt>こうじょう</rt></ruby>です。",
+   "zh": "发生火灾的是生产塑料制品的“吉野工业所”的工厂。",
+   "en": "The fire was at a factory of Yoshino Kogyosho, which makes plastic products.",
+   "t": [29.37, 37.89]
+  },
+  {
+   "ja": "<ruby>午前<rt>ごぜん</rt></ruby>5<ruby>時<rt>じ</rt></ruby>10<ruby>分<rt>ふん</rt></ruby>ごろ、「<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>倉庫<rt>そうこ</rt></ruby>から<ruby>煙<rt>けむり</rt></ruby>が<ruby>出<rt>で</rt></ruby>ている」と、<ruby>消防<rt>しょうぼう</rt></ruby>に<ruby>通報<rt>つうほう</rt></ruby>がありました。",
+   "zh": "早上5点10分左右，有人向消防部门报警说“工厂仓库在冒烟”。",
+   "en": "At around 5:10 a.m., the fire department received a call saying, \"Smoke is coming from the factory's warehouse.\"",
+   "t": [38.59, 48.84]
+  },
+  {
+   "ja": "<ruby>工場<rt>こうじょう</rt></ruby>は24<ruby>時間<rt>じかん</rt></ruby><ruby>動<rt>うご</rt></ruby>いていましたが、<ruby>火<rt>ひ</rt></ruby>が<ruby>出<rt>で</rt></ruby>たとき、<ruby>倉庫<rt>そうこ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には<ruby>誰<rt>だれ</rt></ruby>もいませんでした。",
+   "zh": "工厂24小时运转，但起火时仓库里没有人。",
+   "en": "The factory was running 24 hours a day, but no one was inside the warehouse when the fire started.",
+   "t": [49.54, 59.6]
+  },
+  {
+   "ja": "<ruby>工場<rt>こうじょう</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いていた46<ruby>人<rt>にん</rt></ruby>は<ruby>全員<rt>ぜんいん</rt></ruby><ruby>避難<rt>ひなん</rt></ruby>して、けが<ruby>人<rt>にん</rt></ruby>はいませんでした。",
+   "zh": "在工厂工作的46人全部疏散，没有人受伤。",
+   "en": "All 46 people working at the factory evacuated, and no one was injured.",
+   "t": [60.3, 69.15]
+  },
+  {
+   "ja": "<ruby>倉庫<rt>そうこ</rt></ruby>には、プラスチック<ruby>製品<rt>せいひん</rt></ruby>や<ruby>材料<rt>ざいりょう</rt></ruby>がたくさん<ruby>置<rt>お</rt></ruby>いてありました。",
+   "zh": "仓库里放着大量塑料制品和原材料。",
+   "en": "Many plastic products and materials were stored in the warehouse.",
+   "t": [69.85, 77.1]
+  },
+  {
+   "ja": "<ruby>火<rt>ひ</rt></ruby>は<ruby>倉庫<rt>そうこ</rt></ruby>から、<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>建物<rt>たてもの</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>に<ruby>燃<rt>も</rt></ruby>え<ruby>広<rt>ひろ</rt></ruby>がりました。",
+   "zh": "大火从仓库蔓延到了工厂建筑的一部分。",
+   "en": "The fire spread from the warehouse to part of the factory building.",
+   "t": [77.8, 84.78]
+  },
+  {
+   "ja": "<ruby>消防車<rt>しょうぼうしゃ</rt></ruby>など38<ruby>台<rt>だい</rt></ruby>が<ruby>出<rt>で</rt></ruby>て、<ruby>夜通<rt>よどお</rt></ruby>し<ruby>火<rt>ひ</rt></ruby>を<ruby>消<rt>け</rt></ruby>す<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けました。",
+   "zh": "包括消防车在内共38辆车出动，通宵进行灭火作业。",
+   "en": "38 vehicles, including fire engines, were sent out, and firefighters kept working through the night to put out the fire.",
+   "t": [85.48, 93.55]
+  },
+  {
+   "ja": "しかし、<ruby>倉庫<rt>そうこ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でプラスチックの<ruby>塊<rt>かたまり</rt></ruby>が<ruby>燃<rt>も</rt></ruby>え<ruby>続<rt>つづ</rt></ruby>けて、<ruby>火<rt>ひ</rt></ruby>はなかなか<ruby>消<rt>き</rt></ruby>えませんでした。",
+   "zh": "但是，仓库里的塑料块持续燃烧，火怎么也灭不了。",
+   "en": "However, lumps of plastic kept burning inside the warehouse, and the fire was hard to put out.",
+   "t": [94.25, 104.23]
+  },
+  {
+   "ja": "<ruby>火<rt>ひ</rt></ruby>は13<ruby>日<rt>にち</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時<rt>じ</rt></ruby>50<ruby>分<rt>ふん</rt></ruby>ごろ、ようやく<ruby>鎮圧<rt>ちんあつ</rt></ruby>されました。",
+   "zh": "13日上午10点50分左右，火势终于被控制住了。",
+   "en": "The fire was finally brought under control at around 10:50 a.m. on the 13th.",
+   "t": [104.93, 112.83]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>通報<rt>つうほう</rt></ruby>から、およそ30<ruby>時間<rt>じかん</rt></ruby>がたっていました。",
+   "zh": "从最初报警算起，已经过了大约30个小时。",
+   "en": "About 30 hours had passed since the first call.",
+   "t": [113.53, 119.98]
+  },
+  {
+   "ja": "<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>周<rt>まわ</rt></ruby>りは<ruby>畑<rt>はたけ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く、<ruby>近<rt>ちか</rt></ruby>くの<ruby>家<rt>いえ</rt></ruby>に<ruby>火<rt>ひ</rt></ruby>が<ruby>燃<rt>も</rt></ruby>え<ruby>移<rt>うつ</rt></ruby>ることはありませんでした。",
+   "zh": "工厂周围多是田地，火没有蔓延到附近的民房。",
+   "en": "There are many fields around the factory, and the fire did not spread to nearby houses.",
+   "t": [120.68, 129.59]
+  },
+  {
+   "ja": "<ruby>警察<rt>けいさつ</rt></ruby>と<ruby>消防<rt>しょうぼう</rt></ruby>が、<ruby>火事<rt>かじ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>詳<rt>くわ</rt></ruby>しく<ruby>調<rt>しら</rt></ruby>べています。",
+   "zh": "警方和消防部门正在详细调查火灾原因。",
+   "en": "The police and fire department are investigating the cause of the fire in detail.",
+   "t": [130.29, 137.18]
+  }
+ ]
+}

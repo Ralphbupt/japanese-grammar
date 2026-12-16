@@ -1,0 +1,78 @@
+{
+ "id": "ep315",
+ "lv": "N5-N4",
+ "date": "2026-11-30",
+ "title": "秋田・横手の雪まつり、姫路城の近くに氷のかまくら",
+ "zh": "秋田横手雪节来到姬路城，冰做的雪屋亮相",
+ "en": "Akita's Yokote snow festival comes to Himeji Castle with an ice kamakura",
+ "words": [
+  ["きっかけ", "きっかけ", "契机；起因", "trigger; the thing that starts something"],
+  ["歴史", "れきし", "历史", "history"],
+  ["職人", "しょくにん", "工匠；手艺人", "craftsman; artisan"],
+  ["うらやましい", "うらやましい", "羡慕", "envious; jealous"],
+  ["並ぶ", "ならぶ", "排队；排列", "to line up; to stand in a row"],
+  ["会場", "かいじょう", "会场", "venue; event site"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>秋田県<rt>あきたけん</rt></ruby><ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>の「<ruby>雪<rt>ゆき</rt></ruby>まつり」が、11<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>と29<ruby>日<rt>にち</rt></ruby>、<ruby>兵庫県<rt>ひょうごけん</rt></ruby>の<ruby>姫路城<rt>ひめじじょう</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>公園<rt>こうえん</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "秋田县横手市的“雪节”于11月28日和29日在兵库县姬路城附近的公园举行。",
+   "en": "Yokote City in Akita Prefecture held its \"Snow Festival\" on November 28 and 29 at a park near Himeji Castle in Hyogo Prefecture.",
+   "t": [16.4, 30.42]
+  },
+  {
+   "ja": "<ruby>姫路市<rt>ひめじし</rt></ruby>と<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>大阪<rt>おおさか</rt></ruby>・<ruby>関西<rt>かんさい</rt></ruby><ruby>万博<rt>ばんぱく</rt></ruby>がきっかけで、<ruby>一緒<rt>いっしょ</rt></ruby>にこのお<ruby>祭<rt>まつ</rt></ruby>りを<ruby>開<rt>ひら</rt></ruby>きました。",
+   "zh": "以去年的大阪·关西世博会为契机，姬路市和横手市一起举办了这次活动。",
+   "en": "Himeji and Yokote held this festival together, after getting to know each other at last year's Osaka-Kansai Expo.",
+   "t": [31.12, 42.62]
+  },
+  {
+   "ja": "「かまくら」は、<ruby>雪<rt>ゆき</rt></ruby>で<ruby>作<rt>つく</rt></ruby>る<ruby>小<rt>ちい</rt></ruby>さな<ruby>家<rt>いえ</rt></ruby>のような<ruby>物<rt>もの</rt></ruby>です。",
+   "zh": "“雪屋（kamakura）”是一种用雪做成的、像小房子一样的东西。",
+   "en": "A \"kamakura\" is something like a small house made of snow.",
+   "t": [43.32, 49.68]
+  },
+  {
+   "ja": "<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>のかまくらには、およそ450<ruby>年<rt>ねん</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>があります。",
+   "zh": "横手市的雪屋大约有450年的历史。",
+   "en": "Yokote's kamakura have a history of about 450 years.",
+   "t": [50.38, 57.89]
+  },
+  {
+   "ja": "27<ruby>日<rt>にち</rt></ruby>、<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>職人<rt>しょくにん</rt></ruby>が、<ruby>氷<rt>こおり</rt></ruby>を<ruby>細<rt>こま</rt></ruby>かくして、<ruby>高<rt>たか</rt></ruby>さ3メートルのかまくらを<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "27日，横手市的工匠把冰弄碎，做了一个高3米的雪屋。",
+   "en": "On the 27th, craftsmen from Yokote crushed ice into small pieces and made a kamakura 3 meters tall.",
+   "t": [58.59, 69.77]
+  },
+  {
+   "ja": "<ruby>職人<rt>しょくにん</rt></ruby>は「<ruby>関西<rt>かんさい</rt></ruby>は<ruby>暖<rt>あたた</rt></ruby>かい。うらやましい」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "工匠说：“关西很暖和，真羡慕。”",
+   "en": "One craftsman said, \"Kansai is warm. I'm jealous.\"",
+   "t": [70.47, 78.99]
+  },
+  {
+   "ja": "28<ruby>日<rt>にち</rt></ruby>は、かまくらに<ruby>入<rt>はい</rt></ruby>るために、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>並<rt>なら</rt></ruby>びました。",
+   "zh": "28日，很多人排队想进雪屋。",
+   "en": "On the 28th, many people lined up to go inside the kamakura.",
+   "t": [79.69, 87.78]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>には<ruby>雪<rt>ゆき</rt></ruby>のすべり<ruby>台<rt>だい</rt></ruby>もあって、<ruby>子<rt>こ</rt></ruby>どもたちが<ruby>雪<rt>ゆき</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>びました。",
+   "zh": "会场还有雪滑梯，孩子们玩起了雪。",
+   "en": "There was also a snow slide at the venue, and children played in the snow.",
+   "t": [88.48, 96.23]
+  },
+  {
+   "ja": "<ruby>秋田<rt>あきた</rt></ruby>の「なまはげ」も<ruby>来<rt>き</rt></ruby>て、<ruby>会場<rt>かいじょう</rt></ruby>を<ruby>歩<rt>ある</rt></ruby>きました。",
+   "zh": "秋田的“生剥鬼（namahage）”也来了，在会场里走动。",
+   "en": "Akita's \"namahage\" demons also came and walked around the venue.",
+   "t": [96.93, 102.74]
+  },
+  {
+   "ja": "<ruby>横手<rt>よこて</rt></ruby>やきそばなど、<ruby>秋田<rt>あきた</rt></ruby>の<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>も<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "还有横手炒面等秋田美食的摊位。",
+   "en": "There were also stalls selling Akita food, such as Yokote yakisoba.",
+   "t": [103.44, 109.68]
+  }
+ ]
+}

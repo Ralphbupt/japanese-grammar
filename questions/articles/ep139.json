@@ -1,0 +1,81 @@
+{
+ "id": "ep139",
+ "lv": "N5-N4",
+ "date": "2026-08-25",
+ "title": "名古屋の東山動植物園でアルマジロの赤ちゃんが誕生",
+ "zh": "名古屋东山动植物园诞生犰狳宝宝",
+ "en": "Baby armadillo born at Nagoya's Higashiyama Zoo",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["アルマジロ", "あるまじろ", "犰狳", "armadillo"],
+  ["赤ちゃん", "あかちゃん", "婴儿；幼崽", "baby"],
+  ["生まれる", "うまれる", "出生", "to be born"],
+  ["体", "からだ", "身体", "body"],
+  ["かたい", "かたい", "硬的", "hard; tough"],
+  ["よろい", "よろい", "铠甲", "armor"],
+  ["丸める", "まるめる", "把……卷成球状", "to roll up (into a ball)"],
+  ["あぶない", "あぶない", "危险的", "dangerous"],
+  ["元気", "げんき", "健康；有精神", "healthy; energetic"],
+  ["育てる", "そだてる", "养育；抚养", "to raise; to bring up"],
+  ["お母さん", "おかあさん", "妈妈；母亲", "mother"],
+  ["夜", "よる", "夜晚", "night"],
+  ["種類", "しゅるい", "种类；品种", "kind; type"],
+  ["同じ", "おなじ", "相同的", "same"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>愛知県<rt>あいちけん</rt></ruby>の<ruby>名古屋市<rt>なごやし</rt></ruby>に、「<ruby>東山<rt>ひがしやま</rt></ruby><ruby>動植物<rt>どうしょくぶつ</rt></ruby><ruby>園<rt>えん</rt></ruby>」という<ruby>大<rt>おお</rt></ruby>きい<ruby>動物園<rt>どうぶつえん</rt></ruby>があります。",
+   "zh": "爱知县名古屋市有一家叫「东山动植物园」的大动物园。",
+   "en": "In Nagoya City, Aichi Prefecture, there is a large zoo called \"Higashiyama Zoo and Botanical Gardens.\"",
+   "t": [18.88, 28.17]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>、この<ruby>動物園<rt>どうぶつえん</rt></ruby>で、アルマジロの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "8月15日，这家动物园里出生了一只犰狳宝宝。",
+   "en": "On August 15th, a baby armadillo was born at this zoo.",
+   "t": [28.87, 37.44]
+  },
+  {
+   "ja": "アルマジロは、<ruby>南<rt>みなみ</rt></ruby>アメリカの<ruby>動物<rt>どうぶつ</rt></ruby>です。<ruby>体<rt>からだ</rt></ruby>は、かたいよろいでおおわれています。",
+   "zh": "犰狳是南美洲的动物。它的身体覆盖着坚硬的铠甲。",
+   "en": "Armadillos are animals from South America. Their bodies are covered with hard armor.",
+   "t": [38.14, 48.41]
+  },
+  {
+   "ja": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>のアルマジロは、「マタコミツオビアルマジロ」という<ruby>種類<rt>しゅるい</rt></ruby>です。あぶないとき、<ruby>体<rt>からだ</rt></ruby>を<ruby>丸<rt>まる</rt></ruby>めて、ボールのようになります。",
+   "zh": "这家动物园的犰狳是叫「拉河三带犰狳」的品种。遇到危险时，它会把身体卷起来，变成球的样子。",
+   "en": "The armadillos at this zoo are a species called the \"southern three-banded armadillo.\" When in danger, they roll up their bodies into a ball.",
+   "t": [49.11, 63.77]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは<ruby>元気<rt>げんき</rt></ruby>です。お<ruby>母<rt>かあ</rt></ruby>さんが、しっかり<ruby>育<rt>そだ</rt></ruby>てています。",
+   "zh": "宝宝很健康。妈妈正在好好地抚养它。",
+   "en": "The baby is healthy. Its mother is taking good care of it.",
+   "t": [64.47, 72.27]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは、<ruby>今<rt>いま</rt></ruby>はまだ<ruby>見<rt>み</rt></ruby>ることができません。<ruby>動物園<rt>どうぶつえん</rt></ruby>は、「<ruby>大<rt>おお</rt></ruby>きくなったら、お<ruby>知<rt>し</rt></ruby>らせします」と<ruby>言<rt>い</rt></ruby>っています。",
+   "zh": "现在还看不到宝宝。动物园表示：「等它长大一些，我们会通知大家。」",
+   "en": "The baby cannot be seen yet. The zoo says, \"We will let you know when it gets bigger.\"",
+   "t": [72.97, 85.91]
+  },
+  {
+   "ja": "その<ruby>2日<rt>ふつか</rt></ruby>あとには、<ruby>同<rt>おな</rt></ruby>じ<ruby>動物園<rt>どうぶつえん</rt></ruby>で、「スローロリス」という<ruby>小<rt>ちい</rt></ruby>さいサルの<ruby>赤<rt>あか</rt></ruby>ちゃんも<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "两天之后，同一家动物园里又出生了一只叫「懒猴」的小猴子宝宝。",
+   "en": "Two days later, a baby of a small primate called a \"slow loris\" was also born at the same zoo.",
+   "t": [86.61, 97.41]
+  },
+  {
+   "ja": "アルマジロもスローロリスも、<ruby>夜<rt>よる</rt></ruby>に<ruby>元気<rt>げんき</rt></ruby>になる<ruby>動物<rt>どうぶつ</rt></ruby>です。<ruby>同<rt>おな</rt></ruby>じ<ruby>建物<rt>たてもの</rt></ruby>の、<ruby>夜<rt>よる</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>のコーナーにいます。",
+   "zh": "犰狳和懒猴都是在夜里变得活跃的动物。它们住在同一栋建筑里的夜行动物区。",
+   "en": "Both armadillos and slow lorises are animals that become active at night. They are in the nocturnal animal section of the same building.",
+   "t": [98.11, 110.54]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、「<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>続<rt>つづ</rt></ruby>けて<ruby>生<rt>う</rt></ruby>まれて、とてもうれしいです」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "动物园表示：「宝宝们接连出生，我们非常高兴。」",
+   "en": "The zoo said, \"We are very happy that babies have been born one after another.\"",
+   "t": [111.24, 120.34]
+  }
+ ]
+}

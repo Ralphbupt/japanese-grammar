@@ -1,0 +1,91 @@
+{
+ "id": "ep245",
+ "lv": "N5-N4",
+ "date": "2026-10-26",
+ "title": "「東京湾大華火祭」、11年ぶりに開催",
+ "zh": "“东京湾大华火祭”时隔11年再度举办",
+ "en": "Tokyo Bay Grand Fireworks Festival returns after 11 years",
+ "words": [
+  ["海", "うみ", "海", "sea, ocean"],
+  ["花火大会", "はなびたいかい", "烟花大会", "fireworks festival"],
+  ["開く", "ひらく", "举办，打开", "to hold (an event), to open"],
+  ["始まる", "はじまる", "开始", "to start, to begin"],
+  ["毎年", "まいとし", "每年", "every year"],
+  ["夏", "なつ", "夏天", "summer"],
+  ["選手村", "せんしゅむら", "选手村", "athletes' village"],
+  ["休む", "やすむ", "休息，暂停", "to rest, to take a break"],
+  ["お祝い", "おいわい", "庆祝", "celebration"],
+  ["秋", "あき", "秋天", "autumn, fall"],
+  ["夕方", "ゆうがた", "傍晚", "evening"],
+  ["空", "そら", "天空", "sky"],
+  ["上がる", "あがる", "升起，上升", "to go up, to rise"],
+  ["雨", "あめ", "雨", "rain"],
+  ["降る", "ふる", "下（雨、雪）", "to fall (rain, snow)"],
+  ["着る", "きる", "穿", "to wear, to put on"],
+  ["見上げる", "みあげる", "抬头看", "to look up"],
+  ["最後", "さいご", "最后", "the last, the end"],
+  ["拍手", "はくしゅ", "鼓掌", "applause, clapping"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>で、10<ruby>月<rt>がつ</rt></ruby>24<ruby>日<rt>か</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>大<rt>おお</rt></ruby>きな<ruby>花火大会<rt>はなびたいかい</rt></ruby>がありました。",
+   "zh": "东京的海上，10月24日晚上举行了一场大型烟花大会。",
+   "en": "On the night of October 24, there was a big fireworks festival over the sea in Tokyo.",
+   "t": [17.75, 26.27]
+  },
+  {
+   "ja": "「<ruby>東京湾<rt>とうきょうわん</rt></ruby><ruby>大華火祭<rt>だいはなびまつり</rt></ruby>」という<ruby>花火大会<rt>はなびたいかい</rt></ruby>で、11<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "这是名为“东京湾大华火祭”的烟花大会，时隔11年再次举办。",
+   "en": "The fireworks festival, called the \"Tokyo Bay Grand Fireworks Festival,\" was held for the first time in 11 years.",
+   "t": [26.97, 35.78]
+  },
+  {
+   "ja": "この<ruby>花火大会<rt>はなびたいかい</rt></ruby>は1988<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まって、<ruby>毎年<rt>まいとし</rt></ruby><ruby>夏<rt>なつ</rt></ruby>にありました。",
+   "zh": "这个烟花大会始于1988年，过去每年夏天举行。",
+   "en": "This fireworks festival started in 1988 and was held every summer.",
+   "t": [36.48, 45.79]
+  },
+  {
+   "ja": "しかし、オリンピックの<ruby>選手<rt>せんしゅ</rt></ruby><ruby>村<rt>むら</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るため、2016<ruby>年<rt>ねん</rt></ruby>から<ruby>休<rt>やす</rt></ruby>んでいました。",
+   "zh": "但是，为了建设奥运会选手村，从2016年开始一直停办。",
+   "en": "However, it had been on hold since 2016 because of the construction of the Olympic Athletes' Village.",
+   "t": [46.49, 55.54]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>中央区<rt>ちゅうおうく</rt></ruby>と<ruby>港区<rt>みなとく</rt></ruby>ができて80<ruby>年<rt>ねん</rt></ruby>のお<ruby>祝<rt>いわ</rt></ruby>いで、<ruby>秋<rt>あき</rt></ruby>に<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "今年是为了庆祝中央区和港区成立80周年，在秋天举办。",
+   "en": "This year, it was held in autumn to celebrate 80 years since Chuo Ward and Minato Ward were created.",
+   "t": [56.24, 65.74]
+  },
+  {
+   "ja": "<ruby>花火<rt>はなび</rt></ruby>は、<ruby>夕方<rt>ゆうがた</rt></ruby>5<ruby>時半<rt>じはん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "烟花在傍晚5点半开始。",
+   "en": "The fireworks started at 5:30 in the evening.",
+   "t": [66.44, 71.92]
+  },
+  {
+   "ja": "およそ1<ruby>万<rt>まん</rt></ruby>2000<ruby>発<rt>ぱつ</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby>が、<ruby>夜<rt>よる</rt></ruby>の<ruby>空<rt>そら</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "大约1万2000发烟花升上了夜空。",
+   "en": "About 12,000 fireworks went up into the night sky.",
+   "t": [72.62, 79.58]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っていましたが、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>見<rt>み</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "这一天虽然在下雨，但很多人来观看。",
+   "en": "It was raining that day, but many people came to watch.",
+   "t": [80.28, 87.16]
+  },
+  {
+   "ja": "レインコートを<ruby>着<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>たちが、<ruby>空<rt>そら</rt></ruby>を<ruby>見上<rt>みあ</rt></ruby>げて「きれい」と<ruby>言<rt>い</rt></ruby>いました。",
+   "zh": "穿着雨衣的人们抬头看着天空，说“好漂亮”。",
+   "en": "People wearing raincoats looked up at the sky and said, \"Beautiful.\"",
+   "t": [87.86, 95.35]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby>では、<ruby>大<rt>おお</rt></ruby>きな<ruby>拍手<rt>はくしゅ</rt></ruby>が<ruby>起<rt>お</rt></ruby>こりました。",
+   "zh": "最后的烟花时，响起了热烈的掌声。",
+   "en": "At the final fireworks, there was loud applause.",
+   "t": [96.05, 101.88]
+  }
+ ]
+}

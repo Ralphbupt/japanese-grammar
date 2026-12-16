@@ -1,0 +1,106 @@
+{
+ "id": "ep044",
+ "lv": "N4-N3",
+ "date": "2026-07-02",
+ "title": "気象庁が40度以上の日を「酷暑日」と決定、今年の夏の天気予報から使用",
+ "zh": "日本气象厅将40度以上的日子定为“酷暑日”",
+ "en": "Weather agency names days of 40°C or more \"extreme heat days\"",
+ "words": [
+  ["気象庁", "きしょうちょう", "气象厅", "Japan Meteorological Agency"],
+  ["最高気温", "さいこうきおん", "最高气温", "highest temperature; daytime high"],
+  ["酷暑日", "こくしょび", "酷暑日（40度以上）", "extreme-heat day (40°C or higher)"],
+  ["猛暑日", "もうしょび", "酷热日（35度以上）", "scorching day (35°C or higher)"],
+  ["真夏日", "まなつび", "盛夏日（30度以上）", "midsummer day (30°C or higher)"],
+  ["夏日", "なつび", "夏日（25度以上）", "summer day (25°C or higher)"],
+  ["天気予報", "てんきよほう", "天气预报", "weather forecast"],
+  ["呼ぶ", "よぶ", "称呼；叫作", "to call; to name"],
+  ["表す", "あらわす", "表示；代表", "to express; to represent"],
+  ["アンケート", "あんけーと", "问卷调查", "questionnaire; survey"],
+  ["意見", "いけん", "意见", "opinion; view"],
+  ["記録する", "きろくする", "记录；创下", "to record; to register (a figure)"],
+  ["観測史上", "かんそくしじょう", "观测史上", "in the history of observation; ever recorded"],
+  ["過去最多", "かこさいた", "历史最多", "the most ever; record high (in number)"],
+  ["危険", "きけん", "危险", "danger; risk"],
+  ["熱中症", "ねっちゅうしょう", "中暑", "heatstroke"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が40<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>す、<ruby>新<rt>あたら</rt></ruby>しい<ruby>言葉<rt>ことば</rt></ruby>を<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "气象厅决定了一个表示最高气温40度以上的日子的新词。",
+   "en": "The Japan Meteorological Agency has decided on a new word for days when the high temperature is 40 degrees or more.",
+   "t": [22.14, 31.91]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>言葉<rt>ことば</rt></ruby>は「<ruby>酷暑<rt>こくしょ</rt></ruby><ruby>日<rt>び</rt></ruby>」です。",
+   "zh": "新词是「酷暑日」。",
+   "en": "The new word is \"kokushobi,\" or \"extreme heat day.\"",
+   "t": [32.61, 37.12]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>から、<ruby>天気予報<rt>てんきよほう</rt></ruby>でこの<ruby>言葉<rt>ことば</rt></ruby>を<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "气象厅从今年夏天起，将在天气预报中使用这个词。",
+   "en": "The Japan Meteorological Agency will use this word in weather forecasts starting this summer.",
+   "t": [37.82, 45.58]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>まで、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が25<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は「<ruby>夏日<rt>なつび</rt></ruby>」、30<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は「<ruby>真夏日<rt>まなつび</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>んでいました。",
+   "zh": "此前，最高气温25度以上的日子叫「夏日」，30度以上的日子叫「真夏日」。",
+   "en": "Until now, days with a high of 25 degrees or more were called \"summer days,\" and days of 30 degrees or more were called \"midsummer days.\"",
+   "t": [46.28, 58.66]
+  },
+  {
+   "ja": "そして、35<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は「<ruby>猛暑<rt>もうしょ</rt></ruby><ruby>日<rt>び</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>んでいました。",
+   "zh": "而35度以上的日子则叫「猛暑日」。",
+   "en": "And days of 35 degrees or more were called \"extremely hot days.\"",
+   "t": [59.36, 66.73]
+  },
+  {
+   "ja": "でも、40<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>のとても<ruby>暑<rt>あつ</rt></ruby>い<ruby>日<rt>ひ</rt></ruby>を<ruby>表<rt>あらわ</rt></ruby>す<ruby>言葉<rt>ことば</rt></ruby>は、ありませんでした。",
+   "zh": "但是，一直没有表示40度以上酷热日子的词。",
+   "en": "But there was no word for the very hot days of 40 degrees or more.",
+   "t": [67.43, 76.16]
+  },
+  {
+   "ja": "そこで、40<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>を、<ruby>新<rt>あたら</rt></ruby>しく「<ruby>酷暑<rt>こくしょ</rt></ruby><ruby>日<rt>び</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ぶことにしました。",
+   "zh": "因此，决定将40度以上的日子新称为“酷暑日”。",
+   "en": "So it decided to newly call days of 40 degrees or more \"extreme heat days.\"",
+   "t": [76.86, 85.82]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、この<ruby>言葉<rt>ことば</rt></ruby>を<ruby>決<rt>き</rt></ruby>めるために、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>にアンケートを<ruby>行<rt>おこな</rt></ruby>いました。",
+   "zh": "气象厅为了决定这个词，向许多人做了问卷调查。",
+   "en": "To decide on this word, the Japan Meteorological Agency conducted a survey of many people.",
+   "t": [86.52, 95.49]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>から、47<ruby>万<rt>まん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>える<ruby>意見<rt>いけん</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "从全国收集到了超过47万条意见。",
+   "en": "More than 470,000 opinions were collected from across the country.",
+   "t": [96.19, 102.82]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、2018<ruby>年<rt>ねん</rt></ruby>から<ruby>毎年<rt>まいとし</rt></ruby>、40<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>する<ruby>場所<rt>ばしょ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "在日本，自2018年起每年都有地方录得40度以上的气温。",
+   "en": "In Japan, every year since 2018, there have been places that recorded 40 degrees or more.",
+   "t": [103.52, 113.09]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>、2025<ruby>年<rt>ねん</rt></ruby>は、<ruby>群馬県<rt>ぐんまけん</rt></ruby><ruby>伊勢崎<rt>いせさき</rt></ruby><ruby>市<rt>し</rt></ruby>で41.8<ruby>度<rt>ど</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>し、<ruby>観測<rt>かんそく</rt></ruby><ruby>史上<rt>しじょう</rt></ruby>、<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>気温<rt>きおん</rt></ruby>になりました。",
+   "zh": "去年、也就是2025年，群马县伊势崎市录得41.8度，成为观测史上最高气温。",
+   "en": "Last year, in 2025, Isesaki City in Gunma Prefecture recorded 41.8 degrees, the highest temperature in recorded history.",
+   "t": [113.79, 127.93]
+  },
+  {
+   "ja": "40<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>を<ruby>記録<rt>きろく</rt></ruby>した<ruby>場所<rt>ばしょ</rt></ruby>は、のべ30<ruby>地点<rt>ちてん</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>でした。",
+   "zh": "录得40度以上的地点累计达30处，为历史最多。",
+   "en": "Places recording 40 degrees or more totaled 30 locations, the most ever.",
+   "t": [128.63, 136.98]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>暑<rt>あつ</rt></ruby>さの<ruby>危険<rt>きけん</rt></ruby>をわかりやすく<ruby>伝<rt>つた</rt></ruby>えて、<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてほしいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "气象厅表示，希望通俗易懂地传达高温的危险，让大家注意中暑。",
+   "en": "The Japan Meteorological Agency says it wants to convey the danger of heat clearly and wants people to be careful of heatstroke.",
+   "t": [137.68, 148.19]
+  }
+ ]
+}

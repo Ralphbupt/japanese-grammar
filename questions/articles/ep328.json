@@ -1,0 +1,104 @@
+{
+ "id": "ep328",
+ "lv": "N4-N3",
+ "date": "2026-12-06",
+ "title": "109シネマズに不正アクセス、全国の映画館を休館",
+ "zh": "109影院遭非法访问，全国影院停业",
+ "en": "109 Cinemas closes all its theaters after a cyberattack",
+ "words": [
+  ["休館", "きゅうかん", "（影院、博物馆等）闭馆；停业", "closing (of a theater, museum, etc.) for the day"],
+  ["気づく", "きづく", "注意到；发现", "to notice; to realize"],
+  ["減らす", "へらす", "减少；缩减", "to reduce; to cut back"],
+  ["可能性", "かのうせい", "可能性", "possibility"],
+  ["含まれる", "ふくまれる", "被包含；包括在内", "to be included"],
+  ["応募する", "おうぼする", "报名；应征；参加（活动）", "to apply; to enter (a contest, campaign)"],
+  ["確かめる", "たしかめる", "确认；查明", "to check; to make sure"],
+  ["呼びかける", "よびかける", "呼吁；号召", "to call on; to urge"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>映画館<rt>えいがかん</rt></ruby>のチェーン「109シネマズ」が、<ruby>全国<rt>ぜんこく</rt></ruby>にある19の<ruby>映画館<rt>えいがかん</rt></ruby>を、<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>の<ruby>2日間<rt>ふつかかん</rt></ruby>、すべて<ruby>休館<rt>きゅうかん</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "电影院连锁“109 CINEMAS”宣布，全国19家影院将在8日和9日两天全部停业。",
+   "en": "The movie theater chain 109 Cinemas announced that all 19 of its theaters across the country will close for two days, on the 8th and 9th.",
+   "t": [15.3, 30.32]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>のウェブサイトが、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受<rt>う</rt></ruby>けたためです。",
+   "zh": "这是因为公司的网站遭到了来自外部的非法访问。",
+   "en": "This is because the company's website suffered unauthorized access from outside.",
+   "t": [31.02, 37.98]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>今月<rt>こんげつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>の<ruby>夜中<rt>よなか</rt></ruby>に<ruby>不正<rt>ふせい</rt></ruby>アクセスに<ruby>気<rt>き</rt></ruby>づいて、チケットを<ruby>売<rt>う</rt></ruby>るページなど、すべてのウェブのサービスを<ruby>止<rt>と</rt></ruby>めました。",
+   "zh": "公司在本月1日凌晨发现了非法访问，并停止了售票页面等所有网络服务。",
+   "en": "The company noticed the unauthorized access in the early hours of the 1st of this month and stopped all of its web services, including the ticket sales page.",
+   "t": [38.68, 51.12]
+  },
+  {
+   "ja": "その<ruby>後<rt>ご</rt></ruby>、<ruby>映画館<rt>えいがかん</rt></ruby>の<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>減<rt>へ</rt></ruby>らしていました。",
+   "zh": "此后，公司逐步缩减了影院的营业。",
+   "en": "After that, it had been cutting back its theaters' business little by little.",
+   "t": [51.82, 58.7]
+  },
+  {
+   "ja": "<ruby>7日<rt>なのか</rt></ruby>は、15の<ruby>映画館<rt>えいがかん</rt></ruby>が<ruby>一日中<rt>いちにちじゅう</rt></ruby><ruby>休<rt>やす</rt></ruby>みで、4つの<ruby>映画館<rt>えいがかん</rt></ruby>だけが<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>を<ruby>上映<rt>じょうえい</rt></ruby>します。",
+   "zh": "7日，15家影院全天停业，只有4家影院放映部分电影。",
+   "en": "On the 7th, 15 theaters will be closed all day, and only 4 theaters will show some films.",
+   "t": [59.4, 70.32]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby>、ポイントカードの<ruby>会員<rt>かいいん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>、およそ170<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>が、<ruby>外<rt>そと</rt></ruby>に<ruby>漏<rt>も</rt></ruby>れた<ruby>可能性<rt>かのうせい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "公司5日宣布，积分卡会员的信息约170万条很可能已经外泄。",
+   "en": "On the 5th, the company announced that information on about 1.7 million point card members has most likely leaked out.",
+   "t": [71.02, 84.34]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>生年月日<rt>せいねんがっぴ</rt></ruby>、<ruby>住所<rt>じゅうしょ</rt></ruby>、<ruby>電話番号<rt>でんわばんごう</rt></ruby>、メールアドレス、そしてパスワードも<ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "其中包括姓名、出生日期、住址、电话号码、电子邮箱地址，还有密码。",
+   "en": "It includes names, dates of birth, addresses, phone numbers, email addresses, and passwords too.",
+   "t": [85.04, 96.06]
+  },
+  {
+   "ja": "クレジットカードなど、お<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>うための<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>含<rt>ふく</rt></ruby>まれていないということです。",
+   "zh": "据称，信用卡等用于付款的信息不在其中。",
+   "en": "Information used for paying, such as credit cards, is reportedly not included.",
+   "t": [96.76, 105.74]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>2日<rt>ふつか</rt></ruby>にも、キャンペーンに<ruby>応募<rt>おうぼ</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>、<ruby>最大<rt>さいだい</rt></ruby>およそ9<ruby>万<rt>まん</rt></ruby>1000<ruby>件<rt>けん</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたおそれがあると<ruby>発表<rt>はっぴょう</rt></ruby>していました。",
+   "zh": "公司在2日也曾宣布，参加活动报名的人的信息最多约9万1000条可能已经外泄。",
+   "en": "On the 2nd, the company had also announced that information on up to about 91,000 people who applied for promotional campaigns may have leaked.",
+   "t": [106.44, 119.49]
+  },
+  {
+   "ja": "<ruby>合<rt>あ</rt></ruby>わせると、<ruby>最大<rt>さいだい</rt></ruby>でおよそ179<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>になります。",
+   "zh": "两者合计，最多约179万条。",
+   "en": "Together, that comes to up to about 1.79 million records.",
+   "t": [120.19, 127.3]
+  },
+  {
+   "ja": "<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>映画館<rt>えいがかん</rt></ruby>を<ruby>休<rt>やす</rt></ruby>むのは、システムが<ruby>安全<rt>あんぜん</rt></ruby>かどうか<ruby>確<rt>たし</rt></ruby>かめて、<ruby>元<rt>もと</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>すのに、もっと<ruby>時間<rt>じかん</rt></ruby>がかかるためです。",
+   "zh": "全部影院停业，是因为确认系统是否安全并进行恢复还需要更多时间。",
+   "en": "All theaters are closing because checking whether the system is safe and restoring it will take more time.",
+   "t": [128, 140.04]
+  },
+  {
+   "ja": "<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>に<ruby>売<rt>う</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>だった、<ruby>10日<rt>とおか</rt></ruby>からの<ruby>上映<rt>じょうえい</rt></ruby>のチケットも、<ruby>売<rt>う</rt></ruby>るのをやめています。",
+   "zh": "原定8日和9日开售的10日以后场次的电影票，也已暂停销售。",
+   "en": "Tickets for screenings from the 10th, which were scheduled to go on sale on the 8th and 9th, have also been taken off sale.",
+   "t": [140.74, 150.78]
+  },
+  {
+   "ja": "<ruby>10日<rt>とおか</rt></ruby>から<ruby>映画館<rt>えいがかん</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けるかどうかは、まだ<ruby>決<rt>き</rt></ruby>まっていません。",
+   "zh": "10日起影院是否开门营业，目前还没有决定。",
+   "en": "Whether the theaters will open from the 10th has not been decided yet.",
+   "t": [151.48, 158.03]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は「109シネマズのふりをした、あやしいメールが<ruby>来<rt>き</rt></ruby>たら、リンクを<ruby>押<rt>お</rt></ruby>さないで、すぐに<ruby>消<rt>け</rt></ruby>してください」と<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "公司呼吁：“如果收到冒充109 CINEMAS的可疑邮件，请不要点击链接，立即删除。”",
+   "en": "The company is urging people: \"If you get a suspicious email pretending to be 109 Cinemas, don't click the link; delete it right away.\"",
+   "t": [158.73, 172.5]
+  }
+ ]
+}

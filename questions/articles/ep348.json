@@ -1,0 +1,117 @@
+{
+ "id": "ep348",
+ "lv": "N4-N3",
+ "date": "2026-12-16",
+ "title": "多摩動物公園でオオカミが逃げ出す、去年に続いて",
+ "zh": "东京多摩动物公园一头狼出逃，连续两年发生",
+ "en": "A young wolf escapes at Tokyo's Tama Zoo, a year after her mother did",
+ "words": [
+  ["逃げ出す", "にげだす", "逃出来", "to run away; to escape"],
+  ["飼う", "かう", "饲养", "to keep (an animal); to raise"],
+  ["避難", "ひなん", "避难；疏散", "evacuation; taking shelter"],
+  ["臨時", "りんじ", "临时", "temporary; special (not regular)"],
+  ["囲む", "かこむ", "包围；围住", "to surround; to enclose"],
+  ["対策", "たいさく", "对策；措施", "measures; countermeasure"],
+  ["すき間", "すきま", "缝隙", "gap; opening"],
+  ["原因", "げんいん", "原因", "cause; reason"],
+  ["襲う", "おそう", "袭击", "to attack"]
+ ],
+ "s": [
+  {
+   "ja": "15<ruby>日<rt>にち</rt></ruby>の<ruby>昼前<rt>ひるまえ</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>多摩<rt>たま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>で、オオカミが1<ruby>頭<rt>とう</rt></ruby>、<ruby>逃<rt>に</rt></ruby>げ<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "15日中午前，东京的多摩动物公园有1头狼逃了出来。",
+   "en": "Just before noon on the 15th, a wolf escaped at Tama Zoo in Tokyo.",
+   "t": [12.73, 22.38]
+  },
+  {
+   "ja": "<ruby>逃<rt>に</rt></ruby>げたのは、<ruby>今年<rt>ことし</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれたメスのオオカミで、<ruby>名前<rt>なまえ</rt></ruby>は「バウム」です。",
+   "zh": "逃跑的是今年4月出生的一头母狼，名字叫“鲍姆”。",
+   "en": "The wolf that escaped is a female born in April this year, and her name is Baum.",
+   "t": [23.08, 31.62]
+  },
+  {
+   "ja": "バウムは、<ruby>親<rt>おや</rt></ruby>や2<ruby>頭<rt>とう</rt></ruby>のきょうだいと<ruby>一緒<rt>いっしょ</rt></ruby>に、<ruby>同<rt>おな</rt></ruby>じ<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>飼<rt>か</rt></ruby>われていました。",
+   "zh": "鲍姆和父母以及2个兄弟姐妹一起，被饲养在同一个地方。",
+   "en": "Baum was kept in the same enclosure with her parents and two siblings.",
+   "t": [32.32, 40.75]
+  },
+  {
+   "ja": "<ruby>午前<rt>ごぜん</rt></ruby>11<ruby>時半<rt>じはん</rt></ruby>ごろ、<ruby>職員<rt>しょくいん</rt></ruby>が、オオカミが<ruby>展示<rt>てんじ</rt></ruby><ruby>場所<rt>ばしょ</rt></ruby>の<ruby>外<rt>そと</rt></ruby>にいるのに<ruby>気<rt>き</rt></ruby>がつきました。",
+   "zh": "上午11点半左右，工作人员发现狼在展示区外面。",
+   "en": "At around 11:30 a.m., a staff member noticed that the wolf was outside its display area.",
+   "t": [41.45, 51.07]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、<ruby>来<rt>き</rt></ruby>ていた<ruby>客<rt>きゃく</rt></ruby>を、すぐに<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>外<rt>そと</rt></ruby>へ<ruby>避難<rt>ひなん</rt></ruby>させました。",
+   "zh": "动物园立即让在园内的游客撤离到园外。",
+   "en": "The zoo quickly had the visitors who were there evacuate outside the zoo.",
+   "t": [51.77, 60.29]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しく<ruby>入<rt>はい</rt></ruby>る<ruby>客<rt>きゃく</rt></ruby>も<ruby>止<rt>と</rt></ruby>めて、この<ruby>日<rt>ひ</rt></ruby>は<ruby>臨時<rt>りんじ</rt></ruby>に<ruby>休<rt>やす</rt></ruby>みにしました。",
+   "zh": "动物园也停止了新游客入园，当天临时闭园。",
+   "en": "It also stopped new visitors from entering and closed for the day.",
+   "t": [60.99, 68.17]
+  },
+  {
+   "ja": "<ruby>飼育員<rt>しいくいん</rt></ruby>たちは、<ruby>大<rt>おお</rt></ruby>きな<ruby>網<rt>あみ</rt></ruby>でオオカミを<ruby>囲<rt>かこ</rt></ruby>んで、もとの<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>しました。",
+   "zh": "饲养员们用大网把狼围住，送回了原来的地方。",
+   "en": "The keepers surrounded the wolf with a large net and returned her to her original place.",
+   "t": [68.87, 77.48]
+  },
+  {
+   "ja": "<ruby>逃<rt>に</rt></ruby>げてから、およそ1<ruby>時間半<rt>じかんはん</rt></ruby><ruby>後<rt>ご</rt></ruby>のことでした。",
+   "zh": "这是在狼逃跑大约1个半小时之后。",
+   "en": "This was about an hour and a half after she escaped.",
+   "t": [78.18, 83.85]
+  },
+  {
+   "ja": "オオカミは<ruby>動物園<rt>どうぶつえん</rt></ruby>の<ruby>外<rt>そと</rt></ruby>には<ruby>出<rt>で</rt></ruby>ておらず、けがをした<ruby>人<rt>ひと</rt></ruby>もいませんでした。",
+   "zh": "狼没有跑出动物园，也没有人受伤。",
+   "en": "The wolf did not leave the zoo, and no one was injured.",
+   "t": [84.55, 92.66]
+  },
+  {
+   "ja": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>では、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>にも、オオカミが<ruby>逃<rt>に</rt></ruby>げ<ruby>出<rt>だ</rt></ruby>しています。",
+   "zh": "这家动物园去年12月也发生过狼逃跑的事情。",
+   "en": "At this zoo, a wolf also escaped last December.",
+   "t": [93.36, 101.52]
+  },
+  {
+   "ja": "そのときに<ruby>逃<rt>に</rt></ruby>げたのは、バウムの<ruby>母親<rt>ははおや</rt></ruby>の「スイ」でした。",
+   "zh": "那次逃跑的是鲍姆的母亲“翠”。",
+   "en": "The one that escaped that time was Baum's mother, Sui.",
+   "t": [102.22, 108.63]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>はそのあと、カメラをつけたり、<ruby>壁<rt>かべ</rt></ruby>のツタを<ruby>取<rt>と</rt></ruby>ったりして、<ruby>対策<rt>たいさく</rt></ruby>をしていました。",
+   "zh": "那之后，动物园安装了摄像头、清除了墙上的藤蔓，采取了防范措施。",
+   "en": "After that, the zoo had taken measures such as installing cameras and removing ivy from the walls.",
+   "t": [109.33, 119.31]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、フェンスのすき<ruby>間<rt>ま</rt></ruby>から<ruby>逃<rt>に</rt></ruby>げた<ruby>可能性<rt>かのうせい</rt></ruby>があるということです。",
+   "zh": "据说这次狼可能是从围栏的缝隙中逃出去的。",
+   "en": "This time, she may have escaped through a gap in the fence.",
+   "t": [120.01, 127.28]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、くわしい<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べています。",
+   "zh": "动物园正在调查具体原因。",
+   "en": "The zoo is looking into the detailed cause.",
+   "t": [127.98, 133.72]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は17<ruby>日<rt>にち</rt></ruby>からまた<ruby>開<rt>ひら</rt></ruby>く<ruby>予定<rt>よてい</rt></ruby>ですが、オオカミを<ruby>見<rt>み</rt></ruby>せるかどうかは、まだ<ruby>決<rt>き</rt></ruby>まっていません。",
+   "zh": "动物园计划从17日起重新开放，但是否展出狼还没有决定。",
+   "en": "The zoo plans to reopen from the 17th, but it has not yet decided whether to show the wolves.",
+   "t": [134.42, 145.03]
+  },
+  {
+   "ja": "<ruby>来<rt>き</rt></ruby>ていた<ruby>人<rt>ひと</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、オオカミは<ruby>速<rt>はや</rt></ruby>いので、もし<ruby>襲<rt>おそ</rt></ruby>われたら<ruby>逃<rt>に</rt></ruby>げられないと<ruby>心配<rt>しんぱい</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>もいました。",
+   "zh": "当时在场的游客中，也有人担心狼跑得很快，万一被袭击就逃不掉。",
+   "en": "Some visitors who were there worried that wolves are fast, so they could not get away if attacked.",
+   "t": [145.73, 156.12]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "ep188",
+ "lv": "N4-N3",
+ "date": "2026-09-27",
+ "title": "アジア大会マラソン、山下一貴が金メダル",
+ "zh": "亚运会马拉松山下一贵夺得金牌",
+ "en": "Kazuki Yamashita wins Asian Games marathon gold",
+ "words": [
+  ["獲得", "かくとく", "获得", "to win; to obtain"],
+  ["出場", "しゅつじょう", "出场；参赛", "to enter (a competition)"],
+  ["優勝", "ゆうしょう", "夺冠；优胜", "to win the championship"],
+  ["発着", "はっちゃく", "出发和到达", "departure and arrival; start and finish"],
+  ["後半", "こうはん", "后半段", "second half"],
+  ["作戦", "さくせん", "战术；作战计划", "strategy; game plan"],
+  ["声援", "せいえん", "声援；加油助威", "cheering; support"],
+  ["銅", "どう", "铜", "bronze; copper"],
+  ["けが", "けが", "受伤", "injury"],
+  ["あと少し", "あとすこし", "还差一点", "just a little more; almost"],
+  ["沿道", "えんどう", "沿途；道路两旁", "roadside (of a course)"],
+  ["競技", "きょうぎ", "竞技；比赛项目", "competition; event"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>愛知県<rt>あいちけん</rt></ruby>と<ruby>名古屋市<rt>なごやし</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれているアジア<ruby>競技大会<rt>きょうぎたいかい</rt></ruby>で、26<ruby>日<rt>にち</rt></ruby>、マラソンが<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "在爱知县和名古屋市举办的亚运会上，26日举行了马拉松比赛。",
+   "en": "At the Asian Games being held in Aichi Prefecture and Nagoya, the marathons were held on the 26th.",
+   "t": [20.63, 31.17]
+  },
+  {
+   "ja": "<ruby>男子<rt>だんし</rt></ruby>マラソンで、<ruby>山下<rt>やました</rt></ruby><ruby>一貴<rt>かずき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が2<ruby>時間<rt>じかん</rt></ruby>10<ruby>分<rt>ふん</rt></ruby>49<ruby>秒<rt>びょう</rt></ruby>で<ruby>金<rt>きん</rt></ruby>メダルを<ruby>獲得<rt>かくとく</rt></ruby>しました。",
+   "zh": "在男子马拉松比赛中，山下一贵选手以2小时10分49秒的成绩获得了金牌。",
+   "en": "In the men's marathon, Kazuki Yamashita won the gold medal in 2 hours 10 minutes 49 seconds.",
+   "t": [31.87, 42.4]
+  },
+  {
+   "ja": "<ruby>山下<rt>やました</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は29<ruby>歳<rt>さい</rt></ruby>で、アジア<ruby>大会<rt>たいかい</rt></ruby>には<ruby>今回初<rt>こんかいはじ</rt></ruby>めて<ruby>出場<rt>しゅつじょう</rt></ruby>しました。",
+   "zh": "山下选手29岁，这次是首次参加亚运会。",
+   "en": "Yamashita is 29 years old and was competing in the Asian Games for the first time.",
+   "t": [43.1, 52.1]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>男子<rt>だんし</rt></ruby>がアジア<ruby>大会<rt>たいかい</rt></ruby>のマラソンで<ruby>優勝<rt>ゆうしょう</rt></ruby>するのは、2018<ruby>年<rt>ねん</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、8<ruby>年<rt>ねん</rt></ruby>ぶり、7<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "日本男子选手在亚运会马拉松夺冠，是自2018年那届以来时隔8年的第7次。",
+   "en": "This is the first time in 8 years, since the 2018 Games, that a Japanese man has won the Asian Games marathon, and his 7th win overall for Japan.",
+   "t": [52.8, 65.5]
+  },
+  {
+   "ja": "レースは、<ruby>名古屋市<rt>なごやし</rt></ruby>の<ruby>瑞穂<rt>みずほ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby><ruby>陸上競技場<rt>りくじょうきょうぎじょう</rt></ruby>を<ruby>発着<rt>はっちゃく</rt></ruby>する、42.195キロのコースで<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "比赛在以名古屋市瑞穗公园田径场为起终点的42.195公里赛道上进行。",
+   "en": "The race was held on a 42.195-kilometer course starting and finishing at Mizuho Park Athletics Stadium in Nagoya.",
+   "t": [66.2, 78.42]
+  },
+  {
+   "ja": "<ruby>山下<rt>やました</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>はレースの<ruby>後半<rt>こうはん</rt></ruby>でスピードを<ruby>上<rt>あ</rt></ruby>げて、ほかの<ruby>選手<rt>せんしゅ</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>き<ruby>離<rt>はな</rt></ruby>しました。",
+   "zh": "山下选手在比赛后半段提速，拉开了与其他选手的差距。",
+   "en": "Yamashita picked up his speed in the second half of the race and pulled away from the other runners.",
+   "t": [79.12, 87.83]
+  },
+  {
+   "ja": "<ruby>練習<rt>れんしゅう</rt></ruby>してきた<ruby>作戦<rt>さくせん</rt></ruby>が、うまくいったということです。",
+   "zh": "据说，练习过的战术取得了成功。",
+   "en": "He said the strategy he had practiced worked well.",
+   "t": [88.53, 94.72]
+  },
+  {
+   "ja": "レースの<ruby>後<rt>あと</rt></ruby>、<ruby>山下<rt>やました</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は「<ruby>日本<rt>にほん</rt></ruby>の<ruby>声援<rt>せいえん</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて、とても<ruby>力<rt>ちから</rt></ruby>になりました」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "赛后，山下选手说：“日本观众的加油声很多，给了我很大的力量。”",
+   "en": "After the race, Yamashita said, \"There was so much cheering from Japanese fans, and it gave me a lot of strength.\"",
+   "t": [95.42, 106.65]
+  },
+  {
+   "ja": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>走<rt>はし</rt></ruby>った<ruby>吉田<rt>よしだ</rt></ruby><ruby>祐也<rt>ゆうや</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、2<ruby>時間<rt>じかん</rt></ruby>18<ruby>分<rt>ふん</rt></ruby>33<ruby>秒<rt>びょう</rt></ruby>で11<ruby>位<rt>い</rt></ruby>でした。",
+   "zh": "一起参赛的吉田祐也选手以2小时18分33秒获得第11名。",
+   "en": "Yuya Yoshida, who ran in the same race, finished 11th in 2 hours 18 minutes 33 seconds.",
+   "t": [107.35, 117.12]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じ<ruby>日<rt>ひ</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われた<ruby>女子<rt>じょし</rt></ruby>マラソンでは、<ruby>矢田<rt>やだ</rt></ruby>みくに<ruby>選手<rt>せんしゅ</rt></ruby>が2<ruby>時間<rt>じかん</rt></ruby>27<ruby>分<rt>ふん</rt></ruby>56<ruby>秒<rt>びょう</rt></ruby>で<ruby>銅<rt>どう</rt></ruby>メダルを<ruby>獲得<rt>かくとく</rt></ruby>しました。",
+   "zh": "在同一天举行的女子马拉松比赛中，矢田みくに选手以2小时27分56秒获得了铜牌。",
+   "en": "In the women's marathon held on the same day, Mikuni Yada won the bronze medal in 2 hours 27 minutes 56 seconds.",
+   "t": [117.82, 130.18]
+  },
+  {
+   "ja": "<ruby>矢田<rt>やだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は4<ruby>週間前<rt>しゅうかんまえ</rt></ruby>にひざをけがしましたが、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>り<ruby>切<rt>き</rt></ruby>りました。",
+   "zh": "矢田选手四周前膝盖受了伤，但还是坚持跑完了全程。",
+   "en": "Yada injured her knee four weeks ago, but she ran all the way to the finish.",
+   "t": [130.88, 139.4]
+  },
+  {
+   "ja": "<ruby>佐藤<rt>さとう</rt></ruby><ruby>早<rt>さ</rt></ruby><ruby>也<rt>や</rt></ruby><ruby>伽<rt>か</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、メダルまであと<ruby>少<rt>すこ</rt></ruby>しの4<ruby>位<rt>い</rt></ruby>でした。",
+   "zh": "佐藤早也伽选手获得第四名，距离奖牌只差一点点。",
+   "en": "Sayaka Sato finished 4th, just short of a medal.",
+   "t": [140.1, 147.08]
+  },
+  {
+   "ja": "<ruby>沿道<rt>えんどう</rt></ruby>からは、<ruby>日本<rt>にほん</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>たちに<ruby>大<rt>おお</rt></ruby>きな<ruby>声援<rt>せいえん</rt></ruby>が<ruby>送<rt>おく</rt></ruby>られました。",
+   "zh": "沿途观众向日本选手们送上了热烈的声援。",
+   "en": "Spectators along the course gave the Japanese runners loud cheers.",
+   "t": [147.78, 155.32]
+  },
+  {
+   "ja": "マラソンはオリンピックでも<ruby>人気<rt>にんき</rt></ruby>の<ruby>競技<rt>きょうぎ</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>は<ruby>昔<rt>むかし</rt></ruby>からマラソンが<ruby>強<rt>つよ</rt></ruby>い<ruby>国<rt>くに</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "马拉松在奥运会上也是受欢迎的项目，日本自古以来就是马拉松强国之一。",
+   "en": "The marathon is also a popular event at the Olympics, and Japan has long been one of the strongest countries in the marathon.",
+   "t": [156.02, 165.91]
+  }
+ ]
+}

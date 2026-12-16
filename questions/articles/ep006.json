@@ -1,0 +1,83 @@
+{
+ "id": "ep006",
+ "lv": "N4-N3",
+ "date": "2026-05-28",
+ "title": "スカイマーク、日本初のボーイング737-8が就航",
+ "zh": "天马航空日本首架波音737-8投入运营",
+ "en": "Skymark flies Japan's first Boeing 737-8",
+ "words": [
+  ["便", "びん", "航班、班次", "flight, scheduled service"],
+  ["航空会社", "こうくうがいしゃ", "航空公司", "airline company"],
+  ["出発", "しゅっぱつ", "出发", "departure"],
+  ["燃料", "ねんりょう", "燃料", "fuel"],
+  ["環境", "かんきょう", "环境", "environment"],
+  ["座席", "ざせき", "座位", "seat"],
+  ["充電", "じゅうでん", "充电", "charging (electricity)"],
+  ["乗客", "じょうきゃく", "乘客", "passenger"],
+  ["騒音", "そうおん", "噪音", "noise"],
+  ["快適", "かいてき", "舒适", "comfortable, pleasant"],
+  ["路線", "ろせん", "路线、航线", "route, line"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>、スカイマークは<ruby>新<rt>あたら</rt></ruby>しい<ruby>飛行機<rt>ひこうき</rt></ruby>「ボーイング737-8」の<ruby>初<rt>はじ</rt></ruby>めての<ruby>便<rt>びん</rt></ruby>を<ruby>飛<rt>と</rt></ruby>ばしました。",
+   "zh": "今天，天马航空的新飞机“波音737-8”执飞了首个航班。",
+   "en": "Today, Skymark flew the first flight of its new airplane, the Boeing 737-8.",
+   "t": [13.69, 25.09]
+  },
+  {
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>7<ruby>時<rt>じ</rt></ruby>35<ruby>分<rt>ふん</rt></ruby>に<ruby>羽田空港<rt>はねだくうこう</rt></ruby>を<ruby>出発<rt>しゅっぱつ</rt></ruby>して、<ruby>福岡空港<rt>ふくおかくうこう</rt></ruby>に<ruby>向<rt>む</rt></ruby>かいました。<ruby>日本<rt>にほん</rt></ruby>の<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>がこの<ruby>飛行機<rt>ひこうき</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うのは<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "航班于早上7点35分从羽田机场出发，飞往福冈机场。日本的航空公司使用这款飞机还是第一次。",
+   "en": "It departed Haneda Airport at 7:35 a.m. and headed for Fukuoka Airport. This is the first time a Japanese airline has used this airplane.",
+   "t": [25.79, 40.36]
+  },
+  {
+   "ja": "この<ruby>飛行機<rt>ひこうき</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>まで<ruby>使<rt>つか</rt></ruby>っていた<ruby>飛行機<rt>ひこうき</rt></ruby>より<ruby>燃料<rt>ねんりょう</rt></ruby>を<ruby>約<rt>やく</rt></ruby>15パーセント<ruby>少<rt>すく</rt></ruby>なく<ruby>使<rt>つか</rt></ruby>うことができます。",
+   "zh": "这款飞机比以前使用的飞机能少用约15%的燃料。",
+   "en": "This airplane can use about 15 percent less fuel than the airplanes it used until now.",
+   "t": [41.06, 51.14]
+  },
+  {
+   "ja": "<ruby>二酸化炭素<rt>にさんかたんそ</rt></ruby>の<ruby>排出量<rt>はいしゅつりょう</rt></ruby>も<ruby>減<rt>へ</rt></ruby>るので、<ruby>環境<rt>かんきょう</rt></ruby>にやさしいと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "因为二氧化碳的排放量也会减少，所以被认为对环境很友好。",
+   "en": "It also reduces carbon dioxide emissions, so it is said to be environmentally friendly.",
+   "t": [51.84, 59.3]
+  },
+  {
+   "ja": "<ruby>座席<rt>ざせき</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は189<ruby>席<rt>せき</rt></ruby>で、<ruby>今<rt>いま</rt></ruby>までの<ruby>飛行機<rt>ひこうき</rt></ruby>より<ruby>足元<rt>あしもと</rt></ruby>のスペースが<ruby>広<rt>ひろ</rt></ruby>くなりました。",
+   "zh": "座位数为189个，脚下的空间比以前的飞机更宽敞了。",
+   "en": "It has 189 seats, and there is more legroom than on the previous airplanes.",
+   "t": [60, 69.68]
+  },
+  {
+   "ja": "<ruby>機内<rt>きない</rt></ruby>には<ruby>充電<rt>じゅうでん</rt></ruby>ポートやコンセントがあり、<ruby>乗客<rt>じょうきゃく</rt></ruby>はスマートフォンやパソコンを<ruby>充電<rt>じゅうでん</rt></ruby>できます。",
+   "zh": "机舱内有充电接口和插座，乘客可以给智能手机和电脑充电。",
+   "en": "There are charging ports and power outlets in the cabin, so passengers can charge their smartphones and computers.",
+   "t": [70.38, 80.14]
+  },
+  {
+   "ja": "<ruby>騒音<rt>そうおん</rt></ruby>が<ruby>今<rt>いま</rt></ruby>までの<ruby>飛行機<rt>ひこうき</rt></ruby>より50パーセント<ruby>少<rt>すく</rt></ruby>なく、パイロットも「<ruby>静<rt>しず</rt></ruby>かすぎる」と<ruby>驚<rt>おどろ</rt></ruby>いています。",
+   "zh": "噪音比以前的飞机少50%，连飞行员也惊讶地说“太安静了”。",
+   "en": "The noise is 50 percent less than the previous airplanes, and even the pilots are surprised, saying it is \"too quiet.\"",
+   "t": [80.84, 91.21]
+  },
+  {
+   "ja": "<ruby>初<rt>はじ</rt></ruby>めての<ruby>便<rt>びん</rt></ruby>には<ruby>約<rt>やく</rt></ruby>180<ruby>人<rt>にん</rt></ruby>の<ruby>乗客<rt>じょうきゃく</rt></ruby>が<ruby>乗<rt>の</rt></ruby>りました。<ruby>空港<rt>くうこう</rt></ruby>では<ruby>記念<rt>きねん</rt></ruby>のセレモニーが<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "首个航班约有180名乘客乘坐。机场举行了纪念仪式。",
+   "en": "About 180 passengers were on the first flight. A commemorative ceremony was held at the airport.",
+   "t": [91.91, 103.19]
+  },
+  {
+   "ja": "スカイマークの<ruby>社長<rt>しゃちょう</rt></ruby>は、「この<ruby>飛行機<rt>ひこうき</rt></ruby>で、もっと<ruby>安<rt>やす</rt></ruby>くて<ruby>快適<rt>かいてき</rt></ruby>な<ruby>旅<rt>たび</rt></ruby>を<ruby>提供<rt>ていきょう</rt></ruby>したい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "天马航空的社长表示：“希望用这款飞机提供更便宜、更舒适的旅行。”",
+   "en": "Skymark's president said, \"With this airplane, we want to offer cheaper and more comfortable travel.\"",
+   "t": [103.89, 114.36]
+  },
+  {
+   "ja": "スカイマークは<ruby>合計<rt>ごうけい</rt></ruby>20<ruby>機<rt>き</rt></ruby>を<ruby>注文<rt>ちゅうもん</rt></ruby>しており、これから<ruby>他<rt>ほか</rt></ruby>の<ruby>路線<rt>ろせん</rt></ruby>にも<ruby>広<rt>ひろ</rt></ruby>げていく<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "天马航空共订购了20架，今后计划扩展到其他航线。",
+   "en": "Skymark has ordered a total of 20 planes and plans to expand them to other routes from now on.",
+   "t": [115.06, 124.39]
+  }
+ ]
+}

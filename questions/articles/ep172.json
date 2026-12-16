@@ -1,0 +1,102 @@
+{
+ "id": "ep172",
+ "lv": "N4-N3",
+ "date": "2026-09-19",
+ "title": "トヨタ、内製ロボット40万台を工場に導入へ",
+ "zh": "丰田将在工厂引进40万台自研机器人",
+ "en": "Toyota to deploy 400,000 in-house robots in its factories",
+ "words": [
+  ["内製", "ないせい", "内制；自制", "in-house production"],
+  ["導入", "どうにゅう", "引进；导入", "introduction; adoption"],
+  ["投資", "とうし", "投资", "investment"],
+  ["車輪", "しゃりん", "车轮", "wheel"],
+  ["作業", "さぎょう", "作业；操作", "work; task"],
+  ["披露", "ひろう", "展示；公开亮相", "unveiling; showing publicly"],
+  ["協働", "きょうどう", "协作；协同工作", "working together; collaboration"],
+  ["人手不足", "ひとでぶそく", "人手不足", "labor shortage"],
+  ["段階", "だんかい", "阶段", "stage; phase"],
+  ["ヒト型", "ひとがた", "人形；人型", "humanoid"],
+  ["開発", "かいはつ", "开发", "development"],
+  ["従業員", "じゅうぎょういん", "员工", "employee"]
+ ],
+ "s": [
+  {
+   "ja": "トヨタ<ruby>自動車<rt>じどうしゃ</rt></ruby>は、AIを<ruby>使<rt>つか</rt></ruby>った<ruby>内製<rt>ないせい</rt></ruby>ロボット40<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby>を、2028<ruby>年<rt>ねん</rt></ruby>から<ruby>世界<rt>せかい</rt></ruby>の<ruby>工場<rt>こうじょう</rt></ruby>に<ruby>導入<rt>どうにゅう</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "丰田汽车宣布，将从2028年起向世界各地的工厂引进40万台使用AI的自制机器人。",
+   "en": "Toyota Motor announced that it will introduce 400,000 in-house AI-powered robots in its factories around the world starting in 2028.",
+   "t": [20.92, 34.77]
+  },
+  {
+   "ja": "<ruby>内製<rt>ないせい</rt></ruby>とは、<ruby>機械<rt>きかい</rt></ruby>やロボットを<ruby>外部<rt>がいぶ</rt></ruby>から<ruby>買<rt>か</rt></ruby>わずに、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ることです。",
+   "zh": "所谓内制，就是不从外部购买机器或机器人，而是在自己公司里制造。",
+   "en": "In-house means making machines and robots within your own company instead of buying them from outside.",
+   "t": [35.47, 44.61]
+  },
+  {
+   "ja": "トヨタは、2028<ruby>年<rt>ねん</rt></ruby>から<ruby>毎年<rt>まいとし</rt></ruby><ruby>約<rt>やく</rt></ruby>1<ruby>兆円<rt>ちょうえん</rt></ruby>を<ruby>投資<rt>とうし</rt></ruby>して、<ruby>世界<rt>せかい</rt></ruby>にある60の<ruby>工場<rt>こうじょう</rt></ruby>を<ruby>新<rt>あたら</rt></ruby>しくする<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "丰田计划从2028年起每年投资约1万亿日元，更新其在世界各地的60家工厂。",
+   "en": "Toyota plans to invest about 1 trillion yen every year from 2028 to renew its 60 factories around the world.",
+   "t": [45.31, 58.66]
+  },
+  {
+   "ja": "ロボットは、トヨタとグループ<ruby>会社<rt>かいしゃ</rt></ruby>で15<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby>、<ruby>部品<rt>ぶひん</rt></ruby>メーカーで25<ruby>万<rt>まん</rt></ruby><ruby>台<rt>だい</rt></ruby>が<ruby>導入<rt>どうにゅう</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "机器人计划在丰田及其集团公司引进15万台，在零部件制造商引进25万台。",
+   "en": "The robots are scheduled to be introduced at Toyota and its group companies, 150,000 units, and at parts makers, 250,000 units.",
+   "t": [59.36, 70.49]
+  },
+  {
+   "ja": "ロボットの<ruby>一<rt>ひと</rt></ruby>つは、「エリー」という<ruby>名前<rt>なまえ</rt></ruby>のヒト<ruby>型<rt>がた</rt></ruby>ロボットです。",
+   "zh": "其中一款机器人是名为“艾莉”的人形机器人。",
+   "en": "One of the robots is a humanoid robot named \"Ellie.\"",
+   "t": [71.19, 78.15]
+  },
+  {
+   "ja": "エリーは<ruby>重<rt>おも</rt></ruby>さ<ruby>約<rt>やく</rt></ruby>50キロで、<ruby>二本足<rt>にほんあし</rt></ruby>ではなく、<ruby>車輪<rt>しゃりん</rt></ruby>で<ruby>移動<rt>いどう</rt></ruby>します。",
+   "zh": "艾莉重约50公斤，不是用两条腿，而是靠轮子移动。",
+   "en": "Ellie weighs about 50 kilograms and moves on wheels instead of two legs.",
+   "t": [78.85, 87.13]
+  },
+  {
+   "ja": "このロボットには、トヨタの<ruby>研究<rt>けんきゅう</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>が<ruby>開発<rt>かいはつ</rt></ruby>した、<ruby>生成<rt>せいせい</rt></ruby>AIの「<ruby>大規模<rt>だいきぼ</rt></ruby><ruby>行動<rt>こうどう</rt></ruby>モデル」が<ruby>使<rt>つか</rt></ruby>われています。",
+   "zh": "这款机器人使用了丰田旗下研究公司开发的生成式AI“大型行为模型”。",
+   "en": "This robot uses a generative AI \"large behavior model\" developed by Toyota's research company.",
+   "t": [87.83, 99.78]
+  },
+  {
+   "ja": "ロボットは、<ruby>人<rt>ひと</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>見<rt>み</rt></ruby>て<ruby>学<rt>まな</rt></ruby>び、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>同<rt>おな</rt></ruby>じ<ruby>作業<rt>さぎょう</rt></ruby>ができるようになります。",
+   "zh": "机器人通过观察人的操作来学习，之后自己也能完成同样的作业。",
+   "en": "The robot learns by watching people work and becomes able to do the same work by itself.",
+   "t": [100.48, 109.41]
+  },
+  {
+   "ja": "<ruby>発表会<rt>はっぴょうかい</rt></ruby>では、エリーが<ruby>人<rt>ひと</rt></ruby>から<ruby>教<rt>おそ</rt></ruby>わって、Tシャツをたたむ<ruby>様子<rt>ようす</rt></ruby>が<ruby>披露<rt>ひろう</rt></ruby>されました。",
+   "zh": "在发布会上，展示了艾莉在人的教导下叠T恤的样子。",
+   "en": "At the presentation, Ellie was shown folding a T-shirt after being taught by a person.",
+   "t": [110.11, 119.42]
+  },
+  {
+   "ja": "ロボットは<ruby>人<rt>ひと</rt></ruby>の<ruby>代<rt>か</rt></ruby>わりではなく、<ruby>従業員<rt>じゅうぎょういん</rt></ruby>と<ruby>協力<rt>きょうりょく</rt></ruby>して<ruby>働<rt>はたら</rt></ruby>く「<ruby>協働<rt>きょうどう</rt></ruby>」が<ruby>目的<rt>もくてき</rt></ruby>です。",
+   "zh": "机器人的目的不是取代人，而是与员工合作工作的“协作”。",
+   "en": "The aim of the robots is not to replace people but \"collaboration,\" working together with employees.",
+   "t": [120.12, 129.99]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>が<ruby>減<rt>へ</rt></ruby>っていて、<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>人手不足<rt>ひとでぶそく</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きな<ruby>課題<rt>かだい</rt></ruby>になっています。",
+   "zh": "在日本，劳动人口不断减少，工厂的人手不足成为一大课题。",
+   "en": "In Japan, the number of workers is decreasing, and labor shortages at factories have become a major issue.",
+   "t": [130.69, 139.95]
+  },
+  {
+   "ja": "トヨタは、AIとロボットの<ruby>力<rt>ちから</rt></ruby>で、「<ruby>人<rt>ひと</rt></ruby><ruby>中心<rt>ちゅうしん</rt></ruby>のものづくり」を<ruby>次<rt>つぎ</rt></ruby>の<ruby>段階<rt>だんかい</rt></ruby>に<ruby>進<rt>すす</rt></ruby>めたいとしています。",
+   "zh": "丰田表示，希望借助AI和机器人的力量，将“以人为中心的制造”推进到下一个阶段。",
+   "en": "Toyota says it wants to take \"people-centered manufacturing\" to the next stage with the power of AI and robots.",
+   "t": [140.65, 152]
+  },
+  {
+   "ja": "<ruby>世界<rt>せかい</rt></ruby>では、アメリカや<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>企業<rt>きぎょう</rt></ruby>も、ヒト<ruby>型<rt>がた</rt></ruby>ロボットの<ruby>開発<rt>かいはつ</rt></ruby>を<ruby>急<rt>いそ</rt></ruby>いでいます。",
+   "zh": "在世界上，美国和中国的企业也在加紧开发人形机器人。",
+   "en": "Around the world, American and Chinese companies are also rushing to develop humanoid robots.",
+   "t": [152.7, 162.02]
+  }
+ ]
+}

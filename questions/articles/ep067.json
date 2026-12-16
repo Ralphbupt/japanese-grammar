@@ -1,0 +1,92 @@
+{
+ "id": "ep067",
+ "lv": "N5-N4",
+ "date": "2026-07-15",
+ "title": "京都の夏の風物詩「祇園祭」が本番へ",
+ "zh": "京都夏日盛事“祇园祭”迎来高潮",
+ "en": "Kyoto's Gion Festival reaches its peak",
+ "words": [
+  ["祭り", "まつり", "节日；祭典", "festival"],
+  ["有名", "ゆうめい", "有名；著名", "famous; well-known"],
+  ["神社", "じんじゃ", "神社", "shrine"],
+  ["行事", "ぎょうじ", "活动；仪式", "event; function"],
+  ["並ぶ", "ならぶ", "排列；并列", "to line up; to rank alongside"],
+  ["歴史", "れきし", "历史", "history"],
+  ["昔", "むかし", "从前；很久以前", "long ago; the old days"],
+  ["病気", "びょうき", "疾病；生病", "illness; disease"],
+  ["願う", "ねがう", "祈愿；希望", "to wish; to pray for"],
+  ["見どころ", "みどころ", "看点；值得看的地方", "highlight; the part worth seeing"],
+  ["飾り", "かざり", "装饰", "decoration"],
+  ["組み立てる", "くみたてる", "组装；搭建", "to assemble; to put together"],
+  ["使う", "つかう", "使用；用", "to use"],
+  ["縄", "なわ", "绳子", "rope"],
+  ["結ぶ", "むすぶ", "系；捆绑", "to tie; to bind"],
+  ["全部", "ぜんぶ", "全部；总共", "all; in total"],
+  ["回る", "まわる", "转；巡回", "to go around"],
+  ["登録", "とうろく", "登记；注册", "registration"],
+  ["観光客", "かんこうきゃく", "游客；观光客", "tourist"],
+  ["にぎわう", "にぎわう", "热闹；拥挤", "to be lively; to be crowded"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>京都<rt>きょうと</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>でとても<ruby>有名<rt>ゆうめい</rt></ruby>なお<ruby>祭<rt>まつ</rt></ruby>り「<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>」が<ruby>行<rt>おこな</rt></ruby>われています。",
+   "zh": "在京都，正在举办日本非常有名的节日“祇园祭”。",
+   "en": "In Kyoto, the \"Gion Festival,\" a very famous festival in Japan, is being held.",
+   "t": [23.18, 31.65]
+  },
+  {
+   "ja": "<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>は、<ruby>京都<rt>きょうと</rt></ruby>の<ruby>八坂神社<rt>やさかじんじゃ</rt></ruby>のお<ruby>祭<rt>まつ</rt></ruby>りです。7<ruby>月<rt>がつ</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、いろいろな<ruby>行事<rt>ぎょうじ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "祇园祭是京都八坂神社的祭典。整个7月的一个月里，会举办各种各样的活动。",
+   "en": "The Gion Festival is the festival of Yasaka Shrine in Kyoto. Various events are held throughout the month of July.",
+   "t": [32.35, 45.48]
+  },
+  {
+   "ja": "<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>神田<rt>かんだ</rt></ruby><ruby>祭<rt>まつり</rt></ruby>、<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>天神<rt>てんじん</rt></ruby><ruby>祭<rt>まつり</rt></ruby>と<ruby>並<rt>なら</rt></ruby>んで、<ruby>日本<rt>にほん</rt></ruby><ruby>三大<rt>さんだい</rt></ruby><ruby>祭<rt>まつ</rt></ruby>りの<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "祇园祭与东京的神田祭、大阪的天神祭并列，是日本三大祭典之一。",
+   "en": "Along with Tokyo's Kanda Festival and Osaka's Tenjin Festival, the Gion Festival is one of Japan's three great festivals.",
+   "t": [46.18, 57.77]
+  },
+  {
+   "ja": "このお<ruby>祭<rt>まつ</rt></ruby>りの<ruby>歴史<rt>れきし</rt></ruby>はとても<ruby>古<rt>ふる</rt></ruby>く、<ruby>今<rt>いま</rt></ruby>から<ruby>千年以上前<rt>せんねんいじょうまえ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "这个祭典的历史非常悠久，是从一千多年前开始的。",
+   "en": "This festival has a very long history, beginning more than 1,000 years ago.",
+   "t": [58.47, 66.89]
+  },
+  {
+   "ja": "<ruby>昔<rt>むかし</rt></ruby>、<ruby>京都<rt>きょうと</rt></ruby>で<ruby>病気<rt>びょうき</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>まったとき、<ruby>病気<rt>びょうき</rt></ruby>がなくなるように<ruby>願<rt>ねが</rt></ruby>って<ruby>始<rt>はじ</rt></ruby>まったと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说很久以前京都疾病流行时，人们祈愿疾病消退，于是这个祭典就开始了。",
+   "en": "It is said that long ago, when disease spread in Kyoto, it began as a prayer for the disease to go away.",
+   "t": [67.59, 78.01]
+  },
+  {
+   "ja": "<ruby>一番<rt>いちばん</rt></ruby>の<ruby>見<rt>み</rt></ruby>どころは、「<ruby>山鉾<rt>やまほこ</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれる、<ruby>大<rt>おお</rt></ruby>きくてきれいな<ruby>飾<rt>かざ</rt></ruby>りの<ruby>車<rt>くるま</rt></ruby>です。",
+   "zh": "最大的看点，是被称为“山鉾”的又大又漂亮的装饰花车。",
+   "en": "The biggest highlight is the large, beautifully decorated floats called \"yamaboko.\"",
+   "t": [78.71, 87.73]
+  },
+  {
+   "ja": "<ruby>山鉾<rt>やまほこ</rt></ruby>は、7<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>から<ruby>14日<rt>じゅうよっか</rt></ruby>にかけて<ruby>組<rt>く</rt></ruby>み<ruby>立<rt>た</rt></ruby>てられました。くぎを1<ruby>本<rt>ほん</rt></ruby>も<ruby>使<rt>つか</rt></ruby>わないで、<ruby>太<rt>ふと</rt></ruby>い<ruby>縄<rt>なわ</rt></ruby>で<ruby>木<rt>き</rt></ruby>を<ruby>結<rt>むす</rt></ruby>んで<ruby>作<rt>つく</rt></ruby>ります。",
+   "zh": "山鉾从7月10日到14日进行了组装。一根钉子也不用，用粗绳把木头绑在一起制作而成。",
+   "en": "The yamaboko were assembled from July 10th to 14th. They are built by tying wood together with thick ropes, without using a single nail.",
+   "t": [88.43, 102.78]
+  },
+  {
+   "ja": "<ruby>山鉾<rt>やまほこ</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby>で34<ruby>基<rt>き</rt></ruby>あります。7<ruby>月<rt>がつ</rt></ruby>17<ruby>日<rt>にち</rt></ruby>には、<ruby>前祭<rt>さきまつり</rt></ruby>の23<ruby>基<rt>き</rt></ruby>の<ruby>山鉾<rt>やまほこ</rt></ruby>が<ruby>京都<rt>きょうと</rt></ruby>の<ruby>町<rt>まち</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>ります。",
+   "zh": "山鉾一共有34座。7月17日，前祭的23座山鉾会在京都街头巡行。",
+   "en": "There are 34 yamaboko in total. On July 17th, the 23 yamaboko of the first procession will go around the city of Kyoto.",
+   "t": [103.48, 117.5]
+  },
+  {
+   "ja": "この「<ruby>山鉾<rt>やまほこ</rt></ruby><ruby>行事<rt>ぎょうじ</rt></ruby>」は、2009<ruby>年<rt>ねん</rt></ruby>にユネスコの<ruby>無形<rt>むけい</rt></ruby><ruby>文化<rt>ぶんか</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>に<ruby>登録<rt>とうろく</rt></ruby>されました。",
+   "zh": "这一“山鉾活动”于2009年被列入联合国教科文组织的非物质文化遗产。",
+   "en": "This \"Yamahoko Float Ceremony\" was registered as a UNESCO Intangible Cultural Heritage in 2009.",
+   "t": [118.2, 127.54]
+  },
+  {
+   "ja": "<ruby>毎年<rt>まいとし</rt></ruby>、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>を<ruby>見<rt>み</rt></ruby>に、<ruby>京都<rt>きょうと</rt></ruby>に<ruby>来<rt>き</rt></ruby>ます。<ruby>今年<rt>ことし</rt></ruby>も、<ruby>大勢<rt>おおぜい</rt></ruby>の<ruby>観光客<rt>かんこうきゃく</rt></ruby>でにぎわいそうです。",
+   "zh": "每年都有很多人来京都观看祇园祭。今年似乎也会因大批游客而热闹非凡。",
+   "en": "Every year, many people come to Kyoto to see the Gion Festival. This year too, it looks set to be crowded with lots of tourists.",
+   "t": [128.24, 141.08]
+  }
+ ]
+}

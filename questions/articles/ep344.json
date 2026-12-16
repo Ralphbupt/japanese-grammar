@@ -1,0 +1,110 @@
+{
+ "id": "ep344",
+ "lv": "N4-N3",
+ "date": "2026-12-14",
+ "title": "ANAに不正アクセスの試み、マイルなど会員サービスが止まる",
+ "zh": "全日空遭非法访问企图，里程等会员服务暂停",
+ "en": "ANA halts mileage and member services after attempted hacking",
+ "words": [
+  ["一時的", "いちじてき", "暂时的；一时的", "temporary; temporarily (一時的に)"],
+  ["原因", "げんいん", "原因", "cause"],
+  ["漏れる", "もれる", "泄漏；泄露", "to leak (out)"],
+  ["ためる", "ためる", "积攒；积累", "to save up; to collect (points, money)"],
+  ["呼びかける", "よびかける", "呼吁；号召", "to call on; to appeal to"],
+  ["混む", "こむ", "拥挤", "to be crowded"],
+  ["受け付け", "うけつけ", "受理；接待处", "acceptance; reception"],
+  ["再開", "さいかい", "重新开始；恢复", "restart; resumption"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>航空会社<rt>こうくうがいしゃ</rt></ruby>の<ruby>全日空<rt>ぜんにっくう</rt></ruby>は、マイレージクラブの<ruby>会員<rt>かいいん</rt></ruby><ruby>向<rt>む</rt></ruby>けのサービスを、<ruby>一時的<rt>いちじてき</rt></ruby>に<ruby>止<rt>と</rt></ruby>めています。",
+   "zh": "航空公司全日空（ANA）目前暂时停止了面向里程俱乐部会员的服务。",
+   "en": "The airline ANA has temporarily stopped its services for Mileage Club members.",
+   "t": [16.62, 27.11]
+  },
+  {
+   "ja": "サービスは、12<ruby>日<rt>にち</rt></ruby>から<ruby>使<rt>つか</rt></ruby>えなくなっていました。",
+   "zh": "这些服务从12日起就无法使用了。",
+   "en": "The services had been unavailable since the 12th.",
+   "t": [27.81, 33.62]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べたところ、<ruby>一部<rt>いちぶ</rt></ruby>のシステムで、<ruby>不正<rt>ふせい</rt></ruby>アクセスの<ruby>試<rt>こころ</rt></ruby>みが<ruby>見<rt>み</rt></ruby>つかりました。",
+   "zh": "公司调查原因后，发现部分系统遭到了非法访问的企图。",
+   "en": "When the company looked into the cause, it found attempts at unauthorized access on some of its systems.",
+   "t": [34.32, 44.3]
+  },
+  {
+   "ja": "<ruby>全日空<rt>ぜんにっくう</rt></ruby>は、13<ruby>日<rt>にち</rt></ruby>にこのことを<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "全日空于13日公布了这一情况。",
+   "en": "ANA announced this on the 13th.",
+   "t": [45, 51.65]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>るために、サービスを<ruby>止<rt>と</rt></ruby>めたと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "公司解释说，停止服务是为了保护顾客的信息。",
+   "en": "The company explains that it stopped the services to protect customers' information.",
+   "t": [52.35, 61.35]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>のところ、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたとは<ruby>発表<rt>はっぴょう</rt></ruby>していません。",
+   "zh": "目前，公司并没有宣布个人信息已经泄露。",
+   "en": "So far, it has not announced that any personal information was leaked.",
+   "t": [62.05, 68.89]
+  },
+  {
+   "ja": "<ruby>止<rt>と</rt></ruby>まっているのは、マイルを<ruby>使<rt>つか</rt></ruby>って<ruby>航空券<rt>こうくうけん</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>したり、<ruby>席<rt>せき</rt></ruby>のクラスを<ruby>上<rt>あ</rt></ruby>げたりするサービスなどです。",
+   "zh": "停止的服务包括用里程预订机票、升级座位舱等。",
+   "en": "What has stopped includes services for booking tickets with miles and upgrading seats.",
+   "t": [69.59, 80.44]
+  },
+  {
+   "ja": "<ruby>飛行機<rt>ひこうき</rt></ruby>に<ruby>乗<rt>の</rt></ruby>っても、<ruby>今<rt>いま</rt></ruby>はマイルをためることができません。",
+   "zh": "现在即使乘坐飞机，也无法积累里程。",
+   "en": "Even if you fly now, you can't earn miles.",
+   "t": [81.14, 87.69]
+  },
+  {
+   "ja": "スマートフォンで<ruby>払<rt>はら</rt></ruby>う「ANA Pay」も、お<ruby>金<rt>かね</rt></ruby>をチャージすることができなくなっています。",
+   "zh": "用智能手机付款的“ANA Pay”也无法充值了。",
+   "en": "With ANA Pay, which you pay with on a smartphone, you also can no longer add money.",
+   "t": [88.39, 97.34]
+  },
+  {
+   "ja": "ただ、<ruby>飛行機<rt>ひこうき</rt></ruby>はいつもどおり<ruby>飛<rt>と</rt></ruby>んでいて、<ruby>予約<rt>よやく</rt></ruby>やチェックインはできます。",
+   "zh": "不过，航班照常运行，可以订票和办理登机手续。",
+   "en": "However, flights are operating as usual, and booking and check-in are possible.",
+   "t": [98.04, 105.89]
+  },
+  {
+   "ja": "ログインしないで、<ruby>予約番号<rt>よやくばんごう</rt></ruby>と<ruby>名前<rt>なまえ</rt></ruby>を<ruby>入<rt>い</rt></ruby>れれば、オンラインでチェックインできます。",
+   "zh": "不用登录，只要输入预订号和姓名，就可以在网上办理登机手续。",
+   "en": "Without logging in, you can check in online by entering your reservation number and name.",
+   "t": [106.59, 115.4]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>が<ruby>混<rt>こ</rt></ruby>むおそれがあるので、<ruby>早<rt>はや</rt></ruby>めに<ruby>来<rt>き</rt></ruby>てほしいと<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "公司提醒说，机场可能会拥挤，希望乘客提早到达。",
+   "en": "The company is asking people to come early, as the airport may be crowded.",
+   "t": [116.1, 124.93]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>ためられないマイルは、あとで<ruby>登録<rt>とうろく</rt></ruby>することができます。",
+   "zh": "现在无法积累的里程，之后可以补登。",
+   "en": "Miles that can't be earned now can be registered later.",
+   "t": [125.63, 132.23]
+  },
+  {
+   "ja": "また、<ruby>国内<rt>こくない</rt></ruby>の<ruby>貨物<rt>かもつ</rt></ruby>の<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けも、すべての<ruby>空港<rt>くうこう</rt></ruby>で<ruby>止<rt>と</rt></ruby>めています。",
+   "zh": "此外，所有机场也都停止了国内货物的受理。",
+   "en": "It has also stopped accepting domestic cargo at all airports.",
+   "t": [132.93, 140.8]
+  },
+  {
+   "ja": "<ruby>14日<rt>じゅうよっか</rt></ruby>になっても、サービスはまだ<ruby>再開<rt>さいかい</rt></ruby>していません。",
+   "zh": "到了14日，服务仍未恢复。",
+   "en": "Even on the 14th, the services had still not restarted.",
+   "t": [141.5, 148.05]
+  }
+ ]
+}

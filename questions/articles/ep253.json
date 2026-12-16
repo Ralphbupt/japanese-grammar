@@ -1,0 +1,80 @@
+{
+ "id": "ep253",
+ "lv": "N5-N4",
+ "date": "2026-10-30",
+ "title": "札幌や青森で初雪、平年より早い所も",
+ "zh": "札幌、青森等地迎来初雪 部分地区早于往年",
+ "en": "First snow in Sapporo and Aomori, earlier than usual in places",
+ "words": [
+  ["初雪", "はつゆき", "初雪", "first snow of the season"],
+  ["北海道", "ほっかいどう", "北海道", "Hokkaido"],
+  ["降る", "ふる", "下（雨、雪）", "to fall (rain, snow)"],
+  ["7つ", "ななつ", "七个", "seven (things)"],
+  ["本州", "ほんしゅう", "本州（日本主岛）", "Honshu, Japan's main island"],
+  ["いつもの年", "いつものとし", "往年，平常的年份", "a usual year"],
+  ["早い", "はやい", "早", "early"],
+  ["同じ", "おなじ", "相同", "the same"],
+  ["気温", "きおん", "气温", "air temperature"],
+  ["急に", "きゅうに", "突然", "suddenly"],
+  ["みぞれ", "みぞれ", "雨夹雪", "sleet"],
+  ["変わる", "かわる", "变化，变成", "to change"],
+  ["山", "やま", "山", "mountain"],
+  ["白い", "しろい", "白色的", "white"]
+ ],
+ "s": [
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>札幌<rt>さっぽろ</rt></ruby>などで、<ruby>今年<rt>ことし</rt></ruby><ruby>初<rt>はじ</rt></ruby>めての<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りました。",
+   "zh": "10月28日早上，北海道札幌等地下了今年的第一场雪。",
+   "en": "On the morning of October 28, the first snow of the year fell in Sapporo and other places in Hokkaido.",
+   "t": [18.38, 28.55]
+  },
+  {
+   "ja": "その<ruby>年<rt>とし</rt></ruby>に<ruby>初<rt>はじ</rt></ruby>めて<ruby>降<rt>ふ</rt></ruby>る<ruby>雪<rt>ゆき</rt></ruby>を、「<ruby>初雪<rt>はつゆき</rt></ruby>」といいます。",
+   "zh": "一年中第一次下的雪叫做“初雪”。",
+   "en": "The first snow that falls in a year is called \"hatsuyuki.\"",
+   "t": [29.25, 35.59]
+  },
+  {
+   "ja": "<ruby>初雪<rt>はつゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ったのは、<ruby>札幌<rt>さっぽろ</rt></ruby>、<ruby>函館<rt>はこだて</rt></ruby>、<ruby>室蘭<rt>むろらん</rt></ruby>、<ruby>帯広<rt>おびひろ</rt></ruby>、<ruby>釧路<rt>くしろ</rt></ruby>、<ruby>網走<rt>あばしり</rt></ruby>、<ruby>青森<rt>あおもり</rt></ruby>の7つの<ruby>町<rt>まち</rt></ruby>です。",
+   "zh": "下初雪的是札幌、函馆、室兰、带广、钏路、网走、青森这7个城镇。",
+   "en": "The first snow fell in seven cities: Sapporo, Hakodate, Muroran, Obihiro, Kushiro, Abashiri, and Aomori.",
+   "t": [36.29, 48.24]
+  },
+  {
+   "ja": "<ruby>青森<rt>あおもり</rt></ruby>の<ruby>初雪<rt>はつゆき</rt></ruby>は、この<ruby>冬<rt>ふゆ</rt></ruby>、<ruby>本州<rt>ほんしゅう</rt></ruby>でいちばん<ruby>早<rt>はや</rt></ruby>い<ruby>初雪<rt>はつゆき</rt></ruby>でした。",
+   "zh": "青森的初雪是今冬本州最早的初雪。",
+   "en": "Aomori's first snow was the earliest first snow on Honshu this winter.",
+   "t": [48.94, 57.03]
+  },
+  {
+   "ja": "<ruby>青森<rt>あおもり</rt></ruby>の<ruby>初雪<rt>はつゆき</rt></ruby>は、いつもの<ruby>年<rt>とし</rt></ruby>より11<ruby>日<rt>にち</rt></ruby><ruby>早<rt>はや</rt></ruby>いです。",
+   "zh": "青森的初雪比往年早了11天。",
+   "en": "Aomori's first snow was 11 days earlier than in an average year.",
+   "t": [57.73, 64.81]
+  },
+  {
+   "ja": "<ruby>釧路<rt>くしろ</rt></ruby>の<ruby>初雪<rt>はつゆき</rt></ruby>も、いつもの<ruby>年<rt>とし</rt></ruby>より<ruby>10日<rt>とおか</rt></ruby><ruby>早<rt>はや</rt></ruby>いです。",
+   "zh": "钏路的初雪也比往年早了10天。",
+   "en": "Kushiro's first snow was also 10 days earlier than in an average year.",
+   "t": [65.51, 71.99]
+  },
+  {
+   "ja": "<ruby>札幌<rt>さっぽろ</rt></ruby>の<ruby>初雪<rt>はつゆき</rt></ruby>は、いつもの<ruby>年<rt>とし</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じ<ruby>日<rt>ひ</rt></ruby>でした。",
+   "zh": "札幌的初雪和往年是同一天。",
+   "en": "Sapporo's first snow came on the same day as in an average year.",
+   "t": [72.69, 78.9]
+  },
+  {
+   "ja": "<ruby>札幌<rt>さっぽろ</rt></ruby>では、<ruby>夜中<rt>よなか</rt></ruby>の2<ruby>時<rt>じ</rt></ruby>ごろ、<ruby>気温<rt>きおん</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>下<rt>さ</rt></ruby>がって、<ruby>雨<rt>あめ</rt></ruby>がみぞれに<ruby>変<rt>か</rt></ruby>わりました。",
+   "zh": "在札幌，半夜2点左右气温突然下降，雨变成了雨夹雪。",
+   "en": "In Sapporo, at around 2 a.m., the temperature suddenly dropped, and the rain turned to sleet.",
+   "t": [79.6, 89.2]
+  },
+  {
+   "ja": "<ruby>北陸<rt>ほくりく</rt></ruby>や<ruby>関東<rt>かんとう</rt></ruby>の<ruby>高<rt>たか</rt></ruby>い<ruby>山<rt>やま</rt></ruby>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>って、<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>あ</rt></ruby>が<ruby>白<rt>しろ</rt></ruby>くなりました。",
+   "zh": "北陆和关东的高山也下了雪，山顶变白了。",
+   "en": "Snow also fell on high mountains in the Hokuriku and Kanto regions, and the mountaintops turned white.",
+   "t": [89.9, 98.16]
+  }
+ ]
+}

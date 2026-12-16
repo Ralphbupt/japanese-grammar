@@ -1,0 +1,88 @@
+{
+ "id": "ep227",
+ "lv": "N5-N4",
+ "date": "2026-10-17",
+ "title": "「うるう秒」、来年5月でなくなることに",
+ "zh": "“闰秒”将于明年5月起废止",
+ "en": "Leap seconds to be scrapped from next May",
+ "words": [
+  ["時計", "とけい", "钟表", "clock, watch"],
+  ["合わせる", "あわせる", "对准，使一致", "to match, to set"],
+  ["会議", "かいぎ", "会议", "meeting, conference"],
+  ["決める", "きめる", "决定", "to decide"],
+  ["来年", "らいねん", "明年", "next year"],
+  ["地球", "ちきゅう", "地球", "the Earth"],
+  ["回る", "まわる", "旋转，转动", "to turn, to spin"],
+  ["速さ", "はやさ", "速度", "speed"],
+  ["ずれる", "ずれる", "错开，偏差", "to drift, to be out of line"],
+  ["直す", "なおす", "修正，改正", "to fix, to correct"],
+  ["足す", "たす", "加，添加", "to add"],
+  ["急に", "きゅうに", "突然", "suddenly"],
+  ["困る", "こまる", "为难，困扰", "to be in trouble"],
+  ["問題", "もんだい", "问题", "problem"],
+  ["必要", "ひつよう", "必要", "need, necessary"],
+  ["考える", "かんがえる", "想，认为", "to think"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>時計<rt>とけい</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせるための「うるう<ruby>秒<rt>びょう</rt></ruby>」が、なくなることになりました。",
+   "zh": "时钟为了对时而使用的“闰秒”将被取消。",
+   "en": "The \"leap second,\" used to adjust the time on clocks, is going to be abolished.",
+   "t": [19.19, 26.87]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>、フランスで<ruby>大<rt>おお</rt></ruby>きな<ruby>会議<rt>かいぎ</rt></ruby>があって、<ruby>世界<rt>せかい</rt></ruby>の<ruby>国<rt>くに</rt></ruby>が<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "10月15日，在法国召开了大型会议，世界各国做出了决定。",
+   "en": "On October 15, there was a big conference in France, and countries of the world decided this.",
+   "t": [27.57, 36.21]
+  },
+  {
+   "ja": "うるう<ruby>秒<rt>びょう</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>の5<ruby>月<rt>がつ</rt></ruby><ruby>20日<rt>はつか</rt></ruby>でなくなります。",
+   "zh": "闰秒将在明年5月20日取消。",
+   "en": "Leap seconds will end on May 20 next year.",
+   "t": [36.91, 42.79]
+  },
+  {
+   "ja": "<ruby>地球<rt>ちきゅう</rt></ruby>が<ruby>回<rt>まわ</rt></ruby>る<ruby>速<rt>はや</rt></ruby>さは、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>変<rt>か</rt></ruby>わることがあります。",
+   "zh": "地球自转的速度有时会一点点发生变化。",
+   "en": "The speed at which the Earth rotates can change little by little.",
+   "t": [43.49, 49.83]
+  },
+  {
+   "ja": "そのため、<ruby>時計<rt>とけい</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>と<ruby>地球<rt>ちきゅう</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>が、<ruby>少<rt>すこ</rt></ruby>しずれてしまいます。",
+   "zh": "因此，时钟的时间和地球的时间会出现一点偏差。",
+   "en": "Because of this, clock time and Earth's time drift slightly apart.",
+   "t": [50.53, 58.23]
+  },
+  {
+   "ja": "このずれを<ruby>直<rt>なお</rt></ruby>すために、1972<ruby>年<rt>ねん</rt></ruby>から27<ruby>回<rt>かい</rt></ruby>、<ruby>時計<rt>とけい</rt></ruby>に1<ruby>秒<rt>びょう</rt></ruby>を<ruby>足<rt>た</rt></ruby>してきました。",
+   "zh": "为了修正这个偏差，从1972年起，已经给时钟加了27次1秒。",
+   "en": "To correct this gap, one second has been added to clocks 27 times since 1972.",
+   "t": [58.93, 69.66]
+  },
+  {
+   "ja": "でも、<ruby>急<rt>きゅう</rt></ruby>に1<ruby>秒<rt>びょう</rt></ruby>を<ruby>足<rt>た</rt></ruby>すと、コンピューターや<ruby>通信<rt>つうしん</rt></ruby>のシステムが<ruby>困<rt>こま</rt></ruby>ることがあります。",
+   "zh": "但是，突然加上1秒，有时会给电脑和通信系统带来麻烦。",
+   "en": "But suddenly adding one second can cause trouble for computer and communication systems.",
+   "t": [70.36, 79.74]
+  },
+  {
+   "ja": "2012<ruby>年<rt>ねん</rt></ruby>には、<ruby>日本<rt>にほん</rt></ruby>でもインターネットのサービスに<ruby>問題<rt>もんだい</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "2012年，日本的网络服务也出现过问题。",
+   "en": "In 2012, there were problems with internet services in Japan, too.",
+   "t": [80.44, 88.34]
+  },
+  {
+   "ja": "これからは、ずれが1<ruby>時間<rt>じかん</rt></ruby>になるまで、<ruby>時計<rt>とけい</rt></ruby>を<ruby>直<rt>なお</rt></ruby>さなくてもよくなります。",
+   "zh": "今后，在偏差达到1小时之前，都不用调整时钟了。",
+   "en": "From now on, clocks will not need to be corrected until the gap reaches one hour.",
+   "t": [89.04, 97.37]
+  },
+  {
+   "ja": "そのため、これから<ruby>数百年<rt>すうひゃくねん</rt></ruby>は、<ruby>時計<rt>とけい</rt></ruby>を<ruby>直<rt>なお</rt></ruby>す<ruby>必要<rt>ひつよう</rt></ruby>がないと<ruby>考<rt>かんが</rt></ruby>えられています。",
+   "zh": "因此，人们认为今后几百年都不需要调整时钟。",
+   "en": "Because of that, it is thought that clocks will not need to be corrected for the next several hundred years.",
+   "t": [98.07, 107.16]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "ep147",
+ "lv": "N4-N3",
+ "date": "2026-09-07",
+ "title": "日本の景気拡大、戦後最長になった可能性",
+ "zh": "日本经济扩张期或已成为战后最长",
+ "en": "Japan's economic expansion may be the longest since the war",
+ "words": [
+  ["内閣府", "ないかくふ", "内阁府", "Cabinet Office"],
+  ["景気", "けいき", "景气，经济状况", "economic conditions; the economy"],
+  ["指数", "しすう", "指数", "index"],
+  ["水準", "すいじゅん", "水平", "level; standard"],
+  ["半導体", "はんどうたい", "半导体", "semiconductor"],
+  ["需要", "じゅよう", "需求", "demand"],
+  ["製造装置", "せいぞうそうち", "制造设备", "manufacturing equipment"],
+  ["輸出", "ゆしゅつ", "出口", "export"],
+  ["出荷", "しゅっか", "出货，发货", "shipment"],
+  ["拡大", "かくだい", "扩大", "expansion"],
+  ["戦後", "せんご", "战后", "postwar era"],
+  ["可能性", "かのうせい", "可能性", "possibility"],
+  ["物価", "ぶっか", "物价", "consumer prices"],
+  ["賃金", "ちんぎん", "工资", "wages"],
+  ["上回る", "うわまわる", "超过", "to exceed; to outpace"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>内閣<rt>ないかく</rt></ruby><ruby>府<rt>ふ</rt></ruby>は<ruby>7日<rt>なのか</rt></ruby>、7<ruby>月<rt>がつ</rt></ruby>の<ruby>景気<rt>けいき</rt></ruby><ruby>動向<rt>どうこう</rt></ruby><ruby>指数<rt>しすう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。<ruby>景気<rt>けいき</rt></ruby>の<ruby>今<rt>いま</rt></ruby>の<ruby>状態<rt>じょうたい</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>す「<ruby>一致<rt>いっち</rt></ruby><ruby>指数<rt>しすう</rt></ruby>」は120.6で、<ruby>前<rt>まえ</rt></ruby>の<ruby>月<rt>つき</rt></ruby>より1.7ポイント<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "内阁府7日发布了7月的景气动向指数。反映当前经济状况的「一致指数」为120.6，比上个月上升了1.7个百分点。",
+   "en": "On the 7th, the Cabinet Office released the index of business conditions for July. The \"coincident index,\" which shows the current state of the economy, was 120.6, up 1.7 points from the previous month.",
+   "t": [20.66, 39.71]
+  },
+  {
+   "ja": "<ruby>上昇<rt>じょうしょう</rt></ruby>は2か<ruby>月<rt>げつ</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で、2018<ruby>年<rt>ねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、7<ruby>年<rt>ねん</rt></ruby>9か<ruby>月<rt>げつ</rt></ruby>ぶりの<ruby>高<rt>たか</rt></ruby>い<ruby>水準<rt>すいじゅん</rt></ruby>です。",
+   "zh": "指数连续两个月上升，是自2018年10月以来、时隔7年9个月的高水平。",
+   "en": "It is the second consecutive monthly rise, and the highest level in 7 years and 9 months, since October 2018.",
+   "t": [40.41, 51.55]
+  },
+  {
+   "ja": "<ruby>内閣<rt>ないかく</rt></ruby><ruby>府<rt>ふ</rt></ruby>は、<ruby>景気<rt>けいき</rt></ruby>の<ruby>基調<rt>きちょう</rt></ruby><ruby>判断<rt>はんだん</rt></ruby>を「<ruby>改善<rt>かいぜん</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>している」のまま<ruby>変<rt>か</rt></ruby>えませんでした。",
+   "zh": "内阁府维持了「显示出改善」的景气基本判断，没有改变。",
+   "en": "The Cabinet Office kept its basic assessment of the economy unchanged at \"showing improvement.\"",
+   "t": [52.25, 61.32]
+  },
+  {
+   "ja": "<ruby>指数<rt>しすう</rt></ruby>を<ruby>押<rt>お</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げた<ruby>大<rt>おお</rt></ruby>きな<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>半導体<rt>はんどうたい</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るための<ruby>機械<rt>きかい</rt></ruby>の<ruby>需要<rt>じゅよう</rt></ruby>です。",
+   "zh": "推高指数的主要原因，是制造半导体所需机器的需求。",
+   "en": "A major reason the index rose is demand for machines used to make semiconductors.",
+   "t": [62.02, 70.73]
+  },
+  {
+   "ja": "AI、<ruby>人工知能<rt>じんこうちのう</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>がりで、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>半導体<rt>はんどうたい</rt></ruby>の<ruby>工場<rt>こうじょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>え、<ruby>日本<rt>にほん</rt></ruby>の<ruby>製造<rt>せいぞう</rt></ruby><ruby>装置<rt>そうち</rt></ruby>がよく<ruby>売<rt>う</rt></ruby>れています。",
+   "zh": "随着AI（人工智能）的普及，世界各地的半导体工厂不断增加，日本的制造设备卖得很好。",
+   "en": "With the spread of AI, artificial intelligence, semiconductor factories are increasing around the world, and Japanese manufacturing equipment is selling well.",
+   "t": [71.43, 83.94]
+  },
+  {
+   "ja": "このため、<ruby>工業製品<rt>こうぎょうせいひん</rt></ruby>の<ruby>生産<rt>せいさん</rt></ruby>や、<ruby>輸出<rt>ゆしゅつ</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>す<ruby>指数<rt>しすう</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>伸<rt>の</rt></ruby>びました。",
+   "zh": "因此，反映工业产品生产和出口数量的指数大幅增长。",
+   "en": "Because of this, the indexes showing industrial production and export volumes grew sharply.",
+   "t": [84.64, 94.02]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>軽自動車<rt>けいじどうしゃ</rt></ruby>の<ruby>販売<rt>はんばい</rt></ruby>が<ruby>振<rt>ふ</rt></ruby>るわず、<ruby>車<rt>くるま</rt></ruby>や<ruby>家電<rt>かでん</rt></ruby>などの<ruby>耐久<rt>たいきゅう</rt></ruby><ruby>消費財<rt>しょうひざい</rt></ruby>の<ruby>出荷<rt>しゅっか</rt></ruby>は<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "另一方面，轻型汽车销售不振，汽车和家电等耐用消费品的出货量下降了。",
+   "en": "On the other hand, kei car sales were sluggish, and shipments of durable consumer goods such as cars and home appliances fell.",
+   "t": [94.72, 105.69]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>景気<rt>けいき</rt></ruby>の<ruby>拡大<rt>かくだい</rt></ruby>は、<ruby>新型<rt>しんがた</rt></ruby>コロナで<ruby>景気<rt>けいき</rt></ruby>が<ruby>底<rt>そこ</rt></ruby>を<ruby>打<rt>う</rt></ruby>った2020<ruby>年<rt>ねん</rt></ruby>6<ruby>月<rt>がつ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "目前的景气扩张，始于因新冠疫情经济触底的2020年6月。",
+   "en": "The current economic expansion began in June 2020, when the economy hit bottom due to the coronavirus.",
+   "t": [106.39, 116.92]
+  },
+  {
+   "ja": "<ruby>拡大<rt>かくだい</rt></ruby>が7<ruby>月<rt>がつ</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>いていた<ruby>場合<rt>ばあい</rt></ruby>、その<ruby>長<rt>なが</rt></ruby>さは74か<ruby>月<rt>げつ</rt></ruby>になります。",
+   "zh": "如果扩张一直持续到7月，其长度将达到74个月。",
+   "en": "If the expansion continued through July, its length would be 74 months.",
+   "t": [117.62, 126.5]
+  },
+  {
+   "ja": "これまで<ruby>戦後<rt>せんご</rt></ruby><ruby>最長<rt>さいちょう</rt></ruby>だったのは、2002<ruby>年<rt>ねん</rt></ruby>から2008<ruby>年<rt>ねん</rt></ruby>まで73か<ruby>月<rt>げつ</rt></ruby><ruby>続<rt>つづ</rt></ruby>いた「いざなみ<ruby>景気<rt>けいき</rt></ruby>」です。",
+   "zh": "此前战后最长的，是从2002年持续到2008年、长达73个月的「伊邪那美景气」。",
+   "en": "Until now, the longest in the postwar period was the \"Izanami boom,\" which lasted 73 months from 2002 to 2008.",
+   "t": [127.2, 139.01]
+  },
+  {
+   "ja": "つまり、<ruby>今回<rt>こんかい</rt></ruby>の<ruby>拡大<rt>かくだい</rt></ruby>は、<ruby>戦後<rt>せんご</rt></ruby><ruby>最<rt>もっと</rt></ruby>も<ruby>長<rt>なが</rt></ruby>い<ruby>景気<rt>けいき</rt></ruby><ruby>拡大<rt>かくだい</rt></ruby>になった<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
+   "zh": "也就是说，这次的扩张有可能已成为战后最长的景气扩张。",
+   "en": "In other words, this expansion may have become the longest economic expansion since the war.",
+   "t": [139.71, 149.46]
+  },
+  {
+   "ja": "ただし、<ruby>正式<rt>せいしき</rt></ruby>に<ruby>決<rt>き</rt></ruby>まるまでには、<ruby>専門家<rt>せんもんか</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>で1<ruby>年以上<rt>ねんいじょう</rt></ruby>の<ruby>議論<rt>ぎろん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "不过，在正式确定之前，还需要专家会议进行一年以上的讨论。",
+   "en": "However, more than a year of discussion by an expert panel is needed before it is officially determined.",
+   "t": [150.16, 159.78]
+  },
+  {
+   "ja": "また、<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いているため、<ruby>景気<rt>けいき</rt></ruby>が<ruby>良<rt>よ</rt></ruby>くなったと<ruby>感<rt>かん</rt></ruby>じられない<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>いと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "此外，由于物价持续上涨，据说很多人感觉不到经济好转。",
+   "en": "Also, because prices continue to rise, it is said that many people do not feel that the economy has improved.",
+   "t": [160.48, 171.04]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>賃金<rt>ちんぎん</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>が<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>を<ruby>上回<rt>うわまわ</rt></ruby>るように、<ruby>経済政策<rt>けいざいせいさく</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける<ruby>方針<rt>ほうしん</rt></ruby>です。",
+   "zh": "政府的方针是继续实施经济政策，使工资涨幅超过物价涨幅。",
+   "en": "The government plans to continue its economic policies so that wage increases exceed price increases.",
+   "t": [171.74, 182.49]
+  }
+ ]
+}

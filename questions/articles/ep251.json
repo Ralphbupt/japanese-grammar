@@ -1,0 +1,86 @@
+{
+ "id": "ep251",
+ "lv": "N5-N4",
+ "date": "2026-10-29",
+ "title": "大阪の「通天閣」が70歳に、紫色に光る",
+ "zh": "大阪“通天阁”迎来70岁 亮起紫色灯光",
+ "en": "Osaka's Tsutenkaku turns 70 and lights up in purple",
+ "words": [
+  ["70歳", "ななじゅっさい", "70岁", "seventy years old"],
+  ["町", "まち", "城镇，街区", "town"],
+  ["高さ", "たかさ", "高度", "height"],
+  ["できる", "できる", "建成，完成", "to be built, to be completed"],
+  ["最初", "さいしょ", "最初，第一个", "first, the beginning"],
+  ["火事", "かじ", "火灾", "fire (in a building)"],
+  ["お祝い", "おいわい", "庆祝", "celebration"],
+  ["光る", "ひかる", "发光，闪耀", "to shine"],
+  ["紫", "むらさき", "紫色", "purple"],
+  ["夜", "よる", "夜晚", "night"],
+  ["展望台", "てんぼうだい", "观景台", "observation deck"],
+  ["定期券", "ていきけん", "月票，定期票", "commuter pass"],
+  ["無料", "むりょう", "免费", "free of charge"],
+  ["渡す", "わたす", "交给，赠送", "to hand over, to give"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>大阪<rt>おおさか</rt></ruby>の「<ruby>通天閣<rt>つうてんかく</rt></ruby>」が、10<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>で70<ruby>歳<rt>さい</rt></ruby>になりました。",
+   "zh": "大阪的“通天阁”在10月28日迎来了70岁。",
+   "en": "Osaka's \"Tsutenkaku\" turned 70 years old on October 28.",
+   "t": [17.61, 26.25]
+  },
+  {
+   "ja": "<ruby>通天閣<rt>つうてんかく</rt></ruby>は、<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>新世界<rt>しんせかい</rt></ruby>という<ruby>町<rt>まち</rt></ruby>にある、<ruby>高<rt>たか</rt></ruby>さ108メートルのタワーです。",
+   "zh": "通天阁是一座位于大阪新世界街区、高108米的塔。",
+   "en": "Tsutenkaku is a 108-meter-tall tower in the Shinsekai area of Osaka.",
+   "t": [26.95, 36.76]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>通天閣<rt>つうてんかく</rt></ruby>は、1956<ruby>年<rt>ねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>にできました。",
+   "zh": "现在的通天阁建成于1956年10月28日。",
+   "en": "The current Tsutenkaku was completed on October 28, 1956.",
+   "t": [37.46, 46.51]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>通天閣<rt>つうてんかく</rt></ruby>は1912<ruby>年<rt>ねん</rt></ruby>にできましたが、1943<ruby>年<rt>ねん</rt></ruby>に<ruby>火事<rt>かじ</rt></ruby>でなくなりました。",
+   "zh": "最初的通天阁建于1912年，但在1943年因火灾而消失了。",
+   "en": "The first Tsutenkaku was completed in 1912, but it was lost in a fire in 1943.",
+   "t": [47.21, 58.35]
+  },
+  {
+   "ja": "70<ruby>歳<rt>さい</rt></ruby>のお<ruby>祝<rt>いわ</rt></ruby>いに、28<ruby>日<rt>にち</rt></ruby>から<ruby>通天閣<rt>つうてんかく</rt></ruby>が<ruby>紫色<rt>むらさきいろ</rt></ruby>に<ruby>光<rt>ひか</rt></ruby>っています。",
+   "zh": "为了庆祝70岁，从28日起通天阁亮起了紫色的灯光。",
+   "en": "To celebrate its 70th birthday, Tsutenkaku has been lit up in purple since the 28th.",
+   "t": [59.05, 68.22]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、70<ruby>歳<rt>さい</rt></ruby>のお<ruby>祝<rt>いわ</rt></ruby>いの<ruby>色<rt>いろ</rt></ruby>は<ruby>紫<rt>むらさき</rt></ruby>です。",
+   "zh": "在日本，庆祝70岁的颜色是紫色。",
+   "en": "In Japan, the color for celebrating a 70th birthday is purple.",
+   "t": [68.92, 75.25]
+  },
+  {
+   "ja": "<ruby>紫<rt>むらさき</rt></ruby>のライトは、11<ruby>月<rt>がつ</rt></ruby>12<ruby>日<rt>にち</rt></ruby>まで、<ruby>夜<rt>よる</rt></ruby>11<ruby>時<rt>じ</rt></ruby>まで<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "紫色灯光可以看到11月12日，每天到晚上11点。",
+   "en": "The purple lights can be seen until 11 p.m. every night until November 12.",
+   "t": [75.95, 85.26]
+  },
+  {
+   "ja": "<ruby>展望台<rt>てんぼうだい</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るお<ruby>金<rt>かね</rt></ruby>は、いつもは1500<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "进入观景台平时需要1500日元。",
+   "en": "Admission to the observation deck is usually 1,500 yen.",
+   "t": [85.96, 92.47]
+  },
+  {
+   "ja": "30<ruby>日<rt>にち</rt></ruby>までの3<ruby>日間<rt>かかん</rt></ruby>、<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>定期券<rt>ていきけん</rt></ruby>を<ruby>持<rt>も</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>は、<ruby>毎日<rt>まいにち</rt></ruby>1000<ruby>人<rt>にん</rt></ruby>まで<ruby>無料<rt>むりょう</rt></ruby>で<ruby>入<rt>はい</rt></ruby>ることができます。",
+   "zh": "到30日为止的3天里，持有电车月票的人每天前1000名可以免费进入。",
+   "en": "For the three days until the 30th, people with a train commuter pass can enter for free, up to 1,000 people each day.",
+   "t": [93.17, 104.71]
+  },
+  {
+   "ja": "また、<ruby>展望台<rt>てんぼうだい</rt></ruby>に<ruby>来<rt>き</rt></ruby>た10<ruby>万人<rt>まんにん</rt></ruby>に、<ruby>記念<rt>きねん</rt></ruby>のプレゼントを<ruby>渡<rt>わた</rt></ruby>します。",
+   "zh": "另外，还将向来到观景台的10万人赠送纪念礼物。",
+   "en": "Also, commemorative gifts will be given to 100,000 people who visit the observation deck.",
+   "t": [105.41, 113.33]
+  }
+ ]
+}

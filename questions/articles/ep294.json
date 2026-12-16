@@ -1,0 +1,115 @@
+{
+ "id": "ep294",
+ "lv": "N4-N3",
+ "date": "2026-11-19",
+ "title": "強い寒気で冬の嵐、北日本や北陸で大雪のおそれ",
+ "zh": "强冷空气带来冬季风暴，北日本和北陆或降大雪",
+ "en": "Winter storm brings heavy snow risk to northern Japan",
+ "words": [
+  ["寒気", "かんき", "冷空气", "cold air; a cold air mass"],
+  ["流れ込む", "ながれこむ", "流入；涌入", "to flow in"],
+  ["嵐", "あらし", "暴风雨；风暴", "storm"],
+  ["おそれ", "おそれ", "恐怕；有……的危险", "risk; fear (that something bad happens)"],
+  ["上空", "じょうくう", "高空；上空", "the sky above; high in the air"],
+  ["積もる", "つもる", "堆积；积（雪）", "to pile up; to accumulate"],
+  ["大しけ", "おおしけ", "海上狂风巨浪", "very rough sea; stormy sea"],
+  ["在来線", "ざいらいせん", "普通铁路线（非新干线）", "conventional (non-Shinkansen) train line"],
+  ["運休", "うんきゅう", "停运", "suspension of service (train, bus)"],
+  ["初日", "しょにち", "第一天", "the first day"],
+  ["範囲", "はんい", "范围", "range; area; extent"],
+  ["凍る", "こおる", "结冰；冻结", "to freeze"],
+  ["すべる", "すべる", "滑；打滑", "to slip; to slide"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>強<rt>つよ</rt></ruby>い<ruby>寒気<rt>かんき</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れ<ruby>込<rt>こ</rt></ruby>んで、<ruby>日本海側<rt>にほんかいがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>嵐<rt>あらし</rt></ruby>になっています。",
+   "zh": "强冷空气涌入，以日本海一侧为中心出现了冬季风暴。",
+   "en": "Strong cold air has flowed in, bringing a winter storm mainly to the Sea of Japan side.",
+   "t": [13.93, 22.5]
+  },
+  {
+   "ja": "19<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>石川県<rt>いしかわけん</rt></ruby>の<ruby>金沢市<rt>かなざわし</rt></ruby>では、27.3メートルの<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>きました。",
+   "zh": "19日早上，石川县金泽市刮起了27.3米的强风。",
+   "en": "On the morning of the 19th, a strong gust of 27.3 meters per second blew in Kanazawa, Ishikawa Prefecture.",
+   "t": [23.2, 33.83]
+  },
+  {
+   "ja": "<ruby>20日<rt>はつか</rt></ruby>から21<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>北日本<rt>きたにほん</rt></ruby>や<ruby>北陸<rt>ほくりく</rt></ruby>では<ruby>大雪<rt>おおゆき</rt></ruby>になるおそれがあります。",
+   "zh": "20日到21日，北日本和北陆地区可能会下大雪。",
+   "en": "From the 20th to the 21st, there is a risk of heavy snow in northern Japan and Hokuriku.",
+   "t": [34.53, 43.96]
+  },
+  {
+   "ja": "21<ruby>日<rt>にち</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>までの48<ruby>時間<rt>じかん</rt></ruby>に、<ruby>多<rt>おお</rt></ruby>い<ruby>所<rt>ところ</rt></ruby>で70センチ<ruby>以上<rt>いじょう</rt></ruby>の<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>予想<rt>よそう</rt></ruby>です。",
+   "zh": "预计到21日中午的48小时内，雪多的地方降雪量将超过70厘米。",
+   "en": "In the 48 hours to noon on the 21st, more than 70 centimeters of snow is forecast in the snowiest places.",
+   "t": [44.66, 55.1]
+  },
+  {
+   "ja": "<ruby>上空<rt>じょうくう</rt></ruby>には、いつもの<ruby>年<rt>とし</rt></ruby>より10<ruby>度<rt>ど</rt></ruby>ぐらい<ruby>低<rt>ひく</rt></ruby>い、とても<ruby>冷<rt>つめ</rt></ruby>たい<ruby>空気<rt>くうき</rt></ruby>が<ruby>来<rt>き</rt></ruby>ています。",
+   "zh": "高空有比往年低10度左右的非常冷的空气。",
+   "en": "High in the sky, very cold air about 10 degrees lower than in a usual year has arrived.",
+   "t": [55.8, 64.85]
+  },
+  {
+   "ja": "<ruby>関東<rt>かんとう</rt></ruby>から<ruby>西日本<rt>にしにほん</rt></ruby>でも、<ruby>山<rt>やま</rt></ruby>や<ruby>内陸<rt>ないりく</rt></ruby>では<ruby>初雪<rt>はつゆき</rt></ruby>になる<ruby>所<rt>ところ</rt></ruby>がありそうです。",
+   "zh": "从关东到西日本，山区和内陆也有些地方可能会迎来初雪。",
+   "en": "From Kanto to western Japan, too, some mountain and inland areas are likely to see their first snow.",
+   "t": [65.55, 74.12]
+  },
+  {
+   "ja": "<ruby>平地<rt>へいち</rt></ruby>でも、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つ</rt></ruby>もる<ruby>所<rt>ところ</rt></ruby>があるかもしれません。",
+   "zh": "平地也可能有地方积雪。",
+   "en": "Snow may pile up in some places even on the plains.",
+   "t": [74.82, 80.92]
+  },
+  {
+   "ja": "<ruby>新潟県<rt>にいがたけん</rt></ruby>では、<ruby>20日<rt>はつか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>までに、<ruby>山沿<rt>やまぞ</rt></ruby>いで15センチの<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つ</rt></ruby>もる<ruby>所<rt>ところ</rt></ruby>がありそうです。",
+   "zh": "新潟县到20日傍晚，靠山地区有些地方可能积雪15厘米。",
+   "en": "In Niigata Prefecture, some places along the mountains are likely to get 15 centimeters of snow by the evening of the 20th.",
+   "t": [81.62, 92.2]
+  },
+  {
+   "ja": "<ruby>北陸<rt>ほくりく</rt></ruby>では、<ruby>波<rt>なみ</rt></ruby>の<ruby>高<rt>たか</rt></ruby>さが6メートルになって、<ruby>大<rt>おお</rt></ruby>しけになる<ruby>所<rt>ところ</rt></ruby>があります。",
+   "zh": "北陆地区浪高将达6米，有些地方海上会有狂浪。",
+   "en": "In Hokuriku, waves will reach 6 meters, and the sea will be very rough in some places.",
+   "t": [92.9, 101.68]
+  },
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>新潟県<rt>にいがたけん</rt></ruby>の<ruby>在来線<rt>ざいらいせん</rt></ruby>が<ruby>運休<rt>うんきゅう</rt></ruby>するかもしれないと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "JR东日本表示，新潟县的普通线路列车可能会停运。",
+   "en": "JR East says regular (non-bullet) train lines in Niigata Prefecture may be suspended.",
+   "t": [102.38, 111.91]
+  },
+  {
+   "ja": "21<ruby>日<rt>にち</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>は3<ruby>連休<rt>れんきゅう</rt></ruby>の<ruby>初日<rt>しょにち</rt></ruby>ですが、<ruby>午前中<rt>ごぜんちゅう</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>きそうです。",
+   "zh": "21日星期六是三连休的第一天，但以上午为主可能会继续下雪。",
+   "en": "Saturday the 21st is the first day of a three-day weekend, but snow is likely to continue, mainly in the morning.",
+   "t": [112.61, 122.93]
+  },
+  {
+   "ja": "22<ruby>日<rt>にち</rt></ruby>と23<ruby>日<rt>にち</rt></ruby>は、<ruby>広<rt>ひろ</rt></ruby>い<ruby>範囲<rt>はんい</rt></ruby>で<ruby>晴<rt>は</rt></ruby>れますが、<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>寒<rt>さむ</rt></ruby>さになります。",
+   "zh": "22日和23日大范围放晴，但会是冬天般的寒冷。",
+   "en": "On the 22nd and 23rd, it will be sunny over a wide area, but it will be winter-cold.",
+   "t": [123.63, 132.73]
+  },
+  {
+   "ja": "23<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>名古屋<rt>なごや</rt></ruby>では、<ruby>気温<rt>きおん</rt></ruby>が2<ruby>度<rt>ど</rt></ruby>まで<ruby>下<rt>さ</rt></ruby>がる<ruby>予想<rt>よそう</rt></ruby>です。",
+   "zh": "预计23日早上，名古屋的气温将降到2度。",
+   "en": "On the morning of the 23rd, the temperature in Nagoya is forecast to drop to 2 degrees.",
+   "t": [133.43, 141.3]
+  },
+  {
+   "ja": "<ruby>車<rt>くるま</rt></ruby>で<ruby>出<rt>で</rt></ruby>かけるときは、<ruby>冬用<rt>ふゆよう</rt></ruby>のタイヤが<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "开车出门时需要冬季轮胎。",
+   "en": "When you go out by car, you need winter tires.",
+   "t": [142, 148.24]
+  },
+  {
+   "ja": "<ruby>雪<rt>ゆき</rt></ruby>がやんだあとも、<ruby>朝<rt>あさ</rt></ruby>と<ruby>夜<rt>よる</rt></ruby>は<ruby>道<rt>みち</rt></ruby>が<ruby>凍<rt>こお</rt></ruby>って、すべりやすくなるおそれがあります。",
+   "zh": "雪停了以后，早晚道路也可能结冰，变得容易打滑。",
+   "en": "Even after the snow stops, roads may freeze in the morning and at night and become slippery.",
+   "t": [148.94, 157.89]
+  }
+ ]
+}

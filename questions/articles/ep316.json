@@ -1,0 +1,115 @@
+{
+ "id": "ep316",
+ "lv": "N4-N3",
+ "date": "2026-11-30",
+ "title": "食品の値上げ、来年4月までに4000品目超え",
+ "zh": "日本食品涨价潮：明年4月前超4000种",
+ "en": "Over 4,000 food items to rise in price before next April",
+ "words": [
+  ["値上げ", "ねあげ", "涨价", "price increase; raising prices"],
+  ["平均", "へいきん", "平均", "average"],
+  ["下回る", "したまわる", "低于；少于", "to fall below; to be lower than"],
+  ["超える", "こえる", "超过", "to exceed; to go over"],
+  ["加工食品", "かこうしょくひん", "加工食品", "processed food"],
+  ["原材料", "げんざいりょう", "原材料", "raw materials; ingredients"],
+  ["費用", "ひよう", "费用", "cost; expense"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>までに、また<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がりそうです。",
+   "zh": "食品和饮料的价格到明年春天前似乎又将接连上涨。",
+   "en": "Food and drink prices look set to keep rising one after another again by next spring.",
+   "t": [14.8, 23.65]
+  },
+  {
+   "ja": "<ruby>民間<rt>みんかん</rt></ruby>の<ruby>調査会<rt>ちょうさかい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>「<ruby>帝国<rt>ていこく</rt></ruby>データバンク」が、<ruby>主<rt>おも</rt></ruby>な<ruby>食品<rt>しょくひん</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>195<ruby>社<rt>しゃ</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べました。",
+   "zh": "民间调查公司“帝国数据银行”调查了195家主要食品公司。",
+   "en": "The private research company Teikoku Databank surveyed 195 major food companies.",
+   "t": [24.35, 35.01]
+  },
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby>に<ruby>値上<rt>ねあ</rt></ruby>げされる<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>は、167<ruby>品目<rt>ひんもく</rt></ruby>です。",
+   "zh": "12月将涨价的食品和饮料有167种。",
+   "en": "167 food and drink items will go up in price in December.",
+   "t": [35.71, 43.89]
+  },
+  {
+   "ja": "グミやプロテインの<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>、マヨネーズなどが<ruby>値上<rt>ねあ</rt></ruby>がりします。",
+   "zh": "软糖、蛋白饮料和蛋黄酱等将涨价。",
+   "en": "Gummy candies, protein drinks, mayonnaise and other items will become more expensive.",
+   "t": [44.59, 51.36]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>幅<rt>はば</rt></ruby>は、<ruby>平均<rt>へいきん</rt></ruby>で11%です。",
+   "zh": "涨价幅度平均为11%。",
+   "en": "The price increases average 11%.",
+   "t": [52.06, 58.06]
+  },
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>を<ruby>下回<rt>したまわ</rt></ruby>りました。",
+   "zh": "12月的数量低于去年12月。",
+   "en": "December's number was lower than last December's.",
+   "t": [58.76, 65.31]
+  },
+  {
+   "ja": "<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>がつ</rt></ruby>より<ruby>少<rt>すく</rt></ruby>なくなるのは、6か<ruby>月<rt>げつ</rt></ruby>ぶりです。",
+   "zh": "比上一年同月少，这是6个月来的第一次。",
+   "en": "It is the first time in 6 months that the number has been lower than in the same month a year earlier.",
+   "t": [66.01, 73.04]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げは、<ruby>全部<rt>ぜんぶ</rt></ruby>で2<ruby>万<rt>まん</rt></ruby>368<ruby>品目<rt>ひんもく</rt></ruby>になりました。",
+   "zh": "今年全年的涨价品种共计20368种。",
+   "en": "This year, a total of 20,368 items went up in price.",
+   "t": [73.74, 82.43]
+  },
+  {
+   "ja": "2<ruby>万<rt>まん</rt></ruby><ruby>品目<rt>ひんもく</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えるのは、2<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けてです。",
+   "zh": "这是连续第二年超过2万种。",
+   "en": "It is the second year in a row that the number has exceeded 20,000 items.",
+   "t": [83.13, 88.82]
+  },
+  {
+   "ja": "しかし、<ruby>来年<rt>らいねん</rt></ruby>は1<ruby>月<rt>がつ</rt></ruby>から4<ruby>月<rt>がつ</rt></ruby>までに、もう4144<ruby>品目<rt>ひんもく</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げが<ruby>予定<rt>よてい</rt></ruby>されています。",
+   "zh": "但是，明年1月到4月已经计划有4144种商品涨价。",
+   "en": "But for next year, price increases for 4,144 items are already planned between January and April.",
+   "t": [89.52, 100.75]
+  },
+  {
+   "ja": "これは、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>時期<rt>じき</rt></ruby>にわかっていた<ruby>数<rt>かず</rt></ruby>の、およそ4<ruby>倍<rt>ばい</rt></ruby>です。",
+   "zh": "这大约是去年同一时期已知数量的4倍。",
+   "en": "That is about 4 times the number that was known at the same time last year.",
+   "t": [101.45, 108.99]
+  },
+  {
+   "ja": "<ruby>特<rt>とく</rt></ruby>に<ruby>多<rt>おお</rt></ruby>いのは、<ruby>加工<rt>かこう</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby>とパンで、パンは1010<ruby>品目<rt>ひんもく</rt></ruby>です。",
+   "zh": "特别多的是加工食品和面包，面包有1010种。",
+   "en": "Processed foods and bread make up the largest groups, with 1,010 bread items.",
+   "t": [109.69, 117.49]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>一番<rt>いちばん</rt></ruby>の<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>原材料<rt>げんざいりょう</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなっていることです。",
+   "zh": "涨价的最大原因是原材料价格上涨。",
+   "en": "The biggest reason for the price increases is that raw material prices are rising.",
+   "t": [118.19, 126.04]
+  },
+  {
+   "ja": "<ruby>電気<rt>でんき</rt></ruby>やガスなどのエネルギーの<ruby>費用<rt>ひよう</rt></ruby>や、<ruby>物<rt>もの</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>ぶ<ruby>費用<rt>ひよう</rt></ruby>も<ruby>上<rt>あ</rt></ruby>がっています。",
+   "zh": "电、燃气等能源费用和运输费用也在上涨。",
+   "en": "Energy costs such as electricity and gas, and the cost of transporting goods, are also rising.",
+   "t": [126.74, 134.75]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "政府计划从明年4月起下调食品的消费税。",
+   "en": "The government plans to lower the consumption tax on food from April next year.",
+   "t": [135.45, 143.76]
+  },
+  {
+   "ja": "<ruby>調査会<rt>ちょうさかい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>は、<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がる<ruby>前<rt>まえ</rt></ruby>に、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げておく<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いと<ruby>見<rt>み</rt></ruby>ています。",
+   "zh": "调查公司认为，很多公司会在减税之前先把价格涨上去。",
+   "en": "The research company believes many companies are raising prices before the tax goes down.",
+   "t": [144.46, 153.67]
+  }
+ ]
+}

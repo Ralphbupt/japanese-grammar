@@ -1,0 +1,102 @@
+{
+ "id": "ep008",
+ "lv": "N5-N4",
+ "date": "2026-05-29",
+ "title": "渋谷区、6月1日からポイ捨てに2000円",
+ "zh": "涩谷区6月1日起乱扔垃圾罚款2000日元",
+ "en": "Shibuya to fine litterers 2,000 yen from June 1",
+ "words": [
+  ["ルール", "るーる", "规则", "rule"],
+  ["ゴミ", "ごみ", "垃圾", "trash, garbage"],
+  ["捨てる", "すてる", "扔掉、丢弃", "to throw away, to discard"],
+  ["お金", "おかね", "钱", "money"],
+  ["払う", "はらう", "支付、付钱", "to pay"],
+  ["現金", "げんきん", "现金", "cash"],
+  ["街", "まち", "街道、街区", "town, streetscape"],
+  ["駅", "えき", "车站", "(train) station"],
+  ["きれい", "きれい", "干净、漂亮", "clean, pretty"],
+  ["道", "みち", "路、街", "road, street"],
+  ["公園", "こうえん", "公园", "park"],
+  ["調査", "ちょうさ", "调查", "survey, investigation"]
+ ],
+ "s": [
+  {
+   "ja": "6<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>渋谷区<rt>しぶやく</rt></ruby>で、<ruby>新<rt>あたら</rt></ruby>しいルールが<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "6月1日起，东京涩谷区将开始一项新规则。",
+   "en": "From June 1, a new rule will start in Shibuya Ward, Tokyo.",
+   "t": [15.25, 23]
+  },
+  {
+   "ja": "「<ruby>道<rt>みち</rt></ruby>にゴミを<ruby>捨<rt>す</rt></ruby>ててはいけません」というルールです。",
+   "zh": "这是一条“不准在路上乱扔垃圾”的规定。",
+   "en": "The rule is, \"Do not throw trash on the street.\"",
+   "t": [23.7, 29.01]
+  },
+  {
+   "ja": "ゴミを<ruby>捨<rt>す</rt></ruby>てると、お<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>わなければなりません。お<ruby>金<rt>かね</rt></ruby>は2000<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "如果乱扔垃圾，就必须交钱。金额是2000日元。",
+   "en": "If you throw away trash, you have to pay money. The amount is 2,000 yen.",
+   "t": [29.71, 38.11]
+  },
+  {
+   "ja": "<ruby>渋谷区<rt>しぶやく</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が、<ruby>町<rt>まち</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。ゴミを<ruby>捨<rt>す</rt></ruby>てる<ruby>人<rt>ひと</rt></ruby>がいたら、すぐ、その<ruby>場<rt>ば</rt></ruby>で2000<ruby>円<rt>えん</rt></ruby>もらいます。",
+   "zh": "涩谷区的工作人员会去街上巡查。如果有人乱扔垃圾，会立即当场收取2000日元。",
+   "en": "People from Shibuya Ward will go out to watch the town. If they see someone throwing away trash, they will collect 2,000 yen right away, on the spot.",
+   "t": [38.81, 50.18]
+  },
+  {
+   "ja": "お<ruby>金<rt>かね</rt></ruby>は、<ruby>現金<rt>げんきん</rt></ruby>で<ruby>払<rt>はら</rt></ruby>います。スマホやカードで<ruby>払<rt>はら</rt></ruby>うこともできます。",
+   "zh": "用现金支付。也可以用智能手机或银行卡支付。",
+   "en": "The money is paid in cash. You can also pay by smartphone or card.",
+   "t": [50.88, 59.21]
+  },
+  {
+   "ja": "ゴミは、たばこや、ペットボトル、<ruby>紙<rt>かみ</rt></ruby>、ガムなどです。",
+   "zh": "垃圾包括香烟、塑料瓶、纸、口香糖等。",
+   "en": "The trash includes cigarettes, plastic bottles, paper, gum, and so on.",
+   "t": [59.91, 66.2]
+  },
+  {
+   "ja": "<ruby>渋谷区<rt>しぶやく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>、どこでもダメです。お<ruby>店<rt>みせ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>も、<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>も、<ruby>公園<rt>こうえん</rt></ruby>も、みんな<ruby>同<rt>おな</rt></ruby>じです。",
+   "zh": "在涩谷区内，哪里都不行。店门前、车站前、公园，全都一样。",
+   "en": "It is not allowed anywhere in Shibuya Ward. In front of shops, in front of stations, in parks, it is all the same.",
+   "t": [66.9, 77.94]
+  },
+  {
+   "ja": "<ruby>渋谷<rt>しぶや</rt></ruby>は、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>来<rt>く</rt></ruby>る<ruby>街<rt>まち</rt></ruby>です。<ruby>夜<rt>よる</rt></ruby>も、<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>や、<ruby>外国<rt>がいこく</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>がたくさんいます。",
+   "zh": "涩谷是很多人来的街区。晚上也有很多年轻人和外国人。",
+   "en": "Shibuya is a town where many people come. Even at night, there are many young people and foreigners.",
+   "t": [78.64, 89.32]
+  },
+  {
+   "ja": "でも、<ruby>町<rt>まち</rt></ruby>にゴミがとても<ruby>多<rt>おお</rt></ruby>くなりました。それで、<ruby>新<rt>あたら</rt></ruby>しいルールを<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "但是，街上的垃圾变得非常多。因此，制定了新的规定。",
+   "en": "But the trash in the town has become very bad. So they made a new rule.",
+   "t": [90.02, 99.48]
+  },
+  {
+   "ja": "<ruby>渋谷区<rt>しぶやく</rt></ruby>のルールは、4<ruby>月<rt>がつ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まりました。でも、2000<ruby>円<rt>えん</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>は、6<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>からです。",
+   "zh": "涩谷区的规定从4月开始实施。但是，2000日元的罚款从6月1日开始。",
+   "en": "Shibuya Ward's rule started in April. But the 2,000-yen fine starts from June 1.",
+   "t": [100.18, 111.62]
+  },
+  {
+   "ja": "4<ruby>月<rt>がつ</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>では、まだルールを<ruby>知<rt>し</rt></ruby>らない<ruby>人<rt>ひと</rt></ruby>がたくさんいました。",
+   "zh": "在4月的调查中，还有很多人不知道这项规定。",
+   "en": "In a survey in April, there were still many people who did not know about the rule.",
+   "t": [112.32, 118.95]
+  },
+  {
+   "ja": "<ruby>渋谷区<rt>しぶやく</rt></ruby>は、「みんなで、きれいな<ruby>街<rt>まち</rt></ruby>にしましょう」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "涩谷区表示：“让我们大家一起把街道变干净吧。”",
+   "en": "Shibuya Ward says, \"Let's all make it a clean town together.\"",
+   "t": [119.65, 126.85]
+  },
+  {
+   "ja": "<ruby>旅行<rt>りょこう</rt></ruby>で<ruby>渋谷<rt>しぶや</rt></ruby>に<ruby>行<rt>い</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>も、<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "去涩谷旅行的人也请注意。",
+   "en": "If you are going to Shibuya on a trip, please be careful too.",
+   "t": [127.55, 132.8]
+  }
+ ]
+}

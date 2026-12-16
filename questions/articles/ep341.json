@@ -1,0 +1,79 @@
+{
+ "id": "ep341",
+ "lv": "N5-N4",
+ "date": "2026-12-13",
+ "title": "雪が少なく、山形・蔵王のスキー場がオープンできず",
+ "zh": "雪量不足，山形藏王滑雪场无法开业",
+ "en": "Not enough snow: Zao ski resort can't open for the season",
+ "words": [
+  ["足りない", "たりない", "不够；不足", "not enough; to be short of"],
+  ["積もる", "つもる", "积；堆积", "to pile up (snow); to accumulate"],
+  ["解ける", "とける", "融化", "to melt"],
+  ["残念", "ざんねん", "遗憾；可惜", "disappointing; a shame"],
+  ["滑る", "すべる", "滑；滑行", "to slide; to ski"],
+  ["祈る", "いのる", "祈祷；祈求", "to pray; to wish for"],
+  ["予報", "よほう", "预报", "forecast"]
+ ],
+ "s": [
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby>になりましたが、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なくて、オープンできないスキー<ruby>場<rt>じょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "已经到了12月，但因为雪太少，无法开业的滑雪场越来越多。",
+   "en": "It is already December, but more and more ski resorts cannot open because there is too little snow.",
+   "t": [13.67, 22.81]
+  },
+  {
+   "ja": "<ruby>山形県<rt>やまがたけん</rt></ruby>の<ruby>蔵王温泉<rt>ざおうおんせん</rt></ruby>スキー<ruby>場<rt>じょう</rt></ruby>は、12<ruby>日<rt>にち</rt></ruby>にオープンする<ruby>予定<rt>よてい</rt></ruby>でした。",
+   "zh": "山形县的藏王温泉滑雪场原定12日开业。",
+   "en": "Zao Onsen Ski Resort in Yamagata Prefecture was planning to open on the 12th.",
+   "t": [23.51, 32.08]
+  },
+  {
+   "ja": "しかし、<ruby>雪<rt>ゆき</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないため、オープンを<ruby>延<rt>の</rt></ruby>ばしました。",
+   "zh": "但是，因为雪不够，开业推迟了。",
+   "en": "However, because there was not enough snow, it put off the opening.",
+   "t": [32.78, 39]
+  },
+  {
+   "ja": "11<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、ゲレンデの<ruby>雪<rt>ゆき</rt></ruby>は<ruby>約<rt>やく</rt></ruby>10センチで、<ruby>地面<rt>じめん</rt></ruby>が<ruby>見<rt>み</rt></ruby>えているところもありました。",
+   "zh": "11日早上，雪道上的雪只有约10厘米，有些地方连地面都露出来了。",
+   "en": "On the morning of the 11th, the snow on the slope was about 10 centimeters deep, and in some places the ground could be seen.",
+   "t": [39.7, 49.25]
+  },
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby>には<ruby>雪<rt>ゆき</rt></ruby>が50センチぐらい<ruby>積<rt>つ</rt></ruby>もりましたが、<ruby>最近<rt>さいきん</rt></ruby>の<ruby>暖<rt>あたた</rt></ruby>かさで<ruby>解<rt>と</rt></ruby>けてしまいました。",
+   "zh": "11月时积了大约50厘米的雪，但因为最近天气暖和，都融化了。",
+   "en": "In November, about 50 centimeters of snow piled up, but it melted in the recent warm weather.",
+   "t": [49.95, 59.72]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>新幹線<rt>しんかんせん</rt></ruby>で<ruby>来<rt>き</rt></ruby>た<ruby>客<rt>きゃく</rt></ruby>は「ちょっと<ruby>残念<rt>ざんねん</rt></ruby>です。もう<ruby>一度<rt>いちど</rt></ruby><ruby>来<rt>こ</rt></ruby>ようと<ruby>思<rt>おも</rt></ruby>います」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "一位从东京坐新干线来的游客说：“有点遗憾。我打算再来一次。”",
+   "en": "A visitor who came from Tokyo by shinkansen said, \"It's a little disappointing. I think I'll come again.\"",
+   "t": [60.42, 72.1]
+  },
+  {
+   "ja": "<ruby>近<rt>ちか</rt></ruby>くの<ruby>別<rt>べつ</rt></ruby>のスキー<ruby>場<rt>じょう</rt></ruby>も、11<ruby>日<rt>にち</rt></ruby>にオープンする<ruby>予定<rt>よてい</rt></ruby>でしたが、<ruby>雪<rt>ゆき</rt></ruby>が20センチしかなく、<ruby>滑<rt>すべ</rt></ruby>れませんでした。",
+   "zh": "附近另一家滑雪场原定11日开业，但雪只有20厘米，没法滑。",
+   "en": "Another ski resort nearby was also planning to open on the 11th, but there were only 20 centimeters of snow, so no one could ski.",
+   "t": [72.8, 85.16]
+  },
+  {
+   "ja": "このスキー<ruby>場<rt>じょう</rt></ruby>の<ruby>社長<rt>しゃちょう</rt></ruby>は「<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ることを<ruby>祈<rt>いの</rt></ruby>って、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>待<rt>ま</rt></ruby>ちたい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "这家滑雪场的社长说：“我们祈祷下雪，等待客人到来。”",
+   "en": "The president of this ski resort said, \"We will pray for snow and wait for our guests.\"",
+   "t": [85.86, 95.54]
+  },
+  {
+   "ja": "<ruby>長野県<rt>ながのけん</rt></ruby>や<ruby>新潟県<rt>にいがたけん</rt></ruby>でも、<ruby>雨<rt>あめ</rt></ruby>で<ruby>雪<rt>ゆき</rt></ruby>が<ruby>解<rt>と</rt></ruby>けて、<ruby>休<rt>やす</rt></ruby>んでいるスキー<ruby>場<rt>じょう</rt></ruby>があります。",
+   "zh": "在长野县和新潟县，也有滑雪场因为下雨导致雪融化而暂停营业。",
+   "en": "In Nagano and Niigata prefectures too, some ski resorts have closed for now because rain melted the snow.",
+   "t": [96.24, 105.24]
+  },
+  {
+   "ja": "12<ruby>日<rt>にち</rt></ruby>のあとも、たくさんの<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るという<ruby>予報<rt>よほう</rt></ruby>はありません。",
+   "zh": "12日以后，也没有会下大雪的预报。",
+   "en": "There is no forecast of heavy snow after the 12th either.",
+   "t": [105.94, 113.14]
+  }
+ ]
+}

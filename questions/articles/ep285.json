@@ -1,0 +1,78 @@
+{
+ "id": "ep285",
+ "lv": "N5-N4",
+ "date": "2026-11-15",
+ "title": "JR北海道の新しい観光列車「赤い星」、初めて公開",
+ "zh": "JR北海道新观光列车“红星”首次亮相",
+ "en": "JR Hokkaido unveils its new red tourist train, the Red Star",
+ "words": [
+  ["観光", "かんこう", "观光", "sightseeing; tourism"],
+  ["作り直す", "つくりなおす", "重新制作，改造", "to remake; to rebuild"],
+  ["たたみ", "たたみ", "榻榻米", "tatami (straw floor mat)"],
+  ["楽しむ", "たのしむ", "享受，欣赏", "to enjoy"],
+  ["おみやげ", "おみやげ", "伴手礼，土特产", "souvenir; gift from a trip"],
+  ["増やす", "ふやす", "增加", "to increase (something)"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>北海道<rt>ほっかいどう</rt></ruby>は14<ruby>日<rt>にち</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しい<ruby>観光<rt>かんこう</rt></ruby><ruby>列車<rt>れっしゃ</rt></ruby>「<ruby>赤<rt>あか</rt></ruby>い<ruby>星<rt>ほし</rt></ruby>」を、<ruby>初<rt>はじ</rt></ruby>めてみんなに<ruby>見<rt>み</rt></ruby>せました。",
+   "zh": "JR北海道14日首次向大家展示了新的观光列车“红星”。",
+   "en": "On the 14th, JR Hokkaido showed its new tourist train, the Red Star, to the public for the first time.",
+   "t": [14.05, 25]
+  },
+  {
+   "ja": "<ruby>列車<rt>れっしゃ</rt></ruby>は4<ruby>両<rt>りょう</rt></ruby>で、きれいな<ruby>赤<rt>あか</rt></ruby>い<ruby>色<rt>いろ</rt></ruby>です。",
+   "zh": "列车有4节车厢，是漂亮的红色。",
+   "en": "The train has 4 cars and is a beautiful red.",
+   "t": [25.7, 30.93]
+  },
+  {
+   "ja": "<ruby>約<rt>やく</rt></ruby>45<ruby>年前<rt>ねんまえ</rt></ruby>の<ruby>古<rt>ふる</rt></ruby>い<ruby>列車<rt>れっしゃ</rt></ruby>を、<ruby>新<rt>あたら</rt></ruby>しく<ruby>作<rt>つく</rt></ruby>り<ruby>直<rt>なお</rt></ruby>しました。",
+   "zh": "它是把约45年前的旧列车重新改造而成的。",
+   "en": "It was made by rebuilding an old train from about 45 years ago.",
+   "t": [31.63, 39.07]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>の<ruby>北海道<rt>ほっかいどう</rt></ruby>のマークだった「<ruby>赤<rt>あか</rt></ruby>い<ruby>星<rt>ほし</rt></ruby>」から<ruby>付<rt>つ</rt></ruby>けました。",
+   "zh": "名字取自过去北海道的标志“红星”。",
+   "en": "The name comes from the Red Star, an old symbol of Hokkaido.",
+   "t": [39.77, 47.9]
+  },
+  {
+   "ja": "<ruby>列車<rt>れっしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>木<rt>き</rt></ruby>がたくさん<ruby>使<rt>つか</rt></ruby>われています。",
+   "zh": "列车里大量使用了北海道的木材。",
+   "en": "Inside the train, a lot of wood from Hokkaido is used.",
+   "t": [48.6, 55.37]
+  },
+  {
+   "ja": "4<ruby>両目<rt>りょうめ</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby>たたみの<ruby>部屋<rt>へや</rt></ruby>で、お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しむことができます。",
+   "zh": "第4节车厢全是榻榻米房间，可以在那里品茶。",
+   "en": "The fourth car is all tatami-mat rooms, where you can enjoy tea.",
+   "t": [56.07, 63.22]
+  },
+  {
+   "ja": "2<ruby>両目<rt>りょうめ</rt></ruby>にはピアノがあって、<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>やおみやげを<ruby>買<rt>か</rt></ruby>うことができます。",
+   "zh": "第2节车厢有钢琴，还可以买饮料和伴手礼。",
+   "en": "The second car has a piano, and you can buy drinks and souvenirs.",
+   "t": [63.92, 71.58]
+  },
+  {
+   "ja": "<ruby>列車<rt>れっしゃ</rt></ruby>は<ruby>来年<rt>らいねん</rt></ruby>の2<ruby>月<rt>がつ</rt></ruby>から、<ruby>札幌<rt>さっぽろ</rt></ruby>と<ruby>網走<rt>あばしり</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>を<ruby>走<rt>はし</rt></ruby>ります。",
+   "zh": "列车将从明年2月起在札幌和网走之间运行。",
+   "en": "From February next year, the train will run between Sapporo and Abashiri.",
+   "t": [72.28, 79.82]
+  },
+  {
+   "ja": "<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>が<ruby>付<rt>つ</rt></ruby>いた<ruby>切符<rt>きっぷ</rt></ruby>は、<ruby>大人<rt>おとな</rt></ruby><ruby>1人<rt>ひとり</rt></ruby>3<ruby>万<rt>まん</rt></ruby>9000<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "含午餐的车票每位成人3万9000日元。",
+   "en": "A ticket with lunch costs 39,000 yen for one adult.",
+   "t": [80.52, 87.74]
+  },
+  {
+   "ja": "JR<ruby>北海道<rt>ほっかいどう</rt></ruby>は、この<ruby>列車<rt>れっしゃ</rt></ruby>で、<ruby>北海道<rt>ほっかいどう</rt></ruby>に<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>来<rt>く</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やしたいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "JR北海道希望通过这趟列车，让更多人来北海道旅行。",
+   "en": "JR Hokkaido hopes the train will bring more travelers to Hokkaido.",
+   "t": [88.44, 98.54]
+  }
+ ]
+}

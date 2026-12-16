@@ -1,0 +1,116 @@
+{
+ "id": "ep095",
+ "lv": "N4-N3",
+ "date": "2026-08-02",
+ "title": "紙の健康保険証が終了、「マイナ保険証」へ完全移行",
+ "zh": "纸质健康保险证停用 全面改用“My Number保险证”",
+ "en": "Paper health insurance cards end, full switch to My Number cards",
+ "words": [
+  ["移行", "いこう", "过渡、转移", "transition; migration (to a new system)"],
+  ["保険証", "ほけんしょう", "医保卡（健康保险证）", "health insurance card"],
+  ["医療費", "いりょうひ", "医疗费", "medical expenses"],
+  ["治療", "ちりょう", "治疗", "medical treatment"],
+  ["発行", "はっこう", "发行、签发", "issuance; issuing"],
+  ["期限", "きげん", "期限", "time limit; expiration date"],
+  ["措置", "そち", "措施", "measure; step (taken by authorities)"],
+  ["書類", "しょるい", "文件、资料", "documents; papers"],
+  ["申請", "しんせい", "申请", "application; formal request"],
+  ["登録", "とうろく", "登记、注册", "registration"],
+  ["薬剤師", "やくざいし", "药剂师", "pharmacist"],
+  ["健康診断", "けんこうしんだん", "体检", "health checkup"],
+  ["原則", "げんそく", "原则", "principle; as a rule"],
+  ["全額", "ぜんがく", "全额", "full amount"],
+  ["呼びかける", "よびかける", "呼吁", "to call on; to urge"],
+  ["負担", "ふたん", "负担", "burden; share of the cost"],
+  ["特例", "とくれい", "特例", "special exception"],
+  ["制度", "せいど", "制度", "system; institution"],
+  ["窓口", "まどぐち", "窗口", "service counter; reception window"],
+  ["混乱", "こんらん", "混乱", "confusion; disorder"]
+ ],
+ "s": [
+  {
+   "ja": "きのう8<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、<ruby>病院<rt>びょういん</rt></ruby>や<ruby>薬局<rt>やっきょく</rt></ruby>で<ruby>使<rt>つか</rt></ruby>う<ruby>保険証<rt>ほけんしょう</rt></ruby>が、マイナンバーカードと<ruby>一体<rt>いったい</rt></ruby>になった「マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>」に<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>移行<rt>いこう</rt></ruby>しました。",
+   "zh": "从昨天8月1日起，在医院和药店使用的保险证已完全过渡到与个人编号卡一体化的“マイナ保险证”。",
+   "en": "Starting yesterday, August 1, health insurance cards used at hospitals and pharmacies completely switched to the \"My Number insurance card,\" which is combined with the My Number Card.",
+   "t": [24.69, 39.33]
+  },
+  {
+   "ja": "<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby><ruby>使<rt>つか</rt></ruby>われてきた<ruby>紙<rt>かみ</rt></ruby>の<ruby>健康保険証<rt>けんこうほけんしょう</rt></ruby>は、7<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>で<ruby>完全<rt>かんぜん</rt></ruby>に<ruby>使<rt>つか</rt></ruby>えなくなりました。",
+   "zh": "长期使用的纸质健康保险证已于7月31日完全停止使用。",
+   "en": "The paper health insurance cards that had been used for a long time became completely unusable on July 31.",
+   "t": [40.03, 51]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>病気<rt>びょうき</rt></ruby>やけがで<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>くとき、<ruby>保険証<rt>ほけんしょう</rt></ruby>を<ruby>見<rt>み</rt></ruby>せると、<ruby>医療費<rt>いりょうひ</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>を<ruby>払<rt>はら</rt></ruby>うだけで<ruby>治療<rt>ちりょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けられます。",
+   "zh": "在日本，因生病或受伤去医院时，出示保险证只需支付一部分医疗费即可接受治疗。",
+   "en": "In Japan, when you go to the hospital for an illness or injury, you can receive treatment by paying only part of the medical costs if you show your insurance card.",
+   "t": [51.7, 64.27]
+  },
+  {
+   "ja": "<ruby>紙<rt>かみ</rt></ruby>の<ruby>保険証<rt>ほけんしょう</rt></ruby>は、おととしの12<ruby>月<rt>がつ</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しい<ruby>発行<rt>はっこう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わり、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>までに、すべての<ruby>期限<rt>きげん</rt></ruby>が<ruby>切<rt>き</rt></ruby>れました。",
+   "zh": "纸质保险证于前年12月停止新发行，到去年12月已全部过期。",
+   "en": "New paper insurance cards stopped being issued in December the year before last, and all of them had expired by December last year.",
+   "t": [64.97, 78.1]
+  },
+  {
+   "ja": "その<ruby>後<rt>ご</rt></ruby>も、<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>措置<rt>そち</rt></ruby>として、<ruby>期限<rt>きげん</rt></ruby>が<ruby>切<rt>き</rt></ruby>れた<ruby>保険証<rt>ほけんしょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うことができましたが、この<ruby>措置<rt>そち</rt></ruby>が7<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>で<ruby>終<rt>お</rt></ruby>わりました。",
+   "zh": "此后作为特别措施，过期的保险证仍可继续使用，但该措施已于7月31日结束。",
+   "en": "After that, as a special measure, expired insurance cards could still be used, but this measure ended on July 31.",
+   "t": [78.8, 92.38]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>からは、「マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>」か、「<ruby>資格<rt>しかく</rt></ruby><ruby>確認書<rt>かくにんしょ</rt></ruby>」という<ruby>書類<rt>しょるい</rt></ruby>のどちらかが<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "从8月1日起，必须持有“マイナ保险证”或“资格确认书”这两种证件之一。",
+   "en": "From August 1, you need either a \"My Number insurance card\" or a document called a \"certificate of eligibility.\"",
+   "t": [93.08, 104]
+  },
+  {
+   "ja": "「<ruby>資格<rt>しかく</rt></ruby><ruby>確認書<rt>かくにんしょ</rt></ruby>」は、マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていない<ruby>人<rt>ひと</rt></ruby>に、<ruby>申請<rt>しんせい</rt></ruby>しなくても、<ruby>無料<rt>むりょう</rt></ruby>で<ruby>送<rt>おく</rt></ruby>られます。",
+   "zh": "“资格确认书”会免费寄送给没有マイナ保险证的人，无需申请。",
+   "en": "The \"certificate of eligibility\" is sent free of charge, without an application, to people who do not have a My Number insurance card.",
+   "t": [104.7, 115.65]
+  },
+  {
+   "ja": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>によりますと、6<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりの<ruby>時点<rt>じてん</rt></ruby>で、およそ9487<ruby>万人<rt>まんにん</rt></ruby>が、マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>を<ruby>登録<rt>とうろく</rt></ruby>しています。",
+   "zh": "据厚生劳动省介绍，截至6月底约有9487万人登记了マイナ保险证。",
+   "en": "According to the Ministry of Health, Labour and Welfare, about 94.87 million people had registered for the My Number insurance card as of the end of June.",
+   "t": [116.35, 130.77]
+  },
+  {
+   "ja": "しかし、5<ruby>月<rt>がつ</rt></ruby>に<ruby>病院<rt>びょういん</rt></ruby>などに<ruby>行<rt>い</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>のうち、<ruby>実際<rt>じっさい</rt></ruby>にマイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>は、68.5%でした。",
+   "zh": "但是，在5月去医院等就诊的人当中，实际使用マイナ保险证的人只占68.5%。",
+   "en": "However, among people who went to hospitals and other facilities in May, 68.5% actually used a My Number insurance card.",
+   "t": [131.47, 144.31]
+  },
+  {
+   "ja": "マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うと、<ruby>医師<rt>いし</rt></ruby>や<ruby>薬剤師<rt>やくざいし</rt></ruby>が、<ruby>過去<rt>かこ</rt></ruby>の<ruby>薬<rt>くすり</rt></ruby>や<ruby>健康診断<rt>けんこうしんだん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができ、より<ruby>良<rt>よ</rt></ruby>い<ruby>治療<rt>ちりょう</rt></ruby>につながると、<ruby>政府<rt>せいふ</rt></ruby>は<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "政府解释说，使用マイナ保险证后，医生和药剂师可以查看过去的用药和体检信息，从而带来更好的治疗。",
+   "en": "The government explains that using the My Number insurance card lets doctors and pharmacists see information on past medicines and health checkups, which leads to better treatment.",
+   "t": [145.01, 161.57]
+  },
+  {
+   "ja": "マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>も<ruby>資格<rt>しかく</rt></ruby><ruby>確認書<rt>かくにんしょ</rt></ruby>も<ruby>持<rt>も</rt></ruby>たずに<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>くと、<ruby>原則<rt>げんそく</rt></ruby>として、<ruby>医療費<rt>いりょうひ</rt></ruby>の<ruby>全額<rt>ぜんがく</rt></ruby>を、いったん<ruby>自分<rt>じぶん</rt></ruby>で<ruby>払<rt>はら</rt></ruby>わなければなりません。",
+   "zh": "如果两者都没有就去医院，原则上必须先自己垫付全部医疗费。",
+   "en": "If you go to a hospital without either a My Number insurance card or a certificate of eligibility, as a rule, you must first pay the full medical cost yourself.",
+   "t": [162.27, 176.36]
+  },
+  {
+   "ja": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働<rt>ろうどう</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>は、「マイナ<ruby>保険証<rt>ほけんしょう</rt></ruby>か<ruby>資格<rt>しかく</rt></ruby><ruby>確認書<rt>かくにんしょ</rt></ruby>が<ruby>手元<rt>てもと</rt></ruby>にあるか、<ruby>確認<rt>かくにん</rt></ruby>してほしい」と<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "厚生劳动大臣呼吁大家“确认手边是否有マイナ保险证或资格确认书”。",
+   "en": "The Minister of Health, Labour and Welfare is calling on people, saying, \"Please check that you have a My Number insurance card or a certificate of eligibility on hand.\"",
+   "t": [177.06, 189.52]
+  },
+  {
+   "ja": "また、<ruby>地震<rt>じしん</rt></ruby>の<ruby>被害<rt>ひがい</rt></ruby>を<ruby>受<rt>う</rt></ruby>けた<ruby>熊本県<rt>くまもとけん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちは、<ruby>書類<rt>しょるい</rt></ruby>がなくても、いつも<ruby>通<rt>どお</rt></ruby>りの<ruby>負担<rt>ふたん</rt></ruby>で<ruby>診療<rt>しんりょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けられる<ruby>特例<rt>とくれい</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "此外，受地震灾害影响的熊本县居民即使没有证件，也可继续按平时的自付比例就诊，这一特例将持续。",
+   "en": "Also, a special arrangement will continue for people in Kumamoto Prefecture affected by the earthquake, allowing them to receive medical care at the usual cost even without documents.",
+   "t": [190.22, 204.09]
+  },
+  {
+   "ja": "<ruby>制度<rt>せいど</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>わる<ruby>中<rt>なか</rt></ruby>で、<ruby>病院<rt>びょういん</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>で<ruby>混乱<rt>こんらん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きないか、<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
+   "zh": "在制度发生重大变化之际，医院窗口是否会出现混乱备受关注。",
+   "en": "As the system changes greatly, attention is on whether there will be confusion at hospital reception desks.",
+   "t": [204.79, 214.39]
+  }
+ ]
+}

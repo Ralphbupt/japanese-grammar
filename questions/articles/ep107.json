@@ -1,0 +1,121 @@
+{
+ "id": "ep107",
+ "lv": "N4-N3",
+ "date": "2026-08-08",
+ "title": "お盆の帰省ラッシュが本格化",
+ "zh": "日本盂兰盆节返乡高峰全面到来",
+ "en": "Obon homecoming rush gets into full swing",
+ "words": [
+  ["お盆", "おぼん", "盂兰盆节", "Obon (mid-August holiday to honor ancestors)"],
+  ["帰省", "きせい", "回乡；返乡", "returning to one's hometown"],
+  ["ラッシュ", "ラッシュ", "高峰", "rush"],
+  ["ふるさと", "ふるさと", "故乡", "hometown"],
+  ["行楽地", "こうらくち", "游玩胜地", "resort; leisure spot"],
+  ["本格化", "ほんかくか", "全面展开", "getting into full swing"],
+  ["先祖", "せんぞ", "祖先", "ancestor"],
+  ["伝統的", "でんとうてき", "传统的", "traditional"],
+  ["行事", "ぎょうじ", "例行活动", "event; observance"],
+  ["お墓参り", "おはかまいり", "扫墓", "visiting the family grave"],
+  ["空の便", "そらのびん", "航班", "flights; air services"],
+  ["混雑", "こんざつ", "拥挤", "congestion; crowding"],
+  ["家族連れ", "かぞくづれ", "携家带口的人", "families (traveling together)"],
+  ["下り", "くだり", "下行（出城方向）", "outbound (away from the big cities)"],
+  ["ピーク", "ピーク", "高峰；顶峰", "peak"],
+  ["指定席", "していせき", "对号入座的座位", "reserved seat"],
+  ["満席", "まんせき", "满座", "fully booked; no seats left"],
+  ["自由席", "じゆうせき", "自由座位", "non-reserved seat"],
+  ["予約", "よやく", "预订", "reservation"],
+  ["渋滞", "じゅうたい", "堵车", "traffic jam"],
+  ["見込み", "みこみ", "预计", "outlook; expectation"],
+  ["厳しい", "きびしい", "严酷的", "severe; harsh"],
+  ["熱中症", "ねっちゅうしょう", "中暑", "heatstroke"],
+  ["余裕", "よゆう", "富余；从容", "leeway; room to spare"],
+  ["呼びかける", "よびかける", "呼吁", "to call on; to urge"]
+ ],
+ "s": [
+  {
+   "ja": "お<ruby>盆<rt>ぼん</rt></ruby>をふるさとや<ruby>行楽地<rt>こうらくち</rt></ruby>で<ruby>過<rt>す</rt></ruby>ごす<ruby>人<rt>ひと</rt></ruby>たちの<ruby>帰省<rt>きせい</rt></ruby>ラッシュが、この<ruby>週末<rt>しゅうまつ</rt></ruby>から<ruby>本格化<rt>ほんかくか</rt></ruby>しています。",
+   "zh": "回故乡或去度假地过盂兰盆节的人们的返乡高峰，从这个周末开始全面展开。",
+   "en": "The homecoming rush of people spending Obon in their hometowns or at vacation spots has been in full swing since this weekend.",
+   "t": [23.85, 34.17]
+  },
+  {
+   "ja": "「<ruby>帰省<rt>きせい</rt></ruby>」とは、<ruby>生<rt>う</rt></ruby>まれ<ruby>育<rt>そだ</rt></ruby>ったふるさとに<ruby>帰<rt>かえ</rt></ruby>ることです。",
+   "zh": "“帰省”指的是回到自己出生长大的故乡。",
+   "en": "\"Kisei\" means returning to the hometown where you were born and raised.",
+   "t": [34.87, 41.04]
+  },
+  {
+   "ja": "お<ruby>盆<rt>ぼん</rt></ruby>は、<ruby>亡<rt>な</rt></ruby>くなった<ruby>家族<rt>かぞく</rt></ruby>やご<ruby>先祖<rt>せんぞ</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>える<ruby>日本<rt>にほん</rt></ruby>の<ruby>伝統的<rt>でんとうてき</rt></ruby>な<ruby>行事<rt>ぎょうじ</rt></ruby>で、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>がふるさとに<ruby>帰<rt>かえ</rt></ruby>って、お<ruby>墓参<rt>はかまい</rt></ruby>りをします。",
+   "zh": "盂兰盆节是迎接去世的家人和祖先的日本传统节日，很多人回到故乡扫墓。",
+   "en": "Obon is a traditional Japanese event to welcome back deceased family members and ancestors, and many people return to their hometowns and visit family graves.",
+   "t": [41.74, 55.15]
+  },
+  {
+   "ja": "<ruby>多<rt>おお</rt></ruby>くの<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>今月<rt>こんげつ</rt></ruby><ruby>8日<rt>ようか</rt></ruby>ごろから<ruby>夏休<rt>なつやす</rt></ruby>みに<ruby>入<rt>はい</rt></ruby>るため、<ruby>新幹線<rt>しんかんせん</rt></ruby>や<ruby>高速道路<rt>こうそくどうろ</rt></ruby>、<ruby>空<rt>そら</rt></ruby>の<ruby>便<rt>びん</rt></ruby>は、<ruby>大<rt>おお</rt></ruby>きな<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>持<rt>も</rt></ruby>った<ruby>家族連<rt>かぞくづ</rt></ruby>れなどで<ruby>混雑<rt>こんざつ</rt></ruby>しています。",
+   "zh": "因为很多公司从本月8日左右开始放暑假，新干线、高速公路和航班都挤满了带着大件行李的家庭旅客。",
+   "en": "Because many companies begin their summer holidays around the 8th of this month, the Shinkansen, expressways, and flights are crowded with families carrying big luggage and others.",
+   "t": [55.85, 72.15]
+  },
+  {
+   "ja": "JR<ruby>各社<rt>かくしゃ</rt></ruby>によりますと、ふるさとに<ruby>向<rt>む</rt></ruby>かう<ruby>下<rt>くだ</rt></ruby>りの<ruby>新幹線<rt>しんかんせん</rt></ruby>は、<ruby>8日<rt>ようか</rt></ruby>が<ruby>混雑<rt>こんざつ</rt></ruby>のピークで、<ruby>指定席<rt>していせき</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>にほぼ<ruby>満席<rt>まんせき</rt></ruby>となっています。",
+   "zh": "据JR各公司介绍，开往故乡方向的下行新干线8日迎来拥挤高峰，对号座位以上午为主几乎全部售罄。",
+   "en": "According to the JR companies, outbound Shinkansen trains heading to hometowns are most crowded on the 8th, and reserved seats are almost fully booked, mainly in the morning.",
+   "t": [72.85, 88.45]
+  },
+  {
+   "ja": "<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>の「のぞみ」は、<ruby>混雑<rt>こんざつ</rt></ruby>を<ruby>避<rt>さ</rt></ruby>けるため、<ruby>今月<rt>こんげつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>から16<ruby>日<rt>にち</rt></ruby>まで、すべての<ruby>座席<rt>ざせき</rt></ruby>が<ruby>指定席<rt>していせき</rt></ruby>になっています。",
+   "zh": "东海道新干线“希望号”为避免拥挤，本月7日至16日全部座位改为对号入座。",
+   "en": "To avoid crowding, all seats on the Tokaido Shinkansen \"Nozomi\" trains are reserved from the 7th to the 16th of this month.",
+   "t": [89.15, 103.26]
+  },
+  {
+   "ja": "この<ruby>期間<rt>きかん</rt></ruby>は<ruby>自由席<rt>じゆうせき</rt></ruby>がないため、JR<ruby>東海<rt>とうかい</rt></ruby>は、<ruby>早<rt>はや</rt></ruby>めに<ruby>座席<rt>ざせき</rt></ruby>を<ruby>予約<rt>よやく</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "由于这段时间没有自由座位，JR东海呼吁乘客尽早预订座位。",
+   "en": "Since there are no non-reserved seats during this period, JR Central is calling on people to reserve seats early.",
+   "t": [103.96, 114.71]
+  },
+  {
+   "ja": "<ruby>高速道路<rt>こうそくどうろ</rt></ruby>の<ruby>下<rt>くだ</rt></ruby>りも、<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>が<ruby>混雑<rt>こんざつ</rt></ruby>のピークで、<ruby>各地<rt>かくち</rt></ruby>で<ruby>長<rt>なが</rt></ruby>い<ruby>渋滞<rt>じゅうたい</rt></ruby>が<ruby>予想<rt>よそう</rt></ruby>されています。",
+   "zh": "高速公路下行方向也在8日和9日迎来拥堵高峰，预计各地会出现长距离堵车。",
+   "en": "Outbound expressways are also most crowded on the 8th and 9th, and long traffic jams are expected in various places.",
+   "t": [115.41, 126.45]
+  },
+  {
+   "ja": "<ruby>場所<rt>ばしょ</rt></ruby>によっては、<ruby>最大<rt>さいだい</rt></ruby>でおよそ45キロの<ruby>渋滞<rt>じゅうたい</rt></ruby>が<ruby>予想<rt>よそう</rt></ruby>されているところもあります。",
+   "zh": "有的地方预计最长会出现约45公里的拥堵。",
+   "en": "In some places, traffic jams of up to about 45 kilometers are expected.",
+   "t": [127.15, 136.54]
+  },
+  {
+   "ja": "<ruby>空<rt>そら</rt></ruby>の<ruby>便<rt>びん</rt></ruby>も、<ruby>国内線<rt>こくないせん</rt></ruby>の<ruby>下<rt>くだ</rt></ruby>りは、<ruby>8日<rt>ようか</rt></ruby>と<ruby>9日<rt>ここのか</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>にほぼ<ruby>満席<rt>まんせき</rt></ruby>となっています。",
+   "zh": "航班方面，国内线下行方向也以8日和9日为主几乎全部满座。",
+   "en": "For flights, outbound domestic flights are also almost fully booked, mainly on the 8th and 9th.",
+   "t": [137.24, 147.17]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、ふるさとから<ruby>都市<rt>とし</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>るUターンラッシュのピークは、<ruby>今月<rt>こんげつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>と16<ruby>日<rt>にち</rt></ruby>になる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "另一方面，从故乡返回城市的返程高峰预计将出现在本月15日和16日。",
+   "en": "Meanwhile, the peak of the U-turn rush, when people return from their hometowns to the cities, is expected to be on the 15th and 16th of this month.",
+   "t": [147.87, 159.32]
+  },
+  {
+   "ja": "<ruby>各地<rt>かくち</rt></ruby>で<ruby>厳<rt>きび</rt></ruby>しい<ruby>暑<rt>あつ</rt></ruby>さが<ruby>続<rt>つづ</rt></ruby>いているため、<ruby>渋滞<rt>じゅうたい</rt></ruby>の<ruby>中<rt>なか</rt></ruby>での<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>や、<ruby>車<rt>くるま</rt></ruby>のトラブルにも<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "由于各地持续酷暑，还需注意堵车时的中暑和车辆故障。",
+   "en": "Because severe heat continues in many areas, people also need to watch out for heatstroke in traffic jams and for car trouble.",
+   "t": [160.02, 172]
+  },
+  {
+   "ja": "<ruby>高速道路<rt>こうそくどうろ</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>出発<rt>しゅっぱつ</rt></ruby>する<ruby>前<rt>まえ</rt></ruby>に<ruby>渋滞<rt>じゅうたい</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>し、<ruby>時間<rt>じかん</rt></ruby>に<ruby>余裕<rt>よゆう</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>行動<rt>こうどう</rt></ruby>してほしいと<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "高速公路公司呼吁大家出发前确认路况信息，留出充足时间行动。",
+   "en": "Expressway companies are calling on people to check traffic jam information before departing and to allow plenty of time.",
+   "t": [172.7, 186.02]
+  },
+  {
+   "ja": "<ruby>久<rt>ひさ</rt></ruby>しぶりにふるさとで<ruby>家族<rt>かぞく</rt></ruby>と<ruby>過<rt>す</rt></ruby>ごす、<ruby>日本<rt>にほん</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>時間<rt>じかん</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "久违地在故乡与家人共度的、日本夏天的重要时光开始了。",
+   "en": "An important time of the Japanese summer, spending time with family in the hometown for the first time in a while, is beginning.",
+   "t": [186.72, 195.55]
+  }
+ ]
+}

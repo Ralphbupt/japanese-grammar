@@ -1,0 +1,103 @@
+{
+ "id": "ep230",
+ "lv": "N4-N3",
+ "date": "2026-10-18",
+ "title": "気象庁の緊急地震速報、「M9.9」は誤り　初の取り消し",
+ "zh": "气象厅紧急地震速报“M9.9”有误 首次撤回",
+ "en": "JMA retracts erroneous M9.9 earthquake alert, a first",
+ "words": [
+  ["緊急地震速報", "きんきゅうじしんそくほう", "紧急地震速报", "earthquake early warning"],
+  ["間違い", "まちがい", "错误", "mistake, error"],
+  ["地域", "ちいき", "地区，区域", "region, area"],
+  ["取り消す", "とりけす", "取消，撤销", "to cancel, to withdraw"],
+  ["実際", "じっさい", "实际", "actual, in reality"],
+  ["揺れ", "ゆれ", "摇晃，震动", "shaking"],
+  ["観測", "かんそく", "观测", "observation"],
+  ["警報", "けいほう", "警报", "warning, alarm"],
+  ["一時", "いちじ", "暂时，一时", "temporarily"],
+  ["見合わせる", "みあわせる", "暂停，暂缓", "to suspend, to hold off"],
+  ["震源", "しんげん", "震源", "epicenter, focus of a quake"],
+  ["計算", "けいさん", "计算", "calculation"],
+  ["離れる", "はなれる", "离开，相距", "to be away from, to be distant"],
+  ["機能", "きのう", "功能", "function, feature"],
+  ["迷惑", "めいわく", "麻烦，困扰", "trouble, inconvenience"],
+  ["謝る", "あやまる", "道歉", "to apologize"],
+  ["対策", "たいさく", "对策", "countermeasure"],
+  ["原因", "げんいん", "原因", "cause"],
+  ["詳しい", "くわしい", "详细", "detailed"]
+ ],
+ "s": [
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>、<ruby>気象庁<rt>きしょうちょう</rt></ruby>が「<ruby>緊急<rt>きんきゅう</rt></ruby><ruby>地震<rt>じしん</rt></ruby><ruby>速報<rt>そくほう</rt></ruby>」を<ruby>出<rt>だ</rt></ruby>しましたが、これは<ruby>間違<rt>まちが</rt></ruby>いでした。",
+   "zh": "10月16日中午，气象厅发布了“紧急地震速报”，但这是一次错误。",
+   "en": "At noon on October 16, the Japan Meteorological Agency issued an \"Earthquake Early Warning,\" but it was a mistake.",
+   "t": [17.58, 28.46]
+  },
+  {
+   "ja": "<ruby>午後<rt>ごご</rt></ruby>0<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ぷん</rt></ruby>ごろ、<ruby>北海道<rt>ほっかいどう</rt></ruby>から<ruby>中部地方<rt>ちゅうぶちほう</rt></ruby>までの<ruby>広<rt>ひろ</rt></ruby>い<ruby>地域<rt>ちいき</rt></ruby>に、「マグニチュード9.9、<ruby>最大<rt>さいだい</rt></ruby><ruby>震度<rt>しんど</rt></ruby>7<ruby>程度<rt>ていど</rt></ruby>」という<ruby>速報<rt>そくほう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "中午12点40分左右，从北海道到中部地区的广大区域收到了“最大震度7左右”的速报。",
+   "en": "At around 12:40 p.m., a warning saying \"magnitude 9.9, maximum seismic intensity of about 7\" was issued for a wide area from Hokkaido to the Chubu region.",
+   "t": [29.16, 45]
+  },
+  {
+   "ja": "しかし、<ruby>約<rt>やく</rt></ruby>8<ruby>分後<rt>ぷんご</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>0<ruby>時<rt>じ</rt></ruby>48<ruby>分<rt>ぷん</rt></ruby>ごろ、この<ruby>速報<rt>そくほう</rt></ruby>は<ruby>取<rt>と</rt></ruby>り<ruby>消<rt>け</rt></ruby>されました。",
+   "zh": "地震规模被告知为9.9级。",
+   "en": "However, about 8 minutes later, at around 12:48 p.m., this warning was canceled.",
+   "t": [45.7, 55.15]
+  },
+  {
+   "ja": "<ruby>実際<rt>じっさい</rt></ruby>の<ruby>地震<rt>じしん</rt></ruby>は、カムチャツカ<ruby>半島<rt>はんとう</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くで<ruby>起<rt>お</rt></ruby>きた、マグニチュード6.9の<ruby>地震<rt>じしん</rt></ruby>でした。",
+   "zh": "但是大约8分钟后的12点48分左右，这条速报被取消了。",
+   "en": "The actual earthquake was a magnitude 6.9 earthquake that occurred near the Kamchatka Peninsula.",
+   "t": [55.85, 66.12]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>観測<rt>かんそく</rt></ruby>された<ruby>揺<rt>ゆ</rt></ruby>れは、<ruby>一番<rt>いちばん</rt></ruby><ruby>強<rt>つよ</rt></ruby>いところでも<ruby>震度<rt>しんど</rt></ruby>1でした。",
+   "zh": "在日本观测到的震动，最强的地方也只有震度1。",
+   "en": "The shaking observed in Japan was seismic intensity 1 even in the strongest places.",
+   "t": [66.82, 74.79]
+  },
+  {
+   "ja": "<ruby>警報<rt>けいほう</rt></ruby>のレベルの<ruby>緊急<rt>きんきゅう</rt></ruby><ruby>地震<rt>じしん</rt></ruby><ruby>速報<rt>そくほう</rt></ruby>が<ruby>取<rt>と</rt></ruby>り<ruby>消<rt>け</rt></ruby>されたのは、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "实际的地震是发生在堪察加半岛附近的6.9级地震。",
+   "en": "This is the first time that a warning-level Earthquake Early Warning has been canceled.",
+   "t": [75.49, 84.11]
+  },
+  {
+   "ja": "この<ruby>速報<rt>そくほう</rt></ruby>で、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>は、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>区間<rt>くかん</rt></ruby>で<ruby>一時<rt>いちじ</rt></ruby><ruby>運転<rt>うんてん</rt></ruby>を<ruby>見合<rt>みあ</rt></ruby>わせました。",
+   "zh": "警报级别的紧急地震速报被取消，这是第一次。",
+   "en": "Because of this warning, the Tokaido Shinkansen temporarily suspended service on some sections.",
+   "t": [84.81, 94.53]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によると、<ruby>震源<rt>しんげん</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>間違<rt>まちが</rt></ruby>えて、<ruby>地震<rt>じしん</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きさを<ruby>大<rt>おお</rt></ruby>きすぎる<ruby>数字<rt>すうじ</rt></ruby>で<ruby>計算<rt>けいさん</rt></ruby>してしまいました。",
+   "zh": "受这条速报影响，东海道新干线部分区间一度暂停运行。",
+   "en": "According to the Japan Meteorological Agency, it got the location of the epicenter wrong and calculated the size of the earthquake as far too large.",
+   "t": [95.23, 106.56]
+  },
+  {
+   "ja": "<ruby>震源<rt>しんげん</rt></ruby>から700キロ<ruby>以上<rt>いじょう</rt></ruby><ruby>離<rt>はな</rt></ruby>れた<ruby>観測点<rt>かんそくてん</rt></ruby>は<ruby>計算<rt>けいさん</rt></ruby>に<ruby>使<rt>つか</rt></ruby>わないというルールがありましたが、<ruby>今回<rt>こんかい</rt></ruby>はその<ruby>機能<rt>きのう</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しく<ruby>動<rt>うご</rt></ruby>いていませんでした。",
+   "zh": "据气象厅说，他们弄错了震源的位置，把地震规模算得过大了。",
+   "en": "There was a rule not to use observation points more than 700 kilometers from the epicenter in the calculation, but this time that function did not work properly.",
+   "t": [107.26, 121.73]
+  },
+  {
+   "ja": "このルールは、2020<ruby>年<rt>ねん</rt></ruby>に<ruby>同<rt>おな</rt></ruby>じような<ruby>間違<rt>まちが</rt></ruby>いがあったため、<ruby>作<rt>つく</rt></ruby>られたものです。",
+   "zh": "这项规定是因为2020年出现过类似的错误而制定的。",
+   "en": "This rule was created because a similar mistake happened in 2020.",
+   "t": [122.43, 131.31]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は「<ruby>大変<rt>たいへん</rt></ruby>ご<ruby>迷惑<rt>めいわく</rt></ruby>をおかけしました」と<ruby>謝<rt>あやま</rt></ruby>って、その<ruby>日<rt>ひ</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>に<ruby>対策<rt>たいさく</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>いました。",
+   "zh": "原本有一条规则：距离震源700公里以上的观测点不用于计算，但这次这个功能没有正常运作。",
+   "en": "The Japan Meteorological Agency apologized, saying, \"We have caused great inconvenience,\" and took countermeasures that night.",
+   "t": [132.01, 142.93]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>原因<rt>げんいん</rt></ruby>をさらに<ruby>詳<rt>くわ</rt></ruby>しく<ruby>調<rt>しら</rt></ruby>べることにしています。",
+   "zh": "气象厅道歉说“给大家添了很大的麻烦”，并在当天晚上采取了对策。",
+   "en": "The Japan Meteorological Agency plans to investigate the cause in more detail.",
+   "t": [143.63, 150.66]
+  }
+ ]
+}

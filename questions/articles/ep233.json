@@ -1,0 +1,83 @@
+{
+ "id": "ep233",
+ "lv": "N5-N4",
+ "date": "2026-10-20",
+ "title": "福岡空港、操縦室に小さい動物　飛行機が欠航",
+ "zh": "福冈机场小动物闯入驾驶舱 航班取消",
+ "en": "Small animal in cockpit leads to cancelled flight at Fukuoka Airport",
+ "words": [
+  ["空港", "くうこう", "机场", "airport"],
+  ["飛行機", "ひこうき", "飞机", "airplane"],
+  ["動物", "どうぶつ", "动物", "animal"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"],
+  ["準備", "じゅんび", "准备", "preparation"],
+  ["見つける", "みつける", "找到，发现", "to find"],
+  ["逃げる", "にげる", "逃跑", "to run away, to escape"],
+  ["電気", "でんき", "电", "electricity"],
+  ["危ない", "あぶない", "危险", "dangerous"],
+  ["乗る", "のる", "乘坐", "to ride, to get on"],
+  ["出発", "しゅっぱつ", "出发", "departure"],
+  ["線", "せん", "线", "line, wire"],
+  ["かむ", "かむ", "咬", "to bite"],
+  ["まだ", "まだ", "还，尚未", "still, not yet"],
+  ["欠航", "けっこう", "（航班）停飞，取消", "flight cancellation"],
+  ["見つかる", "みつかる", "被找到", "to be found"],
+  ["珍しい", "めずらしい", "少见，稀奇", "rare, unusual"]
+ ],
+ "s": [
+  {
+   "ja": "19<ruby>日<rt>にち</rt></ruby>、<ruby>福岡空港<rt>ふくおかくうこう</rt></ruby>で、<ruby>飛行機<rt>ひこうき</rt></ruby>の<ruby>操縦室<rt>そうじゅうしつ</rt></ruby>に<ruby>小<rt>ちい</rt></ruby>さい<ruby>動物<rt>どうぶつ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていました。",
+   "zh": "19日，在福冈机场，一只小动物钻进了飞机的驾驶舱。",
+   "en": "On the 19th, at Fukuoka Airport, a small animal got into the cockpit of an airplane.",
+   "t": [18.71, 28.24]
+  },
+  {
+   "ja": "この<ruby>飛行機<rt>ひこうき</rt></ruby>は、<ruby>福岡<rt>ふくおか</rt></ruby>から<ruby>鹿児島<rt>かごしま</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>予定<rt>よてい</rt></ruby>で、およそ40<ruby>人<rt>にん</rt></ruby>が<ruby>乗<rt>の</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>でした。",
+   "zh": "这架飞机原定从福冈飞往鹿儿岛，大约有40人预定搭乘。",
+   "en": "The plane was scheduled to fly from Fukuoka to Kagoshima with about 40 people on board.",
+   "t": [28.94, 38.44]
+  },
+  {
+   "ja": "<ruby>出発<rt>しゅっぱつ</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>をしているとき、パイロットが<ruby>小<rt>ちい</rt></ruby>さい<ruby>動物<rt>どうぶつ</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけました。",
+   "zh": "在做出发准备的时候，飞行员发现了小动物。",
+   "en": "While preparing for departure, the pilot found a small animal.",
+   "t": [39.14, 47.14]
+  },
+  {
+   "ja": "でも、<ruby>動物<rt>どうぶつ</rt></ruby>はすぐに<ruby>逃<rt>に</rt></ruby>げて、どこにいるか、わからなくなりました。",
+   "zh": "但是动物马上逃走了，不知道跑到哪里去了。",
+   "en": "But the animal quickly ran away, and no one knew where it was.",
+   "t": [47.84, 55.56]
+  },
+  {
+   "ja": "<ruby>動物<rt>どうぶつ</rt></ruby>が<ruby>飛行機<rt>ひこうき</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>の<ruby>線<rt>せん</rt></ruby>をかむと、<ruby>危<rt>あぶ</rt></ruby>ないです。",
+   "zh": "如果动物咬了飞机里的电线，会很危险。",
+   "en": "It is dangerous if an animal chews on electrical wires inside the plane.",
+   "t": [56.26, 62.82]
+  },
+  {
+   "ja": "それで、<ruby>会社<rt>かいしゃ</rt></ruby>はこの<ruby>飛行機<rt>ひこうき</rt></ruby>を<ruby>欠航<rt>けっこう</rt></ruby>にしました。",
+   "zh": "因此，公司取消了这趟航班。",
+   "en": "So the company canceled the flight.",
+   "t": [63.52, 69.42]
+  },
+  {
+   "ja": "<ruby>午後<rt>ごご</rt></ruby>4<ruby>時<rt>じ</rt></ruby>になっても、<ruby>動物<rt>どうぶつ</rt></ruby>は<ruby>見<rt>み</rt></ruby>つかりませんでした。",
+   "zh": "到了下午4点，动物还是没有找到。",
+   "en": "Even at 4 p.m., the animal had not been found.",
+   "t": [70.12, 76.02]
+  },
+  {
+   "ja": "<ruby>何<rt>なん</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>か、まだわかっていません。",
+   "zh": "还不知道是什么动物。",
+   "en": "It is still not known what kind of animal it was.",
+   "t": [76.72, 81.48]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は「<ruby>小<rt>ちい</rt></ruby>さい<ruby>動物<rt>どうぶつ</rt></ruby>で<ruby>欠航<rt>けっこう</rt></ruby>になるのは<ruby>珍<rt>めずら</rt></ruby>しいです」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "公司表示：“因为小动物而取消航班是很少见的。”",
+   "en": "The company said, \"It is rare for a flight to be canceled because of a small animal.\"",
+   "t": [82.18, 90.31]
+  }
+ ]
+}

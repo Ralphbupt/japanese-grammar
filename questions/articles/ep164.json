@@ -1,0 +1,108 @@
+{
+ "id": "ep164",
+ "lv": "N4-N3",
+ "date": "2026-09-15",
+ "title": "100歳以上の高齢者、初めて10万人を超える",
+ "zh": "日本百岁以上老人首次突破10万",
+ "en": "Japan's centenarians top 100,000 for first time",
+ "words": [
+  ["超える", "こえる", "超过", "to exceed; to go over"],
+  ["高齢者", "こうれいしゃ", "高龄者；老年人", "elderly person"],
+  ["敬老の日", "けいろうのひ", "敬老日（日本节日）", "Respect for the Aged Day (national holiday)"],
+  ["連続", "れんぞく", "连续", "consecutive; in a row"],
+  ["更新", "こうしん", "更新（纪录）；刷新", "renewing; setting a new record"],
+  ["全体", "ぜんたい", "全体；整体", "the whole; the total"],
+  ["高齢", "こうれい", "高龄", "advanced age; elderly"],
+  ["およそ", "およそ", "大约；大概", "approximately; roughly"],
+  ["都道府県", "とどうふけん", "都道府县（日本的47个行政区）", "Japan's 47 prefectures"],
+  ["贈る", "おくる", "赠送", "to present; to give as a gift"],
+  ["長寿", "ちょうじゅ", "长寿", "longevity; long life"],
+  ["見通し", "みとおし", "前景；预测", "outlook; forecast"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の100<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>のお<ruby>年寄<rt>としよ</rt></ruby>りが、<ruby>初<rt>はじ</rt></ruby>めて10<ruby>万人<rt>まんにん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えたことがわかりました。",
+   "zh": "据悉，全国100岁以上的老人首次超过了10万人。",
+   "en": "It has been found that the number of people aged 100 or older across the country has exceeded 100,000 for the first time.",
+   "t": [20.37, 29.32]
+  },
+  {
+   "ja": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>が、9<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>の「<ruby>敬老<rt>けいろう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」を<ruby>前<rt>まえ</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "厚生劳动省在9月21日“敬老日”前夕发布了这一消息。",
+   "en": "The Ministry of Health, Labour and Welfare announced this ahead of \"Respect for the Aged Day\" on September 21st.",
+   "t": [30.02, 38.97]
+  },
+  {
+   "ja": "<ruby>今月<rt>こんげつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>の<ruby>時点<rt>じてん</rt></ruby>で、100<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>全国<rt>ぜんこく</rt></ruby>で10<ruby>万<rt>まん</rt></ruby>7677<ruby>人<rt>にん</rt></ruby>です。",
+   "zh": "截至本月1日，全国100岁以上的老人有10万7677人。",
+   "en": "As of the 1st of this month, there are 107,677 people aged 100 or older nationwide.",
+   "t": [39.67, 50.52]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>より7914<ruby>人<rt>にん</rt></ruby><ruby>増<rt>ふ</rt></ruby>えて、56<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>を<ruby>更新<rt>こうしん</rt></ruby>しました。",
+   "zh": "比去年增加了7914人，连续56年刷新历史最高纪录。",
+   "en": "That is 7,914 more than last year, setting a record high for the 56th year in a row.",
+   "t": [51.22, 61.52]
+  },
+  {
+   "ja": "<ruby>全体<rt>ぜんたい</rt></ruby>の87.6%にあたる9<ruby>万<rt>まん</rt></ruby>4298<ruby>人<rt>にん</rt></ruby>が<ruby>女性<rt>じょせい</rt></ruby>で、<ruby>男性<rt>だんせい</rt></ruby>は1<ruby>万<rt>まん</rt></ruby>3379<ruby>人<rt>にん</rt></ruby>です。",
+   "zh": "女性有94298人，占全体的87.6%，男性为13379人。",
+   "en": "94,298 of them, or 87.6% of the total, are women, and 13,379 are men.",
+   "t": [62.22, 76.78]
+  },
+  {
+   "ja": "<ruby>国内<rt>こくない</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>高齢<rt>こうれい</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby>は、<ruby>京都市<rt>きょうとし</rt></ruby>に<ruby>住<rt>す</rt></ruby>む114<ruby>歳<rt>さい</rt></ruby>の<ruby>方<rt>かた</rt></ruby>です。",
+   "zh": "国内最高龄的女性是住在京都市的一位114岁老人。",
+   "en": "The oldest woman in the country is a 114-year-old living in Kyoto City.",
+   "t": [77.48, 86.05]
+  },
+  {
+   "ja": "<ruby>男性<rt>だんせい</rt></ruby>の<ruby>最高<rt>さいこう</rt></ruby><ruby>齢<rt>れい</rt></ruby>は、<ruby>熊本市<rt>くまもとし</rt></ruby>に<ruby>住<rt>す</rt></ruby>む112<ruby>歳<rt>さい</rt></ruby>の<ruby>方<rt>かた</rt></ruby>です。",
+   "zh": "最高龄的男性是住在熊本市的一位112岁老人。",
+   "en": "The oldest man is a 112-year-old living in Kumamoto City.",
+   "t": [86.75, 94.34]
+  },
+  {
+   "ja": "100<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、2012<ruby>年<rt>ねん</rt></ruby>に5<ruby>万人<rt>まんにん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>え、この14<ruby>年<rt>ねん</rt></ruby>でおよそ2<ruby>倍<rt>ばい</rt></ruby>になりました。",
+   "zh": "100岁以上的老人在2012年超过了5万人，这14年间增加了约2倍。",
+   "en": "The number of people aged 100 or older exceeded 50,000 in 2012 and has roughly doubled over these 14 years.",
+   "t": [95.04, 105.98]
+  },
+  {
+   "ja": "<ruby>人口<rt>じんこう</rt></ruby>10<ruby>万人<rt>まんにん</rt></ruby>あたりの<ruby>人数<rt>にんずう</rt></ruby>を<ruby>都道府県<rt>とどうふけん</rt></ruby><ruby>別<rt>べつ</rt></ruby>に<ruby>見<rt>み</rt></ruby>ると、<ruby>島根<rt>しまね</rt></ruby><ruby>県<rt>けん</rt></ruby>が14<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなっています。",
+   "zh": "按都道府县来看每10万人口的人数，岛根县连续14年位居全国第一。",
+   "en": "Looking at the number per 100,000 people by prefecture, Shimane Prefecture has had the highest in the country for 14 years in a row.",
+   "t": [106.68, 119.57]
+  },
+  {
+   "ja": "2<ruby>位<rt>い</rt></ruby>は<ruby>高知県<rt>こうちけん</rt></ruby>、3<ruby>位<rt>い</rt></ruby>は<ruby>鳥取県<rt>とっとりけん</rt></ruby>で、<ruby>西日本<rt>にしにほん</rt></ruby>の<ruby>県<rt>けん</rt></ruby>が<ruby>上位<rt>じょうい</rt></ruby>に<ruby>並<rt>なら</rt></ruby>んでいます。",
+   "zh": "第2名是高知县，第3名是鸟取县，西日本的县名列前茅。",
+   "en": "Kochi Prefecture is 2nd and Tottori Prefecture is 3rd, with prefectures in western Japan ranking at the top.",
+   "t": [120.27, 129.24]
+  },
+  {
+   "ja": "また、<ruby>今年度中<rt>こんねんどちゅう</rt></ruby>に100<ruby>歳<rt>さい</rt></ruby>になる<ruby>人<rt>ひと</rt></ruby>は5<ruby>万<rt>まん</rt></ruby>4294<ruby>人<rt>にん</rt></ruby>で、こちらも<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>です。",
+   "zh": "另外，本年度内将满100岁的人有5万4294人，这也是历史最多。",
+   "en": "Also, 54,294 people will turn 100 during this fiscal year, also a record high.",
+   "t": [129.94, 141.03]
+  },
+  {
+   "ja": "<ruby>新<rt>あら</rt></ruby>たに100<ruby>歳<rt>さい</rt></ruby>になる<ruby>人<rt>ひと</rt></ruby>には、<ruby>総理大臣<rt>そうりだいじん</rt></ruby>からお<ruby>祝<rt>いわ</rt></ruby>いの<ruby>手紙<rt>てがみ</rt></ruby>と<ruby>記念<rt>きねん</rt></ruby>の<ruby>銀杯<rt>ぎんぱい</rt></ruby>が<ruby>贈<rt>おく</rt></ruby>られます。",
+   "zh": "新满100岁的人将收到总理大臣赠送的贺信和纪念银杯。",
+   "en": "People newly turning 100 will receive a congratulatory letter and a commemorative silver cup from the prime minister.",
+   "t": [141.73, 152.1]
+  },
+  {
+   "ja": "<ruby>医療<rt>いりょう</rt></ruby>の<ruby>進歩<rt>しんぽ</rt></ruby>や、<ruby>健康<rt>けんこう</rt></ruby>への<ruby>意識<rt>いしき</rt></ruby>の<ruby>高<rt>たか</rt></ruby>まりが、<ruby>長寿<rt>ちょうじゅ</rt></ruby>の<ruby>背景<rt>はいけい</rt></ruby>にあると<ruby>考<rt>かんが</rt></ruby>えられています。",
+   "zh": "人们认为，医疗的进步和健康意识的提高是长寿的背景原因。",
+   "en": "Advances in medicine and growing health awareness are thought to be behind this longevity.",
+   "t": [152.8, 162.64]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は<ruby>世界<rt>せかい</rt></ruby>でも<ruby>有数<rt>ゆうすう</rt></ruby>の<ruby>長寿<rt>ちょうじゅ</rt></ruby><ruby>国<rt>こく</rt></ruby>で、100<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は<ruby>今後<rt>こんご</rt></ruby>も<ruby>増<rt>ふ</rt></ruby>える<ruby>見通<rt>みとお</rt></ruby>しです。",
+   "zh": "日本是世界屈指可数的长寿国家，预计100岁以上的人今后还会继续增加。",
+   "en": "Japan is one of the world's leading countries for longevity, and the number of people aged 100 or older is expected to keep increasing.",
+   "t": [163.34, 173.01]
+  }
+ ]
+}

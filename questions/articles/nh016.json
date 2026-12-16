@@ -1,0 +1,221 @@
+{
+ "id": "nh016",
+ "lv": "N3-N2",
+ "date": "2026-11-21",
+ "title": "合格率7.4%の公認会計士試験、14歳が史上最年少で合格",
+ "zh": "录取率7.4%的注册会计师考试，14岁考生最年少通过",
+ "en": "A 14-year-old becomes the youngest ever to pass Japan's CPA exam",
+ "words": [
+  ["史上最年少", "しじょうさいねんしょう", "史上最年轻", "youngest ever"],
+  ["申し込む", "もうしこむ", "报名，申请", "to apply, to sign up"],
+  ["合格率", "ごうかくりつ", "合格率，通过率", "pass rate"],
+  ["水準", "すいじゅん", "水平，标准", "level, standard"],
+  ["更新", "こうしん", "刷新（纪录），更新", "to break (a record), to renew"],
+  ["制限", "せいげん", "限制", "restriction, limit"],
+  ["学歴", "がくれき", "学历", "educational background"],
+  ["実務経験", "じつむけいけん", "实务经验，工作经验", "practical work experience"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "今年の公認会計士試験の合格率は、何%でしたか。",
+   "7.4%でした。"
+  ],
+  [
+   "これまでの最年少の合格者は、何歳でしたか。",
+   "16歳でした。"
+  ],
+  [
+   "試験に合格したあと、公認会計士として登録するには、何が必要ですか。",
+   "3年の実務経験や研修などが必要で、18歳以上でなければなりません。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>公認<rt>こうにん</rt></ruby><ruby>会計士<rt>かいけいし</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>に、14<ruby>歳<rt>さい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>合格<rt>ごうかく</rt></ruby>しました。<ruby>史上最年少<rt>しじょうさいねんしょう</rt></ruby>です。",
+   "zh": "有一名14岁的人通过了注册会计师考试，创下史上最年轻纪录。",
+   "en": "A 14-year-old has passed the certified public accountant exam, the youngest ever.",
+   "t": [14.6, 20.6]
+  },
+  {
+   "ja": "<ruby>公認<rt>こうにん</rt></ruby><ruby>会計士<rt>かいけいし</rt></ruby>・<ruby>監査<rt>かんさ</rt></ruby><ruby>審査会<rt>しんさかい</rt></ruby>が<ruby>20日<rt>はつか</rt></ruby>、<ruby>今年<rt>ことし</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "注册会计师与审计监察审查会20日公布了今年的考试结果。",
+   "en": "On the 20th, the Certified Public Accountants and Auditing Oversight Board announced this year's exam results.",
+   "t": [21.6, 26.7]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>、<ruby>試験<rt>しけん</rt></ruby>を<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>んだ<ruby>人<rt>ひと</rt></ruby>は2<ruby>万<rt>まん</rt></ruby>2657<ruby>人<rt>にん</rt></ruby>でした。",
+   "zh": "今年报名参加考试的有2万2657人。",
+   "en": "This year, 22,657 people applied for the exam.",
+   "t": [27.5, 32.1]
+  },
+  {
+   "ja": "このうち、<ruby>最後<rt>さいご</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>まで<ruby>合格<rt>ごうかく</rt></ruby>したのは1687<ruby>人<rt>にん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より51<ruby>人<rt>にん</rt></ruby><ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "其中通过到最后一场考试的有1687人，比去年多51人。",
+   "en": "Of these, 1,687 passed through to the final exam, 51 more than last year.",
+   "t": [33, 40.4]
+  },
+  {
+   "ja": "<ruby>合格率<rt>ごうかくりつ</rt></ruby>は7.4%で、3<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて<ruby>同<rt>おな</rt></ruby>じ<ruby>低<rt>ひく</rt></ruby>い<ruby>水準<rt>すいじゅん</rt></ruby>です。",
+   "zh": "合格率为7.4%，连续3年保持在同样的低水平。",
+   "en": "The pass rate was 7.4%, the same low level for the third year in a row.",
+   "t": [41.5, 46.7]
+  },
+  {
+   "ja": "<ruby>合格<rt>ごうかく</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>のうち、<ruby>最<rt>もっと</rt></ruby>も<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>は14<ruby>歳<rt>さい</rt></ruby>でした。",
+   "zh": "合格者中年龄最小的是14岁。",
+   "en": "Among those who passed, the youngest was 14.",
+   "t": [47.6, 51.2]
+  },
+  {
+   "ja": "これまでの<ruby>最年少<rt>さいねんしょう</rt></ruby>は、2010<ruby>年<rt>ねん</rt></ruby>と2025<ruby>年<rt>ねん</rt></ruby>の16<ruby>歳<rt>さい</rt></ruby>で、<ruby>記録<rt>きろく</rt></ruby>を2<ruby>歳<rt>さい</rt></ruby><ruby>更新<rt>こうしん</rt></ruby>しました。",
+   "zh": "此前的最年轻纪录是2010年和2025年的16岁，这次把纪录刷新了2岁。",
+   "en": "The previous youngest were 16-year-olds in 2010 and 2025, so the record was broken by two years.",
+   "t": [52.1, 59.2]
+  },
+  {
+   "ja": "14<ruby>歳<rt>さい</rt></ruby>の<ruby>合格者<rt>ごうかくしゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>や<ruby>性別<rt>せいべつ</rt></ruby>、<ruby>学校<rt>がっこう</rt></ruby>などは、<ruby>発表<rt>はっぴょう</rt></ruby>されていません。",
+   "zh": "这名14岁合格者的姓名、性别和学校等信息没有公布。",
+   "en": "The 14-year-old's name, gender and school have not been made public.",
+   "t": [60.3, 64.8]
+  },
+  {
+   "ja": "<ruby>公認<rt>こうにん</rt></ruby><ruby>会計士<rt>かいけいし</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>は、2006<ruby>年<rt>ねん</rt></ruby>から、<ruby>年齢<rt>ねんれい</rt></ruby>や<ruby>学歴<rt>がくれき</rt></ruby>などの<ruby>制限<rt>せいげん</rt></ruby>がなくなりました。",
+   "zh": "注册会计师考试从2006年起取消了年龄和学历等限制。",
+   "en": "Since 2006, the CPA exam has had no restrictions such as age or education.",
+   "t": [65.5, 71.2]
+  },
+  {
+   "ja": "<ruby>20歳<rt>はたち</rt></ruby><ruby>未満<rt>みまん</rt></ruby>の<ruby>合格者<rt>ごうかくしゃ</rt></ruby>は25<ruby>人<rt>にん</rt></ruby>で、<ruby>全体<rt>ぜんたい</rt></ruby>の1.5%でした。",
+   "zh": "未满20岁的合格者有25人，占总数的1.5%。",
+   "en": "There were 25 passers under 20, 1.5% of the total.",
+   "t": [72, 76.6]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>最<rt>もっと</rt></ruby>も<ruby>年上<rt>としうえ</rt></ruby>の<ruby>合格者<rt>ごうかくしゃ</rt></ruby>は54<ruby>歳<rt>さい</rt></ruby>で、<ruby>合格<rt>ごうかく</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>の<ruby>平均年齢<rt>へいきんねんれい</rt></ruby>は25.0<ruby>歳<rt>さい</rt></ruby>でした。",
+   "zh": "另一方面，年龄最大的合格者是54岁，合格者的平均年龄为25.0岁。",
+   "en": "Meanwhile, the oldest passer was 54, and the average age of those who passed was 25.0.",
+   "t": [77.4, 84.6]
+  },
+  {
+   "ja": "<ruby>女性<rt>じょせい</rt></ruby>の<ruby>合格者<rt>ごうかくしゃ</rt></ruby>は413<ruby>人<rt>にん</rt></ruby>でした。",
+   "zh": "女性合格者有413人。",
+   "en": "413 of those who passed were women.",
+   "t": [85.4, 88.1]
+  },
+  {
+   "ja": "<ruby>合格<rt>ごうかく</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>の<ruby>半分<rt>はんぶん</rt></ruby>ほどは、<ruby>大学生<rt>だいがくせい</rt></ruby>などの<ruby>学生<rt>がくせい</rt></ruby>でした。",
+   "zh": "约一半的合格者是大学生等在校学生。",
+   "en": "About half of those who passed were students, such as university students.",
+   "t": [88.9, 92.6]
+  },
+  {
+   "ja": "ただ、<ruby>試験<rt>しけん</rt></ruby>に<ruby>合格<rt>ごうかく</rt></ruby>しても、すぐに<ruby>公認<rt>こうにん</rt></ruby><ruby>会計士<rt>かいけいし</rt></ruby>になれるわけではありません。",
+   "zh": "不过，即使通过考试，也不能马上成为注册会计师。",
+   "en": "However, passing the exam does not mean you can become a CPA right away.",
+   "t": [93.4, 98]
+  },
+  {
+   "ja": "<ruby>登録<rt>とうろく</rt></ruby>するには、3<ruby>年<rt>ねん</rt></ruby>の<ruby>実務経験<rt>じつむけいけん</rt></ruby>や<ruby>研修<rt>けんしゅう</rt></ruby>などが<ruby>必要<rt>ひつよう</rt></ruby>で、18<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>でなければなりません。",
+   "zh": "要注册，需要3年的实务经验和培训等，而且必须年满18岁。",
+   "en": "To register, you need three years of practical experience, training and more, and you must be at least 18.",
+   "t": [98.8, 104.8]
+  },
+  {
+   "ja": "14<ruby>歳<rt>さい</rt></ruby>といえば、ふつうは<ruby>中学生<rt>ちゅうがくせい</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>ですね。",
+   "zh": "说起14岁，一般还是初中生的年纪呢。",
+   "en": "Fourteen is usually middle-school age, isn't it?",
+   "t": [106.8, 110]
+  },
+  {
+   "ja": "<ruby>公認<rt>こうにん</rt></ruby><ruby>会計士<rt>かいけいし</rt></ruby>は、<ruby>会社<rt>かいしゃ</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>の<ruby>記録<rt>きろく</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しいかどうかをチェックする<ruby>仕事<rt>しごと</rt></ruby>です。",
+   "zh": "注册会计师的工作是检查公司的财务记录是否正确。",
+   "en": "A certified public accountant checks whether a company's money records are correct.",
+   "t": [111, 116.1]
+  },
+  {
+   "ja": "その<ruby>試験<rt>しけん</rt></ruby>は、「<ruby>狭<rt>せま</rt></ruby>き<ruby>門<rt>もん</rt></ruby>」と<ruby>言<rt>い</rt></ruby>われるほど<ruby>難<rt>むずか</rt></ruby>しいです。",
+   "zh": "这个考试难到被称为「窄门」。",
+   "en": "The exam is so hard it is called a \"narrow gate.\"",
+   "t": [117.2, 120.2]
+  },
+  {
+   "ja": "2<ruby>万人<rt>まんにん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>んで、<ruby>合格<rt>ごうかく</rt></ruby>したのは1700<ruby>人<rt>にん</rt></ruby>ぐらい。100<ruby>人<rt>にん</rt></ruby>のうち7<ruby>人<rt>にん</rt></ruby>ほどです。",
+   "zh": "2万多人报名，合格的只有1700人左右，相当于100人里约7人。",
+   "en": "Over 20,000 applied and about 1,700 passed. That's about 7 in 100.",
+   "t": [121.4, 128.1]
+  },
+  {
+   "ja": "<ruby>合格<rt>ごうかく</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>は25<ruby>歳<rt>さい</rt></ruby>。<ruby>多<rt>おお</rt></ruby>くは、<ruby>大学生<rt>だいがくせい</rt></ruby>や<ruby>大学<rt>だいがく</rt></ruby>を<ruby>出<rt>で</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>です。",
+   "zh": "合格者平均25岁，大多数是大学生或大学毕业的人。",
+   "en": "The average passer is 25, and most are university students or graduates.",
+   "t": [129, 134.2]
+  },
+  {
+   "ja": "その<ruby>中<rt>なか</rt></ruby>で14<ruby>歳<rt>さい</rt></ruby>というのは、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>特別<rt>とくべつ</rt></ruby>です。これまでの<ruby>記録<rt>きろく</rt></ruby>を2<ruby>歳<rt>さい</rt></ruby>も<ruby>更新<rt>こうしん</rt></ruby>しました。",
+   "zh": "在这当中，14岁真的很特别，把以前的纪录足足刷新了2岁。",
+   "en": "Among them, a 14-year-old is truly special. The record fell by a full two years.",
+   "t": [135.1, 141.4]
+  },
+  {
+   "ja": "<ruby>20歳<rt>はたち</rt></ruby><ruby>未満<rt>みまん</rt></ruby>で<ruby>合格<rt>ごうかく</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>も、25<ruby>人<rt>にん</rt></ruby>いました。",
+   "zh": "未满20岁就合格的人也有25个。",
+   "en": "Twenty-five people under 20 passed, too.",
+   "t": [142.1, 145.1]
+  },
+  {
+   "ja": "こんなに<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>が<ruby>受<rt>う</rt></ruby>けられるのは、<ruby>年齢<rt>ねんれい</rt></ruby>などの<ruby>制限<rt>せいげん</rt></ruby>がないからです。",
+   "zh": "这么年轻的人能参加考试，是因为没有年龄等限制。",
+   "en": "Someone this young can take it because there are no limits such as age.",
+   "t": [146.1, 150.1]
+  },
+  {
+   "ja": "2006<ruby>年<rt>ねん</rt></ruby>から、だれでも<ruby>受<rt>う</rt></ruby>けられるようになりました。",
+   "zh": "从2006年起，任何人都可以参加考试了。",
+   "en": "Since 2006, anyone has been able to take it.",
+   "t": [150.6, 153.4]
+  },
+  {
+   "ja": "<ruby>年齢<rt>ねんれい</rt></ruby>や<ruby>学歴<rt>がくれき</rt></ruby>だけでなく、<ruby>国籍<rt>こくせき</rt></ruby>も<ruby>関係<rt>かんけい</rt></ruby>ありません。",
+   "zh": "不仅年龄和学历，国籍也没有关系。",
+   "en": "Not just age and education: nationality doesn't matter either.",
+   "t": [154.1, 157.1]
+  },
+  {
+   "ja": "でも、<ruby>合格<rt>ごうかく</rt></ruby>したからといって、すぐに<ruby>仕事<rt>しごと</rt></ruby>ができるわけではありません。",
+   "zh": "不过，考试合格并不代表马上就能工作。",
+   "en": "But passing doesn't mean they can start working right away.",
+   "t": [157.9, 161.8]
+  },
+  {
+   "ja": "<ruby>登録<rt>とうろく</rt></ruby>できるのは18<ruby>歳<rt>さい</rt></ruby>から。3<ruby>年<rt>ねん</rt></ruby>の<ruby>実務経験<rt>じつむけいけん</rt></ruby>も<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "要年满18岁才能注册，还需要3年的实务经验。",
+   "en": "You can register only from age 18, and three years of practical experience are also needed.",
+   "t": [162.7, 167.3]
+  },
+  {
+   "ja": "ですから、<ruby>公認<rt>こうにん</rt></ruby><ruby>会計士<rt>かいけいし</rt></ruby>として<ruby>働<rt>はたら</rt></ruby>き<ruby>始<rt>はじ</rt></ruby>めるのは、まだ<ruby>何年<rt>なんねん</rt></ruby>も<ruby>先<rt>さき</rt></ruby>になります。",
+   "zh": "所以，以注册会计师身份开始工作，还要好几年以后。",
+   "en": "So working as a CPA is still years away.",
+   "t": [167.9, 172.7]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>学校<rt>がっこう</rt></ruby>は<ruby>発表<rt>はっぴょう</rt></ruby>されていません。<ruby>静<rt>しず</rt></ruby>かに<ruby>勉強<rt>べんきょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けられるといいですね。",
+   "zh": "姓名和学校都没有公布。希望这个人能安静地继续学习。",
+   "en": "Their name and school haven't been released. Hopefully they can keep studying in peace.",
+   "t": [173.6, 178.3]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、54<ruby>歳<rt>さい</rt></ruby>で<ruby>合格<rt>ごうかく</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>もいます。<ruby>何歳<rt>なんさい</rt></ruby>でも<ruby>挑戦<rt>ちょうせん</rt></ruby>できる<ruby>試験<rt>しけん</rt></ruby>なんですね。",
+   "zh": "另一方面，也有人54岁考过。这是个多少岁都能挑战的考试呢。",
+   "en": "On the other hand, someone passed at 54. It's an exam you can try at any age.",
+   "t": [179, 184.8]
+  },
+  {
+   "ja": "<ruby>年齢<rt>ねんれい</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>なく、<ruby>目標<rt>もくひょう</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって<ruby>挑戦<rt>ちょうせん</rt></ruby>できる。そう<ruby>考<rt>かんが</rt></ruby>えると、<ruby>少<rt>すこ</rt></ruby>し<ruby>元気<rt>げんき</rt></ruby>がもらえるニュースです。",
+   "zh": "无论年龄，都可以朝着目标挑战。这么一想，这是一条让人有点受鼓舞的新闻。",
+   "en": "You can go for a goal whatever your age. Seen that way, it's news that gives you a little energy.",
+   "t": [185.6, 191.4]
+  }
+ ]
+}

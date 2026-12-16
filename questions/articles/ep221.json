@@ -1,0 +1,88 @@
+{
+ "id": "ep221",
+ "lv": "N5-N4",
+ "date": "2026-10-14",
+ "title": "草津白根山の「湯釜」、8年ぶりに見学できるように",
+ "zh": "草津白根山“汤釜”时隔8年重新开放参观",
+ "en": "Kusatsu-Shirane's Yugama crater lake reopens after 8 years",
+ "words": [
+  ["湖", "みずうみ", "湖", "lake"],
+  ["火口", "かこう", "火山口", "crater (of a volcano)"],
+  ["色", "いろ", "颜色", "color"],
+  ["火山", "かざん", "火山", "volcano"],
+  ["活発", "かっぱつ", "活跃，活泼", "active, lively"],
+  ["噴火", "ふんか", "火山喷发", "eruption"],
+  ["下がる", "さがる", "下降，降低", "to go down, to fall"],
+  ["登山道", "とざんどう", "登山道", "mountain trail"],
+  ["開ける", "あける", "打开", "to open"],
+  ["観光客", "かんこうきゃく", "游客", "tourist"],
+  ["8年ぶり", "はちねんぶり", "时隔八年", "for the first time in eight years"],
+  ["展望台", "てんぼうだい", "观景台，瞭望台", "observation deck"],
+  ["歩く", "あるく", "走，步行", "to walk"],
+  ["離れる", "はなれる", "离开，相距", "to be apart, to be away from"],
+  ["感動", "かんどう", "感动", "being moved, deeply impressed"],
+  ["見学", "けんがく", "参观", "visit (to see and learn)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>群馬県<rt>ぐんまけん</rt></ruby>の<ruby>草津白根山<rt>くさつしらねさん</rt></ruby>に、「<ruby>湯釜<rt>ゆがま</rt></ruby>」という<ruby>火口<rt>かこう</rt></ruby>の<ruby>湖<rt>みずうみ</rt></ruby>があります。",
+   "zh": "群马县的草津白根山上，有一个叫“汤釜”的火山口湖。",
+   "en": "On Mount Kusatsu-Shirane in Gunma Prefecture, there is a crater lake called \"Yugama.\"",
+   "t": [18.28, 26.1]
+  },
+  {
+   "ja": "<ruby>湯釜<rt>ゆがま</rt></ruby>の<ruby>水<rt>みず</rt></ruby>は、きれいなエメラルドグリーンの<ruby>色<rt>いろ</rt></ruby>です。",
+   "zh": "汤釜的湖水是美丽的翡翠绿色。",
+   "en": "The water of Yugama is a beautiful emerald green color.",
+   "t": [26.8, 32.8]
+  },
+  {
+   "ja": "2018<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>に<ruby>火山<rt>かざん</rt></ruby>の<ruby>活動<rt>かつどう</rt></ruby>が<ruby>活発<rt>かっぱつ</rt></ruby>になって、<ruby>湯釜<rt>ゆがま</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>入<rt>はい</rt></ruby>ることができなくなりました。",
+   "zh": "2018年4月，火山活动变得活跃，人们无法进入汤釜附近。",
+   "en": "In April 2018, volcanic activity increased, and people could no longer go near Yugama.",
+   "t": [33.5, 44.81]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の5<ruby>月<rt>がつ</rt></ruby>、<ruby>噴火<rt>ふんか</rt></ruby><ruby>警戒<rt>けいかい</rt></ruby>レベルが1に<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "今年5月，火山喷发警戒等级降到了1级。",
+   "en": "In May this year, the eruption alert level was lowered to 1.",
+   "t": [45.51, 52.01]
+  },
+  {
+   "ja": "それで<ruby>草津<rt>くさつ</rt></ruby><ruby>町<rt>まち</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>から<ruby>登山道<rt>とざんどう</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けました。",
+   "zh": "因此，草津町从10月13日起开放了部分登山道。",
+   "en": "So Kusatsu Town opened part of the hiking trail from October 13.",
+   "t": [52.71, 60.78]
+  },
+  {
+   "ja": "13<ruby>日<rt>にち</rt></ruby>は、8<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>湯釜<rt>ゆがま</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができる<ruby>日<rt>ひ</rt></ruby>で、たくさんの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "13日是时隔8年能看到汤釜的日子，来了很多游客。",
+   "en": "The 13th was the first day in eight years that people could see Yugama, and many tourists came.",
+   "t": [61.48, 71.68]
+  },
+  {
+   "ja": "<ruby>観光客<rt>かんこうきゃく</rt></ruby>は、<ruby>登山道<rt>とざんどう</rt></ruby>を<ruby>約<rt>やく</rt></ruby>610メートル<ruby>歩<rt>ある</rt></ruby>いて、<ruby>展望台<rt>てんぼうだい</rt></ruby>まで<ruby>行<rt>い</rt></ruby>きます。",
+   "zh": "游客沿登山道步行约610米，到达观景台。",
+   "en": "Tourists walk about 610 meters along the trail to an observation deck.",
+   "t": [72.38, 81.38]
+  },
+  {
+   "ja": "<ruby>展望台<rt>てんぼうだい</rt></ruby>は、<ruby>火口<rt>かこう</rt></ruby>から<ruby>約<rt>やく</rt></ruby>550メートル<ruby>離<rt>はな</rt></ruby>れています。",
+   "zh": "观景台距离火山口约550米。",
+   "en": "The observation deck is about 550 meters from the crater.",
+   "t": [82.08, 88.96]
+  },
+  {
+   "ja": "<ruby>埼玉県<rt>さいたまけん</rt></ruby>から<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>は、「<ruby>初<rt>はじ</rt></ruby>めて<ruby>見<rt>み</rt></ruby>て、すごくきれいで<ruby>感動<rt>かんどう</rt></ruby>しました」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "一位从埼玉县来的游客说：“第一次看到，非常漂亮，很感动。”",
+   "en": "A person from Saitama Prefecture said, \"It was my first time seeing it, and it was so beautiful that I was moved.\"",
+   "t": [89.66, 99.77]
+  },
+  {
+   "ja": "<ruby>湯釜<rt>ゆがま</rt></ruby>を<ruby>見学<rt>けんがく</rt></ruby>できるのは、<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時<rt>じ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby>3<ruby>時<rt>じ</rt></ruby>までで、11<ruby>月<rt>がつ</rt></ruby><ruby>8日<rt>ようか</rt></ruby>までです。",
+   "zh": "汤釜的参观时间是上午10点到下午3点，开放到11月8日为止。",
+   "en": "Yugama can be viewed from 10 a.m. to 3 p.m., until November 8.",
+   "t": [100.47, 110.12]
+  }
+ ]
+}

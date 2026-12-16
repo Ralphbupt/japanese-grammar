@@ -1,0 +1,109 @@
+{
+ "id": "ep194",
+ "lv": "N4-N3",
+ "date": "2026-09-30",
+ "title": "東京都心、9月は全ての日で降水　観測史上初",
+ "zh": "东京市中心9月天天降雨 观测史上首次",
+ "en": "Central Tokyo sees rain every day in September, a first on record",
+ "words": [
+  ["降水", "こうすい", "降水", "precipitation (rain or snow)"],
+  ["観測", "かんそく", "观测", "observation (scientific)"],
+  ["連続", "れんぞく", "连续", "consecutive; in a row"],
+  ["更新", "こうしん", "刷新（纪录）；更新", "to break (a record); to renew"],
+  ["停滞", "ていたい", "停滞", "to stall; to stay in place"],
+  ["前線", "ぜんせん", "锋面（天气）", "weather front"],
+  ["日照時間", "にっしょうじかん", "日照时间", "hours of sunshine"],
+  ["平年", "へいねん", "常年；平年", "average year; normal year"],
+  ["収穫", "しゅうかく", "收获；收成", "harvest"],
+  ["肌寒い", "はだざむい", "微寒；有点冷", "chilly"],
+  ["秋晴れ", "あきばれ", "秋高气爽的晴天", "clear autumn weather"],
+  ["おでかけ日和", "おでかけびより", "适合出门的好天气", "perfect weather for going out"],
+  ["見込み", "みこみ", "预计；预期", "outlook; expectation"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>中心部<rt>ちゅうしんぶ</rt></ruby>では、9<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から30<ruby>日<rt>にち</rt></ruby>まで、<ruby>全<rt>すべ</rt></ruby>ての<ruby>日<rt>ひ</rt></ruby>で<ruby>雨<rt>あめ</rt></ruby>などの<ruby>降水<rt>こうすい</rt></ruby>が<ruby>観測<rt>かんそく</rt></ruby>されました。",
+   "zh": "在东京市中心，从9月1日到30日，每一天都观测到了降水。",
+   "en": "In central Tokyo, rain or other precipitation was observed on every day from September 1 to 30.",
+   "t": [22.34, 34.02]
+  },
+  {
+   "ja": "1か<ruby>月間<rt>げつかん</rt></ruby>、<ruby>毎日<rt>まいにち</rt></ruby><ruby>降水<rt>こうすい</rt></ruby>があったのは、1876<ruby>年<rt>ねん</rt></ruby>に<ruby>統計<rt>とうけい</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めてから、<ruby>初<rt>はじ</rt></ruby>めてのことです。",
+   "zh": "一个月里每天都有降水，这是自1876年开始统计以来的第一次。",
+   "en": "This is the first time since statistics began in 1876 that there has been precipitation every day for a whole month.",
+   "t": [34.72, 47.11]
+  },
+  {
+   "ja": "<ruby>降水<rt>こうすい</rt></ruby>というのは、<ruby>雨<rt>あめ</rt></ruby>や<ruby>雪<rt>ゆき</rt></ruby>など、<ruby>空<rt>あ</rt></ruby>から<ruby>降<rt>ふ</rt></ruby>ってくる<ruby>水<rt>みず</rt></ruby>のことです。",
+   "zh": "降水是指雨、雪等从天空中降下来的水。",
+   "en": "Precipitation means water that falls from the sky, such as rain and snow.",
+   "t": [47.81, 55.85]
+  },
+  {
+   "ja": "さらに、<ruby>東京都<rt>とうきょうと</rt></ruby><ruby>心<rt>こころ</rt></ruby>では、8<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>から<ruby>数<rt>かぞ</rt></ruby>えて、35<ruby>日連<rt>にちれん</rt></ruby><ruby>続<rt>ぞく</rt></ruby>で<ruby>降水<rt>こうすい</rt></ruby>を<ruby>観測<rt>かんそく</rt></ruby>しました。",
+   "zh": "而且，东京市中心从8月27日算起，连续35天观测到降水。",
+   "en": "In addition, central Tokyo recorded precipitation for 35 days in a row, counting from August 27.",
+   "t": [56.55, 68.76]
+  },
+  {
+   "ja": "これまでの<ruby>最長<rt>さいちょう</rt></ruby><ruby>記録<rt>きろく</rt></ruby>は、2019<ruby>年<rt>ねん</rt></ruby>の33<ruby>日間<rt>にちかん</rt></ruby>でしたが、<ruby>今年<rt>ことし</rt></ruby>はこの<ruby>記録<rt>きろく</rt></ruby>を<ruby>更新<rt>こうしん</rt></ruby>しました。",
+   "zh": "此前的最长纪录是2019年的33天，今年刷新了这一纪录。",
+   "en": "The previous longest record was 33 days in 2019, and this year that record was broken.",
+   "t": [69.46, 81.03]
+  },
+  {
+   "ja": "<ruby>記録的<rt>きろくてき</rt></ruby>な<ruby>長雨<rt>ながあめ</rt></ruby>の<ruby>主<rt>おも</rt></ruby>な<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>秋雨<rt>あきさめ</rt></ruby><ruby>前線<rt>ぜんせん</rt></ruby>が<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>停滞<rt>ていたい</rt></ruby>し<ruby>続<rt>つづ</rt></ruby>けたことです。",
+   "zh": "创纪录的连绵长雨，主要原因是秋雨锋面一直停留在本州附近。",
+   "en": "The main cause of the record long rains was that the autumn rain front stayed near Honshu.",
+   "t": [81.73, 92.1]
+  },
+  {
+   "ja": "また、<ruby>台風<rt>たいふう</rt></ruby>24<ruby>号<rt>ごう</rt></ruby>、25<ruby>号<rt>ごう</rt></ruby>、26<ruby>号<rt>ごう</rt></ruby>が、<ruby>次々<rt>つぎつぎ</rt></ruby>と<ruby>日本<rt>にほん</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づいたことも<ruby>影響<rt>えいきょう</rt></ruby>しました。",
+   "zh": "另外，台风24号、25号、26号接连靠近日本，也产生了影响。",
+   "en": "Typhoons No. 24, 25 and 26 approaching Japan one after another also had an effect.",
+   "t": [92.8, 105.02]
+  },
+  {
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いたため、9<ruby>月<rt>がつ</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>日照<rt>にっしょう</rt></ruby><ruby>時間<rt>じかん</rt></ruby>は、<ruby>平年<rt>へいねん</rt></ruby>の40%ほどしかありませんでした。",
+   "zh": "因为雨天不断，9月东京的日照时间只有常年的40%左右。",
+   "en": "Because the rainy days continued, Tokyo's hours of sunshine in September were only about 40% of the normal amount.",
+   "t": [105.72, 116.92]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>の<ruby>日照<rt>にっしょう</rt></ruby><ruby>時間<rt>じかん</rt></ruby>としては、1988<ruby>年<rt>ねん</rt></ruby>に<ruby>次<rt>つ</rt></ruby>いで、2<ruby>番目<rt>ばんめ</rt></ruby>に<ruby>少<rt>すく</rt></ruby>なくなる<ruby>見通<rt>みとお</rt></ruby>しです。",
+   "zh": "预计这将是9月日照时间仅次于1988年的第2少的一年。",
+   "en": "It is expected to be the second-lowest amount of sunshine for September, after 1988.",
+   "t": [117.62, 128.52]
+  },
+  {
+   "ja": "<ruby>日光<rt>にっこう</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないため、<ruby>野菜<rt>やさい</rt></ruby>の<ruby>生育<rt>せいいく</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなり、<ruby>収穫<rt>しゅうかく</rt></ruby>への<ruby>影響<rt>えいきょう</rt></ruby>も<ruby>心配<rt>しんぱい</rt></ruby>されています。",
+   "zh": "由于日照不足，蔬菜生长不良，人们也担心会影响收成。",
+   "en": "Because of the lack of sunlight, vegetables are growing poorly, and there are concerns about the effect on harvests.",
+   "t": [129.22, 139.37]
+  },
+  {
+   "ja": "30<ruby>日<rt>にち</rt></ruby>の<ruby>東京<rt>とうきょう</rt></ruby>は、<ruby>冷<rt>つめ</rt></ruby>たい<ruby>北風<rt>きたかぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いて、<ruby>気温<rt>きおん</rt></ruby>は20<ruby>度<rt>ど</rt></ruby>くらいまでしか<ruby>上<rt>あ</rt></ruby>がりませんでした。",
+   "zh": "30日的东京吹着冷冷的北风，气温最高只升到20度左右。",
+   "en": "On the 30th, a cold north wind blew in Tokyo, and the temperature rose only to about 20 degrees.",
+   "t": [140.07, 150.44]
+  },
+  {
+   "ja": "<ruby>昼間<rt>ひるま</rt></ruby>でも<ruby>長袖<rt>ながそで</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>なほどの<ruby>肌寒<rt>はださむ</rt></ruby>さで、10<ruby>月<rt>がつ</rt></ruby>を<ruby>前<rt>まえ</rt></ruby>に、<ruby>秋<rt>あき</rt></ruby>が<ruby>一気<rt>いっき</rt></ruby>に<ruby>深<rt>ふか</rt></ruby>まりました。",
+   "zh": "即使在白天也冷得需要穿长袖，10月来临之前，秋意一下子变浓了。",
+   "en": "It was so chilly that long sleeves were needed even in the daytime, and ahead of October, autumn suddenly deepened.",
+   "t": [151.14, 161.46]
+  },
+  {
+   "ja": "<ruby>天気予報<rt>てんきよほう</rt></ruby>によると、10<ruby>月<rt>がつ</rt></ruby><ruby>3日<rt>みっか</rt></ruby>ごろには<ruby>秋晴<rt>あきば</rt></ruby>れが<ruby>戻<rt>もど</rt></ruby>り、<ruby>気温<rt>きおん</rt></ruby>も23<ruby>度<rt>ど</rt></ruby>くらいまで<ruby>上<rt>あ</rt></ruby>がる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "据天气预报，10月3日前后将恢复秋高气爽的晴天，气温也有望升到23度左右。",
+   "en": "According to the weather forecast, clear autumn weather will return around October 3, and temperatures are expected to rise to about 23 degrees.",
+   "t": [162.16, 173.44]
+  },
+  {
+   "ja": "<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>久<rt>ひさ</rt></ruby>しぶりのおでかけ<ruby>日和<rt>ひより</rt></ruby>になりそうですが、<ruby>来週<rt>らいしゅう</rt></ruby>は、また<ruby>雨<rt>あめ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなりそうです。",
+   "zh": "周末似乎会是久违的适合外出的好天气，但下周雨天可能又会增多。",
+   "en": "The weekend looks like good weather for going out for the first time in a while, but next week there will likely be many rainy days again.",
+   "t": [174.14, 184.82]
+  }
+ ]
+}

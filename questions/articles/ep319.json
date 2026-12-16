@@ -1,0 +1,77 @@
+{
+ "id": "ep319",
+ "lv": "N5-N4",
+ "date": "2026-12-02",
+ "title": "12月なのに季節外れの暖かさ、九州で25度",
+ "zh": "12月首日日本多地反常温暖，九州达25度",
+ "en": "Unseasonable warmth on December 1, 25 degrees in Kyushu",
+ "words": [
+  ["季節外れ", "きせつはずれ", "不合时令；反常", "out of season; unseasonable"],
+  ["気温", "きおん", "气温", "air temperature"],
+  ["夏日", "なつび", "夏日（气温25度以上的日子）", "summer day (25°C or higher)"],
+  ["下がる", "さがる", "下降", "to go down; to drop"],
+  ["続く", "つづく", "持续；继续", "to continue; to go on"]
+ ],
+ "s": [
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>、<ruby>東北<rt>とうほく</rt></ruby>から<ruby>九州<rt>きゅうしゅう</rt></ruby>までの<ruby>広<rt>ひろ</rt></ruby>い<ruby>範囲<rt>はんい</rt></ruby>で、<ruby>季節<rt>きせつ</rt></ruby><ruby>外<rt>はず</rt></ruby>れの<ruby>暖<rt>あたた</rt></ruby>かさになりました。",
+   "zh": "12月1日，从东北到九州的大范围地区出现了反常的温暖天气。",
+   "en": "On December 1, a wide area from Tohoku to Kyushu had unseasonably warm weather.",
+   "t": [17.89, 28.52]
+  },
+  {
+   "ja": "<ruby>南<rt>みなみ</rt></ruby>から、<ruby>暖<rt>あたた</rt></ruby>かい<ruby>空気<rt>くうき</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ったためです。",
+   "zh": "这是因为暖空气从南方进入了。",
+   "en": "This is because warm air came in from the south.",
+   "t": [29.22, 34.7]
+  },
+  {
+   "ja": "<ruby>宮崎県<rt>みやざきけん</rt></ruby>の<ruby>西都<rt>さいと</rt></ruby><ruby>市<rt>し</rt></ruby>では、<ruby>気温<rt>きおん</rt></ruby>が25.1<ruby>度<rt>ど</rt></ruby>まで<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "宫崎县西都市的气温升到了25.1度。",
+   "en": "In Saito City, Miyazaki Prefecture, the temperature rose to 25.1 degrees.",
+   "t": [35.4, 43.24]
+  },
+  {
+   "ja": "<ruby>気温<rt>きおん</rt></ruby>が25<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>を、「<ruby>夏日<rt>なつび</rt></ruby>」といいます。",
+   "zh": "气温在25度以上的日子叫做“夏日”。",
+   "en": "A day when the temperature is 25 degrees or higher is called a \"summer day.\"",
+   "t": [43.94, 49.92]
+  },
+  {
+   "ja": "<ruby>西都<rt>さいと</rt></ruby><ruby>市<rt>し</rt></ruby>で12<ruby>月<rt>がつ</rt></ruby>に<ruby>夏日<rt>なつび</rt></ruby>になったのは、<ruby>記録<rt>きろく</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まってから<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "西都市在12月出现“夏日”，这是有记录以来的第一次。",
+   "en": "It is the first time since records began that Saito City has had a summer day in December.",
+   "t": [50.62, 59.14]
+  },
+  {
+   "ja": "<ruby>香川県<rt>かがわけん</rt></ruby>の<ruby>高松市<rt>たかまつし</rt></ruby>は21.9<ruby>度<rt>ど</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby>としては<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>気温<rt>きおん</rt></ruby>でした。",
+   "zh": "香川县高松市为21.9度，是12月有史以来的最高气温。",
+   "en": "Takamatsu City in Kagawa Prefecture reached 21.9 degrees, its highest temperature ever for December.",
+   "t": [59.84, 70.57]
+  },
+  {
+   "ja": "<ruby>広島<rt>ひろしま</rt></ruby><ruby>県<rt>けん</rt></ruby>でも、13か<ruby>所<rt>しょ</rt></ruby>で、12<ruby>月<rt>がつ</rt></ruby>としては<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>気温<rt>きおん</rt></ruby>になりました。",
+   "zh": "广岛县也有13个地点出现了12月有史以来的最高气温。",
+   "en": "In Hiroshima Prefecture too, 13 places had their highest temperatures ever for December.",
+   "t": [71.27, 81.59]
+  },
+  {
+   "ja": "<ruby>高松<rt>たかまつ</rt></ruby>の<ruby>町<rt>まち</rt></ruby>では、「<ruby>暑<rt>あつ</rt></ruby>すぎるくらい」と<ruby>話<rt>はな</rt></ruby>す<ruby>人<rt>ひと</rt></ruby>もいました。",
+   "zh": "在高松街头，也有人说“简直太热了”。",
+   "en": "On the streets of Takamatsu, some people said it was \"almost too hot.\"",
+   "t": [82.29, 89.27]
+  },
+  {
+   "ja": "<ruby>2日<rt>ふつか</rt></ruby>は、<ruby>東日本<rt>ひがしにほん</rt></ruby>や<ruby>北日本<rt>きたにほん</rt></ruby>で<ruby>気温<rt>きおん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がって、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>は16<ruby>度<rt>ど</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>です。",
+   "zh": "2日，东日本和北日本气温将下降，预计东京市中心为16度。",
+   "en": "On the 2nd, temperatures will drop in eastern and northern Japan, and central Tokyo is expected to reach 16 degrees.",
+   "t": [89.97, 100.46]
+  },
+  {
+   "ja": "<ruby>西日本<rt>にしにほん</rt></ruby>では、<ruby>2日<rt>ふつか</rt></ruby>も20<ruby>度<rt>ど</rt></ruby>ぐらいの<ruby>暖<rt>あたた</rt></ruby>かい<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く<ruby>予想<rt>よそう</rt></ruby>です。",
+   "zh": "预计西日本2日也将持续20度左右的温暖天气。",
+   "en": "In western Japan, warm days of around 20 degrees are expected to continue on the 2nd as well.",
+   "t": [101.16, 109.15]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "ep180",
+ "lv": "N4-N3",
+ "date": "2026-09-23",
+ "title": "台風25号が関東南部などに記録的な大雨",
+ "zh": "第25号台风给关东南部等地带来创纪录暴雨",
+ "en": "Typhoon No. 25 brings record rain to southern Kanto",
+ "words": [
+  ["記録的", "きろくてき", "创纪录的", "record-breaking"],
+  ["氾濫", "はんらん", "泛滥", "flooding; overflowing (of a river)"],
+  ["行方不明", "ゆくえふめい", "下落不明", "missing (person)"],
+  ["土砂崩れ", "どしゃくずれ", "山体滑坡", "landslide"],
+  ["相次ぐ", "あいつぐ", "接连发生", "to happen one after another"],
+  ["崩落", "ほうらく", "坍塌", "collapse (of a road or cliff)"],
+  ["復旧", "ふっきゅう", "修复；恢复", "restoration; repair work"],
+  ["停電", "ていでん", "停电", "power outage"],
+  ["欠航", "けっこう", "航班停飞", "flight cancellation"],
+  ["見合わせる", "みあわせる", "暂停；暂缓", "to suspend; to hold off"],
+  ["地盤", "じばん", "地基；地面", "the ground; foundation"],
+  ["呼びかける", "よびかける", "呼吁", "to call on; to urge"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>25<ruby>号<rt>ごう</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>伊豆<rt>いず</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>や<ruby>関東<rt>かんとう</rt></ruby><ruby>南部<rt>なんぶ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>記録的<rt>きろくてき</rt></ruby>な<ruby>大雨<rt>おおあめ</rt></ruby>となりました。",
+   "zh": "受台风25号影响，以伊豆群岛和关东南部为中心，下了创纪录的大雨。",
+   "en": "Because of Typhoon No. 25, record heavy rain fell, mainly in the Izu Islands and southern Kanto.",
+   "t": [22.19, 32.78]
+  },
+  {
+   "ja": "<ruby>連休中<rt>れんきゅうちゅう</rt></ruby>の21<ruby>日<rt>にち</rt></ruby>から22<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>各地<rt>かくち</rt></ruby>で<ruby>土砂<rt>どしゃ</rt></ruby><ruby>災害<rt>さいがい</rt></ruby>や<ruby>川<rt>かわ</rt></ruby>の<ruby>氾濫<rt>はんらん</rt></ruby>が<ruby>相次<rt>あいつ</rt></ruby>ぎました。",
+   "zh": "连休期间从21日到22日，各地接连发生泥石流灾害和河流泛滥。",
+   "en": "From the 21st to the 22nd, during the holiday weekend, there was a series of landslides and river floods in various places.",
+   "t": [33.48, 44.4]
+  },
+  {
+   "ja": "これまでに<ruby>千葉県<rt>ちばけん</rt></ruby>と<ruby>神奈川県<rt>かながわけん</rt></ruby>で、あわせて7<ruby>人<rt>にん</rt></ruby>が<ruby>死亡<rt>しぼう</rt></ruby>し、5<ruby>人<rt>にん</rt></ruby>が<ruby>行方不明<rt>ゆくえふめい</rt></ruby>になっています。",
+   "zh": "到目前为止，千叶县和神奈川县共有7人死亡，5人下落不明。",
+   "en": "So far, a total of 7 people have died and 5 are missing in Chiba and Kanagawa Prefectures.",
+   "t": [45.1, 55.68]
+  },
+  {
+   "ja": "<ruby>神奈川県<rt>かながわけん</rt></ruby>では<ruby>土砂崩<rt>どしゃくず</rt></ruby>れが<ruby>相次<rt>あいつ</rt></ruby>ぎ、60<ruby>代<rt>だい</rt></ruby>の<ruby>女性<rt>じょせい</rt></ruby>が<ruby>土砂<rt>どしゃ</rt></ruby>に<ruby>巻<rt>ま</rt></ruby>き<ruby>込<rt>こ</rt></ruby>まれて<ruby>亡<rt>な</rt></ruby>くなりました。",
+   "zh": "神奈川县接连发生山体滑坡，一名60多岁的女性被卷入泥土中身亡。",
+   "en": "In Kanagawa Prefecture there were a series of landslides, and a woman in her 60s died after being caught in one.",
+   "t": [56.38, 66.08]
+  },
+  {
+   "ja": "<ruby>大雨<rt>おおあめ</rt></ruby>で<ruby>道路<rt>どうろ</rt></ruby>が<ruby>崩落<rt>ほうらく</rt></ruby>した<ruby>場所<rt>ばしょ</rt></ruby>もあり、<ruby>復旧<rt>ふっきゅう</rt></ruby>の<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "有些地方的道路因大雨而塌陷，修复工作仍在进行。",
+   "en": "In some places, roads collapsed in the heavy rain, and repair work is continuing.",
+   "t": [66.78, 74.65]
+  },
+  {
+   "ja": "また、<ruby>神奈川県<rt>かながわけん</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、およそ4<ruby>万<rt>まん</rt></ruby>5000<ruby>戸<rt>こ</rt></ruby>で<ruby>停電<rt>ていでん</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>しました。",
+   "zh": "另外，以神奈川县为中心，约4万5000户发生了停电。",
+   "en": "Power outages also occurred in about 45,000 households, mainly in Kanagawa Prefecture.",
+   "t": [75.35, 84.47]
+  },
+  {
+   "ja": "<ruby>交通<rt>こうつう</rt></ruby>にも<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "交通也受到了很大影响。",
+   "en": "There was also a major impact on transportation.",
+   "t": [85.17, 89.68]
+  },
+  {
+   "ja": "<ruby>日本航空<rt>にほんこうくう</rt></ruby>は135<ruby>便<rt>びん</rt></ruby>、<ruby>全日空<rt>ぜんにっくう</rt></ruby>は140<ruby>便<rt>びん</rt></ruby>を<ruby>欠航<rt>けっこう</rt></ruby>し、<ruby>多<rt>おお</rt></ruby>くの<ruby>旅行者<rt>りょこうしゃ</rt></ruby>に<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "日本航空取消了135个航班，全日空取消了140个航班，许多旅客受到影响。",
+   "en": "Japan Airlines canceled 135 flights and All Nippon Airways canceled 140, affecting many travelers.",
+   "t": [90.38, 103.03]
+  },
+  {
+   "ja": "<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>も、<ruby>東京<rt>とうきょう</rt></ruby>と<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>で<ruby>一時<rt>いちじ</rt></ruby><ruby>運転<rt>うんてん</rt></ruby>を<ruby>見合<rt>みあ</rt></ruby>わせました。",
+   "zh": "东海道新干线在东京与大阪之间也一度暂停运行。",
+   "en": "The Tokaido Shinkansen also temporarily suspended service between Tokyo and Osaka.",
+   "t": [103.73, 112.7]
+  },
+  {
+   "ja": "<ruby>千葉市<rt>ちばし</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれていたゲームの<ruby>祭典<rt>さいてん</rt></ruby>「<ruby>東京<rt>とうきょう</rt></ruby>ゲームショウ」は、<ruby>最終日<rt>さいしゅうび</rt></ruby>の21<ruby>日<rt>にち</rt></ruby>、<ruby>予定<rt>よてい</rt></ruby>より<ruby>早<rt>はや</rt></ruby>く<ruby>終了<rt>しゅうりょう</rt></ruby>しました。",
+   "zh": "在千叶市举办的游戏盛会“东京电玩展”，在最后一天21日比原定时间提前结束。",
+   "en": "The Tokyo Game Show, a video game festival being held in Chiba City, ended earlier than planned on its final day, the 21st.",
+   "t": [113.4, 126.39]
+  },
+  {
+   "ja": "<ruby>千葉県<rt>ちばけん</rt></ruby>では、<ruby>野外<rt>やがい</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby>フェスティバルや<ruby>野球<rt>やきゅう</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>も<ruby>中止<rt>ちゅうし</rt></ruby>になりました。",
+   "zh": "在千叶县，户外音乐节和棒球比赛也被取消了。",
+   "en": "In Chiba Prefecture, an outdoor music festival and baseball games were also canceled.",
+   "t": [127.09, 135.61]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>はその<ruby>後<rt>ご</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>東<rt>ひがし</rt></ruby>の<ruby>海上<rt>かいじょう</rt></ruby>へ<ruby>進<rt>すす</rt></ruby>み、22<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>温帯<rt>おんたい</rt></ruby><ruby>低気圧<rt>ていきあつ</rt></ruby>に<ruby>変<rt>か</rt></ruby>わりました。",
+   "zh": "台风之后向日本以东的海上移动，于22日晚上转变为温带气旋。",
+   "en": "The typhoon then moved over the sea east of Japan and became an extratropical low on the night of the 22nd.",
+   "t": [136.31, 147.49]
+  },
+  {
+   "ja": "しかし、<ruby>雨<rt>あめ</rt></ruby>で<ruby>地盤<rt>じばん</rt></ruby>が<ruby>緩<rt>ゆる</rt></ruby>んでいる<ruby>地域<rt>ちいき</rt></ruby>では、<ruby>引<rt>ひ</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>き<ruby>土砂<rt>どしゃ</rt></ruby><ruby>災害<rt>さいがい</rt></ruby>の<ruby>危険<rt>きけん</rt></ruby>があります。",
+   "zh": "但是，在因降雨导致地基松动的地区，仍然存在发生泥石流灾害的危险。",
+   "en": "However, in areas where the ground has been loosened by the rain, there is still a danger of landslides.",
+   "t": [148.19, 157.62]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>崖<rt>がけ</rt></ruby>や<ruby>川<rt>かわ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くには<ruby>近<rt>ちか</rt></ruby>づかないよう、<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象厅呼吁人们不要靠近悬崖和河流。",
+   "en": "The Japan Meteorological Agency is urging people not to go near cliffs or rivers.",
+   "t": [158.32, 167.49]
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "id": "nh003",
+ "lv": "N3-N2",
+ "date": "2026-11-08",
+ "title": "台風32号が発生、32年ぶり　今年は毎月台風が生まれる",
+ "zh": "第32号台风生成，时隔32年 今年每月都有台风",
+ "en": "Typhoon No. 32 forms, the first in 32 years",
+ "words": [
+  ["発生", "はっせい", "发生，生成", "occurrence, to form"],
+  ["平年", "へいねん", "常年，往年平均", "an average year"],
+  ["統計", "とうけい", "统计", "statistics"],
+  ["勢力", "せいりょく", "势力，强度", "strength (of a storm)"],
+  ["発達", "はったつ", "发展，增强", "development, to develop"],
+  ["暴風域", "ぼうふういき", "暴风圈", "storm zone (winds of 25 m/s or more)"],
+  ["確率", "かくりつ", "概率", "probability, chance"],
+  ["暦", "こよみ", "历法，日历", "calendar"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "1年に32個の台風が発生するのは、何年ぶりですか。",
+   "1994年以来、32年ぶりです。"
+  ],
+  [
+   "台風は、平年、1年に何個くらい発生しますか。",
+   "およそ25個です。"
+  ],
+  [
+   "台風32号は、いつごろ小笠原諸島に近づくおそれがありますか。",
+   "10日から11日ごろです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>7日<rt>なのか</rt></ruby>、<ruby>太平洋<rt>たいへいよう</rt></ruby>のマリアナ<ruby>諸島<rt>しょとう</rt></ruby>で、<ruby>台風<rt>たいふう</rt></ruby>32<ruby>号<rt>ごう</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>しました。",
+   "zh": "7日，第32号台风在太平洋的马里亚纳群岛附近生成。",
+   "en": "On the 7th, Typhoon No. 32 formed near the Mariana Islands in the Pacific.",
+   "t": [16.62, 21.62]
+  },
+  {
+   "ja": "1<ruby>年<rt>ねん</rt></ruby>に32<ruby>個<rt>こ</rt></ruby>の<ruby>台風<rt>たいふう</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>するのは、1994<ruby>年<rt>ねん</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、32<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "一年中生成32个台风，是自1994年以来时隔32年。",
+   "en": "It is the first time in 32 years, since 1994, that 32 typhoons have formed in one year.",
+   "t": [22.52, 28.82]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>世紀<rt>せいき</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってからは、<ruby>初<rt>はじ</rt></ruby>めてのことです。",
+   "zh": "这是进入本世纪以来的第一次。",
+   "en": "It is the first time this century.",
+   "t": [29.62, 32.22]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>の<ruby>統計<rt>とうけい</rt></ruby>によりますと、<ruby>台風<rt>たいふう</rt></ruby>は<ruby>平年<rt>へいねん</rt></ruby>、1<ruby>年<rt>ねん</rt></ruby>におよそ25<ruby>個<rt>こ</rt></ruby><ruby>発生<rt>はっせい</rt></ruby>します。",
+   "zh": "据气象厅统计，台风在常年一年大约生成25个。",
+   "en": "According to Japan Meteorological Agency statistics, about 25 typhoons form in an average year.",
+   "t": [33.12, 39.12]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりの<ruby>時点<rt>じてん</rt></ruby>で、すでに<ruby>平年<rt>へいねん</rt></ruby>より9<ruby>個<rt>こ</rt></ruby><ruby>多<rt>おお</rt></ruby>くなっていました。",
+   "zh": "今年截至10月底，台风数已经比常年多了9个。",
+   "en": "By the end of October this year, there were already nine more than average.",
+   "t": [39.92, 45.22]
+  },
+  {
+   "ja": "また、<ruby>今年<rt>ことし</rt></ruby>は1<ruby>月<rt>がつ</rt></ruby>から11<ruby>月<rt>がつ</rt></ruby>まで、<ruby>毎月<rt>まいつき</rt></ruby><ruby>台風<rt>たいふう</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>しました。",
+   "zh": "另外，今年从1月到11月，每个月都有台风生成。",
+   "en": "Also, this year a typhoon formed every month from January to November.",
+   "t": [46.12, 51.52]
+  },
+  {
+   "ja": "1951<ruby>年<rt>ねん</rt></ruby>に<ruby>統計<rt>とうけい</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めてから、1965<ruby>年<rt>ねん</rt></ruby>と2015<ruby>年<rt>ねん</rt></ruby>に<ruby>続<rt>つづ</rt></ruby>いて、3<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "这是自1951年开始统计以来，继1965年和2015年之后的第3次。",
+   "en": "Since records began in 1951, this is only the third time, after 1965 and 2015.",
+   "t": [52.42, 60.22]
+  },
+  {
+   "ja": "1<ruby>年<rt>ねん</rt></ruby>で<ruby>台風<rt>たいふう</rt></ruby>が<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>かったのは1967<ruby>年<rt>ねん</rt></ruby>で、39<ruby>個<rt>こ</rt></ruby>でした。",
+   "zh": "一年中台风最多的是1967年，共39个。",
+   "en": "The year with the most typhoons was 1967, with 39.",
+   "t": [61.22, 66.92]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>32<ruby>号<rt>ごう</rt></ruby>は、<ruby>7日<rt>なのか</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>小笠原<rt>おがさわら</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>海<rt>うみ</rt></ruby>を、<ruby>時速<rt>じそく</rt></ruby>25キロで<ruby>西北西<rt>せいほくせい</rt></ruby>に<ruby>進<rt>すす</rt></ruby>んでいました。",
+   "zh": "7日夜，第32号台风正在小笠原群岛附近海域以每小时25公里的速度向西北偏西方向移动。",
+   "en": "On the night of the 7th, Typhoon No. 32 was moving west-northwest at 25 kilometers per hour in waters near the Ogasawara Islands.",
+   "t": [67.72, 75.72]
+  },
+  {
+   "ja": "<ruby>中心<rt>ちゅうしん</rt></ruby>の<ruby>気圧<rt>きあつ</rt></ruby>は1000ヘクトパスカル、<ruby>中心付近<rt>ちゅうしんふきん</rt></ruby>の<ruby>最大<rt>さいだい</rt></ruby><ruby>風速<rt>ふうそく</rt></ruby>は20メートル、<ruby>最大<rt>さいだい</rt></ruby><ruby>瞬間<rt>しゅんかん</rt></ruby><ruby>風速<rt>ふうそく</rt></ruby>は30メートルです。",
+   "zh": "中心气压为1000百帕，中心附近最大风速为每秒20米，最大瞬时风速为每秒30米。",
+   "en": "Its central pressure was 1,000 hectopascals, with maximum sustained winds of 20 meters per second near the center and gusts up to 30 meters per second.",
+   "t": [76.62, 85.12]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>は、これから<ruby>強<rt>つよ</rt></ruby>い<ruby>勢力<rt>せいりょく</rt></ruby>に<ruby>発達<rt>はったつ</rt></ruby>する<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "预计台风今后将发展为“强”级别。",
+   "en": "The typhoon is expected to develop into a strong typhoon.",
+   "t": [86.12, 89.42]
+  },
+  {
+   "ja": "<ruby>9日<rt>ここのか</rt></ruby>ごろに<ruby>東<rt>ひがし</rt></ruby>へ<ruby>向<rt>む</rt></ruby>きを<ruby>変<rt>か</rt></ruby>え、<ruby>10日<rt>とおか</rt></ruby>から<ruby>11日<rt>じゅういちにち</rt></ruby>ごろにかけて、<ruby>小笠原<rt>おがさわら</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づくおそれがあります。",
+   "zh": "台风预计在9日前后转向东方，10日至11日前后可能接近小笠原群岛。",
+   "en": "It is expected to turn east around the 9th and may approach the Ogasawara Islands around the 10th to 11th.",
+   "t": [90.22, 97.22]
+  },
+  {
+   "ja": "<ruby>小笠原<rt>おがさわら</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>が<ruby>5日<rt>いつか</rt></ruby><ruby>以内<rt>いない</rt></ruby>に<ruby>暴風<rt>ぼうふう</rt></ruby><ruby>域<rt>いき</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る<ruby>確率<rt>かくりつ</rt></ruby>は、91%と<ruby>予想<rt>よそう</rt></ruby>されています。",
+   "zh": "预计小笠原群岛在5天内进入暴风圈的概率为91%。",
+   "en": "The chance that the Ogasawara Islands will be within the storm's gale zone within five days is forecast at 91%.",
+   "t": [98.12, 104.42]
+  },
+  {
+   "ja": "<ruby>小笠原<rt>おがさわら</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>では、<ruby>荒<rt>あ</rt></ruby>れた<ruby>天気<rt>てんき</rt></ruby>になるおそれがあり、<ruby>今後<rt>こんご</rt></ruby>の<ruby>台風<rt>たいふう</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "小笠原群岛可能会出现恶劣天气，需要留意今后的台风信息。",
+   "en": "Rough weather is possible in the Ogasawara Islands, and people should watch for further typhoon information.",
+   "t": [105.22, 111.02]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>32<ruby>号<rt>ごう</rt></ruby>と<ruby>聞<rt>き</rt></ruby>いて、「そんなに<ruby>多<rt>おお</rt></ruby>いの」と<ruby>思<rt>おも</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>もいるかもしれません。",
+   "zh": "听到“第32号台风”，也许有人会想“有这么多吗”。",
+   "en": "Hearing \"Typhoon No. 32,\" some of you may have thought, \"That many?\"",
+   "t": [113.24, 117.74]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>は、その<ruby>年<rt>とし</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれた<ruby>順<rt>じゅん</rt></ruby>に<ruby>番号<rt>ばんごう</rt></ruby>がつきます。32<ruby>号<rt>ごう</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby>32<ruby>番目<rt>ばんめ</rt></ruby>の<ruby>台風<rt>たいふう</rt></ruby>ということです。",
+   "zh": "台风按当年生成的顺序编号。第32号就是今年第32个台风。",
+   "en": "Typhoons are numbered in the order they form each year. No. 32 means the 32nd typhoon this year.",
+   "t": [118.64, 126.14]
+  },
+  {
+   "ja": "<ruby>普通<rt>ふつう</rt></ruby>の<ruby>年<rt>とし</rt></ruby>は25<ruby>個<rt>こ</rt></ruby>くらいですから、<ruby>今年<rt>ことし</rt></ruby>はかなり<ruby>多<rt>おお</rt></ruby>いですね。",
+   "zh": "普通年份大约25个，所以今年相当多。",
+   "en": "An average year has about 25, so this year has a lot.",
+   "t": [127.14, 131.04]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりには、もう<ruby>平年<rt>へいねん</rt></ruby>より9<ruby>個<rt>こ</rt></ruby>も<ruby>多<rt>おお</rt></ruby>かったんです。",
+   "zh": "到10月底，就已经比常年多了9个。",
+   "en": "By the end of October, there were already nine more than average.",
+   "t": [131.84, 135.54]
+  },
+  {
+   "ja": "それに、<ruby>今年<rt>ことし</rt></ruby>は1<ruby>月<rt>がつ</rt></ruby>から11<ruby>月<rt>がつ</rt></ruby>まで、<ruby>毎月<rt>まいつき</rt></ruby><ruby>台風<rt>たいふう</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれました。これも、とても<ruby>珍<rt>めずら</rt></ruby>しいことです。",
+   "zh": "而且，今年从1月到11月每个月都有台风生成。这也非常罕见。",
+   "en": "And this year a typhoon formed every month from January to November. That is very rare, too.",
+   "t": [136.54, 143.84]
+  },
+  {
+   "ja": "ちなみに、<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>かったのは1967<ruby>年<rt>ねん</rt></ruby>の39<ruby>個<rt>こ</rt></ruby>です。<ruby>上<rt>うえ</rt></ruby>には<ruby>上<rt>うえ</rt></ruby>がありますね。",
+   "zh": "顺便一提，最多的是1967年，有39个。真是人外有人、天外有天啊。",
+   "en": "By the way, the record is 39, in 1967. There's always a bigger number.",
+   "t": [144.94, 151.64]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>というと、<ruby>夏<rt>なつ</rt></ruby>や<ruby>秋<rt>あき</rt></ruby>のものというイメージがあるかもしれません。",
+   "zh": "说到台风，大家可能会觉得是夏天或秋天的事。",
+   "en": "You may think of typhoons as a summer or autumn thing.",
+   "t": [152.74, 156.34]
+  },
+  {
+   "ja": "でも、<ruby>7日<rt>なのか</rt></ruby>は「<ruby>立冬<rt>りっとう</rt></ruby>」。<ruby>暦<rt>こよみ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>では、<ruby>冬<rt>ふゆ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まる<ruby>日<rt>ひ</rt></ruby>でした。その<ruby>日<rt>ひ</rt></ruby>に、<ruby>台風<rt>たいふう</rt></ruby>が<ruby>生<rt>う</rt></ruby>まれたわけです。",
+   "zh": "但是，7日是“立冬”，按历法是冬天开始的日子。台风就是在这一天生成的。",
+   "en": "But the 7th was the first day of winter on the old calendar. A typhoon formed on that very day.",
+   "t": [157.14, 164.04]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>、<ruby>特<rt>とく</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけたいのは、<ruby>小笠原<rt>おがさわら</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>です。",
+   "zh": "这次特别需要注意的是小笠原群岛。",
+   "en": "This time, the Ogasawara Islands need to be especially careful.",
+   "t": [164.94, 167.74]
+  },
+  {
+   "ja": "この<ruby>台風<rt>たいふう</rt></ruby>には、「チャンパカ」という<ruby>名前<rt>なまえ</rt></ruby>もついています。",
+   "zh": "这个台风还有一个名字，叫“占芭卡”。",
+   "en": "This typhoon also has a name: Champaka.",
+   "t": [168.74, 171.84]
+  },
+  {
+   "ja": "<ruby>小笠原<rt>おがさわら</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>南<rt>みなみ</rt></ruby>へ<ruby>遠<rt>とお</rt></ruby>く<ruby>離<rt>はな</rt></ruby>れた、<ruby>東京都<rt>とうきょうと</rt></ruby>の<ruby>島々<rt>しまじま</rt></ruby>です。",
+   "zh": "小笠原群岛是远离东京、位于南方的东京都所属岛屿。",
+   "en": "The Ogasawara Islands are islands of Tokyo, far to the south of the city.",
+   "t": [172.94, 177.94]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>は、<ruby>強<rt>つよ</rt></ruby>い<ruby>勢力<rt>せいりょく</rt></ruby>になって、<ruby>10日<rt>とおか</rt></ruby>から<ruby>11日<rt>じゅういちにち</rt></ruby>ごろに<ruby>近<rt>ちか</rt></ruby>づくおそれがあります。",
+   "zh": "台风可能会增强为“强”级别，在10日至11日前后接近。",
+   "en": "The typhoon may grow strong and approach around the 10th to 11th.",
+   "t": [179.04, 184.44]
+  },
+  {
+   "ja": "<ruby>暴風<rt>ぼうふう</rt></ruby><ruby>域<rt>いき</rt></ruby>に<ruby>入<rt>はい</rt></ruby>る<ruby>確率<rt>かくりつ</rt></ruby>は、91%。かなり<ruby>高<rt>たか</rt></ruby>い<ruby>数字<rt>すうじ</rt></ruby>ですね。",
+   "zh": "进入暴风圈的概率是91%，这个数字相当高。",
+   "en": "The chance of being in the gale zone is 91%. That is quite high.",
+   "t": [185.24, 190.04]
+  },
+  {
+   "ja": "<ruby>小笠原<rt>おがさわら</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいる<ruby>人<rt>ひと</rt></ruby>や、<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>がある<ruby>人<rt>ひと</rt></ruby>は、<ruby>早<rt>はや</rt></ruby>めに<ruby>準備<rt>じゅんび</rt></ruby>をしておくと<ruby>安心<rt>あんしん</rt></ruby>です。",
+   "zh": "住在小笠原群岛或打算去旅行的人，提早做好准备会更安心。",
+   "en": "If you live in the Ogasawara Islands or plan to travel there, preparing early will give you peace of mind.",
+   "t": [190.94, 196.44]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、この<ruby>台風<rt>たいふう</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>で、<ruby>東<rt>ひがし</rt></ruby>へ<ruby>向<rt>む</rt></ruby>きを<ruby>変<rt>か</rt></ruby>える<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "另一方面，预计这个台风会在日本南方海上转向东方。",
+   "en": "On the other hand, this typhoon is expected to turn east over the sea south of Japan.",
+   "t": [197.34, 202.34]
+  },
+  {
+   "ja": "ただ、<ruby>台風<rt>たいふう</rt></ruby>の<ruby>進<rt>すす</rt></ruby>み<ruby>方<rt>かた</rt></ruby>は<ruby>変<rt>か</rt></ruby>わることもあります。<ruby>天気予報<rt>てんきよほう</rt></ruby>を、こまめに<ruby>確<rt>たし</rt></ruby>かめておきたいですね。",
+   "zh": "不过，台风的路径也可能改变。最好勤看天气预报。",
+   "en": "But a typhoon's path can change. It's a good idea to check the forecast often.",
+   "t": [203.04, 208.74]
+  }
+ ]
+}

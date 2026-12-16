@@ -1,0 +1,120 @@
+{
+ "id": "ep119",
+ "lv": "N4-N3",
+ "date": "2026-08-14",
+ "title": "スーパーのコメの平均価格、7週間ぶりに値上がり",
+ "zh": "超市大米均价7周来首次上涨",
+ "en": "Average supermarket rice price rises for first time in 7 weeks",
+ "words": [
+  ["農林水産省", "のうりんすいさんしょう", "农林水产省", "Ministry of Agriculture, Forestry and Fisheries"],
+  ["平均", "へいきん", "平均", "average"],
+  ["価格", "かかく", "价格", "price"],
+  ["値上がり", "ねあがり", "涨价", "price increase"],
+  ["発表", "はっぴょう", "发表；公布", "announcement"],
+  ["連続", "れんぞく", "连续", "consecutive; in a row"],
+  ["超える", "こえる", "超过", "to exceed; to go over"],
+  ["倉庫", "そうこ", "仓库", "warehouse"],
+  ["保管", "ほかん", "保管", "storage; safekeeping"],
+  ["備蓄米", "びちくまい", "储备米", "reserve rice"],
+  ["市場", "しじょう", "市场", "market"],
+  ["扱う", "あつかう", "经营；处理", "to handle; to deal in"],
+  ["在庫", "ざいこ", "库存", "stock; inventory"],
+  ["民間", "みんかん", "民间；私营", "private sector"],
+  ["下落", "げらく", "下跌", "fall; decline (in price)"],
+  ["傾向", "けいこう", "倾向；趋势", "trend; tendency"],
+  ["輸入", "ゆにゅう", "进口", "import"],
+  ["混ぜる", "まぜる", "混合", "to mix"],
+  ["新米", "しんまい", "新米", "new rice; this year's rice"],
+  ["専門家", "せんもんか", "专家", "expert"],
+  ["予想", "よそう", "预测", "prediction; forecast"],
+  ["消費者", "しょうひしゃ", "消费者", "consumer"],
+  ["農家", "のうか", "农户", "farmer; farm household"],
+  ["農業", "のうぎょう", "农业", "agriculture; farming"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>農林水産省<rt>のうりんすいさんしょう</rt></ruby>は、<ruby>全国<rt>ぜんこく</rt></ruby>のスーパーで<ruby>売<rt>う</rt></ruby>られているコメの<ruby>平均<rt>へいきん</rt></ruby><ruby>価格<rt>かかく</rt></ruby>が、7<ruby>週間<rt>しゅうかん</rt></ruby>ぶりに<ruby>値上<rt>ねあ</rt></ruby>がりしたと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "农林水产省宣布，全国超市销售的大米平均价格7周以来首次上涨。",
+   "en": "The Ministry of Agriculture, Forestry and Fisheries announced that the average price of rice sold at supermarkets nationwide has risen for the first time in seven weeks.",
+   "t": [25.02, 38.06]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>までの1<ruby>週間<rt>しゅうかん</rt></ruby>に、<ruby>全国<rt>ぜんこく</rt></ruby>のおよそ1000のスーパーで<ruby>売<rt>う</rt></ruby>られたコメの<ruby>平均<rt>へいきん</rt></ruby><ruby>価格<rt>かかく</rt></ruby>は、5キロあたり3220<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "截至8月9日的一周内，全国约1000家超市销售的大米平均价格为每5公斤3220日元。",
+   "en": "In the week up to August 9, the average price of rice sold at about 1,000 supermarkets nationwide was 3,220 yen per 5 kilograms.",
+   "t": [38.76, 53.06]
+  },
+  {
+   "ja": "これは、<ruby>前<rt>まえ</rt></ruby>の<ruby>週<rt>しゅう</rt></ruby>より22<ruby>円<rt>えん</rt></ruby><ruby>高<rt>たか</rt></ruby>く、<ruby>値上<rt>ねあ</rt></ruby>がりは7<ruby>週間<rt>しゅうかん</rt></ruby>ぶりです。",
+   "zh": "这比前一周高22日元，是7周以来的首次涨价。",
+   "en": "This is 22 yen higher than the previous week, the first increase in seven weeks.",
+   "t": [53.76, 62.04]
+  },
+  {
+   "ja": "コメの<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>先週<rt>せんしゅう</rt></ruby>まで6<ruby>週<rt>しゅう</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で<ruby>下<rt>さ</rt></ruby>がり<ruby>続<rt>つづ</rt></ruby>けていました。",
+   "zh": "大米价格到上周为止已连续6周下跌。",
+   "en": "Until last week, the price of rice had kept falling for six weeks in a row.",
+   "t": [62.74, 70.25]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>ではコメの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がり、5キロで4000<ruby>円<rt>えん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>える<ruby>時期<rt>じき</rt></ruby>もありました。",
+   "zh": "去年日本大米价格大幅上涨，一度超过每5公斤4000日元。",
+   "en": "Last year, the price of rice in Japan rose sharply, and there was a period when it exceeded 4,000 yen for 5 kilograms.",
+   "t": [70.95, 80.86]
+  },
+  {
+   "ja": "その<ruby>後<rt>ご</rt></ruby>、<ruby>政府<rt>せいふ</rt></ruby>が<ruby>倉庫<rt>そうこ</rt></ruby>に<ruby>保管<rt>ほかん</rt></ruby>していた「<ruby>備蓄<rt>びちく</rt></ruby><ruby>米<rt>まい</rt></ruby>」を<ruby>市場<rt>しじょう</rt></ruby>に<ruby>出<rt>だ</rt></ruby>したことなどもあり、<ruby>値段<rt>ねだん</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いてきました。",
+   "zh": "此后，由于政府将存放在仓库里的“储备米”投放市场等原因，价格逐渐趋于平稳。",
+   "en": "After that, partly because the government released \"stockpiled rice\" that it had kept in warehouses onto the market, prices gradually settled down.",
+   "t": [81.56, 94.21]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>は、コメを<ruby>扱<rt>あつか</rt></ruby>う<ruby>会社<rt>かいしゃ</rt></ruby>などの<ruby>在庫<rt>ざいこ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がりやすい<ruby>状態<rt>じょうたい</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "现在，经营大米的公司等库存较多，价格持续处于容易下跌的状态。",
+   "en": "Now, companies that handle rice and others have large inventories, and conditions in which prices tend to fall are continuing.",
+   "t": [94.91, 104.85]
+  },
+  {
+   "ja": "<ruby>民間<rt>みんかん</rt></ruby>の<ruby>在庫<rt>ざいこ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いことなどから、<ruby>下落<rt>げらく</rt></ruby>の<ruby>傾向<rt>けいこう</rt></ruby>はこれからも<ruby>続<rt>つづ</rt></ruby>くとみられています。",
+   "zh": "由于民间库存较多等原因，预计下跌趋势今后仍将持续。",
+   "en": "Because private-sector inventories are large, among other reasons, the downward trend is expected to continue.",
+   "t": [105.55, 114.76]
+  },
+  {
+   "ja": "スーパーでは、<ruby>古<rt>ふる</rt></ruby>いコメや<ruby>外国<rt>がいこく</rt></ruby>から<ruby>輸入<rt>ゆにゅう</rt></ruby>したコメなどを<ruby>混<rt>ま</rt></ruby>ぜた、<ruby>値段<rt>ねだん</rt></ruby>の<ruby>安<rt>やす</rt></ruby>い「ブレンド<ruby>米<rt>まい</rt></ruby>」も<ruby>売<rt>う</rt></ruby>られています。",
+   "zh": "超市里还出售掺有陈米和从外国进口的大米等的低价“混合米”。",
+   "en": "At supermarkets, cheap \"blended rice,\" which mixes old rice, rice imported from abroad, and other rice, is also being sold.",
+   "t": [115.46, 127.49]
+  },
+  {
+   "ja": "<ruby>秋<rt>あき</rt></ruby>には、<ruby>今年<rt>ことし</rt></ruby>とれた<ruby>新<rt>あたら</rt></ruby>しいコメ、「<ruby>新米<rt>しんまい</rt></ruby>」が<ruby>店<rt>みせ</rt></ruby>に<ruby>並<rt>なら</rt></ruby>び<ruby>始<rt>はじ</rt></ruby>めます。",
+   "zh": "到了秋天，今年收获的新大米——“新米”将开始在店里上架。",
+   "en": "In autumn, new rice harvested this year, \"shinmai,\" will begin to appear in stores.",
+   "t": [128.19, 136.37]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby>の<ruby>新米<rt>しんまい</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>について、「5キロで3000<ruby>円<rt>えん</rt></ruby><ruby>前後<rt>ぜんご</rt></ruby>になるだろう」と<ruby>予想<rt>よそう</rt></ruby>しています。",
+   "zh": "专家预测，今年新米的价格将在每5公斤3000日元左右。",
+   "en": "An expert predicts that the price of this year's new rice \"will be around 3,000 yen for 5 kilograms.\"",
+   "t": [137.07, 148.3]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がることは、コメを<ruby>買<rt>か</rt></ruby>う<ruby>消費者<rt>しょうひしゃ</rt></ruby>にとっては、うれしいニュースです。",
+   "zh": "价格下降对购买大米的消费者来说是个好消息。",
+   "en": "Falling prices are happy news for consumers who buy rice.",
+   "t": [149, 157.09]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、コメを<ruby>作<rt>つく</rt></ruby>る<ruby>農家<rt>のうか</rt></ruby>からは、「<ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>すぎると、<ruby>農業<rt>のうぎょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けるのが<ruby>難<rt>むずか</rt></ruby>しくなる」と<ruby>心配<rt>しんぱい</rt></ruby>する<ruby>声<rt>こえ</rt></ruby>も<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "另一方面，种植大米的农户中也有人担心：“价格太低的话，就很难继续务农了。”",
+   "en": "On the other hand, rice farmers are voicing concern, saying, \"If prices are too low, it will become difficult to continue farming.\"",
+   "t": [157.79, 170.92]
+  },
+  {
+   "ja": "<ruby>農林水産省<rt>のうりんすいさんしょう</rt></ruby>は、<ruby>毎週<rt>まいしゅう</rt></ruby>、<ruby>全国<rt>ぜんこく</rt></ruby>のスーパーのコメの<ruby>価格<rt>かかく</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べて、<ruby>発表<rt>はっぴょう</rt></ruby>しています。",
+   "zh": "农林水产省每周调查并公布全国超市的大米价格。",
+   "en": "The Ministry of Agriculture, Forestry and Fisheries surveys and announces the price of rice at supermarkets nationwide every week.",
+   "t": [171.62, 182.25]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "ep196",
+ "lv": "N4-N3",
+ "date": "2026-10-01",
+ "title": "民間の平均給与、487万円で過去最高に",
+ "zh": "日本民企平均工资487万日元创新高",
+ "en": "Average private-sector pay hits record 4.87 million yen",
+ "words": [
+  ["平均", "へいきん", "平均", "average"],
+  ["給料", "きゅうりょう", "工资", "salary, pay"],
+  ["国税庁", "こくぜいちょう", "国税厅", "National Tax Agency"],
+  ["発表する", "はっぴょうする", "发表，公布", "to announce"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["続ける", "つづける", "继续", "to continue"],
+  ["調査", "ちょうさ", "调查", "survey"],
+  ["ボーナス", "ぼーなす", "奖金", "bonus"],
+  ["男性", "だんせい", "男性", "man, male"],
+  ["女性", "じょせい", "女性", "woman, female"],
+  ["今まで", "いままで", "到目前为止", "until now"],
+  ["正社員", "せいしゃいん", "正式员工", "regular employee"],
+  ["アルバイト", "あるばいと", "兼职，打工", "part-time job"],
+  ["種類", "しゅるい", "种类", "type, kind"],
+  ["水道", "すいどう", "自来水", "water supply"],
+  ["保険", "ほけん", "保险", "insurance"],
+  ["金融", "きんゆう", "金融", "finance"],
+  ["低い", "ひくい", "低", "low"],
+  ["全国", "ぜんこく", "全国", "nationwide"],
+  ["調べる", "しらべる", "调查，查", "to investigate"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の、<ruby>去年<rt>きょねん</rt></ruby>1<ruby>年間<rt>ねんかん</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>が、487<ruby>万円<rt>まんえん</rt></ruby>になりました。",
+   "zh": "会社で働く人的去年一年的平均工资达到了487万日元。",
+   "en": "The average annual salary of company employees last year was 4.87 million yen.",
+   "t": [17.27, 28.12]
+  },
+  {
+   "ja": "<ruby>国税庁<rt>こくぜいちょう</rt></ruby>が、29<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "国税厅于29日公布了这一结果。",
+   "en": "The National Tax Agency announced this on the 29th.",
+   "t": [28.82, 34.48]
+  },
+  {
+   "ja": "<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>より1.9%<ruby>増<rt>ふ</rt></ruby>えて、5<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "比前一年增加了1.9%，连续5年增长。",
+   "en": "It rose 1.9% from the previous year, increasing for the fifth year in a row.",
+   "t": [35.18, 42.82]
+  },
+  {
+   "ja": "この<ruby>調査<rt>ちょうさ</rt></ruby>は1949<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりましたが、<ruby>平均<rt>へいきん</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>は<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "这项调查始于1949年，平均工资达到了历史最高。",
+   "en": "This survey began in 1949, and the average salary is now the highest ever.",
+   "t": [43.52, 55.2]
+  },
+  {
+   "ja": "ボーナスの<ruby>平均<rt>へいきん</rt></ruby>は75<ruby>万円<rt>まんえん</rt></ruby>で、2<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "奖金平均为75万日元，连续2年增长。",
+   "en": "The average bonus was 750,000 yen, rising for the second year in a row.",
+   "t": [55.9, 63.32]
+  },
+  {
+   "ja": "<ruby>男性<rt>だんせい</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>は597<ruby>万円<rt>まんえん</rt></ruby>、<ruby>女性<rt>じょせい</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>は342<ruby>万円<rt>まんえん</rt></ruby>でした。",
+   "zh": "男性平均为597万日元，女性平均为342万日元。",
+   "en": "The average for men was 5.97 million yen, and the average for women was 3.42 million yen.",
+   "t": [64.02, 74.44]
+  },
+  {
+   "ja": "<ruby>正社員<rt>せいしゃいん</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>は559<ruby>万円<rt>まんえん</rt></ruby>で、<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>ねん</rt></ruby>より2.6%<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "正式员工平均为559万日元，比前一年增加了2.6%。",
+   "en": "The average for full-time regular employees was 5.59 million yen, up 2.6% from the previous year.",
+   "t": [75.14, 85.24]
+  },
+  {
+   "ja": "パートやアルバイトなど、<ruby>正社員<rt>せいしゃいん</rt></ruby>ではない<ruby>人<rt>ひと</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>は、210<ruby>万円<rt>まんえん</rt></ruby>でした。",
+   "zh": "包括小时工和兼职在内的非正式员工平均为210万日元。",
+   "en": "The average for people who are not regular employees, such as part-time workers, was 2.1 million yen.",
+   "t": [85.94, 94.96]
+  },
+  {
+   "ja": "<ruby>仕事<rt>しごと</rt></ruby>の<ruby>種類<rt>しゅるい</rt></ruby>で<ruby>見<rt>み</rt></ruby>ると、<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>た</rt></ruby>かったのは、<ruby>電気<rt>でんき</rt></ruby>やガス、<ruby>水道<rt>すいどう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>で、854<ruby>万円<rt>まんえん</rt></ruby>でした。",
+   "zh": "按行业来看，最高的是电力、燃气、自来水行业，为854万日元。",
+   "en": "By type of work, the highest was electricity, gas and water work, at 8.54 million yen.",
+   "t": [95.66, 107.78]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>に<ruby>高<rt>た</rt></ruby>かったのは、<ruby>銀行<rt>ぎんこう</rt></ruby>や<ruby>保険<rt>ほけん</rt></ruby>などの<ruby>金融<rt>きんゆう</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>で、725<ruby>万円<rt>まんえん</rt></ruby>でした。",
+   "zh": "其次是银行、保险等金融行业，为725万日元。",
+   "en": "The next highest was finance, such as banking and insurance, at 7.25 million yen.",
+   "t": [108.48, 118.68]
+  },
+  {
+   "ja": "<ruby>一番<rt>いちばん</rt></ruby><ruby>低<rt>ひく</rt></ruby>かったのは、ホテルやレストランなどの<ruby>仕事<rt>しごと</rt></ruby>で、275<ruby>万円<rt>まんえん</rt></ruby>でした。",
+   "zh": "最低的是酒店、餐饮等行业，为275万日元。",
+   "en": "The lowest was work at hotels, restaurants and similar businesses, at 2.75 million yen.",
+   "t": [119.38, 128.72]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>では、<ruby>全国<rt>ぜんこく</rt></ruby>のおよそ2<ruby>万<rt>まん</rt></ruby>7000の<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く、およそ31<ruby>万人<rt>まんにん</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べました。",
+   "zh": "调查对全国约2万7000家公司的约31万人的工资进行了调查。",
+   "en": "The survey looked at the salaries of about 310,000 people working at about 27,000 companies nationwide.",
+   "t": [129.42, 141.06]
+  }
+ ]
+}

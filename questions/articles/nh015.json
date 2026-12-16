@@ -1,0 +1,197 @@
+{
+ "id": "nh015",
+ "lv": "N3-N2",
+ "date": "2026-11-20",
+ "title": "お米が3割安く、下げ幅は過去最大　それでも物価は2.2%上昇",
+ "zh": "大米降价近三成创纪录，物价仍涨2.2%",
+ "en": "Rice prices fall a record 30%, but overall prices still rise 2.2%",
+ "words": [
+  ["生鮮食品", "せいせんしょくひん", "生鲜食品", "fresh food (vegetables, fish, fruit)"],
+  ["上昇率", "じょうしょうりつ", "上涨率，涨幅", "rate of increase"],
+  ["下げ幅", "さげはば", "跌幅，降幅", "size of a drop"],
+  ["在庫", "ざいこ", "库存", "stock, inventory"],
+  ["積み上がる", "つみあがる", "堆积，不断增加", "to pile up"],
+  ["補助", "ほじょ", "补贴，补助", "subsidy, support"],
+  ["宿泊料", "しゅくはくりょう", "住宿费", "hotel charge, room rate"],
+  ["押し上げる", "おしあげる", "推高，抬高", "to push up"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "生鮮食品を除いた10月の物価は、去年の同じ月と比べて何%上がりましたか。",
+   "2.2%上がりました。"
+  ],
+  [
+   "お米の値段が大きく下がったのは、なぜですか。",
+   "お米が余って、在庫が積み上がっているからです。"
+  ],
+  [
+   "電気代やガス代が上がったのは、なぜですか。",
+   "国の補助が、先月から小さくなったからです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は<ruby>20日<rt>はつか</rt></ruby>、10<ruby>月<rt>がつ</rt></ruby>の<ruby>消費者<rt>しょうひしゃ</rt></ruby><ruby>物価<rt>ぶっか</rt></ruby><ruby>指数<rt>しすう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "总务省20日公布了10月的消费者物价指数。",
+   "en": "On the 20th, the Ministry of Internal Affairs released the consumer price index for October.",
+   "t": [16.72, 21.62]
+  },
+  {
+   "ja": "<ruby>天候<rt>てんこう</rt></ruby>によって<ruby>値段<rt>ねだん</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>わる<ruby>生鮮<rt>せいせん</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby>を<ruby>除<rt>のぞ</rt></ruby>いた<ruby>指数<rt>しすう</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>がつ</rt></ruby>より2.2%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "剔除受天气影响价格波动较大的生鲜食品后，指数比去年同月上涨2.2%。",
+   "en": "The index excluding fresh food, whose prices change a lot with the weather, rose 2.2% from the same month last year.",
+   "t": [22.72, 31.12]
+  },
+  {
+   "ja": "<ruby>上昇<rt>じょうしょう</rt></ruby><ruby>率<rt>りつ</rt></ruby>は9<ruby>月<rt>がつ</rt></ruby>の2.1%から0.1ポイント<ruby>拡大<rt>かくだい</rt></ruby>し、2か<ruby>月<rt>げつ</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて2%を<ruby>超<rt>こ</rt></ruby>えました。",
+   "zh": "涨幅比9月的2.1%扩大0.1个百分点，连续2个月超过2%。",
+   "en": "The rate of increase widened by 0.1 point from 2.1% in September, topping 2% for the second month in a row.",
+   "t": [32.32, 41.22]
+  },
+  {
+   "ja": "<ruby>生鮮<rt>せいせん</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>めた<ruby>全体<rt>ぜんたい</rt></ruby>の<ruby>指数<rt>しすう</rt></ruby>は、2.3%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "包括生鲜食品在内的整体指数上涨2.3%。",
+   "en": "The overall index, including fresh food, rose 2.3%.",
+   "t": [42.62, 47.32]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>大<rt>おお</rt></ruby>きく<ruby>値下<rt>ねさ</rt></ruby>がりしたのがお<ruby>米<rt>こめ</rt></ruby>です。",
+   "zh": "另一方面，大米价格大幅下跌。",
+   "en": "On the other hand, rice fell sharply in price.",
+   "t": [48.42, 51.52]
+  },
+  {
+   "ja": "コメ<ruby>類<rt>るい</rt></ruby>は29.7%<ruby>下<rt>さ</rt></ruby>がり、<ruby>比<rt>くら</rt></ruby>べることができる1971<ruby>年<rt>ねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、<ruby>最<rt>もっと</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きな<ruby>下<rt>さ</rt></ruby>げ<ruby>幅<rt>はば</rt></ruby>となりました。",
+   "zh": "大米类下跌29.7%，是有可比数据的1971年1月以来最大的跌幅。",
+   "en": "Rice fell 29.7%, the biggest drop since January 1971, when comparable records begin.",
+   "t": [52.72, 62.72]
+  },
+  {
+   "ja": "お<ruby>米<rt>こめ</rt></ruby>が<ruby>余<rt>あま</rt></ruby>って、<ruby>在庫<rt>ざいこ</rt></ruby>が<ruby>積<rt>つ</rt></ruby>み<ruby>上<rt>あ</rt></ruby>がっていることが<ruby>影響<rt>えいきょう</rt></ruby>しています。",
+   "zh": "这是受大米供过于求、库存不断增加的影响。",
+   "en": "This reflects a surplus of rice and growing stockpiles.",
+   "t": [64.22, 68.12]
+  },
+  {
+   "ja": "<ruby>反対<rt>はんたい</rt></ruby>に、<ruby>電気代<rt>でんきだい</rt></ruby>は1.6%、<ruby>都市<rt>とし</rt></ruby>ガス<ruby>代<rt>だい</rt></ruby>は5.3%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "相反，电费上涨1.6%，城市燃气费上涨5.3%。",
+   "en": "By contrast, electricity rose 1.6% and city gas 5.3%.",
+   "t": [69.32, 75.72]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>の<ruby>電気代<rt>でんきだい</rt></ruby>とガス<ruby>代<rt>だい</rt></ruby>の<ruby>補助<rt>ほじょ</rt></ruby>が、<ruby>先月<rt>せんげつ</rt></ruby>から<ruby>小<rt>ちい</rt></ruby>さくなったためです。",
+   "zh": "这是因为国家对电费和燃气费的补贴从上个月起缩小了。",
+   "en": "This is because the government's subsidies for electricity and gas were reduced from the previous month.",
+   "t": [77.02, 81.22]
+  },
+  {
+   "ja": "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>では、からあげが9.6%、<ruby>輸入<rt>ゆにゅう</rt></ruby>した<ruby>牛肉<rt>ぎゅうにく</rt></ruby>が12.2%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "食品方面，炸鸡块上涨9.6%，进口牛肉上涨12.2%。",
+   "en": "Among foods, fried chicken rose 9.6% and imported beef 12.2%.",
+   "t": [82.42, 89.52]
+  },
+  {
+   "ja": "<ruby>輸入<rt>ゆにゅう</rt></ruby>した<ruby>牛肉<rt>ぎゅうにく</rt></ruby>は、アメリカの<ruby>干<rt>かん</rt></ruby>ばつの<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>けています。",
+   "zh": "进口牛肉受到了美国干旱的影响。",
+   "en": "Imported beef has been affected by drought in the United States.",
+   "t": [90.82, 94.62]
+  },
+  {
+   "ja": "<ruby>生鮮<rt>せいせん</rt></ruby><ruby>野菜<rt>やさい</rt></ruby>も6.3%<ruby>上<rt>あ</rt></ruby>がりました。9<ruby>月<rt>がつ</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>く、<ruby>葉物<rt>はもの</rt></ruby><ruby>野菜<rt>やさい</rt></ruby>がよく<ruby>育<rt>そだ</rt></ruby>たなかったためです。",
+   "zh": "生鲜蔬菜也上涨了6.3%。这是因为9月天气不好，叶菜长得不好。",
+   "en": "Fresh vegetables also rose 6.3%, because bad weather in September kept leafy greens from growing well.",
+   "t": [95.82, 104.12]
+  },
+  {
+   "ja": "ホテルや<ruby>旅館<rt>りょかん</rt></ruby>の<ruby>宿泊料<rt>しゅくはくりょう</rt></ruby>は6.7%<ruby>上<rt>あ</rt></ruby>がりました。<ruby>外国<rt>がいこく</rt></ruby>からの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く、<ruby>秋<rt>あき</rt></ruby>の<ruby>旅行<rt>りょこう</rt></ruby>の<ruby>需要<rt>じゅよう</rt></ruby>も<ruby>高<rt>たか</rt></ruby>いためです。",
+   "zh": "酒店和旅馆的住宿费上涨6.7%。这是因为外国游客多，秋季旅游需求也很旺盛。",
+   "en": "Hotel and ryokan rates rose 6.7%, because there are many foreign tourists and demand for autumn travel is also high.",
+   "t": [105.32, 114.72]
+  },
+  {
+   "ja": "このほか、トイレットペーパーは17.9%、スマートフォンは17.2%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "此外，卫生纸上涨17.9%，智能手机上涨17.2%。",
+   "en": "In addition, toilet paper rose 17.9% and smartphones 17.2%.",
+   "t": [115.72, 123.22]
+  },
+  {
+   "ja": "お<ruby>米<rt>こめ</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなったのは、うれしいニュースですね。",
+   "zh": "大米变便宜了，真是个好消息。",
+   "en": "Rice getting cheaper is good news, isn't it?",
+   "t": [125.46, 128.06]
+  },
+  {
+   "ja": "29.7%というのは、1000<ruby>円<rt>えん</rt></ruby>だったものが、700<ruby>円<rt>えん</rt></ruby>ぐらいになった<ruby>計算<rt>けいさん</rt></ruby>です。",
+   "zh": "29.7%，相当于原来1000日元的东西变成了700日元左右。",
+   "en": "29.7% means something that cost 1,000 yen now costs about 700 yen.",
+   "t": [128.76, 134.66]
+  },
+  {
+   "ja": "<ruby>比<rt>くら</rt></ruby>べられる1971<ruby>年<rt>ねん</rt></ruby>から<ruby>今<rt>いま</rt></ruby>まで、こんなに<ruby>下<rt>さ</rt></ruby>がったことはありませんでした。",
+   "zh": "从有可比数据的1971年到现在，从来没有跌得这么厉害过。",
+   "en": "Since 1971, when comparisons began, it has never fallen this much.",
+   "t": [135.36, 140.46]
+  },
+  {
+   "ja": "でも、<ruby>全体<rt>ぜんたい</rt></ruby>の<ruby>物価<rt>ぶっか</rt></ruby>は、<ruby>下<rt>さ</rt></ruby>がるどころか、<ruby>上<rt>あ</rt></ruby>がっています。",
+   "zh": "可是，整体物价不但没降，反而在上涨。",
+   "en": "But overall prices, far from falling, are rising.",
+   "t": [141.26, 144.76]
+  },
+  {
+   "ja": "<ruby>大<rt>おお</rt></ruby>きな<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つが、<ruby>電気代<rt>でんきだい</rt></ruby>とガス<ruby>代<rt>だい</rt></ruby>です。",
+   "zh": "一个重要原因是电费和燃气费。",
+   "en": "One big reason is electricity and gas bills.",
+   "t": [145.46, 148.26]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>の<ruby>補助<rt>ほじょ</rt></ruby>が<ruby>小<rt>ちい</rt></ruby>さくなって、<ruby>家<rt>いえ</rt></ruby>の<ruby>電気代<rt>でんきだい</rt></ruby>やガス<ruby>代<rt>だい</rt></ruby>が、また<ruby>上<rt>あ</rt></ruby>がり<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "国家补贴缩小后，家里的电费和燃气费又开始上涨了。",
+   "en": "With smaller government subsidies, household electricity and gas bills have started rising again.",
+   "t": [148.86, 153.66]
+  },
+  {
+   "ja": "これから<ruby>寒<rt>さむ</rt></ruby>くなって、<ruby>暖房<rt>だんぼう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>季節<rt>きせつ</rt></ruby>です。<ruby>気<rt>き</rt></ruby>になる<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>いでしょう。",
+   "zh": "接下来天气转冷，到了用暖气的季节，很多人会在意吧。",
+   "en": "It's getting colder, and heating season is coming. Many people must be worried.",
+   "t": [154.56, 158.96]
+  },
+  {
+   "ja": "からあげや<ruby>牛肉<rt>ぎゅうにく</rt></ruby>、<ruby>野菜<rt>やさい</rt></ruby>も<ruby>値上<rt>ねあ</rt></ruby>がりしています。",
+   "zh": "炸鸡块、牛肉和蔬菜也在涨价。",
+   "en": "Fried chicken, beef and vegetables are going up too.",
+   "t": [159.66, 162.26]
+  },
+  {
+   "ja": "お<ruby>米<rt>こめ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>くなっても、おかずの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっている、ということですね。",
+   "zh": "也就是说，大米虽然便宜了，菜的价格却在上涨。",
+   "en": "So rice is cheaper, but the things you eat with it cost more.",
+   "t": [162.76, 166.86]
+  },
+  {
+   "ja": "<ruby>旅行<rt>りょこう</rt></ruby>が<ruby>好<rt>す</rt></ruby>きな<ruby>人<rt>ひと</rt></ruby>には、ホテルや<ruby>旅館<rt>りょかん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>も<ruby>気<rt>き</rt></ruby>になるところです。",
+   "zh": "对喜欢旅行的人来说，酒店和旅馆的价格也是关心的问题。",
+   "en": "For people who love to travel, hotel and ryokan prices are a concern too.",
+   "t": [167.46, 171.36]
+  },
+  {
+   "ja": "<ruby>外国<rt>がいこく</rt></ruby>からの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いことも、<ruby>宿泊料<rt>しゅくはくりょう</rt></ruby>を<ruby>押<rt>お</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げています。",
+   "zh": "外国游客多，也推高了住宿费。",
+   "en": "The large number of foreign tourists is also pushing up hotel rates.",
+   "t": [171.96, 175.86]
+  },
+  {
+   "ja": "ですから、<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>では、<ruby>楽<rt>らく</rt></ruby>になったと<ruby>感<rt>かん</rt></ruby>じにくいかもしれません。",
+   "zh": "所以，就日常购物整体而言，可能很难感到轻松。",
+   "en": "So, looking at daily shopping as a whole, it may be hard to feel things have gotten easier.",
+   "t": [176.66, 181.46]
+  },
+  {
+   "ja": "<ruby>何<rt>なに</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がって、<ruby>何<rt>なに</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がったのか。<ruby>中身<rt>なかみ</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>物価<rt>ぶっか</rt></ruby>のニュースがよく<ruby>分<rt>わ</rt></ruby>かります。",
+   "zh": "什么涨了，什么降了。看看具体内容，就能更好地理解物价新闻。",
+   "en": "What went up, and what went down? Looking inside the numbers makes price news much clearer.",
+   "t": [182.16, 187.16]
+  }
+ ]
+}

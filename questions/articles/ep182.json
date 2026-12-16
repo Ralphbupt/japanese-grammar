@@ -1,0 +1,102 @@
+{
+ "id": "ep182",
+ "lv": "N4-N3",
+ "date": "2026-09-24",
+ "title": "17歳の大橋信、競泳200m平泳ぎで世界新記録",
+ "zh": "17岁大桥信打破200米蛙泳世界纪录",
+ "en": "17-year-old Ohashi sets 200m breaststroke world record",
+ "words": [
+  ["世界新記録", "せかいしんきろく", "世界新纪录", "new world record"],
+  ["競泳", "きょうえい", "竞技游泳", "competitive swimming"],
+  ["平泳ぎ", "ひらおよぎ", "蛙泳", "breaststroke"],
+  ["決勝", "けっしょう", "决赛", "final (race/match)"],
+  ["優勝", "ゆうしょう", "夺冠；获胜", "to win the championship"],
+  ["更新", "こうしん", "更新；刷新（纪录）", "to update; to break (a record)"],
+  ["史上", "しじょう", "史上", "in history; of all time"],
+  ["差", "さ", "差距", "gap; difference"],
+  ["獲得", "かくとく", "获得", "to win; to acquire"],
+  ["感謝", "かんしゃ", "感谢", "gratitude; thanks"],
+  ["感染", "かんせん", "感染", "infection"],
+  ["歓声", "かんせい", "欢呼声", "cheer; shout of joy"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>愛知<rt>あいち</rt></ruby>・<ruby>名古屋<rt>なごや</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれているアジア<ruby>競技大会<rt>きょうぎたいかい</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>の<ruby>水泳<rt>すいえい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>世界<rt>せかい</rt></ruby><ruby>新記録<rt>しんきろく</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "在爱知・名古屋举行的亚运会上，日本游泳选手创造了世界新纪录。",
+   "en": "At the Asian Games being held in Aichi and Nagoya, a Japanese swimmer set a world record.",
+   "t": [19.86, 31.17]
+  },
+  {
+   "ja": "<ruby>競泳<rt>きょうえい</rt></ruby><ruby>男子<rt>だんし</rt></ruby>200メートル<ruby>平泳<rt>ひらおよ</rt></ruby>ぎの<ruby>決勝<rt>けっしょう</rt></ruby>で、17<ruby>歳<rt>さい</rt></ruby>の<ruby>大橋<rt>おおはし</rt></ruby><ruby>信<rt>しん</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が2<ruby>分<rt>ふん</rt></ruby>4<ruby>秒<rt>びょう</rt></ruby>83で<ruby>優勝<rt>ゆうしょう</rt></ruby>しました。",
+   "zh": "在竞技游泳男子200米蛙泳决赛中，17岁的大桥信选手以2分04秒83夺冠。",
+   "en": "In the final of the men's 200-meter breaststroke, 17-year-old Shin Ohashi won in 2 minutes 4.83 seconds.",
+   "t": [31.87, 44.47]
+  },
+  {
+   "ja": "これまでの<ruby>世界記録<rt>せかいきろく</rt></ruby>は、<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>が2023<ruby>年<rt>ねん</rt></ruby>に<ruby>出<rt>だ</rt></ruby>した2<ruby>分<rt>ふん</rt></ruby>5<ruby>秒<rt>びょう</rt></ruby>48でした。",
+   "zh": "此前的世界纪录是中国选手在2023年创造的2分5秒48。",
+   "en": "The previous world record was 2 minutes 5.48 seconds, set by a Chinese swimmer in 2023.",
+   "t": [45.17, 55.51]
+  },
+  {
+   "ja": "<ruby>大橋<rt>おおはし</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、この<ruby>記録<rt>きろく</rt></ruby>を0<ruby>秒<rt>びょう</rt></ruby>65<ruby>更新<rt>こうしん</rt></ruby>しました。",
+   "zh": "大桥选手将该纪录刷新了0.65秒。",
+   "en": "Ohashi broke this record by 0.65 seconds.",
+   "t": [56.21, 63.58]
+  },
+  {
+   "ja": "<ruby>男子<rt>だんし</rt></ruby>200メートル<ruby>平泳<rt>ひらおよ</rt></ruby>ぎで2<ruby>分<rt>ふん</rt></ruby>4<ruby>秒<rt>びょう</rt></ruby><ruby>台<rt>だい</rt></ruby>の<ruby>記録<rt>きろく</rt></ruby>が<ruby>出<rt>で</rt></ruby>たのは、<ruby>史上<rt>しじょう</rt></ruby><ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "男子200米蛙泳游出2分4秒多的成绩，这在历史上还是第一次。",
+   "en": "This is the first time in history that a time in the 2:04 range has been recorded in the men's 200-meter breaststroke.",
+   "t": [64.28, 73.76]
+  },
+  {
+   "ja": "<ruby>大橋<rt>おおはし</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>最初<rt>さいしょ</rt></ruby>の50メートルから<ruby>世界記録<rt>せかいきろく</rt></ruby>より<ruby>速<rt>はや</rt></ruby>いペースで<ruby>泳<rt>およ</rt></ruby>ぎました。",
+   "zh": "大桥选手从最初的50米开始就以快于世界纪录的速度游进。",
+   "en": "Ohashi swam at a pace faster than world record pace from the first 50 meters.",
+   "t": [74.46, 83.94]
+  },
+  {
+   "ja": "そのままスピードを<ruby>落<rt>お</rt></ruby>とさず、2<ruby>位<rt>い</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>差<rt>さ</rt></ruby>をつけてゴールしました。",
+   "zh": "他保持速度不减，以大幅领先第2名选手的优势到达终点。",
+   "en": "He kept up his speed and finished with a big lead over the second-place swimmer.",
+   "t": [84.64, 93.04]
+  },
+  {
+   "ja": "<ruby>大橋<rt>おおはし</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は100メートル<ruby>平泳<rt>ひらおよ</rt></ruby>ぎでも<ruby>優勝<rt>ゆうしょう</rt></ruby>していて、この<ruby>大会<rt>たいかい</rt></ruby>で2つ<ruby>目<rt>め</rt></ruby>の<ruby>金<rt>きん</rt></ruby>メダルを<ruby>獲得<rt>かくとく</rt></ruby>しました。",
+   "zh": "大桥选手在100米蛙泳中也获得了冠军，这是他本届大会的第二枚金牌。",
+   "en": "Ohashi also won the 100-meter breaststroke, earning his second gold medal at these Games.",
+   "t": [93.74, 105.4]
+  },
+  {
+   "ja": "レースの<ruby>後<rt>あと</rt></ruby>、<ruby>大橋<rt>おおはし</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は「<ruby>日本<rt>にほん</rt></ruby>での<ruby>開催<rt>かいさい</rt></ruby>が、いい<ruby>結果<rt>けっか</rt></ruby>を<ruby>出<rt>だ</rt></ruby>せた<ruby>大<rt>おお</rt></ruby>きな<ruby>理由<rt>りゆう</rt></ruby>です。みんなに<ruby>感謝<rt>かんしゃ</rt></ruby>したいです」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "比赛结束后，大桥选手说：“在日本举办，是我能取得好成绩的重要原因。我想感谢大家。”",
+   "en": "After the race, Ohashi said, \"Holding the Games in Japan was a big reason I could get a good result. I want to thank everyone.\"",
+   "t": [106.1, 120.84]
+  },
+  {
+   "ja": "<ruby>大橋<rt>おおはし</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>大会<rt>たいかい</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>新型<rt>しんがた</rt></ruby>コロナウイルスに<ruby>感染<rt>かんせん</rt></ruby>していて、<ruby>体調<rt>たいちょう</rt></ruby>が<ruby>心配<rt>しんぱい</rt></ruby>されていました。",
+   "zh": "大桥选手在大会前感染了新冠病毒，人们曾担心他的身体状况。",
+   "en": "Before the Games, Ohashi had been infected with COVID-19, and there were concerns about his condition.",
+   "t": [121.54, 132.41]
+  },
+  {
+   "ja": "アジア<ruby>大会<rt>たいかい</rt></ruby>が<ruby>日本<rt>にほん</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれるのは、1994<ruby>年<rt>ねん</rt></ruby>の<ruby>広島<rt>ひろしま</rt></ruby><ruby>大会<rt>たいかい</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、32<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "亚运会在日本举办，是自1994年广岛亚运会以来时隔32年。",
+   "en": "The Asian Games are being held in Japan for the first time in 32 years, since the 1994 Hiroshima Games.",
+   "t": [133.11, 144.73]
+  },
+  {
+   "ja": "<ruby>競泳<rt>きょうえい</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>にある「<ruby>東京<rt>とうきょう</rt></ruby>アクアティクスセンター」で<ruby>行<rt>おこな</rt></ruby>われています。",
+   "zh": "游泳比赛在位于东京的“东京水上运动中心”举行。",
+   "en": "The swimming events are being held at the Tokyo Aquatics Centre in Tokyo.",
+   "t": [145.43, 154.43]
+  },
+  {
+   "ja": "17<ruby>歳<rt>さい</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby><ruby>新記録<rt>しんきろく</rt></ruby>に、<ruby>会場<rt>かいじょう</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>歓声<rt>かんせい</rt></ruby>に<ruby>包<rt>つつ</rt></ruby>まれました。",
+   "zh": "17岁选手创造世界新纪录，会场里响起一片欢呼声。",
+   "en": "The venue erupted in loud cheers at the 17-year-old's world record.",
+   "t": [155.13, 163.46]
+  }
+ ]
+}

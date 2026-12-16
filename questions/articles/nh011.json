@@ -1,0 +1,191 @@
+{
+ "id": "nh011",
+ "lv": "N3-N2",
+ "date": "2026-11-16",
+ "title": "1話1分のスマホドラマ、「解約できない」相談が200件超",
+ "zh": "每集1分钟的手机短剧，“退订不了”投诉超200件",
+ "en": "Can't cancel: over 200 complaints about smartphone short-drama subscriptions",
+ "words": [
+  ["解約", "かいやく", "解约，取消合同", "canceling a contract"],
+  ["契約", "けいやく", "合同，签约", "contract"],
+  ["寄せる", "よせる", "寄来，提出（意见、咨询）", "to send in (complaints, opinions)"],
+  ["訴え", "うったえ", "诉求，投诉", "complaint, appeal"],
+  ["手続き", "てつづき", "手续", "procedure"],
+  ["定期的", "ていきてき", "定期的", "regular, periodic"],
+  ["明細", "めいさい", "明细，账单明细", "itemized statement"],
+  ["呼びかける", "よびかける", "呼吁", "to call on, to appeal to"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "1年間に、全国の消費生活センターに、少なくとも何件の相談が寄せられましたか。",
+   "少なくとも211件です。"
+  ],
+  [
+   "最も多かった訴えは、どんな内容ですか。",
+   "「解約の方法が分からない」「解約できない」という訴えです。"
+  ],
+  [
+   "国民生活センターは、アプリを消すことについて、何と注意していますか。",
+   "アプリを消しただけでは、解約したことにはならないと注意しています。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "スマートフォンで<ruby>見<rt>み</rt></ruby>る、1<ruby>話<rt>わ</rt></ruby>1<ruby>分<rt>ぷん</rt></ruby>から2<ruby>分<rt>ふん</rt></ruby>ほどの「<ruby>縦型<rt>たてがた</rt></ruby>ショートドラマ」をめぐって、トラブルが<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "围绕用智能手机观看、每集1到2分钟左右的“竖屏短剧”，纠纷正在增加。",
+   "en": "Trouble is rising over \"vertical short dramas,\" watched on smartphones with episodes of about one to two minutes.",
+   "t": [13.16, 20.76]
+  },
+  {
+   "ja": "<ruby>縦型<rt>たてがた</rt></ruby>ショートドラマは、いろいろな<ruby>世代<rt>せだい</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちに<ruby>人気<rt>にんき</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がっています。",
+   "zh": "竖屏短剧在各个年龄层的人群中越来越受欢迎。",
+   "en": "Vertical short dramas are growing popular with people of many generations.",
+   "t": [21.66, 26.66]
+  },
+  {
+   "ja": "<ruby>共同通信<rt>きょうどうつうしん</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>で、このドラマのサブスク<ruby>契約<rt>けいやく</rt></ruby>を<ruby>解約<rt>かいやく</rt></ruby>できないといったトラブルが、<ruby>急<rt>きゅう</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えていることが<ruby>分<rt>わ</rt></ruby>かりました。",
+   "zh": "共同社的调查显示，这类短剧的订阅合同无法取消等纠纷正在急剧增加。",
+   "en": "A Kyodo News survey found that problems such as being unable to cancel subscriptions to these dramas are rising sharply.",
+   "t": [27.66, 36.06]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>は、47の<ruby>都道府県<rt>とどうふけん</rt></ruby>と、20の<ruby>政令指定都市<rt>せいれいしていとし</rt></ruby>の<ruby>消費生活<rt>しょうひせいかつ</rt></ruby>センターを<ruby>対象<rt>たいしょう</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "调查以47个都道府县和20个政令指定都市的消费生活中心为对象。",
+   "en": "The survey covered consumer centers in all 47 prefectures and 20 major designated cities.",
+   "t": [37.16, 44.36]
+  },
+  {
+   "ja": "その<ruby>結果<rt>けっか</rt></ruby>、<ruby>去年<rt>きょねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby>から<ruby>今年<rt>ことし</rt></ruby>9<ruby>月<rt>がつ</rt></ruby>までの1<ruby>年間<rt>ねんかん</rt></ruby>に、<ruby>全国<rt>ぜんこく</rt></ruby>52のセンターに、<ruby>少<rt>すく</rt></ruby>なくとも211<ruby>件<rt>けん</rt></ruby>の<ruby>相談<rt>そうだん</rt></ruby>が<ruby>寄<rt>よ</rt></ruby>せられていました。",
+   "zh": "结果显示，从去年10月到今年9月的1年里，全国52个中心至少收到了211件咨询。",
+   "en": "It found that in the year from last October to this September, at least 211 complaints came in to 52 centers nationwide.",
+   "t": [45.36, 55.66]
+  },
+  {
+   "ja": "その<ruby>前<rt>まえ</rt></ruby>の1<ruby>年間<rt>ねんかん</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べて、<ruby>相談<rt>そうだん</rt></ruby>が「<ruby>増<rt>ふ</rt></ruby>えている」と<ruby>答<rt>こた</rt></ruby>えた<ruby>自治体<rt>じちたい</rt></ruby>は、30ありました。",
+   "zh": "与再之前的1年相比，回答咨询“在增加”的地方政府有30个。",
+   "en": "Thirty local governments said complaints had increased compared with the year before.",
+   "t": [56.56, 62.96]
+  },
+  {
+   "ja": "<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>かったのは、「<ruby>解約<rt>かいやく</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からない」「<ruby>解約<rt>かいやく</rt></ruby>できない」という<ruby>訴<rt>うった</rt></ruby>えで、46の<ruby>自治体<rt>じちたい</rt></ruby>のセンターで<ruby>確認<rt>かくにん</rt></ruby>されました。",
+   "zh": "最多的是“不知道怎么取消”“取消不了”的投诉，在46个地方政府的中心都有确认。",
+   "en": "The most common complaints were \"I don't know how to cancel\" and \"I can't cancel,\" reported at centers in 46 local governments.",
+   "t": [63.76, 72.76]
+  },
+  {
+   "ja": "<ruby>相談<rt>そうだん</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>の<ruby>年代<rt>ねんだい</rt></ruby>は、20<ruby>代<rt>だい</rt></ruby>から70<ruby>代<rt>だい</rt></ruby>までと、<ruby>幅広<rt>はばひろ</rt></ruby>くなっています。",
+   "zh": "咨询者的年龄从20多岁到70多岁，范围很广。",
+   "en": "The people who complained ranged widely in age, from their 20s to their 70s.",
+   "t": [73.56, 78.86]
+  },
+  {
+   "ja": "<ruby>縦型<rt>たてがた</rt></ruby>ショートドラマの<ruby>市場<rt>しじょう</rt></ruby>は、<ruby>中国<rt>ちゅうごく</rt></ruby>で<ruby>急<rt>きゅう</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きくなり、ここ<ruby>数年<rt>すうねん</rt></ruby>で<ruby>世界<rt>せかい</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がっています。",
+   "zh": "竖屏短剧市场在中国迅速壮大，近几年扩展到了全世界。",
+   "en": "The market for vertical short dramas grew quickly in China and has spread around the world in recent years.",
+   "t": [79.56, 85.96]
+  },
+  {
+   "ja": "<ruby>国民生活<rt>こくみんせいかつ</rt></ruby>センターによりますと、<ruby>画面<rt>がめん</rt></ruby>が<ruby>中国語<rt>ちゅうごくご</rt></ruby>や<ruby>英語<rt>えいご</rt></ruby>で<ruby>書<rt>か</rt></ruby>かれていて、<ruby>解約<rt>かいやく</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からない<ruby>例<rt>れい</rt></ruby>があります。",
+   "zh": "据国民生活中心介绍，有的界面是用中文或英文写的，导致用户不知道如何取消。",
+   "en": "According to the National Consumer Affairs Center, in some cases the screens are in Chinese or English, so people can't tell how to cancel.",
+   "t": [86.56, 94.46]
+  },
+  {
+   "ja": "また、<ruby>解約<rt>かいやく</rt></ruby>の<ruby>手続<rt>てつづ</rt></ruby>きの<ruby>案内<rt>あんない</rt></ruby>が、<ruby>見<rt>み</rt></ruby>つからない<ruby>例<rt>れい</rt></ruby>もあるということです。",
+   "zh": "另外，也有找不到取消手续说明的情况。",
+   "en": "In other cases, people can't find any instructions for canceling.",
+   "t": [95.16, 99.76]
+  },
+  {
+   "ja": "サブスクは、<ruby>決<rt>き</rt></ruby>まった<ruby>料金<rt>りょうきん</rt></ruby>を<ruby>定期的<rt>ていきてき</rt></ruby>に<ruby>払<rt>はら</rt></ruby>う<ruby>契約<rt>けいやく</rt></ruby>で、<ruby>使<rt>つか</rt></ruby>わなくても、<ruby>解約<rt>かいやく</rt></ruby>しないかぎり、<ruby>支払<rt>しはら</rt></ruby>いが<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "订阅是定期支付固定费用的合同，即使不使用，只要不取消，就会一直扣费。",
+   "en": "A subscription is a contract to pay a set fee regularly; even if you don't use it, payments continue until you cancel.",
+   "t": [100.56, 108.06]
+  },
+  {
+   "ja": "<ruby>国民生活<rt>こくみんせいかつ</rt></ruby>センターは、アプリを<ruby>消<rt>け</rt></ruby>しただけでは、<ruby>解約<rt>かいやく</rt></ruby>したことにはならないと、<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "国民生活中心提醒，仅仅删除应用程序并不等于取消了订阅。",
+   "en": "The National Consumer Affairs Center warns that simply deleting the app does not cancel the subscription.",
+   "t": [108.76, 115.26]
+  },
+  {
+   "ja": "そして、カードなどの<ruby>明細<rt>めいさい</rt></ruby>を<ruby>毎月<rt>まいつき</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>し、<ruby>困<rt>こま</rt></ruby>ったときは、<ruby>消費者<rt>しょうひしゃ</rt></ruby>ホットラインの188に<ruby>相談<rt>そうだん</rt></ruby>してほしいとしています。",
+   "zh": "该中心还呼吁大家每月确认信用卡等的账单明细，遇到困难时拨打消费者热线188咨询。",
+   "en": "It also asks people to check their card and other statements every month, and to call the consumer hotline, 188, when they need help.",
+   "t": [115.96, 124.76]
+  },
+  {
+   "ja": "1<ruby>話<rt>わ</rt></ruby>が1<ruby>分<rt>ぷん</rt></ruby>か2<ruby>分<rt>ふん</rt></ruby>。<ruby>短<rt>みじか</rt></ruby>いので、<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>待<rt>ま</rt></ruby>つ<ruby>間<rt>あいだ</rt></ruby>にも<ruby>見<rt>み</rt></ruby>られますね。",
+   "zh": "一集只有一两分钟。因为很短，等电车的时候也能看。",
+   "en": "Each episode is just a minute or two. They're short, so you can watch one while waiting for a train.",
+   "t": [126.78, 131.38]
+  },
+  {
+   "ja": "でも、<ruby>今日<rt>きょう</rt></ruby>のニュースで<ruby>大事<rt>だいじ</rt></ruby>なのは、ドラマの<ruby>中身<rt>なかみ</rt></ruby>ではありません。お<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う「<ruby>契約<rt>けいやく</rt></ruby>」の<ruby>話<rt>はなし</rt></ruby>です。",
+   "zh": "不过，今天这条新闻的重点不是短剧的内容，而是关于付钱的“合同”。",
+   "en": "But what matters in today's news isn't the dramas themselves. It's about the contracts you pay for.",
+   "t": [132.08, 138.48]
+  },
+  {
+   "ja": "サブスクは、<ruby>毎月<rt>まいつき</rt></ruby><ruby>決<rt>き</rt></ruby>まったお<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う<ruby>仕組<rt>しく</rt></ruby>みです。<ruby>見<rt>み</rt></ruby>ていなくても、<ruby>解約<rt>かいやく</rt></ruby>するまで、お<ruby>金<rt>かね</rt></ruby>はかかり<ruby>続<rt>つづ</rt></ruby>けます。",
+   "zh": "订阅是每月支付固定金额的机制。即使不看，在取消之前也会一直花钱。",
+   "en": "A subscription means paying a set amount every month. Even if you don't watch, the charges keep coming until you cancel.",
+   "t": [139.28, 145.78]
+  },
+  {
+   "ja": "ここで<ruby>気<rt>き</rt></ruby>をつけたいのは、アプリを<ruby>消<rt>け</rt></ruby>すことと、<ruby>解約<rt>かいやく</rt></ruby>することは、<ruby>別<rt>べつ</rt></ruby>だということです。",
+   "zh": "这里要注意的是，删除应用和取消订阅是两回事。",
+   "en": "The thing to watch out for is that deleting the app and canceling are two different things.",
+   "t": [146.88, 151.98]
+  },
+  {
+   "ja": "アプリを<ruby>消<rt>け</rt></ruby>して、もう<ruby>終<rt>お</rt></ruby>わったと<ruby>思<rt>おも</rt></ruby>っていても、<ruby>契約<rt>けいやく</rt></ruby>は<ruby>続<rt>つづ</rt></ruby>いているかもしれません。",
+   "zh": "即使删了应用、以为已经结束了，合同可能还在继续。",
+   "en": "Even if you delete the app and think it's over, the contract may still be running.",
+   "t": [152.78, 157.18]
+  },
+  {
+   "ja": "<ruby>国民生活<rt>こくみんせいかつ</rt></ruby>センターは、<ruby>動画<rt>どうが</rt></ruby>のサービスで、こんな<ruby>例<rt>れい</rt></ruby>を<ruby>紹介<rt>しょうかい</rt></ruby>しています。",
+   "zh": "国民生活中心介绍过一个视频服务的例子。",
+   "en": "The National Consumer Affairs Center gives this example from a video service.",
+   "t": [158.18, 161.98]
+  },
+  {
+   "ja": "1か<ruby>月<rt>げつ</rt></ruby><ruby>無料<rt>むりょう</rt></ruby>のサービスに<ruby>登録<rt>とうろく</rt></ruby>して、アプリを<ruby>消<rt>け</rt></ruby>したあとも、<ruby>毎月<rt>まいつき</rt></ruby>2000<ruby>円<rt>えん</rt></ruby>ほどが、<ruby>半年以上<rt>はんとしいじょう</rt></ruby><ruby>払<rt>はら</rt></ruby>われ<ruby>続<rt>つづ</rt></ruby>けていたそうです。",
+   "zh": "有人注册了1个月免费的服务，删除应用之后，每月约2000日元仍被扣了半年以上。",
+   "en": "Someone signed up for a service with one free month, and even after deleting the app, about 2,000 yen a month kept being charged for over six months.",
+   "t": [162.98, 170.48]
+  },
+  {
+   "ja": "<ruby>無料<rt>むりょう</rt></ruby>のお<ruby>試<rt>ため</rt></ruby>しは、<ruby>期間<rt>きかん</rt></ruby>が<ruby>終<rt>お</rt></ruby>わると、<ruby>自動<rt>じどう</rt></ruby>でお<ruby>金<rt>かね</rt></ruby>のかかる<ruby>契約<rt>けいやく</rt></ruby>に<ruby>変<rt>か</rt></ruby>わることが<ruby>多<rt>おお</rt></ruby>いんです。",
+   "zh": "免费试用期结束后，往往会自动转为收费合同。",
+   "en": "Free trials often switch automatically to a paid contract when the trial period ends.",
+   "t": [171.48, 176.18]
+  },
+  {
+   "ja": "それに、<ruby>今回<rt>こんかい</rt></ruby>のショートドラマでは、<ruby>画面<rt>がめん</rt></ruby>が<ruby>中国語<rt>ちゅうごくご</rt></ruby>や<ruby>英語<rt>えいご</rt></ruby>で、どこで<ruby>解約<rt>かいやく</rt></ruby>するのか<ruby>分<rt>わ</rt></ruby>からないこともあります。",
+   "zh": "而且这次的短剧，有时界面是中文或英文，不知道在哪里取消。",
+   "en": "On top of that, with these short dramas the screens are sometimes in Chinese or English, so you can't tell where to cancel.",
+   "t": [177.08, 183.78]
+  },
+  {
+   "ja": "<ruby>相談<rt>そうだん</rt></ruby>した<ruby>人<rt>ひと</rt></ruby>は、20<ruby>代<rt>だい</rt></ruby>から70<ruby>代<rt>だい</rt></ruby>まで。<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>だけの<ruby>問題<rt>もんだい</rt></ruby>ではないんですね。",
+   "zh": "咨询者从20多岁到70多岁都有。这不只是年轻人的问题。",
+   "en": "The people who complained were in their 20s to 70s. So it's not just a young people's problem.",
+   "t": [184.68, 189.58]
+  },
+  {
+   "ja": "では、どうすればいいのでしょうか。まずは、カードやスマホの<ruby>料金<rt>りょうきん</rt></ruby>の<ruby>明細<rt>めいさい</rt></ruby>を、<ruby>毎月<rt>まいつき</rt></ruby><ruby>見<rt>み</rt></ruby>ることです。",
+   "zh": "那么该怎么办呢？首先是每个月查看信用卡和手机话费的账单明细。",
+   "en": "So what should you do? First, look at your card and phone bill statements every month.",
+   "t": [190.48, 196.58]
+  },
+  {
+   "ja": "<ruby>知<rt>し</rt></ruby>らない<ruby>支払<rt>しはら</rt></ruby>いを<ruby>見<rt>み</rt></ruby>つけたら、<ruby>一人<rt>ひとり</rt></ruby>で<ruby>悩<rt>なや</rt></ruby>まないで、188に<ruby>電話<rt>でんわ</rt></ruby>して<ruby>相談<rt>そうだん</rt></ruby>できます。",
+   "zh": "如果发现不认识的扣款，不要一个人烦恼，可以拨打188咨询。",
+   "en": "If you find a charge you don't recognize, don't worry about it alone: you can call 188 for advice.",
+   "t": [197.58, 202.48]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "ep200",
+ "lv": "N4-N3",
+ "date": "2026-10-03",
+ "title": "スガキヤ、ドムドムハンバーガーを子会社に",
+ "zh": "寿贺喜屋将Domdom汉堡收为子公司",
+ "en": "Sugakiya to make Dom Dom Hamburger a subsidiary",
+ "words": [
+  ["子会社", "こがいしゃ", "子公司", "subsidiary company"],
+  ["株", "かぶ", "股份，股票", "shares, stock"],
+  ["協力する", "きょうりょくする", "合作，协力", "to cooperate"],
+  ["場所", "ばしょ", "地方，场所", "place, location"],
+  ["中心", "ちゅうしん", "中心", "center, core"],
+  ["最初", "さいしょ", "最初，第一个", "first, beginning"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"],
+  ["一緒に", "いっしょに", "一起", "together"],
+  ["持ち帰り", "もちかえり", "外带，打包", "takeout"],
+  ["目指す", "めざす", "以……为目标", "to aim for"]
+ ],
+ "s": [
+  {
+   "ja": "ラーメンのチェーン<ruby>店<rt>みせ</rt></ruby>「スガキヤ」を<ruby>運営<rt>うんえい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>が、10<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>、「ドムドムハンバーガー」を<ruby>運営<rt>うんえい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>子会社<rt>こがいしゃ</rt></ruby>にしたと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "拉面连锁店「寿贺喜屋」的运营公司于10月2日宣布，已将运营「Domdom汉堡」的公司收为子公司。",
+   "en": "On October 2, the company that runs the ramen chain \"Sugakiya\" announced that it had made the company that runs \"Dom Dom Hamburger\" a subsidiary.",
+   "t": [18.23, 33.02]
+  },
+  {
+   "ja": "スガキヤの<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>名古屋市<rt>なごやし</rt></ruby>に、ドムドムの<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>本社<rt>ほんしゃ</rt></ruby>があります。",
+   "zh": "寿贺喜屋的公司总部在名古屋市，Dom Dom的公司总部在东京。",
+   "en": "Sugakiya's company is headquartered in Nagoya, and Dom Dom's company is headquartered in Tokyo.",
+   "t": [33.72, 42.02]
+  },
+  {
+   "ja": "スガキヤの<ruby>会社<rt>かいしゃ</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>に、ドムドムの<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>を50%<ruby>以上<rt>いじょう</rt></ruby><ruby>持<rt>も</rt></ruby>つようになりました。",
+   "zh": "寿贺喜屋的公司在9月30日持有了Domdom公司50%以上的股份。",
+   "en": "On September 30, Sugakiya's company came to hold more than 50% of the shares of Dom Dom's company.",
+   "t": [42.72, 54.12]
+  },
+  {
+   "ja": "2つの<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>から<ruby>協力<rt>きょうりょく</rt></ruby>してきました。",
+   "zh": "两家公司从去年12月开始一直在合作。",
+   "en": "The two companies have been working together since December last year.",
+   "t": [54.82, 61.85]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>には、<ruby>名古屋<rt>なごや</rt></ruby>の<ruby>大須<rt>おおす</rt></ruby>でスガキヤの<ruby>店<rt>みせ</rt></ruby>があった<ruby>場所<rt>ばしょ</rt></ruby>に、ドムドムの<ruby>店<rt>みせ</rt></ruby>ができました。",
+   "zh": "7月，在名古屋大须原来寿贺喜屋店铺所在的地方，开了一家Domdom的店。",
+   "en": "In July, a Dom Dom restaurant opened in Osu, Nagoya, where a Sugakiya restaurant used to be.",
+   "t": [62.55, 71.98]
+  },
+  {
+   "ja": "スガキヤは、<ruby>東海地方<rt>とうかいちほう</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、250<ruby>以上<rt>いじょう</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>があります。",
+   "zh": "寿贺喜屋以东海地区为中心，拥有250家以上的店铺。",
+   "en": "Sugakiya has more than 250 restaurants, mainly in the Tokai region.",
+   "t": [72.68, 81.3]
+  },
+  {
+   "ja": "ドムドムは、<ruby>関東<rt>かんとう</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、30ぐらいの<ruby>店<rt>みせ</rt></ruby>があります。",
+   "zh": "Dom Dom以关东为中心，有30家左右的店铺。",
+   "en": "Dom Dom has about 30 restaurants, mainly in the Kanto region.",
+   "t": [82, 89.54]
+  },
+  {
+   "ja": "ドムドムは1970<ruby>年<rt>ねん</rt></ruby>にできた、<ruby>日本<rt>にほん</rt></ruby>で<ruby>最初<rt>さいしょ</rt></ruby>のハンバーガーのチェーン<ruby>店<rt>みせ</rt></ruby>です。",
+   "zh": "Domdom创立于1970年，是日本第一家汉堡连锁店。",
+   "en": "Dom Dom, founded in 1970, is Japan's first hamburger chain.",
+   "t": [90.24, 99.33]
+  },
+  {
+   "ja": "スガキヤは10<ruby>月<rt>がつ</rt></ruby>、<ruby>神奈川県<rt>かながわけん</rt></ruby>に2つの<ruby>店<rt>みせ</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>く<ruby>予定<rt>よてい</rt></ruby>で、<ruby>関東<rt>かんとう</rt></ruby>に<ruby>店<rt>みせ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>すのは、およそ20<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "寿贺喜屋预定10月在神奈川县开2家店，这是时隔约20年再次在关东开店。",
+   "en": "Sugakiya plans to open two restaurants in Kanagawa Prefecture in October, its first restaurants in Kanto in about 20 years.",
+   "t": [100.03, 112.46]
+  },
+  {
+   "ja": "これから3<ruby>年<rt>ねん</rt></ruby>で、<ruby>関東<rt>かんとう</rt></ruby>に50の<ruby>店<rt>みせ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>す<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "计划今后3年在关东开50家店。",
+   "en": "It plans to open 50 restaurants in Kanto over the next 3 years.",
+   "t": [113.16, 120.03]
+  },
+  {
+   "ja": "<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>には、<ruby>初<rt>はじ</rt></ruby>めて<ruby>同<rt>おな</rt></ruby>じショッピングセンターの<ruby>中<rt>なか</rt></ruby>に、2つの<ruby>店<rt>みせ</rt></ruby>を<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>出<rt>だ</rt></ruby>す<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "明年春天，两家店预定首次一起开在同一个购物中心里。",
+   "en": "Next spring, it plans for the first time to open the two restaurants together in the same shopping center.",
+   "t": [120.73, 131.05]
+  },
+  {
+   "ja": "<ruby>持<rt>も</rt></ruby>ち<ruby>帰<rt>かえ</rt></ruby>りの<ruby>料理<rt>りょうり</rt></ruby>や、コロッケなどのサイドメニューも<ruby>増<rt>ふ</rt></ruby>やしていくということです。",
+   "zh": "据说今后还将增加外带料理和可乐饼等配菜。",
+   "en": "The company says it will also add more takeout dishes and side menu items such as croquettes.",
+   "t": [131.75, 140.05]
+  },
+  {
+   "ja": "スガキヤの<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>社長<rt>しゃちょう</rt></ruby>は、1000の<ruby>店<rt>みせ</rt></ruby>があるチェーンを<ruby>目指<rt>めざ</rt></ruby>すと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "寿贺喜屋公司的社长表示，目标是打造拥有1000家店铺的连锁。",
+   "en": "The president of Sugakiya's company says it aims to become a chain with 1,000 restaurants.",
+   "t": [140.75, 148.89]
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "id": "ep069",
+ "lv": "N5-N4",
+ "date": "2026-07-16",
+ "title": "福井県の鯖江市西山動物園でレッサーパンダの双子が誕生",
+ "zh": "福井鲭江市西山动物园小熊猫双胞胎诞生",
+ "en": "Red panda twins born at Nishiyama Zoo in Sabae, Fukui",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["赤ちゃん", "あかちゃん", "婴儿；宝宝", "baby"],
+  ["双子", "ふたご", "双胞胎", "twins"],
+  ["生まれる", "うまれる", "出生；诞生", "to be born"],
+  ["育つ", "そだつ", "成长；长大", "to grow up"],
+  ["育てる", "そだてる", "养育；抚养", "to raise; to bring up"],
+  ["飼育員", "しいくいん", "饲养员", "zookeeper; animal keeper"],
+  ["弱る", "よわる", "变弱；虚弱", "to weaken; to grow weak"],
+  ["名前", "なまえ", "名字", "name"],
+  ["木", "き", "树；树木", "tree"],
+  ["登る", "のぼる", "攀登；爬", "to climb"],
+  ["上手", "じょうず", "擅长；拿手", "good at; skilled"],
+  ["人気", "にんき", "受欢迎；人气", "popular; popularity"],
+  ["一般公開", "いっぱんこうかい", "向公众公开；公开展示", "opening to the public"],
+  ["予定", "よてい", "计划；预定", "plan; schedule"],
+  ["元気", "げんき", "健康；有精神", "healthy; energetic"],
+  ["動物", "どうぶつ", "动物", "animal"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>福井県<rt>ふくいけん</rt></ruby>の<ruby>鯖江<rt>さばえ</rt></ruby><ruby>市<rt>し</rt></ruby><ruby>西山<rt>にしやま</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>で、レッサーパンダの<ruby>赤<rt>あか</rt></ruby>ちゃんが2<ruby>頭<rt>とう</rt></ruby><ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "在福井县的鲭江市西山动物园，出生了2只小熊猫（小猫熊）宝宝。",
+   "en": "Two red panda cubs were born at Sabae City Nishiyama Zoo in Fukui Prefecture.",
+   "t": [22.31, 31.53]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんは<ruby>双子<rt>ふたご</rt></ruby>で、6<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれました。1<ruby>頭<rt>とう</rt></ruby><ruby>目<rt>め</rt></ruby>は<ruby>午後<rt>ごご</rt></ruby>4<ruby>時<rt>じ</rt></ruby>ごろ、2<ruby>頭<rt>とう</rt></ruby><ruby>目<rt>め</rt></ruby>は<ruby>午後<rt>ごご</rt></ruby>5<ruby>時<rt>じ</rt></ruby>ごろでした。",
+   "zh": "宝宝是双胞胎，于6月26日下午出生。第一只在下午4点左右，第二只在下午5点左右。",
+   "en": "The cubs are twins, born on the afternoon of June 26th. The first was born around 4 p.m., and the second around 5 p.m.",
+   "t": [32.23, 45.72]
+  },
+  {
+   "ja": "お<ruby>母<rt>かあ</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>は「かのこ」で、10<ruby>歳<rt>さい</rt></ruby>です。かのこは、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>多摩<rt>たま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "妈妈的名字叫“鹿乃子”，今年10岁。鹿乃子在东京的多摩动物公园出生。",
+   "en": "The mother's name is \"Kanoko,\" and she is 10 years old. Kanoko was born at Tama Zoological Park in Tokyo.",
+   "t": [46.42, 58.18]
+  },
+  {
+   "ja": "お<ruby>父<rt>とう</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>は「ライト」で、12<ruby>歳<rt>さい</rt></ruby>です。ライトは、この<ruby>鯖江<rt>さばえ</rt></ruby><ruby>市<rt>し</rt></ruby><ruby>西山<rt>にしやま</rt></ruby><ruby>動物園<rt>どうぶつえん</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "爸爸名叫“莱特”，12岁。莱特就出生在这家鲭江市西山动物园。",
+   "en": "The father's name is \"Light,\" and he is 12 years old. Light was born here at Sabae City Nishiyama Zoo.",
+   "t": [58.88, 71.04]
+  },
+  {
+   "ja": "2<ruby>頭<rt>とう</rt></ruby>のうち1<ruby>頭<rt>とう</rt></ruby>は、お<ruby>母<rt>かあ</rt></ruby>さんのおっぱいを<ruby>飲<rt>の</rt></ruby>んで<ruby>育<rt>そだ</rt></ruby>っています。",
+   "zh": "2只当中有1只，正在喝妈妈的奶长大。",
+   "en": "Of the two, one is growing up drinking its mother's milk.",
+   "t": [71.74, 78.94]
+  },
+  {
+   "ja": "もう1<ruby>頭<rt>とう</rt></ruby>は、<ruby>生<rt>う</rt></ruby>まれたあと<ruby>外<rt>そと</rt></ruby>で<ruby>弱<rt>よわ</rt></ruby>っていたので、<ruby>飼育員<rt>しいくいん</rt></ruby>がミルクをあげて<ruby>育<rt>そだ</rt></ruby>てています。",
+   "zh": "另外1只出生后在外面身体很虚弱，所以由饲养员喂奶抚养。",
+   "en": "The other was weak outside after it was born, so zookeepers are raising it by giving it milk.",
+   "t": [79.64, 89.56]
+  },
+  {
+   "ja": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>でレッサーパンダの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれたのは、4<ruby>年<rt>ねん</rt></ruby>ぶりです。これで、<ruby>園<rt>えん</rt></ruby>のレッサーパンダは<ruby>全部<rt>ぜんぶ</rt></ruby>で10<ruby>頭<rt>とう</rt></ruby>になりました。",
+   "zh": "这家动物园时隔4年再次有小熊猫宝宝出生。这样一来，园里的小熊猫一共有10只了。",
+   "en": "This is the first time in four years that red panda cubs have been born at this zoo. This brings the zoo's red pandas to 10 in total.",
+   "t": [90.26, 104.25]
+  },
+  {
+   "ja": "レッサーパンダは、<ruby>木<rt>き</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>るのが<ruby>上手<rt>じょうず</rt></ruby>で、<ruby>人気<rt>にんき</rt></ruby>がある<ruby>動物<rt>どうぶつ</rt></ruby>です。",
+   "zh": "小熊猫很擅长爬树，是很受欢迎的动物。",
+   "en": "Red pandas are good at climbing trees and are popular animals.",
+   "t": [104.95, 112.53]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんはまだ<ruby>小<rt>ちい</rt></ruby>さいので、<ruby>一般公開<rt>いっぱんこうかい</rt></ruby>は10<ruby>月<rt>がつ</rt></ruby>ごろの<ruby>予定<rt>よてい</rt></ruby>です。<ruby>元気<rt>げんき</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きくなってほしいですね。",
+   "zh": "宝宝还很小，预计10月左右对公众开放。希望它们健康长大。",
+   "en": "Because the cubs are still small, they are scheduled to be shown to the public around October. We hope they grow up big and healthy.",
+   "t": [113.23, 125.16]
+  }
+ ]
+}

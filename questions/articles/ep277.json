@@ -1,0 +1,78 @@
+{
+ "id": "ep277",
+ "lv": "N5-N4",
+ "date": "2026-11-11",
+ "title": "タッチしないで通れる改札、山手線の全駅に",
+ "zh": "手机不用刷也能过闸，JR东日本推出新检票口",
+ "en": "JR East to bring touch-free walk-through ticket gates to Yamanote Line",
+ "words": [
+  ["改札", "かいさつ", "检票口", "ticket gate"],
+  ["通る", "とおる", "通过，经过", "to go through; to pass"],
+  ["開く", "あく", "打开，开", "to open"],
+  ["必要", "ひつよう", "必要，需要", "necessary; needed"],
+  ["試しに", "ためしに", "试着，试一试", "as a trial; to try out"],
+  ["荷物", "にもつ", "行李，随身物品", "luggage; bags"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>新<rt>あたら</rt></ruby>しい「ウォークスルー<ruby>改札<rt>かいさつ</rt></ruby>」を<ruby>始<rt>はじ</rt></ruby>めると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JR东日本宣布将推出新的“步行通过式检票口”。",
+   "en": "JR East announced that it will start new \"walk-through ticket gates.\"",
+   "t": [14.46, 23.68]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>の<ruby>改札<rt>かいさつ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>るとき、ICカードやスマホを<ruby>機械<rt>きかい</rt></ruby>にタッチします。",
+   "zh": "现在，通过车站检票口时，要把IC卡或手机贴在机器上。",
+   "en": "Now, when you go through a station ticket gate, you touch an IC card or a smartphone to the machine.",
+   "t": [24.38, 33.81]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>改札<rt>かいさつ</rt></ruby>では、タッチしなくても、<ruby>歩<rt>ある</rt></ruby>いたまま<ruby>通<rt>とお</rt></ruby>ることができます。",
+   "zh": "新的检票口不用刷卡，边走就能通过。",
+   "en": "With the new gates, you can walk straight through without touching anything.",
+   "t": [34.51, 42.74]
+  },
+  {
+   "ja": "スマホをポケットやかばんに<ruby>入<rt>い</rt></ruby>れたままでも、ゲートが<ruby>開<rt>あ</rt></ruby>きます。",
+   "zh": "即使手机放在口袋或包里，闸门也会打开。",
+   "en": "The gate opens even if your smartphone stays in your pocket or bag.",
+   "t": [43.44, 50.26]
+  },
+  {
+   "ja": "<ruby>使<rt>つか</rt></ruby>うには、モバイルSuicaを<ruby>入<rt>い</rt></ruby>れた、<ruby>決<rt>き</rt></ruby>まったスマホが<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "使用时，需要装有“移动Suica”的指定手机。",
+   "en": "To use it, you need a designated smartphone with Mobile Suica on it.",
+   "t": [50.96, 58.54]
+  },
+  {
+   "ja": "<ruby>顔<rt>かお</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>登録<rt>とうろく</rt></ruby>する<ruby>必要<rt>ひつよう</rt></ruby>はありません。",
+   "zh": "不需要登记面部照片。",
+   "en": "You do not need to register a photo of your face.",
+   "t": [59.24, 64.38]
+  },
+  {
+   "ja": "2027<ruby>年<rt>ねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>からは、<ruby>東京<rt>とうきょう</rt></ruby>や<ruby>新宿<rt>しんじゅく</rt></ruby>など14の<ruby>駅<rt>えき</rt></ruby>で、およそ400<ruby>人<rt>にん</rt></ruby>が<ruby>試<rt>ため</rt></ruby>しに<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "从2027年4月起，约400人将在东京、新宿等14个车站试用。",
+   "en": "From April 2027, about 400 people will try it out at 14 stations, such as Tokyo and Shinjuku.",
+   "t": [65.08, 77]
+  },
+  {
+   "ja": "そして2028<ruby>年<rt>ねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>から、<ruby>山手線<rt>やまのてせん</rt></ruby>のすべての<ruby>駅<rt>えき</rt></ruby>など、40の<ruby>駅<rt>えき</rt></ruby>で<ruby>使<rt>つか</rt></ruby>えるようになります。",
+   "zh": "然后从2028年春天起，山手线所有车站等40个车站都可以使用。",
+   "en": "Then from spring 2028, it will be usable at 40 stations, including every station on the Yamanote Line.",
+   "t": [77.7, 88.74]
+  },
+  {
+   "ja": "<ruby>社長<rt>しゃちょう</rt></ruby>は、<ruby>大<rt>おお</rt></ruby>きな<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>や、ベビーカーを<ruby>押<rt>お</rt></ruby>している<ruby>人<rt>ひと</rt></ruby>も、<ruby>楽<rt>らく</rt></ruby>に<ruby>通<rt>とお</rt></ruby>れるようになると<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "社长表示，提着大件行李的人和推着婴儿车的人也能轻松通过。",
+   "en": "The company president said people carrying big bags or pushing strollers will also be able to get through easily.",
+   "t": [89.44, 100.89]
+  },
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、2032<ruby>年<rt>ねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>までに、およそ550の<ruby>駅<rt>えき</rt></ruby>で<ruby>使<rt>つか</rt></ruby>えるようにしたいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "JR东日本希望到2032年3月前，让约550个车站都能使用。",
+   "en": "JR East hopes to make it usable at about 550 stations by March 2032.",
+   "t": [101.59, 114.24]
+  }
+ ]
+}

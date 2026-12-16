@@ -1,0 +1,208 @@
+{
+ "id": "nh037",
+ "lv": "N3-N2",
+ "date": "2026-12-12",
+ "title": "楽天証券、情報漏れで1人2000円のおわび　対象は271万件",
+ "zh": "乐天证券信息泄露，每人2000日元致歉金 涉及271万件",
+ "en": "Rakuten Securities leak: ¥2,000 apology each for 2.71 million customers",
+ "words": [
+  ["漏れる", "もれる", "泄漏，泄露", "to leak"],
+  ["顧客", "こきゃく", "顾客，客户", "customer, client"],
+  ["資産", "しさん", "资产", "assets"],
+  ["見舞金", "みまいきん", "慰问金", "consolation payment"],
+  ["承認", "しょうにん", "批准，认可", "approval"],
+  ["追いつく", "おいつく", "赶上，跟上", "to catch up, to keep up"],
+  ["補償", "ほしょう", "赔偿，补偿", "compensation"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "見舞金を受け取るのは、およそ何件の顧客ですか。",
+   "およそ271万件です。資産や年収に関する情報が漏れた顧客です。"
+  ],
+  [
+   "見舞金は、1人いくら相当ですか。",
+   "2000円相当です。合わせて、およそ54億円になります。"
+  ],
+  [
+   "会社は、システムのテストに何を使っていましたか。",
+   "顧客の本当のデータを、そのまま使っていました。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "ネット<ruby>証券<rt>しょうけん</rt></ruby><ruby>大手<rt>おおて</rt></ruby>の<ruby>楽天<rt>らくてん</rt></ruby><ruby>証券<rt>しょうけん</rt></ruby>は11<ruby>日<rt>にち</rt></ruby>、<ruby>記者会見<rt>きしゃかいけん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>き、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>漏<rt>も</rt></ruby>れた<ruby>問題<rt>もんだい</rt></ruby>について<ruby>説明<rt>せつめい</rt></ruby>しました。",
+   "zh": "网络证券巨头乐天证券11日召开记者会，就客户信息外泄一事作了说明。",
+   "en": "Major online brokerage Rakuten Securities held a press conference on the 11th to explain the leak of customer information.",
+   "t": [18.17, 26.57]
+  },
+  {
+   "ja": "<ruby>楽天<rt>らくてん</rt></ruby><ruby>証券<rt>しょうけん</rt></ruby>は<ruby>先月<rt>せんげつ</rt></ruby>、<ruby>不正<rt>ふせい</rt></ruby>アクセスを<ruby>受<rt>う</rt></ruby>けて、<ruby>顧客<rt>こきゃく</rt></ruby>などの<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたと<ruby>発表<rt>はっぴょう</rt></ruby>していました。",
+   "zh": "乐天证券上个月宣布，因遭到非法访问，客户等的信息被泄露。",
+   "en": "Last month, Rakuten Securities announced that it had suffered unauthorized access and that information on customers and others had leaked.",
+   "t": [27.27, 32.77]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>や<ruby>住所<rt>じゅうしょ</rt></ruby>などの<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたのは、およそ441<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>です。",
+   "zh": "姓名、地址等个人信息被泄露的约有441万件。",
+   "en": "Personal information such as names and addresses leaked for about 4.41 million records.",
+   "t": [23.37, 38.47]
+  },
+  {
+   "ja": "この<ruby>中<rt>なか</rt></ruby>には、<ruby>口座<rt>こうざ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っていない<ruby>人<rt>ひと</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>も、およそ119<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby><ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "其中还包括约119万件未开户者的信息。",
+   "en": "These include about 1.19 million records of people who never opened an account.",
+   "t": [39.17, 44.17]
+  },
+  {
+   "ja": "このうち、およそ271<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>では、<ruby>資産<rt>しさん</rt></ruby>や<ruby>年収<rt>ねんしゅう</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>情報<rt>じょうほう</rt></ruby>も<ruby>漏<rt>も</rt></ruby>れていました。",
+   "zh": "其中约271万件还泄露了与资产和年收入有关的信息。",
+   "en": "Of these, about 2.71 million also had information about assets or annual income leaked.",
+   "t": [44.87, 50.57]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、この271<ruby>万<rt>まん</rt></ruby><ruby>件<rt>けん</rt></ruby>の<ruby>顧客<rt>こきゃく</rt></ruby>に、おわびとして、<ruby>1人<rt>ひとり</rt></ruby>2000<ruby>円<rt>えん</rt></ruby><ruby>相当<rt>そうとう</rt></ruby>の<ruby>見舞金<rt>みまいきん</rt></ruby>を<ruby>支払<rt>しはら</rt></ruby>うと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "公司宣布，将向这271万件对应的客户每人支付相当于2000日元的慰问金，以表歉意。",
+   "en": "The company announced it will pay these 2.71 million customers a consolation payment worth 2,000 yen each as an apology.",
+   "t": [51.17, 58.67]
+  },
+  {
+   "ja": "<ruby>合<rt>あ</rt></ruby>わせると、およそ54<ruby>億円<rt>おくえん</rt></ruby>になります。",
+   "zh": "合计约为54亿日元。",
+   "en": "In total, that comes to about 5.4 billion yen.",
+   "t": [59.37, 61.87]
+  },
+  {
+   "ja": "<ruby>支払<rt>しはら</rt></ruby>いの<ruby>方法<rt>ほうほう</rt></ruby>や<ruby>時期<rt>じき</rt></ruby>は、<ruby>決<rt>き</rt></ruby>まり<ruby>次第<rt>しだい</rt></ruby>、<ruby>一人一人<rt>ひとりひとり</rt></ruby>に<ruby>知<rt>し</rt></ruby>らせるということです。",
+   "zh": "支付方式和时间一经确定，将逐一通知每位客户。",
+   "en": "The method and timing of payment will be told to each person once decided.",
+   "t": [62.47, 66.57]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>によりますと、システムのテストに、<ruby>顧客<rt>こきゃく</rt></ruby>の<ruby>本当<rt>ほんとう</rt></ruby>のデータを、そのまま<ruby>使<rt>つか</rt></ruby>っていました。",
+   "zh": "据公司介绍，他们在系统测试中直接使用了客户的真实数据。",
+   "en": "According to the company, it had been using real customer data as-is to test its systems.",
+   "t": [67.37, 72.47]
+  },
+  {
+   "ja": "このテストの<ruby>環境<rt>かんきょう</rt></ruby>には<ruby>守<rt>まも</rt></ruby>りが<ruby>弱<rt>よわ</rt></ruby>いところがあり、そこから<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受<rt>う</rt></ruby>けたということです。",
+   "zh": "这个测试环境存在防护薄弱之处，攻击就是从那里进来的。",
+   "en": "This test environment had a weak spot in its defenses, and the attack came in through there, it said.",
+   "t": [73.17, 77.97]
+  },
+  {
+   "ja": "<ruby>本当<rt>ほんとう</rt></ruby>のデータを<ruby>使<rt>つか</rt></ruby>ったテストは、<ruby>必要<rt>ひつよう</rt></ruby>な<ruby>役員<rt>やくいん</rt></ruby>の<ruby>承認<rt>しょうにん</rt></ruby>を<ruby>受<rt>う</rt></ruby>けずに<ruby>行<rt>おこな</rt></ruby>われていました。",
+   "zh": "使用真实数据的测试，是在没有获得必要的高管批准的情况下进行的。",
+   "en": "The tests using real data were carried out without the required approval from executives.",
+   "t": [78.57, 83.27]
+  },
+  {
+   "ja": "パスワードや<ruby>暗証番号<rt>あんしょうばんごう</rt></ruby>は<ruby>漏<rt>も</rt></ruby>れておらず、<ruby>今<rt>いま</rt></ruby>のところ、<ruby>不正<rt>ふせい</rt></ruby>な<ruby>取引<rt>とりひき</rt></ruby>は<ruby>確認<rt>かくにん</rt></ruby>されていないということです。",
+   "zh": "密码和交易密码没有泄露，目前尚未发现非法交易。",
+   "en": "Passwords and PINs did not leak, and no fraudulent trades have been confirmed so far, it said.",
+   "t": [83.97, 89.57]
+  },
+  {
+   "ja": "<ruby>楠<rt>くすのき</rt></ruby><ruby>雄治<rt>ゆうじ</rt></ruby><ruby>社長<rt>しゃちょう</rt></ruby>は、<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きくなる<ruby>中<rt>なか</rt></ruby>で、セキュリティへの<ruby>投資<rt>とうし</rt></ruby>が<ruby>追<rt>お</rt></ruby>いついていなかった<ruby>可能性<rt>かのうせい</rt></ruby>があると<ruby>述<rt>の</rt></ruby>べました。",
+   "zh": "楠雄治社长表示，在公司迅速扩大的过程中，对安全的投入可能没有跟上。",
+   "en": "President Yuji Kusunoki said investment in security may not have kept up as the company grew rapidly.",
+   "t": [90.17, 97.37]
+  },
+  {
+   "ja": "2000<ruby>円<rt>えん</rt></ruby>という<ruby>金額<rt>きんがく</rt></ruby>については、「<ruby>当社<rt>とうしゃ</rt></ruby>としてのおわびの<ruby>気持<rt>きも</rt></ruby>ちを、<ruby>少<rt>すこ</rt></ruby>しでも<ruby>形<rt>かたち</rt></ruby>にしたい」と<ruby>説明<rt>せつめい</rt></ruby>しました。",
+   "zh": "关于2000日元这一金额，他解释说：“希望多少能把公司的歉意化为实际行动。”",
+   "en": "On the 2,000-yen amount, he explained, \"We want to give our apology at least some concrete form.\"",
+   "t": [98.17, 104.17]
+  },
+  {
+   "ja": "<ruby>実際<rt>じっさい</rt></ruby>に<ruby>被害<rt>ひがい</rt></ruby>が<ruby>出<rt>で</rt></ruby>た<ruby>場合<rt>ばあい</rt></ruby>は、<ruby>一人一人<rt>ひとりひとり</rt></ruby>の<ruby>事情<rt>じじょう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて、<ruby>補償<rt>ほしょう</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えるとしています。",
+   "zh": "如果出现实际损失，公司表示将根据每个人的具体情况考虑赔偿。",
+   "en": "If actual damage occurs, the company says it will consider compensation according to each person’s circumstances.",
+   "t": [104.87, 109.57]
+  },
+  {
+   "ja": "<ruby>楽天<rt>らくてん</rt></ruby><ruby>証券<rt>しょうけん</rt></ruby>は、インターネットで<ruby>株<rt>かぶ</rt></ruby>や<ruby>投資信託<rt>とうししんたく</rt></ruby>を<ruby>買<rt>か</rt></ruby>うことができる、<ruby>大手<rt>おおて</rt></ruby>の<ruby>証券会社<rt>しょうけんがいしゃ</rt></ruby>です。",
+   "zh": "乐天证券是一家可以在网上买股票和投资信托的大型证券公司。",
+   "en": "Rakuten Securities is a major brokerage where you can buy stocks and investment trusts online.",
+   "t": [111.12, 117.32]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby><ruby>漏<rt>も</rt></ruby>れた<ruby>情報<rt>じょうほう</rt></ruby>は、<ruby>名前<rt>なまえ</rt></ruby>や<ruby>住所<rt>じゅうしょ</rt></ruby>だけではありませんでした。",
+   "zh": "这次泄露的信息不只是姓名和地址。",
+   "en": "The information that leaked this time was not just names and addresses.",
+   "t": [118.32, 122.02]
+  },
+  {
+   "ja": "<ruby>人<rt>ひと</rt></ruby>によっては、<ruby>資産<rt>しさん</rt></ruby>や<ruby>年収<rt>ねんしゅう</rt></ruby>が、だいたいどのくらいかという<ruby>情報<rt>じょうほう</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>まれていました。",
+   "zh": "对一些人来说，还包括资产和年收入大概有多少的信息。",
+   "en": "For some people, it also included roughly how much they have in assets or earn in a year.",
+   "t": [122.82, 128.12]
+  },
+  {
+   "ja": "<ruby>会見<rt>かいけん</rt></ruby>では、<ruby>記者<rt>きしゃ</rt></ruby>から、<ruby>強盗<rt>ごうとう</rt></ruby>や<ruby>詐欺<rt>さぎ</rt></ruby>の<ruby>被害<rt>ひがい</rt></ruby>を<ruby>心配<rt>しんぱい</rt></ruby>する<ruby>質問<rt>しつもん</rt></ruby>も<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "记者会上，有记者提问，担心会引发抢劫和诈骗。",
+   "en": "At the press conference, a reporter asked about worries over robbery and fraud.",
+   "t": [129.12, 133.82]
+  },
+  {
+   "ja": "<ruby>住所<rt>じゅうしょ</rt></ruby>と<ruby>資産<rt>しさん</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>がいっしょに<ruby>漏<rt>も</rt></ruby>れると、お<ruby>金<rt>きん</rt></ruby>を<ruby>持<rt>も</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>が<ruby>狙<rt>ねら</rt></ruby>われるかもしれない、という<ruby>心配<rt>しんぱい</rt></ruby>です。",
+   "zh": "地址和资产信息一起泄露的话，有钱人可能会成为目标——这就是人们的担心。",
+   "en": "The worry is that when addresses and asset information leak together, people with money could be targeted.",
+   "t": [134.62, 140.32]
+  },
+  {
+   "ja": "カードの<ruby>番号<rt>ばんごう</rt></ruby>なら<ruby>変<rt>か</rt></ruby>えられますが、<ruby>住所<rt>じゅうしょ</rt></ruby>や<ruby>資産<rt>しさん</rt></ruby>は、<ruby>簡単<rt>かんたん</rt></ruby>には<ruby>変<rt>か</rt></ruby>えられないからです。",
+   "zh": "因为银行卡号可以换，但地址和资产却没法轻易改变。",
+   "en": "That is because a card number can be changed, but an address or assets cannot easily be changed.",
+   "t": [141.12, 146.32]
+  },
+  {
+   "ja": "そして、おわびの<ruby>見舞金<rt>みまいきん</rt></ruby>は、<ruby>1人<rt>ひとり</rt></ruby>2000<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "而致歉的慰问金是每人2000日元。",
+   "en": "And the apology payment is 2,000 yen per person.",
+   "t": [147.12, 150.82]
+  },
+  {
+   "ja": "ほかの<ruby>会社<rt>かいしゃ</rt></ruby>では5000<ruby>円<rt>えん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>った<ruby>例<rt>れい</rt></ruby>もあり、<ruby>会見<rt>かいけん</rt></ruby>では、なぜ2000<ruby>円<rt>えん</rt></ruby>なのかという<ruby>質問<rt>しつもん</rt></ruby>も<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "其他公司也有支付5000日元的例子，所以记者会上也有人问为什么是2000日元。",
+   "en": "Other companies have paid 5,000 yen, and at the press conference someone asked why it was 2,000 yen.",
+   "t": [151.72, 157.42]
+  },
+  {
+   "ja": "<ruby>社長<rt>しゃちょう</rt></ruby>は、<ruby>金額<rt>きんがく</rt></ruby>をどう<ruby>計算<rt>けいさん</rt></ruby>したかは<ruby>示<rt>しめ</rt></ruby>さずに、「おわびの<ruby>気持<rt>きも</rt></ruby>ち」だと<ruby>答<rt>こた</rt></ruby>えました。",
+   "zh": "社长没有说明金额是怎么算出来的，只回答说这是“歉意”。",
+   "en": "The president did not say how the amount was calculated, answering that it was a sign of apology.",
+   "t": [158.32, 164.02]
+  },
+  {
+   "ja": "2000<ruby>円<rt>えん</rt></ruby>を<ruby>多<rt>おお</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>うか、<ruby>少<rt>すく</rt></ruby>ないと<ruby>思<rt>おも</rt></ruby>うかは、<ruby>人<rt>ひと</rt></ruby>によって<ruby>違<rt>ちが</rt></ruby>うでしょう。",
+   "zh": "觉得2000日元多还是少，因人而异吧。",
+   "en": "Whether 2,000 yen feels like a lot or a little will differ from person to person.",
+   "t": [164.82, 168.52]
+  },
+  {
+   "ja": "ただ、もう<ruby>一<rt>ひと</rt></ruby>つ<ruby>大事<rt>だいじ</rt></ruby>なのは、なぜ<ruby>漏<rt>も</rt></ruby>れたのかということです。",
+   "zh": "不过，另一件重要的事，是信息为什么会泄露。",
+   "en": "But another important point is why it leaked.",
+   "t": [169.32, 173.42]
+  },
+  {
+   "ja": "<ruby>本当<rt>ほんとう</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんのデータを、<ruby>守<rt>まも</rt></ruby>りの<ruby>弱<rt>よわ</rt></ruby>いテストの<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>使<rt>つか</rt></ruby>っていて、そこを<ruby>狙<rt>ねら</rt></ruby>われました。",
+   "zh": "他们在防护薄弱的测试环境里使用了真实客户的数据，结果那里被盯上了。",
+   "en": "Real customer data was being used in a poorly protected test area, and that is where the attack hit.",
+   "t": [174.12, 179.52]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、これからは、テストに<ruby>本当<rt>ほんとう</rt></ruby>のデータを<ruby>使<rt>つか</rt></ruby>わずに、<ruby>本物<rt>ほんもの</rt></ruby>ではないデータを<ruby>使<rt>つか</rt></ruby>うと<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "公司决定今后测试时不再用真实数据，而是使用非真实的数据。",
+   "en": "The company has decided that from now on it will test with data that is not real, instead of real data.",
+   "t": [180.22, 186.02]
+  },
+  {
+   "ja": "<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れたあとは、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った、うそのメールや<ruby>電話<rt>でんわ</rt></ruby>が<ruby>来<rt>く</rt></ruby>ることもあります。<ruby>知<rt>し</rt></ruby>らないリンクは<ruby>押<rt>お</rt></ruby>さないなど、<ruby>気<rt>き</rt></ruby>をつけたいですね。",
+   "zh": "信息泄露之后，可能会收到冒用公司名义的虚假邮件和电话。不点陌生链接等，要多加小心。",
+   "en": "After a leak, fake emails and calls using the company’s name can arrive. It is wise to be careful, for example by not tapping unknown links.",
+   "t": [186.92, 195.42]
+  }
+ ]
+}

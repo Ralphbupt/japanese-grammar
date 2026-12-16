@@ -1,0 +1,79 @@
+{
+ "id": "ep265",
+ "lv": "N5-N4",
+ "date": "2026-11-05",
+ "title": "日本で唯一のラッコ、鳥羽水族館で見られなくなる",
+ "zh": "日本仅有的海獭暂停展出，鸟羽水族馆",
+ "en": "Japan's only sea otters taken off display at Toba Aquarium",
+ "words": [
+  ["調子", "ちょうし", "状态，情况", "condition, shape"],
+  ["うまく", "うまく", "好好地，顺利地", "well, skillfully"],
+  ["減る", "へる", "减少", "to decrease, to go down"],
+  ["治療", "ちりょう", "治疗", "medical treatment"],
+  ["世話", "せわ", "照顾，照料", "care, looking after"],
+  ["しばらく", "しばらく", "暂时，一段时间", "for a while"],
+  ["知らせる", "しらせる", "通知，告知", "to let someone know, to inform"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>三重県<rt>みえけん</rt></ruby>の<ruby>鳥羽<rt>とば</rt></ruby><ruby>水族館<rt>すいぞくかん</rt></ruby>で、11<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>から、<ruby>人気<rt>にんき</rt></ruby>のラッコを<ruby>見<rt>み</rt></ruby>ることができなくなりました。",
+   "zh": "三重县的鸟羽水族馆从11月4日起看不到人气很高的海獭了。",
+   "en": "From November 4, visitors can no longer see the popular sea otters at Toba Aquarium in Mie Prefecture.",
+   "t": [18.4, 28.48]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>にいる18<ruby>歳<rt>さい</rt></ruby>のメスのラッコ、「キラ」の<ruby>体<rt>からだ</rt></ruby>の<ruby>調子<rt>ちょうし</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いからです。",
+   "zh": "这是因为水族馆里18岁的雌性海獭“基拉”身体状况不好。",
+   "en": "This is because Kira, an 18-year-old female sea otter at the aquarium, is in poor health.",
+   "t": [29.18, 37.96]
+  },
+  {
+   "ja": "「キラ」は、8<ruby>月<rt>がつ</rt></ruby>ごろから、<ruby>体<rt>からだ</rt></ruby>をうまく<ruby>動<rt>うご</rt></ruby>かすことができなくなってきました。",
+   "zh": "从8月前后开始，“基拉”渐渐无法很好地活动身体了。",
+   "en": "Since around August, Kira has gradually become unable to move her body well.",
+   "t": [38.66, 47.23]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>は、<ruby>体重<rt>たいじゅう</rt></ruby>も<ruby>減<rt>へ</rt></ruby>ってきています。",
+   "zh": "最近，体重也在逐渐下降。",
+   "en": "Recently, her weight has also been going down.",
+   "t": [47.93, 53.02]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、「キラ」の<ruby>治療<rt>ちりょう</rt></ruby>と<ruby>世話<rt>せわ</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けています。",
+   "zh": "水族馆目前正在继续为“基拉”治疗和照顾它。",
+   "en": "The aquarium is now continuing to treat and care for Kira.",
+   "t": [53.72, 60.27]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>から、<ruby>日本<rt>にほん</rt></ruby>でラッコがいる<ruby>水族館<rt>すいぞくかん</rt></ruby>は、ここだけになりました。",
+   "zh": "从去年1月起，日本有海獭的水族馆就只剩这一家了。",
+   "en": "Since January last year, this has been the only aquarium in Japan with sea otters.",
+   "t": [60.97, 69.42]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>には、22<ruby>歳<rt>さい</rt></ruby>の「メイ」と18<ruby>歳<rt>さい</rt></ruby>の「キラ」の2<ruby>匹<rt>ひき</rt></ruby>のラッコがいます。",
+   "zh": "水族馆里有两只海獭：22岁的“梅”和18岁的“基拉”。",
+   "en": "The aquarium has two sea otters: Mei, who is 22, and Kira, who is 18.",
+   "t": [70.12, 79.12]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>は、2<ruby>匹<rt>ひき</rt></ruby>とも、しばらく<ruby>見<rt>み</rt></ruby>ることができないと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "水族馆宣布，两只海獭暂时都看不到了。",
+   "en": "The aquarium announced that neither of the two can be seen for a while.",
+   "t": [79.82, 88.05]
+  },
+  {
+   "ja": "インターネットで<ruby>見<rt>み</rt></ruby>ることができるライブ<ruby>配信<rt>はいしん</rt></ruby>も、しばらく<ruby>休<rt>やす</rt></ruby>みます。",
+   "zh": "在网上可以观看的直播也暂停一段时间。",
+   "en": "The live stream that people can watch on the internet will also be paused for a while.",
+   "t": [88.75, 96.07]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>は、また<ruby>見<rt>み</rt></ruby>ることができるようになったときに、もう<ruby>一度<rt>いちど</rt></ruby><ruby>知<rt>し</rt></ruby>らせると<ruby>言<rt>い</rt></ruby>っています。",
+   "zh": "水族馆表示，等到可以再次参观时，会再通知大家。",
+   "en": "The aquarium says it will let people know when they can see the otters again.",
+   "t": [96.77, 106.2]
+  }
+ ]
+}

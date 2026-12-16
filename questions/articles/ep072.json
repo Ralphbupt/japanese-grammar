@@ -1,0 +1,104 @@
+{
+ "id": "ep072",
+ "lv": "N4-N3",
+ "date": "2026-07-17",
+ "title": "日本人で初めてノーベル生理学・医学賞を受賞した生物学者の利根川進さんが死去",
+ "zh": "日本首位诺贝尔生理学或医学奖得主利根川进去世",
+ "en": "Susumu Tonegawa, Japan's first Nobel laureate in medicine, dies",
+ "words": [
+  ["受賞", "じゅしょう", "获奖；获得奖项", "to win / receive a prize"],
+  ["生物学者", "せいぶつがくしゃ", "生物学家", "biologist"],
+  ["免疫", "めんえき", "免疫", "immunity"],
+  ["仕組み", "しくみ", "机制；构造", "mechanism; structure"],
+  ["遺伝子", "いでんし", "基因", "gene"],
+  ["抗体", "こうたい", "抗体", "antibody"],
+  ["発見", "はっけん", "发现", "discovery; to discover"],
+  ["常識", "じょうしき", "常识", "common knowledge; common sense"],
+  ["分野", "ぶんや", "领域", "field; area"],
+  ["挑む", "いどむ", "挑战；挑起", "to take on; challenge"],
+  ["記憶", "きおく", "记忆", "memory"],
+  ["貢献", "こうけん", "贡献", "contribution"],
+  ["業績", "ぎょうせき", "业绩；成就", "achievements; accomplishments"],
+  ["姿勢", "しせい", "姿态；态度", "attitude; stance"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本人<rt>にほんじん</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてノーベル<ruby>生理学<rt>せいりがく</rt></ruby>・<ruby>医学<rt>いがく</rt></ruby><ruby>賞<rt>しょう</rt></ruby>を<ruby>受賞<rt>じゅしょう</rt></ruby>した、<ruby>生物学者<rt>せいぶつがくしゃ</rt></ruby>の<ruby>利根川<rt>とねがわ</rt></ruby><ruby>進<rt>すすむ</rt></ruby>さんが<ruby>亡<rt>な</rt></ruby>くなりました。86<ruby>歳<rt>さい</rt></ruby>でした。",
+   "zh": "日本首位获得诺贝尔生理学或医学奖的生物学家利根川进去世了，享年86岁。",
+   "en": "Biologist Susumu Tonegawa, the first Japanese person to win the Nobel Prize in Physiology or Medicine, has died. He was 86 years old.",
+   "t": [23.06, 37.86]
+  },
+  {
+   "ja": "<ruby>京都大学<rt>きょうとだいがく</rt></ruby>が7<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。<ruby>利根川<rt>とねがわ</rt></ruby>さんは、7<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>に<ruby>亡<rt>な</rt></ruby>くなったということです。",
+   "zh": "京都大学于7月16日公布。据说利根川先生于7月11日去世。",
+   "en": "Kyoto University announced it on July 16th. Tonegawa reportedly died on July 11th.",
+   "t": [38.56, 51.79]
+  },
+  {
+   "ja": "<ruby>利根川<rt>とねがわ</rt></ruby>さんは1939<ruby>年<rt>ねん</rt></ruby>に<ruby>名古屋市<rt>なごやし</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれ、<ruby>京都大学<rt>きょうとだいがく</rt></ruby>で<ruby>学<rt>まな</rt></ruby>んだあと、アメリカに<ruby>渡<rt>わた</rt></ruby>って<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けました。",
+   "zh": "利根川先生1939年生于名古屋市，在京都大学学习后前往美国继续研究。",
+   "en": "Tonegawa was born in Nagoya in 1939, and after studying at Kyoto University, he went to America and continued his research.",
+   "t": [52.49, 65.42]
+  },
+  {
+   "ja": "そして、<ruby>体<rt>からだ</rt></ruby>を<ruby>病気<rt>びょうき</rt></ruby>から<ruby>守<rt>まも</rt></ruby>る「<ruby>免疫<rt>めんえき</rt></ruby>」の<ruby>仕組<rt>しく</rt></ruby>みを、<ruby>遺伝子<rt>いでんし</rt></ruby>のレベルで<ruby>明<rt>あき</rt></ruby>らかにしました。",
+   "zh": "然后，他在基因层面阐明了保护身体免受疾病侵害的「免疫」机制。",
+   "en": "And he revealed, at the level of genes, the mechanism of \"immunity,\" which protects the body from disease.",
+   "t": [66.12, 75.92]
+  },
+  {
+   "ja": "<ruby>人<rt>ひと</rt></ruby>の<ruby>体<rt>からだ</rt></ruby>は、たくさんの<ruby>種類<rt>しゅるい</rt></ruby>の「<ruby>抗体<rt>こうたい</rt></ruby>」を<ruby>作<rt>つく</rt></ruby>って、いろいろな<ruby>病気<rt>びょうき</rt></ruby>とたたかっています。",
+   "zh": "人体制造许多种类的「抗体」，与各种疾病作斗争。",
+   "en": "The human body makes many kinds of \"antibodies\" to fight various diseases.",
+   "t": [76.62, 86.1]
+  },
+  {
+   "ja": "<ruby>利根川<rt>とねがわ</rt></ruby>さんは、<ruby>少<rt>すく</rt></ruby>ない<ruby>数<rt>かず</rt></ruby>の<ruby>遺伝子<rt>いでんし</rt></ruby>が<ruby>組<rt>く</rt></ruby>み<ruby>合<rt>あ</rt></ruby>わさることで、ほぼ<ruby>無限<rt>むげん</rt></ruby>の<ruby>種類<rt>しゅるい</rt></ruby>の<ruby>抗体<rt>こうたい</rt></ruby>が<ruby>作<rt>つく</rt></ruby>られることを<ruby>発見<rt>はっけん</rt></ruby>しました。",
+   "zh": "利根川先生发现，少量基因通过组合，可以制造出几乎无限种类的抗体。",
+   "en": "Tonegawa discovered that a nearly unlimited variety of antibodies is made by combining a small number of genes.",
+   "t": [86.8, 98.84]
+  },
+  {
+   "ja": "この<ruby>研究<rt>けんきゅう</rt></ruby>は1976<ruby>年<rt>ねん</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>され、それまでの<ruby>生物学<rt>せいぶつがく</rt></ruby>の<ruby>常識<rt>じょうしき</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>えました。",
+   "zh": "这项研究于1976年发表，大大改变了此前生物学的常识。",
+   "en": "This research was published in 1976 and greatly changed the common understanding of biology up to then.",
+   "t": [99.54, 110.7]
+  },
+  {
+   "ja": "そして1987<ruby>年<rt>ねん</rt></ruby>、<ruby>利根川<rt>とねがわ</rt></ruby>さんは<ruby>日本人<rt>にほんじん</rt></ruby>として<ruby>初<rt>はじ</rt></ruby>めて、ノーベル<ruby>生理学<rt>せいりがく</rt></ruby>・<ruby>医学<rt>いがく</rt></ruby><ruby>賞<rt>しょう</rt></ruby>を<ruby>受賞<rt>じゅしょう</rt></ruby>しました。",
+   "zh": "然后在1987年，利根川先生作为日本人首次获得诺贝尔生理学或医学奖。",
+   "en": "And in 1987, Tonegawa became the first Japanese person to win the Nobel Prize in Physiology or Medicine.",
+   "t": [111.4, 124.36]
+  },
+  {
+   "ja": "その<ruby>後<rt>ご</rt></ruby>は<ruby>研究<rt>けんきゅう</rt></ruby>の<ruby>場<rt>ば</rt></ruby>をアメリカのマサチューセッツ<ruby>工科大学<rt>こうかだいがく</rt></ruby>に<ruby>移<rt>うつ</rt></ruby>し、<ruby>脳<rt>のう</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>に<ruby>挑<rt>いど</rt></ruby>みました。",
+   "zh": "之后他将研究场所移到美国麻省理工学院，挑战大脑的研究。",
+   "en": "After that, he moved his research to the Massachusetts Institute of Technology in America and took on brain research.",
+   "t": [125.06, 135.34]
+  },
+  {
+   "ja": "<ruby>利根川<rt>とねがわ</rt></ruby>さんは、<ruby>記憶<rt>きおく</rt></ruby>が<ruby>脳<rt>のう</rt></ruby>のどこに、どのように<ruby>残<rt>のこ</rt></ruby>るのかという<ruby>難<rt>むずか</rt></ruby>しいテーマに<ruby>取<rt>と</rt></ruby>り<ruby>組<rt>く</rt></ruby>みました。",
+   "zh": "利根川先生致力于研究记忆在大脑何处、如何留存这一困难的课题。",
+   "en": "Tonegawa tackled the difficult question of where and how memories are stored in the brain.",
+   "t": [136.04, 146.28]
+  },
+  {
+   "ja": "<ruby>免疫<rt>めんえき</rt></ruby>から<ruby>脳<rt>のう</rt></ruby>へと、<ruby>新<rt>あたら</rt></ruby>しい<ruby>分野<rt>ぶんや</rt></ruby>に<ruby>挑<rt>いど</rt></ruby>み<ruby>続<rt>つづ</rt></ruby>けた<ruby>研究<rt>けんきゅう</rt></ruby><ruby>人生<rt>じんせい</rt></ruby>でした。",
+   "zh": "从免疫到大脑，这是一段不断挑战新领域的研究人生。",
+   "en": "It was a research life of constantly taking on new fields, from immunity to the brain.",
+   "t": [146.98, 155.26]
+  },
+  {
+   "ja": "<ruby>京都大学<rt>きょうとだいがく</rt></ruby>の<ruby>学長<rt>がくちょう</rt></ruby>は、「<ruby>世界<rt>せかい</rt></ruby>の<ruby>科学<rt>かがく</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きく<ruby>貢献<rt>こうけん</rt></ruby>された」と、その<ruby>死<rt>し</rt></ruby>を<ruby>惜<rt>お</rt></ruby>しんでいます。",
+   "zh": "京都大学校长表示「他为世界科学做出了巨大贡献」，为他的离世感到惋惜。",
+   "en": "The president of Kyoto University mourned his death, saying, \"He made a great contribution to the world's science.\"",
+   "t": [155.96, 166.43]
+  },
+  {
+   "ja": "<ruby>多<rt>おお</rt></ruby>くの<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>が、<ruby>利根川<rt>とねがわ</rt></ruby>さんの<ruby>業績<rt>ぎょうせき</rt></ruby>と、<ruby>挑戦<rt>ちょうせん</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けるその<ruby>姿勢<rt>しせい</rt></ruby>をたたえています。",
+   "zh": "许多研究者称赞利根川先生的成就以及他不断挑战的姿态。",
+   "en": "Many researchers are praising Tonegawa's achievements and his attitude of always taking on challenges.",
+   "t": [167.13, 176.99]
+  }
+ ]
+}

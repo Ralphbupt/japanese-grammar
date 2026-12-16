@@ -1,0 +1,104 @@
+{
+ "id": "ep125",
+ "lv": "N4-N3",
+ "date": "2026-08-17",
+ "title": "阿蘇山の噴火警戒レベルが3に引き上げ、入山規制",
+ "zh": "阿苏山火山喷发警戒级别升至3级 限制入山",
+ "en": "Mount Aso alert level raised to 3, climbing restricted",
+ "words": [
+  ["引き上げる", "ひきあげる", "提高；上调", "to raise; to lift up"],
+  ["規制", "きせい", "管制；限制", "regulation; restriction"],
+  ["観測", "かんそく", "观测", "observation; measuring"],
+  ["警戒", "けいかい", "警戒；警惕", "caution; vigilance"],
+  ["立ち入り", "たちいり", "进入；入内", "entering; entry"],
+  ["禁止", "きんし", "禁止", "prohibition; ban"],
+  ["火山灰", "かざんばい", "火山灰", "volcanic ash"],
+  ["呼びかける", "よびかける", "呼吁；号召", "to call on; to urge"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>熊本県<rt>くまもとけん</rt></ruby>の<ruby>阿蘇山<rt>あそさん</rt></ruby>で<ruby>火山<rt>かざん</rt></ruby>の<ruby>活動<rt>かつどう</rt></ruby>が<ruby>活発<rt>かっぱつ</rt></ruby>になり、<ruby>気象庁<rt>きしょうちょう</rt></ruby>は14<ruby>日<rt>にち</rt></ruby>、<ruby>噴火<rt>ふんか</rt></ruby><ruby>警戒<rt>けいかい</rt></ruby>レベルを2から3に<ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げました。",
+   "zh": "熊本县的阿苏山火山活动趋于活跃，气象厅于14日将喷发警戒级别从2级上调至3级。",
+   "en": "Volcanic activity has increased at Mount Aso in Kumamoto Prefecture, and on the 14th, the Japan Meteorological Agency raised the eruption alert level from 2 to 3.",
+   "t": [20.25, 33.38]
+  },
+  {
+   "ja": "レベル3は「<ruby>入山<rt>にゅうざん</rt></ruby><ruby>規制<rt>きせい</rt></ruby>」で、<ruby>危険<rt>きけん</rt></ruby>な<ruby>範囲<rt>はんい</rt></ruby>の<ruby>山<rt>やま</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>ることができなくなります。",
+   "zh": "3级是“入山管制”，人们将不能再进入危险范围内的山区。",
+   "en": "Level 3 means \"entry restrictions,\" and people can no longer climb into the dangerous area of the mountain.",
+   "t": [34.08, 42.86]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によりますと、<ruby>阿蘇山<rt>あそさん</rt></ruby>では、12<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>から<ruby>火山<rt>かざん</rt></ruby><ruby>性<rt>せい</rt></ruby><ruby>微動<rt>びどう</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きくなっています。",
+   "zh": "据气象厅消息，阿苏山从12日夜间开始火山性微动不断增强。",
+   "en": "According to the Japan Meteorological Agency, volcanic tremors at Mount Aso have been growing larger since the night of the 12th.",
+   "t": [43.56, 53.38]
+  },
+  {
+   "ja": "<ruby>火山<rt>かざん</rt></ruby>ガスの<ruby>量<rt>りょう</rt></ruby>も、<ruby>急<rt>きゅう</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "火山气体的量也在急剧增加。",
+   "en": "The amount of volcanic gas has also increased suddenly.",
+   "t": [54.08, 59.07]
+  },
+  {
+   "ja": "14<ruby>日<rt>にち</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>では、<ruby>二<rt>に</rt></ruby><ruby>酸化<rt>さんか</rt></ruby><ruby>硫黄<rt>いおう</rt></ruby>というガスが、<ruby>1日<rt>いちにち</rt></ruby>あたり2700トン<ruby>観測<rt>かんそく</rt></ruby>されました。",
+   "zh": "在14日的观测调查中，观测到名为二氧化硫的气体每天达2700吨。",
+   "en": "In a survey on the 14th, 2,700 tons per day of a gas called sulfur dioxide was observed.",
+   "t": [59.77, 70.35]
+  },
+  {
+   "ja": "これは、8<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>の1200トンと<ruby>比<rt>くら</rt></ruby>べて、2<ruby>倍以上<rt>ばいいじょう</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>です。",
+   "zh": "这与8月6日调查时的1200吨相比，增加到两倍以上。",
+   "en": "This is more than twice the 1,200 tons in the survey on August 6.",
+   "t": [71.05, 80.12]
+  },
+  {
+   "ja": "このため、<ruby>中岳<rt>なかだけ</rt></ruby><ruby>第一<rt>だいいち</rt></ruby><ruby>火口<rt>かこう</rt></ruby>からおよそ2キロの<ruby>範囲<rt>はんい</rt></ruby>では、<ruby>大<rt>おお</rt></ruby>きな<ruby>噴石<rt>ふんせき</rt></ruby>や<ruby>火砕流<rt>かさいりゅう</rt></ruby>に<ruby>警戒<rt>けいかい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "因此，在中岳第一火口约2公里范围内，需要警惕大块喷石和火山碎屑流。",
+   "en": "Because of this, caution is needed against large volcanic rocks and pyroclastic flows within about 2 kilometers of the Nakadake first crater.",
+   "t": [80.82, 92.82]
+  },
+  {
+   "ja": "<ruby>熊本県<rt>くまもとけん</rt></ruby>の<ruby>阿蘇<rt>あそ</rt></ruby><ruby>市<rt>し</rt></ruby>、<ruby>高森町<rt>たかもりまち</rt></ruby>、<ruby>南阿蘇<rt>みなみあそ</rt></ruby><ruby>村<rt>むら</rt></ruby>では、<ruby>火口<rt>かこう</rt></ruby>の<ruby>周辺<rt>しゅうへん</rt></ruby>への<ruby>立<rt>た</rt></ruby>ち<ruby>入<rt>い</rt></ruby>りが<ruby>規制<rt>きせい</rt></ruby>されています。",
+   "zh": "在熊本县的阿苏市、高森町、南阿苏村，火口周边已实施进入管制。",
+   "en": "In Aso City, Takamori Town, and Minamiaso Village in Kumamoto Prefecture, entry to the area around the crater is restricted.",
+   "t": [93.52, 105.04]
+  },
+  {
+   "ja": "<ruby>登山<rt>とざん</rt></ruby>で<ruby>人気<rt>にんき</rt></ruby>の<ruby>高岳<rt>たかだけ</rt></ruby>や<ruby>中岳<rt>なかだけ</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>ることも、<ruby>禁止<rt>きんし</rt></ruby>になりました。",
+   "zh": "攀登深受登山爱好者欢迎的高岳和中岳也被禁止了。",
+   "en": "Climbing Takadake and Nakadake, which are popular for hiking, has also been banned.",
+   "t": [105.74, 113.23]
+  },
+  {
+   "ja": "<ruby>風下<rt>かざしも</rt></ruby>では、<ruby>火山灰<rt>かざんばい</rt></ruby>や<ruby>小<rt>ちい</rt></ruby>さな<ruby>噴石<rt>ふんせき</rt></ruby>が<ruby>遠<rt>とお</rt></ruby>くまで<ruby>飛<rt>と</rt></ruby>ぶおそれがあります。",
+   "zh": "在下风处，火山灰和小块喷石有可能飞到很远的地方。",
+   "en": "Downwind, there is a risk that volcanic ash and small volcanic rocks could fly a long way.",
+   "t": [113.93, 122.14]
+  },
+  {
+   "ja": "<ruby>体<rt>からだ</rt></ruby>に<ruby>害<rt>がい</rt></ruby>がある<ruby>火山<rt>かざん</rt></ruby>ガスにも、<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "对身体有害的火山气体也需要注意。",
+   "en": "Caution is also needed regarding volcanic gas, which is harmful to the body.",
+   "t": [122.84, 129.06]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>はお<ruby>盆<rt>ぼん</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>で、<ruby>阿蘇<rt>あそ</rt></ruby>には<ruby>多<rt>おお</rt></ruby>くの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れています。",
+   "zh": "现在正值盂兰盆节假期，许多游客来到阿苏。",
+   "en": "It is now the Obon period, and many tourists are visiting Aso.",
+   "t": [129.76, 137.41]
+  },
+  {
+   "ja": "しかし、<ruby>規制<rt>きせい</rt></ruby>の<ruby>範囲<rt>はんい</rt></ruby>の<ruby>外<rt>そと</rt></ruby>にある<ruby>観光地<rt>かんこうち</rt></ruby>は、これまでどおり<ruby>楽<rt>たの</rt></ruby>しむことができます。",
+   "zh": "不过，管制范围以外的观光景点仍可照常游览。",
+   "en": "However, tourist spots outside the restricted area can be enjoyed as usual.",
+   "t": [138.11, 147.45]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>自治体<rt>じちたい</rt></ruby>の<ruby>指示<rt>しじ</rt></ruby>に<ruby>従<rt>したが</rt></ruby>って、<ruby>危険<rt>きけん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づかないよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象厅呼吁人们遵从当地政府的指示，不要靠近危险场所。",
+   "en": "The Japan Meteorological Agency is calling on people to follow the instructions of local governments and not approach dangerous places.",
+   "t": [148.15, 157.84]
+  }
+ ]
+}

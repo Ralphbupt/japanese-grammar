@@ -1,0 +1,79 @@
+{
+ "id": "ep337",
+ "lv": "N5-N4",
+ "date": "2026-12-11",
+ "title": "夜行特急「ルナ・アズール」、全部個室で品川から青森へ",
+ "zh": "JR东日本新夜行特快“月亮蓝”全为包厢，品川直达青森",
+ "en": "Luna Azul, a new all-private-room night train from Tokyo to Aomori",
+ "words": [
+  ["発表する", "はっぴょうする", "发表；宣布", "to announce"],
+  ["旅", "たび", "旅行", "trip; journey"],
+  ["個室", "こしつ", "单间；包厢", "private room"],
+  ["途中", "とちゅう", "途中；半路", "on the way; partway"],
+  ["降りる", "おりる", "下（车）", "to get off (a train, bus)"],
+  ["片道", "かたみち", "单程", "one way"],
+  ["抽選", "ちゅうせん", "抽签；抽选", "lottery; drawing"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>新<rt>あたら</rt></ruby>しい<ruby>夜<rt>よる</rt></ruby>の<ruby>特急列車<rt>とっきゅうれっしゃ</rt></ruby>「ルナ・アズール」を、<ruby>来年<rt>らいねん</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>から<ruby>走<rt>はし</rt></ruby>らせると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JR东日本宣布，新的夜间特快列车“Luna Azul（月亮蓝）”将从明年4月16日开始运行。",
+   "en": "JR East announced that it will start running a new night limited express train, Luna Azul, from April 16 next year.",
+   "t": [15.11, 29.08]
+  },
+  {
+   "ja": "<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>品川駅<rt>しながわえき</rt></ruby>を<ruby>夕方<rt>ゆうがた</rt></ruby>6<ruby>時<rt>じ</rt></ruby>に<ruby>出<rt>で</rt></ruby>て、<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>10<ruby>時半<rt>じはん</rt></ruby>に<ruby>青森駅<rt>あおもりえき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きます。",
+   "zh": "列车傍晚6点从东京的品川站出发，第二天早上10点半到达青森站。",
+   "en": "The train leaves Shinagawa Station in Tokyo at 6 in the evening and arrives at Aomori Station at 10:30 the next morning.",
+   "t": [29.78, 41.61]
+  },
+  {
+   "ja": "<ruby>乗<rt>の</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、<ruby>列車<rt>れっしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>寝<rt>ね</rt></ruby>ながら、<ruby>夜<rt>よる</rt></ruby>の<ruby>旅<rt>たび</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しむことができます。",
+   "zh": "乘客可以在列车上一边睡觉，一边享受夜间旅行。",
+   "en": "Passengers can enjoy a night trip while sleeping on the train.",
+   "t": [42.31, 50.32]
+  },
+  {
+   "ja": "<ruby>席<rt>せき</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby>「<ruby>個室<rt>こしつ</rt></ruby>」で、10<ruby>両<rt>りょう</rt></ruby>の<ruby>列車<rt>れっしゃ</rt></ruby>に95の<ruby>部屋<rt>へや</rt></ruby>があります。",
+   "zh": "所有座位都是“单间包厢”，10节车厢的列车上共有95个房间。",
+   "en": "All the seats are private rooms, and the 10-car train has 95 rooms.",
+   "t": [51.02, 59.04]
+  },
+  {
+   "ja": "<ruby>一人<rt>ひとり</rt></ruby>で<ruby>使<rt>つか</rt></ruby>う<ruby>部屋<rt>へや</rt></ruby>や、<ruby>家族<rt>かぞく</rt></ruby>で<ruby>使<rt>つか</rt></ruby>える4<ruby>人<rt>にん</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>などがあります。",
+   "zh": "有一个人用的房间，也有一家人可以用的4人房间等。",
+   "en": "There are rooms for one person, rooms for four that a family can use, and more.",
+   "t": [59.74, 66.8]
+  },
+  {
+   "ja": "<ruby>途中<rt>とちゅう</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>では、10<ruby>分<rt>ふん</rt></ruby>から30<ruby>分<rt>ふん</rt></ruby>ぐらい<ruby>止<rt>と</rt></ruby>まる<ruby>駅<rt>えき</rt></ruby>もあります。",
+   "zh": "途中有些车站会停车10分钟到30分钟左右。",
+   "en": "At some stations along the way, the train stops for about 10 to 30 minutes.",
+   "t": [67.5, 74.86]
+  },
+  {
+   "ja": "<ruby>乗<rt>の</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>降<rt>お</rt></ruby>りて、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>などをすることができます。",
+   "zh": "乘客可以下车去买东西等。",
+   "en": "Passengers can get off the train and do things like shopping.",
+   "t": [75.56, 82.81]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>片道<rt>かたみち</rt></ruby><ruby>一人<rt>ひとり</rt></ruby>2<ruby>万<rt>まん</rt></ruby>9000<ruby>円<rt>えん</rt></ruby>からです。",
+   "zh": "票价为单程每人2万9000日元起。",
+   "en": "Prices start at 29,000 yen per person, one way.",
+   "t": [83.51, 89.51]
+  },
+  {
+   "ja": "「ルナ・アズール」は、スペイン<ruby>語<rt>ご</rt></ruby>で「<ruby>青<rt>あお</rt></ruby>い<ruby>月<rt>つき</rt></ruby>」という<ruby>意味<rt>いみ</rt></ruby>です。",
+   "zh": "“Luna Azul”在西班牙语里是“蓝色的月亮”的意思。",
+   "en": "Luna Azul means \"blue moon\" in Spanish.",
+   "t": [90.21, 97.41]
+  },
+  {
+   "ja": "<ruby>列車<rt>れっしゃ</rt></ruby>は1<ruby>週間<rt>しゅうかん</rt></ruby>に2<ruby>回<rt>かい</rt></ruby>ぐらい<ruby>往復<rt>おうふく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>で、<ruby>切符<rt>きっぷ</rt></ruby>はしばらく<ruby>全部<rt>ぜんぶ</rt></ruby>「<ruby>抽選<rt>ちゅうせん</rt></ruby>」で<ruby>売<rt>う</rt></ruby>ります。",
+   "zh": "列车预计每周往返2次左右，车票暂时全部通过“抽签”销售。",
+   "en": "The train is planned to make about two round trips a week, and for now all tickets will be sold by lottery.",
+   "t": [98.11, 108.6]
+  }
+ ]
+}

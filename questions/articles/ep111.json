@@ -1,0 +1,120 @@
+{
+ "id": "ep111",
+ "lv": "N4-N3",
+ "date": "2026-08-10",
+ "title": "ニチレイへのサイバー攻撃、盗まれた情報が公開か",
+ "zh": "日冷遭网络攻击 被盗信息疑遭公开",
+ "en": "Data stolen in Nichirei cyberattack apparently leaked",
+ "words": [
+  ["冷凍食品", "れいとうしょくひん", "冷冻食品", "frozen food"],
+  ["大手", "おおて", "大型企业；行业巨头", "major company; industry leader"],
+  ["サイバー攻撃", "サイバーこうげき", "网络攻击", "cyberattack"],
+  ["盗む", "ぬすむ", "偷；窃取", "to steal"],
+  ["公開", "こうかい", "公开；公布", "making public; publishing"],
+  ["名乗る", "なのる", "自称", "to call oneself"],
+  ["集団", "しゅうだん", "集团；团伙", "group"],
+  ["従業員", "じゅうぎょういん", "员工", "employee"],
+  ["取引先", "とりひきさき", "客户；交易对象", "business partner; client company"],
+  ["個人情報", "こじんじょうほう", "个人信息", "personal information"],
+  ["含む", "ふくむ", "包含", "to include; to contain"],
+  ["不正アクセス", "ふせいアクセス", "非法访问", "unauthorized access"],
+  ["障害", "しょうがい", "故障", "failure; malfunction"],
+  ["注文", "ちゅうもん", "订购；订单", "order (for goods)"],
+  ["出荷", "しゅっか", "发货；出货", "shipment; shipping out"],
+  ["一時", "いちじ", "一时；暂时", "temporarily; for a time"],
+  ["物流", "ぶつりゅう", "物流", "logistics; distribution"],
+  ["利用", "りよう", "利用；使用", "use; utilization"],
+  ["被害", "ひがい", "受害；损失", "damage; harm"],
+  ["手作業", "てさぎょう", "手工作业", "manual work; by hand"],
+  ["回復", "かいふく", "恢复", "recovery"],
+  ["通常", "つうじょう", "通常；正常", "normal; usual"],
+  ["漏れる", "もれる", "泄露", "to leak out"],
+  ["可能性", "かのうせい", "可能性", "possibility"],
+  ["報告", "ほうこく", "报告", "report"],
+  ["通知", "つうち", "通知", "notification"],
+  ["狙う", "ねらう", "瞄准；以…为目标", "to target; to aim at"],
+  ["専門家", "せんもんか", "专家", "expert"],
+  ["対策", "たいさく", "对策；措施", "countermeasure"],
+  ["強める", "つよめる", "加强", "to strengthen"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby><ruby>大手<rt>おおて</rt></ruby>の「ニチレイ」がサイバー<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>受<rt>う</rt></ruby>け、<ruby>盗<rt>ぬす</rt></ruby>まれたとみられるデータがインターネット<ruby>上<rt>じょう</rt></ruby>で<ruby>公開<rt>こうかい</rt></ruby>されたことが<ruby>分<rt>わ</rt></ruby>かりました。",
+   "zh": "据了解，冷冻食品巨头“日冷”遭到网络攻击，疑似被窃取的数据已在互联网上被公开。",
+   "en": "It has come to light that the major frozen food company \"Nichirei\" was hit by a cyberattack, and data believed to have been stolen was published on the internet.",
+   "t": [22.58, 36.16]
+  },
+  {
+   "ja": "データを<ruby>公開<rt>こうかい</rt></ruby>したのは、「ランサムハウス」と<ruby>名乗<rt>なの</rt></ruby>るロシア<ruby>系<rt>けい</rt></ruby>のハッカー<ruby>集団<rt>しゅうだん</rt></ruby>です。",
+   "zh": "公开数据的是一个自称“RansomHouse”的俄罗斯系黑客团伙。",
+   "en": "The data was published by a Russia-linked hacker group calling itself \"RansomHouse.\"",
+   "t": [36.86, 45.48]
+  },
+  {
+   "ja": "データには、<ruby>従業員<rt>じゅうぎょういん</rt></ruby>や<ruby>取引先<rt>とりひきさき</rt></ruby>の<ruby>個人情報<rt>こじんじょうほう</rt></ruby>などが<ruby>含<rt>ふく</rt></ruby>まれているとみられています。",
+   "zh": "据分析，数据中包含员工和客户的个人信息等。",
+   "en": "The data is believed to include personal information of employees and business partners, among other things.",
+   "t": [46.18, 55.61]
+  },
+  {
+   "ja": "ニチレイは7<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>のシステムに<ruby>不正<rt>ふせい</rt></ruby>アクセスがあり、システム<ruby>障害<rt>しょうがい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きたと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "日冷公司于7月13日宣布，公司系统遭到非法访问，发生了系统故障。",
+   "en": "On July 13, Nichirei announced that there had been unauthorized access to the company's systems, causing a system failure.",
+   "t": [56.31, 68.21]
+  },
+  {
+   "ja": "この<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby>などの<ruby>注文<rt>ちゅうもん</rt></ruby>や<ruby>出荷<rt>しゅっか</rt></ruby>が、<ruby>一時<rt>いちじ</rt></ruby>できなくなりました。",
+   "zh": "受此影响，冷冻食品等的订购和发货一度无法进行。",
+   "en": "Because of this, orders and shipments of frozen foods and other products temporarily became impossible.",
+   "t": [68.91, 77.72]
+  },
+  {
+   "ja": "ニチレイの<ruby>物流<rt>ぶつりゅう</rt></ruby>サービスは、スーパーやレストランなど、<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>約<rt>やく</rt></ruby>5000の<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>利用<rt>りよう</rt></ruby>しています。",
+   "zh": "日冷的物流服务被超市、餐厅等全国约5000家公司使用。",
+   "en": "Nichirei's logistics services are used by about 5,000 companies across the country, such as supermarkets and restaurants.",
+   "t": [78.42, 89.03]
+  },
+  {
+   "ja": "そのため、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>では、<ruby>冷凍食品<rt>れいとうしょくひん</rt></ruby>やアイスクリームが<ruby>届<rt>とど</rt></ruby>かなくなる<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "因此，部分商店出现了冷冻食品和冰淇淋无法送达的影响。",
+   "en": "Because of that, some stores were affected, with frozen foods and ice cream not being delivered.",
+   "t": [89.73, 99.76]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>被害<rt>ひがい</rt></ruby>を<ruby>広<rt>ひろ</rt></ruby>げないためにシステムを<ruby>止<rt>と</rt></ruby>めて、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>出荷<rt>しゅっか</rt></ruby>を<ruby>手作業<rt>てさぎょう</rt></ruby>で<ruby>続<rt>つづ</rt></ruby>けました。",
+   "zh": "公司为了不扩大损失而停止了系统，用手工作业继续了一部分发货。",
+   "en": "The company stopped its systems to prevent the damage from spreading and continued some shipments by hand.",
+   "t": [100.46, 110.23]
+  },
+  {
+   "ja": "システムは<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>回復<rt>かいふく</rt></ruby>し、<ruby>約<rt>やく</rt></ruby>10<ruby>日後<rt>にちご</rt></ruby>の7<ruby>月<rt>がつ</rt></ruby>24<ruby>日<rt>にち</rt></ruby>に、<ruby>通常<rt>つうじょう</rt></ruby>の<ruby>営業<rt>えいぎょう</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>りました。",
+   "zh": "系统逐渐恢复，在约10天后的7月24日恢复了正常营业。",
+   "en": "The systems gradually recovered, and normal operations resumed about 10 days later, on July 24.",
+   "t": [110.93, 121.75]
+  },
+  {
+   "ja": "ニチレイは、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れた<ruby>可能性<rt>かのうせい</rt></ruby>があるとして、<ruby>国<rt>くに</rt></ruby>の<ruby>個人情報<rt>こじんじょうほう</rt></ruby><ruby>保護<rt>ほご</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>に<ruby>報告<rt>ほうこく</rt></ruby>しました。",
+   "zh": "日冷以个人信息可能泄露为由，向国家个人信息保护委员会作了报告。",
+   "en": "Nichirei reported to the national Personal Information Protection Commission that personal information may have been leaked.",
+   "t": [122.45, 133.61]
+  },
+  {
+   "ja": "また、<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>漏<rt>も</rt></ruby>れた<ruby>可能性<rt>かのうせい</rt></ruby>のある<ruby>人<rt>ひと</rt></ruby>には、<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>通知<rt>つうち</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>っています。",
+   "zh": "此外，正在依次通知信息可能泄露的人。",
+   "en": "It is also notifying, one by one, the people whose information may have been leaked.",
+   "t": [134.31, 143.29]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では<ruby>最近<rt>さいきん</rt></ruby>、<ruby>食品<rt>しょくひん</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>や<ruby>物流<rt>ぶつりゅう</rt></ruby><ruby>会社<rt>かいしゃ</rt></ruby>を<ruby>狙<rt>ねら</rt></ruby>ったサイバー<ruby>攻撃<rt>こうげき</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "最近在日本，针对食品公司和物流公司的网络攻击正在增加。",
+   "en": "In Japan, cyberattacks targeting food companies and logistics companies have been increasing recently.",
+   "t": [143.99, 153.42]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>は、どの<ruby>会社<rt>かいしゃ</rt></ruby>も<ruby>普段<rt>ふだん</rt></ruby>からセキュリティ<ruby>対策<rt>たいさく</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>めることが<ruby>大切<rt>たいせつ</rt></ruby>だと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "专家表示，每家公司平时都加强安全对策很重要。",
+   "en": "Experts say it is important for every company to strengthen its security measures on a regular basis.",
+   "t": [154.12, 164.25]
+  }
+ ]
+}

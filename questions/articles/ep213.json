@@ -1,0 +1,78 @@
+{
+ "id": "ep213",
+ "lv": "N5-N4",
+ "date": "2026-10-10",
+ "title": "インフルエンザ、今シーズン初めて「注意報」レベルに",
+ "zh": "流感本季首次达到“注意报”级别",
+ "en": "Flu reaches advisory level for the first time this season",
+ "words": [
+  ["患者", "かんじゃ", "患者，病人", "patient"],
+  ["報告", "ほうこく", "报告", "report"],
+  ["超える", "こえる", "超过", "to go over, to exceed"],
+  ["倍", "ばい", "倍", "times (multiplier)"],
+  ["比べる", "くらべる", "比较", "to compare"],
+  ["多い", "おおい", "多", "many, a lot"],
+  ["警報", "けいほう", "警报", "warning, alert"],
+  ["休み", "やすみ", "休息，放假，停课", "break, day off, closure"],
+  ["洗う", "あらう", "洗", "to wash"],
+  ["注意報", "ちゅういほう", "注意报（提醒级别的预警）", "advisory"],
+  ["全国", "ぜんこく", "全国", "the whole country"],
+  ["呼びかける", "よびかける", "呼吁", "to call on, to urge"]
+ ],
+ "s": [
+  {
+   "ja": "インフルエンザの<ruby>患者<rt>かんじゃ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えて、<ruby>今<rt>いま</rt></ruby>シーズン<ruby>初<rt>はじ</rt></ruby>めて「<ruby>注意報<rt>ちゅういほう</rt></ruby>」のレベルになりました。",
+   "zh": "流感患者增加，本季第一次达到了“注意报”的级别。",
+   "en": "Influenza cases have increased, reaching the \"advisory\" level for the first time this season.",
+   "t": [19.19, 28.36]
+  },
+  {
+   "ja": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>によると、10<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>までの1<ruby>週間<rt>しゅうかん</rt></ruby>、<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>病院<rt>びょういん</rt></ruby>などから<ruby>報告<rt>ほうこく</rt></ruby>された<ruby>患者<rt>かんじゃ</rt></ruby>は、1か<ruby>所<rt>しょ</rt></ruby>あたり11.35<ruby>人<rt>にん</rt></ruby>でした。",
+   "zh": "据厚生劳动省说，截至10月4日的一周里，全国医院等报告的患者平均每处11.35人。",
+   "en": "According to the Ministry of Health, Labour and Welfare, in the week up to October 4, the number of patients reported by hospitals and other facilities nationwide was 11.35 per facility.",
+   "t": [29.06, 44.49]
+  },
+  {
+   "ja": "1か<ruby>所<rt>しょ</rt></ruby>あたり10<ruby>人<rt>にん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えると、「<ruby>注意報<rt>ちゅういほう</rt></ruby>」のレベルになります。",
+   "zh": "平均每处超过10人，就达到“注意报”的级别。",
+   "en": "When the number exceeds 10 per facility, it reaches the \"advisory\" level.",
+   "t": [45.19, 52.18]
+  },
+  {
+   "ja": "<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>の<ruby>週<rt>しゅう</rt></ruby>のおよそ1.6<ruby>倍<rt>ばい</rt></ruby>になりました。",
+   "zh": "患者人数是前一周的大约1.6倍。",
+   "en": "The number of patients was about 1.6 times that of the previous week.",
+   "t": [52.88, 59.93]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じころと<ruby>比<rt>くら</rt></ruby>べると、およそ7<ruby>倍<rt>ばい</rt></ruby>です。",
+   "zh": "和去年同一时期相比，大约是7倍。",
+   "en": "Compared with the same time last year, it is about 7 times higher.",
+   "t": [60.63, 66.68]
+  },
+  {
+   "ja": "いちばん<ruby>多<rt>おお</rt></ruby>いのは<ruby>沖縄県<rt>おきなわけん</rt></ruby>で37.07<ruby>人<rt>にん</rt></ruby>、<ruby>次<rt>つぎ</rt></ruby>は<ruby>埼玉県<rt>さいたまけん</rt></ruby>の19.66<ruby>人<rt>にん</rt></ruby>でした。",
+   "zh": "最多的是冲绳县，37.07人；其次是埼玉县，19.66人。",
+   "en": "The highest was Okinawa Prefecture with 37.07, followed by Saitama Prefecture with 19.66.",
+   "t": [67.38, 78.97]
+  },
+  {
+   "ja": "<ruby>沖縄県<rt>おきなわけん</rt></ruby>は30<ruby>人<rt>にん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えて、<ruby>全国<rt>ぜんこく</rt></ruby>でただ1つ、「<ruby>警報<rt>けいほう</rt></ruby>」のレベルになっています。",
+   "zh": "冲绳县超过了30人，是全国唯一达到“警报”级别的地方。",
+   "en": "Okinawa Prefecture has exceeded 30 and is the only prefecture in the country at the \"warning\" level.",
+   "t": [79.67, 89.44]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の937の<ruby>学校<rt>がっこう</rt></ruby>などで、<ruby>学校<rt>がっこう</rt></ruby>やクラスが<ruby>休<rt>やす</rt></ruby>みになっています。",
+   "zh": "全国937所学校等出现了停课或班级停课。",
+   "en": "At 937 schools and other facilities nationwide, schools or classes have been closed.",
+   "t": [90.14, 99.31]
+  },
+  {
+   "ja": "<ruby>厚生<rt>こうせい</rt></ruby><ruby>労働省<rt>ろうどうしょう</rt></ruby>は、マスクをつけることや、<ruby>手<rt>て</rt></ruby>を<ruby>洗<rt>あら</rt></ruby>うことなどを<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "厚生劳动省呼吁大家戴口罩、洗手等。",
+   "en": "The Ministry of Health, Labour and Welfare is urging people to wear masks and wash their hands.",
+   "t": [100.01, 108.96]
+  }
+ ]
+}

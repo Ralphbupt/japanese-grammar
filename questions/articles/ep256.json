@@ -1,0 +1,104 @@
+{
+ "id": "ep256",
+ "lv": "N4-N3",
+ "date": "2026-10-31",
+ "title": "囲碁名人戦、芝野虎丸が一力遼を破り三冠に",
+ "zh": "围棋名人战芝野虎丸击败一力辽 成就三冠",
+ "en": "Toramaru Shibano beats Ryo Ichiriki for Meijin, now holds 3 titles",
+ "words": [
+  ["囲碁", "いご", "围棋", "the board game Go"],
+  ["名人", "めいじん", "名人", "master; the Master title"],
+  ["挑戦", "ちょうせん", "挑战", "challenge"],
+  ["先に", "さきに", "先，首先", "first, before others"],
+  ["勝負", "しょうぶ", "胜负，比赛", "contest, match"],
+  ["行われる", "おこなわれる", "举行", "to be held"],
+  ["対局", "たいきょく", "对局", "a game (of Go or shogi)"],
+  ["取る", "とる", "取得，夺得", "to take, to win"],
+  ["3年ぶり", "さんねんぶり", "时隔三年", "for the first time in three years"],
+  ["三冠", "さんかん", "三冠", "three titles at once"],
+  ["一方", "いっぽう", "另一方面", "on the other hand"],
+  ["続ける", "つづける", "继续", "to continue"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["注目", "ちゅうもく", "关注，瞩目", "attention"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>囲碁<rt>いご</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きなタイトル<ruby>戦<rt>せん</rt></ruby>「<ruby>名人戦<rt>めいじんせん</rt></ruby>」で、<ruby>芝野<rt>しばの</rt></ruby><ruby>虎丸<rt>とらまる</rt></ruby>さんが<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "在围棋重大头衔战“名人战”中，芝野虎丸获胜了。",
+   "en": "In the \"Meijin\" title match, one of the major titles in go, Toramaru Shibano won.",
+   "t": [18.3, 26.3]
+  },
+  {
+   "ja": "<ruby>芝野<rt>しばの</rt></ruby>さんは26<ruby>歳<rt>さい</rt></ruby>で、<ruby>一力<rt>いちりき</rt></ruby><ruby>遼<rt>りょう</rt></ruby><ruby>名人<rt>めいじん</rt></ruby>に<ruby>挑戦<rt>ちょうせん</rt></ruby>していました。",
+   "zh": "芝野26岁，一直在挑战一力辽名人。",
+   "en": "Shibano, 26, had been challenging Meijin Ryo Ichiriki.",
+   "t": [27, 34.77]
+  },
+  {
+   "ja": "<ruby>名人戦<rt>めいじんせん</rt></ruby>では、<ruby>先<rt>さき</rt></ruby>に4<ruby>回<rt>かい</rt></ruby><ruby>勝<rt>か</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>が<ruby>名人<rt>めいじん</rt></ruby>になります。",
+   "zh": "在名人战中，先赢4局的人成为名人。",
+   "en": "In the Meijin title match, the first player to win four games becomes Meijin.",
+   "t": [35.47, 42.38]
+  },
+  {
+   "ja": "<ruby>二人<rt>ふたり</rt></ruby>の<ruby>勝負<rt>しょうぶ</rt></ruby>は3<ruby>勝<rt>しょう</rt></ruby>3<ruby>敗<rt>はい</rt></ruby>になり、<ruby>最後<rt>さいご</rt></ruby>の<ruby>第<rt>だい</rt></ruby>7<ruby>局<rt>きょく</rt></ruby>で<ruby>決<rt>き</rt></ruby>まることになりました。",
+   "zh": "两人的比赛打成3胜3负，最终将在最后的第7局决出胜负。",
+   "en": "The match between the two stood at 3 wins and 3 losses, so it would be decided in the final seventh game.",
+   "t": [43.08, 51.99]
+  },
+  {
+   "ja": "<ruby>第<rt>だい</rt></ruby>7<ruby>局<rt>きょく</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>と29<ruby>日<rt>にち</rt></ruby>の2<ruby>日間<rt>かかん</rt></ruby>、<ruby>静岡県<rt>しずおかけん</rt></ruby><ruby>伊豆<rt>いず</rt></ruby><ruby>市<rt>し</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "第7局于10月28日和29日两天在静冈县伊豆市举行。",
+   "en": "The seventh game was played over two days, October 28 and 29, in Izu City, Shizuoka Prefecture.",
+   "t": [52.69, 63.7]
+  },
+  {
+   "ja": "<ruby>対局<rt>たいきょく</rt></ruby>は212<ruby>手<rt>て</rt></ruby>で<ruby>終<rt>お</rt></ruby>わり、<ruby>芝野<rt>しばの</rt></ruby>さんが<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "对局以212手结束，芝野获胜。",
+   "en": "The game ended after 212 moves, and Shibano won.",
+   "t": [64.4, 70.91]
+  },
+  {
+   "ja": "これで<ruby>芝野<rt>しばの</rt></ruby>さんは4<ruby>勝<rt>しょう</rt></ruby>3<ruby>敗<rt>はい</rt></ruby>となり、<ruby>名人<rt>めいじん</rt></ruby>のタイトルを<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "这样芝野以4胜3负夺得了名人头衔。",
+   "en": "With this, Shibano had 4 wins and 3 losses and took the Meijin title.",
+   "t": [71.61, 79.38]
+  },
+  {
+   "ja": "<ruby>芝野<rt>しばの</rt></ruby>さんが<ruby>名人<rt>めいじん</rt></ruby>になるのは、3<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "芝野时隔三年再次成为名人。",
+   "en": "It is the first time in three years that Shibano has become Meijin.",
+   "t": [80.08, 85.7]
+  },
+  {
+   "ja": "<ruby>芝野<rt>しばの</rt></ruby>さんは<ruby>今<rt>いま</rt></ruby>、「<ruby>棋聖<rt>きせい</rt></ruby>」と「<ruby>十<rt>じゅう</rt></ruby><ruby>段<rt>だん</rt></ruby>」のタイトルも<ruby>持<rt>も</rt></ruby>っています。",
+   "zh": "芝野先生目前还持有“棋圣”和“十段”头衔。",
+   "en": "Shibano currently also holds the \"Kisei\" and \"Judan\" titles.",
+   "t": [86.4, 93.34]
+  },
+  {
+   "ja": "<ruby>名人<rt>めいじん</rt></ruby>と<ruby>合<rt>あ</rt></ruby>わせて、<ruby>三<rt>さん</rt></ruby><ruby>冠<rt>かん</rt></ruby>になりました。",
+   "zh": "加上名人，他成为了三冠王。",
+   "en": "Together with Meijin, he now holds three titles.",
+   "t": [94.04, 99.12]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、29<ruby>歳<rt>さい</rt></ruby>の<ruby>一力<rt>いちりき</rt></ruby>さんは、3<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて<ruby>名人<rt>めいじん</rt></ruby>になることはできませんでした。",
+   "zh": "另一方面，29岁的一力未能连续三年成为名人。",
+   "en": "Meanwhile, Ichiriki, 29, was unable to become Meijin for a third year in a row.",
+   "t": [99.82, 109.86]
+  },
+  {
+   "ja": "<ruby>一力<rt>いちりき</rt></ruby>さんのタイトルは、「<ruby>王座<rt>おうざ</rt></ruby>」と「<ruby>天元<rt>てんげん</rt></ruby>」の<ruby>二<rt>ふた</rt></ruby>つに<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "一力的头衔减少为“王座”和“天元”两个。",
+   "en": "Ichiriki's titles have been reduced to two, \"Oza\" and \"Tengen.\"",
+   "t": [110.56, 118.62]
+  },
+  {
+   "ja": "<ruby>若<rt>わか</rt></ruby>い<ruby>二人<rt>ふたり</rt></ruby>の<ruby>戦<rt>たたか</rt></ruby>いは、これからも<ruby>注目<rt>ちゅうもく</rt></ruby>されそうです。",
+   "zh": "两位年轻棋手的较量今后看来也会备受关注。",
+   "en": "The battles between the two young players are likely to keep drawing attention.",
+   "t": [119.32, 125.87]
+  }
+ ]
+}

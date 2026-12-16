@@ -1,0 +1,78 @@
+{
+ "id": "ep049",
+ "lv": "N5-N4",
+ "date": "2026-07-05",
+ "title": "すみだ水族館で今年生まれたペンギンの赤ちゃん2羽が、今日から順番に「プールデビュー」",
+ "zh": "墨田水族馆2只企鹅宝宝今起“泳池首秀”",
+ "en": "2 baby penguins make their pool debut at Sumida Aquarium",
+ "words": [
+  ["水族館", "すいぞくかん", "水族馆", "aquarium"],
+  ["赤ちゃん", "あかちゃん", "婴儿；宝宝", "baby"],
+  ["生まれる", "うまれる", "出生；诞生", "to be born"],
+  ["泳ぐ", "およぐ", "游泳", "to swim"],
+  ["練習", "れんしゅう", "练习", "practice"],
+  ["一歩", "いっぽ", "一步", "one step"],
+  ["初めて", "はじめて", "初次；第一次", "for the first time"],
+  ["午後", "ごご", "下午", "afternoon; p.m."],
+  ["特別", "とくべつ", "特别；特殊", "special"],
+  ["写真", "しゃしん", "照片", "photograph; photo"],
+  ["順番", "じゅんばん", "顺序；轮流", "order; turn"],
+  ["予定", "よてい", "预定；计划", "plan; schedule"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>スカイツリーの<ruby>近<rt>ちか</rt></ruby>くにある「すみだ<ruby>水族館<rt>すいぞくかん</rt></ruby>」で、かわいいニュースがあります。",
+   "zh": "在东京晴空塔附近的「墨田水族馆」，有一则可爱的新闻。",
+   "en": "There is some cute news from \"Sumida Aquarium,\" near Tokyo Skytree.",
+   "t": [20.7, 29.66]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>、この<ruby>水族館<rt>すいぞくかん</rt></ruby>で、マゼランペンギンの<ruby>赤<rt>あか</rt></ruby>ちゃんが2<ruby>羽<rt>わ</rt></ruby>、<ruby>生<rt>う</rt></ruby>まれました。<ruby>名前<rt>なまえ</rt></ruby>は「じんべえ」と「きび」です。",
+   "zh": "今年4月，这家水族馆里出生了两只麦哲伦企鹅宝宝。名字叫「じんべえ」和「きび」。",
+   "en": "In April this year, two Magellanic penguin chicks were born at this aquarium. Their names are \"Jinbe\" and \"Kibi.\"",
+   "t": [30.36, 44.3]
+  },
+  {
+   "ja": "ペンギンの<ruby>赤<rt>あか</rt></ruby>ちゃんは、<ruby>生<rt>う</rt></ruby>まれてすぐには<ruby>泳<rt>およ</rt></ruby>ぐことができません。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>水<rt>みず</rt></ruby>に<ruby>入<rt>い</rt></ruby>らないで、よちよちと<ruby>歩<rt>ある</rt></ruby>く<ruby>練習<rt>れんしゅう</rt></ruby>をします。",
+   "zh": "企鹅宝宝出生后并不能马上游泳。一开始不下水，而是摇摇晃晃地练习走路。",
+   "en": "Penguin chicks cannot swim right after they are born. At first, they don't go into the water and practice waddling.",
+   "t": [45, 58.85]
+  },
+  {
+   "ja": "2<ruby>羽<rt>わ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>体<rt>からだ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きくなって、<ruby>今<rt>いま</rt></ruby>、いよいよ<ruby>水<rt>みず</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>泳<rt>およ</rt></ruby>ぐ<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。プールで<ruby>泳<rt>およ</rt></ruby>ぐことは、<ruby>大人<rt>おとな</rt></ruby>になるための<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>一歩<rt>いっぽ</rt></ruby>です。",
+   "zh": "两只小企鹅一点点长大，如今终于开始在水里练习游泳了。在泳池里游泳，是它们长大成年的重要一步。",
+   "en": "The two have been gradually growing bigger, and now they have finally started practicing swimming in the water. Swimming in the pool is an important step toward becoming an adult.",
+   "t": [59.55, 76.4]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>前<rt>まえ</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてプールで<ruby>泳<rt>およ</rt></ruby>ぐことを「プールデビュー」と<ruby>呼<rt>よ</rt></ruby>んでいます。",
+   "zh": "水族馆把在游客面前第一次在泳池里游泳，称为「泳池首秀（プールデビュー）」。",
+   "en": "The aquarium calls swimming in the pool in front of visitors for the first time a \"pool debut.\"",
+   "t": [77.1, 86.86]
+  },
+  {
+   "ja": "「じんべえ」のプールデビューは7<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>、「きび」は7<ruby>月<rt>がつ</rt></ruby>11<ruby>日<rt>にち</rt></ruby>です。<ruby>時間<rt>じかん</rt></ruby>は、<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>じ</rt></ruby>からの30<ruby>分<rt>ぷん</rt></ruby>ぐらいです。",
+   "zh": "「じんべえ」的泳池首秀在7月5日，「きび」在7月11日。时间是下午2点开始，约30分钟。",
+   "en": "Jinbe's pool debut is on July 5th, and Kibi's is on July 11th. It will be for about 30 minutes, starting at 2 p.m.",
+   "t": [87.56, 101.27]
+  },
+  {
+   "ja": "デビューの<ruby>前<rt>まえ</rt></ruby>には、<ruby>朝早<rt>あさはや</rt></ruby>く、<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>泳<rt>およ</rt></ruby>ぐ<ruby>練習<rt>れんしゅう</rt></ruby>を<ruby>見<rt>み</rt></ruby>られる<ruby>特別<rt>とくべつ</rt></ruby>なイベントもあります。<ruby>見<rt>み</rt></ruby>られる<ruby>人<rt>ひと</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は<ruby>決<rt>き</rt></ruby>まっています。",
+   "zh": "首秀之前，还有可以在清晨观看宝宝游泳练习的特别活动。能观看的人数是有限定的。",
+   "en": "Before the debut, there is also a special early-morning event where you can watch the chicks practice swimming. The number of people who can watch is limited.",
+   "t": [101.97, 116.34]
+  },
+  {
+   "ja": "<ruby>水族館<rt>すいぞくかん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>では、<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>写真<rt>しゃしん</rt></ruby>が<ruby>付<rt>つ</rt></ruby>いたグッズやケーキも<ruby>売<rt>う</rt></ruby>っています。",
+   "zh": "水族馆里的商店还卖着印有宝宝照片的周边商品和蛋糕。",
+   "en": "Shops inside the aquarium are also selling goods and cakes with pictures of the chicks.",
+   "t": [117.04, 125.95]
+  },
+  {
+   "ja": "5<ruby>月<rt>がつ</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれた「だんご」と「とうふ」という<ruby>赤<rt>あか</rt></ruby>ちゃんも、これから<ruby>順番<rt>じゅんばん</rt></ruby>にプールデビューする<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "5月出生的、名叫「だんご」和「とうふ」的宝宝，接下来也预定依次进行泳池首秀。",
+   "en": "Chicks named \"Dango\" and \"Tofu,\" born in May, are also scheduled to make their pool debuts in turn.",
+   "t": [126.65, 137.78]
+  }
+ ]
+}

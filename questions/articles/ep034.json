@@ -1,0 +1,86 @@
+{
+ "id": "ep034",
+ "lv": "N4-N3",
+ "date": "2026-06-26",
+ "title": "両陛下がベルギーから帰国、2つの台風が関東に接近、東京の小学校で火事",
+ "zh": "天皇夫妇自比利时回国、两台风逼近关东、东京小学起火",
+ "en": "Emperor and Empress return, 2 typhoons near Kanto, Tokyo school fire",
+ "words": [
+  ["両陛下", "りょうへいか", "天皇皇后两位陛下", "Their Majesties (the Emperor and Empress)"],
+  ["帰国する", "きこくする", "回国；归国", "to return to one's home country"],
+  ["訪問する", "ほうもんする", "访问；拜访", "to visit (formally)"],
+  ["台風", "たいふう", "台风", "typhoon"],
+  ["接近する", "せっきんする", "接近；靠近", "to approach; to draw near"],
+  ["大雨", "おおあめ", "大雨", "heavy rain"],
+  ["火事", "かじ", "火灾", "fire (destructive)"],
+  ["防火", "ぼうか", "防火", "fire prevention"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>天皇陛下<rt>てんのうへいか</rt></ruby>と<ruby>皇后<rt>こうごう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>がベルギーから<ruby>帰国<rt>きこく</rt></ruby>しました。",
+   "zh": "天皇陛下和皇后陛下从比利时回国了。",
+   "en": "The Emperor and Empress have returned home from Belgium.",
+   "t": [21.98, 27.69]
+  },
+  {
+   "ja": "<ruby>両<rt>りょう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>は、ベルギーの<ruby>王室<rt>おうしつ</rt></ruby>に<ruby>招<rt>まね</rt></ruby>かれて、1<ruby>週間<rt>しゅうかん</rt></ruby>ほど<ruby>訪問<rt>ほうもん</rt></ruby>していました。",
+   "zh": "两位陛下受比利时王室邀请，访问了大约一周。",
+   "en": "Their Majesties had been visiting for about a week at the invitation of the Belgian royal family.",
+   "t": [28.39, 36.62]
+  },
+  {
+   "ja": "<ruby>滞在<rt>たいざい</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>両<rt>りょう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>はベルギーの<ruby>国王<rt>こくおう</rt></ruby>や<ruby>王妃<rt>おうひ</rt></ruby>と<ruby>会<rt>あ</rt></ruby>いました。",
+   "zh": "停留期间，两位陛下与比利时国王和王妃会面了。",
+   "en": "During their stay, Their Majesties met with the King and Queen of Belgium.",
+   "t": [37.32, 44.52]
+  },
+  {
+   "ja": "<ruby>両<rt>りょう</rt></ruby><ruby>陛下<rt>へいか</rt></ruby>は<ruby>飛行機<rt>ひこうき</rt></ruby>で、<ruby>無事<rt>ぶじ</rt></ruby>に<ruby>日本<rt>にほん</rt></ruby>へ<ruby>戻<rt>もど</rt></ruby>りました。",
+   "zh": "两位陛下乘飞机平安回到了日本。",
+   "en": "Their Majesties returned safely to Japan by plane.",
+   "t": [45.22, 50.84]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>のニュースです。2つの<ruby>台風<rt>たいふう</rt></ruby>が<ruby>日本<rt>にほん</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づいています。",
+   "zh": "下一条新闻。两个台风正在接近日本。",
+   "en": "Next news. Two typhoons are approaching Japan.",
+   "t": [51.54, 58.9]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>8<ruby>号<rt>ごう</rt></ruby>と<ruby>台風<rt>たいふう</rt></ruby>7<ruby>号<rt>ごう</rt></ruby>が、<ruby>続<rt>つづ</rt></ruby>けて<ruby>関東地方<rt>かんとうちほう</rt></ruby>に<ruby>接近<rt>せっきん</rt></ruby>する<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "台风8号和7号预计将接连接近关东地区。",
+   "en": "Typhoon No. 8 and Typhoon No. 7 are expected to approach the Kanto region one after the other.",
+   "t": [59.6, 68.12]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>関東<rt>かんとう</rt></ruby>で<ruby>大雨<rt>おおあめ</rt></ruby>になるおそれがあると<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象厅呼吁注意，关东地区恐怕会下大雨。",
+   "en": "The Japan Meteorological Agency is warning that there is a risk of heavy rain in Kanto.",
+   "t": [68.82, 76.72]
+  },
+  {
+   "ja": "<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>と<ruby>雨<rt>あめ</rt></ruby>で、<ruby>電車<rt>でんしゃ</rt></ruby>や<ruby>飛行機<rt>ひこうき</rt></ruby>が<ruby>止<rt>と</rt></ruby>まるかもしれません。",
+   "zh": "由于强风和大雨，电车和飞机可能会停运。",
+   "en": "Trains and planes may stop because of the strong wind and rain.",
+   "t": [77.42, 83.71]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>のニュースです。<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>小学校<rt>しょうがっこう</rt></ruby>で<ruby>火事<rt>かじ</rt></ruby>がありました。",
+   "zh": "最后一条新闻。东京的一所小学发生了火灾。",
+   "en": "Last news. There was a fire at an elementary school in Tokyo.",
+   "t": [84.41, 91.58]
+  },
+  {
+   "ja": "この<ruby>火事<rt>かじ</rt></ruby>のあと、<ruby>東京都<rt>とうきょうと</rt></ruby>の<ruby>教育委員会<rt>きょういくいいんかい</rt></ruby>は、<ruby>火事<rt>かじ</rt></ruby>に<ruby>注意<rt>ちゅうい</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけました。",
+   "zh": "这场火灾之后，东京都教育委员会呼吁大家注意防火。",
+   "en": "After this fire, the Tokyo Metropolitan Board of Education called on people to be careful about fires.",
+   "t": [92.28, 101.14]
+  },
+  {
+   "ja": "<ruby>教育委員会<rt>きょういくいいんかい</rt></ruby>は、すべての<ruby>学校<rt>がっこう</rt></ruby>に<ruby>防火<rt>ぼうか</rt></ruby>を<ruby>徹底<rt>てってい</rt></ruby>するよう<ruby>求<rt>もと</rt></ruby>めました。",
+   "zh": "教育委员会要求所有学校彻底做好防火。",
+   "en": "The Board of Education asked all schools to thoroughly carry out fire prevention.",
+   "t": [101.84, 109.23]
+  }
+ ]
+}

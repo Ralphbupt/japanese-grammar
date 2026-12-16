@@ -1,0 +1,82 @@
+{
+ "id": "ep205",
+ "lv": "N5-N4",
+ "date": "2026-10-06",
+ "title": "「皇居ラン」のマナー違反、千代田区が調査へ",
+ "zh": "千代田区将调查“皇居跑”不文明行为",
+ "en": "Chiyoda Ward to survey runners' manners around the Imperial Palace",
+ "words": [
+  ["人気", "にんき", "人气，受欢迎", "popularity, popular"],
+  ["1周", "いっしゅう", "一圈", "one lap, once around"],
+  ["歩道", "ほどう", "人行道", "sidewalk"],
+  ["ぶつかる", "ぶつかる", "撞，碰撞", "to bump into, to crash into"],
+  ["反対", "はんたい", "相反，反方向", "opposite"],
+  ["区", "く", "区", "ward (city district)"],
+  ["優先", "ゆうせん", "优先", "priority, coming first"],
+  ["調べる", "しらべる", "调查，查", "to check, to investigate"],
+  ["狭い", "せまい", "窄，狭窄", "narrow"],
+  ["増やす", "ふやす", "增加", "to increase, to add more"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>皇居<rt>こうきょ</rt></ruby>のまわりは、ランニングをする<ruby>人<rt>ひと</rt></ruby>にとても<ruby>人気<rt>にんき</rt></ruby>があります。",
+   "zh": "东京皇居周边是跑步爱好者非常喜欢的地方。",
+   "en": "The area around the Imperial Palace in Tokyo is very popular with runners.",
+   "t": [17.85, 25.55]
+  },
+  {
+   "ja": "<ruby>皇居<rt>こうきょ</rt></ruby>のまわりの<ruby>道<rt>みち</rt></ruby>は、1<ruby>周<rt>しゅう</rt></ruby>およそ5キロです。",
+   "zh": "皇居周边的道路一圈大约5公里。",
+   "en": "The path around the Imperial Palace is about 5 kilometers per lap.",
+   "t": [26.25, 32.25]
+  },
+  {
+   "ja": "この<ruby>道<rt>みち</rt></ruby>の<ruby>歩道<rt>ほどう</rt></ruby>は、ランナーと<ruby>歩<rt>ある</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>と<ruby>自転車<rt>じてんしゃ</rt></ruby>が、いっしょに<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "这条路的人行道由跑步者、行人和自行车共同使用。",
+   "en": "The sidewalk on this path is shared by runners, pedestrians and cyclists.",
+   "t": [32.95, 40.99]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>歩<rt>ある</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>から「ランナーとぶつかって<ruby>転<rt>ころ</rt></ruby>んだ」という<ruby>声<rt>こえ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "最近，行人中有很多人反映“被跑步者撞倒了”。",
+   "en": "Recently, many pedestrians have said they \"collided with a runner and fell.\"",
+   "t": [41.69, 50.81]
+  },
+  {
+   "ja": "<ruby>反対<rt>はんたい</rt></ruby>の<ruby>方向<rt>ほうこう</rt></ruby>に<ruby>走<rt>はし</rt></ruby>る「<ruby>逆走<rt>ぎゃくそう</rt></ruby>」や、スマートフォンを<ruby>見<rt>み</rt></ruby>ながら<ruby>走<rt>はし</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>もいます。",
+   "zh": "也有人朝反方向跑（“逆行”），或者边看智能手机边跑。",
+   "en": "Some people run in the opposite direction, known as \"running the wrong way,\" and some run while looking at their smartphones.",
+   "t": [51.51, 60.42]
+  },
+  {
+   "ja": "<ruby>千代田区<rt>ちよだく</rt></ruby>は、<ruby>皇居<rt>こうきょ</rt></ruby>のまわりを<ruby>走<rt>はし</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>のために、9つのルールを<ruby>作<rt>つく</rt></ruby>っています。",
+   "zh": "千代田区为在皇居周边跑步的人制定了9条规则。",
+   "en": "Chiyoda Ward has made nine rules for people running around the Imperial Palace.",
+   "t": [61.12, 70.04]
+  },
+  {
+   "ja": "たとえば、「<ruby>歩道<rt>ほどう</rt></ruby>は<ruby>歩行者<rt>ほこうしゃ</rt></ruby>が<ruby>優先<rt>ゆうせん</rt></ruby>」や「<ruby>反時計<rt>はんとけい</rt></ruby><ruby>回<rt>まわ</rt></ruby>りに<ruby>走<rt>はし</rt></ruby>る」などです。",
+   "zh": "比如“人行道上行人优先”和“按逆时针方向跑”等。",
+   "en": "For example, \"pedestrians have priority on the sidewalk\" and \"run counterclockwise.\"",
+   "t": [70.74, 79.1]
+  },
+  {
+   "ja": "そこで<ruby>区<rt>く</rt></ruby>は、<ruby>今年度中<rt>こんねんどちゅう</rt></ruby>に、<ruby>道<rt>みち</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べることにしました。",
+   "zh": "于是，千代田区决定在本年度内调查道路的情况。",
+   "en": "So the ward has decided to survey the conditions on the path within this fiscal year.",
+   "t": [79.8, 87.45]
+  },
+  {
+   "ja": "<ruby>狭<rt>せま</rt></ruby>い<ruby>道<rt>みち</rt></ruby>やカーブで、ランナーと<ruby>歩<rt>ある</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+   "zh": "将在狭窄的道路和弯道处观察跑步者和行人的情况。",
+   "en": "It will look at runners and pedestrians on narrow sections and curves.",
+   "t": [88.15, 94.8]
+  },
+  {
+   "ja": "<ruby>区<rt>く</rt></ruby>は、<ruby>注意<rt>ちゅうい</rt></ruby>の<ruby>看板<rt>かんばん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすことや、<ruby>防犯<rt>ぼうはん</rt></ruby>カメラをつけることも<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "千代田区还在考虑增加提醒看板和安装防盗摄像头。",
+   "en": "The ward is also considering adding more warning signs and installing security cameras.",
+   "t": [95.5, 104.45]
+  }
+ ]
+}

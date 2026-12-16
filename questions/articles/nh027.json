@@ -1,0 +1,203 @@
+{
+ "id": "nh027",
+ "lv": "N3-N2",
+ "date": "2026-12-02",
+ "title": "JRの磁気きっぷ、2031年春にQRコードへ　改札は「入れる」から「かざす」に",
+ "zh": "JR磁性车票2031年春改为二维码，检票从“插入”变“感应”",
+ "en": "JR to replace magnetic train tickets with QR codes by spring 2031",
+ "words": [
+  ["磁気", "じき", "磁性，磁", "magnetism, magnetic"],
+  ["切り替える", "きりかえる", "切换，更换", "to switch over"],
+  ["かざす", "かざす", "举到……上方，靠近感应", "to hold (something) over"],
+  ["改札", "かいさつ", "检票口", "ticket gate"],
+  ["原則", "げんそく", "原则", "principle, as a rule"],
+  ["維持", "いじ", "维持", "maintenance, keeping up"],
+  ["含む", "ふくむ", "含有，包含", "to contain, to include"],
+  ["詰まり", "つまり", "堵塞，卡住", "jam, blockage"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "新幹線や特急などのきっぷは、いつごろQRコードに変わりますか。",
+   "2031年春をめどに変わります。"
+  ],
+  [
+   "QRきっぷは、改札でどうやって使いますか。",
+   "QRコードを改札機の読み取る部分にかざして使います。"
+  ],
+  [
+   "磁気のきっぷの紙には、どんな問題がありましたか。",
+   "金属が含まれていて、リサイクルしにくいという問題です。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>のJR6<ruby>社<rt>しゃ</rt></ruby>は30<ruby>日<rt>にち</rt></ruby>、<ruby>駅<rt>えき</rt></ruby>で<ruby>売<rt>う</rt></ruby>っている<ruby>磁気<rt>じき</rt></ruby>のきっぷを、QRコードのきっぷに<ruby>切<rt>き</rt></ruby>り<ruby>替<rt>か</rt></ruby>えると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "全国JR六家公司30日宣布，将把车站出售的磁性车票换成二维码车票。",
+   "en": "Japan's six JR companies announced on the 30th that they will switch the magnetic tickets sold at stations to QR-code tickets.",
+   "t": [15.31, 23.51]
+  },
+  {
+   "ja": "<ruby>新幹線<rt>しんかんせん</rt></ruby>や<ruby>特急<rt>とっきゅう</rt></ruby>などのきっぷは、2031<ruby>年<rt>ねん</rt></ruby><ruby>春<rt>はる</rt></ruby>をめどに<ruby>切<rt>き</rt></ruby>り<ruby>替<rt>か</rt></ruby>える<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "新干线和特快等车票，计划以2031年春为目标进行更换。",
+   "en": "Tickets for the shinkansen, limited express trains and others are to be switched by around spring 2031.",
+   "t": [24.21, 29.81]
+  },
+  {
+   "ja": "<ruby>対象<rt>たいしょう</rt></ruby>は、<ruby>駅<rt>えき</rt></ruby>の<ruby>窓口<rt>まどぐち</rt></ruby>や<ruby>指定席券<rt>していせきけん</rt></ruby><ruby>売<rt>ばい</rt></ruby><ruby>機<rt>き</rt></ruby>で<ruby>買<rt>か</rt></ruby>うきっぷです。",
+   "zh": "对象是在车站窗口和指定席售票机购买的车票。",
+   "en": "This covers tickets bought at station counters and reserved-seat ticket machines.",
+   "t": [30.51, 34.51]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>のきっぷは、<ruby>自動改札機<rt>じどうかいさつき</rt></ruby>に<ruby>入<rt>い</rt></ruby>れて<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "现在的车票是插进自动检票机使用的。",
+   "en": "Today's tickets are used by inserting them into the automatic ticket gate.",
+   "t": [35.21, 38.11]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいQRきっぷは、<ruby>紙<rt>かみ</rt></ruby>に<ruby>印刷<rt>いんさつ</rt></ruby>されたQRコードを、<ruby>改札機<rt>かいさつき</rt></ruby>の<ruby>読<rt>よ</rt></ruby>み<ruby>取<rt>と</rt></ruby>る<ruby>部分<rt>ぶぶん</rt></ruby>にかざして<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "新的二维码车票，是把印在纸上的二维码靠近检票机的读取部位来使用。",
+   "en": "The new QR tickets are used by holding the QR code printed on the paper over the gate's reader.",
+   "t": [38.71, 45.51]
+  },
+  {
+   "ja": "<ruby>新幹線<rt>しんかんせん</rt></ruby>に<ruby>乗<rt>の</rt></ruby>るときは、これまで<ruby>乗車券<rt>じょうしゃけん</rt></ruby>と<ruby>特急券<rt>とっきゅうけん</rt></ruby>の2<ruby>枚<rt>まい</rt></ruby>を<ruby>改札<rt>かいさつ</rt></ruby>に<ruby>入<rt>い</rt></ruby>れることがありました。",
+   "zh": "乘坐新干线时，以前有时要把乘车券和特快券两张票插进检票口。",
+   "en": "Until now, riding the shinkansen sometimes meant putting two tickets into the gate: the fare ticket and the express ticket.",
+   "t": [46.11, 51.71]
+  },
+  {
+   "ja": "QRきっぷでは、この2<ruby>枚<rt>まい</rt></ruby>を1<ruby>枚<rt>まい</rt></ruby>にまとめられるようになります。",
+   "zh": "改用二维码车票后，这两张票可以合成一张。",
+   "en": "With QR tickets, these two can be combined into one.",
+   "t": [52.31, 56.11]
+  },
+  {
+   "ja": "<ruby>近<rt>ちか</rt></ruby>くの<ruby>駅<rt>えき</rt></ruby>までのきっぷも、JR<ruby>東日本<rt>ひがしにほん</rt></ruby>では2027<ruby>年<rt>ねん</rt></ruby><ruby>春<rt>はる</rt></ruby>から、QRコードに<ruby>変<rt>か</rt></ruby>わり<ruby>始<rt>はじ</rt></ruby>めます。",
+   "zh": "到附近车站的短途车票，JR东日本也将从2027年春开始改为二维码。",
+   "en": "Short-distance tickets will also start changing to QR codes, from spring 2027 at JR East.",
+   "t": [56.81, 63.81]
+  },
+  {
+   "ja": "JR<ruby>西日本<rt>にしにほん</rt></ruby>は2028<ruby>年<rt>ねん</rt></ruby><ruby>以降<rt>いこう</rt></ruby>で、ほかの<ruby>会社<rt>かいしゃ</rt></ruby>も<ruby>順<rt>じゅん</rt></ruby>に<ruby>切<rt>き</rt></ruby>り<ruby>替<rt>か</rt></ruby>えていく<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "JR西日本将在2028年以后更换，其他公司也计划依次更换。",
+   "en": "JR West will follow from 2028 onward, and the other companies plan to switch in turn.",
+   "t": [64.41, 69.91]
+  },
+  {
+   "ja": "<ruby>最終的<rt>さいしゅうてき</rt></ruby>には、<ruby>磁気<rt>じき</rt></ruby>のきっぷは<ruby>原則<rt>げんそく</rt></ruby>として<ruby>使<rt>つか</rt></ruby>われなくなります。",
+   "zh": "最终，磁性车票原则上将不再使用。",
+   "en": "In the end, magnetic tickets will in principle no longer be used.",
+   "t": [70.51, 74.01]
+  },
+  {
+   "ja": "JRによりますと、<ruby>磁気<rt>じき</rt></ruby>のきっぷを<ruby>読<rt>よ</rt></ruby>む<ruby>改札機<rt>かいさつき</rt></ruby>は<ruby>仕組<rt>しく</rt></ruby>みが<ruby>複雑<rt>ふくざつ</rt></ruby>で、これからも<ruby>維持<rt>いじ</rt></ruby>するのが<ruby>難<rt>むずか</rt></ruby>しくなっているということです。",
+   "zh": "据JR介绍，读取磁性车票的检票机结构复杂，今后越来越难以维持。",
+   "en": "According to JR, gates that read magnetic tickets have complex mechanisms, and keeping them going is becoming difficult.",
+   "t": [74.51, 81.91]
+  },
+  {
+   "ja": "QRきっぷになると、<ruby>改札機<rt>かいさつき</rt></ruby>でのきっぷの<ruby>詰<rt>つ</rt></ruby>まりなど、<ruby>故障<rt>こしょう</rt></ruby>も<ruby>減<rt>へ</rt></ruby>ると<ruby>見<rt>み</rt></ruby>られています。",
+   "zh": "改用二维码车票后，预计检票机卡票等故障也会减少。",
+   "en": "With QR tickets, breakdowns such as tickets jamming in the gates are expected to fall.",
+   "t": [82.51, 87.41]
+  },
+  {
+   "ja": "また、<ruby>磁気<rt>じき</rt></ruby>のきっぷの<ruby>紙<rt>かみ</rt></ruby>には<ruby>金属<rt>きんぞく</rt></ruby>が<ruby>含<rt>ふく</rt></ruby>まれていて、リサイクルしにくいという<ruby>問題<rt>もんだい</rt></ruby>もありました。",
+   "zh": "另外，磁性车票的纸张含有金属，还存在难以回收利用的问题。",
+   "en": "Magnetic ticket paper also contains metal, which made it hard to recycle.",
+   "t": [88.11, 93.71]
+  },
+  {
+   "ja": "スマートフォンやICカードを<ruby>持<rt>も</rt></ruby>っていない<ruby>人<rt>ひと</rt></ruby>も、これまでどおり、<ruby>駅<rt>えき</rt></ruby>で<ruby>紙<rt>かみ</rt></ruby>のきっぷを<ruby>買<rt>か</rt></ruby>って<ruby>使<rt>つか</rt></ruby>うことができます。",
+   "zh": "没有智能手机或IC卡的人，也可以像以前一样在车站购买纸质车票使用。",
+   "en": "People without a smartphone or IC card can still buy and use paper tickets at stations, as before.",
+   "t": [94.41, 100.11]
+  },
+  {
+   "ja": "<ruby>改札<rt>かいさつ</rt></ruby>にきっぷを<ruby>入<rt>い</rt></ruby>れると、すっと<ruby>吸<rt>す</rt></ruby>い<ruby>込<rt>こ</rt></ruby>まれて、<ruby>前<rt>まえ</rt></ruby>から<ruby>出<rt>で</rt></ruby>てきますよね。あの<ruby>仕組<rt>しく</rt></ruby>み、<ruby>実<rt>じつ</rt></ruby>はとても<ruby>複雑<rt>ふくざつ</rt></ruby>なんです。",
+   "zh": "把车票插进检票口，它会一下子被吸进去，再从前面出来。那个机制其实非常复杂。",
+   "en": "You put a ticket in the gate, it gets sucked in and pops out the front. That mechanism is actually very complicated.",
+   "t": [102.2, 110.2]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>は、ICカードやスマートフォンで<ruby>改札<rt>かいさつ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>いですよね。",
+   "zh": "现在用IC卡或手机通过检票口的人也很多吧。",
+   "en": "These days, lots of people go through the gates with an IC card or smartphone.",
+   "t": [111.1, 114.9]
+  },
+  {
+   "ja": "それでも、<ruby>新幹線<rt>しんかんせん</rt></ruby>や<ruby>特急<rt>とっきゅう</rt></ruby>に<ruby>乗<rt>の</rt></ruby>るとき、<ruby>窓口<rt>まどぐち</rt></ruby>や<ruby>券売機<rt>けんばいき</rt></ruby>で<ruby>紙<rt>かみ</rt></ruby>のきっぷを<ruby>買<rt>か</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>はたくさんいます。",
+   "zh": "即便如此，乘坐新干线或特快时，在窗口或售票机买纸质车票的人还是很多。",
+   "en": "Even so, many people still buy paper tickets at counters or machines when riding the shinkansen or limited express.",
+   "t": [105.9, 122.2]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>切<rt>き</rt></ruby>り<ruby>替<rt>か</rt></ruby>えでも、<ruby>紙<rt>かみ</rt></ruby>のきっぷはなくなりません。<ruby>変<rt>か</rt></ruby>わるのは、<ruby>情報<rt>じょうほう</rt></ruby>の<ruby>入<rt>い</rt></ruby>れ<ruby>方<rt>かた</rt></ruby>です。<ruby>磁気<rt>じき</rt></ruby>の<ruby>代<rt>か</rt></ruby>わりに、QRコードが<ruby>印刷<rt>いんさつ</rt></ruby>されるんです。",
+   "zh": "这次更换后，纸质车票也不会消失。变化的是信息的存放方式。不再用磁性，而是印上二维码。",
+   "en": "Paper tickets won't disappear with this switch either. What changes is how the information is stored: a QR code is printed instead of a magnetic strip.",
+   "t": [123.4, 133.1]
+  },
+  {
+   "ja": "スマホを<ruby>持<rt>も</rt></ruby>っていない<ruby>人<rt>ひと</rt></ruby>や、ICカードを<ruby>使<rt>つか</rt></ruby>わない<ruby>人<rt>ひと</rt></ruby>にとって、これは<ruby>安心<rt>あんしん</rt></ruby>ですね。",
+   "zh": "对没有手机或不用IC卡的人来说，这一点让人放心。",
+   "en": "For people without a smartphone or who don't use IC cards, that's reassuring.",
+   "t": [134.1, 138.9]
+  },
+  {
+   "ja": "<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>は<ruby>変<rt>か</rt></ruby>わります。<ruby>改札<rt>かいさつ</rt></ruby>に「<ruby>入<rt>い</rt></ruby>れる」のではなく、「かざす」ようになります。",
+   "zh": "用法会改变。不再是\"插进\"检票口，而是\"靠近感应\"。",
+   "en": "How you use them does change: instead of putting the ticket in, you hold it over the reader.",
+   "t": [140, 145.2]
+  },
+  {
+   "ja": "<ruby>新幹線<rt>しんかんせん</rt></ruby>で、2<ruby>枚<rt>まい</rt></ruby>のきっぷを<ruby>重<rt>かさ</rt></ruby>ねて<ruby>入<rt>い</rt></ruby>れるのに、とまどったことはありませんか。それが1<ruby>枚<rt>まい</rt></ruby>になるのは、うれしいですね。",
+   "zh": "在新干线检票时，你有没有因为要把两张票叠在一起插进去而不知所措？变成一张真让人高兴。",
+   "en": "Have you ever fumbled with stacking two tickets at the shinkansen gate? Having just one will be nice.",
+   "t": [146.3, 154.4]
+  },
+  {
+   "ja": "<ruby>改札機<rt>かいさつき</rt></ruby>の<ruby>中<rt>なか</rt></ruby>できっぷが<ruby>詰<rt>つ</rt></ruby>まることも、<ruby>減<rt>へ</rt></ruby>ると<ruby>見<rt>み</rt></ruby>られています。",
+   "zh": "检票机里卡票的情况预计也会减少。",
+   "en": "Tickets jamming inside the gate are also expected to happen less.",
+   "t": [155.4, 159]
+  },
+  {
+   "ja": "QRコードを<ruby>読<rt>よ</rt></ruby>むだけなら、<ruby>改札機<rt>かいさつき</rt></ruby>の<ruby>仕組<rt>しく</rt></ruby>みも<ruby>簡単<rt>かんたん</rt></ruby>になって、<ruby>直<rt>なお</rt></ruby>す<ruby>作業<rt>さぎょう</rt></ruby>も<ruby>楽<rt>らく</rt></ruby>になると<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "如果只读取二维码，检票机的结构也会变简单，维修工作有望变得轻松。",
+   "en": "If the gates only have to read QR codes, their mechanisms get simpler, and repairs are expected to get easier.",
+   "t": [160, 166.3]
+  },
+  {
+   "ja": "<ruby>紙<rt>かみ</rt></ruby>に<ruby>金属<rt>きんぞく</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていなければ、リサイクルもしやすくなります。",
+   "zh": "纸里不含金属的话，也更容易回收利用。",
+   "en": "And if the paper has no metal in it, it's easier to recycle.",
+   "t": [167.3, 170.7]
+  },
+  {
+   "ja": "ただ、<ruby>全部<rt>ぜんぶ</rt></ruby>が<ruby>変<rt>か</rt></ruby>わるのは、まだ<ruby>先<rt>さき</rt></ruby>です。<ruby>新幹線<rt>しんかんせん</rt></ruby>などのきっぷが<ruby>変<rt>か</rt></ruby>わるのは2031<ruby>年<rt>ねん</rt></ruby><ruby>春<rt>はる</rt></ruby>、4<ruby>年<rt>ねん</rt></ruby>あまり<ruby>先<rt>さき</rt></ruby>です。",
+   "zh": "不过，全部更换还要等一段时间。新干线等车票要到2031年春才更换，还有四年多。",
+   "en": "But the full change is still a way off. Shinkansen and similar tickets switch in spring 2031, more than four years from now.",
+   "t": [171.7, 180.8]
+  },
+  {
+   "ja": "<ruby>近<rt>ちか</rt></ruby>くの<ruby>駅<rt>えき</rt></ruby>までのきっぷは、JR<ruby>東日本<rt>ひがしにほん</rt></ruby>では<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>から<ruby>変<rt>か</rt></ruby>わり<ruby>始<rt>はじ</rt></ruby>めます。",
+   "zh": "到附近车站的车票，JR东日本从明年春天开始更换。",
+   "en": "Short-distance tickets start changing at JR East next spring.",
+   "t": [181.7, 186.7]
+  },
+  {
+   "ja": "JR<ruby>西日本<rt>にしにほん</rt></ruby>は2028<ruby>年<rt>ねん</rt></ruby><ruby>以降<rt>いこう</rt></ruby>で、ほかの<ruby>会社<rt>かいしゃ</rt></ruby>も、そのあと<ruby>順<rt>じゅん</rt></ruby>に<ruby>変<rt>か</rt></ruby>わっていきます。",
+   "zh": "JR西日本在2028年以后，其他公司也会随后依次更换。",
+   "en": "JR West follows from 2028 onward, and the other companies will change in turn after that.",
+   "t": [187.5, 193.7]
+  },
+  {
+   "ja": "<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>、<ruby>当<rt>あ</rt></ruby>たり<ruby>前<rt>まえ</rt></ruby>だった「きっぷを<ruby>入<rt>い</rt></ruby>れる」<ruby>改札<rt>かいさつ</rt></ruby>。これから<ruby>少<rt>すこ</rt></ruby>しずつ、<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>になっていきそうです。",
+   "zh": "长久以来理所当然的\"插票\"检票口，今后似乎会一点点变成回忆。",
+   "en": "The \"put your ticket in\" gate, taken for granted for so long, looks set to slowly become a memory.",
+   "t": [194.7, 201.9]
+  }
+ ]
+}

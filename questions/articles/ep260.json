@@ -1,0 +1,106 @@
+{
+ "id": "ep260",
+ "lv": "N4-N3",
+ "date": "2026-11-02",
+ "title": "災害対応の司令塔「防災庁」が発足",
+ "zh": "灾害应对指挥中枢“防灾厅”成立",
+ "en": "Japan launches Disaster Management Agency to lead disaster response",
+ "words": [
+  ["防災", "ぼうさい", "防灾", "disaster prevention"],
+  ["災害", "さいがい", "灾害", "disaster"],
+  ["司令塔", "しれいとう", "司令塔，指挥中心", "control tower, command center"],
+  ["部門", "ぶもん", "部门", "section, department"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["復旧", "ふっきゅう", "恢复（原状）", "restoration, recovery"],
+  ["担当する", "たんとうする", "负责，担任", "to be in charge of"],
+  ["命", "いのち", "生命", "life"],
+  ["大臣", "だいじん", "大臣，部长", "minister"],
+  ["要請", "ようせい", "请求，要求", "request, appeal"],
+  ["固定する", "こていする", "固定", "to fix in place"],
+  ["食料", "しょくりょう", "食物，粮食", "food, provisions"],
+  ["必要", "ひつよう", "必要", "necessary"],
+  ["避難する", "ひなんする", "避难", "to evacuate"],
+  ["備える", "そなえる", "防备，准备", "to prepare for"],
+  ["拠点", "きょてん", "据点", "base, hub"]
+ ],
+ "s": [
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby><ruby>2日<rt>ふつか</rt></ruby>、<ruby>国<rt>くに</rt></ruby>の<ruby>新<rt>あたら</rt></ruby>しい<ruby>役所<rt>やくしょ</rt></ruby>「<ruby>防災<rt>ぼうさい</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>」ができました。",
+   "zh": "11月2日，国家新的政府机关“防灾厅”成立了。",
+   "en": "On November 2, a new government agency, the \"Disaster Management Agency,\" was established.",
+   "t": [17.99, 25.79]
+  },
+  {
+   "ja": "<ruby>防災<rt>ぼうさい</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>は、<ruby>災害<rt>さいがい</rt></ruby>のときに<ruby>国<rt>くに</rt></ruby>の<ruby>司令<rt>しれい</rt></ruby><ruby>塔<rt>とう</rt></ruby>になります。",
+   "zh": "防灾厅在灾害发生时将成为国家的指挥中心。",
+   "en": "The Disaster Management Agency will be the national control tower during disasters.",
+   "t": [26.49, 33.24]
+  },
+  {
+   "ja": "これまでは、<ruby>内閣<rt>ないかく</rt></ruby><ruby>府<rt>ふ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つの<ruby>部門<rt>ぶもん</rt></ruby>でした。",
+   "zh": "此前，它是内阁府中的一个部门。",
+   "en": "Until now, it was one division within the Cabinet Office.",
+   "t": [33.94, 39.89]
+  },
+  {
+   "ja": "<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、1.6<ruby>倍<rt>ばい</rt></ruby>の352<ruby>人<rt>にん</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "工作人员数量增加到1.6倍，达到352人。",
+   "en": "The number of staff increased 1.6 times to 352 people.",
+   "t": [40.59, 48.46]
+  },
+  {
+   "ja": "<ruby>災害<rt>さいがい</rt></ruby>が<ruby>起<rt>お</rt></ruby>きる<ruby>前<rt>まえ</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>から、<ruby>復旧<rt>ふっきゅう</rt></ruby>や<ruby>復興<rt>ふっこう</rt></ruby>までを<ruby>担当<rt>たんとう</rt></ruby>します。",
+   "zh": "它负责从灾害发生前的准备到恢复和重建的全部工作。",
+   "en": "It will handle everything from preparations before a disaster to recovery and reconstruction.",
+   "t": [49.16, 56.86]
+  },
+  {
+   "ja": "<ruby>高市<rt>たかいち</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は、<ruby>国民<rt>こくみん</rt></ruby>の<ruby>命<rt>いのち</rt></ruby>と<ruby>暮<rt>く</rt></ruby>らしを<ruby>守<rt>まも</rt></ruby>ることが、<ruby>国<rt>くに</rt></ruby>のとても<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>仕事<rt>しごと</rt></ruby>だと<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "高市首相表示，守护国民的生命和生活是国家非常重要的工作。",
+   "en": "Prime Minister Takaichi said that protecting people's lives and livelihoods is a very important job of the country.",
+   "t": [57.56, 68.48]
+  },
+  {
+   "ja": "<ruby>初<rt>はじ</rt></ruby>めての<ruby>防災<rt>ぼうさい</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>には、<ruby>細野<rt>ほその</rt></ruby><ruby>豪志<rt>ごうし</rt></ruby>さんがなりました。",
+   "zh": "首任防灾大臣由细野豪志担任。",
+   "en": "Goshi Hosono became the first Minister for Disaster Management.",
+   "t": [69.18, 75.78]
+  },
+  {
+   "ja": "<ruby>細野<rt>ほその</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>は、すべての<ruby>国民<rt>こくみん</rt></ruby>に「<ruby>緊急<rt>きんきゅう</rt></ruby><ruby>要請<rt>ようせい</rt></ruby>」を<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "细野大臣向全体国民发出了“紧急请求”。",
+   "en": "Minister Hosono issued an \"urgent request\" to all citizens.",
+   "t": [76.48, 84.14]
+  },
+  {
+   "ja": "<ruby>家具<rt>かぐ</rt></ruby>や<ruby>家電<rt>かでん</rt></ruby>を、<ruby>倒<rt>たお</rt></ruby>れないように<ruby>固定<rt>こてい</rt></ruby>してください。",
+   "zh": "请把家具和家电固定好，以免倒下。",
+   "en": "Please secure your furniture and home appliances so they do not fall over.",
+   "t": [84.84, 90.86]
+  },
+  {
+   "ja": "<ruby>水<rt>みず</rt></ruby>や<ruby>食料<rt>しょくりょう</rt></ruby>を、<ruby>最低<rt>さいてい</rt></ruby><ruby>3日分<rt>みっかぶん</rt></ruby>、できれば1<ruby>週間<rt>しゅうかん</rt></ruby><ruby>分<rt>ぶん</rt></ruby>、<ruby>準備<rt>じゅんび</rt></ruby>してください。",
+   "zh": "请准备至少3天、最好1周的水和食物。",
+   "en": "Please prepare at least three days' worth of water and food, and if possible, a week's worth.",
+   "t": [91.56, 100.4]
+  },
+  {
+   "ja": "<ruby>水<rt>みず</rt></ruby>は、<ruby>1人<rt>ひとり</rt></ruby><ruby>1日<rt>いちにち</rt></ruby>3リットル<ruby>必要<rt>ひつよう</rt></ruby>だと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说每人每天需要3升水。",
+   "en": "It is said that each person needs 3 liters of water per day.",
+   "t": [101.1, 107.82]
+  },
+  {
+   "ja": "ハザードマップを<ruby>見<rt>み</rt></ruby>て、<ruby>避難<rt>ひなん</rt></ruby>する<ruby>場所<rt>ばしょ</rt></ruby>や<ruby>道<rt>みち</rt></ruby>も<ruby>確<rt>たし</rt></ruby>かめてください。",
+   "zh": "请查看灾害风险地图，确认避难的地点和路线。",
+   "en": "Please check the hazard map and confirm your evacuation sites and routes.",
+   "t": [108.52, 115.67]
+  },
+  {
+   "ja": "<ruby>防災<rt>ぼうさい</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>は、<ruby>南海<rt>なんかい</rt></ruby>トラフ<ruby>地震<rt>じしん</rt></ruby>などに<ruby>備<rt>そな</rt></ruby>えて、<ruby>地方<rt>ちほう</rt></ruby>にも<ruby>拠点<rt>きょてん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "防灾厅计划为应对南海海槽地震等灾害，在地方也设立据点。",
+   "en": "The Disaster Management Agency plans to set up bases in regional areas as well, to prepare for the Nankai Trough earthquake and other disasters.",
+   "t": [116.37, 126.04]
+  }
+ ]
+}

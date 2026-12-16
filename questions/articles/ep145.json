@@ -1,0 +1,84 @@
+{
+ "id": "ep145",
+ "lv": "N5-N4",
+ "date": "2026-08-28",
+ "title": "アニメ映画「君の名は。」が公開から10年",
+ "zh": "动画电影《你的名字。》上映10周年",
+ "en": "Anime film Your Name marks 10 years since release",
+ "words": [
+  ["映画", "えいが", "电影", "movie"],
+  ["映画館", "えいがかん", "电影院", "movie theater"],
+  ["公開", "こうかい", "上映；公开", "release (of a movie)"],
+  ["監督", "かんとく", "导演", "director"],
+  ["物語", "ものがたり", "故事", "story"],
+  ["田舎", "いなか", "乡下", "countryside"],
+  ["心", "こころ", "心；内心", "heart"],
+  ["体", "からだ", "身体", "body"],
+  ["入れかわる", "いれかわる", "互换；交换", "to switch places"],
+  ["人気", "にんき", "受欢迎；人气", "popular"],
+  ["大ヒット", "だいひっと", "大热门；大卖", "big hit"],
+  ["記録", "きろく", "纪录", "record"],
+  ["外国", "がいこく", "外国", "foreign country"],
+  ["伝える", "つたえる", "传达；告诉", "to tell; to convey"],
+  ["お祝い", "おいわい", "庆祝", "celebration"],
+  ["人生", "じんせい", "人生", "life (a person's life)"],
+  ["幸せ", "しあわせ", "幸福", "happy; happiness"],
+  ["声", "こえ", "声音；（留言的）声音", "voice; comment"]
+ ],
+ "s": [
+  {
+   "ja": "「<ruby>君<rt>きみ</rt></ruby>の<ruby>名<rt>な</rt></ruby>は。」という、<ruby>日本<rt>にほん</rt></ruby>のアニメ<ruby>映画<rt>えいが</rt></ruby>があります。8<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>、この<ruby>映画<rt>えいが</rt></ruby>は、<ruby>公開<rt>こうかい</rt></ruby>から10<ruby>年<rt>ねん</rt></ruby>になりました。",
+   "zh": "有一部叫《你的名字。》的日本动画电影。8月26日，这部电影迎来了上映10周年。",
+   "en": "There is a Japanese animated film called \"Your Name.\" On August 26th, it marked 10 years since its release.",
+   "t": [22.29, 36.28]
+  },
+  {
+   "ja": "「<ruby>君<rt>きみ</rt></ruby>の<ruby>名<rt>な</rt></ruby>は。」は、2016<ruby>年<rt>ねん</rt></ruby>8<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>に、<ruby>日本<rt>にほん</rt></ruby>の<ruby>映画館<rt>えいがかん</rt></ruby>で<ruby>始<rt>はじ</rt></ruby>まりました。<ruby>作<rt>つく</rt></ruby>ったのは、<ruby>新海<rt>しんかい</rt></ruby><ruby>誠<rt>まこと</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>です。",
+   "zh": "《你的名字。》于2016年8月26日在日本的电影院上映。导演是新海诚。",
+   "en": "\"Your Name.\" opened in Japanese movie theaters on August 26th, 2016. It was made by director Makoto Shinkai.",
+   "t": [36.98, 52.41]
+  },
+  {
+   "ja": "<ruby>田舎<rt>いなか</rt></ruby>に<ruby>住<rt>す</rt></ruby>む<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>と、<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>住<rt>す</rt></ruby>む<ruby>男<rt>おとこ</rt></ruby>の<ruby>子<rt>こ</rt></ruby>の<ruby>物語<rt>ものがたり</rt></ruby>です。<ruby>二人<rt>ふたり</rt></ruby>の<ruby>心<rt>こころ</rt></ruby>と<ruby>体<rt>からだ</rt></ruby>が、ときどき<ruby>入<rt>い</rt></ruby>れかわります。",
+   "zh": "这是住在乡下的女孩和住在东京的男孩的故事。两人的心和身体有时会互换。",
+   "en": "It is the story of a girl who lives in the countryside and a boy who lives in Tokyo. The two sometimes swap minds and bodies.",
+   "t": [53.11, 66.34]
+  },
+  {
+   "ja": "この<ruby>映画<rt>えいが</rt></ruby>は、とても<ruby>人気<rt>にんき</rt></ruby>になりました。<ruby>日本<rt>にほん</rt></ruby>で、<ruby>約<rt>やく</rt></ruby>250<ruby>億円<rt>おくえん</rt></ruby>の<ruby>大ヒット<rt>だいひっと</rt></ruby>になりました。",
+   "zh": "这部电影大受欢迎，在日本创下了约250亿日元的票房佳绩。",
+   "en": "This film became very popular. It was a huge hit in Japan, earning about 25 billion yen.",
+   "t": [67.04, 78.56]
+  },
+  {
+   "ja": "これは、<ruby>日本<rt>にほん</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、トップクラスの<ruby>記録<rt>きろく</rt></ruby>です。<ruby>外国<rt>がいこく</rt></ruby>でも、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>見<rt>み</rt></ruby>ました。",
+   "zh": "这在日本电影史上也是顶级纪录。在国外也有很多人观看了这部电影。",
+   "en": "This is a top-class record in the history of Japanese film. Many people abroad also saw it.",
+   "t": [79.26, 91.64]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>、<ruby>新海<rt>しんかい</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は、SNSでファンに「ありがとう」と<ruby>伝<rt>つた</rt></ruby>えました。",
+   "zh": "8月26日，新海导演在社交媒体上向粉丝们表达了感谢。",
+   "en": "On August 26th, director Shinkai told fans \"thank you\" on social media.",
+   "t": [92.34, 102.78]
+  },
+  {
+   "ja": "<ruby>監督<rt>かんとく</rt></ruby>は、10<ruby>年前<rt>ねんまえ</rt></ruby>に<ruby>作<rt>つく</rt></ruby>った、みんなが<ruby>知<rt>し</rt></ruby>らないポスターの<ruby>絵<rt>え</rt></ruby>も<ruby>見<rt>み</rt></ruby>せました。",
+   "zh": "导演还公开了10年前制作的、大家从未见过的海报图。",
+   "en": "The director also showed a poster illustration he made 10 years ago that no one had seen.",
+   "t": [103.48, 111.69]
+  },
+  {
+   "ja": "ファンもSNSでお<ruby>祝<rt>いわ</rt></ruby>いしました。「<ruby>一番好<rt>いちばんす</rt></ruby>きな<ruby>映画<rt>えいが</rt></ruby>です」「この<ruby>映画<rt>えいが</rt></ruby>で<ruby>人生<rt>じんせい</rt></ruby>が<ruby>変<rt>か</rt></ruby>わりました」という<ruby>声<rt>こえ</rt></ruby>が、たくさんありました。",
+   "zh": "粉丝们也在社交媒体上庆祝。「这是我最喜欢的电影」「这部电影改变了我的人生」这样的留言有很多。",
+   "en": "Fans also celebrated on social media. Many people said things like \"It's my favorite movie\" and \"This movie changed my life.\"",
+   "t": [112.39, 126.72]
+  },
+  {
+   "ja": "<ruby>新海<rt>しんかい</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は、「この<ruby>物語<rt>ものがたり</rt></ruby>が、<ruby>今<rt>いま</rt></ruby>もだれかの<ruby>心<rt>こころ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にあることを、とても<ruby>幸<rt>しあわ</rt></ruby>せに<ruby>思<rt>おも</rt></ruby>います」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "新海导演说：「这个故事至今仍留在人们的心中，我感到非常幸福。」",
+   "en": "Director Shinkai said, \"I feel very happy that this story still lives in someone's heart.\"",
+   "t": [127.42, 140.54]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "ep071",
+ "lv": "N5-N4",
+ "date": "2026-07-17",
+ "title": "東京の夏の風物詩「隅田川花火大会」が今年も開催へ",
+ "zh": "东京夏日盛事隅田川烟花大会今年如期举行",
+ "en": "Tokyo's Sumida River Fireworks Festival returns this year",
+ "words": [
+  ["花火大会", "はなびたいかい", "烟花大会", "fireworks festival"],
+  ["会場", "かいじょう", "会场", "venue; site"],
+  ["予定", "よてい", "预定；计划", "plan; schedule"],
+  ["有名", "ゆうめい", "有名；著名", "famous; well known"],
+  ["夜空", "よぞら", "夜空", "night sky"],
+  ["打ち上げる", "うちあげる", "燃放；发射", "to set off; launch (fireworks)"],
+  ["歴史", "れきし", "历史", "history"],
+  ["江戸時代", "えどじだい", "江户时代", "the Edo period"],
+  ["なぐさめる", "なぐさめる", "安慰", "to comfort; console"],
+  ["浴衣", "ゆかた", "浴衣（夏季和服）", "yukata (light summer kimono)"],
+  ["混む", "こむ", "拥挤", "to be crowded"],
+  ["主催者", "しゅさいしゃ", "主办方；主办者", "organizer"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>を<ruby>代表<rt>だいひょう</rt></ruby>するお<ruby>祭<rt>まつ</rt></ruby>り、「<ruby>隅田川<rt>すみだがわ</rt></ruby><ruby>花火大会<rt>はなびたいかい</rt></ruby>」が、<ruby>今年<rt>ことし</rt></ruby>も<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "代表东京夏天的节日「隅田川烟花大会」今年也将举办。",
+   "en": "The \"Sumida River Fireworks Festival,\" a festival that represents summer in Tokyo, will be held again this year.",
+   "t": [18.76, 28.38]
+  },
+  {
+   "ja": "<ruby>隅田川<rt>すみだがわ</rt></ruby><ruby>花火大会<rt>はなびたいかい</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>を<ruby>流<rt>なが</rt></ruby>れる<ruby>隅田川<rt>すみだがわ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くで<ruby>行<rt>おこな</rt></ruby>われる、<ruby>大<rt>おお</rt></ruby>きな<ruby>花火大会<rt>はなびたいかい</rt></ruby>です。",
+   "zh": "隅田川烟花大会是在流经东京的隅田川附近举办的大型烟花大会。",
+   "en": "The Sumida River Fireworks Festival is a big fireworks festival held near the Sumida River, which flows through Tokyo.",
+   "t": [29.08, 40.05]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は7<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>、<ruby>夜<rt>よる</rt></ruby>の7<ruby>時<rt>じ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "今年预定在7月25日星期六晚上7点开始。",
+   "en": "This year, it is scheduled to start at 7 p.m. on Saturday, July 25th.",
+   "t": [40.75, 49.01]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>で49<ruby>回目<rt>かいめ</rt></ruby>になり、<ruby>東京<rt>とうきょう</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>花火大会<rt>はなびたいかい</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "今年是第49届，是东京最有名的烟花大会之一。",
+   "en": "This year is the 49th time, and it is one of the most famous fireworks festivals in Tokyo.",
+   "t": [49.71, 58.85]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>は<ruby>二<rt>ふた</rt></ruby>つに<ruby>分<rt>わ</rt></ruby>かれていて、あわせておよそ2<ruby>万<rt>まん</rt></ruby><ruby>発<rt>はつ</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby>を<ruby>夜空<rt>よぞら</rt></ruby>に<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "会场分为两个，预定合计向夜空燃放约2万发烟花。",
+   "en": "The venue is divided into two, and a total of about 20,000 fireworks are scheduled to be launched into the night sky.",
+   "t": [59.55, 69.8]
+  },
+  {
+   "ja": "<ruby>隅田川<rt>すみだがわ</rt></ruby>の<ruby>花火<rt>はなび</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>はとても<ruby>古<rt>ふる</rt></ruby>く、<ruby>江戸時代<rt>えどじだい</rt></ruby>の1733<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まったと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "隅田川烟花的历史非常悠久，据说始于江户时代的1733年。",
+   "en": "Fireworks on the Sumida River have a very long history, and they are said to have begun in 1733, in the Edo period.",
+   "t": [70.5, 81.54]
+  },
+  {
+   "ja": "<ruby>昔<rt>むかし</rt></ruby>は、<ruby>病気<rt>びょうき</rt></ruby>で<ruby>亡<rt>な</rt></ruby>くなった<ruby>人<rt>ひと</rt></ruby>たちをなぐさめるために、<ruby>花火<rt>はなび</rt></ruby>を<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げました。",
+   "zh": "从前，为了安慰因病去世的人们而燃放烟花。",
+   "en": "In the past, fireworks were launched to comfort the souls of people who had died of disease.",
+   "t": [82.24, 90.86]
+  },
+  {
+   "ja": "<ruby>花火大会<rt>はなびたいかい</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>浴衣<rt>ゆかた</rt></ruby>を<ruby>着<rt>き</rt></ruby>て、<ruby>川<rt>かわ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>集<rt>あつ</rt></ruby>まります。",
+   "zh": "烟花大会那天，许多人穿着浴衣聚集在河边。",
+   "en": "On the day of the fireworks festival, many people wear yukata and gather near the river.",
+   "t": [91.56, 100.29]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>はとても<ruby>混<rt>こ</rt></ruby>むので、<ruby>主催者<rt>しゅさいしゃ</rt></ruby>は、<ruby>早<rt>はや</rt></ruby>めに<ruby>来<rt>き</rt></ruby>て<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>楽<rt>たの</rt></ruby>しんでほしいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "会场非常拥挤，主办方表示希望大家早点来、安全地享受。",
+   "en": "The venue gets very crowded, so the organizers say they want people to come early and enjoy it safely.",
+   "t": [100.99, 111.46]
+  }
+ ]
+}

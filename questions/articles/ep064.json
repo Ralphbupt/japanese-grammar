@@ -1,0 +1,113 @@
+{
+ "id": "ep064",
+ "lv": "N4-N3",
+ "date": "2026-07-13",
+ "title": "選挙中のSNSの偽情報対策の改正法が成立",
+ "zh": "日本通过修正法 应对选举期间社交媒体虚假信息",
+ "en": "Japan passes law against election misinformation on social media",
+ "words": [
+  ["選挙", "せんきょ", "选举", "election"],
+  ["情報", "じょうほう", "信息；情报", "information"],
+  ["広がる", "ひろがる", "扩散；蔓延", "to spread"],
+  ["防ぐ", "ふせぐ", "防止；预防", "to prevent"],
+  ["法律", "ほうりつ", "法律", "law"],
+  ["成立", "せいりつ", "（法律）通过；成立", "passage; enactment (of a law)"],
+  ["可決", "かけつ", "（议案）通过", "approval (of a bill)"],
+  ["賛成", "さんせい", "赞成", "approval; agreement"],
+  ["政党", "せいとう", "政党", "political party"],
+  ["提出", "ていしゅつ", "提交；提出", "submission"],
+  ["傷つける", "きずつける", "伤害", "to hurt; to harm"],
+  ["投稿", "とうこう", "发帖；投稿", "to post (online)"],
+  ["表示", "ひょうじ", "标示；显示", "display; labeling"],
+  ["義務づける", "ぎむづける", "规定为义务；强制要求", "to make mandatory"],
+  ["運営", "うんえい", "运营；经营", "to operate; to run"],
+  ["影響", "えいきょう", "影响", "influence; effect"],
+  ["対策", "たいさく", "对策；措施", "countermeasure; measure"],
+  ["罰則", "ばっそく", "罚则；处罚规定", "penalty"],
+  ["課題", "かだい", "课题；难题", "challenge; issue"],
+  ["公正", "こうせい", "公正", "fairness"],
+  ["適用", "てきよう", "适用", "application (of a rule)"],
+  ["統一地方選挙", "とういつちほうせんきょ", "统一地方选举", "unified local elections"],
+  ["投票", "とうひょう", "投票", "voting"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>選挙<rt>せんきょ</rt></ruby>のときに、インターネットで<ruby>広<rt>ひろ</rt></ruby>がるうその<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐための<ruby>法律<rt>ほうりつ</rt></ruby>が、7<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>に<ruby>成立<rt>せいりつ</rt></ruby>しました。",
+   "zh": "7月13日，一部旨在防止选举期间网上虚假信息扩散的法律获得通过。",
+   "en": "On July 13th, a law to prevent false information spreading on the internet during elections was enacted.",
+   "t": [19.62, 31.7]
+  },
+  {
+   "ja": "この<ruby>法律<rt>ほうりつ</rt></ruby>は、<ruby>参議院<rt>さんぎいん</rt></ruby>の<ruby>本会議<rt>ほんかいぎ</rt></ruby>で、<ruby>多<rt>おお</rt></ruby>くの<ruby>賛成<rt>さんせい</rt></ruby>を<ruby>得<rt>え</rt></ruby>て<ruby>可決<rt>かけつ</rt></ruby>されました。",
+   "zh": "这部法律在参议院全体会议上获得多数赞成而通过。",
+   "en": "This law was passed with broad support at a plenary session of the House of Councillors.",
+   "t": [32.4, 41.35]
+  },
+  {
+   "ja": "<ruby>公職選挙法<rt>こうしょくせんきょほう</rt></ruby>などを<ruby>改正<rt>かいせい</rt></ruby>するもので、6つの<ruby>政党<rt>せいとう</rt></ruby>がいっしょに<ruby>国会<rt>こっかい</rt></ruby>に<ruby>提出<rt>ていしゅつ</rt></ruby>しました。",
+   "zh": "它修改了公职选举法等法律，由6个政党共同向国会提交。",
+   "en": "It revises laws such as the Public Offices Election Act, and six political parties submitted it to the Diet together.",
+   "t": [42.05, 51.89]
+  },
+  {
+   "ja": "<ruby>近年<rt>きんねん</rt></ruby>、<ruby>選挙<rt>せんきょ</rt></ruby>のたびに、SNSでうその<ruby>情報<rt>じょうほう</rt></ruby>や、ほかの<ruby>人<rt>ひと</rt></ruby>を<ruby>傷<rt>きず</rt></ruby>つける<ruby>書<rt>か</rt></ruby>き<ruby>込<rt>こ</rt></ruby>みが<ruby>広<rt>ひろ</rt></ruby>がり、<ruby>問題<rt>もんだい</rt></ruby>になっていました。",
+   "zh": "近年来，每逢选举，社交媒体上就会扩散虚假信息和伤害他人的言论，成为问题。",
+   "en": "In recent years, false information and posts that hurt other people have spread on social media with every election, and this had become a problem.",
+   "t": [52.59, 65.48]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>法律<rt>ほうりつ</rt></ruby>では、AIで<ruby>作<rt>つく</rt></ruby>ったり<ruby>変<rt>か</rt></ruby>えたりした<ruby>画像<rt>がぞう</rt></ruby>や<ruby>動画<rt>どうが</rt></ruby>を<ruby>投稿<rt>とうこう</rt></ruby>するとき、そのことを<ruby>表示<rt>ひょうじ</rt></ruby>するように<ruby>義務<rt>ぎむ</rt></ruby>づけます。",
+   "zh": "新法律规定，发布用AI制作或修改的图片和视频时，必须标示这一点。",
+   "en": "The new law requires that when people post images or videos made or altered with AI, they must indicate that.",
+   "t": [66.18, 79.06]
+  },
+  {
+   "ja": "たとえば、「これはAIで<ruby>作<rt>つく</rt></ruby>りました」と<ruby>表示<rt>ひょうじ</rt></ruby>することが<ruby>必要<rt>ひつよう</rt></ruby>になります。",
+   "zh": "例如，需要标注“这是用AI制作的”。",
+   "en": "For example, it will be necessary to show something like \"This was made with AI.\"",
+   "t": [79.76, 87.8]
+  },
+  {
+   "ja": "また、SNSを<ruby>運営<rt>うんえい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>には、うその<ruby>情報<rt>じょうほう</rt></ruby>による<ruby>悪<rt>わる</rt></ruby>い<ruby>影響<rt>えいきょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らす<ruby>対策<rt>たいさく</rt></ruby>が<ruby>義務<rt>ぎむ</rt></ruby>づけられます。",
+   "zh": "此外，运营社交媒体的公司有义务采取减少虚假信息不良影响的对策。",
+   "en": "Also, companies that run social media will be required to take measures to reduce the harmful effects of false information.",
+   "t": [88.5, 100.02]
+  },
+  {
+   "ja": "ただし、どんな<ruby>対策<rt>たいさく</rt></ruby>をするかは、それぞれの<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>決<rt>き</rt></ruby>めることができます。",
+   "zh": "不过，采取什么样的对策，可以由各公司自行决定。",
+   "en": "However, each company can decide what measures to take.",
+   "t": [100.72, 109.08]
+  },
+  {
+   "ja": "この<ruby>法律<rt>ほうりつ</rt></ruby>には<ruby>罰則<rt>ばっそく</rt></ruby>がなく、どこまで<ruby>効果<rt>こうか</rt></ruby>があるかが<ruby>課題<rt>かだい</rt></ruby>だと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "这部法律没有罚则，其效果究竟有多大被认为是一个课题。",
+   "en": "This law has no penalties, and it is said that how effective it will be is a challenge.",
+   "t": [109.78, 118.39]
+  },
+  {
+   "ja": "インターネットを<ruby>使<rt>つか</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>も、うその<ruby>情報<rt>じょうほう</rt></ruby>で<ruby>選挙<rt>せんきょ</rt></ruby>の<ruby>公正<rt>こうせい</rt></ruby>を<ruby>害<rt>がい</rt></ruby>してはいけないと、はっきり<ruby>書<rt>か</rt></ruby>かれました。",
+   "zh": "法律明确写明，使用网络的人也不得以虚假信息损害选举的公正。",
+   "en": "It also clearly states that people using the internet must not harm the fairness of elections with false information.",
+   "t": [119.09, 129.63]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>法律<rt>ほうりつ</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>、2027<ruby>年<rt>ねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "新法律将从明年，即2027年的3月1日开始实施。",
+   "en": "The new law will take effect next year, on March 1st, 2027.",
+   "t": [130.33, 139.5]
+  },
+  {
+   "ja": "そして、<ruby>来年<rt>らいねん</rt></ruby>の<ruby>春<rt>はる</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>われる<ruby>統一<rt>とういつ</rt></ruby><ruby>地方選挙<rt>ちほうせんきょ</rt></ruby>から<ruby>適用<rt>てきよう</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "并且预定从明年春天举行的统一地方选举开始适用。",
+   "en": "And it is scheduled to apply starting with the unified local elections held next spring.",
+   "t": [140.2, 148.88]
+  },
+  {
+   "ja": "<ruby>正<rt>ただ</rt></ruby>しい<ruby>情報<rt>じょうほう</rt></ruby>をもとに<ruby>投票<rt>とうひょう</rt></ruby>することが、これからますます<ruby>大切<rt>たいせつ</rt></ruby>になりそうです。",
+   "zh": "以正确的信息为依据进行投票，今后似乎会变得越来越重要。",
+   "en": "Voting based on correct information looks set to become more and more important.",
+   "t": [149.58, 158.3]
+  }
+ ]
+}

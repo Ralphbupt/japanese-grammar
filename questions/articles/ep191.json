@@ -1,0 +1,99 @@
+{
+ "id": "ep191",
+ "lv": "N5-N4",
+ "date": "2026-09-29",
+ "title": "技能五輪国際大会、日本がメダル10個を獲得",
+ "zh": "世界技能大赛日本斩获10枚奖牌",
+ "en": "Japan wins 10 medals at WorldSkills competition",
+ "words": [
+  ["大会", "たいかい", "大会，比赛", "competition, tournament"],
+  ["技術", "ぎじゅつ", "技术", "skill, technique"],
+  ["競う", "きそう", "竞争，比拼", "to compete"],
+  ["若い", "わかい", "年轻的", "young"],
+  ["仕事", "しごと", "工作", "job, work"],
+  ["世界", "せかい", "世界", "world"],
+  ["国", "くに", "国家", "country"],
+  ["地域", "ちいき", "地区", "region, area"],
+  ["参加する", "さんかする", "参加", "to participate"],
+  ["選手", "せんしゅ", "选手", "competitor, player"],
+  ["修理", "しゅうり", "修理", "repair"],
+  ["種目", "しゅもく", "项目", "event, category"],
+  ["今回", "こんかい", "这次", "this time"],
+  ["新しい", "あたらしい", "新的", "new"],
+  ["金メダル", "きんメダル", "金牌", "gold medal"],
+  ["取る", "とる", "获得", "to win, to get"],
+  ["次", "つぎ", "下一个", "next"],
+  ["愛知県", "あいちけん", "爱知县", "Aichi Prefecture"],
+  ["技術者", "ぎじゅつしゃ", "技术人员", "engineer, technician"],
+  ["活躍", "かつやく", "活跃，大显身手", "great performance, playing an active part"],
+  ["楽しみ", "たのしみ", "期待", "something to look forward to"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>上海<rt>しゃんはい</rt></ruby>で、「<ruby>技能<rt>ぎのう</rt></ruby><ruby>五輪<rt>ごりん</rt></ruby><ruby>国際大会<rt>こくさいたいかい</rt></ruby>」が<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "\"世界技能大赛\"在中国上海举办了。",
+   "en": "The WorldSkills Competition was held in Shanghai, China.",
+   "t": [24.23, 31.5]
+  },
+  {
+   "ja": "「<ruby>技能<rt>ぎのう</rt></ruby><ruby>五輪<rt>ごりん</rt></ruby>」は、<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>たちが<ruby>仕事<rt>しごと</rt></ruby>の<ruby>技術<rt>ぎじゅつ</rt></ruby>を<ruby>競<rt>きそ</rt></ruby>う、<ruby>世界<rt>せかい</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>です。",
+   "zh": "\"技能奥林匹克\"是年轻人比拼职业技能的世界大赛。",
+   "en": "WorldSkills is a world competition in which young people compete in job skills.",
+   "t": [32.2, 41.04]
+  },
+  {
+   "ja": "<ruby>世界<rt>せかい</rt></ruby>の<ruby>約<rt>やく</rt></ruby>70の<ruby>国<rt>くに</rt></ruby>と<ruby>地域<rt>ちいき</rt></ruby>から、22<ruby>歳<rt>さい</rt></ruby><ruby>以下<rt>いか</rt></ruby>の<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>たちが<ruby>参加<rt>さんか</rt></ruby>しました。",
+   "zh": "来自世界约70个国家和地区的22岁以下年轻人参加了比赛。",
+   "en": "Young people aged 22 and under took part from about 70 countries and regions around the world.",
+   "t": [41.74, 51.05]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>からは、<ruby>約<rt>やく</rt></ruby>60<ruby>人<rt>にん</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました。",
+   "zh": "日本约有60名选手参加。",
+   "en": "About 60 competitors took part from Japan.",
+   "t": [51.75, 58.3]
+  },
+  {
+   "ja": "<ruby>車<rt>くるま</rt></ruby>の<ruby>修理<rt>しゅうり</rt></ruby>やロボットなど、いろいろな<ruby>仕事<rt>しごと</rt></ruby>の<ruby>種目<rt>しゅもく</rt></ruby>があります。",
+   "zh": "比赛设有汽车修理、机器人等各种职业项目。",
+   "en": "There are events in various trades, such as car repair and robotics.",
+   "t": [59, 66.06]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、ドローンの<ruby>新<rt>あたら</rt></ruby>しい<ruby>種目<rt>しゅもく</rt></ruby>もありました。",
+   "zh": "这次还新增了无人机等新项目。",
+   "en": "This time, there was also a new drone event.",
+   "t": [66.76, 72.59]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は、<ruby>金<rt>きん</rt></ruby>メダル2<ruby>個<rt>こ</rt></ruby>をふくむ、10<ruby>個<rt>こ</rt></ruby>のメダルを<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "日本获得了包括2枚金牌在内的10枚奖牌。",
+   "en": "Japan won 10 medals, including 2 gold medals.",
+   "t": [73.29, 80.34]
+  },
+  {
+   "ja": "「<ruby>再生可能<rt>さいせいかのう</rt></ruby>エネルギー」の<ruby>種目<rt>しゅもく</rt></ruby>などで、<ruby>金<rt>きん</rt></ruby>メダルを<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "日本在\"可再生能源\"等项目中获得了金牌。",
+   "en": "Japan won gold medals in events such as \"renewable energy.\"",
+   "t": [81.04, 87.98]
+  },
+  {
+   "ja": "<ruby>大会<rt>たいかい</rt></ruby>は、2<ruby>年<rt>ねん</rt></ruby>に1<ruby>回<rt>かい</rt></ruby>、<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "大赛每两年举办一次。",
+   "en": "The competition is held once every two years.",
+   "t": [88.68, 94.15]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>は、2<ruby>年後<rt>ねんご</rt></ruby>に、<ruby>日本<rt>にほん</rt></ruby>の<ruby>愛知県<rt>あいちけん</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "下一届大赛将于两年后在日本爱知县举办。",
+   "en": "The next competition will be held two years from now in Aichi Prefecture, Japan.",
+   "t": [94.85, 102.1]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>若<rt>わか</rt></ruby>い<ruby>技術者<rt>ぎじゅつしゃ</rt></ruby>の<ruby>活躍<rt>かつやく</rt></ruby>が、<ruby>楽<rt>たの</rt></ruby>しみですね。",
+   "zh": "真期待日本年轻技术人员的精彩表现啊。",
+   "en": "We look forward to the success of Japan's young technicians.",
+   "t": [102.8, 108.85]
+  }
+ ]
+}

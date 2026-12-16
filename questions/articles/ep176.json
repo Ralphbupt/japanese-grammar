@@ -1,0 +1,104 @@
+{
+ "id": "ep176",
+ "lv": "N4-N3",
+ "date": "2026-09-21",
+ "title": "65歳以上の高齢者の割合、29.6%で過去最高に",
+ "zh": "日本65岁以上老人占比达29.6%创新高",
+ "en": "Share of people aged 65 and over hits record 29.6%",
+ "words": [
+  ["敬老の日", "けいろうのひ", "敬老日", "Respect for the Aged Day"],
+  ["長寿", "ちょうじゅ", "长寿", "longevity"],
+  ["祝日", "しゅくじつ", "法定节假日", "national holiday"],
+  ["高齢者", "こうれいしゃ", "老年人", "elderly people"],
+  ["推計", "すいけい", "推算；估算", "estimate"],
+  ["割合", "わりあい", "比例", "ratio; percentage"],
+  ["過去最高", "かこさいこう", "历史最高", "record high"],
+  ["主要", "しゅよう", "主要", "major; main"],
+  ["過去最多", "かこさいた", "历史最多", "record-high number"],
+  ["連続", "れんぞく", "连续", "consecutive"],
+  ["計算", "けいさん", "计算", "calculation"],
+  ["少子高齢化", "しょうしこうれいか", "少子老龄化", "declining birthrate and aging population"],
+  ["支える", "ささえる", "支撑；支持", "to support"],
+  ["課題", "かだい", "课题；挑战", "challenge; issue"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>、9<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>は「<ruby>敬老<rt>けいろう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」です。",
+   "zh": "今天，9月21日是“敬老日”。",
+   "en": "Today, September 21, is Respect for the Aged Day.",
+   "t": [20.56, 26.73]
+  },
+  {
+   "ja": "<ruby>敬老<rt>けいろう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、お<ruby>年寄<rt>としよ</rt></ruby>りを<ruby>敬<rt>うやま</rt></ruby>い、<ruby>長寿<rt>ちょうじゅ</rt></ruby>を<ruby>祝<rt>いわ</rt></ruby>う<ruby>日本<rt>にほん</rt></ruby>の<ruby>祝日<rt>しゅくじつ</rt></ruby>です。",
+   "zh": "敬老日是尊敬老人、庆祝长寿的日本法定节假日。",
+   "en": "Respect for the Aged Day is a Japanese national holiday to honor elderly people and celebrate long life.",
+   "t": [27.43, 35.56]
+  },
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>敬老<rt>けいろう</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて、<ruby>日本<rt>にほん</rt></ruby>の<ruby>高齢者<rt>こうれいしゃ</rt></ruby>の<ruby>推計<rt>すいけい</rt></ruby><ruby>人口<rt>じんこう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "总务省配合敬老日，发布了日本老年人的推算人口。",
+   "en": "To coincide with Respect for the Aged Day, the Ministry of Internal Affairs and Communications announced the estimated population of elderly people in Japan.",
+   "t": [36.26, 46.08]
+  },
+  {
+   "ja": "65<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>高齢者<rt>こうれいしゃ</rt></ruby>は3624<ruby>万人<rt>まんにん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より2<ruby>万人<rt>まんにん</rt></ruby><ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "65岁以上的老年人有3624万人，比去年增加了2万人。",
+   "en": "There are 36.24 million people aged 65 and over, 20,000 more than last year.",
+   "t": [46.78, 57.27]
+  },
+  {
+   "ja": "<ruby>総人口<rt>そうじんこう</rt></ruby>に<ruby>占<rt>し</rt></ruby>める<ruby>高齢者<rt>こうれいしゃ</rt></ruby>の<ruby>割合<rt>わりあい</rt></ruby>は29.6%で、<ruby>過去<rt>かこ</rt></ruby><ruby>最高<rt>さいこう</rt></ruby>を<ruby>更新<rt>こうしん</rt></ruby>しました。",
+   "zh": "老年人占总人口的比例为29.6%，刷新了历史最高纪录。",
+   "en": "Elderly people make up 29.6% of the total population, a new record high.",
+   "t": [57.97, 68.55]
+  },
+  {
+   "ja": "この<ruby>割合<rt>わりあい</rt></ruby>は、<ruby>人口<rt>じんこう</rt></ruby>が4000<ruby>万人<rt>まんにん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>主要<rt>しゅよう</rt></ruby>な<ruby>国<rt>くに</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>最<rt>もっと</rt></ruby>も<ruby>高<rt>たか</rt></ruby>くなっています。",
+   "zh": "这一比例在人口4000万以上的主要国家中是最高的。",
+   "en": "This proportion is the highest among major countries with populations of 40 million or more.",
+   "t": [69.25, 79.57]
+  },
+  {
+   "ja": "また、<ruby>働<rt>はたら</rt></ruby>く<ruby>高齢者<rt>こうれいしゃ</rt></ruby>も<ruby>増<rt>ふ</rt></ruby>え<ruby>続<rt>つづ</rt></ruby>けています。",
+   "zh": "另外，工作的老年人也在持续增加。",
+   "en": "The number of elderly people who work also continues to rise.",
+   "t": [80.27, 85.86]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>をしていた65<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は943<ruby>万人<rt>まんにん</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最多<rt>さいた</rt></ruby>になりました。",
+   "zh": "去年，在工作的65岁以上的人达到943万人，创历史最多。",
+   "en": "Last year, 9.43 million people aged 65 and over were working, the highest number ever.",
+   "t": [86.56, 97.6]
+  },
+  {
+   "ja": "<ruby>働<rt>はたら</rt></ruby>く<ruby>高齢者<rt>こうれいしゃ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は、22<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "工作的老年人数量已经连续22年增加。",
+   "en": "The number of working elderly people has risen for 22 years in a row.",
+   "t": [98.3, 105.34]
+  },
+  {
+   "ja": "65<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>のうち、<ruby>働<rt>はたら</rt></ruby>いている<ruby>人<rt>ひと</rt></ruby>の<ruby>割合<rt>わりあい</rt></ruby>は26.0%でした。",
+   "zh": "在65岁以上的人中，有工作的人所占比例为26.0%。",
+   "en": "Among people aged 65 and over, 26.0% were working.",
+   "t": [106.04, 115.8]
+  },
+  {
+   "ja": "つまり、<ruby>高齢者<rt>こうれいしゃ</rt></ruby>のおよそ4<ruby>人<rt>にん</rt></ruby>に1<ruby>人<rt>ひとり</rt></ruby>が<ruby>働<rt>はたら</rt></ruby>いている<ruby>計算<rt>けいさん</rt></ruby>になります。",
+   "zh": "也就是说，大约每4名老年人中就有1人在工作。",
+   "en": "In other words, roughly 1 in 4 elderly people is working.",
+   "t": [116.5, 124.59]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では<ruby>少子<rt>しょうし</rt></ruby><ruby>高齢化<rt>こうれいか</rt></ruby>が<ruby>進<rt>すす</rt></ruby>み、<ruby>働<rt>はたら</rt></ruby>く<ruby>高齢者<rt>こうれいしゃ</rt></ruby>は<ruby>社会<rt>しゃかい</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>える<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>力<rt>ちから</rt></ruby>になっています。",
+   "zh": "在日本，少子老龄化不断加剧，工作的老年人已成为支撑社会的重要力量。",
+   "en": "In Japan, the population is aging and the birth rate is falling, and working elderly people have become an important force supporting society.",
+   "t": [125.29, 135.97]
+  },
+  {
+   "ja": "<ruby>高齢者<rt>こうれいしゃ</rt></ruby>が<ruby>元気<rt>げんき</rt></ruby>に<ruby>働<rt>はたら</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>けられる<ruby>環境<rt>かんきょう</rt></ruby>づくりが、これからの<ruby>課題<rt>かだい</rt></ruby>です。",
+   "zh": "营造让老年人能够健康地持续工作的环境，是今后的课题。",
+   "en": "Creating an environment where elderly people can keep working in good health is a challenge for the future.",
+   "t": [136.67, 144.83]
+  }
+ ]
+}

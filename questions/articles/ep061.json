@@ -1,0 +1,88 @@
+{
+ "id": "ep061",
+ "lv": "N5-N4",
+ "date": "2026-07-12",
+ "title": "東京・浅草寺で夏の風物詩「四万六千日・ほおずき市」",
+ "zh": "东京浅草寺举行夏日“四万六千日·酸浆市”",
+ "en": "Tokyo's Senso-ji holds its summer Hozuki Market",
+ "words": [
+  ["お祭り", "おまつり", "节日；庙会", "festival"],
+  ["浅草寺", "せんそうじ", "浅草寺", "Senso-ji (a famous temple in Asakusa, Tokyo)"],
+  ["植物", "しょくぶつ", "植物", "plant"],
+  ["実", "み", "果实", "fruit; berry"],
+  ["お寺", "おてら", "寺庙", "temple"],
+  ["お店", "おみせ", "店铺；摊位", "shop; stall"],
+  ["並ぶ", "ならぶ", "排列；并排", "to line up; to stand in a row"],
+  ["風鈴", "ふうりん", "风铃", "wind chime"],
+  ["涼しい", "すずしい", "凉爽", "cool; refreshing"],
+  ["特別", "とくべつ", "特别", "special"],
+  ["四万六千日", "しまんろくせんにち", "四万六千日", "the 'forty-six thousand days' festival day"],
+  ["お参り", "おまいり", "参拜", "visiting a temple or shrine to pray"],
+  ["ご利益", "ごりやく", "神佛的保佑；功德", "divine blessing; benefit"],
+  ["健康", "けんこう", "健康", "health"],
+  ["願う", "ねがう", "祈愿；祈求", "to wish; to pray for"],
+  ["浴衣", "ゆかた", "浴衣（夏季和服）", "yukata (light summer kimono)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>のお<ruby>祭<rt>まつ</rt></ruby>りについてのニュースです。",
+   "zh": "这是一条关于夏日节庆的新闻。",
+   "en": "This is news about a summer festival.",
+   "t": [22.26, 26.78]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>浅草寺<rt>せんそうじ</rt></ruby>で、「ほおずき<ruby>市<rt>し</rt></ruby>」というお<ruby>祭<rt>まつ</rt></ruby>りが<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "在东京的浅草寺，举办了名为“酸浆市集”的节庆活动。",
+   "en": "A festival called the \"Hozuki Market\" was held at Sensoji Temple in Tokyo.",
+   "t": [27.48, 35.11]
+  },
+  {
+   "ja": "ほおずき<ruby>市<rt>し</rt></ruby>は、7<ruby>月<rt>がつ</rt></ruby>9<ruby>日<rt>ここのか</rt></ruby>と10<ruby>日<rt>とおか</rt></ruby>の2<ruby>日間<rt>ふつかかん</rt></ruby>、<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "酸浆市集在7月9日和10日两天举办。",
+   "en": "The Hozuki Market was held for two days, July 9th and 10th.",
+   "t": [35.81, 43.66]
+  },
+  {
+   "ja": "ほおずきは、オレンジ<ruby>色<rt>いろ</rt></ruby>の<ruby>丸<rt>まる</rt></ruby>い<ruby>実<rt>み</rt></ruby>がなる、<ruby>夏<rt>なつ</rt></ruby>の<ruby>植物<rt>しょくぶつ</rt></ruby>です。",
+   "zh": "酸浆是一种会结出橙色圆形果实的夏季植物。",
+   "en": "Hozuki, or Chinese lanterns, are summer plants that bear round orange fruit.",
+   "t": [44.36, 51.63]
+  },
+  {
+   "ja": "お<ruby>寺<rt>てら</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、ほおずきを<ruby>売<rt>う</rt></ruby>るお<ruby>店<rt>みせ</rt></ruby>が、たくさん<ruby>並<rt>なら</rt></ruby>びました。",
+   "zh": "寺庙里排列着许多售卖酸浆的店铺。",
+   "en": "Inside the temple, many stalls selling hozuki lined up.",
+   "t": [52.33, 59.36]
+  },
+  {
+   "ja": "お<ruby>店<rt>みせ</rt></ruby>には、<ruby>涼<rt>すず</rt></ruby>しい<ruby>音<rt>おと</rt></ruby>がする<ruby>風鈴<rt>ふうりん</rt></ruby>もありました。",
+   "zh": "店铺里还挂着发出清凉声响的风铃。",
+   "en": "The stalls also had wind chimes that make a cool sound.",
+   "t": [60.06, 66.06]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>10<ruby>日<rt>とおか</rt></ruby>は、「<ruby>四万六千日<rt>しまんろくせんにち</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれる、<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "7月10日是被称为“四万六千日”的特别日子。",
+   "en": "July 10th is a special day called \"Shimanrokusen-nichi,\" or \"46,000 days.\"",
+   "t": [66.76, 74.87]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>にお<ruby>参<rt>まい</rt></ruby>りすると、46000<ruby>日分<rt>にちぶん</rt></ruby>のご<ruby>利益<rt>りやく</rt></ruby>があると<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说在这一天参拜，就能获得相当于46000天的功德。",
+   "en": "It is said that if you visit the temple on this day, you receive blessings worth 46,000 days.",
+   "t": [75.57, 84.09]
+  },
+  {
+   "ja": "46000<ruby>日<rt>にち</rt></ruby>は、およそ126<ruby>年<rt>ねん</rt></ruby>で、<ruby>人<rt>ひと</rt></ruby>の<ruby>一生<rt>いっしょう</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じくらいの<ruby>長<rt>なが</rt></ruby>さです。",
+   "zh": "46000天大约相当于126年，几乎和人的一生一样长。",
+   "en": "46,000 days is about 126 years, about as long as a person's whole life.",
+   "t": [84.79, 94.75]
+  },
+  {
+   "ja": "たくさんの<ruby>人<rt>ひと</rt></ruby>が、<ruby>家族<rt>かぞく</rt></ruby>の<ruby>健康<rt>けんこう</rt></ruby>を<ruby>願<rt>ねが</rt></ruby>って、<ruby>浴衣<rt>ゆかた</rt></ruby>を<ruby>着<rt>き</rt></ruby>てお<ruby>寺<rt>てら</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "许多人身穿浴衣、为家人的健康祈愿，来到了寺庙。",
+   "en": "Many people came to the temple wearing yukata, praying for their families' health.",
+   "t": [95.45, 103.92]
+  }
+ ]
+}

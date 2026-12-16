@@ -1,0 +1,111 @@
+{
+ "id": "ep322",
+ "lv": "N4-N3",
+ "date": "2026-12-03",
+ "title": "北海道の灯油、1リットル160.4円で過去最高に",
+ "zh": "北海道灯油配送价每升160.4日元，创历史新高",
+ "en": "Hokkaido heating kerosene hits a record 160.4 yen a liter",
+ "words": [
+  ["暖める", "あたためる", "使……变暖；加热", "to warm (something) up"],
+  ["過去最高", "かこさいこう", "历史最高", "highest ever; record high"],
+  ["配達", "はいたつ", "配送；送货", "delivery"],
+  ["平均", "へいきん", "平均", "average"],
+  ["比べる", "くらべる", "比较", "to compare"],
+  ["仕入れる", "しいれる", "进货；采购", "to buy in stock (for a shop)"],
+  ["求める", "もとめる", "要求；请求", "to ask for; to demand"],
+  ["値下げ", "ねさげ", "降价", "price cut"],
+  ["補助金", "ほじょきん", "补贴；补助金", "subsidy"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>北海道<rt>ほっかいどう</rt></ruby>で、<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>部屋<rt>へや</rt></ruby>を<ruby>暖<rt>あたた</rt></ruby>めるために<ruby>使<rt>つか</rt></ruby>う<ruby>灯油<rt>とうゆ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、<ruby>過去<rt>かこ</rt></ruby><ruby>最高<rt>さいこう</rt></ruby>になりました。",
+   "zh": "北海道冬季用来取暖的灯油价格创下了历史新高。",
+   "en": "In Hokkaido, the price of kerosene, used to heat rooms in winter, has hit a record high.",
+   "t": [13.79, 23.77]
+  },
+  {
+   "ja": "<ruby>石油<rt>せきゆ</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>センターが、<ruby>2日<rt>ふつか</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "石油信息中心于2日公布了这一消息。",
+   "en": "The Oil Information Center announced it on the 2nd.",
+   "t": [24.47, 30.42]
+  },
+  {
+   "ja": "<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>の<ruby>時点<rt>じてん</rt></ruby>で、<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>灯油<rt>とうゆ</rt></ruby>の<ruby>配達<rt>はいたつ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>平均<rt>へいきん</rt></ruby>で1リットル160.4<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "截至上月30日，北海道灯油的配送价格平均为每升160.4日元。",
+   "en": "As of the 30th of last month, the average delivery price of kerosene in Hokkaido was 160.4 yen a liter.",
+   "t": [31.12, 43.7]
+  },
+  {
+   "ja": "<ruby>前<rt>まえ</rt></ruby>の<ruby>週<rt>しゅう</rt></ruby>より、0.2<ruby>円<rt>えん</rt></ruby><ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "比前一周上涨了0.2日元。",
+   "en": "That is 0.2 yen higher than the week before.",
+   "t": [44.4, 50.04]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>で<ruby>調<rt>しら</rt></ruby>べ<ruby>始<rt>はじ</rt></ruby>めた1990<ruby>年<rt>ねん</rt></ruby>8<ruby>月<rt>がつ</rt></ruby>から、<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>値段<rt>ねだん</rt></ruby>です。",
+   "zh": "这是自1990年8月以现行方式开始调查以来的最高价格。",
+   "en": "It is the highest price since August 1990, when the survey began in its current form.",
+   "t": [50.74, 60.05]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じころと<ruby>比<rt>くら</rt></ruby>べると、およそ33<ruby>円<rt>えん</rt></ruby><ruby>高<rt>たか</rt></ruby>くなっています。",
+   "zh": "与去年同期相比，上涨了约33日元。",
+   "en": "Compared with the same time last year, it is about 33 yen higher.",
+   "t": [60.75, 68.41]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べても、5.3<ruby>円<rt>えん</rt></ruby><ruby>高<rt>たか</rt></ruby>いです。",
+   "zh": "与全国平均价格相比，也高出5.3日元。",
+   "en": "It is also 5.3 yen higher than the national average.",
+   "t": [69.11, 75.59]
+  },
+  {
+   "ja": "<ruby>北海道<rt>ほっかいどう</rt></ruby>は<ruby>冬<rt>ふゆ</rt></ruby>がとても<ruby>寒<rt>さむ</rt></ruby>いので、<ruby>多<rt>おお</rt></ruby>くの<ruby>家<rt>いえ</rt></ruby>で<ruby>灯油<rt>とうゆ</rt></ruby>のストーブを<ruby>使<rt>つか</rt></ruby>っています。",
+   "zh": "北海道冬天非常寒冷，所以很多家庭都使用灯油取暖炉。",
+   "en": "Winters in Hokkaido are very cold, so many homes use kerosene heaters.",
+   "t": [76.29, 85.14]
+  },
+  {
+   "ja": "<ruby>灯油<rt>とうゆ</rt></ruby>は、お<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>まで<ruby>配達<rt>はいたつ</rt></ruby>してもらうことが<ruby>多<rt>おお</rt></ruby>いです。",
+   "zh": "灯油大多是请店家送货到家。",
+   "en": "Kerosene is often delivered to people's homes by the shop.",
+   "t": [85.84, 93.38]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、お<ruby>店<rt>みせ</rt></ruby>が<ruby>仕入<rt>しい</rt></ruby>れる<ruby>灯油<rt>とうゆ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>から11<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりまでに45<ruby>円<rt>えん</rt></ruby><ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "另一方面，店家进货的灯油价格从10月到11月底下降了45日元。",
+   "en": "Meanwhile, the price shops pay for kerosene fell by 45 yen from October to the end of November.",
+   "t": [94.08, 105.43]
+  },
+  {
+   "ja": "それでも、<ruby>家<rt>いえ</rt></ruby>に<ruby>届<rt>とど</rt></ruby>ける<ruby>灯油<rt>とうゆ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>高<rt>たか</rt></ruby>いままです。",
+   "zh": "尽管如此，送到家里的灯油价格依然居高不下。",
+   "en": "Even so, the price of kerosene delivered to homes is still high.",
+   "t": [106.13, 113.24]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>は<ruby>先月<rt>せんげつ</rt></ruby>、<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>生活<rt>せいかつ</rt></ruby><ruby>協同<rt>きょうどう</rt></ruby><ruby>組合<rt>くみあい</rt></ruby>「コープさっぽろ」に、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げるように<ruby>求<rt>もと</rt></ruby>めました。",
+   "zh": "国家上月要求北海道的大型生活协同组合“Coop札幌”降低价格。",
+   "en": "Last month, the government asked Co-op Sapporo, a large consumer cooperative in Hokkaido, to lower its prices.",
+   "t": [113.94, 125.65]
+  },
+  {
+   "ja": "コープさっぽろは、12<ruby>月<rt>がつ</rt></ruby>のできるだけ<ruby>早<rt>はや</rt></ruby>い<ruby>時期<rt>じき</rt></ruby>に<ruby>値下<rt>ねさ</rt></ruby>げする<ruby>方向<rt>ほうこう</rt></ruby>で、<ruby>調整<rt>ちょうせい</rt></ruby>しています。",
+   "zh": "Coop札幌正在朝着12月尽早降价的方向进行调整。",
+   "en": "Co-op Sapporo is working toward cutting its prices as early as possible in December.",
+   "t": [126.35, 136.38]
+  },
+  {
+   "ja": "また、<ruby>国<rt>くに</rt></ruby>は<ruby>3日<rt>みっか</rt></ruby>から、ガソリンや<ruby>灯油<rt>とうゆ</rt></ruby>のための<ruby>補助金<rt>ほじょきん</rt></ruby>を、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>減<rt>へ</rt></ruby>らし<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "此外，国家从3日起开始逐步减少用于汽油和灯油的补贴。",
+   "en": "The government also began gradually reducing its subsidies for gasoline and kerosene from the 3rd.",
+   "t": [137.08, 147.28]
+  },
+  {
+   "ja": "<ruby>石油<rt>せきゆ</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>センターは、<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>発表<rt>はっぴょう</rt></ruby>から、<ruby>灯油<rt>とうゆ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>がまた<ruby>上<rt>あ</rt></ruby>がると<ruby>見<rt>み</rt></ruby>ています。",
+   "zh": "石油信息中心预计，从下周公布的数据开始，灯油价格将再次上涨。",
+   "en": "The Oil Information Center expects kerosene prices to rise again from next week's figures.",
+   "t": [147.98, 157.36]
+  }
+ ]
+}

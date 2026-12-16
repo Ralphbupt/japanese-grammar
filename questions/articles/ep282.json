@@ -1,0 +1,111 @@
+{
+ "id": "ep282",
+ "lv": "N4-N3",
+ "date": "2026-11-13",
+ "title": "京都の養鶏場で鳥インフルエンザ、今シーズン国内初",
+ "zh": "京都养鸡场发生禽流感，本季日本国内首例",
+ "en": "Kyoto chicken farm has Japan's first bird flu case of the season",
+ "words": [
+  ["確認する", "かくにんする", "确认", "to confirm; to check"],
+  ["陽性", "ようせい", "阳性", "positive (test result)"],
+  ["殺処分", "さつしょぶん", "扑杀，宰杀处理", "culling; killing animals to stop disease"],
+  ["見込み", "みこみ", "预计，估计", "expectation; estimate"],
+  ["制限する", "せいげんする", "限制", "to restrict; to limit"],
+  ["合わせて", "あわせて", "合计，加起来", "in total; all together"],
+  ["野鳥", "やちょう", "野鸟，野生鸟类", "wild bird"],
+  ["感染する", "かんせんする", "感染", "to be infected"],
+  ["警戒", "けいかい", "警戒", "caution; being on guard; alert"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>京都府<rt>きょうとふ</rt></ruby><ruby>亀岡<rt>かめおか</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>養鶏<rt>ようけい</rt></ruby><ruby>場<rt>ば</rt></ruby>で、<ruby>鳥<rt>とり</rt></ruby>インフルエンザが<ruby>確認<rt>かくにん</rt></ruby>されました。",
+   "zh": "京都府龟冈市的一家养鸡场确认发生了禽流感。",
+   "en": "Bird flu has been confirmed at a poultry farm in Kameoka, Kyoto Prefecture.",
+   "t": [13.67, 21.66]
+  },
+  {
+   "ja": "<ruby>国内<rt>こくない</rt></ruby>の<ruby>養鶏<rt>ようけい</rt></ruby><ruby>場<rt>ば</rt></ruby>で<ruby>確認<rt>かくにん</rt></ruby>されたのは、<ruby>今<rt>こん</rt></ruby>シーズン<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "这是本季国内养鸡场首次确认发生禽流感。",
+   "en": "It is the first case at a poultry farm in Japan this season.",
+   "t": [22.36, 29.73]
+  },
+  {
+   "ja": "11<ruby>日<rt>にち</rt></ruby>、<ruby>養鶏<rt>ようけい</rt></ruby><ruby>場<rt>ば</rt></ruby>から<ruby>府<rt>ふ</rt></ruby>に、「ニワトリがいつもより<ruby>多<rt>おお</rt></ruby>く<ruby>死<rt>し</rt></ruby>んでいる」と<ruby>連絡<rt>れんらく</rt></ruby>がありました。",
+   "zh": "11日，养鸡场向京都府报告说：“死掉的鸡比平时多。”",
+   "en": "On the 11th, the farm told the prefecture, \"More chickens than usual are dying.\"",
+   "t": [30.43, 40.68]
+  },
+  {
+   "ja": "<ruby>調<rt>しら</rt></ruby>べると、14<ruby>羽<rt>わ</rt></ruby>のニワトリが<ruby>死<rt>し</rt></ruby>んでいました。",
+   "zh": "经调查，有14只鸡死亡。",
+   "en": "When they checked, 14 chickens had died.",
+   "t": [41.38, 47.28]
+  },
+  {
+   "ja": "<ruby>府<rt>ふ</rt></ruby>が<ruby>簡単<rt>かんたん</rt></ruby>な<ruby>検査<rt>けんさ</rt></ruby>をすると、10<ruby>羽<rt>ぱ</rt></ruby>すべてが<ruby>陽性<rt>ようせい</rt></ruby>でした。",
+   "zh": "京都府进行简易检测后，10只鸡全部呈阳性。",
+   "en": "When the prefecture ran a simple test, all 10 birds were positive.",
+   "t": [47.98, 54.75]
+  },
+  {
+   "ja": "そして12<ruby>日<rt>にち</rt></ruby>、<ruby>詳<rt>くわ</rt></ruby>しい<ruby>検査<rt>けんさ</rt></ruby>で、<ruby>鳥<rt>とり</rt></ruby>インフルエンザだとわかりました。",
+   "zh": "然后在12日，详细检测确认是禽流感。",
+   "en": "Then on the 12th, a detailed test showed it was bird flu.",
+   "t": [55.45, 63.66]
+  },
+  {
+   "ja": "<ruby>府<rt>ふ</rt></ruby>は12<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>から、この<ruby>養鶏<rt>ようけい</rt></ruby><ruby>場<rt>ば</rt></ruby>のニワトリおよそ20<ruby>万羽<rt>まんば</rt></ruby>の<ruby>殺<rt>さつ</rt></ruby><ruby>処分<rt>しょぶん</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "京都府从12日早上开始扑杀这家养鸡场的约20万只鸡。",
+   "en": "From the morning of the 12th, the prefecture began culling about 200,000 chickens at this farm.",
+   "t": [64.36, 74.46]
+  },
+  {
+   "ja": "<ruby>消毒<rt>しょうどく</rt></ruby>などの<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>終<rt>お</rt></ruby>わるまで、1<ruby>週間<rt>しゅうかん</rt></ruby>ぐらいかかる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "消毒等作业预计需要一周左右才能完成。",
+   "en": "Work such as disinfection is expected to take about a week to finish.",
+   "t": [75.16, 82.43]
+  },
+  {
+   "ja": "<ruby>半径<rt>はんけい</rt></ruby>10キロの<ruby>中<rt>なか</rt></ruby>にある7つの<ruby>養鶏<rt>ようけい</rt></ruby><ruby>場<rt>ば</rt></ruby>では、ニワトリや<ruby>卵<rt>たまご</rt></ruby>を<ruby>運<rt>はこ</rt></ruby>び<ruby>出<rt>だ</rt></ruby>すことが<ruby>制限<rt>せいげん</rt></ruby>されました。",
+   "zh": "半径10公里内的7家养鸡场被限制运出鸡和鸡蛋。",
+   "en": "At seven farms within a 10-kilometer radius, moving chickens and eggs out has been restricted.",
+   "t": [83.13, 93.67]
+  },
+  {
+   "ja": "この7つの<ruby>養鶏<rt>ようけい</rt></ruby><ruby>場<rt>ば</rt></ruby>には、<ruby>合<rt>あ</rt></ruby>わせておよそ30<ruby>万羽<rt>まんば</rt></ruby>のニワトリがいます。",
+   "zh": "这7家养鸡场共有约30万只鸡。",
+   "en": "These seven farms have about 300,000 chickens in total.",
+   "t": [94.37, 102.86]
+  },
+  {
+   "ja": "<ruby>京都府<rt>きょうとふ</rt></ruby>で<ruby>鳥<rt>とり</rt></ruby>インフルエンザが<ruby>出<rt>で</rt></ruby>たのは、<ruby>今回<rt>こんかい</rt></ruby>で3<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "这是京都府第3次发生禽流感。",
+   "en": "This is the third time bird flu has broken out in Kyoto Prefecture.",
+   "t": [103.56, 110.64]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の12<ruby>月<rt>がつ</rt></ruby>にも、<ruby>亀岡<rt>かめおか</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>別<rt>べつ</rt></ruby>の<ruby>養鶏<rt>ようけい</rt></ruby><ruby>場<rt>ば</rt></ruby>で、およそ28<ruby>万羽<rt>まんば</rt></ruby>が<ruby>殺<rt>さつ</rt></ruby><ruby>処分<rt>しょぶん</rt></ruby>されました。",
+   "zh": "去年12月，龟冈市的另一家养鸡场也扑杀了约28万只鸡。",
+   "en": "Last December, about 280,000 birds were also culled at another farm in Kameoka.",
+   "t": [111.34, 122.14]
+  },
+  {
+   "ja": "ウイルスは、<ruby>野鳥<rt>やちょう</rt></ruby>が<ruby>運<rt>はこ</rt></ruby>んでくると<ruby>考<rt>かんが</rt></ruby>えられています。",
+   "zh": "人们认为病毒是由野生鸟类带来的。",
+   "en": "The virus is thought to be brought in by wild birds.",
+   "t": [122.84, 129.06]
+  },
+  {
+   "ja": "<ruby>京都府<rt>きょうとふ</rt></ruby>の<ruby>知事<rt>ちじ</rt></ruby>は、<ruby>感染<rt>かんせん</rt></ruby>した<ruby>鶏肉<rt>とりにく</rt></ruby>や<ruby>卵<rt>たまご</rt></ruby>が<ruby>店<rt>みせ</rt></ruby>に<ruby>出<rt>で</rt></ruby>ることはないと<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "京都府知事表示，感染的鸡肉和鸡蛋不会流入商店。",
+   "en": "The governor of Kyoto said infected chicken meat and eggs will not reach stores.",
+   "t": [129.76, 138.81]
+  },
+  {
+   "ja": "となりの<ruby>兵庫県<rt>ひょうごけん</rt></ruby>も<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>いて、<ruby>警戒<rt>けいかい</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>めています。",
+   "zh": "邻近的兵库县也召开会议，加强了警戒。",
+   "en": "Neighboring Hyogo Prefecture has also held a meeting and is on higher alert.",
+   "t": [139.51, 146.56]
+  }
+ ]
+}

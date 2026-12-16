@@ -1,0 +1,112 @@
+{
+ "id": "ep053",
+ "lv": "N5-N4",
+ "date": "2026-07-08",
+ "title": "夏の「土用の丑の日」は今年7月26日　うなぎを食べる習慣に向け、スーパーやお店で予約が始まる",
+ "zh": "今年夏季“土用丑日”为7月26日 鳗鱼预订开启",
+ "en": "Eel day falls on July 26 as shops start taking orders",
+ "words": [
+  ["習慣", "しゅうかん", "习惯；风俗", "custom; habit"],
+  ["続く", "つづく", "持续；延续", "to continue; to last"],
+  ["過ごす", "すごす", "度过", "to spend (time)"],
+  ["栄養", "えいよう", "营养", "nutrition; nourishment"],
+  ["予約", "よやく", "预约；预订", "reservation; booking"],
+  ["受け付ける", "うけつける", "受理；接受", "to accept; to receive (an order)"],
+  ["値段", "ねだん", "价格", "price"],
+  ["年々", "ねんねん", "逐年；每年", "year by year"],
+  ["理由", "りゆう", "理由；原因", "reason"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["楽しみ", "たのしみ", "期待；乐趣", "something to look forward to; pleasure"],
+  ["蒲焼き", "かばやき", "蒲烧（烤鳗鱼）", "glazed grilled eel"],
+  ["国産", "こくさん", "国产", "domestically produced"],
+  ["数", "かず", "数量", "number; count"],
+  ["元気", "げんき", "有精神；健康", "healthy; full of energy"],
+  ["勧める", "すすめる", "推荐；建议", "to recommend; to suggest"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>、うなぎのニュースです。",
+   "zh": "这是一条关于夏季食物鳗鱼的新闻。",
+   "en": "This is news about eel, a summer food.",
+   "t": [24.38, 29.06]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>の「<ruby>土用<rt>どよう</rt></ruby>の<ruby>丑<rt>うし</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」は、7<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>です。",
+   "zh": "今年夏天的「土用丑之日」是7月26日。",
+   "en": "This summer's \"Day of the Ox\" is July 26th.",
+   "t": [29.76, 37.2]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、この<ruby>日<rt>ひ</rt></ruby>にうなぎを<ruby>食<rt>た</rt></ruby>べる<ruby>習慣<rt>しゅうかん</rt></ruby>があります。",
+   "zh": "在日本，有在这一天吃鳗鱼的习惯。",
+   "en": "In Japan, there is a custom of eating eel on this day.",
+   "t": [37.9, 43.94]
+  },
+  {
+   "ja": "これは、<ruby>昔<rt>むかし</rt></ruby>から<ruby>続<rt>つづ</rt></ruby>く、<ruby>日本<rt>にほん</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>の<ruby>習慣<rt>しゅうかん</rt></ruby>です。",
+   "zh": "这是日本自古延续下来的夏季习惯。",
+   "en": "This is a Japanese summer custom that has continued since long ago.",
+   "t": [44.64, 51.34]
+  },
+  {
+   "ja": "<ruby>暑<rt>あつ</rt></ruby>い<ruby>夏<rt>なつ</rt></ruby>を、<ruby>元気<rt>げんき</rt></ruby>に<ruby>過<rt>す</rt></ruby>ごすためです。",
+   "zh": "是为了精神饱满地度过炎热的夏天。",
+   "en": "It is to stay healthy through the hot summer.",
+   "t": [52.04, 56.96]
+  },
+  {
+   "ja": "うなぎには、<ruby>体<rt>からだ</rt></ruby>にいい<ruby>栄養<rt>えいよう</rt></ruby>がたくさんあります。",
+   "zh": "鳗鱼里有很多对身体好的营养。",
+   "en": "Eel has a lot of nutrients that are good for the body.",
+   "t": [57.66, 63.56]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、スーパーやお<ruby>店<rt>みせ</rt></ruby>では、うなぎの<ruby>予約<rt>よやく</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まっています。",
+   "zh": "现在，在超市和店里，鳗鱼的预约已经开始了。",
+   "en": "Now, supermarkets and shops have started taking eel reservations.",
+   "t": [64.26, 71.44]
+  },
+  {
+   "ja": "<ruby>早<rt>はや</rt></ruby>いお<ruby>店<rt>みせ</rt></ruby>では、6<ruby>月<rt>がつ</rt></ruby>から<ruby>予約<rt>よやく</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けています。",
+   "zh": "早的店从6月就开始受理预约了。",
+   "en": "At early shops, reservations have been accepted since June.",
+   "t": [72.14, 78.52]
+  },
+  {
+   "ja": "でも、うなぎの<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>年々<rt>ねんねん</rt></ruby><ruby>高<rt>たか</rt></ruby>くなっています。",
+   "zh": "但是，鳗鱼的价格逐年上涨。",
+   "en": "But the price of eel is rising year by year.",
+   "t": [79.22, 85.08]
+  },
+  {
+   "ja": "<ruby>国産<rt>こくさん</rt></ruby>のうなぎの<ruby>蒲焼<rt>かばやき</rt></ruby>きは、1つおよそ2500<ruby>円<rt>えん</rt></ruby>ほどします。",
+   "zh": "国产的蒲烧鳗鱼，一份大约要2500日元左右。",
+   "en": "Domestic grilled eel kabayaki costs about 2,500 yen each.",
+   "t": [85.78, 93.58]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>い<ruby>理由<rt>りゆう</rt></ruby>は、うなぎの<ruby>数<rt>かず</rt></ruby>が<ruby>減<rt>へ</rt></ruby>っているからです。",
+   "zh": "价格高的原因，是因为鳗鱼的数量在减少。",
+   "en": "The reason for the high price is that the number of eels is decreasing.",
+   "t": [94.28, 100.66]
+  },
+  {
+   "ja": "それでも、この<ruby>日<rt>ひ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみにしている<ruby>人<rt>ひと</rt></ruby>は、たくさんいます。",
+   "zh": "即便如此，期待着这一天的人还是很多。",
+   "en": "Even so, many people are looking forward to this day.",
+   "t": [101.36, 108.35]
+  },
+  {
+   "ja": "<ruby>家<rt>いえ</rt></ruby>で<ruby>食<rt>た</rt></ruby>べる<ruby>人<rt>ひと</rt></ruby>も、お<ruby>店<rt>みせ</rt></ruby>に<ruby>食<rt>た</rt></ruby>べに<ruby>行<rt>い</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>もいます。",
+   "zh": "有人在家里吃，也有人去店里吃。",
+   "en": "Some people eat it at home, and some go out to eat it at restaurants.",
+   "t": [109.05, 114.93]
+  },
+  {
+   "ja": "お<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、<ruby>早<rt>はや</rt></ruby>めの<ruby>予約<rt>よやく</rt></ruby>を<ruby>勧<rt>すす</rt></ruby>めています。",
+   "zh": "店里的人建议早点预约。",
+   "en": "Shop staff recommend reserving early.",
+   "t": [115.63, 121.41]
+  }
+ ]
+}

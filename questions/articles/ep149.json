@@ -1,0 +1,95 @@
+{
+ "id": "ep149",
+ "lv": "N5-N4",
+ "date": "2026-09-08",
+ "title": "秋の味覚シャインマスカット、今年は甘くて安い",
+ "zh": "秋季美味阳光玫瑰葡萄今年又甜又便宜",
+ "en": "Shine Muscat grapes, a taste of autumn, are sweet and cheap this year",
+ "words": [
+  ["果物", "くだもの", "水果", "fruit"],
+  ["出荷", "しゅっか", "出货；上市", "shipment; shipping to market"],
+  ["時期", "じき", "时期", "time; season; period"],
+  ["緑色", "みどりいろ", "绿色", "green (color)"],
+  ["ぶどう", "ぶどう", "葡萄", "grape"],
+  ["種", "たね", "种子；籽", "seed"],
+  ["皮", "かわ", "皮", "skin; peel"],
+  ["暑い", "あつい", "炎热", "hot (weather)"],
+  ["実", "み", "果实", "fruit; berry"],
+  ["甘い", "あまい", "甜", "sweet"],
+  ["値段", "ねだん", "价格", "price"],
+  ["安い", "やすい", "便宜", "cheap; inexpensive"],
+  ["理由", "りゆう", "理由；原因", "reason"],
+  ["農家", "のうか", "农户；农民", "farmer; farming family"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["並ぶ", "ならぶ", "排列；摆放", "to line up; to be displayed"],
+  ["人気", "にんき", "人气", "popularity"],
+  ["海外", "かいがい", "海外", "overseas; foreign countries"],
+  ["広がる", "ひろがる", "扩展；蔓延", "to spread"],
+  ["形", "かたち", "形状", "shape"],
+  ["直売所", "ちょくばいじょ", "直销店", "farm stand; direct-sales shop"],
+  ["棚", "たな", "货架", "shelf"],
+  ["続く", "つづく", "持续", "to continue"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>秋<rt>あき</rt></ruby>の<ruby>果物<rt>くだもの</rt></ruby>、シャインマスカットの<ruby>出荷<rt>しゅっか</rt></ruby>が、<ruby>今<rt>いま</rt></ruby>、<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>い<ruby>時期<rt>じき</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>えています。",
+   "zh": "秋季水果阳光玫瑰葡萄的出货，现在正迎来最旺的时期。",
+   "en": "Shipments of the autumn fruit Shine Muscat are now at their peak.",
+   "t": [22.46, 31.98]
+  },
+  {
+   "ja": "シャインマスカットは、<ruby>緑色<rt>みどりいろ</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きいぶどうです。<ruby>種<rt>たね</rt></ruby>がなくて、<ruby>皮<rt>かわ</rt></ruby>のまま<ruby>食<rt>た</rt></ruby>べることができます。",
+   "zh": "阳光玫瑰是一种绿色的大葡萄。没有籽，可以连皮一起吃。",
+   "en": "Shine Muscat is a large green grape. It has no seeds and can be eaten with the skin on.",
+   "t": [32.68, 44.13]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>はとても<ruby>暑<rt>あつ</rt></ruby>かったので、<ruby>実<rt>み</rt></ruby>はいつもより<ruby>甘<rt>あま</rt></ruby>くなりました。",
+   "zh": "因为今年夏天非常热，果实比平时更甜了。",
+   "en": "Because this summer was very hot, the fruit became sweeter than usual.",
+   "t": [44.83, 52.8]
+  },
+  {
+   "ja": "そして、<ruby>値段<rt>ねだん</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>より<ruby>安<rt>やす</rt></ruby>くなっています。",
+   "zh": "而且，价格比去年更便宜了。",
+   "en": "And prices are lower than last year.",
+   "t": [53.5, 59.09]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>は、シャインマスカットを<ruby>作<rt>つく</rt></ruby>る<ruby>農家<rt>のうか</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えて、たくさんの<ruby>実<rt>み</rt></ruby>が<ruby>店<rt>みせ</rt></ruby>に<ruby>並<rt>なら</rt></ruby>んでいるからです。",
+   "zh": "原因是种植阳光玫瑰的农户增多，大量果实摆上了店铺。",
+   "en": "The reason is that more farmers are growing Shine Muscat, and lots of the fruit is lining store shelves.",
+   "t": [59.79, 69.51]
+  },
+  {
+   "ja": "シャインマスカットは、<ruby>今<rt>いま</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>く<ruby>作<rt>つく</rt></ruby>られているぶどうです。<ruby>人気<rt>にんき</rt></ruby>は、<ruby>海外<rt>かいがい</rt></ruby>にも<ruby>広<rt>ひろ</rt></ruby>がっています。",
+   "zh": "阳光玫瑰是现在日本种植最多的葡萄。它的人气也扩展到了海外。",
+   "en": "Shine Muscat is now the most widely grown grape in Japan. Its popularity is also spreading overseas.",
+   "t": [70.21, 83.15]
+  },
+  {
+   "ja": "<ruby>形<rt>かたち</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>悪<rt>わる</rt></ruby>いぶどうも、<ruby>安<rt>やす</rt></ruby>い<ruby>値段<rt>ねだん</rt></ruby>で<ruby>売<rt>う</rt></ruby>られています。<ruby>味<rt>あじ</rt></ruby>は<ruby>変<rt>か</rt></ruby>わりません。",
+   "zh": "形状稍差的葡萄也在以便宜的价格出售。味道没有区别。",
+   "en": "Grapes with a slightly poor shape are also sold at low prices. The taste is the same.",
+   "t": [83.85, 93.16]
+  },
+  {
+   "ja": "<ruby>大阪府<rt>おおさかふ</rt></ruby><ruby>羽曳野<rt>はびきの</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>直売所<rt>ちょくばいじょ</rt></ruby>では、<ruby>大<rt>おお</rt></ruby>きい<ruby>実<rt>み</rt></ruby>のシャインマスカットが、<ruby>棚<rt>たな</rt></ruby>にいっぱい<ruby>並<rt>なら</rt></ruby>んでいます。",
+   "zh": "在大阪府羽曳野市的直销店里，大颗粒的阳光玫瑰摆满了货架。",
+   "en": "At a farm stand in Habikino City, Osaka Prefecture, the shelves are full of Shine Muscat with large fruit.",
+   "t": [93.86, 104.25]
+  },
+  {
+   "ja": "この<ruby>町<rt>まち</rt></ruby>では、<ruby>明治時代<rt>めいじじだい</rt></ruby>から、ぶどうを<ruby>作<rt>つく</rt></ruby>っています。",
+   "zh": "这个城镇从明治时代起就种植葡萄。",
+   "en": "This town has been growing grapes since the Meiji era.",
+   "t": [104.95, 111.53]
+  },
+  {
+   "ja": "シャインマスカットの<ruby>出荷<rt>しゅっか</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろまで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "阳光玫瑰的出货将持续到9月底左右。",
+   "en": "Shine Muscat shipments will continue until around the end of September.",
+   "t": [112.23, 119.12]
+  }
+ ]
+}

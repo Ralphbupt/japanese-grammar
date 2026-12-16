@@ -1,0 +1,103 @@
+{
+ "id": "ep129",
+ "lv": "N4-N3",
+ "date": "2026-08-19",
+ "title": "長期金利が約30年ぶりの高い水準に上昇",
+ "zh": "日本长期利率升至约30年来最高水平",
+ "en": "Japan's long-term interest rate climbs to highest in about 30 years",
+ "words": [
+  ["金利", "きんり", "利率", "interest rate"],
+  ["国債", "こくさい", "国债", "government bond"],
+  ["債券", "さいけん", "债券", "bond"],
+  ["上昇する", "じょうしょうする", "上升", "to rise"],
+  ["利回り", "りまわり", "收益率", "yield"],
+  ["一時", "いちじ", "一时；一度", "temporarily; at one point"],
+  ["水準", "すいじゅん", "水平", "level"],
+  ["原油", "げんゆ", "原油", "crude oil"],
+  ["財政", "ざいせい", "财政", "public finances"],
+  ["利上げ", "りあげ", "加息", "interest rate hike"],
+  ["住宅ローン", "じゅうたくローン", "住房贷款", "mortgage; home loan"],
+  ["負担", "ふたん", "负担", "burden"],
+  ["預ける", "あずける", "存（钱）；寄存", "to deposit; to entrust"]
+ ],
+ "s": [
+  {
+   "ja": "18<ruby>日<rt>にち</rt></ruby>の<ruby>債券<rt>さいけん</rt></ruby><ruby>市場<rt>しじょう</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>の<ruby>国債<rt>こくさい</rt></ruby>を<ruby>売<rt>う</rt></ruby>る<ruby>動<rt>うご</rt></ruby>きが<ruby>強<rt>つよ</rt></ruby>まり、<ruby>長期<rt>ちょうき</rt></ruby><ruby>金利<rt>きんり</rt></ruby>が<ruby>上昇<rt>じょうしょう</rt></ruby>しました。",
+   "zh": "18日的债券市场上，抛售日本国债的动向增强，长期利率上升了。",
+   "en": "In the bond market on the 18th, selling of Japanese government bonds intensified, and long-term interest rates rose.",
+   "t": [18.45, 29.13]
+  },
+  {
+   "ja": "「<ruby>国債<rt>こくさい</rt></ruby>」は、<ruby>国<rt>くに</rt></ruby>がお<ruby>金<rt>かね</rt></ruby>を<ruby>借<rt>か</rt></ruby>りるために<ruby>出<rt>だ</rt></ruby>す<ruby>証券<rt>しょうけん</rt></ruby>のことです。",
+   "zh": "「国债」是国家为了借钱而发行的证券。",
+   "en": "\"Government bonds\" are securities that the country issues to borrow money.",
+   "t": [29.83, 36.91]
+  },
+  {
+   "ja": "「<ruby>長期<rt>ちょうき</rt></ruby><ruby>金利<rt>きんり</rt></ruby>」の<ruby>代表<rt>だいひょう</rt></ruby>は、10<ruby>年<rt>ねん</rt></ruby><ruby>物<rt>もの</rt></ruby>の<ruby>国債<rt>こくさい</rt></ruby>の<ruby>利回<rt>りまわ</rt></ruby>りです。",
+   "zh": "「长期利率」的代表是10年期国债的收益率。",
+   "en": "The benchmark \"long-term interest rate\" is the yield on 10-year government bonds.",
+   "t": [37.61, 44.76]
+  },
+  {
+   "ja": "18<ruby>日<rt>にち</rt></ruby>、この<ruby>長期<rt>ちょうき</rt></ruby><ruby>金利<rt>きんり</rt></ruby>は<ruby>一時<rt>いちじ</rt></ruby>、2.945%まで<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "18日，这一长期利率一度上升到2.945%。",
+   "en": "On the 18th, this long-term interest rate briefly rose to 2.945%.",
+   "t": [45.46, 54.89]
+  },
+  {
+   "ja": "これは1996<ruby>年<rt>ねん</rt></ruby>9<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、<ruby>約<rt>やく</rt></ruby>30<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>高<rt>たか</rt></ruby>い<ruby>水準<rt>すいじゅん</rt></ruby>です。",
+   "zh": "这是自1996年9月以来、约30年来的最高水平。",
+   "en": "This is the highest level in about 30 years, since September 1996.",
+   "t": [55.59, 64.78]
+  },
+  {
+   "ja": "<ruby>金利<rt>きんり</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つは、インフレ、つまり<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>くという<ruby>見方<rt>みかた</rt></ruby>です。",
+   "zh": "利率上升的原因之一，是认为通货膨胀、也就是物价上涨将会持续的看法。",
+   "en": "One reason interest rates rose is the view that inflation, in other words rising prices, will continue.",
+   "t": [65.48, 75.04]
+  },
+  {
+   "ja": "<ruby>中東<rt>ちゅうとう</rt></ruby>の<ruby>情勢<rt>じょうせい</rt></ruby>が<ruby>収<rt>おさ</rt></ruby>まらず、<ruby>原油<rt>げんゆ</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がっているため、<ruby>物価<rt>ぶっか</rt></ruby>はさらに<ruby>上<rt>あ</rt></ruby>がると<ruby>考<rt>かんが</rt></ruby>えられています。",
+   "zh": "中东局势尚未平息，原油价格上涨，因此人们认为物价还会进一步上涨。",
+   "en": "Because the situation in the Middle East has not calmed down and crude oil prices are rising, prices are expected to rise further.",
+   "t": [75.74, 86.73]
+  },
+  {
+   "ja": "また、<ruby>日本<rt>にほん</rt></ruby>の<ruby>財政<rt>ざいせい</rt></ruby>への<ruby>心配<rt>しんぱい</rt></ruby>や、<ruby>日本銀行<rt>にっぽんぎんこう</rt></ruby>が<ruby>利上<rt>りあ</rt></ruby>げを<ruby>続<rt>つづ</rt></ruby>けるという<ruby>見方<rt>みかた</rt></ruby>も、<ruby>金利<rt>きんり</rt></ruby>を<ruby>押<rt>お</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げました。",
+   "zh": "此外，对日本财政的担忧，以及日本银行将继续加息的看法，也推高了利率。",
+   "en": "In addition, concerns about Japan's finances and the view that the Bank of Japan will continue raising interest rates also pushed rates up.",
+   "t": [87.43, 99.02]
+  },
+  {
+   "ja": "<ruby>国債<rt>こくさい</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>と<ruby>金利<rt>きんり</rt></ruby>は<ruby>反対<rt>はんたい</rt></ruby>に<ruby>動<rt>うご</rt></ruby>きます。<ruby>国債<rt>こくさい</rt></ruby>が<ruby>売<rt>う</rt></ruby>られて<ruby>値段<rt>ねだん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がると、<ruby>金利<rt>きんり</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "国债价格与利率反向变动。国债被抛售、价格下跌时，利率就会上升。",
+   "en": "Government bond prices and interest rates move in opposite directions. When government bonds are sold and their prices fall, interest rates rise.",
+   "t": [99.72, 111.24]
+  },
+  {
+   "ja": "<ruby>金利<rt>きんり</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>は、<ruby>世界<rt>せかい</rt></ruby>でも<ruby>起<rt>お</rt></ruby>きています。アメリカでは、30<ruby>年<rt>ねん</rt></ruby><ruby>物<rt>もの</rt></ruby>の<ruby>国債<rt>こくさい</rt></ruby>の<ruby>利回<rt>りまわ</rt></ruby>りが<ruby>約<rt>やく</rt></ruby>19<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>高<rt>たか</rt></ruby>い<ruby>水準<rt>すいじゅん</rt></ruby>になりました。",
+   "zh": "利率上升在世界范围内也在发生。在美国，30年期国债收益率达到约19年来的最高水平。",
+   "en": "Interest rates are also rising around the world. In the United States, the yield on 30-year government bonds reached its highest level in about 19 years.",
+   "t": [111.94, 127.11]
+  },
+  {
+   "ja": "<ruby>長期<rt>ちょうき</rt></ruby><ruby>金利<rt>きんり</rt></ruby>は、<ruby>住宅<rt>じゅうたく</rt></ruby>ローンの<ruby>固定<rt>こてい</rt></ruby><ruby>金利<rt>きんり</rt></ruby>や、<ruby>企業<rt>きぎょう</rt></ruby>がお<ruby>金<rt>かね</rt></ruby>を<ruby>借<rt>か</rt></ruby>りるときの<ruby>金利<rt>きんり</rt></ruby>の<ruby>基準<rt>きじゅん</rt></ruby>になります。",
+   "zh": "长期利率是住房贷款固定利率以及企业借款利率的基准。",
+   "en": "Long-term interest rates serve as the benchmark for fixed rates on home loans and for the interest rates companies pay when they borrow money.",
+   "t": [127.81, 138.46]
+  },
+  {
+   "ja": "このため、<ruby>金利<rt>きんり</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>くと、<ruby>家<rt>いえ</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>や<ruby>企業<rt>きぎょう</rt></ruby>の<ruby>負担<rt>ふたん</rt></ruby>が<ruby>重<rt>おも</rt></ruby>くなるおそれがあります。",
+   "zh": "因此，如果利率持续上升，购房者和企业的负担恐怕会加重。",
+   "en": "Because of this, if interest rates keep rising, the burden on people buying homes and on companies could become heavier.",
+   "t": [139.16, 149.41]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>銀行<rt>ぎんこう</rt></ruby>にお<ruby>金<rt>かね</rt></ruby>を<ruby>預<rt>あず</rt></ruby>ける<ruby>人<rt>ひと</rt></ruby>にとっては、<ruby>預金<rt>よきん</rt></ruby>の<ruby>金利<rt>きんり</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がるという<ruby>良<rt>よ</rt></ruby>い<ruby>面<rt>めん</rt></ruby>もあります。",
+   "zh": "另一方面，对把钱存在银行的人来说，也有存款利率上升这样的好处。",
+   "en": "On the other hand, there is also a good side for people who deposit money in banks, as deposit interest rates go up.",
+   "t": [150.11, 160.48]
+  }
+ ]
+}

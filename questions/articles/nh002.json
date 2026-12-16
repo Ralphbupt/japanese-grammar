@@ -1,0 +1,197 @@
+{
+ "id": "nh002",
+ "lv": "N3-N2",
+ "date": "2026-11-07",
+ "title": "自転車の青切符、半年で1万6000件　4割は「ながらスマホ」",
+ "zh": "自行车蓝色罚单半年开出1.6万张，四成因边骑边看手机",
+ "en": "Bike tickets top 15,900 in six months, 4 in 10 for phone use",
+ "words": [
+  ["違反", "いはん", "违反，违规", "violation"],
+  ["交付", "こうふ", "发放，交付", "issuing (an official document)"],
+  ["反則金", "はんそくきん", "违章罚款", "(traffic) fine"],
+  ["納める", "おさめる", "缴纳", "to pay (a fee or tax)"],
+  ["信号無視", "しんごうむし", "闯红灯", "running a red light"],
+  ["原則", "げんそく", "原则", "principle, general rule"],
+  ["意識", "いしき", "意识", "awareness"],
+  ["分析", "ぶんせき", "分析", "analysis, to analyze"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "半年間で、青切符は全国で何件交付されましたか。",
+   "1万5919件です。"
+  ],
+  [
+   "一番多かった違反は何ですか。",
+   "スマートフォンを使いながら運転する「ながら運転」です。"
+  ],
+  [
+   "同じ半年間に、自転車が関係する事故はどうなりましたか。",
+   "去年より3091件、9.1%減りました。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>自転車<rt>じてんしゃ</rt></ruby>の<ruby>交通違反<rt>こうつういはん</rt></ruby>に「<ruby>青切符<rt>あおきっぷ</rt></ruby>」が<ruby>使<rt>つか</rt></ruby>われるようになって、<ruby>半年<rt>はんとし</rt></ruby>がたちました。",
+   "zh": "自行车交通违规开始适用“蓝色罚单”，已经过去了半年。",
+   "en": "It has been six months since blue tickets began to be used for bicycle traffic violations.",
+   "t": [19.4, 24.4]
+  },
+  {
+   "ja": "<ruby>警察庁<rt>けいさつちょう</rt></ruby>によりますと、4<ruby>月<rt>がつ</rt></ruby>から9<ruby>月<rt>がつ</rt></ruby>までの<ruby>半年間<rt>はんとしかん</rt></ruby>に、<ruby>全国<rt>ぜんこく</rt></ruby>で1<ruby>万<rt>まん</rt></ruby>5919<ruby>件<rt>けん</rt></ruby>の<ruby>青切符<rt>あおきっぷ</rt></ruby>が<ruby>交付<rt>こうふ</rt></ruby>されました。",
+   "zh": "据警察厅统计，4月至9月的半年间，全国共开出15919张蓝色罚单。",
+   "en": "According to the National Police Agency, 15,919 blue tickets were issued nationwide in the six months from April to September.",
+   "t": [25.6, 34.3]
+  },
+  {
+   "ja": "<ruby>青切符<rt>あおきっぷ</rt></ruby>は、16<ruby>歳<rt>さい</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>交通違反<rt>こうつういはん</rt></ruby>をしたときに、<ruby>反則金<rt>はんそくきん</rt></ruby>を<ruby>納<rt>おさ</rt></ruby>めるよう<ruby>伝<rt>つた</rt></ruby>えるものです。",
+   "zh": "蓝色罚单是16岁以上的人骑自行车违反交通规则时，通知其缴纳罚款的单据。",
+   "en": "A blue ticket tells people aged 16 or older who break traffic rules on a bicycle to pay a fine.",
+   "t": [35.4, 42.5]
+  },
+  {
+   "ja": "<ruby>違反<rt>いはん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>かったのは、スマートフォンを<ruby>使<rt>つか</rt></ruby>いながら<ruby>運転<rt>うんてん</rt></ruby>する「ながら<ruby>運転<rt>うんてん</rt></ruby>」で、6904<ruby>件<rt>けん</rt></ruby>でした。",
+   "zh": "违规中最多的是边骑车边用智能手机的“分心驾驶”，共6904件。",
+   "en": "The most common violation was riding while using a smartphone, with 6,904 cases.",
+   "t": [43.5, 50.8]
+  },
+  {
+   "ja": "これは<ruby>全体<rt>ぜんたい</rt></ruby>の43%にあたります。",
+   "zh": "这相当于全部的43%。",
+   "en": "That is 43% of the total.",
+   "t": [51.6, 54.4]
+  },
+  {
+   "ja": "ながら<ruby>運転<rt>うんてん</rt></ruby>の<ruby>反則金<rt>はんそくきん</rt></ruby>は1<ruby>万<rt>まん</rt></ruby>2000<ruby>円<rt>えん</rt></ruby>で、<ruby>一時<rt>いちじ</rt></ruby><ruby>不<rt>ふ</rt></ruby><ruby>停止<rt>ていし</rt></ruby>や<ruby>信号無視<rt>しんごうむし</rt></ruby>より<ruby>高<rt>たか</rt></ruby>くなっています。",
+   "zh": "分心驾驶的罚款为12000日元，比不停车确认和闯红灯更高。",
+   "en": "The fine for riding while using a phone is 12,000 yen, higher than for failing to stop or running a red light.",
+   "t": [55.4, 61.6]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>に<ruby>多<rt>おお</rt></ruby>かったのは、<ruby>止<rt>と</rt></ruby>まらなければならない<ruby>場所<rt>ばしょ</rt></ruby>で<ruby>止<rt>と</rt></ruby>まらない「<ruby>一時<rt>いちじ</rt></ruby><ruby>不<rt>ふ</rt></ruby><ruby>停止<rt>ていし</rt></ruby>」で、5559<ruby>件<rt>けん</rt></ruby>でした。",
+   "zh": "其次是在必须停车的地方不停车的“不停车确认”，共5559件。",
+   "en": "Next was failing to stop where riders must stop, with 5,559 cases.",
+   "t": [62.6, 69.8]
+  },
+  {
+   "ja": "<ruby>続<rt>つづ</rt></ruby>いて、「<ruby>信号無視<rt>しんごうむし</rt></ruby>」が1374<ruby>件<rt>けん</rt></ruby>でした。",
+   "zh": "接下来是“闯红灯”，共1374件。",
+   "en": "Running a red light followed, with 1,374 cases.",
+   "t": [70.7, 74.3]
+  },
+  {
+   "ja": "ながら<ruby>運転<rt>うんてん</rt></ruby>のように<ruby>事故<rt>じこ</rt></ruby>につながりやすい<ruby>違反<rt>いはん</rt></ruby>は、すぐに<ruby>青切符<rt>あおきっぷ</rt></ruby>の<ruby>対象<rt>たいしょう</rt></ruby>になります。",
+   "zh": "像分心驾驶这样容易引发事故的违规，会直接被开蓝色罚单。",
+   "en": "Violations that easily lead to accidents, like riding while using a phone, get a blue ticket right away.",
+   "t": [75.2, 80.4]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>歩道<rt>ほどう</rt></ruby>を<ruby>走<rt>はし</rt></ruby>ることなどは、まず<ruby>注意<rt>ちゅうい</rt></ruby>をする「<ruby>指導<rt>しどう</rt></ruby><ruby>警告<rt>けいこく</rt></ruby>」が<ruby>原則<rt>げんそく</rt></ruby>です。",
+   "zh": "另一方面，在人行道上骑车等行为，原则上先进行“指导警告”。",
+   "en": "On the other hand, for things like riding on the sidewalk, the rule is to give a warning first.",
+   "t": [81.3, 86.6]
+  },
+  {
+   "ja": "<ruby>都道府県<rt>とどうふけん</rt></ruby><ruby>別<rt>べつ</rt></ruby>では、<ruby>東京<rt>とうきょう</rt></ruby>が2977<ruby>件<rt>けん</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>く、<ruby>大阪<rt>おおさか</rt></ruby>が2853<ruby>件<rt>けん</rt></ruby>、<ruby>埼玉<rt>さいたま</rt></ruby>が1893<ruby>件<rt>けん</rt></ruby>でした。",
+   "zh": "按都道府县来看，东京最多，为2977件，大阪2853件，埼玉1893件。",
+   "en": "By prefecture, Tokyo had the most with 2,977, followed by Osaka with 2,853 and Saitama with 1,893.",
+   "t": [87.4, 97.5]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>山形<rt>やまがた</rt></ruby>や<ruby>三重<rt>みえ</rt></ruby>など4つの<ruby>県<rt>けん</rt></ruby>では、1<ruby>件<rt>けん</rt></ruby>だけでした。",
+   "zh": "而山形、三重等4个县只有1件。",
+   "en": "Meanwhile, in four prefectures, including Yamagata and Mie, there was only one.",
+   "t": [98.3, 102.3]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じ<ruby>半年間<rt>はんとしかん</rt></ruby>に、<ruby>自転車<rt>じてんしゃ</rt></ruby>が<ruby>関係<rt>かんけい</rt></ruby>する<ruby>事故<rt>じこ</rt></ruby>は3<ruby>万<rt>まん</rt></ruby>1021<ruby>件<rt>けん</rt></ruby>で、<ruby>去年<rt>きょねん</rt></ruby>より3091<ruby>件<rt>けん</rt></ruby>、<ruby>率<rt>りつ</rt></ruby>にして9.1%<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "同一半年间，涉及自行车的事故为31021起，比去年减少3091起，降幅为9.1%。",
+   "en": "In the same six months, there were 31,021 accidents involving bicycles, 3,091 or 9.1% fewer than last year.",
+   "t": [103.3, 113.3]
+  },
+  {
+   "ja": "<ruby>警察庁<rt>けいさつちょう</rt></ruby>は、<ruby>制度<rt>せいど</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まって<ruby>交通安全<rt>こうつうあんぜん</rt></ruby>への<ruby>意識<rt>いしき</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まったことも、<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つだと<ruby>分析<rt>ぶんせき</rt></ruby>しています。",
+   "zh": "警察厅分析认为，制度实施后交通安全意识提高也是原因之一。",
+   "en": "The agency believes that greater awareness of traffic safety since the system began is one of the reasons.",
+   "t": [114.2, 120.6]
+  },
+  {
+   "ja": "<ruby>青切符<rt>あおきっぷ</rt></ruby>と<ruby>聞<rt>き</rt></ruby>いても、ぴんと<ruby>来<rt>こ</rt></ruby>ない<ruby>人<rt>ひと</rt></ruby>もいるかもしれません。",
+   "zh": "听到“蓝色罚单”，可能有人没什么概念。",
+   "en": "Some of you may not be sure what a blue ticket is.",
+   "t": [122.86, 125.56]
+  },
+  {
+   "ja": "<ruby>青切符<rt>あおきっぷ</rt></ruby>は、<ruby>交通違反<rt>こうつういはん</rt></ruby>をした<ruby>人<rt>ひと</rt></ruby>に<ruby>渡<rt>わた</rt></ruby>される<ruby>紙<rt>かみ</rt></ruby>です。<ruby>車<rt>くるま</rt></ruby>やバイクでは<ruby>前<rt>まえ</rt></ruby>からありましたが、<ruby>自転車<rt>じてんしゃ</rt></ruby>では、<ruby>今年<rt>ことし</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "蓝色罚单是发给交通违规者的单子。汽车和摩托车早就有了，而自行车是今年4月才开始的。",
+   "en": "It is a slip given to people who break traffic rules. Cars and motorcycles have had it for a long time, but for bicycles it started this April.",
+   "t": [126.66, 135.46]
+  },
+  {
+   "ja": "そして、<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>かった<ruby>違反<rt>いはん</rt></ruby>は、スマホを<ruby>使<rt>つか</rt></ruby>いながらの<ruby>運転<rt>うんてん</rt></ruby>でした。<ruby>全体<rt>ぜんたい</rt></ruby>の4<ruby>割<rt>わり</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>です。",
+   "zh": "而最多的违规是边骑车边用手机，占了四成以上。",
+   "en": "And the most common violation was riding while using a phone. That is more than 40% of the total.",
+   "t": [136.36, 143.36]
+  },
+  {
+   "ja": "<ruby>自転車<rt>じてんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>りながら、<ruby>地図<rt>ちず</rt></ruby>を<ruby>見<rt>み</rt></ruby>たり、メッセージを<ruby>読<rt>よ</rt></ruby>んだりしたことがある<ruby>人<rt>ひと</rt></ruby>は、<ruby>少<rt>すく</rt></ruby>なくないと<ruby>思<rt>おも</rt></ruby>います。",
+   "zh": "我想，骑车时看过地图、读过消息的人应该不少。",
+   "en": "I think quite a few people have looked at a map or read a message while riding a bike.",
+   "t": [144.66, 150.46]
+  },
+  {
+   "ja": "でも、その「ちょっとだけ」で、1<ruby>万<rt>まん</rt></ruby>2000<ruby>円<rt>えん</rt></ruby>の<ruby>反則金<rt>はんそくきん</rt></ruby>になるかもしれないんです。",
+   "zh": "但是，就那么“看一眼”，可能就要交12000日元的罚款。",
+   "en": "But that quick look could cost you a 12,000-yen fine.",
+   "t": [151.46, 156.86]
+  },
+  {
+   "ja": "もう<ruby>一<rt>ひと</rt></ruby>つ、<ruby>面白<rt>おもしろ</rt></ruby>いのは、<ruby>地域<rt>ちいき</rt></ruby>によって<ruby>数字<rt>すうじ</rt></ruby>がかなり<ruby>違<rt>ちが</rt></ruby>うことです。",
+   "zh": "还有一点很有意思，就是各地区的数字差别很大。",
+   "en": "Another interesting point is how much the numbers differ by region.",
+   "t": [158.16, 161.96]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>や<ruby>大阪<rt>おおさか</rt></ruby>では3000<ruby>件<rt>けん</rt></ruby><ruby>近<rt>ちか</rt></ruby>くあるのに、1<ruby>件<rt>けん</rt></ruby>だけの<ruby>県<rt>けん</rt></ruby>もあります。",
+   "zh": "东京和大阪有将近3000件，而有的县只有1件。",
+   "en": "Tokyo and Osaka have close to 3,000 each, yet some prefectures have only one.",
+   "t": [162.96, 167.26]
+  },
+  {
+   "ja": "<ruby>警察庁<rt>けいさつちょう</rt></ruby>も、<ruby>地域<rt>ちいき</rt></ruby>の<ruby>事情<rt>じじょう</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えながら、これからの<ruby>運用<rt>うんよう</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>見<rt>み</rt></ruby>ていくとしています。",
+   "zh": "警察厅也表示，今后会结合各地情况，关注制度的执行情况。",
+   "en": "The agency says it will keep watching how the system is used, taking local conditions into account.",
+   "t": [168.06, 173.46]
+  },
+  {
+   "ja": "そして、<ruby>一番大事<rt>いちばんだいじ</rt></ruby>なのは、<ruby>事故<rt>じこ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>です。<ruby>半年<rt>はんとし</rt></ruby>で、3000<ruby>件<rt>けん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby><ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "而最重要的是事故数量。半年里减少了3000多起。",
+   "en": "And the most important thing is the number of accidents. It fell by more than 3,000 in six months.",
+   "t": [174.46, 180.56]
+  },
+  {
+   "ja": "<ruby>事故<rt>じこ</rt></ruby>でけがをしたり、<ruby>亡<rt>な</rt></ruby>くなったりした<ruby>人<rt>ひと</rt></ruby>の<ruby>数<rt>かず</rt></ruby>も、9.7%<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "因事故受伤或死亡的人数也减少了9.7%。",
+   "en": "The number of people injured or killed in accidents also fell 9.7%.",
+   "t": [181.46, 185.86]
+  },
+  {
+   "ja": "ただ、<ruby>事故<rt>じこ</rt></ruby>が<ruby>減<rt>へ</rt></ruby>った<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>青切符<rt>あおきっぷ</rt></ruby>だけとは<ruby>限<rt>かぎ</rt></ruby>りません。",
+   "zh": "不过，事故减少的原因不一定只是蓝色罚单。",
+   "en": "But the drop in accidents isn't necessarily due to blue tickets alone.",
+   "t": [186.76, 190.36]
+  },
+  {
+   "ja": "<ruby>警察庁<rt>けいさつちょう</rt></ruby>も、<ruby>安全<rt>あんぜん</rt></ruby>への<ruby>意識<rt>いしき</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まったことが<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つ、という<ruby>言<rt>い</rt></ruby>い<ruby>方<rt>かた</rt></ruby>をしています。",
+   "zh": "警察厅的说法也是，安全意识提高是原因之一。",
+   "en": "The agency, too, says greater safety awareness is one of the reasons.",
+   "t": [191.06, 196.06]
+  },
+  {
+   "ja": "<ruby>自転車<rt>じてんしゃ</rt></ruby>は、<ruby>便利<rt>べんり</rt></ruby>で<ruby>気軽<rt>きがる</rt></ruby>な<ruby>乗<rt>の</rt></ruby>り<ruby>物<rt>もの</rt></ruby>です。だからこそ、<ruby>乗<rt>の</rt></ruby>る<ruby>人<rt>ひと</rt></ruby><ruby>一人一人<rt>ひとりひとり</rt></ruby>がルールを<ruby>知<rt>し</rt></ruby>っておくことが<ruby>大切<rt>たいせつ</rt></ruby>ですね。",
+   "zh": "自行车是方便又轻松的交通工具。正因为如此，每个骑车的人了解规则才更重要。",
+   "en": "Bicycles are a handy, easy way to get around. That is exactly why it matters that every rider knows the rules.",
+   "t": [197.16, 204.66]
+  }
+ ]
+}

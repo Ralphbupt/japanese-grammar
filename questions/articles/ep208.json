@@ -1,0 +1,96 @@
+{
+ "id": "ep208",
+ "lv": "N4-N3",
+ "date": "2026-10-07",
+ "title": "卓球・松島輝空が世界ランキング1位、日本男子46年ぶり",
+ "zh": "松岛辉空登顶乒乓球世界第一 日本男子46年来首次",
+ "en": "Sora Matsushima is world No. 1, first Japanese man in 46 years",
+ "words": [
+  ["選手", "せんしゅ", "选手，运动员", "player, athlete"],
+  ["国際", "こくさい", "国际", "international"],
+  ["以来", "いらい", "以来，自从", "since"],
+  ["最も", "もっとも", "最", "most"],
+  ["記録", "きろく", "记录", "record"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["以外", "いがい", "以外，除了", "other than, except"],
+  ["上位", "じょうい", "前几名，上位", "top ranks, higher position"],
+  ["優勝", "ゆうしょう", "夺冠，冠军", "championship win, victory"],
+  ["貢献", "こうけん", "贡献", "contribution"],
+  ["順位", "じゅんい", "名次，排名", "ranking, position"],
+  ["注目", "ちゅうもく", "关注，注目", "attention"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>卓球<rt>たっきゅう</rt></ruby>の<ruby>男子<rt>だんし</rt></ruby>シングルスの<ruby>世界<rt>せかい</rt></ruby>ランキングで、19<ruby>歳<rt>さい</rt></ruby>の<ruby>松島<rt>まつしま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が1<ruby>位<rt>い</rt></ruby>になりました。",
+   "zh": "乒乓球男子单打世界排名中，19岁的松岛辉空选手升至第一位。",
+   "en": "In the men's singles world table tennis rankings, 19-year-old Matsushima has become number 1.",
+   "t": [17.1, 27.26]
+  },
+  {
+   "ja": "<ruby>国際<rt>こくさい</rt></ruby><ruby>卓球<rt>たっきゅう</rt></ruby><ruby>連盟<rt>れんめい</rt></ruby>が、<ruby>5日<rt>いつか</rt></ruby>に<ruby>新<rt>あたら</rt></ruby>しいランキングを<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "国际乒乓球联合会于5日公布了新的排名。",
+   "en": "The International Table Tennis Federation announced the new rankings on the 5th.",
+   "t": [27.96, 35.71]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>男子<rt>だんし</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>世界<rt>せかい</rt></ruby>1<ruby>位<rt>い</rt></ruby>になるのは、1980<ruby>年<rt>ねん</rt></ruby>の<ruby>小野<rt>おの</rt></ruby><ruby>誠治<rt>せいじ</rt></ruby>さん<ruby>以来<rt>いらい</rt></ruby>、46<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "日本男子选手成为世界第一，是继1980年的小野诚治之后，时隔46年。",
+   "en": "This is the first time in 46 years, since Seiji Ono in 1980, that a Japanese male player has become world number 1.",
+   "t": [36.41, 48.72]
+  },
+  {
+   "ja": "<ruby>松島<rt>まつしま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は19<ruby>歳<rt>さい</rt></ruby>5か<ruby>月<rt>げつ</rt></ruby>で、<ruby>世界<rt>せかい</rt></ruby>1<ruby>位<rt>い</rt></ruby>になった<ruby>選手<rt>せんしゅ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>最<rt>もっと</rt></ruby>も<ruby>若<rt>わか</rt></ruby>い<ruby>記録<rt>きろく</rt></ruby>です。",
+   "zh": "松岛选手19岁5个月，是成为世界第一的选手中最年轻的纪录。",
+   "en": "Matsushima is 19 years and 5 months old, the youngest of all players who have become world number 1.",
+   "t": [49.42, 60.53]
+  },
+  {
+   "ja": "これまでの<ruby>記録<rt>きろく</rt></ruby>は、<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>持<rt>も</rt></ruby>っていた19<ruby>歳<rt>さい</rt></ruby>9か<ruby>月<rt>げつ</rt></ruby>でした。",
+   "zh": "此前的纪录是中国选手保持的19岁9个月。",
+   "en": "The previous record was 19 years and 9 months, held by a Chinese player.",
+   "t": [61.23, 69.68]
+  },
+  {
+   "ja": "<ruby>松島<rt>まつしま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>先週<rt>せんしゅう</rt></ruby>まで3<ruby>位<rt>い</rt></ruby>でしたが、ほかの<ruby>選手<rt>せんしゅ</rt></ruby>のポイントが<ruby>減<rt>へ</rt></ruby>ったため、1<ruby>位<rt>い</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "松岛选手上周还是第三名，但由于其他选手的积分减少，升到了第一名。",
+   "en": "Matsushima was ranked 3rd until last week, but rose to 1st because other players' points went down.",
+   "t": [70.38, 81.11]
+  },
+  {
+   "ja": "<ruby>中国以外<rt>ちゅうごくいがい</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>が1<ruby>位<rt>い</rt></ruby>になるのは、2018<ruby>年<rt>ねん</rt></ruby>のドイツのティモ・ボル<ruby>選手<rt>せんしゅ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、8<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "中国以外的选手成为第一，是继2018年德国的波尔之后，时隔8年。",
+   "en": "This is the first time in 8 years, since Germany's Timo Boll in 2018, that a player from outside China has been number 1.",
+   "t": [81.81, 93.81]
+  },
+  {
+   "ja": "また、3<ruby>位<rt>い</rt></ruby>には<ruby>日本<rt>にほん</rt></ruby>の<ruby>張本<rt>はりもと</rt></ruby><ruby>智和<rt>ともかず</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>り、<ruby>上位<rt>じょうい</rt></ruby>3<ruby>人<rt>にん</rt></ruby>に<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>がいなくなりました。",
+   "zh": "此外，日本的张本智和选手排名第三，前三名中没有了中国选手。",
+   "en": "In addition, Japan's Tomokazu Harimoto came in 3rd, leaving no Chinese players in the top three.",
+   "t": [94.51, 105.52]
+  },
+  {
+   "ja": "<ruby>松島<rt>まつしま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>今年<rt>ことし</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>、アメリカで<ruby>行<rt>おこな</rt></ruby>われた<ruby>大<rt>おお</rt></ruby>きな<ruby>大会<rt>たいかい</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めて<ruby>優勝<rt>ゆうしょう</rt></ruby>しました。",
+   "zh": "松岛选手今年7月在美国举行的大型比赛中首次夺冠。",
+   "en": "In July this year, Matsushima won a major tournament held in the United States for the first time.",
+   "t": [106.22, 116.42]
+  },
+  {
+   "ja": "<ruby>先月<rt>せんげつ</rt></ruby>のアジア<ruby>大会<rt>たいかい</rt></ruby>では、<ruby>男子<rt>だんし</rt></ruby><ruby>団体<rt>だんたい</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>の60<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>金<rt>きん</rt></ruby>メダルに<ruby>貢献<rt>こうけん</rt></ruby>しました。",
+   "zh": "在上个月的亚运会上，他为日本男子团体时隔60年夺得金牌做出了贡献。",
+   "en": "At last month's Asian Games, he helped Japan win its first gold medal in the men's team event in 60 years.",
+   "t": [117.12, 127.68]
+  },
+  {
+   "ja": "<ruby>松島<rt>まつしま</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は3<ruby>年前<rt>ねんまえ</rt></ruby>、<ruby>世界<rt>せかい</rt></ruby>ランキングで151<ruby>位<rt>い</rt></ruby>でしたが、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>順位<rt>じゅんい</rt></ruby>を<ruby>上<rt>あ</rt></ruby>げてきました。",
+   "zh": "松岛选手三年前世界排名第151位，但一点一点地提升了名次。",
+   "en": "Three years ago, Matsushima was ranked 151st in the world, but he has gradually moved up the rankings.",
+   "t": [128.38, 139.47]
+  },
+  {
+   "ja": "ランキングは<ruby>毎週発表<rt>まいしゅうはっぴょう</rt></ruby>されるため、これから1<ruby>位<rt>い</rt></ruby>を<ruby>守<rt>まも</rt></ruby>れるかどうかにも<ruby>注目<rt>ちゅうもく</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
+   "zh": "由于排名每周公布，他今后能否守住第一也备受关注。",
+   "en": "Because the rankings are announced every week, attention is now on whether he can keep the number 1 spot.",
+   "t": [140.17, 150.54]
+  }
+ ]
+}

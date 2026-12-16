@@ -1,0 +1,80 @@
+{
+ "id": "ep106",
+ "lv": "N5-N4",
+ "date": "2026-08-08",
+ "title": "高知の夏の踊りの祭り「よさこい祭り」が開幕へ",
+ "zh": "高知夏日舞蹈祭典“夜来祭”即将开幕",
+ "en": "Kochi's Yosakoi summer dance festival set to open",
+ "words": [
+  ["祭り", "まつり", "祭典", "festival"],
+  ["踊る", "おどる", "跳舞", "to dance"],
+  ["踊り", "おどり", "舞蹈", "dance"],
+  ["始まる", "はじまる", "开始", "to begin"],
+  ["続く", "つづく", "持续", "to continue"],
+  ["参加する", "さんかする", "参加", "to take part; to participate"],
+  ["道具", "どうぐ", "工具；道具", "tool"],
+  ["音", "おと", "声音", "sound"],
+  ["持つ", "もつ", "拿；持有", "to hold; to have"],
+  ["衣装", "いしょう", "服装；演出服", "costume"],
+  ["場所", "ばしょ", "地方；场所", "place"],
+  ["外国", "がいこく", "外国", "foreign country"],
+  ["初めて", "はじめて", "第一次", "for the first time"],
+  ["熱中症", "ねっちゅうしょう", "中暑", "heatstroke"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>明日<rt>あした</rt></ruby>8<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>から、<ruby>高知県<rt>こうちけん</rt></ruby>の<ruby>高知市<rt>こうちし</rt></ruby>で、<ruby>夏<rt>なつ</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きい<ruby>祭<rt>まつ</rt></ruby>り「よさこい<ruby>祭<rt>まつ</rt></ruby>り」が<ruby>始<rt>はじ</rt></ruby>まります。<ruby>祭<rt>まつ</rt></ruby>りは、8<ruby>月<rt>がつ</rt></ruby>12<ruby>日<rt>にち</rt></ruby>まで、<ruby>四日<rt>よっか</rt></ruby><ruby>間<rt>かん</rt></ruby><ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "从明天8月9日起，在高知县高知市，盛大的夏日祭典「YOSAKOI祭」开幕。祭典持续四天，到8月12日为止。",
+   "en": "Starting tomorrow, August 9, the big summer festival \"Yosakoi Festival\" begins in Kochi City, Kochi Prefecture. The festival continues for four days, until August 12.",
+   "t": [25.72, 44.2]
+  },
+  {
+   "ja": "よさこい<ruby>祭<rt>まつ</rt></ruby>りは、<ruby>高知<rt>こうち</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれた<ruby>踊<rt>おど</rt></ruby>りの<ruby>祭<rt>まつ</rt></ruby>りです。1954<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まって、<ruby>今年<rt>ことし</rt></ruby>で73<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "YOSAKOI祭是诞生于高知的舞蹈祭典。始于1954年，今年是第73届。",
+   "en": "The Yosakoi Festival is a dance festival that was born in Kochi. It started in 1954, and this year is the 73rd.",
+   "t": [44.9, 58.72]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、197のチームが<ruby>参加<rt>さんか</rt></ruby>します。<ruby>踊<rt>おど</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、<ruby>全部<rt>ぜんぶ</rt></ruby>で<ruby>約<rt>やく</rt></ruby>1<ruby>万<rt>まん</rt></ruby>8000<ruby>人<rt>にん</rt></ruby>です。",
+   "zh": "今年有197支队伍参加。跳舞的人总共约有1万8000人。",
+   "en": "This year, 197 teams will take part. There are about 18,000 dancers in total.",
+   "t": [59.42, 71.4]
+  },
+  {
+   "ja": "<ruby>踊<rt>おど</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、「<ruby>鳴子<rt>なるこ</rt></ruby>」という<ruby>小<rt>ちい</rt></ruby>さい<ruby>道具<rt>どうぐ</rt></ruby>を<ruby>手<rt>て</rt></ruby>に<ruby>持<rt>も</rt></ruby>ちます。<ruby>鳴子<rt>なるこ</rt></ruby>で<ruby>音<rt>おと</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しながら、<ruby>元気<rt>げんき</rt></ruby>に<ruby>踊<rt>おど</rt></ruby>ります。",
+   "zh": "跳舞的人手里拿着叫做「鸣子」的小道具。他们一边用鸣子发出声音，一边充满活力地跳舞。",
+   "en": "The dancers hold small tools called \"naruko\" in their hands. They dance energetically while making sounds with the naruko.",
+   "t": [72.1, 84]
+  },
+  {
+   "ja": "チームは、それぞれ、きれいな<ruby>衣装<rt>いしょう</rt></ruby>を<ruby>着<rt>き</rt></ruby>ます。<ruby>音楽<rt>おんがく</rt></ruby>も<ruby>踊<rt>おど</rt></ruby>りも、チームで<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>違<rt>ちが</rt></ruby>います。",
+   "zh": "每支队伍都穿着漂亮的服装。音乐和舞蹈，每支队伍都各不相同。",
+   "en": "Each team wears beautiful costumes. Both the music and the dance are completely different for each team.",
+   "t": [84.7, 95.5]
+  },
+  {
+   "ja": "<ruby>高知市<rt>こうちし</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の16の<ruby>場所<rt>ばしょ</rt></ruby>で、<ruby>踊<rt>おど</rt></ruby>りを<ruby>見<rt>み</rt></ruby>ることができます。お<ruby>金<rt>かね</rt></ruby>がいらない<ruby>場所<rt>ばしょ</rt></ruby>もたくさんあります。",
+   "zh": "在高知市内的16个场所可以观看舞蹈。也有很多不需要花钱的场所。",
+   "en": "You can watch the dancing at 16 places in Kochi City. There are also many places where you don't need to pay.",
+   "t": [96.2, 107.39]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>外国<rt>がいこく</rt></ruby>からのチームも<ruby>二<rt>ふた</rt></ruby>つ<ruby>参加<rt>さんか</rt></ruby>します。インドネシアのチームは、<ruby>今年<rt>ことし</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "今年也有两支来自外国的队伍参加。印度尼西亚的队伍今年是第一次参加。",
+   "en": "This year, two teams from abroad will also take part. It is the first year for the team from Indonesia.",
+   "t": [108.09, 119.75]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>明日<rt>あした</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>は、「<ruby>前夜祭<rt>ぜんやさい</rt></ruby>」です。<ruby>花火大会<rt>はなびたいかい</rt></ruby>もあって、たくさんの<ruby>花火<rt>はなび</rt></ruby>が<ruby>夜空<rt>よぞら</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "第一天，也就是明晚，是「前夜祭」。还有烟花大会，许多烟花升上夜空。",
+   "en": "Tomorrow night, the first day, is the \"eve-of-festival celebration.\" There is also a fireworks display, and many fireworks will go up into the night sky.",
+   "t": [120.45, 132.57]
+  },
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>高知<rt>こうち</rt></ruby>はとても<ruby>暑<rt>あつ</rt></ruby>いですから、<ruby>祭<rt>まつ</rt></ruby>りを<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、<ruby>水<rt>みず</rt></ruby>をたくさん<ruby>飲<rt>の</rt></ruby>んで、<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "夏天的高知非常热，所以观看祭典的人请多喝水，小心中暑。",
+   "en": "Kochi in summer is very hot, so people watching the festival, please drink plenty of water and be careful of heatstroke.",
+   "t": [133.27, 145.03]
+  }
+ ]
+}

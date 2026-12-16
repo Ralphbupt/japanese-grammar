@@ -1,0 +1,79 @@
+{
+ "id": "ep263",
+ "lv": "N5-N4",
+ "date": "2026-11-04",
+ "title": "台風31号の影響、関東で5日に大雨のおそれ",
+ "zh": "受31号台风影响，关东5日或有大雨",
+ "en": "Typhoon No. 31 may bring heavy rain to the Kanto region",
+ "words": [
+  ["近づく", "ちかづく", "接近，靠近", "to come close, to approach"],
+  ["湿る", "しめる", "变潮湿", "to become damp"],
+  ["おそれ", "おそれ", "恐怕，有……的危险", "risk, danger (that something bad may happen)"],
+  ["雷", "かみなり", "雷", "thunder, lightning"],
+  ["激しい", "はげしい", "激烈，猛烈", "intense, violent"],
+  ["崩れる", "くずれる", "崩塌，倒塌", "to collapse, to fall apart"],
+  ["気をつける", "きをつける", "小心，注意", "to be careful, to watch out"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>強<rt>つよ</rt></ruby>い<ruby>台風<rt>たいふう</rt></ruby>31<ruby>号<rt>ごう</rt></ruby>が、<ruby>日本<rt>にほん</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>にあります。",
+   "zh": "强台风31号位于日本南方海上。",
+   "en": "The strong Typhoon No. 31 is over the sea south of Japan.",
+   "t": [17.51, 24.62]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>は、ゆっくり<ruby>北<rt>きた</rt></ruby>へ<ruby>進<rt>すす</rt></ruby>んで、<ruby>5日<rt>いつか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>ごろ、<ruby>小笠原<rt>おがさわら</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づく<ruby>予想<rt>よそう</rt></ruby>です。",
+   "zh": "台风正缓慢向北移动，预计5日早上前后接近小笠原群岛。",
+   "en": "The typhoon is moving slowly north and is expected to approach the Ogasawara Islands around the morning of the 5th.",
+   "t": [25.32, 35.25]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>は<ruby>関東<rt>かんとう</rt></ruby>には<ruby>近<rt>ちか</rt></ruby>づかない<ruby>予想<rt>よそう</rt></ruby>ですが、<ruby>台風<rt>たいふう</rt></ruby>の<ruby>周<rt>まわ</rt></ruby>りから<ruby>湿<rt>しめ</rt></ruby>った<ruby>空気<rt>くうき</rt></ruby>が<ruby>関東<rt>かんとう</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってきます。",
+   "zh": "预计台风不会靠近关东，但台风周围的潮湿空气会进入关东。",
+   "en": "The typhoon is not expected to approach the Kanto region, but damp air from around the typhoon will flow into Kanto.",
+   "t": [35.95, 46.92]
+  },
+  {
+   "ja": "このため、<ruby>関東<rt>かんとう</rt></ruby>と<ruby>伊豆<rt>いず</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>では、<ruby>5日<rt>いつか</rt></ruby>、<ruby>大雨<rt>おおあめ</rt></ruby>になるおそれがあります。",
+   "zh": "因此，关东和伊豆群岛5日可能会下大雨。",
+   "en": "Because of this, heavy rain may fall in Kanto and the Izu Islands on the 5th.",
+   "t": [47.62, 56.02]
+  },
+  {
+   "ja": "<ruby>関東<rt>かんとう</rt></ruby>では、<ruby>4日<rt>よっか</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>海<rt>うみ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くから<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>める<ruby>所<rt>ところ</rt></ruby>があります。",
+   "zh": "关东4日夜间，部分沿海地区将开始下雨。",
+   "en": "In Kanto, rain will start falling in some places near the sea on the night of the 4th.",
+   "t": [56.72, 65.62]
+  },
+  {
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>がいちばん<ruby>強<rt>つよ</rt></ruby>くなるのは、<ruby>5日<rt>いつか</rt></ruby>の<ruby>昼<rt>ひる</rt></ruby>ごろです。",
+   "zh": "雨势最强的时候是5日中午前后。",
+   "en": "The rain will be heaviest around noon on the 5th.",
+   "t": [66.32, 72.23]
+  },
+  {
+   "ja": "<ruby>雷<rt>かみなり</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>って、<ruby>道<rt>みち</rt></ruby>が<ruby>川<rt>かわ</rt></ruby>のようになるほどの<ruby>激<rt>はげ</rt></ruby>しい<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る<ruby>所<rt>ところ</rt></ruby>もありそうです。",
+   "zh": "有些地方可能会打雷，下起让道路像河一样的暴雨。",
+   "en": "In some places there may be thunder and rain so heavy that roads turn into rivers.",
+   "t": [72.93, 81.74]
+  },
+  {
+   "ja": "<ruby>4日<rt>よっか</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>6<ruby>時<rt>じ</rt></ruby>から24<ruby>時間<rt>じかん</rt></ruby>に<ruby>降<rt>ふ</rt></ruby>る<ruby>雨<rt>あめ</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>い<ruby>所<rt>ところ</rt></ruby>で、<ruby>関東<rt>かんとう</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>で120ミリ、<ruby>伊豆<rt>いず</rt></ruby><ruby>諸島<rt>しょとう</rt></ruby>で150ミリの<ruby>予想<rt>よそう</rt></ruby>です。",
+   "zh": "预计从4日晚上6点起的24小时降雨量，多的地方关东南部为120毫米，伊豆群岛为150毫米。",
+   "en": "In the 24 hours from 6 p.m. on the 4th, up to 120 millimeters of rain is expected in southern Kanto and 150 millimeters in the Izu Islands.",
+   "t": [82.44, 97.17]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、<ruby>山<rt>やま</rt></ruby>やがけが<ruby>崩<rt>くず</rt></ruby>れることや、<ruby>低<rt>ひく</rt></ruby>い<ruby>土地<rt>とち</rt></ruby>に<ruby>水<rt>みず</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ることに<ruby>気<rt>き</rt></ruby>をつけるように<ruby>言<rt>い</rt></ruby>っています。",
+   "zh": "气象厅提醒大家注意山体和山崖崩塌，以及低洼地区进水。",
+   "en": "The Japan Meteorological Agency is telling people to watch out for landslides and for water flooding low-lying land.",
+   "t": [97.87, 108.62]
+  },
+  {
+   "ja": "<ruby>4日<rt>よっか</rt></ruby>に<ruby>出<rt>で</rt></ruby>かける<ruby>人<rt>ひと</rt></ruby>は、<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていくといいでしょう。",
+   "zh": "4日出门的人最好带上伞。",
+   "en": "People going out on the 4th should take an umbrella with them.",
+   "t": [109.32, 115.49]
+  }
+ ]
+}

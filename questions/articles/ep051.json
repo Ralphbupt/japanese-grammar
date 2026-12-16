@@ -1,0 +1,78 @@
+{
+ "id": "ep051",
+ "lv": "N5-N4",
+ "date": "2026-07-06",
+ "title": "2026年の富士山の登山シーズンが始まる、今年から全ルートで一人4000円が必要に　安全のための新ルール",
+ "zh": "2026年富士山登山季开启 全路线每人收费4000日元",
+ "en": "Mount Fuji season opens with 4,000 yen fee on every route",
+ "words": [
+  ["富士山", "ふじさん", "富士山", "Mount Fuji"],
+  ["季節", "きせつ", "季节", "season"],
+  ["登る", "のぼる", "登；爬；上", "to climb; to go up"],
+  ["順番", "じゅんばん", "顺序；轮流", "order; turn; sequence"],
+  ["払う", "はらう", "支付；付（钱）", "to pay"],
+  ["安全", "あんぜん", "安全", "safety; safe"],
+  ["危ない", "あぶない", "危险", "dangerous; risky"],
+  ["山小屋", "やまごや", "山中小屋；山间旅舍", "mountain hut; mountain lodge"],
+  ["泊まる", "とまる", "住宿；过夜", "to stay overnight; to lodge"],
+  ["頂上", "ちょうじょう", "山顶；顶峰", "summit; the top"],
+  ["登山", "とざん", "登山", "mountain climbing"],
+  ["楽しむ", "たのしむ", "享受；玩得开心", "to enjoy; to have a good time"]
+ ],
+ "s": [
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>になって、<ruby>富士山<rt>ふじさん</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>る<ruby>季節<rt>きせつ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まりました。<ruby>富士山<rt>ふじさん</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>でいちばん<ruby>高<rt>たか</rt></ruby>い<ruby>山<rt>やま</rt></ruby>で、<ruby>高<rt>たか</rt></ruby>さは3776メートルです。",
+   "zh": "进入7月，攀登富士山的季节开始了。富士山是日本第一高山，高度为3776米。",
+   "en": "Now that it is July, the season for climbing Mount Fuji has begun. Mount Fuji is the highest mountain in Japan, at 3,776 meters.",
+   "t": [22.24, 38.44]
+  },
+  {
+   "ja": "<ruby>山梨県側<rt>やまなしけんがわ</rt></ruby>の「<ruby>吉田<rt>よしだ</rt></ruby>ルート」は、7<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から<ruby>登<rt>のぼ</rt></ruby>れるようになりました。<ruby>静岡県<rt>しずおかけん</rt></ruby><ruby>側<rt>がわ</rt></ruby>のルートも、7<ruby>月<rt>がつ</rt></ruby>に<ruby>順番<rt>じゅんばん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "山梨县一侧的「吉田路线」从7月1日起可以攀登了。静冈县一侧的路线也在7月依次开放。",
+   "en": "The \"Yoshida Trail\" on the Yamanashi Prefecture side opened for climbing on July 1st. The trails on the Shizuoka Prefecture side will also open in turn in July.",
+   "t": [39.14, 54.52]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>から、<ruby>富士山<rt>ふじさん</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、みんなお<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>わなければなりません。<ruby>一人<rt>ひとり</rt></ruby>1<ruby>回<rt>かい</rt></ruby>、4000<ruby>円<rt>えん</rt></ruby>です。",
+   "zh": "从今年起，攀登富士山的人都必须付钱。每人每次4000日元。",
+   "en": "Starting this year, everyone who climbs Mount Fuji must pay a fee. It is 4,000 yen per person per climb.",
+   "t": [55.22, 67.54]
+  },
+  {
+   "ja": "お<ruby>金<rt>かね</rt></ruby>を<ruby>払<rt>はら</rt></ruby>うのは、どのルートから<ruby>登<rt>のぼ</rt></ruby>っても<ruby>同<rt>おな</rt></ruby>じです。<ruby>集<rt>あつ</rt></ruby>めたお<ruby>金<rt>かね</rt></ruby>は、<ruby>登<rt>のぼ</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>の<ruby>安全<rt>あんぜん</rt></ruby>のために<ruby>使<rt>つか</rt></ruby>われます。",
+   "zh": "无论从哪条路线攀登都要付钱，金额相同。收取的钱将用于登山者的安全。",
+   "en": "The fee is the same no matter which trail you climb. The money collected will be used for climbers' safety.",
+   "t": [68.24, 81.22]
+  },
+  {
+   "ja": "<ruby>山梨県側<rt>やまなしけんがわ</rt></ruby>では、<ruby>1日<rt>いちにち</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>れる<ruby>人<rt>ひと</rt></ruby>の<ruby>数<rt>かず</rt></ruby>を、4000<ruby>人<rt>にん</rt></ruby>までと<ruby>決<rt>き</rt></ruby>めました。<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>すぎると、<ruby>危<rt>あぶ</rt></ruby>ないからです。",
+   "zh": "山梨县一侧规定，每天可攀登的人数上限为4000人。因为人太多会有危险。",
+   "en": "On the Yamanashi side, the number of people who can climb in a day has been set at up to 4,000. This is because it is dangerous when there are too many people.",
+   "t": [81.92, 95.19]
+  },
+  {
+   "ja": "また、<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>じ</rt></ruby>から<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>3<ruby>時<rt>じ</rt></ruby>までは、<ruby>山小屋<rt>やまごや</rt></ruby>に<ruby>泊<rt>と</rt></ruby>まる<ruby>人<rt>ひと</rt></ruby>しか<ruby>登<rt>のぼ</rt></ruby>れません。",
+   "zh": "另外，从下午2点到第二天早上3点，只有住在山中小屋的人才能攀登。",
+   "en": "Also, from 2 p.m. until 3 a.m. the next morning, only people staying at mountain huts can climb.",
+   "t": [95.89, 105.37]
+  },
+  {
+   "ja": "これは、「<ruby>弾丸<rt>だんがん</rt></ruby><ruby>登山<rt>とざん</rt></ruby>」を<ruby>減<rt>へ</rt></ruby>らすための<ruby>新<rt>あたら</rt></ruby>しいルールです。<ruby>弾丸<rt>だんがん</rt></ruby><ruby>登山<rt>とざん</rt></ruby>は、<ruby>寝<rt>ね</rt></ruby>ないで<ruby>一気<rt>いっき</rt></ruby>に<ruby>頂上<rt>ちょうじょう</rt></ruby>まで<ruby>登<rt>のぼ</rt></ruby>ることで、<ruby>体<rt>からだ</rt></ruby>に<ruby>危<rt>あぶ</rt></ruby>ないと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "这是为了减少「子弹登山」而制定的新规则。「子弹登山」是指不睡觉一口气登到山顶，据说对身体有危险。",
+   "en": "This is a new rule to reduce \"bullet climbing.\" Bullet climbing means climbing all the way to the summit without sleeping, and it is said to be dangerous for the body.",
+   "t": [106.07, 122.01]
+  },
+  {
+   "ja": "<ruby>静岡県<rt>しずおかけん</rt></ruby><ruby>側<rt>がわ</rt></ruby>から<ruby>登<rt>のぼ</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>は、<ruby>登<rt>のぼ</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>に、インターネットで<ruby>安全<rt>あんぜん</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>をしなければなりません。",
+   "zh": "从静冈县一侧攀登的人，在登山前必须在网上学习安全知识。",
+   "en": "People climbing from the Shizuoka side must study safety on the internet before climbing.",
+   "t": [122.71, 133.36]
+  },
+  {
+   "ja": "<ruby>山梨県<rt>やまなしけん</rt></ruby>は、「みんなが<ruby>安全<rt>あんぜん</rt></ruby>に、<ruby>気持<rt>きも</rt></ruby>ちよく<ruby>富士山<rt>ふじさん</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しめるようにしたい」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "山梨县表示：「希望让大家能够安全、愉快地享受富士山。」",
+   "en": "Yamanashi Prefecture says, \"We want everyone to be able to enjoy Mount Fuji safely and comfortably.\"",
+   "t": [134.06, 144.6]
+  }
+ ]
+}

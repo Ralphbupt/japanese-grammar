@@ -1,0 +1,78 @@
+{
+ "id": "ep122",
+ "lv": "N5-N4",
+ "date": "2026-08-16",
+ "title": "釧路湿原のキタサンショウウオを守る保護区ができる",
+ "zh": "钏路湿原设立保护区守护西伯利亚小鲵",
+ "en": "Sanctuary created to protect Siberian salamanders in Kushiro Marsh",
+ "words": [
+  ["守る", "まもる", "保护；守护", "to protect; to keep safe"],
+  ["珍しい", "めずらしい", "珍稀；罕见", "rare; unusual"],
+  ["湿原", "しつげん", "湿原；湿地", "wetland; marsh"],
+  ["絶滅危惧種", "ぜつめつきぐしゅ", "濒危物种", "endangered species"],
+  ["数", "かず", "数量", "number; amount"],
+  ["国立公園", "こくりつこうえん", "国立公园", "national park"],
+  ["工事", "こうじ", "施工；工程", "construction work"],
+  ["計画", "けいかく", "计划", "plan"],
+  ["心配", "しんぱい", "担心；忧虑", "worry; concern"],
+  ["許可", "きょか", "许可", "permission"],
+  ["場所", "ばしょ", "地方；场所", "place"],
+  ["決める", "きめる", "决定", "to decide"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>北海道<rt>ほっかいどう</rt></ruby>にすむ<ruby>珍<rt>めずら</rt></ruby>しい<ruby>動物<rt>どうぶつ</rt></ruby>、「キタサンショウウオ」を<ruby>守<rt>まも</rt></ruby>るために、<ruby>新<rt>あたら</rt></ruby>しい「<ruby>保護区<rt>ほごく</rt></ruby>」を<ruby>作<rt>つく</rt></ruby>ることを<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "环境省决定，为了保护栖息在北海道的珍稀动物「极北鲵」，设立新的「保护区」。",
+   "en": "The Ministry of the Environment has decided to create a new \"protected area\" to protect a rare animal living in Hokkaido, the \"Siberian salamander.\"",
+   "t": [18.47, 32.15]
+  },
+  {
+   "ja": "キタサンショウウオは、<ruby>体<rt>からだ</rt></ruby>が10センチぐらいの<ruby>小<rt>ちい</rt></ruby>さい<ruby>動物<rt>どうぶつ</rt></ruby>です。<ruby>池<rt>いけ</rt></ruby>や<ruby>湿原<rt>しつげん</rt></ruby>など、<ruby>水<rt>みず</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くにすんでいます。",
+   "zh": "极北鲵是体长约10厘米的小动物，栖息在池塘、湿地等靠近水的地方。",
+   "en": "The Siberian salamander is a small animal about 10 centimeters long. It lives near water, such as ponds and wetlands.",
+   "t": [32.85, 45.93]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>釧路湿原<rt>くしろしつげん</rt></ruby>のまわりにだけ、すんでいます。<ruby>数<rt>かず</rt></ruby>がとても<ruby>少<rt>すく</rt></ruby>なくなっていて、「<ruby>絶滅<rt>ぜつめつ</rt></ruby><ruby>危惧<rt>きぐ</rt></ruby><ruby>種<rt>しゅ</rt></ruby>」になっています。",
+   "zh": "在日本，它们只栖息在北海道钏路湿原的周边。数量变得非常少，已被列为「濒危物种」。",
+   "en": "In Japan, it lives only around the Kushiro Marsh in Hokkaido. Its numbers have become very small, and it is an \"endangered species.\"",
+   "t": [46.63, 61.2]
+  },
+  {
+   "ja": "<ruby>釧路湿原<rt>くしろしつげん</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>でいちばん<ruby>大<rt>おお</rt></ruby>きい<ruby>湿原<rt>しつげん</rt></ruby>です。<ruby>国立公園<rt>こくりつこうえん</rt></ruby>になっていて、<ruby>珍<rt>めずら</rt></ruby>しい<ruby>動物<rt>どうぶつ</rt></ruby>や<ruby>鳥<rt>とり</rt></ruby>がたくさんすんでいます。",
+   "zh": "钏路湿原是日本最大的湿地。它已被设为国立公园，栖息着许多珍稀的动物和鸟类。",
+   "en": "The Kushiro Marsh is the largest wetland in Japan. It is a national park, and many rare animals and birds live there.",
+   "t": [61.9, 76.11]
+  },
+  {
+   "ja": "しかし<ruby>今<rt>いま</rt></ruby>、<ruby>湿原<rt>しつげん</rt></ruby>のまわりでは、<ruby>道路<rt>どうろ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>工事<rt>こうじ</rt></ruby>や、「メガソーラー」という<ruby>大<rt>おお</rt></ruby>きな<ruby>太陽光発電<rt>たいようこうはつでん</rt></ruby><ruby>所<rt>しょ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>計画<rt>けいかく</rt></ruby>が、<ruby>進<rt>すす</rt></ruby>んでいます。",
+   "zh": "但是现在，在湿原周边，修路工程和建设大型太阳能发电站（Mega Solar）的计划正在推进。",
+   "en": "However, now, around the wetland, road construction and plans to build a large solar power plant called a \"mega solar\" are moving forward.",
+   "t": [76.81, 91.38]
+  },
+  {
+   "ja": "キタサンショウウオがすむ<ruby>場所<rt>ばしょ</rt></ruby>が、なくなるかもしれないと、<ruby>心配<rt>しんぱい</rt></ruby>されています。",
+   "zh": "人们担心，极北鲵栖息的地方可能会消失。",
+   "en": "There are concerns that the places where Siberian salamanders live may disappear.",
+   "t": [92.08, 100.52]
+  },
+  {
+   "ja": "そこで<ruby>環境<rt>かんきょう</rt></ruby><ruby>省<rt>しょう</rt></ruby>は、<ruby>国立公園<rt>こくりつこうえん</rt></ruby>のまわりの<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>場所<rt>ばしょ</rt></ruby>を、「<ruby>生息地<rt>せいそくち</rt></ruby><ruby>保護区<rt>ほごく</rt></ruby>」にすることを<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "因此，环境省决定把国立公园周边的部分地区设为「栖息地保护区」。",
+   "en": "So the Ministry of the Environment decided to make some areas around the national park a \"habitat protection area.\"",
+   "t": [101.22, 112.72]
+  },
+  {
+   "ja": "<ruby>保護区<rt>ほごく</rt></ruby>の<ruby>中<rt>なか</rt></ruby>では、<ruby>家<rt>いえ</rt></ruby>や<ruby>道路<rt>どうろ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>るとき、<ruby>国<rt>くに</rt></ruby>の<ruby>許可<rt>きょか</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>になります。",
+   "zh": "在保护区内，建造房屋或道路时，需要获得国家的许可。",
+   "en": "In the protected area, national permission will be required to build houses or roads.",
+   "t": [113.42, 121.94]
+  },
+  {
+   "ja": "これで、キタサンショウウオの<ruby>大切<rt>たいせつ</rt></ruby>なすむ<ruby>場所<rt>ばしょ</rt></ruby>を、<ruby>守<rt>まも</rt></ruby>ることができます。",
+   "zh": "这样一来，就能守护极北鲵重要的栖息地了。",
+   "en": "This will make it possible to protect the important habitat of the Siberian salamander.",
+   "t": [122.64, 130.34]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "ep231",
+ "lv": "N5-N4",
+ "date": "2026-10-19",
+ "title": "前橋のデパート「スズラン」で最後の物産展、行列に",
+ "zh": "前桥百货“铃兰”最后一次物产展大排长龙",
+ "en": "Long lines at last food fair of Maebashi's Suzuran department store",
+ "words": [
+  ["デパート", "でぱーと", "百货商店", "department store"],
+  ["物産展", "ぶっさんてん", "物产展，特产展", "regional products fair"],
+  ["閉める", "しめる", "关（店），关闭", "to close (something)"],
+  ["全国", "ぜんこく", "全国", "the whole country, nationwide"],
+  ["開く", "あく", "开，开门", "to open"],
+  ["並ぶ", "ならぶ", "排队", "to line up"],
+  ["豚まん", "ぶたまん", "猪肉包子", "steamed pork bun"],
+  ["特に", "とくに", "特别", "especially"],
+  ["人気", "にんき", "人气，受欢迎", "popular, popularity"],
+  ["洋服", "ようふく", "西服，衣服", "clothes (Western-style)"],
+  ["閉まる", "しまる", "关闭，关门", "to close, to be closed"],
+  ["なくなる", "なくなる", "没有了，消失", "to disappear, to be gone"],
+  ["残念", "ざんねん", "遗憾，可惜", "too bad, a pity"],
+  ["感謝", "かんしゃ", "感谢", "thanks, gratitude"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>群馬県<rt>ぐんまけん</rt></ruby><ruby>前橋市<rt>まえばしし</rt></ruby>のデパート「スズラン」で、<ruby>最後<rt>さいご</rt></ruby>の<ruby>物産<rt>ぶっさん</rt></ruby><ruby>展<rt>てん</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれています。",
+   "zh": "群马县前桥市的百货商店“铃兰”正在举办最后一次物产展。",
+   "en": "The last regional products fair is being held at the \"Suzuran\" department store in Maebashi City, Gunma Prefecture.",
+   "t": [19.34, 27.78]
+  },
+  {
+   "ja": "スズラン<ruby>前橋<rt>まえばし</rt></ruby><ruby>店<rt>みせ</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>で<ruby>店<rt>みせ</rt></ruby>を<ruby>閉<rt>し</rt></ruby>めることになりました。",
+   "zh": "铃兰前桥店决定于11月30日关门。",
+   "en": "The Suzuran Maebashi store is going to close on November 30.",
+   "t": [28.48, 36.6]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>物産<rt>ぶっさん</rt></ruby><ruby>展<rt>てん</rt></ruby>には、<ruby>北海道<rt>ほっかいどう</rt></ruby>や<ruby>全国<rt>ぜんこく</rt></ruby>から、65の<ruby>店<rt>みせ</rt></ruby>が<ruby>来<rt>き</rt></ruby>ています。",
+   "zh": "这次物产展有来自北海道和全国各地的65家店铺参加。",
+   "en": "At this products fair, 65 shops have come from Hokkaido and all over the country.",
+   "t": [37.3, 46.13]
+  },
+  {
+   "ja": "<ruby>初<rt>はじ</rt></ruby>めの<ruby>日<rt>ひ</rt></ruby>は、<ruby>店<rt>みせ</rt></ruby>が<ruby>開<rt>あ</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に、およそ300<ruby>人<rt>にん</rt></ruby>が<ruby>並<rt>なら</rt></ruby>びました。",
+   "zh": "第一天开门前，大约有300人排队。",
+   "en": "On the first day, about 300 people lined up before the store opened.",
+   "t": [46.83, 54.75]
+  },
+  {
+   "ja": "<ruby>人<rt>にん</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったので、<ruby>店<rt>みせ</rt></ruby>はいつもより5<ruby>分<rt>ふん</rt></ruby><ruby>早<rt>はや</rt></ruby>く<ruby>開<rt>あ</rt></ruby>きました。",
+   "zh": "因为人很多，商店比平时早5分钟开门。",
+   "en": "Because there were so many people, the store opened 5 minutes earlier than usual.",
+   "t": [55.45, 62.84]
+  },
+  {
+   "ja": "<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>豚<rt>ぶた</rt></ruby>まんの<ruby>店<rt>みせ</rt></ruby>が<ruby>特<rt>とく</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>で、<ruby>朝<rt>あさ</rt></ruby>7<ruby>時<rt>じ</rt></ruby>から<ruby>並<rt>なら</rt></ruby>ぶ<ruby>人<rt>ひと</rt></ruby>もいました。",
+   "zh": "大阪的猪肉包子店特别受欢迎，有人从早上7点就开始排队。",
+   "en": "A pork bun shop from Osaka was especially popular, and some people lined up from 7 in the morning.",
+   "t": [63.54, 71.75]
+  },
+  {
+   "ja": "スズランは1952<ruby>年<rt>ねん</rt></ruby>に<ruby>洋服<rt>ようふく</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>として<ruby>始<rt>はじ</rt></ruby>まり、1968<ruby>年<rt>ねん</rt></ruby>からデパートになりました。",
+   "zh": "铃兰1952年以服装店起家，1968年起成为百货商店。",
+   "en": "Suzuran started as a clothing store in 1952 and became a department store in 1968.",
+   "t": [72.45, 84.21]
+  },
+  {
+   "ja": "<ruby>前橋<rt>まえばし</rt></ruby><ruby>店<rt>みせ</rt></ruby>が<ruby>閉<rt>し</rt></ruby>まると、<ruby>前橋市<rt>まえばしし</rt></ruby>にはデパートがなくなります。",
+   "zh": "前桥店关门后，前桥市将没有百货商店。",
+   "en": "When the Maebashi store closes, Maebashi City will have no department store.",
+   "t": [84.91, 91.56]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は「<ruby>閉店<rt>へいてん</rt></ruby>はとても<ruby>残念<rt>ざんねん</rt></ruby>ですが、たくさんのお<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>来<rt>き</rt></ruby>てくれて、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>感謝<rt>かんしゃ</rt></ruby>しています」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "店员说：“关门非常遗憾，但有这么多顾客来，我们真的非常感谢。”",
+   "en": "A store worker said, \"It is very sad that we are closing, but so many customers have come, and we are truly grateful.\"",
+   "t": [92.26, 105.38]
+  },
+  {
+   "ja": "<ruby>物産<rt>ぶっさん</rt></ruby><ruby>展<rt>てん</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>20<ruby>日<rt>にち</rt></ruby>までです。",
+   "zh": "物产展到10月20日为止。",
+   "en": "The products fair runs until October 20.",
+   "t": [106.08, 111.03]
+  }
+ ]
+}

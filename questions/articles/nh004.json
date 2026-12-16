@@ -1,0 +1,214 @@
+{
+ "id": "nh004",
+ "lv": "N3-N2",
+ "date": "2026-11-09",
+ "title": "1日で8兆円、円買い介入が過去最大に　39年ぶりの円安で",
+ "zh": "一天8万亿日元，买入日元干预创历史最高",
+ "en": "Japan spent a record 8 trillion yen in one day to prop up the yen",
+ "words": [
+  ["為替", "かわせ", "汇兑，外汇", "currency exchange"],
+  ["介入", "かいにゅう", "干预", "intervention"],
+  ["円安", "えんやす", "日元贬值", "weak yen"],
+  ["上回る", "うわまわる", "超过", "to exceed, to surpass"],
+  ["規模", "きぼ", "规模", "scale, size"],
+  ["協調", "きょうちょう", "协调，合作", "coordination, cooperation"],
+  ["影響", "えいきょう", "影响", "influence, effect"]
+ ],
+ "talk": 13,
+ "quiz": [
+  [
+   "7月30日の円買い介入は、いくらでしたか。",
+   "7兆9756億円で、1日としては過去最大です。"
+  ],
+  [
+   "7月の終わりごろ、円相場は1ドル何円台まで下がりましたか。",
+   "163円台の後半まで下がりました。39年8か月ぶりの円安です。"
+  ],
+  [
+   "7月31日には、どの国が一緒に円を買いましたか。",
+   "日本とアメリカです。協調して円を買うのは28年ぶりでした。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>財務<rt>ざいむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は<ruby>9日<rt>ここのか</rt></ruby>、<ruby>政府<rt>せいふ</rt></ruby>と<ruby>日本銀行<rt>にほんぎんこう</rt></ruby>が7<ruby>月<rt>がつ</rt></ruby>から9<ruby>月<rt>がつ</rt></ruby>に<ruby>行<rt>おこな</rt></ruby>った、<ruby>為替<rt>かわせ</rt></ruby><ruby>介入<rt>かいにゅう</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "财务省9日公布了政府和日本银行在7月至9月实施的汇率干预结果。",
+   "en": "On the 9th, the Ministry of Finance released the results of currency intervention carried out by the government and the Bank of Japan from July to September.",
+   "t": [15.84, 23.44]
+  },
+  {
+   "ja": "それによりますと、7<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>に、<ruby>円<rt>えん</rt></ruby>を<ruby>買<rt>か</rt></ruby>ってドルを<ruby>売<rt>う</rt></ruby>る<ruby>介入<rt>かいにゅう</rt></ruby>を、7<ruby>兆<rt>ちょう</rt></ruby>9756<ruby>億円<rt>おくえん</rt></ruby><ruby>行<rt>おこな</rt></ruby>いました。",
+   "zh": "据此，7月30日实施了7万9756亿日元的买入日元、卖出美元的干预。",
+   "en": "According to the results, on July 30 they carried out an intervention of 7.9756 trillion yen, buying yen and selling dollars.",
+   "t": [24.44, 33.64]
+  },
+  {
+   "ja": "<ruby>1日<rt>いちにち</rt></ruby>の<ruby>円買<rt>えんがい</rt></ruby>い<ruby>介入<rt>かいにゅう</rt></ruby>としては、これまでで<ruby>最<rt>もっと</rt></ruby>も<ruby>大<rt>おお</rt></ruby>きい<ruby>金額<rt>きんがく</rt></ruby>です。",
+   "zh": "作为一天之内的买入日元干预，这是迄今为止最大的金额。",
+   "en": "It is the largest amount ever for a single day of yen-buying intervention.",
+   "t": [34.64, 39.24]
+  },
+  {
+   "ja": "これまでの<ruby>最大<rt>さいだい</rt></ruby>だった、<ruby>今年<rt>ことし</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>の6<ruby>兆<rt>ちょう</rt></ruby>2787<ruby>億円<rt>おくえん</rt></ruby>を、<ruby>大<rt>おお</rt></ruby>きく<ruby>上回<rt>うわまわ</rt></ruby>りました。",
+   "zh": "大幅超过了此前最高纪录——今年4月30日的6万2787亿日元。",
+   "en": "It far exceeded the previous record of 6.2787 trillion yen, set on April 30 this year.",
+   "t": [40.44, 48.64]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろ、<ruby>円相場<rt>えんそうば</rt></ruby>は、1ドル163<ruby>円台<rt>えんだい</rt></ruby>の<ruby>後半<rt>こうはん</rt></ruby>まで<ruby>値下<rt>ねさ</rt></ruby>がりしました。",
+   "zh": "7月下旬，日元汇率跌至1美元兑163日元区间的后半段。",
+   "en": "Around the end of July, the yen fell to the upper 163 range against the dollar.",
+   "t": [49.84, 56.34]
+  },
+  {
+   "ja": "これは、39<ruby>年<rt>ねん</rt></ruby>8か<ruby>月<rt>げつ</rt></ruby>ぶりの<ruby>円安<rt>えんやす</rt></ruby>の<ruby>水準<rt>すいじゅん</rt></ruby>です。",
+   "zh": "这是时隔39年8个月的日元贬值水平。",
+   "en": "That was the weakest level for the yen in 39 years and 8 months.",
+   "t": [57.24, 61.44]
+  },
+  {
+   "ja": "<ruby>円安<rt>えんやす</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>進<rt>すす</rt></ruby>むと、<ruby>暮<rt>く</rt></ruby>らしや<ruby>経済<rt>けいざい</rt></ruby>への<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きくなります。",
+   "zh": "日元急速贬值的话，对生活和经济的影响就会变大。",
+   "en": "When the yen weakens quickly, the impact on daily life and the economy grows.",
+   "t": [62.44, 67.04]
+  },
+  {
+   "ja": "このため、<ruby>政府<rt>せいふ</rt></ruby>と<ruby>日銀<rt>にちぎん</rt></ruby>は、これまでにない<ruby>規模<rt>きぼ</rt></ruby>の<ruby>介入<rt>かいにゅう</rt></ruby>に<ruby>踏<rt>ふ</rt></ruby>み<ruby>切<rt>き</rt></ruby>りました。",
+   "zh": "因此，政府和日本银行实施了前所未有规模的干预。",
+   "en": "So the government and the Bank of Japan stepped in on an unprecedented scale.",
+   "t": [67.84, 72.74]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の31<ruby>日<rt>にち</rt></ruby>には、<ruby>日本<rt>にほん</rt></ruby>とアメリカが<ruby>協調<rt>きょうちょう</rt></ruby>して、<ruby>円<rt>えん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>介入<rt>かいにゅう</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>いました。",
+   "zh": "第二天31日，日本和美国协调一致，实施了买入日元的干预。",
+   "en": "The next day, the 31st, Japan and the United States carried out a coordinated yen-buying intervention.",
+   "t": [73.94, 80.14]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>とアメリカが<ruby>協調<rt>きょうちょう</rt></ruby>して<ruby>円<rt>えん</rt></ruby>を<ruby>買<rt>か</rt></ruby>うのは、28<ruby>年<rt>ねん</rt></ruby>ぶりのことでした。",
+   "zh": "日美协调买入日元，是时隔28年的事。",
+   "en": "It was the first time in 28 years that Japan and the US had jointly bought yen.",
+   "t": [81.04, 85.74]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>の<ruby>介入<rt>かいにゅう</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>は、5<ruby>兆<rt>ちょう</rt></ruby>5523<ruby>億円<rt>おくえん</rt></ruby>でした。",
+   "zh": "这一天的干预金额为5万5523亿日元。",
+   "en": "The amount of intervention that day was 5.5523 trillion yen.",
+   "t": [86.84, 91.44]
+  },
+  {
+   "ja": "<ruby>財務<rt>ざいむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>によりますと、7<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>から8<ruby>月<rt>がつ</rt></ruby>26<ruby>日<rt>にち</rt></ruby>までの<ruby>介入<rt>かいにゅう</rt></ruby>は、<ruby>合<rt>あ</rt></ruby>わせて15<ruby>兆<rt>ちょう</rt></ruby>3993<ruby>億円<rt>おくえん</rt></ruby>でした。",
+   "zh": "据财务省说，7月30日至8月26日的干预合计为15万3993亿日元。",
+   "en": "According to the Ministry of Finance, interventions from July 30 to August 26 totaled 15.3993 trillion yen.",
+   "t": [92.44, 101.84]
+  },
+  {
+   "ja": "この<ruby>期間<rt>きかん</rt></ruby>の<ruby>介入<rt>かいにゅう</rt></ruby>としても、<ruby>過去<rt>かこ</rt></ruby><ruby>最大<rt>さいだい</rt></ruby>の<ruby>金額<rt>きんがく</rt></ruby>になりました。",
+   "zh": "作为这一期间的干预，也创下了历史最高金额。",
+   "en": "That was also a record amount for an intervention period.",
+   "t": [102.84, 106.64]
+  },
+  {
+   "ja": "8<ruby>兆円<rt>ちょうえん</rt></ruby>と<ruby>聞<rt>き</rt></ruby>いても、<ruby>大<rt>おお</rt></ruby>きすぎて、ぴんと<ruby>来<rt>こ</rt></ruby>ないかもしれませんね。",
+   "zh": "听到8万亿日元，可能因为数字太大而没什么实感吧。",
+   "en": "Eight trillion yen may be too big a number to really picture.",
+   "t": [108.62, 112.92]
+  },
+  {
+   "ja": "<ruby>為替<rt>かわせ</rt></ruby><ruby>介入<rt>かいにゅう</rt></ruby>というのは、<ruby>国<rt>くに</rt></ruby>がお<ruby>金<rt>きん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>って、<ruby>円<rt>えん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かすことです。",
+   "zh": "所谓汇率干预，就是国家动用资金来影响日元的价格。",
+   "en": "Currency intervention means the country uses money to move the price of the yen.",
+   "t": [114.32, 119.62]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、<ruby>持<rt>も</rt></ruby>っているドルを<ruby>売<rt>う</rt></ruby>って、<ruby>円<rt>えん</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。<ruby>円<rt>えん</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えると、<ruby>円<rt>えん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "这次是卖掉持有的美元，买入日元。买日元的人多了，日元的价格就会上涨。",
+   "en": "This time, they sold dollars they held and bought yen. When more people buy yen, its price goes up.",
+   "t": [120.42, 128.02]
+  },
+  {
+   "ja": "では、どうして<ruby>円<rt>えん</rt></ruby>を<ruby>高<rt>たか</rt></ruby>くしたかったのでしょうか。",
+   "zh": "那么，为什么想让日元升值呢？",
+   "en": "So why did they want to make the yen stronger?",
+   "t": [128.92, 132.22]
+  },
+  {
+   "ja": "<ruby>円安<rt>えんやす</rt></ruby>になると、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>買<rt>か</rt></ruby>う<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がりやすくなります。",
+   "zh": "日元贬值的话，从国外买的东西就容易涨价。",
+   "en": "When the yen is weak, things bought from abroad tend to get more expensive.",
+   "t": [133.02, 137.22]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は、<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や、ガソリンのもとになる<ruby>石油<rt>せきゆ</rt></ruby>を、たくさん<ruby>外国<rt>がいこく</rt></ruby>から<ruby>買<rt>か</rt></ruby>っています。",
+   "zh": "日本从国外大量购买食品和作为汽油原料的石油。",
+   "en": "Japan buys a lot of food, and the oil that gasoline is made from, from other countries.",
+   "t": [138.02, 143.02]
+  },
+  {
+   "ja": "ですから、<ruby>円安<rt>えんやす</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>くと、スーパーの<ruby>値段<rt>ねだん</rt></ruby>や、ガソリン<ruby>代<rt>だい</rt></ruby>にも<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>やすいんです。",
+   "zh": "所以，日元持续贬值的话，超市的价格和油费也容易受到影响。",
+   "en": "So if the weak yen continues, it can easily affect supermarket prices and gas bills.",
+   "t": [143.82, 149.22]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりには、1ドル163<ruby>円台<rt>えんだい</rt></ruby>。39<ruby>年<rt>ねん</rt></ruby>8か<ruby>月<rt>げつ</rt></ruby>ぶりの<ruby>円安<rt>えんやす</rt></ruby>でした。",
+   "zh": "7月底是1美元兑163日元区间，是时隔39年8个月的日元贬值。",
+   "en": "At the end of July, it was 163 yen to the dollar: the weakest yen in 39 years and 8 months.",
+   "t": [150.02, 156.52]
+  },
+  {
+   "ja": "1ドル163<ruby>円<rt>えん</rt></ruby>というのは、1ドルの<ruby>物<rt>もの</rt></ruby>を<ruby>買<rt>か</rt></ruby>うのに、163<ruby>円<rt>えん</rt></ruby><ruby>払<rt>はら</rt></ruby>うということです。",
+   "zh": "1美元兑163日元，就是买1美元的东西要付163日元。",
+   "en": "163 yen to the dollar means paying 163 yen for something that costs one dollar.",
+   "t": [157.32, 164.02]
+  },
+  {
+   "ja": "<ruby>円<rt>えん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなるほど、<ruby>同<rt>おな</rt></ruby>じ<ruby>物<rt>もの</rt></ruby>に、たくさんの<ruby>円<rt>えん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>うことになります。",
+   "zh": "日元越便宜，买同样的东西就要付越多的日元。",
+   "en": "The weaker the yen, the more yen you pay for the same thing.",
+   "t": [164.82, 169.22]
+  },
+  {
+   "ja": "それで、まず<ruby>日本<rt>にほん</rt></ruby>が<ruby>1日<rt>いちにち</rt></ruby>で<ruby>約<rt>やく</rt></ruby>8<ruby>兆円<rt>ちょうえん</rt></ruby>。<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>には、アメリカも<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>円<rt>えん</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
+   "zh": "于是，先是日本一天动用约8万亿日元。第二天，美国也一起买入了日元。",
+   "en": "So first Japan spent about 8 trillion yen in one day. The next day, the US joined in buying yen.",
+   "t": [169.92, 176.52]
+  },
+  {
+   "ja": "<ruby>実<rt>じつ</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby>は4<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>にも、<ruby>大<rt>おお</rt></ruby>きな<ruby>介入<rt>かいにゅう</rt></ruby>がありました。それまでの<ruby>最大<rt>さいだい</rt></ruby>が、この<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "其实，今年4月30日也有过大规模干预。此前的最高纪录就是这一天。",
+   "en": "In fact, there was a big intervention on April 30 this year too. That was the previous record.",
+   "t": [177.22, 183.42]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりまでの<ruby>介入<rt>かいにゅう</rt></ruby>は、<ruby>合<rt>あ</rt></ruby>わせて15<ruby>兆円<rt>ちょうえん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えています。",
+   "zh": "到8月底为止的干预，合计超过了15万亿日元。",
+   "en": "Interventions through the end of August came to more than 15 trillion yen in total.",
+   "t": [184.12, 188.22]
+  },
+  {
+   "ja": "ただ、<ruby>介入<rt>かいにゅう</rt></ruby>をしても、<ruby>円安<rt>えんやす</rt></ruby>の<ruby>流<rt>なが</rt></ruby>れが<ruby>止<rt>と</rt></ruby>まるとは<ruby>限<rt>かぎ</rt></ruby>りません。",
+   "zh": "不过，即使进行了干预，日元贬值的趋势也不一定会停止。",
+   "en": "But intervention doesn't necessarily stop the weak-yen trend.",
+   "t": [188.92, 192.42]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>の<ruby>発表<rt>はっぴょう</rt></ruby>のときも、<ruby>円安<rt>えんやす</rt></ruby>の<ruby>流<rt>なが</rt></ruby>れは<ruby>変<rt>か</rt></ruby>わっていない、という<ruby>見方<rt>みかた</rt></ruby>がありました。",
+   "zh": "8月公布结果时，也有看法认为日元贬值的趋势没有改变。",
+   "en": "Even when the August figures were released, some said the weak-yen trend hadn't changed.",
+   "t": [193.02, 197.82]
+  },
+  {
+   "ja": "<ruby>円<rt>えん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>海外旅行<rt>かいがいりょこう</rt></ruby>にも<ruby>関係<rt>かんけい</rt></ruby>します。<ruby>円安<rt>えんやす</rt></ruby>だと、<ruby>外国<rt>がいこく</rt></ruby>での<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>やホテル<ruby>代<rt>だい</rt></ruby>も<ruby>高<rt>たか</rt></ruby>くなりますね。",
+   "zh": "日元的价格也和出国旅行有关。日元贬值的话，在国外购物和住酒店也会变贵。",
+   "en": "The yen's value matters for overseas travel, too. With a weak yen, shopping and hotels abroad cost more.",
+   "t": [198.72, 205.32]
+  },
+  {
+   "ja": "<ruby>反対<rt>はんたい</rt></ruby>に、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>く</rt></ruby>る<ruby>旅行者<rt>りょこうしゃ</rt></ruby>にとっては、<ruby>日本<rt>にほん</rt></ruby>での<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなります。",
+   "zh": "反过来，对于从国外来日本的游客来说，在日本购物就变便宜了。",
+   "en": "On the other hand, for travelers coming to Japan, shopping here becomes cheaper.",
+   "t": [206.02, 211.32]
+  }
+ ]
+}

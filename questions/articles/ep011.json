@@ -1,0 +1,97 @@
+{
+ "id": "ep011",
+ "lv": "N4-N3",
+ "date": "2026-06-02",
+ "title": "台風6号が日本に近づく 大雨と強い風に注意",
+ "zh": "6号台风逼近日本 需警惕暴雨强风",
+ "en": "Typhoon No. 6 nears Japan with heavy rain and strong winds",
+ "words": [
+  ["台風", "たいふう", "台风", "typhoon"],
+  ["近づく", "ちかづく", "靠近、接近", "to approach; to come near"],
+  ["名前", "なまえ", "名字、名称", "name"],
+  ["進む", "すすむ", "前进、移动", "to advance; to move forward"],
+  ["海", "うみ", "海", "sea; ocean"],
+  ["強い", "つよい", "强烈的、强的", "strong"],
+  ["雨", "あめ", "雨", "rain"],
+  ["線状降水帯", "せんじょうこうすいたい", "线状降水带", "linear rain band"],
+  ["続く", "つづく", "持续、继续", "to continue; to last"],
+  ["風", "かぜ", "风", "wind"],
+  ["危ない", "あぶない", "危险的", "dangerous"],
+  ["気をつける", "きをつける", "小心、注意", "to be careful; to take care"],
+  ["安全", "あんぜん", "安全", "safe; safety"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>6<ruby>号<rt>ごう</rt></ruby>が、<ruby>日本<rt>にほん</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づいています。",
+   "zh": "6号台风正在靠近日本。",
+   "en": "Typhoon No. 6 is approaching Japan.",
+   "t": [25.55, 30.57]
+  },
+  {
+   "ja": "この<ruby>台風<rt>たいふう</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は「チャンミー」です。",
+   "zh": "这个台风的名字是「チャンミー（Jangmi）」。",
+   "en": "This typhoon's name is \"Changmi.\"",
+   "t": [31.27, 35.8]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>台風<rt>たいふう</rt></ruby>は<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>南<rt>みなみ</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>にあります。",
+   "zh": "现在，台风位于九州南边的海上。",
+   "en": "Right now, the typhoon is in the sea south of Kyushu.",
+   "t": [36.5, 42.05]
+  },
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>は、<ruby>北東<rt>ほくとう</rt></ruby>へゆっくり<ruby>進<rt>すす</rt></ruby>んでいます。",
+   "zh": "台风正缓慢地向东北方向移动。",
+   "en": "The typhoon is moving slowly to the northeast.",
+   "t": [42.75, 47.88]
+  },
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>まで、<ruby>九州<rt>きゅうしゅう</rt></ruby>や<ruby>四国<rt>しこく</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づきます。",
+   "zh": "到今天晚上为止，它将逐渐接近九州和四国。",
+   "en": "By tonight, it will approach Kyushu and Shikoku.",
+   "t": [48.58, 54.2]
+  },
+  {
+   "ja": "<ruby>明日<rt>あした</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>がある<ruby>関東地方<rt>かんとうちほう</rt></ruby>にも<ruby>近<rt>ちか</rt></ruby>づくでしょう。",
+   "zh": "明天大概也会靠近东京所在的关东地区吧。",
+   "en": "Tomorrow, it will likely approach the Kanto region, where Tokyo is, too.",
+   "t": [54.9, 61.04]
+  },
+  {
+   "ja": "<ruby>西日本<rt>にしにほん</rt></ruby>の<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>では、<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っています。",
+   "zh": "在西日本的太平洋一侧，正下着大雨。",
+   "en": "Heavy rain is falling on the Pacific side of western Japan.",
+   "t": [61.74, 68.01]
+  },
+  {
+   "ja": "<ruby>九州<rt>きゅうしゅう</rt></ruby>では、「<ruby>線状<rt>せんじょう</rt></ruby><ruby>降水<rt>こうすい</rt></ruby><ruby>帯<rt>たい</rt></ruby>」ができるかもしれません。",
+   "zh": "在九州，也许会形成「线状降水带」。",
+   "en": "In Kyushu, a \"linear rainband\" may form.",
+   "t": [68.71, 74.83]
+  },
+  {
+   "ja": "<ruby>線状<rt>せんじょう</rt></ruby><ruby>降水<rt>こうすい</rt></ruby><ruby>帯<rt>たい</rt></ruby>は、<ruby>同<rt>おな</rt></ruby>じ<ruby>場所<rt>ばしょ</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>が<ruby>長<rt>なが</rt></ruby>く<ruby>続<rt>つづ</rt></ruby>くことです。",
+   "zh": "线状降水带是指强降雨在同一个地方长时间持续。",
+   "en": "A linear rainband is when heavy rain continues for a long time in the same place.",
+   "t": [75.53, 82.85]
+  },
+  {
+   "ja": "<ruby>風<rt>かぜ</rt></ruby>もとても<ruby>強<rt>つよ</rt></ruby>くなって、<ruby>危<rt>あぶ</rt></ruby>ないです。",
+   "zh": "风也变得非常强，很危险。",
+   "en": "The wind will also become very strong, and it is dangerous.",
+   "t": [83.55, 88.04]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、「<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "气象厅说「请务必多加小心」。",
+   "en": "The Japan Meteorological Agency says, \"Please be very careful.\"",
+   "t": [88.74, 95.41]
+  },
+  {
+   "ja": "<ruby>川<rt>かわ</rt></ruby>や<ruby>山<rt>やま</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>は、<ruby>早<rt>はや</rt></ruby>めに<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>場所<rt>ばしょ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きましょう。",
+   "zh": "住在河边或山边的人，请尽早前往安全的地方。",
+   "en": "People near rivers and mountains should go to a safe place early.",
+   "t": [96.11, 102.83]
+  }
+ ]
+}

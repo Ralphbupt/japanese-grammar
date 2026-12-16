@@ -1,0 +1,104 @@
+{
+ "id": "ep250",
+ "lv": "N4-N3",
+ "date": "2026-10-28",
+ "title": "福田康夫元首相が死去、90歳",
+ "zh": "日本前首相福田康夫去世 享年90岁",
+ "en": "Former prime minister Yasuo Fukuda dies at 90",
+ "words": [
+  ["総理大臣", "そうりだいじん", "总理大臣，首相", "prime minister"],
+  ["亡くなる", "なくなる", "去世", "to pass away"],
+  ["90歳", "きゅうじゅっさい", "90岁", "90 years old"],
+  ["心不全", "しんふぜん", "心力衰竭", "heart failure"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"],
+  ["生まれる", "うまれる", "出生", "to be born"],
+  ["石油", "せきゆ", "石油", "oil, petroleum"],
+  ["選挙", "せんきょ", "选举", "election"],
+  ["支える", "ささえる", "支持，辅佐", "to support"],
+  ["急に", "きゅうに", "突然", "suddenly"],
+  ["親子", "おやこ", "父子，亲子", "parent and child"],
+  ["議長", "ぎちょう", "主席，议长", "chair, chairperson"],
+  ["運営", "うんえい", "运营，管理", "management, running"],
+  ["関係", "かんけい", "关系", "relationship, relations"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>元<rt>もと</rt></ruby><ruby>総理大臣<rt>そうりだいじん</rt></ruby>の<ruby>福田<rt>ふくだ</rt></ruby><ruby>康夫<rt>やすお</rt></ruby>さんが<ruby>亡<rt>な</rt></ruby>くなりました。",
+   "zh": "前首相福田康夫去世了。",
+   "en": "Former Prime Minister Yasuo Fukuda has died.",
+   "t": [16.82, 22.55]
+  },
+  {
+   "ja": "90<ruby>歳<rt>さい</rt></ruby>でした。",
+   "zh": "享年90岁。",
+   "en": "He was 90 years old.",
+   "t": [23.25, 26.16]
+  },
+  {
+   "ja": "<ruby>福田<rt>ふくだ</rt></ruby>さんは、10<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>に、<ruby>心不全<rt>しんふぜん</rt></ruby>のため<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>病院<rt>びょういん</rt></ruby>で<ruby>亡<rt>な</rt></ruby>くなりました。",
+   "zh": "福田先生于10月22日因心力衰竭在东京的医院去世。",
+   "en": "Fukuda died of heart failure on October 22 at a hospital in Tokyo.",
+   "t": [26.86, 36.36]
+  },
+  {
+   "ja": "お<ruby>葬式<rt>そうしき</rt></ruby>は<ruby>家族<rt>かぞく</rt></ruby>だけで<ruby>行<rt>おこな</rt></ruby>い、<ruby>後<rt>あと</rt></ruby>で「お<ruby>別<rt>わか</rt></ruby>れの<ruby>会<rt>かい</rt></ruby>」を<ruby>開<rt>ひら</rt></ruby>く<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "葬礼只有家人参加，之后计划举行“告别会”。",
+   "en": "The funeral was held only with family, and a \"farewell gathering\" is planned for later.",
+   "t": [37.06, 45.8]
+  },
+  {
+   "ja": "<ruby>福田<rt>ふくだ</rt></ruby>さんは、1936<ruby>年<rt>ねん</rt></ruby>に<ruby>東京<rt>とうきょう</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれました。",
+   "zh": "福田先生1936年出生于东京。",
+   "en": "Fukuda was born in Tokyo in 1936.",
+   "t": [46.5, 53.77]
+  },
+  {
+   "ja": "<ruby>大学<rt>だいがく</rt></ruby>を<ruby>出<rt>で</rt></ruby>たあと、<ruby>石油<rt>せきゆ</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>で17<ruby>年<rt>ねん</rt></ruby>ほど<ruby>働<rt>はたら</rt></ruby>きました。",
+   "zh": "大学毕业后，他在一家石油公司工作了大约17年。",
+   "en": "After graduating from university, he worked at an oil company for about 17 years.",
+   "t": [54.47, 61.84]
+  },
+  {
+   "ja": "1990<ruby>年<rt>ねん</rt></ruby>に、<ruby>群馬県<rt>ぐんまけん</rt></ruby>で<ruby>選挙<rt>せんきょ</rt></ruby>に<ruby>出<rt>で</rt></ruby>て、<ruby>衆議院議員<rt>しゅうぎいんぎいん</rt></ruby>になりました。",
+   "zh": "1990年，他在群马县参加选举，成为众议院议员。",
+   "en": "In 1990, he ran in an election in Gunma Prefecture and became a member of the House of Representatives.",
+   "t": [62.54, 71.51]
+  },
+  {
+   "ja": "その<ruby>後<rt>ご</rt></ruby>、<ruby>官房<rt>かんぼう</rt></ruby><ruby>長官<rt>ちょうかん</rt></ruby>として、<ruby>2人<rt>ふたり</rt></ruby>の<ruby>総理大臣<rt>そうりだいじん</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>えました。",
+   "zh": "之后，他作为内阁官房长官辅佐了两位首相。",
+   "en": "After that, as Chief Cabinet Secretary, he supported two prime ministers.",
+   "t": [72.21, 80.08]
+  },
+  {
+   "ja": "2007<ruby>年<rt>ねん</rt></ruby>、<ruby>安倍<rt>あべ</rt></ruby><ruby>晋三<rt>しんぞう</rt></ruby>さんが<ruby>急<rt>きゅう</rt></ruby>にやめたあと、<ruby>福田<rt>ふくだ</rt></ruby>さんが<ruby>総理大臣<rt>そうりだいじん</rt></ruby>になりました。",
+   "zh": "2007年，安倍晋三突然辞职后，福田成为首相。",
+   "en": "In 2007, after Shinzo Abe suddenly resigned, Fukuda became prime minister.",
+   "t": [80.78, 90.07]
+  },
+  {
+   "ja": "お<ruby>父<rt>とう</rt></ruby>さんの<ruby>福田<rt>ふくだ</rt></ruby><ruby>赳夫<rt>たけお</rt></ruby>さんも<ruby>総理大臣<rt>そうりだいじん</rt></ruby>で、<ruby>親子<rt>おやこ</rt></ruby>で<ruby>総理大臣<rt>そうりだいじん</rt></ruby>になったのは<ruby>初<rt>はじ</rt></ruby>めてでした。",
+   "zh": "他的父亲福田赳夫也是首相，父子两代都当上首相，这是第一次。",
+   "en": "His father, Takeo Fukuda, was also prime minister, and it was the first time a father and son had both become prime minister.",
+   "t": [90.77, 100.54]
+  },
+  {
+   "ja": "2008<ruby>年<rt>ねん</rt></ruby>には、<ruby>北海道<rt>ほっかいどう</rt></ruby>の<ruby>洞爺湖<rt>とうやこ</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれたサミットで、<ruby>議長<rt>ぎちょう</rt></ruby>を<ruby>務<rt>つと</rt></ruby>めました。",
+   "zh": "2008年，他在北海道洞爷湖举行的峰会上担任主席。",
+   "en": "In 2008, he chaired the summit held at Lake Toya in Hokkaido.",
+   "t": [101.24, 110.46]
+  },
+  {
+   "ja": "しかし、<ruby>国会<rt>こっかい</rt></ruby>の<ruby>運営<rt>うんえい</rt></ruby>が<ruby>難<rt>むずか</rt></ruby>しく、<ruby>約<rt>やく</rt></ruby>1<ruby>年<rt>ねん</rt></ruby>で<ruby>総理大臣<rt>そうりだいじん</rt></ruby>をやめました。",
+   "zh": "但是国会运营困难，他大约一年后辞去了首相职务。",
+   "en": "However, running the Diet was difficult, and he resigned as prime minister after about one year.",
+   "t": [111.16, 120.06]
+  },
+  {
+   "ja": "<ruby>政治家<rt>せいじか</rt></ruby>をやめたあとも、<ruby>日本<rt>にほん</rt></ruby>と<ruby>中国<rt>ちゅうごく</rt></ruby>の<ruby>関係<rt>かんけい</rt></ruby>を<ruby>良<rt>よ</rt></ruby>くするために、<ruby>活動<rt>かつどう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けました。",
+   "zh": "离开政界后，他仍为改善日中关系而继续活动。",
+   "en": "Even after leaving politics, he continued working to improve relations between Japan and China.",
+   "t": [120.76, 130.58]
+  }
+ ]
+}

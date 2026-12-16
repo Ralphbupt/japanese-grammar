@@ -1,0 +1,100 @@
+{
+ "id": "ep210",
+ "lv": "N4-N3",
+ "date": "2026-10-08",
+ "title": "ビール大手4社に強制調査、価格カルテルの疑い",
+ "zh": "日本四大啤酒商涉嫌价格卡特尔遭强制调查",
+ "en": "Japan's 4 biggest beer makers raided over suspected price cartel",
+ "words": [
+  ["強制調査", "きょうせいちょうさ", "强制调查", "compulsory investigation, raid"],
+  ["大手", "おおて", "大型企业，大公司", "major company"],
+  ["出荷", "しゅっか", "出货，发货", "shipment, shipping"],
+  ["疑い", "うたがい", "嫌疑，怀疑", "suspicion"],
+  ["禁止", "きんし", "禁止", "prohibition, ban"],
+  ["値上げ", "ねあげ", "涨价", "price increase"],
+  ["時期", "じき", "时期，时间", "timing, period"],
+  ["業界", "ぎょうかい", "行业，业界", "industry"],
+  ["そろって", "そろって", "一齐，一起", "all together, in unison"],
+  ["占める", "しめる", "占（比例）", "to account for, to make up"],
+  ["市場", "しじょう", "市场", "market"],
+  ["超える", "こえる", "超过", "to exceed, to go over"],
+  ["刑事告発", "けいじこくはつ", "刑事告发", "criminal complaint"],
+  ["視野に入れる", "しやにいれる", "纳入考虑范围", "to take into consideration"],
+  ["影響", "えいきょう", "影响", "influence, effect"],
+  ["注目", "ちゅうもく", "关注，注目", "attention, notice"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>公正取引<rt>こうせいとりひき</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>は<ruby>7日<rt>なのか</rt></ruby>、<ruby>大手<rt>おおて</rt></ruby>のビールメーカーに<ruby>強制<rt>きょうせい</rt></ruby><ruby>調査<rt>ちょうさ</rt></ruby>に<ruby>入<rt>い</rt></ruby>りました。",
+   "zh": "7日，公正交易委员会对大型啤酒厂商展开了强制调查。",
+   "en": "On the 7th, the Japan Fair Trade Commission carried out compulsory investigations of major beer makers.",
+   "t": [18.52, 27.42]
+  },
+  {
+   "ja": "<ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>受<rt>う</rt></ruby>けたのは、アサヒビール、キリンビール、サントリー、サッポロビールの4<ruby>社<rt>しゃ</rt></ruby>です。",
+   "zh": "接受调查的是朝日啤酒、麒麟啤酒、三得利和札幌啤酒四家公司。",
+   "en": "The four companies investigated are Asahi Breweries, Kirin Brewery, Suntory and Sapporo Breweries.",
+   "t": [28.12, 38.13]
+  },
+  {
+   "ja": "4<ruby>社<rt>しゃ</rt></ruby>は、ビールや<ruby>発泡<rt>はっぽう</rt></ruby><ruby>酒<rt>さけ</rt></ruby>の<ruby>出荷<rt>しゅっか</rt></ruby><ruby>価格<rt>かかく</rt></ruby>を、<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>って<ruby>決<rt>き</rt></ruby>めていた<ruby>疑<rt>うたが</rt></ruby>いがあります。",
+   "zh": "这四家公司涉嫌共同商定啤酒和发泡酒的出货价格。",
+   "en": "The four companies are suspected of having discussed and set the shipping prices of beer and happoshu together.",
+   "t": [38.83, 48.17]
+  },
+  {
+   "ja": "このような<ruby>約束<rt>やくそく</rt></ruby>は「カルテル」と<ruby>呼<rt>よ</rt></ruby>ばれ、<ruby>独占禁止法<rt>どくせんきんしほう</rt></ruby>で<ruby>禁止<rt>きんし</rt></ruby>されています。",
+   "zh": "这种约定被称为“卡特尔”，受《反垄断法》禁止。",
+   "en": "This kind of agreement is called a \"cartel\" and is prohibited under the Antimonopoly Act.",
+   "t": [48.87, 57.87]
+  },
+  {
+   "ja": "4<ruby>社<rt>しゃ</rt></ruby>は、<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>幅<rt>はば</rt></ruby>や<ruby>時期<rt>じき</rt></ruby>について、<ruby>相談<rt>そうだん</rt></ruby>していたとみられています。",
+   "zh": "据推测，四家公司曾商量过涨价的幅度和时间。",
+   "en": "The four companies are believed to have consulted about the size and timing of price increases.",
+   "t": [58.57, 66.87]
+  },
+  {
+   "ja": "<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>いは、4<ruby>社<rt>しゃ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っている<ruby>業界<rt>ぎょうかい</rt></ruby>の<ruby>団体<rt>だんたい</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われていたということです。",
+   "zh": "据说，商谈是在四家公司所属的行业团体的会议上进行的。",
+   "en": "The discussions reportedly took place at meetings of an industry group the four companies belong to.",
+   "t": [67.57, 76.81]
+  },
+  {
+   "ja": "4<ruby>社<rt>しゃ</rt></ruby>は、ここ<ruby>数年<rt>すうねん</rt></ruby>、<ruby>同<rt>おな</rt></ruby>じ<ruby>日<rt>ひ</rt></ruby>にそろって<ruby>値上<rt>ねあ</rt></ruby>げをしてきました。",
+   "zh": "近几年，四家公司一直在同一天一起涨价。",
+   "en": "In recent years, the four companies have raised prices together on the same day.",
+   "t": [77.51, 84.83]
+  },
+  {
+   "ja": "たとえば、2022<ruby>年<rt>ねん</rt></ruby>10<ruby>月<rt>がつ</rt></ruby>には、14<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>値上<rt>ねあ</rt></ruby>げをしました。",
+   "zh": "例如，2022年10月，它们时隔14年涨了价。",
+   "en": "For example, in October 2022, they raised prices for the first time in 14 years.",
+   "t": [85.53, 94]
+  },
+  {
+   "ja": "4<ruby>社<rt>しゃ</rt></ruby>のビールは、<ruby>国内<rt>こくない</rt></ruby>の<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げの9<ruby>割<rt>わり</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>を<ruby>占<rt>し</rt></ruby>めています。",
+   "zh": "四家公司的啤酒占国内销售额的九成以上。",
+   "en": "The four companies' beers account for more than 90% of domestic sales.",
+   "t": [94.7, 102.1]
+  },
+  {
+   "ja": "ビールの<ruby>市場<rt>しじょう</rt></ruby>は、1<ruby>年<rt>ねん</rt></ruby>に1<ruby>兆円<rt>ちょうえん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>える<ruby>大<rt>おお</rt></ruby>きさです。",
+   "zh": "啤酒市场一年的规模超过1万亿日元。",
+   "en": "The beer market is worth more than 1 trillion yen a year.",
+   "t": [102.8, 109.59]
+  },
+  {
+   "ja": "<ruby>公正取引<rt>こうせいとりひき</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>は、<ruby>刑事<rt>けいじ</rt></ruby><ruby>告発<rt>こくはつ</rt></ruby>も<ruby>視野<rt>しや</rt></ruby>に<ruby>入<rt>い</rt></ruby>れて<ruby>調<rt>しら</rt></ruby>べています。",
+   "zh": "公正交易委员会正在调查，也考虑提出刑事告发。",
+   "en": "The Japan Fair Trade Commission is investigating with a possible criminal complaint in view.",
+   "t": [110.29, 118.45]
+  },
+  {
+   "ja": "ビールの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなれば、わたしたちの<ruby>生活<rt>せいかつ</rt></ruby>にも<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>るため、<ruby>調査<rt>ちょうさ</rt></ruby>の<ruby>行方<rt>ゆくえ</rt></ruby>が<ruby>注目<rt>ちゅうもく</rt></ruby>されています。",
+   "zh": "如果啤酒变贵，也会影响我们的生活，因此调查的走向备受关注。",
+   "en": "If beer prices rise, it will affect our daily lives, so the outcome of the investigation is drawing attention.",
+   "t": [119.15, 130.36]
+  }
+ ]
+}

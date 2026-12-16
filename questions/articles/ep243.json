@@ -1,0 +1,90 @@
+{
+ "id": "ep243",
+ "lv": "N5-N4",
+ "date": "2026-10-25",
+ "title": "フィギュアGPフランス大会、中井亜美が逆転優勝",
+ "zh": "花滑大奖赛法国站中井亚美逆转夺冠",
+ "en": "Ami Nakai comes from behind to win Grand Prix de France",
+ "words": [
+  ["大会", "たいかい", "比赛，大赛", "competition, tournament"],
+  ["女子", "じょし", "女子", "women's, girls'"],
+  ["優勝", "ゆうしょう", "夺冠，冠军", "championship, winning first place"],
+  ["選手", "せんしゅ", "选手", "athlete, player"],
+  ["18歳", "じゅうはっさい", "18岁", "eighteen years old"],
+  ["銅", "どう", "铜", "bronze"],
+  ["1日目", "いちにちめ", "第一天", "the first day"],
+  ["3位", "さんい", "第三名", "third place"],
+  ["難しい", "むずかしい", "难", "difficult"],
+  ["成功", "せいこう", "成功", "success"],
+  ["合計", "ごうけい", "合计，总分", "total"],
+  ["点", "てん", "分", "points, score"],
+  ["逆転", "ぎゃくてん", "逆转", "reversal, come-from-behind win"],
+  ["去年", "きょねん", "去年", "last year"],
+  ["続ける", "つづける", "继续", "to continue"],
+  ["演技", "えんぎ", "表演", "performance, routine"],
+  ["終わる", "おわる", "结束", "to end, to finish"],
+  ["笑顔", "えがお", "笑容", "smiling face"]
+ ],
+ "s": [
+  {
+   "ja": "フィギュアスケートのグランプリシリーズの1<ruby>回目<rt>かいめ</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>が、フランスでありました。",
+   "zh": "花样滑冰大奖赛系列赛的第一站比赛在法国举行。",
+   "en": "The first event of the figure skating Grand Prix Series was held in France.",
+   "t": [17.15, 25.24]
+  },
+  {
+   "ja": "<ruby>女子<rt>じょし</rt></ruby>では、<ruby>日本<rt>にほん</rt></ruby>の<ruby>中井<rt>なかい</rt></ruby><ruby>亜美<rt>あみ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>優勝<rt>ゆうしょう</rt></ruby>しました。",
+   "zh": "女子项目中，日本的中井亚美选手夺冠。",
+   "en": "In the women's event, Japan's Ami Nakai won.",
+   "t": [25.94, 32.25]
+  },
+  {
+   "ja": "<ruby>中井<rt>なかい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は18<ruby>歳<rt>さい</rt></ruby>で、ことし2<ruby>月<rt>がつ</rt></ruby>のオリンピックで<ruby>銅<rt>どう</rt></ruby>メダルをとりました。",
+   "zh": "中井选手18岁，今年2月在奥运会上获得了铜牌。",
+   "en": "Nakai is 18 years old and won a bronze medal at the Olympics in February this year.",
+   "t": [32.95, 41.35]
+  },
+  {
+   "ja": "1<ruby>日目<rt>にちめ</rt></ruby>のショートプログラムで、<ruby>中井<rt>なかい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は3<ruby>位<rt>い</rt></ruby>でした。",
+   "zh": "第一天的短节目中，中井选手排名第三。",
+   "en": "In the short program on the first day, Nakai was in third place.",
+   "t": [42.05, 48.82]
+  },
+  {
+   "ja": "2<ruby>日目<rt>にちめ</rt></ruby>のフリーで、<ruby>中井<rt>なかい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しいジャンプ「トリプルアクセル」を<ruby>成功<rt>せいこう</rt></ruby>させました。",
+   "zh": "第二天的自由滑中，中井选手成功完成了高难度跳跃“阿克塞尔三周跳”。",
+   "en": "In the free skate on the second day, Nakai landed a difficult jump, the \"triple axel.\"",
+   "t": [49.52, 59.17]
+  },
+  {
+   "ja": "フリーは1<ruby>位<rt>い</rt></ruby>で、<ruby>合計<rt>ごうけい</rt></ruby>は219.74<ruby>点<rt>てん</rt></ruby>でした。",
+   "zh": "自由滑排名第一，总分219.74分。",
+   "en": "She was first in the free skate, with a total of 219.74 points.",
+   "t": [59.87, 67.19]
+  },
+  {
+   "ja": "3<ruby>位<rt>い</rt></ruby>から1<ruby>位<rt>い</rt></ruby>になって、<ruby>逆転<rt>ぎゃくてん</rt></ruby>で<ruby>優勝<rt>ゆうしょう</rt></ruby>しました。",
+   "zh": "她从第三名升到第一名，逆转夺冠。",
+   "en": "She went from third to first, winning from behind.",
+   "t": [67.89, 74.15]
+  },
+  {
+   "ja": "<ruby>中井<rt>なかい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>のフランスの<ruby>大会<rt>たいかい</rt></ruby>でも<ruby>優勝<rt>ゆうしょう</rt></ruby>していて、2<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けての<ruby>優勝<rt>ゆうしょう</rt></ruby>です。",
+   "zh": "中井选手去年也在法国站夺冠，这是连续两年夺冠。",
+   "en": "Nakai also won the event in France last year, making it two wins in a row.",
+   "t": [74.85, 84.72]
+  },
+  {
+   "ja": "<ruby>演技<rt>えんぎ</rt></ruby>が<ruby>終<rt>お</rt></ruby>わると、<ruby>中井<rt>なかい</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>笑顔<rt>えがお</rt></ruby>でガッツポーズをしました。",
+   "zh": "表演结束后，中井选手面带笑容做出了胜利的握拳动作。",
+   "en": "When her performance ended, Nakai smiled and pumped her fist.",
+   "t": [85.42, 92.57]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>青木<rt>あおき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は、4<ruby>位<rt>い</rt></ruby>でした。",
+   "zh": "日本的青木选手获得第四名。",
+   "en": "Japan's Aoki finished fourth.",
+   "t": [93.27, 98.19]
+  }
+ ]
+}

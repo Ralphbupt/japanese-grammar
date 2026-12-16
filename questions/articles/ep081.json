@@ -1,0 +1,79 @@
+{
+ "id": "ep081",
+ "lv": "N5-N4",
+ "date": "2026-07-22",
+ "title": "夏の祝日「海の日」、全国の海がにぎわう",
+ "zh": "夏日节日“海之日” 日本各地海滩人气旺",
+ "en": "Beaches across Japan bustle on Marine Day",
+ "words": [
+  ["祝日", "しゅくじつ", "法定节假日", "national holiday"],
+  ["感謝", "かんしゃ", "感谢", "gratitude; thanks"],
+  ["恵み", "めぐみ", "恩惠；恩赐", "blessing; bounty"],
+  ["島国", "しまぐに", "岛国", "island country"],
+  ["連休", "れんきゅう", "连休；连续假日", "consecutive holidays; long weekend"],
+  ["港", "みなと", "港口", "port; harbor"],
+  ["海水浴場", "かいすいよくじょう", "海水浴场", "swimming beach"],
+  ["家族連れ", "かぞくづれ", "拖家带口；全家出游的人", "families (with children)"],
+  ["猛暑日", "もうしょび", "酷暑日（35度以上）", "extremely hot day (35°C or more)"],
+  ["岸", "きし", "岸边", "shore"],
+  ["沖", "おき", "海面上；离岸的海域", "offshore; open sea"],
+  ["流れ", "ながれ", "水流", "flow; current"],
+  ["安全", "あんぜん", "安全", "safety"]
+ ],
+ "s": [
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>20<ruby>日<rt>にち</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>祝日<rt>しゅくじつ</rt></ruby>「<ruby>海<rt>うみ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>」でした。<ruby>海<rt>うみ</rt></ruby>の<ruby>恵<rt>めぐ</rt></ruby>みに<ruby>感謝<rt>かんしゃ</rt></ruby>する<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "7月20日是日本的法定节假日「海之日」。这是感谢大海恩惠的日子。",
+   "en": "July 20th was \"Marine Day,\" a Japanese national holiday. It is a day to give thanks for the blessings of the sea.",
+   "t": [19.17, 29.7]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は、まわりを<ruby>海<rt>うみ</rt></ruby>に<ruby>囲<rt>かこ</rt></ruby>まれた<ruby>島<rt>しま</rt></ruby><ruby>国<rt>くに</rt></ruby>です。<ruby>小<rt>ちい</rt></ruby>さい<ruby>島<rt>しま</rt></ruby>も<ruby>入<rt>い</rt></ruby>れると、<ruby>島<rt>しま</rt></ruby>の<ruby>数<rt>かず</rt></ruby>は<ruby>約<rt>やく</rt></ruby>1<ruby>万<rt>まん</rt></ruby>4000です。",
+   "zh": "日本是四面环海的岛国。算上小岛的话，岛屿数量约有1万4000个。",
+   "en": "Japan is an island nation surrounded by the sea. Including small islands, there are about 14,000 islands.",
+   "t": [30.4, 43.51]
+  },
+  {
+   "ja": "<ruby>海<rt>うみ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、<ruby>毎年<rt>まいとし</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>の<ruby>第<rt>だい</rt></ruby>3<ruby>月曜日<rt>げつようび</rt></ruby>です。<ruby>今年<rt>ことし</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>からの3<ruby>連休<rt>れんきゅう</rt></ruby>になりました。",
+   "zh": "海之日是每年7月的第三个星期一。今年从星期六开始形成了三连休。",
+   "en": "Marine Day is the third Monday of July every year. This year it made a three-day weekend starting on Saturday.",
+   "t": [44.21, 55.63]
+  },
+  {
+   "ja": "この<ruby>祝日<rt>しゅくじつ</rt></ruby>は、1876<ruby>年<rt>ねん</rt></ruby>に<ruby>明治天皇<rt>めいじてんのう</rt></ruby>が<ruby>船<rt>ふね</rt></ruby>の<ruby>旅<rt>たび</rt></ruby>から<ruby>横浜<rt>よこはま</rt></ruby>の<ruby>港<rt>みなと</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ってきた<ruby>日<rt>ひ</rt></ruby>がもとになっています。",
+   "zh": "这个节日源于1876年明治天皇乘船旅行后回到横滨港的那一天。",
+   "en": "This holiday is based on the day in 1876 when Emperor Meiji returned to the port of Yokohama from a voyage by ship.",
+   "t": [56.33, 69.53]
+  },
+  {
+   "ja": "<ruby>海<rt>うみ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、1996<ruby>年<rt>ねん</rt></ruby>に<ruby>祝日<rt>しゅくじつ</rt></ruby>になり、2003<ruby>年<rt>ねん</rt></ruby>から<ruby>今<rt>いま</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>になりました。",
+   "zh": "海之日在1996年成为法定节假日，从2003年起变成现在的形式。",
+   "en": "Marine Day became a holiday in 1996 and took its current form in 2003.",
+   "t": [70.23, 80.91]
+  },
+  {
+   "ja": "<ruby>連休<rt>れんきゅう</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>海水浴場<rt>かいすいよくじょう</rt></ruby>は、<ruby>家族連<rt>かぞくづ</rt></ruby>れなど、たくさんの<ruby>人<rt>ひと</rt></ruby>でにぎわいました。",
+   "zh": "连休期间，全国的海水浴场因全家出游的人等众多游客而热闹非凡。",
+   "en": "During the long weekend, beaches across the country were crowded with many people, including families.",
+   "t": [81.61, 92.05]
+  },
+  {
+   "ja": "しかし、<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>はとても<ruby>暑<rt>あつ</rt></ruby>く、<ruby>海<rt>うみ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>も<ruby>各地<rt>かくち</rt></ruby>で35<ruby>度<rt>ど</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>の「<ruby>猛暑<rt>もうしょ</rt></ruby><ruby>日<rt>び</rt></ruby>」になりました。",
+   "zh": "但是，今年夏天非常炎热，海之日当天各地也出现了35度以上的「酷暑日」。",
+   "en": "However, this summer is very hot, and on Marine Day too, many places had \"extremely hot days\" of 35 degrees or more.",
+   "t": [92.75, 104.22]
+  },
+  {
+   "ja": "<ruby>海<rt>うみ</rt></ruby>では、<ruby>岸<rt>きし</rt></ruby>から<ruby>沖<rt>おき</rt></ruby>へ<ruby>向<rt>む</rt></ruby>かう「<ruby>離岸<rt>りがん</rt></ruby><ruby>流<rt>りゅう</rt></ruby>」という<ruby>速<rt>はや</rt></ruby>い<ruby>流<rt>なが</rt></ruby>れにも<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。<ruby>流<rt>なが</rt></ruby>れに<ruby>入<rt>はい</rt></ruby>ったら、<ruby>岸<rt>きし</rt></ruby>と<ruby>平行<rt>へいこう</rt></ruby>に<ruby>泳<rt>およ</rt></ruby>いでください。",
+   "zh": "在海里，还要注意从岸边流向外海的、叫做「离岸流」的快速水流。如果被卷入水流，请与海岸平行游泳。",
+   "en": "At the beach, you also need to watch out for fast currents called \"rip currents,\" which flow from the shore out to sea. If you get caught in one, swim parallel to the shore.",
+   "t": [104.92, 120.26]
+  },
+  {
+   "ja": "<ruby>夏休<rt>なつやす</rt></ruby>みが<ruby>始<rt>はじ</rt></ruby>まり、<ruby>海<rt>うみ</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>ぶ<ruby>人<rt>ひと</rt></ruby>はもっと<ruby>増<rt>ふ</rt></ruby>えます。<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけて、<ruby>日本<rt>にほん</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しんでください。",
+   "zh": "暑假开始了，去海边玩的人会更多。请注意安全，享受日本夏天的大海。",
+   "en": "Summer vacation has started, and even more people will play at the sea. Please be careful about safety and enjoy Japan's summer seas.",
+   "t": [120.96, 134.4]
+  }
+ ]
+}

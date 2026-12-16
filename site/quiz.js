@@ -849,25 +849,25 @@
       vocabulary: t('今日词汇练习', 'Today’s vocabulary'),
       grammar: t('今日语法练习', 'Today’s grammar'),
     };
-    // Today: the set button, then one line with what matters — due reviews (tap to
-    // start them), today's count and streak — and the set size as a small control.
-    var td = S.days[today()] || 0, sk = streak(), bits = [];
-    if (d) bits.push('<button class="q-link q-due" data-act="review">' + t(d + ' 道错题到期', d + ' due for review') + '</button>');
-    if (td || sk) bits.push(t('今天 ' + td + ' 题', 'Today ' + td) + ' · ' + t('连续 ' + sk + ' 天', 'streak ' + sk + (sk === 1 ? ' day' : ' days')));
+    var td = S.days[today()] || 0, sk = streak();
     // One main action (2026-11-23 tidy-up): an unfinished set → "continue" is the
     // button and a new set is a quiet link; else today's set. Set size and
     // "mix in reviews" live behind a small ⚙ instead of on the page.
-    var dailyLabel = (only ? ONLY[only] : t('今日练习', 'Today’s practice')) + ' · ' + size + t(' 题', ' questions');
     var settings = '<details class="q-set"><summary aria-label="' + t('设置', 'Settings') + '">⚙ ' + t('设置', 'Settings') + '</summary><div class="q-set-box">' +
       '<label class="q-size" title="' + t('今日练习和按题型练都按这个数', 'For daily sets and practice by type') + '">' + t('每组', 'Set') + ' <select data-act="size" aria-label="' + t('每组题数', 'Questions per set') + '">' + [5, 10, 20, 50].map(function (n) { return '<option' + (n === size ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select>' + t(' 题', '') + '</label>' +
       '<label class="q-size q-revmix" title="' + t('勾上：到期的错题会混进今日练习；不勾：今日练习只出新题，错题在复习里做', 'On: due review questions are mixed into today’s set. Off: only new questions; do reviews from the review line below') + '"><input type="checkbox" data-act="revmix"' + (mixReview() ? ' checked' : '') + '> ' + t('今日练习混入错题', 'Mix reviews into today’s set') + '</label></div></details>';
-    // Exam week (2026-12-01, until the 12-06 JLPT): a countdown and the three things
-    // worth doing in the last days — the review list, a timed mock test, listening.
-    h += '<div class="q-today">' + (resumable
-      ? '<button class="q-btn q-btn-primary q-btn-big" data-act="resume">' + t('继续上一组 · 还剩 ', 'Continue your set · ') + (S.session.ids.length - S.session.i) + t(' 题', ' left') + '</button>' +
-        '<div class="q-today-line"><span class="q-today-info">' + t('或者 ', 'or ') + '<button class="q-link" data-act="daily">' + t('开始新的', 'start a new one') + '（' + dailyLabel + '）</button> · <button class="q-link" data-act="drop">' + t('放弃上一组', 'discard it') + '</button></span>' + settings + '</div>'
-      : '<button class="q-btn q-btn-primary q-btn-big" data-act="daily">' + dailyLabel + '</button>' +
-        '<div class="q-today-line"><span class="q-today-info">' + bits.filter(function (b) { return b.indexOf('q-due') < 0; }).join(' · ') + '</span>' + settings + '</div>') + '</div>';
+    // One card, the same on every practice page: what is next, how many, about how long, the button.
+    // Minutes a question with its explanation (a guess, not measured): a passage takes longest.
+    var MIN = { vocabulary: .6, grammar: .8, listening: 1, reading: /^N[45]$/.test(LEVEL) ? 2 : 3 };
+    var count = resumable ? S.session.ids.length - S.session.i : size;
+    var info = resumable
+      ? t('还剩 ' + count + ' 题', count + ' left') + ' · <button class="q-link" data-act="daily">' + t('新开一组', 'Start a new set') + '</button>'
+      : t(count + ' 题 · 约 ' + Math.ceil(count * (MIN[only] || 1)) + ' 分钟', count + ' questions · about ' + Math.ceil(count * (MIN[only] || 1)) + ' min');
+    h += '<div class="q-day"><div class="q-day-t"><strong>' + (resumable ? t('上次的练习', 'Your last set') : only ? ONLY[only] : t('今日练习', 'Today’s practice')) +
+      '</strong><div class="q-muted">' + info + '</div></div>' + settings +
+      '<button class="q-btn q-btn-primary" data-act="' + (resumable ? 'resume' : 'daily') + '">' +
+      (resumable ? t('继续练习', 'Continue') : t('开始练习', 'Start practice')) + ' →</button></div>';
+    if (td || sk) h += '<p class="q-muted q-day-n">' + t('今天 ' + td + ' 题', 'Today ' + td) + ' · ' + t('连续 ' + sk + ' 天', 'streak ' + sk + (sk === 1 ? ' day' : ' days')) + '</p>';
     // Review, words and saved questions: one line (the 复习 page has them all, every level).
     var fv = favs().length, mfv = mockFavs(LEVEL.toLowerCase() + '-m').length, wn = myWords().length, wd = wordsDue().length, rv = [];
     if (r) rv.push('<button class="q-link" data-act="review"' + (d ? '' : ' data-early="1"') + '>' + (d ? t('错题 <b>' + d + '</b> 道到期', '<b>' + d + '</b> reviews due') : t('错题 ' + r + ' 道', r + ' in review')) + '</button>');
@@ -902,7 +902,9 @@
     Object.keys(D.groups).forEach(function (g) {
       var keys = Object.keys(D.types).filter(function (k) { return D.types[k].g === g; });
       if (!keys.length) return;
-      h += '<section class="q-sec"><h2>' + (only ? t('按题型练', 'Practise by type') : esc(bi(D.groups[g])) + ' <small class="q-muted">' + esc(D.groups[g].ja) + '</small>') + '</h2><ul class="q-rows">';
+      h += '<section class="q-sec q-types"><h2>' + (only ? t('按题型练习', 'Practise by type') +
+        // once there is progress, the bar at the top says this
+        (done ? '' : '<small class="q-muted q-types-n">' + t('已做 ', 'Done ') + '0 / ' + LV.length + '</small>') : esc(bi(D.groups[g])) + ' <small class="q-muted">' + esc(D.groups[g].ja) + '</small>') + '</h2><ul class="q-rows">';
       keys.forEach(function (k) {
         var list = ALL.filter(function (q) { return onLevel(q) && q.type === k; });
         if (!list.length) return;

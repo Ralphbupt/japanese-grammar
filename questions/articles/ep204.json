@@ -1,0 +1,117 @@
+{
+ "id": "ep204",
+ "lv": "N4-N3",
+ "date": "2026-10-05",
+ "title": "阪神、球団史上初のセ・リーグ連覇",
+ "zh": "阪神虎队史首次实现中央联盟连霸",
+ "en": "Hanshin Tigers win back-to-back Central League titles for first time",
+ "words": [
+  ["優勝", "ゆうしょう", "冠军，夺冠", "winning first place, championship"],
+  ["連続", "れんぞく", "连续", "in a row, consecutive"],
+  ["連覇", "れんぱ", "连冠，连续夺冠", "winning consecutive championships"],
+  ["試合", "しあい", "比赛", "game, match"],
+  ["決まる", "きまる", "决定，确定", "to be decided"],
+  ["負ける", "まける", "输，败", "to lose"],
+  ["その後", "そのあと", "之后", "after that, later"],
+  ["ため", "ため", "因为，由于", "because of, due to"],
+  ["残す", "のこす", "剩下，留下", "to leave (remaining)"],
+  ["監督", "かんとく", "教练，主教练", "manager (of a team), director"],
+  ["導く", "みちびく", "引导，带领", "to lead, to guide"],
+  ["打つ", "うつ", "打，击", "to hit"],
+  ["安定", "あんてい", "稳定", "stability, steady"],
+  ["出場", "しゅつじょう", "出场，参赛", "taking part (in a competition)"],
+  ["目指す", "めざす", "以……为目标", "to aim for"]
+ ],
+ "s": [
+  {
+   "ja": "プロ<ruby>野球<rt>やきゅう</rt></ruby>のセ・リーグで、<ruby>阪神<rt>はんしん</rt></ruby>タイガースが<ruby>優勝<rt>ゆうしょう</rt></ruby>しました。",
+   "zh": "在职业棒球中央联盟，阪神虎队夺得了冠军。",
+   "en": "In professional baseball's Central League, the Hanshin Tigers won the championship.",
+   "t": [17.51, 24.78]
+  },
+  {
+   "ja": "<ruby>阪神<rt>はんしん</rt></ruby>の<ruby>優勝<rt>ゆうしょう</rt></ruby>は2<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で、8<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "阪神的夺冠是连续第2年，也是第8次。",
+   "en": "This is Hanshin's second championship in a row, and its 8th overall.",
+   "t": [25.48, 31.7]
+  },
+  {
+   "ja": "2リーグ<ruby>制<rt>せい</rt></ruby>になった1950<ruby>年<rt>ねん</rt></ruby>から、<ruby>阪神<rt>はんしん</rt></ruby>がリーグで<ruby>連覇<rt>れんぱ</rt></ruby>したのは<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "自1950年实行两联盟制以来，阪神在联赛中连冠还是第一次。",
+   "en": "This is the first time Hanshin has won back-to-back league titles since the two-league system began in 1950.",
+   "t": [32.4, 41.62]
+  },
+  {
+   "ja": "<ruby>阪神<rt>はんしん</rt></ruby>は<ruby>3日<rt>みっか</rt></ruby>、<ruby>広島<rt>ひろしま</rt></ruby>のマツダスタジアムで<ruby>広島<rt>ひろしま</rt></ruby>カープと<ruby>試合<rt>しあい</rt></ruby>をしました。",
+   "zh": "阪神3日在广岛的马自达球场与广岛鲤鱼队进行了比赛。",
+   "en": "On the 3rd, Hanshin played the Hiroshima Carp at Mazda Stadium in Hiroshima.",
+   "t": [42.32, 51.05]
+  },
+  {
+   "ja": "この<ruby>日<rt>ひ</rt></ruby>、<ruby>阪神<rt>はんしん</rt></ruby>は<ruby>勝<rt>か</rt></ruby>てば<ruby>優勝<rt>ゆうしょう</rt></ruby>が<ruby>決<rt>き</rt></ruby>まる「マジック1」でした。",
+   "zh": "这一天，阪神处于只要获胜就能确定夺冠的“魔术数字1”。",
+   "en": "That day, Hanshin had a \"magic number of 1,\" meaning a win would clinch the championship.",
+   "t": [51.75, 59]
+  },
+  {
+   "ja": "しかし、<ruby>試合<rt>しあい</rt></ruby>は4<ruby>対<rt>たい</rt></ruby>6で<ruby>負<rt>ま</rt></ruby>けてしまいました。",
+   "zh": "但是，比赛以4比6输掉了。",
+   "en": "However, they lost the game 4 to 6.",
+   "t": [59.7, 65.63]
+  },
+  {
+   "ja": "その<ruby>後<rt>あと</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>ドームで2<ruby>位<rt>い</rt></ruby>の<ruby>巨人<rt>きょじん</rt></ruby>とDeNAの<ruby>試合<rt>しあい</rt></ruby>がありました。",
+   "zh": "之后，在东京巨蛋进行了第2名巨人队与DeNA队的比赛。",
+   "en": "After that, the second-place Giants played DeNA at Tokyo Dome.",
+   "t": [66.33, 73.96]
+  },
+  {
+   "ja": "<ruby>巨人<rt>きょじん</rt></ruby>が2<ruby>対<rt>たい</rt></ruby>5で<ruby>負<rt>ま</rt></ruby>けたため、<ruby>阪神<rt>はんしん</rt></ruby>の<ruby>優勝<rt>ゆうしょう</rt></ruby>が<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "由于巨人队以2比5落败，阪神的夺冠得以确定。",
+   "en": "Because the Giants lost 2 to 5, Hanshin's championship was decided.",
+   "t": [74.66, 81.72]
+  },
+  {
+   "ja": "<ruby>阪神<rt>はんしん</rt></ruby>は、まだ4つの<ruby>試合<rt>しあい</rt></ruby>を<ruby>残<rt>のこ</rt></ruby>しています。",
+   "zh": "阪神还剩下4场比赛。",
+   "en": "Hanshin still has four games left.",
+   "t": [82.42, 88.32]
+  },
+  {
+   "ja": "<ruby>監督<rt>かんとく</rt></ruby>の<ruby>藤川<rt>ふじかわ</rt></ruby><ruby>球児<rt>きゅうじ</rt></ruby>さんは、<ruby>監督<rt>かんとく</rt></ruby>になって2<ruby>年目<rt>ねんめ</rt></ruby>です。",
+   "zh": "主教练藤川球儿担任主教练是第2年。",
+   "en": "Manager Kyuji Fujikawa is in his second year as manager.",
+   "t": [89.02, 95.93]
+  },
+  {
+   "ja": "<ruby>藤川<rt>ふじかわ</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は、1<ruby>年目<rt>ねんめ</rt></ruby>から2<ruby>年<rt>ねん</rt></ruby><ruby>続<rt>つづ</rt></ruby>けてチームを<ruby>優勝<rt>ゆうしょう</rt></ruby>に<ruby>導<rt>みちび</rt></ruby>きました。",
+   "zh": "藤川主教练从第1年起连续2年带领球队夺冠。",
+   "en": "Manager Fujikawa has led the team to the championship two years in a row, starting from his first year.",
+   "t": [96.63, 105.22]
+  },
+  {
+   "ja": "<ruby>3日<rt>みっか</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>では、<ruby>佐藤<rt>さとう</rt></ruby><ruby>輝明<rt>てるあき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>今<rt>こん</rt></ruby>シーズン39<ruby>本目<rt>ほんめ</rt></ruby>のホームランを<ruby>打<rt>う</rt></ruby>ちました。",
+   "zh": "在3日的比赛中，佐藤辉明选手打出了本赛季第39支本垒打。",
+   "en": "In the game on the 3rd, Teruaki Sato hit his 39th home run of the season.",
+   "t": [105.92, 115.91]
+  },
+  {
+   "ja": "コミッショナーは、<ruby>強<rt>つよ</rt></ruby>い<ruby>打線<rt>だせん</rt></ruby>や<ruby>安定<rt>あんてい</rt></ruby>したピッチャーの<ruby>活躍<rt>かつやく</rt></ruby>をほめました。",
+   "zh": "职业棒球总裁称赞了强大的打线和稳定的投手们的出色表现。",
+   "en": "The commissioner praised the strong batting lineup and the performance of the steady pitchers.",
+   "t": [116.61, 124.65]
+  },
+  {
+   "ja": "<ruby>阪神<rt>はんしん</rt></ruby>は、<ruby>14日<rt>じゅうよっか</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まるクライマックスシリーズに<ruby>出場<rt>しゅつじょう</rt></ruby>します。",
+   "zh": "阪神将参加14日开始的高潮系列赛。",
+   "en": "Hanshin will take part in the Climax Series, which starts on the 14th.",
+   "t": [125.35, 133.36]
+  },
+  {
+   "ja": "そして、9<ruby>回目<rt>かいめ</rt></ruby>の<ruby>日本<rt>にっぽん</rt></ruby>シリーズを<ruby>目指<rt>めざ</rt></ruby>して<ruby>戦<rt>たたか</rt></ruby>います。",
+   "zh": "然后，将以第9次进入日本大赛为目标而战。",
+   "en": "And they will fight for their 9th Japan Series appearance.",
+   "t": [134.06, 140.57]
+  }
+ ]
+}

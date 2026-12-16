@@ -1,0 +1,89 @@
+{
+ "id": "ep163",
+ "lv": "N5-N4",
+ "date": "2026-09-15",
+ "title": "大相撲の秋場所が東京・両国国技館で開幕",
+ "zh": "大相扑秋场所在东京两国国技馆开幕",
+ "en": "Autumn sumo tournament opens at Tokyo's Ryogoku Kokugikan",
+ "words": [
+  ["大相撲", "おおずもう", "大相扑", "grand sumo"],
+  ["秋場所", "あきばしょ", "秋季赛事", "autumn tournament"],
+  ["始まる", "はじまる", "开始", "to begin"],
+  ["伝統的", "でんとうてき", "传统的", "traditional"],
+  ["力士", "りきし", "力士（相扑选手）", "sumo wrestler"],
+  ["土俵", "どひょう", "土俵（相扑台）", "sumo ring"],
+  ["戦う", "たたかう", "战斗，较量", "to fight"],
+  ["続く", "つづく", "持续", "to continue"],
+  ["毎日", "まいにち", "每天", "every day"],
+  ["試合", "しあい", "比赛", "match, game"],
+  ["一番", "いちばん", "最，第一", "number one, the most"],
+  ["横綱", "よこづな", "横纲（最高等级）", "yokozuna, grand champion"],
+  ["大関", "おおぜき", "大关（第二等级）", "ozeki, champion rank"],
+  ["関脇", "せきわけ", "关胁（第三等级）", "sekiwake, third-highest rank"],
+  ["初日", "しょにち", "首日", "the first day"],
+  ["勝つ", "かつ", "赢", "to win"],
+  ["けが", "けが", "受伤", "injury"],
+  ["休む", "やすむ", "休息，缺席", "to rest, to be absent"],
+  ["目指す", "めざす", "以……为目标", "to aim for"],
+  ["頑張る", "がんばる", "努力", "to do one's best"],
+  ["会場", "かいじょう", "会场", "venue, arena"],
+  ["チケット", "チケット", "票", "ticket"],
+  ["売り切れる", "うりきれる", "卖完，售罄", "to sell out"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>大相撲<rt>おおずもう</rt></ruby>の<ruby>秋場所<rt>あきばしょ</rt></ruby>が、9<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>両国国技館<rt>りょうごくこくぎかん</rt></ruby>で<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "大相扑秋季赛事于9月13日在东京两国国技馆开幕。",
+   "en": "The Autumn Grand Sumo Tournament began on September 13th at the Ryogoku Kokugikan in Tokyo.",
+   "t": [19.29, 29.01]
+  },
+  {
+   "ja": "<ruby>大相撲<rt>おおずもう</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>伝統的<rt>でんとうてき</rt></ruby>なスポーツです。<ruby>力士<rt>りきし</rt></ruby>が<ruby>土俵<rt>どひょう</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>で<ruby>戦<rt>たたか</rt></ruby>います。",
+   "zh": "大相扑是日本的传统体育运动，力士在土俵上进行较量。",
+   "en": "Grand sumo is a traditional Japanese sport. Wrestlers fight on a ring called a dohyo.",
+   "t": [29.71, 39.69]
+  },
+  {
+   "ja": "<ruby>秋場所<rt>あきばしょ</rt></ruby>は15<ruby>日間<rt>にちかん</rt></ruby>、<ruby>続<rt>つづ</rt></ruby>きます。<ruby>力士<rt>りきし</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>、1<ruby>回<rt>かい</rt></ruby><ruby>試合<rt>しあい</rt></ruby>をします。",
+   "zh": "秋季赛事持续15天，力士每天进行一场比赛。",
+   "en": "The Autumn Tournament lasts 15 days. Each wrestler has one bout every day.",
+   "t": [40.39, 50.26]
+  },
+  {
+   "ja": "<ruby>力士<rt>りきし</rt></ruby>の<ruby>一番上<rt>いちばんうえ</rt></ruby>のランクは、<ruby>横綱<rt>よこづな</rt></ruby>です。その<ruby>次<rt>つぎ</rt></ruby>は、<ruby>大関<rt>おおぜき</rt></ruby>です。",
+   "zh": "力士的最高等级是横纲，其次是大关。",
+   "en": "The highest rank for sumo wrestlers is yokozuna. The next is ozeki.",
+   "t": [50.96, 60.17]
+  },
+  {
+   "ja": "<ruby>横綱<rt>よこづな</rt></ruby>の<ruby>大<rt>おお</rt></ruby>の<ruby>里<rt>さと</rt></ruby>は、<ruby>初日<rt>しょにち</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>に<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "横纲大之里在首日的比赛中获胜。",
+   "en": "Yokozuna Onosato won his bout on the first day.",
+   "t": [60.87, 67.04]
+  },
+  {
+   "ja": "しかし、もう<ruby>一人<rt>ひとり</rt></ruby>の<ruby>横綱<rt>よこづな</rt></ruby>の<ruby>豊昇龍<rt>ほうしょうりゅう</rt></ruby>は、<ruby>右<rt>みぎ</rt></ruby>ひざのけがで、<ruby>休<rt>やす</rt></ruby>んでいます。",
+   "zh": "但是，另一位横纲丰昇龙因右膝受伤而缺席。",
+   "en": "However, the other yokozuna, Hoshoryu, is sitting out with a right knee injury.",
+   "t": [67.74, 76.86]
+  },
+  {
+   "ja": "<ruby>大関<rt>おおぜき</rt></ruby>の<ruby>霧<rt>きり</rt></ruby><ruby>島<rt>しま</rt></ruby>は、<ruby>今場所<rt>こんばしょ</rt></ruby>で<ruby>横綱<rt>よこづな</rt></ruby>になることを<ruby>目指<rt>めざ</rt></ruby>しています。<ruby>霧<rt>きり</rt></ruby><ruby>島<rt>しま</rt></ruby>も<ruby>初日<rt>しょにち</rt></ruby>に<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "大关雾岛的目标是在本次赛事中晋升横纲，他也在首日获胜。",
+   "en": "Ozeki Kirishima is aiming to become a yokozuna at this tournament. Kirishima also won on the first day.",
+   "t": [77.56, 88.67]
+  },
+  {
+   "ja": "<ruby>関脇<rt>せきわけ</rt></ruby>の<ruby>熱海<rt>あたみ</rt></ruby><ruby>富士<rt>ふじ</rt></ruby>も、<ruby>大関<rt>おおぜき</rt></ruby>になるために、<ruby>頑張<rt>がんば</rt></ruby>っています。",
+   "zh": "关胁热海富士也在为晋升大关而努力。",
+   "en": "Sekiwake Atamifuji is also working hard to become an ozeki.",
+   "t": [89.37, 96.31]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>のチケットは、<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れました。<ruby>秋場所<rt>あきばしょ</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "会场的门票已全部售罄。秋季赛事将持续到9月27日。",
+   "en": "All the tickets for the venue have sold out. The Autumn Tournament continues until September 27th.",
+   "t": [97.01, 108.02]
+  }
+ ]
+}

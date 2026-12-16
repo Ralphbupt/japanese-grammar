@@ -1,0 +1,108 @@
+{
+ "id": "ep046",
+ "lv": "N4-N3",
+ "date": "2026-07-03",
+ "title": "神奈川・藤沢市がGPS発信機付きライフジャケットの無料貸出を開始、海水浴場では全国初",
+ "zh": "藤泽市免费出借GPS救生衣 海水浴场全国首例",
+ "en": "Fujisawa lends free GPS life jackets, a first for Japan's beaches",
+ "words": [
+  ["海水浴場", "かいすいよくじょう", "海水浴场", "swimming beach; bathing beach"],
+  ["ライフジャケット", "らいふじゃけっと", "救生衣", "life jacket"],
+  ["発信機", "はっしんき", "发射器；信标", "transmitter; beacon"],
+  ["無料", "むりょう", "免费", "free of charge"],
+  ["貸出", "かしだし", "出借；租借", "lending; rental"],
+  ["全国", "ぜんこく", "全国", "the whole country; nationwide"],
+  ["利用者", "りようしゃ", "使用者", "user; person who uses"],
+  ["提供する", "ていきょうする", "提供", "to provide; to offer"],
+  ["沖", "おき", "海面；离岸海域", "offshore; the open sea"],
+  ["流される", "ながされる", "被冲走", "to be swept away; to be carried off"],
+  ["確認する", "かくにんする", "确认", "to check; to confirm"],
+  ["緊急", "きんきゅう", "紧急", "emergency; urgent"],
+  ["受信機", "じゅしんき", "接收器", "receiver (device)"],
+  ["素早く", "すばやく", "迅速地", "quickly; swiftly"],
+  ["優先する", "ゆうせんする", "优先", "to give priority to"],
+  ["訪れる", "おとずれる", "到访", "to visit"],
+  ["防犯カメラ", "ぼうはんかめら", "监控摄像头", "security camera"],
+  ["目指す", "めざす", "以…为目标", "to aim for; to work toward"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>神奈川県<rt>かながわけん</rt></ruby><ruby>藤沢市<rt>ふじさわし</rt></ruby>は、この<ruby>夏<rt>なつ</rt></ruby>、<ruby>市内<rt>しない</rt></ruby>の<ruby>海水浴場<rt>かいすいよくじょう</rt></ruby>で、GPS<ruby>発信機<rt>はっしんき</rt></ruby>が<ruby>付<rt>つ</rt></ruby>いたライフジャケットの<ruby>無料<rt>むりょう</rt></ruby><ruby>貸出<rt>かしだし</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "神奈川县藤泽市今年夏天在市内的海水浴场，开始免费出借带有GPS发射器的救生衣。",
+   "en": "This summer, Fujisawa City in Kanagawa Prefecture began lending out life jackets with GPS transmitters for free at the city's swimming beaches.",
+   "t": [24.59, 38.68]
+  },
+  {
+   "ja": "<ruby>海水浴場<rt>かいすいよくじょう</rt></ruby>で、<ruby>一般<rt>いっぱん</rt></ruby>の<ruby>利用者<rt>りようしゃ</rt></ruby>にGPS<ruby>付<rt>つ</rt></ruby>きのライフジャケットを<ruby>無料<rt>むりょう</rt></ruby>で<ruby>貸<rt>か</rt></ruby>すのは、<ruby>全国<rt>ぜんこく</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "在海水浴场向普通游客免费出借带GPS的救生衣，这在全国还是第一次。",
+   "en": "This is the first time in Japan that life jackets with GPS have been lent for free to the general public at swimming beaches.",
+   "t": [39.38, 51.07]
+  },
+  {
+   "ja": "<ruby>貸出<rt>かしだし</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>うのは、<ruby>片瀬<rt>かたせ</rt></ruby><ruby>東浜<rt>ひがしはま</rt></ruby>、<ruby>片瀬<rt>かたせ</rt></ruby><ruby>西浜<rt>にしはま</rt></ruby>・<ruby>鵠沼<rt>くげぬま</rt></ruby>、<ruby>辻堂<rt>つじどう</rt></ruby>の、3つの<ruby>海水浴場<rt>かいすいよくじょう</rt></ruby>です。",
+   "zh": "提供出借的是片濑东浜、片濑西浜·鹄沼、辻堂这三个海水浴场。",
+   "en": "The lending is being done at three swimming beaches: Katase-Higashihama, Katase-Nishihama/Kugenuma, and Tsujido.",
+   "t": [51.77, 63.96]
+  },
+  {
+   "ja": "このサービスは「ココヘリマリン」と<ruby>呼<rt>よ</rt></ruby>ばれ、<ruby>福岡市<rt>ふくおかし</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>提供<rt>ていきょう</rt></ruby>しています。",
+   "zh": "这项服务名为「Cocoheli Marine」，由福冈市的公司提供。",
+   "en": "This service is called \"COCOHELI Marine,\" and it is provided by a company in Fukuoka City.",
+   "t": [64.66, 73.4]
+  },
+  {
+   "ja": "ライフジャケットには、<ruby>大<rt>おお</rt></ruby>きさが5センチほどの、<ruby>小<rt>ちい</rt></ruby>さなGPS<ruby>発信機<rt>はっしんき</rt></ruby>が<ruby>付<rt>つ</rt></ruby>いています。",
+   "zh": "救生衣上装有一个大约5厘米大小的小型GPS发射器。",
+   "en": "A small GPS transmitter about 5 centimeters in size is attached to each life jacket.",
+   "t": [74.1, 84.03]
+  },
+  {
+   "ja": "<ruby>泳<rt>およ</rt></ruby>いでいる<ruby>人<rt>ひと</rt></ruby>が<ruby>沖<rt>おき</rt></ruby>に<ruby>流<rt>なが</rt></ruby>されても、<ruby>家族<rt>かぞく</rt></ruby>はスマートフォンで、<ruby>今<rt>いま</rt></ruby>いる<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>できます。",
+   "zh": "即使游泳的人被冲到离岸的海面，家人也能用智能手机确认其当前位置。",
+   "en": "Even if a swimmer is carried out to sea, their family can check where they are with a smartphone.",
+   "t": [84.73, 94.55]
+  },
+  {
+   "ja": "<ruby>緊急<rt>きんきゅう</rt></ruby>のときは、ヘリコプターやドローンに<ruby>付<rt>つ</rt></ruby>けた<ruby>専用<rt>せんよう</rt></ruby>の<ruby>受信機<rt>じゅしんき</rt></ruby>で、<ruby>素早<rt>すばや</rt></ruby>く<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけられます。",
+   "zh": "紧急时，可用装在直升机或无人机上的专用接收器迅速找到位置。",
+   "en": "In an emergency, their location can be found quickly with special receivers attached to helicopters and drones.",
+   "t": [95.25, 105.64]
+  },
+  {
+   "ja": "ライフジャケットは、<ruby>子<rt>こ</rt></ruby>どもやお<ruby>年寄<rt>としよ</rt></ruby>りに<ruby>優先<rt>ゆうせん</rt></ruby>して<ruby>貸<rt>か</rt></ruby>し<ruby>出<rt>だ</rt></ruby>されます。",
+   "zh": "救生衣会优先出借给儿童和老年人。",
+   "en": "The life jackets are lent first to children and the elderly.",
+   "t": [106.34, 113.68]
+  },
+  {
+   "ja": "3つの<ruby>海水浴場<rt>かいすいよくじょう</rt></ruby>に、<ruby>合<rt>あ</rt></ruby>わせて50<ruby>着<rt>ちゃく</rt></ruby>が<ruby>用意<rt>ようい</rt></ruby>されています。",
+   "zh": "三个海水浴场共准备了50件。",
+   "en": "A total of 50 jackets have been prepared at the three swimming beaches.",
+   "t": [114.38, 121.7]
+  },
+  {
+   "ja": "<ruby>藤沢市<rt>ふじさわし</rt></ruby>の<ruby>海水浴場<rt>かいすいよくじょう</rt></ruby>には、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>、<ruby>約<rt>やく</rt></ruby>178<ruby>万人<rt>まんにん</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れました。",
+   "zh": "去年夏天，约178万人到访了藤泽市的海水浴场。",
+   "en": "About 1.78 million people visited Fujisawa City's swimming beaches last summer.",
+   "t": [122.4, 132.29]
+  },
+  {
+   "ja": "これは、コロナの<ruby>前<rt>まえ</rt></ruby>の2019<ruby>年<rt>ねん</rt></ruby>よりも<ruby>多<rt>おお</rt></ruby>い<ruby>人数<rt>にんずう</rt></ruby>です。",
+   "zh": "这比新冠疫情前的2019年人数还要多。",
+   "en": "This is more people than in 2019, before COVID.",
+   "t": [132.99, 140.19]
+  },
+  {
+   "ja": "<ruby>市<rt>し</rt></ruby>は<ruby>防犯<rt>ぼうはん</rt></ruby>カメラも<ruby>増<rt>ふ</rt></ruby>やし、<ruby>横浜<rt>よこはま</rt></ruby>の<ruby>海上<rt>かいじょう</rt></ruby><ruby>保安部<rt>ほあんぶ</rt></ruby>と<ruby>協力<rt>きょうりょく</rt></ruby>する<ruby>約束<rt>やくそく</rt></ruby>も<ruby>結<rt>むす</rt></ruby>びました。",
+   "zh": "市里还增加了监控摄像头，并与横滨的海上保安部签订了合作约定。",
+   "en": "The city also added more security cameras and signed an agreement to cooperate with the Yokohama Coast Guard Office.",
+   "t": [140.89, 150.64]
+  },
+  {
+   "ja": "<ruby>藤沢市<rt>ふじさわし</rt></ruby>は、これからも「<ruby>日本一<rt>にほんいち</rt></ruby><ruby>安全<rt>あんぜん</rt></ruby>なビーチ」を<ruby>目指<rt>めざ</rt></ruby>したいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "藤泽市表示，今后也想以「日本第一安全的海滩」为目标。",
+   "en": "Fujisawa City says it wants to keep aiming to be \"the safest beach in Japan.\"",
+   "t": [151.34, 160.24]
+  }
+ ]
+}

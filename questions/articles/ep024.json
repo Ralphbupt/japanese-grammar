@@ -1,0 +1,76 @@
+{
+ "id": "ep024",
+ "lv": "N4-N3",
+ "date": "2026-06-15",
+ "title": "サッカーW杯、日本がオランダと2対2で引き分け",
+ "zh": "世界杯日本2比2战平荷兰",
+ "en": "Japan draw 2-2 with the Netherlands at the World Cup",
+ "words": [
+  ["代表", "だいひょう", "代表、国家队", "representative; national team"],
+  ["相手", "あいて", "对手、对方", "opponent; the other party"],
+  ["引き分け", "ひきわけ", "平局", "draw; tie"],
+  ["あきらめる", "あきらめる", "放弃", "to give up"],
+  ["同点", "どうてん", "同分、平分", "tied score; level"],
+  ["決める", "きめる", "决定、攻入（球）", "to decide; to score (a goal)"],
+  ["勝ち点", "かちてん", "积分、胜点", "points (in the standings)"],
+  ["交代", "こうたい", "替换、轮换", "substitution; changing places"],
+  ["後半", "こうはん", "下半场、后半", "second half; latter half"],
+  ["監督", "かんとく", "主教练、监督", "manager; head coach"]
+ ],
+ "s": [
+  {
+   "ja": "サッカーのワールドカップが<ruby>始<rt>はじ</rt></ruby>まり、<ruby>日本代表<rt>にほんだいひょう</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めての<ruby>試合<rt>しあい</rt></ruby>をしました。",
+   "zh": "足球世界杯开幕，日本国家队进行了第一场比赛。",
+   "en": "The soccer World Cup has started, and Japan's national team played its first match.",
+   "t": [23.54, 31.29]
+  },
+  {
+   "ja": "6<ruby>月<rt>がつ</rt></ruby>15<ruby>日<rt>にち</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>は、<ruby>強<rt>つよ</rt></ruby>い<ruby>相手<rt>あいて</rt></ruby>のオランダと<ruby>戦<rt>たたか</rt></ruby>いました。",
+   "zh": "6月15日，日本与强敌荷兰交战。",
+   "en": "On June 15, Japan played the strong Netherlands team.",
+   "t": [31.99, 39.36]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>は、2<ruby>対<rt>たい</rt></ruby>2の<ruby>引<rt>ひ</rt></ruby>き<ruby>分<rt>わ</rt></ruby>けでした。",
+   "zh": "比赛以2比2平局结束。",
+   "en": "The match ended in a 2–2 draw.",
+   "t": [40.06, 44.54]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>は、2<ruby>回<rt>かい</rt></ruby>も<ruby>先<rt>さき</rt></ruby>に<ruby>点<rt>てん</rt></ruby>を<ruby>取<rt>と</rt></ruby>られましたが、あきらめませんでした。",
+   "zh": "日本竟两次被对方先得分，但没有放弃。",
+   "en": "Japan fell behind twice, but did not give up.",
+   "t": [45.24, 52.47]
+  },
+  {
+   "ja": "<ruby>後半<rt>こうはん</rt></ruby>、<ruby>中村<rt>なかむら</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が1<ruby>点<rt>てん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>して、<ruby>同点<rt>どうてん</rt></ruby>にしました。",
+   "zh": "下半场，中村选手扳回1分，把比分扳平。",
+   "en": "In the second half, Nakamura got a goal back to tie the game.",
+   "t": [53.17, 60.06]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりごろ、<ruby>鎌田<rt>かまだ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>がゴールを<ruby>決<rt>き</rt></ruby>めて、もう<ruby>一度<rt>いちど</rt></ruby><ruby>追<rt>お</rt></ruby>いつきました。",
+   "zh": "比赛快结束时，镰田选手攻入一球，再次追平。",
+   "en": "Near the end of the match, Kamada scored a goal to equalize once again.",
+   "t": [60.76, 68.63]
+  },
+  {
+   "ja": "この<ruby>引<rt>ひ</rt></ruby>き<ruby>分<rt>わ</rt></ruby>けで、<ruby>日本<rt>にほん</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>勝<rt>か</rt></ruby>ち<ruby>点<rt>てん</rt></ruby>を1つ<ruby>取<rt>と</rt></ruby>りました。",
+   "zh": "凭借这场平局，日本拿到了宝贵的1个积分。",
+   "en": "With this draw, Japan earned 1 important point.",
+   "t": [69.33, 75.81]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>、<ruby>久保<rt>くぼ</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>はけがをして、<ruby>交代<rt>こうたい</rt></ruby>しました。",
+   "zh": "比赛途中，久保选手受伤被换下。",
+   "en": "During the match, Kubo was injured and was substituted.",
+   "t": [76.51, 83.11]
+  },
+  {
+   "ja": "<ruby>森保<rt>もりやす</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>は、「チーム<ruby>全員<rt>ぜんいん</rt></ruby>で、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>戦<rt>たたか</rt></ruby>いました」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "森保教练说：“全队一起战斗到了最后。”",
+   "en": "Coach Moriyasu said, \"The whole team fought to the very end.\"",
+   "t": [83.81, 92.28]
+  }
+ ]
+}

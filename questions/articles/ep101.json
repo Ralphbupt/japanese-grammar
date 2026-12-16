@@ -1,0 +1,114 @@
+{
+ "id": "ep101",
+ "lv": "N4-N3",
+ "date": "2026-08-05",
+ "title": "将棋の西山朋佳さん、女性初の棋士資格に挑む",
+ "zh": "将棋棋手西山朋佳冲击首位女性正式棋士资格",
+ "en": "Shogi player Tomoka Nishiyama bids to be first female professional",
+ "words": [
+  ["将棋", "しょうぎ", "将棋（日本象棋）", "shogi; Japanese chess"],
+  ["記者会見", "きしゃかいけん", "记者会见", "press conference"],
+  ["棋士", "きし", "职业棋手（正式棋士）", "professional shogi player"],
+  ["女流棋士", "じょりゅうきし", "女流棋士", "women's professional shogi player"],
+  ["女流", "じょりゅう", "女流（女子组别）", "women's (division)"],
+  ["資格", "しかく", "资格", "qualification"],
+  ["挑戦", "ちょうせん", "挑战", "challenge; attempt"],
+  ["挑戦者", "ちょうせんしゃ", "挑战者", "challenger"],
+  ["制度", "せいど", "制度", "system; framework"],
+  ["歴史", "れきし", "历史", "history"],
+  ["連盟", "れんめい", "联盟；协会", "federation; association"],
+  ["タイトル戦", "タイトルせん", "头衔战", "title match"],
+  ["合計", "ごうけい", "合计；总共", "total; in total"],
+  ["優勝", "ゆうしょう", "夺冠；获胜", "winning the championship"],
+  ["迫る", "せまる", "逼近；临近", "to close in on; to draw near"],
+  ["七番勝負", "ななばんしょうぶ", "七番棋（七局四胜制）", "best-of-seven match"],
+  ["長年", "ながねん", "多年；长年", "many years; longtime"],
+  ["ライバル", "ライバル", "竞争对手", "rival"],
+  ["持ち時間", "もちじかん", "持时（每方思考时间）", "thinking time (allotted to each player)"],
+  ["勝負", "しょうぶ", "胜负；对决", "match; showdown"],
+  ["全力", "ぜんりょく", "全力", "full strength; all one's effort"],
+  ["尽くす", "つくす", "竭尽；尽（全力）", "to give one's all; to devote"],
+  ["誕生", "たんじょう", "诞生", "birth; emergence"],
+  ["注目", "ちゅうもく", "关注；瞩目", "attention; public interest"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>将棋<rt>しょうぎ</rt></ruby>の<ruby>西山<rt>にしやま</rt></ruby><ruby>朋<rt>とも</rt></ruby><ruby>佳<rt>か</rt></ruby><ruby>白玲<rt>はくれい</rt></ruby>が<ruby>5日<rt>いつか</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>・<ruby>渋谷<rt>しぶや</rt></ruby>の<ruby>将棋会館<rt>しょうぎかいかん</rt></ruby>で<ruby>記者会見<rt>きしゃかいけん</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>きました。",
+   "zh": "将棋白玲头衔保持者西山朋佳5日在东京涩谷的将棋会馆举行了记者会见。",
+   "en": "On the 5th, shogi Hakurei titleholder Tomoka Nishiyama held a press conference at the Shogi Hall in Shibuya, Tokyo.",
+   "t": [26.32, 37.05]
+  },
+  {
+   "ja": "<ruby>西山<rt>にしやま</rt></ruby>さんは、<ruby>女性<rt>じょせい</rt></ruby>として<ruby>初<rt>はじ</rt></ruby>めて「<ruby>棋士<rt>きし</rt></ruby>」になる<ruby>資格<rt>しかく</rt></ruby>に<ruby>挑戦<rt>ちょうせん</rt></ruby>しています。",
+   "zh": "西山正在挑战成为首位获得\"棋士\"资格的女性。",
+   "en": "Ms. Nishiyama is trying to qualify to become the first woman to be a \"kishi,\" a professional shogi player.",
+   "t": [37.75, 46.48]
+  },
+  {
+   "ja": "<ruby>将棋<rt>しょうぎ</rt></ruby>の<ruby>世界<rt>せかい</rt></ruby>には、「<ruby>棋士<rt>きし</rt></ruby>」と「<ruby>女流棋士<rt>じょりゅうきし</rt></ruby>」という、2つの<ruby>制度<rt>せいど</rt></ruby>があります。",
+   "zh": "将棋界有\"棋士\"和\"女流棋士\"两种制度。",
+   "en": "In the world of shogi, there are two systems: \"kishi\" and \"women's professional players.\"",
+   "t": [47.18, 56.26]
+  },
+  {
+   "ja": "<ruby>長<rt>なが</rt></ruby>い<ruby>将棋<rt>しょうぎ</rt></ruby>の<ruby>歴史<rt>れきし</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>女性<rt>じょせい</rt></ruby>が<ruby>棋士<rt>きし</rt></ruby>になったことは、まだ<ruby>一度<rt>いちど</rt></ruby>もありません。",
+   "zh": "在将棋悠久的历史中，还从来没有女性成为过棋士。",
+   "en": "In the long history of shogi, a woman has never once become a kishi.",
+   "t": [56.96, 65.74]
+  },
+  {
+   "ja": "<ruby>日本将棋連盟<rt>にほんしょうぎれんめい</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しいルールを<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "日本将棋联盟去年制定了新规则。",
+   "en": "Last year, the Japan Shogi Association made a new rule.",
+   "t": [66.44, 73.04]
+  },
+  {
+   "ja": "<ruby>女性<rt>じょせい</rt></ruby>のタイトル<ruby>戦<rt>せん</rt></ruby>「<ruby>白玲<rt>はくれい</rt></ruby><ruby>戦<rt>せん</rt></ruby>」で、<ruby>合計<rt>ごうけい</rt></ruby>5<ruby>期<rt>き</rt></ruby><ruby>優勝<rt>ゆうしょう</rt></ruby>すれば、<ruby>棋士<rt>きし</rt></ruby>になる<ruby>資格<rt>しかく</rt></ruby>が<ruby>得<rt>え</rt></ruby>られます。",
+   "zh": "在女子头衔战\"白玲战\"中累计夺冠5期，就能获得成为棋士的资格。",
+   "en": "If a player wins the women's title match, the \"Hakurei-sen,\" a total of five times, she qualifies to become a kishi.",
+   "t": [73.74, 84.16]
+  },
+  {
+   "ja": "<ruby>西山<rt>にしやま</rt></ruby>さんはこれまでに4<ruby>期<rt>き</rt></ruby><ruby>優勝<rt>ゆうしょう</rt></ruby>していて、<ruby>資格<rt>しかく</rt></ruby>まで、あと1<ruby>期<rt>き</rt></ruby>に<ruby>迫<rt>せま</rt></ruby>っています。",
+   "zh": "西山至今已夺冠4期，距离资格只差1期。",
+   "en": "Ms. Nishiyama has won four times so far and is just one more title away from qualifying.",
+   "t": [84.86, 94.5]
+  },
+  {
+   "ja": "<ruby>今月<rt>こんげつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>から、<ruby>第<rt>だい</rt></ruby>6<ruby>期<rt>き</rt></ruby><ruby>白玲<rt>はくれい</rt></ruby><ruby>戦<rt>せん</rt></ruby>の<ruby>七<rt>なな</rt></ruby><ruby>番<rt>ばん</rt></ruby><ruby>勝負<rt>しょうぶ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "本月22日起，第6期白玲战七番棋开赛。",
+   "en": "The best-of-seven series of the 6th Hakurei-sen begins on the 22nd of this month.",
+   "t": [95.2, 103.39]
+  },
+  {
+   "ja": "<ruby>挑戦者<rt>ちょうせんしゃ</rt></ruby>は、<ruby>福間<rt>ふくま</rt></ruby><ruby>香奈<rt>かな</rt></ruby><ruby>女流<rt>じょりゅう</rt></ruby><ruby>五<rt>ご</rt></ruby><ruby>冠<rt>かん</rt></ruby>です。<ruby>二人<rt>ふたり</rt></ruby>は、<ruby>長年<rt>ながねん</rt></ruby>のライバルです。",
+   "zh": "挑战者是女流五冠福间香奈。两人是多年的对手。",
+   "en": "The challenger is Kana Fukuma, who holds five women's titles. The two have been rivals for many years.",
+   "t": [104.09, 113.81]
+  },
+  {
+   "ja": "<ruby>七<rt>なな</rt></ruby><ruby>番<rt>ばん</rt></ruby><ruby>勝負<rt>しょうぶ</rt></ruby>では、<ruby>先<rt>さき</rt></ruby>に4<ruby>勝<rt>しょう</rt></ruby>したほうが<ruby>優勝<rt>ゆうしょう</rt></ruby>します。",
+   "zh": "在七番棋中，先胜4局的一方夺冠。",
+   "en": "In the best-of-seven series, whoever wins four games first is the champion.",
+   "t": [114.51, 121.23]
+  },
+  {
+   "ja": "<ruby>持<rt>も</rt></ruby>ち<ruby>時間<rt>じかん</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>4<ruby>時間<rt>じかん</rt></ruby>で、<ruby>女流<rt>じょりゅう</rt></ruby>のタイトル<ruby>戦<rt>せん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、<ruby>最<rt>もっと</rt></ruby>も<ruby>長<rt>なが</rt></ruby>い<ruby>勝負<rt>しょうぶ</rt></ruby>です。",
+   "zh": "每人持时4小时，是女流头衔战中时间最长的对决。",
+   "en": "Each player has four hours of thinking time, the longest of all women's title matches.",
+   "t": [121.93, 131.22]
+  },
+  {
+   "ja": "<ruby>西山<rt>にしやま</rt></ruby>さんは<ruby>会見<rt>かいけん</rt></ruby>で、「<ruby>一局<rt>いっきょく</rt></ruby><ruby>一局<rt>いっきょく</rt></ruby>に、<ruby>全力<rt>ぜんりょく</rt></ruby>を<ruby>尽<rt>つ</rt></ruby>くしたい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "西山在会见中说：\"想在每一局中都竭尽全力。\"",
+   "en": "At the press conference, Ms. Nishiyama said, \"I want to give my all in every single game.\"",
+   "t": [131.92, 141.06]
+  },
+  {
+   "ja": "<ruby>女性<rt>じょせい</rt></ruby><ruby>初<rt>はつ</rt></ruby>の<ruby>棋士<rt>きし</rt></ruby>が<ruby>誕生<rt>たんじょう</rt></ruby>するのか、<ruby>歴史的<rt>れきしてき</rt></ruby>な<ruby>勝負<rt>しょうぶ</rt></ruby>に、<ruby>注目<rt>ちゅうもく</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
+   "zh": "首位女性棋士能否诞生，这场历史性对决备受瞩目。",
+   "en": "Attention is focused on this historic match and on whether the first woman kishi will be born.",
+   "t": [141.76, 151.17]
+  }
+ ]
+}

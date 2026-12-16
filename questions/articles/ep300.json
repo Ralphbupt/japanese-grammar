@@ -1,0 +1,109 @@
+{
+ "id": "ep300",
+ "lv": "N4-N3",
+ "date": "2026-11-22",
+ "title": "前橋の住宅街にクマ、川の「暗きょ」に隠れたか",
+ "zh": "前桥住宅区出现熊，或藏身地下暗渠",
+ "en": "A bear in Maebashi may be hiding in an underground river channel",
+ "words": [
+  ["相次ぐ", "あいつぐ", "接连发生；相继", "to happen one after another"],
+  ["追いかける", "おいかける", "追赶", "to chase; to run after"],
+  ["現れる", "あらわれる", "出现", "to appear; to show up"],
+  ["隠れる", "かくれる", "躲藏；藏起来", "to hide"],
+  ["見張る", "みはる", "看守；监视", "to keep watch; to guard"],
+  ["ふさぐ", "ふさぐ", "堵住；堵塞", "to block; to close up"],
+  ["呼びかける", "よびかける", "呼吁；号召", "to call on; to appeal to (people)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>群馬県<rt>ぐんまけん</rt></ruby><ruby>前橋市<rt>まえばしし</rt></ruby>の<ruby>住宅街<rt>じゅうたくがい</rt></ruby>で、<ruby>今月<rt>こんげつ</rt></ruby><ruby>17日<rt>じゅうしちにち</rt></ruby>から、クマを<ruby>見<rt>み</rt></ruby>たという<ruby>人<rt>ひと</rt></ruby>が<ruby>相次<rt>あいつぎ</rt></ruby>いでいます。",
+   "zh": "群马县前桥市的住宅区，从本月17日起，接连有人目击到熊。",
+   "en": "In a residential area of Maebashi, Gunma Prefecture, people have been reporting bear sightings one after another since the 17th of this month.",
+   "t": [15.95, 26.7]
+  },
+  {
+   "ja": "<ruby>17日<rt>じゅうしちにち</rt></ruby>には、<ruby>親子<rt>おやこ</rt></ruby>とみられる2<ruby>頭<rt>あたま</rt></ruby>のクマが<ruby>見<rt>み</rt></ruby>つかり、<ruby>近<rt>ちか</rt></ruby>くに<ruby>住<rt>す</rt></ruby>む<ruby>男性<rt>だんせい</rt></ruby>が<ruby>頭<rt>あたま</rt></ruby>などにけがをしました。",
+   "zh": "17日，发现了两头疑似母子的熊，住在附近的一名男子头部等处受伤。",
+   "en": "On the 17th, two bears thought to be a mother and cub were found, and a man who lives nearby was injured on the head and elsewhere.",
+   "t": [27.4, 38.66]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どものクマはその<ruby>日<rt>ひ</rt></ruby>のうちに<ruby>捕<rt>つか</rt></ruby>まえられましたが、<ruby>親<rt>おや</rt></ruby>のクマはまだ<ruby>捕<rt>つか</rt></ruby>まっていません。",
+   "zh": "小熊当天就被捕获了，但母熊至今还没有被抓到。",
+   "en": "The cub was caught that same day, but the parent bear has still not been caught.",
+   "t": [39.36, 48.38]
+  },
+  {
+   "ja": "<ruby>19日<rt>じゅうくにち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>には、<ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>学校<rt>がっこう</rt></ruby>に<ruby>向<rt>む</rt></ruby>かっていた<ruby>男子高校生<rt>だんしこうこうせい</rt></ruby>が、クマに<ruby>追<rt>お</rt></ruby>いかけられましたが、けがはありませんでした。",
+   "zh": "19日早上，一名骑自行车上学的男高中生被熊追赶，但没有受伤。",
+   "en": "On the morning of the 19th, a male high school student riding his bicycle to school was chased by a bear, but he was not hurt.",
+   "t": [49.08, 61.92]
+  },
+  {
+   "ja": "<ruby>防犯<rt>ぼうはん</rt></ruby>カメラには、クマが<ruby>急<rt>きゅう</rt></ruby>に<ruby>後<rt>うし</rt></ruby>ろから<ruby>現<rt>あらわ</rt></ruby>れて、<ruby>速<rt>はや</rt></ruby>いスピードで<ruby>追<rt>お</rt></ruby>いかける<ruby>様子<rt>ようす</rt></ruby>が<ruby>映<rt>うつ</rt></ruby>っていました。",
+   "zh": "防盗摄像头拍下了熊突然从后面出现、高速追赶的样子。",
+   "en": "A security camera showed the bear suddenly appearing from behind and chasing him at high speed.",
+   "t": [62.62, 73.4]
+  },
+  {
+   "ja": "そして<ruby>21日<rt>にじゅういちにち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby><ruby>6時<rt>ろくじ</rt></ruby><ruby>20分<rt>にじゅっぷん</rt></ruby>ごろ、パトロールをしていた<ruby>警察官<rt>けいさつかん</rt></ruby>が、<ruby>川<rt>かわ</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くでクマを<ruby>見<rt>み</rt></ruby>つけました。",
+   "zh": "然后在21日早上6点20分左右，正在巡逻的警察在河边发现了熊。",
+   "en": "Then, at around 6:20 a.m. on the 21st, a police officer on patrol found a bear near a river.",
+   "t": [74.1, 86.31]
+  },
+  {
+   "ja": "クマは、<ruby>橋<rt>はし</rt></ruby>の<ruby>下<rt>した</rt></ruby>にある「<ruby>暗<rt>あん</rt></ruby>きょ」から<ruby>顔<rt>かお</rt></ruby>を<ruby>出<rt>だ</rt></ruby>していました。",
+   "zh": "熊从桥下的“暗渠”里探出了头。",
+   "en": "The bear was poking its head out of an underground channel under a bridge.",
+   "t": [87.01, 93.85]
+  },
+  {
+   "ja": "<ruby>暗<rt>あん</rt></ruby>きょは、<ruby>道路<rt>どうろ</rt></ruby>などの<ruby>下<rt>した</rt></ruby>を<ruby>通<rt>とお</rt></ruby>っていて、<ruby>外<rt>そと</rt></ruby>から<ruby>見<rt>み</rt></ruby>えない<ruby>川<rt>かわ</rt></ruby>のことです。",
+   "zh": "暗渠是指从道路等下方穿过、从外面看不见的河道。",
+   "en": "An underground channel is a river that runs under roads and other places, where it can't be seen from outside.",
+   "t": [94.55, 102.86]
+  },
+  {
+   "ja": "<ruby>警察<rt>けいさつ</rt></ruby>は、クマがこの<ruby>暗<rt>あん</rt></ruby>きょの<ruby>中<rt>なか</rt></ruby>に<ruby>隠<rt>かく</rt></ruby>れているとみています。",
+   "zh": "警方认为熊藏在这条暗渠里。",
+   "en": "Police believe the bear is hiding inside this underground channel.",
+   "t": [103.56, 110.66]
+  },
+  {
+   "ja": "<ruby>21日<rt>にじゅういちにち</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>には、<ruby>近<rt>ちか</rt></ruby>くの<ruby>道路<rt>どうろ</rt></ruby>を<ruby>通<rt>とお</rt></ruby>れないようにして<ruby>探<rt>さが</rt></ruby>しましたが、クマは<ruby>捕<rt>つか</rt></ruby>まりませんでした。",
+   "zh": "21日傍晚，警方封锁了附近的道路进行搜寻，但没有抓到熊。",
+   "en": "On the evening of the 21st, they closed nearby roads and searched, but the bear was not caught.",
+   "t": [111.36, 122.33]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>は、<ruby>出入<rt>でい</rt></ruby>り<ruby>口<rt>ぐち</rt></ruby>に<ruby>赤外線<rt>せきがいせん</rt></ruby>カメラを<ruby>置<rt>お</rt></ruby>いて<ruby>見張<rt>みは</rt></ruby>りましたが、クマは<ruby>出<rt>で</rt></ruby>てきませんでした。",
+   "zh": "夜里，他们在出入口安装红外线摄像头进行监视，但熊没有出来。",
+   "en": "At night, they placed infrared cameras at the entrance and kept watch, but the bear did not come out.",
+   "t": [123.03, 132.32]
+  },
+  {
+   "ja": "<ruby>22日<rt>にじゅうににち</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>、<ruby>市<rt>し</rt></ruby>はマンホールから<ruby>暗<rt>あん</rt></ruby>きょの<ruby>中<rt>なか</rt></ruby>にカメラを<ruby>入<rt>い</rt></ruby>れました。",
+   "zh": "22日下午，市政府从井盖处把摄像头放进了暗渠里。",
+   "en": "On the afternoon of the 22nd, the city put a camera into the underground channel through a manhole.",
+   "t": [133.02, 140.98]
+  },
+  {
+   "ja": "しかし、<ruby>上流<rt>じょうりゅう</rt></ruby>に60メートルの<ruby>所<rt>ところ</rt></ruby>まで<ruby>調<rt>しら</rt></ruby>べても、クマは<ruby>見<rt>み</rt></ruby>つかりませんでした。",
+   "zh": "但是，即使查看了上游60米范围，也没有找到熊。",
+   "en": "However, even after checking 60 meters upstream, they did not find the bear.",
+   "t": [141.68, 150.9]
+  },
+  {
+   "ja": "<ruby>市<rt>し</rt></ruby>は、<ruby>暗<rt>あん</rt></ruby>きょの<ruby>出入<rt>でい</rt></ruby>り<ruby>口<rt>ぐち</rt></ruby>などをふさいで、クマが<ruby>動<rt>うご</rt></ruby>ける<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>少<rt>すく</rt></ruby>なくし、どこにいるかを<ruby>探<rt>さが</rt></ruby>しています。",
+   "zh": "市政府堵住了暗渠的出入口等处，缩小熊能活动的范围，正在寻找它的位置。",
+   "en": "The city has blocked the channel's entrances and other spots to limit where the bear can move, and is looking for where it is.",
+   "t": [151.6, 162.69]
+  },
+  {
+   "ja": "<ruby>警察<rt>けいさつ</rt></ruby>と<ruby>市<rt>し</rt></ruby>は、<ruby>近<rt>ちか</rt></ruby>くに<ruby>住<rt>す</rt></ruby>む<ruby>人<rt>ひと</rt></ruby>たちに、<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけるよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "警方和市政府呼吁附近居民充分注意。",
+   "en": "Police and the city are calling on people living nearby to be very careful.",
+   "t": [163.39, 172.51]
+  }
+ ]
+}

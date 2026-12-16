@@ -1,0 +1,81 @@
+{
+ "id": "ep092",
+ "lv": "N5-N4",
+ "date": "2026-08-01",
+ "title": "夏の全国高校野球「甲子園」がまもなく開幕",
+ "zh": "夏季全国高中棒球赛“甲子园”即将开幕",
+ "en": "Summer Koshien high school baseball tournament about to begin",
+ "words": [
+  ["高校野球", "こうこうやきゅう", "高中棒球", "high school baseball"],
+  ["大会", "たいかい", "大赛；大会", "tournament; big competition"],
+  ["球場", "きゅうじょう", "棒球场", "(baseball) stadium"],
+  ["歴史", "れきし", "历史", "history"],
+  ["試合", "しあい", "比赛", "game; match"],
+  ["代表", "だいひょう", "代表", "representative"],
+  ["抽選会", "ちゅうせんかい", "抽签会", "lottery event; drawing"],
+  ["風物詩", "ふうぶつし", "季节风物诗；应景风物", "classic seasonal sight; seasonal tradition"],
+  ["応援", "おうえん", "加油；支持", "cheering; support"],
+  ["選手", "せんしゅ", "选手", "player; athlete"],
+  ["思い出", "おもいで", "回忆", "memory"],
+  ["土", "つち", "泥土", "soil; dirt"],
+  ["決勝", "けっしょう", "决赛", "final (match)"],
+  ["日本一", "にっぽんいち", "日本第一", "best in Japan"],
+  ["熱中症", "ねっちゅうしょう", "中暑", "heat stroke"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>高校野球<rt>こうこうやきゅう</rt></ruby>の<ruby>全国大会<rt>ぜんこくたいかい</rt></ruby>が、8<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>から、<ruby>兵庫県<rt>ひょうごけん</rt></ruby>の<ruby>甲子園球場<rt>こうしえんきゅうじょう</rt></ruby>で<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "夏季高中棒球全国大赛将于8月5日在兵库县的甲子园球场开幕。",
+   "en": "The national summer high school baseball tournament will begin on August 5 at Koshien Stadium in Hyogo Prefecture.",
+   "t": [23.49, 34.55]
+  },
+  {
+   "ja": "この<ruby>大会<rt>たいかい</rt></ruby>は「<ruby>夏<rt>なつ</rt></ruby>の<ruby>甲子園<rt>こうしえん</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれています。<ruby>今年<rt>ことし</rt></ruby>で108<ruby>回目<rt>かいめ</rt></ruby>で、100<ruby>年以上<rt>ねんいじょう</rt></ruby>の<ruby>長<rt>なが</rt></ruby>い<ruby>歴史<rt>れきし</rt></ruby>があります。",
+   "zh": "这个大赛被称为「夏之甲子园」。今年是第108届，拥有100多年的悠久历史。",
+   "en": "This tournament is called \"Summer Koshien.\" This year is the 108th tournament, and it has a long history of more than 100 years.",
+   "t": [35.25, 48.19]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>高校<rt>こうこう</rt></ruby>のチームが、この<ruby>夏<rt>なつ</rt></ruby>、<ruby>甲子園<rt>こうしえん</rt></ruby>に<ruby>行<rt>い</rt></ruby>くために、<ruby>各地<rt>かくち</rt></ruby>で<ruby>試合<rt>しあい</rt></ruby>をしました。",
+   "zh": "全国的高中球队为了能去甲子园，今年夏天在各地进行了比赛。",
+   "en": "This summer, high school teams across the country played games in each region to go to Koshien.",
+   "t": [48.89, 58.94]
+  },
+  {
+   "ja": "そして、7<ruby>月<rt>がつ</rt></ruby>28<ruby>日<rt>にち</rt></ruby>に、<ruby>全国<rt>ぜんこく</rt></ruby>から49の<ruby>代表<rt>だいひょう</rt></ruby>の<ruby>学校<rt>がっこう</rt></ruby>が<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "然后，在7月28日，来自全国的49所代表学校确定了下来。",
+   "en": "Then, on July 28, the 49 schools representing the whole country were decided.",
+   "t": [59.64, 69.58]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>には、どの<ruby>学校<rt>がっこう</rt></ruby>とどの<ruby>学校<rt>がっこう</rt></ruby>が<ruby>試合<rt>しあい</rt></ruby>をするかを<ruby>決<rt>き</rt></ruby>める<ruby>抽選会<rt>ちゅうせんかい</rt></ruby>があります。<ruby>今年<rt>ことし</rt></ruby>から、<ruby>抽選会<rt>ちゅうせんかい</rt></ruby>はオンラインで<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "8月1日将举行抽签会，决定哪些学校之间进行比赛。从今年开始，抽签会将在线上举行。",
+   "en": "On August 1, there will be a draw to decide which schools will play each other. Starting this year, the draw will be held online.",
+   "t": [70.28, 86.12]
+  },
+  {
+   "ja": "<ruby>甲子園<rt>こうしえん</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>の<ruby>風物詩<rt>ふうぶつし</rt></ruby>です。<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>がテレビで<ruby>試合<rt>しあい</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、<ruby>応援<rt>おうえん</rt></ruby>します。",
+   "zh": "甲子园是日本夏天的风物诗。很多人通过电视观看比赛，为球队加油。",
+   "en": "Koshien is a symbol of summer in Japan. Many people watch the games on TV and cheer.",
+   "t": [86.82, 98.08]
+  },
+  {
+   "ja": "<ruby>負<rt>ま</rt></ruby>けたチームの<ruby>選手<rt>せんしゅ</rt></ruby>が、<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>に、<ruby>球場<rt>きゅうじょう</rt></ruby>の<ruby>土<rt>つち</rt></ruby>を<ruby>持<rt>も</rt></ruby>って<ruby>帰<rt>かえ</rt></ruby>ることも<ruby>有名<rt>ゆうめい</rt></ruby>です。",
+   "zh": "输掉比赛的球队选手把球场的泥土带回家留作纪念，这也非常有名。",
+   "en": "It is also famous that players on losing teams take home soil from the stadium as a memento.",
+   "t": [98.78, 107.8]
+  },
+  {
+   "ja": "<ruby>大会<rt>たいかい</rt></ruby>の<ruby>決勝<rt>けっしょう</rt></ruby>は8<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>です。<ruby>日本一<rt>にほんいち</rt></ruby>の<ruby>高校<rt>こうこう</rt></ruby>が<ruby>決<rt>き</rt></ruby>まります。",
+   "zh": "大赛的决赛在8月22日举行。届时将决出日本第一的高中。",
+   "en": "The final of the tournament is on August 22. The best high school in Japan will be decided.",
+   "t": [108.5, 118.22]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>はとても<ruby>暑<rt>あつ</rt></ruby>いです。<ruby>選手<rt>せんしゅ</rt></ruby>も、<ruby>応援<rt>おうえん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>も、<ruby>熱中<rt>ねっちゅう</rt></ruby><ruby>症<rt>しょう</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "今年夏天非常炎热。无论是选手还是加油的观众，都请注意预防中暑。",
+   "en": "This summer is very hot. Players and fans alike, please be careful of heatstroke.",
+   "t": [118.92, 130.2]
+  }
+ ]
+}

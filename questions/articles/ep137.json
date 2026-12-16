@@ -1,0 +1,87 @@
+{
+ "id": "ep137",
+ "lv": "N5-N4",
+ "date": "2026-08-24",
+ "title": "男鹿水族館のホッキョクグマにジャンボスイカのプレゼント",
+ "zh": "男鹿水族馆北极熊收到巨型西瓜礼物",
+ "en": "Polar bear at Oga Aquarium gets a jumbo watermelon",
+ "words": [
+  ["水族館", "すいぞくかん", "水族馆", "aquarium"],
+  ["ホッキョクグマ", "ほっきょくぐま", "北极熊", "polar bear"],
+  ["スイカ", "すいか", "西瓜", "watermelon"],
+  ["プレゼントする", "ぷれぜんとする", "赠送；送礼物", "to give a present"],
+  ["種類", "しゅるい", "种类；品种", "kind; type"],
+  ["切る", "きる", "切", "to cut"],
+  ["少しずつ", "すこしずつ", "一点一点地", "little by little"],
+  ["もらう", "もらう", "得到；收到", "to receive; to get"],
+  ["オス", "おす", "雄性", "male (animal)"],
+  ["メス", "めす", "雌性", "female (animal)"],
+  ["冷たい", "つめたい", "凉的；冰凉的", "cold (to the touch)"],
+  ["暑い", "あつい", "热的", "hot (weather)"],
+  ["寒い", "さむい", "寒冷的", "cold (weather)"],
+  ["重さ", "おもさ", "重量", "weight"],
+  ["当てる", "あてる", "猜中", "to guess correctly"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>秋田県<rt>あきたけん</rt></ruby>の<ruby>男鹿<rt>おが</rt></ruby><ruby>市<rt>し</rt></ruby>に、「<ruby>男鹿<rt>おが</rt></ruby><ruby>水族館<rt>すいぞくかん</rt></ruby>GAO」という<ruby>水族館<rt>すいぞくかん</rt></ruby>があります。",
+   "zh": "秋田县男鹿市有一家叫「男鹿水族馆GAO」的水族馆。",
+   "en": "In Oga City, Akita Prefecture, there is an aquarium called \"Oga Aquarium GAO.\"",
+   "t": [20.44, 28.94]
+  },
+  {
+   "ja": "この<ruby>水族館<rt>すいぞくかん</rt></ruby>には、「<ruby>豪太<rt>ごうた</rt></ruby>」という<ruby>名前<rt>なまえ</rt></ruby>の、オスのホッキョクグマがいます。",
+   "zh": "这家水族馆里有一只名叫「豪太」的雄性北极熊。",
+   "en": "At this aquarium, there is a male polar bear named \"Gota.\"",
+   "t": [29.64, 37.48]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>と23<ruby>日<rt>にち</rt></ruby>、<ruby>水族館<rt>すいぞくかん</rt></ruby>は、<ruby>豪太<rt>ごうた</rt></ruby>に、とても<ruby>大<rt>おお</rt></ruby>きいスイカをプレゼントしました。",
+   "zh": "8月22日和23日，水族馆送给豪太一个非常大的西瓜。",
+   "en": "On August 22nd and 23rd, the aquarium gave Gota a very large watermelon.",
+   "t": [38.18, 49.56]
+  },
+  {
+   "ja": "スイカは、「カロライナクロス」という<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>種類<rt>しゅるい</rt></ruby>です。<ruby>大<rt>おお</rt></ruby>きいものは、100キロ<ruby>以上<rt>いじょう</rt></ruby>になります。",
+   "zh": "这种西瓜是叫「卡罗莱纳克罗斯」的特别品种。大的能长到100公斤以上。",
+   "en": "The watermelon is a special variety called \"Carolina Cross.\" Large ones weigh more than 100 kilograms.",
+   "t": [50.26, 62.09]
+  },
+  {
+   "ja": "このスイカは、<ruby>秋田県<rt>あきたけん</rt></ruby>の<ruby>横手<rt>よこて</rt></ruby><ruby>市<rt>し</rt></ruby>の、<ruby>大<rt>おお</rt></ruby>きいスイカのコンテストに<ruby>出<rt>で</rt></ruby>たものです。<ruby>地元<rt>じもと</rt></ruby>の<ruby>農業<rt>のうぎょう</rt></ruby>の<ruby>団体<rt>だんたい</rt></ruby>が、<ruby>水族館<rt>すいぞくかん</rt></ruby>にくれました。",
+   "zh": "这个西瓜参加过秋田县横手市的大西瓜比赛。当地的农业团体把它送给了水族馆。",
+   "en": "This watermelon was entered in a big watermelon contest in Yokote City, Akita Prefecture. A local agricultural group gave it to the aquarium.",
+   "t": [62.79, 77.38]
+  },
+  {
+   "ja": "スイカは、とても<ruby>大<rt>おお</rt></ruby>きいですから、スタッフが<ruby>切<rt>き</rt></ruby>って、<ruby>豪太<rt>ごうた</rt></ruby>に<ruby>少<rt>すこ</rt></ruby>しずつあげました。",
+   "zh": "因为西瓜非常大，工作人员把它切开，一点一点地喂给豪太。",
+   "en": "Because the watermelon was so big, the staff cut it up and gave it to Gota little by little.",
+   "t": [78.08, 87.44]
+  },
+  {
+   "ja": "メスのホッキョクグマの「モモ」も、スイカをもらいました。",
+   "zh": "雌性北极熊「モモ」也得到了西瓜。",
+   "en": "A female polar bear, \"Momo,\" also received some watermelon.",
+   "t": [88.14, 94.14]
+  },
+  {
+   "ja": "ホッキョクグマは、<ruby>寒<rt>さむ</rt></ruby>い<ruby>北<rt>きた</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>の<ruby>動物<rt>どうぶつ</rt></ruby>です。<ruby>日本<rt>にほん</rt></ruby>の<ruby>暑<rt>あつ</rt></ruby>い<ruby>夏<rt>なつ</rt></ruby>は、<ruby>少<rt>すこ</rt></ruby>したいへんです。",
+   "zh": "北极熊是寒冷北方海洋的动物。日本炎热的夏天对它们来说有点辛苦。",
+   "en": "Polar bears are animals of the cold northern seas. Japan's hot summers are a little tough for them.",
+   "t": [94.84, 105.6]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>も、とても<ruby>暑<rt>あつ</rt></ruby>いです。<ruby>冷<rt>つめ</rt></ruby>たいスイカは、<ruby>動物<rt>どうぶつ</rt></ruby>たちへの、うれしい<ruby>夏<rt>なつ</rt></ruby>のプレゼントです。",
+   "zh": "今年夏天也非常热。冰凉的西瓜是给动物们的一份开心的夏日礼物。",
+   "en": "This summer is also very hot. Cold watermelon is a welcome summer present for the animals.",
+   "t": [106.3, 118.39]
+  },
+  {
+   "ja": "<ruby>大<rt>おお</rt></ruby>きいスイカは、<ruby>水族館<rt>すいぞくかん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に<ruby>置<rt>お</rt></ruby>いてあります。お<ruby>客<rt>きゃく</rt></ruby>さんは、スイカの<ruby>重<rt>おも</rt></ruby>さを<ruby>当<rt>あ</rt></ruby>てるクイズを<ruby>楽<rt>たの</rt></ruby>しむことができます。",
+   "zh": "大西瓜摆放在水族馆里。游客可以玩猜西瓜重量的小游戏。",
+   "en": "A large watermelon is on display inside the aquarium. Visitors can enjoy a quiz guessing the watermelon's weight.",
+   "t": [119.09, 132.44]
+  }
+ ]
+}

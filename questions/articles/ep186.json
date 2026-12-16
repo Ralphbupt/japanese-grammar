@@ -1,0 +1,106 @@
+{
+ "id": "ep186",
+ "lv": "N4-N3",
+ "date": "2026-09-26",
+ "title": "11歳の栗原悠輝、eスポーツでアジア大会最年少の金メダル",
+ "zh": "11岁栗原悠辉夺电竞金牌 成亚运会最年轻冠军",
+ "en": "11-year-old Kurihara becomes youngest Asian Games gold medalist",
+ "words": [
+  ["獲得", "かくとく", "获得", "to win; to obtain"],
+  ["史上", "しじょう", "史上", "in history; of all time"],
+  ["最年少", "さいねんしょう", "最年轻", "youngest"],
+  ["競技", "きょうぎ", "竞技；比赛项目", "competition; event"],
+  ["対戦", "たいせん", "对战", "to play against; match"],
+  ["決勝", "けっしょう", "决赛", "final (match)"],
+  ["大差", "たいさ", "悬殊的差距", "big margin"],
+  ["圧倒的", "あっとうてき", "压倒性的", "overwhelming"],
+  ["連鎖", "れんさ", "连锁；连击", "chain (combo)"],
+  ["技", "わざ", "技巧；招式", "technique; move"],
+  ["頂点", "ちょうてん", "顶点；巅峰", "top; peak"],
+  ["記録", "きろく", "纪录", "record"],
+  ["取得", "しゅとく", "取得；考取", "to acquire (a license)"],
+  ["競う", "きそう", "竞争；比拼", "to compete"],
+  ["正式", "せいしき", "正式", "official; formal"],
+  ["関心", "かんしん", "关注；兴趣", "interest; attention"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>愛知県<rt>あいちけん</rt></ruby>と<ruby>名古屋市<rt>なごやし</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれているアジア<ruby>競技大会<rt>きょうぎたいかい</rt></ruby>のeスポーツで、11<ruby>歳<rt>さい</rt></ruby>の<ruby>栗原<rt>くりはら</rt></ruby><ruby>悠輝<rt>ゆうき</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>金<rt>きん</rt></ruby>メダルを<ruby>獲得<rt>かくとく</rt></ruby>しました。",
+   "zh": "在爱知县和名古屋市举行的亚运会电子竞技项目中，11岁的栗原悠辉选手获得了金牌。",
+   "en": "In esports at the Asian Games being held in Aichi Prefecture and Nagoya, 11-year-old Yuki Kurihara won a gold medal.",
+   "t": [18.95, 32.49]
+  },
+  {
+   "ja": "<ruby>栗原<rt>くりはら</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>小学<rt>しょうがく</rt></ruby>5<ruby>年生<rt>ねんせい</rt></ruby>で、アジア<ruby>大会<rt>たいかい</rt></ruby>の<ruby>史上最年少<rt>しじょうさいねんしょう</rt></ruby>のメダリストになりました。",
+   "zh": "栗原选手是小学五年级学生，成为亚运会史上最年轻的奖牌得主。",
+   "en": "Kurihara is a fifth-grade elementary school student and became the youngest medalist in Asian Games history.",
+   "t": [33.19, 43.17]
+  },
+  {
+   "ja": "<ruby>競技<rt>きょうぎ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>われたのは、<ruby>日本<rt>にほん</rt></ruby>で<ruby>生<rt>う</rt></ruby>まれた<ruby>人気<rt>にんき</rt></ruby>のパズルゲーム「ぷよぷよ」です。",
+   "zh": "比赛使用的是诞生于日本的人气益智游戏《噗哟噗哟》。",
+   "en": "The game used in the competition was \"Puyo Puyo,\" a popular puzzle game created in Japan.",
+   "t": [43.87, 52.18]
+  },
+  {
+   "ja": "「ぷよぷよ」は、<ruby>同<rt>おな</rt></ruby>じ<ruby>色<rt>いろ</rt></ruby>のぷよを4つ<ruby>以上<rt>いじょう</rt></ruby>つなげて<ruby>消<rt>け</rt></ruby>していく、<ruby>対戦型<rt>たいせんがた</rt></ruby>のパズルゲームです。",
+   "zh": "《噗哟噗哟》是一款将4个以上相同颜色的噗哟连在一起消除的对战型益智游戏。",
+   "en": "\"Puyo Puyo\" is a head-to-head puzzle game in which you connect four or more puyo of the same color to clear them.",
+   "t": [52.88, 63.17]
+  },
+  {
+   "ja": "<ruby>決勝<rt>けっしょう</rt></ruby>で、<ruby>栗原<rt>くりはら</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>は<ruby>韓国<rt>かんこく</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>と<ruby>対戦<rt>たいせん</rt></ruby>しました。",
+   "zh": "在决赛中，栗原选手与韩国选手对战。",
+   "en": "In the final, Kurihara faced a player from South Korea.",
+   "t": [63.87, 71.12]
+  },
+  {
+   "ja": "<ruby>結果<rt>けっか</rt></ruby>は10<ruby>対<rt>たい</rt></ruby>2の<ruby>大差<rt>たいさ</rt></ruby>で、<ruby>栗原<rt>くりはら</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>圧倒的<rt>あっとうてき</rt></ruby>な<ruby>強<rt>つよ</rt></ruby>さで<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "结果以10比2的悬殊比分，栗原选手以压倒性的实力获胜。",
+   "en": "Kurihara won by a wide margin of 10 to 2, showing overwhelming strength.",
+   "t": [71.82, 80.41]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>では、15<ruby>連鎖<rt>れんさ</rt></ruby>という<ruby>大<rt>おお</rt></ruby>きな<ruby>技<rt>わざ</rt></ruby>も<ruby>決<rt>き</rt></ruby>めて、アジアの<ruby>頂点<rt>ちょうてん</rt></ruby>に<ruby>立<rt>た</rt></ruby>ちました。",
+   "zh": "比赛中他还打出了15连锁的大招，站上了亚洲之巅。",
+   "en": "In the match, Kurihara also pulled off a big 15-chain combo and stood at the top of Asia.",
+   "t": [81.11, 90.3]
+  },
+  {
+   "ja": "アジア<ruby>大会<rt>たいかい</rt></ruby>のeスポーツで、<ruby>日本<rt>にほん</rt></ruby>が<ruby>金<rt>きん</rt></ruby>メダルを<ruby>取<rt>と</rt></ruby>るのは、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "在亚运会电子竞技项目中，日本获得金牌，这还是第一次。",
+   "en": "This is the first time Japan has won a gold medal in esports at the Asian Games.",
+   "t": [91, 100.12]
+  },
+  {
+   "ja": "これまでの<ruby>最年少記録<rt>さいねんしょうきろく</rt></ruby>は、2018<ruby>年<rt>ねん</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>で12<ruby>歳<rt>さい</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>取<rt>と</rt></ruby>った、スケートボードの<ruby>銅<rt>どう</rt></ruby>メダルでした。",
+   "zh": "此前的最年少纪录是在2018年的比赛中，一名12岁选手获得的滑板铜牌。",
+   "en": "The previous youngest record was a bronze medal in skateboarding won by a 12-year-old at the 2018 Games.",
+   "t": [100.82, 113.06]
+  },
+  {
+   "ja": "<ruby>栗原<rt>くりはら</rt></ruby><ruby>選手<rt>せんしゅ</rt></ruby>はことし4<ruby>月<rt>がつ</rt></ruby>、<ruby>小学生<rt>しょうがくせい</rt></ruby>として<ruby>初<rt>はじ</rt></ruby>めて、eスポーツのプロライセンスを<ruby>取得<rt>しゅとく</rt></ruby>しました。",
+   "zh": "今年4月，栗原选手作为小学生首次取得了电子竞技的职业执照。",
+   "en": "In April this year, Kurihara became the first elementary school student to obtain a professional esports license.",
+   "t": [113.76, 124.66]
+  },
+  {
+   "ja": "eスポーツは、コンピューターゲームの<ruby>腕<rt>うで</rt></ruby>を<ruby>競<rt>きそ</rt></ruby>うスポーツで、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>人気<rt>にんき</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっています。",
+   "zh": "电子竞技是比拼电脑游戏技术的运动，在全世界人气不断高涨。",
+   "en": "Esports is a sport in which players compete in computer game skills, and it is growing in popularity around the world.",
+   "t": [125.36, 135.51]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>のアジア<ruby>大会<rt>たいかい</rt></ruby>では、eスポーツは<ruby>正式<rt>せいしき</rt></ruby>な<ruby>競技<rt>きょうぎ</rt></ruby>として<ruby>行<rt>おこな</rt></ruby>われています。",
+   "zh": "在这次亚运会上，电子竞技作为正式比赛项目进行。",
+   "en": "At these Asian Games, esports is being held as an official event.",
+   "t": [136.21, 145.07]
+  },
+  {
+   "ja": "11<ruby>歳<rt>さい</rt></ruby>のチャンピオンの<ruby>誕生<rt>たんじょう</rt></ruby>で、<ruby>日本<rt>にほん</rt></ruby>のeスポーツへの<ruby>関心<rt>かんしん</rt></ruby>は、さらに<ruby>高<rt>たか</rt></ruby>まりそうです。",
+   "zh": "随着11岁冠军的诞生，日本对电子竞技的关注可能会进一步提高。",
+   "en": "With the birth of an 11-year-old champion, interest in esports in Japan looks set to grow even further.",
+   "t": [145.77, 155.87]
+  }
+ ]
+}

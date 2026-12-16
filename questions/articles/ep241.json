@@ -1,0 +1,87 @@
+{
+ "id": "ep241",
+ "lv": "N5-N4",
+ "date": "2026-10-24",
+ "title": "プロ野球日本シリーズ開幕、DeNA対ソフトバンク",
+ "zh": "日本职棒总决赛开幕 DeNA对阵软银",
+ "en": "Japan Series opens with DeNA against SoftBank",
+ "words": [
+  ["今日", "きょう", "今天", "today"],
+  ["始まる", "はじまる", "开始", "to begin, to start"],
+  ["強い", "つよい", "强", "strong"],
+  ["戦う", "たたかう", "战斗，比赛", "to fight, to compete"],
+  ["今年", "ことし", "今年", "this year"],
+  ["続ける", "つづける", "继续", "to continue"],
+  ["勝つ", "かつ", "赢，获胜", "to win"],
+  ["去年", "きょねん", "去年", "last year"],
+  ["日本一", "にっぽんいち", "日本第一，日本冠军", "number one in Japan, national champion"],
+  ["前", "まえ", "之前；……前", "before; ago"],
+  ["夜", "よる", "晚上", "night, evening"],
+  ["半", "はん", "半；（时间）半", "half; thirty minutes past"],
+  ["行う", "おこなう", "举行，进行", "to hold, to carry out"],
+  ["先に", "さきに", "先，首先", "first, ahead"],
+  ["楽しみ", "たのしみ", "期待，盼望", "something to look forward to"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>、10<ruby>月<rt>がつ</rt></ruby>24<ruby>日<rt>にち</rt></ruby>から、プロ<ruby>野球<rt>やきゅう</rt></ruby>の<ruby>日本<rt>にっぽん</rt></ruby>シリーズが<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "从今天10月24日开始，职业棒球日本系列赛开幕。",
+   "en": "Starting today, October 24, professional baseball's Japan Series begins.",
+   "t": [16.38, 24.52]
+  },
+  {
+   "ja": "<ruby>日本<rt>にっぽん</rt></ruby>シリーズは、セ・リーグとパ・リーグで<ruby>一番<rt>いちばん</rt></ruby><ruby>強<rt>つよ</rt></ruby>いチームが<ruby>戦<rt>たたか</rt></ruby>う<ruby>試合<rt>しあい</rt></ruby>です。",
+   "zh": "日本系列赛是中央联盟和太平洋联盟最强的球队之间的比赛。",
+   "en": "The Japan Series is a set of games between the strongest teams of the Central League and the Pacific League.",
+   "t": [25.22, 34.6]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>横浜<rt>よこはま</rt></ruby>のDeNAと、<ruby>福岡<rt>ふくおか</rt></ruby>のソフトバンクが<ruby>戦<rt>たたか</rt></ruby>います。",
+   "zh": "今年由横滨的DeNA和福冈的软银对战。",
+   "en": "This year, Yokohama's DeNA and Fukuoka's SoftBank will face each other.",
+   "t": [35.3, 43.51]
+  },
+  {
+   "ja": "DeNAは、セ・リーグで3<ruby>位<rt>い</rt></ruby>でしたが、そのあと6<ruby>試合<rt>しあい</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "DeNA在中央联盟排名第三，但之后连续赢了6场比赛。",
+   "en": "DeNA was third in the Central League, but after that it won six games in a row.",
+   "t": [44.21, 53.52]
+  },
+  {
+   "ja": "ソフトバンクは、<ruby>去年<rt>きょねん</rt></ruby>も<ruby>日本一<rt>にっぽんいち</rt></ruby>になったチームです。",
+   "zh": "软银是去年也获得日本第一的球队。",
+   "en": "SoftBank is the team that also became Japan's champion last year.",
+   "t": [54.22, 60.49]
+  },
+  {
+   "ja": "2<ruby>年前<rt>ねんまえ</rt></ruby>の<ruby>日本<rt>にっぽん</rt></ruby>シリーズでも、この2つのチームが<ruby>戦<rt>たたか</rt></ruby>って、DeNAが<ruby>勝<rt>か</rt></ruby>ちました。",
+   "zh": "两年前的日本系列赛也是这两支球队对战，DeNA获胜。",
+   "en": "In the Japan Series two years ago, these two teams also played each other, and DeNA won.",
+   "t": [61.19, 70.48]
+  },
+  {
+   "ja": "<ruby>第<rt>だい</rt></ruby>1<ruby>戦<rt>せん</rt></ruby>は、<ruby>横浜<rt>よこはま</rt></ruby>スタジアムで、<ruby>夜<rt>よる</rt></ruby>6<ruby>時半<rt>じはん</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "第一场比赛在横滨球场，晚上6点半开始。",
+   "en": "Game 1 starts at 6:30 p.m. at Yokohama Stadium.",
+   "t": [71.18, 79.17]
+  },
+  {
+   "ja": "<ruby>第<rt>だい</rt></ruby>3<ruby>戦<rt>せん</rt></ruby>から<ruby>第<rt>だい</rt></ruby>5<ruby>戦<rt>せん</rt></ruby>までは、<ruby>福岡<rt>ふくおか</rt></ruby>のドームで<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "第三场到第五场比赛在福冈的巨蛋举行。",
+   "en": "Games 3 through 5 will be held at the dome in Fukuoka.",
+   "t": [79.87, 87.12]
+  },
+  {
+   "ja": "<ruby>先<rt>さき</rt></ruby>に4<ruby>回<rt>かい</rt></ruby><ruby>勝<rt>か</rt></ruby>ったチームが、<ruby>日本一<rt>にっぽんいち</rt></ruby>になります。",
+   "zh": "先赢4场的球队成为日本第一。",
+   "en": "The first team to win four games becomes Japan's champion.",
+   "t": [87.82, 93.65]
+  },
+  {
+   "ja": "どちらのチームが<ruby>勝<rt>か</rt></ruby>つか、とても<ruby>楽<rt>たの</rt></ruby>しみです。",
+   "zh": "到底哪支球队会赢，非常令人期待。",
+   "en": "It is very exciting to see which team will win.",
+   "t": [94.35, 99.92]
+  }
+ ]
+}

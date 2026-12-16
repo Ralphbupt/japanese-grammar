@@ -1,0 +1,110 @@
+{
+ "id": "ep334",
+ "lv": "N4-N3",
+ "date": "2026-12-09",
+ "title": "落雷で止まった日本一高い観覧車、1年ぶりに再開へ",
+ "zh": "因雷击停运的日本最高摩天轮，时隔一年将重新开放",
+ "en": "Japan's tallest Ferris wheel, stopped by lightning, to reopen after a year",
+ "words": [
+  ["再開する", "さいかいする", "重新开始；恢复", "to reopen; to resume"],
+  ["影響", "えいきょう", "影响", "effect; influence"],
+  ["故障する", "こしょうする", "（机器）出故障", "to break down (a machine)"],
+  ["閉じ込める", "とじこめる", "关在里面；困住", "to shut in; to trap"],
+  ["助け出す", "たすけだす", "救出", "to rescue; to help out"],
+  ["対策", "たいさく", "对策；措施", "measures; countermeasure"],
+  ["近づく", "ちかづく", "靠近；接近", "to approach; to come close"],
+  ["仕組み", "しくみ", "机制；构造", "system; mechanism"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>大阪府<rt>おおさかふ</rt></ruby><ruby>吹田市<rt>すいたし</rt></ruby>にある、<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>い<ruby>観覧車<rt>かんらんしゃ</rt></ruby>「オオサカホイール」が、15<ruby>日<rt>にち</rt></ruby>、<ruby>約<rt>やく</rt></ruby>1<ruby>年<rt>ねん</rt></ruby>ぶりに<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>再開<rt>さいかい</rt></ruby>します。",
+   "zh": "位于大阪府吹田市的日本最高摩天轮“大阪摩天轮”将于15日恢复营业，时隔约1年。",
+   "en": "The Osaka Wheel, Japan's tallest Ferris wheel, in Suita, Osaka Prefecture, will reopen on the 15th for the first time in about a year.",
+   "t": [14.65, 28.57]
+  },
+  {
+   "ja": "<ruby>高<rt>たか</rt></ruby>さは123メートルで、<ruby>大<rt>おお</rt></ruby>きな<ruby>商業<rt>しょうぎょう</rt></ruby><ruby>施設<rt>しせつ</rt></ruby>「エキスポシティ」の<ruby>中<rt>なか</rt></ruby>にあります。",
+   "zh": "摩天轮高123米，位于大型商业设施“EXPOCITY”内。",
+   "en": "It is 123 meters tall and stands inside Expocity, a large shopping complex.",
+   "t": [29.27, 38.82]
+  },
+  {
+   "ja": "<ruby>観覧車<rt>かんらんしゃ</rt></ruby>には72のゴンドラがあって、1<ruby>周<rt>しゅう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>18<ruby>分<rt>ふん</rt></ruby>です。",
+   "zh": "摩天轮有72个吊厢，转一圈约18分钟。",
+   "en": "The wheel has 72 gondolas, and one turn takes about 18 minutes.",
+   "t": [39.52, 47.49]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>の11<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、<ruby>雷<rt>かみなり</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で<ruby>停電<rt>ていでん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きて、<ruby>観覧車<rt>かんらんしゃ</rt></ruby>が<ruby>急<rt>きゅう</rt></ruby>に<ruby>止<rt>と</rt></ruby>まりました。",
+   "zh": "去年11月25日晚上，因雷击影响发生停电，摩天轮突然停了下来。",
+   "en": "On the night of November 25 last year, lightning caused a power cut, and the wheel suddenly stopped.",
+   "t": [48.19, 59.38]
+  },
+  {
+   "ja": "<ruby>観覧車<rt>かんらんしゃ</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かすシステムが、<ruby>故障<rt>こしょう</rt></ruby>したためです。",
+   "zh": "这是因为驱动摩天轮的系统发生了故障。",
+   "en": "This was because the system that moves the wheel broke down.",
+   "t": [60.08, 65.91]
+  },
+  {
+   "ja": "ゴンドラの<ruby>中<rt>なか</rt></ruby>には、9つのグループの<ruby>約<rt>やく</rt></ruby>20<ruby>人<rt>にん</rt></ruby>が<ruby>閉<rt>と</rt></ruby>じ<ruby>込<rt>こ</rt></ruby>められました。",
+   "zh": "9组约20人被困在吊厢里。",
+   "en": "About 20 people in 9 groups were trapped inside the gondolas.",
+   "t": [66.61, 74.67]
+  },
+  {
+   "ja": "<ruby>消防<rt>しょうぼう</rt></ruby>は、はしご<ruby>車<rt>くるま</rt></ruby>も<ruby>使<rt>つか</rt></ruby>って、<ruby>乗客<rt>じょうきゃく</rt></ruby>を<ruby>助<rt>たす</rt></ruby>け<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "消防部门还动用了云梯车，把乘客救了出来。",
+   "en": "Firefighters rescued the riders, also using ladder trucks.",
+   "t": [75.37, 82.74]
+  },
+  {
+   "ja": "<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>出<rt>で</rt></ruby>られたのは、<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>午前<rt>ごぜん</rt></ruby>2<ruby>時<rt>じ</rt></ruby>40<ruby>分<rt>ふん</rt></ruby>ごろでした。",
+   "zh": "所有人都出来时，已是第二天凌晨2点40分左右。",
+   "en": "It was around 2:40 the next morning when everyone was finally out.",
+   "t": [83.44, 91.48]
+  },
+  {
+   "ja": "<ruby>長<rt>なが</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>は<ruby>約<rt>やく</rt></ruby>9<ruby>時間<rt>じかん</rt></ruby>もゴンドラの<ruby>中<rt>なか</rt></ruby>にいましたが、けがをした<ruby>人<rt>ひと</rt></ruby>はいませんでした。",
+   "zh": "最长的人在吊厢里待了约9个小时，但没有人受伤。",
+   "en": "Some were in a gondola for as long as about 9 hours, but no one was hurt.",
+   "t": [92.18, 101.08]
+  },
+  {
+   "ja": "それから<ruby>観覧車<rt>かんらんしゃ</rt></ruby>は、1<ruby>年<rt>ねん</rt></ruby>ぐらい<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んでいました。",
+   "zh": "此后，摩天轮停业了大约1年。",
+   "en": "After that, the wheel was closed for about a year.",
+   "t": [101.78, 108.6]
+  },
+  {
+   "ja": "<ruby>運営<rt>うんえい</rt></ruby>する<ruby>会社<rt>かいしゃ</rt></ruby>は、この<ruby>間<rt>あいだ</rt></ruby>に、<ruby>安全<rt>あんぜん</rt></ruby>のための<ruby>対策<rt>たいさく</rt></ruby>を<ruby>強<rt>つよ</rt></ruby>くしました。",
+   "zh": "运营公司在此期间加强了安全措施。",
+   "en": "During that time, the operating company strengthened its safety measures.",
+   "t": [109.3, 117.7]
+  },
+  {
+   "ja": "まず、<ruby>雷<rt>かみなり</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>を、リアルタイムで<ruby>確認<rt>かくにん</rt></ruby>できるシステムを<ruby>入<rt>い</rt></ruby>れました。",
+   "zh": "首先，引进了可以实时确认雷电信息的系统。",
+   "en": "First, it brought in a system that checks lightning information in real time.",
+   "t": [118.4, 126.8]
+  },
+  {
+   "ja": "<ruby>雷<rt>かみなり</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づいてきたら、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>観覧車<rt>かんらんしゃ</rt></ruby>に<ruby>乗<rt>の</rt></ruby>せないようにします。",
+   "zh": "如果雷电靠近，就不让游客乘坐摩天轮。",
+   "en": "When lightning comes close, it will not let customers board the wheel.",
+   "t": [127.5, 135.16]
+  },
+  {
+   "ja": "また、システムが<ruby>故障<rt>こしょう</rt></ruby>しても<ruby>観覧車<rt>かんらんしゃ</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かせるように、<ruby>新<rt>あたら</rt></ruby>しい<ruby>仕組<rt>しく</rt></ruby>みも<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "另外，为了即使系统出故障也能让摩天轮转动，还建立了新的机制。",
+   "en": "It also built a new backup so the wheel can still move even if the system breaks down.",
+   "t": [135.86, 145.24]
+  },
+  {
+   "ja": "そして、<ruby>全部<rt>ぜんぶ</rt></ruby>のゴンドラに、<ruby>水<rt>みず</rt></ruby>やカイロなど、もしものときのための<ruby>物<rt>もの</rt></ruby>を<ruby>置<rt>お</rt></ruby>きました。",
+   "zh": "并且，在所有吊厢里放置了水、暖宝宝等应急物品。",
+   "en": "And it put water, heat packs and other emergency items in every gondola.",
+   "t": [145.94, 155.47]
+  }
+ ]
+}

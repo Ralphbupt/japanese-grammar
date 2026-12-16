@@ -8,6 +8,20 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-17 · 阅读和听力新增「新闻」||2026-12-17 · News to read and listen to
+
+:::zh
+每个级别的阅读和听力页多了「新闻」标签，内容来自本站的播客，每天更新。[N5](/n5-news/) 和 [N4](/n4-news/) 是用简单日语写的新闻；[N3](/n3-news/) 以上是全日语版，新闻后面有日语解说和三道问答。汉字标假名，每句都有翻译和朗读，生词点一下能查、能加入生词本。听力那边（例如 [N5 听新闻](/n5-news-audio/)）先盖住文字，听完再对照。
+
+词汇、语法、听力、阅读的练习页统一了样式：开始前能看到这一组有几题、大约几分钟。
+:::
+
+:::en
+The reading and listening pages of every level have a News tab, with stories from our podcast, updated daily. [N5](/n5-news/) and [N4](/n4-news/) are written in easy Japanese; from [N3](/n3-news/) up the stories are all in Japanese, with a talk about the news and three questions. Kanji carry furigana, every sentence has a translation and audio, and a tap on a word shows its meaning and saves it. On the listening side ([N5 news listening](/n5-news-audio/), for example) the text stays covered until you want it.
+
+The vocabulary, grammar, listening and reading practice pages now look the same, and show how many questions a set has and about how long it takes.
+:::
+
 ## 2026-12-17 · N2 和 N1 新增 209 道阅读题||2026-12-17 · 209 new reading questions for N2 and N1
 
 :::zh

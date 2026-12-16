@@ -1,0 +1,208 @@
+{
+ "id": "nh042",
+ "lv": "N3-N2",
+ "date": "2026-12-17",
+ "title": "1月の電気代、780円安くなる見通し　補助が1円から4.5円に",
+ "zh": "1月电费预计便宜780日元 补贴从1日元增至4.5日元",
+ "en": "January power bills set to fall ¥780 as subsidy jumps from ¥1 to ¥4.5",
+ "words": [
+  ["見通し", "みとおし", "预测，前景", "outlook, forecast"],
+  ["補助金", "ほじょきん", "补贴，补助金", "subsidy"],
+  ["試算", "しさん", "估算，试算", "estimate, trial calculation"],
+  ["値引き", "ねびき", "减价，打折", "discount"],
+  ["負担", "ふたん", "负担", "burden, cost borne"],
+  ["情勢", "じょうせい", "局势，形势", "situation, state of affairs"],
+  ["見直す", "みなおす", "重新审视，重新考虑", "to review, to rethink"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "東京電力の試算では、平均的な家庭の1月の電気代は、前の月よりいくら安くなりますか。",
+   "780円安くなって、8783円になります。"
+  ],
+  [
+   "燃料の値段が上がっているのに、電気代が下がるのはなぜですか。",
+   "政府の補助金が大きく増えるからです。1キロワットアワーあたり1円から4円50銭になります。"
+  ],
+  [
+   "値引きを受けるために、申し込みは必要ですか。",
+   "いいえ、必要ありません。電力会社やガス会社が、毎月の料金から値引きします。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>の<ruby>補助金<rt>ほじょきん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるため、<ruby>来年<rt>らいねん</rt></ruby>1<ruby>月<rt>がつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>電気<rt>でんき</rt></ruby>とガスの<ruby>料金<rt>りょうきん</rt></ruby>が、<ruby>全国<rt>ぜんこく</rt></ruby>のすべての<ruby>地域<rt>ちいき</rt></ruby>で<ruby>値下<rt>ねさ</rt></ruby>がりする<ruby>見通<rt>みとお</rt></ruby>しになりました。",
+   "zh": "由于政府补贴增加，明年1月使用的电费和燃气费，预计全国所有地区都将下降。",
+   "en": "Because government subsidies are increasing, electricity and gas bills for January usage are expected to fall in every region of the country.",
+   "t": [15.01, 24.21]
+  },
+  {
+   "ja": "<ruby>東京電力<rt>とうきょうでんりょく</rt></ruby>の<ruby>試算<rt>しさん</rt></ruby>によりますと、<ruby>平均的<rt>へいきんてき</rt></ruby>な<ruby>家庭<rt>かてい</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>の<ruby>電気代<rt>でんきだい</rt></ruby>は、8783<ruby>円<rt>えん</rt></ruby>になる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "据东京电力估算，普通家庭1月的电费预计为8783日元。",
+   "en": "According to Tokyo Electric Power's estimate, an average household's electricity bill for January will be about 8,783 yen.",
+   "t": [25.21, 33.51]
+  },
+  {
+   "ja": "<ruby>前<rt>まえ</rt></ruby>の<ruby>月<rt>がつ</rt></ruby>より780<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなり、2か<ruby>月<rt>げつ</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて<ruby>値下<rt>ねさ</rt></ruby>がりします。",
+   "zh": "比上个月便宜780日元，连续2个月下降。",
+   "en": "That is 780 yen less than the month before, the second monthly drop in a row.",
+   "t": [34.41, 39.51]
+  },
+  {
+   "ja": "この<ruby>試算<rt>しさん</rt></ruby>は、9<ruby>月<rt>がつ</rt></ruby>から11<ruby>月<rt>がつ</rt></ruby>に<ruby>輸入<rt>ゆにゅう</rt></ruby>した<ruby>燃料<rt>ねんりょう</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>をもとにしています。",
+   "zh": "这一估算是根据9月到11月进口燃料的价格得出的。",
+   "en": "The estimate is based on the prices of fuel imported from September to November.",
+   "t": [40.51, 45.61]
+  },
+  {
+   "ja": "<ruby>発電<rt>はつでん</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>原油<rt>げんゆ</rt></ruby>や<ruby>液化<rt>えきか</rt></ruby><ruby>天然<rt>てんねん</rt></ruby>ガス、<ruby>石炭<rt>せきたん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は、どれも<ruby>上<rt>あ</rt></ruby>がっています。",
+   "zh": "发电所用的原油、液化天然气和煤炭的价格都在上涨。",
+   "en": "The prices of the crude oil, liquefied natural gas and coal used to generate power are all rising.",
+   "t": [46.71, 51.91]
+  },
+  {
+   "ja": "それでも<ruby>電気代<rt>でんきだい</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がるのは、<ruby>補助金<rt>ほじょきん</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>増<rt>ふ</rt></ruby>えるからです。",
+   "zh": "尽管如此电费还会下降，是因为补贴大幅增加。",
+   "en": "Electricity bills are still falling because the subsidy is growing a lot.",
+   "t": [52.81, 56.71]
+  },
+  {
+   "ja": "1<ruby>月<rt>がつ</rt></ruby>は、<ruby>暖房<rt>だんぼう</rt></ruby>などで<ruby>電気<rt>でんき</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>量<rt>りょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるため、<ruby>補助<rt>ほじょ</rt></ruby>を<ruby>多<rt>おお</rt></ruby>くしています。",
+   "zh": "1月因为取暖等原因用电量增加，所以补贴也加大了。",
+   "en": "January is when people use more power for heating and so on, so the subsidy is made larger.",
+   "t": [57.91, 62.51]
+  },
+  {
+   "ja": "<ruby>電気<rt>でんき</rt></ruby>の<ruby>補助<rt>ほじょ</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>分<rt>ぶん</rt></ruby>は、1キロワットアワーあたり1<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "电费补贴方面，12月的用电量每千瓦时补贴1日元。",
+   "en": "For electricity used in December, the subsidy was 1 yen per kilowatt-hour.",
+   "t": [63.81, 68.81]
+  },
+  {
+   "ja": "これが、1<ruby>月<rt>がつ</rt></ruby>と2<ruby>月<rt>がつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>分<rt>ぶん</rt></ruby>は、4<ruby>円<rt>えん</rt></ruby>50<ruby>銭<rt>せん</rt></ruby>になります。",
+   "zh": "而1月和2月的用电量，补贴将变为4日元50钱。",
+   "en": "For electricity used in January and February, it becomes 4 yen 50 sen.",
+   "t": [69.71, 74.11]
+  },
+  {
+   "ja": "<ruby>都市<rt>とし</rt></ruby>ガスの<ruby>補助<rt>ほじょ</rt></ruby>も、1<ruby>立方<rt>りっぽう</rt></ruby>メートルあたり4<ruby>円<rt>えん</rt></ruby>から18<ruby>円<rt>えん</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えます。",
+   "zh": "城市燃气的补贴也将从每立方米4日元增加到18日元。",
+   "en": "The city gas subsidy also rises, from 4 yen to 18 yen per cubic meter.",
+   "t": [75.21, 80.01]
+  },
+  {
+   "ja": "<ruby>値引<rt>ねび</rt></ruby>きを<ruby>受<rt>う</rt></ruby>けるために、<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みをする<ruby>必要<rt>ひつよう</rt></ruby>はありません。",
+   "zh": "要享受优惠，不需要提出申请。",
+   "en": "No application is needed to get the discount.",
+   "t": [81.11, 83.91]
+  },
+  {
+   "ja": "<ruby>電力会社<rt>でんりょくがいしゃ</rt></ruby>やガス<ruby>会社<rt>かいしゃ</rt></ruby>が、<ruby>使<rt>つか</rt></ruby>った<ruby>量<rt>りょう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて、<ruby>毎月<rt>まいつき</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>から<ruby>値引<rt>ねび</rt></ruby>きします。",
+   "zh": "电力公司和燃气公司会根据用量，从每月的费用中直接扣减。",
+   "en": "Power and gas companies take the discount off each month's bill according to how much was used.",
+   "t": [84.91, 90.21]
+  },
+  {
+   "ja": "<ruby>補助<rt>ほじょ</rt></ruby>は2<ruby>月<rt>がつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う<ruby>分<rt>ぶん</rt></ruby>までで、<ruby>標準的<rt>ひょうじゅんてき</rt></ruby>な<ruby>家庭<rt>かてい</rt></ruby>では、12<ruby>月<rt>がつ</rt></ruby>からの3か<ruby>月<rt>げつ</rt></ruby>で、7000<ruby>円<rt>えん</rt></ruby>ほど<ruby>負担<rt>ふたん</rt></ruby>が<ruby>軽<rt>かる</rt></ruby>くなる<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "补贴持续到2月的用量为止，标准家庭从12月起的3个月里，负担预计可减轻约7000日元。",
+   "en": "The subsidy runs through February usage, and a standard household is expected to save about 7,000 yen over the three months from December.",
+   "t": [91.31, 99.41]
+  },
+  {
+   "ja": "ただ、<ruby>中東<rt>ちゅうとう</rt></ruby>の<ruby>情勢<rt>じょうせい</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>液化<rt>えきか</rt></ruby><ruby>天然<rt>てんねん</rt></ruby>ガスなどの<ruby>値段<rt>ねだん</rt></ruby>は<ruby>上<rt>あ</rt></ruby>がっています。",
+   "zh": "不过，受中东局势影响，液化天然气等的价格正在上涨。",
+   "en": "However, because of the situation in the Middle East, prices of liquefied natural gas and other fuels are rising.",
+   "t": [100.71, 105.61]
+  },
+  {
+   "ja": "<ruby>補助<rt>ほじょ</rt></ruby>がなくなる3<ruby>月<rt>がつ</rt></ruby><ruby>以降<rt>いこう</rt></ruby>は、<ruby>電気代<rt>でんきだい</rt></ruby>やガス<ruby>代<rt>だい</rt></ruby>が、また<ruby>上<rt>あ</rt></ruby>がるおそれもあります。",
+   "zh": "补贴结束后的3月以后，电费和燃气费可能会再次上涨。",
+   "en": "From March, when the subsidy ends, electricity and gas bills could rise again.",
+   "t": [106.51, 111.41]
+  },
+  {
+   "ja": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>暖房<rt>だんぼう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うので、<ruby>電気代<rt>でんきだい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなりやすい<ruby>季節<rt>きせつ</rt></ruby>です。",
+   "zh": "冬天要用暖气，是电费容易变高的季节。",
+   "en": "Winter is a season when electricity bills tend to rise, because we use heating.",
+   "t": [113.04, 117.24]
+  },
+  {
+   "ja": "<ruby>特<rt>とく</rt></ruby>に1<ruby>月<rt>がつ</rt></ruby>と2<ruby>月<rt>がつ</rt></ruby>は<ruby>寒<rt>さむ</rt></ruby>くて、<ruby>電気<rt>でんき</rt></ruby>をたくさん<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "特别是1月和2月很冷，用电很多。",
+   "en": "January and February in particular are cold, and we use a lot of electricity.",
+   "t": [118.04, 122.44]
+  },
+  {
+   "ja": "1キロワットアワーあたり1<ruby>円<rt>えん</rt></ruby>から、4<ruby>円<rt>えん</rt></ruby>50<ruby>銭<rt>せん</rt></ruby>へ。<ruby>補助<rt>ほじょ</rt></ruby>は4.5<ruby>倍<rt>ばい</rt></ruby>になります。",
+   "zh": "从每千瓦时1日元增加到4日元50钱，补贴变成了4.5倍。",
+   "en": "From 1 yen per kilowatt-hour to 4 yen 50 sen: the subsidy grows four and a half times.",
+   "t": [123.54, 129.44]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>補助<rt>ほじょ</rt></ruby>は、<ruby>使<rt>つか</rt></ruby>った<ruby>電気<rt>でんき</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせて<ruby>出<rt>で</rt></ruby>ます。",
+   "zh": "这次的补贴是根据用电量发放的。",
+   "en": "This subsidy is paid according to how much electricity you use.",
+   "t": [130.84, 134.14]
+  },
+  {
+   "ja": "ですから、たくさん<ruby>使<rt>つか</rt></ruby>う<ruby>家<rt>いえ</rt></ruby>ほど、<ruby>値引<rt>ねび</rt></ruby>きも<ruby>大<rt>おお</rt></ruby>きくなります。",
+   "zh": "所以，用电越多的家庭，优惠也越大。",
+   "en": "So the more a household uses, the bigger its discount.",
+   "t": [134.94, 138.74]
+  },
+  {
+   "ja": "<ruby>例<rt>たと</rt></ruby>えば、1か<ruby>月<rt>げつ</rt></ruby>に300キロワットアワー<ruby>使<rt>つか</rt></ruby>う<ruby>家<rt>いえ</rt></ruby>なら、1<ruby>月<rt>がつ</rt></ruby>の<ruby>分<rt>ぶん</rt></ruby>は1350<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなる<ruby>計算<rt>けいさん</rt></ruby>です。",
+   "zh": "比如，一个月用300千瓦时的家庭，1月份就能便宜1350日元。",
+   "en": "For example, a home that uses 300 kilowatt-hours a month would get 1,350 yen off for January.",
+   "t": [139.74, 147.94]
+  },
+  {
+   "ja": "<ruby>申<rt>もう</rt></ruby>し<ruby>込<rt>こ</rt></ruby>みはいらないので、<ruby>何<rt>なに</rt></ruby>もしなくても、<ruby>料金<rt>りょうきん</rt></ruby>から<ruby>引<rt>ひ</rt></ruby>かれます。",
+   "zh": "因为不需要申请，什么都不用做，费用里就会扣除。",
+   "en": "No application is needed, so it comes off your bill without you doing anything.",
+   "t": [149.14, 152.94]
+  },
+  {
+   "ja": "<ruby>気<rt>き</rt></ruby>をつけたいのは、<ruby>電気<rt>でんき</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>月<rt>がつ</rt></ruby>と、<ruby>料金<rt>りょうきん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う<ruby>月<rt>がつ</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>うことです。",
+   "zh": "需要注意的是，用电的月份和交费的月份不同。",
+   "en": "One thing to watch is that the month you use electricity and the month you pay for it are different.",
+   "t": [154.34, 159.54]
+  },
+  {
+   "ja": "1<ruby>月<rt>がつ</rt></ruby>に<ruby>使<rt>つか</rt></ruby>った<ruby>分<rt>ぶん</rt></ruby>は、ふつう2<ruby>月<rt>がつ</rt></ruby>ごろの<ruby>請求<rt>せいきゅう</rt></ruby>で<ruby>安<rt>やす</rt></ruby>くなります。",
+   "zh": "1月用的电，一般会在2月左右的账单上体现出便宜。",
+   "en": "What you use in January is usually discounted on the bill that comes around February.",
+   "t": [160.44, 164.14]
+  },
+  {
+   "ja": "ただ、<ruby>燃料<rt>ねんりょう</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>そのものが<ruby>下<rt>さ</rt></ruby>がったわけではありません。",
+   "zh": "不过，燃料价格本身并没有下降。",
+   "en": "But that doesn't mean fuel prices themselves have come down.",
+   "t": [165.04, 168.54]
+  },
+  {
+   "ja": "<ruby>補助<rt>ほじょ</rt></ruby>がなくなる3<ruby>月<rt>がつ</rt></ruby>からは、また<ruby>高<rt>たか</rt></ruby>くなるかもしれません。",
+   "zh": "补贴结束后的3月起，电费可能又会变贵。",
+   "en": "From March, when the subsidy ends, bills may go up again.",
+   "t": [169.24, 172.54]
+  },
+  {
+   "ja": "<ruby>請求<rt>せいきゅう</rt></ruby>のお<ruby>知<rt>し</rt></ruby>らせが<ruby>届<rt>とど</rt></ruby>いたら、<ruby>値引<rt>ねび</rt></ruby>きがいくらだったか、<ruby>見<rt>み</rt></ruby>てみるのもいいですね。",
+   "zh": "收到账单通知后，不妨看看优惠了多少。",
+   "en": "When your bill arrives, it could be worth checking how big the discount was.",
+   "t": [173.54, 177.84]
+  },
+  {
+   "ja": "<ruby>補助金<rt>ほじょきん</rt></ruby>は、<ruby>国<rt>くに</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>、つまり、みんなの<ruby>税金<rt>ぜいきん</rt></ruby>から<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "补贴来自国家的钱，也就是大家的税金。",
+   "en": "The subsidy comes from the government's money, in other words, everyone's taxes.",
+   "t": [179.34, 183.54]
+  },
+  {
+   "ja": "<ruby>安<rt>やす</rt></ruby>くなっているうちに、<ruby>暖房<rt>だんぼう</rt></ruby>の<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>を<ruby>少<rt>すこ</rt></ruby>し<ruby>見直<rt>みなお</rt></ruby>してみるのもいいかもしれません。",
+   "zh": "趁着价格便宜的时候，稍微重新审视一下取暖的使用方式，或许也不错。",
+   "en": "While bills are lower, it might be a good time to rethink a little how we use heating.",
+   "t": [184.44, 188.94]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "ep229",
+ "lv": "N5-N4",
+ "date": "2026-10-18",
+ "title": "大阪城天守閣、国の重要文化財に",
+ "zh": "大阪城天守阁被列为国家重要文化财产",
+ "en": "Osaka Castle main tower named an Important Cultural Property",
+ "words": [
+  ["天守閣", "てんしゅかく", "天守阁，城楼", "castle keep, main tower"],
+  ["重要文化財", "じゅうようぶんかざい", "重要文化财", "Important Cultural Property"],
+  ["決める", "きめる", "决定", "to decide"],
+  ["伝える", "つたえる", "传达，告诉", "to tell, to convey"],
+  ["建てる", "たてる", "建造", "to build"],
+  ["出し合う", "だしあう", "共同出（钱）", "to contribute together"],
+  ["鉄", "てつ", "铁，钢", "iron, steel"],
+  ["建物", "たてもの", "建筑物", "building"],
+  ["昔", "むかし", "从前，过去", "long ago"],
+  ["時代", "じだい", "时代", "era, period"],
+  ["焼ける", "やける", "烧毁", "to burn"],
+  ["形", "かたち", "形状", "shape, form"],
+  ["調べる", "しらべる", "调查", "to research, to check"],
+  ["博物館", "はくぶつかん", "博物馆", "museum"],
+  ["町", "まち", "城镇，街道", "town, city"],
+  ["訪れる", "おとずれる", "访问，来访", "to visit"],
+  ["一番", "いちばん", "最", "the most, number one"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>大阪城<rt>おおさかじょう</rt></ruby>の<ruby>天守閣<rt>てんしゅかく</rt></ruby>が、<ruby>国<rt>くに</rt></ruby>の<ruby>重要<rt>じゅうよう</rt></ruby><ruby>文化財<rt>ぶんかざい</rt></ruby>になることになりました。",
+   "zh": "大阪城天守阁将被定为国家重要文化财。",
+   "en": "The main tower of Osaka Castle is going to become a nationally designated Important Cultural Property.",
+   "t": [18.28, 26.06]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>、<ruby>国<rt>くに</rt></ruby>の<ruby>文化<rt>ぶんか</rt></ruby><ruby>審議会<rt>しんぎかい</rt></ruby>が<ruby>決<rt>き</rt></ruby>めて、<ruby>大臣<rt>だいじん</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>えました。",
+   "zh": "10月16日，国家文化审议会做出决定并转告了大臣。",
+   "en": "On October 16, the national Council for Cultural Affairs decided this and informed the minister.",
+   "t": [26.76, 35.28]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>天守閣<rt>てんしゅかく</rt></ruby>は、1931<ruby>年<rt>ねん</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられました。",
+   "zh": "现在的天守阁建于1931年。",
+   "en": "The current main tower was built in 1931.",
+   "t": [35.98, 43.18]
+  },
+  {
+   "ja": "<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちが、お<ruby>金<rt>かね</rt></ruby>を<ruby>出<rt>だ</rt></ruby>し<ruby>合<rt>あ</rt></ruby>って<ruby>建<rt>た</rt></ruby>てました。",
+   "zh": "是大阪的人们共同出钱建造的。",
+   "en": "The people of Osaka pooled their money to build it.",
+   "t": [43.88, 49.52]
+  },
+  {
+   "ja": "<ruby>鉄<rt>てつ</rt></ruby>とコンクリートを<ruby>使<rt>つか</rt></ruby>った、<ruby>新<rt>あたら</rt></ruby>しい<ruby>建物<rt>たてもの</rt></ruby>でした。",
+   "zh": "那是一座用钢铁和混凝土建成的新式建筑。",
+   "en": "It was a new kind of building that used steel and concrete.",
+   "t": [50.22, 56.12]
+  },
+  {
+   "ja": "<ruby>昔<rt>むかし</rt></ruby>の<ruby>天守閣<rt>てんしゅかく</rt></ruby>は、<ruby>豊臣<rt>とよとみ</rt></ruby><ruby>秀吉<rt>ひでよし</rt></ruby>の<ruby>時代<rt>じだい</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられましたが、1615<ruby>年<rt>ねん</rt></ruby>の<ruby>戦<rt>たたか</rt></ruby>いで<ruby>焼<rt>や</rt></ruby>けてしまいました。",
+   "zh": "过去的天守阁建于丰臣秀吉的时代，但在1615年的战争中被烧毁了。",
+   "en": "The old main tower was built in the time of Hideyoshi Toyotomi, but it burned down in a battle in 1615.",
+   "t": [56.82, 68.82]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>天守閣<rt>てんしゅかく</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>をよく<ruby>調<rt>しら</rt></ruby>べて<ruby>作<rt>つく</rt></ruby>られました。",
+   "zh": "现在的天守阁是在仔细研究了过去的形状后建造的。",
+   "en": "The current main tower was built after carefully studying the old shape.",
+   "t": [69.52, 76.7]
+  },
+  {
+   "ja": "<ruby>中<rt>なか</rt></ruby>は<ruby>博物館<rt>はくぶつかん</rt></ruby>になっていて、8<ruby>階<rt>かい</rt></ruby>から<ruby>大阪<rt>おおさか</rt></ruby>の<ruby>町<rt>まち</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "里面是博物馆，从8楼可以看到大阪的街景。",
+   "en": "The inside is a museum, and you can see the city of Osaka from the eighth floor.",
+   "t": [77.4, 85.92]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>の1<ruby>年間<rt>ねんかん</rt></ruby>で、およそ280<ruby>万人<rt>まんにん</rt></ruby>が<ruby>訪<rt>おとず</rt></ruby>れて、<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "最近一年里，约有280万人来访，是历来最多的。",
+   "en": "In the most recent year, about 2.8 million people visited, the most ever.",
+   "t": [86.62, 97.1]
+  },
+  {
+   "ja": "<ruby>奈良<rt>なら</rt></ruby>ホテルなど、ほかの7つの<ruby>建物<rt>たてもの</rt></ruby>も、<ruby>重要<rt>じゅうよう</rt></ruby><ruby>文化財<rt>ぶんかざい</rt></ruby>になる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "奈良酒店等其他7座建筑也预定成为重要文化财。",
+   "en": "Seven other buildings, including the Nara Hotel, are also set to become Important Cultural Properties.",
+   "t": [97.8, 106.25]
+  }
+ ]
+}

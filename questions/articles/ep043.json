@@ -1,0 +1,81 @@
+{
+ "id": "ep043",
+ "lv": "N5-N4",
+ "date": "2026-07-02",
+ "title": "東京・日本科学未来館で「大南極展」開幕、南極観測70年を記念",
+ "zh": "日本科学未来馆“大南极展”开幕 纪念南极观测70年",
+ "en": "Antarctica exhibition opens at Miraikan, marking 70 years of research",
+ "words": [
+  ["南極", "なんきょく", "南极", "Antarctica; the South Pole"],
+  ["特別展", "とくべつてん", "特别展", "special exhibition"],
+  ["始まる", "はじまる", "开始", "to begin; to start"],
+  ["観測", "かんそく", "观测", "observation (scientific)"],
+  ["記念する", "きねんする", "纪念", "to commemorate; to mark an occasion"],
+  ["会場", "かいじょう", "会场", "venue; site"],
+  ["本物", "ほんもの", "真品；实物", "the real thing; genuine article"],
+  ["触る", "さわる", "触摸；碰", "to touch"],
+  ["降る", "ふる", "（雪、雨）下", "to fall (snow or rain)"],
+  ["空気", "くうき", "空气", "air"],
+  ["隕石", "いんせき", "陨石", "meteorite"],
+  ["珍しい", "めずらしい", "稀有；罕见", "rare; unusual"],
+  ["体験する", "たいけんする", "体验", "to experience firsthand"],
+  ["展示", "てんじ", "展示；展出", "display; exhibit"],
+  ["話題", "わだい", "话题；热门话题", "topic; talk of the town"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>日本<rt>にっぽん</rt></ruby><ruby>科学<rt>かがく</rt></ruby><ruby>未来<rt>みらい</rt></ruby><ruby>館<rt>かん</rt></ruby>で、<ruby>今日<rt>きょう</rt></ruby>、7<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から<ruby>特別展<rt>とくべつてん</rt></ruby>「<ruby>大<rt>だい</rt></ruby><ruby>南極<rt>なんきょく</rt></ruby><ruby>展<rt>てん</rt></ruby>」が<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "在东京的日本科学未来馆，今天、7月1日起特别展「大南极展」开始举办。",
+   "en": "At the National Museum of Emerging Science and Innovation (Miraikan) in Tokyo, the special exhibition \"The Great Antarctica Exhibition\" begins today, July 1.",
+   "t": [20.99, 32.73]
+  },
+  {
+   "ja": "この<ruby>特別展<rt>とくべつてん</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>が<ruby>南極<rt>なんきょく</rt></ruby>の<ruby>観測<rt>かんそく</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めてから70<ruby>年<rt>ねん</rt></ruby>になるのを<ruby>記念<rt>きねん</rt></ruby>して<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "这个特别展是为纪念日本开始南极观测70周年而举办的。",
+   "en": "This special exhibition is being held to mark 70 years since Japan began its observations of Antarctica.",
+   "t": [33.43, 43.84]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>では、<ruby>南極<rt>なんきょく</rt></ruby>の<ruby>本物<rt>ほんもの</rt></ruby>の<ruby>氷<rt>こおり</rt></ruby>を<ruby>触<rt>さわ</rt></ruby>ることができます。",
+   "zh": "在会场可以触摸南极的真冰。",
+   "en": "At the venue, you can touch real Antarctic ice.",
+   "t": [44.54, 51.46]
+  },
+  {
+   "ja": "この<ruby>氷<rt>こおり</rt></ruby>は、<ruby>何千<rt>なんぜん</rt></ruby><ruby>年<rt>ねん</rt></ruby>も<ruby>前<rt>まえ</rt></ruby>に<ruby>雪<rt>ゆき</rt></ruby>として<ruby>降<rt>ふ</rt></ruby>ったものです。",
+   "zh": "这些冰是几千年前作为雪降下来的。",
+   "en": "This ice fell as snow thousands of years ago.",
+   "t": [52.16, 58.66]
+  },
+  {
+   "ja": "<ruby>地下<rt>ちか</rt></ruby>2499メートルから<ruby>取<rt>と</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した<ruby>氷<rt>こおり</rt></ruby>には、34<ruby>万年<rt>まんねん</rt></ruby><ruby>前<rt>まえ</rt></ruby>の<ruby>空気<rt>くうき</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っています。",
+   "zh": "从地下2499米取出的冰里，含有34万年前的空气。",
+   "en": "The ice taken from 2,499 meters underground contains air from 340,000 years ago.",
+   "t": [59.36, 70.11]
+  },
+  {
+   "ja": "<ruby>南極<rt>なんきょく</rt></ruby>で<ruby>見<rt>み</rt></ruby>つかった<ruby>隕石<rt>いんせき</rt></ruby>も<ruby>展示<rt>てんじ</rt></ruby>されます。<ruby>月<rt>つき</rt></ruby>や<ruby>火星<rt>かせい</rt></ruby>から<ruby>来<rt>き</rt></ruby>たと<ruby>考<rt>かんが</rt></ruby>えられる<ruby>珍<rt>めずら</rt></ruby>しい<ruby>隕石<rt>いんせき</rt></ruby>もあります。",
+   "zh": "在南极发现的陨石也将展出。还有一些被认为来自月球和火星的珍贵陨石。",
+   "en": "Meteorites found in Antarctica will also be displayed. There are also rare meteorites thought to have come from the Moon or Mars.",
+   "t": [70.81, 82.5]
+  },
+  {
+   "ja": "ブリザードと<ruby>呼<rt>よ</rt></ruby>ばれる<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>と<ruby>雪<rt>ゆき</rt></ruby>を、<ruby>体験<rt>たいけん</rt></ruby>できるコーナーもあります。",
+   "zh": "还有可以体验被称为暴风雪的强风和雪的区域。",
+   "en": "There is also a corner where you can experience the strong wind and snow called a blizzard.",
+   "t": [83.2, 90.95]
+  },
+  {
+   "ja": "ペンギンの<ruby>観測<rt>かんそく</rt></ruby>や、<ruby>美<rt>うつく</rt></ruby>しいオーロラについての<ruby>展示<rt>てんじ</rt></ruby>もあります。",
+   "zh": "还有关于企鹅观测和美丽极光的展示。",
+   "en": "There are also displays about observing penguins and about beautiful auroras.",
+   "t": [91.65, 98.8]
+  },
+  {
+   "ja": "<ruby>特別展<rt>とくべつてん</rt></ruby>は9<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>まで<ruby>開<rt>ひら</rt></ruby>かれます。<ruby>夏休<rt>なつやす</rt></ruby>みの<ruby>自由研究<rt>じゆうけんきゅう</rt></ruby>にもぴったりだと、<ruby>話題<rt>わだい</rt></ruby>になっています。",
+   "zh": "特别展将举办到9月27日。据说很适合暑假的自由研究，成为热门话题。",
+   "en": "The special exhibition runs until September 27. It is getting attention as a perfect fit for summer vacation independent research projects.",
+   "t": [99.5, 112.39]
+  }
+ ]
+}

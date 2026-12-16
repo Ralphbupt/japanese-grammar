@@ -1,0 +1,110 @@
+{
+ "id": "ep346",
+ "lv": "N4-N3",
+ "date": "2026-12-15",
+ "title": "東京駅に「駅ポストスクエア」、旅の思い出を手紙で送る",
+ "zh": "东京站将开设“车站邮筒广场”，把旅行回忆写成信寄出",
+ "en": "Tokyo Station opens a spot to write and mail letters about your trip",
+ "words": [
+  ["思い出", "おもいで", "回忆", "memory; memories"],
+  ["改札", "かいさつ", "检票口", "ticket gate"],
+  ["記念", "きねん", "纪念", "commemoration; memorial"],
+  ["用意する", "ようい", "准备", "to prepare; to provide"],
+  ["消印", "けしいん", "邮戳", "postmark"],
+  ["途中", "とちゅう", "途中", "on the way; in the middle of"],
+  ["手書き", "てがき", "手写", "handwriting; handwritten"],
+  ["広げる", "ひろげる", "扩大；推广", "to spread; to expand"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>と<ruby>日本<rt>にっぽん</rt></ruby><ruby>郵便<rt>ゆうびん</rt></ruby>は<ruby>14日<rt>じゅうよっか</rt></ruby>、<ruby>東京駅<rt>とうきょうえき</rt></ruby>に「<ruby>駅<rt>えき</rt></ruby>ポストスクエア」という<ruby>新<rt>あたら</rt></ruby>しい<ruby>場所<rt>ばしょ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JR东日本和日本邮政于14日宣布，将在东京站开设一个名为“车站邮筒广场”的新空间。",
+   "en": "JR East and Japan Post announced on the 14th that they will create a new space called \"Eki Post Square\" at Tokyo Station.",
+   "t": [15.37, 29.17]
+  },
+  {
+   "ja": "<ruby>旅<rt>たび</rt></ruby>の<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>で</rt></ruby>を<ruby>手紙<rt>てがみ</rt></ruby>に<ruby>書<rt>か</rt></ruby>いて、その<ruby>場<rt>ば</rt></ruby>で<ruby>送<rt>おく</rt></ruby>ることができる<ruby>場所<rt>ばしょ</rt></ruby>です。",
+   "zh": "在这里可以把旅行的回忆写成信，并当场寄出。",
+   "en": "It is a place where you can write your travel memories in a letter and send it right there.",
+   "t": [29.87, 37.26]
+  },
+  {
+   "ja": "<ruby>場所<rt>ばしょ</rt></ruby>は、<ruby>東京駅<rt>とうきょうえき</rt></ruby>の<ruby>改札<rt>かいさつ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の、<ruby>丸<rt>まる</rt></ruby>の<ruby>内<rt>うち</rt></ruby><ruby>側<rt>がわ</rt></ruby>の<ruby>通路<rt>つうろ</rt></ruby>です。",
+   "zh": "地点位于东京站检票口内、丸之内一侧的通道。",
+   "en": "It is in the passage on the Marunouchi side, inside the ticket gates of Tokyo Station.",
+   "t": [37.96, 46.05]
+  },
+  {
+   "ja": "オープンは12<ruby>月<rt>がつ</rt></ruby><ruby>20日<rt>はつか</rt></ruby>です。この<ruby>日<rt>ひ</rt></ruby>は、<ruby>東京駅<rt>とうきょうえき</rt></ruby>が<ruby>開業<rt>かいぎょう</rt></ruby>した<ruby>記念<rt>きねん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>です。",
+   "zh": "开业时间是12月20日。这一天是东京站开业的纪念日。",
+   "en": "It opens on December 20, the anniversary of the day Tokyo Station opened.",
+   "t": [46.75, 57]
+  },
+  {
+   "ja": "<ruby>自動販売機<rt>じどうはんばいき</rt></ruby>では、ここでしか<ruby>買<rt>か</rt></ruby>えないデザインのポストカードや<ruby>切手<rt>きって</rt></ruby>を<ruby>売<rt>う</rt></ruby>ります。",
+   "zh": "自动售货机将出售只有在这里才能买到的限定设计明信片和邮票。",
+   "en": "Vending machines will sell postcards and stamps with designs you can only buy here.",
+   "t": [57.7, 66.32]
+  },
+  {
+   "ja": "Suicaのペンギンのグッズや、<ruby>丸<rt>まる</rt></ruby>の<ruby>内<rt>うち</rt></ruby>の<ruby>駅舎<rt>えきしゃ</rt></ruby>のグッズも<ruby>買<rt>か</rt></ruby>うことができます。",
+   "zh": "还可以买到Suica企鹅的周边商品，以及丸之内站舍的周边商品。",
+   "en": "You can also buy goods featuring the Suica penguin and the Marunouchi station building.",
+   "t": [67.02, 75.25]
+  },
+  {
+   "ja": "<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>くための<ruby>机<rt>つくえ</rt></ruby>とペンも<ruby>用意<rt>ようい</rt></ruby>されます。",
+   "zh": "现场还会准备用来写信的桌子和笔。",
+   "en": "Desks and pens for writing letters will also be provided.",
+   "t": [75.95, 81.4]
+  },
+  {
+   "ja": "<ruby>手紙<rt>てがみ</rt></ruby>やはがきに<ruby>自由<rt>じゆう</rt></ruby>に<ruby>押<rt>お</rt></ruby>せるスタンプも、<ruby>準備<rt>じゅんび</rt></ruby>ができたら<ruby>置<rt>お</rt></ruby>かれる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "可以随意盖在信件和明信片上的印章，也将在准备好后设置。",
+   "en": "A stamp that you can freely press onto letters and postcards is also set to be added once it is ready.",
+   "t": [82.1, 90.4]
+  },
+  {
+   "ja": "<ruby>書<rt>か</rt></ruby>いた<ruby>手紙<rt>てがみ</rt></ruby>は、<ruby>特別<rt>とくべつ</rt></ruby>なデザインの<ruby>郵便<rt>ゆうびん</rt></ruby>ポストに<ruby>入<rt>い</rt></ruby>れて<ruby>送<rt>おく</rt></ruby>ります。",
+   "zh": "写好的信投进特别设计的邮筒寄出。",
+   "en": "Letters you write are sent by putting them into a specially designed mailbox.",
+   "t": [91.1, 98.68]
+  },
+  {
+   "ja": "ポストに<ruby>入<rt>い</rt></ruby>れた<ruby>手紙<rt>てがみ</rt></ruby>には、<ruby>東京駅<rt>とうきょうえき</rt></ruby>の<ruby>絵<rt>え</rt></ruby>がかかれた<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>消印<rt>けしいん</rt></ruby>が<ruby>押<rt>お</rt></ruby>されます。",
+   "zh": "投进邮筒的信件会被盖上画有东京站图案的特别邮戳。",
+   "en": "Letters put in the mailbox will get a special postmark with a picture of Tokyo Station.",
+   "t": [99.38, 108.26]
+  },
+  {
+   "ja": "ただし、12<ruby>月<rt>がつ</rt></ruby><ruby>20日<rt>はつか</rt></ruby>から1<ruby>月<rt>がつ</rt></ruby><ruby>7日<rt>なのか</rt></ruby>までにこのポストに<ruby>入<rt>い</rt></ruby>れた<ruby>年賀状<rt>ねんがじょう</rt></ruby>には、この<ruby>消印<rt>けしいん</rt></ruby>は<ruby>押<rt>お</rt></ruby>されません。",
+   "zh": "不过，12月20日至1月7日期间投进这个邮筒的贺年卡，不会盖这个邮戳。",
+   "en": "However, New Year's cards put in this mailbox from December 20 to January 7 will not get this postmark.",
+   "t": [108.96, 120.58]
+  },
+  {
+   "ja": "<ruby>家族<rt>かぞく</rt></ruby>や<ruby>友達<rt>ともだち</rt></ruby>だけでなく、<ruby>旅<rt>たび</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>で<ruby>感<rt>かん</rt></ruby>じたことを、<ruby>自分<rt>じぶん</rt></ruby>に<ruby>書<rt>か</rt></ruby>いて<ruby>送<rt>おく</rt></ruby>ることもできます。",
+   "zh": "不仅可以写给家人和朋友，也可以把旅途中的感受写给自己寄出去。",
+   "en": "You can write not only to family and friends, but also to yourself about what you felt during your trip.",
+   "t": [121.28, 131.12]
+  },
+  {
+   "ja": "2つの<ruby>会社<rt>かいしゃ</rt></ruby>は、デジタルやAIが<ruby>広<rt>ひろ</rt></ruby>がる<ruby>中<rt>なか</rt></ruby>で、<ruby>手書<rt>てが</rt></ruby>きの<ruby>温<rt>あたた</rt></ruby>かさを<ruby>感<rt>かん</rt></ruby>じてほしいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "两家公司表示，在数字化和AI日益普及的今天，希望人们感受到手写的温暖。",
+   "en": "The two companies say that as digital tools and AI spread, they want people to feel the warmth of handwriting.",
+   "t": [131.82, 142.72]
+  },
+  {
+   "ja": "これから、ここで<ruby>売<rt>う</rt></ruby>るポストカードの<ruby>一部<rt>いちぶ</rt></ruby>を、<ruby>新幹線<rt>しんかんせん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でも<ruby>売<rt>う</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "今后还计划在新干线车内出售这里的部分明信片。",
+   "en": "Going forward, they plan to sell some of the postcards sold here on Shinkansen trains as well.",
+   "t": [143.42, 152.1]
+  },
+  {
+   "ja": "また、<ruby>東京駅<rt>とうきょうえき</rt></ruby>で<ruby>使<rt>つか</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>の<ruby>様子<rt>ようす</rt></ruby>を<ruby>見<rt>み</rt></ruby>て、ほかの<ruby>大<rt>おお</rt></ruby>きな<ruby>駅<rt>えき</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>げることも<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "另外，他们还会根据东京站的使用情况，考虑推广到其他大型车站。",
+   "en": "They are also considering expanding it to other major stations, depending on how people use it at Tokyo Station.",
+   "t": [152.8, 163.1]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "ep084",
+ "lv": "N4-N3",
+ "date": "2026-07-23",
+ "title": "新型ロケット「イプシロンS」の燃焼試験が成功",
+ "zh": "新型火箭“艾普西隆S”燃烧试验成功",
+ "en": "New Epsilon S rocket passes combustion test",
+ "words": [
+  ["燃焼", "ねんしょう", "燃烧", "combustion; burning"],
+  ["試験", "しけん", "试验；测试", "test"],
+  ["行う", "おこなう", "举行；进行", "to carry out; to hold"],
+  ["発表", "はっぴょう", "发表；公布", "announcement"],
+  ["正常に", "せいじょうに", "正常地", "normally; without problems"],
+  ["固体燃料", "こたいねんりょう", "固体燃料", "solid fuel"],
+  ["開発", "かいはつ", "开发；研制", "development"],
+  ["順調", "じゅんちょう", "顺利", "going smoothly"],
+  ["爆発", "ばくはつ", "爆炸", "explosion"],
+  ["原因", "げんいん", "原因", "cause"],
+  ["遅れる", "おくれる", "延迟；耽误", "to be delayed"],
+  ["見直す", "みなおす", "重新审视；修改", "to review; to revise"],
+  ["担当者", "たんとうしゃ", "负责人", "person in charge"],
+  ["打ち上げ", "うちあげ", "发射", "launch (of a rocket)"],
+  ["目指す", "めざす", "以…为目标", "to aim for"],
+  ["人工衛星", "じんこうえいせい", "人造卫星", "artificial satellite"],
+  ["期待", "きたい", "期待", "expectation; hope"]
+ ],
+ "s": [
+  {
+   "ja": "JAXA・<ruby>宇宙<rt>うちゅう</rt></ruby><ruby>航空<rt>こうくう</rt></ruby><ruby>研究開発機構<rt>けんきゅうかいはつきこう</rt></ruby>は7<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しいロケット「イプシロンS」のエンジンの<ruby>燃焼試験<rt>ねんしょうしけん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>い、<ruby>無事<rt>ぶじ</rt></ruby>に<ruby>終<rt>お</rt></ruby>わったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JAXA（宇宙航空研究开发机构）7月23日对新型火箭“Epsilon S”的发动机进行了燃烧试验，并宣布试验顺利结束。",
+   "en": "On July 23rd, JAXA, the Japan Aerospace Exploration Agency, announced that it had carried out a firing test of the engine for its new rocket \"Epsilon S,\" and that the test ended safely.",
+   "t": [24.95, 42.71]
+  },
+  {
+   "ja": "<ruby>試験<rt>しけん</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby>9<ruby>時<rt>じ</rt></ruby>から、<ruby>鹿児島県<rt>かごしまけん</rt></ruby>の<ruby>種子島<rt>たねがしま</rt></ruby><ruby>宇宙<rt>うちゅう</rt></ruby>センターで<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "试验于上午9点开始，在鹿儿岛县的种子岛宇宙中心进行。",
+   "en": "The test was held from 9 a.m. at the Tanegashima Space Center in Kagoshima Prefecture.",
+   "t": [43.41, 51.96]
+  },
+  {
+   "ja": "<ruby>試験<rt>しけん</rt></ruby>をしたのは、ロケットの2<ruby>段目<rt>だんめ</rt></ruby>のエンジンで、「M-35a」と<ruby>呼<rt>よ</rt></ruby>ばれています。",
+   "zh": "接受试验的是火箭的第二级发动机，名为“M-35a”。",
+   "en": "The engine tested was the rocket's second-stage engine, called \"M-35a.\"",
+   "t": [52.66, 62.4]
+  },
+  {
+   "ja": "エンジンは<ruby>計画<rt>けいかく</rt></ruby>どおり、<ruby>約<rt>やく</rt></ruby>130<ruby>秒間<rt>びょうかん</rt></ruby>、<ruby>正常<rt>せいじょう</rt></ruby>に<ruby>燃<rt>も</rt></ruby>え<ruby>続<rt>つづ</rt></ruby>け、<ruby>良<rt>よ</rt></ruby>い<ruby>結果<rt>けっか</rt></ruby>が<ruby>得<rt>え</rt></ruby>られたということです。",
+   "zh": "据悉，发动机按计划正常燃烧了约130秒，取得了良好的结果。",
+   "en": "The engine burned normally for about 130 seconds as planned, and good results were obtained.",
+   "t": [63.1, 74.55]
+  },
+  {
+   "ja": "イプシロンSは、<ruby>固体<rt>こたい</rt></ruby><ruby>燃料<rt>ねんりょう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>日本<rt>にほん</rt></ruby>の<ruby>小型<rt>こがた</rt></ruby>ロケットで、JAXAなどが<ruby>開発<rt>かいはつ</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めています。",
+   "zh": "Epsilon S是使用固体燃料的日本小型火箭，由JAXA等机构推进研制。",
+   "en": "Epsilon S is a small Japanese rocket that uses solid fuel, and JAXA and others are developing it.",
+   "t": [75.25, 86.26]
+  },
+  {
+   "ja": "しかし、これまでの<ruby>開発<rt>かいはつ</rt></ruby>は、<ruby>順調<rt>じゅんちょう</rt></ruby>ではありませんでした。",
+   "zh": "然而，此前的研制过程并不顺利。",
+   "en": "However, development so far has not gone smoothly.",
+   "t": [86.96, 93.95]
+  },
+  {
+   "ja": "2023<ruby>年<rt>ねん</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>、<ruby>秋田県<rt>あきたけん</rt></ruby>の<ruby>実験場<rt>じっけんじょう</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われた<ruby>燃焼試験<rt>ねんしょうしけん</rt></ruby>で、エンジンが<ruby>爆発<rt>ばくはつ</rt></ruby>しました。",
+   "zh": "2023年7月，在秋田县试验场进行的燃烧试验中，发动机发生了爆炸。",
+   "en": "In July 2023, the engine exploded during a firing test at a test site in Akita Prefecture.",
+   "t": [94.65, 105.95]
+  },
+  {
+   "ja": "2024<ruby>年<rt>ねん</rt></ruby>11<ruby>月<rt>がつ</rt></ruby>には、<ruby>種子島<rt>たねがしま</rt></ruby>での<ruby>試験<rt>しけん</rt></ruby>でも<ruby>爆発<rt>ばくはつ</rt></ruby>が<ruby>起<rt>お</rt></ruby>きて、<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げの<ruby>計画<rt>けいかく</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>遅<rt>おく</rt></ruby>れていました。",
+   "zh": "2024年11月，在种子岛的试验中也发生了爆炸，发射计划因此大幅推迟。",
+   "en": "In November 2024, an explosion also occurred during a test on Tanegashima, and the launch plan had been greatly delayed.",
+   "t": [106.65, 119.23]
+  },
+  {
+   "ja": "JAXAは<ruby>事故<rt>じこ</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べて、エンジンの<ruby>設計<rt>せっけい</rt></ruby>や<ruby>材料<rt>ざいりょう</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>してきました。",
+   "zh": "JAXA调查了事故原因，并一直在重新审视发动机的设计和材料。",
+   "en": "JAXA investigated the causes of the accidents and has been reviewing the engine's design and materials.",
+   "t": [119.93, 128.42]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>は、<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げの<ruby>前<rt>まえ</rt></ruby>の、<ruby>最後<rt>さいご</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>試験<rt>しけん</rt></ruby>でした。",
+   "zh": "这次试验是发射前最后一项重大试验。",
+   "en": "This test was the last major test before launch.",
+   "t": [129.12, 136.68]
+  },
+  {
+   "ja": "<ruby>試験<rt>しけん</rt></ruby>を<ruby>見守<rt>みまも</rt></ruby>った<ruby>担当者<rt>たんとうしゃ</rt></ruby>は「ほっとした」と<ruby>話<rt>はな</rt></ruby>し、<ruby>喜<rt>よろこ</rt></ruby>びの<ruby>声<rt>こえ</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がりました。",
+   "zh": "关注试验的负责人表示“松了一口气”，喜悦之声不断传开。",
+   "en": "The staff who watched the test said, \"We are relieved,\" and voices of joy spread.",
+   "t": [137.38, 146.46]
+  },
+  {
+   "ja": "JAXAは<ruby>今後<rt>こんご</rt></ruby>、<ruby>実際<rt>じっさい</rt></ruby>に<ruby>飛<rt>と</rt></ruby>ぶためのエンジンを<ruby>作<rt>つく</rt></ruby>り、2026<ruby>年度中<rt>ねんどちゅう</rt></ruby>に1<ruby>号機<rt>ごうき</rt></ruby>の<ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げを<ruby>目指<rt>めざ</rt></ruby>します。",
+   "zh": "JAXA今后将制造实际飞行用的发动机，力争在2026年度内发射1号机。",
+   "en": "JAXA will now build the engine for actual flight and aims to launch the first rocket within fiscal 2026.",
+   "t": [147.16, 158.96]
+  },
+  {
+   "ja": "イプシロンSは、<ruby>小<rt>ちい</rt></ruby>さな<ruby>人工衛星<rt>じんこうえいせい</rt></ruby>を<ruby>安<rt>やす</rt></ruby>く<ruby>宇宙<rt>うちゅう</rt></ruby>に<ruby>運<rt>はこ</rt></ruby>ぶロケットとして、<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "人们期待Epsilon S成为能以低成本将小型人造卫星送入太空的火箭。",
+   "en": "Epsilon S is expected to be a rocket that carries small satellites into space cheaply.",
+   "t": [159.66, 170.25]
+  }
+ ]
+}

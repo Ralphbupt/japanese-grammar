@@ -1,0 +1,185 @@
+{
+ "id": "nh008",
+ "lv": "N3-N2",
+ "date": "2026-11-13",
+ "title": "丸亀製麺、かけうどん390円に　創業以来初の値下げ",
+ "zh": "丸龟制面清汤乌冬降至390日元，创业以来首次降价",
+ "en": "Marugame Seimen cuts kake udon to ¥390 in its first-ever price cut",
+ "words": [
+  ["値下げ", "ねさげ", "降价", "price cut"],
+  ["創業", "そうぎょう", "创业，创立", "founding of a business"],
+  ["人件費", "じんけんひ", "人工费，人力成本", "labor costs"],
+  ["外食", "がいしょく", "外出就餐", "eating out"],
+  ["先がける", "さきがける", "领先，抢先", "to be ahead of, to lead the way"],
+  ["薬味", "やくみ", "佐料（葱、姜等）", "condiments (green onion, ginger, etc.)"],
+  ["品目", "ひんもく", "品种，种类", "item (counted in lists)"],
+  ["節約", "せつやく", "节约，节省", "saving, cutting back"]
+ ],
+ "talk": 13,
+ "quiz": [
+  [
+   "かけうどんの並は、いくらからいくらになりますか。",
+   "440円から390円になります。"
+  ],
+  [
+   "丸亀製麺がうどんを値下げするのは、何回目ですか。",
+   "創業以来、初めてです。"
+  ],
+  [
+   "社長は、何に先がけて値下げをすると話しましたか。",
+   "来年4月から、外食を除く食料品の消費税が下がる可能性があることです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "うどんチェーンの<ruby>丸亀<rt>まるがめ</rt></ruby><ruby>製麺<rt>せいめん</rt></ruby>が、<ruby>人気<rt>にんき</rt></ruby>のうどん5<ruby>品<rt>ひん</rt></ruby>を<ruby>値下<rt>ねさ</rt></ruby>げすると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "乌冬面连锁店丸龟制面宣布，将下调5款人气乌冬面的价格。",
+   "en": "The udon chain Marugame Seimen has announced it will cut the prices of five popular udon dishes.",
+   "t": [15.4, 21.2]
+  },
+  {
+   "ja": "<ruby>値下<rt>ねさ</rt></ruby>げは<ruby>今月<rt>こんげつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>からで、<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "降价从本月25日开始，在全国门店实施。",
+   "en": "The price cuts start on the 25th of this month at its shops nationwide.",
+   "t": [22, 26.3]
+  },
+  {
+   "ja": "いちばん<ruby>安<rt>やす</rt></ruby>い「かけうどん」の<ruby>並<rt>なみ</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>の440<ruby>円<rt>えん</rt></ruby>から390<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "最便宜的“清汤乌冬”普通份，将从现在的440日元降到390日元。",
+   "en": "The cheapest dish, a regular kake udon, will go from 440 yen to 390 yen.",
+   "t": [27.8, 33.4]
+  },
+  {
+   "ja": "「<ruby>釜玉<rt>かまたま</rt></ruby>うどん」は550<ruby>円<rt>えん</rt></ruby>から490<ruby>円<rt>えん</rt></ruby>になり、60<ruby>円安<rt>えんやす</rt></ruby>くなります。",
+   "zh": "“釜玉乌冬”将从550日元降到490日元，便宜60日元。",
+   "en": "Kamatama udon will go from 550 yen to 490 yen, 60 yen cheaper.",
+   "t": [34.4, 40.4]
+  },
+  {
+   "ja": "ほかに、「きつねうどん」や「<ruby>焼<rt>や</rt></ruby>きたて<ruby>肉<rt>にく</rt></ruby>うどん」なども、50<ruby>円<rt>えん</rt></ruby>ずつ<ruby>安<rt>やす</rt></ruby>くなります。",
+   "zh": "此外，“油豆腐乌冬”和“现烤牛肉乌冬”等也各便宜50日元。",
+   "en": "Others, such as kitsune udon and freshly grilled beef udon, will each be 50 yen cheaper.",
+   "t": [41.7, 46.6]
+  },
+  {
+   "ja": "<ruby>丸亀<rt>まるがめ</rt></ruby><ruby>製麺<rt>せいめん</rt></ruby>がうどんを<ruby>値下<rt>ねさ</rt></ruby>げするのは、<ruby>創業<rt>そうぎょう</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "这是丸龟制面创业以来首次下调乌冬面价格。",
+   "en": "It is the first time since the company was founded that Marugame Seimen has cut its udon prices.",
+   "t": [47.7, 52]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、うどんの<ruby>量<rt>りょう</rt></ruby>や<ruby>材料<rt>ざいりょう</rt></ruby>、<ruby>店<rt>みせ</rt></ruby>で<ruby>粉<rt>こな</rt></ruby>から<ruby>打<rt>う</rt></ruby>つ<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>は<ruby>変<rt>か</rt></ruby>えないと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "公司表示，乌冬面的分量、原料以及在店里用面粉现做的方法都不会改变。",
+   "en": "The company says it will not change the amount of udon, the ingredients, or the way it makes noodles from flour in each shop.",
+   "t": [53.1, 59]
+  },
+  {
+   "ja": "<ruby>山口<rt>やまぐち</rt></ruby><ruby>寛<rt>ひろし</rt></ruby><ruby>社長<rt>しゃちょう</rt></ruby>は、<ruby>食材<rt>しょくざい</rt></ruby>やエネルギー、<ruby>人件費<rt>じんけんひ</rt></ruby>など、ここ<ruby>数年<rt>すうねん</rt></ruby>、あらゆるコストが<ruby>上<rt>あ</rt></ruby>がり<ruby>続<rt>つづ</rt></ruby>けていると<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "山口宽社长表示，食材、能源、人工费等各种成本这几年一直在上涨。",
+   "en": "President Hiroshi Yamaguchi said that all kinds of costs, such as food, energy and labor, have kept rising in recent years.",
+   "t": [60.3, 68.6]
+  },
+  {
+   "ja": "そのうえで、<ruby>来年<rt>らいねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から、<ruby>外食<rt>がいしょく</rt></ruby>を<ruby>除<rt>のぞ</rt></ruby>く<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がる<ruby>可能性<rt>かのうせい</rt></ruby>があるとして、それに<ruby>先<rt>さき</rt></ruby>がけて<ruby>値下<rt>ねさ</rt></ruby>げをすると<ruby>述<rt>の</rt></ruby>べました。",
+   "zh": "他还表示，明年4月起，除外出就餐以外的食品消费税有可能下调，公司将抢先一步降价。",
+   "en": "He added that the consumption tax on food, excluding eating out, may be cut from April next year, and said the company would cut prices ahead of that.",
+   "t": [69.8, 79.2]
+  },
+  {
+   "ja": "かけうどんが<ruby>安<rt>やす</rt></ruby>くなれば、<ruby>天<rt>てん</rt></ruby>ぷらを<ruby>選<rt>えら</rt></ruby>んだり、<ruby>無料<rt>むりょう</rt></ruby>の<ruby>薬味<rt>やくみ</rt></ruby>をたくさんのせたりしやすくなるとしています。",
+   "zh": "公司认为，清汤乌冬便宜了，顾客就更容易加选天妇罗，或多放免费的佐料。",
+   "en": "The company says a cheaper kake udon will make it easier for customers to pick tempura or pile on the free condiments.",
+   "t": [80.1, 86.7]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>店<rt>みせ</rt></ruby>に<ruby>来<rt>く</rt></ruby>る<ruby>回数<rt>かいすう</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やしたい<ruby>考<rt>かんが</rt></ruby>えです。",
+   "zh": "公司希望借此增加顾客来店的次数。",
+   "en": "The company hopes to get customers to visit more often.",
+   "t": [87.6, 91.3]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>民間<rt>みんかん</rt></ruby>の<ruby>調査会<rt>ちょうさかい</rt></ruby><ruby>社<rt>しゃ</rt></ruby>によりますと、<ruby>今年<rt>ことし</rt></ruby>、<ruby>値上<rt>ねあ</rt></ruby>げされた<ruby>食品<rt>しょくひん</rt></ruby>は、2<ruby>万<rt>まん</rt></ruby><ruby>品目<rt>ひんもく</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えています。",
+   "zh": "另一方面，据民间调查公司统计，今年涨价的食品已超过2万种。",
+   "en": "Meanwhile, according to a private research firm, more than 20,000 food items have gone up in price this year.",
+   "t": [92.3, 99.2]
+  },
+  {
+   "ja": "<ruby>今月<rt>こんげつ</rt></ruby>も、1477<ruby>品目<rt>ひんもく</rt></ruby>の<ruby>食品<rt>しょくひん</rt></ruby>が<ruby>値上<rt>ねあ</rt></ruby>げされています。",
+   "zh": "本月也有1477种食品涨价。",
+   "en": "This month, too, 1,477 food items have gone up in price.",
+   "t": [99.9, 104.3]
+  },
+  {
+   "ja": "<ruby>最近<rt>さいきん</rt></ruby>は、スーパーやお<ruby>店<rt>みせ</rt></ruby>に<ruby>行<rt>い</rt></ruby>くたびに、「また<ruby>高<rt>たか</rt></ruby>くなった」と<ruby>感<rt>かん</rt></ruby>じる<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>います。",
+   "zh": "最近，很多人每次去超市或店里，都会觉得“又涨价了”。",
+   "en": "These days, many people probably feel that prices have gone up again every time they go to the supermarket or a shop.",
+   "t": [106.34, 112.14]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>、<ruby>値上<rt>ねあ</rt></ruby>げされた<ruby>食品<rt>しょくひん</rt></ruby>は、2<ruby>万<rt>まん</rt></ruby><ruby>品目<rt>ひんもく</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>。そんな<ruby>中<rt>なか</rt></ruby>で、<ruby>丸亀<rt>まるがめ</rt></ruby><ruby>製麺<rt>せいめん</rt></ruby>は<ruby>反対<rt>はんたい</rt></ruby>に、<ruby>値段<rt>ねだん</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げることにしました。",
+   "zh": "今年涨价的食品超过2万种。在这种情况下，丸龟制面反而决定降价。",
+   "en": "More than 20,000 food items have gone up in price this year. Against that, Marugame Seimen has decided to do the opposite and cut its prices.",
+   "t": [113.24, 121.34]
+  },
+  {
+   "ja": "かけうどんは、440<ruby>円<rt>えん</rt></ruby>から390<ruby>円<rt>えん</rt></ruby>へ。たった50<ruby>円<rt>えん</rt></ruby>ですが、400<ruby>円<rt>えん</rt></ruby>より<ruby>安<rt>やす</rt></ruby>いと<ruby>聞<rt>き</rt></ruby>くと、ずいぶん<ruby>安<rt>やす</rt></ruby>く<ruby>感<rt>かん</rt></ruby>じますね。",
+   "zh": "清汤乌冬从440日元降到390日元。虽然只便宜50日元，但听到比400日元还便宜，就感觉便宜了不少。",
+   "en": "Kake udon goes from 440 yen to 390 yen. It is only 50 yen, but hearing it is under 400 yen makes it feel a lot cheaper.",
+   "t": [122.44, 131.44]
+  },
+  {
+   "ja": "でも<ruby>社長<rt>しゃちょう</rt></ruby>は、コストはずっと<ruby>上<rt>あ</rt></ruby>がり<ruby>続<rt>つづ</rt></ruby>けている、と<ruby>話<rt>はな</rt></ruby>しています。それなのに、なぜ<ruby>下<rt>さ</rt></ruby>げるのでしょうか。",
+   "zh": "可是社长说成本一直在上涨。既然如此，为什么还要降价呢？",
+   "en": "But the president says costs keep rising. So why cut prices?",
+   "t": [132.54, 139.24]
+  },
+  {
+   "ja": "<ruby>一<rt>ひと</rt></ruby>つのカギは、<ruby>消費税<rt>しょうひぜい</rt></ruby>です。<ruby>来年<rt>らいねん</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から、<ruby>食料品<rt>しょくりょうひん</rt></ruby>の<ruby>消費税<rt>しょうひぜい</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がるかもしれません。",
+   "zh": "关键之一是消费税。明年4月起，食品的消费税可能会下调。",
+   "en": "One key is the consumption tax. From April next year, the tax on food may be cut.",
+   "t": [140.34, 145.94]
+  },
+  {
+   "ja": "ただ、<ruby>外食<rt>がいしょく</rt></ruby>は、そこに<ruby>入<rt>はい</rt></ruby>っていません。スーパーで<ruby>買<rt>か</rt></ruby>う<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>は<ruby>安<rt>やす</rt></ruby>くなっても、お<ruby>店<rt>みせ</rt></ruby>で<ruby>食<rt>た</rt></ruby>べるうどんは、そのままなんです。",
+   "zh": "不过，外出就餐不在其中。即使超市里买的食物便宜了，在店里吃的乌冬面价格也不会变。",
+   "en": "But eating out is not included. Even if food from the supermarket gets cheaper, udon eaten at a restaurant stays the same.",
+   "t": [146.74, 153.84]
+  },
+  {
+   "ja": "そうなると、<ruby>外<rt>そと</rt></ruby>で<ruby>食<rt>た</rt></ruby>べるより、<ruby>家<rt>いえ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>ろうかな、と<ruby>考<rt>かんが</rt></ruby>える<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるかもしれません。",
+   "zh": "这样一来，可能会有更多人觉得与其在外面吃，不如在家做。",
+   "en": "Then more people might think about cooking at home rather than eating out.",
+   "t": [154.54, 159.44]
+  },
+  {
+   "ja": "<ruby>丸亀<rt>まるがめ</rt></ruby><ruby>製麺<rt>せいめん</rt></ruby>は、その<ruby>前<rt>まえ</rt></ruby>に<ruby>値段<rt>ねだん</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げて、お<ruby>客<rt>きゃく</rt></ruby>さんに<ruby>来<rt>き</rt></ruby>てもらおうとしているのですね。",
+   "zh": "丸龟制面就是想在那之前降价，吸引顾客上门。",
+   "en": "So Marugame Seimen is trying to cut prices before that and keep customers coming.",
+   "t": [160.24, 164.74]
+  },
+  {
+   "ja": "もう<ruby>一<rt>ひと</rt></ruby>つのねらいは、<ruby>天<rt>てん</rt></ruby>ぷらです。うどんが<ruby>安<rt>やす</rt></ruby>くなった<ruby>分<rt>ぶん</rt></ruby>、<ruby>天<rt>てん</rt></ruby>ぷらをもう<ruby>一<rt>ひと</rt></ruby>つ<ruby>選<rt>えら</rt></ruby>んでもらえるかもしれません。",
+   "zh": "另一个目的是天妇罗。乌冬面便宜了，顾客也许就会多选一个天妇罗。",
+   "en": "The other aim is tempura. With the udon cheaper, customers might pick one more piece of tempura.",
+   "t": [165.64, 171.74]
+  },
+  {
+   "ja": "<ruby>社長<rt>しゃちょう</rt></ruby>も、<ruby>好<rt>す</rt></ruby>きな<ruby>天<rt>てん</rt></ruby>ぷらを<ruby>迷<rt>まよ</rt></ruby>わずに<ruby>選<rt>えら</rt></ruby>んで、<ruby>薬味<rt>やくみ</rt></ruby>を<ruby>思<rt>おも</rt></ruby>いきりのせてほしい、と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "社长也说，希望顾客毫不犹豫地选喜欢的天妇罗，尽情多放佐料。",
+   "en": "The president also says he wants people to pick the tempura they like without hesitating, and to pile on the condiments.",
+   "t": [172.44, 177.74]
+  },
+  {
+   "ja": "それに、うどんの<ruby>量<rt>りょう</rt></ruby>や<ruby>材料<rt>ざいりょう</rt></ruby>、<ruby>店<rt>みせ</rt></ruby>で<ruby>粉<rt>こな</rt></ruby>から<ruby>打<rt>う</rt></ruby>つ<ruby>作<rt>つく</rt></ruby>り<ruby>方<rt>かた</rt></ruby>は、<ruby>変<rt>か</rt></ruby>えないそうです。",
+   "zh": "而且，乌冬面的分量、原料和在店里用面粉现做的方法据说都不会变。",
+   "en": "On top of that, the amount of udon, the ingredients and the way the noodles are made from flour in each shop will apparently stay the same.",
+   "t": [178.44, 183.24]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>値段<rt>ねだん</rt></ruby>になるのは、<ruby>今月<rt>こんげつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>から。<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>で、<ruby>同<rt>おな</rt></ruby>じように<ruby>安<rt>やす</rt></ruby>くなります。",
+   "zh": "新价格从本月25日开始，全国门店都会同样降价。",
+   "en": "The new prices start on the 25th of this month, the same at shops across the country.",
+   "t": [183.94, 189.34]
+  }
+ ]
+}

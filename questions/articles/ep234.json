@@ -1,0 +1,108 @@
+{
+ "id": "ep234",
+ "lv": "N4-N3",
+ "date": "2026-10-20",
+ "title": "群馬で見つかった化石、新種のマッコウクジラの仲間",
+ "zh": "群马发现的化石为抹香鲸类新物种",
+ "en": "Fossil found in Gunma is a new species of sperm whale relative",
+ "words": [
+  ["化石", "かせき", "化石", "fossil"],
+  ["種類", "しゅるい", "种类", "kind, type"],
+  ["仲間", "なかま", "同类，伙伴", "member of the same group, relative"],
+  ["発表", "はっぴょう", "发表，公布", "announcement"],
+  ["博物館", "はくぶつかん", "博物馆", "museum"],
+  ["地層", "ちそう", "地层", "geological layer"],
+  ["骨", "ほね", "骨头", "bone"],
+  ["残る", "のこる", "留下，残留", "to remain"],
+  ["考える", "かんがえる", "思考，认为", "to think"],
+  ["深い", "ふかい", "深", "deep"],
+  ["吸い込む", "すいこむ", "吸入", "to suck in, to inhale"],
+  ["浅い", "あさい", "浅", "shallow"],
+  ["圧力", "あつりょく", "压力", "pressure"],
+  ["歯", "は", "牙齿", "tooth"],
+  ["両方", "りょうほう", "双方，两者", "both"],
+  ["続く", "つづく", "继续，接着", "to follow, to continue"],
+  ["川", "かわ", "河", "river"],
+  ["のど", "のど", "喉咙", "throat"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>群馬県<rt>ぐんまけん</rt></ruby>で<ruby>見<rt>み</rt></ruby>つかった<ruby>化石<rt>かせき</rt></ruby>が、<ruby>新<rt>あたら</rt></ruby>しい<ruby>種類<rt>しゅるい</rt></ruby>のマッコウクジラの<ruby>仲間<rt>なかま</rt></ruby>だとわかりました。",
+   "zh": "在群马县发现的化石，被确认是一种新的抹香鲸的同类。",
+   "en": "A fossil found in Gunma Prefecture has turned out to be a new species related to the sperm whale.",
+   "t": [17.34, 26.22]
+  },
+  {
+   "ja": "<ruby>群馬県<rt>ぐんまけん</rt></ruby><ruby>立<rt>りつ</rt></ruby><ruby>自然史博物館<rt>しぜんしはくぶつかん</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "群马县立自然史博物馆发表了这一消息。",
+   "en": "The Gunma Museum of Natural History announced this.",
+   "t": [26.92, 32.66]
+  },
+  {
+   "ja": "<ruby>化石<rt>かせき</rt></ruby>は、およそ1550<ruby>万年<rt>まんねん</rt></ruby><ruby>前<rt>まえ</rt></ruby>の<ruby>地層<rt>ちそう</rt></ruby>から<ruby>見<rt>み</rt></ruby>つかりました。",
+   "zh": "化石是从大约1550万年前的地层中发现的。",
+   "en": "The fossils were found in a layer of earth from about 15.5 million years ago.",
+   "t": [33.36, 41.21]
+  },
+  {
+   "ja": "1994<ruby>年<rt>ねん</rt></ruby>から2011<ruby>年<rt>ねん</rt></ruby>までに、<ruby>富岡<rt>とみおか</rt></ruby><ruby>市<rt>し</rt></ruby>と<ruby>安中<rt>あんなか</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>川<rt>かわ</rt></ruby>で、3<ruby>頭分<rt>とうぶん</rt></ruby>の<ruby>化石<rt>かせき</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかりました。",
+   "zh": "从1994年到2011年，在富冈市和安中市的河里，发现了3头鲸的化石。",
+   "en": "Between 1994 and 2011, fossils of three whales were found in rivers in Tomioka City and Annaka City.",
+   "t": [41.91, 54.68]
+  },
+  {
+   "ja": "その<ruby>中<rt>なか</rt></ruby>の1<ruby>頭<rt>とう</rt></ruby>は、<ruby>頭<rt>あたま</rt></ruby>から<ruby>尾<rt>お</rt></ruby>まで、ほとんど<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>骨<rt>ほね</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>っていました。",
+   "zh": "其中1头，从头到尾几乎所有的骨头都保留了下来。",
+   "en": "For one of them, almost all of the bones from head to tail remained.",
+   "t": [55.38, 63.99]
+  },
+  {
+   "ja": "<ruby>長<rt>なが</rt></ruby>さ3メートルから4メートルの、<ruby>赤<rt>あか</rt></ruby>ちゃんのクジラだと<ruby>考<rt>かんが</rt></ruby>えられています。",
+   "zh": "人们认为它是一头长3到4米的鲸鱼宝宝。",
+   "en": "It is thought to be a baby whale 3 to 4 meters long.",
+   "t": [64.69, 72.71]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>のマッコウクジラは、<ruby>深<rt>ふか</rt></ruby>い<ruby>海<rt>うみ</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいて、えさを<ruby>吸<rt>す</rt></ruby>い<ruby>込<rt>こ</rt></ruby>んで<ruby>食<rt>た</rt></ruby>べます。",
+   "zh": "现在的抹香鲸生活在深海，把食物吸进去吃。",
+   "en": "Today's sperm whales live in the deep sea and eat by sucking in their food.",
+   "t": [73.41, 81.57]
+  },
+  {
+   "ja": "<ruby>昔<rt>むかし</rt></ruby>のクジラは、<ruby>浅<rt>あさ</rt></ruby>い<ruby>海<rt>うみ</rt></ruby>で、えさをかんで<ruby>食<rt>た</rt></ruby>べていました。",
+   "zh": "古代的鲸鱼在浅海里，咬着食物吃。",
+   "en": "Ancient whales lived in shallow seas and ate by biting their food.",
+   "t": [82.27, 89.3]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>種類<rt>しゅるい</rt></ruby>のクジラは、<ruby>深<rt>ふか</rt></ruby>い<ruby>海<rt>うみ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>の<ruby>圧力<rt>あつりょく</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>い<ruby>頭<rt>あたま</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていました。",
+   "zh": "这种新的鲸鱼拥有能承受深海水压的头部。",
+   "en": "The new species had a head that could withstand the water pressure of the deep sea.",
+   "t": [90, 98.74]
+  },
+  {
+   "ja": "また、えさを<ruby>吸<rt>す</rt></ruby>い<ruby>込<rt>こ</rt></ruby>むための、のどの<ruby>骨<rt>ほね</rt></ruby>もありました。",
+   "zh": "另外，它还有用来吸入食物的喉部骨头。",
+   "en": "It also had throat bones for sucking in food.",
+   "t": [99.44, 105.82]
+  },
+  {
+   "ja": "でも、<ruby>今<rt>いま</rt></ruby>のクジラより<ruby>歯<rt>は</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く、<ruby>両方<rt>りょうほう</rt></ruby>の<ruby>食<rt>た</rt></ruby>べ<ruby>方<rt>かた</rt></ruby>をしていたようです。",
+   "zh": "但是，它的牙齿比现在的鲸鱼多，似乎两种吃法都用。",
+   "en": "But it had more teeth than today's whales, so it seems to have eaten in both ways.",
+   "t": [106.52, 114.63]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>種類<rt>しゅるい</rt></ruby>のマッコウクジラが<ruby>日本<rt>にほん</rt></ruby>で<ruby>見<rt>み</rt></ruby>つかったのは、<ruby>長野県<rt>ながのけん</rt></ruby>と<ruby>愛知県<rt>あいちけん</rt></ruby>に<ruby>続<rt>つづ</rt></ruby>いて3<ruby>例<rt>れい</rt></ruby><ruby>目<rt>め</rt></ruby>です。",
+   "zh": "在日本发现新种抹香鲸，继长野县和爱知县之后，这是第3例。",
+   "en": "This is the third time a new species of sperm whale has been found in Japan, following Nagano and Aichi prefectures.",
+   "t": [115.33, 126.23]
+  },
+  {
+   "ja": "<ruby>化石<rt>かせき</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>まで、<ruby>博物館<rt>はくぶつかん</rt></ruby>で<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "在12月13日之前，可以在博物馆看到这些化石。",
+   "en": "The fossils can be seen at the museum until December 13.",
+   "t": [126.93, 134.97]
+  }
+ ]
+}

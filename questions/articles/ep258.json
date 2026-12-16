@@ -1,0 +1,106 @@
+{
+ "id": "ep258",
+ "lv": "N4-N3",
+ "date": "2026-11-01",
+ "title": "訪日客の免税、「リファンド方式」がスタート",
+ "zh": "访日游客免税改为“退税方式”",
+ "en": "Japan switches to refund system for tourist tax-free shopping",
+ "words": [
+  ["免税", "めんぜい", "免税", "tax-free"],
+  ["制度", "せいど", "制度", "system"],
+  ["方式", "ほうしき", "方式", "method, system"],
+  ["消費税", "しょうひぜい", "消费税", "consumption tax"],
+  ["国内", "こくない", "国内", "inside the country, domestic"],
+  ["含める", "ふくめる", "包含，算入", "to include"],
+  ["税関", "ぜいかん", "海关", "customs"],
+  ["確認", "かくにん", "确认", "check, confirmation"],
+  ["返す", "かえす", "归还，退还", "to give back, to return"],
+  ["現金", "げんきん", "现金", "cash"],
+  ["以内", "いない", "以内", "within"],
+  ["上限", "じょうげん", "上限", "upper limit"],
+  ["全部", "ぜんぶ", "全部", "all, everything"],
+  ["預ける", "あずける", "寄存，托运", "to leave in someone's care; to check (baggage)"],
+  ["不正", "ふせい", "不正当行为，舞弊", "fraud, wrongdoing"],
+  ["防ぐ", "ふせぐ", "防止", "to prevent"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>外国人旅行者<rt>がいこくじんりょこうしゃ</rt></ruby>のための<ruby>免税<rt>めんぜい</rt></ruby>の<ruby>制度<rt>せいど</rt></ruby>が、11<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から<ruby>新<rt>あたら</rt></ruby>しくなりました。",
+   "zh": "外国游客的免税制度从11月1日起焕然一新。",
+   "en": "The tax-free system for foreign tourists changed on November 1.",
+   "t": [17.34, 26.68]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>制度<rt>せいど</rt></ruby>は、「リファンド<ruby>方式<rt>ほうしき</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれています。",
+   "zh": "新制度被称为“退税方式”。",
+   "en": "The new system is called the \"refund system.\"",
+   "t": [27.38, 33.52]
+  },
+  {
+   "ja": "これまでは、<ruby>店<rt>みせ</rt></ruby>でパスポートを<ruby>見<rt>み</rt></ruby>せると、<ruby>消費税<rt>しょうひぜい</rt></ruby>なしで<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>ができました。",
+   "zh": "以前，在店里出示护照，就能不付消费税购物。",
+   "en": "Until now, if you showed your passport at a store, you could shop without paying consumption tax.",
+   "t": [34.22, 42.74]
+  },
+  {
+   "ja": "しかし、<ruby>免税<rt>めんぜい</rt></ruby>で<ruby>買<rt>か</rt></ruby>った<ruby>物<rt>もの</rt></ruby>を<ruby>国内<rt>こくない</rt></ruby>で<ruby>売<rt>う</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>く、<ruby>問題<rt>もんだい</rt></ruby>になっていました。",
+   "zh": "但是，很多人把免税买的东西在国内转卖，成了问题。",
+   "en": "However, many people resold items bought tax-free within Japan, and this had become a problem.",
+   "t": [43.44, 52.3]
+  },
+  {
+   "ja": "そこで、<ruby>買<rt>か</rt></ruby>うときには、まず<ruby>消費税<rt>しょうひぜい</rt></ruby>を<ruby>含<rt>ふく</rt></ruby>めた<ruby>値段<rt>ねだん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>うことになりました。",
+   "zh": "因此，现在购买时要先支付包含消费税的价格。",
+   "en": "So now, when buying, you first pay the price including consumption tax.",
+   "t": [53, 61.54]
+  },
+  {
+   "ja": "そして、<ruby>出国<rt>しゅっこく</rt></ruby>するとき、<ruby>空港<rt>くうこう</rt></ruby>や<ruby>港<rt>みなと</rt></ruby>の<ruby>税関<rt>ぜいかん</rt></ruby>で<ruby>確認<rt>かくにん</rt></ruby>を<ruby>受<rt>う</rt></ruby>けます。",
+   "zh": "然后，出境时在机场或港口的海关接受确认。",
+   "en": "Then, when leaving the country, you get checked at customs at the airport or port.",
+   "t": [62.24, 70.84]
+  },
+  {
+   "ja": "<ruby>買<rt>か</rt></ruby>った<ruby>物<rt>もの</rt></ruby>を<ruby>国<rt>くに</rt></ruby>の<ruby>外<rt>そと</rt></ruby>に<ruby>持<rt>も</rt></ruby>って<ruby>行<rt>い</rt></ruby>くことがわかると、<ruby>消費税<rt>しょうひぜい</rt></ruby>の<ruby>分<rt>ぶん</rt></ruby>が<ruby>返<rt>かえ</rt></ruby>されます。",
+   "zh": "确认买的东西会带出国后，消费税部分就会退还。",
+   "en": "If it is confirmed that you are taking the items out of the country, the consumption tax amount is returned.",
+   "t": [71.54, 80.1]
+  },
+  {
+   "ja": "<ruby>返金<rt>へんきん</rt></ruby>は、クレジットカードや<ruby>現金<rt>げんきん</rt></ruby>で<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>ることができます。",
+   "zh": "退款可以通过信用卡或现金领取。",
+   "en": "The refund can be received by credit card or in cash.",
+   "t": [80.8, 87.86]
+  },
+  {
+   "ja": "<ruby>手続<rt>てつづ</rt></ruby>きは、<ruby>買<rt>か</rt></ruby>った<ruby>日<rt>ひ</rt></ruby>から90<ruby>日<rt>にち</rt></ruby><ruby>以内<rt>いない</rt></ruby>に、<ruby>出国<rt>しゅっこく</rt></ruby>するときにしなければなりません。",
+   "zh": "手续必须在购买之日起90天以内出境时办理。",
+   "en": "The procedure must be done when leaving the country, within 90 days of the purchase date.",
+   "t": [88.56, 97.78]
+  },
+  {
+   "ja": "また、<ruby>一日<rt>いちにち</rt></ruby>に50<ruby>万円<rt>まんえん</rt></ruby>までという<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>の<ruby>上限<rt>じょうげん</rt></ruby>は、なくなりました。",
+   "zh": "另外，每天最多购买50万日元的上限取消了。",
+   "en": "Also, the purchase limit of 500,000 yen per day has been removed.",
+   "t": [98.48, 106.73]
+  },
+  {
+   "ja": "でも、<ruby>一<rt>ひと</rt></ruby>つのレシートの<ruby>中<rt>なか</rt></ruby>で<ruby>一<rt>ひと</rt></ruby>つでも<ruby>国内<rt>こくない</rt></ruby>で<ruby>使<rt>つか</rt></ruby>うと、そのレシートの<ruby>分<rt>ぶん</rt></ruby>は<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>返金<rt>へんきん</rt></ruby>されません。",
+   "zh": "但是，同一张收据中只要有一件在国内使用，这张收据的部分就全部不退款。",
+   "en": "But if even one item on a receipt is used in Japan, none of that receipt's amount will be refunded.",
+   "t": [107.43, 118.76]
+  },
+  {
+   "ja": "<ruby>税関<rt>ぜいかん</rt></ruby>の<ruby>確認<rt>かくにん</rt></ruby>は、<ruby>空港<rt>くうこう</rt></ruby>で<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>預<rt>あず</rt></ruby>ける<ruby>前<rt>まえ</rt></ruby>にする<ruby>必要<rt>ひつよう</rt></ruby>があります。",
+   "zh": "海关确认需要在机场托运行李之前办理。",
+   "en": "The customs check needs to be done before checking in your luggage at the airport.",
+   "t": [119.46, 127.48]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>は、<ruby>新<rt>あたら</rt></ruby>しい<ruby>制度<rt>せいど</rt></ruby>で<ruby>不正<rt>ふせい</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぎたいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "国家希望通过新制度防止不正当行为。",
+   "en": "The government hopes to prevent fraud with the new system.",
+   "t": [128.18, 134.97]
+  }
+ ]
+}

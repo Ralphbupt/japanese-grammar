@@ -1,0 +1,116 @@
+{
+ "id": "ep296",
+ "lv": "N4-N3",
+ "date": "2026-11-20",
+ "title": "楽天証券に不正アクセス、最大1572万口座の情報漏れか",
+ "zh": "乐天证券遭非法访问，最多1572万账户信息或泄露",
+ "en": "Rakuten Securities hack may have leaked data from 15.7M accounts",
+ "words": [
+  ["漏れる", "もれる", "泄漏；外泄", "to leak; to leak out"],
+  ["不正", "ふせい", "非法；不正当", "illegal; unauthorized; dishonest"],
+  ["発表", "はっぴょう", "发布；宣布", "announcement; to announce"],
+  ["口座", "こうざ", "账户", "(bank or brokerage) account"],
+  ["引き出す", "ひきだす", "提取（存款）；取出", "to withdraw (money)"],
+  ["年収", "ねんしゅう", "年收入", "yearly income"],
+  ["暗証番号", "あんしょうばんごう", "密码（数字）；PIN码", "PIN; secret number"],
+  ["気づく", "きづく", "注意到；发觉", "to notice; to realize"],
+  ["試す", "ためす", "试；测试", "to try out; to test"],
+  ["ふだん", "ふだん", "平时；平常", "usually; normally"],
+  ["命じる", "めいじる", "命令", "to order; to command"],
+  ["あやしい", "あやしい", "可疑的", "suspicious; fishy"],
+  ["呼びかける", "よびかける", "呼吁；号召", "to call on; to appeal to (people)"],
+  ["勧める", "すすめる", "建议；推荐", "to recommend; to advise"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>大手<rt>おおて</rt></ruby>のネット<ruby>証券会社<rt>しょうけんがいしゃ</rt></ruby>「<ruby>楽天<rt>らくてん</rt></ruby><ruby>証券<rt>しょうけん</rt></ruby>」で、お<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>漏<rt>も</rt></ruby>れたおそれがあることがわかりました。",
+   "zh": "大型网络证券公司“乐天证券”被发现客户信息可能外泄。",
+   "en": "It has come to light that customer information may have leaked out at Rakuten Securities, a major online brokerage.",
+   "t": [13.64, 25.09]
+  },
+  {
+   "ja": "<ruby>楽天<rt>らくてん</rt></ruby><ruby>証券<rt>しょうけん</rt></ruby>は17<ruby>日<rt>にち</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>のシステムに、<ruby>外<rt>そと</rt></ruby>から<ruby>不正<rt>ふせい</rt></ruby>なアクセスがあったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "乐天证券于17日宣布，公司系统遭到了来自外部的非法访问。",
+   "en": "On the 17th, Rakuten Securities announced that there had been unauthorized access to its system from outside.",
+   "t": [25.79, 36.5]
+  },
+  {
+   "ja": "<ruby>漏<rt>も</rt></ruby>れたおそれがある<ruby>情報<rt>じょうほう</rt></ruby>は、やめた<ruby>人<rt>ひと</rt></ruby>の<ruby>口座<rt>こうざ</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>めて、あわせて<ruby>最大<rt>さいだい</rt></ruby>1572<ruby>万<rt>まん</rt></ruby><ruby>口座<rt>こうざ</rt></ruby><ruby>分<rt>ぶん</rt></ruby>です。",
+   "zh": "可能外泄的信息包括已注销用户的账户在内，合计最多达1572万个账户。",
+   "en": "The information that may have leaked covers up to 15.72 million accounts in total, including the accounts of people who have left.",
+   "t": [37.2, 49.2]
+  },
+  {
+   "ja": "このうち447<ruby>万<rt>まん</rt></ruby><ruby>口座<rt>こうざ</rt></ruby><ruby>分<rt>ぶん</rt></ruby>は、<ruby>名前<rt>なまえ</rt></ruby>や<ruby>住所<rt>じゅうしょ</rt></ruby>、<ruby>電話番号<rt>でんわばんごう</rt></ruby>、メールアドレスなどです。",
+   "zh": "其中447万个账户的信息包括姓名、住址、电话号码、电子邮箱等。",
+   "en": "For 4.47 million of these accounts, it is names, addresses, phone numbers, email addresses and so on.",
+   "t": [49.9, 60.48]
+  },
+  {
+   "ja": "<ruby>働<rt>はたら</rt></ruby>いている<ruby>会社<rt>かいしゃ</rt></ruby>や、お<ruby>金<rt>かね</rt></ruby>を<ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>す<ruby>銀行<rt>ぎんこう</rt></ruby>の<ruby>口座<rt>こうざ</rt></ruby>、<ruby>年収<rt>ねんしゅう</rt></ruby>も<ruby>含<rt>ふく</rt></ruby>まれています。",
+   "zh": "其中还包括工作单位、用于取款的银行账户以及年收入。",
+   "en": "It also includes the companies where people work, the bank accounts they withdraw money to, and their yearly income.",
+   "t": [61.18, 70.28]
+  },
+  {
+   "ja": "ほかの1125<ruby>万<rt>まん</rt></ruby><ruby>口座<rt>こうざ</rt></ruby><ruby>分<rt>ぶん</rt></ruby>は、ログインするときに<ruby>使<rt>つか</rt></ruby>うIDなどです。",
+   "zh": "另外1125万个账户的信息是登录时使用的ID等。",
+   "en": "For the other 11.25 million accounts, it is the IDs used to log in, and so on.",
+   "t": [70.98, 79.59]
+  },
+  {
+   "ja": "ログインのパスワードや<ruby>暗証番号<rt>あんしょうばんごう</rt></ruby>は、<ruby>漏<rt>も</rt></ruby>れていないということです。",
+   "zh": "据称，登录密码和交易密码没有外泄。",
+   "en": "The company says login passwords and PINs did not leak.",
+   "t": [80.29, 87.78]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は16<ruby>日<rt>にち</rt></ruby>に<ruby>不正<rt>ふせい</rt></ruby>なアクセスに<ruby>気<rt>き</rt></ruby>づいて、アクセスを<ruby>止<rt>と</rt></ruby>めました。",
+   "zh": "公司于16日发现了非法访问，并切断了访问。",
+   "en": "The company noticed the unauthorized access on the 16th and stopped it.",
+   "t": [88.48, 96.38]
+  },
+  {
+   "ja": "<ruby>調<rt>しら</rt></ruby>べると、11<ruby>日<rt>にち</rt></ruby>に<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>外<rt>そと</rt></ruby>に<ruby>漏<rt>も</rt></ruby>れていたことがわかりました。",
+   "zh": "经过调查发现，信息在11日就已经外泄。",
+   "en": "An investigation found that the information had leaked out on the 11th.",
+   "t": [97.08, 104.66]
+  },
+  {
+   "ja": "<ruby>漏<rt>も</rt></ruby>れたのは、システムを<ruby>試<rt>ため</rt></ruby>すための「テスト<ruby>環境<rt>かんきょう</rt></ruby>」に<ruby>入<rt>い</rt></ruby>れていた<ruby>情報<rt>じょうほう</rt></ruby>でした。",
+   "zh": "外泄的是存放在用于测试系统的“测试环境”中的信息。",
+   "en": "What leaked was information that had been put in a \"test environment\" used to try out the system.",
+   "t": [105.36, 113.81]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、ふだんはテスト<ruby>環境<rt>かんきょう</rt></ruby>に<ruby>本当<rt>ほんとう</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>置<rt>お</rt></ruby>かないと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "公司解释说，平时不会在测试环境中存放真实的客户信息。",
+   "en": "The company explains that it normally does not keep real customer information in the test environment.",
+   "t": [114.51, 124.11]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、システムを<ruby>新<rt>あたら</rt></ruby>しくするために、<ruby>一部<rt>いちぶ</rt></ruby>のお<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>使<rt>つか</rt></ruby>っていました。",
+   "zh": "这次是为了更新系统，使用了部分客户的信息。",
+   "en": "This time, it had been using some customers' information in order to upgrade the system.",
+   "t": [124.81, 134.24]
+  },
+  {
+   "ja": "<ruby>金融<rt>きんゆう</rt></ruby><ruby>庁<rt>ちょう</rt></ruby>は19<ruby>日<rt>にち</rt></ruby>、<ruby>楽天<rt>らくてん</rt></ruby><ruby>証券<rt>しょうけん</rt></ruby>に、<ruby>原因<rt>げんいん</rt></ruby>などをくわしく<ruby>報告<rt>ほうこく</rt></ruby>するよう<ruby>命<rt>めい</rt></ruby>じました。",
+   "zh": "金融厅于19日命令乐天证券详细报告原因等情况。",
+   "en": "On the 19th, the Financial Services Agency ordered Rakuten Securities to report the cause and other details.",
+   "t": [134.94, 145]
+  },
+  {
+   "ja": "<ruby>楽天<rt>らくてん</rt></ruby><ruby>証券<rt>しょうけん</rt></ruby>は、あやしいメールや<ruby>電話<rt>でんわ</rt></ruby>、SMSに<ruby>十分注意<rt>じゅうぶんちゅうい</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "乐天证券呼吁大家充分注意可疑的邮件、电话和短信。",
+   "en": "Rakuten Securities is calling on people to be very careful of suspicious emails, phone calls and text messages.",
+   "t": [145.7, 155.94]
+  },
+  {
+   "ja": "また、スマートフォンなどで<ruby>本人<rt>ほんにん</rt></ruby>かどうかを<ruby>確<rt>たし</rt></ruby>かめる「パスキー」を<ruby>設定<rt>せってい</rt></ruby>するよう<ruby>勧<rt>すす</rt></ruby>めています。",
+   "zh": "此外，公司还建议设置用智能手机等确认是否本人的“通行密钥”。",
+   "en": "It is also recommending that customers set up a \"passkey\", which uses a smartphone or similar device to check that it is really them.",
+   "t": [156.64, 166.58]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "ep132",
+ "lv": "N4-N3",
+ "date": "2026-08-21",
+ "title": "7月の消費者物価指数、上昇率が1.8%に拡大",
+ "zh": "7月消费者物价指数涨幅扩大至1.8%",
+ "en": "July consumer price inflation picks up to 1.8%",
+ "words": [
+  ["消費者物価指数", "しょうひしゃぶっかしすう", "消费者物价指数", "consumer price index"],
+  ["物価", "ぶっか", "物价", "prices"],
+  ["統計", "とうけい", "统计", "statistics"],
+  ["天候", "てんこう", "天气", "weather"],
+  ["生鮮食品", "せいせんしょくひん", "生鲜食品", "fresh food"],
+  ["除く", "のぞく", "除去；不包括", "to exclude"],
+  ["上昇率", "じょうしょうりつ", "上升率", "rate of increase"],
+  ["拡大する", "かくだいする", "扩大", "to expand; to widen"],
+  ["連続", "れんぞく", "连续", "consecutive; in a row"],
+  ["価格", "かかく", "价格", "price"],
+  ["影響", "えいきょう", "影响", "influence; effect"],
+  ["補助金", "ほじょきん", "补贴", "subsidy"],
+  ["値上がり", "ねあがり", "涨价", "price increase"],
+  ["保険料", "ほけんりょう", "保险费", "insurance premium"],
+  ["家計", "かけい", "家庭开支", "household budget"],
+  ["注目", "ちゅうもく", "关注", "attention; focus"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>総務<rt>そうむ</rt></ruby><ruby>省<rt>しょう</rt></ruby>は21<ruby>日<rt>にち</rt></ruby>、7<ruby>月<rt>がつ</rt></ruby>の<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>消費者<rt>しょうひしゃ</rt></ruby><ruby>物価<rt>ぶっか</rt></ruby><ruby>指数<rt>しすう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "总务省21日公布了7月份全国消费者物价指数。",
+   "en": "On the 21st, the Ministry of Internal Affairs and Communications announced the national consumer price index for July.",
+   "t": [20.58, 29.73]
+  },
+  {
+   "ja": "「<ruby>消費者<rt>しょうひしゃ</rt></ruby><ruby>物価<rt>ぶっか</rt></ruby><ruby>指数<rt>しすう</rt></ruby>」は、モノやサービスの<ruby>値段<rt>ねだん</rt></ruby>の<ruby>動<rt>うご</rt></ruby>きを<ruby>表<rt>あらわ</rt></ruby>す<ruby>統計<rt>とうけい</rt></ruby>です。",
+   "zh": "「消费者物价指数」是反映商品和服务价格变动的统计数据。",
+   "en": "The \"consumer price index\" is a statistic that shows changes in the prices of goods and services.",
+   "t": [30.43, 38.78]
+  },
+  {
+   "ja": "<ruby>天候<rt>てんこう</rt></ruby>による<ruby>値動<rt>ねうご</rt></ruby>きが<ruby>大<rt>おお</rt></ruby>きい<ruby>生鮮<rt>せいせん</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby>を<ruby>除<rt>のぞ</rt></ruby>いた<ruby>指数<rt>しすう</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>つき</rt></ruby>より1.8%<ruby>上昇<rt>じょうしょう</rt></ruby>しました。",
+   "zh": "除去因天气而价格波动较大的生鲜食品后，该指数比去年同月上升了1.8%。",
+   "en": "The index excluding fresh food, whose prices fluctuate greatly due to the weather, rose 1.8% from the same month last year.",
+   "t": [39.48, 51.94]
+  },
+  {
+   "ja": "<ruby>上昇<rt>じょうしょう</rt></ruby><ruby>率<rt>りつ</rt></ruby>は6<ruby>月<rt>がつ</rt></ruby>の1.6%から<ruby>拡大<rt>かくだい</rt></ruby>し、<ruby>伸<rt>の</rt></ruby>びは2か<ruby>月<rt>げつ</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きくなりました。",
+   "zh": "上升率从6月的1.6%扩大，涨幅连续两个月变大。",
+   "en": "The rate of increase widened from 1.6% in June, growing larger for the second month in a row.",
+   "t": [52.64, 63.34]
+  },
+  {
+   "ja": "エネルギーの<ruby>価格<rt>かかく</rt></ruby>は0.6%<ruby>上<rt>あ</rt></ruby>がり、8か<ruby>月<rt>げつ</rt></ruby>ぶりのプラスになりました。",
+   "zh": "能源价格上涨0.6%，时隔8个月再次转为正增长。",
+   "en": "Energy prices rose 0.6%, the first increase in 8 months.",
+   "t": [64.04, 72.7]
+  },
+  {
+   "ja": "<ruby>原油<rt>げんゆ</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がった<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>電気代<rt>でんきだい</rt></ruby>やガス<ruby>代<rt>だい</rt></ruby>の<ruby>値下<rt>ねさ</rt></ruby>がりが<ruby>小<rt>ちい</rt></ruby>さくなったためです。",
+   "zh": "这是因为受原油价格上涨的影响，电费和燃气费的降幅变小了。",
+   "en": "This is because rising crude oil prices made the drop in electricity and gas bills smaller.",
+   "t": [73.4, 82.6]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、ガソリンの<ruby>価格<rt>かかく</rt></ruby>は、<ruby>政府<rt>せいふ</rt></ruby>の<ruby>補助金<rt>ほじょきん</rt></ruby>の<ruby>効果<rt>こうか</rt></ruby>で1.8%<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "另一方面，由于政府补贴的效果，汽油价格下降了1.8%。",
+   "en": "Meanwhile, gasoline prices fell 1.8% thanks to government subsidies.",
+   "t": [83.3, 93.02]
+  },
+  {
+   "ja": "<ruby>生鮮<rt>せいせん</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby>を<ruby>除<rt>のぞ</rt></ruby>く<ruby>食料<rt>しょくりょう</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>は、3.0%<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "除生鲜食品以外的食品价格上涨了3.0%。",
+   "en": "Food prices excluding fresh food rose 3.0%.",
+   "t": [93.72, 102.02]
+  },
+  {
+   "ja": "ポテトチップスなどのお<ruby>菓子<rt>かし</rt></ruby>や、<ruby>弁当<rt>べんとう</rt></ruby>などの<ruby>調理<rt>ちょうり</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby>が<ruby>値上<rt>ねあ</rt></ruby>がりしました。",
+   "zh": "薯片等零食和便当等加工食品涨价了。",
+   "en": "Prices went up for snacks such as potato chips and for prepared foods such as boxed lunches.",
+   "t": [102.72, 111.02]
+  },
+  {
+   "ja": "また、<ruby>自動車<rt>じどうしゃ</rt></ruby>の<ruby>保険料<rt>ほけんりょう</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がったことなどで、<ruby>交通<rt>こうつう</rt></ruby>・<ruby>通信<rt>つうしん</rt></ruby>の<ruby>分野<rt>ぶんや</rt></ruby>も2.6%<ruby>上昇<rt>じょうしょう</rt></ruby>しました。",
+   "zh": "此外，由于汽车保险费上涨等原因，交通和通信领域也上升了2.6%。",
+   "en": "Also, partly because car insurance premiums rose, the transportation and communication category rose 2.6%.",
+   "t": [111.72, 123.63]
+  },
+  {
+   "ja": "<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>くと、<ruby>家計<rt>かけい</rt></ruby>の<ruby>負担<rt>ふたん</rt></ruby>がさらに<ruby>重<rt>おも</rt></ruby>くなるおそれがあります。",
+   "zh": "如果物价持续上涨，家庭开支的负担恐怕会更重。",
+   "en": "If prices keep rising, there is a risk that the burden on households will become even heavier.",
+   "t": [124.33, 132.37]
+  },
+  {
+   "ja": "<ruby>市場<rt>しじょう</rt></ruby>では、<ruby>日本銀行<rt>にっぽんぎんこう</rt></ruby>が9<ruby>月<rt>がつ</rt></ruby>に<ruby>利上<rt>りあ</rt></ruby>げをするかどうかに、<ruby>注目<rt>ちゅうもく</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
+   "zh": "市场正关注日本银行是否会在9月加息。",
+   "en": "In the markets, attention is focused on whether the Bank of Japan will raise interest rates in September.",
+   "t": [133.07, 142.62]
+  }
+ ]
+}

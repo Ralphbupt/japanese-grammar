@@ -1,0 +1,115 @@
+{
+ "id": "ep109",
+ "lv": "N4-N3",
+ "date": "2026-08-09",
+ "title": "食料自給率が37%に低下、過去最低に",
+ "zh": "日本粮食自给率降至37% 创历史新低",
+ "en": "Japan's food self-sufficiency rate falls to record low of 37%",
+ "words": [
+  ["農林水産省", "のうりんすいさんしょう", "农林水产省", "Ministry of Agriculture, Forestry and Fisheries"],
+  ["食料自給率", "しょくりょうじきゅうりつ", "粮食自给率", "food self-sufficiency rate"],
+  ["昨年度", "さくねんど", "上一年度", "last fiscal year"],
+  ["発表", "はっぴょう", "发布；公布", "announcement"],
+  ["過去最低", "かこさいてい", "历史最低", "record low; lowest ever"],
+  ["更新", "こうしん", "刷新（纪录）", "renewing (a record)"],
+  ["国内", "こくない", "国内", "domestic; within the country"],
+  ["消費", "しょうひ", "消费；消耗", "consumption"],
+  ["生産", "せいさん", "生产", "production"],
+  ["示す", "しめす", "表示；显示", "to show; to indicate"],
+  ["割合", "わりあい", "比例", "ratio; percentage"],
+  ["輸入", "ゆにゅう", "进口", "import"],
+  ["頼る", "たよる", "依赖；依靠", "to rely on"],
+  ["価格", "かかく", "价格", "price"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["押し下げる", "おしさげる", "拉低；压低", "to push down"],
+  ["支える", "ささえる", "支撑", "to support"],
+  ["原料", "げんりょう", "原料", "raw material; ingredient"],
+  ["小麦", "こむぎ", "小麦", "wheat"],
+  ["大豆", "だいず", "大豆", "soybean"],
+  ["えさ", "えさ", "饲料", "animal feed"],
+  ["異常気象", "いじょうきしょう", "异常气象", "extreme weather"],
+  ["目標", "もくひょう", "目标", "goal; target"],
+  ["達成", "たっせい", "达成；实现", "achievement; attainment"],
+  ["政府", "せいふ", "政府", "government"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>農林水産省<rt>のうりんすいさんしょう</rt></ruby>は、<ruby>昨年度<rt>さくねんど</rt></ruby>の<ruby>日本<rt>にほん</rt></ruby>の<ruby>食料<rt>しょくりょう</rt></ruby><ruby>自給率<rt>じきゅうりつ</rt></ruby>が、カロリーベースで37%だったと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "农林水产省公布，日本上一年度的粮食自给率按热量计算为37%。",
+   "en": "The Ministry of Agriculture, Forestry and Fisheries announced that Japan's food self-sufficiency rate last fiscal year was 37% on a calorie basis.",
+   "t": [20.63, 33.35]
+  },
+  {
+   "ja": "<ruby>前<rt>まえ</rt></ruby>の<ruby>年度<rt>ねんど</rt></ruby>より1ポイント<ruby>低<rt>ひく</rt></ruby>くなり、<ruby>過去最低<rt>かこさいてい</rt></ruby>を<ruby>更新<rt>こうしん</rt></ruby>しました。",
+   "zh": "比前一年度下降1个百分点，刷新了历史最低纪录。",
+   "en": "It was 1 point lower than the previous fiscal year, setting a new record low.",
+   "t": [34.05, 41.9]
+  },
+  {
+   "ja": "<ruby>食料<rt>しょくりょう</rt></ruby><ruby>自給率<rt>じきゅうりつ</rt></ruby>とは、<ruby>国内<rt>こくない</rt></ruby>で<ruby>消費<rt>しょうひ</rt></ruby>される<ruby>食料<rt>しょくりょう</rt></ruby>のうち、どのくらいが<ruby>国内<rt>こくない</rt></ruby>で<ruby>生産<rt>せいさん</rt></ruby>されているかを<ruby>示<rt>しめ</rt></ruby>す<ruby>割合<rt>わりあい</rt></ruby>です。",
+   "zh": "所谓粮食自给率，是表示国内消费的粮食中有多少是国内生产的比例。",
+   "en": "The food self-sufficiency rate is a ratio that shows how much of the food consumed in the country is produced domestically.",
+   "t": [42.6, 55.1]
+  },
+  {
+   "ja": "つまり、<ruby>日本人<rt>にほんじん</rt></ruby>が<ruby>食<rt>た</rt></ruby>べている<ruby>食料<rt>しょくりょう</rt></ruby>の6<ruby>割<rt>わり</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>は、<ruby>外国<rt>がいこく</rt></ruby>からの<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>っていることになります。",
+   "zh": "也就是说，日本人所吃的粮食有六成以上依赖从外国进口。",
+   "en": "In other words, more than 60% of the food Japanese people eat relies on imports from abroad.",
+   "t": [55.8, 66.77]
+  },
+  {
+   "ja": "<ruby>自給率<rt>じきゅうりつ</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がった<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きな<ruby>理由<rt>りゆう</rt></ruby>は、コメの<ruby>消費<rt>しょうひ</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ったことです。",
+   "zh": "自给率下降的最大原因是大米消费量减少。",
+   "en": "The biggest reason the self-sufficiency rate fell is that rice consumption decreased.",
+   "t": [67.47, 75.44]
+  },
+  {
+   "ja": "コメの<ruby>価格<rt>かかく</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなったため、コメを<ruby>買<rt>か</rt></ruby>う<ruby>量<rt>りょう</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らした<ruby>人<rt>ひと</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったとみられています。",
+   "zh": "据分析，由于米价上涨，很多人减少了购买大米的数量。",
+   "en": "It is thought that because the price of rice went up, many people reduced the amount of rice they bought.",
+   "t": [76.14, 85.31]
+  },
+  {
+   "ja": "<ruby>一人<rt>ひとり</rt></ruby>が1<ruby>年間<rt>ねんかん</rt></ruby>に<ruby>食<rt>た</rt></ruby>べるコメの<ruby>量<rt>りょう</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>の<ruby>年度<rt>ねんど</rt></ruby>の53.3キロから52キロに<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "每人每年吃的大米量从前一年度的53.3公斤减少到52公斤。",
+   "en": "The amount of rice one person eats in a year decreased from 53.3 kilograms in the previous fiscal year to 52 kilograms.",
+   "t": [86.01, 96.76]
+  },
+  {
+   "ja": "また、<ruby>外国<rt>がいこく</rt></ruby>から<ruby>輸入<rt>ゆにゅう</rt></ruby>されるコメが<ruby>増<rt>ふ</rt></ruby>えたことも、<ruby>自給率<rt>じきゅうりつ</rt></ruby>を<ruby>押<rt>お</rt></ruby>し<ruby>下<rt>さ</rt></ruby>げました。",
+   "zh": "此外，从外国进口的大米增加，也拉低了自给率。",
+   "en": "In addition, an increase in rice imported from abroad also pushed down the self-sufficiency rate.",
+   "t": [97.46, 106.1]
+  },
+  {
+   "ja": "コメは、<ruby>日本<rt>にほん</rt></ruby>でほぼ100%<ruby>生産<rt>せいさん</rt></ruby>できる、<ruby>自給率<rt>じきゅうりつ</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>える<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>食料<rt>しょくりょう</rt></ruby>です。",
+   "zh": "大米是日本几乎能100%自产、支撑自给率的重要粮食。",
+   "en": "Rice is an important food that supports the self-sufficiency rate, as Japan can produce almost 100% of it.",
+   "t": [106.8, 116.95]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、パンやめんの<ruby>原料<rt>げんりょう</rt></ruby>の<ruby>小麦<rt>こむぎ</rt></ruby>、<ruby>大豆<rt>だいず</rt></ruby>、<ruby>肉<rt>にく</rt></ruby>や<ruby>卵<rt>たまご</rt></ruby>のえさの<ruby>多<rt>おお</rt></ruby>くは、<ruby>外国<rt>がいこく</rt></ruby>からの<ruby>輸入<rt>ゆにゅう</rt></ruby>に<ruby>頼<rt>たよ</rt></ruby>っています。",
+   "zh": "另一方面，做面包和面条的原料小麦、大豆，以及肉和鸡蛋的饲料，大多依赖外国进口。",
+   "en": "On the other hand, much of the wheat used as an ingredient for bread and noodles, soybeans, and feed for meat and eggs relies on imports from abroad.",
+   "t": [117.65, 130.23]
+  },
+  {
+   "ja": "<ruby>世界<rt>せかい</rt></ruby>では、<ruby>戦争<rt>せんそう</rt></ruby>や<ruby>異常気象<rt>いじょうきしょう</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>食料<rt>しょくりょう</rt></ruby>の<ruby>輸入<rt>ゆにゅう</rt></ruby>が<ruby>難<rt>むずか</rt></ruby>しくなる<ruby>心配<rt>しんぱい</rt></ruby>も<ruby>高<rt>たか</rt></ruby>まっています。",
+   "zh": "在世界范围内，受战争和异常气象影响，人们越来越担心粮食进口会变得困难。",
+   "en": "Around the world, concerns are also growing that importing food could become difficult due to wars and extreme weather.",
+   "t": [130.93, 142.02]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は、2030<ruby>年度<rt>ねんど</rt></ruby>までに<ruby>食料<rt>しょくりょう</rt></ruby><ruby>自給率<rt>じきゅうりつ</rt></ruby>を45%に<ruby>上<rt>あ</rt></ruby>げる<ruby>目標<rt>もくひょう</rt></ruby>を<ruby>立<rt>た</rt></ruby>てていますが、<ruby>達成<rt>たっせい</rt></ruby>は<ruby>簡単<rt>かんたん</rt></ruby>ではありません。",
+   "zh": "政府制定了到2030年度将粮食自给率提高到45%的目标，但实现并不容易。",
+   "en": "The government has set a goal of raising the food self-sufficiency rate to 45% by fiscal 2030, but achieving it will not be easy.",
+   "t": [142.72, 157.16]
+  },
+  {
+   "ja": "<ruby>農林水産省<rt>のうりんすいさんしょう</rt></ruby>は、<ruby>国内<rt>こくない</rt></ruby>の<ruby>生産<rt>せいさん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすことや、コメの<ruby>消費<rt>しょうひ</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすことが<ruby>大切<rt>たいせつ</rt></ruby>だとしています。",
+   "zh": "农林水产省表示，增加国内生产和增加大米消费很重要。",
+   "en": "The Ministry of Agriculture, Forestry and Fisheries says it is important to increase domestic production and increase rice consumption.",
+   "t": [157.86, 168.86]
+  }
+ ]
+}

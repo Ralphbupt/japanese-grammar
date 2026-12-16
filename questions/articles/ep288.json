@@ -1,0 +1,104 @@
+{
+ "id": "ep288",
+ "lv": "N4-N3",
+ "date": "2026-11-16",
+ "title": "近鉄、「しまかぜ」など特別車両の料金を値上げへ",
+ "zh": "近铁上调“岛风”等特别车厢费用，包厢涨约5倍",
+ "en": "Kintetsu to raise fees for its premium train seats",
+ "words": [
+  ["値上げ", "ねあげ", "涨价", "price increase; 値上げする = to raise the price"],
+  ["発表", "はっぴょう", "发表，宣布", "announcement; 発表する = to announce"],
+  ["対象", "たいしょう", "对象，适用范围", "target; what something applies to"],
+  ["結ぶ", "むすぶ", "连接；系，结", "to connect, link; to tie"],
+  ["ゆったり", "ゆったり", "宽敞舒适，从容", "roomy, relaxed, comfortable"],
+  ["個室", "こしつ", "包厢，单间", "private room"],
+  ["運賃", "うんちん", "车费，票价", "fare (train, bus, taxi)"],
+  ["費用", "ひよう", "费用", "cost, expenses"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>関西<rt>かんさい</rt></ruby>と<ruby>名古屋<rt>なごや</rt></ruby>を<ruby>走<rt>はし</rt></ruby>る<ruby>鉄道会社<rt>てつどうがいしゃ</rt></ruby>の<ruby>近鉄<rt>きんてつ</rt></ruby>は、<ruby>特急<rt>とっきゅう</rt></ruby>の<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>を、<ruby>値上<rt>ねあ</rt></ruby>げすると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "连接关西和名古屋的铁路公司近铁宣布，将上调特急列车特别车厢的费用。",
+   "en": "Kintetsu, a railway company that runs in the Kansai area and Nagoya, announced it will raise the fees for special cars on its limited express trains.",
+   "t": [13.91, 26.12]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げは、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>に<ruby>買<rt>か</rt></ruby>うきっぷからです。",
+   "zh": "涨价从明年3月13日购买的车票开始实行。",
+   "en": "The increase applies to tickets bought from March 13 next year.",
+   "t": [26.82, 33.66]
+  },
+  {
+   "ja": "<ruby>対象<rt>たいしょう</rt></ruby>は、「ひのとり」のプレミアム<ruby>車両<rt>しゃりょう</rt></ruby>や、<ruby>観光特急<rt>かんこうとっきゅう</rt></ruby>「しまかぜ」などです。",
+   "zh": "涨价对象包括“火之鸟”的高级车厢和观光特急“岛风”等。",
+   "en": "The increase covers the premium cars of the Hinotori and the Shimakaze sightseeing express, among others.",
+   "t": [34.36, 43.27]
+  },
+  {
+   "ja": "「ひのとり」は、<ruby>大阪<rt>おおさか</rt></ruby>と<ruby>名古屋<rt>なごや</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ<ruby>特急<rt>とっきゅう</rt></ruby>です。",
+   "zh": "“火之鸟”是连接大阪和名古屋的特急列车。",
+   "en": "The Hinotori is a limited express that connects Osaka and Nagoya.",
+   "t": [43.97, 50.04]
+  },
+  {
+   "ja": "「しまかぜ」は、<ruby>大阪<rt>おおさか</rt></ruby>や<ruby>名古屋<rt>なごや</rt></ruby>などから、<ruby>伊勢志摩<rt>いせしま</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>観光特急<rt>かんこうとっきゅう</rt></ruby>です。",
+   "zh": "“岛风”是从大阪、名古屋等地开往伊势志摩的观光特急列车。",
+   "en": "The Shimakaze is a sightseeing express that goes from places like Osaka and Nagoya to Ise-Shima.",
+   "t": [50.74, 59.19]
+  },
+  {
+   "ja": "どちらも、<ruby>席<rt>せき</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>くて、ゆったり<ruby>座<rt>すわ</rt></ruby>れることで<ruby>人気<rt>にんき</rt></ruby>があります。",
+   "zh": "两者都因座位宽敞、坐得舒适而很受欢迎。",
+   "en": "Both are popular because the seats are wide and you can sit comfortably.",
+   "t": [59.89, 67.35]
+  },
+  {
+   "ja": "<ruby>大阪難波<rt>おおさかなんば</rt></ruby>と<ruby>近鉄名古屋<rt>きんてつなごや</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>では、「ひのとり」のプレミアム<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>が、900<ruby>円<rt>えん</rt></ruby>から1500<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "在大阪难波和近铁名古屋之间，“火之鸟”高级车厢的费用将从900日元涨到1500日元。",
+   "en": "Between Osaka-Namba and Kintetsu-Nagoya, the fee for the Hinotori premium car will go from 900 yen to 1,500 yen.",
+   "t": [68.05, 80.75]
+  },
+  {
+   "ja": "<ruby>大阪難波<rt>おおさかなんば</rt></ruby>と<ruby>賢島<rt>かしこじま</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>の「しまかぜ」は、1050<ruby>円<rt>えん</rt></ruby>から1900<ruby>円<rt>えん</rt></ruby>に<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "大阪难波至贤岛之间的“岛风”将从1050日元涨到1900日元。",
+   "en": "On the Shimakaze between Osaka-Namba and Kashikojima, it will rise from 1,050 yen to 1,900 yen.",
+   "t": [81.45, 91.79]
+  },
+  {
+   "ja": "「しまかぜ」の<ruby>個室<rt>こしつ</rt></ruby>は、1<ruby>部屋<rt>へや</rt></ruby>1050<ruby>円<rt>えん</rt></ruby>から5000<ruby>円<rt>えん</rt></ruby>になります。",
+   "zh": "“岛风”的包厢将从每间1050日元涨到5000日元。",
+   "en": "Private rooms on the Shimakaze will go from 1,050 yen to 5,000 yen per room.",
+   "t": [92.49, 100.03]
+  },
+  {
+   "ja": "<ruby>個室<rt>こしつ</rt></ruby>の<ruby>料金<rt>りょうきん</rt></ruby>は、およそ5<ruby>倍<rt>ばい</rt></ruby>になります。",
+   "zh": "包厢的费用将涨到大约5倍。",
+   "en": "The private room fee will become about five times higher.",
+   "t": [100.73, 106.13]
+  },
+  {
+   "ja": "ふつうの<ruby>運賃<rt>うんちん</rt></ruby>と<ruby>特急料金<rt>とっきゅうりょうきん</rt></ruby>は、<ruby>今<rt>いま</rt></ruby>のまま<ruby>変<rt>か</rt></ruby>わりません。",
+   "zh": "普通票价和特急费用将维持现状，不会改变。",
+   "en": "Regular fares and limited express fees will stay the same as now.",
+   "t": [106.83, 113.72]
+  },
+  {
+   "ja": "<ruby>近鉄<rt>きんてつ</rt></ruby>は、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>や、<ruby>車両<rt>しゃりょう</rt></ruby>と<ruby>設備<rt>せつび</rt></ruby>を<ruby>直<rt>なお</rt></ruby>す<ruby>費用<rt>ひよう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えていると<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "近铁解释说，员工工资以及维修车辆和设备的费用正在增加。",
+   "en": "Kintetsu explains that staff wages and the costs of repairing trains and facilities are rising.",
+   "t": [114.42, 124.95]
+  },
+  {
+   "ja": "また、<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる<ruby>流<rt>なが</rt></ruby>れが、これからも<ruby>続<rt>つづ</rt></ruby>くと<ruby>見<rt>み</rt></ruby>ています。",
+   "zh": "此外，公司预计物价上涨的趋势今后还会持续。",
+   "en": "It also expects the trend of rising prices to continue.",
+   "t": [125.65, 133.04]
+  },
+  {
+   "ja": "<ruby>近鉄<rt>きんてつ</rt></ruby>は、このままでは<ruby>今<rt>いま</rt></ruby>のサービスを<ruby>続<rt>つづ</rt></ruby>けるのが<ruby>難<rt>むずか</rt></ruby>しいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "近铁表示，照这样下去，很难继续维持现在的服务。",
+   "en": "Kintetsu says that, as things are, it would be hard to keep up its current service.",
+   "t": [133.74, 142.38]
+  }
+ ]
+}

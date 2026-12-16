@@ -1,0 +1,81 @@
+{
+ "id": "ep143",
+ "lv": "N5-N4",
+ "date": "2026-08-27",
+ "title": "姫路セントラルパークで35年ぶりにゾウの赤ちゃんが誕生",
+ "zh": "姬路中央公园时隔35年再诞小象",
+ "en": "Baby elephant born at Himeji Central Park, first in 35 years",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["ゾウ", "ぞう", "大象", "elephant"],
+  ["赤ちゃん", "あかちゃん", "婴儿；幼崽", "baby"],
+  ["生まれる", "うまれる", "出生", "to be born"],
+  ["女の子", "おんなのこ", "女孩", "girl"],
+  ["お母さん", "おかあさん", "妈妈", "mother"],
+  ["名前", "なまえ", "名字", "name"],
+  ["去年", "きょねん", "去年", "last year"],
+  ["おなか", "おなか", "肚子", "belly; stomach"],
+  ["長い", "ながい", "长", "long"],
+  ["元気", "げんき", "健康；有精神", "healthy; full of energy"],
+  ["そば", "そば", "旁边", "beside; near"],
+  ["決まる", "きまる", "决定；定下来", "to be decided"],
+  ["成長", "せいちょう", "成长", "growth"],
+  ["楽しみ", "たのしみ", "期待；乐趣", "something to look forward to"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>兵庫県<rt>ひょうごけん</rt></ruby><ruby>姫路市<rt>ひめじし</rt></ruby>に、「<ruby>姫路<rt>ひめじ</rt></ruby>セントラルパーク」という<ruby>大<rt>おお</rt></ruby>きい<ruby>動物園<rt>どうぶつえん</rt></ruby>があります。",
+   "zh": "在兵库县姬路市，有一家叫「姬路中央公园」的大型动物园。",
+   "en": "In Himeji City, Hyogo Prefecture, there is a large zoo called \"Himeji Central Park.\"",
+   "t": [21.16, 30.11]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>の<ruby>朝早<rt>あさはや</rt></ruby>く、この<ruby>動物園<rt>どうぶつえん</rt></ruby>で、アジアゾウの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれました。<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>です。",
+   "zh": "8月22日清晨，这家动物园里出生了一头亚洲象宝宝。是一个女孩。",
+   "en": "Early in the morning on August 22nd, a baby Asian elephant was born at this zoo. It is a girl.",
+   "t": [30.81, 43.2]
+  },
+  {
+   "ja": "お<ruby>母<rt>かあ</rt></ruby>さんの<ruby>名前<rt>なまえ</rt></ruby>は、シューティです。8<ruby>歳<rt>さい</rt></ruby>です。<ruby>去年<rt>きょねん</rt></ruby>の7<ruby>月<rt>がつ</rt></ruby>、インドから<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "妈妈的名字叫修蒂，今年8岁。去年7月从印度来到日本。",
+   "en": "The mother's name is Shuti. She is 8 years old. She came to Japan from India last July.",
+   "t": [43.9, 56.14]
+  },
+  {
+   "ja": "ゾウの<ruby>赤<rt>あか</rt></ruby>ちゃんは、お<ruby>母<rt>かあ</rt></ruby>さんのおなかの<ruby>中<rt>なか</rt></ruby>に、<ruby>約<rt>やく</rt></ruby>22か<ruby>月<rt>げつ</rt></ruby>います。とても<ruby>長<rt>なが</rt></ruby>いです。",
+   "zh": "大象宝宝要在妈妈的肚子里待大约22个月。时间非常长。",
+   "en": "A baby elephant stays inside its mother's belly for about 22 months. That is very long.",
+   "t": [56.84, 67.97]
+  },
+  {
+   "ja": "シューティは、<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たとき、もうおなかの<ruby>中<rt>なか</rt></ruby>に<ruby>赤<rt>あか</rt></ruby>ちゃんがいました。",
+   "zh": "修蒂来日本的时候，肚子里就已经有宝宝了。",
+   "en": "When Shuti came to Japan, she already had a baby in her belly.",
+   "t": [68.67, 76.71]
+  },
+  {
+   "ja": "この<ruby>動物園<rt>どうぶつえん</rt></ruby>でゾウの<ruby>赤<rt>あか</rt></ruby>ちゃんが<ruby>生<rt>う</rt></ruby>まれたのは、35<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "这家动物园时隔35年再次迎来大象宝宝的诞生。",
+   "en": "This is the first time in 35 years that a baby elephant has been born at this zoo.",
+   "t": [77.41, 85.02]
+  },
+  {
+   "ja": "お<ruby>母<rt>かあ</rt></ruby>さんと<ruby>赤<rt>あか</rt></ruby>ちゃんは、とても<ruby>元気<rt>げんき</rt></ruby>です。<ruby>赤<rt>あか</rt></ruby>ちゃんは、いつもお<ruby>母<rt>かあ</rt></ruby>さんのそばにいます。",
+   "zh": "妈妈和宝宝都非常健康。宝宝总是待在妈妈身边。",
+   "en": "The mother and baby are both very healthy. The baby always stays close to its mother.",
+   "t": [85.72, 96.35]
+  },
+  {
+   "ja": "<ruby>赤<rt>あか</rt></ruby>ちゃんを<ruby>見<rt>み</rt></ruby>ることができる<ruby>日<rt>ひ</rt></ruby>は、まだ<ruby>決<rt>き</rt></ruby>まっていません。",
+   "zh": "可以看到宝宝的日子还没有确定。",
+   "en": "The date when people can see the baby has not been decided yet.",
+   "t": [97.05, 103.22]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、「<ruby>赤<rt>あか</rt></ruby>ちゃんの<ruby>成長<rt>せいちょう</rt></ruby>を、<ruby>楽<rt>たの</rt></ruby>しみに<ruby>待<rt>ま</rt></ruby>っていてください」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "动物园表示：「请大家期待宝宝的成长。」",
+   "en": "The zoo said, \"Please look forward to watching the baby grow.\"",
+   "t": [103.92, 113.21]
+  }
+ ]
+}

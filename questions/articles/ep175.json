@@ -1,0 +1,89 @@
+{
+ "id": "ep175",
+ "lv": "N5-N4",
+ "date": "2026-09-21",
+ "title": "国内最高齢のアフリカゾウ「メアリー」が60歳に",
+ "zh": "国内最高龄非洲象“玛丽”迎来60岁",
+ "en": "Mary, Japan's oldest African elephant, turns 60",
+ "words": [
+  ["動物園", "どうぶつえん", "动物园", "zoo"],
+  ["ゾウ", "ゾウ", "大象", "elephant"],
+  ["名前", "なまえ", "名字", "name"],
+  ["年上", "としうえ", "年长", "older (in age)"],
+  ["一番", "いちばん", "最", "the most, number one"],
+  ["記録", "きろく", "纪录", "record"],
+  ["作る", "つくる", "创造", "to make, to set (a record)"],
+  ["生まれる", "うまれる", "出生", "to be born"],
+  ["最初", "さいしょ", "最初", "first, at first"],
+  ["暮らす", "くらす", "生活", "to live"],
+  ["引っ越す", "ひっこす", "搬家", "to move (house)"],
+  ["長さ", "ながさ", "长度", "length"],
+  ["体重", "たいじゅう", "体重", "body weight"],
+  ["しわ", "しわ", "皱纹", "wrinkles"],
+  ["増える", "ふえる", "增多", "to increase"],
+  ["元気", "げんき", "健康有活力", "healthy, energetic"],
+  ["フルーツ", "フルーツ", "水果", "fruit"],
+  ["老後", "ろうご", "晚年", "old age, later years"],
+  ["過ごす", "すごす", "度过", "to spend (time)"],
+  ["工夫", "くふう", "巧思，办法", "idea, clever way"],
+  ["お祝い", "おいわい", "庆祝", "celebration"],
+  ["イベント", "イベント", "活动", "event"],
+  ["開かれる", "ひらかれる", "举办", "to be held"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>宮城県仙台市<rt>みやぎけんせんだいし</rt></ruby>の<ruby>八木山<rt>やぎやま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>に、「メアリー」という<ruby>名前<rt>なまえ</rt></ruby>のアフリカゾウがいます。",
+   "zh": "在宫城县仙台市的八木山动物公园，有一头名叫\"玛丽\"的非洲象。",
+   "en": "At Yagiyama Zoological Park in Sendai City, Miyagi Prefecture, there is an African elephant named \"Mary.\"",
+   "t": [22.02, 31.53]
+  },
+  {
+   "ja": "メアリーは<ruby>今年<rt>ことし</rt></ruby>、60<ruby>歳<rt>さい</rt></ruby>になりました。<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>年上<rt>としうえ</rt></ruby>のアフリカゾウです。",
+   "zh": "玛丽今年60岁了，是日本最年长的非洲象。",
+   "en": "Mary turned 60 this year. She is the oldest African elephant in Japan.",
+   "t": [32.23, 42.45]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>までの<ruby>国内<rt>こくない</rt></ruby>の<ruby>記録<rt>きろく</rt></ruby>は57<ruby>歳<rt>さい</rt></ruby>でした。メアリーは<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しい<ruby>記録<rt>きろく</rt></ruby>を<ruby>作<rt>つく</rt></ruby>っています。",
+   "zh": "此前日本国内的纪录是57岁，玛丽每天都在创造新纪录。",
+   "en": "The previous record in Japan was 57 years old. Mary is setting a new record every day.",
+   "t": [43.15, 54.84]
+  },
+  {
+   "ja": "メアリーは1966<ruby>年<rt>ねん</rt></ruby>ごろ、アフリカで<ruby>生<rt>う</rt></ruby>まれました。<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>て、<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>宮崎県<rt>みやざきけん</rt></ruby>のサファリパークで<ruby>暮<rt>く</rt></ruby>らしました。",
+   "zh": "玛丽1966年前后出生于非洲。来到日本后，最初生活在宫崎县的野生动物园。",
+   "en": "Mary was born in Africa around 1966. After coming to Japan, she first lived at a safari park in Miyazaki Prefecture.",
+   "t": [55.54, 69.68]
+  },
+  {
+   "ja": "その<ruby>後<rt>ご</rt></ruby>、1983<ruby>年<rt>ねん</rt></ruby>に、17<ruby>歳<rt>さい</rt></ruby>で<ruby>仙台<rt>せんだい</rt></ruby>の<ruby>八木山<rt>やぎやま</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>してきました。<ruby>今年<rt>ことし</rt></ruby>で43<ruby>年<rt>ねん</rt></ruby>になります。",
+   "zh": "之后在1983年，17岁的她搬到了仙台的八木山动物公园，到今年已经43年了。",
+   "en": "After that, in 1983, at the age of 17, she moved to Yagiyama Zoological Park in Sendai. This year marks 43 years.",
+   "t": [70.38, 85.81]
+  },
+  {
+   "ja": "メアリーの<ruby>体<rt>からだ</rt></ruby>はとても<ruby>大<rt>おお</rt></ruby>きくて、<ruby>長<rt>なが</rt></ruby>さは<ruby>約<rt>やく</rt></ruby>3.8メートル、<ruby>体重<rt>たいじゅう</rt></ruby>は<ruby>約<rt>やく</rt></ruby>4トンあります。",
+   "zh": "玛丽的身体非常大，体长约3.8米，体重约4吨。",
+   "en": "Mary's body is very large: she is about 3.8 meters long and weighs about 4 tons.",
+   "t": [86.51, 97.14]
+  },
+  {
+   "ja": "<ruby>年<rt>とし</rt></ruby>をとって、しわは<ruby>増<rt>ふ</rt></ruby>えましたが、とても<ruby>元気<rt>げんき</rt></ruby>です。<ruby>大好<rt>だいす</rt></ruby>きなフルーツをよく<ruby>食<rt>た</rt></ruby>べています。",
+   "zh": "虽然上了年纪、皱纹变多了，但她非常健康，最爱的水果吃得很香。",
+   "en": "She has grown older and has more wrinkles, but she is very healthy. She often eats her favorite fruit.",
+   "t": [97.84, 108.9]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>は、メアリーが<ruby>老後<rt>ろうご</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しく<ruby>過<rt>す</rt></ruby>ごせるように、いろいろな<ruby>工夫<rt>くふう</rt></ruby>をしています。",
+   "zh": "动物园想了很多办法，让玛丽能快乐地度过晚年。",
+   "en": "The zoo is making various efforts so that Mary can enjoy her old age.",
+   "t": [109.6, 118.68]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>には、<ruby>動物園<rt>どうぶつえん</rt></ruby>で、メアリーの60<ruby>歳<rt>さい</rt></ruby>をお<ruby>祝<rt>いわ</rt></ruby>いするイベントが<ruby>開<rt>ひら</rt></ruby>かれます。",
+   "zh": "9月27日，动物园将举办庆祝玛丽60岁生日的活动。",
+   "en": "On September 27, an event to celebrate Mary's 60th birthday will be held at the zoo.",
+   "t": [119.38, 129.86]
+  }
+ ]
+}

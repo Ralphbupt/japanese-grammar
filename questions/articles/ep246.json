@@ -1,0 +1,106 @@
+{
+ "id": "ep246",
+ "lv": "N4-N3",
+ "date": "2026-10-26",
+ "title": "「ドクターイエロー」の後継「ドクターS」がデビュー",
+ "zh": "“黄色医生”继任车型“Doctor S”亮相",
+ "en": "Doctor S, successor to Doctor Yellow, makes its debut",
+ "words": [
+  ["営業運転", "えいぎょううんてん", "营业运行，载客运行", "regular passenger service"],
+  ["継ぐ", "つぐ", "继承，接替", "to succeed, to take over"],
+  ["車両", "しゃりょう", "车辆", "railway car, vehicle"],
+  ["線路", "せんろ", "铁轨，线路", "railway track"],
+  ["点検", "てんけん", "检查，检修", "inspection, check"],
+  ["機能", "きのう", "功能", "function, feature"],
+  ["機械", "きかい", "机器，设备", "machine, equipment"],
+  ["乗せる", "のせる", "搭载，让……乘坐", "to carry (passengers), to let ride"],
+  ["列車", "れっしゃ", "列车", "train"],
+  ["編成", "へんせい", "（列车的）编组", "train set, formation"],
+  ["試験", "しけん", "试验，测试", "test, trial"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"],
+  ["黄色い", "きいろい", "黄色的", "yellow"],
+  ["役割", "やくわり", "作用，角色", "role"],
+  ["受け継ぐ", "うけつぐ", "继承", "to inherit, to carry on"],
+  ["幸せ", "しあわせ", "幸福", "happy, happiness"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>東海<rt>とうかい</rt></ruby>は26<ruby>日<rt>にち</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しい<ruby>新幹線<rt>しんかんせん</rt></ruby>「ドクターS」の<ruby>営業運転<rt>えいぎょううんてん</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めました。",
+   "zh": "JR东海26日开始了新型新干线“Doctor S”的载客运行。",
+   "en": "On the 26th, JR Central started commercial service of the new Shinkansen \"Doctor S.\"",
+   "t": [18.4, 29.46]
+  },
+  {
+   "ja": "ドクターSは、「ドクターイエロー」の<ruby>後<rt>あと</rt></ruby>を<ruby>継<rt>つ</rt></ruby>ぐ<ruby>車両<rt>しゃりょう</rt></ruby>です。",
+   "zh": "Doctor S是接替“Doctor Yellow”的车辆。",
+   "en": "Doctor S is the train that succeeds \"Doctor Yellow.\"",
+   "t": [30.16, 36.45]
+  },
+  {
+   "ja": "ドクターイエローは、<ruby>東海道<rt>とうかいどう</rt></ruby>・<ruby>山陽新幹線<rt>さんようしんかんせん</rt></ruby>で、<ruby>線路<rt>せんろ</rt></ruby>や<ruby>架線<rt>かせん</rt></ruby>を<ruby>点検<rt>てんけん</rt></ruby>してきました。",
+   "zh": "Doctor Yellow一直在东海道、山阳新干线上检查铁轨和架空电线。",
+   "en": "Doctor Yellow has inspected the tracks and overhead wires on the Tokaido and Sanyo Shinkansen.",
+   "t": [37.15, 47.5]
+  },
+  {
+   "ja": "ドクターSは、お<ruby>客<rt>きゃく</rt></ruby>さんが<ruby>乗<rt>の</rt></ruby>るふつうの<ruby>新幹線<rt>しんかんせん</rt></ruby>に、<ruby>点検<rt>てんけん</rt></ruby>の<ruby>機能<rt>きのう</rt></ruby>をつけた<ruby>車両<rt>しゃりょう</rt></ruby>です。",
+   "zh": "Doctor S是在乘客乘坐的普通新干线上加装了检测功能的车辆。",
+   "en": "Doctor S is a regular Shinkansen that carries passengers, with inspection functions added.",
+   "t": [48.2, 57.92]
+  },
+  {
+   "ja": "AIを<ruby>使<rt>つか</rt></ruby>って、<ruby>点検<rt>てんけん</rt></ruby>の<ruby>機械<rt>きかい</rt></ruby>を<ruby>小<rt>ちい</rt></ruby>さくしました。",
+   "zh": "利用AI，把检测设备做小了。",
+   "en": "AI was used to make the inspection equipment smaller.",
+   "t": [58.62, 64.9]
+  },
+  {
+   "ja": "そのため、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>乗<rt>の</rt></ruby>せたまま、<ruby>点検<rt>てんけん</rt></ruby>ができるようになりました。",
+   "zh": "因此，可以在载着乘客的同时进行检测了。",
+   "en": "Because of that, it can now carry out inspections while carrying passengers.",
+   "t": [65.6, 73]
+  },
+  {
+   "ja": "26<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>博多<rt>はかた</rt></ruby>に<ruby>行<rt>い</rt></ruby>く「のぞみ7<ruby>号<rt>ごう</rt></ruby>」に、ドクターSが<ruby>使<rt>つか</rt></ruby>われました。",
+   "zh": "26日早上，从东京开往博多的“希望7号”使用了Doctor S。",
+   "en": "On the morning of the 26th, Doctor S was used for the \"Nozomi No. 7\" going from Tokyo to Hakata.",
+   "t": [73.7, 84.06]
+  },
+  {
+   "ja": "この<ruby>列車<rt>れっしゃ</rt></ruby>は、<ruby>午前<rt>ごぜん</rt></ruby>8<ruby>時<rt>じ</rt></ruby>25<ruby>分<rt>ふん</rt></ruby>に<ruby>名古屋駅<rt>なごやえき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きました。",
+   "zh": "这趟列车上午8点25分到达了名古屋站。",
+   "en": "This train arrived at Nagoya Station at 8:25 a.m.",
+   "t": [84.76, 92.2]
+  },
+  {
+   "ja": "レールを<ruby>点検<rt>てんけん</rt></ruby>する<ruby>車両<rt>しゃりょう</rt></ruby>と、<ruby>架線<rt>かせん</rt></ruby>を<ruby>点検<rt>てんけん</rt></ruby>する<ruby>車両<rt>しゃりょう</rt></ruby>が、2<ruby>編成<rt>へんせい</rt></ruby>ずつ、<ruby>全部<rt>ぜんぶ</rt></ruby>で4<ruby>編成<rt>へんせい</rt></ruby>あります。",
+   "zh": "检查铁轨的车和检查电线的车各2列，一共4列。",
+   "en": "There are two train sets that inspect the rails and two that inspect the overhead wires, four sets in total.",
+   "t": [92.9, 104.09]
+  },
+  {
+   "ja": "<ruby>実際<rt>じっさい</rt></ruby>の<ruby>点検<rt>てんけん</rt></ruby>は、<ruby>試験<rt>しけん</rt></ruby>をしたあとで、<ruby>来年<rt>らいねん</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "实际检测将在试验之后，从明年1月开始。",
+   "en": "Actual inspections are scheduled to begin in January next year, after testing.",
+   "t": [104.79, 113.72]
+  },
+  {
+   "ja": "<ruby>車両<rt>しゃりょう</rt></ruby>には、<ruby>黄色<rt>きいろ</rt></ruby>い「S」のロゴマークが20か<ruby>所<rt>しょ</rt></ruby>についています。",
+   "zh": "车上有20处黄色“S”的标志。",
+   "en": "The trains have a yellow \"S\" logo mark in 20 places.",
+   "t": [114.42, 121.88]
+  },
+  {
+   "ja": "<ruby>黄色<rt>きいろ</rt></ruby>い「S」は、ドクターイエローの<ruby>役割<rt>やくわり</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>継<rt>つ</rt></ruby>いだことを<ruby>表<rt>あらわ</rt></ruby>しています。",
+   "zh": "黄色的“S”表示继承了Doctor Yellow的作用。",
+   "en": "The yellow \"S\" shows that it has taken over the role of Doctor Yellow.",
+   "t": [122.58, 130.86]
+  },
+  {
+   "ja": "<ruby>乗<rt>の</rt></ruby>ったお<ruby>客<rt>きゃく</rt></ruby>さんは「<ruby>見<rt>み</rt></ruby>て<ruby>幸<rt>しあわ</rt></ruby>せ、<ruby>乗<rt>の</rt></ruby>って<ruby>幸<rt>しあわ</rt></ruby>せ」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "乘车的乘客说：“看着幸福，坐上去也幸福。”",
+   "en": "A passenger who rode it said, \"Happy to see it, happy to ride it.\"",
+   "t": [131.56, 140.01]
+  }
+ ]
+}

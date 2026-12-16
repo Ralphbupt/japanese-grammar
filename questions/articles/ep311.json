@@ -1,0 +1,78 @@
+{
+ "id": "ep311",
+ "lv": "N5-N4",
+ "date": "2026-11-28",
+ "title": "マック、売れすぎで休んだチキンの商品をまた販売へ",
+ "zh": "麦当劳因热销停售的鸡肉汉堡将重新开卖",
+ "en": "McDonald's Japan brings back chicken burgers that sold out too fast",
+ "words": [
+  ["売る", "うる", "卖；销售", "to sell"],
+  ["商品", "しょうひん", "商品", "product; goods for sale"],
+  ["厚い", "あつい", "厚", "thick"],
+  ["用意する", "よういする", "准备；预备", "to prepare; to get ready"],
+  ["準備", "じゅんび", "准备", "preparation"],
+  ["全国", "ぜんこく", "全国", "the whole country; nationwide"]
+ ],
+ "s": [
+  {
+   "ja": "ハンバーガーの<ruby>店<rt>みせ</rt></ruby>「マクドナルド」は、<ruby>休<rt>やす</rt></ruby>んでいたチキンのハンバーガーなどを、11<ruby>月<rt>がつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>から、また<ruby>売<rt>う</rt></ruby>ります。",
+   "zh": "汉堡店麦当劳将从11月30日起，重新开始销售之前暂停的鸡肉汉堡等商品。",
+   "en": "The hamburger chain McDonald's will start selling its paused chicken burgers and other items again from November 30.",
+   "t": [14.15, 26.34]
+  },
+  {
+   "ja": "<ruby>売<rt>う</rt></ruby>るのは、<ruby>鶏<rt>とり</rt></ruby>のもも<ruby>肉<rt>にく</rt></ruby>を<ruby>使<rt>つか</rt></ruby>った「ザクザクジューシーマック」など、7つの<ruby>商品<rt>しょうひん</rt></ruby>です。",
+   "zh": "重新销售的是使用鸡腿肉的“酥脆多汁麦”等7款商品。",
+   "en": "The items going back on sale are seven products, such as the Zaku Zaku Juicy Mac, made with chicken thigh meat.",
+   "t": [27.04, 37]
+  },
+  {
+   "ja": "これらの<ruby>商品<rt>しょうひん</rt></ruby>は、10<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>に<ruby>売<rt>う</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めた、<ruby>新<rt>あたら</rt></ruby>しいメニューです。",
+   "zh": "这些商品是10月21日开始销售的新菜单。",
+   "en": "These products are new menu items that went on sale on October 21.",
+   "t": [37.7, 46.36]
+  },
+  {
+   "ja": "<ruby>外側<rt>そとがわ</rt></ruby>はザクザクしていて、<ruby>中<rt>なか</rt></ruby>には<ruby>厚<rt>あつ</rt></ruby>い<ruby>鶏肉<rt>とりにく</rt></ruby>が1<ruby>枚<rt>まい</rt></ruby><ruby>入<rt>はい</rt></ruby>っています。",
+   "zh": "外皮酥脆，里面夹着一整块厚厚的鸡肉。",
+   "en": "The outside is crunchy, and inside there is one thick piece of chicken.",
+   "t": [47.06, 55.51]
+  },
+  {
+   "ja": "しかし、<ruby>思<rt>おも</rt></ruby>っていたよりずっとたくさん<ruby>売<rt>う</rt></ruby>れたため、<ruby>鶏肉<rt>とりにく</rt></ruby>を<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>用意<rt>ようい</rt></ruby>するのが<ruby>難<rt>むずか</rt></ruby>しくなりました。",
+   "zh": "但是，由于卖得比预想的多得多，很难准备足够的鸡肉。",
+   "en": "However, because they sold far more than expected, it became hard to prepare enough chicken.",
+   "t": [56.21, 66.68]
+  },
+  {
+   "ja": "そのため、11<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>から、<ruby>売<rt>う</rt></ruby>るのを<ruby>休<rt>やす</rt></ruby>んでいました。",
+   "zh": "因此，从11月13日起暂停了销售。",
+   "en": "So, from November 13, the company stopped selling them for a while.",
+   "t": [67.38, 74.74]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>準備<rt>じゅんび</rt></ruby>ができたので、また<ruby>売<rt>う</rt></ruby>ることにしたと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "公司表示，因为已经做好了准备，所以决定重新销售。",
+   "en": "The company says it decided to sell them again because it is now ready.",
+   "t": [75.44, 82.88]
+  },
+  {
+   "ja": "30<ruby>日<rt>にち</rt></ruby>は、<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時半<rt>じはん</rt></ruby>から、<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>で<ruby>買<rt>か</rt></ruby>うことができます。",
+   "zh": "30日上午10点半起，可以在全国的门店购买。",
+   "en": "On the 30th, people can buy them at shops across the country from 10:30 a.m.",
+   "t": [83.58, 91.96]
+  },
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>までの1<ruby>週間<rt>しゅうかん</rt></ruby>は、アプリのクーポンで、セットが100<ruby>円<rt>えん</rt></ruby><ruby>安<rt>やす</rt></ruby>くなります。",
+   "zh": "到12月6日为止的一周内，用应用程序的优惠券，套餐便宜100日元。",
+   "en": "For one week until December 6, sets will be 100 yen cheaper with a coupon in the app.",
+   "t": [92.66, 102.31]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>5<ruby>時<rt>じ</rt></ruby>からは、チキンが2<ruby>枚<rt>まい</rt></ruby><ruby>入<rt>はい</rt></ruby>ったハンバーガーも<ruby>食<rt>た</rt></ruby>べられます。",
+   "zh": "晚上5点以后，还可以吃到夹两块鸡肉的汉堡。",
+   "en": "From 5 p.m., people can also eat burgers with two pieces of chicken.",
+   "t": [103.01, 110.16]
+  }
+ ]
+}

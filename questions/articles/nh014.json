@@ -1,0 +1,209 @@
+{
+ "id": "nh014",
+ "lv": "N3-N2",
+ "date": "2026-11-19",
+ "title": "ネットもSNSも使えない携帯、KDDIが発売へ　値段は3万2780円",
+ "zh": "不能上网也不能刷社交媒体，KDDI将推“极简手机”",
+ "en": "KDDI to sell a phone with no internet or social media for ¥32,780",
+ "words": [
+  ["あえて", "あえて", "特意，偏要", "deliberately, on purpose"],
+  ["受け付け", "うけつけ", "受理，接受", "acceptance (of orders, applications)"],
+  ["一時的", "いちじてき", "暂时的", "temporary, for a while"],
+  ["需要", "じゅよう", "需求", "demand"],
+  ["取り込む", "とりこむ", "吸纳，争取", "to take in, to win over (customers, demand)"],
+  ["世代", "せだい", "一代人，世代", "generation"],
+  ["見込む", "みこむ", "预计，估计", "to expect, to estimate"],
+  ["手放す", "てばなす", "放手，放弃", "to let go of, to give up"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "この携帯電話は、いつ発売されますか。",
+   "12月25日です。"
+  ],
+  [
+   "この携帯電話でできないことは何ですか。",
+   "ネットを見ることと、SNSを使うことです。"
+  ],
+  [
+   "KDDIは、主にどんな人をねらっていますか。",
+   "若い世代や、昔からのファンです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "KDDIは18<ruby>日<rt>にち</rt></ruby>、インターネットにつながらない<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>を<ruby>発売<rt>はつばい</rt></ruby>すると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "KDDI于18日宣布，将推出一款不能连接互联网的手机。",
+   "en": "On the 18th, KDDI announced it will release a mobile phone that does not connect to the internet.",
+   "t": [13.46, 20.36]
+  },
+  {
+   "ja": "<ruby>名前<rt>なまえ</rt></ruby>は「INFOBAR ZERO」で、12<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>に<ruby>発売<rt>はつばい</rt></ruby>されます。",
+   "zh": "这款手机名为“INFOBAR ZERO”，将于12月25日发售。",
+   "en": "It is called INFOBAR ZERO and goes on sale on December 25.",
+   "t": [21.36, 25.96]
+  },
+  {
+   "ja": "この<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>では、ネットを<ruby>見<rt>み</rt></ruby>ることも、SNSを<ruby>使<rt>つか</rt></ruby>うこともできません。",
+   "zh": "这款手机既不能上网，也不能使用社交媒体。",
+   "en": "With this phone, you can neither browse the internet nor use social media.",
+   "t": [27.16, 32.06]
+  },
+  {
+   "ja": "<ruby>使<rt>つか</rt></ruby>えるのは、<ruby>電話<rt>でんわ</rt></ruby>とショートメッセージのほか、カメラやカレンダー、アラーム、<ruby>音楽<rt>おんがく</rt></ruby>、<ruby>電卓<rt>でんたく</rt></ruby>などです。",
+   "zh": "能用的功能除了电话和短信以外，还有相机、日历、闹钟、音乐和计算器等。",
+   "en": "What you can use are calls and text messages, plus a camera, calendar, alarm, music and calculator.",
+   "t": [33.06, 40.36]
+  },
+  {
+   "ja": "カメラはおよそ200<ruby>万<rt>まん</rt></ruby><ruby>画素<rt>がそ</rt></ruby>で、<ruby>色<rt>いろ</rt></ruby>は3<ruby>種類<rt>しゅるい</rt></ruby>から<ruby>選<rt>えら</rt></ruby>べます。",
+   "zh": "相机约200万像素，有3种颜色可选。",
+   "en": "The camera is about 2 megapixels, and it comes in three colors.",
+   "t": [41.46, 45.66]
+  },
+  {
+   "ja": "<ruby>値段<rt>ねだん</rt></ruby>は<ruby>税込<rt>ぜいこ</rt></ruby>みで3<ruby>万<rt>まん</rt></ruby>2780<ruby>円<rt>えん</rt></ruby>で、18<ruby>日<rt>にち</rt></ruby>から<ruby>予約<rt>よやく</rt></ruby>の<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けが<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "含税价格为32780日元，18日起开始接受预订。",
+   "en": "The price is 32,780 yen including tax, and pre-orders opened on the 18th.",
+   "t": [46.46, 53.06]
+  },
+  {
+   "ja": "「INFOBAR」は、スマートフォンが<ruby>広<rt>ひろ</rt></ruby>まる<ruby>前<rt>まえ</rt></ruby>の、いわゆる「ガラケー」の<ruby>時代<rt>じだい</rt></ruby>に<ruby>人気<rt>にんき</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めたシリーズです。",
+   "zh": "“INFOBAR”是在智能手机普及之前、所谓“功能机”时代很受欢迎的系列。",
+   "en": "INFOBAR is a series that was popular in the so-called feature-phone era, before smartphones spread.",
+   "t": [54.66, 60.86]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいモデルが<ruby>出<rt>で</rt></ruby>るのは、およそ8<ruby>年<rt>ねん</rt></ruby>ぶりです。",
+   "zh": "这是时隔约8年推出新机型。",
+   "en": "This is the first new model in about eight years.",
+   "t": [61.76, 64.66]
+  },
+  {
+   "ja": "ボタンには、<ruby>最初<rt>さいしょ</rt></ruby>のモデル<ruby>以来<rt>いらい</rt></ruby>23<ruby>年<rt>ねん</rt></ruby>ぶりに、タイルのような<ruby>形<rt>かたち</rt></ruby>のキーが<ruby>使<rt>つか</rt></ruby>われています。",
+   "zh": "按键时隔23年再次采用了初代机型那样的瓷砖状按键。",
+   "en": "For the buttons, tile-shaped keys are used for the first time in 23 years, since the very first model.",
+   "t": [65.66, 71.86]
+  },
+  {
+   "ja": "KDDIは、インターネットから<ruby>一時的<rt>いちじてき</rt></ruby>に<ruby>離<rt>はな</rt></ruby>れたいという<ruby>人<rt>ひと</rt></ruby>の<ruby>需要<rt>じゅよう</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>込<rt>こ</rt></ruby>みたい<ruby>考<rt>かんが</rt></ruby>えです。",
+   "zh": "KDDI希望借此抓住那些想暂时远离互联网的人的需求。",
+   "en": "KDDI hopes to tap demand from people who want to step away from the internet for a while.",
+   "t": [72.86, 78.66]
+  },
+  {
+   "ja": "<ruby>主<rt>おも</rt></ruby>に、<ruby>若<rt>わか</rt></ruby>い<ruby>世代<rt>せだい</rt></ruby>や、<ruby>昔<rt>むかし</rt></ruby>からのファンをねらっています。",
+   "zh": "主要目标是年轻一代和老粉丝。",
+   "en": "It is mainly aimed at the younger generation and longtime fans.",
+   "t": [79.76, 83.16]
+  },
+  {
+   "ja": "KDDIによりますと、<ruby>欧米<rt>おうべい</rt></ruby>でも、<ruby>機能<rt>きのう</rt></ruby>を<ruby>絞<rt>しぼ</rt></ruby>った<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>への<ruby>関心<rt>かんしん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっているということです。",
+   "zh": "据KDDI介绍，欧美对功能精简的手机的关注也在升温。",
+   "en": "According to KDDI, interest in phones with limited functions is also growing in Europe and the U.S.",
+   "t": [84.46, 90.86]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby><ruby>使<rt>つか</rt></ruby>っているスマートフォンと<ruby>一緒<rt>いっしょ</rt></ruby>に、2<ruby>台目<rt>だいめ</rt></ruby>として<ruby>持<rt>も</rt></ruby>つこともできます。",
+   "zh": "也可以和现在用的智能手机一起，作为第二部手机使用。",
+   "en": "It can also be carried as a second phone alongside the smartphone you already use.",
+   "t": [91.96, 96.06]
+  },
+  {
+   "ja": "<ruby>発表会<rt>はっぴょうかい</rt></ruby>で<ruby>担当者<rt>たんとうしゃ</rt></ruby>は、「スマートフォンが<ruby>電話<rt>でんわ</rt></ruby>の<ruby>再発明<rt>さいはつめい</rt></ruby>なら、これは<ruby>電話<rt>でんわ</rt></ruby>の<ruby>再再<rt>さいさい</rt></ruby><ruby>発明<rt>はつめい</rt></ruby>かもしれない」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "负责人在发布会上说：“如果说智能手机是对电话的再发明，那么这款或许是对电话的再再发明。”",
+   "en": "At the launch event, a KDDI official said, \"If the smartphone was the reinvention of the phone, this may be its re-reinvention.\"",
+   "t": [97.06, 105.46]
+  },
+  {
+   "ja": "ただ、<ruby>売<rt>う</rt></ruby>れる<ruby>台数<rt>だいすう</rt></ruby>は、<ruby>昔<rt>むかし</rt></ruby>の<ruby>数字<rt>すうじ</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べると1けた<ruby>少<rt>すく</rt></ruby>ないと<ruby>見込<rt>みこ</rt></ruby>んでいます。",
+   "zh": "不过，公司预计销量会比过去少一个数量级。",
+   "en": "However, the company expects sales to be an order of magnitude smaller than in the old days.",
+   "t": [106.56, 111.86]
+  },
+  {
+   "ja": "スマホを<ruby>見<rt>み</rt></ruby>ていて、<ruby>気<rt>き</rt></ruby>がついたら1<ruby>時間<rt>じかん</rt></ruby>たっていた。そんな<ruby>経験<rt>けいけん</rt></ruby>、ありませんか。",
+   "zh": "刷着手机，回过神来已经过了一个小时。你有过这样的经历吗？",
+   "en": "You're looking at your phone, and before you know it an hour has gone by. Has that ever happened to you?",
+   "t": [113.9, 119.3]
+  },
+  {
+   "ja": "ネットから<ruby>少<rt>すこ</rt></ruby>し<ruby>離<rt>はな</rt></ruby>れる<ruby>時間<rt>じかん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ることを、「デジタルデトックス」と<ruby>言<rt>い</rt></ruby>います。",
+   "zh": "刻意留出一段远离网络的时间，被称为“数字排毒”。",
+   "en": "Making time to step away from the internet is called a digital detox.",
+   "t": [120.7, 125.4]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>は、まさにそういう<ruby>人<rt>ひと</rt></ruby>のための<ruby>電話<rt>でんわ</rt></ruby>です。",
+   "zh": "这次的手机正是为这样的人准备的。",
+   "en": "This new phone is made exactly for people like that.",
+   "t": [126.9, 130.6]
+  },
+  {
+   "ja": "できるのは、<ruby>電話<rt>でんわ</rt></ruby>とショートメッセージ、それに<ruby>写真<rt>しゃしん</rt></ruby>や<ruby>音楽<rt>おんがく</rt></ruby>ぐらいです。",
+   "zh": "能做的只有打电话、发短信，再加上拍照和听音乐。",
+   "en": "All it can do is calls and text messages, plus photos and music.",
+   "t": [131.9, 137]
+  },
+  {
+   "ja": "SNSが<ruby>使<rt>つか</rt></ruby>えないので、<ruby>通知<rt>つうち</rt></ruby>を<ruby>気<rt>き</rt></ruby>にして<ruby>何度<rt>なんど</rt></ruby>も<ruby>画面<rt>がめん</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることもなくなりそうです。",
+   "zh": "因为不能用社交媒体，大概也就不会因为在意通知而一遍遍看屏幕了。",
+   "en": "Since there's no social media, you probably won't keep checking the screen for notifications.",
+   "t": [137.9, 143.1]
+  },
+  {
+   "ja": "<ruby>面白<rt>おもしろ</rt></ruby>いのは、KDDIがねらっているのが、<ruby>主<rt>おも</rt></ruby>に<ruby>若<rt>わか</rt></ruby>い<ruby>世代<rt>せだい</rt></ruby>だということです。",
+   "zh": "有意思的是，KDDI瞄准的主要是年轻一代。",
+   "en": "What's interesting is that KDDI is mainly targeting younger people.",
+   "t": [143.9, 149.1]
+  },
+  {
+   "ja": "スマホと<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>育<rt>そだ</rt></ruby>った<ruby>人<rt>ひと</rt></ruby>たちが、あえて<ruby>機能<rt>きのう</rt></ruby>の<ruby>少<rt>すく</rt></ruby>ない<ruby>電話<rt>でんわ</rt></ruby>を<ruby>選<rt>えら</rt></ruby>ぶかもしれない、ということですね。",
+   "zh": "也就是说，和智能手机一起长大的人，可能会特意选择功能少的手机。",
+   "en": "In other words, people who grew up with smartphones might choose a phone with fewer functions on purpose.",
+   "t": [149.9, 155.7]
+  },
+  {
+   "ja": "スマホを<ruby>手放<rt>てばな</rt></ruby>すのではなく、2<ruby>台目<rt>だいめ</rt></ruby>として<ruby>持<rt>も</rt></ruby>つ<ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>もできます。",
+   "zh": "也不一定要放弃智能手机，可以把它当作第二部手机来用。",
+   "en": "You don't have to give up your smartphone; you can carry this one as a second phone.",
+   "t": [156.6, 160.6]
+  },
+  {
+   "ja": "ボタンも、<ruby>最初<rt>さいしょ</rt></ruby>のモデルと<ruby>同<rt>おな</rt></ruby>じタイルのような<ruby>形<rt>かたち</rt></ruby>です。<ruby>昔<rt>むかし</rt></ruby>を<ruby>知<rt>し</rt></ruby>っている<ruby>人<rt>ひと</rt></ruby>には、<ruby>懐<rt>なつ</rt></ruby>かしいデザインですね。",
+   "zh": "按键也和初代机型一样是瓷砖状的。对了解当年的人来说，这是令人怀念的设计。",
+   "en": "The buttons are tile-shaped, just like on the very first model. For people who remember those days, it's a nostalgic design.",
+   "t": [161.5, 168.4]
+  },
+  {
+   "ja": "<ruby>海外<rt>かいがい</rt></ruby>でも、<ruby>機能<rt>きのう</rt></ruby>を<ruby>少<rt>すく</rt></ruby>なくした<ruby>携帯電話<rt>けいたいでんわ</rt></ruby>に<ruby>関心<rt>かんしん</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっているそうです。",
+   "zh": "据说在海外，功能精简的手机也越来越受关注。",
+   "en": "Overseas, too, phones with fewer functions are reportedly drawing interest.",
+   "t": [169.4, 173.8]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、3<ruby>万円<rt>まんえん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>える<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>決<rt>けっ</rt></ruby>して<ruby>安<rt>やす</rt></ruby>くはありません。",
+   "zh": "另一方面，超过3万日元的价格绝对不算便宜。",
+   "en": "On the other hand, a price of over 30,000 yen is by no means cheap.",
+   "t": [174.6, 178.7]
+  },
+  {
+   "ja": "KDDI<ruby>自身<rt>じしん</rt></ruby>も、ガラケーの<ruby>時代<rt>じだい</rt></ruby>ほどは<ruby>売<rt>う</rt></ruby>れないと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "KDDI自己也认为，它卖不到功能机时代那么多。",
+   "en": "KDDI itself thinks it won't sell as well as in the feature-phone era.",
+   "t": [179.6, 183.5]
+  },
+  {
+   "ja": "それでも、<ruby>便利<rt>べんり</rt></ruby>さを<ruby>少<rt>すこ</rt></ruby>し<ruby>手放<rt>てばな</rt></ruby>してでも、<ruby>静<rt>しず</rt></ruby>かな<ruby>時間<rt>じかん</rt></ruby>がほしい。そう<ruby>思<rt>おも</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>は、きっといるはずです。",
+   "zh": "即便如此，宁可放弃一点便利也想要安静的时间——这样想的人一定有。",
+   "en": "Even so, there must be people who want quiet time, even if it means giving up a little convenience.",
+   "t": [184.3, 191.5]
+  },
+  {
+   "ja": "<ruby>何<rt>なん</rt></ruby>でもできる<ruby>電話<rt>でんわ</rt></ruby>から、できることを<ruby>減<rt>へ</rt></ruby>らした<ruby>電話<rt>でんわ</rt></ruby>へ。これも、<ruby>新<rt>あたら</rt></ruby>しい<ruby>選<rt>えら</rt></ruby>び<ruby>方<rt>かた</rt></ruby>なのかもしれません。",
+   "zh": "从什么都能做的手机，到减少功能的手机。这或许也是一种新的选择方式。",
+   "en": "From a phone that can do everything to a phone that does less. Maybe this is a new way of choosing, too.",
+   "t": [192.4, 199]
+  }
+ ]
+}

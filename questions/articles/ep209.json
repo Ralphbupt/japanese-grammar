@@ -1,0 +1,83 @@
+{
+ "id": "ep209",
+ "lv": "N5-N4",
+ "date": "2026-10-08",
+ "title": "ノーベル化学賞、東京理科大の硤合憲三さんに",
+ "zh": "东京理科大学硖合宪三获诺贝尔化学奖",
+ "en": "Kenso Soai of Tokyo University of Science wins Nobel chemistry prize",
+ "words": [
+  ["研究者", "けんきゅうしゃ", "研究人员", "researcher"],
+  ["名誉教授", "めいよきょうじゅ", "名誉教授", "professor emeritus"],
+  ["受賞", "じゅしょう", "获奖", "winning a prize"],
+  ["似る", "にる", "相似，像", "to resemble, to look alike"],
+  ["物質", "ぶっしつ", "物质", "substance, matter"],
+  ["ほとんど", "ほとんど", "几乎，大部分", "almost all, mostly"],
+  ["片方", "かたほう", "一方，其中一边", "one side (of two)"],
+  ["違い", "ちがい", "差异，不同", "difference"],
+  ["役立つ", "やくだつ", "有用，有帮助", "to be useful, to help"],
+  ["買い物", "かいもの", "购物", "shopping"],
+  ["授賞式", "じゅしょうしき", "颁奖典礼", "award ceremony"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>のノーベル<ruby>化学賞<rt>かがくしょう</rt></ruby>に、<ruby>日本<rt>にほん</rt></ruby>の<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>が<ruby>選<rt>えら</rt></ruby>ばれました。",
+   "zh": "今年的诺贝尔化学奖授予了一位日本研究人员。",
+   "en": "This year's Nobel Prize in Chemistry has been awarded to a Japanese researcher.",
+   "t": [18.11, 25.1]
+  },
+  {
+   "ja": "<ruby>東京理科大学<rt>とうきょうりかだいがく</rt></ruby>の<ruby>名誉教授<rt>めいよきょうじゅ</rt></ruby>、そあい<ruby>憲三<rt>けんぞう</rt></ruby>さんです。76<ruby>歳<rt>さい</rt></ruby>です。",
+   "zh": "他是东京理科大学的名誉教授硤合宪三，今年76岁。",
+   "en": "He is Kenso Soai, professor emeritus at Tokyo University of Science. He is 76 years old.",
+   "t": [25.8, 35.47]
+  },
+  {
+   "ja": "フランスのアンリ・カガンさんも、いっしょに<ruby>受賞<rt>じゅしょう</rt></ruby>します。",
+   "zh": "法国的亨利·卡冈也将一同获奖。",
+   "en": "Henri Kagan of France will share the prize.",
+   "t": [36.17, 42.72]
+  },
+  {
+   "ja": "わたしたちの<ruby>右手<rt>みぎて</rt></ruby>と<ruby>左手<rt>ひだりて</rt></ruby>は、よく<ruby>似<rt>に</rt></ruby>ていますが、<ruby>同<rt>おな</rt></ruby>じではありません。",
+   "zh": "我们的右手和左手看起来很像，但并不相同。",
+   "en": "Our right and left hands look very similar, but they are not the same.",
+   "t": [43.42, 51.53]
+  },
+  {
+   "ja": "<ruby>体<rt>からだ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さな<ruby>物質<rt>ぶっしつ</rt></ruby>にも、このような「<ruby>右<rt>みぎ</rt></ruby>」と「<ruby>左<rt>ひだり</rt></ruby>」があります。",
+   "zh": "身体里的微小物质也有这样的“右”和“左”。",
+   "en": "Tiny substances in the body also have a \"right\" and a \"left\" like this.",
+   "t": [52.23, 60.39]
+  },
+  {
+   "ja": "でも、<ruby>生<rt>い</rt></ruby>き<ruby>物<rt>もの</rt></ruby>の<ruby>体<rt>からだ</rt></ruby>では、ほとんど<ruby>片方<rt>かたほう</rt></ruby>だけが<ruby>使<rt>つか</rt></ruby>われています。",
+   "zh": "但是在生物体内，几乎只使用其中的一边。",
+   "en": "But in living things, almost only one of the two is used.",
+   "t": [61.09, 68.84]
+  },
+  {
+   "ja": "そあいさんは、<ruby>小<rt>ちい</rt></ruby>さな<ruby>違<rt>ちが</rt></ruby>いがどんどん<ruby>大<rt>おお</rt></ruby>きくなる<ruby>反応<rt>はんのう</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけました。",
+   "zh": "硤合先生发现了一种能让微小差异越变越大的反应。",
+   "en": "Soai discovered a reaction in which a small difference grows larger and larger.",
+   "t": [69.54, 77.32]
+  },
+  {
+   "ja": "この<ruby>研究<rt>けんきゅう</rt></ruby>は、<ruby>命<rt>いのち</rt></ruby>の<ruby>始<rt>はじ</rt></ruby>まりを<ruby>知<rt>し</rt></ruby>るのに<ruby>役立<rt>やくだ</rt></ruby>つと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说这项研究有助于了解生命的起源。",
+   "en": "This research is said to be useful for understanding the origin of life.",
+   "t": [78.02, 85.53]
+  },
+  {
+   "ja": "そあいさんは、スーパーで<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をしているときに、<ruby>知<rt>し</rt></ruby>らせを<ruby>聞<rt>き</rt></ruby>いたそうです。",
+   "zh": "据说硤合先生是在超市购物时听到这个消息的。",
+   "en": "Soai reportedly heard the news while he was shopping at a supermarket.",
+   "t": [86.23, 94.27]
+  },
+  {
+   "ja": "<ruby>授賞式<rt>じゅしょうしき</rt></ruby>は、12<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>にスウェーデンで<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "颁奖典礼将于12月10日在瑞典举行。",
+   "en": "The award ceremony will be held on December 10 in Sweden.",
+   "t": [94.97, 101.62]
+  }
+ ]
+}

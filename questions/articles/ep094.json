@@ -1,0 +1,81 @@
+{
+ "id": "ep094",
+ "lv": "N5-N4",
+ "date": "2026-08-02",
+ "title": "最低賃金が上がる、全国平均で時給1176円に",
+ "zh": "最低工资上调 全国平均时薪达1176日元",
+ "en": "Minimum wage rises to national average of 1,176 yen an hour",
+ "words": [
+  ["最低賃金", "さいていちんぎん", "最低工资", "minimum wage"],
+  ["働く", "はたらく", "工作", "to work"],
+  ["払う", "はらう", "支付", "to pay"],
+  ["給料", "きゅうりょう", "工资；薪水", "salary; pay"],
+  ["審議会", "しんぎかい", "审议会", "council; advisory panel"],
+  ["目安", "めやす", "标准；大致目标", "guideline; rough target"],
+  ["上げる", "あげる", "提高", "to raise"],
+  ["平均", "へいきん", "平均", "average"],
+  ["金額", "きんがく", "金额", "amount of money"],
+  ["値段", "ねだん", "价格", "price"],
+  ["落ち着く", "おちつく", "平稳；稳定", "to calm down; to settle"],
+  ["違う", "ちがう", "不同", "to be different"],
+  ["都道府県", "とどうふけん", "都道府县", "prefectures (of Japan)"],
+  ["決める", "きめる", "决定", "to decide"],
+  ["始まる", "はじまる", "开始", "to begin; to start"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>で、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の「<ruby>最低賃金<rt>さいていちんぎん</rt></ruby>」が<ruby>上<rt>あ</rt></ruby>がります。<ruby>最低賃金<rt>さいていちんぎん</rt></ruby>は、<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>に<ruby>払<rt>はら</rt></ruby>う、<ruby>一番<rt>いちばん</rt></ruby><ruby>低<rt>ひく</rt></ruby>い<ruby>給料<rt>きゅうりょう</rt></ruby>のことです。",
+   "zh": "在日本，劳动者的「最低工资」要上调了。最低工资是指公司支付给劳动者的最低薪水。",
+   "en": "In Japan, the \"minimum wage\" for workers will go up. The minimum wage is the lowest pay that companies give to workers.",
+   "t": [25.1, 40.36]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>、<ruby>国<rt>くに</rt></ruby>の<ruby>審議会<rt>しんぎかい</rt></ruby>は、<ruby>最低賃金<rt>さいていちんぎん</rt></ruby>を55<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>げる<ruby>目安<rt>めやす</rt></ruby>を<ruby>決<rt>き</rt></ruby>めました。",
+   "zh": "7月，国家的审议会决定了将最低工资上调55日元的标准。",
+   "en": "In July, a national council decided on a guideline to raise the minimum wage by 55 yen.",
+   "t": [41.06, 50.49]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>は、1<ruby>時間<rt>じかん</rt></ruby>で1176<ruby>円<rt>えん</rt></ruby>になります。<ruby>今<rt>いま</rt></ruby>の<ruby>平均<rt>へいきん</rt></ruby>は、1121<ruby>円<rt>えん</rt></ruby>です。<ruby>約<rt>やく</rt></ruby>5パーセント<ruby>高<rt>たか</rt></ruby>くなります。",
+   "zh": "全国平均将变为每小时1176日元。现在的平均是1121日元。将提高约5%。",
+   "en": "The national average will be 1,176 yen per hour. The current average is 1,121 yen. It will be about 5 percent higher.",
+   "t": [51.19, 68.18]
+  },
+  {
+   "ja": "<ruby>上<rt>あ</rt></ruby>げる<ruby>金額<rt>きんがく</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>より<ruby>少<rt>すく</rt></ruby>なくなりました。<ruby>物<rt>もの</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>の<ruby>上<rt>あ</rt></ruby>がり<ruby>方<rt>かた</rt></ruby>が、<ruby>少<rt>すこ</rt></ruby>し<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いてきたからです。",
+   "zh": "上调的金额比去年少了。这是因为物价上涨的势头稍微平稳下来了。",
+   "en": "The amount of the increase is smaller than last year. This is because the rise in prices has calmed down a little.",
+   "t": [68.88, 81.03]
+  },
+  {
+   "ja": "<ruby>最低賃金<rt>さいていちんぎん</rt></ruby>は、<ruby>都道府県<rt>とどうふけん</rt></ruby>で<ruby>違<rt>ちが</rt></ruby>います。<ruby>東京<rt>とうきょう</rt></ruby>など、<ruby>大<rt>おお</rt></ruby>きい<ruby>町<rt>まち</rt></ruby>のほうが<ruby>高<rt>たか</rt></ruby>いです。",
+   "zh": "最低工资因都道府县而不同。东京等大城市更高一些。",
+   "en": "The minimum wage differs by prefecture. It is higher in big cities such as Tokyo.",
+   "t": [81.73, 92.24]
+  },
+  {
+   "ja": "これから、それぞれの<ruby>都道府県<rt>とどうふけん</rt></ruby>が、<ruby>新<rt>あたら</rt></ruby>しい<ruby>金額<rt>きんがく</rt></ruby>を<ruby>決<rt>き</rt></ruby>めます。",
+   "zh": "接下来，各个都道府县将决定新的金额。",
+   "en": "From now, each prefecture will decide its new amount.",
+   "t": [92.94, 100.16]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>最低賃金<rt>さいていちんぎん</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby>の10<ruby>月<rt>がつ</rt></ruby>ごろから<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "新的最低工资将从今年10月左右开始实施。",
+   "en": "The new minimum wage will start around October this year.",
+   "t": [100.86, 108.28]
+  },
+  {
+   "ja": "アルバイトやパートで<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>の<ruby>給料<rt>きゅうりょう</rt></ruby>も、<ruby>高<rt>たか</rt></ruby>くなります。8<ruby>時間<rt>じかん</rt></ruby><ruby>働<rt>はたら</rt></ruby>くと、<ruby>今<rt>いま</rt></ruby>より<ruby>約<rt>やく</rt></ruby>440<ruby>円<rt>えん</rt></ruby><ruby>多<rt>おお</rt></ruby>くなります。",
+   "zh": "打工和兼职人员的工资也会变高。工作8小时的话，比现在多约440日元。",
+   "en": "The pay of people working part-time jobs will also go up. If you work 8 hours, you will get about 440 yen more than now.",
+   "t": [108.98, 123.04]
+  },
+  {
+   "ja": "<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>には、うれしいニュースです。しかし、<ruby>給料<rt>きゅうりょう</rt></ruby>を<ruby>払<rt>はら</rt></ruby>う<ruby>小<rt>ちい</rt></ruby>さい<ruby>会社<rt>かいしゃ</rt></ruby>には、<ruby>大変<rt>たいへん</rt></ruby>なニュースです。",
+   "zh": "对劳动者来说是令人高兴的消息。但是，对支付工资的小公司来说，是很艰难的消息。",
+   "en": "It is happy news for workers. However, it is tough news for small companies that pay wages.",
+   "t": [123.74, 136.22]
+  }
+ ]
+}

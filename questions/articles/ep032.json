@@ -1,0 +1,92 @@
+{
+ "id": "ep032",
+ "lv": "N4-N3",
+ "date": "2026-06-24",
+ "title": "台風7号が沖縄に接近、任天堂の株価が下落、小児がん薬が足りなくなる",
+ "zh": "7号台风逼近冲绳、任天堂股价下跌、儿童抗癌药短缺",
+ "en": "Typhoon 7 nears Okinawa, Nintendo dips, child cancer drug shortage",
+ "words": [
+  ["台風", "たいふう", "台风", "typhoon"],
+  ["梅雨", "つゆ", "梅雨（日本的雨季）", "rainy season"],
+  ["発表会", "はっぴょうかい", "新闻发布会；发表会", "press conference; presentation"],
+  ["投資家", "とうしか", "投资者", "investor"],
+  ["小児がん", "しょうにがん", "小儿癌症", "childhood cancer"],
+  ["もうかる", "もうかる", "获利；赚钱", "to make a profit"],
+  ["接近する", "せっきんする", "接近；靠近", "to approach; to draw near"],
+  ["供給", "きょうきゅう", "供应；供给", "supply"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>強<rt>つよ</rt></ruby>い<ruby>台風<rt>たいふう</rt></ruby>7<ruby>号<rt>ごう</rt></ruby>が、<ruby>沖縄<rt>おきなわ</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づいています。",
+   "zh": "一场强劲的台风第7号正在靠近冲绳。",
+   "en": "Strong Typhoon No. 7 is approaching Okinawa.",
+   "t": [22.86, 28.5]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によると、<ruby>台風<rt>たいふう</rt></ruby>7<ruby>号<rt>ごう</rt></ruby>は25<ruby>日<rt>にち</rt></ruby>から27<ruby>日<rt>にち</rt></ruby>にかけて、<ruby>沖縄<rt>おきなわ</rt></ruby>に<ruby>接近<rt>せっきん</rt></ruby>する<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "根据气象厅的说法，台风第7号预计从25日到27日期间接近沖绳。",
+   "en": "According to the Japan Meteorological Agency, Typhoon No. 7 is expected to approach Okinawa from the 25th to the 27th.",
+   "t": [29.2, 40.05]
+  },
+  {
+   "ja": "<ruby>風<rt>かぜ</rt></ruby>が<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>くなり、<ruby>雨<rt>あめ</rt></ruby>もたくさん<ruby>降<rt>ふ</rt></ruby>る<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
+   "zh": "风可能会变得非常强，雨也可能会下得很多。",
+   "en": "The wind could become extremely strong, and a lot of rain could fall.",
+   "t": [40.75, 47.54]
+  },
+  {
+   "ja": "また、<ruby>西日本<rt>にしにほん</rt></ruby>では<ruby>梅雨前線<rt>ばいうぜんせん</rt></ruby>が<ruby>活発<rt>かっぱつ</rt></ruby>になっているため、<ruby>大雨<rt>おおあめ</rt></ruby>になるおそれがあります。",
+   "zh": "另外，西日本的梅雨前线变得活跃，因此有可能下大雨。",
+   "en": "Also, because the rainy season front is active in western Japan, there is a risk of heavy rain.",
+   "t": [48.24, 57.22]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>のニュースです。<ruby>任天堂<rt>にんてんどう</rt></ruby>の<ruby>株価<rt>かぶか</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "下一条新闻。任天堂的股价大幅下跌。",
+   "en": "Next news. Nintendo's share price has fallen sharply.",
+   "t": [57.92, 65.22]
+  },
+  {
+   "ja": "6<ruby>月<rt>がつ</rt></ruby>9<ruby>日<rt>ここのか</rt></ruby>、<ruby>任天堂<rt>にんてんどう</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しいゲームの<ruby>発表会<rt>はっぴょうかい</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>きました。",
+   "zh": "6月9日，任天堂举办了新游戏的发表会。",
+   "en": "On June 9, Nintendo held a presentation of new games.",
+   "t": [65.92, 73.81]
+  },
+  {
+   "ja": "しかし、<ruby>投資家<rt>とうしか</rt></ruby>たちは<ruby>発表会<rt>はっぴょうかい</rt></ruby>の<ruby>内容<rt>ないよう</rt></ruby>に<ruby>期待<rt>きたい</rt></ruby>していたほど<ruby>満足<rt>まんぞく</rt></ruby>しませんでした。",
+   "zh": "但是，投资者们对发布会的内容并没有像期待的那样满意。",
+   "en": "However, investors were not as satisfied with the content of the presentation as they had hoped.",
+   "t": [74.51, 83.32]
+  },
+  {
+   "ja": "そのため、<ruby>株価<rt>かぶか</rt></ruby>が7182<ruby>円<rt>えん</rt></ruby>まで<ruby>下<rt>さ</rt></ruby>がり、8<ruby>月<rt>がつ</rt></ruby>の<ruby>最高値<rt>さいたかね</rt></ruby>から53パーセント<ruby>減少<rt>げんしょう</rt></ruby>しました。",
+   "zh": "因此，股价跌至7182日元，从8月的最高值下跌了53%。",
+   "en": "As a result, the share price fell to 7,182 yen, down 53 percent from its August high.",
+   "t": [84.02, 95.37]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>のニュースです。<ruby>小児<rt>しょうに</rt></ruby>がんの<ruby>薬<rt>くすり</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくなる<ruby>可能性<rt>かのうせい</rt></ruby>があります。",
+   "zh": "最后一条新闻。治疗儿童癌症的药物可能会出现短缺。",
+   "en": "Last news. There may be a shortage of medicines for childhood cancer.",
+   "t": [96.07, 104.21]
+  },
+  {
+   "ja": "<ruby>小児<rt>しょうに</rt></ruby>がんの<ruby>治療<rt>ちりょう</rt></ruby>に<ruby>使<rt>つか</rt></ruby>う11<ruby>種類<rt>しゅるい</rt></ruby>の<ruby>薬<rt>くすり</rt></ruby>が、1つの<ruby>会社<rt>かいしゃ</rt></ruby>だけで<ruby>作<rt>つく</rt></ruby>られています。",
+   "zh": "治疗小儿癌症用的11种药物仅由一家公司生产。",
+   "en": "Eleven kinds of medicine used to treat childhood cancer are made by only one company.",
+   "t": [104.91, 113.52]
+  },
+  {
+   "ja": "しかし、<ruby>国<rt>くに</rt></ruby>が<ruby>薬<rt>くすり</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>を<ruby>下<rt>さ</rt></ruby>げたため、その<ruby>会社<rt>かいしゃ</rt></ruby>は<ruby>薬<rt>くすり</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ってもお<ruby>金<rt>かね</rt></ruby>がもうかりません。",
+   "zh": "但是，由于国家降低了药品价格，那家公司即使生产药物也赚不到钱。",
+   "en": "However, because the government lowered the prices of the medicines, the company does not make money even when it makes them.",
+   "t": [114.22, 123.85]
+  },
+  {
+   "ja": "<ruby>医療<rt>いりょう</rt></ruby>の<ruby>現場<rt>げんば</rt></ruby>では、<ruby>薬<rt>くすり</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくなることを<ruby>心配<rt>しんぱい</rt></ruby>しています。",
+   "zh": "医疗第一线担心药物短缺。",
+   "en": "In the medical field, people are worried that the medicines will run short.",
+   "t": [124.55, 131.1]
+  }
+ ]
+}

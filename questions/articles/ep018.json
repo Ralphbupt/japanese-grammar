@@ -1,0 +1,82 @@
+{
+ "id": "ep018",
+ "lv": "N4-N3",
+ "date": "2026-06-09",
+ "title": "任天堂が「ニンテンドーダイレクト」を放送",
+ "zh": "任天堂播出“任天堂直面会”",
+ "en": "Nintendo airs a Nintendo Direct",
+ "words": [
+  ["番組", "ばんぐみ", "节目", "program; show"],
+  ["情報", "じょうほう", "信息、情报", "information"],
+  ["放送", "ほうそう", "播放、广播", "broadcast; to broadcast"],
+  ["だいたい", "だいたい", "大致、大概", "roughly; about"],
+  ["後半", "こうはん", "后半（部分）", "latter half; second half"],
+  ["人気", "にんき", "人气、受欢迎", "popularity; popular"],
+  ["楽しみ", "たのしみ", "期待、乐趣", "something to look forward to"],
+  ["発表", "はっぴょう", "发表、公布", "announcement; to announce"],
+  ["紹介", "しょうかい", "介绍", "introduction; to introduce"],
+  ["世界中", "せかいじゅう", "全世界", "all over the world"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>任天堂<rt>にんてんどう</rt></ruby>が、「ニンテンドーダイレクト」という<ruby>番組<rt>ばんぐみ</rt></ruby>を<ruby>放送<rt>ほうそう</rt></ruby>します。",
+   "zh": "任天堂将播放一档叫「Nintendo Direct」的节目。",
+   "en": "Nintendo will broadcast a program called \"Nintendo Direct.\"",
+   "t": [21.16, 28.17]
+  },
+  {
+   "ja": "これは、<ruby>新<rt>あたら</rt></ruby>しいゲームの<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>伝<rt>つた</rt></ruby>える<ruby>番組<rt>ばんぐみ</rt></ruby>です。",
+   "zh": "这是一档传递新游戏信息的节目。",
+   "en": "This is a program that shares information about new games.",
+   "t": [28.87, 34.8]
+  },
+  {
+   "ja": "<ruby>放送<rt>ほうそう</rt></ruby>は、6<ruby>月<rt>がつ</rt></ruby><ruby>9日<rt>ここのか</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>11<ruby>時<rt>じ</rt></ruby>からです。",
+   "zh": "播放从6月9日晚上11点开始。",
+   "en": "The broadcast starts at 11 p.m. on June 9.",
+   "t": [35.5, 41.42]
+  },
+  {
+   "ja": "<ruby>番組<rt>ばんぐみ</rt></ruby>の<ruby>時間<rt>じかん</rt></ruby>は、だいたい50<ruby>分<rt>ふん</rt></ruby>くらいです。",
+   "zh": "节目时长大约50分钟左右。",
+   "en": "The program is about 50 minutes long.",
+   "t": [42.12, 47.48]
+  },
+  {
+   "ja": "インターネットで、だれでも<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "在网上，谁都可以观看。",
+   "en": "Anyone can watch it on the internet.",
+   "t": [48.18, 53.24]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>は、2026<ruby>年<rt>ねん</rt></ruby>の<ruby>後半<rt>こうはん</rt></ruby>に<ruby>出<rt>で</rt></ruby>るゲームを<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>紹介<rt>しょうかい</rt></ruby>します。",
+   "zh": "这次主要介绍2026年下半年发售的游戏。",
+   "en": "This time, it will mainly introduce games coming out in the second half of 2026.",
+   "t": [53.94, 61.93]
+  },
+  {
+   "ja": "ニンテンドースイッチ2と、スイッチのソフトの<ruby>情報<rt>じょうほう</rt></ruby>があります。",
+   "zh": "有关于任天堂Switch 2和Switch游戏软件的信息。",
+   "en": "There will be information on Nintendo Switch 2 and Switch software.",
+   "t": [62.63, 69.02]
+  },
+  {
+   "ja": "<ruby>任天堂<rt>にんてんどう</rt></ruby>のゲームは、<ruby>世界中<rt>せかいじゅう</rt></ruby>でとても<ruby>人気<rt>にんき</rt></ruby>があります。",
+   "zh": "任天堂的游戏在全世界都非常受欢迎。",
+   "en": "Nintendo's games are very popular all over the world.",
+   "t": [69.72, 75.81]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいゲームを<ruby>楽<rt>たの</rt></ruby>しみにしている<ruby>人<rt>ひと</rt></ruby>が、たくさんいます。",
+   "zh": "有很多人期待着新游戏。",
+   "en": "There are many people looking forward to new games.",
+   "t": [76.51, 82.58]
+  },
+  {
+   "ja": "どんなゲームが<ruby>発表<rt>はっぴょう</rt></ruby>されるか、みんな<ruby>楽<rt>たの</rt></ruby>しみにしています。",
+   "zh": "大家都很期待会公布什么样的游戏。",
+   "en": "Everyone is looking forward to seeing what games will be announced.",
+   "t": [83.28, 89.43]
+  }
+ ]
+}

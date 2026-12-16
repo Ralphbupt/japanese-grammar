@@ -1,0 +1,87 @@
+{
+ "id": "ep255",
+ "lv": "N5-N4",
+ "date": "2026-10-31",
+ "title": "紅葉の見ごろ予想、高尾山は11月13日ごろ",
+ "zh": "红叶最佳观赏期预测 高尾山约在11月13日",
+ "en": "Autumn leaves forecast: Mount Takao to peak around November 13",
+ "words": [
+  ["紅葉", "こうよう", "红叶", "autumn leaves"],
+  ["葉", "は", "叶子", "leaf"],
+  ["黄色", "きいろ", "黄色", "yellow"],
+  ["予想", "よそう", "预测", "forecast, prediction"],
+  ["発表する", "はっぴょうする", "发表，公布", "to announce"],
+  ["ごろ", "ごろ", "……左右（时间）", "around (a time)"],
+  ["きれい", "きれい", "漂亮，美丽", "beautiful, pretty"],
+  ["少し", "すこし", "一点儿", "a little"],
+  ["遅い", "おそい", "晚，迟", "late"],
+  ["日の光", "ひのひかり", "阳光", "sunlight"],
+  ["少ない", "すくない", "少", "few, not much"],
+  ["晴れる", "はれる", "放晴", "to be sunny"],
+  ["多い", "おおい", "多", "many, a lot"],
+  ["いちばん", "いちばん", "最", "the most, number one"],
+  ["全国", "ぜんこく", "全国", "the whole country"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>秋<rt>あき</rt></ruby>に、<ruby>木<rt>こ</rt></ruby>の<ruby>葉<rt>は</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>や<ruby>黄色<rt>きいろ</rt></ruby>になることを、「<ruby>紅葉<rt>こうよう</rt></ruby>」といいます。",
+   "zh": "秋天树叶变成红色或黄色，叫做“红叶”。",
+   "en": "In autumn, when tree leaves turn red and yellow, it is called \"koyo.\"",
+   "t": [18.47, 25.67]
+  },
+  {
+   "ja": "<ruby>天気<rt>てんき</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>のウェザーニューズが、<ruby>今年<rt>ことし</rt></ruby>の<ruby>紅葉<rt>こうよう</rt></ruby>の<ruby>予想<rt>よそう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "天气公司Weathernews发布了今年的红叶预测。",
+   "en": "The weather company Weathernews announced its forecast for this year's autumn leaves.",
+   "t": [26.37, 34.24]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>高尾山<rt>たかおさん</rt></ruby>では、11<ruby>月<rt>がつ</rt></ruby>13<ruby>日<rt>にち</rt></ruby>ごろ、<ruby>紅葉<rt>こうよう</rt></ruby>がいちばんきれいになりそうです。",
+   "zh": "东京的高尾山，11月13日左右红叶好像会最漂亮。",
+   "en": "At Mount Takao in Tokyo, the autumn leaves look likely to be at their most beautiful around November 13.",
+   "t": [34.94, 44.71]
+  },
+  {
+   "ja": "<ruby>広島<rt>ひろしま</rt></ruby>の<ruby>宮島<rt>みやじま</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby>21<ruby>日<rt>にち</rt></ruby>ごろです。",
+   "zh": "广岛的宫岛是11月21日左右。",
+   "en": "At Miyajima in Hiroshima, it will be around November 21.",
+   "t": [45.41, 52.11]
+  },
+  {
+   "ja": "<ruby>京都<rt>きょうと</rt></ruby>の<ruby>嵐山<rt>あらしやま</rt></ruby>は、11<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>ごろです。",
+   "zh": "京都的岚山是11月23日左右。",
+   "en": "At Arashiyama in Kyoto, it will be around November 23.",
+   "t": [52.81, 59.36]
+  },
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>ごろからの<ruby>所<rt>ところ</rt></ruby>は、いつもの<ruby>年<rt>とし</rt></ruby>より<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おそ</rt></ruby>くなりそうです。",
+   "zh": "从11月中旬开始的地方，好像会比往年稍晚一点。",
+   "en": "Places where the peak is from mid-November look likely to be a little later than usual.",
+   "t": [60.06, 68.46]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>は、<ruby>日<rt>ひ</rt></ruby>の<ruby>光<rt>ひかり</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なかったです。",
+   "zh": "9月阳光很少。",
+   "en": "In September, there was little sunlight.",
+   "t": [69.16, 74.25]
+  },
+  {
+   "ja": "でも、10<ruby>月<rt>がつ</rt></ruby>は<ruby>晴<rt>は</rt></ruby>れた<ruby>日<rt>ひ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くて、<ruby>葉<rt>は</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>がよくなりました。",
+   "zh": "但是10月晴天多，叶子的颜色变好了。",
+   "en": "But in October, there were many sunny days, and the color of the leaves improved.",
+   "t": [74.95, 82.6]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>栃木<rt>とちぎ</rt></ruby>の<ruby>日光<rt>にっこう</rt></ruby>や<ruby>長野<rt>ながの</rt></ruby>の<ruby>上高地<rt>かみこうち</rt></ruby>では、<ruby>紅葉<rt>こうよう</rt></ruby>がいちばんきれいです。",
+   "zh": "现在，栃木的日光和长野的上高地，红叶最漂亮。",
+   "en": "Right now, the autumn leaves are at their most beautiful in Nikko in Tochigi and Kamikochi in Nagano.",
+   "t": [83.3, 91.9]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>全国<rt>ぜんこく</rt></ruby>できれいな<ruby>紅葉<rt>こうよう</rt></ruby>が<ruby>見<rt>み</rt></ruby>られそうです。",
+   "zh": "今年在全国好像都能看到美丽的红叶。",
+   "en": "This year, beautiful autumn leaves are likely to be seen all over the country.",
+   "t": [92.6, 98.76]
+  }
+ ]
+}

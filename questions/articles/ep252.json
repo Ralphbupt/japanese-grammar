@@ -1,0 +1,107 @@
+{
+ "id": "ep252",
+ "lv": "N4-N3",
+ "date": "2026-10-29",
+ "title": "卵の値段、1パック312円で過去最高に",
+ "zh": "鸡蛋价格每盒312日元创历史新高",
+ "en": "Egg prices hit record 312 yen a pack",
+ "words": [
+  ["値段", "ねだん", "价格", "price"],
+  ["発表する", "はっぴょうする", "发表，公布", "to announce"],
+  ["全国", "ぜんこく", "全国", "the whole country, nationwide"],
+  ["農林水産省", "のうりんすいさんしょう", "农林水产省", "Ministry of Agriculture, Forestry and Fisheries"],
+  ["平均", "へいきん", "平均", "average"],
+  ["先月", "せんげつ", "上个月", "last month"],
+  ["調べる", "しらべる", "调查", "to check, to investigate"],
+  ["原因", "げんいん", "原因", "cause"],
+  ["数", "かず", "数量", "number"],
+  ["広がる", "ひろがる", "蔓延，扩散", "to spread"],
+  ["産む", "うむ", "产（卵），生", "to lay (eggs), to give birth"],
+  ["少なくなる", "すくなくなる", "变少", "to decrease"],
+  ["年末", "ねんまつ", "年底", "end of the year"],
+  ["輸入", "ゆにゅう", "进口", "import"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["円安", "えんやす", "日元贬值", "weak yen"],
+  ["過去最高", "かこさいこう", "历史最高", "record high"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>卵<rt>たまご</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、また<ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "鸡蛋价格又上涨了。",
+   "en": "The price of eggs has risen again.",
+   "t": [16.17, 21.14]
+  },
+  {
+   "ja": "<ruby>農林水産省<rt>のうりんすいさんしょう</rt></ruby>が、10<ruby>月<rt>がつ</rt></ruby>の<ruby>食品<rt>しょくひん</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べて、<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "农林水产省调查并公布了10月份的食品价格。",
+   "en": "The Ministry of Agriculture, Forestry and Fisheries surveyed food prices for October and announced the results.",
+   "t": [21.84, 30.38]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>のスーパー、470の<ruby>店<rt>みせ</rt></ruby>で<ruby>調<rt>しら</rt></ruby>べました。",
+   "zh": "在全国470家超市进行了调查。",
+   "en": "The survey covered 470 supermarkets across the country.",
+   "t": [31.08, 37.49]
+  },
+  {
+   "ja": "<ruby>卵<rt>たまご</rt></ruby>10<ruby>個<rt>こ</rt></ruby><ruby>入<rt>い</rt></ruby>りの1パックは、<ruby>平均<rt>へいきん</rt></ruby>312<ruby>円<rt>えん</rt></ruby>でした。",
+   "zh": "一盒10个装的鸡蛋平均价格为312日元。",
+   "en": "A pack of 10 eggs cost 312 yen on average.",
+   "t": [38.19, 45.36]
+  },
+  {
+   "ja": "<ruby>先月<rt>せんげつ</rt></ruby>より3<ruby>円<rt>えん</rt></ruby><ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "比上个月贵了3日元。",
+   "en": "That is up 3 yen from last month.",
+   "t": [46.06, 50.14]
+  },
+  {
+   "ja": "2003<ruby>年<rt>ねん</rt></ruby>に<ruby>調<rt>しら</rt></ruby>べ<ruby>始<rt>はじ</rt></ruby>めてから、いちばん<ruby>高<rt>たか</rt></ruby>い<ruby>値段<rt>ねだん</rt></ruby>です。",
+   "zh": "这是自2003年开始调查以来的最高价格。",
+   "en": "It is the highest price since the survey began in 2003.",
+   "t": [50.84, 57.61]
+  },
+  {
+   "ja": "<ruby>原因<rt>げんいん</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>冬<rt>ふゆ</rt></ruby>に<ruby>広<rt>ひろ</rt></ruby>がった<ruby>鳥<rt>とり</rt></ruby>インフルエンザです。",
+   "zh": "原因是去年冬天蔓延的禽流感。",
+   "en": "The cause is the bird flu that spread last winter.",
+   "t": [58.31, 65.13]
+  },
+  {
+   "ja": "たくさんのにわとりが<ruby>死<rt>し</rt></ruby>んで、<ruby>卵<rt>たまご</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>少<rt>すく</rt></ruby>なくなりました。",
+   "zh": "很多鸡死了，鸡蛋数量减少了。",
+   "en": "Many chickens died, and the number of eggs decreased.",
+   "t": [65.83, 72.64]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいにわとりが<ruby>卵<rt>たまご</rt></ruby>を<ruby>産<rt>う</rt></ruby>むまで、5か<ruby>月<rt>げつ</rt></ruby>から6か<ruby>月<rt>げつ</rt></ruby>かかります。",
+   "zh": "新的母鸡到产蛋需要5到6个月。",
+   "en": "It takes five to six months for new chickens to lay eggs.",
+   "t": [73.34, 81.05]
+  },
+  {
+   "ja": "また、<ruby>年末<rt>ねんまつ</rt></ruby>は、おでんやケーキで<ruby>卵<rt>たまご</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えます。",
+   "zh": "另外，年底用鸡蛋做关东煮和蛋糕的人会增加。",
+   "en": "Also, at the end of the year, more people use eggs for oden and cakes.",
+   "t": [81.75, 89.21]
+  },
+  {
+   "ja": "<ruby>輸入<rt>ゆにゅう</rt></ruby>した<ruby>牛肉<rt>ぎゅうにく</rt></ruby>も、100グラム451<ruby>円<rt>えん</rt></ruby>で、いちばん<ruby>高<rt>たか</rt></ruby>い<ruby>値段<rt>ねだん</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じになりました。",
+   "zh": "进口牛肉也达到每100克451日元，与最高价持平。",
+   "en": "Imported beef was also 451 yen per 100 grams, matching its highest price.",
+   "t": [89.91, 100.21]
+  },
+  {
+   "ja": "<ruby>円安<rt>えんやす</rt></ruby>や、アメリカで<ruby>雨<rt>あめ</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ないことが<ruby>原因<rt>げんいん</rt></ruby>です。",
+   "zh": "原因是日元贬值以及美国降雨少。",
+   "en": "The causes are the weak yen and the lack of rain in the United States.",
+   "t": [100.91, 107.29]
+  },
+  {
+   "ja": "とりのもも<ruby>肉<rt>にく</rt></ruby>も、100グラム156<ruby>円<rt>えん</rt></ruby>で、<ruby>過去<rt>かこ</rt></ruby><ruby>最高<rt>さいこう</rt></ruby>になりました。",
+   "zh": "鸡腿肉也达到每100克156日元，创历史最高。",
+   "en": "Chicken thigh meat also hit a record high of 156 yen per 100 grams.",
+   "t": [107.99, 116.49]
+  }
+ ]
+}

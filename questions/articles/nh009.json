@@ -1,0 +1,191 @@
+{
+ "id": "nh009",
+ "lv": "N3-N2",
+ "date": "2026-11-14",
+ "title": "会社の忘年会や社員旅行、コロナ前より大きく減る　年賀状は1割台に",
+ "zh": "公司忘年会和员工旅行比疫情前大减，贺年卡降至一成多",
+ "en": "Fewer firms hold year-end parties and staff trips than before COVID",
+ "words": [
+  ["忘年会", "ぼうねんかい", "忘年会，年终聚会", "year-end party"],
+  ["送別会", "そうべつかい", "欢送会", "farewell party"],
+  ["年賀状", "ねんがじょう", "贺年卡", "New Year's card"],
+  ["内定式", "ないていしき", "录用内定仪式", "ceremony for students with job offers"],
+  ["部署", "ぶしょ", "部门", "department, section (of a company)"],
+  ["いやがる", "いやがる", "不愿意，讨厌", "to be reluctant, to dislike"],
+  ["働き方改革", "はたらきかたかいかく", "工作方式改革", "work-style reform"],
+  ["好評", "こうひょう", "好评，受欢迎", "well received, popular"]
+ ],
+ "talk": 14,
+ "quiz": [
+  [
+   "「忘年会・新年会」を行っている会社は、コロナ禍の前と今で、どう変わりましたか。",
+   "76.5%から63.1%に減りました。"
+  ],
+  [
+   "会社として出す年賀状は、今、どのくらいですか。",
+   "1割台です。コロナ禍の前は4割を超えていました。"
+  ],
+  [
+   "飲み会に参加できない社員が増えた会社は、何をするようになりましたか。",
+   "ランチ会を何回か開くようになりました。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>く<ruby>忘年会<rt>ぼうねんかい</rt></ruby>や<ruby>社員旅行<rt>しゃいんりょこう</rt></ruby>などのイベントが、コロナ<ruby>禍<rt>か</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べて、<ruby>大<rt>おお</rt></ruby>きく<ruby>減<rt>へ</rt></ruby>っていることが、<ruby>民間<rt>みんかん</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby>で<ruby>分<rt>わ</rt></ruby>かりました。",
+   "zh": "民间调查公司的调查显示，公司举办的忘年会、员工旅行等活动与新冠疫情前相比大幅减少。",
+   "en": "A private research firm's survey has found that company events such as year-end parties and staff trips have fallen sharply compared with before the COVID-19 pandemic.",
+   "t": [16.18, 25.88]
+  },
+  {
+   "ja": "<ruby>帝国<rt>ていこく</rt></ruby>データバンクは、<ruby>今月<rt>こんげつ</rt></ruby><ruby>6日<rt>むいか</rt></ruby>から<ruby>10日<rt>とおか</rt></ruby>にかけて、<ruby>全国<rt>ぜんこく</rt></ruby>の1074<ruby>社<rt>しゃ</rt></ruby>に、<ruby>社内<rt>しゃない</rt></ruby>のイベントについて<ruby>聞<rt>き</rt></ruby>きました。",
+   "zh": "帝国数据银行于本月6日至10日，就公司内部活动询问了全国1074家企业。",
+   "en": "Teikoku Databank asked 1,074 companies across Japan about their in-house events from the 6th to the 10th of this month.",
+   "t": [27.08, 35.08]
+  },
+  {
+   "ja": "<ruby>何<rt>なに</rt></ruby>か<ruby>社内<rt>しゃない</rt></ruby>のイベントを<ruby>行<rt>い</rt></ruby>っている<ruby>会社<rt>かいしゃ</rt></ruby>は、コロナ<ruby>禍<rt>か</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>は92.6%でしたが、<ruby>今<rt>いま</rt></ruby>は86.4%に<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "举办某种公司内部活动的企业，疫情前占92.6%，现在降到了86.4%。",
+   "en": "The share of companies holding some kind of in-house event was 92.6% before the pandemic, but it has now fallen to 86.4%.",
+   "t": [36.28, 45.68]
+  },
+  {
+   "ja": "いちばん<ruby>多<rt>おお</rt></ruby>い「<ruby>忘年会<rt>ぼうねんかい</rt></ruby>・<ruby>新年会<rt>しんねんかい</rt></ruby>」は、76.5%から63.1%に<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "最常见的“忘年会・新年会”从76.5%减少到63.1%。",
+   "en": "Year-end and New Year parties, the most common event, fell from 76.5% to 63.1%.",
+   "t": [47.38, 53.78]
+  },
+  {
+   "ja": "「<ruby>歓迎会<rt>かんげいかい</rt></ruby>・<ruby>送別会<rt>そうべつかい</rt></ruby>」も、52.1%から42.9%に<ruby>減<rt>へ</rt></ruby>っています。",
+   "zh": "“欢迎会・欢送会”也从52.1%减少到42.9%。",
+   "en": "Welcome and farewell parties have also fallen, from 52.1% to 42.9%.",
+   "t": [54.98, 61.18]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>として<ruby>出<rt>だ</rt></ruby>す<ruby>年賀状<rt>ねんがじょう</rt></ruby>は、コロナ<ruby>禍<rt>か</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>は4<ruby>割<rt>わり</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えていましたが、<ruby>今<rt>いま</rt></ruby>は1<ruby>割<rt>わり</rt></ruby><ruby>台<rt>だい</rt></ruby>です。",
+   "zh": "以公司名义寄出的贺年卡，疫情前超过四成，现在只有一成多。",
+   "en": "New Year's cards sent by companies were over 40% before the pandemic, but are now in the 10% range.",
+   "t": [62.68, 68.68]
+  },
+  {
+   "ja": "<ruby>社員旅行<rt>しゃいんりょこう</rt></ruby>も、<ruby>大<rt>おお</rt></ruby>きく<ruby>減<rt>へ</rt></ruby>りました。",
+   "zh": "员工旅行也大幅减少。",
+   "en": "Staff trips have also dropped sharply.",
+   "t": [69.78, 71.68]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>内定式<rt>ないていしき</rt></ruby>や、<ruby>健康<rt>けんこう</rt></ruby>のためのイベントは、コロナ<ruby>禍<rt>か</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>より<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "另一方面，录用内定仪式和促进健康的活动比疫情前有所增加。",
+   "en": "On the other hand, ceremonies for future new hires and health events have increased compared with before the pandemic.",
+   "t": [72.98, 78.28]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>からは、「<ruby>忘年会<rt>ぼうねんかい</rt></ruby>やゴルフの<ruby>大会<rt>たいかい</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>したくない<ruby>社員<rt>しゃいん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えた」という<ruby>声<rt>こえ</rt></ruby>がありました。",
+   "zh": "有公司表示：“不想参加忘年会和高尔夫比赛的员工变多了。”",
+   "en": "One company said, \"More employees don't want to take part in year-end parties or golf competitions.\"",
+   "t": [79.38, 85.18]
+  },
+  {
+   "ja": "「<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>できない<ruby>社員<rt>しゃいん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたので、ランチ<ruby>会<rt>かい</rt></ruby>を<ruby>何回<rt>なんかい</rt></ruby>か<ruby>開<rt>ひら</rt></ruby>くようになった」という<ruby>会社<rt>かいしゃ</rt></ruby>もあります。",
+   "zh": "也有公司说：“因为不能参加酒会的员工变多了，所以改为举办几次午餐会。”",
+   "en": "Another company said, \"More employees can't attend drinking parties, so we now hold lunch gatherings several times.\"",
+   "t": [86.78, 92.98]
+  },
+  {
+   "ja": "また、「<ruby>会社全体<rt>かいしゃぜんたい</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>くのはやめて、<ruby>部署<rt>ぶしょ</rt></ruby>ごとに<ruby>開<rt>ひら</rt></ruby>くことにした」という<ruby>会社<rt>かいしゃ</rt></ruby>もありました。",
+   "zh": "还有公司表示：“不再举办全公司的活动，改为按部门举办。”",
+   "en": "Another said, \"We stopped holding it for the whole company and decided to hold it by department.\"",
+   "t": [93.98, 99.58]
+  },
+  {
+   "ja": "<ruby>別<rt>べつ</rt></ruby>の<ruby>調査<rt>ちょうさ</rt></ruby><ruby>会社<rt>がいしゃ</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby><ruby>商工<rt>しょうこう</rt></ruby>リサーチの<ruby>調査<rt>ちょうさ</rt></ruby>では、この<ruby>年末<rt>ねんまつ</rt></ruby>から<ruby>年始<rt>ねんし</rt></ruby>に<ruby>忘年会<rt>ぼうねんかい</rt></ruby>や<ruby>新年会<rt>しんねんかい</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>く<ruby>会社<rt>かいしゃ</rt></ruby>は、56.5%でした。",
+   "zh": "另一家调查公司东京商工调查的调查显示，今年年末到明年年初举办忘年会或新年会的企业占56.5%。",
+   "en": "In a survey by another firm, Tokyo Shoko Research, 56.5% of companies said they would hold a year-end or New Year party this coming holiday season.",
+   "t": [101.08, 110.38]
+  },
+  {
+   "ja": "コロナ<ruby>禍<rt>か</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>は<ruby>開<rt>ひら</rt></ruby>いていたのに、<ruby>今回<rt>こんかい</rt></ruby>は<ruby>開<rt>ひら</rt></ruby>かない<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>理由<rt>りゆう</rt></ruby>を<ruby>聞<rt>き</rt></ruby>くと、「<ruby>開<rt>ひら</rt></ruby>くニーズが<ruby>高<rt>たか</rt></ruby>くない」が63.7%で、<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "询问疫情前举办、但这次不办的企业原因，“举办的需求不高”最多，占63.7%。",
+   "en": "Asked why, companies that held parties before the pandemic but won't this time most often said there was little demand, at 63.7%.",
+   "t": [111.58, 121.28]
+  },
+  {
+   "ja": "「<ruby>参加<rt>さんか</rt></ruby>をいやがる<ruby>社員<rt>しゃいん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えた」という<ruby>答<rt>こた</rt></ruby>えも、39.6%ありました。",
+   "zh": "回答“不愿参加的员工增加了”的也占39.6%。",
+   "en": "39.6% said more employees were reluctant to take part.",
+   "t": [122.58, 127.58]
+  },
+  {
+   "ja": "<ruby>忘年会<rt>ぼうねんかい</rt></ruby>は、<ruby>一年<rt>いちねん</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりに、<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>たちが<ruby>集<rt>あつ</rt></ruby>まって、<ruby>食<rt>た</rt></ruby>べたり<ruby>飲<rt>の</rt></ruby>んだりする<ruby>会<rt>かい</rt></ruby>ですね。",
+   "zh": "忘年会就是在一年结束时，公司同事聚在一起吃吃喝喝的聚会。",
+   "en": "A year-end party is a gathering at the end of the year where people from a company get together to eat and drink.",
+   "t": [129.76, 135.56]
+  },
+  {
+   "ja": "コロナの<ruby>時<rt>とき</rt></ruby>、<ruby>多<rt>おお</rt></ruby>くの<ruby>会社<rt>かいしゃ</rt></ruby>が、こうしたイベントをやめたり、<ruby>小<rt>ちい</rt></ruby>さくしたりしました。そして<ruby>今<rt>いま</rt></ruby>も、<ruby>元<rt>もと</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>っていない<ruby>会社<rt>かいしゃ</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いんです。",
+   "zh": "疫情期间，很多公司取消或缩小了这类活动。而现在，仍有很多公司没有恢复。",
+   "en": "During the pandemic, many companies stopped or scaled back these events. And many still haven't gone back to how things were.",
+   "t": [136.56, 145.06]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つは、<ruby>働<rt>はたら</rt></ruby>き<ruby>方<rt>かた</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>です。「<ruby>働<rt>はたら</rt></ruby>き<ruby>方<rt>かた</rt></ruby><ruby>改革<rt>かいかく</rt></ruby>で、<ruby>時間<rt>じかん</rt></ruby>が<ruby>取<rt>と</rt></ruby>れなくなった」という<ruby>会社<rt>かいしゃ</rt></ruby>もありました。",
+   "zh": "原因之一是工作方式的变化。也有公司说：“因为工作方式改革，抽不出时间了。”",
+   "en": "One reason is the change in how people work. One company said work-style reform left them no time for it.",
+   "t": [146.26, 153.46]
+  },
+  {
+   "ja": "<ruby>社員<rt>しゃいん</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちも<ruby>変<rt>か</rt></ruby>わっています。<ruby>家族<rt>かぞく</rt></ruby>との<ruby>時間<rt>じかん</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にする<ruby>社員<rt>しゃいん</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えた、という<ruby>声<rt>こえ</rt></ruby>もありました。",
+   "zh": "员工的想法也在变化。也有公司说，重视与家人相处时间的员工变多了。",
+   "en": "Employees' feelings are changing too. Some companies said more employees value time with their families.",
+   "t": [155.36, 161.16]
+  },
+  {
+   "ja": "ある<ruby>建設会社<rt>けんせつがいしゃ</rt></ruby>は、コロナの<ruby>時<rt>とき</rt></ruby>に<ruby>忘年会<rt>ぼうねんかい</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>かず、そのかわりにボーナスにしたところ、<ruby>社員<rt>しゃいん</rt></ruby>に<ruby>好評<rt>こうひょう</rt></ruby>だったそうです。",
+   "zh": "有一家建筑公司在疫情期间没办忘年会，而是改成了奖金，结果很受员工欢迎。",
+   "en": "One construction company said that when it skipped the year-end party during the pandemic and gave a bonus instead, employees liked it.",
+   "t": [162.46, 169.66]
+  },
+  {
+   "ja": "でも、<ruby>社員<rt>しゃいん</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まる<ruby>場<rt>ば</rt></ruby>が、<ruby>全部<rt>ぜんぶ</rt></ruby>なくなったわけではありません。",
+   "zh": "不过，员工聚在一起的场合并没有全部消失。",
+   "en": "But that does not mean every chance for employees to get together has disappeared.",
+   "t": [170.96, 174.26]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>の<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>のかわりに、<ruby>昼<rt>ひる</rt></ruby>のランチ<ruby>会<rt>かい</rt></ruby>にしたり、<ruby>部署<rt>ぶしょ</rt></ruby>ごとの<ruby>小<rt>ちい</rt></ruby>さな<ruby>会<rt>かい</rt></ruby>にしたりする<ruby>会社<rt>かいしゃ</rt></ruby>もあります。",
+   "zh": "也有公司把晚上的酒会改成中午的午餐会，或者改成按部门的小聚会。",
+   "en": "Some companies hold lunch gatherings instead of evening drinking parties, or smaller parties for each department.",
+   "t": [175.36, 181.36]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>の<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>には、<ruby>子<rt>こ</rt></ruby>どもの<ruby>世話<rt>せわ</rt></ruby>などで、<ruby>出<rt>で</rt></ruby>られない<ruby>人<rt>ひと</rt></ruby>もいますよね。<ruby>昼<rt>ひる</rt></ruby>なら、もっと<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>できます。",
+   "zh": "晚上的酒会，有些人因为要照顾孩子等原因没法参加。如果是中午，就能有更多人参加。",
+   "en": "Some people can't come to evening drinking parties, for example because they look after children. At lunchtime, more people can join.",
+   "t": [182.56, 189.46]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby><ruby>商工<rt>しょうこう</rt></ruby>リサーチの<ruby>調査<rt>ちょうさ</rt></ruby>では、<ruby>忘年会<rt>ぼうねんかい</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けている<ruby>会社<rt>かいしゃ</rt></ruby>の8<ruby>割<rt>わり</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>が、その<ruby>理由<rt>りゆう</rt></ruby>を「<ruby>社員<rt>しゃいん</rt></ruby>どうしの<ruby>仲<rt>なか</rt></ruby>をよくするため」と<ruby>答<rt>こた</rt></ruby>えています。",
+   "zh": "东京商工调查的调查显示，继续举办忘年会的企业中，八成以上的理由是“为了增进员工之间的感情”。",
+   "en": "In Tokyo Shoko Research's survey, more than 80% of companies that still hold year-end parties said the reason was to bring employees closer together.",
+   "t": [190.96, 200.56]
+  },
+  {
+   "ja": "みんなで<ruby>集<rt>あつ</rt></ruby>まる<ruby>時間<rt>じかん</rt></ruby>は<ruby>大切<rt>たいせつ</rt></ruby>。でも、<ruby>無理<rt>むり</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>させたくはない。<ruby>会社<rt>かいしゃ</rt></ruby>は、その<ruby>間<rt>あいだ</rt></ruby>で、<ruby>新<rt>あたら</rt></ruby>しい<ruby>形<rt>かたち</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しているのかもしれません。",
+   "zh": "大家聚在一起的时间很重要，但又不想强迫员工参加。公司也许正在两者之间寻找新的形式。",
+   "en": "Time together matters, but companies don't want to force anyone to come. They may be looking for a new form somewhere in between.",
+   "t": [201.76, 211.36]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>増<rt>ふ</rt></ruby>えているのが、<ruby>内定式<rt>ないていしき</rt></ruby>や、<ruby>健康<rt>けんこう</rt></ruby>のためのイベントです。",
+   "zh": "另一方面，录用内定仪式和促进健康的活动在增加。",
+   "en": "Meanwhile, ceremonies for future new hires and health events are on the rise.",
+   "t": [212.56, 216.56]
+  },
+  {
+   "ja": "<ruby>年<rt>ねん</rt></ruby>に<ruby>一度<rt>いちど</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きな<ruby>飲<rt>の</rt></ruby>み<ruby>会<rt>かい</rt></ruby>より、<ruby>昼間<rt>ひるま</rt></ruby>の<ruby>小<rt>ちい</rt></ruby>さな<ruby>集<rt>あつ</rt></ruby>まり。<ruby>会社<rt>かいしゃ</rt></ruby>のイベントの<ruby>形<rt>かたち</rt></ruby>が、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>変<rt>か</rt></ruby>わってきています。",
+   "zh": "比起一年一次的大型酒会，更多是白天的小型聚会。公司活动的形式正在一点点改变。",
+   "en": "Small daytime get-togethers rather than one big drinking party a year: the shape of company events is slowly changing.",
+   "t": [217.66, 225.36]
+  }
+ ]
+}

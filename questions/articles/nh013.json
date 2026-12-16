@@ -1,0 +1,209 @@
+{
+ "id": "nh013",
+ "lv": "N3-N2",
+ "date": "2026-11-18",
+ "title": "「立つレッサーパンダ」風太、23歳でギネス世界記録　人間なら100歳ぐらい",
+ "zh": "会站立的小熊猫风太，23岁获吉尼斯世界纪录",
+ "en": "Futa, the red panda famous for standing, sets a Guinness record at 23",
+ "words": [
+  ["認定", "にんてい", "认定，认证", "official recognition, certification"],
+  ["飼育", "しいく", "饲养", "raising (animals), keeping in captivity"],
+  ["存命", "ぞんめい", "在世，健在", "being alive, living"],
+  ["最高齢", "さいこうれい", "最高龄", "oldest (in age)"],
+  ["平均寿命", "へいきんじゅみょう", "平均寿命", "average lifespan"],
+  ["背筋", "せすじ", "脊背，腰背", "one's back, posture"],
+  ["好奇心", "こうきしん", "好奇心", "curiosity"],
+  ["衰える", "おとろえる", "衰退，减弱", "to weaken, to fade"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "風太は、どんな記録でギネス世界記録に認定されましたか。",
+   "飼育下で存命中の最高齢のレッサーパンダという記録です。"
+  ],
+  [
+   "記念の式典の日、風太はなぜファンの前に姿を見せませんでしたか。",
+   "天気が悪かったからです。"
+  ],
+  [
+   "飼育員は、長生きの一番の理由は何だと話していますか。",
+   "食欲がいつまでも衰えないことです。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>千葉市<rt>ちばし</rt></ruby><ruby>動物<rt>どうぶつ</rt></ruby><ruby>公園<rt>こうえん</rt></ruby>のレッサーパンダ「<ruby>風太<rt>ふうた</rt></ruby>」が、ギネス<ruby>世界記録<rt>せかいきろく</rt></ruby>に<ruby>認定<rt>にんてい</rt></ruby>されました。",
+   "zh": "千叶市动物公园的小熊猫“风太”被认定创下吉尼斯世界纪录。",
+   "en": "Futa, a red panda at Chiba Zoological Park, has been certified by Guinness World Records.",
+   "t": [14.74, 20.04]
+  },
+  {
+   "ja": "<ruby>記録<rt>きろく</rt></ruby>は、「<ruby>飼育<rt>しいく</rt></ruby><ruby>下<rt>した</rt></ruby>で<ruby>存命中<rt>ぞんめいちゅう</rt></ruby>の<ruby>最高<rt>さいこう</rt></ruby><ruby>齢<rt>れい</rt></ruby>のレッサーパンダ」です。",
+   "zh": "纪录名称是“人工饲养下在世的最高龄小熊猫”。",
+   "en": "The record is for the oldest living red panda in captivity.",
+   "t": [21.14, 25.04]
+  },
+  {
+   "ja": "<ruby>風太<rt>ふうた</rt></ruby>は2003<ruby>年<rt>ねん</rt></ruby>7<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>に<ruby>生<rt>う</rt></ruby>まれたオスで、17<ruby>日<rt>にち</rt></ruby>の<ruby>時点<rt>じてん</rt></ruby>で23<ruby>歳<rt>さい</rt></ruby>135<ruby>日<rt>にち</rt></ruby>になりました。",
+   "zh": "风太是2003年7月5日出生的雄性，截至17日已经23岁135天。",
+   "en": "Futa is a male born on July 5, 2003, and as of the 17th he was 23 years and 135 days old.",
+   "t": [26.34, 34.84]
+  },
+  {
+   "ja": "<ruby>人間<rt>にんげん</rt></ruby>の<ruby>年齢<rt>ねんれい</rt></ruby>にすると、100<ruby>歳<rt>さい</rt></ruby>ぐらいだということです。",
+   "zh": "换算成人类年龄，大约相当于100岁。",
+   "en": "In human years, that is said to be about 100.",
+   "t": [35.84, 39.04]
+  },
+  {
+   "ja": "これまでの<ruby>記録<rt>きろく</rt></ruby>は、アメリカの<ruby>動物園<rt>どうぶつえん</rt></ruby>のレッサーパンダの、21<ruby>歳<rt>さい</rt></ruby>265<ruby>日<rt>にち</rt></ruby>でした。",
+   "zh": "此前的纪录是美国一家动物园的小熊猫创下的21岁265天。",
+   "en": "The previous record was 21 years and 265 days, held by a red panda at a zoo in the United States.",
+   "t": [40.34, 46.44]
+  },
+  {
+   "ja": "<ruby>動物園<rt>どうぶつえん</rt></ruby>によりますと、レッサーパンダの<ruby>平均寿命<rt>へいきんじゅみょう</rt></ruby>は、12<ruby>歳<rt>さい</rt></ruby>から17<ruby>歳<rt>さい</rt></ruby>ほどです。",
+   "zh": "据动物园介绍，小熊猫的平均寿命约为12岁到17岁。",
+   "en": "According to the zoo, the average lifespan of a red panda is about 12 to 17 years.",
+   "t": [47.84, 53.24]
+  },
+  {
+   "ja": "<ruby>風太<rt>ふうた</rt></ruby>は、<ruby>背筋<rt>せすじ</rt></ruby>を<ruby>伸<rt>の</rt></ruby>ばして<ruby>後<rt>うし</rt></ruby>ろ<ruby>足<rt>あし</rt></ruby>で<ruby>立<rt>た</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>がる<ruby>姿<rt>すがた</rt></ruby>で、<ruby>人気<rt>にんき</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めました。",
+   "zh": "风太因挺直腰背、用后腿站立的样子而大受欢迎。",
+   "en": "Futa became popular for the way he stood up on his hind legs with his back straight.",
+   "t": [54.14, 58.74]
+  },
+  {
+   "ja": "17<ruby>日<rt>にち</rt></ruby>は<ruby>動物園<rt>どうぶつえん</rt></ruby>で<ruby>記念<rt>きねん</rt></ruby>の<ruby>式典<rt>しきてん</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれ、およそ150<ruby>人<rt>にん</rt></ruby>のファンが<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "17日，动物园举行了纪念仪式，约150名粉丝到场。",
+   "en": "On the 17th, a ceremony was held at the zoo, and about 150 fans gathered.",
+   "t": [59.84, 65.74]
+  },
+  {
+   "ja": "ただ、<ruby>天気<rt>てんき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かったため、<ruby>風太<rt>ふうた</rt></ruby>はファンの<ruby>前<rt>まえ</rt></ruby>には<ruby>姿<rt>すがた</rt></ruby>を<ruby>見<rt>み</rt></ruby>せませんでした。",
+   "zh": "不过，由于天气不好，风太没有在粉丝面前露面。",
+   "en": "But because of the bad weather, Futa did not appear in front of the fans.",
+   "t": [66.74, 71.44]
+  },
+  {
+   "ja": "<ruby>風太<rt>ふうた</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>1日<rt>いちにち</rt></ruby>に20<ruby>時間<rt>じかん</rt></ruby><ruby>眠<rt>ねむ</rt></ruby>る<ruby>日<rt>ひ</rt></ruby>もあり、<ruby>立<rt>た</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>がる<ruby>姿<rt>すがた</rt></ruby>は、もう<ruby>見<rt>み</rt></ruby>られません。",
+   "zh": "风太现在有时一天要睡20个小时，已经看不到它站起来的样子了。",
+   "en": "Futa now sleeps up to 20 hours on some days, and he can no longer be seen standing up.",
+   "t": [72.54, 78.04]
+  },
+  {
+   "ja": "<ruby>後<rt>うし</rt></ruby>ろ<ruby>足<rt>あし</rt></ruby>を<ruby>痛<rt>いた</rt></ruby>めて、<ruby>今<rt>いま</rt></ruby>はほとんど<ruby>横<rt>よこ</rt></ruby>になって<ruby>過<rt>す</rt></ruby>ごしています。",
+   "zh": "它后腿受了伤，现在几乎都躺着度日。",
+   "en": "He has hurt his hind leg and now spends most of his time lying down.",
+   "t": [79.14, 82.84]
+  },
+  {
+   "ja": "それでも<ruby>食欲<rt>しょくよく</rt></ruby>はあって、リンゴやサツマイモをよく<ruby>食<rt>た</rt></ruby>べているということです。",
+   "zh": "即便如此，它食欲依然很好，经常吃苹果和红薯。",
+   "en": "Even so, he still has an appetite and eats plenty of apples and sweet potatoes.",
+   "t": [83.74, 88.04]
+  },
+  {
+   "ja": "<ruby>担当<rt>たんとう</rt></ruby>の<ruby>飼育員<rt>しいくいん</rt></ruby>は、<ruby>長生<rt>ながい</rt></ruby>きの<ruby>理由<rt>りゆう</rt></ruby>について、<ruby>好奇心<rt>こうきしん</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>く、<ruby>若<rt>わか</rt></ruby>いころから<ruby>足腰<rt>あしこし</rt></ruby>も<ruby>強<rt>つよ</rt></ruby>かったと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "负责饲养的饲养员谈到长寿的原因时说，它好奇心强，从年轻时起腿脚就很结实。",
+   "en": "His keeper says the reasons for his long life are that he is very curious and has had strong legs since he was young.",
+   "t": [89.14, 96.14]
+  },
+  {
+   "ja": "そして、<ruby>何<rt>なに</rt></ruby>よりも<ruby>一番<rt>いちばん</rt></ruby>は、<ruby>食欲<rt>しょくよく</rt></ruby>がいつまでも<ruby>衰<rt>おとろ</rt></ruby>えないことだと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "饲养员还说，最重要的是它的食欲一直没有减退。",
+   "en": "And above all, the keeper says, his appetite has never faded.",
+   "t": [96.94, 101.84]
+  },
+  {
+   "ja": "<ruby>飼育員<rt>しいくいん</rt></ruby>は、これからも<ruby>自分<rt>じぶん</rt></ruby>のペースで<ruby>過<rt>す</rt></ruby>ごしてほしいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "饲养员说，希望它今后也能按照自己的节奏生活。",
+   "en": "The keeper says they hope Futa will keep living at his own pace.",
+   "t": [102.74, 106.54]
+  },
+  {
+   "ja": "<ruby>風太<rt>ふうた</rt></ruby>のこと、<ruby>覚<rt>おぼ</rt></ruby>えている<ruby>人<rt>ひと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>います。",
+   "zh": "应该有很多人还记得风太吧。",
+   "en": "I think many of you remember Futa.",
+   "t": [108.76, 111.46]
+  },
+  {
+   "ja": "20<ruby>年<rt>ねん</rt></ruby>ほど<ruby>前<rt>まえ</rt></ruby>、<ruby>後<rt>うし</rt></ruby>ろ<ruby>足<rt>あし</rt></ruby>でまっすぐ<ruby>立<rt>た</rt></ruby>つ<ruby>姿<rt>すがた</rt></ruby>が、<ruby>大<rt>おお</rt></ruby>きな<ruby>話題<rt>わだい</rt></ruby>になりました。",
+   "zh": "大约20年前，它用后腿笔直站立的样子成了热门话题。",
+   "en": "About 20 years ago, the way he stood straight up on his hind legs became big news.",
+   "t": [112.36, 117.26]
+  },
+  {
+   "ja": "その<ruby>風太<rt>ふうた</rt></ruby>が、<ruby>今<rt>いま</rt></ruby>は23<ruby>歳<rt>さい</rt></ruby>。<ruby>平均寿命<rt>へいきんじゅみょう</rt></ruby>が12<ruby>歳<rt>さい</rt></ruby>から17<ruby>歳<rt>さい</rt></ruby>ほどですから、かなりの<ruby>長生<rt>ながい</rt></ruby>きです。",
+   "zh": "那个风太现在已经23岁了。平均寿命约12到17岁，所以它相当长寿。",
+   "en": "That same Futa is now 23. With an average lifespan of about 12 to 17, that is a very long life.",
+   "t": [118.36, 126.66]
+  },
+  {
+   "ja": "これまでの<ruby>記録<rt>きろく</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べても、1<ruby>年半<rt>ねんはん</rt></ruby><ruby>以上<rt>いじょう</rt></ruby>、<ruby>長<rt>なが</rt></ruby>く<ruby>生<rt>い</rt></ruby>きているんですね。",
+   "zh": "和此前的纪录相比，它也多活了一年半以上。",
+   "en": "Compared with the previous record, he has lived more than a year and a half longer.",
+   "t": [127.66, 131.36]
+  },
+  {
+   "ja": "もう<ruby>立<rt>た</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>がることはできません。<ruby>1日<rt>いちにち</rt></ruby>に20<ruby>時間<rt>じかん</rt></ruby>も<ruby>眠<rt>ねむ</rt></ruby>る<ruby>日<rt>ひ</rt></ruby>があります。",
+   "zh": "它已经站不起来了，有时一天要睡上20个小时。",
+   "en": "He can no longer stand up, and some days he sleeps as much as 20 hours.",
+   "t": [132.26, 137.46]
+  },
+  {
+   "ja": "それでも、リンゴやサツマイモは、よく<ruby>食<rt>た</rt></ruby>べているそうです。",
+   "zh": "即便如此，据说它还是很爱吃苹果和红薯。",
+   "en": "Even so, he apparently still eats lots of apples and sweet potatoes.",
+   "t": [138.26, 141.56]
+  },
+  {
+   "ja": "<ruby>式典<rt>しきてん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>ごはんにも、<ruby>好<rt>す</rt></ruby>きなリンゴとサツマイモを<ruby>食<rt>た</rt></ruby>べたそうです。",
+   "zh": "据说在仪式当天的早饭，它也吃了最爱的苹果和红薯。",
+   "en": "On the morning of the ceremony, too, he reportedly had his favorite apples and sweet potatoes for breakfast.",
+   "t": [142.36, 146.36]
+  },
+  {
+   "ja": "<ruby>飼育員<rt>しいくいん</rt></ruby>が<ruby>話<rt>はな</rt></ruby>した<ruby>長生<rt>ながい</rt></ruby>きの<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>三<rt>みっ</rt></ruby>つです。<ruby>好奇心<rt>こうきしん</rt></ruby>、<ruby>強<rt>つよ</rt></ruby>い<ruby>足腰<rt>あしこし</rt></ruby>、そして<ruby>食欲<rt>しょくよく</rt></ruby>。",
+   "zh": "饲养员说的长寿原因有三个：好奇心、结实的腿脚，还有食欲。",
+   "en": "The keeper gave three reasons for his long life: curiosity, strong legs, and appetite.",
+   "t": [147.16, 154.06]
+  },
+  {
+   "ja": "なんだか、<ruby>人間<rt>にんげん</rt></ruby>の<ruby>長生<rt>ながい</rt></ruby>きにも、そのまま<ruby>当<rt>あ</rt></ruby>てはまりそうな<ruby>気<rt>き</rt></ruby>がしませんか。",
+   "zh": "是不是觉得，这些好像也可以直接套用在人类的长寿上？",
+   "en": "Doesn't it feel like the same could apply to long life for people, too?",
+   "t": [154.96, 158.56]
+  },
+  {
+   "ja": "<ruby>記念<rt>きねん</rt></ruby>の<ruby>式典<rt>しきてん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>、<ruby>風太<rt>ふうた</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くて、ファンの<ruby>前<rt>まえ</rt></ruby>に<ruby>出<rt>で</rt></ruby>てきませんでした。",
+   "zh": "纪念仪式那天，因为天气不好，风太没有出来见粉丝。",
+   "en": "On the day of the ceremony, Futa did not come out to see his fans because of the bad weather.",
+   "t": [159.46, 164.06]
+  },
+  {
+   "ja": "<ruby>主役<rt>しゅやく</rt></ruby>がいないお<ruby>祝<rt>いわ</rt></ruby>いです。それでも、150<ruby>人<rt>にん</rt></ruby>ほどのファンが<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "这是一场主角缺席的庆祝。即便如此，还是来了大约150名粉丝。",
+   "en": "It was a celebration without its star. Even so, about 150 fans came.",
+   "t": [165.16, 170.26]
+  },
+  {
+   "ja": "ファンの<ruby>中<rt>なか</rt></ruby>には、「ずっと<ruby>大好<rt>だいす</rt></ruby>き。もう<ruby>尊敬<rt>そんけい</rt></ruby>です」と<ruby>話<rt>はな</rt></ruby>す<ruby>人<rt>ひと</rt></ruby>もいました。",
+   "zh": "粉丝中还有人说：“一直都很喜欢它，现在已经是尊敬了。”",
+   "en": "One fan said, \"I've always loved him. Now I respect him.\"",
+   "t": [171.06, 175.66]
+  },
+  {
+   "ja": "<ruby>立<rt>た</rt></ruby>てなくなっても、こんなに<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>に<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>思<rt>おも</rt></ruby>われている。<ruby>風太<rt>ふうた</rt></ruby>は<ruby>幸<rt>しあわ</rt></ruby>せですね。",
+   "zh": "即使站不起来了，依然被这么多人珍视着。风太真幸福啊。",
+   "en": "Even though he can no longer stand, so many people still care about him. Futa is a lucky panda.",
+   "t": [176.46, 181.76]
+  },
+  {
+   "ja": "<ruby>飼育員<rt>しいくいん</rt></ruby>の<ruby>言<rt>い</rt></ruby>うとおり、これからも、<ruby>自分<rt>じぶん</rt></ruby>のペースで、ゆっくり<ruby>過<rt>す</rt></ruby>ごしてほしいですね。",
+   "zh": "就像饲养员说的，希望它今后也能按自己的节奏，慢慢地生活。",
+   "en": "As the keeper says, let's hope he keeps taking life slowly, at his own pace.",
+   "t": [182.76, 188.06]
+  }
+ ]
+}

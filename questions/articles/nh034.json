@@ -1,0 +1,221 @@
+{
+ "id": "nh034",
+ "lv": "N3-N2",
+ "date": "2026-12-09",
+ "title": "山手線、2035年ごろ「運転士なし」に　都市の路線で世界初",
+ "zh": "山手线拟2035年前后实现无司机运行，城市线路全球首例",
+ "en": "Yamanote Line to run without drivers around 2035, a world first",
+ "words": [
+  ["間隔", "かんかく", "间隔", "interval, gap"],
+  ["調整", "ちょうせい", "调整", "adjustment"],
+  ["障害物", "しょうがいぶつ", "障碍物", "obstacle"],
+  ["係員", "かかりいん", "工作人员", "staff member in charge, attendant"],
+  ["人手不足", "ひとでぶそく", "人手不足", "labor shortage"],
+  ["節約", "せつやく", "节约", "saving, economizing"],
+  ["確保", "かくほ", "确保", "securing, ensuring"],
+  ["任せる", "まかせる", "交给，委托", "to leave (a task) to, to entrust"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "山手線で、運転士が乗らない運転は、何年ごろに始まる予定ですか。",
+   "2035年ごろです。"
+  ],
+  [
+   "運転士がいなくなったあと、電車に乗る係員は何をしますか。",
+   "ドアの開け閉めや案内の放送、トラブルがあったときの対応などをします。"
+  ],
+  [
+   "車両の前のカメラは、どのくらい先の障害物を見つけますか。",
+   "200メートル以上先の障害物です。見つけると、自動でブレーキがかかります。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は<ruby>8日<rt>ようか</rt></ruby>、<ruby>山手線<rt>やまのてせん</rt></ruby>で、<ruby>運転士<rt>うんてんし</rt></ruby>が<ruby>乗<rt>の</rt></ruby>らない「ドライバレス<ruby>運転<rt>うんてん</rt></ruby>」を、2035<ruby>年<rt>ねん</rt></ruby>ごろに<ruby>始<rt>はじ</rt></ruby>めると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JR东日本8日宣布，将在2035年前后于山手线开始不需要司机驾驶的“无司机运行”。",
+   "en": "On the 8th, JR East announced it will start \"driverless operation,\" with no driver on board, on the Yamanote Line around 2035.",
+   "t": [16.21, 26.41]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>と<ruby>新潟<rt>にいがた</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ<ruby>上越新幹線<rt>じょうえつしんかんせん</rt></ruby>でも、<ruby>同<rt>おな</rt></ruby>じころに<ruby>始<rt>はじ</rt></ruby>める<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "连接东京和新潟的上越新干线也计划在同一时期开始。",
+   "en": "It also plans to start it around the same time on the Joetsu Shinkansen, which links Tokyo and Niigata.",
+   "t": [27.41, 33.01]
+  },
+  {
+   "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>は、<ruby>自動<rt>じどう</rt></ruby>の<ruby>装置<rt>そうち</rt></ruby>で、<ruby>駅<rt>えき</rt></ruby>を<ruby>出<rt>で</rt></ruby>てから<ruby>止<rt>と</rt></ruby>まるまでを<ruby>運転<rt>うんてん</rt></ruby>します。",
+   "zh": "列车将由自动装置驾驶，从出站一直到停车。",
+   "en": "An automatic system will drive the train from leaving a station until it stops.",
+   "t": [34.31, 38.91]
+  },
+  {
+   "ja": "<ruby>前<rt>まえ</rt></ruby>を<ruby>走<rt>はし</rt></ruby>る<ruby>電車<rt>でんしゃ</rt></ruby>との<ruby>間隔<rt>かんかく</rt></ruby>も、<ruby>自動<rt>じどう</rt></ruby>で<ruby>調整<rt>ちょうせい</rt></ruby>します。",
+   "zh": "与前方列车之间的间隔也会自动调整。",
+   "en": "It will also automatically adjust the gap with the train running ahead.",
+   "t": [39.61, 43.21]
+  },
+  {
+   "ja": "<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にはカメラがあり、200メートル<ruby>以上<rt>いじょう</rt></ruby><ruby>先<rt>さき</rt></ruby>の<ruby>障害物<rt>しょうがいぶつ</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけると、<ruby>自動<rt>じどう</rt></ruby>でブレーキがかかります。",
+   "zh": "车头装有摄像头，发现200米以外的障碍物时会自动刹车。",
+   "en": "There is a camera on the front of the train, and when it spots an obstacle more than 200 meters ahead, the brakes are applied automatically.",
+   "t": [44.41, 51.41]
+  },
+  {
+   "ja": "<ruby>運転士<rt>うんてんし</rt></ruby>はいなくなりますが、<ruby>電車<rt>でんしゃ</rt></ruby>には<ruby>係員<rt>かかりいん</rt></ruby>が<ruby>乗<rt>の</rt></ruby>ります。",
+   "zh": "虽然不再有司机，但车上仍会有工作人员。",
+   "en": "There will be no driver, but a staff member will ride on the train.",
+   "t": [52.21, 56.11]
+  },
+  {
+   "ja": "<ruby>係員<rt>かかりいん</rt></ruby>は、ドアの<ruby>開<rt>あ</rt></ruby>け<ruby>閉<rt>し</rt></ruby>めや<ruby>案内<rt>あんない</rt></ruby>の<ruby>放送<rt>ほうそう</rt></ruby>、トラブルがあったときの<ruby>対応<rt>たいおう</rt></ruby>などをします。",
+   "zh": "工作人员负责开关车门、广播引导以及发生故障时的应对等。",
+   "en": "The staff member will open and close the doors, make announcements, and respond when there is trouble.",
+   "t": [57.01, 63.21]
+  },
+  {
+   "ja": "<ruby>山手線<rt>やまのてせん</rt></ruby>では、2028<ruby>年<rt>ねん</rt></ruby>ごろに、<ruby>自動<rt>じどう</rt></ruby>で<ruby>運転<rt>うんてん</rt></ruby>する<ruby>装置<rt>そうち</rt></ruby>を<ruby>入<rt>い</rt></ruby>れます。",
+   "zh": "山手线将在2028年前后安装自动驾驶装置。",
+   "en": "On the Yamanote Line, an automatic driving system will be installed around 2028.",
+   "t": [64.21, 69.51]
+  },
+  {
+   "ja": "そして、2030<ruby>年<rt>ねん</rt></ruby>ごろには、<ruby>車掌<rt>しゃしょう</rt></ruby>が<ruby>乗<rt>の</rt></ruby>らない「ワンマン<ruby>運転<rt>うんてん</rt></ruby>」を<ruby>始<rt>はじ</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "然后计划在2030年前后开始没有列车长随车的“单人驾驶运行”。",
+   "en": "Then, around 2030, it plans to start \"one-person operation\" with no conductor on board.",
+   "t": [70.31, 76.31]
+  },
+  {
+   "ja": "<ruby>山手線<rt>やまのてせん</rt></ruby>では、ことし9<ruby>月<rt>がつ</rt></ruby>から、カメラを<ruby>使<rt>つか</rt></ruby>った<ruby>走行<rt>そうこう</rt></ruby><ruby>試験<rt>しけん</rt></ruby>も<ruby>行<rt>おこな</rt></ruby>われています。",
+   "zh": "山手线从今年9月起也在进行使用摄像头的行驶试验。",
+   "en": "Test runs using the camera have also been carried out on the Yamanote Line since September this year.",
+   "t": [77.21, 82.51]
+  },
+  {
+   "ja": "<ruby>上越新幹線<rt>じょうえつしんかんせん</rt></ruby>では、2028<ruby>年度<rt>ねんど</rt></ruby>から、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>区間<rt>くかん</rt></ruby>で、<ruby>自動運転<rt>じどううんてん</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>める<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "上越新干线计划从2028年度起，在部分区间开始自动驾驶试验。",
+   "en": "On the Joetsu Shinkansen, automatic driving tests are planned to start on part of the line from fiscal 2028.",
+   "t": [83.51, 90.71]
+  },
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>によりますと、<ruby>都市部<rt>としぶ</rt></ruby>の<ruby>一般的<rt>いっぱんてき</rt></ruby>な<ruby>鉄道<rt>てつどう</rt></ruby>の<ruby>路線<rt>ろせん</rt></ruby>で、<ruby>運転士<rt>うんてんし</rt></ruby>が<ruby>乗<rt>の</rt></ruby>らない<ruby>運転<rt>うんてん</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めるのは、<ruby>世界<rt>せかい</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてだということです。",
+   "zh": "据JR东日本介绍，在城市地区的普通铁路线上开始无司机运行，这在世界上尚属首次。",
+   "en": "According to JR East, it will be the world's first driverless operation on an ordinary railway line in a city.",
+   "t": [91.71, 101.31]
+  },
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>人手不足<rt>ひとでぶそく</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>するためだと<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "JR东日本解释说，这是为了应对人手不足。",
+   "en": "JR East explains that it is to deal with the labor shortage.",
+   "t": [102.31, 106.91]
+  },
+  {
+   "ja": "また、<ruby>電気<rt>でんき</rt></ruby>を<ruby>節約<rt>せつやく</rt></ruby>したり、<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れたときに<ruby>早<rt>はや</rt></ruby>く<ruby>元<rt>もと</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>したりすることもできるとしています。",
+   "zh": "公司还表示，这样也能节约用电，并在列车晚点时更快恢复正常。",
+   "en": "It also says the system can save electricity and get trains back on schedule quickly when they are delayed.",
+   "t": [108.01, 115.01]
+  },
+  {
+   "ja": "<ruby>将来<rt>しょうらい</rt></ruby>は、<ruby>係員<rt>かかりいん</rt></ruby>も<ruby>乗<rt>の</rt></ruby>らない、<ruby>完全<rt>かんぜん</rt></ruby>な<ruby>無人<rt>むじん</rt></ruby>の<ruby>運転<rt>うんてん</rt></ruby>も<ruby>目指<rt>めざ</rt></ruby>すということです。",
+   "zh": "公司表示，将来还将以连工作人员都不随车的完全无人运行为目标。",
+   "en": "In the future, it says it also aims for fully unmanned operation, with no staff on board either.",
+   "t": [116.01, 121.31]
+  },
+  {
+   "ja": "<ruby>山手線<rt>やまのてせん</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>真<rt>ま</rt></ruby>ん<ruby>中<rt>なか</rt></ruby>をぐるっと<ruby>回<rt>まわ</rt></ruby>る<ruby>電車<rt>でんしゃ</rt></ruby>で、<ruby>毎日<rt>まいにち</rt></ruby>とても<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>使<rt>つか</rt></ruby>っています。",
+   "zh": "山手线是绕东京市中心一圈的电车，每天有非常多的人乘坐。",
+   "en": "The Yamanote Line goes around the center of Tokyo, and a huge number of people use it every day.",
+   "t": [122.91, 129.31]
+  },
+  {
+   "ja": "その<ruby>電車<rt>でんしゃ</rt></ruby>を、<ruby>機械<rt>きかい</rt></ruby>が<ruby>運転<rt>うんてん</rt></ruby>する<ruby>時代<rt>じだい</rt></ruby>が、<ruby>近<rt>ちか</rt></ruby>づいています。",
+   "zh": "由机器驾驶这列电车的时代正在临近。",
+   "en": "The age when machines drive those trains is getting closer.",
+   "t": [130.01, 133.51]
+  },
+  {
+   "ja": "<ruby>理由<rt>りゆう</rt></ruby>のひとつは、<ruby>働<rt>はたら</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないことです。",
+   "zh": "原因之一是劳动力不足。",
+   "en": "One reason is that there are not enough workers.",
+   "t": [134.61, 137.31]
+  },
+  {
+   "ja": "JR<ruby>東日本<rt>ひがしにほん</rt></ruby>は、<ruby>働<rt>はたら</rt></ruby>き<ruby>方<rt>ほう</rt></ruby>を<ruby>変<rt>か</rt></ruby>えていくことも、<ruby>理由<rt>りゆう</rt></ruby>に<ruby>挙<rt>あ</rt></ruby>げています。",
+   "zh": "JR东日本还把改变工作方式列为原因之一。",
+   "en": "JR East also gives changing the way people work as a reason.",
+   "t": [138.01, 142.41]
+  },
+  {
+   "ja": "<ruby>人口<rt>じんこう</rt></ruby>が<ruby>減<rt>へ</rt></ruby>っていく<ruby>中<rt>なか</rt></ruby>で、<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>動<rt>うご</rt></ruby>かす<ruby>人<rt>ひと</rt></ruby>を<ruby>確保<rt>かくほ</rt></ruby>するのは、<ruby>簡単<rt>かんたん</rt></ruby>ではありません。",
+   "zh": "在人口不断减少的情况下，确保有人来开动电车并不容易。",
+   "en": "As the population shrinks, it is not easy to secure enough people to run the trains.",
+   "t": [143.11, 148.01]
+  },
+  {
+   "ja": "<ruby>機械<rt>きかい</rt></ruby>に<ruby>運転<rt>うんてん</rt></ruby>を<ruby>任<rt>まか</rt></ruby>せれば、<ruby>少<rt>すく</rt></ruby>ない<ruby>人数<rt>にんずう</rt></ruby>でも、<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>走<rt>はし</rt></ruby>らせることができます。",
+   "zh": "如果把驾驶交给机器，即使人手少也能让电车运行。",
+   "en": "If driving is left to machines, trains can run even with fewer people.",
+   "t": [148.91, 153.51]
+  },
+  {
+   "ja": "でも、「<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>安全<rt>あんぜん</rt></ruby>なの？」と<ruby>心配<rt>しんぱい</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>も、いるでしょう。",
+   "zh": "不过，可能也有人会担心：“真的安全吗？”",
+   "en": "But some people may worry, \"Is it really safe?\"",
+   "t": [154.21, 157.61]
+  },
+  {
+   "ja": "そのために、<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>のカメラが、200メートル<ruby>以上<rt>いじょう</rt></ruby><ruby>先<rt>さき</rt></ruby>まで<ruby>見<rt>み</rt></ruby>ています。",
+   "zh": "为此，车头的摄像头会一直看着200米以外的地方。",
+   "en": "That is why the camera on the front watches more than 200 meters ahead.",
+   "t": [158.61, 163.21]
+  },
+  {
+   "ja": "それに、<ruby>運転士<rt>うんてんし</rt></ruby>がいなくなっても、<ruby>電車<rt>でんしゃ</rt></ruby>には<ruby>係員<rt>かかりいん</rt></ruby>が<ruby>乗<rt>の</rt></ruby>ります。",
+   "zh": "而且，即使没有了司机，车上仍会有工作人员。",
+   "en": "And even without a driver, a staff member will still ride the train.",
+   "t": [164.01, 168.01]
+  },
+  {
+   "ja": "<ruby>何<rt>なに</rt></ruby>かあったときに、お<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>案内<rt>あんない</rt></ruby>するのは、やっぱり<ruby>人<rt>ひと</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>なんですね。",
+   "zh": "出了状况时为乘客引导，终究还是人的工作。",
+   "en": "When something happens, guiding passengers is still a job for people.",
+   "t": [168.61, 172.51]
+  },
+  {
+   "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れても<ruby>早<rt>はや</rt></ruby>く<ruby>元<rt>もと</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>せるなら、<ruby>毎日<rt>まいにち</rt></ruby><ruby>乗<rt>の</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>にとっても、うれしい<ruby>話<rt>はなし</rt></ruby>です。",
+   "zh": "如果电车晚点后能很快恢复正常，对每天乘车的人来说也是好消息。",
+   "en": "If trains can get back on schedule quickly after delays, that is good news for people who ride every day.",
+   "t": [173.91, 178.71]
+  },
+  {
+   "ja": "ただ、<ruby>急<rt>きゅう</rt></ruby>に<ruby>全部<rt>ぜんぶ</rt></ruby>が<ruby>変<rt>か</rt></ruby>わるわけではありません。",
+   "zh": "不过，并不是一下子全部改变。",
+   "en": "But everything will not change all at once.",
+   "t": [179.51, 182.61]
+  },
+  {
+   "ja": "まず<ruby>自動<rt>じどう</rt></ruby>の<ruby>装置<rt>そうち</rt></ruby>、<ruby>次<rt>つぎ</rt></ruby>にワンマン<ruby>運転<rt>うんてん</rt></ruby>と、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>進<rt>すす</rt></ruby>めていきます。",
+   "zh": "先是自动装置，接着是单人驾驶，一步一步推进。",
+   "en": "First the automatic system, then one-person operation, step by step.",
+   "t": [183.41, 188.21]
+  },
+  {
+   "ja": "ワンマン<ruby>運転<rt>うんてん</rt></ruby>で、まず<ruby>車掌<rt>しゃしょう</rt></ruby>がいなくなり、その<ruby>次<rt>つぎ</rt></ruby>に、<ruby>運転士<rt>うんてんし</rt></ruby>がいなくなるという<ruby>順番<rt>じゅんばん</rt></ruby>です。",
+   "zh": "顺序是：先通过单人驾驶取消列车长，然后再取消司机。",
+   "en": "The order is: first, one-person operation removes the conductor, and then the driver goes too.",
+   "t": [189.01, 194.31]
+  },
+  {
+   "ja": "2035<ruby>年<rt>ねん</rt></ruby>までは、あと9<ruby>年<rt>ねん</rt></ruby>ほどです。",
+   "zh": "距离2035年还有大约9年。",
+   "en": "There are about nine years left until 2035.",
+   "t": [195.21, 197.91]
+  },
+  {
+   "ja": "いつも<ruby>乗<rt>の</rt></ruby>っている<ruby>電車<rt>でんしゃ</rt></ruby>が、これからどう<ruby>変<rt>か</rt></ruby>わっていくのか、<ruby>注目<rt>ちゅうもく</rt></ruby>したいですね。",
+   "zh": "我们平时乘坐的电车今后会怎样变化，值得关注。",
+   "en": "Let's keep an eye on how the trains we always ride will change.",
+   "t": [198.71, 202.71]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "ep286",
+ "lv": "N4-N3",
+ "date": "2026-11-15",
+ "title": "「ハンズ渋谷店」が閉店、48年の歴史に幕",
+ "zh": "东急手创馆涩谷店闭店，48年历史落幕",
+ "en": "Hands Shibuya closes after 48 years, its sign now reading THANKS",
+ "words": [
+  ["雑貨", "ざっか", "杂货", "miscellaneous goods; everyday items"],
+  ["営業", "えいぎょう", "营业", "business; being open for business"],
+  ["工具", "こうぐ", "工具", "tool"],
+  ["迷路", "めいろ", "迷宫", "maze"],
+  ["契約", "けいやく", "合同，契约", "contract"],
+  ["看板", "かんばん", "招牌", "signboard; shop sign"],
+  ["込める", "こめる", "倾注（感情、心意）", "to put (feelings) into"],
+  ["売り上げ", "うりあげ", "销售额", "sales; takings"],
+  ["感謝", "かんしゃ", "感谢", "thanks; gratitude"],
+  ["求める", "もとめる", "寻求，追求", "to seek; to look for"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>・<ruby>渋谷<rt>しぶや</rt></ruby>の<ruby>雑貨<rt>ざっか</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>「ハンズ<ruby>渋谷店<rt>しぶやてん</rt></ruby>」が、15<ruby>日<rt>にち</rt></ruby>で<ruby>営業<rt>えいぎょう</rt></ruby>を<ruby>終了<rt>しゅうりょう</rt></ruby>します。",
+   "zh": "东京涩谷的杂货店“东急手创馆涩谷店”将于15日结束营业。",
+   "en": "Hands Shibuya, a variety goods store in Tokyo's Shibuya, closes its doors on the 15th.",
+   "t": [14.68, 24.68]
+  },
+  {
+   "ja": "この<ruby>店<rt>みせ</rt></ruby>は1978<ruby>年<rt>ねん</rt></ruby>に「<ruby>東急<rt>とうきゅう</rt></ruby>ハンズ」として<ruby>開店<rt>かいてん</rt></ruby>し、48<ruby>年間<rt>ねんかん</rt></ruby>、<ruby>渋谷<rt>しぶや</rt></ruby>で<ruby>営業<rt>えいぎょう</rt></ruby>してきました。",
+   "zh": "这家店1978年以“东急手创馆”的名字开业，在涩谷营业了48年。",
+   "en": "The store opened in 1978 as Tokyu Hands and has been in business in Shibuya for 48 years.",
+   "t": [25.38, 38.87]
+  },
+  {
+   "ja": "2022<ruby>年<rt>ねん</rt></ruby>に、ホームセンターの<ruby>会社<rt>かいしゃ</rt></ruby>のグループに<ruby>入<rt>はい</rt></ruby>って、<ruby>名前<rt>なまえ</rt></ruby>が「ハンズ」に<ruby>変<rt>か</rt></ruby>わりました。",
+   "zh": "2022年，它加入了一家家居建材公司的集团，名字改为“手创馆”。",
+   "en": "In 2022 it joined a home-center company's group, and its name changed to Hands.",
+   "t": [39.57, 49.72]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>では、<ruby>工具<rt>こうぐ</rt></ruby>や<ruby>文房具<rt>ぶんぼうぐ</rt></ruby>、<ruby>絵<rt>え</rt></ruby>の<ruby>道具<rt>どうぐ</rt></ruby>など、およそ10<ruby>万<rt>まん</rt></ruby><ruby>種類<rt>しゅるい</rt></ruby>の<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>売<rt>う</rt></ruby>っていました。",
+   "zh": "店里出售工具、文具、绘画用品等大约10万种商品。",
+   "en": "The store sold about 100,000 kinds of products, such as tools, stationery and art supplies.",
+   "t": [50.42, 60.31]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>は、<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>高<rt>たか</rt></ruby>さが<ruby>違<rt>ちが</rt></ruby>うフロアが<ruby>続<rt>つづ</rt></ruby>いていて、<ruby>迷路<rt>めいろ</rt></ruby>のようだと<ruby>言<rt>い</rt></ruby>われていました。",
+   "zh": "店内高度逐渐不同的楼层一层接一层，被人们说像迷宫一样。",
+   "en": "Inside, floors at slightly different heights lead one into the next, and people said it was like a maze.",
+   "t": [61.01, 70.85]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>を<ruby>閉<rt>し</rt></ruby>める<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>建物<rt>たてもの</rt></ruby>を<ruby>借<rt>か</rt></ruby>りる<ruby>契約<rt>けいやく</rt></ruby>が<ruby>終<rt>お</rt></ruby>わることと、<ruby>建物<rt>たてもの</rt></ruby>が<ruby>古<rt>ふる</rt></ruby>くなったことです。",
+   "zh": "关店的原因是租借大楼的合同到期，以及大楼已经老旧。",
+   "en": "The reasons for closing are that the lease on the building is ending and that the building has grown old.",
+   "t": [71.55, 81.39]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>の<ruby>外<rt>そと</rt></ruby>にある<ruby>大<rt>おお</rt></ruby>きな<ruby>看板<rt>かんばん</rt></ruby>は、「HANDS」から「THANKS」に<ruby>変<rt>か</rt></ruby>わりました。",
+   "zh": "店外的大招牌从“HANDS”换成了“THANKS”。",
+   "en": "The big sign outside the store changed from HANDS to THANKS.",
+   "t": [82.09, 90.32]
+  },
+  {
+   "ja": "「ありがとう」の<ruby>気持<rt>きも</rt></ruby>ちを<ruby>込<rt>こ</rt></ruby>めて、<ruby>最大<rt>さいだい</rt></ruby>80%オフのセールも<ruby>行<rt>おこな</rt></ruby>いました。",
+   "zh": "为了表达“谢谢”的心意，店里还举行了最高打两折的促销。",
+   "en": "To say thank you, the store also held a sale with up to 80% off.",
+   "t": [91.02, 99.64]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>と11<ruby>月<rt>がつ</rt></ruby>の<ruby>売<rt>う</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げは、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>時期<rt>じき</rt></ruby>のおよそ1.5<ruby>倍<rt>ばい</rt></ruby>になりました。",
+   "zh": "10月和11月的销售额约为去年同期的1.5倍。",
+   "en": "Sales in October and November were about 1.5 times those of the same period last year.",
+   "t": [100.34, 109.72]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>は、<ruby>店<rt>みせ</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に、およそ200<ruby>人<rt>にん</rt></ruby>が<ruby>並<rt>なら</rt></ruby>びました。",
+   "zh": "最后一天开门前，大约有200人排起了队。",
+   "en": "On the last day, about 200 people lined up before the store opened.",
+   "t": [110.42, 118.18]
+  },
+  {
+   "ja": "<ruby>客<rt>きゃく</rt></ruby>からは、1<ruby>万枚<rt>まんまい</rt></ruby>を<ruby>超<rt>こ</rt></ruby>える<ruby>感謝<rt>かんしゃ</rt></ruby>のメッセージカードが<ruby>集<rt>あつ</rt></ruby>まりました。",
+   "zh": "顾客写下的感谢留言卡超过了1万张。",
+   "en": "More than 10,000 thank-you message cards were collected from customers.",
+   "t": [118.88, 126.68]
+  },
+  {
+   "ja": "「<ruby>中学生<rt>ちゅうがくせい</rt></ruby>のころから<ruby>来<rt>き</rt></ruby>ていたのに、なくなるなんて」という<ruby>声<rt>こえ</rt></ruby>もありました。",
+   "zh": "也有人说：“我从初中时就来了，没想到它要没了。”",
+   "en": "One said, \"I've been coming here since junior high, and now it's gone.\"",
+   "t": [127.38, 135.51]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>の<ruby>店長<rt>てんちょう</rt></ruby>は、「ものを<ruby>売<rt>う</rt></ruby>るだけでなく、アイデアを<ruby>求<rt>もと</rt></ruby>めて<ruby>来<rt>く</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>もいる<ruby>店<rt>みせ</rt></ruby>でした」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "最后一任店长说：“这家店不只是卖东西，也有人来这里寻找创意。”",
+   "en": "The last store manager said, \"We didn't just sell things. Some people came here looking for ideas.\"",
+   "t": [136.21, 147.11]
+  },
+  {
+   "ja": "そして、「いつか<ruby>渋谷<rt>しぶや</rt></ruby>の<ruby>町<rt>まち</rt></ruby>に、また<ruby>戻<rt>もど</rt></ruby>ってきたい」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "他还说：“希望有一天能再回到涩谷。”",
+   "en": "He added, \"Someday, we want to come back to Shibuya.\"",
+   "t": [147.81, 155.78]
+  }
+ ]
+}

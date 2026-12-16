@@ -1,0 +1,79 @@
+{
+ "id": "ep303",
+ "lv": "N5-N4",
+ "date": "2026-11-24",
+ "title": "「たまごっち」が発売から30年、世界で約1億個",
+ "zh": "电子宠物“拓麻歌子”发售30年，全球卖出约1亿个",
+ "en": "Tamagotchi turns 30, with about 100 million sold worldwide",
+ "words": [
+  ["育てる", "そだてる", "养育；培养", "to raise; to bring up"],
+  ["人気", "にんき", "人气；受欢迎", "popularity; popular"],
+  ["残る", "のこる", "剩下；留下", "to remain; to be left over"],
+  ["祝う", "いわう", "庆祝", "to celebrate"],
+  ["並ぶ", "ならぶ", "排列；排队", "to be lined up; to stand in a line"],
+  ["列", "れつ", "队列；行列", "line; queue"],
+  ["増える", "ふえる", "增加", "to increase"]
+ ],
+ "s": [
+  {
+   "ja": "「たまごっち」は、<ruby>小<rt>ちい</rt></ruby>さな<ruby>画面<rt>がめん</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でキャラクターを<ruby>育<rt>そだ</rt></ruby>てるおもちゃです。",
+   "zh": "“拓麻歌子”是一种在小屏幕里养育角色的玩具。",
+   "en": "Tamagotchi is a toy where you raise a character on a small screen.",
+   "t": [16.38, 24.01]
+  },
+  {
+   "ja": "バンダイが1996<ruby>年<rt>ねん</rt></ruby>11<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>に<ruby>売<rt>う</rt></ruby>り<ruby>出<rt>だ</rt></ruby>して、23<ruby>日<rt>にち</rt></ruby>で30<ruby>年<rt>ねん</rt></ruby>になりました。",
+   "zh": "万代于1996年11月23日开始发售，到23日正好30年。",
+   "en": "Bandai started selling it on November 23, 1996, and on the 23rd it turned 30 years old.",
+   "t": [24.71, 36.23]
+  },
+  {
+   "ja": "<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>女子高校生<rt>じょしこうこうせい</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>でとても<ruby>人気<rt>にんき</rt></ruby>になって、<ruby>店<rt>みせ</rt></ruby>ではなかなか<ruby>買<rt>か</rt></ruby>えませんでした。",
+   "zh": "起初它在女高中生之间非常受欢迎，在店里很难买到。",
+   "en": "At first it became very popular among high school girls, and it was hard to buy in stores.",
+   "t": [36.93, 46.22]
+  },
+  {
+   "ja": "でも、そのあと、だんだん<ruby>売<rt>う</rt></ruby>れなくなって、たくさんのたまごっちが<ruby>残<rt>のこ</rt></ruby>ってしまいました。",
+   "zh": "但是后来渐渐卖不出去，剩下了大量的拓麻歌子。",
+   "en": "But after that, it gradually stopped selling, and a lot of Tamagotchis were left over.",
+   "t": [46.92, 56.26]
+  },
+  {
+   "ja": "2004<ruby>年<rt>ねん</rt></ruby>に、<ruby>小学生<rt>しょうがくせい</rt></ruby>の<ruby>女<rt>おんな</rt></ruby>の<ruby>子<rt>こ</rt></ruby>のための<ruby>新<rt>あたら</rt></ruby>しいたまごっちが<ruby>出<rt>で</rt></ruby>て、また<ruby>人気<rt>にんき</rt></ruby>になりました。",
+   "zh": "2004年，面向小学女生的新款拓麻歌子推出，再次受到欢迎。",
+   "en": "In 2004, a new Tamagotchi for elementary school girls came out, and it became popular again.",
+   "t": [56.96, 67.61]
+  },
+  {
+   "ja": "1997<ruby>年<rt>ねん</rt></ruby>からは<ruby>外国<rt>がいこく</rt></ruby>でも<ruby>売<rt>う</rt></ruby>っていて、<ruby>今<rt>いま</rt></ruby>までに<ruby>約<rt>やく</rt></ruby>1<ruby>億個<rt>おくこ</rt></ruby><ruby>売<rt>う</rt></ruby>れました。",
+   "zh": "从1997年起也在海外销售，至今已卖出约1亿个。",
+   "en": "It has also been sold abroad since 1997, and about 100 million have been sold so far.",
+   "t": [68.31, 77.98]
+  },
+  {
+   "ja": "そのうち3<ruby>割<rt>わり</rt></ruby>は、<ruby>北<rt>きた</rt></ruby>アメリカや<ruby>中南米<rt>ちゅうなんべい</rt></ruby>で<ruby>売<rt>う</rt></ruby>れました。",
+   "zh": "其中3成是在北美和中南美卖出的。",
+   "en": "30% of them were sold in North America and Latin America.",
+   "t": [78.68, 85.5]
+  },
+  {
+   "ja": "22<ruby>日<rt>にち</rt></ruby>には、アメリカのニューヨークで、30<ruby>歳<rt>さい</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>を<ruby>祝<rt>いわ</rt></ruby>うイベントがありました。",
+   "zh": "22日，在美国纽约举办了庆祝它30岁生日的活动。",
+   "en": "On the 22nd, an event to celebrate its 30th birthday was held in New York in the United States.",
+   "t": [86.2, 96.02]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>には<ruby>昔<rt>むかし</rt></ruby>のたまごっちが<ruby>並<rt>なら</rt></ruby>んで、ファンが<ruby>長<rt>なが</rt></ruby>い<ruby>列<rt>れつ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "会场里摆放着过去的拓麻歌子，粉丝们排起了长队。",
+   "en": "Old Tamagotchis were lined up at the venue, and fans formed long lines.",
+   "t": [96.72, 104.68]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どものころに<ruby>遊<rt>あそ</rt></ruby>んだ<ruby>人<rt>ひと</rt></ruby>が<ruby>親<rt>おや</rt></ruby>になって、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>子<rt>こ</rt></ruby>どもに<ruby>買<rt>か</rt></ruby>うことも<ruby>増<rt>ふ</rt></ruby>えているそうです。",
+   "zh": "据说，小时候玩过的人当了父母后，给自己孩子买的情况也在增加。",
+   "en": "It is said that people who played with it as children have become parents, and more of them are buying it for their own children.",
+   "t": [105.38, 114.5]
+  }
+ ]
+}

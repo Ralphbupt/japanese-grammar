@@ -1,0 +1,87 @@
+{
+ "id": "ep225",
+ "lv": "N5-N4",
+ "date": "2026-10-16",
+ "title": "ドイツのデパートで日本のお米を試験販売",
+ "zh": "日本大米在德国百货公司试销",
+ "en": "Japanese rice goes on trial sale at a German department store",
+ "words": [
+  ["首都", "しゅと", "首都", "capital city"],
+  ["デパート", "でぱーと", "百货商店", "department store"],
+  ["試しに", "ためしに", "试着，尝试性地", "as a trial, to try"],
+  ["種類", "しゅるい", "种类", "kind, type"],
+  ["分ける", "わける", "分开，分成", "to divide, to split"],
+  ["やすい", "やすい", "容易……（接在动词后）", "easy to ~ (after a verb)"],
+  ["味", "あじ", "味道", "taste, flavor"],
+  ["比べる", "くらべる", "比较", "to compare"],
+  ["炊き方", "たきかた", "煮饭的方法", "how to cook rice"],
+  ["配る", "くばる", "分发", "to hand out"],
+  ["人気", "にんき", "人气，受欢迎", "popular, popularity"],
+  ["外国", "がいこく", "外国", "foreign country"],
+  ["輸出", "ゆしゅつ", "出口", "export"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["違う", "ちがう", "不同", "to be different"]
+ ],
+ "s": [
+  {
+   "ja": "ドイツの<ruby>首都<rt>しゅと</rt></ruby>ベルリンに、「カーデーヴェー」という<ruby>大<rt>おお</rt></ruby>きなデパートがあります。",
+   "zh": "德国首都柏林有一家叫“KaDeWe”的大型百货商店。",
+   "en": "In Berlin, the capital of Germany, there is a large department store called \"KaDeWe.\"",
+   "t": [18.04, 25.86]
+  },
+  {
+   "ja": "このデパートで、10<ruby>月<rt>がつ</rt></ruby>12<ruby>日<rt>にち</rt></ruby>から、<ruby>日本<rt>にほん</rt></ruby>のお<ruby>米<rt>こめ</rt></ruby>が<ruby>試<rt>ため</rt></ruby>しに<ruby>売<rt>う</rt></ruby>られています。",
+   "zh": "从10月12日起，这家百货商店正在试卖日本大米。",
+   "en": "At this department store, Japanese rice has been on trial sale since October 12.",
+   "t": [26.56, 35.11]
+  },
+  {
+   "ja": "<ruby>売<rt>う</rt></ruby>っているのは、<ruby>北海道<rt>ほっかいどう</rt></ruby>の「ゆめぴりか」や<ruby>新潟県<rt>にいがたけん</rt></ruby>の「コシヒカリ」など、6つの<ruby>種類<rt>しゅるい</rt></ruby>のお<ruby>米<rt>こめ</rt></ruby>です。",
+   "zh": "卖的是北海道的“梦美人”、新潟县的“越光”等6种大米。",
+   "en": "Six kinds of rice are being sold, including \"Yumepirika\" from Hokkaido and \"Koshihikari\" from Niigata Prefecture.",
+   "t": [35.81, 47.35]
+  },
+  {
+   "ja": "お<ruby>米<rt>こめ</rt></ruby>は<ruby>小<rt>ちい</rt></ruby>さいパックに<ruby>分<rt>わ</rt></ruby>けてあって、<ruby>買<rt>か</rt></ruby>いやすくなっています。",
+   "zh": "大米被分成小包装，方便购买。",
+   "en": "The rice is divided into small packs, making it easy to buy.",
+   "t": [48.05, 54.87]
+  },
+  {
+   "ja": "お<ruby>店<rt>みせ</rt></ruby>ではご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてみることができて、<ruby>家族<rt>かぞく</rt></ruby>で<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>たちが<ruby>味<rt>あじ</rt></ruby>を<ruby>比<rt>くら</rt></ruby>べていました。",
+   "zh": "在店里可以试吃米饭，全家一起来的人们在比较味道。",
+   "en": "At the store, people can taste cooked rice, and families who came were comparing the flavors.",
+   "t": [55.57, 64.71]
+  },
+  {
+   "ja": "お<ruby>米<rt>こめ</rt></ruby>の<ruby>炊<rt>た</rt></ruby>き<ruby>方<rt>かた</rt></ruby>を<ruby>説明<rt>せつめい</rt></ruby>する<ruby>紙<rt>かみ</rt></ruby>も<ruby>配<rt>くば</rt></ruby>っています。",
+   "zh": "店里还分发介绍煮饭方法的说明纸。",
+   "en": "The store is also handing out papers that explain how to cook rice.",
+   "t": [65.41, 71.12]
+  },
+  {
+   "ja": "ドイツでは<ruby>日本<rt>にほん</rt></ruby>の<ruby>料理<rt>りょうり</rt></ruby>が<ruby>人気<rt>にんき</rt></ruby>ですが、レストランでは<ruby>安<rt>やす</rt></ruby>い<ruby>外国<rt>がいこく</rt></ruby>のお<ruby>米<rt>こめ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うことが<ruby>多<rt>おお</rt></ruby>いです。",
+   "zh": "日本料理在德国很受欢迎，但餐厅里多使用便宜的外国大米。",
+   "en": "Japanese food is popular in Germany, but restaurants often use cheap foreign rice.",
+   "t": [71.82, 81.81]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の1<ruby>月<rt>がつ</rt></ruby>から8<ruby>月<rt>がつ</rt></ruby>までに、ドイツに<ruby>輸出<rt>ゆしゅつ</rt></ruby>した<ruby>日本<rt>にほん</rt></ruby>のお<ruby>米<rt>こめ</rt></ruby>は699トンで、<ruby>去年<rt>きょねん</rt></ruby>より15%<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "今年1月到8月，日本出口到德国的大米为699吨，比去年增加了15%。",
+   "en": "From January to August this year, Japan exported 699 tons of rice to Germany, up 15% from last year.",
+   "t": [82.51, 96.07]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>は、「ワインのように、<ruby>場所<rt>ばしょ</rt></ruby>によって<ruby>違<rt>ちが</rt></ruby>う<ruby>味<rt>あじ</rt></ruby>を<ruby>知<rt>し</rt></ruby>ってほしい」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "日方人员说：“希望大家像了解葡萄酒一样，知道不同产地有不同的味道。”",
+   "en": "A Japanese person said, \"Like wine, we want people to know that the taste differs depending on where it comes from.\"",
+   "t": [96.77, 106.01]
+  },
+  {
+   "ja": "お<ruby>米<rt>こめ</rt></ruby>を<ruby>売<rt>う</rt></ruby>るのは、10<ruby>月<rt>がつ</rt></ruby>24<ruby>日<rt>にち</rt></ruby>までです。",
+   "zh": "大米的销售将持续到10月24日。",
+   "en": "The rice will be sold until October 24.",
+   "t": [106.71, 112.44]
+  }
+ ]
+}

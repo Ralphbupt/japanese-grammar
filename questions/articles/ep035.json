@@ -1,0 +1,86 @@
+{
+ "id": "ep035",
+ "lv": "N4-N3",
+ "date": "2026-06-27",
+ "title": "台風8号が関東に上陸、阪神が4日ぶりに試合、東京市場で半導体株が下落",
+ "zh": "8号台风登陆关东、阪神时隔4天比赛、东京半导体股下跌",
+ "en": "Typhoon 8 hits Kanto, Hanshin plays after 4 days, chip stocks fall",
+ "words": [
+  ["上陸する", "じょうりくする", "登陆", "to make landfall; to land"],
+  ["各地", "かくち", "各地", "various places; many areas"],
+  ["警報", "けいほう", "警报", "warning; alarm"],
+  ["交通", "こうつう", "交通", "traffic; transportation"],
+  ["中止", "ちゅうし", "中止；取消", "cancellation; calling off"],
+  ["半導体", "はんどうたい", "半导体", "semiconductor"],
+  ["下がる", "さがる", "下跌；下降", "to fall; to drop; to go down"],
+  ["試合", "しあい", "比赛", "match; game"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>台風<rt>たいふう</rt></ruby>8<ruby>号<rt>ごう</rt></ruby>が<ruby>関東<rt>かんとう</rt></ruby>に<ruby>上陸<rt>じょうりく</rt></ruby>しました。",
+   "zh": "台风8号在关东登陆了。",
+   "en": "Typhoon No. 8 has made landfall in Kanto.",
+   "t": [23.82, 28.62]
+  },
+  {
+   "ja": "27<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>台風<rt>たいふう</rt></ruby>8<ruby>号<rt>ごう</rt></ruby>が<ruby>関東地方<rt>かんとうちほう</rt></ruby>に<ruby>上陸<rt>じょうりく</rt></ruby>し、<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>と<ruby>風<rt>かぜ</rt></ruby>をもたらしました。",
+   "zh": "27日早上，台风8号在关东地区登陆，带来了强雨和强风。",
+   "en": "On the morning of the 27th, Typhoon No. 8 made landfall in the Kanto region, bringing strong rain and wind.",
+   "t": [29.32, 39.5]
+  },
+  {
+   "ja": "そのあと、<ruby>台風<rt>たいふう</rt></ruby>7<ruby>号<rt>ごう</rt></ruby>も<ruby>近<rt>ちか</rt></ruby>づいて、<ruby>各地<rt>かくち</rt></ruby>で<ruby>大雨<rt>おおあめ</rt></ruby>になりました。",
+   "zh": "之后，台风7号也靠近了，各地下起了大雨。",
+   "en": "After that, Typhoon No. 7 also approached, and there was heavy rain in many areas.",
+   "t": [40.2, 47.71]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>大雨<rt>おおあめ</rt></ruby><ruby>警報<rt>けいほう</rt></ruby>を<ruby>出<rt>だ</rt></ruby>して、<ruby>注意<rt>ちゅうい</rt></ruby>を<ruby>呼<rt>よ</rt></ruby>びかけました。",
+   "zh": "气象厅发布了大雨警报，呼吁注意。",
+   "en": "The Japan Meteorological Agency issued heavy rain warnings and urged caution.",
+   "t": [48.41, 54.89]
+  },
+  {
+   "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>やバスが<ruby>止<rt>と</rt></ruby>まって、<ruby>交通<rt>こうつう</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きな<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "电车和巴士停运，对交通造成了很大影响。",
+   "en": "Trains and buses stopped, and there was a major impact on transportation.",
+   "t": [55.59, 62.1]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>のニュースです。プロ<ruby>野球<rt>やきゅう</rt></ruby>の<ruby>阪神<rt>はんしん</rt></ruby>の<ruby>試合<rt>しあい</rt></ruby>が、4<ruby>日<rt>よっか</rt></ruby>ぶりに<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "下一条新闻。职业棒球阪神队时隔4天举行了比赛。",
+   "en": "Next news. A Hanshin professional baseball game was played for the first time in 4 days.",
+   "t": [62.8, 71.87]
+  },
+  {
+   "ja": "<ruby>阪神<rt>はんしん</rt></ruby>は、<ruby>雨<rt>あめ</rt></ruby>のために3<ruby>試合<rt>しあい</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>で<ruby>中止<rt>ちゅうし</rt></ruby>になっていました。",
+   "zh": "阪神队因为下雨，连续3场比赛被取消了。",
+   "en": "Hanshin's games had been canceled three times in a row because of rain.",
+   "t": [72.57, 79.7]
+  },
+  {
+   "ja": "27<ruby>日<rt>にち</rt></ruby>、<ruby>阪神<rt>はんしん</rt></ruby>は<ruby>広島<rt>ひろしま</rt></ruby>と<ruby>試合<rt>しあい</rt></ruby>をして、<ruby>久<rt>ひさ</rt></ruby>しぶりにグラウンドに<ruby>立<rt>た</rt></ruby>ちました。",
+   "zh": "27日，阪神队与广岛队进行比赛，时隔多日再次站上了球场。",
+   "en": "On the 27th, Hanshin played against Hiroshima and took the field for the first time in a while.",
+   "t": [80.4, 89.08]
+  },
+  {
+   "ja": "<ruby>最後<rt>さいご</rt></ruby>のニュースです。<ruby>東京<rt>とうきょう</rt></ruby><ruby>株式市場<rt>かぶしきしじょう</rt></ruby>で、<ruby>半導体<rt>はんどうたい</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "最后一条新闻。东京股市中，半导体股大幅下跌。",
+   "en": "Last news. On the Tokyo stock market, semiconductor stocks fell sharply.",
+   "t": [89.78, 99.48]
+  },
+  {
+   "ja": "ハイテク<ruby>関連<rt>かんれん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>が、たくさん<ruby>売<rt>う</rt></ruby>られました。",
+   "zh": "高科技相关公司的股票被大量抛售。",
+   "en": "Shares of high-tech companies were sold in large amounts.",
+   "t": [100.18, 106.06]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>内需<rt>ないじゅ</rt></ruby><ruby>関連<rt>かんれん</rt></ruby>の<ruby>株<rt>かぶ</rt></ruby>は、<ruby>比較的<rt>ひかくてき</rt></ruby><ruby>安定<rt>あんてい</rt></ruby>していました。",
+   "zh": "另一方面，内需相关的股票则相对稳定。",
+   "en": "On the other hand, domestic demand-related stocks were relatively stable.",
+   "t": [106.76, 113.67]
+  }
+ ]
+}

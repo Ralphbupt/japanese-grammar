@@ -1,0 +1,90 @@
+{
+ "id": "ep235",
+ "lv": "N5-N4",
+ "date": "2026-10-21",
+ "title": "日本橋で「べったら市」、江戸時代から続く秋の市",
+ "zh": "日本桥举办江户时代延续至今的秋季“腌萝卜市”",
+ "en": "Nihonbashi holds Bettara Market, an autumn fair since the Edo period",
+ "words": [
+  ["開く", "ひらく", "举办，开", "to hold (an event), to open"],
+  ["続く", "つづく", "持续，延续", "to continue"],
+  ["祭り", "まつり", "祭典，节日", "festival"],
+  ["神社", "じんじゃ", "神社", "Shinto shrine"],
+  ["並ぶ", "ならぶ", "排列，排队", "to line up"],
+  ["毎年", "まいとし", "每年", "every year"],
+  ["人気", "にんき", "人气，受欢迎", "popularity"],
+  ["漬物", "つけもの", "腌菜，咸菜", "pickles"],
+  ["大根", "だいこん", "白萝卜", "daikon radish"],
+  ["砂糖", "さとう", "砂糖", "sugar"],
+  ["甘い", "あまい", "甜", "sweet"],
+  ["昔", "むかし", "从前，以前", "long ago"],
+  ["着物", "きもの", "和服", "kimono"],
+  ["名前", "なまえ", "名字", "name"],
+  ["夜", "よる", "晚上", "night"],
+  ["明かり", "あかり", "灯光，光亮", "light"],
+  ["小学生", "しょうがくせい", "小学生", "elementary school student"],
+  ["勉強", "べんきょう", "学习", "study"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>日本橋<rt>にほんばし</rt></ruby>で、19<ruby>日<rt>にち</rt></ruby>と<ruby>20日<rt>はつか</rt></ruby>、「べったら<ruby>市<rt>いち</rt></ruby>」が<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "19日と20日，东京日本桥举办了“浅渍萝卜集市（べったら市）”。",
+   "en": "On the 19th and 20th, the \"Bettara-ichi\" fair was held in Nihonbashi, Tokyo.",
+   "t": [17.66, 25.77]
+  },
+  {
+   "ja": "べったら<ruby>市<rt>いち</rt></ruby>は、<ruby>江戸時代<rt>えどじだい</rt></ruby>から<ruby>続<rt>つづ</rt></ruby>く、<ruby>秋<rt>あき</rt></ruby>のお<ruby>祭<rt>まつ</rt></ruby>りです。",
+   "zh": "べったら市是从江户时代延续下来的秋季祭典。",
+   "en": "Bettara-ichi is an autumn festival that has continued since the Edo period.",
+   "t": [26.47, 33.14]
+  },
+  {
+   "ja": "<ruby>宝田<rt>たからだ</rt></ruby><ruby>恵比寿<rt>えびす</rt></ruby><ruby>神社<rt>じんじゃ</rt></ruby>のまわりに、およそ500の<ruby>店<rt>みせ</rt></ruby>が<ruby>並<rt>なら</rt></ruby>びました。",
+   "zh": "宝田惠比寿神社周围排列着大约500家摊位。",
+   "en": "About 500 stalls lined up around Takarada Ebisu Shrine.",
+   "t": [33.84, 41.06]
+  },
+  {
+   "ja": "<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>2日間<rt>ふつかかん</rt></ruby>で、およそ10<ruby>万人<rt>まんにん</rt></ruby>が<ruby>来<rt>き</rt></ruby>ます。",
+   "zh": "每年两天里大约有10万人前来。",
+   "en": "Every year, about 100,000 people come over the two days.",
+   "t": [41.76, 48.12]
+  },
+  {
+   "ja": "いちばん<ruby>人気<rt>にんき</rt></ruby>があるのは、「べったら<ruby>漬<rt>づけ</rt></ruby>」という<ruby>漬物<rt>つけもの</rt></ruby>です。",
+   "zh": "最受欢迎的是一种叫“べったら渍”的腌菜。",
+   "en": "The most popular item is a pickle called \"bettara-zuke.\"",
+   "t": [48.82, 55.57]
+  },
+  {
+   "ja": "べったら<ruby>漬<rt>づけ</rt></ruby>は、<ruby>大根<rt>だいこん</rt></ruby>を<ruby>米<rt>こめ</rt></ruby>こうじや<ruby>砂糖<rt>さとう</rt></ruby>で<ruby>甘<rt>あま</rt></ruby>くした<ruby>漬物<rt>つけもの</rt></ruby>です。",
+   "zh": "べったら渍是用米曲和砂糖把萝卜腌甜的腌菜。",
+   "en": "Bettara-zuke is a pickle made of daikon radish sweetened with rice koji and sugar.",
+   "t": [56.27, 63.88]
+  },
+  {
+   "ja": "<ruby>昔<rt>むかし</rt></ruby>、<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>たちが、<ruby>大根<rt>だいこん</rt></ruby>をお<ruby>客<rt>きゃく</rt></ruby>さんの<ruby>着物<rt>きもの</rt></ruby>につけて、からかったそうです。",
+   "zh": "据说以前年轻人会把萝卜粘到客人的和服上，跟他们开玩笑。",
+   "en": "It is said that long ago, young people teased customers by sticking daikon onto their kimonos.",
+   "t": [64.58, 73.89]
+  },
+  {
+   "ja": "<ruby>着物<rt>きもの</rt></ruby>に「べったり」とつくので、「べったら<ruby>漬<rt>づけ</rt></ruby>」という<ruby>名前<rt>なまえ</rt></ruby>になったと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说因为会“黏糊糊地”粘在和服上，所以叫做“べったら渍”。",
+   "en": "It is said that because it stuck \"bettari\" to kimonos, it got the name \"bettara-zuke.\"",
+   "t": [74.59, 83.42]
+  },
+  {
+   "ja": "<ruby>夜<rt>よる</rt></ruby>は、1500<ruby>以上<rt>いじょう</rt></ruby>のちょうちんに<ruby>明<rt>あ</rt></ruby>かりがついて、とてもきれいです。",
+   "zh": "晚上，1500多个灯笼点亮，非常漂亮。",
+   "en": "At night, more than 1,500 paper lanterns are lit, and it is very beautiful.",
+   "t": [84.12, 92.4]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>中央区<rt>ちゅうおうく</rt></ruby>の<ruby>小学生<rt>しょうがくせい</rt></ruby>がべったら<ruby>漬<rt>づけ</rt></ruby>について<ruby>勉強<rt>べんきょう</rt></ruby>する<ruby>会<rt>かい</rt></ruby>も、<ruby>初<rt>はじ</rt></ruby>めて<ruby>開<rt>ひら</rt></ruby>かれました。",
+   "zh": "今年还第一次举办了让中央区小学生学习べったら渍的活动。",
+   "en": "This year, a session where elementary school students from Chuo Ward studied bettara-zuke was also held for the first time.",
+   "t": [93.1, 103.3]
+  }
+ ]
+}

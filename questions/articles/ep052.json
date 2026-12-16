@@ -1,0 +1,119 @@
+{
+ "id": "ep052",
+ "lv": "N4-N3",
+ "date": "2026-07-07",
+ "title": "リニア中央新幹線、静岡県の知事が県内での着工を容認　大井川の水めぐる問題に区切り、2036年の開業へ前進",
+ "zh": "静冈县知事同意中央磁悬浮新干线县内开工",
+ "en": "Shizuoka governor approves maglev work, a step toward 2036 opening",
+ "words": [
+  ["知事", "ちじ", "知事；县长", "governor (of a prefecture)"],
+  ["認める", "みとめる", "认可；承认", "to approve; to accept"],
+  ["結ぶ", "むすぶ", "连接；系", "to connect; to tie"],
+  ["磁石", "じしゃく", "磁铁", "magnet"],
+  ["浮かせる", "うかせる", "使浮起；抬起", "to make float; to lift"],
+  ["工事", "こうじ", "施工；工程", "construction work"],
+  ["路線", "ろせん", "线路；路线", "(train) line; route"],
+  ["流れる", "ながれる", "流动", "to flow"],
+  ["掘る", "ほる", "挖掘", "to dig"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["農業", "のうぎょう", "农业", "agriculture; farming"],
+  ["条件", "じょうけん", "条件", "condition; requirement"],
+  ["環境", "かんきょう", "环境", "environment"],
+  ["計画", "けいかく", "计划", "plan"],
+  ["進む", "すすむ", "前进；进展", "to advance; to move forward"],
+  ["開業", "かいぎょう", "开业；通车", "opening; start of service"],
+  ["見通し", "みとおし", "预期；展望", "outlook; prospect"]
+ ],
+ "s": [
+  {
+   "ja": "リニア<ruby>中央新幹線<rt>ちゅうおうしんかんせん</rt></ruby>について、<ruby>大<rt>おお</rt></ruby>きなニュースです。",
+   "zh": "关于磁悬浮中央新干线，有一条重大新闻。",
+   "en": "This is big news about the Chuo Shinkansen maglev line.",
+   "t": [23.68, 30.09]
+  },
+  {
+   "ja": "<ruby>静岡県<rt>しずおかけん</rt></ruby>の<ruby>鈴木<rt>すずき</rt></ruby><ruby>康友<rt>やすとも</rt></ruby><ruby>知事<rt>ちじ</rt></ruby>は<ruby>7日<rt>なのか</rt></ruby>、<ruby>県内<rt>けんない</rt></ruby>での<ruby>工事<rt>こうじ</rt></ruby>の<ruby>開始<rt>かいし</rt></ruby>を<ruby>認<rt>みと</rt></ruby>めると<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "静冈县的铃木康友知事在7日宣布，认可在县内开工。",
+   "en": "On the 7th, Shizuoka Governor Yasutomo Suzuki announced that he would approve the start of construction in the prefecture.",
+   "t": [30.79, 40.99]
+  },
+  {
+   "ja": "リニア<ruby>中央新幹線<rt>ちゅうおうしんかんせん</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>品川<rt>しながわ</rt></ruby>と、<ruby>愛知県<rt>あいちけん</rt></ruby>の<ruby>名古屋<rt>なごや</rt></ruby>を<ruby>結<rt>むす</rt></ruby>ぶ、<ruby>新<rt>あたら</rt></ruby>しい<ruby>鉄道<rt>てつどう</rt></ruby>です。",
+   "zh": "磁悬浮中央新干线是连接东京品川与爱知县名古屋的新铁路。",
+   "en": "The Chuo Shinkansen maglev is a new railway connecting Shinagawa in Tokyo and Nagoya in Aichi Prefecture.",
+   "t": [41.69, 52.87]
+  },
+  {
+   "ja": "<ruby>磁石<rt>じしゃく</rt></ruby>の<ruby>力<rt>ちから</rt></ruby>で<ruby>車体<rt>しゃたい</rt></ruby>を<ruby>浮<rt>う</rt></ruby>かせて<ruby>走<rt>はし</rt></ruby>るため、<ruby>時速<rt>じそく</rt></ruby>はおよそ500キロにもなります。",
+   "zh": "因为用磁铁的力量让车体浮起来行驶，时速可达约500公里。",
+   "en": "Because it runs with its body floating by the power of magnets, it can reach a speed of about 500 kilometers per hour.",
+   "t": [53.57, 62.57]
+  },
+  {
+   "ja": "<ruby>品川<rt>しながわ</rt></ruby>から<ruby>名古屋<rt>なごや</rt></ruby>までを、<ruby>最短<rt>さいたん</rt></ruby>で40<ruby>分<rt>ふん</rt></ruby>ほどで<ruby>結<rt>むす</rt></ruby>ぶ<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "计划以最短40分钟左右连接品川和名古屋。",
+   "en": "The plan is to connect Shinagawa and Nagoya in as little as about 40 minutes.",
+   "t": [63.27, 71.31]
+  },
+  {
+   "ja": "この<ruby>路線<rt>ろせん</rt></ruby>は、<ruby>東京<rt>とうきょう</rt></ruby>や<ruby>愛知<rt>あいち</rt></ruby>など、9つの<ruby>都県<rt>とけん</rt></ruby>を<ruby>通<rt>とお</rt></ruby>ります。",
+   "zh": "这条线路将经过东京、爱知等9个都县。",
+   "en": "This line passes through nine prefectures, including Tokyo and Aichi.",
+   "t": [72.01, 79.76]
+  },
+  {
+   "ja": "その<ruby>中<rt>なか</rt></ruby>で<ruby>静岡県<rt>しずおかけん</rt></ruby>だけが、これまで<ruby>工事<rt>こうじ</rt></ruby>を<ruby>認<rt>みと</rt></ruby>めていませんでした。",
+   "zh": "其中只有静冈县，此前一直没有认可施工。",
+   "en": "Among them, only Shizuoka Prefecture had not approved construction until now.",
+   "t": [80.46, 88.1]
+  },
+  {
+   "ja": "<ruby>一番<rt>いちばん</rt></ruby>の<ruby>問題<rt>もんだい</rt></ruby>は、<ruby>静岡県<rt>しずおかけん</rt></ruby>を<ruby>流<rt>なが</rt></ruby>れる<ruby>大井川<rt>おおいがわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>でした。",
+   "zh": "最大的问题是流经静冈县的大井川的水。",
+   "en": "The biggest issue was the water of the Oi River, which flows through Shizuoka Prefecture.",
+   "t": [88.8, 96.02]
+  },
+  {
+   "ja": "トンネルを<ruby>掘<rt>ほ</rt></ruby>る<ruby>工事<rt>こうじ</rt></ruby>で、<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>が<ruby>減<rt>へ</rt></ruby>るのではないかと、<ruby>心配<rt>しんぱい</rt></ruby>する<ruby>声<rt>こえ</rt></ruby>があったのです。",
+   "zh": "有人担心，挖隧道的施工会不会让河水减少。",
+   "en": "There were worries that tunnel digging might reduce the river's water.",
+   "t": [96.72, 106.01]
+  },
+  {
+   "ja": "<ruby>大井川<rt>おおいがわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>や、<ruby>農業<rt>のうぎょう</rt></ruby>に<ruby>使<rt>つか</rt></ruby>われています。",
+   "zh": "大井川的水被许多人的生活和农业所使用。",
+   "en": "The water of the Oi River is used for many people's daily lives and for farming.",
+   "t": [106.71, 114.72]
+  },
+  {
+   "ja": "JR<ruby>東海<rt>とうかい</rt></ruby>は、<ruby>地元<rt>じもと</rt></ruby>の10の<ruby>市<rt>し</rt></ruby>や<ruby>町<rt>まち</rt></ruby>で<ruby>住民<rt>じゅうみん</rt></ruby>への<ruby>説明会<rt>せつめいかい</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>き、6<ruby>月<rt>がつ</rt></ruby>22<ruby>日<rt>にち</rt></ruby>に<ruby>終<rt>お</rt></ruby>えました。",
+   "zh": "JR东海在当地10个市町举办了面向居民的说明会，并于6月22日结束。",
+   "en": "JR Central held briefings for residents in 10 local cities and towns, finishing on June 22nd.",
+   "t": [115.42, 127.21]
+  },
+  {
+   "ja": "<ruby>鈴木<rt>すずき</rt></ruby><ruby>知事<rt>ちじ</rt></ruby>は、<ruby>県<rt>けん</rt></ruby>とJR<ruby>東海<rt>とうかい</rt></ruby>が「<ruby>自然環境<rt>しぜんかんきょう</rt></ruby><ruby>保全<rt>ほぜん</rt></ruby><ruby>協定<rt>きょうてい</rt></ruby>」を<ruby>結<rt>むす</rt></ruby>ぶことを<ruby>条件<rt>じょうけん</rt></ruby>に、<ruby>工事<rt>こうじ</rt></ruby>を<ruby>認<rt>みと</rt></ruby>めました。",
+   "zh": "铃木知事以县与JR东海签订「自然环境保护协定」为条件，认可了施工。",
+   "en": "Governor Suzuki approved the construction on the condition that the prefecture and JR Central sign a \"natural environment conservation agreement.\"",
+   "t": [127.91, 140.12]
+  },
+  {
+   "ja": "これで、これまで<ruby>止<rt>と</rt></ruby>まっていた<ruby>計画<rt>けいかく</rt></ruby>が、<ruby>大<rt>おお</rt></ruby>きく<ruby>前<rt>まえ</rt></ruby>に<ruby>進<rt>すす</rt></ruby>むことになります。",
+   "zh": "这样一来，此前停滞的计划将大幅向前推进。",
+   "en": "With this, the plan, which had been stalled until now, will move forward greatly.",
+   "t": [140.82, 149.01]
+  },
+  {
+   "ja": "<ruby>品川<rt>しながわ</rt></ruby>と<ruby>名古屋<rt>なごや</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>の<ruby>開業<rt>かいぎょう</rt></ruby>は、<ruby>早<rt>はや</rt></ruby>くても2036<ruby>年<rt>ねん</rt></ruby>になる<ruby>見通<rt>みとお</rt></ruby>しです。",
+   "zh": "品川与名古屋之间的通车，预计最早也要到2036年。",
+   "en": "The opening between Shinagawa and Nagoya is expected to be 2036 at the earliest.",
+   "t": [149.71, 159.02]
+  },
+  {
+   "ja": "<ruby>将来<rt>しょうらい</rt></ruby>は、<ruby>名古屋<rt>なごや</rt></ruby>から<ruby>大阪<rt>おおさか</rt></ruby>まで<ruby>延<rt>の</rt></ruby>ばす<ruby>計画<rt>けいかく</rt></ruby>もあります。",
+   "zh": "将来还计划延伸到从名古屋到大阪。",
+   "en": "In the future, there is also a plan to extend it from Nagoya to Osaka.",
+   "t": [159.72, 166.61]
+  }
+ ]
+}

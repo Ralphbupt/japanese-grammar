@@ -1,0 +1,95 @@
+{
+ "id": "ep157",
+ "lv": "N5-N4",
+ "date": "2026-09-12",
+ "title": "アップルが新しいiPhoneを発表、初の折りたたみモデルも",
+ "zh": "苹果发布新款iPhone 首款折叠机型亮相",
+ "en": "Apple unveils new iPhones, including its first foldable model",
+ "words": [
+  ["アップル", "アップル", "苹果公司", "Apple (the company)"],
+  ["発表する", "はっぴょうする", "发布", "to announce"],
+  ["新しい", "あたらしい", "新的", "new"],
+  ["モデル", "モデル", "型号", "model"],
+  ["カメラ", "カメラ", "相机", "camera"],
+  ["電池", "でんち", "电池", "battery"],
+  ["前", "まえ", "之前", "before, previous"],
+  ["値段", "ねだん", "价格", "price"],
+  ["円", "えん", "日元", "yen"],
+  ["予約", "よやく", "预约", "reservation, pre-order"],
+  ["夜", "よる", "夜晚", "night"],
+  ["始まる", "はじまる", "开始", "to begin"],
+  ["発売", "はつばい", "发售", "release, going on sale"],
+  ["今年", "ことし", "今年", "this year"],
+  ["初めて", "はじめて", "第一次", "for the first time"],
+  ["折りたたみ", "おりたたみ", "折叠", "folding"],
+  ["名前", "なまえ", "名字", "name"],
+  ["本", "ほん", "书", "book"],
+  ["開く", "ひらく", "打开", "to open"],
+  ["画面", "がめん", "屏幕", "screen"],
+  ["タブレット", "タブレット", "平板电脑", "tablet"],
+  ["大きい", "おおきい", "大", "big"],
+  ["閉じる", "とじる", "合上", "to close"],
+  ["外", "そと", "外面", "outside"],
+  ["使う", "つかう", "使用", "to use"],
+  ["重さ", "おもさ", "重量", "weight"],
+  ["予定", "よてい", "预定", "plan, schedule"],
+  ["今まで", "いままで", "至今", "until now"],
+  ["小さい", "ちいさい", "小", "small"]
+ ],
+ "s": [
+  {
+   "ja": "アメリカのアップルが、9<ruby>月<rt>がつ</rt></ruby><ruby>10日<rt>とおか</rt></ruby>、<ruby>新<rt>あたら</rt></ruby>しいiPhoneを<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "9月10日，美国苹果公司发布了新款iPhone。",
+   "en": "On September 10th, America's Apple announced new iPhones.",
+   "t": [19.72, 27.78]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいモデルは、「iPhone 18 Pro」と「iPhone 18 Pro Max」です。カメラと<ruby>電池<rt>でんち</rt></ruby>が、<ruby>前<rt>まえ</rt></ruby>のモデルより<ruby>良<rt>よ</rt></ruby>くなりました。",
+   "zh": "新机型是“iPhone 18 Pro”和“iPhone 18 Pro Max”，相机和电池比之前的型号更好了。",
+   "en": "The new models are the \"iPhone 18 Pro\" and the \"iPhone 18 Pro Max.\" The camera and battery are better than in the previous models.",
+   "t": [28.48, 42.76]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>での<ruby>値段<rt>ねだん</rt></ruby>は、iPhone 18 Proが21<ruby>万<rt>まん</rt></ruby>9800<ruby>円<rt>えん</rt></ruby>からです。iPhone 18 Pro Maxは23<ruby>万<rt>まん</rt></ruby>9800<ruby>円<rt>えん</rt></ruby>からです。",
+   "zh": "在日本，iPhone 18 Pro售价21万9800日元起，iPhone 18 Pro Max售价23万9800日元起。",
+   "en": "In Japan, the iPhone 18 Pro starts at 219,800 yen. The iPhone 18 Pro Max starts at 239,800 yen.",
+   "t": [43.46, 60.1]
+  },
+  {
+   "ja": "<ruby>予約<rt>よやく</rt></ruby>は9<ruby>月<rt>がつ</rt></ruby>12<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。<ruby>発売<rt>はつばい</rt></ruby>は9<ruby>月<rt>がつ</rt></ruby>18<ruby>日<rt>にち</rt></ruby>です。",
+   "zh": "预约从9月12日晚上开始，9月18日正式发售。",
+   "en": "Pre-orders start on the evening of September 12th. They go on sale on September 18th.",
+   "t": [60.8, 70.85]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>初<rt>はじ</rt></ruby>めての<ruby>折<rt>お</rt></ruby>りたたみのiPhoneも<ruby>発表<rt>はっぴょう</rt></ruby>されました。<ruby>名前<rt>なまえ</rt></ruby>は「iPhone Duo」です。",
+   "zh": "今年还发布了首款折叠iPhone，名字叫“iPhone Duo”。",
+   "en": "This year, the first foldable iPhone was also announced. It is called the \"iPhone Duo.\"",
+   "t": [71.55, 82.52]
+  },
+  {
+   "ja": "iPhone Duoは、<ruby>本<rt>ほん</rt></ruby>のように<ruby>開<rt>ひら</rt></ruby>きます。<ruby>開<rt>ひら</rt></ruby>くと、<ruby>画面<rt>がめん</rt></ruby>は7.6インチで、タブレットのように<ruby>大<rt>おお</rt></ruby>きくなります。",
+   "zh": "iPhone Duo像书一样打开。打开后屏幕为7.6英寸，变得像平板电脑一样大。",
+   "en": "The iPhone Duo opens like a book. When opened, the screen is 7.6 inches, as large as a tablet.",
+   "t": [83.22, 96.32]
+  },
+  {
+   "ja": "<ruby>閉<rt>と</rt></ruby>じているときは、<ruby>外<rt>そと</rt></ruby>の5.4インチの<ruby>画面<rt>がめん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>います。<ruby>重<rt>おも</rt></ruby>さは254グラムです。",
+   "zh": "合上时使用外侧5.4英寸的屏幕，重量为254克。",
+   "en": "When it is closed, you use the 5.4-inch outer screen. It weighs 254 grams.",
+   "t": [97.02, 108.26]
+  },
+  {
+   "ja": "iPhone Duoの<ruby>値段<rt>ねだん</rt></ruby>は36<ruby>万<rt>まん</rt></ruby>4800<ruby>円<rt>えん</rt></ruby>からです。<ruby>発売<rt>はつばい</rt></ruby>は10<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "iPhone Duo售价36万4800日元起，预定10月23日发售。",
+   "en": "The iPhone Duo starts at 364,800 yen. It is scheduled to go on sale on October 23rd.",
+   "t": [108.96, 121.44]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しいiPhoneでは、<ruby>今<rt>いま</rt></ruby>までの<ruby>小<rt>ちい</rt></ruby>さいSIMカードが<ruby>使<rt>つか</rt></ruby>えません。「eSIM」だけを<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "新款iPhone不能使用以往的小SIM卡，只能使用“eSIM”。",
+   "en": "The new iPhones cannot use the small SIM cards used until now. They use only \"eSIM.\"",
+   "t": [122.14, 133.06]
+  }
+ ]
+}

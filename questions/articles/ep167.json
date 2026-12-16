@@ -1,0 +1,92 @@
+{
+ "id": "ep167",
+ "lv": "N5-N4",
+ "date": "2026-09-17",
+ "title": "太平洋クロマグロの漁獲枠、25%の拡大が決まる",
+ "zh": "太平洋蓝鳍金枪鱼捕捞配额确定扩大25%",
+ "en": "Pacific bluefin tuna catch quota to be raised 25%",
+ "words": [
+  ["クロマグロ", "クロマグロ", "蓝鳍金枪鱼", "Pacific bluefin tuna"],
+  ["人気", "にんき", "受欢迎", "popular"],
+  ["太平洋", "たいへいよう", "太平洋", "the Pacific Ocean"],
+  ["量", "りょう", "数量", "amount, quantity"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["決まる", "きまる", "定下来", "to be decided"],
+  ["話し合う", "はなしあう", "商谈", "to discuss"],
+  ["国際会議", "こくさいかいぎ", "国际会议", "international conference"],
+  ["参加", "さんか", "参加", "participation"],
+  ["以上", "いじょう", "以上", "or more, and over"],
+  ["漁獲枠", "ぎょかくわく", "捕捞配额", "catch quota"],
+  ["増やす", "ふやす", "使增加", "to increase (something)"],
+  ["ルール", "ルール", "规则", "rule"],
+  ["取りすぎ", "とりすぎ", "过度捕捞", "catching too many, overfishing"],
+  ["原因", "げんいん", "原因", "cause, reason"],
+  ["協力", "きょうりょく", "合作", "cooperation"],
+  ["厳しい", "きびしい", "严格", "strict"],
+  ["制限", "せいげん", "限制", "limit, restriction"],
+  ["結果", "けっか", "结果", "result"],
+  ["回復", "かいふく", "恢复", "recovery"],
+  ["刺身", "さしみ", "生鱼片", "thinly sliced raw fish"],
+  ["欠かせない", "かかせない", "不可缺少", "indispensable, essential"],
+  ["値段", "ねだん", "价格", "price"],
+  ["安い", "やすい", "便宜", "cheap"],
+  ["漁師", "りょうし", "渔民", "fisherman"],
+  ["喜ぶ", "よろこぶ", "高兴", "to be happy, to be pleased"]
+ ],
+ "s": [
+  {
+   "ja": "お<ruby>寿司<rt>すし</rt></ruby>で<ruby>人気<rt>にんき</rt></ruby>の<ruby>魚<rt>さかな</rt></ruby>、クロマグロのニュースです。<ruby>来年<rt>らいねん</rt></ruby>から、<ruby>太平洋<rt>たいへいよう</rt></ruby>で<ruby>取<rt>と</rt></ruby>ってもいいクロマグロの<ruby>量<rt>りょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えることが<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "寿司中很受欢迎的鱼——蓝鳍金枪鱼的新闻。从明年开始，太平洋允许捕捞的蓝鳍金枪鱼数量将会增加。",
+   "en": "This is news about Pacific bluefin tuna, a popular fish for sushi. It has been decided that the amount of bluefin tuna that can be caught in the Pacific Ocean will increase from next year.",
+   "t": [23.08, 37.12]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>、<ruby>太平洋<rt>たいへいよう</rt></ruby>のマグロについて<ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>う<ruby>国際会議<rt>こくさいかいぎ</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれました。<ruby>日本<rt>にほん</rt></ruby>やアメリカなど、たくさんの<ruby>国<rt>くに</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>しました。",
+   "zh": "9月，讨论太平洋金枪鱼问题的国际会议召开了。日本、美国等许多国家参加了会议。",
+   "en": "In September, an international meeting was held to discuss tuna in the Pacific Ocean. Many countries, including Japan and the United States, took part.",
+   "t": [37.82, 52.27]
+  },
+  {
+   "ja": "<ruby>会議<rt>かいぎ</rt></ruby>では、30キロ<ruby>以上<rt>いじょう</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きいクロマグロの「<ruby>漁獲<rt>ぎょかく</rt></ruby><ruby>枠<rt>わく</rt></ruby>」を、25%<ruby>増<rt>ふ</rt></ruby>やすことが<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "会议决定，把30公斤以上的大型蓝鳍金枪鱼的\"捕捞配额\"增加25%。",
+   "en": "At the meeting, it was decided to increase the \"catch quota\" for large bluefin tuna weighing 30 kilograms or more by 25%.",
+   "t": [52.97, 64.54]
+  },
+  {
+   "ja": "<ruby>漁獲<rt>ぎょかく</rt></ruby><ruby>枠<rt>わく</rt></ruby>は、「<ruby>取<rt>と</rt></ruby>ってもいい<ruby>魚<rt>さかな</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>」のことです。<ruby>魚<rt>さかな</rt></ruby>を<ruby>取<rt>と</rt></ruby>りすぎないためのルールです。",
+   "zh": "捕捞配额就是\"允许捕捞的鱼的数量\"，是防止过度捕捞的规则。",
+   "en": "A catch quota is \"the amount of fish that is allowed to be caught.\" It is a rule to prevent overfishing.",
+   "t": [65.24, 75.72]
+  },
+  {
+   "ja": "クロマグロは、<ruby>昔<rt>むかし</rt></ruby>、<ruby>取<rt>と</rt></ruby>りすぎが<ruby>原因<rt>げんいん</rt></ruby>で、<ruby>数<rt>かず</rt></ruby>がとても<ruby>少<rt>すく</rt></ruby>なくなりました。",
+   "zh": "过去，由于过度捕捞，蓝鳍金枪鱼的数量变得非常少。",
+   "en": "In the past, the number of bluefin tuna became very small because of overfishing.",
+   "t": [76.42, 85.16]
+  },
+  {
+   "ja": "そのため、2015<ruby>年<rt>ねん</rt></ruby>から、<ruby>世界<rt>せかい</rt></ruby>の<ruby>国々<rt>くにぐに</rt></ruby>が<ruby>協力<rt>きょうりょく</rt></ruby>して、<ruby>取<rt>と</rt></ruby>る<ruby>量<rt>りょう</rt></ruby>を<ruby>厳<rt>きび</rt></ruby>しく<ruby>制限<rt>せいげん</rt></ruby>してきました。",
+   "zh": "因此，从2015年开始，世界各国合作，一直严格限制捕捞数量。",
+   "en": "For that reason, since 2015, countries around the world have worked together to strictly limit the amount caught.",
+   "t": [85.86, 96.83]
+  },
+  {
+   "ja": "その<ruby>結果<rt>けっか</rt></ruby>、クロマグロの<ruby>数<rt>かず</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>しずつ<ruby>増<rt>ふ</rt></ruby>えて、<ruby>今<rt>いま</rt></ruby>は<ruby>元気<rt>げんき</rt></ruby>に<ruby>回復<rt>かいふく</rt></ruby>しています。",
+   "zh": "结果，蓝鳍金枪鱼的数量一点点增加，现在已经恢复了元气。",
+   "en": "As a result, the number of bluefin tuna has gradually increased, and it is now recovering well.",
+   "t": [97.53, 106.91]
+  },
+  {
+   "ja": "<ruby>日本人<rt>にほんじん</rt></ruby>は、<ruby>世界<rt>せかい</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby>たくさんクロマグロを<ruby>食<rt>た</rt></ruby>べます。マグロは、お<ruby>寿司<rt>すし</rt></ruby>や<ruby>刺身<rt>さしみ</rt></ruby>に<ruby>欠<rt>か</rt></ruby>かせない<ruby>魚<rt>さかな</rt></ruby>です。",
+   "zh": "日本人吃的蓝鳍金枪鱼是世界上最多的。金枪鱼是寿司和生鱼片不可缺少的鱼。",
+   "en": "Japanese people eat the most bluefin tuna in the world. Tuna is an essential fish for sushi and sashimi.",
+   "t": [107.61, 120.19]
+  },
+  {
+   "ja": "<ruby>漁獲<rt>ぎょかく</rt></ruby><ruby>枠<rt>わく</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えると、マグロの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>安<rt>やす</rt></ruby>くなるかもしれません。<ruby>漁師<rt>りょうし</rt></ruby>さんたちも、このニュースを<ruby>喜<rt>よろこ</rt></ruby>んでいます。",
+   "zh": "如果捕捞配额增加，金枪鱼的价格也许会变便宜。渔民们也为这个消息感到高兴。",
+   "en": "If the catch quota increases, tuna prices may go down. Fishermen are also happy about this news.",
+   "t": [120.89, 133.58]
+  }
+ ]
+}

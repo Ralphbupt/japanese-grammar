@@ -1,0 +1,203 @@
+{
+ "id": "nh032",
+ "lv": "N3-N2",
+ "date": "2026-12-07",
+ "title": "お米は3割安いのに、もちは15%高い　正月前に値段が「逆転」",
+ "zh": "大米便宜三成，年糕却贵15%",
+ "en": "Rice is 30% cheaper, but mochi costs 15% more before New Year",
+ "words": [
+  ["下げ幅", "さげはば", "降幅", "size of a drop (in price)"],
+  ["原料", "げんりょう", "原料", "raw material"],
+  ["農家", "のうか", "农户", "farmer, farming household"],
+  ["もうかる", "もうかる", "赚钱", "to be profitable, to make money"],
+  ["値上がり", "ねあがり", "涨价", "price rise"],
+  ["落ち着く", "おちつく", "稳定下来", "to settle down, to calm down"],
+  ["欠かせない", "かかせない", "必不可少", "indispensable, a must"],
+  ["響く", "ひびく", "产生影响", "to have an effect on, to echo"]
+ ],
+ "talk": 15,
+ "quiz": [
+  [
+   "10月の消費者物価指数で、もちの値段はどうなりましたか。",
+   "15.1%上がりました。お米は33.8%下がりました。"
+  ],
+  [
+   "もち米が少なくなったのは、なぜですか。",
+   "お米の値段が高くなって、もち米の田んぼをふだんのお米に変えた農家が多かったからです。"
+  ],
+  [
+   "専門家は、来年のもち米の値段をどう見ていますか。",
+   "もち米を作る農家がまた増えて、値段は落ち着いていくと見ています。"
+  ]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>正月<rt>しょうがつ</rt></ruby>を<ruby>前<rt>まえ</rt></ruby>に、もちの<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いままになっています。",
+   "zh": "新年将至，年糕的价格居高不下。",
+   "en": "With New Year approaching, mochi prices are staying high.",
+   "t": [14.33, 18.33]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>の<ruby>消費者<rt>しょうひしゃ</rt></ruby><ruby>物価<rt>ぶっか</rt></ruby><ruby>指数<rt>しすう</rt></ruby>で、お<ruby>米<rt>こめ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>は、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>月<rt>がつ</rt></ruby>より33.8%<ruby>下<rt>さ</rt></ruby>がりました。",
+   "zh": "在10月的消费者物价指数中，大米价格比去年同月下降了33.8%。",
+   "en": "In the consumer price index for October, rice prices fell 33.8% from the same month last year.",
+   "t": [19.43, 27.13]
+  },
+  {
+   "ja": "この<ruby>下<rt>さ</rt></ruby>げ<ruby>幅<rt>はば</rt></ruby>は、これまでで<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きくなりました。",
+   "zh": "这个降幅是有史以来最大的。",
+   "en": "That was the biggest drop on record.",
+   "t": [28.23, 31.63]
+  },
+  {
+   "ja": "ところが、もちは<ruby>反対<rt>はんたい</rt></ruby>に、15.1%も<ruby>上<rt>あ</rt></ruby>がりました。",
+   "zh": "然而，年糕却反过来上涨了15.1%。",
+   "en": "Mochi, however, went the other way, rising as much as 15.1%.",
+   "t": [32.43, 37.13]
+  },
+  {
+   "ja": "<ruby>主<rt>おも</rt></ruby>な<ruby>原因<rt>げんいん</rt></ruby>は、もちの<ruby>原料<rt>げんりょう</rt></ruby>になる「もち<ruby>米<rt>ごめ</rt></ruby>」が<ruby>少<rt>すく</rt></ruby>なくなったことです。",
+   "zh": "主要原因是做年糕的原料“糯米”变少了。",
+   "en": "The main reason is that there is less glutinous rice, the raw material for mochi.",
+   "t": [38.23, 43.13]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>は「<ruby>令和<rt>れいわ</rt></ruby>のコメ<ruby>騒動<rt>そうどう</rt></ruby>」で、ふだん<ruby>食<rt>た</rt></ruby>べるお<ruby>米<rt>こめ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、とても<ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "去年因为“令和米骚动”，日常吃的大米价格变得非常高。",
+   "en": "Last year, during the Reiwa rice crisis, the price of everyday rice became very high.",
+   "t": [44.13, 49.83]
+  },
+  {
+   "ja": "そのため、もち<ruby>米<rt>ごめ</rt></ruby>の<ruby>田<rt>た</rt></ruby>んぼを、よりもうかるふだんのお<ruby>米<rt>こめ</rt></ruby>に<ruby>変<rt>か</rt></ruby>えた<ruby>農家<rt>のうか</rt></ruby>が<ruby>多<rt>おお</rt></ruby>かったということです。",
+   "zh": "因此，据说很多农户把种糯米的田改种了更赚钱的普通大米。",
+   "en": "Because of that, many farmers reportedly switched their glutinous rice paddies to more profitable everyday rice.",
+   "t": [50.93, 57.13]
+  },
+  {
+   "ja": "<ruby>国<rt>くに</rt></ruby>の<ruby>検査<rt>けんさ</rt></ruby>によりますと、<ruby>去年<rt>きょねん</rt></ruby>とれたもち<ruby>米<rt>ごめ</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>の<ruby>年<rt>とし</rt></ruby>より、およそ12%<ruby>少<rt>すく</rt></ruby>なくなりました。",
+   "zh": "根据国家的检查数据，去年收获的糯米比前一年减少了约12%。",
+   "en": "According to government inspections, last year's glutinous rice crop was about 12% smaller than the year before.",
+   "t": [58.33, 65.23]
+  },
+  {
+   "ja": "もち<ruby>米<rt>ごめ</rt></ruby>は、お<ruby>米<rt>こめ</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>の4%ほどしか<ruby>作<rt>つく</rt></ruby>られていないため、<ruby>少<rt>すこ</rt></ruby>し<ruby>減<rt>へ</rt></ruby>っただけでも、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きく<ruby>上<rt>あ</rt></ruby>がります。",
+   "zh": "糯米只占大米总产量的4%左右，所以哪怕只减少一点，价格也会大幅上涨。",
+   "en": "Glutinous rice makes up only about 4% of all rice grown, so even a small drop sends prices up sharply.",
+   "t": [66.33, 73.93]
+  },
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>・<ruby>台東区<rt>たいとうく</rt></ruby>のもち<ruby>専門店<rt>せんもんてん</rt></ruby>では、もち<ruby>米<rt>ごめ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が、いつもの<ruby>年<rt>とし</rt></ruby>より2<ruby>割<rt>わり</rt></ruby>ほど<ruby>上<rt>あ</rt></ruby>がったということです。",
+   "zh": "据说东京台东区的一家年糕专卖店，糯米价格比往年上涨了两成左右。",
+   "en": "At a mochi shop in Taito Ward, Tokyo, glutinous rice reportedly costs about 20% more than in a usual year.",
+   "t": [74.93, 82.23]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>の<ruby>代表<rt>だいひょう</rt></ruby>は「のりやダイコンも<ruby>値上<rt>ねあ</rt></ruby>がりして、<ruby>本当<rt>ほんとう</rt></ruby>にきついです」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "店主说：“海苔和萝卜也涨价了，真的很吃力。”",
+   "en": "The shop's owner said, \"Seaweed and daikon radish have gone up too. It's really tough.\"",
+   "t": [83.23, 88.83]
+  },
+  {
+   "ja": "<ruby>奈良市<rt>ならし</rt></ruby>の<ruby>和菓子<rt>わがし</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>でも、もち<ruby>米<rt>ごめ</rt></ruby>を<ruby>買<rt>か</rt></ruby>う<ruby>値段<rt>ねだん</rt></ruby>が<ruby>例年<rt>れいねん</rt></ruby>のおよそ1.5<ruby>倍<rt>ばい</rt></ruby>になり、<ruby>商品<rt>しょうひん</rt></ruby>を<ruby>値上<rt>ねあ</rt></ruby>げしました。",
+   "zh": "奈良市的一家和果子店，糯米进货价也涨到往年的约1.5倍，只好给商品涨价。",
+   "en": "At a Japanese sweets shop in Nara City, too, the price of buying glutinous rice rose to about 1.5 times the usual, and the shop raised its prices.",
+   "t": [90.13, 97.53]
+  },
+  {
+   "ja": "<ruby>専門家<rt>せんもんか</rt></ruby>は、<ruby>来年<rt>らいねん</rt></ruby>はもち<ruby>米<rt>ごめ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>農家<rt>のうか</rt></ruby>がまた<ruby>増<rt>ふ</rt></ruby>えて、<ruby>値段<rt>ねだん</rt></ruby>は<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いていくと<ruby>見<rt>み</rt></ruby>ています。",
+   "zh": "专家认为，明年种糯米的农户会再度增加，价格会逐渐稳定下来。",
+   "en": "Experts expect more farmers to grow glutinous rice again next year, and prices to settle down.",
+   "t": [98.73, 104.83]
+  },
+  {
+   "ja": "ただ、<ruby>切<rt>き</rt></ruby>りもちなどは、<ruby>作<rt>つく</rt></ruby>ったり<ruby>運<rt>はこ</rt></ruby>んだりするお<ruby>金<rt>かね</rt></ruby>も<ruby>上<rt>あ</rt></ruby>がっているため、<ruby>店<rt>みせ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>はあまり<ruby>下<rt>さ</rt></ruby>がらないかもしれないということです。",
+   "zh": "不过，切块年糕等产品的生产和运输成本也在上涨，所以店里的价格可能不会怎么下降。",
+   "en": "However, for products like cut mochi, the costs of making and transporting them are also rising, so store prices may not come down much.",
+   "t": [105.53, 113.83]
+  },
+  {
+   "ja": "メーカーからは、<ruby>高<rt>たか</rt></ruby>い<ruby>値段<rt>ねだん</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いて、もちを<ruby>買<rt>か</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>が<ruby>減<rt>へ</rt></ruby>る「もち<ruby>離<rt>はな</rt></ruby>れ」を<ruby>心配<rt>しんぱい</rt></ruby>する<ruby>声<rt>こえ</rt></ruby>も<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "厂家也担心，价格持续走高会让买年糕的人减少，出现“远离年糕”的现象。",
+   "en": "Makers are also voicing concern about people turning away from mochi and buying less of it if prices stay high.",
+   "t": [114.83, 121.43]
+  },
+  {
+   "ja": "お<ruby>米<rt>こめ</rt></ruby>は<ruby>安<rt>やす</rt></ruby>くなったのに、おもちは<ruby>高<rt>たか</rt></ruby>くなった。<ruby>少<rt>すこ</rt></ruby>し<ruby>不思議<rt>ふしぎ</rt></ruby>な<ruby>話<rt>はなし</rt></ruby>ですね。",
+   "zh": "大米便宜了，年糕却贵了。这事有点不可思议吧。",
+   "en": "Rice got cheaper, but mochi got more expensive. It's a bit of a puzzle, isn't it?",
+   "t": [123.32, 128.72]
+  },
+  {
+   "ja": "おもちはお<ruby>米<rt>こめ</rt></ruby>からできていますが、ふだん<ruby>食<rt>た</rt></ruby>べるお<ruby>米<rt>こめ</rt></ruby>とは、<ruby>違<rt>ちが</rt></ruby>う<ruby>種類<rt>しゅるい</rt></ruby>のお<ruby>米<rt>こめ</rt></ruby>です。",
+   "zh": "年糕是用米做的，但和平时吃的米不是同一个品种。",
+   "en": "Mochi is made from rice, but it's a different kind of rice from the one we usually eat.",
+   "t": [129.92, 135.02]
+  },
+  {
+   "ja": "<ruby>去年<rt>きょねん</rt></ruby>、ふだんのお<ruby>米<rt>こめ</rt></ruby>がとても<ruby>高<rt>た</rt></ruby>かったとき、<ruby>多<rt>おお</rt></ruby>くの<ruby>農家<rt>のうか</rt></ruby>は、もうかるほうを<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "去年普通大米价格很高的时候，很多农户选择种更赚钱的那种。",
+   "en": "Last year, when everyday rice was very expensive, many farmers grew the one that paid better.",
+   "t": [136.02, 141.42]
+  },
+  {
+   "ja": "<ruby>農家<rt>のうか</rt></ruby>にとっては、<ruby>自然<rt>しぜん</rt></ruby>な<ruby>選<rt>えら</rt></ruby>び<ruby>方<rt>かた</rt></ruby>だったと<ruby>言<rt>い</rt></ruby>えます。",
+   "zh": "对农户来说，这可以说是很自然的选择。",
+   "en": "For farmers, you could say that was a natural choice.",
+   "t": [142.42, 145.52]
+  },
+  {
+   "ja": "その<ruby>結果<rt>けっか</rt></ruby>、<ruby>今度<rt>こんど</rt></ruby>は、もち<ruby>米<rt>ごめ</rt></ruby>が<ruby>足<rt>た</rt></ruby>りなくなったのです。",
+   "zh": "结果，这次轮到糯米不够了。",
+   "en": "As a result, this time it was glutinous rice that ran short.",
+   "t": [146.42, 149.62]
+  },
+  {
+   "ja": "もち<ruby>米<rt>ごめ</rt></ruby>は、もともと<ruby>作<rt>つく</rt></ruby>られる<ruby>量<rt>りょう</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ないので、1<ruby>割<rt>わり</rt></ruby>ちょっと<ruby>減<rt>へ</rt></ruby>っただけでも、<ruby>値段<rt>ねだん</rt></ruby>に<ruby>大<rt>おお</rt></ruby>きく<ruby>響<rt>ひび</rt></ruby>きます。",
+   "zh": "糯米本来产量就少，所以哪怕只减少一成多，也会对价格产生很大影响。",
+   "en": "Only a small amount of glutinous rice is grown to begin with, so even a drop of just over 10% has a big effect on the price.",
+   "t": [150.72, 156.92]
+  },
+  {
+   "ja": "しかも、<ruby>切<rt>き</rt></ruby>りもちのような<ruby>商品<rt>しょうひん</rt></ruby>は、<ruby>前<rt>まえ</rt></ruby>に<ruby>高<rt>たか</rt></ruby>く<ruby>買<rt>か</rt></ruby>ったもち<ruby>米<rt>ごめ</rt></ruby>で<ruby>作<rt>つく</rt></ruby>るので、<ruby>値上<rt>ねあ</rt></ruby>がりが<ruby>遅<rt>おく</rt></ruby>れてやってきます。",
+   "zh": "而且，像切块年糕这样的商品，是用之前高价买进的糯米做的，所以涨价会晚一步到来。",
+   "en": "What's more, products like cut mochi are made from glutinous rice bought earlier at high prices, so the price rise arrives late.",
+   "t": [157.72, 164.72]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>のお<ruby>正月<rt>しょうがつ</rt></ruby>には、お<ruby>雑煮<rt>ぞうに</rt></ruby>や<ruby>鏡<rt>かがみ</rt></ruby>もちなど、おもちが<ruby>欠<rt>か</rt></ruby>かせません。",
+   "zh": "在日本的新年，杂煮和镜饼等年糕是必不可少的。",
+   "en": "At New Year in Japan, mochi is a must, in dishes like ozoni soup and in kagami mochi decorations.",
+   "t": [165.52, 170.02]
+  },
+  {
+   "ja": "ちょうど、おもちが<ruby>一番<rt>いちばん</rt></ruby><ruby>売<rt>う</rt></ruby>れる<ruby>時期<rt>じき</rt></ruby>に、<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いわけです。",
+   "zh": "也就是说，正好在年糕最畅销的时候，价格偏偏很高。",
+   "en": "So prices are high right at the time of year when mochi sells best.",
+   "t": [170.92, 174.02]
+  },
+  {
+   "ja": "<ruby>一<rt>ひと</rt></ruby>つの<ruby>店<rt>みせ</rt></ruby>で、もち<ruby>米<rt>ごめ</rt></ruby>も、のりも、ダイコンも<ruby>上<rt>あ</rt></ruby>がったら、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>大変<rt>たいへん</rt></ruby>でしょう。",
+   "zh": "一家店如果糯米、海苔、萝卜全都涨价，那真的很不容易。",
+   "en": "If glutinous rice, seaweed and daikon all go up at the same shop, it must be really hard.",
+   "t": [175.32, 180.52]
+  },
+  {
+   "ja": "<ruby>来年<rt>らいねん</rt></ruby>は、もち<ruby>米<rt>ごめ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>農家<rt>のうか</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるという<ruby>見方<rt>みかた</rt></ruby>もあります。",
+   "zh": "也有人认为，明年种糯米的农户会增加。",
+   "en": "Some expect more farmers to grow glutinous rice next year.",
+   "t": [181.12, 184.62]
+  },
+  {
+   "ja": "でも、お<ruby>店<rt>みせ</rt></ruby>で<ruby>売<rt>う</rt></ruby>っているおもちは、すぐには<ruby>安<rt>やす</rt></ruby>くならないかもしれません。",
+   "zh": "不过，店里卖的年糕可能不会马上便宜下来。",
+   "en": "But the mochi sold in stores may not get cheaper right away.",
+   "t": [185.42, 189.42]
+  },
+  {
+   "ja": "お<ruby>米<rt>こめ</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>の<ruby>動<rt>うご</rt></ruby>きは、<ruby>思<rt>おも</rt></ruby>わぬところにつながっているんですね。",
+   "zh": "大米价格的变动，会牵连到意想不到的地方呢。",
+   "en": "Changes in the price of rice really do connect to unexpected places.",
+   "t": [190.42, 193.62]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "ep040",
+ "lv": "N4-N3",
+ "date": "2026-06-30",
+ "title": "横浜の米軍根岸住宅地区が79年ぶりに日本へ返還、市は跡地活用を検討",
+ "zh": "横滨美军根岸住宅区时隔79年归还日本",
+ "en": "Yokohama's Negishi US housing area returned to Japan after 79 years",
+ "words": [
+  ["返還", "へんかん", "归还；返还", "return; handover (of land/property)"],
+  ["住宅地区", "じゅうたくちく", "住宅区", "residential district; housing area"],
+  ["またがる", "またがる", "横跨；跨越", "to span; to straddle (across areas)"],
+  ["将校", "しょうこう", "军官", "(commissioned) military officer"],
+  ["戦後", "せんご", "战后", "postwar; after the war"],
+  ["防衛省", "ぼうえいしょう", "防卫省（日本国防部）", "Ministry of Defense"],
+  ["市長", "しちょう", "市长", "mayor"],
+  ["歴史的", "れきしてき", "历史性的", "historic; historical"],
+  ["検討", "けんとう", "研究；探讨；商讨", "consideration; examination"],
+  ["整備", "せいび", "整备；建设；完善", "development; putting in order; maintenance"],
+  ["医療", "いりょう", "医疗", "medical care"],
+  ["医学部", "いがくぶ", "医学部", "medical faculty; medical school"],
+  ["引き渡す", "ひきわたす", "移交；交付", "to hand over; to deliver"],
+  ["まちづくり", "まちづくり", "城市建设；社区营造", "town planning; community development"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>横浜市<rt>よこはまし</rt></ruby>にあるアメリカ<ruby>軍<rt>ぐん</rt></ruby>の<ruby>根岸<rt>ねぎし</rt></ruby><ruby>住宅地<rt>じゅうたくち</rt></ruby><ruby>区<rt>く</rt></ruby>が、<ruby>今日<rt>きょう</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>に<ruby>返還<rt>へんかん</rt></ruby>されました。",
+   "zh": "位于横滨市的美军根岸住宅区，今天归还给了日本。",
+   "en": "The U.S. military's Negishi Housing Area in Yokohama was returned to Japan today.",
+   "t": [21.54, 30.93]
+  },
+  {
+   "ja": "<ruby>根岸<rt>ねぎし</rt></ruby><ruby>住宅地<rt>じゅうたくち</rt></ruby><ruby>区<rt>く</rt></ruby>は、<ruby>横浜市<rt>よこはまし</rt></ruby>の<ruby>中区<rt>なかく</rt></ruby>、<ruby>南区<rt>みなみく</rt></ruby>、<ruby>磯子区<rt>いそごく</rt></ruby>にまたがる、<ruby>広<rt>ひろ</rt></ruby>さおよそ43ヘクタールの<ruby>土地<rt>とち</rt></ruby>です。",
+   "zh": "根岸住宅区是横跨横滨市中区、南区、矶子区，面积约43公顷的土地。",
+   "en": "The Negishi Housing Area is a piece of land of about 43 hectares that spans Naka, Minami, and Isogo wards of Yokohama.",
+   "t": [31.63, 44.3]
+  },
+  {
+   "ja": "この<ruby>土地<rt>とち</rt></ruby>は、1947<ruby>年<rt>ねん</rt></ruby>から、アメリカ<ruby>軍<rt>ぐん</rt></ruby>の<ruby>将校<rt>しょうこう</rt></ruby>などが<ruby>住<rt>す</rt></ruby>む<ruby>場所<rt>ばしょ</rt></ruby>として<ruby>使<rt>つか</rt></ruby>われてきました。",
+   "zh": "这块土地从1947年起，一直作为美军军官等人居住的地方被使用至今。",
+   "en": "Since 1947, this land has been used as a place where U.S. military officers and others live.",
+   "t": [45, 56.02]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>返<rt>かえ</rt></ruby>されるのは、<ruby>戦後<rt>せんご</rt></ruby>80<ruby>年<rt>ねん</rt></ruby>がたって、79<ruby>年<rt>ねん</rt></ruby>ぶりのことです。",
+   "zh": "归还给日本，是在战后80年之际，时隔79年的事。",
+   "en": "Its return to Japan comes 80 years after the war, for the first time in 79 years.",
+   "t": [56.72, 65.5]
+  },
+  {
+   "ja": "<ruby>今日<rt>きょう</rt></ruby>、<ruby>防衛<rt>ぼうえい</rt></ruby><ruby>省<rt>しょう</rt></ruby>の<ruby>南関東<rt>みなみかんとう</rt></ruby><ruby>防衛<rt>ぼうえい</rt></ruby><ruby>局<rt>きょく</rt></ruby>が、<ruby>横浜市<rt>よこはまし</rt></ruby>に<ruby>返還<rt>へんかん</rt></ruby>を<ruby>報告<rt>ほうこく</rt></ruby>しました。",
+   "zh": "今天，防卫省南关东防卫局向横滨市报告了归还事宜。",
+   "en": "Today, the Ministry of Defense's South Kanto Defense Bureau reported the return to the City of Yokohama.",
+   "t": [66.2, 75.58]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>3<ruby>月<rt>がつ</rt></ruby>の<ruby>日米<rt>にちべい</rt></ruby><ruby>合同<rt>ごうどう</rt></ruby><ruby>委員会<rt>いいんかい</rt></ruby>で、6<ruby>月<rt>がつ</rt></ruby>までに<ruby>返<rt>かえ</rt></ruby>すことが<ruby>決<rt>き</rt></ruby>まっていました。",
+   "zh": "在今年3月的日美联合委员会上，已决定在6月之前归还。",
+   "en": "At the Japan-U.S. Joint Committee in March this year, it had been decided that the land would be returned by June.",
+   "t": [76.28, 85.4]
+  },
+  {
+   "ja": "<ruby>横浜市<rt>よこはまし</rt></ruby>の<ruby>山中<rt>やまなか</rt></ruby><ruby>竹春<rt>たけはる</rt></ruby><ruby>市長<rt>しちょう</rt></ruby>は、「<ruby>歴史的<rt>れきしてき</rt></ruby>な<ruby>一歩<rt>いっぽ</rt></ruby>だ」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "横滨市市长山中竹春表示「这是历史性的一步」。",
+   "en": "Yokohama Mayor Takeharu Yamanaka said, \"It is a historic step.\"",
+   "t": [86.1, 94.5]
+  },
+  {
+   "ja": "<ruby>横浜市<rt>よこはまし</rt></ruby>は、<ruby>返<rt>かえ</rt></ruby>ってきた<ruby>土地<rt>とち</rt></ruby>をどう<ruby>使<rt>つか</rt></ruby>うか、<ruby>検討<rt>けんとう</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めています。",
+   "zh": "横滨市正在研究如何使用收回的这块土地。",
+   "en": "The City of Yokohama is considering how to use the returned land.",
+   "t": [95.2, 103.39]
+  },
+  {
+   "ja": "<ruby>市<rt>し</rt></ruby>は、<ruby>跡地<rt>あとち</rt></ruby>に<ruby>住宅地<rt>じゅうたくち</rt></ruby>や<ruby>大学<rt>だいがく</rt></ruby>の<ruby>施設<rt>しせつ</rt></ruby>などを<ruby>整備<rt>せいび</rt></ruby>したいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "市政府考虑在原址上建设住宅区和大学设施等。",
+   "en": "The city wants to develop residential areas and university facilities on the site.",
+   "t": [104.09, 112.61]
+  },
+  {
+   "ja": "<ruby>土地<rt>とち</rt></ruby>の<ruby>真<rt>ま</rt></ruby>ん<ruby>中<rt>なか</rt></ruby>には、<ruby>医療<rt>いりょう</rt></ruby>と<ruby>健康<rt>けんこう</rt></ruby>をテーマにした<ruby>施設<rt>しせつ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "计划在土地的中央建设以医疗和健康为主题的设施。",
+   "en": "In the middle of the land, there is a plan to build facilities with the theme of medicine and health.",
+   "t": [113.31, 121.54]
+  },
+  {
+   "ja": "その<ruby>中心<rt>ちゅうしん</rt></ruby>には、<ruby>横浜<rt>よこはま</rt></ruby><ruby>市立<rt>しりつ</rt></ruby><ruby>大学<rt>だいがく</rt></ruby>の<ruby>医学部<rt>いがくぶ</rt></ruby>が<ruby>置<rt>お</rt></ruby>かれる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "其中心预定设置横滨市立大学的医学部。",
+   "en": "At its center, Yokohama City University's School of Medicine is planned to be located.",
+   "t": [122.24, 130.09]
+  },
+  {
+   "ja": "<ruby>公園<rt>こうえん</rt></ruby>など、みんなが<ruby>使<rt>つか</rt></ruby>える<ruby>施設<rt>しせつ</rt></ruby>も<ruby>作<rt>つく</rt></ruby>られます。",
+   "zh": "还将建设公园等大家都能使用的设施。",
+   "en": "Facilities that everyone can use, such as parks, will also be built.",
+   "t": [130.79, 136.62]
+  },
+  {
+   "ja": "<ruby>土地<rt>とち</rt></ruby>には<ruby>国有地<rt>こくゆうち</rt></ruby>と<ruby>民有<rt>みんゆう</rt></ruby><ruby>地<rt>ち</rt></ruby>があり、<ruby>民有<rt>みんゆう</rt></ruby><ruby>地<rt>ち</rt></ruby>は2026<ruby>年度<rt>ねんど</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりまでに<ruby>引<rt>ひ</rt></ruby>き<ruby>渡<rt>わた</rt></ruby>されます。",
+   "zh": "土地分为国有地和私有地，私有地将在2026年度末之前移交。",
+   "en": "The land includes national land and private land, and the private land will be handed over by the end of fiscal 2026.",
+   "t": [137.32, 147.57]
+  },
+  {
+   "ja": "<ruby>市<rt>し</rt></ruby>は、<ruby>地域<rt>ちいき</rt></ruby>のためになる<ruby>新<rt>あたら</rt></ruby>しいまちづくりを<ruby>進<rt>すす</rt></ruby>めたいとしています。",
+   "zh": "市政府表示，希望推进有益于地区的新城市建设。",
+   "en": "The city says it wants to carry out new town development that benefits the community.",
+   "t": [148.27, 156.21]
+  }
+ ]
+}

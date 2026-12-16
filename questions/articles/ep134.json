@@ -1,0 +1,108 @@
+{
+ "id": "ep134",
+ "lv": "N4-N3",
+ "date": "2026-08-22",
+ "title": "智弁和歌山が夏の甲子園で5年ぶり4回目の優勝",
+ "zh": "智辩和歌山时隔5年第4次夺得夏季甲子园冠军",
+ "en": "Chiben Wakayama wins summer Koshien, 4th title and first in 5 years",
+ "words": [
+  ["決勝", "けっしょう", "决赛", "final (match)"],
+  ["優勝", "ゆうしょう", "冠军；夺冠", "championship; victory"],
+  ["予選", "よせん", "预选赛", "preliminary round; qualifier"],
+  ["緊張感", "きんちょうかん", "紧张感", "feeling of tension"],
+  ["途中", "とちゅう", "中途", "partway; midway"],
+  ["終盤", "しゅうばん", "尾声；后半段", "final stage; late innings"],
+  ["勝ち越し", "かちこし", "反超（比分）", "go-ahead (score)"],
+  ["暴投", "ぼうとう", "暴投", "wild pitch"],
+  ["攻撃", "こうげき", "进攻", "attack; offense"],
+  ["歓喜", "かんき", "狂喜；欢喜", "great joy; delight"],
+  ["決勝進出", "けっしょうしんしゅつ", "打进决赛", "advancing to the final"],
+  ["幕を閉じる", "まくをとじる", "落下帷幕", "to come to a close"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>夏<rt>なつ</rt></ruby>の<ruby>全国高校<rt>ぜんこくこうこう</rt></ruby><ruby>野球<rt>やきゅう</rt></ruby>の<ruby>決勝<rt>けっしょう</rt></ruby>が、22<ruby>日<rt>にち</rt></ruby>、<ruby>兵庫県<rt>ひょうごけん</rt></ruby>にある<ruby>阪神<rt>はんしん</rt></ruby><ruby>甲子園球場<rt>こうしえんきゅうじょう</rt></ruby>で<ruby>行<rt>おこな</rt></ruby>われました。",
+   "zh": "夏季全国高中棒球赛的决赛22日在位于兵库县的阪神甲子园球场举行。",
+   "en": "The final of the summer national high school baseball tournament was held on the 22nd at Hanshin Koshien Stadium in Hyogo Prefecture.",
+   "t": [21.66, 33.38]
+  },
+  {
+   "ja": "<ruby>和歌山県<rt>わかやまけん</rt></ruby>の<ruby>智弁<rt>ちべん</rt></ruby><ruby>和歌山<rt>わかやま</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>が、<ruby>群馬県<rt>ぐんまけん</rt></ruby>の<ruby>健大高崎<rt>けんだいたかさき</rt></ruby><ruby>高校<rt>こうこう</rt></ruby>に4<ruby>対<rt>たい</rt></ruby>3で<ruby>勝<rt>か</rt></ruby>って、<ruby>優勝<rt>ゆうしょう</rt></ruby>しました。",
+   "zh": "和歌山县的智辩和歌山高中以4比3战胜群马县的健大高崎高中，夺得冠军。",
+   "en": "Chiben Wakayama High School of Wakayama Prefecture won the championship, beating Kendai Takasaki High School of Gunma Prefecture 4 to 3.",
+   "t": [34.08, 46.22]
+  },
+  {
+   "ja": "<ruby>智弁<rt>ちべん</rt></ruby><ruby>和歌山<rt>わかやま</rt></ruby>の<ruby>優勝<rt>ゆうしょう</rt></ruby>は、5<ruby>年<rt>ねん</rt></ruby>ぶり4<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "智辩和歌山时隔5年再次夺冠，这是第4次。",
+   "en": "It is Chiben Wakayama's first title in 5 years and its 4th overall.",
+   "t": [46.92, 53.04]
+  },
+  {
+   "ja": "「<ruby>甲子園<rt>こうしえん</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれるこの<ruby>大会<rt>たいかい</rt></ruby>は、<ruby>今年<rt>ことし</rt></ruby>で108<ruby>回目<rt>かいめ</rt></ruby>になる、<ruby>日本<rt>にほん</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>人気<rt>にんき</rt></ruby>のあるスポーツ<ruby>大会<rt>たいかい</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "这项被称为“甲子园”的大赛今年迎来第108届，是日本最受欢迎的体育赛事之一。",
+   "en": "This tournament, known as \"Koshien,\" was held for the 108th time this year and is one of the most popular sporting events in Japan.",
+   "t": [53.74, 66.17]
+  },
+  {
+   "ja": "<ruby>毎年<rt>まいとし</rt></ruby><ruby>夏<rt>なつ</rt></ruby>、<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>予選<rt>よせん</rt></ruby>を<ruby>勝<rt>か</rt></ruby>ち<ruby>抜<rt>ぬ</rt></ruby>いた<ruby>代表校<rt>だいひょうこう</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まって、<ruby>高校野球<rt>こうこうやきゅう</rt></ruby>の<ruby>日本一<rt>にほんいち</rt></ruby>を<ruby>決<rt>き</rt></ruby>めます。",
+   "zh": "每年夏天，赢得全国预选赛的代表学校聚集在一起，决出高中棒球的日本第一。",
+   "en": "Every summer, schools that have won their regional qualifying rounds across the country gather to decide the best high school baseball team in Japan.",
+   "t": [66.87, 77.89]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>決勝<rt>けっしょう</rt></ruby>は、<ruby>最後<rt>さいご</rt></ruby>まで<ruby>結果<rt>けっか</rt></ruby>が<ruby>分<rt>わ</rt></ruby>からない、<ruby>緊張感<rt>きんちょうかん</rt></ruby>のある<ruby>試合<rt>しあい</rt></ruby>になりました。",
+   "zh": "今年的决赛成了一场直到最后都不知道结果、充满紧张感的比赛。",
+   "en": "This year's final was a tense game whose result was uncertain until the very end.",
+   "t": [78.59, 87.83]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>の<ruby>途中<rt>とちゅう</rt></ruby>までは、<ruby>健大高崎<rt>けんだいたかさき</rt></ruby>がリードしていました。",
+   "zh": "比赛进行到中途为止，健大高崎一直领先。",
+   "en": "Kendai Takasaki was leading until partway through the game.",
+   "t": [88.53, 95.06]
+  },
+  {
+   "ja": "しかし、<ruby>智弁<rt>ちべん</rt></ruby><ruby>和歌山<rt>わかやま</rt></ruby>は<ruby>終盤<rt>しゅうばん</rt></ruby>に<ruby>追<rt>お</rt></ruby>いついて、<ruby>試合<rt>しあい</rt></ruby>をひっくり<ruby>返<rt>かえ</rt></ruby>しました。",
+   "zh": "但是，智辩和歌山在比赛尾声追平，并逆转了比赛。",
+   "en": "However, Chiben Wakayama caught up late in the game and turned it around.",
+   "t": [95.76, 104.23]
+  },
+  {
+   "ja": "<ruby>勝<rt>か</rt></ruby>ち<ruby>越<rt>こ</rt></ruby>しの<ruby>点<rt>てん</rt></ruby>は、<ruby>相手<rt>あいて</rt></ruby>のピッチャーの<ruby>暴投<rt>ぼうとう</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>に<ruby>入<rt>い</rt></ruby>りました。",
+   "zh": "反超的一分是在对方投手暴投时得到的。",
+   "en": "The go-ahead run scored on a wild pitch by the opposing pitcher.",
+   "t": [104.93, 112.2]
+  },
+  {
+   "ja": "そして、9<ruby>回<rt>かい</rt></ruby>の<ruby>健大高崎<rt>けんだいたかさき</rt></ruby>の<ruby>攻撃<rt>こうげき</rt></ruby>を<ruby>抑<rt>おさ</rt></ruby>えて、<ruby>智弁<rt>ちべん</rt></ruby><ruby>和歌山<rt>わかやま</rt></ruby>の<ruby>優勝<rt>ゆうしょう</rt></ruby>が<ruby>決<rt>き</rt></ruby>まりました。",
+   "zh": "然后，智辩和歌山顶住了健大高崎第9局的进攻，冠军就此确定。",
+   "en": "Then, Chiben Wakayama held off Kendai Takasaki in the 9th inning to clinch the championship.",
+   "t": [112.9, 123.03]
+  },
+  {
+   "ja": "<ruby>試合<rt>しあい</rt></ruby>が<ruby>終<rt>お</rt></ruby>わると、<ruby>選手<rt>せんしゅ</rt></ruby>たちはマウンドの<ruby>上<rt>うえ</rt></ruby>に<ruby>集<rt>あつ</rt></ruby>まって、<ruby>歓喜<rt>かんき</rt></ruby>の<ruby>輪<rt>わ</rt></ruby>を<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "比赛一结束，选手们就聚集在投手丘上，围成了欢喜的圆圈。",
+   "en": "When the game ended, the players gathered on the mound and formed a circle of joy.",
+   "t": [123.73, 132.8]
+  },
+  {
+   "ja": "<ruby>健大高崎<rt>けんだいたかさき</rt></ruby>は、<ruby>今回<rt>こんかい</rt></ruby>が<ruby>初<rt>はじ</rt></ruby>めての<ruby>決勝進出<rt>けっしょうしんしゅつ</rt></ruby>でしたが、<ruby>優勝<rt>ゆうしょう</rt></ruby>まであと<ruby>一歩<rt>いっぽ</rt></ruby>、<ruby>届<rt>とど</rt></ruby>きませんでした。",
+   "zh": "健大高崎这次是首次打进决赛，但距离冠军还差一步。",
+   "en": "This was Kendai Takasaki's first time reaching the final, but the team fell just one step short of the title.",
+   "t": [133.5, 144.85]
+  },
+  {
+   "ja": "<ruby>智弁<rt>ちべん</rt></ruby><ruby>和歌山<rt>わかやま</rt></ruby>は<ruby>野球<rt>やきゅう</rt></ruby>の<ruby>強<rt>つよ</rt></ruby>い<ruby>学校<rt>がっこう</rt></ruby>として<ruby>有名<rt>ゆうめい</rt></ruby>で、<ruby>甲子園<rt>こうしえん</rt></ruby>には<ruby>何回<rt>なんかい</rt></ruby>も<ruby>出場<rt>しゅつじょう</rt></ruby>しています。",
+   "zh": "智辩和歌山是以棒球实力强而闻名的学校，曾多次参加甲子园。",
+   "en": "Chiben Wakayama is famous as a strong baseball school and has played at Koshien many times.",
+   "t": [145.55, 155.46]
+  },
+  {
+   "ja": "<ruby>全国<rt>ぜんこく</rt></ruby>の<ruby>高校<rt>こうこう</rt></ruby><ruby>球児<rt>きゅうじ</rt></ruby>の<ruby>熱<rt>あつ</rt></ruby>い<ruby>夏<rt>なつ</rt></ruby>が、<ruby>今日<rt>きょう</rt></ruby>、<ruby>幕<rt>まく</rt></ruby>を<ruby>閉<rt>と</rt></ruby>じました。",
+   "zh": "全国高中球员火热的夏天今天落下了帷幕。",
+   "en": "The passionate summer of high school baseball players across the country came to a close today.",
+   "t": [156.16, 163.7]
+  }
+ ]
+}

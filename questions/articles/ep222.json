@@ -1,0 +1,113 @@
+{
+ "id": "ep222",
+ "lv": "N4-N3",
+ "date": "2026-10-14",
+ "title": "簗農相が辞表提出、高市政権で初の不祥事辞任",
+ "zh": "农相簗辞职 高市内阁首位因丑闻辞职阁僚",
+ "en": "Farm minister Yana resigns, first scandal exit in Takaichi cabinet",
+ "words": [
+  ["辞表", "じひょう", "辞呈，辞职信", "letter of resignation"],
+  ["首相", "しゅしょう", "首相", "prime minister"],
+  ["内閣改造", "ないかくかいぞう", "内阁改组", "cabinet reshuffle"],
+  ["政権", "せいけん", "政权", "government, administration"],
+  ["辞める", "やめる", "辞职，辞去", "to quit, to resign"],
+  ["会合", "かいごう", "聚会，集会", "meeting, gathering"],
+  ["発言", "はつげん", "发言，言论", "remark, statement"],
+  ["応援", "おうえん", "支持，声援", "support, backing"],
+  ["予算", "よさん", "预算", "budget"],
+  ["音声", "おんせい", "音频，录音", "audio, voice recording"],
+  ["報道", "ほうどう", "报道", "news report"],
+  ["減らす", "へらす", "减少", "to reduce"],
+  ["事実", "じじつ", "事实", "fact"],
+  ["地元", "じもと", "当地，家乡", "home area, local community"],
+  ["厳しい", "きびしい", "严厉的", "harsh, strict"],
+  ["支援者", "しえんしゃ", "支持者", "supporter"],
+  ["送り迎え", "おくりむかえ", "接送", "pick-up and drop-off"],
+  ["認める", "みとめる", "承认", "to admit"],
+  ["違反", "いはん", "违反", "violation"],
+  ["迷惑", "めいわく", "麻烦，打扰", "trouble, inconvenience"],
+  ["審議", "しんぎ", "审议", "deliberation, debate"],
+  ["受け取る", "うけとる", "收下，接受", "to receive, to accept"],
+  ["責任", "せきにん", "责任", "responsibility"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>農林水産<rt>のうりんすいさん</rt></ruby><ruby>大臣<rt>だいじん</rt></ruby>が、14<ruby>日<rt>か</rt></ruby>、<ruby>高市<rt>たかいち</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>に<ruby>辞表<rt>じひょう</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しました。",
+   "zh": "农林水产大臣14日向高市首相递交了辞呈。",
+   "en": "On the 14th, the Minister of Agriculture, Forestry and Fisheries submitted his resignation to Prime Minister Takaichi.",
+   "t": [18.02, 26.63]
+  },
+  {
+   "ja": "<ruby>大臣<rt>だいじん</rt></ruby>は、<ruby>先月<rt>せんげつ</rt></ruby>の<ruby>内閣<rt>ないかく</rt></ruby><ruby>改造<rt>かいぞう</rt></ruby>で<ruby>大臣<rt>だいじん</rt></ruby>になったばかりで、まだ1か<ruby>月<rt>げつ</rt></ruby>もたっていません。",
+   "zh": "他在上个月的内阁改组中刚刚成为大臣，还不到一个月。",
+   "en": "The minister had just become a minister in last month's cabinet reshuffle, and not even a month has passed.",
+   "t": [27.33, 37.36]
+  },
+  {
+   "ja": "<ruby>高市<rt>たかいち</rt></ruby><ruby>政権<rt>せいけん</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まってから、<ruby>問題<rt>もんだい</rt></ruby>を<ruby>起<rt>お</rt></ruby>こして<ruby>大臣<rt>だいじん</rt></ruby>が<ruby>辞<rt>や</rt></ruby>めるのは、<ruby>初<rt>はじ</rt></ruby>めてです。",
+   "zh": "自高市政权成立以来，大臣因丑闻辞职还是第一次。",
+   "en": "This is the first time since the Takaichi government began that a minister has resigned after causing a problem.",
+   "t": [38.06, 47.35]
+  },
+  {
+   "ja": "<ruby>問題<rt>もんだい</rt></ruby>になったのは、<ruby>今年<rt>ことし</rt></ruby>5<ruby>月<rt>がつ</rt></ruby>に<ruby>栃木県<rt>とちぎけん</rt></ruby>で<ruby>開<rt>ひら</rt></ruby>かれた<ruby>会合<rt>かいごう</rt></ruby>での<ruby>発言<rt>はつげん</rt></ruby>です。",
+   "zh": "引发问题的是今年5月在栃木县举行的一次聚会上的发言。",
+   "en": "The problem was a remark he made at a meeting held in Tochigi Prefecture in May this year.",
+   "t": [48.05, 56.69]
+  },
+  {
+   "ja": "<ruby>大臣<rt>だいじん</rt></ruby>は、<ruby>選挙<rt>せんきょ</rt></ruby>で<ruby>自分<rt>じぶん</rt></ruby>を<ruby>応援<rt>おうえん</rt></ruby>しなかった<ruby>市<rt>し</rt></ruby>と<ruby>町<rt>まち</rt></ruby>について、「<ruby>道路<rt>どうろ</rt></ruby>の<ruby>予算<rt>よさん</rt></ruby>を<ruby>大<rt>おお</rt></ruby>きくカットした」と<ruby>話<rt>はな</rt></ruby>していました。",
+   "zh": "大臣曾说，对于在选举中没有支持自己的市和町，“大幅削减了道路预算”。",
+   "en": "The minister had said about cities and towns that did not support him in the election, \"We cut their road budget a lot.\"",
+   "t": [57.39, 69.8]
+  },
+  {
+   "ja": "<ruby>先月<rt>せんげつ</rt></ruby>30<ruby>日<rt>にち</rt></ruby>、この<ruby>発言<rt>はつげん</rt></ruby>の<ruby>音声<rt>おんせい</rt></ruby>が、<ruby>週刊誌<rt>しゅうかんし</rt></ruby>などで<ruby>報道<rt>ほうどう</rt></ruby>されました。",
+   "zh": "上个月30日，这段发言的录音被周刊杂志等报道。",
+   "en": "On the 30th of last month, a recording of this remark was reported by a weekly magazine and others.",
+   "t": [70.5, 79.38]
+  },
+  {
+   "ja": "<ruby>大臣<rt>だいじん</rt></ruby>は<ruby>国会<rt>こっかい</rt></ruby>で、「<ruby>予算<rt>よさん</rt></ruby>を<ruby>減<rt>へ</rt></ruby>らすように<ruby>頼<rt>たの</rt></ruby>んだ<ruby>事実<rt>じじつ</rt></ruby>はない」と<ruby>説明<rt>せつめい</rt></ruby>しました。",
+   "zh": "大臣在国会解释说：“没有请求减少预算的事实。”",
+   "en": "In the Diet, the minister explained, \"It is not true that I asked for the budget to be cut.\"",
+   "t": [80.08, 89.15]
+  },
+  {
+   "ja": "しかし、<ruby>地元<rt>じもと</rt></ruby>からも「こんなことでは<ruby>国<rt>くに</rt></ruby>が<ruby>腐<rt>くさ</rt></ruby>る」という<ruby>厳<rt>きび</rt></ruby>しい<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ました。",
+   "zh": "但是，连当地也出现了“这样下去国家会腐败”的严厉声音。",
+   "en": "However, harsh voices also came from his home area, saying, \"With things like this, the country will rot.\"",
+   "t": [89.85, 98.88]
+  },
+  {
+   "ja": "また、<ruby>選挙<rt>せんきょ</rt></ruby>のとき、<ruby>支援者<rt>しえんしゃ</rt></ruby>を<ruby>無料<rt>むりょう</rt></ruby>のバスで<ruby>送<rt>おく</rt></ruby>り<ruby>迎<rt>むか</rt></ruby>えしていたことも<ruby>問題<rt>もんだい</rt></ruby>になりました。",
+   "zh": "另外，选举时用免费巴士接送支持者一事也成了问题。",
+   "en": "Also, it became a problem that during the election, he had taken supporters to and from places on free buses.",
+   "t": [99.58, 109.32]
+  },
+  {
+   "ja": "<ruby>大臣<rt>だいじん</rt></ruby>は、<ruby>無料<rt>むりょう</rt></ruby>のバスを<ruby>使<rt>つか</rt></ruby>ったことは<ruby>認<rt>みと</rt></ruby>めましたが、<ruby>法律<rt>ほうりつ</rt></ruby>には<ruby>違反<rt>いはん</rt></ruby>していないと<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "大臣承认使用了免费巴士，但表示没有违反法律。",
+   "en": "The minister admitted that free buses were used, but said that he had not broken the law.",
+   "t": [110.02, 120.24]
+  },
+  {
+   "ja": "14<ruby>日<rt>か</rt></ruby>、<ruby>大臣<rt>だいじん</rt></ruby>は<ruby>記者<rt>きしゃ</rt></ruby>に、「<ruby>国会<rt>こっかい</rt></ruby>の<ruby>審議<rt>しんぎ</rt></ruby>に、これ<ruby>以上<rt>いじょう</rt></ruby><ruby>迷惑<rt>めいわく</rt></ruby>をかけるわけにはいかない」と<ruby>話<rt>はな</rt></ruby>しました。",
+   "zh": "14日，大臣对记者说：“不能再给国会审议添更多麻烦了。”",
+   "en": "On the 14th, the minister told reporters, \"I cannot cause any more trouble for the Diet's deliberations.\"",
+   "t": [120.94, 133.04]
+  },
+  {
+   "ja": "そして、<ruby>辞<rt>や</rt></ruby>めることは「<ruby>自分<rt>じぶん</rt></ruby>で<ruby>決<rt>き</rt></ruby>めた」と<ruby>説明<rt>せつめい</rt></ruby>しました。",
+   "zh": "并且解释说，辞职是“自己决定的”。",
+   "en": "He then explained that resigning was \"my own decision.\"",
+   "t": [133.74, 140.6]
+  },
+  {
+   "ja": "<ruby>高市<rt>たかいち</rt></ruby><ruby>首相<rt>しゅしょう</rt></ruby>は<ruby>辞表<rt>じひょう</rt></ruby>を<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りましたが、<ruby>大臣<rt>だいじん</rt></ruby>を<ruby>選<rt>えら</rt></ruby>んだ<ruby>首相<rt>しゅしょう</rt></ruby>の<ruby>責任<rt>せきにん</rt></ruby>も<ruby>問<rt>と</rt></ruby>われています。",
+   "zh": "高市首相接受了辞呈，但首相任命大臣的责任也受到追问。",
+   "en": "Prime Minister Takaichi accepted the resignation, but the prime minister, who chose the minister, is also being held responsible.",
+   "t": [141.3, 150.81]
+  }
+ ]
+}

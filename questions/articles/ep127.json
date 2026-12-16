@@ -1,0 +1,108 @@
+{
+ "id": "ep127",
+ "lv": "N4-N3",
+ "date": "2026-08-18",
+ "title": "日本のGDP、3四半期連続のプラス成長",
+ "zh": "日本GDP连续3个季度正增长",
+ "en": "Japan's GDP grows for 3rd straight quarter",
+ "words": [
+  ["発表する", "はっぴょうする", "发表；公布", "to announce"],
+  ["経済", "けいざい", "经济", "economy"],
+  ["速報値", "そくほうち", "速报值；初步数据", "preliminary figure"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["予想", "よそう", "预测；预期", "forecast; expectation"],
+  ["下回る", "したまわる", "低于；未达到", "to fall below"],
+  ["需要", "じゅよう", "需求", "demand"],
+  ["消費", "しょうひ", "消费", "consumption"],
+  ["物価高", "ぶっかだか", "物价高涨", "high prices"],
+  ["設備投資", "せつびとうし", "设备投资", "capital investment"],
+  ["輸出", "ゆしゅつ", "出口", "export"],
+  ["回復する", "かいふくする", "恢复；复苏", "to recover"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>内閣<rt>ないかく</rt></ruby><ruby>府<rt>ふ</rt></ruby>は17<ruby>日<rt>にち</rt></ruby>、<ruby>今年<rt>ことし</rt></ruby>4<ruby>月<rt>がつ</rt></ruby>から6<ruby>月<rt>がつ</rt></ruby>までのGDPの<ruby>速報値<rt>そくほうち</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "内阁府17日公布了今年4月至6月GDP的速报值。",
+   "en": "On the 17th, the Cabinet Office announced the preliminary GDP figures for April to June this year.",
+   "t": [19.1, 29.03]
+  },
+  {
+   "ja": "GDPは「<ruby>国内<rt>こくない</rt></ruby><ruby>総生産<rt>そうせいさん</rt></ruby>」のことで、<ruby>国<rt>くに</rt></ruby>の<ruby>経済<rt>けいざい</rt></ruby>の<ruby>大<rt>おお</rt></ruby>きさを<ruby>表<rt>あらわ</rt></ruby>す<ruby>数字<rt>すうじ</rt></ruby>です。",
+   "zh": "GDP即「国内生产总值」，是表示一个国家经济规模的数字。",
+   "en": "GDP stands for \"gross domestic product,\" a figure that shows the size of a country's economy.",
+   "t": [29.73, 39.5]
+  },
+  {
+   "ja": "4<ruby>月<rt>がつ</rt></ruby>から6<ruby>月<rt>がつ</rt></ruby>までの<ruby>実質<rt>じっしつ</rt></ruby>GDPは、<ruby>前<rt>まえ</rt></ruby>の3か<ruby>月<rt>げつ</rt></ruby>と<ruby>比<rt>くら</rt></ruby>べて、0.3%<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "4月至6月的实际GDP与前3个月相比增长了0.3%。",
+   "en": "Real GDP for April to June increased 0.3% compared with the previous three months.",
+   "t": [40.2, 51.41]
+  },
+  {
+   "ja": "この<ruby>成長<rt>せいちょう</rt></ruby>が1<ruby>年間<rt>ねんかん</rt></ruby><ruby>続<rt>つづ</rt></ruby>いた<ruby>場合<rt>ばあい</rt></ruby>の「<ruby>年率<rt>ねんりつ</rt></ruby>」に<ruby>直<rt>なお</rt></ruby>すと、1.1%のプラスです。",
+   "zh": "换算成这一增长持续一年的「年率」，为正增长1.1%。",
+   "en": "Converted to an \"annualized rate,\" assuming this growth continued for a full year, it is a plus of 1.1%.",
+   "t": [52.11, 62.12]
+  },
+  {
+   "ja": "1<ruby>年<rt>ねん</rt></ruby>を4つに<ruby>分<rt>わ</rt></ruby>けた3か<ruby>月<rt>げつ</rt></ruby>の<ruby>期間<rt>きかん</rt></ruby>を、「<ruby>四半期<rt>しはんき</rt></ruby>」と<ruby>言<rt>い</rt></ruby>います。プラス<ruby>成長<rt>せいちょう</rt></ruby>は、これで3<ruby>四半期<rt>しはんき</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>です。",
+   "zh": "把一年分成四份的3个月期间称为「季度」。正增长至此已连续3个季度。",
+   "en": "A three-month period, when a year is divided into four, is called a \"quarter.\" This is the third straight quarter of positive growth.",
+   "t": [62.82, 76.11]
+  },
+  {
+   "ja": "しかし、この<ruby>数字<rt>すうじ</rt></ruby>は、<ruby>民間<rt>みんかん</rt></ruby>のエコノミストの<ruby>予想<rt>よそう</rt></ruby>だった<ruby>年率<rt>ねんりつ</rt></ruby>2%を、<ruby>大<rt>おお</rt></ruby>きく<ruby>下回<rt>したまわ</rt></ruby>りました。",
+   "zh": "但是，这个数字大幅低于民间经济学家预测的年率2%。",
+   "en": "However, this figure fell well short of the 2% annualized rate that private-sector economists had predicted.",
+   "t": [76.81, 88.12]
+  },
+  {
+   "ja": "<ruby>内容<rt>ないよう</rt></ruby>を<ruby>見<rt>み</rt></ruby>ると、<ruby>国内<rt>こくない</rt></ruby>の<ruby>需要<rt>じゅよう</rt></ruby>は<ruby>弱<rt>よわ</rt></ruby>く、<ruby>個人消費<rt>こじんしょうひ</rt></ruby>はほとんど<ruby>増<rt>ふ</rt></ruby>えませんでした。",
+   "zh": "从内容来看，国内需求疲软，个人消费几乎没有增长。",
+   "en": "Looking at the details, domestic demand was weak, and personal consumption barely increased.",
+   "t": [88.82, 98.1]
+  },
+  {
+   "ja": "<ruby>物価高<rt>ぶっかだか</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いているため、<ruby>人々<rt>ひとびと</rt></ruby>は<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>にお<ruby>金<rt>かね</rt></ruby>を<ruby>使<rt>つか</rt></ruby>いにくくなっています。",
+   "zh": "由于物价持续高涨，人们越来越难把钱花在购物上。",
+   "en": "Because high prices are continuing, it has become harder for people to spend money on shopping.",
+   "t": [98.8, 107.42]
+  },
+  {
+   "ja": "<ruby>企業<rt>きぎょう</rt></ruby>が<ruby>機械<rt>きかい</rt></ruby>や<ruby>工場<rt>こうじょう</rt></ruby>にお<ruby>金<rt>かね</rt></ruby>を<ruby>使<rt>つか</rt></ruby>う「<ruby>設備投資<rt>せつびとうし</rt></ruby>」も、1.2%<ruby>減<rt>へ</rt></ruby>りました。マイナスは2<ruby>四半期<rt>しはんき</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>です。",
+   "zh": "企业在机器和工厂上花钱的「设备投资」也减少了1.2%。负增长已连续2个季度。",
+   "en": "\"Capital investment,\" the money companies spend on machinery and factories, also fell 1.2%. It is the second straight quarter of decline.",
+   "t": [108.12, 122.11]
+  },
+  {
+   "ja": "<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>経済<rt>けいざい</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>を<ruby>支<rt>ささ</rt></ruby>えたのは、<ruby>輸出<rt>ゆしゅつ</rt></ruby>などの<ruby>海外<rt>かいがい</rt></ruby>の<ruby>需要<rt>じゅよう</rt></ruby>でした。",
+   "zh": "另一方面，支撑整体经济的是出口等海外需求。",
+   "en": "Meanwhile, what supported the economy as a whole was overseas demand, such as exports.",
+   "t": [122.81, 131.21]
+  },
+  {
+   "ja": "<ruby>中東情勢<rt>ちゅうとうじょうせい</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で<ruby>原油<rt>げんゆ</rt></ruby>の<ruby>輸入<rt>ゆにゅう</rt></ruby>が<ruby>減<rt>へ</rt></ruby>ったことも、<ruby>計算<rt>けいさん</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>でGDPを<ruby>押<rt>お</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げました。",
+   "zh": "受中东局势影响原油进口减少，这在计算上也推高了GDP。",
+   "en": "A decrease in crude oil imports due to the situation in the Middle East also pushed up GDP in the calculation.",
+   "t": [131.91, 142.4]
+  },
+  {
+   "ja": "<ruby>政府<rt>せいふ</rt></ruby>は「<ruby>日本<rt>にほん</rt></ruby>の<ruby>経済<rt>けいざい</rt></ruby>は<ruby>緩<rt>ゆる</rt></ruby>やかに<ruby>回復<rt>かいふく</rt></ruby>している」と<ruby>説明<rt>せつめい</rt></ruby>しています。",
+   "zh": "政府解释说「日本经济正在缓慢复苏」。",
+   "en": "The government explains that \"Japan's economy is recovering moderately.\"",
+   "t": [143.1, 151.52]
+  },
+  {
+   "ja": "しかし、<ruby>専門家<rt>せんもんか</rt></ruby>からは「<ruby>数字<rt>すうじ</rt></ruby>はプラスでも、<ruby>内容<rt>ないよう</rt></ruby>は<ruby>良<rt>よ</rt></ruby>くない」という<ruby>厳<rt>きび</rt></ruby>しい<ruby>意見<rt>いけん</rt></ruby>も<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "但也有专家提出严厉的意见：「数字虽是正的，内容却不好」。",
+   "en": "However, experts have also voiced harsh opinions, saying, \"Even if the figure is positive, the content is not good.\"",
+   "t": [152.22, 163.46]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>の7<ruby>月<rt>がつ</rt></ruby>から9<ruby>月<rt>がつ</rt></ruby>までの<ruby>四半期<rt>しはんき</rt></ruby>は、マイナス<ruby>成長<rt>せいちょう</rt></ruby>になるという<ruby>予想<rt>よそう</rt></ruby>も<ruby>出<rt>で</rt></ruby>ています。",
+   "zh": "也有预测认为，接下来7月至9月的季度将出现负增长。",
+   "en": "There are also predictions that the next quarter, from July to September, will see negative growth.",
+   "t": [164.16, 173.47]
+  }
+ ]
+}

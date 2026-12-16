@@ -1,0 +1,87 @@
+{
+ "id": "ep185",
+ "lv": "N5-N4",
+ "date": "2026-09-26",
+ "title": "秋の夜空に「中秋の名月」",
+ "zh": "中秋明月高悬秋夜天空",
+ "en": "Harvest moon shines in the autumn night sky",
+ "words": [
+  ["昨日", "きのう", "昨天", "yesterday"],
+  ["夜", "よる", "夜晚", "night"],
+  ["月", "つき", "月亮", "moon"],
+  ["各地", "かくち", "各地", "various places, all over"],
+  ["秋", "あき", "秋天", "autumn"],
+  ["一番", "いちばん", "最，第一", "most, number one"],
+  ["習慣", "しゅうかん", "习惯，风俗", "custom, habit"],
+  ["お月見", "おつきみ", "赏月", "moon viewing"],
+  ["月見だんご", "つきみだんご", "赏月团子", "moon-viewing rice dumplings"],
+  ["ススキ", "ススキ", "芒草", "pampas grass"],
+  ["飾る", "かざる", "装饰，摆设", "to decorate"],
+  ["楽しむ", "たのしむ", "欣赏，享受", "to enjoy"],
+  ["約", "やく", "大约", "about, approximately"],
+  ["伝わる", "つたわる", "传入，流传", "to be introduced, to be passed down"],
+  ["満月", "まんげつ", "满月", "full moon"],
+  ["ずれる", "ずれる", "错开，偏离", "to be shifted, to not match"],
+  ["めずらしい", "めずらしい", "少见的，稀奇的", "rare, unusual"],
+  ["晴れる", "はれる", "放晴", "to clear up, to be sunny"],
+  ["空気", "くうき", "空气", "air"],
+  ["見える", "みえる", "看得见", "to be visible, can see"],
+  ["空", "そら", "天空", "sky"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>、9<ruby>月<rt>がつ</rt></ruby>25<ruby>日<rt>にち</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>は、「<ruby>中秋<rt>ちゅうしゅう</rt></ruby>の<ruby>名月<rt>めいげつ</rt></ruby>」でした。<ruby>日本<rt>にほん</rt></ruby>の<ruby>各地<rt>かくち</rt></ruby>で、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>月<rt>つき</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました。",
+   "zh": "昨天9月25日的夜晚是\"中秋名月\"。在日本各地，很多人赏了月。",
+   "en": "Last night, September 25, was the night of the \"harvest moon.\" Many people across Japan looked at the moon.",
+   "t": [20.2, 33.42]
+  },
+  {
+   "ja": "「<ruby>中秋<rt>ちゅうしゅう</rt></ruby>の<ruby>名月<rt>めいげつ</rt></ruby>」は、<ruby>秋<rt>あき</rt></ruby>の<ruby>一番<rt>いちばん</rt></ruby>きれいな<ruby>月<rt>つき</rt></ruby>のことです。「<ruby>十五夜<rt>じゅうごや</rt></ruby>」とも<ruby>言<rt>い</rt></ruby>います。",
+   "zh": "\"中秋名月\"指的是秋天最美的月亮，也叫\"十五夜\"。",
+   "en": "The \"harvest moon\" is the most beautiful moon of autumn. It is also called \"jugoya.\"",
+   "t": [34.12, 44.08]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>では、この<ruby>夜<rt>よる</rt></ruby>に<ruby>月<rt>つき</rt></ruby>を<ruby>見<rt>み</rt></ruby>る<ruby>習慣<rt>しゅうかん</rt></ruby>があります。これを「お<ruby>月見<rt>つきみ</rt></ruby>」と<ruby>言<rt>い</rt></ruby>います。",
+   "zh": "在日本，有在这个夜晚赏月的习俗，这叫做\"御月见（赏月）\"。",
+   "en": "In Japan, there is a custom of looking at the moon on this night. This is called \"otsukimi,\" or moon viewing.",
+   "t": [44.78, 54.74]
+  },
+  {
+   "ja": "<ruby>人々<rt>ひとびと</rt></ruby>は、<ruby>月見<rt>つきみ</rt></ruby>だんごやススキを<ruby>飾<rt>かざ</rt></ruby>って、<ruby>月<rt>つき</rt></ruby>を<ruby>楽<rt>たの</rt></ruby>しみます。",
+   "zh": "人们摆上赏月团子和芒草，欣赏月亮。",
+   "en": "People decorate with moon-viewing dumplings and pampas grass and enjoy the moon.",
+   "t": [55.44, 63]
+  },
+  {
+   "ja": "お<ruby>月見<rt>つきみ</rt></ruby>の<ruby>習慣<rt>しゅうかん</rt></ruby>は、<ruby>約<rt>やく</rt></ruby>1000<ruby>年前<rt>ねんまえ</rt></ruby>に、<ruby>中国<rt>ちゅうごく</rt></ruby>から<ruby>日本<rt>にほん</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>わりました。",
+   "zh": "赏月的习俗大约在1000年前从中国传到了日本。",
+   "en": "The custom of moon viewing came to Japan from China about 1,000 years ago.",
+   "t": [63.7, 72.22]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>少<rt>すこ</rt></ruby>しめずらしいことがあります。<ruby>本当<rt>ほんとう</rt></ruby>の<ruby>満月<rt>まんげつ</rt></ruby>は、<ruby>2日後<rt>ふつかご</rt></ruby>の9<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>です。",
+   "zh": "今年有一点少见的情况：真正的满月是两天后的9月27日。",
+   "en": "This year, there is something a little unusual. The actual full moon is two days later, on September 27.",
+   "t": [72.92, 84.49]
+  },
+  {
+   "ja": "<ruby>名月<rt>めいげつ</rt></ruby>と<ruby>満月<rt>まんげつ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>が<ruby>2日<rt>ふつか</rt></ruby>ずれるのは、めずらしいです。<ruby>次<rt>つぎ</rt></ruby>は、2043<ruby>年<rt>ねん</rt></ruby>です。",
+   "zh": "名月和满月的日期相差两天是很少见的，下一次要到2043年。",
+   "en": "It is rare for the harvest moon and the full moon to be two days apart. The next time will be in 2043.",
+   "t": [85.19, 96.14]
+  },
+  {
+   "ja": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>は、<ruby>北日本<rt>きたにほん</rt></ruby>や<ruby>沖縄<rt>おきなわ</rt></ruby>で、よく<ruby>晴<rt>は</rt></ruby>れました。<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が、きれいな<ruby>月<rt>つき</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができました。",
+   "zh": "昨晚在日本北部和冲绳天气晴朗，很多人看到了美丽的月亮。",
+   "en": "Last night, the skies were clear in northern Japan and Okinawa. Many people were able to see the beautiful moon.",
+   "t": [96.84, 109.32]
+  },
+  {
+   "ja": "<ruby>秋<rt>あき</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>は、<ruby>空気<rt>くうき</rt></ruby>がきれいで、<ruby>月<rt>つき</rt></ruby>がきれいに<ruby>見<rt>み</rt></ruby>えます。<ruby>今日<rt>きょう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>も、<ruby>空<rt>そら</rt></ruby>を<ruby>見<rt>み</rt></ruby>てみませんか。",
+   "zh": "秋天的夜晚空气清新，月亮看起来格外美丽。今晚也抬头看看天空吧？",
+   "en": "On autumn nights, the air is clear and the moon looks beautiful. Why not look up at the sky tonight too?",
+   "t": [110.02, 121.54]
+  }
+ ]
+}

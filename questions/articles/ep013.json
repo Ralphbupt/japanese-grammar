@@ -1,0 +1,102 @@
+{
+ "id": "ep013",
+ "lv": "N4-N3",
+ "date": "2026-06-04",
+ "title": "九州北部・中国・近畿が梅雨入り",
+ "zh": "九州北部、中国地区和近畿进入梅雨季",
+ "en": "Northern Kyushu, Chugoku and Kinki enter the rainy season",
+ "words": [
+  ["梅雨", "つゆ", "梅雨（季）", "rainy season"],
+  ["季節", "きせつ", "季节", "season"],
+  ["発表", "はっぴょう", "发表、宣布、公布", "announcement"],
+  ["前線", "ぜんせん", "锋面（气象）", "weather front"],
+  ["続く", "つづく", "持续、继续", "to continue; to last"],
+  ["カビ", "かび", "霉、霉菌", "mold; mildew"],
+  ["不安定", "ふあんてい", "不稳定", "unstable"],
+  ["雷", "かみなり", "雷、打雷", "thunder; lightning"],
+  ["増える", "ふえる", "增加、上涨", "to increase; to rise"],
+  ["土砂崩れ", "どしゃくずれ", "山体滑坡、塌方", "landslide"],
+  ["情報", "じょうほう", "信息、情报", "information"],
+  ["天気", "てんき", "天气", "weather"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>北<rt>きた</rt></ruby>や<ruby>中国地方<rt>ちゅうごくちほう</rt></ruby>、<ruby>近畿<rt>きんき</rt></ruby>が、<ruby>梅雨<rt>つゆ</rt></ruby>に<ruby>入<rt>い</rt></ruby>りました。",
+   "zh": "九州北部、中国地区、近畿地区进入了梅雨季。",
+   "en": "Northern Kyushu, the Chugoku region, and Kinki have entered the rainy season.",
+   "t": [24.42, 31.46]
+  },
+  {
+   "ja": "6<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>に、<ruby>気象庁<rt>きしょうちょう</rt></ruby>が<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "6月4日，气象厅发布了消息。",
+   "en": "The Japan Meteorological Agency announced this on June 4.",
+   "t": [32.16, 37.51]
+  },
+  {
+   "ja": "<ruby>梅雨<rt>つゆ</rt></ruby>は、<ruby>雨<rt>あめ</rt></ruby>がたくさん<ruby>降<rt>ふ</rt></ruby>る<ruby>季節<rt>きせつ</rt></ruby>です。",
+   "zh": "梅雨是一个多雨的季节。",
+   "en": "The rainy season is a season when a lot of rain falls.",
+   "t": [38.21, 43.06]
+  },
+  {
+   "ja": "<ruby>梅雨<rt>つゆ</rt></ruby>は、ふつう7<ruby>月<rt>がつ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>ごろまで<ruby>続<rt>つづ</rt></ruby>きます。",
+   "zh": "梅雨通常持续到7月中旬左右。",
+   "en": "The rainy season usually lasts until around the middle of July.",
+   "t": [43.76, 49.08]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>梅雨<rt>つゆ</rt></ruby>入りは、いつもの<ruby>年<rt>ねん</rt></ruby>とだいたい<ruby>同<rt>おな</rt></ruby>じくらいです。",
+   "zh": "今年入梅的时间和往年大致相同。",
+   "en": "This year's start of the rainy season is about the same as in a typical year.",
+   "t": [49.78, 56.12]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くには「<ruby>前線<rt>ぜんせん</rt></ruby>」があります。",
+   "zh": "现在，日本附近有一条「锋面」。",
+   "en": "Right now, there is a \"front\" near Japan.",
+   "t": [56.82, 62.22]
+  },
+  {
+   "ja": "<ruby>前線<rt>ぜんせん</rt></ruby>と<ruby>湿<rt>しめ</rt></ruby>った<ruby>空気<rt>くうき</rt></ruby>のために、<ruby>西日本<rt>にしにほん</rt></ruby>では<ruby>雨<rt>あめ</rt></ruby>や<ruby>曇<rt>くも</rt></ruby>りの<ruby>日<rt>ひ</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>いています。",
+   "zh": "由于锋面和潮湿的空气，西日本持续着多雨多云的天气。",
+   "en": "Because of the front and humid air, rainy and cloudy days are continuing in western Japan.",
+   "t": [62.92, 71.18]
+  },
+  {
+   "ja": "この<ruby>季節<rt>きせつ</rt></ruby>は、じめじめして、<ruby>家<rt>いえ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でもカビが<ruby>出<rt>で</rt></ruby>やすくなります。",
+   "zh": "这个季节很潮湿，即使在家里也容易长霉。",
+   "en": "In this season, it is damp, and mold grows easily even inside the house.",
+   "t": [71.88, 79.17]
+  },
+  {
+   "ja": "<ruby>九州<rt>きゅうしゅう</rt></ruby>では、<ruby>5日<rt>いつか</rt></ruby>にかけて、<ruby>天気<rt>てんき</rt></ruby>がとても<ruby>不安定<rt>ふあんてい</rt></ruby>になりそうです。",
+   "zh": "在九州，到5日为止，天气看起来会非常不稳定。",
+   "en": "In Kyushu, the weather is likely to be very unstable through the 5th.",
+   "t": [79.87, 87.34]
+  },
+  {
+   "ja": "<ruby>急<rt>きゅう</rt></ruby>に<ruby>強<rt>つよ</rt></ruby>く<ruby>降<rt>ふ</rt></ruby>る<ruby>雨<rt>あめ</rt></ruby>や、<ruby>雷<rt>かみなり</rt></ruby>にも<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "也请注意突然下的大雨和打雷。",
+   "en": "Please also be careful of sudden heavy rain and lightning.",
+   "t": [88.04, 94.13]
+  },
+  {
+   "ja": "<ruby>強<rt>つよ</rt></ruby>い<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>って、<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えるかもしれません。",
+   "zh": "可能会下大雨，河水也许会上涨。",
+   "en": "Heavy rain may fall, and rivers may rise.",
+   "t": [94.83, 100.78]
+  },
+  {
+   "ja": "<ruby>山<rt>やま</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くでは、<ruby>土砂崩<rt>どしゃくず</rt></ruby>れに<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "在山附近，请小心山体滑坡。",
+   "en": "Near mountains, please be careful of landslides.",
+   "t": [101.48, 107.15]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は、「<ruby>天気<rt>てんき</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>をよく<ruby>見<rt>み</rt></ruby>てください」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "气象厅表示「请仔细查看天气信息」。",
+   "en": "The Japan Meteorological Agency says, \"Please check the weather information carefully.\"",
+   "t": [107.85, 115.12]
+  }
+ ]
+}

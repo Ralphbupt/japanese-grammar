@@ -1,0 +1,106 @@
+{
+ "id": "ep017",
+ "lv": "N5-N4",
+ "date": "2026-06-08",
+ "title": "6月4日〜10日は「歯と口の健康週間」",
+ "zh": "6月4日至10日为“牙齿与口腔健康周”",
+ "en": "June 4 to 10 is Dental and Oral Health Week",
+ "words": [
+  ["歯", "は", "牙齿", "tooth; teeth"],
+  ["痛い", "いたい", "疼、痛", "painful; it hurts"],
+  ["みがく", "みがく", "刷（牙）、擦亮", "to brush; to polish"],
+  ["寝る", "ねる", "睡觉", "to sleep; to go to bed"],
+  ["甘い", "あまい", "甜", "sweet"],
+  ["歯医者", "はいしゃ", "牙医", "dentist"],
+  ["きれい", "きれい", "干净、漂亮", "clean; pretty"],
+  ["健康", "けんこう", "健康", "health; healthy"],
+  ["口", "くち", "嘴、口", "mouth"],
+  ["大人", "おとな", "大人、成年人", "adult"]
+ ],
+ "s": [
+  {
+   "ja": "6<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>から<ruby>10日<rt>とおか</rt></ruby>までは、「<ruby>歯<rt>は</rt></ruby>と<ruby>口<rt>くち</rt></ruby>の<ruby>健康<rt>けんこう</rt></ruby><ruby>週間<rt>しゅうかん</rt></ruby>」です。",
+   "zh": "6月4日到10日是「牙齿与口腔健康周」。",
+   "en": "June 4 to 10 is \"Dental and Oral Health Week.\"",
+   "t": [21.3, 28.05]
+  },
+  {
+   "ja": "これは、<ruby>歯<rt>は</rt></ruby>を<ruby>大切<rt>たいせつ</rt></ruby>にすることを<ruby>考<rt>かんが</rt></ruby>える1<ruby>週間<rt>しゅうかん</rt></ruby>です。",
+   "zh": "这是思考爱护牙齿的一周。",
+   "en": "This is a week to think about taking care of your teeth.",
+   "t": [28.75, 34.96]
+  },
+  {
+   "ja": "<ruby>歯<rt>は</rt></ruby>が<ruby>痛<rt>いた</rt></ruby>いと、ごはんがおいしく<ruby>食<rt>た</rt></ruby>べられません。",
+   "zh": "牙一疼，饭就吃不香了。",
+   "en": "When your teeth hurt, you cannot enjoy your food.",
+   "t": [35.66, 40.82]
+  },
+  {
+   "ja": "だから、<ruby>毎日<rt>まいにち</rt></ruby><ruby>歯<rt>は</rt></ruby>をみがくことが<ruby>大切<rt>たいせつ</rt></ruby>です。",
+   "zh": "所以，每天刷牙很重要。",
+   "en": "So it is important to brush your teeth every day.",
+   "t": [41.52, 46.88]
+  },
+  {
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>と<ruby>夜<rt>よる</rt></ruby>、<ruby>特<rt>とく</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>る<ruby>前<rt>まえ</rt></ruby>にみがくといいです。",
+   "zh": "早晚，尤其睡前刷一刷比较好。",
+   "en": "It is good to brush in the morning and at night, especially before going to bed.",
+   "t": [47.58, 52.78]
+  },
+  {
+   "ja": "<ruby>歯<rt>は</rt></ruby>みがきは、3<ruby>分<rt>ふん</rt></ruby>くらいかけてするといいです。",
+   "zh": "刷牙最好花3分钟左右。",
+   "en": "It is good to spend about 3 minutes brushing your teeth.",
+   "t": [53.48, 58.74]
+  },
+  {
+   "ja": "おくの<ruby>歯<rt>は</rt></ruby>も、わすれずにみがきましょう。",
+   "zh": "里面的牙齿也别忘了刷。",
+   "en": "Let's not forget to brush the back teeth too.",
+   "t": [59.44, 63.81]
+  },
+  {
+   "ja": "<ruby>甘<rt>あま</rt></ruby>いものを<ruby>食<rt>た</rt></ruby>べすぎないことも、<ruby>大切<rt>たいせつ</rt></ruby>です。",
+   "zh": "不吃太多甜食也很重要。",
+   "en": "It is also important not to eat too many sweets.",
+   "t": [64.51, 69.48]
+  },
+  {
+   "ja": "<ruby>食<rt>た</rt></ruby>べたあとに、<ruby>口<rt>くち</rt></ruby>をゆすぐのもいいです。",
+   "zh": "吃完东西后漱漱口也很好。",
+   "en": "It is also good to rinse your mouth after eating.",
+   "t": [70.18, 74.86]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どもも<ruby>大人<rt>おとな</rt></ruby>も、ときどき<ruby>歯医者<rt>はいしゃ</rt></ruby>さんに<ruby>行<rt>い</rt></ruby>きましょう。",
+   "zh": "无论孩子还是大人，都要时常去看牙医。",
+   "en": "Both children and adults should go to the dentist from time to time.",
+   "t": [75.56, 81.12]
+  },
+  {
+   "ja": "<ruby>歯医者<rt>はいしゃ</rt></ruby>さんで、<ruby>歯<rt>は</rt></ruby>をきれいにしてもらえます。",
+   "zh": "在牙医那里，可以把牙齿弄干净。",
+   "en": "At the dentist, you can have your teeth cleaned.",
+   "t": [81.82, 86.67]
+  },
+  {
+   "ja": "<ruby>健康<rt>けんこう</rt></ruby>な<ruby>歯<rt>は</rt></ruby>は、<ruby>一生<rt>いっしょう</rt></ruby>の<ruby>宝物<rt>たからもの</rt></ruby>です。",
+   "zh": "健康的牙齿是一生的宝物。",
+   "en": "Healthy teeth are a treasure for life.",
+   "t": [87.37, 92.17]
+  },
+  {
+   "ja": "<ruby>元気<rt>げんき</rt></ruby>な<ruby>歯<rt>は</rt></ruby>で、なんでもおいしく<ruby>食<rt>た</rt></ruby>べましょう。",
+   "zh": "用健康的牙齿，把什么都吃得香香的吧。",
+   "en": "Let's enjoy eating anything with healthy teeth.",
+   "t": [92.87, 97.62]
+  },
+  {
+   "ja": "<ruby>今週<rt>こんしゅう</rt></ruby>は、<ruby>自分<rt>じぶん</rt></ruby>の<ruby>歯<rt>は</rt></ruby>について<ruby>考<rt>かんが</rt></ruby>えてみましょう。",
+   "zh": "这一周，试着想一想自己的牙齿吧。",
+   "en": "This week, let's think about our own teeth.",
+   "t": [98.32, 103.87]
+  }
+ ]
+}

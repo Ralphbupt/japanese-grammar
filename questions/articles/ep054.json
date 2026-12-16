@@ -1,0 +1,114 @@
+{
+ "id": "ep054",
+ "lv": "N4-N3",
+ "date": "2026-07-08",
+ "title": "探査機「はやぶさ2」が小惑星「トリフネ」に無事フライバイ成功",
+ "zh": "“隼鸟2号”成功飞掠小行星“鸟船”",
+ "en": "Hayabusa2 successfully flies by asteroid Torifune",
+ "words": [
+  ["探査機", "たんさき", "探测器", "exploration probe; spacecraft"],
+  ["宇宙", "うちゅう", "宇宙；太空", "space; the universe"],
+  ["発表する", "はっぴょうする", "发表；公布", "to announce; to make public"],
+  ["小惑星", "しょうわくせい", "小行星", "asteroid"],
+  ["無事", "ぶじ", "平安；顺利", "safely; without trouble"],
+  ["通り過ぎる", "とおりすぎる", "经过；通过", "to pass by; to go past"],
+  ["近づく", "ちかづく", "靠近；接近", "to approach; to come near"],
+  ["すれ違う", "すれちがう", "擦身而过；错过", "to pass each other"],
+  ["細長い", "ほそながい", "细长", "long and thin"],
+  ["塊", "かたまり", "块；团", "lump; mass"],
+  ["届ける", "とどける", "送达；递送", "to deliver; to bring"],
+  ["燃料", "ねんりょう", "燃料", "fuel"],
+  ["目指す", "めざす", "以…为目标；朝…前进", "to aim for; to head toward"],
+  ["危険", "きけん", "危险", "danger; dangerous"],
+  ["守る", "まもる", "保护；守护", "to protect; to defend"],
+  ["成功", "せいこう", "成功", "success"],
+  ["観測", "かんそく", "观测", "observation (scientific)"],
+  ["期待する", "きたいする", "期待；期望", "to expect; to hope for"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>宇宙探査<rt>うちゅうたんさ</rt></ruby><ruby>機<rt>き</rt></ruby>、「はやぶさ2」のニュースです。",
+   "zh": "这是关于日本宇宙探测器「隼鸟2号」的新闻。",
+   "en": "This is news about Japan's space probe \"Hayabusa2.\"",
+   "t": [23.66, 29.78]
+  },
+  {
+   "ja": "JAXA=<ruby>宇宙<rt>うちゅう</rt></ruby><ruby>航空<rt>こうくう</rt></ruby><ruby>研究開発機構<rt>けんきゅうかいはつきこう</rt></ruby>は、「はやぶさ2」が<ruby>小惑星<rt>しょうわくせい</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くを<ruby>無事<rt>ぶじ</rt></ruby>に<ruby>通<rt>とお</rt></ruby>り<ruby>過<rt>す</rt></ruby>ぎたと<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JAXA（宇宙航空研究开发机构）宣布，“隼鸟2号”已安全飞过小行星附近。",
+   "en": "JAXA, the Japan Aerospace Exploration Agency, announced that Hayabusa2 safely passed close to an asteroid.",
+   "t": [30.48, 43.12]
+  },
+  {
+   "ja": "「はやぶさ2」は、7<ruby>月<rt>がつ</rt></ruby>5<ruby>日<rt>いつか</rt></ruby>の<ruby>午後<rt>ごご</rt></ruby>6<ruby>時半<rt>じはん</rt></ruby>ごろ、「トリフネ」という<ruby>小惑星<rt>しょうわくせい</rt></ruby>に<ruby>最<rt>もっと</rt></ruby>も<ruby>近<rt>ちか</rt></ruby>づきました。",
+   "zh": "「隼鸟2号」在7月5日傍晚6点半左右，最接近了名为「Torifune」的小行星。",
+   "en": "Hayabusa2 made its closest approach to an asteroid called \"Torifune\" at around 6:30 p.m. on July 5th.",
+   "t": [43.82, 55.13]
+  },
+  {
+   "ja": "このとき、<ruby>小惑星<rt>しょうわくせい</rt></ruby>の<ruby>中心<rt>ちゅうしん</rt></ruby>から、およそ800メートルの<ruby>近<rt>ちか</rt></ruby>さまで<ruby>近<rt>ちか</rt></ruby>づきました。",
+   "zh": "这时，它接近到距离小行星中心大约800米的地方。",
+   "en": "At that time, it came within about 800 meters of the center of the asteroid.",
+   "t": [55.83, 65.33]
+  },
+  {
+   "ja": "<ruby>探査機<rt>たんさき</rt></ruby>と<ruby>小惑星<rt>しょうわくせい</rt></ruby>は、<ruby>秒速<rt>びょうそく</rt></ruby>およそ5.2キロという、とても<ruby>速<rt>はや</rt></ruby>いスピードですれ<ruby>違<rt>ちが</rt></ruby>いました。",
+   "zh": "探测器与小行星以每秒约5.2公里的极快速度擦身而过。",
+   "en": "The probe and the asteroid passed each other at a very high speed of about 5.2 kilometers per second.",
+   "t": [66.03, 76.57]
+  },
+  {
+   "ja": "<ruby>星<rt>ほし</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くを、ぶつからずに<ruby>通<rt>とお</rt></ruby>り<ruby>過<rt>す</rt></ruby>ぎることを、「フライバイ」と<ruby>言<rt>い</rt></ruby>います。",
+   "zh": "从天体附近不相撞地经过，这叫做「飞掠（flyby）」。",
+   "en": "Passing close to a celestial body without hitting it is called a \"flyby.\"",
+   "t": [77.27, 85.43]
+  },
+  {
+   "ja": "「はやぶさ2」は、<ruby>通<rt>とお</rt></ruby>り<ruby>過<rt>す</rt></ruby>ぎながら、カメラで<ruby>小惑星<rt>しょうわくせい</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>りました。",
+   "zh": "“隼鸟2号”在飞过的同时，用相机拍摄了小行星的照片。",
+   "en": "As it passed, Hayabusa2 took photos of the asteroid with its camera.",
+   "t": [86.13, 94.77]
+  },
+  {
+   "ja": "トリフネは、<ruby>細長<rt>ほそなが</rt></ruby>い<ruby>形<rt>かたち</rt></ruby>をしていて、<ruby>長<rt>なが</rt></ruby>いところで、およそ700メートルの<ruby>大<rt>おお</rt></ruby>きさです。",
+   "zh": "Torifune呈细长的形状，最长处约有700米大。",
+   "en": "Torifune has a long, thin shape and is about 700 meters at its longest.",
+   "t": [95.47, 105.67]
+  },
+  {
+   "ja": "<ruby>写真<rt>しゃしん</rt></ruby>では、<ruby>二<rt>ふた</rt></ruby>つの<ruby>塊<rt>かたまり</rt></ruby>がくっついたような<ruby>形<rt>かたち</rt></ruby>に<ruby>見<rt>み</rt></ruby>えました。",
+   "zh": "在照片里，它看起来像是两个块状物连在一起的形状。",
+   "en": "In the photos, it looked like two lumps stuck together.",
+   "t": [106.37, 113.57]
+  },
+  {
+   "ja": "「はやぶさ2」は、2020<ruby>年<rt>ねん</rt></ruby>に、<ruby>小惑星<rt>しょうわくせい</rt></ruby>「リュウグウ」の<ruby>砂<rt>すな</rt></ruby>を<ruby>地球<rt>ちきゅう</rt></ruby>に<ruby>届<rt>とど</rt></ruby>けた<ruby>探査機<rt>たんさき</rt></ruby>です。",
+   "zh": "「隼鸟2号」是在2020年把小行星「龙宫」的沙子送回地球的探测器。",
+   "en": "Hayabusa2 is the probe that delivered sand from the asteroid \"Ryugu\" to Earth in 2020.",
+   "t": [114.27, 125.02]
+  },
+  {
+   "ja": "その<ruby>後<rt>ご</rt></ruby>も、<ruby>燃料<rt>ねんりょう</rt></ruby>が<ruby>残<rt>のこ</rt></ruby>っていたため、<ruby>新<rt>あたら</rt></ruby>しい<ruby>旅<rt>たび</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けています。",
+   "zh": "之后由于还有剩余的燃料，它继续着新的旅程。",
+   "en": "After that, since it still had fuel left, it has continued on a new journey.",
+   "t": [125.72, 133.52]
+  },
+  {
+   "ja": "<ruby>次<rt>つぎ</rt></ruby>は、2031<ruby>年<rt>ねん</rt></ruby>に、「1998 KY26」という、もっと<ruby>小<rt>ちい</rt></ruby>さな<ruby>小惑星<rt>しょうわくせい</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>します。",
+   "zh": "接下来，它将在2031年前往一颗更小的、名为「1998 KY26」的小行星。",
+   "en": "Next, it will head for a smaller asteroid called \"1998 KY26\" in 2031.",
+   "t": [134.22, 147.11]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>成功<rt>せいこう</rt></ruby>は、<ruby>将来<rt>しょうらい</rt></ruby>、<ruby>地球<rt>ちきゅう</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>づく<ruby>危険<rt>きけん</rt></ruby>な<ruby>星<rt>ほし</rt></ruby>から、<ruby>地球<rt>ちきゅう</rt></ruby>を<ruby>守<rt>まも</rt></ruby>る<ruby>技術<rt>ぎじゅつ</rt></ruby>にもつながると<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "这次的成功，被期待将来也能用于保护地球免受靠近地球的危险天体的技术。",
+   "en": "It is hoped that this success will also lead to technology to protect Earth from dangerous objects approaching it in the future.",
+   "t": [147.81, 160.31]
+  },
+  {
+   "ja": "JAXAは、「<ruby>難<rt>むずか</rt></ruby>しい<ruby>観測<rt>かんそく</rt></ruby>に<ruby>成功<rt>せいこう</rt></ruby>しました」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "JAXA表示：「成功完成了一次高难度的观测。」",
+   "en": "JAXA says, \"We succeeded in a difficult observation.\"",
+   "t": [161.01, 168.5]
+  }
+ ]
+}

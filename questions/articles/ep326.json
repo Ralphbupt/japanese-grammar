@@ -1,0 +1,104 @@
+{
+ "id": "ep326",
+ "lv": "N4-N3",
+ "date": "2026-12-05",
+ "title": "12月なのに梅雨のような大雨、九州などで記録的な雨のおそれ",
+ "zh": "12月却下梅雨般大雨，九州等地或现创纪录降雨",
+ "en": "Rainy-season-like downpours in December, record rain possible in Kyushu",
+ "words": [
+  ["前線", "ぜんせん", "锋面", "(weather) front"],
+  ["流れ込む", "ながれこむ", "流入", "to flow in"],
+  ["おそれ", "おそれ", "可能会（发生坏事）；危险", "risk; danger (that something bad may happen)"],
+  ["激しい", "はげしい", "激烈的；猛烈的", "intense; violent; heavy"],
+  ["記録的", "きろくてき", "创纪录的", "record-breaking"],
+  ["すっきりしない", "すっきりしない", "不清爽；阴沉不爽", "not clear; gloomy; unsettled"],
+  ["土砂災害", "どしゃさいがい", "泥石流灾害；山体滑坡灾害", "landslide disaster"],
+  ["くぐる", "くぐる", "穿过；钻过", "to pass under; to go through"]
+ ],
+ "s": [
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby>になりましたが、<ruby>6日<rt>むいか</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>から、<ruby>梅雨<rt>つゆ</rt></ruby>の<ruby>時期<rt>じき</rt></ruby>のような<ruby>天気<rt>てんき</rt></ruby>になりそうです。",
+   "zh": "虽然已经到了12月，但从6日（周日）起，天气可能会变得像梅雨季节一样。",
+   "en": "It is December, but from Sunday the 6th, the weather looks set to turn like the rainy season.",
+   "t": [16.88, 26.39]
+  },
+  {
+   "ja": "<ruby>本州<rt>ほんしゅう</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くに<ruby>前線<rt>ぜんせん</rt></ruby>が<ruby>止<rt>と</rt></ruby>まって、その<ruby>上<rt>うえ</rt></ruby>を<ruby>低気圧<rt>ていきあつ</rt></ruby>が<ruby>何度<rt>なんど</rt></ruby>も<ruby>通<rt>とお</rt></ruby>る<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "预计锋面将停滞在本州附近，低气压会多次从锋面上经过。",
+   "en": "A front is expected to stall near Honshu, with areas of low pressure passing along it again and again.",
+   "t": [27.09, 36.14]
+  },
+  {
+   "ja": "<ruby>前線<rt>ぜんせん</rt></ruby>に<ruby>向<rt>む</rt></ruby>かって、<ruby>暖<rt>あたた</rt></ruby>かくて<ruby>湿<rt>しめ</rt></ruby>った<ruby>空気<rt>くうき</rt></ruby>が<ruby>流<rt>なが</rt></ruby>れ<ruby>込<rt>こ</rt></ruby>みます。",
+   "zh": "温暖潮湿的空气会流向锋面。",
+   "en": "Warm, humid air will flow in toward the front.",
+   "t": [36.84, 43.65]
+  },
+  {
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>は<ruby>5日<rt>いつか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>から、<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>北部<rt>ほくぶ</rt></ruby>で<ruby>降<rt>ふ</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めます。",
+   "zh": "雨将从5日傍晚起在九州北部开始下。",
+   "en": "The rain will start in northern Kyushu from the evening of the 5th.",
+   "t": [44.35, 51.26]
+  },
+  {
+   "ja": "<ruby>6日<rt>むいか</rt></ruby>から<ruby>8日<rt>ようか</rt></ruby>にかけて、<ruby>九州<rt>きゅうしゅう</rt></ruby>や<ruby>中国地方<rt>ちゅうごくちほう</rt></ruby>、<ruby>北陸<rt>ほくりく</rt></ruby>では、<ruby>警報<rt>けいほう</rt></ruby>が<ruby>出<rt>で</rt></ruby>るほどの<ruby>大雨<rt>おおあめ</rt></ruby>になるおそれがあります。",
+   "zh": "6日至8日，九州、中国地区和北陆地区可能会出现达到发布警报级别的大雨。",
+   "en": "From the 6th to the 8th, Kyushu, the Chugoku region and Hokuriku could see rain heavy enough for warnings to be issued.",
+   "t": [51.96, 64.06]
+  },
+  {
+   "ja": "1<ruby>時間<rt>じかん</rt></ruby>に50ミリ<ruby>以上<rt>いじょう</rt></ruby>の、<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>激<rt>はげ</rt></ruby>しい<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るところもありそうです。",
+   "zh": "有些地方可能会下每小时50毫米以上的极强降雨。",
+   "en": "Some places may get very heavy rain of 50 millimeters or more an hour.",
+   "t": [64.76, 73.28]
+  },
+  {
+   "ja": "<ruby>6日<rt>むいか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>までの24<ruby>時間<rt>じかん</rt></ruby>に<ruby>降<rt>ふ</rt></ruby>る<ruby>雨<rt>あめ</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>いところで、<ruby>九州<rt>きゅうしゅう</rt></ruby>の<ruby>北部<rt>ほくぶ</rt></ruby>で120ミリ、<ruby>中国地方<rt>ちゅうごくちほう</rt></ruby>で100ミリの<ruby>予想<rt>よそう</rt></ruby>です。",
+   "zh": "预计到6日傍晚为止的24小时降雨量，多的地方九州北部为120毫米，中国地区为100毫米。",
+   "en": "Rainfall in the 24 hours to the evening of the 6th is forecast to reach 120 millimeters in northern Kyushu and 100 millimeters in the Chugoku region in the wettest places.",
+   "t": [73.98, 88.21]
+  },
+  {
+   "ja": "<ruby>九州北部<rt>きゅうしゅうほくぶ</rt></ruby>の<ruby>一部<rt>いちぶ</rt></ruby>では、<ruby>2日間<rt>ふつかかん</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>が、いつもの12<ruby>月<rt>がつ</rt></ruby>ひと<ruby>月分<rt>つきぶん</rt></ruby>の2<ruby>倍<rt>ばい</rt></ruby>から3<ruby>倍<rt>ばい</rt></ruby>になるおそれがあります。",
+   "zh": "九州北部部分地区，两天的降雨量可能达到往年12月整月降雨量的2到3倍。",
+   "en": "In parts of northern Kyushu, two days of rain could be two to three times what normally falls in the whole month of December.",
+   "t": [88.91, 101.13]
+  },
+  {
+   "ja": "12<ruby>月<rt>がつ</rt></ruby>としては、<ruby>記録的<rt>きろくてき</rt></ruby>な<ruby>大雨<rt>おおあめ</rt></ruby>になるかもしれません。",
+   "zh": "就12月而言，可能会是创纪录的大雨。",
+   "en": "It may turn into record-breaking rain for December.",
+   "t": [101.83, 108.69]
+  },
+  {
+   "ja": "<ruby>気温<rt>きおん</rt></ruby>も<ruby>高<rt>たか</rt></ruby>く、<ruby>8日<rt>ようか</rt></ruby>ごろまで、<ruby>名古屋<rt>なごや</rt></ruby>や<ruby>大阪<rt>おおさか</rt></ruby>、<ruby>福岡<rt>ふくおか</rt></ruby>では、<ruby>最高気温<rt>さいこうきおん</rt></ruby>が20<ruby>度<rt>ど</rt></ruby>ぐらいになりそうです。",
+   "zh": "气温也偏高，到8日前后，名古屋、大阪、福冈的最高气温可能在20度左右。",
+   "en": "Temperatures will be high too: until around the 8th, highs in Nagoya, Osaka and Fukuoka look set to be around 20 degrees.",
+   "t": [109.39, 121.13]
+  },
+  {
+   "ja": "<ruby>9日<rt>ここのか</rt></ruby>と<ruby>10日<rt>とおか</rt></ruby>も、<ruby>太平洋側<rt>たいへいようがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>り、すっきりしない<ruby>天気<rt>てんき</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "9日和10日，以太平洋一侧为中心也会下雨，预计阴雨不爽的天气将持续。",
+   "en": "On the 9th and 10th, too, rain is expected mainly on the Pacific side, with gloomy weather continuing.",
+   "t": [121.83, 132.39]
+  },
+  {
+   "ja": "<ruby>山<rt>やま</rt></ruby>やがけが<ruby>崩<rt>くず</rt></ruby>れる<ruby>土砂<rt>どしゃ</rt></ruby><ruby>災害<rt>さいがい</rt></ruby>や、<ruby>低<rt>ひく</rt></ruby>い<ruby>土地<rt>とち</rt></ruby>が<ruby>水<rt>みず</rt></ruby>につかることに、<ruby>注意<rt>ちゅうい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "需要注意山体和悬崖崩塌的泥石流灾害，以及低洼地区被水淹没。",
+   "en": "Care is needed for landslides, where hills and cliffs collapse, and for low-lying land being flooded.",
+   "t": [133.09, 142.81]
+  },
+  {
+   "ja": "<ruby>川<rt>かわ</rt></ruby>の<ruby>水<rt>みず</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えることや、<ruby>雷<rt>かみなり</rt></ruby>や<ruby>竜巻<rt>たつまき</rt></ruby>などの<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>にも、<ruby>気<rt>き</rt></ruby>をつけてください。",
+   "zh": "也请注意河水上涨，以及雷电、龙卷风等强风。",
+   "en": "Please also watch out for rising rivers, lightning, and strong winds such as tornadoes.",
+   "t": [143.51, 152.87]
+  },
+  {
+   "ja": "<ruby>道路<rt>どうろ</rt></ruby>の<ruby>下<rt>した</rt></ruby>をくぐる<ruby>低<rt>ひく</rt></ruby>い<ruby>道<rt>みち</rt></ruby>は、<ruby>水<rt>みず</rt></ruby>がたまりやすいので、<ruby>車<rt>くるま</rt></ruby>で<ruby>通<rt>とお</rt></ruby>るときは<ruby>注意<rt>ちゅうい</rt></ruby>してください。",
+   "zh": "从道路下方穿过的低洼道路容易积水，开车经过时请注意。",
+   "en": "Low roads that pass under other roads fill with water easily, so please be careful when driving through them.",
+   "t": [153.57, 164.01]
+  }
+ ]
+}

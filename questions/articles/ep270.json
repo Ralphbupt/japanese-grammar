@@ -1,0 +1,104 @@
+{
+ "id": "ep270",
+ "lv": "N4-N3",
+ "date": "2026-11-07",
+ "title": "国税庁のふりをした偽メールが急増、相談1万4000件",
+ "zh": "冒充国税厅的诈骗邮件激增，咨询达1.4万件",
+ "en": "Fake tax agency emails surge, with 14,000 inquiries in a month",
+ "words": [
+  ["ふり", "ふり", "假装（〜のふりをする＝冒充……）", "pretending (〜のふりをする = to pretend to be)"],
+  ["件名", "けんめい", "（邮件）主题", "subject (of an email)"],
+  ["至急", "しきゅう", "紧急，火速", "urgent, immediately"],
+  ["本物", "ほんもの", "真的，真货", "the real thing, genuine"],
+  ["盗む", "ぬすむ", "偷，盗取", "to steal"],
+  ["相談", "そうだん", "咨询，商量", "consultation, asking for advice"],
+  ["だまし取る", "だましとる", "骗取", "to cheat someone out of (money)"],
+  ["呼びかける", "よびかける", "呼吁", "to call on, to urge (the public)"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>国税庁<rt>こくぜいちょう</rt></ruby>のふりをした、うそのメールが、<ruby>急<rt>きゅう</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えています。",
+   "zh": "冒充国税厅的虚假邮件正在急剧增加。",
+   "en": "Fake emails pretending to be from the National Tax Agency are rapidly increasing.",
+   "t": [17.8, 24.74]
+  },
+  {
+   "ja": "メールの<ruby>送<rt>おく</rt></ruby>り<ruby>主<rt>ぬし</rt></ruby>には、「<ruby>国税庁<rt>こくぜいちょう</rt></ruby>」や、<ruby>税金<rt>ぜいきん</rt></ruby>の<ruby>手続<rt>てつづ</rt></ruby>きをするシステム「e-Tax」の<ruby>名前<rt>なまえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ます。",
+   "zh": "邮件的发件人显示为“国税厅”或办理税务手续的系统“e-Tax”的名字。",
+   "en": "The sender of the emails shows the name \"National Tax Agency\" or \"e-Tax,\" the system used for tax procedures.",
+   "t": [25.44, 37.1]
+  },
+  {
+   "ja": "<ruby>送<rt>おく</rt></ruby>り<ruby>主<rt>ぬし</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は、メールを<ruby>送<rt>おく</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>が<ruby>自由<rt>じゆう</rt></ruby>に<ruby>決<rt>き</rt></ruby>めることができるからです。",
+   "zh": "这是因为发件人的名字可以由发邮件的人自由设定。",
+   "en": "This is because the person sending an email can freely choose the sender's name.",
+   "t": [37.8, 45.94]
+  },
+  {
+   "ja": "<ruby>件名<rt>けんめい</rt></ruby>には、「<ruby>至急<rt>しきゅう</rt></ruby>」や「<ruby>警告<rt>けいこく</rt></ruby>」などの<ruby>言葉<rt>ことば</rt></ruby>が<ruby>書<rt>か</rt></ruby>いてあります。",
+   "zh": "邮件主题里写着“紧急”“警告”等字样。",
+   "en": "The subject lines contain words such as \"urgent\" and \"warning.\"",
+   "t": [46.64, 53.88]
+  },
+  {
+   "ja": "メールには、「<ruby>税金<rt>ぜいきん</rt></ruby>が<ruby>戻<rt>もど</rt></ruby>ってきます」や「まだ<ruby>払<rt>はら</rt></ruby>っていない<ruby>税金<rt>ぜいきん</rt></ruby>があります」などと<ruby>書<rt>か</rt></ruby>いてあります。",
+   "zh": "邮件里写着“您的税款将被退还”“您还有未缴的税款”等内容。",
+   "en": "The emails say things like \"Your tax will be refunded\" or \"You have unpaid tax.\"",
+   "t": [54.58, 65.5]
+  },
+  {
+   "ja": "<ruby>中<rt>なか</rt></ruby>には、<ruby>戻<rt>もど</rt></ruby>ってくるお<ruby>金<rt>かね</rt></ruby>の<ruby>額<rt>がく</rt></ruby>を、<ruby>細<rt>こま</rt></ruby>かく<ruby>書<rt>か</rt></ruby>いたメールもあります。",
+   "zh": "其中还有详细写明退还金额的邮件。",
+   "en": "Some of the emails even give the exact amount of money to be returned.",
+   "t": [66.2, 74.03]
+  },
+  {
+   "ja": "メールのリンクを<ruby>押<rt>お</rt></ruby>すと、<ruby>本物<rt>ほんもの</rt></ruby>によく<ruby>似<rt>に</rt></ruby>た、にせのサイトに<ruby>行<rt>い</rt></ruby>きます。",
+   "zh": "点击邮件里的链接，就会进入一个和真网站很像的假网站。",
+   "en": "If you tap the link in the email, you go to a fake site that looks very much like the real one.",
+   "t": [74.73, 82.36]
+  },
+  {
+   "ja": "そこで<ruby>名前<rt>なまえ</rt></ruby>やカードの<ruby>番号<rt>ばんごう</rt></ruby>などを<ruby>入<rt>い</rt></ruby>れると、<ruby>情報<rt>じょうほう</rt></ruby>が<ruby>盗<rt>ぬす</rt></ruby>まれてしまいます。",
+   "zh": "如果在那里输入姓名或卡号等，信息就会被盗走。",
+   "en": "If you enter your name, card number or other details there, the information is stolen.",
+   "t": [83.06, 91.2]
+  },
+  {
+   "ja": "アプリをダウンロードさせようとするメールもあります。",
+   "zh": "也有试图让人下载应用程序的邮件。",
+   "en": "Some emails also try to get people to download an app.",
+   "t": [91.9, 97.42]
+  },
+  {
+   "ja": "<ruby>国税庁<rt>こくぜいちょう</rt></ruby>には、9<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりから10<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりまでに、およそ1<ruby>万<rt>まん</rt></ruby>4000<ruby>件<rt>けん</rt></ruby>の<ruby>相談<rt>そうだん</rt></ruby>がありました。",
+   "zh": "从9月底到10月底，国税厅共收到约1万4000件咨询。",
+   "en": "From late September to late October, the National Tax Agency received about 14,000 inquiries.",
+   "t": [98.12, 108.96]
+  },
+  {
+   "ja": "それまでは、<ruby>相談<rt>そうだん</rt></ruby>は<ruby>1日<rt>いちにち</rt></ruby>に<ruby>十数<rt>じゅうすう</rt></ruby><ruby>件<rt>けん</rt></ruby>ぐらいでした。",
+   "zh": "在那之前，咨询每天只有十几件左右。",
+   "en": "Before that, there were only about a dozen or so inquiries a day.",
+   "t": [109.66, 116.24]
+  },
+  {
+   "ja": "<ruby>実際<rt>じっさい</rt></ruby>に、お<ruby>金<rt>かね</rt></ruby>をだまし<ruby>取<rt>と</rt></ruby>られた<ruby>人<rt>ひと</rt></ruby>もいます。",
+   "zh": "实际上，也有人被骗走了钱。",
+   "en": "Some people have actually been cheated out of money.",
+   "t": [116.94, 122.46]
+  },
+  {
+   "ja": "<ruby>国税庁<rt>こくぜいちょう</rt></ruby>は、「メールで、<ruby>税金<rt>ぜいきん</rt></ruby>を<ruby>返<rt>かえ</rt></ruby>す<ruby>手続<rt>てつづ</rt></ruby>きを<ruby>案内<rt>あんない</rt></ruby>したり、<ruby>税金<rt>ぜいきん</rt></ruby>を<ruby>払<rt>はら</rt></ruby>うように<ruby>言<rt>い</rt></ruby>ったりすることはありません」と<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "国税厅表示：“我们不会通过邮件指导退税手续，也不会要求缴税。”",
+   "en": "The National Tax Agency says, \"We never guide people through tax refunds or tell them to pay tax by email.\"",
+   "t": [123.16, 136.82]
+  },
+  {
+   "ja": "そして、「おかしいと<ruby>思<rt>おも</rt></ruby>ったら、リンクを<ruby>押<rt>お</rt></ruby>したり、アプリをダウンロードしたりしないでください」と<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "并呼吁：“如果觉得可疑，请不要点击链接或下载应用程序。”",
+   "en": "It also urges people, \"If something seems strange, do not tap links or download apps.\"",
+   "t": [137.52, 149.23]
+  }
+ ]
+}

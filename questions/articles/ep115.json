@@ -1,0 +1,103 @@
+{
+ "id": "ep115",
+ "lv": "N4-N3",
+ "date": "2026-08-12",
+ "title": "日本人の大腸がん、半数に腸内細菌の毒素が関与",
+ "zh": "日本半数大肠癌与肠道细菌毒素有关",
+ "en": "Gut bacteria toxin linked to half of colorectal cancers in Japan",
+ "words": [
+  ["大腸がん", "だいちょうがん", "大肠癌", "colorectal cancer"],
+  ["腸内細菌", "ちょうないさいきん", "肠道细菌", "gut bacteria"],
+  ["毒素", "どくそ", "毒素", "toxin"],
+  ["関わる", "かかわる", "与…有关", "to be involved in"],
+  ["患者", "かんじゃ", "患者", "patient"],
+  ["診断", "しんだん", "诊断", "diagnosis"],
+  ["解析", "かいせき", "解析；分析", "analysis"],
+  ["大腸菌", "だいちょうきん", "大肠杆菌", "E. coli bacteria"],
+  ["遺伝子", "いでんし", "基因", "gene"],
+  ["傷つける", "きずつける", "损伤", "to damage"],
+  ["痕跡", "こんせき", "痕迹", "trace; mark"],
+  ["変異", "へんい", "变异", "mutation"],
+  ["発生", "はっせい", "发生", "occurrence; onset"],
+  ["割合", "わりあい", "比例", "ratio; percentage"],
+  ["謎", "なぞ", "谜", "mystery"],
+  ["手がかり", "てがかり", "线索", "clue"],
+  ["期待", "きたい", "期待", "expectation; hope"],
+  ["腸", "ちょう", "肠", "intestines; gut"],
+  ["可能性", "かのうせい", "可能性", "possibility"],
+  ["除菌", "じょきん", "除菌；杀菌", "eliminating bacteria"],
+  ["取り除く", "とりのぞく", "去除", "to remove"],
+  ["予防", "よぼう", "预防", "prevention"],
+  ["細菌", "さいきん", "细菌", "bacteria"],
+  ["検査", "けんさ", "检查", "test; examination"],
+  ["対策", "たいさく", "对策", "countermeasure"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>大阪大学<rt>おおさかだいがく</rt></ruby>と<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>などの<ruby>研究<rt>けんきゅう</rt></ruby>チームは、<ruby>日本人<rt>にほんじん</rt></ruby>の<ruby>大腸<rt>だいちょう</rt></ruby>がんの<ruby>半数<rt>はんすう</rt></ruby><ruby>近<rt>ちか</rt></ruby>くに、<ruby>腸内<rt>ちょうない</rt></ruby><ruby>細菌<rt>さいきん</rt></ruby>が<ruby>作<rt>つく</rt></ruby>る<ruby>毒素<rt>どくそ</rt></ruby>が<ruby>関<rt>かか</rt></ruby>わっているとみられるという<ruby>研究結果<rt>けんきゅうけっか</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "大阪大学和东京大学等的研究团队发表研究结果称，日本人的大肠癌中近半数被认为与肠道细菌产生的毒素有关。",
+   "en": "A research team from Osaka University, the University of Tokyo, and others announced research results showing that toxins produced by gut bacteria are believed to be involved in nearly half of colorectal cancers in Japanese people.",
+   "t": [23.54, 41.92]
+  },
+  {
+   "ja": "<ruby>大腸<rt>だいちょう</rt></ruby>がんは、<ruby>日本<rt>にほん</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>患者<rt>かんじゃ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が<ruby>多<rt>おお</rt></ruby>いがんの<ruby>一<rt>ひと</rt></ruby>つで、1<ruby>年<rt>ねん</rt></ruby>におよそ15<ruby>万人<rt>まんにん</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しく<ruby>診断<rt>しんだん</rt></ruby>されています。",
+   "zh": "大肠癌是日本患者人数最多的癌症之一，每年约有15万人被新确诊。",
+   "en": "Colorectal cancer is one of the cancers with the most patients in Japan, with about 150,000 people newly diagnosed each year.",
+   "t": [42.62, 55.53]
+  },
+  {
+   "ja": "<ruby>研究<rt>けんきゅう</rt></ruby>チームは、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>国立<rt>こくりつ</rt></ruby>がん<ruby>研究<rt>けんきゅう</rt></ruby>センター<ruby>中央<rt>ちゅうおう</rt></ruby><ruby>病院<rt>びょういん</rt></ruby>と、<ruby>大阪大学<rt>おおさかだいがく</rt></ruby>の<ruby>病院<rt>びょういん</rt></ruby>で、<ruby>大腸<rt>だいちょう</rt></ruby>がんの<ruby>患者<rt>かんじゃ</rt></ruby>200<ruby>人<rt>にん</rt></ruby>のがんの<ruby>遺伝子全体<rt>いでんしぜんたい</rt></ruby>を<ruby>詳<rt>くわ</rt></ruby>しく<ruby>解析<rt>かいせき</rt></ruby>しました。",
+   "zh": "研究团队在东京的国立癌症研究中心中央医院和大阪大学的医院，对200名大肠癌患者的癌症全基因组进行了详细解析。",
+   "en": "The research team analyzed in detail the entire cancer genes of 200 colorectal cancer patients at the National Cancer Center Hospital in Tokyo and at Osaka University Hospital.",
+   "t": [56.23, 74.35]
+  },
+  {
+   "ja": "その<ruby>結果<rt>けっか</rt></ruby>、<ruby>腸<rt>ちょう</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にいる<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>大腸菌<rt>だいちょうきん</rt></ruby>が<ruby>作<rt>つく</rt></ruby>る「コリバクチン」という<ruby>毒素<rt>どくそ</rt></ruby>が、がんに<ruby>関係<rt>かんけい</rt></ruby>する<ruby>遺伝子<rt>いでんし</rt></ruby>を<ruby>傷<rt>きず</rt></ruby>つけた<ruby>痕跡<rt>こんせき</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかりました。",
+   "zh": "结果发现，肠道中一部分大肠杆菌产生的名为“可利拉汀（colibactin）”的毒素，留下了损伤癌症相关基因的痕迹。",
+   "en": "As a result, they found traces showing that a toxin called \"colibactin,\" produced by some E. coli in the intestines, had damaged genes related to cancer.",
+   "t": [75.05, 89.98]
+  },
+  {
+   "ja": "コリバクチンによる<ruby>遺伝子<rt>いでんし</rt></ruby>の<ruby>変異<rt>へんい</rt></ruby>は、<ruby>全体<rt>ぜんたい</rt></ruby>の<ruby>約<rt>やく</rt></ruby>45%の<ruby>患者<rt>かんじゃ</rt></ruby>で、がんの<ruby>発生<rt>はっせい</rt></ruby>に<ruby>関<rt>かか</rt></ruby>わっていたとみられます。",
+   "zh": "由可利拉汀引起的基因变异，被认为在全部患者中约45%的人的癌症发生中起了作用。",
+   "en": "Gene mutations caused by colibactin are believed to have been involved in the development of cancer in about 45% of all patients.",
+   "t": [90.68, 103.38]
+  },
+  {
+   "ja": "さらに、40<ruby>歳<rt>さい</rt></ruby>になる<ruby>前<rt>まえ</rt></ruby>に<ruby>大腸<rt>だいちょう</rt></ruby>がんになった<ruby>若<rt>わか</rt></ruby>い<ruby>患者<rt>かんじゃ</rt></ruby>だけを<ruby>見<rt>み</rt></ruby>ると、その<ruby>割合<rt>わりあい</rt></ruby>は<ruby>約<rt>やく</rt></ruby>70%に<ruby>上<rt>のぼ</rt></ruby>りました。",
+   "zh": "此外，仅看40岁前患大肠癌的年轻患者，这一比例高达约70%。",
+   "en": "Furthermore, looking only at young patients who developed colorectal cancer before age 40, the proportion rose to about 70%.",
+   "t": [104.08, 116.87]
+  },
+  {
+   "ja": "<ruby>近年<rt>きんねん</rt></ruby>、<ruby>世界中<rt>せかいじゅう</rt></ruby>で<ruby>若<rt>わか</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>の<ruby>大腸<rt>だいちょう</rt></ruby>がんが<ruby>増<rt>ふ</rt></ruby>えていて、その<ruby>原因<rt>げんいん</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きな<ruby>謎<rt>なぞ</rt></ruby>になっていました。",
+   "zh": "近年来，世界各地年轻人的大肠癌不断增加，其原因一直是个大谜。",
+   "en": "In recent years, colorectal cancer in young people has been increasing around the world, and its cause has been a big mystery.",
+   "t": [117.57, 128.1]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>は、この<ruby>謎<rt>なぞ</rt></ruby>を<ruby>解<rt>と</rt></ruby>くための、<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>手<rt>て</rt></ruby>がかりになると<ruby>期待<rt>きたい</rt></ruby>されています。",
+   "zh": "这项研究被期待成为解开这个谜团的重要线索。",
+   "en": "This research is expected to be an important clue to solving this mystery.",
+   "t": [128.8, 138.48]
+  },
+  {
+   "ja": "コリバクチンを<ruby>作<rt>つく</rt></ruby>る<ruby>大腸菌<rt>だいちょうきん</rt></ruby>は、<ruby>健康<rt>けんこう</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>の<ruby>腸<rt>ちょう</rt></ruby>の<ruby>中<rt>なか</rt></ruby>にもいることがあり、<ruby>毒素<rt>どくそ</rt></ruby>による<ruby>遺伝子<rt>いでんし</rt></ruby>の<ruby>傷<rt>きず</rt></ruby>は、<ruby>若<rt>わか</rt></ruby>いころにつく<ruby>可能性<rt>かのうせい</rt></ruby>があると<ruby>考<rt>かんが</rt></ruby>えられています。",
+   "zh": "产生可利拉汀的大肠杆菌有时也存在于健康人的肠道中，毒素造成的基因损伤被认为可能是在年轻时形成的。",
+   "en": "E. coli that produce colibactin can also be found in the intestines of healthy people, and it is thought that gene damage from the toxin may occur at a young age.",
+   "t": [139.18, 155.23]
+  },
+  {
+   "ja": "<ruby>研究<rt>けんきゅう</rt></ruby>チームは、<ruby>胃<rt>い</rt></ruby>がんの<ruby>原因<rt>げんいん</rt></ruby>になるピロリ<ruby>菌<rt>きん</rt></ruby>の<ruby>除菌<rt>じょきん</rt></ruby>のように、この<ruby>大腸菌<rt>だいちょうきん</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>除<rt>のぞ</rt></ruby>いて、<ruby>大腸<rt>だいちょう</rt></ruby>がんを<ruby>予防<rt>よぼう</rt></ruby>する<ruby>方法<rt>ほうほう</rt></ruby>の<ruby>開発<rt>かいはつ</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>しています。",
+   "zh": "研究团队的目标是，像根除导致胃癌的幽门螺杆菌那样，通过清除这种大肠杆菌来开发预防大肠癌的方法。",
+   "en": "The research team aims to develop a way to prevent colorectal cancer by removing these E. coli, like the eradication of Helicobacter pylori, which causes stomach cancer.",
+   "t": [155.93, 171.51]
+  },
+  {
+   "ja": "<ruby>研究<rt>けんきゅう</rt></ruby>がさらに<ruby>進<rt>すす</rt></ruby>めば、<ruby>原因<rt>げんいん</rt></ruby>となる<ruby>細菌<rt>さいきん</rt></ruby>を<ruby>検査<rt>けんさ</rt></ruby>で<ruby>見<rt>み</rt></ruby>つけて、がんになる<ruby>前<rt>まえ</rt></ruby>に<ruby>対策<rt>たいさく</rt></ruby>ができるようになるかもしれません。",
+   "zh": "如果研究进一步推进，也许就能通过检查发现致病细菌，在患癌之前采取对策。",
+   "en": "If the research progresses further, it may become possible to find the bacteria responsible through tests and take measures before cancer develops.",
+   "t": [172.21, 184.69]
+  }
+ ]
+}

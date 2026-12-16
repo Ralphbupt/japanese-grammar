@@ -1,0 +1,93 @@
+{
+ "id": "ep239",
+ "lv": "N5-N4",
+ "date": "2026-10-23",
+ "title": "ハロウィーンの服を着たペンギンが散歩、松江",
+ "zh": "松江企鹅穿万圣节服装散步",
+ "en": "Penguins in Halloween costumes go for a walk in Matsue",
+ "words": [
+  ["月", "がつ", "月（接在数字后表示月份）", "month (with a number)"],
+  ["花", "はな", "花", "flower"],
+  ["鳥", "とり", "鸟", "bird"],
+  ["服", "ふく", "衣服", "clothes"],
+  ["着る", "きる", "穿（衣服）", "to wear (clothes)"],
+  ["散歩", "さんぽ", "散步", "a walk, stroll"],
+  ["働く", "はたらく", "工作", "to work"],
+  ["手", "て", "手", "hand"],
+  ["作る", "つくる", "做，制作", "to make"],
+  ["色", "いろ", "颜色", "color"],
+  ["形", "かたち", "形状", "shape"],
+  ["いろいろ", "いろいろ", "各种各样", "various, all kinds of"],
+  ["歩く", "あるく", "走，步行", "to walk"],
+  ["住む", "すむ", "居住", "to live (somewhere)"],
+  ["朝", "あさ", "早上", "morning"],
+  ["午後", "ごご", "下午", "afternoon, p.m."],
+  ["半", "はん", "半；（时间）半", "half; thirty minutes past"],
+  ["見る", "みる", "看", "to see, to watch"],
+  ["楽しむ", "たのしむ", "享受，玩得开心", "to enjoy"],
+  ["季節", "きせつ", "季节", "season"],
+  ["変わる", "かわる", "变化，改变", "to change"]
+ ],
+ "s": [
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>31<ruby>日<rt>にち</rt></ruby>は、ハロウィーンです。",
+   "zh": "10月31日是万圣节。",
+   "en": "October 31 is Halloween.",
+   "t": [18.18, 23.63]
+  },
+  {
+   "ja": "<ruby>島根<rt>しまね</rt></ruby><ruby>県<rt>けん</rt></ruby><ruby>松江<rt>まつえ</rt></ruby><ruby>市<rt>し</rt></ruby>に、「<ruby>松江<rt>まつえ</rt></ruby>フォーゲルパーク」という<ruby>花<rt>はな</rt></ruby>と<ruby>鳥<rt>とり</rt></ruby>のテーマパークがあります。",
+   "zh": "岛根县松江市有一个叫“松江Vogel Park”的花与鸟主题公园。",
+   "en": "In Matsue City, Shimane Prefecture, there is a flower and bird theme park called \"Matsue Vogel Park.\"",
+   "t": [24.33, 33.81]
+  },
+  {
+   "ja": "ここで<ruby>今<rt>いま</rt></ruby>、ペンギンたちがハロウィーンの<ruby>服<rt>ふく</rt></ruby>を<ruby>着<rt>き</rt></ruby>て、<ruby>散歩<rt>さんぽ</rt></ruby>をしています。",
+   "zh": "现在在这里，企鹅们穿着万圣节的衣服在散步。",
+   "en": "Here, penguins are now taking walks while wearing Halloween costumes.",
+   "t": [34.51, 42.24]
+  },
+  {
+   "ja": "<ruby>服<rt>ふく</rt></ruby>は、ここで<ruby>働<rt>はたら</rt></ruby>いている<ruby>人<rt>ひと</rt></ruby>たちが、<ruby>手<rt>て</rt></ruby>で<ruby>作<rt>つく</rt></ruby>りました。",
+   "zh": "衣服是在这里工作的人们亲手做的。",
+   "en": "The costumes were handmade by the people who work there.",
+   "t": [42.94, 49.54]
+  },
+  {
+   "ja": "<ruby>服<rt>ふく</rt></ruby>の<ruby>色<rt>いろ</rt></ruby>や<ruby>形<rt>かたち</rt></ruby>は、いろいろです。",
+   "zh": "衣服的颜色和形状各种各样。",
+   "en": "The costumes come in various colors and shapes.",
+   "t": [50.24, 54.75]
+  },
+  {
+   "ja": "ペンギンたちが<ruby>歩<rt>ある</rt></ruby>くと、ハロウィーンのパレードのようです。",
+   "zh": "企鹅们走起来，就像万圣节游行一样。",
+   "en": "When the penguins walk, it looks like a Halloween parade.",
+   "t": [55.45, 61.62]
+  },
+  {
+   "ja": "<ruby>散歩<rt>さんぽ</rt></ruby>をするのは、アフリカに<ruby>住<rt>す</rt></ruby>んでいるケープペンギンです。",
+   "zh": "参加散步的是生活在非洲的南非企鹅（斑嘴环企鹅）。",
+   "en": "The penguins that take the walks are African penguins, which live in Africa.",
+   "t": [62.32, 68.97]
+  },
+  {
+   "ja": "<ruby>散歩<rt>さんぽ</rt></ruby>は<ruby>1日<rt>いちにち</rt></ruby>に2<ruby>回<rt>かい</rt></ruby>、<ruby>朝<rt>あさ</rt></ruby>10<ruby>時半<rt>じはん</rt></ruby>と<ruby>午後<rt>ごご</rt></ruby>2<ruby>時<rt>じ</rt></ruby>から<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "散步一天两次，分别从早上10点半和下午2点开始。",
+   "en": "The walks are held twice a day, starting at 10:30 a.m. and 2 p.m.",
+   "t": [69.67, 77.37]
+  },
+  {
+   "ja": "<ruby>来<rt>き</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>たちは、ペンギンを<ruby>見<rt>み</rt></ruby>て、<ruby>楽<rt>たの</rt></ruby>しんでいます。",
+   "zh": "来的人们看着企鹅，玩得很开心。",
+   "en": "Visitors are enjoying watching the penguins.",
+   "t": [78.07, 84.24]
+  },
+  {
+   "ja": "このテーマパークでは、<ruby>季節<rt>きせつ</rt></ruby>によって、ペンギンの<ruby>服<rt>ふく</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
+   "zh": "在这个主题公园，企鹅的衣服会随着季节而变化。",
+   "en": "At this theme park, the penguins' costumes change with the seasons.",
+   "t": [84.94, 92.33]
+  }
+ ]
+}

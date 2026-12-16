@@ -1,0 +1,78 @@
+{
+ "id": "ep333",
+ "lv": "N5-N4",
+ "date": "2026-12-09",
+ "title": "東京都心の雨の量、今年は2230ミリ　88年ぶりに最多",
+ "zh": "东京市中心年降水量2230毫米，88年来最多",
+ "en": "Central Tokyo's rainfall hits a record 2,230 mm, the most in 88 years",
+ "words": [
+  ["量", "りょう", "量；数量", "amount; quantity"],
+  ["記録", "きろく", "纪录；记录", "record"],
+  ["倍", "ばい", "倍", "times (as much); -fold"],
+  ["次々に", "つぎつぎに", "接连不断地", "one after another"],
+  ["とどまる", "とどまる", "停留；留下", "to stay; to remain in place"],
+  ["続けて", "つづけて", "连续；接连", "in a row; continuously"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>で、<ruby>今年<rt>ことし</rt></ruby><ruby>降<rt>ふ</rt></ruby>った<ruby>雨<rt>あめ</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>が、<ruby>7日<rt>なのか</rt></ruby>までに2230ミリになりました。",
+   "zh": "东京市中心今年的降水量截至7日达到了2230毫米。",
+   "en": "In central Tokyo, the amount of rain that has fallen this year reached 2,230 millimeters by the 7th.",
+   "t": [13.31, 23.58]
+  },
+  {
+   "ja": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>によると、150<ruby>年<rt>ねん</rt></ruby>ぐらい<ruby>前<rt>まえ</rt></ruby>に<ruby>記録<rt>きろく</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>始<rt>はじ</rt></ruby>めてから、いちばん<ruby>多<rt>おお</rt></ruby>い<ruby>量<rt>りょう</rt></ruby>です。",
+   "zh": "据日本气象厅说，这是大约150年前开始记录以来最多的。",
+   "en": "According to the Japan Meteorological Agency, this is the largest amount since records began about 150 years ago.",
+   "t": [24.28, 34.41]
+  },
+  {
+   "ja": "これまでいちばん<ruby>多<rt>おお</rt></ruby>かったのは、1938<ruby>年<rt>ねん</rt></ruby>の2229.6ミリでした。",
+   "zh": "此前的最高纪录是1938年的2229.6毫米。",
+   "en": "The highest until now was 2,229.6 millimeters, in 1938.",
+   "t": [35.11, 45.43]
+  },
+  {
+   "ja": "88<ruby>年<rt>ねん</rt></ruby>ぶりに、<ruby>記録<rt>きろく</rt></ruby>が<ruby>新<rt>あたら</rt></ruby>しくなりました。",
+   "zh": "时隔88年，纪录被刷新了。",
+   "en": "The record was broken for the first time in 88 years.",
+   "t": [46.13, 52.3]
+  },
+  {
+   "ja": "いつもの<ruby>年<rt>とし</rt></ruby>は<ruby>約<rt>やく</rt></ruby>1600ミリなので、<ruby>今年<rt>ことし</rt></ruby>はその1.4<ruby>倍<rt>ばい</rt></ruby>ぐらい<ruby>降<rt>ふ</rt></ruby>りました。",
+   "zh": "往年的降水量约为1600毫米，所以今年下了往年的1.4倍左右。",
+   "en": "A usual year gets about 1,600 millimeters, so this year about 1.4 times that much fell.",
+   "t": [53, 62.24]
+  },
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>は、<ruby>台風<rt>たいふう</rt></ruby>が<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました。",
+   "zh": "今年台风接连不断地到来。",
+   "en": "This year, typhoons came one after another.",
+   "t": [62.94, 68.02]
+  },
+  {
+   "ja": "<ruby>雨<rt>あめ</rt></ruby>を<ruby>降<rt>ふ</rt></ruby>らせる「<ruby>前線<rt>ぜんせん</rt></ruby>」も、<ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby>とどまりました。",
+   "zh": "带来降雨的“锋面”也长时间停留不动。",
+   "en": "Rain-bringing weather fronts also stayed in place for a long time.",
+   "t": [68.72, 75.04]
+  },
+  {
+   "ja": "8<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>からは、37<ruby>日<rt>にち</rt></ruby><ruby>続<rt>つづ</rt></ruby>けて<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>って、これも<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby><ruby>長<rt>なが</rt></ruby>い<ruby>記録<rt>きろく</rt></ruby>になりました。",
+   "zh": "从8月27日起连续37天下雨，这也创下了史上最长纪录。",
+   "en": "From August 27, it rained for 37 days in a row, which was also the longest streak on record.",
+   "t": [75.74, 87.47]
+  },
+  {
+   "ja": "9<ruby>月<rt>がつ</rt></ruby>の1か<ruby>月<rt>げつ</rt></ruby>だけで、<ruby>約<rt>やく</rt></ruby>700ミリの<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りました。",
+   "zh": "仅9月一个月就下了约700毫米的雨。",
+   "en": "In September alone, about 700 millimeters of rain fell.",
+   "t": [88.17, 95.28]
+  },
+  {
+   "ja": "<ruby>千葉市<rt>ちばし</rt></ruby>でも、<ruby>今年<rt>ことし</rt></ruby>の<ruby>雨<rt>あめ</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は2337ミリになって、<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby><ruby>多<rt>おお</rt></ruby>くなりました。",
+   "zh": "千叶市今年的降水量也达到了2337毫米，创下了史上最多纪录。",
+   "en": "In Chiba City too, this year's rainfall reached 2,337 millimeters, the most ever.",
+   "t": [95.98, 106.9]
+  }
+ ]
+}

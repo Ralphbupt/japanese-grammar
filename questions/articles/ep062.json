@@ -1,0 +1,119 @@
+{
+ "id": "ep062",
+ "lv": "N4-N3",
+ "date": "2026-07-12",
+ "title": "2026年7月の飲食料品の値上げは2566品目",
+ "zh": "2026年7月日本食品涨价达2566种",
+ "en": "2,566 food items rise in price in July 2026",
+ "words": [
+  ["値上げ", "ねあげ", "涨价；提价", "price increase; raising prices"],
+  ["飲食料品", "いんしょくりょうひん", "食品和饮料", "food and drink products"],
+  ["品目", "ひんもく", "品种；项目", "item; kind of product"],
+  ["調査", "ちょうさ", "调查", "survey; investigation"],
+  ["加工食品", "かこうしょくひん", "加工食品", "processed food"],
+  ["缶詰", "かんづめ", "罐头", "canned food"],
+  ["大手", "おおて", "大型企业；大厂商", "major company; big-name maker"],
+  ["平均", "へいきん", "平均", "average"],
+  ["情勢", "じょうせい", "局势；形势", "situation; state of affairs"],
+  ["原油", "げんゆ", "原油", "crude oil"],
+  ["価格", "かかく", "价格", "price"],
+  ["材料", "ざいりょう", "材料；原料", "material; ingredient"],
+  ["容器", "ようき", "容器；包装", "container; packaging"],
+  ["円安", "えんやす", "日元贬值", "weak yen; cheap yen"],
+  ["水準", "すいじゅん", "水准；水平", "level; standard"],
+  ["予想", "よそう", "预测；预料", "forecast; prediction"],
+  ["連続", "れんぞく", "连续", "in a row; consecutive"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>や<ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げについてのニュースです。",
+   "zh": "这是一条关于食品和饮料涨价的新闻。",
+   "en": "This is news about price increases for food and drinks.",
+   "t": [19.26, 24.78]
+  },
+  {
+   "ja": "<ruby>帝国<rt>ていこく</rt></ruby>データバンクという<ruby>会社<rt>かいしゃ</rt></ruby>が、<ruby>食品<rt>しょくひん</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>主<rt>おも</rt></ruby>な195<ruby>社<rt>しゃ</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べて、<ruby>値段<rt>ねだん</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>しました。",
+   "zh": "帝国数据银行公司调查了195家主要食品制造企业，考察了价格的变化。",
+   "en": "A company called Teikoku Databank surveyed 195 major food makers and looked into changes in prices.",
+   "t": [25.48, 37.56]
+  },
+  {
+   "ja": "その<ruby>結果<rt>けっか</rt></ruby>、2026<ruby>年<rt>ねん</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>に<ruby>値上<rt>ねあ</rt></ruby>げされる<ruby>飲食料<rt>いんしょくりょう</rt></ruby><ruby>品<rt>ひん</rt></ruby>は、2566<ruby>品目<rt>ひんもく</rt></ruby>になりました。",
+   "zh": "结果显示，2026年7月涨价的食品饮料达到2566个品种。",
+   "en": "As a result, the number of food and drink items with price increases in July 2026 came to 2,566.",
+   "t": [38.26, 50.59]
+  },
+  {
+   "ja": "1か<ruby>月<rt>げつ</rt></ruby>に<ruby>値上<rt>ねあ</rt></ruby>げされる<ruby>品目<rt>ひんもく</rt></ruby>が2000を<ruby>超<rt>こ</rt></ruby>えるのは、<ruby>今年<rt>ことし</rt></ruby>の4<ruby>月<rt>がつ</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、3か<ruby>月<rt>げつ</rt></ruby>ぶりです。",
+   "zh": "单月涨价品种超过2000个，是自今年4月以来时隔三个月。",
+   "en": "It is the first time in three months, since April this year, that more than 2,000 items have had price increases in one month.",
+   "t": [51.29, 61.44]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>の<ruby>値上<rt>ねあ</rt></ruby>げで<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>かったのは、<ruby>即席<rt>そくせき</rt></ruby>めんや<ruby>缶詰<rt>かんづめ</rt></ruby>などの「<ruby>加工<rt>かこう</rt></ruby><ruby>食品<rt>しょくひん</rt></ruby>」でした。",
+   "zh": "7月涨价最多的是方便面、罐头等“加工食品”。",
+   "en": "The most common price increases in July were for \"processed foods\" such as instant noodles and canned goods.",
+   "t": [62.14, 72.1]
+  },
+  {
+   "ja": "<ruby>食<rt>しょく</rt></ruby>パンや<ruby>菓子パン<rt>かしぱん</rt></ruby>などの「パン」も、<ruby>大手<rt>おおて</rt></ruby>メーカーを<ruby>中心<rt>ちゅうしん</rt></ruby>に、たくさん<ruby>値上<rt>ねあ</rt></ruby>げされました。",
+   "zh": "吐司、甜面包等“面包”类，也以大型厂商为主大量涨价。",
+   "en": "Many \"bread\" products, such as sliced bread and sweet buns, also had price increases, mainly from major makers.",
+   "t": [72.8, 82.12]
+  },
+  {
+   "ja": "1<ruby>回<rt>かい</rt></ruby>あたりの<ruby>値上<rt>ねあ</rt></ruby>げ<ruby>率<rt>りつ</rt></ruby>は、<ruby>平均<rt>へいきん</rt></ruby>で11パーセントでした。",
+   "zh": "每次涨价的幅度平均为11%。",
+   "en": "The average price increase per round was 11 percent.",
+   "t": [82.82, 89.97]
+  },
+  {
+   "ja": "<ruby>値上<rt>ねあ</rt></ruby>げの<ruby>主<rt>おも</rt></ruby>な<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>中東<rt>ちゅうとう</rt></ruby>の<ruby>情勢<rt>じょうせい</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>くなったことです。",
+   "zh": "涨价的主要原因是中东局势恶化。",
+   "en": "The main reason for the price increases is the worsening situation in the Middle East.",
+   "t": [90.67, 97.84]
+  },
+  {
+   "ja": "<ruby>情勢<rt>じょうせい</rt></ruby>の<ruby>悪化<rt>あっか</rt></ruby>で、<ruby>原油<rt>げんゆ</rt></ruby>の<ruby>価格<rt>かかく</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がり、<ruby>材料<rt>ざいりょう</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>も<ruby>高<rt>たか</rt></ruby>くなりました。",
+   "zh": "由于局势恶化，原油价格上涨，原材料的价格也变高了。",
+   "en": "Because the situation worsened, crude oil prices rose, and the prices of ingredients also went up.",
+   "t": [98.54, 107.38]
+  },
+  {
+   "ja": "トレーやフィルムなどの<ruby>容器<rt>ようき</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>も、<ruby>上<rt>あ</rt></ruby>がっています。",
+   "zh": "托盘、薄膜等包装容器的价格也在上涨。",
+   "en": "The prices of containers such as trays and film are also rising.",
+   "t": [108.08, 113.76]
+  },
+  {
+   "ja": "さらに、<ruby>円安<rt>えんやす</rt></ruby>も<ruby>進<rt>すす</rt></ruby>んでいて、6<ruby>月末<rt>げつまつ</rt></ruby>には1ドルが162<ruby>円<rt>えん</rt></ruby>になりました。",
+   "zh": "此外，日元贬值也在加剧，6月底1美元兑到了162日元。",
+   "en": "In addition, the yen has also been weakening, and at the end of June, 1 dollar reached 162 yen.",
+   "t": [114.46, 124.16]
+  },
+  {
+   "ja": "これは、およそ39<ruby>年<rt>ねん</rt></ruby>ぶりの<ruby>円安<rt>えんやす</rt></ruby>の<ruby>水準<rt>すいじゅん</rt></ruby>です。",
+   "zh": "这是大约39年来最严重的日元贬值水平。",
+   "en": "This is the weakest level for the yen in about 39 years.",
+   "t": [124.86, 131.58]
+  },
+  {
+   "ja": "2026<ruby>年<rt>ねん</rt></ruby>に<ruby>値上<rt>ねあ</rt></ruby>げされた<ruby>飲食料<rt>いんしょくりょう</rt></ruby><ruby>品<rt>ひん</rt></ruby>は、<ruby>合<rt>あ</rt></ruby>わせて1<ruby>万<rt>まん</rt></ruby>4902<ruby>品目<rt>ひんもく</rt></ruby>になりました。",
+   "zh": "2026年涨价的食品饮料合计达到14902个品种。",
+   "en": "Food and drink items with price increases in 2026 have reached a total of 14,902.",
+   "t": [132.28, 143.39]
+  },
+  {
+   "ja": "<ruby>年間<rt>ねんかん</rt></ruby>で1<ruby>万<rt>まん</rt></ruby><ruby>品目<rt>ひんもく</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えるのは、2022<ruby>年<rt>ねん</rt></ruby>から5<ruby>年<rt>ねん</rt></ruby><ruby>連続<rt>れんぞく</rt></ruby>です。",
+   "zh": "全年超过1万个品种，是自2022年起连续第5年。",
+   "en": "This is the fifth year in a row, since 2022, that the yearly total has exceeded 10,000 items.",
+   "t": [144.09, 152.68]
+  },
+  {
+   "ja": "<ruby>帝国<rt>ていこく</rt></ruby>データバンクは、9<ruby>月<rt>がつ</rt></ruby>には3000<ruby>品目<rt>ひんもく</rt></ruby>を<ruby>超<rt>こ</rt></ruby>え、<ruby>今年<rt>ことし</rt></ruby>で<ruby>最<rt>もっと</rt></ruby>も<ruby>多<rt>おお</rt></ruby>くなると<ruby>予想<rt>よそう</rt></ruby>しています。",
+   "zh": "帝国数据银行预测，9月将超过3000个品种，成为今年最多的一个月。",
+   "en": "Teikoku Databank predicts that September will exceed 3,000 items, the most this year.",
+   "t": [153.38, 164.09]
+  }
+ ]
+}

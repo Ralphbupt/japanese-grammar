@@ -1,0 +1,104 @@
+{
+ "id": "ep070",
+ "lv": "N4-N3",
+ "date": "2026-07-16",
+ "title": "国内のEV（電気自動車）乗用車の販売台数が前年同期比で2倍余に",
+ "zh": "日本国内电动乘用车销量同比增长逾1倍",
+ "en": "Japan's EV passenger car sales more than double year on year",
+ "words": [
+  ["電気自動車", "でんきじどうしゃ", "电动汽车", "electric vehicle (EV)"],
+  ["乗用車", "じょうようしゃ", "乘用车；轿车", "passenger car"],
+  ["販売台数", "はんばいだいすう", "销量；销售台数", "number of units sold"],
+  ["団体", "だんたい", "团体；机构", "organization; group"],
+  ["伸び", "のび", "增长", "growth; increase"],
+  ["割合", "わりあい", "比例；占比", "proportion; percentage"],
+  ["過去最高", "かこさいこう", "历史最高", "record high"],
+  ["人気", "にんき", "人气；受欢迎", "popularity"],
+  ["発表", "はっぴょう", "发布；公布", "announcement; release"],
+  ["補助金", "ほじょきん", "补贴；补助金", "subsidy"],
+  ["充電", "じゅうでん", "充电", "charging (a battery)"],
+  ["課題", "かだい", "课题；难题", "challenge; issue"],
+  ["環境", "かんきょう", "环境", "environment"],
+  ["注目", "ちゅうもく", "关注；瞩目", "attention"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>今年<rt>ことし</rt></ruby>の<ruby>上半期<rt>かみはんき</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>で<ruby>売<rt>う</rt></ruby>れた<ruby>電気自動車<rt>でんきじどうしゃ</rt></ruby>の<ruby>数<rt>かず</rt></ruby>が、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>時期<rt>じき</rt></ruby>の2<ruby>倍以上<rt>ばいいじょう</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "今年上半年，日本销售的电动汽车数量比去年同期增加了两倍以上。",
+   "en": "In the first half of this year, the number of electric cars sold in Japan more than doubled from the same period last year.",
+   "t": [18.64, 29.44]
+  },
+  {
+   "ja": "<ruby>電気自動車<rt>でんきじどうしゃ</rt></ruby>は、ガソリンを<ruby>使<rt>つか</rt></ruby>わず、<ruby>電気<rt>でんき</rt></ruby>で<ruby>走<rt>はし</rt></ruby>る<ruby>車<rt>くるま</rt></ruby>で、「EV」とも<ruby>呼<rt>よ</rt></ruby>ばれます。",
+   "zh": "电动汽车是不使用汽油、靠电力行驶的车，也被称为「EV」。",
+   "en": "Electric cars run on electricity without using gasoline, and they are also called \"EVs.\"",
+   "t": [30.14, 39.69]
+  },
+  {
+   "ja": "<ruby>自動車<rt>じどうしゃ</rt></ruby>の<ruby>販売<rt>はんばい</rt></ruby>を<ruby>調<rt>しら</rt></ruby>べている<ruby>団体<rt>だんたい</rt></ruby>によると、1<ruby>月<rt>がつ</rt></ruby>から6<ruby>月<rt>がつ</rt></ruby>に<ruby>国内<rt>こくない</rt></ruby>で<ruby>売<rt>う</rt></ruby>れたEV<ruby>乗用車<rt>じょうようしゃ</rt></ruby>の<ruby>販売台数<rt>はんばいだいすう</rt></ruby>は、59337<ruby>台<rt>だい</rt></ruby>でした。",
+   "zh": "据调查汽车销售的机构称，1月到6月国内销售的EV乘用车销量为59337台。",
+   "en": "According to an organization that tracks car sales, 59,337 EV passenger cars were sold in Japan from January to June.",
+   "t": [40.39, 56.26]
+  },
+  {
+   "ja": "これは、<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>時期<rt>じき</rt></ruby>のおよそ2.1<ruby>倍<rt>ばい</rt></ruby>で、とても<ruby>大<rt>おお</rt></ruby>きな<ruby>伸<rt>の</rt></ruby>びです。",
+   "zh": "这是去年同期的约2.1倍，是非常大的增长。",
+   "en": "This is about 2.1 times the same period last year, a very large increase.",
+   "t": [56.96, 65.69]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しく<ruby>売<rt>う</rt></ruby>られた<ruby>乗用車<rt>じょうようしゃ</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で、EVが<ruby>占<rt>し</rt></ruby>める<ruby>割合<rt>わりあい</rt></ruby>は<ruby>約<rt>やく</rt></ruby>3%になり、<ruby>過去<rt>かこ</rt></ruby><ruby>最高<rt>さいこう</rt></ruby>になりました。",
+   "zh": "在所有新销售的乘用车中，EV所占比例达到约3%，创下历史最高。",
+   "en": "EVs made up about 3% of all new passenger cars sold, the highest ever.",
+   "t": [66.39, 78.7]
+  },
+  {
+   "ja": "<ruby>一番<rt>いちばん</rt></ruby><ruby>売<rt>う</rt></ruby>れたEVは、トヨタのSUV「bZ4X」という<ruby>車<rt>くるま</rt></ruby>で、13777<ruby>台<rt>だい</rt></ruby>でした。",
+   "zh": "卖得最好的EV是丰田的SUV“bZ4X”，共13777辆。",
+   "en": "The best-selling EV was Toyota's SUV, the \"bZ4X,\" with 13,777 units.",
+   "t": [79.4, 93.11]
+  },
+  {
+   "ja": "この<ruby>車<rt>くるま</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>の<ruby>同<rt>おな</rt></ruby>じ<ruby>時期<rt>じき</rt></ruby>のおよそ69<ruby>倍<rt>ばい</rt></ruby>も<ruby>売<rt>う</rt></ruby>れ、<ruby>大<rt>おお</rt></ruby>きな<ruby>人気<rt>にんき</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めました。",
+   "zh": "这款车的销量约为去年同期的69倍，赢得了极高的人气。",
+   "en": "This car sold about 69 times as many as in the same period last year, gaining great popularity.",
+   "t": [93.81, 103.48]
+  },
+  {
+   "ja": "EVがよく<ruby>売<rt>う</rt></ruby>れるようになった<ruby>理由<rt>りゆう</rt></ruby>の<ruby>一<rt>ひと</rt></ruby>つは、メーカーが<ruby>新<rt>あたら</rt></ruby>しい<ruby>車<rt>くるま</rt></ruby>を<ruby>次々<rt>つぎつぎ</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>したことです。",
+   "zh": "EV变得畅销的原因之一，是厂商接连发布了新车。",
+   "en": "One reason EVs have started selling well is that makers released new cars one after another.",
+   "t": [104.18, 114.98]
+  },
+  {
+   "ja": "もう<ruby>一<rt>ひと</rt></ruby>つの<ruby>理由<rt>りゆう</rt></ruby>は、<ruby>国<rt>くに</rt></ruby>がEVを<ruby>買<rt>か</rt></ruby>う<ruby>人<rt>ひと</rt></ruby>に<ruby>出<rt>だ</rt></ruby>す<ruby>補助金<rt>ほじょきん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やしたことです。",
+   "zh": "另一个原因是，国家增加了发给购买EV的人的补贴。",
+   "en": "Another reason is that the government increased the subsidies it gives to people who buy EVs.",
+   "t": [115.68, 124.15]
+  },
+  {
+   "ja": "<ruby>補助金<rt>ほじょきん</rt></ruby>を<ruby>使<rt>つか</rt></ruby>うと、<ruby>少<rt>すこ</rt></ruby>し<ruby>高<rt>たか</rt></ruby>いEVでも、<ruby>買<rt>か</rt></ruby>いやすい<ruby>値段<rt>ねだん</rt></ruby>になります。",
+   "zh": "使用补贴的话，即使是稍贵一些的EV，也会变成容易入手的价格。",
+   "en": "With the subsidies, even somewhat expensive EVs become affordable.",
+   "t": [124.85, 132.94]
+  },
+  {
+   "ja": "ただ、EVはまだ<ruby>乗用車<rt>じょうようしゃ</rt></ruby><ruby>全体<rt>ぜんたい</rt></ruby>の3%ほどで、ガソリンで<ruby>走<rt>はし</rt></ruby>る<ruby>車<rt>くるま</rt></ruby>のほうがずっと<ruby>多<rt>おお</rt></ruby>いです。",
+   "zh": "不过，EV仍只占乘用车整体的约3%，靠汽油行驶的车要多得多。",
+   "en": "However, EVs are still only about 3% of all passenger cars, and cars that run on gasoline are far more common.",
+   "t": [133.64, 144.63]
+  },
+  {
+   "ja": "EVを<ruby>充電<rt>じゅうでん</rt></ruby>する<ruby>場所<rt>ばしょ</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ないことや、<ruby>車<rt>くるま</rt></ruby>の<ruby>値段<rt>ねだん</rt></ruby>が<ruby>高<rt>たか</rt></ruby>いことが、これからの<ruby>課題<rt>かだい</rt></ruby>だと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "给EV充电的地方少、车价高，这些被认为是今后的课题。",
+   "en": "The small number of places to charge EVs and the high price of the cars are said to be challenges going forward.",
+   "t": [145.33, 156.25]
+  },
+  {
+   "ja": "それでも、<ruby>環境<rt>かんきょう</rt></ruby>に<ruby>優<rt>やさ</rt></ruby>しい<ruby>車<rt>くるま</rt></ruby>として、EVがこれからもっと<ruby>増<rt>ふ</rt></ruby>えるかどうか、<ruby>注目<rt>ちゅうもく</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
+   "zh": "即便如此，作为对环境友好的车，EV今后是否会进一步增加，正受到关注。",
+   "en": "Even so, attention is focused on whether EVs, as environmentally friendly cars, will increase further.",
+   "t": [156.95, 168.54]
+  }
+ ]
+}

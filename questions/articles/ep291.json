@@ -1,0 +1,79 @@
+{
+ "id": "ep291",
+ "lv": "N5-N4",
+ "date": "2026-11-18",
+ "title": "東京・葛飾区の住宅街に野生のシカ、角は1本",
+ "zh": "东京葛饰区住宅区出现野生鹿",
+ "en": "A wild deer wanders into a Tokyo neighborhood",
+ "words": [
+  ["野生", "やせい", "野生", "wild (animal or plant)"],
+  ["住宅街", "じゅうたくがい", "住宅区", "residential area"],
+  ["角", "つの", "角，犄角", "horn; antler"],
+  ["畑", "はたけ", "旱田，菜地", "field (for crops)"],
+  ["近づく", "ちかづく", "靠近，接近", "to approach; to get close"],
+  ["捕まえる", "つかまえる", "抓住，捕捉", "to catch"],
+  ["壊れる", "こわれる", "坏，损坏", "to break; to be broken"]
+ ],
+ "s": [
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby>17<ruby>日<rt>にち</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>葛飾区<rt>かつしかく</rt></ruby>で、<ruby>野生<rt>やせい</rt></ruby>のシカが<ruby>見<rt>み</rt></ruby>つかりました。",
+   "zh": "11月17日早上，在东京葛饰区发现了一头野生鹿。",
+   "en": "On the morning of November 17th, a wild deer was found in Katsushika Ward, Tokyo.",
+   "t": [12.37, 21.71]
+  },
+  {
+   "ja": "<ruby>朝<rt>あさ</rt></ruby>7<ruby>時半<rt>じはん</rt></ruby>ごろ、<ruby>駅<rt>えき</rt></ruby>の<ruby>近<rt>ちか</rt></ruby>くの<ruby>住宅街<rt>じゅうたくがい</rt></ruby>で、シカを<ruby>見<rt>み</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>がいました。",
+   "zh": "早上7点半左右，有人在车站附近的住宅区看到了鹿。",
+   "en": "Around 7:30 a.m., someone saw the deer in a residential area near a train station.",
+   "t": [22.41, 30.42]
+  },
+  {
+   "ja": "<ruby>大人<rt>おとな</rt></ruby>のシカで、<ruby>角<rt>つの</rt></ruby>は1<ruby>本<rt>ほん</rt></ruby>だけでした。",
+   "zh": "那是一头成年鹿，只有1只角。",
+   "en": "It was an adult deer, with only 1 antler.",
+   "t": [31.12, 36.31]
+  },
+  {
+   "ja": "9<ruby>時<rt>じ</rt></ruby>すぎには、<ruby>近<rt>ちか</rt></ruby>くの<ruby>畑<rt>はたけ</rt></ruby>にシカがいました。",
+   "zh": "9点多，鹿出现在附近的田地里。",
+   "en": "A little after 9, the deer was in a nearby field.",
+   "t": [37.01, 42.74]
+  },
+  {
+   "ja": "<ruby>区<rt>く</rt></ruby>は、「シカを<ruby>見<rt>み</rt></ruby>ても、<ruby>近<rt>ちか</rt></ruby>づかないでください」と<ruby>言<rt>い</rt></ruby>いました。",
+   "zh": "区政府提醒说：“即使看到鹿，也请不要靠近。”",
+   "en": "The ward said, \"Even if you see the deer, please do not go near it.\"",
+   "t": [43.44, 50.38]
+  },
+  {
+   "ja": "<ruby>午後<rt>ごご</rt></ruby>2<ruby>時半<rt>じはん</rt></ruby>ごろ、<ruby>専門<rt>せんもん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が、シカを<ruby>眠<rt>ねむ</rt></ruby>らせる<ruby>薬<rt>くすり</rt></ruby>を<ruby>使<rt>つか</rt></ruby>いました。",
+   "zh": "下午2点半左右，专业人员使用了让鹿睡着的药。",
+   "en": "Around 2:30 p.m., specialists used a drug to put the deer to sleep.",
+   "t": [51.08, 59.17]
+  },
+  {
+   "ja": "そして、3<ruby>時<rt>じ</rt></ruby>ごろ、シカを<ruby>捕<rt>つか</rt></ruby>まえました。",
+   "zh": "然后，在3点左右抓住了鹿。",
+   "en": "Then, around 3 o'clock, they caught the deer.",
+   "t": [59.87, 65.32]
+  },
+  {
+   "ja": "けがをした<ruby>人<rt>ひと</rt></ruby>や、<ruby>壊<rt>こわ</rt></ruby>れた<ruby>物<rt>もの</rt></ruby>はありませんでした。",
+   "zh": "没有人受伤，也没有东西被损坏。",
+   "en": "No one was hurt, and nothing was broken.",
+   "t": [66.02, 71.73]
+  },
+  {
+   "ja": "<ruby>千葉県<rt>ちばけん</rt></ruby>でも、<ruby>角<rt>つの</rt></ruby>が1<ruby>本<rt>ほん</rt></ruby>のシカを<ruby>見<rt>み</rt></ruby>た<ruby>人<rt>ひと</rt></ruby>がいました。",
+   "zh": "在千叶县，也有人看到了只有1只角的鹿。",
+   "en": "In Chiba Prefecture, too, people saw a deer with 1 antler.",
+   "t": [72.43, 78.72]
+  },
+  {
+   "ja": "<ruby>同<rt>おな</rt></ruby>じシカかどうかは、まだわかりません。",
+   "zh": "目前还不知道是不是同一头鹿。",
+   "en": "It is not yet known whether it is the same deer.",
+   "t": [79.42, 84.48]
+  }
+ ]
+}

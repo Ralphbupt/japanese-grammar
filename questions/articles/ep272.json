@@ -1,0 +1,104 @@
+{
+ "id": "ep272",
+ "lv": "N4-N3",
+ "date": "2026-11-08",
+ "title": "北海道や東北で記録的な暴風、札幌で積雪10センチ",
+ "zh": "北海道和东北遭创纪录暴风，札幌积雪10厘米",
+ "en": "Record winds hit northern Japan, Sapporo gets 10 cm of snow",
+ "words": [
+  ["大荒れ", "おおあれ", "狂风暴雨，天气恶劣", "stormy, very rough weather"],
+  ["発達", "はったつ", "发展；（低气压等）增强", "development; (of a storm) growing stronger"],
+  ["猛烈", "もうれつ", "猛烈，剧烈", "fierce, violent"],
+  ["積もる", "つもる", "积，堆积", "to pile up, to accumulate (snow, dust)"],
+  ["一気に", "いっきに", "一下子，一口气", "all at once, in one go"],
+  ["停電", "ていでん", "停电", "power outage, blackout"],
+  ["見込み", "みこみ", "预计，预期", "expectation, forecast"],
+  ["警戒", "けいかい", "警戒，戒备", "caution, vigilance, being on guard"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>7日<rt>なのか</rt></ruby>、<ruby>北海道<rt>ほっかいどう</rt></ruby>や<ruby>東北<rt>とうほく</rt></ruby>では、とても<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いて、<ruby>大荒<rt>おおあ</rt></ruby>れの<ruby>天気<rt>てんき</rt></ruby>になりました。",
+   "zh": "7日，北海道和东北地区刮起了非常强的风，天气变得十分恶劣。",
+   "en": "On the 7th, very strong winds blew in Hokkaido and Tohoku, and the weather turned stormy.",
+   "t": [12.49, 22.57]
+  },
+  {
+   "ja": "オホーツク<ruby>海<rt>うみ</rt></ruby>で<ruby>低気圧<rt>ていきあつ</rt></ruby>が<ruby>発達<rt>はったつ</rt></ruby>して、<ruby>冷<rt>つめ</rt></ruby>たい<ruby>空気<rt>くうき</rt></ruby>が<ruby>南<rt>みなみ</rt></ruby>に<ruby>下<rt>お</rt></ruby>りてきたためです。",
+   "zh": "这是因为鄂霍次克海上的低气压增强，冷空气南下。",
+   "en": "This is because a low-pressure system developed over the Sea of Okhotsk and cold air moved south.",
+   "t": [23.27, 32.08]
+  },
+  {
+   "ja": "<ruby>北海道<rt>ほっかいどう</rt></ruby>のえりも<ruby>岬<rt>みさき</rt></ruby>では、<ruby>7日<rt>なのか</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>、1<ruby>秒<rt>びょう</rt></ruby>に45メートルという、<ruby>猛烈<rt>もうれつ</rt></ruby>な<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>きました。",
+   "zh": "7日傍晚，北海道襟裳岬刮起了每秒45米的猛烈大风。",
+   "en": "At Cape Erimo in Hokkaido, a ferocious wind of 45 meters per second blew on the evening of the 7th.",
+   "t": [32.78, 44.54]
+  },
+  {
+   "ja": "<ruby>秋田県<rt>あきたけん</rt></ruby>のにかほ<ruby>市<rt>し</rt></ruby>でも、31メートルの<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>きました。",
+   "zh": "秋田县仁贺保市也刮起了31米的大风。",
+   "en": "In Nikaho City, Akita Prefecture, a 31-meter wind also blew.",
+   "t": [45.24, 52.34]
+  },
+  {
+   "ja": "これは、にかほ<ruby>市<rt>し</rt></ruby>で、11<ruby>月<rt>がつ</rt></ruby>としては<ruby>今<rt>いま</rt></ruby>までで<ruby>一番<rt>いちばん</rt></ruby><ruby>強<rt>つよ</rt></ruby>い<ruby>記録<rt>きろく</rt></ruby>です。",
+   "zh": "这是仁贺保市11月有观测以来最强的纪录。",
+   "en": "This is the strongest ever recorded in Nikaho for November.",
+   "t": [53.04, 61.61]
+  },
+  {
+   "ja": "また、この<ruby>日<rt>ひ</rt></ruby>は、<ruby>冬<rt>ふゆ</rt></ruby>の<ruby>始<rt>はじ</rt></ruby>まりを<ruby>表<rt>あらわ</rt></ruby>す「<ruby>立冬<rt>りっとう</rt></ruby>」でした。",
+   "zh": "另外，这一天正是表示冬天开始的“立冬”。",
+   "en": "That day was also Rittō, which marks the start of winter.",
+   "t": [62.31, 69.73]
+  },
+  {
+   "ja": "<ruby>北海道<rt>ほっかいどう</rt></ruby>では、<ruby>日本海側<rt>にほんかいがわ</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、たくさんの<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りました。",
+   "zh": "北海道以日本海一侧为中心下了大雪。",
+   "en": "In Hokkaido, a lot of snow fell, mainly on the Sea of Japan side.",
+   "t": [70.43, 78.49]
+  },
+  {
+   "ja": "<ruby>深川<rt>ふかがわ</rt></ruby><ruby>市<rt>し</rt></ruby>では、<ruby>朝<rt>あさ</rt></ruby>の2<ruby>時間<rt>じかん</rt></ruby>で、<ruby>雪<rt>ゆき</rt></ruby>が18センチも<ruby>積<rt>つ</rt></ruby>もりました。",
+   "zh": "深川市早上2小时内积雪就增加了18厘米。",
+   "en": "In Fukagawa City, as much as 18 centimeters of snow piled up in two hours in the morning.",
+   "t": [79.19, 87.21]
+  },
+  {
+   "ja": "<ruby>札幌市<rt>さっぽろし</rt></ruby>でも10センチの<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つ</rt></ruby>もって、<ruby>町<rt>まち</rt></ruby>は<ruby>一気<rt>いっき</rt></ruby>に<ruby>雪景色<rt>ゆきげしき</rt></ruby>になりました。",
+   "zh": "札幌市也积雪10厘米，城市一下子变成了一片雪景。",
+   "en": "In Sapporo, 10 centimeters of snow piled up too, and the city turned into a snowy scene all at once.",
+   "t": [87.91, 96.43]
+  },
+  {
+   "ja": "<ruby>札幌<rt>さっぽろ</rt></ruby>の<ruby>気温<rt>きおん</rt></ruby>は、<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時<rt>じ</rt></ruby>に、マイナス0.3<ruby>度<rt>ど</rt></ruby>でした。",
+   "zh": "札幌上午10点的气温为零下0.3度。",
+   "en": "The temperature in Sapporo was minus 0.3 degrees at 10 a.m.",
+   "t": [97.13, 104.57]
+  },
+  {
+   "ja": "<ruby>湿<rt>しめ</rt></ruby>った<ruby>重<rt>おも</rt></ruby>い<ruby>雪<rt>ゆき</rt></ruby>が<ruby>電線<rt>でんせん</rt></ruby>について、<ruby>木<rt>き</rt></ruby>が<ruby>倒<rt>たお</rt></ruby>れたり、<ruby>停電<rt>ていでん</rt></ruby>したりするおそれもあります。",
+   "zh": "湿重的雪附着在电线上，还可能导致树木倒下或停电。",
+   "en": "Wet, heavy snow is sticking to power lines, and trees may fall or power may go out.",
+   "t": [105.27, 114.82]
+  },
+  {
+   "ja": "<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>は、<ruby>8日<rt>ようか</rt></ruby>の<ruby>朝<rt>あさ</rt></ruby>まで<ruby>続<rt>つづ</rt></ruby>く<ruby>見込<rt>みこ</rt></ruby>みです。",
+   "zh": "强风预计将持续到8日早上。",
+   "en": "The strong winds are expected to continue until the morning of the 8th.",
+   "t": [115.52, 121.4]
+  },
+  {
+   "ja": "<ruby>北海道<rt>ほっかいどう</rt></ruby>や<ruby>東北<rt>とうほく</rt></ruby>では、<ruby>暴風<rt>ぼうふう</rt></ruby>や<ruby>高<rt>たか</rt></ruby>い<ruby>波<rt>なみ</rt></ruby>に、<ruby>十分<rt>じゅうぶん</rt></ruby>な<ruby>警戒<rt>けいかい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>です。",
+   "zh": "北海道和东北地区需要对暴风和巨浪保持充分警惕。",
+   "en": "In Hokkaido and Tohoku, people need to be fully on guard against storm winds and high waves.",
+   "t": [122.1, 131.24]
+  },
+  {
+   "ja": "<ruby>気象予報士<rt>きしょうよほうし</rt></ruby>は、<ruby>車<rt>くるま</rt></ruby>を<ruby>運転<rt>うんてん</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>に、<ruby>冬用<rt>ふゆよう</rt></ruby>のタイヤに<ruby>替<rt>か</rt></ruby>えて、<ruby>急<rt>きゅう</rt></ruby>ブレーキなどをしないよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+   "zh": "气象预报员呼吁开车的人换上冬季轮胎，不要急刹车等。",
+   "en": "Weather forecasters are urging drivers to switch to winter tires and avoid things like sudden braking.",
+   "t": [131.94, 143.94]
+  }
+ ]
+}

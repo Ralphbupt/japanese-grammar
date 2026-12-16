@@ -1,0 +1,110 @@
+{
+ "id": "ep041",
+ "lv": "N5-N4",
+ "date": "2026-07-01",
+ "title": "明日から京都で祇園祭が始まる、1か月続く日本有数の夏祭り",
+ "zh": "京都祇园祭明日开幕 为期1个月",
+ "en": "Kyoto's month-long Gion Festival begins tomorrow",
+ "words": [
+  ["祇園祭", "ぎおんまつり", "祇园祭（京都）", "Gion Festival (Kyoto)"],
+  ["祭り", "まつり", "节日；祭典", "festival"],
+  ["始まる", "はじまる", "开始", "to begin; to start"],
+  ["神社", "じんじゃ", "神社", "Shinto shrine"],
+  ["有名", "ゆうめい", "有名；著名", "famous; well known"],
+  ["行われる", "おこなわれる", "举行；举办", "to be held; to take place"],
+  ["山鉾", "やまほこ", "山鉾（祇园祭花车）", "Gion Festival float"],
+  ["山車", "だし", "花车；彩车", "festival float"],
+  ["飾る", "かざる", "装饰；点缀", "to decorate; to adorn"],
+  ["人形", "にんぎょう", "人偶；玩偶", "doll; figure"],
+  ["行事", "ぎょうじ", "活动；仪式", "event; occasion"],
+  ["病気", "びょうき", "疾病；生病", "illness; sickness"],
+  ["無形文化遺産", "むけいぶんかいさん", "非物质文化遗产", "intangible cultural heritage"],
+  ["気をつける", "きをつける", "注意；小心", "to be careful; to take care"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>明日<rt>あした</rt></ruby>、7<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から、<ruby>京都<rt>きょうと</rt></ruby>で<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。",
+   "zh": "明天，从7月1日起，京都的祇园祭将开始。",
+   "en": "Starting tomorrow, July 1, the Gion Festival begins in Kyoto.",
+   "t": [20.73, 28.26]
+  },
+  {
+   "ja": "<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>は、<ruby>京都<rt>きょうと</rt></ruby>の<ruby>八坂神社<rt>やさかじんじゃ</rt></ruby>のお<ruby>祭<rt>まつ</rt></ruby>りです。",
+   "zh": "祇园祭是京都八坂神社的祭典。",
+   "en": "The Gion Festival is the festival of Kyoto's Yasaka Shrine.",
+   "t": [28.96, 35.23]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>有名<rt>ゆうめい</rt></ruby>なお<ruby>祭<rt>まつ</rt></ruby>りの<ruby>一<rt>ひと</rt></ruby>つです。",
+   "zh": "它是日本最有名的祭典之一。",
+   "en": "It is one of the most famous festivals in Japan.",
+   "t": [35.93, 41.21]
+  },
+  {
+   "ja": "このお<ruby>祭<rt>まつ</rt></ruby>りは、7<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>から31<ruby>日<rt>にち</rt></ruby>まで、1か<ruby>月<rt>げつ</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "这个祭典从7月1日到31日，举行一个月。",
+   "en": "This festival is held for a whole month, from July 1 to 31.",
+   "t": [41.91, 51.84]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby><ruby>1日<rt>ついたち</rt></ruby>には、「<ruby>吉符<rt>きっぷ</rt></ruby><ruby>入<rt>い</rt></ruby>り」という、お<ruby>祭<rt>まつ</rt></ruby>りの<ruby>始<rt>はじ</rt></ruby>まりの<ruby>儀式<rt>ぎしき</rt></ruby>があります。",
+   "zh": "7月1日有名为“吉符入”的祭典开始仪式。",
+   "en": "On July 1, there is a ceremony called \"Kippuiri,\" which marks the start of the festival.",
+   "t": [52.54, 61.5]
+  },
+  {
+   "ja": "<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>では、「<ruby>山鉾<rt>やまほこ</rt></ruby>」という<ruby>大<rt>おお</rt></ruby>きな<ruby>山車<rt>だし</rt></ruby>が<ruby>町<rt>まち</rt></ruby>に<ruby>出<rt>で</rt></ruby>ます。",
+   "zh": "在祇园祭，叫做「山鉾」的大花车会出现在街上。",
+   "en": "At the Gion Festival, large floats called \"yamahoko\" come out into the town.",
+   "t": [62.2, 69.68]
+  },
+  {
+   "ja": "<ruby>山鉾<rt>やまほこ</rt></ruby>は、きれいな<ruby>布<rt>ぬの</rt></ruby>や<ruby>人形<rt>にんぎょう</rt></ruby>で<ruby>飾<rt>かざ</rt></ruby>られています。",
+   "zh": "山鉾用漂亮的布和人偶装饰着。",
+   "en": "The yamahoko are decorated with beautiful fabrics and dolls.",
+   "t": [70.38, 76.5]
+  },
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>17<ruby>日<rt>にち</rt></ruby>には、<ruby>山鉾<rt>やまほこ</rt></ruby>が<ruby>町<rt>まち</rt></ruby>を<ruby>回<rt>まわ</rt></ruby>る「<ruby>山鉾巡行<rt>やまほこじゅんこう</rt></ruby>」があります。",
+   "zh": "7月17日，有山鉾绕行街道的「山鉾巡行」。",
+   "en": "On July 17, there is the \"Yamahoko Junko,\" in which the yamahoko go around the town.",
+   "t": [77.2, 85.82]
+  },
+  {
+   "ja": "これが、<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>で<ruby>一番<rt>いちばん</rt></ruby><ruby>大<rt>おお</rt></ruby>きな<ruby>行事<rt>ぎょうじ</rt></ruby>です。",
+   "zh": "这是祇园祭中最大的活动。",
+   "en": "This is the biggest event of the Gion Festival.",
+   "t": [86.52, 92.57]
+  },
+  {
+   "ja": "<ruby>祇園祭<rt>ぎおんまつり</rt></ruby>は、1100<ruby>年以上<rt>ねんいじょう</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まったと<ruby>言<rt>い</rt></ruby>われています。",
+   "zh": "据说祇园祭始于1100多年前。",
+   "en": "The Gion Festival is said to have started more than 1,100 years ago.",
+   "t": [93.27, 100.78]
+  },
+  {
+   "ja": "<ruby>昔<rt>むかし</rt></ruby>、<ruby>京都<rt>きょうと</rt></ruby>で<ruby>病気<rt>びょうき</rt></ruby>が<ruby>広<rt>ひろ</rt></ruby>がったとき、<ruby>神様<rt>かみさま</rt></ruby>にお<ruby>願<rt>ねが</rt></ruby>いするために<ruby>始<rt>はじ</rt></ruby>まりました。",
+   "zh": "从前，京都疾病蔓延时，为了向神明祈愿而开始的。",
+   "en": "Long ago, when disease spread in Kyoto, it started as a way to pray to the gods.",
+   "t": [101.48, 110.77]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>では、ユネスコの<ruby>無形<rt>むけい</rt></ruby><ruby>文化<rt>ぶんか</rt></ruby><ruby>遺産<rt>いさん</rt></ruby>にもなっています。",
+   "zh": "如今，它还成为了联合国教科文组织的非物质文化遗产。",
+   "en": "Today, it is also on UNESCO's Intangible Cultural Heritage list.",
+   "t": [111.47, 117.68]
+  },
+  {
+   "ja": "<ruby>毎年<rt>まいとし</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>や<ruby>外国<rt>がいこく</rt></ruby>から、たくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>見<rt>み</rt></ruby>に<ruby>来<rt>き</rt></ruby>ます。",
+   "zh": "每年都有很多人从日本国内和国外前来观看。",
+   "en": "Every year, many people come from Japan and abroad to see it.",
+   "t": [118.38, 125.46]
+  },
+  {
+   "ja": "<ruby>京都市<rt>きょうとし</rt></ruby>は、<ruby>暑<rt>あつ</rt></ruby>いので、<ruby>水<rt>みず</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んで、<ruby>体<rt>からだ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけるように<ruby>言<rt>い</rt></ruby>っています。",
+   "zh": "京都市表示，因为很热，要大家喝水，注意身体。",
+   "en": "Because it is hot, the City of Kyoto is asking people to drink water and take care of their health.",
+   "t": [126.16, 134.85]
+  }
+ ]
+}

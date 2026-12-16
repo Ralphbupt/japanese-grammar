@@ -1,0 +1,111 @@
+{
+ "id": "ep228",
+ "lv": "N4-N3",
+ "date": "2026-10-17",
+ "title": "新幹線の新型車両「S0系」、初の自動運転システム",
+ "zh": "新干线新型车辆“S0系”首次搭载自动驾驶系统",
+ "en": "New S0 Series Shinkansen gets first automatic driving system",
+ "words": [
+  ["車両", "しゃりょう", "车辆", "railway car, train"],
+  ["発表する", "はっぴょうする", "发表，宣布", "to announce"],
+  ["ぶり", "ぶり", "时隔……", "after a gap of (time)"],
+  ["初めて", "はじめて", "第一次", "for the first time"],
+  ["自動運転", "じどううんてん", "自动驾驶", "automatic driving"],
+  ["時刻表", "じこくひょう", "时刻表", "timetable"],
+  ["むだ", "むだ", "浪费", "waste, wasteful"],
+  ["きちんと", "きちんと", "准确地，规规矩矩地", "properly, exactly"],
+  ["運転士", "うんてんし", "司机（列车）", "train driver"],
+  ["担当する", "たんとうする", "负责", "to be in charge of"],
+  ["緊急", "きんきゅう", "紧急", "emergency"],
+  ["地震", "じしん", "地震", "earthquake"],
+  ["先頭", "せんとう", "最前头，车头", "front, head"],
+  ["羽", "はね", "羽毛，翅膀", "feather, wing"],
+  ["抵抗", "ていこう", "阻力，抵抗", "resistance"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["足元", "あしもと", "脚下", "area around one's feet"],
+  ["荷物", "にもつ", "行李", "luggage"],
+  ["試験", "しけん", "试验", "test, trial"],
+  ["予定", "よてい", "预定", "plan, schedule"],
+  ["計画", "けいかく", "计划", "plan"]
+ ],
+ "s": [
+  {
+   "ja": "JR<ruby>東海<rt>とうかい</rt></ruby>は10<ruby>月<rt>がつ</rt></ruby>16<ruby>日<rt>にち</rt></ruby>、<ruby>東海道新幹線<rt>とうかいどうしんかんせん</rt></ruby>と<ruby>山陽新幹線<rt>さんようしんかんせん</rt></ruby>を<ruby>走<rt>はし</rt></ruby>る<ruby>新<rt>あたら</rt></ruby>しい<ruby>車両<rt>しゃりょう</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+   "zh": "JR东海于10月16日发布了行驶在东海道新干线和山阳新干线上的新车辆。",
+   "en": "On October 16, JR Central announced a new train model to run on the Tokaido and Sanyo Shinkansen.",
+   "t": [18.45, 31.1]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は「エスゼロ<ruby>系<rt>けい</rt></ruby>」です。",
+   "zh": "新车辆的名字是“S0系”。",
+   "en": "The name of the new train is the \"S0 Series.\"",
+   "t": [31.8, 37.22]
+  },
+  {
+   "ja": "<ruby>今<rt>いま</rt></ruby>の<ruby>車両<rt>しゃりょう</rt></ruby>が<ruby>出<rt>で</rt></ruby>てから9<ruby>年<rt>ねん</rt></ruby>ぶりの、<ruby>大<rt>おお</rt></ruby>きなモデルチェンジになります。",
+   "zh": "这是自现有车辆推出以来，时隔9年的大型换代。",
+   "en": "It will be the first major model change in nine years since the current train came out.",
+   "t": [37.92, 44.9]
+  },
+  {
+   "ja": "エスゼロ<ruby>系<rt>けい</rt></ruby>は、<ruby>新幹線<rt>しんかんせん</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めて、<ruby>自動運転<rt>じどううんてん</rt></ruby>のシステムを<ruby>使<rt>つか</rt></ruby>います。",
+   "zh": "S0系将在新干线中首次使用自动驾驶系统。",
+   "en": "The S0 Series will be the first Shinkansen to use an automatic driving system.",
+   "t": [45.6, 54.34]
+  },
+  {
+   "ja": "<ruby>無線<rt>むせん</rt></ruby>で<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>った<ruby>時刻表<rt>じこくひょう</rt></ruby>の<ruby>情報<rt>じょうほう</rt></ruby>をもとに、<ruby>電気<rt>でんき</rt></ruby>をむだに<ruby>使<rt>つか</rt></ruby>わない<ruby>速<rt>はや</rt></ruby>さで、<ruby>自動<rt>じどう</rt></ruby>で<ruby>走<rt>はし</rt></ruby>ります。",
+   "zh": "它根据通过无线接收的时刻表信息，以不浪费电的速度自动行驶。",
+   "en": "Based on timetable information received by radio, it will run automatically at speeds that do not waste electricity.",
+   "t": [55.04, 65.58]
+  },
+  {
+   "ja": "<ruby>決<rt>き</rt></ruby>まった<ruby>時間<rt>じかん</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いて、<ruby>決<rt>き</rt></ruby>まった<ruby>場所<rt>ばしょ</rt></ruby>にきちんと<ruby>止<rt>と</rt></ruby>まることができます。",
+   "zh": "它能按规定时间到站，并准确地停在规定位置。",
+   "en": "It can arrive at stations at set times and stop precisely at set positions.",
+   "t": [66.28, 74.48]
+  },
+  {
+   "ja": "ただし、<ruby>運転士<rt>うんてんし</rt></ruby>は<ruby>今<rt>いま</rt></ruby>までどおり<ruby>乗<rt>の</rt></ruby>って、<ruby>出発<rt>しゅっぱつ</rt></ruby>の<ruby>操作<rt>そうさ</rt></ruby>や、<ruby>緊急<rt>きんきゅう</rt></ruby>のブレーキを<ruby>担当<rt>たんとう</rt></ruby>します。",
+   "zh": "不过，司机仍会像以前一样随车，负责发车操作和紧急刹车。",
+   "en": "However, drivers will still be on board as before and will handle departure operations and emergency braking.",
+   "t": [75.18, 85.77]
+  },
+  {
+   "ja": "<ruby>地震<rt>じしん</rt></ruby>を<ruby>見<rt>み</rt></ruby>つけるまでの<ruby>時間<rt>じかん</rt></ruby>も、<ruby>約<rt>やく</rt></ruby>2<ruby>秒<rt>びょう</rt></ruby>から0.2<ruby>秒<rt>びょう</rt></ruby>に<ruby>短<rt>みじか</rt></ruby>くなります。",
+   "zh": "发现地震所需的时间也将从约2秒缩短到0.2秒。",
+   "en": "The time it takes to detect an earthquake will also be shortened from about 2 seconds to 0.2 seconds.",
+   "t": [86.47, 94.94]
+  },
+  {
+   "ja": "<ruby>車両<rt>しゃりょう</rt></ruby>の<ruby>先頭<rt>せんとう</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>は、<ruby>鳥<rt>とり</rt></ruby>の<ruby>羽<rt>はね</rt></ruby>をヒントにして<ruby>作<rt>つく</rt></ruby>られました。",
+   "zh": "车头的形状是以鸟的羽毛为灵感设计的。",
+   "en": "The shape of the front of the train was designed with a bird's wing as a hint.",
+   "t": [95.64, 103.15]
+  },
+  {
+   "ja": "<ruby>空気<rt>くうき</rt></ruby>の<ruby>抵抗<rt>ていこう</rt></ruby>が<ruby>小<rt>ちい</rt></ruby>さくなるため、<ruby>使<rt>つか</rt></ruby>う<ruby>電気<rt>でんき</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>は<ruby>今<rt>いま</rt></ruby>の<ruby>車両<rt>しゃりょう</rt></ruby>より<ruby>約<rt>やく</rt></ruby>6%<ruby>減<rt>へ</rt></ruby>ります。",
+   "zh": "由于空气阻力变小，用电量比现有车辆减少约6%。",
+   "en": "Because air resistance is lower, the amount of electricity it uses will drop by about 6% compared with the current train.",
+   "t": [103.85, 114.03]
+  },
+  {
+   "ja": "グリーン<ruby>車<rt>しゃ</rt></ruby>では、<ruby>足元<rt>あしもと</rt></ruby>のスペースが<ruby>約<rt>やく</rt></ruby>14センチ<ruby>広<rt>ひろ</rt></ruby>くなり、<ruby>荷物<rt>にもつ</rt></ruby>を<ruby>置<rt>お</rt></ruby>く<ruby>場所<rt>ばしょ</rt></ruby>も<ruby>増<rt>ふ</rt></ruby>えます。",
+   "zh": "绿色车厢的脚下空间将扩大约14厘米，放行李的地方也会增加。",
+   "en": "In the Green Car, legroom will be about 14 centimeters wider, and there will be more space for luggage.",
+   "t": [114.73, 124.95]
+  },
+  {
+   "ja": "2028<ruby>年<rt>ねん</rt></ruby>8<ruby>月<rt>がつ</rt></ruby>に<ruby>試験<rt>しけん</rt></ruby>のための<ruby>車両<rt>しゃりょう</rt></ruby>を<ruby>走<rt>はし</rt></ruby>らせて、2029<ruby>年<rt>ねん</rt></ruby>7<ruby>月<rt>がつ</rt></ruby>からお<ruby>客<rt>きゃく</rt></ruby>さんを<ruby>乗<rt>の</rt></ruby>せる<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "2028年8月将运行试验车辆，计划从2029年7月开始载客。",
+   "en": "A test train will run in August 2028, and it is scheduled to carry passengers from July 2029.",
+   "t": [125.65, 138.3]
+  },
+  {
+   "ja": "JR<ruby>東海<rt>とうかい</rt></ruby>は、2032<ruby>年度<rt>ねんど</rt></ruby>までに、<ruby>新<rt>あたら</rt></ruby>しい<ruby>車両<rt>しゃりょう</rt></ruby>を25<ruby>編成<rt>へんせい</rt></ruby><ruby>入<rt>い</rt></ruby>れる<ruby>計画<rt>けいかく</rt></ruby>です。",
+   "zh": "JR东海计划到2032年度引入25列新车。",
+   "en": "JR Central plans to introduce 25 sets of the new train by fiscal 2032.",
+   "t": [139, 149.68]
+  }
+ ]
+}

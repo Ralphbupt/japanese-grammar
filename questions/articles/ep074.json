@@ -1,0 +1,104 @@
+{
+ "id": "ep074",
+ "lv": "N4-N3",
+ "date": "2026-07-18",
+ "title": "皇族の数を確保するための改正皇室典範が成立",
+ "zh": "日本通过《皇室典范》修正案 确保皇族人数",
+ "en": "Japan revises Imperial House Law to secure imperial family numbers",
+ "words": [
+  ["皇室典範", "こうしつてんぱん", "皇室典范", "the Imperial House Law"],
+  ["改正", "かいせい", "修改；修订", "revision; amendment"],
+  ["成立", "せいりつ", "成立；通过（法案）", "passage; enactment (of a law)"],
+  ["天皇", "てんのう", "天皇", "the Emperor"],
+  ["皇族", "こうぞく", "皇族", "member of the imperial family"],
+  ["確保", "かくほ", "确保", "securing; ensuring"],
+  ["女性", "じょせい", "女性", "woman; female"],
+  ["一般", "いっぱん", "一般；普通", "ordinary; general"],
+  ["国民", "こくみん", "国民", "citizen; the people"],
+  ["養子", "ようし", "养子", "adopted child"],
+  ["施行", "しこう", "施行；实施", "taking effect; coming into force"],
+  ["見直す", "みなおす", "重新审视；重新研讨", "to review; to reconsider"],
+  ["減る", "へる", "减少", "to decrease"],
+  ["賛成", "さんせい", "赞成", "approval; being in favor"]
+ ],
+ "s": [
+  {
+   "ja": "7<ruby>月<rt>がつ</rt></ruby>17<ruby>日<rt>にち</rt></ruby>、<ruby>参議院<rt>さんぎいん</rt></ruby>の<ruby>本会議<rt>ほんかいぎ</rt></ruby>で、<ruby>皇室<rt>こうしつ</rt></ruby>のルールを<ruby>定<rt>さだ</rt></ruby>めた「<ruby>皇室典範<rt>こうしつてんぱん</rt></ruby>」を<ruby>変<rt>か</rt></ruby>える<ruby>法律<rt>ほうりつ</rt></ruby>が<ruby>可決<rt>かけつ</rt></ruby>され、<ruby>成立<rt>せいりつ</rt></ruby>しました。",
+   "zh": "7月17日，在参议院全体会议上，修改规定皇室规则的「皇室典范」的法律获得通过、正式成立。",
+   "en": "On July 17th, at a plenary session of the House of Councillors, a law amending the \"Imperial House Law,\" which sets the rules of the Imperial Family, was passed and enacted.",
+   "t": [22.5, 37.02]
+  },
+  {
+   "ja": "<ruby>皇室典範<rt>こうしつてんぱん</rt></ruby>は、<ruby>天皇<rt>てんのう</rt></ruby>や<ruby>皇族<rt>こうぞく</rt></ruby>について<ruby>決<rt>き</rt></ruby>めた<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>法律<rt>ほうりつ</rt></ruby>で、<ruby>今<rt>いま</rt></ruby>の<ruby>皇室典範<rt>こうしつてんぱん</rt></ruby>は1947<ruby>年<rt>ねん</rt></ruby>にできました。",
+   "zh": "皇室典范是就天皇和皇族作出规定的重要法律，现行的皇室典范制定于1947年。",
+   "en": "The Imperial House Law is an important law that sets rules about the Emperor and members of the Imperial Family, and the current Imperial House Law was made in 1947.",
+   "t": [37.72, 51.67]
+  },
+  {
+   "ja": "<ruby>中身<rt>なかみ</rt></ruby>を<ruby>本格的<rt>ほんかくてき</rt></ruby>に<ruby>変<rt>か</rt></ruby>えるのは、それからおよそ79<ruby>年<rt>ねん</rt></ruby>で<ruby>初<rt>はじ</rt></ruby>めてのことです。",
+   "zh": "对其内容进行正式的修改，是自那以来约79年里的头一次。",
+   "en": "This is the first time in about 79 years since then that its contents have been substantially changed.",
+   "t": [52.37, 61.42]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>改正<rt>かいせい</rt></ruby>のいちばんの<ruby>目的<rt>もくてき</rt></ruby>は、「<ruby>皇族<rt>こうぞく</rt></ruby>の<ruby>数<rt>かず</rt></ruby>の<ruby>確保<rt>かくほ</rt></ruby>」です。",
+   "zh": "此次修改最主要的目的，是「确保皇族的人数」。",
+   "en": "The main purpose of this revision is \"securing the number of Imperial Family members.\"",
+   "t": [62.12, 69.75]
+  },
+  {
+   "ja": "いま<ruby>皇族<rt>こうぞく</rt></ruby>の<ruby>数<rt>かず</rt></ruby>はだんだん<ruby>減<rt>へ</rt></ruby>っていて、<ruby>将来<rt>しょうらい</rt></ruby>を<ruby>心配<rt>しんぱい</rt></ruby>する<ruby>声<rt>こえ</rt></ruby>が<ruby>出<rt>で</rt></ruby>ていました。",
+   "zh": "如今皇族的人数正在逐渐减少，出现了担心将来的声音。",
+   "en": "The number of Imperial Family members is gradually decreasing now, and people had been expressing concern about the future.",
+   "t": [70.45, 78.92]
+  },
+  {
+   "ja": "<ruby>大<rt>おお</rt></ruby>きな<ruby>変更<rt>へんこう</rt></ruby>は、<ruby>二<rt>ふた</rt></ruby>つあります。",
+   "zh": "重大的变更有两点。",
+   "en": "There are two major changes.",
+   "t": [79.62, 84.23]
+  },
+  {
+   "ja": "<ruby>一<rt>ひと</rt></ruby>つ<ruby>目<rt>め</rt></ruby>は、<ruby>女性<rt>じょせい</rt></ruby>の<ruby>皇族<rt>こうぞく</rt></ruby>が、<ruby>結婚<rt>けっこん</rt></ruby>したあとも<ruby>皇室<rt>こうしつ</rt></ruby>に<ruby>残<rt>のこ</rt></ruby>れるようになることです。",
+   "zh": "第一点是，女性皇族在结婚之后也能够继续留在皇室。",
+   "en": "The first is that female members of the Imperial Family will be able to remain in the Imperial Family even after marriage.",
+   "t": [84.93, 94.5]
+  },
+  {
+   "ja": "これまで<ruby>女性<rt>じょせい</rt></ruby>の<ruby>皇族<rt>こうぞく</rt></ruby>は、<ruby>結婚<rt>けっこん</rt></ruby>すると<ruby>皇室<rt>こうしつ</rt></ruby>を<ruby>離<rt>はな</rt></ruby>れて、<ruby>一般<rt>いっぱん</rt></ruby>の<ruby>国民<rt>こくみん</rt></ruby>になっていました。",
+   "zh": "此前女性皇族一旦结婚，就会离开皇室，成为普通国民。",
+   "en": "Until now, when female members of the Imperial Family married, they left the Imperial Family and became ordinary citizens.",
+   "t": [95.2, 105.14]
+  },
+  {
+   "ja": "ただし、その<ruby>夫<rt>おっと</rt></ruby>や<ruby>子<rt>こ</rt></ruby>どもは<ruby>皇族<rt>こうぞく</rt></ruby>にはなりません。",
+   "zh": "不过，其丈夫和子女不会成为皇族。",
+   "en": "However, their husbands and children will not become members of the Imperial Family.",
+   "t": [105.84, 111.98]
+  },
+  {
+   "ja": "<ruby>二<rt>ふた</rt></ruby>つ<ruby>目<rt>め</rt></ruby>は、むかし<ruby>皇族<rt>こうぞく</rt></ruby>だった<ruby>家<rt>いえ</rt></ruby>の<ruby>男系<rt>だんけい</rt></ruby><ruby>男子<rt>だんし</rt></ruby>を、<ruby>養子<rt>ようし</rt></ruby>として<ruby>皇室<rt>こうしつ</rt></ruby>に<ruby>迎<rt>むか</rt></ruby>えられるようにすることです。",
+   "zh": "第二点是，让曾经身为皇族的家族的男系男子，能够作为养子被迎入皇室。",
+   "en": "The second is to allow male-line male descendants of families that were once part of the Imperial Family to be adopted into the Imperial Family.",
+   "t": [112.68, 123.82]
+  },
+  {
+   "ja": "この<ruby>法律<rt>ほうりつ</rt></ruby>は、<ruby>自民党<rt>じみんとう</rt></ruby>や<ruby>公明党<rt>こうめいとう</rt></ruby>など、<ruby>多<rt>おお</rt></ruby>くの<ruby>政党<rt>せいとう</rt></ruby>の<ruby>賛成<rt>さんせい</rt></ruby>で<ruby>成立<rt>せいりつ</rt></ruby>しました。",
+   "zh": "这项法律在自民党、公明党等许多政党的赞成下得以成立。",
+   "en": "This law was enacted with the support of many political parties, including the Liberal Democratic Party and Komeito.",
+   "t": [124.52, 133.93]
+  },
+  {
+   "ja": "<ruby>改正<rt>かいせい</rt></ruby>された<ruby>皇室典範<rt>こうしつてんぱん</rt></ruby>は、<ruby>公布<rt>こうふ</rt></ruby>から3か<ruby>月後<rt>げつご</rt></ruby>に<ruby>施行<rt>しこう</rt></ruby>されます。",
+   "zh": "修改后的皇室典范，将在公布3个月后施行。",
+   "en": "The revised Imperial House Law will take effect three months after it is promulgated.",
+   "t": [134.63, 142.36]
+  },
+  {
+   "ja": "また、30<ruby>年<rt>ねん</rt></ruby>ごとに<ruby>内容<rt>ないよう</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>すことも<ruby>決<rt>き</rt></ruby>められました。",
+   "zh": "此外，还决定每隔30年重新审视一次其内容。",
+   "en": "It was also decided that its contents will be reviewed every 30 years.",
+   "t": [143.06, 149.99]
+  }
+ ]
+}

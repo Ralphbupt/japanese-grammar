@@ -1,0 +1,78 @@
+{
+ "id": "ep267",
+ "lv": "N5-N4",
+ "date": "2026-11-06",
+ "title": "トイザらス、売り場の1割を子どもの遊び場に",
+ "zh": "玩具反斗城把一成卖场改成儿童游乐区",
+ "en": "Toys\"R\"Us turns a tenth of its store into a kids' play area",
+ "words": [
+  ["売り場", "うりば", "卖场，柜台", "sales floor"],
+  ["遊び場", "あそびば", "游乐场所，玩耍的地方", "play area, playground"],
+  ["品物", "しなもの", "商品，物品", "goods, articles"],
+  ["増える", "ふえる", "增加", "to increase"],
+  ["種類", "しゅるい", "种类", "kind, type"],
+  ["客", "きゃく", "顾客，客人", "customer, guest"]
+ ],
+ "s": [
+  {
+   "ja": "おもちゃの<ruby>店<rt>みせ</rt></ruby>の「トイザらス」が、<ruby>東京<rt>とうきょう</rt></ruby>のお<ruby>台場<rt>だいば</rt></ruby>にある<ruby>店<rt>みせ</rt></ruby>を<ruby>新<rt>あたら</rt></ruby>しくしました。",
+   "zh": "玩具店“玩具反斗城”翻新了位于东京台场的门店。",
+   "en": "The toy store Toys\"R\"Us has renewed its store in Odaiba, Tokyo.",
+   "t": [17.85, 26.54]
+  },
+  {
+   "ja": "「トイザらス」は、10<ruby>月<rt>がつ</rt></ruby>に、「ドン・キホーテ」の<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>買<rt>か</rt></ruby>われました。",
+   "zh": "“玩具反斗城”在10月被“唐吉诃德”的运营公司收购了。",
+   "en": "In October, Toys\"R\"Us was bought by the company that runs Don Quijote.",
+   "t": [27.24, 35.18]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりに、<ruby>日本<rt>にほん</rt></ruby>にある154の<ruby>店<rt>みせ</rt></ruby>が、この<ruby>会社<rt>かいしゃ</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>になりました。",
+   "zh": "10月底，日本的154家门店归入了这家公司旗下。",
+   "en": "At the end of October, 154 stores in Japan became this company's stores.",
+   "t": [35.88, 45]
+  },
+  {
+   "ja": "<ruby>新<rt>あたら</rt></ruby>しくなったお<ruby>台場<rt>だいば</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>では、<ruby>売<rt>う</rt></ruby>り<ruby>場<rt>ば</rt></ruby>の1<ruby>割<rt>わり</rt></ruby>ぐらいが、<ruby>子<rt>こ</rt></ruby>どもの<ruby>遊<rt>あそ</rt></ruby>び<ruby>場<rt>ば</rt></ruby>になりました。",
+   "zh": "在焕然一新的台场店，大约一成的卖场变成了儿童游乐区。",
+   "en": "At the renewed Odaiba store, about 10% of the sales floor has become a play area for children.",
+   "t": [45.7, 54.99]
+  },
+  {
+   "ja": "<ruby>子<rt>こ</rt></ruby>どもたちは、ここで、<ruby>本当<rt>ほんとう</rt></ruby>におもちゃで<ruby>遊<rt>あそ</rt></ruby>ぶことができます。",
+   "zh": "孩子们可以在这里真正地玩玩具。",
+   "en": "Here, children can actually play with the toys.",
+   "t": [55.69, 62.89]
+  },
+  {
+   "ja": "<ruby>店<rt>みせ</rt></ruby>の<ruby>品物<rt>しなもの</rt></ruby>の<ruby>数<rt>かず</rt></ruby>も、<ruby>前<rt>まえ</rt></ruby>の1.3<ruby>倍<rt>ばい</rt></ruby>に<ruby>増<rt>ふ</rt></ruby>えました。",
+   "zh": "店里商品的数量也增加到了以前的1.3倍。",
+   "en": "The number of products in the store has also grown to 1.3 times what it was before.",
+   "t": [63.59, 70.31]
+  },
+  {
+   "ja": "<ruby>大人<rt>おとな</rt></ruby>のためのおもちゃや、<ruby>人気<rt>にんき</rt></ruby>のキャラクターの<ruby>品物<rt>しなもの</rt></ruby>も、もっと<ruby>増<rt>ふ</rt></ruby>やすつもりです。",
+   "zh": "公司还打算进一步增加面向成年人的玩具和人气角色的商品。",
+   "en": "The company also plans to add more toys for adults and goods featuring popular characters.",
+   "t": [71.01, 79.82]
+  },
+  {
+   "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>は、<ruby>日本<rt>にほん</rt></ruby>の<ruby>全部<rt>ぜんぶ</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>で、<ruby>品物<rt>しなもの</rt></ruby>の<ruby>種類<rt>しゅるい</rt></ruby>を3<ruby>倍<rt>ばい</rt></ruby>にしたいと<ruby>考<rt>かんが</rt></ruby>えています。",
+   "zh": "公司希望在日本所有门店把商品种类增加到3倍。",
+   "en": "The company wants to triple the variety of products at all of its stores in Japan.",
+   "t": [80.52, 89.78]
+  },
+  {
+   "ja": "また、<ruby>店<rt>みせ</rt></ruby>で<ruby>毎週<rt>まいしゅう</rt></ruby>イベントをして、<ruby>客<rt>きゃく</rt></ruby>にもっと<ruby>来<rt>き</rt></ruby>てもらいたいと<ruby>話<rt>はな</rt></ruby>しています。",
+   "zh": "公司还表示，希望每周在店里举办活动，让顾客更多地来店。",
+   "en": "It also says it wants to hold events at the stores every week so that customers come more often.",
+   "t": [90.48, 99.17]
+  },
+  {
+   "ja": "トイザらスでは、もうクリスマスのセールも<ruby>始<rt>はじ</rt></ruby>まっています。",
+   "zh": "玩具反斗城的圣诞促销也已经开始了。",
+   "en": "At Toys\"R\"Us, Christmas sales have already started.",
+   "t": [99.87, 106.44]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "id": "ep148",
+ "lv": "N4-N3",
+ "date": "2026-09-07",
+ "title": "アジア競技大会、まもなく愛知・名古屋で開幕",
+ "zh": "亚运会即将在爱知·名古屋开幕",
+ "en": "Asian Games about to open in Aichi-Nagoya",
+ "words": [
+  ["祭典", "さいてん", "盛典，盛会", "festival; grand event"],
+  ["開催", "かいさい", "举办", "holding (an event)"],
+  ["開幕", "かいまく", "开幕", "opening (of an event)"],
+  ["続々と", "ぞくぞくと", "陆续", "one after another"],
+  ["到着", "とうちゃく", "到达", "arrival"],
+  ["規模", "きぼ", "规模", "scale; size"],
+  ["参加", "さんか", "参加", "participation"],
+  ["競技", "きょうぎ", "竞技，比赛项目", "sport; competition"],
+  ["種目", "しゅもく", "比赛小项", "event (in a sport)"],
+  ["会場", "かいじょう", "会场", "venue"],
+  ["選手村", "せんしゅむら", "运动员村", "athletes' village"],
+  ["施設", "しせつ", "设施", "facility"],
+  ["宿泊", "しゅくはく", "住宿", "lodging; staying overnight"],
+  ["警備", "けいび", "警备，安保", "security; guarding"],
+  ["観光客", "かんこうきゃく", "游客", "tourist"]
+ ],
+ "s": [
+  {
+   "ja": "アジア<ruby>最大<rt>さいだい</rt></ruby>のスポーツの<ruby>祭典<rt>さいてん</rt></ruby>、<ruby>第<rt>だい</rt></ruby>20<ruby>回<rt>かい</rt></ruby>アジア<ruby>競技大会<rt>きょうぎたいかい</rt></ruby>が、<ruby>今月<rt>こんげつ</rt></ruby>19<ruby>日<rt>にち</rt></ruby>から<ruby>愛知県<rt>あいちけん</rt></ruby>と<ruby>名古屋市<rt>なごやし</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に<ruby>開催<rt>かいさい</rt></ruby>されます。",
+   "zh": "亚洲最大的体育盛会——第20届亚运会，将于本月19日起以爱知县和名古屋市为中心举办。",
+   "en": "The 20th Asian Games, Asia's largest sports festival, will be held from the 19th of this month, centered in Aichi Prefecture and Nagoya City.",
+   "t": [19.91, 34.22]
+  },
+  {
+   "ja": "<ruby>開幕<rt>かいまく</rt></ruby>まで2<ruby>週間<rt>しゅうかん</rt></ruby>を<ruby>切<rt>き</rt></ruby>り、<ruby>各国<rt>かっこく</rt></ruby>の<ruby>選手<rt>せんしゅ</rt></ruby>たちが<ruby>続々<rt>ぞくぞく</rt></ruby>と<ruby>日本<rt>にほん</rt></ruby>に<ruby>到着<rt>とうちゃく</rt></ruby>しています。",
+   "zh": "距开幕不到两周，各国选手陆续抵达日本。",
+   "en": "With less than 2 weeks until the opening, athletes from various countries are arriving in Japan one after another.",
+   "t": [34.92, 44.35]
+  },
+  {
+   "ja": "<ruby>6日<rt>むいか</rt></ruby>には、<ruby>韓国<rt>かんこく</rt></ruby>やヨルダンなどの<ruby>選手<rt>せんしゅ</rt></ruby>たちが、<ruby>愛知県<rt>あいちけん</rt></ruby><ruby>常滑<rt>とこなめ</rt></ruby><ruby>市<rt>し</rt></ruby>の<ruby>中部<rt>ちゅうぶ</rt></ruby><ruby>国際空港<rt>こくさいくうこう</rt></ruby>に<ruby>到着<rt>とうちゃく</rt></ruby>しました。",
+   "zh": "6日，韩国和约旦等国的选手抵达了位于爱知县常滑市的中部国际机场。",
+   "en": "On the 6th, athletes from South Korea, Jordan, and other countries arrived at Chubu Centrair International Airport in Tokoname City, Aichi Prefecture.",
+   "t": [45.05, 56.81]
+  },
+  {
+   "ja": "<ruby>空港<rt>くうこう</rt></ruby>では、<ruby>大会<rt>たいかい</rt></ruby>の<ruby>関係者<rt>かんけいしゃ</rt></ruby>やボランティアが<ruby>選手<rt>せんしゅ</rt></ruby>たちを<ruby>出迎<rt>でむか</rt></ruby>えました。",
+   "zh": "在机场，大会工作人员和志愿者迎接了选手们。",
+   "en": "At the airport, games officials and volunteers welcomed the athletes.",
+   "t": [57.51, 65.55]
+  },
+  {
+   "ja": "アジア<ruby>競技大会<rt>きょうぎたいかい</rt></ruby>は4<ruby>年<rt>ねん</rt></ruby>に1<ruby>度<rt>ど</rt></ruby><ruby>開<rt>ひら</rt></ruby>かれ、オリンピックに<ruby>次<rt>つ</rt></ruby>ぐ<ruby>規模<rt>きぼ</rt></ruby>の<ruby>国際<rt>こくさい</rt></ruby>スポーツ<ruby>大会<rt>たいかい</rt></ruby>です。",
+   "zh": "亚运会每四年举办一次，是规模仅次于奥运会的国际体育大会。",
+   "en": "The Asian Games are held once every 4 years and are an international sports event second in scale only to the Olympics.",
+   "t": [66.25, 76.38]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>には、アジアの45の<ruby>国<rt>くに</rt></ruby>と<ruby>地域<rt>ちいき</rt></ruby>から<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>参加<rt>さんか</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "本届大会预计将有来自亚洲45个国家和地区的选手参加。",
+   "en": "Athletes from 45 countries and regions in Asia are expected to take part in this year's games.",
+   "t": [77.08, 86.56]
+  },
+  {
+   "ja": "<ruby>大会<rt>たいかい</rt></ruby>は10<ruby>月<rt>がつ</rt></ruby><ruby>4日<rt>よっか</rt></ruby>までの16<ruby>日間<rt>にちかん</rt></ruby>で、43の<ruby>競技<rt>きょうぎ</rt></ruby>、469の<ruby>種目<rt>しゅもく</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われます。",
+   "zh": "大会将持续到10月4日，共16天，举行43个大项、469个小项的比赛。",
+   "en": "The games will run for 16 days until October 4th, with 469 events in 43 sports.",
+   "t": [87.26, 99.11]
+  },
+  {
+   "ja": "<ruby>会場<rt>かいじょう</rt></ruby>は、<ruby>愛知県<rt>あいちけん</rt></ruby>と<ruby>名古屋市<rt>なごやし</rt></ruby>を<ruby>中心<rt>ちゅうしん</rt></ruby>に、<ruby>約<rt>やく</rt></ruby>55か<ruby>所<rt>しょ</rt></ruby>が<ruby>使<rt>つか</rt></ruby>われます。",
+   "zh": "比赛场馆以爱知县和名古屋市为中心，共使用约55处。",
+   "en": "About 55 venues will be used, centered in Aichi Prefecture and Nagoya City.",
+   "t": [99.81, 108.67]
+  },
+  {
+   "ja": "<ruby>日本<rt>にほん</rt></ruby>でアジア<ruby>競技大会<rt>きょうぎたいかい</rt></ruby>が<ruby>開<rt>ひら</rt></ruby>かれるのは、1994<ruby>年<rt>ねん</rt></ruby>の<ruby>広島<rt>ひろしま</rt></ruby><ruby>大会<rt>たいかい</rt></ruby><ruby>以来<rt>いらい</rt></ruby>、32<ruby>年<rt>ねん</rt></ruby>ぶり3<ruby>回目<rt>かいめ</rt></ruby>です。",
+   "zh": "亚运会在日本举办，是继1994年广岛亚运会之后、时隔32年的第三次。",
+   "en": "This will be the third time Japan has hosted the Asian Games, and the first in 32 years since the 1994 Hiroshima Games.",
+   "t": [109.37, 122.26]
+  },
+  {
+   "ja": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>大会<rt>たいかい</rt></ruby>では、<ruby>選手<rt>せんしゅ</rt></ruby>が<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>泊<rt>と</rt></ruby>まる<ruby>大<rt>おお</rt></ruby>きな<ruby>選手<rt>せんしゅ</rt></ruby><ruby>村<rt>むら</rt></ruby>は<ruby>作<rt>つく</rt></ruby>られません。",
+   "zh": "本届大会不会建设供选手集中住宿的大型运动员村。",
+   "en": "At these games, there will be no large athletes' village where athletes stay together.",
+   "t": [122.96, 131.48]
+  },
+  {
+   "ja": "<ruby>建設<rt>けんせつ</rt></ruby>のお<ruby>金<rt>かね</rt></ruby>が<ruby>高<rt>たか</rt></ruby>くなったため、<ruby>選手<rt>せんしゅ</rt></ruby>たちはホテルなど、<ruby>今<rt>いま</rt></ruby>ある<ruby>施設<rt>しせつ</rt></ruby>に<ruby>分<rt>わ</rt></ruby>かれて<ruby>泊<rt>と</rt></ruby>まります。",
+   "zh": "由于建设费用上涨，选手们将分散住在酒店等现有设施中。",
+   "en": "Because construction costs rose, the athletes will be split up and stay in existing facilities such as hotels.",
+   "t": [132.18, 142.3]
+  },
+  {
+   "ja": "また、<ruby>名古屋港<rt>なごやこう</rt></ruby>には、<ruby>宿泊<rt>しゅくはく</rt></ruby>のための<ruby>拠点<rt>きょてん</rt></ruby>も<ruby>整備<rt>せいび</rt></ruby>されました。",
+   "zh": "此外，名古屋港还建成了住宿基地。",
+   "en": "In addition, a base for accommodation has also been set up at Nagoya Port.",
+   "t": [143, 150.54]
+  },
+  {
+   "ja": "<ruby>開幕<rt>かいまく</rt></ruby>を<ruby>前<rt>まえ</rt></ruby>に、<ruby>会場<rt>かいじょう</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>や<ruby>警備<rt>けいび</rt></ruby>の<ruby>確認<rt>かくにん</rt></ruby>も、<ruby>急<rt>きゅう</rt></ruby>ピッチで<ruby>進<rt>すす</rt></ruby>んでいます。",
+   "zh": "开幕在即，场馆的准备和安保检查也在快速推进。",
+   "en": "Ahead of the opening, venue preparations and security checks are moving forward at a rapid pace.",
+   "t": [151.24, 160.29]
+  },
+  {
+   "ja": "<ruby>地元<rt>じもと</rt></ruby>の<ruby>愛知県<rt>あいちけん</rt></ruby>や<ruby>名古屋市<rt>なごやし</rt></ruby>は、<ruby>大会<rt>たいかい</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby>、アジアから<ruby>多<rt>おお</rt></ruby>くの<ruby>観光客<rt>かんこうきゃく</rt></ruby>が<ruby>来<rt>く</rt></ruby>ることを<ruby>期待<rt>きたい</rt></ruby>しています。",
+   "zh": "当地的爱知县和名古屋市期待大会期间有许多来自亚洲的游客到访。",
+   "en": "The host Aichi Prefecture and Nagoya City expect many tourists from Asia to visit during the games.",
+   "t": [160.99, 172.32]
+  }
+ ]
+}

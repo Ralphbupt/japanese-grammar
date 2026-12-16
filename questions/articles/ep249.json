@@ -1,0 +1,86 @@
+{
+ "id": "ep249",
+ "lv": "N5-N4",
+ "date": "2026-10-28",
+ "title": "「ポケモンユナイト」、来年3月にサービス終了へ",
+ "zh": "《宝可梦大集结》将于明年3月停止运营",
+ "en": "Pokemon Unite to end service next March",
+ "words": [
+  ["人気", "にんき", "人气，受欢迎", "popular; popularity"],
+  ["終わる", "おわる", "结束", "to end, to finish"],
+  ["発表", "はっぴょう", "发表，宣布", "announcement"],
+  ["来年", "らいねん", "明年", "next year"],
+  ["戦う", "たたかう", "战斗，对战", "to fight, to battle"],
+  ["遊ぶ", "あそぶ", "玩", "to play"],
+  ["使う", "つかう", "使用", "to use"],
+  ["買う", "かう", "买", "to buy"],
+  ["お金", "おかね", "钱", "money"],
+  ["消さないで", "けさないで", "请不要删除", "please don't delete"],
+  ["特別", "とくべつ", "特别", "special"],
+  ["予定", "よてい", "预定，计划", "plan, schedule"],
+  ["今まで", "いままで", "到现在为止", "until now"],
+  ["記録", "きろく", "记录", "record"]
+ ],
+ "s": [
+  {
+   "ja": "<ruby>人気<rt>にんき</rt></ruby>のゲーム「ポケモンユナイト」のサービスが、<ruby>終<rt>お</rt></ruby>わることになりました。",
+   "zh": "人气游戏《宝可梦大集结》的服务将要结束了。",
+   "en": "The service for the popular game \"Pokemon UNITE\" is going to end.",
+   "t": [16.74, 24.33]
+  },
+  {
+   "ja": "10<ruby>月<rt>がつ</rt></ruby>27<ruby>日<rt>にち</rt></ruby>、ゲームのホームページで<ruby>発表<rt>はっぴょう</rt></ruby>がありました。",
+   "zh": "10月27日，游戏官网发布了这一消息。",
+   "en": "On October 27, it was announced on the game's website.",
+   "t": [25.03, 32.59]
+  },
+  {
+   "ja": "サービスが<ruby>終<rt>お</rt></ruby>わるのは、<ruby>来年<rt>らいねん</rt></ruby>の3<ruby>月<rt>がつ</rt></ruby>23<ruby>日<rt>にち</rt></ruby>です。",
+   "zh": "服务结束的日期是明年3月23日。",
+   "en": "The service will end on March 23 next year.",
+   "t": [33.29, 39.94]
+  },
+  {
+   "ja": "ポケモンユナイトは、5<ruby>人<rt>にん</rt></ruby>と5<ruby>人<rt>にん</rt></ruby>のチームで<ruby>戦<rt>たたか</rt></ruby>うゲームです。",
+   "zh": "《宝可梦大集结》是5人对5人的团队对战游戏。",
+   "en": "Pokemon UNITE is a game in which teams of five battle against each other.",
+   "t": [40.64, 47.72]
+  },
+  {
+   "ja": "2021<ruby>年<rt>ねん</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まって、スイッチやスマートフォンで<ruby>遊<rt>あそ</rt></ruby>ぶことができました。",
+   "zh": "这款游戏2021年开始运营，可以在Switch和智能手机上玩。",
+   "en": "It started in 2021 and could be played on the Switch and smartphones.",
+   "t": [48.42, 57.1]
+  },
+  {
+   "ja": "27<ruby>日<rt>にち</rt></ruby>から、ゲームの<ruby>中<rt>なか</rt></ruby>で<ruby>使<rt>つか</rt></ruby>う「ジェム」は、もう<ruby>買<rt>か</rt></ruby>うことができません。",
+   "zh": "从27日起，已经不能再购买游戏里使用的“宝石”了。",
+   "en": "From the 27th, \"gems,\" which are used in the game, can no longer be bought.",
+   "t": [57.8, 66.44]
+  },
+  {
+   "ja": "お<ruby>金<rt>かね</rt></ruby>で<ruby>買<rt>か</rt></ruby>って<ruby>使<rt>つか</rt></ruby>わなかったジェムは、サービスが<ruby>終<rt>お</rt></ruby>わった<ruby>後<rt>あと</rt></ruby>、お<ruby>金<rt>かね</rt></ruby>が<ruby>返<rt>かえ</rt></ruby>ってきます。",
+   "zh": "用钱购买但没有使用的宝石，在服务结束后会退款。",
+   "en": "Gems that were bought with money and not used will be refunded after the service ends.",
+   "t": [67.14, 75.71]
+  },
+  {
+   "ja": "そのために、ゲームを<ruby>消<rt>け</rt></ruby>さないでくださいと<ruby>言<rt>い</rt></ruby>っています。",
+   "zh": "为此，官方提醒玩家不要删除游戏。",
+   "en": "For that reason, players are being asked not to delete the game.",
+   "t": [76.41, 82.6]
+  },
+  {
+   "ja": "11<ruby>月<rt>がつ</rt></ruby>12<ruby>日<rt>にち</rt></ruby>には、<ruby>特別<rt>とくべつ</rt></ruby>なイベントなどがある<ruby>予定<rt>よてい</rt></ruby>です。",
+   "zh": "11月12日预定会有特别活动等。",
+   "en": "Special events and more are planned for November 12.",
+   "t": [83.3, 90.74]
+  },
+  {
+   "ja": "サービスが<ruby>終<rt>お</rt></ruby>わった<ruby>後<rt>あと</rt></ruby>も、<ruby>今<rt>いま</rt></ruby>までの<ruby>記録<rt>きろく</rt></ruby>を<ruby>見<rt>み</rt></ruby>ることができます。",
+   "zh": "服务结束后，也可以查看到目前为止的记录。",
+   "en": "Even after the service ends, players can still see their past records.",
+   "t": [91.44, 98.5]
+  }
+ ]
+}
