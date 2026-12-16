@@ -93,7 +93,7 @@
     var d = WD || {}; for (var k in dict) d[k] = dict[k];
     WD = d; wdP = Promise.resolve(d);
     [].forEach.call(root.querySelectorAll('[data-wsp]'), mark); paint(root);
-  } };
+  }, has: function (w) { return has(wordOf(w)); }, toggle: function (w) { toggle(w); } };
   paint();
   // Not paint itself: the listener's argument is the event, and paint(event) threw
   // "querySelectorAll is not a function" (js_error, ~70 readers 11-16 → 12-11).
