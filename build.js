@@ -1266,7 +1266,7 @@ const JA_TITLES = {
   "hazu-vs-wake": "はずだ vs わけだ",
   "aida-ni-vs-uchi-ni": "あいだ vs あいだに vs うちに",
   "japanese-conjunctions": "接続詞 — だから・それで・そこで",
-  lesson00: "五十音図（参考）",
+  lesson00: "五十音图（平假名・片假名）",
   lesson01: "名詞文と助詞① — です/は/が",
   lesson02: "助詞② — を/に/で/へ/と/から/まで",
   lesson03: "動詞分類とます形",
@@ -2053,6 +2053,11 @@ function kanaPage(html, lang) {
       + `<div class="table-scroll"><table class="kc-t"><thead><tr><td></td>${head}</tr></thead><tbody>${rows}</tbody></table></div></div>`;
   };
   const quiz = `<div id="kana-quiz" class="kana-quiz"><p class="kq-note">${T("小测验要开启 JavaScript。", "The quiz needs JavaScript.")}</p></div>`;
+  // The A4 chart (site/kana/, drawn by tools/kana-sheet.js from the same lib/kana.js).
+  const sf = T("gojuon-chart-zh", "hiragana-katakana-chart"), salt = T("日语五十音图：平假名、片假名、罗马音对照表，含浊音、半浊音和拗音（A4 打印版）", "Hiragana and katakana chart with romaji, including dakuten, handakuten and yōon (printable A4)");
+  const sheet = `<figure id="kana-sheet" class="kana-sheet"><a href="/kana/${sf}.png" data-ks="view"><img src="/kana/${sf}.png" alt="${salt}" width="1588" height="2244" loading="lazy" decoding="async"></a>`
+    + `<figcaption><p>${T("一张 A4 纸，平假名、片假名、罗马音都有，手写体字形。可以自由打印，给学生用也行。", "One A4 page with hiragana, katakana and romaji, in letter shapes as written by hand. Print it freely, for a class too.")}</p>`
+    + `<p><a class="ks-btn" href="/kana/${sf}.pdf" download data-ks="pdf">${T("下载 PDF", "Download PDF")}</a> <a href="/kana/${sf}.png" download data-ks="png">${T("下载图片", "Download image")}</a></p></figcaption></figure>`;
   let cards = {};
   try { cards = JSON.parse(fs.readFileSync(path.join(__dirname, "lib", "kana-cards.json"), "utf-8")); } catch (e) {}
   // Only this page's language goes to the page.
@@ -2065,11 +2070,17 @@ function kanaPage(html, lang) {
   Object.assign(files, require('./audio/kana/words.json'));
   const data = { base: AUDIO_BASE, files, strokes: require('./lib/kana-strokes.json').paths, seion: KANA.SEION, dakuon: KANA.DAKUON, yoon: KANA.YOON, cards };
   return html
-    .replace(/<pre><code class="language-kana">\s*([\w-]+)\s*<\/code><\/pre>/g, (m, name) => (name === "quiz" ? quiz : chart(name)))
+    .replace(/<pre><code class="language-kana">\s*([\w-]+)\s*<\/code><\/pre>/g, (m, name) => (name === "quiz" ? quiz : name === "sheet" ? sheet : chart(name)))
     .replace(/<\/head>/i, () => `<style>${minifyCss(KANA_CSS)}</style>\n</head>`)
     .replace(/<\/body>/i, () => `<script>window.JP_KANA=${JSON.stringify(data)};\n${fs.readFileSync(path.join(__dirname, "site", "kana.js"), "utf-8")}</script>\n</body>`);
 }
 const KANA_CSS = `
+.kana-sheet{display:flex;gap:1.2rem;align-items:center;margin:1rem 0;scroll-margin-top:5rem}
+.kana-sheet img{display:block;width:210px;height:auto;border:1px solid var(--border);border-radius:6px;background:#fff}
+.kana-sheet figcaption{flex:1;min-width:0}
+.ks-btn{display:inline-block;padding:.45rem 1rem;border-radius:8px;background:var(--ui);color:var(--ui-on)!important;text-decoration:none;font-weight:600;margin-right:.8rem}
+.kana-sheet figcaption a{white-space:nowrap}
+@media (max-width:520px){.kana-sheet{gap:.9rem}.kana-sheet img{width:130px}}
 .kc-card-row td{padding:0!important}
 /* The card lines up with the kana cells, not with the row labels; on a narrow screen it needs the whole width. */
 .kana-chart{container-type:inline-size}
@@ -4126,6 +4137,7 @@ ${AI_SCRIPT}
   fs.copyFileSync(path.join(__dirname, "site", "settings-modal.js"), path.join(__dirname, "dist", "settings-modal.js"));
   // QR codes for the share menu's 微信扫一扫 (loaded only when it's opened).
   fs.copyFileSync(require.resolve("qrcode-generator/qrcode.js"), path.join(__dirname, "dist", "qrcode.js"));
+  fs.cpSync(path.join(__dirname, "site", "kana"), path.join(__dirname, "dist", "kana"), { recursive: true });
   fs.copyFileSync(path.join(__dirname, "site", "sw.js"), path.join(__dirname, "dist", "sw.js"));
   // The browser extension's core dictionary + longest-match lookup (2026-12-08), for
   // tap-a-word on pages: dist/quiz/dict.json as is, dist/jpn-lookup.js = deinflect.js
@@ -7492,8 +7504,8 @@ ${gaJaOn ? `<li>${L("<b>日语释义：</b>「意思：日本語」把每个语�
   </url>`);
   }
   fs.writeFileSync(path.join(__dirname, "dist/sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${sitemapUrls.join("\n")}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${sitemapUrls.join("\n").replace(/<loc>[^<]*\/lesson00\/<\/loc>/g, (m) => `${m}\n    <image:image><image:loc>${SITE}kana/${m.includes("/zh/") ? "gojuon-chart-zh" : "hiragana-katakana-chart"}.png</image:loc></image:image>`)}
 </urlset>
 `, "utf-8");
 

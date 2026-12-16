@@ -100,6 +100,10 @@
       ga('kana_romaji', { on: romaji ? 1 : 0 });
     }
   });
+  document.addEventListener('click', function (e) {   // printable chart: view / pdf / png
+    var a = e.target.closest && e.target.closest('[data-ks]');
+    if (a) ga('kana_sheet', { f: a.getAttribute('data-ks') });
+  });
   // ── Card: tap a kana → its sound, both scripts, a tip, two words, origin, look-alikes ──
   var CARDS = D.cards || {};
   var ORDER = [].concat(D.seion, D.dakuon, D.yoon).filter(Boolean);

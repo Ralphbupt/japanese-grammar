@@ -1,15 +1,15 @@
-# Lesson 00 – 五十音图（参考速查）||The Japanese Syllabary (Reference Chart)
+# Lesson 00 – 五十音图：平假名片假名对照表||Hiragana & Katakana Chart (Gojūon)
 
 :::zh
-学语法之前的基础工具，随时查阅。点表里的假名就能听发音，点行名听整行；表上方可以切换平假名・片假名，也可以先关掉罗马音自测。背得差不多了，去下面的[认假名小测验](#kana-quiz)检查一遍。
+日语五十音图（50 音表，繁体「五十音圖」）按五段十行排列，常用清音 46 个，点一下就能听发音。另有 [A4 打印版](#kana-sheet)和[认假名小测验](#kana-quiz)。
 :::
 :::en
-A foundational reference before diving into grammar. Tap any kana in the charts to hear it, or a row label to hear the whole row; switch each chart between hiragana and katakana, or hide the romaji to test yourself. When they feel familiar, check yourself with the [kana quiz](#kana-quiz) below.
+The 46 basic kana in a grid of five vowels by ten rows: tap one to hear it. There is also a [printable A4 chart](#kana-sheet) and a [kana quiz](#kana-quiz).
 :::
 
 ---
 
-## 清音（基本50音）||Seion — Basic 50 Sounds
+## 平假名表：清音（基本 46 个）||Hiragana Chart — the 46 Basic Kana (Seion)
 
 ```kana
 seion
@@ -17,7 +17,7 @@ seion
 
 ---
 
-## 浊音・半浊音||Dakuon & Handakuon — Voiced & Semi-voiced Sounds
+## 浊音・半浊音表||Dakuten & Handakuten — Voiced & Semi-voiced Sounds
 
 ```kana
 dakuon
@@ -49,7 +49,7 @@ seion-kata
 
 ---
 
-## 拗音||Yoon — Contracted Sounds
+## 拗音表||Yōon — Combined Sounds
 
 :::zh
 小写的や/ゆ/よ接在い段假名后面：
@@ -69,6 +69,14 @@ yoon
 :::en
 <small>Stroke animations adapted from [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)). Kana and example words use Microsoft Edge’s Japanese voice Nanami, with pitch, volume and pauses adjusted for practice.</small>
 :::
+
+---
+
+## 五十音图打印版（PDF・图片）||Printable Hiragana & Katakana Chart (PDF)
+
+```kana
+sheet
+```
 
 ---
 
@@ -256,6 +264,46 @@ Now look at「飲む」— む is in **row ま, column う**:
 :::en
 <div class="next-step"><p class="ns-h">Next step</p><a class="ns-a" href="/lesson01/"><b>N5 lesson 1: basic sentences and particles</b><span>です, は and が: your first full Japanese sentence</span></a><a class="ns-a" href="/n5-practice/?play=chal"><b>Try 5 N5 questions</b><span>Today's challenge, 2 minutes, no sign-up</span></a></div>
 :::
+
+## 五十音图常见问题||Common Questions about the Kana Chart
+
+### 为什么叫五十音，却只有 46 个？||Why "fifty sounds" if there are only 46?
+
+:::zh
+五段 × 十行正好 50 格，名字就是这么来的。や行、わ行有几格现在是空的，剩 45 个，加上单独的「ん」一共 46 个。再算上浊音和半浊音 25 个、拗音 33 个，表里一共 104 个音节写法。
+:::
+:::en
+Five vowels by ten rows makes fifty boxes, hence the name. Several boxes in the や and わ rows are empty today, which leaves 45, and ん on its own makes 46. Add 25 voiced and semi-voiced kana and 33 combined ones and the charts above hold 104.
+:::
+
+### し 的罗马音是 shi 还是 si？||Is し written shi or si?
+
+:::zh
+两种都有人用。这页用的是最常见的平文式（Hepburn）：し shi、ち chi、つ tsu、ふ fu，更接近实际发音；训令式写作 si、ti、tu、hu。用键盘打日语时两种都能打出来。
+:::
+:::en
+Both exist. This page uses Hepburn, the most common system and the closest to the sound: し shi, ち chi, つ tsu, ふ fu. The Kunrei system writes si, ti, tu, hu. On a Japanese keyboard either spelling works.
+:::
+
+### じ 和 ぢ、ず 和 づ、お 和 を 读音一样吗？||Do じ and ぢ, ず and づ, お and を sound the same?
+
+:::zh
+在现代标准日语里一样。写的时候一般用じ、ず；ぢ、づ只出现在少数词里，比如 はなぢ（鼻血）、つづく（继续）。「を」只用来写助词，比如 みずをのむ（喝水）。
+:::
+:::en
+Yes, in modern standard Japanese. じ and ず are the usual spellings; ぢ and づ appear in a few words such as はなぢ (nosebleed) and つづく (to continue). を is only used for the particle, as in みずをのむ (to drink water).
+:::
+
+### 先背平假名还是片假名？||Hiragana or katakana first?
+
+:::zh
+先背平假名，课本和词典注音用的都是它；片假名第二个背，读音一样，只是换一套写法。怎么分两周记完，看[日语字母表：三种文字怎么分工](/japanese-alphabet/)。
+:::
+:::en
+Hiragana first: textbooks and dictionaries use it for readings. Katakana comes second, with the same sounds in a second set of shapes. For a two-week plan and how the scripts work together, see [the Japanese alphabet](/japanese-alphabet/).
+:::
+
+---
 
 ## 复习计划||Review Schedule
 

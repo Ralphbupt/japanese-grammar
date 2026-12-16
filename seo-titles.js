@@ -10,10 +10,10 @@
 // (Search Console lists them), and keep each one under ~65 characters.
 module.exports = {
   lesson00: {
-    en: "Hiragana & Katakana Chart (Gojūon) — Japanese Syllabary Basics",
+    en: "Hiragana & Katakana Chart with Audio — Printable PDF (Gojūon)",
     zh: "日语五十音图：平假名片假名对照表（罗马音・浊音・拗音）",
-    desc: "Hiragana and katakana chart with romaji: all basic kana, voiced sounds (dakuten / handakuten), yōon combinations like きゃ, plus long vowels, small っ, ん, and how the rows drive verb conjugation.",
-    descZh: "日语五十音图（50音图）完整对照表：平假名、片假名、浊音・半浊音、拗音，每个假名标罗马音；附长音、促音、拨音的发音规则，以及五十音和动词变形的关系。零基础入门，免费查阅。",
+    desc: "Hiragana and katakana chart with romaji: tap any of the 46 basic kana, voiced sounds or yōon (きゃ) to hear it and see the stroke order. Free printable A4 PDF and a kana quiz.",
+    descZh: "日语五十音图（50音图）完整对照表：平假名、片假名、浊音・半浊音、拗音，每个假名标罗马音，点一下听发音、看笔顺；可免费下载 A4 打印版 PDF，还有认假名小测验和长音、促音、拨音的发音规则。",
   },
   lesson01: {
     en: "です, は vs が (wa vs ga) — Basic Japanese Particles | JLPT N5",
