@@ -3575,15 +3575,14 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   var sidebar = document.getElementById('sidebar');
   if (!sidebar) return;
 
-  // Initial state: expanded on wide screens (>=1100px); collapsed on the home
-  // page (its hero owns the layout) and on narrower screens. A manual toggle
-  // is remembered across pages. HTML ships collapsed, so this only ever opens.
+  // Initial state: expanded on wide screens (>=1100px), the home page included
+  // (since 2026-12-17: the links at the top of pages went into the sidebar);
+  // collapsed on narrower screens. A manual toggle is remembered across pages. HTML ships collapsed, so this only ever opens.
   try {
     var sbPref = localStorage.getItem('sb');          // '1' = collapsed, '0' = open
-    var isHome = location.pathname === '${SITE_PATH}';   // <main> isn't parsed yet here
     // Phones (<=768px, where it overlays the page) always start closed.
     var startCollapsed = window.innerWidth <= 768 || (sbPref === null
-      ? (isHome || window.innerWidth < 1100)
+      ? window.innerWidth < 1100
       : sbPref === '1');
     // Open it without the width animation: animating on load re-wraps every
     // item as the sidebar grows, which counts as layout shift (CLS).
@@ -3759,6 +3758,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     }
     setOpen(!collapse);
     try { localStorage.setItem('sb', collapse ? '1' : '0'); } catch (e) {}
+    if (window.gaEvent) window.gaEvent('sb_toggle', { on: collapse ? 0 : 1, home: location.pathname === '${SITE_PATH}' ? 1 : 0 });
   });
   backdrop.addEventListener('click', closeDrawer);
   window.addEventListener('popstate', function () { if (phone.matches && !sidebar.classList.contains('collapsed')) setOpen(false); });
@@ -5227,7 +5227,13 @@ ${A2HS_JS}
 <style>
 ${CSS}
 /* Keep sidebar (pure-CSS hover); hide other JS-dependent chrome. */
-#content { margin: 0 auto !important; max-width: 800px; padding: 2rem max(2rem, var(--sar)) 4rem max(2rem, var(--sal)); }
+#content { --col: 800px; margin: 0 auto !important; max-width: var(--col); padding: 2rem max(2rem, var(--sar)) 4rem max(2rem, var(--sal)); }
+/* Sidebar open: centre in the space to its right, as on the lessons. */
+@media (min-width: 769px) {
+  body:not(.sidebar-collapsed) #content {
+    margin-left: calc(var(--sidebar-w) + max(0px, (100vw - var(--sidebar-w) - var(--col)) / 2)) !important;
+  }
+}
 .breadcrumb { font-size: .85rem; color: var(--text-muted); margin-bottom: 1rem; }
 .breadcrumb a { color: var(--text-muted); text-decoration: none; }
 .breadcrumb .sep { margin: 0 .4em; }
@@ -6813,10 +6819,10 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     fs.writeFileSync(path.join(__dirname, "dist", "words.js"), WB_JS, "utf-8");
     const wbHash = require("crypto").createHash("md5").update(WB_JS).digest("hex").slice(0, 8);
     const wbCss = `<style>#wb-app,#mg-app{margin-top:1rem}
-.wb-switch{display:inline-flex;gap:4px;margin:1.2rem 0 .2rem;padding:4px;border:1px solid var(--border);border-radius:14px;background:var(--card-bg)}
+.wb-switch{display:inline-flex;flex-wrap:wrap;max-width:100%;box-sizing:border-box;gap:4px;margin:1.2rem 0 .2rem;padding:4px;border:1px solid var(--border);border-radius:14px;background:var(--card-bg)}
 .wb-switch a,.wb-switch b{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.5rem;border-radius:10px;font-size:1.05rem;font-weight:600;text-decoration:none;color:var(--ui)}
 .wb-switch b{background:var(--ui);color:var(--ui-on)}.wb-switch a:hover{background:var(--ui-soft)}.wb-switch small{font-weight:400;opacity:.75;font-size:.8em}
-@media (max-width:600px){.wb-switch{display:flex}.wb-switch a,.wb-switch b{flex:1 1 auto;justify-content:center;padding:.55rem .3rem;font-size:.95rem;white-space:nowrap}.wb-switch span{display:none}}.wb-switch .ico{color:inherit;margin:0}.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
+@media (max-width:1280px){.wb-switch a,.wb-switch b{padding:.55rem .8rem;font-size:.95rem;white-space:nowrap}}@media (max-width:600px){.wb-switch{display:flex;flex-wrap:nowrap}.wb-switch a,.wb-switch b{flex:1 1 auto;justify-content:center;padding:.55rem .3rem;font-size:.95rem;white-space:nowrap}.wb-switch span{display:none}}.wb-switch .ico{color:inherit;margin:0}.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
 .wb-sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem .9rem;border-radius:var(--radius);background:var(--chip-bg);margin:0 0 1rem}
 .wb-btn{font:inherit;font-size:.88rem;padding:.35rem .8rem;border-radius:8px;border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer;white-space:nowrap}.wb-primary{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-big{font-size:1.05rem;padding:.6rem 1.6rem}
 .wb-list{list-style:none;padding:0;margin:0}.wb-list li{display:grid;grid-template-columns:minmax(6rem,auto) 1fr auto;gap:.3rem 1rem;align-items:center;padding:.65rem .2rem;border-bottom:1px solid var(--border)}
@@ -8709,14 +8715,18 @@ summary:hover { color: var(--link); }
 
 /* Home page landing layout (no lesson articles inlined).
    Hide the right-hand TOC panel (no lessons to navigate within) and
-   center the directory horizontally. Sidebar is position: fixed and
-   doesn't occupy flow, so margin: 0 auto centers cleanly across the
-   viewport on wide screens. */
+   center the directory horizontally: across the viewport with the sidebar
+   closed, in the space to its right with it open (it is position: fixed). */
 #content.home,
 body.sidebar-collapsed #content.home {
   max-width: 1100px;
   margin-left: auto;
   margin-right: auto;
+}
+@media (min-width: 769px) {
+  body:not(.sidebar-collapsed) #content.home {
+    margin-left: calc(var(--sidebar-w) + max(0px, (100vw - var(--sidebar-w) - 1100px) / 2));
+  }
 }
 .home-hero {
   display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); grid-template-areas: "copy note" "actions note"; grid-template-rows: auto 1fr; gap: 0 2.6rem; align-items: start;
