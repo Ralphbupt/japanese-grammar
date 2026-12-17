@@ -75,7 +75,7 @@
       if ((r.due || 0) <= now) { b.due++; } else if (!next[l] || r.due < next[l]) next[l] = r.due;
     });
     if (!all) return '';
-    var h = '<h2 class="td-h">' + t('错题本', 'Missed questions') + ' <small>' + t(all + ' 道', all) + '</small></h2><ul class="wb-list rv-list">';
+    var h = '<h2 class="td-h" id="wrong">' + t('错题本', 'Missed questions') + ' <small>' + t(all + ' 道', all) + '</small></h2><ul class="wb-list rv-list">';
     LV.forEach(function (l) {
       var b = by[l]; if (!b.n) return;
       var lv = l.toLowerCase(), days = next[l] ? Math.max(1, Math.round((next[l] - now) / 86400)) : 0;
@@ -202,6 +202,8 @@
   addEventListener('storage', function (e) { if (e.key === K || e.key === PK || e.key === 'jp_grammar_checks') redraw(); });
   addEventListener('pageshow', function (e) { if (e.persisted) { RUN = null; redraw(); } });   // back from a practice page
   document.addEventListener('jp-checks', redraw);
-  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render);
+  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render).then(function () {
+    var w = location.hash === '#wrong' && document.getElementById('wrong'); if (w) w.scrollIntoView();   // the sidebar's 错题
+  });
   ev('review_hub_view', {});
 })();

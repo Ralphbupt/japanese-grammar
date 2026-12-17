@@ -4,16 +4,43 @@
  * A reader who has only opened lessons keeps the introduction, with one line above it.
  * jp_last_lesson = { id, t (ms), k, n: grammar point reached / all, h: its heading id, done, ti, nx: next lesson },
  * written by the lesson pages (LESSON_SEEN_JS, build.js), this browser only.
+ * 目标考试: prefs.goal = { lv, ex: '2027-07' } in jp_quiz_v1 (so it follows the account); the level being
+ * studied is the sidebar's (jp_sb_lv), else the one last practised. GA goal_set {lv, ex}.
  * The page holds both languages: hrefs follow body.lang-en. GA home_dash {full, rows}, home_dash_go {to, lv}. */
 (function () {
   var el = document.getElementById('home-dash'), T = window.jpToday;
   if (!el || !T) return;
-  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], sent = false;
+  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], sent = false, picking = false;
   function b(z, e) { return '<span class="lang-zh">' + z + '</span><span class="lang-en">' + e + '</span>'; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ls(k) { try { return JSON.parse(localStorage.getItem(k)) || null; } catch (e) { return null; } }
   function a(href, to, cls, html) { return '<a' + (cls ? ' class="' + cls + '"' : '') + ' data-h="' + esc(href) + '" data-to="' + to + '" href="/' + esc(href) + '">' + html + '</a>'; }
   function num(id) { return (/^lesson(\d+)/.exec(id) || [])[1] || ''; }
+
+  // ─── The exam aimed at: the first Sunday of July or December ───
+  function exDate(k) { var d = new Date(+k.slice(0, 4), +k.slice(5) - 1, 1); d.setDate(1 + (7 - d.getDay()) % 7); return d; }
+  function daysTo(k) { var t = new Date(); t.setHours(0, 0, 0, 0); return Math.round((exDate(k) - t) / 864e5); }
+  function nextEx() { var y = new Date().getFullYear(); return [y + '-07', y + '-12', y + 1 + '-07', y + 1 + '-12'].filter(function (k) { return daysTo(k) >= 0; }).slice(0, 2); }
+  function exName(k) { var m = +k.slice(5), y = k.slice(0, 4); return b(y + ' 年 ' + m + ' 月', (m === 7 ? 'July ' : 'December ') + y); }
+  function goal(S) { var g = (S.prefs || {}).goal; return g && LV.indexOf(g.lv) >= 0 && /^20\d\d-(07|12)$/.test(g.ex || '') && daysTo(g.ex) >= 0 ? g : null; }
+  function setGoal(g) {
+    var S = T.state(); S.prefs = S.prefs || {}; S.prefs.goal = g; T.put(S);
+    if (window.jpSync && window.jpSync.changed) window.jpSync.changed();
+    if (window.gaEvent) window.gaEvent('goal_set', { lv: g ? g.lv : 'off', ex: g ? g.ex : '' });
+  }
+  function goalHtml(S) {
+    var g = goal(S), h = '<section class="hd-card hd-goal">', btn = function (k, v, on, x) { return '<button type="button" data-' + k + '="' + v + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + x + '</button>'; };
+    if (!g || picking) {
+      return h + '<h2>' + b('目标考试：你要考哪一级？', 'Your exam: which level are you taking?') + '</h2><div class="hd-pick">' +
+        LV.map(function (l) { return btn('glv', l, g && g.lv === l, l); }).join('') +
+        (g ? '<hr>' + nextEx().map(function (k) { return btn('gex', k, g.ex === k, exName(k)); }).join('') + '<button type="button" class="hd-x" data-goff="1">' + b('不设目标', 'No exam') + '</button><button type="button" class="hd-x" data-gok="1">' + b('好了', 'Done') + '</button>' : '') + '</div></section>';
+    }
+    var n = daysTo(g.ex), d = exDate(g.ex), m = d.getMonth() + 1, c = T.count(g.lv);
+    return h + '<div><h2>' + b('目标考试', 'Your exam') + '</h2><p class="hd-ex">JLPT ' + g.lv + ' · ' + exName(g.ex) + '</p><small>' +
+      (n ? b('还有 <b>' + n + '</b> 天（预定 ' + m + ' 月 ' + d.getDate() + ' 日）', '<b>' + n + '</b> day' + (n === 1 ? '' : 's') + ' to go (expected ' + (m === 7 ? 'July ' : 'December ') + d.getDate() + ')') : b('就是今天，加油！', 'It is today. Good luck!')) + '</small></div>' +
+      '<div class="hd-done">' + (c ? b(g.lv + ' 的题做过 ' + c[0] + ' / ' + c[1], c[0] + ' of ' + c[1] + ' ' + g.lv + ' questions tried') : '&nbsp;') + '<span class="hd-bar">' + (c && c[0] ? '<i style="width:' + c[0] * 100 / c[1] + '%"></i>' : '') + '</span>' +
+      (g.ex === '2027-07' ? a('jlpt-july-2027/', 'exam', '', b('考试安排', 'Dates and times')) : '') + '<button type="button" data-gedit="1">' + b('修改', 'Change') + '</button></div></section>';
+  }
 
   // What there is to go on with, the latest first.
   function rows(S, L) {
@@ -34,7 +61,8 @@
         p: nx ? b('第 ' + num(L.id) + ' 课看完了，接着下一课', 'You finished lesson ' + num(L.id) + '; this is the next one') : L.k ? b('上次看到第 ' + L.k + ' / ' + L.n + ' 个语法点', 'You were at grammar point ' + L.k + ' of ' + L.n) : b('上次看到这一课', 'The last lesson you opened') });
     }
     xs.sort(function (p, q) { return q.t - p.t; });
-    lv = lv || (L && L.lv) || 'N5';
+    var pk = null; try { pk = localStorage.getItem('jp_sb_lv'); } catch (e) {}
+    lv = LV.indexOf(pk) >= 0 ? pk : lv || (L && L.lv) || 'N5';
     // #start=daily leaves an unfinished set alone, so the two never show together.
     if (!open) xs.push({ to: 'daily', lv: lv, href: lv.toLowerCase() + '-practice/#start=daily', h: b(lv + ' 今日练习', lv + ' practice for today'), p: b('一组题，每题都有解析', 'One set, every question explained') });
     return { xs: xs.slice(0, 3), lv: lv };
@@ -79,7 +107,7 @@
     if (!has && !(L && L.id)) { el.hidden = true; return; }
     var R = rows(S, L);
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
-    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + contHtml(R.xs, R.lv) + reviewHtml() + weekHtml(S) + '</div>';
+    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + contHtml(R.xs, R.lv) + reviewHtml() + weekHtml(S) + '</div>';
     el.hidden = false;
     links();
     if (!sent && T.ready()) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: R.xs.map(function (x) { return x.to; }).join(',') }); }
@@ -96,6 +124,18 @@
     var x = e.target.closest('a[data-to]');
     if (x && window.gaEvent) window.gaEvent('home_dash_go', { to: x.getAttribute('data-to'), lv: x.getAttribute('data-to') === 'level' ? x.textContent : '' });
   });
+  el.addEventListener('click', function (e) {
+    var x = e.target.closest('.hd-goal button'), g, v;
+    if (!x) return;
+    g = goal(T.state());
+    if ((v = x.getAttribute('data-glv'))) { if (!g) picking = true; setGoal({ lv: v, ex: g ? g.ex : nextEx()[0] }); }
+    else if ((v = x.getAttribute('data-gex'))) setGoal({ lv: g.lv, ex: v });
+    else if (x.hasAttribute('data-goff')) { picking = false; setGoal(null); }
+    else picking = x.hasAttribute('data-gedit');
+    var at = x.hasAttribute('data-gedit') || x.hasAttribute('data-glv') ? '[data-glv][aria-pressed="true"]' : x.hasAttribute('data-gex') ? '[data-gex][aria-pressed="true"]' : '.hd-goal button';
+    render(); at = el.querySelector(at); if (at) at.focus();
+  });
+  addEventListener('jp-lv', render);   // the sidebar's level changed
   addEventListener('pageshow', function (e) { if (e.persisted) render(); });
   addEventListener('storage', function (e) { if (/^jp_(quiz_v1|today|last_lesson|grammar_checks)$/.test(e.key || '')) render(); });
   // The grammar cards due need the card index: after the page itself.

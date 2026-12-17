@@ -72,5 +72,12 @@ window.jpToday = (function () {
     });
   }
   return { state: state, put: put, day: today, due: dueAll, plan: plan, savePlan: savePlan, newPlan: newPlan, left: left, size: size, qCount: qCount, mins: mins,
-    firstLv: firstLv, CAP: CAP, load: load, ready: function () { return !!CARDS; }, known: function (id) { return !IX || !!IX[id]; } };
+    firstLv: firstLv, CAP: CAP, load: load, ready: function () { return !!CARDS; }, known: function (id) { return !IX || !!IX[id]; },
+    // [answered at least once, all] of a level's questions; null until the index is here.
+    count: function (lv) {
+      if (!IX) return null;
+      var A = state().answers, p = lv.toLowerCase() + '-', n = 0, all = 0;
+      for (var id in IX) if (id.indexOf(p) === 0) { all++; if (A[id] && A[id].length) n++; }
+      return [n, all];
+    } };
 })();

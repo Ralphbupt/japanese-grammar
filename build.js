@@ -25,20 +25,13 @@ const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
 // The browser extension's Chrome Web Store listing. Empty = not published yet: /extension/ is
 // built but noindex, out of the sitemap and the footer, and says so instead of an install button.
 const EXT_STORE_URL = "";
-// What a level has, by skill — the way the test and its readers divide it (a collaborator's
-// outline, 2026-12-16). The sidebar shows the skills only, one row each; the pages of a skill that
-// has several (`pages`) switch between each other with a row of tabs at their top (skillTabs()).
-// {l} = n5, {L} = N5; a page's 4th item = the levels that have it. A new page goes into its skill's
-// `pages`, not into the sidebar. Mixed practice is the card under the level buttons.
+// The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
+// {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows are SB_LEARN / SB_DRILL below.
 const SB_KINDS = [
-  // `only`: the levels that have the row. The kana charts come first for a beginner (500 readers a month, the most read lesson).
-  { href: "lesson00/", zh: "五十音图", en: "Kana chart", only: ["N5"] },
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
-  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-grammar/", "练习题", "Questions"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]], also: "jlpt-{l}-key-grammar" },
+  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-grammar/", "练习题", "Questions"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
   { href: "{l}-listening/", zh: "听力", en: "Listening", pages: [["{l}-listening/", "练习题", "Questions"], ["{l}-news-audio/", "新闻", "News"]] },
   { href: "{l}-reading/", zh: "阅读", en: "Reading", pages: [["{l}-reading/", "练习题", "Questions"], ["{l}-news/", "新闻", "News"]] },
-  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["开发中", "Soon"] },
-  { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests" },
 ];
 // The 新闻 tab of 阅读 and 听力: our podcasts' texts (questions/articles/, import-articles.js), by the band
 // they are written for. N3 and up read the all-Japanese show (news + talk + questions; owner, 2026-12-17).
@@ -48,6 +41,41 @@ const SB_KINDS = [
 // (1.25 for N5: the owner's ear, 2026-12-17).
 const NEWS_RATE = { n5: 1.25, n4: 1.25, n3: 0.9, n2: 1, n1: 1.15 };
 const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1: "N3-N2" };
+// The sidebar (mock-up of 2026-12-17): the level on top, then what a reader does with it — 系统学习 (what
+// there is to read and hear), 专项练习 (questions) — then 个人复习, 学习进度, 学习工具, 设置. A row is one link or
+// several side by side: [href, zh, en, the other pages it stands for, the levels that have it].
+// SB_KINDS stays the list behind the tabs at the top of a skill's pages.
+const SB_LEARN = [
+  [["lesson00/", "五十音图", "Kana chart", "", ["N5"]]],
+  [["{L}/", "语法课程", "Grammar lessons", "{l}-grammar-audio"]],
+  [["{L}_grammar_list/", "语法大全", "All grammar points", "jlpt-{l}-past-exam-grammar jlpt-{l}-key-grammar"]],
+  [["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", "", ["N5", "N4"]]],
+  [["{l}-news/", "新闻阅读", "News"], ["{l}-news-audio/", "新闻听力", "News audio"]],
+];
+const SB_DRILL = [
+  [["{l}-practice/", "综合练习", "Mixed practice"]],
+  [["{l}-vocabulary/", "词汇", "Words"], ["{l}-grammar/", "语法", "Grammar", "{l}-cards"]],
+  [["{l}-listening/", "听力", "Listening"], ["{l}-reading/", "阅读", "Reading"]],
+  [["{l}-mock-test/", "模拟题", "Mock tests"]],
+];
+const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, wrench, settings
+  home: '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+  learn: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
+  drill: '<path d="M6.5 6.5v11"/><path d="M17.5 6.5v11"/><path d="M3 9v6"/><path d="M21 9v6"/><path d="M6.5 12h11"/>',
+  review: '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
+  progress: '<path d="M6 20v-5"/><path d="M12 20V10"/><path d="M18 20V4"/>',
+  tools: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+  set: '<path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/>',
+};
+const sbIco = (k) => `<svg class="sb-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SB_ICO[k]}</svg>`;
+const sbTx = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
+const sbHead = (k, zh, en) => `<div class="sb-h">${sbIco(k)}${sbTx(zh, en)}</div>`;
+// One row; L = null for the rows that belong to no level.
+function sbRow(nav, row, L) {
+  const xs = row.filter((x) => !x[4] || x[4].includes(L)), f = (t) => (L ? t.replace(/\{l\}/g, L.toLowerCase()).replace(/\{L\}/g, L) : t);
+  const a = xs.map((x) => `<a class="sb-k" data-nav="${nav}" data-p="${x[0].includes("#") ? "" : [f(x[0]).slice(0, -1), f(x[3] || "")].filter(Boolean).join(" ")}" href="${SITE_PATH}${f(x[0])}">${sbTx(x[1], x[2])}</a>`);
+  return !a.length ? "" : a.length === 1 ? a[0] : `<div class="sb-m">${a.join('<i aria-hidden="true">/</i>')}</div>`;
+}
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
 // Our own speaking practice is not open yet (owner, 2026-12-16: "写成开发中"): a card at the top of
@@ -3241,12 +3269,12 @@ async function main() {
     // (a collaborator's request, 12-16). The level buttons above the panels choose which one shows. The checklist is linked from the overview page.
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
-      // data-p: the pages this row stands for (it lights up on all of them).
-      const rowList = SB_KINDS.filter((k) => !k.only || k.only.includes(L)).map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0]), ...(k.also ? [sbFill(k.also, L)] : [])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`);
-      const gAt = rowList.findIndex((r) => r.includes(`href="${SITE_PATH}${L}/"`)) + 1;   // the lesson list sits under 语法
+      const learn = SB_LEARN.map((r) => sbRow("learn", r, L)).filter(Boolean);
+      const gAt = learn.findIndex((r) => r.includes(`href="${SITE_PATH}${L}/"`)) + 1;   // the lesson list sits under 语法课程
       sidebarHtml.push(
         `<div class="sb-panel" data-level="${L}">
-  ${rowList.slice(0, gAt).join("\n  ")}
+  ${sbHead("learn", "系统学习", "Learn")}
+  ${learn.slice(0, gAt).join("\n  ")}
   <div class="nav-group-wrap" data-level="${L}">
     <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 全部课文</span><span class="lang-en">All ${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
     <div class="nav-group-items">
@@ -3257,7 +3285,9 @@ async function main() {
       }).join("\n      ")}
     </div>
   </div>
-  ${rowList.slice(gAt).join("\n  ")}
+  ${learn.slice(gAt).join("\n  ")}
+  ${sbHead("drill", "专项练习", "Practise")}
+  ${SB_DRILL.map((r) => sbRow("drill", r, L)).join("\n  ")}
   </div>`
       );
       continue;
@@ -3293,17 +3323,25 @@ async function main() {
   for (const id of Object.keys(GUIDE_AT)) if (!guideList.some((l) => l.id === id)) throw new Error(`guide-groups.js: no page ${id}`);
   guideList.sort((a, b) => GUIDE_AT[a.id].n - GUIDE_AT[b.id].n);
   lessonPages.splice(0, lessonPages.length, ...lessonPages.filter((l) => l.level !== "guides"), ...guideList);
-  const sbSec = (zh, en) => `<div class="sb-sec"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></div>`;
-  const sbChips = (nav, list) => `<div class="sb-chips sb-row">${list.map(([href, zh, en]) => `<a data-nav="${nav}" href="${SITE_PATH}${href}/"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`).join("")}</div>`;
+  // One button with the level in it; the five levels open under it.
   sidebarHtml.unshift(
-    sbSec("我的", "My study"),
-    sbChips("mine", [["progress", "我的进度", "Progress"], ["review", "今日复习", "Review"], ["words", "生词本", "Word list"], ["my-grammar", "语法卡", "My cards"]]),
-    sbSec("选级别", "Your level"),
-    `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`,
-    `<a class="sb-today" data-nav="today" href="${SITE_PATH}n5-practice/"><span><b><span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span></b><small><span class="lang-zh">各种题型混着做</span><span class="lang-en">All question types</span></small></span><span class="sb-go">›</span></a>`);
-  sidebarHtml.push(sbSec("更多", "More"));
-  for (const g of GUIDE_GROUPS.filter((g) => g.side)) sidebarHtml.push(`<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}"><span class="lang-zh">${g.zh}</span><span class="lang-en">${g.en}</span></a>`);
-  if (NOTES_SRC) sidebarHtml.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/"><span class="lang-zh">讨论区</span><span class="lang-en">Discussion</span></a>`);
+    `<div class="sb-lvl"><button type="button" class="sb-lvb" aria-expanded="false" aria-controls="sb-lvs"><span><small>${sbTx("当前级别", "Your level")}</small><b>N5</b></span><span class="nav-caret" aria-hidden="true">▾</span></button>
+  <div class="sb-tabs" id="sb-lvs" hidden>${HOME_PICK_LV.map(([L, zh, , en]) => `<button type="button" data-lv="${L}" aria-pressed="false"><b>${L}</b> ${sbTx(zh, en)}</button>`).join("")}</div></div>`,
+    `<a class="sb-h sb-home" data-nav="home" href="${SITE_PATH}">${sbIco("home")}${sbTx("首页", "Home")}</a>`);
+  // 学习工具: closed until it is opened or the page is one of its own.
+  const tools = GUIDE_GROUPS.filter((g) => g.side).map((g) => `<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
+  tools.push(`<a class="sb-link" data-nav="tools" data-p="ai-japanese-speaking-prompts" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
+  if (NOTES_SRC) tools.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/">${sbTx("讨论区", "Discussion")}</a>`);
+  sidebarHtml.push(
+    sbHead("review", "个人复习", "Review"),
+    sbRow("mine", [["review/", "今日复习", "Today’s review"]]),
+    sbRow("mine", [["review/#wrong", "错题", "Missed"], ["words/", "生词", "Words"], ["my-grammar/", "语法卡", "Cards"]]),
+    `<a class="sb-h sb-top" data-nav="mine" data-p="progress" href="${SITE_PATH}progress/">${sbIco("progress")}${sbTx("学习进度", "Progress")}</a>`,
+    `<button type="button" class="sb-h sb-tb" aria-expanded="false" aria-controls="sb-tools">${sbIco("tools")}${sbTx("学习工具", "Guides and tools")}<span class="nav-caret" aria-hidden="true">▸</span></button>
+  <div id="sb-tools" hidden>
+  ${tools.join("\n  ")}
+  </div>`,
+    `<button type="button" class="sb-h sb-set" data-open-settings>${sbIco("set")}${sbTx("设置", "Settings")}</button>`);
 
   // ─── Cross-link related grammar points between lessons ───
   // Build an index: grammar term → { lessonId, slug }
@@ -3624,17 +3662,15 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // A level's own page (n3-reading, n3-vocabulary-list, jlpt-n3-past-exam-grammar …).
   var pl = (path.match(/\\/(?:jlpt-)?n([1-5])-/) || [])[1], curLv = pl ? 'N' + pl : null;
   // Mark the current entry: a lesson, a hub, or a page in a level's row (.on).
-  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"], .sb-link[data-p~="' + slug + '"]')
+  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"], .sb-link[data-p~="' + slug + '"], .sb-top[data-p~="' + slug + '"]')
           || sidebar.querySelector('a[data-target="' + slug + '"]')
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
-          || sidebar.querySelector('a[href$="/' + slug + '/"]:not(.sb-today)')) : null;
-  if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
-  // 口语 leads to the same page from every level's list: lit in all five.
-  if (item && item.classList.contains('sb-k')) sidebar.querySelectorAll('.sb-k[data-p~="' + slug + '"]').forEach(function (a) { a.classList.add('on'); });
+          || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
+  if (item) item.classList.add(/(^| )sb-(k|top)( |$)/.test(item.className) ? 'on' : 'active');
+  var homeRow = sidebar.querySelector('.sb-home');
+  if (homeRow && (path || '/') === (homeRow.pathname.replace(/\\/$/, '') || '/')) homeRow.classList.add('on');
   // A row only one level has (the kana chart): the page belongs to that level.
   if (!curLv && slug === 'lesson00') curLv = 'N5';
-  // Mixed practice has no row: the card under the level buttons is that page.
-  var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
   // its sidebar entry, the one being read highlighted (reader request 2026-12-07).
   if (item && item.classList.contains('nav-item') && /^lesson/.test(item.getAttribute('data-target') || '')) {
@@ -3691,7 +3727,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     if (lvl) {
       activeWrap = sidebar.querySelector('.nav-group-wrap[data-level="' + lvl + '"]');
       var ov = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]');
-      if (ov) ov.classList.add('on');
+      if (ov && !item) ov.classList.add('on');
     }
   }
   // Which level's list shows: the page's own, else the one picked here before,
@@ -3700,9 +3736,16 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   if (!LV.test(pageLv || '')) pageLv = null;
   try { pick = localStorage.getItem('jp_sb_lv'); lastLv = (JSON.parse(localStorage.getItem('jp_up') || 'null') || {}).lv; } catch (e) {}
   if (!LV.test(pick || '')) pick = null;
+  var lvb = sidebar.querySelector('.sb-lvb'), lvs = document.getElementById('sb-lvs');
+  function openLv(on) { lvs.hidden = !on; lvb.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  lvb.addEventListener('click', function () { openLv(lvs.hidden); });
   function showLv(lv) {
     sidebar.querySelectorAll('.sb-panel').forEach(function (p) { p.classList.toggle('on', p.getAttribute('data-level') === lv); });
-    sidebar.querySelectorAll('.sb-tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lv') === lv ? 'true' : 'false'); });
+    sidebar.querySelectorAll('.sb-tabs button').forEach(function (b) {
+      var on = b.getAttribute('data-lv') === lv;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) lvb.querySelector('b').innerHTML = b.innerHTML.replace(/<\\/?b>/g, '');
+    });
   }
   if (!LV.test(lastLv || '')) lastLv = null;
   var curLevel = pageLv || pick || lastLv;
@@ -3713,25 +3756,22 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     var lv = b.getAttribute('data-lv');
     curLevel = lv; showLv(lv);
     try { localStorage.setItem('jp_sb_lv', lv); } catch (x) {}
-    topRow();
+    openLv(false); lvb.focus();
+    // The home page's panel follows the level (home-dash.js).
+    try { window.dispatchEvent(new CustomEvent('jp-lv')); } catch (x) {}
     if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: pageLv || '' });
   });
-  // The card under the level buttons: mixed practice of the level shown, and the streak.
-  function topRow() {
-    try {
-      var days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {}, clv = curLevel || 'N5';
-      var dk = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
-      var sk = 0, d = new Date();
-      if (!days[dk(d)]) d.setDate(d.getDate() - 1);
-      while (days[dk(d)]) { sk++; d.setDate(d.getDate() - 1); }
-      var row = sidebar.querySelector('.sb-today'), B = function (zh, en) { return '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>'; };
-      if (!row) return;
-      row.href = '${SITE_PATH}' + (/^\\/zh\\//.test(location.pathname) ? 'zh/' : '') + clv.toLowerCase() + '-practice/';
-      row.classList.toggle('on', atMix && pageLv === clv);
-      row.firstChild.innerHTML = '<b>' + B('综合练习', 'Mixed practice') + '</b><small>' + (sk ? B('连续 ' + sk + ' 天', sk + '-day streak') : B('各种题型混着做', 'All question types')) + '</small>';
-    } catch (e) {}
-  }
-  topRow();
+  // 学习工具: open on its own pages, else as this browser left it.
+  var tb = sidebar.querySelector('.sb-tb'), tbox = document.getElementById('sb-tools');
+  function openTools(on) { tbox.hidden = !on; tb.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  var tOpen = !!(item && tbox.contains(item)) || slug === 'guides';
+  try { tOpen = tOpen || localStorage.getItem('jp_sb_tools') === '1'; } catch (e) {}
+  openTools(tOpen);
+  tb.addEventListener('click', function () {
+    var on = tbox.hidden; openTools(on);
+    try { localStorage.setItem('jp_sb_tools', on ? '1' : '0'); } catch (e) {}
+    if (window.gaEvent) window.gaEvent('sb_tools', { on: on ? 1 : 0 });
+  });
   // The lessons open on a lesson page only; 专题 on its own pages.
   var tocOpen = false;
   try { tocOpen = localStorage.getItem('jp_sb_toc') === '1'; } catch (e) {}
@@ -3842,9 +3882,6 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       mt.textContent = (lvl && /^N[1-5]$/.test(lvl) && label.indexOf(lvl) !== 0 ? lvl + ' · ' : '') + label;
       var over = (lvl && sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]')) || (activeWrap && activeWrap.querySelector('a[href]'));
       mt.href = over && over.pathname !== location.pathname ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
-    } else if (atMix) {
-      mt.innerHTML = lvl + ' · <span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span>';
-      mt.href = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]').getAttribute('href');
     } else if (head) { mt.innerHTML = head.innerHTML; mt.href = head.getAttribute('href'); }
     // The AI script tag comes later in the page than this one.
     document.addEventListener('DOMContentLoaded', function () {
@@ -8243,8 +8280,6 @@ body:not(.has-ai) .nav-tool-ai {
 .nav-header a { display: flex; align-items: center; color: inherit; text-decoration: none; }
 .nav-header .seal-mark { margin-right: .5rem; }
 #sidebar:not(.collapsed) .nav-tools { border-bottom: 1px solid var(--sidebar-border); }
-#sidebar .nav-scroll > .sb-sec:first-child { margin-top: 0; border-top: 0; }
-#sidebar .sb-today.on { box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar.collapsed .nav-header { color: var(--text-strong); }
 html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden; pointer-events: none; }
 @media (max-width: 768px) {
@@ -8305,33 +8340,44 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
    level's list, then 更多. */
 #sidebar .nav-group { font-size: .8rem; letter-spacing: .02em; text-transform: none; padding: .55rem 1.2rem .35rem; }
 #sidebar .nav-group-wrap + .nav-group-wrap { border-top: 1px solid var(--sidebar-border, var(--border)); }
-#sidebar .sb-today { display: flex; align-items: center; gap: .6rem; margin: .1rem .8rem .6rem; padding: .55rem .7rem; border-radius: var(--radius); background: var(--ui-soft); color: var(--sidebar-heading); text-decoration: none; font-size: .82rem; line-height: 1.35; }
-#sidebar .sb-today b { font-weight: 700; }
-#sidebar .sb-today small { display: block; color: var(--sidebar-text); font-size: .74rem; }
-#sidebar .sb-today .sb-go { margin-left: auto; font-size: 1.1rem; color: var(--ui); }
-#sidebar .sb-sec { margin-top: .5rem; border-top: 1px solid var(--sidebar-border, var(--border)); font-size: .7rem; letter-spacing: .06em; color: var(--sidebar-text); padding: .65rem 1.2rem .2rem; font-weight: 600; }
-#sidebar .sb-tabs { display: flex; gap: .25rem; padding: .3rem 1rem .5rem 1.2rem; }
-#sidebar .sb-tabs button { flex: 1; min-width: 0; padding: .42rem 0 .38rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: var(--radius-sm); background: none; color: var(--sidebar-text); font: 700 .74rem/1 system-ui, sans-serif; letter-spacing: .03em; cursor: pointer; }
-#sidebar .sb-tabs button:hover { border-color: var(--ui); color: var(--sidebar-heading); }
-#sidebar .sb-tabs [aria-pressed="true"], #sidebar .sb-tabs [aria-pressed="true"]:hover { color: var(--ui-on); background: var(--ui); border-color: var(--ui); }
+#sidebar .sb-lvl { margin: .7rem .8rem .5rem; border-radius: var(--radius-lg); background: var(--card-bg); box-shadow: 0 0 0 1px var(--sidebar-border, var(--border)); }
+#sidebar .sb-lvb { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: .55rem .8rem; border: 0; border-radius: inherit; background: none; color: var(--sidebar-heading); font: inherit; text-align: left; cursor: pointer; }
+#sidebar .sb-lvb small { display: block; font-size: .7rem; line-height: 1.4; color: var(--sidebar-text); }
+#sidebar .sb-lvb b { font-size: 1.02rem; line-height: 1.4; }
+#sidebar .sb-lvb .nav-caret { font-size: .8rem; color: var(--sidebar-text); }
+#sidebar .sb-lvb[aria-expanded="true"] .nav-caret { transform: rotate(180deg); }
+#sidebar .sb-tabs { padding: 0 .4rem .4rem; }
+#sidebar .sb-tabs button { display: block; width: 100%; padding: .42rem .5rem; border: 0; border-radius: var(--radius-sm); background: none; color: var(--sidebar-text); font: inherit; font-size: .84rem; text-align: left; cursor: pointer; }
+#sidebar .sb-tabs button:hover { background: var(--sidebar-hover-bg); color: var(--sidebar-heading); }
+#sidebar .sb-tabs [aria-pressed="true"] { color: var(--ui); background: var(--ui-soft); }
+#sidebar .sb-h { display: flex; align-items: center; gap: .6rem; width: 100%; box-sizing: border-box; margin: 0; padding: .55rem 1.2rem .25rem; border: 0; background: none; color: var(--sidebar-heading); font: inherit; font-size: .88rem; font-weight: 700; line-height: 1.4; text-align: left; text-decoration: none; white-space: nowrap; }
+#sidebar .sb-ic { flex: none; width: 17px; height: 17px; opacity: .85; }
+#sidebar a.sb-h, #sidebar button.sb-h { width: auto; min-width: calc(100% - 1.6rem); margin: .1rem .8rem; padding: .45rem .4rem; border-radius: var(--radius); cursor: pointer; }
+#sidebar a.sb-h:hover, #sidebar button.sb-h:hover { background: var(--sidebar-hover-bg); }
+#sidebar a.sb-h.on { background: var(--ui); color: var(--ui-on); }
+#sidebar .sb-tb .nav-caret { margin-left: auto; }
+#sidebar .sb-tb[aria-expanded="true"] .nav-caret { transform: rotate(90deg); }
+#sidebar .sb-panel + .sb-h, #sidebar .sb-panel ~ .sb-h { margin-top: .15rem; }
+#sidebar button.sb-set { margin-top: .7rem; margin-bottom: 1rem; color: var(--sidebar-text); font-weight: 600; }
+#sidebar .sb-m { display: flex; flex-wrap: wrap; align-items: baseline; padding: 0 0 0 2.75rem; color: var(--sidebar-text); font-size: .84rem; white-space: nowrap; }
+#sidebar .sb-m i { margin: 0; font-style: normal; opacity: .5; }
+#sidebar .sb-m .sb-k { padding: .3rem .25rem; border-radius: var(--radius-sm); }
+body.lang-en #sidebar .sb-m .sb-k { font-size: .78rem; padding: .3rem .14rem; }
+#sidebar .sb-m .sb-k:first-child { margin-left: -.25rem; }
+#sidebar .sb-m .sb-k.on { box-shadow: none; }
 #sidebar .sb-panel { display: none; }
 #sidebar .sb-panel.on { display: block; }
-#sidebar .sb-k { display: block; padding: .38rem 1.2rem; font-size: .84rem; font-weight: 600; line-height: 1.4; color: var(--sidebar-heading); text-decoration: none; }
+#sidebar .sb-k { display: block; padding: .3rem 1.2rem .3rem 2.75rem; font-size: .84rem; line-height: 1.4; color: var(--sidebar-text); text-decoration: none; }
 #sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
-#sidebar .sb-k.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
+#sidebar .sb-k.on { font-weight: 600; color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar .sb-tag { margin-left: .5rem; padding: .1rem .4rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .64rem; font-style: normal; font-weight: 600; vertical-align: .08em; white-space: nowrap; }
 #sidebar .sb-panel .nav-group-wrap { display: none; }
 #sidebar .sb-panel .nav-group-wrap.here { display: block; margin: 0 0 .4rem; }
 #sidebar .sb-panel .here:not(.expanded) .nav-group-items { display: block; }
 #sidebar .sb-panel .here:not(.expanded) .nav-group-items > :not(.active):not(.nav-sub) { display: none; }
 #sidebar .sb-k.in { color: var(--ui); }
-#sidebar .sb-chips { display: flex; flex-wrap: wrap; gap: .3rem; padding: .25rem 1rem .5rem 1.2rem; }
-#sidebar .sb-chips a { font-size: .72rem; padding: .22rem .55rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: 999px; color: var(--sidebar-text); text-decoration: none; }
-#sidebar .sb-chips a:hover { border-color: var(--ui); color: var(--sidebar-heading); }
-#sidebar .sb-chips a.on { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
-#sidebar .sb-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem; padding: .25rem 1rem .2rem 1.2rem; }
-#sidebar .sb-row a { font-size: .78rem; padding: .3rem .2rem; text-align: center; white-space: nowrap; border-radius: 8px; }
-#sidebar .sb-link { display: block; padding: .38rem 1.2rem; font-size: .84rem; line-height: 1.4; font-weight: 600; color: var(--sidebar-heading); text-decoration: none; }
+#sidebar .sb-panel .nav-group { padding: .3rem 1.2rem .3rem 2.75rem; font-size: .8rem; font-weight: 400; color: var(--sidebar-text); }
+#sidebar .sb-link { display: block; padding: .3rem 1.2rem .3rem 2.75rem; font-size: .84rem; line-height: 1.4; color: var(--sidebar-text); text-decoration: none; }
 #sidebar .sb-link:hover, #sidebar .sb-link.active { color: var(--ui); }
 #sidebar .sb-grp { margin: .5rem 1rem .1rem 1.2rem; padding-top: .45rem; border-top: 1px dashed var(--sidebar-border, var(--border)); font-size: .7rem; font-weight: 600; line-height: 1.35; color: var(--sidebar-heading); opacity: .85; }
 #sidebar .nav-group-items > .sb-grp:first-child { margin-top: .15rem; padding-top: .1rem; border-top: 0; }
@@ -8764,6 +8810,22 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1rem; }
 .hd-card { padding: 1.1rem 1.2rem 1.2rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); }
 .hd-grid .hd-go { grid-row: span 2; }
+.hd-goal { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 2rem; border-color: transparent; background: var(--panel-bg); }
+.hd-card.hd-goal h2 { margin: 0; font-size: .85rem; font-weight: 600; color: var(--text-muted); }
+.hd-goal .hd-ex { margin: .1rem 0; font-size: 1.35rem; font-weight: 700; line-height: 1.4; color: var(--text-strong); }
+.hd-goal small { font-size: .88rem; color: var(--text-muted); }
+.hd-goal small b { color: var(--text-strong); }
+.hd-done { flex: 0 1 17rem; min-width: 12rem; font-size: .88rem; color: var(--text-muted); }
+.hd-bar { display: block; height: 6px; margin: .4rem 0 .5rem; border-radius: 3px; background: var(--border); overflow: hidden; }
+.hd-bar i { display: block; height: 100%; min-width: 3px; background: var(--ui); }
+.hd-done a, .hd-done button { margin-right: 1.1rem; padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: none; cursor: pointer; }
+.hd-done a:hover, .hd-done button:hover { text-decoration: underline; }
+.hd-pick { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.hd-pick button { padding: .42rem .85rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); color: var(--text); font: inherit; font-size: .92rem; cursor: pointer; }
+.hd-pick button:hover { border-color: var(--ui); }
+.hd-pick button[aria-pressed="true"] { border-color: var(--ui); background: var(--ui); color: var(--ui-on); }
+.hd-pick hr { flex: 0 0 100%; height: 0; margin: 0; border: 0; }
+.hd-pick .hd-x { border-color: transparent; background: none; color: var(--text-muted); }
 .hd-card h2 { font-size: 1.05rem; margin: 0 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }
 .hd-go ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
 .hd-go li { margin: 0; }
