@@ -182,6 +182,8 @@
       track('review_hub_go', { level: LEVEL, to: rh.slice(1) });
       return rh === '#review' ? startKind('review') : reviewList();
     }
+    // #done (from 我的进度 /progress/): the list of answered questions.
+    if (location.hash === '#done') { history.replaceState(null, '', location.pathname); return doneList('progress'); }
     // 今日复习 (/review/): this level's part of the day's share, kept in jp_today.
     if (location.hash === '#today') {
       history.replaceState(null, '', location.pathname);
@@ -850,7 +852,7 @@
     // Overall progress: questions seen at least once, and recent accuracy (same window as the per-type bars).
     var LV = ALL.filter(onLevel), done = LV.filter(function (q) { return seen(q.id); }).length, all = accuracy(function () { return true; });
     if (done) h += '<div class="q-total"><div class="q-total-line"><b>' + t('总进度', 'Progress') + '</b> ' + t('已做 ', '') + done + ' / ' + LV.length + t(' 题', ' questions') + '（' + Math.round(done * 100 / LV.length) + '%）' +
-      (all ? ' · ' + t('最近正确率 ', 'recent accuracy ') + all.pct + '%' : '') + ' <button class="q-link q-an-link" data-act="analysis">' + t('做题分析 ›', 'Analysis ›') + '</button>' + (signedIn() || !window.jpnotesOpenSettings ? '' : ' <button class="q-link q-an-link" data-act="signin" data-k="home">' + t('同步到其他设备 ›', 'Sync to other devices ›') + '</button>') + '</div><div class="q-total-bar"><span style="width:' + (done * 100 / LV.length) + '%"></span></div></div>';
+      (all ? ' · ' + t('最近正确率 ', 'recent accuracy ') + all.pct + '%' : '') + ' <button class="q-link q-an-link" data-act="done-list">' + t('做过的题 ›', 'Answered questions ›') + '</button> <button class="q-link q-an-link" data-act="analysis">' + t('做题分析 ›', 'Analysis ›') + '</button>' + (signedIn() || !window.jpnotesOpenSettings ? '' : ' <button class="q-link q-an-link" data-act="signin" data-k="home">' + t('同步到其他设备 ›', 'Sync to other devices ›') + '</button>') + '</div><div class="q-total-bar"><span style="width:' + (done * 100 / LV.length) + '%"></span></div></div>';
     // The listening page (/n5-listening/) has only listening questions: say so, so
     // its daily set isn't taken for the mixed one on the practice page.
     var onlyCk = ALL.length && ALL.every(isCk), only = onlyCk ? 'listening' : D.page;
@@ -1661,6 +1663,73 @@
     app.innerHTML = h + '</div>';
     toTop();
   }
+
+  // 做过的题 (2026-12-18, a reader: "有些做过的题目想再去看看"): every question answered on
+  // this page, latest first, under the day it was last answered. A row is light — its
+  // options, the reader's choice and the explanation are written when it is opened
+  // (dnFill), so a list of hundreds costs little. `#done` opens it (from /progress/).
+  var dnGroup = '', dnMiss = false, dnShow = 40;
+  function dnDay(ts) {
+    var d = new Date(ts * 1000), a = new Date();
+    var diff = Math.round((new Date(a.getFullYear(), a.getMonth(), a.getDate()) - new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 864e5);
+    if (diff <= 0) return t('今天', 'Today');
+    if (diff === 1) return t('昨天', 'Yesterday');
+    if (diff < 7) return t(diff + ' 天前', diff + ' days ago');
+    var y = d.getFullYear() !== a.getFullYear();
+    return EN ? ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getMonth()] + ' ' + d.getDate() + (y ? ', ' + d.getFullYear() : '')
+      : (y ? d.getFullYear() + ' 年 ' : '') + (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日';
+  }
+  function dnMissed(q) { return (S.answers[q.id] || []).some(function (a) { return !a.ok; }); }
+  function doneList(from) {
+    view(false);
+    var every = ALL.filter(function (q) { return seen(q.id); }).sort(function (a, b) { return lastT(b.id) - lastT(a.id); });
+    var groups = Object.keys(D.groups).filter(function (g) { return every.some(function (q) { return grpOf(q) === g; }); });
+    if (groups.indexOf(dnGroup) < 0) dnGroup = '';
+    var inG = dnGroup ? every.filter(function (q) { return grpOf(q) === dnGroup; }) : every, missN = inG.filter(dnMissed).length;
+    if (!missN) dnMiss = false;
+    var list = dnMiss ? inG.filter(dnMissed) : inG;
+    if (from) { dnShow = 40; track('done_list', { level: LEVEL, from: from, n: every.length }); }
+    var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button><span>' + t('做过的题 · ', 'Answered · ') + every.length + t(' 题', '') + '</span><span></span></div><div class="q-card q-summary q-dn">';
+    if (groups.length > 1) h += '<div class="q-filter" role="group" aria-label="' + t('按部分筛选', 'Filter by part') + '">' + [''].concat(groups).map(function (g) {
+      var n = g ? every.filter(function (q) { return grpOf(q) === g; }).length : every.length;
+      return '<button class="q-btn q-filter-btn" data-act="dn-group" data-k="' + g + '" aria-pressed="' + (g === dnGroup) + '">' + (g ? esc(bi(D.groups[g])) : t('全部', 'All')) + ' <span class="q-muted">' + n + '</span></button>';
+    }).join('') + '</div>';
+    if (missN) h += '<div class="q-filter" role="group" aria-label="' + t('按对错筛选', 'Filter by result') + '">' +
+      '<button class="q-btn q-filter-btn" data-act="dn-miss" data-k="" aria-pressed="' + !dnMiss + '">' + t('对的错的都看', 'Right and wrong') + ' <span class="q-muted">' + inG.length + '</span></button>' +
+      '<button class="q-btn q-filter-btn" data-act="dn-miss" data-k="1" aria-pressed="' + dnMiss + '">' + t('只看答错过的', 'Only ones I missed') + ' <span class="q-muted">' + missN + '</span></button></div>';
+    if (!every.length) h += '<p>' + t('还没有做过题。', 'Nothing answered yet.') + '</p><p><button class="q-btn q-btn-primary" data-act="daily">' + t('做今日练习', 'Today’s practice') + '</button></p>';
+    else {
+      var day = '';
+      h += '<p class="q-muted q-small">' + t('按最近一次作答的时间排，新的在前。点「答案和解析」看选项、你的选择和讲解。', 'Latest first, by when you last answered. Open “Answer and explanation” for the options, your choice and the explanation.') + '</p><ul class="q-sumlist">' + list.slice(0, dnShow).map(function (q) {
+        var a = S.answers[q.id], last = a[a.length - 1], dl = dnDay(last.t), head = dl === day ? '' : '<li class="q-dn-day">' + dl + '</li>';
+        day = dl;
+        var mine = last.ok ? (last.g ? t('猜对', 'guessed right') : t('答对', 'right')) : last.c == null ? t('不会', 'didn’t know') : t('你选 ', 'you chose ') + '<span lang="ja">' + q.options[last.c] + '</span>';
+        return head + '<li><div class="q-sumstem q-dn-stem"><span class="q-dn-mark ' + (last.ok ? 'q-v-ok">' + (last.g ? '△' : '✓') : 'q-v-bad">✗') + '</span><span lang="ja">' + sumLabel(q) + '</span></div>' +
+          '<div class="q-muted q-dn-meta">' + esc(bi(D.types[q.type])) + ' · ' + mine + (a.length > 1 ? ' · ' + t('做过 ' + (a.length >= KEEP_ANSWERS ? KEEP_ANSWERS + ' 次以上' : a.length + ' 次'), (a.length >= KEEP_ANSWERS ? KEEP_ANSWERS + '+' : a.length) + ' tries') : '') + (S.review[q.id] ? ' · ' + t('在错题本里', 'on the review list') : '') + '</div>' +
+          '<details class="q-rl-more" data-dn="' + q.id + '"><summary>' + t('答案和解析', 'Answer and explanation') + '</summary></details></li>';
+      }).join('') + '</ul>';
+      if (list.length > dnShow) h += '<p><button class="q-btn" data-act="dn-more">' + t('再显示 40 题', 'Show 40 more') + ' <span class="q-muted">' + t('还有 ' + (list.length - dnShow), (list.length - dnShow) + ' left') + '</span></button></p>';
+    }
+    app.innerHTML = h + '</div>';
+    if (from) toTop();
+  }
+  function dnFill(d) {
+    var q = Q[d.getAttribute('data-dn')];
+    if (!q || d.querySelector('.q-dn-body')) return;
+    var a = S.answers[q.id] || [], last = a[a.length - 1] || {}, h = '<div class="q-dn-body">';
+    if (isCk(q)) h += ckPlayer(q) + ckScript(q);
+    else {
+      if (q.passage) h += '<details class="q-tr" open><summary>' + t('原文', 'The text') + '</summary>' + passageHtml(q) + '</details><div class="q-stem" lang="ja">' + stemHtml(q).replace(/<button[^>]*>(★)?<\/button>/g, function (m, st) { return st ? '★' : '＿'; }) + '</div>';
+      h += '<ol class="q-dn-opts" lang="ja">' + q.options.map(function (o, i) {
+        return '<li class="' + (i === q.answer ? 'q-dn-right' : !last.ok && i === last.c ? 'q-dn-mine' : '') + '">' + o + okjOf(q, i) + (i === q.answer ? ' <span class="q-v-ok">✓</span>' : !last.ok && i === last.c ? ' <span class="q-v-bad">✗ ' + t('你选的', 'your choice') + '</span>' : '') + '</li>';
+      }).join('') + '</ol>';
+    }
+    if (isCk(q)) h += '<p>' + t('答案 ', 'Answer: ') + (q.answer + 1) + ' <span lang="ja">' + q.options[q.answer] + okjOf(q, q.answer) + '</span></p>';
+    h += whyHtml(q.why) + kjHtml(q) + (q.tr ? '<p class="q-muted">' + esc(bi(q.tr)) + '</p>' : '') + wholeHtml(q, D.passages) + pointsHtml(q) + favBtn(q);
+    d.insertAdjacentHTML('beforeend', h + '</div>');
+    track('done_open', { level: LEVEL, type: q.type });
+  }
+  app.addEventListener('toggle', function (e) { var d = e.target; if (d && d.open && d.getAttribute && d.getAttribute('data-dn')) dnFill(d); }, true);
 
   // podcast.jpnotes.dev in the reader's language, with UTM tags so the
   // podcast's GA counts it (see podcastUrl in build.js). Two shows: Japanese
@@ -3073,6 +3142,10 @@
     else if (act === 'weak') startKind('weak');
     else if (act === 'slip') startKind('slip');
     else if (act === 'fav-list') favList();
+    else if (act === 'done-list') doneList('home');
+    else if (act === 'dn-group') { dnGroup = el.getAttribute('data-k') || ''; dnShow = 40; doneList(); }
+    else if (act === 'dn-miss') { dnMiss = !!el.getAttribute('data-k'); dnShow = 40; track('done_filter', { level: LEVEL, miss: dnMiss ? 1 : 0 }); doneList(); }
+    else if (act === 'dn-more') { dnShow += 40; var dy = window.scrollY; doneList(); window.scrollTo(0, dy); }
     else if (act === 'word') wordClick(el);
     else if (act === 'word-add') wordAdd(el);
     else if (act === 'word-close') hideTip();

@@ -29,7 +29,7 @@
     var wl = 0, wm = 0, wd = 0;
     for (k in W) if (W[k] && W[k].t > 0) { if (W[k].ok) wm++; else { wl++; if ((W[k].due || 0) <= now) wd++; } }
     var blocks = LV.map(function (L) {
-      var X = IX[L], lo = L.toLowerCase(), last = 0, rows = '', any = 0;
+      var X = IX[L], lo = L.toLowerCase(), last = 0, rows = '', any = 0, qd = 0;
       if (!X) return null;
       SK.forEach(function (s) {
         var ids = X.q[s[0]] || [], done = 0, xs = [];
@@ -37,7 +37,7 @@
         ids.forEach(function (id) { var a = A[id]; if (a && a.length) { done++; a.forEach(function (x) { xs.push(x); if (x.t > last) last = x.t; }); } });
         xs.sort(function (a, b) { return b.t - a.t; }); xs = xs.slice(0, RECENT);
         var ok = xs.filter(function (x) { return x.ok && !x.g; }).length;
-        any += done;
+        any += done; qd += done;
         rows += row(base + lo + s[3], t(s[1], s[2]), done, ids.length, t(' 题', ''), xs.length ? t('正确率 ', '') + Math.round(ok * 100 / xs.length) + '%' + t('', ' right') : '', s[0]);
       });
       all += any;
@@ -59,7 +59,7 @@
       }
       if (!any) { idle.push(L); return null; }
       started++;
-      return { last: last, i: started, h: '<section class="pg-lv" data-lv="' + L + '"><h2>' + L + (last ? ' <small>' + ago(last) + '</small>' : '') + '</h2><ul>' + rows + '</ul></section>' };
+      return { last: last, i: started, h: '<section class="pg-lv" data-lv="' + L + '"><h2>' + L + (last ? ' <small>' + ago(last) + '</small>' : '') + '</h2><ul>' + rows + '</ul>' + (qd ? '<p class="pg-done"><a href="' + base + lo + '-practice/#done" data-to="done">' + t('看 ' + L + ' 做过的题 ›', 'See the ' + L + ' questions you’ve answered ›') + '</a></p>' : '') + '</section>' };
     }).filter(Boolean).sort(function (a, b) { return b.last - a.last || a.i - b.i; });   // the level studied last comes first
     if (!blocks.length && !wl && !wm) {
       html = '<div class="wb-empty"><p>' + t('还没有学习记录。', 'Nothing here yet.') + '</p><p class="wb-muted">' + t('做过的题、标了「已掌握」的语法点、加进生词本的词，都会记在这一页。', 'Questions you answer, grammar points you mark as known and words you save all show up on this page.') +
