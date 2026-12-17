@@ -54,8 +54,10 @@ const SB_LEARN = [
 ];
 const SB_DRILL = [
   [["{l}-practice/", "综合练习", "Mixed practice"]],
-  [["{l}-vocabulary/", "词汇", "Words"], ["{l}-grammar/", "语法", "Grammar", "{l}-cards"]],
-  [["{l}-listening/", "听力", "Listening"], ["{l}-reading/", "阅读", "Reading"]],
+  [["{l}-vocabulary/", "词汇", "Vocabulary"]],
+  [["{l}-grammar/", "语法", "Grammar", "{l}-cards"]],
+  [["{l}-listening/", "听力", "Listening"]],
+  [["{l}-reading/", "阅读", "Reading"]],
   [["{l}-mock-test/", "模拟题", "Mock tests"]],
 ];
 const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, wrench, settings
