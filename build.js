@@ -3274,7 +3274,7 @@ async function main() {
       const learn = SB_LEARN.map((r) => sbRow("learn", r, L)).filter(Boolean);
       const gAt = learn.findIndex((r) => r.includes(`href="${SITE_PATH}${L}/"`)) + 1;   // the lesson list sits under 语法课程
       sidebarHtml.push(
-        `<div class="sb-panel" data-level="${L}">
+        `<div class="sb-panel${L === "N5" ? " on" : ""}" data-level="${L}">
   ${sbHead("learn", "系统学习", "Learn")}
   ${learn.slice(0, gAt).join("\n  ")}
   <div class="nav-group-wrap" data-level="${L}">
