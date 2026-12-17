@@ -47,10 +47,14 @@ const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1:
 // SB_KINDS stays the list behind the tabs at the top of a skill's pages.
 const SB_LEARN = [
   [["lesson00/", "五十音图", "Kana chart", "", ["N5"]]],
-  [["{L}/", "语法课程", "Grammar lessons", "{l}-grammar-audio"]],
-  [["{L}_grammar_list/", "语法大全", "All grammar points", "jlpt-{l}-past-exam-grammar jlpt-{l}-key-grammar"]],
-  [["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", "", ["N5", "N4"]]],
-  [["{l}-news/", "新闻阅读", "News"], ["{l}-news-audio/", "新闻听力", "News audio"]],
+  // No row for the checklist ({L}_grammar_list, owner 2026-12-18: a thin page, not worth a row): the
+  // level overview lists every point already and links it under its table; it lights this row.
+  [["{L}/", "语法课程", "Grammar lessons", "{l}-grammar-audio {L}_grammar_list jlpt-{l}-past-exam-grammar jlpt-{l}-key-grammar"]],
+  // One row per skill, named skill first (owner, 2026-12-18: 语法 单词 听力 阅读) and by what there is to
+  // study, so they do not repeat 专项练习's 词汇 / 语法 / 听力 / 阅读. The kanji list is a tab of the word list.
+  [["{l}-vocabulary-list/", "单词表", "Word list", "{l}-kanji"]],
+  [["{l}-news-audio/", "听力材料", "Listening: news"]],
+  [["{l}-news/", "阅读材料", "Reading: news"]],
 ];
 const SB_DRILL = [
   [["{l}-practice/", "综合练习", "Mixed practice"]],
@@ -4935,6 +4939,7 @@ ${sidebarMarkupHtml}
   ${topicsHtml}${topicsHtml ? `
   <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ov-topic],[data-ov-jump]');if(!a||!window.gaEvent)return;if(a.hasAttribute('data-ov-jump'))window.gaEvent('ov_topic_jump',{lv:'${level}'});else window.gaEvent('ov_topic',{lv:'${level}',to:(a.getAttribute('href').match(/lesson\\d+/)||[''])[0]});});</script>` : ""}
   ${tableHtml}
+  <p class="ov-list"><a href="${SITE_PATH}${level}_grammar_list/" data-ov-list><span class="lang-zh">${level} 语法清单：按功能分类，学会一个勾一个 →</span><span class="lang-en">${level} grammar checklist: sorted by function, tick off what you know →</span></a></p>
   <p class="overview-intro" style="margin-top:2.5rem"><span class="lang-zh">${LEVEL_INTRO[level]}</span><span class="lang-en">${LEVEL_INTRO_EN[level]}</span></p>
   ${pageTalk(level)}
   ${siteFooterHtml}
