@@ -1,14 +1,14 @@
-# JLPT 考试时间：2027 年 7 月 4 日，各级时间安排、报名时间和备考计划||JLPT July 2027: Test Date, Test Times by Level, Registration and a Study Plan
+# JLPT 考试时间：2027 年 7 月 4 日，各级时间安排、报名时间和备考计划||JLPT July 2027: Registration Dates, Last Date to Apply, Exam Date and Test Times
 
 :::zh
-2027 年第 1 回日本语能力测试（JLPT）预定在 **2027 年 7 月 4 日（星期日）** 举行。这个日期是台湾的主办方预告的，也符合"7 月第一个星期日"的惯例；日本的主办方 JEES 和国际交流基金会还没有公布 2027 年的日程、报名时间和费用（本页内容核对于 2026 年 12 月 11 日，官方公布后更新）。
+**2027 年 7 月 JLPT 的报名时间和截止日还没有公布**（12 月 17 日查过日本主办方 JEES 的网站）。参照去年，大概 **3 月中旬开始，4 月上旬截止**：2026 年 7 月那一场，日本是 3 月 17 日 – 4 月 7 日，海外各城市大致在 3 月到 4 月。考试预定在 **7 月 4 日（星期日）**。
 
-在官方日程出来之前，这一页先把能确定的放在一起：去年同一场考试的报名时间和费用（可以照着估）、在日本报名的条件、各级别的科目和合格线，以及从现在到 7 月的备考计划。
+别等到截止日：考位满了会提前截止，2026 年日本国内和海外都发生过。官方一公布，这里就更新。
 :::
 :::en
-The first JLPT of 2027 is expected on **Sunday, July 4, 2027**. That date was pre-announced by the host institution in Taiwan and matches the usual first Sunday of July; JEES (the organiser in Japan) and the Japan Foundation have not yet published the 2027 schedule, registration period or fee (this page was checked on December 11, 2026 and will be updated when they do).
+**Registration dates for the July 2027 JLPT, including the last date to apply, haven't been announced yet** (checked on the website of JEES, the organiser in Japan, on December 17, 2026). Going by last year, expect registration to open in **mid-March** and close in **early April**: for July 2026 it ran March 17 – April 7 in Japan, and around March to April overseas. The test is expected on **Sunday, July 4, 2027**.
 
-Until the official schedule is out, this page gathers what can be relied on: last year's registration dates and fee for the same test (a good guide), who can register in Japan, sections and pass marks for each level, and a study plan from now to July.
+Don't wait for the last date: registration closes early when seats run out, as it did in Japan and overseas in 2026. This page is updated as soon as the dates are out.
 :::
 
 ## 考试时间速查||Test Times at a Glance
@@ -34,7 +34,7 @@ Until the official schedule is out, this page gathers what can be relied on: las
 - **Next test**: Sunday, July 4, 2027 (expected), then the first Sunday of December 2027. The JLPT is held twice a year, on the first Sunday of July and of December.
 - **N1 and N2 times**: morning. Entry 8:30–9:10, test starts 9:10; N1 ends around 13:00, N2 around 12:50.
 - **N3, N4 and N5 times**: afternoon. Entry 14:30–15:10, test starts 15:10; N3 ends around 19:10, N4 around 18:45, N5 around 18:20.
-- **Registration**: not yet announced for July 2027; for July 2026 it ran March 17 – April 7 in Japan, and roughly March to April overseas.
+- **Registration and last date**: not yet announced for July 2027; for July 2026 it ran March 17 – April 7 in Japan, and roughly March to April overseas.
 - **Results**: for a July test, online in late August and mailed in late September. For the December 2026 test just taken: online in late January 2027, mailed in late February.
 
 | Level | AM / PM | Entry | Language Knowledge (Vocabulary) | Language Knowledge (Grammar) & Reading | Listening |
@@ -66,7 +66,8 @@ These are the times at test sites in Japan for both 2026 tests (July and Decembe
 | Item | July 2027 test | For reference: July 2026 test (in Japan) |
 |------|------|------|
 | Test day | Sunday, July 4 — pre-announced by the Taiwan host; not yet published by the organisers in Japan | Sunday, July 5 |
-| Registration | Not announced | March 17 – April 7, 5:00 p.m., on MyJLPT |
+| Registration opens | Not announced | March 17, on MyJLPT |
+| Last date to register | Not announced | April 7, 5:00 p.m. |
 | Fee | Not announced | 7,500 yen (tax included) |
 | Test voucher | Not announced | Delivered by June 19 |
 | Online results | Not announced | Late August |
