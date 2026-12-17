@@ -3275,7 +3275,7 @@ async function main() {
   const sbChips = (nav, list) => `<div class="sb-chips sb-row">${list.map(([href, zh, en]) => `<a data-nav="${nav}" href="${SITE_PATH}${href}/"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`).join("")}</div>`;
   sidebarHtml.unshift(
     sbSec("我的", "My study"),
-    sbChips("mine", [["progress", "我的进度", "Progress"], ["review", "今日复习", "Review"], ["words", "生词本", "Word list"], ["my-grammar", "语法卡", "Grammar cards"]]),
+    sbChips("mine", [["progress", "我的进度", "Progress"], ["review", "今日复习", "Review"], ["words", "生词本", "Word list"], ["my-grammar", "语法卡", "My cards"]]),
     sbSec("选级别", "Your level"),
     `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`,
     `<a class="sb-today" data-nav="today" href="${SITE_PATH}n5-practice/"><span><b><span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span></b><small><span class="lang-zh">各种题型混着做</span><span class="lang-en">All question types</span></small></span><span class="sb-go">›</span></a>`);
@@ -8303,8 +8303,8 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-chips a { font-size: .72rem; padding: .22rem .55rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: 999px; color: var(--sidebar-text); text-decoration: none; }
 #sidebar .sb-chips a:hover { border-color: var(--ui); color: var(--sidebar-heading); }
 #sidebar .sb-chips a.on { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
-#sidebar .sb-row { padding-bottom: .2rem; }
-#sidebar .sb-row a { font-size: .78rem; padding: .28rem .7rem; }
+#sidebar .sb-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem; padding: .25rem 1rem .2rem 1.2rem; }
+#sidebar .sb-row a { font-size: .78rem; padding: .3rem .2rem; text-align: center; white-space: nowrap; border-radius: 8px; }
 #sidebar .sb-link { display: block; padding: .38rem 1.2rem; font-size: .84rem; line-height: 1.4; font-weight: 600; color: var(--sidebar-heading); text-decoration: none; }
 #sidebar .sb-link:hover, #sidebar .sb-link.active { color: var(--ui); }
 #sidebar .sb-grp { margin: .5rem 1rem .1rem 1.2rem; padding-top: .45rem; border-top: 1px dashed var(--sidebar-border, var(--border)); font-size: .7rem; font-weight: 600; line-height: 1.35; color: var(--sidebar-heading); opacity: .85; }
