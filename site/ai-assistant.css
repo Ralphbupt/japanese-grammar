@@ -156,8 +156,9 @@ body.ai-resizing #ai-panel, body.ai-resizing #content { transition: none !import
 }
 .ai-scope:hover, .ai-scope:focus { border-color: var(--border); outline: none; }
 .ai-scope.ai-scope-narrow { color: var(--ui); font-weight: 600; }
-.ai-clear { flex-shrink: 0; font: inherit; font-size: .72rem; color: var(--text-muted); background: none; border: 1px solid transparent; border-radius: var(--radius-sm); padding: .15rem .4rem; cursor: pointer; white-space: nowrap; }
-.ai-clear:hover { border-color: var(--border); color: var(--ui); }
+/* .ai-input .ai-clear: `.ai-input button` (the send button) is more specific than a bare class and made this one a big blue pill */
+.ai-input .ai-clear { flex-shrink: 0; height: auto; font: inherit; font-size: .72rem; font-weight: 400; color: var(--text-muted); background: none; border: 1px solid transparent; border-radius: var(--radius-sm); padding: .15rem .4rem; cursor: pointer; white-space: nowrap; }
+.ai-input .ai-clear:hover { border-color: var(--border); color: var(--ui); filter: none; }
 .ai-clear[hidden] { display: none; }
 .ai-actions { display: flex; gap: .2rem; margin-top: .4rem; opacity: 0; transition: opacity .15s; }
 .ai-msg:hover .ai-actions, .ai-msg:focus-within .ai-actions, .ai-error .ai-actions { opacity: 1; }

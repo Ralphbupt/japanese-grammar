@@ -63,6 +63,7 @@ const SB_DRILL = [
   [["{l}-grammar/", "语法", "Grammar", "{l}-cards"]],
   [["{l}-listening/", "听力", "Listening"]],
   [["{l}-reading/", "阅读", "Reading"]],
+  [["{l}-writing/", "写作", "Writing"]],
   [["{l}-mock-test/", "模拟题", "Mock tests"]],
 ];
 const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, calendar, wrench
@@ -126,6 +127,8 @@ const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 // vocabulary tabs, but noindex and out of the sitemap: set it once every word has a meaning of our own.
 const { studyTiers } = require("./lib/word-list");
 const WORDS_PUBLIC = false;
+// Writing prompts (/n3-writing/, questions/writing/): false = built and in the sidebar, but noindex and out of the sitemap.
+const WRITING_PUBLIC = false;
 const GUIDE_AT = {};
 for (const g of GUIDE_GROUPS) {
   for (const p of g.pages || GUIDE_LEVELS.flatMap((L) => g.levels.map((x) => [x[0].replace("{l}", L.toLowerCase()), `${L} ${x[1]}`, `${L}: ${x[2].toLowerCase()}`]))) {
@@ -5550,6 +5553,9 @@ ${AI_SCRIPT}
   const WL_JS = fs.readFileSync(path.join(__dirname, "site", "word-list.js"), "utf-8");
   const WL_JS_HASH = require("crypto").createHash("md5").update(WL_JS).digest("hex").slice(0, 8);
   fs.writeFileSync(path.join(__dirname, "dist", "word-list.js"), WL_JS, "utf-8");
+  const WR_JS = fs.readFileSync(path.join(__dirname, "site", "writing.js"), "utf-8");
+  const WR_JS_HASH = require("crypto").createHash("md5").update(WR_JS).digest("hex").slice(0, 8);
+  fs.writeFileSync(path.join(__dirname, "dist", "writing.js"), WR_JS, "utf-8");
   const gaEsc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   // `o` (vocabulary list pages): group(it) → { id, label, sub } instead of lessons,
   // itemHead(it, g) for the item's first line, tocLabel / groupMode / note texts.
@@ -6772,6 +6778,80 @@ ${tiers}
       }
       if (WORDS_PUBLIC) quizPageIds.push(wlId);
       console.log(`  Generated dist/${wlId}/ (${n} words: ${TIERS.map((t) => t.length).join(" / ")}; ${noZh} without a Chinese meaning; ${forced} example readings set from the word's own${WORDS_PUBLIC ? "" : "; not public"})`);
+    }
+    // Writing: fixed prompts of the level (questions/writing/{lv}.json, written by Claude Opus from
+    // docs/writing-brief.md), each with what a good answer does, expressions to use and a model
+    // answer. The list is in the HTML; the rest in dist/quiz/{lv}-writing.{lang}.json (furigana
+    // added here). site/writing.js; correction by the AI panel's writing mode. Not public yet.
+    const wrFile = path.join(__dirname, "questions", "writing", `${lv}.json`);
+    if (fs.existsSync(wrFile)) {
+      const WR = JSON.parse(fs.readFileSync(wrFile, "utf-8")), wrId = `${lv}-writing`;
+      const KINDS = { self: ["自己和身边", "About me"], diary: ["发生的事", "What happened"], describe: ["介绍 · 推荐", "Describe"], message: ["消息 · 邮件", "Message"], opinion: ["观点", "Opinion"], explain: ["说明数据", "Explain figures"], apply: ["申请材料", "Applications"] };
+      // 实用场景 (messages, mails, application papers) / 作文 (the rest): the list page's filter
+      const wrUse = (p) => p.kind === "message" || p.kind === "apply";
+      const wEsc = (x) => String(x == null ? "" : x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      const ruby = async (s) => fixReadings(await furiganaText(kuro, s));
+      const paras = (s) => String(s || "").split(/\n+/).map((p) => p.trim()).filter(Boolean);
+      const rich = [];
+      for (const p of WR) {
+        if (!KINDS[p.kind]) throw new Error(`questions/writing/${lv}.json ${p.id}: kind ${p.kind}`);
+        rich.push({ ja: p.ja ? await ruby(p.ja) : "", hints: await Promise.all(p.hints.map((h) => ruby(h.ja))), model: await Promise.all(paras(p.model.ja).map(ruby)) });
+      }
+      const lens = `${WR[0].len[0]}–${WR[0].len[1]}`;
+      const meta = {
+        en: { title: `JLPT ${level} Writing Practice — ${WR.length} Prompts with Model Answers`,
+          desc: `${WR.length} Japanese writing prompts for ${level}: real-life messages and mails (school, housing, part-time work, applications) and short essays. Write ${lens} characters, then compare with a model answer and its translation, or have the AI correct your text.`,
+          h1: `JLPT ${level} Writing Practice`, crumb: `${level} Writing`,
+          lead: `${WR.length} prompts, ${lens} characters each. Write, then check against a model answer or have the AI correct it.`,
+          nav: navLinks(wrId, true) },
+        zh: { title: `JLPT ${level} 写作练习 - ${WR.length} 道题，有参考范文和 AI 批改`,
+          desc: `${level} 日语写作题 ${WR.length} 道：一半是实用场景（和老师沟通、租房、打工、申请学校的消息和邮件），一半是作文。每篇 ${lens} 字，写完对照参考范文和翻译，或者让 AI 批改。`,
+          h1: `JLPT ${level} 写作练习`, crumb: `${level} 写作`,
+          lead: `${WR.length} 道题，每篇 ${lens} 字。写完对照参考范文，或者让 AI 批改。`,
+          nav: navLinks(wrId, false) },
+      };
+      const wrCss = `<style>#wr-app{margin-top:1rem}.wr-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.7rem}.wr-list li{margin:0}
+.wr-list a{display:block;height:100%;box-sizing:border-box;border:1px solid var(--border,#ccc);border-radius:12px;padding:.8rem .95rem;color:inherit;text-decoration:none}.wr-list a:hover{border-color:var(--ui)}.wr-list b{display:block;font-size:1.02rem;margin:.15rem 0 .3rem}.wr-list small{display:flex;justify-content:space-between;gap:.5rem;font-size:.76rem;color:var(--text-muted)}.wr-list p{margin:0;font-size:.86rem;color:var(--text-muted);line-height:1.6}
+.wr-flt{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 .9rem}.wr-flt button{font:inherit;font-size:.88rem;padding:.35rem .9rem;border-radius:999px;border:1px solid var(--border,#ccc);background:transparent;color:inherit;cursor:pointer}.wr-flt button.on{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wr-list li[hidden]{display:none}#wr-app.wr-one .wr-flt{display:none}
+.wr-st.s1{color:var(--text-strong)}.wr-st.s2{color:var(--ui)}#wr-app.wr-one .wr-list{display:none}
+#wr-one h2{margin:.3rem 0 .5rem;font-size:1.35rem;border:0;padding:0}.wr-back{display:flex;justify-content:space-between;font-size:.85rem;color:var(--text-muted);margin:0 0 .6rem}.wr-back a{color:var(--text-muted);text-decoration:none}
+.wr-task{font-size:1.02rem;line-height:1.8;margin:.3rem 0}.wr-ja{color:var(--text-muted);font-size:.95rem;line-height:2;margin:.2rem 0}.wr-meta{font-size:.8rem;color:var(--text-muted);margin:.3rem 0 .9rem}
+.wr-pts{background:var(--chip-bg);border-radius:10px;padding:.6rem .9rem;font-size:.9rem}.wr-pts ul{margin:.3rem 0 0;padding-left:1.2rem}.wr-pts li{margin:.15rem 0}
+.wr-hints{margin:.7rem 0;font-size:.9rem}.wr-hints summary{cursor:pointer;color:var(--ui)}.wr-hints ul{list-style:none;margin:.5rem 0 0;padding:0}.wr-hints li{display:grid;grid-template-columns:minmax(9rem,auto) 1fr;gap:.2rem 1rem;padding:.35rem 0;border-top:1px solid var(--border,#e5e5e5);margin:0}.wr-hints li span[lang]{font-size:1rem}.wr-hints li span+span{color:var(--text-muted)}
+#wr-text{display:block;width:100%;box-sizing:border-box;margin-top:.9rem;font:inherit;font-size:1.08rem;line-height:1.9;padding:.8rem .9rem;border-radius:12px;border:1px solid var(--border,#ccc);background:var(--surface-2,transparent);color:inherit;resize:vertical}#wr-text:focus{outline:2px solid var(--ui);outline-offset:1px}
+.wr-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;margin:.6rem 0 .2rem}#wr-n{font-size:.85rem;color:var(--text-muted)}#wr-n.ok{color:var(--ui)}#wr-n.over{color:var(--accent)}.wr-acts{display:flex;gap:.5rem}
+.wr-btn{display:inline-block;font:inherit;font-size:.92rem;line-height:1.3;padding:.5rem 1.1rem;border-radius:9px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer;text-decoration:none}.wr-btn.wr-main{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
+.wr-saved,.wr-mut{font-size:.8rem;color:var(--text-muted);margin:.2rem 0}#wr-model{margin-top:1.4rem;border-top:1px solid var(--border,#ddd);padding-top:.4rem}#wr-model h3{margin:.8rem 0 .4rem}
+.wr-mj p{font-size:1.08rem;line-height:2.2;margin:.4rem 0}.wr-mt p{font-size:.9rem;color:var(--text-muted);line-height:1.8;margin:.4rem 0}.wr-note{background:var(--chip-bg);border-radius:10px;padding:.6rem .9rem;font-size:.9rem}.wr-note b{display:block;font-size:.8rem;color:var(--text-muted);font-weight:500}
+@media(max-width:600px){.wr-hints li{grid-template-columns:1fr}.wr-bar{flex-direction:column;align-items:stretch}.wr-acts .wr-btn{flex:1 1 0;text-align:center}}</style>`;
+      for (const lang of PAGE_LANGS) {
+        const en = lang.code !== "zh", m = meta[lang.code], v = langVariant(wrId, lang), t2 = (z, e) => (en ? e : z), bi = (o) => (en ? o.en : o.zh);
+        fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${wrId}.${lang.code}.json`), JSON.stringify(WR.map((p, i) => ({
+          id: p.id, kind: p.kind, title: bi(p.title), task: bi(p.task), ja: rich[i].ja, jaPlain: p.ja || "", len: p.len, points: bi(p.points),
+          hints: p.hints.map((h, k) => ({ ja: rich[i].hints[k], m: bi(h) })),
+          model: { ja: rich[i].model, plain: p.model.ja, tr: paras(bi(p.model)) }, note: p.note ? bi(p.note) : "" }))), "utf-8");
+        const body = wrCss + `<div id="wr-app" data-lv="${lv}" data-en="${en ? 1 : 0}" data-src="${SITE_PATH}quiz/${wrId}.${lang.code}.json">
+<p class="wr-flt"><button type="button" class="on" data-f="all">${t2("全部", "All")} ${WR.length}</button><button type="button" data-f="use">${t2("实用场景", "Real-life")} ${WR.filter(wrUse).length}</button><button type="button" data-f="essay">${t2("作文", "Essays")} ${WR.filter((p) => !wrUse(p)).length}</button></p>
+<ol class="wr-list">
+${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.split("-")[1]}" data-id="${p.id}"><small><span>${i + 1} · ${KINDS[p.kind][en ? 1 : 0]}</span><span class="wr-st"></span></small><b>${wEsc(bi(p.title))}</b><p>${wEsc(bi(p.task))}</p></a></li>`).join("\n")}
+</ol><div id="wr-one"></div></div>
+<script src="${SITE_PATH}writing.js?v=${WR_JS_HASH}" defer></script>
+<section class="quiz-about"><h2>${t2("怎么用", "How to use it")}</h2>
+<p>${t2(`挑一道题，先不看提示写一遍，长度大致在 ${lens} 字。写完有两种对照方式：看参考范文和它的翻译，或者点「AI 批改」，AI 会指出要改的地方并给出改好的版本，保留你自己的内容。题目从容易到难排。`, `Pick a prompt and write it once without the hints, about ${lens} characters. Then check it two ways: read the model answer and its translation, or press “Correct with AI” — the AI shows what to fix and gives your text corrected, keeping your own content. The prompts run from easier to harder.`)}</p>
+<p>${t2("JLPT 不考写作，但能写出来的语法和词才是真的会了。写的内容只存在你这个浏览器里；点「AI 批改」时，题目和你写的内容会发给本站的 AI。", "The JLPT has no writing section, but the grammar and words you can write with are the ones you really know. What you write stays in this browser; when you press “Correct with AI”, the task and your text are sent to the site's AI.")}</p></section>`;
+        const schema = JSON.stringify([
+          { "@context": "https://schema.org", "@type": "LearningResource", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans",
+            educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, learningResourceType: "Writing practice",
+            about: { "@type": "Thing", name: "Japanese writing" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
+          { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+            { "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE },
+            { "@type": "ListItem", position: 2, name: level, item: `${SITE}${level}/` },
+            { "@type": "ListItem", position: 3, name: m.crumb, item: v.url }] },
+        ]).replace(/</g, "\\u003c");
+        writeLangPage(wrId, lang, localizePage(renderQuiz(lang, { ...m, body, schema, noindex: !WRITING_PUBLIC }, v, level, null), lang, localizedPageIds));
+      }
+      if (WRITING_PUBLIC) quizPageIds.push(wrId);
+      console.log(`  Generated dist/${wrId}/ (${WR.length} writing prompts${WRITING_PUBLIC ? "" : ", not public"})`);
     }
     if (ARTICLE_LEVELS[lv] && ARTICLES.length) await writeArticlePages(level, { navLinks, renderQuiz });
     if (!mocks.length) continue;

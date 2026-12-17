@@ -1,0 +1,987 @@
+[
+  {
+    "id": "n5-w01",
+    "kind": "self",
+    "title": {
+      "zh": "自我介绍",
+      "en": "Introduce yourself"
+    },
+    "task": {
+      "zh": "第一天到日语学校上课，请向同学做自我介绍。写出你的名字、从哪里来、年龄、现在做什么和你的爱好。",
+      "en": "It is your first day at a Japanese school. Introduce yourself to the class: your name, where you are from, your age, what you do now and your hobby."
+    },
+    "ja": "はじめて学校へ行きました。クラスの人に自己紹介をしてください。名前は何ですか。どこから来ましたか。何さいですか。今、何をしていますか。しゅみは何ですか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "先打招呼，说名字和从哪里来",
+        "再说年龄、现在做什么、爱好",
+        "最后用固定的结束语收尾"
+      ],
+      "en": [
+        "Greet, then give your name and where you are from",
+        "Then your age, what you do now and your hobby",
+        "End with the set closing phrase"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "はじめまして。",
+        "zh": "初次见面。",
+        "en": "Nice to meet you. (first words)"
+      },
+      {
+        "ja": "私は〜です。",
+        "zh": "我是……",
+        "en": "I am …"
+      },
+      {
+        "ja": "〜から来ました。",
+        "zh": "我来自……",
+        "en": "I come from …"
+      },
+      {
+        "ja": "今、〜を勉強しています。",
+        "zh": "我现在在学习……",
+        "en": "I am now studying …"
+      },
+      {
+        "ja": "しゅみは〜です。",
+        "zh": "我的爱好是……",
+        "en": "My hobby is …"
+      },
+      {
+        "ja": "どうぞよろしくお願いします。",
+        "zh": "请多关照。",
+        "en": "I look forward to getting to know you. (set closing)"
+      }
+    ],
+    "model": {
+      "ja": "はじめまして。私はリンです。中国の上海から来ました。二十歳です。今、東京の日本語学校で日本語を勉強しています。しゅみは料理です。週末はよく友だちと中国の料理を作ります。どうぞよろしくお願いします。",
+      "zh": "初次见面。我叫林。我来自中国上海。今年二十岁。现在在东京的日语学校学习日语。我的爱好是做饭。周末我常和朋友一起做中国菜。请多关照。",
+      "en": "Nice to meet you. I am Lin. I come from Shanghai in China. I am twenty. I am now studying Japanese at a Japanese school in Tokyo. My hobby is cooking. At weekends I often cook Chinese food with my friends. I look forward to getting to know you."
+    },
+    "note": {
+      "zh": "每句只说一件事，按“名字→出身→年龄→现在→爱好”的顺序写；爱好后面加一句具体的事，介绍就不会干巴巴。",
+      "en": "One fact per sentence, in the order name, origin, age, now, hobby; one concrete sentence after the hobby keeps it from sounding like a form."
+    }
+  },
+  {
+    "id": "n5-w02",
+    "kind": "self",
+    "title": {
+      "zh": "我的家人",
+      "en": "My family"
+    },
+    "task": {
+      "zh": "介绍你的家人：家里有几个人，都有谁，每个人做什么或是什么样的人，最后说说你对家人的感情。",
+      "en": "Introduce your family: how many people, who they are, what each one does or is like, and how you feel about them."
+    },
+    "ja": "あなたの家族について書いてください。家族は何人ですか。だれがいますか。家族の人はどんな人ですか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "先说家里有几个人、都有谁",
+        "再一个一个介绍每个人",
+        "最后一句说自己的感情"
+      ],
+      "en": [
+        "First how many and who",
+        "Then each person in turn",
+        "Last, one sentence on how you feel"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "家族は〜人です。",
+        "zh": "我家有……口人。",
+        "en": "There are … people in my family."
+      },
+      {
+        "ja": "〜と〜と私です。",
+        "zh": "有……、……和我。",
+        "en": "…, … and me."
+      },
+      {
+        "ja": "〜は〜で、〜です。",
+        "zh": "……是……，而且……",
+        "en": "… is a …, and …"
+      },
+      {
+        "ja": "〜が上手です。",
+        "zh": "很擅长……",
+        "en": "is good at …"
+      },
+      {
+        "ja": "〜が大好きです。",
+        "zh": "非常喜欢……",
+        "en": "I love …"
+      }
+    ],
+    "model": {
+      "ja": "私の家族は四人です。父と母と姉と私です。父は会社員で、毎日いそがしいです。母は料理がとても上手です。姉は大学生で、英語を勉強しています。私は家族が大好きです。",
+      "zh": "我家有四口人：爸爸、妈妈、姐姐和我。爸爸是公司职员，每天都很忙。妈妈很会做饭。姐姐是大学生，在学英语。我非常喜欢我的家人。",
+      "en": "There are four people in my family: my father, my mother, my older sister and me. My father is an office worker and is busy every day. My mother is very good at cooking. My sister is a university student and studies English. I love my family."
+    },
+    "note": {
+      "zh": "先给总数再逐个介绍，每人一句；用「〜で、〜」把身份和特点连成一句，比两句短句更自然。",
+      "en": "Give the number first, then one sentence per person; joining job and description with 「〜で、〜」 reads more naturally than two short sentences."
+    }
+  },
+  {
+    "id": "n5-w03",
+    "kind": "describe",
+    "title": {
+      "zh": "我的房间",
+      "en": "My room"
+    },
+    "task": {
+      "zh": "介绍你的房间：房间是什么样的，里面有什么、在哪里，最后说说你喜不喜欢这个房间。",
+      "en": "Describe your room: what it is like, what is in it and where, and whether you like it."
+    },
+    "ja": "あなたの部屋について書いてください。どんな部屋ですか。何がどこにありますか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "先说房间整体的样子",
+        "再说什么东西在什么地方",
+        "最后说自己的感受"
+      ],
+      "en": [
+        "First what the room is like overall",
+        "Then what is where",
+        "Last, how you feel about it"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "あまり〜くないです。",
+        "zh": "不太……",
+        "en": "not very …"
+      },
+      {
+        "ja": "〜ですが、〜です。",
+        "zh": "虽然……，但是……",
+        "en": "…, but …"
+      },
+      {
+        "ja": "〜に〜があります。",
+        "zh": "在……有……",
+        "en": "There is … in / on …"
+      },
+      {
+        "ja": "〜の上／下／近く",
+        "zh": "……的上面／下面／附近",
+        "en": "on / under / near …"
+      },
+      {
+        "ja": "この〜が好きです。",
+        "zh": "我喜欢这个……",
+        "en": "I like this …"
+      }
+    ],
+    "model": {
+      "ja": "私の部屋はあまり広くないですが、明るいです。窓の近くに机があります。机の上にパソコンと辞書があります。ベッドの下には箱が二つあります。かべに山の写真があります。私はこの部屋が好きです。",
+      "zh": "我的房间不太大，但是很亮。窗户旁边有一张桌子。桌子上有电脑和词典。床底下有两个箱子。墙上有一张山的照片。我喜欢这个房间。",
+      "en": "My room is not very big, but it is bright. There is a desk near the window. On the desk there is a computer and a dictionary. Under the bed there are two boxes. On the wall there is a photo of mountains. I like this room."
+    },
+    "note": {
+      "zh": "从大到小、从一处到旁边一处地写（窗→桌子→桌上），读的人就能在脑子里看到房间；「〜に〜があります」一句一个东西。",
+      "en": "Move from the whole room to one spot and the next (window, desk, on the desk) so the reader can picture it; one 「〜に〜があります」 sentence per thing."
+    }
+  },
+  {
+    "id": "n5-w04",
+    "kind": "self",
+    "title": {
+      "zh": "我的一天",
+      "en": "My day"
+    },
+    "task": {
+      "zh": "写写你平时的一天：几点起床，早上、白天、晚上各做什么，几点睡觉。",
+      "en": "Write about an ordinary day: when you get up, what you do in the morning, afternoon and evening, and when you go to bed."
+    },
+    "ja": "あなたの一日について書いてください。何時に起きますか。朝、昼、夜に何をしますか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "按时间顺序：早上→白天→晚上",
+        "写出具体的时间",
+        "用连接的说法把动作连起来"
+      ],
+      "en": [
+        "In time order: morning, daytime, evening",
+        "Give real times",
+        "Link actions instead of listing them"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜時に起きます。",
+        "zh": "……点起床。",
+        "en": "I get up at … o'clock."
+      },
+      {
+        "ja": "〜てから、〜",
+        "zh": "……之后，再……",
+        "en": "after …ing, …"
+      },
+      {
+        "ja": "〜から〜までです。",
+        "zh": "从……到……",
+        "en": "from … to …"
+      },
+      {
+        "ja": "〜て、〜ます。",
+        "zh": "……，然后……",
+        "en": "…, and then …"
+      },
+      {
+        "ja": "〜ごろ",
+        "zh": "……左右（时间）",
+        "en": "around (a time)"
+      }
+    ],
+    "model": {
+      "ja": "私は毎朝六時に起きます。朝ご飯を食べてから、電車で学校へ行きます。授業は九時から十二時までです。午後はアルバイトをします。夜は家で宿題をして、十一時ごろ寝ます。",
+      "zh": "我每天早上六点起床。吃完早饭以后，坐电车去学校。课从九点上到十二点。下午打工。晚上在家写作业，十一点左右睡觉。",
+      "en": "I get up at six every morning. After breakfast I go to school by train. Classes are from nine to twelve. In the afternoon I work part-time. In the evening I do my homework at home and go to bed around eleven."
+    },
+    "note": {
+      "zh": "每句开头先放时间（「毎朝」「午後」「夜」），读起来像一条时间线；「〜てから」「〜て」把两个动作连起来，就不是一串「〜ます。〜ます。」。",
+      "en": "Each sentence opens with its time of day, so the text reads as a timeline; 「〜てから」 and 「〜て」 join two actions so it is not a row of separate 「〜ます」 sentences."
+    }
+  },
+  {
+    "id": "n5-w05",
+    "kind": "diary",
+    "title": {
+      "zh": "上个星期天",
+      "en": "Last Sunday"
+    },
+    "task": {
+      "zh": "写写上个星期天：那天天气怎么样，你和谁去了哪里、做了什么，最后说说那一天怎么样。",
+      "en": "Write about last Sunday: the weather, where you went and with whom, what you did, and how the day was."
+    },
+    "ja": "先週の日曜日に何をしましたか。だれとどこへ行きましたか。どうでしたか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "先说时间和天气",
+        "按顺序写去了哪里、做了什么",
+        "最后用一句话说感受"
+      ],
+      "en": [
+        "Start with the day and the weather",
+        "Where you went and what you did, in order",
+        "End with one sentence on how it was"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "天気がよかったです。",
+        "zh": "天气很好。",
+        "en": "The weather was good."
+      },
+      {
+        "ja": "〜と〜へ行きました。",
+        "zh": "和……去了……",
+        "en": "I went to … with …"
+      },
+      {
+        "ja": "それから、〜",
+        "zh": "然后……",
+        "en": "after that, …"
+      },
+      {
+        "ja": "〜かったです。",
+        "zh": "（形容词过去式）很……",
+        "en": "it was … (past of an i-adjective)"
+      },
+      {
+        "ja": "楽しい一日でした。",
+        "zh": "那是快乐的一天。",
+        "en": "It was a fun day."
+      }
+    ],
+    "model": {
+      "ja": "先週の日曜日は天気がよかったです。友だちと公園へ行きました。公園で写真をたくさん撮りました。それから、近くの店でラーメンを食べました。とてもおいしかったです。楽しい一日でした。",
+      "zh": "上个星期天天气很好。我和朋友去了公园。我们在公园拍了很多照片。然后在附近的店里吃了拉面，非常好吃。那是快乐的一天。",
+      "en": "Last Sunday the weather was good. I went to the park with a friend. We took a lot of photos in the park. After that we ate ramen at a shop nearby. It was very good. It was a fun day."
+    },
+    "note": {
+      "zh": "全篇都用过去式（「〜ました」「〜かったです」「〜でした」）；「それから」标出第二件事，结尾一句感受让日记有个收尾。",
+      "en": "Everything is in the past (「〜ました」, 「〜かったです」, 「〜でした」); 「それから」 marks the second event, and a closing sentence on the day rounds the diary off."
+    }
+  },
+  {
+    "id": "n5-w06",
+    "kind": "describe",
+    "title": {
+      "zh": "介绍我住的城市",
+      "en": "My town"
+    },
+    "task": {
+      "zh": "介绍你住的城市或街区：在哪里，是什么样的地方，有什么，最好的季节或地方是什么。",
+      "en": "Introduce the town or area you live in: where it is, what kind of place it is, what there is, and its best season or spot."
+    },
+    "ja": "あなたの町について書いてください。どこにありますか。どんな町ですか。何がありますか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "先说在哪里、是什么样的城市",
+        "再说有什么",
+        "最后推荐一个季节或地方，邀请对方来"
+      ],
+      "en": [
+        "First where it is and what it is like",
+        "Then what there is",
+        "End with a season or spot worth seeing, and an invitation"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜は〜にあります。",
+        "zh": "……位于……",
+        "en": "… is in / to the … of …"
+      },
+      {
+        "ja": "〜で〜な町です。",
+        "zh": "是一个……又……的城市",
+        "en": "it is a … and … town"
+      },
+      {
+        "ja": "〜の前に〜があります。",
+        "zh": "……前面有……",
+        "en": "in front of … there is …"
+      },
+      {
+        "ja": "〜ぐらい",
+        "zh": "大约……",
+        "en": "about …"
+      },
+      {
+        "ja": "ぜひ来てください。",
+        "zh": "一定要来看看。",
+        "en": "Please do come."
+      }
+    ],
+    "model": {
+      "ja": "私の町は東京の西にあります。静かできれいな町です。駅の前に大きいスーパーと本屋があります。駅から五分ぐらいのところに、小さい川があります。春は川のそばの桜がとてもきれいです。ぜひ来てください。",
+      "zh": "我住的城市在东京的西边。这是一个安静又干净的城市。车站前面有大超市和书店。离车站大约五分钟的地方有一条小河。春天河边的樱花非常漂亮。欢迎你一定来看看。",
+      "en": "My town is to the west of Tokyo. It is a quiet, clean town. In front of the station there is a big supermarket and a bookshop. About five minutes from the station there is a small river. In spring the cherry blossoms by the river are very beautiful. Please do come."
+    },
+    "note": {
+      "zh": "从位置→整体印象→具体地点→最美的季节，一步步缩小；结尾一句「ぜひ来てください」让介绍变成推荐。",
+      "en": "It narrows step by step: location, overall impression, places, the best season; the closing 「ぜひ来てください」 turns a description into a recommendation."
+    }
+  },
+  {
+    "id": "n5-w07",
+    "kind": "diary",
+    "title": {
+      "zh": "暑假的旅行",
+      "en": "A summer trip"
+    },
+    "task": {
+      "zh": "写写你以前的一次旅行：什么时候、和谁去了哪里，怎么去的，做了什么，觉得怎么样。",
+      "en": "Write about a trip you took: when, with whom and where, how you got there, what you did, and how it was."
+    },
+    "ja": "旅行について書いてください。いつ、だれと、どこへ行きましたか。何をしましたか。どうでしたか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "先写时间、同行的人和地点",
+        "再写交通和做了什么",
+        "最后写好的一面和不好的一面，加一句愿望"
+      ],
+      "en": [
+        "First when, who with and where",
+        "Then how you travelled and what you did",
+        "End with what was good, what was not, and one wish"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜に、〜と〜へ行きました。",
+        "zh": "……的时候，和……去了……",
+        "en": "In …, I went to … with …"
+      },
+      {
+        "ja": "〜で〜ぐらいかかりました。",
+        "zh": "坐……花了大约……",
+        "en": "it took about … by …"
+      },
+      {
+        "ja": "〜くて、〜",
+        "zh": "因为……，所以……；又……又……",
+        "en": "… and so … (i-adjective joined)"
+      },
+      {
+        "ja": "でも、〜",
+        "zh": "但是……",
+        "en": "but …"
+      },
+      {
+        "ja": "また〜たいです。",
+        "zh": "还想再……",
+        "en": "I want to … again."
+      }
+    ],
+    "model": {
+      "ja": "去年の夏休みに、家族と京都へ行きました。新幹線で二時間ぐらいかかりました。京都では古いお寺をたくさん見ました。料理もとてもおいしかったです。でも、人が多くて、少し疲れました。また行きたいです。",
+      "zh": "去年暑假，我和家人去了京都。坐新干线花了大约两个小时。在京都我们看了很多古老的寺庙，饭菜也非常好吃。但是人很多，有点累。我还想再去。",
+      "en": "Last summer holiday I went to Kyoto with my family. It took about two hours by bullet train. In Kyoto we saw many old temples. The food was also very good. But there were a lot of people, and I got a little tired. I want to go again."
+    },
+    "note": {
+      "zh": "写好的地方之后用「でも」写一件不太好的事，日记就更真实；结尾「また〜たいです」是日语日记很常见的收尾。",
+      "en": "After the good parts, one less good thing introduced with 「でも」 makes it sound real; 「また〜たいです」 is a very common way to end a Japanese diary entry."
+    }
+  },
+  {
+    "id": "n5-w08",
+    "kind": "message",
+    "title": {
+      "zh": "约朋友看电影",
+      "en": "Invite a friend to a film"
+    },
+    "task": {
+      "zh": "给朋友玛丽亚写一条消息，约她这个星期六一起看电影。写出看什么电影、几点在哪里见面，看完之后做什么，并请她回复。",
+      "en": "Write a message to your friend Maria inviting her to a film this Saturday: which film, when and where to meet, what to do afterwards, and ask her to reply."
+    },
+    "ja": "友だちのマリアさんにメッセージを書いてください。土曜日にいっしょに映画を見ませんか。何時にどこで会いますか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "开头称呼对方并打招呼，马上说出邀请",
+        "写清楚电影、时间、地点和之后的安排",
+        "请对方回复，最后署名"
+      ],
+      "en": [
+        "Open with her name and a greeting, then the invitation",
+        "Give the film, time, place and plan for after",
+        "Ask for a reply and sign your name"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "いっしょに〜ませんか。",
+        "zh": "要不要一起……？",
+        "en": "Would you like to … together?"
+      },
+      {
+        "ja": "〜時に〜で会いましょう。",
+        "zh": "……点在……见吧。",
+        "en": "Let's meet at … at … o'clock."
+      },
+      {
+        "ja": "〜のあとで、〜",
+        "zh": "……之后，……",
+        "en": "after …, …"
+      },
+      {
+        "ja": "〜も〜ましょう。",
+        "zh": "也一起……吧。",
+        "en": "Let's … too."
+      },
+      {
+        "ja": "メールをください。",
+        "zh": "请给我回个信。",
+        "en": "Please write back."
+      }
+    ],
+    "model": {
+      "ja": "マリアさん\nこんにちは。今度の土曜日、いっしょに映画を見ませんか。新しいアニメの映画です。午後二時に駅の前で会いましょう。映画のあとで、ご飯も食べましょう。メールをください。\nゆい",
+      "zh": "玛丽亚：\n你好！这个星期六要不要一起去看电影？是一部新的动画片。下午两点在车站前面见吧。看完电影以后，我们也一起吃个饭吧。请给我回个信。\n结衣",
+      "en": "Maria,\nHi! Would you like to see a film together this Saturday? It is a new anime film. Let's meet in front of the station at two in the afternoon. After the film, let's have something to eat too. Please write back.\nYui"
+    },
+    "note": {
+      "zh": "邀请用「〜ませんか」，具体安排用「〜ましょう」——先问对方意愿，再提建议；第一行写对方名字，最后一行写自己名字。",
+      "en": "Invite with 「〜ませんか」, then make the plans with 「〜ましょう」: ask first, suggest after; her name on the first line, yours on the last."
+    }
+  },
+  {
+    "id": "n5-w09",
+    "kind": "message",
+    "title": {
+      "zh": "告诉老师今天请假",
+      "en": "Tell your teacher you will be absent"
+    },
+    "task": {
+      "zh": "你感冒了，今天不能去学校。给山田老师发一封邮件：说明原因，说今天请假，并说作业什么时候交。",
+      "en": "You have a cold and cannot go to school today. Write a mail to your teacher, Mr Yamada: say why, say you will be absent today, and say when you will hand in your homework."
+    },
+    "ja": "かぜで、今日は学校へ行きません。山田先生にメールを書いてください。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "第一行写老师的称呼，先打招呼、说自己是谁",
+        "说明原因并说今天请假，表示歉意",
+        "说作业怎么办，用礼貌的结束语收尾"
+      ],
+      "en": [
+        "Teacher's name on the first line, a greeting and who you are",
+        "The reason, that you will be absent, and an apology",
+        "What you will do about the homework, and a polite closing"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜です。（名前）",
+        "zh": "我是……（报上名字）",
+        "en": "This is … (your name)"
+      },
+      {
+        "ja": "〜から〜があります。",
+        "zh": "从……开始有……（症状）",
+        "en": "I have had … since …"
+      },
+      {
+        "ja": "すみませんが、〜",
+        "zh": "对不起，……",
+        "en": "I'm sorry, but …"
+      },
+      {
+        "ja": "〜を休みます。",
+        "zh": "请假不去……",
+        "en": "I will be absent from …"
+      },
+      {
+        "ja": "よろしくお願いします。",
+        "zh": "拜托您了。（结尾）",
+        "en": "Thank you. (set closing)"
+      }
+    ],
+    "model": {
+      "ja": "山田先生\nおはようございます。リンです。きのうの夜からかぜで、熱があります。すみませんが、今日は学校を休みます。宿題はあした出します。よろしくお願いします。\nリン",
+      "zh": "山田老师：\n早上好。我是林。我从昨天晚上开始感冒，现在在发烧。对不起，今天我想请假，不去学校了。作业明天交。拜托您了。\n林",
+      "en": "Mr Yamada,\nGood morning. This is Lin. I have had a cold since last night, and I have a fever. I'm sorry, but I will be absent from school today. I will hand in my homework tomorrow. Thank you.\nLin"
+    },
+    "note": {
+      "zh": "顺序是“称呼→我是谁→原因→请假→之后怎么办→结束语”；给老师写信，「すみませんが」和「よろしくお願いします」不能省。",
+      "en": "The order is name, who you are, reason, absence, what happens next, closing; to a teacher, 「すみませんが」 and 「よろしくお願いします」 should not be left out."
+    }
+  },
+  {
+    "id": "n5-w10",
+    "kind": "opinion",
+    "title": {
+      "zh": "夏天和冬天，喜欢哪个？",
+      "en": "Summer or winter: which do you like better?"
+    },
+    "task": {
+      "zh": "夏天和冬天，你更喜欢哪一个？写出你的选择和两个理由，也说一说另一个季节为什么不那么喜欢。",
+      "en": "Which do you like better, summer or winter? Give your choice and two reasons, and say why you like the other season less."
+    },
+    "ja": "夏と冬と、どちらが好きですか。どうしてですか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "第一句就说出更喜欢哪个",
+        "接着写两个理由",
+        "最后说另一个季节不太喜欢的地方"
+      ],
+      "en": [
+        "Say which you prefer in the first sentence",
+        "Then two reasons",
+        "Last, what you like less about the other season"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜より〜のほうが好きです。",
+        "zh": "比起……，更喜欢……",
+        "en": "I like … better than …"
+      },
+      {
+        "ja": "〜ですが、〜です。",
+        "zh": "虽然……，但是……",
+        "en": "…, but …"
+      },
+      {
+        "ja": "そして、〜",
+        "zh": "而且……",
+        "en": "and also …"
+      },
+      {
+        "ja": "〜くて、〜",
+        "zh": "因为……，所以……",
+        "en": "it is … and so …"
+      },
+      {
+        "ja": "あまり好きではありません。",
+        "zh": "不太喜欢。",
+        "en": "I don't like it much."
+      }
+    ],
+    "model": {
+      "ja": "私は夏より冬のほうが好きです。冬は寒いですが、空がきれいです。そして、冬は家族と温かいなべ料理を食べます。それがいちばん楽しいです。夏は暑くて、毎日とても疲れます。だから、あまり好きではありません。",
+      "zh": "比起夏天，我更喜欢冬天。冬天虽然冷，但是天空很美。而且冬天我会和家人一起吃热乎乎的火锅，那是最开心的事。夏天太热，每天都很累，所以我不太喜欢。",
+      "en": "I like winter better than summer. Winter is cold, but the sky is beautiful. And in winter I eat hot pot with my family. That is what I enjoy most. Summer is so hot that I feel very tired every day. So I don't like it much."
+    },
+    "note": {
+      "zh": "第一句就给出答案，后面每个理由一句；最后用「だから」说回另一个季节，前后对得上，就是一段完整的小意见文。",
+      "en": "The answer comes in the first sentence and each reason gets its own; ending with 「だから」 about the other season closes the loop, which makes a complete short opinion."
+    }
+  },
+  {
+    "id": "n5-w11",
+    "kind": "message",
+    "title": {
+      "zh": "给室友留的字条",
+      "en": "A note for your roommate"
+    },
+    "task": {
+      "zh": "你要出门，室友不在家。给室友留一张字条：说你去哪里、几点左右回来，告诉对方晚饭在冰箱里，怎么吃。",
+      "en": "You are going out and your roommate is not home. Leave a note: where you are going, about when you will be back, and that dinner is in the fridge and how to eat it."
+    },
+    "ja": "ルームメイトに手紙を書いてください。どこへ行きますか。何時ごろ帰りますか。晩ご飯はどこにありますか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "先说去哪里、几点左右回来",
+        "再说晚饭在哪里、是什么",
+        "最后说怎么吃，并写上自己的名字"
+      ],
+      "en": [
+        "First where you are going and when you will be back",
+        "Then where dinner is and what it is",
+        "Last, how to eat it, and sign your name"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "今から〜へ行きます。",
+        "zh": "我现在去……",
+        "en": "I am going to … now."
+      },
+      {
+        "ja": "〜ごろ帰ります。",
+        "zh": "……左右回来。",
+        "en": "I will be back around …"
+      },
+      {
+        "ja": "〜の中にあります。",
+        "zh": "在……里面。",
+        "en": "It is in …"
+      },
+      {
+        "ja": "〜て、〜てください。",
+        "zh": "请……，然后……",
+        "en": "Please … and then …"
+      },
+      {
+        "ja": "〜で（道具）",
+        "zh": "用……（工具）",
+        "en": "with / in … (a tool)"
+      }
+    ],
+    "model": {
+      "ja": "サラさん\n私は今から図書館へ行きます。夜七時ごろ帰ります。晩ご飯はれいぞうこの中にあります。カレーです。電子レンジであたためて、食べてください。\nゆき",
+      "zh": "莎拉：\n我现在去图书馆，晚上七点左右回来。晚饭在冰箱里，是咖喱。请用微波炉热一下再吃。\n雪",
+      "en": "Sara,\nI am going to the library now. I will be back around seven tonight. Dinner is in the fridge. It is curry. Please heat it in the microwave and eat it.\nYuki"
+    },
+    "note": {
+      "zh": "字条只写对方需要知道的事：去哪、几点回、饭在哪、怎么吃；一句一件事，最后的「〜てください」告诉对方要做什么。",
+      "en": "A note says only what the reader needs: where, when back, where the food is, what to do; one thing per sentence, and the closing 「〜てください」 says what to do."
+    }
+  },
+  {
+    "id": "n5-w12",
+    "kind": "message",
+    "title": {
+      "zh": "问老师作业和考试的事",
+      "en": "Ask your teacher about the test and homework"
+    },
+    "task": {
+      "zh": "下周一有考试。给田中老师发消息，问考试考课本的哪几页，作业星期几交。",
+      "en": "There is a test next Monday. Write a message to your teacher, Ms Tanaka, asking which pages of the textbook the test covers and on which day the homework is due."
+    },
+    "ja": "田中先生にメッセージを書いてください。テストは何ページから何ページまでですか。宿題は何曜日に出しますか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "称呼老师，打招呼并说自己是谁",
+        "先问考试范围，再问作业哪天交",
+        "请老师告诉你，用礼貌的结束语收尾"
+      ],
+      "en": [
+        "Address the teacher, greet her and say who you are",
+        "Ask about the test pages first, then the homework day",
+        "Ask her to tell you, and close politely"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜がありますね。",
+        "zh": "……有……吧。（确认双方都知道的事）",
+        "en": "There is … , isn't there. (a shared fact)"
+      },
+      {
+        "ja": "何ページから何ページまでですか。",
+        "zh": "从第几页到第几页？",
+        "en": "From which page to which page?"
+      },
+      {
+        "ja": "何曜日に〜ますか。",
+        "zh": "星期几……？",
+        "en": "On which day …?"
+      },
+      {
+        "ja": "それから、〜",
+        "zh": "还有，……",
+        "en": "Also, …"
+      },
+      {
+        "ja": "教えてください。",
+        "zh": "请告诉我。",
+        "en": "Please tell me."
+      },
+      {
+        "ja": "よろしくお願いします。",
+        "zh": "拜托您了。（结尾）",
+        "en": "Thank you. (set closing)"
+      }
+    ],
+    "model": {
+      "ja": "田中先生\nこんにちは。リンです。来週の月曜日にテストがありますね。テストは教科書の何ページから何ページまでですか。それから、宿題は何曜日に出しますか。教えてください。よろしくお願いします。\nリン",
+      "zh": "田中老师：\n您好，我是林。下周一有考试吧。考试考课本的第几页到第几页呢？还有，作业星期几交？请告诉我。拜托您了。\n林",
+      "en": "Ms Tanaka,\nHello. This is Lin. There is a test next Monday, isn't there. Which pages of the textbook does the test cover? Also, on which day do we hand in the homework? Please tell me. Thank you.\nLin"
+    },
+    "note": {
+      "zh": "先用「〜がありますね」说明是哪件事，再一句问一个问题，用「それから」接第二个问题；老师一看就知道要回答什么。",
+      "en": "「〜がありますね」 first says what it is about, then one question per sentence, the second introduced with 「それから」, so the teacher sees at once what to answer."
+    }
+  },
+  {
+    "id": "n5-w13",
+    "kind": "message",
+    "title": {
+      "zh": "跟打工的店长请假",
+      "en": "Ask your part-time job manager for a day off"
+    },
+    "task": {
+      "zh": "下周六你有事，不能去打工。给店长发消息：说下周六想休息和原因，并说星期天可以来上班。",
+      "en": "You cannot work next Saturday. Write a message to the manager of your part-time job: say you would like Saturday off and why, and that you can work on Sunday."
+    },
+    "ja": "アルバイトの店長にメッセージを書いてください。来週の土曜日は休みたいです。どうしてですか。日曜日はどうですか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "用打工时常用的招呼开头，说自己是谁",
+        "道歉，说下周六想休息和原因",
+        "说星期天可以上班，用结束语收尾"
+      ],
+      "en": [
+        "Open with the usual workplace greeting and who you are",
+        "Apologise, say you want next Saturday off and why",
+        "Offer Sunday, and close with the set phrase"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "おつかれさまです。",
+        "zh": "辛苦了。（职场上的招呼）",
+        "en": "Hello. (workplace greeting)"
+      },
+      {
+        "ja": "すみませんが、〜",
+        "zh": "对不起，……",
+        "en": "I'm sorry, but …"
+      },
+      {
+        "ja": "〜から、〜たいです。",
+        "zh": "因为……，想……",
+        "en": "because …, I would like to …"
+      },
+      {
+        "ja": "〜から〜まで",
+        "zh": "从……到……",
+        "en": "from … to …"
+      },
+      {
+        "ja": "よろしくお願いします。",
+        "zh": "拜托您了。（结尾）",
+        "en": "Thank you. (set closing)"
+      }
+    ],
+    "model": {
+      "ja": "店長\nおつかれさまです。リンです。すみませんが、来週の土曜日は大学のテストがありますから、休みたいです。日曜日は朝から夜まで大丈夫です。よろしくお願いします。\nリン",
+      "zh": "店长：\n辛苦了，我是林。对不起，下周六大学有考试，我想请一天假。星期天从早到晚都可以。拜托您了。\n林",
+      "en": "Manager,\nHello, this is Lin. I'm sorry, but I have a university test next Saturday, so I would like to take the day off. On Sunday I can work from morning to night. Thank you.\nLin"
+    },
+    "note": {
+      "zh": "请假时先道歉、说原因，再马上给出替代方案（星期天可以），对方就容易答应；打工的消息用「おつかれさまです」开头很自然。",
+      "en": "Apologise and give the reason, then offer something at once (Sunday is fine), which makes it easy to say yes; 「おつかれさまです」 is the natural way to open a message at work."
+    }
+  },
+  {
+    "id": "n5-w14",
+    "kind": "message",
+    "title": {
+      "zh": "写一张失物启事",
+      "en": "A note about something you lost"
+    },
+    "task": {
+      "zh": "你在学校丢了伞。给学校办公室写一张便条：什么时候、在哪里丢的，伞是什么样子，以及怎么联系你。",
+      "en": "You lost your umbrella at school. Write a note for the school office: when and where you lost it, what it looks like, and how to reach you."
+    },
+    "ja": "学校でかさをなくしました。事務室に手紙を書いてください。いつ、どこでなくしましたか。どんなかさですか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "先说什么时候、在哪里丢了什么",
+        "再说东西的样子（颜色、形状、记号）",
+        "最后留下联系方式和自己的名字"
+      ],
+      "en": [
+        "First what you lost, when and where",
+        "Then what it looks like (colour, shape, a mark)",
+        "Last, how to reach you and your name"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜をなくしました。",
+        "zh": "把……弄丢了。",
+        "en": "I lost …"
+      },
+      {
+        "ja": "〜ごろ、〜で",
+        "zh": "……左右，在……",
+        "en": "around … , at / in …"
+      },
+      {
+        "ja": "〜くて〜です。",
+        "zh": "又……又……",
+        "en": "it is … and … (i-adjectives joined)"
+      },
+      {
+        "ja": "〜に〜があります。",
+        "zh": "在……有……",
+        "en": "There is … on …"
+      },
+      {
+        "ja": "電話をください。",
+        "zh": "请给我打电话。",
+        "en": "Please call me."
+      }
+    ],
+    "model": {
+      "ja": "すみません。きのうの午後三時ごろ、二階の教室でかさをなくしました。青くて長いかさです。持つところに白いテープがあります。電話をください。080-1234-5678\nリン（二年B組）",
+      "zh": "打扰一下。昨天下午三点左右，我在二楼的教室丢了一把伞。是一把又蓝又长的伞，手柄上贴着白色胶带。请给我打电话：080-1234-5678\n林（二年级B班）",
+      "en": "Excuse me. Yesterday at around three in the afternoon I lost my umbrella in a classroom on the second floor. It is a long blue umbrella. There is white tape on the handle. Please call me: 080-1234-5678\nLin (Year 2, Class B)"
+    },
+    "note": {
+      "zh": "失物启事要让别人一眼认出东西：时间和地点一句，样子两句（颜色、长短，再加一个记号），最后是电话和名字。",
+      "en": "A lost-property note must let a stranger recognise the thing: one sentence for time and place, two for its look (colour, length, one mark), then a number and your name."
+    }
+  },
+  {
+    "id": "n5-w15",
+    "kind": "message",
+    "title": {
+      "zh": "邀请朋友来家里过生日",
+      "en": "Invite friends to your birthday party"
+    },
+    "task": {
+      "zh": "给班上的朋友们写一条邀请：下周六在你家开生日派对。写出时间、你家在哪里，请大家带什么来。",
+      "en": "Write an invitation to your classmates: a birthday party at your home next Saturday. Give the time, where your home is, and what to bring."
+    },
+    "ja": "友だちに、誕生日パーティーのメッセージを書いてください。いつですか。どこですか。何を持ってきますか。",
+    "len": [
+      60,
+      100
+    ],
+    "points": {
+      "zh": [
+        "先说是谁的生日、在哪里开派对",
+        "再写时间和家的位置",
+        "说请大家带什么，最后热情地邀请"
+      ],
+      "en": [
+        "First whose birthday it is and that there is a party at your place",
+        "Then the time and where your home is",
+        "Say what to bring, and end with a warm invitation"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜は私の誕生日です。",
+        "zh": "……是我的生日。",
+        "en": "… is my birthday."
+      },
+      {
+        "ja": "〜でパーティーをします。",
+        "zh": "在……开派对。",
+        "en": "I am having a party at …"
+      },
+      {
+        "ja": "〜からです。",
+        "zh": "从……开始。",
+        "en": "It starts at …"
+      },
+      {
+        "ja": "〜を持ってきてください。",
+        "zh": "请带……来。",
+        "en": "Please bring …"
+      },
+      {
+        "ja": "みんなで〜ましょう。",
+        "zh": "大家一起……吧。",
+        "en": "Let's all … together."
+      }
+    ],
+    "model": {
+      "ja": "みなさん\n来週の土曜日は私の誕生日です。私の家でパーティーをします。夕方六時からです。家は駅の近くの白いアパートの三階です。飲み物を持ってきてください。みんなで食べましょう。\nマリア",
+      "zh": "大家好：\n下周六是我的生日，我要在家里开派对，傍晚六点开始。我家在车站附近一栋白色公寓的三楼。请带点饮料来。我们大家一起吃吧！\n玛丽亚",
+      "en": "Everyone,\nNext Saturday is my birthday. I am having a party at my place. It starts at six in the evening. My home is on the third floor of the white apartment building near the station. Please bring something to drink. Let's all eat together.\nMaria"
+    },
+    "note": {
+      "zh": "邀请要回答“什么事、几点、在哪、带什么”四个问题，一句一个；结尾「みんなで〜ましょう」让邀请听起来热情。",
+      "en": "An invitation answers four questions (what, when, where, what to bring), one sentence each; the closing 「みんなで〜ましょう」 makes it sound warm."
+    }
+  }
+]
