@@ -1,81 +1,24 @@
 /* /review/ — 今日复习: everything due today in one run, then the review lists by level.
  * One button: saved words due (生词本), grammar cards due (语法卡), both studied here, then the
  * missed questions due, on each level's practice page (#today, quiz.js), level after level.
- * The day's share is fixed when it starts (localStorage jp_today, this browser only: { d: date,
- * at: ms, w: [word], g: [[card id, level]], q: { N5: [question id] }, fin }), at most CAP of each,
- * the longest overdue first; what is left of it is read from the progress itself (graded / answered
- * since `at`), so it can be left and picked up again, and work done elsewhere counts.
- * A grammar point that was only missed in practice has no card yet: its question is on the review
- * list already, so it isn't asked twice. Schedules: the same as words.js and my-grammar.js (keep in step).
+ * What is due and the day's share: site/today.js (T below). Schedules: the same as words.js and my-grammar.js (keep in step).
  * Below: jp_quiz_v1 review[question id] = { lv, due (seconds), src }; the id's prefix (n3-…) is its
  * level; #review starts a set of the due ones on the practice page, #reviewlist opens the list. */
 (function () {
   var app = document.getElementById('rv-app');
   if (!app) return;
   var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, LV = ['N5', 'N4', 'N3', 'N2', 'N1'];
-  var K = 'jp_quiz_v1', PK = 'jp_today', DAY = 864e5, CAP = { w: 30, g: 15, q: 20 };
-  var base = EN ? '/' : '/zh/', IX = null, CARDS = null, FULL = {}, RUN = null, seen = false;
+  var T = window.jpToday, K = 'jp_quiz_v1', PK = 'jp_today', DAY = 864e5, CAP = T.CAP;
+  var state = T.state, put = T.put, today = T.day, dueAll = T.due, plan = T.plan, savePlan = T.savePlan, newPlan = T.newPlan, left = T.left, size = T.size, qCount = T.qCount, mins = T.mins, firstLv = T.firstLv;
+  var base = EN ? '/' : '/zh/', FULL = {}, RUN = null, seen = false;
   function t(z, e) { return EN ? e : z; }
   function bi(o) { return o && typeof o === 'object' ? (EN ? o.en : o.zh) || o.zh || o.en || '' : o || ''; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ruby(k, r) { return r && r !== k ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(r) + '</rt><rp>)</rp></ruby>' : esc(k); }
   function ev(n, p) { if (window.gaEvent) window.gaEvent(n, p || {}); }
-  function lsJ(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }
-  function state() {
-    var s = lsJ(K); if (s.v !== 1) s = { v: 1, reported: [], session: null, prefs: {}, mock: {}, fav: {} };
-    ['answers', 'review', 'days', 'cards', 'cardDays', 'words'].forEach(function (k) { s[k] = s[k] || {}; });
-    return s;
-  }
-  function put(s) { try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} }
   function sv(s) { s.at = Date.now(); put(s); if (window.jpSync) window.jpSync.changed(); }
   // Lets sync.js bring the account's latest copy here on load and on return, as on a practice page.
   window.jpQuizState = { get: state, set: function (s) { put(s); if (!RUN) render(); } };
-  function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
-
-  // ─── What is due ───
-  function wordDue(x, now) { return !!x && x.t > 0 && !x.ok && (x.due || 0) <= now; }
-  function dueAll() {
-    var S = state(), C = lsJ('jp_grammar_checks'), now = Date.now(), out = { w: [], g: [], q: [] }, gone = {};
-    Object.keys(S.words).forEach(function (k) { if (wordDue(S.words[k], now)) out.w.push([k, S.words[k].due || 0]); });
-    if (CARDS) LV.forEach(function (l) {
-      var mine = (((S.prefs || {}).mgLv) || []).indexOf(l) >= 0;
-      (CARDS[l] || []).forEach(function (a) {          // [card id, point, lesson, …] (quiz/grammar-index.json)
-        var x = S.cards[a[0]], r = a[1];
-        if ((C['g:' + r] || 0) > 0 && !mine) return;   // 已掌握
-        if ((C['gs:' + r] || 0) < 0 && !mine) return;  // taken off the cards page
-        if (x ? (x.due || 0) <= now : (C['gs:' + r] || 0) > 0) out.g.push([[a[0], l], x ? x.due || 0 : 0]);
-      });
-    });
-    (S.reported || []).forEach(function (id) { gone[id] = 1; });
-    Object.keys(S.review).forEach(function (id) {
-      var r = S.review[id]; if (!/^n[1-5]-/.test(id) || !r || gone[id] || (IX && !IX[id])) return;
-      if ((r.due || 0) * 1000 <= now) out.q.push([id, r.due || 0]);
-    });
-    ['w', 'g', 'q'].forEach(function (k) { out[k].sort(function (a, b) { return a[1] - b[1]; }); out[k] = out[k].map(function (x) { return x[0]; }); });
-    return out;
-  }
-  function lvOf(id) { return 'N' + id.charAt(1); }
-  function newPlan(D) {
-    var P = { d: today(), at: Date.now(), w: D.w.slice(0, CAP.w), g: D.g.slice(0, CAP.g), q: {} };
-    D.q.slice(0, CAP.q).forEach(function (id) { var l = lvOf(id); (P.q[l] = P.q[l] || []).push(id); });
-    savePlan(P); return P;
-  }
-  function savePlan(P) { try { localStorage.setItem(PK, JSON.stringify(P)); } catch (e) {} }
-  function plan() { var P = lsJ(PK); return P.d === today() && P.w && P.g && P.q ? P : null; }
-  function qCount(q) { var n = 0; for (var l in q) n += q[l].length; return n; }
-  // The part of the day's share not done yet.
-  function left(P) {
-    var S = state(), now = Date.now(), q = {};
-    for (var l in P.q) {
-      var xs = P.q[l].filter(function (id) { var a = S.answers[id] || [], x = a[a.length - 1]; return S.review[id] && !(x && x.t * 1000 >= P.at - 1000); });
-      if (xs.length) q[l] = xs;
-    }
-    return { w: P.w.filter(function (k) { return wordDue(S.words[k], now); }),
-      g: P.g.filter(function (c) { var x = S.cards[c[0]]; return !(x && x.t >= P.at); }), q: q };
-  }
-  function size(R) { return R.w.length + R.g.length + qCount(R.q); }
-  function mins(w, g, q) { return Math.max(1, Math.round((w * 8 + g * 20 + q * 40) / 60)); }
-  function firstLv(q) { return LV.filter(function (l) { return q[l] && q[l].length; })[0]; }
 
   // ─── The page ───
   function parts(w, g, q) {
@@ -120,14 +63,14 @@
   function render() {
     RUN = null;
     app.innerHTML = todayHtml() + listHtml();
-    if (!seen && IX && CARDS) { seen = true; var D = dueAll(); ev('today_view', { w: D.w.length, g: D.g.length, q: D.q.length, st: plan() ? (size(left(plan())) ? 'open' : 'done') : 'new' }); }
+    if (!seen && T.ready()) { seen = true; var D = dueAll(); ev('today_view', { w: D.w.length, g: D.g.length, q: D.q.length, st: plan() ? (size(left(plan())) ? 'open' : 'done') : 'new' }); }
   }
   function listHtml() {
     // review[id].due is in SECONDS (quiz.js now())
     var R = state().review, now = Date.now() / 1000, by = {}, all = 0, next = {};
     LV.forEach(function (l) { by[l] = { n: 0, due: 0 }; });
     Object.keys(R).forEach(function (id) {
-      var m = /^n([1-5])-/.exec(id), r = R[id]; if (!m || !r || (IX && !IX[id])) return;
+      var m = /^n([1-5])-/.exec(id), r = R[id]; if (!m || !r || !T.known(id)) return;
       var l = 'N' + m[1], b = by[l]; b.n++; all++;
       if ((r.due || 0) <= now) { b.due++; } else if (!next[l] || r.due < next[l]) next[l] = r.due;
     });
@@ -255,15 +198,10 @@
     if (!RUN.flip && (e.code === 'Space' || e.key === 'Enter')) { e.preventDefault(); RUN.flip = true; card(); }
     else if (RUN.flip && /^[1-4]$/.test(e.key) && +e.key <= (RUN.list[RUN.i].w ? 3 : 4)) { e.preventDefault(); grade(+e.key - 1); }
   });
-  function redraw() { if (!RUN && CARDS) render(); }
+  function redraw() { if (!RUN && T.ready()) render(); }
   addEventListener('storage', function (e) { if (e.key === K || e.key === PK || e.key === 'jp_grammar_checks') redraw(); });
   addEventListener('pageshow', function (e) { if (e.persisted) { RUN = null; redraw(); } });   // back from a practice page
   document.addEventListener('jp-checks', redraw);
-  var get = function (u) { return fetch(u).then(function (r) { return r.json(); }); };
-  // Question ids that exist (others can't be asked) and the grammar cards' index.
-  Promise.all([get(app.getAttribute('data-ids')).catch(function () { return null; }), get(app.getAttribute('data-index')).catch(function () { return {}; })]).then(function (d) {
-    if (d[0]) { IX = {}; LV.forEach(function (l) { var q = (d[0][l] || {}).q || {}; for (var g in q) q[g].forEach(function (id) { IX[id] = 1; }); }); }
-    CARDS = d[1]; render();
-  });
+  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render);
   ev('review_hub_view', {});
 })();

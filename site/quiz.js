@@ -210,7 +210,11 @@
     var m = location.hash.match(/^#(type|lesson|ref|start)=([\w.]+)$/);
     if (m) {
       history.replaceState(null, '', location.pathname);
-      if (m[1] === 'start') { if (m[2] === 'daily' && !S.session) startKind('daily'); }
+      if (m[1] === 'start') {
+        // #start=resume (the home page's 继续学习): back into the unfinished set.
+        if (m[2] === 'resume' && S.session && (S.session.level || LEVEL) === LEVEL && S.session.ids.every(function (id) { return Q[id]; }) && S.session.i < S.session.ids.length) { resumed(); if (S.session) ask(); else home(); }
+        else if (m[2] === 'daily' && !S.session) startKind('daily');
+      }
       else startKind(m[1], m[1] === 'ref' ? m[2].replace('.', '#') : m[2]);
     }
   }).catch(loadFail);

@@ -416,6 +416,28 @@ const PROGRESS_JS = `(function(){
 // as progress. A reader with history keeps the example sentence, and
 // 开始做题 takes them straight to their last level.
 const HOME_TRY_SLOT = "<!--home-try-->";
+// The returning reader's home (site/home-dash.js) with what is due (site/today.js), inline before
+// the hero; progress-index.json's address is known only after the question banks are built.
+const HOME_DASH_SLOT = "<!--home-dash-->";
+const TODAY_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "today.js"), "utf-8");
+const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json"></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
+// Lesson pages: which lesson, and how far, for 继续学习 on the home page (jp_last_lesson, this
+// browser only). Written when the page is left, after ten seconds on it.
+const lessonSeenHtml = (l, next) => {
+  const one = (x) => ({ id: x.id, ti: { zh: x.jaTitle, en: EN_TITLES[x.id] || x.jaTitle } });
+  return `<script>(function(L){
+  var t0 = Date.now();
+  function rec() {
+    if (Date.now() - t0 < 1e4) return;
+    var art = document.querySelector('article.lesson'), hs = art ? [].slice.call(art.querySelectorAll('h2.gp-head')) : [], k = 0;
+    hs.forEach(function (h, i) { if (h.getBoundingClientRect().top < innerHeight * .6) k = i + 1; });
+    L.t = Date.now(); L.k = k; L.n = hs.length; L.h = k ? hs[k - 1].id : ''; L.done = art && art.getBoundingClientRect().bottom < innerHeight * 1.5 ? 1 : 0;
+    try { localStorage.setItem('jp_last_lesson', JSON.stringify(L)); } catch (e) {}
+  }
+  document.addEventListener('visibilitychange', function () { if (document.hidden) rec(); });
+  addEventListener('pagehide', rec);
+})(${JSON.stringify({ ...one(l), lv: l.level, nx: next ? one(next) : null }).replace(/</g, "\\u003c")});</script>`;
+};
 const HOME_TRY_IDS = { N5: "n5-l08-007", N4: "n4-l31-016", N3: "n3-l58-023", N2: "n2-l59-001", N1: "n1-l83-011" };
 // Home page, first screen: "Which level?" with a button per level straight
 // into that level's daily set (A/B `pick`, launched 2026-11-25; was drawn by
@@ -3913,7 +3935,7 @@ ${SETTINGS_SCRIPT}`;
   const homeQuestionCount = (Math.floor(QUIZ_LEVELS.reduce((n, lv) => n + loadQuizLevel(lv).qs.length, 0) / 100) * 100).toLocaleString("en-US") + "+";
   // The hero shows what the site is by being it: one sentence, marked the way
   // a teacher marks a notebook (the grammar point in red, a note beside it).
-  const homeMainHtml = `<header class="home-hero${quizPages("N5").length ? " has-pick" : ""}">
+  const homeMainHtml = `${quizPages("N5").length ? HOME_DASH_SLOT : ""}<header class="home-hero${quizPages("N5").length ? " has-pick" : ""}">
     <div class="hero-copy">
       <h1><span class="lang-zh">jpnotes — JLPT N5 到 N1 语法讲解与题库</span><span class="lang-en">jpnotes — JLPT N5 to N1 grammar and practice</span></h1>
       <p class="home-intro">
@@ -3933,7 +3955,7 @@ ${SETTINGS_SCRIPT}`;
       <p class="hero-tr"><span class="lang-zh">明明吃了药，还是疼。</span><span class="lang-en">I took the medicine, and it still hurts.</span></p>
       <figcaption><b lang="ja">〜のに</b><span class="lang-zh">明明……却……：结果和预想的相反，带着意外或不满。</span><span class="lang-en">even though …: the result goes against what you expected, with surprise or complaint.</span> <a href="lesson15/"><span class="lang-zh">第 15 课</span><span class="lang-en">Lesson 15</span></a></figcaption>
     </figure>${HOME_TRY_SLOT}
-  </header>${quizPages("N5").length ? progressCardHtml("", QUIZ_LEVELS.flatMap((lv) => quizPages(lv).map((q) => q.href.replace(SITE_PATH, "").replace(/\/$/, "")))) : ""}${homePracticeHtml}
+  </header>${homePracticeHtml}
   <section class="home-levels">
     <h2><span class="lang-zh">按级别学习</span><span class="lang-en">Browse by JLPT level</span></h2>
     <div class="level-grid">
@@ -4463,7 +4485,7 @@ ${sidebarMarkupHtml}
   ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${NOTES_SRC ? dsLatestHtml() : ""}${affLessonCard()}
   ${siteFooterHtml}
 </main>
-${AI_SCRIPT}
+${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSeenHtml(lesson, nextLesson && /^lesson\d/.test(nextLesson.id) ? nextLesson : null) : ""}
 <script>
 (function(){
   // Learning-progression events: prev/next lesson + cross-link clicks.
@@ -7188,6 +7210,10 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       for (const x of b.practice.questions) if (!x.pre) (q[b.practice.types[x.type].g] = q[b.practice.types[x.type].g] || []).push(x.id);   // 预习 questions count on the level they belong to
       return [L, { q, m: b.mocks.map((m) => m.test.id) }];
     })));
+    {
+      const homeFile = path.join(__dirname, OUT);
+      fs.writeFileSync(homeFile, fs.readFileSync(homeFile, "utf-8").replace(HOME_DASH_SLOT, () => homeDashHtml(pgSrc)), "utf-8");
+    }
     const pgMeta = {
       en: { title: "Your Progress — Every JLPT Level and Skill on One Page", desc: "What you have done on jpnotes.dev: questions answered and accuracy by level and skill, grammar points, mock tests, streak and reviews due.", h1: "Your progress", crumb: "Progress", lead: "" },
       zh: { title: "我的进度 - 各级别、各项目学到哪了", desc: "在 jpnotes.dev 学到哪了：各级别词汇、语法、听力、阅读做了多少题、正确率多少，掌握了多少语法点，模拟题几分，今天该复习什么。", h1: "我的进度", crumb: "我的进度", lead: "" },
@@ -7214,7 +7240,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     // /review/: 今日复习 — words, grammar cards and missed questions due today in one run, then
     // every level's review list (site/review.js); the questions are done on the practice pages
     // (#today / #review / #reviewlist).
-    const RV_JS = fs.readFileSync(path.join(__dirname, "site", "review.js"), "utf-8");
+    const RV_JS = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "review.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "review.js"), RV_JS, "utf-8");
     const rvHash = require("crypto").createHash("md5").update(RV_JS).digest("hex").slice(0, 8);
     const rvMeta = {
@@ -8730,6 +8756,45 @@ body.sidebar-collapsed #content.home {
     margin-left: calc(var(--sidebar-w) + max(0px, (100vw - var(--sidebar-w) - 1100px) / 2));
   }
 }
+/* The returning reader's home (site/home-dash.js) */
+html.has-dash .home-hero { display: none; }
+#home-dash { padding: 2rem 0 .6rem; }
+html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
+#home-dash h1 { font-size: 1.75rem; line-height: 1.35; margin: 0 0 1.1rem; border: 0; padding: 0; color: var(--text-strong); }
+.hd-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1rem; }
+.hd-card { padding: 1.1rem 1.2rem 1.2rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); }
+.hd-grid .hd-go { grid-row: span 2; }
+.hd-card h2 { font-size: 1.05rem; margin: 0 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }
+.hd-go ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.hd-go li { margin: 0; }
+.hd-go a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 1rem; border: 1px solid var(--border); border-radius: var(--radius); color: var(--text); text-decoration: none; }
+.hd-go a:hover { border-color: var(--ui); }
+.hd-go a b { display: block; font-size: 1.02rem; line-height: 1.5; color: var(--text-strong); }
+.hd-go a small { display: block; margin-top: .15rem; font-size: .85rem; color: var(--text-muted); }
+.hd-go a i { flex: none; font-style: normal; color: var(--ui); }
+.hd-go a.hd-first { background: var(--ui-soft); border-color: transparent; padding: 1.1rem 1rem; }
+.hd-go a.hd-first:hover { border-color: var(--ui); }
+.hd-go a.hd-first i { padding: .5rem 1rem; border-radius: var(--radius); background: var(--ui); color: var(--ui-on); font-weight: 600; font-size: .92rem; white-space: nowrap; }
+.hd-n { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; margin: 0 0 .8rem; color: var(--text-muted); font-size: .92rem; }
+.hd-n b { font-size: 1.35rem; color: var(--text-strong); }
+.hd-p { margin: 0 0 .8rem; color: var(--text-muted); font-size: .92rem; line-height: 1.7; }
+.hd-p:last-child { margin-bottom: 0; }
+.hd-btn { display: inline-block; padding: .45rem 1rem; border: 1px solid var(--border); border-radius: var(--radius); color: var(--ui); font-size: .92rem; font-weight: 600; text-decoration: none; }
+.hd-btn:hover { border-color: var(--ui); }
+.hd-btn.on { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
+.hd-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: .4rem; max-width: 18rem; margin: 0 0 .9rem; }
+.hd-week > span { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 3.6rem; }
+.hd-week i { width: 100%; border-radius: 3px 3px 0 0; background: var(--ui); opacity: .75; }
+.hd-week em { width: 100%; padding-top: .2rem; border-top: 1px solid var(--border); text-align: center; font-style: normal; font-size: .72rem; line-height: 1.3; color: var(--text-muted); }
+.hd-grid { margin-bottom: 1.6rem; }
+.hd-grid .hd-go { display: flex; flex-direction: column; }
+.hd-more { margin-top: auto; padding-top: 1.1rem; font-size: .92rem; }
+.hd-more p { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; margin: .5rem 0 0; }
+.hd-more p > span:first-child { color: var(--text-muted); }
+.hd-go .hd-more a { display: inline; padding: 0; border: 0; color: var(--link); }
+.hd-go .hd-more a:hover { text-decoration: underline; }
+@media (max-width: 820px) { .hd-grid { grid-template-columns: minmax(0, 1fr); gap: .8rem; } }
+@media (max-width: 768px) { #home-dash { padding-top: .8rem; } #home-dash h1 { font-size: 1.4rem; margin-bottom: .8rem; } .hd-card { padding: 1rem; } .hd-go a, .hd-go a.hd-first { gap: .6rem; padding: .8rem; } .hd-go a b { font-size: .98rem; } .hd-go a.hd-first i { padding: .45rem .75rem; } }
 .home-hero {
   display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); grid-template-areas: "copy note" "actions note"; grid-template-rows: auto 1fr; gap: 0 2.6rem; align-items: start;
   padding: 2.2rem 0 2.4rem; border-bottom: 1px solid var(--border); margin-bottom: 2.2rem;
