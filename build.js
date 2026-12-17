@@ -3731,6 +3731,12 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
           || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
   if (item) item.classList.add(/(^| )sb-(k|top)( |$)/.test(item.className) ? 'on' : 'active');
+  // /review/ has two rows, 今日复习 and 错题本 (#wrong): the current one follows the hash.
+  if (slug === 'review') {
+    var rvRows = [sidebar.querySelector('.sb-k[data-p~="review"]'), sidebar.querySelector('.sb-k[href$="review/#wrong"]')];
+    var rvMark = function () { var w = location.hash === '#wrong'; if (rvRows[0]) rvRows[0].classList.toggle('on', !w); if (rvRows[1]) rvRows[1].classList.toggle('on', w); };
+    rvMark(); window.addEventListener('hashchange', rvMark);
+  }
   var homeRow = sidebar.querySelector('.sb-home');
   if (homeRow && (path || '/') === (homeRow.pathname.replace(/\\/$/, '') || '/')) homeRow.classList.add('on');
   // A row only one level has (the kana chart): the page belongs to that level.
@@ -6821,7 +6827,7 @@ ${tiers}
 #wr-text{display:block;width:100%;box-sizing:border-box;margin-top:.9rem;font:inherit;font-size:1.08rem;line-height:1.9;padding:.8rem .9rem;border-radius:12px;border:1px solid var(--border,#ccc);background:var(--surface-2,transparent);color:inherit;resize:vertical}#wr-text:focus{outline:2px solid var(--ui);outline-offset:1px}
 .wr-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;margin:.6rem 0 .2rem}#wr-n{font-size:.85rem;color:var(--text-muted)}#wr-n.ok{color:var(--ui)}#wr-n.over{color:var(--accent)}.wr-acts{display:flex;gap:.5rem}
 .wr-btn{display:inline-block;font:inherit;font-size:.92rem;line-height:1.3;padding:.5rem 1.1rem;border-radius:9px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer;text-decoration:none}.wr-btn.wr-main{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
-.wr-saved,.wr-mut{font-size:.8rem;color:var(--text-muted);margin:.2rem 0}#wr-model{margin-top:1.4rem;border-top:1px solid var(--border,#ddd);padding-top:.4rem}#wr-model h3{margin:.8rem 0 .4rem}
+.wr-saved,.wr-mut{font-size:.8rem;color:var(--text-muted);margin:.2rem 0}.wr-sync{display:inline-flex;align-items:center;gap:.4rem;font-size:.88rem;color:var(--text-strong,inherit);cursor:pointer;margin-right:.6rem}.wr-sync input{width:1rem;height:1rem;accent-color:var(--ui)}#wr-model{margin-top:1.4rem;border-top:1px solid var(--border,#ddd);padding-top:.4rem}#wr-model h3{margin:.8rem 0 .4rem}
 .wr-mj p{font-size:1.08rem;line-height:2.2;margin:.4rem 0}.wr-mt p{font-size:.9rem;color:var(--text-muted);line-height:1.8;margin:.4rem 0}.wr-note{background:var(--chip-bg);border-radius:10px;padding:.6rem .9rem;font-size:.9rem}.wr-note b{display:block;font-size:.8rem;color:var(--text-muted);font-weight:500}
 @media(max-width:600px){.wr-hints li{grid-template-columns:1fr}.wr-bar{flex-direction:column;align-items:stretch}.wr-acts .wr-btn{flex:1 1 0;text-align:center}}</style>`;
       for (const lang of PAGE_LANGS) {
@@ -6837,8 +6843,8 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
 </ol><div id="wr-one"></div></div>
 <script src="${SITE_PATH}writing.js?v=${WR_JS_HASH}" defer></script>
 <section class="quiz-about"><h2>${t2("怎么用", "How to use it")}</h2>
-<p>${t2(`挑一道题，先不看提示写一遍，长度大致在 ${lens} 字。写完有两种对照方式：看参考范文和它的翻译，或者点「AI 批改」，AI 会指出要改的地方并给出改好的版本，保留你自己的内容。题目从容易到难排。`, `Pick a prompt and write it once without the hints, about ${lens} characters. Then check it two ways: read the model answer and its translation, or press “Correct with AI” — the AI shows what to fix and gives your text corrected, keeping your own content. The prompts run from easier to harder.`)}</p>
-<p>${t2("JLPT 不考写作，但能写出来的语法和词才是真的会了。写的内容只存在你这个浏览器里；点「AI 批改」时，题目和你写的内容会发给本站的 AI。", "The JLPT has no writing section, but the grammar and words you can write with are the ones you really know. What you write stays in this browser; when you press “Correct with AI”, the task and your text are sent to the site's AI.")}</p></section>`;
+<p>${t2(`挑一道题，先不看提示写一遍，长度大致在 ${lens} 字。写完有两种对照方式：看参考范文和它的翻译，或者点「AI 批改」（需要登录，每天 20 次），AI 会指出要改的地方并给出改好的版本，保留你自己的内容。题目从容易到难排。`, `Pick a prompt and write it once without the hints, about ${lens} characters. Then check it two ways: read the model answer and its translation, or press “Correct with AI” (signed in, 20 a day) — the AI shows what to fix and gives your text corrected, keeping your own content. The prompts run from easier to harder.`)}</p>
+<p>${t2("JLPT 不考写作，但能写出来的语法和词才是真的会了。写的内容默认只存在你这个浏览器里；登录后可以勾选「保存到我的账号」，换设备也能看到，取消勾选会从账号里删除。点「AI 批改」时，题目和你写的内容会发给本站的 AI。", "The JLPT has no writing section, but the grammar and words you can write with are the ones you really know. By default what you write stays in this browser; signed in, you can tick “Save to my account” to see it on other devices, and unticking deletes it from the account. When you press “Correct with AI”, the task and your text are sent to the site's AI.")}</p></section>`;
         const schema = JSON.stringify([
           { "@context": "https://schema.org", "@type": "LearningResource", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans",
             educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, learningResourceType: "Writing practice",
@@ -7519,7 +7525,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       zh: { title: "复习 - 错题、生词本、语法卡一页看完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法卡。", h1: "今日复习", crumb: "今日复习",
         lead: "到期的生词、语法卡和错题，一次做完。" },
     };
-    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-h{font-size:1.15rem;margin:0 0 .4rem}.td-h small{font-weight:400;color:var(--text-muted)}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
+    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}#wrong{scroll-margin-top:4.5rem}.rv-flash{animation:rvflash 1.4s ease-out}@keyframes rvflash{0%,35%{background:var(--ui-soft);box-shadow:0 0 0 .5rem var(--ui-soft)}100%{background:transparent;box-shadow:0 0 0 .5rem transparent}}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-h{font-size:1.15rem;margin:0 0 .4rem}.td-h small{font-weight:400;color:var(--text-muted)}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("review", lang), m = rvMeta[lang.code];
       writeLangPage("review", lang, localizePage(renderQuiz(lang, {

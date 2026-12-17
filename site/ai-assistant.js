@@ -275,7 +275,11 @@
   // whether this browser is the site owner's (opted out of GA with ?ga_off).
   function relayTags(source) {
     var me = false; try { me = localStorage.getItem('jp_ga_off') === '1'; } catch (e) {}
-    return me ? { source: source, owner: true } : { source: source };
+    var tags = me ? { source: source, owner: true } : { source: source };
+    // Writing correction is for signed-in readers: the relay checks this session with the account
+    // service and counts the day's corrections per account. Sent on writing pages only.
+    if (WRITE) { try { var tk = (JSON.parse(localStorage.getItem('jp_acct')) || {}).token; if (tk) tags.acct = tk; } catch (e) {} }
+    return tags;
   }
   // The relay speaks OpenAI-style /chat/completions with SSE streaming.
   function callRelay(sys, msgs, onDelta, signal, source) {
@@ -882,8 +886,8 @@
       article.textContent = ctx; wholeCache = null; sectionCache = null;
       history = []; saveHist(history);
       if (!panel) build(); else renderAll();
-      pendingSource = 'quiz';
-      track('ai_select', { chars: ctx.length, scoped: true, mode: 'quiz' });
+      pendingSource = WRITE ? 'write' : 'quiz';
+      track('ai_select', { chars: ctx.length, scoped: true, mode: WRITE ? 'write' : 'quiz' });
       open(); send(prompt);
     }
   };

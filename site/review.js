@@ -74,7 +74,10 @@
       var l = 'N' + m[1], b = by[l]; b.n++; all++;
       if ((r.due || 0) <= now) { b.due++; } else if (!next[l] || r.due < next[l]) next[l] = r.due;
     });
-    if (!all) return '';
+    // Nothing missed yet: the heading stays, so the sidebar's 错题本 has somewhere to land.
+    if (!all) return '<h2 class="td-h" id="wrong">' + t('错题本', 'Missed questions') + '</h2><p class="wb-muted rv-note">' +
+      t('还没有错题。做练习时答错的题会自动收进这里，到期再做一遍。', 'Nothing here yet. Questions you miss in practice are collected here and come back when they are due.') +
+      ' <a href="' + base + ((localStorage.getItem('jp_sb_lv') || 'N5').toLowerCase()) + '-practice/">' + t('去做练习 →', 'Go to practice →') + '</a></p>';
     var h = '<h2 class="td-h" id="wrong">' + t('错题本', 'Missed questions') + ' <small>' + t(all + ' 道', all) + '</small></h2><ul class="wb-list rv-list">';
     LV.forEach(function (l) {
       var b = by[l]; if (!b.n) return;
@@ -210,8 +213,14 @@
   addEventListener('storage', function (e) { if (e.key === K || e.key === PK || e.key === 'jp_grammar_checks') redraw(); });
   addEventListener('pageshow', function (e) { if (e.persisted) { RUN = null; redraw(); } });   // back from a practice page
   document.addEventListener('jp-checks', redraw);
-  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render).then(function () {
-    var w = location.hash === '#wrong' && document.getElementById('wrong'); if (w) w.scrollIntoView();   // the sidebar's 错题
-  });
+  // The sidebar's 错题本 (/review/#wrong): go to the list and flash its heading — on a short page
+  // nothing scrolls, and the click would look dead (the owner, 2026-12-18).
+  function toWrong(smooth) {
+    var w = location.hash === '#wrong' && !RUN && document.getElementById('wrong'); if (!w) return;
+    w.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
+    w.classList.remove('rv-flash'); void w.offsetWidth; w.classList.add('rv-flash');
+  }
+  addEventListener('hashchange', function () { toWrong(true); });
+  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render).then(function () { toWrong(false); });
   ev('review_hub_view', {});
 })();
