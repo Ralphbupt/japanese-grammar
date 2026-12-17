@@ -60,12 +60,13 @@ const SB_DRILL = [
   [["{l}-reading/", "阅读", "Reading"]],
   [["{l}-mock-test/", "模拟题", "Mock tests"]],
 ];
-const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, wrench, settings
+const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, calendar, wrench, settings
   home: '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
   learn: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
   drill: '<path d="M6.5 6.5v11"/><path d="M17.5 6.5v11"/><path d="M3 9v6"/><path d="M21 9v6"/><path d="M6.5 12h11"/>',
   review: '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
   progress: '<path d="M6 20v-5"/><path d="M12 20V10"/><path d="M18 20V4"/>',
+  exam: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
   tools: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
   set: '<path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/>',
 };
@@ -112,7 +113,7 @@ const GUIDES_TABS_JS = `(function(){var T=document.querySelectorAll('#gd-tabs a'
 function show(user){var id=location.hash.slice(1),ok=[].some.call(S,function(s){return s.getAttribute('data-g')===id});if(!ok)id=S[0].getAttribute('data-g');
 [].forEach.call(S,function(s){s.hidden=s.getAttribute('data-g')!==id});
 [].forEach.call(T,function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-[].forEach.call(document.querySelectorAll('#sidebar .sb-link[href*="guides/#"]'),function(a){a.classList.toggle('active',a.getAttribute('href').split('#')[1]===id)});
+[].forEach.call(document.querySelectorAll('#sidebar a[href*="guides/#"]'),function(a){a.classList.toggle(a.classList.contains('sb-top')?'on':'active',a.getAttribute('href').split('#')[1]===id)});
 if(user)window.scrollTo(0,0)}
 document.documentElement.classList.add('gd-on');show();window.addEventListener('hashchange',function(){show(true)});
 document.addEventListener('DOMContentLoaded',function(){show()})})();`;
@@ -3331,7 +3332,8 @@ async function main() {
   <div class="sb-tabs" id="sb-lvs" hidden>${HOME_PICK_LV.map(([L, zh, , en]) => `<button type="button" data-lv="${L}" aria-pressed="false"><b>${L}</b> ${sbTx(zh, en)}</button>`).join("")}</div></div>`,
     `<a class="sb-h sb-home" data-nav="home" href="${SITE_PATH}">${sbIco("home")}${sbTx("首页", "Home")}</a>`);
   // 学习工具: closed until it is opened or the page is one of its own.
-  const tools = GUIDE_GROUPS.filter((g) => g.side).map((g) => `<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
+  // 考试信息 (dates, results, score calculator) has a row of its own: folded in here the owner did not find it.
+  const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
   tools.push(`<a class="sb-link" data-nav="tools" data-p="ai-japanese-speaking-prompts" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
   if (NOTES_SRC) tools.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/">${sbTx("讨论区", "Discussion")}</a>`);
   sidebarHtml.push(
@@ -3339,6 +3341,7 @@ async function main() {
     sbRow("mine", [["review/", "今日复习", "Today’s review"]]),
     sbRow("mine", [["review/#wrong", "错题", "Missed"], ["words/", "生词", "Words"], ["my-grammar/", "语法卡", "Cards"]]),
     `<a class="sb-h sb-top" data-nav="mine" data-p="progress" href="${SITE_PATH}progress/">${sbIco("progress")}${sbTx("学习进度", "Progress")}</a>`,
+    ...GUIDE_GROUPS.filter((g) => g.id === "exam").map((g) => `<a class="sb-h sb-top" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbIco("exam")}${sbTx(g.zh, g.en)}</a>`),
     `<button type="button" class="sb-h sb-tb" aria-expanded="false" aria-controls="sb-tools">${sbIco("tools")}${sbTx("学习工具", "Guides and tools")}<span class="nav-caret" aria-hidden="true">▸</span></button>
   <div id="sb-tools" hidden>
   ${tools.join("\n  ")}
