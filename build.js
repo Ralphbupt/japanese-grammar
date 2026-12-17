@@ -127,6 +127,15 @@ const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 // vocabulary tabs, but noindex and out of the sitemap: set it once every word has a meaning of our own.
 const { studyTiers } = require("./lib/word-list");
 const WORDS_PUBLIC = false;
+// Held back from the live site (owner, 2026-12-18): the level word pages are built only with
+// WORDS_LIVE=1 (the preview's publish script sets it). Without it there is no /{lv}-words/ page
+// or data, the sidebar's 单词表 row and the 词汇 tabs go to the tested-word list as they did
+// before, and /words/ has no line of level links. Going live = make this true.
+const WORDS_LIVE = process.env.WORDS_LIVE === "1";
+if (!WORDS_LIVE) {
+  SB_KINDS[0].pages = [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]];
+  SB_LEARN.find((r) => r[0][0] === "{l}-words/")[0] = ["{l}-vocabulary-list/", "单词表", "Word list", "{l}-kanji"];
+}
 // Writing prompts (/n3-writing/, questions/writing/): false = built and in the sidebar, but noindex and out of the sitemap.
 const WRITING_PUBLIC = false;
 const GUIDE_AT = {};
@@ -6284,7 +6293,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       here !== cardsId && `<a href="${SITE_PATH}${cardsId}/">🗂 ${en ? "Grammar flashcards" : "语法卡片（在线背）"}</a>`,
       here !== gaId && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
       here !== vlId && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
-      here !== wlId && `<a href="${SITE_PATH}${wlId}/">🔤 ${en ? `All ${level} words` : `${level} 单词表`}</a>`,
+      here !== wlId && WORDS_LIVE && `<a href="${SITE_PATH}${wlId}/">🔤 ${en ? `All ${level} words` : `${level} 单词表`}</a>`,
       here !== kjId && hasKj && `<a href="${SITE_PATH}${kjId}/">漢 ${en ? `${level} kanji list` : `${level} 汉字表`}</a>`,
     ].filter(Boolean).join(" ");
     // 生词本 dictionary (build-words.js) in its own file, fetched on the first
@@ -6681,8 +6690,8 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     // and the example of each word go to dist/quiz/wx/{lv}-{chunk}.{lang}.json (WL_CH words a
     // file, in study order), and dist/quiz/{lv}-wl.{lang}.json = { word: [reading, meaning] } is
     // for the pages that show a word started here (its progress entry carries neither).
-    // Not public yet (WORDS_PUBLIC).
-    {
+    // Not public yet (WORDS_PUBLIC), and not on the live site at all without WORDS_LIVE.
+    if (WORDS_LIVE) {
       const TIERS = studyTiers(lv), WL = TIERS.flat(), n = WL.length, askedN = TIERS[0].length, testOnly = WL.filter((x) => x.src === "test").length, noZh = WL.filter((x) => x.nozh).length;
       const WL_CH = 200, WL_G = 20;
       const num = (x) => x.toLocaleString("en-US");
@@ -7148,7 +7157,7 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
       const en = lang.code === "en", v = langVariant("words", lang), m = meta[lang.code];
       writeLangPage("words", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${wbSwitch("words", en)}<div id="wb-app" data-levels="${levelsSrc}"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
+        body: `${wbCss}${wbSwitch("words", en)}<div id="wb-app" data-levels="${levelsSrc}"${WORDS_LIVE ? ' data-lvw="1"' : ""}><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
