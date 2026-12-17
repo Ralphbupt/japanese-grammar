@@ -386,7 +386,7 @@
       if (tipFor !== el) return;
       var e = wordEntry(w), on = hasWord(e.k);
       box.innerHTML = (HOVER ? '' : '<button class="q-wtip-x" data-act="word-close" aria-label="' + t('关闭', 'Close') + '">×</button>') +
-        '<div class="q-wtip-w" lang="ja">' + (e.r ? '<ruby>' + esc(e.k) + '<rp>(</rp><rt>' + esc(e.r) + '</rt><rp>)</rp></ruby>' : esc(e.k)) + '</div>' +
+        '<div class="q-wtip-w" lang="ja">' + (e.r ? '<ruby>' + esc(e.k) + '<rp>(</rp><rt>' + esc(e.r) + '</rt><rp>)</rp></ruby>' : esc(e.k)) + waBtn(e.k, e.r, 1) + '</div>' +
         (e.m ? '<div class="q-wtip-m">' + esc(e.m) + '</div>' : '<div class="q-muted">' + t('释义还在补充中', 'Meaning coming soon') + '</div>') +
         (e.o ? '<div class="q-wtip-o">' + t('词源：', 'Origin: ') + esc(e.o) + '</div>' : '') +
         '<button class="q-btn' + (on ? '' : ' q-btn-primary') + ' q-wtip-add" data-act="word-add" data-k="' + esc(w) + '">' + (on ? t('✓ 已在生词本（点击移除）', '✓ In your word list (remove)') : t('＋ 加入生词本', '＋ Add to word list')) + '</button>' +
@@ -481,6 +481,8 @@
     track('word_study', { level: LEVEL, n: WS.list.length, early: early ? 1 : 0 });
     wordCard();
   }
+  // a speaker that says the word (the click is handled in settings-modal.js)
+  function waBtn(k, r, sm) { return ' <button type="button" class="wa-btn' + (sm ? ' wa-sm' : '') + '" data-wa="' + esc(k) + '" data-war="' + esc(r || '') + '" data-wav="tip" aria-label="' + t('听读音', 'Hear it') + '" title="' + t('听读音', 'Hear it') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>'; }
   function wordCard() {
     var h = '<div class="q-top"><button class="q-link" data-act="word-list">‹ ' + t('生词本', 'Word list') + '</button><span>' + t('背单词', 'Study') + (WS.i < WS.list.length ? ' · ' + (WS.i + 1) + ' / ' + WS.list.length : '') + '</span><span></span></div>';
     if (WS.i >= WS.list.length) {
@@ -488,7 +490,7 @@
         '<p><button class="q-btn q-btn-primary" data-act="word-list">' + t('回生词本', 'Back to word list') + '</button></p></div>';
     } else {
       var k = WS.list[WS.i], x = S.words[k], q = x.q && Q[x.q];
-      h += '<div class="q-wcard"><p class="q-wcard-w" lang="ja">' + (WS.flip && x.r ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(x.r) + '</rt><rp>)</rp></ruby>' : esc(k)) + '</p>';
+      h += '<div class="q-wcard"><p class="q-wcard-w" lang="ja">' + (WS.flip && x.r ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(x.r) + '</rt><rp>)</rp></ruby>' : esc(k)) + (WS.flip ? waBtn(k, x.r).replace('data-wav="tip"', 'data-wav="study"') : '') + '</p>';
       if (!WS.flip) h += '<p><button class="q-btn q-btn-primary q-btn-big" data-act="word-flip">' + t('看答案', 'Show answer') + '</button></p><p class="q-muted">' + t('先想想读音和意思', 'Recall the reading and meaning first') + '</p>';
       else h += '<p class="q-wcard-m">' + esc(x.m || '') + '</p>' + (q && (q.kj || q.full) ? '<p class="q-wb-ctx" lang="ja">' + (q.kj || q.full) + '</p>' : '') +
         '<div class="q-wcard-acts"><button class="q-btn" data-act="word-grade" data-k="0">' + t('忘了', 'Forgot') + '</button><button class="q-btn q-btn-primary" data-act="word-grade" data-k="1">' + t('记得', 'Remembered') + '</button><button class="q-btn" data-act="word-grade" data-k="2">' + t('太简单', 'Too easy') + '</button></div>';

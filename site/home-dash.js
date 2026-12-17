@@ -65,7 +65,13 @@
     lv = LV.indexOf(pk) >= 0 ? pk : lv || (L && L.lv) || 'N5';
     // #start=daily leaves an unfinished set alone, so the two never show together.
     if (!open) xs.push({ to: 'daily', lv: lv, href: lv.toLowerCase() + '-practice/#start=daily', h: b(lv + ' 今日练习', lv + ' practice for today'), p: b('一组题，每题都有解析', 'One set, every question explained') });
-    return { xs: xs.slice(0, 3), lv: lv };
+    // Never one lonely row in a tall card: the level's lessons and its news to listen to fill it up.
+    var lo = lv.toLowerCase(), fill = [
+      { to: 'lessons', lv: lv, href: lv + '/', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: b('按顺序一课一课学，每课后面有练习', 'One lesson at a time, each with its own practice') },
+      { to: 'news', lv: lv, href: lo + '-news-audio/', h: b('听一篇 ' + lv + ' 新闻', 'Listen to a news story at ' + lv), p: b('先听，再看文字和翻译', 'Listen first, then read the text and translation') }];
+    if (xs.some(function (x) { return /lesson/.test(x.to); })) fill.shift();
+    xs = xs.slice(0, 3); while (xs.length < 3 && fill.length) xs.push(fill.shift());
+    return { xs: xs, lv: lv };
   }
   function contHtml(xs, lv) {
     return '<section class="hd-card hd-go"><h2>' + b('继续学习', 'Carry on') + '</h2><ul>' + xs.map(function (x, i) {
