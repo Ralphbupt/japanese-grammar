@@ -267,7 +267,7 @@
   // makes it mastered (x.ok). 忘了: k back to 0, due tomorrow. t is the last
   // change, a when added.
   var WIV = [1, 3, 7, 14, 30], DAY = 864e5;
-  function myWords() { var W = S.words || {}; return Object.keys(W).filter(function (k) { return W[k].t > 0; }).sort(function (a, b) { return (W[b].a || W[b].t) - (W[a].a || W[a].t); }); }
+  function myWords() { var W = S.words || {}; return Object.keys(W).filter(function (k) { return W[k].t > 0 && !(W[k].s && !W[k].m); }).sort(function (a, b) { return (W[b].a || W[b].t) - (W[a].a || W[a].t); }); }
   function learning() { return myWords().filter(function (k) { return !S.words[k].ok; }); }
   function mastered() { return myWords().filter(function (k) { return S.words[k].ok; }); }
   function wordsDue() { var n = Date.now(); return learning().filter(function (k) { return (S.words[k].due || 0) <= n; }).sort(function (a, b) { return (S.words[a].due || 0) - (S.words[b].due || 0); }); }

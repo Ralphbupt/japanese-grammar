@@ -27,7 +27,7 @@
     var html = '', idle = [], all = 0, started = 0, due = 0, k;
     for (k in R) if (R[k] && (R[k].due || 0) <= now / 1000) due++;
     var wl = 0, wm = 0, wd = 0;
-    for (k in W) if (W[k] && W[k].t > 0) { if (W[k].ok) wm++; else { wl++; if ((W[k].due || 0) <= now) wd++; } }
+    for (k in W) if (W[k] && W[k].t > 0 && !(W[k].s && !W[k].m)) { if (W[k].ok) wm++; else { wl++; if ((W[k].due || 0) <= now) wd++; } }
     var blocks = LV.map(function (L) {
       var X = IX[L], lo = L.toLowerCase(), last = 0, rows = '', any = 0, qd = 0;
       if (!X) return null;

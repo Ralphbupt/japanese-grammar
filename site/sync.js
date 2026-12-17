@@ -473,7 +473,7 @@
       if (bits.length) rows.push('<li><b>' + l.toUpperCase() + '</b><span>' + bits.join(' · ') + '</span></li>');
     });
     // 生词本: its own page, every level (/words/, site/words.js).
-    var W = state().get().words || {}, live = Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0; }), wn = live.length, wok = live.filter(function (k) { return W[k].ok; }).length;
+    var W = state().get().words || {}, live = Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0 && !(W[k].s && !W[k].m); }), wn = live.length, wok = live.filter(function (k) { return W[k].ok; }).length;
     if (wn) {
       rows.push('<li><b>' + t('生词本', 'Words') + '</b><span><a href="' + (EN() ? '/' : '/zh/') + 'words/">' + t('在学 ' + (wn - wok) + (wok ? ' · 已掌握 ' + wok : '') + ' · 查看', (wn - wok) + ' learning' + (wok ? ' · ' + wok + ' learned' : '') + ' · open') + '</a></span></li>');
     }

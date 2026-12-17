@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded',function(){show()})})();`;
 const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 // A level's whole word list (/n3-words/, lib/word-list.js). false = built, linked from the sidebar and the
 // vocabulary tabs, but noindex and out of the sitemap: set it once every word has a meaning of our own.
-const { levelWords, gojuonRow, GOJUON } = require("./lib/word-list");
+const { studyTiers } = require("./lib/word-list");
 const WORDS_PUBLIC = false;
 const GUIDE_AT = {};
 for (const g of GUIDE_GROUPS) {
@@ -2438,6 +2438,52 @@ async function furiganaText(kuro, text) {
 // live in lib/ruby-fixes.js, shared with build-anki.js so the cards and the
 // grammar-audio pages read the way the lesson pages do.
 const { fixReadings } = require("./lib/ruby-fixes");
+
+// A furigana'd sentence with one word marked: the bold goes around the word's first occurrence,
+// widened to whole <ruby> elements so the tag doesn't cut one in half.
+function markWord(ja, word) {
+  if (!word) return ja;
+  const start = ja.replace(/<rt>.*?<\/rt>|<rp>.*?<\/rp>|<\/?ruby>/g, "").indexOf(word);
+  if (start < 0) return ja;
+  let vis = 0, i = 0, a = -1, b = -1;   // walk the html, counting only visible base characters
+  while (i < ja.length && b < 0) {
+    if (ja.startsWith("<rt>", i)) { i = ja.indexOf("</rt>", i) + 5; continue; }
+    if (ja.startsWith("<rp>", i)) { i = ja.indexOf("</rp>", i) + 5; continue; }
+    if (ja[i] === "<") { i = ja.indexOf(">", i) + 1; continue; }
+    if (vis === start && a < 0) a = i;
+    vis++; i++;
+    if (vis === start + word.length) b = i;
+  }
+  if (a < 0 || b <= a) return ja;
+  const ra = ja.lastIndexOf("<ruby>", a), rae = ja.lastIndexOf("</ruby>", a);
+  if (ra > rae) a = ra;
+  const rb = ja.indexOf("</ruby>", b - 1), rbs = ja.indexOf("<ruby>", b - 1);
+  if (rb >= 0 && (rbs < 0 || rb < rbs) && ja.lastIndexOf("<ruby>", b - 1) > ja.lastIndexOf("</ruby>", b - 1)) b = rb + 7;
+  return `${ja.slice(0, a)}<b class="cl">${ja.slice(a, b)}</b>${ja.slice(b)}`;
+}
+// The marked word of an example is the entry's word, so its reading is known: where the
+// dictionary read it another way (人気 ひとけ → にんき, 歪んで ひずんで → ゆがんで), the entry's
+// reading goes over the stem. Only when the marked form begins like the headword and what
+// follows is kana (歪む → 歪んで); 来る changes its stem and is left alone.
+function wordReading(html, marked, w, r) {
+  const m = /<b class="cl">([\s\S]*?)<\/b>/.exec(html);
+  if (!m || !marked) return html;
+  const KJ = /[一-龯㐀-䶿々]/, hira = (s) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96));
+  w = w.replace(/〜/g, ""); r = hira(r.replace(/〜/g, ""));
+  let p = 0; while (p < w.length && p < marked.length && w[p] === marked[p]) p++;
+  const tail = w.slice(p), rest = marked.slice(p);
+  if (!p || !KJ.test(w.slice(0, p)) || KJ.test(tail) || KJ.test(rest) || !r.endsWith(hira(tail)) || (tail === "る" && w[p - 1] === "来")) return html;
+  let rd = r.slice(0, r.length - tail.length);
+  // the bold was widened to a whole compound (時半, 世界中): that reading is the compound's
+  if (m[1].replace(/<rt>.*?<\/rt>|<rp>.*?<\/rp>|<[^>]+>/g, "") !== marked) return html;
+  const got = hira(m[1].replace(/<ruby>([^<]*)<rp>\(<\/rp><rt>([^<]*)<\/rt><rp>\)<\/rp><\/ruby>/g, "$2").replace(/<[^>]+>/g, ""));
+  if (got === rd + hira(rest) || !rd) return html;
+  let base = w.slice(0, p), pre = "", suf = "";
+  while (base && !KJ.test(base.slice(-1)) && rd.endsWith(hira(base.slice(-1)))) { suf = base.slice(-1) + suf; base = base.slice(0, -1); rd = rd.slice(0, -1); }
+  while (base && !KJ.test(base[0]) && rd.startsWith(hira(base[0]))) { pre += base[0]; base = base.slice(1); rd = rd.slice(1); }
+  if (!base || !rd) return html;
+  return html.replace(m[0], `<b class="cl">${pre}<ruby>${base}<rp>(</rp><rt>${rd}</rt><rp>)</rp></ruby>${suf}${rest}</b>`);
+}
 
 // Strip ruby from Chinese text inside full-width parens （…）
 function stripParensChinese(html) {
@@ -6414,32 +6460,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const items = [];
       for (const w of vl.items) {
         const ja = fixReadings(await furiganaText(kuro, w.ex.ja.replace(/\*\*/g, "")));
-        // mark the word: re-insert the bold around its first furigana'd occurrence
-        const word = (w.ex.ja.match(/\*\*(.+?)\*\*/) || [])[1] || "";
-        let html = ja;
-        if (word) {
-          const plainIdx = (h) => h.replace(/<rt>.*?<\/rt>|<rp>.*?<\/rp>|<\/?ruby>/g, "");
-          const start = plainIdx(ja).indexOf(word);
-          if (start >= 0) {   // walk the html, counting only visible base characters
-            let vis = 0, i = 0, a = -1, b = -1;
-            while (i < ja.length && b < 0) {
-              if (ja.startsWith("<rt>", i)) { i = ja.indexOf("</rt>", i) + 5; continue; }
-              if (ja.startsWith("<rp>", i)) { i = ja.indexOf("</rp>", i) + 5; continue; }
-              if (ja[i] === "<") { i = ja.indexOf(">", i) + 1; continue; }
-              if (vis === start && a < 0) a = i;
-              vis++; i++;
-              if (vis === start + word.length) b = i;
-            }
-            if (a >= 0 && b > a) {
-              // widen to whole <ruby> elements so the tag doesn't cut one in half
-              const ra = ja.lastIndexOf("<ruby>", a), rae = ja.lastIndexOf("</ruby>", a);
-              if (ra > rae) a = ra;
-              const rb = ja.indexOf("</ruby>", b - 1), rbs = ja.indexOf("<ruby>", b - 1);
-              if (rb >= 0 && (rbs < 0 || rb < rbs) && ja.lastIndexOf("<ruby>", b - 1) > ja.lastIndexOf("</ruby>", b - 1)) b = rb + 7;
-              html = `${ja.slice(0, a)}<b class="cl">${ja.slice(a, b)}</b>${ja.slice(b)}`;
-            }
-          }
-        }
+        const html = markWord(ja, (w.ex.ja.match(/\*\*(.+?)\*\*/) || [])[1] || "");
         items.push({ lesson: `g${w.group}`.replace("+", "p"), term: w.w, r: w.r, n: w.n, mean: w.mean, read: 1, exam: [],
           ex: [{ ja: html, zh: w.ex.zh, en: w.ex.en }] });
       }
@@ -6638,59 +6659,103 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       quizPageIds.push(kjId);
       console.log(`  Generated dist/${kjId}/ (${n} kanji, ${tested} seen on the test)`);
     }
-    // Word list: every word usually listed for the level + the words its real tests asked that no
-    // list has (lib/word-list.js). Not public yet (WORDS_PUBLIC): about half the words still show
-    // the community list's English in place of a Chinese meaning of our own.
+    // Words of the level as a study page (lib/word-list.js, site/word-list.js): every word usually
+    // listed for the level + the words its real tests asked that no list has, in the order to
+    // learn them — asked on real tests (most asked first), used by our practice questions, the
+    // rest — in groups of 20. Reading and meaning are in the HTML; the definition in Japanese
+    // and the example of each word go to dist/quiz/wx/{lv}-{chunk}.{lang}.json (WL_CH words a
+    // file, in study order), and dist/quiz/{lv}-wl.{lang}.json = { word: [reading, meaning] } is
+    // for the pages that show a word started here (its progress entry carries neither).
+    // Not public yet (WORDS_PUBLIC).
     {
-      const WL = levelWords(lv), n = WL.length, askedN = WL.filter((x) => x.n).length, testOnly = WL.filter((x) => x.src === "test").length, noZh = WL.filter((x) => x.nozh).length;
+      const TIERS = studyTiers(lv), WL = TIERS.flat(), n = WL.length, askedN = TIERS[0].length, testOnly = WL.filter((x) => x.src === "test").length, noZh = WL.filter((x) => x.nozh).length;
+      const WL_CH = 200, WL_G = 20;
       const num = (x) => x.toLocaleString("en-US");
       const wEsc = (x) => String(x == null ? "" : x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       const meta = {
-        en: { title: `JLPT ${level} Word List — All ${num(n)} Words with Readings and Meanings`,
-          desc: `The full JLPT ${level} vocabulary list: ${num(n)} words in kana order with reading and meaning, and the ${num(askedN)} that real ${level} tests have asked marked. Search it, hide the readings to test yourself, save words to review.`,
-          h1: `JLPT ${level} Word List`, crumb: `${level} Word list`,
-          lead: `${num(n)} words. The ${num(askedN)} that real tests have asked are marked.`,
-          more: `Every word usually listed for ${level}, ${num(n - testOnly)} in all, plus ${num(testOnly)} that real ${level} tests asked and no list has. They are in kana order; the last column says how often a word came up in the vocabulary section of the 2010–2026 tests. Add the ones you don't know to your word list and they come back for review after 1, 3, 7, 14 and 30 days.`,
+        en: { title: `JLPT ${level} Vocabulary — ${num(n)} Words in Study Order, with Examples`,
+          desc: `All ${num(n)} JLPT ${level} words in the order to learn them: the ${num(askedN)} that real tests asked first, in groups of 20. Each has its reading, meaning, a definition in easy Japanese and an example sentence. Learn a few a day; they come back for review.`,
+          h1: `JLPT ${level} Words`, crumb: `${level} Words`,
+          lead: `${num(n)} words in groups of 20, the ${num(askedN)} that real tests asked first.`,
           nav: navLinks(wlId, true) },
-        zh: { title: `JLPT ${level} 单词表 - 全部 ${num(n)} 个词：读音、意思、真题考过几次`,
-          desc: `JLPT ${level} 完整单词表：${num(n)} 个词按五十音排列，有读音和意思，标出真题考过的 ${num(askedN)} 个。可以搜索、遮住读音自测，不认识的词加入生词本复习。`,
-          h1: `JLPT ${level} 单词表`, crumb: `${level} 单词表`,
-          lead: `共 ${num(n)} 个词，其中 ${num(askedN)} 个真题考过，已经标出来。`,
-          more: `通行 ${level} 词表里的 ${num(n - testOnly)} 个词，加上 ${level} 真题考过、词表里没有的 ${num(testOnly)} 个，按五十音排列。最后一栏是这个词在 2010–2026 年真题文字词汇部分考过几次。不认识的词加入生词本，之后按 1、3、7、14、30 天的间隔复习。`,
+        zh: { title: `JLPT ${level} 单词 - ${num(n)} 个词按考频分组背，有例句和日文释义`,
+          desc: `JLPT ${level} 的 ${num(n)} 个词，按该先学哪些排好：真题考过的 ${num(askedN)} 个在最前面，每 20 个一组。每个词有读音、意思、日文释义和例句。每天学几个，到日子自动回来复习。`,
+          h1: `JLPT ${level} 单词`, crumb: `${level} 单词`,
+          lead: `共 ${num(n)} 个词，每 20 个一组，真题考过的 ${num(askedN)} 个排在最前面。`,
           nav: navLinks(wlId, false) },
       };
-      const wlCss = `<style>.wl-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 .6rem;align-items:center}.wl-tools button{font:inherit;font-size:.85rem;padding:.3rem .8rem;border-radius:14px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer;white-space:nowrap}.wl-tools button[aria-pressed=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
-#wl-q{flex:1 1 12rem;min-width:9rem;font:inherit;font-size:.9rem;padding:.35rem .7rem;border-radius:8px;border:1px solid var(--border,#ccc);background:var(--surface-2,transparent);color:inherit}.wl-sep{flex-basis:100%;height:0}
-.wl-idx{display:flex;flex-wrap:wrap;gap:.3rem;margin:.4rem 0 .8rem}.wl-idx a{display:inline-flex;align-items:center;justify-content:center;min-width:2.3rem;height:2.1rem;padding:0 .3rem;border-radius:7px;border:1px solid var(--border,#ccc);color:inherit;text-decoration:none;font-size:1rem}.wl-idx a small{font-size:.68rem;color:var(--text-muted);margin-left:.25rem}.wl-idx a:hover{background:var(--ui-soft)}.wl-idx a.wl-cur{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-idx a.wl-cur small{color:inherit}.wl-idx a.wl-none{opacity:.35;pointer-events:none}
-.wl-pg{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;margin:.6rem 0;min-height:2rem}.wl-pg button{font:inherit;font-size:.85rem;min-width:2.2rem;padding:.25rem .55rem;border-radius:7px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer}.wl-pg button:disabled{opacity:.4;cursor:default}.wl-pg span{font-size:.82rem;color:var(--text-muted);margin-left:.3rem}
-.wl-t{width:100%}.wl-t td,.wl-t th{vertical-align:top}.wl-t td:nth-child(1){font-size:1.12rem;white-space:nowrap}.wl-t td:nth-child(1) small{display:block;font-size:.78rem;color:var(--text-muted)}.wl-t td:nth-child(2){white-space:nowrap;color:var(--text-muted)}.wl-t td:nth-child(4){white-space:nowrap;font-size:.82rem;color:var(--text-muted)}.wl-t td:nth-child(4) b{color:var(--text-strong);font-weight:600}
-.wl-e{color:var(--text-muted)}.wl-a{white-space:nowrap;text-align:right}.wl-add{font:inherit;font-size:.78rem;padding:.15rem .6rem;border-radius:14px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer}.wl-add[aria-pressed=true]{background:var(--ui-soft);border-color:transparent}
-#wl.wl-paged tr.wl-off{display:none}#wl.wl-hr td:nth-child(2){filter:blur(5px)}#wl.wl-hm td:nth-child(3){filter:blur(5px)}#wl.wl-hr tr:hover td:nth-child(2),#wl.wl-hm tr:hover td:nth-child(3){filter:none}tr.wl-hit{box-shadow:inset 3px 0 0 var(--ui)}tr.wl-ok td:nth-child(-n+3){opacity:.55}
-#wl-empty{color:var(--text-muted);text-align:center;padding:2rem 0}.wl-note{font-size:.85rem;color:var(--text-muted);background:var(--chip-bg);border-radius:8px;padding:.45rem .7rem;margin:.4rem 0}
-@media(max-width:600px){.wl-t td:nth-child(4),.wl-t th:nth-child(4){display:none}.wl-t td:nth-child(1){white-space:normal}}
-@media print{.wl-tools,.wl-idx,.wl-pg,.wl-a,.quiz-nav,#m-bar,.sidebar{display:none!important}.wl-t{font-size:10pt}#wl.wl-paged tr.wl-off{display:table-row!important}}</style>`;
-      const rowsOfG = {}; for (const x of WL) { const g = gojuonRow(x.r); rowsOfG[g] = (rowsOfG[g] || 0) + 1; }
+      const wlCss = `<style>#wl{margin-top:1rem}.wl-card{border:1px solid var(--border,#ccc);border-radius:12px;padding:1rem 1.1rem;background:var(--surface-2,transparent)}.wl-card p{margin:.55rem 0}.wl-intro{color:var(--text-muted);font-size:.92rem}
+.wl-prog{display:flex;height:8px;border-radius:4px;background:var(--chip-bg);overflow:hidden}.wl-prog i{display:block;height:100%;background:var(--ui)}.wl-prog i+i{opacity:.35}.wl-ps{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;font-size:.85rem;color:var(--text-muted)}.wl-ps b{color:var(--text-strong);font-size:1rem}.wl-td{font-size:1.02rem}
+.wl-btn{font:inherit;font-size:.9rem;line-height:1.3;padding:.45rem 1.1rem;border-radius:9px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer}.wl-btn.wl-main{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-btn.wl-big{font-size:1rem;padding:.6rem 1.6rem;min-width:11rem}.wl-btn.wl-sm{font-size:.8rem;padding:.25rem .8rem}.wl-btn small{display:block;font-size:.7rem;opacity:.75;font-weight:400}
+.wl-link{font:inherit;font-size:.85rem;background:none;border:0;color:var(--text-muted);cursor:pointer;padding:.2rem 0;white-space:nowrap}.wl-mut{color:var(--text-muted);font-size:.85rem}
+.wl-pace{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;font-size:.82rem;color:var(--text-muted);border-top:1px solid var(--border,#ddd);padding-top:.7rem;margin-top:.8rem!important}.wl-pace button{font:inherit;font-size:.82rem;min-width:2.3rem;padding:.2rem .5rem;border-radius:7px;border:1px solid var(--border,#ccc);background:transparent;color:inherit;cursor:pointer}.wl-pace button[aria-pressed=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-pace span:last-child{margin-left:.4rem}
+.wl-find{margin:1.4rem 0 .6rem}#wl-q{width:100%;box-sizing:border-box;font:inherit;font-size:.92rem;padding:.5rem .8rem;border-radius:9px;border:1px solid var(--border,#ccc);background:var(--surface-2,transparent);color:inherit}.wl-searching .wl-tier{display:none}
+.wl-tier{margin:1.1rem 0}.wl-tier>summary{cursor:pointer;font-weight:600;font-size:1.05rem;padding:.3rem 0}.wl-tier>summary small{font-weight:400;color:var(--text-muted);font-size:.82rem;margin-left:.5rem}
+.wl-us{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.6rem,1fr));gap:.5rem;margin-top:.6rem}.wl-u{border:1px solid var(--border,#ccc);border-radius:10px;overflow:hidden;min-width:0}
+.wl-u>summary{list-style:none;cursor:pointer;padding:.5rem .65rem .5rem}.wl-u>summary::-webkit-details-marker{display:none}.wl-u>summary b{font-size:.76rem;color:var(--text-muted);font-weight:500;display:block}.wl-u>summary span{display:block;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wl-u>summary::after{content:"";display:block;height:3px;margin-top:.4rem;border-radius:2px;background:linear-gradient(90deg,var(--ui) var(--p,0%),var(--ui-soft) var(--p,0%),var(--ui-soft) var(--q,0%),var(--chip-bg) var(--q,0%))}.wl-u.wl-done>summary b::after{content:" ✓"}.wl-u[open]{grid-column:1/-1}.wl-u:hover{border-color:var(--ui)}
+.wl-ws{list-style:none;margin:0;padding:0}.wl-ws li{display:grid;grid-template-columns:minmax(5.5rem,auto) minmax(5rem,auto) 1fr auto;gap:.1rem .9rem;align-items:baseline;padding:.5rem .7rem;border-top:1px solid var(--border,#e5e5e5);cursor:pointer;margin:0}
+.wl-ws li>b{font-size:1.1rem;font-weight:500}.wl-ws li>i{font-style:normal;color:var(--text-muted);font-size:.88rem}.wl-ws li>span{font-size:.9rem}.wl-ws li>em{font-style:normal;font-size:.75rem;color:var(--text-muted);white-space:nowrap}
+.wl-ws li.s1>b::after{content:"";display:inline-block;width:.42rem;height:.42rem;border-radius:50%;background:var(--ui);opacity:.5;margin-left:.4rem;vertical-align:middle}.wl-ws li.s2>b::after{content:"✓";font-size:.75rem;color:var(--text-muted);margin-left:.35rem}.wl-ws li.s2>span{color:var(--text-muted)}
+.wl-d{grid-column:1/-1;padding:.4rem 0 .2rem;cursor:default}.wl-d p{margin:.3rem 0}.wl-ua{margin:0;padding:.7rem;border-top:1px solid var(--border,#e5e5e5)}#wl-res .wl-ws{border:1px solid var(--border,#ccc);border-radius:10px}#wl-res .wl-ws li:first-child{border-top:0}
+#wl.wl-running #wl-top,#wl.wl-running #wl-list{display:none}.wl-rh{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.7rem;font-size:.85rem;color:var(--text-muted)}.wl-steps{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}.wl-steps li{padding:.15rem .6rem;border-radius:12px;background:var(--chip-bg);font-size:.78rem;margin:0}.wl-steps li.on{background:var(--ui);color:var(--ui-on)}.wl-steps li.done{opacity:.55}
+.wl-c{border:1px solid var(--border,#ccc);border-radius:14px;padding:1.6rem 1.2rem;text-align:center;min-height:17rem;display:flex;flex-direction:column;justify-content:center}.wl-c p{margin:.35rem 0}.wl-cw{font-size:2.3rem;line-height:1.6;font-weight:500}.wl-cw rt{font-size:.9rem;color:var(--text-muted);font-weight:400}.wl-cm{font-size:1.1rem}.wl-cj{font-size:.95rem;color:var(--text-muted)}
+.wl-ce{margin-top:.7rem!important;padding-top:.7rem;border-top:1px dashed var(--border,#ddd)}.wl-ce span{display:block}.wl-ce span[lang]{font-size:1.08rem}.wl-ct{font-size:.86rem;color:var(--text-muted)}#wl b.cl{color:var(--accent);font-weight:700}.wl-cn{font-size:.78rem;color:var(--text-muted)}
+.wl-ca{display:flex;gap:.5rem;justify-content:center;margin-top:1rem}.wl-ca .wl-btn{flex:1 1 0;max-width:10rem}.wl-d .wl-ce{border:0;padding:0;margin:.3rem 0!important}
+.wl-cpre{text-align:left;justify-content:flex-start}.wl-ph{font-size:1.1rem;font-weight:600}.wl-pre{list-style:none;margin:.5rem 0;padding:0}.wl-pre li{margin:0}.wl-pre button{display:grid;grid-template-columns:minmax(5rem,auto) minmax(4.5rem,auto) 1fr auto;gap:.1rem .8rem;align-items:baseline;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-top:1px solid var(--border,#e5e5e5);padding:.55rem .2rem;cursor:pointer}
+.wl-pre b{font-size:1.1rem;font-weight:500}.wl-pre i{font-style:normal;font-size:.86rem;color:var(--text-muted)}.wl-pre span{font-size:.9rem}.wl-pre em{font-style:normal;font-size:.75rem;padding:.1rem .55rem;border-radius:12px;border:1px solid var(--border,#ccc);color:var(--text-muted);white-space:nowrap}
+.wl-pre button[aria-pressed=true] b,.wl-pre button[aria-pressed=true] span,.wl-pre button[aria-pressed=true] i{text-decoration:line-through;opacity:.5}.wl-pre button[aria-pressed=true] em{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-cpre>p:last-child{text-align:center;margin-top:.8rem}
+.wl-sum{font-size:1.05rem}.wl-ea{display:flex;gap:.6rem;justify-content:center;margin-top:1rem!important}
+@media(max-width:600px){.wl-ws li,.wl-pre button{grid-template-columns:auto 1fr auto}.wl-ws li>span,.wl-pre span{grid-column:1/-1;grid-row:2}.wl-cw{font-size:2rem}.wl-us{grid-template-columns:repeat(auto-fill,minmax(7.2rem,1fr))}.wl-rh .wl-steps li:not(.on){display:none}.wl-c{padding:1.2rem .8rem}}</style>`;
+      // details of every word, in study order: the definition and the example with furigana
+      const wx = [];
+      let forced = 0;
+      for (const x of WL) {
+        const ja = x.ja ? fixReadings(await furiganaText(kuro, x.ja)) : "";
+        let ex = "";
+        if (x.ex && x.ex.ja) {
+          const marked = (x.ex.ja.match(/\*\*(.+?)\*\*/) || [])[1] || "";
+          const plain = markWord(fixReadings(await furiganaText(kuro, x.ex.ja.replace(/\*\*/g, ""))), marked);
+          ex = wordReading(plain, marked, x.w, x.r);
+          if (ex !== plain) forced++;
+        }
+        wx.push({ ja, ex, zh: (x.ex && x.ex.zh) || "", en: (x.ex && x.ex.en) || "" });
+      }
+      const wxDir = path.join(__dirname, "dist", "quiz", "wx");
+      fs.mkdirSync(wxDir, { recursive: true });
       for (const lang of PAGE_LANGS) {
         const en = lang.code !== "zh", m = meta[lang.code], v = langVariant(wlId, lang), t2 = (z, e) => (en ? e : z);
-        let lastG = "";
-        const tr = WL.map((x) => {
-          const g = gojuonRow(x.r), first = g !== lastG; lastG = g;
-          const mean = en ? x.en : (x.zh || x.en), asked = x.asked.map(([l, k]) => `${l === lv ? "" : l.toUpperCase() + " "}<b>×${k}</b>`).join(" ");
-          return `<tr data-g="${g}"${first ? ` id="wl-${g}"` : ""}${x.n ? ` data-n="${x.n}"` : ""}><td lang="ja">${wEsc(x.w)}${x.alt.length ? `<small>${x.alt.map(wEsc).join("・")}</small>` : ""}</td><td lang="ja">${x.r === x.w ? "" : wEsc(x.r)}</td><td${!en && x.nozh ? ' class="wl-e" lang="en"' : ""}>${wEsc(mean)}</td><td>${asked}</td></tr>`;
+        const mean = (x) => (en ? x.en : (x.zh || x.en));
+        for (let c = 0; c * WL_CH < n; c++) fs.writeFileSync(path.join(wxDir, `${lv}-${c}.${lang.code}.json`), JSON.stringify(wx.slice(c * WL_CH, (c + 1) * WL_CH).map((d) => [d.ja, d.ex, en ? d.en : d.zh])), "utf-8");
+        const dict = {}; for (const x of WL) if (!dict[x.w]) dict[x.w] = [x.r, mean(x)];
+        fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${lv}-wl.${lang.code}.json`), JSON.stringify(dict), "utf-8");
+        const li = (x, i) => `<li data-i="${i}"${x.n ? ` data-n="${x.n}"` : ""}${x.alt.length ? ` data-a="${wEsc(x.alt.join(" "))}"` : ""}><b lang="ja">${wEsc(x.w)}</b><i lang="ja">${x.r === x.w ? "" : wEsc(x.r)}</i><span>${wEsc(mean(x))}</span>${x.n ? `<em>×${x.n}</em>` : ""}</li>`;
+        const tierName = [
+          [t2("真题考过的词", "Asked on real tests"), t2("按考过的次数排，最常考的在前", "most asked first")],
+          [t2("练习题里用到的词", "Used in our practice questions"), ""],
+          [t2("词表里其余的词", "The rest of the list"), ""]];
+        let i0 = 0, u = 0;
+        const tiers = TIERS.map((T, ti) => {
+          if (!T.length) return "";
+          const groups = [];
+          for (let g = 0; g < T.length; g += WL_G) {
+            const xs = T.slice(g, g + WL_G); u++;
+            groups.push(`<details class="wl-u" id="u${u}" data-u="${u}"><summary><b>${t2(`第 ${u} 组`, `Group ${u}`)}</b><span lang="ja">${xs.slice(0, 3).map((x) => wEsc(x.w)).join("・")}</span></summary><ol class="wl-ws">${xs.map((x, k) => li(x, i0 + g + k)).join("")}</ol></details>`);
+          }
+          i0 += T.length;
+          return `<details class="wl-tier"${ti === 0 || !TIERS[0].length ? " open" : ""}><summary>${tierName[ti][0]}<small>${t2(`${num(T.length)} 个`, `${num(T.length)} words`)}${tierName[ti][1] ? " · " + tierName[ti][1] : ""}</small></summary><div class="wl-us">\n${groups.join("\n")}\n</div></details>`;
         }).join("\n");
-        const body = wlCss + `<div id="wl" data-lv="${lv}" data-en="${en ? 1 : 0}">
-<div class="wl-tools"><input id="wl-q" type="search" placeholder="${t2("搜索词、读音、意思", "Search word, reading, meaning")}" aria-label="${t2("搜索", "Search")}"><span class="wl-sep"></span>
-<button type="button" data-f="all" aria-pressed="true">${t2("全部", "All")} ${num(n)}</button><button type="button" data-f="t" aria-pressed="false">${t2("真题考过的", "Asked on a real test")} ${num(askedN)}</button><button type="button" data-f="in" aria-pressed="false">${t2("我的生词本里的", "In my word list")} <b id="wl-in">0</b></button>
-<button type="button" data-h="wl-hr" aria-pressed="false">${t2("遮住读音", "Hide readings")}</button><button type="button" data-h="wl-hm" aria-pressed="false">${t2("遮住意思", "Hide meanings")}</button></div>
-${!en && noZh ? `<p class="wl-note">还有 ${num(noZh)} 个词的中文意思没写完，暂时显示英文（灰色的那些）。</p>` : ""}
-<nav class="wl-idx" aria-label="${t2("五十音索引", "Kana index")}">${GOJUON.filter(([g]) => rowsOfG[g]).map(([g]) => `<a href="#wl-${g}" data-g="${g}" lang="ja">${g}<small>${rowsOfG[g]}</small></a>`).join("")}</nav>
-<div class="wl-pg"></div><div class="table-scroll"><table class="wl-t"><thead><tr><th>${t2("单词", "Word")}</th><th>${t2("读音", "Reading")}</th><th>${t2("意思", "Meaning")}</th><th>${t2("真题", "On tests")}</th><th class="wl-a"></th></tr></thead><tbody>
-${tr}
-</tbody></table></div><p id="wl-empty" hidden>${t2("没有符合的词。", "No words match.")}</p><div class="wl-pg"></div></div>
+        const body = wlCss + `<div id="wl" data-lv="${lv}" data-en="${en ? 1 : 0}" data-ch="${WL_CH}" data-base="${SITE_PATH}">
+<div id="wl-top"></div><div id="wl-run" hidden></div>
+<div id="wl-list"><div class="wl-find"><input id="wl-q" type="search" placeholder="${t2("查一个词：词、读音或意思", "Look a word up: word, reading or meaning")}" aria-label="${t2("搜索", "Search")}"></div><div id="wl-res" hidden></div>
+${tiers}
+</div></div>
 <script src="${SITE_PATH}word-list.js?v=${WL_JS_HASH}" defer></script>
-<section class="quiz-about"><h2>${t2("关于这份单词表", "About this list")}</h2>
-<p>${t2(`JLPT 从 2010 年起不再公布官方词表。这里的范围用的是通行的 ${level} 词表（Jonathan Waller 整理，<a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>，CC BY），一个词在几个级别都出现时算在最容易的那一级；另外加上 ${level} 真题考过、但词表里没有的词。释义是本站编写的。「真题」一栏来自本站整理的 2010–2026 年真题文字词汇部分：×2 表示考过 2 次，前面带级别的（如 N2 ×1）表示是在那一级的真题里考的。`, `The JLPT has published no official word list since 2010. The range here is the commonly used ${level} list (compiled by Jonathan Waller, <a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>, CC BY) — a word listed for several levels counts at the easiest — plus the words real ${level} tests asked that the list does not have. Meanings marked with a part of speech are written for this site; the others are the list's. The “On tests” column comes from the vocabulary sections of the 2010–2026 tests: ×2 = asked twice; a level in front (N2 ×1) = asked on that level's test.`)}</p>
-<p>${t2(`接着学：${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} 真题高频词</a>（带例句和朗读） · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} 词汇练习</a> · <a href="${SITE_PATH}words/">我的生词本</a>。`, `Next: ${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} tested words</a> (with example sentences and audio) · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} vocabulary practice</a> · <a href="${SITE_PATH}words/">my word list</a>.`)}</p></section>`;
+<section class="quiz-about"><h2>${t2("这些词是怎么排的", "How the words are ordered")}</h2>
+<p>${t2(`先学真题考过的 ${num(askedN)} 个（2010–2026 年 ${level} 真题的文字词汇部分，考得多的在前，×2 表示考过 2 次），再学本站练习题里用到的，最后是词表里其余的。同一段里的顺序是打乱的，免得一组全是あ开头的词。每个词有读音、意思、一句日文释义和一个例句；点一下词可以看。`, `First the ${num(askedN)} words that real tests asked (the vocabulary sections of the 2010–2026 ${level} tests, most asked first; ×2 = asked twice), then the ones our practice questions use, then the rest of the list. Inside a part the order is mixed, so a group is not twenty words starting with あ. Every word has its reading, meaning, a one-line definition in Japanese and an example; tap a word to see them.`)}</p>
+<p>${t2(`学过的词会在 1、3、7、14、30 天后回来复习，都记得就算掌握。进度存在这个浏览器里，登录后在各设备间同步，也会出现在<a href="${SITE_PATH}review/">今日复习</a>里。`, `A word you have learned comes back after 1, 3, 7, 14 and 30 days; remembered every time, it counts as learned. Progress is kept in this browser, synced across devices when you sign in, and is part of <a href="${SITE_PATH}review/">today's review</a>.`)}</p>
+<p>${t2(`JLPT 从 2010 年起不再公布官方词表。范围用的是通行的 ${level} 词表（Jonathan Waller 整理，<a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>，CC BY），共 ${num(n - testOnly)} 个，一个词在几个级别都出现时算在最容易的那一级；另外加上 ${level} 真题考过、词表里没有的 ${num(testOnly)} 个。释义和例句是本站编写的。`, `The JLPT has published no official word list since 2010. The range is the commonly used ${level} list (compiled by Jonathan Waller, <a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>, CC BY), ${num(n - testOnly)} words — a word listed for several levels counts at the easiest — plus ${num(testOnly)} that real ${level} tests asked and the list does not have. Meanings and examples are written for this site.`)}</p>
+<p>${t2(`接着学：${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} 真题高频词</a>（带朗读） · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} 词汇练习</a> · <a href="${SITE_PATH}words/">我的生词本</a>。`, `Next: ${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} tested words</a> (read aloud) · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} vocabulary practice</a> · <a href="${SITE_PATH}words/">my word list</a>.`)}</p></section>`;
         const schema = JSON.stringify([
           { "@context": "https://schema.org", "@type": "LearningResource", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans",
             educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, learningResourceType: "Vocabulary list",
@@ -6703,7 +6768,7 @@ ${tr}
         writeLangPage(wlId, lang, localizePage(renderQuiz(lang, { ...m, body, schema, noindex: !WORDS_PUBLIC }, v, level, null), lang, localizedPageIds));
       }
       if (WORDS_PUBLIC) quizPageIds.push(wlId);
-      console.log(`  Generated dist/${wlId}/ (${n} words, ${askedN} asked on tests, ${noZh} without a Chinese meaning${WORDS_PUBLIC ? "" : ", not public"})`);
+      console.log(`  Generated dist/${wlId}/ (${n} words: ${TIERS.map((t) => t.length).join(" / ")}; ${noZh} without a Chinese meaning; ${forced} example readings set from the word's own${WORDS_PUBLIC ? "" : "; not public"})`);
     }
     if (ARTICLE_LEVELS[lv] && ARTICLES.length) await writeArticlePages(level, { navLinks, renderQuiz });
     if (!mocks.length) continue;

@@ -100,11 +100,19 @@
       ev('today_start', { w: R.w.length, g: R.g.length, q: qCount(R.q), how: was ? 'resume' : more ? 'more' : 'new' });
       RUN = { P: P, list: R.w.map(function (k) { return { w: k }; }).concat(R.g.map(function (c) { return { g: c[0], lv: c[1] }; })), i: 0, flip: false, again: {} };
       var lvs = {}; R.g.forEach(function (c) { lvs[c[1]] = 1; });
-      return loadFull(Object.keys(lvs)).then(function () {
+      var wl = {}, W0 = state().words; R.w.forEach(function (k) { var x = W0[k]; if (x && !x.m && /^n[1-5]$/.test(x.lv || '')) wl[x.lv] = 1; });
+      return Promise.all([loadFull(Object.keys(lvs)), loadWl(Object.keys(wl))]).then(function () {
         RUN.list = RUN.list.filter(function (it) { return it.w || (FULL[it.lv] && FULL[it.lv][it.g]); });
         card(true);
       });
     });
+  }
+  // a word started on a level's page (/n3-words/) keeps no reading or meaning in the progress: they are in quiz/{lv}-wl.{lang}.json
+  var WLX = {};
+  function loadWl(lvs) {
+    return Promise.all(lvs.map(function (l) {
+      return fetch(app.getAttribute('data-cards').replace('{lv}-cards', l + '-wl.' + (EN ? 'en' : 'zh'))).then(function (r) { return r.json(); }).then(function (d) { for (var k in d) if (!WLX[k]) WLX[k] = d[k]; }).catch(function () {});
+    }));
   }
   function loadFull(lvs) {
     return Promise.all(lvs.filter(function (l) { return !FULL[l]; }).map(function (l) {
@@ -124,7 +132,7 @@
     var flipBtn = function (hint) { return '<p><button type="button" class="wb-btn wb-primary wb-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wb-muted">' + hint + '</p>'; };
     var acts = function (xs, main) { return '<div class="wb-card-acts">' + xs.map(function (l, i) { return '<button type="button" class="wb-btn' + (i === main ? ' wb-primary' : '') + '" data-act="grade" data-g="' + i + '">' + l + ' <kbd>' + (i + 1) + '</kbd></button>'; }).join('') + '</div>'; };
     if (it.w) {
-      var x = state().words[it.w] || {};
+      var x = state().words[it.w] || {}, wx = WLX[it.w]; if (!x.m && wx) x = { r: wx[0], m: wx[1], o: x.o };
       h += '<p class="wb-card-w" lang="ja">' + (RUN.flip ? ruby(it.w, x.r) : esc(it.w)) + '</p>' + (!RUN.flip ? flipBtn(t('先想想读音和意思', 'Recall the reading and meaning first')) :
         '<p class="wb-card-m">' + esc(x.m || '') + '</p>' + (x.o ? '<p class="wb-muted wb-card-o">' + t('词源：', 'Origin: ') + esc(x.o) + '</p>' : '') + acts([t('忘了', 'Forgot'), t('记得', 'Remembered'), t('太简单', 'Too easy')], 1));
     } else {
