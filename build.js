@@ -28,7 +28,7 @@ const EXT_STORE_URL = "";
 // The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows are SB_LEARN / SB_DRILL below.
 const SB_KINDS = [
-  { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
+  { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-words/", "单词表", "Word list"], ["{l}-vocabulary-list/", "真题高频词", "Tested words"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
   { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-grammar/", "练习题", "Questions"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
   { href: "{l}-listening/", zh: "听力", en: "Listening", pages: [["{l}-listening/", "练习题", "Questions"], ["{l}-news-audio/", "新闻", "News"]] },
   { href: "{l}-reading/", zh: "阅读", en: "Reading", pages: [["{l}-reading/", "练习题", "Questions"], ["{l}-news/", "新闻", "News"]] },
@@ -51,8 +51,9 @@ const SB_LEARN = [
   // level overview lists every point already and links it under its table; it lights this row.
   [["{L}/", "语法课程", "Grammar lessons", "{l}-grammar-audio {L}_grammar_list jlpt-{l}-past-exam-grammar jlpt-{l}-key-grammar"]],
   // One row per skill, named skill first (owner, 2026-12-18: 语法 单词 听力 阅读) and by what there is to
-  // study, so they do not repeat 专项练习's 词汇 / 语法 / 听力 / 阅读. The kanji list is a tab of the word list.
-  [["{l}-vocabulary-list/", "单词表", "Word list", "{l}-kanji"]],
+  // study, so they do not repeat 专项练习's 词汇 / 语法 / 听力 / 阅读. The row opens the level's whole word list
+  // ({l}-words, 2026-12-18); the words real tests asked and the kanji list are tabs of it.
+  [["{l}-words/", "单词表", "Word list", "{l}-vocabulary-list {l}-kanji"]],
   [["{l}-news-audio/", "听力材料", "Listening: news"]],
   [["{l}-news/", "阅读材料", "Reading: news"]],
 ];
@@ -121,6 +122,10 @@ if(user)window.scrollTo(0,0)}
 document.documentElement.classList.add('gd-on');show();window.addEventListener('hashchange',function(){show(true)});
 document.addEventListener('DOMContentLoaded',function(){show()})})();`;
 const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
+// A level's whole word list (/n3-words/, lib/word-list.js). false = built, linked from the sidebar and the
+// vocabulary tabs, but noindex and out of the sitemap: set it once every word has a meaning of our own.
+const { levelWords, gojuonRow, GOJUON } = require("./lib/word-list");
+const WORDS_PUBLIC = false;
 const GUIDE_AT = {};
 for (const g of GUIDE_GROUPS) {
   for (const p of g.pages || GUIDE_LEVELS.flatMap((L) => g.levels.map((x) => [x[0].replace("{l}", L.toLowerCase()), `${L} ${x[1]}`, `${L}: ${x[2].toLowerCase()}`]))) {
@@ -1054,7 +1059,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
   // 2026-11-23): what readers open from the navigation, and from what kind of page.
   function kindOf(p) {
     var m;
-    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|grammar|kanji|mock-test|cards|grammar-audio|news-audio|news)\\/$/)) ? m[1]
+    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|words|grammar|kanji|mock-test|cards|grammar-audio|news-audio|news)\\/$/)) ? m[1]
       : /\\/jlpt-n[1-5]-past-exam-grammar\\/$/.test(p) ? 'past-exam-grammar' : /^\\/(zh\\/)?(words|my-grammar|my-notes|discuss|review|progress)\\/$/.test(p) ? p.replace(/^\\/(zh\\/)?|\\/$/g, '')
       : /\\/N[1-5]\\/$/.test(p) ? 'overview' : /_grammar_list\\/$/.test(p) ? 'checklist' : /^\\/(zh\\/)?(practice|listening|reading|vocabulary|mock-test|guides|grammar-audio)\\/$/.test(p) ? 'hub'
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
@@ -4249,7 +4254,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "progress", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(ARTICLE_LEVELS[l] ? [`${l}-news`, `${l}-news-audio`] : []), ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "progress", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, `${l}-words`, ...(ARTICLE_LEVELS[l] ? [`${l}-news`, `${l}-news-audio`] : []), ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -5493,6 +5498,9 @@ ${AI_SCRIPT}
   const VL_JS_HASH = require("crypto").createHash("md5").update(VL_JS).digest("hex").slice(0, 8);
   fs.mkdirSync(path.join(__dirname, "dist"), { recursive: true });
   fs.writeFileSync(path.join(__dirname, "dist", "vocab-list.js"), VL_JS, "utf-8");
+  const WL_JS = fs.readFileSync(path.join(__dirname, "site", "word-list.js"), "utf-8");
+  const WL_JS_HASH = require("crypto").createHash("md5").update(WL_JS).digest("hex").slice(0, 8);
+  fs.writeFileSync(path.join(__dirname, "dist", "word-list.js"), WL_JS, "utf-8");
   const gaEsc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   // `o` (vocabulary list pages): group(it) → { id, label, sub } instead of lessons,
   // itemHead(it, g) for the item's first line, tocLabel / groupMode / note texts.
@@ -6203,6 +6211,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
     const gaId = `${lv}-grammar-audio`, gaFile = path.join(__dirname, "questions", "grammar-audio", `${lv}.json`), hasGa = fs.existsSync(gaFile);
     const vlId = `${lv}-vocabulary-list`, vlFile = path.join(__dirname, "questions", "vocab-list", `${lv}.json`), hasVl = fs.existsSync(vlFile);
     const kjId = `${lv}-kanji`, kjFile = path.join(__dirname, "questions", "kanji", `${lv}.json`), hasKj = fs.existsSync(kjFile);
+    const wlId = `${lv}-words`;
     // A language whose track isn't made yet (tools/vocab-audio.py --lang=…) gets no page and no link.
     const vlLangs = hasVl ? Object.keys(JSON.parse(fs.readFileSync(vlFile, "utf-8")).tracks) : [];
     // The pages link to each other (when the other one exists).
@@ -6214,6 +6223,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       here !== cardsId && `<a href="${SITE_PATH}${cardsId}/">🗂 ${en ? "Grammar flashcards" : "语法卡片（在线背）"}</a>`,
       here !== gaId && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
       here !== vlId && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
+      here !== wlId && `<a href="${SITE_PATH}${wlId}/">🔤 ${en ? `All ${level} words` : `${level} 单词表`}</a>`,
       here !== kjId && hasKj && `<a href="${SITE_PATH}${kjId}/">漢 ${en ? `${level} kanji list` : `${level} 汉字表`}</a>`,
     ].filter(Boolean).join(" ");
     // 生词本 dictionary (build-words.js) in its own file, fetched on the first
@@ -6627,6 +6637,73 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       }
       quizPageIds.push(kjId);
       console.log(`  Generated dist/${kjId}/ (${n} kanji, ${tested} seen on the test)`);
+    }
+    // Word list: every word usually listed for the level + the words its real tests asked that no
+    // list has (lib/word-list.js). Not public yet (WORDS_PUBLIC): about half the words still show
+    // the community list's English in place of a Chinese meaning of our own.
+    {
+      const WL = levelWords(lv), n = WL.length, askedN = WL.filter((x) => x.n).length, testOnly = WL.filter((x) => x.src === "test").length, noZh = WL.filter((x) => x.nozh).length;
+      const num = (x) => x.toLocaleString("en-US");
+      const wEsc = (x) => String(x == null ? "" : x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      const meta = {
+        en: { title: `JLPT ${level} Word List — All ${num(n)} Words with Readings and Meanings`,
+          desc: `The full JLPT ${level} vocabulary list: ${num(n)} words in kana order with reading and meaning, and the ${num(askedN)} that real ${level} tests have asked marked. Search it, hide the readings to test yourself, save words to review.`,
+          h1: `JLPT ${level} Word List`, crumb: `${level} Word list`,
+          lead: `${num(n)} words. The ${num(askedN)} that real tests have asked are marked.`,
+          more: `Every word usually listed for ${level}, ${num(n - testOnly)} in all, plus ${num(testOnly)} that real ${level} tests asked and no list has. They are in kana order; the last column says how often a word came up in the vocabulary section of the 2010–2026 tests. Add the ones you don't know to your word list and they come back for review after 1, 3, 7, 14 and 30 days.`,
+          nav: navLinks(wlId, true) },
+        zh: { title: `JLPT ${level} 单词表 - 全部 ${num(n)} 个词：读音、意思、真题考过几次`,
+          desc: `JLPT ${level} 完整单词表：${num(n)} 个词按五十音排列，有读音和意思，标出真题考过的 ${num(askedN)} 个。可以搜索、遮住读音自测，不认识的词加入生词本复习。`,
+          h1: `JLPT ${level} 单词表`, crumb: `${level} 单词表`,
+          lead: `共 ${num(n)} 个词，其中 ${num(askedN)} 个真题考过，已经标出来。`,
+          more: `通行 ${level} 词表里的 ${num(n - testOnly)} 个词，加上 ${level} 真题考过、词表里没有的 ${num(testOnly)} 个，按五十音排列。最后一栏是这个词在 2010–2026 年真题文字词汇部分考过几次。不认识的词加入生词本，之后按 1、3、7、14、30 天的间隔复习。`,
+          nav: navLinks(wlId, false) },
+      };
+      const wlCss = `<style>.wl-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 .6rem;align-items:center}.wl-tools button{font:inherit;font-size:.85rem;padding:.3rem .8rem;border-radius:14px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer;white-space:nowrap}.wl-tools button[aria-pressed=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
+#wl-q{flex:1 1 12rem;min-width:9rem;font:inherit;font-size:.9rem;padding:.35rem .7rem;border-radius:8px;border:1px solid var(--border,#ccc);background:var(--surface-2,transparent);color:inherit}.wl-sep{flex-basis:100%;height:0}
+.wl-idx{display:flex;flex-wrap:wrap;gap:.3rem;margin:.4rem 0 .8rem}.wl-idx a{display:inline-flex;align-items:center;justify-content:center;min-width:2.3rem;height:2.1rem;padding:0 .3rem;border-radius:7px;border:1px solid var(--border,#ccc);color:inherit;text-decoration:none;font-size:1rem}.wl-idx a small{font-size:.68rem;color:var(--text-muted);margin-left:.25rem}.wl-idx a:hover{background:var(--ui-soft)}.wl-idx a.wl-cur{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-idx a.wl-cur small{color:inherit}.wl-idx a.wl-none{opacity:.35;pointer-events:none}
+.wl-pg{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;margin:.6rem 0;min-height:2rem}.wl-pg button{font:inherit;font-size:.85rem;min-width:2.2rem;padding:.25rem .55rem;border-radius:7px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer}.wl-pg button:disabled{opacity:.4;cursor:default}.wl-pg span{font-size:.82rem;color:var(--text-muted);margin-left:.3rem}
+.wl-t{width:100%}.wl-t td,.wl-t th{vertical-align:top}.wl-t td:nth-child(1){font-size:1.12rem;white-space:nowrap}.wl-t td:nth-child(1) small{display:block;font-size:.78rem;color:var(--text-muted)}.wl-t td:nth-child(2){white-space:nowrap;color:var(--text-muted)}.wl-t td:nth-child(4){white-space:nowrap;font-size:.82rem;color:var(--text-muted)}.wl-t td:nth-child(4) b{color:var(--text-strong);font-weight:600}
+.wl-e{color:var(--text-muted)}.wl-a{white-space:nowrap;text-align:right}.wl-add{font:inherit;font-size:.78rem;padding:.15rem .6rem;border-radius:14px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer}.wl-add[aria-pressed=true]{background:var(--ui-soft);border-color:transparent}
+#wl.wl-paged tr.wl-off{display:none}#wl.wl-hr td:nth-child(2){filter:blur(5px)}#wl.wl-hm td:nth-child(3){filter:blur(5px)}#wl.wl-hr tr:hover td:nth-child(2),#wl.wl-hm tr:hover td:nth-child(3){filter:none}tr.wl-hit{box-shadow:inset 3px 0 0 var(--ui)}tr.wl-ok td:nth-child(-n+3){opacity:.55}
+#wl-empty{color:var(--text-muted);text-align:center;padding:2rem 0}.wl-note{font-size:.85rem;color:var(--text-muted);background:var(--chip-bg);border-radius:8px;padding:.45rem .7rem;margin:.4rem 0}
+@media(max-width:600px){.wl-t td:nth-child(4),.wl-t th:nth-child(4){display:none}.wl-t td:nth-child(1){white-space:normal}}
+@media print{.wl-tools,.wl-idx,.wl-pg,.wl-a,.quiz-nav,#m-bar,.sidebar{display:none!important}.wl-t{font-size:10pt}#wl.wl-paged tr.wl-off{display:table-row!important}}</style>`;
+      const rowsOfG = {}; for (const x of WL) { const g = gojuonRow(x.r); rowsOfG[g] = (rowsOfG[g] || 0) + 1; }
+      for (const lang of PAGE_LANGS) {
+        const en = lang.code !== "zh", m = meta[lang.code], v = langVariant(wlId, lang), t2 = (z, e) => (en ? e : z);
+        let lastG = "";
+        const tr = WL.map((x) => {
+          const g = gojuonRow(x.r), first = g !== lastG; lastG = g;
+          const mean = en ? x.en : (x.zh || x.en), asked = x.asked.map(([l, k]) => `${l === lv ? "" : l.toUpperCase() + " "}<b>×${k}</b>`).join(" ");
+          return `<tr data-g="${g}"${first ? ` id="wl-${g}"` : ""}${x.n ? ` data-n="${x.n}"` : ""}><td lang="ja">${wEsc(x.w)}${x.alt.length ? `<small>${x.alt.map(wEsc).join("・")}</small>` : ""}</td><td lang="ja">${x.r === x.w ? "" : wEsc(x.r)}</td><td${!en && x.nozh ? ' class="wl-e" lang="en"' : ""}>${wEsc(mean)}</td><td>${asked}</td></tr>`;
+        }).join("\n");
+        const body = wlCss + `<div id="wl" data-lv="${lv}" data-en="${en ? 1 : 0}">
+<div class="wl-tools"><input id="wl-q" type="search" placeholder="${t2("搜索词、读音、意思", "Search word, reading, meaning")}" aria-label="${t2("搜索", "Search")}"><span class="wl-sep"></span>
+<button type="button" data-f="all" aria-pressed="true">${t2("全部", "All")} ${num(n)}</button><button type="button" data-f="t" aria-pressed="false">${t2("真题考过的", "Asked on a real test")} ${num(askedN)}</button><button type="button" data-f="in" aria-pressed="false">${t2("我的生词本里的", "In my word list")} <b id="wl-in">0</b></button>
+<button type="button" data-h="wl-hr" aria-pressed="false">${t2("遮住读音", "Hide readings")}</button><button type="button" data-h="wl-hm" aria-pressed="false">${t2("遮住意思", "Hide meanings")}</button></div>
+${!en && noZh ? `<p class="wl-note">还有 ${num(noZh)} 个词的中文意思没写完，暂时显示英文（灰色的那些）。</p>` : ""}
+<nav class="wl-idx" aria-label="${t2("五十音索引", "Kana index")}">${GOJUON.filter(([g]) => rowsOfG[g]).map(([g]) => `<a href="#wl-${g}" data-g="${g}" lang="ja">${g}<small>${rowsOfG[g]}</small></a>`).join("")}</nav>
+<div class="wl-pg"></div><div class="table-scroll"><table class="wl-t"><thead><tr><th>${t2("单词", "Word")}</th><th>${t2("读音", "Reading")}</th><th>${t2("意思", "Meaning")}</th><th>${t2("真题", "On tests")}</th><th class="wl-a"></th></tr></thead><tbody>
+${tr}
+</tbody></table></div><p id="wl-empty" hidden>${t2("没有符合的词。", "No words match.")}</p><div class="wl-pg"></div></div>
+<script src="${SITE_PATH}word-list.js?v=${WL_JS_HASH}" defer></script>
+<section class="quiz-about"><h2>${t2("关于这份单词表", "About this list")}</h2>
+<p>${t2(`JLPT 从 2010 年起不再公布官方词表。这里的范围用的是通行的 ${level} 词表（Jonathan Waller 整理，<a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>，CC BY），一个词在几个级别都出现时算在最容易的那一级；另外加上 ${level} 真题考过、但词表里没有的词。释义是本站编写的。「真题」一栏来自本站整理的 2010–2026 年真题文字词汇部分：×2 表示考过 2 次，前面带级别的（如 N2 ×1）表示是在那一级的真题里考的。`, `The JLPT has published no official word list since 2010. The range here is the commonly used ${level} list (compiled by Jonathan Waller, <a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>, CC BY) — a word listed for several levels counts at the easiest — plus the words real ${level} tests asked that the list does not have. Meanings marked with a part of speech are written for this site; the others are the list's. The “On tests” column comes from the vocabulary sections of the 2010–2026 tests: ×2 = asked twice; a level in front (N2 ×1) = asked on that level's test.`)}</p>
+<p>${t2(`接着学：${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} 真题高频词</a>（带例句和朗读） · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} 词汇练习</a> · <a href="${SITE_PATH}words/">我的生词本</a>。`, `Next: ${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} tested words</a> (with example sentences and audio) · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} vocabulary practice</a> · <a href="${SITE_PATH}words/">my word list</a>.`)}</p></section>`;
+        const schema = JSON.stringify([
+          { "@context": "https://schema.org", "@type": "LearningResource", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans",
+            educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, learningResourceType: "Vocabulary list",
+            about: { "@type": "Thing", name: "Japanese vocabulary" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
+          { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+            { "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE },
+            { "@type": "ListItem", position: 2, name: level, item: `${SITE}${level}/` },
+            { "@type": "ListItem", position: 3, name: m.crumb, item: v.url }] },
+        ]).replace(/</g, "\\u003c");
+        writeLangPage(wlId, lang, localizePage(renderQuiz(lang, { ...m, body, schema, noindex: !WORDS_PUBLIC }, v, level, null), lang, localizedPageIds));
+      }
+      if (WORDS_PUBLIC) quizPageIds.push(wlId);
+      console.log(`  Generated dist/${wlId}/ (${n} words, ${askedN} asked on tests, ${noZh} without a Chinese meaning${WORDS_PUBLIC ? "" : ", not public"})`);
     }
     if (ARTICLE_LEVELS[lv] && ARTICLES.length) await writeArticlePages(level, { navLinks, renderQuiz });
     if (!mocks.length) continue;
