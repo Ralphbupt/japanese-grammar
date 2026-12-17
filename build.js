@@ -213,6 +213,7 @@ const affLessonCard = () => `<aside class="aff" data-aff-card="lesson"><div clas
 // list pages, under a lesson (listenLine) and on a finished practice set (quiz.js
 // reads #quiz-app data-listen). A vocabulary page exists per language only once its
 // track is made (questions/vocab-list/{lv}.json "tracks"). GA listen_link {el, to}.
+// "news" = the level has news stories: a finished set with reading or listening in it links them.
 const listenPages = (level) => {
   const lv = String(level || "").toLowerCase();
   if (!/^n[1-5]$/.test(lv)) return { ga: false, vl: [] };
@@ -220,7 +221,7 @@ const listenPages = (level) => {
   try { vl = Object.keys(JSON.parse(fs.readFileSync(path.join(__dirname, "questions", "vocab-list", `${lv}.json`), "utf-8")).tracks || {}); } catch (e) {}
   return { ga: fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${lv}.json`)), vl };
 };
-const listenAttr = (level) => { const p = listenPages(level); return [p.ga && "ga", ...p.vl.filter((l) => l !== "ja").map((l) => "vl-" + l)].filter(Boolean).join(" "); };
+const listenAttr = (level) => { const p = listenPages(level), lv = String(level || "").toLowerCase(); return [p.ga && "ga", ARTICLE_LEVELS[lv] && fs.existsSync(path.join(__dirname, "questions", "articles")) && "news", ...p.vl.filter((l) => l !== "ja").map((l) => "vl-" + l)].filter(Boolean).join(" "); };
 const listenLine = (level) => {
   const p = listenPages(level), lv = String(level || "").toLowerCase();
   const side = (lang) => [

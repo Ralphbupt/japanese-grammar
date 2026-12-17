@@ -1644,6 +1644,18 @@
     if (have.indexOf('vl-' + (EN ? 'en' : 'zh')) >= 0) out.push('<a href="' + base + lv + '-vocabulary-list/" data-listen="vl" data-where="result">' + t(LEVEL + ' 词汇听读（真题考过的词）', LEVEL + ' vocabulary audio (words the real tests used)') + '</a>');
     return out.length ? '<p class="q-podcast q-listen">' + ICO_EAR + t('通勤、走路时也能学：', 'Study on the go: ') + out.join(' · ') + '</p>' : '';
   }
+  // The level's news stories (2026-12-18), after a set with reading or listening in it: most
+  // readers start a set straight away and never see the tab at the top of the page.
+  function newsLink(audio) {
+    var lv = String(LEVEL || '').toLowerCase();
+    if ((' ' + (app.getAttribute('data-listen') || '') + ' ').indexOf(' news ') < 0) return '';
+    return '<a href="' + (EN ? '/' : '/zh/') + lv + (audio ? '-news-audio/' : '-news/') + '" data-listen="' + (audio ? 'news-audio' : 'news') + '" data-where="result">' +
+      (audio ? t(LEVEL + ' 日语新闻，先听再对照文字', LEVEL + ' news: listen, then check the text') : t('一篇 ' + LEVEL + ' 日语新闻（有翻译，生词点一下就能查）', 'an ' + LEVEL + ' news story (translated, tap a word to look it up)')) + '</a>';
+  }
+  function newsLine() {
+    var a = newsLink(false);
+    return a ? '<p class="q-podcast">' + ICO_BOOK + t('接着读：', 'Read next: ') + a + '</p>' : '';
+  }
   function podcastLine() {
     var lv = /^N[45]$/.test(LEVEL || '') ? 'N5-N4' : 'N4-N3', lvTxt = lv.replace('-', '–');
     var utm = 'utm_source=jpnotes&utm_medium=web&utm_campaign=listening&utm_content=listening-result';
@@ -1652,6 +1664,9 @@
     var main = a(base + '?level=' + lv + '&' + utm, t('每天一则日语新闻（' + lvTxt + '，逐句讲解）', 'a Japanese news story every day (' + lvTxt + ', explained)'));
     var ja = a(base + 'nihongo/?' + utm, t('全日语的「日本語で聞くニュース」（N3–N2）', 'the all-Japanese 日本語で聞くニュース (N3–N2)'));
     var list = /^N[45]$/.test(LEVEL || '') ? main : /^N[12]$/.test(LEVEL || '') ? ja + t('，或', ', or ') + main : main + t('，或', ', or ') + ja;
+    var news = newsLink(true);
+    // With the stories on the site itself, one link to the podcast is enough.
+    if (news) list = news + t('，或播客：', ', or the podcast: ') + (/^N[12]$/.test(LEVEL || '') ? ja : main);
     return '<p class="q-podcast">' + ICO_EAR + t('继续练听力：', 'Keep listening: ') + list + '</p>';
   }
 
@@ -1778,6 +1793,7 @@
       (chal && spPool().length >= 8 ? '<button class="q-btn" data-act="sp-intro">⚡ ' + t('60 秒速答', '60-second sprint') + '</button>' : '') + '</div></div>';
     // After a set with listening in it, one quiet line pointing at the podcast's
     // episodes at this level (no pop-up, nothing in the way).
+    if (!MOCK && !PAST && res.some(function (r) { return groupOf(Q[r.id]) === 'dokkai'; })) h += newsLine();
     if (res.some(function (r) { return isCk(Q[r.id]); })) h += podcastLine();
     if (!chal && !MOCK && !PAST) h += listenLine();
     if (!chal && !MOCK && !PAST) h += '<p class="q-muted q-ask-line">' + t('有题没弄懂？', 'Stuck on one? ') + askLink(bad.length ? bad[0].id : '', 'result', t('去讨论区问问 →', 'Ask on the discussion board →')) + '</p>';
