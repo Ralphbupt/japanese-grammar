@@ -15,6 +15,10 @@
  * them from /quiz/{lv}-wl.{lang}.json. /words/ lists only the words saved by hand (no s).
  * Details (definition, example) come in chunks of data-ch words: /quiz/wx/{lv}-{c}.{lang}.json.
  * How many new words were started today: localStorage jp_wl_day { d, n3: 12 } (this browser).
+ * Audio (tools/word-audio.py): a clip of the word and one of its example, where the chunk has
+ * their ids (4th and 5th item) — played from data-audio + id + '.mp3'; the word is read by itself
+ * when its card shows the reading (switch 自动朗读, localStorage jp_wl_auto = '0' for off).
+ * GA wl_audio {k: w|x, auto} / wl_auto {on}.
  * GA wl_view {n, l, k} / wl_start {how, rev, fresh} / wl_known {n} / wl_finish {rev, fresh, min} /
  * wl_stop {step} / wl_pace {n} / wl_unit {u} / wl_word / wl_search; word_grade via = level. */
 (function () {
@@ -23,6 +27,21 @@
   var EN = box.getAttribute('data-en') === '1', lv = box.getAttribute('data-lv'), LV = lv.toUpperCase(), K = 'jp_quiz_v1';
   var CH = +box.getAttribute('data-ch') || 200, BASE = box.getAttribute('data-base') || '/', DAY = 864e5, WIV = [1, 3, 7, 14, 30], PACES = [5, 10, 20, 30];
   function t(z, e) { return EN ? e : z; }
+  // ---- audio ----
+  var AU = box.getAttribute('data-audio') || '', player = null, SPK = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  function autoOn() { try { return localStorage.getItem('jp_wl_auto') !== '0'; } catch (e) { return true; } }
+  function play(id, kind, auto) {
+    if (!AU || !id) return;
+    try {
+      if (player) player.pause();
+      player = new Audio(AU + id + '.mp3');
+      var p = player.play(); if (p && p.catch) p.catch(function () {});
+      if (!auto) ev('wl_audio', { k: kind, auto: 0 });
+    } catch (e) {}
+  }
+  function auBtn(id, kind, label) { return AU && id ? ' <button type="button" class="wl-au" data-act="au" data-a="' + id + '" data-k="' + kind + '" aria-label="' + label + '" title="' + label + '">' + SPK + '</button>' : ''; }
+  function wordAu(x) { var d = dx(x); return auBtn(d && d[3], 'w', t('读这个词', 'Hear the word')); }
+  function autoPlay(x) { var d = dx(x); if (d && d[3] && autoOn()) play(d[3], 'w', true); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ev(n, p) { try { if (window.gaEvent) { p = p || {}; p.level = LV; window.gaEvent(n, p); } } catch (x) {} }
   function ld() {
@@ -118,7 +137,7 @@
   function more(x) {      // under the meaning: the definition in Japanese, the example, how often it was asked
     var d = dx(x) || [];
     return (d[0] ? '<p class="wl-cj" lang="ja">' + d[0] + '</p>' : '') +
-      (d[1] ? '<p class="wl-ce"><span lang="ja">' + d[1] + '</span><span class="wl-ct">' + esc(d[2] || '') + '</span></p>' : '') + (x.n ? '<p class="wl-cn">' + t('真题考过 ' + x.n + ' 次', 'Asked ' + x.n + '× on real tests') + '</p>' : '');
+      (d[1] ? '<p class="wl-ce"><span lang="ja">' + d[1] + auBtn(d[4], 'x', t('读例句', 'Hear the example')) + '</span><span class="wl-ct">' + esc(d[2] || '') + '</span></p>' : '') + (x.n ? '<p class="wl-cn">' + t('真题考过 ' + x.n + ' 次', 'Asked ' + x.n + '× on real tests') + '</p>' : '');
   }
   function back(x) { return '<p class="wl-cm">' + esc(x.m) + '</p>' + more(x); }
 
@@ -139,13 +158,13 @@
     var names = [['rev', t('复习', 'Review')], ['pre', t('看新词', 'New words')], ['learn', t('学', 'Learn')], ['test', t('测', 'Recall')]], at = R.step === 'end' ? 9 : ['rev', 'pre', 'learn', 'test'].indexOf(R.step);
     return '<ol class="wl-steps">' + names.map(function (s, i) { return (s[0] === 'rev' && !R.nRev) || (s[0] !== 'rev' && !R.fresh.length) ? '' : '<li' + (i === at ? ' class="on"' : i < at ? ' class="done"' : '') + '>' + s[1] + '</li>'; }).join('') + '</ol>';
   }
-  function head(n, of) { return '<div class="wl-rh"><button type="button" class="wl-link" data-act="stop">‹ ' + t('先到这里', 'Stop here') + '</button>' + steps() + '<span>' + (of ? n + ' / ' + of : '') + '</span></div>'; }
+  function head(n, of) { return '<div class="wl-rh"><button type="button" class="wl-link" data-act="stop">‹ ' + t('先到这里', 'Stop here') + '</button>' + steps() + '<span>' + (AU ? '<button type="button" class="wl-link wl-auto" data-act="auto" aria-pressed="' + autoOn() + '" title="' + t('翻开单词时自动读一遍', 'Read each word aloud when it is shown') + '">' + SPK + t('自动', 'Auto') + '</button> ' : '') + (of ? n + ' / ' + of : '') + '</span></div>'; }
   function draw(toTop) {
     var h = '', x, s = R.step;
     if (s === 'rev') {
       if (R.i >= R.rev.length) { R.step = R.fresh.length ? 'pre' : 'end'; R.i = 0; R.flip = false; return draw(true); }
       x = R.rev[R.i]; var k = (live(x.w) || {}).k || 0;
-      h = head(R.i + 1, R.rev.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + (R.flip ? ruby(x.w, x.r) : esc(x.w)) + '</p>' + (!R.flip
+      h = head(R.i + 1, R.rev.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + (R.flip ? ruby(x.w, x.r) + wordAu(x) : esc(x.w)) + '</p>' + (!R.flip
         ? '<p><button type="button" class="wl-btn wl-main wl-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wl-mut">' + t('先想想读音和意思', 'Recall the reading and meaning first') + '</p>'
         : back(x) + '<div class="wl-ca"><button type="button" class="wl-btn" data-act="grade" data-g="0">' + t('忘了', 'Forgot') + '<small>' + t('明天', 'tomorrow') + '</small></button>' +
           '<button type="button" class="wl-btn wl-main" data-act="grade" data-g="1">' + t('记得', 'Remembered') + '<small>' + (k >= WIV.length ? t('掌握', 'learned') : t(WIV[k] + ' 天后', 'in ' + WIV[k] + ' d')) + '</small></button>' +
@@ -156,12 +175,12 @@
         '</ul><p><button type="button" class="wl-btn wl-main wl-big" data-act="learn">' + preLabel() + '</button></p></div>';
     } else if (s === 'learn') {
       x = R.learn[R.i];
-      h = head(R.i + 1, R.learn.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + '</p>' + back(x) +
+      h = head(R.i + 1, R.learn.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + wordAu(x) + '</p>' + back(x) +
         '<p><button type="button" class="wl-btn wl-main wl-big" data-act="next">' + (R.i + 1 < R.learn.length ? t('下一个', 'Next') : t('都看完了，测一测', 'All seen. Now recall them')) + '</button></p></div>';
     } else if (s === 'test') {
       if (R.i >= R.q.length) { R.step = 'end'; return draw(true); }
       x = R.q[R.i];
-      h = head(R.i + 1, R.q.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + (R.flip ? ruby(x.w, x.r) : esc(x.w)) + '</p>' + (!R.flip
+      h = head(R.i + 1, R.q.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + (R.flip ? ruby(x.w, x.r) + wordAu(x) : esc(x.w)) + '</p>' + (!R.flip
         ? '<p><button type="button" class="wl-btn wl-main wl-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wl-mut">' + t('不看提示，想想读音和意思', 'No hints: recall the reading and meaning') + '</p>'
         : back(x) + '<div class="wl-ca"><button type="button" class="wl-btn" data-act="grade" data-g="0">' + t('没想起来', 'Missed it') + '<small>' + t('这一轮最后再来', 'again at the end') + '</small></button>' +
           '<button type="button" class="wl-btn wl-main" data-act="grade" data-g="1">' + t('想起来了', 'Got it') + '<small>' + t('明天复习', 'review tomorrow') + '</small></button></div>') + '</div>';
@@ -174,6 +193,9 @@
         (left ? '<button type="button" class="wl-btn" data-act="more">' + t('再学 ' + pace() + ' 个', 'Learn ' + pace() + ' more') + '</button>' : '') + '<button type="button" class="wl-btn wl-main" data-act="done">' + t('好', 'OK') + '</button></p></div>';
     }
     run.innerHTML = h;
+    // the word is read once when its card first shows the reading
+    var sk = s + ':' + R.i + ':' + (R.flip ? 1 : 0);
+    if (x && (s === 'learn' || ((s === 'rev' || s === 'test') && R.flip)) && R.said !== sk) { R.said = sk; autoPlay(x); }
     if (toTop) { var y = run.getBoundingClientRect().top; if (y < 0 || y > innerHeight / 3) window.scrollTo(0, Math.max(0, scrollY + y - 70)); }
   }
   function preLabel() { var n = R.fresh.length - Object.keys(R.known).length; return n ? t('开始学这 ' + n + ' 个', 'Learn these ' + n) : t('都会了，下一步', 'I know them all'); }
@@ -227,7 +249,7 @@
     chunks([x], function () {
       if (li.querySelector('.wl-d')) return;
       var s = st(x), b = s === 0 ? ['ok', t('已经会了', 'I know it')] : s === 1 ? ['ok', t('掌握了', 'Learned')] : ['re', t('重新学', 'Learn again')];
-      li.insertAdjacentHTML('beforeend', '<div class="wl-d">' + more(x) + '<p><button type="button" class="wl-btn wl-sm" data-act="row-' + b[0] + '" data-i="' + x.i + '">' + b[1] + '</button>' +
+      li.insertAdjacentHTML('beforeend', '<div class="wl-d">' + (wordAu(x) ? '<p class="wl-dw">' + wordAu(x) + ' <span class="wl-mut">' + t('读音', 'Pronunciation') + '</span></p>' : '') + more(x) + '<p><button type="button" class="wl-btn wl-sm" data-act="row-' + b[0] + '" data-i="' + x.i + '">' + b[1] + '</button>' +
         (s === 0 ? '' : ' <span class="wl-mut">' + (s === 2 ? t('已掌握', 'Learned') : t('在学', 'Learning')) + '</span>') + '</p></div>');
       ev('wl_word', { n: x.n ? 1 : 0 });
     });
@@ -241,7 +263,9 @@
       else if (a === 'more') { R = null; start('more', dueList().slice(0, 80), freshList(pace())); }
       else if (a === 'unit') { var u = listBox.querySelector('.wl-u[data-u="' + b.getAttribute('data-u') + '"]'); ev('wl_unit', { u: +b.getAttribute('data-u') }); start('unit', [], uniq([].map.call(u.querySelectorAll('li'), function (li) { return WD[+li.getAttribute('data-i')]; }).filter(function (x) { return st(x) === 0; }))); }
       else if (a === 'row-ok' || a === 'row-re') { var x = WD[+b.getAttribute('data-i')]; setWord(x.w, a === 'row-ok' ? { ok: 1 } : { ok: 0, k: 0, due: Date.now() }); var rl = b.closest('li'), d = rl && rl.querySelector('.wl-d'); if (d) d.remove(); paint(); home(); }
+      else if (a === 'au') play(b.getAttribute('data-a'), b.getAttribute('data-k'));
       else if (!R) return;
+      else if (a === 'auto') { var on = !autoOn(); try { localStorage.setItem('jp_wl_auto', on ? '1' : '0'); } catch (x2) {} b.setAttribute('aria-pressed', on); if (!on && player) player.pause(); ev('wl_auto', { on: on ? 1 : 0 }); }
       else if (a === 'stop') stop();
       else if (a === 'done') stop(true);
       else if (a === 'flip') { R.flip = true; draw(); }
@@ -260,6 +284,7 @@
     if ((s === 'rev' || s === 'test') && !R.flip && sp) { e.preventDefault(); R.flip = true; draw(); }
     else if ((s === 'rev' || s === 'test') && R.flip && /^[123]$/.test(e.key) && (s === 'rev' || e.key !== '3')) { e.preventDefault(); grade(+e.key - 1); }
     else if (s === 'learn' && sp) { e.preventDefault(); next(); }
+    else if ((e.key === 'p' || e.key === 'P') && (s === 'learn' || R.flip)) { var pb = run.querySelector('.wl-cw .wl-au'); if (pb) { e.preventDefault(); pb.click(); } }
     else if (e.key === 'Escape') stop();
   });
   // one group open at a time; an opened group gets its button

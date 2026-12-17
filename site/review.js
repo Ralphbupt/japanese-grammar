@@ -111,7 +111,12 @@
     });
   }
   // a word started on a level's page (/n3-words/) keeps no reading or meaning in the progress: they are in quiz/{lv}-wl.{lang}.json
-  var WLX = {};
+  var WLX = {}, AUB = app.getAttribute('data-audio') || '', aup = null;
+  function say(id, auto) {
+    try { if (auto && localStorage.getItem('jp_wl_auto') === '0') return; } catch (e) {}
+    try { if (aup) aup.pause(); aup = new Audio(AUB + id + '.mp3'); var p = aup.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+  }
+  app.addEventListener('click', function (e) { var b = e.target.closest('.rv-au'); if (b) { e.stopPropagation(); say(b.getAttribute('data-au')); } });
   function loadWl(lvs) {
     return Promise.all(lvs.map(function (l) {
       return fetch(app.getAttribute('data-cards').replace('{lv}-cards', l + '-wl.' + (EN ? 'en' : 'zh'))).then(function (r) { return r.json(); }).then(function (d) { for (var k in d) if (!WLX[k]) WLX[k] = d[k]; }).catch(function () {});
@@ -136,7 +141,10 @@
     var acts = function (xs, main) { return '<div class="wb-card-acts">' + xs.map(function (l, i) { return '<button type="button" class="wb-btn' + (i === main ? ' wb-primary' : '') + '" data-act="grade" data-g="' + i + '">' + l + ' <kbd>' + (i + 1) + '</kbd></button>'; }).join('') + '</div>'; };
     if (it.w) {
       var x = state().words[it.w] || {}, wx = WLX[it.w]; if (!x.m && wx) x = { r: wx[0], m: wx[1], o: x.o };
-      h += '<p class="wb-card-w" lang="ja">' + (RUN.flip ? ruby(it.w, x.r) : esc(it.w)) + '</p>' + (!RUN.flip ? flipBtn(t('先想想读音和意思', 'Recall the reading and meaning first')) :
+      // a level word that has a clip (tools/word-audio.py): a speaker beside it, read once when the card is turned
+      var au = RUN.flip && AUB && wx && wx[2] && (!x.r || x.r === wx[0]) ? wx[2] : '';
+      if (au && RUN.said !== RUN.i) { RUN.said = RUN.i; say(au, true); }
+      h += '<p class="wb-card-w" lang="ja">' + (RUN.flip ? ruby(it.w, x.r) + (au ? ' <button type="button" class="rv-au" data-au="' + au + '" aria-label="' + t('读这个词', 'Hear the word') + '"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>' : '') : esc(it.w)) + '</p>' + (!RUN.flip ? flipBtn(t('先想想读音和意思', 'Recall the reading and meaning first')) :
         '<p class="wb-card-m">' + esc(x.m || '') + '</p>' + (x.o ? '<p class="wb-muted wb-card-o">' + t('词源：', 'Origin: ') + esc(x.o) + '</p>' : '') + acts([t('忘了', 'Forgot'), t('记得', 'Remembered'), t('太简单', 'Too easy')], 1));
     } else {
       var c = FULL[it.lv][it.g];

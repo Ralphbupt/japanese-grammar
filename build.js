@@ -6720,9 +6720,14 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 .wl-cpre{text-align:left;justify-content:flex-start}.wl-ph{font-size:1.1rem;font-weight:600}.wl-pre{list-style:none;margin:.5rem 0;padding:0}.wl-pre li{margin:0}.wl-pre button{display:grid;grid-template-columns:minmax(5rem,auto) minmax(4.5rem,auto) 1fr auto;gap:.1rem .8rem;align-items:baseline;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-top:1px solid var(--border,#e5e5e5);padding:.55rem .2rem;cursor:pointer}
 .wl-pre b{font-size:1.1rem;font-weight:500}.wl-pre i{font-style:normal;font-size:.86rem;color:var(--text-muted)}.wl-pre span{font-size:.9rem}.wl-pre em{font-style:normal;font-size:.75rem;padding:.1rem .55rem;border-radius:12px;border:1px solid var(--border,#ccc);color:var(--text-muted);white-space:nowrap}
 .wl-pre button[aria-pressed=true] b,.wl-pre button[aria-pressed=true] span,.wl-pre button[aria-pressed=true] i{text-decoration:line-through;opacity:.5}.wl-pre button[aria-pressed=true] em{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-cpre>p:last-child{text-align:center;margin-top:.8rem}
+.wl-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}.wl-au:hover{border-color:var(--ui);background:var(--ui-soft)}.wl-cw .wl-au{margin-left:.5rem}.wl-ce span[lang] .wl-au{width:1.7rem;height:1.7rem;margin-left:.3rem}.wl-ce span[lang] .wl-au svg{width:15px;height:15px}.wl-auto{display:inline-flex;align-items:center;gap:.25rem;vertical-align:middle;margin-right:.5rem}.wl-auto svg{width:15px;height:15px}.wl-auto[aria-pressed=false]{opacity:.45;text-decoration:line-through}.wl-dw{display:flex;align-items:center;gap:.4rem}
 .wl-sum{font-size:1.05rem}.wl-ea{display:flex;gap:.6rem;justify-content:center;margin-top:1rem!important}
 @media(max-width:600px){.wl-ws li,.wl-pre button{grid-template-columns:auto 1fr auto}.wl-ws li>span,.wl-pre span{grid-column:1/-1;grid-row:2}.wl-cw{font-size:2rem}.wl-us{grid-template-columns:repeat(auto-fill,minmax(7.2rem,1fr))}.wl-rh .wl-steps li:not(.on){display:none}.wl-c{padding:1.2rem .8rem}}</style>`;
       // details of every word, in study order: the definition and the example with furigana
+      // clips of the word and of its example, where they exist (tools/word-audio.py → R2 words/)
+      const wlAuP = path.join(__dirname, "questions", "word-list", "audio", `${lv}.json`);
+      const wlAu = fs.existsSync(wlAuP) ? JSON.parse(fs.readFileSync(wlAuP, "utf-8")) : {};
+      const auOf = (x) => wlAu[x.w + "|" + x.r] || [null, null];
       const wx = [];
       let forced = 0;
       for (const x of WL) {
@@ -6734,15 +6739,15 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
           ex = wordReading(plain, marked, x.w, x.r);
           if (ex !== plain) forced++;
         }
-        wx.push({ ja, ex, zh: (x.ex && x.ex.zh) || "", en: (x.ex && x.ex.en) || "" });
+        wx.push({ ja, ex, zh: (x.ex && x.ex.zh) || "", en: (x.ex && x.ex.en) || "", au: auOf(x) });
       }
       const wxDir = path.join(__dirname, "dist", "quiz", "wx");
       fs.mkdirSync(wxDir, { recursive: true });
       for (const lang of PAGE_LANGS) {
         const en = lang.code !== "zh", m = meta[lang.code], v = langVariant(wlId, lang), t2 = (z, e) => (en ? e : z);
         const mean = (x) => (en ? x.en : (x.zh || x.en));
-        for (let c = 0; c * WL_CH < n; c++) fs.writeFileSync(path.join(wxDir, `${lv}-${c}.${lang.code}.json`), JSON.stringify(wx.slice(c * WL_CH, (c + 1) * WL_CH).map((d) => [d.ja, d.ex, en ? d.en : d.zh])), "utf-8");
-        const dict = {}; for (const x of WL) if (!dict[x.w]) dict[x.w] = [x.r, mean(x)];
+        for (let c = 0; c * WL_CH < n; c++) fs.writeFileSync(path.join(wxDir, `${lv}-${c}.${lang.code}.json`), JSON.stringify(wx.slice(c * WL_CH, (c + 1) * WL_CH).map((d) => (d.au[0] || d.au[1] ? [d.ja, d.ex, en ? d.en : d.zh, d.au[0] || "", d.au[1] || ""] : [d.ja, d.ex, en ? d.en : d.zh]))), "utf-8");
+        const dict = {}; for (const x of WL) if (!dict[x.w]) dict[x.w] = auOf(x)[0] ? [x.r, mean(x), auOf(x)[0]] : [x.r, mean(x)];
         fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${lv}-wl.${lang.code}.json`), JSON.stringify(dict), "utf-8");
         const li = (x, i) => `<li data-i="${i}"${x.n ? ` data-n="${x.n}"` : ""}${x.alt.length ? ` data-a="${wEsc(x.alt.join(" "))}"` : ""}><b lang="ja">${wEsc(x.w)}</b><i lang="ja">${x.r === x.w ? "" : wEsc(x.r)}</i><span>${wEsc(mean(x))}</span>${x.n ? `<em>×${x.n}</em>` : ""}</li>`;
         const tierName = [
@@ -6760,7 +6765,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
           i0 += T.length;
           return `<details class="wl-tier"${ti === 0 || !TIERS[0].length ? " open" : ""}><summary>${tierName[ti][0]}<small>${t2(`${num(T.length)} 个`, `${num(T.length)} words`)}${tierName[ti][1] ? " · " + tierName[ti][1] : ""}</small></summary><div class="wl-us">\n${groups.join("\n")}\n</div></details>`;
         }).join("\n");
-        const body = wlCss + `<div id="wl" data-lv="${lv}" data-en="${en ? 1 : 0}" data-ch="${WL_CH}" data-base="${SITE_PATH}">
+        const body = wlCss + `<div id="wl" data-lv="${lv}" data-en="${en ? 1 : 0}" data-ch="${WL_CH}" data-base="${SITE_PATH}"${Object.keys(wlAu).length ? ` data-audio="${AUDIO_BASE}/words/"` : ""}>
 <div id="wl-top"></div><div id="wl-run" hidden></div>
 <div id="wl-list"><div class="wl-find"><input id="wl-q" type="search" placeholder="${t2("查一个词：词、读音或意思", "Look a word up: word, reading or meaning")}" aria-label="${t2("搜索", "Search")}"></div><div id="wl-res" hidden></div>
 ${tiers}
@@ -7525,12 +7530,12 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       zh: { title: "复习 - 错题、生词本、语法卡一页看完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法卡。", h1: "今日复习", crumb: "今日复习",
         lead: "到期的生词、语法卡和错题，一次做完。" },
     };
-    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}#wrong{scroll-margin-top:4.5rem}.rv-flash{animation:rvflash 1.4s ease-out}@keyframes rvflash{0%,35%{background:var(--ui-soft);box-shadow:0 0 0 .5rem var(--ui-soft)}100%{background:transparent;box-shadow:0 0 0 .5rem transparent}}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-h{font-size:1.15rem;margin:0 0 .4rem}.td-h small{font-weight:400;color:var(--text-muted)}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
+    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}.rv-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;margin-left:.4rem;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}#wrong{scroll-margin-top:4.5rem}.rv-flash{animation:rvflash 1.4s ease-out}@keyframes rvflash{0%,35%{background:var(--ui-soft);box-shadow:0 0 0 .5rem var(--ui-soft)}100%{background:transparent;box-shadow:0 0 0 .5rem transparent}}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-h{font-size:1.15rem;margin:0 0 .4rem}.td-h small{font-weight:400;color:var(--text-muted)}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("review", lang), m = rvMeta[lang.code];
       writeLangPage("review", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${mgCss}${rvCss}${wbSwitch("review", en)}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
+        body: `${wbCss}${mgCss}${rvCss}${wbSwitch("review", en)}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-audio="${AUDIO_BASE}/words/"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
