@@ -25,20 +25,13 @@ const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
 // The browser extension's Chrome Web Store listing. Empty = not published yet: /extension/ is
 // built but noindex, out of the sitemap and the footer, and says so instead of an install button.
 const EXT_STORE_URL = "";
-// What a level has, by skill — the way the test and its readers divide it (a collaborator's
-// outline, 2026-12-16). The sidebar shows the skills only, one row each; the pages of a skill that
-// has several (`pages`) switch between each other with a row of tabs at their top (skillTabs()).
-// {l} = n5, {L} = N5; a page's 4th item = the levels that have it. A new page goes into its skill's
-// `pages`, not into the sidebar. Mixed practice is the card under the level buttons.
+// The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
+// {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows are SB_LEARN / SB_DRILL below.
 const SB_KINDS = [
-  // `only`: the levels that have the row. The kana charts come first for a beginner (500 readers a month, the most read lesson).
-  { href: "lesson00/", zh: "五十音图", en: "Kana chart", only: ["N5"] },
-  { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
-  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-grammar/", "练习题", "Questions"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]], also: "jlpt-{l}-key-grammar" },
+  { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-words/", "单词表", "Word list"], ["{l}-vocabulary-list/", "真题高频词", "Tested words"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
+  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-grammar/", "练习题", "Questions"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
   { href: "{l}-listening/", zh: "听力", en: "Listening", pages: [["{l}-listening/", "练习题", "Questions"], ["{l}-news-audio/", "新闻", "News"]] },
   { href: "{l}-reading/", zh: "阅读", en: "Reading", pages: [["{l}-reading/", "练习题", "Questions"], ["{l}-news/", "新闻", "News"]] },
-  { href: "ai-japanese-speaking-prompts/", zh: "口语", en: "Speaking", tag: ["开发中", "Soon"] },
-  { href: "{l}-mock-test/", zh: "模拟题", en: "Mock tests" },
 ];
 // The 新闻 tab of 阅读 and 听力: our podcasts' texts (questions/articles/, import-articles.js), by the band
 // they are written for. N3 and up read the all-Japanese show (news + talk + questions; owner, 2026-12-17).
@@ -48,6 +41,49 @@ const SB_KINDS = [
 // (1.25 for N5: the owner's ear, 2026-12-17).
 const NEWS_RATE = { n5: 1.25, n4: 1.25, n3: 0.9, n2: 1, n1: 1.15 };
 const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1: "N3-N2" };
+// The sidebar (mock-up of 2026-12-17): the level on top, then what a reader does with it — 系统学习 (what
+// there is to read and hear), 专项练习 (questions) — then 考试信息, 学习工具; 我的 (today’s review, missed / words / cards, progress) sits right under 首页. Settings are the account button at the top right, not a row here. A row is one link or
+// several side by side: [href, zh, en, the other pages it stands for, the levels that have it].
+// SB_KINDS stays the list behind the tabs at the top of a skill's pages.
+const SB_LEARN = [
+  [["lesson00/", "五十音图", "Kana chart", "", ["N5"]]],
+  // No row for the checklist ({L}_grammar_list, owner 2026-12-18: a thin page, not worth a row): the
+  // level overview lists every point already and links it under its table; it lights this row.
+  [["{L}/", "语法课程", "Grammar lessons", "{l}-grammar-audio {L}_grammar_list jlpt-{l}-past-exam-grammar jlpt-{l}-key-grammar"]],
+  // One row per skill, named skill first (owner, 2026-12-18: 语法 单词 听力 阅读) and by what there is to
+  // study, so they do not repeat 专项练习's 词汇 / 语法 / 听力 / 阅读. The row opens the level's whole word list
+  // ({l}-words, 2026-12-18); the words real tests asked and the kanji list are tabs of it.
+  [["{l}-words/", "单词表", "Word list", "{l}-vocabulary-list {l}-kanji"]],
+  [["{l}-news-audio/", "听力材料", "Listening: news"]],
+  [["{l}-news/", "阅读材料", "Reading: news"]],
+];
+const SB_DRILL = [
+  [["{l}-practice/", "综合练习", "Mixed practice"]],
+  [["{l}-vocabulary/", "词汇", "Vocabulary"]],
+  [["{l}-grammar/", "语法", "Grammar", "{l}-cards"]],
+  [["{l}-listening/", "听力", "Listening"]],
+  [["{l}-reading/", "阅读", "Reading"]],
+  [["{l}-writing/", "写作", "Writing"]],
+  [["{l}-mock-test/", "模拟题", "Mock tests"]],
+];
+const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, calendar, wrench
+  home: '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+  learn: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
+  drill: '<path d="M6.5 6.5v11"/><path d="M17.5 6.5v11"/><path d="M3 9v6"/><path d="M21 9v6"/><path d="M6.5 12h11"/>',
+  review: '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
+  progress: '<path d="M6 20v-5"/><path d="M12 20V10"/><path d="M18 20V4"/>',
+  exam: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
+  tools: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+};
+const sbIco = (k) => `<svg class="sb-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SB_ICO[k]}</svg>`;
+const sbTx = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
+const sbHead = (k, zh, en) => `<div class="sb-h">${sbIco(k)}${sbTx(zh, en)}</div>`;
+// One row; L = null for the rows that belong to no level.
+function sbRow(nav, row, L) {
+  const xs = row.filter((x) => !x[4] || x[4].includes(L)), f = (t) => (L ? t.replace(/\{l\}/g, L.toLowerCase()).replace(/\{L\}/g, L) : t);
+  const a = xs.map((x) => `<a class="sb-k" data-nav="${nav}" data-p="${x[0].includes("#") ? "" : [f(x[0]).slice(0, -1), f(x[3] || "")].filter(Boolean).join(" ")}" href="${SITE_PATH}${f(x[0])}">${sbTx(x[1], x[2])}</a>`);
+  return !a.length ? "" : a.length === 1 ? a[0] : `<div class="sb-m">${a.join('<i aria-hidden="true">/</i>')}</div>`;
+}
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
 // Our own speaking practice is not open yet (owner, 2026-12-16: "写成开发中"): a card at the top of
@@ -82,11 +118,26 @@ const GUIDES_TABS_JS = `(function(){var T=document.querySelectorAll('#gd-tabs a'
 function show(user){var id=location.hash.slice(1),ok=[].some.call(S,function(s){return s.getAttribute('data-g')===id});if(!ok)id=S[0].getAttribute('data-g');
 [].forEach.call(S,function(s){s.hidden=s.getAttribute('data-g')!==id});
 [].forEach.call(T,function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
-[].forEach.call(document.querySelectorAll('#sidebar .sb-link[href*="guides/#"]'),function(a){a.classList.toggle('active',a.getAttribute('href').split('#')[1]===id)});
+[].forEach.call(document.querySelectorAll('#sidebar a[href*="guides/#"]'),function(a){a.classList.toggle(a.classList.contains('sb-top')?'on':'active',a.getAttribute('href').split('#')[1]===id)});
 if(user)window.scrollTo(0,0)}
 document.documentElement.classList.add('gd-on');show();window.addEventListener('hashchange',function(){show(true)});
 document.addEventListener('DOMContentLoaded',function(){show()})})();`;
 const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
+// A level's whole word list (/n3-words/, lib/word-list.js). false = built, linked from the sidebar and the
+// vocabulary tabs, but noindex and out of the sitemap: set it once every word has a meaning of our own.
+const { studyTiers } = require("./lib/word-list");
+const WORDS_PUBLIC = false;
+// Held back from the live site (owner, 2026-12-18): the level word pages are built only with
+// WORDS_LIVE=1 (the preview's publish script sets it). Without it there is no /{lv}-words/ page
+// or data, the sidebar's 单词表 row and the 词汇 tabs go to the tested-word list as they did
+// before, and /words/ has no line of level links. Going live = make this true.
+const WORDS_LIVE = process.env.WORDS_LIVE === "1";
+if (!WORDS_LIVE) {
+  SB_KINDS[0].pages = [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]];
+  SB_LEARN.find((r) => r[0][0] === "{l}-words/")[0] = ["{l}-vocabulary-list/", "单词表", "Word list", "{l}-kanji"];
+}
+// Writing prompts (/n3-writing/, questions/writing/): false = built and in the sidebar, but noindex and out of the sitemap.
+const WRITING_PUBLIC = false;
 const GUIDE_AT = {};
 for (const g of GUIDE_GROUPS) {
   for (const p of g.pages || GUIDE_LEVELS.flatMap((L) => g.levels.map((x) => [x[0].replace("{l}", L.toLowerCase()), `${L} ${x[1]}`, `${L}: ${x[2].toLowerCase()}`]))) {
@@ -416,6 +467,28 @@ const PROGRESS_JS = `(function(){
 // as progress. A reader with history keeps the example sentence, and
 // 开始做题 takes them straight to their last level.
 const HOME_TRY_SLOT = "<!--home-try-->";
+// The returning reader's home (site/home-dash.js) with what is due (site/today.js), inline before
+// the hero; progress-index.json's address is known only after the question banks are built.
+const HOME_DASH_SLOT = "<!--home-dash-->";
+const TODAY_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "today.js"), "utf-8");
+const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json"></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
+// Lesson pages: which lesson, and how far, for 继续学习 on the home page (jp_last_lesson, this
+// browser only). Written when the page is left, after ten seconds on it.
+const lessonSeenHtml = (l, next) => {
+  const one = (x) => ({ id: x.id, ti: { zh: x.jaTitle, en: EN_TITLES[x.id] || x.jaTitle } });
+  return `<script>(function(L){
+  var t0 = Date.now();
+  function rec() {
+    if (Date.now() - t0 < 1e4) return;
+    var art = document.querySelector('article.lesson'), hs = art ? [].slice.call(art.querySelectorAll('h2.gp-head')) : [], k = 0;
+    hs.forEach(function (h, i) { if (h.getBoundingClientRect().top < innerHeight * .6) k = i + 1; });
+    L.t = Date.now(); L.k = k; L.n = hs.length; L.h = k ? hs[k - 1].id : ''; L.done = art && art.getBoundingClientRect().bottom < innerHeight * 1.5 ? 1 : 0;
+    try { localStorage.setItem('jp_last_lesson', JSON.stringify(L)); } catch (e) {}
+  }
+  document.addEventListener('visibilitychange', function () { if (document.hidden) rec(); });
+  addEventListener('pagehide', rec);
+})(${JSON.stringify({ ...one(l), lv: l.level, nx: next ? one(next) : null }).replace(/</g, "\\u003c")});</script>`;
+};
 const HOME_TRY_IDS = { N5: "n5-l08-007", N4: "n4-l31-016", N3: "n3-l58-023", N2: "n2-l59-001", N1: "n1-l83-011" };
 // Home page, first screen: "Which level?" with a button per level straight
 // into that level's daily set (A/B `pick`, launched 2026-11-25; was drawn by
@@ -998,7 +1071,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
   // 2026-11-23): what readers open from the navigation, and from what kind of page.
   function kindOf(p) {
     var m;
-    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|grammar|kanji|mock-test|cards|grammar-audio|news-audio|news)\\/$/)) ? m[1]
+    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|words|grammar|kanji|mock-test|cards|grammar-audio|news-audio|news)\\/$/)) ? m[1]
       : /\\/jlpt-n[1-5]-past-exam-grammar\\/$/.test(p) ? 'past-exam-grammar' : /^\\/(zh\\/)?(words|my-grammar|my-notes|discuss|review|progress)\\/$/.test(p) ? p.replace(/^\\/(zh\\/)?|\\/$/g, '')
       : /\\/N[1-5]\\/$/.test(p) ? 'overview' : /_grammar_list\\/$/.test(p) ? 'checklist' : /^\\/(zh\\/)?(practice|listening|reading|vocabulary|mock-test|guides|grammar-audio)\\/$/.test(p) ? 'hub'
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
@@ -2378,6 +2451,52 @@ async function furiganaText(kuro, text) {
 // grammar-audio pages read the way the lesson pages do.
 const { fixReadings } = require("./lib/ruby-fixes");
 
+// A furigana'd sentence with one word marked: the bold goes around the word's first occurrence,
+// widened to whole <ruby> elements so the tag doesn't cut one in half.
+function markWord(ja, word) {
+  if (!word) return ja;
+  const start = ja.replace(/<rt>.*?<\/rt>|<rp>.*?<\/rp>|<\/?ruby>/g, "").indexOf(word);
+  if (start < 0) return ja;
+  let vis = 0, i = 0, a = -1, b = -1;   // walk the html, counting only visible base characters
+  while (i < ja.length && b < 0) {
+    if (ja.startsWith("<rt>", i)) { i = ja.indexOf("</rt>", i) + 5; continue; }
+    if (ja.startsWith("<rp>", i)) { i = ja.indexOf("</rp>", i) + 5; continue; }
+    if (ja[i] === "<") { i = ja.indexOf(">", i) + 1; continue; }
+    if (vis === start && a < 0) a = i;
+    vis++; i++;
+    if (vis === start + word.length) b = i;
+  }
+  if (a < 0 || b <= a) return ja;
+  const ra = ja.lastIndexOf("<ruby>", a), rae = ja.lastIndexOf("</ruby>", a);
+  if (ra > rae) a = ra;
+  const rb = ja.indexOf("</ruby>", b - 1), rbs = ja.indexOf("<ruby>", b - 1);
+  if (rb >= 0 && (rbs < 0 || rb < rbs) && ja.lastIndexOf("<ruby>", b - 1) > ja.lastIndexOf("</ruby>", b - 1)) b = rb + 7;
+  return `${ja.slice(0, a)}<b class="cl">${ja.slice(a, b)}</b>${ja.slice(b)}`;
+}
+// The marked word of an example is the entry's word, so its reading is known: where the
+// dictionary read it another way (人気 ひとけ → にんき, 歪んで ひずんで → ゆがんで), the entry's
+// reading goes over the stem. Only when the marked form begins like the headword and what
+// follows is kana (歪む → 歪んで); 来る changes its stem and is left alone.
+function wordReading(html, marked, w, r) {
+  const m = /<b class="cl">([\s\S]*?)<\/b>/.exec(html);
+  if (!m || !marked) return html;
+  const KJ = /[一-龯㐀-䶿々]/, hira = (s) => s.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96));
+  w = w.replace(/〜/g, ""); r = hira(r.replace(/〜/g, ""));
+  let p = 0; while (p < w.length && p < marked.length && w[p] === marked[p]) p++;
+  const tail = w.slice(p), rest = marked.slice(p);
+  if (!p || !KJ.test(w.slice(0, p)) || KJ.test(tail) || KJ.test(rest) || !r.endsWith(hira(tail)) || (tail === "る" && w[p - 1] === "来")) return html;
+  let rd = r.slice(0, r.length - tail.length);
+  // the bold was widened to a whole compound (時半, 世界中): that reading is the compound's
+  if (m[1].replace(/<rt>.*?<\/rt>|<rp>.*?<\/rp>|<[^>]+>/g, "") !== marked) return html;
+  const got = hira(m[1].replace(/<ruby>([^<]*)<rp>\(<\/rp><rt>([^<]*)<\/rt><rp>\)<\/rp><\/ruby>/g, "$2").replace(/<[^>]+>/g, ""));
+  if (got === rd + hira(rest) || !rd) return html;
+  let base = w.slice(0, p), pre = "", suf = "";
+  while (base && !KJ.test(base.slice(-1)) && rd.endsWith(hira(base.slice(-1)))) { suf = base.slice(-1) + suf; base = base.slice(0, -1); rd = rd.slice(0, -1); }
+  while (base && !KJ.test(base[0]) && rd.startsWith(hira(base[0]))) { pre += base[0]; base = base.slice(1); rd = rd.slice(1); }
+  if (!base || !rd) return html;
+  return html.replace(m[0], `<b class="cl">${pre}<ruby>${base}<rp>(</rp><rt>${rd}</rt><rp>)</rp></ruby>${suf}${rest}</b>`);
+}
+
 // Strip ruby from Chinese text inside full-width parens （…）
 function stripParensChinese(html) {
   return html.replace(/（([\s\S]*?)）/g, (match, inner) => {
@@ -3219,12 +3338,12 @@ async function main() {
     // (a collaborator's request, 12-16). The level buttons above the panels choose which one shows. The checklist is linked from the overview page.
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
-      // data-p: the pages this row stands for (it lights up on all of them).
-      const rowList = SB_KINDS.filter((k) => !k.only || k.only.includes(L)).map((k) => `<a class="sb-k" data-nav="chip" data-p="${[sbFill(k.href, L).slice(0, -1), ...sbPages(k, L).map((m) => m[0]), ...(k.also ? [sbFill(k.also, L)] : [])].join(" ")}" href="${SITE_PATH}${sbFill(k.href, L)}"><span class="lang-zh">${k.zh}</span><span class="lang-en">${k.en}</span>${k.tag ? `<i class="sb-tag"><span class="lang-zh">${k.tag[0]}</span><span class="lang-en">${k.tag[1]}</span></i>` : ""}</a>`);
-      const gAt = rowList.findIndex((r) => r.includes(`href="${SITE_PATH}${L}/"`)) + 1;   // the lesson list sits under 语法
+      const learn = SB_LEARN.map((r) => sbRow("learn", r, L)).filter(Boolean);
+      const gAt = learn.findIndex((r) => r.includes(`href="${SITE_PATH}${L}/"`)) + 1;   // the lesson list sits under 语法课程
       sidebarHtml.push(
-        `<div class="sb-panel" data-level="${L}">
-  ${rowList.slice(0, gAt).join("\n  ")}
+        `<div class="sb-panel${L === "N5" ? " on" : ""}" data-level="${L}">
+  ${sbHead("learn", "系统学习", "Learn")}
+  ${learn.slice(0, gAt).join("\n  ")}
   <div class="nav-group-wrap" data-level="${L}">
     <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 全部课文</span><span class="lang-en">All ${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
     <div class="nav-group-items">
@@ -3235,7 +3354,9 @@ async function main() {
       }).join("\n      ")}
     </div>
   </div>
-  ${rowList.slice(gAt).join("\n  ")}
+  ${learn.slice(gAt).join("\n  ")}
+  ${sbHead("drill", "专项练习", "Practise")}
+  ${SB_DRILL.map((r) => sbRow("drill", r, L)).join("\n  ")}
   </div>`
       );
       continue;
@@ -3271,17 +3392,29 @@ async function main() {
   for (const id of Object.keys(GUIDE_AT)) if (!guideList.some((l) => l.id === id)) throw new Error(`guide-groups.js: no page ${id}`);
   guideList.sort((a, b) => GUIDE_AT[a.id].n - GUIDE_AT[b.id].n);
   lessonPages.splice(0, lessonPages.length, ...lessonPages.filter((l) => l.level !== "guides"), ...guideList);
-  const sbSec = (zh, en) => `<div class="sb-sec"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></div>`;
-  const sbChips = (nav, list) => `<div class="sb-chips sb-row">${list.map(([href, zh, en]) => `<a data-nav="${nav}" href="${SITE_PATH}${href}/"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`).join("")}</div>`;
+  // One button with the level in it; the five levels open under it.
   sidebarHtml.unshift(
-    sbSec("我的", "My study"),
-    sbChips("mine", [["progress", "我的进度", "Progress"], ["words", "生词本", "Word list"], ["my-grammar", "语法卡", "Grammar cards"], ["review", "错题复习", "Mistakes"]]),
-    sbSec("选级别", "Your level"),
-    `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`,
-    `<a class="sb-today" data-nav="today" href="${SITE_PATH}n5-practice/"><span><b><span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span></b><small><span class="lang-zh">各种题型混着做</span><span class="lang-en">All question types</span></small></span><span class="sb-go">›</span></a>`);
-  sidebarHtml.push(sbSec("更多", "More"));
-  for (const g of GUIDE_GROUPS.filter((g) => g.side)) sidebarHtml.push(`<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}"><span class="lang-zh">${g.zh}</span><span class="lang-en">${g.en}</span></a>`);
-  if (NOTES_SRC) sidebarHtml.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/"><span class="lang-zh">讨论区</span><span class="lang-en">Discussion</span></a>`);
+    `<div class="sb-lvl"><button type="button" class="sb-lvb" aria-expanded="false" aria-controls="sb-lvs"><span><small>${sbTx("当前级别", "Your level")}</small><b>N5</b></span><span class="nav-caret" aria-hidden="true">▾</span></button>
+  <div class="sb-tabs" id="sb-lvs" hidden>${HOME_PICK_LV.map(([L, zh, , en]) => `<button type="button" data-lv="${L}" aria-pressed="false"><b>${L}</b> ${sbTx(zh, en)}</button>`).join("")}</div></div>`,
+    `<a class="sb-h sb-home" data-nav="home" href="${SITE_PATH}">${sbIco("home")}${sbTx("首页", "Home")}</a>`,
+    // 我的: the reader's own things, right under Home (the owner, 12-18: first, and called 我的, not 个人复习)
+    sbHead("review", "我的", "Mine"),
+    sbRow("mine", [["review/", "今日复习", "Today’s review"]]),
+    sbRow("mine", [["review/#wrong", "错题本", "Missed questions"]]),
+    sbRow("mine", [["words/", "生词本", "Word list"]]),
+    sbRow("mine", [["my-grammar/", "语法卡", "Grammar cards"]]),
+    sbRow("mine", [["progress/", "学习进度", "Progress"]]));
+  // 学习工具: closed until it is opened or the page is one of its own.
+  // 考试信息 (dates, results, score calculator) has a row of its own: folded in here the owner did not find it.
+  const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
+  tools.push(`<a class="sb-link" data-nav="tools" data-p="ai-japanese-speaking-prompts" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
+  if (NOTES_SRC) tools.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/">${sbTx("讨论区", "Discussion")}</a>`);
+  sidebarHtml.push(
+    ...GUIDE_GROUPS.filter((g) => g.id === "exam").map((g) => `<a class="sb-h sb-top" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbIco("exam")}${sbTx(g.zh, g.en)}</a>`),
+    `<button type="button" class="sb-h sb-tb" aria-expanded="false" aria-controls="sb-tools">${sbIco("tools")}${sbTx("学习工具", "Guides and tools")}<span class="nav-caret" aria-hidden="true">▸</span></button>
+  <div id="sb-tools" hidden>
+  ${tools.join("\n  ")}
+  </div>`);
 
   // ─── Cross-link related grammar points between lessons ───
   // Build an index: grammar term → { lessonId, slug }
@@ -3602,17 +3735,21 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // A level's own page (n3-reading, n3-vocabulary-list, jlpt-n3-past-exam-grammar …).
   var pl = (path.match(/\\/(?:jlpt-)?n([1-5])-/) || [])[1], curLv = pl ? 'N' + pl : null;
   // Mark the current entry: a lesson, a hub, or a page in a level's row (.on).
-  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"], .sb-link[data-p~="' + slug + '"]')
+  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"], .sb-link[data-p~="' + slug + '"], .sb-top[data-p~="' + slug + '"]')
           || sidebar.querySelector('a[data-target="' + slug + '"]')
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
-          || sidebar.querySelector('a[href$="/' + slug + '/"]:not(.sb-today)')) : null;
-  if (item) item.classList.add(item.closest('.sb-chips') || item.classList.contains('sb-k') ? 'on' : 'active');
-  // 口语 leads to the same page from every level's list: lit in all five.
-  if (item && item.classList.contains('sb-k')) sidebar.querySelectorAll('.sb-k[data-p~="' + slug + '"]').forEach(function (a) { a.classList.add('on'); });
+          || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
+  if (item) item.classList.add(/(^| )sb-(k|top)( |$)/.test(item.className) ? 'on' : 'active');
+  // /review/ has two rows, 今日复习 and 错题本 (#wrong): the current one follows the hash.
+  if (slug === 'review') {
+    var rvRows = [sidebar.querySelector('.sb-k[data-p~="review"]'), sidebar.querySelector('.sb-k[href$="review/#wrong"]')];
+    var rvMark = function () { var w = location.hash === '#wrong'; if (rvRows[0]) rvRows[0].classList.toggle('on', !w); if (rvRows[1]) rvRows[1].classList.toggle('on', w); };
+    rvMark(); window.addEventListener('hashchange', rvMark);
+  }
+  var homeRow = sidebar.querySelector('.sb-home');
+  if (homeRow && (path || '/') === (homeRow.pathname.replace(/\\/$/, '') || '/')) homeRow.classList.add('on');
   // A row only one level has (the kana chart): the page belongs to that level.
   if (!curLv && slug === 'lesson00') curLv = 'N5';
-  // Mixed practice has no row: the card under the level buttons is that page.
-  var atMix = !item && /^n[1-5]-practice$/.test(slug || '');
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
   // its sidebar entry, the one being read highlighted (reader request 2026-12-07).
   if (item && item.classList.contains('nav-item') && /^lesson/.test(item.getAttribute('data-target') || '')) {
@@ -3669,7 +3806,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     if (lvl) {
       activeWrap = sidebar.querySelector('.nav-group-wrap[data-level="' + lvl + '"]');
       var ov = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]');
-      if (ov) ov.classList.add('on');
+      if (ov && !item) ov.classList.add('on');
     }
   }
   // Which level's list shows: the page's own, else the one picked here before,
@@ -3678,9 +3815,16 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   if (!LV.test(pageLv || '')) pageLv = null;
   try { pick = localStorage.getItem('jp_sb_lv'); lastLv = (JSON.parse(localStorage.getItem('jp_up') || 'null') || {}).lv; } catch (e) {}
   if (!LV.test(pick || '')) pick = null;
+  var lvb = sidebar.querySelector('.sb-lvb'), lvs = document.getElementById('sb-lvs');
+  function openLv(on) { lvs.hidden = !on; lvb.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  lvb.addEventListener('click', function () { openLv(lvs.hidden); });
   function showLv(lv) {
     sidebar.querySelectorAll('.sb-panel').forEach(function (p) { p.classList.toggle('on', p.getAttribute('data-level') === lv); });
-    sidebar.querySelectorAll('.sb-tabs button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lv') === lv ? 'true' : 'false'); });
+    sidebar.querySelectorAll('.sb-tabs button').forEach(function (b) {
+      var on = b.getAttribute('data-lv') === lv;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (on) lvb.querySelector('b').innerHTML = b.innerHTML.replace(/<\\/?b>/g, '');
+    });
   }
   if (!LV.test(lastLv || '')) lastLv = null;
   var curLevel = pageLv || pick || lastLv;
@@ -3691,25 +3835,22 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     var lv = b.getAttribute('data-lv');
     curLevel = lv; showLv(lv);
     try { localStorage.setItem('jp_sb_lv', lv); } catch (x) {}
-    topRow();
+    openLv(false); lvb.focus();
+    // The home page's panel follows the level (home-dash.js).
+    try { window.dispatchEvent(new CustomEvent('jp-lv')); } catch (x) {}
     if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: pageLv || '' });
   });
-  // The card under the level buttons: mixed practice of the level shown, and the streak.
-  function topRow() {
-    try {
-      var days = (JSON.parse(localStorage.getItem('jp_quiz_v1') || 'null') || {}).days || {}, clv = curLevel || 'N5';
-      var dk = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
-      var sk = 0, d = new Date();
-      if (!days[dk(d)]) d.setDate(d.getDate() - 1);
-      while (days[dk(d)]) { sk++; d.setDate(d.getDate() - 1); }
-      var row = sidebar.querySelector('.sb-today'), B = function (zh, en) { return '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>'; };
-      if (!row) return;
-      row.href = '${SITE_PATH}' + (/^\\/zh\\//.test(location.pathname) ? 'zh/' : '') + clv.toLowerCase() + '-practice/';
-      row.classList.toggle('on', atMix && pageLv === clv);
-      row.firstChild.innerHTML = '<b>' + B('综合练习', 'Mixed practice') + '</b><small>' + (sk ? B('连续 ' + sk + ' 天', sk + '-day streak') : B('各种题型混着做', 'All question types')) + '</small>';
-    } catch (e) {}
-  }
-  topRow();
+  // 学习工具: open on its own pages, else as this browser left it.
+  var tb = sidebar.querySelector('.sb-tb'), tbox = document.getElementById('sb-tools');
+  function openTools(on) { tbox.hidden = !on; tb.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+  var tOpen = !!(item && tbox.contains(item)) || slug === 'guides';
+  try { tOpen = tOpen || localStorage.getItem('jp_sb_tools') === '1'; } catch (e) {}
+  openTools(tOpen);
+  tb.addEventListener('click', function () {
+    var on = tbox.hidden; openTools(on);
+    try { localStorage.setItem('jp_sb_tools', on ? '1' : '0'); } catch (e) {}
+    if (window.gaEvent) window.gaEvent('sb_tools', { on: on ? 1 : 0 });
+  });
   // The lessons open on a lesson page only; 专题 on its own pages.
   var tocOpen = false;
   try { tocOpen = localStorage.getItem('jp_sb_toc') === '1'; } catch (e) {}
@@ -3820,9 +3961,6 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       mt.textContent = (lvl && /^N[1-5]$/.test(lvl) && label.indexOf(lvl) !== 0 ? lvl + ' · ' : '') + label;
       var over = (lvl && sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]')) || (activeWrap && activeWrap.querySelector('a[href]'));
       mt.href = over && over.pathname !== location.pathname ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
-    } else if (atMix) {
-      mt.innerHTML = lvl + ' · <span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span>';
-      mt.href = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]').getAttribute('href');
     } else if (head) { mt.innerHTML = head.innerHTML; mt.href = head.getAttribute('href'); }
     // The AI script tag comes later in the page than this one.
     document.addEventListener('DOMContentLoaded', function () {
@@ -3913,7 +4051,7 @@ ${SETTINGS_SCRIPT}`;
   const homeQuestionCount = (Math.floor(QUIZ_LEVELS.reduce((n, lv) => n + loadQuizLevel(lv).qs.length, 0) / 100) * 100).toLocaleString("en-US") + "+";
   // The hero shows what the site is by being it: one sentence, marked the way
   // a teacher marks a notebook (the grammar point in red, a note beside it).
-  const homeMainHtml = `<header class="home-hero${quizPages("N5").length ? " has-pick" : ""}">
+  const homeMainHtml = `${quizPages("N5").length ? HOME_DASH_SLOT : ""}<header class="home-hero${quizPages("N5").length ? " has-pick" : ""}">
     <div class="hero-copy">
       <h1><span class="lang-zh">jpnotes — JLPT N5 到 N1 语法讲解与题库</span><span class="lang-en">jpnotes — JLPT N5 to N1 grammar and practice</span></h1>
       <p class="home-intro">
@@ -3933,7 +4071,7 @@ ${SETTINGS_SCRIPT}`;
       <p class="hero-tr"><span class="lang-zh">明明吃了药，还是疼。</span><span class="lang-en">I took the medicine, and it still hurts.</span></p>
       <figcaption><b lang="ja">〜のに</b><span class="lang-zh">明明……却……：结果和预想的相反，带着意外或不满。</span><span class="lang-en">even though …: the result goes against what you expected, with surprise or complaint.</span> <a href="lesson15/"><span class="lang-zh">第 15 课</span><span class="lang-en">Lesson 15</span></a></figcaption>
     </figure>${HOME_TRY_SLOT}
-  </header>${quizPages("N5").length ? progressCardHtml("", QUIZ_LEVELS.flatMap((lv) => quizPages(lv).map((q) => q.href.replace(SITE_PATH, "").replace(/\/$/, "")))) : ""}${homePracticeHtml}
+  </header>${homePracticeHtml}
   <section class="home-levels">
     <h2><span class="lang-zh">按级别学习</span><span class="lang-en">Browse by JLPT level</span></h2>
     <div class="level-grid">
@@ -4183,7 +4321,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "progress", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, ...(ARTICLE_LEVELS[l] ? [`${l}-news`, `${l}-news-audio`] : []), ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "progress", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, `${l}-words`, `${l}-writing`, ...(ARTICLE_LEVELS[l] ? [`${l}-news`, `${l}-news-audio`] : []), ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -4463,7 +4601,7 @@ ${sidebarMarkupHtml}
   ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${NOTES_SRC ? dsLatestHtml() : ""}${affLessonCard()}
   ${siteFooterHtml}
 </main>
-${AI_SCRIPT}
+${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSeenHtml(lesson, nextLesson && /^lesson\d/.test(nextLesson.id) ? nextLesson : null) : ""}
 <script>
 (function(){
   // Learning-progression events: prev/next lesson + cross-link clicks.
@@ -4873,6 +5011,7 @@ ${sidebarMarkupHtml}
   ${topicsHtml}${topicsHtml ? `
   <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ov-topic],[data-ov-jump]');if(!a||!window.gaEvent)return;if(a.hasAttribute('data-ov-jump'))window.gaEvent('ov_topic_jump',{lv:'${level}'});else window.gaEvent('ov_topic',{lv:'${level}',to:(a.getAttribute('href').match(/lesson\\d+/)||[''])[0]});});</script>` : ""}
   ${tableHtml}
+  <p class="ov-list"><a href="${SITE_PATH}${level}_grammar_list/" data-ov-list><span class="lang-zh">${level} 语法清单：按功能分类，学会一个勾一个 →</span><span class="lang-en">${level} grammar checklist: sorted by function, tick off what you know →</span></a></p>
   <p class="overview-intro" style="margin-top:2.5rem"><span class="lang-zh">${LEVEL_INTRO[level]}</span><span class="lang-en">${LEVEL_INTRO_EN[level]}</span></p>
   ${pageTalk(level)}
   ${siteFooterHtml}
@@ -5426,6 +5565,12 @@ ${AI_SCRIPT}
   const VL_JS_HASH = require("crypto").createHash("md5").update(VL_JS).digest("hex").slice(0, 8);
   fs.mkdirSync(path.join(__dirname, "dist"), { recursive: true });
   fs.writeFileSync(path.join(__dirname, "dist", "vocab-list.js"), VL_JS, "utf-8");
+  const WL_JS = fs.readFileSync(path.join(__dirname, "site", "word-list.js"), "utf-8");
+  const WL_JS_HASH = require("crypto").createHash("md5").update(WL_JS).digest("hex").slice(0, 8);
+  fs.writeFileSync(path.join(__dirname, "dist", "word-list.js"), WL_JS, "utf-8");
+  const WR_JS = fs.readFileSync(path.join(__dirname, "site", "writing.js"), "utf-8");
+  const WR_JS_HASH = require("crypto").createHash("md5").update(WR_JS).digest("hex").slice(0, 8);
+  fs.writeFileSync(path.join(__dirname, "dist", "writing.js"), WR_JS, "utf-8");
   const gaEsc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   // `o` (vocabulary list pages): group(it) → { id, label, sub } instead of lessons,
   // itemHead(it, g) for the item's first line, tocLabel / groupMode / note texts.
@@ -6136,6 +6281,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
     const gaId = `${lv}-grammar-audio`, gaFile = path.join(__dirname, "questions", "grammar-audio", `${lv}.json`), hasGa = fs.existsSync(gaFile);
     const vlId = `${lv}-vocabulary-list`, vlFile = path.join(__dirname, "questions", "vocab-list", `${lv}.json`), hasVl = fs.existsSync(vlFile);
     const kjId = `${lv}-kanji`, kjFile = path.join(__dirname, "questions", "kanji", `${lv}.json`), hasKj = fs.existsSync(kjFile);
+    const wlId = `${lv}-words`;
     // A language whose track isn't made yet (tools/vocab-audio.py --lang=…) gets no page and no link.
     const vlLangs = hasVl ? Object.keys(JSON.parse(fs.readFileSync(vlFile, "utf-8")).tracks) : [];
     // The pages link to each other (when the other one exists).
@@ -6147,6 +6293,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       here !== cardsId && `<a href="${SITE_PATH}${cardsId}/">🗂 ${en ? "Grammar flashcards" : "语法卡片（在线背）"}</a>`,
       here !== gaId && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
       here !== vlId && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
+      here !== wlId && WORDS_LIVE && `<a href="${SITE_PATH}${wlId}/">🔤 ${en ? `All ${level} words` : `${level} 单词表`}</a>`,
       here !== kjId && hasKj && `<a href="${SITE_PATH}${kjId}/">漢 ${en ? `${level} kanji list` : `${level} 汉字表`}</a>`,
     ].filter(Boolean).join(" ");
     // 生词本 dictionary (build-words.js) in its own file, fetched on the first
@@ -6337,32 +6484,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const items = [];
       for (const w of vl.items) {
         const ja = fixReadings(await furiganaText(kuro, w.ex.ja.replace(/\*\*/g, "")));
-        // mark the word: re-insert the bold around its first furigana'd occurrence
-        const word = (w.ex.ja.match(/\*\*(.+?)\*\*/) || [])[1] || "";
-        let html = ja;
-        if (word) {
-          const plainIdx = (h) => h.replace(/<rt>.*?<\/rt>|<rp>.*?<\/rp>|<\/?ruby>/g, "");
-          const start = plainIdx(ja).indexOf(word);
-          if (start >= 0) {   // walk the html, counting only visible base characters
-            let vis = 0, i = 0, a = -1, b = -1;
-            while (i < ja.length && b < 0) {
-              if (ja.startsWith("<rt>", i)) { i = ja.indexOf("</rt>", i) + 5; continue; }
-              if (ja.startsWith("<rp>", i)) { i = ja.indexOf("</rp>", i) + 5; continue; }
-              if (ja[i] === "<") { i = ja.indexOf(">", i) + 1; continue; }
-              if (vis === start && a < 0) a = i;
-              vis++; i++;
-              if (vis === start + word.length) b = i;
-            }
-            if (a >= 0 && b > a) {
-              // widen to whole <ruby> elements so the tag doesn't cut one in half
-              const ra = ja.lastIndexOf("<ruby>", a), rae = ja.lastIndexOf("</ruby>", a);
-              if (ra > rae) a = ra;
-              const rb = ja.indexOf("</ruby>", b - 1), rbs = ja.indexOf("<ruby>", b - 1);
-              if (rb >= 0 && (rbs < 0 || rb < rbs) && ja.lastIndexOf("<ruby>", b - 1) > ja.lastIndexOf("</ruby>", b - 1)) b = rb + 7;
-              html = `${ja.slice(0, a)}<b class="cl">${ja.slice(a, b)}</b>${ja.slice(b)}`;
-            }
-          }
-        }
+        const html = markWord(ja, (w.ex.ja.match(/\*\*(.+?)\*\*/) || [])[1] || "");
         items.push({ lesson: `g${w.group}`.replace("+", "p"), term: w.w, r: w.r, n: w.n, mean: w.mean, read: 1, exam: [],
           ex: [{ ja: html, zh: w.ex.zh, en: w.ex.en }] });
       }
@@ -6560,6 +6682,199 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       }
       quizPageIds.push(kjId);
       console.log(`  Generated dist/${kjId}/ (${n} kanji, ${tested} seen on the test)`);
+    }
+    // Words of the level as a study page (lib/word-list.js, site/word-list.js): every word usually
+    // listed for the level + the words its real tests asked that no list has, in the order to
+    // learn them — asked on real tests (most asked first), used by our practice questions, the
+    // rest — in groups of 20. Reading and meaning are in the HTML; the definition in Japanese
+    // and the example of each word go to dist/quiz/wx/{lv}-{chunk}.{lang}.json (WL_CH words a
+    // file, in study order), and dist/quiz/{lv}-wl.{lang}.json = { word: [reading, meaning] } is
+    // for the pages that show a word started here (its progress entry carries neither).
+    // Not public yet (WORDS_PUBLIC), and not on the live site at all without WORDS_LIVE.
+    if (WORDS_LIVE) {
+      const TIERS = studyTiers(lv), WL = TIERS.flat(), n = WL.length, askedN = TIERS[0].length, testOnly = WL.filter((x) => x.src === "test").length, noZh = WL.filter((x) => x.nozh).length;
+      const WL_CH = 200, WL_G = 20;
+      const num = (x) => x.toLocaleString("en-US");
+      const wEsc = (x) => String(x == null ? "" : x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      const meta = {
+        en: { title: `JLPT ${level} Vocabulary — ${num(n)} Words in Study Order, with Examples`,
+          desc: `All ${num(n)} JLPT ${level} words in the order to learn them: the ${num(askedN)} that real tests asked first, in groups of 20. Each has its reading, meaning, a definition in easy Japanese and an example sentence. Learn a few a day; they come back for review.`,
+          h1: `JLPT ${level} Words`, crumb: `${level} Words`,
+          lead: `${num(n)} words in groups of 20, the ${num(askedN)} that real tests asked first.`,
+          nav: navLinks(wlId, true) },
+        zh: { title: `JLPT ${level} 单词 - ${num(n)} 个词按考频分组背，有例句和日文释义`,
+          desc: `JLPT ${level} 的 ${num(n)} 个词，按该先学哪些排好：真题考过的 ${num(askedN)} 个在最前面，每 20 个一组。每个词有读音、意思、日文释义和例句。每天学几个，到日子自动回来复习。`,
+          h1: `JLPT ${level} 单词`, crumb: `${level} 单词`,
+          lead: `共 ${num(n)} 个词，每 20 个一组，真题考过的 ${num(askedN)} 个排在最前面。`,
+          nav: navLinks(wlId, false) },
+      };
+      const wlCss = `<style>#wl{margin-top:1rem}.wl-card{border:1px solid var(--border,#ccc);border-radius:12px;padding:1rem 1.1rem;background:var(--surface-2,transparent)}.wl-card p{margin:.55rem 0}.wl-intro{color:var(--text-muted);font-size:.92rem}
+.wl-prog{display:flex;height:8px;border-radius:4px;background:var(--chip-bg);overflow:hidden}.wl-prog i{display:block;height:100%;background:var(--ui)}.wl-prog i+i{opacity:.35}.wl-ps{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;font-size:.85rem;color:var(--text-muted)}.wl-ps b{color:var(--text-strong);font-size:1rem}.wl-td{font-size:1.02rem}
+.wl-btn{font:inherit;font-size:.9rem;line-height:1.3;padding:.45rem 1.1rem;border-radius:9px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer}.wl-btn.wl-main{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-btn.wl-big{font-size:1rem;padding:.6rem 1.6rem;min-width:11rem}.wl-btn.wl-sm{font-size:.8rem;padding:.25rem .8rem}.wl-btn small{display:block;font-size:.7rem;opacity:.75;font-weight:400}
+.wl-link{font:inherit;font-size:.85rem;background:none;border:0;color:var(--text-muted);cursor:pointer;padding:.2rem 0;white-space:nowrap}.wl-mut{color:var(--text-muted);font-size:.85rem}
+.wl-pace{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;font-size:.82rem;color:var(--text-muted);border-top:1px solid var(--border,#ddd);padding-top:.7rem;margin-top:.8rem!important}.wl-pace button{font:inherit;font-size:.82rem;min-width:2.3rem;padding:.2rem .5rem;border-radius:7px;border:1px solid var(--border,#ccc);background:transparent;color:inherit;cursor:pointer}.wl-pace button[aria-pressed=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-pace span:last-child{margin-left:.4rem}
+.wl-find{margin:1.4rem 0 .6rem}#wl-q{width:100%;box-sizing:border-box;font:inherit;font-size:.92rem;padding:.5rem .8rem;border-radius:9px;border:1px solid var(--border,#ccc);background:var(--surface-2,transparent);color:inherit}.wl-searching .wl-tier{display:none}
+.wl-tier{margin:1.1rem 0}.wl-tier>summary{cursor:pointer;font-weight:600;font-size:1.05rem;padding:.3rem 0}.wl-tier>summary small{font-weight:400;color:var(--text-muted);font-size:.82rem;margin-left:.5rem}
+.wl-us{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.6rem,1fr));gap:.5rem;margin-top:.6rem}.wl-u{border:1px solid var(--border,#ccc);border-radius:10px;overflow:hidden;min-width:0}
+.wl-u>summary{list-style:none;cursor:pointer;padding:.5rem .65rem .5rem}.wl-u>summary::-webkit-details-marker{display:none}.wl-u>summary b{font-size:.76rem;color:var(--text-muted);font-weight:500;display:block}.wl-u>summary span{display:block;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wl-u>summary::after{content:"";display:block;height:3px;margin-top:.4rem;border-radius:2px;background:linear-gradient(90deg,var(--ui) var(--p,0%),var(--ui-soft) var(--p,0%),var(--ui-soft) var(--q,0%),var(--chip-bg) var(--q,0%))}.wl-u.wl-done>summary b::after{content:" ✓"}.wl-u[open]{grid-column:1/-1}.wl-u:hover{border-color:var(--ui)}
+.wl-ws{list-style:none;margin:0;padding:0}.wl-ws li{display:grid;grid-template-columns:minmax(5.5rem,auto) minmax(5rem,auto) 1fr auto;gap:.1rem .9rem;align-items:baseline;padding:.5rem .7rem;border-top:1px solid var(--border,#e5e5e5);cursor:pointer;margin:0}
+.wl-ws li>b{font-size:1.1rem;font-weight:500}.wl-ws li>i{font-style:normal;color:var(--text-muted);font-size:.88rem}.wl-ws li>span{font-size:.9rem}.wl-ws li>em{font-style:normal;font-size:.75rem;color:var(--text-muted);white-space:nowrap}
+.wl-ws li.s1>b::after{content:"";display:inline-block;width:.42rem;height:.42rem;border-radius:50%;background:var(--ui);opacity:.5;margin-left:.4rem;vertical-align:middle}.wl-ws li.s2>b::after{content:"✓";font-size:.75rem;color:var(--text-muted);margin-left:.35rem}.wl-ws li.s2>span{color:var(--text-muted)}
+.wl-d{grid-column:1/-1;padding:.4rem 0 .2rem;cursor:default}.wl-d p{margin:.3rem 0}.wl-ua{margin:0;padding:.7rem;border-top:1px solid var(--border,#e5e5e5)}#wl-res .wl-ws{border:1px solid var(--border,#ccc);border-radius:10px}#wl-res .wl-ws li:first-child{border-top:0}
+#wl.wl-running #wl-top,#wl.wl-running #wl-list{display:none}.wl-rh{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.7rem;font-size:.85rem;color:var(--text-muted)}.wl-steps{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}.wl-steps li{padding:.15rem .6rem;border-radius:12px;background:var(--chip-bg);font-size:.78rem;margin:0}.wl-steps li.on{background:var(--ui);color:var(--ui-on)}.wl-steps li.done{opacity:.55}
+.wl-c{border:1px solid var(--border,#ccc);border-radius:14px;padding:1.6rem 1.2rem;text-align:center;min-height:17rem;display:flex;flex-direction:column;justify-content:center}.wl-c p{margin:.35rem 0}.wl-cw{font-size:2.3rem;line-height:1.6;font-weight:500}.wl-cw rt{font-size:.9rem;color:var(--text-muted);font-weight:400}.wl-cm{font-size:1.1rem}.wl-cj{font-size:.95rem;color:var(--text-muted)}
+.wl-ce{margin-top:.7rem!important;padding-top:.7rem;border-top:1px dashed var(--border,#ddd)}.wl-ce span{display:block}.wl-ce span[lang]{font-size:1.08rem}.wl-ct{font-size:.86rem;color:var(--text-muted)}#wl b.cl{color:var(--accent);font-weight:700}.wl-cn{font-size:.78rem;color:var(--text-muted)}
+.wl-ca{display:flex;gap:.5rem;justify-content:center;margin-top:1rem}.wl-ca .wl-btn{flex:1 1 0;max-width:10rem}.wl-d .wl-ce{border:0;padding:0;margin:.3rem 0!important}
+.wl-cpre{text-align:left;justify-content:flex-start}.wl-ph{font-size:1.1rem;font-weight:600}.wl-pre{list-style:none;margin:.5rem 0;padding:0}.wl-pre li{margin:0}.wl-pre button{display:grid;grid-template-columns:minmax(5rem,auto) minmax(4.5rem,auto) 1fr auto;gap:.1rem .8rem;align-items:baseline;width:100%;text-align:left;font:inherit;color:inherit;background:none;border:0;border-top:1px solid var(--border,#e5e5e5);padding:.55rem .2rem;cursor:pointer}
+.wl-pre b{font-size:1.1rem;font-weight:500}.wl-pre i{font-style:normal;font-size:.86rem;color:var(--text-muted)}.wl-pre span{font-size:.9rem}.wl-pre em{font-style:normal;font-size:.75rem;padding:.1rem .55rem;border-radius:12px;border:1px solid var(--border,#ccc);color:var(--text-muted);white-space:nowrap}
+.wl-pre button[aria-pressed=true] b,.wl-pre button[aria-pressed=true] span,.wl-pre button[aria-pressed=true] i{text-decoration:line-through;opacity:.5}.wl-pre button[aria-pressed=true] em{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-cpre>p:last-child{text-align:center;margin-top:.8rem}
+.wl-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}.wl-au:hover{border-color:var(--ui);background:var(--ui-soft)}.wl-cw .wl-au{margin-left:.5rem}.wl-ce span[lang] .wl-au{width:1.7rem;height:1.7rem;margin-left:.3rem}.wl-ce span[lang] .wl-au svg{width:15px;height:15px}.wl-auto{display:inline-flex;align-items:center;gap:.25rem;vertical-align:middle;margin-right:.5rem}.wl-auto svg{width:15px;height:15px}.wl-auto[aria-pressed=false]{opacity:.45;text-decoration:line-through}.wl-dw{display:flex;align-items:center;gap:.4rem}
+.wl-opts{list-style:none;margin:1rem auto .4rem;padding:0;max-width:30rem;width:100%;text-align:left}.wl-opts li{margin:.45rem 0}.wl-opts button{display:flex;align-items:baseline;gap:.7rem;width:100%;font:inherit;font-size:1rem;line-height:1.45;text-align:left;padding:.7rem .9rem;border:1px solid var(--border,#ccc);border-radius:10px;background:transparent;color:inherit;cursor:pointer}.wl-opts button:hover{border-color:var(--ui);background:var(--ui-soft)}.wl-opts kbd{flex:none;font:inherit;font-size:.8rem;font-weight:600;color:var(--ui);min-width:1.1rem}
+.wl-v{font-weight:600}.wl-vok{color:#1a7f4b}.wl-vno{color:#c0263e}html.theme-dark .wl-vok{color:#4cc98a}html.theme-dark .wl-vno{color:#ff6b81}@media(prefers-color-scheme:dark){:root:not(.theme-light) .wl-vok{color:#4cc98a}:root:not(.theme-light) .wl-vno{color:#ff6b81}}
+.wl-qx{font-size:.85rem;color:var(--text-muted)}.wl-ca .wl-big{max-width:16rem}
+.wl-sum{font-size:1.05rem}.wl-ea{display:flex;gap:.6rem;justify-content:center;margin-top:1rem!important}
+@media(max-width:600px){.wl-ws li,.wl-pre button{grid-template-columns:auto 1fr auto}.wl-ws li>span,.wl-pre span{grid-column:1/-1;grid-row:2}.wl-cw{font-size:2rem}.wl-us{grid-template-columns:repeat(auto-fill,minmax(7.2rem,1fr))}.wl-rh .wl-steps li:not(.on){display:none}.wl-c{padding:1.2rem .8rem}}</style>`;
+      // details of every word, in study order: the definition and the example with furigana
+      // clips of the word and of its example, where they exist (tools/word-audio.py → R2 words/)
+      const wlAuP = path.join(__dirname, "questions", "word-list", "audio", `${lv}.json`);
+      const wlAu = fs.existsSync(wlAuP) ? JSON.parse(fs.readFileSync(wlAuP, "utf-8")) : {};
+      const auOf = (x) => wlAu[x.w + "|" + x.r] || [null, null];
+      const wx = [];
+      let forced = 0;
+      for (const x of WL) {
+        const ja = x.ja ? fixReadings(await furiganaText(kuro, x.ja)) : "";
+        let ex = "";
+        if (x.ex && x.ex.ja) {
+          const marked = (x.ex.ja.match(/\*\*(.+?)\*\*/) || [])[1] || "";
+          const plain = markWord(fixReadings(await furiganaText(kuro, x.ex.ja.replace(/\*\*/g, ""))), marked);
+          ex = wordReading(plain, marked, x.w, x.r);
+          if (ex !== plain) forced++;
+        }
+        wx.push({ ja, ex, zh: (x.ex && x.ex.zh) || "", en: (x.ex && x.ex.en) || "", au: auOf(x) });
+      }
+      const wxDir = path.join(__dirname, "dist", "quiz", "wx");
+      fs.mkdirSync(wxDir, { recursive: true });
+      for (const lang of PAGE_LANGS) {
+        const en = lang.code !== "zh", m = meta[lang.code], v = langVariant(wlId, lang), t2 = (z, e) => (en ? e : z);
+        const mean = (x) => (en ? x.en : (x.zh || x.en));
+        for (let c = 0; c * WL_CH < n; c++) fs.writeFileSync(path.join(wxDir, `${lv}-${c}.${lang.code}.json`), JSON.stringify(wx.slice(c * WL_CH, (c + 1) * WL_CH).map((d) => (d.au[0] || d.au[1] ? [d.ja, d.ex, en ? d.en : d.zh, d.au[0] || "", d.au[1] || ""] : [d.ja, d.ex, en ? d.en : d.zh]))), "utf-8");
+        const dict = {}; for (const x of WL) if (!dict[x.w]) dict[x.w] = auOf(x)[0] ? [x.r, mean(x), auOf(x)[0]] : [x.r, mean(x)];
+        fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${lv}-wl.${lang.code}.json`), JSON.stringify(dict), "utf-8");
+        const li = (x, i) => `<li data-i="${i}"${x.n ? ` data-n="${x.n}"` : ""}${x.alt.length ? ` data-a="${wEsc(x.alt.join(" "))}"` : ""}><b lang="ja">${wEsc(x.w)}</b><i lang="ja">${x.r === x.w ? "" : wEsc(x.r)}</i><span>${wEsc(mean(x))}</span>${x.n ? `<em>×${x.n}</em>` : ""}</li>`;
+        const tierName = [
+          [t2("真题考过的词", "Asked on real tests"), t2("按考过的次数排，最常考的在前", "most asked first")],
+          [t2("练习题里用到的词", "Used in our practice questions"), ""],
+          [t2("词表里其余的词", "The rest of the list"), ""]];
+        let i0 = 0, u = 0;
+        const tiers = TIERS.map((T, ti) => {
+          if (!T.length) return "";
+          const groups = [];
+          for (let g = 0; g < T.length; g += WL_G) {
+            const xs = T.slice(g, g + WL_G); u++;
+            groups.push(`<details class="wl-u" id="u${u}" data-u="${u}"><summary><b>${t2(`第 ${u} 组`, `Group ${u}`)}</b><span lang="ja">${xs.slice(0, 3).map((x) => wEsc(x.w)).join("・")}</span></summary><ol class="wl-ws">${xs.map((x, k) => li(x, i0 + g + k)).join("")}</ol></details>`);
+          }
+          i0 += T.length;
+          return `<details class="wl-tier"${ti === 0 || !TIERS[0].length ? " open" : ""}><summary>${tierName[ti][0]}<small>${t2(`${num(T.length)} 个`, `${num(T.length)} words`)}${tierName[ti][1] ? " · " + tierName[ti][1] : ""}</small></summary><div class="wl-us">\n${groups.join("\n")}\n</div></details>`;
+        }).join("\n");
+        const body = wlCss + `<div id="wl" data-lv="${lv}" data-en="${en ? 1 : 0}" data-ch="${WL_CH}" data-base="${SITE_PATH}"${Object.keys(wlAu).length ? ` data-audio="${AUDIO_BASE}/words/"` : ""}>
+<div id="wl-top"></div><div id="wl-run" hidden></div>
+<div id="wl-list"><div class="wl-find"><input id="wl-q" type="search" placeholder="${t2("查一个词：词、读音或意思", "Look a word up: word, reading or meaning")}" aria-label="${t2("搜索", "Search")}"></div><div id="wl-res" hidden></div>
+${tiers}
+</div></div>
+<script src="${SITE_PATH}word-list.js?v=${WL_JS_HASH}" defer></script>
+<section class="quiz-about"><h2>${t2("这些词是怎么排的", "How the words are ordered")}</h2>
+<p>${t2(`先学真题考过的 ${num(askedN)} 个（2010–2026 年 ${level} 真题的文字词汇部分，考得多的在前，×2 表示考过 2 次），再学本站练习题里用到的，最后是词表里其余的。同一段里的顺序是打乱的，免得一组全是あ开头的词。每个词有读音、意思、一句日文释义和一个例句；点一下词可以看。`, `First the ${num(askedN)} words that real tests asked (the vocabulary sections of the 2010–2026 ${level} tests, most asked first; ×2 = asked twice), then the ones our practice questions use, then the rest of the list. Inside a part the order is mixed, so a group is not twenty words starting with あ. Every word has its reading, meaning, a one-line definition in Japanese and an example; tap a word to see them.`)}</p>
+<p>${t2(`学过的词会在 1、3、7、14、30 天后回来复习，都记得就算掌握。进度存在这个浏览器里，登录后在各设备间同步，也会出现在<a href="${SITE_PATH}review/">今日复习</a>里。`, `A word you have learned comes back after 1, 3, 7, 14 and 30 days; remembered every time, it counts as learned. Progress is kept in this browser, synced across devices when you sign in, and is part of <a href="${SITE_PATH}review/">today's review</a>.`)}</p>
+<p>${t2(`JLPT 从 2010 年起不再公布官方词表。范围用的是通行的 ${level} 词表（Jonathan Waller 整理，<a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>，CC BY），共 ${num(n - testOnly)} 个，一个词在几个级别都出现时算在最容易的那一级；另外加上 ${level} 真题考过、词表里没有的 ${num(testOnly)} 个。释义和例句是本站编写的。`, `The JLPT has published no official word list since 2010. The range is the commonly used ${level} list (compiled by Jonathan Waller, <a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>, CC BY), ${num(n - testOnly)} words — a word listed for several levels counts at the easiest — plus ${num(testOnly)} that real ${level} tests asked and the list does not have. Meanings and examples are written for this site.`)}</p>
+<p>${t2(`接着学：${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} 真题高频词</a>（带朗读） · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} 词汇练习</a> · <a href="${SITE_PATH}words/">我的生词本</a>。`, `Next: ${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} tested words</a> (read aloud) · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} vocabulary practice</a> · <a href="${SITE_PATH}words/">my word list</a>.`)}</p></section>`;
+        const schema = JSON.stringify([
+          { "@context": "https://schema.org", "@type": "LearningResource", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans",
+            educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, learningResourceType: "Vocabulary list",
+            about: { "@type": "Thing", name: "Japanese vocabulary" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
+          { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+            { "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE },
+            { "@type": "ListItem", position: 2, name: level, item: `${SITE}${level}/` },
+            { "@type": "ListItem", position: 3, name: m.crumb, item: v.url }] },
+        ]).replace(/</g, "\\u003c");
+        writeLangPage(wlId, lang, localizePage(renderQuiz(lang, { ...m, body, schema, noindex: !WORDS_PUBLIC }, v, level, null), lang, localizedPageIds));
+      }
+      if (WORDS_PUBLIC) quizPageIds.push(wlId);
+      console.log(`  Generated dist/${wlId}/ (${n} words: ${TIERS.map((t) => t.length).join(" / ")}; ${noZh} without a Chinese meaning; ${forced} example readings set from the word's own${WORDS_PUBLIC ? "" : "; not public"})`);
+    }
+    // Writing: fixed prompts of the level (questions/writing/{lv}.json, written by Claude Opus from
+    // docs/writing-brief.md), each with what a good answer does, expressions to use and a model
+    // answer. The list is in the HTML; the rest in dist/quiz/{lv}-writing.{lang}.json (furigana
+    // added here). site/writing.js; correction by the AI panel's writing mode. Not public yet.
+    const wrFile = path.join(__dirname, "questions", "writing", `${lv}.json`);
+    if (fs.existsSync(wrFile)) {
+      const WR = JSON.parse(fs.readFileSync(wrFile, "utf-8")), wrId = `${lv}-writing`;
+      const KINDS = { self: ["自己和身边", "About me"], diary: ["发生的事", "What happened"], describe: ["介绍 · 推荐", "Describe"], message: ["消息 · 邮件", "Message"], opinion: ["观点", "Opinion"], explain: ["说明数据", "Explain figures"], apply: ["申请材料", "Applications"] };
+      // 实用场景 (messages, mails, application papers) / 作文 (the rest): the list page's filter
+      const wrUse = (p) => p.kind === "message" || p.kind === "apply";
+      const wEsc = (x) => String(x == null ? "" : x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      const ruby = async (s) => fixReadings(await furiganaText(kuro, s));
+      const paras = (s) => String(s || "").split(/\n+/).map((p) => p.trim()).filter(Boolean);
+      const rich = [];
+      for (const p of WR) {
+        if (!KINDS[p.kind]) throw new Error(`questions/writing/${lv}.json ${p.id}: kind ${p.kind}`);
+        rich.push({ ja: p.ja ? await ruby(p.ja) : "", hints: await Promise.all(p.hints.map((h) => ruby(h.ja))), model: await Promise.all(paras(p.model.ja).map(ruby)) });
+      }
+      const lens = `${WR[0].len[0]}–${WR[0].len[1]}`;
+      const meta = {
+        en: { title: `JLPT ${level} Writing Practice — ${WR.length} Prompts with Model Answers`,
+          desc: `${WR.length} Japanese writing prompts for ${level}: real-life messages and mails (school, housing, part-time work, applications) and short essays. Write ${lens} characters, then compare with a model answer and its translation, or have the AI correct your text.`,
+          h1: `JLPT ${level} Writing Practice`, crumb: `${level} Writing`,
+          lead: `${WR.length} prompts, ${lens} characters each. Write, then check against a model answer or have the AI correct it.`,
+          nav: navLinks(wrId, true) },
+        zh: { title: `JLPT ${level} 写作练习 - ${WR.length} 道题，有参考范文和 AI 批改`,
+          desc: `${level} 日语写作题 ${WR.length} 道：一半是实用场景（和老师沟通、租房、打工、申请学校的消息和邮件），一半是作文。每篇 ${lens} 字，写完对照参考范文和翻译，或者让 AI 批改。`,
+          h1: `JLPT ${level} 写作练习`, crumb: `${level} 写作`,
+          lead: `${WR.length} 道题，每篇 ${lens} 字。写完对照参考范文，或者让 AI 批改。`,
+          nav: navLinks(wrId, false) },
+      };
+      const wrCss = `<style>#wr-app{margin-top:1rem}.wr-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.7rem}.wr-list li{margin:0}
+.wr-list a{display:block;height:100%;box-sizing:border-box;border:1px solid var(--border,#ccc);border-radius:12px;padding:.8rem .95rem;color:inherit;text-decoration:none}.wr-list a:hover{border-color:var(--ui)}.wr-list b{display:block;font-size:1.02rem;margin:.15rem 0 .3rem}.wr-list small{display:flex;justify-content:space-between;gap:.5rem;font-size:.76rem;color:var(--text-muted)}.wr-list p{margin:0;font-size:.86rem;color:var(--text-muted);line-height:1.6}
+.wr-flt{display:flex;flex-wrap:wrap;gap:.45rem;margin:0 0 .9rem}.wr-flt button{font:inherit;font-size:.88rem;padding:.35rem .9rem;border-radius:999px;border:1px solid var(--border,#ccc);background:transparent;color:inherit;cursor:pointer}.wr-flt button.on{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wr-list li[hidden]{display:none}#wr-app.wr-one .wr-flt{display:none}
+.wr-st.s1{color:var(--text-strong)}.wr-st.s2{color:var(--ui)}#wr-app.wr-one .wr-list{display:none}
+#wr-one h2{margin:.3rem 0 .5rem;font-size:1.35rem;border:0;padding:0}.wr-back{display:flex;justify-content:space-between;font-size:.85rem;color:var(--text-muted);margin:0 0 .6rem}.wr-back a{color:var(--text-muted);text-decoration:none}
+.wr-task{font-size:1.02rem;line-height:1.8;margin:.3rem 0}.wr-ja{color:var(--text-muted);font-size:.95rem;line-height:2;margin:.2rem 0}.wr-meta{font-size:.8rem;color:var(--text-muted);margin:.3rem 0 .9rem}
+.wr-pts{background:var(--chip-bg);border-radius:10px;padding:.6rem .9rem;font-size:.9rem}.wr-pts ul{margin:.3rem 0 0;padding-left:1.2rem}.wr-pts li{margin:.15rem 0}
+.wr-hints{margin:.7rem 0;font-size:.9rem}.wr-hints summary{cursor:pointer;color:var(--ui)}.wr-hints ul{list-style:none;margin:.5rem 0 0;padding:0}.wr-hints li{display:grid;grid-template-columns:minmax(9rem,auto) 1fr;gap:.2rem 1rem;padding:.35rem 0;border-top:1px solid var(--border,#e5e5e5);margin:0}.wr-hints li span[lang]{font-size:1rem}.wr-hints li span+span{color:var(--text-muted)}
+#wr-text{display:block;width:100%;box-sizing:border-box;margin-top:.9rem;font:inherit;font-size:1.08rem;line-height:1.9;padding:.8rem .9rem;border-radius:12px;border:1px solid var(--border,#ccc);background:var(--surface-2,transparent);color:inherit;resize:vertical}#wr-text:focus{outline:2px solid var(--ui);outline-offset:1px}
+.wr-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;margin:.6rem 0 .2rem}#wr-n{font-size:.85rem;color:var(--text-muted)}#wr-n.ok{color:var(--ui)}#wr-n.over{color:var(--accent)}.wr-acts{display:flex;gap:.5rem}
+.wr-btn{display:inline-block;font:inherit;font-size:.92rem;line-height:1.3;padding:.5rem 1.1rem;border-radius:9px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer;text-decoration:none}.wr-btn.wr-main{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
+.wr-saved,.wr-mut{font-size:.8rem;color:var(--text-muted);margin:.2rem 0}.wr-sync{display:inline-flex;align-items:center;gap:.4rem;font-size:.88rem;color:var(--text-strong,inherit);cursor:pointer;margin-right:.6rem}.wr-sync input{width:1rem;height:1rem;accent-color:var(--ui)}#wr-model{margin-top:1.4rem;border-top:1px solid var(--border,#ddd);padding-top:.4rem}#wr-model h3{margin:.8rem 0 .4rem}
+.wr-mj p{font-size:1.08rem;line-height:2.2;margin:.4rem 0}.wr-mt p{font-size:.9rem;color:var(--text-muted);line-height:1.8;margin:.4rem 0}.wr-note{background:var(--chip-bg);border-radius:10px;padding:.6rem .9rem;font-size:.9rem}.wr-note b{display:block;font-size:.8rem;color:var(--text-muted);font-weight:500}
+@media(max-width:600px){.wr-hints li{grid-template-columns:1fr}.wr-bar{flex-direction:column;align-items:stretch}.wr-acts .wr-btn{flex:1 1 0;text-align:center}}</style>`;
+      for (const lang of PAGE_LANGS) {
+        const en = lang.code !== "zh", m = meta[lang.code], v = langVariant(wrId, lang), t2 = (z, e) => (en ? e : z), bi = (o) => (en ? o.en : o.zh);
+        fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${wrId}.${lang.code}.json`), JSON.stringify(WR.map((p, i) => ({
+          id: p.id, kind: p.kind, title: bi(p.title), task: bi(p.task), ja: rich[i].ja, jaPlain: p.ja || "", len: p.len, points: bi(p.points),
+          hints: p.hints.map((h, k) => ({ ja: rich[i].hints[k], m: bi(h) })),
+          model: { ja: rich[i].model, plain: p.model.ja, tr: paras(bi(p.model)) }, note: p.note ? bi(p.note) : "" }))), "utf-8");
+        const body = wrCss + `<div id="wr-app" data-lv="${lv}" data-en="${en ? 1 : 0}" data-src="${SITE_PATH}quiz/${wrId}.${lang.code}.json">
+<p class="wr-flt"><button type="button" class="on" data-f="all">${t2("全部", "All")} ${WR.length}</button><button type="button" data-f="use">${t2("实用场景", "Real-life")} ${WR.filter(wrUse).length}</button><button type="button" data-f="essay">${t2("作文", "Essays")} ${WR.filter((p) => !wrUse(p)).length}</button></p>
+<ol class="wr-list">
+${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.split("-")[1]}" data-id="${p.id}"><small><span>${i + 1} · ${KINDS[p.kind][en ? 1 : 0]}</span><span class="wr-st"></span></small><b>${wEsc(bi(p.title))}</b><p>${wEsc(bi(p.task))}</p></a></li>`).join("\n")}
+</ol><div id="wr-one"></div></div>
+<script src="${SITE_PATH}writing.js?v=${WR_JS_HASH}" defer></script>
+<section class="quiz-about"><h2>${t2("怎么用", "How to use it")}</h2>
+<p>${t2(`挑一道题，先不看提示写一遍，长度大致在 ${lens} 字。写完有两种对照方式：看参考范文和它的翻译，或者点「AI 批改」（需要登录，每天 20 次），AI 会指出要改的地方并给出改好的版本，保留你自己的内容。题目从容易到难排。`, `Pick a prompt and write it once without the hints, about ${lens} characters. Then check it two ways: read the model answer and its translation, or press “Correct with AI” (signed in, 20 a day) — the AI shows what to fix and gives your text corrected, keeping your own content. The prompts run from easier to harder.`)}</p>
+<p>${t2("JLPT 不考写作，但能写出来的语法和词才是真的会了。写的内容默认只存在你这个浏览器里；登录后可以勾选「保存到我的账号」，换设备也能看到，取消勾选会从账号里删除。点「AI 批改」时，题目和你写的内容会发给本站的 AI。", "The JLPT has no writing section, but the grammar and words you can write with are the ones you really know. By default what you write stays in this browser; signed in, you can tick “Save to my account” to see it on other devices, and unticking deletes it from the account. When you press “Correct with AI”, the task and your text are sent to the site's AI.")}</p></section>`;
+        const schema = JSON.stringify([
+          { "@context": "https://schema.org", "@type": "LearningResource", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans",
+            educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, learningResourceType: "Writing practice",
+            about: { "@type": "Thing", name: "Japanese writing" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
+          { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+            { "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE },
+            { "@type": "ListItem", position: 2, name: level, item: `${SITE}${level}/` },
+            { "@type": "ListItem", position: 3, name: m.crumb, item: v.url }] },
+        ]).replace(/</g, "\\u003c");
+        writeLangPage(wrId, lang, localizePage(renderQuiz(lang, { ...m, body, schema, noindex: !WRITING_PUBLIC }, v, level, null), lang, localizedPageIds));
+      }
+      if (WRITING_PUBLIC) quizPageIds.push(wrId);
+      console.log(`  Generated dist/${wrId}/ (${WR.length} writing prompts${WRITING_PUBLIC ? "" : ", not public"})`);
     }
     if (ARTICLE_LEVELS[lv] && ARTICLES.length) await writeArticlePages(level, { navLinks, renderQuiz });
     if (!mocks.length) continue;
@@ -6814,7 +7129,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     }
     const levelsSrc = writeQuizData("word-levels.json", levels);
     // The 复习 pages' tab bar: 错题 | 生词本 | 语法卡, the current one filled.
-    const wbSwitch = (cur, en) => `<nav class="wb-switch" aria-label="${en ? "Review" : "复习"}">${[["progress", `<svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6M12 21V9M19 21V3"/></svg>`, en ? "Progress" : "进度"], ["review", "✍", en ? "Mistakes" : "错题"], ["words", "📖", en ? "Word list" : "生词本"], ["my-grammar", "🗂", en ? "Grammar cards" : "语法卡"], ...(NOTES_SRC ? [["my-notes", "✎", en ? "Notes" : "笔记"]] : [])].map(([id, ico, l]) =>
+    const wbSwitch = (cur, en) => `<nav class="wb-switch" aria-label="${en ? "Review" : "复习"}">${[["progress", `<svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6M12 21V9M19 21V3"/></svg>`, en ? "Progress" : "进度"], ["review", "✍", en ? "Today" : "今日复习"], ["words", "📖", en ? "Word list" : "生词本"], ["my-grammar", "🗂", en ? "Grammar cards" : "语法卡"], ...(NOTES_SRC ? [["my-notes", "✎", en ? "Notes" : "笔记"]] : [])].map(([id, ico, l]) =>
       id === cur ? `<b aria-current="page"><span aria-hidden="true">${ico}</span>${l}</b>` : `<a href="${SITE_PATH}${en ? "" : "zh/"}${id}/"><span aria-hidden="true">${ico}</span>${l}</a>`).join("")}</nav>`;
     const WB_JS = fs.readFileSync(path.join(__dirname, "site", "words.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "words.js"), WB_JS, "utf-8");
@@ -6823,7 +7138,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 .wb-switch{display:inline-flex;flex-wrap:wrap;max-width:100%;box-sizing:border-box;gap:4px;margin:1.2rem 0 .2rem;padding:4px;border:1px solid var(--border);border-radius:14px;background:var(--card-bg)}
 .wb-switch a,.wb-switch b{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.5rem;border-radius:10px;font-size:1.05rem;font-weight:600;text-decoration:none;color:var(--ui)}
 .wb-switch b{background:var(--ui);color:var(--ui-on)}.wb-switch a:hover{background:var(--ui-soft)}.wb-switch small{font-weight:400;opacity:.75;font-size:.8em}
-@media (max-width:1280px){.wb-switch a,.wb-switch b{padding:.55rem .8rem;font-size:.95rem;white-space:nowrap}}@media (max-width:600px){.wb-switch{display:flex;flex-wrap:nowrap}.wb-switch a,.wb-switch b{flex:1 1 auto;justify-content:center;padding:.55rem .3rem;font-size:.95rem;white-space:nowrap}.wb-switch span{display:none}}.wb-switch .ico{color:inherit;margin:0}.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
+@media (max-width:1280px){.wb-switch a,.wb-switch b{padding:.55rem .8rem;font-size:.95rem;white-space:nowrap}}@media (max-width:600px){.wb-switch{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.wb-switch::-webkit-scrollbar{display:none}.wb-switch a,.wb-switch b{flex:1 1 auto;justify-content:center;padding:.55rem .3rem;font-size:.95rem;white-space:nowrap}.wb-switch span{display:none}}.wb-switch .ico{color:inherit;margin:0}.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
 .wb-sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem .9rem;border-radius:var(--radius);background:var(--chip-bg);margin:0 0 1rem}
 .wb-btn{font:inherit;font-size:.88rem;padding:.35rem .8rem;border-radius:8px;border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer;white-space:nowrap}.wb-primary{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-big{font-size:1.05rem;padding:.6rem 1.6rem}
 .wb-list{list-style:none;padding:0;margin:0}.wb-list li{display:grid;grid-template-columns:minmax(6rem,auto) 1fr auto;gap:.3rem 1rem;align-items:center;padding:.65rem .2rem;border-bottom:1px solid var(--border)}
@@ -6842,7 +7157,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       const en = lang.code === "en", v = langVariant("words", lang), m = meta[lang.code];
       writeLangPage("words", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${wbSwitch("words", en)}<div id="wb-app" data-levels="${levelsSrc}"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
+        body: `${wbCss}${wbSwitch("words", en)}<div id="wb-app" data-levels="${levelsSrc}"${WORDS_LIVE ? ' data-lvw="1"' : ""}><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
@@ -7188,6 +7503,10 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       for (const x of b.practice.questions) if (!x.pre) (q[b.practice.types[x.type].g] = q[b.practice.types[x.type].g] || []).push(x.id);   // 预习 questions count on the level they belong to
       return [L, { q, m: b.mocks.map((m) => m.test.id) }];
     })));
+    {
+      const homeFile = path.join(__dirname, OUT);
+      fs.writeFileSync(homeFile, fs.readFileSync(homeFile, "utf-8").replace(HOME_DASH_SLOT, () => homeDashHtml(pgSrc)), "utf-8");
+    }
     const pgMeta = {
       en: { title: "Your Progress — Every JLPT Level and Skill on One Page", desc: "What you have done on jpnotes.dev: questions answered and accuracy by level and skill, grammar points, mock tests, streak and reviews due.", h1: "Your progress", crumb: "Progress", lead: "" },
       zh: { title: "我的进度 - 各级别、各项目学到哪了", desc: "在 jpnotes.dev 学到哪了：各级别词汇、语法、听力、阅读做了多少题、正确率多少，掌握了多少语法点，模拟题几分，今天该复习什么。", h1: "我的进度", crumb: "我的进度", lead: "" },
@@ -7199,7 +7518,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
 .pg-lv ul{list-style:none;margin:0;padding:0}.pg-lv li{margin:0;border-bottom:1px solid var(--border)}
 .pg-lv a{display:grid;grid-template-columns:5.6rem minmax(0,1fr) 7.6rem 7.2rem;align-items:center;gap:.2rem 1rem;padding:.6rem .3rem;color:var(--text);text-decoration:none}html[lang="en"] .pg-lv a{grid-template-columns:9.4rem minmax(0,1fr) 5.6rem 7.6rem}
 .pg-lv a:hover{background:var(--ui-soft)}.pg-lv a b{font-weight:600}.pg-bar{height:8px;border-radius:4px;background:var(--border);overflow:hidden}.pg-bar i{display:block;height:100%;background:var(--ui);border-radius:4px}
-.pg-n,.pg-r{font-size:.88rem;color:var(--text-muted);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.pg-note{font-size:.85rem}
+.pg-n,.pg-r{font-size:.88rem;color:var(--text-muted);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.pg-note{font-size:.85rem}.pg-lv .pg-done{margin:.5rem .3rem 0;font-size:.9rem}.pg-lv .pg-done a{display:inline;padding:0;color:var(--link)}.pg-lv .pg-done a:hover{background:none;text-decoration:underline}
 @media(max-width:600px){.pg-sum{grid-template-columns:1fr 1fr}.pg-sum>:first-child{grid-column:1/-1}.pg-lv a,html[lang="en"] .pg-lv a{grid-template-columns:1fr auto;gap:.15rem .8rem}.pg-lv a b{grid-row:1}.pg-bar{grid-row:2;grid-column:1/-1;height:6px}.pg-n{grid-row:1;grid-column:2}.pg-r{grid-row:3;grid-column:1/-1;text-align:left}.pg-r:empty{display:none}}</style>`;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("progress", lang), m = pgMeta[lang.code];
@@ -7211,23 +7530,24 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       }, v, "", null), lang, localizedPageIds));
     }
 
-    // /review/: 复习 › 错题 — every level's review list (site/review.js); the
-    // questions are done on the practice pages (#review / #reviewlist).
-    const RV_JS = fs.readFileSync(path.join(__dirname, "site", "review.js"), "utf-8");
+    // /review/: 今日复习 — words, grammar cards and missed questions due today in one run, then
+    // every level's review list (site/review.js); the questions are done on the practice pages
+    // (#today / #review / #reviewlist).
+    const RV_JS = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "review.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "review.js"), RV_JS, "utf-8");
     const rvHash = require("crypto").createHash("md5").update(RV_JS).digest("hex").slice(0, 8);
     const rvMeta = {
-      en: { title: "Review — Your JLPT Mistakes, Word List and Grammar Cards", desc: "Everything to review on jpnotes.dev in one place: the practice questions you missed, by level and due date, plus your word list and grammar cards.", h1: "Review", crumb: "Review",
-        lead: "Questions you missed. Each comes back until you have it." },
-      zh: { title: "复习 - 错题、生词本、语法卡一页看完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法卡。", h1: "复习", crumb: "复习",
-        lead: "做错的题会隔几天再来一遍，直到真的会了。" },
+      en: { title: "Review — Your JLPT Mistakes, Word List and Grammar Cards", desc: "Everything to review on jpnotes.dev in one place: the practice questions you missed, by level and due date, plus your word list and grammar cards.", h1: "Today's review", crumb: "Review",
+        lead: "Words, grammar cards and missed questions due today, in one run." },
+      zh: { title: "复习 - 错题、生词本、语法卡一页看完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法卡。", h1: "今日复习", crumb: "今日复习",
+        lead: "到期的生词、语法卡和错题，一次做完。" },
     };
-    const rvCss = `<style>.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
+    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}.rv-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;margin-left:.4rem;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}#wrong{scroll-margin-top:4.5rem}.rv-flash{animation:rvflash 1.4s ease-out}@keyframes rvflash{0%,35%{background:var(--ui-soft);box-shadow:0 0 0 .5rem var(--ui-soft)}100%{background:transparent;box-shadow:0 0 0 .5rem transparent}}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-h{font-size:1.15rem;margin:0 0 .4rem}.td-h small{font-weight:400;color:var(--text-muted)}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("review", lang), m = rvMeta[lang.code];
       writeLangPage("review", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${rvCss}${wbSwitch("review", en)}<div id="rv-app"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
+        body: `${wbCss}${mgCss}${rvCss}${wbSwitch("review", en)}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-audio="${AUDIO_BASE}/words/"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
@@ -8216,8 +8536,6 @@ body:not(.has-ai) .nav-tool-ai {
 .nav-header a { display: flex; align-items: center; color: inherit; text-decoration: none; }
 .nav-header .seal-mark { margin-right: .5rem; }
 #sidebar:not(.collapsed) .nav-tools { border-bottom: 1px solid var(--sidebar-border); }
-#sidebar .nav-scroll > .sb-sec:first-child { margin-top: 0; border-top: 0; }
-#sidebar .sb-today.on { box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar.collapsed .nav-header { color: var(--text-strong); }
 html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden; pointer-events: none; }
 @media (max-width: 768px) {
@@ -8278,33 +8596,44 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
    level's list, then 更多. */
 #sidebar .nav-group { font-size: .8rem; letter-spacing: .02em; text-transform: none; padding: .55rem 1.2rem .35rem; }
 #sidebar .nav-group-wrap + .nav-group-wrap { border-top: 1px solid var(--sidebar-border, var(--border)); }
-#sidebar .sb-today { display: flex; align-items: center; gap: .6rem; margin: .1rem .8rem .6rem; padding: .55rem .7rem; border-radius: var(--radius); background: var(--ui-soft); color: var(--sidebar-heading); text-decoration: none; font-size: .82rem; line-height: 1.35; }
-#sidebar .sb-today b { font-weight: 700; }
-#sidebar .sb-today small { display: block; color: var(--sidebar-text); font-size: .74rem; }
-#sidebar .sb-today .sb-go { margin-left: auto; font-size: 1.1rem; color: var(--ui); }
-#sidebar .sb-sec { margin-top: .5rem; border-top: 1px solid var(--sidebar-border, var(--border)); font-size: .7rem; letter-spacing: .06em; color: var(--sidebar-text); padding: .65rem 1.2rem .2rem; font-weight: 600; }
-#sidebar .sb-tabs { display: flex; gap: .25rem; padding: .3rem 1rem .5rem 1.2rem; }
-#sidebar .sb-tabs button { flex: 1; min-width: 0; padding: .42rem 0 .38rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: var(--radius-sm); background: none; color: var(--sidebar-text); font: 700 .74rem/1 system-ui, sans-serif; letter-spacing: .03em; cursor: pointer; }
-#sidebar .sb-tabs button:hover { border-color: var(--ui); color: var(--sidebar-heading); }
-#sidebar .sb-tabs [aria-pressed="true"], #sidebar .sb-tabs [aria-pressed="true"]:hover { color: var(--ui-on); background: var(--ui); border-color: var(--ui); }
+#sidebar .sb-lvl { margin: .7rem .8rem .5rem; border-radius: var(--radius-lg); background: var(--card-bg); box-shadow: 0 0 0 1px var(--sidebar-border, var(--border)); }
+#sidebar .sb-lvb { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: .55rem .8rem; border: 0; border-radius: inherit; background: none; color: var(--sidebar-heading); font: inherit; text-align: left; cursor: pointer; }
+#sidebar .sb-lvb small { display: block; font-size: .7rem; line-height: 1.4; color: var(--sidebar-text); }
+#sidebar .sb-lvb b { font-size: 1.02rem; line-height: 1.4; }
+#sidebar .sb-lvb .nav-caret { font-size: .8rem; color: var(--sidebar-text); }
+#sidebar .sb-lvb[aria-expanded="true"] .nav-caret { transform: rotate(180deg); }
+#sidebar .sb-tabs { padding: 0 .4rem .4rem; }
+#sidebar .sb-tabs button { display: block; width: 100%; padding: .42rem .5rem; border: 0; border-radius: var(--radius-sm); background: none; color: var(--sidebar-text); font: inherit; font-size: .84rem; text-align: left; cursor: pointer; }
+#sidebar .sb-tabs button:hover { background: var(--sidebar-hover-bg); color: var(--sidebar-heading); }
+#sidebar .sb-tabs [aria-pressed="true"] { color: var(--ui); background: var(--ui-soft); }
+#sidebar .sb-h { display: flex; align-items: center; gap: .6rem; width: 100%; box-sizing: border-box; margin: 0; padding: .55rem 1.2rem .25rem; border: 0; background: none; color: var(--sidebar-heading); font: inherit; font-size: .88rem; font-weight: 700; line-height: 1.4; text-align: left; text-decoration: none; white-space: nowrap; }
+#sidebar .sb-ic { flex: none; width: 17px; height: 17px; opacity: .85; }
+#sidebar a.sb-h, #sidebar button.sb-h { width: auto; min-width: calc(100% - 1.6rem); margin: .1rem .8rem; padding: .45rem .4rem; border-radius: var(--radius); cursor: pointer; }
+#sidebar a.sb-h:hover, #sidebar button.sb-h:hover { background: var(--sidebar-hover-bg); }
+#sidebar a.sb-h.on { background: var(--ui); color: var(--ui-on); }
+#sidebar .sb-tb .nav-caret { margin-left: auto; }
+#sidebar .sb-tb[aria-expanded="true"] .nav-caret { transform: rotate(90deg); }
+#sidebar .sb-panel + .sb-h, #sidebar .sb-panel ~ .sb-h { margin-top: .15rem; }
+#sidebar #sb-tools, #sidebar .sb-tb[aria-expanded="false"] { margin-bottom: 1rem; }
+#sidebar .sb-m { display: flex; flex-wrap: wrap; align-items: baseline; padding: 0 0 0 2.75rem; color: var(--sidebar-text); font-size: .84rem; white-space: nowrap; }
+#sidebar .sb-m i { margin: 0; font-style: normal; opacity: .5; }
+#sidebar .sb-m .sb-k { padding: .3rem .25rem; border-radius: var(--radius-sm); }
+body.lang-en #sidebar .sb-m .sb-k { font-size: .78rem; padding: .3rem .14rem; }
+#sidebar .sb-m .sb-k:first-child { margin-left: -.25rem; }
+#sidebar .sb-m .sb-k.on { box-shadow: none; }
 #sidebar .sb-panel { display: none; }
 #sidebar .sb-panel.on { display: block; }
-#sidebar .sb-k { display: block; padding: .38rem 1.2rem; font-size: .84rem; font-weight: 600; line-height: 1.4; color: var(--sidebar-heading); text-decoration: none; }
+#sidebar .sb-k { display: block; padding: .3rem 1.2rem .3rem 2.75rem; font-size: .84rem; line-height: 1.4; color: var(--sidebar-text); text-decoration: none; }
 #sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
-#sidebar .sb-k.on { color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
+#sidebar .sb-k.on { font-weight: 600; color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar .sb-tag { margin-left: .5rem; padding: .1rem .4rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .64rem; font-style: normal; font-weight: 600; vertical-align: .08em; white-space: nowrap; }
 #sidebar .sb-panel .nav-group-wrap { display: none; }
 #sidebar .sb-panel .nav-group-wrap.here { display: block; margin: 0 0 .4rem; }
 #sidebar .sb-panel .here:not(.expanded) .nav-group-items { display: block; }
 #sidebar .sb-panel .here:not(.expanded) .nav-group-items > :not(.active):not(.nav-sub) { display: none; }
 #sidebar .sb-k.in { color: var(--ui); }
-#sidebar .sb-chips { display: flex; flex-wrap: wrap; gap: .3rem; padding: .25rem 1rem .5rem 1.2rem; }
-#sidebar .sb-chips a { font-size: .72rem; padding: .22rem .55rem; border: 1px solid var(--sidebar-border, var(--border)); border-radius: 999px; color: var(--sidebar-text); text-decoration: none; }
-#sidebar .sb-chips a:hover { border-color: var(--ui); color: var(--sidebar-heading); }
-#sidebar .sb-chips a.on { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
-#sidebar .sb-row { padding-bottom: .2rem; }
-#sidebar .sb-row a { font-size: .78rem; padding: .28rem .7rem; }
-#sidebar .sb-link { display: block; padding: .38rem 1.2rem; font-size: .84rem; line-height: 1.4; font-weight: 600; color: var(--sidebar-heading); text-decoration: none; }
+#sidebar .sb-panel .nav-group { padding: .3rem 1.2rem .3rem 2.75rem; font-size: .8rem; font-weight: 400; color: var(--sidebar-text); }
+#sidebar .sb-link { display: block; padding: .3rem 1.2rem .3rem 2.75rem; font-size: .84rem; line-height: 1.4; color: var(--sidebar-text); text-decoration: none; }
 #sidebar .sb-link:hover, #sidebar .sb-link.active { color: var(--ui); }
 #sidebar .sb-grp { margin: .5rem 1rem .1rem 1.2rem; padding-top: .45rem; border-top: 1px dashed var(--sidebar-border, var(--border)); font-size: .7rem; font-weight: 600; line-height: 1.35; color: var(--sidebar-heading); opacity: .85; }
 #sidebar .nav-group-items > .sb-grp:first-child { margin-top: .15rem; padding-top: .1rem; border-top: 0; }
@@ -8729,6 +9058,61 @@ body.sidebar-collapsed #content.home {
     margin-left: calc(var(--sidebar-w) + max(0px, (100vw - var(--sidebar-w) - 1100px) / 2));
   }
 }
+/* The returning reader's home (site/home-dash.js) */
+html.has-dash .home-hero { display: none; }
+#home-dash { padding: 2rem 0 .6rem; }
+html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
+#home-dash h1 { font-size: 1.75rem; line-height: 1.35; margin: 0 0 1.1rem; border: 0; padding: 0; color: var(--text-strong); }
+.hd-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1rem; }
+.hd-card { padding: 1.1rem 1.2rem 1.2rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); }
+.hd-grid .hd-go { grid-row: span 2; }
+.hd-goal { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 2rem; border-color: transparent; background: var(--panel-bg); }
+.hd-card.hd-goal h2 { margin: 0; font-size: .85rem; font-weight: 600; color: var(--text-muted); }
+.hd-goal .hd-ex { margin: .1rem 0; font-size: 1.35rem; font-weight: 700; line-height: 1.4; color: var(--text-strong); }
+.hd-goal small { font-size: .88rem; color: var(--text-muted); }
+.hd-goal small b { color: var(--text-strong); }
+.hd-done { flex: 0 1 17rem; min-width: 12rem; font-size: .88rem; color: var(--text-muted); }
+.hd-bar { display: block; height: 6px; margin: .4rem 0 .5rem; border-radius: 3px; background: var(--border); overflow: hidden; }
+.hd-bar i { display: block; height: 100%; min-width: 3px; background: var(--ui); }
+.hd-done a, .hd-done button { margin-right: 1.1rem; padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: none; cursor: pointer; }
+.hd-done a:hover, .hd-done button:hover { text-decoration: underline; }
+.hd-pick { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.hd-pick button { padding: .42rem .85rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); color: var(--text); font: inherit; font-size: .92rem; cursor: pointer; }
+.hd-pick button:hover { border-color: var(--ui); }
+.hd-pick button[aria-pressed="true"] { border-color: var(--ui); background: var(--ui); color: var(--ui-on); }
+.hd-pick hr { flex: 0 0 100%; height: 0; margin: 0; border: 0; }
+.hd-pick .hd-x { border-color: transparent; background: none; color: var(--text-muted); }
+.hd-card h2 { font-size: 1.05rem; margin: 0 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }
+.hd-go ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.hd-go li { margin: 0; }
+.hd-go a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 1rem; border: 1px solid var(--border); border-radius: var(--radius); color: var(--text); text-decoration: none; }
+.hd-go a:hover { border-color: var(--ui); }
+.hd-go a b { display: block; font-size: 1.02rem; line-height: 1.5; color: var(--text-strong); }
+.hd-go a small { display: block; margin-top: .15rem; font-size: .85rem; color: var(--text-muted); }
+.hd-go a i { flex: none; font-style: normal; color: var(--ui); }
+.hd-go a.hd-first { background: var(--ui-soft); border-color: transparent; padding: 1.1rem 1rem; }
+.hd-go a.hd-first:hover { border-color: var(--ui); }
+.hd-go a.hd-first i { padding: .5rem 1rem; border-radius: var(--radius); background: var(--ui); color: var(--ui-on); font-weight: 600; font-size: .92rem; white-space: nowrap; }
+.hd-n { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; margin: 0 0 .8rem; color: var(--text-muted); font-size: .92rem; }
+.hd-n b { font-size: 1.35rem; color: var(--text-strong); }
+.hd-p { margin: 0 0 .8rem; color: var(--text-muted); font-size: .92rem; line-height: 1.7; }
+.hd-p:last-child { margin-bottom: 0; }
+.hd-btn { display: inline-block; padding: .45rem 1rem; border: 1px solid var(--border); border-radius: var(--radius); color: var(--ui); font-size: .92rem; font-weight: 600; text-decoration: none; }
+.hd-btn:hover { border-color: var(--ui); }
+.hd-btn.on { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
+.hd-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: .4rem; max-width: 18rem; margin: 0 0 .9rem; }
+.hd-week > span { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 3.6rem; }
+.hd-week i { width: 100%; border-radius: 3px 3px 0 0; background: var(--ui); opacity: .75; }
+.hd-week em { width: 100%; padding-top: .2rem; border-top: 1px solid var(--border); text-align: center; font-style: normal; font-size: .72rem; line-height: 1.3; color: var(--text-muted); }
+.hd-grid { margin-bottom: 1.6rem; }
+.hd-grid .hd-go { display: flex; flex-direction: column; }
+.hd-more { margin-top: auto; padding-top: 1.1rem; font-size: .92rem; }
+.hd-more p { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; margin: .5rem 0 0; }
+.hd-more p > span:first-child { color: var(--text-muted); }
+.hd-go .hd-more a { display: inline; padding: 0; border: 0; color: var(--link); }
+.hd-go .hd-more a:hover { text-decoration: underline; }
+@media (max-width: 820px) { .hd-grid { grid-template-columns: minmax(0, 1fr); gap: .8rem; } }
+@media (max-width: 768px) { #home-dash { padding-top: .8rem; } #home-dash h1 { font-size: 1.4rem; margin-bottom: .8rem; } .hd-card { padding: 1rem; } .hd-go a, .hd-go a.hd-first { gap: .6rem; padding: .8rem; } .hd-go a b { font-size: .98rem; } .hd-go a.hd-first i { padding: .45rem .75rem; } }
 .home-hero {
   display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); grid-template-areas: "copy note" "actions note"; grid-template-rows: auto 1fr; gap: 0 2.6rem; align-items: start;
   padding: 2.2rem 0 2.4rem; border-bottom: 1px solid var(--border); margin-bottom: 2.2rem;

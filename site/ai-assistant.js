@@ -21,7 +21,10 @@
   // Practice / mock test pages: no lesson; the context is the question being
   // explained, set by quiz.js through window.jpAI.explain() after an answer.
   var quizApp = document.getElementById('quiz-app');
-  var QUIZ = !article && !!quizApp && quizApp.getAttribute('data-mode') !== 'cards';
+  // Writing pages (/n3-writing/, site/writing.js): the same panel as on practice pages; the context
+  // is the prompt, its model answer and what the reader wrote, and the AI corrects it.
+  var WRITE = !article && !!document.getElementById('wr-app');
+  var QUIZ = WRITE || (!article && !!quizApp && quizApp.getAttribute('data-mode') !== 'cards');
   // Every other page (home, overviews, hubs, flashcards): a general tutor with no page context.
   var GENERAL = !article && !QUIZ;
   if (!window.fetch || !window.ReadableStream) return;
@@ -211,6 +214,13 @@
     if (GENERAL) return isEn()
       ? 'You are a Japanese grammar tutor helping a JLPT learner on ' + location.origin + ' (free grammar notes N5–N1). Answer any Japanese question. Reply in English. In Japanese examples, put the kana reading right after each kanji word in full-width parentheses, e.g. 雨（あめ）に降（ふ）られた, and add an English translation. When a lesson on the site covers the point, say so (lessons are at ' + location.origin + '/lessonNN/). Be concise, example-heavy, no filler.' + effortPrompt(cfg)
       : '你是一位日语语法老师，正在辅导一位备考 JLPT 的中文母语学习者（网站 ' + location.origin + '，N5–N1 免费语法笔记）。回答任何日语问题，用中文。日语例句里的汉字请紧跟全角括号标注假名读音，格式如「雨（あめ）に降（ふ）られた」，并附中文翻译。回答简洁、多用例句、少说套话。' + effortPrompt(cfg);
+    if (WRITE) return isEn()
+      ? 'You are a Japanese writing teacher correcting a short text a JLPT learner wrote on ' + location.origin + location.pathname + '. The task, what a good answer does, a model answer and the learner\u2019s text are below. ' +
+        'Reply in English, in this order: (1) one sentence: does it answer the task, and how does it read; (2) at most 5 corrections, each as \u201coriginal \u2192 corrected\u201d with one sentence of reason \u2014 real mistakes in grammar and word choice first, then unnatural wording; if there is nothing to correct, say so plainly; (3) the whole text corrected, keeping the learner\u2019s own content and meaning (never replace it with the model answer); (4) one expression worth using next time. Keep the corrected Japanese within the level shown. Put the kana reading in full-width parentheses after kanji words the learner may not know, e.g. 雨（あめ）. No tables (the panel is narrow). No praise, no filler. If the text is not Japanese, has nothing to do with the task or is only a few words, say so and ask for a rewrite \u2014 do not write it for them. Follow-up questions: answer briefly.' + effortPrompt(cfg) +
+        '\n\n<writing>\n' + ctx + '\n</writing>'
+      : '你是一位日语写作老师，正在批改一位备考 JLPT 的中文母语学习者在 ' + location.origin + location.pathname + ' 写的短文。题目、好答案要做到的几点、参考范文和学习者写的内容在下面。' +
+        '用中文回答，按这个顺序：① 一句总评：切不切题，读起来怎么样；② 最多 5 处修改，每处写「原句 → 改后」，再用一句话说原因，先改语法和用词的错误，再改不自然的说法；没有要改的就直说；③ 整篇改好的版本，保留学习者自己的内容和意思，不要换成范文；④ 一个下次可以用上的表达。改后的日语不超过题目标注的级别。学习者可能不认识的汉字词后面用全角括号标假名，如「雨（あめ）」。不要用表格（面板很窄）。不夸奖，不说套话。如果写的不是日语、和题目无关或者只有几个词，直说并请他重写，不要替他写。追问时简短回答。' + effortPrompt(cfg) +
+        '\n\n<writing>\n' + ctx + '\n</writing>';
     if (QUIZ) return isEn()
       ? 'You are a Japanese tutor (grammar, vocabulary and reading) helping a JLPT learner who has just answered the practice question below on ' + location.origin + location.pathname + '. ' +
         'Answer from the question, its explanation and the linked lesson; say so when you add outside knowledge. The learner has already read the fixed explanation, so don\u2019t repeat it \u2014 add what it leaves out. The fixed explanation and the reasons it gives for each wrong option were checked by hand: build on them and never contradict them (e.g. a 〜ませんか form is an invitation or suggestion, not a plain negative). When the learner says the notes or the question are wrong, check carefully before answering: if they are wrong, say so; if not, say plainly that they are right and why — never agree just because the learner said so. If you think the answer key is wrong or two options work, say so plainly and suggest reporting it with \u201cSomething wrong with this question?\u201d under the question. Reply in English. Do what the learner asks in their message. Pitch it at the level shown in the question: example sentences should use vocabulary and grammar at or below that level. In Japanese, put the kana reading right after each kanji word in full-width parentheses, e.g. 雨（あめ）に降（ふ）られた, and add an English translation; for a word the question writes in kana you may give its kanji as ひと（人）. If asked to rewrite a sentence, the rewrite must actually differ from the original; if the original is already natural, say so instead. Stick to what this question needs; don\u2019t list general rules. If you aren\u2019t sure of a reading, origin or rule, leave it out \u2014 never make one up. No tables (the panel is narrow): short paragraphs or lists. Follow the [How to explain] note in the question for length and shape; keep follow-up answers short. No filler, no greetings or praise.' + effortPrompt(cfg) +
@@ -265,7 +275,11 @@
   // whether this browser is the site owner's (opted out of GA with ?ga_off).
   function relayTags(source) {
     var me = false; try { me = localStorage.getItem('jp_ga_off') === '1'; } catch (e) {}
-    return me ? { source: source, owner: true } : { source: source };
+    var tags = me ? { source: source, owner: true } : { source: source };
+    // Writing correction is for signed-in readers: the relay checks this session with the account
+    // service and counts the day's corrections per account. Sent on writing pages only.
+    if (WRITE) { try { var tk = (JSON.parse(localStorage.getItem('jp_acct')) || {}).token; if (tk) tags.acct = tk; } catch (e) {} }
+    return tags;
   }
   // The relay speaks OpenAI-style /chat/completions with SSE streaming.
   function callRelay(sys, msgs, onDelta, signal, source) {
@@ -394,7 +408,7 @@
     panel.innerHTML =
       '<div class="ai-resize" title="' + esc(t('拖动调整宽度，双击恢复默认', 'Drag to resize, double-click to reset')) + '"></div>' +
       '<div class="ai-head">' +
-        '<span class="ai-title"><button type="button" class="ai-back">' + (QUIZ ? '<span class="lang-zh">‹ 题目</span><span class="lang-en">‹ Question</span>' : '<span class="lang-zh">‹ 课文</span><span class="lang-en">‹ Lesson</span>') + '</button>' +
+        '<span class="ai-title"><button type="button" class="ai-back">' + (WRITE ? '<span class="lang-zh">‹ 写作</span><span class="lang-en">‹ Writing</span>' : QUIZ ? '<span class="lang-zh">‹ 题目</span><span class="lang-en">‹ Question</span>' : '<span class="lang-zh">‹ 课文</span><span class="lang-en">‹ Lesson</span>') + '</button>' +
           '<span class="ai-name"><svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg> <span class="lang-zh">问 AI</span><span class="lang-en">Ask AI</span></span> ' +
           '<button type="button" class="ai-model" title="' + esc(t('思考深度', 'Thinking depth')) + '"></button></span>' +
         '<div class="ai-model-menu" hidden></div>' +
@@ -419,7 +433,7 @@
     sendBtn = panel.querySelector('.ai-input button[type=submit]');
     modelLabel = panel.querySelector('.ai-model');
     scopeSel = panel.querySelector('.ai-scope');
-    if (QUIZ) { scopeSel.hidden = true; panel.querySelector('.ai-ctx-label').textContent = '📎 ' + t('AI 看到：这道题、解析和对应课文', 'AI sees: this question, its explanation and lesson'); }
+    if (QUIZ) { scopeSel.hidden = true; panel.querySelector('.ai-ctx-label').textContent = '📎 ' + (WRITE ? t('AI 看到：题目、参考范文和你写的内容', 'AI sees: the task, the model answer and your text') : t('AI 看到：这道题、解析和对应课文', 'AI sees: this question, its explanation and lesson')); }
     if (GENERAL) { scopeSel.hidden = true; panel.querySelector('.ai-ctx-label').textContent = '📎 ' + t('通用提问：AI 看不到页面内容', 'General question: the AI doesn\u2019t see this page'); }
 
     panel.querySelector('.ai-close').addEventListener('click', function () { close(); });
@@ -481,7 +495,7 @@
     scopeSel.value = String(scope);
     scopeSel.classList.toggle('ai-scope-narrow', scope >= 0);
     var sc = effectiveScope();
-    inputEl.placeholder = GENERAL ? t('问任何日语语法问题…', 'Ask any Japanese grammar question…') : QUIZ ? t('接着问这道题…', 'Ask more about this question…') : sc >= 0 ? t('问关于「' + sectionTitle(sc) + '」的问题…', 'Ask about "' + sectionTitle(sc) + '"…') : t('问关于这一课的任何问题…', 'Ask anything about this lesson…');
+    inputEl.placeholder = GENERAL ? t('问任何日语语法问题…', 'Ask any Japanese grammar question…') : WRITE ? t('接着问这篇…', 'Ask more about your text…') : QUIZ ? t('接着问这道题…', 'Ask more about this question…') : sc >= 0 ? t('问关于「' + sectionTitle(sc) + '」的问题…', 'Ask about "' + sectionTitle(sc) + '"…') : t('问关于这一课的任何问题…', 'Ask anything about this lesson…');
   }
   // Keep the "follow my reading" label current: on scroll, and again whenever
   // the reader comes back to the panel (scroll events can be throttled).
@@ -524,6 +538,10 @@
         : ['は和が有什么区别？', 'ために和ように怎么区分？', '用最简单的话讲讲て形变形规则', 'N2 最常考哪些语法？'];
       msgsEl.innerHTML = '<div class="ai-note">' + esc(t('这里可以问任何日语问题。想问某一课的内容，到那一课里打开 AI，它会读过整课再回答。', 'Ask any Japanese question here. For a specific lesson, open the AI on that lesson page: it reads the whole lesson first.')) + '</div>' +
         '<div class="ai-quicks">' + gq.map(function (q) { return '<button type="button" class="ai-quick" data-q="' + esc(q) + '">' + esc(q) + '</button>'; }).join('') + '</div>';
+      return;
+    }
+    if (!history.length && WRITE) {
+      msgsEl.innerHTML = '<div class="ai-note">' + esc(t('选一道题写完，点「AI 批改」，AI 会指出要改的地方、给出改好的版本，还可以接着追问。', 'Write one of the prompts, then press "Correct with AI": the AI shows what to fix, gives the corrected text, and you can ask follow-up questions.')) + '</div>';
       return;
     }
     if (!history.length && QUIZ) {
@@ -868,8 +886,8 @@
       article.textContent = ctx; wholeCache = null; sectionCache = null;
       history = []; saveHist(history);
       if (!panel) build(); else renderAll();
-      pendingSource = 'quiz';
-      track('ai_select', { chars: ctx.length, scoped: true, mode: 'quiz' });
+      pendingSource = WRITE ? 'write' : 'quiz';
+      track('ai_select', { chars: ctx.length, scoped: true, mode: WRITE ? 'write' : 'quiz' });
       open(); send(prompt);
     }
   };

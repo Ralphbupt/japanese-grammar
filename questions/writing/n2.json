@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "n2-w01",
+    "kind": "self",
+    "title": {
+      "zh": "我坚持的一个习惯",
+      "en": "A habit I keep"
+    },
+    "task": {
+      "zh": "写一篇短文，介绍你坚持了一段时间的一个习惯：怎么开始的、用什么办法坚持下来，以及它给你带来了什么变化。",
+      "en": "Write a short essay about a habit you have kept for some time: how it started, how you keep it up, and what it has changed for you."
+    },
+    "ja": "あなたが続けている習慣について、始めたきっかけ、続けるための工夫、その習慣によって変わったことを書きなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "先写是什么习惯、因为什么开始",
+        "再写坚持下来的具体办法",
+        "最后写带来的变化和今后的打算"
+      ],
+      "en": [
+        "Say what the habit is and what started it",
+        "Give the concrete ways you keep it up",
+        "End with what it has changed and what you will do next"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜をきっかけに",
+        "zh": "以……为契机",
+        "en": "with … as the trigger"
+      },
+      {
+        "ja": "〜ようにしている",
+        "zh": "尽量坚持做……",
+        "en": "I make a point of …"
+      },
+      {
+        "ja": "〜わけではない",
+        "zh": "并不是……",
+        "en": "it is not that …"
+      },
+      {
+        "ja": "〜うちに",
+        "zh": "在……的过程中（不知不觉）",
+        "en": "while … (and before I knew it)"
+      },
+      {
+        "ja": "〜おかげで",
+        "zh": "多亏……",
+        "en": "thanks to …"
+      }
+    ],
+    "model": {
+      "ja": "私が三年前から続けている習慣は、毎朝三十分早く起きて日記を書くことである。\n始めたのは、大学を卒業して働き始めたころだ。仕事に追われて毎日があっという間に過ぎていき、何をしたのか思い出せない日が増えていた。そんなとき、友人が日記帳を見せてくれたのをきっかけに、自分も書いてみようと思った。\nもっとも、毎日たくさん書いているわけではない。疲れている日は一行だけでもいいと決めている。また、ノートとペンは寝る前に机の上に出しておくようにしている。始めるハードルを低くしたことが、続けられた一番の理由だと思う。\n書き続けるうちに、自分の気持ちの変化に気づけるようになった。いらいらした日が続いても、原因を落ち着いて考えられる。日記のおかげで、以前より穏やかに人と話せるようになったとも感じている。これからも、この小さな時間を大切にしていきたい。",
+      "zh": "我从三年前开始坚持的习惯，是每天早上早起三十分钟写日记。\n开始写是在大学毕业、刚参加工作的时候。被工作追着跑，每天一晃就过去了，想不起自己做了什么的日子越来越多。就在那时，一位朋友给我看了他的日记本，我以此为契机，也想试着写一写。\n不过，我并不是每天都写很多。我给自己定了规矩：累的日子写一行也行。另外，我会尽量在睡前把本子和笔放在桌上。把开始的门槛降低，我想这是能坚持下来的最大原因。\n在一直写下去的过程中，我渐渐能察觉自己心情的变化了。即使烦躁的日子接连出现，我也能冷静地想想原因。我也觉得，多亏了日记，我和别人说话比以前平和了。今后我也想好好珍惜这段小小的时间。",
+      "en": "The habit I have kept for three years is getting up thirty minutes early every morning to write a diary.\nI started around the time I graduated from university and began working. Chased by work, every day flew by, and there were more and more days when I could not remember what I had done. Just then a friend showed me his diary, and that made me want to try writing one myself.\nThat said, it is not that I write a lot every day. I have decided that on tiring days one line is enough. I also make a point of putting my notebook and pen out on the desk before going to bed. Making it easy to start is, I think, the main reason I have kept it up.\nAs I kept writing, I began to notice how my feelings change. Even when irritable days come one after another, I can think calmly about the cause. I also feel that, thanks to the diary, I talk to people more calmly than before. I want to keep treasuring this small part of my day."
+    },
+    "note": {
+      "zh": "四段对应三个要点：契机、办法、变化，结尾一句写今后的打算。全文统一用「だ・である」体，用具体细节（写一行也行、睡前放好本子）代替空泛的话。",
+      "en": "Four paragraphs follow the three points: the trigger, the method, the change, with one closing line about the future. The whole text stays in 「だ・である」 and uses concrete details (one line is enough, the notebook on the desk) instead of general claims."
+    }
+  },
+  {
+    "id": "n2-w02",
+    "kind": "diary",
+    "title": {
+      "zh": "第一次一个人生活",
+      "en": "Living alone for the first time"
+    },
+    "task": {
+      "zh": "写一写你第一次一个人生活（或离开家人生活）的经历：开始时遇到了什么困难，你怎么应对，这段经历让你对什么有了新的看法。",
+      "en": "Write about the first time you lived on your own (or away from your family): what was hard at first, how you dealt with it, and how the experience changed the way you see something."
+    },
+    "ja": "初めて一人で暮らした（または家族と離れて暮らした）経験について、最初に困ったこと、それにどう対応したか、その経験によって考え方がどう変わったかを書きなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "交代什么时候、因为什么开始一个人生活",
+        "写具体的困难和自己的应对",
+        "写看法发生了什么变化，以及现在的自己"
+      ],
+      "en": [
+        "Say when and why you started living alone",
+        "Give concrete difficulties and how you handled them",
+        "Say how your view changed and where you are now"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜きりだ",
+        "zh": "一直……（只依赖、完全交给）",
+        "en": "to leave entirely to …"
+      },
+      {
+        "ja": "〜さえ",
+        "zh": "连……都",
+        "en": "even …"
+      },
+      {
+        "ja": "〜て初めて",
+        "zh": "直到……才（明白）",
+        "en": "only after … did I (realise)"
+      },
+      {
+        "ja": "どれほど〜か",
+        "zh": "多么……",
+        "en": "how much …"
+      },
+      {
+        "ja": "〜だけでなく",
+        "zh": "不仅……",
+        "en": "not only …"
+      }
+    ],
+    "model": {
+      "ja": "大学を卒業して就職すると同時に、初めて一人暮らしを始めた。それまでの私は、家のことはほとんど母に任せきりだった。\n最初の一か月は、想像以上に大変だった。仕事から帰ると、洗濯物はたまり、冷蔵庫には何もない。料理をしようとしても、何をどれだけ買えばいいのかさえわからず、結局コンビニの弁当で済ませる日が続いた。電気代や水道代の請求書を見て、生活にこれほどお金がかかるのかと驚いたこともある。\n一人で暮らしてみて初めて、母が毎日どれほど多くのことをしてくれていたかに気づいた。温かいご飯も、きれいなシャツも、当たり前に出てくるものではなかったのだ。\n今では週末にまとめて料理を作り、平日はそれを温めて食べるようにしている。うまくいかない日もあるが、自分の生活を自分で回せるようになったことには、小さな自信を持っている。一人暮らしは、家事の大変さだけでなく、家族のありがたさを教えてくれた経験だった。",
+      "zh": "大学毕业参加工作的同时，我第一次开始一个人生活。在那之前，家里的事我几乎全都交给了母亲。\n头一个月比想象中辛苦。下班回到家，要洗的衣服堆着，冰箱里什么都没有。想自己做饭，连该买什么、买多少都不知道，结果接连好几天都用便利店的便当凑合。看到电费和水费的账单，我还曾吃惊：原来生活要花这么多钱。\n直到自己一个人生活，我才发觉母亲每天为我做了多少事。热乎乎的饭菜、干净的衬衫，都不是理所当然就会出现的。\n现在我会在周末一次做好饭菜，平时热一热再吃。虽然也有做不好的日子，但对自己能把自己的生活安排好这一点，我有了一点小小的自信。一个人生活这段经历，不仅让我知道了家务的辛苦，也让我体会到了家人的可贵。",
+      "en": "When I graduated from university and started work, I began living alone for the first time. Until then I had left almost all the housework to my mother.\nThe first month was harder than I had expected. When I came home from work, the laundry had piled up and there was nothing in the fridge. Even when I tried to cook, I did not know what to buy or how much, so day after day I ended up making do with a convenience-store box lunch. I was also surprised, looking at the electricity and water bills, at how much it costs just to live.\nOnly after living on my own did I realise how much my mother had done for me every day. Warm meals and clean shirts did not simply appear by themselves.\nNow I cook in bulk at the weekend and heat it up on weekdays. Some days it does not go well, but I have a small confidence in being able to run my own life. Living alone taught me not only how hard housework is but also how much my family means to me."
+    },
+    "note": {
+      "zh": "经历文按「开始→困难→领悟→现在」展开，困难部分用冰箱、账单等具体细节，领悟用「〜て初めて」点明，最后一句把经历概括成一个看法。",
+      "en": "The account runs start → difficulties → realisation → now; the difficulties are concrete (the fridge, the bills), the realisation is marked with 「〜て初めて」, and the last sentence sums the experience up as a changed view."
+    }
+  },
+  {
+    "id": "n2-w03",
+    "kind": "describe",
+    "title": {
+      "zh": "让日本人吃惊的我国习惯",
+      "en": "A custom of my country that surprises Japanese people"
+    },
+    "task": {
+      "zh": "介绍你的国家的一个会让日本人吃惊的习惯或礼节：具体是什么样的，和日本有什么不同，背后有什么想法。",
+      "en": "Introduce a custom or manner of your country that surprises Japanese people: what it is like, how it differs from Japan, and the thinking behind it."
+    },
+    "ja": "あなたの国の習慣やマナーの中で、日本人が驚くようなものを一つ紹介しなさい。どのようなものか、日本とどう違うか、その背景にある考え方を書くこと。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "用一个具体场面引出这个习惯",
+        "和日本对比，说明具体做法",
+        "说明背后的想法，并写现在的变化或自己的感受"
+      ],
+      "en": [
+        "Open with a concrete scene that shows the custom",
+        "Compare it with Japan and describe what people do",
+        "Explain the thinking behind it, then recent changes or your own feelings"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜同士",
+        "zh": "……之间（彼此）",
+        "en": "among …, between fellow …"
+      },
+      {
+        "ja": "一方",
+        "zh": "另一方面",
+        "en": "on the other hand"
+      },
+      {
+        "ja": "かえって",
+        "zh": "反而",
+        "en": "on the contrary, if anything"
+      },
+      {
+        "ja": "〜代わりに",
+        "zh": "代替……；作为交换",
+        "en": "instead of …"
+      },
+      {
+        "ja": "〜を中心に",
+        "zh": "以……为中心",
+        "en": "mainly among …"
+      }
+    ],
+    "model": {
+      "ja": "日本人の友人と食事をしたとき、私が全員の分を払おうとして、驚かれたことがある。中国では、友人同士の食事でも、誰か一人がまとめて払うことが多いのだ。\n日本では、友人と食事をすると、それぞれが自分の分を払う割り勘が一般的だ。一方、中国では、食事に誘った人や年上の人が払い、次の機会には別の人が払う、というのが普通である。お金を細かく分けると、かえって相手との距離を感じさせると考える人も少なくない。\nもっとも、これはお金に無関心だという意味ではない。一回ごとに計算しない代わりに、長い付き合いの中でお互いにごちそうし合い、関係を続けていくのである。\n最近は中国でも、若い人を中心に割り勘が増えてきたそうだ。それでも私は、日本で友人にごちそうになると、つい次は自分の番だと考えてしまう。習慣の違いを知っておけば、相手の行動に驚くことも少なくなるのではないだろうか。",
+      "zh": "有一次和日本朋友吃饭，我想把所有人的钱都付了，结果让他们很吃惊。在中国，即使是朋友之间吃饭，也常常由一个人一起付。\n在日本，和朋友吃饭时，各付各的AA制很普遍。另一方面，在中国，一般是请客的人或年长的人付钱，下一次再由别人付。不少人认为，把钱分得清清楚楚，反而会让对方觉得有距离。\n不过，这并不是说中国人不在乎钱。不是每次都算清楚，而是在长期交往中互相请客，让关系一直延续下去。\n听说最近在中国，以年轻人为中心，AA制也多起来了。即便如此，在日本被朋友请客时，我还是会不由得想：下次该轮到我了。如果事先了解习惯的不同，对对方的举动感到吃惊的情况应该也会少一些吧。",
+      "en": "Once, when I ate out with Japanese friends, I tried to pay for everyone and they were surprised. In China, even when friends eat together, one person often pays for the whole table.\nIn Japan, when friends eat out, splitting the bill so that each pays their own share is usual. In China, on the other hand, it is normal for the person who invited, or the oldest, to pay, and for someone else to pay next time. Many people feel that dividing the money down to the last coin would, if anything, create distance between friends.\nThat said, this does not mean people do not care about money. Instead of settling up each time, friends treat each other over a long friendship and so keep the relationship going.\nI hear that splitting the bill has recently become more common in China too, mainly among young people. Even so, when a friend in Japan treats me, I cannot help thinking that next time it is my turn. If we know about such differences in custom, perhaps we will be surprised by each other's behaviour less often."
+    },
+    "note": {
+      "zh": "用一个亲身场面开头，读者马上明白要介绍什么；然后「日本では〜。一方、中国では〜」对比，再用「〜という意味ではない」消除误解。介绍习惯时说出背后的想法，文章才不只是罗列。",
+      "en": "A scene from your own life opens it, so the reader sees the custom at once; 「日本では〜。一方、中国では〜」 sets up the contrast, and 「〜という意味ではない」 heads off a misreading. Giving the thinking behind the custom keeps it from being a mere list."
+    }
+  },
+  {
+    "id": "n2-w04",
+    "kind": "message",
+    "title": {
+      "zh": "给客户写致歉邮件：交货延迟",
+      "en": "An apology mail to a client: a late delivery"
+    },
+    "task": {
+      "zh": "你在公司负责给客户山本先生的公司交货，但因为工厂设备故障，交货要比约定晚三天。给山本先生写一封邮件：道歉，说明原因，告知新的日期和今后的对策。",
+      "en": "At work you handle a delivery to your client Mr Yamamoto's company, but a breakdown at the factory means it will arrive three days late. Write to Mr Yamamoto: apologise, give the reason, the new date and what you will do to prevent it in future."
+    },
+    "ja": "あなたは会社で、取引先の山本様への商品の納品を担当しています。工場の機械の故障により、納品が約束より三日遅れることになりました。山本様にメールを書き、おわび、理由、新しい納品日、今後の対策を伝えなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "开头问候并报上姓名，马上说明是关于交货的事",
+        "说明原因、新的日期，并郑重道歉",
+        "写今后的对策，以敬语结尾"
+      ],
+      "en": [
+        "Greet, give your name, and say at once that it is about the delivery",
+        "Explain the cause and the new date, and apologise properly",
+        "State the measures for the future and close politely"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜につきまして",
+        "zh": "关于……（郑重）",
+        "en": "regarding … (formal)"
+      },
+      {
+        "ja": "〜ことになりました",
+        "zh": "（结果）决定……/变成了……",
+        "en": "it has turned out that …"
+      },
+      {
+        "ja": "大変申し訳ございません",
+        "zh": "非常抱歉",
+        "en": "we are very sorry"
+      },
+      {
+        "ja": "〜ていただけますでしょうか",
+        "zh": "能否请您……",
+        "en": "would you be so kind as to …"
+      },
+      {
+        "ja": "〜よう努めてまいります",
+        "zh": "我们会努力做到……",
+        "en": "we will strive to …"
+      },
+      {
+        "ja": "何卒よろしくお願い申し上げます",
+        "zh": "敬请多多关照",
+        "en": "thank you for your understanding"
+      }
+    ],
+    "model": {
+      "ja": "緑川商事株式会社　営業部　山本様\nいつもお世話になっております。丸川工業営業部の林でございます。\n先日ご注文いただきました部品二千個の納品につきまして、おわびとお知らせがございます。\n実は、弊社工場の機械に故障が発生し、生産が一時止まってしまいました。そのため、十二月十日にお届けする予定でございましたが、誠に勝手ながら、納品日を十二月十三日に変更させていただくことになりました。山本様のご予定にもご迷惑をおかけすることになり、大変申し訳ございません。\nなお、機械の修理はすでに終わり、現在は通常どおり生産しております。十三日の午前中には必ずお届けいたしますので、その日のお受け取りが難しい場合は、お知らせいただけますでしょうか。\n今後は、予備の部品を常に準備しておくなど、同じことが起こらないよう努めてまいります。\nご迷惑をおかけいたしますが、何卒よろしくお願い申し上げます。\n丸川工業株式会社　営業部　林健",
+      "zh": "绿川商事株式会社　营业部　山本先生\n一直承蒙您关照。我是丸川工业营业部的林。\n关于前几天您订购的两千个零件的交货，有件事要向您致歉并告知。\n事情是这样的：我公司工厂的设备出了故障，生产一度停了下来。因此，原定十二月十日送达的货物，非常冒昧，交货日期将改为十二月十三日。这也会给您的安排带来麻烦，实在非常抱歉。\n另外，设备已经修好，现在生产已恢复正常。十三日上午之前一定送到，如果当天不方便收货，能否请您告诉我们？\n今后我们会努力做到始终备好备用零件等，避免再发生同样的事。\n给您添麻烦了，敬请多多关照。\n丸川工业株式会社　营业部　林健",
+      "en": "Mr Yamamoto, Sales Department, Midorikawa Trading Co., Ltd.\nThank you as always for your business. This is Lin of the Sales Department at Marukawa Industries.\nI am writing to apologise and to inform you about the delivery of the 2,000 parts you recently ordered.\nA machine at our factory broke down, and production stopped for a time. As a result, although we had planned to deliver on 10 December, we must regretfully change the delivery date to 13 December. We are very sorry that this will also disrupt your own schedule.\nThe machine has already been repaired, and production is now back to normal. We will deliver without fail by the morning of the 13th; if receiving the goods that day is difficult for you, would you be so kind as to let us know?\nFrom now on we will strive to prevent this from happening again, for example by always keeping spare parts ready.\nWe apologise for the inconvenience and thank you for your understanding.\nLin Ken, Sales Department, Marukawa Industries Co., Ltd."
+    },
+    "note": {
+      "zh": "商务道歉邮件的顺序是：收件人→问候和自报姓名→要件→原因和新日期→道歉→对策→结尾问候→署名。对方用尊敬语，自己公司用「弊社」「〜させていただく」等谦让语，全文不混用普通体。",
+      "en": "A business apology runs: addressee → greeting and name → the matter → cause and new date → apology → measures → closing → signature. Honorifics for the client, humble forms for your own side (「弊社」, 「〜させていただく」), and no plain forms anywhere."
+    }
+  },
+  {
+    "id": "n2-w05",
+    "kind": "message",
+    "title": {
+      "zh": "请以前的老师写推荐信",
+      "en": "Asking a former teacher for a recommendation"
+    },
+    "task": {
+      "zh": "你要申请日本的研究生院，需要一封推荐信。给以前教过你的大学老师森老师写邮件：问候并说近况，说明情况，请求写推荐信，并告诉老师截止日期和你能提供的材料。",
+      "en": "You are applying to a graduate school in Japan and need a letter of recommendation. Write to Professor Mori, who taught you at university: greet her and give your news, explain the situation, ask for the letter, and tell her the deadline and the documents you can provide."
+    },
+    "ja": "あなたは日本の大学院に出願するため、推薦状が必要です。以前お世話になった森先生にメールを書き、近況、事情、推薦状のお願い、締め切りや準備できる資料について伝えなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "久未联系的问候，说明自己是谁和近况",
+        "说明为什么需要推荐信、为什么请这位老师",
+        "写清截止日期和能提供的材料，礼貌结尾"
+      ],
+      "en": [
+        "Greet after a long silence, say who you are and what you have been doing",
+        "Explain why you need the letter and why you ask this teacher",
+        "Give the deadline and the documents, and close politely"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "ご無沙汰しております",
+        "zh": "久疏问候",
+        "en": "it has been a long time since I last wrote"
+      },
+      {
+        "ja": "お忙しいところ恐縮ですが",
+        "zh": "百忙之中打扰，实在抱歉",
+        "en": "I am sorry to trouble you when you are busy"
+      },
+      {
+        "ja": "〜ていただけないでしょうか",
+        "zh": "能否请您……",
+        "en": "could you possibly …"
+      },
+      {
+        "ja": "〜までに",
+        "zh": "在……之前",
+        "en": "by …"
+      },
+      {
+        "ja": "〜ば幸いです",
+        "zh": "如能……我将不胜感激",
+        "en": "I would be grateful if …"
+      }
+    ],
+    "model": {
+      "ja": "森先生\nご無沙汰しております。三年前に先生のゼミでお世話になりました、王明です。\n卒業後は、上海の貿易会社で働きながら、日本語と経済の勉強を続けてまいりました。仕事を通して、日本と中国の物流についてもっと深く研究したいと考えるようになり、来年四月から日本の大学院で学ぶことを目指しております。\n実は、出願には大学時代の先生の推薦状が必要なのですが、私の大学での勉強を一番よくご存じなのは森先生だと思い、ご連絡いたしました。お忙しいところ大変恐縮ですが、推薦状を書いていただけないでしょうか。\n締め切りは一月二十日ですので、一月十日までにいただければ十分間に合います。研究計画書と卒業論文の要旨、成績証明書をお送りすることができますので、ほかに必要なものがございましたら、お知らせいただければ幸いです。\n寒い日が続きますので、どうぞお体に気をつけてお過ごしください。\n王明",
+      "zh": "森老师：\n久疏问候。我是三年前在您的研讨课上受您关照的王明。\n毕业后，我一边在上海的一家贸易公司工作，一边继续学习日语和经济。通过工作，我渐渐想更深入地研究日本和中国之间的物流，现在正以明年四月进入日本的研究生院学习为目标。\n是这样的，申请需要大学时期老师的推荐信。我想最了解我大学时学习情况的就是森老师您，所以冒昧联系您。百忙之中打扰实在抱歉，能否请您为我写一封推荐信？\n截止日期是一月二十日，所以如果能在一月十日之前收到，就完全来得及。我可以寄上研究计划书、毕业论文摘要和成绩证明，如果还需要别的材料，请您告诉我，我将不胜感激。\n天气持续寒冷，请您多多保重身体。\n王明",
+      "en": "Dear Professor Mori,\nIt has been a long time since I last wrote. This is Wang Ming, who was in your seminar three years ago.\nSince graduating I have been working at a trading company in Shanghai while continuing to study Japanese and economics. Through my work I have come to want to research logistics between Japan and China in more depth, and I am now aiming to study at a graduate school in Japan from next April.\nThe application requires a letter of recommendation from a university teacher, and as I believe you know my studies at university better than anyone, I am writing to you. I am very sorry to trouble you when you are busy, but could you possibly write a letter of recommendation for me?\nThe deadline is 20 January, so if I could receive it by 10 January, that would be in plenty of time. I can send you my research plan, a summary of my graduation thesis and my transcript; if you need anything else, I would be grateful if you could let me know.\nThe cold weather continues, so please take good care of yourself.\nWang Ming"
+    },
+    "note": {
+      "zh": "求人的邮件先让对方想起你是谁，再说事情，请求之前加「お忙しいところ恐縮ですが」；把截止日期往前留出余地、主动提出提供材料，是体贴对方的写法。结尾用季节问候。",
+      "en": "A request first reminds the reader who you are, then explains, and softens the ask with 「お忙しいところ恐縮ですが」; asking for an earlier date than the real deadline and offering the documents shows consideration. It closes with a seasonal wish."
+    }
+  },
+  {
+    "id": "n2-w06",
+    "kind": "opinion",
+    "title": {
+      "zh": "在家办公应该普及吗",
+      "en": "Should remote work spread?"
+    },
+    "task": {
+      "zh": "越来越多的公司允许员工在家工作。写一篇文章，说明你认为在家办公是否应该进一步普及，并给出理由。",
+      "en": "More and more companies let staff work from home. Write an essay saying whether you think remote work should spread further, with your reasons."
+    },
+    "ja": "最近、自宅で働くことを認める会社が増えている。在宅勤務はもっと広まるべきか、あなたの考えを理由とともに書きなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "开头表明立场",
+        "给出两个理由，并承认反方的一点",
+        "回应反方，结尾提出建议"
+      ],
+      "en": [
+        "State your position at the start",
+        "Give two reasons, then grant one point of the other side",
+        "Answer it and end with a proposal"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "第一に〜。第二に〜",
+        "zh": "第一……。第二……",
+        "en": "first, … ; second, …"
+      },
+      {
+        "ja": "〜に違いない",
+        "zh": "一定……",
+        "en": "must surely …"
+      },
+      {
+        "ja": "〜ずに済む",
+        "zh": "不必……就行了",
+        "en": "can get by without …"
+      },
+      {
+        "ja": "確かに〜。しかし〜",
+        "zh": "的确……但是……",
+        "en": "it is true that … ; however, …"
+      },
+      {
+        "ja": "〜とは限らない",
+        "zh": "不一定……",
+        "en": "not necessarily …"
+      },
+      {
+        "ja": "〜べきではないだろうか",
+        "zh": "难道不应该……吗",
+        "en": "should … not …?"
+      }
+    ],
+    "model": {
+      "ja": "私は、在宅勤務はもっと広まるべきだと考える。\n第一に、通勤の負担がなくなる。都市部では、毎日片道一時間以上かけて満員電車で通う人も少なくない。その時間を休息や家族との時間に使えれば、働く人の生活は豊かになるに違いない。\n第二に、働き方の選択肢が増える。子育てや介護をしている人にとって、決まった時間に会社へ行くのは難しい。在宅で働けるようになったおかげで、仕事を辞めずに済んだという人も多い。\n確かに、在宅勤務にも問題はある。同僚と直接話す機会が減り、チームのまとまりが弱くなるという声もある。また、自宅が仕事に集中できる環境だとは限らない。しかし、週に一、二回出社する日を設けたり、会社が費用を補助したりすれば、ある程度解決できるはずだ。\n大切なのは、すべての人に同じ働き方を求めることではなく、仕事の内容や生活に合わせて選べるようにすることだ。企業はそのための仕組みを整えるべきではないだろうか。",
+      "zh": "我认为在家办公应该进一步普及。\n第一，可以免去通勤的负担。在城市里，每天单程花一个多小时挤满员电车上班的人不在少数。如果能把这些时间用来休息或陪伴家人，上班族的生活一定会变得充实。\n第二，工作方式的选择会更多。对于正在育儿或照顾老人的人来说，在固定时间去公司是很难的。很多人说，正因为可以在家工作，才不必辞职。\n的确，在家办公也有问题。有人说，和同事直接交谈的机会少了，团队的凝聚力会变弱。另外，家里也不一定是能专心工作的环境。但是，如果设立每周去公司一两次的日子，或者由公司补贴相关费用，这些问题应该能在一定程度上解决。\n重要的不是要求所有人用同一种方式工作，而是让人们能根据工作内容和生活来选择。企业难道不应该为此建立相应的制度吗？",
+      "en": "I think remote work should spread further.\nFirst, it removes the burden of commuting. In cities, many people spend over an hour each way every day on packed trains. If that time could go to rest or to family, working people's lives would surely be richer.\nSecond, it gives more choice in how to work. For people raising children or caring for relatives, going to the office at fixed hours is hard. Many say that being able to work from home meant they did not have to quit their jobs.\nIt is true that remote work has its problems. Some say there are fewer chances to talk with colleagues face to face and that teams hold together less well. And a home is not necessarily a place where one can concentrate on work. However, setting one or two office days a week, or having companies help pay the costs, should solve these problems to some extent.\nWhat matters is not asking everyone to work the same way but letting people choose according to their work and their lives. Should companies not put the systems in place for that?"
+    },
+    "note": {
+      "zh": "典型的意见文结构：立场→理由一→理由二→「確かに〜。しかし〜」让步并反驳→结论。每个理由都配一个具体情况，结尾用「〜べきではないだろうか」把观点落到建议上。",
+      "en": "The standard opinion structure: position → reason one → reason two → concession and reply with 「確かに〜。しかし〜」 → conclusion. Each reason comes with a concrete case, and 「〜べきではないだろうか」 turns the view into a proposal."
+    }
+  },
+  {
+    "id": "n2-w07",
+    "kind": "opinion",
+    "title": {
+      "zh": "学校该不该允许用AI写作业",
+      "en": "Should schools allow AI for homework?"
+    },
+    "task": {
+      "zh": "现在很多学生用AI帮忙写作业。写一篇文章，说明你认为学校是否应该允许学生在作业中使用AI，并说明理由。",
+      "en": "Many students now use AI to help with homework. Write an essay saying whether schools should allow students to use AI for homework, and why."
+    },
+    "ja": "最近、宿題にAIを使う学生が増えている。学校は宿題でのAIの利用を認めるべきか、あなたの意見を理由とともに書きなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "表明立场（可以带条件）",
+        "写理由，再写出反对意见并回应",
+        "结尾提出具体的规则或做法"
+      ],
+      "en": [
+        "State your position (it may come with conditions)",
+        "Give your reason, then the objection and your answer",
+        "End with concrete rules or practices"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜をめぐって",
+        "zh": "围绕……",
+        "en": "over, concerning …"
+      },
+      {
+        "ja": "〜上で",
+        "zh": "在……之后（再）",
+        "en": "after …, on that basis"
+      },
+      {
+        "ja": "〜ことなく",
+        "zh": "不……而",
+        "en": "without …"
+      },
+      {
+        "ja": "〜おそれがある",
+        "zh": "有……的危险",
+        "en": "there is a risk that …"
+      },
+      {
+        "ja": "〜からといって",
+        "zh": "虽说……也（不能）",
+        "en": "just because … does not mean"
+      }
+    ],
+    "model": {
+      "ja": "宿題でのAIの利用をめぐっては、さまざまな意見がある。私は、使い方のルールを決めた上で、認めるべきだと考える。\nまず、AIを全面的に禁止するのは現実的ではない。社会に出れば、AIは仕事の道具として当たり前に使われている。学生のうちから正しい使い方を身につけておくことは、むしろ必要だろう。\nもちろん、反対する人の心配も理解できる。AIの答えをそのまま写せば、自分で考えることなく宿題が終わってしまう。そうなれば、考える力や書く力が育たないおそれがある。しかし、悪用する学生がいるからといって、すべての利用を禁止するのは行き過ぎではないだろうか。\nそこで、次のようなルールを提案したい。AIを使った場合は、どの部分に使ったかを書いて提出する。また、授業では、AIの答えのどこが正しく、どこが間違っているかを話し合う。こうすれば、AIは考える力を奪うものではなく、考えを深める道具になると思う。",
+      "zh": "围绕作业中使用AI，有各种各样的意见。我认为应该在定好使用规则的基础上允许使用。\n首先，全面禁止AI并不现实。进入社会以后，AI已经理所当然地被当作工作工具来使用。从学生时代起就学会正确的使用方法，反而是必要的。\n当然，我也能理解反对者的担心。如果把AI的答案原样抄下来，不用自己思考作业就做完了。那样的话，思考能力和写作能力可能就培养不起来。但是，虽说有学生滥用，就禁止一切使用，难道不是做过头了吗？\n因此，我想提出以下规则：使用了AI的话，要写明用在了哪一部分再提交。另外，在课堂上讨论AI的答案哪里对、哪里错。这样一来，我认为AI就不再是夺走思考能力的东西，而会成为加深思考的工具。",
+      "en": "There are many opinions over the use of AI for homework. I think it should be allowed, once rules on how to use it have been set.\nFirst, banning AI completely is not realistic. Out in the working world, AI is already used as an everyday tool. Learning to use it properly while still a student is, if anything, necessary.\nOf course, I understand the worries of those against it. If students copy the AI's answer as it is, the homework gets done without their thinking for themselves. Then there is a risk that the ability to think and to write will not develop. However, just because some students misuse it, is banning all use not going too far?\nSo I would like to propose the following rules. Anyone who uses AI writes down which parts they used it for when handing the work in. And in class, students discuss which parts of the AI's answer are right and which are wrong. That way, I think, AI would not be something that takes away the ability to think but a tool that deepens thinking."
+    },
+    "note": {
+      "zh": "立场带条件时，第一句就把条件说清（「ルールを決めた上で」）。反方意见用「もちろん〜。しかし〜からといって〜」来接住再反驳，最后的具体规则让意见有说服力。",
+      "en": "When the position has a condition, say it in the first sentence (「ルールを決めた上で」). 「もちろん〜。しかし〜からといって〜」 takes up the objection and answers it, and the concrete rules at the end make the view convincing."
+    }
+  },
+  {
+    "id": "n2-w08",
+    "kind": "opinion",
+    "title": {
+      "zh": "塑料袋收费，你赞成吗",
+      "en": "Paying for plastic bags: for or against?"
+    },
+    "task": {
+      "zh": "很多国家规定商店的塑料袋要收费。写一篇文章，说明你是否赞成这种做法，以及理由。",
+      "en": "Many countries make shops charge for plastic bags. Write an essay saying whether you agree with this, and why."
+    },
+    "ja": "多くの国で、店のレジ袋が有料になっている。あなたはこのような制度に賛成か反対か、理由とともに書きなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "开头说明赞成还是反对",
+        "先回应常见的反对意见，再写自己的理由",
+        "指出问题，并提出改进办法"
+      ],
+      "en": [
+        "Say at the start whether you are for or against",
+        "Answer a common objection, then give your own reasons",
+        "Point out the problems and suggest improvements"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜に賛成だ",
+        "zh": "赞成……",
+        "en": "I am in favour of …"
+      },
+      {
+        "ja": "〜たところで",
+        "zh": "即使……也（没用）",
+        "en": "even if … (it makes no difference)"
+      },
+      {
+        "ja": "〜にすぎない",
+        "zh": "只不过……",
+        "en": "is no more than …"
+      },
+      {
+        "ja": "〜はもちろん",
+        "zh": "……自不必说",
+        "en": "not to mention …"
+      },
+      {
+        "ja": "〜ものの",
+        "zh": "虽然……但是",
+        "en": "although …"
+      }
+    ],
+    "model": {
+      "ja": "私は、レジ袋の有料化に賛成だ。\nレジ袋を一枚数円にしたところで効果はない、という意見もある。確かに、一枚の値段は小さな金額にすぎない。しかし、レジで「袋はご利用ですか」と聞かれることで、多くの人が自分の買い物を見直すきっかけになる。実際に、私の周りでも、自分の袋を持ち歩く人が明らかに増えた。\nまた、プラスチックごみは、海の生き物はもちろん、私たちの健康にも影響すると言われている。レジ袋はプラスチックごみ全体から見れば一部でしかないものの、誰もが毎日手にする身近なものだ。だからこそ、環境について考える入り口として意味があると思う。\nただし、課題もある。急に雨が降った日や、たくさん買い物をした日には不便だ。また、レジ袋をもらわなくなった代わりに、ごみ袋を買う家庭が増えたという話も聞く。今後は、紙の袋や繰り返し使える袋をもっと手に入れやすくするなど、店と客が一緒に工夫していくことが必要だろう。",
+      "zh": "我赞成塑料袋收费。\n也有人认为，就算一个袋子收几日元也没什么效果。的确，一个袋子的价格只不过是很小的金额。但是，在收银台被问到「需要袋子吗」，会让很多人借此重新审视自己的购物方式。实际上，在我身边，随身带着自己的袋子的人明显多了。\n另外，据说塑料垃圾不仅影响海洋生物，也会影响我们的健康。虽然从塑料垃圾的整体来看，塑料袋只占一部分，但它是每个人每天都会拿在手里的身边之物。正因为如此，我认为它作为思考环境问题的入口是有意义的。\n不过，也存在问题。突然下雨的日子，或者买了很多东西的日子，就很不方便。另外，也听说有些家庭因为不再拿塑料袋，反而开始买垃圾袋了。今后，商店和顾客需要一起想办法，比如让纸袋和可以反复使用的袋子更容易买到。",
+      "en": "I am in favour of charging for plastic bags.\nSome say that charging a few yen a bag makes no difference. It is true that the price of one bag is no more than a small sum. However, being asked at the till whether you need a bag gives many people a reason to rethink how they shop. In fact, around me the number of people carrying their own bags has clearly risen.\nAlso, plastic waste is said to affect our own health, not to mention sea creatures. Although plastic bags are only part of all plastic waste, they are something everyone handles every day. That is exactly why I think they make sense as a way into thinking about the environment.\nThere are problems, though. On days when it suddenly rains or when you have bought a lot, it is inconvenient. I have also heard that some households, no longer getting bags, now buy bin bags instead. From now on, shops and customers need to work on it together, for example by making paper bags and reusable bags easier to get."
+    },
+    "note": {
+      "zh": "这篇先把反方的说法（「〜たところで効果はない」）摆出来再反驳，接着补第二个理由，最后一段坦率承认制度的缺点并提出改进——比只说好处更有说服力。",
+      "en": "It sets out the objection first (「〜たところで効果はない」) and answers it, adds a second reason, and in the last paragraph admits the scheme's drawbacks and suggests a fix — more convincing than listing only the benefits."
+    }
+  },
+  {
+    "id": "n2-w09",
+    "kind": "explain",
+    "title": {
+      "zh": "独自生活的老人为何增加",
+      "en": "Why more older people live alone"
+    },
+    "task": {
+      "zh": "一项调查显示，65岁以上的人中独自生活的人所占比例，2000年为12%，2025年为25%。写一篇文章，说明这一变化，谈谈你认为背后的原因，以及社会应该怎么做。",
+      "en": "According to a survey, the share of people aged 65 and over who live alone was 12% in 2000 and 25% in 2025. Write an essay describing this change, what you think lies behind it, and what society should do."
+    },
+    "ja": "ある調査によると、65歳以上の人のうち一人暮らしをしている人の割合は、2000年は12％、2025年は25％だった。この変化について説明し、その背景と、社会としてどうすればよいか、あなたの考えを書きなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "先用数字准确说明变化",
+        "分析两个可能的原因",
+        "指出带来的问题，并提出对策"
+      ],
+      "en": [
+        "Describe the change accurately with the figures",
+        "Analyse two likely causes",
+        "Name the problems it brings and propose what to do"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜から〜へと増加した",
+        "zh": "从……增加到……",
+        "en": "rose from … to …"
+      },
+      {
+        "ja": "〜背景には〜があると考えられる",
+        "zh": "其背后可能有……",
+        "en": "behind this there seems to be …"
+      },
+      {
+        "ja": "〜につれて",
+        "zh": "随着……",
+        "en": "as …"
+      },
+      {
+        "ja": "〜かねない",
+        "zh": "可能会（导致坏结果）",
+        "en": "could lead to …"
+      },
+      {
+        "ja": "〜に伴い",
+        "zh": "伴随着……",
+        "en": "along with …"
+      }
+    ],
+    "model": {
+      "ja": "ある調査によると、65歳以上の人のうち一人暮らしをしている人の割合は、2000年の12％から2025年には25％へと増加した。25年で約2倍になったことになる。\nこの変化の背景には、二つの理由があると考えられる。一つは、家族の形の変化である。以前は親と子どもの家族が一緒に暮らすことが多かったが、子どもが都会へ出ていくにつれて、親だけが地方に残るようになった。もう一つは、寿命が延びたことだ。夫婦のどちらかが亡くなったあと、一人で暮らす期間が長くなっているのである。\n一人暮らしそのものが悪いわけではない。しかし、急に病気になったときに誰にも気づいてもらえなければ、命に関わる事態にもなりかねない。孤独の問題も深刻だ。\n高齢化に伴い、この割合は今後も上がるだろう。家族だけに頼るのではなく、地域の見守りや、高齢者が気軽に集まれる場所を増やすなど、社会全体で支える仕組みを作ることが必要だと考える。",
+      "zh": "一项调查显示，65岁以上的人中独自生活者所占的比例，从2000年的12%增加到了2025年的25%。也就是说，25年间增加到了约两倍。\n我认为，这一变化的背后有两个原因。一是家庭形态的变化。以前父母和子女一家住在一起的情况很多，但随着子女去往城市，只有父母留在了老家。二是寿命变长了。夫妻中的一方去世后，独自生活的时间变得更长了。\n独自生活本身并不是坏事。但是，如果突然生病时没有任何人察觉，就可能发展成危及生命的情况。孤独的问题也很严重。\n伴随着老龄化，这一比例今后还会上升吧。我认为需要的不是只依靠家人，而是建立整个社会共同支撑的机制，比如在社区里关照老人、增加老人可以随意聚在一起的场所等。",
+      "en": "According to a survey, the share of people aged 65 and over who live alone rose from 12% in 2000 to 25% in 2025. In other words, it roughly doubled in 25 years.\nBehind this change there seem to be two reasons. One is the change in the shape of families. In the past, parents and their children often lived together, but as children moved to the cities, more and more parents were left behind in the regions. The other is that people live longer. After one partner dies, the other spends a longer time living alone.\nLiving alone is not bad in itself. However, if nobody notices when someone suddenly falls ill, it could become a matter of life and death. Loneliness is a serious problem too.\nAlong with the ageing of society, this share will probably rise further. Rather than relying on families alone, I think we need systems in which society as a whole gives support, for example by having neighbourhoods look out for older people and by creating more places where they can easily get together."
+    },
+    "note": {
+      "zh": "说明图表的文章第一段只写数字和变化（不加评论），第二段用「一つは〜。もう一つは〜」分析原因，第三段写问题，最后才说自己的主张。先承认「一人暮らしそのものが悪いわけではない」，论述就更公允。",
+      "en": "The first paragraph only states the figures and the change, with no comment; the second gives causes with 「一つは〜。もう一つは〜」; the third the problems; only the last gives your view. Granting that living alone is not bad in itself keeps the argument fair."
+    }
+  },
+  {
+    "id": "n2-w10",
+    "kind": "explain",
+    "title": {
+      "zh": "不读书的大学生为何变多",
+      "en": "Why more students read no books"
+    },
+    "task": {
+      "zh": "一项调查显示：一天读书时间为零的大学生，2012年占35%，2024年占52%；同一时期，大学生每天使用手机的平均时间从1小时增加到3小时。写一篇文章，说明这些变化，谈谈原因和你的看法。",
+      "en": "A survey found that university students who spend no time reading in a day made up 35% in 2012 and 52% in 2024; over the same period their average daily smartphone use rose from 1 hour to 3 hours. Write an essay describing these changes, their causes and your view."
+    },
+    "ja": "ある調査によると、一日の読書時間がゼロの大学生は、2012年は35％、2024年は52％だった。同じ時期に、大学生が一日にスマートフォンを使う平均時間は1時間から3時間に増えた。これらの変化を説明し、その原因とあなたの考えを書きなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "用数字说明两个变化",
+        "分析原因，不要只归结于手机",
+        "说说这是不是问题、可以怎么做"
+      ],
+      "en": [
+        "Describe both changes with the figures",
+        "Analyse the causes without blaming the phone alone",
+        "Say whether it is a problem and what could be done"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜によると",
+        "zh": "根据……",
+        "en": "according to …"
+      },
+      {
+        "ja": "半数を超える",
+        "zh": "超过半数",
+        "en": "to pass the halfway mark"
+      },
+      {
+        "ja": "〜と同時に",
+        "zh": "与……同时",
+        "en": "at the same time as …"
+      },
+      {
+        "ja": "〜とは言い切れない",
+        "zh": "不能断言……",
+        "en": "one cannot say for certain that …"
+      },
+      {
+        "ja": "〜を通じて",
+        "zh": "通过……",
+        "en": "through …"
+      },
+      {
+        "ja": "〜てはどうだろうか",
+        "zh": "……怎么样呢",
+        "en": "why not …?"
+      }
+    ],
+    "model": {
+      "ja": "ある調査によると、一日の読書時間がゼロの大学生は、2012年の35％から2024年には52％に増え、半数を超えた。それと同時に、スマートフォンを使う時間は、平均1時間から3時間へと延びている。\nこの二つの数字を並べると、スマートフォンが読書の時間を奪ったように見える。確かに、動画やSNSは手軽で、短い時間でも楽しめる。疲れた日ならなおさらだ。\nしかし、原因はそれだけとは言い切れない。アルバイトや就職活動で忙しい学生が増え、まとまった時間が取りにくくなったこともあるだろう。また、学生はスマートフォンを通じてニュースや記事を読んでおり、文字を読む量そのものが減ったとは限らない。\nそれでも私は、本を読む時間には特別な価値があると考える。一つのテーマについてじっくり考える経験は、短い記事を読むだけでは得にくいからだ。一日十五分でもいいので、スマートフォンを置いて本を開く時間を作ってみてはどうだろうか。",
+      "zh": "根据一项调查，一天读书时间为零的大学生，从2012年的35%增加到2024年的52%，超过了半数。与此同时，使用手机的时间从平均1小时延长到了3小时。\n把这两个数字放在一起，看起来像是手机夺走了读书的时间。的确，视频和社交媒体很方便，短时间也能获得乐趣，累的时候更是如此。\n但是，不能断言原因只有这一个。忙于打工和找工作的学生增多，难以抽出整块时间，这应该也是原因之一。另外，学生们也在通过手机阅读新闻和文章，阅读文字的总量本身不一定减少了。\n尽管如此，我仍然认为读书的时间有特别的价值。因为围绕一个主题深入思考的经历，只读短文章是很难获得的。哪怕一天十五分钟也好，放下手机、留出翻开书的时间，怎么样呢？",
+      "en": "According to a survey, university students who spend no time reading in a day rose from 35% in 2012 to 52% in 2024, passing the halfway mark. At the same time, their smartphone use grew from an average of 1 hour to 3 hours.\nPut these two figures side by side and it looks as if smartphones have taken away reading time. It is true that videos and social media are easy and fun even in a short time, all the more so on a tiring day.\nHowever, one cannot say for certain that this is the only cause. More students are busy with part-time jobs and job hunting, so it has probably become harder to find a block of time. Also, students read news and articles through their smartphones, so the amount of text they read has not necessarily fallen.\nEven so, I believe time spent reading books has a special value. The experience of thinking deeply about one subject is hard to get from reading short articles alone. Why not make time, even fifteen minutes a day, to put the smartphone down and open a book?"
+    },
+    "note": {
+      "zh": "两组数字并列时，先分别说明，再说出「看起来」的因果，然后用「〜とは言い切れない」提出别的原因——这样不会把相关当成因果。结尾的建议小而具体（一天十五分钟）。",
+      "en": "With two sets of figures, state each, voice the obvious link (「ように見える」), then offer other causes with 「〜とは言い切れない」, so correlation is not taken for cause. The closing suggestion is small and concrete (fifteen minutes a day)."
+    }
+  },
+  {
+    "id": "n2-w11",
+    "kind": "apply",
+    "title": {
+      "zh": "研究生院的志望理由书",
+      "en": "Statement of purpose for a graduate school"
+    },
+    "task": {
+      "zh": "你要报考日本一所大学的研究生院。写志望理由书：为什么想研究这个领域，为什么选择这所学校，毕业后打算做什么。",
+      "en": "You are applying to a graduate school at a Japanese university. Write the statement of purpose: why this field, why this school, and what you will do after you finish."
+    },
+    "ja": "あなたは日本の大学院に出願します。志望理由書を書きなさい。その分野を研究したい理由、その大学院を選んだ理由、修了後に何をしたいかを入れること。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "开头一句写清想研究的题目",
+        "用自己的经历说明关心这个领域的契机",
+        "写选择这所学校的具体理由和毕业后的打算"
+      ],
+      "en": [
+        "Name the research topic in the first sentence",
+        "Show what drew you to the field with your own experience",
+        "Give concrete reasons for this school and your plan afterwards"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜に関心を持ったきっかけは〜である",
+        "zh": "对……产生兴趣的契机是……",
+        "en": "what first got me interested in … was …"
+      },
+      {
+        "ja": "貴学",
+        "zh": "贵校（书面）",
+        "en": "your university (in writing)"
+      },
+      {
+        "ja": "〜のもとで",
+        "zh": "在……的指导下",
+        "en": "under (a professor)"
+      },
+      {
+        "ja": "〜に魅力を感じる",
+        "zh": "被……吸引，觉得……有魅力",
+        "en": "to find … attractive"
+      },
+      {
+        "ja": "〜に関わりたい",
+        "zh": "想参与……",
+        "en": "I want to be involved in …"
+      },
+      {
+        "ja": "〜ためにも",
+        "zh": "为了……也（更要）",
+        "en": "all the more so as to …"
+      }
+    ],
+    "model": {
+      "ja": "私は、貴学大学院環境学研究科で、都市の食品ロスを減らす仕組みについて研究したいと考えている。\nこの分野に関心を持ったきっかけは、大学時代にスーパーでアルバイトをした経験である。閉店後、まだ食べられる弁当やパンが大量に捨てられるのを毎日目にし、強い疑問を感じた。卒業論文では、地域の店と福祉団体をつなぐ取り組みを調べたが、データの集め方や分析の方法が不十分で、課題が残った。\n貴学を志望する理由は、木村教授のもとで、食品の流通と消費者の行動を結びつけた研究が行われているからである。先生の論文を読み、店側だけでなく買う側の意識に注目する視点に大きな影響を受けた。また、地域の企業と協力して調査を行う機会が多い点にも魅力を感じている。\n修了後は母国に戻り、行政や企業と協力して、食品ロスを減らす制度づくりに関わりたい。そのためにも、貴学で理論と調査の方法をしっかり身につけたいと考えている。",
+      "zh": "我希望在贵校研究生院环境学研究科，研究减少城市食品浪费的机制。\n我对这个领域产生兴趣的契机，是大学时在超市打工的经历。关店后，我每天都看到大量还能吃的便当和面包被扔掉，对此产生了强烈的疑问。毕业论文中，我调查了把本地商店和福利团体联系起来的做法，但收集数据和分析的方法不够充分，留下了课题。\n我报考贵校的理由，是木村教授的指导下正在进行把食品流通和消费者行为结合起来的研究。读了教授的论文，不只关注店家、也关注购买者意识的视角给了我很大的影响。另外，与本地企业合作开展调查的机会很多，这一点也很吸引我。\n毕业后，我想回到自己的国家，与政府和企业合作，参与建立减少食品浪费的制度。也正是为了这个目标，我希望在贵校扎实地掌握理论和调查方法。",
+      "en": "I wish to research systems for reducing food waste in cities at the Graduate School of Environmental Studies of your university.\nWhat first got me interested in this field was my part-time job at a supermarket while at university. Every day after closing I saw large amounts of box lunches and bread that could still be eaten thrown away, and I came to question it strongly. In my graduation thesis I studied efforts that link local shops with welfare groups, but my ways of collecting and analysing data were not good enough, and questions remained.\nI am applying to your university because research linking food distribution with consumer behaviour is being carried out under Professor Kimura. Reading the professor's papers, I was strongly influenced by the view that looks not only at shops but at the awareness of those who buy. I am also attracted by the many chances to carry out surveys together with local businesses.\nAfter finishing, I want to return to my country and be involved, together with government and businesses, in building systems that reduce food waste. All the more so for that, I want to master the theory and the survey methods properly at your university."
+    },
+    "note": {
+      "zh": "志望理由书三问对应三段：为什么是这个领域（自己的经历和留下的课题）、为什么是这所学校（具体的老师、研究和环境）、毕业后做什么。写成「である」体，书面里称对方学校为「貴学」。",
+      "en": "The three questions get a paragraph each: why the field (your own experience and the question it left), why this school (a named professor, the research, the setting), and what comes after. Written in 「である」, with 「貴学」 for the university in writing."
+    }
+  },
+  {
+    "id": "n2-w12",
+    "kind": "message",
+    "title": {
+      "zh": "第一次给想进的研究室的教授写邮件",
+      "en": "A first mail to a professor whose lab you hope to join"
+    },
+    "task": {
+      "zh": "你希望以日本的「研究生」（不取学位的研究生）身份进入中野教授的研究室。第一次给教授写邮件：介绍自己，说明想研究什么、为什么选这个研究室，并询问教授能否考虑接收你。",
+      "en": "You hope to join Professor Nakano's laboratory as a research student. Write your first mail to the professor: who you are, what you want to research, why this lab, and ask whether the professor would consider accepting you."
+    },
+    "ja": "あなたは、研究生として中野先生の研究室に入りたいと考えています。中野先生に初めてメールを書き、自己紹介、研究したいこと、その研究室を選んだ理由を伝え、受け入れを検討してもらえるか尋ねなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "为突然联系致歉，报上姓名和现在的身份",
+        "说明想研究的题目和以前做过的研究",
+        "写选这个研究室的理由，附上材料，礼貌地询问能否接收"
+      ],
+      "en": [
+        "Apologise for writing out of the blue, give your name and current status",
+        "Say what you want to research and what you have done so far",
+        "Give your reason for this lab, attach documents, and ask politely whether you could be accepted"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "突然のご連絡失礼いたします",
+        "zh": "冒昧来信，敬请见谅",
+        "en": "please excuse my writing to you out of the blue"
+      },
+      {
+        "ja": "〜と申します",
+        "zh": "我叫……（谦让）",
+        "en": "my name is … (humble)"
+      },
+      {
+        "ja": "〜せていただきたく",
+        "zh": "希望能允许我……（郑重）",
+        "en": "I would like to be allowed to …"
+      },
+      {
+        "ja": "拝読する",
+        "zh": "拜读",
+        "en": "to read (humble)"
+      },
+      {
+        "ja": "〜にわたって",
+        "zh": "跨越……，在……范围内",
+        "en": "over (a period)"
+      },
+      {
+        "ja": "ご検討いただくことは可能でしょうか",
+        "zh": "能否请您考虑……",
+        "en": "would it be possible for you to consider …"
+      }
+    ],
+    "model": {
+      "ja": "中野先生\n突然のご連絡失礼いたします。南城大学日本語学科を今年七月に卒業いたしました、李静と申します。\n現在は東京の日本語学校で学んでおります。来年四月から、研究生として先生の研究室で学ばせていただきたく、ご連絡いたしました。\n私は、日本語を学ぶ外国人が敬語をどのように身につけていくかについて研究したいと考えております。卒業論文では中国人学習者の敬語の誤用を調べましたが、教室で学んだ敬語が実際の会話でなぜ使えないのか、という疑問が残りました。\n先生のご論文を拝読し、学習者の会話を長期間にわたって記録し、分析されている点に深く感銘を受けました。先生のもとで、この方法を学びたいと強く願っております。\n研究計画書と卒業論文の要旨を添付いたしましたので、お目通しいただければ幸いです。受け入れをご検討いただくことは可能でしょうか。\nお忙しいところ恐れ入りますが、何卒よろしくお願い申し上げます。\n李静",
+      "zh": "中野老师：\n冒昧来信，敬请见谅。我叫李静，今年七月毕业于南城大学日语专业。\n我现在在东京的一所日语学校学习。我希望从明年四月起，能以研究生的身份在老师的研究室学习，因此给您写信。\n我想研究学日语的外国人是如何掌握敬语的。在毕业论文中，我调查了中国学习者使用敬语的错误，但留下了一个疑问：在课堂上学到的敬语，为什么在实际对话中用不出来。\n拜读老师的论文时，您长期记录并分析学习者对话的做法让我深受感动。我非常希望能在老师的指导下学习这种方法。\n我附上了研究计划书和毕业论文摘要，如蒙过目，不胜感激。请问您能否考虑接收我？\n百忙之中打扰，实在抱歉，敬请多多关照。\n李静",
+      "en": "Dear Professor Nakano,\nPlease excuse my writing to you out of the blue. My name is Li Jing, and I graduated from the Japanese department of Nancheng University this July.\nI am now studying at a Japanese language school in Tokyo. I am writing because I would like to be allowed to study in your laboratory as a research student from next April.\nI would like to research how foreigners learning Japanese acquire honorific language. In my graduation thesis I examined Chinese learners' errors with honorifics, but one question remained: why the honorifics learned in class cannot be used in real conversation.\nReading your papers, I was deeply impressed by the way you record and analyse learners' conversations over long periods. I very much wish to learn this method under your guidance.\nI have attached my research plan and a summary of my graduation thesis, and I would be grateful if you could look them over. Would it be possible for you to consider accepting me?\nI am sorry to trouble you when you are busy, and thank you very much for your consideration.\nLi Jing"
+    },
+    "note": {
+      "zh": "对不认识的教授，先为突然来信致歉，再在开头两段就说明身份和来意；研究题目要从自己的研究经历自然引出。请求用「ご検討いただくことは可能でしょうか」这样留有余地的问法，不要写成「受け入れてください」。",
+      "en": "To a professor who does not know you, apologise for writing unasked and state who you are and why you write in the first two paragraphs; let the topic grow out of your own past work. Ask in a way that leaves room (「ご検討いただくことは可能でしょうか」), never 「受け入れてください」."
+    }
+  },
+  {
+    "id": "n2-w13",
+    "kind": "message",
+    "title": {
+      "zh": "给管理公司写邮件：楼上深夜噪音",
+      "en": "A mail to the management company: late-night noise from upstairs"
+    },
+    "task": {
+      "zh": "楼上的房间每天深夜都很吵，影响你睡觉。给公寓的管理公司写邮件：说明具体情况，你已经做过什么，以及希望管理公司怎么做。",
+      "en": "The flat above yours is noisy late every night and keeps you awake. Write to the building's management company: the facts, what you have already tried, and what you ask them to do."
+    },
+    "ja": "上の階の部屋から毎晩遅くに音がして、眠れなくて困っています。アパートの管理会社にメールを書き、具体的な状況、自分がすでにしたこと、管理会社にしてほしいことを伝えなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "报上房间号和姓名，说明是为噪音的事",
+        "具体写出时间、声音的种类和影响",
+        "写自己已经做过的事，再提出具体请求"
+      ],
+      "en": [
+        "Give your room number and name, and say it is about noise",
+        "Describe the times, the kinds of sound and the effect on you",
+        "Say what you have tried, then make a concrete request"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜についてご相談させていただきたく",
+        "zh": "想就……和您商量一下",
+        "en": "I would like to consult you about …"
+      },
+      {
+        "ja": "〜ごろから",
+        "zh": "从……前后开始",
+        "en": "since around …"
+      },
+      {
+        "ja": "〜に影響が出る",
+        "zh": "对……产生影响",
+        "en": "to start affecting …"
+      },
+      {
+        "ja": "〜かねない",
+        "zh": "可能会（导致坏结果）",
+        "en": "could lead to …"
+      },
+      {
+        "ja": "つきましては",
+        "zh": "因此（郑重）",
+        "en": "accordingly, therefore (formal)"
+      },
+      {
+        "ja": "〜ていただけないでしょうか",
+        "zh": "能否请您……",
+        "en": "could you please …"
+      }
+    ],
+    "model": {
+      "ja": "北川不動産　管理部　ご担当者様\nいつもお世話になっております。桜荘203号室に住んでおります、陳と申します。\n上の階からの騒音について、ご相談させていただきたく、ご連絡いたしました。\n先月の半ばごろから、ほぼ毎晩、夜十二時から二時ごろまで、足音や物を落とすような音、音楽が聞こえてきます。特に平日の夜は眠れないことが多く、翌日の仕事にも影響が出ております。\n今月三日にお部屋を訪ねましたが、お留守でしたので、静かにしていただけるようお願いする手紙をポストに入れました。しかし、その後も状況は変わっておりません。私から何度も直接お願いすると、かえってトラブルになりかねないと心配しております。\nつきましては、管理会社から、建物全体へのお知らせや、該当のお部屋への注意をしていただけないでしょうか。私の名前は出さないでいただけますと助かります。\nお手数をおかけしますが、どうぞよろしくお願いいたします。\n陳美玲",
+      "zh": "北川不动产　管理部　负责人：\n一直承蒙关照。我是住在樱庄203室的陈。\n想就楼上的噪音问题和您商量一下，所以写信联系您。\n从上个月中旬前后开始，几乎每天晚上十二点到两点左右，都能听到脚步声、像是东西掉在地上的声音和音乐声。尤其是工作日的晚上，我常常睡不着，连第二天的工作也受到了影响。\n本月三日我去了那个房间，但没有人在，所以我在信箱里放了一封信，请他们保持安静。但是之后情况并没有改变。我担心如果自己一再直接去说，反而可能引起纠纷。\n因此，能否请管理公司向整栋楼发通知，或者提醒那个房间的住户？如果能不提我的名字，我会很感激。\n给您添麻烦了，拜托您了。\n陈美玲",
+      "en": "To the person in charge, Management Department, Kitagawa Real Estate\nThank you for your continued help. My name is Chen, and I live in room 203 of Sakura-so.\nI am writing because I would like to consult you about noise from upstairs.\nSince around the middle of last month, almost every night from midnight until about two, I have heard footsteps, sounds like things being dropped, and music. On weeknights especially I often cannot sleep, and it has started affecting my work the next day.\nOn the third of this month I went to the flat, but nobody was in, so I put a letter in their post box asking them to keep quiet. Nothing has changed since then, however. I worry that asking them directly again and again myself could, if anything, lead to trouble.\nAccordingly, could the management company please put up a notice for the whole building, or give a warning to the flat in question? I would be grateful if my name were not mentioned.\nI am sorry for the trouble, and thank you very much.\nChen Meiling"
+    },
+    "note": {
+      "zh": "投诉邮件要写事实而不是情绪：时间、声音的种类、对生活的影响。先说明自己已经试过的办法，请求才显得合理；最后提出具体能做的事（发通知、提醒），并说明不希望透露姓名。",
+      "en": "A complaint gives facts, not feelings: the times, the kind of sound, the effect on your life. Saying what you have already tried makes the request reasonable; end with something concrete they can do (a notice, a warning) and ask that your name be kept out."
+    }
+  },
+  {
+    "id": "n2-w14",
+    "kind": "apply",
+    "title": {
+      "zh": "求职用的自我PR",
+      "en": "Self-promotion for a job application"
+    },
+    "task": {
+      "zh": "你在日本求职，申请表上有「自己PR」一栏。写出你的一个长处、能证明这个长处的一段经历，以及进公司后它能怎样发挥作用。",
+      "en": "You are job hunting in Japan, and the application form has a 「自己PR」 section. Write about one strength, an episode that shows it, and how it will be of use at the company."
+    },
+    "ja": "あなたは日本で就職活動をしています。応募書類の「自己PR」の欄に、あなたの強みを一つ、それを示す経験、入社後にどう生かせるかを書きなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "第一句就说出自己的一个长处",
+        "用一段具体经历（问题、行动、结果）来证明",
+        "总结学到的东西，写进公司后怎么发挥"
+      ],
+      "en": [
+        "State one strength in the first sentence",
+        "Prove it with one concrete episode: the problem, what you did, the result",
+        "Sum up what you learned and how you will use it at the company"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "私の強みは〜ことです",
+        "zh": "我的长处是……",
+        "en": "my strength is that I …"
+      },
+      {
+        "ja": "〜を担当する",
+        "zh": "负责……",
+        "en": "to be in charge of …"
+      },
+      {
+        "ja": "〜にまで",
+        "zh": "（甚至）到……",
+        "en": "as far as, down to …"
+      },
+      {
+        "ja": "その結果",
+        "zh": "结果",
+        "en": "as a result"
+      },
+      {
+        "ja": "〜をもとに",
+        "zh": "以……为基础",
+        "en": "based on …"
+      },
+      {
+        "ja": "〜につなげる",
+        "zh": "使……联系到，带来……",
+        "en": "to turn … into, lead to …"
+      }
+    ],
+    "model": {
+      "ja": "私の強みは、問題の原因を最後まで調べ、解決の方法を自分から提案できることです。\n大学時代、私は留学生会で交流会の運営を担当していました。毎年開いていた交流会は参加者が年々減り、三年目には二十人ほどにまで落ち込んでいました。私はまず過去の参加者にアンケートを行い、原因を調べました。その結果、開催日が試験期間と重なっていたことと、日本人学生への案内が足りなかったことがわかりました。そこで開催日を変更し、日本人学生が多いサークルにも直接説明に行きました。翌年の交流会には八十人以上が参加し、日本人学生と留学生がほぼ半数ずつになりました。\nこの経験から、結果だけを見てあきらめるのではなく、原因を一つずつ確かめることの大切さを学びました。\n入社後も、お客様の声や数字をもとに課題を見つけ、周りの方と協力しながら改善につなげていきたいと考えております。",
+      "zh": "我的长处是能把问题的原因调查到底，并主动提出解决办法。\n大学时，我在留学生会负责组织交流会。每年举办的交流会参加人数逐年减少，到第三年甚至跌到了二十人左右。我首先向以往的参加者做了问卷，调查原因。结果发现，一是举办日期和考试期重叠，二是对日本学生的宣传不够。于是我更改了日期，还亲自去日本学生多的社团说明。第二年的交流会有八十多人参加，日本学生和留学生差不多各占一半。\n通过这段经历，我懂得了不能只看结果就放弃，而要一个一个地确认原因，这一点非常重要。\n进公司以后，我也希望以顾客的意见和数据为基础发现问题，和周围的同事合作，把它们变成实际的改进。",
+      "en": "My strength is that I investigate the cause of a problem to the end and propose a solution on my own initiative.\nAt university I was in charge of running the exchange events of the international students' association. The yearly event had fewer participants every year, and by the third year it had dropped to as few as about twenty. First I surveyed past participants to find the cause. As a result, I learned that the date had clashed with the exam period and that Japanese students had not been told enough about it. So I changed the date and went in person to explain the event to clubs with many Japanese students. The next year more than eighty people came, about half Japanese students and half international students.\nFrom this experience I learned how important it is not to give up after looking only at the outcome, but to check the causes one by one.\nAfter joining the company, too, I would like to find problems based on customers' voices and figures, and turn them into improvements while working together with those around me."
+    },
+    "note": {
+      "zh": "自我PR的固定结构：长处（一句话）→经历（问题→行动→用数字表示的结果）→学到的东西→进公司后的作用。写成「です・ます」体，只讲一个长处，用数字（二十人→八十人）让经历可信。",
+      "en": "The set structure: the strength in one sentence → the episode (problem → action → result in figures) → what you learned → how it helps the company. Written in 「です・ます」, one strength only, with numbers (twenty → eighty) to make the episode credible."
+    }
+  },
+  {
+    "id": "n2-w15",
+    "kind": "apply",
+    "title": {
+      "zh": "奖学金申请：申请理由",
+      "en": "Scholarship application: reasons for applying"
+    },
+    "task": {
+      "zh": "你在日本的大学读书，要申请一项奖学金。写申请书中「申请理由」一栏：你现在的情况，拿到奖学金后能做什么，以及你的具体计划。",
+      "en": "You study at a university in Japan and are applying for a scholarship. Write the reasons section of the application: your present situation, what the scholarship would let you do, and your concrete plan."
+    },
+    "ja": "あなたは日本の大学で学んでおり、奨学金に応募します。申請書の「申請理由」の欄に、現在の状況、奨学金を受けることで何ができるようになるか、具体的な計画を書きなさい。",
+    "len": [
+      280,
+      400
+    ],
+    "points": {
+      "zh": [
+        "简单介绍自己现在学什么",
+        "具体说明经济和学习上的困难",
+        "写拿到奖学金后的具体计划和将来的目标"
+      ],
+      "en": [
+        "Say briefly what you are studying now",
+        "Describe your financial and study difficulties concretely",
+        "Give a concrete plan for the scholarship and your future goal"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜を賄う",
+        "zh": "负担，支付（费用）",
+        "en": "to cover (costs)"
+      },
+      {
+        "ja": "〜ため（に）",
+        "zh": "因为……",
+        "en": "because …"
+      },
+      {
+        "ja": "〜ことができれば",
+        "zh": "如果能……",
+        "en": "if I were able to …"
+      },
+      {
+        "ja": "〜に充てる",
+        "zh": "把……用于……",
+        "en": "to put … towards …"
+      },
+      {
+        "ja": "具体的には",
+        "zh": "具体来说",
+        "en": "specifically"
+      },
+      {
+        "ja": "〜を最大限に生かす",
+        "zh": "最大限度地利用……",
+        "en": "to make the most of …"
+      }
+    ],
+    "model": {
+      "ja": "私は現在、桜川大学経済学部の三年生として、地域の観光と経済について学んでいる。\n来日してから、学費と生活費の多くをアルバイトで賄ってきた。週に四日、夜遅くまで飲食店で働いているため、授業の予習や復習に十分な時間を取ることが難しい。特に、来年から始まるゼミでは地方での現地調査が求められるが、交通費や宿泊費を自分で負担するのは容易ではない。\nこの奨学金をいただくことができれば、アルバイトを週二日に減らし、その時間を研究に充てたいと考えている。具体的には、来年の夏までに三つの町を訪れ、観光客の増加が地元の商店にどのような影響を与えているかを調べる予定である。その結果を卒業論文にまとめ、学内の発表会でも報告したい。\n将来は、日本と母国の地方都市をつなぎ、観光によって地域を元気にする仕事に就きたいと考えている。奨学金によって得られる時間を、その目標に近づくために最大限に生かしたい。",
+      "zh": "我现在是樱川大学经济学部三年级的学生，学习地区旅游和经济。\n来日本以后，我的学费和生活费大部分都靠打工负担。因为每周有四天要在餐馆工作到深夜，很难抽出足够的时间预习和复习功课。特别是明年开始的研讨课要求去地方做实地调查，交通费和住宿费要自己承担，并不容易。\n如果能获得这项奖学金，我想把打工减少到每周两天，把这些时间用于研究。具体来说，我计划在明年夏天之前走访三个小镇，调查游客的增加给当地商店带来了怎样的影响。我想把调查结果写进毕业论文，也在校内的发表会上报告。\n将来，我希望从事连接日本和我国地方城市、通过旅游让地区焕发活力的工作。我想最大限度地利用奖学金带来的时间，向这个目标靠近。",
+      "en": "I am now a third-year student in the Faculty of Economics at Sakuragawa University, studying regional tourism and the economy.\nSince coming to Japan I have covered most of my tuition and living costs with part-time work. Because I work at a restaurant until late at night four days a week, it is hard to find enough time to prepare for and review my classes. In particular, the seminar that starts next year requires fieldwork in the regions, and paying the travel and accommodation costs myself is not easy.\nIf I were able to receive this scholarship, I would cut my part-time work to two days a week and put that time towards my research. Specifically, I plan to visit three towns by next summer and study how the rise in tourists is affecting local shops. I want to write up the results in my graduation thesis and also present them at a presentation meeting within the university.\nIn the future I want a job that links regional cities in Japan and my own country and brings life to those regions through tourism. I want to make the most of the time the scholarship would give me to come closer to that goal."
+    },
+    "note": {
+      "zh": "奖学金理由书不能只写「生活困难」，要把困难和学习联系起来，再写清钱和时间具体用在哪里（打工减到两天、三个小镇、毕业论文）。具体的计划和将来的目标，才能让评审相信这笔钱用得有价值。",
+      "en": "A scholarship statement does not stop at hardship: it links the difficulty to your studies and says exactly where the money and time will go (two days of work, three towns, the thesis). A concrete plan and a future goal are what convince the panel the money will be well used."
+    }
+  }
+]

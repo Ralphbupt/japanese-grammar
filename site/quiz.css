@@ -162,7 +162,7 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
 /* The whole text in kanji / its translation: quiet folded cards after the explanation. */
 .q-whole { display: grid; gap: .6rem; margin: 1.2rem 0 .4rem; }
 .q-whole .q-tr, .q-tr { border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); padding: 0; margin: 0; }
-.q-whole .q-tr summary { cursor: pointer; list-style: none; padding: .5rem 1rem; margin: 0; font-size: .9rem; color: var(--text-muted); user-select: none; }
+.q-whole .q-tr summary, .q-dn-body > .q-tr > summary { cursor: pointer; list-style: none; padding: .5rem 1rem; margin: 0; font-size: .9rem; color: var(--text-muted); user-select: none; }
 .q-tr summary::-webkit-details-marker { display: none; }
 .q-tr summary::before { content: "▸"; display: inline-block; width: 1.1em; transition: transform .15s; }
 .q-tr[open] summary::before { transform: rotate(90deg); }
@@ -461,6 +461,21 @@ body.quiz-busy .quiz-about { display: none; }
 .q-rl-more { margin-top: .35rem; }
 .q-rl-more summary { cursor: pointer; color: var(--link); font-size: .9em; }
 .q-rl-more .q-btn { margin-top: .4rem; }
+/* 做过的题: day headings, a right / wrong mark before the stem, the options once a row is opened */
+.q-sumlist .q-dn-day { padding: 1rem 0 .3rem; font-size: .85rem; font-weight: 600; color: var(--text-muted); border-bottom: 1px solid var(--border); }
+.q-sumlist .q-dn-day:first-child { padding-top: .2rem; }
+.q-dn-stem { display: flex; gap: .5em; align-items: baseline; }
+.q-dn-mark { flex: none; width: 1.1em; font-weight: 700; text-align: center; }
+.q-dn-meta, .q-dn .q-rl-more { margin-left: 1.6em; }
+.q-dn-body { margin-top: .5rem; }
+.q-dn-body .q-stem { margin: .6rem 0 .4rem; font-size: 1rem; }
+.q-dn-body .q-tr .q-intro { margin: 0; padding: .8rem 1.1rem 0; }
+.q-dn-opts { margin: .4rem 0 .7rem; padding-left: 1.6em; line-height: 1.8; }
+.q-dn-opts li { padding: .05rem .4rem; border-radius: 6px; }
+.q-dn-opts .q-dn-right { background: var(--q-ok-bg); font-weight: 600; }
+.q-dn-opts .q-dn-mine { background: var(--q-bad-bg); }
+.q-dn-opts .q-v-ok, .q-dn-opts .q-v-bad { font-size: .88em; font-weight: 600; white-space: nowrap; }
+@media (max-width: 600px) { .q-dn-meta, .q-dn .q-rl-more { margin-left: 0; } }
 .q-an h2 { font-size: 1.05rem; margin: 1.4rem 0 .5rem; }
 .q-an h2:first-child { margin-top: 0; }
 .q-an-list { padding-left: 1.2rem; margin: 0 0 .6rem; line-height: 1.7; }
@@ -582,7 +597,7 @@ body.quiz-busy .quiz-about { display: none; }
   .q-point { padding: .55rem .7rem; }
   .q-ck-script { padding: .55rem .7rem; }
   .q-passage { padding: .7rem .8rem; }
-  .q-whole .q-tr summary { padding: .5rem .7rem; }
+  .q-whole .q-tr summary, .q-dn-body > .q-tr > summary { padding: .5rem .7rem; }
   .q-tr .q-passage, .q-tr .q-trtext { padding: .7rem .8rem .5rem; }
   /* Cards that are items of a list keep a hairline between them. */
   .q-card.q-set, .q-card.q-revcard { padding: 1rem 0 .6rem; border-top: 1px solid var(--border); }
@@ -690,3 +705,4 @@ body.quiz-busy .quiz-about { display: none; }
   .q-day .q-btn { width: 100%; justify-content: center; text-align: center; }
   .q-types .q-row-name small { display: block; }
 }
+a.q-btn { text-decoration: none; }

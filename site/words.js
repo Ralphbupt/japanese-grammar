@@ -33,7 +33,8 @@
   }
   function mine() {
     var W = ld().words;
-    return Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0; }).map(function (k) { return { k: k, x: W[k], lv: levelOf(k, W[k]) }; })
+    // words started on a level's page (/n3-words/: { s: 1 }, no reading or meaning kept) are that page's, not this list's
+    return Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0 && !(W[k].s && !W[k].m); }).map(function (k) { return { k: k, x: W[k], lv: levelOf(k, W[k]) }; })
       .sort(function (a, b) { return (b.x.a || b.x.t) - (a.x.a || a.x.t); });
   }
   function whenDue(x) {
@@ -54,8 +55,9 @@
     var h = '<div class="wb-tabs" role="tablist">' + ['all'].concat(LV, ['other']).filter(function (l) { return l === 'all' || counts[l]; }).map(function (l) {
       return '<button type="button" role="tab" data-lv="' + l + '" aria-selected="' + (l === filt) + '">' + (l === 'all' ? t('全部', 'All') : l === 'other' ? t('其他', 'Other') : l) + ' <small>' + counts[l] + '</small></button>';
     }).join('') + '</div>';
+    var lvLine = !app.getAttribute('data-lvw') ? '' : '<p class="wb-muted wb-lvs">' + t('按级别背单词：', 'Learn a level’s words: ') + LV.map(function (l) { return '<a href="' + (EN ? '/' : '/zh/') + l.toLowerCase() + '-words/">' + l + '</a>'; }).join(' · ') + '</p>';
     if (!all.length) {
-      h += '<div class="wb-empty"><p>' + t('生词本还是空的。', 'Your word list is empty.') + '</p><p class="wb-muted">' +
+      h += lvLine + '<div class="wb-empty"><p>' + t('生词本还是空的。', 'Your word list is empty.') + '</p><p class="wb-muted">' +
         t('在课文例句、练习题答完以后、语法听读和高频词汇页上，点任何一个词，再点「加入生词本」，它就会出现在这里，可以按级别背。', 'Tap any word in a lesson\'s example sentences, under a practice question after you answer, or on the grammar audio and vocabulary list pages, then “Add to word list”. It shows up here, sorted by level, ready to study.') + '</p></div>';
       app.innerHTML = h; return;
     }
@@ -63,7 +65,7 @@
       (L.length ? '<button type="button" class="wb-btn wb-primary" data-act="study"' + (due ? '' : ' data-early="1"') + '>' + (due ? t('背单词 · ' + due + ' 个到期', 'Study · ' + due + ' due') : t('提前背', 'Study early')) + '</button>' : '') + '</div>';
     h += L.length ? page(L, 'L', false) : '<p class="wb-muted">' + t('这一级的词都掌握了。', 'All the words here are learned.') + '</p>';
     if (M.length) h += '<details class="wb-done"' + (pg.M ? ' open' : '') + '><summary>' + t('已掌握 ', 'Learned ') + M.length + '</summary>' + page(M, 'M', true) + '</details>';
-    app.innerHTML = h;
+    app.innerHTML = h + lvLine;
   }
   // PER words a page; the page buttons only when there is more than one page.
   function page(ws, which, done) {

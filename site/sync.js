@@ -57,6 +57,7 @@
       o.fbRids = rids(local, remote);   // replacing progress doesn't lose the way replies to feedback come back
       if (!o.fbRids.length) delete o.fbRids;
       lessonState(o, local, remote);    // nor the lesson ticks and display prefs, which live outside jp_quiz_v1
+      writingState(o, local, remote);   // nor what was written on the writing pages
       return o;
     }
     var a = local, b = remote, prim = (a.at || 0) >= (b.at || 0) ? a : b, sec = prim === a ? b : a;
@@ -137,6 +138,7 @@
     });
     var r = rids(a, b); if (r.length) out.fbRids = r;
     lessonState(out, a, b);
+    writingState(out, a, b);
     out.at = Math.max(a.at || 0, b.at || 0);
     // Fields a newer quiz.js may add: the more recent side's.
     keys(prim, sec).forEach(function (k) { if (!(k in out)) out[k] = k in prim ? prim[k] : sec[k]; });
@@ -158,6 +160,24 @@
     if (Object.keys(g).length) out.gchecks = g; else delete out.gchecks;
     var ua = a.ui, ub = b.ui, u = !ua ? ub : !ub ? ua : (ub.t || 0) > (ua.t || 0) ? ub : ua;
     if (u) out.ui = u; else delete out.ui;
+  }
+
+  // Writing practice (site/writing.js): texts are kept in the account only if the
+  // reader asked for it. writing = { on: ±ms, d: { 'n3-w07': { t, text, m, ai } } }:
+  // on > 0 = "save to my account" switched on at that time, < 0 = switched off;
+  // the later switch wins on every device. Off: the texts leave the synced copy
+  // (each browser keeps its own in localStorage jp_writing). On: per prompt the
+  // text saved later.
+  function writingState(out, a, b) {
+    var wa = a.writing, wb = b.writing, on = Math.abs((wa && wa.on) || 0) >= Math.abs((wb && wb.on) || 0) ? (wa && wa.on) || 0 : (wb && wb.on) || 0;
+    if (!on) { delete out.writing; return; }
+    if (on < 0) { out.writing = { on: on }; return; }
+    var d = {}, da = (wa && wa.d) || {}, db = (wb && wb.d) || {};
+    keys(da, db).forEach(function (k) {
+      var x = da[k], y = db[k];
+      d[k] = !x ? y : !y ? x : (y.t || 0) > (x.t || 0) ? y : x;
+    });
+    out.writing = { on: on, d: d };
   }
 
   // The ids feedback.js gave the notes sent from each device (a reply to any
@@ -297,16 +317,31 @@
   };
   function state() { return root.jpQuizState || stored; }
   function lsJson(k) { try { return JSON.parse(ls.get(k)) || {}; } catch (e) { return {}; } }
-  // The synced copy = jp_quiz_v1 + the lesson ticks and display prefs (lessonState()).
+  // The synced copy = jp_quiz_v1 + the lesson ticks and display prefs (lessonState()) + writing texts if the reader keeps them in the account (writingState()).
   function withLesson(s) {
     var o = {}; for (var k in s) o[k] = s[k];
     var c = lsJson('jp_grammar_checks'), p = lsJson('jp_grammar_prefs');
     if (Object.keys(c).length) o.gchecks = c; else delete o.gchecks;
     if ('isEn' in p || 'hideRuby' in p) o.ui = { hideRuby: !!p.hideRuby, isEn: 'isEn' in p ? !!p.isEn : null, t: p.uiT || 0 }; else delete o.ui;
+    // Writing texts go along only while the reader's switch is on (writingState()).
+    var won = +ls.get('jp_writing_on') || 0, w = lsJson('jp_writing'), wd = {};
+    if (won > 0) Object.keys(w).forEach(function (id) { var x = w[id]; if (x && typeof x.text === 'string' && x.text.trim()) wd[id] = { t: x.t || 0, text: x.text.slice(0, 3000), m: x.m ? 1 : 0, ai: x.ai || 0 }; });
+    if (won) o.writing = won > 0 ? { on: won, d: wd } : { on: won }; else delete o.writing;
     return o;
   }
   function putLesson(s) {
-    var o = {}; for (var k in s) if (k !== 'gchecks' && k !== 'ui') o[k] = s[k];
+    var o = {}; for (var k in s) if (k !== 'gchecks' && k !== 'ui' && k !== 'writing') o[k] = s[k];
+    var sw = s.writing;
+    if (sw && sw.on) {
+      var moved = false;
+      if (sw.on !== (+ls.get('jp_writing_on') || 0)) { ls.set('jp_writing_on', String(sw.on)); moved = true; }
+      if (sw.on > 0 && sw.d) {
+        var lw = lsJson('jp_writing'), got = false;
+        Object.keys(sw.d).forEach(function (id) { var y = sw.d[id], x = lw[id]; if (y && (!x || (y.t || 0) > (x.t || 0))) { lw[id] = y; got = true; } });
+        if (got) { ls.set('jp_writing', JSON.stringify(lw)); moved = true; }
+      }
+      if (moved) document.dispatchEvent(new CustomEvent('jp-writing'));   // an open writing page shows the switch and the texts
+    }
     if (s.gchecks && canon(s.gchecks) !== canon(lsJson('jp_grammar_checks'))) {
       ls.set('jp_grammar_checks', JSON.stringify(s.gchecks));
       document.dispatchEvent(new CustomEvent('jp-checks'));     // an open lesson page re-ticks its boxes
@@ -473,7 +508,7 @@
       if (bits.length) rows.push('<li><b>' + l.toUpperCase() + '</b><span>' + bits.join(' · ') + '</span></li>');
     });
     // 生词本: its own page, every level (/words/, site/words.js).
-    var W = state().get().words || {}, live = Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0; }), wn = live.length, wok = live.filter(function (k) { return W[k].ok; }).length;
+    var W = state().get().words || {}, live = Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0 && !(W[k].s && !W[k].m); }), wn = live.length, wok = live.filter(function (k) { return W[k].ok; }).length;
     if (wn) {
       rows.push('<li><b>' + t('生词本', 'Words') + '</b><span><a href="' + (EN() ? '/' : '/zh/') + 'words/">' + t('在学 ' + (wn - wok) + (wok ? ' · 已掌握 ' + wok : '') + ' · 查看', (wn - wok) + ' learning' + (wok ? ' · ' + wok + ' learned' : '') + ' · open') + '</a></span></li>');
     }

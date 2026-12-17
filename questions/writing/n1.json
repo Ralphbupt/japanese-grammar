@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "n1-w01",
+    "kind": "self",
+    "title": {
+      "zh": "影响我最深的一个人",
+      "en": "The person who influenced me most"
+    },
+    "task": {
+      "zh": "写一篇文章，介绍一个改变了你想法或生活方式的人：他是谁、发生了什么具体的事，以及这件事如何影响了现在的你。",
+      "en": "Write an essay about a person who changed the way you think or live: who they are, a concrete episode, and how it shapes who you are now."
+    },
+    "ja": "あなたの生き方や考え方に大きな影響を与えた人物について、その人との具体的なエピソードを交えながら、それが現在の自分にどうつながっているかを述べなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "开头一句点明这个人是谁",
+        "用一件具体的事说明他如何改变了你",
+        "最后联系现在的自己，写出今后的愿望"
+      ],
+      "en": [
+        "Name the person in the first sentence",
+        "Show how they changed you through one concrete episode",
+        "Link it to your life now and end with what you hope for"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜をきっかけに",
+        "zh": "以……为契机",
+        "en": "with … as the turning point"
+      },
+      {
+        "ja": "〜には至らなかったものの",
+        "zh": "虽然没能达到……",
+        "en": "although it did not go as far as …"
+      },
+      {
+        "ja": "何物にも代えがたい",
+        "zh": "什么都无法替代的",
+        "en": "irreplaceable, worth more than anything"
+      },
+      {
+        "ja": "〜ずにはいられない",
+        "zh": "不由得……，忍不住……",
+        "en": "cannot help doing …"
+      },
+      {
+        "ja": "〜てやまない",
+        "zh": "一直衷心地……",
+        "en": "never stop (hoping, wishing) …"
+      }
+    ],
+    "model": {
+      "ja": "私の生き方に最も大きな影響を与えたのは、高校時代の担任であった山田先生である。\n先生と出会うまで、私は失敗を極端に恐れる生徒だった。答えに自信がなければ手を挙げず、結果の見えない挑戦は初めから避けていた。そんな私に転機が訪れたのは、二年生の秋のことだ。クラス代表として弁論大会に出ることになったが、練習では何度も言葉に詰まった。辞退を申し出ようと職員室を訪ねた私に、先生は「うまく話せるかどうかは問題ではない。君が何を伝えたいかだ」とだけおっしゃった。その一言をきっかけに、私は原稿を一から書き直し、自分の言葉で語ることに集中した。入賞には至らなかったものの、壇上で最後まで話し切った経験は、何物にも代えがたい自信となった。\n今振り返ると、先生は答えを与えるのではなく、私が自分で考えるのを待ってくださっていたのだと思う。失敗を避けることより、何のためにそれをするのかを問うこと。その姿勢は、異国で日本語を学び、仕事を探している今の私を支えている。言葉が通じず悔しい思いをするたびに、あの日の先生の声を思い出さずにはいられない。\nいつか私も、誰かにとってそのような存在になりたいと願ってやまない。",
+      "zh": "对我的人生影响最大的，是高中时的班主任山田老师。\n遇到老师之前，我是一个极度害怕失败的学生。没有把握的问题就不举手，看不到结果的挑战从一开始就躲开。转机出现在高二的秋天。我被选为班级代表参加演讲比赛，可练习时一次次卡壳。我去办公室想请老师让我退出，老师只说了一句：「讲得好不好不重要，重要的是你想传达什么。」以这句话为契机，我把讲稿从头重写，专心用自己的话来讲。虽然最后没能获奖，但在台上坚持讲完的经历，成了什么都无法替代的自信。\n现在回想起来，老师并没有给我答案，而是在等我自己去思考。与其躲避失败，不如问一问自己为什么要做这件事。这种态度支撑着如今在异国学日语、找工作的我。每当因为语言不通而感到懊恼时，我总会不由得想起那天老师的话。\n我衷心希望，有一天自己也能成为别人心中那样的人。",
+      "en": "The person who has influenced my life most is Mr Yamada, my homeroom teacher in high school.\nUntil I met him, I was a student who was terribly afraid of failing. If I was not sure of an answer I did not raise my hand, and I avoided from the start any challenge whose outcome I could not see. The turning point came in the autumn of my second year. I was chosen to represent my class in a speech contest, but in practice I kept getting stuck. When I went to the staff room to withdraw, he said only: \"Whether you speak well is not the point. The point is what you want to say.\" With those words as the turning point, I rewrote my speech from the beginning and concentrated on speaking in my own words. I did not win a prize, but having spoken to the end on that stage gave me a confidence that nothing could replace.\nLooking back, I think he was not giving me answers but waiting for me to think for myself. Asking why you are doing something matters more than avoiding failure. That attitude supports me now, as I study Japanese and look for work in a foreign country. Whenever I feel frustrated because I cannot make myself understood, I cannot help remembering his voice that day.\nI hope with all my heart that one day I can be that kind of person for someone else."
+    },
+    "note": {
+      "zh": "第一句直接点题，中间用一件事加一句原话把变化写具体，最后回到现在。全文是「だ・である」体，只有对老师的动作用了「おっしゃる」「くださる」。",
+      "en": "The first sentence answers the question, one episode with the teacher's own words makes the change concrete, and the end returns to the present. The text is in 「だ・である」; only the teacher's actions get 「おっしゃる」 and 「くださる」."
+    }
+  },
+  {
+    "id": "n1-w02",
+    "kind": "diary",
+    "title": {
+      "zh": "感到语言极限的那一刻",
+      "en": "The moment I felt the limits of my Japanese"
+    },
+    "task": {
+      "zh": "写一次你在国外生活或工作时感到语言极限的经历：当时发生了什么、你有什么感受、之后你是怎么面对的。",
+      "en": "Write about a time, living or working abroad, when you felt the limits of your language: what happened, how you felt, and how you dealt with it afterwards."
+    },
+    "ja": "外国語で生活したり働いたりする中で、言葉の限界を感じた経験を一つ取り上げ、その時の状況と心境、その後どう向き合ったかを述べなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "交代场景，写出具体发生的事",
+        "写出当时的感受，并分析问题出在哪里",
+        "写出之后的做法和现在的认识"
+      ],
+      "en": [
+        "Set the scene and say concretely what happened",
+        "Give your feelings then, and analyse where the problem lay",
+        "Say what you have done since and what you understand now"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜を痛感する",
+        "zh": "深切地感到……",
+        "en": "feel … keenly"
+      },
+      {
+        "ja": "てっきり〜と思い込む",
+        "zh": "满以为……",
+        "en": "be quite sure that … (wrongly)"
+      },
+      {
+        "ja": "必ずしも〜とは限らない",
+        "zh": "未必……",
+        "en": "does not necessarily …"
+      },
+      {
+        "ja": "〜にもかかわらず",
+        "zh": "尽管……",
+        "en": "even though …"
+      },
+      {
+        "ja": "〜だけに",
+        "zh": "正因为……所以更……",
+        "en": "all the more because …"
+      },
+      {
+        "ja": "〜て初めて",
+        "zh": "……之后才……",
+        "en": "only once …"
+      }
+    ],
+    "model": {
+      "ja": "日本の会社に入って半年ほどたったころ、私は自分の日本語の限界を痛感する出来事に遭遇した。\n取引先との打ち合わせで、新しい提案を説明した時のことである。相手の担当者は終始にこやかにうなずき、最後に「前向きに検討させていただきます」と言った。私はてっきり話がまとまったものと思い込み、会社に戻るなり上司に「先方は乗り気です」と報告した。ところが、二週間たっても返事はなく、結局その提案は見送られた。後で先輩に聞くと、あの言い方は必ずしも承諾を意味するとは限らず、遠回しな断りであることも多いのだという。\n語彙も文法も試験では十分に通用していたにもかかわらず、私は相手の本心を読み取れていなかった。言葉の意味が分かることと、その裏にある意図が分かることは別物だったのである。自分では理解しているつもりだっただけに、悔しさはひとしおだった。\nそれ以来、私は打ち合わせの後に、相手の言葉だけでなく、表情や沈黙、質問の有無まで書き留めるようにしている。判断に迷う時は推測で済ませず、先輩に解釈を確かめる。言葉は文脈の中に置いて初めて本当の意味を持つ。そう気づいたことは、単語をいくつ覚えるよりも大きな収穫だったと思う。",
+      "zh": "进入日本公司大约半年时，我遇到了一件让我深切感到自己日语极限的事。\n那是在和客户开会、说明我们新方案的时候。对方的负责人始终笑眯眯地点头，最后说了一句「我们会积极考虑」。我满以为事情谈成了，一回公司就向上司报告「对方很感兴趣」。可是过了两周也没有回音，方案最终被搁置了。后来问前辈才知道，这种说法未必表示同意，很多时候反而是委婉的拒绝。\n尽管词汇和语法在考试里都足够用，我却没能读懂对方的真实想法。懂得话的意思，和懂得话背后的意图，原来是两回事。正因为我自以为听懂了，所以更加懊恼。\n从那以后，开完会我不仅记下对方说的话，连表情、沉默、有没有提问都记下来。拿不准的时候，不靠猜测了事，而是向前辈确认该怎么理解。语言只有放在语境中，才真正有意义。意识到这一点，我想比多背多少单词都收获更大。",
+      "en": "About six months after I joined a Japanese company, something happened that made me keenly aware of the limits of my Japanese.\nI was explaining a new proposal at a meeting with a client. Their contact smiled and nodded the whole time, and at the end said, \"We will consider it positively.\" I was quite sure the deal was done, and as soon as I got back to the office I told my manager, \"They are keen.\" Two weeks passed with no reply, however, and in the end the proposal was dropped. When I asked a senior colleague later, he told me that the phrase does not necessarily mean yes; it is often a roundabout way of saying no.\nEven though my vocabulary and grammar had been more than enough in exams, I had not been able to read what the other side really thought. Understanding what words mean and understanding the intention behind them turned out to be two different things. Because I had believed I understood, it stung all the more.\nSince then, after each meeting I note down not only what people said but also their expressions, their silences and whether they asked questions. When I am unsure, I do not leave it at a guess but check the meaning with a senior colleague. Words take on their real meaning only once they are put in context. Realising that, I think, has been worth more than learning any number of new words."
+    },
+    "note": {
+      "zh": "一件具体的事加一句原话，比抽象地说「日语很难」有力得多。最后一段把个人经历上升为「语言要放在语境里理解」的认识，这是 N1 记叙文的收尾方式。",
+      "en": "One concrete event and the client's exact words say far more than \"Japanese is hard\". The last paragraph turns a personal experience into a general insight — words need their context — which is how an N1 narrative ends."
+    }
+  },
+  {
+    "id": "n1-w03",
+    "kind": "describe",
+    "title": {
+      "zh": "比较母国和日本的工作方式",
+      "en": "How decisions are made at work: my country and Japan"
+    },
+    "task": {
+      "zh": "面向一般读者，举出具体例子，说明你的国家和日本在工作方式上的一个明显差异，以及从这个差异中能学到什么。",
+      "en": "For general readers, explain with concrete examples one clear difference between how work is done in your country and in Japan, and what can be learned from it."
+    },
+    "ja": "あなたの国と日本とで、仕事の進め方にどのような違いがあるか、具体例を挙げて一般の読者に説明しなさい。また、その違いから何が学べるかについても述べること。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "开头用一句话点出差异在哪里",
+        "分别用具体场景说明两边的做法和利弊",
+        "不分高下，写出能学到什么和自己的打算"
+      ],
+      "en": [
+        "Name the difference in one sentence at the start",
+        "Show each side's way, with its strengths and costs, through concrete scenes",
+        "Rank neither; say what can be learned and what you intend to do"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "一言で言えば、〜にある",
+        "zh": "一句话说，在于……",
+        "en": "in a word, it lies in …"
+      },
+      {
+        "ja": "〜というより",
+        "zh": "与其说……不如说……",
+        "en": "rather than …, it is …"
+      },
+      {
+        "ja": "〜てならない",
+        "zh": "……得不得了",
+        "en": "cannot help feeling …"
+      },
+      {
+        "ja": "〜分(だけ)",
+        "zh": "相应地……",
+        "en": "to the extent that …, correspondingly …"
+      },
+      {
+        "ja": "〜というものではない",
+        "zh": "并不是……",
+        "en": "it is not a matter of …"
+      },
+      {
+        "ja": "真価を発揮する",
+        "zh": "发挥真正的价值",
+        "en": "show its true worth"
+      }
+    ],
+    "model": {
+      "ja": "日本の職場で働き始めて最も戸惑ったのは、物事が決まるまでの過程である。母国の職場との違いは、一言で言えば「どこで決めるか」にある。\n私が以前勤めていた母国の会社では、方針は会議の場で決まるのが普通だった。責任者がその場で意見を聞き、多少の反対があっても、最後は「これで行こう」と決断する。決定は速いが、反対していた人が納得しないまま動くことになり、後になって不満が噴き出すことも少なくなかった。\n一方、日本の職場では、会議は決める場というより、すでに固まった合意を確認する場であることが多い。会議の前に、担当者が関係者一人ひとりのもとを回って事情を説明し、意見を聞いておく。いわゆる「根回し」である。初めはこれが回りくどく思えてならなかった。しかし、いったん決まれば、部署の垣根を越えて驚くほど円滑に事が運ぶ。時間をかけた分、誰もが当事者として動くからだろう。\nどちらが優れているというものではない。変化の速い分野では母国式の即断が強みとなり、多くの部署が関わる仕事では日本式の合意形成が真価を発揮する。大切なのは、相手のやり方を非効率だと決めつけず、その背後にある理屈を理解しようとすることではないだろうか。二つのやり方を知った今、私は場面に応じて使い分けられる人間になりたいと考えている。",
+      "zh": "开始在日本职场工作后，最让我困惑的是事情决定下来的过程。和母国职场的差别，一句话说，就在于「在哪里做决定」。\n在我以前任职的母国公司，方针通常是在会上定下来的。负责人当场听取意见，即使有些反对，最后也会拍板说「就这么办」。决定很快，但持反对意见的人往往是在没被说服的情况下行动，事后不满爆发的情况也不少。\n而在日本职场，会议与其说是做决定的场合，不如说多半是确认已经形成的共识的场合。开会之前，负责人会逐一拜访相关人员，说明情况、听取意见。这就是所谓的「根回し」（事先疏通）。起初我觉得这实在太绕弯了。可是一旦定下来，事情就能跨越部门的界限，顺利得惊人。大概是因为花了时间，相应地每个人都把自己当成当事人来行动吧。\n这并不是哪一方更优秀的问题。在变化快的领域，母国式的当机立断是长处；在牵涉众多部门的工作中，日本式的达成共识才能发挥真正的价值。重要的难道不是不把对方的做法认定为低效，而是努力去理解其背后的道理吗？了解了两种做法的我，希望成为能够根据场合灵活运用的人。",
+      "en": "What puzzled me most when I started working in Japan was the process by which things get decided. In a word, the difference from workplaces in my country lies in where the decision is made.\nAt the company I used to work for at home, policy was normally decided in the meeting itself. The person in charge heard opinions on the spot and, even if some disagreed, finally said, \"Let's go with this.\" Decisions were fast, but those who had disagreed often went along without being convinced, and discontent quite often broke out later.\nIn Japanese workplaces, by contrast, a meeting is often less a place to decide than a place to confirm an agreement already reached. Before the meeting, the person in charge goes round everyone involved, one by one, to explain the matter and hear their views. This is the practice known as 「根回し」, laying the groundwork. At first I could not help finding it roundabout. Once something is decided, though, it moves across department lines remarkably smoothly. Probably, because time was spent, everyone acts as someone with a stake in it.\nIt is not a matter of one way being better. In fast-changing fields, the quick decisions of my country are a strength; in work that involves many departments, the Japanese way of building agreement shows its true worth. What matters, surely, is not to dismiss the other way as inefficient but to try to understand the reasoning behind it. Having known both, I want to become someone who can use each as the situation requires."
+    },
+    "note": {
+      "zh": "第一段就用一句话点出差异（「どこで決めるか」），然后两边各写一个场景、各写利弊，最后不分高下而是谈能学到什么。比较文最忌只说一方好。",
+      "en": "The first paragraph names the difference in one phrase (「どこで決めるか」), then each side gets a scene with its strengths and costs, and the end ranks neither but says what can be learned. The worst comparison praises only one side."
+    }
+  },
+  {
+    "id": "n1-w04",
+    "kind": "message",
+    "title": {
+      "zh": "给恩师的感谢信",
+      "en": "A thank-you letter to your former professor"
+    },
+    "task": {
+      "zh": "你在日本找到了工作。给读研究生时的导师写一封信：报告这个消息，具体写出你感谢的事，并得体地结尾。",
+      "en": "You have found a job in Japan. Write a letter to the professor who supervised your graduate studies: report the news, thank them for specific help, and close politely."
+    },
+    "ja": "大学院在学中にお世話になった指導教員に、就職が決まったことを報告し、指導への感謝を伝える手紙を書きなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "用「拝啓」、时令问候开头，先报告找到工作",
+        "写出一两件具体受到帮助的事，说明它的意义",
+        "表明今后的决心，用祝福和「敬具」结尾"
+      ],
+      "en": [
+        "Open with 「拝啓」 and a seasonal greeting, then report the job",
+        "Name one or two concrete kinds of help and what they meant",
+        "State your resolve and close with good wishes and 「敬具」"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "拝啓　師走の候、〜",
+        "zh": "敬启者　时值岁末……",
+        "en": "Dear … (opening) — now that the year is ending, …"
+      },
+      {
+        "ja": "私事で恐縮ではございますが",
+        "zh": "冒昧谈及私事",
+        "en": "forgive me for writing about a personal matter"
+      },
+      {
+        "ja": "一方ならぬご指導を賜り",
+        "zh": "承蒙您格外的指导",
+        "en": "having received your exceptional guidance"
+      },
+      {
+        "ja": "〜なくしては",
+        "zh": "若没有……就不能……",
+        "en": "without …, it would not have been possible"
+      },
+      {
+        "ja": "精進してまいる所存です",
+        "zh": "我打算不断努力",
+        "en": "I intend to keep working hard (humble)"
+      },
+      {
+        "ja": "くれぐれもご自愛くださいますよう",
+        "zh": "请务必保重身体",
+        "en": "please do take good care of yourself"
+      }
+    ],
+    "model": {
+      "ja": "鈴木先生\n拝啓　師走の候、先生にはますますご清祥のこととお喜び申し上げます。\nさて、私事で恐縮ではございますが、このたび都内の出版社より内定をいただき、来春から編集部に勤務することとなりました。在学中は一方ならぬご指導を賜り、こうしてご報告できますことを心より嬉しく存じます。\n振り返りますと、修士論文の執筆中、資料が集まらず、研究の方向を見失いかけたことがございました。その折、先生がご多忙の中で何度も面談の時間を割いてくださり、「問いを小さくすれば、答えは見えてくる」とご助言くださったことは、今も忘れられません。あのお言葉なくしては、論文を書き上げることはかなわなかったと存じます。また、拙い日本語の文章を一字一句丁寧にご添削いただいた経験は、言葉を扱う仕事を志す大きなきっかけともなりました。\n社会人としてはまだまだ未熟ではございますが、先生から教わった、物事を粘り強く考え抜く姿勢を忘れず、精進してまいる所存です。\n年の瀬を迎え、何かとご多用のことと存じますが、くれぐれもご自愛くださいますようお願い申し上げます。年明けには改めてご挨拶に伺えれば幸いです。\n敬具\n十二月十日\nリン・メイ",
+      "zh": "铃木老师：\n敬启者　时值岁末，谨祝老师身体康健、诸事顺遂。\n冒昧谈及私事：我近日获得了东京一家出版社的录用通知，明年春天起将在编辑部工作。在校期间承蒙您格外的指导，如今能向您报告这个消息，我由衷地高兴。\n回想起来，写硕士论文时，我曾因为收集不到资料，几乎迷失了研究方向。那时您在百忙之中多次抽出时间与我面谈，并建议我「把问题缩小，答案就会出现」，这件事我至今难忘。若没有您的这句话，我想我是写不完论文的。此外，您一字一句细心地修改我生疏的日语文章，这段经历也成了我立志从事文字工作的重要契机。\n作为社会人，我还很不成熟，但我会牢记您教给我的那种锲而不舍、思考到底的态度，不断努力。\n岁末将至，想必您诸事繁忙，还请务必保重身体。新年过后，希望能再登门拜访问候。\n敬上\n十二月十日\n林梅",
+      "en": "Dear Professor Suzuki,\nAs the year draws to a close, I trust that you are keeping well.\nForgive me for writing about a personal matter, but I have recently received a job offer from a publisher in Tokyo and will start work in its editorial department next spring. I received exceptional guidance from you while I was a student, and I am truly happy to be able to report this to you.\nLooking back, while I was writing my master's thesis I could not gather enough material and nearly lost sight of where my research was going. At that time you made time for me again and again despite your busy schedule, and I still remember your advice: \"Make the question smaller, and the answer will come into view.\" Without those words, I do not think I could have finished the thesis. Your careful correction of my clumsy Japanese, word by word, also became a major reason why I chose to work with words.\nI still have much to learn as a working adult, but I intend to keep working hard without forgetting the patience to think things through that you taught me.\nThe end of the year must be a busy time for you; please do take good care of yourself. I hope to call on you in person in the new year.\nYours sincerely,\n10 December\nLin Mei"
+    },
+    "note": {
+      "zh": "这是日本正式书信的固定结构：称呼、「拝啓」加时令问候、正文（报告、感谢、决心）、结尾的祝福、「敬具」、日期和署名。对老师的动作用尊敬语，自己的动作用谦让语，全文不混入普通体。",
+      "en": "It follows the fixed shape of a formal Japanese letter: addressee, 「拝啓」 with a seasonal greeting, the body (news, thanks, resolve), closing wishes, 「敬具」, date and name. The professor's actions are in honorific form, the writer's in humble form, with no plain forms anywhere."
+    }
+  },
+  {
+    "id": "n1-w05",
+    "kind": "message",
+    "title": {
+      "zh": "邀请学者演讲的请求信",
+      "en": "A letter asking a scholar to give a talk"
+    },
+    "task": {
+      "zh": "你是当地外国居民学习会的负责人。给一位素不相识的大学教授写一封正式的信，请他来演讲：介绍自己和学习会，写清请求的内容（日期、主题、酬金等），并得体地结尾。",
+      "en": "You lead a study group of foreign residents in your city. Write a formal letter asking a university professor you have never met to give a talk: introduce yourself and the group, set out the request clearly (date, theme, fee) and close politely."
+    },
+    "ja": "あなたは地域の外国人住民による勉強会の代表である。面識のない大学教授に講演を依頼する手紙を書きなさい。会の紹介と、依頼の内容（日時・テーマ・謝礼など）を明確に述べること。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "用「拝啓」开头，为冒昧来信致歉，并介绍自己和学习会",
+        "说明为什么请这位教授，写清日期、地点、人数和酬金",
+        "表示会再联系，用祝福和「敬具」结尾"
+      ],
+      "en": [
+        "Open with 「拝啓」, apologise for writing out of the blue, introduce yourself and the group",
+        "Say why you are asking this professor and give the date, place, audience and fee",
+        "Say you will follow up and close with good wishes and 「敬具」"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜におかれましては",
+        "zh": "（对尊长）……方面",
+        "en": "as for you (very formal)"
+      },
+      {
+        "ja": "突然お手紙を差し上げます失礼をお許しください",
+        "zh": "冒昧致函，敬请见谅",
+        "en": "please forgive me for writing to you out of the blue"
+      },
+      {
+        "ja": "〜たく、筆を執りました",
+        "zh": "为了……特此致函",
+        "en": "I am writing to …"
+      },
+      {
+        "ja": "拝読する",
+        "zh": "拜读",
+        "en": "read (humble)"
+      },
+      {
+        "ja": "誠に心苦しいのですが",
+        "zh": "实在过意不去",
+        "en": "I am truly sorry to say that …"
+      },
+      {
+        "ja": "ご検討いただけましたら幸甚に存じます",
+        "zh": "若能蒙您考虑，不胜荣幸",
+        "en": "I should be most grateful if you would consider it"
+      }
+    ],
+    "model": {
+      "ja": "北原大学文学部\n中村恵子先生\n拝啓　初冬の候、先生におかれましてはますますご清栄のこととお喜び申し上げます。\n突然お手紙を差し上げます失礼をお許しください。私は、みどり市に住む外国人が日本語と地域の暮らしについて学ぶ勉強会「ことばの会」の代表を務めております、チャン・ミンと申します。\n本日は、先生にご講演をお願いいたしたく、筆を執りました。先日、先生のご著書『やさしい日本語と共生社会』を拝読し、言葉の壁を「なくす」のではなく「低くする」というお考えに、会員一同深く感銘を受けました。つきましては、ぜひ先生ご本人から、そのお考えを直接伺う機会をいただけないかと存じます。\n日時は来年二月十五日（土）午後二時から四時までを予定しており、会場はみどり市国際交流センターです。参加者は外国人住民と地域の方々、合わせて五十名ほどを見込んでおります。誠に心苦しいのですが、会の予算の都合上、謝礼は三万円と交通費のみとさせていただきたく、ご了承いただけますと幸いです。\nご多忙のところ、誠に勝手なお願いではございますが、ご検討いただけましたら幸甚に存じます。後日改めてお電話にてご都合を伺いたく存じます。\n寒さに向かう折、どうぞご自愛くださいませ。\n敬具\n十二月五日\nことばの会　代表　チャン・ミン",
+      "zh": "北原大学文学部\n中村惠子老师\n敬启者　时值初冬，谨祝老师诸事顺遂。\n冒昧致函，敬请见谅。我叫张敏，是「语言会」的负责人。这个学习会由住在绿市的外国人组成，学习日语和本地的生活。\n今天写信，是想恳请老师为我们做一次演讲。前些日子我们拜读了老师的著作《简明日语与共生社会》，老师认为语言的障碍不是要「消除」而是要「降低」，全体会员都深受感动。因此，我们非常希望能有机会听老师亲自讲讲这一观点。\n时间暂定为明年二月十五日（星期六）下午两点到四点，地点在绿市国际交流中心。预计参加者为外国居民和本地居民，共约五十人。实在过意不去的是，由于学习会预算有限，酬金只能定为三万日元另付交通费，恳请您谅解。\n在您百忙之中提出这样冒昧的请求，实属抱歉，若能蒙您考虑，不胜荣幸。日后我会再打电话请教您是否方便。\n天气渐寒，请您多加保重。\n敬上\n十二月五日\n语言会　负责人　张敏",
+      "en": "Faculty of Letters, Kitahara University\nProfessor Keiko Nakamura\nDear Professor Nakamura, as winter begins, I trust that you are keeping well.\nPlease forgive me for writing to you out of the blue. My name is Zhang Min, and I lead the Kotoba Club, a study group in which foreigners living in Midori City learn Japanese and about everyday life in the area.\nI am writing to ask whether you would give a talk for us. We recently read your book \"Plain Japanese and a Shared Society\", and all of our members were deeply moved by your idea that the language barrier should not be removed but lowered. We would therefore be very grateful for the chance to hear you explain this idea in person.\nWe are planning the talk for Saturday 15 February next year, from 2 to 4 p.m., at the Midori City International Exchange Centre. We expect about fifty people, foreign residents and local people together. I am truly sorry to say that, because of our budget, we can offer only a fee of 30,000 yen plus travel expenses, and I hope you will understand.\nI know this is a presumptuous request when you are so busy, but I should be most grateful if you would consider it. I will telephone you in a few days to ask whether it might suit you.\nAs the weather grows colder, please take good care of yourself.\nYours sincerely,\n5 December\nZhang Min, Kotoba Club"
+    },
+    "note": {
+      "zh": "给素不相识的人写请求信，要先为冒昧来信致歉、介绍自己，再说明「为什么是您」，最后把日期、人数、酬金写清楚，让对方能马上判断。不利的条件（酬金低）要主动、客气地说出来。",
+      "en": "A request to a stranger first apologises for writing and introduces the writer, then says why this person, and gives the date, audience and fee so they can decide at once. An awkward condition (a low fee) is stated openly and politely."
+    }
+  },
+  {
+    "id": "n1-w06",
+    "kind": "opinion",
+    "title": {
+      "zh": "应该限制游客人数吗",
+      "en": "Should the number of tourists be limited?"
+    },
+    "task": {
+      "zh": "有些热门景点游客太多，给当地居民的生活带来了困扰。是否应该限制游客人数？请写出你的看法和理由，讨论反对的一方，并提出办法。",
+      "en": "Some popular places are so crowded with tourists that residents' daily lives suffer. Should visitor numbers be limited? Give your view with reasons, deal with the other side, and propose a solution."
+    },
+    "ja": "観光客の急増により、住民の生活に支障が出ている観光地がある。観光客の数を制限すべきだという意見について、あなたの考えを述べなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "用具体现象引出问题，并表明立场",
+        "先承认反对意见的道理，再说明为什么仍然需要限制",
+        "提出具体的限制方式，用一句话收尾"
+      ],
+      "en": [
+        "Open with concrete problems and state your position",
+        "Grant the objections, then show why limits are still needed",
+        "Propose concrete ways to limit and end with one strong sentence"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜が後を絶たない",
+        "zh": "……接连不断",
+        "en": "there is no end to …"
+      },
+      {
+        "ja": "〜を前に",
+        "zh": "面对……",
+        "en": "faced with …"
+      },
+      {
+        "ja": "〜はもっともである",
+        "zh": "……是合理的",
+        "en": "… is quite understandable"
+      },
+      {
+        "ja": "〜あってこそ",
+        "zh": "正因为有……才……",
+        "en": "only because there is …"
+      },
+      {
+        "ja": "〜かねない",
+        "zh": "有可能（导致坏结果）",
+        "en": "could well (lead to something bad)"
+      },
+      {
+        "ja": "〜に充てる",
+        "zh": "把……用于……",
+        "en": "put … towards …"
+      }
+    ],
+    "model": {
+      "ja": "人気の観光地では、路線バスに住民が乗れない、私有地に観光客が入り込むといった問題が後を絶たない。こうした事態を前に、観光客の数を制限すべきだという声が上がっている。私は、条件付きで制限を導入することに賛成である。\n確かに、観光は地域経済を支える柱であり、客足を抑えることは、宿泊業や飲食業で働く人々の生活に直結する。また、誰もが自由に旅をする権利を、行政が一方的に狭めることへの反発も根強い。こうした懸念はもっともである。\nしかし、住民の暮らしが損なわれれば、観光地そのものの魅力も失われかねない。古い町並みや静かな寺に人々が引きつけられるのは、そこに日々の営みがあってこそである。住民が耐えかねて町を去ってしまえば、残るのは人の気配のない舞台装置だけだろう。観光地を守るための制限は、長い目で見れば観光業自身のためでもある。\nただし、一律に人数を絞るのは得策ではない。予約制や入場料の導入、混雑する時間帯の料金を高くするなど、訪れる人を分散させる手段を組み合わせるべきだ。そのうえで、得られた収入を住民の生活環境の改善に充てることが求められる。\n観光客を迎えることと、住民が暮らし続けることは、本来対立するものではない。両者が折り合える上限を地域ごとに見極めることこそ、長く続く観光への第一歩であろう。",
+      "zh": "在热门景点，居民挤不上公交车、游客闯进私人土地等问题接连不断。面对这种情况，要求限制游客人数的呼声越来越高。我赞成有条件地引入限制。\n诚然，旅游业是支撑地方经济的支柱，减少客流直接关系到在住宿业和餐饮业工作的人的生计。另外，对于政府单方面缩小每个人自由旅行的权利，反对的声音也很强烈。这些担忧是合理的。\n但是，如果居民的生活受到损害，景点本身的魅力也可能随之消失。人们之所以被古老的街道和安静的寺庙吸引，正是因为那里有日常的生活。如果居民忍无可忍、离开了这座城镇，剩下的恐怕只是没有人气的舞台布景。为保护景点而设的限制，从长远看也是为了旅游业自身。\n不过，一刀切地压缩人数并不是好办法。应该把预约制、收取入场费、提高拥挤时段的价格等分散游客的手段结合起来。在此基础上，还要把由此得到的收入用于改善居民的生活环境。\n迎接游客和居民继续在此生活，本来并不对立。按地区找准两者都能接受的上限，才是走向可持续旅游的第一步。",
+      "en": "In popular tourist spots there is no end to problems such as residents being unable to get on their own buses and visitors wandering onto private land. Faced with this, people are calling for limits on visitor numbers. I am in favour of introducing limits, on certain conditions.\nAdmittedly, tourism is a pillar of the local economy, and holding visitors back directly affects the livelihoods of people working in hotels and restaurants. Many also strongly object to the authorities narrowing, on their own, everyone's right to travel freely. These concerns are quite understandable.\nYet if residents' lives are damaged, the place itself could well lose its appeal. People are drawn to old streets and quiet temples only because daily life goes on there. If residents can bear it no longer and leave, all that will remain is an empty stage set. Limits that protect a tourist spot are, in the long run, also in the interest of tourism itself.\nCutting numbers across the board, however, is not wise. We should combine ways of spreading visitors out, such as booking systems, entrance fees and higher prices at the busiest times. The income raised should then be put towards improving residents' living conditions.\nWelcoming visitors and letting residents go on living there are not, at heart, in conflict. Finding, place by place, a limit both sides can accept is the first step towards tourism that lasts."
+    },
+    "note": {
+      "zh": "立场是「有条件地赞成」：先承认反对意见合理（「〜はもっともである」），再说明限制对旅游业本身也有好处，最后用具体办法把「条件」写实。这样的立场比单纯的赞成或反对更有说服力。",
+      "en": "The position is \"yes, on conditions\": grant the objections (「〜はもっともである」), show that limits also serve tourism itself, and make the conditions real with concrete measures. Such a position persuades better than a bare yes or no."
+    }
+  },
+  {
+    "id": "n1-w07",
+    "kind": "opinion",
+    "title": {
+      "zh": "大学应该重视实用技能还是通识教育",
+      "en": "Should universities put practical skills before liberal arts?"
+    },
+    "task": {
+      "zh": "有人认为，大学应该重视在社会上马上能用的实用技能，而不是通识教育。请写出你的看法和理由，回应反对意见，并给出结论。",
+      "en": "Some say universities should put practical skills that are useful at work straight away before a liberal-arts education. Give your view with reasons, answer the other side, and conclude."
+    },
+    "ja": "大学は教養教育よりも、社会ですぐに役立つ実践的な技能の教育を重視すべきだという意見がある。あなたの考えを、反対意見にも触れながら述べなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "先理解对方的出发点，再表明自己的立场",
+        "说明通识教育为什么在变化快的时代反而有用",
+        "承认现在的教法有问题，提出改进办法和结论"
+      ],
+      "en": [
+        "Show you understand the other view, then state yours",
+        "Explain why liberal arts matter more, not less, in fast-changing times",
+        "Admit what is wrong with how they are taught, propose a fix and conclude"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜つつも",
+        "zh": "虽然……但……",
+        "en": "while …"
+      },
+      {
+        "ja": "〜ほど",
+        "zh": "越……越……",
+        "en": "the more …, the more …"
+      },
+      {
+        "ja": "〜にほかならない",
+        "zh": "正是……，无非是……",
+        "en": "is nothing other than …"
+      },
+      {
+        "ja": "〜のも無理はない",
+        "zh": "……也是难怪的",
+        "en": "it is no wonder that …"
+      },
+      {
+        "ja": "だからこそ",
+        "zh": "正因如此",
+        "en": "that is exactly why"
+      },
+      {
+        "ja": "〜てこそ",
+        "zh": "只有……才……",
+        "en": "only by … can …"
+      }
+    ],
+    "model": {
+      "ja": "大学は社会に出てすぐ役立つ技能を教えるべきだという意見が、近年強まっている。学費の負担が重くなる中、学んだことが仕事に直結してほしいと願う学生や保護者の気持ちは理解できる。しかし私は、実践的な教育の充実には賛成しつつも、教養教育を削るべきではないと考える。\nその理由は、今日役に立つ技能ほど、明日には古くなりやすいからである。技術の進歩が速い現代においては、在学中に身につけた知識が、卒業後数年で通用しなくなることも珍しくない。そうした変化に対応し続けるうえで支えとなるのは、物事を歴史的な視点から捉える力や、前提を疑う力、異なる立場の人と議論する力であろう。これらは、まさに教養教育が育てようとしているものにほかならない。\nもっとも、教養教育が「役に立たない」と言われる背景には、教え方の問題もある。大教室で一方的に講義を聞き、試験のために暗記するだけでは、学生が意味を見いだせないのも無理はない。だからこそ、教養科目でも、現実の社会問題を素材に少人数で議論させるなど、学んだことが自分の考えにつながる工夫が欠かせない。\n実践か教養かという二者択一で考えるべきではない。すぐに役立つ知識と、長く役立つ考える力を両輪として育ててこそ、大学は社会に対する責任を果たせるのではないだろうか。",
+      "zh": "认为大学应该教一走上社会就能用的技能的意见，近年来越来越强。在学费负担越来越重的情况下，学生和家长希望所学直接与工作挂钩，这种心情可以理解。但我认为，虽然应该充实实用教育，却不应该削减通识教育。\n理由是，今天越有用的技能，明天就越容易过时。在技术进步飞快的今天，在校期间学到的知识毕业几年后就不再适用，这并不少见。支撑人们不断应对这种变化的，应该是从历史角度看问题的能力、怀疑前提的能力，以及与立场不同的人讨论的能力。而这些，正是通识教育想要培养的东西。\n当然，通识教育被说成「没用」，背后也有教法的问题。如果只是在大教室里单方面听课、为了考试死记硬背，学生找不到意义也是难怪的。正因如此，通识课也需要想办法，比如以现实的社会问题为素材进行小班讨论，让所学与自己的思考联系起来。\n不应该用「实用还是通识」的二选一来思考。只有把马上有用的知识和长期有用的思考能力当作车子的两个轮子一起培养，大学才能尽到对社会的责任，难道不是吗？",
+      "en": "The view that universities should teach skills that are useful as soon as students start work has grown stronger in recent years. As tuition costs weigh more heavily, it is understandable that students and parents want what is learned to lead directly to a job. Yet, while I support more practical teaching, I believe liberal-arts education should not be cut.\nThe reason is that the more useful a skill is today, the faster it tends to go out of date. In an age of rapid technical progress, it is not unusual for knowledge gained at university to be of no use a few years after graduation. What helps people keep up with such change is the ability to see things in historical perspective, to question assumptions and to argue with people who hold other views. These are nothing other than what a liberal-arts education sets out to build.\nIt is true that part of the reason liberal arts are called \"useless\" lies in how they are taught. If students simply sit through one-way lectures in large halls and memorise for exams, it is no wonder they find no meaning in it. That is exactly why liberal-arts classes, too, need ways to connect what is learned with students' own thinking, such as small-group discussions built on real social problems.\nWe should not think in terms of a choice between the practical and the liberal arts. Surely only by growing quickly useful knowledge and long-lasting thinking skills together, like the two wheels of a cart, can universities fulfil their responsibility to society."
+    },
+    "note": {
+      "zh": "开头先表示理解对方的心情，再说「しかし」，读者更容易接受。第三段主动承认自己一方的问题（教法），再提出改进，论证就显得公正而有分量。",
+      "en": "Showing sympathy for the other view before 「しかし」 makes readers more willing to listen. The third paragraph admits a weakness on the writer's own side (how the subject is taught) and then fixes it, which makes the argument fair and weighty."
+    }
+  },
+  {
+    "id": "n1-w08",
+    "kind": "explain",
+    "title": {
+      "zh": "无现金支付迅速普及",
+      "en": "The rapid spread of cashless payment"
+    },
+    "task": {
+      "zh": "某项调查显示，购物时主要使用无现金支付的人，2016 年占 21%，2020 年占 38%，2024 年达到 67%。请分析变化的背景，并写出今后的课题和你的看法。",
+      "en": "According to a survey, the share of people who mainly pay without cash when shopping was 21 % in 2016 and 38 % in 2020, and reached 67 % in 2024. Explain what lies behind the change and give your view of the problems ahead."
+    },
+    "ja": "ある調査によると、買い物の際に主にキャッシュレス決済を使うと答えた人の割合は、2016年に21％、2020年に38％だったが、2024年には67％に達した。この変化の背景について考えを述べ、今後の課題についてあなたの意見も書きなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "用数字概括变化，并指出最值得注意的地方",
+        "分析前后两个阶段的背景",
+        "指出被落下的人和风险，提出今后的做法"
+      ],
+      "en": [
+        "Sum up the change with the figures and point out what stands out",
+        "Analyse the causes behind the two stages",
+        "Name who is left behind and the risks, and say what should be done"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "注目すべきは〜ことである",
+        "zh": "值得注意的是……",
+        "en": "what deserves attention is …"
+      },
+      {
+        "ja": "〜に拍車をかける",
+        "zh": "加速……",
+        "en": "spur on …"
+      },
+      {
+        "ja": "〜ほど",
+        "zh": "越……越……",
+        "en": "the more …, the more …"
+      },
+      {
+        "ja": "〜とは言い切れない",
+        "zh": "不能断言……",
+        "en": "one cannot say for certain that …"
+      },
+      {
+        "ja": "〜にしても",
+        "zh": "即使……也……",
+        "en": "even if …"
+      },
+      {
+        "ja": "〜あまり",
+        "zh": "过于……以致……",
+        "en": "so much … that"
+      }
+    ],
+    "model": {
+      "ja": "ある調査によると、買い物の際に主にキャッシュレス決済を使うと答えた人の割合は、2016年の21％から2020年には38％、2024年には67％へと急増した。注目すべきは、前半の4年より後半の4年の伸びのほうがはるかに大きいことである。\nその背景として、まず考えられるのは、スマートフォンによる支払いが手軽になったことだ。店先のコードを読み取るだけで済むため、小さな商店でも導入しやすくなり、使える場所が一気に広がった。加えて、感染症の流行期に、現金の受け渡しを避けたいという意識が広がったことも、後半の急増に拍車をかけたと考えられる。いったん便利さを知った人が現金に戻ることは少なく、使う人が増えるほど店も導入せざるを得なくなるという循環が生まれたのであろう。\nとはいえ、この流れを全面的に歓迎してよいとは言い切れない。スマートフォンの操作に不慣れな高齢者などにとっては、支払いそのものが壁となりかねない。また、災害で停電や通信障害が起きれば、キャッシュレス決済は一切使えなくなる。\nキャッシュレス化を進めるにしても、現金という選択肢は残しておくべきだ。便利さを追い求めるあまり誰かが取り残されることのないよう、使い方の支援や非常時の備えを並行して進めることが求められる。",
+      "zh": "某项调查显示，购物时主要使用无现金支付的人所占比例，从 2016 年的 21% 增加到 2020 年的 38%，2024 年更是猛增到 67%。值得注意的是，后四年的增幅远大于前四年。\n其背景首先可以想到的是，用手机付款变得很方便。只要扫一下店门口的二维码就能付款，连小商店也容易引入，能用的地方一下子扩大了。此外，在传染病流行期间，人们普遍希望避免接触现金，这也被认为加速了后半段的激增。一旦体会到方便，人们就很少再回到现金，用的人越多，店家也就越不得不引入，于是形成了这样的循环吧。\n虽说如此，也不能断言这一趋势就完全值得欢迎。对不熟悉手机操作的老年人等来说，付款本身就可能成为障碍。而且，一旦灾害导致停电或通信故障，无现金支付就完全无法使用。\n即使推进无现金化，也应该保留现金这一选择。为了不因过于追求便利而落下任何人，需要同时做好使用方法的帮助和应急准备。",
+      "en": "According to a survey, the share of people who said they mainly pay without cash when shopping rose sharply, from 21 % in 2016 to 38 % in 2020 and 67 % in 2024. What deserves attention is that the rise in the second four years was far greater than in the first.\nThe first cause that comes to mind is that paying by smartphone became easy. Since all it takes is scanning a code at the counter, even small shops found it easy to adopt, and the places where it can be used spread at once. In addition, the wish to avoid handing cash over, which spread during the pandemic, is thought to have spurred on the jump in the second stage. People who have once known the convenience rarely go back to cash, and the more people use it, the more shops have no choice but to accept it: a cycle seems to have formed.\nEven so, one cannot say for certain that this trend should be welcomed in every way. For people who are not used to smartphones, such as many older people, paying itself could become a barrier. And if a disaster brings power cuts or a network failure, cashless payment cannot be used at all.\nEven if we go further towards cashless payment, cash should remain an option. So that no one is left behind in the pursuit of convenience, help with using it and preparation for emergencies should go hand in hand."
+    },
+    "note": {
+      "zh": "三个数字不只复述，还读出「后四年增幅更大」这一特点，并分两个阶段解释原因。第三段用「とはいえ」转向风险，最后给出具体建议，结构就完整了。",
+      "en": "The figures are not just repeated: the essay reads one feature from them (the faster second stage) and explains the two stages separately. 「とはいえ」 turns to the risks in the third paragraph, and concrete proposals complete the structure."
+    }
+  },
+  {
+    "id": "n1-w09",
+    "kind": "opinion",
+    "title": {
+      "zh": "应该取消退休年龄吗",
+      "en": "Should the retirement age be abolished?"
+    },
+    "task": {
+      "zh": "随着平均寿命延长，有人认为应该提高甚至取消退休年龄。请写出你的看法和理由，以及要实现它需要什么条件。",
+      "en": "As people live longer, some say the retirement age should be raised or abolished. Give your view with reasons, and say what would be needed to make it work."
+    },
+    "ja": "平均寿命が延びるなか、定年を引き上げる、あるいは廃止すべきだという意見がある。あなたの考えを、理由とともに述べなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "开头提出背景并表明立场",
+        "给出赞成的理由，再指出必须避免的危险",
+        "说明实现所需的条件，用一句有力的话收尾"
+      ],
+      "en": [
+        "Set out the background and your position",
+        "Give your reasons, then the danger that must be avoided",
+        "Name the conditions needed and end with a strong sentence"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜を境に",
+        "zh": "以……为界",
+        "en": "from … on, with … as the dividing line"
+      },
+      {
+        "ja": "〜とは言いがたい",
+        "zh": "很难说是……",
+        "en": "can hardly be called …"
+      },
+      {
+        "ja": "〜ざるを得ない",
+        "zh": "不得不……",
+        "en": "have no choice but to …"
+      },
+      {
+        "ja": "〜というものだ",
+        "zh": "那就是……（断定）",
+        "en": "that is what … is"
+      },
+      {
+        "ja": "〜にあたっては",
+        "zh": "在……之际",
+        "en": "when doing …"
+      },
+      {
+        "ja": "〜なければなるまい",
+        "zh": "必须……吧",
+        "en": "will have to …"
+      }
+    ],
+    "model": {
+      "ja": "平均寿命が延び、六十代はもはや「高齢者」と呼ぶにはあまりに若い。こうした中、定年の引き上げや廃止を求める声が高まっている。私は、一律の定年を廃止し、働き続けるかどうかを本人が選べる社会を目指すべきだと考える。\nその最大の理由は、年齢だけを基準に働く機会を奪うことが、本人にとっても社会にとっても損失だからである。経験を積んだ人材が、ある日を境に一斉に職場を去る仕組みは、人手不足が深刻化する今日、合理的とは言いがたい。また、仕事を通じて人とつながり、役割を持ち続けることが、心身の健康を保つうえで大きな意味を持つことも指摘されている。\nもっとも、定年の廃止が「いつまでも働かざるを得ない社会」につながってはならない。体力や健康状態は人によって大きく異なり、長年の重労働で体を痛めた人に、さらに働けと求めるのは酷というものだ。働く自由は、休む自由と表裏一体でなければならない。\nしたがって、定年を廃止するにあたっては、老後の生活を支える保障を維持したうえで、短時間勤務や職種の転換といった多様な働き方を用意することが不可欠である。加えて、年齢を問わず能力に応じて処遇する評価制度も整えなければなるまい。\n年齢で人生の区切りを決める時代は終わりつつある。何歳まで働くかは、制度ではなく、一人ひとりが自らの意思で決められるべきではないだろうか。",
+      "zh": "平均寿命延长了，六十多岁的人要称为「老年人」已经太年轻了。在这种情况下，要求提高或取消退休年龄的呼声越来越高。我认为，应该取消一刀切的退休年龄，建设一个由本人选择是否继续工作的社会。\n最大的理由是，只以年龄为标准剥夺工作机会，无论对本人还是对社会都是损失。积累了经验的人才在某一天一齐离开职场，这种机制在人手不足日益严重的今天，很难说是合理的。另外也有人指出，通过工作与人保持联系、继续承担角色，对保持身心健康意义重大。\n不过，取消退休年龄绝不能导向一个「人们不得不一直工作下去的社会」。体力和健康状况因人而异，要求那些因多年繁重劳动而伤了身体的人继续工作，那就太残酷了。工作的自由必须与休息的自由互为表里。\n因此，在取消退休年龄时，必须在维持养老生活保障的前提下，准备短时间工作、转换岗位等多样的工作方式。此外，还必须建立不论年龄、按能力给予待遇的评价制度。\n用年龄来划分人生阶段的时代正在结束。工作到几岁，不应由制度决定，而应由每个人凭自己的意愿来决定，难道不是吗？",
+      "en": "People live longer now, and people in their sixties are far too young to be called \"elderly\". Against this background, calls to raise or abolish the retirement age are growing. I believe we should abolish a single retirement age for everyone and aim for a society in which each person chooses whether to keep working.\nThe main reason is that taking away the chance to work on the basis of age alone is a loss both for the person and for society. A system in which experienced people all leave the workplace on one fixed day can hardly be called rational today, when labour shortages are growing more serious. It has also been pointed out that staying connected to others and keeping a role through work means a great deal for physical and mental health.\nAbolishing the retirement age, however, must not lead to \"a society where people have no choice but to work forever\". Strength and health differ greatly from person to person, and asking someone whose body has been worn down by years of heavy labour to keep on working is simply cruel. The freedom to work must go hand in hand with the freedom to rest.\nSo when the retirement age is abolished, it is essential to keep the support that people live on in old age and, on that basis, to offer varied ways of working such as shorter hours or a change of job. In addition, we will have to put in place a system that treats people according to their abilities, whatever their age.\nThe era in which age marks the stages of a life is coming to an end. Should it not be each person, of their own will, and not the system, who decides how long to work?"
+    },
+    "note": {
+      "zh": "赞成的同时写出「必须避免的危险」，再用「したがって」把危险变成具体条件，论证就不是一边倒。结尾用反问句「〜べきではないだろうか」，语气有力又不武断。",
+      "en": "It supports the idea but names the danger to avoid, and 「したがって」 turns that danger into concrete conditions, so the argument is not one-sided. The closing rhetorical question 「〜べきではないだろうか」 is firm without being dogmatic."
+    }
+  },
+  {
+    "id": "n1-w10",
+    "kind": "explain",
+    "title": {
+      "zh": "男性休育儿假的比例上升",
+      "en": "More fathers take childcare leave"
+    },
+    "task": {
+      "zh": "某项调查显示，休育儿假的男性比例 2014 年为 4%，2019 年为 10%，2024 年达到 34%。请分析变化的背景，并写出今后的课题和你的看法。",
+      "en": "According to a survey, the share of men who took childcare leave was 4 % in 2014 and 10 % in 2019, and reached 34 % in 2024. Explain what lies behind the change and give your view of the problems ahead."
+    },
+    "ja": "ある調査によると、育児休業を取得した男性の割合は、2014年には4％、2019年には10％だったが、2024年には34％に達した。この変化の背景を考え、今後の課題についてあなたの意見を述べなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "用三个数字概括变化，并指出变化的特点",
+        "分析制度和意识两方面的背景",
+        "指出数字背后的问题，给出今后的课题"
+      ],
+      "en": [
+        "Sum up the change with the three figures and say what stands out",
+        "Analyse the causes on the side of workplace rules and of attitudes",
+        "Show the problem behind the figures and set out the tasks ahead"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜にとどまる",
+        "zh": "停留在……",
+        "en": "remain at …"
+      },
+      {
+        "ja": "〜がうかがえる",
+        "zh": "可以看出……",
+        "en": "one can see that …"
+      },
+      {
+        "ja": "〜わけにはいかない",
+        "zh": "不能……",
+        "en": "cannot just …"
+      },
+      {
+        "ja": "〜ものの",
+        "zh": "虽然……但是……",
+        "en": "although …"
+      },
+      {
+        "ja": "〜にすぎない",
+        "zh": "只不过是……",
+        "en": "is no more than …"
+      },
+      {
+        "ja": "〜いかんにかかっている",
+        "zh": "取决于……如何",
+        "en": "depends on …"
+      }
+    ],
+    "model": {
+      "ja": "ある調査によると、育児休業を取得した男性の割合は、2014年の4％、2019年の10％と長らく低い水準にとどまっていたが、2024年には34％に達した。わずか5年で3倍以上に増えたことになり、この間に大きな転換があったことがうかがえる。\nその背景には、まず制度面の後押しがあると考えられる。育休を取りやすくする社内制度が整い、上司のほうから対象者に取得を勧める職場も増えたことで、言い出しにくいという壁が低くなった。加えて、共働き世帯が多数を占めるようになり、育児は夫婦で分担するものだという意識が、若い世代を中心に広がったことも大きい。男性の育休は、もはや特別なことではなくなりつつあるのである。\nしかし、この数字を手放しで喜ぶわけにはいかない。取得率が上がったとはいえ、数日から2週間程度の短い取得が少なくないと言われる。休みを取ったものの、実際には家事や育児をほとんど担わない「取るだけ育休」という言葉さえ生まれている。\n取得率の向上は出発点にすぎない。今後問われるのは、男性が十分な期間休めるよう、職場が人員の補充や業務の分担を見直すことであり、休んだことが評価や昇進で不利にならない仕組みを整えることである。育休が名ばかりのものに終わるか否かは、制度を運用する職場の意識いかんにかかっている。",
+      "zh": "某项调查显示，休育儿假的男性比例 2014 年为 4%，2019 年为 10%，长期停留在较低水平，2024 年却达到了 34%。这意味着短短五年增加了两倍多，可以看出这期间发生了很大的转变。\n其背景首先应该是制度上的推动。方便休育儿假的公司制度逐步完善，由上司主动劝符合条件的员工休假的职场也多了，难以开口申请的门槛因此降低。此外，双职工家庭成为多数，「育儿应由夫妻分担」的意识以年轻一代为中心扩散开来，这一点影响也很大。男性休育儿假正在逐渐变得不再特殊。\n但是，我们不能对这个数字一味叫好。虽说休假率上升了，但据说只休几天到两周左右的短假的人不在少数。甚至出现了「只休不带」这样的说法，指的是虽然休了假，实际上却几乎不承担家务和育儿。\n休假率的提高只不过是起点。今后要问的是：职场能否重新考虑人员补充和工作分配，让男性能够休足够长的时间；能否建立让休假不会在考核和晋升上吃亏的机制。育儿假会不会流于形式，取决于运用这项制度的职场的意识。",
+      "en": "According to a survey, the share of men who took childcare leave long remained low, at 4 % in 2014 and 10 % in 2019, but reached 34 % in 2024. That is more than a threefold rise in just five years, which shows that a major shift took place in that time.\nBehind it, first of all, is likely a push from the rules. Company rules that make leave easier to take have improved, and more workplaces have managers who themselves encourage eligible staff to take it, which lowered the barrier of finding it hard to ask. In addition, two-income households have become the majority, and the idea that a couple should share the care of a child has spread, above all among younger people. A father on childcare leave is ceasing to be anything unusual.\nWe cannot simply celebrate this figure, however. Although more men take leave, many are said to take short leave of a few days to two weeks. There is even a phrase for men who take the leave but do almost no housework or childcare: \"leave in name only\".\nA higher rate is no more than a starting point. The questions now are whether workplaces will rethink staffing and the sharing of work so that men can take enough time off, and whether they will build systems in which taking leave does not count against people in appraisals or promotion. Whether childcare leave ends up existing in name only depends on the attitude of the workplaces that run it."
+    },
+    "note": {
+      "zh": "三个数字不要一一照抄，而是读出特点（长期很低、五年三倍多），再分析原因，然后用「しかし〜わけにはいかない」指出数字背后的问题。图表作文的关键是说出数字没说出来的东西。",
+      "en": "The three figures are not just copied out but read for what stands out (long low, more than threefold in five years); then come the causes, and 「しかし〜わけにはいかない」 shows the problem behind the numbers. The key in a figures essay is to say what the numbers do not."
+    }
+  },
+  {
+    "id": "n1-w11",
+    "kind": "apply",
+    "title": {
+      "zh": "研究生入学申请：研究计划书概要",
+      "en": "Graduate school application: summary of a research plan"
+    },
+    "task": {
+      "zh": "为申请日本的研究生院，写一份研究计划书的概要：研究背景、还不清楚的问题、研究目的、方法，以及研究的意义。题目自拟，人文或社会科学方向。",
+      "en": "For a graduate school application in Japan, write the summary of your research plan: background, what is not yet known, purpose, method, and what it would contribute. Choose your own topic in the humanities or social sciences."
+    },
+    "ja": "大学院の入学出願のため、研究計画書の概要を書きなさい。研究の背景、まだ明らかにされていない点、研究の目的と方法、期待される意義を含めること。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "先写题目和背景，说明为什么值得研究",
+        "指出已有研究没有解决的问题，据此写出目的",
+        "写出具体的对象、方法和研究的意义"
+      ],
+      "en": [
+        "Give the title and background: why the topic matters",
+        "Show what earlier research leaves open, and state the aim from that",
+        "Give the concrete subjects and method, and what the study would contribute"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜にとどまらず",
+        "zh": "不仅限于……",
+        "en": "not only …"
+      },
+      {
+        "ja": "〜とは言いがたい",
+        "zh": "很难说……",
+        "en": "can hardly be said to …"
+      },
+      {
+        "ja": "〜ことを目的とする",
+        "zh": "以……为目的",
+        "en": "aims to …"
+      },
+      {
+        "ja": "〜を対象に",
+        "zh": "以……为对象",
+        "en": "taking … as the subject"
+      },
+      {
+        "ja": "あわせて",
+        "zh": "同时，并且",
+        "en": "at the same time, in addition"
+      },
+      {
+        "ja": "〜うる",
+        "zh": "可能……",
+        "en": "can, may"
+      }
+    ],
+    "model": {
+      "ja": "研究題目：地域の日本語教室は外国人住民の社会参加をいかに支えうるか\n【研究背景】近年、地方都市においても外国人住民が増加しており、その多くが就労を目的として来日している。こうした人々の日本語学習を支えているのは、主に住民のボランティアが運営する地域の日本語教室である。しかし、教室の役割は語学の習得にとどまらず、生活上の相談や地域住民との交流の場としても機能していると指摘されている。\n【先行研究と課題】これまでの研究は、教室の運営体制や指導方法に関するものが中心であった。一方、教室に通うことが学習者の地域社会への参加にどのような影響を与えるのかについては、十分に明らかにされているとは言いがたい。\n【研究目的】本研究は、地域の日本語教室への参加が、外国人住民の人間関係や地域活動への参加にどのような変化をもたらすのかを明らかにすることを目的とする。\n【研究方法】地方都市二か所の日本語教室を対象に、学習者二十名程度への聞き取り調査を一年間に三回実施し、その変化を追跡する。あわせて、ボランティアへの聞き取りと教室での参与観察を行い、双方の視点から分析する。\n【期待される意義】本研究の成果は、日本語教室を単なる語学学習の場としてではなく、地域社会への入り口として位置づけ直す手がかりとなる。ひいては、自治体が外国人住民への支援策を検討するうえでの基礎資料となりうると考える。",
+      "zh": "研究题目：地区日语教室能如何支持外国居民参与社会\n【研究背景】近年来，地方城市的外国居民也在增加，其中很多人是为了工作来到日本。支持这些人学习日语的，主要是由当地居民志愿者运营的地区日语教室。但有人指出，教室的作用不仅限于学习语言，也是商量生活问题、与当地居民交流的场所。\n【已有研究与课题】以往的研究主要集中在教室的运营体制和教学方法上。另一方面，上日语教室会对学习者参与地区社会产生怎样的影响，很难说已经得到了充分的阐明。\n【研究目的】本研究旨在阐明，参加地区日语教室会给外国居民的人际关系和参与地区活动带来怎样的变化。\n【研究方法】以两个地方城市的日语教室为对象，在一年内对约二十名学习者进行三次访谈，追踪其变化。同时，对志愿者进行访谈，并在教室进行参与观察，从双方的视角加以分析。\n【预期意义】本研究的成果，将为重新把日语教室定位为进入地区社会的入口，而不仅仅是学习语言的场所，提供线索。进而，我认为它可以成为地方政府研究外国居民支援政策时的基础资料。",
+      "en": "Title: How can local Japanese classes support the social participation of foreign residents?\n[Background] In recent years the number of foreign residents has been rising in regional cities too, and many of them have come to Japan to work. Their Japanese learning is supported mainly by local Japanese classes run by volunteer residents. It has been pointed out, however, that these classes do more than teach the language: they also serve as places to get advice on daily life and to meet local people.\n[Earlier research and open questions] Research so far has centred on how the classes are run and taught. How attending a class affects learners' participation in the local community, on the other hand, can hardly be said to have been made clear.\n[Aim] This study aims to make clear what changes taking part in a local Japanese class brings to foreign residents' relationships and to their part in local activities.\n[Method] Taking the Japanese classes of two regional cities as its subject, the study will interview about twenty learners three times over one year to follow how they change. At the same time, it will interview volunteers and observe the classes as a participant, analysing them from both points of view.\n[Expected contribution] The results should help to see Japanese classes again not merely as places to learn a language but as a way into the local community. By extension, I believe they could serve as basic material for local governments when they consider support for foreign residents."
+    },
+    "note": {
+      "zh": "研究计划书的逻辑是一条线：背景 → 已有研究没解决什么 → 所以本研究的目的 → 怎么做 → 有什么用。用【】标出每一部分，全文「だ・である」体，句子客观，不写「我想」「我很感兴趣」之类的感想。",
+      "en": "A research plan runs in one line: background → what earlier work leaves open → hence the aim → how → what it is for. Each part has its own bracketed heading, the text is in 「だ・である」, and it stays objective, with no \"I am very interested\"."
+    }
+  },
+  {
+    "id": "n1-w12",
+    "kind": "apply",
+    "title": {
+      "zh": "求职申请：志愿动机",
+      "en": "Job application: why you want to join"
+    },
+    "task": {
+      "zh": "为日本公司的求职申请（报名表）写志愿动机：为什么选择这个行业、为什么是这家公司（不写真实公司名，只描述它的特点）、你能带来什么、进公司后想做什么。",
+      "en": "For a job application (entry sheet) at a Japanese company, write why you are applying: why this industry, why this company (describe it, do not name a real one), what you bring, and what you want to do there."
+    },
+    "ja": "就職活動のエントリーシートに、志望動機を書きなさい。その業界を選んだ理由、その会社を志望する理由、自分の強み、入社後にしたいことを含めること。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "第一句就写出志望的核心理由",
+        "用自己的经历说明为什么是这个行业、这家公司",
+        "用具体成绩说明自己的长处，最后写进公司后想做的事"
+      ],
+      "en": [
+        "Give the core reason in the first sentence",
+        "Use your own experience to show why this industry and this company",
+        "Prove your strength with a concrete result, then say what you want to do there"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜に携わる",
+        "zh": "从事……",
+        "en": "be involved in …"
+      },
+      {
+        "ja": "〜にもかかわらず",
+        "zh": "尽管……",
+        "en": "even though …"
+      },
+      {
+        "ja": "〜ずにはいられない",
+        "zh": "不由得……",
+        "en": "cannot help …"
+      },
+      {
+        "ja": "数ある〜の中でも",
+        "zh": "在众多……之中",
+        "en": "among the many …"
+      },
+      {
+        "ja": "〜に加え",
+        "zh": "除了……之外",
+        "en": "in addition to …"
+      },
+      {
+        "ja": "〜を生かし",
+        "zh": "发挥……",
+        "en": "making use of …"
+      }
+    ],
+    "model": {
+      "ja": "私が貴社を志望する理由は、言葉の壁を取り除くことで、人と地域を結びつける仕事に携わりたいと考えるからです。\n観光業界を志すようになったきっかけは、留学生として地方の温泉町を訪れた経験にあります。町には魅力的な文化や食があるにもかかわらず、案内が日本語のみで、外国人旅行者の多くが素通りしていました。せっかくの魅力が言葉の問題で伝わらないことに、もどかしさを感じずにはいられませんでした。\n数ある企業の中でも貴社を志望するのは、多言語の案内を単に翻訳するのではなく、地域の方々と一緒に「何を伝えるか」から作り上げる姿勢に共感したためです。説明会で伺った、商店街の店主の方々と半年かけて案内を作り直したというお話は、まさに私が目指す仕事のあり方でした。\n私の強みは、三つの言語を使える語学力に加え、異なる立場の人の間に立って意見をまとめる力です。大学では留学生と地域住民の交流会を企画し、双方の要望を調整しながら、三年間で延べ五百名が参加する行事に育てました。\n入社後は、この経験を生かし、外国人旅行者の視点を地域の方々に伝える橋渡し役として、貴社の事業を各地へ広げることに貢献したいと考えております。",
+      "zh": "我志愿加入贵公司，是因为我希望从事通过消除语言障碍、把人和地区联系起来的工作。\n我立志进入旅游业，契机是作为留学生去一个地方温泉小镇的经历。小镇有迷人的文化和美食，可指示和介绍只有日语，很多外国游客只是路过。好好的魅力因为语言问题传达不出去，我不由得感到着急。\n在众多企业之中我选择贵公司，是因为我认同贵公司的做法：多语言介绍不是简单的翻译，而是和当地人一起从「要传达什么」开始做起。在说明会上听到的，和商店街店主们花半年时间重新制作介绍的故事，正是我所追求的工作方式。\n我的长处是，除了能使用三种语言之外，还能站在立场不同的人之间汇总意见。大学时我策划了留学生和当地居民的交流会，在协调双方要求的同时，用三年时间把它办成了累计五百人参加的活动。\n进公司后，我想发挥这段经历，作为把外国游客的视角传达给当地人的桥梁，为把贵公司的业务推广到各地作出贡献。",
+      "en": "I am applying to your company because I want to be involved in work that connects people and places by removing the language barrier.\nWhat made me aim for the tourism industry was a visit, as an international student, to a hot-spring town in the countryside. Even though the town had a charming culture and food, its signs and guides were in Japanese only, and most foreign travellers simply passed through. I could not help feeling frustrated that its appeal was being lost because of language.\nAmong the many companies in the field, I am applying to yours because I share your approach: multilingual guides are not simply translated but built together with local people, starting from what should be told. The story I heard at your information session, of spending six months remaking the guides with the shop owners of a shopping street, was exactly the kind of work I want to do.\nMy strengths are, in addition to working in three languages, the ability to stand between people with different positions and bring their views together. At university I organised exchange events between international students and local residents, and by balancing what both sides wanted I built them up over three years into an event attended by five hundred people in total.\nAfter joining, I would like to make use of this experience as a bridge who brings foreign travellers' point of view to local people, and help spread your business to more regions."
+    },
+    "note": {
+      "zh": "报名表按「结论 → 行业 → 公司 → 长处 → 入社后」的顺序写，每一点都用自己的经历或具体数字支撑。称对方为「貴社」，全文统一用「です・ます」体，这是日本报名表的常见写法。",
+      "en": "An entry sheet runs conclusion → industry → company → strength → what you will do, each backed by your own experience or a concrete figure. The company is 「貴社」, and the whole text stays in 「です・ます」, the usual register for Japanese entry sheets."
+    }
+  },
+  {
+    "id": "n1-w13",
+    "kind": "message",
+    "title": {
+      "zh": "给管理公司的信：协商续约时的涨租",
+      "en": "A letter to your management company about a rent increase"
+    },
+    "task": {
+      "zh": "续约时管理公司通知你要涨房租。写一封正式的信：表示感谢，说明事实和你的理由，提出一个折中的金额，并表示愿意当面商量。",
+      "en": "At contract renewal your management company has announced a rent increase. Write a formal letter: thank them, set out the facts and your reasons, make a counter-proposal, and say you are ready to talk."
+    },
+    "ja": "賃貸住宅の契約更新にあたり、管理会社から家賃の値上げを通知された。感謝を述べたうえで、事実と自分の考えを説明し、代わりの金額を提案する手紙を書きなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "开头致谢，并准确复述对方通知的内容",
+        "先表示理解，再用事实（修缮情况、周边租金）说明理由",
+        "提出具体金额，表示愿意继续住并当面商量"
+      ],
+      "en": [
+        "Open with thanks and restate the notice exactly",
+        "Show understanding, then give your reasons with facts (repairs, nearby rents)",
+        "Propose a concrete figure, say you want to stay, and offer to talk"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜につきまして",
+        "zh": "关于……（郑重）",
+        "en": "regarding … (formal)"
+      },
+      {
+        "ja": "〜とのことでございます",
+        "zh": "据说……，（对方说）……",
+        "en": "I understand that …"
+      },
+      {
+        "ja": "しかしながら",
+        "zh": "然而",
+        "en": "however (formal)"
+      },
+      {
+        "ja": "〜と言わざるを得ません",
+        "zh": "不得不说……",
+        "en": "I must say that …"
+      },
+      {
+        "ja": "〜ていただくことはできませんでしょうか",
+        "zh": "能否请您……",
+        "en": "would it be possible for you to …"
+      },
+      {
+        "ja": "ご考慮いただけますと幸いです",
+        "zh": "若能考虑，不胜感激",
+        "en": "I would be grateful if you could take … into account"
+      }
+    ],
+    "model": {
+      "ja": "さくら住宅管理株式会社\n賃貸管理部　ご担当者様\n拝啓　時下ますますご清祥のこととお喜び申し上げます。日頃より建物の管理にご尽力いただき、誠にありがとうございます。\nさて、先日お送りいただきました契約更新のご案内につきまして、ご相談したいことがあり、お手紙を差し上げました。ご案内によりますと、来年三月の更新以降、月額賃料を八万円から八万八千円に改定されるとのことでございます。\n物価の上昇などにより、改定が必要となるご事情は理解しております。しかしながら、一割という上げ幅は、私どもにとって大きな負担と言わざるを得ません。また、入居から四年の間にお願いした修繕のうち、給湯器の不具合や外壁の傷みなど、いまだ手つかずの箇所もございます。近隣の同程度の物件を調べましたところ、賃料はおおむね八万二千円から八万五千円の範囲でございました。\nつきましては、改定後の賃料を八万三千円としていただくことはできませんでしょうか。今後も長く住み続けたいと考えておりますので、その点もご考慮いただけますと幸いです。\nもちろん、貴社にもご事情がおありかと存じますので、お電話や面談にて直接ご相談させていただくことも可能でございます。ご検討のほど、何卒よろしくお願い申し上げます。\n敬具\n十二月十八日\nみどり荘202号室　グエン・ヴァン・ナム",
+      "zh": "樱花住宅管理股份公司\n租赁管理部　负责人\n敬启者　谨祝贵公司日益兴隆。平日承蒙贵公司尽心管理楼房，衷心感谢。\n前些日子收到贵公司寄来的续约通知，有事想与您商量，特此致函。通知中说，从明年三月续约起，月租将由八万日元调整为八万八千日元。\n我理解因物价上涨等原因需要调整租金的情况。然而，一成的涨幅不得不说对我们来说是很大的负担。另外，入住四年来请求过的维修中，热水器故障、外墙破损等仍有一些没有处理。我查了附近条件相当的房子，租金大致在八万二千到八万五千日元之间。\n因此，能否请您把调整后的租金定为八万三千日元？我希望今后能长期住下去，若您能把这一点也考虑进去，不胜感激。\n当然，贵公司想必也有自己的情况，我也可以通过电话或面谈直接与您商量。恳请考虑。\n敬上\n十二月十八日\n绿庄202室　阮文南",
+      "en": "Sakura Housing Management Co., Ltd.\nTo the person in charge, Rental Management Department\nDear Sir or Madam, I hope this finds you well. Thank you for your constant care in managing the building.\nI am writing because I would like to consult you about the renewal notice you recently sent me. According to the notice, from the renewal next March the monthly rent will be revised from 80,000 yen to 88,000 yen.\nI understand that rising prices and other factors make a revision necessary. However, I must say that a rise of ten per cent is a heavy burden for us. In addition, of the repairs I have asked for in my four years here, some, such as the faulty water heater and the damaged outer wall, have still not been dealt with. When I looked at comparable flats nearby, their rents were mostly between 82,000 and 85,000 yen.\nWould it therefore be possible to set the revised rent at 83,000 yen? I hope to go on living here for a long time, and I would be grateful if you could take that into account as well.\nI am sure you have your own circumstances, of course, and I would be glad to discuss this directly by telephone or in person. Thank you for considering my request.\nYours faithfully,\n18 December\nNguyen Van Nam, Room 202, Midori-so"
+    },
+    "note": {
+      "zh": "交涉信不要一上来就拒绝：先感谢、准确复述通知、表示理解，再拿出可以核实的事实，最后给出具体金额并留出商量的余地。语气礼貌，立场却很清楚。",
+      "en": "A negotiating letter does not open with a refusal: thanks, an exact restatement and understanding come first, then checkable facts, then a concrete figure with room to talk. Polite in tone, clear in position."
+    }
+  },
+  {
+    "id": "n1-w14",
+    "kind": "message",
+    "title": {
+      "zh": "给上司的业务改善提案",
+      "en": "A proposal to your manager for improving a process at work"
+    },
+    "task": {
+      "zh": "给上司写一份书面提案，改进工作中的一个流程：现在的问题、你的提案、预期效果，以及费用和风险。",
+      "en": "Write a proposal to your manager for improving a process at work: the present problem, your proposal, the expected effect, and the cost and risks."
+    },
+    "ja": "職場の業務の進め方について、上司に改善を提案する文書を書きなさい。現状の課題、提案の内容、期待される効果、費用とリスクを含めること。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "开头说明提案的目的，再用数字写出现在的问题",
+        "具体写出提案内容和预期效果",
+        "坦白写出风险，并提出降低风险的做法"
+      ],
+      "en": [
+        "State the purpose first, then the present problem in figures",
+        "Describe the proposal and its expected effect concretely",
+        "Admit the risk openly and say how to reduce it"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜を要する",
+        "zh": "需要……（时间、费用）",
+        "en": "take, require (time, cost)"
+      },
+      {
+        "ja": "〜との声が上がっている",
+        "zh": "有人提出……",
+        "en": "people have been saying that …"
+      },
+      {
+        "ja": "〜を活用し",
+        "zh": "利用……",
+        "en": "making use of …"
+      },
+      {
+        "ja": "〜と見込んでおります",
+        "zh": "预计……",
+        "en": "we expect that …"
+      },
+      {
+        "ja": "〜おそれがございます",
+        "zh": "有……的可能（坏事）",
+        "en": "there is a risk that …"
+      },
+      {
+        "ja": "〜たうえで",
+        "zh": "在……之后",
+        "en": "after …, then"
+      }
+    ],
+    "model": {
+      "ja": "山本課長\nお疲れさまです。経費精算の手続きについて、改善のご提案をさせていただきたく、以下にまとめました。ご一読いただけますと幸いです。\n【現状の課題】現在、経費の精算は紙の申請書に領収書を貼り付け、課長と経理部の二段階で押印をいただく流れとなっております。そのため、申請から支払いまで平均で三週間を要しており、出張の多い営業部員からは立て替えの負担が大きいとの声が上がっております。また、書類の不備による差し戻しが月に二十件ほど発生しております。\n【ご提案】社内で既に使用している業務システムには精算機能が備わっておりますので、これを活用し、申請と承認をすべて画面上で行うことをご提案いたします。領収書は写真で添付し、入力漏れがあれば送信できない設定といたします。\n【期待される効果】支払いまでの期間は一週間程度に短縮できると見込んでおります。差し戻しも大幅に減り、経理部の確認作業の負担軽減にもつながるかと存じます。\n【費用とリスク】既存のシステムの機能を使うため、追加の費用はほとんどかかりません。ただし、操作に慣れるまで、一時的に問い合わせが増えるおそれがございます。そこで、まず営業部のみで二か月間試行し、課題を洗い出したうえで全社に広げる段階的な導入を考えております。\nご多忙のところ恐縮ですが、ご検討いただけますでしょうか。必要でしたら、詳しい資料もご用意いたします。\n営業部　キム・ジウ",
+      "zh": "山本科长：\n您辛苦了。关于报销手续，我想提出改进的建议，整理如下。请您过目。\n【现状的问题】目前报销的流程是：在纸质申请表上贴好收据，再由科长和财务部两级盖章。因此，从申请到付款平均需要三周，经常出差的营业部员工反映垫付的负担很重。另外，因材料不全而被退回的情况每月约有二十件。\n【提案】公司现有的业务系统具备报销功能，我建议利用它，把申请和审批全部放到线上进行。收据以照片形式附上，并设置为有漏填就无法提交。\n【预期效果】预计到付款的时间可以缩短到一周左右。退回的情况也会大幅减少，我想也能减轻财务部的核对负担。\n【费用与风险】因为使用的是现有系统的功能，几乎不需要额外费用。但在大家熟悉操作之前，咨询可能会暂时增多。因此，我考虑分阶段引入：先在营业部试行两个月，找出问题后再推广到全公司。\n百忙之中打扰了，能否请您考虑？如有需要，我也可以准备详细的资料。\n营业部　金智宇",
+      "en": "Mr Yamamoto,\nThank you for your hard work. I would like to propose an improvement to the expense claim procedure and have summarised it below. I would be grateful if you could read it.\n[Present problem] At present, expense claims are made by sticking receipts onto a paper form, which is then stamped at two stages, by you and by the accounts department. As a result, it takes three weeks on average from claim to payment, and sales staff who travel a lot have been saying that paying costs in advance is a heavy burden. In addition, about twenty claims a month are sent back because of missing details.\n[Proposal] The business system we already use has an expense function, and I propose that we make use of it to handle all claims and approvals on screen. Receipts would be attached as photos, and the system would be set so that a claim with missing entries cannot be sent.\n[Expected effect] We expect the time until payment can be cut to about a week. Returned claims will also drop sharply, which should lighten the accounts department's checking work as well.\n[Cost and risk] Since we would use a function of the existing system, there is almost no additional cost. There is a risk, however, that questions will increase for a while until people are used to it. I am therefore thinking of a step-by-step introduction: a two-month trial in the sales department first, then a company-wide rollout after the problems have been identified.\nI am sorry to trouble you when you are so busy, but would you consider this? I can also prepare more detailed material if needed.\nKim Ji-woo, Sales Department"
+    },
+    "note": {
+      "zh": "提案书用【】分成「现状、提案、效果、费用与风险」四块，上司一眼就能找到要看的部分。用数字说明问题，并主动写出风险和对策，提案才容易被采纳。对上司用「ご提案いたします」「〜かと存じます」等谦让、郑重的说法。",
+      "en": "The proposal is split under bracketed headings into present problem, proposal, effect, and cost and risk, so the manager finds each part at a glance. Figures show the problem, and naming the risk with a remedy makes the proposal easier to accept. Toward the manager it uses humble, formal phrasing such as 「ご提案いたします」 and 「〜かと存じます」."
+    }
+  },
+  {
+    "id": "n1-w15",
+    "kind": "message",
+    "title": {
+      "zh": "给公司的正式投诉信",
+      "en": "A formal letter of complaint to a company"
+    },
+    "task": {
+      "zh": "某公司的服务出了问题，处理也很不妥当。写一封正式的投诉信：带日期写清事实，指出处理上的问题，提出你的要求和答复期限。",
+      "en": "A company's service failed and its handling was poor. Write a formal letter of complaint: the facts with dates, what was wrong in the handling, what you ask for, and by when."
+    },
+    "ja": "ある会社のサービスに不備があり、その後の対応にも問題があった。日付を含めて事実を説明し、対応のどこに問題があったのかを指摘したうえで、要求と回答の期限を明記した苦情の書面を書きなさい。",
+    "len": [
+      450,
+      600
+    ],
+    "points": {
+      "zh": [
+        "开头说明来信目的，按时间顺序带日期写出事实",
+        "区分服务的失误和处理的失误，指出真正的问题",
+        "分条写出要求，并写明答复期限"
+      ],
+      "en": [
+        "State the purpose, then the facts in time order with dates",
+        "Separate the service failure from the poor handling, and say which is the real problem",
+        "List your demands and set a deadline for the reply"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜にて",
+        "zh": "以……（郑重）",
+        "en": "by, through (formal)"
+      },
+      {
+        "ja": "〜そのものよりも",
+        "zh": "比起……本身",
+        "en": "more than … itself"
+      },
+      {
+        "ja": "〜の一点張り",
+        "zh": "一味坚持……",
+        "en": "insist only on …"
+      },
+      {
+        "ja": "やむを得ず",
+        "zh": "不得已",
+        "en": "having no choice"
+      },
+      {
+        "ja": "つきましては",
+        "zh": "因此，就此",
+        "en": "accordingly"
+      },
+      {
+        "ja": "〜くださいますようお願い申し上げます",
+        "zh": "恳请……",
+        "en": "I ask that you kindly …"
+      }
+    ],
+    "model": {
+      "ja": "みらい通信株式会社\nお客様相談室　御中\n突然の書面にて失礼いたします。貴社のインターネット回線の開通工事に関し、ご対応に問題があったため、以下のとおり申し入れいたします。\n私は十一月一日に貴社の窓口で回線を申し込み、十一月十五日の午前中に開通工事を行うとの確認を受けました。しかし当日、作業員の方は来られず、事前の連絡もございませんでした。翌日お問い合わせしたところ、工事の予定が登録されていなかったとのご説明で、改めて十一月二十九日に工事が行われることとなりました。\n問題は、工事が遅れたことそのものよりも、その後のご対応にあると考えております。お問い合わせの際、担当の方から謝罪の言葉はなく、仕事に支障が出ている旨をお伝えしても、「規定上、補償はできない」の一点張りでした。この二週間、私は自宅で仕事ができず、やむを得ずモバイル回線を契約し、約六千円を自己負担いたしました。\nつきましては、以下の二点を求めます。第一に、予定が登録されなかった原因と再発防止策を書面でご説明いただくこと。第二に、上記のモバイル回線の費用について、利用料からの差し引きなど、何らかの形でご対応いただくことです。\n誠に恐縮ですが、十二月二十五日までに書面にてご回答くださいますよう、お願い申し上げます。\n以上\n十二月十日\nチェン・ハオ",
+      "zh": "未来通信股份公司\n客户咨询室　收\n冒昧致函。关于贵公司网络线路的开通施工，由于处理上存在问题，特提出如下意见。\n我于十一月一日在贵公司的窗口申请了线路，并得到确认：十一月十五日上午进行开通施工。但当天施工人员没有来，事先也没有任何联系。第二天我去询问，得到的解释是施工计划没有登记，于是改为十一月二十九日施工。\n我认为问题与其说在于施工延误本身，不如说在于之后的处理。询问时，负责人没有一句道歉，我说明工作受到影响后，对方也只是一味坚持「按规定无法补偿」。这两周我无法在家工作，不得已办了移动网络，自己承担了约六千日元。\n因此，我提出以下两点要求。第一，以书面形式说明计划没有登记的原因和防止再次发生的措施。第二，对于上述移动网络的费用，以从使用费中扣除等某种形式予以处理。\n冒昧之处还请见谅，恳请于十二月二十五日前以书面形式答复。\n以上\n十二月十日\n陈浩",
+      "en": "Mirai Tsushin Co., Ltd.\nCustomer Relations Office\nPlease excuse this sudden letter. I am writing to raise the following points, as there were problems in your handling of the installation of my internet line.\nOn 1 November I applied for a line at your counter and was given confirmation that the installation would take place on the morning of 15 November. On that day, however, no engineer came, and I received no notice beforehand. When I enquired the next day, I was told that the job had not been entered in the schedule, and the installation was rearranged for 29 November.\nI believe the problem lies less in the delay itself than in how it was handled afterwards. When I enquired, the person I spoke to offered no apology, and even after I explained that my work was affected, insisted only that \"under the rules, no compensation can be given\". For these two weeks I could not work from home, and I had no choice but to take out a mobile data contract, paying about 6,000 yen myself.\nAccordingly, I ask for the following two things. First, a written explanation of why the job was not scheduled and of the measures to prevent it happening again. Second, some form of compensation for the mobile data costs above, such as a deduction from my charges.\nI would ask that you kindly reply in writing by 25 December.\nEnd of letter\n10 December\nChen Hao"
+    },
+    "note": {
+      "zh": "投诉信要冷静：事实带日期按顺序写，把「服务失误」和「处理失误」分开，指出后者才是真正的问题；要求分条写、能执行，最后给出期限。用敬语，但不道歉、不退让，结尾用「以上」。",
+      "en": "A complaint stays calm: dated facts in order, the service failure kept apart from the poor handling, which is named as the real problem; demands listed and workable, with a deadline. It is polite but neither apologises nor backs down, and ends with 「以上」."
+    }
+  }
+]

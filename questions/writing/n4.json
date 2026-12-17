@@ -1,0 +1,982 @@
+[
+  {
+    "id": "n4-w01",
+    "kind": "self",
+    "title": {
+      "zh": "我的爱好",
+      "en": "My hobby"
+    },
+    "task": {
+      "zh": "介绍你的一个爱好：从什么时候、为什么开始的，平时怎么做，以后想怎样。",
+      "en": "Introduce one of your hobbies: when and why you started, what you usually do, and what you want to do next."
+    },
+    "ja": "あなたの趣味について書いてください。いつ、どうして始めたか、いつもどんなことをするか、これからどうしたいかを書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "先说爱好是什么、为什么开始",
+        "再写平时怎么做，加一件具体的事",
+        "最后写以后的打算"
+      ],
+      "en": [
+        "Say what the hobby is and why you started",
+        "Describe what you usually do, with one concrete event",
+        "End with what you want to do next"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜ようになりました",
+        "zh": "变得……了（变化）",
+        "en": "came to …, started to … (a change)"
+      },
+      {
+        "ja": "〜ので",
+        "zh": "因为……",
+        "en": "because …, so …"
+      },
+      {
+        "ja": "〜てみたり、〜たりします",
+        "zh": "试着……，或者……",
+        "en": "I try …, and do things like …"
+      },
+      {
+        "ja": "〜すぎてしまいました",
+        "zh": "（不小心）太……了",
+        "en": "it ended up too … (by mistake)"
+      },
+      {
+        "ja": "〜ようになりたいと思います",
+        "zh": "我希望能做到……",
+        "en": "I would like to become able to …"
+      }
+    ],
+    "model": {
+      "ja": "私の趣味は料理です。大学に入ってから一人で住むようになったので、毎日自分でご飯を作っています。\n週末は時間があるので、新しい料理を作ってみたり、友だちを家に呼んでいっしょに食べたりします。先週はカレーを作りましたが、少し辛くしすぎてしまいました。\nこれからは、日本の料理も作れるようになりたいと思います。",
+      "zh": "我的爱好是做饭。上大学以后开始一个人住，所以每天都自己做饭。\n周末有时间，我会试着做新的菜，或者请朋友来家里一起吃。上周我做了咖喱，结果不小心做得有点太辣了。\n以后我希望也能做日本菜。",
+      "en": "My hobby is cooking. Since I started university I have been living on my own, so I cook my own meals every day.\nAt weekends I have time, so I try new dishes or invite friends over to eat together. Last week I made curry, but I ended up making it a little too spicy.\nFrom now on I would like to be able to cook Japanese dishes too."
+    },
+    "note": {
+      "zh": "三段对应三个要点：开始的原因、现在怎么做、以后的打算；中间一件具体的小事（咖喱太辣）让文章更像真人写的。",
+      "en": "Three paragraphs for the three points: why it began, what you do now, what comes next. One small real event (the curry) makes it sound like a person wrote it."
+    }
+  },
+  {
+    "id": "n4-w02",
+    "kind": "describe",
+    "title": {
+      "zh": "推荐我常去的一家店",
+      "en": "A shop I often go to"
+    },
+    "task": {
+      "zh": "推荐一家你常去的店（名字自己编）：在哪里、什么时候去、店里怎么样、推荐什么。",
+      "en": "Recommend a shop or café you often go to (make up its name): where it is, when you go, what it is like inside, and what you recommend."
+    },
+    "ja": "あなたがよく行く店を紹介してください。どこにあるか、いつ行くか、どんな店か、何がおすすめかを書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "先说店名、在哪里、多久去一次",
+        "再写店里的样子，在那里做什么",
+        "最后写推荐的东西，请别人去看看"
+      ],
+      "en": [
+        "Give the name, where it is and how often you go",
+        "Describe the place and what you do there",
+        "Name what you recommend and invite others to go"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜という〜があります",
+        "zh": "有一家叫……的……",
+        "en": "there is a … called …"
+      },
+      {
+        "ja": "〜やすい",
+        "zh": "容易……，……起来方便",
+        "en": "easy to …"
+      },
+      {
+        "ja": "〜たり〜たりしています",
+        "zh": "有时……有时……",
+        "en": "I do things like … and …"
+      },
+      {
+        "ja": "〜すぎなくて",
+        "zh": "不会太……",
+        "en": "not too …, and"
+      },
+      {
+        "ja": "ぜひ〜てみてください",
+        "zh": "请一定……看看",
+        "en": "please do try …"
+      }
+    ],
+    "model": {
+      "ja": "駅の近くに、「みどり」という小さい喫茶店があります。私は週に二回ぐらい、学校の帰りに行きます。\n店の中は静かで、窓から公園の木が見えます。勉強もしやすいので、よく本を読んだり宿題をしたりしています。おすすめは、店の人が作るチーズケーキです。甘すぎなくて、コーヒーによく合います。\nみなさんもぜひ行ってみてください。",
+      "zh": "车站附近有一家叫「绿」的小咖啡馆。我大概每周去两次，都是放学回家的路上。\n店里很安静，从窗户能看到公园的树。在那里学习也很方便，所以我经常在那里看书、写作业。我推荐店员自己做的芝士蛋糕。不会太甜，和咖啡很配。\n大家也一定要去看看。",
+      "en": "Near the station there is a small café called Midori. I go there about twice a week on my way home from school.\nIt is quiet inside, and you can see the trees of the park from the window. It is also easy to study there, so I often read or do my homework. I recommend the cheesecake the staff make themselves. It is not too sweet and goes well with coffee.\nPlease do go and try it."
+    },
+    "note": {
+      "zh": "推荐文的顺序：在哪里 → 店里怎么样 → 推荐什么；推荐的东西写出具体的味道（不会太甜），比只说「好吃」更有说服力。",
+      "en": "Where it is, what it is like, what to order; describing the taste (not too sweet) persuades more than just saying it is good."
+    }
+  },
+  {
+    "id": "n4-w03",
+    "kind": "diary",
+    "title": {
+      "zh": "上周末的事",
+      "en": "Last weekend"
+    },
+    "task": {
+      "zh": "写一写上周末做了什么：和谁、去了哪里、做了什么，最后写感想。",
+      "en": "Write about what you did last weekend: who you were with, where you went, what you did, and how you felt."
+    },
+    "ja": "先週の週末、何をしましたか。だれと、どこで、何をしたか、どうだったかを書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "先写时间、和谁、去了哪里",
+        "按顺序写做了什么、发生了什么",
+        "最后写感想"
+      ],
+      "en": [
+        "Start with when, who with and where",
+        "Tell what you did and what happened, in order",
+        "End with how you felt"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜て、〜ました",
+        "zh": "……之后……了（按顺序连接）",
+        "en": "did … and then … (in order)"
+      },
+      {
+        "ja": "〜ながら",
+        "zh": "一边……一边……",
+        "en": "while …ing"
+      },
+      {
+        "ja": "〜てきました",
+        "zh": "（开始）……起来了",
+        "en": "… started (to happen)"
+      },
+      {
+        "ja": "〜ので、〜が、〜",
+        "zh": "因为……，虽然……，但……",
+        "en": "because …, it was …, but …"
+      },
+      {
+        "ja": "また〜たいと思います",
+        "zh": "还想再……",
+        "en": "I would like to … again"
+      }
+    ],
+    "model": {
+      "ja": "先週の土曜日、友だちと山へ行きました。朝早く起きて、電車で二時間ぐらい乗りました。\n山の上はとても静かで、景色がきれいでした。お弁当を食べながら、いろいろな話をしました。帰りに雨が降ってきたので少し大変でしたが、楽しい一日でした。\n秋になったら、また行きたいと思います。",
+      "zh": "上周六，我和朋友去爬山了。我们早早起床，坐了大约两个小时的电车。\n山顶非常安静，风景很美。我们一边吃便当，一边聊了很多。回来的路上下起了雨，有点辛苦，不过这是快乐的一天。\n到了秋天，我还想再去。",
+      "en": "Last Saturday I went to the mountains with a friend. We got up early and rode the train for about two hours.\nIt was very quiet at the top and the view was beautiful. We talked about all sorts of things while eating our packed lunches. On the way back it started to rain, so it was a bit hard, but it was a fun day.\nWhen autumn comes, I would like to go again."
+    },
+    "note": {
+      "zh": "日记按时间顺序写，用「て」把动作连起来；中间有一个小意外（下雨），结尾一句感想。",
+      "en": "A diary goes in time order, with 「て」 linking the actions; one small surprise (the rain) and one line of feeling at the end."
+    }
+  },
+  {
+    "id": "n4-w04",
+    "kind": "message",
+    "title": {
+      "zh": "约朋友一起吃饭",
+      "en": "Invite a friend to lunch"
+    },
+    "task": {
+      "zh": "给朋友田中写一条消息，约他一起去新开的拉面店。写清楚时间、见面的地方，并请他回复。",
+      "en": "Write a message to your friend Tanaka inviting him to a new ramen shop. Say when and where to meet, and ask him to reply."
+    },
+    "ja": "友だちの田中さんに、新しいラーメン屋にいっしょに行こうというメッセージを書いてください。いつ、どこで会うかも書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "打招呼，说明邀请的理由",
+        "写清楚时间和地点，给对方留余地",
+        "请对方回复"
+      ],
+      "en": [
+        "Greet him and say why you are inviting him",
+        "Give the time and place, and leave him an option",
+        "Ask for a reply"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "いっしょに〜ませんか",
+        "zh": "要不要一起……？",
+        "en": "would you like to … together?"
+      },
+      {
+        "ja": "〜と聞きました",
+        "zh": "听说……",
+        "en": "I heard that …"
+      },
+      {
+        "ja": "〜のはどうですか",
+        "zh": "……怎么样？",
+        "en": "how about …?"
+      },
+      {
+        "ja": "〜たら、〜でもいいです",
+        "zh": "如果……的话，……也可以",
+        "en": "if …, … is fine too"
+      },
+      {
+        "ja": "返事を待っています",
+        "zh": "等你的回复",
+        "en": "I'm waiting for your reply"
+      }
+    ],
+    "model": {
+      "ja": "田中さん、こんにちは。元気ですか。\n駅の前に新しいラーメン屋ができたので、来週の土曜日にいっしょに行きませんか。友だちから、スープがとてもおいしいと聞きました。\n十二時に駅の北口で会うのはどうですか。都合が悪かったら、日曜日でもいいです。\n返事を待っています。\nリン",
+      "zh": "田中，你好。最近好吗？\n车站前面开了一家新的拉面店，下周六要不要一起去？我听朋友说那里的汤特别好喝。\n十二点在车站北口见面怎么样？如果不方便，周日也可以。\n等你回复。\n林",
+      "en": "Hi Tanaka, how are you?\nA new ramen shop has opened in front of the station. Would you like to go together next Saturday? A friend told me the soup is really good.\nHow about meeting at the north exit of the station at twelve? If that's not convenient, Sunday is fine too.\nI'm waiting for your reply.\nLin"
+    },
+    "note": {
+      "zh": "朋友之间用亲切的「です・ます」体；邀请时先说理由，再给出具体时间地点，并留一个备选，对方容易回答。",
+      "en": "Friendly 「です・ます」 between friends; give the reason first, then a concrete time and place, plus a second option so the friend can answer easily."
+    }
+  },
+  {
+    "id": "n4-w05",
+    "kind": "opinion",
+    "title": {
+      "zh": "一个人旅行还是和朋友一起？",
+      "en": "Travelling alone or with friends?"
+    },
+    "task": {
+      "zh": "写一写你更喜欢一个人旅行还是和朋友一起旅行，举出两个理由。",
+      "en": "Write whether you prefer travelling alone or with friends, and give two reasons."
+    },
+    "ja": "一人で旅行するのと、友だちと旅行するのと、どちらが好きですか。理由を二つ書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "第一句就说出更喜欢哪种",
+        "分「第一」「第二」写两个理由，各带一个例子",
+        "最后承认另一种的好处，再回到自己的看法"
+      ],
+      "en": [
+        "Say which you prefer in the first sentence",
+        "Give two reasons, first and second, each with an example",
+        "Grant the other side, then come back to your view"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "AよりBのほうが好きです",
+        "zh": "比起A，我更喜欢B",
+        "en": "I like B better than A"
+      },
+      {
+        "ja": "一つ目の理由は、〜からです",
+        "zh": "第一个理由是……",
+        "en": "the first reason is that …"
+      },
+      {
+        "ja": "〜たとき、〜たくなります",
+        "zh": "……的时候，就会想……",
+        "en": "when …, I feel like …"
+      },
+      {
+        "ja": "〜ても",
+        "zh": "即使……也……",
+        "en": "even if …"
+      },
+      {
+        "ja": "〜もいいと思いますが、〜",
+        "zh": "我觉得……也不错，但……",
+        "en": "I think … is good too, but …"
+      }
+    ],
+    "model": {
+      "ja": "私は一人で旅行するより、友だちと旅行するほうが好きです。\n一つ目の理由は、楽しいことをいっしょに話せるからです。きれいな景色を見たとき、だれかに「すごいね」と言いたくなります。\n二つ目は、困ったときに相談できるからです。道がわからなくても、二人なら安心です。\n一人の旅行もいいと思いますが、私はやっぱり友だちと行きたいです。",
+      "zh": "比起一个人旅行，我更喜欢和朋友一起旅行。\n第一个理由是，开心的事可以一起聊。看到美丽的风景时，我总想对谁说一句「好厉害啊」。\n第二，遇到困难时可以商量。就算不认识路，两个人也会觉得安心。\n我觉得一个人旅行也不错，但我还是想和朋友一起去。",
+      "en": "I like travelling with friends better than travelling alone.\nThe first reason is that we can talk about the fun things together. When I see a beautiful view, I want to say \"Wow!\" to someone.\nThe second is that when there is a problem, we can talk it over. Even if we don't know the way, it feels safe with two of us.\nI think travelling alone is good too, but I would still rather go with friends."
+    },
+    "note": {
+      "zh": "结论放在最前面，用「一つ目」「二つ目」分开理由；结尾先承认另一种的好处（「〜もいいと思いますが」），再回到自己的看法，显得更周到。",
+      "en": "The answer comes first and 「一つ目」 / 「二つ目」 split the reasons; the end grants the other side with 「〜もいいと思いますが」 before returning to your view."
+    }
+  },
+  {
+    "id": "n4-w06",
+    "kind": "self",
+    "title": {
+      "zh": "我是怎么学日语的",
+      "en": "How I study Japanese"
+    },
+    "task": {
+      "zh": "写一写你学日语的情况：什么时候、为什么开始，平时怎么学，有什么变化，接下来的目标。",
+      "en": "Write about your Japanese study: when and why you started, how you study, what has changed, and your next goal."
+    },
+    "ja": "あなたの日本語の勉強について書いてください。いつ、どうして始めたか、どうやって勉強しているか、これからの目標を書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "先写什么时候、为什么开始学",
+        "再写每天怎么学、有什么进步",
+        "最后写接下来的目标"
+      ],
+      "en": [
+        "Start with when and why you began",
+        "Describe how you study and what has improved",
+        "End with your next goal"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜前から〜ています",
+        "zh": "从……之前开始一直在……",
+        "en": "I have been … since … ago"
+      },
+      {
+        "ja": "〜間に",
+        "zh": "在……的时候（期间）",
+        "en": "while …, during …"
+      },
+      {
+        "ja": "〜たり〜たりします",
+        "zh": "有时……有时……",
+        "en": "I do things like … and …"
+      },
+      {
+        "ja": "〜ようになりました",
+        "zh": "变得能……了",
+        "en": "I have become able to …"
+      },
+      {
+        "ja": "〜つもりです",
+        "zh": "打算……",
+        "en": "I plan to …"
+      }
+    ],
+    "model": {
+      "ja": "私は二年前から日本語を勉強しています。日本のアニメが好きだったので、始めました。\n毎朝、電車に乗っている間に、アプリで単語を覚えています。夜は日本語のニュースを聞いたり、短い日記を書いたりします。最初は全然わかりませんでしたが、今は少し聞き取れるようになりました。\n来年はN3を受けるつもりです。",
+      "zh": "我从两年前开始学日语。因为喜欢日本动画，所以开始学了。\n每天早上坐电车的时候，我用应用背单词。晚上会听日语新闻，或者写短短的日记。一开始完全听不懂，现在已经能听懂一点了。\n明年我打算考N3。",
+      "en": "I have been studying Japanese for two years. I started because I liked Japanese anime.\nEvery morning, while I'm on the train, I learn words with an app. In the evening I listen to the news in Japanese or write a short diary. At first I didn't understand anything, but now I can catch a little.\nNext year I plan to take N3."
+    },
+    "note": {
+      "zh": "过去（开始）→ 现在（方法和进步）→ 将来（目标），三段时间顺序很好写；「最初は〜が、今は〜ようになりました」能简单地写出变化。",
+      "en": "Past (start), present (methods, progress), future (goal) is an easy order to follow; 「最初は〜が、今は〜ようになりました」 shows a change in one sentence."
+    }
+  },
+  {
+    "id": "n4-w07",
+    "kind": "describe",
+    "title": {
+      "zh": "介绍我们国家的一道菜",
+      "en": "A dish from my country"
+    },
+    "task": {
+      "zh": "向日本人介绍你们国家的一道菜：什么时候吃、怎么做、你喜欢它的哪一点。",
+      "en": "Introduce a dish from your country to Japanese readers: when people eat it, how it is made, and what you like about it."
+    },
+    "ja": "あなたの国の料理を一つ紹介してください。いつ食べるか、どうやって作るか、どんなところが好きかを書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "先说是什么菜、什么时候吃",
+        "简单写怎么做",
+        "最后写自己的感受并推荐"
+      ],
+      "en": [
+        "Say what the dish is and when it is eaten",
+        "Explain briefly how it is made",
+        "Give your own feeling and recommend it"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜で作った〜",
+        "zh": "用……做的……",
+        "en": "… made with …"
+      },
+      {
+        "ja": "〜を入れて作ります",
+        "zh": "放进……做成",
+        "en": "it is made by putting in …"
+      },
+      {
+        "ja": "〜ことができます",
+        "zh": "能……",
+        "en": "can …"
+      },
+      {
+        "ja": "〜ながら〜のは、楽しいです",
+        "zh": "一边……一边……很开心",
+        "en": "it is fun to … while …"
+      },
+      {
+        "ja": "AよりBのほうが好きです",
+        "zh": "比起A，更喜欢B",
+        "en": "I like B better than A"
+      }
+    ],
+    "model": {
+      "ja": "私の国、中国の北のほうでは、お正月に家族でギョーザを食べます。\n小麦粉で作った皮に、肉や野菜を入れて作ります。作り方はあまり難しくないので、子どもも手伝うことができます。みんなで話しながら作るのは、とても楽しいです。\n日本の焼きギョーザもおいしいですが、私はゆでたギョーザのほうが好きです。",
+      "zh": "在我的国家中国的北方，过年时一家人会一起吃饺子。\n饺子是在面粉做的皮里包上肉和蔬菜做成的。做法不太难，所以小孩子也能帮忙。大家一边聊天一边包，非常开心。\n日本的煎饺也很好吃，不过我更喜欢水饺。",
+      "en": "In the north of my country, China, families eat dumplings together at New Year.\nThey are made by putting meat and vegetables into wrappers made of flour. They are not very hard to make, so children can help too. Making them together while chatting is great fun.\nJapanese fried dumplings are tasty too, but I like boiled ones better."
+    },
+    "note": {
+      "zh": "介绍食物按「什么时候吃 → 怎么做 → 我的感受」来写；最后和日本的吃法比较一下，日本读者更容易想象。",
+      "en": "When it is eaten, how it is made, how you feel about it; comparing it with the Japanese version at the end helps a Japanese reader picture it."
+    }
+  },
+  {
+    "id": "n4-w08",
+    "kind": "diary",
+    "title": {
+      "zh": "一次失败的经历",
+      "en": "A time I made a mistake"
+    },
+    "task": {
+      "zh": "写一件你失败了的事：发生了什么、为什么、后来怎么样，以及从中学到了什么。",
+      "en": "Write about a time something went wrong: what happened, why, how it turned out, and what you learned from it."
+    },
+    "ja": "あなたが失敗したことについて書いてください。何があったか、どうしてそうなったか、そのあとどうしたかを書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "先写发生了什么、原因是什么",
+        "再写当时怎么做、结果怎样",
+        "最后写以后注意什么"
+      ],
+      "en": [
+        "Say what happened and why",
+        "Tell what you did then and how it turned out",
+        "End with what you do differently now"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜てしまいました",
+        "zh": "（不小心）……了",
+        "en": "I (unfortunately) ended up …"
+      },
+      {
+        "ja": "〜からです",
+        "zh": "那是因为……",
+        "en": "it is because …"
+      },
+      {
+        "ja": "〜たら、もう〜でした",
+        "zh": "一……，已经……了",
+        "en": "when I …, it was already …"
+      },
+      {
+        "ja": "〜ことができました",
+        "zh": "（终于）能够……了",
+        "en": "I was able to …"
+      },
+      {
+        "ja": "〜ようにしています",
+        "zh": "尽量做到……",
+        "en": "I make a point of …"
+      }
+    ],
+    "model": {
+      "ja": "先月、大事な試験の日に寝坊してしまいました。前の晩、遅くまでゲームをしていたからです。\n起きたら、もう八時でした。急いで家を出て、タクシーで学校へ行きましたが、十分遅れてしまいました。先生に謝って、なんとか試験を受けることができました。\nそれからは、大事な日の前には早く寝るようにしています。",
+      "zh": "上个月，在一场重要考试的那天，我睡过头了。因为前一天晚上玩游戏玩到很晚。\n醒来的时候已经八点了。我急忙出门，打车去了学校，但还是迟到了十分钟。我向老师道了歉，总算参加了考试。\n从那以后，重要的日子前一天我都尽量早点睡。",
+      "en": "Last month I overslept on the day of an important exam. It was because I had been playing games until late the night before.\nWhen I woke up, it was already eight. I hurried out and took a taxi to school, but I was still ten minutes late. I apologised to the teacher and managed to take the exam.\nSince then, I make a point of going to bed early before important days."
+    },
+    "note": {
+      "zh": "失败的经历要有结尾的「教训」：用「それからは、〜ようにしています」写现在的习惯，文章就完整了。",
+      "en": "A story about a mistake needs a lesson at the end: 「それからは、〜ようにしています」 tells your habit now and rounds the text off."
+    }
+  },
+  {
+    "id": "n4-w09",
+    "kind": "message",
+    "title": {
+      "zh": "告诉老师今天要请假",
+      "en": "Tell your teacher you will be absent"
+    },
+    "task": {
+      "zh": "你今天生病了，不能去上课。给山田老师写一封邮件：说明原因，说作业的事，并请老师给你当天的讲义。",
+      "en": "You are ill today and cannot go to class. Write a mail to Ms Yamada: give the reason, mention your homework, and ask for the day's handouts."
+    },
+    "ja": "今日、病気で学校を休みます。山田先生にメールを書いてください。休む理由と、宿題のこと、お願いしたいことを書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "开头称呼老师、报上自己的名字",
+        "说明请假的原因，交代作业",
+        "礼貌地提出请求并结尾"
+      ],
+      "en": [
+        "Address the teacher and give your name",
+        "Give the reason and say what you will do about homework",
+        "Make your request politely and close"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜ので、〜を休ませていただきます",
+        "zh": "因为……，请允许我请假",
+        "en": "because …, I will be absent (humble)"
+      },
+      {
+        "ja": "〜て、〜",
+        "zh": "因为……（用「て」表示原因）",
+        "en": "… and so … (reason with 「て」)"
+      },
+      {
+        "ja": "〜つもりです",
+        "zh": "打算……",
+        "en": "I plan to …"
+      },
+      {
+        "ja": "〜ていただけないでしょうか",
+        "zh": "能不能请您……",
+        "en": "could you possibly …?"
+      },
+      {
+        "ja": "よろしくお願いします",
+        "zh": "拜托您了",
+        "en": "thank you in advance"
+      }
+    ],
+    "model": {
+      "ja": "山田先生\nおはようございます。一年B組のリンです。\n昨日の夜から熱があって、頭も痛いので、今日の授業を休ませていただきます。午前中に病院へ行くつもりです。\n宿題は、明日持っていきます。すみませんが、今日の授業のプリントをいただけないでしょうか。\nよろしくお願いします。\nリン",
+      "zh": "山田老师：\n早上好。我是一年级B班的林。\n我从昨天晚上开始发烧，头也很痛，所以今天想请假。我打算上午去医院。\n作业我明天带去。不好意思，能不能请您把今天课上的讲义给我？\n拜托您了。\n林",
+      "en": "Ms Yamada,\nGood morning. This is Lin from Class 1B.\nI have had a fever since last night and also a headache, so I would like to be absent from today's classes. I plan to go to the hospital this morning.\nI will bring my homework tomorrow. I'm sorry to ask, but could I possibly have the handouts from today's class?\nThank you in advance.\nLin"
+    },
+    "note": {
+      "zh": "给老师的邮件：开头写称呼和自己的名字，原因简单说清楚，请求用「〜ていただけないでしょうか」，结尾「よろしくお願いします」。",
+      "en": "A mail to a teacher: name the teacher and yourself, give the reason briefly, ask with 「〜ていただけないでしょうか」 and close with 「よろしくお願いします」."
+    }
+  },
+  {
+    "id": "n4-w10",
+    "kind": "message",
+    "title": {
+      "zh": "给寄宿家庭写感谢信",
+      "en": "A thank-you letter to your host family"
+    },
+    "task": {
+      "zh": "你在铃木家寄宿了一周，回国后给他们写一封感谢信：感谢他们，写一件最难忘的事，以及以后的打算。",
+      "en": "You stayed with the Suzuki family for a week. Now back home, write them a thank-you letter: thank them, tell your best memory, and say what you plan to do."
+    },
+    "ja": "一週間ホームステイをした鈴木さんの家族に、お礼の手紙を書いてください。いちばんの思い出と、これからのことも書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "开头先表示感谢",
+        "写具体的照顾和最难忘的事",
+        "写以后的打算，用问候结尾"
+      ],
+      "en": [
+        "Begin by thanking them",
+        "Mention how they looked after you and your best memory",
+        "Say what you plan to do and close with good wishes"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "本当にありがとうございました",
+        "zh": "真的非常感谢",
+        "en": "thank you so much"
+      },
+      {
+        "ja": "〜てくださったので",
+        "zh": "因为您为我……",
+        "en": "because you kindly …"
+      },
+      {
+        "ja": "〜ことができました",
+        "zh": "得以……",
+        "en": "I was able to …"
+      },
+      {
+        "ja": "〜ても、〜つもりです",
+        "zh": "即使……也打算……",
+        "en": "even if/after …, I plan to …"
+      },
+      {
+        "ja": "お体に気をつけてください",
+        "zh": "请保重身体",
+        "en": "please take care of yourselves"
+      }
+    ],
+    "model": {
+      "ja": "鈴木さんのご家族へ\n一週間、本当にありがとうございました。\nみなさんが優しくしてくださったので、毎日楽しく過ごすことができました。お母さんの料理は、とてもおいしかったです。特に、みんなで行った夏祭りが一番の思い出です。\n国に帰っても、日本語の勉強を続けるつもりです。またいつか会いに行きたいです。\nお体に気をつけてください。\nリン",
+      "zh": "致铃木一家：\n这一个星期，真的非常感谢你们。\n因为大家对我很好，我每天都过得很开心。妈妈做的菜特别好吃。尤其是大家一起去的夏日祭典，是我最难忘的回忆。\n回国以后，我也打算继续学日语。希望有一天能再去看你们。\n请保重身体。\n林",
+      "en": "To the Suzuki family,\nThank you so much for the week I spent with you.\nBecause you were all so kind to me, I was able to enjoy every day. Your mother's cooking was delicious. Above all, the summer festival we all went to is my best memory.\nEven now that I am back home, I plan to keep studying Japanese. I hope to come and see you again someday.\nPlease take care of yourselves.\nLin"
+    },
+    "note": {
+      "zh": "感谢信的顺序：感谢 → 具体的事 → 以后的打算 → 问候；用「〜てくださった」表示对方为自己做的事，语气更有礼貌。",
+      "en": "Thanks, then concrete memories, then plans, then good wishes; 「〜てくださった」 for what they did for you keeps the tone respectful."
+    }
+  },
+  {
+    "id": "n4-w11",
+    "kind": "message",
+    "title": {
+      "zh": "给房产中介写邮件：想看房",
+      "en": "A mail to an estate agent: I'd like to see a room"
+    },
+    "task": {
+      "zh": "你在网上看到一间出租房的广告，想去看看。给中介写邮件：说明你的预算、希望离车站多远，以及你什么时候能去。",
+      "en": "You saw a room advertised online and want to see it. Write to the estate agent: give your budget, how far from the station you want to live, and when you can come."
+    },
+    "ja": "インターネットで部屋の広告を見ました。不動産屋にメールを書いてください。家賃、駅からの時間、いつ見に行けるかを書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "开头称呼对方，报上名字",
+        "说明看到的广告和自己的条件",
+        "问能不能去看房，礼貌结尾"
+      ],
+      "en": [
+        "Address the agent and give your name",
+        "Mention the advert and say what you are looking for",
+        "Ask if you may come to see it, and close politely"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜と申します",
+        "zh": "我叫……（谦让）",
+        "en": "my name is … (humble)"
+      },
+      {
+        "ja": "〜を探しています",
+        "zh": "正在找……",
+        "en": "I am looking for …"
+      },
+      {
+        "ja": "〜まで",
+        "zh": "最多到……，……以内",
+        "en": "up to …"
+      },
+      {
+        "ja": "〜てみたいのですが",
+        "zh": "我想……看看",
+        "en": "I would like to …"
+      },
+      {
+        "ja": "〜てもいいでしょうか",
+        "zh": "可以……吗？",
+        "en": "may I …?"
+      },
+      {
+        "ja": "よろしくお願いいたします",
+        "zh": "拜托您了（郑重）",
+        "en": "thank you in advance (formal)"
+      }
+    ],
+    "model": {
+      "ja": "さくら不動産のご担当者様\nはじめまして。リンと申します。\nホームページで、南駅の近くの部屋の広告を見ました。家賃は六万円までで、駅から歩いて十分ぐらいの部屋を探しています。\nこの部屋をぜひ見てみたいのですが、今週の土曜日の午後に見に行ってもいいでしょうか。\nよろしくお願いいたします。\nリン",
+      "zh": "樱花房产负责人：\n您好，初次联系。我叫林。\n我在网站上看到了南站附近一间房的广告。我在找房租六万日元以内、离车站步行十分钟左右的房子。\n我很想去看看这间房，这周六下午可以去看吗？\n拜托您了。\n林",
+      "en": "Dear Sakura Real Estate,\nThis is my first message. My name is Lin.\nI saw an advert on your website for a room near Minami Station. I am looking for a room with a rent of up to 60,000 yen, about ten minutes' walk from the station.\nI would really like to see this room. Would it be all right to come on Saturday afternoon this week?\nThank you in advance.\nLin"
+    },
+    "note": {
+      "zh": "第一次给陌生人写邮件：称呼「ご担当者様」，用「〜と申します」自我介绍，条件写成具体数字，请求用「〜てもいいでしょうか」。",
+      "en": "A first mail to a stranger: address it to 「ご担当者様」, introduce yourself with 「〜と申します」, give your needs as plain figures, and ask with 「〜てもいいでしょうか」."
+    }
+  },
+  {
+    "id": "n4-w12",
+    "kind": "message",
+    "title": {
+      "zh": "告诉老师作业要晚交",
+      "en": "Tell your teacher the homework will be late"
+    },
+    "task": {
+      "zh": "你没法按时交作业。给佐藤老师写邮件：道歉，说明原因，并说什么时候交。",
+      "en": "You cannot hand in your homework on time. Write to Mr Sato: apologise, give the reason, and say when you will hand it in."
+    },
+    "ja": "宿題を期限までに出すことができません。佐藤先生にメールを書いてください。謝って、理由と、いつ出すかを書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "先道歉，说作业来不及交",
+        "简单说明原因",
+        "说清楚什么时候交，请老师等一下"
+      ],
+      "en": [
+        "Apologise and say the homework will be late",
+        "Give the reason briefly",
+        "Say when you will hand it in and ask the teacher to wait"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "申し訳ありませんが、〜",
+        "zh": "非常抱歉，……",
+        "en": "I'm very sorry, but …"
+      },
+      {
+        "ja": "〜てしまいました",
+        "zh": "（不小心）……了",
+        "en": "… (unfortunately) happened"
+      },
+      {
+        "ja": "〜までに",
+        "zh": "在……之前",
+        "en": "by …"
+      },
+      {
+        "ja": "〜ので、〜ていただけないでしょうか",
+        "zh": "因为……，能不能请您……",
+        "en": "since …, could you possibly …?"
+      },
+      {
+        "ja": "ご迷惑をおかけして",
+        "zh": "给您添麻烦了",
+        "en": "I'm sorry for the trouble"
+      }
+    ],
+    "model": {
+      "ja": "佐藤先生\nこんにちは。リンです。\n申し訳ありませんが、明日までのレポートが間に合わなくなってしまいました。昨日パソコンが壊れて、書いたものが全部消えてしまったからです。\n金曜日までには必ず出しますので、待っていただけないでしょうか。\nご迷惑をおかけして、すみません。\nリン",
+      "zh": "佐藤老师：\n您好。我是林。\n非常抱歉，明天要交的报告我来不及完成了。因为昨天电脑坏了，写好的内容全都没有了。\n我周五之前一定交，能不能请您等一等？\n给您添麻烦了，对不起。\n林",
+      "en": "Mr Sato,\nHello. This is Lin.\nI'm very sorry, but I will not be able to finish the report due tomorrow. My computer broke yesterday and everything I had written was lost.\nI will definitely hand it in by Friday. Could you possibly wait until then?\nI'm sorry for the trouble.\nLin"
+    },
+    "note": {
+      "zh": "先道歉再说原因，原因一句话说清楚；最重要的是给出确定的新日期（「〜までには必ず」），老师才容易答应。",
+      "en": "Apologise first, give the reason in one sentence, and above all name a firm new date (「〜までには必ず」) so the teacher can say yes."
+    }
+  },
+  {
+    "id": "n4-w13",
+    "kind": "message",
+    "title": {
+      "zh": "应聘打工的邮件",
+      "en": "Applying for a part-time job"
+    },
+    "task": {
+      "zh": "你看到一家餐馆在招打工的人。给店里写邮件应聘：介绍自己，写能上班的日子和时间，以及你的日语水平。",
+      "en": "You saw that a restaurant is looking for part-time staff. Write to apply: say who you are, which days and hours you can work, and how good your Japanese is."
+    },
+    "ja": "アルバイトの募集を見ました。お店にメールを書いてください。自分のこと、働ける日と時間、日本語のレベルを書いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "说明在哪里看到招聘、自己是谁",
+        "写能上班的日子和时间",
+        "写日语水平，请求面试"
+      ],
+      "en": [
+        "Say where you saw the ad and who you are",
+        "Give the days and hours you can work",
+        "Describe your Japanese and ask for an interview"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜を見て、メールしました",
+        "zh": "看到……后给您写了邮件",
+        "en": "I saw … and am writing to you"
+      },
+      {
+        "ja": "〜ことができます",
+        "zh": "能……",
+        "en": "I can …"
+      },
+      {
+        "ja": "〜から〜まで",
+        "zh": "从……到……",
+        "en": "from … to …"
+      },
+      {
+        "ja": "〜に合格しました",
+        "zh": "通过了……",
+        "en": "I passed …"
+      },
+      {
+        "ja": "〜ていただけないでしょうか",
+        "zh": "能不能请您……",
+        "en": "could you possibly …?"
+      }
+    ],
+    "model": {
+      "ja": "ひまわり食堂のご担当者様\nはじめまして。リンと申します。店の前のアルバイト募集のお知らせを見て、メールしました。\n今、日本語学校の学生です。月曜日と水曜日は夕方五時から十時まで、土曜日は一日働くことができます。\n日本語はN4に合格して、簡単な会話ならできます。\n面接をしていただけないでしょうか。\nよろしくお願いいたします。\nリン",
+      "zh": "向日葵食堂负责人：\n您好，初次联系。我叫林。看到店门口的招聘启事，给您写了这封邮件。\n我现在是日语学校的学生。周一和周三傍晚五点到十点，以及周六全天都可以上班。\n我的日语通过了N4，简单的对话没有问题。\n能不能请您给我安排一次面试？\n拜托您了。\n林",
+      "en": "Dear Himawari Diner,\nThis is my first message. My name is Lin. I saw the notice for part-time staff in front of your restaurant and am writing to you.\nI am now a student at a Japanese language school. I can work on Mondays and Wednesdays from five to ten in the evening, and all day on Saturdays.\nI have passed N4, so I can manage simple conversations.\nCould you possibly give me an interview?\nThank you in advance.\nLin"
+    },
+    "note": {
+      "zh": "应聘邮件要让店长一眼看清：能上班的时间写成具体的星期和钟点，日语水平用考试级别说明，最后主动请求面谈。",
+      "en": "Make it easy to read at a glance: working hours as exact days and times, your Japanese as a test level, and a clear request for an interview at the end."
+    }
+  },
+  {
+    "id": "n4-w14",
+    "kind": "message",
+    "title": {
+      "zh": "向日语学校咨询课程",
+      "en": "Asking a language school about a course"
+    },
+    "task": {
+      "zh": "你想去日本的日语学校学习。给学校写邮件询问：课程什么时候开始、学费多少、需要哪些材料。",
+      "en": "You want to study at a Japanese language school in Japan. Write to the school and ask when the course starts, how much it costs and which papers you need."
+    },
+    "ja": "日本の日本語学校で勉強したいです。学校にメールを書いて、コースがいつ始まるか、学費はいくらか、どんな書類が必要かを聞いてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "自我介绍，说明想学习",
+        "把三个问题分条写清楚",
+        "礼貌地请对方回复"
+      ],
+      "en": [
+        "Introduce yourself and say you want to study there",
+        "List the three questions clearly",
+        "Politely ask for a reply"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜と思っています",
+        "zh": "一直打算……，想……",
+        "en": "I am thinking of …"
+      },
+      {
+        "ja": "〜について、教えていただきたいことがあります",
+        "zh": "关于……，有些事想请您告诉我",
+        "en": "there is something about … I'd like to ask"
+      },
+      {
+        "ja": "〜はいつですか／いくらですか",
+        "zh": "……是什么时候／多少钱？",
+        "en": "when is …? / how much is …?"
+      },
+      {
+        "ja": "〜とき、〜",
+        "zh": "……的时候，……",
+        "en": "when …, …"
+      },
+      {
+        "ja": "お忙しいところすみませんが",
+        "zh": "百忙之中打扰了",
+        "en": "sorry to trouble you when you are busy"
+      }
+    ],
+    "model": {
+      "ja": "あおば日本語学校のご担当者様\nはじめまして。中国に住んでいるワンと申します。来年、日本で勉強したいと思っています。\n一年コースについて、教えていただきたいことがあります。\n①次のコースはいつ始まりますか。\n②学費はいくらですか。\n③申し込むとき、どんな書類が必要ですか。\nお忙しいところすみませんが、よろしくお願いいたします。\nワン",
+      "zh": "青叶日语学校负责人：\n您好，初次联系。我姓王，住在中国。我打算明年去日本学习。\n关于一年制课程，有几件事想请教。\n①下一期课程什么时候开始？\n②学费是多少？\n③报名时需要哪些材料？\n百忙之中打扰了，拜托您了。\n王",
+      "en": "Dear Aoba Japanese Language School,\nThis is my first message. My name is Wang and I live in China. I am thinking of studying in Japan next year.\nThere are some things I would like to ask about the one-year course.\n① When does the next course start?\n② How much is the fee?\n③ What papers are needed to apply?\nSorry to trouble you when you are busy, and thank you in advance.\nWang"
+    },
+    "note": {
+      "zh": "问好几件事时，把问题编号分行写，对方容易一条一条回答；结尾「お忙しいところすみませんが」让请求更客气。",
+      "en": "When asking several things, number them on separate lines so they can be answered one by one; 「お忙しいところすみませんが」 at the end softens the request."
+    }
+  },
+  {
+    "id": "n4-w15",
+    "kind": "message",
+    "title": {
+      "zh": "给网店写邮件：收到的东西坏了",
+      "en": "A mail to an online shop: the item arrived broken"
+    },
+    "task": {
+      "zh": "你在网上买的东西寄到时是坏的。给网店写邮件：说明买了什么、坏在哪里，并请求换货。",
+      "en": "Something you bought online arrived broken. Write to the shop: say what you bought and what is wrong, and ask for an exchange."
+    },
+    "ja": "インターネットで買った物が、壊れて届きました。お店にメールを書いてください。何を買ったか、どう壊れていたかを書いて、交換をお願いしてください。",
+    "len": [
+      100,
+      160
+    ],
+    "points": {
+      "zh": [
+        "写清楚什么时候买了什么（订单号）",
+        "说明收到时的情况",
+        "请求换货，说明会发照片"
+      ],
+      "en": [
+        "Say when you bought what (with the order number)",
+        "Describe how it arrived",
+        "Ask for an exchange and say you will send a photo"
+      ]
+    },
+    "hints": [
+      {
+        "ja": "〜たのですが",
+        "zh": "……了，可是……",
+        "en": "I …, but …"
+      },
+      {
+        "ja": "〜たら、〜ていました",
+        "zh": "……一看，发现已经……了",
+        "en": "when I …, I found it was …"
+      },
+      {
+        "ja": "〜ので",
+        "zh": "因为……",
+        "en": "since …"
+      },
+      {
+        "ja": "〜と交換していただけないでしょうか",
+        "zh": "能不能请您换成……",
+        "en": "could you exchange it for …?"
+      },
+      {
+        "ja": "お返事をお待ちしております",
+        "zh": "期待您的回复（郑重）",
+        "en": "I look forward to your reply (formal)"
+      }
+    ],
+    "model": {
+      "ja": "はなまるショップのご担当者様\nはじめまして。リンと申します。\n十二月十日に、白いコーヒーカップを二つ注文しました。注文番号は12345です。昨日届いたのですが、箱を開けたら、一つが割れていました。\n写真を送りますので、新しいものと交換していただけないでしょうか。\nお返事をお待ちしております。\nリン",
+      "zh": "花丸商店负责人：\n您好，初次联系。我叫林。\n我在十二月十日订购了两个白色咖啡杯，订单号是12345。昨天收到了，可是打开箱子一看，有一个已经碎了。\n我会把照片发给您，能不能给我换一个新的？\n期待您的回复。\n林",
+      "en": "Dear Hanamaru Shop,\nThis is my first message. My name is Lin.\nOn 10 December I ordered two white coffee cups. The order number is 12345. They arrived yesterday, but when I opened the box, one of them was broken.\nI will send you a photo. Could you exchange it for a new one?\nI look forward to your reply.\nLin"
+    },
+    "note": {
+      "zh": "投诉邮件不用生气的语气：先写事实（日期、商品、订单号、坏的情况），再用「〜ていただけないでしょうか」提出具体的要求。",
+      "en": "No angry tone: give the facts first (date, item, order number, damage), then make one concrete request with 「〜ていただけないでしょうか」."
+    }
+  }
+]
