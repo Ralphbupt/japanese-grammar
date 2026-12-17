@@ -19,6 +19,12 @@
  * their ids (4th and 5th item) — played from data-audio + id + '.mp3'; the word is read by itself
  * when its card shows the reading (switch 自动朗读, localStorage jp_wl_auto = '0' for off).
  * GA wl_audio {k: w|x, auto} / wl_auto {on}.
+ * Review and recall are four-option questions (pick the meaning); only a right answer counts
+ * as remembered (owner, 2026-12-18: the answer decides, no self-judging). The wrong meanings
+ * come from the same level and part of speech, never one that shares a sense with the answer.
+ * On Chinese pages a word with kanji is asked by its reading (and its sound): the characters
+ * would give the meaning away. After the answer the card shows the word in full; 不认识 counts
+ * as missed. GA word_grade {g, via, step, ok, q: k|w}.
  * GA wl_view {n, l, k} / wl_start {how, rev, fresh} / wl_known {n} / wl_finish {rev, fresh, min} /
  * wl_stop {step} / wl_pace {n} / wl_unit {u} / wl_word / wl_search; word_grade via = level. */
 (function () {
@@ -141,10 +147,58 @@
   }
   function back(x) { return '<p class="wl-cm">' + esc(x.m) + '</p>' + more(x); }
 
+  // ---- four options ----
+  function gloss(m) { return String(m || '').replace(/^\s*[（(][^）)]*[）)]\s*/, ''); }
+  function pos(m) { var a = /^\s*[（(]([^）)]*)[）)]/.exec(m || ''); return a ? a[1] : ''; }
+  function senses(m) { return gloss(m).toLowerCase().split(/[；;，,、\/]/).map(function (x) { return x.replace(/（[^）]*）|\([^)]*\)/g, '').replace(/^to\s+/, '').replace(/的$/, '').trim(); }).filter(Boolean); }
+  function mix(xs) { for (var i = xs.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), y = xs[i]; xs[i] = xs[j]; xs[j] = y; } return xs; }
+  function hasKanji(w) { return /[\u3400-\u9fff\u3005]/.test(w); }
+  // asked by its reading ('k') or as written ('w')
+  function qKind(x) { return !EN && hasKanji(x.w) && x.r && x.r !== x.w ? 'k' : 'w'; }
+  function options(x) {
+    var mine = senses(x.m), p = pos(x.m), same = [], other = [], near = {};
+    (R.learn || []).concat(R.rev || []).forEach(function (y) { near[y.w] = 1; });
+    var clash = function (a) { return mine.some(function (b) { return a === b || (a.length > 1 && b.length > 1 && (a.indexOf(b) >= 0 || b.indexOf(a) >= 0)); }); };
+    uniq(WD.filter(Boolean)).forEach(function (y) {
+      if (y.w === x.w || y.r === x.r || !gloss(y.m) || senses(y.m).some(clash)) return;
+      (pos(y.m) === p ? same : other).push(y);
+    });
+    mix(same); mix(other);
+    // up to two of this round's other words first: telling them apart is the point
+    var fromRound = same.filter(function (y) { return near[y.w]; }).slice(0, 2), picks = [], seen = {};
+    seen[gloss(x.m)] = 1;
+    fromRound.concat(same, other).forEach(function (y) { var g = gloss(y.m); if (picks.length < 3 && !seen[g]) { seen[g] = 1; picks.push({ m: g }); } });
+    picks.push({ m: gloss(x.m), ok: 1 });
+    return mix(picks);
+  }
+  function choiceCard(x, s) {
+    var list = s === 'rev' ? R.rev : R.q, kq = qKind(x), key = s + ':' + R.i, k = (live(x.w) || {}).k || 0;
+    if (R.ck !== key) { R.ck = key; R.opts = options(x); R.ans = null; }
+    var h = head(R.i + 1, list.length) + '<div class="wl-c wl-cq">';
+    if (!R.ans) {
+      h += '<p class="wl-cw" lang="ja">' + esc(kq === 'k' ? x.r : x.w) + (kq === 'k' || !hasKanji(x.w) ? wordAu(x) : '') + '</p>' +
+        '<p class="wl-mut">' + (kq === 'k' ? t('听读音，选出它的意思', 'Pick the meaning') : t('选出它的意思', 'Pick the meaning')) + '</p><ol class="wl-opts">' +
+        R.opts.map(function (o, i) { return '<li><button type="button" data-act="pick" data-o="' + i + '"><kbd>' + 'ABCD'.charAt(i) + '</kbd><span>' + esc(o.m) + '</span></button></li>'; }).join('') +
+        '</ol><p class="wl-qx"><button type="button" class="wl-link" data-act="pick" data-o="-1">' + t('不认识，看答案', 'I don’t know: show it') + '</button></p>';
+    } else {
+      var ok = R.ans.ok, mine = R.ans.o >= 0 ? R.opts[R.ans.o].m : '';
+      h += '<p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + wordAu(x) + '</p>' +
+        '<p class="wl-v ' + (ok ? 'wl-vok' : 'wl-vno') + '">' + (ok ? '✓ ' + t('答对了', 'Correct') : mine ? '✗ ' + t('你选的是：', 'You picked: ') + esc(mine) : t('记一下这个词', 'Take a look at this one')) + '</p>' + back(x) +
+        '<div class="wl-ca"><button type="button" class="wl-btn wl-main wl-big" data-act="grade" data-g="' + (ok ? 1 : 0) + '">' + t('下一个', 'Next') + '<small>' +
+        (s === 'rev' ? (ok ? (k >= WIV.length ? t('掌握', 'learned') : t(WIV[k] + ' 天后复习', 'again in ' + WIV[k] + ' d')) : t('明天再来', 'again tomorrow')) : (ok ? t('明天复习', 'review tomorrow') : t('这一轮最后再来', 'again at the end'))) +
+        '</small></button></div>' + (ok && s === 'rev' ? '<p class="wl-qx"><button type="button" class="wl-link" data-act="grade" data-g="2">' + t('太简单，不再出现', 'Too easy: no more') + '</button></p>' : '');
+    }
+    return h + '</div>';
+  }
+  function pick(o) {
+    if (!R || R.ans || !R.opts) return;
+    R.ans = { o: o, ok: o >= 0 && !!R.opts[o].ok }; draw();
+  }
+
   // ---- a session ----
   function start(how, rev, fresh) {
     if (!rev.length && !fresh.length) return;
-    R = { how: how, rev: rev.slice(), fresh: fresh, learn: [], q: [], step: rev.length ? 'rev' : 'pre', i: 0, flip: false, again: {}, known: {}, nRev: rev.length, nNew: 0, nKnown: 0, t0: Date.now() };
+    R = { how: how, rev: rev.slice(), fresh: fresh, learn: [], q: [], step: rev.length ? 'rev' : 'pre', i: 0, again: {}, known: {}, nRev: rev.length, nNew: 0, nKnown: 0, t0: Date.now() };
     ev('wl_start', { how: how, rev: rev.length, fresh: fresh.length });
     box.classList.add('wl-running'); run.hidden = false; run.innerHTML = '<p class="wl-mut">…</p>';
     chunks(rev.concat(fresh), function () { if (R) draw(true); });
@@ -162,13 +216,9 @@
   function draw(toTop) {
     var h = '', x, s = R.step;
     if (s === 'rev') {
-      if (R.i >= R.rev.length) { R.step = R.fresh.length ? 'pre' : 'end'; R.i = 0; R.flip = false; return draw(true); }
+      if (R.i >= R.rev.length) { R.step = R.fresh.length ? 'pre' : 'end'; R.i = 0; return draw(true); }
       x = R.rev[R.i]; var k = (live(x.w) || {}).k || 0;
-      h = head(R.i + 1, R.rev.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + (R.flip ? ruby(x.w, x.r) + wordAu(x) : esc(x.w)) + '</p>' + (!R.flip
-        ? '<p><button type="button" class="wl-btn wl-main wl-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wl-mut">' + t('先想想读音和意思', 'Recall the reading and meaning first') + '</p>'
-        : back(x) + '<div class="wl-ca"><button type="button" class="wl-btn" data-act="grade" data-g="0">' + t('忘了', 'Forgot') + '<small>' + t('明天', 'tomorrow') + '</small></button>' +
-          '<button type="button" class="wl-btn wl-main" data-act="grade" data-g="1">' + t('记得', 'Remembered') + '<small>' + (k >= WIV.length ? t('掌握', 'learned') : t(WIV[k] + ' 天后', 'in ' + WIV[k] + ' d')) + '</small></button>' +
-          '<button type="button" class="wl-btn" data-act="grade" data-g="2">' + t('太简单', 'Too easy') + '<small>' + t('不再出现', 'no more') + '</small></button></div>') + '</div>';
+      h = choiceCard(x, s);
     } else if (s === 'pre') {
       h = head() + '<div class="wl-c wl-cpre"><p class="wl-ph">' + t('今天的 ' + R.fresh.length + ' 个新词', 'Today’s ' + R.fresh.length + ' new words') + '</p><p class="wl-mut">' + t('已经会的点一下划掉，不用再学。', 'Tap the ones you already know; they are skipped.') + '</p><ul class="wl-pre">' +
         R.fresh.map(function (x) { return '<li><button type="button" data-act="know" data-i="' + x.i + '" aria-pressed="' + (!!R.known[x.i]) + '"><b lang="ja">' + esc(x.w) + '</b><i lang="ja">' + (x.r !== x.w ? esc(x.r) : '') + '</i><span>' + esc(x.m) + '</span><em>' + t('会了', 'Know it') + '</em></button></li>'; }).join('') +
@@ -180,10 +230,7 @@
     } else if (s === 'test') {
       if (R.i >= R.q.length) { R.step = 'end'; return draw(true); }
       x = R.q[R.i];
-      h = head(R.i + 1, R.q.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + (R.flip ? ruby(x.w, x.r) + wordAu(x) : esc(x.w)) + '</p>' + (!R.flip
-        ? '<p><button type="button" class="wl-btn wl-main wl-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wl-mut">' + t('不看提示，想想读音和意思', 'No hints: recall the reading and meaning') + '</p>'
-        : back(x) + '<div class="wl-ca"><button type="button" class="wl-btn" data-act="grade" data-g="0">' + t('没想起来', 'Missed it') + '<small>' + t('这一轮最后再来', 'again at the end') + '</small></button>' +
-          '<button type="button" class="wl-btn wl-main" data-act="grade" data-g="1">' + t('想起来了', 'Got it') + '<small>' + t('明天复习', 'review tomorrow') + '</small></button></div>') + '</div>';
+      h = choiceCard(x, s);
     } else {
       var min = Math.max(1, Math.round((Date.now() - R.t0) / 6e4)), left = freshList(1).length;
       if (!R.ended) { R.ended = 1; ev('wl_finish', { how: R.how, rev: R.nRev, fresh: R.nNew, known: R.nKnown, min: min }); }
@@ -194,8 +241,9 @@
     }
     run.innerHTML = h;
     // the word is read once when its card first shows the reading
-    var sk = s + ':' + R.i + ':' + (R.flip ? 1 : 0);
-    if (x && (s === 'learn' || ((s === 'rev' || s === 'test') && R.flip)) && R.said !== sk) { R.said = sk; autoPlay(x); }
+    // (a question asked by its reading, or a kana word, is read with the question)
+    var early = x && (qKind(x) === 'k' || !hasKanji(x.w)), sk = s + ':' + R.i + ':' + (R.ans ? 'a' : 'q');
+    if (x && (s === 'learn' || ((s === 'rev' || s === 'test') && (R.ans ? !early : early))) && R.said !== sk) { R.said = sk; autoPlay(x); }
     if (toTop) { var y = run.getBoundingClientRect().top; if (y < 0 || y > innerHeight / 3) window.scrollTo(0, Math.max(0, scrollY + y - 70)); }
   }
   function preLabel() { var n = R.fresh.length - Object.keys(R.known).length; return n ? t('开始学这 ' + n + ' 个', 'Learn these ' + n) : t('都会了，下一步', 'I know them all'); }
@@ -204,7 +252,7 @@
     kn.forEach(function (x) { setWord(x.w, { ok: 1 }); });
     R.nKnown = kn.length; if (kn.length) { dayN(kn.length); ev('wl_known', { n: kn.length }); }   // they are part of the day's share
     R.learn = R.fresh.filter(function (x) { return !R.known[x.i]; });
-    R.step = R.learn.length ? 'learn' : 'end'; R.i = 0; R.flip = false;
+    R.step = R.learn.length ? 'learn' : 'end'; R.i = 0;
     if (R.learn.length) seen(R.learn[0]);
     draw(true);
   }
@@ -213,7 +261,7 @@
   function seen(x) { if (!live(x.w)) { setWord(x.w, { k: 0, due: Date.now() }); R.nNew++; dayN(1); } }
   function next() {
     if (++R.i < R.learn.length) { seen(R.learn[R.i]); return draw(true); }
-    R.q = R.learn.slice().sort(function () { return Math.random() - 0.5; }); R.step = 'test'; R.i = 0; R.flip = false; draw(true);
+    R.q = R.learn.slice().sort(function () { return Math.random() - 0.5; }); R.step = 'test'; R.i = 0; draw(true);
   }
   function grade(g) {
     var x = (R.step === 'rev' ? R.rev : R.q)[R.i], e = live(x.w) || {}, k = e.k || 0, now = Date.now();
@@ -223,8 +271,8 @@
       else setWord(x.w, { k: k + 1, due: now + WIV[k] * DAY });
     } else if (g === 0) { R.q.push(x); R.again[x.w] = 1; }
     else setWord(x.w, R.again[x.w] ? { k: 0, due: now + DAY } : { k: 1, due: now + WIV[0] * DAY });
-    ev('word_grade', { g: g, via: 'level', step: R.step });
-    R.i++; R.flip = false; draw();
+    ev('word_grade', { g: g, via: 'level', step: R.step, ok: R.ans && R.ans.ok ? 1 : 0, q: qKind(x) });
+    R.i++; R.ans = null; R.ck = ''; draw();
   }
 
   // ---- search ----
@@ -268,7 +316,7 @@
       else if (a === 'auto') { var on = !autoOn(); try { localStorage.setItem('jp_wl_auto', on ? '1' : '0'); } catch (x2) {} b.setAttribute('aria-pressed', on); if (!on && player) player.pause(); ev('wl_auto', { on: on ? 1 : 0 }); }
       else if (a === 'stop') stop();
       else if (a === 'done') stop(true);
-      else if (a === 'flip') { R.flip = true; draw(); }
+      else if (a === 'pick') pick(+b.getAttribute('data-o'));
       else if (a === 'grade') grade(+b.getAttribute('data-g'));
       else if (a === 'know') { var i = b.getAttribute('data-i'); if (R.known[i]) delete R.known[i]; else R.known[i] = 1; b.setAttribute('aria-pressed', !!R.known[i]); run.querySelector('[data-act="learn"]').textContent = preLabel(); }
       else if (a === 'learn') toLearn();
@@ -280,11 +328,16 @@
   });
   document.addEventListener('keydown', function (e) {
     if (!R || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
-    var sp = e.code === 'Space' || e.key === 'Enter', s = R.step;
-    if ((s === 'rev' || s === 'test') && !R.flip && sp) { e.preventDefault(); R.flip = true; draw(); }
-    else if ((s === 'rev' || s === 'test') && R.flip && /^[123]$/.test(e.key) && (s === 'rev' || e.key !== '3')) { e.preventDefault(); grade(+e.key - 1); }
-    else if (s === 'learn' && sp) { e.preventDefault(); next(); }
-    else if ((e.key === 'p' || e.key === 'P') && (s === 'learn' || R.flip)) { var pb = run.querySelector('.wl-cw .wl-au'); if (pb) { e.preventDefault(); pb.click(); } }
+    var sp = e.code === 'Space' || e.key === 'Enter', s = R.step, ci = '1234abcd'.indexOf(e.key.toLowerCase());
+    if (s === 'rev' || s === 'test') {
+      if (!R.ans && ci >= 0 && R.opts && R.opts[ci % 4]) { e.preventDefault(); pick(ci % 4); }
+      else if (R.ans && sp) { e.preventDefault(); grade(R.ans.ok ? 1 : 0); }
+      else if ((e.key === 'p' || e.key === 'P')) { var pb0 = run.querySelector('.wl-cw .wl-au'); if (pb0) { e.preventDefault(); pb0.click(); } }
+      else if (e.key === 'Escape') stop();
+      return;
+    }
+    if (s === 'learn' && sp) { e.preventDefault(); next(); }
+    else if (e.key === 'p' || e.key === 'P') { var pb = run.querySelector('.wl-cw .wl-au'); if (pb) { e.preventDefault(); pb.click(); } }
     else if (e.key === 'Escape') stop();
   });
   // one group open at a time; an opened group gets its button
