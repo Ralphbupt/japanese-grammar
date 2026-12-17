@@ -3275,7 +3275,7 @@ async function main() {
   const sbChips = (nav, list) => `<div class="sb-chips sb-row">${list.map(([href, zh, en]) => `<a data-nav="${nav}" href="${SITE_PATH}${href}/"><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`).join("")}</div>`;
   sidebarHtml.unshift(
     sbSec("我的", "My study"),
-    sbChips("mine", [["progress", "我的进度", "Progress"], ["words", "生词本", "Word list"], ["my-grammar", "语法卡", "Grammar cards"], ["review", "错题复习", "Mistakes"]]),
+    sbChips("mine", [["progress", "我的进度", "Progress"], ["review", "今日复习", "Review"], ["words", "生词本", "Word list"], ["my-grammar", "语法卡", "Grammar cards"]]),
     sbSec("选级别", "Your level"),
     `<div class="sb-tabs">${["N5", "N4", "N3", "N2", "N1"].map((L) => `<button type="button" data-lv="${L}" aria-pressed="false">${L}</button>`).join("")}</div>`,
     `<a class="sb-today" data-nav="today" href="${SITE_PATH}n5-practice/"><span><b><span class="lang-zh">综合练习</span><span class="lang-en">Mixed practice</span></b><small><span class="lang-zh">各种题型混着做</span><span class="lang-en">All question types</span></small></span><span class="sb-go">›</span></a>`);
@@ -6814,7 +6814,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     }
     const levelsSrc = writeQuizData("word-levels.json", levels);
     // The 复习 pages' tab bar: 错题 | 生词本 | 语法卡, the current one filled.
-    const wbSwitch = (cur, en) => `<nav class="wb-switch" aria-label="${en ? "Review" : "复习"}">${[["progress", `<svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6M12 21V9M19 21V3"/></svg>`, en ? "Progress" : "进度"], ["review", "✍", en ? "Mistakes" : "错题"], ["words", "📖", en ? "Word list" : "生词本"], ["my-grammar", "🗂", en ? "Grammar cards" : "语法卡"], ...(NOTES_SRC ? [["my-notes", "✎", en ? "Notes" : "笔记"]] : [])].map(([id, ico, l]) =>
+    const wbSwitch = (cur, en) => `<nav class="wb-switch" aria-label="${en ? "Review" : "复习"}">${[["progress", `<svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6M12 21V9M19 21V3"/></svg>`, en ? "Progress" : "进度"], ["review", "✍", en ? "Today" : "今日复习"], ["words", "📖", en ? "Word list" : "生词本"], ["my-grammar", "🗂", en ? "Grammar cards" : "语法卡"], ...(NOTES_SRC ? [["my-notes", "✎", en ? "Notes" : "笔记"]] : [])].map(([id, ico, l]) =>
       id === cur ? `<b aria-current="page"><span aria-hidden="true">${ico}</span>${l}</b>` : `<a href="${SITE_PATH}${en ? "" : "zh/"}${id}/"><span aria-hidden="true">${ico}</span>${l}</a>`).join("")}</nav>`;
     const WB_JS = fs.readFileSync(path.join(__dirname, "site", "words.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "words.js"), WB_JS, "utf-8");
@@ -6823,7 +6823,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 .wb-switch{display:inline-flex;flex-wrap:wrap;max-width:100%;box-sizing:border-box;gap:4px;margin:1.2rem 0 .2rem;padding:4px;border:1px solid var(--border);border-radius:14px;background:var(--card-bg)}
 .wb-switch a,.wb-switch b{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.5rem;border-radius:10px;font-size:1.05rem;font-weight:600;text-decoration:none;color:var(--ui)}
 .wb-switch b{background:var(--ui);color:var(--ui-on)}.wb-switch a:hover{background:var(--ui-soft)}.wb-switch small{font-weight:400;opacity:.75;font-size:.8em}
-@media (max-width:1280px){.wb-switch a,.wb-switch b{padding:.55rem .8rem;font-size:.95rem;white-space:nowrap}}@media (max-width:600px){.wb-switch{display:flex;flex-wrap:nowrap}.wb-switch a,.wb-switch b{flex:1 1 auto;justify-content:center;padding:.55rem .3rem;font-size:.95rem;white-space:nowrap}.wb-switch span{display:none}}.wb-switch .ico{color:inherit;margin:0}.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
+@media (max-width:1280px){.wb-switch a,.wb-switch b{padding:.55rem .8rem;font-size:.95rem;white-space:nowrap}}@media (max-width:600px){.wb-switch{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.wb-switch::-webkit-scrollbar{display:none}.wb-switch a,.wb-switch b{flex:1 1 auto;justify-content:center;padding:.55rem .3rem;font-size:.95rem;white-space:nowrap}.wb-switch span{display:none}}.wb-switch .ico{color:inherit;margin:0}.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
 .wb-sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem .9rem;border-radius:var(--radius);background:var(--chip-bg);margin:0 0 1rem}
 .wb-btn{font:inherit;font-size:.88rem;padding:.35rem .8rem;border-radius:8px;border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer;white-space:nowrap}.wb-primary{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-big{font-size:1.05rem;padding:.6rem 1.6rem}
 .wb-list{list-style:none;padding:0;margin:0}.wb-list li{display:grid;grid-template-columns:minmax(6rem,auto) 1fr auto;gap:.3rem 1rem;align-items:center;padding:.65rem .2rem;border-bottom:1px solid var(--border)}
@@ -7211,23 +7211,24 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       }, v, "", null), lang, localizedPageIds));
     }
 
-    // /review/: 复习 › 错题 — every level's review list (site/review.js); the
-    // questions are done on the practice pages (#review / #reviewlist).
+    // /review/: 今日复习 — words, grammar cards and missed questions due today in one run, then
+    // every level's review list (site/review.js); the questions are done on the practice pages
+    // (#today / #review / #reviewlist).
     const RV_JS = fs.readFileSync(path.join(__dirname, "site", "review.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "review.js"), RV_JS, "utf-8");
     const rvHash = require("crypto").createHash("md5").update(RV_JS).digest("hex").slice(0, 8);
     const rvMeta = {
-      en: { title: "Review — Your JLPT Mistakes, Word List and Grammar Cards", desc: "Everything to review on jpnotes.dev in one place: the practice questions you missed, by level and due date, plus your word list and grammar cards.", h1: "Review", crumb: "Review",
-        lead: "Questions you missed. Each comes back until you have it." },
-      zh: { title: "复习 - 错题、生词本、语法卡一页看完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法卡。", h1: "复习", crumb: "复习",
-        lead: "做错的题会隔几天再来一遍，直到真的会了。" },
+      en: { title: "Review — Your JLPT Mistakes, Word List and Grammar Cards", desc: "Everything to review on jpnotes.dev in one place: the practice questions you missed, by level and due date, plus your word list and grammar cards.", h1: "Today's review", crumb: "Review",
+        lead: "Words, grammar cards and missed questions due today, in one run." },
+      zh: { title: "复习 - 错题、生词本、语法卡一页看完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法卡。", h1: "今日复习", crumb: "今日复习",
+        lead: "到期的生词、语法卡和错题，一次做完。" },
     };
-    const rvCss = `<style>.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
+    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-h{font-size:1.15rem;margin:0 0 .4rem}.td-h small{font-weight:400;color:var(--text-muted)}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("review", lang), m = rvMeta[lang.code];
       writeLangPage("review", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${rvCss}${wbSwitch("review", en)}<div id="rv-app"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
+        body: `${wbCss}${mgCss}${rvCss}${wbSwitch("review", en)}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));

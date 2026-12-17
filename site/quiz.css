@@ -690,3 +690,4 @@ body.quiz-busy .quiz-about { display: none; }
   .q-day .q-btn { width: 100%; justify-content: center; text-align: center; }
   .q-types .q-row-name small { display: block; }
 }
+a.q-btn { text-decoration: none; }

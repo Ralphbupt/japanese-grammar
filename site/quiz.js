@@ -182,6 +182,13 @@
       track('review_hub_go', { level: LEVEL, to: rh.slice(1) });
       return rh === '#review' ? startKind('review') : reviewList();
     }
+    // 今日复习 (/review/): this level's part of the day's share, kept in jp_today.
+    if (location.hash === '#today') {
+      history.replaceState(null, '', location.pathname);
+      track('review_hub_go', { level: LEVEL, to: 'today' });
+      if (S.session && S.session.kind === 'today' && (S.session.level || LEVEL) === LEVEL && S.session.i < S.session.ids.length) { resumed(); if (S.session) return ask(); }
+      return startKind('today');
+    }
     // ?play=chal / ?play=speed (a shared result, the practice home's entries):
     // straight into today's challenge or the sprint — on the level's practice
     // page, the only one with every kind of question.
@@ -875,7 +882,7 @@
     if (fv) rv.push('<button class="q-link" data-act="fav-list">' + t('收藏 ' + fv + ' 题', fv + ' saved') + '</button>');
     if (mfv) rv.push('<a href="' + location.pathname.replace(/-(practice|listening|reading|vocabulary|grammar)\/$/, '-mock-test/') + '">' + t('模拟题收藏 ' + mfv, mfv + ' saved in mock tests') + '</a>');
     // Right under the main button (2026-12-03): the second thing readers come back for.
-    if (rv.length) h += '<p class="q-revline"><span class="q-revline-k">' + t('复习', 'Review') + '</span>' + rv.join(' · ') + ' <a class="q-revline-go" href="/' + (EN ? '' : 'zh/') + 'review/">' + t('全部级别 ›', 'All levels ›') + '</a></p>';
+    if (rv.length) h += '<p class="q-revline"><span class="q-revline-k">' + t('复习', 'Review') + '</span>' + rv.join(' · ') + ' <a class="q-revline-go" href="/' + (EN ? '' : 'zh/') + 'review/">' + t('今日复习 ›', 'Today’s review ›') + '</a></p>';
     // Words due in the 生词本 (2026-12-01): readers save many words and rarely come
     // back to study them — one line here, where they already are, with the count.
     var wdue = wordsDue().length;
@@ -1082,6 +1089,28 @@
   // the one being answered), and every lookup is inside that question's block.
   var curs = null;
   function root() { return (cur && cur.root) || app; }
+  // ─── 今日复习 (site/review.js holds the day's share: jp_today) ───
+  // Question ids of the day's share not answered since it was made, per level;
+  // ids this level's bank no longer has are dropped.
+  function todayLeft() {
+    var P; try { P = JSON.parse(localStorage.getItem('jp_today')); } catch (e) {}
+    if (!P || P.d !== today() || !P.q) return null;
+    var out = {};
+    Object.keys(P.q).forEach(function (l) {
+      if (l === LEVEL && P.q[l].some(function (id) { return !Q[id]; })) {
+        P.q[l] = P.q[l].filter(function (id) { return Q[id]; });
+        try { localStorage.setItem('jp_today', JSON.stringify(P)); } catch (e) {}
+      }
+      var xs = P.q[l].filter(function (id) { return S.review[id] && lastT(id) * 1000 < P.at - 1000; });
+      if (xs.length) out[l] = xs;
+    });
+    return out;
+  }
+  function todayNext() {
+    var L = todayLeft() || {}, l = ['N5', 'N4', 'N3', 'N2', 'N1'].filter(function (x) { return x !== LEVEL && L[x]; })[0], b = EN ? '/' : '/zh/';
+    return l ? '<a class="q-btn q-btn-primary" href="' + b + l.toLowerCase() + '-practice/#today">' + t('接着做 ' + l + ' 的错题 · ' + L[l].length, 'On to ' + l + ' · ' + L[l].length) + ' →</a>'
+      : '<a class="q-btn q-btn-primary" href="' + b + 'review/">' + t('回到今日复习', 'Back to today’s review') + ' →</a>';
+  }
   function start(kind, list, label) {
     if (!list.length) return;
     list = orderHook(kind, list);
@@ -1789,7 +1818,7 @@
       h += '<p>' + t('全对！', 'All correct!') + '</p>';
     }
     h += '<div class="q-actions">' + (bad.length ? '<button class="q-btn" data-act="retry">' + t('重做错题', 'Redo the misses') + '</button>' : '') +
-      '<button class="q-btn q-btn-primary" data-act="again">' + (chal ? t('接着做今日练习', 'Go on with today’s practice') : t('再来一组', 'Another set')) + '</button>' +
+      (s.kind === 'today' ? todayNext() : '<button class="q-btn q-btn-primary" data-act="again">' + (chal ? t('接着做今日练习', 'Go on with today’s practice') : t('再来一组', 'Another set')) + '</button>') +
       (chal && spPool().length >= 8 ? '<button class="q-btn" data-act="sp-intro">⚡ ' + t('60 秒速答', '60-second sprint') + '</button>' : '') + '</div></div>';
     // After a set with listening in it, one quiet line pointing at the podcast's
     // episodes at this level (no pop-up, nothing in the way).
@@ -1838,6 +1867,11 @@
       var list = due().filter(mine).sort(function (a, b) { return S.review[a.id].due - S.review[b.id].due; });
       if (!list.length) list = inReview().filter(mine).sort(function (a, b) { return S.review[a.id].due - S.review[b.id].due; });
       start('review', arrange(list.slice(0, n)), k || '');   // the label carries the part into 再来一组
+    }
+    else if (kind === 'today') {
+      var tl = (todayLeft() || {})[LEVEL];
+      if (!tl) { location.replace((EN ? '/' : '/zh/') + 'review/'); return; }   // nothing left here
+      start('today', arrange(ALL.filter(function (q) { return tl.indexOf(q.id) >= 0; })));
     }
     else if (kind === 'fav') {
       // Seen longest ago first, so a long list comes round set by set.
