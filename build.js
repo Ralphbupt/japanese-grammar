@@ -42,7 +42,7 @@ const SB_KINDS = [
 const NEWS_RATE = { n5: 1.25, n4: 1.25, n3: 0.9, n2: 1, n1: 1.15 };
 const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1: "N3-N2" };
 // The sidebar (mock-up of 2026-12-17): the level on top, then what a reader does with it — 系统学习 (what
-// there is to read and hear), 专项练习 (questions) — then 个人复习, 学习进度, 学习工具, 设置. A row is one link or
+// there is to read and hear), 专项练习 (questions) — then 个人复习, 学习进度, 考试信息, 学习工具. Settings are the account button at the top right, not a row here. A row is one link or
 // several side by side: [href, zh, en, the other pages it stands for, the levels that have it].
 // SB_KINDS stays the list behind the tabs at the top of a skill's pages.
 const SB_LEARN = [
@@ -60,7 +60,7 @@ const SB_DRILL = [
   [["{l}-reading/", "阅读", "Reading"]],
   [["{l}-mock-test/", "模拟题", "Mock tests"]],
 ];
-const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, calendar, wrench, settings
+const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, calendar, wrench
   home: '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
   learn: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
   drill: '<path d="M6.5 6.5v11"/><path d="M17.5 6.5v11"/><path d="M3 9v6"/><path d="M21 9v6"/><path d="M6.5 12h11"/>',
@@ -68,7 +68,6 @@ const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-colu
   progress: '<path d="M6 20v-5"/><path d="M12 20V10"/><path d="M18 20V4"/>',
   exam: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
   tools: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
-  set: '<path d="M20 7h-9"/><path d="M14 17H5"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/>',
 };
 const sbIco = (k) => `<svg class="sb-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SB_ICO[k]}</svg>`;
 const sbTx = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
@@ -3345,8 +3344,7 @@ async function main() {
     `<button type="button" class="sb-h sb-tb" aria-expanded="false" aria-controls="sb-tools">${sbIco("tools")}${sbTx("学习工具", "Guides and tools")}<span class="nav-caret" aria-hidden="true">▸</span></button>
   <div id="sb-tools" hidden>
   ${tools.join("\n  ")}
-  </div>`,
-    `<button type="button" class="sb-h sb-set" data-open-settings>${sbIco("set")}${sbTx("设置", "Settings")}</button>`);
+  </div>`);
 
   // ─── Cross-link related grammar points between lessons ───
   // Build an index: grammar term → { lessonId, slug }
@@ -8363,7 +8361,7 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-tb .nav-caret { margin-left: auto; }
 #sidebar .sb-tb[aria-expanded="true"] .nav-caret { transform: rotate(90deg); }
 #sidebar .sb-panel + .sb-h, #sidebar .sb-panel ~ .sb-h { margin-top: .15rem; }
-#sidebar button.sb-set { margin-top: .7rem; margin-bottom: 1rem; color: var(--sidebar-text); font-weight: 600; }
+#sidebar #sb-tools, #sidebar .sb-tb[aria-expanded="false"] { margin-bottom: 1rem; }
 #sidebar .sb-m { display: flex; flex-wrap: wrap; align-items: baseline; padding: 0 0 0 2.75rem; color: var(--sidebar-text); font-size: .84rem; white-space: nowrap; }
 #sidebar .sb-m i { margin: 0; font-style: normal; opacity: .5; }
 #sidebar .sb-m .sb-k { padding: .3rem .25rem; border-radius: var(--radius-sm); }
