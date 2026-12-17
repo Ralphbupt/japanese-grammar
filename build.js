@@ -42,7 +42,7 @@ const SB_KINDS = [
 const NEWS_RATE = { n5: 1.25, n4: 1.25, n3: 0.9, n2: 1, n1: 1.15 };
 const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1: "N3-N2" };
 // The sidebar (mock-up of 2026-12-17): the level on top, then what a reader does with it — 系统学习 (what
-// there is to read and hear), 专项练习 (questions) — then 个人复习, 学习进度, 考试信息, 学习工具. Settings are the account button at the top right, not a row here. A row is one link or
+// there is to read and hear), 专项练习 (questions) — then 考试信息, 学习工具; 我的 (today’s review, missed / words / cards, progress) sits right under 首页. Settings are the account button at the top right, not a row here. A row is one link or
 // several side by side: [href, zh, en, the other pages it stands for, the levels that have it].
 // SB_KINDS stays the list behind the tabs at the top of a skill's pages.
 const SB_LEARN = [
@@ -3384,17 +3384,20 @@ async function main() {
   sidebarHtml.unshift(
     `<div class="sb-lvl"><button type="button" class="sb-lvb" aria-expanded="false" aria-controls="sb-lvs"><span><small>${sbTx("当前级别", "Your level")}</small><b>N5</b></span><span class="nav-caret" aria-hidden="true">▾</span></button>
   <div class="sb-tabs" id="sb-lvs" hidden>${HOME_PICK_LV.map(([L, zh, , en]) => `<button type="button" data-lv="${L}" aria-pressed="false"><b>${L}</b> ${sbTx(zh, en)}</button>`).join("")}</div></div>`,
-    `<a class="sb-h sb-home" data-nav="home" href="${SITE_PATH}">${sbIco("home")}${sbTx("首页", "Home")}</a>`);
+    `<a class="sb-h sb-home" data-nav="home" href="${SITE_PATH}">${sbIco("home")}${sbTx("首页", "Home")}</a>`,
+    // 我的: the reader's own things, right under Home (the owner, 12-18: first, and called 我的, not 个人复习)
+    sbHead("review", "我的", "Mine"),
+    sbRow("mine", [["review/", "今日复习", "Today’s review"]]),
+    sbRow("mine", [["review/#wrong", "错题本", "Missed questions"]]),
+    sbRow("mine", [["words/", "生词本", "Word list"]]),
+    sbRow("mine", [["my-grammar/", "语法卡", "Grammar cards"]]),
+    sbRow("mine", [["progress/", "学习进度", "Progress"]]));
   // 学习工具: closed until it is opened or the page is one of its own.
   // 考试信息 (dates, results, score calculator) has a row of its own: folded in here the owner did not find it.
   const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
   tools.push(`<a class="sb-link" data-nav="tools" data-p="ai-japanese-speaking-prompts" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
   if (NOTES_SRC) tools.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/">${sbTx("讨论区", "Discussion")}</a>`);
   sidebarHtml.push(
-    sbHead("review", "个人复习", "Review"),
-    sbRow("mine", [["review/", "今日复习", "Today’s review"]]),
-    sbRow("mine", [["review/#wrong", "错题", "Missed"], ["words/", "生词", "Words"], ["my-grammar/", "语法卡", "Cards"]]),
-    `<a class="sb-h sb-top" data-nav="mine" data-p="progress" href="${SITE_PATH}progress/">${sbIco("progress")}${sbTx("学习进度", "Progress")}</a>`,
     ...GUIDE_GROUPS.filter((g) => g.id === "exam").map((g) => `<a class="sb-h sb-top" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbIco("exam")}${sbTx(g.zh, g.en)}</a>`),
     `<button type="button" class="sb-h sb-tb" aria-expanded="false" aria-controls="sb-tools">${sbIco("tools")}${sbTx("学习工具", "Guides and tools")}<span class="nav-caret" aria-hidden="true">▸</span></button>
   <div id="sb-tools" hidden>
