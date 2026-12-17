@@ -79,9 +79,11 @@
     }
     return h;
   }
+  // a speaker that says the word (the click is handled in settings-modal.js)
+  function waBtn(k, r, sm) { return ' <button type="button" class="wa-btn' + (sm ? ' wa-sm' : '') + '" data-wa="' + esc(k) + '" data-war="' + esc(r || '') + '" data-wav="list" aria-label="' + t('听读音', 'Hear it') + '" title="' + t('听读音', 'Hear it') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>'; }
   function row(w, done) {
     var x = w.x;
-    return '<li><div class="wb-w" lang="ja">' + ruby(w.k, x.r) + '</div><div class="wb-m">' + esc(x.m || '') +
+    return '<li><div class="wb-w" lang="ja">' + ruby(w.k, x.r) + waBtn(w.k, x.r, 1) + '</div><div class="wb-m">' + esc(x.m || '') +
       '<div class="wb-meta">' + (w.lv !== 'other' ? '<span class="wb-lv">' + w.lv + '</span>' : '') + (done ? '' : t('下次复习：', 'Next review: ') + whenDue(x)) + '</div></div>' +
       '<span class="wb-acts">' + (done ? '<button type="button" class="wb-btn" data-act="back" data-k="' + esc(w.k) + '">' + t('放回在学', 'Learn again') + '</button>'
         : '<button type="button" class="wb-btn" data-act="ok" data-k="' + esc(w.k) + '">' + t('✓ 掌握了', '✓ Know it') + '</button>') +
@@ -102,7 +104,7 @@
         '<p><button type="button" class="wb-btn wb-primary" data-act="list">' + t('回生词本', 'Back to word list') + '</button></p></div>';
     } else {
       var k = WS.list[WS.i], x = ld().words[k] || {};
-      h += '<div class="wb-card"><p class="wb-card-w" lang="ja">' + (WS.flip ? ruby(k, x.r) : esc(k)) + '</p>';
+      h += '<div class="wb-card"><p class="wb-card-w" lang="ja">' + (WS.flip ? ruby(k, x.r) + waBtn(k, x.r).replace('data-wav="list"', 'data-wav="study"') : esc(k)) + '</p>';
       if (!WS.flip) h += '<p><button type="button" class="wb-btn wb-primary wb-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wb-muted">' + t('先想想读音和意思（空格键翻面）', 'Recall the reading and meaning first (space flips)') + '</p>';
       else h += '<p class="wb-card-m">' + esc(x.m || '') + '</p>' + (x.o ? '<p class="wb-muted wb-card-o">' + t('词源：', 'Origin: ') + esc(x.o) + '</p>' : '') + '<div class="wb-card-acts"><button type="button" class="wb-btn" data-act="grade" data-g="0">' + t('忘了', 'Forgot') + ' <kbd>1</kbd></button><button type="button" class="wb-btn wb-primary" data-act="grade" data-g="1">' + t('记得', 'Remembered') + ' <kbd>2</kbd></button><button type="button" class="wb-btn" data-act="grade" data-g="2">' + t('太简单', 'Too easy') + ' <kbd>3</kbd></button></div>';
       h += '</div>';
