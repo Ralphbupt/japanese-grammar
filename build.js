@@ -24,7 +24,7 @@ const GRAMMAR_DIRS = [
 const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
 // The browser extension's Chrome Web Store listing. Empty = not published yet: /extension/ is
 // built but noindex, out of the sitemap and the footer, and says so instead of an install button.
-const EXT_STORE_URL = "";
+const EXT_STORE_URL = "https://chromewebstore.google.com/detail/jpnotes-%E2%80%94-jlpt-hover-dict/bipgehdjloafaemgjnnlfakijddkbicd";
 // The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows are SB_LEARN / SB_DRILL below.
 const SB_KINDS = [
