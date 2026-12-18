@@ -236,8 +236,15 @@
       row.firstChild.appendChild(box2);
       tr.parentNode.insertBefore(row, tr.nextSibling);
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches) draw(box2.querySelector('.k-write'));
-      var r = box2.getBoundingClientRect();
-      if (!stay && (r.bottom > innerHeight || r.top < 0)) box2.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      // A fresh card: bring it into sight together with the chart's next row (what the reader goes on
+      // to), as far as that leaves the tapped row below the page's header.
+      if (!stay) {
+        var r = box2.getBoundingClientRect(), nx = row.nextElementSibling;
+        var head = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 64;
+        var dy = Math.min((nx ? nx.getBoundingClientRect().bottom : r.bottom) + 8 - innerHeight, tr.getBoundingClientRect().top - head - 6);
+        if (r.top < head) box2.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        else if (dy > 0) window.scrollBy({ top: dy, left: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+      }
     }
     if (curEl && curEl.classList.contains('kc')) { mark(curEl, false); curEl = sayBtn(); mark(curEl, true); }
     if (!seen[h]) { seen[h] = 1; ga('kana_card', { k: h, n: Object.keys(seen).length }); }
