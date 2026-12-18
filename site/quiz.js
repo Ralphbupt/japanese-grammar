@@ -527,7 +527,9 @@
   // ✎ 笔记 next to ☆ 收藏 (2026-11-24): the notes block at the foot of the
   // explanation got no clicks, so the entry sits where every reader looks. It
   // opens that block's editor (the notes script, notes.jpnotes.dev).
-  function noteBtn(q) { return /^[a-z0-9][a-z0-9-]{2,40}$/.test(q.id) ? '<button class="q-btn q-fav q-note" data-act="note" data-k="' + q.id + '" title="' + t('记笔记', 'Add a note') + '"><span aria-hidden="true">✎</span><span class="q-fav-l">' + t('笔记', 'Note') + '</span></button>' : ''; }
+  // No 笔记 button on a build without the notes script (the collaborator's preview): it had nothing to open.
+  var HAS_NOTES = !!document.querySelector('script[src*="/notes.js"]');
+  function noteBtn(q) { return HAS_NOTES && /^[a-z0-9][a-z0-9-]{2,40}$/.test(q.id) ? '<button class="q-btn q-fav q-note" data-act="note" data-k="' + q.id + '" title="' + t('记笔记', 'Add a note') + '"><span aria-hidden="true">✎</span><span class="q-fav-l">' + t('笔记', 'Note') + '</span></button>' : ''; }
   // 考考朋友: share this one question; the link opens it on its own (#q=<id>).
   function quizShareBtn(q) {
     if (!window.jpShare || !/^[a-z0-9][a-z0-9-]{2,40}$/.test(q.id)) return '';
