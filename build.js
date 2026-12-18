@@ -2185,45 +2185,54 @@ const KANA_CSS = `
 html[lang^="zh"] .kcard{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 .kcard [lang="ja"]{font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",sans-serif}
 .kc .sel,.kana-chart .kc.sel{outline:2px solid var(--ui);outline-offset:1px}
-.kcard{position:relative;margin:.2rem 0 .5rem;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.12);padding:1rem 1.2rem .6rem;text-align:left;font-size:1rem;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:1.6rem;align-items:start}
-.kcard>.kcard-nav{grid-column:1/-1}
-.kcard-r>h4:first-child{margin-top:.2rem}
-.kcard-x{position:absolute;top:.35rem;right:.5rem;font:inherit;font-size:1.4rem;line-height:1;border:0;background:none;color:var(--text-muted);cursor:pointer;padding:.3rem .5rem}
-.kcard-say:focus:not(:focus-visible),.kcard-x:focus:not(:focus-visible){outline:none}
-@media (max-width:640px){.kcard{display:block;padding:.9rem .9rem .5rem}.kcard-r>h4:first-child{margin-top:.7rem}}
-.kcard-top{display:flex;align-items:center;gap:.65rem;color:var(--text-muted);font-size:1.7rem;line-height:1.2}
-.kcard-top strong{color:var(--text);font-size:2rem;font-weight:500}
-.kcard-rom{font-size:1rem}
-.k-writing{display:flex;gap:.75rem}
-.k-write{font:inherit;color:var(--ui);font-size:.85rem;background:none;padding:0;border:none;cursor:pointer;min-width:0;flex:1;max-width:10rem}
-.k-write span{display:flex;background:var(--surface-2);border:1px solid var(--border);border-radius:9px;margin-bottom:.2rem;overflow:hidden}
-.k-write svg{min-width:0;width:100%;max-height:7rem;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.k-writing{display:flex;gap:.5rem}
+.k-write{position:relative;font:inherit;color:var(--ui);background:none;padding:0;border:none;cursor:pointer;min-width:0;flex:1;max-width:6rem}
+.k-write span{display:flex;background:var(--surface-2);border:1px solid var(--border);border-radius:9px;overflow:hidden}
+.k-write svg{min-width:0;width:100%;max-height:6rem;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.k-write i{position:absolute;right:.3rem;bottom:.15rem;font-style:normal;font-size:.8rem;line-height:1;opacity:.55}
+.k-write:hover i{opacity:1}
+.k-write:hover span{border-color:var(--ui)}
 .k-write .guides{stroke-dasharray:3 4;stroke-width:1;opacity:.28}
 .k-write .ink{stroke-dasharray:1;stroke-dashoffset:0}
-.k-word{display:grid;place-items:center;cursor:pointer;background:var(--surface-2);border:0;border-radius:50%;width:2.25rem;height:2.25rem;color:var(--ui);padding:0}
-.k-word svg{width:1.15rem;height:1.15rem}
+.k-word{display:grid;place-items:center;cursor:pointer;background:var(--surface-2);border:0;border-radius:50%;width:2rem;height:2rem;color:var(--ui);padding:0}
+.k-word svg{width:1.05rem;height:1.05rem}
 .k-word.playing,.k-word:hover,.kcard-say:hover{background:var(--ui);color:var(--ui-on)}
-.k-write:hover span{border-color:var(--ui)}
-.kcard-r{padding:0 1.6rem 0 1.4rem;border-left:1px solid var(--border);align-self:stretch}
-@container (max-width:520px){.kcard{display:block}.kcard-r{border:0;padding:0}.kcard-top{padding-right:1.6rem;gap:.4rem;flex-wrap:wrap}.k-writing{justify-content:center}.kcard-top .kcard-say{width:2.6rem;height:2.6rem}.k-write svg{max-height:5.6rem}}
-.kcard-say{margin-left:auto;flex:none;width:3.2rem;height:3.2rem;border-radius:50%;border:1px solid var(--border);background:var(--surface-2);color:var(--ui);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.kcard{position:relative;margin:.2rem 0 .5rem;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.12);padding:.6rem 1rem .8rem;text-align:left;font-size:1rem;display:grid;grid-template-columns:auto minmax(9.2rem,1fr) minmax(0,1.6fr);grid-template-areas:"top top nav" "s w o" "tip tip tip";column-gap:1.3rem;align-items:start}
+.kcard-nav{grid-area:nav;justify-self:end;align-self:center;display:flex;align-items:center;gap:.4rem}
+.kcard-top{grid-area:top}.kcard-s{grid-area:s}.kcard-wc{grid-area:w}.kcard-oc{grid-area:o}.kcard-tip{grid-area:tip}
+.kcard-nav button{font:inherit;font-size:.95rem;line-height:1;min-width:4.2rem;height:2.4rem;padding:0 .7rem;border-radius:999px;border:1px solid var(--border);background:var(--surface-2);color:var(--ui);cursor:pointer;white-space:nowrap}
+.kcard-nav button [lang="ja"]{font-size:1.15rem}
+.kcard-nav button:hover{border-color:var(--ui)}
+.kcard-nav .kcard-x{min-width:0;width:2.4rem;padding:0;border-color:transparent;background:none;color:var(--text-muted);font-size:1.5rem}
+.kcard-nav .kcard-x:hover{border-color:transparent;color:var(--text)}
+.kcard-say:focus:not(:focus-visible),.kcard-x:focus:not(:focus-visible),.kcard-nav button:focus:not(:focus-visible){outline:none}
+.kcard-top{display:flex;align-items:center;gap:.6rem;color:var(--text-muted);font-size:1.6rem;line-height:1.2;min-width:0}
+.kcard-top strong{color:var(--text);font-size:2rem;font-weight:500}
+.kcard-rom{font-size:1rem}
+.kcard-say{flex:none;margin-left:.3rem;width:2.5rem;height:2.5rem;border-radius:50%;border:1px solid var(--border);background:var(--surface-2);color:var(--ui);cursor:pointer;display:flex;align-items:center;justify-content:center}
 .kcard-say.playing{background:var(--ui);color:var(--ui-on)}
-.kcard-say svg{width:1.4rem;height:1.4rem}
-.kcard h4{margin:.7rem 0 .3rem;font-size:.78rem;font-weight:600;letter-spacing:.04em;color:var(--text-muted);text-transform:uppercase}
-.kcard-tip{margin:.9rem 0 0;padding:.6rem .8rem;border-radius:10px;background:var(--surface-2);font-size:.92rem;line-height:1.55}
+.kcard-say svg{width:1.25rem;height:1.25rem}
+.kcard h4{margin:.55rem 0 .3rem;font-size:.78rem;font-weight:600;letter-spacing:.04em;color:var(--text-muted);text-transform:uppercase}
+.kcard-s{min-width:12.5rem}
+.kcard-tip{margin:.7rem 0 0;padding:.45rem .8rem;border-radius:10px;background:var(--surface-2);font-size:.92rem;line-height:1.55}
 .kcard-tip b{color:var(--ui)}
-.kcard-w{display:flex;flex-direction:column;gap:.35rem}
-.kcard-w div{display:flex;align-items:center;gap:.2rem .5rem;flex-wrap:wrap;padding:.3rem 0;border-bottom:1px solid var(--border)}
-.kcard-w .wj{font-size:1.25rem}
+.kcard-w{display:flex;flex-direction:column}
+.kcard-w div{display:flex;align-items:center;gap:.1rem .5rem;flex-wrap:wrap;padding:.25rem 0;border-bottom:1px solid var(--border)}
+.kcard-w div:last-child{border-bottom:0}
+.kcard-w .wj{font-size:1.2rem}
 .kcard-w .wk{color:var(--text-muted);font-size:.9rem}
 .kcard-w .wm{font-size:.92rem}
 .kcard-w mark{background:none;color:var(--accent);font-weight:600}
-.kcard-o{font-size:.95rem;line-height:1.7}
-.kcard-o .oj{font-size:1.2rem}
-.kcard-x2{display:flex;gap:.4rem;flex-wrap:wrap}
-.kcard-x2 button{font:inherit;font-size:1.3rem;min-width:2.8rem;padding:.2rem .6rem;border-radius:10px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);cursor:pointer}
-.kcard-nav{display:flex;justify-content:space-between;margin-top:.8rem;padding-top:.4rem;border-top:1px solid var(--border)}
-.kcard-nav button{font:inherit;font-size:.9rem;border:0;background:none;color:var(--ui);cursor:pointer;padding:.3rem .2rem}
+.kcard-o{font-size:.9rem;line-height:1.65}
+.kcard-o .oj{font-size:1.1rem}
+.kcard-x2{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap;margin-top:.45rem}
+.kcard-x2 h4{margin:0 .2rem 0 0}
+.kcard-x2 button{font:inherit;font-size:1.15rem;line-height:1.2;min-width:2.3rem;padding:.2rem .5rem;border-radius:9px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);cursor:pointer}
+.kcard-x2 button:hover{border-color:var(--ui)}
+/* A narrower card: strokes and words side by side, the origin under them (the two-kana sounds, きゃ, share a box, half size). */
+@container (max-width:700px){.kcard{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"top nav" "s w" "o o" "tip tip"}}
+/* A phone: one under the other; previous / next (arrows only) stay at the top right, the kana beside them when it fits, else under them. */
+@container (max-width:520px){.kcard{display:flex;flex-flow:row-reverse wrap;justify-content:space-between;align-items:center;column-gap:.4rem;padding:.5rem .6rem .7rem}.kcard>*{flex:0 0 100%;min-width:0}.kcard>.kcard-nav{flex:0 0 auto;gap:.3rem;margin-right:-.35rem}.kcard>.kcard-top{flex:1 1 auto;gap:.45rem;font-size:1.4rem}.kcard-top strong{font-size:1.8rem}.kcard-nav button{height:2.5rem;min-width:2.6rem;padding:0 .5rem;font-size:1.05rem}.kcard-nav button [lang="ja"]{display:none}.kcard-nav .kcard-x{width:2.1rem}.kcard-top .kcard-say{width:2.2rem;height:2.2rem}.kcard-s{min-width:0}.k-write svg{max-height:5.2rem}.k-write{max-width:5.2rem}.kcard-2 .k-write{max-width:8.6rem}.kcard-tip{margin-top:.6rem}}
 .kcard-nav button:disabled{visibility:hidden}
 .kana-chart{margin:1rem 0 1.4rem}
 .kc-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .8rem;margin-bottom:.5rem;font-size:.88rem}

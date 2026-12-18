@@ -123,8 +123,8 @@
           return '<path opacity=".13" d="' + d + '"/><path class="ink" pathLength="1" d="' + d + '"/>';
         }).join('') + '</svg>';
     }).join('');
-    return '<button type="button" class="k-write" data-c="write" aria-label="' + T('重播笔顺 ', 'Replay strokes for ') + text + '">' +
-      '<span>' + svg + '</span>' + text + ' ↻</button>';
+    return '<button type="button" class="k-write" data-c="write" title="' + T('重播笔顺', 'Replay the strokes') + '" aria-label="' + T('重播笔顺 ', 'Replay strokes for ') + text + '">' +
+      '<span>' + svg + '</span><i aria-hidden="true">↻</i></button>';
   }
   function draw(btn) {
     var delay = 0;
@@ -136,46 +136,53 @@
       delay += duration + 140;
     });
   }
+  // The card is kept low (about 230px on a desktop, was 480): previous / next and close sit in its
+  // top row, where they stay whatever the kana has to show; then both scripts with the sound, and
+  // strokes | words | origin + look-alikes side by side (one under the other on a phone).
   function cardHtml(h) {
     var c = CARDS[h] || {}, r = ROM[h] || '', x = '';
     var first = cardK ? kata(h) : h, second = cardK ? h : kata(h);
-    x += '<div class="kcard-l"><div class="kcard-top"><strong lang="ja">' + first + '</strong><span lang="ja">' + second + '</span><span class="kcard-rom">' + esc(r) + (SND[h] ? ' · ' + T('读作 ', 'said ') + esc(SND[h]) : '') + '</span>'
+    var i = -1; ORDER.forEach(function (o, j) { if (o[0] === h) i = j; });
+    var p = ORDER[i - 1], n = ORDER[i + 1];
+    x += '<div class="kcard-nav"><button type="button" data-c="go" data-h="' + (p ? p[0] : '') + '"' + (p ? '' : ' disabled') + ' aria-label="' + T('上一个 ', 'Previous: ') + (p ? p[0] : '') + '">← <span lang="ja">' + (p ? (cardK ? kata(p[0]) : p[0]) : '') + '</span></button>'
+      + '<button type="button" data-c="go" data-h="' + (n ? n[0] : '') + '"' + (n ? '' : ' disabled') + ' aria-label="' + T('下一个 ', 'Next: ') + (n ? n[0] : '') + '"><span lang="ja">' + (n ? (cardK ? kata(n[0]) : n[0]) : '') + '</span> →</button>'
+      + '<button type="button" class="kcard-x" data-c="close" aria-label="' + T('收起', 'Close') + '">×</button></div>';
+    x += '<div class="kcard-top"><strong lang="ja">' + first + '</strong><span lang="ja">' + second + '</span><span class="kcard-rom">' + esc(r) + (SND[h] ? ' · ' + T('读作 ', 'said ') + esc(SND[h]) : '') + '</span>'
       + '<button type="button" class="kcard-say" data-c="say" aria-label="' + T('再听一遍', 'Play again') + '">' + SAY_SVG + '</button></div>';
-    x += '<h4>' + T('笔顺', 'Stroke order') + '</h4><div class="k-writing">' + writing(first) + writing(second) + '</div>';
+    x += '<div class="kcard-s"><h4>' + T('笔顺', 'Stroke order') + '</h4><div class="k-writing">' + writing(first) + writing(second) + '</div></div>';
     if (c.t) x += '<p class="kcard-tip"><b>' + T('发音要点', 'How to say it') + '</b>　' + esc(c.t) + '</p>';
-    var look = (cardK ? c.xk : c.x) || [];
-    if (look.length) {
-      x += '<h4>' + T('容易认错', 'Easy to mix up with') + '</h4><div class="kcard-x2">' + look.map(function (l) {
-        var hh = cardK ? l.replace(/[ァ-ヶ]/g, function (ch) { return String.fromCharCode(ch.charCodeAt(0) - 0x60); }) : l;
-        return CARDS[hh] ? '<button type="button" data-c="go" data-h="' + hh + '" lang="ja">' + esc(l) + '</button>' : '';
-      }).join('') + '</div>';
-    }
-    x += '</div><div class="kcard-r">';
     if (c.w && c.w.length) {
-      x += '<h4>' + T('例词', 'Words') + '</h4><div class="kcard-w">' + c.w.map(function (w) {
+      x += '<div class="kcard-wc"><h4>' + T('例词', 'Words') + '</h4><div class="kcard-w">' + c.w.map(function (w) {
         var head = w.j ? '<span class="wj" lang="ja">' + esc(w.j) + '</span><span class="wk" lang="ja">' + hl(w.k, h) + '</span>'
                        : '<span class="wj" lang="ja">' + hl(w.k, h) + '</span>';
         return '<div><button class="k-word" type="button" data-c="word" data-s="' + esc(w.k) + '" aria-label="' + T('听例词 ', 'Play word ') + esc(w.k) + '">' + SAY_SVG + '</button>' + head + '<span class="wm">' + esc(w.m) + '</span></div>';
-      }).join('') + '</div>';
+      }).join('') + '</div></div>';
     }
-    if (c.oh || c.d) {
-      x += '<h4>' + T('来历', 'Where it comes from') + '</h4><div class="kcard-o">';
-      if (c.oh) {
-        x += '<span lang="ja"><span class="oj">' + esc(c.oh) + '</span> → ' + h + '</span>' + T('（平假名，草书简化）', ' (hiragana, from cursive)');
-        if (c.ok) x += '<br><span lang="ja"><span class="oj">' + esc(c.ok) + '</span> → ' + kata(h) + '</span>' + T('（片假名，取汉字的一部分）', ' (katakana, part of the character)');
-      } else if (typeof c.d === 'string') {
-        var mk = /[ぱぴぷぺぽ]/.test(h) ? '゜' : '゛';
-        x += '<span lang="ja">' + c.d + ' + ' + mk + ' → ' + h + '</span>' + (mk === '゛' ? T('（加浊点：清音变浊音）', ' (two dots: the sound becomes voiced)') : T('（加半浊点：h 变 p）', ' (small circle: h becomes p)'));
-      } else {
-        x += '<span lang="ja">' + c.d[0] + ' + ' + c.d[1] + ' → ' + h + '</span>' + T('（小写的ゃゅょ，合成一拍）', ' (small ゃゅょ: one beat together)');
+    var look = (cardK ? c.xk : c.x) || [], lk = '';
+    if (look.length) {
+      lk = look.map(function (l) {
+        var hh = cardK ? l.replace(/[ァ-ヶ]/g, function (ch) { return String.fromCharCode(ch.charCodeAt(0) - 0x60); }) : l;
+        return CARDS[hh] ? '<button type="button" data-c="go" data-h="' + hh + '" lang="ja">' + esc(l) + '</button>' : '';
+      }).join('');
+    }
+    if (c.oh || c.d || lk) {
+      x += '<div class="kcard-oc">';
+      if (c.oh || c.d) {
+        x += '<h4>' + T('来历', 'Where it comes from') + '</h4><div class="kcard-o">';
+        if (c.oh) {
+          x += '<span lang="ja"><span class="oj">' + esc(c.oh) + '</span> → ' + h + '</span>' + T('（平假名，草书简化）', ' (hiragana: its cursive form)');
+          if (c.ok) x += '<br><span lang="ja"><span class="oj">' + esc(c.ok) + '</span> → ' + kata(h) + '</span>' + T('（片假名，取汉字的一部分）', ' (katakana: a part of it)');
+        } else if (typeof c.d === 'string') {
+          var mk = /[ぱぴぷぺぽ]/.test(h) ? '゜' : '゛';
+          x += '<span lang="ja">' + c.d + ' + ' + mk + ' → ' + h + '</span>' + (mk === '゛' ? T('（加浊点：清音变浊音）', ' (two dots: the sound becomes voiced)') : T('（加半浊点：h 变 p）', ' (small circle: h becomes p)'));
+        } else {
+          x += '<span lang="ja">' + c.d[0] + ' + ' + c.d[1] + ' → ' + h + '</span>' + T('（小写的ゃゅょ，合成一拍）', ' (small ゃゅょ: one beat together)');
+        }
+        x += '</div>';
       }
+      if (lk) x += '<div class="kcard-x2"><h4>' + T('容易认错', 'Look-alikes') + '</h4>' + lk + '</div>';
       x += '</div>';
     }
-    x += '</div>';
-    var i = -1; ORDER.forEach(function (o, j) { if (o[0] === h) i = j; });
-    var p = ORDER[i - 1], n = ORDER[i + 1];
-    x += '<div class="kcard-nav"><button type="button" data-c="go" data-h="' + (p ? p[0] : '') + '"' + (p ? '' : ' disabled') + '>← <span lang="ja">' + (p ? (cardK ? kata(p[0]) : p[0]) : '') + '</span></button>'
-      + '<button type="button" data-c="go" data-h="' + (n ? n[0] : '') + '"' + (n ? '' : ' disabled') + '><span lang="ja">' + (n ? (cardK ? kata(n[0]) : n[0]) : '') + '</span> →</button></div>';
     return x;
   }
   function sayBtn() { return box2 && box2.querySelector('.kcard-say'); }
@@ -188,7 +195,7 @@
     for (var i = 0; i < all.length; i++) if ((all[i].getAttribute('data-script') === 'k') === cardK && all[i].querySelector(sel)) return all[i].querySelector(sel);
     return document.querySelector(sel);
   }
-  function openCard(h, k, from) {
+  function openCard(h, k, from, stay) {
     if (!box2) {
       box2 = document.createElement('div');
       box2.className = 'kcard'; box2.setAttribute('role', 'region');
@@ -200,7 +207,7 @@
         else if (c === 'write') draw(b);
         else if (c === 'word') play(b.dataset.s, b);
         else if (c === 'say') play(soundOf(cardH, ROM[cardH]), b);
-        else if (c === 'go') goCard(b.getAttribute('data-h'), b.parentNode.className === 'kcard-x2' ? 'look' : 'nav');
+        else if (c === 'go') goCard(b.getAttribute('data-h'), b.parentNode.className === 'kcard-x2' ? 'look' : 'nav', b.parentNode.className === 'kcard-nav');
       });
       document.addEventListener('keydown', function (e) {
         if (!row || !row.parentNode) return;
@@ -209,14 +216,15 @@
         if (e.key === 'Escape') closeCard();
         else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
           var b = box2.querySelectorAll('.kcard-nav button')[e.key === 'ArrowLeft' ? 0 : 1];
-          if (b && !b.disabled) { e.preventDefault(); goCard(b.getAttribute('data-h'), 'key'); }
+          if (b && !b.disabled) { e.preventDefault(); goCard(b.getAttribute('data-h'), 'key', true); }
         }
       });
     }
     var cell = from || cellFor(h, row && row.closest('.kana-chart'));
     if (row && row.parentNode && selEl === cell) { closeCard(); return; }
     cardH = h; cardK = !!k;
-    box2.innerHTML = '<button type="button" class="kcard-x" data-c="close" aria-label="' + T('收起', 'Close') + '">×</button>' + cardHtml(h);
+    box2.innerHTML = cardHtml(h);
+    box2.classList.toggle('kcard-2', h.length > 1);
     box2.setAttribute('aria-label', h + ' ' + kata(h));
     if (selEl) selEl.classList.remove('sel');
     selEl = cell;
@@ -229,14 +237,25 @@
       tr.parentNode.insertBefore(row, tr.nextSibling);
       if (!matchMedia('(prefers-reduced-motion: reduce)').matches) draw(box2.querySelector('.k-write'));
       var r = box2.getBoundingClientRect();
-      if (r.bottom > innerHeight || r.top < 0) box2.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      if (!stay && (r.bottom > innerHeight || r.top < 0)) box2.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
     if (curEl && curEl.classList.contains('kc')) { mark(curEl, false); curEl = sayBtn(); mark(curEl, true); }
     if (!seen[h]) { seen[h] = 1; ga('kana_card', { k: h, n: Object.keys(seen).length }); }
   }
-  function goCard(h, via) {
+  // Previous / next (button or arrow key): the card stays where it is on the screen, also when it
+  // moves under another row or into the next chart, so the button stays under the pointer; the
+  // focus stays on the button too, so Enter goes on.
+  function goCard(h, via, stay) {
     if (!h || !ROM[h]) return;
-    openCard(h, cardK, cellFor(h, row && row.closest('.kana-chart')));
+    var up = row && row.parentNode, y0 = up ? box2.getBoundingClientRect().top : 0;
+    var foc = stay && up && box2.contains(document.activeElement) ? [].indexOf.call(box2.querySelectorAll('.kcard-nav button'), document.activeElement) : -1;
+    openCard(h, cardK, cellFor(h, row && row.closest('.kana-chart')), stay && up);
+    if (stay && up) {
+      var dy = box2.getBoundingClientRect().top - y0;
+      if (dy) window.scrollBy({ top: dy, left: 0, behavior: 'instant' });
+      var fb = box2.querySelectorAll('.kcard-nav button')[foc];
+      if (fb) (fb.disabled ? box2.querySelector('.kcard-x') : fb).focus({ preventScroll: true });
+    }
     play(soundOf(h, ROM[h]), sayBtn());
     ga('kana_card_nav', { via: via });
   }
