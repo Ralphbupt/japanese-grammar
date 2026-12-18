@@ -123,13 +123,14 @@
   }
 
   document.addEventListener('click', function (e) {
-    if (e.target.closest && e.target.closest('.js-ruby-btn')) setRuby(document.body.classList.contains('hide-ruby'));
+    if (e.target.closest && e.target.closest('.js-ruby-btn')) setRuby(document.body.classList.contains('hide-ruby'), 'bar');
   });
-  function setRuby(show) {
+  // via = bar (the button on practice pages) | settings (the dialog's switch), since 2026-12-18
+  function setRuby(show, via) {
     document.body.classList.toggle('hide-ruby', !show);
     savePrefs({ hideRuby: !show });
     sync();
-    if (window.gaEvent) window.gaEvent('furigana_toggle', { visible: show });
+    if (window.gaEvent) window.gaEvent('furigana_toggle', { visible: show, via: via || 'settings' });
   }
 
   function toggleLang() {
@@ -359,7 +360,7 @@
     });
     wireChoices(root);
     root.querySelectorAll('.js-ruby-toggle').forEach(function (i) {
-      i.addEventListener('change', function () { setRuby(this.checked); });
+      i.addEventListener('change', function () { setRuby(this.checked, 'settings'); });
     });
     root.querySelectorAll('.js-lang-btn').forEach(function (b) { b.addEventListener('click', toggleLang); });
     sync();
@@ -540,9 +541,11 @@
       // Ask AI left the bar on 2026-11-26: most questions start from 讲解 next to
       // a question or example; typing one (≈21 readers a week) is the sidebar's
       // AI button and the phone bar's.
-      // Furigana sits out here (2026-11-12): it is the one setting a reader flips
-      // while working — on to read a lesson, off to test themselves on a question.
-      '<button type="button" class="tc-pill tc-ruby js-ruby-btn" aria-label="汉字注音 / Furigana" title="汉字注音 / Furigana" lang="ja">ふりがな</button>' +
+      // Furigana (2026-12-18, the owner: into the settings dialog): the switch is there for every page.
+      // The bar keeps a small button on practice pages only — in the 28 days to 12-17, 433 of 7,136
+      // readers flipped it, two thirds of the 1,696 flips while answering questions (off to test
+      // themselves, on to check), 41 readers on lessons.
+      (document.getElementById('quiz-app') ? '<button type="button" class="tc-pill tc-icon tc-ruby js-ruby-btn" aria-label="汉字注音 / Furigana" title="汉字注音 / Furigana"><span class="ruby-ico" aria-hidden="true"><span>あ</span>漢</span></button>' : '') +
       // 生词本 (2026-11-23): the word list's own page, with today's due count.
       discussLink('tc-pill tc-words tc-disc') +
       wordsLink('tc-pill tc-words') +

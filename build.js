@@ -9393,7 +9393,13 @@ a.tc-words { display: inline-flex; align-items: center; gap: .3rem; text-decorat
 .tc-icon svg, #settings-box .js-theme-btn svg { width: 17px; height: 17px; display: block; }
 /* Furigana button: the word itself in the top bar, a kana over a kanji in the phone bar. Off = struck through / kana faded. */
 .tc-ruby[aria-pressed="true"] { color: var(--ui); border-color: var(--ui); }
-.tc-ruby[aria-pressed="false"] { color: var(--text-muted); text-decoration: line-through; }
+.tc-ruby[aria-pressed="false"] { color: var(--text-muted); }
+.tc-ruby[aria-pressed="false"] .ruby-ico > span { opacity: .2; }
+.tc-ruby.tc-icon { padding-top: .22rem; padding-bottom: .22rem; }
+.tc-ruby .ruby-ico { font-size: 13px; }
+.tc-ruby .ruby-ico > span { font-size: 8px; margin-bottom: 0; }
+/* the furigana button stays in the bars on practice pages only; everywhere else the switch is in the settings dialog */
+body:not(:has(#quiz-app)) .m-btn.js-ruby-btn { display: none; }
 .ruby-ico { display: inline-flex; flex-direction: column; align-items: center; font-size: 15px; line-height: 1; font-weight: 600; }
 .ruby-ico > span { font-size: 9px; line-height: 1; margin-bottom: 1px; font-weight: 400; }
 .m-btn.js-ruby-btn[aria-pressed="true"] { color: var(--ui); }
