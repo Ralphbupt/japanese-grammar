@@ -105,11 +105,11 @@
     };
     var about = function (w, g, q) { var m = T.mins(w, g, q); return sub('约 ' + m + ' 分钟', 'About ' + m + ' min'); };
     var rev = '<section class="hd-card hd-task hd-rev' + (due ? ' hd-due' : '') + '"><h3>' + b('今日复习', 'Today’s review') + '</h3>';
-    if (P && due) rev += parts(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + about(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + btn('review/', 'review', revOn, '接着复习', 'Carry on');
+    if (P && due) rev += parts(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + about(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + btn('review/#go', 'review', revOn, '接着复习', 'Carry on');
     else if (P) rev += sub('✓ 今天的做完了', '✓ Done for today', ' hd-ok') + btn('review/', 'review', 0, '看复习页', 'Open the review page');
     else if (all) {
       var w = Math.min(D.w.length, T.CAP.w), g = Math.min(D.g.length, T.CAP.g), q = Math.min(D.q.length, T.CAP.q);
-      rev += parts(w, g, q) + about(w, g, q) + btn('review/', 'review', revOn, '开始复习', 'Start review');
+      rev += parts(w, g, q) + about(w, g, q) + btn('review/#go', 'review', revOn, '开始复习', 'Start review');
     } else rev += sub('今天没有到期的。做错的题和存的词，到日子会出现在这里。', 'Nothing due today. Questions you miss and words you save come back here when they are due.') + btn('review/', 'review', 0, '看复习页', 'Open the review page');
     rev += '</section>';
     // title, figures and the line as one block, the button after it (phones set the review's side by side)

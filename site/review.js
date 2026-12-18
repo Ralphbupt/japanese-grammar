@@ -92,7 +92,7 @@
   }
 
   // ─── The run: words, then grammar cards ───
-  function start(more) {
+  function start(more, from) {
     var b = app.querySelector('[data-act="go"]'); if (b) b.disabled = true;
     var wait = window.jpSync && window.jpSync.fresh ? window.jpSync.fresh(30000, 4000) : Promise.resolve();
     wait.then(function () {
@@ -100,7 +100,7 @@
       if (!P || !was) P = newPlan(dueAll());
       var R = left(P);
       if (!size(R)) return render();
-      ev('today_start', { w: R.w.length, g: R.g.length, q: qCount(R.q), how: was ? 'resume' : more ? 'more' : 'new' });
+      ev('today_start', { w: R.w.length, g: R.g.length, q: qCount(R.q), how: was ? 'resume' : more ? 'more' : 'new', from: from || 'page' });
       RUN = { P: P, list: R.w.map(function (k) { return { w: k }; }).concat(R.g.map(function (c) { return { g: c[0], lv: c[1] }; })), i: 0, flip: false, again: {} };
       var lvs = {}; R.g.forEach(function (c) { lvs[c[1]] = 1; });
       var wl = {}, W0 = state().words; R.w.forEach(function (k) { var x = W0[k]; if (x && !x.m && /^n[1-5]$/.test(x.lv || '')) wl[x.lv] = 1; });
@@ -231,6 +231,13 @@
     w.classList.remove('rv-flash'); void w.offsetWidth; w.classList.add('rv-flash');
   }
   addEventListener('hashchange', function () { toWrong(true); });
-  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render).then(function () { toWrong(false); });
+  // #go (the home page's 开始复习 / 接着复习): the reader already pressed start there, so the run begins
+  // at once instead of showing this page's own start button (aileen, 2026-12-18). Nothing due: the page.
+  function autoGo() {
+    if (location.hash !== '#go') return;
+    history.replaceState(null, '', location.pathname + location.search);
+    var P = plan(); if ((P && size(left(P))) || size(dueAll())) start(false, 'home');
+  }
+  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render).then(function () { toWrong(false); autoGo(); });
   ev('review_hub_view', {});
 })();
