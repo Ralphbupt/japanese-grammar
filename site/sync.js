@@ -532,25 +532,19 @@
   var LEVELS = ['n5', 'n4', 'n3', 'n2', 'n1'];
   var versions = null;       // restore points from the server, while that list is open
   var manageOpen = false;    // the "manage" fold stays as the reader left it across redraws
+  // The figures themselves live on /progress/ (per level, words, study time): the dialog keeps one
+  // line and the link, and what can only be done here — backup, restore, clear (2026-12-19, the owner).
   function progressHtml() {
-    var sum = summary(state().get()), rows = [];
-    LEVELS.forEach(function (l) {
-      var x = sum.levels[l]; if (!x) return;
-      var bits = [];
-      if (x.answers) bits.push(t(x.answers + ' 题', x.answers + ' questions'));
-      if (x.review) bits.push(t('错题本 ' + x.review, x.review + ' to review'));
-      if (x.mocks) bits.push(t('模拟考 ' + x.mocks + ' 场', x.mocks + ' mock test' + (x.mocks > 1 ? 's' : '')));
-      if (x.cards) bits.push(t('卡片 ' + x.cards, x.cards + ' cards'));
-      if (bits.length) rows.push('<li><b>' + l.toUpperCase() + '</b><span>' + bits.join(' · ') + '</span></li>');
-    });
-    // 生词本: its own page, every level (/words/, site/words.js).
-    var W = state().get().words || {}, live = Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0 && !(W[k].s && !W[k].m); }), wn = live.length, wok = live.filter(function (k) { return W[k].ok; }).length;
-    if (wn) {
-      rows.push('<li><b>' + t('生词本', 'Words') + '</b><span><a href="' + (EN() ? '/' : '/zh/') + 'words/">' + t('在学 ' + (wn - wok) + (wok ? ' · 已掌握 ' + wok : '') + ' · 查看', (wn - wok) + ' learning' + (wok ? ' · ' + wok + ' learned' : '') + ' · open') + '</a></span></li>');
-    }
-    var has = rows.length > 0;
-    var h = '<div class="acct-head"><p class="acct-title">' + t('学习进度', 'Your progress') + '</p>' + (sum.days ? '<span class="acct-muted">' + t('练习过 ' + sum.days + ' 天', sum.days + (sum.days === 1 ? ' day' : ' days') + ' practised') + '</span>' : '') + '</div>' +
-      (has ? '<ul class="acct-levels">' + rows.join('') + '</ul>' : '<p class="acct-muted">' + t('还没有做题记录。', 'No practice recorded yet.') + '</p>');
+    var S0 = state().get(), sum = summary(S0), nq = 0, bits = [];
+    for (var id in (S0.answers || {})) if (S0.answers[id].length) nq++;
+    var W = S0.words || {}, wn = Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0 && !(W[k].s && !W[k].m); }).length;
+    var has = wn > 0 || LEVELS.some(function (l) { var x = sum.levels[l]; return x && (x.answers || x.review || x.mocks || x.cards); });
+    if (sum.days) bits.push(t('练习过 ' + sum.days + ' 天', sum.days + (sum.days === 1 ? ' day' : ' days') + ' practised'));
+    if (nq) bits.push(t('做过 ' + nq + ' 题', nq + (nq === 1 ? ' question' : ' questions') + ' answered'));
+    if (wn) bits.push(t('生词本 ' + wn + ' 个', wn + (wn === 1 ? ' saved word' : ' saved words')));
+    var h = '<div class="acct-head"><p class="acct-title">' + t('学习进度', 'Your progress') + '</p>' +
+      '<a class="acct-go" href="' + (EN() ? '/' : '/zh/') + 'progress/">' + t('查看详情 ›', 'See all ›') + '</a></div>' +
+      '<p class="acct-muted acct-sum">' + (has ? (bits.length ? bits.join(' · ') : t('各级别的记录在学习进度页。', 'Each level’s record is on the progress page.')) : t('还没有做题记录。', 'No practice recorded yet.')) + '</p>';
     var m = '<div class="acct-actions"><button type="button" class="acct-btn" data-acct="export"' + (has ? '' : ' disabled') + '>' + t('导出备份', 'Export backup') + '</button>' +
       '<label class="acct-btn">' + t('导入备份', 'Import backup') + '<input type="file" accept="application/json" data-acct-file hidden></label>' +
       (acct().token ? '<button type="button" class="acct-btn" data-acct="history">' + t('恢复旧版本', 'Restore earlier copy') + '</button>' : '') + '</div>';

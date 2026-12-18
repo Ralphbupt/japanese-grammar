@@ -9854,6 +9854,9 @@ body.ai-open #tc-ai { border-color: var(--ui); box-shadow: 0 0 0 2px var(--ui-so
 /* Progress */
 .acct-head { display: flex; align-items: baseline; justify-content: space-between; gap: .8rem; }
 .acct-head .acct-muted { font-size: .82rem; }
+#settings-box .acct-go { flex: none; font-size: .85rem; font-weight: 600; color: var(--ui); text-decoration: none; white-space: nowrap; }
+#settings-box .acct-go:hover { text-decoration: underline; }
+.acct-head .acct-title { min-width: 0; }
 .acct-levels { list-style: none; margin: .6rem 0 0; padding: 0; font-size: .9rem; }
 .acct-levels li { display: flex; align-items: baseline; gap: .8rem; padding: .32rem 0; border-top: 1px solid var(--border); }
 .acct-levels li:first-child { border-top: 0; }
