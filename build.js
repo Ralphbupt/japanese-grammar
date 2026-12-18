@@ -46,7 +46,8 @@ const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1:
 // several side by side: [href, zh, en, the other pages it stands for, the levels that have it].
 // SB_KINDS stays the list behind the tabs at the top of a skill's pages.
 const SB_LEARN = [
-  [["lesson00/", "五十音图", "Kana chart", "", ["N5"]]],
+  // Every level (aileen, 2026-12-19: even N2 learners do not know every kana by heart).
+  [["lesson00/", "五十音图", "Kana chart"]],
   // No row for the checklist ({L}_grammar_list, owner 2026-12-18: a thin page, not worth a row): the
   // level overview lists every point already and links it under its table; it lights this row.
   [["{L}/", "语法课程", "Grammar lessons", "{l}-grammar-audio {L}_grammar_list jlpt-{l}-past-exam-grammar jlpt-{l}-key-grammar"]],
@@ -3936,6 +3937,8 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
           || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
           || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
   if (item) item.classList.add(/(^| )sb-(k|top)( |$)/.test(item.className) ? 'on' : 'active');
+  // The kana chart's row is in every level's list: light it in each.
+  if (slug === 'lesson00') [].forEach.call(sidebar.querySelectorAll('.sb-k[data-p~="lesson00"]'), function (a) { a.classList.add('on'); });
   // /review/ has two rows, 今日复习 and 错题本 (#wrong): the current one follows the hash.
   if (slug === 'review') {
     var rvRows = [sidebar.querySelector('.sb-k[data-p~="review"]'), sidebar.querySelector('.sb-k[href$="review/#wrong"]')];
@@ -3957,8 +3960,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   if (document.body.getAttribute('data-qfrom')) qfMark();
   var homeRow = sidebar.querySelector('.sb-home');
   if (homeRow && (path || '/') === (homeRow.pathname.replace(/\\/$/, '') || '/')) homeRow.classList.add('on');
-  // A row only one level has (the kana chart): the page belongs to that level.
-  if (!curLv && slug === 'lesson00') curLv = 'N5';
+  // The kana chart is a row of every level: its page keeps the level the reader has picked.
   // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
   // its sidebar entry, the one being read highlighted (reader request 2026-12-07).
   if (item && item.classList.contains('nav-item') && /^lesson/.test(item.getAttribute('data-target') || '')) {
@@ -4009,7 +4011,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // Open the level of the page; else the group holding the active item; else
   // the level named in the URL (/N5/ or N5_grammar_list, both light 总览).
   var activeWrap = curLv ? sidebar.querySelector('.nav-group-wrap[data-level="' + curLv + '"]') : null;
-  if (!activeWrap && item) activeWrap = item.closest('.nav-group-wrap');
+  if (!activeWrap && item && slug !== 'lesson00') activeWrap = item.closest('.nav-group-wrap');
   if (!activeWrap) {
     var lvl = (path.match(/\\/(N[1-5])(?=\\b|\\/|_)/) || [])[1] || (slug && (slug.match(/^(N[1-5])/) || [])[1]);
     if (lvl) {
