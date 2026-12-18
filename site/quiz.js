@@ -567,7 +567,7 @@
   function missWhy(q, y) {
     var cat = whyCat(q);
     if (!cat) return '';
-    return '<div class="q-my' + (y ? ' q-my-done' : '') + '" data-q="' + q.id + '"><span class="q-my-k">' + (y ? t('错因', 'Why') : t('为什么错了？', 'Why did you miss it?')) + '</span>' +
+    return '<div class="q-my' + (y ? ' q-my-done' : '') + '" data-q="' + q.id + '"><span class="q-my-k">' + (y ? t('错因', 'Why') : t('记录错因', 'Why you missed it')) + '</span>' +
       WHY[cat].map(function (r) { return '<button class="q-btn q-my-b" data-act="miss-why" data-k="' + r[0] + '" aria-pressed="' + (r[0] === y) + '">' + t(r[1], r[2]) + '</button>'; }).join('') +
       '<button class="q-link q-my-chg" data-act="miss-why-chg">' + t('改', 'Change') + '</button><div class="q-my-after"></div></div>';
   }
@@ -1579,7 +1579,7 @@
     feedback(q, choice, ok);
   }
 
-  // Why — the reader's own pick, the answer, the other options (a reading question: its own parts) —
+  // Why — the answer, the reader's own pick, the other options (a reading question: its own parts) —
   // and the finished sentence. One block for the practice answer area and the mock test's review.
   // miss = the 为什么错了 row, if any.
   function whySecs(q, choice, ok, miss) {
@@ -1600,17 +1600,17 @@
         '<div class="q-okbox"><div class="q-box-k q-box-ok">' + t('正确答案 ', 'The answer: ') + ICO_OK + optB(q.answer) + '</div>' + whyHtml(rest.join('\n')) + '</div></div>';
       if (ev) h += '<div class="q-sec"><div class="q-sec-h">' + t('原文定位', 'In the text') + (pn ? '<span class="q-para">' + t('第 ' + pn + ' 段', 'Paragraph ' + pn) + '</span>' : '') + '</div><p class="q-rdq" lang="ja">' + ex(ev) + '</p></div>';
       h += '<div class="q-sec"><div class="q-sec-h">' + t('选项分析', 'Each option') + '</div><ul class="q-wrong q-optall">' + q.options.map(function (o, i) {
-          var w = q.wrong[i], tag = i === q.answer ? '<span class="q-otag q-otag-ok">' + t('正确', 'Correct') + '</span>' : i === choice ? '<span class="q-otag q-otag-bad">' + t('你选的', 'Your pick') + '</span>' : '';
+          var w = q.wrong[i], tag = i === q.answer ? '<span class="q-otag q-otag-ok">' + t('正确', 'Correct') + '</span>' : i === choice ? '<span class="q-otag q-otag-bad">' + t('你的答案', 'Your answer') + '</span>' : '';
           return '<li class="' + (i === q.answer ? 'q-o-ok' : i === choice ? 'q-o-mine' : '') + '">' + (i === q.answer ? ICO_OK : i === choice ? ICO_NO : '') + optB(i) + tag + (w ? '<div>' + ex(w) + '</div>' : '') + '</li>';
         }).join('') + '</ul>';
       rows = []; mineRow = null;
     }
     var mineI = rd ? (choice != null && choice !== q.answer ? choice : -1) : mineRow ? mineRow.i : -1;
-    if (mineRow) h += '<div class="q-minebox"><div class="q-box-k">' + t('你选的 ', 'Your pick: ') + ICO_NO + optB(mineRow.i) + '</div><div>' + ex(mineRow.w) + '</div></div>';
     if (!rd) h += '<div class="q-okbox"><div class="q-box-k q-box-ok">' + (q.type === 'narabe' ? t('为什么这样排', 'Why this order') : t('正确答案 ', 'The answer: ') + ICO_OK + optB(q.answer)) + '</div>' + whyHtml(q.why) + '</div>';
+    if (mineRow) h += '<div class="q-minebox"><div class="q-box-k">' + t('你的答案 ', 'Your answer: ') + ICO_NO + optB(mineRow.i) + '</div><div>' + ex(mineRow.w) + '</div></div>';
     rows = rows.filter(function (r) { return r !== mineRow; });
     // The other options folded, one tap to open (A/B fold, launched 2026-11-24).
-    if (rows.length) h += '<details class="fd"><summary>' + (mineRow ? t('另外两个选项', 'The other options') : t('其他选项为什么不对', 'Why the others don’t work')).replace('另外两个', rows.length === 2 ? '另外两个' : '其他') + '</summary><ul class="q-wrong">' + rows.map(function (r) { return '<li>' + optB(r.i) + ' — ' + ex(r.w) + '</li>'; }).join('') + '</ul></details>';
+    if (rows.length) h += '<details class="fd"><summary>' + t('其他选项解析', 'The other options') + '</summary><ul class="q-wrong">' + rows.map(function (r) { return '<li>' + optB(r.i) + ' — ' + ex(r.w) + '</li>'; }).join('') + '</ul></details>';
     h += (miss || '') + '</div>';
     if (sent && !rd) h += '<div class="q-sec"><div class="q-sec-h">' + t('句子', 'The sentence') + '</div><div class="q-sent">' + sent + '</div></div>';
     return { h: h, rd: rd, mineI: mineI };
@@ -1660,7 +1660,11 @@
     cur.choice = choice;
     // 不会 before answering; 其实是猜的 after a right answer (both go on the review list).
     // The verdict line: the verdict on the left, 其实是猜的 / ☆ on the right of the same line.
-    var h = '<div class="q-verdict ' + (ok ? 'q-v-ok' : 'q-v-bad') + '"><span class="q-vtext">' + (ok ? '✓ ' + t('正确', 'Correct') : '✗ ' + (choice == null ? t('不会 · ', 'Didn’t know · ') : '') + t('正确答案是 ', 'The answer is ') + (q.answer + 1) + (String(q.options[q.answer]).replace(/<rt>[\s\S]*?<\/rt>|<[^>]+>/g, '').length > 14 ? '' : ' <span lang="ja">' + q.options[q.answer] + okjOf(q, q.answer) + '</span>')) + '</span>' +
+    // The heading of the answer area is the same after a right and a wrong answer (aileen, 2026-12-19:
+    // the options above already say which it was; no status colour here). The result stays in the
+    // markup for scripts (data-ok) and for a screen reader (the options' marks are CSS only).
+    var h = '<div class="q-verdict q-vd-plain" data-ok="' + (ok ? 1 : 0) + '"><span class="q-vtext">' + t('答案解析', 'Explanation') +
+      '<span class="visually-hidden">' + (ok ? t('（答对了）', ' (correct)') : choice == null ? t('（不会）', ' (didn’t know)') : t('（答错了）', ' (wrong)')) + '</span></span>' +
       '<span class="q-vtools">' + (ok ? '<button class="q-btn q-was-guess" data-act="was-guess">' + t('其实是猜的', 'I guessed') + '</button>' : '') + '</span></div>';
     if (q.type === 'narabe' && !ok) h += '<p class="q-order" lang="ja">' + t('正确顺序：', 'Right order: ') + q.order.map(function (i) { return q.options[i]; }).join(' → ') + '</p>';
     var wy = !ok && (whyRecord(q.id) || {}).y;
@@ -1671,7 +1675,7 @@
     var ckMiss = !ok || (curs && S.session.res.some(function (r) { return curs[r.id] && !r.ok; }));
     if (isCk(q) && !left.length) h += ckScript(q, ckMiss);
     // The order of the answer area (2026-12-18, after aileen's review: it read as a pile of
-    // coloured boxes): 1 the verdict · 2 why — the reader's own pick first, then the answer,
+    // coloured boxes): 1 the heading · 2 why — the answer first, then the reader's own pick (12-19),
     // the other options folded, the reason chips · 3 the sentence and its translation ·
     // 4 words, the passage, the grammar point · 5 what to do with it (AI, note, share, save).
     // Colour: green right, soft red wrong, ink blue for the one main action; the sections
@@ -1828,7 +1832,7 @@
     else {
       if (q.passage) h += '<details class="q-tr" open><summary>' + t('原文', 'The text') + '</summary>' + passageHtml(q) + '</details><div class="q-stem" lang="ja">' + stemHtml(q).replace(/<button[^>]*>(★)?<\/button>/g, function (m, st) { return st ? '★' : '＿'; }) + '</div>';
       h += '<ol class="q-dn-opts" lang="ja">' + q.options.map(function (o, i) {
-        return '<li class="' + (i === q.answer ? 'q-dn-right' : !last.ok && i === last.c ? 'q-dn-mine' : '') + '">' + o + okjOf(q, i) + (i === q.answer ? ' <span class="q-v-ok">✓</span>' : !last.ok && i === last.c ? ' <span class="q-v-bad">✗ ' + t('你选的', 'your choice') + '</span>' : '') + '</li>';
+        return '<li class="' + (i === q.answer ? 'q-dn-right' : !last.ok && i === last.c ? 'q-dn-mine' : '') + '">' + o + okjOf(q, i) + (i === q.answer ? ' <span class="q-v-ok">✓</span>' : !last.ok && i === last.c ? ' <span class="q-v-bad">✗ ' + t('你的答案', 'your answer') + '</span>' : '') + '</li>';
       }).join('') + '</ol>';
     }
     if (isCk(q)) h += '<p>' + t('答案 ', 'Answer: ') + (q.answer + 1) + ' <span lang="ja">' + q.options[q.answer] + okjOf(q, q.answer) + '</span></p>';
@@ -3329,7 +3333,7 @@
       setTimeout(function () { var ta = nb.querySelector('.nt-slot[data-slot="new"] textarea'); nb.scrollIntoView({ block: 'center', behavior: 'smooth' }); if (ta) ta.focus({ preventScroll: true }); }, 60);
     }
     else if (act === 'miss-why') missWhyPick(el);
-    else if (act === 'miss-why-chg') { var myr = el.closest('.q-my'); myr.classList.remove('q-my-done'); myr.querySelector('.q-my-k').textContent = t('为什么错了？', 'Why did you miss it?'); }
+    else if (act === 'miss-why-chg') { var myr = el.closest('.q-my'); myr.classList.remove('q-my-done'); myr.querySelector('.q-my-k').textContent = t('记录错因', 'Why you missed it'); }
     else if (act === 'miss-note') missNote(el);
     else if (act === 'why-set') startKind('why', el.getAttribute('data-k'));
     else if (act === 'was-guess') {

@@ -735,6 +735,8 @@ a.q-btn { text-decoration: none; }
 .q-explain .q-sec > :first-child { margin-top: 0; }
 .q-sec-h { margin: 0 0 .3rem; font-size: .8rem; font-weight: 600; letter-spacing: .02em; color: var(--text-muted); }
 .q-verdict { margin: 1.3rem 0 .7rem; font-size: 1.12rem; }
+.q-vd-plain { color: var(--text); }
+.q-sec-why > .q-minebox:last-child, .q-sec-why > details.fd:last-child { margin-bottom: 0; }
 .q-minebox, .q-okbox { margin: .2rem 0 .9rem; padding: 0; border: 0; border-radius: 0; background: none; color: var(--text); }
 /* aileen, 2026-12-19: a study note, not a system card — the answer's explanation sits on a neutral
    grey (the text colour at 4.5 % over the page, so it is neutral in every theme), the reader's wrong
