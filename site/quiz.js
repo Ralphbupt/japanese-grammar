@@ -228,9 +228,15 @@
     if (m) {
       history.replaceState(null, '', location.pathname);
       if (m[1] === 'start') {
-        // #start=resume (the home page's 继续学习): back into the unfinished set.
-        if (m[2] === 'resume' && S.session && (S.session.level || LEVEL) === LEVEL && S.session.ids.every(function (id) { return Q[id]; }) && S.session.i < S.session.ids.length) { resumed(); if (S.session) ask(); else home(); }
-        else if (m[2] === 'daily' && !S.session) startKind('daily');
+        // #start=resume / #start=daily (the home page's 今日练习, the try-one card): the reader pressed a
+        // button that says practice, so a question comes next, never this page's own home (aileen,
+        // 2026-12-18) — the unfinished set of this level when there is one, else today's set. A set
+        // left on its last answer (finished, results never opened) or one whose questions are gone
+        // used to keep #start=daily from starting anything.
+        if (m[2] === 'resume' || m[2] === 'daily') {
+          if (S.session && (S.session.level || LEVEL) === LEVEL && S.session.ids && S.session.ids.every(function (id) { return Q[id]; }) && S.session.i < S.session.ids.length) { resumed(); if (S.session) ask(); else startKind('daily'); }
+          else startKind('daily');
+        }
       }
       else startKind(m[1], m[1] === 'ref' ? m[2].replace('.', '#') : m[2]);
     }
