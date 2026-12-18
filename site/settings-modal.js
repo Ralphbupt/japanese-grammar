@@ -133,6 +133,28 @@
     if (window.gaEvent) window.gaEvent('furigana_toggle', { visible: show, via: via || 'settings' });
   }
 
+  // Reading position across the language switch: the two copies have the same headings,
+  // so "the Nth heading, this far below it" is the same sentence on the other one.
+  var LP = 'jp_lang_pos';
+  function langHeads() { return document.querySelectorAll('#content h1, #content h2, #content h3'); }
+  function langPosSave(to) {
+    try {
+      if (window.scrollY < 300) { sessionStorage.removeItem(LP); return; }
+      var hs = langHeads(), i = -1;
+      for (var k = 0; k < hs.length; k++) { if (hs[k].getBoundingClientRect().top <= 80) i = k; else if (hs[k].offsetParent) break; }
+      sessionStorage.setItem(LP, JSON.stringify({ to: to, n: hs.length, i: i, d: i < 0 ? 0 : Math.round(80 - hs[i].getBoundingClientRect().top),
+        f: window.scrollY / Math.max(1, document.documentElement.scrollHeight - window.innerHeight), t: Date.now() }));
+    } catch (e) {}
+  }
+  function langPosBack() {
+    var o; try { o = JSON.parse(sessionStorage.getItem(LP)); sessionStorage.removeItem(LP); } catch (e) {}
+    if (!o || o.to !== location.pathname || location.hash || Date.now() - o.t > 20000) return;
+    var hs = langHeads(), h = o.n === hs.length && o.i >= 0 && hs[o.i];
+    var y = h && h.offsetParent ? h.getBoundingClientRect().top + window.scrollY - 80 + o.d : o.f * (document.documentElement.scrollHeight - window.innerHeight);
+    window.scrollTo(0, Math.max(0, y));
+  }
+  if (document.readyState === 'complete') langPosBack(); else window.addEventListener('load', langPosBack);
+
   function toggleLang() {
     var isEn = !isEnUi();
     savePrefs({ isEn: isEn });
@@ -141,8 +163,13 @@
     var to = isEn ? 'en' : 'zh';
     var alt = document.documentElement.getAttribute('data-alt-' + to);
     if (alt) {
-      if (window.gaEvent) window.gaEvent('language_toggle', { to: to });
-      location.href = alt;
+      // Same place in the other language: the set being answered or the story open (hash),
+      // else how far down the page the reader was (langPos, restored after the load).
+      var keep = location.hash || '';
+      try { if (window.jpQuizWhere) keep = window.jpQuizWhere() || keep; } catch (e) {}
+      if (!keep) langPosSave(alt);
+      if (window.gaEvent) window.gaEvent('language_toggle', { to: to, keep: keep ? keep.replace(/[=0-9].*$/, '').slice(1) : window.scrollY > 300 ? 'pos' : '' });
+      location.href = alt + keep;
       return;
     }
     document.body.classList.toggle('lang-en', isEn);
