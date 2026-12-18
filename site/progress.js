@@ -19,6 +19,47 @@
     return '<li><a href="' + href + '" data-to="' + to + '"><b>' + name + '</b><span class="pg-bar" aria-hidden="true"><i style="width:' + (done ? Math.max(pct, 2) : 0) + '%"></i></span>' +
       '<span class="pg-n">' + done + ' / ' + total + unit + '</span><span class="pg-r">' + right + '</span></a></li>';
   }
+  // 学习时长与打卡: what settings-modal.js counted (window.jpTime), every device's — today, this week,
+  // this month or all of it: time, answers, days checked in, the streak, the days themselves and
+  // what the time went on. 分享打卡 = the same as a picture. GA time_period {p}.
+  var TP = 'week';
+  try { TP = localStorage.getItem('jp_time_p') || 'week'; } catch (e) {}
+  function timeHtml() {
+    var TM = window.jpTime; if (!TM) return '';
+    var P = TM.period(TP), en = EN, D = P.days, viz = '', i, top = 1, pv = P.prev;
+    if (!TM.period('all').n) return '';
+    if (TP === 'week') {
+      for (i = 0; i < D.length; i++) top = Math.max(top, D[i].s, D[i].q * 30);
+      for (i = 0; i < 7; i++) {
+        var d = D[i], v = d ? (d.s || d.q * 30) : 0, wd = (i + 1) % 7;
+        viz += '<span class="' + (d ? (d.ok ? 'ok' : '') + (i === D.length - 1 ? ' now' : '') : 'f') + '"><small>' + (d && d.s >= 30 ? Math.round(d.s / 60) : '') + '</small><i style="height:' + (v ? Math.max(.25, v * 3.2 / top).toFixed(2) : 0) + 'rem"></i><em>' + (en ? 'SMTWTFS' : '日一二三四五六').charAt(wd) + '</em><u>' + (d && d.ok ? '✓' : '') + '</u></span>';
+      }
+      viz = '<div class="pg-wk">' + viz + '</div>';
+    } else if (TP === 'month') {
+      var lead = (D[0].wd + 6) % 7, last = new Date(D[0].yr, D[0].mo, 0).getDate();
+      viz = (en ? 'MTWTFSS' : '一二三四五六日').split('').map(function (c) { return '<em>' + c + '</em>'; }).join('');
+      for (i = 0; i < lead; i++) viz += '<span class="e"></span>';
+      for (i = 1; i <= last; i++) { var x = D[i - 1]; viz += '<span class="' + (!x ? 'f' : (x.ok ? 'ok l' + (x.s >= 3600 ? 3 : x.s >= 1200 ? 2 : 1) : '') + (i === D.length ? ' now' : '')) + '"' + (x && x.ok ? ' title="' + TM.fmt(x.s, en) + ' · ' + x.q + (en ? ' answers' : ' 题') + '"' : '') + '>' + i + '</span>'; }
+      viz = '<div class="pg-cal">' + viz + '</div>';
+    } else if (TP === 'all') {
+      var M = [], m, k;
+      for (i = 0; i < D.length; i++) { k = D[i].yr + '-' + D[i].mo; if (!m || m.k !== k) M.push(m = { k: k, mo: D[i].mo, s: 0, n: 0 }); m.s += D[i].s; if (D[i].ok) m.n++; }
+      M = M.slice(-12); for (i = 0; i < M.length; i++) top = Math.max(top, M[i].s, M[i].n * 600);
+      viz = '<div class="pg-wk pg-mo">' + M.map(function (m, i) { var v = m.s || m.n * 600; return '<span class="ok' + (i === M.length - 1 ? ' now' : '') + '"><small>' + (m.s >= 1800 ? (m.s / 3600).toFixed(1) : '') + '</small><i style="height:' + (v ? Math.max(.25, v * 3.2 / top).toFixed(2) : 0) + 'rem"></i><em>' + (en ? m.mo : m.mo + '月') + '</em><u>' + m.n + (en ? ' d' : ' 天') + '</u></span>'; }).join('') + '</div>' +
+        '<p class="wb-muted pg-note">' + t('柱子是每月的学习时间（小时），下面是打卡天数。', 'Bars: hours of study a month; below, the days you studied.') + '</p>';
+    }
+    var fact = function (n, l) { return '<span><b>' + n + '</b> ' + l + '</span>'; };
+    return '<div class="pg-lv pg-time" id="time"><h2>' + t('学习时长与打卡', 'Study time') + '<small>' + (P.today ? t('✓ 今天已打卡', '✓ Studied today') : t('今天还没打卡', 'Nothing yet today')) + '</small></h2>' +
+      '<p class="pg-tp">' + ['day', 'week', 'month', 'all'].map(function (p) { return '<button type="button" data-tp="' + p + '" aria-pressed="' + (p === TP) + '">' + TM.pname(p, en) + '</button>'; }).join('') +
+      '<button type="button" class="pg-sh" data-tshare>' + t('分享打卡', 'Share') + '</button></p>' +
+      '<p class="pg-th"><b>' + TM.fmt(P.total, en) + '</b>' + fact(P.q, t('题', P.q === 1 ? 'answer' : 'answers')) + (TP === 'day' ? '' : fact(P.n, t('天打卡', P.n === 1 ? 'day' : 'days'))) + fact(P.streak, t('天连续', 'in a row')) +
+      (pv && (pv.total >= 30 || pv.q) ? '<small>' + t({ day: '昨天', week: '上周', month: '上月' }[TP] + ' ', { day: 'Yesterday: ', week: 'Last week: ', month: 'Last month: ' }[TP]) + TM.fmt(pv.total, en) + t('，' + pv.q + ' 题', ', ' + pv.q + ' answers') + '</small>' : '') + '</p>' + viz +
+      (P.cats.length ? '<ul>' + P.cats.map(function (c) {
+        var s = P.by[c[0]];
+        return '<li><div class="pg-tm"><b>' + (en ? c[2] : c[1]) + '</b><span class="pg-bar" aria-hidden="true"><i style="width:' + Math.max(2, Math.round(s * 100 / P.by[P.cats[0][0]])) + '%"></i></span><span class="pg-n">' + TM.fmt(s, en) + '</span><span class="pg-r">' + Math.round(s * 100 / P.total) + '%</span></div></li>';
+      }).join('') + '</ul>' : '') +
+      '<p class="wb-muted pg-note">' + t('答过一题或学满一分钟，这一天就算打卡。学习时间从 2026 年 12 月起记录：页面开着并且一分钟内有操作，或正在播放声音时才计时。', 'A day counts once you answer a question or study for a minute. Time is counted since December 2026, while a page is open and you did something in the last minute, or while audio is playing.') + '</p></div>';
+  }
   function render() {
     if (!IX) return;
     var S = json('jp_quiz_v1'), C = json('jp_grammar_checks');
@@ -63,7 +104,7 @@
     }).filter(Boolean).sort(function (a, b) { return b.last - a.last || a.i - b.i; });   // the level studied last comes first
     if (!blocks.length && !wl && !wm) {
       html = '<div class="wb-empty"><p>' + t('还没有学习记录。', 'Nothing here yet.') + '</p><p class="wb-muted">' + t('做过的题、标了「已掌握」的语法点、加进生词本的词，都会记在这一页。', 'Questions you answer, grammar points you mark as known and words you save all show up on this page.') +
-        ' <a href="' + base + 'practice/">' + t('去做题 →', 'Start practising →') + '</a></p></div>';
+        ' <a href="' + base + 'practice/">' + t('去做题 →', 'Start practising →') + '</a></p></div>' + timeHtml();
     } else {
       var w7 = sum(days, 0, 7), p7 = sum(days, 7, 14), st = streak(days);
       var tile = function (n, l, href, to) { var x = '<b>' + n + '</b><span>' + l + '</span>'; return href ? '<a href="' + href + '" data-to="' + to + '">' + x + '</a>' : '<div>' + x + '</div>'; };
@@ -73,13 +114,14 @@
         tile(all, t('一共做过的题', 'questions done')) +
         tile(due, t('错题今天到期', 'mistakes due today'), base + 'review/', 'review') +
         tile(wd, t('生词今天到期', 'words due today') + (wl + wm ? t('（共 ' + (wl + wm) + '，已掌握 ' + wm + '）', ' (' + (wl + wm) + ' saved, ' + wm + ' learned)') : ''), base + 'words/', 'words') + '</div>' +
+        timeHtml() +
         blocks.map(function (b) { return b.h; }).join('') +
         (idle.length ? '<p class="wb-muted">' + t('还没开始的级别：', 'Levels not started: ') + idle.map(function (L) { return '<a href="' + base + L + '/" data-to="idle">' + L + '</a>'; }).join(' · ') + '</p>' : '') +
         '<p class="wb-muted pg-note">' + t('正确率按每项最近 ' + RECENT + ' 次作答算，猜对的不算对。', 'Accuracy is over your last ' + RECENT + ' answers in each skill; lucky guesses don’t count.') +
         (json('jp_acct').token ? '' : t('记录保存在这个浏览器里，登录后手机和电脑会同步。', ' It is kept in this browser; sign in to have it on all your devices.')) + '</p>';
     }
     app.innerHTML = html;
-    if (!sent && window.gaEvent) { sent = true; window.gaEvent('progress_view', { n: all, lv: started }); }
+    if (!sent && window.gaEvent) { sent = true; window.gaEvent('progress_view', { n: all, lv: started, tm: window.jpTime ? Math.round(window.jpTime.period('week').total / 60) : 0 }); }
   }
   function ago(s) {
     var d = Math.round((new Date(new Date().toDateString()) - new Date(new Date(s * 1000).toDateString())) / 864e5);
@@ -89,9 +131,16 @@
     var a = e.target.closest('a[data-to]'), s = a && a.closest('.pg-lv');
     if (a && window.gaEvent) window.gaEvent('progress_go', { to: a.getAttribute('data-to'), lv: s ? s.getAttribute('data-lv') : '' });
   });
-  addEventListener('storage', function (e) { if (e.key === 'jp_quiz_v1' || e.key === 'jp_grammar_checks') render(); });
+  addEventListener('storage', function (e) { if (e.key === 'jp_quiz_v1' || e.key === 'jp_grammar_checks' || e.key === 'jp_time') render(); });
   addEventListener('pageshow', render);
   document.addEventListener('jp-checks', render);
+  document.addEventListener('jp-time', render);
+  app.addEventListener('click', function (e) {
+    var x = e.target.closest('[data-tp]'), y = e.target.closest('[data-tshare]');
+    if (x) { TP = x.getAttribute('data-tp'); try { localStorage.setItem('jp_time_p', TP); } catch (er) {} if (window.gaEvent) window.gaEvent('time_period', { p: TP }); render(); x = app.querySelector('[data-tp="' + TP + '"]'); if (x) x.focus(); }
+    if (y && window.jpTime) window.jpTime.share(TP === 'all' ? 'month' : TP, 'progress');
+  });
+  addEventListener('load', function () { if (IX) render(); });   // jpTime comes with settings-modal.js
   var get = function (u) { return fetch(u).then(function (r) { return r.json(); }); };
   Promise.all([get(app.getAttribute('data-src')), get(app.getAttribute('data-index'))]).then(function (d) {
     IX = d[0];

@@ -6,7 +6,9 @@
  * written by the lesson pages (LESSON_SEEN_JS, build.js), this browser only.
  * 目标考试: prefs.goal = { lv, ex: '2027-07' } in jp_quiz_v1 (so it follows the account); the level being
  * studied is the sidebar's (jp_sb_lv), else the one last practised. GA goal_set {lv, ex}.
- * The page holds both languages: hrefs follow body.lang-en. GA home_dash {full, rows}, home_dash_go {to, lv}. */
+ * 学习进度 shows the study time of the last seven days (jp_time, settings-modal.js) once a minute of it exists:
+ * minutes a day and what they went on; before that, answers a day.
+ * The page holds both languages: hrefs follow body.lang-en. GA home_dash {full, rows, tm}, home_dash_go {to, lv}. */
 (function () {
   var el = document.getElementById('home-dash'), T = window.jpToday;
   if (!el || !T) return;
@@ -98,14 +100,37 @@
     }
     return h + '<p class="hd-p">' + b('今天没有到期的。做错的题和存的词，到日子会出现在这里。', 'Nothing due today. Questions you miss and words you save come back here when they are due.') + '</p></section>';
   }
+  // Study time (settings-modal.js keeps it in jp_time; read here because this runs before that script):
+  // every device's seconds of the last seven days, by day and by activity. Names as in jpTime.CATS.
+  var TC = { lesson: ['语法课', 'Lessons'], quiz: ['做题', 'Practice'], mock: ['模拟考试', 'Mock tests'], words: ['单词', 'Words'], review: ['复习', 'Review'], listen: ['听力', 'Listening'], read: ['阅读', 'Reading'], speak: ['口语', 'Speaking'], write: ['写作', 'Writing'] };
+  function mins(s) { return Math.max(1, Math.round(s / 60)); }
+  function dur(s, bold) {
+    var m = mins(s), h = Math.floor(m / 60), B = function (n) { return bold ? '<b>' + n + '</b>' : n; }; m -= h * 60;
+    return h ? b(B(h) + ' 小时' + (m ? ' ' + B(m) + ' 分' : ''), B(h) + ' h' + (m ? ' ' + B(m) + ' min' : '')) : b(B(m) + ' 分钟', B(m) + ' min');
+  }
   function weekHtml(S) {
     var D = S.days, xs = [], sum = 0, mx = 1, st = 0, i, d, k, key = function (x) { return x.getFullYear() + '-' + ('0' + (x.getMonth() + 1)).slice(-2) + '-' + ('0' + x.getDate()).slice(-2); };
-    for (i = 6; i >= 0; i--) { d = new Date(); d.setDate(d.getDate() - i); k = D[key(d)] || 0; xs.push([d.getDay(), k]); sum += k; mx = Math.max(mx, k); }
-    d = new Date(); if (!D[key(d)]) d.setDate(d.getDate() - 1);
-    while (D[key(d)]) { st++; d.setDate(d.getDate() - 1); }
-    return '<section class="hd-card"><h2>' + b('学习进度', 'Progress') + '</h2><p class="hd-n"><span><b>' + sum + '</b> ' + b('题，近 7 天', sum === 1 ? 'answer in 7 days' : 'answers in 7 days') + '</span>' + (st > 1 ? '<span>' + b('连续 <b>' + st + '</b> 天', '<b>' + st + '</b> days in a row') + '</span>' : '') + '</p>' +
-      '<div class="hd-week" aria-hidden="true">' + xs.map(function (x) { return '<span><i style="height:' + (x[1] ? Math.max(12, Math.round(x[1] * 100 / mx)) : 0) + '%"></i><em>' + b('日一二三四五六'.charAt(x[0]), 'SMTWTFS'.charAt(x[0])) + '</em></span>'; }).join('') + '</div>' +
-      a('progress/', 'progress', 'hd-btn', b('看全部进度', 'All progress') + ' →') + '</section>';
+    var tm = ls('jp_time') || {}, devs = [tm.d || {}], by = {}, tsum = 0, tmx = 1, j, c, t, cats;
+    for (k in (tm.o || {})) devs.push(tm.o[k] || {});
+    for (i = 6; i >= 0; i--) {
+      d = new Date(); d.setDate(d.getDate() - i); k = D[key(d)] || 0; t = 0;
+      for (j = 0; j < devs.length; j++) { c = devs[j][key(d)] || {}; for (var n in c) if (TC[n]) { t += +c[n] || 0; by[n] = (by[n] || 0) + (+c[n] || 0); } }
+      xs.push([d.getDay(), k, t, (d.getMonth() + 1) + '-' + d.getDate()]); sum += k; mx = Math.max(mx, k); tsum += t; tmx = Math.max(tmx, t);
+    }
+    // 打卡: a day counts once a question was answered or a minute was studied (as jpTime does)
+    var ck = function (x) { var s = 0, j, c, n; for (j = 0; j < devs.length; j++) { c = devs[j][key(x)] || {}; for (n in c) s += +c[n] || 0; } return D[key(x)] > 0 || s >= 60; }, today = ck(new Date());
+    d = new Date(); if (!today) d.setDate(d.getDate() - 1);
+    while (ck(d)) { st++; d.setDate(d.getDate() - 1); }
+    var timed = tsum >= 60;   // a minute of study recorded: the bars show time, not answers
+    cats = Object.keys(by).filter(function (n) { return by[n] >= 30; }).sort(function (a, z) { return by[z] - by[a]; });
+    return '<section class="hd-card"><h2>' + b('学习进度', 'Progress') + '</h2><p class="hd-n">' + (timed ? '<span>' + dur(tsum, 1) + b('，近 7 天', ' in 7 days') + '</span><span><b>' + sum + '</b> ' + b('题', sum === 1 ? 'answer' : 'answers') + '</span>' : '<span><b>' + sum + '</b> ' + b('题，近 7 天', sum === 1 ? 'answer in 7 days' : 'answers in 7 days') + '</span>') + (st > 1 ? '<span>' + b('连续 <b>' + st + '</b> 天', '<b>' + st + '</b> days in a row') + '</span>' : '') + '</p>' +
+      '<div class="hd-week">' + xs.map(function (x, i) {
+        var v = timed ? x[2] : x[1], top = timed ? tmx : mx, tip = x[3] + (x[2] >= 30 ? ' · ' + mins(x[2]) + ' min' : '') + ' · ' + x[1] + ' Q';
+        return '<span' + (i === 6 ? ' class="now"' : '') + ' title="' + tip + '"><small>' + (v ? (timed ? mins(v) : v) : '') + '</small><i style="height:' + (v ? Math.max(.25, v * 2.2 / top).toFixed(2) : 0) + 'rem"></i><em>' + b('日一二三四五六'.charAt(x[0]), 'SMTWTFS'.charAt(x[0])) + '</em></span>'; }).join('') + '</div>' +
+      (timed ? '<p class="hd-cap">' + b('每天的学习时间（分钟）。花在：', 'Minutes of study a day. Spent on:') + '</p><ul class="hd-time">' + cats.slice(0, 5).map(function (n) {
+        return '<li><span>' + b(TC[n][0], TC[n][1]) + '</span><i><u style="width:' + Math.max(3, Math.round(by[n] * 100 / by[cats[0]])) + '%"></u></i><em>' + dur(by[n]) + '</em></li>'; }).join('') + '</ul>' : '') +
+      '<p class="hd-ck' + (today ? ' on' : '') + '">' + (today ? b('✓ 今天已打卡', '✓ Studied today') : b('今天还没打卡：答一题或学一分钟就算。', 'Nothing yet today: one question or one minute counts.')) + '</p>' +
+      '<p class="hd-acts">' + a('progress/#time', 'progress', 'hd-btn', b('看全部进度', 'All progress') + ' →') + (today || st ? '<button type="button" class="hd-btn" data-ckshare>' + b('分享打卡', 'Share') + '</button>' : '') + '</p></section>';
   }
   function render() {
     var S = T.state(), L = ls('jp_last_lesson'), W = S.words, has = Object.keys(S.answers).length > 0 || Object.keys(W).some(function (k) { return W[k] && W[k].t > 0; });
@@ -116,7 +141,7 @@
     else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + contHtml(R.xs, R.lv) + reviewHtml() + weekHtml(S) + '</div>';
     el.hidden = false;
     links();
-    if (!sent && T.ready()) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: R.xs.map(function (x) { return x.to; }).join(',') }); }
+    if (!sent && T.ready()) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: R.xs.map(function (x) { return x.to; }).join(','), tm: el.querySelector('.hd-time') ? 1 : 0 }); }
   }
   function links() {
     var dir = document.body.classList.contains('lang-en') ? '/' : '/zh/';
@@ -126,6 +151,7 @@
   // Signed in: sync.js brings the account's latest copy here, as on a practice page.
   if ((ls('jp_acct') || {}).token) window.jpQuizState = { get: T.state, set: function (s) { T.put(s); render(); } };
   new MutationObserver(links).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  el.addEventListener('click', function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
   el.addEventListener('click', function (e) {
     var x = e.target.closest('a[data-to]');
     if (x && window.gaEvent) window.gaEvent('home_dash_go', { to: x.getAttribute('data-to'), lv: x.getAttribute('data-to') === 'level' ? x.textContent : '' });
@@ -143,7 +169,8 @@
   });
   addEventListener('jp-lv', render);   // the sidebar's level changed
   addEventListener('pageshow', function (e) { if (e.persisted) render(); });
-  addEventListener('storage', function (e) { if (/^jp_(quiz_v1|today|last_lesson|grammar_checks)$/.test(e.key || '')) render(); });
+  addEventListener('storage', function (e) { if (/^jp_(quiz_v1|today|last_lesson|grammar_checks|time)$/.test(e.key || '')) render(); });
+  document.addEventListener('jp-time', render);   // the account brought another device's study time
   // The grammar cards due need the card index: after the page itself.
   addEventListener('load', function () { if (!el.hidden) T.load(el.getAttribute('data-ids'), el.getAttribute('data-index')).then(render); });
 })();

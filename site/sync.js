@@ -58,6 +58,7 @@
       if (!o.fbRids.length) delete o.fbRids;
       lessonState(o, local, remote);    // nor the lesson ticks and display prefs, which live outside jp_quiz_v1
       writingState(o, local, remote);   // nor what was written on the writing pages
+      timeState(o, local, remote);      // nor the study time
       return o;
     }
     var a = local, b = remote, prim = (a.at || 0) >= (b.at || 0) ? a : b, sec = prim === a ? b : a;
@@ -139,6 +140,7 @@
     var r = rids(a, b); if (r.length) out.fbRids = r;
     lessonState(out, a, b);
     writingState(out, a, b);
+    timeState(out, a, b);
     out.at = Math.max(a.at || 0, b.at || 0);
     // Fields a newer quiz.js may add: the more recent side's.
     keys(prim, sec).forEach(function (k) { if (!(k in out)) out[k] = k in prim ? prim[k] : sec[k]; });
@@ -182,6 +184,24 @@
 
   // The ids feedback.js gave the notes sent from each device (a reply to any
   // of them shows on every device): both sides', newest last, at most 20.
+  // Study time (settings-modal.js): time = { <device>: { 'YYYY-MM-DD': { quiz: 420, words: 95 } } },
+  // seconds. A device only ever adds to its own counts, so per device, day and activity the
+  // larger number is the newer one, and the same minutes are never counted twice. 400 days.
+  function timeState(out, a, b) {
+    var ta = a.time || {}, tb = b.time || {}, o = {}, c = new Date(); c.setDate(c.getDate() - 400);
+    var cut = c.getFullYear() + '-' + ('0' + (c.getMonth() + 1)).slice(-2) + '-' + ('0' + c.getDate()).slice(-2);
+    keys(ta, tb).forEach(function (dev) {
+      var x = ta[dev] || {}, y = tb[dev] || {}, m = {};
+      keys(x, y).forEach(function (d) {
+        if (d < cut) return;
+        var p = x[d] || {}, q = y[d] || {}, r = {};
+        keys(p, q).forEach(function (k) { r[k] = Math.max(+p[k] || 0, +q[k] || 0); });
+        m[d] = r;
+      });
+      if (Object.keys(m).length) o[dev] = m;
+    });
+    if (Object.keys(o).length) out.time = o; else delete out.time;
+  }
   function rids(a, b) {
     var seen = {}, out = [];
     (a.fbRids || []).concat(b.fbRids || []).forEach(function (r) { if (typeof r === 'string' && !seen[r]) { seen[r] = 1; out.push(r); } });
@@ -317,7 +337,7 @@
   };
   function state() { return root.jpQuizState || stored; }
   function lsJson(k) { try { return JSON.parse(ls.get(k)) || {}; } catch (e) { return {}; } }
-  // The synced copy = jp_quiz_v1 + the lesson ticks and display prefs (lessonState()) + writing texts if the reader keeps them in the account (writingState()).
+  // The synced copy = jp_quiz_v1 + the lesson ticks and display prefs (lessonState()) + writing texts if the reader keeps them in the account (writingState()) + study time (timeState()).
   function withLesson(s) {
     var o = {}; for (var k in s) o[k] = s[k];
     var c = lsJson('jp_grammar_checks'), p = lsJson('jp_grammar_prefs');
@@ -327,10 +347,26 @@
     var won = +ls.get('jp_writing_on') || 0, w = lsJson('jp_writing'), wd = {};
     if (won > 0) Object.keys(w).forEach(function (id) { var x = w[id]; if (x && typeof x.text === 'string' && x.text.trim()) wd[id] = { t: x.t || 0, text: x.text.slice(0, 3000), m: x.m ? 1 : 0, ai: x.ai || 0 }; });
     if (won) o.writing = won > 0 ? { on: won, d: wd } : { on: won }; else delete o.writing;
+    // Study time: this browser's own counts under its id, with what the other devices counted.
+    var tm = lsJson('jp_time'), tall = {}, dv;
+    for (dv in (tm.o || {})) tall[dv] = tm.o[dv];
+    if (tm.id && tm.d && Object.keys(tm.d).length) tall[tm.id] = tm.d;
+    if (Object.keys(tall).length) o.time = tall; else delete o.time;
     return o;
   }
   function putLesson(s) {
-    var o = {}; for (var k in s) if (k !== 'gchecks' && k !== 'ui' && k !== 'writing') o[k] = s[k];
+    var o = {}; for (var k in s) if (k !== 'gchecks' && k !== 'ui' && k !== 'writing' && k !== 'time') o[k] = s[k];
+    if (s.time) {
+      var tm = lsJson('jp_time'), was = JSON.stringify(tm), dv, dd, kk;
+      if (!tm.id) tm.id = Math.random().toString(36).slice(2, 8);
+      tm.d = tm.d || {}; tm.o = {};
+      for (dv in s.time) {
+        if (dv !== tm.id) { tm.o[dv] = s.time[dv]; continue; }
+        // this browser's own counts as the account has them: only higher after its storage was cleared
+        for (dd in s.time[dv]) { tm.d[dd] = tm.d[dd] || {}; for (kk in s.time[dv][dd]) tm.d[dd][kk] = Math.max(+tm.d[dd][kk] || 0, +s.time[dv][dd][kk] || 0); }
+      }
+      if (JSON.stringify(tm) !== was) { ls.set('jp_time', JSON.stringify(tm)); document.dispatchEvent(new CustomEvent('jp-time')); }
+    }
     var sw = s.writing;
     if (sw && sw.on) {
       var moved = false;
