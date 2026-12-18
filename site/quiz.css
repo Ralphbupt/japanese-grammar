@@ -757,6 +757,8 @@ a.q-btn { text-decoration: none; }
 .q-explain .q-weasy > summary, .q-explain .q-wmore > summary { padding: 0; font-weight: 400; }
 .q-explain .q-words { margin: 0 0 .7rem; }
 .q-explain .q-my { margin: .2rem 0 .8rem; }
+.q-sec-why > .q-my { margin: 1.25rem 0 .3rem; }   /* its own step after the options (aileen, 12-19: too close to 其他选项解析) */
+.q-sec-why > details.fd { margin: .9rem 0 0; }
 .q-explain .q-point { margin: 0 0 .7rem; padding: 0; border: 0; border-radius: 0; background: none; }
 /* Reading questions: the question in the reader's language, the paragraph of the evidence, every option open. */
 .q-rdq { margin: 0 0 .7rem; }
