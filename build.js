@@ -8602,14 +8602,15 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
   border-left-color: var(--ui);
 }
 /* The current lesson's grammar points, under its sidebar entry. */
-#sidebar .nav-sub { list-style: none; margin: .1rem 0 .4rem; padding: 0 0 0 2.4rem; border-left: 0; }
-#sidebar .nav-sub a { display: flex; gap: .4rem; align-items: baseline; padding: .22rem .8rem .22rem .5rem; font-size: .8rem; line-height: 1.35; color: var(--sidebar-text); text-decoration: none; border-left: 2px solid var(--sidebar-border, var(--border)); white-space: nowrap; overflow: hidden; flex-wrap: wrap; gap: 1rem .4rem; box-sizing: border-box; max-height: calc(1.35em + .44rem); }
+#sidebar .nav-sub { list-style: none; margin: .1rem 0 .45rem; padding: 0 0 0 .75rem; border-left: 0; }
+/* A point's row is its number and its pattern, on two lines when long; the bracketed gloss stays in the tooltip (cut to "（" it said nothing, and the heading beside the list has it). */
+#sidebar .nav-sub a { display: flex; gap: .4rem; align-items: baseline; padding: .22rem .35rem .22rem .5rem; font-size: .78rem; line-height: 1.35; color: var(--sidebar-text); text-decoration: none; border-left: 2px solid var(--sidebar-border, var(--border)); }
 #sidebar .nav-sub a:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
-#sidebar .nav-sub a.on { color: var(--sidebar-hover-text); border-left-color: var(--ui); background: var(--ui-soft); font-weight: 600; }
-#sidebar .nav-sub .ns-n { flex: none; min-width: 1.1rem; text-align: right; opacity: .7; font-variant-numeric: tabular-nums; }
-/* the gloss shows only with room for a few characters of it: otherwise it wraps to a second line, which the row's height hides (a lone （ at the edge said nothing) */
-#sidebar .nav-sub .ns-p { flex: 0 1 auto; max-width: calc(100% - 1.6rem); overflow: hidden; text-overflow: ellipsis; }
-#sidebar .nav-sub .ns-g { flex: 1 0 3.2rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; opacity: .75; font-size: .92em; }
+/* the point being read is heavier by a stroke, not by weight: bold is wider, and a row that wrapped only while current made the list jump */
+#sidebar .nav-sub a.on { color: var(--sidebar-heading); border-left-color: var(--ui); background: var(--ui-soft); -webkit-text-stroke: .5px currentColor; }
+#sidebar .nav-sub .ns-n { flex: none; min-width: .8rem; text-align: right; opacity: .7; font-variant-numeric: tabular-nums; }
+#sidebar .nav-sub .ns-p { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+#sidebar .nav-sub .ns-g { display: none; }
 #sidebar.collapsed .nav-sub { display: none; }
 /* Home table: a column's name leads to that kind's page for all levels. */
 .practice-index thead a { color: inherit; text-decoration: none; }
@@ -8660,6 +8661,16 @@ body.lang-en #sidebar .sb-m .sb-k { font-size: .78rem; padding: .3rem .14rem; }
 #sidebar .sb-grp { margin: .5rem 1rem .1rem 1.2rem; padding-top: .45rem; border-top: 1px dashed var(--sidebar-border, var(--border)); font-size: .7rem; font-weight: 600; line-height: 1.35; color: var(--sidebar-heading); opacity: .85; }
 #sidebar .nav-group-items > .sb-grp:first-child { margin-top: .15rem; padding-top: .1rem; border-top: 0; }
 #sidebar .nav-group-items .nav-item { padding-top: .22rem; padding-bottom: .22rem; }
+/* On a lesson page the lessons hang under 语法课程 (the owner, 12-18: the lesson sat left of its parent): one rail at
+   that row's text edge and everything further in; the lesson being read is the bold one, marked on the rail, its grammar
+   points one more step in. */
+#sidebar .sb-panel .nav-group-wrap.here { margin: .1rem 0 .55rem 2.75rem; border-left: 1px solid var(--sidebar-border, var(--border)); }
+#sidebar .sb-panel .here .nav-group { padding: .15rem .8rem .2rem .6rem; font-size: .72rem; opacity: .85; outline-offset: -2px; }
+#sidebar .sb-panel .here .nav-item { margin-left: -1px; padding-left: .55rem; padding-right: .5rem; border-left-width: 2px; font-size: .8rem; }
+#sidebar .sb-panel .here .nav-item:has(.nav-num) { gap: .4rem; }
+#sidebar .sb-panel .here .nav-num { width: auto; min-width: 1.15rem; }
+#sidebar .sb-panel .here .nav-item.active { background: none; color: var(--sidebar-heading); font-weight: 700; }
+#sidebar .sb-panel .here .sb-grp { margin: .5rem .6rem .1rem; }
 
 /* Main */
 #content {
