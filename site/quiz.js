@@ -47,11 +47,10 @@
   function ex(o) { return esc(typeof o === 'string' ? o : bi(o)).replace(/「[^「」\n]*」/g, function (m) { return '<span lang="ja">' + m + '</span>'; }); }
   // An explanation is a few labelled lines ("线索：…" / "Clue: …"): the label
   // goes in its own muted column so the eye finds each part; other lines stay whole.
-  function whyHtml(o, chip) {
-    return '<div class="q-why">' + String(bi(o) || '').split('\n').filter(function (l) { return l.trim(); }).map(function (l) {
-      var m = l.match(EN ? /^([A-Za-z][A-Za-z ]{1,13}):\s*(.+)$/ : /^([^：:「」，。\s]{1,6})[：:]\s*(.+)$/), c = m && chip ? '<span class="q-para">' + chip + '</span>' : '';
-      if (c) chip = '';
-      return m ? '<span class="q-why-k">' + esc(m[1]) + '</span><span>' + c + ex(m[2]) + '</span>' : '<span class="q-why-all">' + ex(l) + '</span>';
+  function whyHtml(o) {
+    return '<div class="q-why">' + String(typeof o === 'string' ? o : bi(o) || '').split('\n').filter(function (l) { return l.trim(); }).map(function (l) {
+      var m = l.match(EN ? /^([A-Za-z][A-Za-z ]{1,13}):\s*(.+)$/ : /^([^：:「」，。\s]{1,6})[：:]\s*(.+)$/);
+      return m ? '<span class="q-why-k">' + esc(m[1]) + '</span><span>' + ex(m[2]) + '</span>' : '<span class="q-why-all">' + ex(l) + '</span>';
     }).join('') + '</div>';
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -1573,6 +1572,7 @@
     var opts = root().querySelectorAll('.q-opt');
     for (var i = 0; i < opts.length; i++) {
       opts[i].disabled = true;
+      opts[i].classList.remove('q-picked');   // a passage's questions are picked first (blue), then marked right / wrong
       if (i === q.answer) opts[i].classList.add('q-ok');
       else if (i === choice) opts[i].classList.add('q-bad');
       if (okjOf(q, i)) opts[i].insertAdjacentHTML('beforeend', okjOf(q, i));
@@ -1628,16 +1628,18 @@
     var rows = q.type === 'narabe' ? [] : q.wrong.map(function (w, i) { return w ? { i: i, w: w } : null; }).filter(Boolean);
     var mineRow = rows.filter(function (r) { return r.i === choice; })[0];
     var optB = function (i) { return '<b lang="ja">' + (i + 1) + ' ' + q.options[i] + okjOf(q, i) + '</b>'; };
-    // A reading question has its own layout (aileen, 2026-12-18: "没有选项分析", "没有阅读理解的精髓"):
-    // the question in the reader's language · why the answer, with the paragraph the evidence is in ·
-    // every option, open · the reading tip of this kind of question.
+    // A reading question has its own layout (aileen, 2026-12-18: "没有选项分析", "没有阅读理解的精髓"; her six
+    // parts): the verdict · 题目解析 (the question in the reader's language, the answer, the reasoning) ·
+    // 原文定位 (the evidence, with the paragraph it stands in) · 选项分析 (every option, open) · 阅读技巧 · 相关知识.
     var rd = !!q.passage && !isCk(q) && q.type !== 'bunshou', trq = rd && bi(q.tr), pn = rd ? paraOf(q) : 0, tp = rd && tipOf(q);
-    h += '<div class="q-explain">';
-    if (rd && trq && typeof trq === 'string') h += '<div class="q-sec"><div class="q-sec-h">' + t('题目', 'The question') + '</div><p class="q-rdq">' + esc(trq) + '</p></div>';
-    h += '<div class="q-sec q-sec-why">';
+    h += '<div class="q-explain"><div class="q-sec q-sec-why">';
     if (rd) {
-      h += '<div class="q-okbox"><div class="q-box-k q-box-ok">' + t('为什么是 ', 'Why it’s ') + optB(q.answer) + '</div>' + whyHtml(q.why, pn ? t('第 ' + pn + ' 段', 'Paragraph ' + pn) : '') + '</div>' +
-        '<div class="q-sec-h q-sec-h2">' + t('选项分析', 'Each option') + '</div><ul class="q-wrong q-optall">' + q.options.map(function (o, i) {
+      var ev = '', rest = [];
+      String(bi(q.why) || '').split('\n').forEach(function (l) { var m = !ev && l.match(/^\s*(?:依据|Evidence)[：:]\s*(.+)$/); if (m) ev = m[1]; else if (l.trim()) rest.push(l); });
+      h += '<div class="q-sec-h">' + t('题目解析', 'The question') + '</div>' + (trq && typeof trq === 'string' ? '<p class="q-rdq">' + esc(trq) + '</p>' : '') +
+        '<div class="q-okbox"><div class="q-box-k q-box-ok">' + t('正确答案 ', 'The answer: ') + optB(q.answer) + '</div>' + whyHtml(rest.join('\n')) + '</div></div>';
+      if (ev) h += '<div class="q-sec"><div class="q-sec-h">' + t('原文定位', 'In the text') + (pn ? '<span class="q-para">' + t('第 ' + pn + ' 段', 'Paragraph ' + pn) + '</span>' : '') + '</div><p class="q-rdq" lang="ja">' + ex(ev) + '</p></div>';
+      h += '<div class="q-sec"><div class="q-sec-h">' + t('选项分析', 'Each option') + '</div><ul class="q-wrong q-optall">' + q.options.map(function (o, i) {
           var w = q.wrong[i], tag = i === q.answer ? '<span class="q-otag q-otag-ok">' + t('正确', 'Correct') + '</span>' : i === choice ? '<span class="q-otag q-otag-bad">' + t('你选的', 'Your pick') + '</span>' : '';
           return '<li class="' + (i === q.answer ? 'q-o-ok' : i === choice ? 'q-o-mine' : '') + '">' + optB(i) + tag + (w ? '<div>' + ex(w) + '</div>' : '') + '</li>';
         }).join('') + '</ul>';
@@ -1654,7 +1656,7 @@
     if (tp) h += '<div class="q-sec"><div class="q-sec-h">' + t('阅读技巧', 'Reading tip') + ' · ' + esc(bi(D.types[q.type])) + '</div><p class="q-rdq">' + esc(t(tp[0], tp[1])) + '</p></div>';
     if (sent && !rd) h += '<div class="q-sec"><div class="q-sec-h">' + t('句子', 'The sentence') + '</div><div class="q-sent">' + sent + '</div></div>';
     var more = wordsHtml(q) + (!left.length ? wholeHtml(q, D.passages) + passageWords(q) : '') + pointsHtml(q);
-    if (more) h += '<div class="q-sec">' + more + '</div>';
+    if (more) h += '<div class="q-sec">' + (rd ? '<div class="q-sec-h">' + t('相关知识', 'Words and the text') + '</div>' : '') + more + '</div>';
     // One row of actions: the AI first (for a miss it names the reader's pick), then note / share / save.
     var ai = !window.jpAI ? '' : '<button class="q-btn q-act q-act-ai" data-act="ai">' + ICO_BOT + ' ' + (ok ? t('AI 讲解', 'Explain with AI') : mineI >= 0 ? t('问 AI：为什么不能选 ' + (mineI + 1), 'Ask AI: why not ' + (mineI + 1) + '?') : t('问 AI：为什么选这个', 'Ask AI: why this answer?')) + '</button>' +
       '<button class="q-btn q-act" data-act="ai" data-mode="parse">' + t('拆解句子', 'Break down the sentence') + '</button>';

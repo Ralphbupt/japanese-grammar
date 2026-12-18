@@ -750,9 +750,10 @@ a.q-btn { text-decoration: none; }
 .q-explain .q-my { margin: .2rem 0 .8rem; }
 .q-explain .q-point { margin: 0 0 .7rem; padding: 0; border: 0; border-radius: 0; background: none; }
 /* Reading questions: the question in the reader's language, the paragraph of the evidence, every option open. */
-.q-rdq { margin: 0; }
+.q-rdq { margin: 0 0 .7rem; }
+.q-sec-h .q-para { margin-left: .6em; font-weight: 400; letter-spacing: 0; }
+.q-sec-why > .q-okbox:last-child { margin-bottom: 0; }
 .q-para { display: inline-block; margin-right: .45em; padding: 0 .55em; border: 1px solid color-mix(in srgb, var(--q-ok) 55%, transparent); border-radius: 99px; font-size: .78em; line-height: 1.6; color: var(--q-ok); white-space: nowrap; vertical-align: .08em; }
-.q-sec-h2 { margin-top: 1rem; }
 .q-optall { list-style: none; margin: .2rem 0 .8rem; padding: 0; }
 .q-optall li { margin: 0; padding: .45rem 0 .45rem .85rem; border-left: 3px solid var(--border); }
 .q-optall li + li { margin-top: .45rem; }
