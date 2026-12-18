@@ -1,5 +1,9 @@
-/* Home page, for a reader who has studied here: 继续学习 (the unfinished set, the last lesson, today's
- * practice), 今日复习 and the last seven days, in place of the introduction. Inline, right before the
+/* Home page, for a reader who has studied here, in place of the introduction — three parts from top to
+ * bottom (aileen's layout, 2026-12-18; before it: 继续学习 on the left, 今日复习 and 学习进度 on the right):
+ * 目标考试 (exam, countdown, how much of the level's question bank was tried), 今日学习 (今日练习 and 今日复习
+ * as two cards of one build, then the level's lessons and news to listen to as two small entries, an
+ * unfinished mock test as a third) and 学习进度 (the last seven days, one wide card). One solid button:
+ * the practice, or the review once today's set is done and something is due. Inline, right before the
  * hero, so it is there at first paint; everyone else (and a crawler) gets the page as it was.
  * A reader who has only opened lessons keeps the introduction, with one line above it.
  * jp_last_lesson = { id, t (ms), k, n: grammar point reached / all, h: its heading id, done, ti, nx: next lesson },
@@ -18,6 +22,11 @@
   function ls(k) { try { return JSON.parse(localStorage.getItem(k)) || null; } catch (e) { return null; } }
   function a(href, to, cls, html) { return '<a' + (cls ? ' class="' + cls + '"' : '') + ' data-h="' + esc(href) + '" data-to="' + to + '" href="/' + esc(href) + '">' + html + '</a>'; }
   function num(id) { return (/^lesson(\d+)/.exec(id) || [])[1] || ''; }
+  // Lucide: book-open, headphones, timer
+  var IC = { lesson: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
+    news: '<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>',
+    mock: '<line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/>' };
+  function ico(k) { return '<svg class="hd-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[k] + '</svg>'; }
 
   // ─── The exam aimed at: the first Sunday of July or December ───
   function exDate(k) { var d = new Date(+k.slice(0, 4), +k.slice(5) - 1, 1); d.setDate(1 + (7 - d.getDay()) % 7); return d; }
@@ -39,10 +48,12 @@
         (g ? '<hr>' + nextEx().map(function (k) { return btn('gex', k, g.ex === k, exName(k)); }).join('') + '<button type="button" class="hd-x" data-goff="1">' + b('不设目标', 'No exam') + '</button><button type="button" class="hd-x" data-gok="1">' + b('好了', 'Done') + '</button>' : '') + '</div></section>';
     }
     var n = daysTo(g.ex), d = exDate(g.ex), m = d.getMonth() + 1, c = T.count(g.lv);
-    return h + '<div><h2>' + b('目标考试', 'Your exam') + '</h2><p class="hd-ex">JLPT ' + g.lv + ' · ' + exName(g.ex) + '</p><small>' +
-      (n ? b('还有 <b>' + n + '</b> 天（预定 ' + m + ' 月 ' + d.getDate() + ' 日）', '<b>' + n + '</b> day' + (n === 1 ? '' : 's') + ' to go (expected ' + (m === 7 ? 'July ' : 'December ') + d.getDate() + ')') : b('就是今天，加油！', 'It is today. Good luck!')) + '</small></div>' +
-      '<div class="hd-done">' + (c ? b(g.lv + ' 的题做过 ' + c[0] + ' / ' + c[1], c[0] + ' of ' + c[1] + ' ' + g.lv + ' questions tried') : '&nbsp;') + '<span class="hd-bar">' + (c && c[0] ? '<i style="width:' + c[0] * 100 / c[1] + '%"></i>' : '') + '</span>' +
-      (g.ex === '2027-07' ? a('jlpt-july-2027/', 'exam', '', b('考试安排', 'Dates and times')) : '') + '<button type="button" data-gedit="1">' + b('修改', 'Change') + '</button></div></section>';
+    return h + '<div class="hd-goal-t"><div><h2>' + b('目标考试', 'Your exam') + '</h2><p class="hd-ex"><span class="hd-j">JLPT </span>' + g.lv + ' · ' + exName(g.ex) + '</p><small>' +
+      b('预定 ' + m + ' 月 ' + d.getDate() + ' 日（周日）', 'Expected Sunday, ' + (m === 7 ? 'July ' : 'December ') + d.getDate()) + '</small></div>' +
+      '<p class="hd-cd">' + (n ? b('还有 <b>' + n + '</b> 天', '<b>' + n + '</b> day' + (n === 1 ? '' : 's') + ' to go') : b('就是今天，加油！', 'It is today. Good luck!')) + '</p></div>' +
+      // The share of the bank tried, not how ready the reader is: named as that.
+      '<div class="hd-done"><span>' + b(g.lv + ' 题库完成进度', g.lv + ' question bank') + (c ? ' <b>' + c[0] + '</b> / ' + c[1] : '') + '</span><span class="hd-bar">' + (c && c[0] ? '<i style="width:' + c[0] * 100 / c[1] + '%"></i>' : '') + '</span>' +
+      '<span class="hd-done-a">' + (g.ex === '2027-07' ? a('jlpt-july-2027/', 'exam', '', b('考试安排', 'Dates and times')) : '') + '<button type="button" data-gedit="1">' + b('修改', 'Change') + '</button></span></div></section>';
   }
 
   // What there is to go on with, the latest first.
@@ -52,7 +63,7 @@
     var s = S.session, open = s && s.ids && s.i < s.ids.length && /^N[1-5]$/.test(s.level || '');
     if (open) {
       var st = s.t || 0; (s.res || []).forEach(function (r) { var y = A[r.id], z = y && y[y.length - 1]; if (z && z.t > st) st = z.t; });
-      xs.push({ t: st * 1000, to: 'set', lv: s.level, href: s.level.toLowerCase() + '-practice/#start=resume', h: b(s.level + ' 练习做到一半', 'Unfinished ' + s.level + ' set'), p: b('做到第 ' + (s.i + 1) + ' / ' + s.ids.length + ' 题', 'Question ' + (s.i + 1) + ' of ' + s.ids.length) });
+      xs.push({ t: st * 1000, to: 'set', lv: s.level, i: s.i, n: s.ids.length, href: s.level.toLowerCase() + '-practice/#start=resume', h: b(s.level + ' 练习做到一半', 'Unfinished ' + s.level + ' set'), p: b('做到第 ' + (s.i + 1) + ' / ' + s.ids.length + ' 题', 'Question ' + (s.i + 1) + ' of ' + s.ids.length) });
     }
     for (id in M) {
       var c = M[id] && M[id].current, m = /^n([1-5])-/.exec(id);
@@ -61,39 +72,59 @@
     if (L && L.id) {
       var nx = L.done && L.nx, to = nx || L, no = num(to.id), ti = to.ti || {};
       xs.push({ t: L.t, to: nx ? 'next_lesson' : 'lesson', lv: L.lv, href: to.id + '/' + (!nx && L.k > 1 && L.h ? '#' + encodeURI(L.h) : ''), h: b('第 ' + no + ' 课 ' + '<span lang="ja">' + esc(ti.zh) + '</span>', 'Lesson ' + no + ': ' + esc(ti.en || ti.zh)),
-        p: nx ? b('第 ' + num(L.id) + ' 课看完了，接着下一课', 'You finished lesson ' + num(L.id) + '; this is the next one') : L.k ? b('上次看到第 ' + L.k + ' / ' + L.n + ' 个语法点', 'You were at grammar point ' + L.k + ' of ' + L.n) : b('上次看到这一课', 'The last lesson you opened') });
+        p: nx ? b('第 ' + num(L.id) + ' 课看完了，接着第 ' + no + ' 课', 'You finished lesson ' + num(L.id) + '; lesson ' + no + ' is next') : L.k ? b('第 ' + no + ' 课，上次看到第 ' + L.k + ' / ' + L.n + ' 个语法点', 'Lesson ' + no + ': you were at grammar point ' + L.k + ' of ' + L.n) : b('上次看到第 ' + no + ' 课', 'Lesson ' + no + ' was the last one you opened') });
     }
     xs.sort(function (p, q) { return q.t - p.t; });
     var pk = null; try { pk = localStorage.getItem('jp_sb_lv'); } catch (e) {}
     lv = LV.indexOf(pk) >= 0 ? pk : lv || (L && L.lv) || 'N5';
-    // #start=daily leaves an unfinished set alone, so the two never show together.
-    if (!open) xs.push({ to: 'daily', lv: lv, href: lv.toLowerCase() + '-practice/#start=daily', h: b(lv + ' 今日练习', lv + ' practice for today'), p: b('一组题，每题都有解析', 'One set, every question explained') });
-    // Never one lonely row in a tall card: the level's lessons and its news to listen to fill it up.
-    var lo = lv.toLowerCase(), fill = [
-      { to: 'lessons', lv: lv, href: lv + '/', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: b('按顺序一课一课学，每课后面有练习', 'One lesson at a time, each with its own practice') },
-      { to: 'news', lv: lv, href: lo + '-news-audio/', h: b('听一篇 ' + lv + ' 新闻', 'Listen to a news story at ' + lv), p: b('先听，再看文字和翻译', 'Listen first, then read the text and translation') }];
-    if (xs.some(function (x) { return /lesson/.test(x.to); })) fill.shift();
-    xs = xs.slice(0, 3); while (xs.length < 3 && fill.length) xs.push(fill.shift());
     return { xs: xs, lv: lv };
   }
-  function contHtml(xs, lv) {
+  // A reader who has only opened lessons: one card above the introduction.
+  function contHtml(xs) {
     return '<section class="hd-card hd-go"><h2>' + b('继续学习', 'Carry on') + '</h2><ul>' + xs.map(function (x, i) {
       return '<li>' + a(x.href, x.to, i ? '' : 'hd-first', '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i aria-hidden="true">' + (i ? '›' : b('继续', 'Go') + ' →') + '</i>') + '</li>';
     }).join('') + '</ul>' + '</section>';
   }
-  function reviewHtml() {
-    var D = T.due(), P = T.plan(), R = P && T.left(P), n = D.w.length + D.g.length + D.q.length, h = '<section class="hd-card hd-rev' + ((P ? T.size(R) : n) ? ' hd-due' : '') + '"><h2>' + b('今日复习', 'Today’s review') + '</h2>';
+  // 今日学习: today's practice and today's review as two cards of one build (title, figures, one line,
+  // button), then the level's lessons and its news to listen to. Everything follows the level.
+  function todayHtml(S, R) {
+    var lv = R.lv, lo = lv.toLowerCase(), set = R.xs.filter(function (x) { return x.to === 'set'; })[0], sz = (S.prefs || {}).size || 5, td = S.days[T.day()] || 0;
+    var D = T.due(), P = T.plan(), Rm = P && T.left(P), all = D.w.length + D.g.length + D.q.length, due = P ? T.size(Rm) : all;
+    var revOn = !set && td >= sz && due > 0;   // today's set is done and something is due: the review is next
+    var fig = function (xs) { return '<p class="hd-n">' + xs.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</p>'; };
+    var sub = function (z, e, cls) { return '<p class="hd-sub' + (cls || '') + '">' + b(z, e) + '</p>'; };
+    var btn = function (href, to, on, z, e) { return a(href, to, 'hd-btn' + (on ? ' on' : ''), b(z, e) + ' →'); };
+    var prac = '<section class="hd-card hd-task hd-prac"><h3>' + b('今日练习', 'Today’s practice') + '<i>' + (set ? set.lv : lv) + '</i></h3>' +
+      (set ? fig([b('还剩 <b>' + (set.n - set.i) + '</b> / ' + set.n + ' 题', '<b>' + (set.n - set.i) + '</b> of ' + set.n + ' left')]) + sub('上次的一组没做完，答过的都还在', 'Your last set is unfinished; your answers are kept') + btn(set.href, 'set', 1, '继续练习', 'Continue')
+        // #start=daily leaves an unfinished set alone, so the two never show together. A minute a question, as on the practice page.
+        : fig([b('<b>' + sz + '</b> 题', '<b>' + sz + '</b> question' + (sz === 1 ? '' : 's')), b('约 <b>' + sz + '</b> 分钟', 'about <b>' + sz + '</b> min')]) +
+          (td ? sub('今天已做 ' + td + ' 题', td + ' answered today') : sub('一组题，每题都有解析', 'One set, every question explained')) +
+          btn(lo + '-practice/#start=daily', 'daily', !revOn, td >= sz ? '再来一组' : '开始练习', td >= sz ? 'Another set' : 'Start practice')) + '</section>';
     var parts = function (w, g, q) {
-      return '<p class="hd-n">' + [[w, '生词', 'word'], [g, '语法卡', 'card'], [q, '错题', 'mistake']].filter(function (x) { return x[0]; }).map(function (x) { return '<span><b>' + x[0] + '</b> ' + b(x[1], x[2] + (x[0] === 1 ? '' : 's')) + '</span>'; }).join('') + '</p>';
+      return fig([[q, '错题', 'mistake'], [w, '生词', 'word'], [g, '语法卡', 'card']].filter(function (x) { return x[0]; }).map(function (x) { return '<b>' + x[0] + '</b> ' + b(x[1], x[2] + (x[0] === 1 ? '' : 's')); }));
     };
-    var go = function (z, e, on) { return a('review/', 'review', 'hd-btn' + (on ? ' on' : ''), b(z, e) + ' →'); };
-    if (P && T.size(R)) return h + parts(R.w.length, R.g.length, T.qCount(R.q)) + go('接着复习', 'Carry on', 1) + '</section>';
-    if (P) return h + '<p class="hd-p">✓ ' + b('今天的做完了', 'Done for today') + '</p>' + go('看复习页', 'Open the review page') + '</section>';
-    if (n) {
-      var w = Math.min(D.w.length, T.CAP.w), g = Math.min(D.g.length, T.CAP.g), q = Math.min(D.q.length, T.CAP.q), m = T.mins(w, g, q);
-      return h + parts(w, g, q) + go('开始，约 ' + m + ' 分钟', 'Start, about ' + m + ' min', 1) + '</section>';
-    }
-    return h + '<p class="hd-p">' + b('今天没有到期的。做错的题和存的词，到日子会出现在这里。', 'Nothing due today. Questions you miss and words you save come back here when they are due.') + '</p></section>';
+    var about = function (w, g, q) { var m = T.mins(w, g, q); return sub('约 ' + m + ' 分钟', 'About ' + m + ' min'); };
+    var rev = '<section class="hd-card hd-task hd-rev' + (due ? ' hd-due' : '') + '"><h3>' + b('今日复习', 'Today’s review') + '</h3>';
+    if (P && due) rev += parts(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + about(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + btn('review/', 'review', revOn, '接着复习', 'Carry on');
+    else if (P) rev += sub('✓ 今天的做完了', '✓ Done for today', ' hd-ok') + btn('review/', 'review', 0, '看复习页', 'Open the review page');
+    else if (all) {
+      var w = Math.min(D.w.length, T.CAP.w), g = Math.min(D.g.length, T.CAP.g), q = Math.min(D.q.length, T.CAP.q);
+      rev += parts(w, g, q) + about(w, g, q) + btn('review/', 'review', revOn, '开始复习', 'Start review');
+    } else rev += sub('今天没有到期的。做错的题和存的词，到日子会出现在这里。', 'Nothing due today. Questions you miss and words you save come back here when they are due.') + btn('review/', 'review', 0, '看复习页', 'Open the review page');
+    rev += '</section>';
+    // title, figures and the line as one block, the button after it (phones set the review's side by side)
+    var wrap = function (h) { var i = h.indexOf('<h3>'), j = h.lastIndexOf('<a '); return h.slice(0, i) + '<div class="hd-task-t">' + h.slice(i, j) + '</div>' + h.slice(j); };
+    prac = wrap(prac); rev = wrap(rev);
+    // The level's lessons (with the place the reader was at, when it is a lesson of this level) and its news
+    // to listen to; a mock test left unfinished in the last week is a third entry.
+    var les = R.xs.filter(function (x) { return /lesson/.test(x.to) && x.lv === lv; })[0], mk = R.xs.filter(function (x) { return x.to === 'mock'; })[0];
+    var nav = [les ? { to: les.to, href: les.href, ic: 'lesson', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: les.p }
+        : { to: 'lessons', href: lv + '/', ic: 'lesson', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: b('按顺序一课一课学，每课后面有练习', 'One lesson at a time, each with its own practice') },
+      { to: 'news', href: lo + '-news-audio/', ic: 'news', h: b(lv + ' 新闻听力', lv + ' news to listen to'), p: b('先听，再看文字和翻译', 'Listen first, then read the text and translation') }];
+    if (mk) nav.push({ to: 'mock', href: mk.href, ic: 'mock', h: mk.h, p: mk.p });
+    return { tos: [set ? 'set' : 'daily'].concat(nav.map(function (x) { return x.to; })),
+      h: '<section class="hd-today"><h2>' + b('今日学习', 'Today') + '</h2><div class="hd-two">' + prac + rev + '</div><div class="hd-nav">' + nav.map(function (x) {
+        return a(x.href, x.to, 'hd-navc', ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i aria-hidden="true">›</i>'); }).join('') + '</div></section>' };
   }
   // Study time (settings-modal.js keeps it in jp_time; read here because this runs before that script):
   // every device's seconds of the last seven days, by day and by activity. Names as in jpTime.CATS.
@@ -118,14 +149,19 @@
     while (ck(d)) { st++; d.setDate(d.getDate() - 1); }
     var timed = tsum >= 60;   // a minute of study recorded: the bars show time, not answers
     cats = Object.keys(by).filter(function (n) { return by[n] >= 30; }).sort(function (a, z) { return by[z] - by[a]; });
-    return '<section class="hd-card"><h2>' + b('学习进度', 'Progress') + '</h2><p class="hd-n">' + (timed ? '<span>' + dur(tsum, 1) + b('，近 7 天', ' in 7 days') + '</span><span><b>' + sum + '</b> ' + b('题', sum === 1 ? 'answer' : 'answers') + '</span>' : '<span><b>' + sum + '</b> ' + b('题，近 7 天', sum === 1 ? 'answer in 7 days' : 'answers in 7 days') + '</span>') + (st > 1 ? '<span>' + b('连续 <b>' + st + '</b> 天', '<b>' + st + '</b> days in a row') + '</span>' : '') + '</p>' +
-      '<div class="hd-week">' + xs.map(function (x, i) {
+    var stat = function (k, v, x) { return '<div><dt>' + k + '</dt><dd>' + v + '</dd>' + (x ? '<small>' + x + '</small>' : '') + '</div>'; };
+    return '<section class="hd-card hd-prog"><div class="hd-prog-h"><h2>' + b('学习进度', 'Progress') + '</h2>' + a('progress/#time', 'progress', 'hd-more', b('查看全部进度', 'All progress') + ' →') + '</div>' +
+      '<div class="hd-prog-b"><dl class="hd-stats">' + (timed ? stat(b('近 7 天学习', 'Study, last 7 days'), dur(tsum, 1)) : '') +
+      stat(b('近 7 天做题', 'Answers, last 7 days'), b('<b>' + sum + '</b> 题', '<b>' + sum + '</b>')) +
+      stat(b('今日打卡', 'Today'), '<span class="hd-ck' + (today ? ' on' : '') + '">' + (today ? b('✓ 已打卡', '✓ Studied') : b('还没打卡', 'Not yet')) + '</span>',
+        st > 1 ? b('连续 ' + st + ' 天', st + ' days in a row') : today ? '' : b('答一题或学一分钟就算', 'One question or one minute counts')) + '</dl>' +
+      '<div class="hd-chart"><div class="hd-week">' + xs.map(function (x, i) {
         var v = timed ? x[2] : x[1], top = timed ? tmx : mx, tip = x[3] + (x[2] >= 30 ? ' · ' + mins(x[2]) + ' min' : '') + ' · ' + x[1] + ' Q';
         return '<span' + (i === 6 ? ' class="now"' : '') + ' title="' + tip + '"><small>' + (v ? (timed ? mins(v) : v) : '') + '</small><i style="height:' + (v ? Math.max(.25, v * 2.2 / top).toFixed(2) : 0) + 'rem"></i><em>' + b('日一二三四五六'.charAt(x[0]), 'SMTWTFS'.charAt(x[0])) + '</em></span>'; }).join('') + '</div>' +
-      (timed ? '<p class="hd-cap">' + b('每天的学习时间（分钟）。花在：', 'Minutes of study a day. Spent on:') + '</p><ul class="hd-time">' + cats.slice(0, 5).map(function (n) {
-        return '<li><span>' + b(TC[n][0], TC[n][1]) + '</span><i><u style="width:' + Math.max(3, Math.round(by[n] * 100 / by[cats[0]])) + '%"></u></i><em>' + dur(by[n]) + '</em></li>'; }).join('') + '</ul>' : '') +
-      '<p class="hd-ck' + (today ? ' on' : '') + '">' + (today ? b('✓ 今天已打卡', '✓ Studied today') : b('今天还没打卡：答一题或学一分钟就算。', 'Nothing yet today: one question or one minute counts.')) + '</p>' +
-      '<p class="hd-acts">' + a('progress/#time', 'progress', 'hd-btn', b('看全部进度', 'All progress') + ' →') + (today || st ? '<button type="button" class="hd-btn" data-ckshare>' + b('分享打卡', 'Share') + '</button>' : '') + '</p></section>';
+      '<p class="hd-cap">' + (timed ? b('每天的学习时间（分钟）', 'Minutes of study a day') : b('每天做的题数', 'Answers a day')) + '</p></div></div>' +
+      (timed && cats.length || today || st ? '<div class="hd-prog-f">' + (timed && cats.length ? '<ul class="hd-time">' + cats.slice(0, 5).map(function (n) {
+        return '<li><span>' + b(TC[n][0], TC[n][1]) + '</span><i><u style="width:' + Math.max(3, Math.round(by[n] * 100 / by[cats[0]])) + '%"></u></i><em>' + dur(by[n]) + '</em></li>'; }).join('') + '</ul>' : '<span></span>') +
+        (today || st ? '<button type="button" class="hd-btn" data-ckshare>' + b('分享打卡', 'Share') + '</button>' : '') + '</div>' : '') + '</section>';
   }
   function render() {
     var S = T.state(), L = ls('jp_last_lesson'), W = S.words, has = Object.keys(S.answers).length > 0 || Object.keys(W).some(function (k) { return W[k] && W[k].t > 0; });
@@ -135,11 +171,12 @@
     var R = rows(S, L);
     // The lower half of the page shows this level only (build.js homeLvHtml, CSS by html[data-hlv]).
     if (has) document.documentElement.setAttribute('data-hlv', R.lv);
+    var TD = has ? todayHtml(S, R) : null;
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
-    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + contHtml(R.xs, R.lv) + reviewHtml() + weekHtml(S) + '</div>';
+    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + weekHtml(S) + '</div>';
     el.hidden = false;
     links();
-    if (!sent && T.ready()) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: R.xs.map(function (x) { return x.to; }).join(','), tm: el.querySelector('.hd-time') ? 1 : 0 }); }
+    if (!sent && T.ready()) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: (TD ? TD.tos : R.xs.map(function (x) { return x.to; })).join(','), tm: el.querySelector('.hd-time') ? 1 : 0 }); }
   }
   function links() {
     var dir = document.body.classList.contains('lang-en') ? '/' : '/zh/';
