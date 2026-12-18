@@ -3840,6 +3840,8 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     try { window.dispatchEvent(new CustomEvent('jp-lv')); } catch (x) {}
     if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: pageLv || '' });
   });
+  // A level picked on the page itself (the home page's 换一个级别) moves the sidebar too.
+  window.addEventListener('jp-lv', function () { var v = null; try { v = localStorage.getItem('jp_sb_lv'); } catch (x) {} if (LV.test(v || '') && v !== curLevel && !pageLv) { curLevel = v; showLv(v); } });
   // 学习工具: open on its own pages, else as this browser left it.
   var tb = sidebar.querySelector('.sb-tb'), tbox = document.getElementById('sb-tools');
   function openTools(on) { tbox.hidden = !on; tb.setAttribute('aria-expanded', on ? 'true' : 'false'); }
@@ -4048,6 +4050,54 @@ ${SETTINGS_SCRIPT}`;
       </tbody>
     </table></div>
   </section>`;
+  // The lower half for a reader who has a level (aileen, 2026-12-18: 已经选了级别，但下面依然有全级别的东西):
+  // that level's 系统学习 and 专项练习 — the sidebar's own rows (SB_LEARN / SB_DRILL) with how much is behind
+  // each — then 学习工具. All five levels are in the page; home-dash.js names the one to show
+  // (html[data-hlv]) and CSS shows it in place of the all-level table, the level cards and 使用方法.
+  // New readers and crawlers keep the page as it was.
+  const homeLvHtml = !quizPages("N5").length ? "" : (() => {
+    const tile = (grp, href, zh, en, nzh, nen) => `<a class="hl-c" data-g="${grp}" data-h="${href}" href="${SITE_PATH}${href}"><b>${sbTx(zh, en)}</b>${nzh ? `<small>${sbTx(nzh, nen)}</small>` : ""}</a>`;
+    const levels = QUIZ_LEVELS.filter((lv) => quizPages(lv).length).map((lv) => {
+      const l = lv.toLowerCase(), f = (t) => t.replace(/\{l\}/g, l).replace(/\{L\}/g, lv), qs = loadQuizLevel(lv).qs;
+      const n = (kind) => qs.filter((q) => q._kind === kind).length, other = ["choukai", "dokkai", "moji-goi"];
+      const mocks = fs.readdirSync(path.join(__dirname, "questions", lv)).filter((d) => /^mock-\d+$/.test(d) && fs.existsSync(path.join(__dirname, "questions", lv, d, "bunpou.json"))).length;
+      const wrFile = path.join(__dirname, "questions", "writing", `${l}.json`), wr = fs.existsSync(wrFile) ? JSON.parse(fs.readFileSync(wrFile, "utf8")).length : 0;
+      const qn = (k) => [`${k} 题`, `${k} questions`];
+      const note = {
+        "lesson00/": ["平假名、片假名", "Hiragana and katakana"],
+        "{L}/": [`${levelCounts[lv]} 课，每课后面有练习`, `${levelCounts[lv]} lessons, each with practice`],
+        "{l}-words/": ["按考频排好，每天学一组", "By how often they are tested, a group a day"],
+        "{l}-vocabulary-list/": ["真题里考过的词", "Words real tests have asked"],
+        "{l}-news-audio/": ["新闻音频，先听再看原文", "News to listen to, text after"],
+        "{l}-news/": ["分级新闻，点词看意思", "Graded news, tap a word for its meaning"],
+        "{l}-practice/": qn(qs.length),
+        "{l}-vocabulary/": qn(n("moji-goi")),
+        "{l}-grammar/": qn(qs.filter((q) => !other.includes(q._kind)).length),
+        "{l}-listening/": qn(n("choukai")),
+        "{l}-reading/": qn(n("dokkai")),
+        "{l}-writing/": wr ? qn(wr) : ["", ""],
+        "{l}-mock-test/": [`${mocks} 套，计时`, `${mocks} timed tests`],
+      };
+      const rows = (grp, list) => list.map((r) => r[0]).filter((x) => !x[4] || x[4].includes(lv)).map((x) => tile(grp, f(x[0]), x[1], x[2], ...(note[x[0]] || ["", ""]))).join("");
+      return `
+    <div class="hl" data-lv="${lv}">
+      <h2>${sbTx("系统学习", "Learn")} <small>${lv}</small></h2>
+      <div class="hl-grid">${rows("learn", SB_LEARN)}</div>
+      <h2>${sbTx("专项练习", "Practise")} <small>${lv}</small></h2>
+      <div class="hl-grid">${rows("drill", SB_DRILL)}</div>
+    </div>`;
+    }).join("");
+    const tools = GUIDE_GROUPS.filter((g) => g.side).map((g) => tile("tools", `guides/#${g.id}`, g.zh, g.en, g.pages.slice(0, 2).map((x) => x[1]).join("、") + " …", g.pages.slice(0, 2).map((x) => x[2]).join(", ") + " …"));
+    tools.push(tile("tools", "anki/", "Anki 卡组", "Anki decks", "每个级别的语法卡，可下载", "Grammar cards for every level"));
+    tools.push(tile("tools", "ai-japanese-speaking-prompts/", "口语", "Speaking", "用 AI 练口语的提示词", "Prompts for speaking practice with AI"));
+    if (NOTES_SRC) tools.push(tile("tools", "discuss/", "讨论区", "Discussion", "提问、看别人问过什么", "Ask, and see what others asked"));
+    return `
+  <section class="home-lv" id="home-lv">${levels}
+    <h2>${sbTx("学习工具", "Guides and tools")}</h2>
+    <div class="hl-grid">${tools.join("")}</div>
+    <p class="hl-other">${sbTx("换一个级别：", "Another level: ")}${HOME_PICK_LV.map(([L, zh, , en]) => `<button type="button" data-lv="${L}"><b>${L}</b> ${sbTx(zh, en)}</button>`).join("")}</p>
+  </section>`;
+  })();
   const homeQuestionCount = (Math.floor(QUIZ_LEVELS.reduce((n, lv) => n + loadQuizLevel(lv).qs.length, 0) / 100) * 100).toLocaleString("en-US") + "+";
   // The hero shows what the site is by being it: one sentence, marked the way
   // a teacher marks a notebook (the grammar point in red, a note beside it).
@@ -4071,7 +4121,7 @@ ${SETTINGS_SCRIPT}`;
       <p class="hero-tr"><span class="lang-zh">明明吃了药，还是疼。</span><span class="lang-en">I took the medicine, and it still hurts.</span></p>
       <figcaption><b lang="ja">〜のに</b><span class="lang-zh">明明……却……：结果和预想的相反，带着意外或不满。</span><span class="lang-en">even though …: the result goes against what you expected, with surprise or complaint.</span> <a href="lesson15/"><span class="lang-zh">第 15 课</span><span class="lang-en">Lesson 15</span></a></figcaption>
     </figure>${HOME_TRY_SLOT}
-  </header>${homePracticeHtml}
+  </header>${homeLvHtml}${homePracticeHtml}
   <section class="home-levels">
     <h2><span class="lang-zh">按级别学习</span><span class="lang-en">Browse by JLPT level</span></h2>
     <div class="level-grid">
@@ -9092,6 +9142,24 @@ body.sidebar-collapsed #content.home {
   }
 }
 /* The returning reader's home (site/home-dash.js) */
+.home-lv, .home-lv .hl { display: none; }
+html.has-dash[data-hlv] .home-lv { display: block; margin: 0 0 2.4rem; }
+html.has-dash[data-hlv] :is(.home-practice, .home-levels, .home-howto) { display: none; }
+html[data-hlv="N5"] .hl[data-lv="N5"], html[data-hlv="N4"] .hl[data-lv="N4"], html[data-hlv="N3"] .hl[data-lv="N3"], html[data-hlv="N2"] .hl[data-lv="N2"], html[data-hlv="N1"] .hl[data-lv="N1"] { display: block; }
+.home-lv h2 { display: flex; align-items: baseline; gap: .5rem; font-size: 1.15rem; margin: 1.9rem 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }
+.home-lv h2 small { font-size: .8rem; font-weight: 500; color: var(--text-muted); }
+.hl-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; }
+.hl-c { display: grid; align-content: start; gap: .2rem; min-height: 4.2rem; padding: .75rem .9rem .8rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg); color: inherit; text-decoration: none; }
+.hl-c:is(:hover, :focus-visible) { border-color: var(--ui); background: var(--ui-soft); }
+.hl-c b { font-weight: 600; color: var(--text); }
+.hl-c small { font-size: .82rem; line-height: 1.5; color: var(--text-muted); }
+.hl-other { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 1.6rem 0 0; font-size: .88rem; color: var(--text-muted); }
+.hl-other button { padding: .25rem .7rem; border: 1px solid var(--border); border-radius: 999px; background: none; color: var(--text-muted); font: inherit; cursor: pointer; }
+.hl-other button:hover { border-color: var(--ui); color: var(--ui); }
+.hl-other button b { color: var(--text); font-weight: 600; }
+html[data-hlv="N5"] .hl-other [data-lv="N5"], html[data-hlv="N4"] .hl-other [data-lv="N4"], html[data-hlv="N3"] .hl-other [data-lv="N3"], html[data-hlv="N2"] .hl-other [data-lv="N2"], html[data-hlv="N1"] .hl-other [data-lv="N1"] { display: none; }
+@media (max-width: 1000px) { .hl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .hl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; } .hl-c { padding: .65rem .75rem .7rem; } .home-lv h2 { margin-top: 1.5rem; } }
 html.has-dash .home-hero { display: none; }
 #home-dash { padding: 2rem 0 .6rem; }
 html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
@@ -9152,11 +9220,6 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-week em { width: 100%; padding-top: .2rem; border-top: 1px solid var(--border); text-align: center; font-style: normal; font-size: .72rem; line-height: 1.3; color: var(--text-muted); }
 .hd-grid { margin-bottom: 1.6rem; }
 .hd-grid .hd-go { display: flex; flex-direction: column; }
-.hd-more { margin-top: auto; padding-top: 1.1rem; font-size: .92rem; }
-.hd-more p { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; margin: .5rem 0 0; }
-.hd-more p > span:first-child { color: var(--text-muted); }
-.hd-go .hd-more a { display: inline; padding: 0; border: 0; color: var(--link); }
-.hd-go .hd-more a:hover { text-decoration: underline; }
 @media (max-width: 820px) { .hd-grid { grid-template-columns: minmax(0, 1fr); gap: .8rem; } }
 @media (max-width: 768px) { #home-dash { padding-top: .8rem; } #home-dash h1 { font-size: 1.4rem; margin-bottom: .8rem; } .hd-card { padding: 1rem; } .hd-go a, .hd-go a.hd-first { gap: .6rem; padding: .8rem; } .hd-go a b { font-size: .98rem; } .hd-go a.hd-first i { padding: .45rem .75rem; } }
 .home-hero {

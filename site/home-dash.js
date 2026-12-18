@@ -78,13 +78,7 @@
   function contHtml(xs, lv) {
     return '<section class="hd-card hd-go"><h2>' + b('继续学习', 'Carry on') + '</h2><ul>' + xs.map(function (x, i) {
       return '<li>' + a(x.href, x.to, i ? '' : 'hd-first', '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i aria-hidden="true">' + (i ? '›' : b('继续', 'Go') + ' →') + '</i>') + '</li>';
-    }).join('') + '</ul>' + (lv ? moreHtml(lv) : '') + '</section>';
-  }
-  // One skill at a time on this level, and the other levels.
-  function moreHtml(lv) {
-    var lo = lv.toLowerCase();
-    return '<div class="hd-more"><p><span>' + b(lv + ' 专项', lv + ' by skill') + '</span>' + [['vocabulary', '词汇', 'Vocabulary'], ['grammar', '语法', 'Grammar'], ['listening', '听力', 'Listening'], ['reading', '阅读', 'Reading'], ['mock-test', '模拟题', 'Mock tests']].map(function (x) { return a(lo + '-' + x[0] + '/', x[0], '', b(x[1], x[2])); }).join('') +
-      '</p><p><span>' + b('别的级别', 'Other levels') + '</span>' + LV.filter(function (l) { return l !== lv; }).map(function (l) { return a(l.toLowerCase() + '-practice/', 'level', '', l); }).join('') + '</p></div>';
+    }).join('') + '</ul>' + '</section>';
   }
   function reviewHtml() {
     var D = T.due(), P = T.plan(), R = P && T.left(P), n = D.w.length + D.g.length + D.q.length, h = '<section class="hd-card"><h2>' + b('今日复习', 'Today’s review') + '</h2>';
@@ -135,8 +129,11 @@
   function render() {
     var S = T.state(), L = ls('jp_last_lesson'), W = S.words, has = Object.keys(S.answers).length > 0 || Object.keys(W).some(function (k) { return W[k] && W[k].t > 0; });
     document.documentElement.classList.toggle('has-dash', has);
+    if (!has) document.documentElement.removeAttribute('data-hlv');
     if (!has && !(L && L.id)) { el.hidden = true; return; }
     var R = rows(S, L);
+    // The lower half of the page shows this level only (build.js homeLvHtml, CSS by html[data-hlv]).
+    if (has) document.documentElement.setAttribute('data-hlv', R.lv);
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
     else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + contHtml(R.xs, R.lv) + reviewHtml() + weekHtml(S) + '</div>';
     el.hidden = false;
@@ -168,6 +165,22 @@
     render(); at = el.querySelector(at); if (at) at.focus();
   });
   addEventListener('jp-lv', render);   // the sidebar's level changed
+  // The level's modules below the panel (#home-lv): links go to the reader's language like the panel's
+  // own (set as the pointer or the keyboard reaches them: the section comes after this script), and
+  // 换一个级别 picks the level for the whole site, the same as the sidebar's switch.
+  function lvLink(e) {
+    var x = e.target.closest && e.target.closest('#home-lv a[data-h]'); if (!x) return;
+    x.setAttribute('href', (document.body.classList.contains('lang-en') ? '/' : '/zh/') + x.getAttribute('data-h'));
+    if (e.type === 'click' && window.gaEvent) window.gaEvent('home_lv_go', { to: x.getAttribute('data-h').replace(/\/$/, ''), g: x.getAttribute('data-g'), lv: document.documentElement.getAttribute('data-hlv') || '' });
+  }
+  ['pointerover', 'pointerdown', 'focusin', 'click'].forEach(function (t) { document.addEventListener(t, lvLink, true); });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('#home-lv .hl-other button[data-lv]'); if (!b) return;
+    var lv = b.getAttribute('data-lv');
+    try { localStorage.setItem('jp_sb_lv', lv); } catch (x) {}
+    try { window.dispatchEvent(new CustomEvent('jp-lv')); } catch (x) {}
+    if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: 'home' });
+  });
   addEventListener('pageshow', function (e) { if (e.persisted) render(); });
   addEventListener('storage', function (e) { if (/^jp_(quiz_v1|today|last_lesson|grammar_checks|time)$/.test(e.key || '')) render(); });
   document.addEventListener('jp-time', render);   // the account brought another device's study time
