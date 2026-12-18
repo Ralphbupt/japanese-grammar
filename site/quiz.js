@@ -1630,8 +1630,9 @@
     var optB = function (i) { return '<b lang="ja">' + (i + 1) + ' ' + q.options[i] + okjOf(q, i) + '</b>'; };
     // A reading question has its own layout (aileen, 2026-12-18: "没有选项分析", "没有阅读理解的精髓"; her six
     // parts): the verdict · 题目解析 (the question in the reader's language, the answer, the reasoning) ·
-    // 原文定位 (the evidence, with the paragraph it stands in) · 选项分析 (every option, open) · 阅读技巧 · 相关知识.
-    var rd = !!q.passage && !isCk(q) && q.type !== 'bunshou', trq = rd && bi(q.tr), pn = rd ? paraOf(q) : 0, tp = rd && tipOf(q);
+    // 原文定位 (the evidence, with the paragraph it stands in) · 选项分析 (every option, open) · 相关知识.
+    // No 阅读技巧 part: the only tip there is belongs to the kind of question, the same sentence under every one.
+    var rd = !!q.passage && !isCk(q) && q.type !== 'bunshou', trq = rd && bi(q.tr), pn = rd ? paraOf(q) : 0;
     h += '<div class="q-explain"><div class="q-sec q-sec-why">';
     if (rd) {
       var ev = '', rest = [];
@@ -1653,7 +1654,6 @@
     if (rows.length) h += '<details class="fd"><summary>' + (mineRow ? t('另外两个选项', 'The other options') : t('其他选项为什么不对', 'Why the others don’t work')).replace('另外两个', rows.length === 2 ? '另外两个' : '其他') + '</summary><ul class="q-wrong">' + rows.map(function (r) { return '<li>' + optB(r.i) + ' — ' + ex(r.w) + '</li>'; }).join('') + '</ul></details>';
     if (!ok) h += missWhy(q, wy);
     h += '</div>';
-    if (tp) h += '<div class="q-sec"><div class="q-sec-h">' + t('阅读技巧', 'Reading tip') + ' · ' + esc(bi(D.types[q.type])) + '</div><p class="q-rdq">' + esc(t(tp[0], tp[1])) + '</p></div>';
     if (sent && !rd) h += '<div class="q-sec"><div class="q-sec-h">' + t('句子', 'The sentence') + '</div><div class="q-sent">' + sent + '</div></div>';
     var more = wordsHtml(q) + (!left.length ? wholeHtml(q, D.passages) + passageWords(q) : '') + pointsHtml(q);
     if (more) h += '<div class="q-sec">' + (rd ? '<div class="q-sec-h">' + t('相关知识', 'Words and the text') + '</div>' : '') + more + '</div>';
