@@ -1646,28 +1646,36 @@
     // 原文定位 (the evidence, with the paragraph it stands in) · 选项分析 (every option, open) · 相关知识.
     // No 阅读技巧 part: the only tip there is belongs to the kind of question, the same sentence under every one.
     var rd = !!q.passage && !isCk(q) && q.type !== 'bunshou', trq = rd && bi(q.tr), pn = rd ? paraOf(q) : 0;
+    // A listening question is laid out like a reading one (2026-12-19): 题目解析 — the question, which was
+    // only heard, and the reasoning · 录音定位 — the words the answer hangs on, each with a button that
+    // plays that moment again · 选项分析 — every option, open. Its explanations all start with 依据 / 推理.
+    var lq = isCk(q) && !!q.ck, lay = rd || lq;
     var h = '<div class="q-sec q-sec-why">';
-    if (rd) {
+    if (lay) {
       var ev = '', rest = [];
       String(bi(q.why) || '').split('\n').forEach(function (l) { var m = !ev && l.match(/^\s*(?:依据|Evidence)[：:]\s*(.+)$/); if (m) ev = m[1]; else if (l.trim()) rest.push(l); });
+      // What was asked: a reading question stands above in Japanese, so its translation; a listening one was
+      // only heard, so the Japanese and its translation (発話表現: the situation; 即時応答 has no question).
+      var lk = lq && (q.type === 'hatsuwa' ? 'scene' : 'question'), lj = lk && q.ck[lk], lt = lk && ckTr(q)[lk];
       h += '<div class="q-sec-h">' + t('题目解析', 'The question') + '</div>' + (trq && typeof trq === 'string' ? '<p class="q-rdq">' + esc(trq) + '</p>' : '') +
+        (lj ? '<p class="q-rdq q-ckq"><span lang="ja">' + lj + '</span>' + (lt ? '<small>' + esc(lt) + '</small>' : '') + '</p>' : '') +
         '<div class="q-okbox"><div class="q-box-k q-box-ok">' + t('正确答案 ', 'The answer: ') + ICO_OK + optB(q.answer) + '</div>' + whyHtml(rest.join('\n')) + '</div></div>';
-      if (ev) h += '<div class="q-sec"><div class="q-sec-h">' + t('原文定位', 'In the text') + (pn ? '<span class="q-para">' + t('第 ' + pn + ' 段', 'Paragraph ' + pn) + '</span>' : '') + '</div><p class="q-rdq" lang="ja">' + ex(ev) + '</p></div>';
+      if (ev) h += '<div class="q-sec"><div class="q-sec-h">' + (lq ? t('录音定位', 'In the recording') : t('原文定位', 'In the text')) + (pn ? '<span class="q-para">' + t('第 ' + pn + ' 段', 'Paragraph ' + pn) + '</span>' : '') + '</div><p class="q-rdq" lang="ja">' + ex(ev) + '</p>' + (lq ? ckEvBtns(q, ev) : '') + '</div>';
       h += '<div class="q-sec"><div class="q-sec-h">' + t('选项分析', 'Each option') + '</div><ul class="q-wrong q-optall">' + q.options.map(function (o, i) {
           var w = q.wrong[i], tag = i === q.answer ? '<span class="q-otag q-otag-ok">' + t('正确', 'Correct') + '</span>' : i === choice ? '<span class="q-otag q-otag-bad">' + t('你的答案', 'Your answer') + '</span>' : '';
           return '<li class="' + (i === q.answer ? 'q-o-ok' : i === choice ? 'q-o-mine' : '') + '">' + (i === q.answer ? ICO_OK : i === choice ? ICO_NO : '') + optB(i) + tag + (w ? '<div>' + ex(w) + '</div>' : '') + '</li>';
         }).join('') + '</ul>';
       rows = []; mineRow = null;
     }
-    var mineI = rd ? (choice != null && choice !== q.answer ? choice : -1) : mineRow ? mineRow.i : -1;
-    if (!rd) h += '<div class="q-okbox"><div class="q-box-k q-box-ok">' + (q.type === 'narabe' ? t('为什么这样排', 'Why this order') : t('正确答案 ', 'The answer: ') + ICO_OK + optB(q.answer)) + '</div>' + whyHtml(q.why) + '</div>';
+    var mineI = lay ? (choice != null && choice !== q.answer ? choice : -1) : mineRow ? mineRow.i : -1;
+    if (!lay) h += '<div class="q-okbox"><div class="q-box-k q-box-ok">' + (q.type === 'narabe' ? t('为什么这样排', 'Why this order') : t('正确答案 ', 'The answer: ') + ICO_OK + optB(q.answer)) + '</div>' + whyHtml(q.why) + '</div>';
     if (mineRow) h += '<div class="q-minebox"><div class="q-box-k">' + t('你的答案 ', 'Your answer: ') + ICO_NO + optB(mineRow.i) + '</div><div>' + ex(mineRow.w) + '</div></div>';
     rows = rows.filter(function (r) { return r !== mineRow; });
     // The other options folded, one tap to open (A/B fold, launched 2026-11-24).
     if (rows.length) h += '<details class="fd"><summary>' + t('其他选项解析', 'The other options') + '</summary><ul class="q-wrong">' + rows.map(function (r) { return '<li>' + optB(r.i) + ' — ' + ex(r.w) + '</li>'; }).join('') + '</ul></details>';
     h += (miss || '') + '</div>';
-    if (sent && !rd) h += '<div class="q-sec"><div class="q-sec-h">' + t('句子', 'The sentence') + '</div><div class="q-sent">' + sent + '</div></div>';
-    return { h: h, rd: rd, mineI: mineI };
+    if (sent && !lay) h += '<div class="q-sec"><div class="q-sec-h">' + t('句子', 'The sentence') + '</div><div class="q-sent">' + sent + '</div></div>';
+    return { h: h, rd: rd, lq: lq, mineI: mineI };
   }
   // 问 AI and 拆解句子, as the first buttons of the row under an explanation (act 'ai', or 'm-ai' + the question's id in a mock review).
   function aiActs(act, k, ok, mineI) {
@@ -1727,7 +1735,7 @@
     // and its answer) once all of them are answered, under the last one.
     // After a miss the transcript stays folded: listen once more first, then read.
     var ckMiss = !ok || (curs && S.session.res.some(function (r) { return curs[r.id] && !r.ok; }));
-    if (isCk(q) && !left.length) h += ckScript(q, ckMiss);
+    var script = isCk(q) && !left.length ? ckScript(q, ckMiss) : '';
     // The order of the answer area (2026-12-18, after aileen's review: it read as a pile of
     // coloured boxes): 1 the heading · 2 why — the answer first, then the reader's own pick (12-19),
     // the other options folded, the reason chips · 3 the sentence and its translation ·
@@ -1737,9 +1745,10 @@
     // Vocabulary questions carry no finished sentence in their data (only its translation):
     // build it from the stem, so the Japanese stands above the Chinese (aileen, 2026-12-18).
     var W = whySecs(q, choice, ok, ok ? '' : missWhy(q, wy)), rd = W.rd, mineI = W.mineI;
-    h += '<div class="q-explain">' + W.h;
+    // A listening question: the analysis first, the transcript under it (it used to stand above the answer's reason).
+    h += (W.lq ? '' : script) + '<div class="q-explain">' + W.h + (W.lq && script ? '<div class="q-sec q-sec-script">' + script + '</div>' : '');
     var more = wordsHtml(q) + (!left.length ? wholeHtml(q, D.passages) + passageWords(q) : '') + pointsHtml(q);
-    if (more) h += '<div class="q-sec">' + (rd ? '<div class="q-sec-h">' + t('相关知识', 'Words and the text') + '</div>' : '') + more + '</div>';
+    if (more) h += '<div class="q-sec">' + (rd || W.lq ? '<div class="q-sec-h">' + t('相关知识', 'Words and the text') + '</div>' : '') + more + '</div>';
     // One row of actions: the AI first (for a miss it names the reader's pick), then note / share / save.
     var ai = aiActs('ai', '', ok, mineI);
     h += '<div class="q-acts">' + ai + '<span class="q-acts-r">' + noteBtn(q) + quizShareBtn(q) + favBtn(q) + '</span></div>';
@@ -3054,6 +3063,37 @@
     var sg = (q.au.segs || []).filter(function (x) { return x.k === k && x.i === i; })[0];
     return sg ? '<button class="q-say" data-act="ck-seg" data-k="' + q.au.f + '" data-t="' + sg.t + '" data-d="' + sg.d + '" aria-label="' + t('听这句', 'Play this line') + '" title="' + t('听这句', 'Play this line') + '">▶</button>' : '';
   }
+  // Where the words quoted as evidence are heard: each 「…」 of the line found in a part of the recording
+  // (a line, the scene, a spoken option). The audio is timed per part, so the moment inside a part is
+  // estimated from how far into its text the quote stands — it starts a little early and runs a little long.
+  function ckEvAt(q, ev) {
+    var segs = (q.au && q.au.segs) || [], parts = ckParts(q), out = [], seen = {};
+    var bare = function (x) { return plainJa(x).replace(/[「」『』\s]/g, ''); };
+    var re = /「((?:[^「」]|「[^「」]*」)+)」/g, m;
+    while ((m = re.exec(ev))) {
+      var qt = String(m[1]).replace(/[「」『』\s]/g, '').replace(/[。、！？]+$/, '');
+      if (qt.length < 4) continue;
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i], tx = bare(p.ja), at = tx.indexOf(qt);
+        if (at < 0) continue;
+        var sg = segs.filter(function (x) { return x.k === p.k && x.i === p.i; })[0];
+        if (sg) {
+          var from = Math.max(sg.t, sg.t + sg.d * at / tx.length - 1), len = Math.min(sg.t + sg.d - from, sg.d * qt.length / tx.length + 2.4), key = Math.round(from);
+          if (!seen[key]) { seen[key] = 1; out.push({ t: Math.round(from * 100) / 100, d: Math.round(len * 100) / 100 }); }
+        }
+        break;
+      }
+    }
+    return out.sort(function (a, b) { return a.t - b.t; });
+  }
+  function ckEvBtns(q, ev) {
+    var at = ckEvAt(q, ev), clock = function (s) { s = Math.floor(s); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); };
+    if (!at.length) return '';
+    return '<div class="q-ckev">' + at.map(function (x, i) {
+      return '<button class="q-btn q-ckev-b" data-act="ck-seg" data-via="ev" data-k="' + q.au.f + '" data-t="' + x.t + '" data-d="' + x.d + '">▶ ' +
+        (at.length > 1 ? t('再听第 ' + (i + 1) + ' 句', 'Hear quote ' + (i + 1)) : t('再听这一句', 'Hear it again')) + '<span>' + clock(x.t) + '</span></button>';
+    }).join('') + '</div>';
+  }
   // The transcript in the order it is heard (the segments of `au`): narrator's
   // scene and question(s), each line with its speaker, the spoken options; a ▶
   // per segment and the translation under each.
@@ -3095,7 +3135,7 @@
     if (q.pic && q.pic.opts) h += '<ol class="q-ck-pics">' + q.pic.opts.map(function (f, i) { return '<li><div class="q-opt q-ck-pic' + mark(i) + '"><span class="q-num">' + (i + 1) + '</span><img src="' + ckImg(f) + '" alt="' + esc(plainJa(q.options[i])) + '" width="304" height="343" loading="lazy"></div></li>'; }).join('') + '</ol>';
     else h += '<ol class="q-opts' + (q.spoken ? ' q-ck-nums q-ck-shown' : '') + '" lang="ja">' + q.options.map(function (o, i) { return '<li><div class="q-opt' + mark(i) + '"><span class="q-num">' + (i + 1) + '</span>' + (q.spoken ? ckOptText(q, i) : o) + '</div></li>'; }).join('') + '</ol>';
     h += '<p class="q-verdict ' + (ok ? 'q-v-ok' : 'q-v-bad') + '">' + (a.c == null ? t('没答', 'Not answered') : ok ? (a.g ? t('✓ 猜对了', '✓ Guessed right') : '✓ ' + t('正确', 'Correct')) : '✗ ' + t('你选了 ', 'You chose ') + (a.c + 1)) + '</p>' + (why || '');
-    return h + (again ? '' : ckScript(q, !ok)) + '<div class="q-explain">' + whyHtml(q.why) + '<ul class="q-wrong">' + q.wrong.map(function (w, i) { return w ? '<li' + (i === a.c ? ' class="q-mine"' : '') + '><b lang="ja">' + (i + 1) + ' ' + (q.pic && q.pic.opts ? '' : q.options[i]) + '</b> — ' + ex(w) + '</li>' : ''; }).join('') + '</ul></div>';
+    return h + '<div class="q-explain">' + whySecs(q, a.c == null ? null : a.c, ok, '').h + (again ? '' : '<div class="q-sec q-sec-script">' + ckScript(q, !ok) + '</div>') + '</div>';
   }
 
   // The mock test's listening sitting, like the real one: one tap starts it,
@@ -3478,7 +3518,7 @@
     else if (act === 'listen') listen(el);
     else if (act === 'say') say(el);
     else if (act === 'ck-play') ckPlay(el.getAttribute('data-k'), null, null, el.getAttribute('data-via'));
-    else if (act === 'ck-seg') ckPlay(el.getAttribute('data-k'), +el.getAttribute('data-t'), +el.getAttribute('data-d'));
+    else if (act === 'ck-seg') ckPlay(el.getAttribute('data-k'), +el.getAttribute('data-t'), +el.getAttribute('data-d'), el.getAttribute('data-via') || '');
     else if (act === 'ck-back') ckJump(el.getAttribute('data-k'), ckPlaying(el.getAttribute('data-k')) - 5);
     else if (act === 'ck-seek') {
       var box = el.getBoundingClientRect(), dur = +el.closest('.q-ck-player').getAttribute('data-dur');

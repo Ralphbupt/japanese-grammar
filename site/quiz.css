@@ -765,6 +765,12 @@ a.q-btn { text-decoration: none; }
 .q-explain .q-point { margin: 0 0 .7rem; padding: 0; border: 0; border-radius: 0; background: none; }
 /* Reading questions: the question in the reader's language, the paragraph of the evidence, every option open. */
 .q-rdq { margin: 0 0 .7rem; }
+.q-ckq small { display: block; margin-top: .1rem; color: var(--text-muted); font-size: .88em; }
+.q-ckev { display: flex; flex-wrap: wrap; gap: .5rem; margin: -.2rem 0 .8rem; }
+.q-ckev-b { padding: .3rem .8rem; font-size: .88rem; }
+.q-ckev-b span { margin-left: .5em; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.q-sec-script > .q-ck-script, .q-sec-script > .q-ck-fold { margin: 0; }
+.q-sec-script .q-ck-fold > summary { background: var(--q-note); border-color: transparent; }
 .q-sec-h .q-para { margin-left: .6em; font-weight: 400; letter-spacing: 0; }
 .q-sec-why > .q-okbox:last-child { margin-bottom: 0; }
 .q-para { display: inline-block; margin-right: .45em; padding: 0 .55em; border: 1px solid var(--border); border-radius: 99px; font-size: .78em; line-height: 1.6; color: var(--text-muted); white-space: nowrap; vertical-align: .08em; }
