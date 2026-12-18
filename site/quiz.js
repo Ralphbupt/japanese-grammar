@@ -1765,13 +1765,17 @@
     var list = dnMiss ? inG.filter(dnMissed) : inG;
     if (from) { dnShow = 40; track('done_list', { level: LEVEL, from: from, n: every.length }); }
     var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button><span>' + t('做过的题 · ', 'Answered · ') + every.length + t(' 题', '') + '</span><span></span></div><div class="q-card q-summary q-dn">';
-    if (groups.length > 1) h += '<div class="q-filter" role="group" aria-label="' + t('按部分筛选', 'Filter by part') + '">' + [''].concat(groups).map(function (g) {
-      var n = g ? every.filter(function (q) { return grpOf(q) === g; }).length : every.length;
-      return '<button class="q-btn q-filter-btn" data-act="dn-group" data-k="' + g + '" aria-pressed="' + (g === dnGroup) + '">' + (g ? esc(bi(D.groups[g])) : t('全部', 'All')) + ' <span class="q-muted">' + n + '</span></button>';
-    }).join('') + '</div>';
-    if (missN) h += '<div class="q-filter" role="group" aria-label="' + t('按对错筛选', 'Filter by result') + '">' +
-      '<button class="q-btn q-filter-btn" data-act="dn-miss" data-k="" aria-pressed="' + !dnMiss + '">' + t('对的错的都看', 'Right and wrong') + ' <span class="q-muted">' + inG.length + '</span></button>' +
-      '<button class="q-btn q-filter-btn" data-act="dn-miss" data-k="1" aria-pressed="' + dnMiss + '">' + t('只看答错过的', 'Only ones I missed') + ' <span class="q-muted">' + missN + '</span></button></div>';
+    // One row: the parts (one always chosen), then a single switch for "only the ones I missed"
+    // (aileen, 2026-12-18: a second row "right and wrong | only missed" read as a second 全部).
+    // With the switch on, the numbers on the parts count missed questions too.
+    var pool = dnMiss ? every.filter(dnMissed) : every;
+    h += '<div class="q-filter q-dn-filter" role="group" aria-label="' + t('筛选', 'Filter') + '">';
+    if (groups.length > 1) h += [''].concat(groups).map(function (g) {
+      var n = g ? pool.filter(function (q) { return grpOf(q) === g; }).length : pool.length;
+      return '<button class="q-btn q-filter-btn" data-act="dn-group" data-k="' + g + '" aria-pressed="' + (g === dnGroup) + '"' + (n ? '' : ' disabled') + '>' + (g ? esc(bi(D.groups[g])) : t('全部', 'All')) + ' <span class="q-muted">' + n + '</span></button>';
+    }).join('');
+    if (missN) h += '<button class="q-btn q-dn-only" role="switch" data-act="dn-miss" data-k="' + (dnMiss ? '' : '1') + '" aria-checked="' + dnMiss + '">' + t('只看答错过的', 'Only ones I missed') + (dnMiss ? '' : ' <span class="q-muted">' + missN + '</span>') + '</button>';
+    h += '</div>';
     if (!every.length) h += '<p>' + t('还没有做过题。', 'Nothing answered yet.') + '</p><p><button class="q-btn q-btn-primary" data-act="daily">' + t('做今日练习', 'Today’s practice') + '</button></p>';
     else {
       var day = '';

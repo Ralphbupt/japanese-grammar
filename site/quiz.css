@@ -477,6 +477,14 @@ body.quiz-busy .quiz-about { display: none; }
 .q-sumlist .q-dn-day:first-child { padding-top: .2rem; }
 .q-dn-stem { display: flex; gap: .5em; align-items: baseline; }
 .q-dn-mark { flex: none; width: 1.1em; font-weight: 700; text-align: center; }
+/* Answered questions: the parts as chips, "only missed" as one switch at the end of the row. */
+.q-dn-filter { align-items: center; margin-bottom: .7em; }
+.q-dn-only { margin-left: auto; padding: .35em .2em; border: 0; background: none; font-size: .92rem; color: var(--text-muted); display: inline-flex; align-items: center; gap: .45em; }
+.q-dn-only::before { content: ""; flex: none; width: 2em; height: 1.15em; border-radius: 99px; background: radial-gradient(circle at .58em 50%, var(--card-bg) .4em, transparent .43em), var(--border); transition: background .15s; }
+.q-dn-only[aria-checked="true"] { color: var(--text); font-weight: 600; }
+.q-dn-only[aria-checked="true"]::before { background: radial-gradient(circle at 1.42em 50%, var(--card-bg) .4em, transparent .43em), var(--ui); }
+.q-dn-only:hover:not(:disabled) { background: none; color: var(--text); }
+@media (max-width: 600px) { .q-dn-only { margin-left: 0; } }
 .q-dn-meta, .q-dn .q-rl-more { margin-left: 1.6em; }
 .q-dn-body { margin-top: .5rem; }
 .q-dn-body .q-stem { margin: .6rem 0 .4rem; font-size: 1rem; }
