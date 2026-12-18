@@ -741,6 +741,18 @@ a.q-btn { text-decoration: none; }
 .q-explain .q-words { margin: 0 0 .7rem; }
 .q-explain .q-my { margin: .2rem 0 .8rem; }
 .q-explain .q-point { margin: 0 0 .7rem; padding: 0; border: 0; border-radius: 0; background: none; }
+/* Reading questions: the question in the reader's language, the paragraph of the evidence, every option open. */
+.q-rdq { margin: 0; }
+.q-para { display: inline-block; margin-right: .45em; padding: 0 .55em; border: 1px solid color-mix(in srgb, var(--q-ok) 55%, transparent); border-radius: 99px; font-size: .78em; line-height: 1.6; color: var(--q-ok); white-space: nowrap; vertical-align: .08em; }
+.q-sec-h2 { margin-top: 1rem; }
+.q-optall { list-style: none; margin: .2rem 0 .8rem; padding: 0; }
+.q-optall li { margin: 0; padding: .45rem 0 .45rem .85rem; border-left: 3px solid var(--border); }
+.q-optall li + li { margin-top: .45rem; }
+.q-optall li.q-o-ok { border-left-color: color-mix(in srgb, var(--q-ok) 60%, transparent); }
+.q-optall li.q-o-mine { border-left-color: color-mix(in srgb, var(--q-bad) 55%, transparent); }
+.q-optall li > div { margin-top: .1rem; color: var(--text-muted); }
+.q-otag { margin-left: .6em; font-size: .78em; font-weight: 600; white-space: nowrap; }
+.q-otag-ok { color: var(--q-ok); } .q-otag-bad { color: var(--q-bad); }
 /* What to do with the question: AI (the one filled button), break-down, then note / share / save at the right. */
 .q-acts { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: .85rem 0 .2rem; border-top: 1px solid var(--border); }
 .q-acts .q-act { padding: .42em .95em; font-size: .9rem; }
