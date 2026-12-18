@@ -37,8 +37,10 @@
     }
     if (P) {
       if (!P.fin) { P.fin = 1; savePlan(P); ev('today_finish', { w: P.w.length, g: P.g.length, q: qCount(P.q), min: Math.round((Date.now() - P.at) / 60000) }); }
-      h = '<section class="td-card"><h2>✓ ' + t('今天的复习做完了', 'Today’s review is done') + '</h2><p class="td-n">' + parts(P.w.length, P.g.length, qCount(P.q)) + '</p>';
-      return h + (n ? '<p class="wb-muted">' + t('还有 ' + n + ' 项到期，包括刚才又答错的。想多做一点的话：', n + ' more due, including what you just missed. If you feel like it:') + '</p>' + go(t('再来一份', 'Do another round'), 1) : '') + '</section>';
+      // Done and nothing left is one state; done with more due (added since, or missed again) is another:
+      // the heading says which (2026-12-19: "做完了" stood over "还有 3 项到期").
+      h = '<section class="td-card"><h2>✓ ' + (n ? t('这一轮复习做完了', 'This round is done') : t('今天的复习做完了', 'Today’s review is done')) + '</h2><p class="td-n">' + t('这一轮：', 'This round: ') + parts(P.w.length, P.g.length, qCount(P.q)) + '</p>';
+      return h + (n ? '<p class="td-more">' + t('还有 <b>' + n + '</b> 项待复习：', '<b>' + n + '</b> more to review: ') + parts(D.w.length, D.g.length, D.q.length) + '<span class="wb-muted">' + t('（这一轮开始后新加的，或刚才又答错的）', ' (added since this round began, or missed again just now)') + '</span></p>' + go(t('再来一轮', 'Do another round'), 1) : '') + '</section>';
     }
     if (n) {
       var w = Math.min(D.w.length, CAP.w), g = Math.min(D.g.length, CAP.g), q = Math.min(D.q.length, CAP.q);
@@ -81,7 +83,8 @@
     var h = '<h2 class="td-h" id="wrong">' + t('错题本', 'Missed questions') + ' <small>' + t(all + ' 道', all) + '</small></h2><ul class="wb-list rv-list">';
     LV.forEach(function (l) {
       var b = by[l]; if (!b.n) return;
-      var lv = l.toLowerCase(), days = next[l] ? Math.max(1, Math.round((next[l] - now) / 86400)) : 0;
+      // days as the list on the practice page counts them (quiz.js reviewList: whole days, rounded up)
+      var lv = l.toLowerCase(), days = next[l] ? Math.max(1, Math.ceil((next[l] - now) / 86400)) : 0;
       h += '<li><div class="wb-w"><span class="wb-lv rv-lv">' + l + '</span></div><div class="wb-m">' +
         (b.due ? t('今天到期 <b>' + b.due + '</b> 道', '<b>' + b.due + '</b> due today') : t('今天没有到期的', 'Nothing due today') + (days ? t('（下一道 ' + days + ' 天后）', ' (next in ' + days + ' d)') : '')) +
         '<div class="wb-meta">' + t('错题本 ' + b.n + ' 道', b.n + ' in the list') + '</div></div><span class="wb-acts">' +

@@ -60,10 +60,23 @@
       }).join('') + '</ul>' : '') +
       '<p class="wb-muted pg-note">' + t('答过一题或学满一分钟，这一天就算打卡。学习时间从 2026 年 12 月起记录：页面开着并且一分钟内有操作，或正在播放声音时才计时。', 'A day counts once you answer a question or study for a minute. Time is counted since December 2026, while a page is open and you did something in the last minute, or while audio is playing.') + '</p></div>';
   }
+  // quiz.js put a guess or a right review answer 1,000 / 3,000 / 7,000 days out from 2026-11-17 to 12-19
+  // (its fixReview(): keep in step). No right schedule is more than 7 days ahead; anything further goes
+  // back to the day it was meant for. In memory only.
+  function fixReview(s) {
+    var n = Date.now() / 1000;
+    for (var id in s.review) {
+      var r = s.review[id]; if (!r || !(r.due - n > 8 * 86400)) continue;
+      var a = s.answers[id] || [], t0 = a.length ? a[a.length - 1].t : 0, off = r.due - t0;
+      r.due = t0 && off > 0 ? t0 + Math.min(7 * 86400, Math.round(off / 1000)) : Math.floor(n);
+    }
+    return s;
+  }
   function render() {
     if (!IX) return;
     var S = json('jp_quiz_v1'), C = json('jp_grammar_checks');
     if (S.v !== 1) S = {};
+    S.answers = S.answers || {}; S.review = S.review || {}; fixReview(S);
     var A = S.answers || {}, days = S.days || {}, R = S.review || {}, W = S.words || {}, M = S.mock || {}, now = Date.now();
     var html = '', idle = [], all = 0, started = 0, due = 0, k;
     for (k in R) if (R[k] && (R[k].due || 0) <= now / 1000) due++;
@@ -86,17 +99,18 @@
       if (g) any += g;
       rows += row(base + L + '/', t('语法点', 'Grammar points'), g, X.g.length, t(' 个', ''), g ? t('已掌握', 'got it') : '', 'points');
       if (X.m.length) {
-        var tried = 0, best = null;
+        // A test counts once its whole paper was handed in; one sitting of it (只做：情報検索) is its own thing.
+        var tried = 0, part = 0, best = null;
         X.m.forEach(function (id) {
           var at = (M[id] && M[id].attempts) || [];
-          if (at.length) tried++;
+          if (at.some(function (x) { return x.mode === 'full' && x.end; })) tried++; else if (at.length) part++;
           at.forEach(function (x) {
             if (x.end && x.end / 1000 > last) last = x.end / 1000;
             if (x.mode === 'full' && x.score && x.score.length && (!best || x.end > best.end)) best = { end: x.end, s: x.score.reduce(function (p, y) { return p + y.score; }, 0), max: x.score.reduce(function (p, y) { return p + y.max; }, 0) };
           });
         });
-        any += tried;
-        rows += row(base + lo + '-mock-test/', t('模拟题', 'Mock tests'), tried, X.m.length, t(' 套', ''), best ? t('最近 ', 'last ') + best.s + ' / ' + best.max : '', 'mock');
+        any += tried + part;
+        rows += row(base + lo + '-mock-test/', t('模拟题（整套）', 'Mock tests (whole)'), tried, X.m.length, t(' 套', ''), [best ? t('最近 ', 'last ') + best.s + ' / ' + best.max : '', part ? t('另有 ' + part + ' 套只做过分项', part + ' more taken in part') : ''].filter(Boolean).join(' · '), 'mock');
       }
       if (!any) { idle.push(L); return null; }
       started++;
@@ -117,7 +131,7 @@
         timeHtml() +
         blocks.map(function (b) { return b.h; }).join('') +
         (idle.length ? '<p class="wb-muted">' + t('还没开始的级别：', 'Levels not started: ') + idle.map(function (L) { return '<a href="' + base + L + '/" data-to="idle">' + L + '</a>'; }).join(' · ') + '</p>' : '') +
-        '<p class="wb-muted pg-note">' + t('正确率按每项最近 ' + RECENT + ' 次作答算，猜对的不算对。', 'Accuracy is over your last ' + RECENT + ' answers in each skill; lucky guesses don’t count.') +
+        '<p class="wb-muted pg-note">' + t('正确率按每项最近 ' + RECENT + ' 次作答算，猜对的不算对（做完一组题时结果页上的正确率，是这一组里选对的比例，猜对也算在内）。模拟题只数整套交卷的，只做其中一部分的另外写明。', 'Accuracy is over your last ' + RECENT + ' answers in each skill; lucky guesses don’t count (the figure on a finished set’s result page is the share you picked right, guesses included). A mock test counts once the whole paper is handed in; one taken in part is named separately.') +
         (json('jp_acct').token ? '' : t('记录保存在这个浏览器里，登录后手机和电脑会同步。', ' It is kept in this browser; sign in to have it on all your devices.')) + '</p>';
     }
     app.innerHTML = html;

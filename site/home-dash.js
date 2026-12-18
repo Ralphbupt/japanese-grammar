@@ -106,6 +106,8 @@
     var about = function (w, g, q) { var m = T.mins(w, g, q); return sub('约 ' + m + ' 分钟', 'About ' + m + ' min'); };
     var rev = '<section class="hd-card hd-task hd-rev' + (due ? ' hd-due' : '') + '"><h3>' + b('今日复习', 'Today’s review') + '</h3>';
     if (P && due) rev += parts(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + about(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + btn('review/#go', 'review', revOn, '接着复习', 'Carry on');
+    // done, and nothing more due / done, with more due since (the same two states as on /review/)
+    else if (P && all) rev += sub('✓ 这一轮做完了，还有 ' + all + ' 项待复习', '✓ This round is done; ' + all + ' more to review', ' hd-ok') + btn('review/#go', 'review', 0, '再来一轮', 'Another round');
     else if (P) rev += sub('✓ 今天的做完了', '✓ Done for today', ' hd-ok') + btn('review/', 'review', 0, '看复习页', 'Open the review page');
     else if (all) {
       var w = Math.min(D.w.length, T.CAP.w), g = Math.min(D.g.length, T.CAP.g), q = Math.min(D.q.length, T.CAP.q);

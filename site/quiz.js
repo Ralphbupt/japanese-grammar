@@ -96,6 +96,19 @@
       if (q && a.length && (a[a.length - 1].rev || 1) !== q.rev) { delete S.answers[id]; delete S.review[id]; }
     });
   }
+  // 2026-11-17 → 12-19 a guess or a right review answer was put 1,000 / 3,000 / 7,000 days out instead of
+  // 1 / 3 / 7 (DAY was the word list's, in ms). No right schedule is more than 7 days ahead, so anything
+  // further is one of those: back to the day it was meant for, counted from the answer that set it.
+  // today.js and progress.js read the same entries and do the same (keep in step).
+  function fixReview() {
+    var n = now(), ch = 0;
+    Object.keys(S.review).forEach(function (id) {
+      var r = S.review[id]; if (!r || !(r.due - n > 8 * DAY)) return;
+      var t0 = lastT(id), off = r.due - t0;
+      r.due = t0 && off > 0 ? t0 + Math.min(7 * DAY, Math.round(off / 1000)) : n; ch++;
+    });
+    if (ch) { save(); track('review_fix', { level: LEVEL, n: ch }); }
+  }
   // For sync.js: the state, and a way to hand back one merged with the copy on
   // the server. The home screen is redrawn; a question on screen is left alone.
   var AT_HOME = false;
@@ -134,6 +147,28 @@
   // quiz-busy: the page is the question — quiz.css takes the title block and the comments away.
   // quiz-fq: the set a first visit starts by itself keeps the page's title as one small line
   // (someone arriving from a search sees where they are; so does a crawler that runs scripts).
+  // Where this page was entered from (2026-12-19): a lesson's 练这个语法点, 今日复习, the review page's
+  // lists, 我的进度, 我的笔记. Back then leads there, not to this page's own home, and the sidebar marks
+  // that row (body[data-qfrom] + the event jp-qfrom, read by the sidebar script in build.js). It is kept
+  // with the set (S.session.from), so a set picked up later still knows. `live`: this page load came
+  // straight from that page, so the browser's own Back restores it, scroll position included; otherwise
+  // (opened in a new tab, a set picked up another day, the next level of the day's review) its address is opened.
+  var FROM = null;
+  var BACK_TX = { lesson: ['返回课文', 'Back to the lesson'], today: ['返回今日复习', 'Back to today’s review'], wrong: ['返回错题本', 'Back to missed questions'], progress: ['返回我的进度', 'Back to your progress'], notes: ['返回我的笔记', 'Back to your notes'] };
+  function markFrom() { var k = FROM ? FROM.k : ''; document.body.setAttribute('data-qfrom', k); try { document.dispatchEvent(new CustomEvent('jp-qfrom', { detail: k })); } catch (e) {} }
+  function from(k, u) {
+    var live = false;
+    try { var r = document.referrer ? new URL(document.referrer) : null; live = !!r && r.origin === location.origin && r.pathname === u.split('#')[0] && history.length > 1; } catch (e) {}
+    FROM = { k: k, u: u, live: live }; markFrom();
+  }
+  function fromSet() { var f = S.session && S.session.from; FROM = f && BACK_TX[f.k] && /^\/[^/]/.test(f.u || '') ? { k: f.k, u: f.u, live: FROM && FROM.k === f.k && FROM.u === f.u && FROM.live } : null; markFrom(); }
+  function backTx() { var x = FROM && BACK_TX[FROM.k]; return x ? t(x[0], x[1]) : t('返回', 'Back'); }
+  function leave() {
+    if (!FROM) return false;
+    track('quiz_back', { level: LEVEL, to: FROM.k, how: FROM.live ? 'history' : 'link' });
+    if (FROM.live) history.back(); else location.href = FROM.u;
+    return true;
+  }
   function view(home) { AT_HOME = !!home; document.body.classList.toggle('quiz-busy', !home); if (home) document.body.classList.remove('quiz-fq'); ckStop(); spStop(); }
   // Scroll the app to the top of the window — below the desktop quick controls
   // (#top-controls, fixed top right), which would otherwise cover the top bar.
@@ -183,6 +218,7 @@
     D = d;
     D.questions.forEach(function (q) { Q[q.id] = q; });
     prune();
+    fixReview();
     ALL = D.questions.filter(function (q) { return S.reported.indexOf(q.id) < 0; });
     if (firstQ()) startKind('daily'); else home();
     // Deep links from other pages: #type=kanji, #lesson=lesson05, #ref=lesson05.3
@@ -196,14 +232,16 @@
     if (location.hash === '#review' || location.hash === '#reviewlist') {
       var rh = location.hash; history.replaceState(null, '', location.pathname);
       track('review_hub_go', { level: LEVEL, to: rh.slice(1) });
+      from('wrong', LESSON_BASE + 'review/#wrong');
       return rh === '#review' ? startKind('review') : reviewList();
     }
     // #done (from 我的进度 /progress/): the list of answered questions.
-    if (location.hash === '#done') { history.replaceState(null, '', location.pathname); return doneList('progress'); }
+    if (location.hash === '#done') { history.replaceState(null, '', location.pathname); from('progress', LESSON_BASE + 'progress/'); return doneList('progress'); }
     // 今日复习 (/review/): this level's part of the day's share, kept in jp_today.
     if (location.hash === '#today') {
       history.replaceState(null, '', location.pathname);
       track('review_hub_go', { level: LEVEL, to: 'today' });
+      from('today', LESSON_BASE + 'review/');
       if (S.session && S.session.kind === 'today' && (S.session.level || LEVEL) === LEVEL && S.session.i < S.session.ids.length) { resumed(); if (S.session) return ask(); }
       return startKind('today');
     }
@@ -223,6 +261,7 @@
       history.replaceState(null, '', location.pathname);
       var q0 = Q[qm[1]];
       track('quiz_one', { level: LEVEL, from: 'notes' });
+      from('notes', LESSON_BASE + 'my-notes/');
       return start('one', q0.passage ? ALL.filter(function (q) { return q.passage === q0.passage; }) : [q0]);
     }
     var m = location.hash.match(/^#(type|lesson|ref|start)=([\w.]+)$/);
@@ -235,11 +274,16 @@
         // left on its last answer (finished, results never opened) or one whose questions are gone
         // used to keep #start=daily from starting anything.
         if (m[2] === 'resume' || m[2] === 'daily') {
-          if (S.session && (S.session.level || LEVEL) === LEVEL && S.session.ids && S.session.ids.every(function (id) { return Q[id]; }) && S.session.i < S.session.ids.length) { resumed(); if (S.session) ask(); else startKind('daily'); }
+          if (S.session && (S.session.level || LEVEL) === LEVEL && S.session.ids && S.session.ids.every(function (id) { return Q[id]; }) && S.session.i < S.session.ids.length) { resumed(); if (S.session) { fromSet(); ask(); } else startKind('daily'); }
           else startKind('daily');
         }
       }
-      else startKind(m[1], m[1] === 'ref' ? m[2].replace('.', '#') : m[2]);
+      else {
+        // from a lesson page: its 练这个语法点 (#ref=lesson59.3) or its practice link (#lesson=lesson59)
+        var lm = /^(lesson\d+)(?:\.(\d+))?$/.exec(m[1] === 'type' ? '' : m[2]);
+        if (lm) from('lesson', LESSON_BASE + lm[1] + '/' + (lm[2] ? '#ql-' + lm[2] : ''));
+        startKind(m[1], m[1] === 'ref' ? m[2].replace('.', '#') : m[2]);
+      }
     }
   }).catch(loadFail);
   }
@@ -288,14 +332,14 @@
   // later (当天 → 1 → 3 → 7 → 14 → 30); remembering the 30-day one, or 太简单,
   // makes it mastered (x.ok). 忘了: k back to 0, due tomorrow. t is the last
   // change, a when added.
-  var WIV = [1, 3, 7, 14, 30], DAY = 864e5;
+  var WIV = [1, 3, 7, 14, 30], WDAY = 864e5;   // a day in ms — its own name: as a second `var DAY` it replaced the DAY (seconds) of the review schedule, 2026-11-17 → 12-19
   function myWords() { var W = S.words || {}; return Object.keys(W).filter(function (k) { return W[k].t > 0 && !(W[k].s && !W[k].m); }).sort(function (a, b) { return (W[b].a || W[b].t) - (W[a].a || W[a].t); }); }
   function learning() { return myWords().filter(function (k) { return !S.words[k].ok; }); }
   function mastered() { return myWords().filter(function (k) { return S.words[k].ok; }); }
   function wordsDue() { var n = Date.now(); return learning().filter(function (k) { return (S.words[k].due || 0) <= n; }).sort(function (a, b) { return (S.words[a].due || 0) - (S.words[b].due || 0); }); }
   function setWord(k, ch) { var x = {}, o = S.words[k] || {}; for (var f in o) x[f] = o[f]; for (var g in ch) x[g] = ch[g]; x.t = Date.now(); S.words[k] = x; save(); }
   function whenDue(x) {
-    var d = Math.round(((x.due || 0) - Date.now()) / DAY);
+    var d = Math.round(((x.due || 0) - Date.now()) / WDAY);
     return d <= 0 ? t('今天', 'today') : d === 1 ? t('明天', 'tomorrow') : t(d + ' 天后', 'in ' + d + ' days');
   }
   // Words show two ways: marked in the sentence itself (q.wsp → linkWords(),
@@ -522,9 +566,9 @@
   }
   function wordGrade(g) {
     var k = WS.list[WS.i], x = S.words[k], step = x.k || 0;
-    if (g === 0) { WS.miss++; if (!WS.seen[k]) WS.list.push(k); WS.seen[k] = 1; setWord(k, { k: 0, due: Date.now() + DAY }); }
+    if (g === 0) { WS.miss++; if (!WS.seen[k]) WS.list.push(k); WS.seen[k] = 1; setWord(k, { k: 0, due: Date.now() + WDAY }); }
     else if (g === 2 || step >= WIV.length) { WS.ok++; setWord(k, { ok: 1 }); }
-    else { WS.ok++; setWord(k, { k: step + 1, due: Date.now() + WIV[step] * DAY }); }
+    else { WS.ok++; setWord(k, { k: step + 1, due: Date.now() + WIV[step] * WDAY }); }
     track('word_grade', { g: g, level: LEVEL });
     WS.i++; WS.flip = false; wordCard();
   }
@@ -638,7 +682,15 @@
     xs = xs.slice(0, RECENT);
     if (!xs.length) return null;
     var ok = xs.filter(function (a) { return a.ok && !a.g; }).length;
-    return { pct: Math.round(ok * 100 / xs.length), n: xs.length };
+    return { pct: Math.round(ok * 100 / xs.length), n: xs.length, g: xs.filter(function (a) { return a.ok && a.g; }).length };
+  }
+
+  // Answers given today to this page's questions (S.days counts every level and page together).
+  function todayHere() {
+    var d = new Date(); d.setHours(0, 0, 0, 0);
+    var t0 = d.getTime() / 1000, n = 0;
+    ALL.forEach(function (q) { (S.answers[q.id] || []).forEach(function (a) { if (a.t >= t0) n++; }); });
+    return n;
   }
 
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
@@ -869,6 +921,7 @@
   app.addEventListener('click', function (e) { var r = e.target.closest('[data-rush]'); if (r) track('exam_rush_click', { to: r.getAttribute('data-rush'), level: LEVEL }); }, true);
   function home() {
     view(true);
+    if (FROM) { FROM = null; markFrom(); }
     var size = setSize();
     var d = due().length, r = inReview().length;
     var h = '';
@@ -880,7 +933,7 @@
     // The header (2026-12-18, aileen's layout — looks only, the same figures and actions as before):
     // what has been done (four figures over the bar), today's two things side by side, the challenges
     // as two small entries. 同步到其他设备 sits at the right of the page title (headSync).
-    var td = S.days[today()] || 0, sk = streak();
+    var td = Math.min(S.days[today()] || 0, todayHere()), sk = streak();
     headSync(!!done && !signedIn() && !!window.jpnotesOpenSettings);
     if (done || td || sk) {
       var ovNum = function (k, v, n) { return '<div><dt>' + k + '</dt><dd>' + v + (n ? ' <small>' + n + '</small>' : '') + '</dd></div>'; };
@@ -888,7 +941,7 @@
         (done ? '<span class="q-ov-acts"><button class="q-link" data-act="done-list">' + t('做过的题 ›', 'Answered questions ›') + '</button><button class="q-link" data-act="analysis">' + t('做题分析 ›', 'Analysis ›') + '</button></span>' : '') + '</div>' +
         '<dl class="q-ov-nums">' +
         ovNum(t('总进度', 'Progress'), '<b>' + done + '</b> / ' + LV.length, Math.round(done * 100 / LV.length) + '%') +
-        ovNum(t('最近正确率', 'Accuracy'), all ? '<b>' + all.pct + '</b>%' : '<b>—</b>') +
+        ovNum(t('最近正确率', 'Accuracy'), all ? '<b>' + all.pct + '</b>%' : '<b>—</b>', all && all.g ? t('猜对 ' + all.g + ' 题不算', all.g + ' guessed, not counted') : '') +
         ovNum(t('今日做题', 'Answered today'), '<b>' + td + '</b>' + t(' 题', '')) +
         ovNum(t('连续学习', 'Streak'), '<b>' + sk + '</b>' + t(' 天', sk === 1 ? ' day' : ' days')) +
         '</dl><div class="q-total-bar"><span style="width:' + (done * 100 / LV.length) + '%"></span></div></section>';
@@ -1158,6 +1211,7 @@
     if (!list.length) return;
     list = orderHook(kind, list);
     S.session = { kind: kind, label: label || '', level: LEVEL, ids: list.map(function (q) { return q.id; }), i: 0, res: [], t: now() };
+    if (FROM) S.session.from = { k: FROM.k, u: FROM.u };
     save();
     track('quiz_start', { kind: kind, size: list.length, level: LEVEL });
     ask();
@@ -1278,7 +1332,7 @@
   function topBar(idx, n, q) {
     var s = S.session, p = idx - 1;
     while (p > 0 && Q[s.ids[p]].passage && Q[s.ids[p - 1]].passage === Q[s.ids[p]].passage) p--;
-    return '<div class="q-top"><span><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button>' +
+    return '<div class="q-top"><span><button class="q-link" data-act="home">‹ ' + backTx() + '</button>' +
       (idx > 0 ? ' <button class="q-link q-prev" data-act="prev" data-k="' + p + '" title="' + t('看上一题（←）', 'Previous question (←)') + '">' + t('上一题', 'Previous') + '</button>' : '') + '</span>' +
       '<span>' + (idx + 1) + (n > 1 ? '–' + (idx + n) : '') + ' / ' + s.ids.length + '</span><span class="q-muted">' + esc(bi(D.types[q.type])) + '</span></div>' +
       '<div class="q-progress"><span style="width:' + (s.i * 100 / s.ids.length) + '%"></span></div>';
@@ -1726,7 +1780,7 @@
     if (groups.indexOf(rlGroup) < 0) rlGroup = '';
     var list = rlGroup ? every.filter(function (q) { return grpOf(q) === rlGroup; }) : every;
     var dueN = list.filter(function (q) { return S.review[q.id].due <= n; }).length;
-    var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button><span>' + t('错题本 · ', 'Review list · ') + every.length + t(' 题', '') + '</span><span></span></div><div class="q-card q-summary">';
+    var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + backTx() + '</button><span>' + t('错题本 · ', 'Review list · ') + every.length + t(' 题', '') + '</span><span></span></div><div class="q-card q-summary">';
     if (groups.length > 1) h += '<div class="q-filter" role="group" aria-label="' + t('按部分筛选', 'Filter by part') + '">' + [''].concat(groups).map(function (g) {
       var xs = g ? every.filter(function (q) { return grpOf(q) === g; }) : every, dn = xs.filter(function (q) { return S.review[q.id].due <= n; }).length;
       return '<button class="q-btn q-filter-btn" data-act="rl-group" data-k="' + g + '" aria-pressed="' + (g === rlGroup) + '" title="' + t('今天到期 ' + dn + ' 题，共 ' + xs.length + ' 题', dn + ' due today of ' + xs.length) + '">' + (g ? esc(bi(D.groups[g])) : t('全部', 'All')) + ' <span class="q-muted">' + dn + '/' + xs.length + '</span></button>';
@@ -1734,7 +1788,7 @@
     if (!every.length) h += '<p>' + t('错题本空了。', 'The review list is empty.') + '</p>';
     else h += '<p><button class="q-btn q-btn-primary" data-act="review" data-k="' + rlGroup + '"' + (dueN ? '' : ' data-early="1"') + '>' + (rlGroup ? t('开始复习' + bi(D.groups[rlGroup]), 'Review ' + bi(D.groups[rlGroup])) : t('开始复习', 'Start reviewing')) + (dueN ? ' <span class="q-btn-n">' + t('到期 ' + dueN + ' 题', dueN + ' due') + '</span>' : t('（提前复习）', ' (early)')) + '</button></p><ul class="q-sumlist">' + list.map(function (q) {
       var a = S.answers[q.id] || [], last = a[a.length - 1], days = Math.ceil((S.review[q.id].due - n) / DAY);
-      var mine = !last ? '' : last.ok ? t('猜对', 'Guessed right') : last.c == null ? t('不会', 'Didn’t know') : t('你选 ', 'You: ') + '<span lang="ja">' + q.options[last.c] + '</span>';
+      var mine = !last ? '' : last.ok ? (last.g ? t('上次猜对', 'Guessed right last time') : t('上次答对', 'Right last time')) : last.c == null ? t('不会', 'Didn’t know') : t('你选 ', 'You: ') + '<span lang="ja">' + q.options[last.c] + '</span>';
       return '<li><div lang="ja" class="q-sumstem">' + sumLabel(q) + '</div>' +
         '<div class="q-muted">' + (last && !last.ok ? whyTag(last.y) : '') + (mine ? mine + ' · ' : '') + t('答案 ', 'Answer: ') + '<span lang="ja">' + q.options[q.answer] + okjOf(q, q.answer) + '</span> · ' +
         (days <= 0 ? t('今天复习', 'due today') : days + t(' 天后复习', days === 1 ? ' day to go' : ' days to go')) + '</div>' +
@@ -1796,7 +1850,7 @@
     if (!missN) dnMiss = false;
     var list = dnMiss ? inG.filter(dnMissed) : inG;
     if (from) { dnShow = 40; track('done_list', { level: LEVEL, from: from, n: every.length }); }
-    var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button><span>' + t('做过的题 · ', 'Answered · ') + every.length + t(' 题', '') + '</span><span></span></div><div class="q-card q-summary q-dn">';
+    var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + backTx() + '</button><span>' + t('做过的题 · ', 'Answered · ') + every.length + t(' 题', '') + '</span><span></span></div><div class="q-card q-summary q-dn">';
     // One row: the parts (one always chosen), then a single switch for "only the ones I missed"
     // (aileen, 2026-12-18: a second row "right and wrong | only missed" read as a second 全部).
     // With the switch on, the numbers on the parts count missed questions too.
@@ -2044,9 +2098,9 @@
     // 2026-12-19 (aileen's Session Summary spec): no card around the whole page any more. The
     // result card (ring, counts, time, a mark per question, the next step), the sign-in card for
     // a signed-out reader, the set's questions with a filter, the way to everything answered.
-    var total = res.length, pct = Math.round(ok / total * 100), wrong = total - ok;
+    var total = res.length, pct = Math.round(ok / total * 100), wrong = total - ok, gN = res.filter(function (r) { return r.ok && r.g; }).length;
     var nm = function (r) { return r.ok ? (r.g ? t('猜对', 'Guessed right') : t('答对', 'Right')) : t('答错', 'Wrong'); };
-    var h = '<div class="q-rs"><div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button></div>' +
+    var h = '<div class="q-rs"><div class="q-top"><button class="q-link" data-act="home">‹ ' + backTx() + '</button></div>' +
       '<section class="q-card q-summary q-rs-card">';
     if (chal) h += chalResult(s.label);
     else {
@@ -2054,7 +2108,7 @@
         (shareBtn() ? '<button class="q-rs-share" data-act="share" aria-label="' + t('分享成绩', 'Share my score') + '" data-tip="' + t('分享成绩', 'Share my score') + '">' + ICO_SHARE + '</button>' : '') + '</div>' +
         '<div class="q-rs-over">' + rsRing(pct) + '<dl class="q-rs-nums">' +
         '<div><dt>' + t('题目', 'Questions') + '</dt><dd>' + total + '</dd></div>' +
-        '<div class="q-rs-ok"><dt>' + ICO_OK + t('答对', 'Right') + '</dt><dd>' + ok + '</dd></div>' +
+        '<div class="q-rs-ok"><dt>' + ICO_OK + t('答对', 'Right') + '</dt><dd>' + ok + (gN ? ' <small class="q-rs-g">' + t('含猜对 ' + gN, gN + ' guessed') + '</small>' : '') + '</dd></div>' +
         '<div class="q-rs-bad"><dt>' + ICO_NO + t('答错', 'Wrong') + '</dt><dd>' + wrong + '</dd></div>' +
         '<div><dt>' + t('用时', 'Time') + '</dt><dd class="q-rs-time">' + rsTime(res.reduce(function (a, r) { return a + (r.ms || 0); }, 0)) + '</dd></div></dl></div>' +
         '<ol class="q-rs-marks" aria-label="' + t('每题的结果', 'Each question') + '">' + res.map(function (r, i) {
@@ -2383,10 +2437,11 @@
       var st = mstate(set.id), cur = st.current, att = st.attempts;
       var best = att.filter(function (a) { return a.mode === 'full' && !a.flags.length; }).sort(function (a, b) { return b.total - a.total; })[0];
       var last = att[att.length - 1];
-      h += '<div class="q-card q-set"><h2>' + setName(set) + (cur ? ' <small class="q-tag">' + t('进行中', 'In progress') + '</small>' : !att.length ? ' <small class="q-tag q-tag-new">' + t('未做', 'Not taken') + '</small>' : '') + '</h2>' +
+      h += '<div class="q-card q-set"><h2>' + setName(set) + (cur ? ' <small class="q-tag">' + t('进行中', 'In progress') + '</small>' : !att.length ? ' <small class="q-tag q-tag-new">' + t('未做', 'Not taken') + '</small>' :
+          att.some(function (a) { return a.mode === 'full'; }) ? ' <small class="q-tag q-tag-done">' + t('整套已完成', 'Whole test done') + '</small>' : ' <small class="q-tag">' + t('只做过分项', 'One part only') + '</small>') + '</h2>' +
         '<p class="q-muted q-set-what">' + setWhat(set) + '</p>';
       if (best) h += '<p>' + t('最好成绩 ', 'Best: ') + best.score.map(function (x) { return x.score + '/' + x.max; }).join(' · ') + t('（估算）', ' (estimate)') + '</p>';
-      if (last) h += '<p class="q-muted">' + t('上次 ', 'Last: ') + new Date(last.end).toLocaleDateString() + ' · ' + Math.round(last.used / 60000) + t(' 分钟', ' min') + (last.flags.length ? ' · ' + last.flags.map(flagName).join('、') : '') + '</p>';
+      if (last) h += '<p class="q-muted">' + t('上次 ', 'Last: ') + new Date(last.end).toLocaleDateString() + ' · ' + rsTime(last.used) + (last.flags.length ? ' · ' + last.flags.map(flagName).join('、') : '') + '</p>';
       h += '<div class="q-actions">';
       if (cur) h += '<button class="q-btn q-btn-primary" data-act="m-resume" data-k="' + set.id + '">' + t('继续', 'Continue') + '</button><button class="q-btn" data-act="m-drop" data-k="' + set.id + '">' + t('放弃这次', 'Discard') + '</button>';
       else h += '<button class="q-btn q-btn-primary" data-act="m-intro" data-k="' + set.id + '">' + (att.length ? t('再做一次', 'Take again') : t('开始', 'Start')) + '</button>';
@@ -2658,7 +2713,7 @@
       var secs = att.mode === 'full' ? realSecs(test) : [+att.mode];
       secs.forEach(function (si, k) {
         var sec = test.sections[si], used = (att.usedBy || [])[k] || 0;
-        h += '<li>' + esc(sec.ja) + '：' + Math.round(used / 60000) + ' / ' + sec.minutes + t(' 分钟', ' min') + (used >= sec.minutes * 60000 - 1000 ? ' · ' + t('用满了', 'used it all') : '') + '</li>';
+        h += '<li>' + esc(sec.ja) + '：' + rsTime(used) + ' / ' + sec.minutes + t(' 分钟', ' min') + (used >= sec.minutes * 60000 - 1000 ? ' · ' + t('用满了', 'used it all') : '') + '</li>';
       });
       h += '</ul>';
       var slow = Object.keys(att.answers).filter(function (id) { return Q[id] && !isCk(Q[id]); }).sort(function (a, b) { return (att.answers[b].ms || 0) - (att.answers[a].ms || 0); }).slice(0, 3);
@@ -2682,7 +2737,7 @@
     view(false);
     // which: 'wrong' | 'all' | 'fav' (the saved questions of this test, opened from the list of tests)
     var test = M.test, key = M.key, att = M.att, FAV = which === 'fav', h = '<div class="q-top"><button class="q-link" data-act="' + (FAV ? 'm-list' : 'm-back-result') + '">‹ ' + (FAV ? t('返回', 'Back') : t('回到结果', 'Back to results')) + '</button>' + (FAV ? '<span>' + setName(M.set) + t(' · 收藏的题', ' · saved') + '</span><span></span>' : '') + '</div>';
-    var shownP = {};
+    var shownP = {}, shown = 0;
     function listed(id) { var aa = att.answers[id] || {}; return FAV ? isFav(id) : !(which === 'wrong' && aa.c === key.questions[id].answer && !aa.g); }
     test.sections.forEach(function (sec, si) {
       if (FAV || att.mode === 'full' ? sec.part : +att.mode !== si) return;
@@ -2690,6 +2745,7 @@
         p.ids.forEach(function (id, k) {
           var q = Q[id], kq = key.questions[id], a = att.answers[id] || {}, ok = a.c === kq.answer;
           if (!listed(id)) return;
+          shown++;
           // the whole text in kanji goes under the last listed question of its passage
           var lastOfP = !q.passage || !p.ids.slice(k + 1).some(function (j) { return Q[j].passage === q.passage && listed(j); });
           var qq = {}; for (var x in q) qq[x] = q[x]; for (var y in kq) qq[y] = kq[y];
@@ -2711,6 +2767,8 @@
         });
       });
     });
+    if (!shown) h += '<div class="q-card q-rev-none"><p>' + (FAV ? t('这套题里还没有收藏的题。', 'No saved questions in this test yet.') : which === 'wrong' ? t('本次没有需要复盘的错题和猜对题目。', 'Nothing to go over this time: no misses and no guesses.') : t('这一部分没有题目。', 'No questions in this part.')) + '</p>' +
+      (FAV ? '' : '<div class="q-actions">' + (which === 'wrong' ? '<button class="q-btn q-btn-primary" data-act="m-review" data-k="all">' + t('查看全部题目', 'See all questions') + '</button>' : '') + '<button class="q-btn" data-act="m-back-result">' + t('返回考试结果', 'Back to the result') + '</button></div>') + '</div>';
     app.innerHTML = h;
     app.querySelectorAll('.q-my-done').forEach(function (row) { var id = row.getAttribute('data-q'); whyAfter(row, Q[id], (att.answers[id] || {}).y, false); });
     toTop();
@@ -3343,7 +3401,7 @@
     var sub = curs && el.closest('.q-sub');
     if (sub && curs[sub.getAttribute('data-q')]) cur = curs[sub.getAttribute('data-q')];
     if (act === 'daily' || act === 'type' || act === 'lesson' || act === 'review' || act === 'pre' || act === 'ck') startKind(act, el.getAttribute('data-k'));
-    else if (act === 'resume') { resumed(); if (S.session) ask(); else home(); }
+    else if (act === 'resume') { resumed(); if (S.session) { fromSet(); ask(); } else home(); }
     else if (act === 'no-audio') noAudio();
     else if (act === 'review-list') reviewList();
     else if (act === 'rl-group') { rlGroup = el.getAttribute('data-k') || ''; reviewList(); }
@@ -3379,7 +3437,7 @@
     else if (act === 'unfav') { S.fav[el.getAttribute('data-k')] = -Date.now(); save(); var fy = window.scrollY; favList(); window.scrollTo(0, fy); }
     else if (act === 'unreview') { delete S.review[el.getAttribute('data-k')]; save(); var y = window.scrollY; reviewList(); window.scrollTo(0, y); }
     else if (act === 'drop') { S.session = null; save(); home(); }
-    else if (act === 'home') home();
+    else if (act === 'home') { if (!leave()) home(); }
     else if (act === 'opt') { if (curs && !cur.done) pickInGroup(+el.getAttribute('data-i')); else submit(+el.getAttribute('data-i')); }
     else if (act === 'group-submit') submitGroup();
     else if (act === 'piece' && !cur.done) { var k = cur.picked.indexOf(null); if (k >= 0) { cur.picked[k] = +el.getAttribute('data-i'); fillSlots(); } }

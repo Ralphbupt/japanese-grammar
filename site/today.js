@@ -9,11 +9,23 @@
  * list already, so it isn't asked twice. */
 window.jpToday = (function () {
   var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], K = 'jp_quiz_v1', PK = 'jp_today', CAP = { w: 30, g: 15, q: 20 };
-  var IX = null, CARDS = null;   // question ids that exist (others can't be asked); the grammar cards' index
+  var IX = null, CARDS = null, BANK = {};   // BANK[level] = that level's question ids   // question ids that exist (others can't be asked); the grammar cards' index
   function lsJ(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }
   function state() {
     var s = lsJ(K); if (s.v !== 1) s = { v: 1, reported: [], session: null, prefs: {}, mock: {}, fav: {} };
     ['answers', 'review', 'days', 'cards', 'cardDays', 'words'].forEach(function (k) { s[k] = s[k] || {}; });
+    return fixReview(s);
+  }
+  // quiz.js put a guess or a right review answer 1,000 / 3,000 / 7,000 days out from 2026-11-17 to 12-19
+  // (its fixReview(): keep in step). No right schedule is more than 7 days ahead; anything further goes
+  // back to the day it was meant for. In memory only: the practice page writes it.
+  function fixReview(s) {
+    var n = Date.now() / 1000;
+    for (var id in s.review) {
+      var r = s.review[id]; if (!r || !(r.due - n > 8 * 86400)) continue;
+      var a = s.answers[id] || [], t0 = a.length ? a[a.length - 1].t : 0, off = r.due - t0;
+      r.due = t0 && off > 0 ? t0 + Math.min(7 * 86400, Math.round(off / 1000)) : Math.floor(n);
+    }
     return s;
   }
   function put(s) { try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} }
@@ -67,17 +79,19 @@ window.jpToday = (function () {
   function load(ids, index) {
     var get = function (u, d) { return fetch(u).then(function (r) { return r.json(); }).catch(function () { return d; }); };
     return Promise.all([get(ids, null), get(index, {})]).then(function (d) {
-      if (d[0]) { IX = {}; LV.forEach(function (l) { var q = (d[0][l] || {}).q || {}; for (var g in q) q[g].forEach(function (id) { IX[id] = 1; }); }); }
+      if (d[0]) { IX = {}; LV.forEach(function (l) { var q = (d[0][l] || {}).q || {}; BANK[l] = []; for (var g in q) q[g].forEach(function (id) { IX[id] = 1; BANK[l].push(id); }); }); }
       CARDS = d[1];
     });
   }
   return { state: state, put: put, day: today, due: dueAll, plan: plan, savePlan: savePlan, newPlan: newPlan, left: left, size: size, qCount: qCount, mins: mins,
     firstLv: firstLv, CAP: CAP, load: load, ready: function () { return !!CARDS; }, known: function (id) { return !IX || !!IX[id]; },
-    // [answered at least once, all] of a level's questions; null until the index is here.
+    // [answered at least once, all] of a level's questions, as its practice page counts them; null until the index
+    // is here. By the level's own list, not by the id: a bank holds some questions of the level below (N2: 16 with
+    // n3- ids), which made this 1,320 where the practice page said 1,336.
     count: function (lv) {
       if (!IX) return null;
-      var A = state().answers, p = lv.toLowerCase() + '-', n = 0, all = 0;
-      for (var id in IX) if (id.indexOf(p) === 0) { all++; if (A[id] && A[id].length) n++; }
-      return [n, all];
+      var A = state().answers, ids = BANK[lv] || [], n = 0;
+      ids.forEach(function (id) { if (A[id] && A[id].length) n++; });
+      return [n, ids.length];
     } };
 })();

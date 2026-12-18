@@ -451,8 +451,19 @@ const PROGRESS_JS = `(function(){
   var t0 = new Date(); t0.setHours(0, 0, 0, 0);
   var left = Math.round((new Date(${JLPT_EXAM_DATE[0]}, ${JLPT_EXAM_DATE[1] - 1}, ${JLPT_EXAM_DATE[2]}) - t0) / 864e5);
   var b = function (zh, en) { return fl ? (fl === 'zh' ? zh : en) : '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>'; };
-  var h = '<a class="jp-prog-go" href="' + base + lo + '-' + kind + '/">' + b('继续 ' + lv + ' ' + names[0] + ' →', 'Continue ' + lv + ' ' + names[1] + ' →') + '</a>';
-  if (due) h += '<a href="' + base + lo + '-practice/">' + b(due + ' 道错题待复习', due + ' to review') + '</a>';
+  // A level overview is the grammar course's page: its first entry is the lesson to go on with (jp_last_lesson,
+  // written by lesson pages) or the level's first lesson; the questions answered last come after it, named as
+  // practice (2026-12-19: the card said 继续 N2 词汇 at the top of the lesson list).
+  var first = el.getAttribute('data-first'), L = null, h = '';
+  try { L = JSON.parse(localStorage.getItem('jp_last_lesson')); } catch (e) {}
+  var num = function (id) { return parseInt(String(id).replace(/\\D/g, ''), 10); };
+  if (first) {
+    var to = L && L.lv === only && /^lesson\\d+$/.test(L.id || '') ? (L.done && L.nx && /^lesson\\d+$/.test(L.nx.id || '') ? L.nx : L) : null;
+    h += to ? '<a class="jp-prog-go" href="' + base + to.id + '/' + (to === L && L.h ? '#' + encodeURIComponent(L.h) : '') + '">' + b('继续第 ' + num(to.id) + ' 课 →', 'Continue lesson ' + num(to.id) + ' →') + '</a>'
+      : '<a class="jp-prog-go" href="' + base + first + '/">' + b('从第 ' + num(first) + ' 课开始 →', 'Start with lesson ' + num(first) + ' →') + '</a>';
+    h += '<a href="' + base + lo + '-' + kind + '/">' + b('接着做题：' + lv + ' ' + names[0], 'Practice: ' + lv + ' ' + names[1]) + '</a>';
+  } else h += '<a class="jp-prog-go" href="' + base + lo + '-' + kind + '/">' + b('继续 ' + lv + ' ' + names[0] + ' →', 'Continue ' + lv + ' ' + names[1] + ' →') + '</a>';
+  if (due) h += '<a href="' + base + 'review/">' + b(due + ' 道错题待复习', due + ' to review') + '</a>';
   if (streak > 1) h += '<span>' + b('连续 ' + streak + ' 天', streak + '-day streak') + '</span>';
   if (left >= 0 && left <= 150) h += '<span>' + (left ? b('距 ${JLPT_EXAM_DATE[1]} 月 ${JLPT_EXAM_DATE[2]} 日考试 ' + left + ' 天', left + ' days to the ' + '${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][JLPT_EXAM_DATE[1] - 1]} ${JLPT_EXAM_DATE[2]}' + ' exam') : b('今天考试，加油！', 'Exam day — good luck!')) + '</span>';
   h += '<a href="' + base + 'progress/">' + b('全部进度', 'All progress') + '</a>';
@@ -501,11 +512,18 @@ const HOME_PICK_LV = [
   ["N2", "中高级", "新闻、职场", "Upper-intermediate", "news and work"],
   ["N1", "高级", "论说文、抽象话题", "Advanced", "essays and abstract topics"],
 ];
+// The set a level button starts is the practice page's daily set: its default size is read from quiz.js
+// (the text said 10 while the set had 5); a reader who chose another size gets theirs (HOME_PICK_JS).
+const QUIZ_SET_SIZE = (() => {
+  const m = /function setSize\(\) \{ return S\.prefs\.size \|\| (\d+); \}/.exec(fs.readFileSync(path.join(__dirname, "site", "quiz.js"), "utf-8"));
+  if (!m) throw new Error("build.js: quiz.js's default set size not found (setSize)");
+  return +m[1];
+})();
 const homePickHtml = () => {
   const B = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
   return `<div class="pick"><p class="pick-q">${B("你在准备哪一级？", "Which JLPT level are you studying for?")}</p><div class="pick-lvs">` +
     HOME_PICK_LV.map((l) => `<a class="pick-lv" data-lv="${l[0]}" href="${l[0].toLowerCase()}-practice/#start=daily"><b>${l[0]}</b><span class="pick-n">${B(l[1], l[3])}</span><span class="pick-d">${B(l[2], l[4])}</span></a>`).join("") +
-    `</div><p class="pick-more">${B("点一下直接开始 10 道题，每题都有解析。还不确定？", "One tap starts 10 questions, each explained. Not sure? ")}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a><br>${B("还不认识假名？", "Can't read kana yet? ")}<a href="lesson00/">${B("看五十音图，点一下听发音", "Open the kana chart and tap to hear each sound")}</a></p></div>`;
+    `</div><p class="pick-more">${B(`点一下直接开始 <span class="pick-size">${QUIZ_SET_SIZE}</span> 道题，每题都有解析。还不确定？`, `One tap starts <span class="pick-size">${QUIZ_SET_SIZE}</span> questions, each explained. Not sure? `)}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a><br>${B("还不认识假名？", "Can't read kana yet? ")}<a href="lesson00/">${B("看五十音图，点一下听发音", "Open the kana chart and tap to hear each sound")}</a></p></div>`;
 };
 // Runs inline right after the buttons (before first paint): marks the level
 // the reader practised last; clicks go to the /zh/ pages for Chinese readers.
@@ -515,6 +533,8 @@ const HOME_PICK_JS = `(function(){
   try { S = JSON.parse(localStorage.getItem('jp_quiz_v1')); } catch (e) {}
   var A = (S && S.answers) || {};
   for (var id in A) { var a = A[id], x = a && a[a.length - 1], m = /^n([1-5])-/.exec(id); if (m && x && x.t > lt) { lt = x.t; last = 'N' + m[1]; } }
+  var sz = S && S.prefs && +S.prefs.size;   // the reader's own set size, when they chose one on a practice page
+  if (sz > 0) [].forEach.call(box.querySelectorAll('.pick-size'), function (x) { x.textContent = sz; });
   var b = box.querySelector('.pick-lv[data-lv="' + last + '"]');
   if (b) { b.classList.add('pick-last'); b.insertAdjacentHTML('beforeend', '<span class="pick-tag"><span class="lang-zh">上次</span><span class="lang-en">Last time</span></span>'); }
   box.addEventListener('click', function (e) {
@@ -634,7 +654,7 @@ function homeTryHtml(bundles, attrs = "") {
   if (!Object.keys(data).length) return "";
   return `<section class="home-try" id="home-try"${attrs} hidden></section><script type="application/json" id="home-try-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script><script>${HOME_TRY_JS}</script>`;
 }
-const progressCardHtml = (level, pageIds) => `<div id="jp-progress" class="jp-progress" hidden${level ? ` data-level="${level}"` : ""} data-pages="${pageIds.join(" ")}"></div><script>${PROGRESS_JS}</script>`;
+const progressCardHtml = (level, pageIds, firstLesson) => `<div id="jp-progress" class="jp-progress" hidden${level ? ` data-level="${level}"` : ""}${firstLesson ? ` data-first="${firstLesson}"` : ""} data-pages="${pageIds.join(" ")}"></div><script>${PROGRESS_JS}</script>`;
 
 // <head> of single-language pages: a reader whose language is another one
 // (saved preference, or a zh browser with none saved landing on the root
@@ -3749,6 +3769,19 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     var rvMark = function () { var w = location.hash === '#wrong'; if (rvRows[0]) rvRows[0].classList.toggle('on', !w); if (rvRows[1]) rvRows[1].classList.toggle('on', w); };
     rvMark(); window.addEventListener('hashchange', rvMark);
   }
+  // A practice set opened from 今日复习, the review lists, a lesson or 我的进度 belongs to that row, not to
+  // 综合练习 (quiz.js sets body[data-qfrom] and sends jp-qfrom; '' = back to the page's own row).
+  var qfRow = null, qfMark = function () {
+    var k = document.body.getAttribute('data-qfrom') || '', lv = (curLv || (function () { try { return localStorage.getItem('jp_sb_lv'); } catch (e) { return ''; } })() || '');
+    var row = k === 'today' ? sidebar.querySelector('.sb-k[data-p~="review"]') : k === 'wrong' ? sidebar.querySelector('.sb-k[href$="review/#wrong"]')
+      : k === 'progress' ? sidebar.querySelector('.sb-k[data-p~="progress"]') : k === 'lesson' && lv ? sidebar.querySelector('.sb-k[data-p~="' + lv + '"]') : null;
+    if (qfRow) qfRow.classList.remove('on');
+    qfRow = row;
+    if (row) row.classList.add('on');
+    if (item && /(^| )sb-k( |$)/.test(item.className)) item.classList.toggle('on', !row || row === item);
+  };
+  document.addEventListener('jp-qfrom', qfMark);   // this script runs before the page's content is there
+  if (document.body.getAttribute('data-qfrom')) qfMark();
   var homeRow = sidebar.querySelector('.sb-home');
   if (homeRow && (path || '/') === (homeRow.pathname.replace(/\\/$/, '') || '/')) homeRow.classList.add('on');
   // A row only one level has (the kana chart): the page belongs to that level.
@@ -4051,13 +4084,14 @@ ${SETTINGS_SCRIPT}`;
     <h2><span class="lang-zh">做题备考</span><span class="lang-en">Practise for the JLPT</span></h2>
     <p class="home-practice-lead"><span class="lang-zh">按真题题型出的练习题、听力和计时模拟考。每题都讲清楚正确答案为什么对、每个错误选项错在哪；做错的题进错题本，过几天再考你。</span><span class="lang-en">Exam-style questions, listening and timed mock tests. Every question explains why the answer is right and what is wrong with each other option; missed ones come back a few days later.</span></p>
     <div class="table-scroll"><table class="practice-index">
-      <thead><tr><th scope="col"><span class="visually-hidden">Level</span></th>${practiceKinds.map((k) => { const name = `<span class="lang-zh">${k[1]}</span><span class="lang-en">${k[2]}</span>`; return `<th scope="col">${k[0] === "cards" ? name : `<a href="${SITE_PATH}${k[0]}/">${name}</a>`}</th>`; }).join("")}</tr></thead>
+      <thead><tr><th scope="col"><span class="visually-hidden"><span class="lang-zh">级别</span><span class="lang-en">Level</span></span></th>${practiceKinds.map((k) => { const name = `<span class="lang-zh">${k[1]}</span><span class="lang-en">${k[2]}</span>`; return `<th scope="col">${k[0] === "cards" ? name : `<a href="${SITE_PATH}${k[0]}/">${name}</a>`}</th>`; }).join("")}</tr></thead>
       <tbody>${QUIZ_LEVELS.filter((lv) => quizPages(lv).length).map((lv) => {
         const qs = loadQuizLevel(lv).qs, pages = quizPages(lv);
         // Each cell says how much is behind the link: questions, or test sets.
         const n = (kind) => qs.filter((q) => q._kind === kind).length;
         const mocks = fs.readdirSync(path.join(__dirname, "questions", lv)).filter((d) => /^mock-\d+$/.test(d) && fs.existsSync(path.join(__dirname, "questions", lv, d, "bunpou.json"))).length;
-        const label = { practice: [qs.length, qs.length], listening: [n("choukai"), n("choukai")], reading: [n("dokkai"), n("dokkai")], vocabulary: [n("moji-goi"), n("moji-goi")],
+        const tk = (g) => `%%QN:${lv}:${g}%%`;   // → homeCounts(), the numbers the practice pages show
+        const label = { practice: [qs.length && tk("all"), tk("all")], listening: [n("choukai") && tk("choukai"), tk("choukai")], reading: [n("dokkai") && tk("dokkai"), tk("dokkai")], vocabulary: [n("moji-goi") && tk("moji"), tk("moji")],
           "mock-test": [`${mocks} 套`, String(mocks)], cards: ["开始", "Go"] };
         const cell = (kind) => { const pg = pages.find((q) => q.href.endsWith(`-${kind}/`)); return pg && label[kind][0] ? `<td><a href="${pg.href}"><span class="visually-hidden"><span class="lang-zh">${quizLinkText(pg, lv, false).replace(/^\S+ /, "")}：</span><span class="lang-en">${quizLinkText(pg, lv, true).replace(/^\S+ /, "")}: </span></span><span class="lang-zh">${label[kind][0]}</span><span class="lang-en">${label[kind][1]}</span></a></td>` : `<td class="none">–</td>`; };
         return `
@@ -4075,7 +4109,6 @@ ${SETTINGS_SCRIPT}`;
     const tile = (grp, href, zh, en, nzh, nen) => `<a class="hl-c" data-g="${grp}" data-h="${href}" href="${SITE_PATH}${href}"><b>${sbTx(zh, en)}</b>${nzh ? `<small>${sbTx(nzh, nen)}</small>` : ""}</a>`;
     const levels = QUIZ_LEVELS.filter((lv) => quizPages(lv).length).map((lv) => {
       const l = lv.toLowerCase(), f = (t) => t.replace(/\{l\}/g, l).replace(/\{L\}/g, lv), qs = loadQuizLevel(lv).qs;
-      const n = (kind) => qs.filter((q) => q._kind === kind).length, other = ["choukai", "dokkai", "moji-goi"];
       const mocks = fs.readdirSync(path.join(__dirname, "questions", lv)).filter((d) => /^mock-\d+$/.test(d) && fs.existsSync(path.join(__dirname, "questions", lv, d, "bunpou.json"))).length;
       const wrFile = path.join(__dirname, "questions", "writing", `${l}.json`), wr = fs.existsSync(wrFile) ? JSON.parse(fs.readFileSync(wrFile, "utf8")).length : 0;
       const qn = (k) => [`${k} 题`, `${k} questions`];
@@ -4086,11 +4119,12 @@ ${SETTINGS_SCRIPT}`;
         "{l}-vocabulary-list/": ["真题里考过的词", "Words real tests have asked"],
         "{l}-news-audio/": ["新闻音频，先听再看原文", "News to listen to, text after"],
         "{l}-news/": ["分级新闻，点词看意思", "Graded news, tap a word for its meaning"],
-        "{l}-practice/": qn(qs.length),
-        "{l}-vocabulary/": qn(n("moji-goi")),
-        "{l}-grammar/": qn(qs.filter((q) => !other.includes(q._kind)).length),
-        "{l}-listening/": qn(n("choukai")),
-        "{l}-reading/": qn(n("dokkai")),
+        // counted as the practice pages count (by question type, in the built bank): %%QN…%% → homeCounts()
+        "{l}-practice/": qn(`%%QN:${lv}:all%%`),
+        "{l}-vocabulary/": qn(`%%QN:${lv}:moji%%`),
+        "{l}-grammar/": qn(`%%QN:${lv}:bunpou%%`),
+        "{l}-listening/": qn(`%%QN:${lv}:choukai%%`),
+        "{l}-reading/": qn(`%%QN:${lv}:dokkai%%`),
         "{l}-writing/": wr ? qn(wr) : ["", ""],
         "{l}-mock-test/": [`${mocks} 套，计时`, `${mocks} timed tests`],
       };
@@ -4469,7 +4503,7 @@ ${AI_SCRIPT}
       const n = k && quizRefCount[`${level}:${id}#${k}`];
       if (!n) return part;
       // Before the section's closing <hr>, so it reads as part of the point.
-      const link = `<p class="quiz-link"><a href="${SITE_PATH}${level.toLowerCase()}-practice/#ref=${id}.${k}" data-ql="point">✍ <span class="lang-zh">练这个语法点（${n} 题）</span><span class="lang-en">Practice this point (${n} questions)</span></a></p>\n`;
+      const link = `<p class="quiz-link" id="ql-${k}"><a href="${SITE_PATH}${level.toLowerCase()}-practice/#ref=${id}.${k}" data-ql="point">✍ <span class="lang-zh">练这个语法点（${n} 题）</span><span class="lang-en">Practice this point (${n} questions)</span></a></p>\n`;
       const hr = part.match(/<hr\s*\/?>\s*$/);
       return hr ? part.slice(0, hr.index) + link + hr[0] : part + link;
     }).join("");
@@ -5070,7 +5104,7 @@ ${sidebarMarkupHtml}
   </nav>
   <h1><span class="lang-zh">JLPT ${level} 语法清单 - ${lessons.length} 课 ${totalPoints}+ 语法点速查</span><span class="lang-en">JLPT ${level} Grammar — ${lessons.length} Lessons, ${totalPoints}+ Grammar Points</span></h1>${quizPages(level).length ? `
   <p class="ov-quiz">${quizPages(level).map((q) => `<a href="${q.href}"><span class="lang-zh">${quizLinkText(q, level, false)}</span><span class="lang-en">${quizLinkText(q, level, true)}</span></a>`).join("")}${fs.existsSync(path.join(__dirname, "questions", "kanji", `${level.toLowerCase()}.json`)) ? `<a href="${SITE_PATH}${level.toLowerCase()}-kanji/"><span class="lang-zh">漢 JLPT ${level} 汉字表</span><span class="lang-en">漢 JLPT ${level} kanji list</span></a>` : ""}</p>
-  ${progressCardHtml(level, quizPages(level).map((q) => q.href.replace(SITE_PATH, "").replace(/\/$/, "")))}` : ""}
+  ${progressCardHtml(level, quizPages(level).map((q) => q.href.replace(SITE_PATH, "").replace(/\/$/, "")), lessons[0] && lessons[0].id)}` : ""}
   <h2><span class="lang-zh">分课目录</span><span class="lang-en">Lessons</span></h2>${topicsHtml ? `
   <p class="ov-topics-lead"><span class="lang-zh">${ovGroups.length} 个阶段，按顺序学。想按“原因、时间、程度、意志”这样的功能找语法点：<a href="#by-function" data-ov-jump>按功能查 ↓</a></span><span class="lang-en">${ovGroups.length} stages, in order. Looking for a grammar point by what it does — reason, time, degree, intention? <a href="#by-function" data-ov-jump>Grammar by function ↓</a></span></p>` : ""}
   ${cardsHtml}
@@ -7653,7 +7687,17 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     })));
     {
       const homeFile = path.join(__dirname, OUT);
-      fs.writeFileSync(homeFile, fs.readFileSync(homeFile, "utf-8").replace(HOME_DASH_SLOT, () => homeDashHtml(pgSrc)), "utf-8");
+      // How many questions each practice page has — the same lists as progress-index.json, so the home page, the
+      // practice pages and /progress/ say one number (the home page counted source files: a 文章の文法 question was
+      // "reading" there and grammar on its page, and the questions shared with the level below were left out).
+      const homeCounts = (h) => h.replace(/%%QN:(N[1-5]):(\w+)%%/g, (m0, L, g) => {
+        const b = quizBundles[L]; if (!b) throw new Error(`build.js: no question bank for ${m0}`);
+        const qs = b.practice.questions.filter((x) => !x.pre);
+        return String(g === "all" ? qs.length : qs.filter((x) => b.practice.types[x.type].g === g).length);
+      });
+      const homeOut = homeCounts(fs.readFileSync(homeFile, "utf-8").replace(HOME_DASH_SLOT, () => homeDashHtml(pgSrc)));
+      if (/%%QN:/.test(homeOut)) throw new Error("build.js: a question count on the home page was not filled in");
+      fs.writeFileSync(homeFile, homeOut, "utf-8");
     }
     const pgMeta = {
       en: { title: "Your Progress — Every JLPT Level and Skill on One Page", desc: "What you have done on jpnotes.dev: questions answered and accuracy by level and skill, grammar points, mock tests, streak and reviews due.", h1: "Your progress", crumb: "Progress", lead: "" },

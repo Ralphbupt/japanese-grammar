@@ -267,6 +267,9 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 .q-set + .q-set { margin-top: .8rem; }
 .q-tag { font-size: .7em; font-weight: 600; padding: .1em .5em; border-radius: 999px; border: 1px solid var(--ui); color: var(--ui); vertical-align: middle; }
 .q-tag-new { border-color: var(--border); color: var(--text-muted); }
+.q-tag-done { border-color: var(--ok, #2e7d32); color: var(--ok, #2e7d32); }
+.q-rev-none p { margin: 0 0 .9rem; }
+.q-rs-nums dd small.q-rs-g { display: block; font-size: .78rem; font-weight: 400; color: var(--text-muted); line-height: 1.3; }
 .q-plan { width: 100%; margin: .6rem 0 1rem; }
 .q-plan th { text-align: left; font-weight: 600; }
 .q-plan td { white-space: nowrap; }
