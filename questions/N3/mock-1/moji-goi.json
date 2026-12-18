@@ -150,12 +150,12 @@
     "difficulty": 2,
     "stem": "机の<<位置>>を少し変えたら、部屋が広く見えるようになった。",
     "options": [
-      "いち",
       "いっち",
+      "いち",
       "いじ",
       "いいち"
     ],
-    "answer": 0,
+    "answer": 1,
     "tr": {
       "zh": "把桌子的位置稍微改了一下，房间看起来宽敞了。",
       "en": "After I moved the desk a little, the room looked bigger."
@@ -165,11 +165,11 @@
       "en": "「位置」 (position) is いち, two short syllables."
     },
     "wrong": [
-      null,
       {
         "zh": "「位置」中间没有促音，「いっち」是「一致」。",
         "en": "「位置」 has no small っ; いっち is 「一致」 (agreement)."
       },
+      null,
       {
         "zh": "「置」读「ち」，不浊化成「じ」。",
         "en": "「置」 is ち, not voiced to じ."
@@ -405,12 +405,12 @@
     "difficulty": 2,
     "stem": "くつしたが<<やぶれて>>いたので、新しいのを買った。",
     "options": [
-      "破れて",
+      "彼れて",
       "被れて",
       "波れて",
-      "彼れて"
+      "破れて"
     ],
-    "answer": 0,
+    "answer": 3,
     "tr": {
       "zh": "袜子破了，所以买了新的。",
       "en": "My socks had a hole in them, so I bought new ones."
@@ -420,7 +420,10 @@
       "en": "やぶれる (tear) is 「破れる」, with the stone radical 石."
     },
     "wrong": [
-      null,
+      {
+        "zh": "「彼」是双人旁的「他」，读「かれ」。",
+        "en": "「彼」 (step radical) is 'he', read かれ."
+      },
       {
         "zh": "「被」是衣字旁，「被れる」读「かぶれる」（皮肤过敏），不是破。",
         "en": "「被」 has the clothing radical; 「被れる」 is かぶれる (get a rash), not tear."
@@ -429,10 +432,7 @@
         "zh": "「波」是三点水的波浪，读「なみ・は」。",
         "en": "「波」 (water radical) is a wave, read なみ or は."
       },
-      {
-        "zh": "「彼」是双人旁的「他」，读「かれ」。",
-        "en": "「彼」 (step radical) is 'he', read かれ."
-      }
+      null
     ]
   },
   {
@@ -661,11 +661,11 @@
     "stem": "久しぶりに部屋をきれいに片付けたら、気分が（　）した。",
     "options": [
       "ぐったり",
-      "がっかり",
+      "すっきり",
       "びっくり",
-      "すっきり"
+      "がっかり"
     ],
-    "answer": 3,
+    "answer": 1,
     "tr": {
       "zh": "好久没收拾房间了，收拾干净之后心情很舒畅。",
       "en": "I tidied my room for the first time in ages, and it felt so refreshing."
@@ -679,15 +679,15 @@
         "zh": "「ぐったりする」是累得没劲，和“心情”搭配不上，也不是收拾后的好心情。",
         "en": "「ぐったりする」 is to be worn out; it doesn't describe a lifted mood."
       },
-      {
-        "zh": "「がっかりする」是失望，收拾干净不会让人失望。",
-        "en": "「がっかりする」 is to be disappointed; tidying doesn't disappoint."
-      },
+      null,
       {
         "zh": "「びっくりする」是吃惊，和收拾房间后的心情不符。",
         "en": "「びっくりする」 is to be surprised, not the feeling after tidying up."
       },
-      null
+      {
+        "zh": "「がっかりする」是失望，收拾干净不会让人失望。",
+        "en": "「がっかりする」 is to be disappointed; tidying doesn't disappoint."
+      }
     ]
   },
   {
@@ -1242,12 +1242,12 @@
     "difficulty": 3,
     "stem": "<<ちぢむ>>",
     "options": [
-      "セーターをお湯で洗ったら、ちぢんでしまった。",
+      "テストの点数が、前の回よりちぢんでしまった。",
       "ダイエットをして、体重が5キロちぢんだ。",
       "雨がちぢんで、空が明るくなってきた。",
-      "テストの点数が、前の回よりちぢんでしまった。"
+      "セーターをお湯で洗ったら、ちぢんでしまった。"
     ],
-    "answer": 0,
+    "answer": 3,
     "tr": {
       "zh": "毛衣用热水洗，结果缩水了。",
       "en": "I washed my sweater in hot water and it shrank."
@@ -1257,7 +1257,10 @@
       "en": "Clue: 「セーターをお湯で洗ったら」, the sweater got smaller — the intransitive 「ちぢむ」.\nMeaning: 「ちぢむ」 (縮む) is (cloth, things) shrinking: 「服が ちぢむ」 (clothes shrink), 「洗ったら ちぢむ」 (shrink in the wash). The transitive is 「ちぢめる」: 「差を ちぢめる」 (close the gap)."
     },
     "wrong": [
-      null,
+      {
+        "zh": "分数下降应说「さがって」或「下がって」。",
+        "en": "A score going down is 「下がって」."
+      },
       {
         "zh": "体重减少应说「へった」（減った）。",
         "en": "Weight going down is 「へった」 (減った)."
@@ -1266,10 +1269,7 @@
         "zh": "雨变小或停应说「弱くなって」或「やんで」。",
         "en": "Rain easing or stopping is 「弱くなって」 or 「やんで」."
       },
-      {
-        "zh": "分数下降应说「さがって」或「下がって」。",
-        "en": "A score going down is 「下がって」."
-      }
+      null
     ]
   }
 ]

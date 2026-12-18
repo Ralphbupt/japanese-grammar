@@ -96,22 +96,22 @@
       },
       {
         "options": [
-          "しかし",
           "だから",
+          "しかし",
           "すると",
           "たとえば"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": {
           "zh": "线索：前句「新しい物を買えば、たしかに便利だ」用「たしかに」先承认一点；后句「長く使ってきた物には、その物にしかない思い出がある」是作者真正想说的另一面。\n规则：「たしかに〜。しかし〜」先让步再转折，重点在「しかし」后面。\n辨析：「だから」表示因果，“新东西方便，所以旧东西有回忆”说不通；「たとえば」用于举例，后面不是“方便”的例子。",
           "en": "Clue: 「新しい物を買えば、たしかに便利だ」 concedes a point with 「たしかに」; 「長く使ってきた物には、その物にしかない思い出がある」 is the other side the author really means.\nRule: 「たしかに〜。しかし〜」 concedes, then turns; the weight is after 「しかし」.\nContrast: 「だから」 is cause and effect (\"new things are handy, so old things hold memories\" makes no sense); 「たとえば」 gives an example, and what follows isn't an example of convenience."
         },
         "wrong": [
-          null,
           {
             "zh": "「だから」表示因果，“方便所以有回忆”说不通。",
             "en": "「だから」 is cause and effect; \"convenient, so memories\" makes no sense."
           },
+          null,
           {
             "zh": "「すると」表示接着发生的事，这里是在比较两种想法。",
             "en": "「すると」 is \"and then (something happened)\"; here two views are being weighed."
@@ -187,18 +187,21 @@
           "en": "What does 「私」 intend to do from now on?"
         },
         "options": [
-          "断られるかもしれなくても、席を譲ろうと声をかける。",
+          "年配の人には迷惑なことが多いので、席を譲るのはやめる。",
           "断られると恥ずかしいので、もう声をかけないようにする。",
           "席を譲る前に、相手が次の駅で降りるかどうか確かめる。",
-          "年配の人には迷惑なことが多いので、席を譲るのはやめる。"
+          "断られるかもしれなくても、席を譲ろうと声をかける。"
         ],
-        "answer": 0,
+        "answer": 3,
         "why": {
           "zh": "依据：「たしかに、断られたことと、声をかけたことが間違いだったことは、別の話だ。次に同じような場面があったら、また声をかけてみようと思う」。\n推理：听了朋友的话，作者改变了想法：被拒绝不等于开口让座是错的。所以下次还要开口。选项“即使可能被拒绝也开口”就是「また声をかけてみよう」。\n容易错：“不敢再开口”是第一段听朋友劝之前的状态，后面已经被改变了。",
           "en": "Evidence: 「たしかに、断られたことと、声をかけたことが間違いだったことは、別の話だ。次に同じような場面があったら、また声をかけてみようと思う」.\nReasoning: After the friend's words the author changes his mind: being turned down doesn't mean offering was wrong, so he'll offer again. \"Offer even if I may be refused\" is 「また声をかけてみよう」.\nTrap: Hesitating to speak up is how he felt in paragraph one, before the friend's comment changed it."
         },
         "wrong": [
-          null,
+          {
+            "zh": "朋友说的正好相反：被拒绝「迷惑だったからとは限らない」。",
+            "en": "The friend says the opposite: a refusal 「迷惑だったからとは限らない」."
+          },
           {
             "zh": "犹豫开口是听朋友的话之前的状态，后来作者改变了想法。",
             "en": "Hesitating was how the writer felt before talking to the friend; that changed."
@@ -207,10 +210,7 @@
             "zh": "文中没有说要先确认对方在哪站下车。",
             "en": "Nothing says the writer will check where people are getting off first."
           },
-          {
-            "zh": "朋友说的正好相反：被拒绝「迷惑だったからとは限らない」。",
-            "en": "The friend says the opposite: a refusal 「迷惑だったからとは限らない」."
-          }
+          null
         ]
       }
     ]
@@ -390,22 +390,22 @@
           "en": "Which matches the thoughts or actions of the person who wrote this text?"
         },
         "options": [
-          "自分も右側に立って、立ち止まる人を増やそうとしている。",
           "放送が増えれば、習慣はすぐに変わるだろうと考えている。",
+          "自分も右側に立って、立ち止まる人を増やそうとしている。",
           "急いでいる人がいたら、右側を空けるようにしている。",
           "右側を歩いている人に、立ち止まるように注意している。"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": {
           "zh": "依据：「それなら、立ち止まる人を一人ずつ増やしていくしかない。私は最近、勇気を出して右側にも立つようにしている」。\n推理：作者认为习惯光靠广播改不了；「しかない」＝只剩一个办法：一个一个地增加站着不走的人。作者自己就从站右侧做起，这正是选项。\n容易错：作者只是自己站右侧，没有去提醒走路的人；“广播多了习惯就会变”和「放送だけではなかなか変わらない」相反。",
           "en": "Evidence: 「それなら、立ち止まる人を一人ずつ増やしていくしかない。私は最近、勇気を出して右側にも立つようにしている」.\nReasoning: Announcements alone won't change the habit, so 「しかない」: the only way is to add standing people one at a time, and the author starts by standing on the right himself. That is the option.\nTrap: He only stands there himself; he doesn't tell walkers to stop. \"More announcements will change it fast\" contradicts 「放送だけではなかなか変わらない」."
         },
         "wrong": [
-          null,
           {
             "zh": "作者说的正相反：「放送だけではなかなか変わらない」。",
             "en": "The writer says the opposite: 「放送だけではなかなか変わらない」."
           },
+          null,
           {
             "zh": "空出右侧是作者以前的做法，现在也站右边了。",
             "en": "Leaving the right free is what the writer used to do; now they stand there too."
@@ -645,22 +645,22 @@
           "en": "What does the writer most want to say?"
         },
         "options": [
-          "迷ったときは、「すみません」より「ありがとう」を選んでもいい。",
           "お礼を言うときは、「すみません」より「ありがとう」を使うべきだ。",
+          "迷ったときは、「すみません」より「ありがとう」を選んでもいい。",
           "「すみません」は、日本人でなければ正しく使えない特別な言葉だ。",
           "相手にかけた手間を考えると、「すみません」と言うほうが丁寧だ。"
         ],
-        "answer": 0,
+        "answer": 1,
         "why": {
           "zh": "依据：「「すみません」が間違いだというわけではない。ただ、どちらを使うか迷ったときには、「ありがとう」を選んでもいいと思うのだ」。\n推理：结尾先否定“「すみません」是错的”，再用「ただ」给出主张：犹豫的时候可以选「ありがとう」。「〜てもいい」是“也可以”，是建议。\n容易错：“道谢时应该用「ありがとう」”把「てもいい」说成了「べきだ」，语气太强，作者没有这么要求。",
           "en": "Evidence: 「「すみません」が間違いだというわけではない。ただ、どちらを使うか迷ったときには、「ありがとう」を選んでもいいと思うのだ」.\nReasoning: The ending first denies that すみません is wrong, then with 「ただ」 gives the point: when unsure, you may choose 「ありがとう」. 「〜てもいい」 is \"it's fine to\", a suggestion.\nTrap: \"You should use ありがとう\" turns 「てもいい」 into 「べきだ」, which is stronger than the author goes."
         },
         "wrong": [
-          null,
           {
             "zh": "作者说すみません并不错，只是犹豫时可以选ありがとう，不是说道谢时都应该用ありがとう。",
             "en": "He says すみません isn't wrong — only that when unsure you may pick ありがとう, not that you should always use it."
           },
+          null,
           {
             "zh": "文中没有说只有日本人才会用，作者还在教留学生用法。",
             "en": "Nothing says only Japanese people can use it; he teaches the usage to his students."
