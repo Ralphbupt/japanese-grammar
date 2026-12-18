@@ -148,7 +148,12 @@ function dictionary(level) {
   for (const [lemma, s] of SEEN[level] || []) {
     const to = alias(lemma);
     if (to) {
-      out[lemma] = to;
+      // A kana word with a meaning of its own keeps its card: よく is not 欲, いわば not 岩場, わけ not 訳
+      // (2026-12-19: 68 such words were shown as their one kanji twin, 12 of them another word).
+      // The twin's entry still comes along, as before.
+      const mine = g[lemma] && !g[lemma].skip && g[lemma].zh && g[lemma].en;
+      if (!mine) out[lemma] = to;
+      else if (typeof out[lemma] !== "object") out[lemma] = entry(lemma, s);
       if (!out[to]) for (const m of Object.values(SEEN)) if (m.has(to)) { out[to] = entry(to, m.get(to)); break; }
       if (!out[to]) out[to] = entry(to, { r: lemma });   // only in a later level's meanings file
     } else if (typeof out[lemma] !== "object") out[lemma] = entry(lemma, s);

@@ -754,5 +754,7 @@
   "へる": {"r":"へる","zh":"（自动）减少","en":"(v) to decrease, go down"},
   "おじょうさん": {"r":"おじょうさん","zh":"（名）（别人的）女儿；小姐","en":"(n) (someone else's) daughter; young lady"},
   "ひさし": {"skip":true},
-  "せく": {"skip":true}
+  "せく": {"skip":true},
+  "たく": {"r":"たく","zh":"（他动）煮（饭）","en":"(vt) to cook (rice)"},
+  "とぶ": {"r":"とぶ","zh":"（自动）飞；被（风）吹走","en":"(vi) to fly; to be blown away"}
 }
