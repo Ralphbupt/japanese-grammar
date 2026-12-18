@@ -1405,6 +1405,19 @@
       return '<tr>' + r.map(function (c) { return '<' + tag + '>' + c.trim() + '</' + tag + '>'; }).join('') + '</tr>';
     }).join('') + '</table></div>';
   }
+  // The stem as a finished sentence: the blank filled, the kana spelled in kanji (表記), the
+  // reading beside the underlined word (漢字読み); for 用法 the right option is the sentence.
+  function stemSent(q) {
+    if (q.passage || isCk(q) || !q.stem || q.type === 'narabe' || q.type === 'bunshou') return '';
+    var a = q.options[q.answer], h;
+    if (q.type === 'youhou') h = a;
+    else if (/（　）/.test(q.stem)) h = q.stem.replace(/（　）/, '<b class="q-fill">' + a + '</b>');
+    else if (q.type === 'hyouki') h = q.stem.replace(/<u>[^<]*<\/u>/, '<u>' + a + '</u>');
+    else if (q.type === 'kanji') h = q.stem.replace(/(<u>[^<]*<\/u>)/, '$1<span class="q-muted">（' + a + '）</span>');
+    else if (/<u>/.test(q.stem)) h = q.stem;
+    else return '';
+    return '<p class="q-full" lang="ja">' + h.replace(/\n/g, '<br>') + '</p>';
+  }
   function stemHtml(q) {
     if (q.type === 'bunshou') return '<span class="q-pblank">' + q.blank + '</span> ' + t('处应填入什么？', 'What goes in this blank?');
     if (!q.stem) return q.q;
@@ -1588,7 +1601,9 @@
     // 4 words, the passage, the grammar point · 5 what to do with it (AI, note, share, save).
     // Colour: green right, soft red wrong, ink blue for the one main action; the sections
     // are told apart by rules and space, not by backgrounds.
-    var sent = kjHtml(q) + trLine(q);
+    // Vocabulary questions carry no finished sentence in their data (only its translation):
+    // build it from the stem, so the Japanese stands above the Chinese (aileen, 2026-12-18).
+    var sent = (kjHtml(q) || stemSent(q)) + trLine(q);
     var rows = q.type === 'narabe' ? [] : q.wrong.map(function (w, i) { return w ? { i: i, w: w } : null; }).filter(Boolean);
     var mineRow = rows.filter(function (r) { return r.i === choice; })[0];
     var optB = function (i) { return '<b lang="ja">' + (i + 1) + ' ' + q.options[i] + okjOf(q, i) + '</b>'; };
