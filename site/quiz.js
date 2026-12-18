@@ -870,8 +870,22 @@
     var resumable = S.session && (S.session.level || LEVEL) === LEVEL && S.session.ids.every(function (id) { return Q[id]; }) && S.session.i < S.session.ids.length;
     // Overall progress: questions seen at least once, and recent accuracy (same window as the per-type bars).
     var LV = ALL.filter(onLevel), done = LV.filter(function (q) { return seen(q.id); }).length, all = accuracy(function () { return true; });
-    if (done) h += '<div class="q-total"><div class="q-total-line"><b>' + t('总进度', 'Progress') + '</b> ' + t('已做 ', '') + done + ' / ' + LV.length + t(' 题', ' questions') + '（' + Math.round(done * 100 / LV.length) + '%）' +
-      (all ? ' · ' + t('最近正确率 ', 'recent accuracy ') + all.pct + '%' : '') + ' <button class="q-link q-an-link" data-act="done-list">' + t('做过的题 ›', 'Answered questions ›') + '</button> <button class="q-link q-an-link" data-act="analysis">' + t('做题分析 ›', 'Analysis ›') + '</button>' + (signedIn() || !window.jpnotesOpenSettings ? '' : ' <button class="q-link q-an-link" data-act="signin" data-k="home">' + t('同步到其他设备 ›', 'Sync to other devices ›') + '</button>') + '</div><div class="q-total-bar"><span style="width:' + (done * 100 / LV.length) + '%"></span></div></div>';
+    // The header (2026-12-18, aileen's layout — looks only, the same figures and actions as before):
+    // what has been done (four figures over the bar), today's two things side by side, the challenges
+    // as two small entries. 同步到其他设备 sits at the right of the page title (headSync).
+    var td = S.days[today()] || 0, sk = streak();
+    headSync(!!done && !signedIn() && !!window.jpnotesOpenSettings);
+    if (done || td || sk) {
+      var ovNum = function (k, v, n) { return '<div><dt>' + k + '</dt><dd>' + v + (n ? ' <small>' + n + '</small>' : '') + '</dd></div>'; };
+      h += '<section class="q-ov"><div class="q-ov-h"><h2>' + t('学习概览', 'Overview') + '</h2>' +
+        (done ? '<span class="q-ov-acts"><button class="q-link" data-act="done-list">' + t('做过的题 ›', 'Answered questions ›') + '</button><button class="q-link" data-act="analysis">' + t('做题分析 ›', 'Analysis ›') + '</button></span>' : '') + '</div>' +
+        '<dl class="q-ov-nums">' +
+        ovNum(t('总进度', 'Progress'), '<b>' + done + '</b> / ' + LV.length, Math.round(done * 100 / LV.length) + '%') +
+        ovNum(t('最近正确率', 'Accuracy'), all ? '<b>' + all.pct + '</b>%' : '<b>—</b>') +
+        ovNum(t('今日做题', 'Answered today'), '<b>' + td + '</b>' + t(' 题', '')) +
+        ovNum(t('连续学习', 'Streak'), '<b>' + sk + '</b>' + t(' 天', sk === 1 ? ' day' : ' days')) +
+        '</dl><div class="q-total-bar"><span style="width:' + (done * 100 / LV.length) + '%"></span></div></section>';
+    }
     // The listening page (/n5-listening/) has only listening questions: say so, so
     // its daily set isn't taken for the mixed one on the practice page.
     var onlyCk = ALL.length && ALL.every(isCk), only = onlyCk ? 'listening' : D.page;
@@ -881,7 +895,6 @@
       vocabulary: t('今日词汇练习', 'Today’s vocabulary'),
       grammar: t('今日语法练习', 'Today’s grammar'),
     };
-    var td = S.days[today()] || 0, sk = streak();
     // One main action (2026-11-23 tidy-up): an unfinished set → "continue" is the
     // button and a new set is a quiet link; else today's set. Set size and
     // "mix in reviews" live behind a small ⚙ instead of on the page.
@@ -895,27 +908,25 @@
     var info = resumable
       ? t('还剩 ' + count + ' 题', count + ' left') + ' · <button class="q-link" data-act="daily">' + t('新开一组', 'Start a new set') + '</button>'
       : t(count + ' 题 · 约 ' + Math.ceil(count * (MIN[only] || 1)) + ' 分钟', count + ' questions · about ' + Math.ceil(count * (MIN[only] || 1)) + ' min');
-    h += '<div class="q-day"><div class="q-day-t"><strong>' + (resumable ? t('上次的练习', 'Your last set') : only ? ONLY[only] : t('今日练习', 'Today’s practice')) +
+    var dayCard = '<div class="q-task q-day"><div class="q-day-t"><strong>' + (resumable ? t('上次的练习', 'Your last set') : only ? ONLY[only] : t('今日练习', 'Today’s practice')) +
       '</strong><div class="q-muted">' + info + '</div></div>' + settings +
       '<button class="q-btn q-btn-primary" data-act="' + (resumable ? 'resume' : 'daily') + '">' +
       (resumable ? t('继续练习', 'Continue') : t('开始练习', 'Start practice')) + ' →</button></div>';
-    if (td || sk) h += '<p class="q-muted q-day-n">' + t('今天 ' + td + ' 题', 'Today ' + td) + ' · ' + t('连续 ' + sk + ' 天', 'streak ' + sk + (sk === 1 ? ' day' : ' days')) + '</p>';
-    // Review, words and saved questions: one line (the 复习 page has them all, every level).
-    var fv = favs().length, mfv = mockFavs(LEVEL.toLowerCase() + '-m').length, wn = myWords().length, wd = wordsDue().length, rv = [];
-    if (r) rv.push('<button class="q-link" data-act="review"' + (d ? '' : ' data-early="1"') + '>' + (d ? t('错题 <b>' + d + '</b> 道到期', '<b>' + d + '</b> reviews due') : t('错题 ' + r + ' 道', r + ' in review')) + '</button>');
-    if (wn) rv.push('<button class="q-link" data-act="' + (wd ? 'word-study' : 'word-list') + '">' + (wd ? t('生词 <b>' + wd + '</b> 个到期', '<b>' + wd + '</b> words due') : t('生词 ' + wn + ' 个', wn + ' words')) + '</button>');
-    if (fv) rv.push('<button class="q-link" data-act="fav-list">' + t('收藏 ' + fv + ' 题', fv + ' saved') + '</button>');
-    if (mfv) rv.push('<a href="' + location.pathname.replace(/-(practice|listening|reading|vocabulary|grammar)\/$/, '-mock-test/') + '">' + t('模拟题收藏 ' + mfv, mfv + ' saved in mock tests') + '</a>');
-    // Right under the main button (2026-12-03): the second thing readers come back for.
-    if (rv.length) h += '<p class="q-revline"><span class="q-revline-k">' + t('复习', 'Review') + '</span>' + rv.join(' · ') + ' <a class="q-revline-go" href="/' + (EN ? '' : 'zh/') + 'review/">' + t('今日复习 ›', 'Today’s review ›') + '</a></p>';
-    // Words due in the 生词本 (2026-12-01): readers save many words and rarely come
-    // back to study them — one line here, where they already are, with the count.
-    var wdue = wordsDue().length;
-    if (wdue && !resumable) {
-      h += '<div class="q-wdue"><span>' + t('生词本里有 ' + wdue + ' 个词该复习了', wdue + (wdue === 1 ? ' word in your list is' : ' words in your list are') + ' due for review') + '</span>' +
-        '<button class="q-btn" data-act="word-study" data-from="home">' + t('花 2 分钟背一下 →', 'Review them (2 min) →') + '</button></div>';
-      var wk = 'jp_wdue_seen'; try { if (localStorage.getItem(wk) !== today()) { localStorage.setItem(wk, today()); track('word_due_show', { n: wdue, level: LEVEL }); } } catch (e) {}
-    }
+    // Today's review: missed questions and saved words that are due, each with its own way in (the
+    // words also on their own, with about how long: 10 s a word), saved questions, and the page that
+    // runs them all. One card instead of the review line plus a second box about the same words.
+    var fv = favs().length, mfv = mockFavs(LEVEL.toLowerCase() + '-m').length, wn = myWords().length, wd = wordsDue().length, rv = [], sv = [];
+    if (r) rv.push('<li><button class="q-link" data-act="review"' + (d ? '' : ' data-early="1"') + '>' + (d ? t('错题 <b>' + d + '</b> 道到期', '<b>' + d + '</b> reviews due') : t('错题 ' + r + ' 道', r + ' in review')) + '</button></li>');
+    if (wn) rv.push('<li><button class="q-link" data-act="' + (wd ? 'word-study" data-from="home' : 'word-list') + '">' + (wd ? t('生词 <b>' + wd + '</b> 个到期', '<b>' + wd + '</b> words due') : t('生词 ' + wn + ' 个', wn + ' words')) + '</button>' +
+      (wd ? '<span class="q-muted">' + t('单独背，约 ' + Math.max(1, Math.ceil(wd / 6)) + ' 分钟', 'on their own, about ' + Math.max(1, Math.ceil(wd / 6)) + ' min') + '</span>' : '') + '</li>');
+    if (fv) sv.push('<button class="q-link" data-act="fav-list">' + t('收藏 ' + fv + ' 题', fv + ' saved') + '</button>');
+    if (mfv) sv.push('<a href="' + location.pathname.replace(/-(practice|listening|reading|vocabulary|grammar)\/$/, '-mock-test/') + '">' + t('模拟题收藏 ' + mfv, mfv + ' saved in mock tests') + '</a>');
+    var revCard = rv.length || sv.length ? '<div class="q-task q-rev"><div class="q-day-t"><strong>' + t('今日复习', 'Today’s review') + '</strong></div>' +
+      (rv.length ? '<ul class="q-rev-list">' + rv.join('') + '</ul>' : '') +
+      '<div class="q-rev-foot"><a class="q-btn q-rev-go" href="/' + (EN ? '' : 'zh/') + 'review/">' + t('今日复习', 'Today’s review') + ' →</a>' +
+      (sv.length ? '<span class="q-rev-sv">' + sv.join(' · ') + '</span>' : '') + '</div></div>' : '';
+    h += '<section class="q-tasks' + (revCard ? '' : ' q-tasks-1') + '"><h2>' + t('今日任务', 'Today') + '</h2>' + dayCard + revCard + '</section>';
+    if (wd) { var wk = 'jp_wdue_seen'; try { if (localStorage.getItem(wk) !== today()) { localStorage.setItem(wk, today()); track('word_due_show', { n: wd, level: LEVEL }); } } catch (e) {} }
     // The exam-week countdown goes under the main button (2026-12-01: above it, it pushed
     // 今日练习 to the bottom of a phone screen).
     var rush = rushLine();
@@ -1857,6 +1868,19 @@
 
   // Signed out: say once, where progress matters, that it can follow the reader
   // to another device. The button opens the account dialog (settings-modal.js).
+  // 同步到其他设备 at the right of the page title (under the opening line on phones) — the title block is outside #quiz-app, so the
+  // button gets its own listener (the app's click handler never sees it).
+  function headSync(on) {
+    var hd = document.querySelector('.quiz-head'); if (!hd) return;
+    var b = hd.querySelector('.q-head-sync');
+    if (!on) { if (b) b.remove(); return; }
+    if (b) return;
+    b = document.createElement('button'); b.type = 'button'; b.className = 'q-link q-head-sync';
+    b.textContent = t('同步到其他设备 ›', 'Sync to other devices ›');
+    b.addEventListener('click', function () { track('account_prompt', { from: 'home' }); window.jpnotesOpenSettings(); });
+    var at = hd.querySelector('h1 + p') || hd.querySelector('h1');
+    at.parentNode.insertBefore(b, at.nextSibling);
+  }
   function signedIn() { try { return !!(JSON.parse(localStorage.getItem('jp_acct')) || {}).token; } catch (e) { return false; } }
   function syncHint(where) {
     if (signedIn() || !window.jpnotesOpenSettings) return '';
