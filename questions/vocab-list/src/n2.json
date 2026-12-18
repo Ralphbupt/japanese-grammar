@@ -131,7 +131,7 @@
    "en": "The candidates debated economic policy on TV."
   },
   "say": "トウロン。",
-  "ja": "ある問題について、意見を出し合って言い争うこと。"
+  "ja": "ある問題について、意見を出し合って話し合うこと。"
  },
  {
   "w": "豊富",
@@ -164,9 +164,9 @@
   "zh": "（い形）辣的；咸的",
   "en": "(i-adj) spicy; hot; salty",
   "ex": {
-   "ja": "韓国料理は**辛い**ものが多いが、私は平気だ。",
-   "zh": "韩国菜很多都很辣，不过我没问题。",
-   "en": "A lot of Korean food is spicy, but I'm fine with it."
+   "ja": "このカレーはとても**辛い**です。",
+   "zh": "这个咖喱非常辣。",
+   "en": "This curry is very spicy."
   },
   "say": "カライ。",
   "ja": "とうがらしなどで、舌がひりひりする味だ。"
@@ -1079,7 +1079,7 @@
   "zh": "（他动）完成；做完",
   "en": "(vt) to finish; to complete",
   "ex": {
-   "ja": "週末までに、この報告書を**仕上げ**なければならない。",
+   "ja": "週末までに、この報告書を**仕上げなければ**ならない。",
    "zh": "我必须在周末前完成这份报告。",
    "en": "I have to finish this report by the weekend."
   },
@@ -1184,7 +1184,7 @@
    "2010-07",
    "2023-12"
   ],
-  "zh": "（な形）严重；深刻",
+  "zh": "（な形）严重；严峻",
   "en": "(na-adj) serious; grave",
   "ex": {
    "ja": "雨が降らず、水不足が**深刻**になっている。",
@@ -1241,9 +1241,9 @@
   "zh": "（名）胳膊；手腕；本领",
   "en": "(n) arm; skill",
   "ex": {
-   "ja": "彼は料理の**腕**を上げて、ついに自分の店を開いた。",
-   "zh": "他厨艺精进，终于开了自己的店。",
-   "en": "He improved his cooking skills and finally opened his own restaurant."
+   "ja": "重い荷物を持って、**腕**が痛くなりました。",
+   "zh": "拿了重东西，胳膊疼了。",
+   "en": "My arms started to hurt from carrying heavy bags."
   },
   "say": "ウデ。",
   "ja": "肩から手首までの部分。また、物事をする力。"
@@ -1292,7 +1292,7 @@
    "2020-12",
    "2023-07"
   ],
-  "zh": "（い形）严厉；险峻；艰险",
+  "zh": "（い形）险峻；陡峭；（表情）严厉",
   "en": "(i-adj) stern; steep; harsh",
   "ex": {
    "ja": "頂上までの道は**険しく**、何度も休みながら登った。",
@@ -1457,9 +1457,9 @@
   "zh": "（い形）勇敢；英勇；雄壮",
   "en": "(i-adj) brave; courageous; stirring",
   "ex": {
-   "ja": "選手たちは**勇ましい**音楽に合わせて入場した。",
-   "zh": "选手们伴着雄壮的音乐入场。",
-   "en": "The athletes marched in to stirring music."
+   "ja": "少年は、大きな犬にも**勇ましく**立ち向かった。",
+   "zh": "少年面对大狗也勇敢地迎了上去。",
+   "en": "The boy bravely stood up even to the big dog."
   },
   "say": "勇ましい。",
   "ja": "恐れずに、元気よく立ち向かう様子。"
@@ -1814,7 +1814,7 @@
    "2018-07",
    "2021-12"
   ],
-  "zh": "（名）最近；附近",
+  "zh": "（名）最近的；离得最近（的地方）",
   "en": "(n) nearest; closest",
   "ex": {
    "ja": "家から**最寄り**の駅まで、歩いて五分です。",
@@ -1945,7 +1945,7 @@
   "ex": {
    "ja": "自然が**豊か**な田舎で、子育てをしたい。",
    "zh": "我想在大自然丰饶的乡下抚养孩子。",
-   "en": "I want to raise my children in the countryside, surrounded by nature."
+   "en": "I want to raise my children in the countryside, where nature is rich."
   },
   "say": "豊か。",
   "ja": "物や才能が、十分にたくさんある様子。"
@@ -2449,7 +2449,7 @@
   "ex": {
    "ja": "朝の雨から**一転**して、午後はよく晴れた。",
    "zh": "早上还下着雨，到下午一下子就放晴了。",
-   "en": "After the morning rain, it turned completely and was sunny all afternoon."
+   "en": "In a complete change from the morning rain, the afternoon was clear and sunny."
   },
   "say": "イッテン。",
   "ja": "様子や状態が、すっかり変わること。"
@@ -2470,7 +2470,7 @@
    "en": "There was an accident at the intersection in which a truck and a car collided."
   },
   "say": "ショウトツ。",
-  "ja": "物と物とがぶつかること。また、意見が対立する。"
+  "ja": "物と物とがぶつかること。また、意見が対立すること。"
  },
  {
   "w": "思いきって",
@@ -2524,7 +2524,7 @@
    "en": "The clerk answered the customer's question at once."
   },
   "say": "ソクザ。",
-  "ja": "その場ですぐに、という意味。"
+  "ja": "時間をおかず、その場ですぐであること。"
  },
  {
   "w": "注目",
@@ -2537,7 +2537,7 @@
   "zh": "（名・する动词）注目；关注",
   "en": "(n, suru-verb) attention; notice",
   "ex": {
-   "ja": "新しい治療法に、世界中の研究者が**注目して**いる。",
+   "ja": "新しい治療法に、世界中の研究者が**注目**している。",
    "zh": "全世界的研究人员都在关注这种新疗法。",
    "en": "Researchers worldwide are paying attention to the new treatment."
   },
@@ -2673,7 +2673,7 @@
   "zh": "（名・する动词）一次性；总括",
   "en": "(n, suru-verb) lump sum; all together",
   "ex": {
-   "ja": "新しい冷蔵庫を**一括**で払うか、分割にするか迷っている。",
+   "ja": "新しい冷蔵庫の代金を**一括**で払うか、分割にするか迷っている。",
    "zh": "我在犹豫新冰箱是一次性付清还是分期付款。",
    "en": "I can't decide whether to pay for the new fridge in one go or in installments."
   },
@@ -2928,9 +2928,9 @@
   "zh": "（名）身材；风格；样式",
   "en": "(n) figure; style; fashion",
   "ex": {
-   "ja": "彼は自分の仕事の**スタイル**を変えようとしない。",
-   "zh": "他不愿改变自己的工作方式。",
-   "en": "He won't change his style of working."
+   "ja": "姉は**スタイル**がよくて、何を着ても似合う。",
+   "zh": "姐姐身材好，穿什么都好看。",
+   "en": "My sister has a great figure, so everything looks good on her."
   },
   "say": "スタイル。",
   "ja": "体の形。また、服装や物事の型。"
@@ -3200,9 +3200,9 @@
   "zh": "（他动）压碎；弄坏；消磨（时间）",
   "en": "(vt) to crush; to ruin; to kill (time)",
   "ex": {
-   "ja": "待ち合わせまで、本屋で時間を**潰した**。",
-   "zh": "离约好的时间还早，我在书店打发了时间。",
-   "en": "I killed time at a bookstore until we met up."
+   "ja": "空き缶は**潰して**から、ごみに出してください。",
+   "zh": "空罐请压扁后再扔。",
+   "en": "Please crush empty cans before putting them out with the rubbish."
   },
   "say": "潰す。",
   "ja": "押して形を崩す。また、時間を無駄に過ごす。"
@@ -3217,9 +3217,9 @@
   "zh": "（な形）浓厚；浓郁；（可能性）很大",
   "en": "(na-adj) rich; thick; strong (likelihood)",
   "ex": {
-   "ja": "証拠が見つかり、彼が犯人である可能性が**濃厚**になった。",
-   "zh": "找到了证据，他是犯人的可能性变得很大。",
-   "en": "Evidence was found, and it now looks very likely that he is the culprit."
+   "ja": "このスープは味が**濃厚**で、とてもおいしい。",
+   "zh": "这汤味道很浓郁，非常好喝。",
+   "en": "This soup has a rich flavour and is delicious."
   },
   "say": "ノウコウ。",
   "ja": "味や色が、とても強い様子。また、可能性が高い。"
@@ -3234,9 +3234,9 @@
   "zh": "（名・する动词）热衷；入迷",
   "en": "(n, suru-verb) being absorbed in; enthusiasm",
   "ex": {
-   "ja": "息子はゲームに**熱中**して、夕飯にも来ない。",
-   "zh": "儿子沉迷游戏，连晚饭都不来吃。",
-   "en": "My son is so absorbed in his game he won't even come to dinner."
+   "ja": "息子はゲームに**熱中**していて、夕飯に呼んでも来ない。",
+   "zh": "儿子沉迷游戏，叫他吃晚饭都不来。",
+   "en": "My son is so absorbed in his game that he won't come even when we call him for dinner."
   },
   "say": "ネッチュウ。",
   "ja": "一つのことに、むちゅうになること。"
@@ -3251,9 +3251,9 @@
   "zh": "（名・な形）简陋；粗糙；糟蹋",
   "en": "(n, na-adj) crude; plain; wasteful treatment",
   "ex": {
-   "ja": "食べ物を**粗末**にしてはいけないと、祖母によく言われた。",
-   "zh": "奶奶常对我说不能糟蹋食物。",
-   "en": "My grandmother often told me not to waste food."
+   "ja": "彼は**粗末**な服を着ていたが、とても親切な人だった。",
+   "zh": "他穿着简陋的衣服，却是个非常亲切的人。",
+   "en": "He wore shabby clothes, but he was a very kind person."
   },
   "say": "ソマツ。",
   "ja": "質が悪く、安っぽい様子。また、大切にしないこと。"
@@ -3299,7 +3299,7 @@
   "years": [
    "2025-12"
   ],
-  "zh": "（名・する动词）概要；摘要",
+  "zh": "（名・する动词）摘要；概括",
   "en": "(n, suru-verb) summary; summarizing",
   "ex": {
    "ja": "会議の内容を三行に**要約**して、部長にメールで送った。",
@@ -4845,7 +4845,7 @@
   "years": [
    "2022-12"
   ],
-  "zh": "（自动）没抽中；落空；脱落",
+  "zh": "（自动）落空；不准；没抽中；脱落",
   "en": "(vi) to lose (a draw); to miss; to come off",
   "ex": {
    "ja": "天気予報が**外れて**、一日中雨が降った。",
@@ -4938,7 +4938,7 @@
    "en": "A bookstore carrying many specialist books opened near the station."
   },
   "say": "ショセキ。",
-  "ja": "本や雑誌など、出版された物。"
+  "ja": "印刷して出版された本。"
  },
  {
   "w": "欲",
@@ -4981,7 +4981,7 @@
   "years": [
    "2022-12"
   ],
-  "zh": "（自动）荒芜；（天气）变恶劣；混乱",
+  "zh": "（自动）（天气、海）变恶劣；荒芜；混乱",
   "en": "(vi) to fall into ruin; to be stormy",
   "ex": {
    "ja": "台風の影響で、海が**荒れて**船が出られない。",
@@ -4989,7 +4989,7 @@
    "en": "Because of the typhoon, the sea is rough and boats can't go out."
   },
   "say": "荒れる。",
-  "ja": "手入れがされず、ひどい状態になる。"
+  "ja": "天気や海の様子が、ひどく悪くなる。"
  },
  {
   "w": "設備",
@@ -5474,7 +5474,7 @@
    "2021-07"
   ],
   "zh": "（な形）轻松；随意；不拘束",
-  "en": "(na-adj) casual; carefree; feel free",
+  "en": "(na-adj) casual; carefree; without hesitation",
   "ex": {
    "ja": "分からないことがあれば、**気軽に**声をかけてください。",
    "zh": "有不懂的地方请随时找我。",
@@ -5558,7 +5558,7 @@
   "years": [
    "2021-12"
   ],
-  "zh": "（名）赞成与否；赞否",
+  "zh": "（名）赞成与否；赞成和反对",
   "en": "(n) approval or disapproval; pros and cons",
   "ex": {
    "ja": "新しい校則については、保護者の間で**賛否**が分かれている。",
@@ -5782,9 +5782,9 @@
   "zh": "（副）比较；相对",
   "en": "(adv) relatively; comparatively",
   "ex": {
-   "ja": "今年の冬は、去年に比べて**比較的**暖かい。",
-   "zh": "今年冬天比去年相对暖和。",
-   "en": "This winter is relatively warm compared with last year."
+   "ja": "今年の冬は、**比較的**暖かい日が多い。",
+   "zh": "今年冬天暖和的日子相对较多。",
+   "en": "This winter we have had relatively many warm days."
   },
   "say": "ヒカクテキ。",
   "ja": "全体の中で見ると、まあまあそうである様子。"
@@ -5935,9 +5935,9 @@
   "zh": "（自动）渗入；入味；刺痛",
   "en": "(vi) to soak in; to sting",
   "ex": {
-   "ja": "冷たい水を飲むと、虫歯が**しみて**痛い。",
-   "zh": "一喝冷水，蛀牙就刺痛。",
-   "en": "When I drink cold water, my cavity stings."
+   "ja": "雨が靴に**しみて**、足が冷たくなった。",
+   "zh": "雨水渗进了鞋里，脚都凉了。",
+   "en": "The rain soaked into my shoes and my feet got cold."
   },
   "say": "しみる。",
   "ja": "水などがしみ込む。また、痛みを感じる。"
@@ -6343,7 +6343,7 @@
   "en": "(vi) to be mixed; to mingle",
   "ex": {
    "ja": "外国人観光客に**混じって**、地元の人も行列に並んでいた。",
-   "zh": "排队的人里夹杂着外国游客，也有本地人。",
+   "zh": "本地人也夹杂在外国游客中间排着队。",
    "en": "Locals were standing in line too, mixed in with foreign tourists."
   },
   "say": "混じる。",
@@ -6478,9 +6478,9 @@
   "zh": "（名）爱好；兴趣",
   "en": "(n) hobby; taste",
   "ex": {
-   "ja": "彼女は服の**趣味**がよくて、いつもおしゃれだ。",
-   "zh": "她穿衣品味很好，总是很时髦。",
-   "en": "She has good taste in clothes and is always stylish."
+   "ja": "私の**趣味**は写真を撮ることです。",
+   "zh": "我的爱好是拍照。",
+   "en": "My hobby is taking photos."
   },
   "say": "シュミ。",
   "ja": "仕事ではなく、楽しみとして好きでする事。"
@@ -6495,7 +6495,7 @@
   "zh": "（名・する动词）调职；调动工作地点",
   "en": "(n, suru-verb) job transfer",
   "ex": {
-   "ja": "来年の春から大阪支社に**転勤する**ことが決まった。",
+   "ja": "来年の春から大阪支社に**転勤**することが決まった。",
    "zh": "已经定下明年春天调到大阪分公司。",
    "en": "It's been decided that I'll transfer to the Osaka branch next spring."
   },
@@ -6614,7 +6614,7 @@
   "zh": "（名・する动词）改编；安排；调整",
   "en": "(n, suru-verb) arrangement; adaptation; arranging",
   "ex": {
-   "ja": "母のレシピを少し**アレンジして**、辛めに作ってみた。",
+   "ja": "母のレシピを少し**アレンジ**して、辛めに作ってみた。",
    "zh": "把妈妈的菜谱稍作改动，做得辣了一些。",
    "en": "I tweaked my mother's recipe a little and made it spicier."
   },
@@ -6648,7 +6648,7 @@
   "zh": "（名・する动词）策划；计划",
   "en": "(n, suru-verb) planning; project",
   "ex": {
-   "ja": "若手社員が**企画した**イベントが大成功だった。",
+   "ja": "若手社員が**企画**したイベントが大成功だった。",
    "zh": "年轻员工策划的活动大获成功。",
    "en": "The event planned by our young staff was a big success."
   },
@@ -6704,7 +6704,7 @@
    "en": "Put the meat you bought in the fridge right away."
   },
   "say": "レイゾウコ。",
-  "ja": "食べ物や飲み物を、低い温度で保つための電気製品。"
+  "ja": "食べ物や飲み物を、冷たくしておく電気の箱。"
  },
  {
   "w": "処理",
@@ -6716,7 +6716,7 @@
   "zh": "（名・する动词）处理",
   "en": "(n, suru-verb) processing; disposal",
   "ex": {
-   "ja": "溜まったメールを**処理する**だけで午前中が終わった。",
+   "ja": "溜まったメールを**処理**するだけで午前中が終わった。",
    "zh": "光处理积压的邮件，一上午就过去了。",
    "en": "The whole morning went just on dealing with a backlog of emails."
   },
@@ -6920,7 +6920,7 @@
   "zh": "（名・する动词）检查；检修",
   "en": "(n, suru-verb) inspection; check",
   "ex": {
-   "ja": "長距離を走る前に、車のタイヤを**点検した**。",
+   "ja": "長距離を走る前に、車のタイヤを**点検**した。",
    "zh": "长途驾驶前检查了汽车轮胎。",
    "en": "I checked the car's tires before the long drive."
   },
@@ -7005,9 +7005,9 @@
   "zh": "（他动）迎接；接",
   "en": "(vt) to meet; to welcome; to pick up",
   "ex": {
-   "ja": "会社は今年、創立五十周年を**迎えた**。",
-   "zh": "公司今年迎来了创立五十周年。",
-   "en": "The company marked its fiftieth anniversary this year."
+   "ja": "駅まで友達を**迎え**に行きます。",
+   "zh": "我去车站接朋友。",
+   "en": "I'm going to the station to pick up my friend."
   },
   "say": "迎える。",
   "ja": "来る人を待っていて、出て会う。"
@@ -7044,7 +7044,7 @@
    "en": "This knife is dull, so it can't cut tomatoes well."
   },
   "say": "鈍い。",
-  "ja": "動きや感じ方が、遅くてはっきりしない様子。"
+  "ja": "刃物などが、よく切れない様子。また、動きや感じ方が遅い。"
  },
  {
   "w": "養う",
@@ -7124,7 +7124,7 @@
   "zh": "（名・する动词）呼吁；宣传自己；吸引力",
   "en": "(n, suru-verb) appeal; self-promotion",
   "ex": {
-   "ja": "面接では、自分の強みをしっかり**アピールしよう**。",
+   "ja": "面接では、自分の強みをしっかり**アピール**しよう。",
    "zh": "面试时要充分展示自己的长处。",
    "en": "In the interview, make sure to sell your strengths."
   },
@@ -7565,7 +7565,7 @@
   "zh": "（惯用）走运；运气好",
   "en": "(phrase) to be lucky; to be in luck",
   "ex": {
-   "ja": "今日は**ついて**いる。電車もバスも待たずに乗れた。",
+   "ja": "今日は**ついている**。電車もバスも待たずに乗れた。",
    "zh": "今天运气真好，电车和巴士都没等就坐上了。",
    "en": "I'm in luck today; I caught both the train and the bus without waiting."
   },
@@ -7731,7 +7731,7 @@
   "years": [
    "2016-07"
   ],
-  "zh": "（名・な形）卑鄙；卑怯",
+  "zh": "（名・な形）卑鄙；不光明正大",
   "en": "(n, na-adj) cowardly; unfair; mean",
   "ex": {
    "ja": "人の弱みにつけこむなんて、**卑怯な**やり方だ。",
@@ -7751,7 +7751,7 @@
   "zh": "（名・する动词）参照；参考",
   "en": "(n, suru-verb) reference; consulting",
   "ex": {
-   "ja": "詳しい手順は、添付のマニュアルを**参照して**ください。",
+   "ja": "詳しい手順は、添付のマニュアルを**参照**してください。",
    "zh": "详细步骤请参照附件的说明书。",
    "en": "For detailed steps, please refer to the attached manual."
   },
@@ -7819,7 +7819,7 @@
   "zh": "（名・する动词）延长；续借",
   "en": "(n, suru-verb) extension",
   "ex": {
-   "ja": "議論がまとまらず、会議が一時間**延長された**。",
+   "ja": "議論がまとまらず、会議が一時間**延長**された。",
    "zh": "讨论没有结论，会议延长了一个小时。",
    "en": "The discussion didn't settle, so the meeting was extended by an hour."
   },
@@ -7901,7 +7901,7 @@
   "years": [
    "2016-07"
   ],
-  "zh": "（名・する动词）批评；评论",
+  "zh": "（名・する动词）评论；评价；批评",
   "en": "(n, suru-verb) critique; review",
   "ex": {
    "ja": "新作映画は、多くの評論家から厳しく**批評された**。",
@@ -8125,7 +8125,7 @@
   "zh": "（名・な形）妨碍；打扰",
   "en": "(n, na-adj) hindrance; nuisance",
   "ex": {
-   "ja": "お忙しいところ、お**邪魔して**申し訳ありません。",
+   "ja": "お忙しいところ、お**邪魔**して申し訳ありません。",
    "zh": "在您百忙之中打扰，非常抱歉。",
    "en": "I'm sorry to disturb you when you're busy."
   },
@@ -8368,7 +8368,7 @@
    "en": "She's small but strong and a hard worker."
   },
   "say": "コガラ。",
-  "ja": "体つきが細くて、背が低い様子。"
+  "ja": "体つきが全体に小さく、背が低い様子。"
  },
  {
   "w": "思いつく",
@@ -8481,7 +8481,7 @@
   "zh": "（名・する动词）指出",
   "en": "(n, suru-verb) pointing out",
   "ex": {
-   "ja": "先輩に**指摘されて**、初めて計算の間違いに気づいた。",
+   "ja": "先輩に**指摘**されて、初めて計算の間違いに気づいた。",
    "zh": "被前辈指出后，才发现计算有错。",
    "en": "I only noticed the calculation error when a senior colleague pointed it out."
   },
@@ -8532,7 +8532,7 @@
   "zh": "（名・する动词）混乱",
   "en": "(n, suru-verb) confusion; disorder",
   "ex": {
-   "ja": "システムの故障で、駅の窓口は**混乱して**いた。",
+   "ja": "システムの故障で、駅の窓口は**混乱**していた。",
    "zh": "由于系统故障，车站窗口一片混乱。",
    "en": "The station ticket counters were in chaos because of a system failure."
   },
@@ -8546,7 +8546,7 @@
   "years": [
    "2015-07"
   ],
-  "zh": "（な形）温暖（温暖化：变暖）",
+  "zh": "（な形）温暖",
   "en": "(na-adj) warm; mild",
   "ex": {
    "ja": "この地方は一年を通して**温暖な**気候で、住みやすい。",
@@ -8801,7 +8801,7 @@
   "years": [
    "2014-12"
   ],
-  "zh": "（副、サ变）迷迷糊糊；打瞌睡",
+  "zh": "（副・する动词）迷迷糊糊；打瞌睡",
   "en": "(adv) dozing; drowsily",
   "ex": {
    "ja": "電車が暖かくて、つい**うとうと**してしまった。",
@@ -8872,7 +8872,7 @@
   "zh": "（名・する动词）爆胎；（容量）饱和、撑爆",
   "en": "(n, suru-verb) flat tire; puncture; overload",
   "ex": {
-   "ja": "自転車のタイヤが**パンクして**、会社に遅刻した。",
+   "ja": "自転車のタイヤが**パンク**して、会社に遅刻した。",
    "zh": "自行车爆胎，上班迟到了。",
    "en": "My bike got a flat tire and I was late for work."
   },
@@ -8889,7 +8889,7 @@
   "zh": "（名・する动词）放松",
   "en": "(n, suru-verb) relaxation; relaxing",
   "ex": {
-   "ja": "面接の前は、深呼吸して**リラックスする**といい。",
+   "ja": "面接の前は、深呼吸して**リラックス**するといい。",
    "zh": "面试前深呼吸放松一下比较好。",
    "en": "Before an interview, it helps to take a deep breath and relax."
   },
@@ -9157,7 +9157,7 @@
   "years": [
    "2014-12"
   ],
-  "zh": "（名、サ变）援助；资助",
+  "zh": "（名・する动词）援助；资助",
   "en": "(n) aid; assistance; support",
   "ex": {
    "ja": "地震の被災地に、各国から食料の**援助**が届いた。",
@@ -9403,7 +9403,7 @@
    "en": "Before the typhoon, customer after customer bought up all the water."
   },
   "say": "買い占める。",
-  "ja": "店にある品物を、残らず自分のものにしてしまう。"
+  "ja": "店にある品物を、残らず全部買ってしまう。"
  },
  {
   "w": "貿易",
@@ -9415,9 +9415,9 @@
   "zh": "（名・する动词）贸易",
   "en": "(n, suru-verb) trade; commerce",
   "ex": {
-   "ja": "この港町は昔から海外との**貿易**で栄えてきた。",
-   "zh": "这个港口城市自古以来就靠对外贸易繁荣起来。",
-   "en": "This port town has long prospered through trade with other countries."
+   "ja": "日本はたくさんの国と**貿易**をしています。",
+   "zh": "日本和很多国家进行贸易。",
+   "en": "Japan trades with many countries."
   },
   "say": "ボウエキ。",
   "ja": "外国と品物を売ったり買ったりすること。"
@@ -9735,7 +9735,7 @@
   "years": [
    "2013-12"
   ],
-  "zh": "（名）态度；姿势",
+  "zh": "（名）姿势；态度",
   "en": "(n) attitude; posture",
   "ex": {
    "ja": "仕事に対する彼の真面目な**姿勢**が評価された。",
@@ -10143,7 +10143,7 @@
   "years": [
    "2013-12"
   ],
-  "zh": "（な形）奢侈；奢华",
+  "zh": "（名・な形）奢侈；奢华",
   "en": "(na-adj) luxurious; extravagant",
   "ex": {
    "ja": "たまには**贅沢**をして、高級なホテルに泊まりたい。",
@@ -10466,7 +10466,7 @@
   "years": [
    "2012-07"
   ],
-  "zh": "（な形）奇妙；奇怪",
+  "zh": "（な形）奇怪；不可思议",
   "en": "(na-adj) strange; odd",
   "ex": {
    "ja": "夜中に、隣の部屋から**奇妙**な音が聞こえてきた。",
@@ -11010,7 +11010,7 @@
   "years": [
    "2011-12"
   ],
-  "zh": "（な形）少许；仅仅",
+  "zh": "（な形・副）少许；仅仅",
   "en": "(na-adj) slight; only a little",
   "ex": {
    "ja": "締め切りまで、残り**わずか**三日しかない。",
@@ -11554,7 +11554,7 @@
   "years": [
    "2011-12"
   ],
-  "zh": "（他动）逼迫；强求；逼近",
+  "zh": "（自他动）逼近；迫近；逼迫；强求",
   "en": "(v) to press; to urge; to approach",
   "ex": {
    "ja": "締め切りが**迫って**いて、徹夜で作業している。",
@@ -11727,9 +11727,9 @@
   "zh": "（他动）取下；摘下；离开（座位）",
   "en": "(vt) to take off; to remove",
   "ex": {
-   "ja": "申し訳ありません、田中はただいま席を**外して**おります。",
-   "zh": "对不起，田中现在不在座位上。",
-   "en": "I'm sorry, Tanaka is away from his desk at the moment."
+   "ja": "目が疲れたので、眼鏡を**外して**少し休んだ。",
+   "zh": "眼睛累了，就摘下眼镜休息了一会儿。",
+   "en": "My eyes were tired, so I took off my glasses and rested for a bit."
   },
   "say": "外す。",
   "ja": "ついている物を、取って離す。また、席を離れる。"

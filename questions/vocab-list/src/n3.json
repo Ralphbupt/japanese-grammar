@@ -59,7 +59,7 @@
    "zh": "她性格开朗，跟谁都能很快成为朋友。",
    "en": "She has a cheerful personality, so she makes friends with anyone quickly."
   },
-  "ja": "その人が生まれつき持っている考え方や行動のくせ。",
+  "ja": "その人の考え方や行動に、いつも表れる特ちょう。",
   "say": "セイカク。"
  },
  {
@@ -927,7 +927,7 @@
   "zh": "（名・する动词）限制",
   "en": "(n, suru-verb) restriction; limit",
   "ex": {
-   "ja": "この道路は時速四十キロに速度が**制限**されている。",
+   "ja": "この道路は、速度が時速四十キロに**制限**されている。",
    "zh": "这条路限速每小时四十公里。",
    "en": "The speed on this road is limited to forty kilometers per hour."
   },
@@ -1330,7 +1330,7 @@
    "zh": "旅行期间没浇水，花都枯萎了。",
    "en": "I didn't water the flowers while I was away, so they withered."
   },
-  "ja": "草や木が、水がなくなって死ぬこと。",
+  "ja": "草や木が、元気をなくして死ぬ。",
   "say": "枯れる。"
  },
  {
@@ -1364,7 +1364,7 @@
   "zh": "（词组）学会；掌握；穿戴",
   "en": "(phrase) to learn, acquire (a skill); to put on",
   "ex": {
-   "ja": "働きながら、新しい技術を**身につけ**たい。",
+   "ja": "働きながら、新しい技術を**身につけたい**。",
    "zh": "我想一边工作一边掌握新技术。",
    "en": "I want to acquire new skills while I work."
   },
@@ -1425,7 +1425,7 @@
    "zh": "虽然很忙，但因为是朋友的请求，我还是答应了下来。",
    "en": "I was busy, but I took it on because a friend asked me."
   },
-  "ja": "たのまれた仕事や役目を、することにすること。",
+  "ja": "たのまれた仕事や役目を、自分がやると約束する。",
   "say": "引き受ける。"
  },
  {
@@ -2134,11 +2134,11 @@
   "zh": "（自动）工作；任职",
   "en": "(vi) to work for; to be employed",
   "ex": {
-   "ja": "父は三十年間、同じ銀行に**勤めて**いる。",
-   "zh": "父亲在同一家银行工作了三十年。",
-   "en": "My father has worked at the same bank for thirty years."
+   "ja": "父は銀行に**勤めて**います。",
+   "zh": "父亲在银行工作。",
+   "en": "My father works for a bank."
   },
-  "ja": "会社などで、仕事をすること。",
+  "ja": "会社などに入って、そこで仕事をする。",
   "say": "勤める。"
  },
  {
@@ -2334,7 +2334,7 @@
   "ex": {
    "ja": "重い荷物を持ち上げたら、**腰**が痛くなった。",
    "zh": "搬起重物后，腰疼了起来。",
-   "en": "My lower back started hurting after I lifted a heavy box."
+   "en": "My lower back started hurting after I lifted something heavy."
   },
   "ja": "体の、背中の下のほうで、足の上の部分。",
   "say": "コシ。"
@@ -2368,9 +2368,9 @@
   "zh": "（他动）还；归还",
   "en": "(vt) to return; to give back",
   "ex": {
-   "ja": "図書館で借りた本を、明日までに**返さ**なければならない。",
-   "zh": "在图书馆借的书，明天之前必须还。",
-   "en": "I have to return the library books by tomorrow."
+   "ja": "図書館に本を**返しました**。",
+   "zh": "我把书还给了图书馆。",
+   "en": "I returned the book to the library."
   },
   "ja": "借りた物を、もとの人に戻すこと。",
   "say": "返す。"
@@ -2635,7 +2635,7 @@
    "2012-07",
    "2023-12"
   ],
-  "zh": "（他动）指挥（乐队）；挥；摇",
+  "zh": "（他动）挥；摇；撒",
   "en": "(vt) to conduct; to wave; to shake",
   "ex": {
    "ja": "駅で、友達が笑顔で手を**振って**いた。",
@@ -2692,9 +2692,9 @@
   "zh": "（名）法律",
   "en": "(n) law",
   "ex": {
-   "ja": "**法律**で、二十歳未満の飲酒は禁止されている。",
-   "zh": "法律禁止未满二十岁的人饮酒。",
-   "en": "By law, drinking under the age of twenty is prohibited."
+   "ja": "日本では、二十歳になるまでお酒を飲んではいけないと**法律**で決まっています。",
+   "zh": "在日本，法律规定不满二十岁不能喝酒。",
+   "en": "In Japan, the law says you can't drink alcohol until you are twenty."
   },
   "ja": "国が決めた、みんなが守る決まり。",
   "say": "ホウリツ。"
@@ -2725,7 +2725,7 @@
    "2014-07",
    "2023-12"
   ],
-  "zh": "（い形）详细；细小；琐碎",
+  "zh": "（い形）细小；详细；琐碎",
   "en": "(i-adj) detailed; small; fine",
   "ex": {
    "ja": "旅行の**細かい**予定は、後で決めましょう。",
@@ -2874,7 +2874,7 @@
   "ex": {
    "ja": "彼は中学生のころから有名なサッカー**選手**だった。",
    "zh": "他从初中起就是有名的足球运动员。",
-   "en": "He has been a well-known soccer player since junior high school."
+   "en": "He was already a well-known soccer player in junior high school."
   },
   "ja": "スポーツの試合に出る人。",
   "say": "センシュ。"
@@ -3214,7 +3214,7 @@
   "zh": "（い形）短",
   "en": "(i-adj) short",
   "ex": {
-   "ja": "夏休みは**短い**ので、どこにも行けなかった。",
+   "ja": "夏休みは**短かった**ので、どこにも行けませんでした。",
    "zh": "暑假很短，哪儿也没去成。",
    "en": "The summer vacation was short, so I couldn't go anywhere."
   },
@@ -3841,7 +3841,7 @@
    "2013-07",
    "2019-07"
   ],
-  "zh": "（い形）可笑；滑稽；奇怪",
+  "zh": "（い形）奇怪；不正常；可笑",
   "en": "(i-adj) funny; amusing; strange",
   "ex": {
    "ja": "このパソコン、なんだか動きが**おかしい**。",
@@ -4060,7 +4060,7 @@
   "zh": "（い形）年轻的",
   "en": "(i-adj) young",
   "ex": {
-   "ja": "**若い**ころは、よく一人で旅行をしたものだ。",
+   "ja": "**若い**ころ、よく一人で旅行をしました。",
    "zh": "年轻的时候，我常常一个人去旅行。",
    "en": "When I was young, I often traveled alone."
   },
@@ -4096,9 +4096,9 @@
   "zh": "（い形）晚的；慢的",
   "en": "(i-adj) late; slow",
   "ex": {
-   "ja": "夜**遅く**まで仕事をして、とても疲れた。",
-   "zh": "工作到深夜，非常累。",
-   "en": "I worked until late at night and was very tired."
+   "ja": "昨日は夜**遅く**まで仕事をしました。",
+   "zh": "昨天我工作到很晚。",
+   "en": "Yesterday I worked until late at night."
   },
   "ja": "時間がたっていて、もう決まった時を過ぎている様子。",
   "say": "遅い。"
@@ -4507,7 +4507,7 @@
    "2012-12",
    "2017-12"
   ],
-  "zh": "（他动）建立（关系）；系；结",
+  "zh": "（他动）系；结；建立（关系）",
   "en": "(vt) to form (ties); to tie",
   "ex": {
    "ja": "出かける前に、靴のひもをきつく**結んだ**。",
@@ -4993,7 +4993,7 @@
    "zh": "店里播放着安静的钢琴曲。",
    "en": "Quiet piano music is playing in the shop."
   },
-  "ja": "水を動かして運ぶ。また、音楽などを聞こえるようにする。",
+  "ja": "音楽などを聞こえるようにする。また、水を動かして運ぶ。",
   "say": "流す。"
  },
  {
@@ -5105,12 +5105,12 @@
   "years": [
    "2025-12"
   ],
-  "zh": "（名）（书的）腰封；腰带",
+  "zh": "（名）（和服的）腰带；（书的）腰封",
   "en": "(n) book band; sash",
   "ex": {
-   "ja": "本の**帯**に、有名な作家の言葉が書いてあった。",
-   "zh": "书的腰封上写着一位著名作家的话。",
-   "en": "The band on the book had a quote from a famous author."
+   "ja": "浴衣を着るとき、母に**帯**を結んでもらった。",
+   "zh": "穿浴衣时，妈妈帮我系了腰带。",
+   "en": "When I put on my yukata, my mother tied the sash for me."
   },
   "ja": "着物の腰に巻く長い布。また、本の表紙に巻く細い紙。",
   "say": "おび。"
@@ -5122,12 +5122,12 @@
   "years": [
    "2025-12"
   ],
-  "zh": "（他动）采取（措施）；打；敲",
+  "zh": "（他动）打；敲；采取（措施）",
   "en": "(vt) to take (measures); to hit",
   "ex": {
-   "ja": "政府は物価の上昇に対して、早く手を**打つ**べきだ。",
-   "zh": "政府应该尽快针对物价上涨采取措施。",
-   "en": "The government should act quickly against rising prices."
+   "ja": "バットでボールを強く**打ちました**。",
+   "zh": "用球棒用力击球。",
+   "en": "I hit the ball hard with the bat."
   },
   "ja": "物を強くたたく。また、必要な方法をとる。",
   "say": "打つ。"
@@ -5176,9 +5176,9 @@
   "zh": "（名）人行道",
   "en": "(n) sidewalk; pavement",
   "ex": {
-   "ja": "子どもと歩くときは、**歩道**の内側を歩かせている。",
-   "zh": "和孩子走路时，我让孩子走在人行道的内侧。",
-   "en": "When I walk with my child, I keep them on the inner side of the sidewalk."
+   "ja": "この道は**歩道**が狭いので、車に気をつけて歩いてください。",
+   "zh": "这条路的人行道很窄，走路时请注意车辆。",
+   "en": "The sidewalk on this road is narrow, so watch out for cars as you walk."
   },
   "ja": "道のはしの、車ではなく人が通るための部分。",
   "say": "ホドウ。"
@@ -5231,7 +5231,7 @@
    "zh": "从早上开始肚子疼得厉害，就请假没去公司。",
    "en": "I had a bad stomachache from the morning, so I took the day off work."
   },
-  "ja": "おなかが苦しく、つらく感じる状態。",
+  "ja": "おなかがいたいこと。",
   "say": "フクツウ。"
  },
  {
@@ -5360,7 +5360,7 @@
   "years": [
    "2024-12"
   ],
-  "zh": "（副）姑且；大致；先",
+  "zh": "（副）姑且；以防万一；大致",
   "en": "(adv) for now; just in case; roughly",
   "ex": {
    "ja": "雨は降らないと思うけど、**一応**傘を持っていこう。",
@@ -5819,7 +5819,7 @@
   "years": [
    "2024-07"
   ],
-  "zh": "（自动）影响；响；回响",
+  "zh": "（自动）响；回响；影响",
   "en": "(vi) to affect; to resound; to echo",
   "ex": {
    "ja": "静かな教会に、ピアノの音がきれいに**響いた**。",
@@ -5909,7 +5909,7 @@
   "ex": {
    "ja": "休みの日に、友達の買い物に**付き合って**出かけた。",
    "zh": "休息日陪朋友去买东西了。",
-   "en": "On my day off I went out to keep a friend company while she shopped."
+   "en": "On my day off I went out to keep a friend company while they shopped."
   },
   "ja": "人と親しくしたり、いっしょに行動したりする。",
   "say": "付き合う。"
@@ -6383,9 +6383,9 @@
   "zh": "（な形）有名；著名",
   "en": "(na-adj) famous",
   "ex": {
-   "ja": "この町は、おいしいお茶の産地として**有名**だ。",
-   "zh": "这个镇作为好茶的产地很有名。",
-   "en": "This town is famous for producing excellent tea."
+   "ja": "京都はお寺で**有名**です。",
+   "zh": "京都以寺庙闻名。",
+   "en": "Kyoto is famous for its temples."
   },
   "ja": "多くの人によく知られている様子。",
   "say": "ユウメイ。"
@@ -6506,7 +6506,7 @@
    "zh": "下一个路口右转就是邮局。",
    "en": "Turn right at the next corner and you'll find the post office."
   },
-  "ja": "二つの道がまじわるところ。",
+  "ja": "道が曲がっている所。",
   "say": "カド。"
  },
  {
@@ -6587,9 +6587,9 @@
   "zh": "（い形）难；困难",
   "en": "(i-adj) difficult",
   "ex": {
-   "ja": "この問題は**難しくて**、クラスの誰も答えられなかった。",
-   "zh": "这道题很难，班上谁都答不出来。",
-   "en": "This question was so hard that nobody in the class could answer it."
+   "ja": "この問題はとても**難しい**です。",
+   "zh": "这道题很难。",
+   "en": "This question is very difficult."
   },
   "ja": "わかったり、したりするのが簡単ではない様子。",
   "say": "難しい。"
@@ -7709,9 +7709,9 @@
   "zh": "（名）盐",
   "en": "(n) salt",
   "ex": {
-   "ja": "スープの味が薄いので、**塩**を少し入れた。",
-   "zh": "汤味道淡，加了点盐。",
-   "en": "The soup was bland, so I added a little salt."
+   "ja": "料理に**塩**を少し入れました。",
+   "zh": "我在菜里放了一点盐。",
+   "en": "I put a little salt in the dish."
   },
   "ja": "海の水などからとれる、からい味の白いつぶ。",
   "say": "しお。"
@@ -7896,9 +7896,9 @@
   "zh": "（自动）玩；游玩",
   "en": "(vi) to play; to hang out",
   "ex": {
-   "ja": "週末は、子どもと公園で**遊んで**過ごした。",
-   "zh": "周末和孩子在公园玩。",
-   "en": "I spent the weekend playing with my kids in the park."
+   "ja": "週末は、子どもと公園で**遊びました**。",
+   "zh": "周末我和孩子在公园玩了。",
+   "en": "At the weekend I played with my kids in the park."
   },
   "ja": "好きなことをして、楽しい時間を過ごす。",
   "say": "遊ぶ。"
@@ -8185,9 +8185,9 @@
   "zh": "（い形）脏；不干净",
   "en": "(i-adj) dirty; messy",
   "ex": {
-   "ja": "部屋が**汚い**ので、週末にまとめて掃除するつもりだ。",
-   "zh": "房间很脏，打算周末一起打扫。",
-   "en": "My room is dirty, so I plan to clean it all at once this weekend."
+   "ja": "部屋が**汚い**ので、掃除します。",
+   "zh": "房间很脏，所以我要打扫。",
+   "en": "My room is dirty, so I'm going to clean it."
   },
   "ja": "ほこりやごみがついていて、きれいではない様子。",
   "say": "汚い。"
@@ -8267,7 +8267,7 @@
   "years": [
    "2017-07"
   ],
-  "zh": "（名）叶子（根も葉もない：毫无根据）",
+  "zh": "（名）叶子；叶",
   "en": "(n) leaf; (根も葉もない) groundless",
   "ex": {
    "ja": "秋になると、公園の木の**葉**が赤や黄色に変わる。",
@@ -8287,9 +8287,9 @@
   "zh": "（自动）不同；不对",
   "en": "(vi) to differ; to be wrong",
   "ex": {
-   "ja": "兄弟でも、性格はまったく**違う**ことがある。",
-   "zh": "即使是兄弟，性格也可能完全不同。",
-   "en": "Even siblings can have completely different personalities."
+   "ja": "私と兄は、好きな食べ物が**違います**。",
+   "zh": "我和哥哥喜欢的食物不一样。",
+   "en": "My brother and I like different foods."
   },
   "ja": "同じではない。また、正しくない。",
   "say": "違う。"
@@ -8338,9 +8338,9 @@
   "zh": "（自动）飞；飞翔",
   "en": "(vi) to fly",
   "ex": {
-   "ja": "鳥が群れになって南の空へ**飛んで**いった。",
-   "zh": "鸟成群地朝南方的天空飞去了。",
-   "en": "A flock of birds flew off toward the southern sky."
+   "ja": "飛行機が空を**飛んで**います。",
+   "zh": "飞机在天上飞。",
+   "en": "A plane is flying in the sky."
   },
   "ja": "鳥や飛行機が空を進む。",
   "say": "飛ぶ。"
@@ -8539,7 +8539,7 @@
   "years": [
    "2016-12"
   ],
-  "zh": "（名）态度；姿势",
+  "zh": "（名）姿势；态度",
   "en": "(n) attitude; posture",
   "ex": {
    "ja": "長時間パソコンを使うときは、**姿勢**に気をつけよう。",
@@ -8648,7 +8648,7 @@
    "zh": "这学期英语成绩比以前提高了很多。",
    "en": "My English grades went up a lot this term."
   },
-  "ja": "勉強や仕事などの、できたよさの結果。",
+  "ja": "勉強や仕事などが、どのくらいよくできたかという結果。",
   "say": "セイセキ。"
  },
  {
@@ -8692,7 +8692,7 @@
   "years": [
    "2016-12"
   ],
-  "zh": "（他动）改变（主张）；弄弯",
+  "zh": "（他动）弄弯；（主张）改变",
   "en": "(vt) to bend; to change (one's stance)",
   "ex": {
    "ja": "彼は反対されても、自分の考えを**曲げなかった**。",
@@ -9035,9 +9035,9 @@
   "zh": "（い形）快的；迅速",
   "en": "(i-adj) fast; quick",
   "ex": {
-   "ja": "新しい電車は、前のものより**速く**走れるそうだ。",
-   "zh": "听说新列车能比以前的跑得更快。",
-   "en": "I hear the new trains can run faster than the old ones."
+   "ja": "この電車はとても**速い**です。",
+   "zh": "这趟电车非常快。",
+   "en": "This train is very fast."
   },
   "ja": "動きにかかる時間が短い様子。",
   "say": "速い。"
@@ -9069,9 +9069,9 @@
   "zh": "（名）全部；一切",
   "en": "(n) all; everything",
   "ex": {
-   "ja": "手紙は**すべて**読み終わったら、箱にしまってください。",
-   "zh": "信全部读完后，请收进箱子里。",
-   "en": "When you've read all the letters, please put them away in the box."
+   "ja": "宿題は**すべて**終わったから、遊びに行ってもいい？",
+   "zh": "作业全做完了，可以出去玩吗？",
+   "en": "I've finished all my homework, so can I go out and play?"
   },
   "ja": "あるものの、全部。のこらず。",
   "say": "すべて。"
@@ -9137,7 +9137,7 @@
   "zh": "（他动）借（入）；租",
   "en": "(vt) to borrow; to rent",
   "ex": {
-   "ja": "図書館で料理の本を三冊**借りて**きた。",
+   "ja": "図書館で料理の本を三冊**借りました**。",
    "zh": "我从图书馆借了三本烹饪书。",
    "en": "I borrowed three cookbooks from the library."
   },
@@ -9528,9 +9528,9 @@
   "zh": "（名）行李；货物",
   "en": "(n) luggage; baggage",
   "ex": {
-   "ja": "大きな**荷物**は、ホテルのフロントに預けた。",
-   "zh": "把大件行李寄存在了酒店前台。",
-   "en": "I left my big luggage at the hotel front desk."
+   "ja": "**荷物**が重いので、タクシーで帰ります。",
+   "zh": "行李很重，所以我打车回去。",
+   "en": "My luggage is heavy, so I'll take a taxi home."
   },
   "ja": "持ち運んだり送ったりする物。",
   "say": "ニモツ。"
@@ -9549,7 +9549,7 @@
    "zh": "手术前接受了查血型的检查。",
    "en": "Before the operation, I had a test to check my blood type."
   },
-  "ja": "体を流れる赤いものの性質で、人を分けた種類。",
+  "ja": "血の性質によって分けた、A型やB型などの種類。",
   "say": "ケツエキガタ。"
  },
  {
@@ -9596,9 +9596,9 @@
   "zh": "（名）脖子；头；解雇",
   "en": "(n) neck; head; dismissal",
   "ex": {
-   "ja": "寝ちがえたのか、朝から**首**が痛くて回らない。",
-   "zh": "可能是落枕了，从早上起脖子疼得转不动。",
-   "en": "I must have slept funny; my neck has hurt since morning and won't turn."
+   "ja": "長い時間パソコンを使ったので、**首**が痛いです。",
+   "zh": "长时间用电脑，所以脖子疼。",
+   "en": "I used the computer for a long time, so my neck hurts."
   },
   "ja": "頭と体をつないでいる、細い部分。",
   "say": "クビ。"
@@ -9766,9 +9766,9 @@
   "zh": "（自动）破碎；裂开",
   "en": "(vi) to break; to crack",
   "ex": {
-   "ja": "落とした皿が床で**割れて**、細かいかけらが飛んだ。",
-   "zh": "掉落的盘子在地板上摔碎了，碎片四溅。",
-   "en": "The dish I dropped broke on the floor, scattering small pieces."
+   "ja": "お皿が落ちて、**割れて**しまいました。",
+   "zh": "盘子掉下来摔碎了。",
+   "en": "The plate fell and broke."
   },
   "ja": "かたい物が、いくつかにわかれてこわれる。",
   "say": "割れる。"
@@ -9838,7 +9838,7 @@
    "zh": "门票当天在会场也能买。",
    "en": "Tickets can also be bought at the venue on the day."
   },
-  "ja": "そのことが行われる、ちょうどその時。",
+  "ja": "そのことが行われる、ちょうどその日。",
   "say": "トウジツ。"
  },
  {
@@ -10055,11 +10055,11 @@
   "zh": "（名）杂志",
   "en": "(n) magazine",
   "ex": {
-   "ja": "美容院で待つ間、ファッション**雑誌**を読んでいた。",
-   "zh": "在美发店等待时，看了时尚杂志。",
-   "en": "While waiting at the hair salon, I read a fashion magazine."
+   "ja": "電車の中で**雑誌**を読みました。",
+   "zh": "我在电车上看了杂志。",
+   "en": "I read a magazine on the train."
   },
-  "ja": "決まった時期に出る、写真や記事がのった本。",
+  "ja": "毎週や毎月出る、写真がたくさんある薄い本。",
   "say": "ザッシ。"
  },
  {
@@ -10259,9 +10259,9 @@
   "zh": "（名）文章",
   "en": "(n) text; writing; passage",
   "ex": {
-   "ja": "短い**文章**でも、わかりやすく書くのは難しい。",
-   "zh": "即使是短文章，写得通俗易懂也很难。",
-   "en": "Even a short piece of writing is hard to make easy to understand."
+   "ja": "この**文章**を読んでください。",
+   "zh": "请读这篇文章。",
+   "en": "Please read this passage."
   },
   "ja": "いくつかの言葉を続けて、まとまった考えを書いたもの。",
   "say": "ブンショウ。"
@@ -10395,9 +10395,9 @@
   "zh": "（自动）累；疲劳",
   "en": "(vi) to get tired",
   "ex": {
-   "ja": "一日中歩き回って、すっかり**疲れて**しまった。",
-   "zh": "走了一整天，完全累垮了。",
-   "en": "I walked around all day and got completely worn out."
+   "ja": "たくさん歩いて、とても**疲れました**。",
+   "zh": "走了很多路，非常累。",
+   "en": "I walked a lot and got very tired."
   },
   "ja": "体や心を使って、力がなくなる。",
   "say": "疲れる。"
@@ -10416,7 +10416,7 @@
    "zh": "他的话太有趣了，大家都大声笑了。",
    "en": "His story was so funny that everyone laughed out loud."
   },
-  "ja": "うれしいときやおもしろいときに、顔や声に表す。",
+  "ja": "うれしいときやおもしろいときに、その気持ちを顔や声に出す。",
   "say": "笑う。"
  },
  {
@@ -10433,7 +10433,7 @@
    "zh": "他总在夸耀自己的儿子。",
    "en": "He's always bragging about his son."
   },
-  "ja": "わたしや家族のよいところを、得意になって人に話すこと。",
+  "ja": "自分や家族のよいところを、得意になって人に話すこと。",
   "say": "ジマン。"
  },
  {
@@ -10562,7 +10562,7 @@
   "years": [
    "2012-07"
   ],
-  "zh": "（自动）分手；分别",
+  "zh": "（自动）分别；分开；分手",
   "en": "(vi) to break up; to part",
   "ex": {
    "ja": "駅の改札で友達と**別れて**、一人で帰った。",
@@ -10922,7 +10922,7 @@
   "zh": "（自动）花费（时间、钱）",
   "en": "(vi) to take (time); to cost",
   "ex": {
-   "ja": "駅から会社まで、歩いて二十分**かかる**。",
+   "ja": "駅から会社まで、歩いて二十分**かかります**。",
    "zh": "从车站走到公司要二十分钟。",
    "en": "It takes twenty minutes to walk from the station to the office."
   },
@@ -11140,7 +11140,7 @@
   "years": [
    "2011-12"
   ],
-  "zh": "（名）前后；左右（约）",
+  "zh": "（名・接尾）左右（约）；前后",
   "en": "(n) before and after; around",
   "ex": {
    "ja": "会議には、三十人**前後**が参加する予定だ。",
@@ -11191,7 +11191,7 @@
   "years": [
    "2011-12"
   ],
-  "zh": "（他动）合计；合起来；配合",
+  "zh": "（他动）合起来；配合；合计",
   "en": "(vt) to combine; to add up; to match",
   "ex": {
    "ja": "みんなで力を**合わせて**、重い机を運んだ。",
@@ -11313,9 +11313,9 @@
   "zh": "（他动）种；栽",
   "en": "(vt) to plant",
   "ex": {
-   "ja": "春になったら、庭に花の種を**植えよう**と思う。",
-   "zh": "打算春天在院子里种花。",
-   "en": "I'm thinking of planting flower seeds in the garden when spring comes."
+   "ja": "春になったら、庭に花を**植えよう**と思います。",
+   "zh": "我打算春天在院子里种花。",
+   "en": "I'm thinking of planting flowers in the garden when spring comes."
   },
   "ja": "木や草を、土の中に入れて育てる。",
   "say": "植える。"
@@ -11364,9 +11364,9 @@
   "zh": "（自动）流；流动；播放",
   "en": "(vi) to flow; to run",
   "ex": {
-   "ja": "駅のホームに、電車の遅れを知らせる放送が**流れた**。",
-   "zh": "车站站台上广播了列车晚点的通知。",
-   "en": "An announcement about train delays came over the platform speakers."
+   "ja": "大雨のあと、川の水が速く**流れて**いる。",
+   "zh": "大雨过后，河水流得很急。",
+   "en": "After the heavy rain, the river is flowing fast."
   },
   "ja": "水などが低い方へ動いていく。",
   "say": "流れる。"
@@ -11500,9 +11500,9 @@
   "zh": "（名・する动词）观光；游览",
   "en": "(n, suru-verb) sightseeing",
   "ex": {
-   "ja": "京都には、毎年多くの**観光**客がやって来る。",
-   "zh": "京都每年都有很多游客来访。",
-   "en": "Every year, many tourists come to Kyoto."
+   "ja": "週末は京都で**観光**をして、古いお寺をたくさん見た。",
+   "zh": "周末在京都观光，看了很多古寺。",
+   "en": "At the weekend I went sightseeing in Kyoto and saw lots of old temples."
   },
   "ja": "ほかの土地の景色や名所を見て回ること。",
   "say": "カンコウ。"
@@ -11585,9 +11585,9 @@
   "zh": "（名）适合；方向；朝向",
   "en": "(n) suitable for; direction",
   "ex": {
-   "ja": "この本は、初心者**向き**にやさしく書かれている。",
+   "ja": "この本はやさしく書かれていて、初心者**向き**だ。",
    "zh": "这本书写得浅显，适合初学者。",
-   "en": "This book is written simply, suited for beginners."
+   "en": "This book is written simply and is suited for beginners."
   },
   "ja": "ある人やことに、ちょうど合っていること。",
   "say": "向き。"
@@ -11650,7 +11650,7 @@
   "years": [
    "2010-07"
   ],
-  "zh": "（自动）（天）亮；（年）过去；（期间）结束",
+  "zh": "（自动）（天）亮；（新年）到来；（期间）结束",
   "en": "(vi) to dawn; (of a year) to begin; (of a season) to end",
   "ex": {
    "ja": "夜が**明ける**前に、家を出て山に向かった。",
@@ -11752,7 +11752,7 @@
   "years": [
    "2010-07"
   ],
-  "zh": "（他动）束缚；捆绑",
+  "zh": "（他动）捆绑；系；束缚",
   "en": "(vt) to bind; to restrict; to tie",
   "ex": {
    "ja": "古い雑誌をひもで**縛って**、資源ごみに出した。",
@@ -11772,7 +11772,7 @@
   "zh": "（名）血液",
   "en": "(n) blood",
   "ex": {
-   "ja": "献血で、**血液**の検査結果を送ってもらった。",
+   "ja": "献血をしたら、**血液**の検査結果が送られてきた。",
    "zh": "献血后收到了血液检查结果。",
    "en": "After donating blood, I was sent the results of my blood test."
   },
@@ -11823,9 +11823,9 @@
   "zh": "（他动）追赶；被（工作等）缠身；追求",
   "en": "(vt) to chase; to be pressed by",
   "ex": {
-   "ja": "毎日仕事に**追われて**、ゆっくり休む時間がない。",
-   "zh": "每天被工作追着跑，没有时间好好休息。",
-   "en": "I'm swamped with work every day and have no time to rest."
+   "ja": "警察が逃げた男を**追って**いる。",
+   "zh": "警察正在追赶逃跑的男子。",
+   "en": "The police are chasing the man who ran away."
   },
   "ja": "前を行くものに近づこうと、あとから急ぐ。",
   "say": "オウ。"

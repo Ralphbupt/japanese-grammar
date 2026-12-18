@@ -30,7 +30,7 @@
    "2017-07",
    "2025-07"
   ],
-  "zh": "（な形）礼貌；仔细；周到",
+  "zh": "（な形）仔细；周到；礼貌",
   "en": "(na-adj) polite; careful; thorough",
   "ex": {
    "ja": "先生は**丁寧に**説明してくれました。",
@@ -164,7 +164,7 @@
    "2018",
    "2025-07"
   ],
-  "zh": "（名・する动词）相反；反对",
+  "zh": "（名・する动词）反对；相反",
   "en": "(n, suru-verb) opposite; opposition",
   "ex": {
    "ja": "父は私の留学に**反対**しました。",
@@ -240,7 +240,7 @@
    "2021-07",
    "2025-07"
   ],
-  "zh": "（自动）前进；进展；（心情）积极",
+  "zh": "（自动）前进；进展",
   "en": "(vi) to advance; to progress",
   "ex": {
    "ja": "工事は予定どおりに**進んで**います。",
@@ -392,7 +392,7 @@
    "2017-07",
    "2021-07"
   ],
-  "zh": "（な形）热情；亲切；好心",
+  "zh": "（な形）亲切；好心；热情",
   "en": "(na-adj) kind; helpful",
   "ex": {
    "ja": "駅員さんが**親切に**道を教えてくれた。",
@@ -418,7 +418,7 @@
    "zh": "午饭在公司食堂吃。",
    "en": "I eat lunch in the company cafeteria."
   },
-  "ja": "学校や会社などにある、昼ご飯の店。",
+  "ja": "学校や会社などにある、ご飯を食べる所。",
   "say": "ショクドウ。"
  },
  {
@@ -612,7 +612,7 @@
    "2010",
    "2025-07"
   ],
-  "zh": "（い形）详细；细小；琐碎",
+  "zh": "（い形）细小；详细；琐碎",
   "en": "(i-adj) detailed; small; fine",
   "ex": {
    "ja": "野菜を**細かく**切ってください。",
@@ -777,7 +777,7 @@
   "zh": "（名・する动词）预报",
   "en": "(n, suru-verb) forecast",
   "ex": {
-   "ja": "天気**予報**では明日は雨です。",
+   "ja": "天気**予報**によると、明日は雨だそうです。",
    "zh": "天气预报说明天下雨。",
    "en": "The weather forecast says it will rain tomorrow."
   },
@@ -885,9 +885,9 @@
   "zh": "（い形）弱；不擅长；（酒量）小",
   "en": "(i-adj) weak; poor at",
   "ex": {
-   "ja": "私はお酒に**弱い**ので、少しだけ飲みます。",
-   "zh": "我酒量小，只喝一点儿。",
-   "en": "I can't hold my drink, so I only have a little."
+   "ja": "妹は体が**弱い**です。",
+   "zh": "妹妹身体很弱。",
+   "en": "My younger sister is not physically strong."
   },
   "ja": "力が少ない様子。また、うまくできない様子。",
   "say": "弱い。"
@@ -1519,7 +1519,7 @@
    "zh": "我每天晚上睡前写日记。",
    "en": "I write in my diary every night before bed."
   },
-  "ja": "あったことや思ったことを、毎晩ノートに書いたもの。",
+  "ja": "その日にあったことや思ったことを、毎日書いておくもの。",
   "say": "ニッキ。"
  },
  {
@@ -1663,7 +1663,7 @@
    "zh": "路上有一块大石头。",
    "en": "There was a big stone on the road."
   },
-  "ja": "土の中や川などにある、かたい小さなかたまり。"
+  "ja": "地面や川などにある、かたいかたまり。"
  },
  {
   "w": "秋",
@@ -1946,7 +1946,7 @@
   "zh": "（自动）睡懒觉；起晚",
   "en": "(vi) to oversleep",
   "ex": {
-   "ja": "**寝坊して**、いつもの電車に乗れなかった。",
+   "ja": "**寝坊**して、いつもの電車に乗れなかった。",
    "zh": "睡过头了，没赶上平时那趟电车。",
    "en": "I overslept and missed my usual train."
   },
@@ -2206,7 +2206,7 @@
    "zh": "这条河很浅，孩子也能玩。",
    "en": "This river is shallow, so children can play in it."
   },
-  "ja": "水の上から底までが、短い様子。",
+  "ja": "水の上から底までが、近い様子。",
   "say": "浅い。"
  },
  {
@@ -2814,7 +2814,7 @@
   "zh": "（名）规则；规章",
   "en": "(n) rule; regulation",
   "ex": {
-   "ja": "寮には夜十時に帰る**規則**がある。",
+   "ja": "寮には、夜十時までに帰るという**規則**があります。",
    "zh": "宿舍有晚上十点前回来的规定。",
    "en": "The dorm has a rule that you must be back by ten."
   },
@@ -2852,7 +2852,7 @@
    "zh": "今晚和朋友一起吃饭。",
    "en": "I'm having dinner with a friend tonight."
   },
-  "ja": "毎日決まった時間にご飯をとること。",
+  "ja": "ご飯を食べること。",
   "say": "ショクジ。"
  },
  {
@@ -3141,7 +3141,7 @@
    "zh": "听说这个湖很深。",
    "en": "They say this lake is very deep."
   },
-  "ja": "上から底までが、とても長い様子。",
+  "ja": "水の上から底までが、とても遠い様子。",
   "say": "深い。"
  },
  {
@@ -3205,8 +3205,8 @@
   "zh": "（自动）回答；答复",
   "en": "(vi) to answer; to reply",
   "ex": {
-   "ja": "先生の質問に大きな声で**答えた**。",
-   "zh": "用大声回答了老师的问题。",
+   "ja": "先生の質問に大きな声で**答えました**。",
+   "zh": "我大声回答了老师的问题。",
    "en": "I answered the teacher's question in a loud voice."
   },
   "ja": "聞かれたことに、返事をする。",
@@ -3358,9 +3358,9 @@
   "zh": "（他动）请求；委托；点（菜）",
   "en": "(vt) to ask; to request; to order",
   "ex": {
-   "ja": "同僚に仕事を**頼みました**。",
-   "zh": "我拜托同事帮忙做了工作。",
-   "en": "I asked a coworker to do a task for me."
+   "ja": "友達に買い物を**頼みました**。",
+   "zh": "我拜托朋友帮我买东西。",
+   "en": "I asked a friend to do the shopping for me."
   },
   "ja": "こうしてほしいと、人にお願いする。",
   "say": "頼む。"
@@ -3477,9 +3477,9 @@
   "zh": "（名）快车；急行",
   "en": "(n) express (train/bus)",
   "ex": {
-   "ja": "**急行**に乗れば、十分早く着きます。",
-   "zh": "坐快车能早到十分钟。",
-   "en": "If you take the express, you'll arrive ten minutes earlier."
+   "ja": "**急行**に乗れば、二十分早く着きます。",
+   "zh": "坐快车能早到二十分钟。",
+   "en": "If you take the express, you'll arrive twenty minutes earlier."
   },
   "ja": "小さい駅には止まらない、速い電車。",
   "say": "キュウコウ。"
@@ -4496,9 +4496,9 @@
   "zh": "（自动）开；打开",
   "en": "(vi) to open; to be open",
   "ex": {
-   "ja": "毎朝、店は十時に**開きます**。",
-   "zh": "商店每天早上十点开门。",
-   "en": "The shop opens at ten every morning."
+   "ja": "暖かくなって、桜の花が**開きました**。",
+   "zh": "天气变暖，樱花开了。",
+   "en": "It got warm and the cherry blossoms opened."
   },
   "ja": "しまっていた戸などが、あく。",
   "say": "開く。"
@@ -4517,7 +4517,7 @@
    "zh": "我向车站工作人员询问了遗失物品的事。",
    "en": "I asked a station attendant about something I'd left behind."
   },
-  "ja": "電車の乗り場で、働いている人。",
+  "ja": "駅で働いている人。",
   "say": "エキイン。"
  },
  {
@@ -4649,7 +4649,7 @@
   "zh": "（他动）打（伞）；插",
   "en": "(vt) to put up (an umbrella); to insert",
   "ex": {
-   "ja": "雨が降ってきたので、傘を**差した**。",
+   "ja": "雨が降ってきたので、傘を**差しました**。",
    "zh": "下雨了，我撑起了伞。",
    "en": "It started raining, so I put up my umbrella."
   },

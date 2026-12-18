@@ -771,7 +771,7 @@
    "2016-07",
    "2023-07"
   ],
-  "zh": "（名・する动词）归结；回馈；还原",
+  "zh": "（名・する动词）回馈；返还；还原",
   "en": "(n, suru-verb) reduction; return; restoration",
   "ex": {
    "ja": "この会社は、利益の一部を地域に**還元**している。",
@@ -1042,7 +1042,7 @@
    "2021-07"
   ],
   "zh": "（名）眼前；目前",
-  "en": "(n) immediate; short-term",
+  "en": "(n) the immediate future; what is right in front of one",
   "ex": {
    "ja": "**目先**の利益にとらわれず、長い目で判断すべきだ。",
    "zh": "不应拘泥于眼前利益，而要从长远角度判断。",
@@ -1311,7 +1311,7 @@
    "2011-12",
    "2019-12"
   ],
-  "zh": "（形）明显；一清二楚",
+  "zh": "（形动）明显；一清二楚",
   "en": "(adj) obvious; clear; evident",
   "ex": {
    "ja": "プロとアマチュアの実力の差は**歴然**としていた。",
@@ -1419,7 +1419,7 @@
    "2011-12",
    "2018-07"
   ],
-  "zh": "（形）模糊；含糊",
+  "zh": "（形动）模糊；含糊",
   "en": "(adj) vague; obscure",
   "ex": {
    "ja": "将来に対して**漠然**とした不安を抱えている若者は多い。",
@@ -1476,9 +1476,9 @@
   "zh": "（自动）竞争；较劲",
   "en": "(vi) to compete; to rival",
   "ex": {
-   "ja": "二つのコンビニが、同じ通りで客を**張り合って**いる。",
-   "zh": "两家便利店在同一条街上争夺顾客。",
-   "en": "Two convenience stores are competing for customers on the same street."
+   "ja": "二つのコンビニが、同じ通りで互いに**張り合って**いる。",
+   "zh": "两家便利店在同一条街上互相较劲。",
+   "en": "Two convenience stores on the same street are competing with each other."
   },
   "ja": "負けないように、互いに競う。",
   "say": "張り合う。"
@@ -1704,7 +1704,7 @@
   "years": [
    "2026-07"
   ],
-  "zh": "（形）朝气蓬勃；精神焕发",
+  "zh": "（副・する动词）朝气蓬勃；精神焕发（「はつらつとした」）",
   "en": "(adj) lively; vigorous; full of energy",
   "ex": {
    "ja": "八十歳を過ぎても、祖母は**はつらつ**としている。",
@@ -1959,7 +1959,7 @@
   "years": [
    "2026-07"
   ],
-  "zh": "（な形）拘束；窄小；不自在",
+  "zh": "（な形）窄小；（衣服）紧；拘束，不自在",
   "en": "(na-adj) constrained; cramped; stiff",
   "ex": {
    "ja": "このスーツは肩のあたりが少し**窮屈**だ。",
@@ -2234,7 +2234,7 @@
   "zh": "（名・する动词）增补；修改（文章）",
   "en": "(n, suru-verb) adding to a text; revision",
   "ex": {
-   "ja": "連載をまとめた本には、大幅な**加筆**がされている。",
+   "ja": "連載をまとめた本では、内容が大幅に**加筆**されている。",
    "zh": "连载结集成书时进行了大幅增补。",
    "en": "The book compiling the serial includes substantial additions."
   },
@@ -2949,7 +2949,7 @@
   "en": "(n) root; foundation; basis",
   "ex": {
    "ja": "この小説の**根底**には、戦争への強い批判がある。",
-   "zh": "这部小说的根底里有着对战争的强烈批判。",
+   "zh": "这部小说的根本在于对战争的强烈批判。",
    "en": "At the root of this novel lies a strong criticism of war."
   },
   "ja": "物事を支えている、いちばんもとのところ。",
@@ -3679,9 +3679,9 @@
   "zh": "（名・する动词）潜伏；潜藏",
   "en": "(n, suru-verb) hiding; incubation (of a disease)",
   "ex": {
-   "ja": "このウイルスの**潜伏**期間は、およそ一週間だと言われる。",
-   "zh": "据说这种病毒的潜伏期约一周。",
-   "en": "This virus is said to have an incubation period of about a week."
+   "ja": "逃げていた犯人は、山の中に**潜伏**していたところを逮捕された。",
+   "zh": "在逃的犯人藏匿在山里时被逮捕了。",
+   "en": "The fugitive was arrested while hiding in the mountains."
   },
   "ja": "見つからないように、こっそり隠れていること。",
   "say": "センプク。"
@@ -3812,7 +3812,7 @@
   "years": [
    "2023-12"
   ],
-  "zh": "（名）回报；报酬；抵押",
+  "zh": "（名）回报；报酬",
   "en": "(n) reward; return; something in return",
   "ex": {
    "ja": "彼は何の**見返り**も求めずに、地域の清掃を続けている。",
@@ -3931,7 +3931,7 @@
   "years": [
    "2023-07"
   ],
-  "zh": "（形）喧嚣；骚然；混乱",
+  "zh": "（形动）喧闹；骚动不安（「騒然となる」「騒然とした」）",
   "en": "(adj) noisy; in an uproar",
   "ex": {
    "ja": "社長の突然の辞任発表に、会場は**騒然**となった。",
@@ -3965,7 +3965,7 @@
   "years": [
    "2022-07"
   ],
-  "zh": "（自动）咬合；（话）对得上",
+  "zh": "（自动）（话、意见）对得上；（齿轮等）咬合",
   "en": "(vi) to mesh; (of a discussion) to connect",
   "ex": {
    "ja": "二人の意見がまったく**かみ合わず**、議論は平行線をたどった。",
@@ -4156,7 +4156,7 @@
   "en": "(na-adj) brave; courageous",
   "ex": {
    "ja": "川に落ちた子どもを助けた青年の**勇敢な**行動が表彰された。",
-   "zh": "跳进河里救起落水儿童的青年因其勇敢行为受到了表彰。",
+   "zh": "救起落水儿童的青年因其勇敢行为受到了表彰。",
    "en": "The young man was honored for his brave act of saving a child who had fallen into the river."
   },
   "ja": "危険を恐れず、強い心で向かっていく様子。",
@@ -4274,7 +4274,7 @@
   "zh": "（名・する动词）势均力敌；不相上下",
   "en": "(n, suru-verb) being evenly matched; rivalry",
   "ex": {
-   "ja": "二人の候補の支持率が**拮抗して**おり、選挙の行方は予想がつかない。",
+   "ja": "二人の候補の支持率が**拮抗**しており、選挙の行方は予想がつかない。",
    "zh": "两位候选人的支持率不相上下，选举结果难以预测。",
    "en": "The two candidates are neck and neck in support, so the outcome of the election is impossible to predict."
   },
@@ -4325,7 +4325,7 @@
   "zh": "（名・する动词）上锁；锁门",
   "en": "(n, suru-verb) locking (a door)",
   "ex": {
-   "ja": "最後に退出する人は、必ず事務所を**施錠して**ください。",
+   "ja": "最後に退出する人は、必ず事務所を**施錠**してください。",
    "zh": "最后离开的人请务必锁好办公室的门。",
    "en": "Whoever leaves last, please be sure to lock the office."
   },
@@ -4359,7 +4359,7 @@
   "zh": "（名・する动词）下沉；沉降",
   "en": "(n, suru-verb) sinking; subsidence",
   "ex": {
-   "ja": "大雨の後、道路の一部が**沈下して**通行止めになった。",
+   "ja": "大雨の後、道路の一部が**沈下**して通行止めになった。",
    "zh": "大雨过后，道路的一部分下陷，禁止通行。",
    "en": "After the heavy rain, part of the road subsided and was closed to traffic."
   },
@@ -4614,7 +4614,7 @@
   "zh": "（副・する动词）（关系）别扭；（动作）生硬",
   "en": "(adv, suru-verb) strained (relations); awkward; jerky",
   "ex": {
-   "ja": "あの口論以来、二人の関係はどこか**ぎくしゃくして**いる。",
+   "ja": "あの口論以来、二人の関係はどこか**ぎくしゃく**している。",
    "zh": "自从那次争吵后，两人的关系总有些别扭。",
    "en": "Ever since that argument, things between the two of them have been somewhat strained."
   },
@@ -4801,7 +4801,7 @@
   "zh": "（名・する动词）驳回；不予受理",
   "en": "(n, suru-verb) rejection; dismissal",
   "ex": {
-   "ja": "会社側は、組合の要求をすべて**却下した**。",
+   "ja": "会社側は、組合の要求をすべて**却下**した。",
    "zh": "公司方面驳回了工会的全部要求。",
    "en": "The company rejected all of the union's demands."
   },
@@ -4937,7 +4937,7 @@
   "zh": "（名・する动词）（警方等）扣押；没收",
   "en": "(n, suru-verb) seizure; confiscation",
   "ex": {
-   "ja": "警察は会社の事務所から、大量の資料を**押収した**。",
+   "ja": "警察は会社の事務所から、大量の資料を**押収**した。",
    "zh": "警方从公司办公室扣押了大量资料。",
    "en": "Police seized a large quantity of documents from the company's office."
   },
@@ -5006,7 +5006,7 @@
   "en": "(n) home (of something); the real place; authentic",
   "ex": {
    "ja": "料理人になるため、**本場**のイタリアで五年間修業した。",
-   "zh": "为了成为厨师，他在正宗的意大利学艺了五年。",
+   "zh": "为了成为厨师，他在意大利菜的故乡意大利学了五年厨艺。",
    "en": "To become a chef, he trained for five years in Italy, the home of the cuisine."
   },
   "ja": "ある物が生まれた、または盛んに作られている土地。",
@@ -5056,7 +5056,7 @@
   "zh": "（名・する动词）熟知；精通",
   "en": "(n, suru-verb) thorough knowledge; being well acquainted",
   "ex": {
-   "ja": "彼はこの地域の事情を**熟知して**いるので、案内役にぴったりだ。",
+   "ja": "彼はこの地域の事情を**熟知**しているので、案内役にぴったりだ。",
    "zh": "他对这个地区的情况了如指掌，非常适合做向导。",
    "en": "He knows this area inside out, so he's perfect as a guide."
   },
@@ -5345,7 +5345,7 @@
   "zh": "（名・する动词）干涉；干预",
   "en": "(n, suru-verb) interference; meddling",
   "ex": {
-   "ja": "親が子どもの交友関係に**干渉し**すぎるのは考えものだ。",
+   "ja": "親が子どもの交友関係に**干渉**しすぎるのは考えものだ。",
    "zh": "父母过度干涉孩子的交友关系，这不太好。",
    "en": "It's questionable for parents to interfere too much in their children's friendships."
   },
@@ -5719,7 +5719,7 @@
   "zh": "（名・する动词）执着；留恋",
   "en": "(n, suru-verb) attachment; obsession",
   "ex": {
-   "ja": "過去の成功に**執着して**いては、新しい発想は生まれない。",
+   "ja": "過去の成功に**執着**していては、新しい発想は生まれない。",
    "zh": "如果执着于过去的成功，就不会产生新的想法。",
    "en": "If you cling to past success, new ideas will never emerge."
   },
@@ -5770,7 +5770,7 @@
   "zh": "（名・する动词）从事",
   "en": "(n, suru-verb) engaging in (work)",
   "ex": {
-   "ja": "祖父は四十年にわたり、地元で漁業に**従事して**きた。",
+   "ja": "祖父は四十年にわたり、地元で漁業に**従事**してきた。",
    "zh": "祖父四十年来一直在当地从事渔业。",
    "en": "My grandfather worked in the local fishing industry for forty years."
   },
@@ -5787,7 +5787,7 @@
   "zh": "（名・する动词）公布；展示；表演",
   "en": "(n, suru-verb) announcement; showing; performing",
   "ex": {
-   "ja": "結婚式で、新郎の友人たちが見事な歌を**披露した**。",
+   "ja": "結婚式で、新郎の友人たちが見事な歌を**披露**した。",
    "zh": "在婚礼上，新郎的朋友们表演了精彩的歌曲。",
    "en": "At the wedding, the groom's friends performed a wonderful song."
   },
@@ -5974,7 +5974,7 @@
   "zh": "（名・する动词）繁殖",
   "en": "(n, suru-verb) breeding; propagation",
   "ex": {
-   "ja": "気温と湿度が高い時期は、カビが**繁殖し**やすい。",
+   "ja": "気温と湿度が高い時期は、カビが**繁殖**しやすい。",
    "zh": "气温和湿度高的时期，霉菌容易繁殖。",
    "en": "Mold breeds easily during periods of high temperature and humidity."
   },
@@ -6294,7 +6294,7 @@
   "years": [
    "2018-07"
   ],
-  "zh": "（自动）（身体）探出；着手",
+  "zh": "（自动）着手；出马；（身体）探出",
   "en": "(vi) to lean forward; to embark on",
   "ex": {
    "ja": "政府は、空き家問題の解決に本格的に**乗り出した**。",
@@ -6825,7 +6825,7 @@
   "en": "(vt) to praise; to honor",
   "ex": {
    "ja": "市は、人命救助に当たった高校生の勇気を**たたえた**。",
-   "zh": "市政府表彰了参与救人的高中生的勇气。",
+   "zh": "市政府称赞了参与救人的高中生的勇气。",
    "en": "The city praised the courage of the high school students who helped save a life."
   },
   "ja": "すばらしいと、言葉でほめる。",
@@ -6923,7 +6923,7 @@
   "years": [
    "2017-12"
   ],
-  "zh": "（名・する动词）谅解；知悉",
+  "zh": "（名・する动词）同意；认可；知悉",
   "en": "(n, suru-verb) understanding; acknowledgment",
   "ex": {
    "ja": "予定の変更について、取引先から**了承**を得た。",
@@ -7062,7 +7062,7 @@
   "zh": "（名・する动词）提出（问题、诉讼）",
   "en": "(n, suru-verb) raising (an issue); filing (a suit)",
   "ex": {
-   "ja": "住民グループは、工場の建設中止を求めて訴訟を**提起した**。",
+   "ja": "住民グループは、工場の建設中止を求めて訴訟を**提起**した。",
    "zh": "居民团体提起诉讼，要求停止建设工厂。",
    "en": "A residents' group filed a lawsuit demanding that construction of the factory be stopped."
   },
@@ -7266,7 +7266,7 @@
   "zh": "（名・する动词）脱离；偏离（规范）",
   "en": "(n, suru-verb) deviation; departure (from rules)",
   "ex": {
-   "ja": "その行為は、教師としての職務を大きく**逸脱して**いる。",
+   "ja": "その行為は、教師としての職務を大きく**逸脱**している。",
    "zh": "那种行为严重偏离了作为教师的职责。",
    "en": "That behavior goes far beyond a teacher's proper duties."
   },
@@ -7470,7 +7470,7 @@
   "zh": "（名・する动词）扫除；肃清",
   "en": "(n, suru-verb) sweeping away; eradication",
   "ex": {
-   "ja": "新しい社長は、社内の古い慣習を**一掃しよう**としている。",
+   "ja": "新しい社長は、社内の古い慣習を**一掃**しようとしている。",
    "zh": "新社长正试图扫除公司内部的旧习惯。",
    "en": "The new president is trying to sweep away the company's old practices."
   },
@@ -8253,7 +8253,7 @@
   "en": "(n) manpower; hands",
   "ex": {
    "ja": "介護の現場では**人手**が足りず、一人の職員が多くの利用者を担当している。",
-   "zh": "护理一线人手不足，一名职员要负责许多用户。",
+   "zh": "护理一线人手不足，一名职员要负责许多护理对象。",
    "en": "Care facilities are short-staffed, so each worker looks after many residents."
   },
   "ja": "仕事をするのに必要な、働く者の数や力。",
@@ -8321,7 +8321,7 @@
   "en": "(n, suru-verb) advice",
   "ex": {
    "ja": "経験豊富な先輩の**助言**のおかげで、交渉を有利に進めることができた。",
-   "zh": "多亏经验丰富的前辈的建议，谈判才得以顺利推进。",
+   "zh": "多亏经验丰富的前辈的建议，谈判才得以朝着对我们有利的方向推进。",
    "en": "Thanks to advice from an experienced colleague, I was able to steer the negotiations my way."
   },
   "ja": "役に立つように、横から意見を伝えること。",
@@ -8521,7 +8521,7 @@
   "years": [
    "2015-12"
   ],
-  "zh": "（自他）想不开；钻牛角尖",
+  "zh": "（他动）想不开；钻牛角尖",
   "en": "(v) to brood over; to take something too hard",
   "ex": {
    "ja": "一人で**思い詰める**前に、誰かに相談してみてはどうだろう。",
@@ -8766,7 +8766,7 @@
    "zh": "开业三年后，店里的经营终于走上了正轨。",
    "en": "Three years after opening, the shop's business is finally on track."
   },
-  "ja": "天体や車などが、決まって進んでいく線。",
+  "ja": "天体や車などが決まって進む道。また、物事が順調に進むための道筋。",
   "say": "キドウ。"
  },
  {
@@ -8997,7 +8997,7 @@
   "years": [
    "2014-07"
   ],
-  "zh": "（名、サ变）预断（予断を許さない：难以预料）",
+  "zh": "（名・する动词）预断（予断を許さない：难以预料）",
   "en": "(n, vs) prediction; (予断を許さない) unpredictable",
   "ex": {
    "ja": "患者の容体は依然として**予断**を許さない状況が続いている。",
@@ -9460,7 +9460,7 @@
   "en": "(n, na-adj) contrary; opposite",
   "ex": {
    "ja": "彼は平気だと言うが、その言葉とは**裏腹**に表情は暗かった。",
-   "zh": "他说没关系，但和话相反，表情很阴沉。",
+   "zh": "他嘴上说没关系，表情却与他的话正相反，十分阴沉。",
    "en": "He said he was fine, but his gloomy face said otherwise."
   },
   "ja": "表に見えることと、中身が反対である様子。",
@@ -9780,11 +9780,11 @@
    "2013-12"
   ],
   "zh": "（名、サ变）处理；处置；治疗",
-  "en": "(n) measure; treatment; disposal",
+  "en": "(n, suru-verb) measure; treatment; disposal",
   "ex": {
    "ja": "救急隊員の適切な**処置**のおかげで、けが人は一命を取り留めた。",
    "zh": "多亏急救队员的妥善处理，伤者保住了性命。",
-   "en": "Thanks to the paramedics' prompt treatment, the injured man survived."
+   "en": "Thanks to the paramedics' proper treatment, the injured man survived."
   },
   "ja": "その場に合うように、物事を取り扱うこと。",
   "say": "ショチ。"
@@ -10374,7 +10374,7 @@
   "years": [
    "2012-12"
   ],
-  "zh": "（名）出来的人群；人流",
+  "zh": "（名）（外出游玩的）人潮；出行人数",
   "en": "(n) crowd; turnout",
   "ex": {
    "ja": "連休中の観光地は、例年を上回る**人出**でにぎわった。",
@@ -10547,7 +10547,7 @@
   "zh": "（名）手法；本领；处理方式",
   "en": "(n) skill; dexterity; handling",
   "ex": {
-   "ja": "彼女は**手際**よく料理を作り、あっという間にテーブルを並べた。",
+   "ja": "彼女は**手際**よく料理を作り、あっという間にテーブルに並べた。",
    "zh": "她麻利地做好饭，转眼间就摆满了一桌。",
    "en": "She cooked efficiently and had the table laid in no time."
   },
@@ -10850,7 +10850,7 @@
   "years": [
    "2011-07"
   ],
-  "zh": "（自动）（表情等）放松；解开",
+  "zh": "（自动）解开；松开；（表情等）放松",
   "en": "(vi) to relax; to come undone",
   "ex": {
    "ja": "歩いているうちに靴ひもが**ほどけて**、転びそうになった。",
@@ -11161,7 +11161,7 @@
   "ex": {
    "ja": "その新薬は、難病の治療を大きく変える**画期的**なものだ。",
    "zh": "那种新药是将大大改变疑难病治疗的划时代成果。",
-   "en": "The new drug is a breakthrough that will transform treatment of the disease."
+   "en": "The new drug is a breakthrough that will transform the treatment of intractable diseases."
   },
   "ja": "これまでにない、新しい時代を開くほどの様子。",
   "say": "カッキテキ。"
@@ -11567,9 +11567,9 @@
   "zh": "（他动）弄坏；损坏",
   "en": "(vt) to break; to damage",
   "ex": {
-   "ja": "重い荷物を無理に運んで、腰を**壊して**しまった。",
-   "zh": "硬搬重物，结果把腰弄伤了。",
-   "en": "I hurt my back forcing myself to carry heavy loads."
+   "ja": "弟が私のカメラを**壊して**しまいました。",
+   "zh": "弟弟把我的相机弄坏了。",
+   "en": "My little brother broke my camera."
   },
   "ja": "物の形や働きを、だめにする。",
   "say": "壊す。"
@@ -11649,7 +11649,7 @@
   "years": [
    "2010-12"
   ],
-  "zh": "（名）倔强；固执；心眼",
+  "zh": "（名）倔强；骨气；心术（意地が悪い）",
   "en": "(n) stubbornness; pride; disposition",
   "ex": {
    "ja": "最下位のチームが**意地**を見せ、首位のチームに勝った。",
@@ -11684,7 +11684,7 @@
    "2010-12"
   ],
   "zh": "（名・する动词）推理",
-  "en": "(n, suru-verb) reasoning; deduction; mystery",
+  "en": "(n, suru-verb) reasoning; deduction; inference",
   "ex": {
    "ja": "探偵は、残されたわずかな証拠から犯人を**推理**した。",
    "zh": "侦探从留下的少量证据推理出了犯人。",
@@ -11771,9 +11771,9 @@
   "zh": "（自动）滋润；（经济上）宽裕；受益",
   "en": "(vi) to be moistened; to profit; to prosper",
   "ex": {
-   "ja": "観光客が増えたおかげで、地元の商店街が**潤って**いる。",
-   "zh": "多亏游客增加，当地商店街经济宽裕起来。",
-   "en": "The local shopping street is prospering thanks to more tourists."
+   "ja": "雨が降って、乾いていた畑が**潤った**。",
+   "zh": "下了雨，干涸的田地得到了滋润。",
+   "en": "The rain came, and the dry fields were moistened."
   },
   "ja": "水分を受けてしめる。お金がふえて豊かになる。",
   "say": "潤う。"
@@ -11839,9 +11839,9 @@
   "zh": "（他动）系紧；勒紧；（钱）节省",
   "en": "(vt) to tighten; to fasten; to economize",
   "ex": {
-   "ja": "面接の前に、鏡の前でネクタイをきちんと**締め**直した。",
-   "zh": "面试之前，我对着镜子把领带重新系好。",
-   "en": "Before the interview, I retied my tie neatly in front of the mirror."
+   "ja": "車に乗ったら、シートベルトを**締めて**ください。",
+   "zh": "上车后请系好安全带。",
+   "en": "Please fasten your seat belt when you get in the car."
   },
   "ja": "ゆるまないように、強く結ぶ。",
   "say": "締める。"
