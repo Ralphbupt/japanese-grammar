@@ -128,11 +128,11 @@ const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
 // vocabulary tabs, but noindex and out of the sitemap: set it once every word has a meaning of our own.
 const { studyTiers } = require("./lib/word-list");
 const WORDS_PUBLIC = false;
-// Held back from the live site (owner, 2026-12-18): the level word pages are built only with
-// WORDS_LIVE=1 (the preview's publish script sets it). Without it there is no /{lv}-words/ page
-// or data, the sidebar's 单词表 row and the 词汇 tabs go to the tested-word list as they did
-// before, and /words/ has no line of level links. Going live = make this true.
-const WORDS_LIVE = process.env.WORDS_LIVE === "1";
+// On the live site since 2026-12-19 (the owner's OK after the blind review and the listening check
+// of every clip). WORDS_LIVE=0 builds the site without them: no /{lv}-words/ page or data, the
+// sidebar's 单词表 row and the 词汇 tabs go to the tested-word list, and /words/ has no line of
+// level links.
+const WORDS_LIVE = process.env.WORDS_LIVE !== "0";
 if (!WORDS_LIVE) {
   SB_KINDS[0].pages = [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]];
   SB_LEARN.find((r) => r[0][0] === "{l}-words/")[0] = ["{l}-vocabulary-list/", "单词表", "Word list", "{l}-kanji"];
