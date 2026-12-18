@@ -482,7 +482,7 @@
       if (x >= br.left && x <= br.right && y >= br.top && y <= br.bottom) off--;
     }
     if (!JA.test(text[off] || '') && !numish(text, off)) return hideSoon();
-    if (!CFG.key && zhPage() && !jaMask(node)(off)) return hideSoon();   // Chinese text; with a lookup key held the reader asked for it
+    if (!CFG.key && !jaMask(node)(off)) return hideSoon();   // Chinese text; with a lookup key held the reader asked for it
     var one = document.createRange(); one.setStart(node, off); one.setEnd(node, Math.min(off + 1, text.length));
     var b1 = one.getBoundingClientRect();
     if (x < b1.left - 2 || x > b1.right + 2 || y < b1.top - 2 || y > b1.bottom + 2) return hideSoon();
@@ -685,18 +685,41 @@
   // (lang="zh…"), or its text does (hardly any kana among the characters) — a clause counts
   // as Japanese only if it has kana in it or sits inside lang="ja". This holds for the page
   // modes and for lookups on hover; a lookup with the key held is always answered.
-  var KANA = /[ぁ-ゖァ-ヺ]/, BRK = /[\s、。，．,.!?！？：；:;「」『』（）()\[\]【】…—\/|・]/, INLINE = /^(A|B|I|EM|STRONG|SPAN|MARK|U|FONT|SMALL|RUBY|RB|CODE)$/, zhMemo = { at: 0, v: false };
+  var KANA = /[ぁ-ゖァ-ヺ]/, BRK = /[\s、。，．,.!?！？：；:;「」『』（）()\[\]【】…—\/|・]/, INLINE = /^(A|B|I|EM|STRONG|SPAN|MARK|U|FONT|SMALL|RUBY|RB|CODE)$/, zhMemo = { at: 0, v: false, lang: '' };
+  // Characters Chinese writes and Japanese does not (zh.js: simplified forms, old forms Japanese print
+  // dropped, 你 們 嗎 …): what tells 备份与管理 from 管理 where the page does not say its language.
+  var ZH = window.jpnZh || /[^\s\S]/, ZHG = new RegExp(ZH.source, 'g'), HAN = /[一-鿿]/;
+  // Is this a Chinese page? Then only a clause with kana in it is Japanese. The page says so (lang),
+  // or it looks so: hardly any kana — or Chinese notes on Japanese, kana and Chinese-only characters both.
   function zhPage() {
-    var now = Date.now();
-    if (now - zhMemo.at < 20000) return zhMemo.v;
-    var lang = (document.documentElement.getAttribute('lang') || '').toLowerCase(), v;
+    var now = Date.now(), lang = (document.documentElement.getAttribute('lang') || '').toLowerCase(), v;
+    if (now - zhMemo.at < 20000 && zhMemo.lang === lang) return zhMemo.v;   // the site's two-language pages change lang with their switch
     if (/^zh/.test(lang)) v = true;
     else if (/^ja/.test(lang)) v = false;
     else {
-      var t = ((document.body && document.body.textContent) || '').slice(0, 30000), han = (t.match(/[一-鿿]/g) || []).length;
-      v = han >= 200 && (t.match(/[ぁ-ゖァ-ヺ]/g) || []).length < han * 0.15;
+      var t = ((document.body && document.body.textContent) || '').slice(0, 30000), han = (t.match(/[一-鿿]/g) || []).length, kana = (t.match(/[ぁ-ゖァ-ヺ]/g) || []).length;
+      v = han >= 200 && kana < han * 0.15;
+      if (!v && han >= 200) { var zo = (t.match(ZHG) || []).length; v = zo >= 30 && zo * 4 >= kana; }
     }
-    zhMemo = { at: now, v: v };
+    zhMemo = { at: now, v: v, lang: lang };
+    return v;
+  }
+  // On a page that is not Chinese: is the text around this node Chinese all the same? The line it
+  // stands in (its own text and the inline elements beside it) has Chinese-only characters and no kana.
+  var zhLines = new WeakMap();
+  function zhLine(node) {
+    var el = node.parentElement, hops = 0;
+    while (el && INLINE.test(el.nodeName) && hops++ < 4) el = el.parentElement;
+    if (!el) return false;
+    var m = zhLines.get(el), now = Date.now();
+    if (m && now - m.at < 5000) return m.v;
+    var t = '';
+    for (var c = el.firstChild; c && t.length < 800; c = c.nextSibling) {
+      if (c.nodeType === 3) t += c.data;
+      else if (c.nodeType === 1 && INLINE.test(c.nodeName)) t += (c.textContent || '').slice(0, 200);
+    }
+    var v = ZH.test(t) && !KANA.test(t);
+    zhLines.set(el, { at: now, v: v });
     return v;
   }
   // The part of a clause that lies in the neighbouring inline node (<b>政府</b>は…).
@@ -710,14 +733,23 @@
     var parts = t.slice(-40).split(BRK);
     return parts[parts.length - 1];
   }
-  // For one text node of a Chinese page: is the character at k in a Japanese clause?
+  // For one text node: is the character at k in a Japanese clause? A clause with kana is. Without
+  // kana: on a Chinese page (or inside lang="zh") it is Chinese; elsewhere it is Japanese (東京都知事選挙)
+  // unless it has a Chinese-only character or stands in a line of Chinese. Inside lang="ja" (an
+  // element's, not the page's default) everything is Japanese.
   function jaMask(node) {
-    var p = node.parentElement, l = p && p.closest('[lang]');
-    if (l && /^ja/i.test(l.getAttribute('lang') || '')) return function () { return true; };
+    var p = node.parentElement, l = p && p.closest('[lang]'), lang = l ? (l.getAttribute('lang') || '').toLowerCase() : '';
+    if (/^ja/.test(lang) && l !== document.documentElement) return function () { return true; };
+    var zone = /^zh/.test(lang) || zhPage(), line;
     var s = node.data, cl = [], a = 0;
     for (var i = 0; i <= s.length; i++) {
       if (i < s.length && !BRK.test(s[i])) continue;
-      if (i > a) cl.push([a, i, KANA.test(s.slice(a, i)) || (i === s.length && KANA.test(edge(node, 1))) || (a === 0 && KANA.test(edge(node, -1)))]);
+      if (i > a) {
+        var seg = s.slice(a, i), ja = KANA.test(seg) || (i === s.length && KANA.test(edge(node, 1))) || (a === 0 && KANA.test(edge(node, -1)));
+        if (!ja && !zone && HAN.test(seg)) ja = !ZH.test(seg) && !(line === undefined ? (line = zhLine(node)) : line);
+        else if (!ja && !zone) ja = true;   // no kanji in it: digits, Latin letters — nothing to keep away from
+        cl.push([a, i, ja]);
+      }
       a = i + 1;
     }
     return function (k) { for (var n = 0; n < cl.length; n++) if (k >= cl[n][0] && k < cl[n][1]) return cl[n][2]; return false; };
@@ -732,7 +764,7 @@
   // shown, a form with kanji when furigana is on (a word with no level gets furigana but
   // no colour).
   function toks(s, colour, ruby, node) {
-    var out = [], ja = node && zhPage() ? jaMask(node) : null;
+    var out = [], ja = node ? jaMask(node) : null;
     window.jpnSegment(getter, s).forEach(function (hit) {
       var i = hit.i;
       if ((ja && !ja(i)) || afterNumber(s, i, hit.len) || hit.e[7]) return;   // a name is not vocabulary

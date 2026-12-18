@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_extName__",
   "short_name": "jpnotes",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "description": "__MSG_extDesc__",
   "default_locale": "en",
   "minimum_chrome_version": "105",
@@ -40,6 +40,7 @@
         "hint.js",
         "lookup.js",
         "convert.js",
+        "zh.js",
         "content.js"
       ],
       "run_at": "document_idle",
