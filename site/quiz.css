@@ -858,3 +858,14 @@ body.quiz-busy .q-head-sync { display: none; }
   .q-gm a { padding: .6rem .8rem; }
   .q-gm a i { grid-column: 1; grid-row: auto; }
 }
+/* Mock result: what to practise next — the weakest types of this sitting, each a way into a set of that type. */
+.q-weak-lead { margin: 0 0 .6rem; font-size: .9rem; }
+.q-weak { display: grid; gap: .5rem; margin: 0 0 1.4rem; padding: 0; list-style: none; }
+.q-weak li { margin: 0; }
+.q-weak a { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: .2rem 1.2rem; padding: .65rem .9rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg); color: inherit; text-decoration: none; }
+.q-weak a:is(:hover, :focus-visible) { border-color: var(--ui); background: var(--ui-soft); }
+.q-weak-name b { font-weight: 600; }
+.q-weak-name small { margin-left: .5rem; font-size: .82rem; color: var(--text-muted); }
+.q-weak-n { font-size: .9rem; color: var(--accent); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.q-weak-go { font-size: .9rem; font-weight: 600; color: var(--ui); white-space: nowrap; }
+@media (max-width: 600px) { .q-weak a { grid-template-columns: minmax(0, 1fr) auto; } .q-weak-name { grid-column: 1 / -1; } .q-weak-name small { display: block; margin: 0; } }

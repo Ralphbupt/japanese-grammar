@@ -1893,6 +1893,7 @@
     return '<p class="q-sync-hint">' + t('想在手机和电脑上接着做？', 'Want to carry on from your phone or laptop? ') +
       '<button class="q-link" data-act="signin" data-k="' + where + '">' + t('登录，同步进度', 'Sign in to sync your progress') + '</button></p>';
   }
+  app.addEventListener('click', function (e) { var w = e.target.closest('a[data-weak]'); if (w) track('mock_next', { level: LEVEL, type: w.getAttribute('data-weak'), n: w.getAttribute('data-n'), mode: M && M.att ? String(M.att.mode) : '' }); });
   app.addEventListener('click', function (e) {
     var b = e.target.closest('[data-act="signin"]');
     if (!b) return;
@@ -2546,6 +2547,22 @@
           t('要合格，聴解需要 ≥ ' + need + ' / ' + L.max + ' 分（总分线 ' + test.pass + '，聴解单科线 ' + L.min + '）。', 'To pass you’d need ≥ ' + need + ' / ' + L.max + ' in listening (pass mark ' + test.pass + ', listening minimum ' + L.min + ').')) + '</p>';
       }
       if (att.mode === 'full') h += '<p class="q-muted q-small">' + t('估算：按答对比例换算。真考是等化计分，实际分数会有出入。', 'Estimate: share of questions right, scaled. The real test is equated, so your actual score will differ.') + '</p>';
+      // What to practise next (2026-12-18): the question types with the lowest share right in this
+      // sitting, each a set of that type on the practice page. Until now the only way there was the
+      // small 练 link at the end of a table row, and a mock test's misses are in no review list.
+      var byType = {}, order = [];
+      test.sections.forEach(function (sec, si) {
+        if (att.mode === 'full' ? sec.part : att.usedBy && +att.mode !== si) return;
+        sec.problems.forEach(function (p) {
+          var w = byType[p.type] || (order.push(p.type), byType[p.type] = { type: p.type, ok: 0, n: 0 });
+          p.ids.forEach(function (id) { var a = att.answers[id]; w.n++; if (a && a.c === key.questions[id].answer && !a.g) w.ok++; });
+        });
+      });
+      var weak = order.map(function (k) { return byType[k]; }).filter(function (w) { return w.n >= 2 && w.ok / w.n < 0.6; }).sort(function (x, y) { return x.ok / x.n - y.ok / y.n || y.n - x.n; }).slice(0, 3);
+      if (weak.length) h += '<h3>' + t('接下来练什么', 'What to practise next') + '</h3><p class="q-muted q-weak-lead">' + t('这次答对最少的题型（猜对的不算）。点一个，去练这个题型的题。', 'The types you got least of right this time (guesses not counted). Pick one to practise it.') + '</p><ul class="q-weak">' + weak.map(function (w) {
+        return '<li><a href="' + LESSON_BASE + LEVEL.toLowerCase() + '-practice/#type=' + w.type + '" data-weak="' + w.type + '" data-n="' + w.ok + '/' + w.n + '"><span class="q-weak-name"><b lang="ja">' + esc(test.types[w.type].ja) + '</b><small>' + esc(bi(test.types[w.type])) + '</small></span>' +
+          '<span class="q-weak-n">' + t('对 ', '') + w.ok + ' / ' + w.n + t('', ' right') + '</span><span class="q-weak-go">' + t('练这个题型', 'Practise this type') + ' →</span></a></li>';
+      }).join('') + '</ul>';
       // By もんだい
       h += '<h3>' + t('各题型', 'By question type') + '</h3><table class="q-table q-bytype"><tr><th></th><th>' + t('题型', 'Type') + '</th><th>' + t('对', 'Right') + '</th><th>' + t('猜对', 'Guessed') + '</th><th></th></tr>';
       test.sections.forEach(function (sec, si) {
