@@ -12,7 +12,13 @@
  * studied is the sidebar's (jp_sb_lv), else the one last practised. GA goal_set {lv, ex}.
  * 学习进度 shows the study time of the last seven days (jp_time, settings-modal.js) once a minute of it exists:
  * minutes a day and what they went on; before that, answers a day.
- * The page holds both languages: hrefs follow body.lang-en. GA home_dash {full, rows, tm}, home_dash_go {to, lv}. */
+ * 每日一签 (aileen's idea in the pool: like drawing an omikuji slip, a reason to open the site every day),
+ * the panel's last card: one draw a day — a proverb, a four-character idiom, a set phrase or a line of
+ * encouragement, with its reading, meaning and a note. This browser only: jp_slip = { d: day, id, seen: [ids] };
+ * a slip does not come back until every one has been drawn. The slips (questions/slips/slips.json →
+ * /quiz/slips.json, rows [id, kind, ja, reading, zh, en, note zh, note en]) are fetched on the draw, or on
+ * load once today's is drawn. The speaker is the shared word-audio button (via slip). GA slip_draw {id, k, n}.
+ * The page holds both languages: hrefs follow body.lang-en. GA home_dash {full, rows, tm, slip}, home_dash_go {to, lv}. */
 (function () {
   var el = document.getElementById('home-dash'), T = window.jpToday;
   if (!el || !T) return;
@@ -165,6 +171,33 @@
         return '<li><span>' + b(TC[n][0], TC[n][1]) + '</span><i><u style="width:' + Math.max(3, Math.round(by[n] * 100 / by[cats[0]])) + '%"></u></i><em>' + dur(by[n]) + '</em></li>'; }).join('') + '</ul>' : '<span></span>') +
         (today || st ? '<button type="button" class="hd-btn" data-ckshare>' + b('分享打卡', 'Share') + '</button>' : '') + '</div>' : '') + '</section>';
   }
+  var SL = null, slWait = null, slNew = false, KIND = { kotowaza: ['谚语', 'Proverb'], yoji: ['四字熟语', 'Four-character idiom'], kanyou: ['惯用表达', 'Set phrase'], hitokoto: ['一句话', 'A word for today'] };
+  var SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  function slipLoad() { return slWait || (slWait = fetch('/quiz/slips.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { SL = d; }).catch(function () { slWait = null; })); }
+  function slipToday() { var st = ls('jp_slip') || {}; return st.d === T.day() && st.id ? st.id : ''; }
+  function slipHtml() {
+    var id = slipToday(), x = id && SL && SL.filter(function (s) { return s[0] === id; })[0];
+    if (id && !SL) slipLoad().then(function () { if (SL) render(); });
+    var h = '<section class="hd-card hd-slip' + (x ? ' on' + (slNew ? ' new' : '') : '') + '"><div class="hd-slip-h"><h2>' + b('每日一签', 'Today’s slip') + '</h2>' + (x ? '<small>' + b(KIND[x[1]][0], KIND[x[1]][1]) + '</small>' : '') + '</div>';
+    if (!x) return h + '<div class="hd-slip-0"><p class="hd-sub">' + b('每天抽一张小纸条：一句谚语、一个惯用表达，或者一句鼓励的话。', 'One paper slip a day: a proverb, a set phrase, or a line of encouragement.') + '</p>' +
+      '<button type="button" class="hd-btn" data-slip="1">' + b('抽一张', 'Draw one') + '</button></div></section>';
+    return h + '<div class="hd-slip-b"><p class="hd-slip-ja" lang="ja"><span>' + esc(x[2]) + '</span><button type="button" class="wa-btn" data-wa="' + esc(x[2]) + '" data-war="' + esc(x[3]) + '" data-wav="slip" aria-label="听读音 / Hear it">' + SPK + '</button></p>' +
+      '<p class="hd-slip-r" lang="ja">' + esc(x[3]) + '</p><p class="hd-slip-m">' + b(esc(x[4]), esc(x[5])) + '</p>' + (x[6] ? '<p class="hd-slip-n">' + b(esc(x[6]), esc(x[7])) + '</p>' : '') + '</div>' +
+      '<p class="hd-slip-f">' + b('明天再来抽下一张', 'Come back tomorrow for the next one') + '</p></section>';
+  }
+  function slipDraw() {
+    slipLoad().then(function () {
+      if (!SL || !SL.length || slipToday()) return render();
+      var st = ls('jp_slip') || {}, seen = (st.seen || []).filter(function (id) { return SL.some(function (s) { return s[0] === id; }); });
+      if (seen.length >= SL.length) seen = [];
+      var left = SL.filter(function (s) { return seen.indexOf(s[0]) < 0; }), x = left[Math.floor(Math.random() * left.length)];
+      seen.push(x[0]);
+      try { localStorage.setItem('jp_slip', JSON.stringify({ d: T.day(), id: x[0], seen: seen })); } catch (e) {}
+      slNew = true; render(); slNew = false;
+      var at = el.querySelector('.hd-slip .wa-btn'); if (at) at.focus({ preventScroll: true });
+      if (window.gaEvent) window.gaEvent('slip_draw', { id: x[0], k: x[1], n: seen.length });
+    });
+  }
   function render() {
     var S = T.state(), L = ls('jp_last_lesson'), W = S.words, has = Object.keys(S.answers).length > 0 || Object.keys(W).some(function (k) { return W[k] && W[k].t > 0; });
     document.documentElement.classList.toggle('has-dash', has);
@@ -175,10 +208,10 @@
     if (has) document.documentElement.setAttribute('data-hlv', R.lv);
     var TD = has ? todayHtml(S, R) : null;
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
-    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + weekHtml(S) + '</div>';
+    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + weekHtml(S) + slipHtml() + '</div>';
     el.hidden = false;
     links();
-    if (!sent && T.ready()) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: (TD ? TD.tos : R.xs.map(function (x) { return x.to; })).join(','), tm: el.querySelector('.hd-time') ? 1 : 0 }); }
+    if (!sent && T.ready()) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: (TD ? TD.tos : R.xs.map(function (x) { return x.to; })).join(','), tm: el.querySelector('.hd-time') ? 1 : 0, slip: !has ? '' : slipToday() ? 1 : 0 }); }
   }
   function links() {
     var dir = document.body.classList.contains('lang-en') ? '/' : '/zh/';
@@ -189,6 +222,7 @@
   if ((ls('jp_acct') || {}).token) window.jpQuizState = { get: T.state, set: function (s) { T.put(s); render(); } };
   new MutationObserver(links).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   el.addEventListener('click', function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
+  el.addEventListener('click', function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });
   el.addEventListener('click', function (e) {
     var x = e.target.closest('a[data-to]');
     if (x && window.gaEvent) window.gaEvent('home_dash_go', { to: x.getAttribute('data-to'), lv: x.getAttribute('data-to') === 'level' ? x.textContent : '' });
@@ -222,7 +256,7 @@
     if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: 'home' });
   });
   addEventListener('pageshow', function (e) { if (e.persisted) render(); });
-  addEventListener('storage', function (e) { if (/^jp_(quiz_v1|today|last_lesson|grammar_checks|time)$/.test(e.key || '')) render(); });
+  addEventListener('storage', function (e) { if (/^jp_(quiz_v1|today|last_lesson|grammar_checks|time|slip)$/.test(e.key || '')) render(); });
   document.addEventListener('jp-time', render);   // the account brought another device's study time
   // The grammar cards due need the card index: after the page itself.
   addEventListener('load', function () { if (!el.hidden) T.load(el.getAttribute('data-ids'), el.getAttribute('data-index')).then(render); });

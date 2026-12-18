@@ -5691,6 +5691,18 @@ ${AI_SCRIPT}
     shards.forEach((d, i) => fs.writeFileSync(path.join(__dirname, "dist", "quiz", "wa", `${i}.json`), JSON.stringify(d), "utf-8"));
     console.log(`  Generated dist/quiz/wa/ (${waN} word clips in 32 files)`);
   }
+  // The home panel's daily slip (site/home-dash.js): questions/slips/slips.json → dist/quiz/slips.json,
+  // rows [id, kind, ja, reading, zh, en, note zh, note en]. Ids are kept in readers' browsers: never reuse one.
+  {
+    const slips = JSON.parse(fs.readFileSync(path.join(__dirname, "questions", "slips", "slips.json"), "utf-8")), ids = new Set();
+    for (const x of slips) {
+      if (!/^[pykh]\d{3}$/.test(x.id) || ids.has(x.id)) throw new Error(`slips.json: bad or repeated id ${x.id}`);
+      if (!["kotowaza", "yoji", "kanyou", "hitokoto"].includes(x.k) || !x.ja || !x.zh || !x.en || !/^[ぁ-んァ-ヶー、]+$/.test(x.r || "") || (x.note && !(x.note.zh && x.note.en))) throw new Error(`slips.json: ${x.id} is incomplete`);
+      ids.add(x.id);
+    }
+    fs.writeFileSync(path.join(__dirname, "dist", "quiz", "slips.json"), JSON.stringify(slips.map((x) => [x.id, x.k, x.ja, x.r, x.zh, x.en].concat(x.note ? [x.note.zh, x.note.en] : []))), "utf-8");
+    console.log(`  Generated dist/quiz/slips.json (${slips.length} slips)`);
+  }
   const pageWords = async (page, items, extra = {}) => {
     await WORDS_LIB.init();
     const key = `page:${page}`, plainJa = (h) => h.replace(/<rt>.*?<\/rt>|<rp>.*?<\/rp>/g, "").replace(/<[^>]+>/g, "");
@@ -9348,6 +9360,23 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-grid { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 1.6rem; }
 .hd-card { padding: 1.1rem 1.25rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); }
 .hd-card h2, .hd-today > h2 { font-size: 1.05rem; margin: 0 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }
+/* 每日一签: closed, a line and the button; drawn, the slip — a paper strip with the phrase in Mincho */
+.hd-slip-h { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .7rem; }
+.hd-slip-h h2 { margin: 0; }
+.hd-slip-h small { font-size: .8rem; color: var(--text-muted); }
+.hd-slip-0 { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 1.5rem; }
+.hd-slip-0 .hd-sub { flex: 1 1 16rem; margin: 0; }
+.hd-slip-b { padding: 1.1rem 1.25rem 1rem; border-radius: var(--radius); background: var(--panel-bg); border-top: 3px double var(--border); border-bottom: 3px double var(--border); text-align: center; }
+.hd-slip-ja { display: flex; align-items: center; justify-content: center; gap: .2rem; margin: 0; font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", serif; font-size: 1.55rem; font-weight: 600; line-height: 1.5; color: var(--text-strong); }
+.hd-slip-ja .wa-btn { flex: none; }
+.hd-slip-r { margin: .15rem 0 0; font-size: .86rem; letter-spacing: .04em; color: var(--text-muted); }
+.hd-slip-m { margin: .8rem 0 0; font-size: 1rem; font-weight: 600; line-height: 1.6; color: var(--text); }
+.hd-slip-n { margin: .3rem auto 0; max-width: 34rem; font-size: .88rem; line-height: 1.65; color: var(--text-muted); }
+.hd-slip-f { margin: .7rem 0 0; font-size: .8rem; text-align: center; color: var(--text-muted); }
+.hd-slip.new .hd-slip-b { animation: hd-slip-in .5s ease-out; transform-origin: top center; }
+@keyframes hd-slip-in { from { opacity: 0; transform: scaleY(.2) translateY(-.4rem); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .hd-slip.new .hd-slip-b { animation: none; } }
+@media (max-width: 600px) { .hd-slip-ja { font-size: 1.3rem; } .hd-slip-b { padding: 1rem .8rem .9rem; } .hd-slip-0 .hd-btn { flex: 1 1 100%; } }
 /* 目标考试: name and date left, the countdown right, the bank's progress and the two actions on one line below */
 .hd-goal { border-color: transparent; background: var(--panel-bg); }
 .hd-goal:has(> .hd-pick) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 2rem; }
