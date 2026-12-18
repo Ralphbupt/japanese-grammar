@@ -100,6 +100,15 @@
   var AT_HOME = false;
   var HOME_CLICK = false;
   app.addEventListener('click', function (e) { if (e.target.closest('[data-act]')) { HOME_CLICK = AT_HOME; AT_HOME = false; } }, true);
+  // Where the reader is, as a hash that reopens it: the language switch loads the other
+  // language's copy of the page (settings-modal.js toggleLang), and until 2026-12-18 that
+  // dropped a reader in the middle of a set onto the page's home (aileen: 就回到了首页了).
+  window.jpQuizWhere = function () {
+    if (MOCK || CARDS || PAST || AT_HOME) return '';
+    if (app.querySelector('.q-progress') && S.session && S.session.i < S.session.ids.length) return '#start=resume';
+    if (app.querySelector('.q-dn')) return '#done';
+    return '';
+  };
   window.jpQuizState = {
     get: function () { return S; },
     set: function (s) {
