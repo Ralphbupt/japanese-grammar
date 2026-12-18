@@ -74,6 +74,7 @@ const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-colu
   progress: '<path d="M6 20v-5"/><path d="M12 20V10"/><path d="M18 20V4"/>',
   exam: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
   tools: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+  discuss: '<path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/>',   // messages-square
 };
 const sbIco = (k) => `<svg class="sb-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SB_ICO[k]}</svg>`;
 const sbTx = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
@@ -3408,9 +3409,11 @@ async function main() {
   // 考试信息 (dates, results, score calculator) has a row of its own: folded in here the owner did not find it.
   const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
   tools.push(`<a class="sb-link" data-nav="tools" data-p="ai-japanese-speaking-prompts" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
-  if (NOTES_SRC) tools.push(`<a class="sb-link" data-nav="discuss" href="${SITE_PATH}discuss/">${sbTx("讨论区", "Discussion")}</a>`);
   sidebarHtml.push(
     ...GUIDE_GROUPS.filter((g) => g.id === "exam").map((g) => `<a class="sb-h sb-top" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbIco("exam")}${sbTx(g.zh, g.en)}</a>`),
+    // 讨论区: a row of its own after the study rows (aileen, 2026-12-19: out of the header, into the
+    // sidebar's secondary part). Inside the folded 学习工具 it would be the board's only way in and unseen.
+    `<a class="sb-h sb-top" data-nav="discuss" data-p="discuss" href="${SITE_PATH}discuss/">${sbIco("discuss")}${sbTx("讨论区", "Discussion")}</a>`,
     `<button type="button" class="sb-h sb-tb" aria-expanded="false" aria-controls="sb-tools">${sbIco("tools")}${sbTx("学习工具", "Guides and tools")}<span class="nav-caret" aria-hidden="true">▸</span></button>
   <div id="sb-tools" hidden>
   ${tools.join("\n  ")}
@@ -9612,6 +9615,20 @@ body.ai-open #tc-ai { border-color: var(--ui); box-shadow: 0 0 0 2px var(--ui-so
   #top-controls .tc-ruby[aria-pressed="true"] { border-color: transparent; background: var(--ui-soft); }
   #top-controls .tc-ruby .ruby-ico { font-size: 16px; }
   #top-controls .tc-ruby .ruby-ico > span { font-size: 9px; margin-bottom: 1px; }
+  /* the language selector: globe, the language the page is in, a chevron; its menu drops under it */
+  #top-controls .tc-langsel { position: relative; display: inline-flex; }
+  #top-controls .tc-lang { gap: .4rem; padding: 0 .65rem; font-weight: 600; white-space: nowrap; }
+  #top-controls .tc-lang svg { flex: none; width: 17px; height: 17px; }
+  #top-controls .tc-lang .tc-chev { width: 13px; height: 13px; opacity: .65; transition: transform var(--transition-fast, .15s); }
+  #top-controls .tc-lang[aria-expanded="true"] { background: var(--ui-soft); }
+  #top-controls .tc-lang[aria-expanded="true"] .tc-chev { transform: rotate(180deg); }
+  .tc-lang-menu { position: absolute; top: calc(100% + .1rem); right: 0; z-index: 5; min-width: 10.5rem; padding: .35rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); box-shadow: var(--shadow-md); }
+  .tc-lang-menu[hidden] { display: none; }
+  .tc-lang-menu button { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; min-height: 2.5rem; padding: 0 .7rem; border: 0; border-radius: var(--radius); background: none; color: var(--text); font: inherit; font-size: .9rem; text-align: left; white-space: nowrap; cursor: pointer; }
+  .tc-lang-menu button:hover, .tc-lang-menu button:focus-visible { background: var(--ui-soft); outline: none; }
+  .tc-lang-menu .tc-check { visibility: hidden; color: var(--ui); }
+  .tc-lang-menu [aria-checked="true"] { font-weight: 600; }
+  .tc-lang-menu [aria-checked="true"] .tc-check { visibility: visible; }
   /* the page no longer leaves room for the floating logo while the sidebar is closed */
   body.sidebar-collapsed #content { padding-top: 2rem; }
   #content h2[id] { scroll-margin-top: .5rem; }

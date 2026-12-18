@@ -51,6 +51,10 @@
   // every change goes through here and repaints both.
   // Lucide line icons, the same set as the sidebar toolbar (assets/icons).
   var SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+  // Lucide: globe, chevron-down, check (the header's language selector)
+  var GLOBE_ICON = SVG + '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>';
+  var CHEV_ICON = '<svg class="tc-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+  var CHECK_ICON = '<svg class="tc-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
   var USER_ICON = SVG + '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>';
   var THEME_ICONS = {
     dark: SVG + '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>',
@@ -72,6 +76,9 @@
     document.querySelectorAll('.js-ruby-toggle').forEach(function (i) { i.checked = !hide; });
     document.querySelectorAll('.js-ruby-btn').forEach(function (b) { b.setAttribute('aria-pressed', hide ? 'false' : 'true'); });
     document.querySelectorAll('.js-lang-btn').forEach(function (b) { b.textContent = en ? '中文' : 'EN'; });
+    // the header's selector names the language the page is in
+    document.querySelectorAll('.js-lang-cur').forEach(function (b) { b.textContent = en ? 'EN' : '中文'; });
+    document.querySelectorAll('#tc-lang-menu [role="menuitemradio"]').forEach(function (b) { b.setAttribute('aria-checked', (b.getAttribute('data-lang') === 'en') === en ? 'true' : 'false'); });
     document.querySelectorAll('.js-lang-set').forEach(function (b) { b.setAttribute('aria-pressed', (b.getAttribute('data-lang') === 'en') === en ? 'true' : 'false'); });
     // Browser chrome follows a chosen theme; auto keeps the per-scheme metas.
     var bg = c === 'auto' ? '' : getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
@@ -169,7 +176,8 @@
       try { if (window.jpQuizWhere) keep = window.jpQuizWhere() || keep; } catch (e) {}
       if (!keep) langPosSave(alt);
       if (window.gaEvent) window.gaEvent('language_toggle', { to: to, keep: keep ? keep.replace(/[=0-9].*$/, '').slice(1) : window.scrollY > 300 ? 'pos' : '' });
-      location.href = alt + keep;
+      // the address's own parameters go along (a thread on the board, a campaign tag)
+      location.href = alt + (location.search || '') + keep;
       return;
     }
     document.body.classList.toggle('lang-en', isEn);
@@ -559,23 +567,23 @@
     var hasSearch = document.getElementById('search-btn');
     var bar = document.createElement('div');
     bar.id = 'top-controls';
+    // The header's right end (aileen, 2026-12-19): search, the furigana button on practice pages, the
+    // language selector, the account — in that order. 讨论 moved to the sidebar (its own row after 考试信息)
+    // and 复习 is the sidebar's 我的; the phone bar keeps both (addWordsToPhoneBar).
+    // Furigana (2026-12-18, the owner: into the settings dialog): the switch is there for every page.
+    // The bar keeps a small button on practice pages only — in the 28 days to 12-17, 433 of 7,136
+    // readers flipped it, two thirds of the 1,696 flips while answering questions.
     bar.innerHTML =
-      // Language first (2026-11-26): 70 readers a week use it, mostly ones who
-      // landed on the other language's copy.
-      '<button type="button" class="tc-pill tc-lang js-lang-btn">EN</button>' +
       (hasSearch ? '<button type="button" class="tc-pill tc-icon" data-proxy="search-btn" aria-label="搜索 / Search" title="搜索 / Search ( / )">' + hasSearch.innerHTML + '</button>' : '') +
-      // Theme (3 readers a day) left the bar on 2026-11-26; it is in the settings dialog.
-      // Ask AI left the bar on 2026-11-26: most questions start from 讲解 next to
-      // a question or example; typing one (≈21 readers a week) is the sidebar's
-      // AI button and the phone bar's.
-      // Furigana (2026-12-18, the owner: into the settings dialog): the switch is there for every page.
-      // The bar keeps a small button on practice pages only — in the 28 days to 12-17, 433 of 7,136
-      // readers flipped it, two thirds of the 1,696 flips while answering questions (off to test
-      // themselves, on to check), 41 readers on lessons.
       (document.getElementById('quiz-app') ? '<button type="button" class="tc-pill tc-icon tc-ruby js-ruby-btn" aria-label="汉字注音 / Furigana" title="汉字注音 / Furigana"><span class="ruby-ico" aria-hidden="true"><span>あ</span>漢</span></button>' : '') +
-      // 生词本 (2026-11-23): the word list's own page, with today's due count.
-      discussLink('tc-pill tc-words tc-disc') +
-      wordsLink('tc-pill tc-words') +
+      // Language: a selector that names the language the page is in (before: a button named after
+      // the other one). Only the languages the site has.
+      '<div class="tc-langsel"><button type="button" class="tc-pill tc-lang" id="tc-lang" aria-haspopup="menu" aria-expanded="false" aria-controls="tc-lang-menu" aria-label="界面语言 / Language" title="界面语言 / Language">' +
+        GLOBE_ICON + '<span class="js-lang-cur">EN</span>' + CHEV_ICON + '</button>' +
+        '<div class="tc-lang-menu" id="tc-lang-menu" role="menu" aria-label="界面语言 / Language" hidden>' +
+          '<button type="button" role="menuitemradio" data-lang="zh" lang="zh-Hans" aria-checked="false"><span>简体中文</span>' + CHECK_ICON + '</button>' +
+          '<button type="button" role="menuitemradio" data-lang="en" lang="en" aria-checked="false"><span>English</span>' + CHECK_ICON + '</button>' +
+        '</div></div>' +
       // Account, and with it everything set once and left alone: share.
       '<button type="button" class="tc-pill tc-icon" id="tc-acct" data-open-settings aria-label="账号与设置 / Account & settings" title="账号与设置 / Account & settings">' + USER_ICON + '</button>';
     document.body.appendChild(bar);
@@ -587,6 +595,33 @@
       });
     });
     wireControls(bar);
+    langMenu(bar);
+  }
+  // The language selector's menu: opens under its button, closes on a choice, a click outside, Esc or Tab;
+  // arrow keys move between the two languages.
+  function langMenu(bar) {
+    var btn = bar.querySelector('#tc-lang'), menu = bar.querySelector('#tc-lang-menu'); if (!btn || !menu) return;
+    var items = [].slice.call(menu.querySelectorAll('[role="menuitemradio"]'));
+    function open(on, focus) {
+      menu.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+      if (on && focus) (menu.querySelector('[aria-checked="true"]') || items[0]).focus();
+    }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); open(menu.hidden, true); });
+    btn.addEventListener('keydown', function (e) { if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); open(true, true); } });
+    menu.addEventListener('click', function (e) {
+      var it = e.target.closest('[role="menuitemradio"]'); if (!it) return;
+      open(false); btn.focus();
+      if ((it.getAttribute('data-lang') === 'en') !== isEnUi()) toggleLang();
+    });
+    menu.addEventListener('keydown', function (e) {
+      var i = items.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); items[(i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length].focus(); }
+      else if (e.key === 'Home' || e.key === 'End') { e.preventDefault(); items[e.key === 'Home' ? 0 : items.length - 1].focus(); }
+      else if (e.key === 'Escape') { e.stopPropagation(); open(false); btn.focus(); }
+      else if (e.key === 'Tab') open(false);
+    });
+    document.addEventListener('click', function (e) { if (!menu.hidden && !(e.target.closest && e.target.closest('.tc-langsel'))) open(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { open(false); btn.focus(); } });
   }
 
   function buildUI() {
