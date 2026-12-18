@@ -735,9 +735,16 @@ a.q-btn { text-decoration: none; }
 .q-explain .q-sec > :first-child { margin-top: 0; }
 .q-sec-h { margin: 0 0 .3rem; font-size: .8rem; font-weight: 600; letter-spacing: .02em; color: var(--text-muted); }
 .q-verdict { margin: 1.3rem 0 .7rem; font-size: 1.12rem; }
-.q-minebox, .q-okbox { margin: .2rem 0 .9rem; padding: .05rem 0 .05rem .85rem; border: 0; border-radius: 0; background: none; border-left: 3px solid color-mix(in srgb, var(--q-bad) 55%, transparent); }
-.q-okbox { border-left-color: color-mix(in srgb, var(--q-ok) 60%, transparent); }
-.q-minebox .q-box-k, .q-okbox .q-box-k { margin: 0 0 .15rem; }
+.q-minebox, .q-okbox { margin: .2rem 0 .9rem; padding: 0; border: 0; border-radius: 0; background: none; color: var(--text); }
+/* aileen, 2026-12-19: a study note, not a system card — the answer's explanation sits on a neutral
+   grey (the text colour at 4.5 % over the page, so it is neutral in every theme), the reader's wrong
+   pick on the page itself; green and red only on the option (number, text, icon). No coloured lines. */
+#quiz-app { --q-note: color-mix(in srgb, var(--text) 4.5%, transparent); }
+.q-okbox { padding: .7rem .95rem .8rem; border-radius: 10px; background: var(--q-note); }
+.q-minebox .q-box-k, .q-okbox .q-box-k { margin: 0 0 .3rem; color: var(--text-muted); }
+.q-box-k .q-st { display: inline-block; width: 1.05em; height: 1.05em; margin: 0 .25em 0 .3em; vertical-align: -.16em; stroke-width: 2.6; }
+.q-box-ok .q-st { color: var(--q-ok); } .q-minebox .q-st { color: var(--q-bad); }
+.q-box-k .q-st + b { margin-left: 0; }
 .q-okbox .q-why { margin: .2rem 0 0; }
 .q-sent { margin: 0 0 .7rem; padding: 0; border: 0; border-radius: 0; background: none; }
 .q-sent .q-full { margin-top: 0 !important; }
@@ -753,15 +760,18 @@ a.q-btn { text-decoration: none; }
 .q-rdq { margin: 0 0 .7rem; }
 .q-sec-h .q-para { margin-left: .6em; font-weight: 400; letter-spacing: 0; }
 .q-sec-why > .q-okbox:last-child { margin-bottom: 0; }
-.q-para { display: inline-block; margin-right: .45em; padding: 0 .55em; border: 1px solid color-mix(in srgb, var(--q-ok) 55%, transparent); border-radius: 99px; font-size: .78em; line-height: 1.6; color: var(--q-ok); white-space: nowrap; vertical-align: .08em; }
+.q-para { display: inline-block; margin-right: .45em; padding: 0 .55em; border: 1px solid var(--border); border-radius: 99px; font-size: .78em; line-height: 1.6; color: var(--text-muted); white-space: nowrap; vertical-align: .08em; }
 .q-optall { list-style: none; margin: .2rem 0 .8rem; padding: 0; }
-.q-optall li { margin: 0; padding: .45rem 0 .45rem .85rem; border-left: 3px solid var(--border); }
-.q-optall li + li { margin-top: .45rem; }
-.q-optall li.q-o-ok { border-left-color: color-mix(in srgb, var(--q-ok) 60%, transparent); }
-.q-optall li.q-o-mine { border-left-color: color-mix(in srgb, var(--q-bad) 55%, transparent); }
-.q-optall li > div { margin-top: .1rem; color: var(--text-muted); }
+.q-optall li { margin: 0; padding: .5rem .95rem; border-radius: 10px; }
+.q-optall li + li { margin-top: .3rem; }
+.q-optall li.q-o-ok { background: var(--q-note); }
+.q-optall li.q-o-ok > b { color: var(--q-ok); }
+.q-optall li.q-o-mine > b { color: var(--q-bad); }
+.q-optall .q-st { display: inline-block; width: 1em; height: 1em; margin-right: .3em; vertical-align: -.14em; stroke-width: 2.6; }
+.q-optall li > div { margin-top: .15rem; }
+.q-optall li.q-o-ok .q-st { color: var(--q-ok); } .q-optall li.q-o-mine .q-st { color: var(--q-bad); }
 .q-otag { margin-left: .6em; font-size: .78em; font-weight: 600; white-space: nowrap; }
-.q-otag-ok { color: var(--q-ok); } .q-otag-bad { color: var(--q-bad); }
+.q-otag { font-weight: 400; color: var(--text-muted); }
 /* What to do with the question: AI (the one filled button), break-down, then note / share / save at the right. */
 .q-acts { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: .85rem 0 .2rem; border-top: 1px solid var(--border); }
 .q-acts .q-act { padding: .42em .95em; font-size: .9rem; }
@@ -777,7 +787,8 @@ a.q-btn { text-decoration: none; }
 @media (max-width: 768px) {
   .q-card > .q-feedback > .q-next, .q-sub > .q-feedback > .q-next { margin: 1rem -1rem -.6rem; padding: .6rem 1rem calc(.6rem + var(--sab, env(safe-area-inset-bottom, 0px))); background: var(--bg); border-radius: 0; }
   .q-explain .q-sent, .q-explain .q-point { padding: 0; }
-  .q-minebox, .q-okbox { padding: .05rem 0 .05rem .7rem; }
+  .q-okbox { padding: .6rem .75rem .7rem; }
+  .q-optall li { padding: .45rem .75rem; }
   .q-acts-r { margin-left: 0; }
 }
 /* The result page lists the whole set; a link to everything answered sits under its buttons. */
