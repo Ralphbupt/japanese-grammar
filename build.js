@@ -2174,9 +2174,11 @@ const KANA_CSS = `
 .kana-sheet{display:flex;gap:1.2rem;align-items:center;margin:1rem 0;scroll-margin-top:5rem}
 .kana-sheet img{display:block;width:210px;height:auto;border:1px solid var(--border);border-radius:6px;background:#fff}
 .kana-sheet figcaption{flex:1;min-width:0}
-.ks-btn{display:inline-block;padding:.45rem 1rem;border-radius:8px;background:var(--ui);color:var(--ui-on)!important;text-decoration:none;font-weight:600;margin-right:.8rem}
+.ks-btn{display:inline-block;padding:.45rem 1rem;border-radius:8px;background:var(--ui);color:var(--ui-on)!important;text-decoration:none;font-weight:600}
 .kana-sheet figcaption a{white-space:nowrap}
-@media (max-width:520px){.kana-sheet{gap:.9rem}.kana-sheet img{width:130px}}
+.kana-sheet figcaption p:last-child{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem}
+@media (max-width:520px){.kana-sheet{gap:.9rem}.kana-sheet img{width:130px}.ks-btn{padding:.45rem .7rem}}
+@media (max-width:350px){.kana-sheet img{width:96px}}
 .kc-card-row td{padding:0!important}
 /* The card lines up with the kana cells, not with the row labels; on a narrow screen it needs the whole width. */
 .kana-chart{container-type:inline-size}
