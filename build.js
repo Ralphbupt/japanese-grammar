@@ -3818,6 +3818,18 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   var lvb = sidebar.querySelector('.sb-lvb'), lvs = document.getElementById('sb-lvs');
   function openLv(on) { lvs.hidden = !on; lvb.setAttribute('aria-expanded', on ? 'true' : 'false'); }
   lvb.addEventListener('click', function () { openLv(lvs.hidden); });
+  // Wide screens have a header across the page (CSS, from 769px): the level selector sits in it, after the
+  // logo, and its list drops down; phones keep it at the top of the drawer. The node itself is moved, so
+  // everything bound to it goes along.
+  var lvl = sidebar.querySelector('.sb-lvl'), lvHome = lvl.parentNode, lvNext = lvl.nextSibling, navTools = sidebar.querySelector('.nav-tools'), wideMq = window.matchMedia('(min-width: 769px)');
+  function placeLv() {
+    if (wideMq.matches) navTools.insertBefore(lvl, navTools.querySelector('.nav-tool-extra')); else lvHome.insertBefore(lvl, lvNext);
+    openLv(false);
+  }
+  placeLv();
+  if (wideMq.addEventListener) wideMq.addEventListener('change', placeLv); else if (wideMq.addListener) wideMq.addListener(placeLv);
+  document.addEventListener('click', function (e) { if (!lvs.hidden && !(e.target.closest && e.target.closest('.sb-lvl'))) openLv(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lvs.hidden) { openLv(false); lvb.focus(); } });
   function showLv(lv) {
     sidebar.querySelectorAll('.sb-panel').forEach(function (p) { p.classList.toggle('on', p.getAttribute('data-level') === lv); });
     sidebar.querySelectorAll('.sb-tabs button').forEach(function (b) {
@@ -9565,8 +9577,54 @@ body:not(:has(#quiz-app)) .m-btn.js-ruby-btn { display: none; }
 body.ai-open #tc-ai { border-color: var(--ui); box-shadow: 0 0 0 2px var(--ui-soft); }
 @media (min-width: 769px) { .nav-tool-extra { display: none; } }
 @media (max-width: 768px) { #top-controls { display: none; } }
-/* The mock test's sticky bar (timer, 答题卡, 暂停) stops below the floating top controls, which would cover its buttons */
-@media (min-width: 769px) { html .q-mockbar { top: calc(3.7rem + var(--sat)); } }
+/* The frame on a wide screen (aileen, 2026-12-18): a header across the whole page with room of its own —
+   sidebar button, logo and level selector at the left (the sidebar's .nav-tools row, which is position:
+   fixed already), search / language / furigana / discussion / account at the right (#top-controls, no
+   longer a floating capsule over the text). The sidebar and the page both start below it; nothing is laid
+   over the text. Before this the controls floated over the top right corner and each page left room by
+   hand. Phones keep their own top bar (#m-bar). Pages without the sidebar are untouched. */
+@media (min-width: 769px) {
+  :root { --head-h: calc(60px + var(--sat)); }
+  html { scroll-padding-top: calc(var(--head-h) + .5rem); }
+  body:has(#sidebar) { padding-top: var(--head-h); }
+  /* below the sidebar (z 100): its .nav-tools row, which is the header's left end, lives in that layer */
+  body:has(#sidebar)::before { content: ""; position: fixed; top: 0; left: 0; right: 0; z-index: 95; height: var(--head-h); box-sizing: border-box; background: var(--bg); border-bottom: 1px solid var(--border); }
+  #sidebar { top: var(--head-h); }
+  #sidebar .nav-scroll { padding-top: .5rem; }
+  #sidebar .nav-tools, #sidebar.collapsed .nav-tools, #sidebar:not(.collapsed) .nav-tools { width: auto; height: var(--head-h); padding: var(--sat) .5rem 0 calc(.75rem + var(--sal)); gap: .25rem; background: none; border-bottom: 0; transition: none; }
+  #sidebar #menu-toggle { background: transparent; box-shadow: none; }
+  #sidebar #menu-toggle:hover { background: var(--sidebar-hover-bg); }
+  #sidebar .nav-header, #sidebar.collapsed .nav-header, html.pg-scrolled #sidebar.collapsed .nav-header { margin: 0 .6rem 0 .35rem; color: var(--text-strong); opacity: 1; visibility: visible; pointer-events: auto; }
+  /* the level selector in the header: one button, its list dropping down */
+  #sidebar .nav-tools .sb-lvl { position: relative; margin: 0 0 0 .4rem; border-radius: var(--radius); background: none; box-shadow: none; }
+  #sidebar .nav-tools .sb-lvb { gap: .5rem; width: auto; min-height: 2.5rem; padding: 0 .7rem 0 .8rem; border: 1px solid var(--border); border-radius: var(--radius); white-space: nowrap; }
+  #sidebar .nav-tools .sb-lvb:hover, #sidebar .nav-tools .sb-lvb[aria-expanded="true"] { border-color: var(--ui); }
+  #sidebar .nav-tools .sb-lvb small { display: none; }
+  #sidebar .nav-tools .sb-lvb b { font-size: .95rem; }
+  #sidebar .nav-tools .sb-tabs { position: absolute; top: calc(100% + .4rem); left: 0; min-width: 12.5rem; padding: .35rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); box-shadow: var(--shadow-md); }
+  #sidebar .nav-tools .sb-tabs button { padding: .5rem .6rem; font-size: .9rem; white-space: nowrap; }
+  /* the right end: plain buttons in the header, not a capsule */
+  #top-controls { top: 0; right: calc(1rem + var(--sar)); height: var(--head-h); box-sizing: border-box; padding: var(--sat) 0 0; gap: .25rem; border: 0; border-radius: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+  #top-controls .tc-pill { display: inline-flex; align-items: center; min-height: 2.5rem; box-sizing: border-box; border-color: transparent; background: none; font-size: .86rem; }
+  #top-controls .tc-pill:hover { border-color: transparent; background: var(--ui-soft); }
+  #top-controls .tc-icon { min-width: 2.5rem; justify-content: center; }
+  #top-controls .tc-ruby[aria-pressed="true"] { border-color: transparent; background: var(--ui-soft); }
+  #top-controls .tc-ruby .ruby-ico { font-size: 16px; }
+  #top-controls .tc-ruby .ruby-ico > span { font-size: 9px; margin-bottom: 1px; }
+  /* the page no longer leaves room for the floating logo while the sidebar is closed */
+  body.sidebar-collapsed #content { padding-top: 2rem; }
+  #content h2[id] { scroll-margin-top: .5rem; }
+  /* bars that stick while the page scrolls stop under the header */
+  html .q-mockbar, html .ar-bar { top: var(--head-h); }
+  html .q-mgrid > .q-sheet, html .q-mgrid > .q-sheet[hidden] { top: calc(var(--head-h) + 4.4rem); }
+  html .sp-bar { top: calc(var(--head-h) + 8px); }
+}
+/* between a tablet and a small laptop both ends are short of room: the level shows as its code, the links as icons */
+@media (min-width: 769px) and (max-width: 940px) {
+  #sidebar .nav-tools .sb-lvb b span, #top-controls .tc-words-l { display: none; }
+  #sidebar .nav-header, #sidebar.collapsed .nav-header, html.pg-scrolled #sidebar.collapsed .nav-header { margin-right: .2rem; }
+  #top-controls { right: calc(.5rem + var(--sar)); gap: 0; }
+}
 
 /* Settings modal */
 #settings-overlay { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,.45); display: flex; align-items: flex-start; justify-content: center; padding: max(10vh, calc(1rem + var(--sat))) calc(1rem + var(--sar)) calc(1rem + var(--sab)) calc(1rem + var(--sal)); }
