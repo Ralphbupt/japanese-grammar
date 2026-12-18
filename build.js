@@ -3821,9 +3821,10 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // Wide screens have a header across the page (CSS, from 769px): the level selector sits in it, after the
   // logo, and its list drops down; phones keep it at the top of the drawer. The node itself is moved, so
   // everything bound to it goes along.
-  var lvl = sidebar.querySelector('.sb-lvl'), lvHome = lvl.parentNode, lvNext = lvl.nextSibling, navTools = sidebar.querySelector('.nav-tools'), wideMq = window.matchMedia('(min-width: 769px)');
+  // (names of their own: this script uses lvl for the page's level further down)
+  var lvBox = sidebar.querySelector('.sb-lvl'), lvHome = lvBox.parentNode, lvNext = lvBox.nextSibling, navTools = sidebar.querySelector('.nav-tools'), wideMq = window.matchMedia('(min-width: 769px)');
   function placeLv() {
-    if (wideMq.matches) navTools.insertBefore(lvl, navTools.querySelector('.nav-tool-extra')); else lvHome.insertBefore(lvl, lvNext);
+    if (wideMq.matches) navTools.insertBefore(lvBox, navTools.querySelector('.nav-tool-extra')); else lvHome.insertBefore(lvBox, lvNext);
     openLv(false);
   }
   placeLv();
