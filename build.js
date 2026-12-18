@@ -2835,7 +2835,7 @@ const AR_CSS = `
 .ar-end{margin:1.6rem 0 0;padding-top:1.1rem;border-top:1px solid var(--border)}.ar-end h3{font-size:1.05rem;margin:0 0 .5rem}.ar-v{list-style:none;margin:0 0 1.2rem;padding:0;columns:2;column-gap:2rem}.ar-v li{display:flex;align-items:center;gap:.6rem;break-inside:avoid;margin:0;padding:.25rem 0;line-height:1.7}.ar-v li>span{flex:none}.ar-v li>span+span{flex:1;min-width:0;color:var(--text-muted);font-size:.92rem;line-height:1.5}.ar-wb{flex:none;width:2.1rem;height:2.1rem;border:1px solid var(--ui);border-radius:50%;background:none;color:var(--ui);font-size:1rem;line-height:1;padding:0;cursor:pointer}.ar-wb.on{background:var(--ui-soft);border-color:transparent}.ar-wall{float:right;font:inherit;font-size:.85rem;font-weight:400;border:1px solid var(--border);border-radius:99px;background:var(--card-bg);color:var(--ui);padding:.25rem .8rem;cursor:pointer}.ar-wall:disabled{color:var(--text-muted);cursor:default}
 .ar-h{font-size:1.05rem;font-weight:700;margin:1.4rem 0 .3rem;padding:0 .5rem}.ar-qz{margin:0 0 1.4rem;padding-left:1.4rem}.ar-qz li{margin:.5rem 0;line-height:1.8}.ar-qz button{border:0;background:none;color:var(--link);font:inherit;font-size:.9rem;cursor:pointer;padding:0 0 0 .5rem}.ar-qz b:not([hidden]){display:block;font-weight:600;color:var(--ui)}
 .ar-go{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;align-items:center}.ar-go button{font:inherit;font-weight:600;border:0;border-radius:10px;background:var(--ui);color:var(--ui-on);padding:.65rem 1.3rem;cursor:pointer}
-@media (min-width:769px){.ar-bar{top:calc(3.7rem + var(--sat))}}@media (max-width:768px){.ar-bar{transition:top var(--transition-slow)}html:not(.mbar-hidden) .ar-bar{top:calc(48px + var(--sat))}html.mbar-hidden .ar-bar{top:var(--sat)}.ar-v{columns:1}.ar-p{padding:.4rem 0;grid-template-columns:1.7rem 1fr;gap:0 .3rem}.ar-p .ar-b{width:1.7rem}.ar-bar{gap:.35rem}.ar-bar button,.ar-bar select{font-size:.84rem;padding:.35rem .6rem}.ar-bar .ar-play{min-width:5.2rem}.ar-bar select{width:4.2rem}.ar-listen .ar-time{display:none}.ar-listen .ar-bar{gap:.3rem}.ar-listen .ar-bar button,.ar-listen .ar-bar select{font-size:.8rem;padding:.35rem .5rem}.ar-listen .ar-bar .ar-play{min-width:4.6rem}.ar-listen .ar-bar select{width:3.7rem}}@media (max-width:380px){.ar-bar .ar-time{display:none}}`;
+@media (min-width:769px){.ar-bar{top:calc(3.7rem + var(--sat))}}@media (max-width:768px){.ar-bar{transition:top var(--transition-slow)}html:not(.mbar-hidden) .ar-bar{top:calc(var(--mbar-h, 48px) + var(--sat))}html.mbar-hidden .ar-bar{top:var(--sat)}.ar-v{columns:1}.ar-p{padding:.4rem 0;grid-template-columns:1.7rem 1fr;gap:0 .3rem}.ar-p .ar-b{width:1.7rem}.ar-bar{gap:.35rem}.ar-bar button,.ar-bar select{font-size:.84rem;padding:.35rem .6rem}.ar-bar .ar-play{min-width:5.2rem}.ar-bar select{width:4.2rem}.ar-listen .ar-time{display:none}.ar-listen .ar-bar{gap:.3rem}.ar-listen .ar-bar button,.ar-listen .ar-bar select{font-size:.8rem;padding:.35rem .5rem}.ar-listen .ar-bar .ar-play{min-width:4.6rem}.ar-listen .ar-bar select{width:3.7rem}}@media (max-width:380px){.ar-bar .ar-time{display:none}}`;
 const ORIG = (k, code) => { const o = require("./build-words.js").origin(k); return o ? [o[code]] : []; };
 const LESSON_WORDS = (() => {
   const lib = require("./build-words.js"), crypto = require("crypto"), todo = {};
@@ -3715,11 +3715,15 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     <p>© ${new Date().getFullYear()} <a href="https://jpnotes.dev/">jpnotes.dev</a> · <span class="lang-zh">内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans" rel="license">CC BY-NC 4.0</a> 授权，转载请注明出处 jpnotes.dev，禁止商用</span><span class="lang-en">Content licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a> — credit jpnotes.dev, non-commercial use only</span> · <a href="https://github.com/Ralphbupt" target="_blank">GitHub</a> · <a href="https://liko.page/" target="_blank" rel="author">liko.page</a></p>
   </footer>
   <script src="${SITE_PATH}feedback.js?v=${FEEDBACK_JS_HASH}" defer></script>`;
-  // Phones: a top bar (☰ stays the sidebar's own button, at its left end) with
-  // search / AI / account & settings (which holds share), so they don't hide inside the sidebar.
-  const mobileBarHtml = `<div id="m-bar"><a id="m-title" href="${SITE_PATH}"></a>
+  // Phones: a top bar (☰ stays the sidebar's own button, at its left end). Since 2026-12-19 (aileen's page-frame
+  // note, its phone part): logo, the level (its own small menu), then search, the furigana button on practice
+  // pages and the account — nothing else. The page's title, 讨论 and 复习 left the bar (the drawer has both
+  // links), the AI button is in the open drawer's top row.
+  const mobileBarHtml = `<div id="m-bar"><a id="m-logo" data-nav="logo" href="${SITE_PATH}" aria-label="jpnotes"><span class="seal-mark" aria-hidden="true" lang="ja">合格</span><span class="m-logo-t">jpnotes</span></a>
+    <div id="m-lv"><button type="button" id="m-lvb" aria-expanded="false" aria-controls="m-lvs" aria-label="当前级别 / Your level"><b>N5</b><span class="nav-caret" aria-hidden="true">▾</span></button>
+    <div id="m-lvs" hidden>${HOME_PICK_LV.map(([L, zh, , en]) => `<button type="button" data-lv="${L}" aria-pressed="false"><b>${L}</b> <span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></button>`).join("")}</div></div>
+    <span class="m-sp"></span>
     <button type="button" class="m-btn" data-m="search" aria-label="搜索 / Search">${ICON_SEARCH}</button>
-    <button type="button" class="m-btn" data-m="ai" aria-label="问 AI / Ask AI" hidden>${ICON_CHAT}</button>
     <button type="button" class="m-btn js-ruby-btn" aria-label="汉字注音 / Furigana"><span class="ruby-ico" aria-hidden="true"><span>あ</span>漢</span></button>
     <button type="button" class="m-btn" data-m="settings" aria-label="账号与设置 / Account & settings">${ICON_USER}</button>
   </div>`;
@@ -3863,6 +3867,8 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   try { pick = localStorage.getItem('jp_sb_lv'); lastLv = (JSON.parse(localStorage.getItem('jp_up') || 'null') || {}).lv; } catch (e) {}
   if (!LV.test(pick || '')) pick = null;
   var lvb = sidebar.querySelector('.sb-lvb'), lvs = document.getElementById('sb-lvs');
+  // the phone bar's own level button and menu (they stand before the sidebar in the page); lvVia = picked there
+  var mlvb = document.getElementById('m-lvb'), mlvs = document.getElementById('m-lvs'), lvVia = '';
   function openLv(on) { lvs.hidden = !on; lvb.setAttribute('aria-expanded', on ? 'true' : 'false'); }
   lvb.addEventListener('click', function () { openLv(lvs.hidden); });
   // Wide screens have a header across the page (CSS, from 769px): the level selector sits in it, after the
@@ -3885,6 +3891,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       if (on) lvb.querySelector('b').innerHTML = b.innerHTML.replace(/<\\/?b>/g, '');
     });
+    if (mlvb) { mlvb.querySelector('b').textContent = lv; mlvs.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lv') === lv ? 'true' : 'false'); }); }
   }
   if (!LV.test(lastLv || '')) lastLv = null;
   var curLevel = pageLv || pick || lastLv;
@@ -3895,10 +3902,10 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     var lv = b.getAttribute('data-lv');
     curLevel = lv; showLv(lv);
     try { localStorage.setItem('jp_sb_lv', lv); } catch (x) {}
-    openLv(false); lvb.focus();
+    openLv(false); if (!lvVia) lvb.focus();
     // The home page's panel follows the level (home-dash.js).
     try { window.dispatchEvent(new CustomEvent('jp-lv')); } catch (x) {}
-    if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: pageLv || '' });
+    if (window.gaEvent) window.gaEvent('sb_level', lvVia ? { lv: lv, from: pageLv || '', via: lvVia } : { lv: lv, from: pageLv || '' });
   });
   // A level picked on the page itself (the home page's 换一个级别) moves the sidebar too.
   window.addEventListener('jp-lv', function () { var v = null; try { v = localStorage.getItem('jp_sb_lv'); } catch (x) {} if (LV.test(v || '') && v !== curLevel && !pageLv) { curLevel = v; showLv(v); } });
@@ -4013,27 +4020,43 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // buttons, and it slides away while scrolling down.
   var mbar = document.getElementById('m-bar');
   if (mbar) {
-    var mt = document.getElementById('m-title'), head = sidebar.querySelector('.nav-header a');
-    var lvl = activeWrap && activeWrap.getAttribute('data-level');
-    if (item) {
-      // Only this page's language: the item holds a lang-zh and a lang-en span.
-      var fl = document.documentElement.getAttribute('data-force-lang');
-      var span = fl && item.querySelector('.lang-' + fl);
-      var label = (span || item).textContent.replace(/\\s+/g, ' ').trim().replace(/^(\\d+)(?=\\S)/, '$1 ');
-      mt.textContent = (lvl && /^N[1-5]$/.test(lvl) && label.indexOf(lvl) !== 0 ? lvl + ' · ' : '') + label;
-      var over = (lvl && sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]')) || (activeWrap && activeWrap.querySelector('a[href]'));
-      mt.href = over && over.pathname !== location.pathname ? over.getAttribute('href') : (head ? head.getAttribute('href') : mt.href);
-    } else if (head) { mt.innerHTML = head.innerHTML; mt.href = head.getAttribute('href'); }
-    // The AI script tag comes later in the page than this one.
-    document.addEventListener('DOMContentLoaded', function () {
-      if (document.querySelector('script[src*="ai-assistant.js"]') && document.getElementById('ai-btn')) mbar.querySelector('[data-m="ai"]').hidden = false;
-    });
+    var mlogo = document.getElementById('m-logo'), head = sidebar.querySelector('.nav-header a');
+    if (mlogo && head) mlogo.href = head.getAttribute('href');
+    // The level: its own small menu. A pick goes through the sidebar's level button (state, the home panel,
+    // counting), then the drawer opens on that level's pages — unless the page itself follows the level
+    // (the returning reader's home), where the choice already shows.
+    var openMlv = function (on) { mlvs.hidden = !on; mlvb.setAttribute('aria-expanded', on ? 'true' : 'false'); };
+    if (mlvb) {
+      mlvb.addEventListener('click', function () { openMlv(mlvs.hidden); });
+      mlvs.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-lv]'), to = b && sidebar.querySelector('.sb-tabs button[data-lv="' + b.getAttribute('data-lv') + '"]');
+        if (!to) return;
+        openMlv(false);
+        lvVia = 'mbar'; to.click(); lvVia = '';
+        var H = document.documentElement;
+        if (!(H.classList.contains('has-dash') && H.hasAttribute('data-hlv')) && sidebar.classList.contains('collapsed') && toggle) {
+          toggle.click();
+          var sc = sidebar.querySelector('.nav-scroll'); if (sc) sc.scrollTop = 0;   // from its top: the level's name, then its pages
+        }
+      });
+      document.addEventListener('click', function (e) { if (!mlvs.hidden && !(e.target.closest && e.target.closest('#m-lv'))) openMlv(false); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !mlvs.hidden) { openMlv(false); mlvb.focus(); } });
+    }
+    // 问 AI is in the open drawer's top row on phones: close the drawer first (its history entry), then open the panel.
+    var aiB = document.getElementById('ai-btn');
+    if (aiB) aiB.addEventListener('click', function (e) {
+      if (!phone.matches || sidebar.classList.contains('collapsed')) return;
+      e.stopImmediatePropagation();
+      var go = function () { aiB.click(); };
+      if (history.state && history.state.sb) { window.addEventListener('popstate', function once() { window.removeEventListener('popstate', once); setTimeout(go, 0); }); history.back(); }
+      else { setOpen(false); go(); }
+    }, true);
     mbar.addEventListener('click', function (e) {
       var b = e.target.closest('[data-m]');
       if (!b) return;
       var m = b.getAttribute('data-m');
       if (m === 'share') { e.stopPropagation(); if (window.jpShare) window.jpShare({ src: 'mbar', anchor: b }); return; }
-      var target = document.getElementById({ search: 'search-btn', ai: 'ai-btn', settings: 'settings-btn' }[m]);
+      var target = document.getElementById({ search: 'search-btn', settings: 'settings-btn' }[m]);
       if (target) target.click();
     });
     var lastY = window.scrollY;
@@ -4042,6 +4065,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       if (Math.abs(dy) < 6) return;
       lastY = y;
       var hide = phone.matches && dy > 0 && y > 120 && sidebar.classList.contains('collapsed') && !document.body.classList.contains('ai-open');
+      if (hide && mlvs && !mlvs.hidden) openMlv(false);
       document.documentElement.classList.toggle('mbar-hidden', hide);
     }, { passive: true });
   }
@@ -8657,7 +8681,7 @@ input:focus-visible, summary:focus-visible {
   flex-direction: row;
   align-items: center;
   flex-shrink: 0;
-  height: calc(48px + var(--sat));
+  height: calc(var(--mbar-h, 48px) + var(--sat));
   padding: calc(4px + var(--sat)) 4px 4px calc(4px + var(--sal));
   width: var(--sidebar-w);
   box-sizing: border-box;
@@ -8728,7 +8752,7 @@ body:not(.has-ai) .nav-tool-ai {
 }
 #sidebar .nav-scroll {
   flex: 1; overflow-y: auto; overflow-x: hidden;
-  padding: calc(48px + var(--sat)) 0 var(--sab) var(--sal);
+  padding: calc(var(--mbar-h, 48px) + var(--sat)) 0 var(--sab) var(--sal);
 }
 #sidebar.collapsed {
   width: 0;
@@ -8749,12 +8773,7 @@ body:not(.has-ai) .nav-tool-ai {
 html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden; pointer-events: none; }
 @media (max-width: 768px) {
   #sidebar.collapsed .nav-header { display: none; }
-  /* Home: the top bar's title is the logo, in what six buttons leave of the row. */
-  #m-title:has(.seal-mark) { display: flex; align-items: center; }
-  #m-title .seal-mark { flex: none; margin-right: .3rem; }
-  #m-title .logo-tld { display: none; }
 }
-@media (max-width: 380px) { #m-title .seal-mark { display: none; } }
 /* Accordion level header (a <button> spanning the row) */
 .nav-group {
   display: flex; align-items: center; justify-content: space-between; gap: .5rem;
@@ -9236,32 +9255,56 @@ summary:hover { color: var(--link); }
 /* Mobile: sidebar expands as overlay; content stays full width. */
 #sb-backdrop, #m-bar { display: none; }
 @media (max-width: 768px) {
+  /* The phone bar (2026-12-19): 52px; ☰ (the sidebar's own button, laid over its left end), logo, level,
+     then search / furigana on practice pages / account at the right. Every target is 44px. */
+  :root { --mbar-h: 52px; }
   #m-bar {
-    display: flex; align-items: center; gap: 2px;
-    position: fixed; top: 0; left: 0; right: 0; height: calc(48px + var(--sat)); z-index: 90;
-    padding: calc(4px + var(--sat)) calc(6px + var(--sar)) 4px calc(54px + var(--sal)); background: var(--bg); border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 0;
+    position: fixed; top: 0; left: 0; right: 0; height: calc(var(--mbar-h) + var(--sat)); z-index: 90; box-sizing: border-box;
+    padding: var(--sat) calc(4px + var(--sar)) 0 calc(50px + var(--sal)); background: var(--bg); border-bottom: 1px solid var(--border);
     transition: transform var(--transition-slow);
   }
-  #m-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-strong); font-size: .78rem; font-weight: 700; text-decoration: none; }
-  .m-btn { display: flex; align-items: center; justify-content: center; flex: none; width: 38px; height: 40px; padding: 0; border: 0; border-radius: var(--radius-sm); background: none; color: var(--text-muted); cursor: pointer; }
+  #m-logo { display: flex; align-items: center; flex: none; min-height: 44px; padding: 0 .35rem 0 .15rem; color: var(--text-strong); font-size: 1.02rem; font-weight: 700; letter-spacing: -.01em; text-decoration: none; }
+  #m-logo .seal-mark { flex: none; margin-right: .4rem; }
+  #m-lv { position: relative; flex: none; margin-left: .2rem; }
+  #m-lvb { position: relative; display: flex; align-items: center; gap: .3rem; height: 34px; padding: 0 .5rem 0 .65rem; border: 1px solid var(--border); border-radius: var(--radius); background: none; color: var(--text-strong); font: inherit; font-size: .9rem; line-height: 1; cursor: pointer; }
+  #m-lvb::before { content: ""; position: absolute; inset: -5px -2px; }
+  #m-lvb .nav-caret { font-size: .72rem; color: var(--text-muted); transition: transform var(--transition-fast, .15s); }
+  #m-lvb[aria-expanded="true"] { border-color: var(--ui); }
+  #m-lvb[aria-expanded="true"] .nav-caret { transform: rotate(180deg); }
+  #m-lvs { position: absolute; top: calc(100% + .55rem); left: 0; min-width: 11.5rem; padding: .35rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); box-shadow: var(--shadow-md); }
+  #m-lvs[hidden] { display: none; }
+  #m-lvs button { display: block; width: 100%; min-height: 44px; padding: 0 .7rem; border: 0; border-radius: var(--radius); background: none; color: var(--text); font: inherit; font-size: .92rem; text-align: left; white-space: nowrap; cursor: pointer; }
+  #m-lvs button b { display: inline-block; min-width: 1.9rem; }
+  #m-lvs [aria-pressed="true"] { color: var(--ui); background: var(--ui-soft); }
+  .m-sp { flex: 1; min-width: 0; }
+  .m-btn { display: flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; padding: 0; border: 0; border-radius: var(--radius-sm); background: none; color: var(--text-muted); cursor: pointer; }
   .m-btn[hidden] { display: none; }
-  .m-btn svg { width: 20px; height: 20px; }
+  .m-btn svg { width: 21px; height: 21px; }
   .m-btn:active { background: var(--chip-bg); }
-  body.ai-open .m-btn[data-m="ai"] { color: var(--ui); }
   /* ☰ sits in the bar's left end: flat, and slides away with it. */
   #sidebar.collapsed #menu-toggle { background: transparent; box-shadow: none; }
-  .nav-tools { transition: width var(--transition-slow), transform var(--transition-slow); }
+  #sidebar #menu-toggle { width: 44px; height: 44px; }
+  .nav-tools { padding: var(--sat) 4px 0 calc(4px + var(--sal)); transition: width var(--transition-slow), transform var(--transition-slow); }
+  #sidebar.collapsed .nav-tools { width: calc(52px + var(--sal)); }
   .nav-tool-extra { display: none !important; }
+  /* the open drawer's top row: ☰, the logo, and 问 AI at its right end on pages that have the panel */
+  body.has-ai #sidebar:not(.collapsed) .nav-tool-ai { display: flex !important; width: 44px; height: 44px; max-width: none; margin-left: auto; }
+  #sidebar .nav-header .logo-tld { display: none; }
   html.mbar-hidden #m-bar, html.mbar-hidden #sidebar.collapsed .nav-tools { transform: translateY(-100%); }
   html .q-mockbar { transition: top var(--transition-slow); }
-  html:not(.mbar-hidden) .q-mockbar { top: calc(48px + var(--sat)); }
+  html:not(.mbar-hidden) .q-mockbar { top: calc(var(--mbar-h) + var(--sat)); }
   html.mbar-hidden .q-mockbar { top: var(--sat); }
   #sidebar:not(.collapsed) {
     box-shadow: 2px 0 16px rgba(0,0,0,.25);
   }
   body:not(.sidebar-collapsed) #sb-backdrop { display: block; position: fixed; inset: 0; z-index: 99; background: rgba(0,0,0,.35); }
   html.sb-lock, html.sb-lock body { overflow: hidden; }
-  #content { margin-left: 0 !important; margin-right: 0; padding: calc(3.5rem + var(--sat)) max(1rem, var(--sar)) calc(4rem + var(--sab)) max(1rem, var(--sal)); }
+  #content { margin-left: 0 !important; margin-right: 0; padding: calc(var(--mbar-h) + .5rem + var(--sat)) max(1rem, var(--sar)) calc(4rem + var(--sab)) max(1rem, var(--sal)); }
+}
+/* a narrow phone: the logo is its seal alone — below 380px on practice pages, which have a third button */
+@media (max-width: 379px) { body:has(#quiz-app) #m-logo .m-logo-t { display: none; } body:has(#quiz-app) #m-logo .seal-mark { margin-right: 0; } }
+@media (max-width: 349px) { #m-logo .m-logo-t { display: none; } #m-logo .seal-mark { margin-right: 0; }
 }
 
 /* Home page landing layout (no lesson articles inlined).
@@ -9641,12 +9684,6 @@ ${darkRules('html.theme-dark')}
   cursor: pointer; line-height: 1.2;
 }
 .tc-pill:hover { border-color: var(--ui); }
-/* 生词本 entry (settings-modal.js wordsLink): icon + label; the phone bar shows the icon only */
-a.tc-words { display: inline-flex; align-items: center; gap: .3rem; text-decoration: none; color: inherit; }
-/* 复习 is in the open sidebar too (我的 → 错题复习): the top bar has it only while the sidebar is closed. */
-@media (min-width: 769px) { body:not(.sidebar-collapsed) #top-controls .tc-words:not(.tc-disc) { display: none; } }
-.m-words { text-decoration: none; }
-.m-words .tc-words-l { display: none; }
 .tc-pill input { margin: 0 .3rem 0 0; vertical-align: -1px; }
 .tc-icon { padding: .38rem .55rem; display: inline-flex; align-items: center; }
 .tc-icon svg, #settings-box .js-theme-btn svg { width: 17px; height: 17px; display: block; }
@@ -9761,7 +9798,7 @@ body.ai-open #tc-ai { border-color: var(--ui); box-shadow: 0 0 0 2px var(--ui-so
 }
 /* between a tablet and a small laptop both ends are short of room: the level shows as its code, the links as icons */
 @media (min-width: 769px) and (max-width: 940px) {
-  #sidebar .nav-tools .sb-lvb b span, #top-controls .tc-words-l { display: none; }
+  #sidebar .nav-tools .sb-lvb b span { display: none; }
   #sidebar .nav-header, #sidebar.collapsed .nav-header, html.pg-scrolled #sidebar.collapsed .nav-header { margin-right: .2rem; }
   #top-controls { right: calc(.5rem + var(--sar)); gap: 0; }
 }

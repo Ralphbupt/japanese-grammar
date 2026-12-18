@@ -532,44 +532,14 @@
   window.jpShare = jpShare;
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeShare(); });
 
-  // The 复习 / Review entry (top bar + phone bar): /words/ in the page's language,
-  // which tabs over to the grammar cards. Named for what both pages are for
-  // (owner, 2026-11-23: not 生词本 any more). No count badge (no red dot).
-  var BOOK_ICON = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>';
-  // The home page holds both languages (its <html lang> stays en): both labels, the page's CSS shows one.
-  function barLabel(zh, en) {
-    var f = document.documentElement.getAttribute('data-force-lang');
-    if (f) return f === 'zh' ? zh : en;
-    return '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>';
-  }
-  function wordsLink(cls) {
-    var zh = (document.documentElement.lang || '').indexOf('zh') === 0;
-    var tip = zh ? '复习：错题、生词本和语法卡' : 'Review: mistakes, word list and grammar cards';
-    return '<a class="' + cls + '" href="' + (zh ? '/zh/' : '/') + 'review/" aria-label="' + tip + '" title="' + tip + '">' + BOOK_ICON +
-      '<span class="tc-words-l">' + barLabel('复习', 'Review') + '</span></a>';
-  }
-  // 讨论区 (2026-11-26): the board where readers start threads (/discuss/).
-  var DISC_ICON = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>';
-  function discussLink(cls) {
-    var zh = (document.documentElement.lang || '').indexOf('zh') === 0;
-    var tip = zh ? '讨论区：提问、交流' : 'Discussion: ask and talk';
-    return '<a class="' + cls + '" href="' + (zh ? '/zh/' : '/') + 'discuss/" aria-label="' + tip + '" title="' + tip + '">' + DISC_ICON +
-      '<span class="tc-words-l">' + barLabel('讨论', 'Forum') + '</span></a>';
-  }
-  function addWordsToPhoneBar() {
-    var mb = document.getElementById('m-bar'), st = mb && mb.querySelector('[data-m="settings"]');
-    if (!st || mb.querySelector('.m-words')) return;
-    st.insertAdjacentHTML('beforebegin', discussLink('m-btn m-words m-disc') + wordsLink('m-btn m-words'));
-  }
   function buildTopBar() {
-    addWordsToPhoneBar();
     if (document.getElementById('top-controls')) return;
     var hasSearch = document.getElementById('search-btn');
     var bar = document.createElement('div');
     bar.id = 'top-controls';
     // The header's right end (aileen, 2026-12-19): search, the furigana button on practice pages, the
     // language selector, the account — in that order. 讨论 moved to the sidebar (its own row after 考试信息)
-    // and 复习 is the sidebar's 我的; the phone bar keeps both (addWordsToPhoneBar).
+    // and 复习 is the sidebar's 我的; the phone bar dropped both the same day (build.js, #m-bar).
     // Furigana (2026-12-18, the owner: into the settings dialog): the switch is there for every page.
     // The bar keeps a small button on practice pages only — in the 28 days to 12-17, 433 of 7,136
     // readers flipped it, two thirds of the 1,696 flips while answering questions.
