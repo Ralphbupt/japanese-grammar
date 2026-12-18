@@ -9221,6 +9221,9 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-grid { margin-bottom: 1.6rem; }
 .hd-grid .hd-go { display: flex; flex-direction: column; }
 @media (max-width: 820px) { .hd-grid { grid-template-columns: minmax(0, 1fr); gap: .8rem; } }
+/* Phones (aileen and the owner, 2026-12-18: 手机上要显示得更少，复习放最前面): what is due today comes first, the
+   question about the exam last; the order on a wide screen stays. */
+@media (max-width: 768px) { .hd-grid .hd-rev.hd-due { order: -1; } .hd-grid .hd-goal.hd-ask { order: 9; } }
 @media (max-width: 768px) { #home-dash { padding-top: .8rem; } #home-dash h1 { font-size: 1.4rem; margin-bottom: .8rem; } .hd-card { padding: 1rem; } .hd-go a, .hd-go a.hd-first { gap: .6rem; padding: .8rem; } .hd-go a b { font-size: .98rem; } .hd-go a.hd-first i { padding: .45rem .75rem; } }
 .home-hero {
   display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); grid-template-areas: "copy note" "actions note"; grid-template-rows: auto 1fr; gap: 0 2.6rem; align-items: start;

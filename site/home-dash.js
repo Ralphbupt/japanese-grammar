@@ -33,6 +33,7 @@
   function goalHtml(S) {
     var g = goal(S), h = '<section class="hd-card hd-goal">', btn = function (k, v, on, x) { return '<button type="button" data-' + k + '="' + v + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + x + '</button>'; };
     if (!g || picking) {
+      if (!g) h = h.replace('hd-goal', 'hd-goal hd-ask');   // phones: the question goes under the cards
       return h + '<h2>' + b('目标考试：你要考哪一级？', 'Your exam: which level are you taking?') + '</h2><div class="hd-pick">' +
         LV.map(function (l) { return btn('glv', l, g && g.lv === l, l); }).join('') +
         (g ? '<hr>' + nextEx().map(function (k) { return btn('gex', k, g.ex === k, exName(k)); }).join('') + '<button type="button" class="hd-x" data-goff="1">' + b('不设目标', 'No exam') + '</button><button type="button" class="hd-x" data-gok="1">' + b('好了', 'Done') + '</button>' : '') + '</div></section>';
@@ -81,7 +82,7 @@
     }).join('') + '</ul>' + '</section>';
   }
   function reviewHtml() {
-    var D = T.due(), P = T.plan(), R = P && T.left(P), n = D.w.length + D.g.length + D.q.length, h = '<section class="hd-card"><h2>' + b('今日复习', 'Today’s review') + '</h2>';
+    var D = T.due(), P = T.plan(), R = P && T.left(P), n = D.w.length + D.g.length + D.q.length, h = '<section class="hd-card hd-rev' + ((P ? T.size(R) : n) ? ' hd-due' : '') + '"><h2>' + b('今日复习', 'Today’s review') + '</h2>';
     var parts = function (w, g, q) {
       return '<p class="hd-n">' + [[w, '生词', 'word'], [g, '语法卡', 'card'], [q, '错题', 'mistake']].filter(function (x) { return x[0]; }).map(function (x) { return '<span><b>' + x[0] + '</b> ' + b(x[1], x[2] + (x[0] === 1 ? '' : 's')) + '</span>'; }).join('') + '</p>';
     };
