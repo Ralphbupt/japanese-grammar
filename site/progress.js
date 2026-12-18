@@ -131,7 +131,7 @@
         timeHtml() +
         blocks.map(function (b) { return b.h; }).join('') +
         (idle.length ? '<p class="wb-muted">' + t('还没开始的级别：', 'Levels not started: ') + idle.map(function (L) { return '<a href="' + base + L + '/" data-to="idle">' + L + '</a>'; }).join(' · ') + '</p>' : '') +
-        '<p class="wb-muted pg-note">' + t('正确率按每项最近 ' + RECENT + ' 次作答算，猜对的不算对（做完一组题时结果页上的正确率，是这一组里选对的比例，猜对也算在内）。模拟题只数整套交卷的，只做其中一部分的另外写明。', 'Accuracy is over your last ' + RECENT + ' answers in each skill; lucky guesses don’t count (the figure on a finished set’s result page is the share you picked right, guesses included). A mock test counts once the whole paper is handed in; one taken in part is named separately.') +
+        '<p class="wb-muted pg-note">' + t('正确率按每项最近 ' + RECENT + ' 次作答算，猜对的不算对，做完一组题的结果页也一样。模拟题只数整套交卷的，只做其中一部分的另外写明。', 'Accuracy is over your last ' + RECENT + ' answers in each skill; lucky guesses don’t count, on a finished set’s result page neither. A mock test counts once the whole paper is handed in; one taken in part is named separately.') +
         (json('jp_acct').token ? '' : t('记录保存在这个浏览器里，登录后手机和电脑会同步。', ' It is kept in this browser; sign in to have it on all your devices.')) + '</p>';
     }
     app.innerHTML = html;

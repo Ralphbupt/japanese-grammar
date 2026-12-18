@@ -945,11 +945,14 @@ body.quiz-busy .q-head-sync { display: none; }
 .q-rs-list { margin: .5rem 0 0; }
 .q-rs-list li { padding: 1rem 0; scroll-margin-top: .6rem; }
 .q-rs-list li:last-child { border-bottom: 0; }
-.q-rs-list[data-f="bad"] li[data-ok="1"], .q-rs-list[data-f="ok"] li[data-ok="0"] { display: none; }
+.q-rs-list[data-f="bad"] li:not([data-ok="0"]), .q-rs-list[data-f="ok"] li:not([data-ok="1"]), .q-rs-list[data-f="g"] li:not([data-ok="g"]) { display: none; }
 .q-rs-qh { display: flex; flex-wrap: wrap; align-items: center; gap: .15em .55em; font-size: .9rem; }
 .q-rs-st { display: inline-flex; }
 .q-rs-st .q-st { width: 1.15em; height: 1.15em; }
 .q-rs-okt { color: var(--q-ok); font-weight: 600; }
+.q-rs-okt.q-rs-gt { color: var(--text-muted); }
+/* a right pick marked as a guess: neither green nor red, it does not count as right */
+.q-st-g { display: inline-flex; align-items: center; justify-content: center; font-weight: 700; font-size: .95em; line-height: 1; color: var(--text-muted); }
 .q-rs-list .q-sumstem { margin-top: .3rem; overflow-wrap: anywhere; }
 .q-rs-cmp { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .5rem 1rem; align-items: baseline; margin: .6rem 0 0; padding: .7rem .95rem; border-radius: 10px; background: var(--q-note); }
 .q-rs-cmp > div { display: contents; }

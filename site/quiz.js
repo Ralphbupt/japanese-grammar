@@ -2087,18 +2087,22 @@
   function summary() {
     view(false);
     var s = S.session, res = s.res;
-    var ok = res.filter(function (r) { return r.ok; }).length;
-    var mins = Math.round(res.reduce(function (a, r) { return a + r.ms; }, 0) / 60000);
+    // Right = picked right and not marked as a guess, here as everywhere else (recent accuracy, the analysis,
+    // /progress/, the review schedule). Until 2026-12-19 this page alone counted a guess as right; the owner
+    // decided on one rule. `picked` (any right pick) is what GA and the experiments' hook have always been sent.
+    var picked = res.filter(function (r) { return r.ok; }).length;
+    var ok = res.filter(function (r) { return r.ok && !r.g; }).length;
     var bad = res.filter(function (r) { return !r.ok || r.g; });
-    track('quiz_finish', { kind: s.kind, score: ok, size: res.length, level: LEVEL, resumed: s.resumed ? 1 : 0 });
+    track('quiz_finish', { kind: s.kind, score: picked, g: picked - ok, size: res.length, level: LEVEL, resumed: s.resumed ? 1 : 0 });
     var chal = s.kind === 'chal';
     // The result-page experiments (another set, sign-in card) aren't for the daily challenge.
-    if (!chal) hook('quizFinish', JSON.stringify({ kind: s.kind, ok: ok, size: res.length, level: LEVEL }));
+    if (!chal) hook('quizFinish', JSON.stringify({ kind: s.kind, ok: picked, size: res.length, level: LEVEL }));
     if (chal) chalSave(s.label, res.map(function (r) { return r.ok && !r.g ? 1 : 0; }));
     // 2026-12-19 (aileen's Session Summary spec): no card around the whole page any more. The
     // result card (ring, counts, time, a mark per question, the next step), the sign-in card for
     // a signed-out reader, the set's questions with a filter, the way to everything answered.
-    var total = res.length, pct = Math.round(ok / total * 100), wrong = total - ok, gN = res.filter(function (r) { return r.ok && r.g; }).length;
+    var total = res.length, pct = Math.round(ok / total * 100), gN = picked - ok, wrong = total - picked;
+    var ICO_G = '<span class="q-st q-st-g" aria-hidden="true">?</span>', mk = function (r) { return r.ok ? (r.g ? ICO_G : ICO_OK) : ICO_NO; }, cl = function (r) { return r.ok ? (r.g ? 'q-rs-gs' : 'q-rs-ok') : 'q-rs-bad'; };
     var nm = function (r) { return r.ok ? (r.g ? t('猜对', 'Guessed right') : t('答对', 'Right')) : t('答错', 'Wrong'); };
     var h = '<div class="q-rs"><div class="q-top"><button class="q-link" data-act="home">‹ ' + backTx() + '</button></div>' +
       '<section class="q-card q-summary q-rs-card">';
@@ -2108,11 +2112,11 @@
         (shareBtn() ? '<button class="q-rs-share" data-act="share" aria-label="' + t('分享成绩', 'Share my score') + '" data-tip="' + t('分享成绩', 'Share my score') + '">' + ICO_SHARE + '</button>' : '') + '</div>' +
         '<div class="q-rs-over">' + rsRing(pct) + '<dl class="q-rs-nums">' +
         '<div><dt>' + t('题目', 'Questions') + '</dt><dd>' + total + '</dd></div>' +
-        '<div class="q-rs-ok"><dt>' + ICO_OK + t('答对', 'Right') + '</dt><dd>' + ok + (gN ? ' <small class="q-rs-g">' + t('含猜对 ' + gN, gN + ' guessed') + '</small>' : '') + '</dd></div>' +
+        '<div class="q-rs-ok"><dt>' + ICO_OK + t('答对', 'Right') + '</dt><dd>' + ok + (gN ? ' <small class="q-rs-g">' + t('另猜对 ' + gN + '，不算对', '+ ' + gN + ' guessed, not counted') + '</small>' : '') + '</dd></div>' +
         '<div class="q-rs-bad"><dt>' + ICO_NO + t('答错', 'Wrong') + '</dt><dd>' + wrong + '</dd></div>' +
         '<div><dt>' + t('用时', 'Time') + '</dt><dd class="q-rs-time">' + rsTime(res.reduce(function (a, r) { return a + (r.ms || 0); }, 0)) + '</dd></div></dl></div>' +
         '<ol class="q-rs-marks" aria-label="' + t('每题的结果', 'Each question') + '">' + res.map(function (r, i) {
-          return '<li><button class="q-rs-m ' + (r.ok ? 'q-rs-ok' : 'q-rs-bad') + '" data-act="rs-jump" data-k="' + (i + 1) + '" aria-label="' + t('第 ' + (i + 1) + ' 题：', 'Question ' + (i + 1) + ': ') + nm(r) + '"><span>' + (i + 1) + '</span>' + (r.ok ? ICO_OK : ICO_NO) + '</button></li>';
+          return '<li><button class="q-rs-m ' + cl(r) + '" data-act="rs-jump" data-k="' + (i + 1) + '" aria-label="' + t('第 ' + (i + 1) + ' 题：', 'Question ' + (i + 1) + ': ') + nm(r) + '"><span>' + (i + 1) + '</span>' + mk(r) + '</button></li>';
         }).join('') + '</ol>';
       // One line of advice from the share right, and the grammar point missed most often.
       var cnt = {}; bad.forEach(function (r) { var ref = (Q[r.id].refs || [])[0]; if (ref) cnt[ref] = (cnt[ref] || 0) + 1; });
@@ -2132,12 +2136,12 @@
     // "the ones I just did" and found nothing).
     var fb = function (k, label, n) { return '<button class="q-btn q-filter-btn" data-act="rs-f" data-k="' + k + '" aria-pressed="' + (k === 'all') + '"' + (n ? '' : ' disabled') + '>' + label + ' <span class="q-muted">' + n + '</span></button>'; };
     h += '<section class="q-card q-rs-rev"><div class="q-rs-revh"><h2>' + t('本组题目回顾', 'This set’s questions') + '</h2>' +
-      '<div class="q-filter" role="group" aria-label="' + t('筛选', 'Filter') + '">' + fb('all', t('全部', 'All'), total) + fb('bad', t('错题', 'Missed'), wrong) + fb('ok', t('答对', 'Right'), ok) + '</div></div>' +
+      '<div class="q-filter" role="group" aria-label="' + t('筛选', 'Filter') + '">' + fb('all', t('全部', 'All'), total) + fb('bad', t('错题', 'Missed'), wrong) + (gN ? fb('g', t('猜对', 'Guessed'), gN) : '') + fb('ok', t('答对', 'Right'), ok) + '</div></div>' +
       '<ul class="q-sumlist q-sum-all q-rs-list" data-f="all">' + res.map(function (r, i) {
       var q = Q[r.id], miss = !r.ok, star = q.type === 'narabe' ? '★ ' : '';
-      return '<li data-ok="' + (miss ? 0 : 1) + '" id="q-rs-' + (i + 1) + '">' +
-        '<div class="q-rs-qh"><span class="q-rs-st ' + (miss ? 'q-rs-bad' : 'q-rs-ok') + '">' + (miss ? ICO_NO : ICO_OK) + '</span><b>' + t('第 ' + (i + 1) + ' 题', 'Question ' + (i + 1)) + '</b><span class="q-muted">' + esc(bi(D.types[q.type])) + '</span>' +
-        (miss ? whyTag((whyRecord(r.id) || {}).y) : '<span class="q-rs-okt">' + nm(r) + '</span>') + '</div>' +
+      return '<li data-ok="' + (miss ? 0 : r.g ? 'g' : 1) + '" id="q-rs-' + (i + 1) + '">' +
+        '<div class="q-rs-qh"><span class="q-rs-st ' + cl(r) + '">' + mk(r) + '</span><b>' + t('第 ' + (i + 1) + ' 题', 'Question ' + (i + 1)) + '</b><span class="q-muted">' + esc(bi(D.types[q.type])) + '</span>' +
+        (miss ? whyTag((whyRecord(r.id) || {}).y) : '<span class="q-rs-okt' + (r.g ? ' q-rs-gt' : '') + '">' + nm(r) + '</span>') + '</div>' +
         '<div class="q-sumstem" lang="ja">' + sumLabel(q) + '</div>' +
         (miss ? '<dl class="q-rs-cmp"><div><dt>' + t('正确答案', 'Correct answer') + '</dt><dd class="q-rs-right" lang="ja">' + star + q.options[q.answer] + okjOf(q, q.answer) + '</dd></div>' +
           '<div><dt>' + t('你的答案', 'Your answer') + '</dt><dd class="q-rs-mine"' + (r.c == null ? '>' + t('不会', 'Didn’t know') : ' lang="ja">' + star + q.options[r.c] + okjOf(q, r.c)) + '</dd></div></dl>' : '') +
@@ -3509,7 +3513,7 @@
       else done(false);
     }
     else if (act === 'rs-f' || act === 'rs-jump') {
-      // The result's list: 全部 / 错题 / 答对 only hides rows; a mark in the result card goes to its question.
+      // The result's list: 全部 / 错题 / 猜对 / 答对 only hides rows; a mark in the result card goes to its question.
       var rl = app.querySelector('.q-rs-list'); if (!rl) return;
       var f = act === 'rs-f' ? el.getAttribute('data-k') : 'all';
       rl.setAttribute('data-f', f);
