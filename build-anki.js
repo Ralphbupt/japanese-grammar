@@ -813,6 +813,7 @@ ${cardCellsEn}
   var prefs = loadPrefs();
   var isEn = ('isEn' in prefs) ? prefs.isEn : !/^zh/i.test(navigator.language || '');
   if (isEn) document.body.classList.add('lang-en');
+  document.documentElement.lang = isEn ? 'en' : 'zh-CN';   // both languages are in the page: say which one shows
 })();
 // GA4, same property as the main site. The gtag stub queues events into
 // dataLayer immediately, so download clicks fired before the (deferred)

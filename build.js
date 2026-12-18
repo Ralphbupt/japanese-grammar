@@ -412,6 +412,10 @@ const APP_PREFS_JS = `(function(){
   var forced = document.documentElement.getAttribute('data-force-lang');  // /zh/ pages
   var isEn = forced ? forced === 'en' : ('isEn' in prefs) ? prefs.isEn : !/^zh/i.test(navigator.language || '');
   if (isEn) document.body.classList.add('lang-en');
+  // A page that carries both languages (the home page) says which one is showing: scripts that ask
+  // the page's language (notes, the install card, the check-in picture) and browser extensions
+  // read <html lang>, which the file gives as "en".
+  if (!forced) document.documentElement.lang = isEn ? 'en' : 'zh-CN';
 })();`;
 
 // Progress card on the home page and the level overviews: where the reader

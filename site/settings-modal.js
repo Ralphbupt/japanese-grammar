@@ -181,6 +181,7 @@
       return;
     }
     document.body.classList.toggle('lang-en', isEn);
+    document.documentElement.lang = isEn ? 'en' : 'zh-CN';   // a two-language page: <html lang> follows the switch
     sync();
     // The home page's SPA script translates the active lesson's headings.
     document.dispatchEvent(new CustomEvent('jpnotes:lang', { detail: { isEn: isEn } }));
