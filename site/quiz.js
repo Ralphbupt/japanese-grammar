@@ -2032,6 +2032,7 @@
     S.session = null; save();
     app._last = { kind: s.kind, label: s.label, bad: bad.map(function (r) { return r.id; }) };
     app.innerHTML = h;
+    toTop();   // the last question's 看结果 is pressed at the bottom of a long answer area: start the result at its score
   }
 
   // Signed in: the latest progress from the account first (at most 1.5 s), so a set
