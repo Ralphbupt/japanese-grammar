@@ -1485,13 +1485,6 @@
   // top: after a wrong answer the bar sits right under the verdict and asks
   // about the reader's own pick (A/B aiq, launched 2026-11-19: readers asking
   // the AI among those answering 4.9 % → 29 %); `top` is that question.
-  function aiBtn(act, ok, top) {
-    if (!window.jpAI) return '';
-    act = act || 'ai';
-    return '<div class="q-ai' + (top ? ' q-ai-top' : '') + '"><span class="q-ai-hint">' + (top ? esc(top) : ok ? t('还有不明白的地方？', 'Still unclear?') : t('还没懂为什么错？AI 针对你选的选项讲，可以追问', 'Not sure why yours is wrong? AI explains your pick; ask follow-ups')) + '</span>' +
-      '<span class="q-ai-btns"><button class="q-btn q-ai-main" data-act="' + act + '">' + ICO_BOT + ' ' + (top ? t('问 AI', 'Ask AI') : t('AI 讲解', 'Explain with AI')) + '</button>' +
-      '<button class="q-btn" data-act="' + act + '" data-mode="parse">' + t('拆解句子', 'Break down the sentence') + '</button></span></div>';
-  }
   function plainJa(html) {
     var d = document.createElement('div');
     d.innerHTML = String(html || '').replace(/<br\s*\/?>/g, '\n').replace(/<<([^<>]+)>>/g, '「$1」');
@@ -1579,6 +1572,49 @@
     feedback(q, choice, ok);
   }
 
+  // Why — the reader's own pick, the answer, the other options (a reading question: its own parts) —
+  // and the finished sentence. One block for the practice answer area and the mock test's review.
+  // miss = the 为什么错了 row, if any.
+  function whySecs(q, choice, ok, miss) {
+    var sent = (kjHtml(q) || stemSent(q)) + trLine(q);
+    var rows = q.type === 'narabe' ? [] : q.wrong.map(function (w, i) { return w ? { i: i, w: w } : null; }).filter(Boolean);
+    var mineRow = rows.filter(function (r) { return r.i === choice; })[0];
+    var optB = function (i) { return '<b lang="ja">' + (i + 1) + ' ' + q.options[i] + okjOf(q, i) + '</b>'; };
+    // A reading question has its own layout (aileen, 2026-12-18: "没有选项分析", "没有阅读理解的精髓"; her six
+    // parts): the verdict · 题目解析 (the question in the reader's language, the answer, the reasoning) ·
+    // 原文定位 (the evidence, with the paragraph it stands in) · 选项分析 (every option, open) · 相关知识.
+    // No 阅读技巧 part: the only tip there is belongs to the kind of question, the same sentence under every one.
+    var rd = !!q.passage && !isCk(q) && q.type !== 'bunshou', trq = rd && bi(q.tr), pn = rd ? paraOf(q) : 0;
+    var h = '<div class="q-sec q-sec-why">';
+    if (rd) {
+      var ev = '', rest = [];
+      String(bi(q.why) || '').split('\n').forEach(function (l) { var m = !ev && l.match(/^\s*(?:依据|Evidence)[：:]\s*(.+)$/); if (m) ev = m[1]; else if (l.trim()) rest.push(l); });
+      h += '<div class="q-sec-h">' + t('题目解析', 'The question') + '</div>' + (trq && typeof trq === 'string' ? '<p class="q-rdq">' + esc(trq) + '</p>' : '') +
+        '<div class="q-okbox"><div class="q-box-k q-box-ok">' + t('正确答案 ', 'The answer: ') + optB(q.answer) + '</div>' + whyHtml(rest.join('\n')) + '</div></div>';
+      if (ev) h += '<div class="q-sec"><div class="q-sec-h">' + t('原文定位', 'In the text') + (pn ? '<span class="q-para">' + t('第 ' + pn + ' 段', 'Paragraph ' + pn) + '</span>' : '') + '</div><p class="q-rdq" lang="ja">' + ex(ev) + '</p></div>';
+      h += '<div class="q-sec"><div class="q-sec-h">' + t('选项分析', 'Each option') + '</div><ul class="q-wrong q-optall">' + q.options.map(function (o, i) {
+          var w = q.wrong[i], tag = i === q.answer ? '<span class="q-otag q-otag-ok">' + t('正确', 'Correct') + '</span>' : i === choice ? '<span class="q-otag q-otag-bad">' + t('你选的', 'Your pick') + '</span>' : '';
+          return '<li class="' + (i === q.answer ? 'q-o-ok' : i === choice ? 'q-o-mine' : '') + '">' + optB(i) + tag + (w ? '<div>' + ex(w) + '</div>' : '') + '</li>';
+        }).join('') + '</ul>';
+      rows = []; mineRow = null;
+    }
+    var mineI = rd ? (choice != null && choice !== q.answer ? choice : -1) : mineRow ? mineRow.i : -1;
+    if (mineRow) h += '<div class="q-minebox"><div class="q-box-k">' + t('你选的 ', 'Your pick: ') + optB(mineRow.i) + '</div><div>' + ex(mineRow.w) + '</div></div>';
+    if (!rd) h += '<div class="q-okbox"><div class="q-box-k q-box-ok">' + (q.type === 'narabe' ? t('为什么这样排', 'Why this order') : t('为什么是 ', 'Why it’s ') + optB(q.answer)) + '</div>' + whyHtml(q.why) + '</div>';
+    rows = rows.filter(function (r) { return r !== mineRow; });
+    // The other options folded, one tap to open (A/B fold, launched 2026-11-24).
+    if (rows.length) h += '<details class="fd"><summary>' + (mineRow ? t('另外两个选项', 'The other options') : t('其他选项为什么不对', 'Why the others don’t work')).replace('另外两个', rows.length === 2 ? '另外两个' : '其他') + '</summary><ul class="q-wrong">' + rows.map(function (r) { return '<li>' + optB(r.i) + ' — ' + ex(r.w) + '</li>'; }).join('') + '</ul></details>';
+    h += (miss || '') + '</div>';
+    if (sent && !rd) h += '<div class="q-sec"><div class="q-sec-h">' + t('句子', 'The sentence') + '</div><div class="q-sent">' + sent + '</div></div>';
+    return { h: h, rd: rd, mineI: mineI };
+  }
+  // 问 AI and 拆解句子, as the first buttons of the row under an explanation (act 'ai', or 'm-ai' + the question's id in a mock review).
+  function aiActs(act, k, ok, mineI) {
+    if (!window.jpAI) return '';
+    var at = ' data-act="' + act + '"' + (k ? ' data-k="' + k + '"' : '');
+    return '<button class="q-btn q-act q-act-ai"' + at + '>' + ICO_BOT + ' ' + (ok ? t('AI 讲解', 'Explain with AI') : mineI >= 0 ? t('问 AI：为什么不能选 ' + (mineI + 1), 'Ask AI: why not ' + (mineI + 1) + '?') : t('问 AI：为什么选这个', 'Ask AI: why this answer?')) + '</button>' +
+      '<button class="q-btn q-act"' + at + ' data-mode="parse">' + t('拆解句子', 'Break down the sentence') + '</button>';
+  }
   function feedback(q, choice, ok) {
     var opts = root().querySelectorAll('.q-opt');
     for (var i = 0; i < opts.length; i++) {
@@ -1635,42 +1671,12 @@
     // are told apart by rules and space, not by backgrounds.
     // Vocabulary questions carry no finished sentence in their data (only its translation):
     // build it from the stem, so the Japanese stands above the Chinese (aileen, 2026-12-18).
-    var sent = (kjHtml(q) || stemSent(q)) + trLine(q);
-    var rows = q.type === 'narabe' ? [] : q.wrong.map(function (w, i) { return w ? { i: i, w: w } : null; }).filter(Boolean);
-    var mineRow = rows.filter(function (r) { return r.i === choice; })[0];
-    var optB = function (i) { return '<b lang="ja">' + (i + 1) + ' ' + q.options[i] + okjOf(q, i) + '</b>'; };
-    // A reading question has its own layout (aileen, 2026-12-18: "没有选项分析", "没有阅读理解的精髓"; her six
-    // parts): the verdict · 题目解析 (the question in the reader's language, the answer, the reasoning) ·
-    // 原文定位 (the evidence, with the paragraph it stands in) · 选项分析 (every option, open) · 相关知识.
-    // No 阅读技巧 part: the only tip there is belongs to the kind of question, the same sentence under every one.
-    var rd = !!q.passage && !isCk(q) && q.type !== 'bunshou', trq = rd && bi(q.tr), pn = rd ? paraOf(q) : 0;
-    h += '<div class="q-explain"><div class="q-sec q-sec-why">';
-    if (rd) {
-      var ev = '', rest = [];
-      String(bi(q.why) || '').split('\n').forEach(function (l) { var m = !ev && l.match(/^\s*(?:依据|Evidence)[：:]\s*(.+)$/); if (m) ev = m[1]; else if (l.trim()) rest.push(l); });
-      h += '<div class="q-sec-h">' + t('题目解析', 'The question') + '</div>' + (trq && typeof trq === 'string' ? '<p class="q-rdq">' + esc(trq) + '</p>' : '') +
-        '<div class="q-okbox"><div class="q-box-k q-box-ok">' + t('正确答案 ', 'The answer: ') + optB(q.answer) + '</div>' + whyHtml(rest.join('\n')) + '</div></div>';
-      if (ev) h += '<div class="q-sec"><div class="q-sec-h">' + t('原文定位', 'In the text') + (pn ? '<span class="q-para">' + t('第 ' + pn + ' 段', 'Paragraph ' + pn) + '</span>' : '') + '</div><p class="q-rdq" lang="ja">' + ex(ev) + '</p></div>';
-      h += '<div class="q-sec"><div class="q-sec-h">' + t('选项分析', 'Each option') + '</div><ul class="q-wrong q-optall">' + q.options.map(function (o, i) {
-          var w = q.wrong[i], tag = i === q.answer ? '<span class="q-otag q-otag-ok">' + t('正确', 'Correct') + '</span>' : i === choice ? '<span class="q-otag q-otag-bad">' + t('你选的', 'Your pick') + '</span>' : '';
-          return '<li class="' + (i === q.answer ? 'q-o-ok' : i === choice ? 'q-o-mine' : '') + '">' + optB(i) + tag + (w ? '<div>' + ex(w) + '</div>' : '') + '</li>';
-        }).join('') + '</ul>';
-      rows = []; mineRow = null;
-    }
-    var mineI = rd ? (choice != null && choice !== q.answer ? choice : -1) : mineRow ? mineRow.i : -1;
-    if (mineRow) h += '<div class="q-minebox"><div class="q-box-k">' + t('你选的 ', 'Your pick: ') + optB(mineRow.i) + '</div><div>' + ex(mineRow.w) + '</div></div>';
-    if (!rd) h += '<div class="q-okbox"><div class="q-box-k q-box-ok">' + (q.type === 'narabe' ? t('为什么这样排', 'Why this order') : t('为什么是 ', 'Why it’s ') + optB(q.answer)) + '</div>' + whyHtml(q.why) + '</div>';
-    rows = rows.filter(function (r) { return r !== mineRow; });
-    // The other options folded, one tap to open (A/B fold, launched 2026-11-24).
-    if (rows.length) h += '<details class="fd"><summary>' + (mineRow ? t('另外两个选项', 'The other options') : t('其他选项为什么不对', 'Why the others don’t work')).replace('另外两个', rows.length === 2 ? '另外两个' : '其他') + '</summary><ul class="q-wrong">' + rows.map(function (r) { return '<li>' + optB(r.i) + ' — ' + ex(r.w) + '</li>'; }).join('') + '</ul></details>';
-    if (!ok) h += missWhy(q, wy);
-    h += '</div>';
-    if (sent && !rd) h += '<div class="q-sec"><div class="q-sec-h">' + t('句子', 'The sentence') + '</div><div class="q-sent">' + sent + '</div></div>';
+    var W = whySecs(q, choice, ok, ok ? '' : missWhy(q, wy)), rd = W.rd, mineI = W.mineI;
+    h += '<div class="q-explain">' + W.h;
     var more = wordsHtml(q) + (!left.length ? wholeHtml(q, D.passages) + passageWords(q) : '') + pointsHtml(q);
     if (more) h += '<div class="q-sec">' + (rd ? '<div class="q-sec-h">' + t('相关知识', 'Words and the text') + '</div>' : '') + more + '</div>';
     // One row of actions: the AI first (for a miss it names the reader's pick), then note / share / save.
-    var ai = !window.jpAI ? '' : '<button class="q-btn q-act q-act-ai" data-act="ai">' + ICO_BOT + ' ' + (ok ? t('AI 讲解', 'Explain with AI') : mineI >= 0 ? t('问 AI：为什么不能选 ' + (mineI + 1), 'Ask AI: why not ' + (mineI + 1) + '?') : t('问 AI：为什么选这个', 'Ask AI: why this answer?')) + '</button>' +
-      '<button class="q-btn q-act" data-act="ai" data-mode="parse">' + t('拆解句子', 'Break down the sentence') + '</button>';
+    var ai = aiActs('ai', '', ok, mineI);
     h += '<div class="q-acts">' + ai + '<span class="q-acts-r">' + noteBtn(q) + quizShareBtn(q) + favBtn(q) + '</span></div>';
     // The tools under an explanation, one quiet row: notes (list opens below) · 这题有问题？
     h += '<div class="q-tools">' + notesMount(q, ok) + askLink(q.id, 'expl', t('在讨论区问这题', 'Ask about it on the board'));
@@ -2595,7 +2601,7 @@
           var qq = {}; for (var x in q) qq[x] = q[x]; for (var y in kq) qq[y] = kq[y];
           if (isCk(q)) {
             var again = q.passage && shownP[q.passage]; if (q.passage) shownP[q.passage] = 1;
-            h += '<div class="q-card q-revcard"><p class="q-prob"><b>' + (si + 1) + '-' + p.no + '</b> ' + esc(test.types[p.type].ja) + '<span class="q-qno">' + ckNo(p, id) + '番</span></p>' + ckReview(qq, a, again, ok ? '' : missWhy(q, a.y)) + '<p>' + favBtn(q) + '</p>' + aiBtn('m-ai', ok).replace(/data-act="m-ai"/g, 'data-act="m-ai" data-k="' + id + '"') + '</div>';
+            h += '<div class="q-card q-revcard"><p class="q-prob"><b>' + (si + 1) + '-' + p.no + '</b> ' + esc(test.types[p.type].ja) + '<span class="q-qno">' + ckNo(p, id) + '番</span></p>' + ckReview(qq, a, again, ok ? '' : missWhy(q, a.y)) + '<div class="q-acts">' + aiActs('m-ai', id, ok, !ok && a.c != null ? a.c : -1) + '<span class="q-acts-r">' + favBtn(q) + '</span></div></div>';
             return;
           }
           h += '<div class="q-card q-revcard">';
@@ -2605,10 +2611,9 @@
           h += '<ol class="q-opts" lang="ja">' + q.options.map(function (o, i) { return '<li><div class="q-opt' + (i === kq.answer ? ' q-ok' : i === a.c ? ' q-bad' : '') + '"><span class="q-num">' + (i + 1) + '</span><span class="q-otext">' + o + '</span>' + okjOf(qq, i) + '</div></li>'; }).join('') + '</ol>';
           h += '<div class="q-verdict ' + (ok ? 'q-v-ok' : 'q-v-bad') + '"><span class="q-vtext">' + (a.c == null ? t('没答', 'Not answered') : ok ? (a.g ? t('✓ 猜对了', '✓ Guessed right') : '✓ ' + t('正确', 'Correct')) : '✗ ' + t('你选了 ', 'You chose ') + (a.c + 1)) + '</span><span class="q-vtools">' + favBtn(q) + '</span></div>';
           // 为什么错了: in the review only (never while the test runs), like practice.
-          if (!ok) h += missWhy(q, a.y);
-          h += '<div class="q-explain">' + whyHtml(kq.why) + (q.type !== 'narabe' ? '<ul class="q-wrong">' + kq.wrong.map(function (w, i) { return w ? '<li' + (i === a.c ? ' class="q-mine"' : '') + '><b lang="ja">' + (i + 1) + ' ' + q.options[i] + okjOf(qq, i) + '</b> — ' + ex(w) + '</li>' : ''; }).join('') + '</ul>' : '') +
-            kjHtml(qq) + trLine(qq, kq.tr) + (lastOfP ? wholeHtml(qq, key.passages, false) : '') + '</div>' +
-            aiBtn('m-ai', ok).replace(/data-act="m-ai"/g, 'data-act="m-ai" data-k="' + id + '"') + '</div>';
+          // The explanation as on a practice page (whySecs): the reader's pick, the answer, the others; a reading question in its own parts.
+          var W = whySecs(qq, a.c == null ? null : a.c, ok, ok ? '' : missWhy(q, a.y)), whole = lastOfP ? wholeHtml(qq, key.passages, false) : '', acts = aiActs('m-ai', id, ok, W.mineI);
+          h += '<div class="q-explain">' + W.h + (whole ? '<div class="q-sec">' + whole + '</div>' : '') + (acts ? '<div class="q-acts">' + acts + '</div>' : '') + '</div></div>';
         });
       });
     });
