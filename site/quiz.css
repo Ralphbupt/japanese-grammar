@@ -104,8 +104,19 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
 
 .q-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: .5rem; font-variant-numeric: tabular-nums; }
 .q-progress { height: 4px; background: var(--border); border-radius: 2px; overflow: hidden; margin-bottom: 1rem; }
-.q-tiphint { margin: -.4rem 0 .9rem; font-size: .88rem; color: var(--text-muted); }
-.q-tiphint summary { cursor: pointer; width: fit-content; }
+/* The tip for a kind of question: one quiet line under the options, gone once the answer is shown. */
+.q-tiphint { margin: .9rem 0 0; padding: 0; background: none; border-radius: 0; font-size: .85rem; color: var(--text-muted); }
+.q-tiphint summary { cursor: pointer; width: fit-content; padding: 0; font-weight: 400; color: inherit; }
+.q-tiphint summary::marker { color: inherit; }
+.q-card:has(.q-feedback:not(:empty)) .q-tiphint { display: none; }
+/* While a set runs the page is the question (aileen, 2026-12-18): no breadcrumb, title, description or link row above it,
+   no comment box below. The set a first visit starts by itself (body.quiz-fq) keeps the title as one small line.
+   On wide screens the floating buttons at the top right keep their row to themselves. */
+body.quiz-busy #content > .breadcrumb, body.quiz-busy .quiz-head > p, body.quiz-busy #discuss, body.quiz-busy #quiz-feedback { display: none; }
+body.quiz-busy:not(.quiz-fq) .quiz-head { display: none; }
+body.quiz-busy.quiz-fq .quiz-head h1 { margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.5; color: var(--text-muted); }
+@media (min-width: 769px) { body.quiz-busy:not(.quiz-fq) #quiz-app { margin-top: 2.6rem; } }
+@media (max-width: 768px) { body.quiz-busy #quiz-app { margin-top: .2rem; } body.quiz-busy.quiz-fq #quiz-app { margin-top: .7rem; } }
 .q-tiphint p { margin: .3rem 0 0; padding: .45rem .7rem; border-left: 2px solid var(--border); line-height: 1.6; }
 .q-progress span { display: block; height: 100%; background: var(--ui); transition: width .3s; }
 .q-card { border: 1px solid var(--border); border-radius: var(--radius-xl, 12px); background: var(--card-bg); padding: 1.4rem 1.3rem; }

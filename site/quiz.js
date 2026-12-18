@@ -130,13 +130,18 @@
   // The text under the app (what the level tests, FAQ, lesson links) is for the
   // start screen; while a set, test or card session is on screen it's hidden.
   // A new screen also stops any listening audio.
-  function view(home) { AT_HOME = !!home; document.body.classList.toggle('quiz-busy', !home); ckStop(); spStop(); }
+  // quiz-busy: the page is the question — quiz.css takes the title block and the comments away.
+  // quiz-fq: the set a first visit starts by itself keeps the page's title as one small line
+  // (someone arriving from a search sees where they are; so does a crawler that runs scripts).
+  function view(home) { AT_HOME = !!home; document.body.classList.toggle('quiz-busy', !home); if (home) document.body.classList.remove('quiz-fq'); ckStop(); spStop(); }
   // Scroll the app to the top of the window — below the desktop quick controls
   // (#top-controls, fixed top right), which would otherwise cover the top bar.
   function toTop() {
-    var c = document.getElementById('top-controls');
+    var c = document.getElementById('top-controls'), m = document.getElementById('m-bar');
     var r = c && c.getBoundingClientRect(), gap = r && r.height ? r.bottom + 8 : 16;   // hidden on phones
-    window.scrollTo(0, app.offsetTop - gap);
+    var mr = m && m.getBoundingClientRect();
+    if (mr && mr.height && !(r && r.height)) gap = mr.height + 8;   // phones: the top bar lies over the first 48 px
+    window.scrollTo(0, Math.max(0, app.offsetTop - gap));
   }
   function loadFail() { app.innerHTML = '<p class="q-muted">' + t('题目载入失败，刷新再试一次。', 'Couldn’t load the questions — try reloading.') + '</p>'; }
   app.innerHTML = '<p class="q-muted q-loading">' + t('载入题目…', 'Loading questions…') + '</p>';
@@ -166,6 +171,7 @@
     var today = new Date().toISOString().slice(0, 10);
     try { if (localStorage.getItem('jp_ab_fq') === today) return false; localStorage.setItem('jp_ab_fq', today); } catch (e) { return false; }
     window.__jpFq = 1;
+    document.body.classList.add('quiz-fq');
     return true;
   }
   function boot() {
@@ -1162,7 +1168,8 @@
     }
     h += '<div class="q-actions">' + (q.type === 'narabe' ? '<button class="q-btn q-btn-primary" data-act="submit" disabled>' + t('提交', 'Submit') + '</button>' : '') +
       '<button class="q-btn q-idk" data-act="idk">' + t('不会', 'I don’t know') + '</button></div>' +
-      '<div class="q-feedback" aria-live="polite"></div></div>';
+      // the tip for this kind of question sits under the options, out of the way (it was a band above the question until 12-18)
+      tipLine(q) + '<div class="q-feedback" aria-live="polite"></div></div>';
     app.innerHTML = h;
     if (idx < s.i) replay([q], idx + 1);
     toTop();
@@ -1236,7 +1243,7 @@
     return '<div class="q-top"><span><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button>' +
       (idx > 0 ? ' <button class="q-link q-prev" data-act="prev" data-k="' + p + '" title="' + t('看上一题（←）', 'Previous question (←)') + '">' + t('上一题', 'Previous') + '</button>' : '') + '</span>' +
       '<span>' + (idx + 1) + (n > 1 ? '–' + (idx + n) : '') + ' / ' + s.ids.length + '</span><span class="q-muted">' + esc(bi(D.types[q.type])) + '</span></div>' +
-      '<div class="q-progress"><span style="width:' + (s.i * 100 / s.ids.length) + '%"></span></div>' + tipLine(q);
+      '<div class="q-progress"><span style="width:' + (s.i * 100 / s.ids.length) + '%"></span></div>';
   }
   // Re-show answered questions: their recorded choice, then the feedback.
   function replay(group, nextIdx) {
@@ -1267,7 +1274,7 @@
     // together: an answer shown early would give the next question away.
     if (idx >= s.i) h += '<div class="q-actions q-group-go"><span class="q-muted q-group-n">' + groupCount(0, group.length) + '</span>' +
       '<button class="q-btn q-btn-primary" data-act="group-submit" disabled>' + t('提交，看答案', 'Check my answers') + '</button></div>';
-    app.innerHTML = h + '</div>';
+    app.innerHTML = h + tipLine(q) + '</div>';
     curs = {};
     group.forEach(function (g) { curs[g.id] = { q: g, start: Date.now(), picked: [null, null, null, null], guess: false, done: false, root: app.querySelector('.q-sub[data-q="' + g.id + '"]') }; });
     cur = curs[group[0].id];
