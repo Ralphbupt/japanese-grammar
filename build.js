@@ -5883,6 +5883,57 @@ html.theme-dark .qs-v-ok { color: #4cc98a; } html.theme-dark .qs-opt.qs-right { 
 .quiz-samples summary { cursor: pointer; color: var(--link); }
 .quiz-samples details p { margin: .4rem 0; }
 .quiz-about .lesson-list { columns: 2; column-gap: 2rem; padding-left: 1.2rem; }
+/* The practice page's guide: its reading matter in four folded parts (one bordered list, no cards inside cards). */
+.q-guide > h2 { margin: 0 0 .2rem; }
+.q-guide-sub { margin: 0 0 1rem; color: var(--text-muted); font-size: .92rem; }
+.q-gd-list { border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg); overflow: hidden; }
+.q-guide details.q-gd, .q-guide details.q-gd-row { margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.q-guide details.q-gd + details.q-gd { border-top: 1px solid var(--border); }
+.q-gd > summary { display: flex; align-items: center; gap: .85rem; margin: 0; padding: .85rem 1rem; border: 0; border-radius: 0; background: none; font-weight: 400; cursor: pointer; list-style: none; }
+.q-gd > summary::-webkit-details-marker, .q-gd-row > summary::-webkit-details-marker { display: none; }
+.q-gd > summary:hover { background: color-mix(in srgb, var(--text) 3%, transparent); }
+.q-gd > summary:focus-visible, .q-gd-row > summary:focus-visible { outline: 2px solid var(--ui); outline-offset: -2px; }
+.q-gd-ic { flex: none; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 8px; background: color-mix(in srgb, var(--text) 5%, transparent); color: var(--text-muted); }
+.q-gd-ic .ico { width: 1.1rem; height: 1.1rem; margin: 0; }
+.q-gd-hd { flex: 1; min-width: 0; display: grid; gap: .1rem; }
+.q-gd-hd h3 { margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.4; }
+.q-gd-sub { font-size: .84rem; line-height: 1.45; color: var(--text-muted); }
+.q-gd-chev { flex: none; display: grid; color: var(--text-muted); transition: transform .15s; }
+.q-gd-chev .ico { width: 1.1rem; height: 1.1rem; margin: 0; }
+.q-gd[open] > summary .q-gd-chev { transform: rotate(90deg); }
+.q-gd-body { padding: .3rem 1rem 1.1rem; border-top: 1px solid var(--border); }
+.q-gd-body h4 { margin: 1.2rem 0 .4rem; font-size: .95rem; }
+.q-gd-body > p { margin: .7rem 0; }
+.q-gd-lead { color: var(--text-muted); font-size: .92rem; }
+.q-guide details.q-gd-row { border-bottom: 1px solid var(--border); }
+.q-guide details.q-gd-row:last-child { border-bottom: 0; }
+.q-gd-row > summary { position: relative; margin: 0; padding: .7rem 1.6rem .7rem 0; border: 0; border-radius: 0; background: none; cursor: pointer; list-style: none; font-weight: 600; }
+.q-gd-row > summary::after { content: ""; position: absolute; right: .3rem; top: 50%; width: .45rem; height: .45rem; margin-top: -.35rem; border-right: 1.5px solid var(--text-muted); border-bottom: 1.5px solid var(--text-muted); transform: rotate(45deg); transition: transform .15s; }
+.q-gd-row[open] > summary::after { transform: rotate(-135deg); margin-top: -.1rem; }
+.q-gd-a { padding: 0 0 .8rem; color: var(--text-muted); }
+.q-gd-eg { margin-left: .4rem; font-size: .78rem; font-weight: 400; color: var(--text-muted); }
+.q-gd-s .qs-item { margin: 0; padding: 0 0 .9rem; border: 0; border-radius: 0; }
+.q-gd-s .qs-type { display: none; }
+.q-guide .qs-ans > summary, .q-guide .qs-ck-fold > summary { cursor: pointer; }
+.q-guide .qs-ans > summary { color: var(--link); background: none; }
+.q-guide details.qs-ans, .q-guide details.qs-ck-fold { background: color-mix(in srgb, var(--text) 4.5%, transparent); border: 0; border-radius: 8px; box-shadow: none; }
+.q-guide .qs-ck-fold > summary { background: none; }
+.q-gd-body table { width: 100%; }
+.q-gd-body th { background: color-mix(in srgb, var(--text) 4.5%, transparent); font-weight: 600; }
+.q-gd-body tr:nth-child(n) td { background: none; }
+.q-guide .qs-ans p { margin: .4rem 0; }
+.q-gd-types { columns: 3; column-gap: 2rem; padding-left: 1.2rem; margin: .4rem 0 0; font-size: .92rem; }
+.q-gd-types li { break-inside: avoid; margin: .15rem 0; }
+.q-gd-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin: .9rem 0 .4rem; }
+.q-gd-stats div { padding: .6rem .8rem; border-radius: 8px; background: color-mix(in srgb, var(--text) 4.5%, transparent); }
+.q-gd-stats dt { margin: 0; font-size: .8rem; font-weight: 400; color: var(--text-muted); }
+.q-gd-stats dd { margin: .1rem 0 0; font-size: 1.3rem; font-weight: 700; color: var(--text); line-height: 1.3; }
+.q-gd-stats small { font-size: .8rem; font-weight: 400; color: var(--text-muted); }
+.q-gd-links { display: flex; flex-wrap: wrap; gap: .6rem; margin: .9rem 0 .2rem; }
+.q-gd-links a { padding: .5rem .9rem; border: 1px solid var(--border); border-radius: 8px; color: var(--text); text-decoration: none; font-weight: 600; font-size: .92rem; }
+.q-gd-links a:hover { border-color: var(--ui); color: var(--ui); }
+@media (max-width: 700px) { .q-gd-types { columns: 2; } .q-gd-stats { grid-template-columns: repeat(2, 1fr); } .q-gd > summary { padding: .8rem .85rem; gap: .7rem; } .q-gd-body { padding: .3rem .85rem 1rem; } }
+@media (max-width: 420px) { .q-gd-types { columns: 1; } }
 @media (max-width: 600px) { .quiz-about .lesson-list { columns: 1; } }
 .cards-index { columns: 2; column-gap: 2rem; }
 .cards-index section { break-inside: avoid; margin-bottom: 1rem; }
@@ -5915,7 +5966,7 @@ ${AI_SCRIPT}
   // works, and links to every lesson of the level. Without it the pages are an
   // empty app shell to a search engine. Figures come from MOCK and the bundles.
   const listeningPace = (L) => ({ N5: L("比平时说话慢，一字一句很清楚", "slower than everyday speech, every word clear"), N4: L("稍慢、清楚", "a little slow and clear"), N3: L("接近自然语速，发音清楚", "close to natural speed, clearly spoken"), N2: L("自然语速，口语缩略多", "natural speed, with everyday contractions"), N1: L("自然语速，内容更长更抽象", "natural speed, longer and more abstract") });
-  const quizAbout = (level, kind, en, bundle) => {
+  const quizAbout = (level, kind, en, bundle, samples) => {
     const L = (zh, e) => (en ? e : zh), cfg = QUIZ_MOCK[level], lv = level.toLowerCase();
     const tName = (k) => `${en ? QUIZ_TYPES[k].en : QUIZ_TYPES[k].zh} · ${QUIZ_TYPES[k].ja}`;
     const lessons = lessonPages.filter((l) => l.level === level && /^lesson\d+/.test(l.id));
@@ -5962,38 +6013,51 @@ ${AI_SCRIPT}
       const more = fs.existsSync(path.join(__dirname, "grammar/guides", `${slug}.md`)) ? `<p>${L("完整的做法和例子：", "The full method, with examples: ")}<a href="${SITE_PATH}${slug}/">${L(zh, e)}</a>${L("。", ".")}</p>` : "";
       return li ? `<h2>${L("每种题型怎么做", "How to answer each item type")}</h2>\n<ul>${li}</ul>${more}` : "";
     };
-    const officialFaq = `<dt>${L("哪里有官方样题？", "Where are the official sample questions?")}</dt><dd>${L(`JLPT 官网免费提供每个级别的样题（含听力录音和答案）：<a href="https://www.jlpt.jp/cn/samples/forlearners.html" rel="noopener">jlpt.jp 样题</a>。量不大，适合考前按真考时间完整做一遍；平时的练习用这里的题。`, `The JLPT site has a free sample paper for each level, with listening audio and answers: <a href="https://www.jlpt.jp/e/samples/forlearners.html" rel="noopener">jlpt.jp sample questions</a>. It is short — keep it for one timed run before the exam, and use the questions here for everyday practice.`)}</dd>`;
+    const officialQA = [L("哪里有官方样题？", "Where are the official sample questions?"), L(`JLPT 官网免费提供每个级别的样题（含听力录音和答案）：<a href="https://www.jlpt.jp/cn/samples/forlearners.html" rel="noopener">jlpt.jp 样题</a>。量不大，适合考前按真考时间完整做一遍；平时的练习用这里的题。`, `The JLPT site has a free sample paper for each level, with listening audio and answers: <a href="https://www.jlpt.jp/e/samples/forlearners.html" rel="noopener">jlpt.jp sample questions</a>. It is short — keep it for one timed run before the exam, and use the questions here for everyday practice.`)];
+    const officialFaq = `<dt>${officialQA[0]}</dt><dd>${officialQA[1]}</dd>`;
     if (kind === "practice") {
+      // The practice page's reading matter as one module, folded (aileen, 2026-12-19): a learner who
+      // comes every day scrolls past none of it, and all of it stays in the HTML for a first
+      // visitor and a crawler. Four parts, each a <details>; nothing is fetched on opening.
       const types = Object.entries(bundle.practice.types).map(([k]) => ({ k, n: bundle.practice.questions.filter((q) => q.type === k).length }));
-      return `<section class="quiz-about">${format}
-<h2>${L(`这里有哪些题（${bundle.practice.questions.length} 道）`, `What's here (${bundle.practice.questions.length} questions)`)}</h2>
-<p>${ck ? L("考试的全部题型（含听力），题目原创，格式和真题一致：", "Every item type on the test, listening included, written from scratch in the real format:") : L("除听力外的全部题型，题目原创，格式和真题一致：", "Every item type on the test except listening, written from scratch in the real format:")}</p>
-<ul>${types.map((t) => `<li>${tName(t.k)} — ${t.n}</li>`).join("")}</ul>
-<h2>${L("怎么用", "How it works")}</h2>
-<ul>
-<li>${L("<b>今日练习</b>：每天一组，词汇、语法、阅读混着来。", "<b>Daily set</b>: a short mixed set of vocabulary, grammar and reading each day.")}</li>
-<li>${L("<b>按题型练</b>：专攻一种题型，比如排序题（★）或信息检索。", "<b>By question type</b>: drill one format, such as sentence order (★) or information retrieval.")}</li>
-<li>${L("<b>解析</b>：答完立刻看正确答案为什么对、每个错误选项为什么错，并链到讲这个语法点的课文；还可以让 AI 针对你选的选项讲解。", "<b>Explanations</b>: after each answer, why the right option is right and why each wrong one is wrong, with a link to the lesson that teaches the point — and an AI explanation of the option you picked.")}</li>
-<li>${L("<b>错题本</b>：答错、点了「不会」或答对后点「其实是猜的」的题，当天、3 天后、7 天后再考你，答对才移出。", "<b>Review list</b>: questions you miss, mark “I don’t know”, or flag “I guessed” after getting right come back the same day, after 3 days and after 7 days, until you get them right.")}</li>
-<li>${L("进度保存在这个浏览器里，不用注册；想在手机和电脑之间同步，可以在右上角登录。", "Progress stays in this browser, no account needed; sign in (top right) to sync it across your devices.")}</li>
-</ul>
-<h2>${L("常见问题", "Questions")}</h2>
-<dl>
-<dt>${L("免费吗？", "Is it free?")}</dt><dd>${L("完全免费，也不用注册。", "Yes — and no sign-up.")}</dd>
-${officialFaq}
-<dt>${L("和真题有多像？", "How close is it to the real JLPT?")}</dt><dd>${L(`题型、题干格式和难度按 ${level} 真题设计，${level === "N5" || level === "N4" ? "语法和阅读带振假名" : "和真考一样不带振假名"}。题目全部原创，不是真题。`, `Item types, layout and difficulty follow the real ${level}; ${level === "N5" || level === "N4" ? "grammar and reading carry furigana, as on the test" : "there's no furigana, as on the test"}. All questions are original, not past papers.`)}</dd>
-<dt>${L("有听力吗？", "Is there listening?")}</dt><dd>${ck ? L("有。点播放听一段录音（可以重听），答完看带振假名和翻译的原文，每句都能单独重播。", "Yes. Play the recording (as often as you like), answer, then read the transcript with furigana and a translation, and replay any line on its own.") : L("还没有，听力题在规划中。", "Not yet; listening questions are planned.")}</dd>
-<dt>${L("想计时考一次？", "Want a timed run?")}</dt><dd>${bundle.mocks.length ? L(`做 <a href="${SITE_PATH}${lv}-mock-test/">${level} 模拟题</a>：按真考的结构和时间，交卷后估分。`, `Take the <a href="${SITE_PATH}${lv}-mock-test/">${level} mock test</a>: the real structure and timing, with an estimated score.`) : L("模拟题准备中。", "A mock test is on the way.")}</dd>
-</dl>
-<h2>${L(`${level} 语法课文`, `${level} grammar lessons`)}</h2>
-<p>${L(`每道语法题都对应下面某一课的一个语法点。完整清单见 <a href="${SITE_PATH}${level}/">${level} 总览</a>。`, `Every grammar question is tied to a grammar point in one of these lessons. Full list: <a href="${SITE_PATH}${level}/">${level} overview</a>.`)}</p>
-${lessonList}${(() => {
-      // Lower-level lessons that teach this level's grammar early (ABOVE_LEVEL): their questions are here too.
+      const total = bundle.practice.questions.length, allMin = cfg.sections.reduce((a, x) => a + x.minutes, 0), nS = (samples.match(/class="qs-item"/g) || []).length;
+      const part = (k, ico, title, sub, body) => `<details class="q-gd" data-k="${k}"><summary><span class="q-gd-ic" aria-hidden="true">${ICO_SVG(ico)}</span><span class="q-gd-hd"><h3>${title}</h3><span class="q-gd-sub">${sub}</span></span><span class="q-gd-chev" aria-hidden="true">${ICO_SVG('<path d="m9 18 6-6-6-6"/>')}</span></summary><div class="q-gd-body">${body}</div></details>`;
+      const row = (q, a) => `<details class="q-gd-row"><summary>${q}</summary><div class="q-gd-a">${a}</div></details>`;
       const early = Object.keys(bundle.practice.lessons || {}).filter((id) => !lessons.some((l) => l.id === id)).sort();
-      if (!early.length) return "";
-      const li = early.map((id) => `<li><a href="${SITE_PATH}${id}/">${id.replace("lesson", "Lesson ")} — ${(en && escT(EN_TITLES[id])) || JA_TITLES[id] || id}</a></li>`).join("");
-      return `<p>${L(`另外，下面这几课在更早的阶段提前教了 ${level} 的语法，它们的题也在这里：`, `These earlier lessons teach some ${level} grammar ahead of time; their questions are here too:`)}</p><ul class="lesson-list">${li}</ul>`;
-    })()}</section>`;
+      const earlyHtml = early.length ? `<p>${L(`另外，下面这几课在更早的阶段提前教了 ${level} 的语法，它们的题也在这里：`, `These earlier lessons teach some ${level} grammar ahead of time; their questions are here too:`)}</p><ul class="lesson-list">${early.map((id) => `<li><a href="${SITE_PATH}${id}/">${id.replace("lesson", "Lesson ")} — ${(en && escT(EN_TITLES[id])) || JA_TITLES[id] || id}</a></li>`).join("")}</ul>` : "";
+      const pSamples = `${nS ? `<p class="q-gd-lead">${L("从题库里抽的几道题：展开一种题型，点一个选项，马上看对错和解析。完整的练习在上面开始。", "A few questions from the bank: open a type, pick an option and see if it's right and why. Start the full practice above.")}</p>${samples}` : ""}
+<h4>${L(`题库里的全部题型（${total} 道）`, `Every item type in the bank (${total} questions)`)}</h4>
+<p>${ck ? L("考试的全部题型（含听力），题目原创，格式和真题一致：", "Every item type on the test, listening included, written from scratch in the real format:") : L("除听力外的全部题型，题目原创，格式和真题一致：", "Every item type on the test except listening, written from scratch in the real format:")}</p>
+<ul class="q-gd-types">${types.map((t) => `<li>${tName(t.k)} — ${t.n}</li>`).join("")}</ul>`;
+      const pExam = `<dl class="q-gd-stats"><div><dt>${L("总分", "Total")}</dt><dd>180</dd></div><div><dt>${L("合格分数", "Pass mark")}</dt><dd>${cfg.pass}</dd></div><div><dt>${L("考试时间", "Test time")}</dt><dd>${allMin}<small> ${L("分钟", "min")}</small></dd></div><div><dt>${L("计分科目", "Scored parts")}</dt><dd>${cfg.scoring.length + 1}</dd></div></dl>
+<h4>${L("各科分数和最低分", "Score and minimum of each part")}</h4>
+<table><tr><th>${L("科目", "Part")}</th><th>${L("分数", "Score")}</th><th>${L("最低分", "Minimum")}</th></tr>${scoreRows}</table>
+<h4>${L("考试科目和时间", "Sittings and time")}</h4>
+<table><tr><th>${L("场次", "Sitting")}</th><th>${L("时间", "Time")}</th></tr>${cfg.sections.map((x) => `<tr><td>${en ? x.en : x.zh}</td><td>${x.minutes} ${L("分钟", "min")}</td></tr>`).join("")}</table>
+${format.replace(/^<h2>[\s\S]*?<\/h2>\n/, "").replace(/<table>[\s\S]*<\/table>$/, "").replace(/[：:]<\/p>\s*$/, L("。</p>", ".</p>"))}`;
+      const faq = [
+        [L("免费吗？要注册吗？", "Is it free? Do I need an account?"), L("完全免费，也不用注册。进度保存在这个浏览器里；想在手机和电脑之间同步，可以在右上角登录。", "It is free and needs no sign-up. Progress stays in this browser; sign in (top right) to sync it across your devices.")],
+        [L("今日练习是什么？", "What is the daily set?"), L("每天一组，词汇、语法、阅读混着来。", "A short mixed set of vocabulary, grammar and reading each day.")],
+        [L("可以只练一种题型吗？", "Can I drill one question type?"), L("可以。按题型练：专攻一种题型，比如排序题（★）或信息检索。", "Yes — practise by question type: drill one format, such as sentence order (★) or information retrieval.")],
+        [L("答完能看到什么解析？", "What do I see after answering?"), L("答完立刻看正确答案为什么对、每个错误选项为什么错，并链到讲这个语法点的课文；还可以让 AI 针对你选的选项讲解。", "After each answer: why the right option is right and why each wrong one is wrong, with a link to the lesson that teaches the point — and an AI explanation of the option you picked.")],
+        [L("错题本怎么用？", "How does the review list work?"), L("答错、点了「不会」或答对后点「其实是猜的」的题，当天、3 天后、7 天后再考你，答对才移出。", "Questions you miss, mark “I don’t know”, or flag “I guessed” after getting right come back the same day, after 3 days and after 7 days, until you get them right.")],
+        officialQA,
+        [L("和真题有多像？", "How close is it to the real JLPT?"), L(`题型、题干格式和难度按 ${level} 真题设计，${level === "N5" || level === "N4" ? "语法和阅读带振假名" : "和真考一样不带振假名"}。题目全部原创，不是真题。`, `Item types, layout and difficulty follow the real ${level}; ${level === "N5" || level === "N4" ? "grammar and reading carry furigana, as on the test" : "there's no furigana, as on the test"}. All questions are original, not past papers.`)],
+        [L("有听力吗？", "Is there listening?"), ck ? L("有。点播放听一段录音（可以重听），答完看带振假名和翻译的原文，每句都能单独重播。", "Yes. Play the recording (as often as you like), answer, then read the transcript with furigana and a translation, and replay any line on its own.") : L("还没有，听力题在规划中。", "Not yet; listening questions are planned.")],
+        [L("想计时考一次？", "Want a timed run?"), bundle.mocks.length ? L(`做 <a href="${SITE_PATH}${lv}-mock-test/">${level} 模拟题</a>：按真考的结构和时间，交卷后估分。`, `Take the <a href="${SITE_PATH}${lv}-mock-test/">${level} mock test</a>: the real structure and timing, with an estimated score.`) : L("模拟题准备中。", "A mock test is on the way.")],
+      ];
+      const pMore = `<p class="q-gd-links">${lessons.length ? `<a href="${SITE_PATH}${lessons[0].id}/">${L(`${level} 语法课程 · 从第一课开始`, `${level} grammar course · start at the first lesson`)}</a>` : ""}<a href="${SITE_PATH}${level}/">${L(`${level} 学习总览`, `${level} overview`)}</a></p>
+<h4>${L(`${level} 语法课文`, `${level} grammar lessons`)}</h4>
+<p>${L(`每道语法题都对应下面某一课的一个语法点。完整清单见 <a href="${SITE_PATH}${level}/">${level} 总览</a>。`, `Every grammar question is tied to a grammar point in one of these lessons. Full list: <a href="${SITE_PATH}${level}/">${level} overview</a>.`)}</p>
+${lessonList}${earlyHtml}`;
+      return `<section class="quiz-about q-guide" id="guide"><h2>${L(`${level} 备考指南`, `${level} study guide`)}</h2>
+<p class="q-guide-sub">${L("例题、考试信息和常见问题，用到的时候再展开。", "Sample questions, exam facts and common questions — open what you need.")}</p>
+<div class="q-gd-list">
+${part("samples", '<path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/>', L("题型与例题", "Question types and samples"), L(`${nS ? `${nS} 道例题 · ` : ""}${types.length} 种题型 · ${total} 道`, `${nS ? `${nS} sample questions · ` : ""}${types.length} item types, ${total} questions`), pSamples)}
+${part("exam", '<rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/>', L("JLPT 考试信息", "About the JLPT exam"), L(`总分 180 · 合格 ${cfg.pass} · ${allMin} 分钟`, `180 points · pass at ${cfg.pass} · ${allMin} minutes`), pExam)}
+${part("faq", '<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>', L("常见问题", "Common questions"), L("怎么用、是否免费、和真题有多像", "How it works, what it costs, how close it is to the real test"), faq.map((x) => row(x[0], x[1])).join(""))}
+${part("more", '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>', L("相关学习资源", "Related study material"), L(`${level} 语法课文 ${lessons.length} 课、学习总览`, `${lessons.length} ${level} grammar lessons and the level overview`), pMore)}
+</div>${nS ? QS_JS(en) : ""}<script>(function(){var r=document.currentScript.parentNode;r.addEventListener('toggle',function(e){var d=e.target;if(d.classList&&d.classList.contains('q-gd')&&d.open){try{if(window.gaEvent)window.gaEvent('guide_open',{k:d.getAttribute('data-k'),level:${JSON.stringify(level)}})}catch(x){}}},true);})();</script></section>`;
     }
     if (kind === "reading" || kind === "vocabulary" || kind === "grammar") {
       const reading = kind === "reading", gram = kind === "grammar", group = reading ? "dokkai" : gram ? "bunpou" : "moji", t = bundle.practice.types;
@@ -6212,7 +6276,7 @@ ev('sample_try',{id:it.getAttribute('data-id'),type:it.getAttribute('data-type')
 var l=e.target.closest('.qs-next a');if(l){ev('sample_next',{type:l.getAttribute('data-type')});}});
 r.addEventListener('toggle',function(e){var d=e.target;if(d.tagName!=='DETAILS'||!d.open||d.getAttribute('data-auto'))return;var it=d.closest('.qs-item');if(it&&!it.classList.contains('qs-done'))ev(d.classList.contains('qs-ck-fold')?'sample_script':'sample_open',{id:it.getAttribute('data-id'),type:it.getAttribute('data-type')});},true);
 r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest('.qs-item');if(it)ev('sample_listen',{id:it.getAttribute('data-id'),type:it.getAttribute('data-type')});},true);})();</script>`;
-  const quizSamplesHtml = (qs, en, bundle) => {
+  const quizSamplesHtml = (qs, en, bundle, fold) => {
     if (!qs.length) return "";
     const L = (zh, e) => (en ? e : zh), code = en ? "en" : "zh", pr = bundle.practice;
     const items = qs.map((q, n) => {
@@ -6246,8 +6310,11 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const wrong = (q.wrong || []).map((w, i) => (w && sText(w, code) ? `<li><b lang="ja">${i + 1} ${q.options[i]}</b> — ${sExpl(sText(w, code))}</li>` : "")).join("");
       if (wrong && q.type !== "narabe") ans += `<ul>${wrong}</ul>`;
       const next = `<p class="qs-next" hidden><a href="?from=sample#type=${sEsc(q.type)}" data-type="${sEsc(q.type)}">${L(`再做一组「${sEsc(ty.zh || "")}」题 →`, `A set of ${sEsc(ty.en || "")} questions →`)}</a></p>`;
-      return `<div class="qs-item" data-id="${sEsc(q.id)}" data-type="${sEsc(q.type)}" data-ans="${q.answer}"><p class="qs-type">${n + 1}. ${sEsc(en ? ty.en : ty.zh)} · <span lang="ja">${sEsc(ty.ja)}</span></p>${body}<p class="qs-verdict" hidden></p><details class="qs-ans"><summary>${L("看答案和解析", "Answer and explanation")}</summary>${ans}</details>${next}</div>`;
+      const item = `<div class="qs-item" data-id="${sEsc(q.id)}" data-type="${sEsc(q.type)}" data-ans="${q.answer}"><p class="qs-type">${n + 1}. ${sEsc(en ? ty.en : ty.zh)} · <span lang="ja">${sEsc(ty.ja)}</span></p>${body}<p class="qs-verdict" hidden></p><details class="qs-ans"><summary>${L("看答案和解析", "Answer and explanation")}</summary>${ans}</details>${next}</div>`;
+      // Folded (the practice page's guide): one row per sample, named by its item type.
+      return fold ? `<details class="q-gd-row q-gd-s"><summary>${sEsc(en ? ty.en : ty.zh)} · <span lang="ja">${sEsc(ty.ja)}</span> <span class="q-gd-eg">${L("例题", "sample")}</span></summary>${item}</details>` : item;
     }).join("");
+    if (fold) return items;
     return `<section class="quiz-about quiz-samples"><h2>${L("例题（附答案和解析）", "Sample questions with answers")}</h2><p>${L("从题库里抽的几道题：点一个选项，马上看对错和解析。完整的练习在上面开始。", "A few questions from the bank: pick an option to see if it's right and why. Start the full practice above.")}</p>${items}${QS_JS(en)}</section>`;
   };
   // schema.org Question for each sample (plain text, no furigana), with the
@@ -6282,7 +6349,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
   ]).replace(/</g, "\\u003c");
   const withAbout = (m, level, kind, en, bundle, url) => {
     const qs = quizSamples(kind, bundle);
-    return { ...m, about: quizSamplesHtml(qs, en, bundle) + quizAbout(level, kind, en, bundle), schema: quizSchema(level, kind, { ...m, lang: en ? "en" : "zh-Hans", home: "jpnotes.dev" }, url, quizSampleSchema(qs, en, level)) };
+    return { ...m, about: kind === "practice" ? quizAbout(level, kind, en, bundle, quizSamplesHtml(qs, en, bundle, true)) : quizSamplesHtml(qs, en, bundle) + quizAbout(level, kind, en, bundle), schema: quizSchema(level, kind, { ...m, lang: en ? "en" : "zh-Hans", home: "jpnotes.dev" }, url, quizSampleSchema(qs, en, level)) };
   };
   // Counts in titles ("800+ Free Questions"): the pages ranking above ours name
   // their size (2026-11-27); rounded down so a few new questions don't churn titles.
