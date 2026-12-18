@@ -1,10 +1,10 @@
 # Lesson 00 – 五十音图：平假名片假名对照表||Hiragana & Katakana Chart (Gojūon)
 
 :::zh
-日语五十音图（50 音表，繁体「五十音圖」）按五段十行排列，常用清音 46 个，点一下就能听发音。另有 [A4 打印版](#kana-sheet)和[认假名小测验](#kana-quiz)。
+点一个假名就能听发音、看笔顺和例词，学完用小测验认一遍。五十音图也叫 50 音表（繁体「五十音圖」）。
 :::
 :::en
-The 46 basic kana in a grid of five vowels by ten rows: tap one to hear it. There is also a [printable A4 chart](#kana-sheet) and a [kana quiz](#kana-quiz).
+Tap a kana to hear it and see its stroke order and example words, then try the kana quiz.
 :::
 
 ---
@@ -157,10 +157,10 @@ A nasal sound — air flows through the nose:
 ## 五十音图与动词变形的关系||The Syllabary and Verb Conjugation
 
 :::zh
-**这才是重点！** 五十音图不只是读音表，它直接决定动词怎么变形：
+五十音图不只是读音表，它还决定动词怎么变形——刚开始认假名时可以先跳过，学到动词时再回来看：
 :::
 :::en
-**This is the real point!** The syllabary is not just a pronunciation chart — it directly determines how verbs conjugate:
+The syllabary is not just a pronunciation chart — it also decides how verbs conjugate. Skip this while you are still learning the kana and come back when you reach verbs:
 :::
 
 ### 动词变形 = 在同一行里移动||Verb Conjugation = Moving Within the Same Row
@@ -256,13 +256,6 @@ Now look at「飲む」— む is in **row ま, column う**:
 | お | Volitional | 書**こ** | 飲**も** | 話**そ** | 帰**ろ** |
 
 > **This is why Group 1 verbs are called "godan" (五段) verbs** — they hop across all five columns of the syllabary!
-:::
-
-:::zh
-<div class="next-step"><p class="ns-h">下一步</p><a class="ns-a" href="/lesson01/"><b>N5 第 1 课：判断句与助词基础</b><span>です、は和が——第一句完整的日语</span></a><a class="ns-a" href="/zh/n5-practice/?play=chal"><b>做 5 道 N5 题试试</b><span>今日挑战，2 分钟，不用注册</span></a></div>
-:::
-:::en
-<div class="next-step"><p class="ns-h">Next step</p><a class="ns-a" href="/lesson01/"><b>N5 lesson 1: basic sentences and particles</b><span>です, は and が: your first full Japanese sentence</span></a><a class="ns-a" href="/n5-practice/?play=chal"><b>Try 5 N5 questions</b><span>Today's challenge, 2 minutes, no sign-up</span></a></div>
 :::
 
 ## 五十音图常见问题||Common Questions about the Kana Chart

@@ -1,10 +1,12 @@
 // The syllabary page (lesson00): tap a kana to hear it, tap a row's label to
-// hear the row, switch a chart between hiragana and katakana, hide the romaji
-// to test yourself; and the kana quiz (#kana-quiz): see a kana → pick its
+// hear the row, show the charts in hiragana, katakana or both side by side
+// (one choice for the page, kept in jp_kana.m), hide the romaji to test yourself;
+// the in-page links under the header; and the kana quiz (#kana-quiz): see a kana → pick its
 // reading, or hear a sound → pick the kana. Data from build.js (window.JP_KANA:
 // { base, files: { sound id → mp3 }, seion, dakuon, yoon } as in lib/kana.js).
 // Per-kana results stay in this browser (localStorage jp_kana), never synced.
-// GA: kana_play {from chart|row|quiz}, kana_card {k, n}, kana_card_nav {via}, kana_script, kana_romaji,
+// GA: kana_play {from chart|row|quiz}, kana_card {k, n}, kana_card_nav {via}, kana_script {k: h|k|b}, kana_romaji,
+// kana_go {to: quiz|pdf} (the head's two buttons), kana_nav {to}, kana_adv {open}; the card to lesson 1 is next_step (build.js),
 // kana_quiz_start / kana_quiz_finish {mode, set, script, n, right, sec}.
 (function () {
   var D = window.JP_KANA;
@@ -58,27 +60,22 @@
   }
 
   // ── Charts ──
-  var romaji = store.r !== 0;
-  function applyRomaji() {
+  // Script and romaji are the page's, not a chart's: <html data-km / data-kr> (CSS shows and hides; the
+  // build's early script has set them from the saved choice before the first paint).
+  var root = document.documentElement;
+  var mode = store.m === 'h' || store.m === 'k' ? store.m : 'b', romaji = store.r !== 0;
+  function applyMode() {
+    root.setAttribute('data-km', mode);
     document.querySelectorAll('.kana-chart').forEach(function (c) {
-      c.classList.toggle('kc-nor', !romaji);
-      var b = c.querySelector('[data-act="romaji"]');
-      if (b) { b.setAttribute('aria-pressed', romaji ? 'true' : 'false'); }
+      if (!c.classList.contains('kc-lock')) c.setAttribute('data-script', mode === 'k' ? 'k' : 'h');
+      c.querySelectorAll('[data-act="mode"]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-k') === mode ? 'true' : 'false'); });
     });
+    var ht = document.querySelector('.kn-ht');   // the first chart's heading names what is on show
+    if (ht && D.heads) ht.textContent = D.heads[mode];
   }
-  function setScript(chart, k) {
-    chart.setAttribute('data-script', k);
-    chart.querySelectorAll('.kc').forEach(function (b) {
-      var h = b.getAttribute('data-h');
-      b.querySelector('.kc-k').textContent = k === 'k' ? kata(h) : h;
-    });
-    chart.querySelectorAll('.kr').forEach(function (b) {
-      var h = b.getAttribute('data-h');
-      if (h) b.querySelector('.kr-k').textContent = (k === 'k' ? kata(h) : h) + (EN ? '' : '行');
-    });
-    chart.querySelectorAll('[data-act="script"]').forEach(function (b) {
-      b.setAttribute('aria-pressed', b.getAttribute('data-k') === k ? 'true' : 'false');
-    });
+  function applyRomaji() {
+    if (romaji) root.removeAttribute('data-kr'); else root.setAttribute('data-kr', '0');
+    document.querySelectorAll('.kana-chart [data-act="romaji"]').forEach(function (b) { b.checked = romaji; });
   }
   var played = false;
   document.addEventListener('click', function (e) {
@@ -92,18 +89,30 @@
     } else if (t.classList.contains('kr')) {
       playRow([].slice.call(t.closest('tr').querySelectorAll('.kc')));
       ga('kana_play', { from: 'row' });
-    } else if (t.getAttribute('data-act') === 'script') {
-      setScript(chart, t.getAttribute('data-k'));
-      ga('kana_script', { k: t.getAttribute('data-k') });
-    } else if (t.getAttribute('data-act') === 'romaji') {
-      romaji = !romaji; store.r = romaji ? 1 : 0; save(store); applyRomaji();
-      ga('kana_romaji', { on: romaji ? 1 : 0 });
+    } else if (t.getAttribute('data-act') === 'mode') {
+      var was = row && row.parentNode ? cardH : null;
+      mode = t.getAttribute('data-k'); store.m = mode; save(store);
+      closeCard(); applyMode();
+      if (was) { var cl = cellFor(was, chart); if (cl) openCard(was, cl.closest('.kana-chart').getAttribute('data-script') === 'k', cl, true); }   // the open card follows the script
+      ga('kana_script', { k: mode });
     }
   });
-  document.addEventListener('click', function (e) {   // printable chart: view / pdf / png
-    var a = e.target.closest && e.target.closest('[data-ks]');
-    if (a) ga('kana_sheet', { f: a.getAttribute('data-ks') });
+  document.addEventListener('change', function (e) {
+    var t = e.target;
+    if (!t.matches || !t.matches('.kana-chart [data-act="romaji"]')) return;
+    romaji = t.checked; store.r = romaji ? 1 : 0; save(store); applyRomaji();
+    ga('kana_romaji', { on: romaji ? 1 : 0 });
   });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-ks], [data-kn]');
+    if (!a) return;
+    if (a.hasAttribute('data-ks')) ga('kana_sheet', { f: a.getAttribute('data-ks'), via: a.hasAttribute('data-kn') ? 'top' : 'sheet' });   // printable chart: view / pdf / png
+    if (a.hasAttribute('data-kn')) ga('kana_go', { to: a.getAttribute('data-kn') });   // the head's two buttons
+  });
+  // Once the reader has used the page (six kana opened, or a round of the quiz), the page may offer
+  // its bookmark / install card (build.js A2HS_JS waits for this here instead of a timer).
+  var engaged = false;
+  function engage() { if (engaged) return; engaged = true; try { document.dispatchEvent(new CustomEvent('jp-engaged')); } catch (e) {} }
   // ── Card: tap a kana → its sound, both scripts, a tip, two words, origin, look-alikes ──
   var CARDS = D.cards || {};
   var ORDER = [].concat(D.seion, D.dakuon, D.yoon).filter(Boolean);
@@ -240,14 +249,17 @@
       // to), as far as that leaves the tapped row below the page's header.
       if (!stay) {
         var r = box2.getBoundingClientRect(), nx = row.nextElementSibling;
-        var head = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 64;
+        // What covers the page's top once it has scrolled down: the sticky section strip under the header
+        // (on a phone the top bar slides away, so only the strip); the page's scroll padding otherwise.
+        var kn = document.querySelector('.kn-nav'), head = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 64;
+        if (kn) head = (innerWidth <= 768 ? parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--sat')) || 0 : parseFloat(getComputedStyle(kn).top) || 0) + kn.offsetHeight;
         var dy = Math.min((nx ? nx.getBoundingClientRect().bottom : r.bottom) + 8 - innerHeight, tr.getBoundingClientRect().top - head - 6);
         if (r.top < head) box2.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         else if (dy > 0) window.scrollBy({ top: dy, left: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
       }
     }
     if (curEl && curEl.classList.contains('kc')) { mark(curEl, false); curEl = sayBtn(); mark(curEl, true); }
-    if (!seen[h]) { seen[h] = 1; ga('kana_card', { k: h, n: Object.keys(seen).length }); }
+    if (!seen[h]) { seen[h] = 1; var ns = Object.keys(seen).length; ga('kana_card', { k: h, n: ns }); if (ns >= 6) engage(); }
   }
   // Previous / next (button or arrow key): the card stays where it is on the screen, also when it
   // moves under another row or into the next chart, so the button stays under the pointer; the
@@ -278,7 +290,62 @@
     var t = e.target.closest && e.target.closest('.kc');
     if (t) clip(t.getAttribute('data-s'));
   });
-  applyRomaji();
+  applyMode(); applyRomaji();
+
+  // ── In-page links: which part of the page is under the header ──
+  var nav = document.querySelector('.kn-nav');
+  if (nav) (function () {
+    var links = [].slice.call(nav.querySelectorAll('a')), strip = nav.firstElementChild;
+    var byId = {}; links.forEach(function (a) { byId[decodeURIComponent(a.getAttribute('href').slice(1))] = a; });
+    var heads = [].slice.call(document.querySelectorAll('article.lesson h2[id]')), cur, wait = false;
+    function spy() {
+      wait = false;
+      // the line: a little under the links' strip (on phones the bar above it comes and goes)
+      var line = Math.max(nav.getBoundingClientRect().bottom, 60) + 90, at = null;
+      for (var i = 0; i < heads.length; i++) { if (heads[i].getBoundingClientRect().top <= line) at = heads[i]; else break; }
+      var a = (at && byId[at.id]) || null;   // a part with no link of its own (the quiz, the printable chart) lights none
+      if (a === cur) return;
+      if (cur) cur.removeAttribute('aria-current');
+      cur = a;
+      if (a) {
+        a.setAttribute('aria-current', 'true');
+        var l = a.offsetLeft, r = l + a.offsetWidth;
+        if (l < strip.scrollLeft || r > strip.scrollLeft + strip.clientWidth) strip.scrollTo({ left: Math.max(0, l - 24), behavior: 'smooth' });
+      }
+    }
+    window.addEventListener('scroll', function () { if (!wait) { wait = true; requestAnimationFrame(spy); } }, { passive: true });
+    window.addEventListener('resize', spy);
+    // A link scrolls its heading to just under the strip itself: the browser's own jump uses one fixed padding,
+    // and on phones the top bar slides away as the page moves down, which left the heading far down the screen.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('.kn-nav a, .kn-cta a[href^="#"]'); if (!a) return;
+      var inNav = links.indexOf(a) >= 0;
+      if (inNav) ga('kana_nav', { to: links.indexOf(a) });
+      var id = decodeURIComponent(a.getAttribute('href').slice(1)), h = document.getElementById(id);
+      if (!h || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      var y = h.getBoundingClientRect().top + scrollY, down = y > scrollY;
+      var head = parseFloat(getComputedStyle(nav).top) || 0;
+      if (down && innerWidth <= 768) head = parseFloat(getComputedStyle(root).getPropertyValue('--sat')) || 0;   // the phone bar will have slid away
+      scrollTo({ top: Math.max(0, y - head - nav.offsetHeight - 12), behavior: 'smooth' });
+      try { history.replaceState(history.state, '', '#' + encodeURIComponent(id)); } catch (er) {}
+      if (!inNav) return;
+      if (cur) cur.removeAttribute('aria-current');
+      cur = a; a.setAttribute('aria-current', 'true');
+    });
+    spy();
+  })();
+  // The folded verb section opens for an address that points into it, and says when it is opened.
+  var adv = document.querySelector('details.kn-adv');
+  if (adv) {
+    var advFor = function () {
+      var id = ''; try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+      var el = id && document.getElementById(id);
+      if (el && adv.contains(el) && !adv.open) { adv.open = true; el.scrollIntoView(); }
+    };
+    advFor(); window.addEventListener('hashchange', advFor);
+    adv.addEventListener('toggle', function () { ga('kana_adv', { open: adv.open ? 1 : 0 }); });
+  }
 
   // ── Quiz ──
   var box = document.getElementById('kana-quiz');
@@ -370,6 +437,10 @@
     if (opt.mode === 'listen') play(snd, box.querySelector('.kq-play'));
   }
 
+  var IC_OK = '<svg class="kq-ic kq-ic-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  var IC_NO = '<svg class="kq-ic kq-ic-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+  // After an answer (aileen's rules, the same as on the practice pages): the wrong pick on pale red with
+  // a cross, the right option on the neutral ground with a tick; the answer line in the text colour on grey.
   function answer(i) {
     var x = q.list[q.i];
     if (!x || x.done) return;
@@ -379,8 +450,8 @@
     btns.forEach(function (b, j) {
       b.disabled = true;
       var oc = x.opts[j].c;
-      if (oc[0] === c[0]) b.classList.add('ok');
-      else if (j === i) b.classList.add('no');
+      if (oc[0] === c[0]) { b.classList.add('ok'); b.insertAdjacentHTML('beforeend', IC_OK); }
+      else if (j === i) { b.classList.add('no'); b.insertAdjacentHTML('beforeend', IC_NO); }
     });
     var first = !x.retry;
     if (first) {
@@ -391,9 +462,9 @@
     }
     if (!ok && !x.retry) q.list.push({ c: c, k: x.k, retry: true });   // missed ones come back once at the end
     var fb = box.querySelector('.kq-fb'), snd = soundOf(c[0], c[1]);
-    fb.innerHTML = ok ? '<span class="ok">' + T('对了', 'Correct') + '</span>'
-      : '<span class="no">' + T('正确答案：', 'Answer: ') + '<b lang="ja">' + esc(x.k) + '</b> = ' + esc(c[1]) + '</span>'
-        + ' <button type="button" class="kq-next" data-a="next">' + T('下一题', 'Next') + ' →</button>';
+    fb.innerHTML = ok ? '<span class="ok">' + IC_OK + T('对了', 'Correct') + '</span>'
+      : '<div class="kq-ans"><span class="kq-ans-l">' + T('正确答案', 'Answer') + '</span><b lang="ja">' + esc(x.k) + '</b><span class="kq-ans-r">' + esc(c[1]) + '</span>'
+        + '<button type="button" class="kq-next" data-a="next">' + T('下一题', 'Next') + ' →</button></div>';
     play(snd, null);
     if (ok) x.timer = setTimeout(next, opt.mode === 'read' ? 900 : 700);
     else { var nb = fb.querySelector('.kq-next'); if (nb) nb.focus({ preventScroll: true }); }
@@ -403,6 +474,7 @@
   function finish() {
     var n = q.list.filter(function (x) { return !x.retry; }).length, sec = Math.round((Date.now() - q.t0) / 1000);
     ga('kana_quiz_finish', { mode: opt.mode, set: opt.set, script: opt.script, n: n, right: q.right, sec: sec });
+    engage();
     var pct = Math.round(q.right / n * 100);
     box.innerHTML = '<div class="kq-end"><p class="kq-score"><b>' + q.right + ' / ' + n + '</b> · ' + pct + '% · ' + sec + T(' 秒', ' s') + '</p>'
       + (q.missed.length ? '<p>' + T('这轮错了：', 'Missed this round:') + '</p><div class="kq-missed">' + q.missed.map(function (c) {
