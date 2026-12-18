@@ -786,3 +786,15 @@ a.q-btn { text-decoration: none; }
 .q-sumlist .q-rl-more { margin: .3rem 0 0; padding: 0; background: none; border-radius: 0; }
 .q-sumlist .q-rl-more > summary { padding: .1rem 0; font-size: .9rem; font-weight: 400; color: var(--ui); }
 .q-sumlist .q-rl-more[open] > summary { color: var(--text-muted); margin-bottom: .4rem; }
+/* Practice home: the types of a part as tiles, three in a row — the name on the first line, how many
+   done on the second (aileen, 2026-12-18: a full-width row per type made the page long). */
+.q-types .q-rows { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
+.q-types .q-rows li { margin: 0; }
+.q-types .q-row { grid-template-columns: minmax(0, 1fr); align-content: start; gap: .45rem; height: 100%; padding: .7rem .85rem .75rem; text-align: left; }
+.q-types .q-row::after { content: none; }
+.q-types .q-row-name small { display: block; margin-top: .1rem; font-size: .78em; overflow: hidden; text-overflow: ellipsis; }
+.q-types .q-prog { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; gap: .3rem .5rem; text-align: left; }
+.q-types .q-prog .q-row-n { order: 1; }
+.q-types .q-prog-acc { order: 2; text-align: right; }
+.q-types .q-prog .q-bar { order: 3; grid-row: auto; grid-column: 1 / -1; height: 4px; }
+@media (max-width: 600px) { .q-types .q-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } .q-types .q-row { padding: .6rem .7rem .65rem; } }
