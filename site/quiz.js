@@ -1940,18 +1940,19 @@
     if (shown >= SIGN_MAX) return '';
     try { localStorage.setItem(SIGN_N, JSON.stringify({ d: today(), n: shown + 1 })); } catch (e) {}
     var N = { ans: Object.keys(S.answers).filter(function (k) { return S.answers[k] && S.answers[k].length; }).length, miss: Object.keys(S.review || {}).length, words: myWords().length };
-    var td = S.days[today()] || 0, c;
-    if (shown === 1 && td >= 10) c = { copy: 'today', h: t('今天你已经答了 ' + td + ' 道题', 'You’ve answered ' + td + ' questions today'),
-      p: t('这些记录现在只在这个浏览器里，清一下缓存或者换台电脑就没了。登录一下就一直在，免费，用 Google 或邮箱。', 'Right now they live only in this browser — clear its data or switch computers and they’re gone. Sign in and they stay. Free, with Google or email.') };
-    else if (shown === 2 && N.miss) c = { copy: 'review', h: t('在手机上接着复习这 ' + N.miss + ' 道错题', 'Review your ' + N.miss + ' missed question' + (N.miss > 1 ? 's' : '') + ' on your phone too'),
-      p: t('登录后错题本跟着你走：通勤路上用手机刷，回家用电脑接着做。免费，用 Google 或邮箱。', 'Sign in and your review list goes with you — on your phone on the way, on your laptop at home. Free, with Google or email.') };
-    else c = (N.ans || N.miss || N.words) ? { copy: 'loss', h: lossLine(N),
-      p: t('登录后换手机、换电脑都在，接着做。免费，用 Google 或邮箱。', 'Sign in and they follow you to any phone or laptop. Free, with Google or email.') } : { copy: 'save', h: t('保存你的进度', 'Keep your progress'),
-      p: t('登录后，做过的题、错题和生词本都存在账号里，换手机、换电脑都能接着做。免费，用 Google 或邮箱。', 'Sign in and your answers, misses and word list are kept in your account — carry on from any phone or laptop. Free, with Google or email.') };
-    track('sign_prompt', { where: 'result', copy: c.copy, n: shown + 1 });
-    return '<div class="sg" data-copy="' + esc(c.copy) + '"><p class="sg-h">' + esc(c.h) + '</p><p>' + esc(c.p) + '</p>' +
-      '<div class="sg-b"><button class="q-btn q-btn-primary" data-act="signin" data-k="ab-sign">' + t('登录，保存进度', 'Sign in to keep it') + '</button>' +
-      '<button class="sg-later" data-act="sign-later">' + t('以后再说', 'Not now') + '</button></div></div>';
+    // 2026-12-19 (aileen): one quiet card — a fixed title, and the reader's own totals as three
+    // figures instead of a sentence (they are the whole site's totals, not this set's). Until then
+    // the title itself carried the numbers (A/B cp, launched 11-30) and the day's 2nd / 3rd card
+    // had its own wording (today / review); `copy` now says only whether there was anything to count.
+    var copy = N.ans || N.miss || N.words ? 'stats' : 'save';
+    track('sign_prompt', { where: 'result', copy: copy, n: shown + 1 });
+    var fig = function (n, label) { return '<li><b>' + n + '</b><span>' + label + '</span></li>'; };
+    return '<div class="sg sg-v2" data-copy="' + copy + '"><div class="sg-t"><p class="sg-h">' + t('保存你的学习进度', 'Save your progress') + '</p>' +
+      '<p class="sg-s">' + t('登录后即可跨设备同步学习记录', 'Sign in to sync your study record across devices') + '</p></div>' +
+      (copy === 'stats' ? '<ul class="sg-n" aria-label="' + t('累计', 'So far') + '">' + fig(N.ans, t('累计答题', 'Answered so far')) + fig(N.miss, t('错题记录', 'To review')) + fig(N.words, t('生词记录', 'Saved words')) + '</ul>' : '') +
+      '<div class="sg-b"><button class="q-btn q-btn-primary" data-act="signin" data-k="ab-sign">' + t('登录并保存进度', 'Sign in and save') + '</button>' +
+      '<button class="sg-later" data-act="sign-later">' + t('以后再说', 'Not now') + '</button>' +
+      '<span class="sg-free">' + t('免费同步 · 用 Google 或邮箱登录', 'Free · with Google or email') + '</span></div></div>';
   }
   app.addEventListener('click', function (e) {
     var b = e.target.closest('.sg [data-act]');
@@ -1989,6 +1990,27 @@
     window.jpShare({ text: o.text, src: o.src, anchor: el, url: o.url || location.origin + location.pathname });
   }
 
+  var ICO_DONE = ico('<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>'), ICO_SHARE = ico('<path d="M12 2v13"/><path d="m16 6-4-4-4 4"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>');
+  function rsTime(ms) {
+    var sec = Math.max(1, Math.round(ms / 1000)), m = Math.floor(sec / 60); sec = sec % 60;
+    return m ? t(m + ' 分' + (sec ? ' ' + sec + ' 秒' : ''), m + ' min' + (sec ? ' ' + sec + ' s' : '')) : t(sec + ' 秒', sec + ' s');
+  }
+  // The share right as a ring: green arc on a grey track, the figure in the text colour.
+  function rsRing(pct) {
+    var C = 2 * Math.PI * 34;
+    return '<div class="q-rs-ring" role="img" aria-label="' + t('正确率 ', 'Accuracy ') + pct + '%"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="q-rs-track" cx="40" cy="40" r="34"/>' +
+      (pct ? '<circle class="q-rs-arc" cx="40" cy="40" r="34" stroke-dasharray="' + (C * pct / 100).toFixed(1) + ' ' + C.toFixed(1) + '" transform="rotate(-90 40 40)"/>' : '') +
+      '</svg><span class="q-rs-pct"><b>' + pct + '<small>%</small></b><i>' + t('正确率', 'Accuracy') + '</i></span></div>';
+  }
+  // Plain rules, nothing asked of a server: `wrong` = missed, `bad` = missed or guessed.
+  function rsAdvice(pct, wrong, bad) {
+    if (!bad) return t('全部答对。可以再来一组，或者换一个题型试试。', 'All correct. Take another set, or try a different question type.');
+    if (!wrong) return t('都答对了，其中有猜对的：重做一遍确认一下。', 'All right, some of them guessed: redo those to make sure.');
+    var en = wrong > 1 ? 'the ' + wrong + ' you missed' : 'the one you missed';
+    if (pct >= 80) return t('掌握得不错。看一下错的 ' + wrong + ' 题的解析，再来一组。', 'Solid. Read the explanation of ' + en + ', then take another set.');
+    if (pct >= 50) return t('先把错的 ' + wrong + ' 题重做一遍，再做新题。', 'Redo ' + en + ' before moving on to new questions.');
+    return t('这一组有点难。先看解析把错题弄懂，再重做一遍。', 'A hard set. Read the explanations first, then redo the ones you missed.');
+  }
   function summary() {
     view(false);
     var s = S.session, res = s.res;
@@ -2000,28 +2022,55 @@
     // The result-page experiments (another set, sign-in card) aren't for the daily challenge.
     if (!chal) hook('quizFinish', JSON.stringify({ kind: s.kind, ok: ok, size: res.length, level: LEVEL }));
     if (chal) chalSave(s.label, res.map(function (r) { return r.ok && !r.g ? 1 : 0; }));
-    var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button></div>' +
-      '<div class="q-card q-summary">' + (chal ? chalResult(s.label) : '<p class="q-score">' + ok + ' / ' + res.length + '</p><p class="q-muted">' + t('用时约 ', 'About ') + Math.max(mins, 1) + t(' 分钟', ' min') + '</p>' + (shareBtn() ? '<p class="q-share">' + shareBtn() + '</p>' : '')) + (chal ? syncHint('set') : signCard());
+    // 2026-12-19 (aileen's Session Summary spec): no card around the whole page any more. The
+    // result card (ring, counts, time, a mark per question, the next step), the sign-in card for
+    // a signed-out reader, the set's questions with a filter, the way to everything answered.
+    var total = res.length, pct = Math.round(ok / total * 100), wrong = total - ok;
+    var nm = function (r) { return r.ok ? (r.g ? t('猜对', 'Guessed right') : t('答对', 'Right')) : t('答错', 'Wrong'); };
+    var h = '<div class="q-rs"><div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button></div>' +
+      '<section class="q-card q-summary q-rs-card">';
+    if (chal) h += chalResult(s.label);
+    else {
+      h += '<div class="q-rs-head"><h2 class="q-rs-title">' + ICO_DONE + t('本组练习已完成', 'Set complete') + '</h2>' +
+        (shareBtn() ? '<button class="q-rs-share" data-act="share" aria-label="' + t('分享成绩', 'Share my score') + '" data-tip="' + t('分享成绩', 'Share my score') + '">' + ICO_SHARE + '</button>' : '') + '</div>' +
+        '<div class="q-rs-over">' + rsRing(pct) + '<dl class="q-rs-nums">' +
+        '<div><dt>' + t('题目', 'Questions') + '</dt><dd>' + total + '</dd></div>' +
+        '<div class="q-rs-ok"><dt>' + ICO_OK + t('答对', 'Right') + '</dt><dd>' + ok + '</dd></div>' +
+        '<div class="q-rs-bad"><dt>' + ICO_NO + t('答错', 'Wrong') + '</dt><dd>' + wrong + '</dd></div>' +
+        '<div><dt>' + t('用时', 'Time') + '</dt><dd class="q-rs-time">' + rsTime(res.reduce(function (a, r) { return a + (r.ms || 0); }, 0)) + '</dd></div></dl></div>' +
+        '<ol class="q-rs-marks" aria-label="' + t('每题的结果', 'Each question') + '">' + res.map(function (r, i) {
+          return '<li><button class="q-rs-m ' + (r.ok ? 'q-rs-ok' : 'q-rs-bad') + '" data-act="rs-jump" data-k="' + (i + 1) + '" aria-label="' + t('第 ' + (i + 1) + ' 题：', 'Question ' + (i + 1) + ': ') + nm(r) + '"><span>' + (i + 1) + '</span>' + (r.ok ? ICO_OK : ICO_NO) + '</button></li>';
+        }).join('') + '</ol>';
+      // One line of advice from the share right, and the grammar point missed most often.
+      var cnt = {}; bad.forEach(function (r) { var ref = (Q[r.id].refs || [])[0]; if (ref) cnt[ref] = (cnt[ref] || 0) + 1; });
+      var top = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; })[0], p = top && D.refs[top];
+      h += '<p class="q-rs-tip">' + rsAdvice(pct, wrong, bad.length) + (p ? ' ' + t('可以先复习：', 'Worth going over first: ') + '<a href="' + LESSON_BASE + p.lesson + '/#' + encodeURI(p.slug) + '">' + esc(EN ? p.en : p.zh) + '</a>' : '') + '</p>';
+    }
+    // The next step sits in the card, not under the list. Below 80 % the misses come first.
+    var first = bad.length && pct < 80;
+    var retryB = bad.length ? '<button class="q-btn' + (first ? ' q-btn-primary' : '') + '" data-act="retry">' + t('重做错题', 'Redo the misses') + '</button>' : '';
+    var nextB = s.kind === 'today' ? todayNext() : '<button class="q-btn q-btn-primary" data-act="again">' + (chal ? t('接着做今日练习', 'Go on with today’s practice') : t('再来一组', 'Another set')) + '</button>';
+    if (first) nextB = nextB.replace(' q-btn-primary', '');
+    h += '<div class="q-actions q-rs-acts">' + (first ? retryB + nextB : nextB + retryB) +
+      (chal && spPool().length >= 8 ? '<button class="q-btn" data-act="sp-intro">⚡ ' + t('60 秒速答', '60-second sprint') + '</button>' : '') + '</div></section>' +
+      (chal ? syncHint('set') : signCard());
     // Every question of the set, right ones too, each with its answer and explanation one tap
     // away (until 2026-12-18 only the misses were listed; aileen and a reader both looked for
     // "the ones I just did" and found nothing).
-    h += '<h2>' + (bad.length ? t('这一组的题', 'This set') : t('全对！', 'All correct!')) + '</h2><ul class="q-sumlist q-sum-all">' + res.map(function (r) {
-      var q = Q[r.id], miss = !r.ok;
-      var mine = r.ok ? (r.g ? t('猜对', 'Guessed right') : t('答对', 'Right')) : (whyTag((whyRecord(r.id) || {}).y) + (r.c == null ? t('不会', 'Didn’t know') : t('你选 ', 'You: ') + '<span lang="ja">' + q.options[r.c] + '</span>') + ' · ' + t('答案 ', 'Answer: ') + '<span lang="ja">' + q.options[q.answer] + '</span>');
-      return '<li><div class="q-sumstem q-dn-stem"><span class="q-dn-mark ' + (miss ? 'q-v-bad">✗' : 'q-v-ok">' + (r.g ? '△' : '✓')) + '</span><span lang="ja">' + sumLabel(q) + '</span></div>' +
-        '<div class="q-muted q-dn-meta">' + esc(bi(D.types[q.type])) + ' · ' + mine + '</div>' +
-        '<details class="q-rl-more" data-dn="' + q.id + '"><summary>' + t('答案和解析', 'Answer and explanation') + '</summary></details></li>';
-    }).join('') + '</ul>';
-    if (bad.length) {
-      // The grammar point missed most often.
-      var cnt = {}; bad.forEach(function (r) { var ref = (Q[r.id].refs || [])[0]; if (ref) cnt[ref] = (cnt[ref] || 0) + 1; });
-      var top = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; })[0], p = top && D.refs[top];
-      if (p) h += '<p>' + ICO_BOOK + t('去复习：', 'Go over: ') + '<a href="' + LESSON_BASE + p.lesson + '/#' + encodeURI(p.slug) + '">' + esc(EN ? p.en : p.zh) + '</a></p>';
-    }
-    h += '<div class="q-actions">' + (bad.length ? '<button class="q-btn" data-act="retry">' + t('重做错题', 'Redo the misses') + '</button>' : '') +
-      (s.kind === 'today' ? todayNext() : '<button class="q-btn q-btn-primary" data-act="again">' + (chal ? t('接着做今日练习', 'Go on with today’s practice') : t('再来一组', 'Another set')) + '</button>') +
-      (chal && spPool().length >= 8 ? '<button class="q-btn" data-act="sp-intro">⚡ ' + t('60 秒速答', '60-second sprint') + '</button>' : '') + '</div>' +
-      '<p class="q-sum-more"><button class="q-link" data-act="done-list" data-k="result">' + t('以前做过的题 ›', 'Everything I’ve answered ›') + '</button></p></div>';
+    var fb = function (k, label, n) { return '<button class="q-btn q-filter-btn" data-act="rs-f" data-k="' + k + '" aria-pressed="' + (k === 'all') + '"' + (n ? '' : ' disabled') + '>' + label + ' <span class="q-muted">' + n + '</span></button>'; };
+    h += '<section class="q-card q-rs-rev"><div class="q-rs-revh"><h2>' + t('本组题目回顾', 'This set’s questions') + '</h2>' +
+      '<div class="q-filter" role="group" aria-label="' + t('筛选', 'Filter') + '">' + fb('all', t('全部', 'All'), total) + fb('bad', t('错题', 'Missed'), wrong) + fb('ok', t('答对', 'Right'), ok) + '</div></div>' +
+      '<ul class="q-sumlist q-sum-all q-rs-list" data-f="all">' + res.map(function (r, i) {
+      var q = Q[r.id], miss = !r.ok, star = q.type === 'narabe' ? '★ ' : '';
+      return '<li data-ok="' + (miss ? 0 : 1) + '" id="q-rs-' + (i + 1) + '">' +
+        '<div class="q-rs-qh"><span class="q-rs-st ' + (miss ? 'q-rs-bad' : 'q-rs-ok') + '">' + (miss ? ICO_NO : ICO_OK) + '</span><b>' + t('第 ' + (i + 1) + ' 题', 'Question ' + (i + 1)) + '</b><span class="q-muted">' + esc(bi(D.types[q.type])) + '</span>' +
+        (miss ? whyTag((whyRecord(r.id) || {}).y) : '<span class="q-rs-okt">' + nm(r) + '</span>') + '</div>' +
+        '<div class="q-sumstem" lang="ja">' + sumLabel(q) + '</div>' +
+        (miss ? '<dl class="q-rs-cmp"><div><dt>' + t('正确答案', 'Correct answer') + '</dt><dd class="q-rs-right" lang="ja">' + star + q.options[q.answer] + okjOf(q, q.answer) + '</dd></div>' +
+          '<div><dt>' + t('你的答案', 'Your answer') + '</dt><dd class="q-rs-mine"' + (r.c == null ? '>' + t('不会', 'Didn’t know') : ' lang="ja">' + star + q.options[r.c] + okjOf(q, r.c)) + '</dd></div></dl>' : '') +
+        '<details class="q-rl-more" data-dn="' + q.id + '"><summary><span class="q-rs-open">' + t('查看解析', 'Show the explanation') + '</span><span class="q-rs-close">' + t('收起解析', 'Hide the explanation') + '</span></summary></details></li>';
+    }).join('') + '</ul></section>' +
+      '<p class="q-sum-more"><button class="q-link" data-act="done-list" data-k="result">' + t('查看历史答题记录 ›', 'Everything I’ve answered ›') + '</button></p>';
     // After a set with listening in it, one quiet line pointing at the podcast's
     // episodes at this level (no pop-up, nothing in the way).
     if (!MOCK && !PAST && res.some(function (r) { return groupOf(Q[r.id]) === 'dokkai'; })) h += newsLine();
@@ -2031,7 +2080,7 @@
     app._share = chal ? chalShare(s.label) : { text: t('我在 jpnotes.dev 做了一组 JLPT ' + LEVEL + ' 练习题，' + res.length + ' 题对了 ' + ok + ' 题。免费题库，每题都有解析：', 'I just did a JLPT ' + LEVEL + ' practice set on jpnotes.dev: ' + ok + '/' + res.length + ' right. Free questions, each with an explanation:'), src: 'quiz_result' };
     S.session = null; save();
     app._last = { kind: s.kind, label: s.label, bad: bad.map(function (r) { return r.id; }) };
-    app.innerHTML = h;
+    app.innerHTML = h + '</div>';
     toTop();   // the last question's 看结果 is pressed at the bottom of a long answer area: start the result at its score
   }
 
@@ -3384,6 +3433,15 @@
       var done = function (ok) { det.outerHTML = '<p class="q-muted q-report">' + (ok ? t('谢谢！这题之后不会再出给你，我会检查。', 'Thanks — you won’t see this one again, and it’ll be checked.') + (window.jpFeedback.sentNote ? ' ' + window.jpFeedback.sentNote(email).replace(/^[^！!]*[！!—]\s*/, '') : '') : t('没发出去，但这题之后不会再出给你。', 'Couldn’t send it, but you won’t see this one again.')) + '</p>'; };
       if (window.jpFeedback) window.jpFeedback.send({ kind: 'question', qid: id, reason: reason, choice: last ? last.c : null, text: det.querySelector('textarea').value.trim(), email: email }).then(function () { done(true); }, function () { done(false); });
       else done(false);
+    }
+    else if (act === 'rs-f' || act === 'rs-jump') {
+      // The result's list: 全部 / 错题 / 答对 only hides rows; a mark in the result card goes to its question.
+      var rl = app.querySelector('.q-rs-list'); if (!rl) return;
+      var f = act === 'rs-f' ? el.getAttribute('data-k') : 'all';
+      rl.setAttribute('data-f', f);
+      [].forEach.call(app.querySelectorAll('[data-act="rs-f"]'), function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-k') === f)); });
+      if (act === 'rs-f') track('result_filter', { level: LEVEL, f: f });
+      else { var li = document.getElementById('q-rs-' + el.getAttribute('data-k')); if (li) { li.scrollIntoView({ block: 'start' }); li.classList.remove('q-rs-hit'); void li.offsetWidth; li.classList.add('q-rs-hit'); } track('result_jump', { level: LEVEL }); }
     }
     else if (act === 'retry') start('retry', arrange(app._last.bad.map(function (id) { return Q[id]; })));
     else if (act === 'again') { if (app._last.kind === 'retry' || app._last.kind === 'chal') startKind('daily'); else startKind(app._last.kind, app._last.label); }
