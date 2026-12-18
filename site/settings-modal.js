@@ -722,11 +722,15 @@
       shownHere = true;
       var en = isEnUi(), c = document.createElement('div');
       c.className = 'sv-invite';
-      c.setAttribute('style', 'margin:1rem 0;padding:.9rem 1rem;border:1px solid var(--ui);border-radius:var(--radius);background:var(--ui-soft);display:flex;gap:.8rem;align-items:center;flex-wrap:wrap');
-      c.innerHTML = '<div style="flex:1;min-width:12rem"><b>' + (en ? 'One minute to shape this site?' : '花 1 分钟，帮我们决定接下来做什么？') + '</b><div style="font-size:.88rem;color:var(--text-muted);margin-top:.2rem">' +
-        (en ? 'A short survey: what you use, and whether you’d want AI speaking practice, videos or a podcast.' : '一份很短的问卷：你常用什么，想不想要 AI 口语陪练、讲解视频、播客。') + '</div></div>' +
-        '<a href="' + (en ? '/survey/' : '/zh/survey/') + '" data-sv="go" style="padding:.45rem 1rem;border-radius:8px;background:var(--ui);color:var(--ui-on);text-decoration:none;font-weight:600">' + (en ? 'Take the survey' : '去填问卷') + '</a>' +
-        '<button type="button" data-sv="no" aria-label="' + (en ? 'No thanks' : '不了') + '" style="font:inherit;border:0;background:none;color:var(--text-muted);cursor:pointer;padding:.3rem">✕</button>';
+      // 2026-12-19 (aileen): the last block of the result page, a quiet row — neutral box, the
+      // link as text. On the other result screens (daily challenge, sprint) it stays under the card.
+      var rs = app.querySelector('.q-rs');
+      c.setAttribute('style', 'margin:' + (rs ? '0' : '1rem 0') + ';padding:.7rem .5rem .7rem 1rem;border:1px solid var(--border);border-radius:var(--radius-xl,12px);background:var(--card-bg);display:flex;gap:.3rem .9rem;align-items:center;flex-wrap:wrap');
+      c.innerHTML = '<div style="flex:1;min-width:11rem"><b style="font-size:.95rem">' + (en ? 'Help us improve jpnotes' : '帮助我们改进 jpnotes') + '</b><div style="font-size:.85rem;color:var(--text-muted);margin-top:.1rem">' +
+        (en ? 'Tell us what you need for your study — about 1 minute' : '分享你的学习需求，约 1 分钟') + '</div></div>' +
+        '<a href="' + (en ? '/survey/' : '/zh/survey/') + '" data-sv="go" style="padding:.35rem .3rem;color:var(--ui);text-decoration:none;font-weight:600;white-space:nowrap">' + (en ? 'Take the survey' : '填写问卷') + '</a>' +
+        '<button type="button" data-sv="no" aria-label="' + (en ? 'No thanks' : '不了') + '" style="font:inherit;border:0;background:none;color:var(--text-muted);cursor:pointer;padding:.3rem .5rem">✕</button>';
+      if (rs) rs.appendChild(c); else
       sum.after(c);
       ls('jp_survey_n', String((+ls('jp_survey_n') || 0) + 1));
       if (window.gaEvent) window.gaEvent('survey_show', {});

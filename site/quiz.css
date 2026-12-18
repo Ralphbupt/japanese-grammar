@@ -978,6 +978,33 @@ body.quiz-busy .q-head-sync { display: none; }
   .q-rs-cmp dd + * , .q-rs-cmp > div + div dt { margin-top: .5rem; }
 }
 @media (prefers-reduced-motion: reduce) { .q-rs-hit { animation: none; } }
+/* under the result: 继续学习 cards, the board as a quiet row (the survey invitation, from
+   settings-modal.js, is the last block) */
+.q-go-h { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .7rem; }
+.q-go-h h2 { margin: 0; font-size: 1.05rem; color: var(--text-strong, var(--text)); }
+.q-go-lv { font-size: .82rem; font-weight: 600; color: var(--text-muted); }
+.q-go-list { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: .8rem; }
+.q-go-c { display: flex; align-items: flex-start; gap: .75rem; padding: .9rem 1rem; border: 1px solid var(--border); border-radius: var(--radius-xl, 12px); background: var(--card-bg); color: var(--text); text-decoration: none; transition: border-color .12s; }
+.q-go-c:hover, .q-go-c:focus-visible { border-color: var(--ui); text-decoration: none; }
+.q-go-ic { flex: none; display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: 8px; background: var(--q-note); color: var(--text-muted); }
+.q-go-ic .ico, .q-go-ar .ico, .q-aux .q-ask .ico { width: 1.1rem; height: 1.1rem; margin: 0; }
+.q-go-tx { flex: 1; min-width: 0; display: grid; gap: .1rem; }
+.q-go-tx b { font-size: .98rem; line-height: 1.5; color: var(--text-strong, var(--text)); }
+.q-go-tx i { font-style: normal; font-size: .85rem; line-height: 1.5; color: var(--text-muted); }
+.q-go-ar { display: none; align-self: center; color: var(--text-muted); }
+.q-go .q-podcast { margin: .8rem 0 0; }
+.q-aux { display: flex; align-items: center; gap: .75rem; padding: .75rem 1rem; border-radius: var(--radius-xl, 12px); background: var(--q-note); }
+.q-aux .q-go-ic { background: none; width: 1.6rem; }
+.q-aux .q-ask { flex: none; display: inline-flex; align-items: center; gap: .1em; padding: .3rem 0 .3rem .4rem; font-size: .92rem; font-weight: 600; color: var(--ui); text-decoration: none; white-space: nowrap; }
+.q-aux .q-ask:hover, .q-aux .q-ask:focus-visible { text-decoration: underline; }
+.q-aux .q-ask .ico { width: 1em; height: 1em; }
+@media (max-width: 700px) {
+  .q-go-list { grid-auto-flow: row; gap: .5rem; }
+  .q-go-c { align-items: center; padding: .7rem .9rem; }
+  .q-go-ar { display: inline-flex; }
+  .q-aux { flex-wrap: wrap; padding: .75rem .9rem; }
+  .q-aux .q-go-tx { flex-basis: 60%; }
+}
 /* Phones flatten .q-card (one gutter only); the result's blocks are separate cards there too. */
 @media (max-width: 768px) {
   .q-rs .q-card { border: 1px solid var(--border); border-radius: var(--radius-xl, 12px); background: var(--card-bg); }

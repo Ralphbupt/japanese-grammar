@@ -2011,6 +2011,25 @@
     if (pct >= 50) return t('先把错的 ' + wrong + ' 题重做一遍，再做新题。', 'Redo ' + en + ' before moving on to new questions.');
     return t('这一组有点难。先看解析把错题弄懂，再重做一遍。', 'A hard set. Read the explanations first, then redo the ones you missed.');
   }
+  var ICO_WAVE = ico('<path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/>'), ICO_CHAT = ico('<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>'), ICO_CHEV = ico('<path d="m9 18 6-6-6-6"/>');
+  // 继续学习: the level's news, grammar audio and vocabulary audio pages that exist (#quiz-app
+  // data-listen, as listenLine / newsLink read it), each a whole card to tap. After a set with
+  // listening in it the line about the podcast stays, under the cards.
+  function rsMore(hasCk, askId) {
+    var have = ' ' + (app.getAttribute('data-listen') || '') + ' ', lv = String(LEVEL || '').toLowerCase(), base = EN ? '/' : '/zh/', cs = [];
+    var card = function (href, key, icon, title, desc) {
+      return '<a class="q-go-c" href="' + base + lv + href + '" data-listen="' + key + '" data-where="result"><span class="q-go-ic">' + icon + '</span><span class="q-go-tx"><b>' + title + '</b><i>' + desc + '</i></span><span class="q-go-ar" aria-hidden="true">' + ICO_CHEV + '</span></a>';
+    };
+    if (/^n[1-5]$/.test(lv)) {
+      if (have.indexOf(' news ') >= 0) cs.push(card('-news/', 'news', ICO_BOOK, t('日语新闻', 'Japanese news'), t('阅读真实语境中的日语，支持翻译和查词', 'Real Japanese to read, with a translation and tap-to-look-up')));
+      if (have.indexOf(' ga ') >= 0) cs.push(card('-grammar-audio/', 'ga', ICO_EAR, t('语法听读', 'Grammar audio'), t('边听边学，巩固语法知识', 'Listen as you go: every grammar point read aloud')));
+      if (have.indexOf(' vl-' + (EN ? 'en' : 'zh') + ' ') >= 0) cs.push(card('-vocabulary-list/', 'vl', ICO_WAVE, t('词汇听读', 'Vocabulary audio'), t('通过听读复习真题词汇', 'Review the words past tests used, by ear')));
+    }
+    var h = cs.length ? '<section class="q-go"><div class="q-go-h"><h2>' + t('继续学习', 'Keep going') + '</h2><span class="q-go-lv">JLPT ' + esc(LEVEL) + '</span></div><div class="q-go-list">' + cs.join('') + '</div>' + (hasCk ? podcastLine() : '') + '</section>' : hasCk ? podcastLine() : '';
+    var ask = askLink(askId, 'result', t('去讨论区', 'Go to the board') + ICO_CHEV);
+    if (ask) h += '<div class="q-aux"><span class="q-go-ic">' + ICO_CHAT + '</span><span class="q-go-tx"><b>' + t('还有没弄懂的题目？', 'Still stuck on a question?') + '</b><i>' + t('和其他学习者一起交流', 'Talk it over with other learners') + '</i></span>' + ask + '</div>';
+    return h;
+  }
   function summary() {
     view(false);
     var s = S.session, res = s.res;
@@ -2071,12 +2090,9 @@
         '<details class="q-rl-more" data-dn="' + q.id + '"><summary><span class="q-rs-open">' + t('查看解析', 'Show the explanation') + '</span><span class="q-rs-close">' + t('收起解析', 'Hide the explanation') + '</span></summary></details></li>';
     }).join('') + '</ul></section>' +
       '<p class="q-sum-more"><button class="q-link" data-act="done-list" data-k="result">' + t('查看历史答题记录 ›', 'Everything I’ve answered ›') + '</button></p>';
-    // After a set with listening in it, one quiet line pointing at the podcast's
-    // episodes at this level (no pop-up, nothing in the way).
-    if (!MOCK && !PAST && res.some(function (r) { return groupOf(Q[r.id]) === 'dokkai'; })) h += newsLine();
-    if (res.some(function (r) { return isCk(Q[r.id]); })) h += podcastLine();
-    if (!chal && !MOCK && !PAST) h += listenLine();
-    if (!chal && !MOCK && !PAST) h += '<p class="q-muted q-ask-line">' + t('有题没弄懂？', 'Stuck on one? ') + askLink(bad.length ? bad[0].id : '', 'result', t('去讨论区问问 →', 'Ask on the discussion board →')) + '</p>';
+    // Under the result (2026-12-19, aileen): what to go on with as cards of one kind, then the
+    // discussion board as a quiet row. The survey invitation (settings-modal.js) comes last.
+    if (!chal && !MOCK && !PAST) h += rsMore(res.some(function (r) { return isCk(Q[r.id]); }), bad.length ? bad[0].id : '');
     app._share = chal ? chalShare(s.label) : { text: t('我在 jpnotes.dev 做了一组 JLPT ' + LEVEL + ' 练习题，' + res.length + ' 题对了 ' + ok + ' 题。免费题库，每题都有解析：', 'I just did a JLPT ' + LEVEL + ' practice set on jpnotes.dev: ' + ok + '/' + res.length + ' right. Free questions, each with an explanation:'), src: 'quiz_result' };
     S.session = null; save();
     app._last = { kind: s.kind, label: s.label, bad: bad.map(function (r) { return r.id; }) };
