@@ -112,7 +112,7 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
 /* While a set runs the page is the question (aileen, 2026-12-18): no breadcrumb, title, description or link row above it,
    no comment box below. The set a first visit starts by itself (body.quiz-fq) keeps the title as one small line.
    On wide screens the floating buttons at the top right keep their row to themselves. */
-body.quiz-busy #content > .breadcrumb, body.quiz-busy .quiz-head > p, body.quiz-busy #discuss, body.quiz-busy #quiz-feedback { display: none; }
+body.quiz-busy #content > .breadcrumb, body.quiz-busy #content > .sk-tabs, body.quiz-busy .quiz-head > p, body.quiz-busy #discuss, body.quiz-busy #quiz-feedback { display: none; }
 body.quiz-busy:not(.quiz-fq) .quiz-head { display: none; }
 body.quiz-busy.quiz-fq .quiz-head h1 { margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.5; color: var(--text-muted); }
 @media (min-width: 769px) { body.quiz-busy:not(.quiz-fq) #quiz-app { margin-top: 2.6rem; } }
@@ -717,3 +717,51 @@ body.quiz-busy .quiz-about { display: none; }
   .q-types .q-row-name small { display: block; }
 }
 a.q-btn { text-decoration: none; }
+
+/* ── The answer area (2026-12-18, aileen's review: "特别乱") ─────────────────────────────
+   Sections in a fixed order, told apart by a rule and space; colour only says right
+   (green), wrong (soft red) and the one main action (ink blue). No boxes with backgrounds. */
+.q-explain .q-sec { padding: .85rem 0 .8rem; border-top: 1px solid var(--border); }
+.q-explain .q-sec:first-child { padding-top: .1rem; border-top: 0; }
+.q-explain .q-sec > :last-child, .q-explain .q-sent > :last-child { margin-bottom: 0; }
+.q-explain .q-sec > :first-child { margin-top: 0; }
+.q-sec-h { margin: 0 0 .3rem; font-size: .8rem; font-weight: 600; letter-spacing: .02em; color: var(--text-muted); }
+.q-verdict { margin: 1.3rem 0 .7rem; font-size: 1.12rem; }
+.q-minebox, .q-okbox { margin: .2rem 0 .9rem; padding: .05rem 0 .05rem .85rem; border: 0; border-radius: 0; background: none; border-left: 3px solid color-mix(in srgb, var(--q-bad) 55%, transparent); }
+.q-okbox { border-left-color: color-mix(in srgb, var(--q-ok) 60%, transparent); }
+.q-minebox .q-box-k, .q-okbox .q-box-k { margin: 0 0 .15rem; }
+.q-okbox .q-why { margin: .2rem 0 0; }
+.q-sent { margin: 0 0 .7rem; padding: 0; border: 0; border-radius: 0; background: none; }
+.q-sent .q-full { margin-top: 0 !important; }
+.q-explain details.fd, .q-explain .q-weasy, .q-explain .q-wmore { margin: .5rem 0; padding: 0; background: none; border-radius: 0; }
+.q-explain details.fd > summary { padding: 0; font-size: .9rem; font-weight: 400; color: var(--text-muted); }
+.q-explain details.fd > summary:hover, .q-explain .q-weasy > summary:hover, .q-explain .q-wmore > summary:hover { color: var(--link); }
+.q-explain details.fd > summary::marker, .q-explain .q-weasy > summary::marker, .q-explain .q-wmore > summary::marker { color: inherit; }
+.q-explain .q-weasy > summary, .q-explain .q-wmore > summary { padding: 0; font-weight: 400; }
+.q-explain .q-words { margin: 0 0 .7rem; }
+.q-explain .q-my { margin: .2rem 0 .8rem; }
+.q-explain .q-point { margin: 0 0 .7rem; padding: 0; border: 0; border-radius: 0; background: none; }
+/* What to do with the question: AI (the one filled button), break-down, then note / share / save at the right. */
+.q-acts { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: .85rem 0 .2rem; border-top: 1px solid var(--border); }
+.q-acts .q-act { padding: .42em .95em; font-size: .9rem; }
+.q-acts .q-act-ai { background: var(--ui-soft); border-color: transparent; color: var(--ui); font-weight: 600; }
+.q-acts .q-act-ai:hover:not(:disabled) { border-color: var(--ui); }
+.q-acts .q-act-ai .ico { width: 1.05em; height: 1.05em; }
+.q-acts-r { display: inline-flex; flex-wrap: wrap; gap: .4rem; margin-left: auto; }
+.q-acts .q-fav { padding: .42em .8em; font-size: .85rem; }
+.q-explain .q-tools { margin-top: .5rem; padding-top: 0; border-top: 0; }
+/* 下一题 is a bar of its own at the foot of the card, not a button floating over the text. */
+.q-card > .q-feedback > .q-next { margin: 1rem -1.3rem -1.4rem; padding: .7rem 1.3rem calc(.7rem + var(--sab, env(safe-area-inset-bottom, 0px))); background: var(--card-bg); border-top: 1px solid var(--border); border-radius: 0 0 var(--radius-xl, 12px) var(--radius-xl, 12px); }
+.q-sub > .q-feedback > .q-next { background: var(--card-bg); border-top: 1px solid var(--border); padding-top: .7rem; }
+@media (max-width: 768px) {
+  .q-card > .q-feedback > .q-next, .q-sub > .q-feedback > .q-next { margin: 1rem -1rem -.6rem; padding: .6rem 1rem calc(.6rem + var(--sab, env(safe-area-inset-bottom, 0px))); background: var(--bg); border-radius: 0; }
+  .q-explain .q-sent, .q-explain .q-point { padding: 0; }
+  .q-minebox, .q-okbox { padding: .05rem 0 .05rem .7rem; }
+  .q-acts-r { margin-left: 0; }
+}
+/* The result page lists the whole set; a link to everything answered sits under its buttons. */
+.q-sum-more { margin: 1rem 0 0; font-size: .92rem; }
+/* 答案和解析 under a listed question: a plain link-like line until it is opened, not a band. */
+.q-sumlist .q-rl-more { margin: .3rem 0 0; padding: 0; background: none; border-radius: 0; }
+.q-sumlist .q-rl-more > summary { padding: .1rem 0; font-size: .9rem; font-weight: 400; color: var(--ui); }
+.q-sumlist .q-rl-more[open] > summary { color: var(--text-muted); margin-bottom: .4rem; }

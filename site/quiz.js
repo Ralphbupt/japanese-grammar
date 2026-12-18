@@ -1573,33 +1573,40 @@
     // 不会 before answering; 其实是猜的 after a right answer (both go on the review list).
     // The verdict line: the verdict on the left, 其实是猜的 / ☆ on the right of the same line.
     var h = '<div class="q-verdict ' + (ok ? 'q-v-ok' : 'q-v-bad') + '"><span class="q-vtext">' + (ok ? '✓ ' + t('正确', 'Correct') : '✗ ' + (choice == null ? t('不会 · ', 'Didn’t know · ') : '') + t('正确答案是 ', 'The answer is ') + (q.answer + 1) + ' <span lang="ja">' + q.options[q.answer] + okjOf(q, q.answer) + '</span>') + '</span>' +
-      '<span class="q-vtools">' + (ok ? '<button class="q-btn q-was-guess" data-act="was-guess">' + t('其实是猜的', 'I guessed') + '</button>' : '') + noteBtn(q) + quizShareBtn(q) + favBtn(q) + '</span></div>';
+      '<span class="q-vtools">' + (ok ? '<button class="q-btn q-was-guess" data-act="was-guess">' + t('其实是猜的', 'I guessed') + '</button>' : '') + '</span></div>';
     if (q.type === 'narabe' && !ok) h += '<p class="q-order" lang="ja">' + t('正确顺序：', 'Right order: ') + q.order.map(function (i) { return q.options[i]; }).join(' → ') + '</p>';
     var wy = !ok && (whyRecord(q.id) || {}).y;
-    if (!ok) h += missWhy(q, wy);
     var left = curs ? Object.keys(curs).filter(function (id) { return !curs[id].done; }) : [];
     // A recording with several questions: the transcript (it has every question
     // and its answer) once all of them are answered, under the last one.
     // After a miss the transcript stays folded: listen once more first, then read.
     var ckMiss = !ok || (curs && S.session.res.some(function (r) { return curs[r.id] && !r.ok; }));
     if (isCk(q) && !left.length) h += ckScript(q, ckMiss);
-    // The finished sentence and its translation first: understand the sentence,
-    // then read why the answer fits it.
-    // Order: the sentence, then why the reader's own pick fails (what they want
-    // to know first), then why the answer is right, then the other options.
+    // The order of the answer area (2026-12-18, after aileen's review: it read as a pile of
+    // coloured boxes): 1 the verdict · 2 why — the reader's own pick first, then the answer,
+    // the other options folded, the reason chips · 3 the sentence and its translation ·
+    // 4 words, the passage, the grammar point · 5 what to do with it (AI, note, share, save).
+    // Colour: green right, soft red wrong, ink blue for the one main action; the sections
+    // are told apart by rules and space, not by backgrounds.
     var sent = kjHtml(q) + trLine(q);
     var rows = q.type === 'narabe' ? [] : q.wrong.map(function (w, i) { return w ? { i: i, w: w } : null; }).filter(Boolean);
     var mineRow = rows.filter(function (r) { return r.i === choice; })[0];
     var optB = function (i) { return '<b lang="ja">' + (i + 1) + ' ' + q.options[i] + okjOf(q, i) + '</b>'; };
-    if (!ok) h += aiBtn('ai', ok, mineRow ? t('为什么不能选「' + plainJa(optB(mineRow.i)) + '」？', 'Why not “' + plainJa(optB(mineRow.i)) + '”?') : t('这题为什么选这个？', 'Why this answer?'));
-    h += '<div class="q-explain">' + (sent ? '<div class="q-sent">' + sent + '</div>' : '') + wordsHtml(q);
+    h += '<div class="q-explain"><div class="q-sec q-sec-why">';
     if (mineRow) h += '<div class="q-minebox"><div class="q-box-k">' + t('你选的 ', 'Your pick: ') + optB(mineRow.i) + '</div><div>' + ex(mineRow.w) + '</div></div>';
-    h += '<div class="q-box-k q-box-ok">' + (q.type === 'narabe' ? t('为什么这样排', 'Why this order') : t('为什么是 ', 'Why it’s ') + optB(q.answer)) + '</div>' + whyHtml(q.why) + (ok ? aiBtn('ai', ok) : '');
+    h += '<div class="q-okbox"><div class="q-box-k q-box-ok">' + (q.type === 'narabe' ? t('为什么这样排', 'Why this order') : t('为什么是 ', 'Why it’s ') + optB(q.answer)) + '</div>' + whyHtml(q.why) + '</div>';
     rows = rows.filter(function (r) { return r !== mineRow; });
     // The other options folded, one tap to open (A/B fold, launched 2026-11-24).
     if (rows.length) h += '<details class="fd"><summary>' + (mineRow ? t('另外两个选项', 'The other options') : t('其他选项为什么不对', 'Why the others don’t work')).replace('另外两个', rows.length === 2 ? '另外两个' : '其他') + '</summary><ul class="q-wrong">' + rows.map(function (r) { return '<li>' + optB(r.i) + ' — ' + ex(r.w) + '</li>'; }).join('') + '</ul></details>';
-    if (!left.length) h += wholeHtml(q, D.passages) + passageWords(q);
-    h += pointsHtml(q);
+    if (!ok) h += missWhy(q, wy);
+    h += '</div>';
+    if (sent) h += '<div class="q-sec"><div class="q-sec-h">' + t('句子', 'The sentence') + '</div><div class="q-sent">' + sent + '</div></div>';
+    var more = wordsHtml(q) + (!left.length ? wholeHtml(q, D.passages) + passageWords(q) : '') + pointsHtml(q);
+    if (more) h += '<div class="q-sec">' + more + '</div>';
+    // One row of actions: the AI first (for a miss it names the reader's pick), then note / share / save.
+    var ai = !window.jpAI ? '' : '<button class="q-btn q-act q-act-ai" data-act="ai">' + ICO_BOT + ' ' + (ok ? t('AI 讲解', 'Explain with AI') : mineRow ? t('问 AI：为什么不能选 ' + (mineRow.i + 1), 'Ask AI: why not ' + (mineRow.i + 1) + '?') : t('问 AI：为什么选这个', 'Ask AI: why this answer?')) + '</button>' +
+      '<button class="q-btn q-act" data-act="ai" data-mode="parse">' + t('拆解句子', 'Break down the sentence') + '</button>';
+    h += '<div class="q-acts">' + ai + '<span class="q-acts-r">' + noteBtn(q) + quizShareBtn(q) + favBtn(q) + '</span></div>';
     // The tools under an explanation, one quiet row: notes (list opens below) · 这题有问题？
     h += '<div class="q-tools">' + notesMount(q, ok) + askLink(q.id, 'expl', t('在讨论区问这题', 'Ask about it on the board'));
     h += '<details class="q-report"><summary>⚑ ' + t('这题有问题？', 'Something wrong with this question?') + '</summary>' +
@@ -1895,22 +1902,26 @@
     if (chal) chalSave(s.label, res.map(function (r) { return r.ok && !r.g ? 1 : 0; }));
     var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button></div>' +
       '<div class="q-card q-summary">' + (chal ? chalResult(s.label) : '<p class="q-score">' + ok + ' / ' + res.length + '</p><p class="q-muted">' + t('用时约 ', 'About ') + Math.max(mins, 1) + t(' 分钟', ' min') + '</p>' + (shareBtn() ? '<p class="q-share">' + shareBtn() + '</p>' : '')) + (chal ? syncHint('set') : signCard());
+    // Every question of the set, right ones too, each with its answer and explanation one tap
+    // away (until 2026-12-18 only the misses were listed; aileen and a reader both looked for
+    // "the ones I just did" and found nothing).
+    h += '<h2>' + (bad.length ? t('这一组的题', 'This set') : t('全对！', 'All correct!')) + '</h2><ul class="q-sumlist q-sum-all">' + res.map(function (r) {
+      var q = Q[r.id], miss = !r.ok;
+      var mine = r.ok ? (r.g ? t('猜对', 'Guessed right') : t('答对', 'Right')) : (whyTag((whyRecord(r.id) || {}).y) + (r.c == null ? t('不会', 'Didn’t know') : t('你选 ', 'You: ') + '<span lang="ja">' + q.options[r.c] + '</span>') + ' · ' + t('答案 ', 'Answer: ') + '<span lang="ja">' + q.options[q.answer] + '</span>');
+      return '<li><div class="q-sumstem q-dn-stem"><span class="q-dn-mark ' + (miss ? 'q-v-bad">✗' : 'q-v-ok">' + (r.g ? '△' : '✓')) + '</span><span lang="ja">' + sumLabel(q) + '</span></div>' +
+        '<div class="q-muted q-dn-meta">' + esc(bi(D.types[q.type])) + ' · ' + mine + '</div>' +
+        '<details class="q-rl-more" data-dn="' + q.id + '"><summary>' + t('答案和解析', 'Answer and explanation') + '</summary></details></li>';
+    }).join('') + '</ul>';
     if (bad.length) {
-      h += '<h2>' + t('错题和猜的', 'Missed or guessed') + '</h2><ul class="q-sumlist">' + bad.map(function (r) {
-        var q = Q[r.id];
-        return '<li><div lang="ja" class="q-sumstem">' + sumLabel(q) + '</div>' +
-          '<div class="q-muted">' + (r.ok ? '' : whyTag((whyRecord(r.id) || {}).y)) + (r.ok ? t('猜对', 'Guessed right') : r.c == null ? t('不会', 'Didn’t know') : t('你选 ', 'You: ') + '<span lang="ja">' + q.options[r.c] + '</span>') + ' · ' + t('答案 ', 'Answer: ') + '<span lang="ja">' + q.options[q.answer] + '</span></div></li>';
-      }).join('') + '</ul>';
       // The grammar point missed most often.
       var cnt = {}; bad.forEach(function (r) { var ref = (Q[r.id].refs || [])[0]; if (ref) cnt[ref] = (cnt[ref] || 0) + 1; });
       var top = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a]; })[0], p = top && D.refs[top];
       if (p) h += '<p>' + ICO_BOOK + t('去复习：', 'Go over: ') + '<a href="' + LESSON_BASE + p.lesson + '/#' + encodeURI(p.slug) + '">' + esc(EN ? p.en : p.zh) + '</a></p>';
-    } else {
-      h += '<p>' + t('全对！', 'All correct!') + '</p>';
     }
     h += '<div class="q-actions">' + (bad.length ? '<button class="q-btn" data-act="retry">' + t('重做错题', 'Redo the misses') + '</button>' : '') +
       (s.kind === 'today' ? todayNext() : '<button class="q-btn q-btn-primary" data-act="again">' + (chal ? t('接着做今日练习', 'Go on with today’s practice') : t('再来一组', 'Another set')) + '</button>') +
-      (chal && spPool().length >= 8 ? '<button class="q-btn" data-act="sp-intro">⚡ ' + t('60 秒速答', '60-second sprint') + '</button>' : '') + '</div></div>';
+      (chal && spPool().length >= 8 ? '<button class="q-btn" data-act="sp-intro">⚡ ' + t('60 秒速答', '60-second sprint') + '</button>' : '') + '</div>' +
+      '<p class="q-sum-more"><button class="q-link" data-act="done-list" data-k="result">' + t('以前做过的题 ›', 'Everything I’ve answered ›') + '</button></p></div>';
     // After a set with listening in it, one quiet line pointing at the podcast's
     // episodes at this level (no pop-up, nothing in the way).
     if (!MOCK && !PAST && res.some(function (r) { return groupOf(Q[r.id]) === 'dokkai'; })) h += newsLine();
@@ -3160,7 +3171,7 @@
     else if (act === 'weak') startKind('weak');
     else if (act === 'slip') startKind('slip');
     else if (act === 'fav-list') favList();
-    else if (act === 'done-list') doneList('home');
+    else if (act === 'done-list') doneList(el.getAttribute('data-k') || 'home');
     else if (act === 'dn-group') { dnGroup = el.getAttribute('data-k') || ''; dnShow = 40; doneList(); }
     else if (act === 'dn-miss') { dnMiss = !!el.getAttribute('data-k'); dnShow = 40; track('done_filter', { level: LEVEL, miss: dnMiss ? 1 : 0 }); doneList(); }
     else if (act === 'dn-more') { dnShow += 40; var dy = window.scrollY; doneList(); window.scrollTo(0, dy); }
