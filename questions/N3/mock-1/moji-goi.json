@@ -551,12 +551,12 @@
     "difficulty": 2,
     "stem": "彼は何度も約束を破ったので、みんなの（　）を失ってしまった。",
     "options": [
-      "信用",
       "心配",
+      "信用",
       "興味",
       "勇気"
     ],
-    "answer": 0,
+    "answer": 1,
     "tr": {
       "zh": "他一次又一次失约，失去了大家的信任。",
       "en": "He broke his promises again and again and lost everyone's trust."
@@ -566,11 +566,11 @@
       "en": "Clue: 「何度も約束を破った」 — what he loses is people's trust, followed by 「を失って」.\nMeaning: 「信用」 (しんよう) is trust, credibility: 「信用を なくす」 (lose people's trust), 「信用できる 人」 (someone you can trust)."
     },
     "wrong": [
-      null,
       {
         "zh": "「心配」是担心，「みんなの心配を失う」说不通。",
         "en": "「心配」 is worry; 'losing everyone's worry' makes no sense."
       },
+      null,
       {
         "zh": "「興味」是兴趣，失约和别人的兴趣无关。",
         "en": "「興味」 is interest; breaking promises has nothing to do with others' interest."
@@ -660,12 +660,12 @@
     "difficulty": 1,
     "stem": "久しぶりに部屋をきれいに片付けたら、気分が（　）した。",
     "options": [
-      "すっきり",
+      "ぐったり",
       "がっかり",
       "びっくり",
-      "ぐったり"
+      "すっきり"
     ],
-    "answer": 0,
+    "answer": 3,
     "tr": {
       "zh": "好久没收拾房间了，收拾干净之后心情很舒畅。",
       "en": "I tidied my room for the first time in ages, and it felt so refreshing."
@@ -675,7 +675,10 @@
       "en": "Clue: 「久しぶりに部屋をきれいに片付けたら」, my mood cleared, in 「気分が（　）した」.\nMeaning: 「すっきり」 is feeling refreshed and clear-headed, or (things) neat and uncluttered: 「頭が すっきりする」 (your head clears), 「すっきりした 部屋」 (a neat, uncluttered room)."
     },
     "wrong": [
-      null,
+      {
+        "zh": "「ぐったりする」是累得没劲，和“心情”搭配不上，也不是收拾后的好心情。",
+        "en": "「ぐったりする」 is to be worn out; it doesn't describe a lifted mood."
+      },
       {
         "zh": "「がっかりする」是失望，收拾干净不会让人失望。",
         "en": "「がっかりする」 is to be disappointed; tidying doesn't disappoint."
@@ -684,10 +687,7 @@
         "zh": "「びっくりする」是吃惊，和收拾房间后的心情不符。",
         "en": "「びっくりする」 is to be surprised, not the feeling after tidying up."
       },
-      {
-        "zh": "「ぐったりする」是累得没劲，和“心情”搭配不上，也不是收拾后的好心情。",
-        "en": "「ぐったりする」 is to be worn out; it doesn't describe a lifted mood."
-      }
+      null
     ]
   },
   {
@@ -768,12 +768,12 @@
     "difficulty": 1,
     "stem": "この町では、ごみを燃えるごみと燃えないごみに（　）出してください。",
     "options": [
-      "わけて",
-      "まぜて",
       "くばって",
+      "まぜて",
+      "わけて",
       "かぞえて"
     ],
-    "answer": 0,
+    "answer": 2,
     "tr": {
       "zh": "在这个镇上，垃圾请分成可燃和不可燃两类再扔。",
       "en": "In this town, please separate your rubbish into burnable and non-burnable before putting it out."
@@ -783,15 +783,15 @@
       "en": "Clue: 「燃えるごみと燃えないごみに」 — 「〜と〜に」 calls for splitting into two groups.\nMeaning: 「わける」 (分ける) is dividing or sorting: 「ケーキを 四つに 分ける」 (cut the cake into four), 「ごみを 分けて 出す」 (sort your rubbish before putting it out). Mixing together is 「まぜる」 (混ぜる)."
     },
     "wrong": [
-      null,
-      {
-        "zh": "「まぜる」是混在一起，和分成两类正好相反。",
-        "en": "「まぜる」 is mixing together — the opposite of separating."
-      },
       {
         "zh": "「くばる」是分发给别人，不用于分类垃圾。",
         "en": "「くばる」 is handing out to people, not sorting rubbish."
       },
+      {
+        "zh": "「まぜる」是混在一起，和分成两类正好相反。",
+        "en": "「まぜる」 is mixing together — the opposite of separating."
+      },
+      null,
       {
         "zh": "「かぞえる」是数数，「AとBにかぞえる」说不通。",
         "en": "「かぞえる」 is counting; 'count into A and B' makes no sense."

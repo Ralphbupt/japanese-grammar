@@ -174,12 +174,12 @@
     "difficulty": 1,
     "stem": "毎日遅くまで働いている父（　）、週末の釣りが一番の楽しみだ。",
     "options": [
-      "にとって",
       "に対して",
+      "にとって",
       "に関して",
       "によって"
     ],
-    "answer": 0,
+    "answer": 1,
     "full": "毎日遅くまで働いている父にとって、週末の釣りが一番の楽しみだ。",
     "tr": {
       "zh": "对每天工作到很晚的父亲来说，周末钓鱼是最大的乐趣。",
@@ -190,11 +190,11 @@
       "en": "Clue: The second half, 「一番の楽しみだ」, is a judgment, and 「父」 before the blank is whose point of view it comes from.\nRule: noun (a person) ＋ 「にとって」 = for / to someone: a judgment from that person's standpoint, followed by words like 「大切だ」「楽しみだ」.\nContrast: 「に対して」 also translates as \"to / towards\", but marks the target of an action or attitude: 「父に対して厳しい」 = strict with my father. For how things look from the father's side, use 「にとって」."
     },
     "wrong": [
-      null,
       {
         "zh": "「に対して」是对某人采取态度或行动（父に対して怒る），不是“从……的立场看”。",
         "en": "「に対して」 is an attitude or action towards someone (父に対して怒る), not someone's point of view."
       },
+      null,
       {
         "zh": "「に関して」是“关于”，表示话题，“关于父亲，钓鱼是乐趣”不自然。",
         "en": "「に関して」 is \"concerning\", a topic; \"concerning my father, fishing is the pleasure\" is unnatural."
@@ -336,12 +336,12 @@
     "difficulty": 2,
     "stem": "兄は初めてケーキを作った（　）、店で売っているもののようにきれいにできた。",
     "options": [
-      "にしては",
       "として",
+      "にしては",
       "に対して",
       "によって"
     ],
-    "answer": 0,
+    "answer": 1,
     "full": "兄は初めてケーキを作ったにしては、店で売っているもののようにきれいにできた。",
     "tr": {
       "zh": "哥哥第一次做蛋糕，却做得像店里卖的一样漂亮。",
@@ -352,11 +352,11 @@
       "en": "Clue: A first-ever cake usually doesn't turn out well, yet this one looked like 「店で売っているもの」: not what you'd expect.\nRule: plain verb / noun ＋ 「にしては」 = for … (surprisingly): what follows differs from the expectation: 「初心者にしては上手だ」.\nContrast: 「として」 is \"as …\", a plain role or standpoint, after a noun: 「プロとしてはまだまだだ」 = as a professional, still a long way to go. It carries no surprise."
     },
     "wrong": [
-      null,
       {
         "zh": "「として」是“作为……（身份、资格）”，前面要接名词，不表示出乎意料。",
         "en": "「として」 is \"as (a role)\" after a noun; it doesn't mark a surprise."
       },
+      null,
       {
         "zh": "「に対して」是对某人或某事的态度，或表示对比，不是“出乎意料”。",
         "en": "「に対して」 is an attitude towards something or a contrast, not \"surprisingly, for…\"."
@@ -462,12 +462,12 @@
     "difficulty": 2,
     "stem": "駅前のパン屋の前を通る（　）、いいにおいがして、つい何か買ってしまう。",
     "options": [
-      "たびに",
+      "以上",
       "代わりに",
       "最中に",
-      "以上"
+      "たびに"
     ],
-    "answer": 0,
+    "answer": 3,
     "full": "駅前のパン屋の前を通るたびに、いいにおいがして、つい何か買ってしまう。",
     "tr": {
       "zh": "每次从车站前的面包店门口经过，都闻到香味，忍不住买点什么。",
@@ -478,7 +478,10 @@
       "en": "Clue: Before the blank is the dictionary form 「通る」, and 「つい何か買ってしまう」 is something that happens every time.\nRule: dictionary form (「通る」) or noun ＋ 「の」, then 「たびに」 = every time …: whenever A happens, B comes with it.\nContrast: 「最中に」 = right in the middle of, after 「ている」 or noun ＋ 「の」, for one occasion that gets interrupted: 「食事の最中に電話が鳴った」. For a repeated habit, use 「たびに」."
     },
     "wrong": [
-      null,
+      {
+        "zh": "「以上」是“既然……就……”，“既然经过就买”不自然，也不表示反复。",
+        "en": "「以上」 is \"since… then\"; it isn't natural here and doesn't express repetition."
+      },
       {
         "zh": "「代わりに」是“代替／作为交换”，经过面包店和买东西不是交换关系。",
         "en": "「代わりに」 is \"instead of / in exchange\"; passing and buying aren't a trade."
@@ -487,10 +490,7 @@
         "zh": "「最中に」要接「ている」或名词（通っている最中に），表示正在进行时发生意外，不表示反复。",
         "en": "「最中に」 needs 「ている」 or a noun and marks an interruption, not a repeated habit."
       },
-      {
-        "zh": "「以上」是“既然……就……”，“既然经过就买”不自然，也不表示反复。",
-        "en": "「以上」 is \"since… then\"; it isn't natural here and doesn't express repetition."
-      }
+      null
     ]
   },
   {
