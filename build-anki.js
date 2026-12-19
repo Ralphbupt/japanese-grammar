@@ -736,7 +736,7 @@ body.lang-en div.lang-en, body.lang-en p.lang-en, body.lang-en li.lang-en, body.
 </style>
 </head>
 <body>
-<div class="container">
+<main class="container">
   <nav class="breadcrumb">
     <a href="${SITE}">日语语法笔记</a> ›
     <span class="lang-zh">Anki 卡组</span><span class="lang-en">Anki Decks</span>
@@ -804,7 +804,7 @@ ${cardCellsEn}
   <p style="margin-top:3rem;text-align:center;">
     <a href="${SITE}"><span class="lang-zh">← 返回 jpnotes.dev</span><span class="lang-en">← Back to jpnotes.dev</span></a>
   </p>
-</div>
+</main>
 
 <script>
 (function(){

@@ -60,8 +60,9 @@ module.exports = {
     desc: "The tara-form and なら in Japanese: how to conjugate たら, when なら means “if that's the case”, and a chart comparing と, ば, たら and なら, with common mistakes.",
   },
   lesson11: {
-    en: "可能形 vs 受身形 — Potential vs Passive Form (rareru) | JLPT N5",
+    en: "Potential vs Passive Form in Japanese (rareru) | JLPT N5",
     zh: "可能形与受身形（被动）变形规则和用法 | JLPT N5 语法",
+    desc: "Potential vs passive form in Japanese (可能形 vs 受身形): why both use 〜られる, how to tell them apart in context, and particles が vs を / に.",
   },
   lesson12: {
     en: "Volitional Form (ou/you) & つもり (tsumori) — Intentions | JLPT N5",
@@ -72,7 +73,7 @@ module.exports = {
     zh: "でしょう・だろう・かもしれない・そうだ 推测表达区别 | JLPT N5",
   },
   lesson14: {
-    en: "“Seems Like” in Japanese — ようだ vs らしい vs みたい (you da, rashii)",
+    en: "Seems Like in Japanese: ようだ vs らしい vs みたい | N5",
     zh: "ようだ・らしい・みたい・っぽい 的区别 | JLPT 日语语法",
     desc: "How to say “seems like”, “looks like” and “apparently” in Japanese: ようだ, みたいだ, らしい and っぽい compared side by side, with example sentences for each.",
   },
@@ -101,8 +102,9 @@ module.exports = {
     zh: "てあげる・てくれる・てもらう 授受动词的区别 | JLPT N4 语法",
   },
   lesson21: {
-    en: "ようにする vs ようになる (you ni suru / you ni naru) | JLPT N4",
+    en: "ようにする vs ようになる (you ni suru / naru) | JLPT N4",
     zh: "ようにする和ようになる的区别・ように（目的）| JLPT N4",
+    desc: "ようにする vs ようになる explained: deliberate effort vs natural change over time, plus ように for purpose, with JLPT N4 examples and audio.",
   },
   lesson22: {
     en: "ことにする vs ことになる (koto ni suru / naru), はずだ | JLPT N4",
@@ -146,8 +148,9 @@ module.exports = {
     zh: "すぎる・やすい/にくい・ことはない・复合动词 | JLPT N4 语法",
   },
   lesson32: {
-    en: "と思う vs と思っている (to omou / to omotte iru) Difference | N4",
+    en: "と思う vs と思っている (to omou / omotte iru) | JLPT N4",
     zh: "と思う和と思っている的区别・かどうか・のように | JLPT N4",
+    desc: "思う vs と思っている (omotteru) explained: one-time opinion vs ongoing belief and third-person thoughts, plus かどうか and のように with examples.",
   },
   lesson33: {
     en: "あいだ vs あいだに (aida vs aida ni) Meaning, までに vs まで | JLPT N4",
@@ -163,8 +166,9 @@ module.exports = {
     zh: "JLPT N4 语法清单 — 全部 N4 语法点一览（可打勾）",
   },
   lesson35: {
-    en: "において vs について vs における (ni oite / ni tsuite / ni okeru) Difference | N3",
+    en: "において vs について vs における Difference | JLPT N3",
     zh: "において、について、における的区别・に対して・によって | JLPT N3",
+    desc: "において vs について vs における (ni oite / ni tsuite / ni okeru) 違い: formal location/time vs topic, plus に対して and によって with N3 examples.",
   },
   lesson36: {
     en: "に関して, にとって, に基づいて, にわたって | JLPT N3 Grammar",
@@ -175,8 +179,9 @@ module.exports = {
     zh: "おかげで和せいで的区别・ために・からには | JLPT N3 语法",
   },
   lesson38: {
-    en: "ながらも, にもかかわらず, くせに — “Although” in Japanese | N3",
+    en: "“Although” in Japanese: ながらも, にもかかわらず, くせに | N3",
     zh: "にもかかわらず・ながらも・くせに・としても 的区别 | JLPT N3",
+    desc: "How to say “although” in Japanese (JLPT N3): ながらも, にもかかわらず, くせに and としても compared by tone and usage, with examples and audio.",
   },
   lesson39: {
     en: "“Even If” & “Even So” in Japanese — にしても, ものの, とはいえ | N3",
@@ -184,8 +189,9 @@ module.exports = {
     desc: "How to say even if, even so and although in Japanese: にしても, ものの, とはいえ and どころか (“far from”), with nuance notes and JLPT N3 example sentences.",
   },
   lesson40: {
-    en: "ほど vs くらい (hodo vs kurai), ば〜ほど, さえ〜ば | JLPT N3",
+    en: "ほど vs くらい (hodo vs kurai) Difference | JLPT N3",
     zh: "ほど和くらい的区别・ば〜ほど・さえ〜ば | JLPT N3 语法",
+    desc: "ほど vs くらい (gurai) 違い explained: how they differ for degree and comparison, plus ば〜ほど (“the more…”) and さえ〜ば with N3 examples.",
   },
   lesson41: {
     en: "“Only” in Japanese — だけ vs しか〜ない (dake vs shika) | JLPT N3",
@@ -217,31 +223,32 @@ module.exports = {
     zh: "として・にしては和割に・向け和向き的区别 | JLPT N3 语法",
   },
   lesson48: {
-    en: "たとたん, 次第, うちに, 最中に (tatotan / shidai) | JLPT N3",
+    en: "たとたん, 次第, うちに, 最中に (totan / shidai) | JLPT N3",
     zh: "たとたん・次第・うちに・最中に・際に 的区别 | JLPT N3",
+    desc: "JLPT N3 timing grammar: たとたん (totan, “the moment”), 次第 (shidai), うちに, 最中に vs 際中に and 際に compared, with examples and audio.",
   },
   lesson49: {
     en: "まま, だらけ, っぱなし, ずに (mama / darake) | JLPT N3",
     zh: "まま・だらけ・っぱなし・ずに・ように見える | JLPT N3 语法",
   },
   lesson50: {
-    en: "How to Say “Instead Of” in Japanese — 代わりに (kawari ni) | N3",
+    en: "Instead Of in Japanese — 代わりに (kawari ni) | JLPT N3",
     zh: "代わりに・ついでに・に比べて・によると・たびに | JLPT N3",
-    desc: "How to say instead of, while you're at it, compared to and every time in Japanese: 代わりに, ついでに, に比べて, によると, たびに and て初めて, with examples.",
+    desc: "How to say “instead of” in Japanese with 代わりに (kawari ni), plus ついでに, に比べて, によると, たびに and て初めて, with examples and audio.",
   },
   lesson51: {
     en: "というより, といっても, といえば, とおり | JLPT N3 Grammar",
     zh: "というより・といっても・というと/といえば・とおり | JLPT N3",
   },
   lesson52: {
-    en: "“Pretend” in Japanese — ふりをする (furi wo suru), こそ | JLPT N3",
+    en: "How to Say “Pretend” in Japanese — ふりをする | JLPT N3",
     zh: "ふりをする・こそ・ことに・ごとに 用法 | JLPT N3 语法",
-    desc: "How to say “pretend” in Japanese with ふりをする, plus こそ for emphasis, ことに, ごとに (“every”) and かのように (“as if”), with JLPT N3 examples.",
+    desc: "How to say “pretend” in Japanese: ふりをする (furi wo suru) conjugation and examples, plus こそ, ことに, ごとに (“every”) and かのように (“as if”).",
   },
   lesson53: {
-    en: "“Never” & “Rarely” in Japanese — 決して〜ない, めったに〜ない | JLPT N3",
+    en: "Never & Rarely in Japanese — 決して〜ない, めったに〜ない",
     zh: "ないことはない・ずにはいられない・そうもない | JLPT N3",
-    desc: "How to say never, rarely and not particularly in Japanese: 決して〜ない, めったに〜ない and 別に〜ない, plus ずにはいられない (“can't help but”) and ないことはない.",
+    desc: "How to say “never” and “rarely” in Japanese: 決して〜ない, めったに〜ない and 別に〜ない, plus ずにはいられない (“can't help but”) and ないことはない.",
   },
   lesson54: {
     en: "たらいい vs ばいい vs といい, ばよかった, 〜込む | JLPT N3",
@@ -288,8 +295,9 @@ module.exports = {
     zh: "にあたって・に先立って・を機に和をきっかけに | JLPT N2",
   },
   lesson64: {
-    en: "わけがない vs はずがない, に相違ない | JLPT N2 Grammar",
+    en: "わけがない vs はずがない — Difference & Usage | JLPT N2",
     zh: "わけがない和はずがない的区别・に相違ない | JLPT N2 语法",
+    desc: "わけがない vs はずがない 違い explained: logical impossibility vs unmet expectation, plus に相違ない, with JLPT N2 examples and audio.",
   },
   lesson65: {
     en: "ということだ, ないものか, としては (to iu koto da) | JLPT N2",
@@ -500,9 +508,9 @@ module.exports = {
     level: "JLPT",
   },
   "jlpt-past-papers": {
-    en: "JLPT Past Papers & Sample Tests (N5–N1) — Free Official Exam PDFs, Answers, Audio",
+    en: "JLPT Past Papers (N5–N1): Free Official PDFs & Audio",
     zh: "JLPT 真题下载（過去問）— N5–N1 官方免费试题、答案和听力",
-    desc: "Where to get JLPT past papers: the free official tests on jlpt.jp (real questions from tests since 2010) for N5–N1, with answers, scripts and audio — direct links, and how to use them.",
+    desc: "Download free official JLPT past-test sample sets for N5–N1 from jlpt.jp (real questions since 2010), with answers, scripts, audio and direct links.",
     descZh: "JLPT 真题去哪下载：jlpt.jp 免费公开的官方题集（选自 2010 年后的真实考试），N5–N1 每级两套完整试题，附答案、录音稿和听力音频的直接链接，以及怎么用。",
     level: "JLPT",
   },
@@ -590,16 +598,16 @@ module.exports = {
     descZh: "2026 年 12 月 6 日 JLPT 已考完：成绩 2027 年 1 月下旬可以上网查。日本国内和海外的出分时间、各级别合格线、估分器，以及下一场考试。",
   },
   "jlpt-results": {
-    en: "JLPT Results December 2026: Release Date, How to Check & Score Report Explained",
+    en: "JLPT Results (Dec 2026): Late Jan 2027 Date & How to Check",
     zh: "JLPT 成绩查询（2026年12月）— 什么时候出分、怎么查、成绩单和 CEFR 怎么看",
-    desc: "When December 2026 JLPT results come out (late January 2027), how to check in Japan and overseas while jlpt.jp is closed, what the score report, A/B/C marks and CEFR level mean, and what to do if you failed.",
+    desc: "December 2026 JLPT results release online in late January 2027. How to check in Japan and overseas, score report A/B/C marks, and CEFR level.",
     descZh: "2026 年 12 月 JLPT 成绩 2027 年 1 月下旬出：日本国内和海外怎么查、官网关闭期间怎么办、成绩单上的参考信息 A/B/C 和 CEFR 等级怎么看、证书和成绩证明、没过怎么办。",
     level: "JLPT",
   },
   "jlpt-july-2027": {
-    en: "JLPT July 2027 Registration: Start & Last Date, Exam Date, Test Times",
+    en: "JLPT July 2027: Registration & Last Date, Exam Schedule",
     zh: "JLPT考试时间（2027年7月4日）：N1–N5各级时间安排、报名时间、出成绩时间",
-    desc: "When JLPT 2027 registration opens and the last date to apply: not announced yet; July 2026 ran March 17 – April 7 in Japan. Exam expected July 4, 2027, with test times for N1–N5, fee and results dates.",
+    desc: "JLPT July 2027 exam is expected July 4. Registration dates are not announced yet (July 2026 ran Mar 17–Apr 7 in Japan). Test times, fee and results.",
     descZh: "JLPT 下次考试 2027 年 7 月 4 日（星期日）。N1、N2 上午 9:10 开考，N3、N4、N5 下午 15:10 开考：各级各科考试时间、入场时间、报名时间、出成绩时间、报名费、合格线和备考计划。",
     level: "JLPT",
   },

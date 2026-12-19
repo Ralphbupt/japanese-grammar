@@ -4320,9 +4320,9 @@ ${SETTINGS_SCRIPT}`;
   "@type": "Course",
   "name": "jpnotes – JLPT N5 to N1",
   "description": "Free structured Japanese grammar notes covering JLPT N5 to N1, with bilingual explanations, example sentences, and spaced repetition.",
-  "provider": { "@type": "Person", "name": "Ralphbupt" },
+  "provider": { "@id": "${SITE}#org" },
   "inLanguage": ["en", "zh-CN"],
-  "educationalLevel": "Beginner to Intermediate",
+  "educationalLevel": "Beginner to Advanced (JLPT N5–N1)",
   "about": { "@type": "Thing", "name": "Japanese Language Grammar" },
   "isAccessibleForFree": true,
   "image": "${SITE}og-image.png",
@@ -4332,7 +4332,7 @@ ${SETTINGS_SCRIPT}`;
     "courseMode": "online",
     "courseWorkload": "P8W"
   },
-  "numberOfLessons": ${lessonPages.length}
+  "numberOfLessons": ${totalLessons}
 },
 {
   "@context": "https://schema.org",
@@ -4352,7 +4352,7 @@ ${SETTINGS_SCRIPT}`;
   "url": "${SITE}",
   "logo": "${SITE}favicon-192.png",
   "email": "hello@jpnotes.dev",
-  "sameAs": ["https://podcast.jpnotes.dev/", "https://github.com/Ralphbupt"]
+  "sameAs": ${JSON.stringify(["https://podcast.jpnotes.dev/", "https://github.com/Ralphbupt", ...(EXT_STORE_URL ? [EXT_STORE_URL] : [])])}
 }]
 </script>
 
@@ -5170,6 +5170,7 @@ ${AI_SCRIPT}
   // (pattern · meaning · lesson), for "日语语法大全 / Japanese grammar list"
   // searches and as one page that links to every point. Built from the lesson
   // headings, so it never drifts from the lessons.
+  let grammarListTotal = 0;
   {
     const esc = (t) => (t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
     const strip = (h) => h.replace(/<[^>]+>/g, "").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
@@ -5201,6 +5202,7 @@ ${AI_SCRIPT}
     }
     const levels = Object.keys(rows).filter((k) => rows[k].length);
     const total = levels.reduce((a, k) => a + rows[k].length, 0);
+    grammarListTotal = total;
     const table = (k) => `<div class="table-scroll"><table class="gl-table"><thead><tr><th><span class="lang-zh">语法</span><span class="lang-en">Pattern</span></th><th><span class="lang-zh">意思</span><span class="lang-en">Meaning</span></th><th><span class="lang-zh">课</span><span class="lang-en">Lesson</span></th></tr></thead><tbody>${rows[k].map((r) =>
       `<tr><td><a href="${SITE}${r.id}/#${encodeURIComponent(r.slug)}" lang="ja">${esc(r.pattern)}</a>${r.romaji ? `<span class="gl-romaji lang-en">${esc(r.romaji)}</span>` : ""}</td><td><span class="lang-zh">${esc(r.zh)}</span><span class="lang-en">${esc(r.en)}</span></td><td><a href="${SITE}${r.id}/">${r.lesson}</a></td></tr>`).join("")}</tbody></table></div>`;
     const glMeta = {
@@ -5295,7 +5297,7 @@ ${AI_SCRIPT}
     const compareGuides = guidePages.filter((l) => l.guideGroup === "compare");
     const guidesMeta = {
       en: {
-        title: "Confusing Japanese Grammar Pairs Explained (は vs が, に vs で …) & JLPT Exam Guide",
+        title: "Japanese Grammar Guides (は vs が, に vs で) & JLPT Exam Tips",
         desc: `Free side-by-side guides to the Japanese grammar learners mix up most (は vs が, に vs で, から vs ので …) plus a JLPT December exam guide. ${compareGuides.length} comparisons.`,
         name: "Guides", home: "jpnotes.dev",
       },
@@ -6569,7 +6571,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const recs = new Set(ckQs.map((q) => q.passage || q.id)).size;
       const ckMeta = {
         en: {
-          title: `JLPT ${level} Listening Practice — ${recs} Free Audio Questions with Transcripts`,
+          title: `JLPT ${level} Listening Practice — ${recs} Free Audio Questions`,
           desc: `Free JLPT ${level} listening practice: ${recs} recordings in every test format, with replayable audio, transcripts with furigana, and every option explained. No sign-up.`,
           h1: `JLPT ${level} Listening Practice`, crumb: `${level} Listening`,
           lead: `Every listening format of the ${level}, with transcripts and explanations.`,
@@ -7235,13 +7237,18 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
   };
   for (const lang of PAGE_LANGS) {
     const en = lang.code === "en";
+    const v = langVariant("practice", lang);
     const m = { ...hubMeta[lang.code], ogImage: "practice/og-image.png", body: `<div class="table-scroll"><table class="hub-table"><tbody>${["N5", "N4", "N3", "N2", "N1"].map((l) => hubRow(l, en)).join("")}</tbody></table></div>
       <script>${HUB_PROGRESS_JS}</script>
       <p class="hub-listen">${en
         ? ckLevels.length ? `🎧 <b><a href="${SITE_PATH}listening/">Listening practice for every level</a>.</b> For real Japanese, the <a href="${podcastUrl(true, "practice-hub")}" target="_blank">Japanese Daily News podcast</a> has a real Japanese news story every day, with transcripts.` : `🎧 <b>Listening questions are planned, not built yet.</b> If you want them, <a href="#feedback" class="fb-open">say so</a> — demand decides what comes first. Meanwhile the <a href="${podcastUrl(true, "practice-hub")}" target="_blank">Japanese Daily News podcast</a> has a real Japanese news story every day, with transcripts.`
         : ckLevels.length ? `🎧 <b><a href="${SITE_PATH}listening/">各级别的听力练习</a>。</b>想听真实的日语，可以用 <a href="${podcastUrl(false, "practice-hub")}" target="_blank">Japanese Daily News 播客</a>练听力（每天一则日语新闻，附原文和中文翻译）。` : `🎧 <b>听力题在规划中，还没做。</b>想要的话<a href="#feedback" class="fb-open">告诉我们</a>，想要的人多就先做。现在可以先用 <a href="${podcastUrl(false, "practice-hub")}" target="_blank">Japanese Daily News 播客</a>练听力（每天一则日语新闻，附原文和中文翻译）。`}</p>
       <p class="hub-listen">${en ? `By section: <a href="${SITE_PATH}listening/">listening</a> · <a href="${SITE_PATH}reading/">reading</a> · <a href="${SITE_PATH}vocabulary/">vocabulary</a> · <a href="${SITE_PATH}mock-test/">mock tests</a>. 💡 Tips: <a href="${SITE_PATH}jlpt-vocabulary-grammar-tips/">vocabulary &amp; grammar</a> · <a href="${SITE_PATH}jlpt-reading-tips/">reading</a> · <a href="${SITE_PATH}jlpt-listening-tips/">listening</a>. 📄 <a href="${SITE_PATH}jlpt-past-papers/">JLPT past papers (official, free)</a>.` : `按部分练：<a href="${SITE_PATH}listening/">听力</a> · <a href="${SITE_PATH}reading/">阅读</a> · <a href="${SITE_PATH}vocabulary/">词汇</a> · <a href="${SITE_PATH}mock-test/">模拟题</a>。💡 做题技巧：<a href="${SITE_PATH}jlpt-vocabulary-grammar-tips/">文字词汇与语法</a> · <a href="${SITE_PATH}jlpt-reading-tips/">阅读</a> · <a href="${SITE_PATH}jlpt-listening-tips/">听力</a>。📄 <a href="${SITE_PATH}jlpt-past-papers/">JLPT 真题（官方免费）</a>。`}</p>` };
-    writeLangPage("practice", lang, localizePage(renderQuiz(lang, { ...m, about: practiceHubAbout(en) }, langVariant("practice", lang), "", null), lang, localizedPageIds));
+    const hubSchema = JSON.stringify([
+      { "@context": "https://schema.org", "@type": "CollectionPage", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans", isPartOf: { "@type": "WebSite", name: "jpnotes.dev", url: SITE }, provider: { "@id": `${SITE}#org` }, isAccessibleForFree: true },
+      { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
+    ]);
+    writeLangPage("practice", lang, localizePage(renderQuiz(lang, { ...m, about: practiceHubAbout(en), schema: hubSchema }, v, "", null), lang, localizedPageIds));
   }
   quizPageIds.push("practice");
 
@@ -8046,7 +8053,17 @@ ${gaJaOn ? `<li>${L("<b>日语释义：</b>「意思：日本語」把每个语�
   if (changelogGenerated) pushLangUrls("changelog", gitLastModTime("pages/changelog.md") || today, "weekly", "0.4");
   for (const id of policyPages) pushLangUrls(id, gitLastModTime(`pages/${id}.md`) || today, "yearly", "0.2");
   if (EXT_STORE_URL) pushLangUrls("extension", gitLastModTime("site/ext-page.js") || today, "monthly", "0.6");
-  if (QUIZ_PUBLIC) for (const id of quizPageIds) newsDate[id] ? pushLangUrls(id, newsDate[id], "daily", "0.8") : pushLangUrls(id, gitLastModTime("questions") || today, "weekly", "0.8");
+  const quizLastMod = (id) => {
+    if (newsDate[id]) return newsDate[id];
+    let m;
+    if ((m = id.match(/^n([1-5])-kanji$/))) return gitLastModTime(`questions/kanji/n${m[1]}.json`) || today;
+    if ((m = id.match(/^n([1-5])-vocabulary-list$/))) return gitLastModTime(`questions/vocab-list/n${m[1]}.json`) || today;
+    if (/^n[1-5]-grammar-audio$/.test(id) || id === "grammar-audio") return gitLastModTime("questions/grammar-audio") || today;
+    if ((m = id.match(/^n([1-5])-cards$/))) return gitLastModTime(`grammar/N${m[1]}`) || today;
+    if ((m = id.match(/^n([1-5])-(?:practice|listening|reading|vocabulary|grammar|mock-test)$/))) return gitLastModTime(`questions/N${m[1]}`) || today;
+    return gitLastModTime("questions") || today;
+  };
+  if (QUIZ_PUBLIC) for (const id of quizPageIds) pushLangUrls(id, quizLastMod(id), newsDate[id] ? "daily" : "weekly", "0.8");
   // Anki landing page (downloadable flashcards). Decks are derived from lesson
   // content, so the page effectively changes when any lesson last changed.
   sitemapUrls.push(`  <url>
@@ -8139,14 +8156,18 @@ ${rssItems.join("\n")}
 </rss>
 `, "utf-8");
 
+  const guidePagesLlms = lessonPages.filter(l => l.level === "guides");
+  const llmsVocabList = ["n5", "n4", "n3", "n2", "n1"].filter((v) => quizPageIds.includes(`${v}-vocabulary-list`));
+  const llmsKanji = ["n5", "n4", "n3", "n2", "n1"].filter((v) => quizPageIds.includes(`${v}-kanji`));
+  const llmsNews = ["n5", "n4", "n3", "n2", "n1"].filter((v) => quizPageIds.includes(`${v}-news`));
   fs.writeFileSync(path.join(__dirname, "dist/llms.txt"), `# jpnotes.dev — Japanese Grammar Notes / 日语语法笔记
 
-> jpnotes.dev is a site for learning Japanese grammar for the JLPT, N5 to N1, free apart from one paid feature (AI speaking practice, in development and not open yet): ${totalLessons} lessons and ${totalPoints}+ grammar points, each with how it attaches, what it means, example sentences with furigana and audio, and how it differs from look-alike patterns — plus practice questions, timed mock tests and grammar flashcards. English pages at ${SITE}; Chinese copies of each page under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
+> jpnotes.dev is a JLPT N5–N1 Japanese learning site: ${totalLessons} structured grammar lessons (${grammarListTotal || totalPoints} grammar patterns in the master index), ${guidePagesLlms.length} comparison and exam-prep guides, explained practice questions with audio listening, timed mock tests, spaced-repetition flashcards, and past-exam frequency tables compiled from 2010–2026 JLPT tests. All grammar, practice, listening, reading, mock tests and Anki decks are free with no sign-up; only one upcoming feature (AI speaking practice, in development) will be paid. English pages live at ${SITE}; Chinese equivalents live under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
 
 Key facts:
-- Free, no sign-up; progress (review checklists, practice history) stays in the browser.
-- Lessons: N5 (lessons 0–17), N4 (18–34), N3 (35–58), N2 (59–75), N1 (76–92). Every example sentence has furigana and a 🔊 recording.
-- Practice: ${Object.entries(quizBundles).map(([l, b]) => `${l} ${b.practice.questions.length}`).join(", ")} exam-style questions covering every JLPT item type, listening included, each option explained; a review list brings back missed questions. Timed full mock tests (${Object.entries(quizBundles).map(([l, b]) => `${l} ${b.mocks.length}`).join(", ")}), structured like the real test, with an estimated score against the pass marks. Listening questions (recording, then a transcript with translation): ${ckLevels.length ? ckLevels.join(", ") + " so far" : "not built yet"}.
+- Free core site with no sign-up required; study progress (checklists, practice history, saved words) stays in the browser, with optional account sync.
+- Grammar lessons: ${totalLessons} lessons — N5 (lessons 0–17), N4 (18–34), N3 (35–58), N2 (59–75), N1 (76–92). Every example sentence has furigana and a recording.
+- Practice: ${Object.entries(quizBundles).map(([l, b]) => `${l} ${b.practice.questions.length}`).join(", ")} exam-style questions covering every JLPT item type (listening included), each option explained; missed questions enter a spaced-repetition review list. Timed full mock tests (${Object.entries(quizBundles).map(([l, b]) => `${l} ${b.mocks.length}`).join(", ")}) follow real exam structure and estimate pass/fail scores. Listening practice with transcripts and translations: ${ckLevels.length ? ckLevels.join(", ") : "not built yet"}.
 - Ask AI: a side panel on every lesson and after every practice question answers questions about that page; free without setup, or with the reader's own API key (kept in the browser).
 - Anki decks (.apkg with audio, and TSV) per level at ${SITE}anki/.
 
@@ -8156,24 +8177,30 @@ License: content CC BY-NC 4.0 (attribution, non-commercial); code MIT
 
 ## Main pages
 
-- [Home / 主页](${SITE}): Site overview, level cards, getting started.
-- [About / 关于](${SITE}about/): Author bio, content sources, methodology, contact, license details.
+- [Home](${SITE}): Site overview, level cards, getting started.
+- [All grammar list (${grammarListTotal || totalPoints} patterns)](${SITE}grammar/): Every JLPT N5–N1 grammar point on one page, linking to its lesson.
+- [About](${SITE}about/): Author bio, content sources, methodology, contact, license details.
+- [Discussion board](${SITE}discuss/): Learner Q&A on Japanese grammar, usage and JLPT prep.${EXT_STORE_URL ? `
+- [Browser extension](${SITE}extension/): Free Chrome hover dictionary showing JLPT levels, readings and meanings on any Japanese page.` : ""}
 
 ## JLPT levels (lesson groups)
 
-- [N5 overview / N5 级别概览](${SITE}N5/): Basic sentence patterns, particles, verb groups, て-form, ない-form, た-form, adjectives, conditionals, potential, passive, volitional, conjecture. ${levelCounts.N5} lessons.
-- [N4 overview / N4 级别概览](${SITE}N4/): Causative, passive, giving/receiving, ように, ことにする/なる, わけだ/ものだ. ${levelCounts.N4} lessons.
-- [N3 overview / N3 级别概览](${SITE}N3/): Formal particles, cause/reason, concession, degree/extent, state, negation, compound expressions. ${levelCounts.N3} lessons.
-- [N2 overview / N2 级别概览](${SITE}N2/): Advanced concession, degree/limitation, judgment, contrast, written-formal grammar. ${levelCounts.N2} lessons.${levelCounts.N1 ? `
-- [N1 overview / N1 级别概览](${SITE}N1/): Timing, limits, extremes, classical and written forms, evaluation, emphatic emotion. ${levelCounts.N1} lessons.` : ""}
+- [N5 overview](${SITE}N5/): Basic sentence patterns, particles, verb groups, て-form, ない-form, た-form, adjectives, conditionals, potential, passive, volitional, conjecture. ${levelCounts.N5} lessons.
+- [N4 overview](${SITE}N4/): Causative, passive, giving/receiving, ように, ことにする/なる, わけだ/ものだ. ${levelCounts.N4} lessons.
+- [N3 overview](${SITE}N3/): Formal particles, cause/reason, concession, degree/extent, state, negation, compound expressions. ${levelCounts.N3} lessons.
+- [N2 overview](${SITE}N2/): Advanced concession, degree/limitation, judgment, contrast, written-formal grammar. ${levelCounts.N2} lessons.${levelCounts.N1 ? `
+- [N1 overview](${SITE}N1/): Timing, limits, extremes, classical and written forms, evaluation, emphatic emotion. ${levelCounts.N1} lessons.` : ""}
 
-## Grammar checklists (full point-by-point listings)
+## Grammar checklists, vocabulary lists and kanji
 
-- [N5 grammar list / N5 文法チェックリスト](${SITE}N5_grammar_list/): All ~70 N5 grammar points with progress checkboxes.
-- [N4 grammar list / N4 文法チェックリスト](${SITE}N4_grammar_list/): All ~79 N4 grammar points (excluding N5 overlap).
-- [N3 grammar list / N3 文法チェックリスト](${SITE}N3_grammar_list/): All 120+ N3 grammar points.
-- [N2 grammar list / N2 文法チェックリスト](${SITE}N2_grammar_list/): All ~130 N2 grammar points.${levelCounts.N1 ? `
-- [N1 grammar list / N1 文法チェックリスト](${SITE}N1_grammar_list/): All ~100 N1 grammar points.` : ""}
+- [N5 grammar checklist](${SITE}N5_grammar_list/): All ~70 N5 grammar points with progress checkboxes.
+- [N4 grammar checklist](${SITE}N4_grammar_list/): All ~79 N4 grammar points (excluding N5 overlap).
+- [N3 grammar checklist](${SITE}N3_grammar_list/): All 120+ N3 grammar points.
+- [N2 grammar checklist](${SITE}N2_grammar_list/): All ~130 N2 grammar points.${levelCounts.N1 ? `
+- [N1 grammar checklist](${SITE}N1_grammar_list/): All ~100 N1 grammar points.` : ""}
+${llmsVocabList.map((v) => `- [JLPT ${v.toUpperCase()} vocabulary list](${SITE}${v}-vocabulary-list/): High-frequency words from real ${v.toUpperCase()} past tests (2010–2026) with readings, meanings and counts.`).join("\n")}
+${llmsKanji.map((v) => `- [JLPT ${v.toUpperCase()} kanji list](${SITE}${v}-kanji/): On/kun readings, meanings, example words and past-test appearances.`).join("\n")}
+${llmsNews.map((v) => `- [JLPT ${v.toUpperCase()} graded news](${SITE}${v}-news/): Short Japanese news stories adapted for ${v.toUpperCase()} learners.`).join("\n")}
 
 ## Practice, mock tests and flashcards
 
@@ -8187,8 +8214,8 @@ ${Object.entries(quizBundles).map(([l, b]) => { const v = l.toLowerCase(); retur
 
 ## Guides (comparisons and exam prep)
 
-- [Guides hub / 专题](${SITE}guides/): All comparison pages and the JLPT exam guide.
-${lessonPages.filter(l => l.level === "guides").map(l => `- [${l.jaTitle}](${SITE}${l.id}/): ${(SEO_TITLES[l.id] || {}).desc || ""}`).join("\n")}
+- [Guides hub](${SITE}guides/): All comparison pages and the JLPT exam guide.
+${guidePagesLlms.map(l => { const s = SEO_TITLES[l.id] || {}; return `- [${s.en || l.jaTitle}](${SITE}${l.id}/): ${s.desc || ""}`; }).join("\n")}
 
 ## Chinese-only copies
 
@@ -8204,11 +8231,11 @@ Every lesson, checklist, guide and practice page has an English page at \`${SITE
 
 Each \`/lessonNN/\` page contains:
 - Conjugation rules (接続)
-- Meaning / usage (含义 / 用法)
-- 3+ example sentences with furigana (例句)
-- Comparison with similar grammar (辨析)
-- Common mistakes for Chinese-native speakers (易错点)
-- Spaced-repetition checklist (复习计划)
+- Meaning and usage notes
+- 3+ example sentences with furigana and audio
+- Comparisons with similar grammar patterns
+- Common mistakes and learner traps
+- Spaced-repetition review checklist
 `, "utf-8");
 
   fs.writeFileSync(path.join(__dirname, "dist/manifest.json"), JSON.stringify({
