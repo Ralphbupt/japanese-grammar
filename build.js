@@ -4422,7 +4422,7 @@ ${AI_SCRIPT}
   // tap-a-word on pages: dist/quiz/dict.json as is, dist/jpn-lookup.js = deinflect.js
   // + lookup.js (window.jpnDeinflect, window.jpnLookup). Loaded on demand only.
   {
-    const ext = path.join(__dirname, "extension", "src");
+    const ext = path.join(__dirname, "data", "lookup");
     fs.mkdirSync(path.join(__dirname, "dist", "quiz"), { recursive: true });
     fs.copyFileSync(path.join(ext, "dict.json"), path.join(__dirname, "dist", "quiz", "dict.json"));
     fs.writeFileSync(path.join(__dirname, "dist", "jpn-lookup.js"),
@@ -7455,12 +7455,12 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
     // where to get it, and the page the extension opens once after it is installed (the
     // reader tries it there: site/ext-page.js ticks the steps). Until EXT_STORE_URL is
     // set the first is noindex, unlinked, out of the sitemap, and says "not in the store
-    // yet"; the welcome page is always noindex. Pictures are cut from extension/store-shots/.
+    // yet"; the welcome page is always noindex. Pictures are cut from images/ext-shots/.
     {
       const EP_JS = fs.readFileSync(path.join(__dirname, "site", "ext-page.js"), "utf-8");
       fs.writeFileSync(path.join(__dirname, "dist", "ext-page.js"), EP_JS, "utf-8");
       const epHash = require("crypto").createHash("md5").update(EP_JS).digest("hex").slice(0, 8);
-      const shots = path.join(__dirname, "extension", "store-shots"), imgDir = path.join(__dirname, "dist", "images", "ext");
+      const shots = path.join(__dirname, "images", "ext-shots"), imgDir = path.join(__dirname, "dist", "images", "ext");
       fs.mkdirSync(imgDir, { recursive: true });
       const CUT = { left: 154, top: 96, width: 972, height: 410 };   // the article in the 1280×800 store pictures
       const IMG = {};
