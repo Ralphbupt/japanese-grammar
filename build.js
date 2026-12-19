@@ -2450,6 +2450,50 @@ button.kq-big.playing{box-shadow:0 0 0 3px var(--ui)}
 .kq-missed .kc-k{font-size:1.15rem}
 .kq-acts{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
 .kq-acts button:not(.kq-go){border:1px solid var(--border);border-radius:999px;margin-top:.7rem;padding:.5rem 1.1rem}
+.kana-quiz{padding:1rem 1.2rem}
+.kq-card{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+.kq-card-t{display:flex;flex-direction:column;gap:.2rem;flex:1 1 14rem;min-width:0}
+.kq-card-t b{font-size:1.02rem;color:var(--text-strong)}
+.kq-card-t>span:not(.kq-note){font-size:.9rem;color:var(--text-muted)}
+.kq-card .kq-go{margin-top:0}
+html.kq-lock,html.kq-lock body{overflow:hidden}
+.kq-modal{position:fixed;inset:0;z-index:2100;display:flex;align-items:center;justify-content:center;padding:1rem}
+.kq-modal[hidden],.kq-stage[hidden]{display:none}
+.kq-mbg{position:absolute;inset:0;background:rgba(0,0,0,.42)}
+.kq-panel{position:relative;width:min(34rem,100%);max-height:calc(100vh - 2rem);overflow:auto;background:var(--card-bg,var(--bg));color:var(--text);border:1px solid var(--border);border-radius:16px;box-shadow:0 18px 48px rgba(0,0,0,.22)}
+.kq-mh{display:flex;align-items:center;justify-content:space-between;padding:.9rem .7rem .4rem 1.3rem}
+.kq-mh b{font-size:1.08rem;color:var(--text-strong)}
+.kq-x{display:inline-flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;border:0;border-radius:50%;background:transparent;color:var(--text-muted);cursor:pointer}
+.kq-x:hover{background:var(--ui-soft,rgba(128,128,128,.12));color:var(--text)}
+.kq-mb{padding:.4rem 1.3rem 1.2rem}
+.kq-mf{display:flex;align-items:center;justify-content:flex-end;gap:1rem;margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--border)}
+.kq-est{font-size:.88rem;color:var(--text-muted)}
+.kq-mf .kq-go{margin-top:0}
+@media (max-width:640px){.kq-modal{align-items:flex-end;padding:0}.kq-panel{width:100%;max-height:92vh;border-radius:16px 16px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom)}.kq-mf{justify-content:space-between}.kq-mf .kq-go{flex:1;max-width:14rem}}
+.kq-stage{position:fixed;inset:0;z-index:2000;display:flex;flex-direction:column;background:var(--bg);color:var(--text)}
+.kq-sh{display:flex;align-items:center;gap:.8rem;min-height:3.4rem;padding:.3rem .6rem .3rem 1.2rem;border-bottom:1px solid var(--border)}
+.kq-sh b{font-size:1rem;color:var(--text-strong);white-space:nowrap}
+.kq-kind{flex:1;min-width:0;font-size:.86rem;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kq-sb{position:relative;flex:1;overflow:auto;padding:1.4rem 1rem calc(2rem + env(safe-area-inset-bottom))}
+.kq-area{max-width:30rem;margin:0 auto}
+.kq-stage .kq-big{font-size:5rem;margin:1.6rem auto 1.4rem}
+.kq-stage button.kq-big{font-size:2.8rem;width:6.4rem;height:6.4rem}
+.kq-stage .kq-opt{min-height:3.6rem}
+.kq-confirm{position:absolute;left:50%;top:1rem;transform:translateX(-50%);width:min(26rem,calc(100% - 2rem));padding:1rem 1.1rem;border:1px solid var(--border);border-radius:14px;background:var(--card-bg,var(--bg));box-shadow:0 12px 32px rgba(0,0,0,.2);z-index:2}
+.kq-confirm p{margin:0 0 .3rem;color:var(--text-strong)}
+.kq-confirm .kq-go{margin-top:.7rem}
+.kq-end{text-align:center;padding-top:1rem}
+.kq-end-h{margin:0;font-size:.95rem;color:var(--text-muted)}
+.kq-end .kq-score{display:flex;flex-direction:column;align-items:center;gap:.2rem;margin:.4rem 0 1.2rem}
+.kq-end .kq-score b{font-size:2.6rem;color:var(--text-strong);line-height:1.1}
+.kq-end .kq-score span{font-size:.92rem;color:var(--text-muted)}
+.kq-end-l{margin:.2rem 0;font-size:.9rem;color:var(--text-muted)}
+.kq-end .kq-missed{justify-content:center}
+.kq-end .kq-acts{flex-direction:column;align-items:stretch;max-width:18rem;margin:1.2rem auto 0;gap:.6rem}
+.kq-end .kq-acts button{margin-top:0!important}
+.kq-acts .kq-go,.kq-confirm .kq-go{background:var(--ui);color:var(--ui-on);border:0;font-weight:600;min-height:2.7rem}
+.kq-end .kq-acts button:not(.kq-go){min-height:2.7rem}
+.kq-end .kq-missed .kc{background:var(--surface-2,var(--card-bg));border:0;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;font:inherit;color:var(--text-strong)}
 `;
 
 // Copy button of a ```prompt block: the block's text to the clipboard, GA prompt_copy { i, page }.

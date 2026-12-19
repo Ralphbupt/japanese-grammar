@@ -388,31 +388,108 @@
     return shuffle(got.concat([c]));
   }
 
-  function home() {
-    stop();
-    var s = store.s, tried = Object.keys(s).length, weak = Object.keys(s).filter(function (k) { return s[k][1] > 0; })
+  // The quiz is a task of its own (aileen, 2026-12-20): the head's 开始假名测验 and the card in the
+  // page's quiz section open one settings dialog (bottom sheet on phones); 开始测验 opens a full-screen
+  // layer with only the round in it; the result offers the missed kana, another round, back to the chart
+  // (at the place the reader left it). The page itself never scrolls. Bank, draw and marking as before.
+  var MODE = { read: T('看假名选读音', 'See kana → reading'), listen: T('听声音选假名', 'Hear it → kana') };
+  var SCRIPT = { h: T('平假名', 'Hiragana'), k: T('片假名', 'Katakana'), m: T('混合', 'Mixed') };
+  var IC_X = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+  var modal = document.createElement('div'), stage = document.createElement('div'), area = null, back = 0, via = 'card', pushed = false;
+  modal.className = 'kq-modal'; modal.hidden = true;
+  modal.innerHTML = '<div class="kq-mbg" data-a="mclose"></div><div class="kq-panel" role="dialog" aria-modal="true" aria-labelledby="kq-mt">'
+    + '<div class="kq-mh"><b id="kq-mt">' + T('假名测验', 'Kana quiz') + '</b><button type="button" class="kq-x" data-a="mclose" aria-label="' + T('关闭', 'Close') + '">' + IC_X + '</button></div>'
+    + '<div class="kq-mb"></div></div>';
+  stage.className = 'kq-stage'; stage.hidden = true; stage.setAttribute('role', 'dialog'); stage.setAttribute('aria-modal', 'true'); stage.setAttribute('aria-label', T('假名测验', 'Kana quiz'));
+  stage.innerHTML = '<div class="kq-sh"><b>' + T('假名测验', 'Kana quiz') + '</b><span class="kq-kind"></span>'
+    + '<button type="button" class="kq-x" data-a="exit" aria-label="' + T('退出测验', 'Leave the quiz') + '">' + IC_X + '</button></div>'
+    + '<div class="kq-sb"><div class="kq-area"></div></div>';
+  document.body.appendChild(modal); document.body.appendChild(stage);
+  area = stage.querySelector('.kq-area');
+
+  function weakList() {
+    var s = store.s;
+    return Object.keys(s).filter(function (k) { return s[k][1] > 0; })
       .sort(function (a, b) { return (s[b][1] / (s[b][0] + s[b][1])) - (s[a][1] / (s[a][0] + s[a][1])) || s[b][1] - s[a][1]; }).slice(0, 8);
+  }
+  function minutes() { var m = Math.max(1, Math.round(+opt.n * (opt.mode === 'listen' ? 6 : 5) / 60)); return T('约 ' + m + ' 分钟', 'about ' + m + ' min'); }
+  // The card in the page's quiz section.
+  function card() {
+    var tried = Object.keys(store.s).length, weak = weakList();
+    box.innerHTML = '<div class="kq-card"><div class="kq-card-t"><b>' + T('认假名小测验', 'Kana quiz') + '</b>'
+      + '<span>' + esc(MODE[opt.mode]) + ' · ' + esc(SCRIPT[opt.script]) + ' · ' + opt.n + T(' 题', ' questions') + '</span>'
+      + (tried ? '<span class="kq-note">' + T('已练过 ' + tried + ' 个假名', tried + ' kana practised')
+        + (weak.length ? T('，最容易错：', '; most missed: ') + '<span class="kq-weak" lang="ja">' + weak.map(esc).join(' ') + '</span>' : '') + '</span>' : '')
+      + '</div><button type="button" class="kq-go" data-a="open">' + T('开始假名测验', 'Start the kana quiz') + '</button></div>';
+  }
+  function settings() {
     var seg = function (name, list) {
       return '<div class="kq-row"><span class="kq-lab">' + list[0] + '</span><div class="kq-seg" role="group">' + list.slice(1).map(function (o) {
         return '<button type="button" data-o="' + name + '" data-v="' + o[0] + '" aria-pressed="' + (String(opt[name]) === String(o[0])) + '">' + o[1] + '</button>';
       }).join('') + '</div></div>';
     };
-    box.innerHTML = '<div class="kq-setup">'
-      + seg('mode', [T('题型', 'Mode'), ['read', T('看假名选读音', 'See kana → reading')], ['listen', T('听声音选假名', 'Hear it → kana')]])
-      + seg('script', [T('文字', 'Script'), ['h', T('平假名', 'Hiragana')], ['k', T('片假名', 'Katakana')], ['m', T('混合', 'Mixed')]])
-      + seg('set', [T('范围', 'Kana'), ['seion', T('清音 46 个', 'Basic 46')], ['daku', T('+ 浊音', '+ voiced')], ['all', T('+ 拗音', '+ combos')]])
+    modal.querySelector('.kq-mb').innerHTML = '<div class="kq-setup">'
+      + seg('mode', [T('题型', 'Mode'), ['read', MODE.read], ['listen', MODE.listen]])
+      + seg('script', [T('文字', 'Script'), ['h', SCRIPT.h], ['k', SCRIPT.k], ['m', SCRIPT.m]])
+      + seg('set', [T('范围', 'Kana'), ['seion', T('清音 46 个', 'Basic 46')], ['daku', T('+ 浊音、半浊音', '+ voiced')], ['all', T('全部（含拗音）', 'All, with combos')]])
       + seg('n', [T('题数', 'Questions'), [10, '10'], [20, '20'], [50, '50']])
-      + '<button type="button" class="kq-go" data-a="start">' + T('开始', 'Start') + '</button>'
-      + (tried ? '<p class="kq-note">' + T('已练过 ' + tried + ' 个假名', tried + ' kana practised')
-        + (weak.length ? T('，最容易错：', '; most missed: ') + '<span class="kq-weak">' + weak.map(esc).join(' ') + '</span>' : '') + '</p>' : '')
-      + '</div>';
+      + '</div><div class="kq-mf"><span class="kq-est"></span><button type="button" class="kq-go" data-a="start">' + T('开始测验', 'Start') + '</button></div>';
+    est();
   }
+  function est() { var e = modal.querySelector('.kq-est'); if (e) e.textContent = opt.n + T(' 题 · ', ' questions · ') + minutes(); }
+  var opener = null;
+  function openModal(from) {
+    via = from || 'card'; opener = document.activeElement;
+    settings(); modal.hidden = false; document.documentElement.classList.add('kq-lock');
+    var f = modal.querySelector('.kq-seg [aria-pressed=true]'); if (f) f.focus({ preventScroll: true });
+  }
+  function closeModal() {
+    if (modal.hidden) return;
+    modal.hidden = true; if (stage.hidden) document.documentElement.classList.remove('kq-lock');
+    if (opener && opener.focus) opener.focus({ preventScroll: true });
+  }
+  function openStage() {
+    if (!stage.hidden) return;
+    back = window.scrollY; stage.hidden = false; document.documentElement.classList.add('kq-lock', 'kq-on');
+    try { history.pushState({ kq: 1 }, ''); pushed = true; } catch (e) {}
+  }
+  // Close the layer; the page is where the reader left it.
+  function closeStage(fromPop) {
+    if (stage.hidden) return;
+    stop(); if (q) { var x = q.list[q.i]; if (x) clearTimeout(x.timer); } q = null;
+    stage.hidden = true; document.documentElement.classList.remove('kq-lock', 'kq-on');
+    window.scrollTo(0, back); card();
+    if (pushed && !fromPop) { pushed = false; restoreY = back; try { history.back(); } catch (e) {} }
+    pushed = false;
+    var b = via === 'top' ? document.querySelector('[data-kn="quiz"]') : box.querySelector('[data-a="open"]'); if (b) b.focus({ preventScroll: true });
+  }
+  function running() { return !!(q && !q.done && (q.i > 0 || (q.list[0] && q.list[0].done))); }
+  // Leaving a round that is under way asks first (no browser dialog: a bar in the layer).
+  function exit(fromPop) {
+    if (!running()) return closeStage(fromPop);
+    if (fromPop) { try { history.pushState({ kq: 1 }, ''); pushed = true; } catch (e) {} }
+    if (stage.querySelector('.kq-confirm')) return;
+    var c = document.createElement('div'); c.className = 'kq-confirm'; c.setAttribute('role', 'alertdialog');
+    c.innerHTML = '<p>' + T('退出测验？这一轮的进度不会保留。', 'Leave the quiz? This round will not be kept.') + '</p>'
+      + '<div class="kq-acts"><button type="button" class="kq-go" data-a="stay">' + T('继续答题', 'Keep going') + '</button><button type="button" data-a="leave">' + T('退出', 'Leave') + '</button></div>';
+    stage.querySelector('.kq-sb').appendChild(c); c.querySelector('[data-a="stay"]').focus({ preventScroll: true });
+  }
+  function stay() { var cf = stage.querySelector('.kq-confirm'); if (cf) cf.remove(); if (q && q.pend) { q.pend = false; next(); } }
+  // history.back() above makes the browser put back its own idea of the place: ours wins.
+  var restoreY = null;
+  window.addEventListener('popstate', function () {
+    if (!stage.hidden) { pushed = false; exit(true); return; }
+    if (restoreY != null) { var y = restoreY; restoreY = null; window.scrollTo(0, y); requestAnimationFrame(function () { window.scrollTo(0, y); }); }
+  });
 
   function start(list) {
+    closeModal(); openStage();
+    var cf = stage.querySelector('.kq-confirm'); if (cf) cf.remove();
     var pool = SETS[opt.set]();
     list = list || pickRound(pool, +opt.n);
     q = { pool: pool, list: list.map(function (c) { return { c: c, k: show(c[0], opt.script) }; }), i: 0, right: 0, missed: [], t0: Date.now(), again: [] };
     store.q = opt; save(store);
+    stage.querySelector('.kq-kind').textContent = MODE[opt.mode] + ' · ' + SCRIPT[opt.script];
     // Load this round's clips now so each plays the moment it's needed.
     q.list.forEach(function (x) { clip(soundOf(x.c[0], x.c[1])); });
     ga('kana_quiz_start', { mode: opt.mode, set: opt.set, script: opt.script, n: q.list.length });
@@ -425,16 +502,15 @@
     var c = x.c, snd = soundOf(c[0], c[1]);
     x.opts = options(c, q.pool).map(function (o) { return { c: o, k: opt.mode === 'listen' ? (x.k === c[0] ? o[0] : kata(o[0])) : o[1] }; });
     var total = q.list.length;
-    box.innerHTML = '<div class="kq-q">'
-      + '<div class="kq-top"><span>' + (q.i + 1) + ' / ' + total + '</span><span class="kq-bar"><i style="width:' + (q.i / total * 100) + '%"></i></span>'
-      + '<button type="button" class="kq-quit" data-a="home">' + T('结束', 'Stop') + '</button></div>'
+    area.innerHTML = '<div class="kq-q">'
+      + '<div class="kq-top"><span>' + (q.i + 1) + ' / ' + total + '</span><span class="kq-bar"><i style="width:' + (q.i / total * 100) + '%"></i></span></div>'
       + (opt.mode === 'read'
         ? '<div class="kq-big" lang="ja">' + esc(x.k) + '</div>'
         : '<button type="button" class="kq-big kq-play" data-a="replay" aria-label="' + T('再听一遍', 'Play again') + '">🔊</button>')
       + '<div class="kq-opts">' + x.opts.map(function (o, i) {
         return '<button type="button" class="kq-opt" data-i="' + i + '"' + (opt.mode === 'listen' ? ' lang="ja"' : '') + '><small>' + (i + 1) + '</small>' + esc(o.k) + '</button>';
       }).join('') + '</div><div class="kq-fb" aria-live="polite"></div></div>';
-    if (opt.mode === 'listen') play(snd, box.querySelector('.kq-play'));
+    if (opt.mode === 'listen') play(snd, area.querySelector('.kq-play'));
   }
 
   var IC_OK = '<svg class="kq-ic kq-ic-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
@@ -446,7 +522,7 @@
     if (!x || x.done) return;
     x.done = true;
     var c = x.c, o = x.opts[i], ok = o.c[0] === c[0] || soundOf(o.c[0], o.c[1]) === soundOf(c[0], c[1]);
-    var btns = box.querySelectorAll('.kq-opt');
+    var btns = area.querySelectorAll('.kq-opt');
     btns.forEach(function (b, j) {
       b.disabled = true;
       var oc = x.opts[j].c;
@@ -461,7 +537,7 @@
       if (ok) q.right++; else q.missed.push(c);
     }
     if (!ok && !x.retry) q.list.push({ c: c, k: x.k, retry: true });   // missed ones come back once at the end
-    var fb = box.querySelector('.kq-fb'), snd = soundOf(c[0], c[1]);
+    var fb = area.querySelector('.kq-fb'), snd = soundOf(c[0], c[1]);
     fb.innerHTML = ok ? '<span class="ok">' + IC_OK + T('对了', 'Correct') + '</span>'
       : '<div class="kq-ans"><span class="kq-ans-l">' + T('正确答案', 'Answer') + '</span><b lang="ja">' + esc(x.k) + '</b><span class="kq-ans-r">' + esc(c[1]) + '</span>'
         + '<button type="button" class="kq-next" data-a="next">' + T('下一题', 'Next') + ' →</button></div>';
@@ -469,48 +545,67 @@
     if (ok) x.timer = setTimeout(next, opt.mode === 'read' ? 900 : 700);
     else { var nb = fb.querySelector('.kq-next'); if (nb) nb.focus({ preventScroll: true }); }
   }
-  function next() { var x = q && q.list[q.i]; if (x) clearTimeout(x.timer); if (q) { q.i++; ask(); } }
+  function next() { var x = q && q.list[q.i]; if (x) clearTimeout(x.timer); if (!q) return; if (stage.querySelector('.kq-confirm')) { q.pend = true; return; } q.i++; ask(); }
 
   function finish() {
     var n = q.list.filter(function (x) { return !x.retry; }).length, sec = Math.round((Date.now() - q.t0) / 1000);
     ga('kana_quiz_finish', { mode: opt.mode, set: opt.set, script: opt.script, n: n, right: q.right, sec: sec });
     engage();
-    var pct = Math.round(q.right / n * 100);
-    box.innerHTML = '<div class="kq-end"><p class="kq-score"><b>' + q.right + ' / ' + n + '</b> · ' + pct + '% · ' + sec + T(' 秒', ' s') + '</p>'
-      + (q.missed.length ? '<p>' + T('这轮错了：', 'Missed this round:') + '</p><div class="kq-missed">' + q.missed.map(function (c) {
+    var pct = Math.round(q.right / n * 100), weak = q.missed.length ? q.missed : [];
+    var tm = sec < 60 ? sec + T(' 秒', ' s') : Math.floor(sec / 60) + T(' 分 ', ' min ') + (sec % 60) + T(' 秒', ' s');
+    area.innerHTML = '<div class="kq-end"><p class="kq-end-h">' + T('本轮完成', 'Round done') + '</p>'
+      + '<p class="kq-score"><b>' + q.right + ' / ' + n + '</b><span>' + pct + '% · ' + tm + '</span></p>'
+      + (weak.length ? '<p class="kq-end-l">' + T('这轮错了：', 'Missed this round:') + '</p><div class="kq-missed">' + weak.map(function (c) {
         return '<button type="button" class="kc" data-s="' + soundOf(c[0], c[1]) + '" data-a="say"><span class="kc-k" lang="ja">' + esc(c[0]) + ' ' + esc(kata(c[0])) + '</span><span class="kc-r">' + esc(c[1]) + '</span></button>';
       }).join('') + '</div>' : '<p>' + T('全对！可以试试更大的范围，或者换成听音选假名。', 'All correct! Try a bigger set, or the listening mode.') + '</p>')
-      + '<div class="kq-acts"><button type="button" class="kq-go" data-a="start">' + T('再来一轮', 'Another round') + '</button>'
-      + (q.missed.length ? '<button type="button" data-a="missed">' + T('只练错的', 'Just the missed ones') + '</button>' : '')
-      + '<button type="button" data-a="home">' + T('换设置', 'Settings') + '</button></div></div>';
+      + '<div class="kq-acts">'
+      + (weak.length ? '<button type="button" class="kq-go" data-a="missed">' + T('复习易错假名', 'Practise the missed kana') + '</button>' : '')
+      + '<button type="button"' + (weak.length ? '' : ' class="kq-go"') + ' data-a="start">' + T('再练一组', 'Another round') + '</button>'
+      + '<button type="button" data-a="tochart">' + T('返回五十音图', 'Back to the chart') + '</button></div></div>';
+    q.done = true;
+    var g = area.querySelector('.kq-acts .kq-go'); if (g) g.focus({ preventScroll: true });
   }
 
-  box.addEventListener('click', function (e) {
-    var b = e.target.closest('button');
+  function click(e) {
+    var b = e.target.closest('button, [data-a]');
     if (!b) return;
     var a = b.getAttribute('data-a');
     if (b.hasAttribute('data-o')) {
       var name = b.getAttribute('data-o');
       opt[name] = name === 'n' ? +b.getAttribute('data-v') : b.getAttribute('data-v');
       b.parentNode.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      store.q = opt; save(store); est();
     } else if (b.classList.contains('kq-opt')) answer(+b.getAttribute('data-i'));
+    else if (a === 'open') openModal('card');
+    else if (a === 'mclose') closeModal();
     else if (a === 'start') start();
-    else if (a === 'missed') start(shuffle(q.missed.slice()));
-    else if (a === 'home') home();
+    else if (a === 'missed') { var m = q && q.missed.slice(); if (m && m.length) start(shuffle(m)); }
+    else if (a === 'exit') exit(false);
+    else if (a === 'stay') stay();
+    else if (a === 'leave' || a === 'tochart') closeStage(false);
     else if (a === 'next') next();
     else if (a === 'replay') { var x = q.list[q.i]; play(soundOf(x.c[0], x.c[1]), b); }
     else if (a === 'say') play(b.getAttribute('data-s'), b);
-  });
-  // Keys while a question is up: 1–4 answer, Enter next, Space plays the sound again.
+  }
+  box.addEventListener('click', click); modal.addEventListener('click', click); stage.addEventListener('click', click);
+  // The head's 开始假名测验 opens the same dialog instead of jumping down the page.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-kn="quiz"]');
+    if (!a) return;
+    e.preventDefault(); e.stopImmediatePropagation(); openModal('top');
+    ga('kana_go', { to: 'quiz' });
+  }, true);
+  // Keys: Esc closes the dialog / leaves the round; in a round 1–4 answer, Enter next, Space plays the sound again.
   document.addEventListener('keydown', function (e) {
-    if (!q || !box.querySelector('.kq-q') || e.ctrlKey || e.metaKey || e.altKey) return;
-    if (/^(INPUT|TEXTAREA|SELECT)$/.test((e.target.tagName || '')) || e.target.isContentEditable) return;
-    var r = box.getBoundingClientRect();
-    if (r.bottom < 0 || r.top > innerHeight) return;
+    if (e.key === 'Escape') {
+      if (!modal.hidden) { e.preventDefault(); closeModal(); return; }
+      if (!stage.hidden) { e.preventDefault(); var cf = stage.querySelector('.kq-confirm'); if (cf) stay(); else exit(false); return; }
+    }
+    if (stage.hidden || !q || !area.querySelector('.kq-q') || stage.querySelector('.kq-confirm') || e.ctrlKey || e.metaKey || e.altKey) return;
     var x = q.list[q.i];
     if (/^[1-4]$/.test(e.key) && x && !x.done) { e.preventDefault(); answer(+e.key - 1); }
     else if (e.key === 'Enter' && x && x.done) { e.preventDefault(); next(); }
-    else if (e.key === ' ' && x && opt.mode === 'listen') { e.preventDefault(); play(soundOf(x.c[0], x.c[1]), box.querySelector('.kq-play')); }
+    else if (e.key === ' ' && x && opt.mode === 'listen') { e.preventDefault(); play(soundOf(x.c[0], x.c[1]), area.querySelector('.kq-play')); }
   });
-  home();
+  card();
 })();
