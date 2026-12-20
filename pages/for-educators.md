@@ -76,11 +76,23 @@ The content is licensed under [CC BY-NC 4.0](https://creativecommons.org/license
 ```prompt
 jpnotes.dev（https://jpnotes.dev/zh/practice/）：免费的 JLPT N5–N1 日语练习网站，有带解析的练习题、听力、计时模拟题和语法课，不用注册。
 ```
+
+要放进网页或课程页面，可以用这段 HTML 代码：
+
+```prompt
+<p><a href="https://jpnotes.dev/zh/practice/">jpnotes.dev</a>：免费的 JLPT N5–N1 日语练习网站，有带解析的练习题、听力、计时模拟题和语法课，不用注册。</p>
+```
 :::
 
 :::en
 ```prompt
 jpnotes.dev (https://jpnotes.dev/): Free Japanese study site for JLPT N5–N1, with practice questions and explanations in English, listening with transcripts, timed mock tests and grammar lessons. No account needed.
+```
+
+The same as HTML, for a web page, a course page or a LibGuide:
+
+```prompt
+<p><a href="https://jpnotes.dev/">jpnotes.dev</a>: free Japanese study site for JLPT N5–N1, with practice questions and explanations in English, listening with transcripts, timed mock tests and grammar lessons. No account needed.</p>
 ```
 :::
 
