@@ -24,6 +24,11 @@ const GRAMMAR_DIRS = [
 const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
 // The browser extension's Chrome Web Store listing. Empty = not published yet: /extension/ is
 // built but noindex, out of the sitemap and the footer, and says so instead of an install button.
+// One line where a reader is already tapping words (owner, 2026-12-21): news pages and the level word pages.
+// settings-modal.js shows it on desktop Chrome / Edge only, when the extension is not there, until closed.
+const extHint = (where, zh, base) => !EXT_STORE_URL ? "" : `<p class="ext-hint" data-ext-hint="${where}" hidden>${zh
+  ? `<span>在别的日语网站上也想这样点词查意思？</span><a href="${base}extension/">装上 jpnotes 浏览器插件（免费）</a>`
+  : `<span>Want this on other Japanese sites too?</span><a href="${base}extension/">Get the free jpnotes browser extension</a>`}<button type="button" class="ext-hint-x" aria-label="${zh ? "不再显示" : "Don't show again"}">×</button></p>`;
 const EXT_STORE_URL = "https://chromewebstore.google.com/detail/jpnotes-%E2%80%94-jlpt-hover-dict/bipgehdjloafaemgjnnlfakijddkbicd";
 // The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows are SB_LEARN / SB_DRILL below.
@@ -64,7 +69,8 @@ const SB_DRILL = [
   [["{l}-grammar/", "语法", "Grammar", "{l}-cards"]],
   [["{l}-listening/", "听力", "Listening"]],
   [["{l}-reading/", "阅读", "Reading"]],
-  [["{l}-writing/", "写作", "Writing"]],
+  // 写作 (/{l}-writing/) left the list 2026-12-21 (owner): 15 readers opened it in its first days, none wrote a line.
+  // The pages stay at their addresses (noindex); put the row back here to link them again.
   [["{l}-mock-test/", "模拟题", "Mock tests"]],
 ];
 const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, calendar, wrench
@@ -3763,6 +3769,8 @@ async function main() {
   // 考试信息 (dates, results, score calculator) has a row of its own: folded in here the owner did not find it.
   const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
   tools.push(`<a class="sb-link" data-nav="tools" data-p="ai-japanese-speaking-prompts" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
+  // The browser extension, once it is in the store (owner, 2026-12-21: beside 口语 and the board)
+  if (EXT_STORE_URL) tools.push(`<a class="sb-link" data-nav="tools" data-p="extension welcome" href="${SITE_PATH}extension/">${sbTx("浏览器插件", "Browser extension")}</a>`);
   sidebarHtml.push(
     ...GUIDE_GROUPS.filter((g) => g.id === "exam").map((g) => `<a class="sb-h sb-top" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbIco("exam")}${sbTx(g.zh, g.en)}</a>`),
     // 讨论区: a row of its own after the study rows (aileen, 2026-12-19: out of the header, into the
@@ -4461,6 +4469,7 @@ ${SETTINGS_SCRIPT}`;
     const tools = GUIDE_GROUPS.filter((g) => g.side).map((g) => tile("tools", `guides/#${g.id}`, g.zh, g.en, g.pages.slice(0, 2).map((x) => x[1]).join("、") + " …", g.pages.slice(0, 2).map((x) => x[2]).join(", ") + " …"));
     tools.push(tile("tools", "anki/", "Anki 卡组", "Anki decks", "每个级别的语法卡，可下载", "Grammar cards for every level"));
     tools.push(tile("tools", "ai-japanese-speaking-prompts/", "口语", "Speaking", "用 AI 练口语的提示词", "Prompts for speaking practice with AI"));
+    if (EXT_STORE_URL) tools.push(tile("tools", "extension/", "浏览器插件", "Browser extension", "在任何日语网页上划词查意思", "Look words up on any Japanese page"));
     if (NOTES_SRC) tools.push(tile("tools", "discuss/", "讨论区", "Discussion", "提问、看别人问过什么", "Ask, and see what others asked"));
     return `
   <section class="home-lv" id="home-lv">${levels}
@@ -6862,7 +6871,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const body = `<div id="ar" data-mode="${mode}" data-lv="${level}" data-rate="${NEWS_RATE[lv]}" data-en="${en ? 1 : 0}" data-src="${SITE_PATH}articles/" data-list="${SITE_PATH}articles/${id}.${code}.json?v=${hash}" data-mp3="https://audio.jpnotes.dev/podcast/" data-pod="https://podcast.jpnotes.dev/${en ? "" : "zh/"}" data-n="${n}">
 <div id="ar-list"><div class="ar-f" role="group" aria-label="${T("筛选", "Filter")}">${chips.map((c, i) => `<button type="button" data-f="${c[0]}" aria-pressed="${i === 0}">${c[1]}</button>`).join("")}</div>
 <ol class="ar-l">${list.slice(0, FIRST).map(rowOf).join("\n")}</ol>${n > FIRST ? `<button type="button" class="ar-more">${T("再显示 20 篇", "Show 20 more")}</button>` : ""}</div>
-<article id="ar-view" hidden></article></div>
+<article id="ar-view" hidden></article></div>${extHint("news", !en, SITE_PATH)}
 <div id="wt" hidden data-src="${SITE_PATH}articles/none.json" data-en="${en ? 1 : 0}" data-lv="${lv}" data-via="article"></div><script src="${SITE_PATH}word-tip.js?v=${WT_JS_HASH}" defer></script><script src="${SITE_PATH}articles.js?v=${AR_HASH}" defer></script>`;
       const more = T(`文章来自本站的播客 <a href="https://podcast.jpnotes.dev/zh/${jaOnly ? "nihongo/" : ""}">${jaOnly ? "日本語で聞くニュース" : "Japanese Daily News"}</a>。${jaOnly ? "" : "想听逐句讲解，点文章末尾的链接。"}`, `The stories come from our podcast <a href="https://podcast.jpnotes.dev/${jaOnly ? "nihongo/" : ""}">${jaOnly ? "日本語で聞くニュース" : "Japanese Daily News"}</a>.${jaOnly ? "" : " Each one links to its episode, which explains it sentence by sentence."}`);
       const schema = JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["jpnotes.dev", SITE], [level, `${SITE}${level}/`], [m.crumb, v.url]].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[0], item: x[1] })) });
@@ -7376,7 +7385,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         }).join("\n");
         const body = wlCss + `<div id="wl" data-lv="${lv}" data-en="${en ? 1 : 0}" data-ch="${WL_CH}" data-base="${SITE_PATH}"${Object.keys(wlAu).length ? ` data-audio="${AUDIO_BASE}/words/"` : ""}>
 <div id="wl-top"></div><div id="wl-run" hidden></div>
-<div id="wl-list"><div class="wl-find"><input id="wl-q" type="search" placeholder="${t2("查一个词：词、读音或意思", "Look a word up: word, reading or meaning")}" aria-label="${t2("搜索", "Search")}"></div><div id="wl-res" hidden></div>
+<div id="wl-list"><div class="wl-find"><input id="wl-q" type="search" placeholder="${t2("查一个词：词、读音或意思", "Look a word up: word, reading or meaning")}" aria-label="${t2("搜索", "Search")}"></div>${extHint("words", !en, SITE_PATH)}<div id="wl-res" hidden></div>
 ${tiers}
 </div></div>
 <script src="${SITE_PATH}word-list.js?v=${WL_JS_HASH}" defer></script>
@@ -9615,6 +9624,12 @@ h2 .romaji { font-weight: 400; font-size: .7em; color: var(--text-muted); letter
 
 /* Lesson header (presentLessonH1): a small kicker, the topic as the title,
    the lesson's patterns as a row of chips. */
+.ext-hint { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .6rem; margin: .8rem 0; padding: .5rem .5rem .5rem .9rem; border: 1px solid var(--border); border-radius: 10px; font-size: .86rem; color: var(--text-muted); }
+.ext-hint[hidden] { display: none; }
+.ext-hint a { color: var(--link); font-weight: 600; }
+.ext-hint-x { margin-left: auto; width: 1.9rem; height: 1.9rem; border: 0; border-radius: 50%; background: none; color: var(--text-muted); font-size: 1.15rem; line-height: 1; cursor: pointer; }
+.ext-hint-x:hover { background: var(--surface-2); color: var(--text); }
+@media print { .ext-hint { display: none !important; } }
 .lesson-kicker { margin: 0 0 .3rem; font-size: .78rem; font-weight: 600; letter-spacing: .06em; color: var(--text-muted); }
 .h1-topic { display: block; }
 .h1-pats { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; font-size: .9rem; font-weight: 500; line-height: 1.4; }

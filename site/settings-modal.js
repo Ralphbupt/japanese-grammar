@@ -1031,3 +1031,23 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+
+// The browser extension's one-line hint (build.js extHint(): news and level word pages; owner, 2026-12-21).
+// Shown on desktop Chrome / Edge only, when the page sees no extension (content.js sets <html data-jpext>),
+// until the reader closes it (jp_ext_hint_off). GA ext_hint {act: show | click | close, where}.
+(function () {
+  var p = document.querySelector('[data-ext-hint]');
+  if (!p) return;
+  var ua = navigator.userAgent || '';
+  if (!/Chrome\//.test(ua) || /Mobile|Android|OPR\/|SamsungBrowser|YaBrowser|CriOS/.test(ua) || matchMedia('(pointer: coarse)').matches) return;
+  try { if (localStorage.getItem('jp_ext_hint_off')) return; } catch (e) {}
+  var where = p.getAttribute('data-ext-hint'), ga = function (act) { if (window.gaEvent) window.gaEvent('ext_hint', { act: act, where: where }); };
+  setTimeout(function () {   // the content script marks the page shortly after load
+    if (document.documentElement.hasAttribute('data-jpext')) return;
+    p.hidden = false; ga('show');
+  }, 1500);
+  p.addEventListener('click', function (e) {
+    if (e.target.closest('a')) ga('click');
+    else if (e.target.closest('.ext-hint-x')) { p.hidden = true; ga('close'); try { localStorage.setItem('jp_ext_hint_off', String(Date.now())); } catch (er) {} }
+  });
+})();
