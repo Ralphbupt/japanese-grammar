@@ -2116,7 +2116,21 @@ function writeLangPage(id, lang, html) {
   if (out.includes('<details class="pp"')) out = out
     .replace(/(<details class="pp"[^>]*><summary>[\s\S]*?)(<\/summary>\s*<pre class="prompt">)(<button[^>]*>[^<]*<\/button>)/g, (m, a, b, btn) => `${a}${btn}${b}`);
   if (out.includes('<pre><code class="language-kana">')) out = kanaPage(out, lang);
+  out = reviewPlanFold(out, lang);
   fs.writeFileSync(path.join(dir, "index.html"), out, "utf-8");
+}
+
+// A lesson's review schedule (当天 / +1 … +30 天, the boxes at its end) folded into one line — what it is,
+// how many are ticked and which comes next (aileen, 2026-12-20: 选项不用全部展现出来，全页面都收起来).
+// The boxes, their store (jp_grammar_checks) and sync stay as they were; the lesson script fills the line.
+function reviewPlanFold(html, lang) {
+  const en = lang.code === "en";
+  return html.replace(/<h2 id="复习计划">([\s\S]*?)<\/h2>\s*<ul>((?:\s*<li><label><input type="checkbox" data-lesson="lesson[\s\S]*?<\/li>)+)\s*<\/ul>/, (m, h, lis) => {
+    const n = (lis.match(/<li>/g) || []).length;
+    return `<details class="rv-plan"><summary><h2 id="复习计划">${h}</h2><span class="rv-sum" data-rv-sum>${en ? `Reviews <b>0 / ${n}</b>` : `复习进度 <b>0 / ${n}</b>`}</span></summary>`
+      + `<p class="rv-what">${en ? "Come back to this lesson a few times as you would forget it: the day you learn it, then after 1, 4, 7, 14 and 30 days. Tick each review when done (kept with your account)." : "学完一课后，按遗忘曲线再看几遍：当天，然后第 1、4、7、14、30 天。复习完自己勾一下（登录后跟着账号同步）。"}</p>`
+      + `<ul>${lis}\n</ul></details>`;
+  });
 }
 
 // ```kana blocks (the syllabary page, lesson00): `seion` / `seion-kata` /
@@ -5085,6 +5099,12 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
     var pct = boxes.length ? Math.round(done / boxes.length * 100) : 0;
     bar.style.width = pct + '%';
     text.textContent = done + ' / ' + boxes.length + ' (' + pct + '%)';
+    var sum = document.querySelector('[data-rv-sum]');
+    if (sum) {
+      var zh = (document.documentElement.lang || '').indexOf('zh') === 0, nx = null;
+      for (var i = 0; i < boxes.length; i++) if (!boxes[i].checked) { nx = boxes[i].closest('label').textContent.trim(); break; }
+      sum.innerHTML = (zh ? '复习进度 <b>' : 'Reviews <b>') + done + ' / ' + boxes.length + '</b>' + (nx ? (zh ? ' · 下次：' : ' · next: ') + nx : (zh ? ' · 都复习完了' : ' · all done'));
+    }
   }
   // A value is the time of the tick (ms; 1 before 2026-11-18), negative once
   // unticked, so sync.js can merge two devices' boxes by whichever was later.
@@ -9347,6 +9367,20 @@ table.word-table .collocs { display: block; margin-top: .25em; }
 table.word-table .colloc { display: block; font-size: .85em; color: var(--text-muted); line-height: 1.7; }
 table.word-table .colloc-ja { font-size: 1.1em; color: var(--text); margin-right: .2em; }
 
+/* A lesson's review schedule, folded (reviewPlanFold): one line until opened */
+details.rv-plan { margin: 1.6rem 0 1rem; padding: 0; border: 1px solid var(--border); border-radius: var(--radius-lg); background: none; }
+details.rv-plan > summary { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .9rem; padding: .75rem 2.6rem .75rem 1.1rem; cursor: pointer; list-style: none; background: none; border: 0; font-weight: 400; }
+details.rv-plan > summary::-webkit-details-marker { display: none; }
+details.rv-plan > summary::after { content: ""; position: absolute; right: 1.1rem; top: 50%; margin-top: -.35rem; width: .45rem; height: .45rem; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(45deg); transition: transform .15s; }
+details.rv-plan[open] > summary::after { transform: rotate(-135deg); margin-top: -.1rem; }
+details.rv-plan > summary h2 { margin: 0; padding: 0; border: 0; font-size: 1rem; color: var(--text); }
+details.rv-plan .rv-sum { color: var(--text-muted); font-size: .88rem; }
+details.rv-plan .rv-sum b { color: var(--text); font-weight: 600; }
+details.rv-plan > :not(summary) { margin-left: 1.1rem; margin-right: 1.1rem; }
+details.rv-plan .rv-what { margin-top: 0; color: var(--text-muted); font-size: .88rem; line-height: 1.6; }
+details.rv-plan .checklist-progress { margin: .4rem 1.1rem .4rem; }
+details.rv-plan > ul { margin-bottom: .8rem; }
+@media print { details.rv-plan { display: none; } }
 /* Checklist */
 .checklist-progress {
   background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg);
