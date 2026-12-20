@@ -49,17 +49,15 @@ jpnotes.dev is a free website for learning Japanese, organised by JLPT level (N5
 :::zh
 - **谁在做**：一个自己也在备考 JLPT 的学习者，不是老师，也不是机构。本站与 JLPT 主办方没有关系。
 - **题目是原创的**，不是历年真题。由 AI 辅助编写，每道题都做过不看答案的盲答检查。
-- **N5–N2 的语法课**是边学边写的；**N1 的语法课**由 AI 编写并审校，还没有经过老师检查。
 - **朗读**是合成语音，不是真人录音。
-- 读者报告的错误，确认后会改正。详情见[关于](/about/)。
+- 读者报告的错误，确认后会改正。各部分内容分别是怎么写、怎么检查的，见[关于](/about/)。
 :::
 
 :::en
 - **Who makes it**: one learner who is studying for the JLPT too, not a teacher or an institution. The site is not affiliated with the organisers of the JLPT.
 - **The questions are original**, not past papers. They are written with AI assistance, and each one was checked by answering it without seeing the key.
-- **The N5–N2 grammar lessons** were written while studying; **the N1 lessons** were written and reviewed by AI and have not been checked by a teacher.
 - **The audio** is synthetic speech, not recordings of people.
-- Mistakes that readers report are corrected once confirmed. More on the [About](/about/) page.
+- Mistakes that readers report are corrected once confirmed. The [About](/about/) page says how each part of the site was written and checked.
 :::
 
 ## 课堂使用和引用||Using it in class
