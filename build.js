@@ -4125,48 +4125,9 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   var homeRow = sidebar.querySelector('.sb-home');
   if (homeRow && (path || '/') === (homeRow.pathname.replace(/\\/$/, '') || '/')) homeRow.classList.add('on');
   // The kana chart is a row of every level: its page keeps the level the reader has picked.
-  // Lesson pages: the lesson's grammar points (## N. headings) as sub-links under
-  // its sidebar entry, the one being read highlighted (reader request 2026-12-07).
-  if (item && item.classList.contains('nav-item') && /^lesson/.test(item.getAttribute('data-target') || '')) {
-    var mkSub = function () {
-      var hs = [].slice.call(document.querySelectorAll('main h2.gp-head[id]')).filter(function (h) { return h.offsetParent !== null; });
-      if (hs.length < 2) return;
-      var txt = function (el) { if (!el) return ''; var c = el.cloneNode(true); [].forEach.call(c.querySelectorAll('rt,rp'), function (x) { x.remove(); }); return c.textContent.trim(); };
-      var ul = document.createElement('ul'); ul.className = 'nav-sub';
-      var links = hs.map(function (h) {
-        var sp = [].filter.call(h.querySelectorAll('[class^="lang-"]'), function (x) { return x.offsetParent !== null; })[0] || h;
-        var li = document.createElement('li'), a = document.createElement('a');
-        a.href = '#' + encodeURIComponent(h.id);
-        a.innerHTML = '<span class="ns-n"></span><span class="ns-p"></span><span class="ns-g"></span>';
-        a.children[0].textContent = txt(sp.querySelector('.gp-num')).replace('.', '');
-        a.children[1].textContent = txt(sp.querySelector('.gp-pat')) || txt(sp);
-        a.children[2].textContent = txt(sp.querySelector('.gp-gloss'));
-        a.title = txt(sp);
-        a.addEventListener('click', function () { if (window.gaEvent) window.gaEvent('sb_toc', { n: hs.indexOf(h) + 1 }); });
-        li.appendChild(a); ul.appendChild(li); return a;
-      });
-      item.parentNode.insertBefore(ul, item.nextSibling);
-      var cur = -1, box = sidebar.querySelector('.nav-scroll'), tick = false;
-      var spy = function () {
-        tick = false;
-        var k = -1;
-        for (var i = 0; i < hs.length; i++) { if (hs[i].getBoundingClientRect().top < 140) k = i; else break; }
-        if (k === cur) return;
-        if (cur >= 0) links[cur].classList.remove('on');
-        cur = k;
-        if (k < 0) return;
-        links[k].classList.add('on');
-        if (box && !sidebar.classList.contains('collapsed')) {
-          var r = links[k].getBoundingClientRect(), b = box.getBoundingClientRect();
-          if (r.top < b.top + 40 || r.bottom > b.bottom - 40) box.scrollTop += r.top - b.top - b.height / 2;
-        }
-      };
-      window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(spy); } }, { passive: true });
-      spy();
-    };
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mkSub); else mkSub();
-  }
-
+  // Lesson pages (aileen, 2026-12-20): the sidebar is the site's navigation only — no list of the lessons
+  // and no grammar points under 语法课程; that row is lit. The lesson's contents are site/lesson-toc.js.
+  var lsPage = !!(item && item.classList.contains('nav-item') && /^lesson(?!00)\\d+$/.test(item.getAttribute('data-target') || ''));
   function setExpanded(w, on) {
     w.classList.toggle('expanded', on);
     var btn = w.querySelector('.nav-group');
@@ -4248,7 +4209,8 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   var tocOpen = false;
   try { tocOpen = localStorage.getItem('jp_sb_toc') === '1'; } catch (e) {}
   wraps.forEach(function(w){
-    var here = w === activeWrap && (!pageLv || !!(item && w.contains(item)));
+    var here = w === activeWrap && (!pageLv || !!(item && w.contains(item))) && !lsPage;
+    if (lsPage && w === activeWrap) { var gl = w.previousElementSibling; if (gl && gl.classList.contains('sb-k')) gl.classList.add('on'); }
     w.classList.toggle('here', here);
     // A lesson page shows the lesson being read and its grammar points under 语法; the whole list
     // opens on a tap and stays open in this browser (jp_sb_toc).
@@ -4935,6 +4897,20 @@ ${AI_SCRIPT}
     const nextHtml = nextLesson
       ? `<a class="pn-link pn-next" href="${SITE}${nextLesson.id}/">${nextLesson.navTitle} →</a>`
       : `<span class="pn-link pn-next"></span>`;
+    // A grammar lesson (not the kana chart, not a guide) — aileen, 2026-12-20: the sidebar is the site's
+    // navigation; the lesson's own sits in the page: breadcrumb 首页 / N5 / 语法课程 / 第 2 课, previous ·
+    // all lessons · next, a 本课目录 button beside the title (site/lesson-toc.js: popover, bottom sheet, the
+    // slim bar under the header, scrollspy). The previous / next at the lesson's end stay.
+    const lsPage = /^lesson\d+$/.test(lesson.id) && lesson.id !== "lesson00" && !lesson.guideGroup;
+    const lsNum = String(+(lesson.id.match(/\d+/) || [0])[0]);
+    const lsSide = (l, cls, zh, en) => l
+      ? `<a class="ls-pn ${cls}" href="${SITE}${l.id}/"><small><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></small><span class="ls-pn-t">${l.navTitle}</span></a>`
+      : `<span class="ls-pn ${cls} ls-none" aria-hidden="true"></span>`;
+    const lsTop = !lsPage ? "" : `<nav class="breadcrumb ls-crumb" aria-label="breadcrumb">
+    <a href="${SITE}"><span class="lang-zh">首页</span><span class="lang-en">Home</span></a><span class="sep">/</span><a href="${SITE}${lesson.level}/">${lesson.level}</a><span class="sep">/</span><a href="${SITE}${lesson.level}/"><span class="lang-zh">语法课程</span><span class="lang-en">Grammar lessons</span></a><span class="sep">/</span><span class="breadcrumb-current"><span class="lang-zh">第 ${lsNum} 课</span><span class="lang-en">Lesson ${lsNum}</span></span>
+  </nav>
+  <nav class="ls-nav" aria-label="lesson navigation top">${lsSide(prevLesson, "ls-prev", "← 上一课", "← Previous")}<a class="ls-all" href="${SITE}${lesson.level}/"><span class="lang-zh">全部课文</span><span class="lang-en">All lessons</span></a>${lsSide(nextLesson, "ls-next", "下一课 →", "Next →")}</nav>`;
+    const LS_BTN = `<button type="button" class="ls-toc-btn" data-ls="head" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span><span class="lang-zh">本课目录</span><span class="lang-en">Contents</span></span><i aria-hidden="true"></i></button>`;
 
     // #3: rel prev/next links
     const prevLink = prevLesson ? `\n<link rel="prev" href="${SITE}${prevLesson.id}/">` : "";
@@ -5034,6 +5010,66 @@ ${CSS}
 .breadcrumb .sep { margin: 0 0.4em; }
 .prev-next { display: flex; justify-content: space-between; align-items: flex-start; margin: 2.5rem 0 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); gap: 1rem; }
 .prev-next-top { margin: 0 0 1.75rem; padding: 0 0 1rem; border-top: none; border-bottom: 1px solid var(--border); }
+/* A grammar lesson's own navigation (aileen, 2026-12-20; site/lesson-toc.js) */
+.ls-nav { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: .8rem; margin: .2rem 0 1.4rem; padding: 0 0 .9rem; border-bottom: 1px solid var(--border); font-size: .88rem; }
+.ls-pn { display: flex; flex-direction: column; gap: .05rem; min-width: 0; color: var(--link); text-decoration: none; }
+.ls-pn small { color: var(--text-muted); font-size: .76rem; }
+.ls-pn-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ls-pn:hover .ls-pn-t { text-decoration: underline; }
+.ls-next { text-align: right; align-items: flex-end; }
+.ls-all { padding: .35rem .9rem; border: 1px solid var(--border); border-radius: 999px; color: var(--text); text-decoration: none; white-space: nowrap; font-size: .85rem; }
+.ls-all:hover { border-color: var(--ui); color: var(--ui); }
+.ls-h { display: flex; align-items: flex-start; gap: .4rem 1rem; }
+.ls-h .lesson-h1 { flex: 1 1 auto; min-width: 0; }
+.ls-toc-btn { flex: none; display: inline-flex; align-items: center; gap: .4rem; min-height: 2.4rem; margin-top: .25rem; padding: 0 .8rem 0 .7rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; font-size: .86rem; cursor: pointer; white-space: nowrap; }
+.ls-toc-btn svg { width: 1rem; height: 1rem; color: var(--text-muted); }
+.ls-toc-btn i { width: .4rem; height: .4rem; margin: -.2rem 0 0 .1rem; border-right: 1.5px solid var(--text-muted); border-bottom: 1.5px solid var(--text-muted); transform: rotate(45deg); transition: transform .15s; }
+.ls-toc-btn[aria-expanded="true"] i { transform: rotate(-135deg); margin-top: .2rem; }
+.ls-toc-btn:hover, .ls-toc-btn[aria-expanded="true"] { border-color: var(--ui); background: var(--ui-soft); }
+.ls-toc-btn:focus-visible { outline: 2px solid var(--ui); outline-offset: 2px; }
+.ls-bar { position: fixed; z-index: 90; left: 0; right: 0; top: var(--head-h, 0px); height: 46px; background: var(--bg); border-bottom: 1px solid var(--border); transform: translateY(-110%); opacity: 0; visibility: hidden; transition: transform .18s, opacity .18s, visibility 0s .18s; }
+.ls-bar.on { transform: none; opacity: 1; visibility: visible; transition: transform .18s, opacity .18s; }
+.ls-bar-in { display: flex; align-items: center; gap: 1rem; height: 100%; max-width: var(--content-max, 860px); margin: 0 auto; padding: 0 1.5rem; }
+.ls-bar-t { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .88rem; color: var(--text); }
+.ls-bar-t b { margin-right: .6rem; color: var(--text-muted); font-weight: 600; }
+.ls-bar .ls-toc-btn { margin: 0; min-height: 2.1rem; }
+.ls-toc { position: fixed; z-index: 1200; display: flex; flex-direction: column; background: var(--bg); color: var(--text); border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 8px 28px rgba(0,0,0,.14); overflow: hidden; }
+.ls-toc[hidden] { display: none; }
+.ls-toc-h { flex: none; display: flex; align-items: center; justify-content: space-between; padding: .55rem .5rem .45rem .9rem; border-bottom: 1px solid var(--border); font-size: .82rem; font-weight: 600; color: var(--text-muted); }
+.ls-toc-x { width: 2rem; height: 2rem; border: 0; border-radius: 50%; background: none; color: var(--text-muted); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.ls-toc-x:hover { background: var(--surface-2); color: var(--text); }
+.ls-toc-l { flex: 1 1 auto; overflow-y: auto; overscroll-behavior: contain; list-style: none; margin: 0; padding: .3rem; }
+.ls-toc-l li { margin: 0; padding: 0; }
+.ls-toc-l a { display: flex; flex-wrap: wrap; gap: 0 .45rem; padding: .45rem .6rem .45rem .7rem; border-left: 3px solid transparent; border-radius: 6px; color: var(--text); text-decoration: none; font-size: .88rem; line-height: 1.4; overflow-wrap: anywhere; }
+.ls-toc-l a:hover { background: var(--surface-2); }
+.ls-toc-l a:focus-visible { outline: 2px solid var(--ui); outline-offset: -2px; }
+.ls-toc-l a[aria-current] { color: var(--ui); background: var(--ui-soft); border-left-color: var(--ui); font-weight: 600; }
+.ls-toc-l .ls-n { flex: none; min-width: 1.1rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.ls-toc-l .ls-p { flex: 1 1 0; min-width: 0; }
+.ls-toc-l .ls-g { flex-basis: 100%; padding-left: 1.55rem; color: var(--text-muted); font-size: .78rem; font-weight: 400; }
+.ls-shade { position: fixed; inset: 0; z-index: 1190; background: rgba(0,0,0,.28); }
+.ls-shade[hidden] { display: none; }
+html.ls-lock, html.ls-lock body { overflow: hidden; }
+.ls-toc.ls-sheet { left: 0 !important; right: 0; bottom: 0 !important; top: auto !important; width: auto !important; max-height: 72vh !important; border-radius: 16px 16px 0 0; border-bottom: 0; padding-bottom: env(safe-area-inset-bottom, 0); }
+.ls-toc.ls-sheet .ls-toc-h { padding: .7rem .6rem .6rem 1.1rem; font-size: .95rem; color: var(--text); }
+.ls-toc.ls-sheet .ls-toc-l a { min-height: 44px; align-items: center; padding: .55rem .8rem .55rem 1rem; font-size: .95rem; }
+html:has(.ls-h) { scroll-padding-top: calc(var(--head-h, 0px) + 46px + 1rem); }
+@media (max-width: 768px) {
+  .ls-bar { top: var(--sat, 0px); height: 44px; transition: transform .18s, opacity .18s, top var(--transition-slow, .25s); }
+  html:not(.mbar-hidden) .ls-bar { top: calc(var(--mbar-h, 52px) + var(--sat, 0px)); }
+  .ls-bar-in { padding: 0 1rem; }
+  html:has(.ls-h) { scroll-padding-top: calc(var(--mbar-h, 52px) + var(--sat, 0px) + 44px + .8rem); }
+}
+@media (max-width: 560px) {
+  .ls-h { flex-direction: column; }
+  .ls-h .ls-toc-btn { margin-top: 0; }
+  .ls-nav { gap: .5rem; font-size: .82rem; }
+  .ls-all { padding: .3rem .7rem; }
+  .ls-bar-t b { margin-right: .4rem; }
+  .ls-bar .ls-toc-btn span { display: none; }
+  .ls-bar .ls-toc-btn { padding: 0 .6rem; min-height: 2.2rem; min-width: 2.75rem; }
+}
+@media print { .ls-nav, .ls-toc-btn, .ls-bar, .ls-toc { display: none !important; } }
 .pn-link { font-size: 0.9rem; color: var(--link); text-decoration: none; max-width: 48%; }
 .pn-link:hover { text-decoration: underline; }
 .pn-prev { text-align: left; }
@@ -5044,14 +5080,14 @@ ${CSS}
 <script>${APP_PREFS_JS}</script>
 ${sidebarMarkupHtml}
 <main id="content">
-  <nav class="breadcrumb" aria-label="breadcrumb">
+  ${lsPage ? lsTop : `<nav class="breadcrumb" aria-label="breadcrumb">
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><a href="${SITE}${lesson.level}/${lesson.guideGroup ? `#${lesson.guideGroup}` : ""}">${GROUP_NAMES[lesson.level] ? `<span class="lang-zh">${groupName(lesson.level, "zh")}</span><span class="lang-en">${groupName(lesson.level, "en")}</span>` : `JLPT ${lesson.level}`}</a><span class="sep">›</span><span class="breadcrumb-current">${lesson.navTitle}</span>
   </nav>
   <nav class="prev-next prev-next-top" aria-label="lesson navigation top">
     ${prevHtml}
     ${nextHtml}
-  </nav>
-  <article class="lesson active">${presentLesson(addQuizLinks(lesson.html, lesson.id, lessonLevel), lesson)}</article>
+  </nav>`}
+  <article class="lesson active">${lsPage ? presentLesson(addQuizLinks(lesson.html, lesson.id, lessonLevel), lesson).replace(/(<h1 class="lesson-h1">[\s\S]*?<\/h1>)/, (m) => `<div class="ls-h">${m}${LS_BTN}</div>`) : presentLesson(addQuizLinks(lesson.html, lesson.id, lessonLevel), lesson)}</article>${lsPage ? `<script>${fs.readFileSync(path.join(__dirname, "site", "lesson-toc.js"), "utf-8")}</script>` : ""}
   <nav class="prev-next" aria-label="lesson navigation">
     ${prevHtml}
     ${nextHtml}
