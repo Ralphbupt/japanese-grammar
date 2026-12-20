@@ -675,7 +675,7 @@
   }
 
   // ─── Survey invite (2026-12-03) ───
-  // Under the result of a finished practice set: readers who practised on 2+ days, not yet
+  // Under the result of a finished practice set: readers who practised on 1+ day (2+ until 2026-12-21), not yet
   // answered, shown at most 3 times (× = never again). The survey itself: /survey/ (survey.js).
   (function () {
     var app = document.getElementById('quiz-app');
@@ -684,7 +684,7 @@
     function eligible() {
       var st = ls('jp_survey'); if (st === 'done' || st === 'no') return false;
       if ((+ls('jp_survey_n') || 0) >= 3) return false;
-      try { var q = JSON.parse(ls('jp_quiz_v1') || '{}'); return Object.keys(q.days || {}).length >= 2; } catch (e) { return false; }
+      try { var q = JSON.parse(ls('jp_quiz_v1') || '{}'); return Object.keys(q.days || {}).length >= 1; } catch (e) { return false; }
     }
     var shownHere = false;
     new MutationObserver(function () {
