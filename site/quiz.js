@@ -141,6 +141,18 @@
   var PAST = app.getAttribute('data-past');   // the account API's address on /past/
   if (PAST && /[?&]acct=local\b/.test(location.search)) PAST = 'http://' + location.hostname + ':8788';
   var CARDS = app.getAttribute('data-mode') === 'cards';
+  // One unfinished set per level (aileen, 2026-12-21: what was begun on N4 stays with N4). The state holds one
+  // set: on a page of another level it is put aside in jp_sets (this browser, like the set itself) and this
+  // level's own comes back. home-dash.js reads both; sync.js empties jp_sets when progress is replaced.
+  if (!MOCK && !CARDS && !PAST) try {
+    var sets = JSON.parse(localStorage.getItem('jp_sets') || '{}') || {}, s0 = S.session, l0 = s0 && s0.level;
+    if ((l0 && l0 !== LEVEL) || (!s0 && sets[LEVEL])) {
+      if (l0 && s0.ids && s0.i < s0.ids.length) sets[l0] = s0;
+      S.session = sets[LEVEL] || null; delete sets[LEVEL];
+      localStorage.setItem('jp_sets', JSON.stringify(sets));
+      localStorage.setItem(KEY, JSON.stringify(S));
+    } else if (l0 && sets[l0]) { delete sets[l0]; localStorage.setItem('jp_sets', JSON.stringify(sets)); }
+  } catch (e) {}
   // The text under the app (what the level tests, FAQ, lesson links) is for the
   // start screen; while a set, test or card session is on screen it's hidden.
   // A new screen also stops any listening audio.
@@ -2603,6 +2615,12 @@
   // In-page confirm instead of window.confirm: in-app browsers (Android WebView
   // without a dialog handler) return false without showing anything, so the
   // button seemed dead (reader feedback 2026-12-05, /n5-mock-test/).
+  // The level list in the header leaves this page: a mock test whose clock is running asks first.
+  window.jpQuizLeave = function (go) {
+    var c = MOCK && M && cur2();
+    if (!c || !c.secStart || c.pauseAt || AT_HOME) return go();
+    askBox(t('这场考试还在计时，离开后时间照走。答过的题会留着。要离开吗？', 'This test is still being timed, and the clock keeps running after you leave. Your answers are kept. Leave?'), t('离开', 'Leave'), go);
+  };
   function askBox(msg, yes, onYes) {
     var old = document.querySelector('.q-confirm'); if (old) old.remove();
     var box = document.createElement('div');

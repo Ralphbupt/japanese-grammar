@@ -66,11 +66,14 @@
   function rows(S, L) {
     var xs = [], A = S.answers, M = S.mock || {}, lt = 0, lv = null, id, x;
     for (id in A) { x = A[id] && A[id][A[id].length - 1]; if (x && x.t > lt && /^n[1-5]-/.test(id)) { lt = x.t; lv = 'N' + id.charAt(1); } }
-    var s = S.session, open = s && s.ids && s.i < s.ids.length && /^N[1-5]$/.test(s.level || '');
-    if (open) {
+    // the unfinished sets, one a level: the one in the state and those put aside (quiz.js, jp_sets)
+    var sets = ls('jp_sets') || {}, all = S.session ? [S.session] : [], k;
+    for (k in sets) if (!S.session || S.session.level !== k) all.push(sets[k]);
+    all.forEach(function (s) {
+      if (!s || !s.ids || !(s.i < s.ids.length) || !/^N[1-5]$/.test(s.level || '')) return;
       var st = s.t || 0; (s.res || []).forEach(function (r) { var y = A[r.id], z = y && y[y.length - 1]; if (z && z.t > st) st = z.t; });
       xs.push({ t: st * 1000, to: 'set', lv: s.level, i: s.i, n: s.ids.length, href: s.level.toLowerCase() + '-practice/#start=resume', h: b(s.level + ' 练习做到一半', 'Unfinished ' + s.level + ' set'), p: b('做到第 ' + (s.i + 1) + ' / ' + s.ids.length + ' 题', 'Question ' + (s.i + 1) + ' of ' + s.ids.length) });
-    }
+    });
     for (id in M) {
       var c = M[id] && M[id].current, m = /^n([1-5])-/.exec(id);
       if (c && c.start && m && Date.now() - c.start < 7 * 864e5) xs.push({ t: c.start, to: 'mock', lv: 'N' + m[1], href: 'n' + m[1] + '-mock-test/', h: b('N' + m[1] + ' 模拟题还没做完', 'Unfinished N' + m[1] + ' mock test'), p: b('答过的都还在', 'Your answers are kept') });
@@ -94,15 +97,15 @@
   // 今日学习: today's practice and today's review as two cards of one build (title, figures, one line,
   // button), then the level's lessons and its news to listen to. Everything follows the level.
   function todayHtml(S, R) {
-    var lv = R.lv, lo = lv.toLowerCase(), set = R.xs.filter(function (x) { return x.to === 'set'; })[0], sz = (S.prefs || {}).size || 5, td = S.days[T.day()] || 0;
+    var lv = R.lv, lo = lv.toLowerCase(), set = R.xs.filter(function (x) { return x.to === 'set' && x.lv === lv; })[0], sz = (S.prefs || {}).size || 5, td = S.days[T.day()] || 0;
     var D = T.due(), P = T.plan(), Rm = P && T.left(P), all = D.w.length + D.g.length + D.q.length, due = P ? T.size(Rm) : all;
     var revOn = !set && td >= sz && due > 0;   // today's set is done and something is due: the review is next
     var fig = function (xs) { return '<p class="hd-n">' + xs.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</p>'; };
     var sub = function (z, e, cls) { return '<p class="hd-sub' + (cls || '') + '">' + b(z, e) + '</p>'; };
     var btn = function (href, to, on, z, e) { return a(href, to, 'hd-btn' + (on ? ' on' : ''), b(z, e) + ' →'); };
-    var prac = '<section class="hd-card hd-task hd-prac"><h3>' + b('今日练习', 'Today’s practice') + '<i>' + (set ? set.lv : lv) + '</i></h3>' +
+    var prac = '<section class="hd-card hd-task hd-prac"><h3>' + b('今日练习', 'Today’s practice') + '<i>' + lv + '</i></h3>' +
       (set ? fig([b('还剩 <b>' + (set.n - set.i) + '</b> / ' + set.n + ' 题', '<b>' + (set.n - set.i) + '</b> of ' + set.n + ' left')]) + sub('上次的一组没做完，答过的都还在', 'Your last set is unfinished; your answers are kept') + btn(set.href, 'set', 1, '继续练习', 'Continue')
-        // #start=daily leaves an unfinished set alone, so the two never show together. A minute a question, as on the practice page.
+        // #start=daily leaves an unfinished set alone, so its card shows it only when it is this level's. A minute a question, as on the practice page.
         : fig([b('<b>' + sz + '</b> 题', '<b>' + sz + '</b> question' + (sz === 1 ? '' : 's')), b('约 <b>' + sz + '</b> 分钟', 'about <b>' + sz + '</b> min')]) +
           (td ? sub('今天已做 ' + td + ' 题', td + ' answered today') : sub('一组题，每题都有解析', 'One set, every question explained')) +
           btn(lo + '-practice/#start=daily', 'daily', !revOn, td >= sz ? '再来一组' : '开始练习', td >= sz ? 'Another set' : 'Start practice')) + '</section>';
@@ -125,7 +128,7 @@
     prac = wrap(prac); rev = wrap(rev);
     // The level's lessons (with the place the reader was at, when it is a lesson of this level) and its news
     // to listen to; a mock test left unfinished in the last week is a third entry.
-    var les = R.xs.filter(function (x) { return /lesson/.test(x.to) && x.lv === lv; })[0], mk = R.xs.filter(function (x) { return x.to === 'mock'; })[0];
+    var les = R.xs.filter(function (x) { return /lesson/.test(x.to) && x.lv === lv; })[0], mk = R.xs.filter(function (x) { return x.to === 'mock' && x.lv === lv; })[0];
     var nav = [les ? { to: les.to, href: les.href, ic: 'lesson', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: les.p }
         : { to: 'lessons', href: lv + '/', ic: 'lesson', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: b('按顺序一课一课学，每课后面有练习', 'One lesson at a time, each with its own practice') },
       { to: 'news', href: lo + '-news-audio/', ic: 'news', h: b(lv + ' 新闻听力', lv + ' news to listen to'), p: b('先听，再看文字和翻译', 'Listen first, then read the text and translation') }];

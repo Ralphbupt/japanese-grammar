@@ -4188,12 +4188,32 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     if (mlvb) { mlvb.querySelector('b').textContent = lv; mlvs.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lv') === lv ? 'true' : 'false'); }); }
   }
   if (!LV.test(lastLv || '')) lastLv = null;
+  // Where a pick in the level list leads: the same kind of page at that level; a lesson, a level overview or a
+  // checklist → that level's overview (its lessons). '' = stay: the page belongs to no level (the kana chart
+  // too, which is in every level's list), or it is this level's already.
+  function lvPage(lv) {
+    if (lv === pageLv || slug === 'lesson00') return '';
+    var n = lv.toLowerCase(), base = /^\\/zh(\\/|$)/.test(path) ? '/zh/' : '/', m = slug.match(/^(jlpt-)?n[1-5]-(.+)$/), sfx = m && (m[2] === 'kanji' ? 'words' : m[2]);
+    if (m && ((m[1] && /^(key|past-exam)-grammar$/.test(sfx)) || (!m[1] && /^(practice|vocabulary|grammar|listening|reading|writing|mock-test|cards|words|vocabulary-list|grammar-audio|news|news-audio)$/.test(sfx)))) return base + (m[1] || '') + n + '-' + sfx + '/';
+    return m || /^N[1-5](_grammar_list)?$/.test(slug) || /^lesson\\d+$/.test(slug) ? base + lv + '/' : '';
+  }
   var curLevel = pageLv || pick || lastLv;
   showLv(curLevel || 'N5');
   sidebar.addEventListener('click', function (e) {
     var b = e.target.closest('.sb-tabs button');
     if (!b) return;
-    var lv = b.getAttribute('data-lv');
+    var lv = b.getAttribute('data-lv'), to = lvPage(lv), via = lvVia;
+    // The page follows the level: its own page of the level picked. A timed mock test asks first (quiz.js).
+    if (to) {
+      openLv(false);
+      var go = function () {
+        try { localStorage.setItem('jp_sb_lv', lv); } catch (x) {}
+        if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: pageLv || '', via: via || 'head', go: 1 });
+        location.href = to;
+      };
+      if (window.jpQuizLeave) window.jpQuizLeave(go); else go();
+      return;
+    }
     curLevel = lv; showLv(lv);
     try { localStorage.setItem('jp_sb_lv', lv); } catch (x) {}
     openLv(false); if (!lvVia) lvb.focus();
@@ -4327,7 +4347,9 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
         var b = e.target.closest('button[data-lv]'), to = b && sidebar.querySelector('.sb-tabs button[data-lv="' + b.getAttribute('data-lv') + '"]');
         if (!to) return;
         openMlv(false);
+        var goes = !!lvPage(b.getAttribute('data-lv'));   // to that level's page: no drawer
         lvVia = 'mbar'; to.click(); lvVia = '';
+        if (goes) return;
         var H = document.documentElement;
         if (!(H.classList.contains('has-dash') && H.hasAttribute('data-hlv')) && sidebar.classList.contains('collapsed') && toggle) {
           toggle.click();
@@ -10222,10 +10244,11 @@ body.ai-open #tc-ai { border-color: var(--ui); box-shadow: 0 0 0 2px var(--ui-so
   #sidebar .nav-tools .sb-lvl { position: relative; margin: 0 0 0 .4rem; border-radius: var(--radius); background: none; box-shadow: none; }
   #sidebar .nav-tools .sb-lvb { gap: .5rem; width: auto; min-height: 2.5rem; padding: 0 .7rem 0 .8rem; border: 1px solid var(--border); border-radius: var(--radius); white-space: nowrap; }
   #sidebar .nav-tools .sb-lvb:hover, #sidebar .nav-tools .sb-lvb[aria-expanded="true"] { border-color: var(--ui); }
+  #sidebar .nav-tools .sb-lvb[aria-expanded="true"] { outline: none; }   /* the ink border says it already */
   #sidebar .nav-tools .sb-lvb small { display: none; }
   #sidebar .nav-tools .sb-lvb b { font-size: .95rem; }
-  #sidebar .nav-tools .sb-tabs { position: absolute; top: calc(100% + .4rem); left: 0; min-width: 12.5rem; padding: .35rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); box-shadow: var(--shadow-md); }
-  #sidebar .nav-tools .sb-tabs button { padding: .5rem .6rem; font-size: .9rem; white-space: nowrap; }
+  #sidebar .nav-tools .sb-tabs { position: absolute; top: calc(100% + .4rem); left: 0; min-width: 100%; box-sizing: border-box; padding: .3rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); box-shadow: var(--shadow-md); }
+  #sidebar .nav-tools .sb-tabs button { padding: .3rem .5rem; font-size: .9rem; white-space: nowrap; }
   /* the right end: plain buttons in the header, not a capsule */
   #top-controls { top: 0; right: calc(1rem + var(--sar)); height: var(--head-h); box-sizing: border-box; padding: var(--sat) 0 0; gap: .25rem; border: 0; border-radius: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
   #top-controls .tc-pill { display: inline-flex; align-items: center; min-height: 2.5rem; box-sizing: border-box; border-color: transparent; background: none; font-size: .86rem; }

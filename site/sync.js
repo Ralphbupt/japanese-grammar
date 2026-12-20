@@ -497,6 +497,7 @@
   // the latest copy is fetched first so answers from another device that
   // already reached the server are not thrown away by accident.
   function replaceWith(make, what) {
+    ls.del('jp_sets');   // unfinished sets put aside by level (quiz.js) belong to the progress being replaced
     var before = acct().token ? pull() : Promise.resolve();
     return before.then(function () {
       var st = state(), cur = st.get(), next = make(cur);
