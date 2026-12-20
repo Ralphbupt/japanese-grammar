@@ -2158,7 +2158,12 @@ function kanaFrame(html, lang, o) {
     + `<a class="kn-btn" href="/kana/${o.sf}.pdf" download data-ks="pdf" data-kn="pdf">${T("下载打印版", "Printable PDF")}</a></p>`;
   const nav = `<nav class="kn-nav" aria-label="${T("本页内容", "On this page")}"><div class="kn-nav-in">`
     + link(KANA_IDS.seion, T("清音", "Basic 46")) + link(KANA_IDS.daku, T("浊音・半浊音", "Voiced")) + link(KANA_IDS.yoon, T("拗音", "Combined"))
-    + link(KANA_IDS.rules, T("发音规则", "Pronunciation")) + link(KANA_IDS.faq, T("常见问题", "Questions")) + `</div></nav>`;
+    + link(KANA_IDS.rules, T("发音规则", "Pronunciation")) + link(KANA_IDS.faq, T("常见问题", "Questions")) + `</div></nav>`
+    // One display setting for every chart (V1.2, aileen 12-20): under the links, sticky with them on a wide screen
+    // while a chart is in view, in the page's flow on a phone. kana.js keeps <html data-km / data-kr> and jp_kana.
+    + `<div class="kn-set" role="group" aria-label="${T("假名显示设置", "How the kana are shown")}"><span class="kc-seg" role="group" aria-label="${T("显示哪种文字", "Script shown")}">`
+    + [["h", T("平假名", "Hiragana")], ["k", T("片假名", "Katakana")], ["b", T("对照", "Both")]].map(([v, t]) => `<button type="button" data-act="mode" data-k="${v}" aria-pressed="${v === "b"}">${t}</button>`).join("")
+    + `</span><label class="kc-sw"><input type="checkbox" data-act="romaji" checked><i aria-hidden="true"></i>${T("罗马音", "Romaji")}</label></div>`;
   const lead = html.match(/(<div class="lang-(?:zh|en) seo-lead"[^>]*>[\s\S]*?<\/div>)\s*<hr>\s*(?=<h2 id=")/);
   must(lead, "the opening paragraph");
   html = html.replace(lead[0], () => `${lead[1]}\n${nav}\n`).replace("%%KN_CTA%%", () => cta);   // the buttons sit beside the title on a wide screen, under it on a phone
@@ -2166,6 +2171,8 @@ function kanaFrame(html, lang, o) {
   const h2 = new RegExp(`(<h2 id="${KANA_IDS.seion}">\\s*<span class="lang-(?:zh|en)">)[^：—<]*`);
   must(h2.test(html), "the first chart's heading");
   html = html.replace(h2, (m, a) => `${a}<span class="kn-ht">${o.heads.b}</span>${zh ? "" : " "}`);
+  // the katakana chart had a section of its own until 12-20 (#片假名表): its address now lands on this chart
+  html = html.replace(`<h2 id="${KANA_IDS.seion}">`, (m) => `<span id="片假名表" class="kn-old" aria-hidden="true"></span>\n${m}`);
   // 5. the verb section moves behind the questions, folded, as further reading; then the way on
   // (a section starts at the rule above its heading when the source has one)
   const at = (id) => { const i = html.indexOf(`<h2 id="${id}">`); must(i >= 0, "section " + id); const j = html.lastIndexOf("<hr>", i); return j >= 0 && i - j < 12 ? j : i; };
@@ -2179,10 +2186,26 @@ function kanaFrame(html, lang, o) {
   const adv = `<details class="kn-adv"><summary><span class="kn-adv-k">${T("进阶", "Further reading")}</span>${vh[0]}<span class="kn-adv-n">${T("学到动词变形时再看也不迟", "worth coming back to when you reach verb forms")}</span></summary>\n<div class="kn-adv-b">${verbs.slice(vh[0].length)}</div></details>\n`;
   // (.next-step: clicks are counted as next_step {to}, as for the box this card replaces)
   const next = `<aside class="kn-next next-step" aria-label="${T("下一步", "Next step")}"><div class="kn-next-t"><p class="kn-next-k">${T("下一步", "Next step")}</p>`
-    + `<p class="kn-next-h">${T("N5 第 1 课：判断句、は / が 和基础助词", "N5 Lesson 1: です, は / が and the basic particles")}</p>`
-    + `<p class="kn-next-d">${T("假名能慢慢读出来就可以开始了，不用等全部背熟——课文里每个汉字都标了读音。", "Start as soon as you can sound the kana out slowly — no need to know them all by heart; every kanji in the lessons has its reading.")}</p></div>`
-    + `<p class="kn-next-a"><a class="kn-btn kn-btn-1" href="${pre}/lesson01/">${T("开始 N5 第 1 课", "Start N5 Lesson 1")}</a><a class="kn-btn" href="${pre}/n5-practice/?play=chal">${T("做 5 道 N5 题试试", "Try 5 N5 questions")}</a></p></aside>\n`;
-  return html.slice(0, v0) + faq + "<hr>\n" + adv + next + html.slice(f1);
+    + `<p class="kn-next-h">${T("学习你的第一个日语句子", "Learn your first Japanese sentence")}</p>`
+    + `<p class="kn-next-d">${T("开始认识 です、は、が 和基础助词。假名能慢慢读出来就可以开始，课文里每个汉字都标了读音。", "Meet です, は, が and the basic particles. Start as soon as you can sound the kana out slowly — every kanji in the lessons has its reading.")}</p></div>`
+    // the second action opens the kana quiz's settings dialog (kana.js catches [data-kn="quiz"])
+    + `<p class="kn-next-a"><a class="kn-btn kn-btn-1" href="${pre}/lesson01/">${T("开始 N5 第 1 课", "Start N5 Lesson 1")}</a><a class="kn-btn" href="#${KANA_IDS.quiz}" data-kn="quiz" data-kn-via="next">${T("继续巩固假名", "Keep practising kana")}</a></p></aside>\n`;
+  html = html.slice(0, v0) + faq + "<hr>\n" + adv + next + html.slice(f1);
+  // 6. the level: this page is the start of Japanese, whatever level the reader prepares for (the kicker only;
+  // the sidebar's level is the reader's own and is not changed by this page)
+  must(/<p class="lesson-kicker"><span class="lang-(?:zh|en)">[^<]*<\/span><\/p>/.test(html), "the kicker");
+  html = html.replace(/(<p class="lesson-kicker"><span class="lang-(?:zh|en)">)[^<]*/, (m, a) => a + T("日语基础 · N5 入门", "Japanese basics · N5 start"));
+  // 7. after the way on: related grammar of N5 first, the higher levels' folded; the lower part quieter
+  html = html.replace(/<div class="related-grammar"><span class="related-label">[^<]*<\/span>([\s\S]*?)<\/div>(?=<h2 id="复习计划">)/, (m, links) => {
+    const all = links.match(/<a [^>]*class="cross-link"[\s\S]*?<\/a>/g) || [];
+    const n5 = all.filter((a) => /cross-link-level">N5</.test(a)), up = all.filter((a) => !/cross-link-level">N5</.test(a));
+    return `<section class="kn-rel"><h2 class="kn-rel-h">${T("相关学习", "Related")}</h2><div class="related-grammar">${n5.join(" ")}</div>`
+      + (up.length ? `<details class="kn-rel-up"><summary>${T("更高级别里会用到的（N4・N3）", "Used again at higher levels (N4 · N3)")}</summary><div class="related-grammar">${up.join(" ")}</div></details>` : "") + `</section>\n<div class="kn-low">`;
+  });
+  html = html.replace('<div id="wt"', () => (html.includes('<div class="kn-low">') ? '</div>' : '') + '<div id="wt"');
+  // the next lesson is the card's main button: the page's foot keeps only "previous"
+  html = html.replace(/(<nav class="prev-next" aria-label="lesson navigation">[\s\S]*?)\s*<a class="pn-link pn-next"[^>]*>[\s\S]*?<\/a>/, "$1");
+  return html;
 }
 function kanaPage(html, lang) {
   const en = lang.code === "en";
@@ -2212,13 +2235,11 @@ function kanaPage(html, lang) {
       const label = isN ? T("拨音", "n") : `${k ? KANA.kata(h) : `<span class="km-nk">${h}</span><span class="km-k">${KANA.kata(h)}</span>`}${T("行", "")}`;
       rows += `<tr><th scope="row"><button type="button" class="kr" data-h="${h}" title="${T("听这一行", "Play this row")}" aria-label="${T("听这一行：", "Play this row: ")}${isN ? "ん" : h}"><span class="kr-k" lang="ja">${label}</span>${KANA_SPK}</button></th>${(isN ? r.slice(0, 1) : r).map((c) => cell(c, k)).join("")}${isN ? `<td colspan="${w - 1}"></td>` : ""}</tr>`;
     }
-    // One choice for the whole page: hiragana, katakana, or both side by side (the default). The katakana
-    // chart of its own section is always katakana (.kc-lock) and has no such switch.
-    const sw = (v, t) => `<button type="button" data-act="mode" data-k="${v}" aria-pressed="${v === "b"}">${t}</button>`;
-    return `<div class="kana-chart${name === "yoon" ? " kc-yoon" : ""}${k ? " kc-lock" : ""}" data-script="${k ? "k" : "h"}"><div class="kc-bar">`
-      + (k ? "" : `<span class="kc-seg" role="group" aria-label="${T("显示哪种文字", "Script shown")}">${sw("h", T("平假名", "Hiragana"))}${sw("k", T("片假名", "Katakana"))}${sw("b", T("对照", "Both"))}</span>`)
-      + `<label class="kc-sw"><input type="checkbox" data-act="romaji" checked><i aria-hidden="true"></i>${T("罗马音", "Romaji")}</label>`
-      + (name === "seion" ? `<span class="kc-tip">${T("点假名看卡片听发音，点行名听整行", "Tap a kana for its card and sound, a row label for the whole row")}</span>` : "") + `</div>`
+    // The script and romaji are set once for the page (.kn-set, kanaFrame). Above the first chart, one line
+    // says how a cell reads in the mode on show (CSS picks the line by <html data-km>).
+    const hint = name === "seion" ? `<p class="kc-tip"><span class="kt-b">${T("对照模式：左边平假名，右边片假名，下面是罗马音。", "Both: hiragana on the left, katakana on the right, romaji below.")}</span>`
+      + `${T("点假名看卡片、听发音，点行名听整行。", "Tap a kana for its card and sound, a row label for the whole row.")}</p>` : "";
+    return `<div class="kana-chart${name === "yoon" ? " kc-yoon" : ""}" data-script="h">${hint}`
       + `<div class="table-scroll"><table class="kc-t"><thead><tr><td></td>${head}</tr></thead><tbody>${rows}</tbody></table></div></div>`;
   };
   const quiz = `<div id="kana-quiz" class="kana-quiz"><p class="kq-note">${T("小测验要开启 JavaScript。", "The quiz needs JavaScript.")}</p></div>`;
@@ -2237,11 +2258,42 @@ function kanaPage(html, lang) {
     if (c.w) c.w = c.w.map((w) => ({ k: w.k, j: w.j, m: en ? w.en : w.zh, pos: w.pos }));
   }
   Object.assign(files, require('./audio/kana/words.json'));
+  // Words of the pronunciation rules (V1.2): the level word lists' clips (tools/word-audio.py, each heard by a
+  // listener before it was kept), played from the audio host's words/. A word without a clip gets no button.
+  const wa = {};
+  for (const lv of ["n5", "n4", "n3", "n2", "n1"]) { try { const j = JSON.parse(fs.readFileSync(path.join(__dirname, "questions", "word-list", "audio", lv + ".json"), "utf-8")); for (const k in j) if (!(k in wa) && j[k] && j[k][0]) wa[k] = j[k][0]; } catch (e) {} }
+  const ruleClip = (key) => { const id = wa[key]; if (!id) return null; files["r:" + key] = "/words/" + id + ".mp3"; return "r:" + key; };
+  const KSAY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>';
+  // pairs that differ in one beat: [shown with the beat in [], word|reading of the clip, zh, en]
+  const PAIRS = {
+    long: [[["おばさん", "おばさん|おばさん", "阿姨", "aunt"], ["おば[あ]さん", "おばあさん|おばあさん", "奶奶", "grandmother"]],
+           [["おじさん", "おじさん|おじさん", "叔叔", "uncle"], ["おじ[い]さん", "おじいさん|おじいさん", "爷爷", "grandfather"]],
+           [["ビル", "ビル|ビル", "大楼", "building"], ["ビ[ー]ル", "ビール|ビール", "啤酒", "beer"]]],
+    soku: [[["おと", "音|おと", "声音", "sound"], ["お[っ]と", "夫|おっと", "丈夫", "husband"]]],
+  };
+  const pairWord = ([w, key, zh, e]) => {
+    const id = ruleClip(key), shown = w.replace(/\[([^\]]+)\]/, '<mark>$1</mark>');
+    return id ? `<button type="button" class="kp-w" data-s="${id}" aria-label="${T("听 ", "Play ")}${w.replace(/[\[\]]/g, "")}"><span class="kp-i">${KSAY}</span><span class="kp-j" lang="ja">${shown}</span><span class="kp-m">${T(zh, e)}</span></button>`
+      : `<span class="kp-w kp-none"><span class="kp-j" lang="ja">${shown}</span><span class="kp-m">${T(zh, e)}</span></span>`;
+  };
+  const pairs = (k) => `<div class="kp" role="list" aria-label="${T("听一听区别", "Hear the difference")}">` + (PAIRS[k] || []).map((pr) => `<div class="kp-row" role="listitem">${pairWord(pr[0])}<span class="kp-vs" aria-hidden="true">≠</span>${pairWord(pr[1])}</div>`).join("") + `</div>`;
+  // the rules' own examples: a play button before each word that has a clip
+  const RULE_WORDS = [["おかあさん", "お母さん|おかあさん"], ["おにいさん", "お兄さん|おにいさん"], ["コーヒー", "コーヒー|コーヒー"], ["きって", "切手|きって"], ["がっこう", "学校|がっこう"], ["ざっし", "雑誌|ざっし"], ["いっぱい", "いっぱい|いっぱい"], ["にほん", "日本|にほん"], ["せんせい", "先生|せんせい"], ["しんぶん", "新聞|しんぶん"]];
   const data = { base: AUDIO_BASE, files, strokes: require('./lib/kana-strokes.json').paths, seion: KANA.SEION, dakuon: KANA.DAKUON, yoon: KANA.YOON, cards,
     heads: { b: T("平假名・片假名表", "Hiragana & Katakana"), h: T("平假名表", "Hiragana Chart"), k: T("片假名表", "Katakana Chart") } };
   html = kanaFrame(html, lang, { T, sf, heads: data.heads });
+  // The notes under the charts are Chinese explanations (in the page's Chinese block): no furigana there —
+  // the build had read 半浊音 = は行… as Japanese because of its kana (行 came out as あるき).
+  const qAt = html.indexOf(`<h2 id="${KANA_IDS.quiz}">`);
+  if (qAt > 0) html = html.slice(0, qAt).replace(/(<div class="lang-zh"[^>]*>\s*)<blockquote data-ja>([\s\S]*?)<\/blockquote>/g, (m, a, b) => `${a}<blockquote>${b.replace(/<ruby>([^<]*)<rp>[^<]*<\/rp><rt>[^<]*<\/rt><rp>[^<]*<\/rp><\/ruby>/g, "$1")}</blockquote>`) + html.slice(qAt);
+  // The rules' examples: a play button where a clip exists
+  const r0 = html.indexOf(`<h2 id="${KANA_IDS.rules}">`), r1 = html.indexOf(`<h2 id="${KANA_IDS.faq}">`);
+  if (r0 > 0 && r1 > r0) html = html.slice(0, r0) + html.slice(r0, r1).replace(/<li data-ja>([\s\S]*?)<\/li>/g, (m, body) => {
+    const txt = body.replace(/<[^>]+>/g, ""), hit = RULE_WORDS.find(([w]) => txt.includes(w)), id = hit && ruleClip(hit[1]);
+    return id ? `<li data-ja class="kp-li"><button type="button" class="kp-say" data-s="${id}" aria-label="${T("听 ", "Play ")}${hit[0]}">${KSAY}</button><span>${body}</span></li>` : `<li data-ja class="kp-li"><span class="kp-say kp-none" aria-hidden="true"></span><span>${body}</span></li>`;
+  }) + html.slice(r1);
   return html
-    .replace(/<pre><code class="language-kana">\s*([\w-]+)\s*<\/code><\/pre>/g, (m, name) => (name === "quiz" ? quiz : name === "sheet" ? sheet : chart(name)))
+    .replace(/<pre><code class="language-kana">\s*([\w-]+)\s*<\/code><\/pre>/g, (m, name) => (name === "quiz" ? quiz : name === "sheet" ? sheet : name.startsWith("pairs-") ? pairs(name.slice(6)) : chart(name)))
     .replace(/<\/head>/i, () => `<style>${minifyCss(KANA_CSS)}</style>\n<script>${KANA_EARLY}</script>\n</head>`)
     .replace(/<\/body>/i, () => `<script>window.JP_KANA=${JSON.stringify(data)};\n${fs.readFileSync(path.join(__dirname, "site", "kana.js"), "utf-8")}</script>\n</body>`);
 }
@@ -2272,25 +2324,36 @@ html[lang^="zh"] .kcard{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans 
 .k-write .ink{stroke-dasharray:1;stroke-dashoffset:0}
 .k-word{display:grid;place-items:center;cursor:pointer;background:var(--surface-2);border:0;border-radius:50%;width:2rem;height:2rem;color:var(--ui);padding:0}
 .k-word svg{width:1.05rem;height:1.05rem}
-.k-word.playing,.k-word:hover,.kcard-say:hover{background:var(--ui);color:var(--ui-on)}
-.kcard{position:relative;margin:.2rem 0 .5rem;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.12);padding:.6rem 1rem .8rem;text-align:left;font-size:1rem;display:grid;grid-template-columns:auto minmax(9.2rem,1fr) minmax(0,1.6fr);grid-template-areas:"top top nav" "s w o" "tip tip tip";column-gap:1.3rem;align-items:start}
-.kcard-nav{grid-area:nav;justify-self:end;align-self:center;display:flex;align-items:center;gap:.4rem}
-.kcard-top{grid-area:top}.kcard-s{grid-area:s}.kcard-wc{grid-area:w}.kcard-oc{grid-area:o}.kcard-tip{grid-area:tip}
+/* Sound buttons (cell, row label, the card's sound, example words): one set of states — at rest a quiet
+   ground, pointer over it a tint, its card open a ring (cells), playing filled with the ink colour. */
+.k-word:hover,.kcard-say:hover{background:var(--ui-soft);color:var(--ui)}
+.k-word.playing,.kcard-say.playing{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}
+.kcard{position:relative;margin:.2rem 0 .5rem;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.06);padding:.7rem 1rem .5rem;text-align:left;font-size:1rem}
+/* ① the kana, romaji, sound, close */
+.kcard-top{display:flex;align-items:center;gap:.7rem;min-width:0}
+.kcard-kk{display:flex;align-items:baseline;gap:.55rem}
+.kcard-kk strong{color:var(--text-strong);font-size:2rem;font-weight:500;line-height:1.2}
+.kcard-rom{color:var(--text-muted);font-size:1rem}
+.kcard-x{margin-left:auto;flex:none;width:2.4rem;height:2.4rem;border:0;border-radius:50%;background:none;color:var(--text-muted);font:inherit;font-size:1.5rem;line-height:1;cursor:pointer}
+.kcard-x:hover{background:var(--surface-2);color:var(--text)}
+/* ② strokes | words; ③ look-alikes | origin, quieter, under a rule; side by side on a wide card */
+.kcard-main,.kcard-aux{display:grid;grid-template-columns:minmax(12.5rem,auto) minmax(0,1fr);column-gap:1.6rem;align-items:start}
+.kcard-aux{margin-top:.6rem;padding-top:.15rem;border-top:1px solid var(--border);color:var(--text-muted)}
+.kcard-aux .kcard-x2{grid-column:1}.kcard-aux .kcard-oc{grid-column:2}
+.kcard-aux .kcard-oc:only-child{grid-column:1/-1}
+.kcard-aux h4{font-weight:500}
+/* ④ previous / place in this chart / next */
+.kcard-nav{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.6rem;padding-top:.5rem;border-top:1px solid var(--border)}
+.kcard-pos{color:var(--text-muted);font-size:.86rem;font-variant-numeric:tabular-nums}
 .kcard-nav button{font:inherit;font-size:.95rem;line-height:1;min-width:4.2rem;height:2.4rem;padding:0 .7rem;border-radius:999px;border:1px solid var(--border);background:var(--surface-2);color:var(--ui);cursor:pointer;white-space:nowrap}
 .kcard-nav button [lang="ja"]{font-size:1.15rem}
 .kcard-nav button:hover{border-color:var(--ui)}
-.kcard-nav .kcard-x{min-width:0;width:2.4rem;padding:0;border-color:transparent;background:none;color:var(--text-muted);font-size:1.5rem}
-.kcard-nav .kcard-x:hover{border-color:transparent;color:var(--text)}
 .kcard-say:focus:not(:focus-visible),.kcard-x:focus:not(:focus-visible),.kcard-nav button:focus:not(:focus-visible){outline:none}
-.kcard-top{display:flex;align-items:center;gap:.6rem;color:var(--text-muted);font-size:1.6rem;line-height:1.2;min-width:0}
-.kcard-top strong{color:var(--text);font-size:2rem;font-weight:500}
-.kcard-rom{font-size:1rem}
-.kcard-say{flex:none;margin-left:.3rem;width:2.5rem;height:2.5rem;border-radius:50%;border:1px solid var(--border);background:var(--surface-2);color:var(--ui);cursor:pointer;display:flex;align-items:center;justify-content:center}
-.kcard-say.playing{background:var(--ui);color:var(--ui-on)}
+.kcard-say{flex:none;margin-left:.1rem;width:2.5rem;height:2.5rem;border-radius:50%;border:1px solid var(--border);background:var(--surface-2);color:var(--ui);cursor:pointer;display:flex;align-items:center;justify-content:center}
 .kcard-say svg{width:1.25rem;height:1.25rem}
 .kcard h4{margin:.55rem 0 .3rem;font-size:.78rem;font-weight:600;letter-spacing:.04em;color:var(--text-muted);text-transform:uppercase}
 .kcard-s{min-width:12.5rem}
-.kcard-tip{margin:.7rem 0 0;padding:.45rem .8rem;border-radius:10px;background:var(--surface-2);font-size:.92rem;line-height:1.55}
+.kcard-tip{margin:.55rem 0 .1rem;padding:.45rem .8rem;border-radius:10px;background:var(--surface-2);font-size:.92rem;line-height:1.55}
 .kcard-tip b{color:var(--ui)}
 .kcard-w{display:flex;flex-direction:column}
 .kcard-w div{display:flex;align-items:center;gap:.1rem .5rem;flex-wrap:wrap;padding:.25rem 0;border-bottom:1px solid var(--border)}
@@ -2305,16 +2368,17 @@ html[lang^="zh"] .kcard{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans 
 .kcard-x2 h4{margin:0 .2rem 0 0}
 .kcard-x2 button{font:inherit;font-size:1.15rem;line-height:1.2;min-width:2.3rem;padding:.2rem .5rem;border-radius:9px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);cursor:pointer}
 .kcard-x2 button:hover{border-color:var(--ui)}
-/* A narrower card: strokes and words side by side, the origin under them (the two-kana sounds, きゃ, share a box, half size). */
-@container (max-width:700px){.kcard{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"top nav" "s w" "o o" "tip tip"}}
-/* A phone: one under the other; previous / next (arrows only) stay at the top right, the kana beside them when it fits, else under them. */
-@container (max-width:520px){.kcard{display:flex;flex-flow:row-reverse wrap;justify-content:space-between;align-items:center;column-gap:.4rem;padding:.5rem .6rem .7rem}.kcard>*{flex:0 0 100%;min-width:0}.kcard>.kcard-nav{flex:0 0 auto;gap:.3rem;margin-right:-.35rem}.kcard>.kcard-top{flex:1 1 auto;gap:.45rem;font-size:1.4rem}.kcard-top strong{font-size:1.8rem}.kcard-nav button{height:2.5rem;min-width:2.6rem;padding:0 .5rem;font-size:1.05rem}.kcard-nav button [lang="ja"]{display:none}.kcard-nav .kcard-x{width:2.1rem}.kcard-top .kcard-say{width:2.2rem;height:2.2rem}.kcard-s{min-width:0}.k-write svg{max-height:5.2rem}.k-write{max-width:5.2rem}.kcard-2 .k-write{max-width:8.6rem}.kcard-tip{margin-top:.6rem}}
-.kcard-nav button:disabled{visibility:hidden}
+/* A narrow card: one layer under the other, ② and ③ in one column. */
+@container (max-width:560px){.kcard{padding:.55rem .7rem .45rem}.kcard-main,.kcard-aux{grid-template-columns:minmax(0,1fr)}.kcard-aux .kcard-x2,.kcard-aux .kcard-oc{grid-column:1}.kcard-kk strong{font-size:1.8rem}.kcard-top{gap:.5rem}.kcard-top .kcard-say{width:2.3rem;height:2.3rem}.k-write svg{max-height:5.2rem}.k-write{max-width:5.2rem}.kcard-2 .k-write{max-width:8.6rem}.kcard-nav button{min-width:3.6rem}.kcard-s{min-width:0}}
+.kcard-nav button:disabled{opacity:.35;cursor:default;border-color:var(--border)}
+/* A middle-sized card: smaller stroke boxes, so words keep one line each. */
+@container (min-width:561px) and (max-width:859px){.kcard-main{grid-template-columns:auto minmax(0,1fr)}.kcard-s{min-width:0}.k-write{max-width:4.6rem}}
+/* A wide card (a desktop): ③ is a column beside ② instead of a layer under it, so the card stays low. */
+@container (min-width:860px){.kcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(11rem,15rem);column-gap:1.3rem;align-items:start}.kcard-top,.kcard-tip,.kcard-nav{grid-column:1/-1}.kcard-main{grid-column:1}.kcard-aux{grid-column:2;display:block;margin-top:.2rem;padding:0 0 0 1.2rem;border-top:0;border-left:1px solid var(--border);align-self:stretch}.kcard-aux .kcard-x2{margin-top:.55rem}.kcard-tip{margin-bottom:0}}
 .kana-chart{margin:1rem 0 1.4rem}
-.kc-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-bottom:.5rem;font-size:.88rem}
 .kc-seg,.kq-seg{display:inline-flex;border:1px solid var(--border);border-radius:999px;overflow:hidden;background:var(--bg)}
-.kc-bar button,.kq-seg button,.kq-acts button,.kq-quit{font:inherit;font-size:.86rem;padding:.32rem .9rem;border:0;background:transparent;color:var(--text);cursor:pointer}
-.kc-bar button[aria-pressed=true],.kq-seg button[aria-pressed=true]{background:var(--ui);color:var(--ui-on)}
+.kn-set button,.kq-seg button,.kq-acts button,.kq-quit{font:inherit;font-size:.86rem;padding:.32rem .9rem;border:0;background:transparent;color:var(--text);cursor:pointer}
+.kn-set button[aria-pressed=true],.kq-seg button[aria-pressed=true]{background:var(--ui);color:var(--ui-on)}
 /* romaji: a switch of its own, beside the choice of script */
 .kc-sw{display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;color:var(--text);font-size:.86rem;user-select:none}
 .kc-sw input{position:absolute;opacity:0;width:1px;height:1px}
@@ -2323,14 +2387,15 @@ html[lang^="zh"] .kcard{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans 
 .kc-sw input:checked+i{background:var(--ui)}
 .kc-sw input:checked+i::after{transform:translateX(.9rem)}
 .kc-sw input:focus-visible+i{outline:2px solid var(--ui);outline-offset:2px}
-.kc-tip{color:var(--text-muted);font-size:.82rem}
-/* Which script shows: <html data-km> — b both (as the page is written), h hiragana, k katakana. The
-   katakana section's own chart (.kc-lock) is katakana whatever is chosen. */
-.kc-kk{display:flex;align-items:baseline;justify-content:center;gap:.4rem;font-family:var(--font-ja,inherit);line-height:1.15}
-.kc-k2{font-size:1.05rem;color:var(--text-muted)}
-html[data-km=h] .kc-k2,html[data-km=k] .kc-lock .kc-k2{display:none}
-html[data-km=k] .kana-chart:not(.kc-lock) .kc-k{display:none}
-html[data-km=k] .kana-chart:not(.kc-lock) .kc-k2{font-size:1.9rem;color:inherit}
+.kc-tip{margin:0 0 .4rem;color:var(--text-muted);font-size:.84rem}
+.kt-b{display:none}
+html[data-km=b] .kt-b,html:not([data-km]) .kt-b{display:inline}
+/* Which script shows: <html data-km> — b both (as the page is written), h hiragana, k katakana. In both,
+   the two scripts are equals (V1.2): same size, weight and colour, hiragana left, katakana right. */
+.kc-kk{display:flex;align-items:baseline;justify-content:center;gap:.45rem;font-family:var(--font-ja,inherit);line-height:1.15}
+.kc-k,.kc-k2{font-size:1.55rem;color:inherit;font-weight:500}
+html[data-km=h] .kc-k2,html[data-km=k] .kc-k{display:none}
+html[data-km=h] .kc-k,html[data-km=k] .kc-k2{font-size:1.9rem}
 .km-k{display:none}
 html[data-km=k] .km-k{display:inline}
 html[data-km=k] .km-nk{display:none}
@@ -2344,6 +2409,7 @@ html[data-kr="0"] .kana-chart .kc-r{visibility:hidden}
    alike — pointer over it (a tint), its card open (a ring), its sound playing (filled). */
 .kana-chart .kc,.kana-quiz .kc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;width:100%;height:4.6rem;padding:0;border:0;border-radius:10px;background:var(--surface-2,var(--card-bg));color:var(--text-strong);cursor:pointer;font:inherit;transition:background .12s,color .12s,box-shadow .12s,transform .08s}
 .kc-yoon .kc{height:4.2rem}
+.kc-yoon .kc-k,.kc-yoon .kc-k2{font-size:1.4rem}
 .kc:hover{background:var(--ui-soft)}
 .kc:active{transform:scale(.95)}
 .kana-chart .kc.sel{background:var(--bg);box-shadow:0 0 0 2px var(--ui)}
@@ -2351,15 +2417,15 @@ html[data-kr="0"] .kana-chart .kc-r{visibility:hidden}
 .kc.playing .kc-k2,.kc.playing .kc-r{color:inherit;opacity:.85}
 .kc:focus-visible{outline:2px solid var(--ui);outline-offset:2px}
 .kc:disabled{cursor:default;opacity:.85}
-.kc-k{font-size:1.9rem;line-height:1.15;font-family:var(--font-ja,inherit)}
 .kc-r{font-size:.78rem;color:var(--text-muted);line-height:1.1}
 .kr{display:inline-flex;align-items:center;gap:.3rem;font:inherit;font-size:.85rem;font-weight:400;color:var(--text-muted);background:none;border:0;padding:.35rem .4rem;cursor:pointer;white-space:nowrap;border-radius:8px}
 .kr:hover{color:var(--ui);background:var(--ui-soft)}
+.kr.playing{background:var(--ui);color:var(--ui-on)}
+.kr.playing .kr-i{color:inherit}
+.kr.playing .kr-i path{display:none}
+.kr.playing .kr-i{background:currentColor;border-radius:2px;transform:scale(.62)}
 .kr-i{flex:none;width:.95rem;height:.95rem;color:var(--ui)}
-@media (max-width:480px){.kana-chart .kc{height:3.5rem;gap:.05rem;border-radius:8px}.kc-yoon .kc{height:3.4rem}.kc-k{font-size:1.3rem}.kc-kk{gap:.2rem}.kc-k2{font-size:.82rem}html[data-km=k] .kana-chart:not(.kc-lock) .kc-k2{font-size:1.3rem}.kc-r{font-size:.68rem}.table-scroll:has(>.kc-t){margin-left:-3px;margin-right:-3px}.kc-t{border-spacing:3px}.kc-t th:first-child,.kc-t td:first-child{width:3rem}.kr{flex-direction:column;gap:.05rem;font-size:.72rem;padding:.15rem .1rem}.kr-i{width:.8rem;height:.8rem}}
-/* Both scripts in the narrow cells of a phone: one above the other when two kana each (きゃ キャ) would not fit side by side. */
-@media (max-width:480px){html[data-km=b] .kc-yoon .kc-kk,html:not([data-km]) .kc-yoon .kc-kk{gap:.25rem}}
-@media (max-width:360px){html[data-km=b] .kana-chart:not(.kc-yoon) .kc-k,html:not([data-km]) .kana-chart:not(.kc-yoon) .kc-k{font-size:1.15rem}html[data-km=b] .kana-chart:not(.kc-yoon) .kc-k2,html:not([data-km]) .kana-chart:not(.kc-yoon) .kc-k2{font-size:.74rem}}
+@media (max-width:480px){.kana-chart .kc{height:3.5rem;gap:.05rem;border-radius:8px}.kc-yoon .kc{height:3.4rem}.kc-k,.kc-k2,.kc-yoon .kc-k,.kc-yoon .kc-k2{font-size:1.12rem}.kc-kk{gap:.25rem}html[data-km=h] .kc-k,html[data-km=k] .kc-k2{font-size:1.35rem}html[data-km=h] .kc-yoon .kc-k,html[data-km=k] .kc-yoon .kc-k2{font-size:1.25rem}.kc-r{font-size:.68rem}.table-scroll:has(>.kc-t){margin-left:-3px;margin-right:-3px}.kc-t{border-spacing:3px}.kc-t th:first-child,.kc-t td:first-child{width:3rem}.kr{flex-direction:column;gap:.05rem;font-size:.72rem;padding:.15rem .1rem}.kr-i{width:.8rem;height:.8rem}}
 /* The page's head: title with the share icon, one line of what the page does, the two things to do. */
 .kn-h{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin-bottom:.5rem}
 .kn-h .lesson-h1{flex:1 1 0;min-width:0;margin:0;font-size:1.75rem;line-height:1.25}
@@ -2375,7 +2441,13 @@ article.lesson>.seo-lead{margin-bottom:.8rem;font-size:.95rem;line-height:1.6;ma
 .kn-btn-1{background:var(--ui);border-color:var(--ui);color:var(--ui-on)!important}
 .kn-btn-1:hover{background:var(--ui);filter:brightness(1.08)}
 /* In-page links: under the site's header once the page scrolls (the phone's top bar slides away, the links take its place). */
-.kn-nav{position:sticky;top:var(--head-h,0px);z-index:20;margin:0 0 1.2rem;background:var(--bg);border-bottom:1px solid var(--border)}
+.kn-nav{position:sticky;top:var(--head-h,0px);z-index:20;margin:0;background:var(--bg);border-bottom:1px solid var(--border)}
+/* The display setting: one row under the links. Wide screens: it sticks under them while a chart is in
+   view and slides away over the other parts (.kn-set-off, kana.js). Phones: in the page's flow, not sticky. */
+.kn-set{position:sticky;top:calc(var(--head-h,0px) + var(--kn-nav-h,2.9rem));z-index:19;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.1rem;margin:0 0 1.2rem;padding:.5rem 0;background:var(--bg);font-size:.88rem;transition:opacity .15s,transform .15s}
+.kn-set.kn-set-off{opacity:0;transform:translateY(-.6rem);pointer-events:none}
+.kn-set.kn-set-stuck{border-bottom:1px solid var(--border)}
+.kn-old{display:block;height:0;scroll-margin-top:calc(var(--head-h,0px) + 6.6rem)}
 .kn-nav-in{display:flex;gap:.2rem;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .kn-nav-in::-webkit-scrollbar{display:none}
 .kn-nav a{flex:none;padding:.75rem .85rem .6rem;border-bottom:2px solid transparent;color:var(--text-muted);font-size:.92rem;text-decoration:none;white-space:nowrap}
@@ -2383,7 +2455,8 @@ article.lesson>.seo-lead{margin-bottom:.8rem;font-size:.95rem;line-height:1.6;ma
 .kn-nav a:hover{color:var(--text)}
 .kn-nav a[aria-current]{color:var(--ui);border-bottom-color:var(--ui);font-weight:600}
 html:has(.kn-nav){scroll-padding-top:calc(var(--head-h,0px) + 3.6rem)}
-@media (max-width:768px){.kn-nav{top:var(--sat,0px);transition:top var(--transition-slow,.25s)}html:not(.mbar-hidden) .kn-nav{top:calc(var(--mbar-h,52px) + var(--sat,0px))}html:has(.kn-nav){scroll-padding-top:calc(var(--mbar-h,52px) + var(--sat,0px) + 3.4rem)}}
+.kn-nav+.kn-set+h2{margin-top:1.1rem}
+@media (max-width:768px){.kn-set{position:static;padding:.6rem 0 .2rem;flex-wrap:nowrap;gap:.8rem}.kn-set .kc-seg button{padding:.32rem .75rem}.kn-set.kn-set-off{opacity:1;transform:none;pointer-events:auto}.kn-old{scroll-margin-top:calc(var(--mbar-h,52px) + 3.4rem)}.kn-nav{top:var(--sat,0px);transition:top var(--transition-slow,.25s)}html:not(.mbar-hidden) .kn-nav{top:calc(var(--mbar-h,52px) + var(--sat,0px))}html:has(.kn-nav){scroll-padding-top:calc(var(--mbar-h,52px) + var(--sat,0px) + 3.4rem)}}
 .kn-meta{margin:1.4rem 0 0}
 /* Further reading (the verb section), folded; and the way on to lesson 1. */
 .kn-adv{margin:1.6rem 0;padding:0;border:1px solid var(--border);border-radius:var(--radius,12px);background:none}
@@ -2404,7 +2477,40 @@ html:has(.kn-nav){scroll-padding-top:calc(var(--head-h,0px) + 3.6rem)}
 .kn-next-a{display:flex;flex-wrap:wrap;gap:.6rem}
 @media (max-width:700px){.kn-h .lesson-h1{flex-basis:calc(100% - 3.4rem)}.kn-cta{order:3;flex:1 1 100%}}
 @media (max-width:520px){.kn-cta .kn-btn,.kn-next-a .kn-btn{flex:1 1 auto;padding:.4rem .9rem}.kn-next{padding:1rem}.kn-h .lesson-h1{font-size:1.45rem}.kn-h1s{font-size:.86rem}.kn-nav+h2{margin-top:1.1rem;font-size:1.2rem}.kc-tip{font-size:.78rem}}
-@media print{.kn-nav,.kn-cta,.kn-share,.kn-next{display:none}}
+/* Pronunciation rules (V1.2): pairs that differ in one beat — the Japanese word first, the meaning quieter,
+   the speaker always at the same place; the rules' own examples get the same button at the line's start. */
+.kp{display:flex;flex-direction:column;gap:.5rem;margin:.6rem 0 1.2rem}
+.kp-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:.6rem;max-width:34rem}
+.kp-w{display:flex;align-items:center;gap:.6rem;min-height:3.2rem;padding:.45rem .8rem;border:0;border-radius:10px;background:var(--surface-2,var(--card-bg));color:var(--text-strong);font:inherit;text-align:left;cursor:pointer;transition:background .12s,color .12s}
+.kp-w:hover{background:var(--ui-soft)}
+.kp-w.playing{background:var(--ui);color:var(--ui-on)}
+.kp-w.playing .kp-m,.kp-w.playing mark{color:inherit}
+.kp-i{flex:none;display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:50%;color:var(--ui)}
+.kp-w.playing .kp-i{color:inherit}
+.kp-i svg,.kp-say svg{width:1.05rem;height:1.05rem}
+.kp-j{font-size:1.3rem;line-height:1.2}
+.kp-j mark{background:none;color:var(--accent);font-weight:700}
+.kp-m{margin-left:auto;color:var(--text-muted);font-size:.86rem}
+.kp-none{cursor:default}
+.kp-vs{color:var(--text-muted);font-size:.9rem}
+li.kp-li{display:flex;align-items:center;gap:.5rem;list-style:none;margin-left:-1.4rem}
+.kp-say{flex:none;display:grid;place-items:center;width:2.2rem;height:2.2rem;padding:0;border:0;border-radius:50%;background:var(--surface-2,var(--card-bg));color:var(--ui);cursor:pointer;transition:background .12s,color .12s}
+.kp-say:hover{background:var(--ui-soft)}
+.kp-say.playing{background:var(--ui);color:var(--ui-on)}
+span.kp-say.kp-none{background:none}
+@media (max-width:520px){.kp-row{gap:.35rem}.kp-w{position:relative;flex-direction:column;align-items:flex-start;gap:.15rem;padding:.5rem 2.1rem .5rem .65rem}.kp-i{position:absolute;right:.25rem;top:50%;margin-top:-.8rem;width:1.6rem;height:1.6rem}.kp-m{margin-left:0}.kp-j{font-size:1.15rem;white-space:nowrap}}
+@media (max-width:400px){.kn-set{flex-wrap:wrap;gap:.5rem .9rem}.kn-set .kc-seg{flex:1 1 100%}.kn-set .kc-seg button{flex:1 1 0;padding:.4rem .3rem}.kp-w{padding-right:1.9rem}.kp-j{font-size:1.05rem}}
+/* After the way on: related lessons, the higher levels folded; then the rest, quieter. */
+.kn-rel{margin:1.4rem 0}
+.kn-rel-h{margin:0 0 .5rem;padding:0;border:0;font-size:1rem;color:var(--text)}
+.kn-rel-up{margin-top:.6rem;padding:0;border:0;background:none}
+.kn-rel-up>summary{cursor:pointer;color:var(--text-muted);font-size:.88rem;padding:.2rem 0;background:none;border:0}
+.kn-low{margin-top:1.6rem;color:var(--text-muted);font-size:.92rem}
+.kn-low h2{font-size:1rem;margin:1rem 0 .4rem;padding:0;border:0;color:var(--text-muted)}
+.kn-low ul{margin:.2rem 0}
+/* A narrow phone in 对照: the two scripts one above the other instead of shrinking them (V1.2 §11). */
+@media (max-width:380px){html[data-km=b] .kana-chart:not(.kc-yoon) .kc-kk,html:not([data-km]) .kana-chart:not(.kc-yoon) .kc-kk{flex-direction:column;align-items:center;gap:0;line-height:1.05}html[data-km=b] .kana-chart:not(.kc-yoon) .kc,html:not([data-km]) .kana-chart:not(.kc-yoon) .kc{height:4.1rem}.kana-chart:not(.kc-yoon) .kc-k,.kana-chart:not(.kc-yoon) .kc-k2{font-size:1.15rem}html[data-km=b] .kc-yoon .kc-kk{flex-direction:column;gap:0;line-height:1.05}html[data-km=b] .kc-yoon .kc{height:4.1rem}.kc-yoon .kc-k,.kc-yoon .kc-k2{font-size:1.1rem}}
+@media print{.kn-set,.kn-nav,.kn-cta,.kn-share,.kn-next{display:none}}
 .kana-quiz{margin:1rem 0 1.6rem;padding:1.1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius,12px);background:var(--card-bg)}
 /* The quiz's settings: a column of labels, the choices beside them, one main button under them. */
 .kq-setup{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.7rem 1rem}

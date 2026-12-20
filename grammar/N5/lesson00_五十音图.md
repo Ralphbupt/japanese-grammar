@@ -15,6 +15,13 @@ Tap a kana to hear it and see its stroke order and example words, then try the k
 seion
 ```
 
+:::zh
+> 片假名主要用于：外来词（コーヒー、パソコン）、拟声拟态词、强调。想单独看片假名，在上面切到「片假名」。
+:::
+:::en
+> Katakana is mainly used for: loanwords (コーヒー "coffee", パソコン "PC"), onomatopoeia, and emphasis. To see katakana alone, switch to "Katakana" above.
+:::
+
 ---
 
 ## 浊音・半浊音表||Dakuten & Handakuten — Voiced & Semi-voiced Sounds
@@ -30,21 +37,6 @@ dakuon
 :::en
 > Voiced sounds (dakuon) = add two dots (゛) to the base kana: か→が、さ→ざ、た→だ、は→ば
 > Semi-voiced (handakuon) = add a small circle (゜) to は-row: は→ぱ
-:::
-
----
-
-## 片假名表||Katakana Chart
-
-```kana
-seion-kata
-```
-
-:::zh
-> 片假名主要用于：外来词（コーヒー、パソコン）、拟声拟态词、强调。
-:::
-:::en
-> Katakana is mainly used for: loanwords (コーヒー "coffee", パソコン "PC"), onomatopoeia, and emphasis.
 :::
 
 ---
@@ -104,13 +96,21 @@ quiz
 - おかあさん（お**かあ**さん → a音延长）
 - おにいさん（お**にい**さん → i音延长）
 - 片假名用「ー」：コーヒー（ko-hi-）
+
+只差一拍，意思就不一样。点一下听区别：
 :::
 :::en
 The same vowel is held for two beats:
 - おかあさん（お**かあ**さん → extended "a" sound）
 - おにいさん（お**にい**さん → extended "i" sound）
 - In katakana, the long vowel mark「ー」is used: コーヒー（ko-hii）
+
+One beat more, and it is another word. Tap to hear the difference:
 :::
+
+```kana
+pairs-long
+```
 
 ### 促音「っ」||Sokuon — Double Consonant「っ」
 
@@ -121,7 +121,7 @@ The same vowel is held for two beats:
 - ざっし（za-**s**-shi → 杂志）
 - いっぱい（i-**p**-pai → 满满的）
 
-> 促音在动词变形中非常重要！て形的「って」就用到了促音。
+多停一拍，就是另一个词：
 :::
 :::en
 A one-beat pause before the following consonant — like a brief stop:
@@ -130,6 +130,17 @@ A one-beat pause before the following consonant — like a brief stop:
 - ざっし（za-**s**-shi → magazine）
 - いっぱい（i-**p**-pai → full/a lot）
 
+One beat of pause more, and it is another word:
+:::
+
+```kana
+pairs-soku
+```
+
+:::zh
+> 促音在动词变形中非常重要！て形的「って」就用到了促音。
+:::
+:::en
 > The sokuon is very important in verb conjugation! The て-form ending「って」uses it.
 :::
 
