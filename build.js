@@ -4034,6 +4034,7 @@ async function main() {
       <span class="lang-zh"><a href="${podcastUrl(false, "footer")}" target="_blank">播客</a></span><span class="lang-en"><a href="${podcastUrl(true, "footer")}" target="_blank">Podcast</a></span>
 ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">浏览器插件</span><span class="lang-en">Browser extension</span></a>
 ` : ""}      <a href="${SITE_PATH}contact/"><span class="lang-zh">联系我们</span><span class="lang-en">Contact</span></a>
+      <a href="${SITE_PATH}for-educators/"><span class="lang-zh">给老师</span><span class="lang-en">For teachers</span></a>
       <a href="#feedback" class="fb-open"><span class="lang-zh">💬 评论 / 反馈</span><span class="lang-en">💬 Comments &amp; feedback</span></a>
     </nav>
     <nav class="sf-legal" aria-label="legal">
@@ -4751,7 +4752,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "progress", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, `${l}-words`, `${l}-writing`, ...(ARTICLE_LEVELS[l] ? [`${l}-news`, `${l}-news-audio`] : []), ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "for-educators", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "progress", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, `${l}-words`, `${l}-writing`, ...(ARTICLE_LEVELS[l] ? [`${l}-news`, `${l}-news-audio`] : []), ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -5976,6 +5977,12 @@ ${AI_SCRIPT}
         en: { title: "Contact jpnotes.dev", desc: "How to reach jpnotes.dev: email hello@jpnotes.dev, the feedback box on every page, or GitHub issues for mistakes in the lessons.", keywords: "contact jpnotes.dev", name: "Contact", site: "jpnotes.dev", crumb: "Contact" },
         zh: { title: "联系我们 | jpnotes.dev", desc: "联系 jpnotes.dev：邮件 hello@jpnotes.dev、每页底部的反馈框，或在 GitHub 提交错误。", keywords: "jpnotes.dev 联系方式", name: "联系我们", site: "jpnotes.dev", crumb: "联系我们" },
         crumbZh: "联系我们", crumbEn: "Contact",
+      },
+      // What a teacher or librarian wants to know before listing the site (2026-12-21); outreach mails link to it.
+      "for-educators": {
+        en: { title: "For Teachers & Librarians: Free JLPT Practice | jpnotes.dev", desc: "Free Japanese study site for JLPT N5–N1, no sign-up: what students get, how the content is made, the licence, and a description to copy into your guide.", keywords: "free JLPT resources for teachers, Japanese library guide, Japanese learning resources", name: "For Teachers and Librarians", site: "jpnotes.dev", crumb: "For teachers" },
+        zh: { title: "给老师和图书馆员 | jpnotes.dev 免费 JLPT 练习", desc: "免费、不用注册的 JLPT N5–N1 日语学习网站：学生能用到什么、内容怎么来的、授权方式，以及可以直接复制到资源列表的介绍。", keywords: "日语教学资源, JLPT 免费练习, 图书馆 日语资源", name: "给老师和图书馆员", site: "jpnotes.dev", crumb: "给老师" },
+        crumbZh: "给老师和图书馆员", crumbEn: "For teachers",
       },
     };
     for (const [id, pm] of Object.entries(POLICY)) {
@@ -8422,7 +8429,7 @@ ${gaJaOn ? `<li>${L("<b>日语释义：</b>「意思：日本語」把每个语�
   // About page (E-E-A-T page, lower priority since not browsed often)
   if (aboutPageGenerated) pushLangUrls("about", gitLastModTime("pages/about.md") || today, "yearly", "0.5");
   if (changelogGenerated) pushLangUrls("changelog", gitLastModTime("pages/changelog.md") || today, "weekly", "0.4");
-  for (const id of policyPages) pushLangUrls(id, gitLastModTime(`pages/${id}.md`) || today, "yearly", "0.2");
+  for (const id of policyPages) pushLangUrls(id, gitLastModTime(`pages/${id}.md`) || today, "yearly", id === "for-educators" ? "0.5" : "0.2");
   if (EXT_STORE_URL) pushLangUrls("extension", gitLastModTime("site/ext-page.js") || today, "monthly", "0.6");
   const quizLastMod = (id) => {
     if (newsDate[id]) return newsDate[id];
@@ -9500,6 +9507,8 @@ pre code { background: none; padding: 0; }
 .pp-lvl, .pp-slot { color: var(--ui); font-weight: 600; }
 pre.prompt { position: relative; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.75; padding-top: 2.3rem; }
 pre.prompt code { font-family: inherit; font-size: inherit; white-space: inherit; }
+.about-content pre.prompt, .about-content pre.prompt code { font-family: inherit; }
+.about-content pre.prompt code { padding: 0; background: none; }
 .prompt-copy { position: absolute; top: .45rem; right: .5rem; font: inherit; font-size: .8rem; line-height: 1.4; padding: .15rem .7rem; border-radius: 12px; border: 1px solid var(--border, #ccc); background: var(--card-bg, transparent); color: var(--ui); cursor: pointer; }
 .prompt-copy:hover { border-color: var(--ui); }
 
