@@ -39,14 +39,16 @@ This lesson covers N2-level expressions for time and occasion. 「にあたっ�
 - 名词 + にあたって/にあたり
 
 ※ 「にあたって」和「にあたり」意思相同，「にあたり」稍更书面。  
-※ 后半句常接决心、准备、注意事项等内容。
+※ 后半句常接决心、准备、注意事项等内容。  
+※ 不用于突然发生的事或坏事：❌「災害にあたって」→ ⭕「災害に際して」。
 :::
 :::en
 - Verb dictionary form + にあたって/にあたり
 - Noun + にあたって/にあたり
 
 ※ 「にあたって」 and 「にあたり」 have the same meaning; 「にあたり」 is slightly more formal.  
-※ The second clause often contains expressions of resolve, preparation, or precautions.
+※ The second clause often contains expressions of resolve, preparation, or precautions.  
+※ Not used for sudden or unfortunate events: ❌「災害にあたって」→ ⭕「災害に際して」.
 :::
 
 ### 含义||Meaning
@@ -104,14 +106,14 @@ This lesson covers N2-level expressions for time and occasion. 「にあたっ�
 ### 接续||Conjugation
 :::zh
 - 名词 + に先立って/に先立ち
-- 动词辞书形 + のに先立って/のに先立ち
+- 动词辞书形 +（の）に先立って/に先立ち（「開始するに先立って」；不加「の」是标准形式）
 
 ※ 「に先立って」和「に先立ち」意思相同，「に先立ち」稍更书面。  
 ※ 强调在主要事件之前，先进行准备或相关活动。
 :::
 :::en
 - Noun + に先立って/に先立ち
-- Verb dictionary form + のに先立って/のに先立ち
+- Verb dictionary form + (の)に先立って/に先立ち (「開始するに先立って」; the form without 「の」 is standard)
 
 ※ 「に先立って」 and 「に先立ち」 have the same meaning; 「に先立ち」 is slightly more formal.  
 ※ Emphasizes that a preparatory or related activity is done before the main event.
@@ -247,14 +249,14 @@ This lesson covers N2-level expressions for time and occasion. 「にあたっ�
 
 ### 接续||Conjugation
 :::zh
-- 动词た形 + と思うと / かと思うと / かと思ったら
+- 动词た形 +（か）と思うと /（か）と思ったら
 
 ※ 只用来描写说话人看到的别人或事物的变化，不用于说话人自己的动作。  
 ※ 后句是已经发生的事实，多为过去形，不能是意志、命令、请求。  
 ※ 另有对比用法：「〜かと思うと／かと思えば」＝"有时……，有时又……"：「笑っているかと思えば、急に怒り出す」。
 :::
 :::en
-- Verb ta-form + と思うと / かと思うと / かと思ったら
+- Verb ta-form + (か)と思うと / (か)と思ったら
 
 ※ Only for changes the speaker sees in other people or things, never for the speaker's own actions.  
 ※ The second half is something that actually happened, usually past tense — not an intention, order or request.  

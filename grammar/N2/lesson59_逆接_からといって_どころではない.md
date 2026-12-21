@@ -5,7 +5,7 @@
 :::
 
 :::en
-This lesson covers N2-level concessive and contradictory expressions. 「からといって」 means "just because… doesn't mean…," 「つつ（も）」 is the written form of "although… yet…," 「にしろ/にせよ」 means "even if…," 「たところで」 means "even if one does… it's no use," and 「どころではない」 means "this is no time for… / far from…." These grammar points appear frequently in N2 reading and listening sections.
+This lesson covers N2-level concessive and contradictory expressions. 「からといって」 means "just because… doesn't mean…," 「つつ（も）」 is the written form of "although… yet…," 「にしろ/にせよ」 means "even if…," 「たところで」 means "even if one does… it's no use," and 「どころではない」 means "this is no time for… / … is out of the question." These grammar points appear frequently in N2 reading and listening sections.
 :::
 
 ## 本课单词表||Vocabulary
@@ -120,10 +120,10 @@ This lesson covers N2-level concessive and contradictory expressions. 「から�
 
 ### 含义||Meaning
 :::zh
-"虽然……却……"，和「ながら（も）」意思相同，但更书面化。强调明知如此却做了相反的事。
+"虽然……却……"，和「ながら（も）」意思相同，但更书面化。强调明知如此却做了相反的事。前后是同一个主语；「つつ（も）」只接动词，「ながら（も）」还可以接形容词、名词（「狭いながらも」「残念ながら」）。
 :::
 :::en
-"Although… yet…" — same meaning as 「ながら（も）」 but more literary/written. Emphasizes doing the opposite despite knowing better.
+"Although… yet…" — same meaning as 「ながら（も）」 but more literary/written. Emphasizes doing the opposite despite knowing better. Both clauses share one subject; 「つつ（も）」 follows verbs only, while 「ながら（も）」 also follows adjectives and nouns (「狭いながらも」「残念ながら」).
 :::
 
 ### 例句||Example Sentences
@@ -248,12 +248,14 @@ More formal than 「ても」; often used in writing and formal situations. 「�
 :::zh
 - 动词た形 + ところで
 
-※ 后半句多接否定的结果：「無駄だ」「意味がない」「仕方がない」等。
+※ 后半句多接否定的结果：「無駄だ」「意味がない」「仕方がない」等。  
+※ 后半句是说话人的判断或推测，不用过去形，也不接意志、请求：❌「謝ったところで、許してもらえなかった」→ ⭕「謝っても、許してもらえなかった」。
 :::
 :::en
 - Verb ta-form + ところで
 
-※ The second clause usually contains a negative result: 「無駄だ」「意味がない」「仕方がない」, etc.
+※ The second clause usually contains a negative result: 「無駄だ」「意味がない」「仕方がない」, etc.  
+※ The second clause is the speaker's judgment or guess: not past tense, not an intention or request: ❌「謝ったところで、許してもらえなかった」→ ⭕「謝っても、許してもらえなかった」.
 :::
 
 ### 含义||Meaning
@@ -325,7 +327,7 @@ More formal than 「ても」; often used in writing and formal situations. 「�
 "哪有心思做……""哪谈得上……"，表示由于某种严重的情况，根本没有余裕去做某事。强调情况比想象的要严重得多。
 :::
 :::en
-"This is no time for…" or "far from…" — due to a serious situation, there is absolutely no room to do something. Emphasizes the situation is far more serious than imagined.
+"This is no time for…" or "… is out of the question" — due to a serious situation, there is absolutely no room to do something. Emphasizes the situation is far more serious than imagined.
 :::
 
 ### 例句||Example Sentences
@@ -358,7 +360,7 @@ More formal than 「ても」; often used in writing and formal situations. 「�
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
-| どころではない | no time for / far from | Situation is serious; no room at all |
+| どころではない | no time for / out of the question | Situation is serious; no room at all |
 | どころか | let alone / far from | Contrast showing unexpected gap |
 | わけがない | impossible | Logically impossible |
 
@@ -378,7 +380,7 @@ More formal than 「ても」; often used in writing and formal situations. 「�
 - たとえ + 名词 + でも（「冗談でも」）
 - たとえ + 普通形 + としても（「失敗したとしても」，假设的意味更强）
 
-※ 「たとえ」只是加强语气的副词，表示让步的是后面的「ても／でも／としても」，两者必须呼应。  
+※ 「たとえ」只是加强语气的副词，表示让步的是后面的「ても／でも／としても」等，两者必须呼应（书面语里也可以是「にせよ／にしろ」：「たとえ失敗したにせよ」）。  
 ※ 「たとえ」不和「たら」「なら」「ば」搭配：❌「たとえ雨なら」→ ⭕「たとえ雨でも」。
 :::
 :::en
@@ -388,7 +390,7 @@ More formal than 「ても」; often used in writing and formal situations. 「�
 - たとえ + noun + でも (「冗談でも」)
 - たとえ + plain form + としても (「失敗したとしても」; more strongly hypothetical)
 
-※ 「たとえ」 is just an intensifying adverb; the concession itself is carried by 「ても／でも／としても」, and the two must go together.  
+※ 「たとえ」 is just an intensifying adverb; the concession itself is carried by 「ても／でも／としても」 etc., and the two must go together (in writing also 「にせよ／にしろ」: 「たとえ失敗したにせよ」).  
 ※ 「たとえ」 never pairs with 「たら」「なら」「ば」: ❌「たとえ雨なら」→ ⭕「たとえ雨でも」.
 :::
 

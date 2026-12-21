@@ -76,8 +76,8 @@ This is a progressive expression, expanding from the known to a wider scope.
 1. この映画は日本**はもとより**、海外でも高い評価を受けている。（这部电影在日本自不必说，在海外也获得了高度评价。）
 2. 彼女は英語**はもとより**、フランス語やドイツ語も話せる。（她英语自不必说，法语和德语也会说。）
 3. このレストランは味**はもとより**、サービスも素晴らしい。（这家餐厅味道自不必说，服务也很棒。）
-4. 大人**はもとより**、子供にも人気のあるアニメだ。（大人自不必说，连小孩也喜欢的动画。）
-5. 都市部**はもとより**、地方でもインターネットが普及している。（城市自不必说，连地方也普及了互联网。）
+4. 子供**はもとより**、大人にも人気のあるアニメだ。（小孩自不必说，连大人也喜欢的动画。）
+5. 都市部**はもとより**、地方でもインターネットが普及している。（大城市自不必说，连小城镇和乡村也普及了互联网。）
 6. 専門家**はもとより**、素人でも理解できるように書かれている。（写得专家自不必说，连外行也能看懂。）
 7. この問題は経済**はもとより**、環境にも大きな影響を与える。（这个问题对经济自不必说，对环境也有很大影响。）
 :::
@@ -85,7 +85,7 @@ This is a progressive expression, expanding from the known to a wider scope.
 1. この映画は日本**はもとより**、海外でも高い評価を受けている。(This film is highly acclaimed overseas, not to mention in Japan.)
 2. 彼女は英語**はもとより**、フランス語やドイツ語も話せる。(She can speak French and German, not to mention English.)
 3. このレストランは味**はもとより**、サービスも素晴らしい。(This restaurant has wonderful service, not to mention the taste.)
-4. 大人**はもとより**、子供にも人気のあるアニメだ。(It's an anime popular with children, not to mention adults.)
+4. 子供**はもとより**、大人にも人気のあるアニメだ。(It's an anime popular with adults, not to mention children.)
 5. 都市部**はもとより**、地方でもインターネットが普及している。(The internet has spread even to rural areas, not to mention urban areas.)
 6. 専門家**はもとより**、素人でも理解できるように書かれている。(It is written so that even amateurs can understand it, not to mention experts.)
 7. この問題は経済**はもとより**、環境にも大きな影響を与える。(This issue has a major impact on the environment, not to mention the economy.)
@@ -500,13 +500,13 @@ Structure: 「A（で）さえ〜」
 ① **排名、程度**：在顺序、规模、数量上紧排在……之后，"仅次于……"。  
 ② **先后发生**：继……之后又发生同类的事，"继……之后"。
 
-两种用法都表示"排在第二个"：A 是第一，说的对象紧跟在后面。
+两种用法都表示"紧跟在 A 后面"。A 只有一个且是第一名时，就是"第二"；也可以说「東京、大阪に次いで三番目に〜」。
 :::
 :::en
 ① **Rank or degree**: comes right after… in order, size or amount — "second only to…, next to…."  
 ② **Sequence of events**: a similar thing happens right after… — "following…."
 
-Both mean "comes second": A is first, and the subject follows right behind.
+Both mean "comes right after A". If A is the single top item, that makes it second; but 「東京、大阪に次いで三番目に〜」 (third, after Tokyo and Osaka) is also possible.
 :::
 
 ### 例句||Example Sentences
@@ -527,7 +527,7 @@ Both mean "comes second": A is first, and the subject follows right behind.
 :::zh
 | 表达 | 含义 | 区别 |
 |------|------|------|
-| に次いで | 仅次于…… / 继……之后 | 排第二；书面 |
+| に次いで | 仅次于…… / 继……之后 | 名次紧跟其后（多为第二）；书面 |
 | に続いて | 接着……之后 | 只说先后顺序，不表示排名高低 |
 | に加えて | 加上……，还…… | 第69课第4点，表示追加，没有先后、排名 |
 | はもとより | ……自不必说 | 本课第1点，前面是"当然的"一方，不是第一名 |
@@ -539,7 +539,7 @@ Both mean "comes second": A is first, and the subject follows right behind.
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
-| に次いで | next to… / following… | Ranks second; written style |
+| に次いで | next to… / following… | Ranks right after (usually second); written style |
 | に続いて | after… / following… | Only order in time, says nothing about rank |
 | に加えて | in addition to… | Lesson 69 point 4; adds something, no order or rank |
 | はもとより | not to mention… | Point 1 of this lesson; the first item is the obvious one, not the top rank |
@@ -574,7 +574,7 @@ Both mean "comes second": A is first, and the subject follows right behind.
 10. 这本书不仅在日本，在全世界都很畅销。（のみならず）
 11. 他不仅学术出色，体育方面也很优秀。（のみならず）
 12. 价格自不必说，品质也很出色。（はもとより）
-13. 这个公园大人自不必说，连小孩和老人也很喜欢。（はもとより）
+13. 这个公园小孩自不必说，连大人和老人也很喜欢。（はもとより）
 14. 吸烟不仅对自己有害，对周围人也有害。（のみならず）
 
 **答案**
@@ -591,7 +591,7 @@ Both mean "comes second": A is first, and the subject follows right behind.
 10. この本は日本のみならず、世界中でよく売れている。
 11. 彼は学業のみならず、スポーツにも優れている。
 12. 価格はもとより、品質も優れている。
-13. この公園は大人はもとより、子供やお年寄りにも人気がある。
+13. この公園は子供はもとより、大人やお年寄りにも人気がある。
 14. 喫煙は自分の体のみならず、周りの人にも害を与える。
 :::
 :::en
@@ -615,7 +615,7 @@ Both mean "comes second": A is first, and the subject follows right behind.
 10. This book is a bestseller not only in Japan, but worldwide. (Use のみならず)
 11. He excels not only in academics, but in sports as well. (Use のみならず)
 12. Not to mention the price, the quality is also excellent. (Use はもとより)
-13. Not to mention adults, even children and the elderly enjoy this park. (Use はもとより)
+13. Not to mention children, even adults and the elderly enjoy this park. (Use はもとより)
 14. Smoking is harmful not only to oneself, but to those around as well. (Use のみならず)
 
 **Answers**
@@ -632,7 +632,7 @@ Both mean "comes second": A is first, and the subject follows right behind.
 10. この本は日本のみならず、世界中でよく売れている。
 11. 彼は学業のみならず、スポーツにも優れている。
 12. 価格はもとより、品質も優れている。
-13. この公園は大人はもとより、子供やお年寄りにも人気がある。
+13. この公園は子供はもとより、大人やお年寄りにも人気がある。
 14. 喫煙は自分の体のみならず、周りの人にも害を与える。
 :::
 

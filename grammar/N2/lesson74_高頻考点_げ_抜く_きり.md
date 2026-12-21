@@ -254,21 +254,23 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 ### 接续||Conjugation
 :::zh
 **A. 自从……就一直（没有）：**
-- 动词た形 + きり + 否定文
+- 动词た形 + きり + 否定文；也可用「〜たきりだ」结句：「彼とは去年会ったきりだ」（和他去年见过之后就再没见）
 
 **B. 只有：**
 - 名词/数量词 + きり（二人きり、一度きり；これっきり・それっきり）
 
 ※ 也写作「っきり」，口语中更常见。
+※ 「动词ます形 + きり」表示"一直只做……"，多见于固定说法：「つきっきりで看病する」（寸步不离地看护）。
 :::
 :::en
 **A. Since… (and not since):**
-- Verb ta-form + きり + negative sentence
+- Verb ta-form + きり + negative sentence; it can also end the sentence as 「〜たきりだ」: 「彼とは去年会ったきりだ」 (I haven't seen him since last year)
 
 **B. Only:**
 - Noun/counter + きり (二人きり, 一度きり; これっきり / それっきり)
 
 ※ Also written 「っきり」; more common in spoken language.
+※ Verb masu-stem + きり means "doing nothing but…," mostly in set phrases: 「つきっきりで看病する」 (to nurse someone round the clock).
 :::
 
 ### 含义||Meaning
@@ -352,7 +354,7 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 ### 例句||Example Sentences
 :::zh
 1. 10年**ぶりに**故郷に帰った。（时隔10年回了故乡。）
-2. 久し**ぶりに**友達に会えて嬉しかった。（好久没见到朋友了，很高兴。）
+2. 久し**ぶりに**友達に会えて嬉しかった。（隔了很久又见到了朋友，很高兴。）
 3. 3年**ぶりの**同窓会に参加した。（参加了时隔3年的同学会。）
 4. 半年**ぶりに**日本料理を食べた。（时隔半年吃了日本料理。）
 5. 5年**ぶりに**マラソン大会に出場した。（时隔5年参加了马拉松比赛。）
@@ -360,7 +362,7 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 :::en
 1. 10年**ぶりに**故郷に帰った。(I went back to my hometown for the first time in 10 years.)
 2. 久し**ぶりに**友達に会えて嬉しかった。(I was happy to see my friend for the first time in a while.)
-3. 3年**ぶりの**同窓会に参加した。(I attended the class reunion for the first time in 3 years.)
+3. 3年**ぶりの**同窓会に参加した。(I attended the class reunion, the first one in 3 years.)
 4. 半年**ぶりに**日本料理を食べた。(I had Japanese food for the first time in half a year.)
 5. 5年**ぶりに**マラソン大会に出場した。(I participated in a marathon for the first time in 5 years.)
 :::
@@ -469,7 +471,7 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 1. げ（悲しげな目）
 2. 抜く（やり抜くことができた）
 3. 次第だ（本人の努力次第だ）
-4. きり（寝たきり：卧床不起）
+4. きり（寝たきり、起きてこない：睡下后就一直没起来；名词「寝たきり」另指长期卧床不起）
 5. ぶりに（20年ぶりに）
 6. につき（告示用语，因为……）
 7. 彼は何か言いたげだった。
@@ -499,7 +501,7 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 1. げ (悲しげな目)
 2. 抜く (やり抜くことができた)
 3. 次第だ (本人の努力次第だ)
-4. きり (寝たきり: bedridden)
+4. きり (寝たきり、起きてこない: went to bed and hasn't got up since; as a noun, 「寝たきり」 means "bedridden")
 5. ぶりに (20年ぶりに)
 6. につき (notice language: due to)
 7. 彼は何か言いたげだった。

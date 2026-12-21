@@ -103,12 +103,14 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 - 动词辞书形 + に当たらない
 
 ※ 常见搭配：驚くに当たらない、非難するに当たらない、心配するに当たらない
+※ 接名词时还常表示"不属于、不构成……"，是另一个意思：「違法行為に当たらない」（不构成违法行为）。
 :::
 :::en
 - Noun + に当たらない / に当たりません
 - Verb dictionary form + に当たらない
 
 ※ Common collocations: 驚くに当たらない, 非難するに当たらない, 心配するに当たらない
+※ After a noun it often has another meaning, "does not count as / constitute…": 「違法行為に当たらない」 (does not constitute an illegal act).
 :::
 
 ### 含义||Meaning
@@ -325,13 +327,13 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ### 接续||Conjugation
 :::zh
-- 动词辞书形 + ところだった
+- 动词辞书形 / ない形 + ところだった（間に合わないところだった）
 - もう少しで / 危うく / あやうく + 动词辞书形 + ところだった
 
 ※ 常搭配「もう少しで」「危うく」等副词使用。
 :::
 :::en
-- Verb dictionary form + ところだった
+- Verb dictionary form / ない-form + ところだった (間に合わないところだった)
 - もう少しで / 危うく / あやうく + Verb dictionary form + ところだった
 
 ※ Often used with adverbs like 「もう少しで」 or 「危うく」.
@@ -351,7 +353,7 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 2. 危うく車にぶつかる**ところだった**。（差一点就撞上车了。）
 3. あと5分遅かったら、間に合わない**ところだった**。（再晚5分钟就来不及了。）
 4. 傘を持っていなかったら、ずぶ濡れになる**ところだった**。（如果没带伞就淋成落汤鸡了。）
-5. 彼が教えてくれなかったら、大きなミスをする**ところだった**。（如果他不提醒我，差一点犯大错了。）
+5. 彼が教えてくれなかったら、大きなミスをする**ところだった**。（要不是他告诉我，我就犯大错了。）
 6. もう少しで秘密をばらす**ところだった**。（差一点就说漏嘴了。）
 :::
 :::en
@@ -374,7 +376,7 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 > 「遅れるところだった」= 差点就迟到了（但没迟到）  
 > 「遅れそうになった」= 差点就要迟到了（侧重危险感）  
-> 「遅れるところだ」= 正要迟到（表时间点，不是"差点"）
+> 「出かけるところだ」= 正要出门（表时间点，不是"差点"）
 :::
 :::en
 | Expression | Meaning | Difference |
@@ -386,7 +388,7 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 > 「遅れるところだった」= almost was late (but wasn't)  
 > 「遅れそうになった」= was about to be late (focuses on the danger)  
-> 「遅れるところだ」= about to be late (time-point; not "almost")
+> 「出かけるところだ」= just about to go out (time-point; not "almost")
 :::
 
 ---
@@ -477,10 +479,10 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ### 含义||Meaning
 :::zh
-某件（多为不希望发生的）事眼看就要发生："差点……""险些……""快要……了"。描写的是那一刻的状态或险情，常与「思わず」「もう少しで」「危うく」一起用。因为是控制不住的事，前面不用意志动词（不说「行きそうになった」表示"差点去了"）。
+某件（多为不希望发生的）事眼看就要发生："差点……""险些……""快要……了"。描写的是那一刻的状态或险情，常与「思わず」「もう少しで」「危うく」一起用。说的是控制不住的事，所以不用于"有意打算做、最后没做"。意志动词要表示"没忍住、一不留神差点……"时才能用：「うっかり秘密を言いそうになった」（差点说漏了秘密）。
 :::
 :::en
-Something (usually unwanted) was just about to happen: "almost…," "nearly…," "on the verge of…." It describes the state or close call at that moment, often with 「思わず」, 「もう少しで」 or 「危うく」. Because it's about things one can't control, deliberate actions don't go in front of it.
+Something (usually unwanted) was just about to happen: "almost…," "nearly…," "on the verge of…." It describes the state or close call at that moment, often with 「思わず」, 「もう少しで」 or 「危うく」. It's about things one can't control, so it isn't used for something one deliberately planned and then didn't do. Action verbs are fine only when one almost did it by accident or on impulse: 「うっかり秘密を言いそうになった」 (I almost let the secret out).
 :::
 
 ### 例句||Example Sentences

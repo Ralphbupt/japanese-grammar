@@ -126,13 +126,15 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 ### 接续||Conjugation
 :::zh
 - 名词 + にほかならない
-- 动词普通形 + からにほかならない（表示原因）
+- 普通形 + からにほかならない（表示原因：「支えがあったから」「大切だから」）
+- 动词辞书形 + ためにほかならない（表示目的）
 
 ※ 书面语，常用于论述文和正式场合。
 :::
 :::en
 - Noun + にほかならない
-- Verb plain form + からにほかならない (expressing cause)
+- Plain form + からにほかならない (cause: 「支えがあったから」「大切だから」)
+- Verb dictionary form + ためにほかならない (purpose)
 
 ※ Written language; often used in essays and formal contexts.
 :::
@@ -212,24 +214,26 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 | 表达 | 含义 | 区别 |
 |------|------|------|
 | に限る | ……最好了 | 个人推荐，最佳选择 |
-| に限って | 偏偏…… | 偏偏在某情况下（意外） |
+| に限って | 偏偏…… / 唯独……绝不会 | 偏偏在某情况下（不巧）；接人时多表示信任（见第41课） |
 | に限らず | 不限于…… | 不只是……还…… |
 
 > 注意「に限る」「に限って」「に限らず」形式相似但意思完全不同！  
 > 「ビールに限る」= 啤酒最好  
-> 「彼に限って」= 偏偏他（不应该但偏偏）  
+> 「急いでいる時に限って」= 偏偏在着急的时候  
+> 「彼に限って（そんなことはしない）」= 唯独他绝不会（做那种事）  
 > 「日本に限らず」= 不限于日本
 :::
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
 | に限る | nothing beats / best to | Personal recommendation; best option |
-| に限って | of all… / specifically | Unexpectedly in that specific case |
+| に限って | of all times… / … of all people would never | Bad timing; after a person, usually trust (see Lesson 41) |
 | に限らず | not limited to | Not only… but also |
 
 > Note: 「に限る」「に限って」「に限らず」 look similar but have completely different meanings!  
 > 「ビールに限る」= nothing beats beer  
-> 「彼に限って」= of all people, him (shouldn't happen but does)  
+> 「急いでいる時に限って」= of all times, when I'm in a hurry  
+> 「彼に限って（そんなことはしない）」= he, of all people, would never (do such a thing)  
 > 「日本に限らず」= not limited to Japan
 :::
 
@@ -240,13 +244,13 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 ### 接续||Conjugation
 :::zh
 - 名词 + もかまわず
-- 动词辞书形/ている + のもかまわず
+- 动词・い形容词普通形 + のもかまわず（最常见的是动词辞书形/ている）
 
 ※ 「も構わず」也写作「もかまわず」。
 :::
 :::en
 - Noun + もかまわず
-- Verb dictionary form / ている + のもかまわず
+- Verb / i-adjective plain form + のもかまわず (most often the dictionary form or ている)
 
 ※ 「も構わず」 is also written as 「もかまわず」.
 :::
@@ -283,12 +287,14 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 :::zh
 - 名词 + をものともせず
 
-※ 非常书面化的表达，多用于报道和文学作品中。
+※ 非常书面化的表达，多用于报道和文学作品中。  
+※ 用来称赞别人，一般不用于说话人自己：❌「私は困難をものともせず、頑張った」。
 :::
 :::en
 - Noun + をものともせず
 
-※ A very literary expression, often used in news reporting and literature.
+※ A very literary expression, often used in news reporting and literature.  
+※ Used to praise others, normally not about the speaker: ❌「私は困難をものともせず、頑張った」.
 :::
 
 ### 含义||Meaning
@@ -366,7 +372,7 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 2. に過ぎない
 3. にほかならない
 4. もかまわず（人目もかまわず）
-5. をものともせず
+5. をものともせず（称赞登山队的勇气；「もかまわず」语法上也可以，但没有称赞的意思）
 6. これは小さなミスに過ぎない。
 7. 夏はスイカに限る。
 8. 彼は家族の反対もかまわず、海外へ行った。
@@ -396,7 +402,7 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 2. に過ぎない
 3. にほかならない
 4. もかまわず (人目もかまわず)
-5. をものともせず
+5. をものともせず (praises the climbers' courage; 「もかまわず」 is also grammatical but carries no praise)
 6. これは小さなミスに過ぎない。
 7. 夏はスイカに限る。
 8. 彼は家族の反対もかまわず、海外へ行った。

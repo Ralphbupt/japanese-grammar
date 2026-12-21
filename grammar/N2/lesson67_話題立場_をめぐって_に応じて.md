@@ -77,22 +77,24 @@ This lesson covers N2 grammar related to "topics," "standpoints," and "condition
 :::zh
 | 表达 | 含义 | 区别 |
 |------|------|------|
-| にしても〜にしても | 无论……还是…… | 列举两个极端情况 |
+| にしても〜にしても | 无论……还是…… | 列举两种相反或同类的情况 |
 | にしろ〜にしろ | 无论……还是…… | 同义，比にしても稍硬 |
 | にせよ〜にせよ | 无论……还是…… | 同义，较书面 |
-| であれ〜であれ | 无论……还是…… | 最书面 |
+| であれ〜であれ | 无论……还是…… | 最书面；只接名词、な形容词词干 |
 
-> 四者基本同义，正式度：であれ > にせよ > にしろ > にしても
+> 四者意思基本相同，正式度：であれ > にせよ > にしろ > にしても  
+> 但「であれ」不能接动词和い形容词：❌ 行くであれ行かないであれ → ⭕ 行くにせよ行かないにせよ
 :::
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
-| にしても〜にしても | whether… or… | Lists two extremes |
+| にしても〜にしても | whether… or… | Lists two opposite or parallel cases |
 | にしろ〜にしろ | whether… or… | Same meaning; a bit stiffer than にしても |
 | にせよ〜にせよ | whether… or… | Same meaning; more formal |
-| であれ〜であれ | whether… or… | Most formal |
+| であれ〜であれ | whether… or… | Most formal; only after nouns and na-adjective stems |
 
-> All four are essentially synonymous. Formality: であれ > にせよ > にしろ > にしても
+> All four mean essentially the same. Formality: であれ > にせよ > にしろ > にしても  
+> But 「であれ」 can't follow a verb or an i-adjective: ❌ 行くであれ行かないであれ → ⭕ 行くにせよ行かないにせよ
 :::
 
 ---
@@ -102,11 +104,13 @@ This lesson covers N2 grammar related to "topics," "standpoints," and "condition
 ### 接续||Conjugation
 :::zh
 - 名词 + はともかく（として）
-- 动词普通形 + かどうかはともかく
+- 普通形（名词、な形容词不加だ）+ かどうかはともかく（「本当かどうかはともかく」）
+- 疑问词 + 普通形 + かはともかく（「誰が言ったかはともかく」）
 :::
 :::en
 - Noun + はともかく（として）
-- Verb plain form + かどうかはともかく
+- Plain form (no だ after nouns and na-adjectives) + かどうかはともかく (「本当かどうかはともかく」)
+- Question word + plain form + かはともかく (「誰が言ったかはともかく」)
 :::
 
 ### 含义||Meaning

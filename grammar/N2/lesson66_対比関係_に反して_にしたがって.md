@@ -172,13 +172,13 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 - 动词普通形 + 反面
 - い形容词 + 反面
 - な形容词 + な/である + 反面
-- 名词 + の/である + 反面
+- 名词 + である + 反面（另有固定说法「その反面」）
 :::
 :::en
 - Verb plain form + 反面
 - i-adjective + 反面
 - na-adjective + な/である + 反面
-- Noun + の/である + 反面
+- Noun + である + 反面 (also the set phrase 「その反面」)
 :::
 
 ### 含义||Meaning
@@ -243,10 +243,10 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 
 ### 含义||Meaning
 :::zh
-"随着A变化，B也随之变化"，表示两个事物同步变化。前后都必须是变化的内容。
+"随着A变化，B也随之变化"，表示两个事物同步变化。前后都必须是变化的内容。后句是自然发生的变化，一般不用意志、请求、命令（❌ 暖かくなるにつれて、薄着にしましょう）。
 :::
 :::en
-"As A changes, B changes accordingly" — two things change in tandem. Both the preceding and following clauses must describe change.
+"As A changes, B changes accordingly" — two things change in tandem. Both the preceding and following clauses must describe change. The second is a change that happens by itself, so it is not normally a statement of will, a request or a command (❌ 暖かくなるにつれて、薄着にしましょう).
 :::
 
 ### 例句||Example Sentences
@@ -467,7 +467,7 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 1. 予想（　　）、試合は大差がついた。
 2. 彼女は明るい（　　）、実は繊細な一面もある。
 3. この町は自然が豊かな（　　）、交通が不便だ。
-4. 季節が変わる（　　）、服装も変えなければならない。
+4. 気温が上がる（　　）、アイスクリームの売り上げも伸びていく。
 5. 先生の指示（　　）、レポートを書いた。
 
 **二、翻译成日语**
@@ -483,8 +483,8 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 1. に反して（与预想相反）
 2. 一方で（同一个人的两个侧面，后项不是坏的一面；「反面」也可以）
 3. 反面（前好后坏，同一主语；「一方で」也可以）
-4. につれて（季节变化与换衣服联动；「にしたがって」也可以）
-5. にしたがって（"按照"指示，只能用这个）
+4. につれて（气温和销量一起变化；「にしたがって」也可以）
+5. にしたがって（"按照"指示；「に反して」语法上也接得上，但意思变成"违背指示"）
 6. みんなの期待に反して、新製品は売れなかった。
 7. 彼は仕事ができる一方で、私生活はだらしない。
 8. 技術が進歩するにつれて、多くの仕事が機械に取って代わられた。
@@ -497,7 +497,7 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 1. 予想（　　）、試合は大差がついた。
 2. 彼女は明るい（　　）、実は繊細な一面もある。
 3. この町は自然が豊かな（　　）、交通が不便だ。
-4. 季節が変わる（　　）、服装も変えなければならない。
+4. 気温が上がる（　　）、アイスクリームの売り上げも伸びていく。
 5. 先生の指示（　　）、レポートを書いた。
 
 **Part 2: Translate into Japanese**
@@ -513,8 +513,8 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 1. に反して (contrary to the forecast)
 2. 一方で (two sides of one person, and the second isn't a bad side; 「反面」 also works)
 3. 反面 (good then bad, same subject; 「一方で」 also works)
-4. につれて (the change of season and of clothes go together; 「にしたがって」 also works)
-5. にしたがって ("following" the instructions; only this one fits)
+4. につれて (temperature and sales change together; 「にしたがって」 also works)
+5. にしたがって ("following" the instructions; 「に反して」 is also grammatical, but would mean "against the instructions")
 6. みんなの期待に反して、新製品は売れなかった。
 7. 彼は仕事ができる一方で、私生活はだらしない。
 8. 技術が進歩するにつれて、多くの仕事が機械に取って代わられた。

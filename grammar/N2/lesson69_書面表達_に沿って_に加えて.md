@@ -212,7 +212,7 @@ Both meanings convey "moving along a line or direction."
 | に加えて | 加上/还有 | 书面，在原有基础上追加 |
 | だけでなく | 不仅 | 口语/书面均可，范围更广 |
 | のみならず | 不仅 | 最书面 |
-| 上に | 而且还 | 口语化，追加同方向内容 |
+| 上に | 而且还 | 口语/书面均可，追加同方向内容（见第46课） |
 
 > 「経験に加えて」= 在经验之上还要求（正式追加）  
 > 「経験だけでなく」= 不仅经验（一般追加）
@@ -223,7 +223,7 @@ Both meanings convey "moving along a line or direction."
 | に加えて | in addition to | Written; adds to existing basis |
 | だけでなく | not only | Speech/writing; broader usage |
 | のみならず | not only | Most formal |
-| 上に | moreover | More colloquial; adds in same direction |
+| 上に | moreover | Speech/writing; adds something in the same direction (see Lesson 46) |
 
 > 「経験に加えて」= on top of experience, also… (formal addition)  
 > 「経験だけでなく」= not only experience… (general addition)
@@ -243,7 +243,8 @@ Both meanings convey "moving along a line or direction."
 - 动词辞书形 + 上で
 - 名词 + の上で
 
-※ 两个意思的接续不同，要注意区分。
+※ 两个意思的接续不同，要注意区分。  
+※ 「た上で」前后一般是同一个人有意识做的动作，单纯的时间先后不能用：❌ 雨がやんだ上で、出かけた → ⭕ 雨がやんでから、出かけた。
 :::
 :::en
 **Meaning ① "After…ing":**
@@ -254,7 +255,8 @@ Both meanings convey "moving along a line or direction."
 - Verb dictionary form + 上で
 - Noun + の上で
 
-※ The conjugation differs between the two meanings; pay attention to context.
+※ The conjugation differs between the two meanings; pay attention to context.  
+※ With 「た上で」, both actions are normally done deliberately by the same person; it isn't used for mere time order: ❌ 雨がやんだ上で、出かけた → ⭕ 雨がやんでから、出かけた.
 :::
 
 ### 含义||Meaning

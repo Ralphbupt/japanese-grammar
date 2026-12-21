@@ -222,6 +222,7 @@ This lesson covers N2 grammar for "emphatic evaluation" and "negative conjecture
 - 一段动词辞书形 / ます形 + まい
 - する → するまい / すまい
 - くる → くるまい / こまい
+- い形容词（〜く）+ (は)あるまい；な形容词词干/名词 + ではあるまい（只表示推测：嘘ではあるまい）
 
 ※ 一段动词两种接法都可以：「食べるまい」「食べまい」。
 ※ 书面语色彩较强。
@@ -231,6 +232,7 @@ This lesson covers N2 grammar for "emphatic evaluation" and "negative conjecture
 - Ichidan verb dictionary form / masu-stem + まい
 - する → するまい / すまい
 - くる → くるまい / こまい
+- i-adjective (〜く) + (は)あるまい; na-adjective stem / noun + ではあるまい (conjecture only: 嘘ではあるまい)
 
 ※ Both forms are acceptable for ichidan verbs: 「食べるまい」「食べまい」.
 ※ Has a literary/written tone.
@@ -241,13 +243,13 @@ This lesson covers N2 grammar for "emphatic evaluation" and "negative conjecture
 1. **否定推测**："大概不会……""应该不会……"。表示说话人认为某事不太可能发生。
 2. **否定意志/决心**："决不……""不打算……"。表示强烈的否定决心（第一人称）。
 
-※ 两种用法的区别看主语：第三人称→推测；第一人称→决心。
+※ 两种用法一般看主语：第三人称→推测；第一人称＋意志动词→决心。但「〜まいと決める／〜まいとする」里，第三人称也可以表示决心：「彼は二度と行くまいと決めた」（他决定再也不去）。
 :::
 :::en
 1. **Negative conjecture**: "Probably won't…" / "I doubt…" — the speaker thinks something is unlikely to happen.
 2. **Negative volition/resolve**: "I will never…" / "I don't intend to…" — strong negative determination (first person).
 
-※ Distinguish by subject: third person → conjecture; first person → resolve.
+※ The subject usually tells you: third person → conjecture; first person + a verb of deliberate action → resolve. But in 「〜まいと決める／〜まいとする」 it is resolve for a third person too: 「彼は二度と行くまいと決めた」 (he decided never to go again).
 :::
 
 ### 例句||Example Sentences
@@ -281,7 +283,7 @@ This lesson covers N2 grammar for "emphatic evaluation" and "negative conjecture
 > 「来ないだろう」= 大概不会来（口语推测）
 > 「来るものか」= 才不会来呢！（口语，强烈拒绝）
 
-※ 「まいか」的形式表示反问："难道不是……吗？"
+※ 「〜ではあるまいか」以反问的形式委婉表达推测或主张："是不是……呢？""恐怕是……吧"（≈ 〜ではないだろうか）。
 :::
 :::en
 | Expression | Meaning | Difference |
@@ -295,7 +297,7 @@ This lesson covers N2 grammar for "emphatic evaluation" and "negative conjecture
 > 「来ないだろう」= probably won't come (spoken conjecture)
 > 「来るものか」= as if I'd come! (spoken, strong refusal)
 
-※ The form 「まいか」 is a rhetorical question: "Isn't it that…?"
+※ 「〜ではあるまいか」 puts a guess or opinion softly in question form: "might it not be that…?" (≈ 〜ではないだろうか).
 :::
 
 ---

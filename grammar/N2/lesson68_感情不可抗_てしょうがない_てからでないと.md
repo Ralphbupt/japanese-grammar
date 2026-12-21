@@ -37,14 +37,14 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 
 ### 接续||Conjugation
 :::zh
-- 动词て形 + しょうがない / しかたがない
+- 动词て形 + しょうがない / しかたがない（一般限于表示感情、感觉的动词：気になる、腹が立つ、お腹が空く等；不能说 ❌ 毎日走ってしょうがない）
 - い形容词（〜くて）+ しょうがない / しかたがない
 - な形容词（〜で）+ しょうがない / しかたがない
 
 ※ 「しょうがない」和「しかたがない」意思完全相同，「しょうがない」更口语。
 :::
 :::en
-- Verb te-form + しょうがない / しかたがない
+- Verb te-form + しょうがない / しかたがない (normally verbs of feeling or sensation: 気になる, 腹が立つ, お腹が空く, etc.; not ❌ 毎日走ってしょうがない)
 - i-adjective (-くて) + しょうがない / しかたがない
 - na-adjective (-で) + しょうがない / しかたがない
 
@@ -53,10 +53,10 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 
 ### 含义||Meaning
 :::zh
-"……得不得了""……得没办法"，表示某种感情或感觉强烈到无法控制。只用于说话人自己的感受。与「てたまらない」意思接近。
+"……得不得了""……得没办法"，表示某种感情或感觉强烈到无法控制。直接这样说时，是说话人自己的感受；说别人时，句末要加「ようだ」「らしい」「のだろう」等。与「てたまらない」意思接近。
 :::
 :::en
-"So… that one can't help it" — a feeling or sensation is so strong it's uncontrollable. Used only for the speaker's own feelings. Similar in meaning to 「てたまらない」.
+"So… that one can't help it" — a feeling or sensation is so strong it's uncontrollable. Said as is, it is the speaker's own feeling; about someone else, add 「ようだ」「らしい」「のだろう」, etc. at the end. Similar in meaning to 「てたまらない」.
 :::
 
 ### 例句||Example Sentences
@@ -87,7 +87,9 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 | てならない | 不由得…… | 书面语，自然而然的感受 |
 
 > 正式度：てならない > てしかたがない > てたまらない > てしょうがない  
-> 四者在考试中几乎可互换，但「てならない」最书面。
+> 表示感情（心配だ、悔しい等）时四者基本可以互换，但有两点要注意：  
+> 「気がする」「思える」等自然产生的想法用「てならない」，不用「てたまらない」（见第57课）；  
+> 「お腹が空く」「喉が渇く」等身体感觉一般不用「てならない」。
 :::
 :::en
 | Expression | Meaning | Difference |
@@ -98,7 +100,9 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 | てならない | can't help but… | Written; spontaneous involuntary feeling |
 
 > Formality: てならない > てしかたがない > てたまらない > てしょうがない  
-> All four are nearly interchangeable on exams, but 「てならない」 is the most written.
+> With emotions (心配だ, 悔しい, etc.) all four are largely interchangeable, but note two things:  
+> thoughts that come by themselves (「気がする」, 「思える」) take 「てならない」, not 「てたまらない」 (see Lesson 57);  
+> physical sensations such as 「お腹が空く」 and 「喉が渇く」 don't normally take 「てならない」.
 :::
 
 ---
@@ -129,7 +133,7 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 2. みんなが頑張っているのに、自分だけ休ん**ではいられない**。（大家都在努力，不能只有自己歇着。）
 3. こんな結果を見て、我慢し**てはいられない**。（看到这种结果，不能再忍了。）
 4. 問題がこれだけ深刻なら、何もせずに待っ**てはいられない**。（问题这么严重，不能什么都不做干等着。）
-5. 子供が泣いているのを見て、笑っ**てはいられなく**なった。（看到孩子在哭，笑不出来了。）
+5. 子供が泣いているのを見て、笑っ**てはいられなく**なった。（看到孩子在哭，不能再只顾着笑了。）
 :::
 :::en
 1. 締め切りが近いので、のんびりし**てはいられない**。(The deadline is approaching, so I can't just take it easy.)
@@ -169,12 +173,12 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 :::zh
 - 动词ない形 + ことには
 - い形容词（〜くない）+ ことには
-- な形容词（〜でない）+ ことには
+- な形容词 / 名词（〜でない）+ ことには（「本人でないことには」）
 :::
 :::en
 - Verb nai-form + ことには
 - i-adjective (-くない) + ことには
-- na-adjective (-でない) + ことには
+- na-adjective / noun (-でない) + ことには (「本人でないことには」)
 :::
 
 ### 含义||Meaning
@@ -441,7 +445,7 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 **二、翻译成日语**
 
 6. 想家想得不行。（てしかたがない）
-7. 大家都在加班，我不能一个人先回去。（てはいられない）
+7. 大家都在加班，我不能一个人悠闲地待着。（てはいられない）
 8. 不亲自去看看的话，不知道情况怎样。（ないことには）
 9. 不先通过考试就拿不到资格证。（てからでないと）
 10. 天气太热了，热得受不了。（てしょうがない）
@@ -454,7 +458,7 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 4. てはいられない（寝てはいられない，情况紧迫）
 5. てしょうがない（懐かしくてしょうがない；「てしかたがない」也可以）
 6. 故郷が恋しくてしかたがない。
-7. みんなが残業しているのに、自分だけ先に帰ってはいられない。
+7. みんなが残業しているのに、自分だけのんびりしてはいられない。
 8. 自分で実際に見に行かないことには、状況はわからない。
 9. 試験に合格してからでないと、資格は取れない。
 10. 暑くてしょうがない。
@@ -471,7 +475,7 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 **Part 2: Translate into Japanese**
 
 6. I'm so homesick I can't help it. (Use てしかたがない)
-7. Everyone is working overtime — I can't just leave by myself. (Use てはいられない)
+7. Everyone is working overtime — I can't be the only one taking it easy. (Use てはいられない)
 8. Unless you go see it yourself, you won't know the situation. (Use ないことには)
 9. You can't get the certificate until you pass the exam first. (Use てからでないと)
 10. It's so hot I can't stand it. (Use てしょうがない)
@@ -484,7 +488,7 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 4. てはいられない (寝てはいられない, the situation is pressing)
 5. てしょうがない (懐かしくてしょうがない; 「てしかたがない」 also works)
 6. 故郷が恋しくてしかたがない。
-7. みんなが残業しているのに、自分だけ先に帰ってはいられない。
+7. みんなが残業しているのに、自分だけのんびりしてはいられない。
 8. 自分で実際に見に行かないことには、状況はわからない。
 9. 試験に合格してからでないと、資格は取れない。
 10. 暑くてしょうがない。

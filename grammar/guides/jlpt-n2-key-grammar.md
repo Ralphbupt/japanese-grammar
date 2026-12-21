@@ -256,7 +256,7 @@ They look alike but point in opposite directions: に過ぎない plays somethin
 :::zh
 | 表达 | 含义 | 后半句 |
 |------|------|------|
-| だけあって | 不愧是…… | 只接正面评价 |
+| だけあって | 不愧是…… | 多接正面评价，要与名声、地位相称 |
 | だけに | 正因为……（所以更加） | 正面、负面都可以 |
 | ばかりに | 就因为……（后悔） | 只接坏结果 |
 
@@ -270,7 +270,7 @@ They look alike but point in opposite directions: に過ぎない plays somethin
 :::en
 | Expression | Meaning | Second half |
 |------|------|------|
-| だけあって | as you'd expect of ~ | praise only |
+| だけあって | as you'd expect of ~ | mostly praise; it must live up to the name |
 | だけに | precisely because ~ (all the more) | good or bad |
 | ばかりに | just because ~ (regret) | bad result only |
 

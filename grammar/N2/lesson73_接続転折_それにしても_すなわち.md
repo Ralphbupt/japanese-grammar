@@ -12,7 +12,7 @@ This lesson covers N2-level conjunctions and transitional expressions. 「それ
 
 | 单词 | 读音 | 含义 |
 |------|------|------|
-| 接续词 // 接続詞 | せつぞくし | 连词；接续词（名）——「逆接の接続詞」表转折的连词；「接続詞の使い方」连词的用法//(n) conjunction — words like "however" that link sentences; 「逆接の接続詞」 a contrastive conjunction; 「接続詞の使い方」 how to use conjunctions |
+| 接続詞 | せつぞくし | 连词；接续词（名）——「逆接の接続詞」表转折的连词；「接続詞の使い方」连词的用法//(n) conjunction — words like "however" that link sentences; 「逆接の接続詞」 a contrastive conjunction; 「接続詞の使い方」 how to use conjunctions |
 | 逆接 | ぎゃくせつ | 转折（名）——语法术语；「逆接の接続詞」转折连词；「逆接の表現」转折表达//(n) adversative (contrastive) connection — grammar term for "but / although"; 「逆接の接続詞」 a contrastive conjunction; 「逆接の表現」 contrastive expressions |
 | 結論 | けつろん | 结论（名）——「結論を出す」得出结论；「結論から言うと」先说结论//(n) conclusion — 「結論を出す」 to reach a conclusion; 「結論から言うと」 to cut to the chase |
 | 要するに | ようするに | 总之；简而言之（副词）——用来概括前面的话；「要するに〜ということだ」总之就是……//(adv) in short; basically — sums up what was just said; 「要するに〜ということだ」 in short, what it means is ~ |
@@ -80,11 +80,13 @@ This lesson covers N2-level conjunctions and transitional expressions. 「それ
 - 文 + 。それなのに + 文
 
 ※ 用在句首，连接前后两个句子。前面是理由或前提，后面是与预期相反的结果。
+※ 后句说的是事实，不能接意志、命令、请求、劝诱；这时用「それでも」：「雨だ。それでも行こう」（下雨了，即便如此也去吧）。
 :::
 :::en
 - Sentence. それなのに + Sentence.
 
 ※ Used at the beginning of a sentence. The first part gives a reason or premise; the second gives a result contrary to expectations.
+※ The second sentence states a fact; it can't be the speaker's intention, a command, a request or a suggestion. Use 「それでも」 for those: 「雨だ。それでも行こう」 (It's raining. Let's go anyway).
 :::
 
 ### 含义||Meaning

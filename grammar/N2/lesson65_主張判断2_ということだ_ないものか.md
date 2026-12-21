@@ -226,25 +226,27 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 - 名词 + としては / としても
 
 ※ 「としては」= 从某立场/身份来看的评价  
-※ 「としても」= 即使从某立场来看也……
+※ 「としても」=「として」+「も」：作为……也（同样）……  
+※ 不要和「普通形 + としても」（即使……也……，名词要加「だ」：「冗談だとしても」）混淆，见第38课第4点。
 :::
 :::en
 - Noun + としては / としても
 
 ※ 「としては」 = evaluation from a certain standpoint/role  
-※ 「としても」 = even from a certain standpoint…
+※ 「としても」 = 「として」 + 「も」: as…, too / also from a certain standpoint  
+※ Don't confuse it with plain form + としても ("even if…"; a noun then takes 「だ」: 「冗談だとしても」), Lesson 38 point 4.
 :::
 
 ### 含义||Meaning
 :::zh
 **としては**："作为……来说"，表示从某个立场、身份、角色来评价或判断。常暗含"和一般情况不同"的语气。
 
-**としても**："即使作为……来说也……"，在「としては」的基础上加了让步。
+**としても**："作为……也……"，表示从这个立场来看也同样如此；「AとしてもBとしても」是"无论作为A还是作为B"。根据上下文，有时带有"即使作为……也"的语气。
 :::
 :::en
 **としては:** "As (for being)…" — evaluates or judges from a certain standpoint, identity, or role. Often implies "different from the norm."
 
-**としても:** "Even as…" — adds a concessive nuance to 「としては」.
+**としても:** "as…, too" — the same holds from this standpoint as well; 「AとしてもBとしても」 is "both as A and as B." Depending on context it can carry the nuance "even as…."
 :::
 
 ### 例句||Example Sentences
@@ -259,7 +261,7 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 **【としても】**
 
 6. 個人**としても**、会社**としても**、この問題は無視できない。（无论作为个人还是作为公司，这个问题都不能忽视。）
-7. 学校側**としても**、この問題は放っておけない。（即使站在学校的立场，这个问题也不能放任不管。）
+7. 学校側**としても**、この問題は放っておけない。（作为学校方面，也不能对这个问题放任不管。）
 :::
 :::en
 **[としては]**
@@ -272,7 +274,7 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 **[としても]**
 
 6. 個人**としても**、会社**としても**、この問題は無視できない。(Both as an individual and as a company, this issue cannot be ignored.)
-7. 学校側**としても**、この問題は放っておけない。(Even from the school's standpoint, this problem can't be left alone.)
+7. 学校側**としても**、この問題は放っておけない。(The school, for its part, can't leave this problem alone either.)
 :::
 
 ### 辨析||Comparison
@@ -280,7 +282,7 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 | 表达 | 含义 | 区别 |
 |------|------|------|
 | としては | 作为……来说 | 从某立场评价 |
-| としても | 即使作为……也 | 立场 + 让步 |
+| としても | 作为……也 | 立场 +「也」（同样如此） |
 | として | 作为…… | 表示身份/资格（中性） |
 | にしては | 就……而言 | 与期待不符，出乎意料 |
 
@@ -292,7 +294,7 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 | Expression | Meaning | Difference |
 |------|------|------|
 | としては | as (being)… | Evaluation from a standpoint |
-| としても | even as… | Standpoint + concession |
+| としても | as…, too | Standpoint + "also" (the same holds) |
 | として | as | Indicates role/status (neutral) |
 | にしては | for (being)… | Contrary to expectation; surprising |
 
@@ -367,7 +369,7 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 |------|------|------|
 | というものだ | 这才叫…… / 那就叫…… | 对某事下断定（本质、批评） |
 | ということだ | 也就是说…… / 据说…… | 从事实推出结论，或转述消息 |
-| ものだ | ……本来就是这样 | 一般规律、感慨、回忆，不针对具体一件事 |
+| ものだ | ……本来就是这样 | 一般规律（不针对具体一件事）；也表示感慨、回忆 |
 | わけだ | 怪不得…… / 也就是说…… | 由理由推出理所当然的结果 |
 | というものではない | 并不是……就（一定）…… | 反驳"只要A就B"的看法 |
 | わけではない | 并不是…… | 否定从情况推出的某个判断（部分否定） |
@@ -383,7 +385,7 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 |------|------|------|
 | というものだ | that's what… is / that's just… | A verdict on something (essence, criticism) |
 | ということだ | that means… / I hear that… | Conclusion drawn from a fact, or hearsay |
-| ものだ | that's the way… is | General truth, feeling or recollection, not about one specific act |
+| ものだ | that's the way… is | General truth (not about one specific act); also deep feeling or recollection |
 | わけだ | no wonder… / so that means… | Natural result that follows from a reason |
 | というものではない | it doesn't follow that… | Pushes back on an "if A, then B" belief |
 | わけではない | it's not that… | Denies a conclusion someone might draw from the situation (partial denial) |
@@ -495,7 +497,7 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 2. としては（站在父母的立场；「としても」也可以）
 3. ということだ（结论：也就是说）
 4. ものか（空前已有「ない」，合起来是「ないものか」）
-5. としても（即使作为专家，也没能预料到这个结果）
+5. としても（作为专家，也没能预料到这个结果）
 6. 传闻（「先生の話では」表示消息来源）
 7. 结论（「〜ということは、〜ということだ」推出结论）
 8. 传闻（「天気予報によると」表示消息来源）
@@ -528,7 +530,7 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 2. としては (from a parent's standpoint; 「としても」 also works)
 3. ということだ (conclusion: "that means")
 4. ものか (the 「ない」 is already in the sentence, making 「ないものか」)
-5. としても (even as an expert, I couldn't have predicted this result)
+5. としても (even as an expert, I wasn't able to predict this result)
 6. Hearsay (「先生の話では」 names the source)
 7. Conclusion (「〜ということは、〜ということだ」 draws a conclusion)
 8. Hearsay (「天気予報によると」 names the source)

@@ -1,11 +1,11 @@
 # Lesson 60 – 原因・理由 — あまり/ばこそ/だけに/だけあって/ものだから||Cause & Reason — あまり/ばこそ/だけに/だけあって/ものだから
 
 :::zh
-这一课学习N2级别表示原因・理由的高级语法。「あまり」表示由于过度导致的结果，「ばこそ」强调正因为某原因才产生某结果，「だけに」「だけあって」表示"正因为/不愧是"，「ものだから」用于辩解式说明原因。这些语法比N3的「から」「ので」更加细腻，是N2考试的重点。
+这一课学习N2级别表示原因・理由的高级语法。「あまり」表示由于过度导致的结果，「ばこそ」强调正因为某原因才产生某结果，「だけに」「だけあって」表示"正因为/不愧是"，「ものだから」用于辩解式说明原因。这些语法比N5的「から」「ので」更加细腻，是N2考试的重点。
 :::
 
 :::en
-This lesson covers advanced N2-level cause/reason expressions. 「あまり」 indicates a result caused by excess, 「ばこそ」 emphasizes "precisely because…," 「だけに」 and 「だけあって」 mean "precisely because / as expected of…," and 「ものだから」 gives a reason as an excuse. These expressions are more nuanced than the N3-level 「から」 and 「ので」 and are key points for the N2 exam.
+This lesson covers advanced N2-level cause/reason expressions. 「あまり」 indicates a result caused by excess, 「ばこそ」 emphasizes "precisely because…," 「だけに」 and 「だけあって」 mean "precisely because / as expected of…," and 「ものだから」 gives a reason as an excuse. These expressions are more nuanced than the N5-level 「から」 and 「ので」 and are key points for the N2 exam.
 :::
 
 ## 本课单词表||Vocabulary
@@ -39,6 +39,8 @@ This lesson covers advanced N2-level cause/reason expressions. 「あまり」 i
 - な形容词な/である + あまり
 - 名词の + あまり
 
+※ い形容词一般先变成名词「〜さ」：嬉しい → 「嬉しさのあまり」。  
+※ 后半句是由此产生的结果，不接意志、命令、请求。  
 ※ 常见搭配：「心配のあまり」「嬉しさのあまり」「緊張するあまり」
 :::
 :::en
@@ -46,6 +48,8 @@ This lesson covers advanced N2-level cause/reason expressions. 「あまり」 i
 - na-adjective な/である + あまり
 - Noun の + あまり
 
+※ An i-adjective normally becomes a 「〜さ」 noun first: 嬉しい → 「嬉しさのあまり」.  
+※ The second clause is the result, not an intention, order or request.  
 ※ Common collocations: 「心配のあまり」「嬉しさのあまり」「緊張するあまり」
 :::
 
@@ -235,10 +239,10 @@ Can be used for both positive and negative situations.
 
 ### 含义||Meaning
 :::zh
-"不愧是……""名不虚传"，表示前项的条件/评价名副其实，后项是符合期待的正面结果。**只用于正面评价。**
+"不愧是……""名不虚传"，表示前项的条件/评价名副其实，后项是与之相称的结果。**多用于正面评价**，也可以是中性的事实（「有名な観光地だけあって、人が多い」）；不用于与名声不符的坏结果，后项也不用推测。
 :::
 :::en
-"As expected of…" or "true to one's reputation" — the condition/reputation in the first clause lives up to its name, and the second clause is a positive result matching expectations. **Used only for positive evaluations.**
+"As expected of…" or "true to one's reputation" — the condition/reputation in the first clause lives up to its name, and the second clause is a result that matches it. **Mostly used for positive evaluations**, though a neutral fact is also possible (「有名な観光地だけあって、人が多い」); not used for a bad result that contradicts the reputation, nor with a guess in the second clause.
 :::
 
 ### 例句||Example Sentences
@@ -261,9 +265,9 @@ Can be used for both positive and negative situations.
 :::zh
 | 表达 | 含义 | 区别 |
 |------|------|------|
-| だけあって | 不愧是（正面） | 只用于正面评价 |
+| だけあって | 不愧是（正面） | 多用于正面评价，后项与名声、地位相称 |
 | だけに | 正因为/不愧是 | 正面负面均可 |
-| だけのことはある | 不愧是/果然 | ≈だけあって，更口语 |
+| だけのことはある | 不愧是/果然 | ≈だけあって，但用在句末 |
 
 > 「一流ホテルだけあって、サービスがいい」= 不愧是一流酒店（正面）  
 > 「一流ホテルだけに、値段も高い」= 正因为是一流酒店，价格也贵（中性/负面也可）
@@ -271,9 +275,9 @@ Can be used for both positive and negative situations.
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
-| だけあって | as expected of (positive) | Only for positive evaluations |
+| だけあって | as expected of (positive) | Mostly positive; the result lives up to the status or reputation |
 | だけに | precisely because / as expected | Both positive and negative |
-| だけのことはある | as expected / sure enough | ≈ だけあって; more colloquial |
+| だけのことはある | as expected / sure enough | ≈ だけあって, but ends the sentence |
 
 > 「一流ホテルだけあって、サービスがいい」= as expected of a top hotel (positive)  
 > 「一流ホテルだけに、値段も高い」= precisely because it's a top hotel, the price is high (neutral/negative OK)
@@ -290,7 +294,8 @@ Can be used for both positive and negative situations.
 - な形容词な + ものだから
 - 名词な + ものだから
 
-※ 口语中常缩为「もんだから」「もので」。
+※ 口语中常缩为「もんだから」；「もので」意思相同，正式场合也能用。  
+※ 后半句不接命令、请求、劝诱：❌「暑いものだから、窓を開けてください」→ ⭕「暑いから、窓を開けてください」。
 :::
 :::en
 - Verb plain form + ものだから
@@ -298,7 +303,8 @@ Can be used for both positive and negative situations.
 - na-adjective な + ものだから
 - Noun な + ものだから
 
-※ In spoken Japanese, often shortened to 「もんだから」 or 「もので」.
+※ In spoken Japanese, often shortened to 「もんだから」; 「もので」 means the same and also suits formal situations.  
+※ The second clause is not an order, request or suggestion: ❌「暑いものだから、窓を開けてください」→ ⭕「暑いから、窓を開けてください」.
 :::
 
 ### 含义||Meaning
@@ -372,9 +378,13 @@ Can be used for both positive and negative situations.
 ### 含义||Meaning
 :::zh
 "就因为……（导致了不好的结果）"。强调只有一个原因，却因此引发了令人遗憾的负面后果。带有后悔、遗憾的语气。
+
+※ 「〜たいばかりに」表示"一心想……，所以不惜（勉强去做某事）"：「彼に会いたいばかりに、嘘をついて会社を休んだ」（一心想见他，竟撒谎请了假）。
 :::
 :::en
 "Just because… (a bad outcome resulted)" — emphasizes that a single reason led to an unfortunate negative result. Carries a tone of regret or remorse.
+
+※ 「〜たいばかりに」 means "wanting so badly to… that one goes to unreasonable lengths": 「彼に会いたいばかりに、嘘をついて会社を休んだ」 (I wanted to see him so badly that I lied to get the day off).
 :::
 
 ### 例句||Example Sentences
@@ -462,7 +472,7 @@ Can be used for both positive and negative situations.
 | 表达 | 含义 | 区别 |
 |------|------|------|
 | ことだから | 因为是（某人），所以（肯定）…… | 根据熟知的性格推测，后句多为推测 |
-| ものだから | 因为……（辩解） | 解释自己的行为，后句是已发生的事实 |
+| ものだから | 因为……（辩解） | 解释自己的行为，后句多是已发生的事实，不是推测 |
 | だけに | 正因为…… | 前句是地位、条件等，后句是与之相称的结果或感受 |
 
 > 「時間に厳しい彼のことだから、もう着いているだろう」= 他那么守时，应该已经到了（推测）  
@@ -475,7 +485,7 @@ Can be used for both positive and negative situations.
 | Expression | Meaning | Difference |
 |------|------|------|
 | ことだから | knowing (someone), surely… | Inference from well-known character; the second half is usually a guess |
-| ものだから | because… (excuse) | Explains one's own behavior; the second half is something that already happened |
+| ものだから | because… (excuse) | Explains one's own behavior; the second half is usually something that already happened, not a guess |
 | だけに | precisely because… | The first half is a status or condition; the second half is a fitting result or feeling |
 
 > 「時間に厳しい彼のことだから、もう着いているだろう」 = knowing how punctual he is, he's probably already there (inference)  
@@ -510,7 +520,7 @@ Can be used for both positive and negative situations.
 
 1. あまり（心配のあまり）
 2. ばこそ（愛すればこそ）
-3. だけに（「混雑」不是夸奖，「だけあって」只用于正面评价）
+3. だけに（「だけあって」也可以：人多和「有名な観光地」的名声相称）
 4. ものだから
 5. だけあって（「さすが」常和「だけあって」搭配）
 6. 緊張のあまり、面接でうまく話せなかった。
@@ -540,7 +550,7 @@ Can be used for both positive and negative situations.
 
 1. あまり (心配のあまり)
 2. ばこそ (愛すればこそ)
-3. だけに (being crowded is not praise, and 「だけあって」 is only for positive evaluations)
+3. だけに (「だけあって」 also works: the crowds match the place's fame)
 4. ものだから
 5. だけあって (「さすが」 pairs naturally with 「だけあって」)
 6. 緊張のあまり、面接でうまく話せなかった。

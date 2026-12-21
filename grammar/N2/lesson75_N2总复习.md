@@ -1,11 +1,11 @@
 # Lesson 75 – N2総復習 — N2文法まとめ||N2 Comprehensive Review — N2 Grammar Summary
 
 :::zh
-这是N2语法的总复习课。我们将按功能分类回顾Lesson 59–74涵盖的全部N2语法，通过总结表格、重点辨析和综合练习，帮助你系统梳理、查漏补缺，为N2考试做最后准备。
+这是N2语法的总复习课。我们将按功能分类回顾Lesson 59–74的主要N2语法（并非全部，表中没有的请回到各课复习），通过总结表格、重点辨析和综合练习，帮助你系统梳理、查漏补缺，为N2考试做最后准备。
 :::
 
 :::en
-This is the comprehensive N2 grammar review. We will review all N2 grammar covered in Lessons 59–74, organized by function with summary tables, key comparisons, and mixed exercises to help you systematically consolidate your knowledge and prepare for the N2 exam.
+This is the comprehensive N2 grammar review. We will review the main N2 grammar from Lessons 59–74 (not every point: for those not in the tables, go back to the lessons), organized by function with summary tables, key comparisons, and mixed exercises to help you systematically consolidate your knowledge and prepare for the N2 exam.
 :::
 
 ## 本课单词表||Vocabulary
@@ -43,7 +43,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 | からといって | 普通形＋からといって | 不能因为……就 | 安いからといって買いすぎるな。 |
 | つつ（も） | ます形＋つつ（も） | 虽然……却（书面） | 悪いと知りつつ、やめられない。 |
 | にしろ/にせよ | 普通形＋にしろ | 即使……也 | 忙しいにしろ、返事ぐらいしてほしい。 |
-| たところで | た形＋ところで | 就算……也（没用） | 今さら謝ったところで、許さない。 |
+| たところで | た形＋ところで | 就算……也（没用） | 今さら謝ったところで、許してもらえない。 |
 | どころではない | 名词/动词＋どころではない | 哪有心思…… | 旅行どころではない。 |
 :::
 :::en
@@ -54,7 +54,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 | からといって | Plain form + からといって | just because… doesn't mean | 安いからといって買いすぎるな。 |
 | つつ（も） | masu-stem + つつ(も) | while… yet (written) | 悪いと知りつつ、やめられない。 |
 | にしろ/にせよ | Plain form + にしろ | even if… | 忙しいにしろ、返事ぐらいしてほしい。 |
-| たところで | ta-form + ところで | even if… (useless) | 今さら謝ったところで、許さない。 |
+| たところで | ta-form + ところで | even if… (useless) | 今さら謝ったところで、許してもらえない。 |
 | どころではない | Noun/Verb + どころではない | in no mood for… | 旅行どころではない。 |
 :::
 
@@ -91,24 +91,24 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 | 语法 | 接续 | 含义 | 例句 |
 |------|------|------|------|
 | に過ぎない | 名词/普通形＋に過ぎない | 只不过是…… | 彼はアルバイトに過ぎない。 |
-| にほかならない | 名词/普通形＋にほかならない | 正是……/不外乎 | 成功は努力の結果にほかならない。 |
+| にほかならない | 名词＋にほかならない；普通形＋から＋にほかならない | 正是……/不外乎 | 成功は努力の結果にほかならない。 |
 | に限る | 名词/动词＋に限る | ……最好了 | 夏はビールに限る。 |
 | に限って | 名词＋に限って | 偏偏…… | 大事な日に限って雨が降る。 |
 | どころか | 名词/普通形＋どころか | 岂止…… | 英語どころか、日本語も怪しい。 |
 | をものともせず | 名词＋をものともせず | 不畏…… | 反対をものともせず、挑戦した。 |
-| だけのことはある | 普通形＋だけのことはある | 不愧/值得 | プロだけのことはある。 |
+| だけのことはある | 名词/普通形（な形＋な）＋だけのことはある | 不愧/值得 | プロだけのことはある。 |
 | だけまし | 普通形＋だけまし | 至少还算好 | 仕事があるだけましだ。 |
 :::
 :::en
 | Grammar | Conjugation | Meaning | Example |
 |------|------|------|------|
 | に過ぎない | Noun/plain + に過ぎない | merely / nothing more than | 彼はアルバイトに過ぎない。 |
-| にほかならない | Noun/plain + にほかならない | nothing but / precisely | 成功は努力の結果にほかならない。 |
+| にほかならない | Noun + にほかならない; plain form + から + にほかならない | nothing but / precisely | 成功は努力の結果にほかならない。 |
 | に限る | Noun/Verb + に限る | nothing beats… | 夏はビールに限る。 |
 | に限って | Noun + に限って | of all times… | 大事な日に限って雨が降る。 |
 | どころか | Noun/plain + どころか | far from… | 英語どころか、日本語も怪しい。 |
 | をものともせず | Noun + をものともせず | undaunted by… | 反対をものともせず、挑戦した。 |
-| だけのことはある | Plain + だけのことはある | lives up to / worth | プロだけのことはある。 |
+| だけのことはある | Noun/plain (na-adj + な) + だけのことはある | lives up to / worth | プロだけのことはある。 |
 | だけまし | Plain + だけまし | at least better than… | 仕事があるだけましだ。 |
 :::
 
@@ -119,7 +119,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 :::zh
 | 语法 | 接续 | 含义 | 例句 |
 |------|------|------|------|
-| に対して | 名词＋に対して | 对于……/与……相反 | 兄が活発なのに対して、弟はおとなしい。 |
+| に対して | 名词＋に対して（对象）；普通形＋の＋に対して（对比；な形/名词＋なの） | 对于……/与……相反 | 兄が活発なのに対して、弟はおとなしい。 |
 | に反して | 名词＋に反して | 与……相反 | 予想に反して、合格した。 |
 | 一方（で） | 普通形＋一方（で） | 另一方面 | 収入が増えた一方で、支出も増えた。 |
 | につれて | 动词辞书形/名词＋につれて | 随着…… | 年を取るにつれて、体力が落ちる。 |
@@ -129,7 +129,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 :::en
 | Grammar | Conjugation | Meaning | Example |
 |------|------|------|------|
-| に対して | Noun + に対して | toward / in contrast to | 兄が活発なのに対して、弟はおとなしい。 |
+| に対して | Noun + に対して (target); plain form + の + に対して (contrast; na-adj/noun + なの) | toward / in contrast to | 兄が活発なのに対して、弟はおとなしい。 |
 | に反して | Noun + に反して | contrary to | 予想に反して、合格した。 |
 | 一方(で) | Plain + 一方(で) | on the other hand | 収入が増えた一方で、支出も増えた。 |
 | につれて | Dict form/Noun + につれて | as… | 年を取るにつれて、体力が落ちる。 |
@@ -221,7 +221,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 | きり | た形＋きり＋否定 | 自从……就一直 | 出かけたきり戻らない。 |
 | ぶりに | 期間＋ぶりに | 时隔 | 10年ぶりに帰国した。 |
 | につき | 名词＋につき | 因为/每 | 工事中につき通行止め。 |
-| まい | 辞书形＋まい | 不会/决不 | 二度と来るまい。 |
+| まい | 辞书形＋まい（一段动词也可去る：食べまい；する→すまい） | 不会/决不 | 二度と来るまい。 |
 :::
 :::en
 | Grammar | Conjugation | Meaning | Example |
@@ -232,7 +232,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 | きり | ta-form + きり + negative | since… | 出かけたきり戻らない。 |
 | ぶりに | Period + ぶりに | for the first time in | 10年ぶりに帰国した。 |
 | につき | Noun + につき | due to / per | 工事中につき通行止め。 |
-| まい | Dict form + まい | won't / never | 二度と来るまい。 |
+| まい | Dict form + まい (ichidan also drops る: 食べまい; する → すまい) | won't / never | 二度と来るまい。 |
 :::
 
 ---
@@ -407,7 +407,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 **2. 注意正面vs负面**
 - 「かねない」「恐れがある」→ 只用于负面
 - 「がちだ」→ 多用于负面（也有「遠慮がち」「留守がち」这类中性用法）
-- 「だけのことはある」→ 只用于正面
+- 「だけのことはある」→ 多用于正面（也有「安いだけのことはある」这种讽刺说法：便宜没好货）
 - 「どころではない」→ 状况太差/太忙
 
 **3. 书面语vs口语**
@@ -446,7 +446,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 **2. Watch for positive vs negative**
 - 「かねない」「恐れがある」→ negative only
 - 「がちだ」→ mostly negative (but neutral in 「遠慮がち」「留守がち」)
-- 「だけのことはある」→ positive only
+- 「だけのことはある」→ mostly positive (but also ironic: 「安いだけのことはある」, "you get what you pay for")
 - 「どころではない」→ situation too bad/busy
 
 **3. Written vs spoken**
@@ -546,7 +546,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 1. b（からといって：不能因为……就……，后面是否定评价）
 2. b（心配のあまり：过于……以致）
 3. b（過ぎない：只不过是）
-4. c（ほかならない：正是，积极评价）
+4. c（ほかならない：正是，强调原因就在于此）
 5. b（につれて：随着变化而变化）
 6. c（にしたがって：按照指示）
 7. c（寂しげな目）
@@ -630,7 +630,7 @@ This is the comprehensive N2 grammar review. We will review all N2 grammar cover
 1. b (からといって: "just because…, doesn't mean…", followed by a criticism)
 2. b (心配のあまり: so worried that…)
 3. b (過ぎない: is nothing more than)
-4. c (ほかならない: is none other than, a positive judgment)
+4. c (ほかならない: is nothing other than, stressing that this is exactly the reason)
 5. b (につれて: one change follows another)
 6. c (にしたがって: following the instructions)
 7. c (寂しげな目)
