@@ -42,7 +42,7 @@ module.exports = {
   grammarTabs: [
     { href: "{L}/", zh: "课程学习", en: "Lessons" },
     { href: "{L}_grammar_list/", zh: "语法清单", en: "Checklist" },
-    { href: "{l}-cards/", zh: "语法记忆", en: "Memorize" },
+    { href: "{l}-cards/", zh: "背语法", en: "Memorize" },
     { href: "{l}-grammar-audio/", zh: "例句听读", en: "Listen & repeat" },
     { href: "jlpt-{l}-past-exam-grammar/", zh: "历年考点", en: "Past-test points" },
   ],

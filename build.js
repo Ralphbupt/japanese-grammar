@@ -105,7 +105,9 @@ const MODULES = [
   { tabs: () => NAV.wordTabs, home: "", zh: "单词学习", en: "words", q: "{l}-vocabulary", qzh: "词汇专项练习", qen: "Vocabulary questions" },
 ];
 const pageBuilt = (x, L) => /-grammar-audio$/.test(x) ? fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${L.toLowerCase()}.json`)) : /^N\d_grammar_list$/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", L, `${x}.md`)) : /^jlpt-/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", "guides", `${x}.md`)) : true;
+const CHECKLIST_LANG = {};   // checklistPage(): the parts of a 语法清单 page that are attributes, per language
 function moduleHead(id, lang, html) {
+  if (CHECKLIST_LANG[id]) { const c = CHECKLIST_LANG[id][lang.code === "en" ? "en" : "zh"]; html = html.replace("<!--gx-tool-->", () => c.tool).replace("<!--gx-names-->", () => c.names); }
   const en = lang.code === "en", base = SITE_PATH + lang.dir;
   const L = "N" + ((id.match(/^(?:jlpt-)?n([1-5])-/) || id.match(/^N([1-5])(?:_grammar_list)?$/) || [])[1] || "");
   if (L.length !== 2) return html;
@@ -4886,9 +4888,47 @@ ${AI_SCRIPT}
   // Under a level's checklist: the other two ways into the same points, folded (aileen, 2026-12-22: Phase 4.1; both were
   // on the level's lessons page, whose #by-function / #grammar-index still lead here). Three lists because they are
   // three data sets: the checklist's own items (ticks), POINT_TOPICS (N5 / N4), and the lessons' headings.
+  // A level's checklist as a tool page (aileen, 2026-12-22: Phase 4.2). Its article as rendered (H1, date line, intro, H2 +
+  // tick list per function) becomes: 全部语法 N 条 with 已掌握 n / N, search, filter and order, then one row per item —
+  // box | pattern | meaning | lesson. The inputs are taken over as they are (data-g / data-idx = the reader's ticks), the
+  // H2 ids too; the words stay in the .md. The level's one-line description, date, author and share go below the list.
+  const GRAMMAR_LIST_JS = fs.readFileSync(path.join(__dirname, "site", "grammar-list.js"), "utf-8").replace(/^\/\*[\s\S]*?\*\/\n/, "");
+  const checklistPage = (html, lesson) => {
+    const lv = lesson.level, die = (m) => { throw new Error(`${lesson.id}: ${m}`); };
+    const meta = (html.match(/<div class="lesson-meta">[\s\S]*?<\/div>/) || die("no date line"))[0].replace(/ · ⏱ (?:阅读约 \d+ 分钟|\d+ min read)/g, "");
+    const about = (html.match(/<div class="lang-(?:zh|en)"[^>]*>\s*<blockquote>[\s\S]*?<\/blockquote>\s*<\/div>/g) || []).map((x) => x.replace(/<\/?blockquote>\s*/g, "")).join("\n");
+    const cats = [...html.matchAll(/<h2 id="([^"]+)"[^>]*>([\s\S]*?)<\/h2>\s*<ul>([\s\S]*?)<\/ul>/g)];
+    const les = {}; let total = 0;
+    const row = (li) => {
+      const [, attrs, input, body, tail] = li.match(/^<li([^>]*)><label>(<input[^>]*>)([\s\S]*?)<\/label>([\s\S]*)<\/li>$/) || die(`row not understood: ${li.slice(0, 200)}`);
+      const href = (tail.match(/href="([^"]+)"/) || [])[1], ref = (input.match(/data-g="lesson(\d+)#(\d+)"/) || []);
+      const side = (c) => { const t = (body.match(new RegExp(`<span class="lang-${c}">([\\s\\S]*?)</span>\\s*(?=<span class="lang-|$)`)) || die(`no ${c} side: ${body}`))[1], i = t.indexOf("—"); if (i < 1) die(`no meaning: ${t}`); return [t.slice(0, i).trim(), t.slice(i + 1).trim()]; };
+      const z = side("zh"), e = side("en"), f = T2(z[0], e[0]);
+      total++; if (ref[1]) les[+ref[1]] = 1;
+      return `<li${attrs}${ref[1] ? ` data-r="${+ref[1]}.${ref[2]}"` : ""}><label class="gx-cb">${input}<span class="gx-vh">${T2("已掌握", "Learned: ")}${T2(z[0], e[0])}</span></label>${href ? `<a class="gx-f" lang="ja" href="${href}">${f}</a>` : `<span class="gx-f" lang="ja">${f}</span>`}<span class="gx-m">${T2(z[1], e[1])}</span>${href ? `<a class="gx-go" href="${href}">${ref[1] ? T2(`第 ${+ref[1]} 课`, `Lesson ${+ref[1]}`) : T2("查看讲解", "Read more")} →</a>` : ""}</li>`;
+    };
+    const list = cats.map(([, id, name, ul], i) => {
+      const lis = ul.match(/<li[\s\S]*?<\/li>/g) || [];
+      return `<section class="gx-s" id="gx-${i + 1}"><h2 id="${id}"><button type="button" aria-expanded="true" aria-controls="gx-${i + 1}-u"><span class="gx-i">${String(i + 1).padStart(2, "0")}</span><span class="gx-n">${name}</span><span class="gx-c">${T2(`${lis.length} 条`, String(lis.length))}</span></button></h2><ul class="gx-u" id="gx-${i + 1}-u">${lis.map(row).join("\n")}</ul></section>`;
+    }).join("\n");
+    if (total !== (html.match(/<input type="checkbox"|type="checkbox"/g) || []).length) die(`${total} rows made, not all tick boxes`);
+    const names = (en) => JSON.stringify(Object.fromEntries(Object.keys(les).map((n) => { const l = lessonPages.find((x) => x.id === `lesson${n.padStart(2, "0")}`) || die(`no lesson ${n}`); return [n, (en ? EN_TITLES[l.id] || l.jaTitle : l.jaTitle)]; }))).replace(/&/g, "&amp;").replace(/'/g, "&#39;");
+    const tool = (en) => `<form class="gx-tools" role="search"><div class="gx-sb"><input class="gx-q" type="search" enterkeyhint="search" autocomplete="off" aria-label="${en ? `Search ${lv} grammar` : `搜索 ${lv} 语法`}" placeholder="${en ? "Search a pattern or a meaning" : "搜索语法或中文含义"}"><button type="button" class="gx-clr" hidden aria-label="${en ? "Clear" : "清空搜索"}">×</button></div>
+<div class="gx-row"><div class="gx-fs" role="group" aria-label="${en ? "Show" : "显示"}">${[["all", "全部", "All"], ["no", "未掌握", "Not yet"], ["yes", "已掌握", "Learned"]].map(([f, a, b]) => `<button type="button" data-f="${f}" aria-pressed="${f === "all"}">${en ? b : a}</button>`).join("")}</div><select class="gx-ord" aria-label="${en ? "Order" : "排列方式"}"><option value="fn">${en ? "By function" : "按功能分类"}</option><option value="les">${en ? "By lesson" : "按课程顺序"}</option></select></div></form>`;
+    // attributes cannot carry both languages: writeLangPage() fills these two in
+    CHECKLIST_LANG[lesson.id] = { zh: { tool: tool(false), names: names(false) }, en: { tool: tool(true), names: names(true) } };
+    return `<div id="gx" data-lv="${lv}" data-l='<!--gx-names-->'><div class="gx-head"><h1>${T2(`${lv} 全部语法`, `All ${lv} grammar`)} <small>${T2(`${total} 条`, `${total} points`)}</small></h1><div class="checklist-progress gx-prog"><span class="progress-label">${T2("已掌握", "Learned")}</span><span class="progress-text" data-short>0 / ${total}</span><div class="progress-bar"><div class="progress-fill"></div></div></div></div>
+<!--gx-tool--><p class="gx-vh gx-live" aria-live="polite"></p>
+<div class="gx-list">${list}</div>
+<div class="gx-none" hidden><b></b><p></p><button type="button">${T2("清空搜索", "Clear search")}</button></div></div>
+<script>document.addEventListener("DOMContentLoaded",function(){${GRAMMAR_LIST_JS}});</script>
+${levelIndex(lv)}
+<div class="gx-foot">${about}
+${meta}</div>`;
+  };
   const levelIndex = (level) => {
     const lessons = lessonPages.filter((l) => l.level === level && /^lesson\d+/.test(l.id)), topics = POINT_TOPICS[level];
-    const fold = (id, zh, en, n, body) => `<details class="le-fold gl-fold" id="${id}"><summary><h2>${T2(zh, en)}</h2><span>${n}</span></summary>${body}</details>`;
+    const fold = (id, zh, en, n, body) => `<details class="le-fold gl-fold" id="${id}"><summary><h3>${T2(zh, en)}</h3><span>${n}</span></summary>${body}</details>`;
     const topicsHtml = !topics ? "" : `<p class="ov-topics-lead">${T2("同样的语法点，按“用来表达什么”归类；点一下跳到它在课里的位置。同一个语法点可能出现在两类里（比如 〜ために 既是目的也是意志）。", "The same grammar points, sorted by what they express; each one opens its place in a lesson. A point can appear under two headings.")}</p>
   <dl class="ov-topics">${topics.map((t) => `<div><dt>${T2(escT(t.zh), escT(t.en))}</dt><dd>${t.items.map(([label, ref]) => {
       const [id, k] = ref.split("#"), slug = k ? pointSlug(ref) : "";
@@ -4897,7 +4937,7 @@ ${AI_SCRIPT}
       return `<a href="${SITE}${id}/${k ? "#" + encodeURI(slug) : ""}" data-ov-topic>${text}<span class="ov-topic-n">${+id.replace("lesson", "")}</span></a>`;
     }).join("")}</dd></div>`).join("\n")}</dl>`;
     const rows = lessons.flatMap((l) => (l.cleanPoints || []).map((p, i) => `<tr><td><a href="${SITE}${l.id}/">${pointLabel(l, i)}</a></td><td>Lesson ${l.id.match(/\d+/)[0]}</td><td>${l.navTitle}</td></tr>`));
-    return `<div class="gl-more">${topics ? fold("by-function", `按功能查 ${level} 语法`, `${level} grammar by function`, T2(`${topics.length} 类`, `${topics.length} groups`), topicsHtml) : ""}${rows.length ? fold("grammar-index", `${level} 全部语法点速查表（按课次）`, `All ${level} grammar points, lesson by lesson`, T2(`${rows.length} 条`, `${rows.length} points`), `<div class="table-scroll"><table class="overview-table">
+    return `<div class="gl-more"><h2>${T2("更多查阅方式", "More ways to look things up")}</h2>${topics ? fold("by-function", `按功能查 ${level} 语法`, `${level} grammar by function`, T2(`${topics.length} 类`, `${topics.length} groups`), topicsHtml) : ""}${rows.length ? fold("grammar-index", `${level} 全部语法点速查表（按课次）`, `All ${level} grammar points, lesson by lesson`, T2(`${rows.length} 条`, `${rows.length} points`), `<div class="table-scroll"><table class="overview-table">
 <thead><tr><th scope="col">${T2("语法点", "Grammar point")}</th><th scope="col">${T2("课次", "Lesson")}</th><th scope="col">${T2("课题", "Topic")}</th></tr></thead>
 <tbody>${rows.join("\n")}</tbody>
 </table></div>`) : ""}</div>
@@ -5229,8 +5269,8 @@ ${sidebarMarkupHtml}
     ${prevHtml}
     ${nextHtml}
   </nav>`}
-  <article class="lesson active">${lsPage ? presentLesson(addQuizLinks(lsSplit.body, lesson.id, lessonLevel), lesson).replace(/(<h1 class="lesson-h1">[\s\S]*?<\/h1>)/, (m) => `<div class="ls-h">${m}${LS_BTN}</div>`) : presentLesson(addQuizLinks(lsSplit ? lsSplit.body : lesson.html, lesson.id, lessonLevel), lesson)}</article>${lsPage ? `<script>${fs.readFileSync(path.join(__dirname, "site", "lesson-toc.js"), "utf-8")}</script>` : ""}
-  ${/^N\d_grammar_list$/.test(lesson.id) ? levelIndex(lesson.level) : ""}${lsSplit ? lessonEnd(lesson, prevLesson, nextLesson, lsSplit) : `<nav class="prev-next" aria-label="lesson navigation">
+  <article class="lesson active">${/^N\d_grammar_list$/.test(lesson.id) ? checklistPage(lesson.html, lesson) : lsPage ? presentLesson(addQuizLinks(lsSplit.body, lesson.id, lessonLevel), lesson).replace(/(<h1 class="lesson-h1">[\s\S]*?<\/h1>)/, (m) => `<div class="ls-h">${m}${LS_BTN}</div>`) : presentLesson(addQuizLinks(lsSplit ? lsSplit.body : lesson.html, lesson.id, lessonLevel), lesson)}</article>${lsPage ? `<script>${fs.readFileSync(path.join(__dirname, "site", "lesson-toc.js"), "utf-8")}</script>` : ""}
+  ${lsSplit ? lessonEnd(lesson, prevLesson, nextLesson, lsSplit) : `<nav class="prev-next" aria-label="lesson navigation">
     ${prevHtml}
     ${nextHtml}
   </nav>
@@ -5280,7 +5320,7 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
     boxes.forEach(function(cb){ if (cb.checked) done++; });
     var pct = boxes.length ? Math.round(done / boxes.length * 100) : 0;
     bar.style.width = pct + '%';
-    text.textContent = done + ' / ' + boxes.length + ' (' + pct + '%)';
+    text.textContent = done + ' / ' + boxes.length + (text.hasAttribute('data-short') ? '' : ' (' + pct + '%)');
   }
   // A value is the time of the tick (ms; 1 before 2026-11-18), negative once
   // unticked, so sync.js can merge two devices' boxes by whichever was later.
@@ -5303,6 +5343,7 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
       cb.checked = on; cb.closest('li').classList.toggle('checked', on);
     });
     updateProgress();
+    document.dispatchEvent(new Event('gl-checks'));   // site/grammar-list.js
   }
   boxes.forEach(function(cb){
     cb.addEventListener('change', function(){
@@ -8098,7 +8139,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       const en = lang.code === "en", v = langVariant("my-grammar", lang), m = mgMeta[lang.code];
       writeLangPage("my-grammar", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${mgCss}${switcher("my-grammar", en)}<p class="gh-sub gh-sub-go"><a id="mg-cards" data-nav="learn_link" href="${SITE_PATH}n5-cards/">${en ? "Memorize grammar" : "前往语法记忆"} →</a></p><script>(function(){var a=document.getElementById('mg-cards');function f(){var l;try{l=localStorage.getItem('jp_sb_lv')}catch(e){}if(/^N[1-5]$/.test(l||''))a.href=a.href.replace(/n[1-5]-cards/,l.toLowerCase()+'-cards')}f();window.addEventListener('jp-lv',f)})();</script><div id="mg-app" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-qrefs="${qrefsSrc}"><p class="mg-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}my-grammar.js?v=${mgHash}" defer></script>`,
+        body: `${wbCss}${mgCss}${switcher("my-grammar", en)}<p class="gh-sub gh-sub-go"><a id="mg-cards" data-nav="learn_link" href="${SITE_PATH}n5-cards/">${en ? "Memorize grammar" : "去背语法"} →</a></p><script>(function(){var a=document.getElementById('mg-cards');function f(){var l;try{l=localStorage.getItem('jp_sb_lv')}catch(e){}if(/^N[1-5]$/.test(l||''))a.href=a.href.replace(/n[1-5]-cards/,l.toLowerCase()+'-cards')}f();window.addEventListener('jp-lv',f)})();</script><div id="mg-app" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-qrefs="${qrefsSrc}"><p class="mg-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}my-grammar.js?v=${mgHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
@@ -9661,8 +9702,6 @@ a.le-next { display: block; max-width: none; text-align: left; margin: 0; paddin
 .gotit-add::before { content: "＋ "; }
 .gotit-share::before { content: none; }
 .gotit-add[aria-pressed="true"]::before { content: "✓ "; }
-.gl-go { text-decoration: none; color: var(--text-muted); font-size: .9em; padding: 0 .25rem; }
-.gl-go:hover { color: var(--ui); }
 .gotit[aria-pressed="true"] { background: var(--ui); color: var(--ui-on); border-color: var(--ui); }
 .gotit[aria-pressed="true"]::before { content: "✓ "; }
 td .gotit { margin: 0; padding: .1rem .45rem; }
@@ -9766,10 +9805,67 @@ html:has(#content.gram) { scrollbar-gutter: stable; }
 .gh-tabs.more-r { -webkit-mask-image: linear-gradient(to left, transparent, #000 2.6rem); mask-image: linear-gradient(to left, transparent, #000 2.6rem); }
 .gh-tabs.more-l { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.6rem); mask-image: linear-gradient(to right, transparent, #000 2.6rem); }
 .gh-tabs.more-l.more-r { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.6rem calc(100% - 2.6rem), transparent); mask-image: linear-gradient(to right, transparent, #000 2.6rem calc(100% - 2.6rem), transparent); }
-.gl-more { margin: 2rem 0 1.5rem; border-top: 1px solid var(--border); }
+.gl-more { margin: 2.6rem 0 1.5rem; }
+#content .gl-more > h2 { margin: 0; padding: 0 0 .6rem; border: 0; border-bottom: 1px solid var(--border); background: none; font-size: 1.1rem; line-height: 1.5; }
+/* 语法清单 (checklistPage(), site/grammar-list.js) */
+.gx-vh { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.gx-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1.2rem; margin: 0 0 .8rem; }
+#content.gram .gx-head h1 { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--heading, var(--text)); }
+.gx-head small { margin-left: .4rem; font-size: .88rem; font-weight: 400; color: var(--text-muted); }
+.checklist-progress.gx-prog { flex: none; gap: .5rem; margin: 0; padding: 0; border: 0; background: none; font-size: .88rem; }
+.gx-prog .progress-text { min-width: 0; color: var(--text); font-variant-numeric: tabular-nums; }
+.gx-prog .progress-bar { flex: none; width: 5.5rem; height: 4px; }
+.gx-tools { margin: 0 0 .4rem; }
+.gx-sb { position: relative; }
+.gx-q { width: 100%; box-sizing: border-box; min-height: 2.5rem; padding: .45rem 2.6rem .45rem .9rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; font-size: max(16px, .92rem); -webkit-appearance: none; appearance: none; }
+.gx-q::-webkit-search-cancel-button { display: none; }
+.gx-q:focus-visible { outline: 2px solid var(--ui); outline-offset: -1px; }
+.gx-clr { position: absolute; right: .2rem; top: 0; bottom: 0; width: 2.3rem; border: 0; background: none; color: var(--text-muted); font-size: 1.25rem; line-height: 1; cursor: pointer; }
+.gx-clr[hidden], .gx-none[hidden], .gx-none button[hidden], .gx-s[hidden], .gx-u[hidden], .gx-u li[hidden] { display: none !important; }
+.gx-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin: .7rem 0 0; }
+.gx-fs { display: flex; gap: .15rem; }
+.gx-fs button { padding: .3rem .75rem; border: 0; border-radius: 999px; background: none; color: var(--text-muted); font: inherit; font-size: .88rem; cursor: pointer; }
+.gx-fs button:hover { color: var(--ui); }
+.gx-fs button[aria-pressed="true"] { background: var(--ui-soft); color: var(--ui); font-weight: 600; }
+.gx-ord { padding: .3rem .5rem; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; font-size: .88rem; cursor: pointer; }
+#content .gx-s > h2 { margin: 0; padding: 0; border: 0; background: none; font-size: 1rem; line-height: 1.5; }
+.gx-s > h2 button { display: flex; align-items: baseline; gap: .6rem; width: 100%; padding: 1.15rem .3rem .55rem; border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--text-strong, var(--text)); font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+.gx-s > h2 button::after { content: ""; align-self: center; flex: none; width: .42rem; height: .42rem; margin: .2rem .4rem 0 auto; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(-135deg); }
+.gx-s > h2 button[aria-expanded="false"]::after { transform: translateY(-.2rem) rotate(45deg); }
+.gx-s > h2 button:hover .gx-n { color: var(--ui); }
+.gx-s > h2 button:focus-visible, .gx-fs button:focus-visible, .gx-ord:focus-visible { outline: 2px solid var(--ui); outline-offset: -2px; }
+.gx-i { flex: none; color: var(--text-muted); font-size: .82rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.gx-c { flex: none; color: var(--text-muted); font-size: .82rem; font-weight: 400; }
+#content .gx-u { list-style: none; margin: 0; padding: 0; }
+#content .gx-u li { display: grid; grid-template-columns: 2.4rem minmax(0, 5fr) minmax(0, 6fr) auto; align-items: baseline; gap: 0 .8rem; margin: 0; padding: .5rem .3rem .5rem 0; border-radius: 0; border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent); line-height: 1.7; text-decoration: none; color: var(--text); }
+#content .gx-u li > .gx-cb { position: relative; display: flex; align-self: stretch; align-items: center; justify-content: center; margin: -.5rem 0; cursor: pointer; }
+.gx-cb input { margin: 0; }
+.gx-f { min-width: 0; color: var(--text-strong, var(--text)); font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+a.gx-f:hover { color: var(--ui); text-decoration: underline; }
+.gx-m { min-width: 0; font-size: .95rem; overflow-wrap: anywhere; }
+.gx-go { font-size: .88rem; color: var(--ui); text-decoration: none; white-space: nowrap; }
+.gx-go:hover { text-decoration: underline; }
+.gx-none { padding: 2.2rem 1rem; text-align: center; }
+.gx-none b { font-weight: 600; }
+.gx-none p { margin: .3rem 0 0; font-size: .92rem; color: var(--text-muted); }
+.gx-none button { margin-top: .9rem; padding: .35rem 1.1rem; border: 1px solid var(--ui); border-radius: 999px; background: none; color: var(--ui); font: inherit; font-size: .9rem; cursor: pointer; }
+.gx-foot { margin: 1.6rem 0 0; font-size: .88rem; color: var(--text-muted); }
+.gx-foot p { margin: 0 0 .5rem; }
+@media (max-width: 640px) {
+  #content .gx-u li { grid-template-columns: 2.75rem minmax(0, 1fr) auto; gap: 0 .5rem; padding: .55rem 0; }
+  #content .gx-u li > .gx-cb { grid-row: 1 / 3; margin: -.55rem 0; min-height: 2.75rem; }
+  .gx-m { grid-column: 2 / 4; grid-row: 2; font-size: .9rem; color: var(--text-muted); }
+  .gx-go { padding: .15rem 0 .15rem .6rem; }
+  .gx-row { gap: .4rem; margin-top: .55rem; }
+  .gx-fs { gap: 0; }
+  .gx-fs button { padding: .4rem .55rem; font-size: .85rem; white-space: nowrap; }
+  .gx-ord { max-width: 8rem; padding: .3rem .25rem; font-size: .85rem; }
+  .gx-prog .progress-bar { display: none; }
+}
+@media print { .gx-tools, .gl-more, .gx-foot .lesson-share, .gx-prog .progress-bar { display: none !important; } #content .gx-u li { padding: .15rem 0; break-inside: avoid; } }
 .gl-more .gl-fold { margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: none; box-shadow: none; }
 .gl-fold > summary > span { flex: none; }
-#content .gl-fold > summary h2 { margin: 0; padding: 0; border: 0; background: none; font-size: 1.02rem; line-height: 1.5; }
+#content .gl-fold > summary h3 { margin: 0; padding: 0; border: 0; background: none; font-size: 1.02rem; line-height: 1.5; }
 .ov-topics-lead { color: var(--text-muted); font-size: .9rem; margin: .4rem 0 1rem; }
 .ov-topics { margin: 0 0 2.5rem; }
 .ov-topics > div { display: grid; grid-template-columns: 11.5rem 1fr; gap: .2rem 1rem; padding: .7rem 0; border-top: 1px solid var(--border); }
