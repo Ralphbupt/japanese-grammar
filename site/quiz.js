@@ -192,7 +192,10 @@
     window.scrollTo(0, Math.max(0, app.offsetTop - gap));
   }
   function loadFail() { app.innerHTML = '<p class="q-muted">' + t('题目载入失败，刷新再试一次。', 'Couldn’t load the questions — try reloading.') + '</p>'; }
-  app.innerHTML = '<p class="q-muted q-loading">' + t('载入题目…', 'Loading questions…') + '</p>';
+  // Until the data is here: the grey shapes the page was built with (quizSkeleton() in build.js), or a line of text.
+  // A first visitor is about to get a question, everyone else this page's home (firstQ).
+  if (app.querySelector('.q-sk')) { if (firstQ(true) || /^#(start|lesson|ref|type|q)=|^#(today|review)$/.test(location.hash)) app.classList.add('sk-q'); }
+  else app.innerHTML = '<p class="q-muted q-loading">' + t('载入题目…', 'Loading questions…') + '</p>';
   // Runs at the end of this file, once every mode's state is set up.
   // /past/ (private past papers): the list of tests comes from the account API,
   // only for accounts on its list; every file address in it is signed and expires.
@@ -212,12 +215,12 @@
   // link starts today's set straight away instead of seeing the home — once a day (jp_ab_fq,
   // the key ab.js used, so it stays quiet). Painting the home first and switching a moment
   // later made the comments below jump into view (the page's whole layout shift).
-  function firstQ() {
+  function firstQ(ask) {   // ask: only say whether it would
     if (location.hash || /[?&]play=/.test(location.search) || S.session || PAST || MOCK || CARDS) return false;
     var lv = (location.pathname.match(/n([1-5])-/) || [])[1];
     if (Object.keys(S.answers || {}).some(function (id) { return !lv || id.indexOf('n' + lv + '-') === 0; })) return false;
     var today = new Date().toISOString().slice(0, 10);
-    try { if (localStorage.getItem('jp_ab_fq') === today) return false; localStorage.setItem('jp_ab_fq', today); } catch (e) { return false; }
+    try { if (localStorage.getItem('jp_ab_fq') === today) return false; if (ask) return true; localStorage.setItem('jp_ab_fq', today); } catch (e) { return false; }
     window.__jpFq = 1;
     document.body.classList.add('quiz-fq');
     return true;

@@ -7,13 +7,36 @@
 html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --q-bad: #ff6b81; --q-bad-bg: rgba(255,107,129,.12); }
 /* Room for the app until quiz.js has drawn it, so the text below doesn't
  * jump (practice CLS 0.49); about the height of the cards when drawn. */
-#quiz-app:empty, #quiz-app:has(> .q-loading) { min-height: 100vh; }
+#quiz-app:empty, #quiz-app:has(> :is(.q-loading, .q-sk)) { min-height: 100vh; }
 /* While the questions load, what follows the app (comments, footer) stays out: the app's final
    height is unknown, and those blocks jumping into view were the page's only layout shift. */
 #quiz-app:empty ~ #discuss, #quiz-app:empty ~ #quiz-feedback, #quiz-app:empty ~ .site-footer,
-#quiz-app:has(> .q-loading) ~ #discuss, #quiz-app:has(> .q-loading) ~ #quiz-feedback, #quiz-app:has(> .q-loading) ~ .site-footer { display: none; }
-#quiz-app[data-mode="cards"]:empty, #quiz-app[data-mode="cards"]:has(> .q-loading) { min-height: 20rem; }
-@media (max-width: 768px) { #quiz-app[data-mode="cards"]:empty, #quiz-app[data-mode="cards"]:has(> .q-loading) { min-height: 26rem; } }
+#quiz-app:has(> :is(.q-loading, .q-sk)) ~ #discuss, #quiz-app:has(> :is(.q-loading, .q-sk)) ~ #quiz-feedback, #quiz-app:has(> :is(.q-loading, .q-sk)) ~ .site-footer { display: none; }
+#quiz-app[data-mode="cards"]:empty, #quiz-app[data-mode="cards"]:has(> :is(.q-loading, .q-sk)) { min-height: 20rem; }
+@media (max-width: 768px) { #quiz-app[data-mode="cards"]:empty, #quiz-app[data-mode="cards"]:has(> :is(.q-loading, .q-sk)) { min-height: 26rem; } }
+
+/* Placeholders (quizSkeleton() in build.js): grey shapes the size of what is drawn in their place. They wait
+   .12 s before showing, so a page that is ready at once does not flash. */
+.q-sk { display: none; opacity: 0; animation: sk-in .2s .12s forwards; }
+.q-sk-cards, .q-sk-mock, #quiz-app:not(.sk-q) > .q-sk-home, #quiz-app.sk-q > .q-sk-q { display: block; }
+.q-sk i { display: block; border-radius: 8px; background: color-mix(in srgb, var(--text) 6%, transparent); animation: sk-dim 1.4s ease-in-out infinite alternate; }
+.q-sk .k-stats { width: min(16rem, 80%); height: 105px; margin: 0 auto 17px; }
+.q-sk .k-bar { width: min(26rem, 100%); height: 6px; margin: 0 auto 21px; }
+.q-sk .k-btn { height: 62px; margin-bottom: 14px; }
+.q-sk .k-line { width: 9rem; height: 20px; margin: 7px 0 29px; }
+.q-sk .k-row { height: 63px; }
+.q-sk .k-h { width: 8rem; height: 24px; margin: 6px 0 20px; }
+.q-sk .k-day { height: 112px; margin-bottom: 40px; border-radius: 12px; }
+.q-sk .k-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
+.q-sk .k-tile { height: 144px; border-radius: 10px; }
+.q-sk .k-stem { height: 106px; margin: 0 0 24px; }
+.q-sk .k-opt { height: 70px; margin-bottom: 11px; border-radius: 10px; }
+.q-sk .k-set { height: 188px; margin-bottom: 16px; border-radius: 12px; }
+@media (max-width: 768px) { .q-sk .k-row { height: 99px; } .q-sk .k-stem { height: 148px; } .q-sk .k-set { height: 200px; margin-bottom: 12px; } .q-sk .k-day { height: 180px; } }
+@media (max-width: 600px) { .q-sk .k-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .q-sk .k-tile { height: 90px; } }
+@keyframes sk-in { to { opacity: 1; } }
+@keyframes sk-dim { to { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { .q-sk, .q-sk i { animation-duration: .01s; animation-iteration-count: 1; } .q-sk i { animation: none; } }
 
 #quiz-app { margin: 1.5rem 0 2rem; }
 #quiz-app h2 { font-size: var(--text-lg); margin: 0 0 .6rem; border: 0; padding: 0; }

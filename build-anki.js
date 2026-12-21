@@ -738,7 +738,7 @@ body.lang-en div.lang-en, body.lang-en p.lang-en, body.lang-en li.lang-en, body.
 <body>
 <main class="container">
   <nav class="breadcrumb">
-    <a href="${SITE}">日语语法笔记</a> ›
+    <a href="/"><span class="lang-zh">首页</span><span class="lang-en">Home</span></a> /
     <span class="lang-zh">Anki 卡组</span><span class="lang-en">Anki Decks</span>
   </nav>
     <h1><span class="lang-zh">日语语法 Anki 卡组下载</span><span class="lang-en">Japanese Grammar Anki Decks</span></h1>
@@ -802,7 +802,7 @@ ${cardCellsEn}
   </ul>
 
   <p style="margin-top:3rem;text-align:center;">
-    <a href="${SITE}"><span class="lang-zh">← 返回 jpnotes.dev</span><span class="lang-en">← Back to jpnotes.dev</span></a>
+    <a href="/"><span class="lang-zh">← 返回 jpnotes.dev</span><span class="lang-en">← Back to jpnotes.dev</span></a>
   </p>
 </main>
 

@@ -109,14 +109,14 @@ function grammarHead(id, lang, html) {
   const has = (x) => /-grammar-audio$/.test(x) ? fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${L.toLowerCase()}.json`)) : /^jlpt-/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", "guides", `${x}.md`)) : true;
   const mod = en ? `${L} grammar` : `${L} 语法学习`, over = `${base}${L}/`;
   const head = `<nav class="breadcrumb" aria-label="breadcrumb">
-    <a href="${SITE_PATH}${lang.dir}">${en ? "Home" : "首页"}</a><span class="sep">/</span><span>${en ? "Learn" : "系统学习"}</span><span class="sep">/</span>${id === L ? `<span>${mod}</span>` : `<a href="${over}">${mod}</a>`}<span class="sep">/</span><span class="breadcrumb-current">${en ? cur.en : cur.zh}</span>
+    ${HOME_CRUMB(en)}<span class="sep">/</span><span>${en ? "Learn" : "系统学习"}</span><span class="sep">/</span>${id === L ? `<span>${mod}</span>` : `<a href="${over}">${mod}</a>`}<span class="sep">/</span><span class="breadcrumb-current">${en ? cur.en : cur.zh}</span>
   </nav>
   <div class="gh"><p class="gh-t">${mod}</p><a class="gh-q" data-nav="drill_link" href="${base}${L.toLowerCase()}-grammar/#home">${en ? "Grammar questions" : "语法专项练习"} →</a></div>
   <nav class="sk-tabs gh-tabs" aria-label="${mod}">${tabs.filter((t) => has(t.id)).map((t) => `<a data-nav="tab" href="${base}${t.id}/"${t === cur ? ' aria-current="page"' : ""}>${en ? t.en : t.zh}</a>`).join("")}</nav>`;
   const a = html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")), b = html.indexOf("</nav>", a);
   if (a < 0) throw new Error(`grammarHead: no breadcrumb on ${id}`);
   html = html.slice(0, a) + head + html.slice(b + 6);
-  html = html.replace('<main id="content"', '<main id="content" class="gram"');
+  html = html.replace('<main id="content"', `<main id="content" class="gram${id === L ? " gram-ov" : ""}"`);
   // previous / next led to its neighbours among the guides
   html = html.replace(/\s*<nav class="prev-next[^>]*>.*?<\/nav>/gs, "");
   let row = "";
@@ -127,6 +127,45 @@ function grammarHead(id, lang, html) {
     html = html.slice(0, at) + `<nav class="gh-more" aria-label="${en ? `More for ${L}` : `${L} 其他内容`}"><p class="quiz-nav">${row}</p></nav>\n  ` + html.slice(at);
   }
   return html;
+}
+// The breadcrumb of every page (aileen, 2026-12-22), named and nested like the sidebar's rows (nav-config.js):
+// 首页 / 系统学习 / N5 语法学习 / 第 2 课. A page that is a row ends in the row's name; one that belongs to a row
+// (own, the lessons) stands under it with its own short name; a guide stands under its group. Other pages: 首页 / name.
+// What stands in #quiz-app until its data is there: grey shapes the size of what comes (site/quiz.css .q-sk).
+// A practice page shows a first visitor a question, everyone else its home: quiz.js's rule (firstQ), told by one line.
+function quizSkeleton(attrs) {
+  const mode = (attrs.match(/data-mode="([a-z]+)"/) || [])[1] || "practice", i = (c) => `<i class="${c}"></i>`;
+  if (/data-past=/.test(attrs)) return "";
+  const wrap = (k, x) => `<div class="q-sk q-sk-${k}" aria-hidden="true">${x}</div>`;
+  if (mode === "cards") return wrap("cards", i("k-stats") + i("k-bar") + i("k-btn") + i("k-line") + i("k-row"));
+  if (mode === "mock") return wrap("mock", i("k-set").repeat(3));
+  if (mode !== "practice") return "";
+  return wrap("home", i("k-h") + i("k-day") + i("k-h") + `<div class="k-tiles">${i("k-tile").repeat(6)}</div>`) + wrap("q", i("k-line") + i("k-stem") + i("k-opt").repeat(4) + i("k-btn"));
+}
+const NAV_SEC = { mine: ["我的", "Mine"], learn: ["系统学习", "Learn"], drill: ["专项练习", "Practise"] };
+const HOME_CRUMB = (en) => `<a href="${SITE_PATH}">${en ? "Home" : "首页"}</a>`;
+function crumbs(id, lang, html) {
+  const en = lang.code === "en", base = SITE_PATH + lang.dir, sep = '<span class="sep">/</span>', T = (r) => (en ? r.en : r.zh);
+  const a = html.indexOf('<nav class="breadcrumb', html.indexOf("<main")), b = html.indexOf("</nav>", a);
+  if (a < 0 || html.indexOf("<main") < 0) return html;
+  const old = html.slice(a, b), last = old.slice(old.lastIndexOf('<span class="sep">') + 1).replace(/^.*?<\/span>/s, "").trim();
+  const name = /^<span[^>]*>[\s\S]*<\/span>$/.test(last) ? last.replace(/^<span[^>]*>/, "").replace(/<\/span>$/, "") : last;
+  const les = id.match(/^lesson(\d+)$/), L = les ? (old.match(/\/N([1-5])\//) || [])[1] : (id.match(/^(?:jlpt-)?n([1-5])-/) || id.match(/^N([1-5])(?:_|$)/) || [])[1];
+  let parts = null;
+  for (const [sec, rows] of [["mine", NAV.mine], ["learn", NAV.learn], ["drill", NAV.drill]]) for (const r of rows) {
+    if (parts || r.href.includes("#")) continue;
+    const f = (t) => (L ? sbFill(t, "N" + L) : t), main = f(r.href).slice(0, -1), lv = /\{l\}/i.test(r.href);
+    const own = (r.own || "").split(" ").filter(Boolean).map(f).includes(id) || (r.lessons && les && id !== "lesson00");
+    if (id !== main && !own) continue;
+    const row = (lv && L ? `N${L} ` : "") + (en && lv && L ? T(r).replace(/^Learn (.)/, (m, c) => c).replace(/^./, (c) => c.toLowerCase()) : T(r));
+    parts = [`<span>${NAV_SEC[sec][en ? 1 : 0]}</span>`];
+    if (id === main) parts.push(`<span class="breadcrumb-current">${row}</span>`);
+    else parts.push(lv && !L ? "" : `<a href="${base}${main}/">${row}</a>`, `<span class="breadcrumb-current">${les ? (en ? `Lesson ${+les[1]}` : `第 ${+les[1]} 课`) : name}</span>`);
+  }
+  const g = GUIDE_AT[id] && GUIDE_GROUPS.find((x) => x.id === GUIDE_AT[id].g);
+  if (!parts && g) parts = [`<a href="${base}guides/#${g.id}">${T(g)}</a>`, `<span class="breadcrumb-current">${name}</span>`];
+  if (!parts) parts = [`<span class="breadcrumb-current">${name}</span>`];
+  return html.slice(0, a) + old.match(/^<nav[^>]*>/)[0] + `\n    ${[HOME_CRUMB(en), ...parts.filter(Boolean)].join(sep)}\n  ` + html.slice(b);
 }
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
 // The guides by purpose (guide-groups.js): page id → { g: group, zh, en, n: place in the order }.
@@ -2125,7 +2164,9 @@ function writeLangPage(id, lang, html) {
       ? html.replace(/<meta charset="[^"]*">/i, (m) => `${m}\n${meta}`)
       : html.replace(/<head>/i, `<head>\n${meta}`);
   }
-  html = speakDev(id, lang, grammarHead(id, lang, skillTabs(id, lang, html)));
+  html = speakDev(id, lang, grammarHead(id, lang, skillTabs(id, lang, crumbs(id, lang, html))));
+  // Links inside the site carry no host: a preview copy (pre.jpnotes.dev, localhost) must not send its reader to the live site.
+  html = html.replace(new RegExp(`(<a\\b[^>]*?\\bhref=")${SITE.replace(/[.]/g, "\\.")}`, "g"), (m, pre) => pre + SITE_PATH);
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
   let out = ldGraph(iconize(html));
   if (id === "jlpt-test-tips") out = out.replace(/<\/body>/i, () => `<script>${fs.readFileSync(path.join(__dirname, "site", "tips-level.js"), "utf-8")}</script>\n</body>`);
@@ -2215,7 +2256,7 @@ function kanaFrame(html, lang, o) {
   // 6. the level: this page is the start of Japanese, whatever level the reader prepares for (the kicker only;
   // the sidebar's level is the reader's own and is not changed by this page)
   must(/<p class="lesson-kicker"><span class="lang-(?:zh|en)">[^<]*<\/span><\/p>/.test(html), "the kicker");
-  html = html.replace(/(<p class="lesson-kicker"><span class="lang-(?:zh|en)">)[^<]*/, (m, a) => a + T("日语基础 · N5 入门", "Japanese basics · N5 start"));
+  html = html.replace(/(<p class="lesson-kicker"><span class="lang-(?:zh|en)">)[^<]*/, (m, a) => a + T("日语基础", "Japanese basics"));
   // what comes after the article (related grammar, material) is lessonEnd()'s, as on every lesson (12-22)
   return html;
 }
@@ -4250,6 +4291,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   function setOpen(open) {
     sidebar.classList.toggle('collapsed', !open);
     document.body.classList.toggle('sidebar-collapsed', !open);
+    if (open && !sbSet) placeScroll();   // closed at load: placed when first opened
     document.documentElement.classList.toggle('sb-lock', open && phone.matches);
   }
   function closeDrawer() {
@@ -4369,17 +4411,25 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     }, { passive: true });
   }
 
-  // Center the active item so the user lands on their place in a long list.
-  if (item) {
-    var scroll = sidebar.querySelector('.nav-scroll');
-    if (scroll) {
-      (function centerItem() {
-        var navH = scroll.clientHeight;
-        if (navH <= 0) { requestAnimationFrame(centerItem); return; }
-        var top = item.getBoundingClientRect().top - scroll.getBoundingClientRect().top + scroll.scrollTop;
-        scroll.scrollTop = Math.max(0, top - navH * 0.4 + item.offsetHeight / 2);
-      })();
+  // The list stays where it was from page to page (this tab only, jp_sb_y); it moves only when the lit row is
+  // out of sight, and then just far enough to show it (aileen, 2026-12-22). Saved while scrolling, not on
+  // leaving: a page prepared ahead (prerender) reads it before this one is left.
+  var sbScroll = sidebar.querySelector('.nav-scroll'), sbSet = false;
+  function placeScroll() {
+    if (!sbScroll || !sbScroll.clientHeight) return;
+    var y = null, on = null, h = sbScroll.clientHeight;
+    try { y = sessionStorage.getItem('jp_sb_y'); } catch (e) {}
+    if (y !== null) sbScroll.scrollTop = +y || 0;
+    sidebar.querySelectorAll('.sb-k.on, .sb-home.on, .sb-top.on, .sb-link.active').forEach(function (e) { if (!on && e.getClientRects().length) on = e; });
+    if (on) {
+      var t = on.getBoundingClientRect().top - sbScroll.getBoundingClientRect().top, b = t + on.offsetHeight;
+      if (t < 8) sbScroll.scrollTop += t - 8; else if (b > h - 8) sbScroll.scrollTop += b - h + 8;
     }
+    sbSet = true;
+  }
+  if (sbScroll) {
+    placeScroll();
+    sbScroll.addEventListener('scroll', function () { if (sbSet) try { sessionStorage.setItem('jp_sb_y', Math.round(sbScroll.scrollTop)); } catch (e) {} }, { passive: true });
   }
 })();
 ${TTS_JS}
@@ -5267,17 +5317,24 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
   function save(c) { try { localStorage.setItem(K, JSON.stringify(c)); } catch (e) {} }
   var sum = document.getElementById('gotit-sum'), hide = false;
   try { hide = localStorage.getItem('jp_gm_hide') === '1'; } catch (e) {}
+  function others(b) {
+    var e = b.closest('.table-scroll') || b.closest('table');
+    while (e && e.tagName !== 'H2') e = e.previousElementSibling;
+    return !!e && /^(其他考点|Other Test Points)/.test(e.textContent.trim());
+  }
   function summary() {
     if (!sum) return;
-    var all = 0, done = 0, hi = 0, hiDone = 0;
+    // the text above counts the grammar; the last table (其他考点: particles, conjunctions …) is counted apart
+    var all = 0, done = 0, hi = 0, hiDone = 0, ot = 0, otDone = 0;
     btns.forEach(function (b) {
       var on = b.getAttribute('aria-pressed') === 'true', n = +b.getAttribute('data-n') || 0;
+      if (others(b)) { ot++; if (on) otDone++; return; }
       all++; if (on) done++;
       if (n >= 3) { hi++; if (on) hiDone++; }
     });
     sum.innerHTML = '<span class="gotit-sum-t">' + (zh
-        ? '已掌握 <b>' + done + '</b> / ' + all + (hi ? ' · 考过 3 次以上的 <b>' + hiDone + '</b> / ' + hi : '')
-        : 'Got <b>' + done + '</b> of ' + all + (hi ? ' · tested 3+ times: <b>' + hiDone + '</b> of ' + hi : '')) +
+        ? '已掌握语法 <b>' + done + '</b> / ' + all + (hi ? '（其中考过 3 次以上的 <b>' + hiDone + '</b> / ' + hi + '）' : '') + (ot ? ' · 其他考点 <b>' + otDone + '</b> / ' + ot : '')
+        : 'Grammar: got <b>' + done + '</b> of ' + all + (hi ? ' (tested 3+ times: <b>' + hiDone + '</b> of ' + hi + ')' : '') + (ot ? ' · other points: <b>' + otDone + '</b> of ' + ot : '')) +
       '</span><button type="button" class="gotit-hide" aria-pressed="' + hide + '">' + (zh ? '只看没掌握的' : 'Hide the ones I know') + '</button>';
     document.documentElement.classList.toggle('gotit-hiding', hide);
   }
@@ -6475,7 +6532,7 @@ ${sidebarMarkupHtml}
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span>${level ? `<a href="${SITE_PATH}${level}/">${level}</a><span class="sep">›</span>` : ""}<span>${m.crumb}</span>
   </nav>
   <header class="quiz-head"><h1>${m.h1}</h1><p>${m.lead}</p><p class="quiz-nav">${m.nav}</p></header>
-  ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}></div>`}${m.about || ""}${m.more ? `<p class="quiz-more">${m.more}</p>` : ""}
+  ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}>${quizSkeleton(appAttrs)}</div>`}${m.about || ""}${m.more ? `<p class="quiz-more">${m.more}</p>` : ""}
   ${appAttrs === null || NO_COMMENTS.has(lv.id) ? "" : quizByline(lang.htmlLang === "en")}${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>${NOTES_SRC && !NO_COMMENTS.has(lv.id) ? dsLatestHtml() : ""}
   ${siteFooterHtml}
 </main>
@@ -9721,7 +9778,11 @@ html:has(#content.gram) { scrollbar-gutter: stable; }
 .sk-tabs.gh-tabs a:hover { background: none; color: var(--ui); }
 .sk-tabs.gh-tabs a[aria-current] { background: none; color: var(--ui); font-weight: 700; border-bottom-color: var(--ui); }
 .sk-tabs.gh-tabs a:focus-visible { outline: 2px solid var(--ui); outline-offset: -2px; }
-#content.gram h1 { font-size: 1.3rem; line-height: 1.5; margin: 0 0 .5rem; padding: 0; border: 0; }
+#content.gram h1 { font-size: 1.05rem; font-weight: 600; line-height: 1.5; margin: 0 0 .3rem; padding: 0; border: 0; color: var(--text); }
+#content.gram-ov h1 { font-size: .92rem; font-weight: 400; color: var(--text-muted); }   /* the lessons' tab: a line of figures over 分课目录 */
+#content.gram .lesson-meta { margin-top: .3rem; }
+#content.gram .quiz-head { margin-bottom: 1rem; }
+#content.gram .quiz-head > p, #content.gram .seo-lead p { margin: 0; font-size: .92rem; color: var(--text-muted); }
 .quiz-head .gh-back { margin-top: .5rem; font-size: .92rem; }
 .gh-back a { color: var(--ui); text-decoration: none; }
 .gh-more { margin: 2.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--border); }
