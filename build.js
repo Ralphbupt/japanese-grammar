@@ -98,8 +98,10 @@ function skillTabs(id, lang, html) {
 // tabs — the same on all its pages at every level (a level gets the tabs whose page is built). The page's own H1
 // stays below it as the title of its content; its row of links to other pages moves to the end. The questions' own
 // page (/n5-grammar/, /n5-vocabulary/) has no tabs, only a link back to the module.
+// `flat` (语法学习; aileen, 2026-12-22: Phase 4.1): its tabs are one level, so the breadcrumb of all of them ends at the
+// module — the current tab says the rest — and the first tab's page has the module's name as its H1.
 const MODULES = [
-  { tabs: () => NAV.grammarTabs, sub: NAV.grammarSub, home: "{L}/", zh: "语法学习", en: "grammar", q: "{l}-grammar", qzh: "语法专项练习", qen: "Grammar questions" },
+  { tabs: () => NAV.grammarTabs, sub: NAV.grammarSub, flat: true, home: "{L}/", zh: "语法学习", en: "grammar", q: "{l}-grammar", qzh: "语法专项练习", qen: "Grammar questions" },
   { tabs: () => NAV.wordTabs, home: "", zh: "单词学习", en: "words", q: "{l}-vocabulary", qzh: "词汇专项练习", qen: "Vocabulary questions" },
 ];
 const pageBuilt = (x, L) => /-grammar-audio$/.test(x) ? fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${L.toLowerCase()}.json`)) : /^N\d_grammar_list$/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", L, `${x}.md`)) : /^jlpt-/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", "guides", `${x}.md`)) : true;
@@ -116,18 +118,19 @@ function moduleHead(id, lang, html) {
   const subs = (M.sub || []).map((x) => ({ ...x, id: sbFill(x.href, L).slice(0, -1), up: sbFill(x.under, L) })).filter((x) => pageBuilt(x.id, L));
   const sub = subs.find((x) => x.id === id), down = sub ? [] : subs.filter((x) => x.up.slice(0, -1) === id);
   const mine = tabs.filter((t) => t.id === (sub ? sub.up.slice(0, -1) : id)), views = mine.length > 1, cur = mine[0], first = cur === tabs[0] && !views && !sub;
+  const end = M.flat && !sub ? `<span class="breadcrumb-current">${mod}</span>` : "";
   const last = sub ? `<a href="${base}${sub.up}">${en ? cur.en : cur.zh}</a><span class="sep">/</span><span class="breadcrumb-current">${en ? sub.en : sub.zh}</span>` : mine.map((t) => `<span class="breadcrumb-current"${views ? ` data-wv="${t.v}"` : ""}>${en ? t.en : t.zh}</span>`).join("");
   const head = `<nav class="breadcrumb" aria-label="breadcrumb">
-    ${HOME_CRUMB(en)}<span class="sep">/</span><span>${en ? "Learn" : "系统学习"}</span><span class="sep">/</span>${first && M.home ? `<span>${mod}</span>` : `<a href="${home}">${mod}</a>`}<span class="sep">/</span>${last}
+    ${HOME_CRUMB(en)}<span class="sep">/</span><span>${en ? "Learn" : "系统学习"}</span><span class="sep">/</span>${end || `${first && M.home ? `<span>${mod}</span>` : `<a href="${home}">${mod}</a>`}<span class="sep">/</span>${last}`}
   </nav>
-  <div class="gh"><p class="gh-t">${mod}</p><a class="gh-q" data-nav="drill_link" href="${base}${qid}/#home">${en ? M.qen : M.qzh} →</a></div>
-  <nav class="sk-tabs gh-tabs" aria-label="${mod}">${tabs.filter((t) => pageBuilt(t.id, L)).map((t) => `<a data-nav="tab"${views && t.v ? ` data-v="${t.v}"` : ""} href="${base}${t.url}"${t === cur ? ' aria-current="page"' : ""}>${en ? t.en : t.zh}</a>`).join("")}</nav>${views ? `<script>${WORD_VIEW_JS}</script>` : ""}${sub ? `
+  <div class="gh">${id === L ? `<h1 class="gh-t">${mod}</h1>` : `<p class="gh-t">${mod}</p>`}<a class="gh-q" data-nav="drill_link" href="${base}${qid}/#home">${en ? M.qen : M.qzh} →</a></div>
+  <nav class="sk-tabs gh-tabs"${M.flat ? " data-fade" : ""} aria-label="${mod}">${tabs.filter((t) => pageBuilt(t.id, L)).map((t) => `<a data-nav="tab"${views && t.v ? ` data-v="${t.v}"` : ""} href="${base}${t.url}"${t === cur ? ' aria-current="page"' : ""}>${en ? t.en : t.zh}</a>`).join("")}</nav>${views ? `<script>${WORD_VIEW_JS}</script>` : ""}${sub ? `
   <p class="gh-sub"><a data-nav="tab" href="${base}${sub.up}">← ${en ? sub.backEn : sub.backZh}</a></p>` : down.map((x) => `
   <p class="gh-sub gh-sub-go"><a data-nav="tab" href="${base}${x.id}/">${en ? x.goEn : x.goZh} →</a></p>`).join("")}`;
   const a = html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")), b = html.indexOf("</nav>", a);
   if (a < 0) throw new Error(`moduleHead: no breadcrumb on ${id}`);
   html = html.slice(0, a) + head + html.slice(b + 6);
-  html = html.replace('<main id="content"', `<main id="content" class="gram${id === L ? " gram-ov" : ""}"`);
+  html = html.replace('<main id="content"', `<main id="content" class="gram"`);
   // previous / next led to its neighbours among the guides
   html = html.replace(/\s*<nav class="prev-next[^>]*>.*?<\/nav>/gs, "");
   let row = "";
@@ -494,62 +497,20 @@ const APP_PREFS_JS = `(function(){
   if (!forced) document.documentElement.lang = isEn ? 'en' : 'zh-CN';
 })();`;
 
-// Progress card on the home page and the level overviews: where the reader
-// left off, how many missed questions are due, the streak and the days to the
-// exam — all from quiz.js's localStorage jp_quiz_v1 (no request). Runs inline
-// right after its empty <div>, before first paint; a first-time visitor (no
-// jp_quiz_v1) gets nothing, so nothing moves. data-level limits it to one
-// level; data-pages lists the practice pages that exist ("n3-reading" …).
-const JLPT_EXAM_DATE = [2026, 12, 6];
-const PROGRESS_JS = `(function(){
-  var el = document.getElementById('jp-progress'), S;
-  try { S = JSON.parse(localStorage.getItem('jp_quiz_v1')); } catch (e) {}
-  if (!el || !S || S.v !== 1) return;
-  var only = el.getAttribute('data-level'), pages = ' ' + el.getAttribute('data-pages') + ' ';
-  var fl = document.documentElement.getAttribute('data-force-lang'), base = fl === 'zh' ? '${SITE_PATH}zh/' : '${SITE_PATH}';
-  var now = Date.now() / 1000, last = null, lt = 0, A = S.answers || {}, M = S.mock || {};
-  var lvOf = function (id) { var m = /^n([1-5])-/.exec(id); return m ? 'N' + m[1] : null; };
-  for (var id in A) {
-    var a = A[id], x = a && a[a.length - 1], l = lvOf(id);
-    if (l && (!only || l === only) && x && x.t > lt) { lt = x.t; last = id; }
-  }
-  for (var k in M) {
-    var c = M[k] && M[k].current, l2 = lvOf(k);
-    if (c && c.start && l2 && (!only || l2 === only) && c.start / 1000 > lt && now - c.start / 1000 < 7 * 86400) { lt = c.start / 1000; last = k; }
-  }
-  if (!last) return;
-  var lv = lvOf(last), lo = lv.toLowerCase();
-  var kind = /-m(ock-)?\\d+(-|$)/.test(last) ? 'mock-test' : /-ck-/.test(last) ? 'listening' : /-mg-/.test(last) ? 'vocabulary' : /-dk-/.test(last) ? 'reading' : 'practice';
-  if (pages.indexOf(' ' + lo + '-' + kind + ' ') < 0) kind = 'practice';
-  var names = { practice: ['练习', 'practice'], listening: ['听力', 'listening'], reading: ['阅读', 'reading'], vocabulary: ['词汇', 'vocabulary'], 'mock-test': ['模拟题', 'mock test'] }[kind];
-  var due = 0, R = S.review || {};
-  for (var r in R) if (lvOf(r) === lv && R[r] && R[r].due <= now) due++;
-  var day = function (d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); };
-  var streak = 0, d = new Date(), D = S.days || {};
-  if (!D[day(d)]) d.setDate(d.getDate() - 1);
-  while (D[day(d)]) { streak++; d.setDate(d.getDate() - 1); }
-  var t0 = new Date(); t0.setHours(0, 0, 0, 0);
-  var left = Math.round((new Date(${JLPT_EXAM_DATE[0]}, ${JLPT_EXAM_DATE[1] - 1}, ${JLPT_EXAM_DATE[2]}) - t0) / 864e5);
-  var b = function (zh, en) { return fl ? (fl === 'zh' ? zh : en) : '<span class="lang-zh">' + zh + '</span><span class="lang-en">' + en + '</span>'; };
-  // A level overview is the grammar course's page: its first entry is the lesson to go on with (jp_last_lesson,
-  // written by lesson pages) or the level's first lesson; the questions answered last come after it, named as
-  // practice (2026-12-19: the card said 继续 N2 词汇 at the top of the lesson list).
-  var first = el.getAttribute('data-first'), L = null, h = '';
+// 继续第 N 课 beside 课程目录 on a level's lessons page (aileen, 2026-12-22: Phase 4.1): the lesson last read (jp_last_lesson,
+// written by lesson pages; this browser only) at the point reached, the next one when it was read to its end; hidden
+// when nothing was read at this level, or its last lesson is done.
+const goOnHtml = (level, ids) => `<a class="gh-go" id="gh-go" data-nav="continue" data-ids="${ids.join(" ")}" href="${SITE_PATH}${level}/" hidden><span class="lang-zh">继续第 <span data-n></span> 课 →</span><span class="lang-en">Continue lesson <span data-n></span> →</span></a><script>(function(){
+  var a = document.getElementById('gh-go'), ids = a.getAttribute('data-ids').split(' '), L;
   try { L = JSON.parse(localStorage.getItem('jp_last_lesson')); } catch (e) {}
-  var num = function (id) { return parseInt(String(id).replace(/\\D/g, ''), 10); };
-  if (first) {
-    var to = L && L.lv === only && /^lesson\\d+$/.test(L.id || '') ? (L.done && L.nx && /^lesson\\d+$/.test(L.nx.id || '') ? L.nx : L) : null;
-    h += to ? '<a class="jp-prog-go" href="' + base + to.id + '/' + (to === L && L.h ? '#' + encodeURIComponent(L.h) : '') + '">' + b('继续第 ' + num(to.id) + ' 课 →', 'Continue lesson ' + num(to.id) + ' →') + '</a>'
-      : '<a class="jp-prog-go" href="' + base + first + '/">' + b('从第 ' + num(first) + ' 课开始 →', 'Start with lesson ' + num(first) + ' →') + '</a>';
-    h += '<a href="' + base + lo + '-' + kind + '/">' + b('接着做题：' + lv + ' ' + names[0], 'Practice: ' + lv + ' ' + names[1]) + '</a>';
-  } else h += '<a class="jp-prog-go" href="' + base + lo + '-' + kind + '/">' + b('继续 ' + lv + ' ' + names[0] + ' →', 'Continue ' + lv + ' ' + names[1] + ' →') + '</a>';
-  if (due) h += '<a href="' + base + 'review/">' + b(due + ' 道错题待复习', due + ' to review') + '</a>';
-  if (streak > 1) h += '<span>' + b('连续 ' + streak + ' 天', streak + '-day streak') + '</span>';
-  if (left >= 0 && left <= 150) h += '<span>' + (left ? b('距 ${JLPT_EXAM_DATE[1]} 月 ${JLPT_EXAM_DATE[2]} 日考试 ' + left + ' 天', left + ' days to the ' + '${["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][JLPT_EXAM_DATE[1] - 1]} ${JLPT_EXAM_DATE[2]}' + ' exam') : b('今天考试，加油！', 'Exam day — good luck!')) + '</span>';
-  h += '<a href="' + base + 'progress/">' + b('全部进度', 'All progress') + '</a>';
-  el.innerHTML = h;
-  el.hidden = false;
-})();`;
+  var i = L && L.lv === '${level}' ? ids.indexOf(L.id) : -1;
+  if (i < 0) return;
+  var to = L.done ? ids[i + 1] : L.id;
+  if (!to) return;
+  a.setAttribute('href', '${SITE_PATH}' + (document.documentElement.getAttribute('data-force-lang') === 'zh' ? 'zh/' : '') + to + '/' + (!L.done && L.h ? '#' + encodeURIComponent(L.h) : ''));
+  [].forEach.call(a.querySelectorAll('[data-n]'), function (n) { n.textContent = parseInt(to.slice(6), 10); });
+  a.hidden = false;
+})();</script>`;
 // Home page, first screen: a reader with no practice history gets one real
 // question to answer in place (GA 2026-11: half of the new readers landing on
 // the home page left without opening anything, while 41% of those landing on a
@@ -734,7 +695,6 @@ function homeTryHtml(bundles, attrs = "") {
   if (!Object.keys(data).length) return "";
   return `<section class="home-try" id="home-try"${attrs} hidden></section><script type="application/json" id="home-try-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script><script>${HOME_TRY_JS}</script>`;
 }
-const progressCardHtml = (level, pageIds, firstLesson) => `<div id="jp-progress" class="jp-progress" hidden${level ? ` data-level="${level}"` : ""}${firstLesson ? ` data-first="${firstLesson}"` : ""} data-pages="${pageIds.join(" ")}"></div><script>${PROGRESS_JS}</script>`;
 
 // <head> of single-language pages: a reader whose language is another one
 // (saved preference, or a zh browser with none saved landing on the root
@@ -1178,7 +1138,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
   document.addEventListener('click', function(e) {
-    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .gh a[href], .gh-back a[href], .gh-sub a[href]');
+    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .gh a[href], .gh-back a[href], .gh-sub a[href], .gh-dir a[href]');
     if (!a) return;
     var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
@@ -1406,11 +1366,11 @@ function biTitle(id, ja) {
   return EN_TITLES[id] ? `<span class="lang-zh">${ja}</span><span class="lang-en">${escT(EN_TITLES[id])}</span>` : ja;
 }
 const JA_TITLES = {
-  N5_grammar_list: "N5 文法チェックリスト",
-  N4_grammar_list: "N4 文法チェックリスト",
-  N3_grammar_list: "N3 文法チェックリスト",
-  N2_grammar_list: "N2 文法チェックリスト",
-  N1_grammar_list: "N1 文法チェックリスト",
+  N5_grammar_list: "N5 语法清单",
+  N4_grammar_list: "N4 语法清单",
+  N3_grammar_list: "N3 语法清单",
+  N2_grammar_list: "N2 语法清单",
+  N1_grammar_list: "N1 语法清单",
   // guides (grammar/guides/)
   "wa-vs-ga": "は vs が",
   "jlpt-december-2026": "JLPT 2026年12月",
@@ -4366,6 +4326,12 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   document.addEventListener('DOMContentLoaded', function () {
     var t = document.querySelector('.sk-tabs'), c = t && t.querySelector('[aria-current]');
     if (c && t.scrollWidth > t.clientWidth) t.scrollLeft = c.offsetLeft - t.offsetLeft - (t.clientWidth - c.offsetWidth) / 2;
+    if (!t || !t.hasAttribute('data-fade')) return;
+    var fade = function () {
+      t.classList.toggle('more-r', t.scrollLeft + t.clientWidth < t.scrollWidth - 4);
+      t.classList.toggle('more-l', t.scrollLeft > 4);
+    };
+    t.addEventListener('scroll', fade, { passive: true }); window.addEventListener('resize', fade); fade();
   });
 
   // Sidebar closed: the logo shows only at the top of the page (CSS .pg-scrolled).
@@ -4912,6 +4878,36 @@ ${AI_SCRIPT}
   // shown on any page for now: the boxes and their ticks are kept for the daily plan), lessonEnd() writes the rest below it. One solid button in the whole block. GA: quiz_link {where: end | audio | more},
   // next_lesson / prev_lesson, cross_link_click as before; lesson_end_open {k} for the folds.
   const T2 = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
+  // A lesson's i-th grammar point, one label per language when they differ.
+  const pointLabel = (l, i) => {
+    const zh = l.cleanPoints[i], en = (l.cleanPointsEn || [])[i] || zh;
+    return zh === en ? zh : `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
+  };
+  // Under a level's checklist: the other two ways into the same points, folded (aileen, 2026-12-22: Phase 4.1; both were
+  // on the level's lessons page, whose #by-function / #grammar-index still lead here). Three lists because they are
+  // three data sets: the checklist's own items (ticks), POINT_TOPICS (N5 / N4), and the lessons' headings.
+  const levelIndex = (level) => {
+    const lessons = lessonPages.filter((l) => l.level === level && /^lesson\d+/.test(l.id)), topics = POINT_TOPICS[level];
+    const fold = (id, zh, en, n, body) => `<details class="le-fold gl-fold" id="${id}"><summary><h2>${T2(zh, en)}</h2><span>${n}</span></summary>${body}</details>`;
+    const topicsHtml = !topics ? "" : `<p class="ov-topics-lead">${T2("同样的语法点，按“用来表达什么”归类；点一下跳到它在课里的位置。同一个语法点可能出现在两类里（比如 〜ために 既是目的也是意志）。", "The same grammar points, sorted by what they express; each one opens its place in a lesson. A point can appear under two headings.")}</p>
+  <dl class="ov-topics">${topics.map((t) => `<div><dt>${T2(escT(t.zh), escT(t.en))}</dt><dd>${t.items.map(([label, ref]) => {
+      const [id, k] = ref.split("#"), slug = k ? pointSlug(ref) : "";
+      if (!lessons.some((l) => l.id === id) || (k && !slug)) throw new Error(`lesson-groups.js ${level} "${t.zh}": ${ref} matches no lesson heading`);
+      const text = Array.isArray(label) ? T2(escT(label[0]), escT(label[1])) : `<span lang="ja">${escT(label)}</span>`;
+      return `<a href="${SITE}${id}/${k ? "#" + encodeURI(slug) : ""}" data-ov-topic>${text}<span class="ov-topic-n">${+id.replace("lesson", "")}</span></a>`;
+    }).join("")}</dd></div>`).join("\n")}</dl>`;
+    const rows = lessons.flatMap((l) => (l.cleanPoints || []).map((p, i) => `<tr><td><a href="${SITE}${l.id}/">${pointLabel(l, i)}</a></td><td>Lesson ${l.id.match(/\d+/)[0]}</td><td>${l.navTitle}</td></tr>`));
+    return `<div class="gl-more">${topics ? fold("by-function", `按功能查 ${level} 语法`, `${level} grammar by function`, T2(`${topics.length} 类`, `${topics.length} groups`), topicsHtml) : ""}${rows.length ? fold("grammar-index", `${level} 全部语法点速查表（按课次）`, `All ${level} grammar points, lesson by lesson`, T2(`${rows.length} 条`, `${rows.length} points`), `<div class="table-scroll"><table class="overview-table">
+<thead><tr><th scope="col">${T2("语法点", "Grammar point")}</th><th scope="col">${T2("课次", "Lesson")}</th><th scope="col">${T2("课题", "Topic")}</th></tr></thead>
+<tbody>${rows.join("\n")}</tbody>
+</table></div>`) : ""}</div>
+  <script>(function(){
+  function at(){var d=/^#(by-function|grammar-index)$/.test(location.hash)&&document.getElementById(location.hash.slice(1));if(d){d.open=true;d.scrollIntoView()}}
+  window.addEventListener('hashchange',at);at();
+  [].forEach.call(document.querySelectorAll('.gl-fold'),function(d){d.addEventListener('toggle',function(){if(d.open&&window.gaEvent)window.gaEvent('gl_fold',{k:d.id,lv:'${level}'})})});
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ov-topic]');if(a&&window.gaEvent)window.gaEvent('ov_topic',{lv:'${level}',to:(a.getAttribute('href').match(/lesson\\d+/)||[''])[0]})});
+})();</script>`;
+  };
   const LE_ICON = (d) => `<svg class="le-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const LE_IC = { audio: LE_ICON('<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>') };
   const lessonSplit = (html, id) => {
@@ -5234,7 +5230,7 @@ ${sidebarMarkupHtml}
     ${nextHtml}
   </nav>`}
   <article class="lesson active">${lsPage ? presentLesson(addQuizLinks(lsSplit.body, lesson.id, lessonLevel), lesson).replace(/(<h1 class="lesson-h1">[\s\S]*?<\/h1>)/, (m) => `<div class="ls-h">${m}${LS_BTN}</div>`) : presentLesson(addQuizLinks(lsSplit ? lsSplit.body : lesson.html, lesson.id, lessonLevel), lesson)}</article>${lsPage ? `<script>${fs.readFileSync(path.join(__dirname, "site", "lesson-toc.js"), "utf-8")}</script>` : ""}
-  ${lsSplit ? lessonEnd(lesson, prevLesson, nextLesson, lsSplit) : `<nav class="prev-next" aria-label="lesson navigation">
+  ${/^N\d_grammar_list$/.test(lesson.id) ? levelIndex(lesson.level) : ""}${lsSplit ? lessonEnd(lesson, prevLesson, nextLesson, lsSplit) : `<nav class="prev-next" aria-label="lesson navigation">
     ${prevHtml}
     ${nextHtml}
   </nav>
@@ -5481,15 +5477,6 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
 .ov-group { display: flex; align-items: baseline; gap: .55rem; margin: 1.6rem 0 0; font-size: 1rem; color: var(--text-strong); }
 .ov-group-n { flex: none; width: 1.45rem; height: 1.45rem; border-radius: 50%; background: var(--ui-soft); color: var(--ui); font-size: .78rem; font-weight: 700; line-height: 1.45rem; text-align: center; }
 .ov-group + .overview-grid { margin: .7rem 0 0; }
-.ov-topics-lead { color: var(--text-muted); font-size: .9rem; margin: .4rem 0 1rem; }
-.ov-topics { margin: 0 0 2.5rem; }
-.ov-topics > div { display: grid; grid-template-columns: 11.5rem 1fr; gap: .2rem 1rem; padding: .7rem 0; border-top: 1px solid var(--border); }
-.ov-topics dt { font-weight: 600; font-size: .92rem; color: var(--text-strong); padding-top: .2rem; }
-.ov-topics dd { margin: 0; display: flex; flex-wrap: wrap; gap: .35rem; }
-.ov-topics a { display: inline-flex; align-items: baseline; gap: .35rem; font-size: .88rem; padding: .22rem .6rem; border: 1px solid var(--border); border-radius: 999px; background: var(--card-bg); color: var(--text-strong); text-decoration: none; }
-.ov-topics a:hover { border-color: var(--ui); color: var(--ui); }
-.ov-topic-n { font-size: .7rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
-@media (max-width: 640px) { .ov-topics > div { grid-template-columns: 1fr; } }
 .overview-table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: .9rem; }
 .overview-table th { background: var(--word-bg); font-weight: 600; padding: .5rem .8rem; text-align: left; border: 1px solid var(--border); }
 .overview-table td { padding: .4rem .8rem; border: 1px solid var(--border); }
@@ -5497,11 +5484,6 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
 .overview-table a { color: var(--link); text-decoration: none; }
 .overview-table a:hover { text-decoration: underline; }
 `;
-  // A lesson's i-th grammar point, one label per language when they differ.
-  const pointLabel = (l, i) => {
-    const zh = l.cleanPoints[i], en = (l.cleanPointsEn || [])[i] || zh;
-    return zh === en ? zh : `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
-  };
   const lessonsByLevel = { N5: [], N4: [], N3: [], N2: [], N1: [] };
   for (const lesson of lessonPages) {
     if (lessonsByLevel[lesson.level]) lessonsByLevel[lesson.level].push(lesson);
@@ -5553,35 +5535,6 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
       ? ovGroups.map((g, k) => `<h3 class="ov-group"><span class="ov-group-n">${k + 1}</span><span class="lang-zh">${escT(g.zh)}</span><span class="lang-en">${escT(g.en)}</span></h3>
   <div class="overview-grid">${g.ids.map((id) => lessonCard(lessons.find((l) => l.id === id))).join("\n")}</div>`).join("\n  ")
       : `<div class="overview-grid">${lessons.map(lessonCard).join("\n")}</div>`;
-
-    // N5 / N4: the same grammar points sorted by what they are for; each links to its
-    // place in a lesson. A point can sit under more than one heading.
-    const topics = POINT_TOPICS[level];
-    const topicsHtml = topics ? `<h2 id="by-function"><span class="lang-zh">按功能查 ${level} 语法</span><span class="lang-en">${level} grammar by function</span></h2>
-  <p class="ov-topics-lead"><span class="lang-zh">课是按学习顺序排的；这里把同样的语法点按“用来表达什么”重新归了类，点一下跳到它在课里的位置。同一个语法点可能出现在两类里（比如 〜ために 既是目的也是意志）。</span><span class="lang-en">The lessons follow the order you learn them in. Here the same grammar points are sorted by what they express; each one opens its place in a lesson. A point can appear under two headings.</span></p>
-  <dl class="ov-topics">${topics.map((t) => `<div><dt><span class="lang-zh">${escT(t.zh)}</span><span class="lang-en">${escT(t.en)}</span></dt><dd>${t.items.map(([label, ref]) => {
-      const [id, k] = ref.split("#"), slug = k ? pointSlug(ref) : "";
-      if (!lessons.some((l) => l.id === id) || (k && !slug)) throw new Error(`lesson-groups.js ${level} "${t.zh}": ${ref} matches no lesson heading`);
-      const text = Array.isArray(label) ? `<span class="lang-zh">${escT(label[0])}</span><span class="lang-en">${escT(label[1])}</span>` : `<span lang="ja">${escT(label)}</span>`;
-      return `<a href="${SITE}${id}/${k ? "#" + encodeURI(slug) : ""}" data-ov-topic>${text}<span class="ov-topic-n">${+id.replace("lesson", "")}</span></a>`;
-    }).join("")}</dd></div>`).join("\n")}</dl>` : "";
-
-    // Full grammar points table for fast lookup
-    const tableRows = [];
-    for (const l of lessons) {
-      const lessonMatch = l.id.match(/^lesson(\d+)/);
-      const dayLabel = lessonMatch ? `Lesson ${lessonMatch[1]}` : l.id;
-      for (let i = 0; i < (l.cleanPoints || []).length; i++) {
-        tableRows.push(`<tr><td><a href="${SITE}${l.id}/">${pointLabel(l, i)}</a></td><td>${dayLabel}</td><td>${l.navTitle}</td></tr>`);
-      }
-    }
-    const tableHtml = tableRows.length > 0
-      ? `<h2 id="grammar-index"><span class="lang-zh">${level} 全部语法点速查表</span><span class="lang-en">All ${level} grammar points</span></h2>
-<table class="overview-table">
-<thead><tr><th scope="col"><span class="lang-zh">语法点</span><span class="lang-en">Grammar point</span></th><th scope="col"><span class="lang-zh">课次</span><span class="lang-en">Lesson</span></th><th scope="col"><span class="lang-zh">课题</span><span class="lang-en">Topic</span></th></tr></thead>
-<tbody>${tableRows.join("\n")}</tbody>
-</table>`
-      : "";
 
     const renderOv = (lang, m, lv) => `<!DOCTYPE html>
 <html lang="${lang.htmlLang}"${lv.htmlAttrs}>
@@ -5650,16 +5603,10 @@ ${sidebarMarkupHtml}
   <nav class="breadcrumb" aria-label="breadcrumb">
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span><span>JLPT ${level}</span>
   </nav>
-  <h1><span class="lang-zh">JLPT ${level} 语法清单 - ${lessons.length} 课 ${totalPoints}+ 语法点速查</span><span class="lang-en">JLPT ${level} Grammar — ${lessons.length} Lessons, ${totalPoints}+ Grammar Points</span></h1>${quizPages(level).length ? `
-  <p class="ov-quiz">${quizPages(level).map((q) => `<a href="${q.href}"><span class="lang-zh">${quizLinkText(q, level, false)}</span><span class="lang-en">${quizLinkText(q, level, true)}</span></a>`).join("")}${fs.existsSync(path.join(__dirname, "questions", "kanji", `${level.toLowerCase()}.json`)) ? `<a href="${SITE_PATH}${level.toLowerCase()}-kanji/"><span class="lang-zh">漢 JLPT ${level} 汉字表</span><span class="lang-en">漢 JLPT ${level} kanji list</span></a>` : ""}</p>
-  ${progressCardHtml(level, quizPages(level).map((q) => q.href.replace(SITE_PATH, "").replace(/\/$/, "")), lessons[0] && lessons[0].id)}` : ""}
-  <h2><span class="lang-zh">分课目录</span><span class="lang-en">Lessons</span></h2>${topicsHtml ? `
-  <p class="ov-topics-lead"><span class="lang-zh">${ovGroups.length} 个阶段，按顺序学。想按“原因、时间、程度、意志”这样的功能找语法点：<a href="#by-function" data-ov-jump>按功能查 ↓</a></span><span class="lang-en">${ovGroups.length} stages, in order. Looking for a grammar point by what it does — reason, time, degree, intention? <a href="#by-function" data-ov-jump>Grammar by function ↓</a></span></p>` : ""}
+  <script>if(/^#(by-function|grammar-index)$/.test(location.hash))location.replace(location.pathname.replace(/[^\\/]+\\/$/,'${level}_grammar_list/')+location.search+location.hash)</script>${quizPages(level).length ? `
+  <p class="ov-quiz">${quizPages(level).map((q) => `<a href="${q.href}"><span class="lang-zh">${quizLinkText(q, level, false)}</span><span class="lang-en">${quizLinkText(q, level, true)}</span></a>`).join("")}${fs.existsSync(path.join(__dirname, "questions", "kanji", `${level.toLowerCase()}.json`)) ? `<a href="${SITE_PATH}${level.toLowerCase()}-kanji/"><span class="lang-zh">漢 JLPT ${level} 汉字表</span><span class="lang-en">漢 JLPT ${level} kanji list</span></a>` : ""}</p>` : ""}
+  <div class="gh-dir"><div class="gh-dir-t"><h2><span class="lang-zh">课程目录</span><span class="lang-en">Lessons</span></h2><p><span class="lang-zh">${lessons.length} 课${ovGroups ? ` · ${ovGroups.length} 个阶段` : ""}</span><span class="lang-en">${lessons.length} lessons${ovGroups ? ` · ${ovGroups.length} stages` : ""}</span></p></div>${goOnHtml(level, lessons.map((l) => l.id))}</div>
   ${cardsHtml}
-  ${topicsHtml}${topicsHtml ? `
-  <script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-ov-topic],[data-ov-jump]');if(!a||!window.gaEvent)return;if(a.hasAttribute('data-ov-jump'))window.gaEvent('ov_topic_jump',{lv:'${level}'});else window.gaEvent('ov_topic',{lv:'${level}',to:(a.getAttribute('href').match(/lesson\\d+/)||[''])[0]});});</script>` : ""}
-  ${tableHtml}
-  <p class="ov-list"><a href="${SITE_PATH}${level}_grammar_list/" data-ov-list><span class="lang-zh">${level} 语法清单：按功能分类，学会一个勾一个 →</span><span class="lang-en">${level} grammar checklist: sorted by function, tick off what you know →</span></a></p>
   <p class="overview-intro" style="margin-top:2.5rem"><span class="lang-zh">${LEVEL_INTRO[level]}</span><span class="lang-en">${LEVEL_INTRO_EN[level]}</span></p>
   ${pageTalk(level)}
   ${siteFooterHtml}
@@ -9806,7 +9753,38 @@ html:has(#content.gram) { scrollbar-gutter: stable; }
 .sk-tabs.gh-tabs a[aria-current] { background: none; color: var(--ui); font-weight: 700; border-bottom-color: var(--ui); }
 .sk-tabs.gh-tabs a:focus-visible { outline: 2px solid var(--ui); outline-offset: -2px; }
 #content.gram h1 { font-size: 1.05rem; font-weight: 600; line-height: 1.5; margin: 0 0 .3rem; padding: 0; border: 0; color: var(--text); }
-#content.gram-ov h1 { font-size: .92rem; font-weight: 400; color: var(--text-muted); }   /* the lessons' tab: a line of figures over 分课目录 */
+#content.gram h1.gh-t { margin: 0; font-size: 1.55rem; font-weight: 700; line-height: 1.4; color: var(--heading, var(--text)); }
+.gh-dir { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem 1rem; margin: 0 0 1rem; }
+.gh-dir-t { flex: 1 1 7rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .8rem; min-width: 0; }
+#content .gh-dir h2 { margin: 0; padding: 0; border: 0; background: none; font-size: 1.15rem; line-height: 1.5; }
+#content .gh-dir p { margin: 0; font-size: .88rem; color: var(--text-muted); }
+.gh-go { flex: none; padding: .35rem .95rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .92rem; font-weight: 600; line-height: 1.5; text-decoration: none; white-space: nowrap; }
+.gh-go:hover { background: var(--ui-soft); }
+.gh-go[hidden] { display: none; }
+#content.gram .gh-dir + .ov-group { margin-top: 0; }
+#content.gram .gh-dir + .overview-grid { margin-top: 0; }
+.gh-tabs.more-r { -webkit-mask-image: linear-gradient(to left, transparent, #000 2.6rem); mask-image: linear-gradient(to left, transparent, #000 2.6rem); }
+.gh-tabs.more-l { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.6rem); mask-image: linear-gradient(to right, transparent, #000 2.6rem); }
+.gh-tabs.more-l.more-r { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.6rem calc(100% - 2.6rem), transparent); mask-image: linear-gradient(to right, transparent, #000 2.6rem calc(100% - 2.6rem), transparent); }
+.gl-more { margin: 2rem 0 1.5rem; border-top: 1px solid var(--border); }
+.gl-more .gl-fold { margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: none; box-shadow: none; }
+.gl-fold > summary > span { flex: none; }
+#content .gl-fold > summary h2 { margin: 0; padding: 0; border: 0; background: none; font-size: 1.02rem; line-height: 1.5; }
+.ov-topics-lead { color: var(--text-muted); font-size: .9rem; margin: .4rem 0 1rem; }
+.ov-topics { margin: 0 0 2.5rem; }
+.ov-topics > div { display: grid; grid-template-columns: 11.5rem 1fr; gap: .2rem 1rem; padding: .7rem 0; border-top: 1px solid var(--border); }
+.ov-topics dt { font-weight: 600; font-size: .92rem; color: var(--text-strong); padding-top: .2rem; }
+.ov-topics dd { margin: 0; display: flex; flex-wrap: wrap; gap: .35rem; }
+.ov-topics a { display: inline-flex; align-items: baseline; gap: .35rem; font-size: .88rem; padding: .22rem .6rem; border: 1px solid var(--border); border-radius: 999px; background: var(--card-bg); color: var(--text-strong); text-decoration: none; }
+.ov-topics a:hover { border-color: var(--ui); color: var(--ui); }
+.ov-topic-n { font-size: .7rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .ov-topics > div { grid-template-columns: 1fr; } }
+.overview-table { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: .9rem; }
+.overview-table th { background: var(--word-bg); font-weight: 600; padding: .5rem .8rem; text-align: left; border: 1px solid var(--border); }
+.overview-table td { padding: .4rem .8rem; border: 1px solid var(--border); }
+.overview-table td:first-child { font-weight: 500; }
+.overview-table a { color: var(--link); text-decoration: none; }
+.overview-table a:hover { text-decoration: underline; }
 #content.gram .lesson-meta { margin-top: .3rem; }
 #content.gram .quiz-head { margin-bottom: 1rem; }
 #content.gram .quiz-head > p, #content.gram .seo-lead p { margin: 0; font-size: .92rem; color: var(--text-muted); }
@@ -9821,7 +9799,7 @@ html:has(#content.gram) { scrollbar-gutter: stable; }
 .gh-more .quiz-nav a:hover { color: var(--ui); text-decoration: underline; }
 @media (max-width: 768px) {
   body #content.gram { padding: calc(var(--mbar-h) + .5rem + var(--sat)) max(1rem, var(--sar)) calc(4rem + var(--sab)) max(1rem, var(--sal)); }
-  #content .gh-t { font-size: 1.3rem; }
+  #content .gh-t, #content.gram h1.gh-t { font-size: 1.3rem; }
   .gh-q { font-size: .88rem; }
   .gh { flex-wrap: wrap; gap: 0 1rem; }
   .sk-tabs.gh-tabs { gap: .95rem; }
@@ -9834,11 +9812,6 @@ html:has(#content.gram) { scrollbar-gutter: stable; }
 .ov-quiz { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 1.2rem; }
 @media (min-width: 1100px) { .ov-quiz { display: none; } }
 @media (max-width: 768px) { .ov-quiz { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .ov-quiz a { flex: none; } }
-.jp-progress { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem; margin: 1rem 0; padding: .7rem 1rem; border: 1px solid var(--border); border-left: 3px solid var(--ui); border-radius: var(--radius); font-size: .92rem; color: var(--text-muted); }
-.jp-progress[hidden] { display: none; }
-.jp-progress a { color: var(--text-muted); }
-.jp-progress .jp-prog-go { color: var(--link); font-weight: 700; text-decoration: none; }
-.jp-progress .jp-prog-go:hover { text-decoration: underline; }
 .cross-link {
   display: inline-block; background: var(--chip-bg); color: var(--chip-text);
   padding: .15rem .55rem; border-radius: var(--radius-sm); margin: .15rem .2rem;
