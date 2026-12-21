@@ -414,7 +414,7 @@
     "stem": "A「来週、北海道へ 旅行に 行くんです。」\nB「いいですね。北海道（　）、ラーメンが おいしいですよね。」",
     "options": [
       "という",
-      "ということは",
+      "ということ",
       "というのは",
       "といえば"
     ],
@@ -435,8 +435,8 @@
         "en": "「という」 must be followed by a noun, not a comma."
       },
       {
-        "zh": "「ということは」是“也就是说”，要接从前面推出的结论；“拉面好吃”不是从“去北海道”推出来的。",
-        "en": "「ということは」 means \"which means\" and needs a conclusion drawn from before; \"the ramen is good\" doesn't follow from \"going to Hokkaido\"."
+        "zh": "「ということ」把一句话变成名词（……这件事），后面还要接「は」「を」等助词；「北海道ということ、」不成立。",
+        "en": "「ということ」 turns a clause into a noun (the fact that …) and needs a particle such as 「は」 or 「を」 after it; 「北海道ということ、」 doesn't work."
       },
       {
         "zh": "「というのは」要接定义，“拉面好吃”不是北海道的定义。",

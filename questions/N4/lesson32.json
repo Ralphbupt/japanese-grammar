@@ -203,17 +203,18 @@
   },
   {
     "id": "n4-l32-006",
+    "rev": 2,
     "type": "narabe",
     "refs": [
       "lesson32#2"
     ],
     "difficulty": 2,
-    "stem": "あの 店の ラーメンが [_] [_] [★] [_] 分かりません。",
+    "stem": "あの 店の [_] [_] [★] [_] みないと 分かりません。",
     "options": [
-      "かどうか",
-      "みないと",
       "おいしい",
-      "食べて"
+      "食べて",
+      "ラーメンが",
+      "かどうか"
     ],
     "order": [
       2,
@@ -228,8 +229,8 @@
       "en": "You can't tell whether that shop's ramen is good until you try it."
     },
     "why": {
-      "zh": "线索：「かどうか」「食べて」「みないと」加句尾「分かりません」，是课文里的「〜かどうか、食べてみないと分からない」。\n怎么排：「おいしい」接「かどうか」，组成要弄清的问题“好不好吃”；「食べて」接「みないと」（不尝尝的话）；「みないと」紧挨句尾「分かりません」。顺序：おいしい → かどうか → 食べて → みないと，★ 是「食べて」。\n容易错：把「食べて みないと」放到「かどうか」前面。「かどうか」前面只放要判断的「おいしい」。",
-      "en": "Clue: 「かどうか」, 「食べて」, 「みないと」 and the final 「分かりません」 match the lesson's 「〜かどうか、食べてみないと分からない」.\nOrder: 「おいしい」 joins 「かどうか」 to form the open question (whether it's good); 「食べて」 joins 「みないと」 (unless you try it), which sits right before 「分かりません」: おいしい → かどうか → 食べて → みないと. The ★ is 「食べて」.\nTrap: Putting 「食べて みないと」 before 「かどうか」. Only the thing being judged, 「おいしい」, goes before 「かどうか」."
+      "zh": "线索：碎片「おいしい」「かどうか」「食べて」加句尾「みないと 分かりません」，是课文里的「〜かどうか、食べてみないと分からない」。\n怎么排：「あの 店の」后面要接名词，所以「ラーメンが」放最前；「おいしい」接「かどうか」，组成要弄清的问题“好不好吃”；「食べて」接后面的「みないと」（不尝尝的话），放在最后一格。顺序：ラーメンが → おいしい → かどうか → 食べて，★ 是「かどうか」。\n容易错：把「おいしい」放到「ラーメンが」前面。那样「かどうか」前面就没有要判断的内容了；「かどうか」要直接接在「おいしい」后面。",
+      "en": "Clue: The pieces 「おいしい」, 「かどうか」 and 「食べて」, with 「みないと 分かりません」 at the end, match the lesson's 「〜かどうか、食べてみないと分からない」.\nOrder: 「あの 店の」 needs a noun after it, so 「ラーメンが」 comes first; 「おいしい」 joins 「かどうか」 to form the open question (whether it's good); 「食べて」 leads into 「みないと」 (unless you try it), so it takes the last blank: ラーメンが → おいしい → かどうか → 食べて. The ★ is 「かどうか」.\nTrap: Putting 「おいしい」 before 「ラーメンが」. That leaves 「かどうか」 with nothing to judge; it has to follow 「おいしい」 directly."
     },
     "wrong": [
       null,
@@ -297,7 +298,7 @@
     "full": "好きな 歌手に 会えて、昨日は 夢のような 一日でした。",
     "kj": "好きな歌手に会えて、昨日は夢のような一日でした。",
     "tr": {
-      "zh": "见到了喜欢的歌手，昨天像做梦一样的一天。",
+      "zh": "见到了喜欢的歌手，昨天真是像做梦一样的一天。",
       "en": "I got to meet my favourite singer — yesterday was like a dream."
     },
     "why": {

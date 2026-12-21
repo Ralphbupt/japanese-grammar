@@ -437,7 +437,7 @@
       "lesson33#4"
     ],
     "difficulty": 2,
-    "stem": "明日の 会議に 都合が（　）場合は、メールで 連絡して ください。",
+    "stem": "明日の 会議、都合が（　）場合は、メールで 連絡して ください。",
     "options": [
       "悪いの",
       "悪い",
@@ -445,8 +445,8 @@
       "悪かったら"
     ],
     "answer": 1,
-    "full": "明日の 会議に 都合が 悪い 場合は、メールで 連絡して ください。",
-    "kj": "明日の会議に都合が悪い場合は、メールで連絡してください。",
+    "full": "明日の 会議、都合が 悪い 場合は、メールで 連絡して ください。",
+    "kj": "明日の会議、都合が悪い場合は、メールで連絡してください。",
     "tr": {
       "zh": "如果明天的会议您不方便，请发邮件联系。",
       "en": "If tomorrow's meeting doesn't suit you, please let us know by email."
@@ -846,10 +846,10 @@
     "difficulty": 1,
     "stem": "先月 借りた 本、[_] [_] [★] [_]。来週 必ず 返します。",
     "options": [
-      "なくて",
+      "いなくて",
       "まだ",
       "すみません",
-      "返さ"
+      "返して"
     ],
     "order": [
       1,
@@ -857,15 +857,15 @@
       0,
       2
     ],
-    "full": "先月 借りた 本、まだ 返さなくて すみません。来週 必ず 返します。",
-    "kj": "先月借りた本、まだ返さなくてすみません。来週必ず返します。",
+    "full": "先月 借りた 本、まだ 返して いなくて すみません。来週 必ず 返します。",
+    "kj": "先月借りた本、まだ返していなくてすみません。来週必ず返します。",
     "tr": {
       "zh": "上个月借的书还没还，对不起。下周一定还。",
       "en": "Sorry I still haven't returned the book I borrowed last month. I'll definitely return it next week."
     },
     "why": {
-      "zh": "线索：后一句「来週 必ず 返します」说明书还没还；碎片「なくて」「すみません」是「〜なくてすみません」。\n怎么排：「返さ」（「返す」的ない形词干，如「返さない」）接「なくて」，「返さなくて」再接「すみません」放最后；副词「まだ」修饰「返さなくて」，放最前。顺序：まだ → 返さ → なくて → すみません，★ 是「なくて」。\n容易错：把「まだ」放到「なくて」后面。「まだ」（还）要放在它修饰的「返さなくて」前面。",
-      "en": "Clue: The next sentence, 「来週 必ず 返します」, shows the book hasn't been returned, and 「なくて」 with 「すみません」 make 「〜なくてすみません」.\nOrder: 「返さ」 (the stem of the negative of 返す, as in 返さない) joins 「なくて」, and 「返さなくて」 leads into 「すみません」 at the end; the adverb 「まだ」 describes 「返さなくて」, so it comes first: まだ → 返さ → なくて → すみません. The ★ is 「なくて」.\nTrap: Putting 「まだ」 after 「なくて」. 「まだ」 (still) goes before what it describes, 「返さなくて」."
+      "zh": "线索：后一句「来週 必ず 返します」说明书还没还；碎片「いなくて」「すみません」是「〜なくてすみません」。\n怎么排：“还没还”用「まだ〜ていない」，所以「返して」接「いなくて」（「返していない」的て形），再接「すみません」放最后；副词「まだ」修饰「返して いなくて」，放最前。顺序：まだ → 返して → いなくて → すみません，★ 是「いなくて」。\n容易错：把「まだ」放到「いなくて」后面。「まだ」（还）要放在它修饰的「返して いなくて」前面。",
+      "en": "Clue: The next sentence, 「来週 必ず 返します」, shows the book hasn't been returned, and 「いなくて」 with 「すみません」 make 「〜なくてすみません」.\nOrder: \"Haven't returned it yet\" is 「まだ〜ていない」, so 「返して」 joins 「いなくて」 (the て-form of 「返していない」), which leads into 「すみません」 at the end; the adverb 「まだ」 describes 「返して いなくて」, so it comes first: まだ → 返して → いなくて → すみません. The ★ is 「いなくて」.\nTrap: Putting 「まだ」 after 「いなくて」. 「まだ」 (still) goes before what it describes, 「返して いなくて」."
     },
     "wrong": [
       null,

@@ -408,13 +408,19 @@
     "difficulty": 2,
     "stem": "（部屋に 入って）あれ、（　）ある。だれが 開けたんだろう。",
     "options": [
-      "窓を 開いて",
-      "窓が 開けて",
-      "窓が 開いて",
-      "窓に 開けて"
+      "窓を あいて",
+      "窓が あけて",
+      "窓が あいて",
+      "窓に あけて"
+    ],
+    "okj": [
+      "窓を開いて",
+      "窓が開けて",
+      "窓が開いて",
+      "窓に開けて"
     ],
     "answer": 1,
-    "full": "（部屋に 入って）あれ、窓が 開けて ある。だれが 開けたんだろう。",
+    "full": "（部屋に 入って）あれ、窓が あけて ある。だれが 開けたんだろう。",
     "kj": "（部屋に入って）あれ、窓が開けてある。誰が開けたんだろう。",
     "tr": {
       "zh": "（进了房间）咦，窗户被打开着。是谁开的呢？",
@@ -426,13 +432,13 @@
     },
     "wrong": [
       {
-        "zh": "「開く」读「あく」时是自动词，不能接「てある」；有人开过留下的状态是「窓が 開けて ある」。",
-        "en": "Read あく, 「開く」 is intransitive and can't take 「てある」; the state someone left is 「窓が 開けて ある」."
+        "zh": "「あいて」来自自动词「開く（あく）」，既不带「を」，也不能接「てある」；有人开过留下的状态是「窓が あけて ある」。",
+        "en": "「あいて」 is from the intransitive 「開く（あく）」, which takes neither 「を」 nor 「てある」; the state someone left is 「窓が あけて ある」."
       },
       null,
       {
-        "zh": "「開く」是自动词，「開いてある」是错的；「窓が開いている」只说窗开着，不带“有人开的”意思。",
-        "en": "「開く」 is intransitive, so 「開いてある」 is wrong; 「窓が開いている」 just says the window is open, with no one behind it."
+        "zh": "「開く（あく）」是自动词，「あいて ある」是错的；「窓が あいて いる」只说窗开着，不带“有人开的”意思。",
+        "en": "「開く（あく）」 is intransitive, so 「あいて ある」 is wrong; 「窓が あいて いる」 just says the window is open, with no one behind it."
       },
       {
         "zh": "「てある」的主语用「が」，「窓に」不对。",
@@ -462,8 +468,8 @@
       "en": "Since coming to Japan, I haven't been home once."
     },
     "why": {
-      "zh": "线索：后半句「一度も国へ帰っていません」是从来日本起一直到现在的状态，空格前是て形「来て」。\n规则：「て形＋以来」＝自从……以后（一直到现在），后面接持续的状态。",
-      "en": "Clue: 「一度も国へ帰っていません」 is a state lasting from coming to Japan up to now, and the blank follows the て-form 「来て」.\nRule: て-form ＋ 「以来」 = ever since … (up to now), followed by a continuing state."
+      "zh": "线索：后半句「一度も国へ帰っていません」是从来日本起一直到现在的状态，空格前是て形「来て」。\n规则：「て形＋以来」＝自从……以后（一直到现在），后面接持续的状态，或从那以后发生的变化。",
+      "en": "Clue: 「一度も国へ帰っていません」 is a state lasting from coming to Japan up to now, and the blank follows the て-form 「来て」.\nRule: て-form ＋ 「以来」 = ever since … (up to now), followed by a continuing state or a change that has held since then."
     },
     "wrong": [
       {
@@ -503,8 +509,8 @@
       "en": "I haven't seen him once since graduating from university."
     },
     "why": {
-      "zh": "线索：前半句是「卒業して以来」（自从毕业以后），要找一个从那时一直延续到现在的后半句。\n规则：「て以来」后面接从那时起持续到现在的状态，比如「〜ていない」「ずっと〜ている」。",
-      "en": "Clue: The first half is 「卒業して以来」 (ever since graduating), so the second half must be something lasting from then until now.\nRule: 「て以来」 is followed by a state that has continued since then, such as 「〜ていない」 or 「ずっと〜ている」."
+      "zh": "线索：前半句是「卒業して以来」（自从毕业以后），要找一个从那时一直延续到现在的后半句。\n规则：「て以来」后面接从那时起持续到现在的状态（「〜ていない」「ずっと〜ている」），或从那以后发生的变化（生活が 変わった）。",
+      "en": "Clue: The first half is 「卒業して以来」 (ever since graduating), so the second half must be something lasting from then until now.\nRule: 「て以来」 is followed by a state that has continued since then (「〜ていない」, 「ずっと〜ている」) or a change that came about since then (生活が 変わった)."
     },
     "wrong": [
       {

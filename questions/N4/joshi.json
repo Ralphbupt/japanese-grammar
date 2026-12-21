@@ -111,8 +111,8 @@
     },
     "wrong": [
       {
-        "zh": "「知らない人が」是主动句的说法，要配「聞きました」，不配被动形。",
-        "en": "「知らない人が」 belongs to the active sentence with 「聞きました」, not the passive."
+        "zh": "「知らない人が 聞かれました」会让陌生人变成被问路的人，意思反了；用「が」表示问路的人，动词要用主动的「聞きました」。",
+        "en": "「知らない人が 聞かれました」 would make the stranger the one who was asked — the meaning flips. To mark the asker with 「が」, the verb would have to be the active 「聞きました」."
       },
       null,
       {
@@ -580,7 +580,7 @@
     "rev": 1,
     "type": "joshi",
     "difficulty": 2,
-    "stem": "10人 呼んだのに、3人（　）来なくて、さびしい パーティーでした。",
+    "stem": "10人 呼んだのに、3人（　）来なくて、7人分の 料理が のこって しまいました。",
     "options": [
       "しか",
       "だけ",
@@ -588,25 +588,25 @@
       "まで"
     ],
     "answer": 0,
-    "full": "10人 呼んだのに、3人しか 来なくて、さびしい パーティーでした。",
-    "kj": "10人呼んだのに、3人しか来なくて、寂しいパーティーでした。",
+    "full": "10人 呼んだのに、3人しか 来なくて、7人分の 料理が のこって しまいました。",
+    "kj": "10人呼んだのに、3人しか来なくて、7人分の料理が残ってしまいました。",
     "tr": {
-      "zh": "请了10个人，却只来了3个，聚会冷冷清清的。",
-      "en": "I invited ten people, but only three came, so it was a lonely party."
+      "zh": "请了10个人，却只来了3个，剩下了7人份的菜。",
+      "en": "I invited ten people, but only three came, so seven people's worth of food was left over."
     },
     "why": {
-      "zh": "线索：「来なくて」是否定，加上「さびしい」，说明来的人很少。\n规则：「数量＋しか＋否定」＝只有这么多（嫌少）：3人しか 来ない＝只来了3个人。\n容易错：「3人だけ来なくて」是“只有3个人没来”，那就来了7个，不会冷清。",
-      "en": "Clue: 「来なくて」 is negative, and 「さびしい」 shows very few people came.\nRule: \"amount＋しか＋negative\" = only that many (too few): 3人しか 来ない = only three came.\nTrap: 「3人だけ来なくて」 means only three didn't come — seven came, so it wouldn't be lonely."
+      "zh": "线索：「来なくて」是否定；请了10个人，剩下「7人分の 料理」，说明来的只有3个人。\n规则：「数量＋しか＋否定」＝只有这么多（嫌少）：3人しか 来ない＝只来了3个人。\n容易错：「3人だけ来なくて」是“只有3个人没来”，那就来了7个，剩下的该是3人份。",
+      "en": "Clue: 「来なくて」 is negative; ten were invited and 「7人分の 料理」 was left, so only three came.\nRule: \"amount＋しか＋negative\" = only that many (too few): 3人しか 来ない = only three came.\nTrap: 「3人だけ来なくて」 means only three didn't come — seven came, so only three people's food would be left."
     },
     "wrong": [
       null,
       {
-        "zh": "「3人だけ来なくて」是只有3人没来，来了7个人，就不会冷清。",
-        "en": "「3人だけ来なくて」 means only three didn't come — seven came, so it wouldn't be lonely."
+        "zh": "「3人だけ来なくて」是只有3人没来，来了7个人，剩下的该是3人份，和「7人分」不合。",
+        "en": "「3人だけ来なくて」 means only three didn't come — seven came, so three people's food would be left, not 「7人分」."
       },
       {
-        "zh": "「ばかり」表示“净是”，不和人数加否定连用。",
-        "en": "「ばかり」 means \"nothing but\" and isn't used with a head count plus a negative."
+        "zh": "「ばかり」没有“只有这么多”的意思；接在人数后面是“大约”，「3人ばかり来なくて」是“有3个人左右没来”，和「7人分」不合。",
+        "en": "「ばかり」 doesn't mean \"only this many\"; after a head count it means \"about\", so 「3人ばかり来なくて」 would be \"about three didn't come\", which doesn't fit 「7人分」."
       },
       {
         "zh": "「3人まで」表示上限，不能和「来なくて」连起来表示人少。",
@@ -1067,7 +1067,7 @@
     "options": [
       "しか",
       "ずつ",
-      "まで",
+      "など",
       "でも"
     ],
     "answer": 1,
@@ -1088,8 +1088,8 @@
       },
       null,
       {
-        "zh": "「千円まで」是上限，和大家凑钱买花的意思不合。",
-        "en": "「千円まで」 is an upper limit, which doesn't fit everyone chipping in."
+        "zh": "「など」用于举例，不能表示每人各出多少。",
+        "en": "「など」 gives examples; it can't say how much each person paid."
       },
       {
         "zh": "「千円でも」是“哪怕一千也好”，用于请求，不用来叙述过去的事。",
@@ -1831,7 +1831,7 @@
       "en": "I had a delicious breakfast at the hotel I stayed at last night."
     },
     "why": {
-      "zh": "线索：后面的动词是「食べました」，吃早饭是在酒店里进行的动作。\n规则：动作进行的场所用「で」；「に」只用于「泊まる」「いる」「住む」这类表示待在某处的动词。",
+      "zh": "线索：后面的动词是「食べました」，吃早饭是在酒店里进行的动作。\n规则：动作进行的场所用「で」；「泊まる」「いる」「住む」这类表示待在某处的动词，场所才用「に」。",
       "en": "Clue: The verb is 「食べました」 — eating breakfast is an activity done at the hotel.\nRule: The place where an action happens takes 「で」; 「に」 is for verbs of being or staying somewhere (泊まる, いる, 住む)."
     },
     "wrong": [
@@ -1936,7 +1936,7 @@
       "lesson19#1"
     ],
     "difficulty": 1,
-    "stem": "妹（　）日記を 読まれて、とても はずかしかった。",
+    "stem": "わたしは 妹（　）日記を 読まれて、とても はずかしかった。",
     "options": [
       "が",
       "を",
@@ -1944,20 +1944,20 @@
       "に"
     ],
     "answer": 3,
-    "full": "妹に 日記を 読まれて、とても はずかしかった。",
-    "kj": "妹に日記を読まれて、とても恥ずかしかった。",
+    "full": "わたしは 妹に 日記を 読まれて、とても はずかしかった。",
+    "kj": "私は妹に日記を読まれて、とても恥ずかしかった。",
     "tr": {
       "zh": "日记被妹妹看了，我特别难为情。",
       "en": "My little sister read my diary, and I was so embarrassed."
     },
     "why": {
-      "zh": "线索：「日記を」后接被动「読まれて」，觉得难为情的是我。\n规则：我的东西被别人怎么样了：「做的人＋に＋东西＋を＋被动形」：妹に 日記を 読まれる。",
-      "en": "Clue: 「日記を」 is followed by the passive 「読まれて」, and I'm the one embarrassed.\nRule: When something of mine is done to by someone: \"doer＋に＋thing＋を＋passive\": 妹に 日記を 読まれる."
+      "zh": "线索：「日記を」后接被动「読まれて」，主语是「わたしは」：日记被看、觉得难为情的都是我。\n规则：我的东西被别人怎么样了：「做的人＋に＋东西＋を＋被动形」：妹に 日記を 読まれる。",
+      "en": "Clue: 「日記を」 is followed by the passive 「読まれて」, and the subject is 「わたしは」: it was my diary, and I'm the one embarrassed.\nRule: When something of mine is done to by someone: \"doer＋に＋thing＋を＋passive\": 妹に 日記を 読まれる."
     },
     "wrong": [
       {
-        "zh": "「妹が」是主动句的说法，要配「読んで」，不配被动形。",
-        "en": "「妹が」 belongs to the active sentence with 「読んで」, not the passive."
+        "zh": "「妹が 読まれて」会让妹妹变成日记被看的人，和主语「わたしは」合不上；要说“妹妹看了”，得用主动的「読んで」。",
+        "en": "「妹が 読まれて」 would make the sister the one whose diary was read, which clashes with 「わたしは」; for \"my sister read it\" the verb would have to be the active 「読んで」."
       },
       {
         "zh": "句中已有「日記を」，妹妹不能再用「を」。",

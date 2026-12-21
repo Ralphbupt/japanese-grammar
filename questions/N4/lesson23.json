@@ -10,7 +10,7 @@
     "options": [
       "ところ",
       "ばかり",
-      "はず",
+      "とき",
       "こと"
     ],
     "answer": 1,
@@ -31,8 +31,8 @@
       },
       null,
       {
-        "zh": "「買ったはずなのに」是“应该买了（却没买）”，和后面“已经坏了”接不上。",
-        "en": "「買ったはずなのに」 means \"I should have bought it (but didn't)\", which doesn't lead to \"it's already broken\"."
+        "zh": "「買ったとき」是“买的时候”，「この パソコンは 買ったときなのに」不成句。",
+        "en": "「買ったとき」 means \"when I bought it\"; 「この パソコンは 買ったときなのに」 doesn't make a sentence."
       },
       {
         "zh": "「買ったことなのに」不是日语的说法。",
@@ -191,8 +191,8 @@
         "en": "「出かけるまま」 doesn't work: 「まま」 follows a た-form, a ない-form or 「noun ＋ の」 and means leaving things as they are, not 'about to'."
       },
       {
-        "zh": "「ばかり」表示“刚刚”时接た形，「出かけるばかり」不是“正要出门”。",
-        "en": "「ばかり」 for \"just did\" follows the た-form; 「出かけるばかり」 doesn't mean \"about to go out\"."
+        "zh": "「ばかり」表示“刚刚”时接た形。「あとは 出かける ばかりだ」是“都准备好了，只等出门”，不和「今から」一起用；说“现在正要出门”用「ところ」。",
+        "en": "「ばかり」 for \"just did\" follows the た-form. 「あとは 出かける ばかりだ」 means \"everything is ready, all that's left is to go\" and doesn't go with 「今から」; for \"just about to go out now\" use 「ところ」."
       },
       null,
       {

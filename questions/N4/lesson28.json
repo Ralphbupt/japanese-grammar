@@ -625,8 +625,8 @@
       "en": "(At a restaurant) Waiter: I have your order. Please wait a moment."
     },
     "why": {
-      "zh": "线索：说话的是店员，接下客人订单的是店员自己。\n规则：我方接受对方的订单、预约、留言，用「受ける・聞く」的谦让语「承る」→「承りました」。\n辨析：「いただく」接的是东西、恩惠；接订单、预约这类“事”用「承る」。\nN2 考点：这是 N2 真题考过的敬语形式，比 N4 要求略高。",
-      "en": "Clue: The speaker is the waiter — the waiter is the one taking the order.\nRule: Your side accepting an order, booking or message takes 「承る」, the humble 「受ける・聞く」 → 「承りました」.\nContrast: 「いただく」 takes things and favors; for orders and bookings it's 「承る」.\nN2 exam form: this keigo has appeared in real N2 papers — a step above N4."
+      "zh": "线索：说话的是店员，接下客人订单的是店员自己。\n规则：我方接受对方的订单、预约、留言，用「受ける・聞く」的谦让语「承る」→「承りました」。\n辨析：「ご注文をいただきました」（收到了您的订单）也对；「承る」更强调“已受理，会照办”。两个都是谦让语，都不能再加尊敬的「〜れる」。\nN2 考点：这是 N2 真题考过的敬语形式，比 N4 要求略高。",
+      "en": "Clue: The speaker is the waiter — the waiter is the one taking the order.\nRule: Your side accepting an order, booking or message takes 「承る」, the humble 「受ける・聞く」 → 「承りました」.\nContrast: 「ご注文をいただきました」 (we've received your order) is also correct; 「承る」 stresses that the order is accepted and will be carried out. Both are humble, so neither can take the honorific 「〜れる」.\nN2 exam form: this keigo has appeared in real N2 papers — a step above N4."
     },
     "wrong": [
       null,
@@ -639,8 +639,8 @@
         "en": "「承る」 is humble; adding the honorific 「〜られる」 is wrong keigo."
       },
       {
-        "zh": "「いただく」是谦让语，加「〜かれる」变成尊敬，自相矛盾；而且接订单不用「いただく」。",
-        "en": "「いただく」 is humble; making it 「〜かれる」 turns it honorific — a contradiction, and orders aren't 「いただく」 anyway."
+        "zh": "「いただく」是谦让语，再加尊敬的「〜れる」变成「いただかれる」，自相矛盾，是错误敬语；说「ご注文をいただきました」才对。",
+        "en": "「いただく」 is humble; adding the honorific 「〜れる」 to make 「いただかれる」 is a contradiction and wrong keigo. 「ご注文をいただきました」 would be fine."
       }
     ]
   },

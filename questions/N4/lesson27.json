@@ -253,7 +253,7 @@
     "stem": "部長、きのう お送りした 写真は もう（　）か。",
     "options": [
       "ご覧に なりました",
-      "お見せに なりました",
+      "お見に なりました",
       "拝見しました",
       "お見せしました"
     ],
@@ -271,8 +271,8 @@
     "wrong": [
       null,
       {
-        "zh": "「お見せに なる」是“（部长）给别人看”，问的是部长有没有看照片。",
-        "en": "「お見せに なる」 is the manager showing something to someone; the question is whether he has looked at the photos."
+        "zh": "没有「お見になる」这种说法：「見る」的ます形去掉ます只剩一拍「見」，不能套「お〜になる」，要用专用尊敬语「ご覧になる」。",
+        "en": "There is no 「お見になる」: the ます-stem of 「見る」 is the single mora 「見」, so it can't go into お〜になる; use the special honorific 「ご覧になる」."
       },
       {
         "zh": "「拝見する」是谦让语，用于自己看，不能用来问部长。",
