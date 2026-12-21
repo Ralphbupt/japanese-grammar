@@ -38,14 +38,20 @@ module.exports = {
     { k: "q-mock", href: "{l}-mock-test/", zh: "模拟考试", en: "Mock tests", own: "mock-test" },
   ],
   // 语法学习 (aileen, 2026-12-22: Phase 2): the pages of the row `grammar`, switched with the tabs of their shared
-  // header (grammarHead() in build.js). Only what there is to learn from: the questions are 专项练习's, one link away.
+  // header (moduleHead() in build.js). Only what there is to learn from: the questions are 专项练习's, one link away.
   grammarTabs: [
     { href: "{L}/", zh: "课程学习", en: "Lessons" },
     { href: "{l}-cards/", zh: "语法记忆", en: "Memorize" },
     { href: "{l}-grammar-audio/", zh: "例句听读", en: "Listen & repeat" },
     { href: "jlpt-{l}-past-exam-grammar/", zh: "历年考点", en: "Past-test points" },
   ],
-  // 单词学习 (aileen, 2026-12-22: Phase 3.1): the pages of the row `word`, under the same header (wordHead()). The first
+  // Pages one step below a tab (aileen, 2026-12-22: Phase 4): the same header with that tab current, their name after it
+  // in the breadcrumb, a way back to it — and a link to them on the tab's own page (go).
+  grammarSub: [
+    { href: "{L}_grammar_list/", under: "{L}/", zh: "语法清单", en: "Grammar checklist", goZh: "查看语法清单", goEn: "Grammar checklist", backZh: "返回课程目录", backEn: "Back to the lessons" },
+    { href: "jlpt-{l}-key-grammar/", under: "jlpt-{l}-past-exam-grammar/", zh: "高频考点", en: "Key points", goZh: "查看高频考点", goEn: "Key grammar points", backZh: "返回历年考点", backEn: "Back to past-test points" },
+  ],
+  // 单词学习 (aileen, 2026-12-22: Phase 3.1): the pages of the row `word`, under the same header (moduleHead()). The first
   // two are one page, /{l}-words/, in two views (?tab=list, WORD_VIEW_JS): `v` = the view. `levels` = who has the page.
   wordTabs: [
     { href: "{l}-words/", v: "study", zh: "背单词", en: "Study" },

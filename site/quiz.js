@@ -121,6 +121,7 @@
     if (MOCK || CARDS || PAST || AT_HOME) return '';
     if (app.querySelector('.q-progress') && S.session && S.session.i < S.session.ids.length) return '#start=resume';
     if (app.querySelector('.q-dn')) return '#done';
+    var bk = FROM && lsKey(FROM.u); if (bk) return '#back=' + bk;   // a lesson's set, done: its result has no address of its own
     return '';
   };
   window.jpQuizState = {
@@ -173,7 +174,25 @@
     try { var r = document.referrer ? new URL(document.referrer) : null; live = !!r && r.origin === location.origin && r.pathname === u.split('#')[0] && history.length > 1; } catch (e) {}
     FROM = { k: k, u: u, live: live }; markFrom();
   }
-  function fromSet() { var f = S.session && S.session.from; FROM = f && BACK_TX[f.k] && /^\/[^/]/.test(f.u || '') ? { k: f.k, u: f.u, live: FROM && FROM.k === f.k && FROM.u === f.u && FROM.live } : null; markFrom(); }
+  function fromSet() { var f = S.session && S.session.from; FROM = f && BACK_TX[f.k] && /^\/[^/]/.test(f.u || '') ? { k: f.k, u: f.u, live: FROM && FROM.k === f.k && FROM.u === f.u && FROM.live } : null; if (FROM && FROM.k === 'lesson') FROM.u = lsBack(lsKey(FROM.u)); markFrom(); }
+  // A set opened from a lesson keeps the lesson in the address (aileen, 2026-12-22: Phase 4): #lesson=lesson02 for the
+  // lesson's questions, #ref=lesson02.2 for one point's. history.state.jpq tells a reload, or Back / Forward, from a new
+  // visit: 1 = under way (the same set goes on), 'done' = its result was shown. Nothing here reaches another tab.
+  function lsKey(u) { var m = /\/(lesson\d+)\/(?:#ql-(\d+))?/.exec(u || ''); return m ? m[1] + (m[2] ? '.' + m[2] : '') : ''; }
+  function lsBack(k) { var p = k.split('.'); return LESSON_BASE + p[0] + '/' + (p[1] ? '#ql-' + p[1] : '#le-practise'); }
+  function keepAddr(st) {
+    var k = FROM && FROM.k === 'lesson' && lsKey(FROM.u);
+    if (k) try { history.replaceState({ jpq: st }, '', location.pathname + location.search + (k.indexOf('.') > 0 ? '#ref=' : '#lesson=') + k); } catch (e) {}
+  }
+  // Reloaded after the result, or the set is no longer there (another one was begun elsewhere): say so, stay with the lesson.
+  function lost(done) {
+    view(false); keepAddr(done ? 'done' : 1);
+    var p = lsKey(FROM.u).split('.'), n = +p[0].replace(/\D/g, '');
+    app._lost = p[1] ? ['ref', p[0] + '#' + p[1]] : ['lesson', p[0]];
+    app.innerHTML = '<div class="q-card q-lost"><h2>' + (p[1] ? t('第 ' + n + ' 课 · 语法点练习', 'Lesson ' + n + ' · one point') : t('第 ' + n + ' 课 · 本课练习', 'Lesson ' + n + ' · practice')) + '</h2><p>' +
+      (done ? t('这一组已经做完了，答题记录都在。', 'This set is finished; your answers are saved.') : t('没有找到上次没做完的这一组，可以重新开始。', 'The unfinished set isn’t here any more. You can start again.')) +
+      '</p><p class="q-lost-b"><button class="q-btn q-btn-primary" data-act="lost-go">' + (done ? t('再练一组', 'Another set') : t('重新开始', 'Start again')) + '</button> <button class="q-btn" data-act="home">' + t('返回课文', 'Back to the lesson') + '</button></p></div>';
+  }
   function backTx() { var x = FROM && BACK_TX[FROM.k]; return x ? t(x[0], x[1]) : t('返回', 'Back'); }
   function leave() {
     if (!FROM) return false;
@@ -236,6 +255,7 @@
     fixReview();
     ALL = D.questions.filter(function (q) { return S.reported.indexOf(q.id) < 0; });
     if (firstQ()) startKind('daily'); else home();
+    app._booted = 1;
     // #home (语法学习 → 语法专项练习): this page's own home, where the reader chooses; no set by itself.
     if (location.hash === '#home') history.replaceState(null, '', location.pathname + location.search);
     // Deep links from other pages: #type=kanji, #lesson=lesson05, #ref=lesson05.3
@@ -281,7 +301,7 @@
       from('notes', LESSON_BASE + 'my-notes/');
       return start('one', q0.passage ? ALL.filter(function (q) { return q.passage === q0.passage; }) : [q0]);
     }
-    var m = location.hash.match(/^#(type|lesson|ref|start)=([\w.]+)$/);
+    var m = location.hash.match(/^#(type|lesson|ref|start|back)=([\w.]+)$/), was = history.state && history.state.jpq;
     if (m) {
       history.replaceState(null, '', location.pathname);
       if (m[1] === 'start') {
@@ -298,7 +318,20 @@
       else {
         // from a lesson page: its 练这个语法点 (#ref=lesson59.3) or its practice link (#lesson=lesson59)
         var lm = /^(lesson\d+)(?:\.(\d+))?$/.exec(m[1] === 'type' ? '' : m[2]);
-        if (lm) from('lesson', LESSON_BASE + lm[1] + '/' + (lm[2] ? '#ql-' + lm[2] : ''));
+        if (lm) {
+          from('lesson', lsBack(m[2]));
+          if (m[1] === 'back') return lost(true);
+          if (was) {   // reloaded, or come back to
+            var s1 = S.session;
+            if (s1 && (s1.level || LEVEL) === LEVEL && s1.from && s1.from.k === 'lesson' && lsKey(s1.from.u) === m[2] && s1.ids.every(function (id) { return Q[id]; })) {
+              if (s1.i < s1.ids.length) resumed();
+              if (S.session) return ask();
+              was = 'done';
+            }
+            return lost(was === 'done');
+          }
+        }
+        if (m[1] === 'back') return;
         startKind(m[1], m[1] === 'ref' ? m[2].replace('.', '#') : m[2]);
       }
     }
@@ -940,6 +973,7 @@
   function home() {
     view(true);
     if (FROM) { FROM = null; markFrom(); }
+    if (history.state && history.state.jpq && D && app._booted) history.replaceState(null, '', location.pathname + location.search);
     var size = setSize();
     var d = due().length, r = inReview().length;
     var h = '';
@@ -1243,6 +1277,7 @@
     var s = S.session, idx = at == null ? s.i : at;
     if (idx >= s.i) idx = s.i;
     if (idx >= s.ids.length) return summary();
+    keepAddr(1);
     var q = Q[s.ids[idx]];
     curs = null;
     if (q.passage) {
@@ -2181,7 +2216,7 @@
     // discussion board as a quiet row. The survey invitation (settings-modal.js) comes last.
     if (!chal && !MOCK && !PAST) h += rsMore(res.some(function (r) { return isCk(Q[r.id]); }), bad.length ? bad[0].id : '');
     app._share = chal ? chalShare(s.label) : { text: t('我在 jpnotes.dev 做了一组 JLPT ' + LEVEL + ' 练习题，' + res.length + ' 题对了 ' + ok + ' 题。免费题库，每题都有解析：', 'I just did a JLPT ' + LEVEL + ' practice set on jpnotes.dev: ' + ok + '/' + res.length + ' right. Free questions, each with an explanation:'), src: 'quiz_result' };
-    S.session = null; save();
+    S.session = null; save(); keepAddr('done');
     app._last = { kind: s.kind, label: s.label, base: s.base || (s.kind === 'retry' ? null : { kind: s.kind, label: s.label }), bad: bad.map(function (r) { return r.id; }) };
     app.innerHTML = h + '</div>';
     toTop();   // the last question's 看结果 is pressed at the bottom of a long answer area: start the result at its score
@@ -3509,6 +3544,7 @@
     else if (act === 'unfav') { S.fav[el.getAttribute('data-k')] = -Date.now(); save(); var fy = window.scrollY; favList(); window.scrollTo(0, fy); }
     else if (act === 'unreview') { delete S.review[el.getAttribute('data-k')]; save(); var y = window.scrollY; reviewList(); window.scrollTo(0, y); }
     else if (act === 'drop') { S.session = null; save(); home(); }
+    else if (act === 'lost-go') startKind(app._lost[0], app._lost[1]);
     else if (act === 'home') { if (!leave()) home(); }
     else if (act === 'opt') { if (curs && !cur.done) pickInGroup(+el.getAttribute('data-i')); else submit(+el.getAttribute('data-i')); }
     else if (act === 'group-submit') submitGroup();

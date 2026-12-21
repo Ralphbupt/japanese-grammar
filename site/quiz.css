@@ -1049,3 +1049,5 @@ body.quiz-busy .q-head-sync { display: none; }
   .q-rs .q-card { border: 1px solid var(--border); border-radius: var(--radius-xl, 12px); background: var(--card-bg); }
   .q-rs > .q-top { padding-left: 0; }
 }
+.q-lost h2 { margin: 0 0 .5rem; font-size: 1.15rem; }
+.q-lost-b { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1rem 0 0; }

@@ -279,7 +279,7 @@
       h1El.textContent = zh ? '第 ' + n + ' 课听读' : 'Lesson ' + n + ' audio';
       leadEl.textContent = (sm ? sm.textContent + (zh ? '。' : '. ') : '') + (zh ? '这一课的 ' + its.length + ' 个语法点，连例句一起朗读，' + fmt(only.t1 - only.t0) + '。点任意一行，从那里开始听。' : 'The ' + its.length + ' grammar point' + (its.length > 1 ? 's' : '') + ' of this lesson, examples read aloud, ' + fmt(only.t1 - only.t0) + '. Tap any line to start there.');
       var lv = page.replace(/^.*(n[1-5]).*$/i, '$1').toUpperCase();
-      leadEl.after(oneNav('<a href="' + dir + id + '/">' + (zh ? '← 回到第 ' + n + ' 课' : '← Back to lesson ' + n) + '</a><a href="' + location.pathname + '" data-gaall>' + (zh ? '看 ' + lv + ' 全部语法点' : 'All ' + lv + ' grammar points') + '</a>'));
+      leadEl.after(oneNav('<a href="' + dir + id + '/#le-practise">' + (zh ? '← 回到第 ' + n + ' 课' : '← Back to lesson ' + n) + '</a><a href="' + location.pathname + '" data-gaall>' + (zh ? '看 ' + lv + ' 全部语法点' : 'All ' + lv + ' grammar points') + '</a>'));
       var nx = hs[k + 1], pv = hs[k - 1], ln = function (x, b) { var m = +x.id.replace(/\D/g, ''); return '<a href="#' + x.id + '">' + (zh ? (b ? '← 第 ' + m + ' 课听读' : '第 ' + m + ' 课听读 →') : (b ? '← Lesson ' + m : 'Lesson ' + m + ' →')) + '</a>'; };
       root.after(oneNav((pv ? ln(pv, true) : '<span></span>') + (nx ? ln(nx) : '')));
     } else { only = null; h1El.innerHTML = whole[0]; leadEl.innerHTML = whole[1]; }

@@ -99,27 +99,31 @@ function skillTabs(id, lang, html) {
 // stays below it as the title of its content; its row of links to other pages moves to the end. The questions' own
 // page (/n5-grammar/, /n5-vocabulary/) has no tabs, only a link back to the module.
 const MODULES = [
-  { tabs: () => NAV.grammarTabs, home: "{L}/", zh: "语法学习", en: "grammar", q: "{l}-grammar", qzh: "语法专项练习", qen: "Grammar questions" },
+  { tabs: () => NAV.grammarTabs, sub: NAV.grammarSub, home: "{L}/", zh: "语法学习", en: "grammar", q: "{l}-grammar", qzh: "语法专项练习", qen: "Grammar questions" },
   { tabs: () => NAV.wordTabs, home: "", zh: "单词学习", en: "words", q: "{l}-vocabulary", qzh: "词汇专项练习", qen: "Vocabulary questions" },
 ];
-const pageBuilt = (x, L) => /-grammar-audio$/.test(x) ? fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${L.toLowerCase()}.json`)) : /^jlpt-/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", "guides", `${x}.md`)) : true;
+const pageBuilt = (x, L) => /-grammar-audio$/.test(x) ? fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${L.toLowerCase()}.json`)) : /^N\d_grammar_list$/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", L, `${x}.md`)) : /^jlpt-/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", "guides", `${x}.md`)) : true;
 function moduleHead(id, lang, html) {
   const en = lang.code === "en", base = SITE_PATH + lang.dir;
-  const L = "N" + ((id.match(/^(?:jlpt-)?n([1-5])-/) || id.match(/^N([1-5])$/) || [])[1] || "");
+  const L = "N" + ((id.match(/^(?:jlpt-)?n([1-5])-/) || id.match(/^N([1-5])(?:_grammar_list)?$/) || [])[1] || "");
   if (L.length !== 2) return html;
-  const M = MODULES.find((m) => sbFill(m.q, L) === id || m.tabs().some((t) => sbFill(t.href, L).split("/")[0] === id));
+  const M = MODULES.find((m) => sbFill(m.q, L) === id || m.tabs().concat(m.sub || []).some((t) => sbFill(t.href, L).split("/")[0] === id));
   if (!M) return html;
   const tabs = M.tabs().filter((t) => !t.levels || t.levels.includes(L)).map((t) => ({ ...t, url: sbFill(t.href, L), id: sbFill(t.href, L).split("/")[0] }));
   const qid = sbFill(M.q, L), mod = en ? `${L} ${M.en}` : `${L} ${M.zh}`, home = `${base}${tabs[0].url}`;
   if (qid === id) return html.replace(/(<header class="quiz-head"><h1>.*?<\/h1><p>.*?<\/p>)/s, (m) => `${m}<p class="gh-back"><a data-nav="learn_link" href="${home}">${en ? `Learn ${L} ${M.en}` : `前往${M.zh}`} →</a></p>`);
   // a page in two views names both; WORD_VIEW_JS shows the one the address asks for
-  const mine = tabs.filter((t) => t.id === id), views = mine.length > 1, cur = mine[0], first = cur === tabs[0] && !views;
-  const last = mine.map((t) => `<span class="breadcrumb-current"${views ? ` data-wv="${t.v}"` : ""}>${en ? t.en : t.zh}</span>`).join("");
+  const subs = (M.sub || []).map((x) => ({ ...x, id: sbFill(x.href, L).slice(0, -1), up: sbFill(x.under, L) })).filter((x) => pageBuilt(x.id, L));
+  const sub = subs.find((x) => x.id === id), down = sub ? [] : subs.filter((x) => x.up.slice(0, -1) === id);
+  const mine = tabs.filter((t) => t.id === (sub ? sub.up.slice(0, -1) : id)), views = mine.length > 1, cur = mine[0], first = cur === tabs[0] && !views && !sub;
+  const last = sub ? `<a href="${base}${sub.up}">${en ? cur.en : cur.zh}</a><span class="sep">/</span><span class="breadcrumb-current">${en ? sub.en : sub.zh}</span>` : mine.map((t) => `<span class="breadcrumb-current"${views ? ` data-wv="${t.v}"` : ""}>${en ? t.en : t.zh}</span>`).join("");
   const head = `<nav class="breadcrumb" aria-label="breadcrumb">
     ${HOME_CRUMB(en)}<span class="sep">/</span><span>${en ? "Learn" : "系统学习"}</span><span class="sep">/</span>${first && M.home ? `<span>${mod}</span>` : `<a href="${home}">${mod}</a>`}<span class="sep">/</span>${last}
   </nav>
   <div class="gh"><p class="gh-t">${mod}</p><a class="gh-q" data-nav="drill_link" href="${base}${qid}/#home">${en ? M.qen : M.qzh} →</a></div>
-  <nav class="sk-tabs gh-tabs" aria-label="${mod}">${tabs.filter((t) => pageBuilt(t.id, L)).map((t) => `<a data-nav="tab"${views && t.v ? ` data-v="${t.v}"` : ""} href="${base}${t.url}"${t === cur ? ' aria-current="page"' : ""}>${en ? t.en : t.zh}</a>`).join("")}</nav>${views ? `<script>${WORD_VIEW_JS}</script>` : ""}`;
+  <nav class="sk-tabs gh-tabs" aria-label="${mod}">${tabs.filter((t) => pageBuilt(t.id, L)).map((t) => `<a data-nav="tab"${views && t.v ? ` data-v="${t.v}"` : ""} href="${base}${t.url}"${t === cur ? ' aria-current="page"' : ""}>${en ? t.en : t.zh}</a>`).join("")}</nav>${views ? `<script>${WORD_VIEW_JS}</script>` : ""}${sub ? `
+  <p class="gh-sub"><a data-nav="tab" href="${base}${sub.up}">← ${en ? sub.backEn : sub.backZh}</a></p>` : down.map((x) => `
+  <p class="gh-sub gh-sub-go"><a data-nav="tab" href="${base}${x.id}/">${en ? x.goEn : x.goZh} →</a></p>`).join("")}`;
   const a = html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")), b = html.indexOf("</nav>", a);
   if (a < 0) throw new Error(`moduleHead: no breadcrumb on ${id}`);
   html = html.slice(0, a) + head + html.slice(b + 6);
@@ -1174,7 +1178,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
   document.addEventListener('click', function(e) {
-    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .gh a[href], .gh-back a[href]');
+    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .gh a[href], .gh-back a[href], .gh-sub a[href]');
     if (!a) return;
     var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
@@ -3749,7 +3753,7 @@ async function main() {
   ${sbHead("learn", "系统学习", "Learn")}
   ${learn.slice(0, gAt).join("\n  ")}
   <div class="nav-group-wrap" data-level="${L}">
-    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 全部课文</span><span class="lang-en">All ${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
+    <button type="button" class="nav-group" aria-expanded="false"><span class="nav-group-label"><span class="lang-zh">${L} 课程目录</span><span class="lang-en">All ${L} lessons</span></span><span class="nav-caret" aria-hidden="true">▸</span></button>
     <div class="nav-group-items">
       ${groupItems.filter((x) => !x.includes("_grammar_list/")).map((x) => {
         // N5 / N4: a small heading where each block of lessons starts (lesson-groups.js).
@@ -4228,14 +4232,15 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     if (mlvb) { mlvb.querySelector('b').textContent = lv; mlvs.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lv') === lv ? 'true' : 'false'); }); }
   }
   if (!LV.test(lastLv || '')) lastLv = null;
-  // Where a pick in the level list leads: the same kind of page at that level; a lesson, a level overview or a
-  // checklist → that level's overview (its lessons). '' = stay: the page belongs to no level (the kana chart
+  // Where a pick in the level list leads: the same kind of page at that level; a lesson or a level overview →
+  // that level's overview (its lessons). '' = stay: the page belongs to no level (the kana chart
   // too, which is in every level's list), or it is this level's already.
   function lvPage(lv) {
     if (lv === pageLv || slug === 'lesson00') return '';
     var n = lv.toLowerCase(), base = /^\\/zh(\\/|$)/.test(path) ? '/zh/' : '/', m = slug.match(/^(jlpt-)?n[1-5]-(.+)$/), sfx = m && (m[2] === 'kanji' && !/^N[45]$/.test(lv) ? 'words' : m[2]);
     if (m && ((m[1] && /^(key|past-exam)-grammar$/.test(sfx)) || (!m[1] && /^(practice|vocabulary|grammar|listening|reading|writing|mock-test|cards|words|kanji|vocabulary-list|grammar-audio|news|news-audio)$/.test(sfx)))) return base + (m[1] || '') + n + '-' + sfx + '/' + (m[2] === 'words' && window.jpWordView && window.jpWordView.list() ? '?tab=list' : '');
-    return m || /^N[1-5](_grammar_list)?$/.test(slug) || /^lesson\\d+$/.test(slug) ? base + lv + '/' : '';
+    if (/^N[1-5]_grammar_list$/.test(slug)) return base + lv + '_grammar_list/';
+    return m || /^N[1-5]$/.test(slug) || /^lesson\\d+$/.test(slug) ? base + lv + '/' : '';
   }
   var curLevel = pageLv || pick || lastLv;
   showLv(curLevel || 'N5');
@@ -4921,8 +4926,11 @@ ${AI_SCRIPT}
     if (r >= 0) body = body.slice(0, r);
     return { body: body.replace(/(?:\s*<hr\s*\/?>)+\s*$/, "\n") + tail, rel };
   };
-  // The lesson before / after this one; the level checklists stand between the levels in the list.
-  const realLesson = (li, step) => { for (let i = li + step; lessonPages[i]; i += step) if (/^lesson\d+$/.test(lessonPages[i].id)) return lessonPages[i]; return null; };
+  // The one order of a course (aileen, 2026-12-22: Phase 4): the lessons of the level as its overview lists them,
+  // without the kana chart, the checklists and the guides. A lesson's top, its end, <link rel="prev / next"> and the
+  // home panel's next lesson all read it; the first has nothing before it, the last nothing after it.
+  const course = (lv) => lessonPages.filter((l) => l.level === lv && /^lesson\d+$/.test(l.id) && l.id !== "lesson00");
+  const courseStep = (lesson, step) => { const c = course(lesson.level), i = c.indexOf(lesson); return i < 0 ? null : c[i + step] || null; };
   const lessonName = (l, en) => {
     const zh = l.title.split("||")[0], t = (en ? l.title.split("||")[1] || zh : zh).replace(/^\s*Lesson\s+\d+\s*[–—-]\s*/, "").split(" — ");
     // "核心助词详解（に・で・へ…）": patterns in brackets are the patterns too
@@ -4937,12 +4945,12 @@ ${AI_SCRIPT}
     const card = (en) => {
       if (!next) return en
         ? `<small>${lv} · Lesson ${num(lesson)}</small><b>This is the last grammar lesson</b><span class="le-go-t">See all ${lv} lessons →</span>`
-        : `<small>${lv} · 第 ${num(lesson)} 课</small><b>这是最后一篇语法课</b><span class="le-go-t">查看 ${lv} 全部课文 →</span>`;
+        : `<small>${lv} · 第 ${num(lesson)} 课</small><b>这是最后一篇语法课</b><span class="le-go-t">返回课程目录 →</span>`;
       const n = lessonName(next, en);
       return `<small>${en ? `Next · ${next.level} Lesson ${num(next)}` : `下一课 · ${next.level} 第 ${num(next)} 课`}</small><b>${n.t}</b>${n.p ? `<span class="le-pts" lang="ja">${n.p.split("/").join("・")}</span>` : ""}<span class="le-go-t">${en ? "Start the next lesson →" : "开始下一课 →"}</span>`;
     };
     const nextCard = `<a class="le-next${next ? " pn-next" : ""}" href="${SITE}${next ? next.id : lv}/">${["zh", "en"].map((c) => `<span class="lang-${c}"><span class="le-nx">${card(c === "en")}</span></span>`).join("")}</a>`;
-    const back = `<p class="le-back">${prev ? `<a class="pn-prev" href="${SITE}${prev.id}/">← ${T2(`上一课：${lessonName(prev, false).t}`, `Previous: ${lessonName(prev, true).t}`)}</a>` : ""}<a href="${SITE}${lv}/">${T2("返回全部课文", "All lessons")}</a></p>`;
+    const back = `<p class="le-back">${prev ? `<a class="pn-prev" href="${SITE}${prev.id}/">← ${T2(`上一课：${lessonName(prev, false).t}`, `Previous: ${lessonName(prev, true).t}`)}</a>` : ""}<a href="${SITE}${lv}/">${T2("返回课程目录", "All lessons")}</a></p>`;
     // Links to this level and below first; patterns not taught yet come after them.
     const up = (a) => ((rank[(a.match(/cross-link-level">(N\d)/) || [])[1]] || 0) > rank[lv] ? 1 : 0);
     const rel = split.rel.map((a, i) => ({ a, i })).sort((x, y) => up(x.a) - up(y.a) || x.i - y.i).map((x) => `<li>${x.a.replace('<span class="cross-link-level">guides</span>', `<span class="cross-link-level">${T2("专题", "Guide")}</span>`)}</li>`);
@@ -4957,10 +4965,10 @@ ${AI_SCRIPT}
     const more = !(related || material) ? "" : `<section><h2>${T2("延伸学习", "Explore more")}</h2>${related}${material}%%B%%</section>`;
     // The kana page has its own practice and its own way on (.kn-next, the page's solid button).
     if (id === "lesson00") return `<div class="ls-end">
-  ${more.replace("%%B%%", `<p class="le-back"><a href="${SITE}N5_grammar_list/">${T2("N5 语法清单", "N5 grammar checklist")}</a><a href="${SITE}${lv}/">${T2("返回全部课文", "All lessons")}</a></p>`)}
+  ${more.replace("%%B%%", `<p class="le-back"><a href="${SITE}N5_grammar_list/">${T2("N5 语法清单", "N5 grammar checklist")}</a><a href="${SITE}${lv}/">${T2("返回课程目录", "All lessons")}</a></p>`)}
   </div>`;
     return `<div class="ls-end${total ? "" : " le-noq"}">
-  ${quiz || audio ? `<section><h2>${T2("课后巩固", "Practise")}</h2>${quiz}${audio}</section>` : ""}
+  ${quiz || audio ? `<section id="le-practise"><h2>${T2("课后巩固", "Practise")}</h2>${quiz}${audio}</section>` : ""}
   <section><h2>${T2("继续学习", "Keep going")}</h2>${nextCard}${back}</section>
   ${more.replace("%%B%%", "")}
   </div>`;
@@ -4969,8 +4977,9 @@ ${AI_SCRIPT}
     const lesson = lessonPages[li];
     // Prev/next stay inside the course or inside the guide's group, never across.
     const sameKind = (l) => l && (l.level === "guides") === (lesson.level === "guides") && l.guideGroup === lesson.guideGroup;
-    const prevLesson = sameKind(lessonPages[li - 1]) ? lessonPages[li - 1] : null;
-    const nextLesson = sameKind(lessonPages[li + 1]) ? lessonPages[li + 1] : null;
+    const inGuides = lesson.level === "guides";
+    const prevLesson = !inGuides ? courseStep(lesson, -1) : sameKind(lessonPages[li - 1]) ? lessonPages[li - 1] : null;
+    const nextLesson = !inGuides ? courseStep(lesson, 1) : sameKind(lessonPages[li + 1]) ? lessonPages[li + 1] : null;
     // SEO-friendly English-first title & description targeting English-speaking
     // JLPT learners. The Japanese grammar terms (cleanPoints) are kept verbatim
     // since learners search them directly (e.g. "おかげで grammar"); the wrapper
@@ -5044,7 +5053,7 @@ ${AI_SCRIPT}
     const lsTop = !lsPage ? "" : `<nav class="breadcrumb ls-crumb" aria-label="breadcrumb">
     <a href="${SITE}"><span class="lang-zh">首页</span><span class="lang-en">Home</span></a><span class="sep">/</span><a href="${SITE}${lesson.level}/">${lesson.level}</a><span class="sep">/</span><a href="${SITE}${lesson.level}/"><span class="lang-zh">语法课程</span><span class="lang-en">Grammar lessons</span></a><span class="sep">/</span><span class="breadcrumb-current"><span class="lang-zh">第 ${lsNum} 课</span><span class="lang-en">Lesson ${lsNum}</span></span>
   </nav>
-  <nav class="ls-nav" aria-label="lesson navigation top">${lsSide(prevLesson, "ls-prev", "← 上一课", "← Previous")}<a class="ls-all" href="${SITE}${lesson.level}/"><span class="lang-zh">全部课文</span><span class="lang-en">All lessons</span></a>${lsSide(nextLesson, "ls-next", "下一课 →", "Next →")}</nav>`;
+  <nav class="ls-nav" aria-label="lesson navigation top">${lsSide(prevLesson, "ls-prev", "← 上一课", "← Previous")}<a class="ls-all" href="${SITE}${lesson.level}/"><span class="lang-zh">课程目录</span><span class="lang-en">All lessons</span></a>${lsSide(nextLesson, "ls-next", "下一课 →", "Next →")}</nav>`;
     const lsSplit = lsPage || lesson.id === "lesson00" ? lessonSplit(lesson.html, lesson.id) : null;
     const LS_BTN = `<button type="button" class="ls-toc-btn" data-ls="head" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span><span class="lang-zh">本课目录</span><span class="lang-en">Contents</span></span><i aria-hidden="true"></i></button>`;
 
@@ -5225,7 +5234,7 @@ ${sidebarMarkupHtml}
     ${nextHtml}
   </nav>`}
   <article class="lesson active">${lsPage ? presentLesson(addQuizLinks(lsSplit.body, lesson.id, lessonLevel), lesson).replace(/(<h1 class="lesson-h1">[\s\S]*?<\/h1>)/, (m) => `<div class="ls-h">${m}${LS_BTN}</div>`) : presentLesson(addQuizLinks(lsSplit ? lsSplit.body : lesson.html, lesson.id, lessonLevel), lesson)}</article>${lsPage ? `<script>${fs.readFileSync(path.join(__dirname, "site", "lesson-toc.js"), "utf-8")}</script>` : ""}
-  ${lsSplit ? lessonEnd(lesson, realLesson(li, -1), realLesson(li, 1), lsSplit) : `<nav class="prev-next" aria-label="lesson navigation">
+  ${lsSplit ? lessonEnd(lesson, prevLesson, nextLesson, lsSplit) : `<nav class="prev-next" aria-label="lesson navigation">
     ${prevHtml}
     ${nextHtml}
   </nav>
@@ -8142,7 +8151,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       const en = lang.code === "en", v = langVariant("my-grammar", lang), m = mgMeta[lang.code];
       writeLangPage("my-grammar", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${mgCss}${switcher("my-grammar", en)}<div id="mg-app" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-qrefs="${qrefsSrc}"><p class="mg-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}my-grammar.js?v=${mgHash}" defer></script>`,
+        body: `${wbCss}${mgCss}${switcher("my-grammar", en)}<p class="gh-sub gh-sub-go"><a id="mg-cards" data-nav="learn_link" href="${SITE_PATH}n5-cards/">${en ? "Memorize grammar" : "前往语法记忆"} →</a></p><script>(function(){var a=document.getElementById('mg-cards');function f(){var l;try{l=localStorage.getItem('jp_sb_lv')}catch(e){}if(/^N[1-5]$/.test(l||''))a.href=a.href.replace(/n[1-5]-cards/,l.toLowerCase()+'-cards')}f();window.addEventListener('jp-lv',f)})();</script><div id="mg-app" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-qrefs="${qrefsSrc}"><p class="mg-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}my-grammar.js?v=${mgHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
@@ -9802,7 +9811,10 @@ html:has(#content.gram) { scrollbar-gutter: stable; }
 #content.gram .quiz-head { margin-bottom: 1rem; }
 #content.gram .quiz-head > p, #content.gram .seo-lead p { margin: 0; font-size: .92rem; color: var(--text-muted); }
 .quiz-head .gh-back { margin-top: .5rem; font-size: .92rem; }
-.gh-back a { color: var(--ui); text-decoration: none; }
+.gh-back a, .gh-sub a { color: var(--ui); text-decoration: none; }
+.gh-sub { margin: -.6rem 0 1.1rem; font-size: .92rem; line-height: 1.6; }
+.gh-sub a:hover { text-decoration: underline; }
+.wb-switch + .gh-sub { margin-top: .9rem; }
 .gh-more { margin: 2.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--border); }
 .gh-more .quiz-nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin: 0; font-size: .85rem; line-height: 1.8; }
 .gh-more .quiz-nav a { color: var(--text-muted); text-decoration: none; }
