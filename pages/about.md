@@ -26,20 +26,36 @@ jpnotes.dev is a free JLPT N5 → N1 grammar reference and question bank, with e
 Lessons, practice questions and Ask AI are free; the one paid feature is AI speaking practice, jpnotes Speaking (in development, not open yet; see [pricing](/pricing/)). Lessons and practice pages end with a tutor card marked PR: an italki or Preply referral link, and if you book through it the site earns a commission at no extra cost to you. On English pages the Preply card is Preply's own banner image, loaded from its affiliate platform Impact (impactradius-go.com, pxf.io), so Impact sees your IP and counts a view when it is shown. Visits are counted anonymously with Google Analytics and Cloudflare Web Analytics (no cookies). When the design changes, readers are randomly shown the old or the new version; the site's server then only adds up anonymous counts per group (shown the experiment, pages, questions answered and whether right, sets finished, with coarse details such as level, phone or desktop, country). No IP is kept, and there is no identifier that could tie these counts to a person.
 :::
 
+<a id="author"></a>
+
 ## 关于作者||About the author
 
 :::zh
-- GitHub：[Ralphbupt](https://github.com/Ralphbupt)
-- 邮箱：[hello@jpnotes.dev](mailto:hello@jpnotes.dev)（更多联系方式见[联系我们](/contact/)）
-- 这是**个人项目**，没有团队。网站的收入来自页面上标着 PR 的找老师推广卡片，以后还有 AI 口语陪练的套餐（开发中），用来支付服务器、AI 和语音合成等费用
-- 反馈和提问：每个课程和练习页底部都有评论框（可以选「公开发到讨论区」或「只发给 jpnotes」），也可以在[讨论区](/zh/discuss/)发帖；不方便公开的事发邮件
+我是 jpnotes.dev 的作者，母语是中文，住在日本，自己也在备考 JLPT。我不是日语老师，本站也不是机构，和 JLPT 主办方没有关系。
+
+**为什么做这个站。** 2026 年 4 月开始，我边学边把语法整理成笔记：怎么接、什么意思、和哪个语法容易混。后来把笔记放到网上，再配上练习题、听力和模拟题，就成了现在的样子。我自己备考也用它。
+
+**我负责什么。** 决定写什么、怎么讲，检查内容，修正读者指出的错误。练习题、N1 课文和语音用到了 AI，哪些是 AI 做的、怎么检查，都写在下面的「内容生产方式」里。
+
+**发现错误请告诉我。** 我会看每一条反馈。课程和练习页底部有评论框，可以选「公开发到讨论区」或「只发给 jpnotes」，也可以在[讨论区](/zh/discuss/)发帖，或写信到 [hello@jpnotes.dev](mailto:hello@jpnotes.dev)（更多方式见[联系我们](/contact/)）。
+
+**收入从哪来。** 这是个人项目。收入来自页面上标着 PR 的找老师推广卡片，以后还有 AI 口语陪练的套餐（开发中），用来支付服务器、AI 和语音合成等费用。
+
+代码和课文公开在 GitHub：[Ralphbupt](https://github.com/Ralphbupt)。
 :::
 
 :::en
-- GitHub: [Ralphbupt](https://github.com/Ralphbupt)
-- Email: [hello@jpnotes.dev](mailto:hello@jpnotes.dev) (more ways to reach me on the [contact page](/contact/))
-- This is a **personal project** with no team. The site's income comes from the tutor cards marked PR and, once it opens, AI speaking practice plans; it pays for hosting, AI and text-to-speech
-- Feedback and questions: every lesson and practice page ends with a comment box (choose "Post publicly" or "Send to jpnotes only"), or post on the [discussion board](/discuss/); email for anything private
+I make jpnotes.dev. My first language is Chinese, I live in Japan, and I'm studying for the JLPT too. I'm not a Japanese teacher, this site isn't an institution, and it has no connection with the organisers of the JLPT.
+
+**Why I made it.** In April 2026 I started turning the grammar I was learning into notes: how each pattern attaches, what it means, and which patterns it gets confused with. I put the notes online, then added practice questions, listening and mock tests. I use it for my own exam prep too.
+
+**What I do.** I decide what to cover and how to explain it, check the content, and fix the mistakes readers point out. AI is used for the practice questions, the N1 lessons and the audio. What was made with AI, and how it was checked, is under "How content is produced" below.
+
+**Please tell me about mistakes.** I read every message. Lessons and practice pages end with a comment box (choose "Post publicly" or "Send to jpnotes only"). You can also post on the [discussion board](/discuss/) or write to [hello@jpnotes.dev](mailto:hello@jpnotes.dev) (more ways on the [contact page](/contact/)).
+
+**Where the money comes from.** This is a personal project. Its income comes from the tutor cards marked PR and, once it opens, AI speaking practice plans. It pays for hosting, AI and text-to-speech.
+
+The code and lessons are public on GitHub: [Ralphbupt](https://github.com/Ralphbupt).
 :::
 
 ## 内容生产方式||How content is produced
