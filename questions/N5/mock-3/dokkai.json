@@ -157,6 +157,10 @@
     "questions": [
       {
         "q": "十四日の 午前 十一時に、トイレへ 行きたい 人は どう しますか。",
+        "tr": {
+          "zh": "14日上午十一点想去厕所的人怎么办？",
+          "en": "What should people do if they want to go to the toilet at 11 a.m. on the 14th?"
+        },
         "options": [
           "となりの へやの トイレを かります。",
           "自分の へやの トイレを つかいます。",
@@ -206,6 +210,10 @@
     "questions": [
       {
         "q": "田中さんは あした 会社へ 行く 前に、何を 買いますか。",
+        "tr": {
+          "zh": "田中明天去公司之前买什么？",
+          "en": "What will Tanaka buy before going to the office tomorrow?"
+        },
         "options": [
           "おちゃと コーヒーを 買います。",
           "おちゃだけ 買います。",
@@ -255,6 +263,10 @@
     "questions": [
       {
         "q": "ロイさんは いつ かばんが ない ことが わかりましたか。",
+        "tr": {
+          "zh": "罗伊是什么时候发现包不见了的？",
+          "en": "When did Roy realise the bag was gone?"
+        },
         "difficulty": 1,
         "options": [
           "家に かえって、ばんごはんを 食べた 後",
@@ -291,6 +303,10 @@
       },
       {
         "q": "ロイさんは どうして 金曜日の よる、その 駅へ 行きませんでしたか。",
+        "tr": {
+          "zh": "罗伊为什么星期五晚上没有去那个车站？",
+          "en": "Why didn't Roy go to that station on Friday night?"
+        },
         "difficulty": 3,
         "options": [
           "十時までに その 駅へ 行く ことが できないから",
@@ -341,6 +357,10 @@
     "questions": [
       {
         "q": "リンさんは どれを かりますか。",
+        "tr": {
+          "zh": "林借哪一种？",
+          "en": "Which one will Lin rent?"
+        },
         "options": [
           "ふつうの じてんしゃを 四時間 かります。",
           "でんどう じてんしゃを 四時間 かります。",

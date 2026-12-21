@@ -130,7 +130,7 @@
       "lesson44#4"
     ],
     "difficulty": 2,
-    "stem": "部長に直接頼まれたら、どんなに忙しくても（　）。",
+    "stem": "本当は断りたいが、部長に直接頼まれたら、どんなに忙しくても（　）。",
     "options": [
       "引き受けざるを得ない",
       "引き受けずにはいられない",
@@ -138,20 +138,20 @@
       "引き受けっこない"
     ],
     "answer": 0,
-    "full": "部長に直接頼まれたら、どんなに忙しくても引き受けざるを得ない。",
+    "full": "本当は断りたいが、部長に直接頼まれたら、どんなに忙しくても引き受けざるを得ない。",
     "tr": {
-      "zh": "如果是部长亲自拜托，不管多忙都不得不接下来。",
-      "en": "If the department head asks me himself, I have no choice but to take it on, however busy I am."
+      "zh": "其实很想推掉，但如果是部长亲自拜托，不管多忙都不得不接下来。",
+      "en": "I'd really like to say no, but if the department head asks me in person, I have no choice but to take it on, however busy I am."
     },
     "why": {
-      "zh": "线索：「部長に直接頼まれたら」「どんなに忙しくても」：再忙也推不掉，是情况所迫。\n规则：ない形词干（「引き受け」）＋「ざるを得ない」＝不得不……，虽然不情愿，但别无选择。\n辨析：「ずにはいられない」形式相似，但说的是情绪上忍不住：「笑わずにはいられない」＝忍不住笑；被外部情况逼着去做时用「ざるを得ない」。",
-      "en": "Clue: 「部長に直接頼まれたら」 and 「どんなに忙しくても」: you can't turn it down however busy you are, so circumstances are forcing you.\nRule: the ない-form stem (「引き受け」) ＋ 「ざるを得ない」 = have no choice but to …, reluctantly.\nContrast: 「ずにはいられない」 looks similar but is an emotion you can't hold back: 「笑わずにはいられない」 = can't help laughing. When outside circumstances push you, use 「ざるを得ない」."
+      "zh": "线索：「本当は断りたいが」「部長に直接頼まれたら」：心里不愿意，却推不掉，是情况所迫。\n规则：ない形词干（「引き受け」）＋「ざるを得ない」＝不得不……，虽然不情愿，但别无选择。\n辨析：「ずにはいられない」形式相似，但说的是情绪上忍不住：「笑わずにはいられない」＝忍不住笑；被外部情况逼着去做时用「ざるを得ない」。",
+      "en": "Clue: 「本当は断りたいが」 and 「部長に直接頼まれたら」: the speaker would rather refuse, but circumstances are forcing them.\nRule: the ない-form stem (「引き受け」) ＋ 「ざるを得ない」 = have no choice but to …, reluctantly.\nContrast: 「ずにはいられない」 looks similar but is an emotion you can't hold back: 「笑わずにはいられない」 = can't help laughing. When outside circumstances push you, use 「ざるを得ない」."
     },
     "wrong": [
       null,
       {
-        "zh": "「ずにはいられない」是情绪上忍不住，接工作不是控制不住的冲动。",
-        "en": "「ずにはいられない」 is an emotional urge you can't hold back; accepting work isn't an impulse."
+        "zh": "「ずにはいられない」是情绪上忍不住，可说话人「本当は断りたい」，并不是自己忍不住想接。",
+        "en": "「ずにはいられない」 is an emotional urge you can't hold back; but the speaker 「本当は断りたい」, so there is no urge to accept."
       },
       {
         "zh": "「かねる」是“难以接受”，和「どんなに忙しくても」（再忙也……）的让步逻辑相反。",
@@ -578,11 +578,11 @@
       "lesson39#4"
     ],
     "difficulty": 2,
-    "stem": "薬を飲んだのに、熱は [_] [★] [_] [_] しまった。",
+    "stem": "薬を飲んだのに、熱は [_] [★] [_] [_] 。",
     "options": [
-      "かえって",
+      "かえって上がって",
       "下がる",
-      "上がって",
+      "しまった",
       "どころか"
     ],
     "order": [
@@ -597,8 +597,8 @@
       "en": "I took the medicine, but far from going down, my fever actually went up."
     },
     "why": {
-      "zh": "线索：「どころか」和「かえって」都在，句尾是「しまった」，想到「AどころかかえってB」（不但没A，反而B）。\n怎么排：「どころか」接在预期的「下がる」后面：「下がるどころか」；「かえって」修饰实际发生的「上がって」，再接句尾「しまった」。顺序：下がる → どころか → かえって → 上がって，★ 是「どころか」。\n容易错：把「上がって」放到「どころか」前面。「どころか」前面是被否定的预期（吃了药该退烧），后面才是相反的事实。",
-      "en": "Clue: 「どころか」 and 「かえって」 are both there, with 「しまった」 at the end: think 「A どころか かえって B」 (far from A, actually B).\nOrder: 「どころか」 follows the expected 「下がる」: 「下がるどころか」; 「かえって」 modifies what really happened, 「上がって」, which joins 「しまった」: 下がる → どころか → かえって → 上がって. The ★ is 「どころか」.\nTrap: Putting 「上がって」 before 「どころか」. Before 「どころか」 goes the expectation being denied (the medicine should bring the fever down); the opposite fact comes after it."
+      "zh": "线索：「どころか」和「かえって上がって」都在，想到「AどころかかえってB」（不但没A，反而B）。\n怎么排：「どころか」接在预期的「下がる」后面：「下がるどころか」；「かえって上がって」是实际发生的事，后面接「しまった」结句。顺序：下がる → どころか → かえって上がって → しまった，★ 是「どころか」。\n容易错：把「かえって上がって」放到「どころか」前面。「どころか」前面是被否定的预期（吃了药该退烧），后面才是相反的事实。",
+      "en": "Clue: 「どころか」 and 「かえって上がって」 are both there: think 「A どころか かえって B」 (far from A, actually B).\nOrder: 「どころか」 follows the expected 「下がる」: 「下がるどころか」; 「かえって上がって」 is what really happened, and it joins 「しまった」 to end the sentence: 下がる → どころか → かえって上がって → しまった. The ★ is 「どころか」.\nTrap: Putting 「かえって上がって」 before 「どころか」. Before 「どころか」 goes the expectation being denied (the medicine should bring the fever down); the opposite fact comes after it."
     },
     "wrong": [
       null,
@@ -687,11 +687,11 @@
       "lesson51#1"
     ],
     "difficulty": 2,
-    "stem": "砂糖を入れすぎたので、このカレーは [_] [★] [_] [_] 味がする。",
+    "stem": "砂糖を入れすぎたので、このカレーは [_] [★] [_] [_] する。",
     "options": [
-      "甘い",
+      "味が",
       "辛い",
-      "むしろ",
+      "むしろ甘い",
       "というより"
     ],
     "order": [
@@ -706,8 +706,8 @@
       "en": "I put in too much sugar, so this curry tastes more sweet than spicy."
     },
     "why": {
-      "zh": "线索：「というより」和「むしろ」都在，想到「AというよりむしろB」（与其说A，不如说B）。\n怎么排：「というより」前面是被修正的说法A，「むしろ」引出更贴切的说法B，B再修饰「味」；糖放多了，所以A是「辛い」，B是「甘い」。顺序：辛い → というより → むしろ → 甘い，★ 是「というより」。\n容易错：把「辛い」和「甘い」对调。文法上也通，但「砂糖を入れすぎた」说明更贴切的是“甜”，「甘い」要放在「むしろ」后面。",
-      "en": "Clue: 「というより」 and 「むしろ」 are both there: think 「A というより むしろ B」 (not so much A as B).\nOrder: Before 「というより」 goes the description being corrected (A); 「むしろ」 brings in the better one (B), which modifies 「味」. Too much sugar, so A is 「辛い」 and B is 「甘い」: 辛い → というより → むしろ → 甘い. The ★ is 「というより」.\nTrap: Swapping 「辛い」 and 「甘い」. That is still grammatical, but 「砂糖を入れすぎた」 makes \"sweet\" the better word, so 「甘い」 goes after 「むしろ」."
+      "zh": "线索：「というより」和「むしろ甘い」都在，想到「AというよりむしろB」（与其说A，不如说B）。\n怎么排：「というより」前面是被修正的说法A，「むしろ」引出更贴切的说法B，B再修饰「味が」，接句尾「する」；糖放多了，所以A是「辛い」，B是「甘い」。顺序：辛い → というより → むしろ甘い → 味が，★ 是「というより」。\n容易错：把「辛い」和「甘い」对调。文法上也通，但「砂糖を入れすぎた」说明更贴切的是“甜”，所以「むしろ甘い」要放在「味が」前面，「辛い」放在「というより」前面。",
+      "en": "Clue: 「というより」 and 「むしろ甘い」 are both there: think 「A というより むしろ B」 (not so much A as B).\nOrder: Before 「というより」 goes the description being corrected (A); 「むしろ」 brings in the better one (B), which modifies 「味が」, followed by 「する」. Too much sugar, so A is 「辛い」 and B is 「甘い」: 辛い → というより → むしろ甘い → 味が. The ★ is 「というより」.\nTrap: Swapping 「辛い」 and 「甘い」. That is still grammatical, but 「砂糖を入れすぎた」 makes \"sweet\" the better word, so 「むしろ甘い」 goes before 「味が」 and 「辛い」 before 「というより」."
     },
     "wrong": [
       null,

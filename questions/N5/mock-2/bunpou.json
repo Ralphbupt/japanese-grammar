@@ -287,8 +287,8 @@
       "en": "A: What did you buy at the department store yesterday? B: Just socks. I didn't have much money."
     },
     "why": {
-      "zh": "线索：「お金が あまり ありませんでしたから」，钱不多，所以只买了一样东西；动词是肯定的「買いました」。\n规则：“只……”用「名词＋だけ」，后面接肯定：「くつしただけ 買いました」。「しか」也表示“只”，但后面一定要接否定。",
-      "en": "Clue: 「お金が あまり ありませんでしたから」 — not much money, so only one thing; the verb 「買いました」 is affirmative.\nRule: \"Only ~\" is noun ＋ 「だけ」 with an affirmative verb: 「くつしただけ 買いました」. 「しか」 also means only, but it always needs a negative."
+      "zh": "线索：「お金が あまり ありませんでしたから」，钱不多，所以只买了一样东西；动词是肯定的「買いました」。\n规则：“只……”用「名词＋だけ」，动词不必变成否定：「くつしただけ 買いました」。「しか」也表示“只”，但后面一定要接否定。",
+      "en": "Clue: 「お金が あまり ありませんでしたから」 — not much money, so only one thing; the verb 「買いました」 is affirmative.\nRule: \"Only ~\" is noun ＋ 「だけ」; the verb doesn't have to be negative: 「くつしただけ 買いました」. 「しか」 also means only, but it always needs a negative."
     },
     "wrong": [
       {
@@ -504,7 +504,7 @@
       3
     ],
     "full": "きのうは かぜを ひいて いたので、いちにちじゅう うちで ねて いました。",
-    "kj": "昨日は風邪を引いていたので、一日中家で寝ていました。",
+    "kj": "昨日は風邪を引いていたので、一日中うちで寝ていました。",
     "tr": {
       "zh": "昨天感冒了，所以一整天都在家里躺着。",
       "en": "I had a cold yesterday, so I stayed in bed at home all day."

@@ -425,8 +425,8 @@
         "en": "「彼」 (step radical) is 'he', read かれ."
       },
       {
-        "zh": "「被」是衣字旁，「被れる」读「かぶれる」（皮肤过敏），不是破。",
-        "en": "「被」 has the clothing radical; 「被れる」 is かぶれる (get a rash), not tear."
+        "zh": "「被」是衣字旁，用在「被る」（かぶる，戴在头上）「被害」（ひがい），不是破。",
+        "en": "「被」 has the clothing radical; it is used in 「被る」 (かぶる, wear on the head) and 「被害」 (ひがい, damage), not for tear."
       },
       {
         "zh": "「波」是三点水的波浪，读「なみ・は」。",
@@ -861,8 +861,8 @@
         "en": "「ハンドル」 is a steering wheel or handle; an air conditioner has none, and 「ハンドルを入れる」 isn't said."
       },
       {
-        "zh": "「リモコン」是遥控器，用「リモコンを押す」，不说「入れる」。",
-        "en": "「リモコン」 is the remote; you press it, you don't 'put it in'."
+        "zh": "「リモコン」是遥控器，说「リモコンで つける」「リモコンの ボタンを 押す」，不说「リモコンを入れる」。",
+        "en": "「リモコン」 is the remote; you say 「リモコンで つける」 or 「リモコンの ボタンを 押す」, not 「リモコンを入れる」."
       },
       {
         "zh": "「ボタン」用「押す」，不说「ボタンを入れる」。",
@@ -1258,7 +1258,7 @@
     },
     "wrong": [
       {
-        "zh": "分数下降应说「さがって」或「下がって」。",
+        "zh": "分数下降应说「下がって」（さがって）。",
         "en": "A score going down is 「下がって」."
       },
       {

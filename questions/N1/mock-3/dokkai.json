@@ -137,6 +137,10 @@
   "questions": [
    {
     "q": "この文書で知らせていることは何か。",
+    "tr": {
+     "zh": "这份文件要通知的是什么？",
+     "en": "What does this document announce?"
+    },
     "options": [
      "会員から要望が多かったため、発表の申込自体の締切が6月5日まで延びた。",
      "非会員でも、会員と共同であれば、筆頭発表者として発表することができる。",
@@ -178,6 +182,10 @@
   "questions": [
    {
     "q": "筆者の考えに合うものはどれか。",
+    "tr": {
+     "zh": "哪一项符合作者的想法？",
+     "en": "Which of these matches the writer's view?"
+    },
     "options": [
      "習慣は人によって異なるので、共通の決まりを作ろうとすること自体に無理がある。",
      "自分の望みを一般的な決まりのように示さず、個人の希望として伝えたほうがよい。",
@@ -220,6 +228,10 @@
   "questions": [
    {
     "q": "このメールで、編集者が森田先生に求めていることは何か。",
+    "tr": {
+     "zh": "在这封邮件里，编辑要求森田老师做的是什么？",
+     "en": "What is the editor asking Professor Morita to do in this email?"
+    },
     "options": [
      "第3章の写真について、所蔵者から掲載の許可をもらえるよう交渉すること",
      "校正刷りの修正点を、25日までに電話かメールで編集部に知らせること",
@@ -262,6 +274,10 @@
   "questions": [
    {
     "q": "この文章から分かる「私」の様子として最も適当なものはどれか。",
+    "tr": {
+     "zh": "从这篇文章可以看出“我”处于什么状态？选最恰当的一项。",
+     "en": "Which best describes the state the narrator is in, judging from this text?"
+    },
     "options": [
      "子ども扱いしてくる姉にうんざりしていたので、電話が来ないことに安心している。",
      "姉に電話をかけてみたもののつながらず、何かあったのではないかと案じている。",
@@ -303,6 +319,10 @@
   "questions": [
    {
     "q": "新しい建材について、筆者はどのように述べているか。",
+    "tr": {
+     "zh": "关于新的建材，作者是怎么说的？",
+     "en": "What does the writer say about the new building material?"
+    },
     "options": [
      "鉄筋コンクリートを上回る強度を持ち、高層ビルに最も適した材料とされている。",
      "繊維の向きが互い違いになるよう重ねることで、変形しにくい丈夫な材料になっている。",
@@ -332,6 +352,10 @@
    },
    {
     "q": "木造のビルと環境との関係について、筆者の考えに合うものはどれか。",
+    "tr": {
+     "zh": "关于木结构大楼与环境的关系，哪一项符合作者的想法？",
+     "en": "Which of these matches the writer's view on wooden buildings and the environment?"
+    },
     "options": [
      "木造のビルは建った後も二酸化炭素を吸収し続けるので、多く建てるほど環境によい。",
      "環境に役立つかどうかは、木材がどこで生産され、森がどう管理されるかによる。",
@@ -373,6 +397,10 @@
   "questions": [
    {
     "q": "「私はそのどれでもなくいられた」とあるが、どういうことか。",
+    "tr": {
+     "zh": "文中说“我可以什么都不是”，这是什么意思？",
+     "en": "The narrator says \"I could be none of those things\". What does this mean?"
+    },
     "options": [
      "毎回同じ席に座り同じコーヒーを飲むことで、日々の変化を忘れていられたということ",
      "マスターに名前を知られていないので、店でどう振る舞っても気にせずにすんだということ",
@@ -402,6 +430,10 @@
    },
    {
     "q": "筆者は、マスターについてどのように感じているか。",
+    "tr": {
+     "zh": "作者对店主有什么样的感受？",
+     "en": "How does the writer feel about the owner of the coffee shop?"
+    },
     "options": [
      "名前を尋ねはしないが、自分という客のことをよく見て気にかけてくれている。",
      "好みまで覚えているのだから、本当は自分の名前も知っているに違いない。",
@@ -443,6 +475,10 @@
   "questions": [
    {
     "q": "筆者によると、待ち時間が特に長く感じられるのはどのような場合か。",
+    "tr": {
+     "zh": "据作者说，什么情况下会觉得等待的时间特别长？",
+     "en": "According to the writer, when does waiting feel especially long?"
+    },
     "options": [
      "どのくらい待てば順番が来るのか、見当がつかない場合",
      "前に並んでいる人が大勢いると知らされた場合",
@@ -472,6 +508,10 @@
    },
    {
     "q": "筆者の考えに合うものはどれか。",
+    "tr": {
+     "zh": "哪一项符合作者的想法？",
+     "en": "Which of these matches the writer's view?"
+    },
     "options": [
      "待ち時間の表示はかえって客の不満を高めることが多いので、慎重に行うべきだ。",
      "待ち時間はどのような場合でも、実際より長めに伝えておくのが最もよい方法だ。",
@@ -513,6 +553,10 @@
   "questions": [
    {
     "q": "「まだ十分に食べられるものまで捨てるようになった」とあるが、筆者はなぜそうなったと考えているか。",
+    "tr": {
+     "zh": "文中说“连还完全可以吃的东西也扔掉了”，作者认为为什么会变成这样？",
+     "en": "The text says we have \"started throwing away food that is still perfectly edible\". Why does the writer think this has happened?"
+    },
     "options": [
      "食べられるかどうかを、自分の感覚でなく日付で決めるようになったから",
      "賞味期限が、品質の保たれる実際の期間より長めに設定されているから",
@@ -542,6 +586,10 @@
    },
    {
     "q": "この文章で筆者が最も言いたいことは何か。",
+    "tr": {
+     "zh": "作者在这篇文章里最想说的是什么？",
+     "en": "What does the writer most want to say in this text?"
+    },
     "options": [
      "賞味期限は誤解を招きやすいので、表示を消費期限だけに改めるべきだ。",
      "期限の表示は目安と考え、最後は自分の感覚で確かめて判断すべきだ。",
@@ -583,6 +631,10 @@
   "questions": [
    {
     "q": "「同じ言葉を交わしながら、二人はまったく別の話をしている」とあるが、どういうことか。",
+    "tr": {
+     "zh": "文中说“两人说着同一个词，谈的却完全是两回事”，这是什么意思？",
+     "en": "The text says \"they exchange the same word but are talking about completely different things\". What does this mean?"
+    },
     "options": [
      "医師は患者を安心させるつもりで話しているが、患者は病状が重いと思い込んでいる。",
      "医師も患者も「予後」の意味を正しく理解していないため、話がかみ合っていない。",
@@ -612,6 +664,10 @@
    },
    {
     "q": "筆者によると、知っているつもりの言葉が厄介なのはなぜか。",
+    "tr": {
+     "zh": "据作者说，自以为知道的词为什么麻烦？",
+     "en": "According to the writer, why are words we think we know troublesome?"
+    },
     "options": [
      "思い違いをしても本人がそれに気づかず、確かめられないまま話が進んでしまうから",
      "医師の側も患者が知っているものと考え、その言葉についての説明を省いてしまうから",
@@ -641,6 +697,10 @@
    },
    {
     "q": "この文章で筆者が最も言いたいことは何か。",
+    "tr": {
+     "zh": "作者在这篇文章里最想说的是什么？",
+     "en": "What does the writer most want to say in this text?"
+    },
     "options": [
      "説明では、言葉を易しくするだけでなく、相手の理解を確かめることも欠かせない。",
      "分からないことがあれば、患者は遠慮せずに医師に質問するよう心がけるべきだ。",
@@ -683,6 +743,10 @@
   "questions": [
    {
     "q": "AとBのどちらにも述べられていることは何か。",
+    "tr": {
+     "zh": "A和B都提到的是什么？",
+     "en": "What do both A and B say?"
+    },
     "options": [
      "深夜に開いている店は、地域の安全を守る役割も果たしている。",
      "客の少ない時間帯の営業は、エネルギーの無駄につながっている。",
@@ -712,6 +776,10 @@
    },
    {
     "q": "24時間営業の問題への対応について、AとBはどのように述べているか。",
+    "tr": {
+     "zh": "关于如何应对24小时营业的问题，A和B是怎么说的？",
+     "en": "What do A and B say about how to deal with the problem of 24-hour opening?"
+    },
     "options": [
      "Aは深夜に店を閉めるかどうかを店主が選べるようにすべきだと述べ、Bは客の少ない店に限って深夜の営業をやめるべきだと述べている。",
      "Aは深夜に店を閉めるかどうかを店主が選べるようにすべきだと述べ、Bは本部が深夜の人員の費用を負担すべきだと述べている。",
@@ -753,6 +821,10 @@
   "questions": [
    {
     "q": "筆者が挙げている一つ目の理由によると、「好きなことを仕事にしよう」という言葉は若者にどのような影響を与えるか。",
+    "tr": {
+     "zh": "根据作者举出的第一个理由，“把喜欢的事当作工作吧”这句话会给年轻人带来什么影响？",
+     "en": "According to the first reason the writer gives, what effect does \"Make what you love your job\" have on young people?"
+    },
     "options": [
      "好きなことを仕事にした結果、それが嫌いになってしまうのではないかと不安にさせる。",
      "好きなことがはっきりしない若者に、それが見つかるまで前に進めないと思わせる。",
@@ -762,7 +834,7 @@
     "answer": 1,
     "why": {
      "zh": "依据：「『自分には好きなことがない』と焦り、何かが見つかるまでは動き出せないと思い込んでしまう」。\n推理：第一个理由是这句话以“心中早有喜欢的事”为前提，没有的年轻人就会焦虑、迟迟不敢迈步。选项用「前に進めない」换了「動き出せない」。\n容易错：“遇到不喜欢的部分就轻易下结论”是第二个理由，问题问的是第一个。",
-     "en": "Evidence: 「『自分には好きなことがない』と焦り、何かが見つかるまでは動き出せないと思い込んでしまう」.\nReasoning: The first reason: the phrase assumes you already have something you love, so those who don't panic and hold back — 「前に進めない」 for 「動き出せない」.\nTrap: Giving up quickly on disliked parts of a job is the second reason; the question asks for the first."
+     "en": "Evidence: 「『自分には好きなことがない』と焦り、何かが見つかるまでは動き出せないと思い込んでしまう」.\nReasoning: The first reason: the phrase assumes you already have something you love, so those who have nothing like that panic and hold back — 「前に進めない」 for 「動き出せない」.\nTrap: Giving up quickly on disliked parts of a job is the second reason; the question asks for the first."
     },
     "wrong": [
      {
@@ -782,6 +854,10 @@
    },
    {
     "q": "筆者が料理人の例を挙げているのは、何を言うためか。",
+    "tr": {
+     "zh": "作者举厨师的例子，是为了说明什么？",
+     "en": "What is the writer's point in giving the example of the cook?"
+    },
     "options": [
      "どのような仕事にも、好きになりにくい単調な作業がつきものだということ",
      "好きな仕事に就く前に、まず好きではない仕事を経験すべきだということ",
@@ -811,6 +887,10 @@
    },
    {
     "q": "この文章で筆者が最も言いたいことは何か。",
+    "tr": {
+     "zh": "作者在这篇文章里最想说的是什么？",
+     "en": "What does the writer most want to say in this text?"
+    },
     "options": [
      "仕事への愛着は、職に就く前に持っていなくても、取り組むうちに生まれてくるものだ。",
      "はっきりと好きなことがある人でも、それを仕事にするのは避けたほうがよい。",
@@ -853,6 +933,10 @@
   "questions": [
    {
     "q": "大学院生の林さんは、来月1日から、平日の夜と土曜日に、ここで論文を書きたいと考えている。会議室は使わない予定である。林さんが入会する月に支払う金額は、最も安くていくらか。",
+    "tr": {
+     "zh": "研究生林打算从下个月1日起，在工作日晚上和星期六来这里写论文，不打算用会议室。林入会当月要付的金额，最便宜是多少？",
+     "en": "Hayashi, a graduate student, wants to write a thesis here on weekday evenings and Saturdays from the 1st of next month, and won't use the meeting room. What is the least Hayashi can pay in the month of joining?"
+    },
     "options": [
      "12,000円",
      "17,000円",
@@ -882,6 +966,10 @@
    },
    {
     "q": "個人で翻訳の仕事をしている中山さんは、このスペースの住所を名刺に事務所の所在地として載せたいと考えている。また、月に6時間ほど会議室で打ち合わせをする予定である。中山さんについて正しいものはどれか。",
+    "tr": {
+     "zh": "个人做翻译工作的中山，想把这里的地址作为事务所所在地印在名片上，另外每月打算在会议室开会6小时左右。关于中山，哪一项是正确的？",
+     "en": "Nakayama, a freelance translator, wants to put this space's address on business cards as an office address, and plans to hold about six hours of meetings a month in the meeting room. Which statement about Nakayama is correct?"
+    },
     "options": [
      "専用席会員になれば、会議室の追加料金はかからず、毎月の支払いは33,000円になる。",
      "平日会員でも、別に月額3,000円を払えば、住所を名刺に載せることができる。",

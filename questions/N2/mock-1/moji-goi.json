@@ -371,7 +371,7 @@
     "stem": "この映画には、何度見ても泣いてしまう（　）場面がいくつもある。",
     "options": [
       "名",
-      "好",
+      "優",
       "良",
       "高"
     ],
@@ -387,8 +387,8 @@
     "wrong": [
       null,
       {
-        "zh": "「好」构成「好条件・好成績」（好的条件、成绩），但没有「好場面」。",
-        "en": "好 makes 「好成績」 (good results), but 「好場面」 isn't a word."
+        "zh": "「優」有“优秀”的意思，构成「優等生・優勝」等，但没有「優場面」。",
+        "en": "優 (excellent) appears in 「優等生」 (honour student) and 「優勝」, but 「優場面」 isn't a word."
       },
       {
         "zh": "「良」构成「良品・良心」，没有「良場面」。",
@@ -1045,8 +1045,8 @@
         "en": "Releasing a product is 「発売する」, not 「発揮」."
       },
       {
-        "zh": "药\"起效\"用「効く」「効果を発揮する」，药本身不能「発揮する」。",
-        "en": "A medicine works is 「効く」 or 「効果を発揮する」; the medicine itself doesn't 「発揮する」."
+        "zh": "药\"起效\"用「効く」「効果を発揮する」，「発揮する」是他动词，这里缺少「効果を」。",
+        "en": "A medicine works is 「効く」 or 「効果を発揮する」; 「発揮する」 is transitive, and 「効果を」 is missing here."
       },
       {
         "zh": "地震\"发生\"用「発生した」「起きた」，不用「発揮」。",

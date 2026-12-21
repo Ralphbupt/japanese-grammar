@@ -68,8 +68,8 @@
       },
       null,
       {
-        "zh": "「しょ」是「所」的音读（「近所」「住所」），但「台所」用训读「どころ」。",
-        "en": "しょ is the on-reading of 「所」 (「近所」, 「住所」), but 「台所」 uses the kun-reading どころ."
+        "zh": "「しょ」是「所」的音读（「場所」「住所」），但「台所」用训读「どころ」。",
+        "en": "しょ is the on-reading of 「所」 (「場所」, 「住所」), but 「台所」 uses the kun-reading どころ."
       }
     ]
   },
@@ -174,8 +174,8 @@
         "en": "かるい is 「軽い」 (light) — the opposite, with a different kanji."
       },
       {
-        "zh": "「おおい」是「多い」（多），少了「も」。",
-        "en": "おおい is 「多い」 (many); the も is missing."
+        "zh": "「おおい」是「多い」（多），第二个假名是「お」，不是「も」。",
+        "en": "おおい is 「多い」 (many); its second kana is お, not も."
       },
       null,
       {
@@ -208,8 +208,8 @@
     "wrong": [
       null,
       {
-        "zh": "「物」读「もつ」只用在「荷物」等少数词里，「動物」里读「ぶつ」。",
-        "en": "「物」 is もつ only in a few words such as 「荷物」; in 「動物」 it is ぶつ."
+        "zh": "「物」在「荷物」等词里读「もつ」，但在「動物」里读「ぶつ」。",
+        "en": "「物」 is もつ in words such as 「荷物」, but in 「動物」 it is ぶつ."
       },
       {
         "zh": "「動」要读浊音「どう」，不是「とう」。",

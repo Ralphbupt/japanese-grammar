@@ -88,7 +88,7 @@
     "difficulty": 3,
     "stem": "一言相談してくれればよかった（　）、彼は一人で問題を抱え込んで、事態をいっそう悪化させてしまった。",
     "options": [
-      "ものの",
+      "ものか",
       "ものを",
       "ものなら",
       "ものだから"
@@ -100,13 +100,13 @@
       "en": "He only had to ask me, but he kept the problem to himself and made things even worse."
     },
     "why": {
-      "zh": "线索：「一言相談してくれればよかった」是没实现的“本来……就好了”，后面是实际的坏结果「事態を…悪化させてしまった」。\n规则：「普通形＋ものを」＝本来……就好了，却……；后项是令人遗憾的实际结果，带惋惜、责备。\n辨析：只差一个字的「ものの」是中性转折，前项是已成立的事实：「免許は取ったものの、運転する機会がない」。",
-      "en": "Clue: 「一言相談してくれればよかった」 is what could have been but wasn't, and what follows is the bad actual outcome, 「事態を…悪化させてしまった」.\nRule: Plain form ＋ 「ものを」 = it would have been fine if…, but instead…; the second half is a regrettable actual result, with regret and reproach.\nContrast: 「ものの」, one kana away, is a neutral \"although\" after a fact that holds: 「免許は取ったものの、運転する機会がない」."
+      "zh": "线索：「一言相談してくれればよかった」是没实现的“本来……就好了”，后面是实际的坏结果「事態を…悪化させてしまった」。\n规则：「普通形＋ものを」＝本来……就好了，却……；后项是令人遗憾的实际结果，带惋惜、责备。\n辨析：只差一个字的「ものの」只是一般的“虽然……但是……”，本身不带责备：「免許は取ったものの、運転する機会がない」；要表达惋惜、责备用「ものを」。",
+      "en": "Clue: 「一言相談してくれればよかった」 is what could have been but wasn't, and what follows is the bad actual outcome, 「事態を…悪化させてしまった」.\nRule: Plain form ＋ 「ものを」 = it would have been fine if…, but instead…; the second half is a regrettable actual result, with regret and reproach.\nContrast: 「ものの」, one kana away, is a plain \"although\" that carries no reproach of its own: 「免許は取ったものの、運転する機会がない」. To express regret or reproach, use 「ものを」."
     },
     "wrong": [
       {
-        "zh": "「ものの」是中性转折，前项要是已成立的事实；“本来商量一下就好了”是没实现的假设，接不上。",
-        "en": "「ものの」 is a neutral \"although\" after an actual fact; \"he only had to ask\" is counterfactual."
+        "zh": "「ものか」放在句末，是“哪会……、绝不……”的强烈否定（「負けるものか」），不能放在句中引出后半句。",
+        "en": "「ものか」 ends a sentence as a strong denial (「負けるものか」 = no way I'll lose); it can't sit mid-sentence and lead into a second clause."
       },
       null,
       {

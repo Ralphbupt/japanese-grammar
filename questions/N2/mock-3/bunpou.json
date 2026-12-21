@@ -380,7 +380,7 @@
       "en": "If only I could go back, I'd return to my student days and try lots more things."
     },
     "why": {
-      "zh": "线索：「戻れる」是可能形，后项「挑戦したい」是愿望——其实回不去，只是希望。\n规则：可能形＋「ものなら」＝\"如果能……的话\"，用于实现可能性很小的愿望，后项常接「〜たい」「〜てみろ」。\n辨析：「ものの」是\"虽然……但是……\"，前项要是已成立的事实，「戻れるものの」与\"其实回不去\"矛盾。",
+      "zh": "线索：「戻れる」是可能形，后项「挑戦したい」是愿望——其实回不去，只是希望。\n规则：可能形＋「ものなら」＝\"如果能……的话\"，用于实现可能性很小的愿望，后项常接「〜たい」；后项是「〜てみろ」时则是挑衅（「やれるものならやってみろ」）。\n辨析：「ものの」是\"虽然……但是……\"，前项要是已成立的事实，「戻れるものの」与\"其实回不去\"矛盾。",
       "en": "Clue: 「戻れる」 is a potential form, and 「挑戦したい」 is a wish — you can't really go back.\nRule: potential form ＋ 「ものなら」 = \"if only one could …\", for a wish that is unlikely to come true, often with 「〜たい」 after it.\nContrast: 「ものの」 is \"although\" and needs a real fact before it; 「戻れるものの」 would say you can go back."
     },
     "wrong": [
@@ -449,7 +449,7 @@
     "stem": "あんなにまじめな田中さんが、連絡もしないで会社を休む（　）。何かあったのかもしれない。",
     "options": [
       "はずがない",
-      "ことはない",
+      "までもない",
       "わけではない",
       "ほかない"
     ],
@@ -466,8 +466,8 @@
     "wrong": [
       null,
       {
-        "zh": "「ことはない」＝\"没必要……\"（「心配することはない」），说\"没必要旷工\"意思不通。",
-        "en": "「ことはない」 = \"there's no need to …\" (「心配することはない」); \"no need to skip work\" makes no sense here."
+        "zh": "「までもない」＝\"用不着……、不必特意……\"（「言うまでもない」），说\"用不着旷工\"意思不通，也接不上后面的推测。",
+        "en": "「までもない」 = \"there's no need to go as far as …\" (「言うまでもない」); \"no need to skip work\" makes no sense here and doesn't lead into the guess that follows."
       },
       {
         "zh": "「わけではない」是部分否定\"并不是……\"，接不上后面\"也许出了什么事\"的推测。",

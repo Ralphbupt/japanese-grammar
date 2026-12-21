@@ -137,6 +137,10 @@
     "questions": [
       {
         "q": "1月20日に車を借りた人が、予約終了時刻に間に合いそうにない場合、どうするのがよいか。",
+        "tr": {
+          "zh": "1月20日借了车的人，如果赶不上预约结束时间，怎么做比较好？",
+          "en": "What is the best thing to do for someone who has borrowed a car on 20 January and is unlikely to be back by the end of the booking?"
+        },
         "options": [
           "予約終了時刻を過ぎてから、アプリで延長の手続きをすればよい。",
           "遅れた分は通常の料金で払えるので、特に何もしなくてよい。",
@@ -178,6 +182,10 @@
     "questions": [
       {
         "q": "筆者は今、山登りについてどう考えているか。",
+        "tr": {
+          "zh": "作者现在对登山是怎么想的？",
+          "en": "What does the writer now think about mountain climbing?"
+        },
         "options": [
           "体力が落ちてきたので、もう頂上を目指すのはやめるべきだ。",
           "頂上の景色を見るより、途中で人と話すことのほうが大切だ。",
@@ -220,6 +228,10 @@
     "questions": [
       {
         "q": "山口さんがこのメールを読んで、まずしなければならないことは何か。",
+        "tr": {
+          "zh": "山口读了这封邮件后，首先必须做的是什么？",
+          "en": "What does Yamaguchi have to do first after reading this email?"
+        },
         "options": [
           "展示会の開場時刻が早まったことを、来場予定の客に知らせる。",
           "展示に使うパネルを、来月1日までに会場に届くよう送っておく。",
@@ -261,6 +273,10 @@
     "questions": [
       {
         "q": "筆者は、ほめられたときの返事について、どう考えているか。",
+        "tr": {
+          "zh": "对于被夸奖时该怎么回应，作者是怎么想的？",
+          "en": "What does the writer think about how to respond to praise?"
+        },
         "options": [
           "ほめる側の気持ちを考えれば、礼を言って受け止めたほうがよい。",
           "謙遜は美徳なので、ほめられても否定するのが礼儀にかなっている。",
@@ -302,6 +318,10 @@
     "questions": [
       {
         "q": "この文章によると、迷ったときにコインを投げると、どのような効果があるか。",
+        "tr": {
+          "zh": "根据这篇文章，犹豫不决时扔硬币有什么效果？",
+          "en": "According to the text, what effect does tossing a coin have when you can't decide?"
+        },
         "options": [
           "結果に従うと決めておけば、迷う時間を短くすることができる。",
           "運に任せて決めるので、うまくいかなくても後悔せずに済む。",
@@ -343,6 +363,10 @@
     "questions": [
       {
         "q": "住民たちがカフェを始めたのはなぜか。",
+        "tr": {
+          "zh": "居民们为什么开始办咖啡馆？",
+          "en": "Why did the residents start the café?"
+        },
         "options": [
           "鉄道会社から、空いている駅務室を使ってほしいと頼まれたから",
           "地元の野菜を売って、地域の収入を少しでも増やしたかったから",
@@ -372,6 +396,10 @@
       },
       {
         "q": "「助けられているのは私たちのほうかもしれない」とあるが、どういうことか。",
+        "tr": {
+          "zh": "文中说“说不定被帮助的反而是我们”，这是什么意思？",
+          "en": "The text says \"maybe we're the ones being helped\". What does this mean?"
+        },
         "options": [
           "鉄道会社が、駅務室を安い料金で貸してくれているということ",
           "カフェが、住民にとっても人と関わり合える場になっているということ",
@@ -380,7 +408,7 @@
         ],
         "answer": 1,
         "why": {
-          "zh": "依据：「一人暮らしの高齢者が多いこの地域で、カフェは住民同士が顔を合わせ、遠くから来た人と言葉を交わす場にもなっている」。\n推理：画线的话紧接着这一句来解释：本想帮车站，结果独居老人多的居民自己也得到了见面、交流的场所，所以说“被帮助的是我们”。\n容易错：文中没有提到租金或游客帮忙打扫，这些都是凭常识的推测。",
+          "zh": "依据：「一人暮らしの高齢者が多いこの地域で、カフェは住民同士が顔を合わせ、遠くから来た人と言葉を交わす場にもなっている」。\n推理：画线的话后面紧接着的这一句就是解释：本想帮车站，结果独居老人多的居民自己也得到了见面、交流的场所，所以说“被帮助的是我们”。\n容易错：文中没有提到租金或游客帮忙打扫，这些都是凭常识的推测。",
           "en": "Evidence: 「一人暮らしの高齢者が多いこの地域で、カフェは住民同士が顔を合わせ、遠くから来た人と言葉を交わす場にもなっている」.\nReasoning: The next sentence explains her remark: they set out to help the station, but residents — many elderly and living alone — gained a place to meet and talk, so ‘we're the ones being helped’.\nTrap: Rent and tourists helping with cleaning are never mentioned; those are guesses from common sense."
         },
         "wrong": [
@@ -413,6 +441,10 @@
     "questions": [
       {
         "q": "筆者が手話を習い始めたのはなぜか。",
+        "tr": {
+          "zh": "作者为什么开始学手语？",
+          "en": "Why did the writer start learning sign language?"
+        },
         "options": [
           "同僚と仕事の連絡をするとき、筆談ではうまく伝わらなかったから",
           "同僚が、周りの人たちの会話に加われずにいるように見えたから",
@@ -442,6 +474,10 @@
       },
       {
         "q": "筆者の考えに最も近いものはどれか。",
+        "tr": {
+          "zh": "哪一项最接近作者的想法？",
+          "en": "Which of these is closest to the writer's view?"
+        },
         "options": [
           "言葉を学ぶときは、何よりもまず単語と文法を正確に覚えるべきだ。",
           "言葉を学ぶことは、相手を理解しようと歩み寄ることでもある。",
@@ -483,6 +519,10 @@
     "questions": [
       {
         "q": "社長が「失敗報告会」を始めたのは、社内にどのような問題があったからか。",
+        "tr": {
+          "zh": "社长开始办“失败报告会”，是因为公司内部有什么问题？",
+          "en": "What problem within the company led the president to start the \"failure report session\"?"
+        },
         "options": [
           "社員が評価を気にして失敗を隠そうとし、問題への対応が遅れていた。",
           "失敗した社員を上司が厳しく責めるので、社内の雰囲気が悪くなっていた。",
@@ -512,6 +552,10 @@
       },
       {
         "q": "この会社について、文章の内容と合うものはどれか。",
+        "tr": {
+          "zh": "关于这家公司，哪一项与文章内容相符？",
+          "en": "Which statement about this company matches the text?"
+        },
         "options": [
           "会を始めてから、失敗の件数が以前の半分ほどに減った。",
           "報告は早くなったが、失敗の数は大きくは変わっていない。",
@@ -553,6 +597,10 @@
     "questions": [
       {
         "q": "筆者が、量を減らすやり方に割り切れないものを感じるのはなぜか。",
+        "tr": {
+          "zh": "对于减少分量的做法，作者为什么感到难以释然？",
+          "en": "Why does the writer feel uneasy about the practice of reducing the amount?"
+        },
         "options": [
           "値段が上がるよりも、量が減るほうが客にとって損になるから。",
           "量が減っても袋の大きさが同じで、資源の無駄になるから。",
@@ -582,6 +630,10 @@
       },
       {
         "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在这篇文章里最想说的是什么？",
+          "en": "What does the writer most want to say in this text?"
+        },
         "options": [
           "メーカーは量を減らさずに、値段を上げるほうを選ぶべきだ。",
           "量を減らすときは、そのことを客にはっきり知らせるべきだ。",
@@ -590,8 +642,8 @@
         ],
         "answer": 1,
         "why": {
-          "zh": "依据：「量を減らすなら、そのことをはっきり知らせてほしい」；「買う側が納得して選べるかどうかは、値段の高さ以上に大切なことだと思う」。\n推理：最后一段是结论：作者不反对减量本身，只要明确告知，能让顾客在知情下选择。\n容易错：说“应该涨价而不是减量”的选项过头了：作者的条件是「減らすなら知らせて」，并没有要求厂家别减量。说“顾客应确认每百克价格”的选项与「簡単ではない」相反。",
-          "en": "Evidence: 「量を減らすなら、そのことをはっきり知らせてほしい」; 「買う側が納得して選べるかどうかは、値段の高さ以上に大切なことだと思う」.\nReasoning: The last paragraph is the conclusion: the writer doesn't object to smaller quantities as such, only wants them stated clearly so buyers can choose knowingly.\nTrap: The ‘raise prices instead’ option goes too far: the condition is 「減らすなら知らせて」, not ‘don't reduce’. The ‘check every price per 100 g’ option clashes with 「簡単ではない」."
+          "zh": "依据：「量を減らすなら、そのことをはっきり知らせてほしい」；「買う側が納得して選べるかどうかは、値段の高さ以上に大切なことだと思う」。\n推理：最后一段是结论：作者不反对减量本身，只要明确告知，能让顾客在知情下选择。\n容易错：说“应该涨价而不是减量”的选项过头了：作者的条件是「量を減らすなら、そのことをはっきり知らせてほしい」，并没有要求厂家别减量。说“顾客应确认每百克价格”的选项与「簡単ではない」相反。",
+          "en": "Evidence: 「量を減らすなら、そのことをはっきり知らせてほしい」; 「買う側が納得して選べるかどうかは、値段の高さ以上に大切なことだと思う」.\nReasoning: The last paragraph is the conclusion: the writer doesn't object to smaller quantities as such, only wants them stated clearly so buyers can choose knowingly.\nTrap: The ‘raise prices instead’ option goes too far: the condition is 「量を減らすなら、そのことをはっきり知らせてほしい」, not ‘don't reduce’. The ‘check every price per 100 g’ option clashes with 「簡単ではない」."
         },
         "wrong": [
           {
@@ -624,6 +676,10 @@
     "questions": [
       {
         "q": "年賀状の準備について、AとBはどのように述べているか。",
+        "tr": {
+          "zh": "关于准备贺年卡，A和B是怎么说的？",
+          "en": "What do A and B say about preparing New Year's cards?"
+        },
         "options": [
           "Aは費用について述べているが、Bは準備については何も述べていない。",
           "Aは手間がかかると述べているが、Bは準備も楽しみの一つだとしている。",
@@ -653,6 +709,10 @@
       },
       {
         "q": "年賀状をやめることについて、AとBはどのような立場をとっているか。",
+        "tr": {
+          "zh": "对于不再寄贺年卡，A和B各持什么立场？",
+          "en": "What position do A and B each take on giving up New Year's cards?"
+        },
         "options": [
           "Aはやめるべきではないとし、Bは誰にも出さないことにしてかまわないとしている。",
           "Aは寂しいのでやめないでほしいとし、Bは大切な相手にもやめてよいとしている。",
@@ -694,6 +754,10 @@
     "questions": [
       {
         "q": "「手間と一緒に何か大切なものまで手放してしまったのではないか」とあるが、筆者は何を手放したと考えているか。",
+        "tr": {
+          "zh": "文中说“我们是不是连同功夫一起，把某种重要的东西也放弃了”，作者认为放弃了什么？",
+          "en": "The text asks whether, \"along with the effort, we have let go of something important\". What does the writer think we have let go of?"
+        },
         "options": [
           "物事に時間をかけて関わる中で得られる、その物事への理解や親しみ",
           "省いた手間の分だけ生まれるはずだった、好きなことに使える時間",
@@ -723,6 +787,10 @@
       },
       {
         "q": "筆者は、祖母の梅干しの話を、どのような例として挙げているか。",
+        "tr": {
+          "zh": "作者举祖母腌梅干的事，是作为什么样的例子？",
+          "en": "What is the grandmother's umeboshi story given as an example of?"
+        },
         "options": [
           "昔の人は、今の人よりも時間にゆとりのある暮らしをしていたという例",
           "手間をかけることで、その対象について深く知ることができるという例",
@@ -752,6 +820,10 @@
       },
       {
         "q": "この文章で筆者が最も言いたいことは何か。",
+        "tr": {
+          "zh": "作者在这篇文章里最想说的是什么？",
+          "en": "What does the writer most want to say in this text?"
+        },
         "options": [
           "便利さだけを理由にせず、どの手間をかけるかを自分で考えて選ぶべきだ。",
           "手間を省いても時間の余裕は生まれないので、便利さを求めても意味がない。",
@@ -794,6 +866,10 @@
     "questions": [
       {
         "q": "市外に住み、市内の会社に勤めている佐藤さんは、車で通えて、農具を貸してもらえる農園を利用したい。年間利用料はいくらになるか。",
+        "tr": {
+          "zh": "住在市外、在市内公司上班的佐藤，想用一个能开车去、可以借农具的农园。年使用费是多少？",
+          "en": "Sato lives outside the city, works for a company in the city, and wants a garden that can be reached by car and lends tools. How much is the annual fee?"
+        },
         "options": [
           "18,000円",
           "12,000円",
@@ -823,6 +899,10 @@
       },
       {
         "q": "市内に住む木村さんは、2026年度に川原農園を利用しており、2027年度も市民農園を利用したい。車で通いたいが、手入れの時間があまり取れないため、なるべく小さい区画がいい。どうすればよいか。",
+        "tr": {
+          "zh": "住在市内的木村2026年度正在使用川原农园，2027年度也想使用市民农园。木村想开车去，但没有多少时间打理，所以希望地块尽量小。应该怎么做？",
+          "en": "Kimura lives in the city, is using the Kawara garden in FY2026 and wants an allotment in FY2027 too. Kimura wants to go by car but has little time for upkeep, so the smaller the plot the better. What should Kimura do?"
+        },
         "options": [
           "川原農園にホームページで申し込み、当選したら9,000円払う。",
           "丘の上農園にホームページで申し込み、当選したら12,000円払う。",

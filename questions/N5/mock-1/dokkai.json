@@ -316,7 +316,7 @@
         ],
         "answer": 0,
         "why": {
-          "zh": "依据：「新しい 自転車を 買いましたから、これは もう 使いません」\n推理：这是林先生自己说的话，「から」前面就是理由：买了新自行车，所以旧的不用了，送给安娜。\n容易错：公交车贵（「一回 二百円 かかります」）是安娜自己的感受，不是林先生给车的理由。",
+          "zh": "依据：「新しい 自転車を 買いましたから、これは もう 使いません」\n推理：这是林先生自己说的话，「から」前面就是理由：买了新自行车，所以旧的不用了，送给阿娜。\n容易错：公交车贵（「一回 二百円 かかります」）是阿娜自己的感受，不是林先生给车的理由。",
           "en": "Evidence: 「新しい 自転車を 買いましたから、これは もう 使いません」\nReasoning: These are Mr. Hayashi's own words, and the part before 「から」 is the reason: he bought a new bike, so he no longer uses the old one and gives it to Ana.\nTrap: The bus being costly (「一回 二百円 かかります」) is Ana's own complaint, not his reason for giving the bike."
         },
         "wrong": [
@@ -326,7 +326,7 @@
             "en": "Nothing says he dislikes cycling — he just bought a new bike."
           },
           {
-            "zh": "觉得公交车贵的是安娜自己写的，文中没说她对林先生说过。",
+            "zh": "觉得公交车贵的是阿娜自己写的，文中没说她对林先生说过。",
             "en": "The bus fare is Ana's own remark in the essay; she never says she told Mr. Hayashi."
           },
           {

@@ -326,7 +326,7 @@
         "answer": 0,
         "why": {
           "zh": "依据：「センターの 会員は、上の お金が 1,000円 安く なります」；「3,000円」。\n推理：周末的课只有周六的书法（3,000日元）和周日的插花（7,000日元），书法便宜。林是会员，减1,000日元：3,000−1,000＝2,000日元。书法不是料理课，没有材料费。\n容易错：忘了会员优惠，选原价3,000日元。",
-          "en": "Evidence: 「センターの 会員は、上の お金が 1,000円 安く なります」; 「3,000円」.\nReasoning: The only weekend classes are calligraphy on Saturday (3,000 yen) and flower arranging on Sunday (7,000 yen); calligraphy is cheaper. Lin is a member, so 1,000 yen off: 3,000 − 1,000 = 2,000 yen. Calligraphy isn't a cooking class, so there is no ingredient fee.\nTrap: Forgetting the member discount and choosing the full 3,000 yen."
+          "en": "Evidence: 「センターの 会員は、上の お金が 1,000円 安く なります」; 「3,000円」.\nReasoning: The only weekend classes are calligraphy on Saturday (3,000 yen) and flower arranging on Sunday (7,000 yen); calligraphy is cheaper. Hayashi is a member, so 1,000 yen off: 3,000 − 1,000 = 2,000 yen. Calligraphy isn't a cooking class, so there is no ingredient fee.\nTrap: Forgetting the member discount and choosing the full 3,000 yen."
         },
         "wrong": [
           null,

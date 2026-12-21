@@ -137,6 +137,10 @@
   "questions": [
    {
     "q": "留守の間に冷凍の荷物が届いた人は、どうすればいいか。",
+    "tr": {
+     "zh": "不在家时有冷冻包裹送到的人，应该怎么做？",
+     "en": "What should someone do if a frozen parcel arrived while they were out?"
+    },
     "options": [
      "3日以内に、1階の入口の横の宅配ボックスから出す。",
      "郵便受けに入った紙の番号で、宅配ボックスを開ける。",
@@ -178,6 +182,10 @@
   "questions": [
    {
     "q": "「私」は、友人の言葉から、どんなことに気づいたか。",
+    "tr": {
+     "zh": "“我”从朋友的话里意识到了什么？",
+     "en": "What did the writer realise from the friend's words?"
+    },
     "options": [
      "悩みを話す人が、必ずしも答えを求めているわけではないこと。",
      "アドバイスは、できるだけ早く言ったほうが相手のためになること。",
@@ -220,6 +228,10 @@
   "questions": [
    {
     "q": "次のクラスに出る人がしなければならないことは何か。",
+    "tr": {
+     "zh": "参加下次课的人必须做什么？",
+     "en": "What do people attending the next class have to do?"
+    },
     "options": [
      "パンの材料を自分で買って、市民会館の調理室へ持っていく。",
      "出席することを、前の日の正午までにメールの返信で知らせる。",
@@ -262,6 +274,10 @@
   "questions": [
    {
     "q": "4月に入社して、まだ社員証がない人が、食堂で昼ご飯を食べるには、どうすればいいか。",
+    "tr": {
+     "zh": "4月进公司、还没有员工证的人，要在食堂吃午饭应该怎么做？",
+     "en": "What should someone who joined the company in April and has no staff card yet do to have lunch in the cafeteria?"
+    },
     "options": [
      "食堂の入り口の機械で、食券を1枚500円で買う。",
      "先に総務部の受付へ行って、食券を買っておく。",
@@ -303,6 +319,10 @@
   "questions": [
    {
     "q": "筆者が美容院での会話を苦手に思うのはなぜか。",
+    "tr": {
+     "zh": "作者为什么不喜欢在美容院聊天？",
+     "en": "Why does the writer find conversation at the hair salon difficult?"
+    },
     "options": [
      "会話に気を取られて、雑誌をゆっくり読めないから。",
      "美容師さんが、自分の休みの日のことばかり話すから。",
@@ -332,6 +352,10 @@
    },
    {
     "q": "店長さんによると、美容師たちにも好評なのはなぜか。",
+    "tr": {
+     "zh": "据店长说，为什么美发师们也很欢迎这种做法？",
+     "en": "According to the salon manager, why do the stylists like it too?"
+    },
     "options": [
      "話すことを考えなくていいので、仕事に気持ちを向けられるから。",
      "お客さんが増えたので、美容院の売り上げがよくなったから。",
@@ -361,6 +385,10 @@
    },
    {
     "q": "この文章を書いた人の考えに合うものはどれか。",
+    "tr": {
+     "zh": "哪一项符合这篇文章作者的想法？",
+     "en": "Which of these matches the writer's view?"
+    },
     "options": [
      "会話が苦手な人も、少しは美容師と話したほうが気持ちがいい。",
      "美容院では、客に話しかけないことが一番よいサービスだ。",
@@ -402,6 +430,10 @@
   "questions": [
    {
     "q": "経験者の女性は、筆者に何を教えたか。",
+    "tr": {
+     "zh": "有经验的那位女性教了作者什么？",
+     "en": "What did the experienced woman teach the writer?"
+    },
     "options": [
      "ランナーがつかみやすいように、コップの持ち方と高さを考えること。",
      "受け取らずに通り過ぎるランナーには、大きな声をかけて渡すこと。",
@@ -431,6 +463,10 @@
    },
    {
     "q": "筆者が驚いたのはどんなことか。",
+    "tr": {
+     "zh": "让作者惊讶的是什么？",
+     "en": "What surprised the writer?"
+    },
     "options": [
      "苦しい中でも、多くのランナーがお礼の言葉を言ってくれたこと。",
      "朝早くから、何千個ものコップに水を入れなければならなかったこと。",
@@ -460,6 +496,10 @@
    },
    {
     "q": "この文章を書いた人の考えに合うものはどれか。",
+    "tr": {
+     "zh": "哪一项符合这篇文章作者的想法？",
+     "en": "Which of these matches the writer's view?"
+    },
     "options": [
      "応援する人が元気でなければ、ランナーを支えることはできない。",
      "ボランティアは大変なので、軽い気持ちで引き受けるべきではない。",
@@ -501,6 +541,10 @@
   "questions": [
    {
     "q": "①私はがっかりしたとあるが、なぜか。",
+    "tr": {
+     "zh": "文中说①“我很失望”，这是为什么？",
+     "en": "The text says ① \"I was disappointed\". Why?"
+    },
     "options": [
      "一生懸命練習したのに、説明が聞いている人に伝わっていなかったから。",
      "緊張して原稿を見てしまい、予定の時間までに話し終えられなかったから。",
@@ -530,6 +574,10 @@
    },
    {
     "q": "「間」を取る練習を続けて、筆者はどうなったか。",
+    "tr": {
+     "zh": "坚持练习“留间隔”之后，作者有了什么变化？",
+     "en": "What happened to the writer after continuing to practise pausing?"
+    },
     "options": [
      "黙っている時間が長く感じられて、人前で話すのがこわくなった。",
      "「えー」「あのー」と言わないで、原稿を速く読めるようになった。",
@@ -559,6 +607,10 @@
    },
    {
     "q": "次の発表について、正しいものはどれか。",
+    "tr": {
+     "zh": "关于下一次发表，哪一项是正确的？",
+     "en": "Which statement about the next presentation is correct?"
+    },
     "options": [
      "話す量を減らしたが、内容をさらに深める質問が出た。",
      "話す量を減らしたので、説明をくり返してほしいと言われた。",
@@ -588,6 +640,10 @@
    },
    {
     "q": "この文章で筆者が一番言いたいことは何か。",
+    "tr": {
+     "zh": "作者在这篇文章里最想说的是什么？",
+     "en": "What does the writer most want to say in this text?"
+    },
     "options": [
      "相手によく伝えるには、黙って相手に考えさせる時間を作ることも必要だ。",
      "話すのが苦手な人は、原稿を何度も読んで練習してから話すべきだ。",
@@ -622,14 +678,18 @@
   "type": "info",
   "difficulty": 3,
   "intro": "森さんは、妻と小学生の子ども二人の4人で、8月の土曜日から1泊、このキャンプ場に泊まりたいと思っている。車で行くが、荷物が多いので、車を止める場所からサイトまで歩く時間は3分以内がいい。テントは持っていないので、借りるつもりだ。1泊の料金とテントを借りる料金は、合わせて15,000円以内にしたい。",
-  "passage": "あおば高原キャンプ場　ご利用案内\n| サイト | 特徴 | 1泊料金（1サイト） | 定員 | 車を止める場所 |\n| A　オートサイト | 電源付き | 8,000円 | 6人 | サイトのすぐ横 |\n| B　林間サイト | 木に囲まれた静かな場所 | 5,000円 | 4人 | 駐車場（サイトまで歩いて5分） |\n| C　川沿いサイト | 川のすぐそば | 6,000円 | 5人 | 駐車場（サイトまで歩いて2分） |\n| D　コテージ | ベッド4台・キッチン付きの建物 | 14,000円 | 4人 | 建物の前 |\n| E　フリーサイト | 好きな場所にテントを張れる | 1人1,500円（小学生以下は無料） | なし | 駐車場（サイトまで歩いて3～10分） |\n・7月20日～8月31日は、A～Dの1泊料金が2,000円高くなります。Eは、中学生以上1人につき500円高くなります。\n・テントの貸し出し（1泊）：4人用3,000円、6人用4,000円。A・B・C・Eのサイトで借りることができます。\n・Cの川沿いサイトは、安全のため、小学生以下のお子様がいるグループはご利用いただけません。\n・チェックインは13:00～17:00、チェックアウトは11:00まで（Dのコテージは10:00まで）です。\n・ご予約は、利用する日の2か月前の1日から、電話またはホームページで受け付けます。\n・キャンセル料は、3日前から1泊料金の50％、当日は100％です。",
+  "passage": "あおば高原キャンプ場　ご利用案内\n| サイト | 特徴 | 1泊料金（1サイト） | 定員 | 車を止める場所 |\n| A　オートサイト | 電源付き | 8,000円 | 6人 | サイトのすぐ横 |\n| B　林間サイト | 木に囲まれた静かな場所 | 5,000円 | 4人 | 駐車場（サイトまで歩いて5分） |\n| C　川沿いサイト | 川のすぐそば | 6,000円 | 5人 | 駐車場（サイトまで歩いて2分） |\n| D　コテージ | ベッド4台・キッチン付きの建物 | 14,000円 | 4人 | 建物の前 |\n| E　フリーサイト | 好きな場所にテントを張れる | 1人1,500円（小学生以下は無料） | なし | 駐車場（サイトまで歩いて5～10分） |\n・7月20日～8月31日は、A～Dの1泊料金が2,000円高くなります。Eは、中学生以上1人につき500円高くなります。\n・テントの貸し出し（1泊）：4人用3,000円、6人用4,000円。A・B・C・Eのサイトで借りることができます。\n・Cの川沿いサイトは、安全のため、小学生以下のお子様がいるグループはご利用いただけません。\n・チェックインは13:00～17:00、チェックアウトは11:00まで（Dのコテージは10:00まで）です。\n・ご予約は、利用する日の2か月前の1日から、電話またはホームページで受け付けます。\n・キャンセル料は、3日前から1泊料金の50％、当日は100％です。",
   "tr": {
-   "zh": "青叶高原露营地　使用指南\n营位A　汽车营位：有电源；每晚8,000日元（每个营位）；定员6人；车停在营位旁边。\n营位B　林间营位：被树木环绕的安静地方；5,000日元；4人；停车场（步行到营位5分钟）。\n营位C　河边营位：紧挨着河；6,000日元；5人；停车场（步行2分钟）。\n营位D　小木屋：带4张床和厨房的建筑；14,000日元；4人；车停在建筑前。\n营位E　自由营位：可在喜欢的地方搭帐篷；每人1,500日元（小学生及以下免费）；无定员；停车场（步行3～10分钟）。\n・7月20日～8月31日，A～D每晚费用加收2,000日元。E每位初中生以上加收500日元。\n・帐篷出租（每晚）：4人用3,000日元，6人用4,000日元。可在A・B・C・E营位租用。\n・C河边营位为了安全，有小学生及以下儿童的团体不能使用。\n・入住13:00～17:00，退房至11:00（D小木屋至10:00）。\n・预约从使用日两个月前的1日开始，通过电话或网站受理。\n・取消费：提前3天起为每晚费用的50％，当天为100％。",
-   "en": "Aoba Kogen Campsite — guide\nA Auto site: power supply; 8,000 yen a night (per site); up to 6 people; car parked right next to the site.\nB Woodland site: quiet spot surrounded by trees; 5,000 yen; 4 people; car park (5 minutes' walk to the site).\nC Riverside site: right by the river; 6,000 yen; 5 people; car park (2 minutes' walk).\nD Cottage: building with 4 beds and a kitchen; 14,000 yen; 4 people; car parked in front of the building.\nE Free site: pitch your tent anywhere; 1,500 yen per person (free for primary-school age and under); no limit; car park (3–10 minutes' walk).\n・From 20 July to 31 August the nightly fee for A–D is 2,000 yen higher. For E it is 500 yen higher per person of junior-high age or above.\n・Tent hire (per night): 4-person 3,000 yen, 6-person 4,000 yen. Available at sites A, B, C and E.\n・For safety, groups with children of primary-school age or younger cannot use the riverside site C.\n・Check-in 13:00–17:00; check-out by 11:00 (10:00 for the cottage D).\n・Bookings open on the 1st of the month two months before your stay, by phone or on the website.\n・Cancellation fee: 50% of the nightly fee from three days before, 100% on the day."
+   "zh": "青叶高原露营地　使用指南\n营位A　汽车营位：有电源；每晚8,000日元（每个营位）；定员6人；车停在营位旁边。\n营位B　林间营位：被树木环绕的安静地方；5,000日元；4人；停车场（步行到营位5分钟）。\n营位C　河边营位：紧挨着河；6,000日元；5人；停车场（步行2分钟）。\n营位D　小木屋：带4张床和厨房的建筑；14,000日元；4人；车停在建筑前。\n营位E　自由营位：可在喜欢的地方搭帐篷；每人1,500日元（小学生及以下免费）；无定员；停车场（步行5～10分钟）。\n・7月20日～8月31日，A～D每晚费用加收2,000日元。E每位初中生以上加收500日元。\n・帐篷出租（每晚）：4人用3,000日元，6人用4,000日元。可在A・B・C・E营位租用。\n・C河边营位为了安全，有小学生及以下儿童的团体不能使用。\n・入住13:00～17:00，退房至11:00（D小木屋至10:00）。\n・预约从使用日两个月前的1日开始，通过电话或网站受理。\n・取消费：提前3天起为每晚费用的50％，当天为100％。",
+   "en": "Aoba Kogen Campsite — guide\nA Auto site: power supply; 8,000 yen a night (per site); up to 6 people; car parked right next to the site.\nB Woodland site: quiet spot surrounded by trees; 5,000 yen; 4 people; car park (5 minutes' walk to the site).\nC Riverside site: right by the river; 6,000 yen; 5 people; car park (2 minutes' walk).\nD Cottage: building with 4 beds and a kitchen; 14,000 yen; 4 people; car parked in front of the building.\nE Free site: pitch your tent anywhere; 1,500 yen per person (free for primary-school age and under); no limit; car park (5–10 minutes' walk).\n・From 20 July to 31 August the nightly fee for A–D is 2,000 yen higher. For E it is 500 yen higher per person of junior-high age or above.\n・Tent hire (per night): 4-person 3,000 yen, 6-person 4,000 yen. Available at sites A, B, C and E.\n・For safety, groups with children of primary-school age or younger cannot use the riverside site C.\n・Check-in 13:00–17:00; check-out by 11:00 (10:00 for the cottage D).\n・Bookings open on the 1st of the month two months before your stay, by phone or on the website.\n・Cancellation fee: 50% of the nightly fee from three days before, 100% on the day."
   },
   "questions": [
    {
     "q": "森さんの家族が利用できるサイトはどれか。",
+    "tr": {
+     "zh": "森家可以使用的营位是哪一个？",
+     "en": "Which site can the Mori family use?"
+    },
     "options": [
      "C",
      "B",
@@ -638,8 +698,8 @@
     ],
     "answer": 2,
     "why": {
-     "zh": "依据：「7月20日～8月31日は、A～Dの1泊料金が2,000円高くなります」；「テントの貸し出し（1泊）：4人用3,000円」；「Cの川沿いサイトは…小学生以下のお子様がいるグループはご利用いただけません」。\n推理：步行3分钟以内：A（旁边）、C（2分钟）、D（门前），B要5分钟不行。C有小学生不能用。D在8月是14,000＋2,000＝16,000日元，超过15,000。A是8,000＋2,000＋帐篷3,000＝13,000日元，条件都满足。\n容易错：只看D的14,000日元会以为在预算内，忘了8月要加2,000日元。",
-     "en": "Evidence: 「7月20日～8月31日は、A～Dの1泊料金が2,000円高くなります」; 「テントの貸し出し（1泊）：4人用3,000円」; 「Cの川沿いサイトは…小学生以下のお子様がいるグループはご利用いただけません」.\nReasoning: Within 3 minutes' walk: A (right next to it), C (2 minutes), D (in front); B is 5 minutes. C is closed to groups with primary-school children. D in August is 14,000 + 2,000 = 16,000 yen, over 15,000. A is 8,000 + 2,000 + 3,000 for a tent = 13,000 yen: everything fits.\nTrap: D's 14,000 yen looks within budget until you add the 2,000-yen August surcharge."
+     "zh": "依据：「7月20日～8月31日は、A～Dの1泊料金が2,000円高くなります」；「テントの貸し出し（1泊）：4人用3,000円」；「Cの川沿いサイトは…小学生以下のお子様がいるグループはご利用いただけません」。\n推理：步行3分钟以内：A（旁边）、C（2分钟）、D（门前），B要5分钟、E要5～10分钟，都不行。C有小学生不能用。D在8月是14,000＋2,000＝16,000日元，超过15,000。A是8,000＋2,000＋帐篷3,000＝13,000日元，条件都满足。\n容易错：只看D的14,000日元会以为在预算内，忘了8月要加2,000日元。",
+     "en": "Evidence: 「7月20日～8月31日は、A～Dの1泊料金が2,000円高くなります」; 「テントの貸し出し（1泊）：4人用3,000円」; 「Cの川沿いサイトは…小学生以下のお子様がいるグループはご利用いただけません」.\nReasoning: Within 3 minutes' walk: A (right next to it), C (2 minutes), D (in front); B is 5 minutes and E is 5–10, so both are out. C is closed to groups with primary-school children. D in August is 14,000 + 2,000 = 16,000 yen, over 15,000. A is 8,000 + 2,000 + 3,000 for a tent = 13,000 yen: everything fits.\nTrap: D's 14,000 yen looks within budget until you add the 2,000-yen August surcharge."
     },
     "wrong": [
      {
@@ -659,6 +719,10 @@
    },
    {
     "q": "大学生の山下さんは、友だちと大学生5人で、9月の日曜日から1泊、Eのフリーサイトに泊まる。テントは持っていないので、5人で一つのテントを借りる。全部でいくら払うか。",
+    "tr": {
+     "zh": "大学生山下和朋友一共5个大学生，9月某个星期日起住一晚E自由营位。他们没有帐篷，5个人租一顶。一共要付多少钱？",
+     "en": "Yamashita, a university student, and friends (five university students in all) will stay one night at E, the free site, from a Sunday in September. They have no tent, so the five of them will rent one. How much will they pay in all?"
+    },
     "options": [
      "10,500円",
      "11,500円",

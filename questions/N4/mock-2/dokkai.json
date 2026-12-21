@@ -70,20 +70,20 @@
       },
       {
         "options": [
-          "飲みます",
+          "飲みたいです",
           "飲んで いました",
           "飲む ところです",
           "飲みました"
         ],
         "answer": 3,
         "why": {
-          "zh": "线索：木村奶奶说「こんなに おいしい スープ」，说明她已经喝过、尝到了味道。\n规则：「初めて＋た形」＝第一次做了（刚做完时说）；喝之前才说「初めて 飲みます」。\n辨析：「飲む ところです」＝正要喝，还没喝就不知道好不好喝。",
-          "en": "Clue: Mrs Kimura says 「こんなに おいしい スープ」, so she has already tasted it.\nRule: 「初めて」 + past form = done for the first time, said just after; 「初めて 飲みます」 is what you say before drinking.\nContrast: 「飲む ところです」 = about to drink; she couldn't yet know it tastes good."
+          "zh": "线索：木村奶奶说「こんなに おいしい スープ」，说明她已经喝过、尝到了味道。\n规则：「こんなに〜は 初めて＋た形」＝这么……的还是第一次……，用来说刚刚体验过的事。\n辨析：「飲む ところです」＝正要喝，还没喝就不知道好不好喝。",
+          "en": "Clue: Mrs Kimura says 「こんなに おいしい スープ」, so she has already tasted it.\nRule: 「こんなに〜は 初めて」 + past form = I've never had / done such a … before, said about something you have just experienced.\nContrast: 「飲む ところです」 = about to drink; she couldn't yet know it tastes good."
         },
         "wrong": [
           {
-            "zh": "「初めて 飲みます」是喝之前说的，可她已经知道汤「おいしい」了。",
-            "en": "「初めて 飲みます」 is said before drinking, but she already knows it's 「おいしい」."
+            "zh": "「飲みたいです」是“想喝”，说的是还没做的事，和「初めて」接不上；她已经喝过，知道汤「おいしい」了。",
+            "en": "「飲みたいです」 (I want to drink) is about something not done yet and doesn't go with 「初めて」; she has already tasted the soup and knows it's 「おいしい」."
           },
           {
             "zh": "「飲んで いました」是“（那时）一直在喝”，和「初めて」放在一起不通。",

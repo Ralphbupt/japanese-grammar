@@ -331,7 +331,7 @@
   "options": [
    "おのずと",
    "とっくに",
-   "いやに",
+   "いっこうに",
    "すかさず"
   ],
   "answer": 3,
@@ -353,8 +353,8 @@
     "en": "「とっくに」 = long ago (「とっくに終わった」); it clashes with acting the moment the opponent falters."
    },
    {
-    "zh": "「いやに」＝出奇地、格外（「いやに静かだ」），修饰状态，不表示动作的时机。",
-    "en": "「いやに」 = oddly, unusually (「いやに静かだ」); it describes a state, not timing."
+    "zh": "「いっこうに」＝一点也（不），后面要接否定（「いっこうに進まない」），这里是肯定句。",
+    "en": "「いっこうに」 = not at all; it needs a negative (「いっこうに進まない」), and this sentence is affirmative."
    },
    null
   ]
@@ -458,12 +458,12 @@
    },
    null,
    {
-    "zh": "「本領」用「本領を発揮する」（发挥真本事），不说「本領を現す」。",
-    "en": "「本領」 goes with 「発揮する」, not 「現す」."
+    "zh": "「本領」的固定搭配是「本領を発揮する」（发挥真本事），一般不和「現す」搭配。",
+    "en": "「本領」 normally goes with 「発揮する」, not 「現す」."
    },
    {
-    "zh": "「真価」用「真価を発揮する」「真価が問われる」，不说「真価を現す」。",
-    "en": "「真価」 goes with 「発揮する」 or 「問われる」, not 「現す」."
+    "zh": "「真価」的固定搭配是「真価を発揮する」「真価が問われる」，一般不和「現す」搭配。",
+    "en": "「真価」 normally goes with 「発揮する」 or 「問われる」, not 「現す」."
    }
   ]
  },
@@ -484,8 +484,8 @@
    "en": "Having lost the bag with his wallet and phone in it while travelling, my brother was at a complete loss."
   },
   "why": {
-   "zh": "线索：钱包、手机都丢了，人在外地，处境是“没了办法”。\n词义：「途方に暮れる」＝走投无路、不知如何是好，常说「途方に暮れる」「途方もない」；对应「どうすればいいか分からずにいた」。\n辨析：「気を落とす」是灰心、情绪低落，说的是心情；「途方に暮れる」说的是想不出办法。",
-   "en": "Clue: wallet and phone gone, far from home — he has no way out.\nMeaning: 「途方に暮れる」 is to be at a loss, not knowing what to do; it matches 「どうすればいいか分からずにいた」.\nContrast: 「気を落とす」 is losing heart, a mood; 「途方に暮れる」 is not knowing what to do next."
+   "zh": "线索：钱包、手机都丢了，人在外地，处境是“没了办法”。\n词义：「途方に暮れる」＝走投无路、不知如何是好，常说「道に迷って途方に暮れる」；对应「どうすればいいか分からずにいた」。\n辨析：「気を落とす」是灰心、情绪低落，说的是心情；「途方に暮れる」说的是想不出办法。",
+   "en": "Clue: wallet and phone gone, far from home — he has no way out.\nMeaning: 「途方に暮れる」 is to be at a loss, not knowing what to do: 「道に迷って途方に暮れる」; it matches 「どうすればいいか分からずにいた」.\nContrast: 「気を落とす」 is losing heart, a mood; 「途方に暮れる」 is not knowing what to do next."
   },
   "wrong": [
    {

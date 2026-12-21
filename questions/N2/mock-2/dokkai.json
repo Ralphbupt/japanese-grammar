@@ -19,7 +19,7 @@
         ],
         "answer": 2,
         "why": {
-          "zh": "线索：前句「降らない可能性のほうが高い」是不带伞的第一个理由；后句「荷物はできるだけ増やしたくない」是第二个理由，两者方向一致，接着用「そう考えて」把两点一起引向「傘を置いて出かけてしまう」。\n规则：「そのうえ」用来追加同方向的内容，“再加上、而且”。\n辨析：「それなのに」＝前后相反且有不满（「約束したのに、それなのに来ない」）；这里两个理由一起推出同一个结果，不是相反。",
+          "zh": "线索：前句「降らない可能性のほうが高い」是不带伞的第一个理由；后句「荷物はできるだけ増やしたくない」是第二个理由，两者方向一致，接着用「そう考えて」把两点一起引向「傘を置いて出かけてしまう」。\n规则：「そのうえ」用来追加同方向的内容，“再加上、而且”。\n辨析：「それなのに」＝前后相反且有不满（「約束した。それなのに、来なかった」）；这里两个理由一起推出同一个结果，不是相反。",
           "en": "Clue: 「降らない可能性のほうが高い」 is the first reason not to take an umbrella; 「荷物はできるだけ増やしたくない」 is a second one in the same direction, and 「そう考えて」 then draws both together into 「傘を置いて出かけてしまう」.\nRule: 「そのうえ」 adds something pointing the same way: ‘on top of that, besides’.\nContrast: 「それなのに」 = the second part goes against the first, with a note of complaint; here two reasons point to the same result."
         },
         "wrong": [
@@ -285,8 +285,8 @@
         ],
         "answer": 0,
         "why": {
-          "zh": "依据：「私は聞かれる前から次々に助言をしていた」；「新人に必要だったのは、自分で考えるための時間だったのかもしれない」。\n推理：浇水太多反而让根变弱＝建议太多反而剥夺了新人思考的机会。选项「世話を焼きすぎて」对应「水のやりすぎ」。\n容易错：说“建议不够”或“放手太多”的选项把方向弄反了；比喻的重点是「やり忘れではなく、やりすぎ」。",
-          "en": "Evidence: 「私は聞かれる前から次々に助言をしていた」; 「新人に必要だったのは、自分で考えるための時間だったのかもしれない」.\nReasoning: Too much water weakens the roots = too much advice took away the new staff’s chances to think. The option’s 「世話を焼きすぎて」 matches 「水のやりすぎ」.\nTrap: The options about too little advice or too much hands-off get the direction backwards; the point of the image is 「やり忘れではなく、やりすぎ」."
+          "zh": "依据：「私は聞かれる前から次々に助言をしていた」；「新人に必要だったのは、自分で考えるための時間だったのかもしれない」。\n推理：浇水太多反而让根变弱＝建议太多反而剥夺了新人思考的机会。选项「世話を焼きすぎて」对应「水のやりすぎ」。\n容易错：说“建议不够”或“放手太多”的选项把方向弄反了；比喻的重点是「水のやり忘れではなく、水のやりすぎ」。",
+          "en": "Evidence: 「私は聞かれる前から次々に助言をしていた」; 「新人に必要だったのは、自分で考えるための時間だったのかもしれない」.\nReasoning: Too much water weakens the roots = too much advice took away the new staff’s chances to think. The option’s 「世話を焼きすぎて」 matches 「水のやりすぎ」.\nTrap: The options about too little advice or too much hands-off get the direction backwards; the point of the image is 「水のやり忘れではなく、水のやりすぎ」."
         },
         "wrong": [
           null,
@@ -443,7 +443,7 @@
         "q": "筆者が班長の役を引き受けたのはなぜか。",
         "tr": {
           "zh": "作者为什么接下了班长的职务？",
-          "en": "Why did the writer take on the role of group leader?"
+          "en": "Why did the writer take on the role of block leader?"
         },
         "options": [
           "近所の人と知り合いになりたいと思っていたから",

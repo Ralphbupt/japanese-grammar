@@ -210,8 +210,8 @@
         "en": "たすける is 「助ける」, to help."
       },
       {
-        "zh": "「とどけた」写作「届けた」（送到），意思相近，但和「預」的读音没有关系。",
-        "en": "とどけた is 「届けた」 (delivered): close in meaning, but it has nothing to do with the reading of 「預」."
+        "zh": "「とどけた」写作「届けた」（送到），是另一个词，「預」不这样读。",
+        "en": "とどけた is 「届けた」 (delivered), a different word; 「預」 isn't read that way."
       }
     ]
   },
@@ -242,12 +242,12 @@
         "en": "The second sound is わ, not ら."
       },
       {
-        "zh": "「なめらか」写作「滑らか」（光滑），意思相近，是另一个词。",
-        "en": "なめらか is 「滑らか」 (smooth): close in meaning, but another word."
+        "zh": "「なめらか」写作「滑らか」（光滑），意思相近，但是另一个词，而且是な形容词，要说「なめらかで」。",
+        "en": "なめらか is 「滑らか」 (smooth): close in meaning, but another word, and a な-adjective: 「なめらかで」."
       },
       {
-        "zh": "「やすらか」写作「安らか」（安详），是另一个词。",
-        "en": "やすらか is 「安らか」 (peaceful), another word."
+        "zh": "「やすらか」写作「安らか」（安详），是另一个词，也是な形容词，要说「やすらかで」。",
+        "en": "やすらか is 「安らか」 (peaceful), another word, also a な-adjective: 「やすらかで」."
       }
     ]
   },
@@ -556,8 +556,8 @@
       "en": "I ran into a friend from high school on the station platform."
     },
     "why": {
-      "zh": "线索：在「駅のホーム」这种地方遇见「高校時代の友だち」，是没约好、碰巧遇上。\n词义：「ばったり」＝（偶然）碰见，几乎只说「ばったり 会う」「ばったり 出会う」。",
-      "en": "Clue: Meeting 「高校時代の友だち」 somewhere like 「駅のホーム」 is an unplanned, chance meeting.\nMeaning: 「ばったり」 = (bump into) by chance, used almost only in 「ばったり 会う」「ばったり 出会う」."
+      "zh": "线索：在「駅のホーム」这种地方遇见「高校時代の友だち」，是没约好、碰巧遇上。\n词义：「ばったり」＝（偶然）碰见，常说「ばったり 会う」「ばったり 出会う」；另有突然倒下的意思：「ばったり 倒れる」。",
+      "en": "Clue: Meeting 「高校時代の友だち」 somewhere like 「駅のホーム」 is an unplanned, chance meeting.\nMeaning: 「ばったり」 = (bump into) by chance, as in 「ばったり 会う」「ばったり 出会う」; it can also describe falling down suddenly: 「ばったり 倒れる」."
     },
     "wrong": [
       null,
@@ -746,8 +746,8 @@
         "en": "「ひやす」 is to chill; the soup is already cold, and a microwave doesn't chill."
       },
       {
-        "zh": "「とかす」是把冻住的东西化开（「バターを とかす」），汤只是凉了，并没有冻住。",
-        "en": "「とかす」 is to melt or thaw something frozen (「バターを とかす」); the soup has only gone cold, not frozen."
+        "zh": "「とかす」是把固体或冻住的东西化开（「バターを とかす」），汤只是凉了，本来就是液体。",
+        "en": "「とかす」 is to melt something solid or thaw something frozen (「バターを とかす」); the soup has only gone cold and is still liquid."
       },
       {
         "zh": "「かわかす」是弄干，汤不能“弄干”来喝。",
@@ -1088,16 +1088,16 @@
       "寒かったので、ポケットの中身に両手を入れて歩いた。",
       "兄は中身が高いので、いつもいちばん後ろに並ぶ。",
       "駅の中身にコンビニがあるので、とても便利になった。",
-      "引っ越しの箱に、中身がわかるように名前を書いた。"
+      "引っ越しの箱に、中身を書いた紙をはっておいた。"
     ],
     "answer": 3,
     "tr": {
-      "zh": "搬家的箱子上写了名称，好知道里面装的是什么。",
-      "en": "I labelled the moving boxes so I'd know what was inside them."
+      "zh": "在搬家的箱子上贴了纸条，写明里面装的是什么。",
+      "en": "I stuck notes on the moving boxes saying what was inside."
     },
     "why": {
-      "zh": "线索：「引っ越しの箱」里装的东西，写上名字就知道里面是什么。\n词义：「中身」（なかみ）＝里面装的东西；（文章、话的）内容，常说「箱の 中身」「中身の ない 話」（空洞的话）。",
-      "en": "Clue: The things packed in 「引っ越しの箱」: writing a label shows what's inside.\nMeaning: 「中身」 (なかみ) = contents; (of a text or talk) substance, as in 「箱の 中身」 and 「中身の ない 話」 (empty talk)."
+      "zh": "线索：贴在「引っ越しの箱」上的纸，写的是箱子里装的东西。\n词义：「中身」（なかみ）＝里面装的东西；（文章、话的）内容，常说「箱の 中身」「中身の ない 話」（空洞的话）。",
+      "en": "Clue: The note on 「引っ越しの箱」 lists the things packed inside.\nMeaning: 「中身」 (なかみ) = contents; (of a text or talk) substance, as in 「箱の 中身」 and 「中身の ない 話」 (empty talk)."
     },
     "wrong": [
       {

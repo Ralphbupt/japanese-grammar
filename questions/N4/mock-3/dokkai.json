@@ -167,6 +167,10 @@
     "questions": [
       {
         "q": "5日は 雨で 祭りが ありません。祭りに 行きたい 人は どう すれば いいですか。",
+        "tr": {
+          "zh": "5日因为下雨，樱花节不举办。想去樱花节的人该怎么做？",
+          "en": "The festival isn't held on the 5th because of rain. What should people who want to go do?"
+        },
         "options": [
           "5日の 朝 7時に、町に 電話を して 次の 日の ことを 聞く。",
           "6日の 朝 7時すぎに、ホームページで 祭りが あるか 見る。",
@@ -216,6 +220,10 @@
     "questions": [
       {
         "q": "ワンさんは 16日の 午前なら 行けます。ワンさんは まず 何を しなければ なりませんか。",
+        "tr": {
+          "zh": "王女士16日上午能去。她首先必须做什么？",
+          "en": "Ms Wang can go on the morning of the 16th. What does she have to do first?"
+        },
         "options": [
           "15日の 午前10時に 店へ 行って、山本さんに 会う。",
           "どちらの 時間に 行くか、あしたまでに 店に 知らせる。",
@@ -265,6 +273,10 @@
     "questions": [
       {
         "q": "中川さんに ついて、正しい ものは どれですか。",
+        "tr": {
+          "zh": "关于中川，哪一项是正确的？",
+          "en": "Which statement about Nakagawa is correct?"
+        },
         "options": [
           "フィルムの カメラを 使いはじめてから、写真を ていねいに とる ように なった。",
           "写真が すぐに 見られないので、今でも カメラは 不便だと 思って いる。",
@@ -314,6 +326,10 @@
     "questions": [
       {
         "q": "ナリンさんは どうして 小学校へ 行く ことに しましたか。",
+        "tr": {
+          "zh": "纳林为什么决定去小学？",
+          "en": "Why did Narin decide to go to the primary school?"
+        },
         "difficulty": 1,
         "options": [
           "集めた タイの 写真を 子どもたちに 見せたかったから",
@@ -350,6 +366,10 @@
       },
       {
         "q": "ナリンさんは 子どもの 質問に 答える ために、何を しましたか。",
+        "tr": {
+          "zh": "为了回答孩子的问题，纳林做了什么？",
+          "en": "What did Narin do to answer the child's question?"
+        },
         "difficulty": 2,
         "options": [
           "タイの 小学校で 働いて いる 人に 聞いて、手紙で 答えた",
@@ -386,6 +406,10 @@
       },
       {
         "q": "ナリンさんに ついて、正しい ものは どれですか。",
+        "tr": {
+          "zh": "关于纳林，哪一项是正确的？",
+          "en": "Which statement about Narin is correct?"
+        },
         "difficulty": 3,
         "options": [
           "話して いる あいだ、子どもたちは あまり 楽しそうでは なかった",
@@ -436,6 +460,10 @@
     "questions": [
       {
         "q": "木村さんは 月曜日の 朝 9時半に、ワイシャツ 2まいと スーツ 1着を 出しました。全部 いっしょに 受け取りたいです。いちばん 早くて 何曜日に 受け取れますか。",
+        "tr": {
+          "zh": "木村星期一早上9点半送洗了2件衬衫和1套西装，想全部一起取。最早星期几能取？",
+          "en": "Kimura brought in two shirts and one suit at 9:30 on Monday morning and wants to pick everything up together. What is the earliest day that is possible?"
+        },
         "difficulty": 3,
         "options": [
           "金曜日",
@@ -466,6 +494,10 @@
       },
       {
         "q": "林さんは 土曜日に、コート 1まいと セーター 2まいと スカート 1まいを 出したいです。全部で いくら はらいますか。",
+        "tr": {
+          "zh": "林想在星期六送洗1件大衣、2件毛衣和1条裙子。一共要付多少钱？",
+          "en": "Hayashi wants to bring in one coat, two sweaters and one skirt on Saturday. How much will it cost in all?"
+        },
         "difficulty": 2,
         "options": [
           "3,200円",

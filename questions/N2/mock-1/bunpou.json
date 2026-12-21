@@ -320,7 +320,7 @@
     "wrong": [
       null,
       {
-        "zh": "「に沿って」是“按照（方針）”，“按照决赛开始演奏国歌”不通。",
+        "zh": "「に沿って」是“按照（方针）”，“按照决赛开始演奏国歌”不通。",
         "en": "「に沿って」 means \"in line with (a policy)\"; \"in line with the start of the final\" makes no sense."
       },
       {
@@ -376,7 +376,7 @@
     "answer": 1,
     "full": "彼が会議で述べたのは個人の意見にすぎず、会社の方針ではない。",
     "tr": {
-      "zh": "他在会上说的只不过是个人意见，并不是公司的方針。",
+      "zh": "他在会上说的只不过是个人意见，并不是公司的方针。",
       "en": "What he said at the meeting was merely his personal opinion, not company policy."
     },
     "why": {
@@ -385,7 +385,7 @@
     },
     "wrong": [
       {
-        "zh": "「に限らず」是“不仅限于……”，“不仅是个人意见，也不是方針”前后矛盾。",
+        "zh": "「に限らず」是“不仅限于……”，“不仅是个人意见，也不是公司的方针”前后矛盾。",
         "en": "「に限らず」 means \"not only\"; \"not only personal opinion … not policy\" contradicts itself."
       },
       null,

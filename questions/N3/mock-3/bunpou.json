@@ -493,7 +493,7 @@
     "stem": "一人で海外に住んでいた三年間、家族からの手紙にどれほど励まされた（　）。",
     "options": [
       "ことだ",
-      "ものか",
+      "ばかりか",
       "ことか",
       "わけか"
     ],
@@ -504,8 +504,8 @@
       "en": "In the three years I lived abroad alone, how much my family's letters encouraged me!"
     },
     "why": {
-      "zh": "线索：句中有「どれほど」，是在感叹程度之深。\n规则：「どれほど／どんなに＋简体＋ことか」＝多么……啊，强烈感叹：「どんなに心配したことか」。\n辨析：「ものか」是反问“怎么会……”，表示强烈否定：「負けるものか」＝我才不会输；这里是在感叹，不是否定。",
-      "en": "Clue: 「どれほど」 in the sentence — an exclamation of degree.\nRule: 「どれほど／どんなに ＋ plain form ＋ ことか」 = how very …!, a strong exclamation: 「どんなに心配したことか」.\nContrast: 「ものか」 is a rhetorical 'as if …!', a strong denial: 「負けるものか」 = no way I'll lose. Here the speaker exclaims, not denies."
+      "zh": "线索：句中有「どれほど」，是在感叹程度之深。\n规则：「どれほど／どんなに＋简体＋ことか」＝多么……啊，强烈感叹：「どんなに心配したことか」。\n辨析：「ことだ」接辞书形・ない形，表示忠告“应该……”：「早く寝ることだ」；和「どれほど」呼应、表示感叹时用「ことか」。",
+      "en": "Clue: 「どれほど」 in the sentence — an exclamation of degree.\nRule: 「どれほど／どんなに ＋ plain form ＋ ことか」 = how very …!, a strong exclamation: 「どんなに心配したことか」.\nContrast: 「ことだ」 after the dictionary or ない-form is advice, 'you should …': 「早く寝ることだ」. To answer 「どれほど」 in an exclamation, use 「ことか」."
     },
     "wrong": [
       {
@@ -513,8 +513,8 @@
         "en": "「ことだ」 is advice ('you should'), and doesn't answer 「どれほど」."
       },
       {
-        "zh": "「ものか」表示强烈否定，“我才没被鼓励”和前后意思矛盾。",
-        "en": "「ものか」 is a strong denial; 'as if I was encouraged' contradicts the sentence."
+        "zh": "「ばかりか」是“不仅……而且……”，后面还要接内容，不能这样结句。",
+        "en": "「ばかりか」 is 'not only …' and needs a second half; it can't end the sentence like this."
       },
       null,
       {

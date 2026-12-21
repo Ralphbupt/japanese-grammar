@@ -449,7 +449,7 @@
           null,
           {
             "zh": "作者只是想要期限长的，没有说前面的对身体不好。",
-            "en": "The writer just wanted a later date; she never says the front ones were bad for you."
+            "en": "The writer just wanted a later date; the text never says the front ones were bad for you."
           },
           {
             "zh": "店里贴的纸恰恰是请顾客从前面拿。",
@@ -509,13 +509,13 @@
         "answer": 0,
         "why": {
           "zh": "依据：「私の家では牛乳は一週間もたたないうちになくなる。それなら、わざわざ期限が長いものを選ぶ必要はなかった」；「今は、すぐに使うものは手前から取り」。\n推理：牛奶不到一周就喝完，期限长短没有影响，所以马上用的东西从前面拿——也就是选期限近的也没问题。\n容易错：“尽量挑期限长的”是作者以前的做法；现在只有要放一段时间的东西才看期限。",
-          "en": "Evidence: 「私の家では牛乳は一週間もたたないうちになくなる。それなら、わざわざ期限が長いものを選ぶ必要はなかった」; 「今は、すぐに使うものは手前から取り」.\nReasoning: The milk is gone within a week, so the date makes no difference; things used soon now come from the front, i.e. a near date is fine.\nTrap: \"Pick the latest date you can\" is what the author used to do; now he checks dates only for things he'll keep a while."
+          "en": "Evidence: 「私の家では牛乳は一週間もたたないうちになくなる。それなら、わざわざ期限が長いものを選ぶ必要はなかった」; 「今は、すぐに使うものは手前から取り」.\nReasoning: The milk is gone within a week, so the date makes no difference; things used soon now come from the front, i.e. a near date is fine.\nTrap: \"Pick the latest date you can\" is what the author used to do; now the author checks dates only for things kept a while."
         },
         "wrong": [
           null,
           {
             "zh": "这是作者以前的做法，现在只有要放一段时间的才看期限挑。",
-            "en": "That was his old habit; now he checks dates only for things he'll keep a while."
+            "en": "That was the writer's old habit; now the date matters only for things kept a while."
           },
           {
             "zh": "文中没有提到打折，作者也没有对店提出要求。",
@@ -523,7 +523,7 @@
           },
           {
             "zh": "作者说要放一段时间的东西就看期限挑，并没有说不要买。",
-            "en": "She says to check the date on things kept a while — not to avoid buying them."
+            "en": "The writer says to check the date on things kept a while — not to avoid buying them."
           }
         ]
       }
