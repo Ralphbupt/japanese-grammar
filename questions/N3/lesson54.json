@@ -439,9 +439,9 @@
     "stem": "（先生が学生に）「この文を [_] [_] [★] [_]。意味が分かるはずだよ。」",
     "options": [
       "ごらん",
-      "出して",
+      "声で",
       "読んで",
-      "声に"
+      "大きな"
     ],
     "order": [
       3,
@@ -449,14 +449,14 @@
       2,
       0
     ],
-    "full": "（先生が学生に）「この文を声に出して読んでごらん。意味が分かるはずだよ。」",
+    "full": "（先生が学生に）「この文を大きな声で読んでごらん。意味が分かるはずだよ。」",
     "tr": {
-      "zh": "（老师对学生）把这句话念出声来试试。应该能明白意思。",
-      "en": "(Teacher to student) \"Try reading this sentence out loud. You should get the meaning.\""
+      "zh": "（老师对学生）把这句话大声读读看。应该能明白意思。",
+      "en": "(Teacher to student) \"Try reading this sentence in a loud voice. You should get the meaning.\""
     },
     "why": {
-      "zh": "线索：「（先生が学生に）」是上对下；「読んで」「ごらん」合起来是「てごらん」（试试看），放在句尾。\n怎么排：「読んで＋ごらん」连在最后；「声に出して」是固定说法（念出声），用て形说明「読む」的方式，放在它前面。顺序：声に → 出して → 読んで → ごらん，★ 是「読んで」。\n容易错：把「声に出して」放到「読んで」后面。说明方式的「声に出して」要放在动词「読んで」前。",
-      "en": "Clue: 「（先生が学生に）」 is teacher to student; 「読んで」 ＋ 「ごらん」 make 「てごらん」 (try…), which ends the sentence.\nOrder: 読んで ＋ ごらん go last; 「声に出して」 (out loud) is a set phrase in て-form describing how to read, so it comes before 「読む」: 声に → 出して → 読んで → ごらん. The ★ is 「読んで」.\nTrap: Putting 「声に出して」 after 「読んで」. The phrase saying how you read goes before the verb 「読んで」."
+      "zh": "线索：「（先生が学生に）」是上对下；「読んで」「ごらん」合起来是「てごらん」（试试看），放在句尾。\n怎么排：「読んで＋ごらん」连在最后；「大きな」修饰名词「声」，「大きな声で」（大声地）说明「読む」的方式，放在它前面。顺序：大きな → 声で → 読んで → ごらん，★ 是「読んで」。\n容易错：把「大きな声で」放到「読んで」后面。「ごらん」要直接接在て形「読んで」后面，中间不能隔开。",
+      "en": "Clue: 「（先生が学生に）」 is teacher to student; 「読んで」 ＋ 「ごらん」 make 「てごらん」 (try…), which ends the sentence.\nOrder: 読んで ＋ ごらん go last; 「大きな」 describes the noun 「声」, and 「大きな声で」 (in a loud voice) says how to read, so it comes before 「読む」: 大きな → 声で → 読んで → ごらん. The ★ is 「読んで」.\nTrap: Putting 「大きな声で」 after 「読んで」. 「ごらん」 has to attach directly to the て-form 「読んで」; nothing can come between them."
     },
     "wrong": [
       null,
@@ -536,8 +536,8 @@
         "en": "「飛び出す」 is jumping *out*, the opposite of 「プールの中に」."
       },
       {
-        "zh": "「飛び回る」是“到处跑、跳来跳去”，地点要用「で」，不表示从外面进到里面。",
-        "en": "「飛び回る」 is running or jumping around (the place takes 「で」); it doesn't express going into something."
+        "zh": "「飛び回る」是“到处跑、跳来跳去”，地点一般用「を」（「部屋の中を飛び回る」），不表示从外面进到里面。",
+        "en": "「飛び回る」 is running or jumping around (the place usually takes 「を」: 「部屋の中を飛び回る」); it doesn't express going into something."
       },
       {
         "zh": "「飛び立つ」是（鸟、飞机）“起飞”，和跳进游泳池无关。",
@@ -552,7 +552,7 @@
       "lesson54#5"
     ],
     "difficulty": 2,
-    "stem": "引っ越したばかりのころは、新しい町の [_] [_] [_] [★] かかった。",
+    "stem": "引っ越してから、新しい町の [_] [_] [_] [★] かかった。",
     "options": [
       "時間が",
       "溶け",
@@ -565,10 +565,10 @@
       2,
       0
     ],
-    "full": "引っ越したばかりのころは、新しい町の生活に溶け込むまで時間がかかった。",
+    "full": "引っ越してから、新しい町の生活に溶け込むまで時間がかかった。",
     "tr": {
-      "zh": "刚搬家的时候，融入新城市的生活花了不少时间。",
-      "en": "When I'd just moved, it took a while to settle into life in the new town."
+      "zh": "搬家以后，融入新城市的生活花了不少时间。",
+      "en": "After I moved, it took a while to settle into life in the new town."
     },
     "why": {
       "zh": "线索：「溶け」「込むまで」合起来是「溶け込む」（融入）；句尾「かかった」前要「時間が」：「時間がかかる」。\n怎么排：「溶け＋込むまで」先连；融入的对象「生活に」放在前面，「新しい町の」修饰「生活」；「時間が」紧挨「かかった」。顺序：生活に → 溶け → 込むまで → 時間が，★ 是「時間が」。\n容易错：把「時間が」放在「生活に」前面。「新しい町の」后面要直接接名词「生活」。",

@@ -667,11 +667,11 @@
       "lesson50#6"
     ],
     "difficulty": 2,
-    "stem": "自分が [★] [_] [_] [_] 、親のありがたさが分かった。",
+    "stem": "自分が [★] [_] [_] [_] 分かった。",
     "options": [
-      "初めて",
+      "親のありがたさが",
       "親",
-      "なって",
+      "なって初めて",
       "に"
     ],
     "order": [
@@ -680,14 +680,14 @@
       2,
       0
     ],
-    "full": "自分が親になって初めて、親のありがたさが分かった。",
+    "full": "自分が親になって初めて親のありがたさが分かった。",
     "tr": {
       "zh": "自己当了父母，才第一次体会到父母的恩情。",
       "en": "Only when I became a parent myself did I understand how much I owe my parents."
     },
     "why": {
-      "zh": "线索：有て形「なって」和「初めて」，组成「〜て初めて」；后面「分かった」是事后才明白。\n怎么排：「親に なる」（当父母）先连成「親になって」，て形再接「初めて」。顺序：親 → に → なって → 初めて，★ 是「親」。\n容易错：把「初めて」放在「なって」前面。在这个句型里「初めて」接在て形后面：「なって初めて」，不是「初めてなって」。",
-      "en": "Clue: The て-form 「なって」 and 「初めて」 make 「〜て初めて」, and 「分かった」 is the realisation that came after.\nOrder: 「親に なる」 (become a parent) becomes 「親になって」, and the て-form takes 「初めて」: 親 → に → なって → 初めて. The ★ is 「親」.\nTrap: Putting 「初めて」 before 「なって」. In this pattern 「初めて」 follows the て-form: 「なって初めて」, not 「初めてなって」."
+      "zh": "线索：有「なって初めて」，是「て形＋初めて」（做了……才第一次……）；句尾「分かった」要接「〜が」。\n怎么排：「親に なる」（当父母）和「初めて」连成「親になって初めて」；「親のありがたさが」是「分かった」的对象，放在它前面。顺序：親 → に → なって初めて → 親のありがたさが，★ 是「親」。\n容易错：把「親のありがたさが」放到最前面。「自分が」是「親になる」的主语，后面要先接「親になって初めて」；「ありがたさが」要紧接「分かった」。",
+      "en": "Clue: 「なって初めて」 is the pattern て-form ＋ 「初めて」 (only after doing…), and 「分かった」 at the end needs a 「〜が」 phrase before it.\nOrder: 「親に なる」 (become a parent) joins 「初めて」 as 「親になって初めて」; 「親のありがたさが」 is what was understood, so it goes right before 「分かった」: 親 → に → なって初めて → 親のありがたさが. The ★ is 「親」.\nTrap: Putting 「親のありがたさが」 first. 「自分が」 is the subject of 「親になる」, so 「親になって初めて」 follows it, and 「ありがたさが」 belongs right before 「分かった」."
     },
     "wrong": [
       null,

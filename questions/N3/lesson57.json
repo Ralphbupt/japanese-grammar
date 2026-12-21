@@ -177,8 +177,8 @@
       "en": "I'm terribly worried about next week's exam. I can't sleep properly at night."
     },
     "why": {
-      "zh": "线索：后一句「夜もよく眠れない」（晚上都睡不好），说明担心已经到了很严重的程度。\n规则：な形容词或名词用「で」接「たまらない」：「心配でたまらない」，表示感情强到受不了。",
-      "en": "Clue: The next sentence, 「夜もよく眠れない」 (I can't even sleep properly), shows how serious the worry is.\nRule: A na-adjective or noun joins 「たまらない」 with 「で」: 「心配でたまらない」, a feeling too strong to bear."
+      "zh": "线索：后一句「夜もよく眠れない」（晚上都睡不好），说明担心已经到了很严重的程度。\n规则：な形容词用「で」接「たまらない」：「心配でたまらない」，表示感情强到受不了。",
+      "en": "Clue: The next sentence, 「夜もよく眠れない」 (I can't even sleep properly), shows how serious the worry is.\nRule: A na-adjective joins 「たまらない」 with 「で」: 「心配でたまらない」, a feeling too strong to bear."
     },
     "wrong": [
       null,
@@ -254,8 +254,8 @@
       "en": "I can't stop worrying about my daughter, who's gone abroad on her own."
     },
     "why": {
-      "zh": "线索：空格前是「心配で」，说的是父母对独自出国的女儿放心不下的心情。\n规则：「名词／な形容词＋で＋ならない」（心配でならない）＝某种感情自然涌上来、控制不住，“不由得……”。\n容易错：把「ならない」理解成禁止“不可以”。禁止是「〜てはならない」，有「は」；「て形／で＋ならない」是“不由得……”。",
-      "en": "Clue: Before the blank is 「心配で」 — a parent who can't stop worrying about a daughter abroad alone.\nRule: Noun / na-adjective ＋ 「で」 ＋ 「ならない」 (心配でならない) = a feeling wells up on its own and can't be controlled: \"I can't help…\".\nTrap: Reading 「ならない」 as a prohibition. \"Must not\" is 「〜てはならない」, with 「は」; て-form / 「で」 ＋ 「ならない」 means \"can't help feeling…\"."
+      "zh": "线索：空格前是「心配で」，说的是父母对独自出国的女儿放心不下的心情。\n规则：「な形容词＋で＋ならない」（心配でならない）＝某种感情自然涌上来、控制不住，“不由得……”。\n容易错：把「ならない」理解成禁止“不可以”。禁止是「〜てはならない」，有「は」；「て形／で＋ならない」是“不由得……”。",
+      "en": "Clue: Before the blank is 「心配で」 — a parent who can't stop worrying about a daughter abroad alone.\nRule: na-adjective ＋ 「で」 ＋ 「ならない」 (心配でならない) = a feeling wells up on its own and can't be controlled: \"I can't help…\".\nTrap: Reading 「ならない」 as a prohibition. \"Must not\" is 「〜てはならない」, with 「は」; て-form / 「で」 ＋ 「ならない」 means \"can't help feeling…\"."
     },
     "wrong": [
       null,

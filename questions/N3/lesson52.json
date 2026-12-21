@@ -51,7 +51,7 @@
     "options": [
       "ふりをして",
       "はずなので",
-      "おかげで",
+      "たびに",
       "せいで"
     ],
     "answer": 0,
@@ -71,12 +71,12 @@
         "en": "「はずなので」 is \"since she should be\", but she wasn't invited, so she isn't staff."
       },
       {
-        "zh": "「おかげで」是“多亏了相关人员”，句子说的是她自己装成相关人员。",
-        "en": "「おかげで」 credits the staff, but the sentence is about her posing as staff herself."
+        "zh": "「たびに」是“每次……都”，前面要接一件反复发生的事（「旅行のたびに」），「関係者のたびに」意思不通。",
+        "en": "「たびに」 means \"every time\" and needs a repeated event before it (「旅行のたびに」); 「関係者のたびに」 makes no sense."
       },
       {
-        "zh": "「せいで」把原因归于相关人员，而进会场是她自己装出来的。",
-        "en": "「せいで」 blames the staff, but she got in by pretending herself."
+        "zh": "「せいで」用于坏结果的原因，“进了派对会场”对她来说不是坏结果。",
+        "en": "「せいで」 gives the cause of a bad result; getting into the party isn't a bad result for her."
       }
     ]
   },

@@ -670,7 +670,7 @@
     "difficulty": 1,
     "stem": "この橋は六十年も前に造られたもので、いつ（　）と専門家も心配している。",
     "options": [
-      "壊れるものか",
+      "壊れるわけがない",
       "壊れてもおかしくない",
       "壊れないことはない",
       "壊れたに違いない"
@@ -687,8 +687,8 @@
     },
     "wrong": [
       {
-        "zh": "「ものか」是“怎么会……”的强烈否定，和“担心”矛盾。",
-        "en": "「ものか」 is a strong denial, \"as if it would…\", which contradicts \"worried\"."
+        "zh": "「わけがない」是“不可能……”，和“担心”矛盾，也不能和「いつ」搭配。",
+        "en": "「わけがない」 means \"there's no way it will\", which contradicts \"worried\", and it can't pair with 「いつ」."
       },
       null,
       {

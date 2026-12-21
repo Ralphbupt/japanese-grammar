@@ -474,8 +474,8 @@
       "en": "I'm not satisfied with my current salary, so I'm thinking of changing jobs."
     },
     "why": {
-      "zh": "线索：「満足する」，前面是满意的对象「給料」。\n规则：「〜に満足する」，对……满意，对象用「に」。\n辨析：「〜が不満だ」用「が」，「〜に満足する」用「に」。",
-      "en": "Clue: 「満足する」, with what one is satisfied with, 「給料」, before it.\nRule: 「〜に満足する」: what you are satisfied with takes 「に」.\nContrast: 「〜が不満だ」 uses 「が」, but 「〜に満足する」 uses 「に」."
+      "zh": "线索：「満足する」，前面是满意的对象「給料」。\n规则：「〜に満足する」，对……满意，对象用「に」。\n辨析：「不満だ」可以说「給料が不満だ」，但「満足する」不能用「が」，要说「給料に満足する」。",
+      "en": "Clue: 「満足する」, with what one is satisfied with, 「給料」, before it.\nRule: 「〜に満足する」: what you are satisfied with takes 「に」.\nContrast: With 「不満だ」 you can say 「給料が不満だ」, but 「満足する」 can't take 「が」: 「給料に満足する」."
     },
     "wrong": [
       null,
@@ -512,8 +512,8 @@
       "en": "I'm still deeply grateful to the people who helped me back then."
     },
     "why": {
-      "zh": "线索：「感謝する」，前面是感谢的人「人たち」。\n规则：「（人）に感謝する」，感谢的人用「に」；感谢的事用「〜に対して」或名词「〜への感謝」。\n辨析：中文“感谢他们”是动宾，容易填「を」；日语「感謝する」的对象用「に」。",
-      "en": "Clue: 「感謝する」, with the people thanked, 「人たち」, before it.\nRule: 「(person)に感謝する」: the person you're grateful to takes 「に」.\nContrast: English \"thank them\" tempts 「を」, but 「感謝する」 marks the person with 「に」."
+      "zh": "线索：「感謝する」，前面是感谢的人「人たち」。\n规则：「（人）に感謝する」，感谢的人用「に」；感谢的事也用「に」：「ご協力に感謝する」。\n辨析：中文“感谢他们”是动宾，容易填「を」；日语「感謝する」的对象用「に」。",
+      "en": "Clue: 「感謝する」, with the people thanked, 「人たち」, before it.\nRule: 「(person)に感謝する」: the person you're grateful to takes 「に」; so does the thing: 「ご協力に感謝する」.\nContrast: English \"thank them\" tempts 「を」, but 「感謝する」 marks the person with 「に」."
     },
     "wrong": [
       null,
@@ -665,7 +665,7 @@
     },
     "why": {
       "zh": "线索：「応援する」，前面是加油、支持的对象「サッカーチーム」。\n规则：「〜を応援する」，支持的对象用「を」。\n辨析：中文说“给球队加油”，容易填「に」；日语「応援する」是他动词，对象用「を」。名词形是「チームへの応援」。",
-      "en": "Clue: 「応援する」, with who is cheered, 「サッカーチーム」, before it.\nRule: 「〜を応援する」: who you cheer for takes 「を」.\nContrast: Chinese \"给球队加油\" tempts 「に」, but 「応援する」 is transitive and takes 「を」. The noun form is 「チームへの応援」."
+      "en": "Clue: 「応援する」, with who is cheered, 「サッカーチーム」, before it.\nRule: 「〜を応援する」: who you cheer for takes 「を」.\nContrast: The \"for\" in English \"cheer for\" tempts 「に」, but 「応援する」 is transitive and takes 「を」. The noun form is 「チームへの応援」."
     },
     "wrong": [
       null,
@@ -778,14 +778,14 @@
       "en": "Hey, smoke is coming out of the kitchen window! Isn't it a fire?"
     },
     "why": {
-      "zh": "线索：主语是「煙」，它从窗户冒出来。\n规则：东西从某处冒出、流出，用「から」：「窓から煙が出る」「水道から水が出る」。\n辨析：「を」表示人离开某个地方（「家を出る」），要有自己的意志；烟、水这类东西出来只用「から」。",
-      "en": "Clue: The subject is 「煙」, coming out of the window.\nRule: Something coming or flowing out of a place takes 「から」: 「窓から煙が出る」, 「水道から水が出る」.\nContrast: 「を」 is for a person leaving a place (「家を出る」), by choice; smoke or water coming out takes only 「から」."
+      "zh": "线索：主语是「煙」，它从窗户冒出来。\n规则：东西从某处冒出、流出，用「から」：「窓から煙が出る」「水道から水が出る」。\n辨析：「を」表示人或车船离开某个地方（「家を出る」「電車が駅を出る」）；烟、水这类东西出来只用「から」。",
+      "en": "Clue: The subject is 「煙」, coming out of the window.\nRule: Something coming or flowing out of a place takes 「から」: 「窓から煙が出る」, 「水道から水が出る」.\nContrast: 「を」 is for a person or vehicle leaving a place (「家を出る」, 「電車が駅を出る」); smoke or water coming out takes only 「から」."
     },
     "wrong": [
       null,
       {
-        "zh": "「を」用于人离开某地（「家を出る」），烟冒出来不用「を」。",
-        "en": "「を」 is for a person leaving (「家を出る」), not smoke coming out."
+        "zh": "「を」用于人或车船离开某地（「家を出る」），烟冒出来不用「を」。",
+        "en": "「を」 is for a person or vehicle leaving (「家を出る」), not smoke coming out."
       },
       {
         "zh": "「に」表示到达点，“烟出到窗户上”不对。",
@@ -1348,8 +1348,8 @@
       "en": "This kanji is so hard that even many Japanese people can't read it."
     },
     "why": {
-      "zh": "线索：「日本人で」后面接否定「読めない」：本来最该会读的人也不会。\n规则：「Nでさえ」＝连……都，举出最不应该如此的例子。\n辨析：「まで」也有“连”的意思，但不接在「で」后面；「でさえ」是固定组合。",
-      "en": "Clue: 「日本人で」 is followed by 「読めない」: even those most expected to read it can't.\nRule: 「Nでさえ」 = even N, naming the least expected case.\nContrast: 「まで」 can also mean \"even\", but it doesn't follow 「で」; 「でさえ」 is the set combination."
+      "zh": "线索：「日本人で」后面接否定「読めない」：本来最该会读的人也不会。\n规则：「Nでさえ」＝连……都，举出最不应该如此的例子。\n辨析：「まで」也有“连”的意思，但只能接在表示场所等的「で」后面（「家でまで仕事をする」），不说「日本人でまで」；「でさえ」是固定组合。",
+      "en": "Clue: 「日本人で」 is followed by 「読めない」: even those most expected to read it can't.\nRule: 「Nでさえ」 = even N, naming the least expected case.\nContrast: 「まで」 can also mean \"even\", but it only follows a 「で」 that marks a place or the like (「家でまで仕事をする」), not 「日本人でまで」; 「でさえ」 is the set combination."
     },
     "wrong": [
       null,
@@ -1358,8 +1358,8 @@
         "en": "「でこそ」 doesn't work here; 「こそ」 stresses, it doesn't mean \"even\"."
       },
       {
-        "zh": "「まで」不接在「で」后面，「日本人でまで」不说。",
-        "en": "「まで」 doesn't follow 「で」; 「日本人でまで」 is not said."
+        "zh": "这里的「で」不表示场所，「日本人でまで」不说。",
+        "en": "This 「で」 doesn't mark a place, and 「日本人でまで」 is not said."
       },
       {
         "zh": "「ほど」表示程度，「日本人でほど」不成立。",
@@ -1969,7 +1969,7 @@
     "stem": "この本は、小学生の私（　）まだ難しすぎた。",
     "options": [
       "には",
-      "では",
+      "からは",
       "とは",
       "へは"
     ],
@@ -1980,14 +1980,14 @@
       "en": "This book was still too difficult for me as a primary school pupil."
     },
     "why": {
-      "zh": "线索：「難しすぎた」：评价的标准是“对我来说”。\n规则：「（人）には〜」＝对……来说，后面常接「難しい」「無理だ」等评价。\n辨析：「では」表示场所、范围或判断依据（「日本では」），不说「私では難しい」来表示“对我来说”。",
-      "en": "Clue: 「難しすぎた」: the judgment is \"for me\".\nRule: 「(person)には〜」 = for …, often before judgments like 「難しい」, 「無理だ」.\nContrast: 「では」 marks a place, scope or basis (「日本では」); 「私では」 doesn't mean \"for me\" here."
+      "zh": "线索：「難しすぎた」：评价的标准是“对我来说”。\n规则：「（人）には〜」＝对……来说，后面常接「難しい」「無理だ」等评价。\n辨析：「から」表示来源、出发点；要说“在我看来”得用「私から見ると」，不能只说「私からは難しい」。",
+      "en": "Clue: 「難しすぎた」: the judgment is \"for me\".\nRule: 「(person)には〜」 = for …, often before judgments like 「難しい」, 「無理だ」.\nContrast: 「から」 marks a source or starting point; \"from my point of view\" is 「私から見ると」, not just 「私からは難しい」."
     },
     "wrong": [
       null,
       {
-        "zh": "「私では」表示“由我来（做）的话”，和书太难的评价不合。",
-        "en": "「私では」 means \"if I'm the one doing it\", not \"for me\"."
+        "zh": "「からは」表示来源（「私からは何も言わない」＝我这边什么都不说），不能表示“对我来说”。",
+        "en": "「からは」 marks a source (「私からは何も言わない」 = I won't say anything myself); it can't mean \"for me\"."
       },
       {
         "zh": "「私とは」是“和我”，这里没有对方。",

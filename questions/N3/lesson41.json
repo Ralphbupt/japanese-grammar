@@ -221,8 +221,8 @@
       "en": "There's no other way now — all we can do is trust him and wait."
     },
     "why": {
-      "zh": "线索：空格后直接是「。」，最后一格要谓语，「しかない」放最后；「彼を」是宾语，要接动词。\n怎么排：「彼を信じて」（相信他）用て形，连到下一个动作「待つ」；辞书形「待つ」再接「しかない」（只能……）。顺序：彼を → 信じて → 待つ → しかない，★ 是「待つ」。\n容易错：把「信じて」和「待つ」对调。て形「信じて」连接后面的动作，「しかない」前面要的是辞书形「待つ」。",
-      "en": "Clue: The blanks end the sentence, so the last one must be the predicate, 「しかない」; 「彼を」 is an object and needs a verb.\nOrder: 「彼を信じて」 (trust him) is a て-form leading to the next action, 「待つ」; the dictionary form 「待つ」 then takes 「しかない」 (all we can do is): 彼を → 信じて → 待つ → しかない. The ★ is 「待つ」.\nTrap: Swapping 「信じて」 and 「待つ」. The て-form 「信じて」 links to the next action, and 「しかない」 needs the dictionary form 「待つ」."
+      "zh": "线索：空格后直接是「。」，最后一格要谓语，「しかない」放最后；「彼を」是宾语，要接动词。\n怎么排：「彼を信じて」（相信他）用て形，连到下一个动作「待つ」；辞书形「待つ」再接「しかない」（只能……）。顺序：彼を → 信じて → 待つ → しかない，★ 是「待つ」。（「信じて彼を待つしかない」也说得通，★ 不变。）\n容易错：把「信じて」和「待つ」对调。て形「信じて」连接后面的动作，「しかない」前面要的是辞书形「待つ」。",
+      "en": "Clue: The blanks end the sentence, so the last one must be the predicate, 「しかない」; 「彼を」 is an object and needs a verb.\nOrder: 「彼を信じて」 (trust him) is a て-form leading to the next action, 「待つ」; the dictionary form 「待つ」 then takes 「しかない」 (all we can do is): 彼を → 信じて → 待つ → しかない. The ★ is 「待つ」. (「信じて彼を待つしかない」 also works, and the ★ stays the same.)\nTrap: Swapping 「信じて」 and 「待つ」. The て-form 「信じて」 links to the next action, and 「しかない」 needs the dictionary form 「待つ」."
     },
     "wrong": [
       null,
@@ -266,8 +266,8 @@
         "en": "「英語にとって」 means \"from English's point of view\", which makes no sense and doesn't lead to the 「も」 that follows."
       },
       {
-        "zh": "「に限って」是“偏偏在……的时候”，用于不巧的事；会说多种语言不是不巧的事。",
-        "en": "「に限って」 means \"just when / of all times\", for bad luck; speaking several languages isn't bad luck."
+        "zh": "「英語に限って」是“偏偏／唯独英语”，把范围缩到英语一项，和后面追加的「中国語や韓国語も」矛盾。",
+        "en": "「英語に限って」 means \"English, of all languages\", narrowing things to English alone; that contradicts the added 「中国語や韓国語も」."
       }
     ]
   },
@@ -282,7 +282,7 @@
     "options": [
       "静かなばかりか",
       "静かなくせに",
-      "静かなわりに",
+      "静かな代わりに",
       "静かなせいで"
     ],
     "answer": 0,
@@ -302,8 +302,8 @@
         "en": "「くせに」 criticises a person; \"close to the station, popular\" are good points, not criticism."
       },
       {
-        "zh": "「わりに」表示和预想不符，“安静”和“离车站近”并不意外，而是两个优点的叠加。",
-        "en": "「わりに」 marks something unexpected; quiet and close to the station are just two good points added together."
+        "zh": "「代わりに」表示有得有失，后面要接缺点或代价（「静かな代わりに、駅から遠い」）；“离车站也近”是优点。",
+        "en": "「代わりに」 is a trade-off, so a downside should follow (「静かな代わりに、駅から遠い」); being close to the station too is a good point."
       },
       {
         "zh": "「せいで」说明坏结果的原因，“安静”不会导致“离车站近”。",
@@ -493,8 +493,8 @@
     "wrong": [
       null,
       {
-        "zh": "「に限って」是“偏偏”，用于不巧的事；“大人也很喜欢”不是不巧的事。",
-        "en": "「に限って」 means \"of all times\", for bad luck; adults liking the show isn't bad luck."
+        "zh": "「子供に限って」是“偏偏／唯独孩子”，把范围缩到孩子，和后面的「大人にも」矛盾。",
+        "en": "「子供に限って」 means \"children, of all people\", narrowing the range to children; that contradicts 「大人にも」."
       },
       {
         "zh": "「に限り」是“仅限于孩子”，和后面的「大人にも」矛盾。",

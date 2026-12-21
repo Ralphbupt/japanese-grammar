@@ -16,7 +16,7 @@
     "answer": 0,
     "full": "田中さんは会社の代表として、来週の国際会議に出席することになった。",
     "tr": {
-      "zh": "田中先生作为公司代表，决定出席下周的国际会议。",
+      "zh": "田中先生将作为公司代表，出席下周的国际会议。",
       "en": "Mr. Tanaka is going to attend next week's international conference as the company's representative."
     },
     "why": {
@@ -282,7 +282,7 @@
     "stem": "このかばんは値段が高い（　）、すぐに壊れてしまった。",
     "options": [
       "割に",
-      "にしては",
+      "としては",
       "代わりに",
       "うちに"
     ],
@@ -299,8 +299,8 @@
     "wrong": [
       null,
       {
-        "zh": "「にしては」不接い形容词，「高いにしては」不对。",
-        "en": "「にしては」 doesn't follow い-adjectives; 「高いにしては」 is wrong."
+        "zh": "「としては」接名词，表示立场（「私としては」），不能接「高い」，也没有“不相称”的意思。",
+        "en": "「としては」 follows a noun and gives a standpoint (「私としては」); it can't follow 「高い」 and doesn't express a mismatch."
       },
       {
         "zh": "「代わりに」表示有得有失（「高い代わりに丈夫だ」），“贵”换来的应是好处，“很快坏了”接不上。",
@@ -398,7 +398,7 @@
     "stem": "留学生（　）日本語の授業が、来月から始まるそうです。",
     "options": [
       "向けの",
-      "向けに",
+      "向けで",
       "としての",
       "にしては"
     ],
@@ -415,8 +415,8 @@
     "wrong": [
       null,
       {
-        "zh": "「向けに」后面接动词，不能直接修饰名词「日本語の授業」。",
-        "en": "「向けに」 goes with a verb; it can't modify the noun 日本語の授業."
+        "zh": "「向けで」是「向けだ」的中顿形（“是面向……的，……”），后面要接另一个分句，不能修饰名词「日本語の授業」。",
+        "en": "「向けで」 is the linking form of 「向けだ」 (\"is aimed at…, and…\") and leads into another clause; it can't modify the noun 「日本語の授業」."
       },
       {
         "zh": "「留学生としての授業」是“作为留学生的课”，意思不通，开课对象应用「向け」。",

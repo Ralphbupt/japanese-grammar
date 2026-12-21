@@ -1098,7 +1098,7 @@
     "stem": "この映画は悲しすぎて、最後の場面では（　）。",
     "options": [
       "泣かずにはいられなかった",
-      "泣かざるを得なかった",
+      "泣きそうもなかった",
       "泣かないわけにはいかなかった",
       "泣かないでいられた"
     ],
@@ -1115,8 +1115,8 @@
     "wrong": [
       null,
       {
-        "zh": "「ざるを得ない」是外部情况所迫“不得不”，不用于忍不住的感情。",
-        "en": "「ざるを得ない」 is being forced by circumstances, not an emotion you can't hold back."
+        "zh": "「そうもない」是“看样子不会……”，“看样子不会哭”和“太悲伤”矛盾。",
+        "en": "「そうもない」 means \"doesn't look likely to\"; \"didn't look like crying\" contradicts \"so sad\"."
       },
       {
         "zh": "「ないわけにはいかない」是道义上“不能不做”，哭不是责任。",

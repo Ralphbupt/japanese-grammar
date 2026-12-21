@@ -88,10 +88,10 @@
     "difficulty": 2,
     "stem": "今やっていることは、[★] [_] [_] [_] 延長のようなものです。",
     "options": [
-      "むしろ",
-      "趣味の",
+      "より",
+      "むしろ趣味の",
       "仕事",
-      "というより"
+      "という"
     ],
     "order": [
       2,
@@ -105,8 +105,8 @@
       "en": "What I'm doing now is less a job than an extension of my hobby."
     },
     "why": {
-      "zh": "线索：有「というより」和「むしろ」，组成「AというよりむしろB」（与其说A，不如说B）。\n怎么排：被换掉的说法A「仕事」放在「というより」前；「むしろ」引出更贴切的B；「趣味の」修饰空格后的「延長」，放在最后。顺序：仕事 → というより → むしろ → 趣味の，★ 是「仕事」。\n容易错：把「仕事」和「趣味の」对调。说话人想说的是“更像爱好”，所以「趣味の」在「むしろ」后面，紧挨着「延長」。",
-      "en": "Clue: 「というより」 and 「むしろ」 make 「AというよりむしろB」 (not so much A as B).\nOrder: The label being replaced, 「仕事」, goes before 「というより」; 「むしろ」 brings in the better one; 「趣味の」 modifies 「延長」 after the blanks, so it goes last: 仕事 → というより → むしろ → 趣味の. The ★ is 「仕事」.\nTrap: Swapping 「仕事」 and 「趣味の」. The speaker means it's more like a hobby, so 「趣味の」 comes after 「むしろ」, right before 「延長」."
+      "zh": "线索：「という」和「より」连成「というより」，后面有「むしろ」，组成「AというよりむしろB」（与其说A，不如说B）。\n怎么排：被换掉的说法A「仕事」放在「という＋より」前；「むしろ趣味の」引出更贴切的B，修饰空格后的「延長」，放在最后。顺序：仕事 → という → より → むしろ趣味の，★ 是「仕事」。\n容易错：把「むしろ趣味の」放在最前面。「〜の」后面要接它修饰的名词，说话人想说的是“爱好的延伸”，所以它要紧挨着「延長」。",
+      "en": "Clue: 「という」 and 「より」 make 「というより」, and with 「むしろ」 you get 「AというよりむしろB」 (not so much A as B).\nOrder: The label being replaced, 「仕事」, goes before 「という＋より」; 「むしろ趣味の」 brings in the better one and modifies 「延長」 after the blanks, so it goes last: 仕事 → という → より → むしろ趣味の. The ★ is 「仕事」.\nTrap: Putting 「むしろ趣味の」 first. A 「〜の」 phrase goes right before the noun it modifies, and the speaker means \"an extension of my hobby\", so it sits next to 「延長」."
     },
     "wrong": [
       null,
@@ -203,11 +203,11 @@
       "lesson51#2"
     ],
     "difficulty": 2,
-    "stem": "[★] [_] [_] [_] まだ一人もいない。",
+    "stem": "[★] [_] [_] [_] 部下はまだ一人もいない。",
     "options": [
-      "部下は",
+      "いっても",
       "課長に",
-      "といっても",
+      "と",
       "なった"
     ],
     "order": [
@@ -222,8 +222,8 @@
       "en": "I may have become section chief, but I don't have a single subordinate yet."
     },
     "why": {
-      "zh": "线索：有「といっても」，句尾「まだ 一人も いない」是打了折扣的实际情况。\n怎么排：「課長に なった」先连（当上科长），接「といっても」；后半句的主题「部下は」放在「まだ一人もいない」前。顺序：課長に → なった → といっても → 部下は，★ 是「課長に」。\n容易错：把「部下は」放进前半句。“手下一个都没有”是打折扣的内容，「部下は」要和句尾的「いない」放在一起。",
-      "en": "Clue: One piece is 「といっても」, and 「まだ 一人も いない」 at the end is the scaled-down reality.\nOrder: 「課長に なった」 (became section chief) joins first, then 「といっても」; the second half's topic 「部下は」 goes before 「まだ一人もいない」: 課長に → なった → といっても → 部下は. The ★ is 「課長に」.\nTrap: Putting 「部下は」 in the first half. \"No subordinates yet\" is the scaled-down part, so 「部下は」 belongs with 「いない」 at the end."
+      "zh": "线索：「と」和「いっても」连成「といっても」（虽说……），句尾「部下は まだ 一人も いない」是打了折扣的实际情况。\n怎么排：「課長に なった」先连（当上科长），再接「と＋いっても」，引出后面的实际情况。顺序：課長に → なった → と → いっても，★ 是「課長に」。\n容易错：把「と」接在「課長に」后面。「といっても」前面要的是完整的说法「課長になった」（普通形），「に」和「なった」不能拆开。",
+      "en": "Clue: 「と」 and 「いっても」 make 「といっても」 (I may…, but), and 「部下は まだ 一人も いない」 at the end is the scaled-down reality.\nOrder: 「課長に なった」 (became section chief) joins first, then 「と＋いっても」, which leads into the reality: 課長に → なった → と → いっても. The ★ is 「課長に」.\nTrap: Putting 「と」 right after 「課長に」. 「といっても」 follows a complete statement in the plain form, 「課長になった」, so 「課長に」 and 「なった」 can't be split."
     },
     "wrong": [
       null,
@@ -474,7 +474,7 @@
       "lesson51#1"
     ],
     "difficulty": 2,
-    "stem": "兄の部屋は、本や服をいつも床に置いたままにしていて、部屋（　）、まるで物置のようだ。",
+    "stem": "兄の部屋は、本や服がいつも床に置いたままになっていて、部屋（　）、まるで物置のようだ。",
     "options": [
       "といえば",
       "というより",
@@ -482,7 +482,7 @@
       "にしては"
     ],
     "answer": 1,
-    "full": "兄の部屋は、本や服をいつも床に置いたままにしていて、部屋というより、まるで物置のようだ。",
+    "full": "兄の部屋は、本や服がいつも床に置いたままになっていて、部屋というより、まるで物置のようだ。",
     "tr": {
       "zh": "哥哥的房间里书和衣服总是堆在地上，与其说是房间，不如说简直像个储藏室。",
       "en": "My brother's room always has books and clothes left on the floor; it's less a room than a storeroom."

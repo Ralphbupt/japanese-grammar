@@ -86,7 +86,7 @@
       "lesson53#1"
     ],
     "difficulty": 2,
-    "stem": "A「この資料、明日の朝までにできますか。」\nB「[_] [_] [★] [_]、ほかの仕事が遅れてしまいます。」",
+    "stem": "A「この資料、明日の朝までにできますか。」\nB「[_] [_] [★] [_]、もう一日いただけると助かります。」",
     "options": [
       "ないことは",
       "ありませんが",
@@ -99,14 +99,14 @@
       0,
       1
     ],
-    "full": "A「この資料、明日の朝までにできますか。」  B「急げばできないことはありませんが、ほかの仕事が遅れてしまいます。」",
+    "full": "A「この資料、明日の朝までにできますか。」  B「急げばできないことはありませんが、もう一日いただけると助かります。」",
     "tr": {
-      "zh": "A：这份资料明天早上之前能做好吗？ B：抓紧的话也不是做不完，但别的工作就会耽误。",
-      "en": "A: Can you have these documents ready by tomorrow morning? B: If I hurry it's not impossible, but my other work will slip."
+      "zh": "A：这份资料明天早上之前能做好吗？ B：抓紧的话也不是做不完，不过要是能再给我一天就太好了。",
+      "en": "A: Can you have these documents ready by tomorrow morning? B: If I hurry it's not impossible, but one more day would really help."
     },
     "why": {
-      "zh": "线索：「ないことは」「ありませんが」合起来是「ないことはない」的礼貌说法；逗号后「ほかの仕事が遅れてしまいます」是保留的内容。\n怎么排：「でき」后面要直接接「ない」，所以「でき＋ないことは＋ありませんが」连成一块；条件「急げば」放在最前面。顺序：急げば → でき → ないことは → ありませんが，★ 是「ないことは」。\n容易错：把「急げば」插到「でき」和「ないことは」中间。「でき」和「ない」不能隔开。",
-      "en": "Clue: 「ないことは」 ＋ 「ありませんが」 is the polite form of 「ないことはない」; after the comma, 「ほかの仕事が遅れてしまいます」 is the reservation.\nOrder: 「でき」 must be followed directly by 「ない」, so でき ＋ ないことは ＋ ありませんが form one block, with the condition 「急げば」 in front: 急げば → でき → ないことは → ありませんが. The ★ is 「ないことは」.\nTrap: Slipping 「急げば」 between 「でき」 and 「ないことは」. 「でき」 and 「ない」 can't be split."
+      "zh": "线索：「ないことは」「ありませんが」合起来是「ないことはない」的礼貌说法；逗号后「もう一日いただけると助かります」（能再给一天就好了）说明这个肯定是有保留的。\n怎么排：「でき」后面要直接接「ない」，所以「でき＋ないことは＋ありませんが」连成一块；条件「急げば」放在最前面。顺序：急げば → でき → ないことは → ありませんが，★ 是「ないことは」。\n容易错：把「急げば」插到「でき」和「ないことは」中间。「でき」和「ない」不能隔开；也不能放到最后，“抓紧的话”和“再给一天就好了”接不上。",
+      "en": "Clue: 「ないことは」 ＋ 「ありませんが」 is the polite form of 「ないことはない」; after the comma, 「もう一日いただけると助かります」 (one more day would help) shows the yes comes with a reservation.\nOrder: 「でき」 must be followed directly by 「ない」, so でき ＋ ないことは ＋ ありませんが form one block, with the condition 「急げば」 in front: 急げば → でき → ないことは → ありませんが. The ★ is 「ないことは」.\nTrap: Slipping 「急げば」 between 「でき」 and 「ないことは」. 「でき」 and 「ない」 can't be split. Nor can 「急げば」 go last: \"if I hurry\" doesn't lead into \"one more day would help\"."
     },
     "wrong": [
       null,
@@ -218,7 +218,7 @@
     "full": "彼は困っている人を見ると、声をかけずにはいられない性格だ。",
     "tr": {
       "zh": "他是那种一看到有困难的人就忍不住上前搭话的性格。",
-      "en": "He's the kind of person who can't help speaking up when he sees someone in trouble."
+      "en": "He's the kind of person who can't see someone in trouble without going over to speak to them."
     },
     "why": {
       "zh": "线索：「ずには」「いられない」合起来是「ずにはいられない」（忍不住）；整块修饰空格后的「性格」。\n怎么排：先连「ずには＋いられない」，前面接「かけ」（「かけない」去掉「ない」）；宾语「声を」放在动词前，组成「声をかける」（搭话）。顺序：声を → かけ → ずには → いられない，★ 是「声を」。\n容易错：把「声を」放到「ずには」后面。「声をかける」是固定搭配，宾语要贴在动词前。",

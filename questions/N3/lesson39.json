@@ -143,8 +143,8 @@
     "wrong": [
       null,
       {
-        "zh": "「にしても」是“即使……也”，用于假设或让步，不用来叙述自己已经做了的事。",
-        "en": "「にしても」 (even if) is for suppositions; it doesn't narrate something you already did."
+        "zh": "「にしても」是“就算……也……”，后面要接说话人的判断或主张（「買ったにしても、高すぎる」）；这里只是在叙述“买了却没用过”的事实。",
+        "en": "「にしても」 (even if / even granting that) leads into the speaker's judgement or opinion (買ったにしても、高すぎる); this sentence simply reports that the camera was bought but hasn't been used."
       },
       {
         "zh": "「どころか」要求后面是和前项相反的事实（不但没买反而……），这里不是。",
@@ -430,17 +430,18 @@
   },
   {
     "id": "n3-l39-012",
+    "rev": 2,
     "type": "narabe",
     "refs": [
       "lesson39#4"
     ],
     "difficulty": 2,
-    "stem": "近くに大きなスーパーができたが、この店の客は [_] [_] [★] [_] いる。",
+    "stem": "近くに大きなスーパーができたが、この店の [_] [_] [★] [_] いる。",
     "options": [
+      "客は",
       "減る",
       "どころか",
-      "むしろ",
-      "増えて"
+      "むしろ増えて"
     ],
     "order": [
       0,
@@ -454,8 +455,8 @@
       "en": "A big supermarket opened nearby, but far from falling, this shop's customers are actually increasing."
     },
     "why": {
-      "zh": "线索：句尾「いる」前要一个て形，只有「増えて」；「減る」和「増えて」意思相反，提示「〜どころか」（不但不……反而……）。\n怎么排：先连「減るどころか」（辞书形＋どころか）；「むしろ」（反而）引出相反的现实，放在「増えて」前面。顺序：減る → どころか → むしろ → 増えて，★ 是「むしろ」。\n容易错：把「むしろ」放到「減る」前面。「むしろ」引出的是相反的现实「増えている」，要紧挨它。",
-      "en": "Clue: 「いる」 at the end needs a て-form before it, and only 「増えて」 is one; 「減る」 and 「増えて」 are opposites, which points to 「〜どころか」 (far from …).\nOrder: Join 「減るどころか」 first (dictionary form ＋ どころか); 「むしろ」 (actually, rather) introduces the opposite reality, so it goes before 「増えて」: 減る → どころか → むしろ → 増えて. The ★ is 「むしろ」.\nTrap: Putting 「むしろ」 before 「減る」. 「むしろ」 introduces the opposite reality, 「増えている」, and has to sit next to it."
+      "zh": "线索：句尾「いる」前要一个て形，只有「むしろ増えて」；「減る」和「増えて」意思相反，提示「〜どころか」（不但不……反而……）。\n怎么排：「この店の」后面要接名词「客は」，作主题；再连「減るどころか」（辞书形＋どころか），否定“减少”的预想；「むしろ増えて」（反而在增加）是相反的现实，接句尾「いる」。顺序：客は → 減る → どころか → むしろ増えて，★ 是「どころか」。\n容易错：把「むしろ増えて」放到「どころか」前面。「どころか」前面是被否定的预想「減る」，后面才是相反的现实。",
+      "en": "Clue: 「いる」 at the end needs a て-form before it, and only 「むしろ増えて」 is one; 「減る」 and 「増えて」 are opposites, which points to 「〜どころか」 (far from …).\nOrder: 「この店の」 needs a noun, so 「客は」 comes first as the topic; then join 「減るどころか」 (dictionary form ＋ どころか), which rejects the expected drop; 「むしろ増えて」 (actually increasing) is the opposite reality and leads into 「いる」: 客は → 減る → どころか → むしろ増えて. The ★ is 「どころか」.\nTrap: Putting 「むしろ増えて」 before 「どころか」. What is denied, 「減る」, goes before 「どころか」; the opposite reality comes after it."
     },
     "wrong": [
       null,

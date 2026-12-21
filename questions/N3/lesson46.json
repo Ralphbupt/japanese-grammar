@@ -49,8 +49,8 @@
     "stem": "彼女は仕事が丁寧（　）、スピードも速い。",
     "options": [
       "な上に",
-      "なのに",
-      "なわりに",
+      "なために",
+      "なせいで",
       "なくせに"
     ],
     "answer": 0,
@@ -66,12 +66,12 @@
     "wrong": [
       null,
       {
-        "zh": "「のに」是逆接，两个优点之间没有转折，后面的「も」也说明是追加。",
-        "en": "「のに」 is \"even though\"; two good points don't contrast, and 「も」 shows something is being added."
+        "zh": "「丁寧なために」是“因为仔细”，仔细不会让速度也变快，因果不通；后面的「も」表示追加。",
+        "en": "「丁寧なために」 means \"because it's careful\", but being careful doesn't make her fast; 「も」 shows something is being added."
       },
       {
-        "zh": "「わりに」表示和预想不相称（「高いわりにまずい」＝挺贵却不好吃）；“仔细”和“快”是两个优点，不是意外。",
-        "en": "「わりに」 marks a mismatch with expectations (「高いわりにまずい」 = pricey, yet not tasty); careful and fast are simply two good points."
+        "zh": "「せいで」把坏结果归因于某事，“速度也快”是优点，因果也不通。",
+        "en": "「せいで」 blames something for a bad result; being fast too is a good point, and carefulness doesn't cause it."
       },
       {
         "zh": "「くせに」用于责备，后面“速度也快”是表扬。",
@@ -191,8 +191,8 @@
         "en": "「代わりに」 is a trade-off (「静かな代わりに、少し遠い」), so a downside should follow; \"many books\" isn't one."
       },
       {
-        "zh": "「せいか」是“也许是因为……（坏结果）”，“安静”不是书多的原因。",
-        "en": "「せいか」 is \"maybe because of (something bad)\"; being quiet doesn't explain having many books."
+        "zh": "「せいか」是“也许是因为……”，“安静”不是书多的原因。",
+        "en": "「せいか」 is \"maybe because of …\"; being quiet doesn't explain having many books."
       }
     ]
   },
@@ -890,8 +890,8 @@
       },
       null,
       {
-        "zh": "「たり」接动词た形，不能接形容词「遠い」，也不和「とか」配对。",
-        "en": "「たり」 follows a verb's ta-form, not the adjective 「遠い」, and doesn't pair with 「とか」."
+        "zh": "「たり」要接た形（「遠かったり」），不能直接接「遠い」，也不和「とか」配对。",
+        "en": "「たり」 needs the ta-form (「遠かったり」), so it can't follow 「遠い」 directly, and it doesn't pair with 「とか」."
       },
       {
         "zh": "「や」只接名词，不能接形容词「遠い」。",

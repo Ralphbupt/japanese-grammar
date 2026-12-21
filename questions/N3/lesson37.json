@@ -176,8 +176,8 @@
       "en": "Maybe it's my age, but I feel I get tired more easily lately."
     },
     "why": {
-      "zh": "线索：「疲れやすく なった」是坏事，句尾「気が する」（觉得好像）说明说话人并不确定原因。\n规则：「名词＋の＋せいか」表示“也许是因为……”，对坏结果的原因作不确定的推测，语气比「せいで」弱。",
-      "en": "Clue: 「疲れやすく なった」 is a bad thing, and the ending 「気が する」 (I feel that) shows the speaker isn't sure of the cause.\nRule: 「Noun＋の＋せいか」 means \"maybe because of\": a tentative guess at the cause of a bad result, softer than 「せいで」."
+      "zh": "线索：「疲れやすく なった」是坏事，句尾「気が する」（觉得好像）说明说话人并不确定原因。\n规则：「名词＋の＋せいか」表示“也许是因为……”，对原因作不确定的推测，语气比「せいで」弱；多用于不好的变化，但中性或好的结果也能用（「薬を飲んだせいか、楽になった」）。",
+      "en": "Clue: 「疲れやすく なった」 is a bad thing, and the ending 「気が する」 (I feel that) shows the speaker isn't sure of the cause.\nRule: 「Noun＋の＋せいか」 means \"maybe because of\": a tentative guess at the cause, softer than 「せいで」. The result is often bad, but neutral or good results are fine too (薬を飲んだせいか、楽になった)."
     },
     "wrong": [
       {
@@ -451,7 +451,7 @@
     "full": "日本に住んでいる以上日本のルールを知っておいたほうがいい。",
     "tr": {
       "zh": "既然住在日本，最好事先了解日本的规则。",
-      "en": "As long as you live in Japan, you'd better know the rules here."
+      "en": "Since you live in Japan, you'd better know the rules here."
     },
     "why": {
       "zh": "线索：「住んで いる」后紧接空格，可以连成「住んでいる以上」（既然住在……）；「ほうが いい」前面常用た形。\n怎么排：先连「住んでいる以上」；「日本の」修饰「ルール」，「ルールを」是「知っておいた」的宾语，它紧贴「ほうがいい」。顺序：以上 → 日本の → ルールを → 知って おいた，★ 是「日本の」。\n容易错：把「日本の」放在「以上」前。「以上」要紧接在简体「住んでいる」后面，「日本の」则要紧挨名词「ルール」。",
@@ -552,12 +552,12 @@
       "lesson37#5"
     ],
     "difficulty": 2,
-    "stem": "[★] [_] [_] [_] 責任を果たします。",
+    "stem": "この仕事を [★] [_] [_] [_]。",
     "options": [
-      "仕事を",
       "上は",
-      "この",
-      "引き受けた"
+      "果たします",
+      "引き受けた",
+      "責任を"
     ],
     "order": [
       2,
@@ -571,8 +571,8 @@
       "en": "Now that I've accepted this job, I will fulfil my responsibility."
     },
     "why": {
-      "zh": "线索：选项有「上は」，句尾「責任を 果たします」是决心，想到「〜た上は」（既然……就……）。\n怎么排：「上は」接在动词「引き受けた」后；「仕事を」是「引き受けた」的宾语，「この」修饰「仕事」，放最前。顺序：この → 仕事を → 引き受けた → 上は，★ 是「この」。\n容易错：把「上は」放在「引き受けた」前。「上は」要接在动词后面，「引き受けた上は」是前提的结尾，后面才是决心。",
-      "en": "Clue: One piece is 「上は」 and the ending 「責任を 果たします」 is a resolve: think 「〜た上は」 (now that…).\nOrder: 「上は」 follows the verb 「引き受けた」; 「仕事を」 is its object, and 「この」 describes 「仕事」, so it goes first: この → 仕事を → 引き受けた → 上は. The ★ is 「この」.\nTrap: Putting 「上は」 before 「引き受けた」. It attaches after the verb — 「引き受けた上は」 closes the premise, and the resolve follows."
+      "zh": "线索：选项有「上は」，还有「責任を」「果たします」，表示决心，想到「〜た上は」（既然……就……）。\n怎么排：「この仕事を」是「引き受けた」的宾语，后面直接接「引き受けた」；「上は」接在动词「引き受けた」后，结束前提；「責任を果たします」（履行责任）是后面的决心，放在句尾。顺序：引き受けた → 上は → 責任を → 果たします，★ 是「引き受けた」。\n容易错：把「責任を」紧接在「この仕事を」后面。「責任を」是「果たします」的宾语，要放在「上は」后面。",
+      "en": "Clue: One piece is 「上は」, and 「責任を」 with 「果たします」 expresses a resolve: think 「〜た上は」 (now that…).\nOrder: 「この仕事を」 is the object of 「引き受けた」, so that verb comes first; 「上は」 follows the verb and closes the premise; the resolve, 「責任を果たします」 (fulfil my responsibility), ends the sentence: 引き受けた → 上は → 責任を → 果たします. The ★ is 「引き受けた」.\nTrap: Putting 「責任を」 straight after 「この仕事を」. 「責任を」 is the object of 「果たします」, so it comes after 「上は」."
     },
     "wrong": [
       null,
@@ -580,7 +580,7 @@
       null,
       null
     ],
-    "rev": 2
+    "rev": 3
   },
   {
     "id": "n3-l37-016",
@@ -838,8 +838,8 @@
       "en": "Since I took this job on by saying I would do it myself, I have to see it through to the end however hard it gets."
     },
     "why": {
-      "zh": "线索：前半句是「引き受けたからには」，后面还有「どんなに大変でも」「最後まで」。\n规则：「〜からには」＝既然……，后面一定是义务、决心、要求等（「〜なければならない」「〜つもりだ」「〜べきだ」），表示“就理所当然要……”。",
-      "en": "Clue: The first half ends in 「引き受けたからには」, followed by 「どんなに大変でも」 and 「最後まで」.\nRule: 「〜からには」 = \"now that / since …\", and what follows is a duty, a resolve or a demand (「〜なければならない」, 「〜つもりだ」, 「〜べきだ」): \"then naturally one must …\"."
+      "zh": "线索：前半句是「引き受けたからには」，后面还有「どんなに大変でも」「最後まで」。\n规则：「〜からには」＝既然……，后面多接义务、决心、要求等（「〜なければならない」「〜つもりだ」「〜べきだ」），表示“就理所当然要……”。",
+      "en": "Clue: The first half ends in 「引き受けたからには」, followed by 「どんなに大変でも」 and 「最後まで」.\nRule: 「〜からには」 = \"now that / since …\", and what follows is usually a duty, a resolve or a demand (「〜なければならない」, 「〜つもりだ」, 「〜べきだ」): \"then naturally one must …\"."
     },
     "wrong": [
       null,

@@ -25,8 +25,8 @@
     },
     "wrong": [
       {
-        "zh": "「にかけての」要用「AからBにかけての」表示范围，前面没有「から」，个人信息也不是范围。",
-        "en": "「にかけての」 needs 「AからBにかけての」 (a range); there's no 「から」 and personal data isn't a range."
+        "zh": "「にかけての」前面要接时间或地点（「AからBにかけての」），表示大致范围；「個人情報」不是时间或地点。",
+        "en": "「にかけての」 follows a time or place (AからBにかけての) and gives a rough range; 「個人情報」 is neither."
       },
       null,
       {
@@ -258,8 +258,8 @@
     },
     "wrong": [
       {
-        "zh": "「にかけて」要用「AからBにかけて」表示范围，不能接「法律」。",
-        "en": "「にかけて」 needs 「AからBにかけて」 (a range); it can't follow 「法律」."
+        "zh": "「にかけて」前面要接时间或地点（「AからBにかけて」），表示大致范围，不能接「法律」。",
+        "en": "「にかけて」 follows a time or place (AからBにかけて) and gives a rough range; it can't follow 「法律」."
       },
       null,
       {
@@ -492,8 +492,8 @@
     },
     "wrong": [
       {
-        "zh": "「にかけて」要用「AからBにかけて」，不能直接接表示时长的「5時間」。",
-        "en": "「にかけて」 needs 「AからBにかけて」; it can't follow a length like 「5時間」."
+        "zh": "「にかけて」前面要接终点的时间或地点（「AからBにかけて」），不能接表示时长的「5時間」。",
+        "en": "「にかけて」 follows an end point in time or place (AからBにかけて); it can't follow a length of time like 「5時間」."
       },
       null,
       {

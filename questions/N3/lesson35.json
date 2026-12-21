@@ -571,8 +571,8 @@
     },
     "wrong": [
       {
-        "zh": "「にかけて」要用「AからBにかけて」表示大致范围，不能单独接「一年」。",
-        "en": "「にかけて」 needs 「AからBにかけて」 (from A to B); it can't follow 「一年」 alone."
+        "zh": "「にかけて」前面要接终点的时间或地点（「AからBにかけて」），「一年」是一整段时长，不能接。",
+        "en": "「にかけて」 follows an end point in time or place (AからBにかけて); 「一年」 is a whole length of time, so it doesn't fit."
       },
       {
         "zh": "「一年によって」是“因年份而异”，和“一年到头都暖和”矛盾，也不通顺。",
