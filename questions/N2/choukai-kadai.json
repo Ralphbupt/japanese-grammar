@@ -1766,7 +1766,7 @@
    "en": {
     "scene": "A man is on the phone to the lost-property office at a station.",
     "question": "What will the man do first?",
-    "lines": ["Hello, I left a black bag on a train this morning. The rapid service around eight.", "A black bag. Could you tell me what was in it?", "A laptop, a blue file with documents, and my wallet.", "...Yes, it's been handed in at the terminal station. We keep items for three days; after that they go to the police.", "Thank goodness. I'll come for it today.", "When you collect it you'll need something to prove who you are. Do you have a driving licence or similar?", "My licence is in the wallet...", "Then a health insurance card or a passport is fine.", "I have my insurance card at home. Er, could you send it to me cash on delivery?", "We can, but only after you post us an application form, so it would take about a week to reach you.", "No, I need the file for a meeting tomorrow, so that won't do. I'll go and get it myself today after all."],
+    "lines": ["Hello, I left a black bag on a train this morning. The rapid service around eight.", "A black bag. Could you tell me what was in it?", "A laptop, a blue file with documents, and my wallet.", "...Yes, it's been handed in at the terminal station. We keep items for three days; after that they go to the police.", "Thank goodness. I'll come for it today.", "When you collect it you'll need something to prove who you are. Do you have a driving licence or similar?", "My licence is in the wallet...", "Then a health insurance card or a passport is fine.", "I have my insurance card at home. Er, could you send it to me, with me paying the postage when it arrives?", "We can, but only after you post us an application form, so it would take about a week to reach you.", "No, I need the file for a meeting tomorrow, so that won't do. I'll go and get it myself today after all."],
     "options": ["Go home for his insurance card", "Go to the terminal station for the bag", "Report it to the police", "Arrange to have it sent"]
    }
   },
@@ -3008,7 +3008,7 @@
    },
    {
     "zh": "报价的答复期限是星期五，下周一来不及。",
-    "en": "The estimate is due Friday, so next Monday is too late."
+    "en": "The reply on the estimate is due by Friday, so next Monday is too late."
    }
   ],
   "traps": [
@@ -3217,7 +3217,7 @@
      "I see. It also mentions a repair centre.",
      "That's where we fix items that break while in use. This time it will be a replacement, not a repair.",
      "All right. Oh, there's one of your shops near my home — couldn't I take it there?",
-     "I'm sorry, but our shops can't accept mail-order goods. We'll cover the postage, so please send it cash on delivery.",
+     "I'm sorry, but our shops can't accept mail-order goods. We'll cover the postage, so please send it with the postage to be paid by us on arrival.",
      "All right. I'll send it off today."
     ],
     "options": [

@@ -108,17 +108,17 @@
   },
   "why": {
    "zh": "依据：部长说：「新人と、その面倒を見る何人かだけ、最初のうちは毎日来てもらう。あとはこれまでどおり家でいい。」\n推理：部长想全员居家，总务主张每天上班，二年级员工提议每周三天统一上班；但部长说那样办公室缩不了，总务说对新人也不够。部长用「待てよ」转念：为难的只是今年的新人。于是只让新人和指导者每天来，其他人照旧在家，办公室三分之一就够。\n容易错：讨论中被否定的方案（每天上班、每周三天统一）。",
-   "en": "Evidence: The department head says: 「新人と、その面倒を見る何人かだけ、最初のうちは毎日来てもらう。あとはこれまでどおり家でいい。」\nReasoning: He wants everyone remote, HR wants daily attendance, and the second-year proposes three common office days — but he says the office couldn't shrink, and HR says it isn't enough for newcomers. With 「待てよ」 he rethinks: only this year's new staff struggled. So only they and their mentors come in daily; the rest stay home, and a third of the office is enough.\nTrap: the plans rejected along the way (daily attendance, three common days)."
+   "en": "Evidence: The department head says: 「新人と、その面倒を見る何人かだけ、最初のうちは毎日来てもらう。あとはこれまでどおり家でいい。」\nReasoning: He wants everyone remote, the woman from General Affairs wants daily attendance, and the second-year proposes three common office days — but he says the office couldn't shrink, and she says it isn't enough for newcomers. With 「待てよ」 he rethinks: only this year's new staff struggled. So only they and their mentors come in daily; the rest stay home, and a third of the office is enough.\nTrap: the plans rejected along the way (daily attendance, three common days)."
   },
   "wrong": [
    null,
    {
     "zh": "每天上班是总务一开始的意见，部长以通勤为由反对，最后只用于新人。",
-    "en": "Everyone in daily was HR's first idea, rejected over commuting; only newcomers will come daily."
+    "en": "Everyone in daily was the General Affairs woman's first idea, rejected over commuting; only newcomers will come daily."
    },
    {
     "zh": "每周三天统一上班，部长说办公室缩不了，总务也说对新人不够。",
-    "en": "Three common days keeps the office large and, HR says, isn't enough for newcomers."
+    "en": "Three common days keeps the office large and, the woman says, isn't enough for newcomers."
    },
    {
     "zh": "各自选日子正是二年级员工说的问题（「ばらばら」），没人提议。",

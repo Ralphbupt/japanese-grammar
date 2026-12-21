@@ -186,7 +186,7 @@
   "options": [
    "見つかってよかったですね。",
    "え、何だろう。ちょっと行ってきます。",
-   "部長、どこに行ったんでしょうね。"
+   "部長を探してるんですか。"
   ],
   "answer": 1,
   "tr": {
@@ -197,7 +197,7 @@
     "options": [
      "找到了太好了。",
      "咦，什么事呢？我去一下。",
-     "部长去哪儿了呢？"
+     "你在找部长吗？"
     ]
    },
    "en": {
@@ -207,13 +207,13 @@
     "options": [
      "Glad it turned up.",
      "Oh, what could it be? I'll go and see.",
-     "I wonder where the department head went."
+     "Are you looking for the department head?"
     ]
    }
   },
   "why": {
-   "zh": "依据：女的说：「山田さん、さっき部長が山田さんのこと探してましたよ。」\n推理：部长在找的是山田本人。听到后去找部长：「何だろう。ちょっと行ってきます」。\n容易错：「見つかってよかった」把部长找人当成找东西；「どこに行った」变成了山田在找部长，立场反了。",
-   "en": "Evidence: The woman says: 「山田さん、さっき部長が山田さんのこと探してましたよ。」\nReasoning: The department head was looking for Yamada himself, so he goes to see him: 「何だろう。ちょっと行ってきます」.\nTrap: 「見つかってよかった」 treats it as a lost item; 「どこに行った」 turns it round, as if Yamada were looking for the head."
+   "zh": "依据：女的说：「山田さん、さっき部長が山田さんのこと探してましたよ。」\n推理：部长在找的是山田本人。听到后去找部长：「何だろう。ちょっと行ってきます」。\n容易错：「見つかってよかった」把部长找人当成找东西；「部長を探してるんですか」变成了女的在找部长，谁找谁弄反了。",
+   "en": "Evidence: The woman says: 「山田さん、さっき部長が山田さんのこと探してましたよ。」\nReasoning: The department head was looking for Yamada himself, so he goes to see him: 「何だろう。ちょっと行ってきます」.\nTrap: 「見つかってよかった」 treats it as a lost item; 「部長を探してるんですか」 turns it round, as if she were looking for the head."
   },
   "wrong": [
    {
@@ -222,8 +222,8 @@
    },
    null,
    {
-    "zh": "在找人的是部长，「どこに行ったんでしょう」好像山田在找部长，立场反了。",
-    "en": "It's the head doing the looking; 「どこに行ったんでしょう」 reverses it."
+    "zh": "在找人的是部长，「部長を探してるんですか」说成了女的在找部长，弄反了。",
+    "en": "It's the head doing the looking; 「部長を探してるんですか」 reverses it, as if she were looking for him."
    }
   ],
   "traps": [

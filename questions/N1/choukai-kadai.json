@@ -50,7 +50,7 @@
     "scene": "出版社里，总编和一个男人在说话。",
     "question": "男人接下来首先必须做什么？",
     "lines": [
-     "下个月出的那本美术史的书，离交稿还有十天，图片的事怎么样了？",
+     "下个月出的那本美术史的书，离交付印刷还有十天，图片的事怎么样了？",
      "是。美术馆收藏的作品都已经拿到刊登许可了。剩下的是一位个人收藏家手里的两件，还在等回复。",
      "那两件要是一直没回音怎么办？",
      "我想以防万一，先找找替代的图片。",
@@ -192,7 +192,7 @@
     "scene": "At a newspaper, a male news editor and a female reporter are talking.",
     "question": "What must the woman do first?",
     "lines": [
-     "The piece on the farm-stay experience is written. Can it go in tomorrow's evening edition?",
+     "The piece on the hands-on farming programme is written. Can it go in tomorrow's evening edition?",
      "I read it. It's well written. But you say half the participants come from abroad — where's that figure from?",
      "The farmer who runs it told me during the interview.",
      "Just his word isn't enough. The town's tourism office should keep statistics on participants, so get it confirmed.",
@@ -517,7 +517,7 @@
      "啊，是吗。那直接发过去就……",
      "不，关键就在这儿。写的内容里有时会有患者的名字、主治医生的名字吧。拿出去之前，得把这些全部删掉。",
      "明白了。还有，之前说要给院长出一份速报吧。要我先做图表吗？",
-     "速报赶得上下个月的会议就行，可以往后放。先弄要交给委托方的那部分。对方也说了，希望给他们留两周的时间。",
+     "速报赶得上下个月的会议就行，可以往后放。先弄要交给受托公司的那部分。对方也说了，希望给他们留两周的时间。",
      "好的，明白了。"
     ],
     "options": [
@@ -2337,14 +2337,14 @@
     "question": "What will the woman do first?",
     "lines": [
      "About the summer festival: did we finish notifying the public health centre?",
-     "Yes, I filed for the yakisoba and shaved ice last week. Next I thought I'd make the stall rota and circulate it on the notice board.",
+     "Yes, I filed for the yakisoba and shaved ice last week. Next I thought I'd make the stall rota and send it round with the neighbourhood circular.",
      "Thanks. Also, this year we're borrowing the primary school grounds instead of the park. The school has already agreed, right?",
      "The principal has agreed verbally. But the formal application goes to the board of education…",
      "Oh, when's that due?",
      "A month before the day… oh, this Friday.",
      "If that doesn't go through, the rota hardly matters.",
      "Oh, wait. The principal said the school would file ours along with its own. And yesterday we heard it had been received.",
-     "Oh, that's a relief. Then carry on as planned. The notice board goes round next Monday, so as long as it's ready for that."
+     "Oh, that's a relief. Then carry on as planned. The circular goes round next Monday, so as long as it's ready for that."
     ],
     "options": [
      "File the stalls with the health centre",
@@ -2356,7 +2356,7 @@
   },
   "why": {
    "zh": "依据：女的说：「校長先生が、町内会の分も学校からまとめて出しておくっておっしゃってました。昨日、受け付けたという連絡もいただいてます。」男的说：「じゃあ、予定どおり進めてもらおうか。」\n推理：保健所的申报上周已交，校长口头同意了；正式申请这周五截止，一度像是最急的事，但学校已经代交并受理。所以按她原来的计划，先做值班表，赶上下周一的传阅板。\n容易错：「当番表どころじゃない」是在以为申请还没交的时候说的；文件其实已经交了。",
-   "en": "Evidence: She says 「校長先生が、町内会の分も学校からまとめて出しておくっておっしゃってました。昨日、受け付けたという連絡もいただいてます。」 and he says 「じゃあ、予定どおり進めてもらおうか。」\nReasoning: The health centre filing went in last week and the principal agreed verbally; the formal application due Friday seemed most urgent, but the school has already filed it and it was received. So she follows her original plan: make the rota in time for Monday's notice board.\nTrap: 「当番表どころじゃない」 was said while they thought the application was outstanding; it is already in."
+   "en": "Evidence: She says 「校長先生が、町内会の分も学校からまとめて出しておくっておっしゃってました。昨日、受け付けたという連絡もいただいてます。」 and he says 「じゃあ、予定どおり進めてもらおうか。」\nReasoning: The health centre filing went in last week and the principal agreed verbally; the formal application due Friday seemed most urgent, but the school has already filed it and it was received. So she follows her original plan: make the rota in time for Monday's circular.\nTrap: 「当番表どころじゃない」 was said while they thought the application was outstanding; it is already in."
   },
   "wrong": [
    {
@@ -2557,7 +2557,7 @@
      "是的。十二家里已经有十家回复说今年也可以。剩下两家听说换了负责人，新负责人下周会联系我们。",
      "学生的志愿调查呢？",
      "那个我想等接收单位全部定下来以后再做。",
-     "可是去年志愿都集中在幼儿园和动物医院，最后不是抽签了吗？学生意见很大。",
+     "可是去年志愿都集中在保育园和动物医院，最后不是抽签了吗？学生意见很大。",
      "是啊。",
      "今年先问志愿，再看看能不能增加热门领域的接收单位，怎么样？等那两家的回复就来不及了。",
      "有道理。表格把去年的稍微改改就能用。",
@@ -3310,12 +3310,12 @@
    }
   },
   "why": {
-   "zh": "依据：男的说：「ブランコと鉄棒だけ取り外して、滑り台は残すということで。」课长回答：「ええ。……新しいのは来年度の予算で要求しましょう。」\n推理：加固「かえって割高」；全部换新「今年度の予算ではとても無理」；全部拆掉会让保育园投诉，而且滑梯去年才换。所以只拆腐蚀的秋千和单杠，新的等明年的预算。",
+   "zh": "依据：男的说：「ブランコと鉄棒だけ取り外して、滑り台は残すということで。」科长回答：「ええ。……新しいのは来年度の予算で要求しましょう。」\n推理：加固「かえって割高」；全部换新「今年度の予算ではとても無理」；全部拆掉会让保育园投诉，而且滑梯去年才换。所以只拆腐蚀的秋千和单杠，新的等明年的预算。",
    "en": "Evidence: He says 「ブランコと鉄棒だけ取り外して、滑り台は残すということで。」 and she answers 「ええ。……新しいのは来年度の予算で要求しましょう。」\nReasoning: Reinforcing is 「かえって割高」; replacing everything is 「今年度の予算ではとても無理」; removing everything would bring complaints from the nursery, and the slide is only a year old. So only the corroded swings and bars come out, and new ones wait for next year's budget."
   },
   "wrong": [
    {
-    "zh": "课长说全部换新「今年度の予算ではとても無理」。",
+    "zh": "科长说全部换新「今年度の予算ではとても無理」。",
     "en": "She says replacing everything is 「今年度の予算ではとても無理」."
    },
    {
@@ -3642,7 +3642,7 @@
    }
   },
   "why": {
-   "zh": "依据：男的说：「献立は季節ごとに料理長が決める」。课长说：「決める本人に冬の献立を確かめてちょうだい。」\n推理：法务说产地属实就行，但照片是夏天的菜，冬天是否还用本地牛肉不清楚。定菜单的是厨师长，所以「決める本人」＝厨师长。摄影师有合同，老板娘上个月已同意，法务上周已看过。",
+   "zh": "依据：男的说：「献立は季節ごとに料理長が決める」。科长说：「決める本人に冬の献立を確かめてちょうだい。」\n推理：法务说产地属实就行，但照片是夏天的菜，冬天是否还用本地牛肉不清楚。定菜单的是厨师长，所以「決める本人」＝厨师长。摄影师有合同，老板娘上个月已同意，法务上周已看过。",
    "en": "Evidence: He says 「献立は季節ごとに料理長が決める」, and she says 「決める本人に冬の献立を確かめてちょうだい。」\nReasoning: Legal approved the wording only if the origin is true, but the photo shows a summer menu and nobody knows whether winter uses local beef. The head chef sets the menu, so 「決める本人」 is the head chef. The photographer is covered by contract, the proprietress agreed last month, Legal looked last week."
   },
   "wrong": [
@@ -3651,7 +3651,7 @@
     "en": "The contract with the photographer already allows free use."
    },
    {
-    "zh": "课长说问老板娘「らちが明かない」，定菜单的不是她。",
+    "zh": "科长说问老板娘「らちが明かない」，定菜单的不是她。",
     "en": "She says asking the proprietress is 「らちが明かない」; she doesn't decide the menu."
    },
    null,

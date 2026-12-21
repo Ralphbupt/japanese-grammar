@@ -212,12 +212,12 @@
    }
   },
   "why": {
-   "zh": "依据：课长说：「倉庫にその商品が残ってるかどうかわからないのよ。……まず、そこをはっきりさせて。」男的说：「すぐ確認します。」\n推理：他想马上寄，但不知道仓库有没有货，没货还得让工厂发，所以先确认库存。道歉电话课长已经打过了；报告等原因清楚后再写。\n容易错：“马上寄”被「待って」「まず」拦下；道歉是别人做过的事；报告是以后的事。",
+   "zh": "依据：科长说：「倉庫にその商品が残ってるかどうかわからないのよ。……まず、そこをはっきりさせて。」男的说：「すぐ確認します。」\n推理：他想马上寄，但不知道仓库有没有货，没货还得让工厂发，所以先确认库存。道歉的话科长已经说过了；报告等原因清楚后再写。\n容易错：“马上寄”被「待って」「まず」拦下；道歉是别人做过的事；报告是以后的事。",
    "en": "Evidence: The section chief says: 「倉庫にその商品が残ってるかどうかわからないのよ。……まず、そこをはっきりさせて。」 He says: 「すぐ確認します。」\nReasoning: He wants to ship at once, but no one knows if the warehouse has stock — if not, the factory must ship — so he checks the stock first. She has already apologised; the report waits until the cause is known.\nTrap: 「待って」 and 「まず」 stop him shipping straight away; the apology has been done by someone else; the report is for later."
   },
   "wrong": [
    {
-    "zh": "课长「私から謝っておいた」，已经道过歉了。",
+    "zh": "科长「私から謝っておいた」，已经道过歉了。",
     "en": "The section chief has already apologised."
    },
    null,
@@ -331,7 +331,7 @@
    }
   },
   "why": {
-   "zh": "依据：係の人说：「電池は外していただかないと、飛行機に載せられないんです。」\n推理：相机里装着电池，不取出就寄不了，所以她要先打开箱子取出电池。没开封的点心可以寄；寄件单「そのままで結構です」；胶带由邮局的人重新贴。\n容易错：寄件单不用改；贴胶带是别人负责。",
+   "zh": "依据：工作人员说：「電池は外していただかないと、飛行機に載せられないんです。」\n推理：相机里装着电池，不取出就寄不了，所以她要先打开箱子取出电池。没开封的点心可以寄；寄件单「そのままで結構です」；胶带由邮局的人重新贴。\n容易错：寄件单不用改；贴胶带是别人负责。",
    "en": "Evidence: The clerk says: 「電池は外していただかないと、飛行機に載せられないんです。」\nReasoning: The camera still has its battery, and it can't be sent that way, so she must open the box and take the battery out. Unopened sweets are fine; the label is 「そのままで結構です」; the clerk will re-tape the box.\nTrap: the label needs no change; the taping is someone else's job."
   },
   "wrong": [

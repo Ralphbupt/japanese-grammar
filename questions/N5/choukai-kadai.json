@@ -372,7 +372,7 @@
   },
   "why": {
    "zh": "依据：男的最后说：「じゃあ、木曜日の 午前に おねがいします。」\n推理：星期二下午医院「休みです」，星期三男的「しごとが ありますから」，星期四下午「もう いっぱいです」；前台说「午前は まだ だいじょうぶですよ」，于是定在星期四上午。",
-   "en": "Evidence: The man says at the end: 「じゃあ、木曜日の 午前に おねがいします。」\nReasoning: Tuesday afternoon the hospital is 「休みです」, on Wednesday he says 「しごとが ありますから」, Thursday afternoon is 「もう いっぱいです」; the receptionist adds 「午前は まだ だいじょうぶですよ」, so it is Thursday morning."
+   "en": "Evidence: The man says at the end: 「じゃあ、木曜日の 午前に おねがいします。」\nReasoning: Tuesday afternoon the clinic is 「休みです」, on Wednesday he says 「しごとが ありますから」, Thursday afternoon is 「もう いっぱいです」; the receptionist adds 「午前は まだ だいじょうぶですよ」, so it is Thursday morning."
   },
   "wrong": [
    {
@@ -3089,8 +3089,8 @@
    }
   },
   "why": {
-   "zh": "依据：女的说「それから トイレにも 行きたいです」，最后说「じゃあ、ちょっと 行って きますね」。\n推理：便当男的「もう 二つ 買いました」，车票「もう ありますよ」，都不用了；女的想做的事只剩去厕所，「ちょっと 行って きます」指的就是去厕所。",
-   "en": "Evidence: She says 「それから トイレにも 行きたいです」 and at the end 「じゃあ、ちょっと 行って きますね」.\nReasoning: He 「もう 二つ 買いました」 the lunch boxes and the tickets 「もう ありますよ」, so neither is needed. Only the toilet is left, and 「ちょっと 行って きます」 means going there."
+   "zh": "依据：女的说「それから トイレにも 行きたいです」，最后说「じゃあ、ちょっと 行って きますね」。\n推理：便当男的「もう ぼくが 二つ 買いました」，车票「もう ありますよ」，都不用了；女的想做的事只剩去厕所，「ちょっと 行って きます」指的就是去厕所。",
+   "en": "Evidence: She says 「それから トイレにも 行きたいです」 and at the end 「じゃあ、ちょっと 行って きますね」.\nReasoning: The lunch boxes: 「もう ぼくが 二つ 買いました」; the tickets: 「もう ありますよ」 — so neither is needed. Only the toilet is left, and 「ちょっと 行って きます」 means going there."
   },
   "wrong": [
    {

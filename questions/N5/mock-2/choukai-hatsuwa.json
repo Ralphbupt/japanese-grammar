@@ -38,8 +38,8 @@
    }
   },
   "why": {
-   "zh": "依据：场景是「田中さんの お母さんが 出ました。田中さんと 話したいです。」，说话的是打电话的男的。\n推理：打电话的人先报自己的名字，再问要找的人在不在：「林です。田中さん、いますか。」\n容易错：立场反了——「はい、田中です。どなたですか」「田中は 今 いません」都是接电话的田中家的人说的。",
-   "en": "Evidence: The scene: 「田中さんの お母さんが 出ました。田中さんと 話したいです。」 The speaker is the young man making the call.\nReasoning: The caller gives his own name and asks if the person is there: 「林です。田中さん、いますか。」\nTrap: reversed roles — 「はい、田中です。どなたですか」 and 「田中は 今 いません」 are what someone at Tanaka's home says."
+   "zh": "依据：场景是「田中さんの お母さんが 出ました。田中さんと 話したいです。」，说话的是打电话的男的。\n推理：打电话的人先报自己的名字，再问要找的人在不在：「林です。田中さん、いますか。」\n容易错：立场反了——「はい、田中です。どなたですか」是接电话的田中家的人说的；「田中は 今 いません」也是接电话的人说的话（比如田中公司的同事）。",
+   "en": "Evidence: The scene: 「田中さんの お母さんが 出ました。田中さんと 話したいです。」 The speaker is the young man making the call.\nReasoning: The caller gives his own name and asks if the person is there: 「林です。田中さん、いますか。」\nTrap: reversed roles — 「はい、田中です。どなたですか」 is what someone answering at Tanaka's home says; 「田中は 今 いません」 is also said by the person answering a call (a colleague at Tanaka's office, for example)."
   },
   "wrong": [
    {
@@ -47,8 +47,8 @@
     "en": "「はい、田中です。どなたですか」 is what someone answering at the Tanaka home says."
    },
    {
-    "zh": "「田中は 今 いません」是田中的家人回答的话，不是打电话的人说的。",
-    "en": "「田中は 今 いません」 is the family's answer, not the caller's line."
+    "zh": "「田中は 今 いません」是接电话的人说的（比如田中公司的同事），不是打电话的人说的。",
+    "en": "「田中は 今 いません」 is said by the person answering a call (a colleague of Tanaka's, for example), not by the caller."
    },
    null
   ],

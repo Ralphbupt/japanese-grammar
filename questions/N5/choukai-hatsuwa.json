@@ -1355,7 +1355,7 @@
     "question": "怎么说？",
     "options": [
      "快走吧。",
-     "请慢慢来。",
+     "请随意，好好休息。",
      "请等一下。"
     ]
    },
@@ -1364,7 +1364,7 @@
     "question": "What do you say?",
     "options": [
      "Let's hurry and go.",
-     "Please take your time.",
+     "Please make yourself comfortable.",
      "Please wait a moment."
     ]
    }
@@ -1379,8 +1379,8 @@
     "en": "He isn't ready himself, so hurrying the other person makes no sense."
    },
    {
-    "zh": "「ゆっくり して ください」是在外面等的朋友说的，立场反了。",
-    "en": "「ゆっくり して ください」 is what the friend outside would say — the wrong side."
+    "zh": "「ゆっくり して ください」是请对方放松休息，比如主人对来家里的客人说；现在是要出门，而且要请朋友等一下，不合适。",
+    "en": "「ゆっくり して ください」 invites someone to relax, for example a guest in your home; here you're about to go out and need your friend to wait."
    },
    null
   ],

@@ -360,7 +360,7 @@
     "options": [
       "ええ、先方から届いていましたよ。",
       "待って、金額だけ確認させて。",
-      "はい、お送りいただけますか。"
+      "そう、もう送ってくれたのね。"
     ],
     "answer": 1,
     "tr": {
@@ -371,7 +371,7 @@
         "options": [
           "嗯，对方那边已经寄到了。",
           "等等，让我先确认一下金额。",
-          "好的，能请您发一下吗？"
+          "这样啊，你已经发过去了啊。"
         ]
       },
       "en": {
@@ -381,13 +381,13 @@
         "options": [
           "Yes, it arrived from them.",
           "Wait, let me just check the figures.",
-          "Yes, could you send it for me?"
+          "Oh, so you've already sent it."
         ]
       }
     },
     "why": {
-      "zh": "依据：男的说：「例の見積もり、先方にお送りしてもよろしいでしょうか。」\n推理：下属在请科长允许自己把报价单发给客户。科长回答允许与否；让他等一下、自己先确认金额，是自然的回应。\n容易错：要发的是他们这边，不是对方寄来；「お送りいただけますか」是下属对上级的请求口吻，立场反了。",
-      "en": "Evidence: The man says: 「例の見積もり、先方にお送りしてもよろしいでしょうか。」\nReasoning: He's asking the chief's permission to send the estimate to the client. The chief answers yes or no; asking him to wait while she checks the figures is a natural reply.\nTrap: they are sending it, not receiving it; 「お送りいただけますか」 is how a junior asks a senior — reversed roles."
+      "zh": "依据：男的说：「例の見積もり、先方にお送りしてもよろしいでしょうか。」\n推理：下属在请科长允许自己把报价单发给客户。科长回答允许与否；让他等一下、自己先确认金额，是自然的回应。\n容易错：要发的是他们这边，不是对方寄来；他还在请求许可，说「もう送ってくれた」时间不对。",
+      "en": "Evidence: The man says: 「例の見積もり、先方にお送りしてもよろしいでしょうか。」\nReasoning: He's asking the chief's permission to send the estimate to the client. The chief answers yes or no; asking him to wait while she checks the figures is a natural reply.\nTrap: they are sending it, not receiving it; he is still asking permission, so 「もう送ってくれた」 has the wrong timing."
     },
     "wrong": [
       {
@@ -396,8 +396,8 @@
       },
       null,
       {
-        "zh": "要发的是男的自己，科长这样请他发，敬语和立场都不对。",
-        "en": "He's the one sending; the chief asking him this way gets the roles and politeness wrong."
+        "zh": "他在问可不可以发，还没有发，「もう送ってくれた」跟情况矛盾。",
+        "en": "He's asking whether he may send it, so it hasn't been sent yet; this contradicts the situation."
       }
     ],
     "traps": [

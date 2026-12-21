@@ -12,7 +12,7 @@
   "options": [
    "うん、先に始めててもらえる？",
    "分かった。先にやってるね。",
-   "え、遅れないでって言ったのに。"
+   "ごめんね、遅れちゃって。"
   ],
   "answer": 1,
   "tr": {
@@ -23,7 +23,7 @@
     "options": [
      "嗯，你们能先开始吗？",
      "知道了，我们先做着。",
-     "诶，我不是说了别迟到吗。"
+     "对不起，我迟到了。"
     ]
    },
    "en": {
@@ -33,13 +33,13 @@
     "options": [
      "Sure, could you start without me?",
      "OK, we'll get going.",
-     "What? I told you not to be late."
+     "Sorry I'm late."
     ]
    }
   },
   "why": {
-   "zh": "依据：女的说：「先に始めててくれる？私、ちょっと遅れそうなんだ。」\n推理：「〜ててくれる？」是请求：请对方先开始。男的接受请求：「分かった。先にやってるね」。\n容易错：「先に始めててもらえる？」把她的请求原样还给她，立场反了；第三个选项把「遅れ」照搬过来，可她只是事先打招呼，还没迟到。",
-   "en": "Evidence: The woman says: 「先に始めててくれる？私、ちょっと遅れそうなんだ。」\nReasoning: 「〜ててくれる？」 is a request to start without her. He accepts: 「分かった。先にやってるね」.\nTrap: 「先に始めててもらえる？」 hands her own request back to her — the wrong side; the third option reuses 「遅れ」, but she's giving notice and isn't late yet."
+   "zh": "依据：女的说：「先に始めててくれる？私、ちょっと遅れそうなんだ。」\n推理：「〜ててくれる？」是请求：请对方先开始。男的接受请求：「分かった。先にやってるね」。\n容易错：「先に始めててもらえる？」把她的请求原样还给她，立场反了；「ごめんね、遅れちゃって」照搬了「遅れ」，可要晚到的是她，不是他。",
+   "en": "Evidence: The woman says: 「先に始めててくれる？私、ちょっと遅れそうなんだ。」\nReasoning: 「〜ててくれる？」 is a request to start without her. He accepts: 「分かった。先にやってるね」.\nTrap: 「先に始めててもらえる？」 hands her own request back to her — the wrong side; 「ごめんね、遅れちゃって」 reuses 「遅れ」, but she's the one who'll be late, not him."
   },
   "wrong": [
    {
@@ -48,8 +48,8 @@
    },
    null,
    {
-    "zh": "照搬了「遅れ」。她是事先说可能晚到，责怪她不自然。",
-    "en": "It reuses 「遅れ」; she's warning in advance, so scolding her doesn't fit."
+    "zh": "照搬了「遅れ」。这是迟到的人道歉时说的，可要晚到的是她，立场反了。",
+    "en": "It reuses 「遅れ」, but this is what the late person says — and she's the one who'll be late."
    }
   ],
   "traps": [
@@ -242,7 +242,7 @@
   ],
   "respond": "M",
   "options": [
-   "はい、きのうできました。",
+   "はい、きのうまででした。",
    "はい、何とかやってみます。",
    "いえ、朝までかかりました。"
   ],
@@ -253,7 +253,7 @@
      "这份资料，明天早上之前能做好吗？"
     ],
     "options": [
-     "是的，昨天做好了。",
+     "是的，期限是到昨天。",
      "好的，我想办法试试。",
      "不，花到了早上。"
     ]
@@ -263,20 +263,20 @@
      "Do you think you can get this document done by tomorrow morning?"
     ],
     "options": [
-     "Yes, I finished it yesterday.",
+     "Yes, it was due by yesterday.",
      "Yes, I'll do my best.",
      "No, it took until morning."
     ]
    }
   },
   "why": {
-   "zh": "依据：女的问：「この資料、あしたの朝までにできそう？」\n推理：「〜そう？」问的是能不能做到，是对将来的估计。回答「何とかやってみます」（想办法试试）表示接受。\n容易错：「きのうできました」「朝までかかりました」都是过去的事，时态不对。",
-   "en": "Evidence: She asks: 「この資料、あしたの朝までにできそう？」\nReasoning: 「〜そう？」 asks whether he can manage it — a forecast about the future. 「何とかやってみます」 accepts the job.\nTrap: 「きのうできました」 and 「朝までかかりました」 are both past — the wrong tense."
+   "zh": "依据：女的问：「この資料、あしたの朝までにできそう？」\n推理：「〜そう？」问的是能不能做到，是对将来的估计。回答「何とかやってみます」（想办法试试）表示接受。\n容易错：「きのうまででした」把期限说成了昨天，和「あしたの朝まで」对不上；「朝までかかりました」说的是已经做完的事，时态不对。",
+   "en": "Evidence: She asks: 「この資料、あしたの朝までにできそう？」\nReasoning: 「〜そう？」 asks whether he can manage it — a forecast about the future. 「何とかやってみます」 accepts the job.\nTrap: 「きのうまででした」 makes the deadline yesterday, which clashes with 「あしたの朝まで」; 「朝までかかりました」 is about work already finished — the wrong tense."
   },
   "wrong": [
    {
-    "zh": "问的是明天早上之前能不能做好，「きのうできました」时态不对。",
-    "en": "She asks about tomorrow; 「きのうできました」 is the wrong tense."
+    "zh": "期限是明天早上，「きのうまででした」却说到昨天为止，也没有回答能不能做好。",
+    "en": "The deadline is tomorrow morning; 「きのうまででした」 says it was yesterday, and doesn't say whether he can do it."
    },
    null,
    {

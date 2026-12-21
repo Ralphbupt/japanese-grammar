@@ -375,7 +375,7 @@
      "这样啊。那果汁呢？",
      "果汁冰箱里还有很多。啊，不过纸杯可能没有了。",
      "纸杯的话，上周买的放在厨房的架子上。",
-     "啊，对哦。那就麻烦你买冰块吧。天热，我想要很多。",
+     "啊，对哦。那就麻烦你买冰块吧。天热，我觉得会用很多。",
      "知道了。我去了。"
     ],
     "options": [
@@ -611,7 +611,7 @@
     "lines": [
      "Your fever has gone down, but please don't drink alcohol tonight yet.",
      "All right. What about taking a bath?",
-     "Please skip baths until tomorrow. A shower is fine, though.",
+     "Please don't take a bath today or tomorrow. A shower is fine, though.",
      "I see. I go jogging every evening, but...",
      "Let's leave running until next week.",
      "Yes, I understand."
@@ -625,7 +625,7 @@
    }
   },
   "why": {
-   "zh": "依据：医生说：「シャワーなら だいじょうぶですよ。」\n推理：问的是今晚「しても いい」的事。酒今晚不能喝，泡澡「あしたまで やめて ください」，跑步「来週から」；只有淋浴「だいじょうぶ」。\n容易错：被推到以后才能做的事——泡澡明天之前都不行，跑步要等到下周。",
+   "zh": "依据：医生说：「シャワーなら だいじょうぶですよ。」\n推理：问的是今晚「しても いい」的事。酒今晚不能喝，泡澡「あしたまで やめて ください」，跑步「来週から」；只有淋浴「だいじょうぶ」。\n容易错：被推到以后才能做的事——泡澡到明天为止都不行，跑步要等到下周。",
    "en": "Evidence: The doctor says: 「シャワーなら だいじょうぶですよ。」\nReasoning: The question asks what he 「しても いい」 tonight. No alcohol tonight, baths 「あしたまで やめて ください」, running 「来週から」; only a shower is 「だいじょうぶ」.\nTrap: things allowed only later — no baths until after tomorrow, running from next week."
   },
   "wrong": [

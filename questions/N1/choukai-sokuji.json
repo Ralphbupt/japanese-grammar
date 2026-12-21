@@ -1899,8 +1899,8 @@
   },
   "wrong": [
    {
-    "zh": "「引き受けないでもない」是有条件的答应，不是拒绝，没必要放弃。",
-    "en": "「引き受けないでもない」 is a conditional yes, not a refusal — no reason to give up."
+    "zh": "「引き受けないでもない」是有条件的答应，不是拒绝。她没说延期有困难就直接放弃，等于把答应听成了拒绝。",
+    "en": "「引き受けないでもない」 is a conditional yes, not a refusal. Giving up without saying the extension is impossible treats his yes as a no."
    },
    {
     "zh": "他说的是“如果延期就接”，现在还没接下来。",
@@ -2399,7 +2399,7 @@
      "不看到实物的话，能不能修，我们实在没法说。"
     ],
     "options": [
-     "这样啊。修不了的话，我就换新的。",
+     "这样啊。既然修不了，那我就换新的。",
      "那就是不用看也能帮我修了吧。",
      "明白了。那我周末拿过去。"
     ]
@@ -2409,7 +2409,7 @@
      "Until we see the item itself, I'm afraid we can't say whether it can be repaired."
     ],
     "options": [
-     "I see. If it can't be repaired, I'll buy a new one.",
+     "I see. Since you can't repair it, I'll buy a new one.",
      "So you can fix it without seeing it, then.",
      "All right. I'll bring it in at the weekend."
     ]
@@ -2421,8 +2421,8 @@
   },
   "wrong": [
    {
-    "zh": "店员没说修不了，只是说看到实物才能判断。",
-    "en": "She didn't say it can't be repaired — only that she must see it first."
+    "zh": "「修理できないなら」是把店员的话当成了“修不了”；店员没说修不了，只是说看到实物才能判断。",
+    "en": "「修理できないなら」 takes her to have said it can't be repaired; she only said she must see it first."
    },
    {
     "zh": "她说的是“不看到实物就无法判断”，正好相反。",

@@ -1780,7 +1780,7 @@
       }
     },
     "why": {
-      "zh": "依据：男的说：「それなら、急行に乗って、一つ手前の公園前で降りるといいですよ。」女的说：「じゃあ、そうします。」\n推理：2点10分那班是急行，「ホールの前には止まりません」，她才问下一班；2点25分到会馆约2点55分，还要登记，「ぎりぎり」。男的建议坐急行在前一站下车：坐15分钟，走10分钟，约2点35分到。急行就是2点10分那班。\n容易错：一开始被排除的2点10分那班，最后成了答案。",
+      "zh": "依据：男的说：「それなら、急行に乗って、一つ手前の公園前で降りるといいですよ。」女的说：「じゃあ、そうします。」\n推理：2点10分那班是快车，「ホールの前には止まりません」，她才问下一班；2点25分到会馆约2点55分，还要登记，「ぎりぎり」。男的建议坐快车在前一站下车：坐15分钟，走10分钟，约2点35分到。快车就是2点10分那班。\n容易错：一开始被排除的2点10分那班，最后成了答案。",
       "en": "Evidence: The man says: 「それなら、急行に乗って、一つ手前の公園前で降りるといいですよ。」 The woman says: 「じゃあ、そうします。」\nReasoning: The 2:10 is an express that 「ホールの前には止まりません」, so she asks about the next; the 2:25 reaches the hall about 2:55, and with registration that's 「ぎりぎり」. He suggests the express to the stop before: fifteen minutes plus a ten-minute walk, arriving about 2:35. The express is the 2:10.\nTrap: the 2:10, ruled out at first, ends up as the answer."
     },
     "wrong": [
@@ -2067,7 +2067,7 @@
           "啊，有过那么回事。这次的好像海外出差也多，那也让你期待吧？",
           "听说一年一次左右。我又怕坐飞机，那个无所谓吧。",
           "我听说是山田邀请你的。",
-          "他是跟我打过招呼，不过就算没有，我也会报名的。这次我想一定做到最后。",
+          "山田是来邀过我，不过就算没有，我也会报名的。这次我想一定做到最后。",
           "这样啊。加油。"
         ],
         "options": [
@@ -2404,8 +2404,8 @@
       }
     },
     "why": {
-      "zh": "依据：女的说「四月から実習が始まって、夕方まで大学にいなきゃいけない日が増えた」「昼に入れないなら難しいって言われて」。\n推理：实习让她白天来不了，而店里要的是白天的人，所以打工和学校的时间对不上了。时薪低她「気にならなかった」；店长「いい人」；「家から遠い」说的是新的咖啡店。",
-      "en": "Evidence: She says 「四月から実習が始まって、夕方まで大学にいなきゃいけない日が増えた」 and 「昼に入れないなら難しいって言われて」.\nReasoning: Training keeps her at uni in the daytime, which is when the shop needs her, so the job no longer fits her timetable. The low pay she 「気にならなかった」; the manager was 「いい人」; 「家から遠い」 is about the new café."
+      "zh": "依据：女的说「四月から実習が始まって、夕方まで大学にいなきゃいけない日が増えた」「昼に入れないなら難しいって言われて」。\n推理：实习让她白天来不了，而店里要的是白天的人，所以打工和学校的时间对不上了。时薪低她「気にならなかった」；店长「いい人」；「家からはちょっと遠い」说的是新的咖啡店。",
+      "en": "Evidence: She says 「四月から実習が始まって、夕方まで大学にいなきゃいけない日が増えた」 and 「昼に入れないなら難しいって言われて」.\nReasoning: Training keeps her at uni in the daytime, which is when the shop needs her, so the job no longer fits her timetable. The low pay she 「気にならなかった」; the manager was 「いい人」; 「家からはちょっと遠い」 is about the new café."
     },
     "wrong": [
       {
@@ -2600,7 +2600,7 @@
         "lines": [
           "Your sister was a primary-school teacher, wasn't she? How is she?",
           "She's fine. She quit teaching last year, though.",
-          "Oh, really? What's she doing now?",
+          "Oh, really? What did she do next?",
           "She worked in a hospital canteen for about six months. She said she wanted practice cooking lots of food at once.",
           "Huh, so she wanted to work with food.",
           "Yeah. And last month she finally opened her own shop. She's up early every day baking bread.",

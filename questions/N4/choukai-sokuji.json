@@ -253,7 +253,7 @@
      "妈妈，我去一下便利店。"
     ],
     "options": [
-     "路上小心，早点回来。",
+     "慢走，路上小心。",
      "回来啦，好快啊。",
      "我走了，马上回来。"
     ]
@@ -1350,7 +1350,7 @@
   "respond": "M",
   "options": [
    "ごめんなさい。もう しません。",
-   "いらっしゃいませ。なんめいさまですか。",
+   "おかえりなさい。早かったですね。",
    "はい。どちらさまでしょうか。"
   ],
   "answer": 2,
@@ -1361,7 +1361,7 @@
     ],
     "options": [
      "对不起，我再也不这样了。",
-     "欢迎光临。请问几位？",
+     "你回来啦。今天真早啊。",
      "来了。请问是哪位？"
     ]
    },
@@ -1371,7 +1371,7 @@
     ],
     "options": [
      "I'm sorry. I won't do it again.",
-     "Welcome. How many in your party?",
+     "Welcome home. You're early.",
      "Yes? Who is it, please?"
     ]
    }
@@ -1386,8 +1386,8 @@
     "en": "「ごめんなさい」 is an apology; it only sounds like 「ごめんください」, a call at the door."
    },
    {
-    "zh": "「いらっしゃいませ」和「なんめいさま」是饭店店员的话，这里是在家门口。",
-    "en": "「いらっしゃいませ」 and 「なんめいさま」 are what restaurant staff say, not someone answering their door."
+    "zh": "「おかえりなさい」是对回到家的家人说的；说「ごめんください」的是来访的外人，不是家人回来了。",
+    "en": "「おかえりなさい」 is for a family member coming home; the person calling 「ごめんください」 is a visitor."
    },
    null
   ],

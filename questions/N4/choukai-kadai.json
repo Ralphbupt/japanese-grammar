@@ -2473,7 +2473,7 @@
      "飞机是九点，七点出门就行。所以六点就可以。",
      "明天是星期天吧？星期天早上电车少，最好六点半就出门。",
      "这样啊。那就五点起，洗个澡，吃个早饭……",
-     "澡今晚先洗好嘛？早饭也可以在机场吃。",
+     "澡今晚先洗了怎么样？早饭也可以在机场吃。",
      "也是。那我出门前一个小时起床。"
     ],
     "options": [
@@ -2813,7 +2813,7 @@
     "lines": [
      "Hello, I've just got to the car park. Where are you?",
      "At the bookshop on the second floor. Can you come here?",
-     "The bookshop? It's a bit far from the car park. Shall we meet in front of the ground-floor entrance?",
+     "The bookshop? It's a bit far from the car park. Shall we meet in front of the first-floor entrance?",
      "The entrance is crowded, so I think it'd be hard to find each other. What about the café next to the entrance?",
      "It looks closed today. The shutter's down.",
      "OK. Then I'll come to the car. I've got a lot of bags anyway.",
@@ -2822,13 +2822,13 @@
     "options": [
      "The car park",
      "The second-floor bookshop",
-     "The ground-floor entrance",
+     "The first-floor entrance",
      "The café"
     ]
    }
   },
   "why": {
-   "zh": "依据：女的说：「わたしが 車の ところまで 行くよ。」男的说：「車の 中で 待ってるね。」\n推理：男的刚到停车场，车就在停车场，所以两人在停车场见面。\n容易错：选项里没有「车」这个词，要把「車の ところ」和第一句的「ちゅうしゃじょう」联系起来。",
+   "zh": "依据：女的说：「わたしが 車の ところまで 行くよ。」男的说：「車の 中で 待ってるね。」\n推理：男的刚到停车场，车就在停车场，所以两人在停车场见面。\n容易错：选项里没有「車」这个词，要把「車の ところ」和第一句的「ちゅうしゃじょう」联系起来。",
    "en": "Evidence: She says 「わたしが 車の ところまで 行くよ。」 and he says 「車の 中で 待ってるね。」\nReasoning: He has just arrived at the car park, where the car is, so they meet there.\nTrap: the option never says “car”; link 「車の ところ」 to 「ちゅうしゃじょう」 in his first line."
   },
   "wrong": [
@@ -3123,7 +3123,7 @@
     "question": "男人下星期做什么？",
     "lines": [
      "山田先生，我下星期要去旅行一个星期，能请您每天早上帮我把信箱里的报纸取出来吗？",
-     "可以啊。不过报纸的话，给报社打个电话就能让他们停送。",
+     "可以啊。不过报纸的话，给送报的店打个电话就能让他们停送。",
      "啊，也是。那我就这么办。还有金鱼吃的东西，店里的人说一个星期左右不吃也没关系。",
      "不过一个星期挺长的。我大概两天喂一次吧？猫怎么办呢？",
      "谢谢，帮大忙了。猫我带到我妈妈家去。",
@@ -3506,7 +3506,7 @@
     "en": "The film only starts next week."
    },
    {
-    "zh": "鞋「きのう 買っちゃった」。",
+    "zh": "鞋「きのう 会社の 帰りに 買っちゃった」。",
     "en": "She already bought the shoes yesterday."
    },
    null,

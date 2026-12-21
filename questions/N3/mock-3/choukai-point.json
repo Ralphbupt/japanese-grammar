@@ -380,7 +380,7 @@
         "scene": "一个女人和一个男人在聊男人的家乡。",
         "question": "男人说什么让他觉得寂寞？",
         "lines": [
-          "过年你好久没回老家了吧？怎么样？",
+          "过年你隔了好久终于回了趟老家吧？怎么样？",
           "嗯，隔了五年，变化挺大的。车站前开了家大超市，路也宽了很多。",
           "变方便了啊。",
           "算是吧。那种事哪个地方都有，我倒没什么感觉。我小时候天天去玩的那条河，现在河边建了高墙，下不到水边了。",
@@ -627,14 +627,14 @@
           "I hear you've found a new place?",
           "Yeah, a block of flats on the other side of the station. It's a bit further from the station than now, but I chose a ground-floor flat.",
           "The ground floor? I'd rather be higher up. Is it because the ground floor is cheaper?",
-          "Compared with the first floor, the rent's only about 2,000 yen a month different.",
+          "Compared with the second floor, the rent's only about 2,000 yen a month different.",
           "Then it comes with a garden or something?",
           "There is one, but it's small; you can only really hang the washing out. We've got two kids, you know. Our flat now is on the third floor, and the people below have complained a few times about the footsteps. Telling the kids not to run every day felt a bit unfair on them.",
           "Ah, you'd have to be careful all the time.",
           "Exactly. On the ground floor there's no one below, so I won't have to tell them not to run any more."
         ],
         "options": [
-          "The rent is much cheaper than the first floor",
+          "The rent is much cheaper than the second floor",
           "There's a garden to dry the washing",
           "It doesn't matter if the children run",
           "It's near the station, handy for work"
@@ -648,7 +648,7 @@
     "wrong": [
       {
         "zh": "和二楼比「二千円ぐらいしか変わらない」，并不便宜很多。",
-        "en": "It's 「二千円ぐらいしか変わらない」 from the first floor — not much cheaper."
+        "en": "It's 「二千円ぐらいしか変わらない」 from the second floor — not much cheaper."
       },
       {
         "zh": "院子倒是有，但他说「狭くて」只能晾衣服，不是选它的理由。",

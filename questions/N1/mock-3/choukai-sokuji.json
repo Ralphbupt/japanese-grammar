@@ -424,11 +424,11 @@
   "tr": {
    "zh": {
     "lines": [
-     "这个企划，我不觉得课长会点头。"
+     "这个企划，我不觉得科长会点头。"
     ],
     "options": [
-     "太好了，课长也很积极啊。",
-     "咦，已经被课长否决了吗？",
+     "太好了，科长也很积极啊。",
+     "咦，已经被科长否决了吗？",
      "那我们再多准备些材料吧？"
     ]
    },
@@ -444,16 +444,16 @@
    }
   },
   "why": {
-   "zh": "依据：男的说：「課長が首を縦に振るとは思えないんだけど。」\n推理：「首を縦に振る」＝同意。他是在预测课长不会同意，所以提出「材料をもっとそろえましょうか」来应对最自然。\n容易错：把「首を縦に振る」听成同意了；他只是推测，课长还没有否决。",
+   "zh": "依据：男的说：「課長が首を縦に振るとは思えないんだけど。」\n推理：「首を縦に振る」＝同意。他是在预测科长不会同意，所以提出「材料をもっとそろえましょうか」来应对最自然。\n容易错：把「首を縦に振る」听成同意了；他只是推测，科长还没有否决。",
    "en": "Evidence: The man says: 「課長が首を縦に振るとは思えないんだけど。」\nReasoning: 「首を縦に振る」 means to agree. He predicts the section chief won't agree, so proposing to gather more material first fits.\nTrap: hearing it as the chief agreeing; he's only guessing — the chief hasn't turned it down yet."
   },
   "wrong": [
    {
-    "zh": "相反：他认为课长不会同意。",
+    "zh": "相反：他认为科长不会同意。",
     "en": "The opposite: he thinks the chief won't agree."
    },
    {
-    "zh": "「とは思えない」是推测，课长还没有否决。",
+    "zh": "「とは思えない」是推测，科长还没有否决。",
     "en": "「とは思えない」 is a guess; the chief hasn't turned it down yet."
    },
    null

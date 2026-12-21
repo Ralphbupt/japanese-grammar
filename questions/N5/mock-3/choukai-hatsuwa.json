@@ -154,8 +154,8 @@
       }
     },
     "why": {
-      "zh": "依据：场景是「友だちが あなたの うちに あそびに 来ました。今から かえります」，说话的是站在门里的女主人。\n推理：主人送客人，请对方以后再来：「また 来て くださいね」。\n容易错：三句都有「また 来」。「来ても いいですか」是客人征求同意，「また 来ますね」是客人自己说要再来，都是客人的话。",
-      "en": "Evidence: The scene: 「友だちが あなたの うちに あそびに 来ました。今から かえります」. The speaker is the host inside the door.\nReasoning: Seeing a guest off, the host invites them back: 「また 来て くださいね」.\nTrap: all three contain 「また 来」. 「来ても いいですか」 asks permission and 「また 来ますね」 announces a return — both are the guest's lines."
+      "zh": "依据：场景是「友だちが あなたの うちに あそびに 来ました。友だちは 今から かえります」，说话的是站在门里的女主人。\n推理：主人送客人，请对方以后再来：「また 来て くださいね」。\n容易错：三句都有「また 来」。「来ても いいですか」是客人征求同意，「また 来ますね」是客人自己说要再来，都是客人的话。",
+      "en": "Evidence: The scene: 「友だちが あなたの うちに あそびに 来ました。友だちは 今から かえります」. The speaker is the host inside the door.\nReasoning: Seeing a guest off, the host invites them back: 「また 来て くださいね」.\nTrap: all three contain 「また 来」. 「来ても いいですか」 asks permission and 「また 来ますね」 announces a return — both are the guest's lines."
     },
     "wrong": [
       {

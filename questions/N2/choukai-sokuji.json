@@ -1150,7 +1150,7 @@
    },
    null,
    {
-    "zh": "要留下的是她，不是课长。",
+    "zh": "要留下的是她，不是科长。",
     "en": "She's the one being asked to stay, not the boss."
    }
   ],
@@ -1288,7 +1288,7 @@
   "options": [
    "ごめん、じゃあ一つもらうね。",
    "え、もう全部食べちゃったの？",
-   "じゃあ、今度作ってくれる？"
+   "ありがとう。じゃあ、作ってみるね。"
   ],
   "answer": 0,
   "tr": {
@@ -1299,7 +1299,7 @@
     "options": [
      "对不起，那我吃一个。",
      "诶，已经全吃完了？",
-     "那下次给我做吧？"
+     "谢谢。那我做做看。"
     ]
    },
    "en": {
@@ -1309,7 +1309,7 @@
     "options": [
      "Sorry, I'll have one, then.",
      "What, it's all been eaten already?",
-     "Then will you make some next time?"
+     "Thanks. I'll try making it, then."
     ]
    }
   },
@@ -1324,8 +1324,8 @@
     "en": "Nobody's eaten any, so it can't be all gone."
    },
    {
-    "zh": "她已经做好了，现在就有，不用等下次。",
-    "en": "It's already made and right there — no need for next time."
+    "zh": "做东西的是她，而且已经做好了；他说自己来做，立场反了。",
+    "en": "She is the one who made it, and it's already made; saying he'll make it reverses the roles."
    }
   ],
   "traps": [

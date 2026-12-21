@@ -392,8 +392,8 @@
   "wrong": [
    null,
    {
-    "zh": "把「空いてる」理解成店里人少，答非所问。",
-    "en": "Takes 「空いてる」 as \"not crowded\" — off the point."
+    "zh": "说的是店，不是自己有没有空，答非所问。「空いてる」（有空、人少）和「開いてる」（开着）都读「あいてる」，不管听成店里人少还是店开着，都没有回答他的问题。",
+    "en": "Talks about a shop, not about whether she is free. 「空いてる」 (free, not crowded) and 「開いてる」 (open) are both pronounced 「あいてる」; whether you hear \"not crowded\" or \"open\", it doesn't answer him."
    },
    {
     "zh": "「今度の日曜」还没到，不能说已经去过了。",
@@ -428,7 +428,7 @@
     ],
     "options": [
      "哦，你已经去过了啊。怎么样？",
-     "嗯，要是早点在车站前开就好了。",
+     "嗯，真希望车站前能早点开一家。",
      "好啊。那下周六怎么样？"
     ]
    },
@@ -823,7 +823,7 @@
   "options": [
    "え、田中さん、飲み会に来たの？",
    "うん、来るって言ってたよ。",
-   "うん、私も行くつもりだよ。"
+   "うん、飲み会は駅前のお店だよ。"
   ],
   "answer": 1,
   "tr": {
@@ -834,7 +834,7 @@
     "options": [
      "诶，田中来聚餐了？",
      "嗯，他说会来。",
-     "嗯，我也打算去。"
+     "嗯，聚餐在车站前的店里。"
     ]
    },
    "en": {
@@ -844,7 +844,7 @@
     "options": [
      "What, Tanaka came to the drinks?",
      "Yeah, he said he's coming.",
-     "Yeah, I'm planning to go too."
+     "Yeah, the drinks are at a place by the station."
     ]
    }
   },
@@ -859,8 +859,8 @@
    },
    null,
    {
-    "zh": "问的是田中，不是她自己。",
-    "en": "He asked about Tanaka, not about her."
+    "zh": "他问的是田中来不来，不是在哪儿聚餐。",
+    "en": "He asked whether Tanaka is coming, not where the drinks are."
    }
   ],
   "traps": [
@@ -1061,11 +1061,11 @@
   "tr": {
    "zh": {
     "lines": [
-     "下周发表的练习，你要是能听听就太好了……"
+     "我要练习下周的口头报告，你要是能帮我听听就太好了……"
     ],
     "options": [
      "你要听我的吗？谢谢。",
-     "哦，发表已经结束了啊。",
+     "哦，口头报告已经结束了啊。",
      "嗯，好啊。什么时候练？"
     ]
    },
@@ -1081,7 +1081,7 @@
    }
   },
   "why": {
-   "zh": "依据：女的说：「来週の発表の練習、聞いてもらえると助かるんだけど……。」\n推理：「〜てもらえると助かるんだけど」是委婉的请求：她想请男的听她练习发表。他用「いいよ」答应，再问「いつ練習する？」。",
+   "zh": "依据：女的说：「来週の発表の練習、聞いてもらえると助かるんだけど……。」\n推理：「〜てもらえると助かるんだけど」是委婉的请求：她想请男的听她练习口头报告。他用「いいよ」答应，再问「いつ練習する？」。",
    "en": "Evidence: The woman says: 「来週の発表の練習、聞いてもらえると助かるんだけど……。」\nReasoning: 「〜てもらえると助かるんだけど」 is an indirect request: she wants him to listen to her practise. He agrees with 「いいよ」 and asks 「いつ練習する？」."
   },
   "wrong": [
@@ -1090,7 +1090,7 @@
     "en": "She's asking him to listen; his thanks reverse the roles."
    },
    {
-    "zh": "发表在「来週」，还没有举行。",
+    "zh": "口头报告在「来週」，还没有举行。",
     "en": "The presentation is 「来週」 — it hasn't happened."
    },
    null
@@ -2129,8 +2129,8 @@
   "wrong": [
    null,
    {
-    "zh": "出差的是这位男下属，「来週から行ってきます」是他会说的话。",
-    "en": "He's the one going on the trip; 「来週から行ってきます」 is what he would say."
+    "zh": "他问的是现在能不能谈一下，不是问什么时候去出差，答非所问。",
+    "en": "He asks whether she can spare a moment now, not when the trip starts — off the point."
    },
    {
     "zh": "「お時間よろしいでしょうか」是问能不能谈一下，不是问几点。",

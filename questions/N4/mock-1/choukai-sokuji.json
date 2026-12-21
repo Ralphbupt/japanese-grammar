@@ -135,7 +135,7 @@
   "tr": {
    "zh": {
     "lines": [
-     "明天晚上大家要去唱卡拉OK，你不来吗？"
+     "明天晚上大家要去唱卡拉OK，要不要一起来？"
     ],
     "options": [
      "嗯，不来。",
@@ -253,7 +253,7 @@
   "tr": {
    "zh": {
     "lines": [
-     "田中，昨天的报告已经交了吗？"
+     "田中，昨天拜托你的报告已经交了吗？"
     ],
     "options": [
      "是的，明天交。",
@@ -263,7 +263,7 @@
    },
    "en": {
     "lines": [
-     "Ms Tanaka, have you handed in yesterday's report yet?"
+     "Ms Tanaka, have you handed in the report I asked you for yesterday?"
     ],
     "options": [
      "Yes, I'll hand it in tomorrow.",

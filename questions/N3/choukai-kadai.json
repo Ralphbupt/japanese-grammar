@@ -1415,7 +1415,7 @@
     "wrong": [
       null,
       {
-        "zh": "新干线要一个月前才能订，「まだ早い」。",
+        "zh": "新干线要到乘车前一个月才开始接受预订，「まだ早い」。",
         "en": "The train can't be booked until a month before."
       },
       {
@@ -1959,8 +1959,8 @@
       }
     },
     "why": {
-      "zh": "依据：女的说资料里「数字を一か所直してほしい」，改好的文件已发过去；男的说「きのうのは使えませんね」，女的答「新しいファイルで人数分お願い」。\n推理：昨天复印的资料因为数字要改不能用了，「新しいファイルで人数分お願い」就是用新文件把资料重新印一遍。停车场「いらない」，前台女的「言っといた」，茶「来る直前」再准备。\n容易错：资料「きのうコピーしてあります」听起来已经做完，但内容一改就得重做。",
-      "en": "Evidence: She says the client wants 「数字を一か所直してほしい」 and she has sent the corrected file; he says 「きのうのは使えませんね」 and she replies 「新しいファイルで人数分お願い」.\nReasoning: Yesterday's copies are useless now that a figure changes, so 「新しいファイルで人数分お願い」 means printing them again from the new file. Parking is 「いらない」, reception she 「言っといた」, the tea waits until 「来る直前」.\nTrap: the handouts sound finished (「きのうコピーしてあります」), but a change in content means doing them again."
+      "zh": "依据：女的说资料里「数字を一か所直してほしい」，改好的文件已发过去；男的说「きのうのは使えませんね」，女的答「新しいファイルで人数分お願い」。\n推理：昨天复印的资料因为数字要改不能用了，「新しいファイルで人数分お願い」就是用新文件把资料重新印一遍。停车场「いらない」，前台女的「言っといた」，茶「来る直前」再准备。\n容易错：资料「きのう人数分コピーしてあります」听起来已经做完，但内容一改就得重做。",
+      "en": "Evidence: She says the client wants 「数字を一か所直してほしい」 and she has sent the corrected file; he says 「きのうのは使えませんね」 and she replies 「新しいファイルで人数分お願い」.\nReasoning: Yesterday's copies are useless now that a figure changes, so 「新しいファイルで人数分お願い」 means printing them again from the new file. Parking is 「いらない」, reception she 「言っといた」, the tea waits until 「来る直前」.\nTrap: the handouts sound finished (「きのう人数分コピーしてあります」), but a change in content means doing them again."
     },
     "wrong": [
       null,
@@ -2291,8 +2291,8 @@
       }
     },
     "why": {
-      "zh": "依据：店长说「さっき届いた段ボール、中がジュースとお茶だから、奥の冷たいケースに入れといてくれる？」，女的答「はい」。\n推理：把果汁和茶放进冷藏柜，就是摆放饮料。制服「さっき着替えてきました」；名牌店长「今日中に作っておく」；收银机要等田中「5時に来る」。",
-      "en": "Evidence: The manager says 「さっき届いた段ボール、中がジュースとお茶だから、奥の冷たいケースに入れといてくれる？」 and she says yes.\nReasoning: Putting juice and tea in the cold case is stocking the drinks. She has 「さっき着替えてきました」; the manager will make the tag 「今日中に」; the register waits for Tanaka, who 「5時に来る」."
+      "zh": "依据：店长说「さっき届いた段ボール、中がジュースとお茶だから、奥の冷たいケースに入れといてくれる？」，女的答「はい」。\n推理：把果汁和茶放进冷藏柜，就是摆放饮料。制服「さっき奥で着替えてきました」；名牌店长「今日中に作っておく」；收银机要等田中「5時に来る」。",
+      "en": "Evidence: The manager says 「さっき届いた段ボール、中がジュースとお茶だから、奥の冷たいケースに入れといてくれる？」 and she says yes.\nReasoning: Putting juice and tea in the cold case is stocking the drinks. She has 「さっき奥で着替えてきました」; the manager will make the tag 「今日中に」; the register waits for Tanaka, who 「5時に来る」."
     },
     "wrong": [
       {
@@ -3042,9 +3042,9 @@
           "窗口开到几点？",
           "工作日开到5点。",
           "我要上班，工作日去不了……那就网上吧。",
-          "在网上预约的话，需要先做用户注册。从主页大概5分钟就能弄好。",
+          "在网上预约的话，需要先做用户注册。在网站上大概5分钟就能弄好。",
           "注册之后马上就能预约吗？",
-          "是的，马上就能用。周六上午的球场还空着两面。",
+          "是的，马上就能用。周六上午的球场还空着两片。",
           "太好了。那我马上试试。"
         ],
         "options": [

@@ -47,7 +47,7 @@
    }
   },
   "why": {
-   "zh": "依据：老板说：「和菓子というのは、昔から、季節をひと足先に味わうものなんです。」最后说：「まだ来ていない季節を、菓子で先に感じていただく。」\n推理：他二月底就卖樱花点心，到满开时反而停掉，换成下一个季节的颜色。他的态度是季节点心要比季节早一步。\n容易错：「売れるうちにやめるのはもったいない」是年轻师傅的意见，不是他的；客人说「まだ寒い」也只是引子。",
+   "zh": "依据：老板说：「和菓子というのは、昔から、季節をひと足先に味わうものなんです。」最后说：「まだ来ていない季節を、菓子で先に感じていただく。」\n推理：他二月底就卖樱花点心，到满开时反而停掉，换成下一个季节的颜色。他的态度是季节点心要比季节早一步。\n容易错：「売れるうちにやめるのはもったいない」是年轻师傅的意见，不是他的；客人说「まだこんなに寒いのに」也只是引子。",
    "en": "Evidence: The owner says: 「和菓子というのは、昔から、季節をひと足先に味わうものなんです。」 and finally: 「まだ来ていない季節を、菓子で先に感じていただく。」\nReasoning: He sells cherry-blossom sweets from late February and stops them at full bloom, switching to the next season's colours. His view is that seasonal sweets should run a step ahead of the season.\nTrap: 「売れるうちにやめるのはもったいない」 is the young confectioners' opinion, not his; the customers' 'it's still cold' is just a lead-in."
   },
   "wrong": [
@@ -148,7 +148,7 @@
    }
   },
   "why": {
-   "zh": "依据：女的说：「文字に起こすのは任せちゃえばいいのよ。」又说：「何が決まって、誰が何をやるのか、そこだけは会議の最後に、みんなで声に出して確かめる。」\n推理：她先欢迎AI，又指出总结有偏向、决定和被否掉的方案分不清。男的据此说还是人写好，她说「そこまでしなくても」否定了。她的态度是：转文字交给AI，决定事项由人来确认。\n容易错：她提到的缺点不等于她反对使用；「人が書くべき」是男的的话。",
+   "zh": "依据：女的说：「文字に起こすのは任せちゃえばいいのよ。」又说：「何が決まって、誰が何をやるのか、そこだけは会議の最後に、みんなで声に出して確かめる。」\n推理：她先欢迎AI，又指出总结有偏向、决定和被否掉的方案分不清。男的据此说还是人写好，她说「そこまでしなくても」否定了。她的态度是：转文字交给AI，决定事项由人来确认。\n容易错：她提到的缺点不等于她反对使用；「人が書いたほうが確実か」是男的的话。",
    "en": "Evidence: The woman says: 「文字に起こすのは任せちゃえばいいのよ。」 and 「何が決まって、誰が何をやるのか、そこだけは会議の最後に、みんなで声に出して確かめる。」\nReasoning: She welcomes the AI, then notes that its summaries are biased and blur decisions with dropped ideas. When the man concludes people should write them, she rejects that with 「そこまでしなくても」. Her stance: let the AI transcribe, and have people confirm the decisions.\nTrap: the drawbacks she mentions don't mean she opposes it; 'people should write them' is the man's line."
   },
   "wrong": [

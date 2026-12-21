@@ -440,7 +440,7 @@
    }
   },
   "why": {
-   "zh": "依据：课长最后说：「種目もチーム分けも今までどおりにして、時間のほうを削ろう。平日の午後だけなら……何とかなるだろう。」\n推理：取消被女的否定（混部门的交流很宝贵）；保龄球被女的否定（会按部门扎堆）。课长采纳了两个人的观点：保留打散部门组队的形式（女的），放到工作日（年轻人的想法），但只用下午。工作日下午就是上班时间内。",
+   "zh": "依据：科长最后说：「種目もチーム分けも今までどおりにして、時間のほうを削ろう。平日の午後だけなら……何とかなるだろう。」\n推理：取消被女的否定（混部门的交流很宝贵）；保龄球被女的否定（会按部门扎堆）。科长采纳了两个人的观点：保留打散部门组队的形式（女的），放到工作日（年轻人的想法），但只用下午。工作日下午就是上班时间内。",
    "en": "Evidence: The chief ends: 「種目もチーム分けも今までどおりにして、時間のほうを削ろう。平日の午後だけなら……何とかなるだろう。」\nReasoning: The woman rejects dropping it (mixing departments is valuable) and rejects bowling (people would cluster by department). The chief combines both: keep the mixed teams (her point) and move it to a weekday (the young man's idea) but only the afternoon — i.e. during working hours."
   },
   "wrong": [
@@ -454,7 +454,7 @@
     "en": "The woman points out bowling would let departments cluster, so it's rejected."
    },
    {
-    "zh": "课长说工作日全员离开一整天「さすがに無理」，最后只用下午。",
+    "zh": "科长说工作日全员离开一整天「さすがに無理」，最后只用下午。",
     "en": "The chief says a whole weekday is 「さすがに無理」; they use only the afternoon."
    }
   ],
@@ -533,7 +533,7 @@
     "question": "女生为什么赞成在公民馆练习？",
     "lines": [
      "听说社团活动室那栋楼明年春天开始施工，不能用了。得找练习的地方了。",
-     "车站前的出租录音室呢？音效好，器材也都齐全。",
+     "车站前的出租排练室呢？音效好，器材也都齐全。",
      "好是好，可一小时三千日元。一周借两次的话，社费根本不够。",
      "我老家的仓库也许能用。又大又不要钱。",
      "可是，那里在住宅区正中间吧？鼓声什么的，周围全听得见。要是有人投诉，那就真练不下去了。",
@@ -1089,10 +1089,10 @@
      "轻的也很有吸引力啦。可要是中途没电了，笔记都记不了。就算重一点，那款更让人放心吧。"
     ],
     "options": [
-     "ライト",
-     "スタミナ",
-     "ワイド",
-     "スタンダード"
+     "ライト（轻便型）",
+     "スタミナ（长续航型）",
+     "ワイド（大屏型）",
+     "スタンダード（标准型）"
     ]
    },
    "en": {
@@ -1189,7 +1189,7 @@
       "en": "What he says he can handle is 「子どもの相手」, not chatting with the elderly."
      },
      {
-      "zh": "赏花的活动是女的要参加的，他没提。",
+      "zh": "养护花卉的活动是女的要参加的，他没提。",
       "en": "The flower care is the woman's choice; he doesn't mention it."
      },
      {

@@ -63,7 +63,7 @@
      "Yamada-san, would you like to go and see a film together?",
      "Sounds good. When suits you?",
      "How about Saturday?",
-     "Sorry, I have my part-time job on Saturday and Sunday. How about Monday?",
+     "Sorry, I have work on Saturday and Sunday. How about Monday?",
      "Monday's a bit... Then how about Friday evening?",
      "Friday, then. Sure."
     ],
@@ -1563,7 +1563,7 @@
     "scene": "At a party, a man and a woman are talking.",
     "question": "Which person is Mr Kimura, the teacher?",
     "lines": [
-     "Which one is Professor Kimura? The one eating cake?",
+     "Which one is Mr Kimura? The one eating cake?",
      "No, he's drinking coffee.",
      "There are two people drinking coffee.",
      "The one wearing glasses is Mr Kimura.",
@@ -2075,8 +2075,8 @@
     "en": "She guesses the train; he says 「いいえ」 — it ran as usual."
    },
    {
-    "zh": "他六点起床，和平时一样。",
-    "en": "He got up at six, as usual."
+    "zh": "他六点起床，按平时的时间出了门，没有起晚。",
+    "en": "He got up at six and left home at the usual time, so he didn't oversleep."
    },
    {
     "zh": "走路是回家拿钱包时的事，迟到的原因是忘了带钱包。",
@@ -2342,7 +2342,7 @@
      "I see. I came this spring."
     ],
     "options": [
-     "The autumn before last",
+     "Autumn of the year before last",
      "Last spring",
      "Last autumn",
      "This spring"

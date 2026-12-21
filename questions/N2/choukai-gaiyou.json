@@ -1240,7 +1240,7 @@
     "scene": "一位旅行作家在广播里讲话。",
     "question": "旅行作家最想说的是什么？",
     "lines": [
-     "有的人在旅行前会把想去的地方、想吃的东西查得清清楚楚，订下精确到分钟的行程。难得的假期嘛，这种心情我很理解，我年轻时也是这样。不过，满脑子都是按计划走的话，电车晚了一班都会烦躁。有一次，一场大雨把计划全打乱了，我只好走进一家小食堂，和当地人聊了好几个小时。直到现在，那次旅行我记得最清楚的就是那段时光。从那以后，我一天只安排一件事，其余的时间都空着。"
+     "有的人在旅行前会把想去的地方、想吃的东西查得清清楚楚，订下精确到分钟的行程。难得的假期嘛，这种心情我很理解，我年轻时也是这样。不过，满脑子都是按计划走的话，电车晚了一班都会烦躁。有一次，一场大雨把计划全打乱了，我只好走进一家小饭馆，和当地人聊了好几个小时。直到现在，那次旅行我记得最清楚的就是那段时光。从那以后，我一天只安排一件事，其余的时间都空着。"
     ],
     "options": [
      "出门前最好好好查一查",
@@ -1479,7 +1479,7 @@
   "lines": [
    [
     "F",
-    "ねえ、うちの会社、来月から副業オーケーになるって聞いた？"
+    "ねえ、うちの会社、先月から副業オーケーになったって聞いた？"
    ],
    [
     "M",
@@ -1515,7 +1515,7 @@
     "scene": "在公司，女人和男人在说话。",
     "question": "男人对副业怎么看？",
     "lines": [
-     "哎，听说咱们公司从下个月起允许做副业了？",
+     "哎，听说咱们公司从上个月起允许做副业了？",
      "嗯，收到邮件了。",
      "我在想周末接点翻译的活儿。山本你呢？你电脑那么厉害，要是有人找你做网页什么的，你应该能做吧？",
      "啊，会计部的佐藤好像已经开始做了。说对本职工作也有帮助。",
@@ -1533,7 +1533,7 @@
     "scene": "A woman and a man are talking at work.",
     "question": "What does the man think about side jobs?",
     "lines": [
-     "Hey, did you hear the company's allowing side jobs from next month?",
+     "Hey, did you hear the company's been allowing side jobs since last month?",
      "Yeah, there was an email.",
      "I'm thinking of doing some translation work at weekends. What about you, Yamamoto? You're good with computers — you could make websites if someone asked, couldn't you?",
      "Oh, Sato in accounting has apparently started already. He said it helps with his main job too.",
