@@ -8,7 +8,7 @@
     "difficulty": 1,
     "stem": "この金庫に保管されている資料は機密扱いなので、社外の人間には一枚（　）見せてはならない。",
     "options": [
-      "なりとも",
+      "ならでは",
       "たりとも",
       "ばかりか",
       "からある"
@@ -25,8 +25,8 @@
     },
     "wrong": [
       {
-        "zh": "「なりとも」是“哪怕一点也好（希望得到）”，后面接愿望，不接禁止。",
-        "en": "「なりとも」 means \"even just a little (I'd like)\" and goes with a wish, not a prohibition."
+        "zh": "「ならでは」接有特色的名词，表示“只有……才有的”（「老舗ならではの味」），不接「一枚」这样的数量。",
+        "en": "「ならでは」 follows a noun with its own character, \"found only in …\" (「老舗ならではの味」); it doesn't attach to an amount like 「一枚」."
       },
       null,
       {
@@ -164,7 +164,7 @@
     "difficulty": 2,
     "stem": "この古文書は極めて難解で、長年研究を続けてきた専門家（　）解読に苦労しているという。",
     "options": [
-      "にして",
+      "からこそ",
       "あっての",
       "ですら",
       "とあれば"
@@ -181,8 +181,8 @@
     },
     "wrong": [
       {
-        "zh": "「にして」表示“只有……才能”时要配「初めて」，且后项是做到的事，和「苦労している」不合。",
-        "en": "「にして」 (only … can) needs 「初めて」 and an achievement after it, not 「苦労している」."
+        "zh": "「からこそ」（正因为）要接句子（「専門家だからこそ」），不能直接接名词；而且“正因为是专家才吃力”意思也不通。",
+        "en": "「からこそ」 (precisely because) follows a clause (「専門家だからこそ」), not a bare noun; and \"they struggle precisely because they are specialists\" makes no sense here."
       },
       {
         "zh": "「あっての」前后都要接名词（AあってのB），这里后面是动词短语，接续不对。",
@@ -550,11 +550,11 @@
       "lesson79#5"
     ],
     "difficulty": 2,
-    "stem": "受賞の挨拶で、彼は「支えてくれた [★] [_] [_] [_] です」と語った。",
+    "stem": "受賞の挨拶で、彼は「支えてくれた [★] [_] [_] [_]」と語った。",
     "options": [
-      "今の",
+      "今の私",
       "あっての",
-      "私",
+      "です",
       "家族"
     ],
     "order": [
@@ -569,8 +569,8 @@
       "en": "In his acceptance speech he said, \"I am who I am today only thanks to my family's support.\""
     },
     "why": {
-      "zh": "线索：选项里有「あっての」，前后都需要名词，想到「AあってのB」（有了A才有B）。\n怎么排：题干的「支えてくれた」修饰「家族」，所以「家族」放最前；「家族＋あっての」后面接B：「今の」修饰「私」，组成「今の私」，再接「です」。顺序：家族 → あっての → 今の → 私，★ 是「家族」。\n容易错：把A、B弄反，说成「今の私あっての家族」。A是不可缺少的前提（家人的支持），B是因此才有的结果（今天的我）。",
-      "en": "Clue: The pieces include 「あっての」, which needs a noun on each side: think 「AあってのB」 (B exists thanks to A).\nOrder: 「支えてくれた」 in the stem modifies 「家族」, so 「家族」 comes first; 「家族 ＋ あっての」 is followed by B: 「今の」 modifies 「私」, giving 「今の私」, then 「です」: 家族 → あっての → 今の → 私. The ★ is 「家族」.\nTrap: Swapping A and B, as in 「今の私あっての家族」. A is the indispensable basis (the family's support); B is what exists because of it (who I am now)."
+      "zh": "线索：选项里有「あっての」，前后都需要名词，想到「AあってのB」（有了A才有B）。\n怎么排：题干的「支えてくれた」（支持了我）修饰的是「家族」，所以「家族」放最前；「家族＋あっての」后面接B「今の私」，最后用「です」结句。顺序：家族 → あっての → 今の私 → です，★ 是「家族」。\n容易错：把A、B弄反，说成「今の私あっての家族」。A是不可缺少的前提（家人的支持），B是因此才有的结果（今天的我）。",
+      "en": "Clue: The pieces include 「あっての」, which needs a noun on each side: think 「AあってのB」 (B exists thanks to A).\nOrder: 「支えてくれた」 (who supported me) in the stem modifies 「家族」, so 「家族」 comes first; 「家族 ＋ あっての」 is followed by B, 「今の私」, and 「です」 ends the sentence: 家族 → あっての → 今の私 → です. The ★ is 「家族」.\nTrap: Swapping A and B, as in 「今の私あっての家族」. A is the indispensable basis (the family's support); B is what exists because of it (who I am now)."
     },
     "wrong": [
       null,
@@ -890,8 +890,8 @@
         "en": "「だけしない」 gives \"only newcomers don't make it\", which doesn't fit B's surprise at a colleague."
       },
       {
-        "zh": "「ほど」表示程度比较（「新人ほど〜ない」＝不如新人那样），后面要接形容词或程度说法，接「しない」说不通。",
-        "en": "「ほど」 compares degree (「新人ほど〜ない」 = not as … as a newcomer) and needs a degree word; it doesn't work with 「しない」."
+        "zh": "「AほどVない」是“没有A那么……”（「彼ほど食べない」＝没他吃得多）。这里会变成“（我）没有新人犯得那么多”，和B吃惊地说“连新人都不会犯”的意思对不上。",
+        "en": "「A ほど V ない」 means \"not as much as A\" (「彼ほど食べない」 = I don't eat as much as he does). Here it would give \"(I) don't make it as often as a newcomer does\", which doesn't fit B's surprise that even a newcomer wouldn't make such a mistake."
       }
     ]
   },
@@ -946,7 +946,7 @@
     "stem": "いくら給料がよくても、体を（　）働きたいとは思わない。",
     "options": [
       "壊してこそ",
-      "壊してから",
+      "壊すそばから",
       "壊してまで",
       "壊したばかりに"
     ],
@@ -966,8 +966,8 @@
         "en": "「〜てこそ」 means \"only by…\", treating ruined health as a positive condition — it doesn't make sense."
       },
       {
-        "zh": "「〜てから」只表示先后顺序，“搞垮身体之后不想工作”和「いくら給料がよくても」接不上。",
-        "en": "「〜てから」 only gives sequence; \"I don't want to work after ruining my health\" doesn't follow from 「いくら給料がよくても」."
+        "zh": "「〜そばから」是“刚……就又……”，说同样的事反复发生（「覚えるそばから忘れる」），和“不想工作”的意愿接不上。",
+        "en": "「〜そばから」 means \"no sooner … than\", for things that keep happening (「覚えるそばから忘れる」); it doesn't connect with not wanting to work."
       },
       null,
       {

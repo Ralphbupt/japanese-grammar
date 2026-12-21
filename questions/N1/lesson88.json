@@ -86,12 +86,12 @@
       "lesson88#1"
     ],
     "difficulty": 2,
-    "stem": "この寮は門限から [★] [_] [_] [_] ほとんどない。",
+    "stem": "この寮は門限から [★] [_] [_] [_] 。自由がほとんどない。",
     "options": [
-      "自由が",
+      "だ",
       "規則",
       "食事の時間まで",
-      "ずくめで"
+      "ずくめ"
     ],
     "order": [
       2,
@@ -99,14 +99,14 @@
       3,
       0
     ],
-    "full": "この寮は門限から食事の時間まで規則ずくめで自由がほとんどない。",
+    "full": "この寮は門限から食事の時間まで規則ずくめだ。自由がほとんどない。",
     "tr": {
       "zh": "这个宿舍从门禁到吃饭时间全是规矩，几乎没有自由。",
       "en": "This dormitory is all rules, from the curfew to mealtimes; there's hardly any freedom."
     },
     "why": {
-      "zh": "线索：「門限から」的「から」在等「まで」，选项里有「食事の時間まで」；「規則」和「ずくめで」能拼成「規則ずくめで」。\n怎么排：先用「門限から食事の時間まで」说完范围；再接「規則＋ずくめで」，「で」连到结果；「自由が」是「ほとんどない」的主语，紧挨在它前面。顺序：食事の時間まで → 規則 → ずくめで → 自由が，★ 是「食事の時間まで」。\n容易错：把「規則ずくめで」插进「から」和「まで」中间。「AからBまで」是一组范围，中间不插别的。",
-      "en": "Clue: The 「から」 in 「門限から」 is waiting for 「まで」, and one piece is 「食事の時間まで」; 「規則」 and 「ずくめで」 make 「規則ずくめで」.\nOrder: First finish the range 「門限から食事の時間まで」; then 「規則 ＋ ずくめで」, whose 「で」 links to the result; 「自由が」 is the subject of 「ほとんどない」 and sits right before it: 食事の時間まで → 規則 → ずくめで → 自由が. The ★ is 「食事の時間まで」.\nTrap: Putting 「規則ずくめで」 between 「から」 and 「まで」. 「AからBまで」 is one range; nothing goes inside it."
+      "zh": "线索：「門限から」的「から」在等「まで」，选项里有「食事の時間まで」；「規則」和「ずくめ」能拼成「規則ずくめ」。\n怎么排：先用「門限から食事の時間まで」说完范围；再接谓语「規則＋ずくめ＋だ」，「だ」收住句子。顺序：食事の時間まで → 規則 → ずくめ → だ，★ 是「食事の時間まで」。\n容易错：把「規則ずくめ」插进「から」和「まで」中间。「AからBまで」是一组范围，中间不插别的。",
+      "en": "Clue: The 「から」 in 「門限から」 is waiting for 「まで」, and one piece is 「食事の時間まで」; 「規則」 and 「ずくめ」 make 「規則ずくめ」.\nOrder: First finish the range 「門限から食事の時間まで」; then comes the predicate 「規則 ＋ ずくめ ＋ だ」, with 「だ」 closing the sentence: 食事の時間まで → 規則 → ずくめ → だ. The ★ is 「食事の時間まで」.\nTrap: Putting 「規則ずくめ」 between 「から」 and 「まで」. 「AからBまで」 is one range; nothing goes inside it."
     },
     "wrong": [
       null,

@@ -396,7 +396,7 @@
     "difficulty": 2,
     "stem": "大切なお客様の注文を間違えて届けてしまった。担当者として、直接お詫びに（　）だろう。",
     "options": [
-      "伺わないではいられない",
+      "伺うにかたくない",
       "伺わないではすまない",
       "伺わないものでもない",
       "伺わずにすむ"
@@ -408,13 +408,13 @@
       "en": "I delivered an important client's order wrong. As the person in charge, I'll have to go and apologise in person."
     },
     "why": {
-      "zh": "线索：「大切なお客様の注文を間違えて届けてしまった」「担当者として」说明是责任和常识要求亲自去道歉，不是内心冲动。\n规则：「ないではすまない」＝不……就交代不了，压力来自外部的情况或常识；「伺う」变成「伺わ」再接：「伺わないではすまない」。",
-      "en": "Clue: 「大切なお客様の注文を間違えて届けてしまった」 and 「担当者として」: duty and common sense demand a personal apology; it's not an inner urge.\nRule: 「ないではすまない」 = you won't get away without …, with the pressure coming from outside; 「伺う」 becomes 「伺わ」: 「伺わないではすまない」."
+      "zh": "线索：「大切なお客様の注文を間違えて届けてしまった」「担当者として」说明是责任和常识要求亲自去道歉，不是内心冲动。\n规则：「ないではすまない」＝不……就交代不了，压力来自外部的情况或常识；「伺う」变成「伺わ」再接：「伺わないではすまない」。\n辨析：「ないではすまない」＝从情况、责任上看非做不可；「ないではいられない」＝内心忍不住要做（「笑わないではいられない」）。",
+      "en": "Clue: 「大切なお客様の注文を間違えて届けてしまった」 and 「担当者として」: duty and common sense demand a personal apology; it's not an inner urge.\nRule: 「ないではすまない」 = you won't get away without …, with the pressure coming from outside; 「伺う」 becomes 「伺わ」: 「伺わないではすまない」.\nContrast: 「ないではすまない」 = the situation or one's duty demands it; 「ないではいられない」 = an inner urge one can't hold back (「笑わないではいられない」)."
     },
     "wrong": [
       {
-        "zh": "「ないではいられない」是内心冲动“忍不住……”，不是责任上的必须。",
-        "en": "「ないではいられない」 is an inner urge (can't help …), not what one's role requires."
+        "zh": "「にかたくない」是“不难……”，几乎只接「想像・察する・理解」，不接「伺う」。",
+        "en": "「にかたくない」 (not hard to …) goes almost only with 想像/察する/理解, not 「伺う」."
       },
       null,
       {
@@ -514,7 +514,7 @@
     "options": [
       "気がしないではすまない",
       "気がしてやまない",
-      "気がしないものでもない",
+      "気がするまでもない",
       "気がしないでもない"
     ],
     "answer": 3,
@@ -537,8 +537,8 @@
         "en": "「てやまない」 follows wish/love verbs, not 「気がする」 (that would be 「気がしてならない」)."
       },
       {
-        "zh": "「ないものでもない」多表示有条件的可能；和「気がする」连用时一般不说「気がしないものでもない」，固定说法是「気がしないでもない」。",
-        "en": "「ないものでもない」 usually means \"possible under some condition\"; with 「気がする」, 「気がしないものでもない」 isn't idiomatic — the fixed phrase is 「気がしないでもない」."
+        "zh": "「までもない」是“用不着……”，接「言う・説明する」等有意识的动作；“用不着觉得”意思不通。",
+        "en": "「までもない」 means \"there's no need to …\" and follows deliberate actions like 「言う・説明する」; \"no need to have the feeling\" makes no sense."
       },
       null
     ]

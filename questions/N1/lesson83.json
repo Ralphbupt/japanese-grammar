@@ -65,8 +65,8 @@
     },
     "wrong": [
       {
-        "zh": "「いかんを問わず」是“不管……如何”，与“视结果可能被取消”矛盾。",
-        "en": "「いかんを問わず」 (whatever it is) contradicts an outcome that depends on the results."
+        "zh": "「いかんを問わず」是“不管……如何，一律……”，后项要是不变的规定或断定（「一切返還いたしません」），不接「可能性もある」这种只在某些情况下才会出现的结果。",
+        "en": "「いかんを問わず」 (whatever … may be) leads to a fixed rule or firm statement (「一切返還いたしません」), not to something that may happen in some cases, like 「可能性もある」."
       },
       null,
       {
@@ -74,8 +74,8 @@
         "en": "「にかかわる」 (affecting) modifies a noun or ends the clause; it can't link to the next clause like this."
       },
       {
-        "zh": "「によらず」是“不论……”，与“视结果而定”的意思相反。",
-        "en": "「によらず」 (regardless of) is the opposite of \"depending on the results\"."
+        "zh": "「によらず」是“不论……（都一样）”，后项要是不受影响、一律成立的事；「取り消される可能性もある」说的是某种结果下才会出现的情况。",
+        "en": "「によらず」 (regardless of) needs something that holds in every case; 「取り消される可能性もある」 is what may happen only if the results turn out a certain way."
       }
     ]
   },

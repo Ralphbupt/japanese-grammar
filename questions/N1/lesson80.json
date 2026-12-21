@@ -8,7 +8,7 @@
     "difficulty": 2,
     "stem": "もっと早く医者に診てもらえばよかった（　）、彼は痛みを我慢し続けて手遅れになってしまった。",
     "options": [
-      "ものの",
+      "ものか",
       "ものを",
       "ものだから",
       "ものなら"
@@ -25,8 +25,8 @@
     },
     "wrong": [
       {
-        "zh": "「ものの」和「ものを」只差一个字，是中性的“虽然……但是”，前面不接「〜ばよかった」这种遗憾的说法。",
-        "en": "「ものの」 is one kana away from 「ものを」; it's a neutral \"although\" and doesn't follow a regret like 「〜ばよかった」."
+        "zh": "「ものか」放在句末，是“哪会……、绝不……”的强烈否定（「負けるものか」），不能放在句中引出后半句。",
+        "en": "「ものか」 ends a sentence as a strong denial (「負けるものか」 = no way I'll lose); it can't sit mid-sentence and lead into a second clause."
       },
       null,
       {
@@ -172,7 +172,7 @@
     "answer": 2,
     "full": "いかに優れたAIといえども、誤った情報を出す可能性がゼロになることはない。",
     "tr": {
-      "zh": "无论多么出色的AI，出错信息的可能性也不会降到零。",
+      "zh": "无论多么出色的AI，给出错误信息的可能性也不会降到零。",
       "en": "However advanced an AI may be, the chance of it giving wrong information never drops to zero."
     },
     "why": {
@@ -596,7 +596,7 @@
     "answer": 1,
     "full": "どんなに給料が高かろうと、休みが一日もないような会社では働きたくない。",
     "tr": {
-      "zh": "工资再高，我也不想在一天都不休息的公司工作。",
+      "zh": "工资再高，我也不想在连一天假都没有的公司工作。",
       "en": "However high the pay, I don't want to work for a company with not a single day off."
     },
     "why": {
@@ -687,7 +687,7 @@
     },
     "why": {
       "zh": "线索：选项有「であろう」「と」，后面是「はっきり言うべきだ」，想到「〜であろうと」（无论是……都……）。\n怎么排：名词接「〜（よ）うと」要用「であろう＋と」：「上司であろうと」；「相手が」是主语，放最前。顺序：相手が → 上司 → であろう → と，★ 是「であろう」。\n容易错：把「と」直接接在「上司」后面。名词后面先接「であろう」（「だろう」的书面说法），再加「と」。",
-      "en": "Clue: The pieces include 「であろう」 and 「と」, and the sentence ends 「はっきり言うべきだ」: think 「〜であろうと」 (whether it's … or not).\nOrder: A noun takes 「〜（よ）うと」 as 「であろう ＋ と」: 「上司であろうと」; 「相手が」 is the subject and goes first: 相手が → 上司 → であろう → と. The ★ is 「であろう」.\nTrap: Attaching 「と」 straight to 「上司」. After a noun, first comes 「であろう」 (the formal 「だろう」), then 「と」."
+      "en": "Clue: The pieces include 「であろう」 and 「と」, and the sentence ends 「はっきり言うべきだ」: think 「〜であろうと」 (even if it's …).\nOrder: A noun takes 「〜（よ）うと」 as 「であろう ＋ と」: 「上司であろうと」; 「相手が」 is the subject and goes first: 相手が → 上司 → であろう → と. The ★ is 「であろう」.\nTrap: Attaching 「と」 straight to 「上司」. After a noun, first comes 「であろう」 (the formal 「だろう」), then 「と」."
     },
     "wrong": [
       null,

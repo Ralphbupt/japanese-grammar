@@ -546,17 +546,18 @@
   },
   {
     "id": "n1-l89-015",
+    "rev": 2,
     "type": "narabe",
     "refs": [
       "lesson89#5"
     ],
     "difficulty": 2,
-    "stem": "今思えば、私の留学に反対したのも、[_] [_] [★] [_] あったからなのだろう。",
+    "stem": "今思えば、私の留学に反対したのも、[_] [_] [★] [_] からなのだろう。",
     "options": [
-      "なりの",
       "考えが",
-      "父",
-      "父には"
+      "あった",
+      "なりの",
+      "父には父"
     ],
     "order": [
       3,
@@ -570,8 +571,8 @@
       "en": "Looking back, my father probably opposed my studying abroad because he had his own reasons."
     },
     "why": {
-      "zh": "线索：选项里有「父には」「父」「なりの」，同一个名词出现两次，是「AにはAなりの〜がある」（A有A自己的……）。\n怎么排：「父には」是话题，排第一；接着「父＋なりの」，「なりの」后面要接名词「考えが」，再连到空格后的「あった」。顺序：父には → 父 → なりの → 考えが，★ 是「なりの」。\n容易错：把「父には」放到「考えが」后面。按「AにはAなりの〜」的固定顺序，带「には」的A放在前面。",
-      "en": "Clue: The pieces 「父には」「父」「なりの」 repeat one noun: the pattern 「AにはAなりの〜がある」 (A has A's own …).\nOrder: 「父には」 is the topic and goes first; then 「父 ＋ なりの」, and 「なりの」 needs the noun 「考えが」 after it, which leads into 「あった」 after the blanks: 父には → 父 → なりの → 考えが. The ★ is 「なりの」.\nTrap: Putting 「父には」 after 「考えが」. In the fixed shape 「AにはAなりの〜」, the A with 「には」 comes first."
+      "zh": "线索：选项「父には父」里同一个名词出现两次，还有「なりの」，是「AにはAなりの〜がある」（A有A自己的……）。\n怎么排：「父には父」后面接「なりの」；「なりの」后面要接名词「考えが」；「考えが」是「あった」的主语，「あった」再连到空格后的「から」。顺序：父には父 → なりの → 考えが → あった，★ 是「考えが」。\n容易错：把「考えが」放到「父には父」前面。「父には父」后面必须紧跟「なりの」，「なりの」再修饰后面的「考え」。",
+      "en": "Clue: 「父には父」 repeats one noun, and there is also 「なりの」: the pattern 「AにはAなりの〜がある」 (A has A's own …).\nOrder: 「父には父」 takes 「なりの」 after it; 「なりの」 needs the noun 「考えが」; and 「考えが」 is the subject of 「あった」, which leads into 「から」 after the blanks: 父には父 → なりの → 考えが → あった. The ★ is 「考えが」.\nTrap: Putting 「考えが」 before 「父には父」. 「なりの」 has to come right after 「父には父」, and it then modifies the 「考え」 that follows."
     },
     "wrong": [
       null,

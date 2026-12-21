@@ -281,7 +281,7 @@
     "difficulty": 2,
     "stem": "人気（　）悩みもあるようで、彼女は最近、気軽に外出することもできないという。",
     "options": [
-      "ゆえに",
+      "に即した",
       "ゆえの",
       "ばこその",
       "にかこつけた"
@@ -293,13 +293,13 @@
       "en": "Popularity seems to bring its own troubles: she apparently can't even go out casually these days."
     },
     "why": {
-      "zh": "线索：空格前是名词「人気」，后面紧跟名词「悩み」，要找能把两个名词连起来的形式。\n规则：「名词＋ゆえの＋名词」＝因……而来的……，如「若さゆえの過ち」「人気ゆえの悩み」；修饰名词要用「の」形。",
-      "en": "Clue: Before the blank is the noun 「人気」, and the noun 「悩み」 follows right after, so we need a form that links two nouns.\nRule: 「noun ＋ ゆえの ＋ noun」 = … that comes from …, as in 「若さゆえの過ち」 and 「人気ゆえの悩み」. To modify a noun, use the 「の」 form."
+      "zh": "线索：空格前是名词「人気」，后面紧跟名词「悩み」，要找能把两个名词连起来的形式。\n规则：「名词＋ゆえの＋名词」＝因……而来的……，如「若さゆえの過ち」「人気ゆえの悩み」；修饰名词要用「の」形。\n辨析：「ゆえの」修饰后面的名词；「ゆえに」引出后面的整句（「人気ゆえに、外出もままならない」）。",
+      "en": "Clue: Before the blank is the noun 「人気」, and the noun 「悩み」 follows right after, so we need a form that links two nouns.\nRule: 「noun ＋ ゆえの ＋ noun」 = … that comes from …, as in 「若さゆえの過ち」 and 「人気ゆえの悩み」. To modify a noun, use the 「の」 form.\nContrast: 「ゆえの」 modifies the noun after it; 「ゆえに」 leads into a whole clause (「人気ゆえに、外出もままならない」)."
     },
     "wrong": [
       {
-        "zh": "「ゆえに」连接后面的句子（「人気ゆえに、外出もままならない」），不能直接修饰名词；修饰「悩み」要用「ゆえの」。",
-        "en": "「ゆえに」 links to a following clause (「人気ゆえに、外出もままならない」) and can't modify a noun; before 「悩み」 it must be 「ゆえの」."
+        "zh": "「に即した」是“符合（事实、实际情况、规定）的”（「実情に即した支援」），“符合人气的烦恼”意思不通。",
+        "en": "「に即した」 means \"in line with (facts, actual conditions, rules)\" (「実情に即した支援」); \"worries in line with popularity\" makes no sense."
       },
       null,
       {
@@ -474,7 +474,7 @@
     "stem": "何分不慣れな（　）、至らない点も多々あるかと存じますが、どうぞよろしくお願いいたします。",
     "options": [
       "こととて",
-      "ことだから",
+      "ものの",
       "とあって",
       "ゆえの"
     ],
@@ -491,8 +491,8 @@
     "wrong": [
       null,
       {
-        "zh": "「ことだから」用于根据对某人的了解做推测（彼のことだから），不是谦虚的道歉。",
-        "en": "「ことだから」 guesses from what one knows of someone (彼のことだから); it isn't an apology."
+        "zh": "「ものの」是“虽然……但是……”，可“不熟悉”正是“有不周之处”的原因，前后不是转折。",
+        "en": "「ものの」 means \"although\", but being new to it is exactly why there will be shortcomings, so there is no contrast."
       },
       {
         "zh": "「とあって」接名词或形容动词词干（不慣れとあって），后项是观察到的事实，不接请求。",

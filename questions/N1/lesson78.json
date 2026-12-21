@@ -165,7 +165,7 @@
     "stem": "締め切り前の一か月、彼女は（　）机に向かい、論文を書き続けた。",
     "options": [
       "昼といい夜といい",
-      "昼につけ夜につけ",
+      "昼だの夜だの",
       "昼なり夜なり",
       "昼といわず夜といわず"
     ],
@@ -185,8 +185,8 @@
         "en": "「といい〜といい」 needs the speaker's evaluation; this narrates what she did."
       },
       {
-        "zh": "「AにつけBにつけ」接「いい／悪い」「うれしい／悲しい」这类意思相对的词，表示“无论哪种情况都…”，不说「昼につけ夜につけ」。",
-        "en": "「AにつけBにつけ」 pairs opposites like いい／悪い or うれしい／悲しい (\"whether good or bad\"); 「昼につけ夜につけ」 isn't said."
+        "zh": "「だの〜だの」是带不满地罗列（「服が地味だの髪型が古いだの」），多用来转述别人的牢骚，不表示“不分白天黑夜一直”。",
+        "en": "「だの〜だの」 lists things with irritation (「服が地味だの髪型が古いだの」), usually someone's complaints; it doesn't mean \"day and night alike\"."
       },
       {
         "zh": "「なり〜なり」后项是建议、命令，不叙述过去。",
@@ -685,8 +685,8 @@
       "en": "Whether the department head comes or not, the meeting will start as planned."
     },
     "why": {
-      "zh": "线索：选项里有意向形「来ようと」和「まいと」，是「〜ようと〜まいと」（不管……不……）。\n怎么排：先放意向形「来ようと」，再放同一动词的否定「来る＋まいと」（「来る」的まい形是「来るまい」）；不受影响的主句主题「会議は」放在后面，接「予定どおり始めます」。顺序：来ようと → 来る → まいと → 会議は，★ 是「会議は」。\n容易错：把「会議は」放在「部長が」后面。「部長が来ようと来るまいと」是一个整体，主句的主题「会議は」放在它后面。",
-      "en": "Clue: The pieces include the volitional 「来ようと」 and 「まいと」: the pattern 「〜ようと〜まいと」 (whether or not).\nOrder: The volitional 「来ようと」 comes first, then the same verb's negative 「来る ＋ まいと」 (the まい form of 「来る」 is 「来るまい」); the main-clause topic 「会議は」 comes after, before 「予定どおり始めます」: 来ようと → 来る → まいと → 会議は. The ★ is 「会議は」.\nTrap: Putting 「会議は」 right after 「部長が」. 「部長が来ようと来るまいと」 is one unit, and the main-clause topic 「会議は」 follows it."
+      "zh": "线索：选项里有意向形「来ようと」和「まいと」，是「〜ようと〜まいと」（不管……不……）。\n怎么排：先放意向形「来ようと」，再放同一动词的否定「来る＋まいと」（「来る」的まい形是「来るまい」）；不受影响的主句主题「会議は」放在后面，接「予定どおり始めます」。顺序：来ようと → 来る → まいと → 会議は，★ 是「会議は」。\n容易错：把否定放在前面（「来るまいと来ようと」）。这个句型习惯上先说肯定的意向形，再说「まい」。也不要把「会議は」放在「部長が」后面。「部長が来ようと来るまいと」是一个整体，主句的主题「会議は」放在它后面。",
+      "en": "Clue: The pieces include the volitional 「来ようと」 and 「まいと」: the pattern 「〜ようと〜まいと」 (whether or not).\nOrder: The volitional 「来ようと」 comes first, then the same verb's negative 「来る ＋ まいと」 (the まい form of 「来る」 is 「来るまい」); the main-clause topic 「会議は」 comes after, before 「予定どおり始めます」: 来ようと → 来る → まいと → 会議は. The ★ is 「会議は」.\nTrap: Putting the negative first (「来るまいと来ようと」). By convention the positive volitional comes first and 「まい」 second. Nor does 「会議は」 go right after 「部長が」. 「部長が来ようと来るまいと」 is one unit, and the main-clause topic 「会議は」 follows it."
     },
     "wrong": [
       null,

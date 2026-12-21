@@ -662,17 +662,18 @@
   },
   {
     "id": "n1-l77-018",
+    "rev": 2,
     "type": "narabe",
     "refs": [
       "lesson77#6"
     ],
     "difficulty": 2,
-    "stem": "休日に仕事のメールを確認してしまうのは、[_] [★] [_] [_]。",
+    "stem": "休日に仕事のメールを確認してしまうのは、何も [_] [★] [_] [_]。",
     "options": [
-      "何も",
-      "ことではない",
-      "限った",
-      "管理職に"
+      "管理職",
+      "ではない",
+      "こと",
+      "に限った"
     ],
     "order": [
       0,
@@ -686,8 +687,8 @@
       "en": "It's by no means only managers who end up checking work email on their days off."
     },
     "why": {
-      "zh": "线索：「限った」和「ことではない」能拼成句末的「に限ったことではない」，需要的「に」在「管理職に」里；「何も」放在否定前加强语气。\n怎么排：先拼「管理職に＋限った＋ことではない」（不只管理层才这样）；「何も〜ない」＝“并不是……”，「何も」放在最前面。顺序：何も → 管理職に → 限った → ことではない，★ 是「管理職に」。\n容易错：把「何も」当成宾语（“什么都”），放在「限った」前面。这里的「何も」是加强否定的副词，放在整个谓语前面。",
-      "en": "Clue: 「限った」 and 「ことではない」 make the sentence-final 「に限ったことではない」, and the needed 「に」 is in 「管理職に」; 「何も」 strengthens a negative.\nOrder: Build 「管理職に ＋ 限った ＋ ことではない」 (not only managers); 「何も〜ない」 means \"by no means\", so 「何も」 goes first: 何も → 管理職に → 限った → ことではない. The ★ is 「管理職に」.\nTrap: Treating 「何も」 as an object (\"anything\") and putting it before 「限った」. Here 「何も」 is an adverb that strengthens the negative and comes before the whole predicate."
+      "zh": "线索：题干的「何も」在这里是加强否定的副词，要和句尾的否定呼应；选项里有「に限った」「こと」「ではない」，想到句末的「名词＋に限ったことではない」。\n怎么排：「に限った」前面要接名词，只有「管理職」；「に限った」修饰「こと」，再接否定「ではない」结句。顺序：管理職 → に限った → こと → ではない，★ 是「に限った」。\n容易错：把「何も」当成宾语（“什么都”）。「何も〜に限ったことではない」＝“并不只是……才这样”。",
+      "en": "Clue: 「何も」 in the stem is an adverb that strengthens a negative, so it needs one at the end; the pieces 「に限った」, 「こと」 and 「ではない」 point to the sentence-final 「noun ＋ に限ったことではない」.\nOrder: 「に限った」 needs a noun before it, and 「管理職」 is the only one; 「に限った」 modifies 「こと」, and the negative 「ではない」 closes the sentence: 管理職 → に限った → こと → ではない. The ★ is 「に限った」.\nTrap: Reading 「何も」 as an object (\"anything\"). 「何も〜に限ったことではない」 means \"it is by no means only …\"."
     },
     "wrong": [
       null,

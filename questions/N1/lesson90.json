@@ -81,17 +81,18 @@
   },
   {
     "id": "n1-l90-003",
+    "rev": 2,
     "type": "narabe",
     "refs": [
       "lesson90#1"
     ],
     "difficulty": 2,
-    "stem": "部屋を [★] [_] [_] [_] 契約できない。",
+    "stem": "部屋を借りよう [★] [_] [_] [_] できない。",
     "options": [
-      "にも",
-      "いなくては",
       "保証人が",
-      "借りよう"
+      "契約",
+      "いなくては",
+      "にも"
     ],
     "order": [
       3,
@@ -105,8 +106,8 @@
       "en": "I want to rent a flat, but without a guarantor I can't sign the contract."
     },
     "why": {
-      "zh": "线索：选项里有「借りよう」和「にも」，句尾是否定「契約できない」，想到「〜ようにも〜ない」。\n怎么排：「部屋を」的动词是「借りよう」，先接「にも」组成「借りようにも」；后面说做不到的原因：「保証人が」是「いなくては」的主语，「いなくては」再连到「契約できない」。顺序：借りよう → にも → 保証人が → いなくては，★ 是「借りよう」。\n容易错：以为「ようにも」后面要紧跟同一个动词。也可以先说做不到的原因：「謝ろうにも、連絡先がわからない」。",
-      "en": "Clue: The pieces include 「借りよう」 and 「にも」, and the sentence ends in the negative 「契約できない」: think 「〜ようにも〜ない」.\nOrder: 「部屋を」 needs its verb 「借りよう」, which takes 「にも」 to make 「借りようにも」. Then the reason it can't happen: 「保証人が」 is the subject of 「いなくては」, which leads into 「契約できない」: 借りよう → にも → 保証人が → いなくては. The ★ is 「借りよう」.\nTrap: Thinking 「ようにも」 has to be followed straight away by the same verb. It can also be followed by the reason it's impossible: 「謝ろうにも、連絡先がわからない」."
+      "zh": "线索：空格前是意向形「借りよう」，选项里有「にも」，句尾是否定「できない」，想到「〜ようにも〜ない」。\n怎么排：「借りよう」后面先接「にも」，组成「借りようにも」；后面说做不到的原因：「保証人が」是「いなくては」的主语；「契約」接句尾的「できない」，组成「契約できない」。顺序：にも → 保証人が → いなくては → 契約，★ 是「にも」。\n容易错：以为「ようにも」后面要紧跟同一个动词。也可以先说做不到的原因：「謝ろうにも、連絡先がわからない」。",
+      "en": "Clue: Before the blanks is the volitional 「借りよう」, the pieces include 「にも」, and the sentence ends in the negative 「できない」: think 「〜ようにも〜ない」.\nOrder: 「借りよう」 takes 「にも」 first to make 「借りようにも」. Then the reason it can't happen: 「保証人が」 is the subject of 「いなくては」, and 「契約」 joins 「できない」 at the end to make 「契約できない」: にも → 保証人が → いなくては → 契約. The ★ is 「にも」.\nTrap: Thinking 「ようにも」 has to be followed straight away by the same verb. It can also be followed by the reason it's impossible: 「謝ろうにも、連絡先がわからない」."
     },
     "wrong": [
       null,
@@ -520,8 +521,8 @@
     "answer": 3,
     "full": "契約を打ち切られそうになった営業担当者は、土下座せんばかりの勢いで先方に頭を下げた。",
     "tr": {
-      "zh": "差点被终止合同的销售负责人，几乎要跪下来似的向对方低头道歉。",
-      "en": "Facing the loss of the contract, the sales rep bowed to the client as if about to get down on his knees."
+      "zh": "差点被终止合同的销售负责人，几乎要跪下来似的向对方深深低头恳求。",
+      "en": "Facing the loss of the contract, the sales rep bowed pleadingly to the client as if about to get down on his knees."
     },
     "why": {
       "zh": "线索：空格前是「する」动词的名词部分「土下座」，后面是「勢い」：低头的样子几乎像要下跪。\n规则：「んばかり」接ない形去掉ない；「する」在这里用文语形「せ」，所以是「土下座せんばかりの勢い」（几乎要下跪的架势）。",
