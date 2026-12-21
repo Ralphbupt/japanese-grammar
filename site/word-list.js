@@ -31,7 +31,7 @@
   var box = document.getElementById('wl');
   if (!box) return;
   var EN = box.getAttribute('data-en') === '1', lv = box.getAttribute('data-lv'), LV = lv.toUpperCase(), K = 'jp_quiz_v1';
-  var CH = +box.getAttribute('data-ch') || 200, BASE = box.getAttribute('data-base') || '/', DAY = 864e5, WIV = [1, 3, 7, 14, 30], PACES = [5, 10, 20, 30];
+  var CH = +box.getAttribute('data-ch') || 200, BASE = box.getAttribute('data-base') || '/', DAY = 864e5, WIV = [1, 3, 7, 14, 30], PACES = [5, 10, 20, 30, 50, 75, 100];
   function t(z, e) { return EN ? e : z; }
   // The page's two views (build.js WORD_VIEW_JS): 背单词, and 单词表 with ?tab=list. A session goes on behind the list.
   var VW = window.jpWordView || { list: function () { return false; }, go: function () {} };
@@ -114,7 +114,7 @@
     var all = c[0] + c[1] + c[2], due = dueList().length, wn = pace(), did = dayN(), fresh = Math.min(Math.max(0, wn - did), c[0]);
     var mins = Math.max(1, Math.round((due * 8 + fresh * 45) / 60)), gd = goalDays();
     var h = '<div class="wl-card">';
-    if (c[1] + c[2] === 0) h += '<p class="wl-intro">' + t('每天学几个新词：先看一遍，会的划掉，剩下的学完再测一次。学过的词会在 1、3、7、14、30 天后回来复习。', 'A few new words a day: look through them, cross out the ones you know, learn the rest, then recall them once. Each word comes back for review after 1, 3, 7, 14 and 30 days.') + '</p>';
+    if (c[1] + c[2] === 0) h += '<p class="wl-intro">' + t('每天学习新词，适时巩固旧词。系统会根据你的记忆表现，为你安排个性化的复习计划。', 'Learn new words each day and refresh the old ones at the right time. Your review plan adapts to how well you remember each word.') + '</p>';
     else h += '<div class="wl-prog" role="img" aria-label="' + t('进度', 'Progress') + '"><i style="width:' + (c[2] / all * 100).toFixed(1) + '%"></i><i style="width:' + (c[1] / all * 100).toFixed(1) + '%"></i></div>' +
       '<p class="wl-ps"><span><b>' + c[2] + '</b> ' + t('已掌握', 'learned') + '</span><span><b>' + c[1] + '</b> ' + t('在学', 'learning') + '</span><span><b>' + c[0] + '</b> ' + t('没学', 'not started') + '</span></p>';
     if (due + fresh > 0) {
@@ -127,7 +127,7 @@
     } else h += '<p class="wl-td">' + t(c[1] ? '这一级的词都学过了，今天没有到期的。' : '这一级的词都掌握了。', c[1] ? 'Every word of this level is started; nothing is due today.' : 'You know every word of this level.') + '</p>';
     if (c[0]) {
       var days = Math.ceil(c[0] / wn), need = gd > 1 ? Math.ceil(c[0] / (gd - 1)) : 0;
-      h += '<p class="wl-pace"><span>' + t('每天新词', 'New words a day') + '</span>' + PACES.map(function (n) { return '<button type="button" data-wn="' + n + '" aria-pressed="' + (n === wn) + '">' + n + '</button>'; }).join('') +
+      h += '<p class="wl-pace"><label for="wl-wn">' + t('每天新词', 'New words a day') + '</label><select id="wl-wn">' + PACES.map(function (n) { return '<option value="' + n + '"' + (n === wn ? ' selected' : '') + '>' + n + t(' 个', '') + '</option>'; }).join('') + '</select>' +
         '<span>' + t('照这样 ' + dateIn(days) + ' 学完', 'Done by ' + dateIn(days)) + (gd > 1 ? (days < gd ? t('，赶得上考试', ', in time for your exam') : t('；考前学完要每天 ' + need + ' 个', '; to finish before your exam: ' + need + ' a day')) : '') + '</span></p>';
     }
     top.innerHTML = h + '</div>';
@@ -306,8 +306,7 @@
   }
 
   box.addEventListener('click', function (e) {
-    var b = e.target.closest('button'), a = b && b.getAttribute('data-act'), wn = b && b.getAttribute('data-wn');
-    if (wn) { var s = ld(); s.prefs.wn = +wn; sv(s); ev('wl_pace', { n: +wn }); home(); return; }
+    var b = e.target.closest('button'), a = b && b.getAttribute('data-act');
     if (a) {
       if (a === 'go') start('today', dueList().slice(0, 80), freshList(Math.max(0, pace() - dayN())));
       else if (a === 'more') { R = null; start('more', dueList().slice(0, 80), freshList(pace())); }
@@ -328,6 +327,11 @@
     }
     var li = e.target.closest('.wl-ws li');
     if (li && !e.target.closest('.wl-d') && !e.target.closest('a')) rowOpen(li);
+  });
+  box.addEventListener('change', function (e) {
+    if (e.target.id !== 'wl-wn') return;
+    var s = ld(), n = +e.target.value; s.prefs.wn = n; sv(s); ev('wl_pace', { n: n }); home();
+    var x = document.getElementById('wl-wn'); if (x) x.focus();
   });
   document.addEventListener('keydown', function (e) {
     if (!R || VW.list() || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
