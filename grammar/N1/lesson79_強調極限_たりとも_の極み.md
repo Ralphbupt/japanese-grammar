@@ -90,7 +90,7 @@ Restrictions:
 | 一〜たりとも〜ない | 一日たりとも休まない | 最郑重，多带禁止、义务或决心 |
 
 > 「一人として」「誰一人として」常用来描述已发生的事实（「誰一人として反対しなかった」没有一个人反对）；「たりとも」更常和「〜てはならない」「〜わけにはいかない」这类禁止、决心一起出现。  
-> 考试中看到「一」＋量词＋（　　）＋否定，首选「たりとも」；如果前面不是「一」，就排除它。
+> 考试中看到「一」＋量词＋（　　）＋否定，首选「たりとも」；如果前面不是「一」，一般可以排除它（固定说法「何人（なんぴと）たりとも」除外）。
 :::
 :::en
 | Expression | Example | Difference |
@@ -100,7 +100,7 @@ Restrictions:
 | 一〜たりとも〜ない | 一日たりとも休まない | Weightiest; usually prohibition, obligation or resolve |
 
 > 「一人として」 and 「誰一人として」 usually describe what happened (「誰一人として反対しなかった」 not a single person objected); 「たりとも」 is more often paired with prohibitions or resolve like 「〜てはならない」 and 「〜わけにはいかない」.  
-> On the test, 「一」 + counter + （　　） + negative points to 「たりとも」; if what comes before isn't 「一」, rule it out.
+> On the test, 「一」 + counter + （　　） + negative points to 「たりとも」; if what comes before isn't 「一」, you can normally rule it out (except in the set phrase 「何人（なんぴと）たりとも」).
 :::
 
 ---
@@ -166,7 +166,7 @@ Restrictions:
 | さえ | 口语书面都可以 | 连……都；还有「さえ〜ば」条件用法（N3第40课） |
 | すら／ですら | 书面 | 连……都；没有条件用法，多为否定、负面 |
 | まで | 口语书面都可以 | 连……也（添加），常用于"做得过分"：「子どもにまで迷惑をかけた」 |
-| たりとも | 最郑重 | 只接「一」＋量词，后面必须否定 |
+| たりとも | 最郑重 | 接「一」＋量词（「何人たりとも」是例外），后面必须否定 |
 
 > 「さえ」和「すら」大多可以互换：「名前さえ書けない」＝「名前すら書けない」。但「〜さえあれば」「〜さえすれば」只能用「さえ」。  
 > 「まで」是"范围扩大到连这个都"，常带"太过分了"的语气，不一定是最基本的例子。
@@ -177,7 +177,7 @@ Restrictions:
 | さえ | speech and writing | even…; also the conditional 「さえ〜ば」 (N3 Lesson 40) |
 | すら／ですら | formal | even…; no conditional use; mostly negative or critical |
 | まで | speech and writing | even… (adding on), often "going too far": 「子どもにまで迷惑をかけた」 |
-| たりとも | weightiest | only after 「一」 + counter; must be negative |
+| たりとも | weightiest | after 「一」 + counter (「何人たりとも」 is the exception); must be negative |
 
 > 「さえ」 and 「すら」 are mostly interchangeable: 「名前さえ書けない」 = 「名前すら書けない」. But 「〜さえあれば」 and 「〜さえすれば」 only work with 「さえ」.  
 > 「まで」 extends the range "even as far as this", often with a "that's too much" tone, and needn't be the most basic case.
@@ -190,14 +190,14 @@ Restrictions:
 ### 接续||Conjugation
 :::zh
 - 名词 + にして（初めて／ようやく）
-- 名词A + にして + 名词B（でもある）
+- 名词A／な形容词词干 + にして + B（でもある）：「大胆にして繊細」（既大胆又细腻）
 - 一瞬・一夜・一日・一代 + にして
 
 ※ 书面语。三种用法形式相同，要靠前后文判断意思。
 :::
 :::en
 - Noun + にして (初めて / ようやく)
-- Noun A + にして + Noun B (でもある)
+- Noun A / na-adjective stem + にして + B (でもある): 「大胆にして繊細」 (bold yet delicate)
 - 一瞬, 一夜, 一日, 一代 + にして
 
 ※ Formal. The three uses look the same; context tells you which one it is.
@@ -307,8 +307,8 @@ Restrictions:
 :::zh
 1. 彼は30キロ**からある**荷物を、一人で軽々と運んでしまった。（足有三十公斤重的行李，他一个人轻轻松松就搬走了。）
 2. 祖父は子どものころ、片道10キロ**からある**道のりを歩いて学校に通っていたそうだ。（听说祖父小时候，每天要走单程足有十公里的路去上学。）
-3. 彼女は一着100万円**からする**着物を何着も持っている。（她有好几件一件就要一百万日元的和服。）
-4. 駅前の新築マンションは一戸1億円**からする**が、発売初日に完売した。（车站前的新建公寓一户就要一亿日元，却在开售第一天就卖光了。）
+3. 彼女は一着100万円**からする**着物を何着も持っている。（她有好几件和服，每件都要一百万日元以上。）
+4. 駅前の新築マンションは一戸1億円**からする**が、発売初日に完売した。（车站前的新建公寓一户至少要一亿日元，却在开售第一天就卖光了。）
 5. 決勝戦の会場には、5万人**からの**観客が詰めかけた。（决赛会场涌进了足有五万名观众。）
 :::
 :::en
@@ -502,14 +502,14 @@ Restrictions:
 ### 接续||Conjugation
 :::zh
 - いっさい + 动词否定形 ／ いっさい + 名词 + ない（「いっさい関係ない」「いっさい応じない」）
-- なんら + 动词否定形 ／ なんら + の + 名词 + も + ない（「なんらの根拠もない」）
+- なんら + 动词否定形 ／ なんら（の）+ 名词 + は／も／が + ない（多不加「の」：「なんら問題はない」；也说「なんらの根拠もない」）
 - なんら + か + の + 名词（「なんらかの対策」＝某种对策，这时是肯定）
 
 ※ 汉字写作「一切」「何ら」。「一切」作名词时也可以说「一切の責任を負う」（承担一切责任），这里是肯定，不算本条。
 :::
 :::en
 - いっさい + negative verb / いっさい + noun + ない (「いっさい関係ない」, 「いっさい応じない」)
-- なんら + negative verb / なんら + の + noun + も + ない (「なんらの根拠もない」)
+- なんら + negative verb / なんら（の） + noun + は／も／が + ない (usually without 「の」: 「なんら問題はない」; also 「なんらの根拠もない」)
 - なんら + か + の + noun (「なんらかの対策」 = some kind of measure — this one is affirmative)
 
 ※ The kanji are 「一切」 and 「何ら」. As a noun, 「一切」 can also be affirmative — 「一切の責任を負う」 (to take full responsibility) — which isn't this pattern.
@@ -583,7 +583,7 @@ Restrictions:
 :::zh
 - 名词 + だって（「子供だって」「私だって」）
 - 一 + 量词 + だって + 否定（「一度だって」「一日だって」「一人だって」）
-- 疑问词 + だって（「誰だって」「いつだって」「何だって」＝无论谁／什么时候都）
+- 疑问词 + だって（「誰だって」「いつだって」「何だって」＝无论谁／什么时候／什么都）
 
 ※ 是「でも」「さえ」的口语说法。
 :::

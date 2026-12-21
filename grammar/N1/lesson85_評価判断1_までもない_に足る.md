@@ -174,7 +174,7 @@ Restrictions:
 | にすぎない | 只不过是…… | 客观地评价程度低，多接名词（N2第61课） |
 
 > 「歩いて帰るしかない」= 只能走回去（无奈）；「歩いて帰るまでだ」= 大不了走回去（豁出去，不在乎）  
-> N1常考陷阱：「までもない」（不必）和「までだ」（就是了）只差一个「も」，意思完全不同。  
+> N1常考陷阱：「までもない」（不必）和「までだ」（就是了）外形相近（一个是「も＋ない」，一个是「だ」），意思完全不同。  
 > 「言うまでもない」= 不用说；「言ったまでだ」= 我只是说说而已。
 :::
 :::en
@@ -186,7 +186,7 @@ Restrictions:
 | にすぎない | merely… | An objective "it's no more than"; usually after a noun (N2 Lesson 61) |
 
 > 「歩いて帰るしかない」 = I have no choice but to walk (reluctant); 「歩いて帰るまでだ」 = then I'll just walk (unbothered)  
-> A favourite N1 trap: 「までもない」 (no need to) and 「までだ」 (then I'll just) differ by one 「も」 and mean completely different things.  
+> A favourite N1 trap: 「までもない」 (no need to) and 「までだ」 (then I'll just) look alike (one ends in 「も＋ない」, the other in 「だ」) but mean completely different things.  
 > 「言うまでもない」 = needless to say; 「言ったまでだ」 = I was only saying.
 :::
 

@@ -289,7 +289,7 @@ Restrictions:
 "别说A了，就连B也……"。A是程度更高、更难的事，B是更基本、更容易的事，连B都不行，A就更不用说了。带有说话人惊讶、不满或无奈的语气。
 
 限制：
-- 后项多为否定或负面的事：⭕「漢字はおろか、ひらがなも読めない」。用于正面的"连……都"也能见到（「国内はおろか海外にまで名が知られている」），但不如负面的用法常见。
+- 后项多为否定或负面的事：⭕「漢字はおろか、ひらがなも読めない」。用于正面的"连……都"也能见到（「国内はおろか海外にまで名が知られている」），这时方向相反：A是理所当然的，B才是更难得、更惊人的一项；不如负面的用法常见。
 - 后项不能是意志、命令、请求：❌「平日はおろか、週末も練習しなさい」（这里用「はもとより」）。
 - 后项一般要有「も／さえ／すら／まで」与之呼应。
 :::
@@ -297,7 +297,7 @@ Restrictions:
 "Not even B, let alone A". A is the bigger or harder thing, B the more basic one: if even B can't happen, A is out of the question. The speaker sounds surprised, dissatisfied or resigned.
 
 Restrictions:
-- The main clause is usually negative or undesirable: ⭕ 「漢字はおろか、ひらがなも読めない」. A positive "even…" use also occurs (「国内はおろか海外にまで名が知られている」), but it's less common than the negative one.
+- The main clause is usually negative or undesirable: ⭕ 「漢字はおろか、ひらがなも読めない」. A positive "even…" use also occurs (「国内はおろか海外にまで名が知られている」); there the scale is reversed — A is a given and B is the more remarkable item. It's less common than the negative use.
 - No volition, command or request in the main clause: ❌ 「平日はおろか、週末も練習しなさい」 (use 「はもとより」 here).
 - The main clause normally has 「も／さえ／すら／まで」 to answer it.
 :::
@@ -556,7 +556,7 @@ Restrictions:
 |------|------|------|
 | を限りに | 以A为限，此后不再 | 决定在某个时点结束，常带决心或惜别之情 |
 | をもって | 以A（为期限） | 最正式，用于公告、致辞（第90课） |
-| を最後に | 以A为最后一次 | 叙述过去：A之后再也没有发生 |
+| を最後に | 以A为最后一次 | 重点是"A是最后一次"；既可叙述过去（A之后再也没有发生），也可预告将来：「今大会を最後に引退する」 |
 | を機に | 以A为契机 | 以A为转折点开始新的事（N2第63课） |
 
 > 「本日をもって閉店いたします」= 正式公告，比「を限りに」更公事公办  
@@ -569,7 +569,7 @@ Restrictions:
 |------|------|------|
 | を限りに | as of A, no more | A decided cut-off point; often with resolve or a fond farewell |
 | をもって | as of A | Most formal; for notices and official speeches (Lesson 90) |
-| を最後に | with A as the last time | Narrates the past: after A, it never happened again |
+| を最後に | with A as the last time | Stresses that A is the last one; works for the past (it never happened again after A) and for plans: 「今大会を最後に引退する」 |
 | を機に | taking A as the occasion | A turning point for starting something new (N2 Lesson 63) |
 
 > 「本日をもって閉店いたします」= a formal notice, more official than 「を限りに」  
@@ -605,8 +605,8 @@ Restrictions:
 
 **答案**
 
-1. をおいて
-2. にとどまらず（「に限らず」也勉强可以，但被害"扩展到"更大范围，「にとどまらず」最自然）
+1. をおいて（「を除いて」也说得通，但只是中性的排除；要表达"非他莫属"的高度评价，用「をおいて」）
+2. にとどまらず（「に限らず」也勉强可以，「はおろか」也能说，但带"别说……，甚至……"的惊讶语气；客观叙述受害"扩展到"更大范围，「にとどまらず」最自然）
 3. はおろか
 4. を限りに（「をもって」也可以，更正式）
 5. ならではの
@@ -643,8 +643,8 @@ Restrictions:
 
 **Answers**
 
-1. をおいて
-2. にとどまらず (「に限らず」 is just about possible, but the damage is spreading into a wider range, so 「にとどまらず」 is the natural choice)
+1. をおいて (「を除いて」 is also possible, but it is only a neutral exclusion; for "he is the one and only", use 「をおいて」)
+2. にとどまらず (「に限らず」 is just about possible, and 「はおろか」 works too but adds a shocked "let alone… even…" tone; for a plain report of damage spreading into a wider range, 「にとどまらず」 is the natural choice)
 3. はおろか
 4. を限りに (「をもって」 also works and is more formal)
 5. ならではの

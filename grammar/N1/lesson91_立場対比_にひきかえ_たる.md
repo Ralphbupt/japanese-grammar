@@ -406,7 +406,7 @@ Restrictions:
 2. 彼女の透き通るような歌声は、美しい映像**と相まって**、観客を深い感動に包んだ。（她清澈透亮的歌声与优美的画面相得益彰，深深打动了观众。）
 3. 原材料価格の高騰に円安**も相まって**、食品の値上げが相次いでいる。（原材料价格暴涨，再加上日元贬值，食品接连涨价。）
 4. 恵まれた環境と本人のたゆまぬ努力**とが相まって**、彼の才能は大きく開花した。（优越的环境与本人不懈的努力相结合，他的才能得到了充分发挥。）
-5. 寝不足に緊張**も相まって**、本番では思うように声が出なかった。（睡眠不足再加上紧张，正式演出时声音怎么也发不出来。）
+5. 寝不足に緊張**も相まって**、本番では思うように声が出なかった。（睡眠不足再加上紧张，正式演出时没能像预想的那样发出声音。）
 :::
 :::en
 1. 三連休と好天**が相まって**、各地の行楽地は多くの人出でにぎわった。(With a three-day weekend and fine weather combined, holiday spots everywhere were packed with people.)
@@ -548,7 +548,7 @@ Restrictions:
 :::zh
 "处在……之中""在……（这样的）状况、立场下"。强调A是一种特殊的时代、环境或身份，B是在这种处境下的行为、态度或状况。
 
-- **にあって**：因为处在A中，所以B（顺接）：「経営者という立場にあって、軽率な発言は許されない」。
+- **にあって**：处在A这种状况、立场中，B。只交代处境，本身不表示原因；前后可以是顺接（「経営者という立場にあって、軽率な発言は許されない」），也可以是逆接（例句2）。
 - **にあっても**：虽然处在A中，仍然B（逆接）：「どんな逆境にあっても、彼は希望を捨てなかった」。
 
 限制：
@@ -559,7 +559,7 @@ Restrictions:
 :::en
 "In…" or "being in (such) a situation or position…". It stresses that A is a special era, environment or status, and B is how someone acts, thinks or fares in it.
 
-- **にあって**: being in A, B follows (consequential): 「経営者という立場にあって、軽率な発言は許されない」.
+- **にあって**: in situation or position A, B. It only sets the scene and doesn't itself give a cause; B may be what you'd expect (「経営者という立場にあって、軽率な発言は許されない」) or the opposite (example 2).
 - **にあっても**: even in A, still B (concessive): 「どんな逆境にあっても、彼は希望を捨てなかった」.
 
 Restrictions:
@@ -640,7 +640,7 @@ Restrictions:
 3. たるもの
 4. じゃあるまいし
 5. 相まって（「AとBが相まって」）
-6. に則って（「国際法に則り」也可以）
+6. に則って（「国際法に則り」也可以。单看这一句「に基づいて」也成立，但第7题只能用「に基づいて」，所以这里选「に則って」）
 7. に基づいて（调查结果是"依据"，不是"规范"，不能用に則って）
 8. くせに（"自己什么都不做"是事实，用くせに；じゃあるまいし的前项必须是不符合事实的事）
 9. にぎやかだった去年の祭りにひきかえ、今年は閑散としていた。
@@ -678,7 +678,7 @@ Restrictions:
 3. たるもの
 4. じゃあるまいし
 5. 相まって (「AとBが相まって」)
-6. に則って (「国際法に則り」 also works)
+6. に則って (「国際法に則り」 also works. On its own this sentence would take 「に基づいて」 too, but question 7 accepts only 「に基づいて」, so 「に則って」 goes here)
 7. に基づいて (survey results are grounds, not a norm, so に則って doesn't fit)
 8. くせに ("he does nothing himself" is a fact, so くせに; what comes before じゃあるまいし has to be untrue)
 9. にぎやかだった去年の祭りにひきかえ、今年は閑散としていた。

@@ -116,6 +116,7 @@ Restrictions:
 ### 接续||Conjugation
 :::zh
 - 动词て形 + しかるべきだ（多为被动「〜されてしかるべきだ」）
+- い形容词て形（〜くて）+ しかるべきだ（「給料はもっと高くてしかるべきだ」）
 - な形容词／名词 + であってしかるべきだ
 - しかるべき + 名词（相应的、适当的）
 
@@ -123,6 +124,7 @@ Restrictions:
 :::
 :::en
 - Verb te-form + しかるべきだ (often passive: 「〜されてしかるべきだ」)
+- I-adjective te-form (〜くて) + しかるべきだ (「給料はもっと高くてしかるべきだ」)
 - Na-adjective / noun + であってしかるべきだ
 - しかるべき + noun (appropriate, proper)
 
@@ -393,14 +395,14 @@ Restrictions:
 2. 今から急げば、最終電車に間に合わ**ないものでもない**。（现在赶紧走的话，也不是赶不上末班车。）
 3. 三日もあれば、一人で仕上げられ**ないものでもない**。（要是有三天时间，一个人也不是做不完。）
 4. 彼の言い分も分から**ないでもない**が、やり方があまりにも強引だ。（他的说法也不是不能理解，但做法实在太蛮横了。）
-5. 最近、彼女の態度が少し冷たくなった気がし**ないでもない**。（最近总觉得她的态度好像有点冷淡了。）
+5. 最近、彼女の態度が少し冷たくなった気がし**ないでもない**。（最近多少有点觉得，她的态度好像变冷淡了。）
 :::
 :::en
 1. 条件次第では、その仕事を引き受け**ないものでもない**。(Depending on the terms, it's not that I wouldn't take the job.)
 2. 今から急げば、最終電車に間に合わ**ないものでもない**。(If we hurry now, we might just make the last train.)
 3. 三日もあれば、一人で仕上げられ**ないものでもない**。(Given three days, it's not impossible to finish it on my own.)
 4. 彼の言い分も分から**ないでもない**が、やり方があまりにも強引だ。(I can see his point to some extent, but the way he goes about it is far too pushy.)
-5. 最近、彼女の態度が少し冷たくなった気がし**ないでもない**。(I can't help feeling she's been a little cold lately.)
+5. 最近、彼女の態度が少し冷たくなった気がし**ないでもない**。(I do have a slight feeling that she's been a little cold lately.)
 :::
 
 ### 辨析||Comparison
@@ -537,7 +539,7 @@ Restrictions:
 **答案**
 
 1. べくもない（「知るべくもない」是固定搭配）
-2. てしかるべきだ（评论国家理应做的事，暗含"现在做得不够"）
+2. てしかるべきだ（评论国家理应做的事，暗含"现在做得不够"；「しないではすまない」也说得通，意思变成"不这样做就交代不了"）
 3. でなくてなんだろう（「これが奇跡でなくてなんだろう」）
 4. ないではすまない（外部要求：不受处分就交代不了；「処分を受けてしかるべきだ」也成立，意思是"理应受处分"）
 5. ないものでもない（前面有条件「〜ば」，消极的肯定；「ないでもない」「ないことはない」也可以）
@@ -575,7 +577,7 @@ Restrictions:
 **Answers**
 
 1. べくもない (「知るべくもない」 is a set phrase)
-2. てしかるべきだ (comments on what the state ought to do, implying it isn't doing enough)
+2. てしかるべきだ (comments on what the state ought to do, implying it isn't doing enough; 「しないではすまない」 is also possible, but then it means "it can't get away without doing so")
 3. でなくてなんだろう (「これが奇跡でなくてなんだろう」)
 4. ないではすまない (outside pressure: there's no getting away without being disciplined; 「処分を受けてしかるべきだ」, "ought by rights to be disciplined", also works)
 5. ないものでもない (after the condition 「〜ば」, a guarded yes; 「ないでもない」 and 「ないことはない」 also work)

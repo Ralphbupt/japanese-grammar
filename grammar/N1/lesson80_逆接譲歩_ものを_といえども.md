@@ -15,7 +15,7 @@ This lesson covers N1 patterns for concession and contrast. N3 and N2 already ta
 | 抱え込む | かかえこむ | 独自承担；（把问题）憋在心里（他动词）——原义是抱住，多指一个人扛着烦恼、工作而不求助；「悩みを抱え込む」独自憋着烦恼；「仕事を抱え込む」把工作都揽在自己身上//(v, trans.) to take on alone; to keep (a problem) to oneself — literally "to hug tightly"; carrying worries or work alone without asking for help; 「悩みを抱え込む」 to bottle up one's worries; 「仕事を抱え込む」 to take on too much work |
 | 言い訳 | いいわけ | 借口；辩解（名、可作动词）——为自己的过失找理由，多带贬义；「言い訳をする」找借口；「言い訳にならない」不能成为借口//(n, suru-verb) excuse — explaining away one's own fault, usually critical; 「言い訳をする」 to make excuses; 「言い訳にならない」 that's no excuse |
 | 聞く耳を持たない | きくみみをもたない | 听不进去；根本不听（惯用语）——对别人的意见、忠告置之不理；「忠告に聞く耳を持たない」对忠告充耳不闻//(idiom) to refuse to listen — ignoring other people's opinions or advice; 「忠告に聞く耳を持たない」 to turn a deaf ear to advice |
-| 公金 | こうきん | 公款（名）——国家、地方政府或团体的钱；「公金を横領する」挪用公款；「公金の使い道」公款的用途//(n) public funds — money belonging to the state, a local government or an organisation; 「公金を横領する」 to embezzle public funds; 「公金の使い道」 how public money is spent |
+| 公金 | こうきん | 公款（名）——国家、地方政府或团体的钱；「公金を横領する」侵吞公款；「公金の使い道」公款的用途//(n) public funds — money belonging to the state, a local government or an organisation; 「公金を横領する」 to embezzle public funds; 「公金の使い道」 how public money is spent |
 | 尊重 | そんちょう | 尊重（名、可作动词）——尊重人、意见、权利；「意見を尊重する」尊重意见；「人権の尊重」尊重人权//(n, suru-verb) respect; regard — for a person, an opinion or a right; 「意見を尊重する」 to respect someone's view; 「人権の尊重」 respect for human rights |
 | 汗ばむ | あせばむ | 微微出汗（自动词）——热得皮肤有点潮湿，还没到大汗淋漓；「汗ばむ陽気」让人微微出汗的天气；「額が汗ばむ」额头冒汗//(v, intrans.) to be slightly sweaty — warm enough for the skin to feel damp, short of pouring sweat; 「汗ばむ陽気」 weather warm enough to make you sweat; 「額が汗ばむ」 one's forehead gets damp |
 | 陽気 | ようき | 天气；时令（名）——作名词时指天气、气候；作な形容词时是"开朗、快活"；「春らしい陽気」很有春天气息的天气；「陽気な性格」开朗的性格//(n) weather; the season's warmth — as a noun it means the weather; as a na-adjective, "cheerful"; 「春らしい陽気」 lovely spring weather; 「陽気な性格」 a cheerful nature |
@@ -97,7 +97,7 @@ Restrictions:
 > 「ものを」和「ものの」只差一个字，考试最爱放在一起：  
 > 「免許は取ったものの、運転する機会がない」（虽然拿了驾照，却没机会开车）——中性陈述，用「ものの」。  
 > 「早く免許を取ればよかったものを、ぐずぐずしていた」（早点考驾照就好了，却一直拖着）——带遗憾和责备，用「ものを」。  
-> 前项出现「〜ば（いい／よかった）」「せっかく」时，基本就是「ものを」。
+> 前项是「〜ば（いい／よかった）」时，基本就是「ものを」。「せっかく」不能作为判断依据，它也常和「のに」「ものの」连用，要看后项有没有遗憾、责备。
 :::
 :::en
 | Expression | Meaning | Tone |
@@ -109,7 +109,7 @@ Restrictions:
 > 「ものを」 and 「ものの」 differ by one kana, and the test loves to pair them:  
 > 「免許は取ったものの、運転する機会がない」 (I got my licence, but I never get to drive) — a neutral statement, so 「ものの」.  
 > 「早く免許を取ればよかったものを、ぐずぐずしていた」 (I should have got my licence early, but I kept putting it off) — regret and reproach, so 「ものを」.  
-> If the first half has 「〜ば（いい／よかった）」 or 「せっかく」, it's almost always 「ものを」.
+> If the first half has 「〜ば（いい／よかった）」, it's almost always 「ものを」. 「せっかく」 is no proof: it often goes with 「のに」 and 「ものの」 too, so check whether the sentence carries regret or reproach.
 :::
 
 ---
@@ -219,7 +219,7 @@ Restrictions:
 
 限制：
 - 逆接用法的前项必须是"本来会/本该如此"的情况，不能是单纯的事实对比：❌「兄は背が高いところを、弟は低い」→ ⭕「兄は背が高いが、弟は低い」。
-- 「〜ところを見る／見られる／見つかる」中的「ところ」是"场面、正在……的时候"，不是逆接：「彼が店から出てくるところを見た」（看见他从店里出来）。
+- 「〜ところを見る／見られる／見つかる」中的「ところ」是"场面、正在……的时候"，不是逆接：「彼が店から出てくるところを見た」（看见他从店里出来）。「危ないところを助けてもらった」（危急关头被人救了）也属于这一类。
 :::
 :::en
 - **Polite use**: "when you are (busy / resting…)". The other person is in an inconvenient situation yet does something for you; thanks or an apology follows.
@@ -227,7 +227,7 @@ Restrictions:
 
 Restrictions:
 - In the contrast use, the first part must be what would or should normally happen, not a simple factual contrast: ❌ 「兄は背が高いところを、弟は低い」 → ⭕ 「兄は背が高いが、弟は低い」.
-- In 「〜ところを見る／見られる／見つかる」, 「ところ」 means "the scene, the moment of doing", with no contrast: 「彼が店から出てくるところを見た」 (I saw him coming out of the shop).
+- In 「〜ところを見る／見られる／見つかる」, 「ところ」 means "the scene, the moment of doing", with no contrast: 「彼が店から出てくるところを見た」 (I saw him coming out of the shop). 「危ないところを助けてもらった」 (someone rescued me at a dangerous moment) belongs here too.
 :::
 
 ### 例句||Example Sentences
@@ -452,7 +452,7 @@ Restrictions:
 
 限制：
 - 后项表示不受影响的事：决心、主张、不变的事实、「関係ない」「自由だ」「構わない」等；❌ 后项是被前项改变的结果：「雨が降ろうと、試合は中止になった」→ ⭕「雨が降ったので、試合は中止になった」。
-- 用于假设或一般情况；不能用来叙述过去某一次已经发生的具体事实：❌「昨日は雨が降ろうと出かけた」→ ⭕「昨日は雨が降っていたのに出かけた」。
+- 用于假设或一般情况；前项不能是已经确定的某一次具体事实：❌「昨日は雨が降ろうと出かけた」→ ⭕「昨日は雨が降っていたのに出かけた」。前面有「何を」「いくら」等时，后项可以是过去：「何を言おうと、彼は聞かなかった」。
 - 「（よ）うと」比「（よ）うが」稍书面，意思相同。
 :::
 :::en
@@ -460,7 +460,7 @@ Restrictions:
 
 Restrictions:
 - The second part is unaffected: a resolution, a claim, an unchanging fact, 「関係ない」, 「自由だ」, 「構わない」…; ❌ not a result that the first part changed: 「雨が降ろうと、試合は中止になった」 → ⭕ 「雨が降ったので、試合は中止になった」.
-- For hypothetical or general cases; it can't report a single past event that actually happened: ❌ 「昨日は雨が降ろうと出かけた」 → ⭕ 「昨日は雨が降っていたのに出かけた」.
+- For hypothetical or general cases; the first part can't be a single event known to have happened: ❌ 「昨日は雨が降ろうと出かけた」 → ⭕ 「昨日は雨が降っていたのに出かけた」. With 「何を」, 「いくら」 and the like, the second part can be past: 「何を言おうと、彼は聞かなかった」.
 - 「（よ）うと」 is slightly more formal than 「（よ）うが」; the meaning is the same.
 :::
 
@@ -591,7 +591,7 @@ Restrictions:
 ### 接续||Conjugation
 :::zh
 - 动词・い形容词普通形 + かというと／かといえば
-- な形容词词干・名词（+ だ）+ かというと／かといえば
+- な形容词词干・名词 + かというと／かといえば（不加「だ」：❌「賛成だかというと」→ ⭕「賛成かというと」）
 - 疑问词 + 〜かというと（なぜかというと・どうしてかというと）
 
 ※ 后项多为「そうでもない」「そうとは限らない」「必ずしも〜ない」「そうではない」；也常说成「〜かというと、そうでもない」整块使用。  
@@ -599,7 +599,7 @@ Restrictions:
 :::
 :::en
 - Verb / i-adjective plain form + かというと／かといえば
-- na-adjective stem / noun (+ だ) + かというと／かといえば
+- na-adjective stem / noun + かというと／かといえば (no 「だ」: ❌ 「賛成だかというと」 → ⭕ 「賛成かというと」)
 - Question word + 〜かというと (なぜかというと, どうしてかというと)
 
 ※ The second half is usually 「そうでもない」, 「そうとは限らない」, 「必ずしも〜ない」 or 「そうではない」; 「〜かというと、そうでもない」 is often used as one block.  
@@ -610,7 +610,7 @@ Restrictions:
 :::zh
 - **否定一般推论**：先提出一个由前文自然推出的想法"那么是不是就……呢"，再加以否定："要说是不是……，其实也不尽然"。常接在「〜からといって」类的上文之后：「値段が高い。では品質がいいかというと、そうでもない」。
 - **疑问词＋かというと**："要说为什么……，那是因为……"，用来引出解释，后面多以「〜からだ」「〜のだ」收尾：「なぜかというと、締め切りが早まったからだ」。
-- **AかというとB**（二选一）："要说是A还是……的话，倒是B"：「好きかというと、むしろ苦手なほうだ」。
+- **AかというとB**（二选一）："要说是A还是……的话，倒是B"：「好きかというと、むしろ苦手なほうだ」。固定说法「どちらかというと／どちらかといえば」（要说是哪一边的话，算是……）后面不需要否定：「どちらかというと、朝型だ」。
 
 限制：
 - 前项是说话人设想别人会推出的结论，后项是说话人的判断，不接命令、请求。
@@ -619,7 +619,7 @@ Restrictions:
 :::en
 - **Denying the obvious inference**: raises the conclusion one would naturally draw — "so is it …?" — then rejects it: "not really". Often follows something like a 「〜からといって」 setup: 「値段が高い。では品質がいいかというと、そうでもない」.
 - **Question word + かというと**: "as for why …, it's because …", introducing an explanation that usually ends in 「〜からだ」 or 「〜のだ」: 「なぜかというと、締め切りが早まったからだ」.
-- **AかというとB** (which of two): "if you ask whether it's A — actually it's more B": 「好きかというと、むしろ苦手なほうだ」.
+- **AかというとB** (which of two): "if you ask whether it's A — actually it's more B": 「好きかというと、むしろ苦手なほうだ」. The set phrase 「どちらかというと／どちらかといえば」 ("if anything, …") needs no negative after it: 「どちらかというと、朝型だ」.
 
 Restrictions:
 - The first part is a conclusion the speaker expects others to draw; the second is the speaker's judgement — no orders or requests.
@@ -707,13 +707,13 @@ Restrictions:
 ### 例句||Example Sentences
 :::zh
 1. 会議で意見を言い**はした**が、結局誰にも取り上げてもらえなかった。（会上意见是提了，可最后谁都没有采纳。）
-2. 謝罪の言葉を口にし**はする**ものの、彼の態度からは反省の色がまったく見えない。（道歉的话嘴上是说了，但从他的态度上完全看不出反省。）
+2. 謝り**はする**ものの、彼の態度からは反省の色がまったく見えない。（他道歉是道歉，但从态度上完全看不出反省。）
 3. 少しくらい遅れたって、先生は怒り**はしない**よ。安心して。（就算晚一点，老师也不会生气的。放心吧。）
 4. 一度失った信頼は、謝ったところで簡単に戻り**はしない**。（一旦失去的信任，就算道歉也不会轻易回来。）
 :::
 :::en
 1. 会議で意見を言い**はした**が、結局誰にも取り上げてもらえなかった。(I did speak up at the meeting, but in the end nobody took up what I said.)
-2. 謝罪の言葉を口にし**はする**ものの、彼の態度からは反省の色がまったく見えない。(He says the words of apology, but nothing in his manner shows any remorse.)
+2. 謝り**はする**ものの、彼の態度からは反省の色がまったく見えない。(He does apologise, but nothing in his manner shows any remorse.)
 3. 少しくらい遅れたって、先生は怒り**はしない**よ。安心して。(The teacher won't get angry if you're a little late. Don't worry.)
 4. 一度失った信頼は、謝ったところで簡単に戻り**はしない**。(Trust once lost doesn't come back easily, however much you apologise.)
 :::
@@ -749,15 +749,15 @@ Restrictions:
 ### 接续||Conjugation
 :::zh
 - 动词・い形容词普通形 + かと思いきや
-- な形容词词干・名词（+ だ）+ かと思いきや
-- 也可省略「か」：「〜と思いきや」
+- な形容词词干・名词 + かと思いきや（不加「だ」：❌「雨だかと思いきや」→ ⭕「雨かと思いきや」）
+- 也可省略「か」：「〜と思いきや」，这时名词、な形容词后可以加「だ」（「雨だと思いきや」）
 
 ※ 「思いきや」是文语「思ひきや」（谁知道……）的残留，现代用作固定说法，多见于随笔、报道、评论。
 :::
 :::en
 - Verb / i-adjective plain form + かと思いきや
-- na-adjective stem / noun (+ だ) + かと思いきや
-- 「か」 can be dropped: 「〜と思いきや」
+- na-adjective stem / noun + かと思いきや (no 「だ」: ❌ 「雨だかと思いきや」 → ⭕ 「雨かと思いきや」)
+- 「か」 can be dropped: 「〜と思いきや」; then a noun or na-adjective can take 「だ」 (「雨だと思いきや」)
 
 ※ 「思いきや」 is left over from classical 「思ひきや」 ("who would have thought…"); today it is a set phrase, common in essays, reports and commentary.
 :::
@@ -848,7 +848,7 @@ Restrictions:
 **答案**
 
 1. ものを（前面有「〜ば」，后面是责备）
-2. といえども
+2. といえども（口语里「にしたって」也能说；"地位高也不例外"＋义务，书面用「といえども」）
 3. ところを
 4. ながらも（「ものの」也说得通；「狭いながらも＋好的评价」最自然）
 5. とはいうものの（「ものの」也可以；都是中性的转折）
@@ -886,7 +886,7 @@ Restrictions:
 **Answers**
 
 1. ものを (the first half has 「〜ば」 and the sentence is a reproach)
-2. といえども
+2. といえども (「にしたって」 is possible in casual speech; for "even someone of high rank is no exception" + obligation in written style, use 「といえども」)
 3. ところを
 4. ながらも (「ものの」 also works; 「狭いながらも」 + a positive verdict is the most natural)
 5. とはいうものの (「ものの」 also works; both are a neutral contrast)

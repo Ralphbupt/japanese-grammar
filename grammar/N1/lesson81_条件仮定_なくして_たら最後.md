@@ -348,6 +348,7 @@ Restrictions:
 ### 接续||Conjugation
 :::zh
 - 动词普通形（辞书形・ない形・ている形）+ ようでは
+- い形容词普通形 + ようでは（こんなに弱いようでは）
 - 名词の／な形容词な + ようでは（こんな成績のようでは）
 - 口语中常说「〜ようじゃ」
 
@@ -355,6 +356,7 @@ Restrictions:
 :::
 :::en
 - Verb plain form (dictionary, nai- or te-iru form) + ようでは
+- I-adjective plain form + ようでは (こんなに弱いようでは)
 - Noun + の / na-adjective + な + ようでは (こんな成績のようでは)
 - In speech, often 「〜ようじゃ」
 
@@ -481,7 +483,7 @@ Restrictions:
 
 > 「謝らないまでも、説明くらいはしてほしい」= 不道歉也行，至少解释一下（退而求其次）  
 > 「わざわざ謝るまでもない」= 用不着特意道歉（没必要）  
-> 两者只差一个「ない」，是N1常见的干扰项：看后项有没有「せめて」「くらいは」，有就是「ないまでも」。
+> 两者只是「ない」的位置不同（謝ら**ない**までも／謝るまでも**ない**），是N1常见的干扰项：看后项有没有「せめて」「くらいは」，有就是「ないまでも」。
 :::
 :::en
 | Expression | Meaning | Difference |
@@ -492,7 +494,7 @@ Restrictions:
 
 > 「謝らないまでも、説明くらいはしてほしい」= no need to apologise, but at least explain (settling for less)  
 > 「わざわざ謝るまでもない」= there's no need to go out of your way to apologise (unnecessary)  
-> They differ by a single 「ない」, a common N1 distractor: if the main clause has 「せめて」 or 「くらいは」, it's 「ないまでも」.
+> They differ only in where the 「ない」 sits (謝ら**ない**までも / 謝るまでも**ない**), a common N1 distractor: if the main clause has 「せめて」 or 「くらいは」, it's 「ないまでも」.
 :::
 
 ---
@@ -626,7 +628,7 @@ Restrictions:
 | 表达 | 接续 | 区别 |
 |------|------|------|
 | てこそ | 动词て形 | 条件："只有做了A，B才成立"，说道理、评价 |
-| ばこそ | 动词仮定形 | 原因："正是因为A（这一事实）才B"，书面，常「〜ばこそ〜のだ」（N2第60课） |
+| ばこそ | ば形（动词；形容词、名词用ければ／であれば） | 原因："正是因为A（这一事实）才B"，书面，常「〜ばこそ〜のだ」（N2第60课） |
 | からこそ | 普通形 | 原因："正因为A才B"，口语书面都用（N3第55课） |
 
 > 「厳しく叱られてこそ、人は成長する」= 只有被严厉批评过，人才会成长（条件，一般道理）  
@@ -638,7 +640,7 @@ Restrictions:
 | Expression | Attaches to | Difference |
 |------|------|------|
 | てこそ | verb te-form | Condition: "only by doing A does B hold"; states a principle or evaluation |
-| ばこそ | verb conditional form | Reason: "precisely because of (the fact) A, B"; formal, often 「〜ばこそ〜のだ」 (N2 Lesson 60) |
+| ばこそ | ba-form (verbs; ければ / であれば for adjectives and nouns) | Reason: "precisely because of (the fact) A, B"; formal, often 「〜ばこそ〜のだ」 (N2 Lesson 60) |
 | からこそ | plain form | Reason: "precisely because A, B"; spoken and written (N3 Lesson 55) |
 
 > 「厳しく叱られてこそ、人は成長する」= people only grow when they've been told off sternly (a condition, a general truth)  
@@ -706,7 +708,7 @@ Restrictions:
 | たら最後 | 一旦……就完了 | 强调一旦发生就无法挽回，后项是必然、持续的结果（本课第4点） |
 
 > 「子どもがけがでもしたら大変だ」= 万一孩子受伤可就糟了（担心）  
-> 「あの部長に口答えしようものなら、ただでは済まない」= 要是敢顶嘴，绝不会善罢甘休（警告一个行为）  
+> 「あの部長に口答えしようものなら、ただでは済まない」= 要是敢跟那位部长顶嘴，肯定没有好果子吃（警告一个行为）  
 > 「あの人は一度怒ったら最後、手がつけられない」= 一旦发火就没法收拾（必然的结果）  
 > 「でもしたら」接ます形，「ようものなら」接意志形，形式上很好区分。
 :::

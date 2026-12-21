@@ -293,7 +293,7 @@ Restrictions:
 |------|------|------|
 | 〜つ〜つ | 时而……时而……；互相…… | 固定说法，相反动作交替反复，书面 |
 | 〜たり〜たり | 又……又……；时而……时而…… | 可自由组合，口语书面都用（N5第7课） |
-| 〜つつ（も） | 虽然……却…… | 只有一个「つつ」，表逆接（N2第59课） |
+| 〜つつ（も） | 虽然……却……；一边……一边…… | 只有一个「つつ」，表逆接；不带「も」时也可表同时进行（N2第59课） |
 | 〜つつある | 正在逐渐…… | 变化正在进行（N3第42课） |
 
 > 「廊下を行きつ戻りつする」= 「廊下を行ったり来たりする」（意思相同，前者更书面）  
@@ -305,7 +305,7 @@ Restrictions:
 |------|------|------|
 | 〜つ〜つ | back and forth; to each other | fixed phrases; opposite actions alternating; written |
 | 〜たり〜たり | doing things like… and… | combine freely; spoken and written (N5 Lesson 7) |
-| 〜つつ（も） | although… | a single 「つつ」; concessive (N2 Lesson 59) |
+| 〜つつ（も） | although…; while… | a single 「つつ」; concessive, or, without 「も」, two actions at once (N2 Lesson 59) |
 | 〜つつある | gradually… | a change in progress (N3 Lesson 42) |
 
 > 「廊下を行きつ戻りつする」= 「廊下を行ったり来たりする」 (same meaning; the first is more literary)  
@@ -322,6 +322,7 @@ Restrictions:
 - 名词 + なりに／なりの + 名词
 - イ形容词普通形 + なりに／なりの
 - ナ形容词词干 + なりに／なりの（「下手なりに」）
+- 动词普通形（多为ない形、た形）+ なりに／なりの（「分からないなりに考える」「努力したなりの成果」）
 
 ※ 常见说法：「私なりに」「自分なりに」「それなりに」「子どもなりに」「AにはAなりの〜」。「なりに」修饰动词、形容词，「なりの」修饰名词。
 :::
@@ -329,6 +330,7 @@ Restrictions:
 - Noun + なりに / なりの + noun
 - i-adjective plain form + なりに / なりの
 - na-adjective stem + なりに / なりの (「下手なりに」)
+- Verb plain form (mostly nai-form or ta-form) + なりに / なりの (「分からないなりに考える」, 「努力したなりの成果」)
 
 ※ Common forms: 「私なりに」, 「自分なりに」, 「それなりに」, 「子どもなりに」, 「AにはAなりの〜」. 「なりに」 modifies verbs and adjectives, 「なりの」 modifies nouns.
 :::

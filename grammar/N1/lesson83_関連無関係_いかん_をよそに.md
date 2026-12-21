@@ -28,7 +28,7 @@ This lesson covers what something depends on, what it follows, and what it ignor
 | 不祥事 | ふしょうじ | 丑闻；不光彩的事件（名）；「相次ぐ不祥事」接连不断的丑闻//(n) scandal; misconduct; 「相次ぐ不祥事」 a string of scandals |
 | 存続 | そんぞく | 存续；继续存在（名、可作动词）——组织、制度等能否继续存在下去；「会社の存続」公司的存亡；「存続が危ぶまれる」存续令人担忧//(n, suru-verb) survival; continued existence — of an organisation or system; 「会社の存続」 the survival of the company; 「存続が危ぶまれる」 its future is in doubt |
 | 沽券 | こけん | 体面；身价（名）——几乎只用于「沽券にかかわる」，指有损体面、自尊；「沽券にかかわる」有失身份//(n) dignity; standing — used almost only in 「沽券にかかわる」, beneath one's dignity |
-| 合否 | ごうひ | 合格与否（名）——考试、审查的结果；「合否を判定する」判定是否合格；「合否の通知」录取通知//(n) pass or fail; the result of an exam or screening — 「合否を判定する」 to decide who passes; 「合否の通知」 notice of the results |
+| 合否 | ごうひ | 合格与否（名）——考试、审查的结果；「合否を判定する」判定是否合格；「合否の通知」是否合格的结果通知//(n) pass or fail; the result of an exam or screening — 「合否を判定する」 to decide who passes; 「合否の通知」 notice of the results |
 
 ---
 
@@ -37,14 +37,14 @@ This lesson covers what something depends on, what it follows, and what it ignor
 ### 接续||Conjugation
 :::zh
 - 名词（の）+ いかんで／いかんによって
-- 名词（の）+ いかんによっては
+- 名词（の）+ いかんによっては（也说「いかんでは」，意思相同）
 - 名词（の）+ いかんだ／いかんにかかっている
 
 ※ 「いかん」写作汉字是「如何」，意思是"怎么样"。前面多直接接名词（「結果いかんで」），也可以加「の」（「結果のいかんによって」）。
 :::
 :::en
 - Noun (の) + いかんで / いかんによって
-- Noun (の) + いかんによっては
+- Noun (の) + いかんによっては (also 「いかんでは」, same meaning)
 - Noun (の) + いかんだ / いかんにかかっている
 
 ※ 「いかん」 is the kanji 「如何」, "how (it turns out)". It usually follows the noun directly (「結果いかんで」), but 「の」 can be added (「結果のいかんによって」).
@@ -56,7 +56,7 @@ This lesson covers what something depends on, what it follows, and what it ignor
 - **いかんによっては**："根据……的情况，有时（甚至）……"。只举出其中一种可能的情况，后项多是严重的、不希望发生的事。
 
 限制：
-- 前面的名词必须是内容会变化、有好有坏的东西：結果、成績、対応、出方、努力、交渉、内容、天候等。❌「社長いかんで決まる」（人本身不会"怎么样"）→ ⭕「社長の判断いかんで決まる」。
+- 前面的名词必须是内容会变化、有好有坏的东西：結果、成績、対応、出方、努力、交渉、内容、天候等。△「社長いかんで決まる」（直接接人的说法较少，一般要点明是人的什么）→ ⭕「社長の判断いかんで決まる」。
 - 「いかんで」的后项多是「決まる」「変わる」「左右される」这类"由此决定"的说法；「いかんによっては」的后项是一个具体的可能（「〜こともある」「〜可能性もある」「〜も辞さない」）。
 - 书面语，用于公告、新闻、正式发言，日常会话用「次第」「によって」。
 :::
@@ -65,7 +65,7 @@ This lesson covers what something depends on, what it follows, and what it ignor
 - **いかんによっては**: "depending on…, (it may even be that)…". It picks out one possible outcome, usually a serious or unwelcome one.
 
 Restrictions:
-- The noun has to be something whose content can vary, for better or worse: 結果, 成績, 対応, 出方, 努力, 交渉, 内容, 天候 and so on. ❌ 「社長いかんで決まる」 (a person doesn't "turn out" one way or another) → ⭕ 「社長の判断いかんで決まる」.
+- The noun has to be something whose content can vary, for better or worse: 結果, 成績, 対応, 出方, 努力, 交渉, 内容, 天候 and so on. △ 「社長いかんで決まる」 (putting a person directly before it is less common; normally you say what about the person matters) → ⭕ 「社長の判断いかんで決まる」.
 - After 「いかんで」 the main clause is usually 「決まる」, 「変わる」, 「左右される」 — something being decided by A. After 「いかんによっては」 it is one concrete possibility (「〜こともある」, 「〜可能性もある」, 「〜も辞さない」).
 - Written style, for notices, news and formal speech; in conversation use 「次第」 or 「によって」.
 :::
@@ -537,7 +537,7 @@ Restrictions:
 
 **答案**
 
-1. のいかんを問わず（「のいかん」已在选项里；也可以说「理由を問わず」「理由のいかんにかかわらず」）
+1. のいかんを問わず（「のいかん」已在选项里；选项里的「によらず」也说得通：「理由によらず」，但这种规定用「理由のいかんを問わず」最典型，而且「によらず」要留给第7题的固定说法；也可以说「理由を問わず」「理由のいかんにかかわらず」）
 2. をよそに
 3. いかんによっては（后项是一种严重的可能「閉鎖もあり得る」）
 4. にかかわる
@@ -575,7 +575,7 @@ Restrictions:
 
 **Answers**
 
-1. のいかんを問わず (「のいかん」 is part of the option; 「理由を問わず」 or 「理由のいかんにかかわらず」 would also work)
+1. のいかんを問わず (「のいかん」 is part of the option; 「によらず」 from the list is possible too, 「理由によらず」, but 「理由のいかんを問わず」 is the classic wording for a rule like this, and 「によらず」 is needed for the set phrase in 7; 「理由を問わず」 or 「理由のいかんにかかわらず」 would also work)
 2. をよそに
 3. いかんによっては (the main clause is one serious possibility, 「閉鎖もあり得る」)
 4. にかかわる

@@ -525,7 +525,7 @@ Restrictions:
 - ② 发现、惊讶：名词／普通形 + じゃないか（「なんだ、田中さんじゃないか」）
 - ③ 责备、确认：普通形 + じゃないか（「だから言ったじゃないか」）
 
-※ 「じゃないか」是口语，「ではないか」是书面、演讲的说法；女性口语也常说「じゃない」。な形容词和名词的现在时直接接：「静かじゃないか」「雨じゃないか」。
+※ 「じゃないか」是口语，「ではないか」是书面、演讲的说法；随便的口语里也常说「じゃない」（男女都用）。な形容词和名词的现在时直接接：「静かじゃないか」「雨じゃないか」。
 :::
 :::en
 - ① Call to action: verb volitional form + じゃないか／ではないか (「やろうではないか」)
@@ -610,7 +610,7 @@ Restrictions:
 - 名词 + にもほどがある（「冗談にもほどがある」）
 - な形容词词干 + にもほどがある（「失礼にもほどがある」）
 - い形容词辞书形 + にもほどがある（「ずうずうしいにもほどがある」）
-- 动词辞书形 + にもほどがある（「人をばかにするにもほどがある」）
+- 动词辞书形／ない形 + にもほどがある（「人をばかにするにもほどがある」「常識を知らないにもほどがある」）
 
 ※ 「ほど」写作汉字「程」也可以：「冗談にも程がある」。
 :::
@@ -618,7 +618,7 @@ Restrictions:
 - Noun + にもほどがある (「冗談にもほどがある」)
 - な-adjective stem + にもほどがある (「失礼にもほどがある」)
 - い-adjective dictionary form + にもほどがある (「ずうずうしいにもほどがある」)
-- Verb dictionary form + にもほどがある (「人をばかにするにもほどがある」)
+- Verb dictionary form / nai-form + にもほどがある (「人をばかにするにもほどがある」, 「常識を知らないにもほどがある」)
 
 ※ 「ほど」 may also be written 「程」: 「冗談にも程がある」.
 :::
@@ -630,7 +630,7 @@ Restrictions:
 限制：
 - 只用于负面、批评，不用于称赞：❌「美しいにもほどがある」（夸张的网络用法除外，考试不算）。
 - 批评的多是别人（或自己）的言行、态度，而不是客观事物的性质：❌「この山は高いにもほどがある」。
-- 常和「いくら〜でも」「あまりに」一起出现：「いくら忙しいといっても、遅刻するにもほどがある」。
+- 常和「いくら〜といっても」「〜なんて」「〜とは」一起出现：「いくら冗談だといっても、人をばかにするにもほどがある」。
 - 几乎只用于句末，口语、书面都可以。
 :::
 :::en
@@ -639,7 +639,7 @@ Restrictions:
 Restrictions:
 - Only for criticism, never praise: ❌ 「美しいにもほどがある」 (jokey internet use aside; it doesn't count in the exam).
 - It criticises someone's (or one's own) words, actions or attitude, not the nature of things: ❌ 「この山は高いにもほどがある」.
-- Often with 「いくら〜でも」 or 「あまりに」: 「いくら忙しいといっても、遅刻するにもほどがある」.
+- Often with 「いくら〜といっても」, 「〜なんて」 or 「〜とは」: 「いくら冗談だといっても、人をばかにするにもほどがある」.
 - Almost always at the end of the sentence; fine in speech and writing.
 :::
 
@@ -661,7 +661,7 @@ Restrictions:
 :::zh
 | 表达 | 含义 | 区别 |
 |------|------|------|
-| にもほどがある | ……也该有个限度 | 批评对方言行越界，带气愤；接名词、形容词、动词辞书形 |
+| にもほどがある | ……也该有个限度 | 批评对方言行越界，带气愤；接名词、形容词、动词辞书形／ない形 |
 | 極まりない | ……至极 | 书面、冷静的严厉评价，多接な形容词：「無責任極まりない」（本课第2点） |
 | といったらない | ……得无法形容 | 程度高，可褒可贬：「うれしいといったらない」（本课第3点） |
 
@@ -672,7 +672,7 @@ Restrictions:
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
-| にもほどがある | there's a limit to… | criticises someone's words or actions for going too far, with anger; after nouns, adjectives, verb dictionary form |
+| にもほどがある | there's a limit to… | criticises someone's words or actions for going too far, with anger; after nouns, adjectives, verb dictionary form / nai-form |
 | 極まりない | utterly… | a cool, formal, harsh verdict, mostly after な-adjectives: 「無責任極まりない」 (point 2 of this lesson) |
 | といったらない | indescribably… | a high degree, good or bad: 「うれしいといったらない」 (point 3 of this lesson) |
 
@@ -702,7 +702,7 @@ Restrictions:
 9. 衷心希望两国关系今后得到进一步发展。（てやまない）
 10. 在公共场合说这种话，真是无礼至极。（極まりない）
 11. 那天晚上的寒冷，简直无法形容。（といったらない）
-12. 在这么重要的场合犯了这样的错误，实在惭愧之至。（限りだ）
+12. 在这么重要的场合犯了低级错误，实在惭愧之至。（限りだ）
 13. 没想到一个十岁的孩子竟然能写出这样的小说。（とは）
 14. 他公然宣称自己没有任何责任。（てはばからない）
 
@@ -740,7 +740,7 @@ Restrictions:
 9. I sincerely hope that relations between our two countries will develop further. (Use てやまない)
 10. Saying something like that in public is utterly rude. (Use 極まりない)
 11. The cold that night was beyond description. (Use といったらない)
-12. I am deeply ashamed to have made such a mistake on such an important occasion. (Use 限りだ)
+12. I am deeply ashamed to have made a basic mistake on such an important occasion. (Use 限りだ)
 13. I never imagined a ten-year-old could write a novel like this. (Use とは)
 14. He openly declares that he bears no responsibility whatsoever. (Use てはばからない)
 

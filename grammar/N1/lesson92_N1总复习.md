@@ -1,11 +1,11 @@
 # Lesson 92 – N1総復習 — N1文法まとめ||N1 Comprehensive Review — N1 Grammar Summary
 
 :::zh
-这是N1语法的总复习课。我们按功能分类回顾Lesson 76–91涵盖的全部N1语法，再把最容易混淆的几组放在一起对比（包括和N2、N3学过的近义语法的区别），最后总结N1文法题的答题方法，并做一套综合练习。逐条打勾复习可以配合 [N1 语法清单](/N1_grammar_list/) 使用。
+这是N1语法的总复习课。我们按功能分类回顾Lesson 76–91的主要N1语法（并非全部，表中没有的请回到各课复习），再把最容易混淆的几组放在一起对比（包括和N2、N3学过的近义语法的区别），最后总结N1文法题的答题方法，并做一套综合练习。逐条打勾复习可以配合 [N1 语法清单](/N1_grammar_list/) 使用。
 :::
 
 :::en
-This is the comprehensive N1 grammar review. We go back over all the N1 grammar from Lessons 76–91, grouped by function, then put the most confusable patterns side by side (including the N2 and N3 patterns they get mixed up with), sum up how to tackle the N1 grammar questions, and finish with a mixed exercise set. To tick points off one by one, use the [N1 grammar list](/N1_grammar_list/).
+This is the comprehensive N1 grammar review. We go back over the main N1 grammar from Lessons 76–91, grouped by function (not every point: for those not in the tables, go back to the lessons), then put the most confusable patterns side by side (including the N2 and N3 patterns they get mixed up with), sum up how to tackle the N1 grammar questions, and finish with a mixed exercise set. To tick points off one by one, use the [N1 grammar list](/N1_grammar_list/).
 :::
 
 ## 本课单词表||Vocabulary
@@ -92,7 +92,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 |------|------|------|------|
 | といい〜といい | 名词＋といい＋名词＋といい | 无论是……还是……（后项是评价） | 色**といい**形**といい**、申し分ないデザインだ。（无论颜色还是形状，这个设计都无可挑剔。） |
 | といわず〜といわず | 名词＋といわず＋名词＋といわず | 不分……和……，全都（后项是事实） | 顔**といわず**手**といわず**、泥だらけだ。（脸上手上，全是泥。） |
-| なり〜なり | 动词辞书形＋なり＋动词辞书形＋なり | 或是……或是……（后项是建议、命令） | 電話する**なり**メールする**なり**して、早く連絡しなさい。（打电话也好发邮件也好，赶快联系。） |
+| なり〜なり | 动词辞书形／名词（＋助词）＋なり，重复两次 | 或是……或是……（后项是建议、命令） | 電話する**なり**メールする**なり**して、早く連絡しなさい。（打电话也好发邮件也好，赶快联系。） |
 | であれ〜であれ | 名词／な形容词词干＋であれ | 无论是……还是……（只接名词、な形容词） | 正社員**であれ**アルバイト**であれ**、ルールは守らなければならない。（无论是正式员工还是兼职，都必须遵守规则。） |
 | だの〜だの | 普通形（名词、な形容词用词干）＋だの | 又是……又是……（不满，转述牢骚） | 高い**だの**まずい**だの**と、文句ばかり言う。（又说贵又说难吃，净发牢骚。） |
 | （よ）うが〜まいが | 动词意向形＋が＋同一动词的まい形＋が | 不管……不……（都与此无关） | 君が来**ようが**来る**まいが**、私には関係ない。（你来不来，都和我没关系。） |
@@ -102,7 +102,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 |------|------|------|------|
 | といい〜といい | Noun + といい + noun + といい | in both A and B… (followed by a judgement) | 色**といい**形**といい**、申し分ないデザインだ。(In both colour and shape, the design is flawless.) |
 | といわず〜といわず | Noun + といわず + noun + といわず | A and B alike, all over (followed by a fact) | 顔**といわず**手**といわず**、泥だらけだ。(His face, his hands — he's covered in mud.) |
-| なり〜なり | Verb dict. form + なり + verb dict. form + なり | either… or… (followed by advice or a command) | 電話する**なり**メールする**なり**して、早く連絡しなさい。(Call or email — just get in touch soon.) |
+| なり〜なり | Verb dict. form / noun (+ particle) + なり, used twice | either… or… (followed by advice or a command) | 電話する**なり**メールする**なり**して、早く連絡しなさい。(Call or email — just get in touch soon.) |
 | であれ〜であれ | Noun / na-adj. stem + であれ | whether A or B (nouns and na-adjectives only) | 正社員**であれ**アルバイト**であれ**、ルールは守らなければならない。(Full-timer or part-timer, everyone must follow the rules.) |
 | だの〜だの | Plain form (noun / na-adj. stem) + だの | …and… and so on (complaining, reporting gripes) | 高い**だの**まずい**だの**と、文句ばかり言う。(Too expensive, tastes bad — all he does is complain.) |
 | (よ)うが〜まいが | Volitional + が + same verb's まい-form + が | whether or not… (it makes no difference) | 君が来**ようが**来る**まいが**、私には関係ない。(Whether you come or not makes no difference to me.) |
@@ -144,7 +144,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 | といえども | 名词／普通形＋といえども | 即使是……也……（最书面） | 首相**といえども**、法律に従わなければならない。（即使是首相，也必须遵守法律。） |
 | ところを | 普通形／名词の＋ところを | 本应……却……；在您……的时候（客套） | お忙しい**ところを**お越しいただき、ありがとうございます。（百忙之中劳您前来，非常感谢。） |
 | ながらも | 名词／形容词／动词ます形＋ながら（も） | 虽然……但……（同一主语） | 狭い**ながらも**、日当たりのいい部屋だ。（房间虽小，但采光很好。） |
-| とはいうものの | 普通形＋とはいうものの | 话虽这么说，但实际上…… | 春**とはいうものの**、朝晩はまだ寒い。（虽说是春天，早晚还是很冷。） |
+| とはいうものの | 普通形（名词、な形容词的だ可省略）＋とはいうものの | 话虽这么说，但实际上…… | 春**とはいうものの**、朝晩はまだ寒い。（虽说是春天，早晚还是很冷。） |
 | （よ）うが／（よ）うと | 动词意向形／〜かろう／〜だろう＋が・と | 无论……都……（不受影响） | 何と言われ**ようと**、自分の意見は変えない。（不管别人怎么说，我都不改变自己的意见。） |
 | にしたって | 名词／普通形＋にしたって | 就算……也；就连……也（口语） | 冗談**にしたって**、言いすぎだ。（就算是开玩笑，也说得太过分了。） |
 :::
@@ -155,7 +155,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 | といえども | Noun / plain form + といえども | even… (most formal) | 首相**といえども**、法律に従わなければならない。(Even the prime minister must obey the law.) |
 | ところを | Plain form / noun の + ところを | when it would normally be…; at a time when you're… (polite set phrase) | お忙しい**ところを**お越しいただき、ありがとうございます。(Thank you for coming when you're so busy.) |
 | ながらも | Noun / adjective / verb masu-stem + ながら(も) | although… (same subject) | 狭い**ながらも**、日当たりのいい部屋だ。(It's small, but the room gets plenty of sun.) |
-| とはいうものの | Plain form + とはいうものの | that said… (reality falls short) | 春**とはいうものの**、朝晩はまだ寒い。(It may be spring, but mornings and evenings are still cold.) |
+| とはいうものの | Plain form (だ may be dropped after nouns / na-adj.) + とはいうものの | that said… (reality falls short) | 春**とはいうものの**、朝晩はまだ寒い。(It may be spring, but mornings and evenings are still cold.) |
 | (よ)うが／(よ)うと | Volitional / 〜かろう / 〜だろう + が・と | no matter… (it changes nothing) | 何と言われ**ようと**、自分の意見は変えない。(Whatever people say, I won't change my mind.) |
 | にしたって | Noun / plain form + にしたって | even if… / even… (casual) | 冗談**にしたって**、言いすぎだ。(Even as a joke, that's going too far.) |
 :::
@@ -358,7 +358,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 | がてら | 名词／动词ます形＋がてら | 顺便……（日常，后项多为移动） | 散歩**がてら**、駅前の本屋に寄ってきた。（散步时顺便去了趟车站前的书店。） |
 | かたわら | 名词の／动词辞书形＋かたわら | 在（本职）之余，还长期…… | 彼は会社に勤める**かたわら**、小説を書いている。（他一边上班一边写小说。） |
 | つ〜つ | 动词ます形＋つ＋动词ます形＋つ | 时而……时而……；你……我……（固定说法） | 彼は駅の前を行き**つ**戻り**つ**していた。（他在车站前走来走去。） |
-| なりに／なりの | 名词／形容词＋なりに | 以……相应的方式；……自有的 | 私**なりに**精一杯頑張りました。（我以自己的方式尽了最大努力。） |
+| なりに／なりの | 名词／形容词／动词普通形＋なりに | 以……相应的方式；……自有的 | 私**なりに**精一杯頑張りました。（我以自己的方式尽了最大努力。） |
 | とばかりに | 文＋とばかりに | 仿佛在说……似的 | 閉店間際、店員は早く帰れ**とばかりに**片付けを始めた。（快打烊时，店员像是在说"快走吧"，开始收拾起来。） |
 :::
 :::en
@@ -368,7 +368,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 | がてら | Noun / verb masu-stem + がてら | while… / on the way (everyday; usually movement) | 散歩**がてら**、駅前の本屋に寄ってきた。(I took a walk and dropped by the bookshop by the station.) |
 | かたわら | Noun の / verb dict. form + かたわら | alongside (one's main work), also… long-term | 彼は会社に勤める**かたわら**、小説を書いている。(Alongside his office job, he writes novels.) |
 | つ〜つ | Verb masu-stem + つ + verb masu-stem + つ | back and forth; each other (set phrases) | 彼は駅の前を行き**つ**戻り**つ**していた。(He was pacing back and forth in front of the station.) |
-| なりに／なりの | Noun / adjective + なりに | in one's own way; within its limits | 私**なりに**精一杯頑張りました。(I did my very best, in my own way.) |
+| なりに／なりの | Noun / adjective / verb plain form + なりに | in one's own way; within its limits | 私**なりに**精一杯頑張りました。(I did my very best, in my own way.) |
 | とばかりに | Sentence + とばかりに | as if to say… | 閉店間際、店員は早く帰れ**とばかりに**片付けを始めた。(Just before closing, the staff started clearing up as if to say "go home already".) |
 :::
 
@@ -476,7 +476,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 > ⭕ 彼は歌**もさることながら**、ダンスが素晴らしい。（他的歌固然好，舞蹈更精彩。）  
 > ⭕ 涼しくなる**どころか**、ますます暑くなった。（不但没凉快，反而更热了。——不能换成はおろか）
 
-**判断方法**：后项是意志、请求 → はもとより；"A不行，B更不行"的否定 → はおろか；"不但不A反而B" → どころか；重点落在B的评价上 → もさることながら；范围向外扩展 → にとどまらず。
+**判断方法**：后项是意志、请求 → はもとより；"A就不用说了，连更基本的B都不行"的否定 → はおろか；"不但不A反而B" → どころか；重点落在B的评价上 → もさることながら；范围向外扩展 → にとどまらず。
 :::
 :::en
 | Expression | Meaning | Key point |
@@ -493,7 +493,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 > ⭕ 彼は歌**もさることながら**、ダンスが素晴らしい。(His singing is one thing, but his dancing is superb.)  
 > ⭕ 涼しくなる**どころか**、ますます暑くなった。(Far from cooling down, it got even hotter. — はおろか can't replace it.)
 
-**How to decide**: Volition or a request after it → はもとより; "not A, and not even B" → はおろか; "far from A, actually B" → どころか; the judgement falls on B → もさることながら; a range spreading outward → にとどまらず.
+**How to decide**: Volition or a request after it → はもとより; "not A, and not even the more basic B" → はおろか; "far from A, actually B" → どころか; the judgement falls on B → もさることながら; a range spreading outward → にとどまらず.
 :::
 
 ### 16-3. といい vs といわず vs であれ vs （よ）うが〜まいが vs にせよ||16-3. といい vs といわず vs であれ vs （よ）うが〜まいが vs にせよ
@@ -907,7 +907,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 > ⭕ 寂しい**限りだ**／⭕ 寂しさ**といったらない**（都表示寂寞极了）  
 > ❌ 腰が痛い**限りだ** → ⭕ 腰が痛くて**たまらない**（生理感觉不用限りだ）
 
-**判断方法**：先看前面的形式——名词＋の → の極み／の至り；な形容词语干 → 極まりない；形容词原形 → 限りだ；「〜さ」→ といったらない；「くて」→ てたまらない；愿望、祈祷类动词 → てやまない。
+**判断方法**：先看前面的形式——名词＋の → の極み／の至り；な形容词语干 → 極まりない；感情形容词 → 限りだ；「〜さ」或い形容词（不限感情）→ といったらない；「くて」→ てたまらない；愿望、祈祷类动词 → てやまない。
 :::
 :::en
 | Expression | Attaches to | Feel |
@@ -925,7 +925,7 @@ This is the comprehensive N1 grammar review. We go back over all the N1 grammar 
 > ⭕ 寂しい**限りだ** / ⭕ 寂しさ**といったらない** (both: unbearably lonely)  
 > ❌ 腰が痛い**限りだ** → ⭕ 腰が痛くて**たまらない** (physical sensations don't take 限りだ)
 
-**How to decide**: Look at the form before it — noun + の → の極み／の至り; na-adjective stem → 極まりない; plain adjective → 限りだ; 「〜さ」 → といったらない; 「くて」 → てたまらない; a verb of wishing or praying → てやまない.
+**How to decide**: Look at the form before it — noun + の → の極み／の至り; na-adjective stem → 極まりない; emotion adjective → 限りだ; 「〜さ」 or an i-adjective (not only of emotion) → といったらない; 「くて」 → てたまらない; a verb of wishing or praying → てやまない.
 :::
 
 ### 16-15. 形近陷阱一览||16-15. Look-Alike Traps at a Glance

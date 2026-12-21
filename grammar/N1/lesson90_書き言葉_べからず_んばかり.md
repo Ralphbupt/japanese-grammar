@@ -19,7 +19,7 @@ This lesson covers written expressions with a classical (old Japanese) flavour. 
 | 息を引き取る | いきをひきとる | 咽气；去世（惯用语）——「死ぬ」的委婉说法，多指安静地离世；「静かに息を引き取る」安详离世；「病院で息を引き取る」在医院去世//(idiom) to breathe one's last; to pass away — a gentle euphemism for 「死ぬ」; 「静かに息を引き取る」 to pass away peacefully; 「病院で息を引き取る」 to die in hospital |
 | 前述 | ぜんじゅつ | 前述；上面提到的（名）——用于论文、报告，反义词是「後述」；「前述のとおり」如前所述；「前述の理由により」由于上述理由//(n) the aforementioned; what was said above — used in papers and reports; opposite: 「後述」; 「前述のとおり」 as stated above; 「前述の理由により」 for the reasons given above |
 | 平然と | へいぜんと | 若无其事地；满不在乎地（副词）——在别人看来本该慌张、羞愧的场合却很镇定，多带批评；「平然と嘘をつく」若无其事地撒谎；「平然とした態度」满不在乎的态度//(adv) calmly; coolly, as if nothing were wrong — often critical, where one would expect embarrassment; 「平然と嘘をつく」 to lie without batting an eye; 「平然とした態度」 an unruffled manner |
-| 人材 | じんざい | 人才（名）——在组织中派得上用场的人，不一定特别出众；「人材不足」人手不足；「人材を育てる」培养人才//(n) capable people; human resources — people useful to an organisation, not necessarily exceptional; 「人材不足」 a shortage of staff; 「人材を育てる」 to develop talent |
+| 人材 | じんざい | 人才（名）——在组织中派得上用场的人，不一定特别出众；「人材不足」人才短缺；「人材を育てる」培养人才//(n) capable people; human resources — people useful to an organisation, not necessarily exceptional; 「人材不足」 a shortage of qualified people; 「人材を育てる」 to develop talent |
 | 痛手 | いたで | 重创；沉重打击（名）——身体、经济、心理上受到的严重损失；「大きな痛手を受ける」遭受重创；「経済的な痛手」经济上的打击//(n) a heavy blow; serious damage — physical, financial or emotional; 「大きな痛手を受ける」 to suffer a major setback; 「経済的な痛手」 a financial blow |
 | 口を挟む | くちをはさむ | 插嘴（惯用语）——别人说话时从旁插话；「横から口を挟む」从旁插嘴；「口を挟む余地がない」没有插嘴的余地//(idiom) to butt in; to put in a word — cutting into someone else's conversation; 「横から口を挟む」 to chip in from the side; 「口を挟む余地がない」 there's no room to get a word in |
 | 承知 | しょうち | 知道；同意（名、可作动词）——「知る」「分かる」的郑重说法；「承知しました」知道了（敬语）；「百も承知」心知肚明//(n, suru-verb) knowing; agreeing — a formal 「知る」 or 「分かる」; 「承知しました」 certainly / understood (polite); 「百も承知」 to know full well |
@@ -225,7 +225,7 @@ Restrictions:
 - **名词＋ごとき**：不加「の」时表示"……之流""……这种人"，说别人是轻视（「お前ごときに負けるものか」我怎么会输给你这种人），说自己是谦虚（「私ごとき」）。
 
 限制：
-- 书面、文语色彩强；口语中基本只用于「私ごとき」或固定说法。
+- 「Nのごとき／ごとく」书面、文语色彩强，口语中很少用；口语里能听到的主要是不加「の」的「Nごとき」（「私ごとき」「お前ごとき」）和固定说法。
 - 「Nのごとき」是中性的，「Nごとき」带轻视，不能用于尊敬的对象：❌「先生ごとき立派な方」→ ⭕「先生のごとき立派な方」（更自然的说法是「先生のような」）。
 - 「ごとき」修饰名词，「ごとく」修饰动词或整个句子，「ごとし」结句，不能混用。
 :::
@@ -234,7 +234,7 @@ Restrictions:
 - **Noun + ごとき**: without 「の」 it means "the likes of…". About others it is dismissive (「お前ごときに負けるものか」 as if I'd lose to the likes of you); about yourself it is humble (「私ごとき」).
 
 Restrictions:
-- Written, with a classical flavour; in speech it is mostly limited to 「私ごとき」 and set phrases.
+- 「Nのごとき／ごとく」 is written, with a classical flavour, and rare in speech; what you hear in speech is mostly 「Nごとき」 without 「の」 (「私ごとき」, 「お前ごとき」) and set phrases.
 - 「Nのごとき」 is neutral, 「Nごとき」 is dismissive, so it can't be used of someone you respect: ❌ 「先生ごとき立派な方」 → ⭕ 「先生のごとき立派な方」 (more natural still: 「先生のような」).
 - 「ごとき」 modifies nouns, 「ごとく」 modifies verbs or a clause, 「ごとし」 ends a sentence; they don't swap.
 :::
@@ -511,7 +511,7 @@ Restrictions:
 | を通じて | 通过……（媒介） | 经由某人、某渠道（N3第35课） |
 
 > 「書面をもって通知する」= 郑重的公告用语，「書面で通知する」是一般说法  
-> 「本日をもって閉店」不能换成「によって」或「を通じて」：时间界限是「をもって」独有的  
+> 「本日をもって閉店」不能换成「によって」或「を通じて」：这两个没有表示时间界限的用法（一般的说法是「本日で閉店」）  
 > 「をもってしても」与「にしても」不同：前者是"即使凭借（很强的手段）也不行"，后项几乎总是否定。
 :::
 :::en
@@ -523,7 +523,7 @@ Restrictions:
 | を通じて | through… (a channel) | via a person or medium (N3 Lesson 35) |
 
 > 「書面をもって通知する」= formal notice wording; 「書面で通知する」 is the ordinary version  
-> 「本日をもって閉店」 can't be rephrased with 「によって」 or 「を通じて」: the time-limit use belongs to 「をもって」 alone  
+> 「本日をもって閉店」 can't be rephrased with 「によって」 or 「を通じて」, which have no time-limit use (the ordinary wording is 「本日で閉店」)  
 > 「をもってしても」 isn't 「にしても」: it means "even with (some powerful means), it can't be done", and the main clause is almost always negative.
 :::
 
@@ -535,14 +535,14 @@ Restrictions:
 :::zh
 - 普通形 + と思われる（な形容词・名词：〜だ／〜である + と思われる）
 - 普通形 + ものと思われる（更郑重，新闻、报告）
-- 普通形 + ように思われる（印象、感觉上似乎……）
+- 普通形 + ように思われる（な形容词：〜な，名词：〜の／〜である；印象、感觉上似乎……）
 
 ※ 「思われる」是「思う」的自发形："自然而然地让人这样认为"。同类的书面说法还有「〜と考えられる」「〜とみられる」。
 :::
 :::en
 - Plain form + と思われる (na-adjectives and nouns: 〜だ / 〜である + と思われる)
 - Plain form + ものと思われる (more formal; news and reports)
-- Plain form + ように思われる (it seems, as an impression)
+- Plain form + ように思われる (na-adjectives: 〜な, nouns: 〜の / 〜である; it seems, as an impression)
 
 ※ 「思われる」 is the spontaneous form of 「思う」: "one is naturally led to think so". Related written phrases: 「〜と考えられる」, 「〜とみられる」.
 :::
@@ -588,7 +588,7 @@ Restrictions:
 | ようだ | 好像…… | 根据看到、感到的情况推测，口语也常用（N5第14课） |
 | に違いない | 一定是…… | 确信度高，几乎断定（N3第43课） |
 
-> 「私はこの案に反対だと思う」= 我认为我反对这个方案（个人意见，不能换成「と思われる」）  
+> 「私はこの案のほうがいいと思う」= 我觉得这个方案更好（个人意见，不能换成「と思われる」）  
 > 「この案には問題があると思われる」= 这个方案看来有问题（报告式的客观判断）  
 > 「彼が犯人に違いない」= 他一定是犯人（断定）；「彼が犯人だと思われる」= 他应该是犯人（留有余地）
 :::
@@ -600,7 +600,7 @@ Restrictions:
 | ようだ | it seems… | a guess from what one sees or feels; common in speech too (N5 Lesson 14) |
 | に違いない | it must be… | high certainty, close to asserting (N3 Lesson 43) |
 
-> 「私はこの案に反対だと思う」= I think I'm against this plan (a personal view; 「と思われる」 won't do)  
+> 「私はこの案のほうがいいと思う」= I think this plan is better (a personal view; 「と思われる」 won't do)  
 > 「この案には問題があると思われる」= this plan appears to have problems (a report-style judgment)  
 > 「彼が犯人に違いない」= he must be the culprit (asserting); 「彼が犯人だと思われる」= he is thought to be the culprit (leaving room for doubt)
 :::
