@@ -1219,11 +1219,13 @@
     return l ? '<a class="q-btn q-btn-primary" href="' + b + l.toLowerCase() + '-practice/#today">' + t('接着做 ' + l + ' 的错题 · ' + L[l].length, 'On to ' + l + ' · ' + L[l].length) + ' →</a>'
       : '<a class="q-btn q-btn-primary" href="' + b + 'review/">' + t('回到今日复习', 'Back to today’s review') + ' →</a>';
   }
-  function start(kind, list, label) {
+  // base = the set a redo of its misses came from ({ kind, label }): 再来一组 after the redo goes on with that one.
+  function start(kind, list, label, base) {
     if (!list.length) return;
     list = orderHook(kind, list);
     S.session = { kind: kind, label: label || '', level: LEVEL, ids: list.map(function (q) { return q.id; }), i: 0, res: [], t: now() };
     if (FROM) S.session.from = { k: FROM.k, u: FROM.u };
+    if (base) S.session.base = base;
     save();
     track('quiz_start', { kind: kind, size: list.length, level: LEVEL });
     ask();
@@ -2174,7 +2176,7 @@
     if (!chal && !MOCK && !PAST) h += rsMore(res.some(function (r) { return isCk(Q[r.id]); }), bad.length ? bad[0].id : '');
     app._share = chal ? chalShare(s.label) : { text: t('我在 jpnotes.dev 做了一组 JLPT ' + LEVEL + ' 练习题，' + res.length + ' 题对了 ' + ok + ' 题。免费题库，每题都有解析：', 'I just did a JLPT ' + LEVEL + ' practice set on jpnotes.dev: ' + ok + '/' + res.length + ' right. Free questions, each with an explanation:'), src: 'quiz_result' };
     S.session = null; save();
-    app._last = { kind: s.kind, label: s.label, bad: bad.map(function (r) { return r.id; }) };
+    app._last = { kind: s.kind, label: s.label, base: s.base || (s.kind === 'retry' ? null : { kind: s.kind, label: s.label }), bad: bad.map(function (r) { return r.id; }) };
     app.innerHTML = h + '</div>';
     toTop();   // the last question's 看结果 is pressed at the bottom of a long answer area: start the result at its score
   }
@@ -3579,8 +3581,8 @@
       if (act === 'rs-f') track('result_filter', { level: LEVEL, f: f });
       else { var li = document.getElementById('q-rs-' + el.getAttribute('data-k')); if (li) { li.scrollIntoView({ block: 'start' }); li.classList.remove('q-rs-hit'); void li.offsetWidth; li.classList.add('q-rs-hit'); } track('result_jump', { level: LEVEL }); }
     }
-    else if (act === 'retry') start('retry', arrange(app._last.bad.map(function (id) { return Q[id]; })));
-    else if (act === 'again') { if (app._last.kind === 'retry' || app._last.kind === 'chal') startKind('daily'); else startKind(app._last.kind, app._last.label); }
+    else if (act === 'retry') start('retry', arrange(app._last.bad.map(function (id) { return Q[id]; })), '', app._last.base);
+    else if (act === 'again') { var lb = app._last.base || app._last; if (lb.kind === 'retry' || lb.kind === 'chal' || lb.kind === 'one') startKind('daily'); else startKind(lb.kind, lb.label); }
     else if (act === 'chal') chalOpen();
     else if (act === 'chal-go') chalStart();
     else if (act === 'sp-intro') spIntro();
