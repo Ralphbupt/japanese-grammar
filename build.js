@@ -3524,7 +3524,7 @@ async function main() {
       const lessonLastMod = gitLastMod(file.path) || today;
       const lessonFirstMod = gitFirstMod(file.path) || lessonLastMod;
       const readingMin = computeReadingTime(html);
-      const lessonMetaHtml = `<div class="lesson-meta"><span class="lang-zh">📅 最后更新 <time datetime="${lessonLastMod}">${lessonLastMod}</time> · ⏱ 阅读约 ${readingMin} 分钟 · 作者：<a href="${SITE_PATH}about/#author" rel="author">jpnotes</a></span><span class="lang-en">📅 Updated <time datetime="${lessonLastMod}">${lessonLastMod}</time> · ⏱ ${readingMin} min read · By <a href="${SITE_PATH}about/#author" rel="author">jpnotes</a></span>` +
+      const lessonMetaHtml = `<div class="lesson-meta"><span class="lang-zh">📅 最后更新 <time datetime="${lessonLastMod}">${lessonLastMod}</time> · ⏱ 阅读约 ${readingMin} 分钟 · <span class="by">作者：<a href="${SITE_PATH}about/#author" rel="author">jpnotes</a></span></span><span class="lang-en">📅 Updated <time datetime="${lessonLastMod}">${lessonLastMod}</time> · ⏱ ${readingMin} min read · <span class="by">By <a href="${SITE_PATH}about/#author" rel="author">jpnotes</a></span></span>` +
         // share this lesson (settings-modal.js handles [data-jp-share])
         (/^lesson\d/.test(file.id) ? ` <button type="button" class="lesson-share" data-jp-share="lesson"><span class="lang-zh">↗ 分享这一课</span><span class="lang-en">↗ Share this lesson</span></button></div>` : ` <button type="button" class="lesson-share" data-jp-share="page"><span class="lang-zh">↗ 分享这一页</span><span class="lang-en">↗ Share this page</span></button></div>`);
       html = html.replace(/(<\/h1>)/, `$1\n${lessonMetaHtml}`);
@@ -5077,13 +5077,14 @@ ${CSS}
 .ls-nav { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: .8rem; margin: .2rem 0 1.4rem; padding: 0 0 .9rem; border-bottom: 1px solid var(--border); font-size: .88rem; }
 .ls-pn { display: flex; flex-direction: column; gap: .05rem; min-width: 0; color: var(--link); text-decoration: none; }
 .ls-pn small { color: var(--text-muted); font-size: .76rem; }
-.ls-pn-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ls-pn-t { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ls-pn:hover .ls-pn-t { text-decoration: underline; }
 .ls-next { text-align: right; align-items: flex-end; }
 .ls-all { padding: .35rem .9rem; border: 1px solid var(--border); border-radius: 999px; color: var(--text); text-decoration: none; white-space: nowrap; font-size: .85rem; }
 .ls-all:hover { border-color: var(--ui); color: var(--ui); }
 .ls-h { display: flex; align-items: flex-start; gap: .4rem 1rem; }
 .ls-h .lesson-h1 { flex: 1 1 auto; min-width: 0; }
+.ls-h + .lesson-meta { margin-top: .7rem; }
 .ls-toc-btn { flex: none; display: inline-flex; align-items: center; gap: .4rem; min-height: 2.4rem; margin-top: .25rem; padding: 0 .8rem 0 .7rem; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); font: inherit; font-size: .86rem; cursor: pointer; white-space: nowrap; }
 .ls-toc-btn svg { width: 1rem; height: 1rem; color: var(--text-muted); }
 .ls-toc-btn i { width: .4rem; height: .4rem; margin: -.2rem 0 0 .1rem; border-right: 1.5px solid var(--text-muted); border-bottom: 1.5px solid var(--text-muted); transform: rotate(45deg); transition: transform .15s; }
@@ -9649,6 +9650,7 @@ html.gotit-hiding tr.gotit-on { display: none; }
   margin: -.6rem 0 1.2rem;
 }
 .lesson-meta time { color: var(--text-muted); }
+.lesson-meta .by { white-space: nowrap; }
 .lesson-meta a[rel="author"], .q-by a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .lesson-meta a[rel="author"]:hover, .q-by a:hover { color: var(--ui); }
 
