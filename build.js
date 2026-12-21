@@ -31,7 +31,7 @@ const extHint = (where, zh, base) => !EXT_STORE_URL ? "" : `<p class="ext-hint" 
   : `<span>Want this on other Japanese sites too?</span><a href="${base}extension/">Get the free jpnotes browser extension</a>`}<button type="button" class="ext-hint-x" aria-label="${zh ? "不再显示" : "Don't show again"}">×</button></p>`;
 const EXT_STORE_URL = "https://chromewebstore.google.com/detail/jpnotes-%E2%80%94-jlpt-hover-dict/bipgehdjloafaemgjnnlfakijddkbicd";
 // The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
-// {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows are SB_LEARN / SB_DRILL below.
+// {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows: nav-config.js.
 const SB_KINDS = [
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-words/", "单词表", "Word list"], ["{l}-vocabulary-list/", "真题高频词", "Tested words"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
   { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-grammar/", "练习题", "Questions"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
@@ -46,33 +46,10 @@ const SB_KINDS = [
 // (1.25 for N5: the owner's ear, 2026-12-17).
 const NEWS_RATE = { n5: 1.25, n4: 1.25, n3: 0.9, n2: 1, n1: 1.15 };
 const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1: "N3-N2" };
-// The sidebar (mock-up of 2026-12-17): the level on top, then what a reader does with it — 系统学习 (what
-// there is to read and hear), 专项练习 (questions) — then 考试信息, 学习工具; 我的 (today’s review, missed / words / cards, progress) sits right under 首页. Settings are the account button at the top right, not a row here. A row is one link or
-// several side by side: [href, zh, en, the other pages it stands for, the levels that have it].
-// SB_KINDS stays the list behind the tabs at the top of a skill's pages.
-const SB_LEARN = [
-  // Every level (aileen, 2026-12-19: even N2 learners do not know every kana by heart).
-  [["lesson00/", "五十音图", "Kana chart"]],
-  // No row for the checklist ({L}_grammar_list, owner 2026-12-18: a thin page, not worth a row): the
-  // level overview lists every point already and links it under its table; it lights this row.
-  [["{L}/", "语法课程", "Grammar lessons", "{l}-grammar-audio {L}_grammar_list jlpt-{l}-past-exam-grammar jlpt-{l}-key-grammar"]],
-  // One row per skill, named skill first (owner, 2026-12-18: 语法 单词 听力 阅读) and by what there is to
-  // study, so they do not repeat 专项练习's 词汇 / 语法 / 听力 / 阅读. The row opens the level's whole word list
-  // ({l}-words, 2026-12-18); the words real tests asked and the kanji list are tabs of it.
-  [["{l}-words/", "单词表", "Word list", "{l}-vocabulary-list {l}-kanji"]],
-  [["{l}-news-audio/", "听力材料", "Listening: news"]],
-  [["{l}-news/", "阅读材料", "Reading: news"]],
-];
-const SB_DRILL = [
-  [["{l}-practice/", "综合练习", "Mixed practice"]],
-  [["{l}-vocabulary/", "词汇", "Vocabulary"]],
-  [["{l}-grammar/", "语法", "Grammar", "{l}-cards"]],
-  [["{l}-listening/", "听力", "Listening"]],
-  [["{l}-reading/", "阅读", "Reading"]],
-  // 写作 (/{l}-writing/) left the list 2026-12-21 (owner): 15 readers opened it in its first days, none wrote a line.
-  // The pages stay at their addresses (noindex); put the row back here to link them again.
-  [["{l}-mock-test/", "模拟题", "Mock tests"]],
-];
+// The sidebar's rows, the pages that belong to each and how a shared practice page picks its row: nav-config.js.
+// Order: the level on top, 首页, 我的, 系统学习, 专项练习, 考试信息, 讨论区, 学习工具. Settings are the account
+// button at the top right. SB_KINDS stays the list behind the tabs at the top of a skill's pages.
+const NAV = require("./nav-config");
 const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-column, calendar, wrench
   home: '<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
   learn: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
@@ -86,11 +63,11 @@ const SB_ICO = {   // Lucide: house, book-open, dumbbell, refresh-cw, chart-colu
 const sbIco = (k) => `<svg class="sb-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SB_ICO[k]}</svg>`;
 const sbTx = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
 const sbHead = (k, zh, en) => `<div class="sb-h">${sbIco(k)}${sbTx(zh, en)}</div>`;
-// One row; L = null for the rows that belong to no level.
-function sbRow(nav, row, L) {
-  const xs = row.filter((x) => !x[4] || x[4].includes(L)), f = (t) => (L ? t.replace(/\{l\}/g, L.toLowerCase()).replace(/\{L\}/g, L) : t);
-  const a = xs.map((x) => `<a class="sb-k" data-nav="${nav}" data-p="${x[0].includes("#") ? "" : [f(x[0]).slice(0, -1), f(x[3] || "")].filter(Boolean).join(" ")}" href="${SITE_PATH}${f(x[0])}">${sbTx(x[1], x[2])}</a>`);
-  return !a.length ? "" : a.length === 1 ? a[0] : `<div class="sb-m">${a.join('<i aria-hidden="true">/</i>')}</div>`;
+// One row (nav-config.js); L = null for the rows that belong to no level. data-k = the row, data-p = its pages.
+function sbRow(nav, r, L) {
+  const f = (t) => (L ? t.replace(/\{l\}/g, L.toLowerCase()).replace(/\{L\}/g, L) : t);
+  const own = [r.href.includes("#") ? "" : f(r.href).slice(0, -1), f(r.own || "")].filter(Boolean).join(" ");
+  return `<a class="sb-k" data-nav="${nav}" data-k="${r.k}" data-p="${own}" href="${SITE_PATH}${f(r.href)}">${sbTx(r.zh, r.en)}</a>`;
 }
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
@@ -137,12 +114,12 @@ const { studyTiers } = require("./lib/word-list");
 const WORDS_PUBLIC = false;
 // On the live site since 2026-12-19 (the owner's OK after the blind review and the listening check
 // of every clip). WORDS_LIVE=0 builds the site without them: no /{lv}-words/ page or data, the
-// sidebar's 单词表 row and the 词汇 tabs go to the tested-word list, and /words/ has no line of
+// sidebar's 单词学习 row and the 词汇 tabs go to the tested-word list, and /words/ has no line of
 // level links.
 const WORDS_LIVE = process.env.WORDS_LIVE !== "0";
 if (!WORDS_LIVE) {
   SB_KINDS[0].pages = [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]];
-  SB_LEARN.find((r) => r[0][0] === "{l}-words/")[0] = ["{l}-vocabulary-list/", "单词表", "Word list", "{l}-kanji"];
+  Object.assign(NAV.learn.find((r) => r.k === "word"), { href: "{l}-vocabulary-list/", own: "{l}-kanji" });
 }
 // Writing prompts (/n3-writing/, questions/writing/): false = built and in the sidebar, but noindex and out of the sitemap.
 const WRITING_PUBLIC = false;
@@ -3675,8 +3652,8 @@ async function main() {
     // (a collaborator's request, 12-16). The level buttons above the panels choose which one shows. The checklist is linked from the overview page.
     if (/^N[1-5]$/.test(group.label)) {
       const L = group.label, l = L.toLowerCase();
-      const learn = SB_LEARN.map((r) => sbRow("learn", r, L)).filter(Boolean);
-      const gAt = learn.findIndex((r) => r.includes(`href="${SITE_PATH}${L}/"`)) + 1;   // the lesson list sits under 语法课程
+      const learn = NAV.learn.map((r) => sbRow("learn", r, L));
+      const gAt = learn.findIndex((r) => r.includes(`href="${SITE_PATH}${L}/"`)) + 1;   // the lesson list sits under 语法学习
       sidebarHtml.push(
         `<div class="sb-panel${L === "N5" ? " on" : ""}" data-level="${L}">
   ${sbHead("learn", "系统学习", "Learn")}
@@ -3693,7 +3670,7 @@ async function main() {
   </div>
   ${learn.slice(gAt).join("\n  ")}
   ${sbHead("drill", "专项练习", "Practise")}
-  ${SB_DRILL.map((r) => sbRow("drill", r, L)).join("\n  ")}
+  ${NAV.drill.map((r) => sbRow("drill", r, L)).join("\n  ")}
   </div>`
       );
       continue;
@@ -3733,25 +3710,21 @@ async function main() {
   sidebarHtml.unshift(
     `<div class="sb-lvl"><button type="button" class="sb-lvb" aria-expanded="false" aria-controls="sb-lvs"><span><small>${sbTx("当前级别", "Your level")}</small><b>N5</b></span><span class="nav-caret" aria-hidden="true">▾</span></button>
   <div class="sb-tabs" id="sb-lvs" hidden>${HOME_PICK_LV.map(([L, zh, , en]) => `<button type="button" data-lv="${L}" aria-pressed="false"><b>${L}</b> ${sbTx(zh, en)}</button>`).join("")}</div></div>`,
-    `<a class="sb-h sb-home" data-nav="home" href="${SITE_PATH}">${sbIco("home")}${sbTx("首页", "Home")}</a>`,
+    `<a class="sb-h sb-home" data-nav="home" data-k="home" href="${SITE_PATH}">${sbIco("home")}${sbTx("首页", "Home")}</a>`,
     // 我的: the reader's own things, right under Home (the owner, 12-18: first, and called 我的, not 个人复习)
     sbHead("review", "我的", "Mine"),
-    sbRow("mine", [["review/", "今日复习", "Today’s review"]]),
-    sbRow("mine", [["review/#wrong", "错题本", "Missed questions"]]),
-    sbRow("mine", [["words/", "生词本", "Word list"]]),
-    sbRow("mine", [["my-grammar/", "语法卡", "Grammar cards"]]),
-    sbRow("mine", [["progress/", "学习进度", "Progress"]]));
+    ...NAV.mine.map((r) => sbRow("mine", r)));
   // 学习工具: closed until it is opened or the page is one of its own.
   // 考试信息 (dates, results, score calculator) has a row of its own: folded in here the owner did not find it.
-  const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `<a class="sb-link" data-nav="guide" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
-  tools.push(`<a class="sb-link" data-nav="tools" data-p="ai-japanese-speaking-prompts" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
+  const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `<a class="sb-link" data-nav="guide" data-k="g-${g.id}" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
+  tools.push(`<a class="sb-link" data-nav="tools" data-k="speak" data-p="ai-japanese-speaking-prompts speak" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
   // The browser extension, once it is in the store (owner, 2026-12-21: beside 口语 and the board)
-  if (EXT_STORE_URL) tools.push(`<a class="sb-link" data-nav="tools" data-p="extension welcome" href="${SITE_PATH}extension/">${sbTx("浏览器插件", "Browser extension")}</a>`);
+  if (EXT_STORE_URL) tools.push(`<a class="sb-link" data-nav="tools" data-k="ext" data-p="extension welcome" href="${SITE_PATH}extension/">${sbTx("浏览器插件", "Browser extension")}</a>`);
   sidebarHtml.push(
-    ...GUIDE_GROUPS.filter((g) => g.id === "exam").map((g) => `<a class="sb-h sb-top" data-nav="guide" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbIco("exam")}${sbTx(g.zh, g.en)}</a>`),
+    ...GUIDE_GROUPS.filter((g) => g.id === "exam").map((g) => `<a class="sb-h sb-top" data-nav="guide" data-k="g-${g.id}" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbIco("exam")}${sbTx(g.zh, g.en)}</a>`),
     // 讨论区: a row of its own after the study rows (aileen, 2026-12-19: out of the header, into the
     // sidebar's secondary part). Inside the folded 学习工具 it would be the board's only way in and unseen.
-    `<a class="sb-h sb-top" data-nav="discuss" data-p="discuss" href="${SITE_PATH}discuss/">${sbIco("discuss")}${sbTx("讨论区", "Discussion")}</a>`,
+    `<a class="sb-h sb-top" data-nav="discuss" data-k="discuss" data-p="discuss" href="${SITE_PATH}discuss/">${sbIco("discuss")}${sbTx("讨论区", "Discussion")}</a>`,
     `<button type="button" class="sb-h sb-tb" aria-expanded="false" aria-controls="sb-tools">${sbIco("tools")}${sbTx("学习工具", "Guides and tools")}<span class="nav-caret" aria-hidden="true">▸</span></button>
   <div id="sb-tools" hidden>
   ${tools.join("\n  ")}
@@ -4080,38 +4053,41 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
 
   // A level's own page (n3-reading, n3-vocabulary-list, jlpt-n3-past-exam-grammar …).
   var pl = (path.match(/\\/(?:jlpt-)?n([1-5])-/) || [])[1], curLv = pl ? 'N' + pl : null;
-  // Mark the current entry: a lesson, a hub, or a page in a level's row (.on).
-  var item = slug ? (sidebar.querySelector('.sb-k[data-p~="' + slug + '"], .sb-link[data-p~="' + slug + '"], .sb-top[data-p~="' + slug + '"]')
-          || sidebar.querySelector('a[data-target="' + slug + '"]')
-          || sidebar.querySelector('.nav-group-wrap a[href$="/' + slug + '/"]')
-          || sidebar.querySelector('a[href$="/' + slug + '/"]')) : null;
-  if (item) item.classList.add(/(^| )sb-(k|top)( |$)/.test(item.className) ? 'on' : 'active');
-  // The kana chart's row is in every level's list: light it in each.
-  if (slug === 'lesson00') [].forEach.call(sidebar.querySelectorAll('.sb-k[data-p~="lesson00"]'), function (a) { a.classList.add('on'); });
-  // /review/ has two rows, 今日复习 and 错题本 (#wrong): the current one follows the hash.
-  if (slug === 'review') {
-    var rvRows = [sidebar.querySelector('.sb-k[data-p~="review"]'), sidebar.querySelector('.sb-k[href$="review/#wrong"]')];
-    var rvMark = function () { var w = location.hash === '#wrong'; if (rvRows[0]) rvRows[0].classList.toggle('on', !w); if (rvRows[1]) rvRows[1].classList.toggle('on', w); };
-    rvMark(); window.addEventListener('hashchange', rvMark);
+  // The current row (nav-config.js): always one, named by what the page is — or, on a practice page, by what the
+  // set was opened from. A row of every level (the kana chart, the hubs) is lit in each level's list.
+  var NAV = ${JSON.stringify({ from: NAV.from, hash: NAV.hash, lessons: NAV.learn.find((r) => r.lessons).k })};
+  var rows = [].slice.call(sidebar.querySelectorAll('[data-k]'));
+  var segs = path.split('/').filter(function (x) { return x && x !== 'zh'; }).reverse();   // the page itself first, then what it is in (/discuss/t/12/)
+  function rowOf(id) { return rows.filter(function (r) { return (' ' + (r.getAttribute('data-p') || '') + ' ').indexOf(' ' + id + ' ') >= 0; })[0] || null; }
+  var item = null;
+  segs.some(function (id) { item = rowOf(id) || sidebar.querySelector('a[data-target="' + id + '"]'); return !!item; });
+  function pageKey() {
+    if (slug === 'review' && location.hash === '#wrong') return 'wrong';
+    if (item && item.hasAttribute('data-k')) return item.getAttribute('data-k');
+    if (/^lesson\\d+$/.test(slug)) return NAV.lessons;
+    return !segs.length ? 'home' : '';
   }
-  // A practice set opened from 今日复习, the review lists, a lesson or 我的进度 belongs to that row, not to
-  // 综合练习 (quiz.js sets body[data-qfrom] and sends jp-qfrom; '' = back to the page's own row).
-  var qfRow = null, qfMark = function () {
-    var k = document.body.getAttribute('data-qfrom') || '', lv = (curLv || (function () { try { return localStorage.getItem('jp_sb_lv'); } catch (e) { return ''; } })() || '');
-    var row = k === 'today' ? sidebar.querySelector('.sb-k[data-p~="review"]') : k === 'wrong' ? sidebar.querySelector('.sb-k[href$="review/#wrong"]')
-      : k === 'progress' ? sidebar.querySelector('.sb-k[data-p~="progress"]') : k === 'lesson' && lv ? sidebar.querySelector('.sb-k[data-p~="' + lv + '"]') : null;
-    if (qfRow) qfRow.classList.remove('on');
-    qfRow = row;
-    if (row) row.classList.add('on');
-    if (item && /(^| )sb-k( |$)/.test(item.className)) item.classList.toggle('on', !row || row === item);
-  };
-  document.addEventListener('jp-qfrom', qfMark);   // this script runs before the page's content is there
-  if (document.body.getAttribute('data-qfrom')) qfMark();
-  var homeRow = sidebar.querySelector('.sb-home');
-  if (homeRow && (path || '/') === (homeRow.pathname.replace(/\\/$/, '') || '/')) homeRow.classList.add('on');
+  // Before quiz.js has run: what the address asks for, or where the unfinished set it goes on with came from.
+  function hashFrom() {
+    if (!curLv || !/^n[1-5]-(practice|vocabulary|grammar|listening|reading)$/.test(slug)) return '';
+    var h = location.hash;
+    if (/^#start=(resume|daily)$/.test(h)) {
+      try { var s = JSON.parse(localStorage.getItem('jp_quiz_v1')).session; return s.level === curLv && s.i < s.ids.length && s.from && s.from.k || ''; } catch (e) { return ''; }
+    }
+    for (var i = 0; i < NAV.hash.length; i++) if (new RegExp(NAV.hash[i][0]).test(h)) return NAV.hash[i][1];
+    return '';
+  }
+  function mark(from) {
+    var k = NAV.from[from] || pageKey();
+    rows.forEach(function (r) { r.classList.toggle(r.classList.contains('sb-link') ? 'active' : 'on', r.getAttribute('data-k') === k); });
+  }
+  if (item && !item.hasAttribute('data-k')) item.classList.add('active');
+  mark(document.body.getAttribute('data-qfrom') || hashFrom());
+  document.addEventListener('jp-qfrom', function () { mark(document.body.getAttribute('data-qfrom') || ''); });
+  if (slug === 'review') window.addEventListener('hashchange', function () { mark(''); });
   // The kana chart is a row of every level: its page keeps the level the reader has picked.
   // Lesson pages (aileen, 2026-12-20): the sidebar is the site's navigation only — no list of the lessons
-  // and no grammar points under 语法课程; that row is lit. The lesson's contents are site/lesson-toc.js.
+  // and no grammar points under 语法学习; that row is lit. The lesson's contents are site/lesson-toc.js.
   var lsPage = !!(item && item.classList.contains('nav-item') && /^lesson(?!00)\\d+$/.test(item.getAttribute('data-target') || ''));
   function setExpanded(w, on) {
     w.classList.toggle('expanded', on);
@@ -4126,8 +4102,6 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     var lvl = (path.match(/\\/(N[1-5])(?=\\b|\\/|_)/) || [])[1] || (slug && (slug.match(/^(N[1-5])/) || [])[1]);
     if (lvl) {
       activeWrap = sidebar.querySelector('.nav-group-wrap[data-level="' + lvl + '"]');
-      var ov = sidebar.querySelector('.sb-k[href$="/' + lvl + '/"]');
-      if (ov && !item) ov.classList.add('on');
     }
   }
   // Which level's list shows: the page's own, else the one picked here before,
@@ -4215,7 +4189,6 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   try { tocOpen = localStorage.getItem('jp_sb_toc') === '1'; } catch (e) {}
   wraps.forEach(function(w){
     var here = w === activeWrap && (!pageLv || !!(item && w.contains(item))) && !lsPage;
-    if (lsPage && w === activeWrap) { var gl = w.previousElementSibling; if (gl && gl.classList.contains('sb-k')) gl.classList.add('on'); }
     w.classList.toggle('here', here);
     // A lesson page shows the lesson being read and its grammar points under 语法; the whole list
     // opens on a tap and stays open in this browser (jp_sb_toc).
@@ -4429,7 +4402,7 @@ ${SETTINGS_SCRIPT}`;
     </table></div>
   </section>`;
   // The lower half for a reader who has a level (aileen, 2026-12-18: 已经选了级别，但下面依然有全级别的东西):
-  // that level's 系统学习 and 专项练习 — the sidebar's own rows (SB_LEARN / SB_DRILL) with how much is behind
+  // that level's 系统学习 and 专项练习 — the sidebar's own rows (nav-config.js) with how much is behind
   // each — then 学习工具. All five levels are in the page; home-dash.js names the one to show
   // (html[data-hlv]) and CSS shows it in place of the all-level table, the level cards and 使用方法.
   // New readers and crawlers keep the page as it was.
@@ -4456,13 +4429,13 @@ ${SETTINGS_SCRIPT}`;
         "{l}-writing/": wr ? qn(wr) : ["", ""],
         "{l}-mock-test/": [`${mocks} 套，计时`, `${mocks} timed tests`],
       };
-      const rows = (grp, list) => list.map((r) => r[0]).filter((x) => !x[4] || x[4].includes(lv)).map((x) => tile(grp, f(x[0]), x[1], x[2], ...(note[x[0]] || ["", ""]))).join("");
+      const rows = (grp, list) => list.map((x) => tile(grp, f(x.href), x.zh, x.en, ...(note[x.href] || ["", ""]))).join("");
       return `
     <div class="hl" data-lv="${lv}">
       <h2>${sbTx("系统学习", "Learn")} <small>${lv}</small></h2>
-      <div class="hl-grid">${rows("learn", SB_LEARN)}</div>
+      <div class="hl-grid">${rows("learn", NAV.learn)}</div>
       <h2>${sbTx("专项练习", "Practise")} <small>${lv}</small></h2>
-      <div class="hl-grid">${rows("drill", SB_DRILL)}</div>
+      <div class="hl-grid">${rows("drill", NAV.drill)}</div>
     </div>`;
     }).join("");
     const tools = GUIDE_GROUPS.filter((g) => g.side).map((g) => tile("tools", `guides/#${g.id}`, g.zh, g.en, g.pages.slice(0, 2).map((x) => x[1]).join("、") + " …", g.pages.slice(0, 2).map((x) => x[2]).join(", ") + " …"));

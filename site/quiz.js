@@ -297,6 +297,7 @@
         startKind(m[1], m[1] === 'ref' ? m[2].replace('.', '#') : m[2]);
       }
     }
+    if (!FROM) markFrom();   // the sidebar guessed the row from the address (nav-config.js): nothing came of it
   }).catch(loadFail);
   }
 
