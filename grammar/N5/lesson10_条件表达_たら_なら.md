@@ -64,8 +64,10 @@
 
 **用法 ③：过去意外发现（"……一看，结果……"）— 后句必须是过去时**
 - 家に帰っ**たら**、誰もいなかった。（回到家一看，没有人。）
-- 窓を開け**たら**、雪が降っていた。（打开窗户一看，下雪了。）
+- 窓を開け**たら**、雪が降っていた。（打开窗户一看，外面正在下雪。）
 - ボタンを押し**たら**、電気がついた。（按了按钮，灯就亮了。）
+
+> 后句不能是自己有意做的动作：❌ 家に帰ったら、ご飯を食べた。→ ✅ 家に帰って、ご飯を食べた。
 :::
 
 :::en
@@ -83,12 +85,14 @@
 - 家に帰っ**たら**、誰もいなかった。（When I got home, no one was there.）
 - 窓を開け**たら**、雪が降っていた。（When I opened the window, it was snowing.）
 - ボタンを押し**たら**、電気がついた。（When I pressed the button, the light came on.）
+
+> The second clause cannot be something you did on purpose: ❌ 家に帰ったら、ご飯を食べた。→ ✅ 家に帰って、ご飯を食べた。
 :::
 
 ### 例句||Example sentences
 
 :::zh
-1. 春になっ**たら**、桜が咲きます。（到了春天，樱花就开。）
+1. 春になっ**たら**、花見に行きましょう。（到了春天，去赏花吧。）
 2. 安かっ**たら**、買います。（便宜的话就买。）
 3. 暇だっ**たら**、映画を見に行こう。（有空的话去看电影吧。）
 4. 食事が終わっ**たら**、薬を飲んでください。（吃完饭后请吃药。）
@@ -99,7 +103,7 @@
 :::
 
 :::en
-1. 春になっ**たら**、桜が咲きます。（When spring comes, the cherry blossoms bloom.）
+1. 春になっ**たら**、花見に行きましょう。（When spring comes, let's go see the cherry blossoms.）
 2. 安かっ**たら**、買います。（If it's cheap, I'll buy it.）
 3. 暇だっ**たら**、映画を見に行こう。（If you're free, let's go see a movie.）
 4. 食事が終わっ**たら**、薬を飲んでください。（After your meal, please take the medicine.）
@@ -206,7 +210,7 @@
 ### 例句||Example sentences
 
 :::zh
-1. 安いの**なら**、買います。（便宜的话就买。）
+1. 安いの**なら**、買います。（便宜的那种的话，我就买。）
 2. 暇**なら**、手伝ってくれない？（有空的话能帮我吗？）
 3. パソコン**なら**、秋葉原で買ったほうがいい。（电脑的话，在秋叶原买比较好。）
 4. 行く**なら**、早く行ったほうがいい。（要去的话，早点去比较好。）
@@ -231,14 +235,14 @@
 - 常用于**给建议**
 - 暗示"我听到了你说的话，关于那个的话……"
 - 前后主语可以不同
-- **重要**：なら的后句可以先于前句发生。「東京に行くなら、お土産を買ってきて」（你要去东京的话，给我带特产回来）— 拜托的动作在出发之前就说了
+- **重要**：なら的后句可以先于前句发生。「東京に行くなら、ホテルを予約したほうがいいですよ」（要去东京的话，最好先订酒店）— 订酒店在去东京之前，这里不能用「行ったら」
 :::
 
 :::en
 - Frequently used for **giving advice**
 - Implies "I heard what you said, and regarding that…"
 - The subjects of the two clauses can be different
-- **Important**: the second clause of なら can happen before the first. 「東京に行くなら、お土産を買ってきて」（If you're going to Tokyo, bring me back a souvenir.）— the request is made before the trip even starts
+- **Important**: the second clause of なら can happen before the first. 「東京に行くなら、ホテルを予約したほうがいいですよ」（If you're going to Tokyo, you should book a hotel.）— the booking comes before the trip, so 「行ったら」 would not work here
 :::
 
 ---
@@ -256,7 +260,7 @@
 | 反复/习惯 | ✅最适合 | ✅ | △ | ❌ |
 | 意外发现 | ✅ | ❌ | ✅ | ❌ |
 | 时间顺序 | A→B | A→B | A→B（必须） | 不限，B 可先于 A |
-| 假设来自谁 | — | 自己提出的假设 | 自己提出的假设 | 承接对方说过的话 |
+| 假设来自谁 | — | 自己提出的假设 | 自己提出的假设 | 多承接对方的话或眼前的情况，也可以是自己的假设 |
 | 语体倾向 | 中性、说明性 | 偏书面、谚语、逻辑 | 偏口语、日常会话 | 口语、对话应答 |
 | 万能度 | ★★ | ★★★ | ★★★★★ | ★★★ |
 :::
@@ -272,7 +276,7 @@
 | Habitual / repeated | ✅ best | ✅ | △ | ❌ |
 | Unexpected discovery | ✅ | ❌ | ✅ | ❌ |
 | Time order | A→B | A→B | A→B (required) | Free — B may precede A |
-| Whose hypothesis | — | Your own | Your own | Picks up what the other person said |
+| Whose hypothesis | — | Your own | Your own | Usually picks up what someone said or the situation; can also be your own |
 | Register | Neutral, expository | Literary, proverbial, logical | Colloquial, everyday speech | Spoken, conversational reply |
 | Versatility | ★★ | ★★★ | ★★★★★ | ★★★ |
 :::
@@ -288,9 +292,9 @@
 
 **"到了车站请打电话"：**
 - ❌ 駅に着く**と**、電話してください。（と不能接请求）
-- △ 駅に着**けば**、電話してください。（ば+同主语意志动作，生硬）
+- ❌ 駅に着**けば**、電話してください。（前半是动作时，ば后不能接请求）
 - ✅ 駅に着い**たら**、電話してください。（到了车站后请打电话 → 最自然）
-- ✅ 駅に着く**なら**、電話してください。（要到车站的话请打电话 → 语感稍不同）
+- ❌ 駅に着く**なら**、電話してください。（なら不表示"到了之后"）
 :::
 
 :::en
@@ -302,9 +306,9 @@
 
 **"When you reach the station, please call":**
 - ❌ 駅に着く**と**、電話してください。（と cannot be followed by a request）
-- △ 駅に着**けば**、電話してください。（ば + same-subject volitional → stiff）
+- ❌ 駅に着**けば**、電話してください。（no request after ば when the first clause is an action）
 - ✅ 駅に着い**たら**、電話してください。（Please call once you've reached the station. → most natural）
-- ✅ 駅に着く**なら**、電話してください。（If you're going to the station, please call. → slightly different nuance）
+- ❌ 駅に着く**なら**、電話してください。（なら does not mean "once you have arrived"）
 :::
 
 ### 选择口诀||Quick decision guide
@@ -402,7 +406,7 @@ Picking up a topic / giving advice → なら
 > ✅ ドアを開ける**と**、猫がいた。（一开门发现有只猫。）
 > ✅ ドアを開け**たら**、猫がいた。（开了门发现有只猫。）
 
-**原因**：ば不能用于过去已经发生的事实。过去的发现用と或たら。
+**原因**：ば不能用于过去发生过一次的具体事情（过去的习惯可以）。过去的发现用と或たら。
 :::
 
 :::en
@@ -410,23 +414,23 @@ Picking up a topic / giving advice → なら
 > ✅ ドアを開ける**と**、猫がいた。（When I opened the door, there was a cat.）
 > ✅ ドアを開け**たら**、猫がいた。（When I opened the door, I found a cat.）
 
-**Reason**: ば cannot be used for past events that already happened. Use と or たら for past discoveries.
+**Reason**: ば cannot be used for a single event that actually happened in the past (past habits are fine). Use と or たら for past discoveries.
 :::
 
 ### 错误6：混淆なら和たら的时间关系||Mistake 6: confusing the time relationship of なら and たら
 
 :::zh
-> 東京に行く**なら**、お土産を買ってきてね。（你要去东京的话，给我带特产。→ 拜托在出发前）
-> 東京に行っ**たら**、お土産を買ってきてね。（到了东京后，给我带特产。→ 到了之后再买）
+> 東京に行く**なら**、新幹線の切符を買ってください。（要去东京的话，请买新干线的票。→ 去之前买）
+> 東京に行っ**たら**、お土産を買ってください。（到了东京，请买特产。→ 到了之后买）
 
-**注意**：两句都对，但意思微妙不同。なら的建议/请求可以先于条件发生。
+**注意**：两句都对，但先后不同。なら的后句动作可以在前句之前，たら的后句在前句之后。
 :::
 
 :::en
-> 東京に行く**なら**、お土産を買ってきてね。（If you're going to Tokyo, bring me back a souvenir. → request made before departure）
-> 東京に行っ**たら**、お土産を買ってきてね。（Once you're in Tokyo, buy me a souvenir. → to be done after arrival）
+> 東京に行く**なら**、新幹線の切符を買ってください。（If you're going to Tokyo, please buy a Shinkansen ticket. → bought before going）
+> 東京に行っ**たら**、お土産を買ってください。（When you get to Tokyo, please buy a souvenir. → bought after arriving）
 
-**Note**: Both sentences are correct, but the nuance differs subtly. With なら, the advice/request can precede the conditional action.
+**Note**: Both sentences are correct, but the order differs. With なら the second action can come before the first; with たら it comes after.
 :::
 
 ---
@@ -462,9 +466,9 @@ Picking up a topic / giving advice → なら
 
 :::zh
 1. なる**と**（自然规律用と）
-2. 降っ**たら**（万一+后面有判断）
+2. 降っ**たら**（万一+后面有判断；降れば也对）
 3. **なら**（接话题给建议）
-4. 押す**と**（操作=必然结果）
+4. 押す**と**（操作=必然结果；押せば也对，但と最合适）
 5. す**れば** / し**たら**（假设条件，两个都可以）
 6. 終わっ**たら**（完成后+请求，必须用たら）
 7. なる**と**（自然规律用と）
@@ -473,9 +477,9 @@ Picking up a topic / giving advice → なら
 
 :::en
 1. なる**と** (natural law → use と)
-2. 降っ**たら** (what if + judgment follows)
+2. 降っ**たら** (what if + judgment follows; 降れば is also correct)
 3. **なら** (picking up topic to give advice)
-4. 押す**と** (operation = inevitable result)
+4. 押す**と** (operation = inevitable result; 押せば is also correct, but と fits best)
 5. す**れば** / し**たら** (hypothetical, both work)
 6. 終わっ**たら** (after completion + request → must use たら)
 7. なる**と** (natural law → use と)
@@ -510,7 +514,7 @@ Picking up a topic / giving advice → なら
 :::zh
 1. このボタンを押すと、電気がつきます。（操作→必然，用と）
 2. 安ければ / 安かったら、買います。（一般条件ば或万能たら）
-3. 時間があったら、遊びに来てください。（请求，用たら）
+3. 時間があったら / あれば、遊びに来てください。（请求多用たら；ある是状态，ば也可以）
 4. 寿司なら、この店が一番美味しいです。（话题建议，用なら）
 5. 20歳になったら、お酒が飲める。（确定的将来，用たら）
 6. 日本語を勉強するなら、この本がいいですよ。（话题建议，用なら）
@@ -519,7 +523,7 @@ Picking up a topic / giving advice → なら
 :::en
 1. このボタンを押すと、電気がつきます。（operation → inevitable → use と）
 2. 安ければ / 安かったら、買います。（general condition ば or versatile たら）
-3. 時間があったら、遊びに来てください。（request → use たら）
+3. 時間があったら / あれば、遊びに来てください。（たら is the usual choice before a request; ある is stative, so ば works too）
 4. 寿司なら、この店が一番美味しいです。（topic + advice → use なら）
 5. 20歳になったら、お酒が飲める。（definite future → use たら）
 6. 日本語を勉強するなら、この本がいいですよ。（topic + advice → use なら）

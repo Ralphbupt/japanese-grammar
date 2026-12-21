@@ -41,7 +41,7 @@ Japanese adjectives split into **い-type** and **な-type**, with completely di
 |------|------|-------------|
 | 现在肯定 | そのまま+です | 大きい（です） |
 | 现在否定 | い→**くない** | 大きくない |
-| 过去肯定 | い→**かった** | 大きかった |
+| 过去肯定 | い→**かった**（敬体：かったです，❌大きいでした） | 大きかった（です） |
 | 过去否定 | い→**くなかった** | 大きくなかった |
 | て形 | い→**くて** | 大きくて |
 | 副词化 | い→**く** | 大きく |
@@ -54,7 +54,7 @@ Japanese adjectives split into **い-type** and **な-type**, with completely di
 |------|------|-------------|
 | Present affirmative | as-is + です | 大きい（です） |
 | Present negative | い→**くない** | 大きくない |
-| Past affirmative | い→**かった** | 大きかった |
+| Past affirmative | い→**かった** (polite: かったです; ❌大きいでした) | 大きかった（です） |
 | Past negative | い→**くなかった** | 大きくなかった |
 | て-form | い→**くて** | 大きくて |
 | Adverb | い→**く** | 大きく |
@@ -303,7 +303,7 @@ Used for superlatives among three or more:
 - 今日は昨日**ほど**暑く**ない**。（今天没有昨天那么热。）
 - 私は彼**ほど**日本語が上手じゃ**ない**。（我日语没有他那么好。）
 
-> **注意**：ほど后面必须用否定形。
+> **注意**：在「AはBほど〜」这个比较句型里，后面必须用否定形（不说「大阪は東京ほど大きい」）。ほど表示"到……的程度"时可以接肯定，以后会学。
 :::
 
 :::en
@@ -313,7 +313,7 @@ Negative comparison, meaning "not to the degree of B":
 - 今日は昨日**ほど**暑く**ない**。（Today is not as hot as yesterday.）
 - 私は彼**ほど**日本語が上手じゃ**ない**。（My Japanese is not as good as his.）
 
-> **Note**: ほど must be followed by a negative form.
+> **Note**: In this comparison pattern (AはBほど〜), the ending must be negative (not 「大阪は東京ほど大きい」). When ほど means "to the extent of", it can take an affirmative; you'll meet that later.
 :::
 
 ### ⑥ AもBも〜 / どちらも〜（都……）||⑥ AもBも〜 / どちらも〜 (Both … and …)

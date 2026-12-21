@@ -13,7 +13,7 @@ This lesson covers quoting and thinking (と思う, かどうか), likeness (の
 | 单词 | 读音 | 含义 |
 |------|------|------|
 | 意見 | いけん | 意见；看法（名）——中性的“看法”，不一定是批评；「意見を言う」发表看法；「意見が合う」意见一致//(n) opinion; view — neutral, not criticism; 「意見を言う」 to give one's opinion; 「意見が合う」 to see eye to eye |
-| 将来 | しょうらい | 将来；未来（名、副词）——指个人的未来；「将来の夢」将来的梦想；「将来、医者になりたい」将来想当医生//(n, adv) future; in the future — one's own future; 「将来の夢」 one's dream for the future; 「将来、医者になりたい」 I want to be a doctor someday |
+| 将来 | しょうらい | 将来；未来（名、副词）——多指个人的将来，也可说「日本の将来」；「将来の夢」将来的梦想；「将来、医者になりたい」将来想当医生//(n, adv) future; in the future — often one's own, but also 「日本の将来」; 「将来の夢」 one's dream for the future; 「将来、医者になりたい」 I want to be a doctor someday |
 | 合格 | ごうかく | 考上；（考试）通过（名、可作动词）——多指考试、录取；「試験に合格する」考试合格；「大学に合格する」考上大学//(n, suru-verb) passing (an exam); being accepted — 「試験に合格する」 to pass an exam; 「大学に合格する」 to get into a university |
 | 不思議 | ふしぎ | 不可思议；奇怪（形容动词）——不一定是贬义；「不思議な話」不可思议的事；「不思議に思う」觉得奇怪//(na-adj) strange; mysterious — puzzling, not necessarily negative; 「不思議な話」 a strange story; 「不思議に思う」 to wonder about |
 | 匂い | におい | 气味；香味（名）——多为中性或好闻，臭味常写作「臭い」；「いい匂い」好闻的味道；「匂いがする」有……的味道//(n) smell; scent — usually pleasant; a bad smell is often written 「臭い」; 「いい匂い」 a nice smell; 「匂いがする」 to smell of something |
@@ -162,7 +162,7 @@ Key distinction:
 1. 明日雨が降る**かどうか**分からない。（不知道明天是否会下雨。）
 2. 彼が来る**かどうか**、聞いてみます。（我去问问他是否来。）
 3. この答えが正しい**かどうか**、確認してください。（请确认这个答案是否正确。）
-4. パーティーに参加できる**かどうか**、まだ決めていない。（还没决定是否能参加派对。）
+4. パーティーに参加する**かどうか**、まだ決めていない。（还没决定是否参加派对。）
 5. あの店がおいしい**かどうか**、食べてみないと分からない。（那家店好不好吃，不吃吃看不知道。）
 6. 彼女が学生**かどうか**知りません。（我不知道她是否是学生。）
 :::
@@ -171,7 +171,7 @@ Key distinction:
 1. 明日雨が降る**かどうか**分からない。(I don't know whether it will rain tomorrow.)
 2. 彼が来る**かどうか**、聞いてみます。(I'll ask whether he's coming.)
 3. この答えが正しい**かどうか**、確認してください。(Please check whether this answer is correct.)
-4. パーティーに参加できる**かどうか**、まだ決めていない。(I haven't decided yet whether I can attend the party.)
+4. パーティーに参加する**かどうか**、まだ決めていない。(I haven't decided yet whether to go to the party.)
 5. あの店がおいしい**かどうか**、食べてみないと分からない。(I won't know whether that restaurant is good until I try it.)
 6. 彼女が学生**かどうか**知りません。(I don't know whether she is a student.)
 :::
@@ -361,18 +361,18 @@ Expresses a command, but softer than 「〜ろ」. Mainly used in **top-down** s
 :::zh
 | 表达 | 礼貌度 | 场合 | 例 |
 |------|--------|------|-----|
-| 〜てください | ★★★★ 礼貌 | 万能（请求） | 座ってください |
-| 〜なさい | ★★★ 稍强硬 | 上→下（父母・老师） | 座りなさい |
-| 〜て | ★★ 随意 | 朋友之间 | 座って |
+| 〜てください | ★★★★ 礼貌 | 一般的请求、指示（对上级用「〜ていただけますか」） | 座ってください |
+| 〜て | ★★★ 随意的请求 | 朋友、家人之间 | 座って |
+| 〜なさい | ★★ 命令，较强硬 | 上→下（父母・老师） | 座りなさい |
 | 〜ろ/〜え（命令形） | ★ 强硬命令 | 男性用语/上→下 | 座れ |
 :::
 
 :::en
 | Expression | Politeness | Situation | Example |
 |------------|-----------|-----------|---------|
-| 〜てください | ★★★★ Polite | Versatile (request) | 座ってください |
-| 〜なさい | ★★★ Somewhat firm | Top → down (parent/teacher) | 座りなさい |
-| 〜て | ★★ Casual | Between friends | 座って |
+| 〜てください | ★★★★ Polite | General requests and instructions (to superiors, use 「〜ていただけますか」) | 座ってください |
+| 〜て | ★★★ Casual request | Between friends and family | 座って |
+| 〜なさい | ★★ A command, rather firm | Top → down (parent/teacher) | 座りなさい |
 | 〜ろ/〜え（命令形） | ★ Strong command | Masculine / top → down | 座れ |
 :::
 
@@ -460,14 +460,14 @@ Expresses a command, but softer than 「〜ろ」. Mainly used in **top-down** s
 
 :::zh
 - 动词辞书形 + 必要がある
-- 动词辞书形 + 必要はない
+- 动词辞书形 + 必要はない（也可以说「必要がない」）
 - 確認する**必要がある**（有必要确认）
 - 急ぐ**必要はない**（没必要着急）
 :::
 
 :::en
 - Verb dictionary form + 必要がある
-- Verb dictionary form + 必要はない
+- Verb dictionary form + 必要はない (「必要がない」 is also correct)
 - 確認する**必要がある** (need to confirm)
 - 急ぐ**必要はない** (no need to hurry)
 :::
@@ -544,7 +544,7 @@ Expresses a command, but softer than 「〜ろ」. Mainly used in **top-down** s
 | 动词类型 | 规则 | 例 |
 |----------|------|-----|
 | 五段动词（1類） | う段 → え段 | 飲む → 飲**め**、書く → 書**け**、行く → 行**け** |
-| 一段动词（2類） | る → ろ | 食べる → 食べ**ろ**、起きる → 起き**ろ** |
+| 一段动词（2類） | る → ろ | 食べる → 食べ**ろ**、起きる → 起き**ろ**（例外：くれる → **くれ**） |
 | カ変（来る） | 来い（**こい**） | — |
 | サ変（する） | **しろ** | — |
 
@@ -563,7 +563,7 @@ Expresses a command, but softer than 「〜ろ」. Mainly used in **top-down** s
 | Verb type | Rule | Example |
 |-----------|------|---------|
 | Godan (Group 1) | u-column → e-column | 飲む → 飲**め**, 書く → 書**け**, 行く → 行**け** |
-| Ichidan (Group 2) | る → ろ | 食べる → 食べ**ろ**, 起きる → 起き**ろ** |
+| Ichidan (Group 2) | る → ろ | 食べる → 食べ**ろ**, 起きる → 起き**ろ** (exception: くれる → **くれ**) |
 | Ka-irregular (来る) | 来い (**こい**) | — |
 | Sa-irregular (する) | **しろ** | — |
 
@@ -803,7 +803,7 @@ Compares two things and says their content, kind or degree is **the same**: "the
 <details>
 <summary>答案 / Answers</summary>
 
-1. 今回の試験は合格できる**と思う**。
+1. 今回の試験に合格できる**と思う**。
 2. 彼がこのプレゼントを気に入る**かどうか**分からない。
 3. 大人**のように**行動し**なさい**。
 4. 台所からいい**匂いがする**。
@@ -819,7 +819,7 @@ Compares two things and says their content, kind or degree is **the same**: "the
 2. 彼女は学生だかどうか知らない。（"不知道她是否是学生"）
 3. 子供のように走れなさい。（"像小孩一样跑！"）
 4. 私はいい匂いがする。（"闻到好闻的气味"）
-5. 行く必要がない。（"没必要去"）
+5. 行くの必要はない。（"没必要去"）
 :::
 
 :::en
@@ -827,7 +827,7 @@ Compares two things and says their content, kind or degree is **the same**: "the
 2. 彼女は学生だかどうか知らない。("I don't know whether she's a student")
 3. 子供のように走れなさい。("Run like a child!")
 4. 私はいい匂いがする。("I smell something nice")
-5. 行く必要がない。("There's no need to go")
+5. 行くの必要はない。("There's no need to go")
 :::
 
 <details>
@@ -838,7 +838,7 @@ Compares two things and says their content, kind or degree is **the same**: "the
 2. ❌ 名词+だかどうか不自然 → ✅ 彼女は学生**かどうか**知らない。（名词/な形容词接かどうか时去掉「だ」）
 3. ❌ 「走れなさい」不存在 → ✅ 子供**のように**走り**なさい**。（ます形去ます + なさい：走ります→走り+なさい）
 4. △ 意思变了（"我身上散发好气味"）→ ✅ いい**匂いがする**。（がする的主语是感觉，不是人）
-5. △ 能听懂，但 → ✅ 行く**必要はない**。（否定时用「は」不用「が」：必要**は**ない）
+5. ❌ 动词和「必要」之间不加「の」 → ✅ 行く**必要はない**。（动词辞书形直接接「必要」；说「行く**必要がない**」也对）
 :::
 
 :::en
@@ -846,7 +846,7 @@ Compares two things and says their content, kind or degree is **the same**: "the
 2. ❌ Noun + だかどうか is unnatural → ✅ 彼女は学生**かどうか**知らない。(Drop 「だ」 when a noun / な-adjective takes かどうか)
 3. ❌ 「走れなさい」 doesn't exist → ✅ 子供**のように**走り**なさい**。(ます-form minus ます + なさい: 走ります→走り+なさい)
 4. △ The meaning changes ("I give off a nice smell") → ✅ いい**匂いがする**。(The subject of がする is the sensation, not a person)
-5. △ Understandable, but → ✅ 行く**必要はない**。(In the negative, use 「は」, not 「が」: 必要**は**ない)
+5. ❌ No 「の」 between a verb and 「必要」 → ✅ 行く**必要はない**。(The dictionary form attaches to 「必要」 directly; 「行く**必要がない**」 is also correct)
 :::
 
 </details>

@@ -61,7 +61,8 @@
 
 **注意**：
 
-- 「いらっしゃる」既是尊敬也用于"在/来/去"，**谦让方需要分两个**：动作方向是去 → 参る，"在某处" → おる
+- 「いらっしゃる」既是尊敬也用于"在/来/去"，**谦让方需要分两个**："去／来" → 参る，"在某处" → おる
+- **参る 和 伺う 不能随便换**：伺う 只用于去**需要尊敬的人那里**（御社に伺います）；参る 是对听话人说得郑重，去哪里都行（大阪へ参ります）。❌ 弟の家に伺います → ✓ 弟の家に参ります
 - いただく 同时是「食べる／飲む」和「もらう」的谦让——上下文区分
 - 商务场合，自我介绍说 **"私は田中と申します"**（不是 言います）——这是必备套路
 :::
@@ -88,7 +89,8 @@
 | 受ける・聞く (orders, bookings) | (none) | **承る** (うけたまわる) | take on, accept (→ point 6) |
 
 **Notes**:
-- いらっしゃる covers "be/come/go" on the sonkeigo side; on the kenjogo side it splits: motion → 参る, location → おる
+- いらっしゃる covers "be/come/go" on the sonkeigo side; on the kenjogo side it splits: going / coming → 参る, location → おる
+- **参る and 伺う are not interchangeable**: 伺う is only for going to **someone you show respect to** (御社に伺います); 参る is polite toward the listener and works for any destination (大阪へ参ります). ❌ 弟の家に伺います → ✓ 弟の家に参ります
 - いただく serves both 食べる/飲む and もらう — context disambiguates
 - Self-introduction: **"私は田中と申します"** (not 言います) — a business essential phrase
 :::
@@ -136,7 +138,7 @@
 ### 接续||Conjugation
 :::zh
 - 和语动词：お + ます形（去ます） + します
-- 汉语动词：ご + 汉语 + します
+- 汉语动词：ご + 汉语 + します（少数例外用「お」：お電話します、お掃除します；返事 两种都说：お返事／ご返事）
 - 更郑重：お／ご + 〜 + いたします
 - 主语必须是自己（或我方），而且动作要涉及对方
 
@@ -160,7 +162,7 @@
 
 :::en
 - Native verbs: お + masu-stem + します
-- Sino-Japanese verbs: ご + kanji compound + します
+- Sino-Japanese verbs: ご + kanji compound + します (a few take 「お」: お電話します, お掃除します; 返事 takes either: お返事／ご返事)
 - More formal: お／ご + 〜 + いたします
 - The subject must be yourself (or your side), and the action must involve the other person
 

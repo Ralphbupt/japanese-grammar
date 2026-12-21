@@ -13,7 +13,7 @@
 | 白い | しろい | 白；白色的（形容词）——名词是「白」；「白い雪」白雪//(i-adj) white — the noun is 「白」; 「白い雪」 white snow |
 | 性格 | せいかく | 性格；脾气（名）——「性格がいい」性格好；「性格が合わない」性格不合//(n) personality; character — 「性格がいい」 good-natured; 「性格が合わない」 to not get along |
 | 具合 | ぐあい | （身体、机器）状况（名）——「具合が悪い」身体不舒服；「具合はどう」感觉怎么样//(n) condition; state (of health, a machine) — 「具合が悪い」 to feel unwell; 「具合はどう」 how are you feeling? |
-| 迷子 | まいご | 走失的孩子；迷路（名）——大人也可开玩笑地说；「迷子になる」迷路//(n) lost child; getting lost — adults use it jokingly too; 「迷子になる」 to get lost |
+| 迷子 | まいご | 走失的孩子；迷路（名）——大人迷路也可以说；「迷子になる」迷路//(n) lost child; getting lost — also said of adults who get lost; 「迷子になる」 to get lost |
 | 景色 | けしき | 景色；风景（名）——「景色がいい」风景好；「窓からの景色」窗外的景色//(n) scenery; view — 「景色がいい」 the view is lovely; 「窓からの景色」 the view from the window |
 | 優しい | やさしい | 温柔；和善（形容词）——指性格，“容易”写作「易しい」；「優しい人」温柔的人//(i-adj) kind; gentle — about personality; "easy" is the homophone 「易しい」; 「優しい人」 a kind person |
 
@@ -225,7 +225,7 @@ Besides inference ("it seems…"), みたいだ also makes a **comparison**: "li
 | Point | ようだ | みたいだ |
 |-------|-------|---------|
 | Register | Written / formal | Spoken / everyday |
-| Conjugation | な-adj / noun needs な / の | Attach directly to plain form |
+| Conjugation | な-adj / noun needs な / の | Everything attaches directly (no な / の / だ) |
 | Use | Reports, essays, news | Chatting with friends, daily talk |
 | Modifying noun | 学生のような人 | 学生みたいな人 |
 | Modifying verb | 夢のように消えた | 夢みたいに消えた |
@@ -310,12 +310,12 @@ Noun + らしい = having the qualities expected of that noun:
 :::zh
 | | 根据 | 确定度 | 语感 | 信息来源 |
 |---|---|---|---|---|
-| 〜そうだ（传闻） | 明确的信息来源 | ★★★★ | "据某某说" | 必须有明确来源 |
+| 〜そうだ（传闻） | 明确的信息来源 | ★★★★ | "据某某说" | 有信息来源（句中可以不说） |
 | 〜らしい | 不太确定的传闻/间接推断 | ★★★ | "好像是" | 来源可以模糊 |
 | 〜ようだ/みたいだ | 自己的观察+思考 | ★★★ | "看起来/我觉得好像" | 主要靠自己判断 |
 
 > **深层辨析**：
-> - 「田中さんは病気だ**そうだ**」→ 有人亲口告诉我（信息来源明确）
+> - 「田中さんは病気だ**そうだ**」→ 我听说或读到的，原样转述（不加自己的判断）
 > - 「田中さんは病気**らしい**」→ 好像是病了（也许听说的，也许看他老不来判断的，来源模糊）
 > - 「田中さんは病気の**ようだ**」→ 我自己观察后觉得他好像病了（强调自己的判断）
 :::
@@ -323,12 +323,12 @@ Noun + らしい = having the qualities expected of that noun:
 :::en
 | | Basis | Certainty | Nuance | Source |
 |---|---|---|---|---|
-| 〜そうだ (hearsay) | Explicit information source | ★★★★ | "According to [source]…" | Must have a clear source |
+| 〜そうだ (hearsay) | Explicit information source | ★★★★ | "According to [source]…" | Relays information from a source (need not be stated) |
 | 〜らしい | Uncertain hearsay / indirect inference | ★★★ | "Apparently…" | Source can be vague |
 | 〜ようだ/みたいだ | Personal observation + reasoning | ★★★ | "Seems like / I feel like…" | Based primarily on own judgment |
 
 > **Deeper distinctions**:
-> - 「田中さんは病気だ**そうだ**」→ Someone told me directly (clear source)
+> - 「田中さんは病気だ**そうだ**」→ I heard or read it and am passing it on (no judgment of my own)
 > - 「田中さんは病気**らしい**」→ Apparently sick (maybe heard it, maybe inferred from his absence — vague source)
 > - 「田中さんは病気の**ようだ**」→ Based on my own observation, he seems sick (emphasizes personal judgment)
 :::
@@ -341,14 +341,14 @@ Noun + らしい = having the qualities expected of that noun:
 
 :::zh
 - 名词 + っぽい
-- 动词ます形（去ます）+ っぽい
-- い形容词（去い）+ っぽい
+- 动词ます形（去ます）+ っぽい（只限少数词：忘れっぽい、怒りっぽい、飽きっぽい 等）
+- い形容词（去い）+ っぽい（只限少数词：安っぽい、白っぽい、黒っぽい 等）
 :::
 
 :::en
 - Noun + っぽい
-- Verb ます-stem + っぽい
-- い-adjective (drop い) + っぽい
+- Verb ます-stem + っぽい (only a few verbs: 忘れっぽい, 怒りっぽい, 飽きっぽい…)
+- い-adjective (drop い) + っぽい (only a few: 安っぽい, 白っぽい, 黒っぽい…)
 :::
 
 ### 含义||Meaning
@@ -571,23 +571,23 @@ Colloquial expression meaning "kind of gives the feeling of…" or "tends to…"
 
 :::zh
 1. 美味し**そう**（样态：自己看到外观）
-2. **そう**（传闻：田中さんから聞いた＝有明确来源）
-3. **ようだ** / **みたいだ**（看到天色变暗而推断）／**かもしれない**（也许会下。注意：空格前是辞书形降る，不能接样态そうだ；要用样态须说「降り**そうだ**」＝看天色快下了）
+2. **そう**（传闻：田中さんから聞いた＝有明确来源）／**らしい** 也可以（语气更不确定）
+3. **ようだ** / **みたいだ**（看到天色变暗而推断）／**だろう**（大概会下）／**かもしれない**（也许会下。注意：空格前是辞书形降る，不能接样态そうだ；要用样态须说「降り**そうだ**」＝看天色快下了）
 4. 男**らしい**（典型性：褒义，有男子气概）
 5. **でしょう**（推测：天气预报常用表达）
 6. 辛**そうだ**（样态：看外观判断）／辛い**かもしれない**（也许辣→不确定）
-7. **ようだ** / **みたいだ** / **らしい**（根据证据推断）
+7. **ようだ** / **みたいだ** / **らしい**（根据证据推断）；**かもしれない**、**だろう** 也说得通
 8. 怒り**っぽい**（容易生气→っぽい表示"容易做某事"）
 :::
 
 :::en
 1. 美味し**そう** (appearance: you're looking at it right now)
-2. **そう** (hearsay: 田中さんから聞いた = clear source)
-3. **ようだ** / **みたいだ** (inferring from the darkening sky) / **かもしれない** (maybe it'll rain. Note: the blank follows the dictionary form 降る, so appearance そうだ doesn't fit; for that you'd say 「降り**そうだ**」 = the sky looks like it's about to rain)
+2. **そう** (hearsay: 田中さんから聞いた = clear source) / **らしい** also works (sounds less certain)
+3. **ようだ** / **みたいだ** (inferring from the darkening sky) / **だろう** (it will probably rain) / **かもしれない** (maybe it'll rain. Note: the blank follows the dictionary form 降る, so appearance そうだ doesn't fit; for that you'd say 「降り**そうだ**」 = the sky looks like it's about to rain)
 4. 男**らしい** (typicality: positive, truly manly)
 5. **でしょう** (conjecture: standard tone for weather forecasts)
 6. 辛**そうだ** (appearance: judging by looks) / 辛い**かもしれない** (maybe spicy → uncertain)
-7. **ようだ** / **みたいだ** / **らしい** (inferring from evidence)
+7. **ようだ** / **みたいだ** / **らしい** (inferring from evidence); **かもしれない** and **だろう** are possible too
 8. 怒り**っぽい** (gets angry easily → っぽい expresses a tendency)
 :::
 
@@ -656,7 +656,7 @@ Translate the following into Japanese (more than one answer may be correct):
 
 1. 彼女は怒っている**かもしれない**。
 2. あの試験は難しい**そうだ**。（传闻） // あの試験は難しい**そうだ**。(hearsay)
-3. 彼は優しい**ようだ**。/ 彼は優しい**みたいだ**。（根据他的言行推断） // 彼は優しい**ようだ**。/ 彼は優しい**みたいだ**。(inferred from what he says and does)
+3. 彼は優しい**ようだ**。/ 彼は優しい**みたいだ**。（根据他的言行推断）/ 彼は優し**そうだ**。（看样子） // 彼は優しい**ようだ**。/ 彼は優しい**みたいだ**。(inferred from what he says and does) / 彼は優し**そうだ**。(from the way he comes across)
 4. 彼は優しい**そうだ**。（传闻：听说的）/ 彼は優しい**らしい**。 // 彼は優しい**そうだ**。(hearsay: heard it) / 彼は優しい**らしい**。
 5. 彼女は女**らしい**。（典型性：褒义） // 彼女は女**らしい**。(typicality: positive)
 6. あのかばんは高**そうだ**。（样态：看外观） // あのかばんは高**そうだ**。(appearance: judging by looks)

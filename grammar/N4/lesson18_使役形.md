@@ -27,7 +27,7 @@
 | 眠る | ねむる | 睡着；入睡（自动词）——指处于睡眠状态，「寝る」还可指上床躺下；「ぐっすり眠る」睡得很香；「眠れない」睡不着//(v, intrans.) to sleep; to fall asleep — being asleep; 「寝る」 can also mean just going to bed; 「ぐっすり眠る」 to sleep soundly; 「眠れない」 can't sleep |
 | 泣く | なく | 哭；哭泣（自动词）——用于人，动物鸣叫写作「鳴く」；「赤ちゃんが泣く」婴儿哭；「泣き出す」哭起来//(v, intrans.) to cry; to weep — of people; animals' cries are written 「鳴く」; 「赤ちゃんが泣く」 a baby cries; 「泣き出す」 to burst into tears |
 | 踏む | ふむ | 踩；踏（他动词）——「足を踏まれる」被踩了脚；「ブレーキを踏む」踩刹车//(v, trans.) to step on; to tread on — 「足を踏まれる」 to have one's foot stepped on; 「ブレーキを踏む」 to hit the brakes |
-| 叱る | しかる | 训斥；责骂（他动词）——上对下为纠正而批评，「怒る」只是发火；「子供を叱る」训孩子；「先生に叱られる」被老师批评//(v, trans.) to scold; to tell off — a parent, teacher or boss correcting someone; 「怒る」 is just getting angry; 「子供を叱る」 to scold a child; 「先生に叱られる」 to get told off by the teacher |
+| 叱る | しかる | 训斥；责骂（他动词）——上对下为纠正而批评，「怒る」本义是发火，口语也常当"训"用（先生に怒られた）；「子供を叱る」训孩子；「先生に叱られる」被老师批评//(v, trans.) to scold; to tell off — a parent, teacher or boss correcting someone; 「怒る」 is basically getting angry, though in speech it also means telling off (先生に怒られた); 「子供を叱る」 to scold a child; 「先生に叱られる」 to get told off by the teacher |
 | 誘う | さそう | 邀请；约（他动词）——「友達を映画に誘う」约朋友看电影；「誘ってくれる」（别人）约我//(v, trans.) to invite; to ask (someone) out — 「友達を映画に誘う」 to invite a friend to a movie; 「誘ってくれる」 someone invites me |
 | 褒める | ほめる | 表扬；夸奖（他动词）——「先生に褒められる」被老师表扬；「褒めて伸ばす」用表扬来培养//(v, trans.) to praise; to compliment — 「先生に褒められる」 to be praised by the teacher; 「褒めて伸ばす」 to bring out the best by praising |
 | 盗む | ぬすむ | 偷；盗窃（他动词）——「財布を盗まれる」钱包被偷；「人の物を盗む」偷别人东西//(v, trans.) to steal — 「財布を盗まれる」 to have one's wallet stolen; 「人の物を盗む」 to steal other people's things |
@@ -46,15 +46,17 @@
 ### 含义||Meaning
 
 :::zh
-表示"让某人做某事"或"允许某人做某事"。有两种语感：
+表示"让某人做某事"或"允许某人做某事"，也表示"引发某种情绪或结果"。有三种用法：
 - **强制**：叫/命令某人做
 - **允许**：允许/放任某人做
+- **引发**：使某人产生某种情绪或结果（泣かせる、笑わせる、待たせる）；泣く、笑う 这类情绪动词，人只用を
 :::
 
 :::en
-Expresses "making someone do something" or "letting/allowing someone do something." Two nuances:
+Expresses "making someone do something" or "letting/allowing someone do something"; it can also mean causing a feeling or result. Three uses:
 - **Coercion**: ordering/commanding someone to do something
 - **Permission**: allowing/letting someone do something freely
+- **Causing**: bringing about a feeling or result (泣かせる, 笑わせる, 待たせる); with emotion verbs such as 泣く and 笑う the person takes only を
 :::
 
 ### 接续||Conjugation Rules
@@ -132,7 +134,7 @@ Expresses "making someone do something" or "letting/allowing someone do somethin
 - 母は子供**を**遊ば**せている**。（妈妈让孩子在玩。）
 - 彼女**を**泣か**せた**。（把她弄哭了。）
 - コーチは選手**を**走ら**せた**。（教练让选手跑步。）
-- 赤ちゃん**を**寝か**せた**。（把宝宝哄睡了。）
+- 赤ちゃん**を**寝か**せた**。（把宝宝哄睡了。→「寝かせる」是单独的他动词"哄睡"；「寝る」的使役形是「寝させる」）
 - 彼の話は皆**を**笑わ**せた**。（他的话把大家逗笑了。）
 - 先生は遅刻した学生**を**廊下に立た**せた**。（老师让迟到的学生站在走廊。）
 
@@ -144,7 +146,7 @@ Expresses "making someone do something" or "letting/allowing someone do somethin
 - 母は子供**を**遊ば**せている**。(Mom is letting the child play.)
 - 彼女**を**泣か**せた**。(I made her cry.)
 - コーチは選手**を**走ら**せた**。(The coach made the athletes run.)
-- 赤ちゃん**を**寝か**せた**。(I put the baby to sleep.)
+- 赤ちゃん**を**寝か**せた**。(I put the baby to sleep. → 「寝かせる」 is a separate transitive verb, "to put to bed"; the causative of 「寝る」 is 「寝させる」)
 - 彼の話は皆**を**笑わ**せた**。(His story made everyone laugh.)
 - 先生は遅刻した学生**を**廊下に立た**せた**。(The teacher made the late student stand in the hallway.)
 
@@ -257,7 +259,7 @@ Allowing someone to do what they want, often used with 「〜てあげる」:
 
 1. 一言言わ**せてください**。（请让我说一句。）
 2. 考え**させてください**。（请让我想想。）
-3. 確認**させていただきます**。（请允许我确认一下。→ 最礼貌）
+3. 確認**させていただきます**。（请允许我确认一下。→ 谦逊地告知，不等对方答应）
 4. 自己紹介**させていただきます**。（请允许我做自我介绍。→ 商务常用）
 5. 先に帰ら**せてもらえませんか**。（可以让我先回去吗？）
 6. 少し休ま**せてください**。（请让我休息一下。）
@@ -270,7 +272,7 @@ A very common polite request meaning "please allow me to...":
 
 1. 一言言わ**せてください**。(Please let me say one thing.)
 2. 考え**させてください**。(Please let me think about it.)
-3. 確認**させていただきます**。(Please allow me to confirm. → Most formal/polite)
+3. 確認**させていただきます**。(Allow me to confirm. → humbly announcing it, not waiting for a yes)
 4. 自己紹介**させていただきます**。(Please allow me to introduce myself. → Common in business)
 5. 先に帰ら**せてもらえませんか**。(Would it be possible for me to leave early?)
 6. 少し休ま**せてください**。(Please let me take a short break.)
@@ -341,25 +343,25 @@ The combination of causative form with giving/receiving expressions is extremely
 :::zh
 "别人允许我做某事"→ 我心怀感激。
 
-1. 今日は早く帰ら**せてもらいます**。（今天请允许我早点回去。→ 客气）
-2. この件について意見を言わ**せてもらいます**。（关于这件事请允许我发表意见。）
+1. 今日は早く帰ら**せてもらいます**。（今天我就早点回去了。→ 已得到同意，或单方面告知；不是请求）
+2. この件について意見を言わ**せてもらいます**。（关于这件事，我要说说我的意见。）
 3. ちょっと休ま**せてもらっても**いいですか。（可以让我休息一下吗？）
 4. 先輩のおかげで、いい経験を**させてもらった**。（多亏前辈，让我获得了好的经验。）
 5. 留学**させてもらって**、親に感謝している。（父母让我去留学了，我很感激。）
 
-> **ポイント**：说话人立场 = 接受恩惠的一方。比させてください更谦虚。
+> **ポイント**：说话人立场 = 接受恩惠的一方。注意「〜させてもらいます」是告知，没得到同意就说会显得强硬；要请求许可，用「〜させてもらえますか／もらえませんか」或「〜させてください」。
 :::
 
 :::en
 "Someone allows me to do something" → I am grateful.
 
-1. 今日は早く帰ら**せてもらいます**。(I'll take the liberty of going home early today. → polite)
-2. この件について意見を言わ**せてもらいます**。(Allow me to share my opinion on this matter.)
+1. 今日は早く帰ら**せてもらいます**。(I'm going home early today. → already agreed, or simply announced; not a request)
+2. この件について意見を言わ**せてもらいます**。(I'm going to give my opinion on this matter.)
 3. ちょっと休ま**せてもらっても**いいですか。(Would it be alright if I took a short break?)
 4. 先輩のおかげで、いい経験を**させてもらった**。(Thanks to my senior, I was given the chance to have a great experience.)
 5. 留学**させてもらって**、親に感謝している。(My parents let me study abroad, and I'm grateful.)
 
-> **Key point**: The speaker's position = the one receiving the favor. More humble than させてください.
+> **Key point**: The speaker's position = the one receiving the favor. Note that 「〜させてもらいます」 announces what you will do; without prior agreement it can sound pushy. To ask permission, use 「〜させてもらえますか／もらえませんか」 or 「〜させてください」.
 :::
 
 ### ③ 〜させてくれる（别人让我做 = 我感谢别人）||させてくれる (Someone lets me do = I appreciate them)
@@ -397,7 +399,7 @@ The combination of causative form with giving/receiving expressions is extremely
 | させてもらう | 别人→我 | 别人允许我做（我感恩） | 休ませてもらった |
 | させてくれる | 别人→我 | 别人允许我做（别人真好） | 母がさせてくれた |
 | させてください | — | 请求允许 | 考えさせてください |
-| させていただく | — | 最礼貌的请求/谦虚 | 確認させていただきます |
+| させていただく | — | 谦逊地告知自己要做（请求许可用「させていただけませんか」） | 確認させていただきます |
 :::
 
 :::en
@@ -407,7 +409,7 @@ The combination of causative form with giving/receiving expressions is extremely
 | させてもらう | Others → me | They allow me (I'm grateful) | 休ませてもらった |
 | させてくれる | Others → me | They allow me (how kind) | 母がさせてくれた |
 | させてください | — | Polite request | 考えさせてください |
-| させていただく | — | Most polite request / humble | 確認させていただきます |
+| させていただく | — | Humbly announcing what you will do (to ask permission: 「させていただけませんか」) | 確認させていただきます |
 :::
 
 ---
@@ -425,7 +427,7 @@ The combination of causative form with giving/receiving expressions is extremely
 | 例 | 野菜を食べさせた（逼着吃） | 好きな物を食べさせた（让他吃想吃的） |
 
 > **同一个句子在不同语境下意思可以完全不同**：
-> 子供を泣かせた → 欺负哭了（强制） / 感动哭了（结果）
+> 子供を遊ばせた → 叫孩子去玩（强制） / 孩子想玩就让他玩（允许）
 :::
 :::en
 | | Coercion | Permission |
@@ -436,7 +438,7 @@ The combination of causative form with giving/receiving expressions is extremely
 | Example | 野菜を食べさせた (forced to eat veggies) | 好きな物を食べさせた (let them eat what they want) |
 
 > **The same sentence can mean completely different things in different contexts:**
-> 子供を泣かせた → Made the child cry by bullying (coercion) / Moved the child to tears (result)
+> 子供を遊ばせた → Told the child to go and play (coercion) / Let the child play as they wished (permission)
 :::
 
 ### 辨析②：させる vs してもらう||させる vs してもらう
@@ -453,7 +455,7 @@ The combination of causative form with giving/receiving expressions is extremely
 - 先生は学生にレポートを書か**せた**。（老师命令学生写报告。）
 - 先生は学生にレポートを書いて**もらった**。（老师请学生帮忙写了一份报告。← 不是布置作业，而是请学生帮自己的忙，比如帮忙整理调查报告）
 
-> **实用提示**：对上级/平辈用してもらう，对下级可以用させる。日常生活中，してもらう比させる更常用、更礼貌。
+> **实用提示**：对平辈用してもらう，对上级用していただく，对下级可以用させる。日常生活中，してもらう比させる更常用、更礼貌。
 :::
 
 :::en
@@ -468,7 +470,7 @@ Both can express "having someone do something," but the nuance is completely dif
 - 先生は学生にレポートを書か**せた**。(The teacher ordered the students to write a report.)
 - 先生は学生にレポートを書いて**もらった**。(The teacher asked the students to write a report for them. ← not homework, but a favor to the teacher, e.g. helping with a survey report)
 
-> **Practical tip**: Use してもらう for superiors/equals; させる can be used for subordinates. In daily life, してもらう is more common and polite than させる.
+> **Practical tip**: Use してもらう for equals and していただく for superiors; させる can be used for subordinates. In daily life, してもらう is more common and polite than させる.
 :::
 
 ### 辨析③：させてもらう vs させてくれる||させてもらう vs させてくれる
@@ -508,9 +510,9 @@ Both mean "someone allowed me to do something," but the viewpoint differs:
 :::zh
 | | させてください | させていただきます |
 |---|---|---|
-| 礼貌度 | ★★★ 普通礼貌 | ★★★★★ 最高敬语 |
+| 礼貌度 | ★★★ 普通礼貌 | ★★★★★ 谦让语，很正式 |
 | 场合 | 日常/一般请求 | 商务/正式场合 |
-| 语感 | 请让我做 | 恕我冒昧做…… |
+| 语感 | 请让我做（等对方答应） | 我来做……（谦逊地告知；请求许可用「〜させていただけませんか」） |
 | 例 | 説明させてください（请让我说明） | 説明させていただきます（请允许我说明） |
 
 - 面接：「自己紹介**させていただきます**。」（面试：请允许我做自我介绍。）
@@ -521,9 +523,9 @@ Both mean "someone allowed me to do something," but the viewpoint differs:
 :::en
 | | させてください | させていただきます |
 |---|---|---|
-| Politeness | ★★★ Standard polite | ★★★★★ Highest keigo |
+| Politeness | ★★★ Standard polite | ★★★★★ Humble, very formal |
 | Setting | Daily / general requests | Business / formal |
-| Nuance | Please let me do | Allow me to humbly do... |
+| Nuance | Please let me do (waits for a yes) | I will humbly do... (an announcement; to ask permission use 「〜させていただけませんか」) |
 | Example | 説明させてください (please let me explain) | 説明させていただきます (allow me to explain) |
 
 - Job interview: 「自己紹介**させていただきます**。」(Allow me to introduce myself.)

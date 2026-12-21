@@ -1,11 +1,11 @@
 # Lesson 09 – 条件表达 と・ば||Conditionals: と・ば — How to Say “If” in Japanese
 
 :::zh
-这是N5-N4的**最大难点之一**。四种条件表达看起来都是"如果"，但用法完全不同。本课内容较多，安排两天学习。
+这是N5-N4的**最大难点之一**。四种条件表达看起来都是"如果"，用法有重叠，但各有各的语感和限制。本课内容较多，安排两天学习。
 :::
 
 :::en
-This is **one of the biggest challenges** in N5-N4. All four conditional forms can translate as "if", but their usage is completely different. There is a lot of content here — plan for two days.
+This is **one of the biggest challenges** in N5-N4. All four conditional forms can translate as "if"; their uses overlap, but each has its own nuance and restrictions. There is a lot of content here — plan for two days.
 :::
 
 ## 本课单词表||Vocabulary
@@ -64,7 +64,7 @@ This is **one of the biggest challenges** in N5-N4. All four conditional forms c
 |------|------|---------|
 | と | dictionary / ない form + と | Natural / inevitable (once A, B always follows) |
 | ば | conditional form + ば | Hypothetical premise (if A, then B) |
-| たら | た form + ら | After completion / what if (after A / in case A) |
+| たら | た form + ら | After completion / what if (after A / if A happens) |
 | なら | noun / plain form + なら | Topic-based hypothesis (if we're talking about A…) → Lesson 10 |
 :::
 
@@ -174,7 +174,7 @@ This is **one of the biggest challenges** in N5-N4. All four conditional forms c
 
 :::zh
 > **と的后面不能接意志/请求/命令！**
-> 因为と表达"自然/必然"的因果，后面的结果必须是自然发生的，不能是人为的意志行为。
+> 因为と表达"一A就必然/总是B"，后面不能是说话人当场的意志、请求、命令、建议。说习惯时，后面可以是人的动作（家に帰ると、すぐシャワーを浴びる）。
 >
 > ❌ 雨が降ると、傘を持っていってください。
 > ✅ 雨が降ったら、傘を持っていってください。
@@ -185,7 +185,7 @@ This is **one of the biggest challenges** in N5-N4. All four conditional forms c
 
 :::en
 > **と cannot be followed by volitional / request / command expressions!**
-> Because と expresses a natural/inevitable cause-and-effect, the result must happen naturally — it cannot be an intentional human action.
+> Because と means "whenever A, B always follows", the second clause cannot be the speaker's intention, request, command or advice for this occasion. A human action is fine when it describes a habit (家に帰ると、すぐシャワーを浴びる).
 >
 > ❌ 雨が降ると、傘を持っていってください。
 > ✅ 雨が降ったら、傘を持っていってください。（If it rains, please take an umbrella.）
@@ -210,6 +210,7 @@ This is **one of the biggest challenges** in N5-N4. All four conditional forms c
 | い形容词 | い→**ければ** | 高い→高**ければ**、いい→**よければ** |
 | な形容词 | 〜**であれば** / 〜**なら** | 静かであれば |
 | 名词 | 〜**であれば** / 〜**なら** | 学生であれば |
+| 否定 | ない→**なければ** | 行かない→行か**なければ**、高くない→高く**なければ**、学生でない→学生で**なければ** |
 :::
 
 :::en
@@ -222,6 +223,7 @@ This is **one of the biggest challenges** in N5-N4. All four conditional forms c
 | い-adjective | い → **ければ** | 高い→高**ければ**, いい→**よければ** |
 | な-adjective | 〜**であれば** / 〜**なら** | 静かであれば |
 | Noun | 〜**であれば** / 〜**なら** | 学生であれば |
+| Negative | ない → **なければ** | 行かない→行か**なければ**, 高くない→高く**なければ**, 学生でない→学生で**なければ** |
 :::
 
 ### 一类动词假定形：う段→え段||Group 1 verb conditional: う-column → え-column
@@ -339,7 +341,7 @@ Verb た-form + ら (straightforward!)
 :::
 
 :::en
-**"After A is done, B"** or **"In case A, B"** — the most versatile conditional form.
+**"After A is done, B"** or **"If A should happen, B"** — the most versatile conditional form.
 :::
 
 ### 用法||Usage
@@ -390,6 +392,8 @@ Verb た-form + ら (straightforward!)
 3. 窓を開け**たら**、雨が降っていた。（一开窗发现在下雨。）
 4. 日本に来**たら**、すぐ日本語に慣れた。（来了日本之后很快就习惯日语了。）
 5. よく見**たら**、友達だった。（仔细一看，原来是朋友。）
+
+> 后句是没料到的事或自然的结果，不能是自己有意做的动作：❌ 家に帰ったら、シャワーを浴びた。→ ✅ 家に帰って、シャワーを浴びた。
 :::
 
 :::en
@@ -398,13 +402,15 @@ Verb た-form + ら (straightforward!)
 3. 窓を開け**たら**、雨が降っていた。（When I opened the window, it was raining.）
 4. 日本に来**たら**、すぐ日本語に慣れた。（After coming to Japan, I quickly got used to Japanese.）
 5. よく見**たら**、友達だった。（When I looked closely, it turned out to be a friend.）
+
+> The second clause is something you found or that happened, not something you did on purpose: ❌ 家に帰ったら、シャワーを浴びた。→ ✅ 家に帰って、シャワーを浴びた。
 :::
 
 ### たらの超能力||The superpower of たら
 
 :::zh
 > **たら是最万能的条件表达**。当你不确定用哪个时，用たら几乎不会出错。
-> 它可以接意志、请求、命令，没有什么限制。
+> 它可以接意志、请求、命令，限制很少。
 > 日常会话中，日本人使用频率最高的条件表达就是たら。
 :::
 
@@ -436,7 +442,7 @@ Verb た-form + ら (straightforward!)
 |---|---|---|---|
 | 一按按钮就开 | ✅ ボタンを押すと開く。（陈述事实） | ✅ ボタンを押せば開く。（假设） | △ ボタンを押したら開く。（说那一次） |
 | 便宜的话就买 | △ 安いと買う。（只能表习惯：一便宜就会买） | ✅ 安ければ買う。（一般论） | ✅ 安かったら買う。（那件便宜就买） |
-| 到了请联系我 | ❌ 着くと連絡して。 | △ 着けば連絡して。（生硬） | ✅ 着いたら連絡して。（最自然） |
+| 到了请联系我 | ❌ 着くと連絡して。 | ❌ 着けば連絡して。（前半是动作时，ば后不接请求） | ✅ 着いたら連絡して。（最自然） |
 
 > **一句话记住**：说道理用 **ば**，说规律用 **と**，其余一律用 **たら**。
 :::
@@ -459,7 +465,7 @@ A single view of how this lesson's three forms differ. The fourth form, **なら
 |---|---|---|---|
 | Press the button and it opens | ✅ ボタンを押すと開く。(stating a fact) | ✅ ボタンを押せば開く。(hypothetical) | △ ボタンを押したら開く。(that one time) |
 | I'll buy it if it's cheap | △ 安いと買う。(habit only: "whenever it's cheap, I buy it") | ✅ 安ければ買う。(as a rule) | ✅ 安かったら買う。(if that one is cheap) |
-| Call me when you arrive | ❌ 着くと連絡して。 | △ 着けば連絡して。(stiff) | ✅ 着いたら連絡して。(most natural) |
+| Call me when you arrive | ❌ 着くと連絡して。 | ❌ 着けば連絡して。(no request after ば when the first clause is an action) | ✅ 着いたら連絡して。(most natural) |
 
 > **One line to remember**: use **ば** for principles, **と** for laws of nature, and **たら** for everything else.
 :::

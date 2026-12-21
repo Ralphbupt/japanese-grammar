@@ -36,11 +36,11 @@
 ### 接续||Conjugation
 :::zh
 动词て形 + おく
-- 口语缩略：ておく → とく、ておいて → といて、ておこう → とこう
+- 口语缩略：ておく → とく、ておいて → といて、ておこう → とこう；でおく → どく（読んでおく → 読んどく）
 :::
 :::en
 Verb て-form + おく
-- Colloquial contractions: ておく → とく, ておいて → といて, ておこう → とこう
+- Colloquial contractions: ておく → とく, ておいて → といて, ておこう → とこう; でおく → どく (読んでおく → 読んどく)
 :::
 
 ### 含义||Meaning
@@ -148,7 +148,7 @@ Transitive verb て-form + ある
 |---|---|---|---|---|
 | 核心语义 | 状态持续／正在进行 | 有意为之的结果状态 | 事先准备／暂时放置 | 完了／遗憾 |
 | 动词类型 | 自动词 or 他动词 | **只接他动词** | 自动词 or 他动词 | 自动词 or 他动词 |
-| 助词 | が（自）／を（他） | **が** | **を** | を |
+| 助词 | が（自）／を（他） | **が** | **を** | が（自）／を（他） |
 | 有意性 | 不一定有意 | **一定有人为意图** | **一定有目的** | 常含非本意 |
 | 视角 | 单纯描述状态 | **观察者**（看到结果） | **动作者**（我做的） | 动作者 |
 
@@ -176,7 +176,7 @@ All four are "て-form + auxiliary verb", and they are the easiest group in N4 t
 |---|---|---|---|---|
 | Core meaning | Ongoing state / in progress | Intentional resultant state | Advance preparation / leave as is | Completion / regret |
 | Verb type | Intransitive or transitive | **Transitive only** | Intransitive or transitive | Intransitive or transitive |
-| Particle | が (intrans.) / を (trans.) | **が** | **を** | を |
+| Particle | が (intrans.) / を (trans.) | **が** | **を** | が (intrans.) / を (trans.) |
 | Intentionality | Not necessarily intentional | **Always implies human intent** | **Always purposeful** | Often unintended |
 | Perspective | Simply describes a state | **Observer** (sees the result) | **Actor** (I did it) | Actor |
 
@@ -268,22 +268,22 @@ Verb て-form + 以来
 | | て以来 | てから | たばかり |
 |---|---|---|---|
 | 含义 | 自从A之后一直…… | A之后做B | 刚做完A |
-| 时间感 | 长期持续 | 单纯先后 | 刚刚（短时间） |
+| 时间感 | 长期持续 | 先后顺序；也可表"自从"（来てから三年になる） | 主观上觉得不久（几个月也行） |
 | 语感 | 书面/正式 | 通用 | 口语也用 |
 | 例 | 来て以来、ずっと住んでいる | 来てから、買い物した | 来たばかりだ |
 
-> て以来的后面几乎都是"一直持续的状态"，不能接"一次性动作"。
+> て以来的后面接"一直持续的状态"，或"从那以后发生的变化"（生活が変わった、書かなくなった），不能接"一次性动作"。
 > ❌ 来て以来、買い物した → ✅ 来てから、買い物した
 :::
 :::en
 | | て以来 | てから | たばかり |
 |---|---|---|---|
 | Meaning | Ever since A, continuously… | After A, do B | Just did A |
-| Time feel | Long-term continuation | Simple sequence | Just now (short time) |
+| Time feel | Long-term continuation | Sequence; also "since" (来てから三年になる) | Feels recent to the speaker (even a few months) |
 | Register | Written / formal | General | Also used in speech |
 | Example | 来て以来、ずっと住んでいる | 来てから、買い物した | 来たばかりだ |
 
-> て以来 is almost always followed by a continuing state — not a one-time action.
+> て以来 is followed by a continuing state, or a change that has taken place since then (生活が変わった, 書かなくなった) — not a one-time action.
 > ❌ 来て以来、買い物した → ✅ 来てから、買い物した
 :::
 
@@ -318,12 +318,14 @@ Verb て-form + 以来
 
 :::zh
 - 动词た形 + まま：つけた**まま**、開けた**まま**、座った**まま**
+- 动词ない形 + まま（没……就……）：知らない**まま**、食べない**まま**
 - 名词 + の + まま：昔の**まま**、子供の**まま**；指示词：その**まま**、この**まま**
 - 句型：「〜たまま、〜する」（保持那个状态做另一件事）／「〜たままだ」（一直是那个状态）／「〜たままにする」（故意保持不动）
 :::
 
 :::en
 - Verb た-form + まま: つけた**まま**, 開けた**まま**, 座った**まま**
+- Verb ない-form + まま (without having done): 知らない**まま**, 食べない**まま**
 - Noun + の + まま: 昔の**まま**, 子供の**まま**; demonstratives: その**まま**, この**まま**
 - Patterns: 「〜たまま、〜する」 (do something else with that state unchanged) / 「〜たままだ」 (it has stayed that way) / 「〜たままにする」 (leave it that way on purpose)
 :::
@@ -403,22 +405,22 @@ The state left by a finished action **stays unchanged** while something else hap
 <summary>答案 / Answers</summary>
 
 :::zh
-1. ておいた（事先准备 → ておく）
+1. ておいた／ておく（事先准备 → ておく；题目没限定时态，两个都对）
 2. てしまった（遗憾 → てしまう）
 3. てある（有人做了的结果状态 → てある）
 4. ておいて（事先准备 → ておく）
 5. てしまった（遗憾 → てしまう）
 6. てある（有人冰好的结果状态 → てある）
-7. ておいた（事先确认 → ておく）
+7. ておいた／ておく（事先确认 → ておく；两个都对）
 :::
 :::en
-1. ておいた (Prepare in advance → ておく)
+1. ておいた / ておく (Prepare in advance → ておく; no tense is given, so both are right)
 2. てしまった (Regret → てしまう)
 3. てある (Resultant state from someone's action → てある)
 4. ておいて (Prepare in advance → ておく)
 5. てしまった (Regret → てしまう)
 6. てある (Resultant state from someone chilling it → てある)
-7. ておいた (Check in advance → ておく)
+7. ておいた / ておく (Check in advance → ておく; both are right)
 :::
 
 </details>
@@ -459,12 +461,14 @@ Convert the following to colloquial form:
 > - てしまう → ちゃう（てしまった → ちゃった）
 > - でしまう → じゃう（でしまった → じゃった）
 > - ておく → とく（ておいて → といて、ておこう → とこう）
+> - でおく → どく（読んでおく → 読んどく）
 :::
 :::en
 > **Contraction rules:**
 > - てしまう → ちゃう (てしまった → ちゃった)
 > - でしまう → じゃう (でしまった → じゃった)
 > - ておく → とく (ておいて → といて, ておこう → とこう)
+> - でおく → どく (読んでおく → 読んどく)
 :::
 
 </details>
@@ -493,7 +497,7 @@ Choose the correct form based on the meaning (るところ/ているところ/�
 1. ところ（正要→辞书形+ところ） // ところ (about to → dictionary form + ところ)
 2. ところ（刚做完→た+ところ） // ところ (just finished → た + ところ)
 3. ところ（正在→ている+ところ） // ところ (in the middle of → ている + ところ)
-4. ところ（正要→ところに = 正在那个时候） // ところ (about to → ところに = right at that moment)
+4. ところ（思っていた = 正在想着，属于ている+ところ；ところに = 正在那个时候） // ところ (思っていた = in the middle of thinking, so ている + ところ; ところに = right at that moment)
 
 </details>
 

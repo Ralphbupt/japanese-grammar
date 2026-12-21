@@ -89,10 +89,14 @@
 
 :::zh
 > **记忆法**：一类动词可能形 = 假定形去ば+る。書けば→書ける、飲めば→飲める。
+>
+> **注意**：只有自己能控制的动作才有可能形。分かる、ある、始まる 等没有可能形："能懂日语"是 日本語が分かる，❌ 分かれる。
 :::
 
 :::en
 > **Memory tip**: Group 1 potential form = conditional form minus ば + る. 書けば→書ける、飲めば→飲める.
+>
+> **Note**: only actions you can control have a potential form. 分かる, ある, 始まる and the like do not: "can understand Japanese" is 日本語が分かる, ❌ 分かれる.
 :::
 
 ### 二类动词的「ら抜き」现象||The ら-Drop Phenomenon in Group 2 Verbs
@@ -101,14 +105,14 @@
 正式：食べ**られる**、見**られる**
 口语：食べ**れる**、見**れる**（省略了ら）
 
-> 「ら抜き言葉」在日常会话中非常普遍，年轻人几乎都这么说。但考试和正式场合用「られる」。
+> 「ら抜き言葉」在日常会话中非常普遍，年轻人尤其常用；来る也有（来れる）。但考试和正式场合用「られる」。
 :::
 
 :::en
 Formal: 食べ**られる**、見**られる**
 Colloquial: 食べ**れる**、見**れる** (ら dropped)
 
-> "ら-drop" (ら抜き言葉) is extremely common in everyday conversation — nearly all young speakers use it. Use 「られる」 in exams and formal settings.
+> "ら-drop" (ら抜き言葉) is very common in everyday conversation, especially among younger speakers, and also happens with 来る (来れる). Use 「られる」 in exams and formal settings.
 :::
 
 ### 可能形的助词变化（を→が）||Particle Shift in Potential Form (を→が)
@@ -140,7 +144,7 @@ Objects marked with を in the plain sentence typically shift to が in the pote
 2. この漢字**が**読**めない**。（这个汉字读不了。）
 3. 明日は来**られます**か？（明天能来吗？）
 4. お箸で食べ**られる**？（能用筷子吃吗？→ 口语）
-5. ここからは富士山**が**見**える**。（从这里能看到富士山。）
+5. ここからは富士山**が**見**える**。（从这里能看到富士山。→ 見える是独立的自动词，不是見る的可能形，见下面的辨析）
 6. 朝早く起き**られない**。（早上起不来。）
 7. 一人で**できます**か？（一个人能做吗？）
 8. 彼は３ヶ国語**が**話**せる**。（他能说三国语言。）
@@ -151,7 +155,7 @@ Objects marked with を in the plain sentence typically shift to が in the pote
 2. この漢字**が**読**めない**。(I can't read this kanji.)
 3. 明日は来**られます**か？(Can you come tomorrow?)
 4. お箸で食べ**られる**？(Can you eat with chopsticks? → casual)
-5. ここからは富士山**が**見**える**。(You can see Mt. Fuji from here.)
+5. ここからは富士山**が**見**える**。(You can see Mt. Fuji from here. → 見える is a separate intransitive verb, not the potential form of 見る; see the contrast below)
 6. 朝早く起き**られない**。(I can't get up early in the morning.)
 7. 一人で**できます**か？(Can you do it by yourself?)
 8. 彼は３ヶ国語**が**話**せる**。(He can speak three languages.)
@@ -282,33 +286,31 @@ The subject directly receives the action, equivalent to "to be done" in English.
 > **「捕まえられた」** is grammatical, but everyday Japanese usually says it with the intransitive 「捕まった」 (警察に捕まった = got caught by the police) — a pair N4 likes to test.
 :::
 
-#### ② 间接被动（迷惑の受身）— 日语特色！||② Indirect Passive (Nuisance Passive) — Unique to Japanese!
+#### ② 间接被动（迷惑の受身）||② Indirect Passive (Nuisance Passive)
 
 :::zh
-表示"别人做了某事，我因此受到了（不好的）影响"。中文翻不出来的"被"。
+表示"别人做了某事，我因此受到了（不好的）影响"。很多时候不能直接译成中文的"被"。
 
 1. 雨**に**降**られた**。（被雨淋了。→ 下雨这件事让我困扰）
 2. 急に友達**に**来**られて**、困った。（朋友突然来了，我很为难。→ 朋友来这件事让我困扰）
 3. 隣の人**に**タバコを吸わ**れて**、嫌だった。（旁边的人抽烟，我很不爽。）
 4. 彼女**に**泣か**れて**、困った。（她哭了，我很为难。→ 她哭这件事让我困扰）
 5. 夜中に赤ちゃん**に**泣か**れて**、眠れなかった。（半夜婴儿一直哭，我没睡着。）
-6. 友達にケーキを食べ**られた**。（蛋糕被朋友吃了。→ 我的蛋糕没了，很烦）
 
-> **重点**：间接被动带有"我是受害者/我很困扰"的语气。这是日语独有的表达，中文没有对应。
+> **重点**：间接被动带有"我是受害者/我很困扰"的语气。中文有时能用"被"（被雨淋了），但多数句子（友達に来られた、泣かれた）没有直接对应的说法。
 > 即使原本不及物动词（降る、泣く、死ぬ）也能用间接被动——只要"我"受到了影响。
 :::
 
 :::en
-Expresses "someone did something, and as a result I was adversely affected." There is no direct equivalent in English or Chinese.
+Expresses "someone did something, and as a result I was adversely affected." English usually has no direct equivalent.
 
 1. 雨**に**降**られた**。(The rain came down on me. → The rain caused me inconvenience.)
 2. 急に友達**に**来**られて**、困った。(A friend showed up unexpectedly, and I was put out. → The friend's visit inconvenienced me.)
 3. 隣の人**に**タバコを吸わ**れて**、嫌だった。(The person next to me smoked, and I was bothered.)
 4. 彼女**に**泣か**れて**、困った。(She cried on me and I didn't know what to do. → Her crying inconvenienced me.)
 5. 夜中に赤ちゃん**に**泣か**れて**、眠れなかった。(The baby cried in the middle of the night and I couldn't sleep.)
-6. 友達にケーキを食べ**られた**。(My friend ate my cake. → I'm annoyed the cake is gone.)
 
-> **Key point**: The indirect passive carries a "I'm the victim / I'm troubled by this" nuance. This is unique to Japanese with no direct equivalent in Chinese.
+> **Key point**: The indirect passive carries a "I'm the victim / I'm troubled by this" nuance. English usually has to rephrase it ("a friend came over, and it put me out").
 > Even intransitive verbs (降る, 泣く, 死ぬ) can appear in the indirect passive — as long as "I" am affected.
 :::
 
@@ -322,6 +324,7 @@ Expresses "someone did something, and as a result I was adversely affected." The
 3. 先生に名前を呼ば**れた**。（被老师叫了名字。）
 4. 知らない人**に**肩を叩か**れた**。（被陌生人拍了肩膀。）
 5. 弟**に**パソコンを壊さ**れた**。（电脑被弟弟弄坏了。）
+6. 友達にケーキを食べ**られた**。（蛋糕被朋友吃了。→ 我的蛋糕没了，很烦）
 
 > 中文说"我的脚被踩了"，日语说"我**被**踩了脚"。所有者做主语，所有物用を。
 :::
@@ -334,6 +337,7 @@ When a body part or possession is acted upon, Japanese makes the owner the subje
 3. 先生に名前を呼ば**れた**。(My name was called by the teacher.)
 4. 知らない人**に**肩を叩か**れた**。(A stranger tapped me on the shoulder.)
 5. 弟**に**パソコンを壊さ**れた**。(My computer was broken by my younger brother.)
+6. 友達にケーキを食べ**られた**。(My friend ate my cake. → I'm annoyed the cake is gone.)
 
 > Chinese says "my foot was stepped on," but Japanese says "I was stepped on [as to] my foot." The owner is the subject; the body part/possession takes を.
 :::

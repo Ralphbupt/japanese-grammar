@@ -192,18 +192,18 @@ Volitional form + と思う = express a plan or intention
 
 :::zh
 - 用于自己：我打算…… ✅
-- 问对方：你打算……吗？ ✅
-- 描述第三者：他打算…… △（有点窥探内心的感觉，不太礼貌）
+- 问对方：你打算……吗？ △（朋友之间可以；问老师、上司会显得失礼，用「〜予定ですか」等）
+- 描述第三者：他打算…… ✅（彼は会社を辞めるつもりだ）
 
-> 描述他人的计划时，更自然的说法是：彼は〜**そうだ**（听说他要……）/ 〜**らしい**（好像要……）
+> 如果是听来的或推测的，可以说：彼は〜**そうだ**（听说他要……）/ 〜**らしい**（好像要……）
 :::
 
 :::en
 - Talking about yourself: I plan to… ✅
-- Asking another person: Do you plan to…? ✅
-- Describing a third party: He plans to… △ (feels intrusive, slightly impolite)
+- Asking another person: Do you plan to…? △ (fine between friends; to a teacher or boss it sounds rude — use 「〜予定ですか」 or similar)
+- Describing a third party: He plans to… ✅ (彼は会社を辞めるつもりだ)
 
-> When describing someone else's plans, more natural alternatives are: 彼は〜**そうだ** (I heard he's going to…) / 〜**らしい** (it seems he's going to…)
+> If you heard it from someone or are guessing, you can say: 彼は〜**そうだ** (I heard he's going to…) / 〜**らしい** (it seems he's going to…)
 :::
 
 ---
@@ -213,12 +213,12 @@ Volitional form + と思う = express a plan or intention
 ### 接续||Conjugation
 
 :::zh
-- 动词辞书形 + 予定だ
+- 动词辞书形 / ない形 + 予定だ
 - 名词 + の予定だ
 :::
 
 :::en
-- Verb dictionary form + 予定だ
+- Verb dictionary form / ない-form + 予定だ
 - Noun + の予定だ
 :::
 
@@ -297,7 +297,7 @@ Volitional form + と思う = express a plan or intention
 :::zh
 | 比较项 | ようと思う | つもり | 予定 |
 |--------|-----------|--------|------|
-| 能否用于他人 | ✅（〜と思っているらしい） | △（不太礼貌） | ✅（客观描述） |
+| 能否用于他人 | △（不用〜ようと思う，要用〜ようと思っている） | ✅（但不要当面问长辈「〜つもりですか」） | ✅（客观描述） |
 | 否定形 | 〜ようとは思わない（"并不想……"，很常用） | 〜ないつもりだ / 〜つもりはない | 〜ない予定だ |
 | 可以变化吗 | 容易改变 | 比较坚定 | 很难改变（已安排） |
 | 主观/客观 | 主观 | 主观 | 客观 |
@@ -306,7 +306,7 @@ Volitional form + と思う = express a plan or intention
 :::en
 | Point | ようと思う | つもり | 予定 |
 |-------|-----------|--------|------|
-| Used for others? | ✅ (〜と思っているらしい) | △ (slightly impolite) | ✅ (objective description) |
+| Used for others? | △ (not 〜ようと思う; use 〜ようと思っている) | ✅ (but don't ask a superior 「〜つもりですか」) | ✅ (objective description) |
 | Negative form | 〜ようとは思わない ("I have no wish to…", common) | 〜ないつもりだ / 〜つもりはない | 〜ない予定だ |
 | Can it change? | Easy to change | Fairly firm | Hard to change (already arranged) |
 | Subjective/Objective | Subjective | Subjective | Objective |
@@ -394,7 +394,7 @@ Volitional form + と思う = express a plan or intention
 **接续**：动词ます形（去ます）+ たい
 
 1. 日本に行き**たい**。（想去日本。）
-2. 水が飲み**たい**。（想喝水。→ 对象用が）
+2. 水が飲み**たい**。（想喝水。→ 对象常用が，用を也对：水を飲みたい）
 3. 何も食べ**たくない**。（什么都不想吃。→ 否定：たくない）
 4. 海外で働き**たかった**。（以前想在海外工作。→ 过去：たかった）
 5. もっと日本語が上手になり**たい**。（想变得更擅长日语。）
@@ -407,7 +407,7 @@ Volitional form + と思う = express a plan or intention
 **Conjugation**: Verb ます-form (drop ます) + たい
 
 1. 日本に行き**たい**。(I want to go to Japan.)
-2. 水が飲み**たい**。(I want to drink water. → object takes が)
+2. 水が飲み**たい**。(I want to drink water. → the object often takes が; を is also correct: 水を飲みたい)
 3. 何も食べ**たくない**。(I don't want to eat anything. → negative: たくない)
 4. 海外で働き**たかった**。(I used to want to work abroad. → past: たかった)
 5. もっと日本語が上手になり**たい**。(I want to get better at Japanese.)
@@ -421,7 +421,7 @@ Volitional form + と思う = express a plan or intention
 :::zh
 **接续**：动词ます形（去ます）+ たがる
 
-日语中たい只用于说自己的愿望，描述别人"想做什么"要用たがる：
+日语中たい用于说自己的愿望，或问对方的愿望（何が食べたいですか）。直接描述第三者"想做什么"时，要用たがる：
 
 1. 彼はいつもビールを飲み**たがる**。（他总是想喝啤酒。）
 2. 妹は一緒に行き**たがっている**。（妹妹想一起去。）
@@ -429,13 +429,17 @@ Volitional form + と思う = express a plan or intention
 4. 彼女はいつも甘いものを食べ**たがる**。（她总想吃甜食。）
 5. 学生たちは早く帰り**たがっている**。（学生们想早点回去。）
 
+> **对象用を，不用が**：水**が**飲みたい → 水**を**飲みたがる；おもちゃ**が**ほしい → おもちゃ**を**ほしがる
+>
+> **たがる** = 平时总是这样；**たがっている** = 现在想做
+>
 > 不过实际会话中，间接引用也很常用：「彼は行きたい**と言っていた**」（他说想去）。
 :::
 
 :::en
 **Conjugation**: Verb ます-form (drop ます) + たがる
 
-In Japanese, たい is only used to express one's own desires. To describe what someone else wants to do, use たがる:
+In Japanese, たい expresses your own desire, or asks about the listener's (何が食べたいですか). To state directly what a third person wants to do, use たがる:
 
 1. 彼はいつもビールを飲み**たがる**。(He always wants to drink beer.)
 2. 妹は一緒に行き**たがっている**。(My younger sister wants to come along.)
@@ -443,6 +447,10 @@ In Japanese, たい is only used to express one's own desires. To describe what 
 4. 彼女はいつも甘いものを食べ**たがる**。(She always wants to eat something sweet.)
 5. 学生たちは早く帰り**たがっている**。(The students want to go home early.)
 
+> **The object takes を, not が**: 水**が**飲みたい → 水**を**飲みたがる; おもちゃ**が**ほしい → おもちゃ**を**ほしがる
+>
+> **たがる** = a general tendency; **たがっている** = wants to right now
+>
 > In actual conversation, indirect quotation is also very common: 「彼は行きたい**と言っていた**」(He said he wanted to go).
 :::
 
@@ -595,7 +603,7 @@ In Japanese, たい is only used to express one's own desires. To describe what 
 <details>
 <summary>答案</summary>
 
-1. 行こうと思う / 行こうと思っている
+1. 行こうと思う（已经想了一段时间就用 行こうと思っている） // 行こうと思う (if you have been thinking about it for a while: 行こうと思っている)
 2. 予定です
 3. つもりだ
 4. 予定です
@@ -623,11 +631,11 @@ In Japanese, たい is only used to express one's own desires. To describe what 
 3. 母に叱られた。
 4. 財布を盗まれた。
 5. 雨に降られて、風邪をひいた。
-6. 一緒にお昼を食べましょう。
+6. 一緒にお昼を食べに行きましょう。
 7. 日本に留学したいです。/ 日本に留学に行きたい。
 8. かばんを持ちましょうか。
-9. 夏休みに何をするつもりですか。
-10. 来年N2を受けようと思っている。/ 来年N2に合格しようと思っている。
+9. 夏休みに何をするつもりですか。/ 夏休みは何をする予定ですか。（对老师、上司用后一句） // 夏休みに何をするつもりですか。/ 夏休みは何をする予定ですか。(use the second with a teacher or boss)
+10. 来年N2を受けようと思っている。
 
 </details>
 

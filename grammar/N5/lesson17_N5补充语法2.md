@@ -82,6 +82,8 @@ Six basic N5 patterns you use every day, in three blocks: what there is and what
 - が = 存在的主体
 
 > **核心区别**：ある用于**无生命**的东西，いる用于**有生命**的东西。植物虽然有生命，但日语中用ある。
+>
+> **活动、事件**也用ある，但地点用「**で**」：2階の会議室**で**会議がある（二楼会议室有会）。
 :::
 
 :::en
@@ -91,6 +93,8 @@ Indicates that something/someone **exists** at a certain location. "There is/are
 - が = the thing/person that exists
 
 > **Key distinction**: ある is for **non-living** things; いる is for **living** things. Plants, though alive, use ある in Japanese.
+>
+> **Events** also take ある, but the place is marked with 「**で**」: 2階の会議室**で**会議がある (there's a meeting in the second-floor meeting room).
 :::
 
 ### 例句（ある — 非生物）||Example Sentences (ある — Non-living)
@@ -356,13 +360,15 @@ Verb dictionary form + **のが** + 好き/上手/下手/得意/苦手
 ### 接续||Conjugation
 
 :::zh
-数量/時間/名词 + くらい/ぐらい
+- ① 大约：数量/时间 + くらい/ぐらい
+- ② 程度：动词・い形容词简体（わかる、泣きたい）/名词、これ、それ + くらい/ぐらい
 
 > くらい和ぐらい意思完全相同，可以互换。口语中ぐらい更常见。
 :::
 
 :::en
-Quantity / Time / Noun + くらい/ぐらい
+- ① About: quantity / time + くらい/ぐらい
+- ② Degree: verb or い-adjective plain form (わかる, 泣きたい) / noun, これ, それ + くらい/ぐらい
 
 > くらい and ぐらい are completely interchangeable. ぐらい is slightly more common in speech.
 :::
@@ -435,6 +441,8 @@ Indicates a certain degree or level.
 
 > - 3時間**ぐらい**勉強した → 学了大约3小时（**时长**）
 > - 3時**ごろ**帰った → 3点左右回来了（**时间点**）
+>
+> 口语里时刻也常说「3時**ぐらい**」，做题时时刻优先选ごろ。反过来不行：时长、数量不能用ごろ（❌ 3時間ごろ）。
 :::
 
 :::en
@@ -447,6 +455,8 @@ Indicates a certain degree or level.
 
 > - 3時間**ぐらい**勉強した → studied for about 3 hours (**duration**)
 > - 3時**ごろ**帰った → came home around 3 o'clock (**point in time**)
+>
+> In speech, clock times often take ぐらい too (3時**ぐらい**); in a test, choose ごろ for clock times. The reverse is not possible: ごろ never follows a duration or an amount (❌ 3時間ごろ).
 :::
 
 ---
@@ -481,7 +491,7 @@ Noun + **や** + Noun + (**など**)
 
 :::zh
 1. りんご**や**バナナ**など**を買いました。（买了苹果和香蕉等。）
-2. 週末は映画**や**買い物をします。（周末看电影、买东西之类的。）
+2. 週末は掃除**や**買い物をします。（周末打扫、买东西之类的。）
 3. 日本語**や**英語を勉強しています。（在学日语和英语（等语言）。）
 4. 机の上に本**や**ノートがあります。（桌上有书和笔记本等。）
 5. 東京**や**大阪**や**京都に行きたい。（想去东京、大阪、京都（等地方）。）
@@ -490,7 +500,7 @@ Noun + **や** + Noun + (**など**)
 
 :::en
 1. りんご**や**バナナ**など**を買いました。(I bought apples, bananas, and so on.)
-2. 週末は映画**や**買い物をします。(On weekends I do things like watch movies and go shopping.)
+2. 週末は掃除**や**買い物をします。(On weekends I do things like cleaning and shopping.)
 3. 日本語**や**英語を勉強しています。(I'm studying Japanese, English, and the like.)
 4. 机の上に本**や**ノートがあります。(There are books, notebooks, etc. on the desk.)
 5. 東京**や**大阪**や**京都に行きたい。(I want to go to Tokyo, Osaka, Kyoto, and other places.)

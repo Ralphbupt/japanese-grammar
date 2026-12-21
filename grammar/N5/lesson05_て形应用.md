@@ -137,6 +137,8 @@ Used with verbs that complete instantaneously (死ぬ, 結婚する, 知る, etc
 > - 死んでいる = 已经死了（状态）
 > 
 > 怎么判断？看动词本身是"持续的动作"还是"一瞬间的变化"。
+>
+> 注意：行く・来る・帰る 属于后一类。「日本に行っている」通常是"去了日本，人在那边"，不是"正在去的路上"。
 :::
 :::en
 > **Critical distinction**:
@@ -144,6 +146,8 @@ Used with verbs that complete instantaneously (死ぬ, 結婚する, 知る, etc
 > - 死んでいる = is already dead (resultant state)
 > 
 > How to tell? Ask yourself: is the verb a "continuous process" or "an instantaneous change"?
+>
+> Note: 行く, 来る and 帰る belong to the second type. 「日本に行っている」 normally means "has gone to Japan (and is there now)", not "is on the way".
 :::
 
 ### 用法③：习惯/反复（搭配频率词）||Use ③: Habit / repeated action (with frequency words)
@@ -269,7 +273,7 @@ Used with verbs that complete instantaneously (死ぬ, 結婚する, 知る, etc
 | 表达 | 说话者 | 含义 |
 |------|--------|------|
 | 〜てください | 请求对方做 | 请你做…… |
-| 〜ましょうか | 提议自己做 | 我来……好吗？ |
+| 〜ましょうか | 提议自己来做（也可提议一起做） | 我来……好吗？（或：我们……吧？） |
 
 - 窓を開け**てください**。（请你开窗。→ 让对方做）
 - 窓を開け**ましょうか**。（我来开窗好吗？→ 自己做）
@@ -278,7 +282,7 @@ Used with verbs that complete instantaneously (死ぬ, 結婚する, 知る, etc
 | Expression | Speaker's role | Meaning |
 |------|--------|------|
 | 〜てください | Asking the other person to do it | Please do… |
-| 〜ましょうか | Offering to do it yourself | Shall I…? |
+| 〜ましょうか | Offering to do it yourself (or suggesting doing it together) | Shall I…? (or: Shall we…?) |
 
 - 窓を開け**てください**。(Please open the window. → asking the other person)
 - 窓を開け**ましょうか**。(Shall I open the window? → offering to do it yourself)
@@ -335,11 +339,15 @@ Verb て form + もいいです
 - 安く**ても**いいです。（便宜也行。→ い形容词：い→くても）
 - 静かじゃなく**ても**いいです。（不安静也行。→ な形容词否定：じゃなくても）
 - 学生じゃなく**ても**いいです。（不是学生也行。→ 名词否定：じゃなくても）
+
+> な形容词和名词的肯定用「でもいい」，不是「てもいい」：「静かでもいいです」（安静也行）、「学生でもいいです」（学生也行）。
 :::
 :::en
 - 安く**ても**いいです。(Cheap is fine too. → い-adj: い→くても)
 - 静かじゃなく**ても**いいです。(It doesn't have to be quiet. → な-adj negative: じゃなくても)
 - 学生じゃなく**ても**いいです。(You don't have to be a student. → noun negative: じゃなくても)
+
+> For な-adjectives and nouns, the affirmative is 「でもいい」, not 「てもいい」: 「静かでもいいです」 (quiet is fine too), 「学生でもいいです」 (a student is fine too).
 :::
 
 ### 辨析：てもいい vs いい||Comparison: てもいい vs いい
@@ -454,10 +462,10 @@ Verb て form + から
 ### 含义||Meaning
 
 :::zh
-"做完A之后，再做B"，强调先后顺序。
+① "做完A之后，再做B"，强调先后顺序；② "自从A以来"，表示从那时到现在的时间或状态（见例句3）。
 :::
 :::en
-"After doing A, do B" — emphasizes that A must be completed before B.
+① "After doing A, do B" — emphasizes that A comes first; ② "since A" — the time or state from then until now (see example 3).
 :::
 
 ### 例句||Example sentences

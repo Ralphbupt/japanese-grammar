@@ -84,13 +84,13 @@ The N5 review lesson. The first half covers five everyday patterns, most of them
 
 :::zh
 - 动词ます形（去ます）+ すぎる
-- い形容词（去い）+ すぎる
+- い形容词（去い）+ すぎる（特殊：いい→**よ**すぎる、ない→**なさ**すぎる）
 - な形容词 语干 + すぎる
 :::
 
 :::en
 - Verb ます-stem + すぎる
-- い-adjective (drop い) + すぎる
+- い-adjective (drop い) + すぎる (irregular: いい→**よ**すぎる, ない→**なさ**すぎる)
 - な-adjective stem + すぎる
 :::
 
@@ -203,7 +203,7 @@ Verb ます-stem + やすい / にくい
 |---|---|---|
 | 意思 | 物理上/客观上难以 | 心理上/感情上难以 |
 | 例句 | 読みにくい（字小/模糊） | 信じがたい（难以置信） |
-| 级别 | N5 | N2 |
+| 级别 | N4 | N2 |
 
 > やすい/にくい活用和い形容词一样：読みやすかった、読みやすくない、読みやすくて……
 :::
@@ -213,7 +213,7 @@ Verb ます-stem + やすい / にくい
 |---|---|---|
 | Meaning | Physically / objectively difficult | Emotionally / psychologically difficult |
 | Example | 読みにくい (hard to read — small or blurry) | 信じがたい (hard to believe) |
-| Level | N5 | N2 |
+| Level | N4 | N2 |
 
 > やすい/にくい conjugate like い-adjectives: 読みやすかった、読みやすくない、読みやすくて…
 :::
@@ -309,11 +309,11 @@ Verb ます-stem + 方（かた）
 ### 含义||Meaning
 
 :::zh
-"做……的方法"。变形后变成名词，可以加の、が、を等助词。
+"做……的方法"。变形后变成名词，可以加の、が、を等助词。原来的宾语「を」要改成「**の**」：漢字を読む → 漢字**の**読み方（❌ 漢字を読み方）。する动词用「〜の仕方」：勉強する → 勉強の仕方。
 :::
 
 :::en
-"The way to do…" / "How to do…" — nominalizes the action; the resulting noun can take particles like の, が, を, etc.
+"The way to do…" / "How to do…" — nominalizes the action; the resulting noun can take particles like の, が, を, etc. The object's を becomes **の**: 漢字を読む → 漢字**の**読み方 (❌ 漢字を読み方). For する verbs use 〜の仕方: 勉強する → 勉強の仕方.
 :::
 
 ### 例句||Example Sentences
@@ -361,11 +361,11 @@ Verb ます-stem + 方（かた）
 ## N5语法 总复习清单||N5 Grammar Master Checklist
 
 :::zh
-以下是N5全部核心语法，确认自己全部掌握：
+以下是 Lesson 00–16 学过的主要语法，逐项确认是否掌握。其中可能形、受身形、意向形、条件表达、大部分推测表达、のに、し、すぎる、やすい/にくい 等多属 N4 范围，可作预习；がある/いる、に行く、だけ 等在 Lesson 17：
 :::
 
 :::en
-The following is the complete list of N5 core grammar. Confirm you have mastered all of it:
+These are the main points from Lessons 00–16; check them off one by one. Several of them (the potential, passive and volitional forms, conditionals, most inference expressions, のに, し, すぎる, やすい/にくい) are usually tested at N4, so treat those as a preview. がある/いる, に行く, だけ and others are in Lesson 17:
 :::
 
 ### 基础句型||Basic Sentence Patterns
@@ -592,7 +592,7 @@ Example: あの店 → 安い + 美味しい + よく行く → あの店は安�
 2. 何も（什么都→全否定）
 3. 誰でも（谁都→无论谁）
 4. どこか（某处→不确定）
-5. どこにも（哪里都→全否定）
+5. どこにも（哪里都→全否定；どこへも 也对）
 6. いつでも（什么时候都→无论何时）
 :::
 
@@ -601,7 +601,7 @@ Example: あの店 → 安い + 美味しい + よく行く → あの店は安�
 2. 何も (nothing → total negation)
 3. 誰でも (anyone → no matter who)
 4. どこか (somewhere → unspecified)
-5. どこにも (nowhere → total negation)
+5. どこにも (nowhere → total negation; どこへも is also correct)
 6. いつでも (anytime → no matter when)
 :::
 
@@ -653,7 +653,7 @@ Example: あの店 → 安い + 美味しい + よく行く → あの店は安�
 
 1. 歩きながら、電話する。
 2. テレビを見ながら、宿題をする。
-3. 泣きながら、話した。
+3. 泣きながら、話す。
 4. お茶を飲みながら、友達と話す。
 
 </details>
@@ -691,7 +691,7 @@ Example: あの店 → 安い + 美味しい + よく行く → あの店は安�
 
 :::zh
 1. のに（明明特意做了却没人吃→不满）
-2. し、し（又有趣又有用→列举多个理由）
+2. し、し（又有趣又有用→列举多个理由）；し、から 也对（最后一个理由用から收尾）
 3. すぎる（太长了→过度）
 4. ながら（一边做饭一边听音乐→同时）
 5. ので（因为明天有考试→解释原因）
@@ -702,7 +702,7 @@ Example: あの店 → 安い + 美味しい + よく行く → あの店は安�
 
 :::en
 1. のに (even though I made it specially, no one ate it → dissatisfaction)
-2. し、し (both interesting and useful → listing multiple reasons)
+2. し、し (both interesting and useful → listing multiple reasons); し、から is also correct (closing the last reason with から)
 3. すぎる (too long → excessive)
 4. ながら (listening to music while cooking → simultaneous)
 5. ので (because there's an exam tomorrow → explaining reason)

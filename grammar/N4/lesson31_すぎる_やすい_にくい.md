@@ -1,11 +1,11 @@
 # Lesson 31 – 程度・难易・复合动词 — すぎる/やすい・にくい/ことはない/方/出す・始める・続ける||Degree, Ease & Compound Verbs — すぎる/やすい・にくい/ことはない/方/出す・始める・続ける
 
 :::zh
-本课学习六组与动词/形容词结合的重要语法。这些语法的共同点是都接在**动词ます形词干**（或形容词词干）后面，构成新的表达。掌握这些之后，表达能力会大幅提升。
+本课学习七组与动词/形容词结合的重要语法。其中大多接在**动词ます形词干**（或形容词词干）后面，构成新的表达；只有 〜ことはない 和表示用途的 〜のに 接**动词辞书形**。掌握这些之后，表达能力会大幅提升。
 :::
 
 :::en
-This lesson covers six groups of important grammar that combine with verbs and adjectives. They all attach to the **verb masu-stem** (or adjective stem), forming new expressions. Mastering these will greatly expand your expressive ability.
+This lesson covers seven groups of important grammar that combine with verbs and adjectives. Most attach to the **verb masu-stem** (or adjective stem), forming new expressions; only 〜ことはない and the 〜のに of use attach to the **verb dictionary form**. Mastering these will greatly expand your expressive ability.
 :::
 
 ## 本课单词表||Vocabulary
@@ -123,18 +123,18 @@ Expresses excess — "too …". It implies going beyond an appropriate degree, u
 
 :::zh
 - この料理は味が**なさすぎる**。（这道菜味道太淡了。→ ない→なさすぎる）
-- あの店は**よすぎる**くらいのサービスだ。（那家店的服务好得过分了。→ いい→よすぎる）
+- あの店のサービスは**よすぎる**くらいだ。（那家店的服务好得过分了。→ いい→よすぎる）
 - 自信が**なさすぎる**のもよくない。（太没自信也不好。→ ない→なさすぎる）
 
-> 「さ」只插在形容词「ない」「よい」后面。动词否定的规范形是「食べ**なすぎる**」（吃得太少），口语里也常听到「食べなさすぎ」。
+> 「さ」只插在形容词「ない」后面（味がない → 味がなさすぎる）；「よい」不插，是「よすぎる」（❌ よさすぎる）。「少ない」「危ない」这类词里的「ない」不是否定，也不插：少なすぎる。动词否定的规范形是「食べ**なすぎる**」（吃得太少），口语里也常听到「食べなさすぎ」。
 :::
 
 :::en
 - この料理は味が**なさすぎる**。(This dish has too little flavor. → ない → なさすぎる)
-- あの店は**よすぎる**くらいのサービスだ。(That shop's service is excessively good. → いい → よすぎる)
+- あの店のサービスは**よすぎる**くらいだ。(That shop's service is excessively good. → いい → よすぎる)
 - 自信が**なさすぎる**のもよくない。(Having too little confidence isn't good either. → ない → なさすぎる)
 
-> The extra 「さ」 only goes after the adjectives 「ない」 and 「よい」. For a negative verb the standard form is 「食べ**なすぎる**」 (to eat too little), though 「食べなさすぎ」 is often heard in casual speech.
+> The extra 「さ」 only goes after the adjective 「ない」 (味がない → 味がなさすぎる); 「よい」 does not take it: 「よすぎる」 (❌ よさすぎる). In words like 「少ない」 and 「危ない」 the 「ない」 is not a negative, so no さ either: 少なすぎる. For a negative verb the standard form is 「食べ**なすぎる**」 (to eat too little), though 「食べなさすぎ」 is often heard in casual speech.
 :::
 
 ---
@@ -389,6 +389,8 @@ Verb masu-stem + 方（かた）
 
 :::zh
 - 「方」接在动词上时读「かた」→ 食べ**かた**、使い**かた**
+- 原来的宾语「を」要变成「**の**」：漢字**を**読む → 漢字**の**読み方（❌ 漢字を読み方）
+- 「名词＋する」类动词用「〜**の仕方**」：勉強する → 勉強の仕方（❌ 勉強し方）
 - 变成名词后可以自由接续：
   - 使い方**が**難しい（用法很难）
   - 使い方**を**教える（教用法）
@@ -398,6 +400,8 @@ Verb masu-stem + 方（かた）
 
 :::en
 - 方 reads 「かた」 when attached to a verb → 食べ**かた**, 使い**かた**
+- The object's 「を」 becomes 「**の**」: 漢字**を**読む → 漢字**の**読み方 (❌ 漢字を読み方)
+- Noun + する verbs use 「〜**の仕方**」: 勉強する → 勉強の仕方 (❌ 勉強し方)
 - As a noun, it freely takes particles:
   - 使い方**が**難しい (The way to use it is hard)
   - 使い方**を**教える (Teach how to use it)
@@ -441,7 +445,7 @@ Verb masu-stem + 出す / 始める / 続ける
 | 复合动词 | 含义 | 关键特征 |
 |---------|------|---------|
 | 〜出す | 突然开始~ | **突发性**：没有预兆，突然开始 |
-| 〜始める | 开始做~ | **有意识**：主动开始，有意图 |
+| 〜始める | 开始做~ | **中性的"开始"**：有计划的动作、自然变化都能用 |
 | 〜続ける | 持续做~ | **继续性**：一直做，不停 |
 :::
 
@@ -449,7 +453,7 @@ Verb masu-stem + 出す / 始める / 続ける
 | Compound verb | Meaning | Key feature |
 |---------|------|---------|
 | 〜出す | Suddenly start ~ | **Sudden onset**: without warning, abruptly begins |
-| 〜始める | Begin to ~ | **Intentional**: consciously starts, with purpose |
+| 〜始める | Begin to ~ | **Neutral "begin"**: planned actions and natural changes alike |
 | 〜続ける | Keep doing ~ | **Continuation**: doing without stopping |
 :::
 
@@ -459,8 +463,8 @@ Verb masu-stem + 出す / 始める / 続ける
 1. 子供が急に泣き**出した**。（小孩突然哭了起来。）
 2. 授業中に友達が笑い**出した**。（上课时朋友突然笑了出来。）
 3. さっきまで晴れていたのに、急に雨が降り**出した**。（刚才还晴着，突然下起雨来了。）
-4. 犬が突然走り**出した**ので、びっくりした。（狗突然跑了出去，吓了一跳。）
-5. 彼は何も言わずに、歩き**出した**。（他什么都没说就走了出去。）
+4. 犬が突然走り**出した**ので、びっくりした。（狗突然跑了起来，吓了我一跳。）
+5. 彼は何も言わずに、歩き**出した**。（他什么都没说就迈步走了起来。）
 :::
 
 :::en
@@ -513,7 +517,7 @@ Verb masu-stem + 出す / 始める / 続ける
 | | 出す | 始める |
 |---|---|---|
 | 含义 | 突然开始 | 开始做 |
-| 意志 | **无意志/突发** | **有意志/计划** |
+| 意志 | **无意志/突发** | **有意志/计划**的动作用它；自然变化也可以 |
 | 例 | 泣き出す（突然哭起来） | 勉強し始める（开始学习） |
 | 例2 | 雨が降り出す（突然下起雨） | 料理を作り始める（开始做饭） |
 | 能否用于计划 | ❌ ×来月から勉強し出すつもり（不自然；「急に勉強し出した」这种突然开始的叙述没问题） | ✅ 来月から勉強し始めるつもり |
@@ -530,7 +534,7 @@ Verb masu-stem + 出す / 始める / 続ける
 | | 出す | 始める |
 |---|---|---|
 | Meaning | Suddenly start | Begin doing |
-| Volition | **Involuntary / sudden** | **Voluntary / planned** |
+| Volition | **Involuntary / sudden** | Used for **voluntary / planned** actions; natural changes too |
 | Example | 泣き出す (suddenly burst into tears) | 勉強し始める (start studying) |
 | Example 2 | 雨が降り出す (suddenly starts raining) | 料理を作り始める (start cooking) |
 | Planned actions? | ❌ ×来月から勉強し出すつもり (unnatural; describing a sudden start, 「急に勉強し出した」, is fine) | ✅ 来月から勉強し始めるつもり |
@@ -580,12 +584,12 @@ Verb masu-stem + 出す / 始める / 続ける
 ### 接续||Conjugation
 
 :::zh
-- い形容词：い → さ（高い → 高**さ** = 高度、深い → 深**さ** = 深度）
+- い形容词：い → さ（高い → 高**さ** = 高度、深い → 深**さ** = 深度）；例外：いい → **よさ**（❌ いさ）
 - な形容词：词干 + さ（便利 → 便利**さ** = 便利性、大切 → 大切**さ** = 重要性）
 :::
 
 :::en
-- い-adjective: い → さ (高い → 高**さ** = height, 深い → 深**さ** = depth)
+- い-adjective: い → さ (高い → 高**さ** = height, 深い → 深**さ** = depth); irregular: いい → **よさ** (❌ いさ)
 - な-adjective: stem + さ (便利 → 便利**さ** = convenience, 大切 → 大切**さ** = importance)
 :::
 
@@ -731,9 +735,9 @@ Change the word in parentheses to the appropriate すぎる form:
 1. このスマホは画面が大きくて、見（　　）。
 2. この道は夜暗くて、歩き（　　）。
 3. 彼の字は汚くて、読み（　　）。
-4. このカップは持ち（　　）形をしている。
-5. 風邪を引き（　　）体質だ。
-6. プラスチックは壊れ（　　）素材だ。
+4. このカップは持ち（　　）形をしている。（好拿）
+5. 風邪を引き（　　）体質だ。（容易感冒）
+6. プラスチックは壊れ（　　）素材だ。（不容易坏）
 :::
 
 :::en
@@ -818,7 +822,7 @@ Complete the sentences with 「〜方」:
 
 1. **行き方**（行く→行きます→行き方）
 2. **読み方**（読む→読みます→読み方）
-3. **仕方** / **勉強の仕方**（する→します→し方）
+3. **勉強の仕方**（勉強する→勉強の仕方）
 4. **使い方**（使う→使います→使い方）
 5. **作り方**（作る→作ります→作り方）
 

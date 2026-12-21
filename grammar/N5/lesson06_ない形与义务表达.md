@@ -408,6 +408,8 @@ Obligation  なければならない      なくてもいい
 :::zh
 > **ないで**：描述行为方式（"没做A这个动作，直接做了B"）
 > **なくて**：描述原因或状态（"因为不/没…"）
+>
+> 注意：なくて表原因时，后句不能是意志、请求、命令、邀请，这时用「ないから」或「ないので」：不说「わからなくて、教えてください」，要说「わからないので、教えてください」。
 
 判断方法：把中文翻译里的连接词替换一下——
 - "没……就……" → **ないで**
@@ -422,6 +424,8 @@ Obligation  なければならない      なくてもいい
 :::en
 > **ないで**: describes manner of action ("without doing A, did B directly")
 > **なくて**: describes cause or state ("because I didn't / wasn't…")
+>
+> Note: when なくて gives a reason, the second clause can't be an intention, request, command or invitation; use 「ないから」 or 「ないので」 there: not 「わからなくて、教えてください」 but 「わからないので、教えてください」.
 
 Test: replace the connector in English —
 - "without doing…" → **ないで**

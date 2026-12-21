@@ -97,10 +97,10 @@ Noun (person/standpoint) + にとって (+は/も/の)
 
 ### 含义||Meaning
 :::zh
-"对……来说"，表示从某人的立场、角度来看的评价或判断。后面常接评价性的内容。
+"对……来说"，表示从某人的立场、角度来看的评价或判断。后面接评价性的内容（大切だ、難しい、問題だ等），不接「賛成だ・反対だ・〜と思う」这类表明态度的说法：❌ 私にとって、この案に反対です → ✅ 私は、この案に反対です。
 :::
 :::en
-"For / to someone…" — expresses an evaluation or judgment from someone's standpoint. Often followed by evaluative content.
+"For / to someone…" — expresses an evaluation or judgment from someone's standpoint. Followed by evaluative content (大切だ, 難しい, 問題だ, etc.), not by a statement of one's stance such as 「賛成だ・反対だ・〜と思う」: ❌ 私にとって、この案に反対です → ✅ 私は、この案に反対です.
 :::
 
 ### 例句||Example Sentences
@@ -193,10 +193,10 @@ Noun + に基づいて (modifying the predicate) / に基づく / に基づい�
 
 ### 接续||Conjugation
 :::zh
-名词（起点）+ から + 名词（终点）+ にかけて
+名词（起点）+ から + 名词（终点）+ にかけて（起点可以省略：夜**にかけて**）
 :::
 :::en
-Noun (start) + から + Noun (end) + にかけて
+Noun (start) + から + Noun (end) + にかけて (the start can be left out: 夜**にかけて**)
 :::
 
 ### 含义||Meaning
@@ -235,7 +235,7 @@ Noun (start) + から + Noun (end) + にかけて
 | まで | にかけて |
 |------|---------|
 | Clear endpoint | Vague endpoint |
-| 9時**まで**働く (until exactly 9) | 夜**にかけて**雨 (through the night, roughly) |
+| 9時**まで**働く (until exactly 9) | 夜**にかけて**雨 (on into the night, roughly) |
 | Continuation to a point | Gradual range |
 :::
 

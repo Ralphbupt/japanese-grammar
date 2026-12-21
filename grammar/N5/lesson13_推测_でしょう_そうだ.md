@@ -39,7 +39,7 @@ This lesson covers a lot of ground and is spread over two days. All of these gra
 | 渋滞 | じゅうたい | 堵车；交通拥堵（名、可作动词）——「渋滞に巻き込まれる」遇上堵车；「交通渋滞」交通拥堵//(n, suru-verb) traffic jam — 「渋滞に巻き込まれる」 to get stuck in traffic; 「交通渋滞」 traffic congestion |
 | 倒れる | たおれる | 倒下；病倒（自动词）——「木が倒れる」树倒了；「病気で倒れる」病倒//(v, intrans.) to fall over; to collapse — 「木が倒れる」 a tree falls; 「病気で倒れる」 to collapse from illness |
 | 噂 | うわさ | 传闻；谣言（名）——「噂によると」据传闻；「噂が広がる」传闻扩散//(n) rumor; gossip — 「噂によると」 rumor has it; 「噂が広がる」 a rumor spreads |
-| 迷子 | まいご | 走失的孩子；迷路（名）——大人也可开玩笑地说；「迷子になる」迷路//(n) lost child; getting lost — adults use it jokingly too; 「迷子になる」 to get lost |
+| 迷子 | まいご | 走失的孩子；迷路（名）——大人迷路也可以说；「迷子になる」迷路//(n) lost child; getting lost — also said of adults who get lost; 「迷子になる」 to get lost |
 | 景色 | けしき | 景色；风景（名）——「景色がいい」风景好；「窓からの景色」窗外的景色//(n) scenery; view — 「景色がいい」 the view is lovely; 「窓からの景色」 the view from the window |
 | 優しい | やさしい | 温柔；和善（形容词）——指性格，“容易”写作「易しい」；「優しい人」温柔的人//(i-adj) kind; gentle — about personality; "easy" is the homophone 「易しい」; 「優しい人」 a kind person |
 
@@ -230,7 +230,7 @@ This lesson covers a lot of ground and is spread over two days. All of these gra
 - い形容词（去い）+ そうだ
 - な形容词 语干 + そうだ
 
-> **注意**：いい→**よさ**そうだ、ない→**なさ**そうだ（特殊！）
+> **注意**：いい→**よさ**そうだ、ない→**なさ**そうだ（特殊！）。名词、过去式不能接样态そうだ；一眼就能看出来的外观也不用（❌ きれいそうだ、赤そうだ）。「かわいそう」是"可怜"，不是"看起来可爱"。动词的否定说「雨は降りそうにない」（看样子不会下雨）。
 :::
 
 :::en
@@ -238,7 +238,7 @@ This lesson covers a lot of ground and is spread over two days. All of these gra
 - い-adjective (drop い) + そうだ
 - な-adjective stem + そうだ
 
-> **Note**: いい→**よさ**そうだ、ない→**なさ**そうだ (irregular!)
+> **Note**: いい→**よさ**そうだ、ない→**なさ**そうだ (irregular!). Appearance そうだ does not attach to nouns or past forms, and it isn't used for what you can see at a glance (❌ きれいそうだ, 赤そうだ). 「かわいそう」 means "pitiful", not "looks cute". For a negative verb, say 「雨は降りそうにない」 (it doesn't look like it will rain).
 :::
 
 ### 含义||Meaning
@@ -318,7 +318,7 @@ A judgment based on **visible appearance or immediate signs**: "looks like…", 
 :::en
 - 美味し**そうな**ケーキ (a cake that looks delicious → +な before nouns)
 - 雨が降り**そうな**空 (a sky that looks like rain is coming)
-- 彼は楽し**そうに**歌っている。(He's singing as if he's having fun. → +に before verbs)
+- 彼は楽し**そうに**歌っている。(He's singing and looks like he's enjoying himself. → +に before verbs)
 - 重**そうに**荷物を持っている。(Carrying luggage as if it's heavy.)
 - 優し**そうな**人だ。(A person who looks kind.)
 
@@ -415,7 +415,7 @@ A judgment based on **visible appearance or immediate signs**: "looks like…", 
 | 元気**そう** | 看到本人精神好 | 自己看到 |
 | 元気だ**そうだ** | 听别人转述 | 听来的 |
 
-> **考试秘诀**：看到"〜によると"（据……说）、"〜の話では"（……说）这种信息来源提示词，100%是传闻そうだ。
+> **考试秘诀**：看到"〜によると"（据……说）、"〜の話では"（……说）这种信息来源提示词，一般是传闻そうだ；最后看接续确认（降る＋そうだ＝传闻，降り＋そうだ＝样态）。
 :::
 
 :::en
@@ -428,7 +428,7 @@ A judgment based on **visible appearance or immediate signs**: "looks like…", 
 | 元気**そう** | Seeing the person looking lively in front of you | Your own eyes |
 | 元気だ**そうだ** | Someone relayed it to you | Heard it |
 
-> **Exam tip**: Whenever you see "〜によると" (according to…) or "〜の話では" (…says that), it's 100% the hearsay そうだ.
+> **Exam tip**: Whenever you see "〜によると" (according to…) or "〜の話では" (…says that), it is normally the hearsay そうだ; check the form to be sure (降る + そうだ = hearsay, 降り + そうだ = appearance).
 :::
 
 ---

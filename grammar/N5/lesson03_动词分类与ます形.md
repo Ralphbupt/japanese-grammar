@@ -125,11 +125,11 @@ Endings are all う-column sounds: u/ku/gu/su/tsu/nu/bu/mu/ru.
   │
   └─ 以「る」结尾？
       │
-      ├─ る前面是え段音（え/け/せ/て/ね/べ/め/れ）？
+      ├─ る前面是え段音（え/け/げ/せ/ぜ/て/で/ね/へ/べ/め/れ）？
       │   → 大概率二类：食べる、寝る、出る、教える
       │   → 但有一类例外：帰る、減る、滑る
       │
-      ├─ る前面是い段音（い/き/し/ち/に/び/み/り）？
+      ├─ る前面是い段音（い/き/ぎ/し/じ/ち/に/び/み/り）？
       │   → 可能是二类：見る、起きる、借りる、降りる
       │   → 但也可能是一类（例外！）：知る、入る、切る、走る
       │
@@ -148,11 +148,11 @@ Dictionary form
   │
   └─ Ends in る?
       │
-      ├─ Sound before る is an え-column kana (え/け/せ/て/ね/べ/め/れ)?
+      ├─ Sound before る is an え-column kana (え/け/げ/せ/ぜ/て/で/ね/へ/べ/め/れ)?
       │   → Likely Group 2: 食べる、寝る、出る、教える
       │   → But Group 1 exceptions exist: 帰る、減る、滑る
       │
-      ├─ Sound before る is an い-column kana (い/き/し/ち/に/び/み/り)?
+      ├─ Sound before る is an い-column kana (い/き/ぎ/し/じ/ち/に/び/み/り)?
       │   → May be Group 2: 見る、起きる、借りる、降りる
       │   → But may be Group 1 (exceptions!): 知る、入る、切る、走る
       │
@@ -206,7 +206,7 @@ These must be memorized — they look like Group 2 but are actually Group 1:
 | 看到的形态 | 能否确定 | 结论 |
 |---|---|---|
 | 辞书形不以る结尾（書く・飲む・話す） | ✅ 能 | 一定是一类 |
-| 辞书形る前面是あ/う/お段（作る・乗る・分かる・終わる） | ✅ 能 | 一定是一类 |
+| 辞书形る前面是あ/う/お段（作る・乗る・分かる・終わる；する・来る除外） | ✅ 能 | 一定是一类 |
 | 辞书形る前面是い/え段（見る・食べる・知る・帰る） | ❌ **不能** | 大概率二类，但有一批一类例外，见上表 |
 | ます形词干以**え段**结尾（食**べ**ます・寝ます・教**え**ます） | ✅ 能 | 一定是二类（一类动词的词干永远不会落在え段） |
 | ます形词干以**い段**结尾（借**り**ます・見ます・聞**き**ます） | ❌ **不能** | 一类二类都可能，必须回查辞书形 |
@@ -227,7 +227,7 @@ These must be memorized — they look like Group 2 but are actually Group 1:
 | What you see | Decidable? | Conclusion |
 |---|---|---|
 | Dictionary form doesn't end in る (書く, 飲む, 話す) | ✅ Yes | Definitely Group 1 |
-| Dictionary form: あ/う/お-column kana before る (作る, 乗る) | ✅ Yes | Definitely Group 1 |
+| Dictionary form: あ/う/お-column kana before る (作る, 乗る; not counting する, 来る) | ✅ Yes | Definitely Group 1 |
 | Dictionary form: い/え-column kana before る (見る, 食べる, 知る, 帰る) | ❌ **No** | Probably Group 2, but there's a set of Group 1 exceptions — see the table above |
 | ます stem ends in an **え-column** kana (食**べ**ます, 寝ます, 教**え**ます) | ✅ Yes | Definitely Group 2 (a Group 1 stem can never land on the え column) |
 | ます stem ends in an **い-column** kana (借**り**ます, 見ます, 聞**き**ます) | ❌ **No** | Could be either — you must check the dictionary form |
@@ -482,10 +482,10 @@ More examples:
 ### 辞书形 vs ます形：什么时候用哪个？||Dictionary form vs ます form: When to use which?
 
 :::zh
-这是初学者最困惑的问题之一。两者表达的意思完全一样，区别**只在语气和场合**。
+这是初学者最困惑的问题之一。放在句末时，两者意思一样，区别**在语气和场合**；但在句子中间（修饰名词、接「〜と思う」「〜前に」等）要用辞书形，不能换成ます形。
 :::
 :::en
-This is one of the most confusing things for beginners. Both forms express the same meaning — the difference is **only in register and context**.
+This is one of the most confusing things for beginners. At the end of a sentence both forms mean the same — the difference is **register and context**. Inside a sentence (before a noun, 〜と思う, 〜前に, etc.) you need the dictionary form; the ます form can't replace it.
 :::
 
 #### 基本原则||Basic principles
@@ -495,14 +495,14 @@ This is one of the most confusing things for beginners. Both forms express the s
 |---|---|---|
 | **语气** | 随意、亲近 | 礼貌、正式 |
 | **对谁用** | 朋友、家人、晚辈、自言自语 | 初次见面、长辈、上司、陌生人 |
-| **书面** | 日记、小说对话、SNS | 商务邮件、论文、新闻 |
+| **书面** | 日记、论文、报纸文章、小说叙述、SNS | 商务邮件、书信、新闻播报稿 |
 :::
 :::en
 | | Dictionary form (plain) | ます form (polite) |
 |---|---|---|
 | **Register** | Casual, familiar | Polite, formal |
 | **Used with** | Friends, family, juniors, talking to yourself | First meetings, elders, bosses, strangers |
-| **In writing** | Diary, novel dialogue, SNS | Business email, academic writing, news |
+| **In writing** | Diary, academic papers, newspaper articles, novel narration, SNS | Business email, letters, broadcast news scripts |
 :::
 
 #### 具体场景对照||Specific context comparison

@@ -1,7 +1,7 @@
 # Lesson 25 – 引用与定义 — という/ということ/といえば||Quoting & Defining — という/ということ/といえば
 
 :::zh
-「という」字面上是"被称为"，但实际承担了 **引用、定义、归纳** 三种功能。「ということ」更进一步，把整件事打包成一个名词来谈论。这是日语写作里出现频率最高的"工具词"之一，掌握它就能让句子瞬间从口语跳到书面。
+「という」字面上是"被称为"，但实际承担了 **引用、定义、归纳** 三种功能。「ということ」更进一步，把整件事打包成一个名词来谈论。这是日语写作里出现频率最高的"工具词"之一，口语和书面都用得上。
 :::
 
 :::en
@@ -152,7 +152,7 @@ Nominalizes a sentence into "the fact that…" or "the meaning that…"
 :::zh
 | | 传闻（据说） | 意味（也就是说） |
 |---|---|---|
-| 前面 | 信息来源不在场 | 已知事实+推理 |
+| 前面 | 从别处听来、读到的信息 | 已知事实+推理 |
 | 搭配 | 单独使用 | 常搭配「つまり」「ということは」 |
 | 例 | 来月値上げするということだ | つまり間に合わないということだ |
 | 语感 | "听说……" | "所以说……" |
@@ -160,7 +160,7 @@ Nominalizes a sentence into "the fact that…" or "the meaning that…"
 :::en
 | | Hearsay | "Means that" |
 |---|---|---|
-| Preceding context | Source not present | Known fact + inference |
+| Preceding context | Information heard or read elsewhere | Known fact + inference |
 | Common pairing | Standalone | Often with 「つまり」「ということは」 |
 | Example | 来月値上げするということだ | つまり間に合わないということだ |
 | Nuance | "I hear that…" | "So in other words…" |
@@ -172,10 +172,12 @@ Nominalizes a sentence into "the fact that…" or "the meaning that…"
 
 ### 接续||Conjugation
 :::zh
-名词/句子 + というのは + 説明 + ことだ
+- 名词/句子 + というのは + 动词简体 + ことだ（使わない**ことだ**）
+- 名词/句子 + というのは + 名词 + **の** + ことだ（言葉遣い**のことだ**）
 :::
 :::en
-Noun/Sentence + というのは + Explanation + ことだ
+- Noun/Sentence + というのは + plain-form verb + ことだ (使わない**ことだ**)
+- Noun/Sentence + というのは + noun + **の** + ことだ (言葉遣い**のことだ**)
 :::
 
 ### 含义||Meaning

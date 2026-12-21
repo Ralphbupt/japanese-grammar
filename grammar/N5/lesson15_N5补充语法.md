@@ -142,11 +142,11 @@ Same meaning as the potential form, but more formal and written. Commonly used i
 ### 〜ことがある（有时会……）||〜ことがある (Sometimes…)
 
 :::zh
-**接续：** 动词辞书形 + ことがある
+**接续：** 动词辞书形／ない形 + ことがある
 :::
 
 :::en
-**Conjugation:** Verb dictionary form + ことがある
+**Conjugation:** Verb dictionary form / ない-form + ことがある
 :::
 
 ### 例句||Example Sentences
@@ -169,7 +169,7 @@ Same meaning as the potential form, but more formal and written. Commonly used i
 6. 週末は夜遅くまで起きている**ことがある**。(On weekends I sometimes stay up very late.)
 :::
 
-### 〜ことはない（没必要/不会……）||〜ことはない (No need to… / Won't happen)
+### 〜ことはない（没必要……）||〜ことはない (No need to…)
 
 :::zh
 **接续：** 动词辞书形 + ことはない
@@ -200,25 +200,25 @@ Same meaning as the potential form, but more formal and written. Commonly used i
 ### 辨析：辞書形+ことがある vs た形+ことがある||Contrast: Dictionary form + ことがある vs た-form + ことがある
 
 :::zh
-| | 辞书形+ことがある | た形+ことがある |
+| | 辞书形／ない形+ことがある | た形+ことがある |
 |---|---|---|
 | 意思 | 有时会…… | 曾经……过（经验） |
-| 时态 | 习惯性、反复发生 | 过去的一次性经验 |
+| 时态 | 习惯性、反复发生 | 过去有过的经验（一次或多次都可以） |
 | 例句 | 朝ご飯を食べないことがある | 日本に行ったことがある |
 | 翻译 | 有时候不吃早饭 | 去过日本 |
 
-> **常见错误：** 把「辞书形+ことがある」和「た形+ことがある」搞混。前者是"有时会"，后者是"曾经有过……的经历"。
+> **常见错误：** 把「辞书形／ない形+ことがある」和「た形+ことがある」搞混。前者是"有时会"，后者是"曾经有过……的经历"。
 :::
 
 :::en
-| | Dictionary form + ことがある | た-form + ことがある |
+| | Dictionary form / ない-form + ことがある | た-form + ことがある |
 |---|---|---|
 | Meaning | Sometimes… | Have done… before (experience) |
-| Tense/aspect | Habitual, recurring | One-time past experience |
+| Tense/aspect | Habitual, recurring | Past experience (once or many times) |
 | Example | 朝ご飯を食べないことがある | 日本に行ったことがある |
 | Translation | I sometimes don't eat breakfast | I've been to Japan |
 
-> **Common mistake**: Confusing 「辞書形+ことがある」with 「た形+ことがある」. The former means "sometimes," the latter means "have had the experience of."
+> **Common mistake**: Confusing 「辞書形／ない形+ことがある」 with 「た形+ことがある」. The former means "sometimes," the latter means "have had the experience of."
 :::
 
 ---
@@ -322,8 +322,8 @@ Noticing something unusual and wanting to understand the reason.
 :::zh
 | | です | んです |
 |---|---|---|
-| 単純陳述 | 明日は休みです。 | — |
-| 解释说明 | — | 明日は休みなんです。（所以……） |
+| 单纯陈述 | 明日は休みです。 | — |
+| 解释说明 | — | 明日は休みなんです。（是这样，明天我休息。） |
 | 语气 | 平淡叙述 | 有"请理解我的情况"的语气 |
 | 追问 | 何を食べましたか。（普通提问） | 何を食べたんですか。（好奇追问） |
 
@@ -334,7 +334,7 @@ Noticing something unusual and wanting to understand the reason.
 | | です | んです |
 |---|---|---|
 | Plain statement | 明日は休みです。 | — |
-| Explanation | — | 明日は休みなんです。(That's why…) |
+| Explanation | — | 明日は休みなんです。(You see, tomorrow is my day off.) |
 | Tone | Flat, neutral | "Please understand my situation" |
 | Question | 何を食べましたか。(ordinary question) | 何を食べたんですか。(curious follow-up) |
 
@@ -638,7 +638,7 @@ Plain form + し
 1. 寝る**前に**、歯を磨きます。(I brush my teeth before going to bed.)
 2. ご飯を食べる**前に**、手を洗ってください。(Please wash your hands before eating.)
 3. 日本に行く**前に**、日本語を勉強しました。(I studied Japanese before going to Japan.)
-4. 授業の**前に**、予習します。(I review before class.)
+4. 授業の**前に**、予習します。(I prepare for the lesson before class.)
 5. ご飯を食べた**後で**、散歩します。(I take a walk after eating.)
 6. 仕事が終わった**後で**、友達に会いました。(I met a friend after work ended.)
 7. 映画を見た**後で**、感想を話し合いました。(We discussed our impressions after watching the movie.)
@@ -683,14 +683,14 @@ Plain form + し
 - 动词辞书形 + ために
 - 名词 + のために
 
-> 前面的动词必须是**意志性动词**（自己能控制的动作）。
+> 表示目的时，前面的动词必须是**意志性动词**（自己能控制的动作）。另外，ために还能表示原因（「病気のために休んだ」因病休息），见 Lesson 37。
 :::
 
 :::en
 - Verb dictionary form + ために
 - Noun + のために
 
-> The verb before ために must be a **volitional verb** (an action you can control).
+> For purpose, the verb before ために must be a **volitional verb** (an action you can control). ために can also give a cause (「病気のために休んだ」 was absent because of illness); see Lesson 37.
 :::
 
 ### 含义||Meaning

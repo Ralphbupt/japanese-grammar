@@ -33,11 +33,11 @@
 ### 含义||Meaning
 
 :::zh
-"努力做到……"、"注意/留心做……"，表示有意识地养成某种习惯或改变行为。
+"努力做到……"、"注意/留心做……"，表示有意识地养成某种习惯或改变行为。也表示"设法使……能够/成为某种状态"：後ろの人にも聞こえるようにする（让后排的人也能听见）。
 :::
 
 :::en
-"Make an effort to...," "be careful to...," "be sure to..." — expresses consciously trying to form a habit or change one's behavior.
+"Make an effort to...," "be careful to...," "be sure to..." — expresses consciously trying to form a habit or change one's behavior. It can also mean "arrange things so that...": 後ろの人にも聞こえるようにする (make sure people at the back can hear too).
 :::
 
 ### 例句||Example Sentences
@@ -93,11 +93,11 @@
 ### 含义||Meaning
 
 :::zh
-表示**状态的自然变化**——"渐渐变得能/会做某事"或"变得不再做某事"。
+表示**状态的自然变化**——"渐渐变得能/会做某事"、"开始有了某种习惯"或"变得不再做某事"。太る、増える、結婚する 等本身就表示变化的动词一般不接（❌ 太るようになった → ✅ 太った／太ってきた）。
 :::
 
 :::en
-Expresses a **natural change of state** — "gradually come to be able to do something" or "come to no longer do something."
+Expresses a **natural change of state** — "gradually come to be able to do something," "start doing something regularly," or "come to no longer do something." Verbs that already mean a change, such as 太る, 増える and 結婚する, don't normally take it (❌ 太るようになった → ✅ 太った / 太ってきた).
 :::
 
 ### 例句||Example Sentences
@@ -191,7 +191,7 @@ Expresses a **natural change of state** — "gradually come to be able to do som
 :::zh
 | | ために | ように |
 |---|---|---|
-| 接续 | 意志动词辞书形 + ために | 非意志动词/可能形/ない形 + ように |
+| 接续 | 意志动词辞书形 / 名词＋の + ために | 非意志动词/可能形/ない形 + ように |
 | 含义 | 为了做…… | 为了能够……/为了不…… |
 | 主语 | 前后主语一致 | 前后主语可以不同 |
 
@@ -203,7 +203,7 @@ Expresses a **natural change of state** — "gradually come to be able to do som
 :::en
 | | ために | ように |
 |---|---|---|
-| Conjugation | Volitional verb (dict. form) + ために | Non-volitional verb / potential / ない-form + ように |
+| Conjugation | Volitional verb (dict. form) / noun + の + ために | Non-volitional verb / potential / ない-form + ように |
 | Meaning | In order to do... | So that one can... / So as not to... |
 | Subject | Same subject before and after | Subjects can differ |
 
@@ -215,13 +215,13 @@ Expresses a **natural change of state** — "gradually come to be able to do som
 ### 简单判断法||Simple Rule of Thumb
 
 :::zh
-> 前半句能用意志控制 → ために
-> 前半句不能直接用意志控制（变化/能力/否定）→ ように
+> 前半句是自己能用意志控制的动作 → ために
+> 前半句不能直接用意志控制（变化/能力/否定），或是别人的动作（息子が野菜を食べるように、小さく切った：为了让儿子吃蔬菜，切小了）→ ように
 :::
 
 :::en
-> If the first clause can be directly controlled by will → ために
-> If the first clause cannot be directly controlled by will (a change / ability / negation) → ように
+> If the first clause is your own action, under your control → ために
+> If it cannot be directly controlled by will (a change / ability / negation), or is someone else's action (息子が野菜を食べるように、小さく切った: I cut the vegetables small so that my son would eat them) → ように
 :::
 
 ---
@@ -455,14 +455,14 @@ A habit, ability or state that used to be there **has gone**: "no longer … / c
 :::zh
 1. △ 没有语法错误，但「話せる」是可能形 → ✅ 日本語が**話せる**ように、毎日練習している。（ように更准确表达"为了能够"）
 2. ❌ ようにした = 有意识地做到 → ✅ ようになった（自然变化用なる不用する）
-3. ❌ 言ってあげた = 我帮老师说 → ✅ 先生に静かにするように**言われた**（被老师说→受身形）
+3. ❌ 先生に…言ってあげた = 我（好心）叫老师安静，方向反了 → ✅ 先生に静かにするように**言われた**（被老师说→受身形）
 4. △ 不算错，但忘れない是非意志性 → ✅ 忘れない**ように**、メモした。（ように更标准）
 :::
 
 :::en
 1. △ No grammar error, but 「話せる」 is the potential form → ✅ 日本語が**話せる**ように、毎日練習している。(ように expresses "so as to be able to" more precisely)
 2. ❌ ようにした = consciously make sure to → ✅ ようになった (a natural change takes なる, not する)
-3. ❌ 言ってあげた = I said it for the teacher → ✅ 先生に静かにするように**言われた** (told by the teacher → passive)
+3. ❌ 先生に…言ってあげた = I (kindly) told the teacher to be quiet, the wrong way round → ✅ 先生に静かにするように**言われた** (told by the teacher → passive)
 4. △ Not wrong, but 忘れない is non-volitional → ✅ 忘れない**ように**、メモした。(ように is more standard)
 :::
 

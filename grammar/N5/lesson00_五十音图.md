@@ -55,11 +55,11 @@ yoon
 ```
 
 :::zh
-<small>笔顺动画改编自 [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。假名和例词发音由 Microsoft Edge 日语女声 Nanami 合成，本站调整了音高、音量和停顿。</small>
+<small>笔顺动画改编自 [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。单个假名的发音由 Google Gemini 语音 Leda 合成，例词发音由 Microsoft Edge 日语女声 Nanami 合成，本站调整了音量和停顿。</small>
 :::
 
 :::en
-<small>Stroke animations adapted from [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)). Kana and example words use Microsoft Edge’s Japanese voice Nanami, with pitch, volume and pauses adjusted for practice.</small>
+<small>Stroke animations adapted from [KanjiVG](https://kanjivg.tagaini.net/) © Ulrich Apel ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)). Single kana use Google’s Gemini voice Leda and example words use Microsoft Edge’s Japanese voice Nanami, with volume and pauses adjusted for practice.</small>
 :::
 
 ---
@@ -96,6 +96,7 @@ quiz
 - おかあさん（お**かあ**さん → a音延长）
 - おにいさん（お**にい**さん → i音延长）
 - 片假名用「ー」：コーヒー（ko-hi-）
+- え段+い、お段+う 一般也读长音：せんせい（读 se-n-se-e）、がっこう（读 ga-k-ko-o）
 
 只差一拍，意思就不一样。点一下听区别：
 :::
@@ -104,6 +105,7 @@ The same vowel is held for two beats:
 - おかあさん（お**かあ**さん → extended "a" sound）
 - おにいさん（お**にい**さん → extended "i" sound）
 - In katakana, the long vowel mark「ー」is used: コーヒー（ko-hii）
+- え-column + い and お-column + う are normally long vowels too: せんせい (said se-n-se-e), がっこう (said ga-k-ko-o)
 
 One beat more, and it is another word. Tap to hear the difference:
 :::
@@ -238,10 +240,10 @@ Now look at「飲む」— む is in **row ま, column う**:
 :::
 
 :::zh
-**完全一样的模式！** 只要知道动词最后一个假名在哪一行，就能推导出所有变形（て形除外，て形有音变需要单独记）。
+**完全一样的模式！** 对一类动词来说，只要知道最后一个假名在哪一行，就能推导出这些变形（う结尾的动词，ない形用わ：買う→買わない；て形、た形有音变，需要单独记）。
 :::
 :::en
-**Exactly the same pattern!** Once you know which row the final kana of a verb belongs to, you can derive all its conjugations (except the て-form, which has sound changes that need to be memorized separately).
+**Exactly the same pattern!** For Group 1 verbs, once you know which row the final kana belongs to, you can derive these forms (verbs ending in う use わ in the ない form: 買う→買わない; the て- and た-forms have sound changes that need to be memorized separately).
 :::
 
 ### 速查表：一类动词变形的"段移动"||Quick Reference: Column Shifts for Group 1 Verbs

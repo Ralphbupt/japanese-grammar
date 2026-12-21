@@ -108,7 +108,7 @@ Conjugation: Noun + ばかり
 |---|---|---|---|
 | 含义 | 净是/光是（带不满语气） | 只/仅仅（客观限定） | 只有/仅仅（强调不足） |
 | 语气 | 负面/不满/夸张 | 中性/客观 | 不满足/遗憾 |
-| 接续 | 名词/动词て形 + ばかり | 名词/动词普通形 + だけ | 名词/动词普通形 + しか + 否定 |
+| 接续 | 名词/动词て形 + ばかり | 名词/动词普通形 + だけ | 名词/动词辞书形 + しか + 否定（动词时多为「〜しかない」＝只好） |
 
 对比例句：
 
@@ -120,7 +120,7 @@ Conjugation: Noun + ばかり
 
 4. 彼は日本語**ばかり**勉強している。（他净学日语。→ 其他的都不学，带有不满）
 5. 彼は日本語**だけ**勉強している。（他只学日语。→ 客观事实）
-6. 彼は日本語**しか**勉強していない。（他只学了日语。→ 觉得应该学更多）
+6. 彼は日本語**しか**勉強していない。（他只学日语，别的都不学。→ 觉得应该学更多）
 
 > **总结**: ばかり侧重"过多/不满"，だけ是中性限定，しか强调"不够/不足"且必须搭配否定形。
 :::
@@ -129,7 +129,7 @@ Conjugation: Noun + ばかり
 |---|---|---|---|
 | Meaning | Nothing but (dissatisfaction) | Only / Just (objective) | Only / Nothing more than (insufficient) |
 | Tone | Negative / Critical / Exaggerated | Neutral / Objective | Unsatisfied / Regretful |
-| Conjugation | Noun / Verb て form + ばかり | Noun / Verb plain form + だけ | Noun / Verb plain form + しか + negative |
+| Conjugation | Noun / Verb て form + ばかり | Noun / Verb plain form + だけ | Noun / Verb dictionary form + しか + negative (with verbs, usually 〜しかない = have no choice but to) |
 
 Comparison examples:
 
@@ -172,7 +172,7 @@ Another set:
 :::zh
 1. 今から出かける**ところです**。（正要出门。）
 2. これから食べる**ところです**。（正要吃。）
-3. タクシーに乗る**ところだった**のに、友達が車で迎えに来た。（正要坐出租车，结果朋友开车来接了。）
+3. タクシーに乗る**ところだった**が、友達が車で迎えに来てくれた。（正要坐出租车，结果朋友开车来接了。）
 4. 今まさに会議を始める**ところです**。（现在正要开始开会。）
 
 **生活场景**: 手机响了，你正准备出门 → 「今、出かける**ところ**なんだけど……」（我正要出门呢……）
@@ -180,7 +180,7 @@ Another set:
 :::en
 1. 今から出かける**ところです**。（I'm just about to head out.）
 2. これから食べる**ところです**。（I'm just about to eat.）
-3. タクシーに乗る**ところだった**のに、友達が車で迎えに来た。（I was about to take a taxi, but my friend came to pick me up.）
+3. タクシーに乗る**ところだった**が、友達が車で迎えに来てくれた。（I was about to take a taxi, but my friend came to pick me up.）
 4. 今まさに会議を始める**ところです**。（We are just about to start the meeting.）
 
 **Real-life scenario**: Your phone rings as you're about to leave → 「今、出かける**ところ**なんだけど……」（I'm about to head out, but…）
@@ -189,7 +189,7 @@ Another set:
 #### ている＋ところだ（正在……）||ている + ところだ (In the middle of…)
 :::zh
 1. 今、レポートを書いている**ところです**。（正在写报告。）
-2. ちょうど話している**ところだった**。（正在说呢。）
+2. ちょうど話している**ところだった**。（当时正说着呢。）
 3. 今、資料を確認している**ところです**ので、少々お待ちください。（正在确认资料，请稍等。）
 4. 上司と相談している**ところだった**ので、電話に出られなかった。（当时正在和上司商量，所以没能接电话。）
 5. ちょうど電話しようと思っていた**ところだ**。（正好在想着要打电话。→ 思っている＝一直在想，所以属于"正在"）
@@ -311,7 +311,7 @@ Something that shouldn't have happened, or an unfortunate event.
 - 忘れてしまった → 忘れ**ちゃった**
 - なくしてしまった → なくし**ちゃった**
 
-> 日常会话中几乎100%用缩略形。
+> 和朋友、家人随意聊天时多用缩略形；对上司、客人等要礼貌的场合，说「〜てしまいました」更稳妥。
 :::
 :::en
 | Written | Spoken |
@@ -326,7 +326,7 @@ Something that shouldn't have happened, or an unfortunate event.
 - 忘れてしまった → 忘れ**ちゃった**
 - なくしてしまった → なくし**ちゃった**
 
-> In everyday conversation, the contracted form is used nearly 100% of the time.
+> The contracted form is the usual choice in casual talk with friends and family; when you need to be polite (to a boss or a customer), 〜てしまいました is safer.
 :::
 
 ### 更多口语例句||More colloquial examples
@@ -348,7 +348,8 @@ Something that shouldn't have happened, or an unfortunate event.
 - せっかくの休みなのに、一日中寝**ちゃった**。（难得休息，却睡了一整天。）
 - コーヒー飲みすぎて眠れなくなっ**ちゃった**。（咖啡喝太多睡不着了。）
 
-> **注意活用**: ちゃう本身也是动词，可以变形：ちゃう（现在）→ ちゃった（过去）→ ちゃいけない（不可以）→ ちゃおう（完成吧）
+> **注意活用**: ちゃう本身也是动词，可以变形：ちゃう（现在）→ ちゃった（过去）→ ちゃって（て形）→ ちゃおう（完成吧）
+> 「食べちゃいけない」（不可以吃）里的 ちゃ 不是这个ちゃう，而是「ては」的缩略：食べてはいけない → 食べちゃいけない。
 :::
 :::en
 ちゃう/じゃう in everyday life:
@@ -367,7 +368,8 @@ Something that shouldn't have happened, or an unfortunate event.
 - せっかくの休みなのに、一日中寝**ちゃった**。（It was my precious day off, but I slept the whole day.）
 - コーヒー飲みすぎて眠れなくなっ**ちゃった**。（I drank too much coffee and couldn't sleep.）
 
-> **Note on conjugation**: ちゃう is itself a verb and conjugates: ちゃう (present) → ちゃった (past) → ちゃいけない (must not) → ちゃおう (let's finish it)
+> **Note on conjugation**: ちゃう is itself a verb and conjugates: ちゃう (present) → ちゃった (past) → ちゃって (て-form) → ちゃおう (let's finish it)
+> The ちゃ in 「食べちゃいけない」 (must not eat) is not this ちゃう; it is a contraction of ては: 食べてはいけない → 食べちゃいけない.
 :::
 
 :::zh

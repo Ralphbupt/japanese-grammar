@@ -37,7 +37,8 @@ This lesson covers expressions of time and situation — あいだ / あいだ�
 
 :::zh
 - 动词ている形 + あいだ（に）
-- 动词辞书形 + あいだ（に）
+- 动词辞书形 + あいだ（に）：主要是いる、ある等表示状态的动词；动作动词一般用ている形
+- 动词ない形 + あいだ（に）：いない**あいだに**、知らない**あいだに**
 - い形容词い + あいだ（に）
 - な形容词な + あいだ（に）
 - 名词の + あいだ（に）
@@ -45,7 +46,8 @@ This lesson covers expressions of time and situation — あいだ / あいだ�
 
 :::en
 - Verb ている-form + あいだ(に)
-- Verb dictionary form + あいだ(に)
+- Verb dictionary form + あいだ(に): mainly state verbs such as いる and ある; action verbs normally take the ている-form
+- Verb ない-form + あいだ(に): いない**あいだに**, 知らない**あいだに**
 - い-adjective + あいだ(に)
 - な-adjective + な + あいだ(に)
 - Noun + の + あいだ(に)
@@ -109,7 +111,7 @@ This lesson covers expressions of time and situation — あいだ / あいだ�
 
 :::zh
 - **あいだに**：单纯表示"在……期间内"
-- **うちに**：含有"趁还来得及/趁这个状态还在"的急迫感
+- **うちに**：多含有"趁还来得及/趁这个状态还在"的急迫感（另有"在……过程中不知不觉"的用法：読んでいる**うちに**眠くなった，读着读着就困了）
 
 | | あいだに | うちに |
 |---|---|---|
@@ -120,7 +122,7 @@ This lesson covers expressions of time and situation — あいだ / あいだ�
 
 :::en
 - **あいだに**: simply "within the period of…"
-- **うちに**: adds urgency — "while you still can / while this state lasts"
+- **うちに**: usually adds urgency — "while you still can / while this state lasts" (it can also mean a change that comes about naturally in the course of something: 読んでいる**うちに**眠くなった, I got sleepy as I read)
 
 | | あいだに | うちに |
 |---|---|---|
@@ -344,11 +346,11 @@ Expresses a **deadline** — "by (a certain time), something must be done." The 
 ### 含义||Meaning
 
 :::zh
-"做……怎么样？"，用于向对方提建议。语气随场合不同，可以是轻松的建议，也可以带有催促/不耐烦的语气。
+"做……怎么样？"，用于向对方提建议。语气随场合不同，可以是轻松的建议，也可以带有催促/不耐烦的语气。即使加了「ですか」，对上级、长辈说也可能失礼，要避免。
 :::
 
 :::en
-"How about doing...?" — used to make a suggestion to someone. Depending on tone and context, it can be a light suggestion or carry a pushy/impatient nuance.
+"How about doing...?" — used to make a suggestion to someone. Depending on tone and context, it can be a light suggestion or carry a pushy/impatient nuance. Even with 「ですか」 it can sound rude to superiors or elders, so avoid it with them.
 :::
 
 ### 例句||Example Sentences
@@ -408,11 +410,11 @@ Expresses a **deadline** — "by (a certain time), something must be done." The 
 ### 含义||Meaning
 
 :::zh
-表示对过去做过（或没做过）的事感到庆幸、欣慰。"做了……真是太好了" / "没做……真是太好了"。
+表示对过去做过（或没做过）的事感到庆幸、欣慰。"做了……真是太好了" / "没做……真是太好了"。也用于事情的结果或别人的情况：間に合ってよかった（赶上了，太好了）、無事でよかった（平安无事就好）。
 :::
 
 :::en
-Expresses relief or satisfaction about a past action taken (or not taken). "I'm glad I did..." / "I'm glad I didn't..."
+Expresses relief or satisfaction about a past action taken (or not taken). "I'm glad I did..." / "I'm glad I didn't..." Also used for how things turned out or for other people: 間に合ってよかった (I'm glad we made it in time), 無事でよかった (I'm glad you're safe).
 :::
 
 ### 例句||Example Sentences
@@ -512,7 +514,7 @@ Uses the て-form to express the reason for an apology. "I'm sorry for doing..."
 2. うるさくし**てすみません**。（太吵了对不起。）
 3. 連絡しなく**てすみません**。（没有联系你，对不起。）
 4. 約束を守れなく**てすみません**。（没能遵守约定，对不起。）
-5. 昨日行かなく**てすみませんでした**。（昨天没去，对不起。→ 过去式更礼貌）
+5. 昨日行かなく**てすみませんでした**。（昨天没去，对不起。→ 为已经过去的事道歉，用过去式）
 6. お待たせし**てすみません**。（让您久等了，对不起。）
 :::
 
@@ -521,7 +523,7 @@ Uses the て-form to express the reason for an apology. "I'm sorry for doing..."
 2. うるさくし**てすみません**。(I'm sorry for being noisy.)
 3. 連絡しなく**てすみません**。(I'm sorry for not contacting you.)
 4. 約束を守れなく**てすみません**。(I'm sorry for not being able to keep the promise.)
-5. 昨日行かなく**てすみませんでした**。(I'm sorry for not going yesterday. → past tense is more polite)
+5. 昨日行かなく**てすみませんでした**。(I'm sorry for not going yesterday. → past tense, because the matter is already over)
 6. お待たせし**てすみません**。(I'm sorry for keeping you waiting.)
 :::
 
@@ -622,13 +624,13 @@ Uses the て-form to express the reason for an apology. "I'm sorry for doing..."
 :::zh
 - 时间・地点名词 + 中（**じゅう**）：一日**中**、一年**中**、世界**中**、町**中**、家**中**
 - 动作名词 + 中（**ちゅう**）：会議**中**、授業**中**、食事**中**、工事**中**、電話**中**
-- 期间名词 + 中（**ちゅう**）に：今日**中に**、今週**中に**、今月**中に**（「午前中」也读ちゅう）
+- 期间名词 + 中に：多读**ちゅう**——今週**中に**、今月**中に**（「午前中」也读ちゅう）；但「今日中に」读きょう**じゅう**に，「今年中に」读ことし**じゅう**に
 :::
 
 :::en
 - Time / place noun + 中 (**じゅう**): 一日**中**, 一年**中**, 世界**中**, 町**中**, 家**中**
 - Activity noun + 中 (**ちゅう**): 会議**中**, 授業**中**, 食事**中**, 工事**中**, 電話**中**
-- Period noun + 中 (**ちゅう**) に: 今日**中に**, 今週**中に**, 今月**中に** (「午前中」 is also read ちゅう)
+- Period noun + 中に: usually **ちゅう** — 今週**中に**, 今月**中に** (「午前中」 is also read ちゅう); but 「今日中に」 is read きょう**じゅう**に and 「今年中に」 ことし**じゅう**に
 :::
 
 ### 含义||Meaning
@@ -636,13 +638,13 @@ Uses the て-form to express the reason for an apology. "I'm sorry for doing..."
 :::zh
 ① **じゅう**：整个范围都——时间上"从头到尾一直"（一日中＝一整天），空间上"到处、全部"（世界中＝全世界）。
 ② **ちゅう**：正在进行某个活动，这段时间里（会議中＝正在开会）。常见于门口、屏幕上的告示：「準備中」「使用中」「営業中」。
-③ **ちゅうに**：期限，"在这段时间结束之前"（今日中に＝今天之内）。
+③ **〜中に**：期限，"在这段时间结束之前"（今週中に＝本周之内，读ちゅう；今日中に＝今天之内，读じゅう）。
 :::
 
 :::en
 ① **じゅう**: the whole span — in time "all through" (一日中 = all day long), in space "all over" (世界中 = all over the world).
 ② **ちゅう**: in the middle of an activity (会議中 = in a meeting). Common on signs and screens: 「準備中」 (getting ready), 「使用中」 (in use), 「営業中」 (open).
-③ **ちゅうに**: a deadline — "before this period is over" (今日中に = by the end of today).
+③ **〜中に**: a deadline — "before this period is over" (今週中に = by the end of this week, read ちゅう; 今日中に = by the end of today, read じゅう).
 :::
 
 ### 例句||Example Sentences
@@ -664,25 +666,25 @@ Uses the て-form to express the reason for an apology. "I'm sorry for doing..."
 ### 中 的三种用法 vs あいだ・までに||The three uses of 中 vs あいだ・までに
 
 :::zh
-| | 〜中（じゅう） | 〜中（ちゅう） | 〜中（ちゅう）に |
+| | 〜中（じゅう） | 〜中（ちゅう） | 〜中に（多读ちゅう，「今日中に」读じゅう） |
 |---|---|---|---|
 | 前面接 | 时间・地点名词 | 动作名词 | 期间名词 |
 | 意思 | 整个……都 | 正在……中 | ……之内（期限） |
 | 例 | 一日中寝ていた | ただいま食事中です | 今日中に終わらせる |
 
-> - 「今日中に」和「今日までに」（本课第2点）都表示期限：「今日中に」= 在今天这一天里完成；「金曜日までに」= 在周五这个时间点之前。
+> - 「今日中に」和「今日までに」（本课第2点）都表示期限：「今日中に」= 在今天这一天里完成；「金曜日までに」= 最晚周五完成（周五当天也算，早于周五也行）。
 > - 「会議中」≈「会議のあいだ」（本课第1点），但「〜中」只接名词，多用于告示和工作场合。
 > - 「一日中」（一整天都……）≠「一日に」（一天几次，表示频率）。
 :::
 
 :::en
-| | 〜中 (じゅう) | 〜中 (ちゅう) | 〜中 (ちゅう) に |
+| | 〜中 (じゅう) | 〜中 (ちゅう) | 〜中に (usually ちゅう; 「今日中に」 is じゅう) |
 |---|---|---|---|
 | Comes after | Time / place noun | Activity noun | Period noun |
 | Meaning | All through / all over | In the middle of | Within (deadline) |
 | Ex. | 一日中寝ていた (slept all day) | ただいま食事中です (I'm eating right now) | 今日中に終わらせる (finish it today) |
 
-> - 「今日中に」 and 「今日までに」 (point 2 of this lesson) both set a deadline: 「今日中に」 = get it done within today; 「金曜日までに」 = before the point Friday.
+> - 「今日中に」 and 「今日までに」 (point 2 of this lesson) both set a deadline: 「今日中に」 = get it done within today; 「金曜日までに」 = by Friday at the latest (Friday itself included; earlier is fine too).
 > - 「会議中」 ≈ 「会議のあいだ」 (point 1 of this lesson), but 「〜中」 attaches only to nouns and is typical of signs and work talk.
 > - 「一日中」 (all day long) ≠ 「一日に」 (… times a day, frequency).
 :::

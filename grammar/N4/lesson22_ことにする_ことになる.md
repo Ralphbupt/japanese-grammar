@@ -160,10 +160,14 @@ Expresses "it is the rule / it is customary that":
 
 ### 辞书形 + ことがある = "有时会……"||Dictionary form + ことがある = "Sometimes…"
 :::zh
+动词ない形也可以接，表示"有时候不……"。
+
 - 朝ご飯を食べないことがある。（有时候不吃早饭。）
 - 日本語で夢を見ることがある。（有时候做日语的梦。）
 :::
 :::en
+The ない form works too: "sometimes (I) don't…"
+
 - 朝ご飯を食べないことがある。（Sometimes I don't eat breakfast.）
 - 日本語で夢を見ることがある。（Sometimes I dream in Japanese.）
 :::
@@ -190,20 +194,22 @@ Expresses "it is the rule / it is customary that":
 - い形容词 + はずだ
 - な形容词+な + はずだ
 - 名词+の + はずだ
+- な形容词、名词的过去和否定用简体：静かだったはずだ、学生じゃないはずだ
 :::
 :::en
 - Verb plain form + はずだ
 - い-adjective + はずだ
 - な-adjective + な + はずだ
 - Noun + の + はずだ
+- For the past and negative of な-adjectives and nouns, use the plain form: 静かだったはずだ, 学生じゃないはずだ
 :::
 
 ### 含义||Meaning
 :::zh
-"按道理应该……"、"理应……"，说话人基于逻辑/证据做出的**确信判断**。
+"按道理应该……"、"理应……"，说话人基于逻辑/证据做出的**确信判断**。因为是推断，一般不用来说自己的打算：❌ 私は明日京都に行くはずだ → ✅ 行くつもりだ／行く予定だ。
 :::
 :::en
-"Logically should be…" / "Ought to be…" — a **confident judgment** the speaker makes based on logic or evidence.
+"Logically should be…" / "Ought to be…" — a **confident judgment** the speaker makes based on logic or evidence. Because it is an inference, it is normally not used for your own plans: ❌ 私は明日京都に行くはずだ → ✅ 行くつもりだ / 行く予定だ.
 :::
 
 ### 例句||Example Sentences
@@ -224,12 +230,12 @@ Expresses "it is the rule / it is customary that":
 
 ### 否定形||Negative Forms
 
-#### 〜ないはずだ = "应该不会……"||〜ないはずだ = "Should not…"
+#### 〜ないはずだ = "应该不会……"||〜ないはずだ = "(I'm fairly sure) … won't / isn't"
 :::zh
 - 彼は来ない**はずだ**。今日は忙しいと言っていた。（他应该不会来。他说今天很忙。）
 :::
 :::en
-- 彼は来ない**はずだ**。今日は忙しいと言っていた。（He probably won't come. He said he's busy today.）
+- 彼は来ない**はずだ**。今日は忙しいと言っていた。（I don't expect him to come. He said he's busy today.）
 :::
 
 #### 〜はずがない = "不可能……"（更强烈的否定）||〜はずがない = "There's no way…" (stronger negation)
@@ -290,13 +296,13 @@ Expresses "it is the rule / it is customary that":
 
 :::zh
 1. ことになった（外部决定：公司录用）
-2. ことにした（自己的决定）
+2. ことにした（自己的决定；当场下决心说「ことにする」也对）
 3. ことになった（外部决定）
 4. ことにして（自我规定的习惯）
 :::
 :::en
 1. ことになった (External decision: hired by the company)
-2. ことにした (Your own decision)
+2. ことにした (Your own decision; ことにする is also right if you are deciding on the spot)
 3. ことになった (External decision)
 4. ことにして (A self-imposed habitual rule)
 :::
@@ -315,12 +321,12 @@ Expresses "it is the rule / it is customary that":
 :::zh
 1. **はずだ**（他出差中，按理不在公司）
 2. **はず**（はずがない = 不可能那么简单）
-3. **はずだった**（本应该今天到 → はずだったのに）
+3. **はずだった**（本应该今天到 → はずだったのに；今天还没过完时，说「はずなのに」也对）
 :::
 :::en
 1. **はずだ** (He's on a business trip, so logically he shouldn't be at the office.)
 2. **はず** (はずがない = there's no way it's that simple)
-3. **はずだった** (It was supposed to arrive today → はずだったのに)
+3. **はずだった** (It was supposed to arrive today → はずだったのに; はずなのに is also right while the day isn't over)
 :::
 
 </details>

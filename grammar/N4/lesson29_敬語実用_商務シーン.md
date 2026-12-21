@@ -134,8 +134,8 @@ Breakdown:
 **对方不在**：
 
 ```
-（对方公司说）田中はただ今席を外しております。
-（你回应）かしこまりました。
+（对方公司说）△△はただ今席を外しております。
+（你回应）承知いたしました。
        それでは、後ほどおかけ直しいたします。
 ```
 
@@ -180,8 +180,8 @@ Japanese business phone has an **almost-fixed protocol**. Memorize these 7 lines
 **The person is out**:
 
 ```
-(their company) 田中はただ今席を外しております。
-(you reply)     かしこまりました。
+(their company) △△はただ今席を外しております。
+(you reply)     承知いたしました。
                 それでは、後ほどおかけ直しいたします。
 ```
 
@@ -208,7 +208,7 @@ In business calls, **never use 「いますか」** to ask if someone is availab
 1. はい、ABC商事**でございます**。（您好，这里是ABC商事。）
 2. いつも**お世話になっております**。XYZ株式会社の佐藤**でございますが**、田中部長**はいらっしゃいますでしょうか**。（一直承蒙关照。我是XYZ股份有限公司的佐藤，请问田中部长在吗？）
 3. 申し訳ございません、田中は**ただ今、席を外しております**。（非常抱歉，田中现在不在座位上。）
-4. ご伝言を**お預かりいたします**ので、お名前と**ご用件**をお願いいたします。（我来为您留言，请告诉我您的姓名和事由。）
+4. ご伝言を**お預かりいたします**ので、お名前と**ご用件**をお願いいたします。（我来记下您的留言并转达，请告诉我您的姓名和事由。）
 5. 後ほど折り返し**お電話差し上げる**よう申し伝えます。（我会转告他稍后给您回电话。）
 6. お時間をいただきまして、ありがとうございました。失礼いたします。（感谢您抽出时间。那我先挂了。）
 :::
@@ -264,7 +264,7 @@ Email: tanaka@xxx.co.jp
 | 表达感谢 | ご対応いただき、誠にありがとうございます。 |
 | 道歉 | 大変申し訳ございません。 |
 | 邮件结尾 | 以上、よろしくお願いいたします。 |
-| 先简单告知 | 取り急ぎ、ご連絡まで。 |
+| 先简单告知 | 取り急ぎ、ご連絡まで。（省略说法；对客户、上级写「取り急ぎご連絡申し上げます。」更稳妥） |
 | 通知附件 | 添付資料を送付させていただきます。 |
 | 等回复 | ご返信をお待ちしております。 |
 | 郑重结尾 | 何卒よろしくお願い申し上げます。 |
@@ -307,7 +307,7 @@ Email: tanaka@xxx.co.jp
 | Thanking | ご対応いただき、誠にありがとうございます。 |
 | Apologizing | 大変申し訳ございません。 |
 | Closing an email | 以上、よろしくお願いいたします。 |
-| A quick note for now | 取り急ぎ、ご連絡まで。 |
+| A quick note for now | 取り急ぎ、ご連絡まで。 (clipped; to clients and superiors 「取り急ぎご連絡申し上げます。」 is safer) |
 | Sending attachments | 添付資料を送付させていただきます。 |
 | Awaiting a reply | ご返信をお待ちしております。 |
 | Formal closing | 何卒よろしくお願い申し上げます。 |
@@ -440,13 +440,13 @@ Direct → softened
 :::zh
 1. **不能用「いいえ」直接否认对方**——比如对方说"これでよろしいですか"，回应不是「いいえ、ちがいます」而是「**そうですね、少々違うかと思いますが…**」
 2. **「すみません」在商务里太轻**——客服 / 邮件 / 客户对话用 **「申し訳ございません」**；「すみません」适合便利店买东西
-3. **「了解です」对上级是失礼**——口语圈最近被纠正了：对上级要说 **「承知いたしました」** 或 **「かしこまりました」**；「了解」是平辈或下属对你的反应
+3. **「了解です」对上级是失礼**——口语圈最近被纠正了：对上级要说 **「承知いたしました」** 或 **「かしこまりました」**；「了解」用于对平辈或下属说
 :::
 
 :::en
 1. **Don't use 「いいえ」 to flatly disagree** — instead of 「いいえ、ちがいます」, say 「そうですね、少々違うかと思いますが…」
 2. **「すみません」 is too casual for business** — use 「申し訳ございません」 in customer service / emails / client interactions; 「すみません」 is for convenience store interactions
-3. **「了解です」 to a superior is rude** — recently corrected social rule: to superiors, say **「承知いたしました」** or **「かしこまりました」**; 「了解」 is for peers or subordinates responding to you
+3. **「了解です」 to a superior is rude** — recently corrected social rule: to superiors, say **「承知いたしました」** or **「かしこまりました」**; 「了解」 is what you say to peers or to people below you
 :::
 
 ---

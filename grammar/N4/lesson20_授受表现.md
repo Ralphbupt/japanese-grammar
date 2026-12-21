@@ -38,16 +38,16 @@ Japanese "giving" and "receiving" is not like Chinese where a single word covers
 | 动词 | 方向 | 含义 |
 |------|------|------|
 | **あげる** | 我→别人 / 别人→别人 | 我给别人 |
-| **もらう** | 别人→我 | 我从别人那里得到 |
-| **くれる** | 别人→我 | 别人给我 |
+| **もらう** | 别人→我/我方 / 别人→别人 | 从别人那里得到 |
+| **くれる** | 别人→我/我方 | 别人给我（或我的家人等） |
 :::
 
 :::en
 | Verb | Direction | Meaning |
 |------|-----------|---------|
 | **あげる** | Me→Others / Others→Others | I give to someone else |
-| **もらう** | Others→Me | I receive from someone else |
-| **くれる** | Others→Me | Someone else gives to me |
+| **もらう** | Others→Me/my side / Others→Others | To receive from someone else |
+| **くれる** | Others→Me/my side | Someone else gives to me (or my family, etc.) |
 :::
 
 ### 核心区别：もらう vs くれる||Key Difference: もらう vs くれる
@@ -275,7 +275,7 @@ Conjugation: verb て-form + くれる
 ### 三者对比||Three-Way Comparison
 
 :::zh
-同一件事"朋友帮我搬家"的三种表达：
+前两句是同一件事"朋友帮我搬家"的两种说法；第三句方向相反，是"我帮朋友搬家"：
 
 | 表达 | 主语 | 语感 |
 |------|------|------|
@@ -285,7 +285,7 @@ Conjugation: verb て-form + くれる
 :::
 
 :::en
-The same event — "my friend helped me move" — expressed three ways:
+The first two are the same event — "my friend helped me move" — said in two ways; the third goes the other way, "I helped my friend move":
 
 | Expression | Subject | Nuance |
 |------------|---------|--------|
@@ -389,7 +389,7 @@ The concept of in-group (うち) and out-group (そと) is important in Japanese
 | △ 母に料理を作ってあげた | ✅ 母に料理を作った / 母のために作った | 跟别人讲自己为父母做了什么，「作ってあげた」很自然；当着长辈/上级的面说「〜てあげます」才显得居高临下（对老师、上司改用「お〜します」或直接说「作りました」） |
 | △ 友達は私に本をくれた | ✅ 友達**が**私に本をくれた | 两句都正确：は把朋友当话题，が强调"是谁给的"（新信息/感谢对象） |
 | ❌ 先生にてもらった | ✅ 先生**に**教え**てもらった** | 中间要有动词て形 |
-| ❌ 私が友達に本をくれた | ✅ 私が友達に本を**あげた** | くれる只能是"别人给我"，我给别人用あげる |
+| ❌ 私が友達に本をくれた | ✅ 私が友達に本を**あげた** | くれる只能是"别人给我/我方"，我给别人用あげる |
 
 > **最易混淆的一点**：
 > くれる = 别人→我（主语是别人）
@@ -403,7 +403,7 @@ The concept of in-group (うち) and out-group (そと) is important in Japanese
 | △ 母に料理を作ってあげた | ✅ 母に料理を作った / 母のために作った | Telling others what you did for your own parents, 「作ってあげた」 is perfectly natural; saying 「〜てあげます」 to an elder or superior's face is what sounds condescending (to a teacher or boss use 「お〜します」 or just 「作りました」) |
 | △ 友達は私に本をくれた | ✅ 友達**が**私に本をくれた | Both are correct: は makes the friend the topic, が highlights who gave it (new info / focus of gratitude) |
 | ❌ 先生にてもらった | ✅ 先生**に**教え**てもらった** | Need a verb in て-form between |
-| ❌ 私が友達に本をくれた | ✅ 私が友達に本を**あげた** | くれる is only "others give to me" — for "I give to others" use あげる |
+| ❌ 私が友達に本をくれた | ✅ 私が友達に本を**あげた** | くれる is only "others give to me/my side" — for "I give to others" use あげる |
 
 > **The most common confusion:**
 > くれる = Others → Me (subject is the other person)
@@ -492,14 +492,14 @@ The concept of in-group (うち) and out-group (そと) is important in Japanese
 :::zh
 1. ❌ くれた → ✅ **あげた**（我给别人用あげる，不能用くれる）
 2. ❌ あげた → ✅ **くれた/くださった**（老师为我做，要用くれる/尊敬语くださる）
-3. ❌ 友達に → ✅ 友達**が**（くれる的给予者是主语，用が/は；「人に」是もらう的用法）
+3. ❌ 友達に → ✅ 友達**が**（くれる的给予者是主语，用が/は；用「に」标给予者的是もらう：友達に教えてもらった）
 4. ❌ にてもらった → ✅ 母に**作って**もらった（缺少动词て形）
 :::
 
 :::en
 1. ❌ くれた → ✅ **あげた** (when I give to someone else, use あげる, not くれる)
 2. ❌ あげた → ✅ **くれた/くださった** (the teacher did it for me, so use くれる / honorific くださる)
-3. ❌ 友達に → ✅ 友達**が** (the giver is the subject of くれる and takes が/は; 「人に」 goes with もらう)
+3. ❌ 友達に → ✅ 友達**が** (the giver is the subject of くれる and takes が/は; it is もらう that marks the giver with に: 友達に教えてもらった)
 4. ❌ にてもらった → ✅ 母に**作って**もらった (the verb's て-form is missing)
 :::
 

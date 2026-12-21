@@ -40,6 +40,7 @@ This lesson covers five common patterns built on the て-form (or adjectives): �
 - い形容词 → 〜くても → 高**くても**、寒**くても**
 - な形容词 → 〜でも → 静か**でも**、元気**でも**
 - 名词 → 〜でも → 雨**でも**、日曜日**でも**
+- 否定 → 〜なくても → 食べ**なくても**、高く**なくても**、雨じゃ**なくても**
 :::
 
 :::en
@@ -47,6 +48,7 @@ This lesson covers five common patterns built on the て-form (or adjectives): �
 - い-adjective → 〜くても → 高**くても**, 寒**くても**
 - な-adjective → 〜でも → 静か**でも**, 元気**でも**
 - Noun → 〜でも → 雨**でも**, 日曜日**でも**
+- Negative → 〜なくても → 食べ**なくても**, 高く**なくても**, 雨じゃ**なくても**
 :::
 
 ### 含义||Meaning
@@ -86,7 +88,7 @@ This lesson covers five common patterns built on the て-form (or adjectives): �
 |---|---|---|---|
 | 含义 | 即使……也…… | 明明……却…… | 虽然……但是…… |
 | 语气 | 假设/一般性让步 | 不满、遗憾、意外 | 轻微转折、客观陈述 |
-| 时态 | 可用于假设（未发生） | 已经发生的事实 | 都可以 |
+| 时态 | 可用于假设（未发生） | 已经确定的事实 | 都可以 |
 | 例 | 雨が降っても行く（即使下雨也去） | 雨が降っているのに行った（明明下雨却去了） | 雨が降っているけど行く（下着雨，但还是去） |
 
 **要点**：
@@ -118,23 +120,23 @@ This lesson covers five common patterns built on the て-form (or adjectives): �
 :::zh
 - **希望对方做**：（人に）动词て形 + ほしい → 来**てほしい**
 - **希望对方不做**：（人に）动词ないで + ほしい → 来**ないでほしい**
-- 助词：希望的对象用「に」标记
+- 助词：希望某个人做时，那个人用「に」标记；主体是天气、事物等时用「が」：早く春**が**来てほしい（❌ 春に来てほしい）
 :::
 
 :::en
 - **Want someone to do**: (Person に) Verb て-form + ほしい → 来**てほしい**
 - **Want someone not to do**: (Person に) Verb ないで + ほしい → 来**ないでほしい**
-- Particle: The person you want to do the action is marked with に
+- Particle: The person you want to do the action is marked with に; for weather, seasons and things use が: 早く春**が**来てほしい (I want spring to come soon; ❌ 春に来てほしい)
 :::
 
 ### 含义||Meaning
 
 :::zh
-"希望（别人）做……"，表示说话人对他人的愿望或期待。主语始终是说话人（第一人称），想要做事的人是他人。
+"希望（别人）做……"，表示说话人对他人的愿望或期待。陈述句里抱有愿望的一般是说话人（问对方、或用「と言っている」等转述时除外），去做事的是他人。
 :::
 
 :::en
-"I want (someone) to do..." — expresses the speaker's wish or expectation toward another person. The subject is always the speaker (first person); the person expected to act is someone else.
+"I want (someone) to do..." — expresses the speaker's wish or expectation toward another person. In statements the one who wishes is normally the speaker (questions to the listener and reports with 「と言っている」 are the exceptions); the person expected to act is someone else.
 :::
 
 ### 例句||Example Sentences
@@ -207,12 +209,12 @@ This lesson covers five common patterns built on the て-form (or adjectives): �
 
 :::zh
 - 〜ていく = 做某事然后**离去**（从说话人的位置远离）
-- 〜てくる = 做某事然后**过来**（向说话人的位置靠近）
+- 〜てくる = 做某事然后**过来**（向说话人的位置靠近）；也常表示**去做某事再回来**：コーヒーを買ってくる（去买杯咖啡就回来）、行ってきます（我走了）
 :::
 
 :::en
 - 〜ていく = do something and then **go away** (moving away from the speaker)
-- 〜てくる = do something and then **come** (moving toward the speaker)
+- 〜てくる = do something and then **come** (moving toward the speaker); also very often **go, do it and come back**: コーヒーを買ってくる (I'll go and get some coffee), 行ってきます (I'm off — and I'll be back)
 :::
 
 :::zh
@@ -246,7 +248,7 @@ This is a key N4 usage!
 :::
 
 :::zh
-1. これから気温はどんどん上がっ**ていく**でしょう。（今后气温会渐渐上升吧。→ 将来方向）
+1. これから気温はどんどん上がっ**ていく**でしょう。（今后气温会不断上升吧。→ 将来方向）
 2. 最近、日本の人口は減っ**てきた**。（最近日本的人口一直在减少。→ 到目前为止）
 3. 日本語が少しずつ分かっ**てきた**。（日语渐渐懂了。→ 到现在为止的变化）
 4. この町はこれからもっと発展し**ていく**だろう。（这个城市今后会更加发展吧。→ 今后的方向）
@@ -270,7 +272,7 @@ This is a key N4 usage!
 |---|---|---|
 | 物理空间 | 远离说话人（带走、离去） | 靠近说话人（带来、过来） |
 | 时间变化 | 从现在起→将来 | 从过去→到现在 |
-| 关键词 | これから、今後、将来 | 最近、だんだん、今まで |
+| 关键词（だんだん 两边都能用） | これから、今後、将来 | 最近、今まで、ずっと |
 | 例（空间） | 持っていく（带去） | 持ってくる（带来） |
 | 例（时间） | 増えていく（今后会增加） | 増えてきた（一直在增加） |
 :::
@@ -280,7 +282,7 @@ This is a key N4 usage!
 |---|---|---|
 | Physical space | Away from the speaker (take, leave) | Toward the speaker (bring, come) |
 | Change over time | From now → future | From past → present |
-| Key words | これから, 今後, 将来 | 最近, だんだん, 今まで |
+| Key words (だんだん goes with both) | これから, 今後, 将来 | 最近, 今まで, ずっと |
 | Ex. (space) | 持っていく (take with) | 持ってくる (bring) |
 | Ex. (time) | 増えていく (will increase) | 増えてきた (has been increasing) |
 :::
@@ -294,12 +296,16 @@ This is a key N4 usage!
 :::zh
 - い形容词词干 + がる → 嬉し**がる**、怖**がる**、羨まし**がる**
 - 〜たい → 〜た**がる** → 食べた**がる**、行きた**がる**
+- な形容词词干 + がる → 嫌**がる**、残念**がる**（只限表示感情、感觉的词，不能说 ❌ 便利がる）
+- 害怕、想要的对象由「が」变「を」：犬**が**怖い → 犬**を**怖がる（「犬が怖がる」是"狗害怕"）
 - 〜がる的活用如同五段动词：がる→がって、がらない、がっている
 :::
 
 :::en
 - い-adjective stem + がる → 嬉し**がる**, 怖**がる**, 羨まし**がる**
 - 〜たい → 〜た**がる** → 食べた**がる**, 行きた**がる**
+- な-adjective stem + がる → 嫌**がる**, 残念**がる** (only words of feeling or sensation, not ❌ 便利がる)
+- The object changes from 「が」 to 「を」: 犬**が**怖い → 犬**を**怖がる (「犬が怖がる」 means "the dog is scared")
 - 〜がる conjugates as a godan verb: がる→がって, がらない, がっている
 :::
 
@@ -502,8 +508,8 @@ Choose the correct answer (ていく / てくる):
 :::zh
 1. **ていく**（これから → 将来方向）
 2. **てきた**（最近 → 到现在为止的变化）
-3. **ていく**（带走 → 从这里带走的方向）
-4. **てきた**（だんだん → 到现在为止渐渐变化）
+3. **ていった**（带走 → 离开这里的方向；劝人时「ほうがいい」前通常用た形：持っていったほうがいい。填「ていく」方向也对）
+4. **てきた**（"变暗了" → 到现在为止的变化；说今后会越来越暗则用 ていく）
 5. **ていく**（これから → 将来方向）
 6. **てくる**（出去买然后回来 → 往返中"回来"的方向）
 :::
@@ -511,8 +517,8 @@ Choose the correct answer (ていく / てくる):
 :::en
 1. **ていく** (これから → future direction)
 2. **てきた** (最近 → change up to now)
-3. **ていく** (take with you → away from here)
-4. **てきた** (だんだん → gradual change up to now)
+3. **ていった** (take with you → away from here; advice with ほうがいい normally takes the た-form: 持っていったほうがいい. 「ていく」 has the right direction too)
+4. **てきた** ("it's been getting darker" → change up to now; ていく would mean it will go on getting darker)
 5. **ていく** (これから → future direction)
 6. **てくる** (go buy and come back → returning direction)
 :::
@@ -595,7 +601,7 @@ Translate the following into Japanese:
 
 1. 雪が降っても、仕事に行きます。
 2. 遅刻しないでほしい。
-3. 最近、天気がだんだん暖かくなってきた。
+3. 最近、だんだん暖かくなってきた。
 4. 弟はアイスクリームを食べたがっている。
 5. どんなに難しくても、あきらめない。
 6. この本を学校に持っていこう。

@@ -59,10 +59,10 @@ Particles tell you what role each word plays: who acts, on what, where, and with
 ### 含义||Meaning
 
 :::zh
-を标记动作的**直接对象**（"把什么……"）；和移动动词搭配时标记**经过的场所**或**离开的场所**。原则：一个句子里通常只能出现一个を。
+を标记动作的**直接对象**（"把什么……"）；和移动动词搭配时标记**经过的场所**或**离开的场所**。原则：一个动词通常只带一个を。
 :::
 :::en
-を marks the **direct object** of an action ("do something to X"). With movement verbs it marks the **space traversed** or the **place departed from**. Rule of thumb: a sentence usually contains only one を.
+を marks the **direct object** of an action ("do something to X"). With movement verbs it marks the **space traversed** or the **place departed from**. Rule of thumb: one verb usually takes only one を.
 :::
 
 ### 例句||Example Sentences
@@ -233,10 +233,10 @@ Used with existence verbs like ある/いる/住む.
 **不用に的**（模糊/相对时间）：
 - 昨日（　）映画を見た。（❌ 昨日に → ✅ 昨日）
 - 今日（　）出かける。（❌ 今日に → ✅ 今日）
-- 来週（　）会いましょう。（来週 可加可不加に）
+- 来週（　）会いましょう。（❌ 来週に → ✅ 来週）
 - 毎日（　）運動する。（❌ 毎日に → ✅ 毎日）
 
-> **口诀**：日历上能指出具体日期/时间 → 用に。"昨天、今天、每天"这种相对时间 → 不用。
+> **口诀**：日历上能指出具体日期/时间 → 用に。"昨天、今天、每天"这种相对时间 → 不用。星期和季节可加可不加：日曜日（に）、夏（に）。
 :::
 :::en
 Use に for specific time points; do NOT use it for vague or relative time expressions.
@@ -250,10 +250,10 @@ Use に for specific time points; do NOT use it for vague or relative time expre
 **Do NOT use に** (vague/relative time):
 - 昨日（　）映画を見た。(❌ 昨日に → ✅ 昨日)
 - 今日（　）出かける。(❌ 今日に → ✅ 今日)
-- 来週（　）会いましょう。(来週 — に optional)
+- 来週（　）会いましょう。(❌ 来週に → ✅ 来週)
 - 毎日（　）運動する。(❌ 毎日に → ✅ 毎日)
 
-> **Rule of thumb**: If you can point to a specific date/time on a calendar → use に. For relative expressions like "yesterday, today, every day" → omit に.
+> **Rule of thumb**: If you can point to a specific date/time on a calendar → use に. For relative expressions like "yesterday, today, every day" → omit に. Days of the week and seasons can go either way: 日曜日(に), 夏(に).
 :::
 
 #### 用法③：目的地/方向 — "往哪里去"||Usage ③: Destination/direction — "going where"
@@ -311,7 +311,7 @@ Marks the person toward whom the action is directed.
 #### 用法⑤：目的 — "去做……"||Usage ⑤: Purpose — "going to do…"
 
 :::zh
-动词ます形（去ます）+ に + 行く/来る/帰る
+动词ます形（去ます）/ 动作名词（買い物、散歩、旅行等）+ に + 行く/来る/帰る
 
 - 映画を見**に**行く。（去看电影。→ 目的是看电影）
 - ご飯を食べ**に**行こう。（去吃饭吧。）
@@ -319,7 +319,7 @@ Marks the person toward whom the action is directed.
 - 本を借り**に**図書館に行った。（去图书馆借书了。）
 :::
 :::en
-Verb stem (ます-form minus ます) + に + 行く/来る/帰る
+Verb stem (ます-form minus ます) / activity noun (買い物, 散歩, 旅行, etc.) + に + 行く/来る/帰る
 
 - 映画を見**に**行く。(Go to watch a movie. → purpose is watching)
 - ご飯を食べ**に**行こう。(Let's go eat.)
@@ -489,13 +489,13 @@ Key distinction from に: で emphasizes **actively doing something there**.
 :::zh
 - 世界**で**一番大きい。（世界上最大。）
 - クラス**で**一番背が高い。（班里最高。）
-- 三人**で**食べた。（三个人一起吃的。→ 在三人的范围内）
+- 三人**で**食べた。（三个人一起吃的。→ 人数，见用法⑥）
 - 全部**で**いくらですか。（总共多少钱？）
 :::
 :::en
 - 世界**で**一番大きい。(The biggest in the world.)
 - クラス**で**一番背が高い。(The tallest in the class.)
-- 三人**で**食べた。(The three of us ate together. → within a group of three)
+- 三人**で**食べた。(The three of us ate together. → number of people, see usage ⑥)
 - 全部**で**いくらですか。(How much is it in total?)
 :::
 
@@ -544,6 +544,7 @@ A number of people, or words like 「みんな」, 「家族」, 「自分」, t
 | 场景 | に | で |
 |------|---|---|
 | 存在 | 図書館**に**本がある（有书） | — |
+| 活动、事件 | — | 会議室**で**会議がある（在会议室开会：ある＝举行） |
 | 动作 | — | 図書館**で**勉強する（学习） |
 | 住 | 東京**に**住む（住在） | — |
 | 工作 | — | 会社**で**働く（工作） |
@@ -555,6 +556,7 @@ A number of people, or words like 「みんな」, 「家族」, 「自分」, t
 | Situation | に | で |
 |------|---|---|
 | Existence | 図書館**に**本がある (book exists there) | — |
+| Events | — | 会議室**で**会議がある (a meeting is held there: ある = take place) |
 | Action | — | 図書館**で**勉強する (study there) |
 | Residence | 東京**に**住む (live in) | — |
 | Work | — | 会社**で**働く (work at) |
@@ -725,7 +727,7 @@ Core function: **linking two nouns** to express possession, category, material, 
 6. 一度**も**行ったことがない。(Have never gone even once. → not even once)
 :::
 
-#### 用法①：也（肯定句）||Usage ①: "Also" (affirmative)
+#### 用法①：也（肯定句、否定句都可以）||Usage ①: "Also" (affirmative or negative)
 
 :::zh
 - 私**も**学生です。（我也是学生。）
@@ -800,7 +802,7 @@ Core function: **linking two nouns** to express possession, category, material, 
 3. 5時**まで**働きます。（工作到5点。→ 时间终点）
 4. 駅**まで**歩いた。（走到车站。→ 空间终点）
 5. 9時**から**5時**まで**働きます。（从9点工作到5点。）
-6. 明日**までに**出してください。（请在明天之前交。→ 截止期限）
+6. 明日**までに**出してください。（请最晚明天交。→ 截止期限）
 :::
 :::en
 1. 9時**から**始まります。(Starts from 9. → time start)
@@ -859,7 +861,7 @@ Core function: **linking two nouns** to express possession, category, material, 
 
 - 5時**まで**待ってください。（请等**到**5点。→ 持续等到5点）
 - 5時**までに**来てください。（请在5点**之前**来。→ 5点是截止时间）
-- 明日**までに**出してください。（请在明天之前交。→ 截止期限）
+- 明日**までに**出してください。（请最晚明天交。→ 截止期限）
 :::
 :::en
 Note the distinction between まで and までに:
@@ -1065,7 +1067,7 @@ Sentence-final particles convey the speaker's attitude: **よ** = informing/aler
 | には | 话题化的に | この町には公園がある |
 | では | 话题化的で | 日本では靴を脱ぎます |
 | にも | に+也 | 弟にもあげた |
-| でも | 但是/即使 | でも、行きたい / 誰でもできる |
+| でも | で+也 | 日本でも人気がある（另：句首的「でも」＝但是；「誰でも」＝无论谁都） |
 | への | 方向+修饰 | 日本への旅行 |
 | からの | 来源+修饰 | 友達からの手紙 |
 | までの | 终点+修饰 | 駅までの道 |
@@ -1077,7 +1079,7 @@ Sentence-final particles convey the speaker's attitude: **よ** = informing/aler
 | には | topic-marked に | この町には公園がある (In this town there is a park) |
 | では | topic-marked で | 日本では靴を脱ぎます (In Japan, you take off your shoes) |
 | にも | に + also | 弟にもあげた (I gave some to my younger brother too) |
-| でも | but / even | でも、行きたい / 誰でもできる (but I want to go / anyone can do it) |
+| でも | で + also | 日本でも人気がある (it's popular in Japan too) — separately, sentence-initial でも = "but", 誰でも = "anyone" |
 | への | direction + modifier | 日本への旅行 (a trip to Japan) |
 | からの | source + modifier | 友達からの手紙 (a letter from a friend) |
 | までの | endpoint + modifier | 駅までの道 (the road to the station) |
@@ -1114,13 +1116,13 @@ This is very important for reading and listening comprehension:
 - 朋友、家人之间
 - 日记、内心独白
 - **文章/论文/小说叙述**（考试阅读大量出现！）
-- 从句内部（即使主句是敬体）
+- 修饰名词的从句、「〜と思う」等前面的从句内部（即使主句是敬体；用が、から连接的分句可以保留です/ます）
 :::
 :::en
 - Among friends and family
 - Diaries, inner monologue
 - **Written prose / essays / novel narration** (appears heavily in JLPT reading!)
-- Inside subordinate clauses (even when the main clause is polite)
+- Inside clauses that modify a noun or come before 〜と思う and the like (even when the main clause is polite; clauses joined with が or から can keep です/ます)
 :::
 
 ### 从句内部用简体的例子||Examples of plain form inside clauses
@@ -1210,15 +1212,15 @@ Fill in the correct particle (は、が、を、に、で、の、も、から�
 1. **に**（时间点用に）
 2. **で**、**を**（动作场所用で，勉強する的对象用を）
 3. **から**、**まで**、**で**（从东京到大阪，手段用で）
-4. **は**、**の**（これは话题，私の所属）
-5. **が**、**は**（从句内主语用が，料理是主句话题用は）
+4. **は**、**の**（これは话题，私の所属；指认"这本才是"用が，"这本也是"用も）
+5. **が**、**は**（从句内主语用が，也可以用の：母の作った料理；料理是主句话题用は，填が则是强调"妈妈做的菜才好吃"）
 :::
 :::en
 1. **に** (specific time point → に)
 2. **で**、**を** (venue of action → で; object of 勉強する → を)
 3. **から**、**まで**、**で** (from Tokyo to Osaka, means of transport → で)
-4. **は**、**の** (これは is the topic; 私の shows possession)
-5. **が**、**は** (subject inside the relative clause → が; 料理 is the main clause topic → は)
+4. **は**、**の** (これは is the topic; 私の shows possession; が would mean "this is the one", も "this one too")
+5. **が**、**は** (subject inside the relative clause → が, or の: 母の作った料理; 料理 is the main clause topic → は; が would stress "it's my mother's cooking that is good")
 :::
 
 </details>

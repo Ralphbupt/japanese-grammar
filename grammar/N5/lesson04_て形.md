@@ -54,7 +54,7 @@ The て form is the most-used verb conjugation in Japanese: linking actions, req
 ### 为什么说它最重要？||Why is it the most important?
 
 :::zh
-て形本身不能单独结束句子，但它是**几十个语法的共同基础**。你可以把て形想象成"万能接口"，后面可以接各种"插件"：
+て形一般不单独结束句子（口语的「ちょっと待って」是省略了「ください」的请求），但它是**几十个语法的共同基础**。你可以把て形想象成"万能接口"，后面可以接各种"插件"：
 
 | 后面接什么 | 含义 | 什么时候学 |
 |-----------|------|-----------|
@@ -70,7 +70,7 @@ The て form is the most-used verb conjugation in Japanese: linking actions, req
 所以**て形变对了，后面一大堆语法都自动会了**。
 :::
 :::en
-The て form cannot end a sentence on its own, but it is the **shared base for dozens of grammar patterns**. Think of て form as a universal connector that plugs into many different "extensions":
+The て form normally doesn't end a sentence on its own (casual 「ちょっと待って」 is a request with 「ください」 left out), but it is the **shared base for dozens of grammar patterns**. Think of て form as a universal connector that plugs into many different "extensions":
 
 | What follows | Meaning | When you'll learn it |
 |-----------|------|-----------|
@@ -622,10 +622,10 @@ The most basic use of て form is chaining multiple actions together — like "a
 | 例句 | 電車が遅れて、遅刻しました。 | 電車が遅れた**から**、遅刻しました。 | 電車が遅れた**ので**、遅刻しました。 |
 | 翻译感觉 | "电车晚了，迟到了"（平淡叙述） | "因为电车晚了，所以迟到了"（强调原因） | "由于电车晚了，迟到了"（礼貌解释） |
 
-> て形表原因一般只用于**客观、自然的因果**，不用于"因为我想…所以…"这种带主观意志的理由。
+> て形表原因时，**后句不能是意志、请求、命令、邀请**（〜ます表打算、〜てください、〜ましょう等），一般是已发生的结果、状态、感情或"做不到"。后句是意志、请求等内容时用から/ので。
 >
-> ❌ 日本が好き**で**、日本語を勉強します。（不太自然）
-> ✅ 日本が好き**だから**、日本語を勉強します。（主观理由用から）
+> ❌ 日本が好き**で**、日本語を勉強します。（后句是"我要学"的意志，不自然）
+> ✅ 日本が好き**だから**、日本語を勉強します。（后句是意志，用から）
 :::
 :::en
 | | て form | から | ので |
@@ -635,10 +635,10 @@ The most basic use of て form is chaining multiple actions together — like "a
 | Example | 電車が遅れて、遅刻しました。 | 電車が遅れた**から**、遅刻しました。 | 電車が遅れた**ので**、遅刻しました。 |
 | Feel in English | "The train was late, I was late." (neutral) | "Because the train was late, I was late." (emphatic) | "Since the train was late, I was late." (polite) |
 
-> て form for reason is generally only used for **objective, natural cause-and-effect** — not for subjective desires or willful reasons.
+> When て gives a reason, **the second clause can't be an intention, request, command or invitation** (〜ます as a plan, 〜てください, 〜ましょう, etc.). It is normally a result, a state, a feeling, or something you couldn't do. When the second clause is an intention, request and so on, use から/ので.
 >
-> ❌ 日本が好き**で**、日本語を勉強します。(Unnatural)
-> ✅ 日本が好き**だから**、日本語を勉強します。(Use から for subjective reasons)
+> ❌ 日本が好き**で**、日本語を勉強します。(Unnatural: the second clause is an intention)
+> ✅ 日本が好き**だから**、日本語を勉強します。(The second clause is an intention, so use から)
 :::
 
 ### 用法③：方式/手段（通过做A来做B）||Use ③: Means or manner (doing B by way of A)
@@ -742,7 +742,7 @@ The most basic use of て form is chaining multiple actions together — like "a
 > - ます形：统一规则（う段→い段+ます）
 > - て形：四组音变规则
 >
-> 千万不要想着"先变成ます形，再把ます换成て"——这样只有二类动词和す结尾的一类动词碰巧对，其他全错。
+> 千万不要想着"先变成ます形，再把ます换成て"——这样只有二类、三类动词和す结尾的一类动词碰巧对，其他一类动词全错。
 :::
 :::en
 | Wrong | Correct | Problem |
@@ -755,7 +755,7 @@ The most basic use of て form is chaining multiple actions together — like "a
 > - ます form: consistent rule (う-column → い-column + ます)
 > - て form: four sets of sound change rules
 >
-> Never think "first make the ます form, then swap ます for て" — this only works by coincidence for Group 2 and す-ending Group 1 verbs; everything else comes out wrong.
+> Never think "first make the ます form, then swap ます for て" — this only works by coincidence for Group 2, Group 3 and す-ending Group 1 verbs; all other Group 1 verbs come out wrong.
 :::
 
 ### 错误5：「いい」的变形||Mistake 5: Conjugating 「いい」
@@ -982,8 +982,8 @@ Connect the two short sentences using て form:
 2. 映画は面白**くて**、感動しました。（い形容词：い→くて）
 3. 彼女は親切**で**、優しいです。（な形容词：だ→で）
 4. 手を洗っ**て**、ご飯を食べます。（一类う→って）
-5. 薬を飲ん**で**、寝ました。（一类む→んで）
-6. 駅まで歩い**て**、電車に乗りました。（一类く→いて）
+5. 薬を飲ん**で**、寝ます。（一类む→んで）
+6. 駅まで歩い**て**、電車に乗ります。（一类く→いて）
 7. この部屋は広**くて**、きれいです。（い形容词：い→くて）
 :::
 :::en
@@ -991,8 +991,8 @@ Connect the two short sentences using て form:
 2. 映画は面白**くて**、感動しました。(い-adj: い→くて)
 3. 彼女は親切**で**、優しいです。(な-adj: だ→で)
 4. 手を洗っ**て**、ご飯を食べます。(Group 1 う→って)
-5. 薬を飲ん**で**、寝ました。(Group 1 む→んで)
-6. 駅まで歩い**て**、電車に乗りました。(Group 1 く→いて)
+5. 薬を飲ん**で**、寝ます。(Group 1 む→んで)
+6. 駅まで歩い**て**、電車に乗ります。(Group 1 く→いて)
 7. この部屋は広**くて**、きれいです。(い-adj: い→くて)
 :::
 

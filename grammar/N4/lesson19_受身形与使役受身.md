@@ -109,10 +109,10 @@ The most basic passive — the subject directly receives the action:
 3. 隣の人**に**騒が**れて**、眠れなかった。（旁边的人吵闹，没法睡。）
 4. 友達**に**来**られて**、勉強できなかった。（朋友来了，没法学习。）
 5. 子供**に**泣か**れて**、困った。（孩子哭了，很为难。）
-6. 電車で隣の人**に**寝**られて**、肩が痛い。（电车上被旁边的人靠着睡，肩膀疼。）
+6. 電車で隣の人**に**寄りかから**れて**、肩が痛い。（电车上被旁边的人靠着，肩膀疼。）
 7. 妻**に**先に寝**られて**、一人でテレビを見た。（老婆先睡了，只好一个人看电视。）
 
-> **自动词被动 = 100%迷惑（困扰）语气。**
+> **自动词被动基本都带迷惑（困扰）语气**（少数例外：風に吹かれる）。
 > 这个用法在中文里完全没有对应——不能说"被下雨了""被哭了"——但日语可以。
 :::
 :::en
@@ -123,11 +123,11 @@ A passive unique to Japanese — someone does something and I am inconvenienced 
 3. 隣の人**に**騒が**れて**、眠れなかった。(The person next door made noise and I couldn't sleep.)
 4. 友達**に**来**られて**、勉強できなかった。(My friend came over and I couldn't study.)
 5. 子供**に**泣か**れて**、困った。(The child cried and I didn't know what to do.)
-6. 電車で隣の人**に**寝**られて**、肩が痛い。(The person next to me on the train fell asleep on me, and now my shoulder hurts.)
+6. 電車で隣の人**に**寄りかから**れて**、肩が痛い。(The person next to me on the train leaned on me, and now my shoulder hurts.)
 7. 妻**に**先に寝**られて**、一人でテレビを見た。(My wife went to bed first, so I ended up watching TV alone.)
 
-> **Intransitive passive = 100% nuisance/inconvenience tone.**
-> Chinese has no equivalent (no passive of "rain" or "cry"), and English has only a few fixed cases like "I got rained on" — Japanese can do it with almost any verb.
+> **The intransitive passive nearly always has a nuisance/inconvenience tone** (a few exceptions: 風に吹かれる).
+> Chinese has no equivalent (no passive of "rain" or "cry"), and English has only a few fixed cases like "I got rained on" — Japanese can do it with many verbs (but not ある, できる, わかる and the like).
 :::
 
 ### ③ 持ち主被动||③ Possessor Passive
@@ -143,7 +143,7 @@ A passive unique to Japanese — someone does something and I am inconvenienced 
 6. 友達に秘密**を**ばらさ**れた**。（秘密被朋友抖出去了。→ ばらす：泄露、抖出去）
 
 > 结构：**AはBに＋[A的东西]を〜られる**
-> 不能说「❌ 私の足は踏まれた」→ 要说「✅ 足を踏まれた」
+> 「△ 私の足は踏まれた」语法上成立，但说自己受害时不自然 → 要说「✅ 足を踏まれた」
 :::
 :::en
 Someone does something to your body part or belongings — the subject is the "owner":
@@ -156,7 +156,7 @@ Someone does something to your body part or belongings — the subject is the "o
 6. 友達に秘密**を**ばらさ**れた**。(A friend let my secret out. → ばらす: to leak, to blab)
 
 > Structure: **AはBに＋[A's thing]を〜られる**
-> You cannot say 「❌ 私の足は踏まれた」→ Say 「✅ 足を踏まれた」
+> 「△ 私の足は踏まれた」 is grammatical but unnatural when you are the one affected → Say 「✅ 足を踏まれた」
 :::
 
 ### ④ 客观描述（书面/新闻常用）||④ Objective Description (Common in Writing/News)
@@ -218,11 +218,11 @@ In formal writing and news, the passive is often used to **describe events objec
 ### 含义||Meaning
 
 :::zh
-"被逼/被迫做……"。使役+受身的组合，表示主语不情愿地被迫做某事。
+"被逼/被迫做……"。使役+受身的组合，表示主语不情愿地被迫做某事。另外也表示被引发某种情绪或思考，不一定不情愿：この本には考えさせられた（这本书引人深思）。
 :::
 
 :::en
-"Being forced/compelled to do something." A combination of causative + passive, expressing that the subject is made to do something against their will.
+"Being forced/compelled to do something." A combination of causative + passive, expressing that the subject is made to do something against their will. It can also mean that something brings out a feeling or thought in you, not necessarily unwillingly: この本には考えさせられた (this book made me think).
 :::
 
 ### 变形规则||Conjugation Rules
@@ -345,7 +345,7 @@ Spoken form: 書か**される** (かかされる, 5 morae — more concise!)
 | ❌ 雨に降らせられた | ✅ 雨に降られた | 自然现象用受身，不用使役受身 |
 | ❌ 食べさせれた | ✅ 食べさせられた | 二类不能缩略 |
 | ❌ 話さされた | ✅ 話させられた | す结尾的一类不能缩略 |
-| ❌ エジソンに発明された | ✅ エジソンによって発明された | 创造行为用によって更自然 |
+| ❌ エジソンに発明された | ✅ エジソンによって発明された | 发明、创作、建造类动词，动作者要用によって，不用に |
 :::
 :::en
 | Wrong | Correct | Reason |
@@ -354,7 +354,7 @@ Spoken form: 書か**される** (かかされる, 5 morae — more concise!)
 | ❌ 雨に降らせられた | ✅ 雨に降られた | Natural phenomena use passive, not causative-passive |
 | ❌ 食べさせれた | ✅ 食べさせられた | Group 2 verbs can't be contracted |
 | ❌ 話さされた | ✅ 話させられた | Group 1 verbs ending in す can't be contracted |
-| ❌ エジソンに発明された | ✅ エジソンによって発明された | Creative acts use によって more naturally |
+| ❌ エジソンに発明された | ✅ エジソンによって発明された | With verbs of inventing, creating or building, the agent takes によって, not に |
 :::
 
 ---
@@ -382,7 +382,7 @@ Spoken form: 書か**される** (かかされる, 5 morae — more concise!)
 > **命令形和禁止形**：
 > - 命令：一类う→え段、二类る→ろ、する→しろ、来る→来い（こい）
 > - 禁止：辞书形+な
-> - 男性用语/紧急场合才用，日常不太用。知道就行。
+> - 直接对人说很粗鲁，多见于男性用语、紧急场合；但标识（止まれ）、加油（頑張れ）、转述命令（食べろと言われた）里很常用，要能看懂听懂。
 :::
 
 :::en
@@ -406,7 +406,7 @@ All verb conjugation forms covered so far:
 > **Imperative and Prohibitive forms**:
 > - Imperative: Group 1 u-column → e-column; Group 2 drop る→ろ; する→しろ; 来る→来い (こい)
 > - Prohibitive: dictionary form + な
-> - Used in masculine speech / urgent situations — not common in everyday conversation. Just be aware of them.
+> - Said straight to someone they are rough (masculine speech, emergencies), but they are common on signs (止まれ), in cheering (頑張れ) and when quoting orders (食べろと言われた), so be able to recognize them.
 :::
 
 ---

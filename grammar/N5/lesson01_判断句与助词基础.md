@@ -111,7 +111,7 @@ Means "is/am/are", the most basic copula sentence. です is the polite form; th
 1. 私は田中**です**。（我是田中。）
 2. これは本**ではありません**。ノートです。（这不是书，是笔记本。）
 3. 昨日は暇**でした**。（昨天很闲。）
-4. あの映画は面白かった。でも、これはつまらない**だった**。→ ❌ 错！い形容词不接だ
+4. あの映画は面白かった。でも、これはつまらない**だった**。→ ❌ 错！い形容词不接だ，应该说 つまらなかった（那部电影很有意思，但这部很无聊。）
 5. 彼は学生**だ**。（他是学生。— 简体）
 6. 東京は静か**ではなかった**。（东京那时并不安静。— 简体过去否定）
 :::
@@ -119,18 +119,18 @@ Means "is/am/are", the most basic copula sentence. です is the polite form; th
 1. 私は田中**です**。(I am Tanaka.)
 2. これは本**ではありません**。ノートです。(This is not a book. It's a notebook.)
 3. 昨日は暇**でした**。(I was free yesterday.)
-4. あの映画は面白かった。でも、これはつまらない**だった**。→ ❌ Wrong! い-adjectives don't take だ
+4. あの映画は面白かった。でも、これはつまらない**だった**。→ ❌ Wrong! い-adjectives don't take だ — say つまらなかった (That movie was interesting, but this one was boring.)
 5. 彼は学生**だ**。(He is a student. — plain form)
 6. 東京は静か**ではなかった**。(Tokyo wasn't quiet. — plain past negative)
 :::
 
 ### 易错点||Common Mistakes
 :::zh
-- **い形容词不接です做判断**：「おいしいです」虽然语法上被接受，但本质上おいしい本身就是谓语，です只是加敬意。绝对不能说「おいしい**だ**」。
+- **い形容词后面可以加です，不能加だ**：「おいしいです」✅ 是标准的敬体，です只表示礼貌；「おいしい**だ**」❌。过去也要变形容词本身：「おいしかったです」✅「おいしいでした」❌
 - **な形容词要去な再接です**：「静かです」✅「静かなです」❌
 :::
 :::en
-- **い-adjectives don't take だ/です as copula**: 「おいしいです」is accepted, but おいしい itself is the predicate — です only adds politeness. Never say 「おいしい**だ**」.
+- **い-adjectives can take です but never だ**: 「おいしいです」✅ is the standard polite form, where です only adds politeness; 「おいしい**だ**」❌. For the past, change the adjective itself: 「おいしかったです」✅「おいしいでした」❌
 - **な-adjectives drop な before です**: 「静かです」✅「静かなです」❌
 :::
 

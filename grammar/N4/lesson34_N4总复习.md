@@ -143,13 +143,13 @@ The closing lesson of N4, weaving together the core grammar of Lessons 18–33 �
 - [ ] わけだ（难怪/当然/也就是说）
 - [ ] わけがない（不可能）
 - [ ] わけではない（并不是）
-- [ ] わけにはいかない（不能/必须）
+- [ ] わけにはいかない（不能）/ ないわけにはいかない（不能不＝必须）
 :::
 :::en
 - [ ] わけだ (no wonder / of course / in other words)
 - [ ] わけがない (there's no way / impossible)
 - [ ] わけではない (it's not that…)
-- [ ] わけにはいかない (can't do / must do)
+- [ ] わけにはいかない (can't do) / ないわけにはいかない (can't not do = must do)
 :::
 
 ### もの系列||もの Series
@@ -324,7 +324,7 @@ The closing lesson of N4, weaving together the core grammar of Lessons 18–33 �
 N4和N3之间没有明确的界限。如果以上语法你已经掌握80%以上，就可以进入N3了。
 
 N3语法的特点：
-1. **更多的书面表达**：ざるを得ない、ないわけにはいかない等
+1. **更多的书面表达**：ざるを得ない、に基づいて等
 2. **更细腻的语气区分**：としては/にしては/割には等
 3. **更复杂的复合语法**：からには、以上は等
 4. **更多的固定搭配**：てたまらない、てならない等
@@ -335,7 +335,7 @@ N3语法的特点：
 There is no sharp boundary between N4 and N3. If you've mastered 80% or more of the grammar above, you're ready to move into N3.
 
 Characteristics of N3 grammar:
-1. **More formal written expressions**: ざるを得ない, ないわけにはいかない, etc.
+1. **More formal written expressions**: ざるを得ない, に基づいて, etc.
 2. **More nuanced mood distinctions**: としては/にしては/割には, etc.
 3. **More complex compound grammar**: からには, 以上は, etc.
 4. **More fixed collocations**: てたまらない, てならない, etc.

@@ -6,7 +6,7 @@
 |------|------|------|
 | 道理で | どうりで | 怪不得；难怪（副词）——得知原因时说；「道理で寒いわけだ」难怪这么冷//(adv) no wonder; that explains it — said on learning the reason; 「道理で寒いわけだ」 no wonder it's so cold |
 | エアコン | エアコン | 空调（名）——一般冷暖两用；「エアコンをつける」开空调；「エアコンが壊れる」空调坏了//(n) air conditioner — usually heats as well as cools; 「エアコンをつける」 to turn on the AC; 「エアコンが壊れる」 the AC breaks down |
-| 犯人 | はんにん | 罪犯；作案者（名）——指作案者，不是中文“犯人”（服刑者）；「犯人が捕まる」犯人被抓；「犯人は誰だ」是谁干的//(n) culprit; perpetrator — whoever did it, not a prisoner; 「犯人が捕まる」 the culprit is caught; 「犯人は誰だ」 who did it? |
+| 犯人 | はんにん | 罪犯；作案者（名）——指作案者，不是中文“犯人”（服刑者）；「犯人が捕まる」作案者被抓；「犯人は誰だ」是谁干的//(n) culprit; perpetrator — whoever did it, not a prisoner; 「犯人が捕まる」 the culprit is caught; 「犯人は誰だ」 who did it? |
 | 節約 | せつやく | 节约；节省（名、可作动词）——「電気を節約する」节约用电；「時間の節約」节省时间//(n, suru-verb) saving; economizing — 「電気を節約する」 to save electricity; 「時間の節約」 saving time |
 | 反対 | はんたい | 反对；相反（名、可作动词、形容动词）——「計画に反対する」反对计划；「反対側」对面，相反方向//(n, suru-verb, na-adj) opposition; the opposite — 「計画に反対する」 to oppose a plan; 「反対側」 the opposite side |
 | 計画 | けいかく | 计划（名、可作动词）——比「予定」更周密、正式；「計画を立てる」制定计划；「計画通り」按计划//(n, suru-verb) plan; project — a worked-out plan, more deliberate than 「予定」; 「計画を立てる」 to make a plan; 「計画通り」 according to plan |
@@ -98,7 +98,7 @@ Plain form + わけだ
 :::zh
 强烈否定某种可能性——"不可能"、"怎么可能"：
 
-1. 彼が犯人の**わけがない**。（他不可能是犯人。）
+1. 彼が犯人の**わけがない**。（他不可能是作案的人。）
 2. そんな簡単に合格できる**わけがない**。（不可能那么简单就考过。）
 3. 知らない**わけがない**だろう。（怎么可能不知道。）
 4. あの優しい人が、そんなことをする**わけがない**。（那么温柔的人，不可能做那种事。）
@@ -199,10 +199,14 @@ Due to social norms, morality, or obligations:
 
 ### 接续||Conjugation
 :::zh
-简体 + ものだ
+简体 + ものだ（な形容词用「な」：不思議**な**ものだ；名词用「〜というものだ」）
+- 回忆：动词た形 + ものだ
+- 应该：动词辞书形／ない形 + ものだ
 :::
 :::en
-Plain form + ものだ
+Plain form + ものだ (な-adjectives take な: 不思議**な**ものだ; nouns take 〜というものだ)
+- Recollection: verb た-form + ものだ
+- "One should": verb dictionary form / ない-form + ものだ
 :::
 
 ### 用法①：感慨/惊叹||Usage ①: Exclamation / Admiration
@@ -229,7 +233,7 @@ Plain form + ものだ
 
 1. 子供の頃、よくこの川で遊んだ**ものだ**。（小时候经常在这条河玩。）
 2. 学生時代は毎日遅くまで勉強した**ものだ**。（学生时代每天学习到很晚啊。）
-3. 昔はここに大きな木があった**ものだ**。（以前这里有棵大树。→ 现在没了）
+3. 昔は冬になると、この町にもよく雪が降った**ものだ**。（以前一到冬天，这个镇上也经常下雪。→ 现在不怎么下了）
 4. 若い頃は夜遅くまで起きていた**ものだ**。（年轻的时候常常熬到很晚。）
 5. 昔はよく兄とケンカした**ものだ**。（以前经常和哥哥吵架。）
 :::
@@ -238,7 +242,7 @@ Used with「〜た＋ものだ」to express nostalgia:
 
 1. 子供の頃、よくこの川で遊んだ**ものだ**。(I used to play in this river as a child.)
 2. 学生時代は毎日遅くまで勉強した**ものだ**。(I used to study late every day during my student days.)
-3. 昔はここに大きな木があった**ものだ**。(There used to be a big tree here.)
+3. 昔は冬になると、この町にもよく雪が降った**ものだ**。(It used to snow a lot in this town in winter.)
 4. 若い頃は夜遅くまで起きていた**ものだ**。(I used to stay up late when I was young.)
 5. 昔はよく兄とケンカした**ものだ**。(I used to fight with my brother a lot.)
 :::
@@ -269,7 +273,7 @@ Used with「〜た＋ものだ」to express nostalgia:
 | 〜たものだ（过去形） | 回忆 | よく遊んだものだ |
 | 〜ものではない | 不应该 | そんなことを言うものではない |
 
-> 看语境：有「昔/子供の頃/よく」→ 回忆；有道德感 → 应该；单纯感叹 → 感慨
+> 看语境：た形，并有「昔/子供の頃」等 → 回忆；有道德感 → 应该；单纯感叹 → 感慨
 :::
 :::en
 | Form | Meaning | Example |
@@ -278,7 +282,7 @@ Used with「〜た＋ものだ」to express nostalgia:
 | 〜たものだ (past) | Nostalgia | よく遊んだものだ |
 | 〜ものではない | One shouldn't | そんなことを言うものではない |
 
-> Check context: 「昔/子供の頃/よく」→ nostalgia; moral tone → "should"; pure feeling → exclamation
+> Check context: た-form with 「昔/子供の頃」 etc. → nostalgia; moral tone → "should"; pure feeling → exclamation
 :::
 
 ---
@@ -324,7 +328,7 @@ Used with「〜た＋ものだ」to express nostalgia:
 | | 作用 | 典型搭配 | 学于 |
 |---|---|---|---|
 | **の** | 名词化，偏**具体、可感知**的事 | 〜のが好き／〜のを見る | [Lesson 17](/lesson17/) |
-| **こと** | 名词化，偏**抽象、概念**的事 | 〜ことができる／〜ことがある | [Lesson 22](/lesson22/) |
+| **こと** | 名词化，偏**抽象、概念**的事 | 〜ことができる／〜ことがある | [Lesson 15](/lesson15/)、[Lesson 22](/lesson22/) |
 | **ということ** | 把**一段话或消息**整个打包 | 〜ということだ（据说／也就是说） | [Lesson 25](/lesson25/) |
 
 > 辨别 の 和 こと：**看得见、听得见的用 の**（歌うのを聞いた＝听见在唱），**规则、能力、经验用 こと**（歌うことができる＝会唱）。
@@ -342,7 +346,7 @@ Used with「〜た＋ものだ」to express nostalgia:
 
 | 组 | 区别 | 对照 |
 |---|---|---|
-| はず vs わけ | **はず 朝前推**（还没发生，我推断会如此）；**わけ 朝后推**（已经发生，我找到了原因） | 来る**はず**だ（该来了）／来ない**わけ**だ、熱があるから（难怪不来，他发烧了） |
+| はず vs わけ | **はず 推断还没确认的事**（将来、现在、过去都行：もう着いたはずだ）；**わけ 解释已经知道的事**（我找到了原因） | 来る**はず**だ（按理会来）／来ない**わけ**だ、熱があるから（难怪不来，他发烧了） |
 | わけ vs もの | **わけ 有推理**；**もの 无推理，只是感慨** | エアコンが壊れた、暑い**わけ**だ（有因果）／夏は暑い**もの**だ（没因果） |
 
 > **一句话定位**：要说"**是什么事**"用 の・こと；要说"**到哪一步了**"用 ところ；要说"**我判断会怎样**"用 はず；要说"**我明白为什么了**"用 わけ；要说"**本来就这样啊**"用 もの。
@@ -358,7 +362,7 @@ With this lesson, the N4 formal nouns are complete. They are taught across sever
 | | Function | Typical frames | Taught in |
 |---|---|---|---|
 | **の** | Nominalizes; leans **concrete, perceivable** | 〜のが好き / 〜のを見る | [Lesson 17](/lesson17/) |
-| **こと** | Nominalizes; leans **abstract, conceptual** | 〜ことができる / 〜ことがある | [Lesson 22](/lesson22/) |
+| **こと** | Nominalizes; leans **abstract, conceptual** | 〜ことができる / 〜ことがある | [Lesson 15](/lesson15/), [Lesson 22](/lesson22/) |
 | **ということ** | Packages **a whole statement or piece of news** | 〜ということだ (they say… / meaning…) | [Lesson 25](/lesson25/) |
 
 > Telling の from こと: **use の for what you can see or hear** (歌うのを聞いた = I heard someone singing); **use こと for rules, abilities, experiences** (歌うことができる = I can sing).
@@ -376,7 +380,7 @@ With this lesson, the N4 formal nouns are complete. They are taught across sever
 
 | Pair | Difference | Side by side |
 |---|---|---|
-| はず vs わけ | **はず points forward** (hasn't happened; I predict it will); **わけ points backward** (it happened; I've found the reason) | 来る**はず**だ (he ought to come) / 来ない**わけ**だ、熱があるから (no wonder he isn't coming — he has a fever) |
+| はず vs わけ | **はず infers something not yet confirmed** (future, present or past: もう着いたはずだ); **わけ explains something already known** (I've found the reason) | 来る**はず**だ (he ought to come) / 来ない**わけ**だ、熱があるから (no wonder he isn't coming — he has a fever) |
 | わけ vs もの | **わけ involves reasoning**; **もの involves none, just a remark** | エアコンが壊れた、暑い**わけ**だ (cause and effect) / 夏は暑い**もの**だ (no cause, just how it is) |
 
 > **One line each**: for "**what thing**" use の・こと; for "**what stage**" use ところ; for "**what I expect**" use はず; for "**why, now I see**" use わけ; for "**that's just how it is**" use もの.
@@ -418,19 +422,19 @@ With this lesson, the N4 formal nouns are complete. They are taught across sever
 
 :::zh
 1. 昨日から何も食べていない。お腹が空いた（　　）。
-2. そんな嘘を信じる（　　）。
+2. そんな嘘を信じる（　　）。（不可能）
 3. 嫌いな（　　）。ただ苦手なだけだ。
-4. 約束したから、行かない（　　）。
+4. 約束したから、行かない（　　）。（必须去）
 5. 彼女は毎日5時間も練習している。上手な（　　）。
-6. 秘密だから、言う（　　）。
+6. 秘密だから、言う（　　）。（按道理不能说）
 :::
 :::en
 1. 昨日から何も食べていない。お腹が空いた（　　）。
-2. そんな嘘を信じる（　　）。
+2. そんな嘘を信じる（　　）。(no way)
 3. 嫌いな（　　）。ただ苦手なだけだ。
-4. 約束したから、行かない（　　）。
+4. 約束したから、行かない（　　）。(I have to go)
 5. 彼女は毎日5時間も練習している。上手な（　　）。
-6. 秘密だから、言う（　　）。
+6. 秘密だから、言う（　　）。(I'm not free to tell)
 :::
 
 <details>
@@ -546,14 +550,14 @@ With this lesson, the N4 formal nouns are complete. They are taught across sever
 <summary>答案 / Answers</summary>
 
 :::zh
-1. ❌ わけない → ✅ わけ**ではない**（"并不是"需要では）
+1. ❌ わけない = わけがない 的口语，"不可能讨厌"（句子成立，但意思不同） → ✅ わけ**ではない**（并不是讨厌）
 2. ❌ 行くわけがない = 不可能去（意思反了） → ✅ 行かない**わけにはいかない**
-3. ❌ わけではない = 并不是不做（部分否定） → ✅ わけ**がない**（不可能做）
+3. ❌ するわけではない = 并不是说会做坏事（只是委婉否认，没有说"不可能"） → ✅ わけ**がない**（不可能做）
 :::
 :::en
-1. ❌ わけない → ✅ わけ**ではない** ("not that" needs では)
+1. ❌ わけない = casual for わけがない, "there's no way I dislike it" (grammatical, but a different meaning) → ✅ わけ**ではない** (it's not that I dislike it)
 2. ❌ 行くわけがない = there's no way I'd go (opposite meaning) → ✅ 行かない**わけにはいかない**
-3. ❌ わけではない = it's not that he wouldn't (partial negation) → ✅ わけ**がない** (there's no way)
+3. ❌ するわけではない = it's not that he does bad things (a mild denial, not "impossible") → ✅ わけ**がない** (there's no way)
 :::
 
 </details>
