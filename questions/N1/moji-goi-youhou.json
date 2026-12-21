@@ -515,8 +515,8 @@
         "en": "Thoughtful care is 「細やかな気配り」; 「もどかしい」 is a negative feeling of frustration."
       },
       {
-        "zh": "字写得细小用「細い字」「小さな字」，「もどかしい」不形容字迹。",
-        "en": "Fine handwriting is 「細い字」; 「もどかしい」 doesn't describe handwriting."
+        "zh": "字写得细小用「細かい字」「小さな字」，「もどかしい」不形容字迹。",
+        "en": "Fine handwriting is 「細かい字」; 「もどかしい」 doesn't describe handwriting."
       }
     ]
   },
@@ -564,7 +564,7 @@
     "options": [
       "毎日練習を続けた結果、彼女のピアノの腕はめきめき上達した。",
       "朝から冷たい雨がめきめき降り続いていて、外に出られない。",
-      "古い家なので、廊下を歩くと床がめきめきと鳴る。",
+      "窓を開けると、夜空に星がめきめきと輝いていた。",
       "彼は怒って、何も言わずにめきめきと部屋を出て行った。"
     ],
     "answer": 0,
@@ -583,12 +583,12 @@
         "en": "Rain falls 「しとしと」 or 「ざあざあ」; 「めきめき」 doesn't describe rain."
       },
       {
-        "zh": "地板吱吱响应该用「みしみし」「ぎしぎし」。",
-        "en": "A creaking floor is 「みしみし」 or 「ぎしぎし」."
+        "zh": "星光闪烁应该用「きらきら」；「めきめき」不形容光亮。",
+        "en": "Stars twinkle 「きらきら」; 「めきめき」 doesn't describe light."
       },
       {
-        "zh": "快步离开应该用「さっさと」；「めきめき」只说能力、成长明显进步。",
-        "en": "Walking out briskly is 「さっさと」; 「めきめき」 is only for marked progress or growth."
+        "zh": "快步离开应该用「さっさと」；「めきめき」不形容走路的样子。",
+        "en": "Walking out briskly is 「さっさと」; 「めきめき」 doesn't describe how someone walks."
       }
     ]
   },
@@ -851,7 +851,7 @@
     "stem": "<<是正>>",
     "options": [
       "政府は、地域間の医療格差を是正するための政策を打ち出した。",
-      "作文を書き終えたら、漢字の書き間違いを是正しなさい。",
+      "この荷物は重すぎるので、二つの箱に是正して送ってください。",
       "時計が五分遅れていたので、時刻を是正した。",
       "薬を飲んで、ひどい風邪を是正した。"
     ],
@@ -867,8 +867,8 @@
     "wrong": [
       null,
       {
-        "zh": "改正错字是「直しなさい」「訂正しなさい」。",
-        "en": "Fixing miswritten kanji is 「直しなさい」 or 「訂正しなさい」."
+        "zh": "把东西分装成两箱应该用「分けて」；「是正」是纠正不合理的状况，没有“分开”的意思。",
+        "en": "Splitting things into two boxes is 「分けて」; 「是正」 is putting an improper situation right, not dividing."
       },
       {
         "zh": "调准时间是「合わせた」「直した」。",
@@ -888,7 +888,7 @@
     "options": [
       "この小型の電子辞書は軽くて、旅行のときに重宝している。",
       "祖父は、若いころの写真を重宝にしまっている。",
-      "この古い茶わんは重宝な品なので、美術館に展示されている。",
+      "この辺りは夜になると重宝なので、一人で歩かないほうがいい。",
       "大事な試験なので、重宝に準備をした。"
     ],
     "answer": 0,
@@ -907,8 +907,8 @@
         "en": "Keeping something with care is 「大切に」; 「重宝」 is being handy and much used."
       },
       {
-        "zh": "珍贵应该用「貴重な」；「重宝」是实用、方便，不是珍贵。",
-        "en": "Precious is 「貴重」; 「重宝」 is handy, not valuable."
+        "zh": "不安全应该用「物騒な」；「重宝」是方便好用，不形容治安。",
+        "en": "Unsafe is 「物騒」; 「重宝」 is handy, and doesn't describe how safe a place is."
       },
       {
         "zh": "认真周到应该用「入念に」；「重宝」不表示仔细。",
@@ -929,7 +929,7 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "如实：真实、清楚地（表现出来）。正确句：这次选举结果清楚地表现出国民对政治的不满。",
+      "zh": "如実：真实、清楚地（表现出来）。正确句：这次选举结果清楚地表现出国民对政治的不满。",
       "en": "如実: vividly, just as it really is. Correct: The election result clearly shows the public's dissatisfaction with politics."
     },
     "why": {
@@ -1113,7 +1113,7 @@
       "en": "凌駕: surpassing, outdoing. Correct: This new engine's performance greatly surpasses that of the older models."
     },
     "why": {
-      "zh": "线索：「従来品を」是比较对象，「大きく」说明性能远在其上。\n词义：「凌駕」（りょうが）＝超过对方、凌驾其上，常说「〜を凌駕する」「期待を凌駕する」「世界を凌駕する」。",
+      "zh": "线索：「従来品を」是比较对象，「大きく」说明性能远在其上。\n词义：「凌駕」（りょうが）＝超过对方、凌驾其上，常说「〜を凌駕する」「期待を凌駕する」「他社を凌駕する」。",
       "en": "Clue: 「従来品を」 is the thing compared, and 「大きく」 says the engine is far ahead.\nMeaning: 「凌駕」 (りょうが) is going beyond and outdoing: 「〜を凌駕する」, 「期待を凌駕する」."
     },
     "wrong": [
@@ -1587,8 +1587,8 @@
     "wrong": [
       null,
       {
-        "zh": "树被砍光应该用「伐採する」；「乱用」是滥用。",
-        "en": "Trees being felled is 「伐採」; 「乱用」 is misuse."
+        "zh": "叶子掉光、只剩树枝应该用「葉が落ちて」；「乱用」是滥用。",
+        "en": "Trees left with bare branches is 「葉が落ちて」; 「乱用」 is misuse."
       },
       {
         "zh": "道路拥堵应该用「混雑する」；「乱用」不表示拥挤。",
@@ -1689,7 +1689,7 @@
       "en": "容認: accepting or tolerating something. Correct: Acts banned by law cannot be tolerated, even if they are customary."
     },
     "why": {
-      "zh": "线索：「禁止された行為」「できない」，说的是不能让它存在、不能认可。\n词义：「容認」（ようにん）＝认可、容许，多用于否定或让步，常说「〜を容認する」「容認できない」「黙認」是装作没看见地默许。",
+      "zh": "线索：「禁止された行為」「できない」，说的是不能让它存在、不能认可。\n词义：「容認」（ようにん）＝认可、容许，多用于否定或让步，常说「〜を容認する」「容認できない」；「黙認」是装作没看见地默许。",
       "en": "Clue: 「禁止された行為」 and 「できない」 say it cannot be allowed to stand.\nMeaning: 「容認」 (ようにん) is accepting or tolerating, often in negative or concessive use: 「〜を容認する」, 「容認できない」."
     },
     "wrong": [
@@ -1931,7 +1931,7 @@
     "stem": "<<無造作>>",
     "options": [
       "机の上には、読みかけの本が無造作に積まれていた。",
-      "彼は大事な書類を、無造作に確認してから提出した。",
+      "彼は大事な書類を、間違いがないよう無造作に確認して提出した。",
       "母は無造作に手間をかけて、おせち料理を何日も準備した。",
       "彼は無造作に悩み抜いた末、会社を辞める決心をした。"
     ],
@@ -1947,8 +1947,8 @@
     "wrong": [
       null,
       {
-        "zh": "「仔细确认」应该用「念入りに」；「無造作」是不经心、随随便便，与「大事な書類」矛盾。",
-        "en": "Checking carefully is 「念入りに」; 「無造作」 means offhand, which clashes with important documents."
+        "zh": "「仔细确认」应该用「念入りに」；「無造作」是不经心、随随便便，与「間違いがないよう」矛盾。",
+        "en": "Checking carefully is 「念入りに」; 「無造作」 means offhand, which clashes with 「間違いがないよう」."
       },
       {
         "zh": "「费工夫」应该用「丁寧に」「入念に」；「無造作」是不费心思。",
@@ -1967,9 +1967,9 @@
     "stem": "<<甚だ>>",
     "options": [
       "そんな意見を言われるのは、甚だ迷惑な話だ。",
-      "駅から甚だ近くて、通勤にとても便利な物件だ。",
-      "昨日の試合は甚だ素晴らしくて、観客が総立ちになった。",
-      "彼は料理を作るのが甚だ好きで、毎日台所に立っている。"
+      "すぐに戻りますから、甚だここで待っていてください。",
+      "試合終了の直前に、甚だ逆転のゴールが決まった。",
+      "彼は料理が好きで、暇さえあれば甚だ台所に立っている。"
     ],
     "answer": 0,
     "tr": {
@@ -1983,16 +1983,16 @@
     "wrong": [
       null,
       {
-        "zh": "「很近」应该用「非常に」「とても」；「甚だ」多用于不好的内容，且较生硬。",
-        "en": "Very close is 「非常に」 or 「とても」; 「甚だ」 mostly goes with unwelcome things, and is stiff."
+        "zh": "等一会儿应该用「しばらく」；「甚だ」表示程度，不表示时间长短。",
+        "en": "Waiting for a while is 「しばらく」; 「甚だ」 is about degree, not length of time."
       },
       {
-        "zh": "「非常精彩」应该用「実に」「大変」；「甚だ」不修饰褒义的评价。",
-        "en": "Wonderful is 「実に」 or 「大変」; 「甚だ」 doesn't modify praise."
+        "zh": "“终于进球”应该用「ついに」；「甚だ」是“极其”，不能修饰「決まった」这种一次性的结果。",
+        "en": "A goal coming at last is 「ついに」; 「甚だ」 means extremely and can't modify a one-off event like 「決まった」."
       },
       {
-        "zh": "「非常喜欢」应该用「とても」「大の」；「甚だ」不用于描述喜好。",
-        "en": "Loving it is 「とても」 or 「大の」; 「甚だ」 isn't used for likes."
+        "zh": "经常做某事应该用「しょっちゅう」；「甚だ」表示程度，不表示频率。",
+        "en": "Doing something often is 「しょっちゅう」; 「甚だ」 is about degree, not frequency."
       }
     ]
   },
@@ -2013,7 +2013,7 @@
       "en": "促す: to urge or prompt someone to act. Correct: The government is urging companies to raise wages."
     },
     "why": {
-      "zh": "线索：「企業に対して」「〜よう」，是催促对方采取行动。\n词义：「促す」（うながす）＝催促、推动对方行动，常说「注意を促す」「成長を促す」「〜を〜に促す」。",
+      "zh": "线索：「企業に対して」「〜よう」，是催促对方采取行动。\n词义：「促す」（うながす）＝催促、推动对方行动，常说「注意を促す」「成長を促す」「〜に〜を促す」。",
       "en": "Clue: 「企業に対して」 with 「〜よう」: someone is pressing the other party to act.\nMeaning: 「促す」 (うながす) is urging someone to act or speeding up a change: 「注意を促す」, 「成長を促す」."
     },
     "wrong": [
@@ -2095,8 +2095,8 @@
         "en": "Steady effort is 「地道に」 or 「こつこつ」; 「何気なく」 is without particular intent."
       },
       {
-        "zh": "「突然被叫」应该用「突然」；「何気なく」是做动作的人不经意，不能用于被动。",
-        "en": "Being called suddenly is 「突然」; 「何気なく」 is the doer's unthinking manner, not for a passive."
+        "zh": "「突然被叫」应该用「突然」；老师是有事才叫她去训话，不是不经意的动作。",
+        "en": "Being called suddenly is 「突然」; the teacher called her for a reason, not without particular intent."
       },
       {
         "zh": "「整整齐齐」应该用「きちんと」；「何気なく」不描述整理的状态。",
@@ -2131,7 +2131,7 @@
         "en": "Starting anew is 「新たに」; 「依然として」 means the state hasn't changed."
       },
       {
-        "zh": "「变了」与「依然として」矛盾，应该用「すっかり」；「依然として」说的是没有变化。",
+        "zh": "「变了」与「依然として」矛盾，去掉它，只说「すっかり変わっていた」就对了；「依然として」说的是没有变化。",
         "en": "Having changed clashes with 「依然として」, which means no change."
       },
       {
@@ -2327,7 +2327,7 @@
     "stem": "<<清々しい>>",
     "options": [
       "朝早く起きて外に出ると、清々しい空気に気持ちが引き締まった。",
-      "一晩じゅう働いたあとの私は、清々しい気分でベッドに倒れ込んだ。",
+      "昨夜は一睡もできず、今日は頭が清々しくて、仕事にならなかった。",
       "電車が遅れて混み合い、車内は清々しい人の波で息苦しかった。",
       "この味噌汁は、清々しい味付けで、一口飲むと舌がしびれるほど辛い。"
     ],
@@ -2343,8 +2343,8 @@
     "wrong": [
       null,
       {
-        "zh": "「累得倒下」与「清々しい」矛盾，应该用「くたくたな」；「清々しい」是清爽舒畅。",
-        "en": "Collapsing after all-night work clashes with 「清々しい」, which is fresh and invigorating."
+        "zh": "没睡觉、脑子昏沉应该用「ぼんやりして」；「清々しい」是清爽舒畅，与「仕事にならなかった」矛盾。",
+        "en": "A foggy head after no sleep is 「ぼんやりして」; 「清々しい」 is fresh and invigorating, which clashes with 「仕事にならなかった」."
       },
       {
         "zh": "「人山人海」应该用「大勢の」「すし詰めの」；「清々しい」不形容人群。",
@@ -2365,7 +2365,7 @@
       "事態はもはや謝って済む問題ではなく、責任を問われる状況になった。",
       "明日は試合なので、今夜はもはや早く寝て、体を休めておこう。",
       "彼女は引っ越してきたばかりで、もはや近所の道にも慣れていない。",
-      "昨日の雨のおかげで、公園の花はもはや咲き始めたところだ。"
+      "荷物が重いので、もはや運ぶのを手伝っていただけませんか。"
     ],
     "answer": 0,
     "tr": {
@@ -2387,8 +2387,8 @@
         "en": "Not yet used to it is 「まだ」; 「もはや」 marks a stage that can't be undone."
       },
       {
-        "zh": "「刚开始开」应该用「ようやく」；「もはや」不表示刚刚开始。",
-        "en": "Just starting to bloom is 「ようやく」; 「もはや」 isn't 'just starting'."
+        "zh": "客气地请人帮忙应该用「できれば」；「もはや」说的是局面已经到了某个阶段，不用于请求。",
+        "en": "A polite request takes 「できれば」; 「もはや」 says things have reached a certain stage and isn't used in requests."
       }
     ]
   },
@@ -2471,7 +2471,7 @@
     "stem": "<<工面>>",
     "options": [
       "息子の留学費用を工面するため、車を売ることにした。",
-      "材料を工面して、狭い部屋でも使える棚を作った。",
+      "家具の置き方を工面して、狭い部屋を広く使っている。",
       "彼は工面な性格で、約束の時間に遅れたことがない。",
       "この道路は、来月から工面のため通行止めになる。"
     ],
@@ -2487,8 +2487,8 @@
     "wrong": [
       null,
       {
-        "zh": "动脑筋把东西做好应该用「工夫して」；「工面」主要指筹钱。",
-        "en": "Using ingenuity is 「工夫して」; 「工面」 is mainly about raising money."
+        "zh": "在摆放方式上动脑筋应该用「工夫して」；「工面」是设法凑齐钱或物品。",
+        "en": "Being clever about how you arrange things is 「工夫して」; 「工面」 is managing to get money or goods together."
       },
       {
         "zh": "守时、一丝不苟应该用「几帳面な」；「工面」不能当形容词。",

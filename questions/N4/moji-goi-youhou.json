@@ -224,13 +224,13 @@
       "はしったので、9時の 電車に まにあいました。",
       "この ふくは わたしに よく まにあいます。",
       "えきで ぐうぜん ともだちに まにあいました。",
-      "しけんに まにあって、大学に はいれました。"
+      "たくさん べんきょうして、いい 大学に まにあいました。"
     ],
     "okj": [
       "走ったので、9時の電車に間に合いました。",
       "この服は私によく間に合います。",
       "駅で偶然友達に間に合いました。",
-      "試験に間に合って、大学に入れました。"
+      "たくさん勉強して、いい大学に間に合いました。"
     ],
     "answer": 0,
     "tr": {
@@ -252,8 +252,8 @@
         "en": "Bumping into a friend is 「あいました」."
       },
       {
-        "zh": "考试通过是「ごうかくして」或「うかって」；「まにあう」是赶上时间。",
-        "en": "Passing an exam is 「ごうかくして」 or 「うかって」; 「まにあう」 is making it in time."
+        "zh": "考上大学是「ごうかくしました」或「うかりました」；「まにあう」是赶上时间。",
+        "en": "Getting into a university is 「ごうかくしました」 or 「うかりました」; 「まにあう」 is making it in time."
       }
     ]
   },
@@ -536,13 +536,13 @@
     "difficulty": 2,
     "stem": "<<われる>>",
     "options": [
-      "コップを おとして、われて しまいました。",
+      "コップが おちて、われて しまいました。",
       "くつしたが われたので、あたらしいのを かいました。",
       "ころんで、あしの ほねが われました。",
       "ひもが われて、にもつが おちました。"
     ],
     "okj": [
-      "コップを落として、割れてしまいました。",
+      "コップが落ちて、割れてしまいました。",
       "靴下が割れたので、新しいのを買いました。",
       "転んで、足の骨が割れました。",
       "ひもが割れて、荷物が落ちました。"
@@ -550,11 +550,11 @@
     "answer": 0,
     "tr": {
       "zh": "われる（割れる）：（玻璃、陶瓷等）碎、裂开。正确句：杯子掉在地上摔碎了。",
-      "en": "われる: to crack, shatter. Correct: I dropped the glass and it broke."
+      "en": "われる: to crack, shatter. Correct: The glass fell and broke."
     },
     "why": {
       "zh": "线索：正确句的主语是「コップ」，掉在地上碎了。\n词义：「われる」（割れる）＝玻璃、陶瓷等硬的东西碎、裂开，自动词：「コップが われる」「まどガラスが われる」；他动词是「わる」：「さらを わる」。",
-      "en": "Clue: in the right sentence the subject is a 「コップ」, dropped and broken.\nMeaning: 「われる」 (割れる) is something hard like glass or china cracking or breaking, intransitive: 「コップが われる」, 「まどガラスが われる」; the transitive is 「わる」 (「さらを わる」)."
+      "en": "Clue: in the right sentence the subject is a 「コップ」, which fell and broke.\nMeaning: 「われる」 (割れる) is something hard like glass or china cracking or breaking, intransitive: 「コップが われる」, 「まどガラスが われる」; the transitive is 「わる」 (「さらを わる」)."
     },
     "wrong": [
       null,

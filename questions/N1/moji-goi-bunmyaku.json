@@ -435,7 +435,7 @@
     "id": "n1-mg-392",
     "type": "bunmyaku",
     "difficulty": 2,
-    "stem": "新商品の発売まであまり時間がないので、販売戦略を一からじっくり（　）必要がある。",
+    "stem": "新商品の発売までまだ半年あるので、販売戦略を一からじっくり（　）つもりだ。",
     "options": [
       "練る",
       "図る",
@@ -444,8 +444,8 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "离新产品发售没多少时间了，需要从头仔细推敲销售战略。",
-      "en": "There isn't much time before the new product launches, so we need to work out the sales strategy carefully from scratch."
+      "zh": "离新产品发售还有半年，我打算从头仔细推敲销售战略。",
+      "en": "There's still half a year before the new product launches, so I plan to work out the sales strategy carefully from scratch."
     },
     "why": {
       "zh": "线索：宾语是「販売戦略を」，再加「一からじっくり」，是从头反复推敲方案。\n词义：「練る」（ねる）＝推敲、仔细琢磨（计划、文章），常说「計画を練る」「作戦を練る」「構想を練る」。",
@@ -1283,7 +1283,7 @@
     "id": "n1-mg-336",
     "type": "bunmyaku",
     "difficulty": 2,
-    "stem": "環境保護と経済成長の（　）に挟まれ、政府は方針を決めかねている。",
+    "stem": "環境保護と経済成長の（　）に陥り、政府は方針を決めかねている。",
     "options": [
       "ジレンマ",
       "スランプ",
@@ -1292,26 +1292,26 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "夹在环境保护与经济增长的两难之间，政府迟迟定不下方针。",
+      "zh": "陷入环境保护与经济增长的两难，政府迟迟定不下方针。",
       "en": "Caught in the dilemma between environmental protection and economic growth, the government cannot settle on a policy."
     },
     "why": {
-      "zh": "线索：「AとBの（　）に挟まれ」「決めかねている」，两头都顾不上、难以取舍。\n词义：「ジレンマ」＝两难（dilemma），常说「ジレンマに陥る／挟まれる」。",
-      "en": "Clue: 「AとBの（　）に挟まれ」 and 「決めかねている」: stuck between two goals.\nMeaning: 「ジレンマ」 is a dilemma: 「ジレンマに陥る／挟まれる」."
+      "zh": "线索：「AとBの（　）に陥り」「決めかねている」，两个目标难以兼顾、无法取舍。\n词义：「ジレンマ」＝两难（dilemma），常说「ジレンマに陥る」「ジレンマを抱える」。",
+      "en": "Clue: 「AとBの（　）に陥り」 and 「決めかねている」: stuck between two goals.\nMeaning: 「ジレンマ」 is a dilemma: 「ジレンマに陥る」, 「ジレンマを抱える」."
     },
     "wrong": [
       null,
       {
-        "zh": "「スランプ」是（工作、运动的）低迷期，不用于两项目标之间。",
-        "en": "「スランプ」 is a slump in performance."
+        "zh": "「スランプ」也说「スランプに陥る」，但指（工作、运动的）低迷期，不用于两个目标之间。",
+        "en": "「スランプ」 also takes 「に陥る」, but it is a slump in performance, not a conflict between two goals."
       },
       {
         "zh": "「トラウマ」是心理创伤。",
         "en": "「トラウマ」 is a psychological trauma."
       },
       {
-        "zh": "「ハンデ」是让步、不利条件，不说「挟まれる」。",
-        "en": "「ハンデ」 is a handicap, not something one is 挟まれ by."
+        "zh": "「ハンデ」是让步、不利条件，不说「ハンデに陥る」。",
+        "en": "「ハンデ」 is a handicap; 「ハンデに陥る」 isn't said."
       }
     ]
   },
@@ -1544,7 +1544,7 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "虽然已经感觉不到干劲，但仍凭惯性继续着现在的工作。",
+      "zh": "虽然已经感觉不到这份工作的意义，但仍凭惯性继续着现在的工作。",
       "en": "I no longer find it rewarding, but I keep doing my job out of sheer inertia."
     },
     "why": {
@@ -1688,8 +1688,8 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "因资金周转困难，向客户请求宽限付款期限。",
-      "en": "Cash flow was tight, so we asked our client for a grace period on the payment."
+      "zh": "因资金周转困难，向往来厂商请求宽限付款期限。",
+      "en": "Cash flow was tight, so we asked our supplier for a grace period on the payment."
     },
     "why": {
       "zh": "线索：「資金繰りが苦しく」「支払いの」，希望对方宽限期限。\n词义：「猶予」（ゆうよ）＝宽限、延缓，「支払いの猶予」「執行猶予」。",
@@ -1699,7 +1699,7 @@
       null,
       {
         "zh": "「余裕」是宽裕，苦于资金时不会向对方请求「余裕」。",
-        "en": "「余裕」 is leeway; you don't ask a client for it."
+        "en": "「余裕」 is leeway; you don't ask a supplier for it."
       },
       {
         "zh": "「余暇」是闲暇时间。",
@@ -2547,7 +2547,7 @@
     "options": [
       "モチベーション",
       "ノルマ",
-      "プライド",
+      "プレッシャー",
       "テンション"
     ],
     "answer": 0,
@@ -2566,12 +2566,12 @@
         "en": "「ノルマ」 is a quota; what vanished is not an assignment."
       },
       {
-        "zh": "「プライド」是自尊心，会受伤，但「仕事への」后接的是做事的劲头。",
-        "en": "「プライド」 is pride, which gets hurt; 「仕事への」 here needs drive."
+        "zh": "「プレッシャー」是压力，努力得不到认可，压力不会因此消失。",
+        "en": "「プレッシャー」 is pressure; having your efforts ignored wouldn't make that vanish."
       },
       {
-        "zh": "「テンション」是情绪的亢奋程度，通常不说「仕事へのテンション」。",
-        "en": "「テンション」 is excitement level; not said as 「仕事へのテンション」."
+        "zh": "「テンション」是一时情绪的高低，说「テンションが上がる／下がる」，不说「テンションが失われる」。",
+        "en": "「テンション」 is how high your spirits are at the moment: it goes 「上がる／下がる」, not 「失われる」."
       }
     ]
   },
@@ -2723,7 +2723,7 @@
     "id": "n1-mg-376",
     "type": "bunmyaku",
     "difficulty": 2,
-    "stem": "メールで相談したが、返ってきたのは（　）返事だけだった。",
+    "stem": "悩みをメールで相談したが、返ってきたのは、まるで関心がなさそうな（　）返事だけだった。",
     "options": [
       "そっけない",
       "あっけない",
@@ -2732,12 +2732,12 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "我发邮件咨询，收到的只有冷淡的回复。",
-      "en": "I wrote in for advice, but all I got back was a curt reply."
+      "zh": "我发邮件倾诉烦恼，收到的却只有一封似乎毫不关心的冷淡回复。",
+      "en": "I emailed about something that was troubling me, but all I got back was a curt reply that showed no interest at all."
     },
     "why": {
-      "zh": "线索：「返事だけだった」，没有诚意的冷淡回复。\n词义：「そっけない」＝冷淡、不热情。",
-      "en": "Clue: Just a bare reply: cold.\nMeaning: 「そっけない」 is curt or cold."
+      "zh": "线索：「まるで関心がなさそうな」「返事だけだった」，是毫不关心的冷淡回复。\n词义：「そっけない」＝冷淡、不热情。",
+      "en": "Clue: 「まるで関心がなさそうな」, 「返事だけだった」 — a reply showing no interest is a cold one.\nMeaning: 「そっけない」 is curt or cold."
     },
     "wrong": [
       null,
@@ -2750,8 +2750,8 @@
         "en": "「あどけない」 is innocent."
       },
       {
-        "zh": "「ぎこちない」是生硬。",
-        "en": "「ぎこちない」 is awkward."
+        "zh": "「ぎこちない」是（动作、说话）生硬、不自然，与“毫不关心”不符。",
+        "en": "「ぎこちない」 is awkward, stiff; it does not go with showing no interest."
       }
     ]
   },
@@ -2795,7 +2795,7 @@
     "id": "n1-mg-378",
     "type": "bunmyaku",
     "difficulty": 2,
-    "stem": "新作映画は、批評家から（　）評価を受けた。",
+    "stem": "期待外れの出来だった新作映画は、批評家から（　）評価を受けた。",
     "options": [
       "手厳しい",
       "手ぬるい",
@@ -2804,22 +2804,22 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "新片受到了评论家们严厉的批评。",
-      "en": "The new film got a harsh review from the critics."
+      "zh": "新片拍得令人失望，受到了评论家们严厉的批评。",
+      "en": "The new film was a letdown, and it got a harsh review from the critics."
     },
     "why": {
-      "zh": "线索：「批評家から」，评价不留情面。\n词义：「手厳しい」＝严厉、毫不留情。",
-      "en": "Clue: Critics: unsparing.\nMeaning: 「手厳しい」 is severe."
+      "zh": "线索：「期待外れの出来だった」，片子令人失望，评论家的评价不留情面。\n词义：「手厳しい」＝严厉、毫不留情。",
+      "en": "Clue: 「期待外れの出来だった」 — the film was a letdown, so the critics were unsparing.\nMeaning: 「手厳しい」 is severe."
     },
     "wrong": [
       null,
       {
-        "zh": "「手ぬるい」是不够严。",
-        "en": "「手ぬるい」 is lenient."
+        "zh": "「手ぬるい」是不够严，对令人失望的作品，与“严厉批评”相反。",
+        "en": "「手ぬるい」 is too lenient — the opposite of how critics treat a letdown."
       },
       {
-        "zh": "「手堅い」是稳妥。",
-        "en": "「手堅い」 is steady."
+        "zh": "「手堅い」是稳妥、扎实，是正面的词，与「期待外れ」矛盾。",
+        "en": "「手堅い」 is steady, solid — a positive word, which clashes with 「期待外れ」."
       },
       {
         "zh": "「手早い」是动作快。",

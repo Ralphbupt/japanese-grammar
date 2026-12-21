@@ -461,8 +461,8 @@
         "en": "Looking alike is 「似ている」."
       },
       {
-        "zh": "赶上时间是「間に合わなかった」。",
-        "en": "Making it in time is 「間に合わなかった」."
+        "zh": "没赶上时间是「間に合わなかった」。",
+        "en": "Not making it in time is 「間に合わなかった」."
       },
       {
         "zh": "答案一致是「合っていた」或「同じだった」。",
@@ -703,10 +703,10 @@
     "difficulty": 1,
     "stem": "<<悔しい>>",
     "options": [
-      "あと一点で負けてしまって、本当に悔しい。",
+      "たった一点の差で負けてしまって、本当に悔しい。",
       "一人暮らしを始めたばかりで、夜になると悔しくなる。",
       "遠くの友達が会いに来てくれて、とても悔しかった。",
-      "まだ食べられるのに捨てるなんて、悔しい。"
+      "まだ使えるかばんを捨てるのは悔しいから、妹にあげた。"
     ],
     "answer": 0,
     "tr": {
@@ -714,8 +714,8 @@
       "en": "悔しい: frustrated at losing or failing. Correct: We lost by just one point — it's so frustrating."
     },
     "why": {
-      "zh": "线索：「あと一点で負けてしまって」，差一点就赢了，是输掉后的不甘心。\n词义：「悔しい」（くやしい）＝（输了、失败、被人比下去时）不甘心、懊恼，常说「負けて 悔しい」「悔しい 思いを する」。",
-      "en": "Clue: 「あと一点で負けてしまって」 — so close to winning, the frustration of losing.\nMeaning: 「悔しい」 (くやしい) is the frustration of losing, failing or being beaten: 「負けて 悔しい」 (frustrated at losing), 「悔しい 思いを する」 (go through something galling)."
+      "zh": "线索：「たった一点の差で負けてしまって」，差一点就赢了，是输掉后的不甘心。\n词义：「悔しい」（くやしい）＝（输了、失败、被人比下去时）不甘心、懊恼，常说「負けて 悔しい」「悔しい 思いを する」。",
+      "en": "Clue: 「たった一点の差で負けてしまって」 — so close to winning, the frustration of losing.\nMeaning: 「悔しい」 (くやしい) is the frustration of losing, failing or being beaten: 「負けて 悔しい」 (frustrated at losing), 「悔しい 思いを する」 (go through something galling)."
     },
     "wrong": [
       null,
@@ -728,8 +728,8 @@
         "en": "Being happy a friend came a long way is 「うれしかった」."
       },
       {
-        "zh": "还能吃却扔掉，觉得可惜，应说「もったいない」。",
-        "en": "Throwing away food that's still good is 「もったいない」."
+        "zh": "还能用的东西扔掉太浪费，应说「もったいない」。",
+        "en": "Throwing away something that's still usable is 「もったいない」 (a waste)."
       }
     ]
   },

@@ -755,8 +755,8 @@
         "en": "「良選手」 isn't a word. 良 is in words like 「良品」."
       },
       {
-        "zh": "「高選手」不是词。「高」构成「高性能」「高収入」等。",
-        "en": "「高選手」 isn't a word. 高 is in words like 「高性能」."
+        "zh": "「上選手」不是词。「上」构成「上級」「上半身」等。",
+        "en": "「上選手」 isn't a word. 上 is in words like 「上級」."
       },
       {
         "zh": "「極選手」不是词。「極」构成「極秘」「極上」等。",
@@ -1581,8 +1581,8 @@
     "wrong": [
       null,
       {
-        "zh": "「工事先」不是词。",
-        "en": "「工事先」 isn't a word."
+        "zh": "「工事先」指施工的地点（和「勤務先」同类），不表示“施工之前”。",
+        "en": "「工事先」 is the place where the work is done (like 「勤務先」), not \"before the work\"."
       },
       {
         "zh": "「工事昔」不是词。",
@@ -2466,7 +2466,7 @@
     "options": [
       "割",
       "格",
-      "最",
+      "上",
       "大"
     ],
     "answer": 0,
@@ -2485,8 +2485,8 @@
         "en": "「格高」 isn't a word."
       },
       {
-        "zh": "「最高」读作さいこう，是\"最高、最棒\"，不是\"相对偏贵\"。",
-        "en": "「最高」 (さいこう) means the highest or the best, not \"pricey for what it is\"."
+        "zh": "「上高」不是词。",
+        "en": "「上高」 isn't a word."
       },
       {
         "zh": "「大高」不是词。",
@@ -2511,7 +2511,7 @@
       "en": "After the earthquake, the people affected moved into temporary housing."
     },
     "why": {
-      "zh": "线索：「地震のあと」「（　）設住宅」——暂时搭建的住所。\n词义：「仮」（かり）＝临时的，常见「仮設」「仮名」「仮定」。",
+      "zh": "线索：「地震のあと」「（　）設住宅」——暂时搭建的住所。\n词义：「仮」（かり）＝临时的，常见「仮設」「仮定」「仮眠」。",
       "en": "Clue: 「地震のあと」 and 「（　）設住宅」 — housing built for the time being.\nMeaning: 「仮」 (かり) is \"temporary\": 「仮設」, 「仮定」, 「仮眠」."
     },
     "wrong": [

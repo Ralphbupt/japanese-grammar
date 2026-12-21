@@ -185,7 +185,7 @@
     "id": "n2-mg-476",
     "type": "iikae",
     "difficulty": 2,
-    "stem": "今、学校でかぜが<<はやっている>>。",
+    "stem": "今、学校で<<かぜがはやっている>>。",
     "options": [
       "かぜをひく人が増えている",
       "かぜが治りにくくなっている",
@@ -198,8 +198,8 @@
       "en": "There's a cold going around the school at the moment."
     },
     "why": {
-      "zh": "线索：划线的「はやっている」说感冒在学校里传开，也就是得感冒的人越来越多，对应「かぜをひく人が増えている」。\n词义：「はやる」（流行る）＝流行；用于疾病时指传染开，常说「インフルエンザがはやる」「若者の間ではやる」。",
-      "en": "Clue: the underlined 「はやっている」 says a cold is spreading through the school — more and more people are catching it.\nMeaning: 「はやる」 (流行る) is to be popular; of an illness, to go around: 「インフルエンザがはやる」, 「若者の間ではやる」."
+      "zh": "线索：划线的「かぜがはやっている」说感冒在学校里传开，也就是得感冒的人越来越多，对应「かぜをひく人が増えている」。\n词义：「はやる」（流行る）＝流行；用于疾病时指传染开，常说「インフルエンザがはやる」「若者の間ではやる」。",
+      "en": "Clue: the underlined 「かぜがはやっている」 says a cold is spreading through the school — more and more people are catching it.\nMeaning: 「はやる」 (流行る) is to be popular; of an illness, to go around: 「インフルエンザがはやる」, 「若者の間ではやる」."
     },
     "wrong": [
       null,
@@ -1680,7 +1680,7 @@
     "id": "n2-mg-447",
     "type": "iikae",
     "difficulty": 1,
-    "stem": "イベントの参加者は、予想を<<上回った>>。",
+    "stem": "イベントの参加者は、<<予想を上回った>>。",
     "options": [
       "予想より少なかった",
       "予想と同じだった",
@@ -1824,7 +1824,7 @@
     "id": "n2-mg-451",
     "type": "iikae",
     "difficulty": 1,
-    "stem": "試験の前だからといって<<油断して>>はいけない。",
+    "stem": "模擬試験の結果がよかったからといって<<油断して>>はいけない。",
     "options": [
       "気を緩めて",
       "無理をして",
@@ -1833,8 +1833,8 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "不能因为临近考试就大意松懈。",
-      "en": "You must not let your guard down just because the exam is coming up."
+      "zh": "不能因为模拟考试成绩好就掉以轻心。",
+      "en": "You must not let your guard down just because you did well on the mock exam."
     },
     "why": {
       "zh": "线索：划线的「油断して」是放松警惕、掉以轻心，对应「気を緩めて」。\n词义：「油断」（ゆだん）＝疏忽大意、不加防备，常说「油断する」「油断は禁物」。",
@@ -1860,27 +1860,27 @@
     "id": "n2-mg-452",
     "type": "iikae",
     "difficulty": 2,
-    "stem": "この地方で雪が降るのは<<稀だ>>。",
+    "stem": "まじめな彼が会社に遅刻するのは<<稀だ>>。",
     "options": [
       "めったにない",
-      "毎年のことだ",
+      "いつものことだ",
       "予想どおりだ",
       "避けられない"
     ],
     "answer": 0,
     "tr": {
-      "zh": "这个地方很少下雪。",
-      "en": "It is rare for snow to fall in this region."
+      "zh": "做事认真的他很少上班迟到。",
+      "en": "He is conscientious, so it is rare for him to be late for work."
     },
     "why": {
-      "zh": "线索：划线的「稀だ」说的是下雪这件事难得发生，对应「めったにない」。\n词义：「稀」（まれ）＝很少有、罕见，常说「稀な例」「稀に見る」。",
-      "en": "Clue: the underlined 「稀だ」 says snow hardly ever falls, matching 「めったにない」.\nMeaning: 「稀」 (まれ) is rare, seldom happening: 「稀な例」, 「稀に見る」 (rarely seen)."
+      "zh": "线索：划线的「稀だ」说的是他上班迟到这件事难得发生，对应「めったにない」。\n词义：「稀」（まれ）＝很少有、罕见，常说「稀な例」「稀に見る」。",
+      "en": "Clue: the underlined 「稀だ」 says he is hardly ever late, matching 「めったにない」.\nMeaning: 「稀」 (まれ) is rare, seldom happening: 「稀な例」, 「稀に見る」 (rarely seen)."
     },
     "wrong": [
       null,
       {
-        "zh": "「毎年のことだ」是每年都发生，意思相反。",
-        "en": "「毎年のことだ」 means it happens every year, the opposite."
+        "zh": "「いつものことだ」是经常如此，意思相反。",
+        "en": "「いつものことだ」 means it happens all the time, the opposite."
       },
       {
         "zh": "「予想どおりだ」说的是和预想一致，与频率无关。",

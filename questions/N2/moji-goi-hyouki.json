@@ -754,8 +754,8 @@
     "wrong": [
       null,
       {
-        "zh": "「再」也读「さい」，但没有「再用」这个词（重复使用是「再利用」）。",
-        "en": "再 is also さい, but 「再用」 isn't a word (reuse is 「再利用」)."
+        "zh": "「再」也读「さい」，但「再用」是“再次使用”，很少用（一般说「再利用」），和「新しい方法」也矛盾。",
+        "en": "再 is also さい, but 「再用」 is a rare word for 'reuse' (normally 「再利用」), which doesn't fit a new method."
       },
       {
         "zh": "「要」也读「よう」，但没有「採要」这个词。",
@@ -1109,8 +1109,8 @@
         "en": "条 is also じょう (条件), but 「条況」 isn't a word."
       },
       {
-        "zh": "「常」也读「じょう」（日常），但没有「常況」这个词。",
-        "en": "常 is also じょう (日常), but 「常況」 isn't a word."
+        "zh": "「常」也读「じょう」（日常），但「常況」是法律用语（平时一直所处的状态），不用来说工作的情况。",
+        "en": "常 is also じょう (日常), but 「常況」 is a legal term for a person's habitual state, not how work is going."
       },
       {
         "zh": "「上」也读「じょう」（上下），但没有「上況」这个词。",
@@ -1509,8 +1509,8 @@
       },
       null,
       {
-        "zh": "「勉」读「べん」，没有「勉める」这个写法。",
-        "en": "「勉」 is べん; 「勉める」 isn't a standard spelling."
+        "zh": "「勉」一般读「べん」；「勉める」是「努める」（努力）的旧写法，现在基本不用，也不表示担任角色。",
+        "en": "「勉」 is normally べん; 「勉める」 is an old spelling of 「努める」 (to strive), now hardly used, and doesn't mean filling a role."
       }
     ]
   },
@@ -1699,7 +1699,7 @@
     "rev": 2,
     "type": "hyouki",
     "difficulty": 1,
-    "stem": "納税は国民の<<ぎむ>>の一つだ。",
+    "stem": "子どもに教育を受けさせることは、親の<<ぎむ>>だ。",
     "options": [
       "義務",
       "議務",
@@ -1708,8 +1708,8 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "纳税是国民的义务之一。",
-      "en": "Paying taxes is one of a citizen's duties."
+      "zh": "让孩子接受教育是父母的义务。",
+      "en": "It is parents' duty to see that their children receive an education."
     },
     "why": {
       "zh": "「ぎむ」（义务）写作「義務」，对义词是「権利」。「議・儀・犠」都含「義」，要靠意思分。",
@@ -1906,8 +1906,8 @@
         "en": "「南」 is 'south', not 「難」."
       },
       {
-        "zh": "「灘」是海滩的「灘」，不是「難」。",
-        "en": "「灘」 is 'open sea, rapids', not 「難」."
+        "zh": "「灘（なだ）」在日语里指风浪大的海域（不是海滩），和「難」只是字形相似。",
+        "en": "「灘」 (なだ) is a stretch of rough open sea; it only looks like 「難」."
       }
     ]
   },
@@ -2041,8 +2041,8 @@
     },
     "wrong": [
       {
-        "zh": "「補」是补充的「補」，「補装」不是词。",
-        "en": "「補」 is 'supplement'; 「補装」 isn't a word."
+        "zh": "「補」是补充的「補」，「補装」只见于「補装具」（假肢、轮椅等辅助器具），与铺路无关。",
+        "en": "「補」 is 'supplement'; 「補装」 appears only in 「補装具」 (prosthetics, wheelchairs and other aids), not for roads."
       },
       {
         "zh": "「捕」是捕捉的「捕」，「捕装」不是词。",
@@ -2527,7 +2527,7 @@
     "id": "n2-mg-278",
     "type": "hyouki",
     "difficulty": 2,
-    "stem": "この店のスープは味が<<のうこう>>で、ラーメンによく合う。",
+    "stem": "この店のスープは味が<<のうこう>>で、太い麺によく合う。",
     "options": [
       "濃厚",
       "農厚",
@@ -2536,8 +2536,8 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "这家店的汤味道浓厚，很适合拉面。",
-      "en": "The soup at this shop has a rich flavour that suits ramen well."
+      "zh": "这家店的汤味道浓厚，和粗面很配。",
+      "en": "The soup at this shop has a rich flavour that goes well with thick noodles."
     },
     "why": {
       "zh": "味道、色彩、可能性浓厚是「濃厚」：「濃」（浓淡的浓）+「厚」（厚薄的厚）。",

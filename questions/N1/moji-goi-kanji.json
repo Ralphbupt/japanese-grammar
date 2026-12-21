@@ -696,7 +696,7 @@
         "en": "The second sound is こ, not く."
       },
       {
-        "zh": "「しなやか」是柔韧、柔软，写作假名或「嫋やか」。",
+        "zh": "「しなやか」是柔韧、柔软，一般写假名，不写作「健やか」。",
         "en": "しなやか means supple; it isn't written 「健やか」."
       }
     ]
@@ -967,7 +967,7 @@
     "stem": "この和菓子店は、創業三百年を誇る<<老舗>>だ。",
     "options": [
       "しにせ",
-      "ろうほ",
+      "しにぜ",
       "ろうてん",
       "しにみせ"
     ],
@@ -983,8 +983,8 @@
     "wrong": [
       null,
       {
-        "zh": "「舗」单独读「ほ」（如「店舗」），但「老舗」是特殊读法「しにせ」。",
-        "en": "「舗」 alone is ほ (as in 「店舗」), but 「老舗」 has the special reading しにせ."
+        "zh": "最后一个音是清音「せ」，不浊化成「ぜ」。",
+        "en": "The last sound is unvoiced せ, not ぜ."
       },
       {
         "zh": "「ろうてん」是把「舗」读成了「店」。",
@@ -1064,8 +1064,8 @@
         "en": "After ん it's ぺ, not へ."
       },
       {
-        "zh": "「隠」读「いん」，不读「おん」。",
-        "en": "「隠」 is いん, not おん."
+        "zh": "「隠」读「おん」只见于「隠密（おんみつ）」等少数词，「隠蔽」读「いん」。",
+        "en": "「隠」 is おん only in a few words such as 「隠密」 (おんみつ); in 「隠蔽」 it is いん."
       },
       {
         "zh": "是半浊音「ぺ」，不是浊音「べ」。",
@@ -1116,7 +1116,7 @@
     "type": "kanji",
     "refs": [],
     "difficulty": 2,
-    "stem": "証拠を突きつけられても、彼は<<厳然>>たる態度を崩さなかった。",
+    "stem": "傍聴席がいくら騒いでも、裁判長は<<厳然>>たる態度を崩さなかった。",
     "options": [
       "げんぜん",
       "げんねん",
@@ -1125,8 +1125,8 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "即使被摆出证据，他也没有丝毫改变那威严不动的态度。",
-      "en": "Even when confronted with the evidence, he kept his stern, unshaken bearing."
+      "zh": "无论旁听席怎么喧哗，审判长始终保持着威严不动的态度。",
+      "en": "However noisy the public gallery became, the presiding judge kept a stern, unshaken bearing."
     },
     "why": {
       "zh": "「厳然（げんぜん）」：威严、不可动摇；常用「厳然たる」「厳然とした」。",
@@ -1433,8 +1433,8 @@
         "en": "まかなう is 「賄う」, to provide for."
       },
       {
-        "zh": "送假名是「なう」，不是「のう」。",
-        "en": "The ending is なう, not のう."
+        "zh": "「償」的训读是「つぐな」，加上送假名「う」，读「つぐなう」，不是「つぐのう」。",
+        "en": "「償」 is つぐな plus the okurigana う: つぐなう, not つぐのう."
       },
       {
         "zh": "「償」的音读「しょう」不用于这个动词。",
@@ -1725,8 +1725,8 @@
         "en": "The ど is missing: つかさどる."
       },
       {
-        "zh": "顺序错了，应是「つかさ」+「どる」。",
-        "en": "Wrong order of kana: it is つかさ+どる."
+        "zh": "漏掉了「さ」，应是「つかさ」+「どる」。",
+        "en": "The さ is missing: it is つかさ+どる."
       }
     ]
   },
@@ -2247,7 +2247,7 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "由于勉强的计划，公司经营破产了。",
+      "zh": "由于计划不切实际，公司的经营垮掉了。",
       "en": "Because of the overreaching plan, the company's management collapsed."
     },
     "why": {
@@ -2716,7 +2716,7 @@
     "answer": 0,
     "tr": {
       "zh": "他从年轻时起就喜好并修习茶道。",
-      "en": "He has dabbled in the tea ceremony since he was young."
+      "en": "He has practised the tea ceremony since he was young."
     },
     "why": {
       "zh": "「嗜む（たしなむ）」：爱好、修习（技艺）。",
@@ -2742,7 +2742,7 @@
     "id": "n1-mg-176",
     "type": "kanji",
     "difficulty": 2,
-    "stem": "ときには自分の行動を<<顧みる>>ことも大切だ。",
+    "stem": "ときには過去を<<顧みる>>ことも大切だ。",
     "options": [
       "かえりみる",
       "かえみる",
@@ -2751,18 +2751,18 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "有时回顾、反省自己的行为也很重要。",
-      "en": "Sometimes it is important to reflect on your own conduct."
+      "zh": "有时回顾过去也很重要。",
+      "en": "Sometimes it is important to look back on the past."
     },
     "why": {
-      "zh": "「顧みる（かえりみる）」：回顾、反省。",
-      "en": "「顧みる」 is かえりみる: to look back on, reflect on."
+      "zh": "「顧みる（かえりみる）」：回顾（过去）、顾及。反省自己的言行时，同音的词写作「省みる」。",
+      "en": "「顧みる」 is かえりみる: to look back on (the past), to give thought to. For reflecting on your own conduct, the same-sounding word is written 「省みる」."
     },
     "wrong": [
       null,
       {
-        "zh": "送假名「りみる」不能省略成「みる」，读「かえりみる」。",
-        "en": "The okurigana make it かえりみる, not かえみる."
+        "zh": "漏掉了「り」：「顧」读「かえり」，加上送假名「みる」，读「かえりみる」。",
+        "en": "The り is missing: 顧 is かえり, plus the okurigana みる."
       },
       {
         "zh": "「顧」是训读「かえり（みる）」，不读「こり」。",
@@ -2841,7 +2841,7 @@
         "en": "速 is はや(い), but this word is すみやか."
       },
       {
-        "zh": "「はやみ」是「速み」，没有这个词。",
+        "zh": "没有「はやみやか」这个词。",
         "en": "はやみやか is not a word."
       }
     ]

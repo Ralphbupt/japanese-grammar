@@ -679,7 +679,7 @@
     "id": "n2-mg-198",
     "type": "kanji",
     "difficulty": 2,
-    "stem": "彼女はオリンピックで水泳の三つの<<競技>>に出場する。",
+    "stem": "オリンピックの<<競技>>の中で、私は水泳を見るのが一番好きだ。",
     "options": [
       "きょうぎ",
       "きょうき",
@@ -688,8 +688,8 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "她将在奥运会上参加三个游泳项目。",
-      "en": "She'll compete in three swimming events at the Olympics."
+      "zh": "在奥运会的比赛项目中，我最喜欢看游泳。",
+      "en": "Of all the Olympic sports, I like watching swimming the most."
     },
     "why": {
       "zh": "「競（きょう）」+「技（ぎ）」：「きょうぎ」。「技」读「ぎ」，如「演技」「技術」。",
@@ -2594,7 +2594,7 @@
         "en": "The second sound is unvoiced と, not ど."
       },
       {
-        "zh": "「ひさしい」是「久しい」（很久），形近但不同词。",
+        "zh": "「ひさしい」是「久しい」（很久），读音相近，但不是同一个词。",
         "en": "ひさしい is 「久しい」 (long-standing), a different word."
       },
       {
@@ -2770,12 +2770,12 @@
     "wrong": [
       null,
       {
-        "zh": "「かたまる」是「固まる」（变硬），不是「傾く」。",
-        "en": "かたまる is 「固まる」 (to harden), not 「傾く」."
+        "zh": "第三个音是「む」，不是「ま」；「固まる（かたまる）」（变硬）的て形是「かたまって」。",
+        "en": "The third sound is む, not ま; 「固まる」 (かたまる, to harden) has the te-form かたまって."
       },
       {
-        "zh": "「かたよる」是「偏る」（偏向），读音和「傾く」不同。",
-        "en": "かたよる is 「偏る」 (to be biased), a different word."
+        "zh": "第三个音是「む」，不是「よ」；「偏る（かたよる）」（偏向）的て形是「かたよって」。",
+        "en": "The third sound is む, not よ; 「偏る」 (かたよる, to be biased) has the te-form かたよって."
       },
       {
         "zh": "第二个音是清音「た」，不是「だ」。",
@@ -3039,7 +3039,7 @@
     "id": "n2-mg-189",
     "type": "kanji",
     "difficulty": 2,
-    "stem": "会社は三つの部署を一つに<<統一>>することにした。",
+    "stem": "会社は、全国の店の制服を同じデザインに<<統一>>することにした。",
     "options": [
       "とういつ",
       "とういち",
@@ -3048,8 +3048,8 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "公司决定把三个部门合并统一为一个。",
-      "en": "The company decided to unify the three departments into one."
+      "zh": "公司决定把全国各店的制服统一成同一款式。",
+      "en": "The company decided to standardise the uniforms at all its shops nationwide to one design."
     },
     "why": {
       "zh": "「統（とう）」+「一（いつ）」：「とういつ」。「一」在这里读「いつ」（如「唯一」「均一」）。",
@@ -3088,7 +3088,7 @@
       "en": "It is important to put what you've learned into practice in real work."
     },
     "why": {
-      "zh": "「実（じつ）」+「践（せん）」：「実践」读「じっせん」，「実」后接「せ」行时促音化。",
+      "zh": "「実（じつ）」+「践（せん）」：「実践」读「じっせん」，「実」后接「さ」行音时促音化。",
       "en": "「実」+「践」 is じっせん: じつ becomes じっ before the せ sound."
     },
     "wrong": [

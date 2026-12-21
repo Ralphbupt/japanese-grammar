@@ -403,13 +403,13 @@
     "stem": "めがねを なくして しまったので、いま へやの 中を （　） います。",
     "options": [
       "さがして",
-      "しらべて",
+      "なおして",
       "ひろって",
       "あつめて"
     ],
     "okj": [
       "探して",
-      "調べて",
+      "直して",
       "拾って",
       "集めて"
     ],
@@ -426,8 +426,8 @@
     "wrong": [
       null,
       {
-        "zh": "「しらべる」是查资料、调查原因，不是找丢失的东西。",
-        "en": "「しらべる」 is to look up or investigate, not to search for a lost thing."
+        "zh": "「なおす」是修理，丢了眼镜不是修房间的理由。",
+        "en": "「なおす」 is to repair; losing your glasses is no reason to repair the room."
       },
       {
         "zh": "「ひろう」是捡起地上的东西，眼镜还没找到，捡不了。",
@@ -825,8 +825,8 @@
     "wrong": [
       null,
       {
-        "zh": "「こわれる」用于机器、东西坏掉，路不说“坏”。",
-        "en": "「こわれる」 is for machines and objects breaking, not roads."
+        "zh": "「こわれる」是坏掉、损坏，普通下雨路不会容易“坏”，要小心的是路滑。",
+        "en": "「こわれる」 is breaking or being damaged; ordinary rain doesn't make a road break easily — the danger is slipping."
       },
       {
         "zh": "「われる」用于玻璃、盘子碎裂，下雨不会让路“碎”。",

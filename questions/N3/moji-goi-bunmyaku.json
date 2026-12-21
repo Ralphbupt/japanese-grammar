@@ -1011,7 +1011,7 @@
       "lesson57#vocab"
     ],
     "difficulty": 1,
-    "stem": "あと 一点で 負けて しまって、とても（　）。",
+    "stem": "たった 一点の 差で 負けて しまって、とても（　）。",
     "options": [
       "懐かしい",
       "うらやましい",
@@ -1024,8 +1024,8 @@
       "en": "I lost by just one point — it's so frustrating."
     },
     "why": {
-      "zh": "线索：「あと 一点で 負けて しまって」，差一点就赢，输得不甘心。\n词义：「悔しい」（くやしい）＝（输了、失败时）不甘心、懊恼，常说「負けて 悔しい」「悔しくて 泣く」。",
-      "en": "Clue: 「あと 一点で 負けて しまって」 — so close to winning, so it hurts.\nMeaning: 「悔しい」 (くやしい) is the frustration of losing or failing: 「負けて 悔しい」 (frustrated at losing), 「悔しくて 泣く」 (cry with frustration)."
+      "zh": "线索：「たった 一点の 差で 負けて しまって」，差一点就赢，输得不甘心。\n词义：「悔しい」（くやしい）＝（输了、失败时）不甘心、懊恼，常说「負けて 悔しい」「悔しくて 泣く」。",
+      "en": "Clue: 「たった 一点の 差で 負けて しまって」 — so close to winning, so it hurts.\nMeaning: 「悔しい」 (くやしい) is the frustration of losing or failing: 「負けて 悔しい」 (frustrated at losing), 「悔しくて 泣く」 (cry with frustration)."
     },
     "wrong": [
       {
@@ -1293,8 +1293,8 @@
       },
       null,
       {
-        "zh": "「わざわざ」是“特地（费事）”，不修饰“早”。",
-        "en": "「わざわざ」 is \"going out of one's way\" and doesn't modify \"early\"."
+        "zh": "「わざわざ」是“特地（费事去做）”，不表示“尽量”，这里是建议尽早出门。",
+        "en": "「わざわざ」 is \"going out of one's way\"; it doesn't mean \"as … as possible\", which this advice needs."
       }
     ]
   },

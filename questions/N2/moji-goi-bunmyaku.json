@@ -1659,8 +1659,8 @@
         "en": "「担当」 is being in charge (「仕事を担当する」); 「条件に担当する」 isn't said."
       },
       {
-        "zh": "「妥当」是形容动词“妥当”，不能「条件に妥当する」。",
-        "en": "「妥当」 is an adjective (reasonable); 「条件に妥当する」 isn't said."
+        "zh": "「妥当」主要作形容动词，表示恰当（「妥当な判断」）；动词「妥当する」是书面语，说理论、规则适用，不用来说人符合报名等条件。",
+        "en": "「妥当」 is mainly an adjective, reasonable (「妥当な判断」); the formal verb 「妥当する」 is said of a theory or rule holding true, not of people meeting conditions."
       },
       {
         "zh": "「順当」是理所当然的结果（「順当に勝つ」），不接「条件に」。",
@@ -1897,7 +1897,7 @@
     ],
     "answer": 2,
     "tr": {
-      "zh": "主持人很有经验，会议进行得很顺利。",
+      "zh": "主持人主持得好，会议进行得很顺利。",
       "en": "The chair was good, so the meeting ran smoothly."
     },
     "why": {
@@ -2740,8 +2740,8 @@
         "en": "「抑える」 is to hold down (feelings, prices); 「実権を抑える」 isn't a phrase."
       },
       {
-        "zh": "「保つ」是保持（温度、健康），「実権を保つ」不自然，也无“开始掌权”之意。",
-        "en": "「保つ」 is to keep (temperature, health); it lacks the sense of taking power."
+        "zh": "「保つ」是保持已有的状态（「温度を保つ」「健康を保つ」）；新社长是开始掌权，不是保住原有的权力，与「ようになってから」不合。",
+        "en": "「保つ」 is to keep an existing state (「温度を保つ」, 「健康を保つ」); the new president is taking power, not keeping it, so it doesn’t fit 「ようになってから」."
       },
       {
         "zh": "「絞る」是拧、缩小范围，与权力搭配不成立。",
@@ -2825,7 +2825,7 @@
     "id": "n2-mg-378",
     "type": "bunmyaku",
     "difficulty": 1,
-    "stem": "雨の日に出かけるのは（　）で、休みの日はいつも家で過ごしている。",
+    "stem": "雨の日は傘を差して買い物に行くのが（　）で、つい家にある物で食事を済ませてしまう。",
     "options": [
       "面倒",
       "残念",
@@ -2834,22 +2834,22 @@
     ],
     "answer": 0,
     "tr": {
-      "zh": "雨天出门嫌麻烦，休息日总是待在家里。",
-      "en": "I find going out on rainy days a hassle, so I always stay home on my days off."
+      "zh": "下雨天嫌打着伞去买东西麻烦，总是忍不住用家里现有的东西凑合一顿。",
+      "en": "On rainy days it’s a hassle to go shopping with an umbrella, so I end up making do with whatever food is in the house."
     },
     "why": {
-      "zh": "线索：「雨の日に出かけるのは」「いつも家で」——因为嫌麻烦而不出门。\n词义：「面倒」（めんどう）＝麻烦、不想费事，常说「面倒な手続き」「面倒くさい」。",
-      "en": "Clue: 「雨の日に出かけるのは」 and 「いつも家で」 — staying in because going out is a bother.\nMeaning: 「面倒」 (めんどう) is troublesome: 「面倒な手続き」, 「面倒くさい」."
+      "zh": "线索：「傘を差して買い物に行くのが」「つい〜済ませてしまう」——嫌费事，就凑合一下。\n词义：「面倒」（めんどう）＝麻烦、不想费事，常说「面倒な手続き」「面倒くさい」。",
+      "en": "Clue: 「傘を差して買い物に行くのが」 and 「つい〜済ませてしまう」 — going out is a bother, so one makes do.\nMeaning: 「面倒」 (めんどう) is troublesome: 「面倒な手続き」, 「面倒くさい」."
     },
     "wrong": [
       null,
       {
-        "zh": "「残念」是遗憾，不能表示出门的“嫌麻烦”。",
+        "zh": "「残念」是遗憾，不能表示“嫌麻烦”。",
         "en": "「残念」 is regret, not 'a bother'."
       },
       {
-        "zh": "「不安」是担心，与待在家的理由不符。",
-        "en": "「不安」 is worry; it isn't the reason for staying in."
+        "zh": "「不安」是担心、心里没底；打伞去买东西只是费事，不是让人担心的事，也和「つい」（图省事就……）不搭。",
+        "en": "「不安」 is worry or unease; shopping with an umbrella is a bother, not something to worry about, and it doesn’t fit 「つい」 (giving in to the easy option)."
       },
       {
         "zh": "「迷惑」是给别人添麻烦，这里没有对象。",
@@ -3087,7 +3087,7 @@
     "answer": 0,
     "tr": {
       "zh": "入职考试中，只有全部通过三个课题的人才能进入最终面试。",
-      "en": "In the entrance exam, only those who clear all three tasks go on to the final interview."
+      "en": "In the company’s recruitment exam, only those who clear all three tasks go on to the final interview."
     },
     "why": {
       "zh": "线索：「課題をすべて」「だけが最終面接に進める」——越过了关口才能进入下一步。\n词义：「クリア」＝通过（关卡、条件、基准），常说「条件をクリアする」「ゲームをクリアする」。",
@@ -3600,8 +3600,8 @@
     "wrong": [
       null,
       {
-        "zh": "「ステップ」是脚步、阶段，不是“上面”的场所。",
-        "en": "「ステップ」 is a step; not a place to stand on."
+        "zh": "「ステップ」是舞步、步骤，也指车门的踏板或台阶，不是歌手面向观众席演唱的地方。",
+        "en": "「ステップ」 is a dance step or a stage in a process, also the step of a bus or stairs; it isn’t where a singer performs for the audience."
       },
       {
         "zh": "「スイッチ」是开关，不能站在上面挥手。",
@@ -3980,8 +3980,8 @@
     "stem": "遠くから、（　）に笛の音が聞こえてきた。",
     "options": [
       "かすか",
-      "鮮やか",
-      "明らか",
+      "速やか",
+      "大まか",
       "細か"
     ],
     "answer": 0,
@@ -3996,12 +3996,12 @@
     "wrong": [
       null,
       {
-        "zh": "「鮮やか」指色彩、手法鲜明，不修饰声音。",
-        "en": "「鮮やか」 is vivid (colours, skill), not for sounds."
+        "zh": "「速やか」是迅速、不拖延（「速やかに避難する」），形容行动，不修饰声音怎样传来。",
+        "en": "「速やか」 is prompt, without delay (「速やかに避難する」); it describes actions, not how a sound reaches you."
       },
       {
-        "zh": "「明らか」是明显、清楚，与“远处的微弱声音”相反。",
-        "en": "「明らか」 means obvious or clear, the opposite of a faint distant sound."
+        "zh": "「大まか」是大致、粗略（「大まかに説明する」），用于说明、计算等，不修饰「聞こえてくる」。",
+        "en": "「大まか」 is rough, approximate (「大まかに説明する」), for explanations or estimates; it doesn’t go with 「聞こえてくる」."
       },
       {
         "zh": "「細か」是细小、详细，不能修饰“听到”。",

@@ -78,7 +78,7 @@
     "options": ["ワイシャツ", "ワイシヤツ", "ウイシャツ", "ワイシャシ"],
     "kj": "新しいワイシャツを買いました。",
     "answer": 0,
-    "tr": { "zh": "我买了新的白衬衫。", "en": "I bought a new dress shirt." },
+    "tr": { "zh": "我买了新的西装衬衫。", "en": "I bought a new dress shirt." },
     "why": { "zh": "「わいしゃつ」写成片假名「ワイシャツ」：「シャ」是小写「ャ」，最后是「ツ」。", "en": "わいしゃつ is ワイシャツ in katakana: シャ with a small ャ, ending in ツ." },
     "wrong": [
       null,
