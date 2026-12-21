@@ -528,7 +528,7 @@ Both mean "comes right after A". If A is the single top item, that makes it seco
 | 表达 | 含义 | 区别 |
 |------|------|------|
 | に次いで | 仅次于…… / 继……之后 | 名次紧跟其后（多为第二）；书面 |
-| に続いて | 接着……之后 | 只说先后顺序，不表示排名高低 |
+| に続いて | 接着……之后 | 多说先后顺序；说排名时也有人用（「東京に続いて二番目」），「に次いで」更标准 |
 | に加えて | 加上……，还…… | 第69课第4点，表示追加，没有先后、排名 |
 | はもとより | ……自不必说 | 本课第1点，前面是"当然的"一方，不是第一名 |
 
@@ -540,7 +540,7 @@ Both mean "comes right after A". If A is the single top item, that makes it seco
 | Expression | Meaning | Difference |
 |------|------|------|
 | に次いで | next to… / following… | Ranks right after (usually second); written style |
-| に続いて | after… / following… | Only order in time, says nothing about rank |
+| に続いて | after… / following… | Mostly order in time; also heard for ranks (「東京に続いて二番目」), where 「に次いで」 is the standard choice |
 | に加えて | in addition to… | Lesson 69 point 4; adds something, no order or rank |
 | はもとより | not to mention… | Point 1 of this lesson; the first item is the obvious one, not the top rank |
 

@@ -357,7 +357,7 @@
     "stem": "兄は五年前に家を出た（　）、一度も連絡をよこさない。",
     "options": [
       "とたん",
-      "うえに",
+      "次第",
       "きり",
       "ところ"
     ],
@@ -377,8 +377,8 @@
         "en": "「たとたん」 is followed by a sudden one-off event, not an ongoing 「一度も〜ない」."
       },
       {
-        "zh": "「うえに」是“不仅……而且……”，追加同方向的事，“离家”和“不联系”之间是“自从……就没再”的关系。",
-        "en": "「うえに」 means \"on top of\"; the link here is \"since then, never\", not addition."
+        "zh": "表示“一……就马上……”的「次第」接ます形去「ます」（「家を出次第」），不接た形「出た」，后面也要接随即采取的行动。",
+        "en": "「次第」 in the sense \"as soon as\" follows the ます-stem (「家を出次第」), not the た-form 「出た」, and leads to an action taken right afterwards."
       },
       null,
       {
@@ -434,12 +434,12 @@
       "lesson74#4"
     ],
     "difficulty": 2,
-    "stem": "彼は [_] [_] [_] [★] 戻ってこない。",
+    "stem": "彼は朝 [_] [_] [★] [_] こない。",
     "options": [
-      "朝",
+      "出かけた",
+      "戻って",
       "夜になっても",
-      "きり",
-      "出かけた"
+      "きり"
     ],
     "order": [
       0,
@@ -453,8 +453,8 @@
       "en": "He went out in the morning and still hasn't come back, even though it's night."
     },
     "why": {
-      "zh": "线索：「きり」加上句尾的否定「戻ってこない」，是「た形＋きり、〜ない」（自从……就一直没……）。\n怎么排：「朝」修饰「出かけた」；「出かけた＋きり」；「夜になっても」修饰「戻ってこない」，紧挨在它前面。顺序：朝 → 出かけた → きり → 夜になっても，★ 是「夜になっても」。\n容易错：把「夜になっても」放到「きり」前面。「きり」紧跟「出かけた」，后面才是一直持续的结果。",
-      "en": "Clue: 「きり」 plus the negative 「戻ってこない」 at the end: た-form ＋ 「きり」 ＋ 「〜ない」 (did … and never since).\nOrder: 「朝」 goes with 「出かけた」; 「出かけた」 ＋ 「きり」; 「夜になっても」 describes 「戻ってこない」 and sits right before it: 朝 → 出かけた → きり → 夜になっても. The ★ is 「夜になっても」.\nTrap: Putting 「夜になっても」 before 「きり」. 「きり」 follows 「出かけた」 directly; what has lasted since comes after it."
+      "zh": "线索：「きり」加上句尾的否定「こない」，是「た形＋きり、〜ない」（自从……就一直没……）。\n怎么排：题干的「朝」是出门的时间，后面接「出かけた」；「出かけた＋きり」；「戻って」接句尾的「こない」；「夜になっても」修饰「戻ってこない」，放在它前面。顺序：出かけた → きり → 夜になっても → 戻って，★ 是「夜になっても」。\n容易错：把「夜になっても」紧接在「朝」后面。「朝」说的是什么时候出门，要先接「出かけた」。",
+      "en": "Clue: 「きり」 plus the negative 「こない」 at the end: た-form ＋ 「きり」 ＋ 「〜ない」 (did … and never since).\nOrder: 「朝」 in the stem is when he left, so 「出かけた」 follows it; 「出かけた」 ＋ 「きり」; 「戻って」 joins 「こない」 at the end; 「夜になっても」 describes 「戻ってこない」 and goes before it: 出かけた → きり → 夜になっても → 戻って. The ★ is 「夜になっても」.\nTrap: Putting 「夜になっても」 right after 「朝」. 「朝」 says when he went out, so 「出かけた」 has to come first."
     },
     "wrong": [
       null,

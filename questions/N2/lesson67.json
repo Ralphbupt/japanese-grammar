@@ -202,11 +202,11 @@
       "lesson67#2"
     ],
     "difficulty": 2,
-    "stem": "この部屋は [_] [★] [_] [_] 便利だ。",
+    "stem": "この部屋は [_] [★] [_] [_] 。",
     "options": [
       "ともかく",
       "広さは",
-      "近くて",
+      "近くて便利だ",
       "駅から"
     ],
     "order": [
@@ -221,8 +221,8 @@
       "en": "Leaving aside its size, this room is close to the station and convenient."
     },
     "why": {
-      "zh": "线索：「ともかく」前面要有「〜は」，组成「〜はともかく」，选项里带「は」的是「広さは」。\n怎么排：先拼「広さは＋ともかく」，把面积放一边；后面说优点：「駅から」接「近くて」，「近くて」用て形连到「便利だ」，说明方便的理由。顺序：広さは → ともかく → 駅から → 近くて，★ 是「ともかく」。\n容易错：把「駅から近くて」排在前面。「近くて」是「便利だ」的理由，要紧挨着「便利だ」，所以「広さはともかく」只能放在前面。",
-      "en": "Clue: 「ともかく」 needs 「〜は」 before it to make 「〜はともかく」, and the piece with 「は」 is 「広さは」.\nOrder: Build 「広さは ＋ ともかく」 first to set the size aside; then the selling point: 「駅から」 goes with 「近くて」, whose te-form links to 「便利だ」 as its reason: 広さは → ともかく → 駅から → 近くて. The ★ is 「ともかく」.\nTrap: Putting 「駅から近くて」 first. 「近くて」 gives the reason for 「便利だ」 and has to sit right before it, so 「広さはともかく」 goes in front."
+      "zh": "线索：「ともかく」前面要有「〜は」，组成「〜はともかく」，选项里带「は」的是「広さは」。\n怎么排：先拼「広さは＋ともかく」，把面积放一边；后面说优点：「駅から」接「近くて便利だ」，作谓语放在句尾。顺序：広さは → ともかく → 駅から → 近くて便利だ，★ 是「ともかく」。\n容易错：把「駅から」排在最前面。「駅から」说的是离哪儿近，要紧挨着「近くて便利だ」，中间不插「広さはともかく」。",
+      "en": "Clue: 「ともかく」 needs 「〜は」 before it to make 「〜はともかく」, and the piece with 「は」 is 「広さは」.\nOrder: Build 「広さは ＋ ともかく」 first to set the size aside; then the selling point: 「駅から」 goes with 「近くて便利だ」, the predicate, which ends the sentence: 広さは → ともかく → 駅から → 近くて便利だ. The ★ is 「ともかく」.\nTrap: Putting 「駅から」 first. It says what the room is close to, so it sits right before 「近くて便利だ」, without 「広さはともかく」 in between."
     },
     "wrong": [
       null,
@@ -318,11 +318,11 @@
       "lesson67#3"
     ],
     "difficulty": 2,
-    "stem": "新しい法案を [_] [_] [_] [★] 分かれている。",
+    "stem": "新しい法案を [_] [_] [★] [_] いる。",
     "options": [
+      "分かれて",
       "意見が",
-      "野党の",
-      "与党と",
+      "与党と野党の",
       "めぐって"
     ],
     "order": [
@@ -337,8 +337,8 @@
       "en": "The ruling and opposition parties are divided over the new bill."
     },
     "why": {
-      "zh": "线索：「法案を」后面只有「めぐって」能接，组成「〜をめぐって」；句尾「分かれている」正是它常带的“意见分歧”。\n怎么排：「を＋めぐって」先连上；后面是对立的双方：「与党と野党の」一起修饰「意見が」，「意見が」再作「分かれている」的主语。顺序：めぐって → 与党と → 野党の → 意見が，★ 是「意見が」。\n容易错：把「野党の」放到「与党と」前面。「AとBの意見」里「と」连接两个名词，「の」要放在后一个名词后面，再接「意見」。",
-      "en": "Clue: Only 「めぐって」 can follow 「法案を」, giving 「〜をめぐって」; the ending 「分かれている」 is the kind of disagreement it usually introduces.\nOrder: Join 「を ＋ めぐって」 first; then the two sides: 「与党と野党の」 together modify 「意見が」, the subject of 「分かれている」: めぐって → 与党と → 野党の → 意見が. The ★ is 「意見が」.\nTrap: Putting 「野党の」 before 「与党と」. In 「A と B の意見」, 「と」 joins the two nouns and 「の」 comes after the second one, right before 「意見」."
+      "zh": "线索：「法案を」后面只有「めぐって」能接，组成「〜をめぐって」；「意見が」「分かれて」正是它常带的“意见分歧”。\n怎么排：「を＋めぐって」先连上；「与党と野党の」修饰「意見が」，「意見が」再作「分かれて」的主语；「分かれて」紧贴句尾的「いる」，组成「分かれている」。顺序：めぐって → 与党と野党の → 意見が → 分かれて，★ 是「意見が」。\n容易错：把「与党と野党の」直接接在「法案を」后面。「法案を」要先接「めぐって」；「〜の」后面必须接名词，这里只能接「意見」。",
+      "en": "Clue: Only 「めぐって」 can follow 「法案を」, giving 「〜をめぐって」; 「意見が」 and 「分かれて」 are the kind of disagreement it usually introduces.\nOrder: Join 「を ＋ めぐって」 first; 「与党と野党の」 modifies 「意見が」, the subject of 「分かれて」, which sits right before 「いる」 to make 「分かれている」: めぐって → 与党と野党の → 意見が → 分かれて. The ★ is 「意見が」.\nTrap: Putting 「与党と野党の」 straight after 「法案を」. 「法案を」 has to be followed by 「めぐって」, and a phrase ending in 「の」 needs a noun after it, here 「意見」."
     },
     "wrong": [
       null,
@@ -1133,17 +1133,18 @@
   },
   {
     "id": "n2-l67-030",
+    "rev": 2,
     "type": "narabe",
     "refs": [
       "lesson67#9"
     ],
     "difficulty": 2,
-    "stem": "大学院では、田中教授の [_] [_] [★] [_] 。",
+    "stem": "大学院では、 [_] [_] [★] [_] 。",
     "options": [
-      "続けた",
-      "もとで",
+      "研究を続けた",
       "指導の",
-      "研究を"
+      "田中教授の",
+      "もとで"
     ],
     "order": [
       2,
@@ -1157,8 +1158,8 @@
       "en": "In graduate school, I carried on my research under Professor Tanaka's guidance."
     },
     "why": {
-      "zh": "线索：「もとで」前面要「名词＋の」，选项中「指導の」正好接上，组成「〜の指導のもとで」。\n怎么排：「田中教授の」修饰「指導」，「指導の＋もとで」先连好；后面是在这种指导下做的事：「研究を＋続けた」，动词「続けた」放在句尾。顺序：指導の → もとで → 研究を → 続けた，★ 是「研究を」。\n容易错：把「研究を」放在「もとで」前面。「指導の」的「の」后面要接「もとで」，中间不能插别的词。",
-      "en": "Clue: 「もとで」 needs 「noun ＋ の」 before it, and 「指導の」 fits, giving 「〜の指導のもとで」.\nOrder: 「田中教授の」 modifies 「指導」, so join 「指導の ＋ もとで」 first; then what was done under that guidance: 「研究を ＋ 続けた」, with the verb last: 指導の → もとで → 研究を → 続けた. The ★ is 「研究を」.\nTrap: Putting 「研究を」 before 「もとで」. The 「の」 of 「指導の」 must be followed by 「もとで」, with nothing in between."
+      "zh": "线索：「もとで」前面要「名词＋の」，选项中「指導の」正好接上，组成「〜の指導のもとで」。\n怎么排：「田中教授の」修饰「指導」，说明是谁的指导；「指導の＋もとで」连好；后面是在这种指导下做的事「研究を続けた」，放在句尾。顺序：田中教授の → 指導の → もとで → 研究を続けた，★ 是「もとで」。\n容易错：把「研究を続けた」放到前面。它是整句的谓语，要放在最后。",
+      "en": "Clue: 「もとで」 needs 「noun ＋ の」 before it, and 「指導の」 fits, giving 「〜の指導のもとで」.\nOrder: 「田中教授の」 modifies 「指導」 and says whose guidance it is; join 「指導の ＋ もとで」; then comes what was done under that guidance, 「研究を続けた」, at the end: 田中教授の → 指導の → もとで → 研究を続けた. The ★ is 「もとで」.\nTrap: Putting 「研究を続けた」 earlier. It is the predicate of the whole sentence, so it goes last."
     },
     "wrong": [
       null,
@@ -1234,8 +1235,8 @@
     "wrong": [
       null,
       {
-        "zh": "「〜にしたら」是“站在……的立场”，前面只接人，「字」「作り方」不是人。",
-        "en": "「〜にしたら」 (from …'s point of view) takes a person; 「字」 and 「作り方」 aren't people."
+        "zh": "「〜にしたら」是“站在……的立场”，前面接人或团体，「字」「作り方」不是人。",
+        "en": "「〜にしたら」 (from …'s point of view) takes a person or group; 「字」 and 「作り方」 are neither."
       },
       {
         "zh": "「〜としては」是“作为……（的身份、立场）”，不表示判断的依据。",

@@ -197,17 +197,18 @@
   },
   {
     "id": "n2-l73-006",
+    "rev": 2,
     "type": "narabe",
     "refs": [
       "lesson73#2"
     ],
     "difficulty": 2,
-    "stem": "毎日できるだけ節約している。それなのに、[★] [_] [_] [_] ばかりだ。",
+    "stem": "毎日できるだけ節約している。それなのに、貯金は [★] [_] [_] [_] だ。",
     "options": [
+      "ばかり",
       "減る",
       "どころか",
-      "増える",
-      "貯金は"
+      "増える"
     ],
     "order": [
       3,
@@ -221,8 +222,8 @@
       "en": "I save as much as I can every day. And yet, far from growing, my savings just keep shrinking."
     },
     "why": {
-      "zh": "线索：「どころか」→「AどころかB」（别说A，反而B）；句尾「ばかりだ」接动词辞书形，表示一直朝坏的方向变。\n怎么排：主语「貯金は」放最前；「増える＋どころか」是落空的期望；「減る＋ばかりだ」是实际情况。顺序：貯金は → 増える → どころか → 減る，★ 是「貯金は」。\n容易错：把「増える」「減る」对调。「どころか」前面放预期（节约了，应该增加），后面放相反的现实。",
-      "en": "Clue: 「どころか」 → 「A どころか B」 (far from A, B), and 「ばかりだ」 at the end takes a dictionary-form verb: a steady change for the worse.\nOrder: The subject 「貯金は」 comes first; 「増える」 ＋ 「どころか」 is the dashed hope; 「減る」 ＋ 「ばかりだ」 is what's really happening: 貯金は → 増える → どころか → 減る. The ★ is 「貯金は」.\nTrap: Swapping 「増える」 and 「減る」. Before 「どころか」 goes the expectation (saving should make it grow), after it the opposite reality."
+      "zh": "线索：「どころか」→「AどころかB」（别说A，反而B）；「ばかり」和句尾的「だ」组成「ばかりだ」，前接动词辞书形，表示一直朝坏的方向变。\n怎么排：主语「貯金は」已经给出；「増える＋どころか」是落空的期望；「減る＋ばかり（だ）」是实际情况。顺序：増える → どころか → 減る → ばかり，★ 是「増える」。\n容易错：把「増える」「減る」对调。「どころか」前面放预期（节约了，应该增加），后面放相反的现实；对调后和「それなのに」也接不上。",
+      "en": "Clue: 「どころか」 → 「A どころか B」 (far from A, B), and 「ばかり」 joins the final 「だ」 as 「ばかりだ」, which takes a dictionary-form verb: a steady change for the worse.\nOrder: The subject 「貯金は」 is already given; 「増える」 ＋ 「どころか」 is the dashed hope; 「減る」 ＋ 「ばかり（だ）」 is what's really happening: 増える → どころか → 減る → ばかり. The ★ is 「増える」.\nTrap: Swapping 「増える」 and 「減る」. Before 「どころか」 goes the expectation (saving should make it grow), after it the opposite reality; swapped, the sentence no longer follows from 「それなのに」."
     },
     "wrong": [
       null,
@@ -569,8 +570,8 @@
       "en": "The CPU — that is, the central processing unit — is the part that acts as the computer's brain."
     },
     "why": {
-      "zh": "线索：「CPU、」后面是逗号，选项里有「すなわち」：用「A、すなわちB」给出同一个东西的另一个名称。\n怎么排：「すなわち＋中央処理装置は」紧接「CPU、」，给出正式名称并作主语；「コンピューターの＋頭脳にあたる」（相当于电脑的大脑）修饰句尾的「部分」。顺序：すなわち → 中央処理装置は → コンピューターの → 頭脳にあたる，★ 是「頭脳にあたる」。\n容易错：把「コンピューターの」放在「すなわち」后面。「すなわち」后面要接和「CPU」对等的名称。",
-      "en": "Clue: 「CPU、」 ends in a comma and 「すなわち」 is among the pieces: 「A、すなわち B」 gives another name for the same thing.\nOrder: 「すなわち」 ＋ 「中央処理装置は」 follows 「CPU、」 directly, giving the full name as the subject; 「コンピューターの」 ＋ 「頭脳にあたる」 (corresponds to the computer's brain) describes the final 「部分」: すなわち → 中央処理装置は → コンピューターの → 頭脳にあたる. The ★ is 「頭脳にあたる」.\nTrap: Putting 「コンピューターの」 right after 「すなわち」. What follows 「すなわち」 must be a name equal to 「CPU」."
+      "zh": "线索：「CPU、」后面是逗号，选项里有「すなわち」：用「A、すなわちB」给出同一个东西的另一个名称。\n怎么排：「すなわち＋中央処理装置は」紧接「CPU、」，给出正式名称并作主语；「コンピューターの＋頭脳にあたる」（相当于电脑的大脑）修饰句尾的「部分」。顺序：すなわち → 中央処理装置は → コンピューターの → 頭脳にあたる，★ 是「頭脳にあたる」。\n容易错：把「コンピューターの」放在「すなわち」后面。那样勉强读得通，但「頭脳にあたる」就没说是谁的头脑了；「コンピューターの頭脳にあたる」连在一起意思才完整（★ 的位置不变）。",
+      "en": "Clue: 「CPU、」 ends in a comma and 「すなわち」 is among the pieces: 「A、すなわち B」 gives another name for the same thing.\nOrder: 「すなわち」 ＋ 「中央処理装置は」 follows 「CPU、」 directly, giving the full name as the subject; 「コンピューターの」 ＋ 「頭脳にあたる」 (corresponds to the computer's brain) describes the final 「部分」: すなわち → 中央処理装置は → コンピューターの → 頭脳にあたる. The ★ is 「頭脳にあたる」.\nTrap: Putting 「コンピューターの」 right after 「すなわち」. That can just about be read, but then 「頭脳にあたる」 doesn't say whose brain; 「コンピューターの頭脳にあたる」 belongs together (the ★ stays the same either way)."
     },
     "wrong": [
       null,

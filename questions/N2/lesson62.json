@@ -439,7 +439,7 @@
       "lesson62#3"
     ],
     "difficulty": 3,
-    "stem": "彼女は [_] [★] [_] [_]、まさに理想の上司だ。",
+    "stem": "彼女は [_] [★] [_] [_]、部下の誰からも信頼されている。",
     "options": [
       "人柄も",
       "よく",
@@ -452,14 +452,14 @@
       0,
       1
     ],
-    "full": "彼女は仕事もできれば人柄もよく、まさに理想の上司だ。",
+    "full": "彼女は仕事もできれば人柄もよく、部下の誰からも信頼されている。",
     "tr": {
-      "zh": "她既能干，人品又好，简直是理想的上司。",
-      "en": "She's both capable and a good person — truly the ideal boss."
+      "zh": "她既能干，人品又好，下属个个都信赖她。",
+      "en": "She's both capable and a good person, and everyone who works under her trusts her."
     },
     "why": {
-      "zh": "线索：有「仕事も」「人柄も」两个「も」，还有「ば」形「できれば」，是「AもXば、BもY」（既……又……）。\n怎么排：「仕事も＋できれば」是第一项，「人柄も＋よく」是第二项，「よく」用来连到后面的「まさに理想の上司だ」。顺序：仕事も → できれば → 人柄も → よく，★ 是「できれば」。\n容易错：把「よく」当副词“很”，放在「できれば」前面。这里的「よく」是「よい」的连接形，是「人柄も」的谓语。",
-      "en": "Clue: Two 「も」 (「仕事も」, 「人柄も」) plus the ば-form 「できれば」 make 「A も X ば、B も Y」 (both… and…).\nOrder: 「仕事も ＋ できれば」 is the first item and 「人柄も ＋ よく」 the second; 「よく」 links on to 「まさに理想の上司だ」: 仕事も → できれば → 人柄も → よく. The ★ is 「できれば」.\nTrap: Taking 「よく」 as the adverb \"well\" and putting it before 「できれば」. Here 「よく」 is the linking form of 「よい」, the predicate of 「人柄も」."
+      "zh": "线索：有「仕事も」「人柄も」两个「も」，还有「ば」形「できれば」，是「AもXば、BもY」（既……又……）。\n怎么排：「仕事も＋できれば」是第一项，「人柄も＋よく」是第二项，「よく」用来连到后面的「部下の誰からも信頼されている」。顺序：仕事も → できれば → 人柄も → よく，★ 是「できれば」。\n容易错：把「よく」当副词“很”，放在「できれば」前面。这里的「よく」是「よい」的连接形，是「人柄も」的谓语。也不能排成「人柄もよく仕事もできれば」：「できれば」放在逗号前就成了条件“如果能干”，和后面已是事实的「信頼されている」接不上。",
+      "en": "Clue: Two 「も」 (「仕事も」, 「人柄も」) plus the ば-form 「できれば」 make 「A も X ば、B も Y」 (both… and…).\nOrder: 「仕事も ＋ できれば」 is the first item and 「人柄も ＋ よく」 the second; 「よく」 links on to 「部下の誰からも信頼されている」: 仕事も → できれば → 人柄も → よく. The ★ is 「できれば」.\nTrap: Taking 「よく」 as the adverb \"well\" and putting it before 「できれば」. Here 「よく」 is the linking form of 「よい」, the predicate of 「人柄も」. Nor does 「人柄もよく仕事もできれば」 work: right before the comma, 「できれば」 becomes a condition (\"if she's capable\"), which doesn't fit the established fact 「信頼されている」."
     },
     "wrong": [
       null,
@@ -755,7 +755,7 @@
     "options": [
       "に先立って",
       "をめぐって",
-      "に続いて",
+      "に対して",
       "に次いで"
     ],
     "answer": 3,
@@ -765,8 +765,8 @@
       "en": "This summer's average temperature was the second highest on record, after last year, the hottest ever."
     },
     "why": {
-      "zh": "线索：去年是「最も暑かった」（第一），今年是「二番目の高さ」。\n规则：「AはBに次いで二番目」＝A仅次于B，排第二。\n辨析：「に続いて」只表示时间上接着发生（继……之后也……），不表示排名；说“继去年之后”，会变成今年也和去年一样，和“第一、第二”的排名对不上。",
-      "en": "Clue: Last year was 「最も暑かった」 (first) and this year is 「二番目の高さ」.\nRule: 「AはBに次いで二番目」 = A comes second, after B.\nContrast: 「に続いて」 only means \"following on from\" in time and says nothing about rank; \"following last year\" would suggest this year was the same as last year, not ranked below it."
+      "zh": "线索：去年是「最も暑かった」（第一），今年是「二番目の高さ」。\n规则：「AはBに次いで二番目」＝A仅次于B，排第二。\n辨析：「に対して」是“对……”或“与……相对”，用来指对象或作对比；「に次いで」才表示紧排在后面，所以能和「二番目」连用。",
+      "en": "Clue: Last year was 「最も暑かった」 (first) and this year is 「二番目の高さ」.\nRule: 「AはBに次いで二番目」 = A comes second, after B.\nContrast: 「に対して」 means \"towards\" or \"in contrast to\", marking a target or a contrast; 「に次いで」 is the one that means coming right behind, so it goes with 「二番目」."
     },
     "wrong": [
       {
@@ -778,8 +778,8 @@
         "en": "「をめぐって」 (over / surrounding) needs a dispute or debate after it."
       },
       {
-        "zh": "「に続いて」只表示时间上的先后（接着……），不表示“第一、第二”的排名。",
-        "en": "「に続いて」 only shows order in time (following…), not first and second place."
+        "zh": "「に対して」是“对……／与……相对”，表示对象或对比，不能说明排在第几，和「二番目の高さ」接不上。",
+        "en": "「に対して」 (towards / in contrast to) marks a target or a contrast; it can't say where something ranks, so it doesn't fit 「二番目の高さ」."
       },
       null
     ]

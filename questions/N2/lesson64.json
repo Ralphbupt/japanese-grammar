@@ -712,7 +712,7 @@
       "持ち出せるはずがない",
       "持ち出さないはずがない",
       "持ち出すよりほかない",
-      "持ち出すわけにはいかない"
+      "持ち出すに相違ない"
     ],
     "answer": 0,
     "full": "この書類は昨日、私が自分の手で金庫に入れて鍵をかけたのだから、ほかの社員が勝手に持ち出せるはずがない。",
@@ -735,8 +735,8 @@
         "en": "「〜よりほかない」 (no choice but to) makes no sense: locking it doesn't force anyone to take it out."
       },
       {
-        "zh": "「〜わけにはいかない」说的是说话人自己出于情理不能做，不用于推断别人做不做得到。",
-        "en": "「〜わけにはいかない」 is about what the speaker can't do for social reasons, not a deduction about whether others could."
+        "zh": "「〜に相違ない」是“一定……”，说“别人一定会擅自拿出去”，和亲手锁进保险柜这一根据矛盾。",
+        "en": "「〜に相違ない」 (undoubtedly) would say others are sure to take it out, which contradicts the document being locked in the safe."
       }
     ]
   }

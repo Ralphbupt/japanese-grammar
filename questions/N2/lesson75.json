@@ -11,7 +11,7 @@
     "options": [
       "ところで",
       "ものの",
-      "からといって",
+      "ばかりに",
       "とはいえ"
     ],
     "answer": 0,
@@ -31,8 +31,8 @@
         "en": "「ものの」 concedes a real fact (\"although I ran…\") and can't pair with the hypothetical 「たとえ」."
       },
       {
-        "zh": "「からといって」是“不能因为……就……”，后面一般接否定的判断或劝告，和「たとえ」的假设不搭。",
-        "en": "「からといって」 (\"just because…\") leads to a rejected conclusion and doesn't pair with 「たとえ」."
+        "zh": "「たばかりに」是“就因为……（结果很糟）”，说的是已经发生的事造成的坏结果，不能和表示假设的「たとえ」一起用。",
+        "en": "「たばかりに」 (\"just because I did…\") blames a bad result on something that really happened; it can't pair with the hypothetical 「たとえ」."
       },
       {
         "zh": "「とはいえ」接已承认的事实（“虽说……”），不表示假设，也不和「たとえ」呼应。",
@@ -404,7 +404,7 @@
     "difficulty": 2,
     "stem": "兄が社交的なの（　）、弟は人見知りでおとなしい。",
     "options": [
-      "に反して",
+      "に応じて",
       "に対して",
       "にしては",
       "をよそに"
@@ -421,8 +421,8 @@
     },
     "wrong": [
       {
-        "zh": "「に反して」接预想、期待、规则等，不用来对比两个人的性格。",
-        "en": "「に反して」 follows expectations or rules, not a comparison of two people's personalities."
+        "zh": "「に応じて」是“根据……（而相应变化）”，弟弟的性格不是根据哥哥来调整的，不能用来对比两个人。",
+        "en": "「に応じて」 means \"in accordance with, depending on\"; the younger brother's personality isn't adjusted to the older one's, so it can't contrast the two."
       },
       null,
       {
@@ -1278,7 +1278,7 @@
     "difficulty": 2,
     "stem": "海外に長く住んでいるからといって、誰でもその国の言葉が（　）。結局は本人の努力次第だ。",
     "options": [
-      "話せるようになるわけがない",
+      "話せるようになりかねない",
       "話せるようになるに決まっている",
       "話せるようになるほかはない",
       "話せるようになるわけではない"
@@ -1295,8 +1295,8 @@
     },
     "wrong": [
       {
-        "zh": "「わけがない」是“绝不可能”；后一句说“看本人努力”，也就是有人能学会，不是完全不可能。",
-        "en": "「わけがない」 means \"there's no way\"; the next sentence says it depends on effort, so some people do learn it."
+        "zh": "「かねない」是“说不定会（出现坏结果）”，学会语言不是坏结果；而且「からといって」后面要接否定的判断，「かねない」表示的是“有可能”。",
+        "en": "「かねない」 means \"might well (end badly)\", but learning a language isn't a bad outcome; and 「からといって」 needs a negative judgement after it, while 「かねない」 says something may happen."
       },
       {
         "zh": "「に決まっている」是“肯定会……”，和「からといって」（不能因此就说……）的方向相反。",

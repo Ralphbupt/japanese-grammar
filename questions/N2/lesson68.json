@@ -339,8 +339,8 @@
       "en": "This plan can't move forward until the budget is decided."
     },
     "why": {
-      "zh": "线索：「ことには」前面要接ない形，选项中「決まらない」正好是ない形，组成「〜ないことには」。\n怎么排：「決まらない＋ことには」先连好，它的主语「予算が」放在前面；「ないことには」后面接否定结果「進められない」，放句尾。顺序：予算が → 決まらない → ことには → 進められない，★ 是「決まらない」。\n容易错：两个否定「決まらない」「進められない」放反。前提（预算定不下来）接「ことには」，结果（没法推进）放最后。",
-      "en": "Clue: 「ことには」 needs a nai-form before it, and 「決まらない」 is one, giving 「〜ないことには」.\nOrder: Join 「決まらない ＋ ことには」 first, with its subject 「予算が」 before it; 「ないことには」 is followed by the negative result 「進められない」 at the end: 予算が → 決まらない → ことには → 進められない. The ★ is 「決まらない」.\nTrap: Swapping the two negatives 「決まらない」 and 「進められない」. The precondition (the budget not being set) takes 「ことには」; the result (can't proceed) comes last."
+      "zh": "线索：「ことには」前面要接ない形，选项中「決まらない」正好是ない形，组成「〜ないことには」。\n怎么排：「決まらない＋ことには」先连好，它的主语「予算が」放在前面；「ないことには」后面接否定结果「進められない」，放句尾。顺序：予算が → 決まらない → ことには → 進められない，★ 是「決まらない」。\n容易错：两个否定「決まらない」「進められない」放反。前提（预算定不下来）接「ことには」，结果（没法推进）放最后。「予算が」也不能放到「進められない」前面：推进的是「計画」，不说「予算を進める」。",
+      "en": "Clue: 「ことには」 needs a nai-form before it, and 「決まらない」 is one, giving 「〜ないことには」.\nOrder: Join 「決まらない ＋ ことには」 first, with its subject 「予算が」 before it; 「ないことには」 is followed by the negative result 「進められない」 at the end: 予算が → 決まらない → ことには → 進められない. The ★ is 「決まらない」.\nTrap: Swapping the two negatives 「決まらない」 and 「進められない」. The precondition (the budget not being set) takes 「ことには」; the result (can't proceed) comes last. Nor can 「予算が」 go right before 「進められない」: what moves forward is the 「計画」; 「予算を進める」 isn't a natural phrase."
     },
     "wrong": [
       null,
@@ -359,7 +359,7 @@
     "stem": "この部屋には、受付で手続きを済ませて（　）入れません。",
     "options": [
       "からこそ",
-      "からも",
+      "からには",
       "からなら",
       "からでないと"
     ],
@@ -379,8 +379,8 @@
         "en": "「てからこそ」 (\"precisely after ~\") doesn't lead to \"can't enter\"."
       },
       {
-        "zh": "「てからも」是“……之后也”，“办完手续之后也不能进”和规定的意思不符。",
-        "en": "「てからも」 means 'even after'; 'can't enter even after checking in' isn't the rule."
+        "zh": "「からには」是“既然……就……”，接普通形（「済ませたからには」），不接て形，后面也应是决心或义务。",
+        "en": "「からには」 (now that…) follows the plain form (「済ませたからには」), not the te-form, and leads to a resolve or duty."
       },
       {
         "zh": "「てからなら」是“……之后的话就（可以）”，后面要接肯定「入れます」，这里是「入れません」。",

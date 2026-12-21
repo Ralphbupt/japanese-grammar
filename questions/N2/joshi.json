@@ -655,13 +655,13 @@
     "rev": 1,
     "type": "joshi",
     "difficulty": 2,
-    "stem": "この大学には、国内だけでなく海外（　）多くの留学生が集まってくる。",
+    "stem": "この大学には、国内だけでなく海外（　）多くの学生が集まってくる。",
     "options": ["からも", "にも", "とも", "でも"],
     "answer": 0,
-    "full": "この大学には、国内だけでなく海外からも多くの留学生が集まってくる。",
+    "full": "この大学には、国内だけでなく海外からも多くの学生が集まってくる。",
     "tr": {
-      "zh": "这所大学不仅有来自国内的学生，也有很多来自海外的留学生。",
-      "en": "Students gather at this university not only from within the country but from abroad as well."
+      "zh": "不仅是国内，还有很多学生从海外来到这所大学。",
+      "en": "Many students come to this university, not only from within the country but from abroad as well."
     },
     "why": {
       "zh": "线索：目的地已是「この大学には」，动词「集まってくる」表示从别处聚到这里。\n规则：出发点用「から」，加“也”就是「からも」。\n辨析：「海外でも」「海外にも」会把海外当成发生的场所或目的地，和“聚到这所大学”矛盾。",

@@ -292,8 +292,8 @@
       "en": "When you're not feeling well, it's best not to push yourself."
     },
     "why": {
-      "zh": "线索：「体調が悪いときは」＋「無理をしない」，是在给身体不舒服的人出主意。\n规则：「に限る」除了接辞书形，也可以接ない形（「しない」「行かない」）：「無理をしないに限る」＝还是别勉强最好。\n容易错：以为「に限る」前面不能接否定，于是改选另外两个带「しない」的选项。",
-      "en": "Clue: 「体調が悪いときは」 ＋ 「無理をしない」: the sentence is advice for someone feeling unwell.\nRule: Besides the dictionary form, 「に限る」 also follows the ない-form (「しない」, 「行かない」): 「無理をしないに限る」 = it's best not to push yourself.\nTrap: Assuming a negative can't come before 「に限る」 and switching to one of the other two options with 「しない」."
+      "zh": "线索：「体調が悪いときは」＋「無理をしない」，是在给身体不舒服的人出主意。\n规则：「に限る」除了接辞书形，也可以接ない形（「しない」「行かない」）：「無理をしないに限る」＝还是别勉强最好。\n容易错：以为「に限る」前面不能接否定，于是改选常跟在「しない」后面的「わけにはいかない」「ことはない」。",
+      "en": "Clue: 「体調が悪いときは」 ＋ 「無理をしない」: the sentence is advice for someone feeling unwell.\nRule: Besides the dictionary form, 「に限る」 also follows the ない-form (「しない」, 「行かない」): 「無理をしないに限る」 = it's best not to push yourself.\nTrap: Assuming a negative can't come before 「に限る」 and switching to 「わけにはいかない」 or 「ことはない」, which often follow 「しない」."
     },
     "wrong": [
       {
@@ -408,8 +408,8 @@
       "en": "Not caring that their clothes are getting dirty, the children are playing and getting covered in mud."
     },
     "why": {
-      "zh": "线索：空格前是动词「汚れる」，不是名词；后面孩子们照样满身泥地玩，是不在乎衣服脏。\n规则：「もかまわず」直接接名词；接动词时要先加「の」变成名词：动词辞书形（「汚れる」「濡れる」）＋「のもかまわず」。\n容易错：记住「人目もかまわず」就以为「もかまわず」都能直接接。「人目」是名词；动词要先加「の」：「汚れるのもかまわず」。「にもかまわず」是和「にもかかわらず」记混了。",
-      "en": "Clue: The word before the blank is the verb 「汚れる」, not a noun; the children play in the mud regardless, not caring about dirty clothes.\nRule: 「もかまわず」 attaches straight to a noun; after a verb, add 「の」 first to turn it into one: dictionary-form verb (「汚れる」, 「濡れる」) ＋ 「のもかまわず」.\nTrap: Remembering 「人目もかまわず」 and attaching 「もかまわず」 to anything. 「人目」 is a noun; a verb needs 「の」 first: 「汚れるのもかまわず」. 「にもかまわず」 is a mix-up with 「にもかかわらず」."
+      "zh": "线索：空格前是动词「汚れる」，不是名词；后面孩子们照样满身泥地玩，是不在乎衣服脏。\n规则：「もかまわず」直接接名词；接动词时要先加「の」变成名词：动词辞书形（「汚れる」「濡れる」）＋「のもかまわず」。\n容易错：记住「人目もかまわず」就以为「もかまわず」都能直接接。「人目」是名词；动词要先加「の」：「汚れるのもかまわず」。「にもかまわず」同样不能直接接在动词后面；也别和「にもかかわらず」（尽管）记混。",
+      "en": "Clue: The word before the blank is the verb 「汚れる」, not a noun; the children play in the mud regardless, not caring about dirty clothes.\nRule: 「もかまわず」 attaches straight to a noun; after a verb, add 「の」 first to turn it into one: dictionary-form verb (「汚れる」, 「濡れる」) ＋ 「のもかまわず」.\nTrap: Remembering 「人目もかまわず」 and attaching 「もかまわず」 to anything. 「人目」 is a noun; a verb needs 「の」 first: 「汚れるのもかまわず」. 「にもかまわず」 can't go straight after a verb either; and don't confuse it with 「にもかかわらず」 (despite)."
     },
     "wrong": [
       {
@@ -422,8 +422,8 @@
       },
       null,
       {
-        "zh": "没有「にもかまわず」这种说法，是和「にもかかわらず」记混了；正确形式是「（の）もかまわず」。",
-        "en": "「にもかまわず」 isn't a form; it's a mix-up with 「にもかかわらず」. The form is 「（の）もかまわず」."
+        "zh": "「汚れる」是动词，现代日语里后面也要先加「の」，不能直接接「にもかまわず」；这个句型的标准形式是「（の）もかまわず」。别和「にもかかわらず」（尽管）记混。",
+        "en": "「汚れる」 is a verb, so in modern Japanese it needs 「の」 first and can't take 「にもかまわず」 directly; the standard form of the pattern is 「（の）もかまわず」. Don't confuse it with 「にもかかわらず」 (despite)."
       }
     ]
   },
@@ -726,8 +726,8 @@
     },
     "wrong": [
       {
-        "zh": "「〜てはいられない」是“不能再……下去”，接动词て形，“对策ではいられない”不成立。",
-        "en": "「〜てはいられない」 (can't keep…) follows a verb's te-form; 「対策ではいられない」 doesn't work."
+        "zh": "「〜ではいられない」是“不能一直是……（的状态）”（「子どものままではいられない」），多用于人；“降价不能一直是对策”意思不通。",
+        "en": "「〜ではいられない」 means \"can't go on being…\" (「子どものままではいられない」) and is mostly said of people; \"the price cut can't go on being a measure\" makes no sense here."
       },
       {
         "zh": "「でならない」表示感情强烈（「残念でならない」），前面要接感情词，不接「対策」。",

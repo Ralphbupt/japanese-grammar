@@ -319,10 +319,10 @@
       "lesson71#3"
     ],
     "difficulty": 2,
-    "stem": "彼は [_] [_] [★] [_] 自己破産してしまった。",
+    "stem": "彼はギャンブルにはまって、[_] [_] [★] [_] 自己破産してしまった。",
     "options": [
       "重ねた",
-      "ギャンブルにはまって",
+      "多額の",
       "あげく",
       "借金を"
     ],
@@ -332,14 +332,14 @@
       0,
       2
     ],
-    "full": "彼はギャンブルにはまって借金を重ねたあげく自己破産してしまった。",
+    "full": "彼はギャンブルにはまって、多額の借金を重ねたあげく自己破産してしまった。",
     "tr": {
-      "zh": "他沉迷赌博，欠债越来越多，最后宣告了个人破产。",
-      "en": "He got hooked on gambling, ran up debt after debt, and ended up declaring bankruptcy."
+      "zh": "他沉迷赌博，欠下一笔又一笔巨债，最后宣告了个人破产。",
+      "en": "He got hooked on gambling, ran up one huge debt after another, and ended up declaring bankruptcy."
     },
     "why": {
-      "zh": "线索：「あげく」前要动词た形，「重ねた」正是た形；「借金を」是它的宾语。句末「自己破産してしまった」是坏结局。\n怎么排：起因「ギャンブルにはまって」在最前；「借金を＋重ねた」接「あげく」，再接结局。顺序：ギャンブルにはまって → 借金を → 重ねた → あげく，★ 是「重ねた」。\n容易错：把「ギャンブルにはまって」放到「あげく」前面。て形不能接「あげく」，要「重ねた」这样的た形。",
-      "en": "Clue: 「あげく」 needs a ta-form before it, which 「重ねた」 is, with 「借金を」 as its object; 「自己破産してしまった」 is the bad ending.\nOrder: The trigger 「ギャンブルにはまって」 comes first; 「借金を ＋ 重ねた」 takes 「あげく」, then the outcome: ギャンブルにはまって → 借金を → 重ねた → あげく. The ★ is 「重ねた」.\nTrap: Putting 「ギャンブルにはまって」 right before 「あげく」. A te-form can't take 「あげく」; it needs a ta-form like 「重ねた」."
+      "zh": "线索：「あげく」前要动词た形，「重ねた」正是た形；「借金を」是它的宾语。句末「自己破産してしまった」是坏结局。\n怎么排：「多額の」修饰名词「借金」；「借金を＋重ねた」接「あげく」，再接结局。顺序：多額の → 借金を → 重ねた → あげく，★ 是「重ねた」。\n容易错：把「あげく」放到「重ねた」前面。「あげく」要接在た形「重ねた」后面，先说折腾的过程，再说结局。",
+      "en": "Clue: 「あげく」 needs a ta-form before it, which 「重ねた」 is, with 「借金を」 as its object; 「自己破産してしまった」 is the bad ending.\nOrder: 「多額の」 modifies the noun 「借金」; 「借金を ＋ 重ねた」 takes 「あげく」, then the outcome: 多額の → 借金を → 重ねた → あげく. The ★ is 「重ねた」.\nTrap: Putting 「あげく」 before 「重ねた」. 「あげく」 follows the ta-form 「重ねた」: first the long process, then how it ended."
     },
     "wrong": [
       null,
