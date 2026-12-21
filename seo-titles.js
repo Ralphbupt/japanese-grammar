@@ -508,10 +508,10 @@ module.exports = {
     level: "JLPT",
   },
   "jlpt-past-papers": {
-    en: "JLPT Past Papers (N5–N1): Free Official PDFs & Audio",
-    zh: "JLPT 真题下载（過去問）— N5–N1 官方免费试题、答案和听力",
-    desc: "Download free official JLPT past-test sample sets for N5–N1 from jlpt.jp (real questions since 2010), with answers, scripts, audio and direct links.",
-    descZh: "JLPT 真题去哪下载：jlpt.jp 免费公开的官方题集（选自 2010 年后的真实考试），N5–N1 每级两套完整试题，附答案、录音稿和听力音频的直接链接，以及怎么用。",
+    en: "JLPT Past Papers & Free Online Mock Tests (N5–N1) — Official PDFs & Audio",
+    zh: "JLPT 真题与在线模拟（N5–N1）— 官方免费样题、历年高频语法与计时模拟卷",
+    desc: "Free official JLPT past-test sample sets (N5–N1, real questions since 2010) from jlpt.jp with answers and audio — plus free timed online mock tests with listening and instant score estimates.",
+    descZh: "JLPT 官方不公开历年全卷：本页整理 jlpt.jp 免费官方样题（选自 2010 年后真实考试）的直链、答案和听力，并提供 N5–N1 免费在线计时模拟卷（含听力与自动估分）及历年高频真题语法。",
     level: "JLPT",
   },
   "jlpt-test-tips": {

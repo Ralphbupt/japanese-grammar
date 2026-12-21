@@ -8895,7 +8895,7 @@ const CSS = minifyCss(`
 .go-lv { margin: 1.2rem 0 1.6rem; padding: .9rem 1rem; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-2); }
 .go-lv p { margin: 0 0 .7rem; }
 .go-lv-rows { display: flex; flex-wrap: wrap; gap: .55rem 1.4rem; }
-.go-lv-row { display: flex; align-items: center; gap: .4rem; }
+.go-lv-row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
 .go-lv-n { font-weight: 700; min-width: 1.9em; }
 .go-lv a { display: inline-block; white-space: nowrap; padding: .25rem .6rem; border-radius: 6px; text-decoration: none; font-size: .92rem; border: 1px solid var(--ui); color: var(--ui); }
 .go-lv a.go-main { background: var(--ui); color: var(--ui-on); }
