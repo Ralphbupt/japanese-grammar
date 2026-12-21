@@ -1740,7 +1740,7 @@ function buildDescSupplement(cleanPoints, level) {
 // with one or two short grammar points reach Bing's recommended length. The
 // unique hook + per-lesson supplement still carry the page's uniqueness.
 function buildDescTail(level) {
-  return `Includes a vocabulary list, native TTS audio on every example, and a spaced-repetition review plan — study JLPT ${level} Japanese grammar online for free.`;
+  return `Includes a vocabulary list, native TTS audio on every example, and practice questions — study JLPT ${level} Japanese grammar online for free.`;
 }
 
 // Combine a (possibly short) hand-written hook with the templated supplement so
@@ -2130,15 +2130,12 @@ function writeLangPage(id, lang, html) {
 // A lesson's review schedule (当天 / +1 … +30 天, the boxes at its end) folded into one line — what it is,
 // how many are ticked and which comes next (aileen, 2026-12-20: 选项不用全部展现出来，全页面都收起来).
 // The boxes, their store (jp_grammar_checks) and sync stay as they were; the lesson script fills the line.
-const RV_ICON = '<svg class="le-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>';
+// Since 2026-12-21 only the kana page (lesson00) shows it: grammar lessons leave it out (lessonSplit), until the
+// daily plan takes it over (aileen). The section stays in the lesson files, the ticks in jp_grammar_checks and sync.
 function reviewPlanFold(html, lang) {
   const en = lang.code === "en";
   return html.replace(/<h2 id="复习计划">([\s\S]*?)<\/h2>\s*<ul>((?:\s*<li><label><input type="checkbox" data-lesson="lesson[\s\S]*?<\/li>)+)\s*<\/ul>/, (m, h, lis) => {
     const n = (lis.match(/<li>/g) || []).length;
-    // A grammar lesson has it as one row of 课后巩固 (lessonEnd); the kana page keeps its own look.
-    if (html.includes('<div class="ls-end')) return `<details class="rv-plan" data-le="plan"><summary>${RV_ICON}<h3 id="复习计划">${en ? "Review plan" : "复习计划"}</h3><span class="rv-sum" data-rv-sum>${en ? `<b>0 / ${n}</b> reviews done` : `已完成 <b>0 / ${n}</b> 次复习`}</span></summary>`
-      + `<p class="rv-what">${en ? "Come back to this lesson on these days and tick each review when done." : "按这几天回来再看一遍，复习完自己勾一下。"}</p>`
-      + `<ul>${lis}\n</ul></details>`;
     return `<details class="rv-plan"><summary><h2 id="复习计划">${h}</h2><span class="rv-sum" data-rv-sum>${en ? `Reviews <b>0 / ${n}</b>` : `复习进度 <b>0 / ${n}</b>`}</span></summary>`
       + `<p class="rv-what">${en ? "Come back to this lesson a few times as you would forget it: the day you learn it, then after 1, 4, 7, 14 and 30 days. Tick each review when done (kept with your account)." : "学完一课后，按遗忘曲线再看几遍：当天，然后第 1、4、7、14、30 天。复习完自己勾一下（登录后跟着账号同步）。"}</p>`
       + `<ul>${lis}\n</ul></details>`;
@@ -4580,8 +4577,8 @@ ${SETTINGS_SCRIPT}`;
   <section class="home-howto">
     <h2><span class="lang-zh">使用方法</span><span class="lang-en">How to use</span></h2>
     <p>
-      <span class="lang-zh">每节课包含 <strong>接续 / 含义 / 例句 / 辨析 / 易错点</strong> 五个部分，配套练习题与按间隔复习的勾选清单（当天 → 1 天 → 4 天 → 7 天 → 14 天 → 30 天）。</span>
-      <span class="lang-en">Each lesson covers <strong>conjugation / meaning / examples / comparisons / common mistakes</strong>, plus practice questions and a spaced-repetition checklist (day 0 → 1 → 4 → 7 → 14 → 30).</span>
+      <span class="lang-zh">每节课包含 <strong>接续 / 含义 / 例句 / 辨析 / 易错点</strong> 五个部分，配套练习题与语法听读。</span>
+      <span class="lang-en">Each lesson covers <strong>conjugation / meaning / examples / comparisons / common mistakes</strong>, plus practice questions and an audio track.</span>
     </p>
     <p>
       <span class="lang-zh">从级别概览页（<a href="N5/">N5</a> · <a href="N4/">N4</a> · <a href="N3/">N3</a> · <a href="N2/">N2</a>${levelCounts.N1 ? ` · <a href="N1/">N1</a>` : ""}）查看完整语法清单，在 <a href="grammar/">日语语法大全</a> 一页看全部语法点，或从侧栏直接进入任意一课。</span>
@@ -4860,10 +4857,10 @@ ${AI_SCRIPT}
     return out;
   };
   // The end of a grammar lesson (aileen, 2026-12-21: 语法课程课后区域). After the last section, in this order:
-  // 课后巩固 (this lesson's questions, its audio, the review schedule) → 继续学习 (the next lesson) →
+  // 课后巩固 (this lesson's questions, its audio) → 继续学习 (the next lesson) →
   // 延伸学习 (related grammar and the level's material, both folded) → comments → the board → the ad.
-  // lessonSplit() takes the related links and the review schedule off the lesson's html, lessonEnd() writes
-  // them below the article. One solid button in the whole block. GA: quiz_link {where: end | audio | more},
+  // lessonSplit() takes the related links and the review schedule off the lesson's html (the schedule is not
+  // shown for now: the boxes and their ticks are kept for the daily plan), lessonEnd() writes the rest below it. One solid button in the whole block. GA: quiz_link {where: end | audio | more},
   // next_lesson / prev_lesson, cross_link_click as before; lesson_end_open {k} for the folds.
   const T2 = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
   const LE_ICON = (d) => `<svg class="le-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -4871,12 +4868,11 @@ ${AI_SCRIPT}
   const lessonSplit = (html, id) => {
     const at = html.lastIndexOf("<h2");
     if (!/^<h2[^>]*\bid="复习计划"/.test(html.slice(at))) throw new Error(`${id}: the review schedule is not its last section`);
-    const plan = html.slice(at);
     let body = html.slice(0, at);
     const r = body.lastIndexOf('<div class="related-grammar">');
     const rel = r < 0 ? [] : body.slice(r).match(/<a [^>]*class="cross-link"[\s\S]*?<\/a>/g) || [];
     if (r >= 0) body = body.slice(0, r);
-    return { body: body.replace(/(?:\s*<hr\s*\/?>)+\s*$/, "\n"), plan, rel };
+    return { body: body.replace(/(?:\s*<hr\s*\/?>)+\s*$/, "\n"), rel };
   };
   // The lesson before / after this one; the level checklists stand between the levels in the list.
   const realLesson = (li, step) => { for (let i = li + step; lessonPages[i]; i += step) if (/^lesson\d+$/.test(lessonPages[i].id)) return lessonPages[i]; return null; };
@@ -4912,7 +4908,7 @@ ${AI_SCRIPT}
     ].filter(Boolean).map((a) => `<li>${a}</li>`).join("");
     const material = !side(false) ? "" : `<details class="le-fold" data-le="material"><summary><h3>${T2(`${lv} 学习资料`, `More ${lv} material`)}</h3></summary>${["zh", "en"].map((c) => `<div class="lang-${c}"><ul class="le-mat">${side(c === "en")}</ul></div>`).join("")}</details>`;
     return `<div class="ls-end${total ? "" : " le-noq"}">
-  <section><h2>${T2("课后巩固", "Practise and review")}</h2>${quiz}${audio}${split.plan}</section>
+  ${quiz || audio ? `<section><h2>${T2("课后巩固", "Practise")}</h2>${quiz}${audio}</section>` : ""}
   <section><h2>${T2("继续学习", "Keep going")}</h2>${nextCard}${back}</section>
   ${related || material ? `<section><h2>${T2("延伸学习", "Explore more")}</h2>${related}${material}</section>` : ""}
   </div>`;
@@ -5218,26 +5214,7 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
   function saveChecks(data) { try { localStorage.setItem(CHECK_KEY, JSON.stringify(data)); } catch(e) {} }
   var boxes = document.querySelectorAll('input[type="checkbox"][data-lesson]');
   if (!boxes.length) return;
-  // The review row of a grammar lesson: the schedule's own boxes only (two review lessons have others too).
-  // Dates appear once 当天 is ticked — that tick's time is the start; without it there is none to count from.
-  function planRow(sum) {
-    var zh = (document.documentElement.lang || '').indexOf('zh') === 0, c = loadChecks(), done = 0, next = null;
-    var bs = [].slice.call(sum.closest('details').querySelectorAll('input[data-lesson]')), t0 = bs[0] ? c[keyOf(bs[0])] || 0 : 0;
-    if (t0 < 1e12) t0 = 0;
-    var md = function (d) { return zh ? (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日' : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
-    bs.forEach(function (b) {
-      var lab = b.closest('label'), n = +((lab.textContent.match(/\\+(\\d+)/) || [])[1] || 0), d = t0 ? new Date(t0) : null, s = lab.querySelector('small');
-      if (d) d.setDate(d.getDate() + n);
-      if (!s) { s = document.createElement('small'); lab.appendChild(s); }
-      s.textContent = d ? md(d) : '';
-      if (b.checked) done++; else if (d && !next) next = d;
-    });
-    var eod = new Date(); eod.setHours(23, 59, 59, 999);
-    sum.innerHTML = (zh ? '已完成 <b>' + done + ' / ' + bs.length + '</b> 次复习' : '<b>' + done + ' / ' + bs.length + '</b> reviews done') +
-      (next ? (next <= eod ? (zh ? ' · 该复习了' : ' · due now') : (zh ? ' · 下次 ' : ' · next ') + md(next)) : '');
-  }
   function updateProgress() {
-    if (document.querySelector('.ls-end [data-rv-sum]')) planRow(document.querySelector('.ls-end [data-rv-sum]'));
     var bar = document.querySelector('.progress-fill');
     var text = document.querySelector('.progress-text');
     if (!bar || !text) return;
@@ -5286,11 +5263,11 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
     });
   });
   document.addEventListener('jp-checks', applyChecks);   // ticks from another device arrived
-  // Lessons: the boxes are the review schedule at the bottom, so the bar sits
-  // just above that list. Checklist pages: it tracks the whole page, under the H1.
+  // The kana page: the boxes are its review schedule, so the bar sits just above that list (two review
+  // lessons have boxes of their own in the text: no bar). Checklist pages: it tracks the whole page, under the H1.
   var lesson = /^lesson\\d/.test(boxes[0].getAttribute('data-lesson'));
   var anchor = lesson ? boxes[0].closest('ul') : document.querySelector('#content h1');
-  if (anchor && !document.querySelector('.checklist-progress, .ls-end [data-rv-sum]')) {
+  if (anchor && !(lesson && !anchor.closest('.rv-plan')) && !document.querySelector('.checklist-progress')) {
     var div = document.createElement('div');
     div.className = 'checklist-progress';
     div.innerHTML = '<span class="progress-label">' + (lesson
@@ -8716,7 +8693,7 @@ Each \`/lessonNN/\` page contains:
 - 3+ example sentences with furigana and audio
 - Comparisons with similar grammar patterns
 - Common mistakes and learner traps
-- Spaced-repetition review checklist
+- Practice questions with explanations
 `, "utf-8");
 
   fs.writeFileSync(path.join(__dirname, "dist/manifest.json"), JSON.stringify({
@@ -9638,30 +9615,19 @@ pre.prompt code { font-family: inherit; font-size: inherit; white-space: inherit
 .le-btn { padding: .6rem 1.4rem; border-radius: 999px; background: var(--ui); color: var(--ui-on); font-weight: 700; text-decoration: none; text-align: center; }
 .le-btn:hover { filter: brightness(1.1); }
 .le-ic { flex: none; width: 1.2rem; height: 1.2rem; color: var(--ui); }
-.le-row, .ls-end details.rv-plan > summary, .le-fold > summary { display: flex; align-items: center; gap: .3rem .8rem; padding: .95rem .2rem; margin: 0; border: 0; background: none; color: var(--text); font-weight: 400; text-decoration: none; cursor: pointer; list-style: none; }
-.le-row { border-bottom: 1px solid var(--border); }
-.le-quiz + .le-row, .le-quiz + .rv-plan { margin-top: .5rem; }
+.le-row, .le-fold > summary { display: flex; align-items: center; gap: .3rem .8rem; padding: .95rem .2rem; margin: 0; border: 0; background: none; color: var(--text); font-weight: 400; text-decoration: none; cursor: pointer; list-style: none; }
+.le-quiz + .le-row { margin-top: .5rem; }
 .le-row-t { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .8rem; }
 .le-row-t b { font-weight: 600; color: var(--text-strong, var(--text)); }
 .le-row small { color: var(--text-muted); font-size: .88rem; }
-.le-go, .ls-end details.rv-plan > summary::after, .le-fold > summary::after { content: ""; position: static; flex: none; width: .45rem; height: .45rem; margin: 0 .4rem 0 auto; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(-45deg); transition: transform .15s; }
-.ls-end details.rv-plan > summary::after, .le-fold > summary::after { transform: translateY(-.12rem) rotate(45deg); }
-.ls-end details.rv-plan[open] > summary::after, .le-fold[open] > summary::after { transform: translateY(.12rem) rotate(-135deg); }
+.le-go, .le-fold > summary::after { content: ""; position: static; flex: none; width: .45rem; height: .45rem; margin: 0 .4rem 0 auto; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(-45deg); transition: transform .15s; }
+.le-fold > summary::after { transform: translateY(-.12rem) rotate(45deg); }
+.le-fold[open] > summary::after { transform: translateY(.12rem) rotate(-135deg); }
 .le-fold > summary::-webkit-details-marker { display: none; }
 .le-row:hover b, .ls-end summary:hover h3, .ls-end .le-fold > summary:hover { color: var(--ui); }
-.ls-end details.rv-plan, .ls-end .le-fold { margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.ls-end .le-fold { margin: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
 .ls-end .le-fold + .le-fold { border-top: 1px solid var(--border); }
 .le-fold > summary > span { color: var(--text-muted); font-size: .88rem; }
-.ls-end .rv-plan > summary { flex-wrap: wrap; }
-.ls-end details.rv-plan > :not(summary) { margin-left: .2rem; margin-right: .2rem; }
-.ls-end .rv-plan ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; list-style: none; margin: .7rem 0 1rem; padding: 0; }
-.ls-end .rv-plan li { margin: 0; padding: 0; background: none; }
-.ls-end .rv-plan label { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .5rem; min-height: 44px; box-sizing: border-box; padding: .4rem .7rem; border: 1px solid var(--border); border-radius: var(--radius); cursor: pointer; font-size: .92rem; }
-.ls-end .rv-plan label:hover { border-color: var(--ui); }
-.ls-end .rv-plan label input { margin: 0; }
-.ls-end .rv-plan label small { color: var(--text-muted); font-size: .82rem; margin-left: auto; }
-.ls-end .rv-plan label small:empty { display: none; }
-.ls-end .rv-plan li.checked label { background: var(--ui-soft); border-color: transparent; }
 a.le-next { display: block; max-width: none; text-align: left; margin: 0; padding: 1.05rem 1.25rem; border: 1px solid var(--border); border-radius: var(--radius-lg); color: var(--text); text-decoration: none; overflow-wrap: anywhere; }
 .le-next:hover { border-color: var(--ui); }
 .le-nx { display: flex; flex-direction: column; gap: .3rem; }
@@ -9679,7 +9645,6 @@ a.le-next { display: block; max-width: none; text-align: left; margin: 0; paddin
 .ls-end .le-rel .cross-link { display: flex; align-items: baseline; gap: .5rem; margin: 0; padding: .5rem 0; border: 0; border-radius: 0; background: none; font-size: .92rem; white-space: normal; }
 .ls-end .le-rel .cross-link-level { margin-left: auto; }
 .ls-end .le-rel .cross-link-desc::before { content: none; }
-.ls-end .rv-plan li.checked, .ls-end .rv-plan li.checked label { text-decoration: none; opacity: 1; }
 .le-mat a { display: block; padding: .5rem 0; color: var(--link); text-decoration: none; font-size: .95rem; }
 .le-mat a:hover { text-decoration: underline; }
 .ds-latest.ds-line { margin: 1.6rem 0; padding: 1rem 0 0; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: none; }
@@ -9689,9 +9654,6 @@ a.le-next { display: block; max-width: none; text-align: left; margin: 0; paddin
 .ds-line .le-fold > summary { display: inline-flex; padding: .5rem 0; color: var(--text-muted); font-size: .88rem; }
 @media (max-width: 600px) {
   .le-quiz { padding: 1rem; } .le-btn { flex: 1 0 100%; box-sizing: border-box; padding: .75rem 1rem; }
-  .ls-end .rv-plan ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .ls-end .rv-plan > summary { position: relative; padding-right: 1.8rem; }
-  .ls-end details.rv-plan > summary::after { position: absolute; right: 0; top: 50%; margin-top: -.3rem; }
 }
 @media print { .ls-end, .gp-end, .gp-acts { display: none; } }
 /* An example's two buttons: one height, line icons, a clear pressed state */
