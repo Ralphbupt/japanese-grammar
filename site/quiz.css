@@ -421,7 +421,8 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 .q-report-more { margin-top: .6rem; display: grid; gap: .5rem; justify-items: start; }
 .q-report-more textarea { width: 100%; box-sizing: border-box; padding: .5rem .7rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); color: var(--text); font: inherit; resize: vertical; }
 
-body.quiz-busy .quiz-about { display: none; }
+body.quiz-busy .quiz-about, body.quiz-busy .q-by { display: none; }
+.q-by { margin: 1.6rem 0 0; font-size: .82rem; color: var(--text-muted); }
 .q-okj { color: var(--text-muted); font-size: .85em; margin-left: .2em; }
 /* Option read-aloud: 🔊 to the right of the option box, after answering. */
 .q-opts li.q-has-say { display: flex; align-items: center; gap: .4rem; }

@@ -2092,6 +2092,11 @@ function dsLatestHtml(line) {   // line: under a grammar lesson, one link + the 
 }
 // The end of a page that is neither a lesson nor a practice page (level overviews, lists): comments + the board.
 function pageTalk(id) { return `${commentBox(id.toLowerCase(), "general")}<div id="quiz-feedback"></div>${NOTES_SRC ? dsLatestHtml() : ""}`; }
+// Who made the questions and how they were checked: one line under a practice page (Google's "who / how", 2026-12-22).
+function quizByline(en) {
+  const u = `${SITE_PATH}${en ? "" : "zh/"}about/`;
+  return `<p class="q-by">${en ? `Questions by <a href="${u}#author" rel="author">jpnotes</a>, written with AI assistance · <a href="${u}#how">how they were made and checked</a>` : `题目作者：<a href="${u}#author" rel="author">jpnotes</a>，由 AI 辅助编写 · <a href="${u}#how">怎么写、怎么检查</a>`}</p>`;
+}
 function writeLangPage(id, lang, html) {
   const cid = id.toLowerCase();
   if (html.includes(`data-nt="p:${cid}"`) && id !== "discuss") {
@@ -3519,7 +3524,7 @@ async function main() {
       const lessonLastMod = gitLastMod(file.path) || today;
       const lessonFirstMod = gitFirstMod(file.path) || lessonLastMod;
       const readingMin = computeReadingTime(html);
-      const lessonMetaHtml = `<div class="lesson-meta"><span class="lang-zh">📅 最后更新 <time datetime="${lessonLastMod}">${lessonLastMod}</time> · ⏱ 阅读约 ${readingMin} 分钟</span><span class="lang-en">📅 Updated <time datetime="${lessonLastMod}">${lessonLastMod}</time> · ⏱ ${readingMin} min read</span>` +
+      const lessonMetaHtml = `<div class="lesson-meta"><span class="lang-zh">📅 最后更新 <time datetime="${lessonLastMod}">${lessonLastMod}</time> · ⏱ 阅读约 ${readingMin} 分钟 · 作者：<a href="${SITE_PATH}about/#author" rel="author">jpnotes</a></span><span class="lang-en">📅 Updated <time datetime="${lessonLastMod}">${lessonLastMod}</time> · ⏱ ${readingMin} min read · By <a href="${SITE_PATH}about/#author" rel="author">jpnotes</a></span>` +
         // share this lesson (settings-modal.js handles [data-jp-share])
         (/^lesson\d/.test(file.id) ? ` <button type="button" class="lesson-share" data-jp-share="lesson"><span class="lang-zh">↗ 分享这一课</span><span class="lang-en">↗ Share this lesson</span></button></div>` : ` <button type="button" class="lesson-share" data-jp-share="page"><span class="lang-zh">↗ 分享这一页</span><span class="lang-en">↗ Share this page</span></button></div>`);
       html = html.replace(/(<\/h1>)/, `$1\n${lessonMetaHtml}`);
@@ -5021,7 +5026,7 @@ ${AI_SCRIPT}
   },
   "teaches": [${v.points.slice(0, 5).map(p => `"${p.replace(/"/g, '\\"')}"`).join(", ") || '""'}],
   "audience": { "@type": "EducationalAudience", "educationalRole": "student" },
-  "author": { "@type": "Person", "name": "Ralphbupt", "url": "https://github.com/Ralphbupt" },
+  "author": { "@type": "Person", "name": "jpnotes", "alternateName": "Ralphbupt", "url": "${SITE}about/#author", "sameAs": ["https://github.com/Ralphbupt"] },
   "isPartOf": { "@type": "Course", "name": "jpnotes – JLPT N5 to N1", "url": "${SITE}" }
 },
 {
@@ -6463,7 +6468,7 @@ ${sidebarMarkupHtml}
   </nav>
   <header class="quiz-head"><h1>${m.h1}</h1><p>${m.lead}</p><p class="quiz-nav">${m.nav}</p></header>
   ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}></div>`}${m.about || ""}${m.more ? `<p class="quiz-more">${m.more}</p>` : ""}
-  ${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>${NOTES_SRC && !NO_COMMENTS.has(lv.id) ? dsLatestHtml() : ""}
+  ${appAttrs === null || NO_COMMENTS.has(lv.id) ? "" : quizByline(lang.htmlLang === "en")}${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>${NOTES_SRC && !NO_COMMENTS.has(lv.id) ? dsLatestHtml() : ""}
   ${siteFooterHtml}
 </main>
 ${appAttrs === null ? "" : `<script src="${SITE_PATH}quiz.js?v=${QUIZ_JS_HASH}" defer></script>`}
@@ -9644,6 +9649,8 @@ html.gotit-hiding tr.gotit-on { display: none; }
   margin: -.6rem 0 1.2rem;
 }
 .lesson-meta time { color: var(--text-muted); }
+.lesson-meta a[rel="author"], .q-by a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.lesson-meta a[rel="author"]:hover, .q-by a:hover { color: var(--ui); }
 
 /* TTS speak button on example sentences */
 .speak-btn {

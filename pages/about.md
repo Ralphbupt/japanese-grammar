@@ -35,7 +35,7 @@ Lessons, practice questions and Ask AI are free; the one paid feature is AI spea
 
 **为什么做这个站。** 2026 年 4 月开始，我边学边把语法整理成笔记：怎么接、什么意思、和哪个语法容易混。后来把笔记放到网上，再配上练习题、听力和模拟题，就成了现在的样子。我自己备考也用它。
 
-**我负责什么。** 决定写什么、怎么讲，检查内容，修正读者指出的错误。练习题、N1 课文和语音用到了 AI，哪些是 AI 做的、怎么检查，都写在下面的「内容生产方式」里。
+**我负责什么。** 决定写什么、怎么讲，检查内容，修正读者指出的错误。练习题、N1 课文和语音用到了 AI：我一个人写不了几千道题，用了 AI，才能让语法点配上练习，每个选项都有讲解。哪些是 AI 做的、怎么检查，都写在下面的「内容生产方式」里。
 
 **发现错误请告诉我。** 我会看每一条反馈。课程和练习页底部有评论框，可以选「公开发到讨论区」或「只发给 jpnotes」，也可以在[讨论区](/zh/discuss/)发帖，或写信到 [hello@jpnotes.dev](mailto:hello@jpnotes.dev)（更多方式见[联系我们](/contact/)）。
 
@@ -49,7 +49,7 @@ I make jpnotes.dev. My first language is Chinese, I live in Japan, and I'm study
 
 **Why I made it.** In April 2026 I started turning the grammar I was learning into notes: how each pattern attaches, what it means, and which patterns it gets confused with. I put the notes online, then added practice questions, listening and mock tests. I use it for my own exam prep too.
 
-**What I do.** I decide what to cover and how to explain it, check the content, and fix the mistakes readers point out. AI is used for the practice questions, the N1 lessons and the audio. What was made with AI, and how it was checked, is under "How content is produced" below.
+**What I do.** I decide what to cover and how to explain it, check the content, and fix the mistakes readers point out. AI is used for the practice questions, the N1 lessons and the audio: one person can't write thousands of questions, and AI is what makes it possible to pair the grammar with practice and explain every option. What was made with AI, and how it was checked, is under "How content is produced" below.
 
 **Please tell me about mistakes.** I read every message. Lessons and practice pages end with a comment box (choose "Post publicly" or "Send to jpnotes only"). You can also post on the [discussion board](/discuss/) or write to [hello@jpnotes.dev](mailto:hello@jpnotes.dev) (more ways on the [contact page](/contact/)).
 
@@ -57,6 +57,8 @@ I make jpnotes.dev. My first language is Chinese, I live in Japan, and I'm study
 
 The code and lessons are public on GitHub: [Ralphbupt](https://github.com/Ralphbupt).
 :::
+
+<a id="how"></a>
 
 ## 内容生产方式||How content is produced
 
