@@ -279,7 +279,7 @@
     "difficulty": 2,
     "passage": "若い社員の中には、電話に出るのが苦手だという人が多いそうだ。メールやチャットに慣れた世代にとって、相手の顔も見えず、すぐに答えなければならない電話は、確かに緊張するものだろう。\nしかし、電話には電話のよさがある。メールでは何度もやりとりが必要な細かい確認も、電話なら数分で済むことがある。声の調子から、相手がどの程度困っているのかが伝わることもある。苦手だからと避けるのではなく、用件に応じて手段を選べるようになることが大切なのではないだろうか。",
     "tr": {
-      "zh": "听说年轻员工中有很多人不擅长接电话。对于习惯了邮件和聊天工具的一代人来说，看不见对方的脸、又必须马上回答的电话，确实会让人紧张吧。\n但是，电话有电话的好处。用邮件需要来回好几次的细节确认，打电话有时几分钟就能解决。从声音的语气中，也能感受到对方有多着急。不是因为不擅长就回避，而是能够根据事情选择手段，这不才是重要的吗？",
+      "zh": "听说年轻员工中有很多人不擅长接电话。对于习惯了邮件和聊天工具的一代人来说，看不见对方的脸、又必须马上回答的电话，确实会让人紧张吧。\n但是，电话有电话的好处。用邮件需要来回好几次的细节确认，打电话有时几分钟就能解决。从声音的语气中，也能感受到对方有多为难。不是因为不擅长就回避，而是能够根据事情选择手段，这不才是重要的吗？",
       "en": "Apparently many young employees say they're bad at answering the phone. For a generation used to email and chat, a phone call — where you can't see the other person's face and have to answer immediately — is surely nerve-racking.\nBut the phone has its own merits. Detailed checks that would take several rounds of email can sometimes be settled in a few minutes on the phone. You can also tell from someone's tone of voice how much trouble they're in. Isn't what matters not avoiding it because you're bad at it, but being able to choose the means to suit the matter?"
     },
     "questions": [
@@ -2066,10 +2066,10 @@
     "id": "n2-dk-246",
     "type": "short",
     "difficulty": 2,
-    "passage": "四十五歳で、初めて水泳教室に通い始めた。泳げないまま大人になったことが、ずっと恥ずかしかったのだ。最初の日、コーチに言われたのは「まず、浮こうとするのをやめてください」という意外な言葉だった。沈まないように必死で手足を動かすから、体に力が入り、かえって沈む。息をゆっくり吐きながら力を抜けば、人の体は自然に浮くのだという。言われたとおりにすると、本当に背中が水面に出た。頭で考えすぎる大人ほど、これが難しいらしい。三か月たった今、ようやく二十五メートル泳げるようになった。",
+    "passage": "四十五歳で、初めて水泳教室に通い始めた。泳げないまま大人になったことが、ずっと恥ずかしかったのだ。最初の日、コーチに言われたのは「まず、浮こうとするのをやめてください」という意外な言葉だった。沈まないように必死で手足を動かすから、体に力が入り、かえって沈む。息を大きく吸って力を抜けば、人の体は自然に浮くのだという。言われたとおりにすると、本当に背中が水面に出た。頭で考えすぎる大人ほど、これが難しいらしい。三か月たった今、ようやく二十五メートル泳げるようになった。",
     "tr": {
-      "zh": "我四十五岁时，第一次开始上游泳班。一直不会游泳就长大成人，这件事让我一直觉得很丢脸。第一天，教练对我说的是一句出乎意料的话：“首先，请不要再想着浮起来。”因为拼命划动手脚想不沉下去，身体就会用力，反而会下沉。据说一边慢慢吐气一边放松，人的身体自然就会浮起来。照着做了以后，背真的露出了水面。听说越是想得太多的大人，越难做到这一点。三个月后的现在，我终于能游二十五米了。",
-      "en": "At forty-five I started going to swimming lessons for the first time. I had always been ashamed of having grown up without being able to swim. On the first day the coach said something unexpected: 'First, stop trying to float.' Because you move your arms and legs desperately so as not to sink, your body tenses up and actually sinks. If you relax while slowly breathing out, the human body floats by itself, he said. When I did as I was told, my back really did come up to the surface. Apparently this is hardest for adults who think too much. Now, three months on, I can at last swim twenty-five metres."
+      "zh": "我四十五岁时，第一次开始上游泳班。一直不会游泳就长大成人，这件事让我一直觉得很丢脸。第一天，教练对我说的是一句出乎意料的话：“首先，请不要再想着浮起来。”因为拼命划动手脚想不沉下去，身体就会用力，反而会下沉。据说深深吸一口气再放松，人的身体自然就会浮起来。照着做了以后，背真的露出了水面。听说越是想得太多的大人，越难做到这一点。三个月后的现在，我终于能游二十五米了。",
+      "en": "At forty-five I started going to swimming lessons for the first time. I had always been ashamed of having grown up without being able to swim. On the first day the coach said something unexpected: 'First, stop trying to float.' Because you move your arms and legs desperately so as not to sink, your body tenses up and actually sinks. If you take a deep breath and relax, the human body floats by itself, he said. When I did as I was told, my back really did come up to the surface. Apparently this is hardest for adults who think too much. Now, three months on, I can at last swim twenty-five metres."
     },
     "questions": [
       {
@@ -2087,8 +2087,8 @@
         ],
         "answer": 1,
         "why": {
-          "zh": "依据：「沈まないように必死で手足を動かすから、体に力が入り、かえって沈む。息をゆっくり吐きながら力を抜けば、人の体は自然に浮く」。\n推理：拼命想浮→用力→下沉；放松→自然浮起。教练是说不要刻意用力，放松就行。",
-          "en": "Evidence: 「沈まないように必死で手足を動かすから、体に力が入り、かえって沈む。息をゆっくり吐きながら力を抜けば、人の体は自然に浮く」.\nReasoning: Trying hard to float makes you tense and sink; relaxing lets you float. The coach means: don't force it, relax."
+          "zh": "依据：「沈まないように必死で手足を動かすから、体に力が入り、かえって沈む。息を大きく吸って力を抜けば、人の体は自然に浮く」。\n推理：拼命想浮→用力→下沉；放松→自然浮起。教练是说不要刻意用力，放松就行。",
+          "en": "Evidence: 「沈まないように必死で手足を動かすから、体に力が入り、かえって沈む。息を大きく吸って力を抜けば、人の体は自然に浮く」.\nReasoning: Trying hard to float makes you tense and sink; relaxing lets you float. The coach means: don't force it, relax."
         },
         "wrong": [
           {

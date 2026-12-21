@@ -355,15 +355,15 @@
           "en": "Why does the writer think the senior colleague talked about failures?"
         },
         "options": [
-          "新人の筆者が、ミスを怖がらずに報告できるようにするため",
+          "失敗しても大丈夫だと、新人の筆者を安心させるため",
           "新人の筆者に、同じ失敗をしないように注意するため",
           "先輩自身が、自分の失敗を誰かに聞いてほしかったため",
           "新人の筆者に、取引先の名前を早く覚えさせるため"
         ],
         "answer": 0,
         "why": {
-          "zh": "依据：「あれは私を安心させるためだったのだろう」；「私は小さなミスを隠さずに報告できるようになった」\n推理：「あれ」指前辈讲失败经历。作者推测目的是「安心させる」，结果是自己敢于不隐瞒、如实汇报小错误。选项“不怕犯错、能汇报”正是这层意思。",
-          "en": "Evidence: 「あれは私を安心させるためだったのだろう」; 「私は小さなミスを隠さずに報告できるようになった」\nReasoning: 「あれ」 is the senior's habit of telling failure stories. The writer thinks the aim was to reassure him (「安心させる」), and the result was that he reported small mistakes instead of hiding them — the answer."
+          "zh": "依据：「あれは私を安心させるためだったのだろう」；「仕事のできる先輩でも失敗するのだと分かって」\n推理：「あれ」指前辈讲失败经历，「〜ためだったのだろう」是作者推测的目的：让自己安心。知道能干的前辈也会失败，就会觉得“失败了也没关系”，选项说的就是这一点。后面的「報告できるようになった」是由此带来的结果，不是目的本身。",
+          "en": "Evidence: 「あれは私を安心させるためだったのだろう」; 「仕事のできる先輩でも失敗するのだと分かって」\nReasoning: 「あれ」 is the senior's habit of telling failure stories. 「〜ためだったのだろう」 is the aim as the writer guesses it: to put the newcomer at ease. Learning that even a capable senior fails tells you \"it's all right to fail\", which is what the option says. 「報告できるようになった」 afterwards is the result this led to, not the aim itself."
         },
         "wrong": [
           null,
@@ -533,7 +533,7 @@
       {
         "q": "筆者が傘を忘れなくなったのは、なぜか。",
         "tr": {
-          "zh": "作者为什么不再忘带伞了？",
+          "zh": "作者为什么不再把伞忘在车上了？",
           "en": "Why does the writer no longer forget an umbrella?"
         },
         "options": [
@@ -618,7 +618,7 @@
     "passage": "以前の私は、旅行に行く前に、何時にどこへ行き、どの店で何を食べるかまで、細かく計画を立てていた。時間を無駄にしたくなかったからだ。しかし、計画どおりに動くことに一生懸命で、旅行から帰ると、何を見たのかよく覚えていないことが多かった。\nそこで去年は、泊まるホテルだけを決めて、あとは何も決めずに出かけてみた。道に迷って入った小さな食堂で、店の人と長い時間話したことは、今でもはっきり覚えている。",
     "tr": {
       "zh": "以前的我，去旅行之前，连几点去哪里、在哪家店吃什么都要制定详细的计划，因为不想浪费时间。但是，我一心只顾着按计划行动，旅行回来后，常常记不清自己看了什么。\n于是去年，我只定好了住的酒店，其他什么都不定就出发了。迷路时走进一家小饭馆，和店里的人聊了很久，这件事我至今还记得清清楚楚。",
-      "en": "I used to plan my trips in detail before leaving, right down to what time I'd go where and what I'd eat at which restaurant, because I didn't want to waste time. But I was so busy following the plan that after coming home I often couldn't remember much of what I'd seen.\nSo last year I decided only on the hotel and set off with nothing else planned. I still clearly remember the long talk I had with the owner of a little restaurant I wandered into after getting lost."
+      "en": "I used to plan my trips in detail before leaving, right down to what time I'd go where and what I'd eat at which restaurant, because I didn't want to waste time. But I was so busy following the plan that after coming home I often couldn't remember much of what I'd seen.\nSo last year I decided only on the hotel and set off with nothing else planned. I still clearly remember the long talk I had with someone at a little restaurant I wandered into after getting lost."
     },
     "questions": [
       {
@@ -754,7 +754,7 @@
     "intro": "これは、自動車教習所の受付にはってあるお知らせです。",
     "passage": "教習生の皆様へ\n\n教習の予約を変更・キャンセルする場合は、前日の19時までに、受付またはお電話でご連絡ください。インターネットからの変更は、前日の12時までとなります。\n連絡なしで教習を休んだ場合や、当日にキャンセルした場合は、キャンセル料として2,000円をいただきます。\nまた、教習の開始時間に10分以上遅れた場合は、その時間の教習は受けられません。この場合もキャンセル料がかかりますので、ご注意ください。\n\nみどり自動車学校",
     "tr": {
-      "zh": "致各位学员：\n\n变更或取消驾驶课程预约时，请在前一天19点之前到前台或打电话联系。通过网上变更的，截止到前一天12点。\n无故缺课或当天取消的，将收取2,000日元取消费。\n另外，比课程开始时间迟到10分钟以上的，不能上该时段的课。这种情况也会收取取消费，请注意。\n\n绿色驾驶学校",
+      "zh": "致各位学员：\n\n变更或取消驾驶课程预约时，请在前一天19点之前到前台或打电话联系。通过网上变更的，截止到前一天12点。\n没有联系就缺课或当天取消的，将收取2,000日元取消费。\n另外，比课程开始时间迟到10分钟以上的，不能上该时段的课。这种情况也会收取取消费，请注意。\n\n绿色驾驶学校",
       "en": "To all students:\n\nTo change or cancel a lesson booking, please contact us at reception or by phone by 19:00 on the day before. Changes online are possible until 12:00 on the day before.\nIf you miss a lesson without notice or cancel on the day, a cancellation fee of ¥2,000 will be charged.\nAlso, if you are 10 or more minutes late for the start of a lesson, you cannot take that lesson. The cancellation fee applies in this case too, so please be careful.\n\nMidori Driving School"
     },
     "questions": [
@@ -831,8 +831,8 @@
             "en": "In the morning 「電話もメールも来ない」; it isn't time for answering them."
           },
           {
-            "zh": "作者已经不再工作到深夜，而是早睡早起。",
-            "en": "He no longer works late; he goes to bed early and gets up early."
+            "zh": "文中说的是「よく寝た後の頭」效率高，没有说工作到深夜以后早上也不累。",
+            "en": "The text says a well-rested head (「よく寝た後の頭」) works better; it never says he is fresh in the morning after working late."
           }
         ]
       }

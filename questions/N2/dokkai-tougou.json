@@ -141,7 +141,7 @@
         },
         "wrong": [
           {
-            "zh": "A并不是勉强接受，而是积极肯定，称之为「合理的判断」；B则认为店不应挑客人，主张保留现金。",
+            "zh": "A并不是勉强接受，而是积极肯定，称之为「合理的な判断」；B则认为店不应挑客人，主张保留现金。",
             "en": "A doesn't just put up with it as unavoidable; it actively approves, calling it 「合理的な判断」. B argues shops shouldn't pick their customers and cash should stay."
           },
           {
@@ -257,12 +257,12 @@
           "料金を取れば、観光客の数をある程度減らすことができる。",
           "混雑する時間や場所の情報を、観光客に向けて発信するべきだ。",
           "集めた料金で、ごみ箱を増やしたりバスを走らせたりするべきだ。",
-          "多くの観光客が町を訪れること自体は、歓迎すべきことだ。"
+          "観光客が町に来ること自体は、町にとって良い面がある。"
         ],
         "answer": 3,
         "why": {
-          "zh": "依据：「観光客を締め出すわけにはいかない」；「観光客が大勢訪れること自体は、町にとって本来喜ぶべきことである」。\n推理：A虽主张收费，但说旅游是重要的收入来源，不能把游客拒之门外；B说游客多本来是好事，问题在「集まり方」。两人都不否定游客来访本身。",
-          "en": "Evidence: 「観光客を締め出すわけにはいかない」; 「観光客が大勢訪れること自体は、町にとって本来喜ぶべきことである」.\nReasoning: A wants a fee but calls tourism a key income the town can't shut out; B says many visitors is good in itself and the problem is 「集まり方」. Neither objects to visitors as such."
+          "zh": "依据：「観光客を締め出すわけにはいかない」；「観光客が大勢訪れること自体は、町にとって本来喜ぶべきことである」。\n推理：A虽主张收费，但说旅游是重要的收入来源，不能把游客拒之门外；B说游客多本来是好事，问题在「集まり方」。两人都不否定游客来访本身，都承认这对城镇有好的一面。",
+          "en": "Evidence: 「観光客を締め出すわけにはいかない」; 「観光客が大勢訪れること自体は、町にとって本来喜ぶべきことである」.\nReasoning: A wants a fee but calls tourism a key income the town can't shut out; B says many visitors is good in itself and the problem is 「集まり方」. Neither objects to visitors as such; both grant that they are good for the town in some way."
         },
         "wrong": [
           {
@@ -336,7 +336,7 @@
           "制服を着ると、勉強に集中しやすくなること",
           "制服にかかる費用が、家庭の負担になっていること",
           "服を選ぶことが、子どもの考える力を育てること",
-          "服装による家庭の経済状況の差が、目立たないこと"
+          "家庭の経済状況による服装の差が、目立たないこと"
         ],
         "answer": 1,
         "why": {
@@ -478,7 +478,7 @@
     "type": "tougou",
     "difficulty": 2,
     "intro": "次のAとBは、「在宅勤務」について書かれた新聞のコラムである。",
-    "passage": "A\n在宅勤務が広がって数年がたつ。通勤の時間がなくなった分、朝の時間を家事や運動に使えるようになったという声は多い。電話や話しかけられることで作業が中断されないため、資料作りなど一人で集中する仕事は、むしろ会社にいるときよりはかどるという人もいる。また、住む場所を職場の近くに限らなくてよくなり、家賃の安い郊外や地方に引っ越す人も出てきた。もちろん、全員が毎日家で働く必要はない。しかし、出社するかどうかを社員が仕事の内容に応じて選べるようにすることは、これからの会社に欠かせない条件になるだろう。\nB\n在宅勤務を取りやめ、再び毎日の出社を求める会社が増えている。在宅勤務では、決められた作業を進めることはできても、ちょっとした雑談から新しいアイデアが生まれるような機会は少ない。特に、入社したばかりの社員にとっては、先輩の仕事ぶりを近くで見たり、気軽に質問したりできないことが大きな問題だ。一方で、家で集中したほうが効率が上がる仕事があるのも確かだ。大切なのは、在宅か出社かのどちらか一方に決めてしまうことではなく、それぞれの良さを生かせる組み合わせ方を、職場ごとに考えることだろう。",
+    "passage": "A\n在宅勤務が広がって数年がたつ。通勤の時間がなくなった分、朝の時間を家事や運動に使えるようになったという声は多い。電話が鳴ったり話しかけられたりして作業が中断されることがないため、資料作りなど一人で集中する仕事は、むしろ会社にいるときよりはかどるという人もいる。また、住む場所を職場の近くに限らなくてよくなり、家賃の安い郊外や地方に引っ越す人も出てきた。もちろん、全員が毎日家で働く必要はない。しかし、出社するかどうかを社員が仕事の内容に応じて選べるようにすることは、これからの会社に欠かせない条件になるだろう。\nB\n在宅勤務を取りやめ、再び毎日の出社を求める会社が増えている。在宅勤務では、決められた作業を進めることはできても、ちょっとした雑談から新しいアイデアが生まれるような機会は少ない。特に、入社したばかりの社員にとっては、先輩の仕事ぶりを近くで見たり、気軽に質問したりできないことが大きな問題だ。一方で、家で集中したほうが効率が上がる仕事があるのも確かだ。大切なのは、在宅か出社かのどちらか一方に決めてしまうことではなく、それぞれの良さを生かせる組み合わせ方を、職場ごとに考えることだろう。",
     "tr": {
       "zh": "下面的A和B是关于“居家办公”的报纸专栏。\nA：\n居家办公普及已经好几年了。很多人说，省下了通勤时间，早上的时间可以用来做家务或运动。由于不会被电话或别人搭话打断工作，有人说做资料这类需要一个人专心的工作，反而比在公司时进展得更顺利。另外，住处不必限于公司附近，也出现了搬到房租便宜的郊区或地方的人。当然，没有必要让所有人每天都在家工作。但是，让员工根据工作内容选择是否去公司，将成为今后公司不可缺少的条件吧。\nB：\n取消居家办公、重新要求每天到公司上班的公司越来越多。居家办公虽然能推进规定的工作，但从闲聊中产生新想法的机会很少。特别是对刚进公司的员工来说，不能在近处看前辈怎么工作、不能随意提问，是很大的问题。另一方面，确实也有在家专心效率更高的工作。重要的不是在居家和到岗中只选其一，而是每个职场都要考虑能发挥各自优点的组合方式。",
       "en": "A and B are newspaper columns on working from home.\nA:\nSeveral years have passed since working from home spread. Many say that, with no commute, they can use their mornings for housework or exercise. Because work isn't interrupted by phone calls or people talking to you, some find that tasks needing solitary concentration, like preparing documents, actually go better than at the office. And as where you live need no longer be near your workplace, some people have moved to suburbs or regions with cheaper rent. Of course, not everyone needs to work from home every day. But letting employees choose whether to come in according to the nature of their work will become an essential condition for companies from now on.\nB:\nMore companies are ending working from home and once again requiring staff to come in every day. At home you can get set tasks done, but there are few chances for new ideas to arise from casual chat. Especially for new employees, not being able to watch seniors work up close or ask questions casually is a big problem. On the other hand, it's true that some work is more efficient when done with concentration at home. What matters is not settling on one or the other, home or office, but working out, workplace by workplace, a combination that makes use of the strengths of each."
@@ -527,7 +527,7 @@
           "Aは全員が毎日家で働くべきだと考え、Bは全員が毎日出社するべきだと考えている。",
           "AもBも、入社したばかりの社員だけは毎日出社して先輩から学ぶべきだと考えている。",
           "Aは出社することに意味はないと考え、Bは在宅勤務を全面的にやめるべきだと考えている。",
-          "Aは出社するかを社員が選べるようにすべきで、Bは職場ごとに組み合わせを考えるべきだとしている。"
+          "Aは出社するかを社員が選べるようにすべきだとし、Bは職場ごとに組み合わせを考えるべきだとしている。"
         ],
         "answer": 3,
         "why": {
@@ -570,7 +570,7 @@
           "en": "Which point is touched on in both answer A and answer B?"
         },
         "options": [
-          "子どもと連絡が取れることの必要性",
+          "子どもとすぐに連絡が取れることの利点",
           "使う時間についてのルールの作り方",
           "インターネット上のトラブルの危険",
           "クラスで持っている子どもの割合"
@@ -717,7 +717,7 @@
     "intro": "次のAとBは、「電子書籍と紙の本」について書かれた文章である。",
     "passage": "A\n電子書籍を使うようになって、本を読む量が増えた。何百冊もの本を小さな端末一台に入れて持ち歩けるので、通勤電車の中でも、旅行先でも、読みたい本をすぐに開ける。重い本を何冊もかばんに入れて出かける必要もなくなった。夜中に読みたくなった本を、店に行かずにその場で買えるのもありがたい。文字の大きさを変えられるため、目が疲れやすくなった年配の人にも読みやすい。本棚が足りなくなる心配もない。セールの時期には、紙の本より安く買えることも多い。紙の本にも良さはあるだろうが、読書を身近なものにしてくれたという点で、電子書籍の果たす役割は大きいと思う。\nB\n電子書籍は確かに便利で、私も旅行には端末を持っていく。しかし、じっくり考えながら読みたい本は、今も紙で買うことにしている。紙の本なら、ページをめくって前の部分に戻ったり、余白に気づいたことを書き込んだりするのが簡単で、内容が頭に入りやすい。画面で読むと、どうしても読み飛ばしてしまい、後で何が書いてあったか思い出せないことがある。本棚に並んだ背表紙を見て、昔読んだ本の内容を思い出すこともある。友人が家に来たとき、本棚の前で話が弾むことも少なくない。どちらか一方を選ぶ必要はない。本の種類や読む目的に合わせて、使い分ければよいのではないだろうか。",
     "tr": {
-      "zh": "下面的A和B是关于“电子书和纸质书”的文章。\nA：\n开始用电子书以后，我读书的量增加了。几百本书都能装进一台小小的设备随身携带，所以在通勤电车上也好，在旅行地也好，想读的书马上就能打开。也不用再把好几本沉甸甸的书塞进包里出门了。半夜突然想读的书，不用去书店当场就能买，这也很难得。因为可以调整字体大小，对眼睛容易疲劳的老年人来说也容易读。也不用担心书架不够。促销期间，常常还能比纸质书买得便宜。纸质书也有它的好处吧，但就让读书变得更贴近生活这一点来说，我认为电子书发挥的作用很大。\nB：\n电子书确实方便，我旅行时也带着阅读器。但是，想一边慢慢思考一边读的书，我现在仍然买纸质的。纸质书翻回前面的部分、在空白处写下自己想到的东西都很容易，内容也容易记进脑子里。在屏幕上读，总免不了跳着看，过后常常想不起来写了些什么。看着书架上排列的书脊，有时还会想起以前读过的书的内容。朋友来家里时，在书架前聊得热火朝天的情况也不少。没有必要只选一种。根据书的种类和读书的目的分开使用不就好了吗？",
+      "zh": "下面的A和B是关于“电子书和纸质书”的文章。\nA：\n开始用电子书以后，我读书的量增加了。几百本书都能装进一台小小的设备随身携带，所以在通勤电车上也好，在旅行地也好，想读的书马上就能打开。也不用再把好几本沉甸甸的书塞进包里出门了。半夜突然想读的书，不用去书店当场就能买，这一点也让人很受用。因为可以调整字体大小，对眼睛容易疲劳的老年人来说也容易读。也不用担心书架不够。促销期间，常常还能比纸质书买得便宜。纸质书也有它的好处吧，但就让读书变得更贴近生活这一点来说，我认为电子书发挥的作用很大。\nB：\n电子书确实方便，我旅行时也带着阅读器。但是，想一边慢慢思考一边读的书，我现在仍然买纸质的。纸质书翻回前面的部分、在空白处写下自己想到的东西都很容易，内容也容易记进脑子里。在屏幕上读，总免不了跳着看，过后常常想不起来写了些什么。看着书架上排列的书脊，有时还会想起以前读过的书的内容。朋友来家里时，在书架前聊得热火朝天的情况也不少。没有必要只选一种。根据书的种类和读书的目的分开使用不就好了吗？",
       "en": "A and B are pieces on 'e-books and paper books'.\nA:\nSince I started using e-books, I read more. Because I can carry hundreds of books on one small device, I can open the book I want at once, on the commuter train or while travelling. I no longer need to set out with several heavy books in my bag. Being able to buy a book I suddenly want to read in the middle of the night, right there without going to a shop, is also a blessing. As the text size can be changed, they're easy to read even for older people whose eyes tire easily. Nor is there any worry about running out of shelf space. During sales, they are often cheaper than paper books, too. Paper books surely have their merits, but in making reading part of everyday life, I think e-books play a large role.\nB:\nE-books are certainly convenient, and I take my device on trips too. But books I want to read slowly, thinking as I go, I still buy on paper. With a paper book it's easy to flip back to an earlier part or jot what I notice in the margin, and the content sinks in more easily. On a screen I can't help skimming, and afterwards I sometimes can't remember what it said. Seeing the spines lined up on my shelves sometimes reminds me of books I read long ago. When friends visit, we often end up chatting away in front of the shelves. There's no need to pick one or the other. Why not use each according to the kind of book and the purpose of reading?"
     },
     "questions": [
@@ -873,10 +873,10 @@
     "type": "tougou",
     "difficulty": 2,
     "intro": "次のAとBは、「年賀状をやめること」について新聞に寄せられた投書である。",
-    "passage": "A\n今年の年末、長年続けてきた年賀状をやめることにした。毎年百枚近くを書くのは、仕事をしながらでは大きな負担だった。十二月に入ると、週末のたびに住所録を確かめ、宛名を書くことに追われていた。それに、ほとんどの相手とは、ふだんからメールやSNSでやりとりしている。印刷された決まり文句だけの年賀状を送り合うことに、どれほど意味があるのだろうか。正直に言えば、受け取った年賀状を後から読み返すこともほとんどなかった。最後の年賀状には、「これからはメールでご挨拶させてください」と一言添えた。何人かからは、「実は私も迷っていた」という返事が届いた。形だけの習慣なら、思い切ってやめてよいと思う。\nB\n年賀状を出す人が年々減っているという。手間がかかるのは確かで、やめたいという気持ちも分かる。しかし私は、年に一度しか連絡を取らない相手にこそ、年賀状を出し続けたい。学生時代の恩師や、遠くに引っ越した昔の同僚とは、年賀状がなければとっくに縁が切れていただろう。数年前には、恩師からの年賀状に「定年を迎えました」とあったのをきっかけに、久しぶりに会いに行ったこともある。印刷だけで済ませず、一言でも手書きで近況を添えれば、受け取った相手は喜んでくれる。私自身、懐かしい字で書かれた一行を見つけると、それだけで元日の朝がうれしくなる。枚数は減らしても、大切な人とのつながりを保つ手段として、年賀状は残しておきたい。",
+    "passage": "A\n今年の正月を最後に、長年続けてきた年賀状をやめることにした。毎年百枚近くを書くのは、仕事をしながらでは大きな負担だった。十二月に入ると、週末のたびに住所録を確かめ、宛名を書くことに追われていた。それに、ほとんどの相手とは、ふだんからメールやSNSでやりとりしている。印刷された決まり文句だけの年賀状を送り合うことに、どれほど意味があるのだろうか。正直に言えば、受け取った年賀状を後から読み返すこともほとんどなかった。最後の年賀状には、「これからはメールでご挨拶させてください」と一言添えた。何人かからは、「実は私も迷っていた」という返事が届いた。形だけの習慣なら、思い切ってやめてよいと思う。\nB\n年賀状を出す人が年々減っているという。手間がかかるのは確かで、やめたいという気持ちも分かる。しかし私は、年に一度しか連絡を取らない相手にこそ、年賀状を出し続けたい。学生時代の恩師や、遠くに引っ越した昔の同僚とは、年賀状がなければとっくに縁が切れていただろう。数年前には、恩師からの年賀状に「定年を迎えました」とあったのをきっかけに、久しぶりに会いに行ったこともある。印刷だけで済ませず、一言でも手書きで近況を添えれば、受け取った相手は喜んでくれる。私自身、懐かしい字で書かれた一行を見つけると、それだけで元日の朝がうれしくなる。枚数は減らしても、大切な人とのつながりを保つ手段として、年賀状は残しておきたい。",
     "tr": {
-      "zh": "下面的A和B是以“不再寄贺年卡”为主题投给报纸的读者来信。\nA：\n今年年底，我决定不再寄多年来一直寄的贺年卡了。每年写近一百张，一边工作一边写，负担很大。一进入十二月，每个周末都忙着核对通讯录、写收件人姓名地址。而且，和大多数人平时就在用邮件或社交媒体联系。互相寄只有印刷好的套话的贺年卡，到底有多大意义呢？说实话，收到的贺年卡我事后也几乎从来没有再读过。在最后一批贺年卡上，我附了一句：“今后请允许我用邮件向您问候。”有几个人回信说：“其实我也在犹豫。”如果只是走形式的习惯，我认为可以下决心不再继续。\nB：\n据说寄贺年卡的人逐年减少。确实费工夫，想不再寄的心情我也理解。但是我恰恰想继续给一年只联系一次的人寄贺年卡。学生时代的恩师、搬到远方的老同事，如果没有贺年卡，早就断了联系吧。几年前，恩师的贺年卡上写着“我退休了”，我便借此机会去看望了久未见面的他。不只用印刷的，哪怕亲手写一句近况，收到的人也会高兴。我自己也是，一看到用熟悉的字迹写下的一行字，元旦早晨就会变得开心起来。即使减少张数，我也想把贺年卡作为维系和重要的人之间联系的方式保留下来。",
-      "en": "A and B are readers' letters to a newspaper on 'giving up New Year cards'.\nA:\nAt the end of this year I decided to stop the New Year cards I had sent for many years. Writing nearly a hundred every year while working was a heavy burden. Once December came, every weekend went on checking my address book and writing out addresses. Besides, I exchange emails or social-media messages with most of the people anyway. How much meaning is there in sending each other cards with nothing but printed set phrases? To be honest, I hardly ever reread the cards I received. On my last cards I added a line: 'From now on, please allow me to send my greetings by email.' Several people replied, 'Actually, I was wondering about it too.' If it's a custom kept only for form's sake, I think it's fine to take the plunge and stop.\nB:\nThe number of people sending New Year cards is said to fall every year. It certainly takes effort, and I understand the wish to stop. But it is precisely to people I contact only once a year that I want to keep sending cards. With my old teacher from student days and former colleagues who moved far away, I'd have lost touch long ago without them. A few years ago, my teacher's card said he had retired, and that prompted me to go and see him for the first time in years. If, instead of just printing, you add even one handwritten line about how you are, the recipient will be pleased. I myself find that just spotting one line in familiar handwriting brightens my New Year's morning. Even if I send fewer, I want to keep New Year cards as a way of staying connected with people who matter to me."
+      "zh": "下面的A和B是以“不再寄贺年卡”为主题投给报纸的读者来信。\nA：\n我决定以今年新年为最后一次，不再寄多年来一直寄的贺年卡了。每年写近一百张，一边工作一边写，负担很大。一进入十二月，每个周末都忙着核对通讯录、写收件人姓名地址。而且，和大多数人平时就在用邮件或社交媒体联系。互相寄只有印刷好的套话的贺年卡，到底有多大意义呢？说实话，收到的贺年卡我事后也几乎从来没有再读过。在最后一批贺年卡上，我附了一句：“今后请允许我用邮件向您问候。”有几个人回信说：“其实我也在犹豫。”如果只是走形式的习惯，我认为可以下决心不再继续。\nB：\n据说寄贺年卡的人逐年减少。确实费工夫，想不再寄的心情我也理解。但是我恰恰想继续给一年只联系一次的人寄贺年卡。学生时代的恩师、搬到远方的老同事，如果没有贺年卡，早就断了联系吧。几年前，恩师的贺年卡上写着“我退休了”，我便借此机会去看望了久未见面的他。不只用印刷的，哪怕亲手写一句近况，收到的人也会高兴。我自己也是，一看到用熟悉的字迹写下的一行字，元旦早晨就会变得开心起来。即使减少张数，我也想把贺年卡作为维系和重要的人之间联系的方式保留下来。",
+      "en": "A and B are readers' letters to a newspaper on 'giving up New Year cards'.\nA:\nI have decided to stop sending the New Year cards I had sent for many years, with this New Year as the last time. Writing nearly a hundred every year while working was a heavy burden. Once December came, every weekend went on checking my address book and writing out addresses. Besides, I exchange emails or social-media messages with most of the people anyway. How much meaning is there in sending each other cards with nothing but printed set phrases? To be honest, I hardly ever reread the cards I received. On my last cards I added a line: 'From now on, please allow me to send my greetings by email.' Several people replied, 'Actually, I was wondering about it too.' If it's a custom kept only for form's sake, I think it's fine to take the plunge and stop.\nB:\nThe number of people sending New Year cards is said to fall every year. It certainly takes effort, and I understand the wish to stop. But it is precisely to people I contact only once a year that I want to keep sending cards. With my old teacher from student days and former colleagues who moved far away, I'd have lost touch long ago without them. A few years ago, my teacher's card said he had retired, and that prompted me to go and see him for the first time in years. If, instead of just printing, you add even one handwritten line about how you are, the recipient will be pleased. I myself find that just spotting one line in familiar handwriting brightens my New Year's morning. Even if I send fewer, I want to keep New Year cards as a way of staying connected with people who matter to me."
     },
     "questions": [
       {

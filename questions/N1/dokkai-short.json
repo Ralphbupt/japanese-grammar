@@ -431,8 +431,8 @@
         ],
         "answer": 3,
         "why": {
-          "zh": "依据：「変化を乱れと断じる前に、なぜその言い方が広まったのか、従来の表現では言い表せなかった何を担っているのかを問うほうが、はるかに実りがあるのではないか」\n推理：句末「〜のではないか」是委婉的主张。「乱れと断じる」＝断定为混乱，「なぜ広まったのか」＝流行的理由，「何を担っているのか」＝承担的作用，「実りがある」＝有益，选项逐项换了说法。",
-          "en": "Evidence: 「変化を乱れと断じる前に、なぜその言い方が広まったのか、従来の表現では言い表せなかった何を担っているのかを問うほうが、はるかに実りがあるのではないか」.\nReasoning: The ending 「〜のではないか」 is a softened claim. 「乱れと断じる」 = write it off as decay, 「なぜ広まったのか」 = the reason it spread, 「何を担っているのか」 = the role it plays, 「実りがある」 = worthwhile; the option rewords each part."
+          "zh": "依据：「変化を乱れと断じる前に、なぜその言い方が広まったのか、従来の表現では言い表せなかった何を担っているのかを問うほうが、はるかに実りがあるのではないか」\n推理：句末「〜のではないか」是委婉的主张。「乱れと断じる」＝断定为混乱，「なぜその言い方が広まったのか」＝流行的理由，「何を担っているのか」＝承担的作用，「実りがある」＝有益，选项逐项换了说法。",
+          "en": "Evidence: 「変化を乱れと断じる前に、なぜその言い方が広まったのか、従来の表現では言い表せなかった何を担っているのかを問うほうが、はるかに実りがあるのではないか」.\nReasoning: The ending 「〜のではないか」 is a softened claim. 「乱れと断じる」 = write it off as decay, 「なぜその言い方が広まったのか」 = the reason it spread, 「何を担っているのか」 = the role it plays, 「実りがある」 = worthwhile; the option rewords each part."
         },
         "wrong": [
           {
@@ -1665,13 +1665,13 @@
         ],
         "answer": 2,
         "why": {
-          "zh": "依据：「元の原稿から第二章をそっくり取り除いてみせた」「少しずつ削れば、文章の呼吸はどこもかしこも浅くなる」\n推理：总编整章拿掉，剩下部分一字未动，原有的“呼吸”保住了；笔者处处删字，节奏全被打乱。\n容易错：两人都是删三成，区别在删的方式，不在删的多少。",
-          "en": "Evidence: 「元の原稿から第二章をそっくり取り除いてみせた」「少しずつ削れば、文章の呼吸はどこもかしこも浅くなる」\nReasoning: He removed a whole chapter and left the rest untouched, so its natural rhythm survived; trimming everywhere spoils it.\nTrap: The difference is how they cut, not how much."
+          "zh": "依据：「元の原稿から第二章をそっくり取り除いてみせた」「少しずつ削れば、文章の呼吸はどこもかしこも浅くなる」\n推理：总编整章拿掉，剩下部分一字未动，原有的“呼吸”保住了；笔者处处删字，节奏全被打乱。\n容易错：文中没有比较两人删了多少，对比的是删的方式。",
+          "en": "Evidence: 「元の原稿から第二章をそっくり取り除いてみせた」「少しずつ削れば、文章の呼吸はどこもかしこも浅くなる」\nReasoning: He removed a whole chapter and left the rest untouched, so its natural rhythm survived; trimming everywhere spoils it.\nTrap: The text never compares how much each cut; the contrast is in how they cut."
         },
         "wrong": [
           {
-            "zh": "任务都是「三割削る」，文中对比的是删法，不是分量。",
-            "en": "Both were cutting 「三割」; the contrast is in the method, not the amount."
+            "zh": "文中只说笔者被要求「三割削る」，没有说总编删得更少；对比的是删法，不是分量。",
+            "en": "The text says only that the writer was told to cut 「三割」, never that the editor cut less; the contrast is in the method, not the amount."
           },
           {
             "zh": "总编当场「取り除いてみせた」，文中没有提到和作家商量。",

@@ -65,7 +65,7 @@
         "answer": 0,
         "why": {
           "zh": "依据：「申し込みは、教室が 始まる 前の 月の 20日までに、電話か センターの 受付で して ください」。\n推理：李先生想「来月から」上课，「始まる 前の 月」＝开始的前一个月，也就是这个月，所以是这个月20日之前；方式是电话或前台。钱是「教室の 日に」付，报名时不用付。",
-          "en": "Evidence: 「申し込みは、教室が 始まる 前の 月の 20日までに、電話か センターの 受付で して ください」.\nReasoning: Li wants to start 「来月から」, so 「始まる 前の 月」, the month before it starts, is this month: by the 20th of this month, by phone or at the desk. Payment is 「教室の 日に」, not when applying."
+          "en": "Evidence: 「申し込みは、教室が 始まる 前の 月の 20日までに、電話か センターの 受付で して ください」.\nReasoning: Lee wants to start 「来月から」, so 「始まる 前の 月」, the month before it starts, is this month: by the 20th of this month, by phone or at the desk. Payment is 「教室の 日に」, not when applying."
         },
         "wrong": [
           null,
@@ -277,7 +277,7 @@
         "wrong": [
           {
             "zh": "A是练习说话、有N4，但在星期二下午，张同学要打工。",
-            "en": "A is speaking practice for N4, but it's Tuesday afternoon, when Zhang works."
+            "en": "A is speaking practice for N4, but it's Tuesday afternoon, when Chan works."
           },
           {
             "zh": "B时间和水平都可以，但内容是汉字读写，不是说话练习。",
@@ -285,7 +285,7 @@
           },
           {
             "zh": "C是说话练习、在星期五，但要N2以上，张同学在N4班，不能参加。",
-            "en": "C is speaking practice on Friday, but it's for N2 and above; Zhang is in N4."
+            "en": "C is speaking practice on Friday, but it's for N2 and above; Chan is in N4."
           },
           null
         ]

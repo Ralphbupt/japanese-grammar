@@ -175,10 +175,10 @@
         "options": ["お母さんに 電話を します", "エマさんに 電話を します", "エマさんの ばんごはんを つくります", "十一時に 友だちの うちへ 行きます"],
         "okj": [null, null, "エマさんの晩ご飯を作ります", "十一時に友達のうちへ行きます"],
         "answer": 0,
-        "why": { "zh": "依据：「リンさんの お母さんから 電話が ありました」；「あとで 電話して くださいと 言って いました」\n推理：说「あとで 電話して ください」的是林的妈妈，请林回头给她打电话。所以林之后要给妈妈打电话。", "en": "Evidence: 「リンさんの お母さんから 電話が ありました」; 「あとで 電話して くださいと 言って いました」\nReasoning: The one who said 「あとで 電話して ください」 was Rin's mother, asking Rin to call her back later. So Rin will call her mother." },
+        "why": { "zh": "依据：「リンさんの お母さんから 電話が ありました」；「あとで 電話して くださいと 言って いました」\n推理：说「あとで 電話して ください」的是林的妈妈，请林回头给她打电话。所以林之后要给妈妈打电话。", "en": "Evidence: 「リンさんの お母さんから 電話が ありました」; 「あとで 電話して くださいと 言って いました」\nReasoning: The one who said 「あとで 電話して ください」 was Lin's mother, asking Lin to call her back later. So Lin will call her mother." },
         "wrong": [
           null,
-          { "zh": "便条是艾玛写的，但请林打电话的是妈妈，要打给妈妈，不是艾玛。", "en": "Emma wrote the note, but it was her mother who asked Rin to call, so the call is to her mother, not Emma." },
+          { "zh": "便条是艾玛写的，但请林打电话的是妈妈，要打给妈妈，不是艾玛。", "en": "Emma wrote the note, but it was her mother who asked Lin to call, so the call is to her mother, not Emma." },
           { "zh": "艾玛在朋友家吃，「わたしの ばんごはんは いりません」，不用给她做饭。", "en": "Emma eats at a friend's: 「わたしの ばんごはんは いりません」, so no dinner is needed for her." },
           { "zh": "去朋友家的是艾玛，十一点是她回来的时间。", "en": "It's Emma who's at a friend's; eleven is when she comes back." }
         ]
@@ -363,7 +363,7 @@
         "okj": ["お母さんが もう あげたから", "姉が セーターは いらないと 言ったから", null, "セーターより 帽子が 安かったから"],
         "answer": 0,
         "why": {
-          "zh": "依据：「先週 母が 買って、あねに あげました。ですから、わたしは…白い ぼうしを 買いました」\n推理：姐姐想要的毛衣，妈妈上星期已经送了。「ですから」＝“所以”，因为这个，里娜改买了帽子。",
+          "zh": "依据：「先週 母が 買って、あねに あげました。ですから、わたしは…白い ぼうしを 買いました」\n推理：姐姐想要的毛衣，妈妈上星期已经送了。「ですから」＝“所以”，因为这个，莉娜改买了帽子。",
           "en": "Evidence: 「先週 母が 買って、あねに あげました。ですから、わたしは…白い ぼうしを 買いました」\nReasoning: Mum already gave the sister the sweater she wanted last week. 「ですから」 = \"so\": that is why Rina bought a hat instead."
         },
         "wrong": [

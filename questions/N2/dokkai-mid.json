@@ -158,7 +158,7 @@
       {
         "q": "今年の訓練で時間がかかったのはなぜか。",
         "tr": {
-          "zh": "今年的训练为什么花了很长时间？",
+          "zh": "今年的演习为什么花了很长时间？",
           "en": "Why did this year's drill take a long time?"
         },
         "options": [
@@ -207,7 +207,7 @@
         },
         "wrong": [
           {
-            "zh": "作者认为以前的演习只养成了「決められた手順をなぞる習慣」，训练的目的「手順を覚えることではなく」。",
+            "zh": "作者认为以前的演习只养成了「決められた手順をなぞる習慣」，演习的目的「手順を覚えることではなく」。",
             "en": "The writer says past drills only built 「決められた手順をなぞる習慣」; the aim is 「手順を覚えることではなく」."
           },
           {
@@ -563,7 +563,7 @@
     "difficulty": 2,
     "passage": "三年前、東京の会社を辞めて、瀬戸内海の小さな島に移り住んだ。都会の満員電車にうんざりしていたし、海の近くでのんびり暮らしたいという気持ちもあった。仕事はインターネットでできるものを選び、古い一軒家を借りた。\n移住する前は、島の人たちに受け入れてもらえるかが一番の心配だった。しかし、実際に困ったのは別のことだった。島の人たちは親切で、引っ越した翌日には野菜や魚を持って次々に訪ねてきてくれた。ありがたかったが、私がいつ起きて、どこへ出かけたかまで、すぐに島中に知られてしまう。ある朝、少し遠くの浜まで散歩しただけなのに、昼には「今朝は北の浜にいたね」と声をかけられた。都会での一人暮らしに慣れていた私には、それがなかなか息苦しかった。\nところが、去年の冬、私が熱を出して寝込んだとき、そのことを知った近所の人が、何も言わなくても薬や食事を届けてくれた。いつもの時間に私の姿を港で見かけなかったので、様子がおかしいと思ったのだという。そのとき、私が息苦しいと感じていたものは、ここでは人を守る仕組みでもあるのだと気づいた。互いの生活をよく知っているからこそ、誰かの異変にすぐ気づけるのだ。\n今でも、すべてを知られることに抵抗がないわけではない。一人になりたい日には、誰にも会わない時間を選んで出かけることもある。それでも、都会で手に入れた自由と引きかえに、私は何かを失っていたのかもしれないと思うようになった。",
     "tr": {
-      "zh": "三年前，我辞掉东京公司的工作，搬到了濑户内海的一座小岛上。我受够了城市里的满员电车，也想在海边悠闲地生活。我选了能在网上做的工作，租了一栋老房子。\n搬来之前，我最担心的是岛上的人能不能接纳我。但实际让我为难的却是另一件事。岛上的人很热情，搬来的第二天就接二连三地带着蔬菜和鱼来看我。我很感激，可我几点起床、去了哪里，很快就会传遍全岛。有一天早上，我只是散步走到稍远的海滩，到了中午就有人跟我说：“今天早上你在北边海滩吧。”对习惯了城市独居生活的我来说，这让我相当喘不过气。\n然而去年冬天，我发烧卧床时，得知此事的邻居什么都没说就给我送来了药和饭。据说是因为平常那个时间在港口没看到我，觉得不对劲。那时我才意识到，我觉得让人喘不过气的东西，在这里也是保护人的机制。正因为彼此很了解对方的生活，才能很快察觉到谁出了异常。\n到现在，我也并不是对一切都被人知道毫无抵触。想一个人待着的日子，我有时会挑碰不到人的时间出门。尽管如此，我开始觉得，以在城市得到的自由为代价，我也许失去了某些东西。",
+      "zh": "三年前，我辞掉东京公司的工作，搬到了濑户内海的一座小岛上。我受够了城市里的满员电车，也想在海边悠闲地生活。我选了能在网上做的工作，租了一栋老房子。\n搬来之前，我最担心的是岛上的人能不能接纳我。但实际让我为难的却是另一件事。岛上的人很热情，搬来的第二天就接二连三地带着蔬菜和鱼来看我。我很感激，可我几点起床、去了哪里，很快就会传遍全岛。有一天早上，我只是散步走到稍远的海滩，到了中午就有人跟我说：“今天早上你在北边海滩吧。”对习惯了城市独居生活的我来说，这让我相当喘不过气。\n然而去年冬天，我发烧卧床时，我什么都没说，得知此事的邻居就给我送来了药和饭。据说是因为平常那个时间在港口没看到我，觉得不对劲。那时我才意识到，我觉得让人喘不过气的东西，在这里也是保护人的机制。正因为彼此很了解对方的生活，才能很快察觉到谁出了异常。\n到现在，我也并不是对一切都被人知道毫无抵触。想一个人待着的日子，我有时会挑碰不到人的时间出门。尽管如此，我开始觉得，以在城市得到的自由为代价，我也许失去了某些东西。",
       "en": "Three years ago I quit my job at a Tokyo company and moved to a small island in the Seto Inland Sea. I was fed up with packed city trains, and I also wanted to live a relaxed life near the sea. I chose work I could do online and rented an old house.\nBefore moving, my biggest worry was whether the islanders would accept me. But what actually troubled me was something else. The islanders were kind; the day after I moved in, one after another they came round with vegetables and fish. I was grateful, but even what time I got up and where I went soon became known all over the island. One morning I merely walked to a beach a little further off, and by noon someone said to me, \"You were on the north beach this morning, weren't you?\" Used to living alone in the city, I found that quite suffocating.\nLast winter, though, when I was in bed with a fever, neighbours who had heard brought me medicine and meals without my saying a word. They said they'd thought something was wrong because they hadn't seen me at the harbour at my usual time. Then I realised that what I had found suffocating is, here, also a system that protects people. It is precisely because they know each other's lives so well that they notice at once when something is wrong with someone.\nEven now, I'm not entirely comfortable with everything about me being known. On days when I want to be alone, I sometimes choose a time to go out when I won't meet anyone. Still, I've come to think that in exchange for the freedom I gained in the city, I may have been losing something."
     },
     "questions": [
@@ -1280,7 +1280,7 @@
         ],
         "answer": 0,
         "why": {
-          "zh": "依据：「そのためには、話がどこに向かっているのかを考えながら聞かなければならない」。\n推理：新写法只记「決まったこと、決まらなかったこと、誰が何をするか」三点，「そのためには」说明为此要一边想讨论的方向一边听。",
+          "zh": "依据：「そのためには、話がどこに向かっているのかを考えながら聞かなければならない」。\n推理：新写法只记「決まったこと、決まらなかったこと、次の会議までに誰が何をするか」三点，「そのためには」说明为此要一边想讨论的方向一边听。",
           "en": "Evidence: 「そのためには、話がどこに向かっているのかを考えながら聞かなければならない」.\nReasoning: The new method records only the three items; 「そのためには」 says this requires listening while tracking where the talk is going."
         },
         "wrong": [
@@ -2020,10 +2020,10 @@
     },
     "questions": [
       {
-        "q": "筆者が初めのうち驚いたのは、どのようなことか。",
+        "q": "手伝いを始めたころ、筆者はどのようなことを経験したか。",
         "tr": {
-          "zh": "作者起初感到吃惊的是什么事？",
-          "en": "What surprised the writer at first?"
+          "zh": "刚开始帮忙的时候，作者经历了什么样的事？",
+          "en": "What did the writer experience when they first started helping?"
         },
         "difficulty": 1,
         "options": [
@@ -2127,10 +2127,10 @@
     "id": "n2-dk-320",
     "type": "mid",
     "difficulty": 2,
-    "passage": "春から一人暮らしを始める息子のために、洗濯機の使い方を紙に書くことにした。息子はこれまで、洗濯機のふたを開けたことすらない。最初に書いたのは次のようなものだった。「洗濯物を入れる。洗剤を入れる。いつものコースでスタート」。\n書き終えてから、試しに夫に読んでもらった。夫も家の洗濯をしたことはほとんどない。紙を手にした夫は、洗濯機の前でしばらく動かなかった。洗剤はどこに入れるのか。どのくらい入れるのか。そもそも「いつものコース」とはどれなのか。私が当たり前だと思っていたことは、紙の上には一つも書かれていなかったのである。\n書き直すうちに、もう一つ気づいたことがあった。私は洗濯機に入れる前に、必ずポケットの中を確かめている。ティッシュが一枚入っていただけで、黒い服が白い紙くずだらけになるからだ。色の濃い服と白い服を分けるのも、ネットに入れる服を選ぶのも、考えずに手が動いていた。こうした手順は、洗濯機の説明書にも書かれていない。\n結局、紙は三枚になった。最初の一行は「洗う前にポケットを全部見る」である。洗剤の入れ口は、洗濯機の写真に矢印をつけて示した。\n引っ越して一か月後、息子から電話があった。「セーターって洗濯機で洗っていいの」。三枚の紙のどこにも、セーターのことは書いていなかった。知らない人に向けて書くというのは、自分の知っていることを全部書き出すことではなく、相手がどこで立ち止まるかを想像することなのだと思う。ただ、それを全部想像するのは、やはり難しい。",
+    "passage": "春から一人暮らしを始める息子のために、洗濯機の使い方を紙に書くことにした。息子はこれまで、洗濯機のふたを開けたことすらない。最初に書いたのは次のようなものだった。「洗濯物を入れる。洗剤を入れる。いつものコースでスタート」。\n書き終えてから、試しに夫に読んでもらった。夫も家の洗濯をしたことはほとんどない。紙を手にした夫は、洗濯機の前でしばらく動かなかった。洗剤はどこに入れるのか。どのくらい入れるのか。そもそも「いつものコース」とはどれなのか。私が当たり前だと思っていたことは、紙の上には一つも書かれていなかったのである。\n書き直すうちに、もう一つ気づいたことがあった。私は洗濯機に入れる前に、必ずポケットの中を確かめている。ティッシュが一枚入っていただけで、黒い服が白い紙くずだらけになるからだ。色の濃い服と白い服を分けるのも、ネットに入れる服を選ぶのも、考えずに手が動いていた。こうした手順も、最初の紙には書いていなかった。\n結局、紙は三枚になった。最初の一行は「洗う前にポケットを全部見る」である。洗剤の入れ口は、洗濯機の写真に矢印をつけて示した。\n引っ越して一か月後、息子から電話があった。「セーターって洗濯機で洗っていいの」。三枚の紙のどこにも、セーターのことは書いていなかった。知らない人に向けて書くというのは、自分の知っていることを全部書き出すことではなく、相手がどこで立ち止まるかを想像することなのだと思う。ただ、それを全部想像するのは、やはり難しい。",
     "tr": {
-      "zh": "为了春天开始一个人生活的儿子，我决定把洗衣机的用法写在纸上。儿子到现在连洗衣机的盖子都没掀开过。我最初写的是这样的：“放进要洗的衣服。放洗衣液。用平常的模式启动。”\n写完以后，我先让丈夫读了一遍试试。丈夫也几乎没洗过家里的衣服。他拿着纸，在洗衣机前好一会儿没动。洗衣液放在哪儿？放多少？说到底，“平常的模式”是哪一个？我认为理所当然的事，纸上一件也没写。\n在重写的过程中，我又发现了一件事。我在把衣服放进洗衣机之前，一定会检查口袋。因为哪怕只有一张纸巾，黑衣服也会沾满白色纸屑。把深色衣服和白衣服分开、挑出要装进洗衣网的衣服，这些我都是不假思索、手自己就动了。这样的步骤，洗衣机的说明书上也没有写。\n结果，写了整整三页。第一行是“洗之前把口袋全看一遍”。洗衣液的投放口，我在洗衣机的照片上加了箭头标出来。\n搬走一个月后，儿子打来电话：“毛衣能用洗衣机洗吗？”三页纸上哪儿都没写毛衣的事。我想，为不懂的人写说明，不是把自己知道的全部写出来，而是去想象对方会在哪里停下来不知所措。只是，要把这些全都想到，果然还是很难。",
-      "en": "For my son, who starts living on his own this spring, I decided to write out how to use the washing machine. He has never so much as opened its lid. The first thing I wrote went like this: “Put the laundry in. Put the detergent in. Start on the usual setting.”\nWhen I had finished, I asked my husband to read it as a test. He has hardly ever done the laundry either. Paper in hand, he stood in front of the machine without moving for some time. Where does the detergent go? How much? And which one is “the usual setting” anyway? Not one of the things I took for granted was written on the page.\nWhile rewriting it I noticed something else. Before anything goes into the machine, I always check the pockets, because a single tissue is enough to cover black clothes in white bits of paper. Separating dark clothes from white ones, choosing which clothes go in a laundry net: my hands did all this without my thinking. Steps like these are not in the machine's manual either.\nIn the end it came to three pages. The first line is “Check every pocket before washing.” For the detergent compartment I used a photo of the machine with an arrow.\nA month after he moved out, my son called. “Can I put a sweater in the washing machine?” Nowhere on those three pages had I said anything about sweaters. Writing for someone who doesn't know, I think, is not writing down everything you know but imagining where they will get stuck. Still, imagining all of that really is hard."
+      "zh": "为了春天开始一个人生活的儿子，我决定把洗衣机的用法写在纸上。儿子到现在连洗衣机的盖子都没掀开过。我最初写的是这样的：“放进要洗的衣服。放洗衣液。用平常的模式启动。”\n写完以后，我先让丈夫读了一遍试试。丈夫也几乎没洗过家里的衣服。他拿着纸，在洗衣机前好一会儿没动。洗衣液放在哪儿？放多少？说到底，“平常的模式”是哪一个？我认为理所当然的事，纸上一件也没写。\n在重写的过程中，我又发现了一件事。我在把衣服放进洗衣机之前，一定会检查口袋。因为哪怕只有一张纸巾，黑衣服也会沾满白色纸屑。把深色衣服和白衣服分开、挑出要装进洗衣网的衣服，这些我都是不假思索、手自己就动了。这样的步骤，最初那张纸上也没有写。\n结果，写了整整三页。第一行是“洗之前把口袋全看一遍”。洗衣液的投放口，我在洗衣机的照片上加了箭头标出来。\n搬走一个月后，儿子打来电话：“毛衣能用洗衣机洗吗？”三页纸上哪儿都没写毛衣的事。我想，为不懂的人写说明，不是把自己知道的全部写出来，而是去想象对方会在哪里停下来不知所措。只是，要把这些全都想到，果然还是很难。",
+      "en": "For my son, who starts living on his own this spring, I decided to write out how to use the washing machine. He has never so much as opened its lid. The first thing I wrote went like this: “Put the laundry in. Put the detergent in. Start on the usual setting.”\nWhen I had finished, I asked my husband to read it as a test. He has hardly ever done the laundry either. Paper in hand, he stood in front of the machine without moving for some time. Where does the detergent go? How much? And which one is “the usual setting” anyway? Not one of the things I took for granted was written on the page.\nWhile rewriting it I noticed something else. Before anything goes into the machine, I always check the pockets, because a single tissue is enough to cover black clothes in white bits of paper. Separating dark clothes from white ones, choosing which clothes go in a laundry net: my hands did all this without my thinking. Steps like these were not on my first sheet either.\nIn the end it came to three pages. The first line is “Check every pocket before washing.” For the detergent compartment I used a photo of the machine with an arrow.\nA month after he moved out, my son called. “Can I put a sweater in the washing machine?” Nowhere on those three pages had I said anything about sweaters. Writing for someone who doesn't know, I think, is not writing down everything you know but imagining where they will get stuck. Still, imagining all of that really is hard."
     },
     "questions": [
       {
@@ -2157,8 +2157,8 @@
             "en": "He 「洗濯をしたことはほとんどない」."
           },
           {
-            "zh": "文中说说明书上也没写那些步骤，没有说说明书更好懂。",
-            "en": "The manual also lacks those steps; it is not said to be clearer."
+            "zh": "文中没有提到洗衣机的说明书，也没有拿它作比较。",
+            "en": "The machine's manual is never mentioned or compared."
           },
           null,
           {
@@ -3041,7 +3041,7 @@
     "difficulty": 2,
     "passage": "私の住む町の駅前には、古い時計台があります。この時計は、昔から三分進んでいました。町の人はみな知っていて、「時計台で八時なら、本当はまだ七時五十七分」と頭の中で引き算をするのが当たり前になっていました。\n数年前、時計台の修理が行われました。役場で担当になったのは私です。業者の方が「せっかくなので正確に合わせておきます」と言うので、深く考えずにお願いしました。修理には二週間かかり、その間、時計台には大きな布がかけられていました。\nところが、修理の翌週から、役場に電話がかかってくるようになりました。「時計台を見て間に合うと思ったのに、電車が出た後だった」というのです。駅まであと少しのところで時計台を見上げ、まだ三分あると思って歩くのをゆるめた人が、何人もいたのでした。正確になったはずの時計が、かえって人を遅らせていたのです。\n話を聞いて回ると、昔の駅長さんが、乗り遅れる客が少しでも減るようにとわざと進めたのだ、と言う人もいました。本当かどうかは分かりません。ただ、町の人がこの三分を、間違いではなく「おまけの時間」として使ってきたことは確かでした。\n結局、時計台は元の三分進んだ状態に戻されました。時計の役目は正しい時刻を示すことだと私は思っていましたが、町の人にとって、あの時計は毎日の暮らしのリズムの一部だったのです。今でも、時計台の下で走り出す人を見ると、少しほっとします。",
     "tr": {
-      "zh": "我住的镇子的车站前，有一座老钟楼。这座钟从很早以前就快三分钟。镇上的人都知道，“钟楼上是八点，其实才七点五十七分”——在脑子里做减法已经成了理所当然的事。\n几年前，钟楼进行了维修，镇政府负责这件事的是我。维修的师傅说“难得修一次，顺便给您调准”，我没多想就拜托他了。维修花了两周，这期间钟楼上一直罩着一大块布。\n可是，从维修后的第二周起，镇政府就开始接到电话。对方说：“看了钟楼以为来得及，结果电车已经开走了。”好几个人在快到车站的时候抬头看钟，以为还有三分钟，就放慢了脚步。本该变准的钟，反而让人迟到了。\n我四处打听，有人说，是从前的站长为了尽量减少误车的乘客，故意把钟调快的。是不是真的不得而知。不过可以肯定的是，镇上的人一直把这三分钟当作“多出来的时间”来用，而不是当作错误。\n最后，钟楼又被调回了原来快三分钟的状态。我原以为钟的职责就是显示正确的时间，但对镇上的人来说，那座钟是日常生活节奏的一部分。现在每当看到有人在钟楼下拔腿就跑，我都会有点安心。",
+      "zh": "我住的镇子的车站前，有一座老钟楼。这座钟从很早以前就快三分钟。镇上的人都知道，“钟楼上是八点，其实才七点五十七分”——在脑子里做减法已经成了理所当然的事。\n几年前，钟楼进行了维修，镇政府负责这件事的是我。维修的师傅说“难得修一次，顺便给您调准”，我没多想就拜托他了。维修花了两周，这期间钟楼上一直罩着一大块布。\n可是，从修好后的下一周起，镇政府就开始接到电话。对方说：“看了钟楼以为来得及，结果电车已经开走了。”好几个人在快到车站的时候抬头看钟，以为还有三分钟，就放慢了脚步。本该变准的钟，反而让人迟到了。\n我四处打听，有人说，是从前的站长为了尽量减少误车的乘客，故意把钟调快的。是不是真的不得而知。不过可以肯定的是，镇上的人一直把这三分钟当作“多出来的时间”来用，而不是当作错误。\n最后，钟楼又被调回了原来快三分钟的状态。我原以为钟的职责就是显示正确的时间，但对镇上的人来说，那座钟是日常生活节奏的一部分。现在每当看到有人在钟楼下拔腿就跑，我都会有点安心。",
       "en": "In front of the station in my town stands an old clock tower. For as long as anyone remembers, the clock ran three minutes fast. Everyone in town knew it, and doing the subtraction in your head — 'if the tower says eight, it's really only 7:57' — had become second nature.\nA few years ago the clock tower was repaired, and I was the official at the town office in charge. The repairer said, 'Since we're at it, I'll set it exactly right,' and without much thought I asked him to go ahead. The repair took two weeks, and all that time the tower was covered with a large cloth.\nBut from the week after the repair, the office began getting phone calls. 'I looked at the clock tower and thought I was in time, but the train had already left,' people said. Several people, close to the station, had looked up at the tower, thought they still had three minutes, and slowed down. The clock that should now have been accurate was actually making people late.\nWhen I went round asking, some said a stationmaster long ago had deliberately set it fast so that fewer passengers would miss their trains. Whether that's true, I don't know. But it was certain that the townspeople had been using those three minutes not as an error but as 'bonus time'.\nIn the end the clock tower was set back to its old three minutes fast. I had thought a clock's job was to show the correct time, but for the people of the town, that clock was part of the rhythm of daily life. Even now, when I see someone break into a run beneath the tower, I feel a little relieved."
     },
     "questions": [
@@ -3155,14 +3155,14 @@
     "difficulty": 2,
     "passage": "絵本の翻訳を仕事にしている。英語の絵本を日本語にするのだが、原稿ができあがると、私は必ずそれを子どもたちの前で読むことにしている。近所の図書館のおはなし会に頼んで、時間をもらうのだ。\n始めたのは、十年ほど前の失敗がきっかけだった。ある絵本の訳を、意味の正確さには自信を持って出版社に渡した。ところが、出版された本を図書館で読み聞かせてみると、子どもたちが途中でそわそわし始めた。原因はすぐに分かった。一つの文が長すぎて、読んでいる私自身が息継ぎに困るのだ。目で読めば何の問題もない文が、声に出すと聞き手を置いていってしまう。\n絵本は、多くの場合、大人が子どもに読んで聞かせるものだ。字を読むのは大人で、子どもは耳で聞きながら絵を見ている。つまり、絵本の訳文は、紙の上ではなく、空気の中で完成するのである。\nそれ以来、子どもたちの反応から学ぶことは多い。ページをめくる直前に笑わせる文を置くと、めくった瞬間にもう一度笑いが起きる。逆に、めくった後まで文が続くと、子どもの目はもう次の絵に移っていて、言葉は届かない。ある男の子からは、「このクマ、さっきと話し方が違う」と言われたこともある。確かに、前のページで「ぼく」と言っていたクマが、そこでは「おれ」になっていた。\n子どもは遠慮なく退屈し、遠慮なく笑う。だからこそ、どんな編集者よりも厳しい読者なのだ。",
     "tr": {
-      "zh": "我的工作是翻译绘本，把英文绘本译成日文。每次译稿完成，我一定会在孩子们面前读一遍。我会拜托附近图书馆的故事会，借一点时间。\n起因是大约十年前的一次失败。当时我对某本绘本译文的意思准确性很有信心，就交给了出版社。可是，书出版后我在图书馆给孩子们读，他们读到一半就开始坐不住了。原因我马上就明白了：一句话太长，连读的我自己都不知道在哪儿换气。用眼睛看毫无问题的句子，一念出声，就把听的人甩在了后面。\n绘本大多是大人读给孩子听的。看字的是大人，孩子一边用耳朵听，一边看画。也就是说，绘本的译文不是在纸上，而是在空气中完成的。\n从那以后，我从孩子们的反应里学到了很多。在翻页之前放一句逗笑的话，翻页的瞬间会再笑一次。反过来，如果句子延续到翻页之后，孩子的眼睛早已移到下一幅画上，话就传不到了。还有个男孩对我说过：“这只熊，说话和刚才不一样。”确实，前一页自称“ぼく”的熊，到这一页变成了“おれ”。\n孩子会毫不客气地觉得无聊，也会毫不客气地大笑。正因如此，他们是比任何编辑都严格的读者。",
+      "zh": "我的工作是翻译绘本，把英文绘本译成日文。每次译稿完成，我一定会在孩子们面前读一遍。我会拜托附近图书馆的故事会，借一点时间。\n起因是大约十年前的一次失败。当时我对某本绘本译文的意思准确性很有信心，就交给了出版社。可是，书出版后我在图书馆给孩子们读，他们听到一半就开始坐不住了。原因我马上就明白了：一句话太长，连读的我自己都不知道在哪儿换气。用眼睛看毫无问题的句子，一念出声，就把听的人甩在了后面。\n绘本大多是大人读给孩子听的。看字的是大人，孩子一边用耳朵听，一边看画。也就是说，绘本的译文不是在纸上，而是在空气中完成的。\n从那以后，我从孩子们的反应里学到了很多。在翻页之前放一句逗笑的话，翻页的瞬间会再笑一次。反过来，如果句子延续到翻页之后，孩子的眼睛早已移到下一幅画上，话就传不到了。还有个男孩对我说过：“这只熊，说话和刚才不一样。”确实，前一页自称“ぼく”的熊，到这一页变成了“おれ”。\n孩子会毫不客气地觉得无聊，也会毫不客气地大笑。正因如此，他们是比任何编辑都严格的读者。",
       "en": "I translate picture books, turning English picture books into Japanese. Whenever a draft is finished, I always read it aloud to children. I ask the story time at the local library to give me some time.\nIt began with a failure about ten years ago. I handed a translation of a picture book to the publisher, confident it was accurate in meaning. But when I read the published book aloud at the library, the children grew restless halfway through. I saw why at once: the sentences were so long that I myself, reading them, didn't know where to breathe. Sentences that pose no problem to the eye leave the listener behind once spoken.\nPicture books are, most of the time, read aloud by adults to children. The adult reads the words; the child listens and looks at the pictures. In other words, a picture-book translation is completed not on paper but in the air.\nSince then I have learned a great deal from the children's reactions. Put a funny line just before a page turn, and there is a second laugh the moment the page turns. If instead a sentence runs on past the turn, the child's eyes have already moved to the next picture and the words don't reach them. Once a boy told me, 'This bear talks differently from before.' Sure enough, the bear that called itself 'boku' on the previous page had become 'ore' there.\nChildren are bored without reserve and laugh without reserve. That is exactly why they are stricter readers than any editor."
     },
     "questions": [
       {
         "q": "子どもたちが途中でそわそわし始めたのは、なぜか。",
         "tr": {
-          "zh": "孩子们读到一半开始坐不住，是为什么？",
+          "zh": "孩子们听到一半开始坐不住，是为什么？",
           "en": "Why did the children grow restless halfway through?"
         },
         "difficulty": 1,
@@ -3267,10 +3267,10 @@
     "id": "n2-dk-330",
     "type": "mid",
     "difficulty": 2,
-    "passage": "同じ会社に八年も勤めていれば、社内で迷うことなどないと思っていた。この春、営業部から企画部に移った初日のことである。企画部は本社ビルの九階にある。毎日出入りしていたビルだが、営業部のある二階より上には、ほとんど行ったことがなかった。\n朝の会議に出ようとして、私はさっそく迷った。会議室の番号を頼りに廊下を進むと、行き止まりになっている。九階は途中で壁に仕切られていて、反対側へ行くには一度八階に下りなければならなかったのだ。会議には五分遅れた。\nその日の午後、隣の席の先輩が、一枚の紙を黙って私の机に置いていった。手書きの九階の地図だった。会議室や給湯室の場所だけではない。「この会議室、午後は西日で暑い」「コピー機は奥のほうが速い」「経費のことは吉田さん、印刷のことは中村さん」と、小さな字で書き込みがしてあった。\n後で聞くと、先輩も異動してきたとき、同じように迷ったのだそうだ。地図は、そのとき自分のために作ったものに、少しずつ書き足してきたものだという。\n使ってみて分かったのは、役に立ったのは部屋の場所より書き込みのほうだったということだ。部屋はそのうち覚える。しかし、誰に何を聞けばいいかは、何か月いても分からないことがある。あの紙は、九階の地図であると同時に、職場の人の地図でもあった。\n今年、私の課に新人が来た。私も地図を描いてみたが、書き込みはまだ先輩の半分にも足りない。",
+    "passage": "同じ会社に八年も勤めていれば、社内で迷うことなどないと思っていた。去年の春、営業部から企画部に移った初日のことである。企画部は本社ビルの九階にある。毎日出入りしていたビルだが、営業部のある二階より上には、ほとんど行ったことがなかった。\n朝の会議に出ようとして、私はさっそく迷った。会議室の番号を頼りに廊下を進むと、行き止まりになっている。九階は途中で壁に仕切られていて、反対側へ行くには一度八階に下りなければならなかったのだ。会議には五分遅れた。\nその日の午後、隣の席の先輩が、一枚の紙を黙って私の机に置いていった。手書きの九階の地図だった。会議室や給湯室の場所だけではない。「この会議室、午後は西日で暑い」「コピー機は奥のほうが速い」「経費のことは吉田さん、印刷のことは中村さん」と、小さな字で書き込みがしてあった。\n後で聞くと、先輩も異動してきたとき、同じように迷ったのだそうだ。地図は、そのとき自分のために作ったものに、少しずつ書き足してきたものだという。\n使ってみて分かったのは、役に立ったのは部屋の場所より書き込みのほうだったということだ。部屋はそのうち覚える。しかし、誰に何を聞けばいいかは、何か月いても分からないことがある。あの紙は、九階の地図であると同時に、職場の人の地図でもあった。\n今年、私の課に新人が来た。私も地図を描いてみたが、書き込みはまだ先輩の半分にも足りない。",
     "tr": {
-      "zh": "我原以为，在同一家公司干了八年，不可能在公司里迷路。那是今年春天，我从销售部调到企划部的第一天。企划部在总部大楼的九楼。这栋楼我每天进进出出，可销售部所在的二楼以上，我几乎没去过。\n我要去参加早上的会议，一上去就迷了路。照着会议室的编号沿走廊往前走，却走到了尽头。原来九楼中间被墙隔开了，要去另一侧，得先下到八楼再绕过去。开会我迟到了五分钟。\n那天下午，邻座的前辈一声不响地在我桌上放了一张纸。是一张手绘的九楼地图。上面不只有会议室和茶水间的位置，还用小字写着：“这间会议室下午西晒很热”“里面那台复印机更快”“报销的事找吉田，印刷的事找中村”。\n后来一问才知道，前辈调过来的时候也同样迷过路。这张地图是她当时为自己画的，之后一点点补充起来的。\n用过之后我才发现，真正有用的不是房间的位置，而是那些批注。房间迟早会记住。但是有什么事该问谁，有时待上几个月也弄不清楚。那张纸既是九楼的地图，也是一张职场里“人”的地图。\n今年，我们科来了新人。我也试着画了一张地图，可上面的批注连前辈的一半都不到。",
-      "en": "I had assumed that after eight years at the same company, I could never get lost inside it. This was on my first day after moving from sales to planning this spring. Planning is on the ninth floor of the head-office building. I had gone in and out of that building every day, but I had hardly ever been above the second floor, where sales is.\nTrying to get to the morning meeting, I got lost straight away. Following the meeting-room numbers along the corridor, I hit a dead end. The ninth floor was divided by a wall partway, and to reach the other side you had to go down to the eighth floor first. I was five minutes late for the meeting.\nThat afternoon, the senior colleague at the next desk silently put a sheet of paper on my desk. It was a hand-drawn map of the ninth floor. It showed not only where the meeting rooms and the kitchenette were; in small writing it also said things like 'This room is hot in the afternoon sun', 'The copier at the back is faster', 'Expenses: ask Yoshida; printing: ask Nakamura'.\nI later learned that she too had got lost the same way when she transferred there. The map was one she had made for herself then and added to bit by bit.\nUsing it, I found that what helped was not the room locations but the notes. You learn the rooms soon enough. But who to ask about what can stay unclear for months. That sheet was a map of the ninth floor and, at the same time, a map of the people at work.\nThis year a newcomer joined my section. I tried drawing a map too, but my notes don't come to half of hers yet."
+      "zh": "我原以为，在同一家公司干了八年，不可能在公司里迷路。那是去年春天，我从销售部调到企划部的第一天。企划部在总部大楼的九楼。这栋楼我每天进进出出，可销售部所在的二楼以上，我几乎没去过。\n我要去参加早上的会议，一上去就迷了路。照着会议室的编号沿走廊往前走，却走到了尽头。原来九楼中间被墙隔开了，要去另一侧，得先下到八楼再绕过去。开会我迟到了五分钟。\n那天下午，邻座的前辈一声不响地在我桌上放了一张纸。是一张手绘的九楼地图。上面不只有会议室和茶水间的位置，还用小字写着：“这间会议室下午西晒很热”“里面那台复印机更快”“报销的事找吉田，印刷的事找中村”。\n后来一问才知道，前辈调过来的时候也同样迷过路。这张地图是她当时为自己画的，之后一点点补充起来的。\n用过之后我才发现，真正有用的不是房间的位置，而是那些批注。房间迟早会记住。但是有什么事该问谁，有时待上几个月也弄不清楚。那张纸既是九楼的地图，也是一张职场里“人”的地图。\n今年，我们科来了新人。我也试着画了一张地图，可上面的批注连前辈的一半都不到。",
+      "en": "I had assumed that after eight years at the same company, I could never get lost inside it. This was on my first day after moving from sales to planning in the spring of last year. Planning is on the ninth floor of the head-office building. I had gone in and out of that building every day, but I had hardly ever been above the second floor, where sales is.\nTrying to get to the morning meeting, I got lost straight away. Following the meeting-room numbers along the corridor, I hit a dead end. The ninth floor was divided by a wall partway, and to reach the other side you had to go down to the eighth floor first. I was five minutes late for the meeting.\nThat afternoon, the senior colleague at the next desk silently put a sheet of paper on my desk. It was a hand-drawn map of the ninth floor. It showed not only where the meeting rooms and the kitchenette were; in small writing it also said things like 'This room is hot in the afternoon sun', 'The copier at the back is faster', 'Expenses: ask Yoshida; printing: ask Nakamura'.\nI later learned that she too had got lost the same way when she transferred there. The map was one she had made for herself then and added to bit by bit.\nUsing it, I found that what helped was not the room locations but the notes. You learn the rooms soon enough. But who to ask about what can stay unclear for months. That sheet was a map of the ninth floor and, at the same time, a map of the people at work.\nThis year a newcomer joined my section. I tried drawing a map too, but my notes don't come to half of hers yet."
     },
     "questions": [
       {

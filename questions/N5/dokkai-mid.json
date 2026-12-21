@@ -769,11 +769,11 @@
     "type": "mid",
     "difficulty": 3,
     "intro": "これは 会社員の マリアさんが 書いた さくぶんです。",
-    "passage": "はじめての おんせん\n\n先月、会社の 人たちと はこねの おんせんへ 行きました。わたしの 国には おんせんが ありませんから、早く 行きたかったです。\nでも、日本の おんせんでは、みんな ふくを ぬいで、いっしょに 入ります。はじめは それが 少し いやでした。\nそれから、おんせんに 入る 前に、からだを あらわなければ なりません。タオルを おゆに 入れては いけません。山本さんが ぜんぶ おしえました。\nおんせんの おゆは あつかったですが、外の 山が とても きれいでした。よるは ホテルで 日本の りょうりを 食べて、みんなで たくさん 話しました。\n今は おんせんが だいすきです。こんどは ふゆに 行って、ゆきを 見ながら おゆに 入りたいです。",
-    "kj": "初めての温泉\n\n先月、会社の人たちと箱根の温泉へ行きました。私の国には温泉がありませんから、早く行きたかったです。\nでも、日本の温泉では、みんな服を脱いで、一緒に入ります。初めはそれが少し嫌でした。\nそれから、温泉に入る前に、体を洗わなければなりません。タオルをお湯に入れてはいけません。山本さんが全部教えました。\n温泉のお湯は熱かったですが、外の山がとてもきれいでした。夜はホテルで日本の料理を食べて、みんなでたくさん話しました。\n今は温泉が大好きです。今度は冬に行って、雪を見ながらお湯に入りたいです。",
+    "passage": "はじめての おんせん\n\n先月、会社の 人たちと はこねの おんせんへ 行きました。わたしの 国には おんせんが ありませんから、早く 行きたかったです。\nでも、日本の おんせんでは、みんな ふくを ぬいで、いっしょに 入ります。はじめは それが 少し いやでした。\nそれから、おんせんに 入る 前に、からだを あらわなければ なりません。タオルを おゆに 入れては いけません。わたしは 山本さんに ぜんぶ 聞きました。\nおんせんの おゆは あつかったですが、外の 山が とても きれいでした。よるは ホテルで 日本の りょうりを 食べて、みんなで たくさん 話しました。\n今は おんせんが だいすきです。こんどは ふゆに 行って、ゆきを 見ながら おゆに 入りたいです。",
+    "kj": "初めての温泉\n\n先月、会社の人たちと箱根の温泉へ行きました。私の国には温泉がありませんから、早く行きたかったです。\nでも、日本の温泉では、みんな服を脱いで、一緒に入ります。初めはそれが少し嫌でした。\nそれから、温泉に入る前に、体を洗わなければなりません。タオルをお湯に入れてはいけません。私は山本さんに全部聞きました。\n温泉のお湯は熱かったですが、外の山がとてもきれいでした。夜はホテルで日本の料理を食べて、みんなでたくさん話しました。\n今は温泉が大好きです。今度は冬に行って、雪を見ながらお湯に入りたいです。",
     "tr": {
-      "zh": "第一次泡温泉\n\n上个月，我和公司的同事去了箱根的温泉。我的国家没有温泉，所以我很想快点去。\n可是在日本的温泉，大家都脱掉衣服一起泡。一开始我有点不愿意。\n还有，进温泉之前必须洗身体，毛巾不能放进热水里。这些都是山本先生教我的。\n温泉的水很烫，不过外面的山非常美。晚上在酒店吃了日本菜，大家聊了很多。\n现在我非常喜欢温泉。下次我想冬天去，一边看雪一边泡温泉。",
-      "en": "My first hot spring\n\nLast month I went to a hot spring in Hakone with people from work. There are no hot springs in my country, so I couldn't wait to go.\nBut at Japanese hot springs everyone takes off their clothes and bathes together. At first I didn't much like that.\nAlso, you have to wash your body before getting in, and you mustn't put your towel in the water. Mr Yamamoto taught me all this.\nThe water was hot, but the mountains outside were beautiful. In the evening we ate Japanese food at the hotel and talked a lot.\nNow I love hot springs. Next time I want to go in winter and sit in the water watching the snow."
+      "zh": "第一次泡温泉\n\n上个月，我和公司的同事去了箱根的温泉。我的国家没有温泉，所以我很想快点去。\n可是在日本的温泉，大家都脱掉衣服一起泡。一开始我有点不愿意。\n还有，进温泉之前必须洗身体，毛巾不能放进热水里。这些我都是问山本先生知道的。\n温泉的水很烫，不过外面的山非常美。晚上在酒店吃了日本菜，大家聊了很多。\n现在我非常喜欢温泉。下次我想冬天去，一边看雪一边泡温泉。",
+      "en": "My first hot spring\n\nLast month I went to a hot spring in Hakone with people from work. There are no hot springs in my country, so I couldn't wait to go.\nBut at Japanese hot springs everyone takes off their clothes and bathes together. At first I didn't much like that.\nAlso, you have to wash your body before getting in, and you mustn't put your towel in the water. I learned all this from Mr Yamamoto.\nThe water was hot, but the mountains outside were beautiful. In the evening we ate Japanese food at the hotel and talked a lot.\nNow I love hot springs. Next time I want to go in winter and sit in the water watching the snow."
     },
     "questions": [
       {
@@ -793,7 +793,7 @@
           null,
           { "zh": "洗身体是「それから」后面才说的规矩，在「それ」之后。", "en": "Washing first is a rule given later, after 「それから」." },
           { "zh": "水烫是后面一段的内容，「それ」指的是前一句。", "en": "The hot water comes in a later paragraph; 「それ」 points back to the sentence before." },
-          { "zh": "毛巾的规矩是山本先生教的另一件事，不是「それ」。", "en": "The towel rule is another thing Mr Yamamoto taught, not 「それ」." }
+          { "zh": "毛巾的规矩是从山本先生那里听来的另一件事，不是「それ」。", "en": "The towel rule is another thing she heard from Mr Yamamoto, not 「それ」." }
         ]
       },
       {
@@ -806,12 +806,12 @@
         "okj": ["国で 友達と 温泉に 入りたい", "夏に 山を 見ながら 温泉に 入りたい", "冬に 雪を 見ながら 温泉に 入りたい", "会社の 人たちと 日本の 料理を 作りたい"],
         "answer": 2,
         "why": {
-          "zh": "依据：「こんどは ふゆに 行って、ゆきを 見ながら おゆに 入りたいです」\n推理：「こんどは」＝“下次”。她想ふゆ天去，一边看雪一边泡温泉。",
+          "zh": "依据：「こんどは ふゆに 行って、ゆきを 見ながら おゆに 入りたいです」\n推理：「こんどは」＝“下次”。她想冬天去，一边看雪一边泡温泉。",
           "en": "Evidence: 「こんどは ふゆに 行って、ゆきを 見ながら おゆに 入りたいです」\nReasoning: 「こんどは」 = \"next time\". She wants to go in winter and bathe while watching the snow."
         },
         "wrong": [
           { "zh": "「わたしの 国には おんせんが ありません」，在自己国家泡不了。", "en": "「わたしの 国には おんせんが ありません」 — none back home." },
-          { "zh": "看着山泡温泉是这次的经历；下次想的是ふゆ天看雪。", "en": "Looking at the mountains was this trip; next time she wants winter and snow." },
+          { "zh": "看着山泡温泉是这次的经历；下次想的是冬天看雪。", "en": "Looking at the mountains was this trip; next time she wants winter and snow." },
           null,
           { "zh": "日本菜是这次在酒店吃的，没说想自己做。", "en": "Japanese food was eaten at the hotel this time; she says nothing about cooking it." }
         ]
@@ -823,11 +823,11 @@
     "type": "mid",
     "difficulty": 3,
     "intro": "これは りゅうがくせいの ハンさんが 書いた さくぶんです。",
-    "passage": "としょかんの 先生\n\nわたしは 毎週 日曜日、うちの ちかくの としょかんで 日本語を べんきょうします。半年前、そこで 一人の おじいさんに 会いました。\nその 日、わたしは かんじの しゅくだいが 分かりませんでした。となりの せきの おじいさんが 「どう しましたか」と 聞きました。わたしは しゅくだいを 見せました。おじいさんは かんじの いみを ゆっくり おしえました。\nおじいさんは 前は 高校の 先生でしたが、今は もう はたらいて いません。その 日から、わたしたちは 毎週 日曜日に としょかんで 会って、いっしょに べんきょうして います。わたしは 日本語を、おじいさんは わたしの 国の ことばを べんきょうします。\n先月、おじいさんは かぜで 二かい としょかんへ 来ませんでした。わたしは とても さびしかったです。今は げんきに なって、また 来て います。",
-    "kj": "図書館の先生\n\n私は毎週日曜日、うちの近くの図書館で日本語を勉強します。半年前、そこで一人のおじいさんに会いました。\nその日、私は漢字の宿題が分かりませんでした。隣の席のおじいさんが「どうしましたか」と聞きました。私は宿題を見せました。おじいさんは漢字の意味をゆっくり教えました。\nおじいさんは前は高校の先生でしたが、今はもう働いていません。その日から、私たちは毎週日曜日に図書館で会って、一緒に勉強しています。私は日本語を、おじいさんは私の国の言葉を勉強します。\n先月、おじいさんは風邪で二回図書館へ来ませんでした。私はとても寂しかったです。今は元気になって、また来ています。",
+    "passage": "としょかんの 先生\n\nわたしは 毎週 日曜日、うちの ちかくの としょかんで 日本語を べんきょうします。半年前、そこで 一人の おじいさんに 会いました。\nその 日、わたしは かんじの しゅくだいが 分かりませんでした。となりの せきの おじいさんが 「どう しましたか」と 聞きました。わたしは しゅくだいを 見せました。かんじの いみを 聞きました。おじいさんは ゆっくり こたえました。\nおじいさんは 前は 高校の 先生でしたが、今は もう はたらいて いません。その 日から、わたしたちは 毎週 日曜日に としょかんで 会って、いっしょに べんきょうして います。わたしは 日本語を、おじいさんは わたしの 国の ことばを べんきょうします。\n先月、おじいさんは かぜで 二かい としょかんへ 来ませんでした。わたしは とても さびしかったです。今は げんきに なって、また 来て います。",
+    "kj": "図書館の先生\n\n私は毎週日曜日、うちの近くの図書館で日本語を勉強します。半年前、そこで一人のおじいさんに会いました。\nその日、私は漢字の宿題が分かりませんでした。隣の席のおじいさんが「どうしましたか」と聞きました。私は宿題を見せました。漢字の意味を聞きました。おじいさんはゆっくり答えました。\nおじいさんは前は高校の先生でしたが、今はもう働いていません。その日から、私たちは毎週日曜日に図書館で会って、一緒に勉強しています。私は日本語を、おじいさんは私の国の言葉を勉強します。\n先月、おじいさんは風邪で二回図書館へ来ませんでした。私はとても寂しかったです。今は元気になって、また来ています。",
     "tr": {
-      "zh": "图书馆里的老师\n\n我每周日在家附近的图书馆学日语。半年前，我在那里遇到了一位老爷爷。\n那天我的汉字作业不会做。旁边座位的老爷爷问我：“怎么了？”我把作业给他看，他慢慢地给我讲了汉字的意思。\n老爷爷以前是高中老师，现在已经不工作了。从那天起，我们每周日都在图书馆见面，一起学习。我学日语，老爷爷学我们国家的语言。\n上个月，老爷爷因为感冒有两次没来图书馆。我非常寂寞。现在他身体好了，又来了。",
-      "en": "My teacher at the library\n\nEvery Sunday I study Japanese at the library near my home. Six months ago I met an old man there.\nThat day I couldn't do my kanji homework. The old man in the next seat asked, \"What's the matter?\" I showed him my homework, and he slowly explained what the kanji meant.\nHe used to be a high-school teacher but doesn't work any more. Since that day we've met at the library every Sunday and studied together: I study Japanese, and he studies my country's language.\nLast month he had a cold and didn't come to the library twice. I felt very lonely. Now he's well again and coming back."
+      "zh": "图书馆里的老师\n\n我每周日在家附近的图书馆学日语。半年前，我在那里遇到了一位老爷爷。\n那天我的汉字作业不会做。旁边座位的老爷爷问我：“怎么了？”我把作业给他看，问他汉字的意思，他慢慢地回答了我。\n老爷爷以前是高中老师，现在已经不工作了。从那天起，我们每周日都在图书馆见面，一起学习。我学日语，老爷爷学我们国家的语言。\n上个月，老爷爷因为感冒有两次没来图书馆。我非常寂寞。现在他身体好了，又来了。",
+      "en": "My teacher at the library\n\nEvery Sunday I study Japanese at the library near my home. Six months ago I met an old man there.\nThat day I couldn't do my kanji homework. The old man in the next seat asked, \"What's the matter?\" I showed him my homework and asked what the kanji meant, and he answered slowly.\nHe used to be a high-school teacher but doesn't work any more. Since that day we've met at the library every Sunday and studied together: I study Japanese, and he studies my country's language.\nLast month he had a cold and didn't come to the library twice. I felt very lonely. Now he's well again and coming back."
     },
     "questions": [
       {

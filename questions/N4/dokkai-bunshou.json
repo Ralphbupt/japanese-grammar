@@ -4,8 +4,8 @@
     "type": "bunshou",
     "difficulty": 2,
     "intro": "リーさんは 「日本の 生活」の さくぶんを 書きました。",
-    "passage": "わたしは 一年前に 日本へ 来ました。来た ときは 日本語が ほとんど 分かりませんでした。駅で 切符の 買い方が 分からなくて 困って いた とき、知らない 女の 人が 親切に 教えて [[1]]。とても うれしかったです。その とき、日本語を もっと 勉強しようと 決めました。\nそれから 毎日 日本語の 勉強を 続けた [[2]]、今では テレビの ニュースも 少し 分かります。アルバイト先の 人とも 日本語で 話せるように なりました。でも、漢字は まだ 苦手です。読む ことは できても、書く ことが 難しいです。先週の 漢字の テストも あまり できませんでした。それで、今は 毎晩 寝る 前に 漢字を 十 書く [[3]]。\n来年から 日本の 会社で 働きたいと 思って います。日本の 会社に [[4]]、もっと 日本語が 上手に ならなければ なりません。",
-    "kj": "私は一年前に日本へ来ました。来たときは日本語がほとんど分かりませんでした。駅で切符の買い方が分からなくて困っていたとき、知らない女の人が親切に教えてくれました。とてもうれしかったです。そのとき、日本語をもっと勉強しようと決めました。\nそれから毎日日本語の勉強を続けたので、今ではテレビのニュースも少し分かります。アルバイト先の人とも日本語で話せるようになりました。でも、漢字はまだ苦手です。読むことはできても、書くことが難しいです。先週の漢字のテストもあまりできませんでした。それで、今は毎晩寝る前に漢字を十書くことにしています。\n来年から日本の会社で働きたいと思っています。日本の会社に入るために、もっと日本語が上手にならなければなりません。",
+    "passage": "わたしは 一年前に 日本へ 来ました。来た ときは 日本語が ほとんど 分かりませんでした。駅で 切符の 買い方が 分からなくて 困って いた とき、知らない 女の 人が 親切に 教えて [[1]]。とても うれしかったです。その とき、日本語を もっと 勉強しようと 決めました。\nそれから 毎日 日本語の 勉強を 続けた [[2]]、今では テレビの ニュースも 少し 分かります。アルバイト先の 人とも 日本語で 話せるように なりました。でも、漢字は まだ 苦手です。読む ことは できても、書く ことが 難しいです。先週の 漢字の テストも あまり できませんでした。それで、今は 毎晩 寝る 前に 漢字を 十こ 書く [[3]]。\n来年から 日本の 会社で 働きたいと 思って います。日本の 会社に [[4]]、もっと 日本語が 上手に ならなければ なりません。",
+    "kj": "私は一年前に日本へ来ました。来たときは日本語がほとんど分かりませんでした。駅で切符の買い方が分からなくて困っていたとき、知らない女の人が親切に教えてくれました。とてもうれしかったです。そのとき、日本語をもっと勉強しようと決めました。\nそれから毎日日本語の勉強を続けたので、今ではテレビのニュースも少し分かります。アルバイト先の人とも日本語で話せるようになりました。でも、漢字はまだ苦手です。読むことはできても、書くことが難しいです。先週の漢字のテストもあまりできませんでした。それで、今は毎晩寝る前に漢字を十個書くことにしています。\n来年から日本の会社で働きたいと思っています。日本の会社に入るために、もっと日本語が上手にならなければなりません。",
     "tr": {
       "zh": "我一年前来到日本。刚来的时候几乎不懂日语。在车站不知道怎么买票、正发愁的时候，一位不认识的女士热心地教了我。我非常高兴。那时我就下定决心要更努力地学日语。\n从那以后我每天坚持学日语，所以现在连电视新闻也能听懂一点了，和打工地方的人也能用日语交谈了。但是我还是不擅长汉字。虽然能读，可是写起来很难。上周的汉字考试也没考好。所以现在我规定自己每天晚上睡觉前写十个汉字。\n我想从明年开始在日本的公司工作。为了进日本的公司，我必须把日语学得更好。",
       "en": "I came to Japan a year ago. When I arrived I understood almost no Japanese. When I was stuck at a station, not knowing how to buy a ticket, a woman I didn't know kindly showed me. I was really happy. That was when I decided to study Japanese harder.\nAfter that I kept studying Japanese every day, so now I can even understand a little of the TV news, and I can talk in Japanese with the people at my part-time job. But I'm still bad at kanji. I can read them, but writing them is hard. I didn't do well on last week's kanji test either. So now I make a point of writing ten kanji every night before bed.\nI'd like to work at a Japanese company from next year. To get into a Japanese company, I have to get much better at Japanese."
@@ -634,8 +634,8 @@
     "type": "bunshou",
     "difficulty": 2,
     "intro": "学校の 新聞に 次の 文章が 出て いました。",
-    "passage": "みなさんは 学校の 近くの 「さくら公園」を 知って いますか。この 公園は 五十年前に [[1]]、町で いちばん 古い 公園です。公園には 桜の 木が 二百本ぐらい あります。春に なると、たくさんの 人が 花見に 来ます。\nでも、去年は 公園の ごみが とても 多く なって、問題に なりました。花見の 後には、お弁当の 箱や 空き缶が あちこちに 落ちて いました。[[2]]、今年から 公園に ごみ箱を 置かない ことに なりました。ごみは 自分で 家に 持って 帰らなければ なりません。\nこの 話を 聞いた とき、わたしは 「不便だな」と 思いました。でも、ごみ箱が なくなってから、公園は 前より ずっと きれいに [[3]]。今では 花見の 後も、ごみが ほとんど 落ちて いません。\nみなさんも 公園へ 行く ときは、ごみ袋を 一つ [[4]] 行きましょう。",
-    "kj": "皆さんは学校の近くの「さくら公園」を知っていますか。この公園は五十年前に作られた、町で一番古い公園です。公園には桜の木が二百本ぐらいあります。春になると、たくさんの人が花見に来ます。\nでも、去年は公園のごみがとても多くなって、問題になりました。花見の後には、お弁当の箱や空き缶があちこちに落ちていました。それで、今年から公園にごみ箱を置かないことになりました。ごみは自分で家に持って帰らなければなりません。\nこの話を聞いたとき、私は「不便だな」と思いました。でも、ごみ箱がなくなってから、公園は前よりずっときれいになりました。今では花見の後も、ごみがほとんど落ちていません。\n皆さんも公園へ行くときは、ごみ袋を一つ持って行きましょう。",
+    "passage": "みなさんは 学校の 近くの 「さくら公園」を 知って いますか。この 公園が [[1]] のは 五十年前で、町で いちばん 古い 公園です。公園には 桜の 木が 二百本ぐらい あります。春に なると、たくさんの 人が 花見に 来ます。\nでも、去年は 公園の ごみが とても 多く なって、問題に なりました。花見の 後には、お弁当の 箱や 空き缶が あちこちに 落ちて いました。[[2]]、今年から 公園に ごみ箱を 置かない ことに なりました。ごみは 自分で 家に 持って 帰らなければ なりません。\nこの 話を 聞いた とき、わたしは 「不便だな」と 思いました。でも、ごみ箱が なくなってから、公園は 前より ずっと きれいに [[3]]。今では 花見の 後も、ごみが ほとんど 落ちて いません。\nみなさんも 公園へ 行く ときは、ごみ袋を 一つ [[4]] 行きましょう。",
+    "kj": "皆さんは学校の近くの「さくら公園」を知っていますか。この公園が作られたのは五十年前で、町で一番古い公園です。公園には桜の木が二百本ぐらいあります。春になると、たくさんの人が花見に来ます。\nでも、去年は公園のごみがとても多くなって、問題になりました。花見の後には、お弁当の箱や空き缶があちこちに落ちていました。それで、今年から公園にごみ箱を置かないことになりました。ごみは自分で家に持って帰らなければなりません。\nこの話を聞いたとき、私は「不便だな」と思いました。でも、ごみ箱がなくなってから、公園は前よりずっときれいになりました。今では花見の後も、ごみがほとんど落ちていません。\n皆さんも公園へ行くときは、ごみ袋を一つ持って行きましょう。",
     "tr": {
       "zh": "大家知道学校附近的“樱花公园”吗？这座公园是五十年前建的，是镇上最古老的公园。公园里有两百棵左右的樱花树。一到春天，就有很多人来赏花。\n但是去年公园的垃圾变得非常多，成了问题。赏花过后，便当盒和空罐子扔得到处都是。因此，从今年起公园里不再放垃圾箱了。垃圾必须自己带回家。\n听到这件事的时候，我觉得“真不方便啊”。可是垃圾箱撤掉以后，公园变得比以前干净多了。现在就算赏花过后，地上也几乎没有垃圾。\n大家去公园的时候，也带一个垃圾袋去吧。",
       "en": "Do you know Sakura Park near our school? It was built fifty years ago and is the oldest park in town. There are about two hundred cherry trees in the park. Every spring lots of people come to see the blossoms.\nBut last year the rubbish in the park grew so much that it became a problem. After the blossom-viewing, lunch boxes and empty cans were lying all over the place. So from this year, there are no bins in the park; you have to take your rubbish home yourself.\nWhen I heard this, I thought, 'That's inconvenient.' But since the bins were removed, the park has become much cleaner than before. Now there is hardly any rubbish on the ground, even after the blossom-viewing.\nWhen you go to the park, take a rubbish bag with you too."
@@ -650,8 +650,8 @@
         ],
         "answer": 0,
         "why": {
-          "zh": "线索：主语是「この 公園は」，公园是被人建的；有「五十年前に」，后面又说「町で いちばん 古い 公園です」。\n规则：被动「Aは〜られる」（「作られる」）＝A被（人）做；不必说出是谁做的时候常用。",
-          "en": "Clue: The subject is 「この 公園は」, and a park is something built; there is 「五十年前に」, and then 「町で いちばん 古い 公園です」.\nRule: passive 「Aは〜られる」 (「作られる」) = A is made / built; common when who did it doesn't matter."
+          "zh": "线索：主语是「この 公園が」，公园是被人建的；后面说时间是「五十年前で」，是「町で いちばん 古い 公園です」。\n规则：被动「Aは〜られる」（「作られる」）＝A被（人）做；不必说出是谁做的时候常用。",
+          "en": "Clue: The subject is 「この 公園が」, and a park is something built; the time is 「五十年前で」, and then comes 「町で いちばん 古い 公園です」.\nRule: passive 「Aは〜られる」 (「作られる」) = A is made / built; common when who did it doesn't matter."
         },
         "wrong": [
           null,
@@ -664,8 +664,8 @@
             "en": "「作らせた」 (had someone build) — a park can't make anyone do anything."
           },
           {
-            "zh": "「作って いる」是“正在建”，和「五十年前に」「いちばん 古い」矛盾。",
-            "en": "「作って いる」 (is building) clashes with 「五十年前に」 and 'oldest'."
+            "zh": "「作って いる」是“正在建”，和「五十年前」「いちばん 古い」矛盾。",
+            "en": "「作って いる」 (is building) clashes with 「五十年前」 and 'oldest'."
           }
         ]
       },
@@ -684,8 +684,8 @@
         "wrong": [
           null,
           {
-            "zh": "「それとも」是“还是”，用于二选一的疑问句，这里并没有在问哪一个。",
-            "en": "「それとも」 (or) is for choosing between two options in a question; nothing is being asked here."
+            "zh": "「ところが」是“可是、没想到”，后面要接和预想相反的事；这里垃圾成了问题，所以才不放垃圾箱，是顺着的因果关系。",
+            "en": "「ところが」 (but, unexpectedly) introduces something contrary to expectation; here the rubbish problem leads to the decision about the bins, so it is cause and effect."
           },
           {
             "zh": "「それとも」是“还是”，用于二选一的疑问句。",

@@ -229,7 +229,7 @@
     "difficulty": 2,
     "passage": "食品のパッケージには「賞味期限」か「消費期限」のどちらかが書いてある。似ている言葉だが、意味はかなり違う。\n消費期限は、弁当やケーキなど、早く悪くなる食品に付けられていて、「この日までに食べてください」という意味だ。この期限を過ぎたものは、食べないほうが安全である。\nそれに対して賞味期限は、スナック菓子や缶詰など、比較的長く保存できる食品に付けられ、「この日までならおいしく食べられる」という意味である。つまり、期限を一日過ぎたからといって、すぐに食べられなくなるわけではない。\nところが、この二つの違いを知らずに、賞味期限が過ぎた食品をそのまま捨ててしまう人が少なくない。まだ食べられる食品が大量に捨てられている原因の一つは、ここにあると言われている。ただし、どちらの期限も、袋を開けずに、書かれた方法で保存した場合のものだということは覚えておきたい。",
     "tr": {
-      "zh": "食品包装上会写着「赏味期限」（最佳食用期）或「消费期限」（保质期）中的一个。两个词很像，意思却相当不同。\n消费期限标在便当、蛋糕等容易变质的食品上，意思是「请在这一天之前吃完」。过了这个期限的东西，还是不吃比较安全。\n与此相对，赏味期限标在零食、罐头等可以保存比较久的食品上，意思是「在这一天之前都能吃得很美味」。也就是说，并不是过了期限一天就马上不能吃了。\n然而，有不少人不知道这两者的区别，把过了赏味期限的食品直接扔掉。据说大量还能吃的食品被扔掉，原因之一就在这里。不过要记住，两种期限都是指在不开封、按标明的方法保存的情况下。",
+      "zh": "食品包装上会写着「赏味期限」（最佳食用期）或「消费期限」（安全食用期限）中的一个。两个词很像，意思却相当不同。\n消费期限标在便当、蛋糕等容易变质的食品上，意思是「请在这一天之前吃完」。过了这个期限的东西，还是不吃比较安全。\n与此相对，赏味期限标在零食、罐头等可以保存比较久的食品上，意思是「在这一天之前都能吃得很美味」。也就是说，并不是过了期限一天就马上不能吃了。\n然而，有不少人不知道这两者的区别，把过了赏味期限的食品直接扔掉。据说大量还能吃的食品被扔掉，原因之一就在这里。不过要记住，两种期限都是指在不开封、按标明的方法保存的情况下。",
       "en": "Food packaging carries either a 'best before' date (shōmi kigen) or a 'use by' date (shōhi kigen). The words are similar, but they mean quite different things.\nA use-by date is put on foods that go off quickly, such as boxed lunches and cakes, and means 'please eat by this day'. It is safer not to eat food past this date.\nA best-before date, by contrast, is put on foods that keep relatively long, such as snacks and tinned food, and means 'it will taste good until this day'. In other words, being one day past the date doesn't mean it suddenly becomes inedible.\nYet quite a few people don't know the difference and throw away food past its best-before date. This is said to be one reason why huge amounts of still-edible food are thrown away. Bear in mind, though, that both dates assume the package is unopened and stored as instructed."
     },
     "questions": [
@@ -237,7 +237,7 @@
         "q": "消費期限について、本文の内容と合うものはどれか。",
         "tr": {
           "zh": "关于消费期限，与文章内容相符的是哪一项？",
-          "en": "About the consume-by date, which matches the content of the text?"
+          "en": "About the 'use by' date (消費期限), which matches the content of the text?"
         },
         "options": [
           "期限を過ぎたものは、食べないほうがいい。",

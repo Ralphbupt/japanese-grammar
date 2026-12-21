@@ -243,11 +243,11 @@
     "type": "bunshou",
     "difficulty": 2,
     "intro": "マイクさんは 「りょこう」の さくぶんを 書きました。",
-    "passage": "先月、わたしは 友だちと きょうとへ 行きました。とうきょうから しんかんせんで 行きました。\nきょうとには 古い おてらが たくさん あります。わたしたちは おてらを 見たり、おいしい ものを [[1]] しました。\n二日目は あさから 雨でした。[[2]]、わたしたちは おてらへ 行きました。雨の おてらも とても きれいでした。\nきょうとは とても いい ところでした。こんどは 母 [[3]] 二人で 来たいです。",
-    "kj": "先月、私は友達と京都へ行きました。東京から新幹線で行きました。\n京都には古いお寺がたくさんあります。私たちはお寺を見たり、おいしい物を食べたりしました。\n二日目は朝から雨でした。でも、私たちはお寺へ行きました。雨のお寺もとてもきれいでした。\n京都はとてもいいところでした。今度は母と二人で来たいです。",
+    "passage": "先月、わたしは 友だちと きょうとへ 行きました。とうきょうから しんかんせんで 行きました。\nきょうとには 古い おてらが たくさん あります。わたしたちは おてらを 見たり、おいしい ものを [[1]] しました。\n二日目は あさから 雨でした。[[2]]、わたしたちは 出かけました。雨の おてらも とても きれいでした。\nきょうとは とても いい ところでした。こんどは 母 [[3]] 二人で 行きたいです。",
+    "kj": "先月、私は友達と京都へ行きました。東京から新幹線で行きました。\n京都には古いお寺がたくさんあります。私たちはお寺を見たり、おいしい物を食べたりしました。\n二日目は朝から雨でした。でも、私たちは出かけました。雨のお寺もとてもきれいでした。\n京都はとてもいいところでした。今度は母と二人で行きたいです。",
     "tr": {
-      "zh": "上个月，我和朋友去了京都。从东京坐新干线去的。\n京都有很多古老的寺庙。我们参观寺庙、吃好吃的东西。\n第二天从早上就下雨，但我们还是去了寺庙。雨中的寺庙也非常漂亮。\n京都是个很好的地方。下次我想和妈妈两个人一起来。",
-      "en": "Last month I went to Kyoto with a friend, by shinkansen from Tokyo.\nKyoto has lots of old temples. We visited temples, ate good food and so on.\nOn the second day it rained from the morning, but we went to the temples anyway. The temples in the rain were very beautiful too.\nKyoto was a great place. Next time I'd like to come with my mother, just the two of us."
+      "zh": "上个月，我和朋友去了京都。从东京坐新干线去的。\n京都有很多古老的寺庙。我们参观寺庙、吃好吃的东西。\n第二天从早上就下雨，但我们还是出门了。雨中的寺庙也非常漂亮。\n京都是个很好的地方。下次我想和妈妈两个人一起去。",
+      "en": "Last month I went to Kyoto with a friend, by shinkansen from Tokyo.\nKyoto has lots of old temples. We visited temples, ate good food and so on.\nOn the second day it rained from the morning, but we went out anyway. The temples in the rain were very beautiful too.\nKyoto was a great place. Next time I'd like to go with my mother, just the two of us."
     },
     "questions": [
       {
@@ -264,23 +264,23 @@
       {
         "options": ["でも", "だから", "それから", "そして"],
         "answer": 0,
-        "why": { "zh": "线索：前一句「二日目は あさから 雨でした」，后面「わたしたちは おてらへ 行きました」：下雨本来不方便出门，他们还是去了。\n规则：「でも」表示转折，后面的事和前面的情况让人预想的相反。", "en": "Clue: 「二日目は あさから 雨でした」 comes before, 「わたしたちは おてらへ 行きました」 after: rain makes going out harder, yet they went.\nRule: 「でも」 marks a contrast: what follows goes against what the first sentence would lead you to expect." },
+        "why": { "zh": "线索：前一句「二日目は あさから 雨でした」，后面「わたしたちは 出かけました」：下雨本来不想出门，他们还是出门了。\n规则：「でも」表示转折，后面的事和前面的情况让人预想的相反。", "en": "Clue: 「二日目は あさから 雨でした」 comes before, 「わたしたちは 出かけました」 after: rain makes you want to stay in, yet they went out.\nRule: 「でも」 marks a contrast: what follows goes against what the first sentence would lead you to expect." },
         "wrong": [
           null,
-          { "zh": "「だから」是“所以”，下雨不是去寺庙的理由。", "en": "「だから」 (so) — rain is no reason to go to the temples." },
+          { "zh": "「だから」是“所以”，下雨不是出门的理由。", "en": "「だから」 (so) — rain is no reason to go out." },
           { "zh": "「それから」是“然后”，接的是下一个动作；“下雨”是天气，不是他们做的事。", "en": "「それから」 (and then) follows an action; the rain isn't something they did." },
-          { "zh": "「そして」是顺接，表达不出“虽然下雨但还是去了”的意思。", "en": "「そして」 (and) can't carry \"it rained, but we still went\"." }
+          { "zh": "「そして」是顺接，表达不出“虽然下雨但还是出门了”的意思。", "en": "「そして」 (and) can't carry \"it rained, but we still went out\"." }
         ]
       },
       {
         "options": ["と", "に", "で", "を"],
         "answer": 0,
-        "why": { "zh": "线索：空格前是人「母」，后面是「二人で 来たいです」。\n规则：「人＋と」表示一起做事的人：「母と 二人で」＝和妈妈两个人。", "en": "Clue: Before the blank is a person, 「母」, and after it 「二人で 来たいです」.\nRule: 「person ＋ と」 marks who you do something with: 「母と 二人で」 = just me and my mother." },
+        "why": { "zh": "线索：空格前是人「母」，后面是「二人で 行きたいです」。\n规则：「人＋と」表示一起做事的人：「母と 二人で」＝和妈妈两个人。", "en": "Clue: Before the blank is a person, 「母」, and after it 「二人で 行きたいです」.\nRule: 「person ＋ と」 marks who you do something with: 「母と 二人で」 = just me and my mother." },
         "wrong": [
           null,
-          { "zh": "「母に」表示对象（给妈妈、见妈妈），不表示一起来的人。", "en": "「母に」 marks a target (to/for mother), not someone who comes with you." },
+          { "zh": "「母に」表示对象（给妈妈、见妈妈），不表示一起去的人。", "en": "「母に」 marks a target (to/for mother), not someone who goes with you." },
           { "zh": "「母で 二人で」不成立，「で」不接在同行的人后面。", "en": "「母で 二人で」 doesn't work; 「で」 doesn't mark a companion." },
-          { "zh": "「母を」表示宾语，「母を 二人で 来たい」意思不通。", "en": "「母を」 marks an object; 「母を 二人で 来たい」 makes no sense." }
+          { "zh": "「母を」表示宾语，「母を 二人で 行きたい」意思不通。", "en": "「母を」 marks an object; 「母を 二人で 行きたい」 makes no sense." }
         ]
       }
     ]
