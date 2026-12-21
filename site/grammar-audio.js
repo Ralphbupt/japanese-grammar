@@ -7,7 +7,9 @@
  * play their own lesson mp3. Position is remembered per page.
  * A page may set window.jpGaSkip(i, from) → true to jump over line i while
  * playing on (vocabulary list: words not in the word list, filtered-out words);
- * `from` is the line the reader last started by hand, so that one still plays. */
+ * `from` is the line the reader last started by hand, so that one still plays.
+ * #ga-lessonNN in the address (a lesson's "本课听读" row) = that lesson only: its
+ * points, its stretch of the track on the bar, ▶ stops at its end (aileen, 2026-12-21). */
 (function () {
   var root = document.getElementById('ga'), a = document.getElementById('ga-a'), T;
   if (!root || !a) return;
@@ -34,6 +36,14 @@
   function lineAt(t) { var lo = 0, hi = T.length - 1, r = -1; while (lo <= hi) { var m = (lo + hi) >> 1; if (T[m][0] <= t + 0.05) { r = m; lo = m + 1; } else hi = m - 1; } return r; }
   function lessonOf(i) { var r = 0; for (var k = 0; k < starts.length; k++) if (starts[k] <= i) r = k; return r; }
   function lessonEnd(i) { var k = lessonOf(i); return k + 1 < starts.length ? starts[k + 1] - 1 : T.length - 1; }
+  // The one lesson shown: { k, lo, hi, t0, t1 } (lines, seconds), null = the whole level.
+  var only = null;
+  function endAt(i) { return mode === 'one' || mode === 'loop' ? i : mode === 'lesson' ? lessonEnd(i) : only ? only.hi : null; }
+  function clock(t) {
+    var d = only ? only.t1 - only.t0 : a.duration || +root.getAttribute('data-dur'), x = only ? Math.min(d, Math.max(0, t - only.t0)) : t;
+    if (d) seek.value = Math.round(x / d * 1000);
+    time.textContent = fmt(x) + ' / ' + fmt(d);
+  }
   var lastChip = -1;
   function mark(i, scroll) {
     if (i === cur) return;
@@ -68,21 +78,21 @@
   });
   function first() {
     if (played) return; played = true;
-    if (window.gaEvent) window.gaEvent('grammar_audio', { page: page });
+    if (window.gaEvent) window.gaEvent('grammar_audio', only ? { page: page, one: only.id } : { page: page });
   }
   function go() { first(); var p = a.play(); if (p && p.catch) p.catch(function () {}); }
   function seekTo(i) { a.currentTime = T[i][0]; mark(i, true); }
   function playLine(i) {
     if (!T[i]) return;
     from = i;
-    stopAt = mode === 'one' || mode === 'loop' ? i : mode === 'lesson' ? lessonEnd(i) : null;
+    stopAt = endAt(i);
     seekTo(i); go();
   }
   function playFrom(i, lesson) {
     if (!T[i]) return;
     from = i;
     if (lesson) setMode('lesson');
-    stopAt = mode === 'lesson' ? lessonEnd(i) : null;
+    stopAt = mode === 'lesson' ? lessonEnd(i) : only ? only.hi : null;
     seekTo(i); go();
   }
 
@@ -132,22 +142,23 @@
       a.currentTime = T[j][0]; i = j;
     }
     mark(i, !a.paused);
-    if (a.duration) seek.value = Math.round(t / a.duration * 1000);
-    time.textContent = fmt(t) + ' / ' + fmt(a.duration || +root.getAttribute('data-dur'));
+    clock(t);
   });
   a.addEventListener('play', function () { pb.classList.add('on'); pb.setAttribute('aria-label', pb.getAttribute('data-pause')); });
-  a.addEventListener('pause', function () { pb.classList.remove('on'); pb.setAttribute('aria-label', pb.getAttribute('data-play')); ls.set(KEY, String(a.currentTime)); });
+  a.addEventListener('pause', function () { pb.classList.remove('on'); pb.setAttribute('aria-label', pb.getAttribute('data-play')); if (!only) ls.set(KEY, String(a.currentTime)); });
   pb.addEventListener('click', function () {
     if (!a.paused) return a.pause();
+    if (only && (cur < only.lo || cur > only.hi || a.currentTime >= only.t1 - 0.3)) return playLine(only.lo);
     if (mode !== 'all' && cur >= 0) return playLine(cur);
+    if (only) stopAt = only.hi;
     go();
   });
-  seek.addEventListener('input', function () { if (a.duration) { a.currentTime = seek.value / 1000 * a.duration; stopAt = null; } });
+  seek.addEventListener('input', function () { if (a.duration) { a.currentTime = only ? only.t0 + seek.value / 1000 * (only.t1 - only.t0 - 0.2) : seek.value / 1000 * a.duration; stopAt = only ? only.hi : null; } });
 
   function setMode(m) {
     mode = m;
     [].forEach.call(document.querySelectorAll('[data-ga-mode]'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-ga-mode') === m)); });
-    stopAt = a.paused || cur < 0 ? null : m === 'one' || m === 'loop' ? cur : m === 'lesson' ? lessonEnd(cur) : null;
+    stopAt = a.paused || cur < 0 ? null : endAt(cur);
   }
   [].forEach.call(document.querySelectorAll('[data-ga-mode]'), function (b) {
     b.addEventListener('click', function () { setMode(b.getAttribute('data-ga-mode')); });
@@ -198,8 +209,8 @@
   document.addEventListener('keydown', function (e) {
     if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.code === 'Space' && !e.target.closest('button,a,summary')) { e.preventDefault(); pb.click(); }
-    else if (e.key === 'ArrowRight' && cur < T.length - 1) { e.preventDefault(); playLine(cur + 1); }
-    else if (e.key === 'ArrowLeft' && cur > 0) { e.preventDefault(); playLine(cur - 1); }
+    else if (e.key === 'ArrowRight' && cur < (only ? only.hi : T.length - 1)) { e.preventDefault(); playLine(cur + 1); }
+    else if (e.key === 'ArrowLeft' && cur > (only ? only.lo : 0)) { e.preventDefault(); playLine(cur - 1); }
   });
 
   // ─── Ten at a time (grammar audio pages, #ga-groups) ───
@@ -219,7 +230,9 @@
     }
     var on = ls.get('jp_ga_grp') !== '0', grp = Math.min(ng - 1, +ls.get(KEY + '_g') || 0), ctl = document.getElementById('ga-ctl');
     function T2(a, b) { return zh ? a : b; }
+    window.jpGaDraw = draw;
     function draw() {
+      if (only) return;
       root.classList.toggle('ga-grouped', on); if (ctl) ctl.classList.toggle('ga-grouped', on);
       its.forEach(function (s, k) { s.hidden = on && Math.floor(k / G) !== grp; });
       var h = '', tog = '<button type="button" data-gtog>' + (on ? T2('按课看', 'By lesson') : T2('每组 10 个', '10 at a time')) + '</button>';
@@ -235,7 +248,7 @@
       grp = g; ls.set(KEY + '_g', String(g)); draw();
       if (scroll) root.scrollIntoView({ block: 'start' });
     }
-    window.jpGaShowLine = function (i) { if (on && lineGroup[i] != null && lineGroup[i] !== grp) turn(lineGroup[i], false); };
+    window.jpGaShowLine = function (i) { if (!only && on && lineGroup[i] != null && lineGroup[i] !== grp) turn(lineGroup[i], false); };
     gbox.addEventListener('change', function (e) { if (e.target.matches('[data-gsel]')) { a.pause(); turn(+e.target.value, true); } });
     gbox.addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
@@ -248,7 +261,49 @@
     draw();
   })();
 
-  var saved = +ls.get(KEY);
+  // ─── One lesson (#ga-lessonNN) ───
+  var h1El = document.querySelector('.quiz-head h1'), leadEl = document.querySelector('.quiz-head h1 + p'), whole = h1El && leadEl && [h1El.innerHTML, leadEl.innerHTML];
+  function oneNav(at) { var o = document.createElement('p'); o.className = 'ga-one'; o.innerHTML = at; return o; }
+  function setOnly(id) {
+    var h = id && root.querySelector('h2#ga-' + id + '[data-go]'), zh = /^zh/.test(document.documentElement.lang || ''), hs = [].slice.call(root.querySelectorAll('h2[data-go]'));
+    if (!whole || (!h && !only) || (h && only && only.id === id)) return;
+    a.pause(); stopAt = null;
+    [].forEach.call(document.querySelectorAll('.ga-one'), function (x) { x.remove(); });
+    var k = hs.indexOf(h), its = [], sm;
+    if (h) {
+      for (var e = h.nextElementSibling; e && !(e.tagName === 'H2' && e.hasAttribute('data-go')); e = e.nextElementSibling) if (e.classList.contains('ga-it')) its.push(e);
+      var lo = +h.getAttribute('data-go'), hi = lessonEnd(lo), n = +id.replace(/\D/g, ''), dir = zh ? '/zh/' : '/';
+      only = { id: id, k: k, lo: lo, hi: hi, t0: T[lo][0], t1: T[hi][1] };
+      setMode('all');
+      sm = h.querySelector('small');
+      h1El.textContent = zh ? '第 ' + n + ' 课听读' : 'Lesson ' + n + ' audio';
+      leadEl.textContent = (sm ? sm.textContent + (zh ? '。' : '. ') : '') + (zh ? '这一课的 ' + its.length + ' 个语法点，连例句一起朗读，' + fmt(only.t1 - only.t0) + '。点任意一行，从那里开始听。' : 'The ' + its.length + ' grammar point' + (its.length > 1 ? 's' : '') + ' of this lesson, examples read aloud, ' + fmt(only.t1 - only.t0) + '. Tap any line to start there.');
+      var lv = page.replace(/^.*(n[1-5]).*$/i, '$1').toUpperCase();
+      leadEl.after(oneNav('<a href="' + dir + id + '/">' + (zh ? '← 回到第 ' + n + ' 课' : '← Back to lesson ' + n) + '</a><a href="' + location.pathname + '" data-gaall>' + (zh ? '看 ' + lv + ' 全部语法点' : 'All ' + lv + ' grammar points') + '</a>'));
+      var nx = hs[k + 1], pv = hs[k - 1], ln = function (x, b) { var m = +x.id.replace(/\D/g, ''); return '<a href="#' + x.id + '">' + (zh ? (b ? '← 第 ' + m + ' 课听读' : '第 ' + m + ' 课听读 →') : (b ? '← Lesson ' + m : 'Lesson ' + m + ' →')) + '</a>'; };
+      root.after(oneNav((pv ? ln(pv, true) : '<span></span>') + (nx ? ln(nx) : '')));
+    } else { only = null; h1El.innerHTML = whole[0]; leadEl.innerHTML = whole[1]; }
+    [].forEach.call(root.querySelectorAll('section.ga-it'), function (x) { x.hidden = !!only && its.indexOf(x) < 0; });
+    document.body.classList.toggle('ga-only', !!only);
+    if (!only && window.jpGaDraw) window.jpGaDraw();
+    H1 = h1El.textContent;
+    if (only) {
+      if (a.readyState) a.currentTime = only.t0;
+      else a.addEventListener('loadedmetadata', function once() { a.removeEventListener('loadedmetadata', once); if (only && a.currentTime < 1) a.currentTime = only.t0; });
+      mark(only.lo, false); clock(only.t0);
+    } else clock(a.currentTime);
+    scrollTo(0, 0);
+  }
+  function hashLesson() { return (location.hash.match(/^#ga-(lesson\d+)$/) || [])[1]; }
+  addEventListener('hashchange', function () { setOnly(hashLesson()); });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('[data-gaall]') || e.metaKey || e.ctrlKey) return;
+    e.preventDefault(); history.pushState(null, '', location.pathname + location.search); setOnly(null);
+  });
+  addEventListener('popstate', function () { setOnly(hashLesson()); });
+  if (hashLesson()) setOnly(hashLesson());
+
+  var saved = only ? 0 : +ls.get(KEY);
   if (saved > 1) {
     var i0 = lineAt(saved);
     a.addEventListener('loadedmetadata', function once() { a.removeEventListener('loadedmetadata', once); if (a.currentTime < 1 && T[i0]) a.currentTime = T[i0][0]; });
@@ -293,8 +348,8 @@
   function step(d) {
     var j = (pair(cur) || { base: cur }).base + d;
     while (T[j] && (/^[mt]$/.test(T[j][2]) || skipK(T[j][2]) || (window.jpGaSkip && window.jpGaSkip(j, from)))) j += d;
-    if (!T[j]) return;
-    from = j; stopAt = null; seekTo(j); go();
+    if (!T[j] || (only && (j < only.lo || j > only.hi))) return;
+    from = j; stopAt = only ? only.hi : null; seekTo(j); go();
   }
   if ('mediaSession' in navigator) {
     var msH = { play: function () { go(); }, pause: function () { a.pause(); }, previoustrack: function () { step(-1); }, nexttrack: function () { step(1); } };
