@@ -6906,8 +6906,8 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
 <div id="wt" hidden data-src="${SITE_PATH}articles/none.json" data-en="${en ? 1 : 0}" data-lv="${lv}" data-via="article"></div><script src="${SITE_PATH}word-tip.js?v=${WT_JS_HASH}" defer></script><script src="${SITE_PATH}articles.js?v=${AR_HASH}" defer></script>`;
       const more = T(`文章来自本站的播客 <a href="https://podcast.jpnotes.dev/zh/${jaOnly ? "nihongo/" : ""}">${jaOnly ? "日本語で聞くニュース" : "Japanese Daily News"}</a>。${jaOnly ? "" : "想听逐句讲解，点文章末尾的链接。"}`, `The stories come from our podcast <a href="https://podcast.jpnotes.dev/${jaOnly ? "nihongo/" : ""}">${jaOnly ? "日本語で聞くニュース" : "Japanese Daily News"}</a>.${jaOnly ? "" : " Each one links to its episode, which explains it sentence by sentence."}`);
       const schema = JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["jpnotes.dev", SITE], [level, `${SITE}${level}/`], [m.crumb, v.url]].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[0], item: x[1] })) });
-      writeLangPage(id, lang, localizePage(renderQuiz(lang, { ...m, nav: navLinks(id, en), body, more, schema, noindex: listen || lv === "n2" || lv === "n1" }, v, level, null).replace("</style>", `${minifyCss(AR_CSS)}</style>`), lang, localizedPageIds));
-      if (!listen && lv !== "n2" && lv !== "n1" && lang === PAGE_LANGS[0]) { quizPageIds.push(id); newsDate[id] = list[0].date; }   // N2 / N1: N3's list again
+      writeLangPage(id, lang, localizePage(renderQuiz(lang, { ...m, nav: navLinks(id, en), body, more, schema, noindex: true }, v, level, null).replace("</style>", `${minifyCss(AR_CSS)}</style>`), lang, localizedPageIds));
+      // All news pages (read + listen, all levels) stay noindex and out of sitemap.xml / llms.txt.
     }
     console.log(`  Generated dist/${lv}-news/ + ${lv}-news-audio/ (${n} articles)`);
   };
@@ -8601,8 +8601,7 @@ License: content CC BY-NC 4.0 (attribution, non-commercial); code MIT
 - [N2 grammar checklist](${SITE}N2_grammar_list/): All ~130 N2 grammar points.${levelCounts.N1 ? `
 - [N1 grammar checklist](${SITE}N1_grammar_list/): All ~100 N1 grammar points.` : ""}
 ${llmsVocabList.map((v) => `- [JLPT ${v.toUpperCase()} vocabulary list](${SITE}${v}-vocabulary-list/): High-frequency words from real ${v.toUpperCase()} past tests (2010–2026) with readings, meanings and counts.`).join("\n")}
-${llmsKanji.map((v) => `- [JLPT ${v.toUpperCase()} kanji list](${SITE}${v}-kanji/): On/kun readings, meanings, example words and past-test appearances.`).join("\n")}
-${llmsNews.map((v) => `- [JLPT ${v.toUpperCase()} graded news](${SITE}${v}-news/): Short Japanese news stories adapted for ${v.toUpperCase()} learners.`).join("\n")}
+${llmsKanji.map((v) => `- [JLPT ${v.toUpperCase()} kanji list](${SITE}${v}-kanji/): On/kun readings, meanings, example words and past-test appearances.`).join("\n")}${llmsNews.length ? "\n" + llmsNews.map((v) => `- [JLPT ${v.toUpperCase()} graded news](${SITE}${v}-news/): Short Japanese news stories adapted for ${v.toUpperCase()} learners.`).join("\n") : ""}
 
 ## Practice, mock tests and flashcards
 
