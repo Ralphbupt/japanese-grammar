@@ -33,6 +33,8 @@
   var EN = box.getAttribute('data-en') === '1', lv = box.getAttribute('data-lv'), LV = lv.toUpperCase(), K = 'jp_quiz_v1';
   var CH = +box.getAttribute('data-ch') || 200, BASE = box.getAttribute('data-base') || '/', DAY = 864e5, WIV = [1, 3, 7, 14, 30], PACES = [5, 10, 20, 30];
   function t(z, e) { return EN ? e : z; }
+  // The page's two views (build.js WORD_VIEW_JS): 背单词, and 单词表 with ?tab=list. A session goes on behind the list.
+  var VW = window.jpWordView || { list: function () { return false; }, go: function () {} };
   // ---- audio ----
   var AU = box.getAttribute('data-audio') || '', player = null, SPK = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
   function autoOn() { try { return localStorage.getItem('jp_wl_auto') !== '0'; } catch (e) { return true; } }
@@ -309,7 +311,8 @@
     if (a) {
       if (a === 'go') start('today', dueList().slice(0, 80), freshList(Math.max(0, pace() - dayN())));
       else if (a === 'more') { R = null; start('more', dueList().slice(0, 80), freshList(pace())); }
-      else if (a === 'unit') { var u = listBox.querySelector('.wl-u[data-u="' + b.getAttribute('data-u') + '"]'); ev('wl_unit', { u: +b.getAttribute('data-u') }); start('unit', [], uniq([].map.call(u.querySelectorAll('li'), function (li) { return WD[+li.getAttribute('data-i')]; }).filter(function (x) { return st(x) === 0; }))); }
+      else if (a === 'resume') VW.go('study');
+      else if (a === 'unit') { if (R) return VW.go('study'); VW.go('study'); var u = listBox.querySelector('.wl-u[data-u="' + b.getAttribute('data-u') + '"]'); ev('wl_unit', { u: +b.getAttribute('data-u') }); start('unit', [], uniq([].map.call(u.querySelectorAll('li'), function (li) { return WD[+li.getAttribute('data-i')]; }).filter(function (x) { return st(x) === 0; }))); }
       else if (a === 'row-ok' || a === 'row-re') { var x = WD[+b.getAttribute('data-i')]; setWord(x.w, a === 'row-ok' ? { ok: 1 } : { ok: 0, k: 0, due: Date.now() }); var rl = b.closest('li'), d = rl && rl.querySelector('.wl-d'); if (d) d.remove(); paint(); home(); }
       else if (a === 'au') play(b.getAttribute('data-a'), b.getAttribute('data-k'));
       else if (!R) return;
@@ -327,7 +330,7 @@
     if (li && !e.target.closest('.wl-d') && !e.target.closest('a')) rowOpen(li);
   });
   document.addEventListener('keydown', function (e) {
-    if (!R || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (!R || VW.list() || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
     var sp = e.code === 'Space' || e.key === 'Enter', s = R.step, ci = '1234abcd'.indexOf(e.key.toLowerCase());
     if (s === 'rev' || s === 'test') {
       if (!R.ans && ci >= 0 && R.opts && R.opts[ci % 4]) { e.preventDefault(); pick(ci % 4); }

@@ -82,6 +82,10 @@
       h.hidden = !any;
     });
     document.getElementById('vl-n').textContent = c;
+    // Words started on the level's word page ({ s: 1 }, no meaning kept) count here but are not listed in 生词本
+    // (words.js mine()): when there are only such words, the link leads to where they are studied.
+    var own = !c || W.some(function (w) { var x = S.words[w]; return x && x.t > 0 && !(x.s && !x.m); });
+    document.getElementById('vl-go').hidden = !own; document.getElementById('vl-st').hidden = own;
     document.getElementById('vl-todo').textContent = todo;
     var empty = document.getElementById('vl-empty');
     empty.hidden = shown.some(Boolean);

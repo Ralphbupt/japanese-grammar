@@ -31,10 +31,9 @@ const extHint = (where, zh, base) => !EXT_STORE_URL ? "" : `<p class="ext-hint" 
   : `<span>Want this on other Japanese sites too?</span><a href="${base}extension/">Get the free jpnotes browser extension</a>`}<button type="button" class="ext-hint-x" aria-label="${zh ? "不再显示" : "Don't show again"}">×</button></p>`;
 const EXT_STORE_URL = "https://chromewebstore.google.com/detail/jpnotes-%E2%80%94-jlpt-hover-dict/bipgehdjloafaemgjnnlfakijddkbicd";
 // The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
-// 语法 has a header of its own: grammarHead().
+// 语法 and 单词 have a header of their own: moduleHead().
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows: nav-config.js.
 const SB_KINDS = [
-  { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-words/", "单词表", "Word list"], ["{l}-vocabulary-list/", "真题高频词", "Tested words"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
   { href: "{l}-listening/", zh: "听力", en: "Listening", pages: [["{l}-listening/", "练习题", "Questions"], ["{l}-news-audio/", "新闻", "News"]] },
   { href: "{l}-reading/", zh: "阅读", en: "Reading", pages: [["{l}-reading/", "练习题", "Questions"], ["{l}-news/", "新闻", "News"]] },
 ];
@@ -95,26 +94,34 @@ function skillTabs(id, lang, html) {
   html = html.slice(0, at + 6) + "\n  " + tabs + html.slice(at + 6);
   return html.replace(/<p class="(?:quiz-nav|ov-quiz)">.*?<\/p>/s, (row) => pages.reduce((r, m) => r.replace(new RegExp(`<a [^>]*href="${base}${m[0]}/"[^>]*>.*?</a>\\s*`, "s"), ""), row));
 }
-// The one header of 语法学习 (aileen, 2026-12-22): breadcrumb, module title with the way to the questions, tabs —
-// the same on its four pages at every level (NAV.grammarTabs; a level gets the tabs whose page is built). The
-// page's own H1 stays below it as the title of its content; its row of links to other pages moves to the end.
-// The questions' own page (/n5-grammar/) has no tabs, only a link back to the lessons.
-function grammarHead(id, lang, html) {
+// The one header of a module of 系统学习 (aileen, 2026-12-22): breadcrumb, module title with the way to its questions,
+// tabs — the same on all its pages at every level (a level gets the tabs whose page is built). The page's own H1
+// stays below it as the title of its content; its row of links to other pages moves to the end. The questions' own
+// page (/n5-grammar/, /n5-vocabulary/) has no tabs, only a link back to the module.
+const MODULES = [
+  { tabs: () => NAV.grammarTabs, home: "{L}/", zh: "语法学习", en: "grammar", q: "{l}-grammar", qzh: "语法专项练习", qen: "Grammar questions" },
+  { tabs: () => NAV.wordTabs, home: "", zh: "单词学习", en: "words", q: "{l}-vocabulary", qzh: "词汇专项练习", qen: "Vocabulary questions" },
+];
+const pageBuilt = (x, L) => /-grammar-audio$/.test(x) ? fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${L.toLowerCase()}.json`)) : /^jlpt-/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", "guides", `${x}.md`)) : true;
+function moduleHead(id, lang, html) {
   const en = lang.code === "en", base = SITE_PATH + lang.dir;
-  const q = id.match(/^n([1-5])-grammar$/);
-  if (q) return html.replace(/(<header class="quiz-head"><h1>.*?<\/h1><p>.*?<\/p>)/s, (m) => `${m}<p class="gh-back"><a data-nav="learn_link" href="${base}N${q[1]}/">${en ? `Learn N${q[1]} grammar` : "前往语法学习"} →</a></p>`);
   const L = "N" + ((id.match(/^(?:jlpt-)?n([1-5])-/) || id.match(/^N([1-5])$/) || [])[1] || "");
-  const tabs = L.length === 2 ? NAV.grammarTabs.map((t) => ({ ...t, id: sbFill(t.href, L).slice(0, -1) })) : [], cur = tabs.find((t) => t.id === id);
-  if (!cur) return html;
-  const has = (x) => /-grammar-audio$/.test(x) ? fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${L.toLowerCase()}.json`)) : /^jlpt-/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", "guides", `${x}.md`)) : true;
-  const mod = en ? `${L} grammar` : `${L} 语法学习`, over = `${base}${L}/`;
+  if (L.length !== 2) return html;
+  const M = MODULES.find((m) => sbFill(m.q, L) === id || m.tabs().some((t) => sbFill(t.href, L).split("/")[0] === id));
+  if (!M) return html;
+  const tabs = M.tabs().filter((t) => !t.levels || t.levels.includes(L)).map((t) => ({ ...t, url: sbFill(t.href, L), id: sbFill(t.href, L).split("/")[0] }));
+  const qid = sbFill(M.q, L), mod = en ? `${L} ${M.en}` : `${L} ${M.zh}`, home = `${base}${tabs[0].url}`;
+  if (qid === id) return html.replace(/(<header class="quiz-head"><h1>.*?<\/h1><p>.*?<\/p>)/s, (m) => `${m}<p class="gh-back"><a data-nav="learn_link" href="${home}">${en ? `Learn ${L} ${M.en}` : `前往${M.zh}`} →</a></p>`);
+  // a page in two views names both; WORD_VIEW_JS shows the one the address asks for
+  const mine = tabs.filter((t) => t.id === id), views = mine.length > 1, cur = mine[0], first = cur === tabs[0] && !views;
+  const last = mine.map((t) => `<span class="breadcrumb-current"${views ? ` data-wv="${t.v}"` : ""}>${en ? t.en : t.zh}</span>`).join("");
   const head = `<nav class="breadcrumb" aria-label="breadcrumb">
-    ${HOME_CRUMB(en)}<span class="sep">/</span><span>${en ? "Learn" : "系统学习"}</span><span class="sep">/</span>${id === L ? `<span>${mod}</span>` : `<a href="${over}">${mod}</a>`}<span class="sep">/</span><span class="breadcrumb-current">${en ? cur.en : cur.zh}</span>
+    ${HOME_CRUMB(en)}<span class="sep">/</span><span>${en ? "Learn" : "系统学习"}</span><span class="sep">/</span>${first && M.home ? `<span>${mod}</span>` : `<a href="${home}">${mod}</a>`}<span class="sep">/</span>${last}
   </nav>
-  <div class="gh"><p class="gh-t">${mod}</p><a class="gh-q" data-nav="drill_link" href="${base}${L.toLowerCase()}-grammar/#home">${en ? "Grammar questions" : "语法专项练习"} →</a></div>
-  <nav class="sk-tabs gh-tabs" aria-label="${mod}">${tabs.filter((t) => has(t.id)).map((t) => `<a data-nav="tab" href="${base}${t.id}/"${t === cur ? ' aria-current="page"' : ""}>${en ? t.en : t.zh}</a>`).join("")}</nav>`;
+  <div class="gh"><p class="gh-t">${mod}</p><a class="gh-q" data-nav="drill_link" href="${base}${qid}/#home">${en ? M.qen : M.qzh} →</a></div>
+  <nav class="sk-tabs gh-tabs" aria-label="${mod}">${tabs.filter((t) => pageBuilt(t.id, L)).map((t) => `<a data-nav="tab"${views && t.v ? ` data-v="${t.v}"` : ""} href="${base}${t.url}"${t === cur ? ' aria-current="page"' : ""}>${en ? t.en : t.zh}</a>`).join("")}</nav>${views ? `<script>${WORD_VIEW_JS}</script>` : ""}`;
   const a = html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")), b = html.indexOf("</nav>", a);
-  if (a < 0) throw new Error(`grammarHead: no breadcrumb on ${id}`);
+  if (a < 0) throw new Error(`moduleHead: no breadcrumb on ${id}`);
   html = html.slice(0, a) + head + html.slice(b + 6);
   html = html.replace('<main id="content"', `<main id="content" class="gram${id === L ? " gram-ov" : ""}"`);
   // previous / next led to its neighbours among the guides
@@ -122,12 +129,21 @@ function grammarHead(id, lang, html) {
   let row = "";
   html = html.replace(/\s*<p class="(?:quiz-nav|ov-quiz)">(.*?)<\/p>/s, (m, x) => { row = x; return ""; });
   if (row) {
-    row = tabs.concat({ id: `${L.toLowerCase()}-grammar` }).reduce((r, t) => r.replace(new RegExp(`<a [^>]*href="${base}${t.id}/"[^>]*>.*?</a>\\s*`, "s"), ""), row);
+    row = tabs.concat({ url: `${qid}/` }).reduce((r, t) => r.replace(new RegExp(`<a [^>]*href="${base}${t.url.replace("?", "\\?")}"[^>]*>.*?</a>\\s*`, "s"), ""), row);
     const m = html.indexOf("<main"), at = Math.min(...['<div class="jp-nt', '<p class="q-by"', '<div id="quiz-feedback"', '<footer class="site-footer"'].map((x) => html.indexOf(x, m)).filter((x) => x > 0));
     html = html.slice(0, at) + `<nav class="gh-more" aria-label="${en ? `More for ${L}` : `${L} 其他内容`}"><p class="quiz-nav">${row}</p></nav>\n  ` + html.slice(at);
   }
   return html;
 }
+// /n5-words/ has two views: 背单词 (the day's card and the session) and 单词表 (?tab=list; a group's address #u12 too).
+// The tabs switch them in place, so a session under way stays as it is behind the list; the address, back / forward
+// and a reload keep the view. site/word-list.js asks jpWordView which one is showing.
+const WORD_VIEW_JS = `(function(){var H=document.documentElement,T=document.querySelectorAll('.gh-tabs a[data-v]');
+function isList(){return /[?&]tab=list(&|$)/.test(location.search)||/^#u\\d+$/.test(location.hash)}
+function show(){var v=isList()?'list':'study';H.classList.toggle('wv-list',v==='list');H.classList.toggle('wv-study',v==='study');[].forEach.call(T,function(a){if(a.getAttribute('data-v')===v){a.setAttribute('aria-current','page');var b=a.parentNode;if(a.offsetLeft+a.offsetWidth>b.scrollLeft+b.clientWidth||a.offsetLeft<b.scrollLeft)b.scrollLeft=a.offsetLeft-16}else a.removeAttribute('aria-current')})}
+function go(v){if((v==='list')===isList())return;history.pushState(null,'',document.querySelector('.gh-tabs a[data-v="'+v+'"]').getAttribute('href'));show();if(window.scrollY>200)window.scrollTo(0,0)}
+[].forEach.call(T,function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;e.preventDefault();go(a.getAttribute('data-v'))})});
+window.addEventListener('popstate',show);window.addEventListener('hashchange',show);show();window.jpWordView={list:isList,go:go}})();`;
 // The breadcrumb of every page (aileen, 2026-12-22), named and nested like the sidebar's rows (nav-config.js):
 // 首页 / 系统学习 / N5 语法学习 / 第 2 课. A page that is a row ends in the row's name; one that belongs to a row
 // (own, the lessons) stands under it with its own short name; a guide stands under its group. Other pages: 首页 / name.
@@ -186,11 +202,11 @@ const { studyTiers } = require("./lib/word-list");
 const WORDS_PUBLIC = false;
 // On the live site since 2026-12-19 (the owner's OK after the blind review and the listening check
 // of every clip). WORDS_LIVE=0 builds the site without them: no /{lv}-words/ page or data, the
-// sidebar's 单词学习 row and the 词汇 tabs go to the tested-word list, and /words/ has no line of
+// sidebar's 单词学习 row goes to the tested-word list, and /words/ has no line of
 // level links.
 const WORDS_LIVE = process.env.WORDS_LIVE !== "0";
 if (!WORDS_LIVE) {
-  SB_KINDS[0].pages = [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-vocabulary-list/", "单词表", "Word list"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]];
+  NAV.wordTabs = NAV.wordTabs.filter((t) => !t.v);
   Object.assign(NAV.learn.find((r) => r.k === "word"), { href: "{l}-vocabulary-list/", own: "{l}-kanji" });
 }
 // Writing prompts (/n3-writing/, questions/writing/): false = built and in the sidebar, but noindex and out of the sitemap.
@@ -2013,7 +2029,7 @@ function localizePage(html, lang, ids) {
   }
   if (!lang.dir) return html;
   const origin = SITE.replace(/^(https?:\/\/[^/]+).*$/, "$1").replace(/[.]/g, "\\.");
-  const link = new RegExp(`(<a\\b[^>]*?\\bhref=")(?:${origin})?${SITE_PATH}([A-Za-z0-9_-]+)/(?=[#"])`, "g");
+  const link = new RegExp(`(<a\\b[^>]*?\\bhref=")(?:${origin})?${SITE_PATH}([A-Za-z0-9_-]+)/(?=[#"?])`, "g");
   return html.replace(link, (m, pre, id) => (ids.has(id) ? `${pre}${SITE_PATH}${lang.dir}${id}/` : m));
 }
 
@@ -2164,7 +2180,7 @@ function writeLangPage(id, lang, html) {
       ? html.replace(/<meta charset="[^"]*">/i, (m) => `${m}\n${meta}`)
       : html.replace(/<head>/i, `<head>\n${meta}`);
   }
-  html = speakDev(id, lang, grammarHead(id, lang, skillTabs(id, lang, crumbs(id, lang, html))));
+  html = speakDev(id, lang, moduleHead(id, lang, skillTabs(id, lang, crumbs(id, lang, html))));
   // Links inside the site carry no host: a preview copy (pre.jpnotes.dev, localhost) must not send its reader to the live site.
   html = html.replace(new RegExp(`(<a\\b[^>]*?\\bhref=")${SITE.replace(/[.]/g, "\\.")}`, "g"), (m, pre) => pre + SITE_PATH);
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
@@ -4217,8 +4233,8 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   // too, which is in every level's list), or it is this level's already.
   function lvPage(lv) {
     if (lv === pageLv || slug === 'lesson00') return '';
-    var n = lv.toLowerCase(), base = /^\\/zh(\\/|$)/.test(path) ? '/zh/' : '/', m = slug.match(/^(jlpt-)?n[1-5]-(.+)$/), sfx = m && (m[2] === 'kanji' ? 'words' : m[2]);
-    if (m && ((m[1] && /^(key|past-exam)-grammar$/.test(sfx)) || (!m[1] && /^(practice|vocabulary|grammar|listening|reading|writing|mock-test|cards|words|vocabulary-list|grammar-audio|news|news-audio)$/.test(sfx)))) return base + (m[1] || '') + n + '-' + sfx + '/';
+    var n = lv.toLowerCase(), base = /^\\/zh(\\/|$)/.test(path) ? '/zh/' : '/', m = slug.match(/^(jlpt-)?n[1-5]-(.+)$/), sfx = m && (m[2] === 'kanji' && !/^N[45]$/.test(lv) ? 'words' : m[2]);
+    if (m && ((m[1] && /^(key|past-exam)-grammar$/.test(sfx)) || (!m[1] && /^(practice|vocabulary|grammar|listening|reading|writing|mock-test|cards|words|kanji|vocabulary-list|grammar-audio|news|news-audio)$/.test(sfx)))) return base + (m[1] || '') + n + '-' + sfx + '/' + (m[2] === 'words' && window.jpWordView && window.jpWordView.list() ? '?tab=list' : '');
     return m || /^N[1-5](_grammar_list)?$/.test(slug) || /^lesson\\d+$/.test(slug) ? base + lv + '/' : '';
   }
   var curLevel = pageLv || pick || lastLv;
@@ -7020,7 +7036,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       here !== cardsId && `<a href="${SITE_PATH}${cardsId}/">🗂 ${en ? "Grammar flashcards" : "语法卡片（在线背）"}</a>`,
       here !== gaId && hasGa && `<a href="${SITE_PATH}${gaId}/">🎧 ${en ? `${level} grammar audio` : `${level} 语法听读`}</a>`,
       here !== vlId && vlLangs.includes(en ? "en" : "zh") && `<a href="${SITE_PATH}${vlId}/">📚 ${en ? `${level} vocabulary list` : `${level} 高频词汇`}</a>`,
-      here !== wlId && WORDS_LIVE && `<a href="${SITE_PATH}${wlId}/">🔤 ${en ? `All ${level} words` : `${level} 单词表`}</a>`,
+      here !== wlId && WORDS_LIVE && `<a href="${SITE_PATH}${wlId}/?tab=list">🔤 ${en ? `All ${level} words` : `${level} 单词表`}</a>`,
       here !== kjId && hasKj && `<a href="${SITE_PATH}${kjId}/">漢 ${en ? `${level} kanji list` : `${level} 汉字表`}</a>`,
     ].filter(Boolean).join(" ");
     // 生词本 dictionary (build-words.js) in its own file, fetched on the first
@@ -7268,7 +7284,7 @@ html.vl-open{overflow:hidden}#vl-q{position:fixed;inset:0;z-index:90;background:
           `<select id="vl-f" aria-label="${t2("筛选", "Filter")}"><option value="all">${t2("全部词", "All words")}</option><option value="todo">${t2("没筛过的", "Not sorted yet")}</option><option value="in">${t2("生词本里的", "In my word list")}</option><option value="n2">${t2("考过 2 次以上", "Tested 2+ times")}</option></select></div>` +
           `<div class="ga-row" id="vl-pages"><button type="button" data-pgt="-1" aria-label="${t2("上一页", "Previous page")}">‹</button><select id="vl-pg" aria-label="${t2("分页", "Page")}">${Array.from({ length: Math.ceil(n / 50) }, (_, k) => `<option value="${k}">${k * 50 + 1}–${Math.min(n, k * 50 + 50)}</option>`).join("")}</select><button type="button" data-pgt="1" aria-label="${t2("下一页", "Next page")}">›</button>` +
           `<button type="button" id="vl-seg">${t2("▶ 播放本页", "▶ Play this page")}</button></div>` +
-          `<p id="vl-msg" hidden></p><p class="vl-wl">${t2("生词本里：", "In your word list: ")}<b id="vl-n">0</b> · <a href="${SITE_PATH}${practiceId}/#words">${t2("去背单词 →", "Review them with flashcards →")}</a></p></div>`;
+          `<p id="vl-msg" hidden></p><p class="vl-wl">${t2("生词本里：", "In your word list: ")}<b id="vl-n">0</b> · <a id="vl-go" href="${SITE_PATH}words/">${t2("查看生词本 →", "Open my word list →")}</a><a id="vl-st" href="${SITE_PATH}${WORDS_LIVE ? wlId : practiceId}/" hidden>${t2("去背单词 →", "Study them →")}</a></p></div>`;
         const settings = ({ modes, trs, hide }) => `<details class="vl-set" id="vl-set"><summary>${t2("⚙ 朗读与显示", "⚙ Playback & display")}</summary>` +
           `<div class="ga-row"><span class="vl-lb">${t2("播放", "Play")}</span>${modes}</div>` +
           `<div class="ga-row"><span class="vl-lb">${t2("朗读", "Read")}</span><button type="button" id="ga-ms" aria-pressed="true">${t2("意思", "Meanings")}</button>${trs.replace(/>[^<]*<\/button>$/, `>${t2("例句翻译", "Translations")}</button>`)}${ga.tracks.ja ? `<button type="button" id="vl-jam" aria-pressed="false" title="${t2("意思换成日语解释，朗读也换成全日语（不念翻译）", "Meanings in Japanese, and an all-Japanese track (no translations)")}">${t2("日语释义", "Japanese definitions")}</button>` : ""}</div>` +
@@ -7449,7 +7465,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 .wl-ws li>b{font-size:1.1rem;font-weight:500}.wl-ws li>i{font-style:normal;color:var(--text-muted);font-size:.88rem}.wl-ws li>span{font-size:.9rem}.wl-ws li>em{font-style:normal;font-size:.75rem;color:var(--text-muted);white-space:nowrap}
 .wl-ws li.s1>b::after{content:"";display:inline-block;width:.42rem;height:.42rem;border-radius:50%;background:var(--ui);opacity:.5;margin-left:.4rem;vertical-align:middle}.wl-ws li.s2>b::after{content:"✓";font-size:.75rem;color:var(--text-muted);margin-left:.35rem}.wl-ws li.s2>span{color:var(--text-muted)}
 .wl-d{grid-column:1/-1;padding:.4rem 0 .2rem;cursor:default}.wl-d p{margin:.3rem 0}.wl-ua{margin:0;padding:.7rem;border-top:1px solid var(--border,#e5e5e5)}#wl-res .wl-ws{border:1px solid var(--border,#ccc);border-radius:10px}#wl-res .wl-ws li:first-child{border-top:0}
-#wl.wl-running #wl-top,#wl.wl-running #wl-list{display:none}.wl-rh{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.7rem;font-size:.85rem;color:var(--text-muted)}.wl-steps{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}.wl-steps li{padding:.15rem .6rem;border-radius:12px;background:var(--chip-bg);font-size:.78rem;margin:0}.wl-steps li.on{background:var(--ui);color:var(--ui-on)}.wl-steps li.done{opacity:.55}
+#wl.wl-running #wl-top,#wl.wl-running #wl-list{display:none}.wl-resume{display:none}html.wv-study #wl-list,html.wv-list #wl-top,html.wv-list #wl-run,html.wv-study #content .quiz-head>p{display:none}html.wv-list #wl.wl-running #wl-list{display:block}html.wv-list #wl.wl-running .wl-resume{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem 1rem;margin:0 0 1rem;padding:.6rem .9rem;border:1px solid var(--border,#ccc);border-radius:10px;font-size:.9rem}#wl.wl-running .wl-ua .wl-btn{display:none}html.wv-list .wl-find{margin-top:0}html.wv-study [data-wv=list],html.wv-list [data-wv=study]{display:none!important}.wl-rh{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.7rem;font-size:.85rem;color:var(--text-muted)}.wl-steps{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}.wl-steps li{padding:.15rem .6rem;border-radius:12px;background:var(--chip-bg);font-size:.78rem;margin:0}.wl-steps li.on{background:var(--ui);color:var(--ui-on)}.wl-steps li.done{opacity:.55}
 .wl-c{border:1px solid var(--border,#ccc);border-radius:14px;padding:1.6rem 1.2rem;text-align:center;min-height:17rem;display:flex;flex-direction:column;justify-content:center}.wl-c p{margin:.35rem 0}.wl-cw{font-size:2.3rem;line-height:1.6;font-weight:500}.wl-cw rt{font-size:.9rem;color:var(--text-muted);font-weight:400}.wl-cm{font-size:1.1rem}.wl-cj{font-size:.95rem;color:var(--text-muted)}
 .wl-ce{margin-top:.7rem!important;padding-top:.7rem;border-top:1px dashed var(--border,#ddd)}.wl-ce span{display:block}.wl-ce span[lang]{font-size:1.08rem}.wl-ct{font-size:.86rem;color:var(--text-muted)}#wl b.cl{color:var(--accent);font-weight:700}.wl-cn{font-size:.78rem;color:var(--text-muted)}
 .wl-ca{display:flex;gap:.5rem;justify-content:center;margin-top:1rem}.wl-ca .wl-btn{flex:1 1 0;max-width:10rem}.wl-d .wl-ce{border:0;padding:0;margin:.3rem 0!important}
@@ -7506,15 +7522,15 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         }).join("\n");
         const body = wlCss + `<div id="wl" data-lv="${lv}" data-en="${en ? 1 : 0}" data-ch="${WL_CH}" data-base="${SITE_PATH}"${Object.keys(wlAu).length ? ` data-audio="${AUDIO_BASE}/words/"` : ""}>
 <div id="wl-top"></div><div id="wl-run" hidden></div>
-<div id="wl-list"><div class="wl-find"><input id="wl-q" type="search" placeholder="${t2("查一个词：词、读音或意思", "Look a word up: word, reading or meaning")}" aria-label="${t2("搜索", "Search")}"></div>${extHint("words", !en, SITE_PATH)}<div id="wl-res" hidden></div>
+<div id="wl-list"><p class="wl-resume"><span>${t2("有一轮单词还没学完。", "You have a round under way.")}</span><button type="button" class="wl-btn" data-act="resume">${t2("继续背单词", "Back to it")}</button></p><div class="wl-find"><input id="wl-q" type="search" placeholder="${t2("查一个词：词、读音或意思", "Look a word up: word, reading or meaning")}" aria-label="${t2("搜索", "Search")}"></div>${extHint("words", !en, SITE_PATH)}<div id="wl-res" hidden></div>
 ${tiers}
 </div></div>
 <script src="${SITE_PATH}word-list.js?v=${WL_JS_HASH}" defer></script>
-<section class="quiz-about"><h2>${t2("这些词是怎么排的", "How the words are ordered")}</h2>
+<section class="quiz-about" data-wv="study"><h2>${t2("学过的词怎么复习", "How words come back")}</h2>
+<p>${t2(`学过的词会在 1、3、7、14、30 天后回来复习，都记得就算掌握。进度存在这个浏览器里，登录后在各设备间同步，也会出现在<a href="${SITE_PATH}review/">今日复习</a>里。`, `A word you have learned comes back after 1, 3, 7, 14 and 30 days; remembered every time, it counts as learned. Progress is kept in this browser, synced across devices when you sign in, and is part of <a href="${SITE_PATH}review/">today's review</a>.`)}</p></section>
+<section class="quiz-about" data-wv="list"><h2>${t2("这些词是怎么排的", "How the words are ordered")}</h2>
 <p>${t2(`先学真题考过的 ${num(askedN)} 个（2010–2026 年 ${level} 真题的文字词汇部分，考得多的在前，×2 表示考过 2 次），再学本站练习题里用到的，最后是词表里其余的。同一段里的顺序是打乱的，免得一组全是あ开头的词。每个词有读音、意思、一句日文释义和一个例句；点一下词可以看。`, `First the ${num(askedN)} words that real tests asked (the vocabulary sections of the 2010–2026 ${level} tests, most asked first; ×2 = asked twice), then the ones our practice questions use, then the rest of the list. Inside a part the order is mixed, so a group is not twenty words starting with あ. Every word has its reading, meaning, a one-line definition in Japanese and an example; tap a word to see them.`)}</p>
-<p>${t2(`学过的词会在 1、3、7、14、30 天后回来复习，都记得就算掌握。进度存在这个浏览器里，登录后在各设备间同步，也会出现在<a href="${SITE_PATH}review/">今日复习</a>里。`, `A word you have learned comes back after 1, 3, 7, 14 and 30 days; remembered every time, it counts as learned. Progress is kept in this browser, synced across devices when you sign in, and is part of <a href="${SITE_PATH}review/">today's review</a>.`)}</p>
-<p>${t2(`JLPT 从 2010 年起不再公布官方词表。范围用的是通行的 ${level} 词表（Jonathan Waller 整理，<a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>，CC BY），共 ${num(n - testOnly)} 个，一个词在几个级别都出现时算在最容易的那一级；另外加上 ${level} 真题考过、词表里没有的 ${num(testOnly)} 个。释义和例句是本站编写的。`, `The JLPT has published no official word list since 2010. The range is the commonly used ${level} list (compiled by Jonathan Waller, <a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>, CC BY), ${num(n - testOnly)} words — a word listed for several levels counts at the easiest — plus ${num(testOnly)} that real ${level} tests asked and the list does not have. Meanings and examples are written for this site.`)}</p>
-<p>${t2(`接着学：${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} 真题高频词</a>（带朗读） · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} 词汇练习</a> · <a href="${SITE_PATH}words/">我的生词本</a>。`, `Next: ${hasVl ? `<a href="${SITE_PATH}${vlId}/">${level} tested words</a> (read aloud) · ` : ""}<a href="${SITE_PATH}${lv}-vocabulary/">${level} vocabulary practice</a> · <a href="${SITE_PATH}words/">my word list</a>.`)}</p></section>`;
+<p>${t2(`JLPT 从 2010 年起不再公布官方词表。范围用的是通行的 ${level} 词表（Jonathan Waller 整理，<a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>，CC BY），共 ${num(n - testOnly)} 个，一个词在几个级别都出现时算在最容易的那一级；另外加上 ${level} 真题考过、词表里没有的 ${num(testOnly)} 个。释义和例句是本站编写的。`, `The JLPT has published no official word list since 2010. The range is the commonly used ${level} list (compiled by Jonathan Waller, <a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>, CC BY), ${num(n - testOnly)} words — a word listed for several levels counts at the easiest — plus ${num(testOnly)} that real ${level} tests asked and the list does not have. Meanings and examples are written for this site.`)}</p></section>`;
         const schema = JSON.stringify([
           { "@context": "https://schema.org", "@type": "LearningResource", name: m.h1, description: m.desc, url: v.url, inLanguage: en ? "en" : "zh-Hans",
             educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, learningResourceType: "Vocabulary list",
@@ -9766,7 +9782,7 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .sk-tabs + .prev-next-top { display: none; }
 .sk-tabs a[aria-current] { background: var(--ui); color: var(--ui-on); }
 @media (max-width: 768px) { .sk-tabs { width: auto; } .sk-tabs a { flex: 1 0 auto; text-align: center; padding: .5rem .55rem; font-size: .95rem; } }
-/* 语法学习: one header, one column on its four pages (grammarHead()). */
+/* 语法学习: one header, one column on its four pages (moduleHead()). */
 body #content.gram { --col: 1000px; padding-left: max(1.5rem, var(--sal)); padding-right: max(1.5rem, var(--sar)); padding-top: 2rem; box-sizing: border-box; width: 100%; }
 @media (min-width: 1500px) { body #content.gram { --col: 1120px; } }
 html:has(#content.gram) { scrollbar-gutter: stable; }

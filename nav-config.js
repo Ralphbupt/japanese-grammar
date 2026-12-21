@@ -45,6 +45,14 @@ module.exports = {
     { href: "{l}-grammar-audio/", zh: "例句听读", en: "Listen & repeat" },
     { href: "jlpt-{l}-past-exam-grammar/", zh: "历年考点", en: "Past-test points" },
   ],
+  // 单词学习 (aileen, 2026-12-22: Phase 3.1): the pages of the row `word`, under the same header (wordHead()). The first
+  // two are one page, /{l}-words/, in two views (?tab=list, WORD_VIEW_JS): `v` = the view. `levels` = who has the page.
+  wordTabs: [
+    { href: "{l}-words/", v: "study", zh: "背单词", en: "Study" },
+    { href: "{l}-words/?tab=list", v: "list", zh: "单词表", en: "Word list" },
+    { href: "{l}-vocabulary-list/", zh: "真题高频词", en: "Tested words" },
+    { href: "{l}-kanji/", zh: "汉字表", en: "Kanji", levels: ["N5", "N4"] },
+  ],
   // The practice pages are shared: a set belongs to where it was opened from. quiz.js names the place
   // (body[data-qfrom], kept with the set); the row it means:
   from: { lesson: "grammar", today: "review", wrong: "wrong", progress: "progress", notes: "notes" },
