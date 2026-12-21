@@ -89,7 +89,7 @@
       "lesson15#1"
     ],
     "difficulty": 2,
-    "stem": "この 駅では インターネットで [_] [_] [★] [_]。",
+    "stem": "この 電車は インターネットで [_] [_] [★] [_]。",
     "options": [
       "できます",
       "ことが",
@@ -108,11 +108,11 @@
       1,
       0
     ],
-    "full": "この 駅では インターネットで きっぷを 買う ことが できます。",
-    "kj": "この駅ではインターネットで切符を買うことができます。",
+    "full": "この 電車は インターネットで きっぷを 買う ことが できます。",
+    "kj": "この電車はインターネットで切符を買うことができます。",
     "tr": {
-      "zh": "在这个车站可以在网上买票。",
-      "en": "At this station you can buy tickets online."
+      "zh": "这趟电车可以在网上买票。",
+      "en": "For this train, you can buy tickets online."
     },
     "why": {
       "zh": "线索：四块里有「ことが」「できます」，是“可以……”的「〜ことが できます」。\n怎么排：「ことが できます」放最后；「こと」前面是辞书形「買う」，「きっぷを」是「買う」的宾语，放在它前面。顺序：きっぷを → 買う → ことが → できます，★ 是「ことが」。\n容易错：把「きっぷを」放到「ことが」后面。宾语要跟着它的动词「買う」。",
@@ -610,8 +610,8 @@
       "en": "Sorry, the train is running late, so I'll be a little late."
     },
     "why": {
-      "zh": "线索：开头「すみません」，句尾「少し おくれます」：先说原因再道歉，四块里有「ので」。\n怎么排：原因是简体句「電車が おくれて いる」，「おくれて いる」不拆开；「ので」接在「いる」后面。顺序：電車が → おくれて → いる → ので，★ 是「電車が」。\n容易错：把「ので」插到「いる」前面。「ので」要放在整个原因的最后。",
-      "en": "Clue: It opens with 「すみません」 and ends 「少し おくれます」 — a reason, then the apology; one piece is 「ので」.\nOrder: The reason is the plain sentence 「電車が おくれて いる」, with おくれて いる together, and 「ので」 follows 「いる」: 電車が → おくれて → いる → ので. The ★ is 「電車が」.\nTrap: Slipping 「ので」 in before 「いる」. It comes at the very end of the reason."
+      "zh": "线索：开头「すみません」，句尾「少し おくれます」：先道歉，再说原因和结果，四块里有「ので」。\n怎么排：原因是简体句「電車が おくれて いる」，「おくれて いる」不拆开；「ので」接在「いる」后面。顺序：電車が → おくれて → いる → ので，★ 是「電車が」。\n容易错：把「ので」插到「いる」前面。「ので」要放在整个原因的最后。",
+      "en": "Clue: It opens with 「すみません」 and ends 「少し おくれます」 — an apology, then the reason and its result; one piece is 「ので」.\nOrder: The reason is the plain sentence 「電車が おくれて いる」, with おくれて いる together, and 「ので」 follows 「いる」: 電車が → おくれて → いる → ので. The ★ is 「電車が」.\nTrap: Slipping 「ので」 in before 「いる」. It comes at the very end of the reason."
     },
     "wrong": [
       null,

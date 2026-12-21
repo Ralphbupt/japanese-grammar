@@ -405,7 +405,7 @@
       "lesson04#2"
     ],
     "difficulty": 2,
-    "stem": "たなかさんは あたまが（　）、やさしい 人です。",
+    "stem": "たなかさんは あたまが（　）、とても やさしいです。",
     "options": [
       "いい",
       "よくて",
@@ -413,11 +413,11 @@
       "よくない"
     ],
     "answer": 1,
-    "full": "たなかさんは あたまが よくて、やさしい 人です。",
-    "kj": "田中さんは頭がよくて、優しい人です。",
+    "full": "たなかさんは あたまが よくて、とても やさしいです。",
+    "kj": "田中さんは頭がよくて、とても優しいです。",
     "tr": {
-      "zh": "田中又聪明又温柔。",
-      "en": "Tanaka is smart and kind."
+      "zh": "田中很聪明，人也非常温柔。",
+      "en": "Tanaka is smart and very kind."
     },
     "why": {
       "zh": "线索：逗号后面接另一个形容词「やさしい」，说的是田中的两个优点。\n规则：い形容词用「〜くて」接下一个形容词；「いい」比较特殊，变形都从「よ」开始：「よくて」，不是「いくて」。",
@@ -434,8 +434,8 @@
         "en": "「よかった」 is past; it doesn't link two adjectives, and this describes him now."
       },
       {
-        "zh": "「よくない」是“不好”，不能用逗号接后面的「やさしい人」，意思也不对。",
-        "en": "「よくない」 (not good) can't link to 「やさしい人」 with a comma, and the meaning is wrong."
+        "zh": "「よくない」是“不好”，不是て形，不能用逗号直接接后面的「とても 優しいです」，意思也不对。",
+        "en": "「よくない」 (not good) isn't a て-form, so it can't link to 「とても 優しいです」 with a comma, and the meaning is wrong."
       }
     ]
   },

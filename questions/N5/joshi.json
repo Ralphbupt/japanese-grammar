@@ -1356,7 +1356,7 @@
       "lesson02#2"
     ],
     "difficulty": 1,
-    "stem": "はは（　）花を あげました。とても よろこんで くれました。",
+    "stem": "わたしは はは（　）花を あげました。とても よろこんで くれました。",
     "options": [
       "を",
       "に",
@@ -1364,8 +1364,8 @@
       "が"
     ],
     "answer": 1,
-    "full": "ははに花を あげました。とても よろこんで くれました。",
-    "kj": "母に花をあげました。とても喜んでくれました。",
+    "full": "わたしは ははに花を あげました。とても よろこんで くれました。",
+    "kj": "私は母に花をあげました。とても喜んでくれました。",
     "tr": {
       "zh": "我送了妈妈花。她非常高兴。",
       "en": "I gave my mother flowers. She was really happy."
@@ -1385,8 +1385,8 @@
         "en": "「ははで」 doesn't mark a receiver."
       },
       {
-        "zh": "「ははが あげました」变成“妈妈送了花”，和后句“她很高兴”对不上。",
-        "en": "「ははが あげました」 would make Mother the giver, which clashes with her being happy to receive."
+        "zh": "送花的人已经是「わたしは」，「ははが」会多出一个送花的人。",
+        "en": "The giver is already 「わたしは」; 「ははが」 would add a second giver."
       }
     ]
   },
@@ -1486,8 +1486,8 @@
     "stem": "なつやすみに 家族と きょうとへ りょこう（　）行きました。",
     "options": [
       "を",
-      "で",
-      "へ",
+      "が",
+      "と",
       "に"
     ],
     "answer": 3,
@@ -1507,12 +1507,12 @@
         "en": "「りょこうを 行く」 isn't Japanese; 「を」 goes with 「りょこうを する」."
       },
       {
-        "zh": "「りょこうで 行きました」不表示目的。",
-        "en": "「りょこうで 行きました」 doesn't express purpose."
+        "zh": "「りょこうが 行きました」变成“旅行去了”，去的人是说话人。",
+        "en": "「りょこうが 行きました」 would make the trip the one that went; the speaker is the one who went."
       },
       {
-        "zh": "「へ」只表示方向，目的地已经是「きょうとへ」。",
-        "en": "「へ」 only marks direction, and the destination is already 「きょうとへ」."
+        "zh": "「りょこうと 行きました」变成“和旅行一起去”；「と」已经用在「家族と」上。",
+        "en": "「りょこうと 行きました」 would mean \"went together with a trip\"; 「と」 is already on 「家族と」."
       },
       null
     ]
@@ -1550,8 +1550,8 @@
         "en": "「あそびを 来ました」 isn't Japanese."
       },
       {
-        "zh": "「あそびで 来ました」不表示目的。",
-        "en": "「あそびで 来ました」 doesn't express purpose."
+        "zh": "「あそびで 来る」是“不是为工作，而是来玩的”；去朋友家玩要说「あそびに 来る」。",
+        "en": "「あそびで 来る」 means \"come for fun, not for work\"; visiting a friend to hang out is 「あそびに 来る」."
       },
       {
         "zh": "「へ」表示方向，目的地已经是「うちへ」。",
@@ -2667,7 +2667,7 @@
     "options": [
       "や",
       "を",
-      "に",
+      "で",
       "が"
     ],
     "answer": 0,
@@ -2688,8 +2688,8 @@
         "en": "「そうじを せんたくなど」 isn't Japanese; 「を」 comes after the whole group."
       },
       {
-        "zh": "「そうじに せんたく」不成句。",
-        "en": "「そうじに せんたく」 isn't Japanese."
+        "zh": "「そうじで」是“用打扫、因为打扫”，不能用来列举。",
+        "en": "「そうじで」 means \"by/because of cleaning\"; it can't list things."
       },
       {
         "zh": "「そうじが せんたく」不成句。",
@@ -2961,7 +2961,7 @@
     "options": [
       "が",
       "を",
-      "で",
+      "に",
       "の"
     ],
     "answer": 3,
@@ -2985,8 +2985,8 @@
         "en": "「手紙を」 is already the object; 「先生を」 doesn't fit."
       },
       {
-        "zh": "「先生で」不能连接两个名词。",
-        "en": "「先生で」 can't join two nouns."
+        "zh": "写信的对象已经是「山田さんに」，再用「先生に」就重复了。",
+        "en": "The person written to is already 「山田さんに」; 「先生に」 would double it."
       },
       null
     ]
@@ -3459,7 +3459,7 @@
     "stem": "日本語の べんきょうを はじめた ばかりで、ひらがな（　）書けます。かんじは まだ 書けません。",
     "options": [
       "だけ",
-      "まで",
+      "しか",
       "より",
       "ごろ"
     ],
@@ -3477,8 +3477,8 @@
     "wrong": [
       null,
       {
-        "zh": "「ひらがなまで」是“连平假名都”，这里不是强调范围到哪里。",
-        "en": "「ひらがなまで」 means \"even up to hiragana\", which doesn't fit."
+        "zh": "「しか」后面必须接否定：「ひらがなしか 書けません」。这里是肯定的「書けます」。",
+        "en": "「しか」 needs a negative after it: 「ひらがなしか 書けません」. Here the verb is the positive 「書けます」."
       },
       {
         "zh": "「ひらがなより」是比较，后面没有比较的内容。",
@@ -3626,7 +3626,7 @@
     "difficulty": 2,
     "stem": "A「すみません、この 近くに ゆうびんきょくは ありますか。」\nB「ええ、駅の 前に あります（　）。この 道を まっすぐ 行って ください。」",
     "options": [
-      "ね",
+      "へ",
       "よ",
       "か",
       "を"
@@ -3644,8 +3644,8 @@
     },
     "wrong": [
       {
-        "zh": "「ね」是确认双方都知道的事，A 并不知道邮局在哪儿。",
-        "en": "「ね」 checks shared knowledge, but A doesn't know where it is."
+        "zh": "句末不能用「へ」。",
+        "en": "「へ」 can't end a sentence."
       },
       null,
       {

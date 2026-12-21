@@ -609,8 +609,8 @@
       "en": "My little sister always wants to wear my clothes."
     },
     "why": {
-      "zh": "线索：主语是「いもうとは」，不是我；「いつも」说的是她平时的样子。\n规则：说别人想做什么，用「ます形去掉ます＋たがる」：「着ます」→「着たがります」；「〜たい」只用来说自己。",
-      "en": "Clue: The subject is 「いもうとは」, not me, and 「いつも」 describes her usual behaviour.\nRule: What someone else wants to do is the ます-stem ＋ 「たがる」: 「着ます」 → 「着たがります」; 「〜たい」 is only for yourself."
+      "zh": "线索：主语是「いもうとは」，不是我；「いつも」说的是她平时的样子。\n规则：说别人想做什么，用「ます形去掉ます＋たがる」：「着ます」→「着たがります」；「〜たい」用来说自己的愿望或问对方的愿望，不直接用来说第三者。",
+      "en": "Clue: The subject is 「いもうとは」, not me, and 「いつも」 describes her usual behaviour.\nRule: What someone else wants to do is the ます-stem ＋ 「たがる」: 「着ます」 → 「着たがります」; 「〜たい」 is for your own wishes or for asking the listener's, not for stating a third person's."
     },
     "wrong": [
       null,
@@ -661,8 +661,8 @@
       "en": "Kids always want to eat sweet things."
     },
     "why": {
-      "zh": "线索：主语「子どもは」是别人，句尾「います」，碎片有「食べ」「たがって」：是「〜たがって いる」。\n怎么排：「食べ」＋「たがって」连成「食べたがって」，接句尾「います」；「あまい」修饰「もの」，放在「ものを」前面。顺序：あまい → ものを → 食べ → たがって，★ 是「たがって」。\n容易错：「たがって」不能单独放，必须接在「食べ」（「食べます」去掉「ます」）后面。",
-      "en": "Clue: The subject 「子どもは」 is someone else, the sentence ends in 「います」, and the pieces include 「食べ」「たがって」: 「〜たがって いる」.\nOrder: 「食べ」 ＋ 「たがって」 make 「食べたがって」, joining the final 「います」; 「あまい」 describes 「もの」 and goes before 「ものを」: あまい → ものを → 食べ → たがって. The ★ is 「たがって」.\nTrap: 「たがって」 can't stand alone; it must attach to 「食べ」 (「食べます」 minus 「ます」)."
+      "zh": "线索：主语「子どもは」是别人，句尾「います」，碎片有「食べ」「たがって」：是「〜たがって いる」。\n怎么排：「食べ」＋「たがって」连成「食べたがって」，接句尾「います」；「あまい」修饰「もの」，放在「ものを」前面。顺序：あまい → ものを → 食べ → たがって，★ 是「たがって」。\n容易错：「たがって」不能单独放，必须接在「食べ」（「食べます」去掉「ます」）后面。\n辨析：「〜たがって いる」多说现在正想做；和「いつも」一起用时，表示一直都是这个样子，意思接近「いつも〜たがる」。",
+      "en": "Clue: The subject 「子どもは」 is someone else, the sentence ends in 「います」, and the pieces include 「食べ」「たがって」: 「〜たがって いる」.\nOrder: 「食べ」 ＋ 「たがって」 make 「食べたがって」, joining the final 「います」; 「あまい」 describes 「もの」 and goes before 「ものを」: あまい → ものを → 食べ → たがって. The ★ is 「たがって」.\nTrap: 「たがって」 can't stand alone; it must attach to 「食べ」 (「食べます」 minus 「ます」).\nCompare: 「〜たがって いる」 usually means wanting to right now; with 「いつも」 it describes a constant state, close to 「いつも〜たがる」."
     },
     "wrong": [
       null,

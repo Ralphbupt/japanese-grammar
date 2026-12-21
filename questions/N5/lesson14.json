@@ -18,7 +18,7 @@
     "kj": "田中さんは朝からずっとせきをしています。風邪のようです。",
     "tr": {
       "zh": "田中从早上起一直在咳嗽，好像是感冒了。",
-      "en": "Tanaka has been coughing all morning. It seems he has a cold."
+      "en": "Tanaka has been coughing constantly since this morning. It seems he has a cold."
     },
     "why": {
       "zh": "线索：前一句说他从早上起一直在咳嗽，这是看到的迹象；空格前是名词「かぜ」。\n规则：根据迹象推断“好像……”用「ようだ」；名词接「ようだ」要加「の」：「かぜの ようです」。",
@@ -296,7 +296,7 @@
     "options": [
       "らしいです",
       "でした",
-      "そうでした",
+      "の ようです",
       "に しましょう"
     ],
     "answer": 0,
@@ -317,8 +317,8 @@
         "en": "「静かでした」 reports your own experience, but the speaker has never been there."
       },
       {
-        "zh": "「静かそうでした」是“看起来很安静”，没去过就看不到。",
-        "en": "「静かそうでした」 (looked quiet) — the speaker has never seen it."
+        "zh": "「ようです」接な形容词要用「な」：「静かな ようです」；「の」是接名词时用的，「静かの ようです」不成立。",
+        "en": "「ようです」 needs 「な」 after a な-adjective: 「静かな ようです」. 「の」 is for nouns, so 「静かの ようです」 isn't a form."
       },
       {
         "zh": "「静かに しましょう」是“安静点吧”的提议，和「町は」说不通。",
@@ -615,8 +615,8 @@
       "en": "That shop's ramen looks really good."
     },
     "why": {
-      "zh": "线索：句首「あの」后面要接名词，四块里只有「みせの」接得上；句尾「ですね」前面是「おいしそう」。\n怎么排：「あの みせの」修饰「ラーメン」，「ラーメンは」做话题；「とても」修饰「おいしそう」，紧挨在它前面。顺序：みせの → ラーメンは → とても → おいしそう，★ 是「ラーメンは」。\n容易错：把「みせの」和「ラーメン」分开。「の」后面要直接跟它修饰的名词。",
-      "en": "Clue: 「あの」 needs a noun after it, and 「みせの」 is the piece that fits; 「おいしそう」 goes before 「ですね」.\nOrder: 「あの みせの」 modifies 「ラーメン」, and 「ラーメンは」 is the topic; 「とても」 modifies 「おいしそう」, right before it: みせの → ラーメンは → とても → おいしそう. The ★ is 「ラーメンは」.\nTrap: Separating 「みせの」 from 「ラーメン」. 「の」 needs its noun straight after it."
+      "zh": "线索：句首「あの」后面要接名词，四块里只有「みせの」接得上；句尾「ですね」前面是「おいしそう」。\n怎么排：「あの みせの」修饰「ラーメン」，「ラーメンは」做话题；「とても」修饰「おいしそう」，紧挨在它前面。顺序：みせの → ラーメンは → とても → おいしそう，★ 是「ラーメンは」。\n容易错：把「みせの」放到「ラーメンは」后面。「みせの」是修饰「ラーメン」的，要放在它前面。",
+      "en": "Clue: 「あの」 needs a noun after it, and 「みせの」 is the piece that fits; 「おいしそう」 goes before 「ですね」.\nOrder: 「あの みせの」 modifies 「ラーメン」, and 「ラーメンは」 is the topic; 「とても」 modifies 「おいしそう」, right before it: みせの → ラーメンは → とても → おいしそう. The ★ is 「ラーメンは」.\nTrap: Putting 「みせの」 after 「ラーメンは」. 「みせの」 describes 「ラーメン」, so it has to come before it."
     },
     "wrong": [
       null,

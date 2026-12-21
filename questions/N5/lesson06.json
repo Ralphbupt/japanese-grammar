@@ -256,7 +256,7 @@
       "なくても いいです",
       "なければ なりません",
       "なくても いけません",
-      "ないでも いいです"
+      "ないと いけません"
     ],
     "answer": 0,
     "full": "A「あしたも 来なければ なりませんか。」 B「いいえ、あしたは 来なくても いいですよ。」",
@@ -280,8 +280,8 @@
         "en": "「なくてもいけません」 isn't a pattern; 「ても」 goes with 「いい」."
       },
       {
-        "zh": "标准形式是「なくても」；「ないでも」只在随便的口语里偶尔出现，考试不选。",
-        "en": "The standard form is 「なくても」; 「ないでも」 turns up only in casual speech and is not the test answer."
+        "zh": "「来ないと いけません」也是“必须来”，和前面的「いいえ」矛盾。",
+        "en": "「来ないと いけません」 also means \"you must come\", which contradicts 「いいえ」."
       }
     ]
   },

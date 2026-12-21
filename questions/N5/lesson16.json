@@ -439,8 +439,8 @@
     "wrong": [
       null,
       {
-        "zh": "「〜たり」要成对用，最后接「する」：「聞いたり、べんきょうしたり します」；只用一个「聞いたり」再接「べんきょうします」不对。",
-        "en": "「〜たり」 comes in pairs ending in 「する」 (「聞いたり、べんきょうしたり します」); a single 「聞いたり」 before 「べんきょうします」 doesn't work."
+        "zh": "「〜たり」是列举动作，最后要用「する」收尾：「聞いたり、べんきょうしたり します」；「聞いたり」直接接「べんきょうします」不对，也不表示同时做。",
+        "en": "「〜たり」 lists actions and has to be closed with 「する」 (「聞いたり、べんきょうしたり します」); 「聞いたり」 can't lead straight into 「べんきょうします」, and it doesn't mean \"at the same time\"."
       },
       {
         "zh": "「聞きに」表示去做某事的目的，后面要接「行く」「来る」这类移动动词，不接「べんきょうします」。",
@@ -558,14 +558,14 @@
       "en": "Excuse me, please tell me how to read this kanji."
     },
     "why": {
-      "zh": "线索：空格前是「読み」（「読みます」去掉「ます」），后面「を おしえて ください」要一个名词。\n规则：“……的方法”是「ます」前的部分＋「方（かた）」：「読み方」（读法），整体是名词。「方法」是独立的名词，要说「〜の 方法」，不能直接接「読み」。",
-      "en": "Clue: Before the blank is 「読み」 (「読みます」 without 「ます」), and 「を おしえて ください」 after it needs a noun.\nRule: \"How to ~\" is the part before 「ます」 ＋ 「方（かた）」: 「読み方」 (the reading), a noun. 「方法」 is a separate noun that takes 「〜の 方法」, not 「読み」 directly."
+      "zh": "线索：空格前是「読み」（「読みます」去掉「ます」），后面「を おしえて ください」要一个名词。\n规则：“……的方法”是「ます」前的部分＋「方（かた）」：「読み方」（读法），整体是名词。「方法」是独立的名词，前面用「名词＋の」或动词辞书形（「勉強の 方法」「読む 方法」），不能直接接「読み」。",
+      "en": "Clue: Before the blank is 「読み」 (「読みます」 without 「ます」), and 「を おしえて ください」 after it needs a noun.\nRule: \"How to ~\" is the part before 「ます」 ＋ 「方（かた）」: 「読み方」 (the reading), a noun. 「方法」 is a separate noun that follows noun ＋ 「の」 or a dictionary-form verb (「勉強の 方法」, 「読む 方法」), not 「読み」 directly."
     },
     "wrong": [
       null,
       {
-        "zh": "「方法」是独立名词，前面要接「の」（勉強の方法），不能直接接ます形。",
-        "en": "「方法」 is a standalone noun that follows 「の」 (勉強の方法), not a ます-stem."
+        "zh": "「方法」是独立名词，前面用「名词＋の」（勉強の方法）或辞书形（読む方法），不能直接接ます形。",
+        "en": "「方法」 is a standalone noun that follows noun ＋ 「の」 (勉強の方法) or a dictionary form (読む方法), not a ます-stem."
       },
       {
         "zh": "「こと」接辞书形（読むこと），不接ます形「読み」。",
@@ -657,8 +657,8 @@
       "en": "Excuse me, could you show me how to use this machine once more?"
     },
     "why": {
-      "zh": "线索：「この きかいの」后面要一个名词；「つかい」和「かたを」能拼成名词「つかいかた」（用法）。\n怎么排：「つかい＋かたを」接在「の」后面；「もういちど」说的是“再教一次”，放在「おしえて」前；「おしえて」紧挨「ください」。顺序：つかい → かたを → もういちど → おしえて，★ 是「おしえて」。\n容易错：把「もういちど」放到「この きかいの」后面。「の」后面必须直接接名词。",
-      "en": "Clue: 「この きかいの」 needs a noun next, and 「つかい」 ＋ 「かたを」 make the noun 「つかいかた」 (how to use).\nOrder: 「つかい かたを」 follows 「の」; 「もういちど」 (once more) goes with the teaching, so before 「おしえて」; 「おしえて」 sits right before 「ください」: つかい → かたを → もういちど → おしえて. The ★ is 「おしえて」.\nTrap: Putting 「もういちど」 right after 「この きかいの」. 「の」 must be followed directly by a noun."
+      "zh": "线索：「この きかいの」后面要一个名词；「つかい」和「かたを」能拼成名词「つかいかた」（用法）。\n怎么排：「つかい＋かたを」接在「の」后面；「もういちど」说的是“再教一次”，放在「おしえて」前；「おしえて」紧挨「ください」。顺序：つかい → かたを → もういちど → おしえて，★ 是「おしえて」。\n容易错：把「もういちど」放到「この きかいの」后面。「もういちど」修饰的是动词「おしえて」，不能夹在「きかいの」和「つかいかた」之间。",
+      "en": "Clue: 「この きかいの」 needs a noun next, and 「つかい」 ＋ 「かたを」 make the noun 「つかいかた」 (how to use).\nOrder: 「つかい かたを」 follows 「の」; 「もういちど」 (once more) goes with the teaching, so before 「おしえて」; 「おしえて」 sits right before 「ください」: つかい → かたを → もういちど → おしえて. The ★ is 「おしえて」.\nTrap: Putting 「もういちど」 right after 「この きかいの」. 「もういちど」 modifies the verb 「おしえて」, so it can't come between 「きかいの」 and 「つかいかた」."
     },
     "wrong": [
       null,

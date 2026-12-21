@@ -48,7 +48,7 @@
       "lesson09#2"
     ],
     "difficulty": 2,
-    "stem": "あさ まどを（　）、きれいな 山が 見えました。",
+    "stem": "けさ まどを（　）、きれいな 山が 見えました。",
     "options": [
       "あけると",
       "あければ",
@@ -62,21 +62,21 @@
       "開けても"
     ],
     "answer": 0,
-    "full": "あさ まどを あけると、きれいな 山が 見えました。",
-    "kj": "朝窓を開けると、きれいな山が見えました。",
+    "full": "けさ まどを あけると、きれいな 山が 見えました。",
+    "kj": "今朝窓を開けると、きれいな山が見えました。",
     "tr": {
-      "zh": "早上一打开窗户，就看见了美丽的山。",
-      "en": "When I opened the window in the morning, I could see a beautiful mountain."
+      "zh": "今天早上一打开窗户，就看见了美丽的山。",
+      "en": "When I opened the window this morning, I could see a beautiful mountain."
     },
     "why": {
-      "zh": "线索：句尾是过去的「見えました」：早上开了窗，结果看到了山，是已经发生的事。\n规则：「辞书形＋と、〜た」可以说“一做 A，就发现了 B”（「あける」→「あけると」）。",
-      "en": "Clue: The sentence ends in the past 「見えました」: you opened the window and saw the mountains — it really happened.\nRule: Dictionary form ＋ 「と、〜た」 can tell what you found on doing something (「あける」 → 「あけると」)."
+      "zh": "线索：「けさ」和句尾过去的「見えました」：今天早上开了窗，结果看到了山，是已经发生过的一次具体的事。\n规则：「辞书形＋と、〜た」可以说“一做 A，就发现了 B”（「あける」→「あけると」）。",
+      "en": "Clue: 「けさ」 and the past 「見えました」: this morning you opened the window and saw the mountain — it really happened, once.\nRule: Dictionary form ＋ 「と、〜た」 can tell what you found on doing something (「あける」 → 「あけると」)."
     },
     "wrong": [
       null,
       {
-        "zh": "「ば」是假设条件，不能用在已经发生的过去事实上。",
-        "en": "「ば」 is hypothetical; it can't describe something that already happened."
+        "zh": "「ば」是假设条件，不能用在过去只发生过一次的具体事情上。",
+        "en": "「ば」 is hypothetical; it can't describe a single event that already happened."
       },
       {
         "zh": "「なら」是承接话题的假设，不能表示过去实际发生的先后动作。",

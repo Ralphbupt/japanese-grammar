@@ -213,17 +213,17 @@
       "lesson17#2"
     ],
     "difficulty": 2,
-    "stem": "さいふを わすれたので、[_] [_] [_] [★]。",
+    "stem": "わすれものを したので、いえへ [_] [_] [_] [★]。",
     "options": [
       "かえりました",
       "とり",
-      "いえへ",
+      "さいふを",
       "に"
     ],
     "okj": [
       "帰りました",
       "取り",
-      "家へ",
+      "財布を",
       null
     ],
     "order": [
@@ -232,15 +232,15 @@
       3,
       0
     ],
-    "full": "さいふを わすれたので、いえへ とりに かえりました。",
-    "kj": "財布を忘れたので、家へ取りに帰りました。",
+    "full": "わすれものを したので、いえへ さいふを とりに かえりました。",
+    "kj": "忘れ物をしたので、家へ財布を取りに帰りました。",
     "tr": {
-      "zh": "因为忘了钱包，回家去拿了。",
-      "en": "I forgot my wallet, so I went home to get it."
+      "zh": "因为忘了带东西，回家去拿钱包了。",
+      "en": "I'd left something behind, so I went home to get my wallet."
     },
     "why": {
-      "zh": "线索：「とり」「に」「かえりました」能连成「とりに かえる」（回去拿），是目的移动的句型。\n怎么排：「とり＋に」表示目的，放在移动动词「かえりました」前面；去的地方「いえへ」放最前。顺序：いえへ → とり → に → かえりました，★ 是「かえりました」。\n容易错：把「に」接在「いえへ」后面。「に」要紧跟在「とり」后面，表示去做什么。",
-      "en": "Clue: 「とり」「に」「かえりました」 form 「とりに かえる」 (go back to get), the purpose-of-movement pattern.\nOrder: 「とり」 ＋ 「に」 is the purpose and comes before the movement verb 「かえりました」; the destination 「いえへ」 goes first: いえへ → とり → に → かえりました. The ★ is 「かえりました」.\nTrap: Attaching 「に」 to 「いえへ」. It belongs right after 「とり」, saying what you go back to do."
+      "zh": "线索：「とり」「に」「かえりました」能连成「とりに かえる」（回去拿），是目的移动的句型。\n怎么排：「とり＋に」表示目的，放在移动动词「かえりました」前面；「さいふを」是「とり」的宾语，放在它前面。顺序：さいふを → とり → に → かえりました，★ 是「かえりました」。\n容易错：把「さいふを」放在「とりに」后面。它是「とり」的宾语，不是「かえりました」的宾语。",
+      "en": "Clue: 「とり」「に」「かえりました」 form 「とりに かえる」 (go back to get), the purpose-of-movement pattern.\nOrder: 「とり」 ＋ 「に」 is the purpose and comes before the movement verb 「かえりました」; 「さいふを」 is the object of 「とり」, so it goes in front of it: さいふを → とり → に → かえりました. The ★ is 「かえりました」.\nTrap: Putting 「さいふを」 after 「とりに」. It is the object of 「とり」, not of 「かえりました」."
     },
     "wrong": [
       null,

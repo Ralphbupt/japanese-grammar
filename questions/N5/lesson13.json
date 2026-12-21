@@ -442,13 +442,13 @@
     "stem": "けさ たなかさんの お母さんから 電話が ありました。たなかさんは もう（　）。",
     "options": [
       "げんきだそうです",
-      "げんきそうです",
+      "げんきなそうです",
       "げんきに なりたいです",
       "げんきに なりましょう"
     ],
     "okj": [
       "元気だそうです",
-      "元気そうです",
+      "元気なそうです",
       "元気に なりたいです",
       "元気に なりましょう"
     ],
@@ -460,14 +460,14 @@
       "en": "Tanaka's mother called this morning. She says he's fine now."
     },
     "why": {
-      "zh": "线索：消息来自「たなかさんの お母さんから 電話」，说话人没有亲眼见到田中。\n规则：听别人说的用传闻「そうです」，な形容词要保留「だ」：「げんきだ そうです」；「げんきそうです」是自己看到时说的“看起来很精神”。",
-      "en": "Clue: The news came from 「たなかさんの お母さんから 電話」; the speaker hasn't seen Tanaka.\nRule: What you heard from someone is hearsay 「そうです」, and a な-adjective keeps 「だ」: 「げんきだ そうです」. 「げんきそうです」 (looks well) is for when you see the person yourself."
+      "zh": "线索：消息来自「たなかさんの お母さんから 電話」，说话人没有亲眼见到田中。\n规则：听别人说的用传闻「そうです」，な形容词要保留「だ」：「げんきだ そうです」；去掉「だ」的「げんきそうです」是另一个意思，是根据样子判断的“看起来很精神”。",
+      "en": "Clue: The news came from 「たなかさんの お母さんから 電話」; the speaker hasn't seen Tanaka.\nRule: What you heard from someone is hearsay 「そうです」, and a な-adjective keeps 「だ」: 「げんきだ そうです」. Without 「だ」, 「げんきそうです」 means something else: \"looks / seems well\", your own judgment from how things appear."
     },
     "wrong": [
       null,
       {
-        "zh": "「元気そうです」是样态（看起来很精神），要自己看到田中才用；这里只是听他妈妈说的。",
-        "en": "「元気そうです」 is appearance (\"looks well\"), used when you see Tanaka yourself — here you only heard it from his mother."
+        "zh": "传闻「そうです」前面要用简体，な形容词是「元気だ」；「な」只用在名词前面，「元気なそうです」不成立。",
+        "en": "Hearsay 「そうです」 follows the plain form, which for a な-adjective is 「元気だ」; 「な」 only goes before a noun, so 「元気なそうです」 isn't possible."
       },
       {
         "zh": "「〜たいです」只能说自己的愿望，不能直接说别人（田中さん）想怎样。",

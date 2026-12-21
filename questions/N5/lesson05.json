@@ -220,11 +220,11 @@
       "lesson05#5"
     ],
     "difficulty": 2,
-    "stem": "まいあさ [_] [_] [★] [_] 行きます。",
+    "stem": "まいあさ [_] [_] [★] [_]。",
     "options": [
       "あびて",
       "シャワーを",
-      "学校へ",
+      "学校へ 行きます",
       "から"
     ],
     "okj": [
@@ -246,8 +246,8 @@
       "en": "Every morning I take a shower and then go to school."
     },
     "why": {
-      "zh": "线索：有「あびて」和「から」，是「て形＋から」（做完……再……）；句尾「行きます」前面要一个去的地方。\n怎么排：「シャワーを あびる」是固定搭配，「シャワーを」放在「あびて」前；「から」紧跟「あびて」；「学校へ」紧挨着「行きます」。顺序：シャワーを → あびて → から → 学校へ，★ 是「から」。\n容易错：把「学校へ」放到前面。去的地方要放在「から」后面、「行きます」前面。",
-      "en": "Clue: 「あびて」 ＋ 「から」 is the \"after doing\" pattern, and 「行きます」 at the end needs a destination before it.\nOrder: 「シャワーを あびる」 is a set phrase, so 「シャワーを」 goes before 「あびて」; 「から」 follows 「あびて」; 「学校へ」 sits next to 「行きます」: シャワーを → あびて → から → 学校へ. The ★ is 「から」.\nTrap: Moving 「学校へ」 to the front. The destination goes after 「から」, right before 「行きます」."
+      "zh": "线索：有「あびて」和「から」，是「て形＋から」（做完……再……）；能结束句子的只有「学校へ 行きます」。\n怎么排：「シャワーを あびる」是固定搭配，「シャワーを」放在「あびて」前；「から」紧跟「あびて」；后做的事「学校へ 行きます」放句尾。顺序：シャワーを → あびて → から → 学校へ 行きます，★ 是「から」。\n容易错：把「から」接在「学校へ 行きます」后面。那样「から」就成了“因为”，句子也会停在「あびて」上，没有说完。",
+      "en": "Clue: 「あびて」 ＋ 「から」 is the \"after doing\" pattern, and only 「学校へ 行きます」 can end the sentence.\nOrder: 「シャワーを あびる」 is a set phrase, so 「シャワーを」 goes before 「あびて」; 「から」 follows 「あびて」; what you do next, 「学校へ 行きます」, comes last: シャワーを → あびて → から → 学校へ 行きます. The ★ is 「から」.\nTrap: Attaching 「から」 to 「学校へ 行きます」. Then 「から」 would mean \"because\", and the sentence would stop at 「あびて」, unfinished."
     },
     "wrong": [
       null,

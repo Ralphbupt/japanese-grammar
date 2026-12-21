@@ -166,8 +166,8 @@
         "en": "「〜たばかりですか」 asks \"did you just climb it?\" — 「一度あります」 doesn't answer that."
       },
       {
-        "zh": "「〜たりしますか」是列举动作，一般要两个，也和「一度あります」对不上。",
-        "en": "「〜たりしますか」 lists activities and doesn't match 「一度あります」."
+        "zh": "「〜たりしますか」是举例问平时会不会做这类事，和「一度あります」（有过一次）对不上。",
+        "en": "「〜たりしますか」 asks whether you do things like that and doesn't match 「一度あります」."
       }
     ]
   },
@@ -277,8 +277,8 @@
     "wrong": [
       null,
       {
-        "zh": "「見てします」不成立；「〜たり」要成对使用。",
-        "en": "「見てします」 isn't Japanese; 「〜たり」 comes in pairs."
+        "zh": "「見てします」不成立；前面已经有「読んだり」，后面也要用「〜たり」。",
+        "en": "「見てします」 isn't Japanese; after 「読んだり」 the second verb needs 「〜たり」 too."
       },
       {
         "zh": "辞书形不能直接接「します」。",
@@ -298,7 +298,7 @@
       "lesson08#1"
     ],
     "difficulty": 2,
-    "stem": "さいきんは 天気が あつかったり、（　）します。",
+    "stem": "さいきんは あつかったり、（　）します。",
     "options": [
       "さむかったり",
       "さむくて",
@@ -312,8 +312,8 @@
       "寒かった"
     ],
     "answer": 0,
-    "full": "さいきんは 天気が あつかったり、さむかったり します。",
-    "kj": "最近は天気が暑かったり、寒かったりします。",
+    "full": "さいきんは あつかったり、さむかったり します。",
+    "kj": "最近は暑かったり、寒かったりします。",
     "tr": {
       "zh": "最近天气忽冷忽热。",
       "en": "Lately the weather keeps going between hot and cold."
@@ -413,8 +413,8 @@
         "en": "「食べたことです」 doesn't work; experience needs 「ことがある」."
       },
       {
-        "zh": "「〜たり」要成对并接「する」，不能直接接「です」。",
-        "en": "「〜たり」 comes in pairs with 「する」 and can't take 「です」 directly."
+        "zh": "「〜たり」后面要接「する」，不能直接接「です」。",
+        "en": "「〜たり」 needs 「する」 after it and can't take 「です」 directly."
       },
       {
         "zh": "「食べたからです」是“因为吃了”，后面接“可是已经饿了”意思不通。",
@@ -474,7 +474,7 @@
     "options": [
       "ばかり",
       "おきた",
-      "今",
+      "さっき",
       "だから"
     ],
     "okj": [
@@ -489,15 +489,15 @@
       0,
       3
     ],
-    "full": "今 おきた ばかりだから、まだ ねむいです。",
-    "kj": "今起きたばかりだから、まだ眠いです。",
+    "full": "さっき おきた ばかりだから、まだ ねむいです。",
+    "kj": "さっき起きたばかりだから、まだ眠いです。",
     "tr": {
       "zh": "刚起床，所以还很困。",
       "en": "I just got up, so I'm still sleepy."
     },
     "why": {
-      "zh": "线索：后半「まだ ねむいです」是结果，空格里要说原因，「だから」放在逗号前。\n怎么排：「おきた＋ばかり」是固定搭配，后面接「だから」；「今」说的是起床的时间，放在最前面。顺序：今 → おきた → ばかり → だから，★ 是「おきた」。\n容易错：把「ばかり」放到「おきた」前面。表示“刚……”的「ばかり」要跟在た形后面。",
-      "en": "Clue: 「まだ ねむいです」 is the result, so the blanks give the reason, with 「だから」 before the comma.\nOrder: 「おきた ＋ ばかり」 is a fixed pair followed by 「だから」; 「今」 tells when you got up, so it opens: 今 → おきた → ばかり → だから. The ★ is 「おきた」.\nTrap: Putting 「ばかり」 before 「おきた」. The \"just did\" ばかり always follows the た-form."
+      "zh": "线索：后半「まだ ねむいです」是结果，空格里要说原因，「だから」放在逗号前。\n怎么排：「おきた＋ばかり」是固定搭配，后面接「だから」；「さっき」（刚才）说的是起床的时间，放在最前面。顺序：さっき → おきた → ばかり → だから，★ 是「おきた」。\n容易错：把「ばかり」放到「おきた」前面。表示“刚……”的「ばかり」要跟在た形后面。",
+      "en": "Clue: 「まだ ねむいです」 is the result, so the blanks give the reason, with 「だから」 before the comma.\nOrder: 「おきた ＋ ばかり」 is a fixed pair followed by 「だから」; 「さっき」 (a moment ago) tells when you got up, so it opens: さっき → おきた → ばかり → だから. The ★ is 「おきた」.\nTrap: Putting 「ばかり」 before 「おきた」. The \"just did\" ばかり always follows the た-form."
     },
     "wrong": [
       null,
