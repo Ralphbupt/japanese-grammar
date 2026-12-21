@@ -147,12 +147,14 @@ This lesson focuses on grammar related to "obligation / necessity / general trut
 |------|------|
 | 动词辞书形 | + べきだ |
 | する → するべきだ / すべきだ | 两种都可以 |
+| な形容词・名词 + である | + べきだ（正直であるべきだ） |
 :::
 :::en
 | Conjugation | Form |
 |------|------|
 | Verb dictionary form | + べきだ |
 | する → するべきだ / すべきだ | Both forms are acceptable |
+| な-adjective / noun + である | + べきだ (正直であるべきだ) |
 :::
 
 ### 含义||Meaning
@@ -252,7 +254,7 @@ This lesson focuses on grammar related to "obligation / necessity / general trut
 | 接续 | 形式 |
 |------|------|
 | 动词辞书形 | + ものだ（一般论/感叹） |
-| 动词た形 | + ものだ（回忆） |
+| 动词た形 | + ものだ（回忆；「よく〜たものだ」＝感叹） |
 | い形容词 | + ものだ |
 | な形容词（な） | + ものだ |
 :::
@@ -260,7 +262,7 @@ This lesson focuses on grammar related to "obligation / necessity / general trut
 | Conjugation | Form |
 |------|------|
 | Verb dictionary form | + ものだ (general truth / exclamation) |
-| Verb た-form | + ものだ (reminiscence) |
+| Verb た-form | + ものだ (reminiscence; 「よく〜たものだ」 = exclamation) |
 | い-adjective | + ものだ |
 | な-adjective (な) | + ものだ |
 :::
@@ -268,13 +270,13 @@ This lesson focuses on grammar related to "obligation / necessity / general trut
 ### 含义||Meaning
 :::zh
 多种含义：
-① 一般论："本来就是这样"（人は老いるものだ＝人本来就会老）
+① 一般论："本来就是这样"（人は老いるものだ＝人本来就会老）；也用来说按常理应该这样做（例6），否定是「〜ものではない」（人の悪口を言うものではない＝不该说别人坏话）
 ② 感叹："真是~啊"（よくそんなことが言えたものだ＝居然能说出那种话）
 ③ 回忆："以前常常~"（子供の頃はよく遊んだものだ＝小时候经常玩）
 :::
 :::en
 Multiple meanings:
-① General truth: "That's just how it is" (人は老いるものだ = people naturally age)
+① General truth: "That's just how it is" (人は老いるものだ = people naturally age); also what one is supposed to do by common sense (example 6), with the negative 「〜ものではない」 (人の悪口を言うものではない = one shouldn't speak ill of others)
 ② Exclamation: "How could you…" / "What a…" (よくそんなことが言えたものだ = how could you say such a thing)
 ③ Reminiscence: "Used to…" (子供の頃はよく遊んだものだ = I used to play a lot as a child)
 :::
@@ -302,7 +304,7 @@ Multiple meanings:
 | 表达 | 意味 |
 |------|------|
 | ものだ（辞书形） | 一般论/本来就是这样 |
-| ものだ（た形） | 回忆/以前常常~ |
+| ものだ（た形） | 回忆/以前常常~；「よく〜たものだ」＝居然~（感叹） |
 | ことだ | 建议/应该做~（比べきだ柔和） |
 | わけだ | 难怪~/原来如此 |
 
@@ -312,7 +314,7 @@ Multiple meanings:
 | Expression | Meaning |
 |------|------|
 | ものだ (dictionary form) | General truth / that's how it is |
-| ものだ (た-form) | Reminiscence / used to… |
+| ものだ (た-form) | Reminiscence / used to…; 「よく〜たものだ」 = how could… (exclamation) |
 | ことだ | Advice / should do (softer than べきだ) |
 | わけだ | No wonder / that explains it |
 

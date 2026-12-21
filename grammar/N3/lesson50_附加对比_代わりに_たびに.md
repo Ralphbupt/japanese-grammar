@@ -32,7 +32,7 @@ This group covers substitution, incidental actions, comparison, information sour
 | 親 | おや | 父母；双亲（名）——称别人父母用「ご両親」；「親になる」为人父母；「親孝行」孝顺父母//(n) parent; parents — someone else's are 「ご両親」; 「親になる」 to become a parent; 「親孝行」 being good to one's parents |
 | 有り難み | ありがたみ | 可贵之处（名）——多在失去后才体会到；「健康の有り難み」健康的可贵；「有り難みが分かる」体会到其可贵//(n) value; worth (that one comes to appreciate) — usually realized after losing it; 「健康の有り難み」 the value of good health; 「有り難みが分かる」 to come to appreciate it |
 | 病気 | びょうき | 病；疾病（名）——「病気になる」生病；「病気が治る」病好了//(n) illness; sickness — 「病気になる」 to get sick; 「病気が治る」 to recover |
-| 苦労 | くろう | 辛苦；艰辛（名、可作动词）——「苦労をかける」让人受累操心；「ご苦労様」辛苦了（对下级、同辈）//(n, suru-verb) hardship; toil — 「苦労をかける」 to put someone through hardship; 「ご苦労様」 thanks for your hard work (to juniors) |
+| 苦労 | くろう | 辛苦；艰辛（名、可作动词）——「苦労をかける」让人受累操心；「ご苦労様」辛苦了（对下级；对上级、同事用「お疲れ様」）//(n, suru-verb) hardship; toil — 「苦労をかける」 to put someone through hardship; 「ご苦労様」 thanks for your hard work (to juniors; to superiors and colleagues say 「お疲れ様」) |
 | 社長 | しゃちょう | 总经理；社长（名）——公司最高负责人，也可直接作称呼；「社長になる」当上社长；「社長室」社长办公室//(n) company president — the top executive; also used alone to address them; 「社長になる」 to become president; 「社長室」 the president's office |
 | 報告 | ほうこく | 报告；汇报（名、可作动词）——「上司に報告する」向上司汇报；「報告書」报告书//(n, suru-verb) report — 「上司に報告する」 to report to one's boss; 「報告書」 a written report |
 | 手術 | しゅじゅつ | 手术（名、可作动词）——「手術を受ける」接受手术；「手術が成功する」手术成功//(n, suru-verb) surgery; operation — 「手術を受ける」 to have surgery; 「手術が成功する」 the operation succeeds |
@@ -132,9 +132,13 @@ While doing one thing, taking the opportunity to do another. The main action com
 ### 接续||Conjugation
 :::zh
 名词 + に比べて / に比べ
+
+※ 动词、い形容词要先加「の」：電車で行く**の**に比べて、バスは安い。
 :::
 :::en
 Noun + に比べて / に比べ
+
+※ Verbs and い-adjectives need 「の」 first: 電車で行く**の**に比べて、バスは安い.
 :::
 
 ### 含义||Meaning
@@ -201,13 +205,13 @@ Citing a source of information. "According to..."
 :::zh
 | 比较 | 含义 | 区别 |
 |------|------|------|
-| によると | 据~说 | 引用信息来源，后面接传闻表达（そうだ/らしい） |
+| によると | 据~说 | 引用信息来源，后面多接传闻表达（そうだ/らしい）；报道、调查结果也可以直接用断定形 |
 | によって | 通过~/因为~ | 表示手段/原因/行为者，不是引用 |
 :::
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
-| によると | According to | Cites a source; followed by hearsay (そうだ/らしい) |
+| によると | According to | Cites a source; usually followed by hearsay (そうだ/らしい), though reports and survey results may use a plain statement |
 | によって | By / due to | Indicates means, cause, or agent; not a citation |
 :::
 
@@ -243,14 +247,14 @@ Every time something happens, another thing consistently follows. "Every time...
 2. この曲を聞く**たびに**、学生時代を思い出す。（每次听这首歌，都想起学生时代。）
 3. 季節が変わる**たびに**、風邪をひく。（每次换季都会感冒。）
 4. 旅行の**たびに**、お土産を買ってくる。（每次旅行都会买特产回来。）
-5. 彼に会う**たびに**、新しい話を聞かされる。（每次见到他，都被他讲新的故事。）
+5. 彼に会う**たびに**、同じ自慢話を聞かされる。（每次见到他，都得听他吹嘘同样的事。）
 :::
 :::en
 1. 会う**たびに**、彼女はきれいになっている。(Every time I see her, she looks more beautiful.)
 2. この曲を聞く**たびに**、学生時代を思い出す。(Every time I hear this song, I recall my school days.)
 3. 季節が変わる**たびに**、風邪をひく。(Every time the season changes, I catch a cold.)
 4. 旅行の**たびに**、お土産を買ってくる。(Every time I travel, I bring back souvenirs.)
-5. 彼に会う**たびに**、新しい話を聞かされる。(Every time I meet him, he tells me a new story.)
+5. 彼に会う**たびに**、同じ自慢話を聞かされる。(Every time I meet him, I have to listen to the same boasting.)
 :::
 
 ---
@@ -277,14 +281,14 @@ Only after doing something did one realize or experience something for the first
 :::zh
 1. 外国に行っ**て初めて**、日本のよさがわかった。（去了外国才第一次明白日本的好处。）
 2. 病気になっ**て初めて**、健康の大切さに気づいた。（生了病才第一次意识到健康的重要。）
-3. 親になっ**て初めて**、親の有り難みがわかった。（当了父母才第一次体会到父母的不易。）
+3. 親になっ**て初めて**、親の有り難みがわかった。（当了父母才第一次体会到父母的可贵。）
 4. 一人暮らしをし**て初めて**、料理の大変さを知った。（一个人住才第一次知道做饭的辛苦。）
 5. 手術を受け**て初めて**、自分の体を大事にしようと思った。（做了手术才第一次想要爱惜自己的身体。）
 :::
 :::en
 1. 外国に行っ**て初めて**、日本のよさがわかった。(Only after going abroad did I first appreciate Japan's good qualities.)
 2. 病気になっ**て初めて**、健康の大切さに気づいた。(Only after falling ill did I first realize the importance of health.)
-3. 親になっ**て初めて**、親の有り難みがわかった。(Only after becoming a parent did I first understand my parents' sacrifices.)
+3. 親になっ**て初めて**、親の有り難みがわかった。(Only after becoming a parent did I first appreciate how much my parents had done for me.)
 4. 一人暮らしをし**て初めて**、料理の大変さを知った。(Only after living alone did I first learn how hard cooking is.)
 5. 手術を受け**て初めて**、自分の体を大事にしようと思った。(Only after having surgery did I first decide to take care of my body.)
 :::
@@ -369,7 +373,7 @@ Noun + に代わって / に代わり
 
 **四、判断正误：**
 
-9. ニュースによると、明日雨が降る。（○ / ×）
+9. ニュースによって、明日は雨が降るそうだ。（○ / ×）
 10. 先生の代わりに、私が教えてもらった。（○ / ×）
 
 **答案**
@@ -382,7 +386,7 @@ Noun + に代わって / に代わり
 6. て初めて（なって初めて）
 7. 銀行に行くついでに、友達に本を返した。
 8. 参考：日本に来て初めて、納豆を食べた。／日本に来て初めて、一人暮らしの大変さが分かった。
-9. ✕（「によると」后面要接传闻形式，应为「明日雨が降るそうだ」）
+9. ✕（引用信息来源用「によると」，应为「ニュースによると、明日は雨が降るそうだ」）
 10. ✕（"代替老师"的应该是做动作的人，应为「先生の代わりに、私が教えた」）
 :::
 :::en
@@ -405,7 +409,7 @@ Noun + に代わって / に代わり
 
 **IV. True or false:**
 
-9. ニュースによると、明日雨が降る。(○ / ×)
+9. ニュースによって、明日は雨が降るそうだ。(○ / ×)
 10. 先生の代わりに、私が教えてもらった。(○ / ×)
 
 **Answers**
@@ -418,7 +422,7 @@ Noun + に代わって / に代わり
 6. て初めて (なって初めて)
 7. 銀行に行くついでに、友達に本を返した。
 8. Sample: 日本に来て初めて、納豆を食べた。／日本に来て初めて、一人暮らしの大変さが分かった。
-9. ✕ (「によると」 needs a hearsay ending: 「明日雨が降るそうだ」)
+9. ✕ (a source of information takes 「によると」: 「ニュースによると、明日は雨が降るそうだ」)
 10. ✕ (the person standing in for the teacher must be the one doing it: 「先生の代わりに、私が教えた」)
 :::
 

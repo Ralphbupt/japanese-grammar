@@ -37,11 +37,11 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 
 ### 接续||Conjugation
 :::zh
-- 疑问词 + 动词た形 / い形容词 / な形容词な + ことか
+- 疑问词 + 动词普通形（多用た形）/ い形容词（〜い・〜かった）/ な形容词（〜な・〜だった）+ ことか
 - 常用搭配：どんなに〜ことか / どれほど〜ことか / 何度〜ことか
 :::
 :::en
-- Question word + Verb ta-form / i-adjective / na-adjective な + ことか
+- Question word + Verb plain form (mostly ta-form) / i-adjective (〜い, 〜かった) / na-adjective (〜な, 〜だった) + ことか
 - Common patterns: どんなに〜ことか / どれほど〜ことか / 何度〜ことか
 :::
 
@@ -160,14 +160,14 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 1. 彼のことが心配**でならない**。（不由得担心他。）
 2. あの歌を聞くと、懐かしく**てならない**。（一听到那首歌就不由得怀念。）
 3. 明日の面接が気になっ**てならない**。（明天的面试让人不由得在意。）
-4. この結果は不思議**でならない**。（这个结果让人觉得不可思议。）
+4. この結果は不思議**でならない**。（不由得觉得这个结果不可思议。）
 5. 子供の将来が心配**でならない**。（不由得担心孩子的将来。）
 :::
 :::en
 1. 彼のことが心配**でならない**。(I can't help worrying about him.)
 2. あの歌を聞くと、懐かしく**てならない**。(When I hear that song, I can't help feeling nostalgic.)
 3. 明日の面接が気になっ**てならない**。(I can't stop thinking about tomorrow's interview.)
-4. この結果は不思議**でならない**。(This result is inexplicably strange.)
+4. この結果は不思議**でならない**。(I can't help finding this result strange.)
 5. 子供の将来が心配**でならない**。(I can't help worrying about my child's future.)
 :::
 
@@ -182,7 +182,7 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 > 「心配でたまらない」= 担心得受不了（程度极高）  
 > 「心配でならない」= 不由得担心（自然涌现的情感）  
 > 「心配でしょうがない」= 担心得没办法（口语）  
-> 三者很多场合可以互换。
+> 三者很多场合可以互换。但接「気がする」「思える」这类自然产生的想法时，用「てならない」，不用「てたまらない」：何か忘れているような気がしてならない（总觉得忘了什么）。
 :::
 :::en
 | Expression | Meaning | Difference |
@@ -194,7 +194,7 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 > 「心配でたまらない」= unbearably worried (extreme degree)  
 > 「心配でならない」= can't help worrying (emotion arises naturally)  
 > 「心配でしょうがない」= worried beyond help (casual)  
-> All three are often interchangeable.
+> All three are often interchangeable. But with verbs for thoughts that come by themselves, such as 「気がする」 and 「思える」, use 「てならない」, not 「てたまらない」: 何か忘れているような気がしてならない (I can't shake the feeling I'm forgetting something).
 :::
 
 ---
@@ -267,13 +267,13 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 
 ### 接续||Conjugation
 :::zh
-- 动词辞书形 + ことがある
+- 动词辞书形 / ない形 + ことがある
 
 ※ 注意区别：「动词た形 + ことがある」= 曾经做过（经验），是N5语法。  
 　这里的「辞书形 + ことがある」= 有时会做（现在的习惯），JLPT 一般列为N4语法（Lesson 15、22 已学过），这里复习巩固。
 :::
 :::en
-- Verb dictionary form + ことがある
+- Verb dictionary form / ない-form + ことがある
 
 ※ Important distinction: 「Verb ta-form + ことがある」 = have done before (experience) — N5 grammar.  
 　Here, 「dictionary form + ことがある」 = sometimes do (present habit) — usually listed as N4 grammar (already met in Lessons 15 and 22); reviewed here.

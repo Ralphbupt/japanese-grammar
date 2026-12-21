@@ -43,6 +43,7 @@ This group describes states and appearances: maintaining a condition, being cove
 | い形容词 | 小さい + まま |
 | な形容词 | 静かな + まま |
 | 名词の | 子供の + まま |
+| この/その/あの | その + まま |
 :::
 :::en
 | Conjugation | Form |
@@ -52,6 +53,7 @@ This group describes states and appearances: maintaining a condition, being cove
 | い-adjective | 小さい + まま |
 | な-adjective | 静かな + まま |
 | Noun の | 子供の + まま |
+| この/その/あの | その + まま |
 :::
 
 ### 含义||Meaning
@@ -232,14 +234,14 @@ Indicates that after doing something, it was left unattended, or a state continu
 |------|------|------|
 | ずに | 没做~就~ | 书面/正式表达 |
 | ないで | 没做~就~ | 口语表达 |
-| ずに vs ないで | 意思相同 | ずに更正式；する→せずに是特殊变化 |
+| ずに vs ないで | "没做~就~"时意思相同 | ずに更正式；する→せずに是特殊变化；「〜ないでください」「〜ないでほしい」不能换成ずに |
 :::
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
 | ずに | Without doing | Written/formal |
 | ないで | Without doing | Spoken/casual |
-| ずに vs ないで | Same meaning | ずに is more formal; する→せずに is irregular |
+| ずに vs ないで | Same meaning when it is "without doing" | ずに is more formal; する→せずに is irregular; 「〜ないでください」 and 「〜ないでほしい」 cannot use ずに |
 :::
 
 ---

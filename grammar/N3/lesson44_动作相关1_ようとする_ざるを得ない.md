@@ -61,10 +61,14 @@ Verb volitional form + とする
 :::zh
 ① **试图做某事**（多暗示没成功）——过去时「〜ようとしたが…」
 ② **正要做某事的瞬间**——「〜ようとした時…」
+
+※ 否定「〜ようとしない」= **不肯做、就是不做**：彼は謝ろうとしない（他就是不肯道歉）
 :::
 :::en
 ① **Try to do something** (often implies failure) — past tense 「〜ようとしたが…」
 ② **The moment just before doing something** — 「〜ようとした時…」
+
+※ Negative 「〜ようとしない」 = **won't / refuses to**: 彼は謝ろうとしない (he won't apologize)
 :::
 
 ### 例句||Example Sentences
@@ -179,6 +183,7 @@ E.g.: 連絡し → 連絡し**ようがない**　　直し → 直し**よう�
 |------|--------|------|
 | 行く | 行か（ない） | 行か**ざるを得ない** |
 | 食べる | 食べ（ない） | 食べ**ざるを得ない** |
+| 来る | 来（こ）（ない） | 来**ざるを得ない**（こざるをえない） |
 | する | → 特殊 | **せざるを得ない** |
 
 ⚠️「する」→「せざるを得ない」（不是「しざるを得ない」）
@@ -190,6 +195,7 @@ Verb nai-stem (remove ない) + ざるを得ない
 |------|----------|-------------|
 | 行く | 行か | 行か**ざるを得ない** |
 | 食べる | 食べ | 食べ**ざるを得ない** |
+| 来る | 来（こ） | 来**ざるを得ない** (こざるをえない) |
 | する | → special | **せざるを得ない** |
 
 ⚠️ する → せざるを得ない (NOT しざるを得ない)
@@ -259,10 +265,10 @@ E.g.: 賛成し → 賛成し**かねる**　　判断し → 判断し**かね�
 
 ### 含义||Meaning
 :::zh
-"难以做到/不便做"。礼貌的拒绝或婉转的否定，商务场景常用。不是"完全不能"而是"很难/不太方便"。
+"难以做到/不便做"。礼貌的拒绝或婉转的否定，商务场景常用。字面是"很难/不太方便"，但对客户、对方说「〜かねます」时实际就是**拒绝**。不用来说能力上做不到（❌ 私は泳ぎかねます → 泳げません）。
 :::
 :::en
-"Find it difficult to do / cannot in good conscience do." A polite refusal or soft negation, common in business. Not "absolutely cannot" but "it's difficult / inconvenient."
+"Find it difficult to do / cannot in good conscience do." A polite refusal or soft negation, common in business. Literally "it's difficult / inconvenient," but 「〜かねます」 said to a customer or the other party is in effect a **refusal**. Not used for lack of ability (❌ 私は泳ぎかねます → 泳げません).
 :::
 
 ### 例句||Example Sentences

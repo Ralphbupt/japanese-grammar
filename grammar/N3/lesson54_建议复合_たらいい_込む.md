@@ -41,21 +41,25 @@ This lesson covers various "suggestion/advice" expressions and two high-frequenc
 | 接续 | 形式 |
 |------|------|
 | 动词た形 | + らいい |
-| 动词辞书形 | + といい |
+| 动词辞书形 / ない形 | + といい |
+| い形容词 | 〜かったらいい / 〜いといい |
+| な形容词・名词 | 〜だったらいい / 〜だといい |
 :::
 :::en
 | Conjugation | Form |
 |------|------|
 | Verb た-form | + らいい |
-| Verb dictionary form | + といい |
+| Verb dictionary form / ない-form | + といい |
+| い-adjective | 〜かったらいい / 〜いといい |
+| な-adjective / noun | 〜だったらいい / 〜だといい |
 :::
 
 ### 含义||Meaning
 :::zh
-给对方温和的建议："做~就好了"。「たらいい」偏向具体建议，「といい」偏向期望/祝愿。加「のに」变成遗憾语气。
+给对方温和的建议："做~就好了"。「たらいい」和「といい」都能表示建议和愿望：对方能做的动作＝建议（先生に聞くといい＝去问老师比较好）；天气、考上等自己决定不了的事＝愿望（受かるといいね）。加「のに」变成遗憾语气。
 :::
 :::en
-Offers gentle advice or expresses a wish: "It would be good if…" / "You should…". 「たらいい」 leans toward concrete advice, while 「といい」 leans toward hopes and wishes. Adding 「のに」 shifts to a tone of regret.
+Offers gentle advice or expresses a wish: "It would be good if…" / "You should…". Both 「たらいい」 and 「といい」 can give advice or express a wish: with an action the listener can choose to do it is advice (先生に聞くといい = you should ask the teacher); with something nobody can decide, such as the weather or passing an exam, it is a wish (受かるといいね). Adding 「のに」 shifts to a tone of regret.
 :::
 
 ### 例句||Example Sentences
@@ -79,7 +83,7 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 | 表达 | 特点 |
 |------|------|
 | たらいい | 具体建议，也可表示愿望 |
-| といい | 偏向愿望、祝福 |
+| といい | 愿望、祝福；也用来推荐做法（先生に聞くといい） |
 | ばいい | 假定条件下的建议（见下一条） |
 
 > 「試験に受かるといいね」→ 祝福；「もっと勉強したらいい」→ 建议
@@ -88,7 +92,7 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 | Expression | Characteristic |
 |------|------|
 | たらいい | Concrete advice; can also express wishes |
-| といい | Leans toward wishes and blessings |
+| といい | Wishes and hopes; also recommends a course of action (先生に聞くといい) |
 | ばいい | Advice under hypothetical conditions (see next point) |
 
 > 「試験に受かるといいね」→ blessing; 「もっと勉強したらいい」→ advice
@@ -114,10 +118,10 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 
 ### 含义||Meaning
 :::zh
-"只要做~就好了"，表示满足某个条件就足够。有时带有"就这么简单"的语气，也可以表示不知道该怎么做。
+"只要做~就好了"，表示满足某个条件就足够。有时带有"就这么简单"的语气，也可以和疑问词连用，表示不知道该怎么做。还可以表示愿望，句尾多带「けど」「のに」；说自己的动作时用可能形（例5）。
 :::
 :::en
-"All you have to do is…" or "If you just…, it'll be fine." Indicates that meeting a certain condition is sufficient. Sometimes carries a tone of "it's that simple," and can also express uncertainty about what to do.
+"All you have to do is…" or "If you just…, it'll be fine." Indicates that meeting a certain condition is sufficient. Sometimes carries a tone of "it's that simple," and with a question word it can express uncertainty about what to do. It can also express a wish, often ending in 「けど」 or 「のに」; for one's own action use the potential form (example 5).
 :::
 
 ### 例句||Example Sentences
@@ -126,14 +130,14 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 2. どうすれ**ばいい**か分からない。（不知道该怎么办。）
 3. 嫌なら、行かなけれ**ばいい**のに。（不想去的话不去就好了。）
 4. 何を持っていけ**ばいい**ですか。（带什么去就好呢？）
-5. もう少し早く起きれ**ばいい**んだけど。（能再早一点起来就好了。）
+5. もう少し早く起きられれ**ばいい**んだけど。（能再早一点起来就好了。）
 :::
 :::en
 1. 電話すれ**ばいい**だけだよ。(All you have to do is make a phone call.)
 2. どうすれ**ばいい**か分からない。(I don't know what I should do.)
-3. 嫌なら、行かなけれ**ばいい**のに。(If you don't want to go, you don't have to.)
+3. 嫌なら、行かなけれ**ばいい**のに。(If you don't want to go, you could just not go.)
 4. 何を持っていけ**ばいい**ですか。(What should I bring?)
-5. もう少し早く起きれ**ばいい**んだけど。(I wish I could wake up a little earlier.)
+5. もう少し早く起きられれ**ばいい**んだけど。(I wish I could wake up a little earlier.)
 :::
 
 ---
@@ -156,10 +160,10 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 
 ### 含义||Meaning
 :::zh
-"要是~就好了"，表达对过去事情的后悔。说话人认为当初应该做（或不应该做）某事。
+"要是~就好了"，表达对过去事情的后悔。说话人认为当初应该做（或不应该做）某事。句尾加「のに」（〜ばよかったのに）时，一般是替别人惋惜或责备对方，不用于后悔自己的行为（例4）。
 :::
 :::en
-"I wish I had…" / "I should have…" — expresses regret about a past action. The speaker feels they should (or shouldn't) have done something.
+"I wish I had…" / "I should have…" — expresses regret about a past action. The speaker feels they should (or shouldn't) have done something. With 「のに」 at the end (〜ばよかったのに), it is usually about someone else — regret on their behalf or mild criticism — not about one's own action (example 4).
 :::
 
 ### 例句||Example Sentences
@@ -167,14 +171,14 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 1. もっと勉強すれ**ばよかった**。（要是多学习就好了。）
 2. あの時、素直に謝れ**ばよかった**。（那时候坦率地道歉就好了。）
 3. あんなこと言わなけれ**ばよかった**。（要是没说那种话就好了。）
-4. 早く病院に行け**ばよかった**のに。（要是早点去医院就好了。）
+4. 早く病院に行け**ばよかった**のに。（你早点去医院就好了。）
 5. 傘を持ってくれ**ばよかった**。（要是带伞就好了。）
 :::
 :::en
 1. もっと勉強すれ**ばよかった**。(I wish I had studied more.)
 2. あの時、素直に謝れ**ばよかった**。(I should have apologized honestly back then.)
 3. あんなこと言わなけれ**ばよかった**。(I wish I hadn't said such a thing.)
-4. 早く病院に行け**ばよかった**のに。(I should have gone to the hospital sooner.)
+4. 早く病院に行け**ばよかった**のに。(You should have gone to the hospital sooner.)
 5. 傘を持ってくれ**ばよかった**。(I wish I had brought an umbrella.)
 :::
 
@@ -256,7 +260,7 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 
 ### 含义||Meaning
 :::zh
-复合动词后缀。核心意思有两个：① 物理上"进入里面"（飛び込む＝飞进去）；② 抽象上"深入、彻底地做"（読み込む＝深入阅读/载入数据）。电脑用语里的「読み込む」（载入）「書き込む」（写入）「取り込む」（导入）也是这个用法。
+复合动词后缀。核心意思有两个：① 物理上"进入里面"（飛び込む＝跳进去）；② 抽象上"深入、彻底地做"（読み込む＝深入阅读/载入数据）。电脑用语里的「読み込む」（载入）「書き込む」（写入）「取り込む」（导入）也是这个用法。
 :::
 :::en
 A compound verb suffix with two core meanings: ① physically "entering inside" (飛び込む = jump in); ② abstractly "doing deeply/thoroughly" (読み込む = read thoroughly / load data). Computer terms like 「読み込む」 (load), 「書き込む」 (write) and 「取り込む」 (import) use it the same way.

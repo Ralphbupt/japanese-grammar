@@ -48,10 +48,10 @@ Before a noun: Noun + としての + Noun
 
 ### 含义||Meaning
 :::zh
-"作为A（的身份/立场）"。表示以某种资格或身份来做某事。
+"作为A（的身份/立场）"。表示以某种资格或身份来做某事。也用于事物的用途、名目：お土産**として**お菓子を買った（买了点心当礼物）。
 :::
 :::en
-"As A (in the role/capacity of)." Indicates doing something in a certain capacity or role.
+"As A (in the role/capacity of)." Indicates doing something in a certain capacity or role. Also used for what a thing serves as: お土産**として**お菓子を買った (I bought sweets as a souvenir).
 :::
 
 ### 例句||Example Sentences
@@ -125,7 +125,7 @@ Before a noun: Noun + としての + Noun
 | 〜わりに（は） | 虽然~但不相称 | 程度不相称 |
 
 - 初心者**にしては**上手だ → 出乎意料地好
-- 初心者**としては**まだまだだ → 作为初学者（的角度）还不够
+- 医者**としては**賛成できない → 站在医生的立场，不能赞成
 :::
 :::en
 | Expression | Meaning | Difference |
@@ -135,7 +135,7 @@ Before a noun: Noun + としての + Noun
 | 〜わりに（は） | Despite~ | Degree doesn't match |
 
 - 初心者**にしては**上手だ → unexpectedly good for a beginner
-- 初心者**としては**まだまだだ → as a beginner, still has a long way to go
+- 医者**としては**賛成できない → speaking as a doctor, I can't agree
 :::
 
 ---
@@ -193,6 +193,7 @@ Before a noun: Noun + としての + Noun
 
 - 子ども**にしては**しっかりしている → 身份是孩子→出乎意料地成熟
 - 勉強した**割に**点が悪い → 学习量和成绩不成正比
+- 年齢**の割に**若い ／ 60歳**にしては**若い → 只说"年龄""价格"这种尺度时用「の割に」，「にしては」前面一般是具体的内容
 :::
 :::en
 | Expression | Meaning |
@@ -202,6 +203,7 @@ Before a noun: Noun + としての + Noun
 
 - 子ども**にしては**しっかりしている → identity is "child" → unexpectedly mature
 - 勉強した**割に**点が悪い → amount of study and score are disproportionate
+- 年齢**の割に**若い / 60歳**にしては**若い → with a bare scale word such as "age" or "price" use 「の割に」; 「にしては」 normally follows something specific
 :::
 
 ---
@@ -212,10 +214,14 @@ Before a noun: Noun + としての + Noun
 :::zh
 名词 + 向け（の）+ 名词
 
+名词 + 向けだ（句尾）／ 向けに + 动词（外国人**向けに**書かれた本）
+
 例：子ども**向け**の番組、外国人**向け**のサービス
 :::
 :::en
 Noun + 向け(の) + Noun
+
+Noun + 向けだ (end of sentence) / 向けに + Verb (外国人**向けに**書かれた本)
 
 E.g.: 子ども**向け**の番組, 外国人**向け**のサービス
 :::
@@ -252,10 +258,14 @@ E.g.: 子ども**向け**の番組, 外国人**向け**のサービス
 :::zh
 名词 + 向き（の）+ 名词
 
+名词 + 向きだ（句尾）
+
 例：大人**向き**の映画、初心者**向き**の本
 :::
 :::en
 Noun + 向き(の) + Noun
+
+Noun + 向きだ (end of sentence)
 
 E.g.: 大人**向き**の映画, 初心者**向き**の本
 :::
@@ -263,9 +273,13 @@ E.g.: 大人**向き**の映画, 初心者**向き**の本
 ### 含义||Meaning
 :::zh
 "适合A的"。不是特意为A制作，而是客观上来看适合A。
+
+※ 接方向词时是"朝向"：南**向き**の部屋（朝南的房间）
 :::
 :::en
 "Suitable for A." Not specifically made for A, but objectively suitable for them.
+
+※ After a direction it means "facing": 南**向き**の部屋 (a south-facing room)
 :::
 
 ### 例句||Example Sentences
@@ -315,11 +329,13 @@ E.g.: 大人**向き**の映画, 初心者**向き**の本
 ### 接续||Conjugation
 :::zh
 - 名词 + など / なんか / なんて
-- 动词普通形 + なんて
+- 动词・い形容词普通形 + なんて；名词・な形容词（+だ）+ なんて（彼が犯人だ**なんて**）
+- 后面还要接「に」「で」等助词时用 など／なんか，不用 なんて：私**なんか**には（❌ 私なんてには）
 :::
 :::en
 - Noun + など / なんか / なんて
-- Verb plain form + なんて
+- Verb / い-adjective plain form + なんて; Noun / な-adjective (+だ) + なんて (彼が犯人だ**なんて**)
+- When a particle such as に or で follows, use など / なんか, not なんて: 私**なんか**には (❌ 私なんてには)
 :::
 
 ### 含义||Meaning

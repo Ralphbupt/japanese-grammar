@@ -1,19 +1,19 @@
 # Lesson 39 – 逆接让步 2 — にしても/ものの/とはいえ/どころか||Concession & Contrast 2 — にしても/ものの/とはいえ/どころか — “Even If” / “Even So” in Japanese
 
 :::zh
-**一句话答案**：口语里「尽管如此」说「それでも」，「即使……也」用「〜ても」（雨が降っても行く：即使下雨也去）。本课讲书面说法：とはいえ（话虽如此）、ものの（虽然……但）、にしても（就算……也）。例如：春とはいえ、まだ寒い（虽说是春天，还是很冷）。
+**一句话答案**：口语里「尽管如此」说「それでも」，「即使……也」用「〜ても」（雨が降っても行く：即使下雨也去）。本课讲更进一步的说法（とはいえ、ものの偏书面，にしても口语也常用）：とはいえ（话虽如此）、ものの（虽然……但）、にしても（就算……也）。例如：春とはいえ、まだ寒い（虽说是春天，还是很冷）。
 :::
 
 :::en
-**Quick answer:** In everyday Japanese, “even so” is それでも (sore demo) and “even if” is 〜ても: 雨が降っても行く “I'll go even if it rains.” This lesson covers the written versions — とはいえ “even so / that said”, ものの “although”, にしても “even if / granted that”: 春とはいえ、まだ寒い “It's spring, but even so it's still cold.”
+**Quick answer:** In everyday Japanese, “even so” is それでも (sore demo) and “even if” is 〜ても: 雨が降っても行く “I'll go even if it rains.” This lesson covers further patterns (とはいえ and ものの are mainly written; にしても is common in speech too) — とはいえ “even so / that said”, ものの “although”, にしても “even if / granted that”: 春とはいえ、まだ寒い “It's spring, but even so it's still cold.”
 :::
 
 :::zh
-这一课继续学习"逆接/让步"类语法，这四个表达比上一课更加书面化和微妙。掌握它们能大幅提升阅读理解能力和写作的表达深度。
+这一课继续学习"逆接/让步"类语法，其中「ものの」「とはいえ」偏书面，「にしても」「どころか」口语里也常用。掌握它们能大幅提升阅读理解能力和写作的表达深度。
 :::
 
 :::en
-This lesson continues with concession grammar. These four expressions are more literary and nuanced than the previous lesson. Mastering them will significantly improve reading comprehension and writing sophistication.
+This lesson continues with concession grammar. 「ものの」 and 「とはいえ」 are mainly written, while 「にしても」 and 「どころか」 are common in speech as well. Mastering them will significantly improve reading comprehension and writing sophistication.
 :::
 
 ## 本课单词表||Vocabulary
@@ -239,10 +239,10 @@ This lesson continues with concession grammar. These four expressions are more l
 
 ### 含义||Meaning
 :::zh
-有两种用法：① "哪里是A，简直是B"，"不但不A，反而B"——强烈否定前项的预期，实际情况与预期完全相反（例1、2、3、5、6）；② 「AどころかBも〜ない」"别说A了，连B都……"——A是更难的事，连更容易的B都做不到（例4）。
+有两种用法：① "哪里是A，简直是B"，"不但不A，反而B"——强烈否定前项的预期，实际情况与预期完全相反（例1、2、3、5、6）；② 「AどころかBも〜ない」"别说A了，连B都……"——A是更难的事，连更容易的B都做不到（例4）。②也有肯定的说法：「英語どころか、アラビア語も話せる」（别说英语，连阿拉伯语都会说），这时B是更难、更意外的事。
 :::
 :::en
-Two uses: ① "Far from A, it's actually B" / "Not only not A, but in fact B" — strongly negates the expectation, with reality being the complete opposite (examples 1, 2, 3, 5, 6); ② 「AどころかBも〜ない」 "let alone A, not even B" — A is the harder thing, and even the easier B is not possible (example 4).
+Two uses: ① "Far from A, it's actually B" / "Not only not A, but in fact B" — strongly negates the expectation, with reality being the complete opposite (examples 1, 2, 3, 5, 6); ② 「AどころかBも〜ない」 "let alone A, not even B" — A is the harder thing, and even the easier B is not possible (example 4). Use ② also has an affirmative form: 「英語どころか、アラビア語も話せる」 "not just English, they can even speak Arabic", where B is the harder, more surprising thing.
 :::
 
 ### 例句||Example Sentences
@@ -270,7 +270,7 @@ Two uses: ① "Far from A, it's actually B" / "Not only not A, but in fact B" �
 | "不仅A，而且B"（追加） | "哪里是A，简直是B"（否定+反转） |
 | A和B方向一致 | A和B方向相反（或"别说A，连B都不"） |
 | 日本語**だけでなく**中国語もできる | 日本語**どころか**英語もできない |
-| 积极追加 | 强烈否定 |
+| 单纯追加（好事坏事都可以） | 强烈否定 |
 :::
 :::en
 | ばかりか / だけでなく | どころか |
@@ -278,7 +278,7 @@ Two uses: ① "Far from A, it's actually B" / "Not only not A, but in fact B" �
 | "Not only A, but also B" (addition) | "Far from A, actually B" (negation + reversal) |
 | A and B in same direction | A and B in opposite directions (or "let alone A, not even B") |
 | 日本語**だけでなく**中国語もできる | 日本語**どころか**英語もできない |
-| Positive addition | Strong negation |
+| Simple addition (good or bad things) | Strong negation |
 :::
 
 ---
@@ -295,7 +295,7 @@ Two uses: ① "Far from A, it's actually B" / "Not only not A, but in fact B" �
    a. ものの　b. にしても　c. どころか
 
 3. 暖かくなった（　　）、夜はまだ冷える。
-   a. どころか　b. とはいえ　c. にしても
+   a. どころか　b. とはいえ　c. おかげで
 
 4. 手伝ってくれる（　　）、余計な仕事を増やされた。
    a. ものの　b. とはいえ　c. どころか
@@ -316,7 +316,7 @@ Two uses: ① "Far from A, it's actually B" / "Not only not A, but in fact B" �
 
 6. 辞めるにしても、次の仕事を見つけてからにしてください。
 7. 申し込んだものの、あまり自信がない。
-8. 大人であるとはいえ、甘えたくなる時もある。
+8. 大人とはいえ、甘えたくなる時もある。
 9. ダイエットに成功するどころか、むしろ太ってしまった。
 10. 安いとはいえ、5つも買うのは多すぎる。
 :::
@@ -330,7 +330,7 @@ Two uses: ① "Far from A, it's actually B" / "Not only not A, but in fact B" �
    a. ものの　b. にしても　c. どころか
 
 3. 暖かくなった（　　）、夜はまだ冷える。
-   a. どころか　b. とはいえ　c. にしても
+   a. どころか　b. とはいえ　c. おかげで
 
 4. 手伝ってくれる（　　）、余計な仕事を増やされた。
    a. ものの　b. とはいえ　c. どころか
@@ -351,7 +351,7 @@ Two uses: ① "Far from A, it's actually B" / "Not only not A, but in fact B" �
 
 6. 辞めるにしても、次の仕事を見つけてからにしてください。
 7. 申し込んだものの、あまり自信がない。
-8. 大人であるとはいえ、甘えたくなる時もある。
+8. 大人とはいえ、甘えたくなる時もある。
 9. ダイエットに成功するどころか、むしろ太ってしまった。
 10. 安いとはいえ、5つも買うのは多すぎる。
 :::

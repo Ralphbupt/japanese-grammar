@@ -1,11 +1,11 @@
 # Lesson 53 – 否定関連 — ないことはない/ずにはいられない/そうもない/決して〜ない/別に〜ない/めったに〜ない||Negation-Related — ないことはない/ずにはいられない/そうもない/決して〜ない/別に〜ない/めったに〜ない — “Never” / “Rarely” in Japanese
 
 :::zh
-**一句话答案：**「绝不／从不」用決して〜ない（決して嘘をつかない：我绝不说谎）；「很少」用めったに〜ない（彼はめったに怒らない：他很少生气）。两者句尾都要接否定形。決して语气强、偏书面，口语常说「絶対に〜ない」；「从来没做过」用「〜たことがない」（日本に行ったことがない：没去过日本）。
+**一句话答案：**「绝不／从不」用決して〜ない（決して嘘をつかない：我绝不说谎）；「很少」用めったに〜ない（彼はめったに怒らない：他很少生气）。两者句尾都要接否定形。決して语气强、偏书面，口语常说「絶対に〜ない」；单纯说习惯上"从不"，多用「全然〜ない」（テレビは全然見ない：从不看电视）；「从来没做过」用「〜たことがない」（日本に行ったことがない：没去过日本）。
 :::
 
 :::en
-**Quick answer:** “Never” is 決して〜ない (kesshite … nai): 決して嘘をつかない “I never lie.” “Rarely” is めったに〜ない (metta ni … nai): 彼はめったに怒らない “He rarely gets angry.” Both end in a negative verb. 決して is strong and a little formal — in conversation people often say 絶対に〜ない. For “have never done”, use 〜たことがない: 日本に行ったことがない “I've never been to Japan.”
+**Quick answer:** “Never” is 決して〜ない (kesshite … nai): 決して嘘をつかない “I never lie.” “Rarely” is めったに〜ない (metta ni … nai): 彼はめったに怒らない “He rarely gets angry.” Both end in a negative verb. 決して is strong and a little formal — in conversation people often say 絶対に〜ない. For a plain habit, use 全然〜ない: テレビは全然見ない “I never watch TV.” For “have never done”, use 〜たことがない: 日本に行ったことがない “I've never been to Japan.”
 :::
 
 :::zh
@@ -85,7 +85,7 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 |------|------|------|
 | ないことはない | 不是不…… | 委婉肯定，有保留 |
 | ないこともない | 不是不…… | 同义，语气更委婉、保留更多 |
-| なくはない | 不是没有…… | 同义，更简洁 |
+| なくはない | 不是不…… | 同义，更简洁（行け**なくはない**） |
 
 > 三者意思几乎相同，「ないことはない」最常见于N3考试。
 :::
@@ -94,7 +94,7 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 |------|------|------|
 | ないことはない | it's not that… can't | Mild affirmation with reservation |
 | ないこともない | it's not that… can't | Same meaning; softer, more hedged |
-| なくはない | it's not that there isn't | Same meaning; more concise |
+| なくはない | it's not that… can't | Same meaning; more concise (行け**なくはない**) |
 
 > All three mean nearly the same thing; 「ないことはない」 is the most common in N3 exams.
 :::
@@ -119,7 +119,7 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 
 ### 含义||Meaning
 :::zh
-"忍不住做……""不得不做……"，表示感情或冲动**无法控制**，自然而然就做了。
+"忍不住做……""不由得……"，表示感情或冲动**无法控制**，自然而然就做了。
 :::
 :::en
 "Can't help but…" or "can't resist doing…" — emotions or impulses are **uncontrollable**, and the action happens naturally.
@@ -130,7 +130,7 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 1. あの映画は感動的で、泣か**ずにはいられなかった**。（那部电影太感人了，忍不住哭了。）
 2. 彼の冗談を聞いて、笑わ**ずにはいられなかった**。（听了他的笑话，忍不住笑了。）
 3. こんなひどいことを言われたら、怒ら**ずにはいられない**。（被说了这么过分的话，忍不住生气。）
-4. おいしそうなケーキを見ると、食べ**ずにはいられない**。（看到好吃的蛋糕忍不住想吃。）
+4. おいしそうなケーキを見ると、食べ**ずにはいられない**。（一看到好吃的蛋糕，就忍不住要吃。）
 5. 不正を見たら、文句を言わ**ずにはいられない**性格だ。（看到不公正的事就忍不住要抱怨的性格。）
 :::
 :::en
@@ -151,7 +151,7 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 | てしまう | 不小心做了 | 无意中做了，可正面可负面 |
 
 > 「泣かずにはいられない」= 感情上忍不住哭  
-> 「泣かざるを得ない」= ✕ 不自然（哭不是被迫的）  
+> 「泣かざるを得ない」= 一般不这样说（哭通常不是外部情况逼的）  
 > 「残業せざるを得ない」= 不得不加班（被工作逼的）
 :::
 :::en
@@ -163,7 +163,7 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 | てしまう | ended up doing | Unintentional; can be positive or negative |
 
 > 「泣かずにはいられない」= emotionally can't help crying  
-> 「泣かざるを得ない」= ✕ unnatural (crying isn't forced)  
+> 「泣かざるを得ない」= not usually said (crying isn't normally forced by circumstances)  
 > 「残業せざるを得ない」= have no choice but to work overtime (forced by work)
 :::
 
@@ -175,12 +175,12 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 :::zh
 - 动词ます形（去ます）+ そうもない / そうにない
 
-※ 「そうもない」比「そうにない」语气更强（更加不可能）。
+※ 两者意思基本相同，可以互换；「そうもない」带「も」，语感稍强一点。
 :::
 :::en
 - Verb masu-stem + そうもない / そうにない
 
-※ 「そうもない」 is stronger than 「そうにない」 (even more unlikely).
+※ The two mean much the same and are interchangeable; 「そうもない」, with its 「も」, sounds slightly more emphatic.
 :::
 
 ### 含义||Meaning
@@ -211,24 +211,24 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 :::zh
 | 表达 | 含义 | 区别 |
 |------|------|------|
-| そうもない | 看起来不会（强） | 语气更强，"根本不可能" |
-| そうにない | 看起来不会（弱） | 语气稍弱，"似乎不会" |
+| そうもない | 看起来不会 | 与「そうにない」基本同义，语感稍强 |
+| そうにない | 看起来不会 | 与「そうもない」基本同义 |
 | そうだ（様態） | 看起来要…… | 肯定推测 |
 
 > 「終わりそうだ」= 看起来快完了  
 > 「終わりそうにない」= 看起来完不了  
-> 「終わりそうもない」= 怎么看都完不了
+> 「終わりそうもない」= 看起来完不了（语感稍强）
 :::
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
-| そうもない | unlikely (strong) | Stronger; "no way it'll happen" |
-| そうにない | unlikely (mild) | Milder; "doesn't seem like it will" |
+| そうもない | unlikely | Much the same as 「そうにない」; slightly more emphatic |
+| そうにない | unlikely | Much the same as 「そうもない」 |
 | そうだ (様態) | looks like it will… | Affirmative guess |
 
 > 「終わりそうだ」= looks like it'll be done  
 > 「終わりそうにない」= doesn't look like it'll be done  
-> 「終わりそうもない」= no way it'll be done
+> 「終わりそうもない」= doesn't look like it'll be done (slightly more emphatic)
 :::
 
 ---
@@ -395,7 +395,7 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 | 全然〜ない | 完全不 | 频率为零 |
 
 > 频率从高到低：  
-> あまり〜ない > めったに〜ない > ほとんど〜ない > 全然〜ない
+> あまり〜ない > めったに〜ない ≒ ほとんど〜ない > 全然〜ない
 :::
 :::en
 | Expression | Meaning | Difference |
@@ -406,7 +406,7 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 | 全然〜ない | not at all | Zero |
 
 > Frequency from most to least:  
-> あまり〜ない > めったに〜ない > ほとんど〜ない > 全然〜ない
+> あまり〜ない > めったに〜ない ≒ ほとんど〜ない > 全然〜ない
 :::
 
 ---

@@ -1,7 +1,7 @@
 # Lesson 41 – 程度・範囲② — だけ/しか〜ない/ばかりか/に限って/に限らず||Degree & Extent ② — だけ/しか〜ない/ばかりか/に限って/に限らず — “Only” in Japanese
 
 :::zh
-**一句话答案：**「只」用だけ或しか〜ない。だけ是中性的陈述（100円だけある：有100日元）；しか后面必须接否定，强调「只有这么点、不够」（100円しかない：只有100日元）。数量一样，しか带着嫌少的语气。
+**一句话答案：**「只」用だけ或しか〜ない。だけ是中性的陈述（100円だけある：只有100日元，单纯说明数量）；しか后面必须接否定，强调「只有这么点、不够」（100円しかない：只有100日元）。数量一样，しか带着嫌少的语气。
 :::
 
 :::en
@@ -93,7 +93,7 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 | しか〜ない | 只有（仅仅） | 带不满足/遗憾的语气 |
 | ばかり | 净是/光是 | 带过多/不满的语气 |
 
-> 「3人だけ来た」= 来了3个人（客观）  
+> 「3人だけ来た」= 只来了3个人（客观陈述）  
 > 「3人しか来なかった」= 才来了3个人（少，不满意）
 :::
 :::en
@@ -103,7 +103,7 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 | しか〜ない | only (merely) | Implies dissatisfaction or regret |
 | ばかり | nothing but | Implies excess or complaint |
 
-> 「3人だけ来た」= 3 people came (neutral fact)  
+> 「3人だけ来た」= Just 3 people came (neutral fact)  
 > 「3人しか来なかった」= Only 3 people came (too few, disappointed)
 :::
 
@@ -116,19 +116,21 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 - 名词 + しか + 否定形
 - 动词辞书形 + しか + ない
 - 数量词 + しか + 否定形
+- 助词（に・で・から 等）+ しか + 否定形（ここでしか買えない）；「が」「を」则省去
 :::
 :::en
 - Noun + しか + negative form
 - Verb dictionary form + しか + ない
 - Quantity word + しか + negative form
+- Particle (に, で, から, etc.) + しか + negative form (ここでしか買えない); 「が」 and 「を」 are dropped
 :::
 
 ### 含义||Meaning
 :::zh
-"只有……"，和「だけ」类似，但必须搭配否定形式，且带有"太少了/不够/遗憾"的语感。
+"只有……"，和「だけ」类似，但必须搭配否定形式，强调"除此以外没有"；说数量时常带有"太少了/不够"的语感。「动词辞书形 + しかない」表示"只能……、别无选择"（例4、5）。
 :::
 :::en
-"Only…" — similar to 「だけ」 but must be paired with a negative form, carrying the nuance of "too few / not enough / regrettable."
+"Only…" — similar to 「だけ」 but must be paired with a negative form, stressing "nothing / no one else"; with quantities it often implies "too few / not enough". 「Verb dictionary form + しかない」 means "have no choice but to…" (examples 4, 5).
 :::
 
 ### 例句||Example Sentences
@@ -153,17 +155,17 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 
 ### 接续||Conjugation
 :::zh
-- 动词普通形 + ばかりか
-- い形容词 + ばかりか
-- な形容词 + な/である + ばかりか
+- 动词普通形 + ばかりか / ばかりでなく
+- い形容词 + ばかりか / ばかりでなく
+- な形容词 + な/である + ばかりか / ばかりでなく
 - 名词 + ばかりか / ばかりでなく
 
 ※ 后半句常搭配「も」「さえ」「まで」。
 :::
 :::en
-- Verb plain form + ばかりか
-- i-adjective + ばかりか
-- na-adjective + な/である + ばかりか
+- Verb plain form + ばかりか / ばかりでなく
+- i-adjective + ばかりか / ばかりでなく
+- na-adjective + な/である + ばかりか / ばかりでなく
 - Noun + ばかりか / ばかりでなく
 
 ※ The second clause often includes 「も」「さえ」「まで」.
@@ -171,10 +173,10 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 
 ### 含义||Meaning
 :::zh
-"不仅……而且……"，表示范围超出预想，后半句是追加的更进一步的内容。比「だけでなく」语气更强。
+"不仅……而且……"，表示范围超出预想，后半句是追加的更进一步的内容。比「だけでなく」语气更强。「ばかりか」后面不能用命令、请求、意志等说法（❌ 英語ばかりか、中国語も勉強しなさい → ✅ 英語ばかりでなく）。
 :::
 :::en
-"Not only… but also…" — the scope exceeds expectations, with the second clause adding something further. Stronger in tone than 「だけでなく」.
+"Not only… but also…" — the scope exceeds expectations, with the second clause adding something further. Stronger in tone than 「だけでなく」. 「ばかりか」 cannot be followed by a command, request or volition (❌ 英語ばかりか、中国語も勉強しなさい → ✅ 英語ばかりでなく).
 :::
 
 ### 例句||Example Sentences
@@ -321,7 +323,7 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 |------|------|------|
 | に限らず | 不限于 | 强调范围比想象的更广 |
 | だけでなく | 不仅 | 中性，范围扩展 |
-| を問わず | 不论/不管 | 正式，后接两个对立概念（男女を問わず） |
+| を問わず | 不论/不管 | 正式，前面接对立概念（男女を問わず）或「年齢」「国籍」等名词 |
 
 > 「に限らず」暗含"你可能以为只有A，其实B也是"的语气。  
 > 「を問わず」更正式，常用于规章制度。
@@ -331,7 +333,7 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 |------|------|------|
 | に限らず | not limited to | Emphasizes scope is wider than assumed |
 | だけでなく | not only | Neutral scope extension |
-| を問わず | regardless of | Formal; often pairs contrasting concepts (男女を問わず) |
+| を問わず | regardless of | Formal; follows a contrasting pair (男女を問わず) or a noun such as 「年齢」 or 「国籍」 |
 
 > 「に限らず」 implies "you might think it's only A, but actually B is included too."  
 > 「を問わず」 is more formal and commonly found in regulations.
@@ -342,7 +344,7 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 ## 练习||Practice
 
 :::zh
-**一、选择正确的语法（だけ・しか〜ない・ばかりか・に限って・に限らず）**
+**一、选择正确的语法（だけ・しか〜ない・ばかりか・に限って・に限り・に限らず）**
 
 1. 冷蔵庫に卵が3つ（　　）残っていない。
 2. この店は値段が高い（　　）、味もよくない。
@@ -360,7 +362,7 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 
 **答案**
 
-1\. しか　2. ばかりか　3. に限って（告知里更常说「本日に限り」）　4. に限らず　5. だけ
+1\. しか　2. ばかりか　3. に限り（告示用语；口语里也可以说「本日だけ」）　4. に限らず　5. だけ
 
 6. 大事な日に限って、風邪をひいてしまった。
 7. 彼は遅刻したばかりか、資料も忘れてきた。
@@ -369,7 +371,7 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 10. できるだけ日本語で答えてください。
 :::
 :::en
-**Part 1: Choose the correct grammar (だけ / しか〜ない / ばかりか / に限って / に限らず)**
+**Part 1: Choose the correct grammar (だけ / しか〜ない / ばかりか / に限って / に限り / に限らず)**
 
 1. 冷蔵庫に卵が3つ（　　）残っていない。
 2. この店は値段が高い（　　）、味もよくない。
@@ -387,7 +389,7 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 
 **Answers**
 
-1\. しか　2. ばかりか　3. に限って (notices more often say 「本日に限り」)　4. に限らず　5. だけ
+1\. しか　2. ばかりか　3. に限り (the wording of notices; 「本日だけ」 is also possible in speech)　4. に限らず　5. だけ
 
 6. 大事な日に限って、風邪をひいてしまった。
 7. 彼は遅刻したばかりか、資料も忘れてきた。

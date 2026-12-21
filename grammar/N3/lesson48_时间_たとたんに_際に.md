@@ -105,20 +105,22 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 :::zh
 - 动词ます形（去ます）+ 次第
 
+※ 后句不能是过去的事实：❌ 駅に着き次第、電話した → ✅ 駅に着いてすぐ、電話した。
 ※ 这里的「次第」是"一……就……"的意思，和「名词＋次第だ（取决于……）」「〜た次第です（事情的缘由）」不同。
 :::
 :::en
 - Verb masu-stem + 次第
 
+※ The second half cannot be a past event: ❌ 駅に着き次第、電話した → ✅ 駅に着いてすぐ、電話した.
 ※ This 「次第」 means "as soon as…" — different from 「Noun + 次第だ (it depends on…)」 and 「〜た次第です (that is how it came about)」.
 :::
 
 ### 含义||Meaning
 :::zh
-"一完成A就立刻做B"，B是说话人计划要做的事。语气正式，多用于商务、书面场合。
+"一完成A就立刻做B"，B是说话人打算做的事，或请对方做的事（着き次第、ご連絡ください）。语气正式，多用于商务、书面场合。
 :::
 :::en
-"As soon as A is done, I will immediately do B" — B is something the speaker plans to do. Formal tone, often used in business and written contexts.
+"As soon as A is done, I will immediately do B" — B is something the speaker plans to do or asks the listener to do (着き次第、ご連絡ください). Formal tone, often used in business and written contexts.
 :::
 
 ### 例句||Example Sentences
@@ -134,7 +136,7 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 2. 日程が決まり**次第**、お知らせいたします。(We will notify you as soon as the schedule is decided.)
 3. 準備ができ**次第**、出発しましょう。(Let's depart as soon as preparations are complete.)
 4. 結果が分かり**次第**、メールでお伝えします。(I will email you as soon as the results are known.)
-5. 空席が出**次第**、ご案内いたします。(We will guide you as soon as a seat becomes available.)
+5. 空席が出**次第**、ご案内いたします。(We will let you know as soon as a seat becomes available.)
 :::
 
 ### 辨析||Comparison
@@ -209,7 +211,7 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 |------|------|------|
 | うちに | 趁……（怕来不及） | 暗示状态会变，有紧迫感 |
 | 間に | 在……期间 | 客观地表示时间段 |
-| ているうちに | 在做……的过程中（自然发生） | 不知不觉发生变化 |
+| ているうちに | 在做……的过程中（自然发生） | 后句是自然变化时，表示不知不觉变成那样；后句是有意的动作时仍是"趁……"（例句6） |
 
 > 「明るいうちに帰ろう」= 趁天还亮（催促赶紧行动）  
 > 「明るい間に帰ろう」= 在天亮的时间段内回去（客观）  
@@ -220,7 +222,7 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 |------|------|------|
 | うちに | while… (before it's too late) | Implies the state will change; sense of urgency |
 | 間に | during… | Objectively states a time period |
-| ているうちに | while doing… (naturally) | Change happens naturally/unconsciously |
+| ているうちに | while doing… (naturally) | When a natural change follows, it happens without one noticing; when a deliberate action follows, it still means "while one can" (example 6) |
 
 > 「明るいうちに帰ろう」= go home while it's still light (urging action)  
 > 「明るい間に帰ろう」= go home during the light hours (objective)  
@@ -247,10 +249,10 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 
 ### 含义||Meaning
 :::zh
-"正在做某事的高峰时刻（发生了意外的事）"。强调是在行动最关键的时候被打断或出事了。
+"正在做某事的高峰时刻（发生了意外的事）"。强调是在行动最关键的时候被打断或出事了。也可以用「〜最中だ」结句，只表示"正在……中"：今、検討している最中です（现在正在研究）。
 :::
 :::en
-"Right in the middle of doing something (when something unexpected happened)." Emphasizes being interrupted or encountering trouble at the peak of an activity.
+"Right in the middle of doing something (when something unexpected happened)." Emphasizes being interrupted or encountering trouble at the peak of an activity. It can also end a sentence as 「〜最中だ」, simply "in the middle of doing": 今、検討している最中です (we are looking into it right now).
 :::
 
 ### 例句||Example Sentences
@@ -361,22 +363,22 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 
 ### 接续||Conjugation
 :::zh
-动词辞书形 + か + 动词ない形 + かのうちに
+动词辞书形／た形 + か + 动词ない形 + かのうちに（两个动词相同：入る**か**／入った**か** + 入ら**ないかのうちに**）
 
 例：入る**か**入ら**ないかのうちに**、終わる**か**終わら**ないかのうちに**
 :::
 :::en
-Verb dictionary form + か + Verb nai-form + かのうちに
+Verb dictionary form / ta-form + か + Verb nai-form + かのうちに (the same verb twice: 入る**か** / 入った**か** + 入ら**ないかのうちに**)
 
 E.g.: 入る**か**入ら**ないかのうちに**, 終わる**か**終わら**ないかのうちに**
 :::
 
 ### 含义||Meaning
 :::zh
-"几乎同时发生——还没来得及判断A是否发生，B就已经发生了"。比「たとたんに」更强调瞬间性，速度更快。
+"几乎同时发生——还没来得及判断A是否发生，B就已经发生了"。比「たとたんに」更强调瞬间性，速度更快。和「たとたんに」一样，B不能是意志、命令、请求。
 :::
 :::en
-"Almost simultaneously — before you could even tell if A happened, B already happened." Even faster and more instantaneous than 「たとたんに」.
+"Almost simultaneously — before you could even tell if A happened, B already happened." Even faster and more instantaneous than 「たとたんに」. As with 「たとたんに」, B cannot be an intention, command or request.
 :::
 
 ### 例句||Example Sentences

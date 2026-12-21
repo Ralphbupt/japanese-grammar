@@ -56,10 +56,10 @@ This group expresses "not only A but also B" or "A and B simultaneously." From s
 
 ### 含义||Meaning
 :::zh
-"不仅A，而且还B"。前后通常是同方向的评价（都好或都坏）。
+"不仅A，而且还B"。前后通常是同方向的评价（都好或都坏）。后句只陈述事实或评价，**不能用命令、请求、劝诱**：❌ 肉を買った上に、野菜も買ってください → ○ 肉だけでなく、野菜も買ってください。
 :::
 :::en
-"Not only A, but also B on top of that." Front and back are usually evaluations in the same direction (both positive or both negative).
+"Not only A, but also B on top of that." Front and back are usually evaluations in the same direction (both positive or both negative). The second half states a fact or evaluation; it **cannot be a command, request or invitation**: ❌ 肉を買った上に、野菜も買ってください → ○ 肉だけでなく、野菜も買ってください.
 :::
 
 ### 例句||Example Sentences
@@ -84,7 +84,7 @@ This group expresses "not only A but also B" or "A and B simultaneously." From s
 |------|------|------|
 | 〜上に | 而且/加之 | 同方向评价叠加 |
 | 〜し〜し | 又~又~ | 口语，列举理由 |
-| 〜だけでなく | 不仅~ | 前后方向不限 |
+| 〜だけでなく | 不仅~ | 前后方向不限，后句可以是命令、请求 |
 
 - 安い**上に**おいしい → 正式地叠加好评
 - 安い**し**おいしい**し** → 口语列举
@@ -94,7 +94,7 @@ This group expresses "not only A but also B" or "A and B simultaneously." From s
 |------------|---------|------------|
 | 〜上に | Moreover | Same-direction evaluations stacked |
 | 〜し〜し | And also~ and~ | Colloquial, listing reasons |
-| 〜だけでなく | Not only~ | Direction of front/back unrestricted |
+| 〜だけでなく | Not only~ | Direction of front/back unrestricted; commands and requests are fine |
 
 - 安い**上に**おいしい → formally stacking positive points
 - 安い**し**おいしい**し** → colloquial listing
@@ -189,9 +189,13 @@ Noun + はもちろん (, 〜も)
 ### 接续||Conjugation
 :::zh
 名词 + をはじめ（として）
+
+修饰名词时：名词 + をはじめとする + 名词
 :::
 :::en
 Noun + をはじめ(として)
+
+Before a noun: Noun + をはじめとする + Noun
 :::
 
 ### 含义||Meaning
@@ -240,10 +244,12 @@ Noun + をはじめ(として)
 :::zh
 ① "和A一起"（共同动作）
 ② "随着A变化，B也变化"（同时变化）
+③ "既是A，同时又是B"（名词 + であるとともに，书面）：彼は医者**であるとともに**、作家でもある（他既是医生，又是作家）
 :::
 :::en
 ① "Together with A" (joint action)
 ② "As A changes, B also changes" (simultaneous change)
+③ "Both A and at the same time B" (Noun + であるとともに, written): 彼は医者**であるとともに**、作家でもある (he is a doctor and also a writer)
 :::
 
 ### 例句||Example Sentences
@@ -446,7 +452,7 @@ Gives a few examples in speech and hints there are others: "things like… and�
 |------|------|------|
 | 〜とか〜とか | 名词、动词、引用的话 | 口语 |
 | 〜や〜など（N5 第17课第5点） | 只接名词 | 口语书面都可 |
-| 〜たり〜たりする（N5 第7课第3点） | 只接动词（た形） | 口语书面都可 |
+| 〜たり〜たりする（N5 第7课第3点） | 动词（た形），也接形容词、名词（暑かったり、雨だったり） | 口语书面都可 |
 | 〜など（第47课第6点） | 名词、动词 | 偏书面 |
 
 > 「掃除とか洗濯とか」＝「掃除や洗濯など」＝「掃除したり洗濯したり」  
@@ -457,7 +463,7 @@ Gives a few examples in speech and hints there are others: "things like… and�
 |------|------|------|
 | 〜とか〜とか | nouns, verbs, quoted words | Spoken |
 | 〜や〜など (N5 lesson 17, point 5) | nouns only | Spoken and written |
-| 〜たり〜たりする (N5 lesson 7, point 3) | verbs only (ta-form) | Spoken and written |
+| 〜たり〜たりする (N5 lesson 7, point 3) | verbs (ta-form); also adjectives and nouns (暑かったり, 雨だったり) | Spoken and written |
 | 〜など (lesson 47, point 6) | nouns, verbs | Leans written |
 
 > 「掃除とか洗濯とか」 = 「掃除や洗濯など」 = 「掃除したり洗濯したり」  
@@ -501,7 +507,7 @@ Gives a few examples in speech and hints there are others: "things like… and�
 
 **答案**
 
-1\. a　2. a　3. b　4. c　5. b　6. b
+1\. a　2. a　3. b　4. c（学校减少是人口减少带来的变化，所以用"随着"；上に 只是把两件事叠加，说不出这层关系）　5. b　6. b
 
 7. 彼は成績がいい上に、スポーツも得意だ。
 8. 東京をはじめ、多くの都市に支店がある。
@@ -541,7 +547,7 @@ Gives a few examples in speech and hints there are others: "things like… and�
 
 **Answers**
 
-1\. a　2. a　3. b　4. c　5. b　6. b
+1\. a　2. a　3. b　4. c (schools are decreasing as a result of the falling population; 上に would only add one fact to another)　5. b　6. b
 
 7. 彼は成績がいい上に、スポーツも得意だ。
 8. 東京をはじめ、多くの都市に支店がある。

@@ -51,10 +51,10 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 
 ### 含义||Meaning
 :::zh
-"多亏了……"，表示正面结果的原因。带有感谢、感恩的语气。结果一定是好的。
+"多亏了……"，表示正面结果的原因。带有感谢、感恩的语气。结果通常是好的（反讽用法见第 2 点的辨析）。
 :::
 :::en
-"Thanks to…" — indicates the cause of a positive result. Carries a tone of gratitude. The result must be positive.
+"Thanks to…" — indicates the cause of a positive result. Carries a tone of gratitude. The result is normally positive (for the sarcastic use, see the comparison in point 2).
 :::
 
 ### 例句||Example Sentences
@@ -94,11 +94,11 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 ### 含义||Meaning
 :::zh
 - **せいで**："都怪……"，表示负面结果的原因。带有责怪、不满的语气。
-- **せいか**："也许是因为……"，语气较弱，表示不确定的推测。
+- **せいか**："也许是因为……"，语气较弱，表示不确定的推测。不一定是坏结果，中性或好的结果也能用（薬を飲んだせいか、楽になった）。
 :::
 :::en
 - **せいで**: "Because of… (blame)" — indicates the cause of a negative result. Carries a tone of blame/dissatisfaction.
-- **せいか**: "Perhaps because…" — softer, indicates uncertain speculation.
+- **せいか**: "Perhaps because…" — softer, indicates uncertain speculation. The result need not be bad; neutral or good results are fine too (薬を飲んだせいか、楽になった).
 :::
 
 ### 例句||Example Sentences
@@ -157,10 +157,10 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 
 ### 含义||Meaning
 :::zh
-"因为……"，客观地说明原因，不带感情色彩。多用于书面语。注意与目的用法「ために」的区别。
+"因为……"，客观地说明原因，不带感情色彩。多用于书面语。后项是客观的结果，不能用意志、请求、命令、劝诱（❌ 雨が降ったために、タクシーで行きましょう → ✅ 雨が降ったから）。注意与目的用法「ために」的区别。
 :::
 :::en
-"Because / due to…" — objectively states the cause without emotional nuance. Often used in written language. Note the difference from the purpose usage of 「ために」.
+"Because / due to…" — objectively states the cause without emotional nuance. Often used in written language. What follows is an objective result, not a volition, request, command or suggestion (❌ 雨が降ったために、タクシーで行きましょう → ✅ 雨が降ったから). Note the difference from the purpose usage of 「ために」.
 :::
 
 ### 例句||Example Sentences
@@ -183,14 +183,14 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 :::zh
 | ために（原因） | ために（目的） |
 |-------------|-------------|
-| 已发生的事实 → 已发生的结果 | 意志性动词 → 为了做某事 |
+| 事实（多为た形或状态）→ 由此产生的结果 | 意志性动词 → 为了做某事 |
 | 台風の**ために**電車が止まった | 日本語を勉強する**ために**日本に来た |
 | 前后都是客观事实 | 前面是目的，后面是行动 |
 :::
 :::en
 | ために (cause) | ために (purpose) |
 |-------------|-------------|
-| Past fact → past result | Volitional verb → in order to |
+| Fact (often た-form or a state) → its result | Volitional verb → in order to |
 | 台風の**ために**電車が止まった | 日本語を勉強する**ために**日本に来た |
 | Both clauses are objective facts | Front is purpose, back is action |
 :::
@@ -202,11 +202,11 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 ### 接续||Conjugation
 :::zh
 - 动词普通形 + 以上（は）
-- 名词 + である + 以上（は）
+- な形容词・名词 + である + 以上（は）
 :::
 :::en
 - Verb (plain form) + 以上（は）
-- Noun + である + 以上（は）
+- na-adjective / Noun + である + 以上（は）
 :::
 
 ### 含义||Meaning
@@ -239,10 +239,10 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 
 ### 接续||Conjugation
 :::zh
-动词た形 / 动词普通形 + 上は
+动词た形 / 动词辞书形 + 上は
 :::
 :::en
-Verb (ta-form / plain form) + 上は
+Verb (ta-form / dictionary form) + 上は
 :::
 
 ### 含义||Meaning

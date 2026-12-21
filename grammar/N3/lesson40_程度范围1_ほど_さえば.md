@@ -50,10 +50,10 @@ This lesson covers grammar expressing "degree" and "conditional extremes." 「�
 
 ### 含义||Meaning
 :::zh
-表示程度，"到……的地步""……得（不得了）"。常用于夸张表达。否定句有两种：「AはBほど〜ない」表示"A没有B那么……"；「Bほど〜Nはない」表示"没有比B更……的N"（例3）。
+表示程度，"到……的地步""……得（不得了）"。常用于夸张表达。否定句有两种：「AはBほど〜ない」表示"A没有B那么……"；「Bほど〜Nはない」表示"没有比B更……的N"（例3）。接数量词时表示"大约"（3日ほど = 大约3天），比「くらい」稍正式。
 :::
 :::en
-Indicates degree — "to the extent that…" or "so much that…". Often used in exaggerated expressions. There are two negative patterns: 「AはBほど〜ない」 "A is not as … as B", and 「Bほど〜Nはない」 "there is no N more … than B" (example 3).
+Indicates degree — "to the extent that…" or "so much that…". Often used in exaggerated expressions. There are two negative patterns: 「AはBほど〜ない」 "A is not as … as B", and 「Bほど〜Nはない」 "there is no N more … than B" (example 3). After a quantity it means "about" (3日ほど = about 3 days), slightly more formal than 「くらい」.
 :::
 
 ### 例句||Example Sentences
@@ -80,7 +80,7 @@ Indicates degree — "to the extent that…" or "so much that…". Often used in
 | くらい/ぐらい | 到……的程度 | 更口语化，语气稍轻 |
 | まで | 到……为止 | 强调终点，不强调程度 |
 
-> 「死ぬほど疲れた」和「死ぬくらい疲れた」意思几乎一样，但「ほど」更常用于书面。
+> 「死ぬほど疲れた」和「死ぬくらい疲れた」意思几乎一样，但「死ぬほど」是更常见的固定说法，口语里也多用它。
 :::
 :::en
 | Expression | Meaning | Difference |
@@ -89,7 +89,7 @@ Indicates degree — "to the extent that…" or "so much that…". Often used in
 | くらい/ぐらい | to the extent of | More colloquial; slightly lighter tone |
 | まで | up to / until | Emphasizes endpoint, not degree |
 
-> 「死ぬほど疲れた」 and 「死ぬくらい疲れた」 mean nearly the same, but 「ほど」 is more common in writing.
+> 「死ぬほど疲れた」 and 「死ぬくらい疲れた」 mean nearly the same, but 「死ぬほど」 is the usual set phrase, in speech too.
 :::
 
 ---
@@ -127,7 +127,7 @@ Indicates degree — "to the extent that…" or "so much that…". Often used in
 ### 例句||Example Sentences
 :::zh
 1. 駅まで歩いて10分**くらい**です。（到车站走路大约10分钟。）
-2. 泣きたい**くらい**悔しかった。（懊悔得想哭。）
+2. 泣きたい**くらい**悔しかった。（不甘心得想哭。）
 3. あいさつ**ぐらい**できるでしょう？（起码打个招呼总会吧？）
 4. 子供でもわかる**くらい**簡単だ。（简单到连小孩都懂。）
 5. 3日**ぐらい**休みたい。（想休息3天左右。）
@@ -182,10 +182,10 @@ Indicates degree — "to the extent that…" or "so much that…". Often used in
 
 ### 含义||Meaning
 :::zh
-"越……越……"，表示一方的变化导致另一方同方向变化。是中文"越~越~"的精确对应。
+"越……越……"，表示随着一方程度的加深，另一方也跟着变化（变多变少都可以）。是中文"越~越~"的精确对应。
 :::
 :::en
-"The more… the more…" — one change leads to a proportional change in the same direction. This corresponds precisely to the Chinese "越~越~".
+"The more… the more…" — as one thing increases, the other changes along with it (it may go up or down). This corresponds precisely to the Chinese "越~越~".
 :::
 
 ### 例句||Example Sentences
@@ -195,7 +195,7 @@ Indicates degree — "to the extent that…" or "so much that…". Often used in
 3. この本は読め**ば**読む**ほど**面白い。（这本书越读越有意思。）
 4. 給料は高けれ**ば**高い**ほど**いい。（工资越高越好。）
 5. 試験が近づけ**ば**近づく**ほど**緊張する。（考试越近越紧张。）
-6. 複雑**なら**複雑な**ほど**やりがいがある。（越复杂越有干劲。）
+6. 複雑**なら**複雑な**ほど**やりがいがある。（越复杂，做起来越有成就感。）
 :::
 :::en
 1. 練習すれ**ば**する**ほど**上手になる。(The more you practice, the better you get.)
@@ -233,13 +233,15 @@ Indicates degree — "to the extent that…" or "so much that…". Often used in
 ### 接续||Conjugation
 :::zh
 - 动词ます形（去ます）+ さえ + すれば
-- 名词 + さえ + あれば / なければ
+- 名词 + さえ + 动词・形容词的ば形（あれば / なければ / よければ / 来れば 等）
+- 动词て形 + さえ + いれば（寝てさえいれば）
 - い形容词（去い）+ くさえ + あれば
 - な形容词 + で + さえ + あれば
 :::
 :::en
 - Verb masu-stem + さえ + すれば
-- Noun + さえ + あれば / なければ
+- Noun + さえ + ba-form of a verb or adjective (あれば / なければ / よければ / 来れば, etc.)
+- Verb te-form + さえ + いれば (寝てさえいれば)
 - i-adjective (drop い) + くさえ + あれば
 - na-adjective + で + さえ + あれば
 :::

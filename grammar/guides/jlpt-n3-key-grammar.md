@@ -334,7 +334,7 @@ How these were chosen: patterns that keep turning up in the grammar questions an
 - ⭕ 町の様子は変わり**つつある**。（城市的样子正在逐渐改变。）
 - ⭕ ごみの量は増える**一方だ**。（垃圾量一个劲儿地增加。）
 - ❌ 増え**一方だ** → ⭕ 増える**一方だ**（一方だ接辞书形）
-- ❌ 立ち**つつある** → つつある只用于变化动词
+- ❌ 東京に住み**つつある** → 東京に住んでいる（つつある基本只接表示变化的动词）
 
 **怎么判断**：先看接续：ます形 → つつある，辞书形 → 一方だ。意思上，客观描述变化正在进行 → つつある；强调只朝一个方向、停不下来（多为坏事）→ 一方だ。详见 [Lesson 42](/lesson42/)。
 :::
@@ -342,7 +342,7 @@ How these were chosen: patterns that keep turning up in the grammar questions an
 - ⭕ 町の様子は変わり**つつある**。(The town is gradually changing.)
 - ⭕ ごみの量は増える**一方だ**。(The amount of rubbish just keeps growing.)
 - ❌ 増え**一方だ** → ⭕ 増える**一方だ** (一方だ takes the dictionary form)
-- ❌ 立ち**つつある** → つつある is only for verbs of change
+- ❌ 東京に住み**つつある** → 東京に住んでいる (つつある goes almost only with verbs of change)
 
 **How to decide**: check the form first: ます-stem → つつある, dictionary form → 一方だ. In meaning, a change described objectively as in progress → つつある; one direction only, no stopping (usually bad) → 一方だ. More in [Lesson 42](/lesson42/).
 :::

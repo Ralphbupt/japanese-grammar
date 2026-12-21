@@ -22,7 +22,7 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 | 偉そう | えらそう | 自以为了不起；摆架子（形容动词）——批评用语；「偉そうな態度」傲慢的态度；「偉そうに言う」说话盛气凌人//(na-adj) self-important; bossy — always critical; 「偉そうな態度」 an arrogant attitude; 「偉そうに言う」 to talk down to people |
 | 大人 | おとな | 成年人；大人（名）——不是中文“大人”的敬称；「大人になる」长大成人；「大人っぽい」显得成熟//(n) adult; grown-up — 「大人になる」 to grow up; 「大人っぽい」 mature-looking |
 | 片付ける | かたづける | 收拾；整理；处理完（他动词）——自动词是「片付く」；「部屋を片付ける」收拾房间；「仕事を片付ける」把工作处理掉//(v, trans.) to tidy up; to put away; to finish off — intransitive pair 「片付く」; 「部屋を片付ける」 to tidy one's room; 「仕事を片付ける」 to get work out of the way |
-| 辞退 | じたい | 谢绝；婉拒（名、可作动词）——指自己推辞，不是中文“辞退（解雇）”；「内定を辞退する」拒绝录用；「出場を辞退する」放弃参赛//(n, suru-verb) declining (an offer); withdrawing — oneself turning something down, never firing someone; 「内定を辞退する」 to turn down a job offer; 「出場を辞退する」 to withdraw from a competition |
+| 辞退 | じたい | 谢绝；婉拒（名、可作动词）——指自己推辞，不是中文“辞退（解雇）”；「内定を辞退する」谢绝已拿到的录用；「出場を辞退する」放弃参赛//(n, suru-verb) declining (an offer); withdrawing — oneself turning something down, never firing someone; 「内定を辞退する」 to turn down a job offer; 「出場を辞退する」 to withdraw from a competition |
 | 優勝 | ゆうしょう | 夺冠（名、可作动词）——指获胜这件事，冠军本人是「優勝者」；「大会で優勝する」在比赛中夺冠；「優勝を争う」争夺冠军//(n, suru-verb) winning (a championship); first place — the win itself; the winner is 「優勝者」; 「大会で優勝する」 to win the tournament; 「優勝を争う」 to compete for the title |
 | 困難 | こんなん | 困难（名、形容动词）——书面语，口语用「難しい」；「困難を乗り越える」克服困难；「困難に直面する」面临困难//(n, na-adj) difficulty; hardship — formal; everyday "hard" is 「難しい」; 「困難を乗り越える」 to overcome hardship; 「困難に直面する」 to face difficulties |
 | 立場 | たちば | 立场；处境（名）——「相手の立場に立つ」站在对方立场；「立場が弱い」处境不利//(n) position; standpoint; situation — 「相手の立場に立つ」 to put yourself in their shoes; 「立場が弱い」 to be in a weak position |
@@ -99,12 +99,16 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 - い形容词 + ながら（も）
 - な形容词 + ながら（も）
 - 名词 + ながら（も）
+
+※ 动词多用「ている」或「ある」等表示状态的形式（知っていながら）；动作动词通常会被理解成"一边……一边……"。名词、な形容词也常用「でありながら（も）」（学生でありながら）。
 :::
 :::en
 - Verb masu-stem + ながら（も）
 - i-adjective + ながら（も）
 - na-adjective + ながら（も）
 - Noun + ながら（も）
+
+※ Verbs are mostly in a stative form such as 「ている」 or 「ある」 (知っていながら); an action verb is normally read as "while doing". Nouns and na-adjectives also often use 「でありながら（も）」 (学生でありながら).
 :::
 
 ### 含义||Meaning
@@ -169,10 +173,10 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 
 ### 含义||Meaning
 :::zh
-"明明……却……"，带有不满、轻蔑、责备的语气。只用于批评对方或第三者，不用于自己。比「のに」更强烈地表达不满。
+"明明……却……"，带有不满、轻蔑、责备的语气。只用于批评对方或第三者，不用于自己。前后必须是同一主语（❌ 親が反対しているくせに、彼は留学した → ✅ 反対しているのに）。比「のに」更强烈地表达不满。
 :::
 :::en
-"Even though… (yet…)" — carries a tone of dissatisfaction, contempt, or blame. Only used to criticize others, not oneself. Expresses stronger dissatisfaction than 「のに」.
+"Even though… (yet…)" — carries a tone of dissatisfaction, contempt, or blame. Only used to criticize others, not oneself. Both clauses must have the same subject (❌ 親が反対しているくせに、彼は留学した → ✅ 反対しているのに). Expresses stronger dissatisfaction than 「のに」.
 :::
 
 ### 例句||Example Sentences
@@ -197,6 +201,7 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 |------|-------|
 | 中性～轻微不满 | 强烈不满/轻蔑 |
 | 可以用于自己 | 不用于自己 |
+| 前后主语可以不同 | 前后主语必须相同 |
 | 书面・口语都行 | 主要口语 |
 | せっかく来た**のに** | 来た**くせに**何もしない |
 :::
@@ -205,6 +210,7 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 |------|-------|
 | Neutral to mild dissatisfaction | Strong dissatisfaction/contempt |
 | Can be used about oneself | Not used about oneself |
+| The two clauses may have different subjects | Both clauses must have the same subject |
 | Both written and spoken | Mainly spoken |
 | せっかく来た**のに** | 来た**くせに**何もしない |
 :::
@@ -300,7 +306,7 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 10. 尽管困难很多，项目还是成功了。
 
 ### 答案
-1\. a　2. b　3. b　4. c　5. a
+1\. a　2. b　3. b（a 语法上也通，但偏书面、客观；这里是责备的语气，用「くせに」）　4. c　5. a
 
 6. 何度も説明したにもかかわらず、彼は理解しなかった。
 7. 彼は答えを知っていながら、教えてくれなかった。
@@ -335,7 +341,7 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 10. Despite many difficulties, the project was successful.
 
 ### Answers
-1\. a　2. b　3. b　4. c　5. a
+1\. a　2. b　3. b (a is grammatical too, but formal and neutral; the blaming tone here calls for 「くせに」)　4. c　5. a
 
 6. 何度も説明したにもかかわらず、彼は理解しなかった。
 7. 彼は答えを知っていながら、教えてくれなかった。

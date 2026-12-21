@@ -97,10 +97,10 @@ Pretending to be something one is not. "Pretending to..." / "Acting as if..."
 
 ### 接续||Conjugation
 :::zh
-名词 / 副词 / て形 / ば形 + こそ
+名词（＋助词） / 副词 / て形 / ば形 + こそ（例：あなたに**こそ**；「〜からこそ」见第55课）
 :::
 :::en
-Noun / Adverb / て-form / ば-form + こそ
+Noun (+ particle) / Adverb / て-form / ば-form + こそ (e.g. あなたに**こそ**; for 「〜からこそ」 see lesson 55)
 :::
 
 ### 含义||Meaning
@@ -286,7 +286,7 @@ Two meanings: ① Each time something happens. ② At regular intervals.
 :::zh
 **一、选择合适的语法填空（ふりをする・こそ・ことに・ごとに）：**
 
-1. 彼は知っている（　　）をして、質問に答えなかった。
+1. 彼は知らない（　　）をして、質問に答えなかった。
 2. 今度（　　）、N3に合格するぞ！
 3. 驚いた（　　）、彼はもう結婚していた。
 4. この電車は3分（　　）来ます。
@@ -311,7 +311,7 @@ Two meanings: ① Each time something happens. ② At regular intervals.
 
 **答案**
 
-1. ふり（知っているふりをして）
+1. ふり（知らないふりをして）
 2. こそ
 3. ことに（驚いたことに）
 4. ごとに
@@ -319,13 +319,13 @@ Two meanings: ① Each time something happens. ② At regular intervals.
 6. こそ（あなたにこそ）
 7. こそ（こちらこそ）
 8. 嬉しいことに、志望校に合格した。
-9. たびに（每次去都……，是反复发生的事）
+9. たびに（每次去都……，是反复发生的事；「行くごとに」语法上也成立，但这里「たびに」更自然）
 10. ごとに（每隔15分钟，是固定间隔）
 :::
 :::en
 **I. Fill in with the appropriate grammar (ふりをする, こそ, ことに, ごとに):**
 
-1. 彼は知っている（　　）をして、質問に答えなかった。
+1. 彼は知らない（　　）をして、質問に答えなかった。
 2. 今度（　　）、N3に合格するぞ！
 3. 驚いた（　　）、彼はもう結婚していた。
 4. この電車は3分（　　）来ます。
@@ -350,7 +350,7 @@ Two meanings: ① Each time something happens. ② At regular intervals.
 
 **Answers**
 
-1. ふり (知っているふりをして)
+1. ふり (知らないふりをして)
 2. こそ
 3. ことに (驚いたことに)
 4. ごとに
@@ -358,7 +358,7 @@ Two meanings: ① Each time something happens. ② At regular intervals.
 6. こそ (あなたにこそ)
 7. こそ (こちらこそ)
 8. 嬉しいことに、志望校に合格した。
-9. たびに (every time I go: a repeated occasion)
+9. たびに (every time I go: a repeated occasion; 「行くごとに」 is also grammatical, but 「たびに」 is more natural here)
 10. ごとに (every 15 minutes: a fixed interval)
 :::
 

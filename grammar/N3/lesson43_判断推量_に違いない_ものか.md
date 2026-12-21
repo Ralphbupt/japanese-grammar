@@ -41,12 +41,14 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 - い形容词 + に違いない
 - な形容词 + に違いない（※ 不加「だ」）
 - 名词 + に違いない（※ 不加「だ」）
+- な形容词・名词的过去、否定用普通形：犯人だったに違いない、犯人じゃないに違いない
 :::
 :::en
 - Verb plain form + に違いない
 - i-adjective + に違いない
 - na-adjective + に違いない (※ no 「だ」)
 - Noun + に違いない (※ no 「だ」)
+- Past and negative of na-adjectives / nouns use the plain form: 犯人だったに違いない, 犯人じゃないに違いない
 :::
 
 ### 含义||Meaning
@@ -59,7 +61,7 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 ### 例句||Example Sentences
 :::zh
-1. こんな怪しい行動をするなんて、彼が犯人**に違いない**。（做出这么可疑的举动，他一定是犯人。）
+1. こんな怪しい行動をするなんて、彼が犯人**に違いない**。（做出这么可疑的举动，一定是他干的。）
 2. あの噂は本当**に違いない**。（那个传闻一定是真的。）
 3. こんなに渋滞しているなら、事故があった**に違いない**。（堵成这样，一定是出了事故。）
 4. 彼女はきっと成功する**に違いない**。（她一定会成功。）
@@ -108,13 +110,13 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 - 动词普通形 + に決まっている
 - い形容词 + に決まっている
 - な形容词词干 + に決まっている
-- 名词 + に決まっている（不加「だ」）
+- 名词 + に決まっている（不加「だ」；过去、否定用普通形：嘘だったに決まっている）
 :::
 :::en
 - Verb plain form + に決まっている
 - i-adjective + に決まっている
 - na-adjective stem + に決まっている
-- Noun + に決まっている (no 「だ」)
+- Noun + に決まっている (no 「だ」; past and negative use the plain form: 嘘だったに決まっている)
 :::
 
 ### 含义||Meaning
@@ -167,11 +169,11 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 ### 接续||Conjugation
 :::zh
-- 动词辞书形 + おそれがある
+- 动词辞书形／ない形 + おそれがある（間に合わない**おそれがある**）
 - 名词 + の + おそれがある
 :::
 :::en
-- Verb dictionary form + おそれがある
+- Verb dictionary form / ない-form + おそれがある (間に合わない**おそれがある**)
 - Noun + の + おそれがある
 :::
 
@@ -228,7 +230,7 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 ### 接续||Conjugation
 :::zh
 - 动词た形 + っけ
-- い形容词 + かったっけ
+- い形容词（去い）+ かったっけ
 - な形容词 + だったっけ
 - 名词 + だったっけ
 
@@ -236,7 +238,7 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 :::
 :::en
 - Verb ta-form + っけ
-- i-adjective + かったっけ
+- i-adjective (drop い) + かったっけ
 - na-adjective + だったっけ
 - Noun + だったっけ
 
@@ -299,14 +301,14 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 :::zh
 - 动词辞书形 + ものか
 - い形容词 + ものか
-- な形容词 + な + ものか
+- な形容词／名词 + な + ものか（あんなやつが親友**なものか**）
 
 ※ 口语缩约形：ものか → もんか
 :::
 :::en
 - Verb dictionary form + ものか
 - i-adjective + ものか
-- na-adjective + な + ものか
+- na-adjective / noun + な + ものか (あんなやつが親友**なものか**)
 
 ※ Colloquial contraction: ものか → もんか
 :::
@@ -450,7 +452,7 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 **答案**
 
-1\. に違いない／に決まっている（两个都可以；に決まっている 语气更主观、更口语）　2. おそれがある　3. っけ　4. ものか　5. に違いない（根据证据下判断，用 に違いない 最自然）
+1\. に違いない／に決まっている（两个都可以；に決まっている 语气更主观、更口语）　2. おそれがある（说坏事可能发生，新闻、通知的典型说法；に違いない／に決まっている 语法上也能接，但那是断定"一定停飞"）　3. っけ　4. ものか　5. に違いない（根据证据下判断，用 に違いない 最自然）
 
 6. そんなことができるものか！
 7. 彼は嘘をついているに違いない。
@@ -477,7 +479,7 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 **Answers**
 
-1\. に違いない / に決まっている (both work; に決まっている sounds more subjective and conversational)　2. おそれがある　3. っけ　4. ものか　5. に違いない (a judgment drawn from evidence — に違いない fits best)
+1\. に違いない / に決まっている (both work; に決まっている sounds more subjective and conversational)　2. おそれがある (a possible bad outcome, typical of news and notices; に違いない / に決まっている also attach grammatically, but would claim the flight is sure to be cancelled)　3. っけ　4. ものか　5. に違いない (a judgment drawn from evidence — に違いない fits best)
 
 6. そんなことができるものか！
 7. 彼は嘘をついているに違いない。

@@ -43,7 +43,7 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 | に関して | 名词＋に関して | 关于…… | 環境問題**に関して**議論した。 |
 | にとって | 名词＋にとって | 对……来说 | 私**にとって**大切な人。 |
 | について | 名词＋について | 关于…… | 日本文化**について**調べた。 |
-| によって | 名词＋によって | 由于/根据/被 | 人**によって**意見が違う。 |
+| によって | 名词＋によって | 由于/通过/被；因……而异 | 人**によって**意見が違う。 |
 
 **要点**：这些都是「に」的复合助词，书面语为主。「に関して」和「について」意思接近，前者更正式。
 :::
@@ -55,7 +55,7 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 | に関して | Noun＋に関して | regarding | 環境問題**に関して**議論した。 |
 | にとって | Noun＋にとって | for (someone) | 私**にとって**大切な人。 |
 | について | Noun＋について | about | 日本文化**について**調べた。 |
-| によって | Noun＋によって | by / according to / due to | 人**によって**意見が違う。 |
+| によって | Noun＋によって | by / due to; depending on | 人**によって**意見が違う。 |
 
 **Key point**: These are all compound particles built on 「に」, mainly used in written language. 「に関して」 and 「について」 are similar in meaning, but the former is more formal.
 :::
@@ -67,8 +67,8 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 :::zh
 | 语法 | 接续 | 含义 | 好/坏 | 例句 |
 |------|------|------|------|------|
-| おかげで | 名词の/动词た形＋おかげで | 多亏…… | 好结果 | 先生の**おかげで**合格した。 |
-| せいで | 名词の/动词た形＋せいで | 因为……（怪罪） | 坏结果 | 雨の**せいで**試合が中止になった。 |
+| おかげで | 名词の/な形容词な/动词・い形容词普通形＋おかげで | 多亏…… | 好结果 | 先生の**おかげで**合格した。 |
+| せいで | 名词の/な形容词な/动词・い形容词普通形＋せいで | 因为……（怪罪） | 坏结果 | 雨の**せいで**試合が中止になった。 |
 | 以上（は） | 普通形/名词である＋以上（は） | 既然……就…… | 后接决心、义务 | 約束した**以上**、守らなければならない。 |
 | からには | 普通形/名词である＋からには | 既然……就…… | 后接决心、义务 | 参加する**からには**、全力を尽くす。 |
 
@@ -77,8 +77,8 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 :::en
 | Grammar | Conjugation | Meaning | Good/Bad | Example |
 |------|------|------|------|------|
-| おかげで | Noun の / Verb た＋おかげで | thanks to | Good result | 先生の**おかげで**合格した。 |
-| せいで | Noun の / Verb た＋せいで | because of (blame) | Bad result | 雨の**せいで**試合が中止になった。 |
+| おかげで | Noun の / な-adj な / Verb, い-adj plain＋おかげで | thanks to | Good result | 先生の**おかげで**合格した。 |
+| せいで | Noun の / な-adj な / Verb, い-adj plain＋せいで | because of (blame) | Bad result | 雨の**せいで**試合が中止になった。 |
 | 以上（は） | plain / Noun である＋以上（は） | now that… (must) | Followed by resolve or duty | 約束した**以上**、守らなければならない。 |
 | からには | plain / Noun である＋からには | since… (will) | Followed by resolve or duty | 参加する**からには**、全力を尽くす。 |
 
@@ -93,10 +93,10 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 | 语法 | 接续 | 含义 | 语气 | 例句 |
 |------|------|------|------|------|
 | にもかかわらず | 名词/普通形＋にもかかわらず | 尽管…… | 书面、强烈 | 努力した**にもかかわらず**失敗した。 |
-| くせに | 名词の/普通形＋くせに | 明明……却 | 不满、责备 | 知ってる**くせに**教えてくれない。 |
-| ものの | 动词た形＋ものの | 虽然……但是 | 书面 | 買った**ものの**、使っていない。 |
+| くせに | 名词の/な形容词な/动词・い形容词普通形＋くせに | 明明……却 | 不满、责备 | 知ってる**くせに**教えてくれない。 |
+| ものの | 动词・い形容词普通形/な形容词な・である/名词である＋ものの | 虽然……但是 | 书面 | 買った**ものの**、使っていない。 |
 | どころか | 名词/普通形＋どころか | 别说……反而 | 超出预期 | 上手**どころか**、プロ級だ。 |
-| としても | 动词普通形＋としても | 即使…… | 假设让步 | 行った**としても**、間に合わない。 |
+| としても | 普通形＋としても | 即使…… | 假设让步 | 行った**としても**、間に合わない。 |
 
 **要点**：「くせに」带强烈不满情绪，不能对上级使用。
 :::
@@ -104,10 +104,10 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 | Grammar | Conjugation | Meaning | Tone | Example |
 |------|------|------|------|------|
 | にもかかわらず | Noun / plain＋にもかかわらず | despite | Written; strong | 努力した**にもかかわらず**失敗した。 |
-| くせに | Noun の / plain＋くせに | even though (criticism) | Dissatisfied; blaming | 知ってる**くせに**教えてくれない。 |
-| ものの | Verb た＋ものの | although | Written | 買った**ものの**、使っていない。 |
+| くせに | Noun の / な-adj な / Verb, い-adj plain＋くせに | even though (criticism) | Dissatisfied; blaming | 知ってる**くせに**教えてくれない。 |
+| ものの | Verb, い-adj plain / な-adj な, である / Noun である＋ものの | although | Written | 買った**ものの**、使っていない。 |
 | どころか | Noun / plain＋どころか | far from; on the contrary | Beyond expectation | 上手**どころか**、プロ級だ。 |
-| としても | Verb plain＋としても | even if | Hypothetical concession | 行った**としても**、間に合わない。 |
+| としても | plain＋としても | even if | Hypothetical concession | 行った**としても**、間に合わない。 |
 
 **Key point**: 「くせに」 carries strong dissatisfaction — never use it toward superiors.
 :::
@@ -169,20 +169,20 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 :::zh
 | 语法 | 接续 | 含义 | 确信度 | 例句 |
 |------|------|------|------|------|
-| に違いない | 普通形＋に違いない | 一定是…… | 90%+ | 彼が犯人**に違いない**。 |
-| に決まっている | 普通形＋に決まっている | 肯定是…… | 主观断定 | 彼は来る**に決まっている**。 |
-| はずがない | 普通形＋はずがない | 不可能…… | 否定推测 | そんな**はずがない**。 |
-| わけがない | 普通形＋わけがない | 不可能…… | 否定（强） | 知らない**わけがない**。 |
-| ものか | 普通形＋ものか | 怎么会……！ | 强烈否定反问 | そんなこと、する**ものか**。 |
+| に違いない | 普通形（名词・な形容词不加だ）＋に違いない | 一定是…… | 90%+ | 彼が犯人**に違いない**。 |
+| に決まっている | 普通形（名词・な形容词不加だ）＋に決まっている | 肯定是…… | 主观断定 | 彼は来る**に決まっている**。 |
+| はずがない | 普通形（名词の・な形容词な）＋はずがない | 不可能…… | 否定推测 | そんな**はずがない**。 |
+| わけがない | 普通形（名词・な形容词接な）＋わけがない | 不可能…… | 否定（强） | 知らない**わけがない**。 |
+| ものか | 动词辞书形/い形容词/な形容词な＋ものか | 怎么会……！ | 强烈否定反问 | そんなこと、する**ものか**。 |
 :::
 :::en
 | Grammar | Conjugation | Meaning | Certainty | Example |
 |------|------|------|------|------|
-| に違いない | plain＋に違いない | must be | 90%+ | 彼が犯人**に違いない**。 |
-| に決まっている | plain＋に決まっている | definitely is | Subjective certainty | 彼は来る**に決まっている**。 |
-| はずがない | plain＋はずがない | can't be | Negative conjecture | そんな**はずがない**。 |
-| わけがない | plain＋わけがない | no way | Strong negation | 知らない**わけがない**。 |
-| ものか | plain＋ものか | as if…! | Strong rhetorical denial | そんなこと、する**ものか**。 |
+| に違いない | plain (no だ after nouns / な-adj)＋に違いない | must be | 90%+ | 彼が犯人**に違いない**。 |
+| に決まっている | plain (no だ after nouns / な-adj)＋に決まっている | definitely is | Subjective certainty | 彼は来る**に決まっている**。 |
+| はずがない | plain (Noun の / な-adj な)＋はずがない | can't be | Negative conjecture | そんな**はずがない**。 |
+| わけがない | plain (Noun / な-adj + な)＋わけがない | no way | Strong negation | 知らない**わけがない**。 |
+| ものか | V dict / い-adj / な-adj な＋ものか | as if…! | Strong rhetorical denial | そんなこと、する**ものか**。 |
 :::
 
 ---
@@ -193,7 +193,7 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 | 语法 | 接续 | 含义 | 例句 |
 |------|------|------|------|
 | ようとする | V意向形＋とする | 试图做…… | 逃げ**ようとした**。 |
-| ざるを得ない | Vない形（去ない）＋ざるを得ない | 不得不…… | 残業**せざるを得ない**。 |
+| ざるを得ない | Vない形（去ない；する→せ）＋ざるを得ない | 不得不…… | 残業**せざるを得ない**。 |
 | わけにはいかない | V辞书形/ない形＋わけにはいかない | 不能（道义上） | 約束を破る**わけにはいかない**。 |
 | きる | Vます形＋きる | 做完/做尽 | 食べ**きれない**ほど多い。 |
 | 得る（うる/える） | Vます形＋得る | 有可能…… | あり**得る**話だ。 |
@@ -203,7 +203,7 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 | Grammar | Conjugation | Meaning | Example |
 |------|------|------|------|
 | ようとする | V volitional＋とする | try to | 逃げ**ようとした**。 |
-| ざるを得ない | V nai-stem＋ざるを得ない | have no choice but to | 残業**せざるを得ない**。 |
+| ざるを得ない | V nai-stem (する→せ)＋ざるを得ない | have no choice but to | 残業**せざるを得ない**。 |
 | わけにはいかない | V dict / nai＋わけにはいかない | can't (morally) | 約束を破る**わけにはいかない**。 |
 | きる | V masu-stem＋きる | completely finish | 食べ**きれない**ほど多い。 |
 | 得る（うる/える） | V masu-stem＋得る | possible to | あり**得る**話だ。 |
@@ -219,7 +219,7 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 |------|------|------|------|
 | たとたん（に） | Vた形＋とたんに | 刚一……就（意外） | 立ち上がった**とたん**めまいがした。 |
 | 次第 | Vます形＋次第 | 一……就立刻 | 届き**次第**連絡します。 |
-| うちに | V辞書/ない形/形容词＋うちに | 趁……之际 | 若い**うちに**経験したい。 |
+| うちに | V辞書形/ている/ない形/い形容词/な形容词な/名词の＋うちに | 趁……之际 | 若い**うちに**経験したい。 |
 | 最中に | Vている/名词の＋最中に | 正在……的时候 | 会議の**最中に**電話が鳴った。 |
 | 際（に） | V辞書/た形/名词の＋際に | 在……之际（正式） | 入国の**際**はパスポートを提示。 |
 :::
@@ -228,7 +228,7 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 |------|------|------|------|
 | たとたん（に） | V た＋とたんに | the moment (unexpected) | 立ち上がった**とたん**めまいがした。 |
 | 次第 | V masu-stem＋次第 | as soon as (immediate) | 届き**次第**連絡します。 |
-| うちに | V dict / nai / Adj＋うちに | while (before too late) | 若い**うちに**経験したい。 |
+| うちに | V dict / ている / nai / い-adj / な-adj な / Noun の＋うちに | while (before too late) | 若い**うちに**経験したい。 |
 | 最中に | V ている / Noun の＋最中に | right in the middle of | 会議の**最中に**電話が鳴った。 |
 | 際（に） | V dict / た / Noun の＋際に | on the occasion of (formal) | 入国の**際**はパスポートを提示。 |
 :::
@@ -240,14 +240,14 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 :::zh
 | 语法 | 接续 | 含义 | 例句 |
 |------|------|------|------|
-| まま | Vた形/ない形/名词の＋まま | 保持……的状态 | 窓を開けた**まま**寝た。 |
+| まま | Vた形/ない形/い形容词/な形容词な/名词の＋まま | 保持……的状态 | 窓を開けた**まま**寝た。 |
 | だらけ | 名词＋だらけ | 满是……（负面） | 部屋はゴミ**だらけ**だ。 |
 | っぱなし | Vます形＋っぱなし | 一直保持（不管不顾） | エアコンをつけ**っぱなし**にした。 |
 :::
 :::en
 | Grammar | Conjugation | Meaning | Example |
 |------|------|------|------|
-| まま | V た / nai / Noun の＋まま | as it is; unchanged | 窓を開けた**まま**寝た。 |
+| まま | V た / nai / い-adj / な-adj な / Noun の＋まま | as it is; unchanged | 窓を開けた**まま**寝た。 |
 | だらけ | Noun＋だらけ | full of (negative) | 部屋はゴミ**だらけ**だ。 |
 | っぱなし | V masu-stem＋っぱなし | left on / left as is | エアコンをつけ**っぱなし**にした。 |
 :::
@@ -259,8 +259,8 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 :::zh
 | 语法 | 接续 | 含义 | 例句 |
 |------|------|------|------|
-| ないことはない | Vない形＋ことはない | 不是不能…… | 行け**ないことはない**。 |
-| ずにはいられない | Vない形（去ない）＋ずにはいられない | 忍不住…… | 泣か**ずにはいられない**。 |
+| ないことはない | Vない形＋ことはない | 不是不……（有保留的肯定） | 行け**ないことはない**。 |
+| ずにはいられない | Vない形（去ない；する→せ）＋ずにはいられない | 忍不住…… | 泣か**ずにはいられない**。 |
 | そうもない | Vます形＋そうもない | 看起来不会…… | 終わり**そうもない**。 |
 | 決して〜ない | 決して＋否定形 | 绝对不…… | **決して**忘れ**ない**。 |
 | 別に〜ない | 別に＋否定形 | 并不特别…… | **別に**怒って**ない**。 |
@@ -269,8 +269,8 @@ This is the comprehensive N3 grammar review lesson. From Lesson 35 to Lesson 57,
 :::en
 | Grammar | Conjugation | Meaning | Example |
 |------|------|------|------|
-| ないことはない | V nai＋ことはない | not that… can't | 行け**ないことはない**。 |
-| ずにはいられない | V nai-stem＋ずにはいられない | can't help but | 泣か**ずにはいられない**。 |
+| ないことはない | V nai＋ことはない | it's not that… not (hedged yes) | 行け**ないことはない**。 |
+| ずにはいられない | V nai-stem (する→せ)＋ずにはいられない | can't help but | 泣か**ずにはいられない**。 |
 | そうもない | V masu-stem＋そうもない | unlikely to | 終わり**そうもない**。 |
 | 決して〜ない | 決して＋negative | absolutely never | **決して**忘れ**ない**。 |
 | 別に〜ない | 別に＋negative | not particularly | **別に**怒って**ない**。 |
@@ -572,7 +572,7 @@ A. てしょうがない　B. ないこともない　C. たらすぐ　D. に�
 
 21. Thanks to my colleague's help, the project was completed on time. (Use おかげで)
 22. Even though he's an adult, he's childish. (Use くせに and っぽい)
-23. Write it down while you still remember. (Use うちに)
+23. I'll write it down while I still remember. (Use うちに)
 24. Right in the middle of the exam, my phone rang. (Use 最中に)
 25. That movie was so moving that I couldn't help but cry. (Use ずにはいられない)
 

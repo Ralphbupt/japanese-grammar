@@ -41,16 +41,16 @@ This group provides nuanced ways of expressing viewpoints: correcting a statemen
 |------|------|
 | 动词普通形 | 怒っているというより |
 | い形容词 | 寒いというより |
-| な形容词 | 好きというより |
-| 名词 | 都会というより |
+| な形容词 | 好き（だ）というより |
+| 名词 | 都会（だ）というより |
 :::
 :::en
 | Conjugation | Form |
 |------|------|
 | Verb plain form | 怒っているというより |
 | い-adjective | 寒いというより |
-| な-adjective | 好きというより |
-| Noun | 都会というより |
+| な-adjective | 好き（だ）というより |
+| Noun | 都会（だ）というより |
 :::
 
 ### 含义||Meaning
@@ -87,16 +87,16 @@ Corrects the preceding statement to offer a more accurate expression. "Rather th
 |------|------|
 | 动词普通形 | 勉強したといっても |
 | い形容词 | 広いといっても |
-| な形容词 | 有名だといっても |
-| 名词 | 高級レストランといっても |
+| な形容词 | 有名（だ）といっても |
+| 名词 | 高級レストラン（だ）といっても |
 :::
 :::en
 | Conjugation | Form |
 |------|------|
 | Verb plain form | 勉強したといっても |
 | い-adjective | 広いといっても |
-| な-adjective | 有名だといっても |
-| Noun | 高級レストランといっても |
+| な-adjective | 有名（だ）といっても |
+| Noun | 高級レストラン（だ）といっても |
 :::
 
 ### 含义||Meaning

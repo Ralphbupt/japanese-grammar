@@ -1,11 +1,11 @@
 # Lesson 42 – 傾向・状態 — がちだ/っぽい/気味/つつある/一方だ/かけ||Tendency & State — がちだ/っぽい/気味/つつある/一方だ/かけ
 
 :::zh
-这一课学习表示"倾向""状态变化"的语法。「がちだ」「っぽい」「気味」表示某种倾向或征兆，「つつある」「一方だ」表示正在进行的变化趋势，「かけ」表示动作中途。这组语法在N3语法选择题中是重点。
+这一课学习表示"倾向""状态变化"的语法。「がちだ」「っぽい」「気味」表示某种倾向或征兆，「つつある」「一方だ」表示正在进行的变化趋势，「かけ」表示动作中途。其中「つつある」「一方だ」在多数资料里列为 N2 语法，N3 阶段先看懂即可。
 :::
 
 :::en
-This lesson covers grammar expressing "tendencies" and "states of change." 「がちだ」「っぽい」「気味」 indicate tendencies or signs, 「つつある」「一方だ」 describe ongoing trends, and 「かけ」 marks an action in progress or half-done. This group is a key focus in N3 grammar multiple-choice questions.
+This lesson covers grammar expressing "tendencies" and "states of change." 「がちだ」「っぽい」「気味」 indicate tendencies or signs, 「つつある」「一方だ」 describe ongoing trends, and 「かけ」 marks an action in progress or half-done. 「つつある」 and 「一方だ」 are listed as N2 grammar in most references, so at N3 it is enough to understand them.
 :::
 
 ## 本课单词表||Vocabulary
@@ -38,14 +38,14 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 ### 接续||Conjugation
 :::zh
 - 动词ます形（去ます）+ がち（だ/な/に）
-- 名词 + がち（だ/な/に）
+- 名词 + がち（だ/な/に）（限于少数名词：病気がち、留守がち、遠慮がち、曇りがち等）
 
 ※ 修饰名词时：がちな + 名词  
 ※ 修饰动词时：がちに + 动词
 :::
 :::en
 - Verb masu-stem + がち (da/na/ni)
-- Noun + がち (da/na/ni)
+- Noun + がち (da/na/ni) (only a few nouns: 病気がち, 留守がち, 遠慮がち, 曇りがち, etc.)
 
 ※ Before a noun: がちな + Noun  
 ※ Before a verb: がちに + Verb
@@ -105,15 +105,15 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 
 ### 接续||Conjugation
 :::zh
-- 动词ます形（去ます）+ っぽい
-- い形容词（去い）+ っぽい
+- 动词ます形（去ます）+ っぽい（限于少数固定的词：怒りっぽい、忘れっぽい、飽きっぽい等；不能说 ❌ 疲れっぽい）
+- い形容词（去い）+ っぽい（也限于部分词：安っぽい、白っぽい等）
 - 名词 + っぽい
 
 ※ 活用和い形容词相同：っぽくない / っぽかった
 :::
 :::en
-- Verb masu-stem + っぽい
-- i-adjective (drop い) + っぽい
+- Verb masu-stem + っぽい (only a few set words: 怒りっぽい, 忘れっぽい, 飽きっぽい, etc.; not ❌ 疲れっぽい)
+- i-adjective (drop い) + っぽい (again only some words: 安っぽい, 白っぽい, etc.)
 - Noun + っぽい
 
 ※ Conjugates like an i-adjective: っぽくない / っぽかった
@@ -156,7 +156,7 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 | 大人っぽい | 像大人似的（少年老成） | 中学生なのに大人っぽい |
 | 大人らしい | 有大人样的（合乎身份） | 大人らしい行動 |
 
-> 「っぽい」= 本来不是A但看起来像A。  
+> 「っぽい」= 给人A的感觉（多用于本来不是A的情况；「風邪っぽい」则是不确定是不是）。  
 > 「らしい」= 确实是A，表现也像A（合乎期待）。
 :::
 :::en
@@ -167,7 +167,7 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 | 大人っぽい | mature-looking (for someone young) | 中学生なのに大人っぽい |
 | 大人らしい | adult-like (befitting one's age) | 大人らしい行動 |
 
-> 「っぽい」= not actually A, but looks/feels like A.  
+> 「っぽい」= gives the impression of A (often of something that isn't A; with 「風邪っぽい」 you just aren't sure).  
 > 「らしい」= actually is A, and behaves as expected of A.
 :::
 
@@ -251,10 +251,10 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 
 ### 含义||Meaning
 :::zh
-"正在逐渐……"，表示变化正在进行中。书面语，多用于社会现象、趋势等。和「ている」类似，但更正式。
+"正在逐渐……"，表示变化正在进行中。书面语，多用于社会现象、趋势等。注意：接变化动词时不能和「ている」随便互换：消え**つつある**＝正在消失（还没消失完），消え**ている**＝已经消失了。
 :::
 :::en
-"Is gradually…" — a change is currently in progress. Written language, often used for social phenomena and trends. Similar to 「ている」 but more formal.
+"Is gradually…" — a change is currently in progress. Written language, often used for social phenomena and trends. With change verbs it is not freely interchangeable with 「ている」: 消え**つつある** = is disappearing (not gone yet), 消え**ている** = has disappeared.
 :::
 
 ### 例句||Example Sentences
@@ -278,22 +278,22 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 | 表达 | 含义 | 区别 |
 |------|------|------|
 | つつある | 正在逐渐…… | 书面，强调变化过程 |
-| ている | 正在…… | 口语/书面，一般进行时 |
+| ている | 正在……／已经……了 | 口语/书面；接动作动词是进行，接变化动词多表示结果 |
 | てきている | 已经开始…… | 强调变化从过去到现在 |
 
-> 「つつある」只用于变化动词（増える、減る、変わる等），不能用于持续状态。  
-> ✕ 「立ちつつある」（站着→这不是变化）  
+> 「つつある」基本只接表示变化的动词（増える、減る、変わる等），不能用于持续状态。  
+> ✕ 「東京に住みつつある」（居住→是持续状态，不是变化，应说「住んでいる」）  
 > ○ 「変わりつつある」（正在变化→这是变化过程）
 :::
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
 | つつある | gradually… | Written; emphasizes the process of change |
-| ている | is…ing | Speech/writing; general progressive |
+| ている | is…ing / has…ed | Speech/writing; in progress with action verbs, usually a result with change verbs |
 | てきている | has been…ing | Emphasizes change from past to present |
 
-> 「つつある」 is used only with change verbs (増える, 減る, 変わる, etc.), not with states.  
-> ✕ 「立ちつつある」 (standing — not a change)  
+> 「つつある」 is used almost only with verbs of change (増える, 減る, 変わる, etc.), not with states.  
+> ✕ 「東京に住みつつある」 (living somewhere — a state, not a change; say 「住んでいる」)  
 > ○ 「変わりつつある」 (changing — a process of change)
 :::
 
@@ -303,18 +303,18 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 
 ### 接续||Conjugation
 :::zh
-- 动词辞书形 + 一方だ
+- 动词辞书形 + 一方だ（只接表示变化的动词：増える、減る、上がる、悪くなる等；不能说 ❌ 食べる一方だ）
 :::
 :::en
-- Verb dictionary form + 一方だ
+- Verb dictionary form + 一方だ (only verbs of change: 増える, 減る, 上がる, 悪くなる, etc.; not ❌ 食べる一方だ)
 :::
 
 ### 含义||Meaning
 :::zh
-"一直在……（单方向变化）""越来越……"，表示某种变化持续朝一个方向进行，无法逆转。多用于负面趋势。
+"一直在……（单方向变化）""越来越……"，表示某种变化一直朝一个方向进行，看不到停下来的迹象。多用于负面趋势。
 :::
 :::en
-"Keeps on…" or "more and more…" — a change continues in one direction without reversal. Often used for negative trends.
+"Keeps on…" or "more and more…" — a change continues in one direction with no sign of stopping. Often used for negative trends.
 :::
 
 ### 例句||Example Sentences
@@ -337,7 +337,7 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 :::zh
 | 表达 | 含义 | 区别 |
 |------|------|------|
-| 一方だ | 一直在……（单向） | 强调趋势不可逆，多负面 |
+| 一方だ | 一直在……（单向） | 强调一直朝一个方向、停不下来，多负面 |
 | つつある | 正在逐渐…… | 书面，客观描述变化进行中 |
 | ばかりだ | 一直在……（单向） | 和「一方だ」几乎同义，基本只用于坏的变化 |
 
@@ -347,7 +347,7 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 :::en
 | Expression | Meaning | Difference |
 |------|------|------|
-| 一方だ | keeps on… (one direction) | Irreversible trend; often negative |
+| 一方だ | keeps on… (one direction) | One direction, no sign of stopping; often negative |
 | つつある | gradually… | Written; objectively describes ongoing change |
 | ばかりだ | keeps on… (one direction) | Nearly synonymous with 一方だ; used almost only for changes for the worse |
 
@@ -388,14 +388,14 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 1. 読み**かけ**の本がたくさんある。（有很多读了一半的书。）
 2. 食べ**かけ**のケーキをテーブルに置いた。（把吃了一半的蛋糕放在了桌上。）
 3. 彼は何か言い**かけ**て、やめた。（他刚要说什么，又停了。）
-4. 腐り**かけ**の果物は捨てたほうがいい。（快要腐烂的水果还是扔了吧。）
+4. 腐り**かけ**の果物は捨てたほうがいい。（已经开始烂的水果还是扔了吧。）
 5. あの時、死に**かけ**た。（那时候差点死掉。）
 :::
 :::en
 1. 読み**かけ**の本がたくさんある。(I have many half-read books.)
 2. 食べ**かけ**のケーキをテーブルに置いた。(I left the half-eaten cake on the table.)
 3. 彼は何か言い**かけ**て、やめた。(He started to say something, then stopped.)
-4. 腐り**かけ**の果物は捨てたほうがいい。(You should throw away fruit that's about to go bad.)
+4. 腐り**かけ**の果物は捨てたほうがいい。(You should throw away fruit that's starting to go bad.)
 5. あの時、死に**かけ**た。(I nearly died at that time.)
 :::
 

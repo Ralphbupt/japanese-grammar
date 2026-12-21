@@ -63,8 +63,8 @@ This lesson covers "compound expressions" — fixed patterns formed by combining
 1. 好きだ**からこそ**、厳しいことも言うんだ。（正因为喜欢，才会说严厉的话。）
 2. 努力した**からこそ**、成功できたのだ。（正因为努力了，才能成功。）
 3. あなたを信じている**からこそ**、本当のことを話す。（正因为相信你，才说实话。）
-4. 日本に住んでいる**からこそ**、分かることがある。（正因为住在日本，才能明白的事。）
-5. 難しい**からこそ**、やりがいがある。（正因为难，才有价值。）
+4. 日本に住んでいる**からこそ**、分かることがある。（有些事正因为住在日本才能明白。）
+5. 難しい**からこそ**、やりがいがある。（正因为难，做起来才有成就感。）
 :::
 :::en
 1. 好きだ**からこそ**、厳しいことも言うんだ。(It's precisely because I like you that I say harsh things too.)
@@ -169,7 +169,7 @@ This lesson covers "compound expressions" — fixed patterns formed by combining
 | ことになった | 决定了（结果） | 外部 |
 | ことにした | 决定了（自主） | 自己 |
 
-> 「私は毎朝走ることにしている」（我决定每天早上跑步 → 自己）
+> 「私は毎朝走ることにしている」（我坚持每天早上跑步 → 自己定的习惯）
 > 「社員は9時に出社することになっている」（员工规定9点上班 → 公司）
 :::
 :::en
@@ -318,10 +318,10 @@ This lesson covers "compound expressions" — fixed patterns formed by combining
 
 ### 含义||Meaning
 :::zh
-"然而"、"可是"。表示与预期相反的结果。A是预期，B是出乎意料的事实。只能用于已经发生的事情（不能用于将来）。
+"然而"、"可是"。表示与预期相反的结果。A是预期，B是出乎意料的事实。B 必须是已经发生或已经成立的事实，不能是将来的事，也不能是意志、请求或命令。
 :::
 :::en
-"However" / "And yet" — introduces a result contrary to expectation. A is the expectation, B is the surprising reality. Can only describe things that have already happened (not future events).
+"However" / "And yet" — introduces a result contrary to expectation. A is the expectation, B is the surprising reality. B must be something that has already happened or is already true — not a future event, and not an intention, request or command.
 :::
 
 ### 例句||Example Sentences
