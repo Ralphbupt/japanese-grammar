@@ -37,6 +37,14 @@ module.exports = {
     // The pages stay at their addresses (noindex); put a row back here to link them again.
     { k: "q-mock", href: "{l}-mock-test/", zh: "模拟考试", en: "Mock tests", own: "mock-test" },
   ],
+  // 语法学习 (aileen, 2026-12-22: Phase 2): the pages of the row `grammar`, switched with the tabs of their shared
+  // header (grammarHead() in build.js). Only what there is to learn from: the questions are 专项练习's, one link away.
+  grammarTabs: [
+    { href: "{L}/", zh: "课程学习", en: "Lessons" },
+    { href: "{l}-cards/", zh: "语法记忆", en: "Memorize" },
+    { href: "{l}-grammar-audio/", zh: "例句听读", en: "Listen & repeat" },
+    { href: "jlpt-{l}-past-exam-grammar/", zh: "历年考点", en: "Past-test points" },
+  ],
   // The practice pages are shared: a set belongs to where it was opened from. quiz.js names the place
   // (body[data-qfrom], kept with the set); the row it means:
   from: { lesson: "grammar", today: "review", wrong: "wrong", progress: "progress", notes: "notes" },

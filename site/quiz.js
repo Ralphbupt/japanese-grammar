@@ -233,6 +233,8 @@
     fixReview();
     ALL = D.questions.filter(function (q) { return S.reported.indexOf(q.id) < 0; });
     if (firstQ()) startKind('daily'); else home();
+    // #home (语法学习 → 语法专项练习): this page's own home, where the reader chooses; no set by itself.
+    if (location.hash === '#home') history.replaceState(null, '', location.pathname + location.search);
     // Deep links from other pages: #type=kanji, #lesson=lesson05, #ref=lesson05.3
     // #start=daily (the home page's try-one card): straight into today's set,
     // unless a set is already under way.
@@ -3318,17 +3320,19 @@
     var seen = q.all.filter(function (u) { return S.cards[u.key]; }).length;
     var mature = q.all.filter(function (u) { var x = S.cards[u.key]; return x && x.s === 'review' && x.ivl >= 21; }).length;
     var nextDue = q.all.map(function (u) { return S.cards[u.key] && S.cards[u.key].due; }).filter(function (x) { return x && x > Date.now(); }).sort()[0];
-    var h = '<div class="q-today"><div class="q-cardstats"><span><b>' + q.fresh.length + '</b>' + t('新卡', 'new') + '</span><span><b>' + q.due.length + '</b>' + t('待复习', 'due') + '</span></div>' +
-      ((q.fresh.length || q.due.length) ? '<button class="q-btn q-btn-primary q-btn-big" data-act="c-start">' + t('开始背', 'Study now') + '</button>' :
+    var h = '<div class="q-today"><div class="q-cardstats"><span><b>' + q.fresh.length + '</b>' + t('今天的新卡', 'new today') + '</span><span><b>' + q.due.length + '</b>' + t('到期复习', 'due for review') + '</span><span><b>' + seen + '</b>' + t('已学 / 共 ', 'learned / ') + q.all.length + '</span></div>' +
+      '<div class="q-cardbar" aria-hidden="true"><i style="width:' + (q.all.length ? Math.round(seen / q.all.length * 1000) / 10 : 0) + '%"></i></div>' +
+      ((q.fresh.length || q.due.length) ? '<button class="q-btn q-btn-primary q-btn-big" data-act="c-start">' + (seen ? t('继续记忆', 'Continue') : t('开始记忆', 'Start')) + '</button>' :
         '<p class="q-done">' + t('今天背完了 🎉', 'All done for today 🎉') + (nextDue ? ' ' + t('下一张：', 'Next card: ') + new Date(nextDue).toLocaleString([], { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '') + '</p>') +
-      '<p class="q-muted">' + t('已学 ', 'Learned ') + seen + ' / ' + q.all.length + t(' 张 · 熟记 ', ' cards · mature ') + mature + t('（间隔 ≥ 21 天）', ' (interval ≥ 21 days)') + '</p></div>';
+      '<p class="q-muted">' + t('还没学 ', 'Not started: ') + (q.all.length - seen) + t(' 张 · 熟记 ', ' cards · mature: ') + mature + t('（间隔 ≥ 21 天）', ' (interval ≥ 21 days)') + '</p></div>';
     h += '<details class="q-sec q-settings"><summary>' + t('设置：卡片类型（认卡 / 填空卡）、每天新卡', 'Settings: card types (recognition / fill-in), new cards per day') + '</summary>' +
       '<fieldset class="q-kinds"><legend>' + t('卡片类型', 'Card types') + '</legend>' +
       '<label><input type="checkbox" data-act="c-kind" data-k="r"' + (k.r ? ' checked' : '') + '> <b>' + t('认卡', 'Recognition') + '</b> <span class="q-muted">' + t('看语法点，想含义和用法', 'see the pattern, recall what it means and how it’s used') + '</span></label>' +
       '<label><input type="checkbox" data-act="c-kind" data-k="c"' + (k.c ? ' checked' : '') + '> <b>' + t('填空卡', 'Fill-in') + '</b> <span class="q-muted">' + t('看例句和翻译，想挖掉的语法部分（学过再开）', 'see a sentence and its translation, recall the missing grammar (best after recognition)') + '</span></label></fieldset>' +
       '<label>' + t('每天新卡', 'New cards per day') + ' <select data-act="c-new">' +
       [5, 10, 15, 20, 30].map(function (n) { return '<option' + (n === newLimit() ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label>' +
-      '<p class="q-muted">' + t('进度和练习题记录存在一起，可以在练习页导出备份。', 'Progress is stored with your practice record; export it from the practice page.') + '</p></details>';
+      '<p class="q-muted">' + t('进度和练习题记录存在一起，可以在练习页导出备份。', 'Progress is stored with your practice record; export it from the practice page.') + '</p></details>' +
+      '<p class="q-mycards">' + t('这里是本级别的全部语法。自己收藏的和做错的，在', 'Every grammar point of this level is here. The ones you saved or missed are in ') + '<a href="' + LESSON_BASE + 'my-grammar/">' + t('我的语法卡', 'My grammar cards') + '</a>' + t('。', '.') + '</p>';
     app.innerHTML = h;
   }
   // A fill-in hint: the translation without the "→ usage" note that would give it away.

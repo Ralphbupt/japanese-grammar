@@ -112,7 +112,7 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
 /* While a set runs the page is the question (aileen, 2026-12-18): no breadcrumb, title, description or link row above it,
    no comment box below. The set a first visit starts by itself (body.quiz-fq) keeps the title as one small line.
    On wide screens the floating buttons at the top right keep their row to themselves. */
-body.quiz-busy #content > .breadcrumb, body.quiz-busy #content > .sk-tabs, body.quiz-busy .quiz-head > p, body.quiz-busy #discuss, body.quiz-busy #quiz-feedback { display: none; }
+body.quiz-busy #content > .breadcrumb, body.quiz-busy #content > .sk-tabs, body.quiz-busy #content > .gh, body.quiz-busy .gh-more, body.quiz-busy .quiz-head > p, body.quiz-busy #discuss, body.quiz-busy #quiz-feedback { display: none; }
 body.quiz-busy:not(.quiz-fq) .quiz-head { display: none; }
 body.quiz-busy.quiz-fq .quiz-head h1 { margin: 0; font-size: 1rem; font-weight: 600; line-height: 1.5; color: var(--text-muted); }
 @media (min-width: 769px) { body.quiz-busy:not(.quiz-fq) #quiz-app { margin-top: 2.6rem; } }
@@ -335,6 +335,9 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 
 /* Flashcards */
 .q-cardstats { display: flex; justify-content: center; gap: 2.5rem; margin-bottom: 1rem; }
+.q-cardbar { height: 6px; max-width: 26rem; margin: 0 auto 1.1rem; border-radius: 3px; background: var(--ui-soft); overflow: hidden; }
+.q-cardbar i { display: block; height: 100%; background: var(--ui); }
+.q-mycards { margin: .2rem 0 0; font-size: .9rem; color: var(--text-muted); }
 .q-cardstats span { display: grid; justify-items: center; color: var(--text-muted); font-size: .9em; }
 .q-cardstats b { font-size: 2rem; color: var(--text); font-variant-numeric: tabular-nums; }
 .q-done { text-align: center; font-weight: 600; }

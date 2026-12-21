@@ -20,7 +20,7 @@ module.exports = [
   ] },
   { id: "points", zh: "语法考点", en: "Grammar on the test", levels: [
     ["jlpt-{l}-key-grammar", "最常考的语法", "Most tested"],
-    ["jlpt-{l}-past-exam-grammar", "历年真题考点", "All past-test points"],
+    ["jlpt-{l}-past-exam-grammar", "历年考点", "All past-test points"],
   ] },
   { id: "compare", side: true, zh: "易混语法", en: "Easily confused", pages: [
     ["wa-vs-ga", "は 和 が", "は vs が", "主题还是主语", "Topic or subject"],

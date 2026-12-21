@@ -31,10 +31,10 @@ const extHint = (where, zh, base) => !EXT_STORE_URL ? "" : `<p class="ext-hint" 
   : `<span>Want this on other Japanese sites too?</span><a href="${base}extension/">Get the free jpnotes browser extension</a>`}<button type="button" class="ext-hint-x" aria-label="${zh ? "不再显示" : "Don't show again"}">×</button></p>`;
 const EXT_STORE_URL = "https://chromewebstore.google.com/detail/jpnotes-%E2%80%94-jlpt-hover-dict/bipgehdjloafaemgjnnlfakijddkbicd";
 // The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
+// 语法 has a header of its own: grammarHead().
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows: nav-config.js.
 const SB_KINDS = [
   { href: "{l}-vocabulary/", zh: "词汇", en: "Vocabulary", pages: [["{l}-vocabulary/", "练习题", "Questions"], ["{l}-words/", "单词表", "Word list"], ["{l}-vocabulary-list/", "真题高频词", "Tested words"], ["{l}-kanji/", "汉字表", "Kanji", ["N5", "N4"]]] },
-  { href: "{L}/", zh: "语法", en: "Grammar", pages: [["{L}/", "课程", "Lessons"], ["{l}-grammar/", "练习题", "Questions"], ["{l}-cards/", "卡片", "Flashcards"], ["{l}-grammar-audio/", "听读", "Audio"], ["jlpt-{l}-past-exam-grammar/", "真题考点", "Seen in past tests"]] },
   { href: "{l}-listening/", zh: "听力", en: "Listening", pages: [["{l}-listening/", "练习题", "Questions"], ["{l}-news-audio/", "新闻", "News"]] },
   { href: "{l}-reading/", zh: "阅读", en: "Reading", pages: [["{l}-reading/", "练习题", "Questions"], ["{l}-news/", "新闻", "News"]] },
 ];
@@ -94,6 +94,39 @@ function skillTabs(id, lang, html) {
   if (at < 0) throw new Error(`skillTabs: no breadcrumb on ${id}`);
   html = html.slice(0, at + 6) + "\n  " + tabs + html.slice(at + 6);
   return html.replace(/<p class="(?:quiz-nav|ov-quiz)">.*?<\/p>/s, (row) => pages.reduce((r, m) => r.replace(new RegExp(`<a [^>]*href="${base}${m[0]}/"[^>]*>.*?</a>\\s*`, "s"), ""), row));
+}
+// The one header of 语法学习 (aileen, 2026-12-22): breadcrumb, module title with the way to the questions, tabs —
+// the same on its four pages at every level (NAV.grammarTabs; a level gets the tabs whose page is built). The
+// page's own H1 stays below it as the title of its content; its row of links to other pages moves to the end.
+// The questions' own page (/n5-grammar/) has no tabs, only a link back to the lessons.
+function grammarHead(id, lang, html) {
+  const en = lang.code === "en", base = SITE_PATH + lang.dir;
+  const q = id.match(/^n([1-5])-grammar$/);
+  if (q) return html.replace(/(<header class="quiz-head"><h1>.*?<\/h1><p>.*?<\/p>)/s, (m) => `${m}<p class="gh-back"><a data-nav="learn_link" href="${base}N${q[1]}/">${en ? `Learn N${q[1]} grammar` : "前往语法学习"} →</a></p>`);
+  const L = "N" + ((id.match(/^(?:jlpt-)?n([1-5])-/) || id.match(/^N([1-5])$/) || [])[1] || "");
+  const tabs = L.length === 2 ? NAV.grammarTabs.map((t) => ({ ...t, id: sbFill(t.href, L).slice(0, -1) })) : [], cur = tabs.find((t) => t.id === id);
+  if (!cur) return html;
+  const has = (x) => /-grammar-audio$/.test(x) ? fs.existsSync(path.join(__dirname, "questions", "grammar-audio", `${L.toLowerCase()}.json`)) : /^jlpt-/.test(x) ? fs.existsSync(path.join(__dirname, "grammar", "guides", `${x}.md`)) : true;
+  const mod = en ? `${L} grammar` : `${L} 语法学习`, over = `${base}${L}/`;
+  const head = `<nav class="breadcrumb" aria-label="breadcrumb">
+    <a href="${SITE_PATH}${lang.dir}">${en ? "Home" : "首页"}</a><span class="sep">/</span><span>${en ? "Learn" : "系统学习"}</span><span class="sep">/</span>${id === L ? `<span>${mod}</span>` : `<a href="${over}">${mod}</a>`}<span class="sep">/</span><span class="breadcrumb-current">${en ? cur.en : cur.zh}</span>
+  </nav>
+  <div class="gh"><p class="gh-t">${mod}</p><a class="gh-q" data-nav="drill_link" href="${base}${L.toLowerCase()}-grammar/#home">${en ? "Grammar questions" : "语法专项练习"} →</a></div>
+  <nav class="sk-tabs gh-tabs" aria-label="${mod}">${tabs.filter((t) => has(t.id)).map((t) => `<a data-nav="tab" href="${base}${t.id}/"${t === cur ? ' aria-current="page"' : ""}>${en ? t.en : t.zh}</a>`).join("")}</nav>`;
+  const a = html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")), b = html.indexOf("</nav>", a);
+  if (a < 0) throw new Error(`grammarHead: no breadcrumb on ${id}`);
+  html = html.slice(0, a) + head + html.slice(b + 6);
+  html = html.replace('<main id="content"', '<main id="content" class="gram"');
+  // previous / next led to its neighbours among the guides
+  html = html.replace(/\s*<nav class="prev-next[^>]*>.*?<\/nav>/gs, "");
+  let row = "";
+  html = html.replace(/\s*<p class="(?:quiz-nav|ov-quiz)">(.*?)<\/p>/s, (m, x) => { row = x; return ""; });
+  if (row) {
+    row = tabs.concat({ id: `${L.toLowerCase()}-grammar` }).reduce((r, t) => r.replace(new RegExp(`<a [^>]*href="${base}${t.id}/"[^>]*>.*?</a>\\s*`, "s"), ""), row);
+    const m = html.indexOf("<main"), at = Math.min(...['<div class="jp-nt', '<p class="q-by"', '<div id="quiz-feedback"', '<footer class="site-footer"'].map((x) => html.indexOf(x, m)).filter((x) => x > 0));
+    html = html.slice(0, at) + `<nav class="gh-more" aria-label="${en ? `More for ${L}` : `${L} 其他内容`}"><p class="quiz-nav">${row}</p></nav>\n  ` + html.slice(at);
+  }
+  return html;
 }
 const groupName = (label, lang) => (GROUP_NAMES[label] ? GROUP_NAMES[label][lang] : label);
 // The guides by purpose (guide-groups.js): page id → { g: group, zh, en, n: place in the order }.
@@ -1086,7 +1119,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
   document.addEventListener('click', function(e) {
-    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href]');
+    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .gh a[href], .gh-back a[href]');
     if (!a) return;
     var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
@@ -2092,7 +2125,7 @@ function writeLangPage(id, lang, html) {
       ? html.replace(/<meta charset="[^"]*">/i, (m) => `${m}\n${meta}`)
       : html.replace(/<head>/i, `<head>\n${meta}`);
   }
-  html = speakDev(id, lang, skillTabs(id, lang, html));
+  html = speakDev(id, lang, grammarHead(id, lang, skillTabs(id, lang, html)));
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
   let out = ldGraph(iconize(html));
   if (id === "jlpt-test-tips") out = out.replace(/<\/body>/i, () => `<script>${fs.readFileSync(path.join(__dirname, "site", "tips-level.js"), "utf-8")}</script>\n</body>`);
@@ -9674,6 +9707,37 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .sk-tabs + .prev-next-top { display: none; }
 .sk-tabs a[aria-current] { background: var(--ui); color: var(--ui-on); }
 @media (max-width: 768px) { .sk-tabs { width: auto; } .sk-tabs a { flex: 1 0 auto; text-align: center; padding: .5rem .55rem; font-size: .95rem; } }
+/* 语法学习: one header, one column on its four pages (grammarHead()). */
+body #content.gram { --col: 1000px; padding-left: max(1.5rem, var(--sal)); padding-right: max(1.5rem, var(--sar)); padding-top: 2rem; box-sizing: border-box; width: 100%; }
+@media (min-width: 1500px) { body #content.gram { --col: 1120px; } }
+html:has(#content.gram) { scrollbar-gutter: stable; }
+#content.gram > .breadcrumb { margin: 0 0 .9rem; font-size: .85rem; line-height: 1.6; }
+.gh { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; margin: 0 0 .5rem; }
+#content .gh-t { margin: 0; font-size: 1.55rem; font-weight: 700; line-height: 1.4; color: var(--heading, var(--text)); }
+.gh-q { flex: none; padding: .3rem 0; font-size: .95rem; font-weight: 600; color: var(--ui); text-decoration: none; white-space: nowrap; }
+.gh-q:hover, .gh-back a:hover { text-decoration: underline; }
+.sk-tabs.gh-tabs { width: auto; gap: 1.8rem; margin: 0 0 1.6rem; padding: 0; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: none; }
+.sk-tabs.gh-tabs a { flex: none; padding: .55rem .1rem; border-radius: 0; border-bottom: 2px solid transparent; font-size: 1rem; font-weight: 500; color: var(--text-muted); }
+.sk-tabs.gh-tabs a:hover { background: none; color: var(--ui); }
+.sk-tabs.gh-tabs a[aria-current] { background: none; color: var(--ui); font-weight: 700; border-bottom-color: var(--ui); }
+.sk-tabs.gh-tabs a:focus-visible { outline: 2px solid var(--ui); outline-offset: -2px; }
+#content.gram h1 { font-size: 1.3rem; line-height: 1.5; margin: 0 0 .5rem; padding: 0; border: 0; }
+.quiz-head .gh-back { margin-top: .5rem; font-size: .92rem; }
+.gh-back a { color: var(--ui); text-decoration: none; }
+.gh-more { margin: 2.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--border); }
+.gh-more .quiz-nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin: 0; font-size: .85rem; line-height: 1.8; }
+.gh-more .quiz-nav a { color: var(--text-muted); text-decoration: none; }
+.gh-more .quiz-nav a:hover { color: var(--ui); text-decoration: underline; }
+@media (max-width: 768px) {
+  body #content.gram { padding: calc(var(--mbar-h) + .5rem + var(--sat)) max(1rem, var(--sar)) calc(4rem + var(--sab)) max(1rem, var(--sal)); }
+  #content .gh-t { font-size: 1.3rem; }
+  .gh-q { font-size: .88rem; }
+  .gh { flex-wrap: wrap; gap: 0 1rem; }
+  .sk-tabs.gh-tabs { gap: .95rem; }
+  #content.gram .overview-table { display: block; overflow-x: auto; }
+  #content.gram .ga-groups { flex-wrap: wrap; }
+  .sk-tabs.gh-tabs a { flex: none; padding: .6rem .05rem; font-size: .95rem; }
+}
 .quiz-link a, .ov-quiz a { display: inline-block; padding: .35em .95em; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); text-decoration: none; font-size: .92em; }
 .quiz-link a:hover, .ov-quiz a:hover { background: var(--ui); color: var(--ui-on); }
 .ov-quiz { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 1.2rem; }
