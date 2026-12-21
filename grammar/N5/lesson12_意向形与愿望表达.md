@@ -210,7 +210,7 @@ Volitional form + と思う = express a plan or intention
 
 ## 3. 〜予定だ（预定/安排）||3. 〜予定だ (Schedule/Arrangement)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词辞书形 + 予定だ

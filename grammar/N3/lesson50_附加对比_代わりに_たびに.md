@@ -41,7 +41,7 @@ This group covers substitution, incidental actions, comparison, information sour
 
 ## 1. 〜代わりに（代替~/作为交换~）||1. 〜代わりに (Instead of / In exchange for)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -87,7 +87,7 @@ Two meanings: ① Substituting for someone or something. ② In exchange / as a 
 
 ## 2. 〜ついでに（顺便~）||2. 〜ついでに (While you're at it / On the way)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -129,7 +129,7 @@ While doing one thing, taking the opportunity to do another. The main action com
 
 ## 3. 〜に比べて（与~相比）||3. 〜に比べて (Compared to)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词 + に比べて / に比べ
 :::
@@ -165,7 +165,7 @@ Comparing two things. "Compared to..."
 
 ## 4. 〜によると（据~说/根据~）||4. 〜によると (According to)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词 + によると / によれば（后面常搭配「〜そうだ / 〜とのことだ / 〜らしい」）
 :::
@@ -215,7 +215,7 @@ Citing a source of information. "According to..."
 
 ## 5. 〜たびに（每次~都~）||5. 〜たびに (Every time / Whenever)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -257,7 +257,7 @@ Every time something happens, another thing consistently follows. "Every time...
 
 ## 6. 〜て初めて（做了~才第一次~）||6. 〜て初めて (Only after doing ~ did I first ~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 动词て形 + 初めて
 :::
@@ -293,15 +293,15 @@ Only after doing something did one realize or experience something for the first
 
 ## 7. 〜に代わって / 〜に代わり（代替~）||7. 〜に代わって / 〜に代わり (In place of~ / Instead of~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-名詞 + に代わって / に代わり
+名词 + に代わって / に代わり
 :::
 :::en
 Noun + に代わって / に代わり
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 :::zh
 "代替A做某事""取代A"。比「代わりに」更正式，更强调"作为替代者"的角色。
 :::

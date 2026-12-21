@@ -35,14 +35,14 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 
 ## 1. 〜げ（看起来……的样子）||1. 〜げ (Looking… / Seeming…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- い形容詞（去い）+ げ（だ/な/に）
-- な形容詞語幹 + げ（だ/な/に）
-- 動詞ます形（去ます）+ たげ（だ/な/に）（= たそう的文学形式）
+- い形容词（去い）+ げ（だ/な/に）
+- な形容词词干 + げ（だ/な/に）
+- 动词ます形（去ます）+ たげ（だ/な/に）（= たそう的文学形式）
 
 ※ 常见搭配：悲しげ、寂しげ、嬉しげ、不安げ、自信ありげ、言いたげ
-※ 修饰名词时：げな + 名詞；修饰动词时：げに + 動詞
+※ 修饰名词时：げな + 名词；修饰动词时：げに + 动词
 :::
 :::en
 - i-adjective (drop い) + げ (da/na/ni)
@@ -107,9 +107,9 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 
 ## 2. 〜抜く（做到底 / ……完）||2. 〜抜く (Do thoroughly / See through to the end)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ 抜く
+- 动词ます形（去ます）+ 抜く
 
 ※ 「抜く」本身是"抽出"的意思，作补助动词时表示"做到底"。
 :::
@@ -175,16 +175,16 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 
 ## 3. 〜次第だ / 次第で（取决于…… / 缘由是……）||3. 〜次第だ / 次第で (Depends on… / The reason is…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 **A. 取决于：**
-- 名詞 + 次第だ / 次第で（は）
+- 名词 + 次第だ / 次第で（は）
 
 **B. 缘由/经过：**
-- 動詞普通形（た形が多い）+ 次第だ / 次第です
+- 动词普通形（た形が多い）+ 次第だ / 次第です
 - ～という次第だ
 
-※ 注意和「動詞ます形＋次第」（一……就……）区别开来。
+※ 注意和「动词ます形＋次第」（一……就……）区别开来。
 :::
 :::en
 **A. Depends on:**
@@ -227,8 +227,8 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 :::zh
 | 表达 | 含义 | 区别 |
 |------|------|------|
-| 次第だ（名詞＋） | 取决于 | 结果随条件变化 |
-| 次第です（動詞＋） | 缘由是/因此 | 解释经过，正式 |
+| 次第だ（名词＋） | 取决于 | 结果随条件变化 |
+| 次第です（动词＋） | 缘由是/因此 | 解释经过，正式 |
 | ます形＋次第 | 一……就…… | 表示之后立刻做（Lesson 48） |
 | によって | 根据/因为 | 更通用的"根据" |
 
@@ -251,13 +251,13 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 
 ## 4. 〜きり（自从……就一直…… / 只有……）||4. 〜きり (Since… / Only…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 **A. 自从……就一直（没有）：**
-- 動詞た形 + きり + 否定文
+- 动词た形 + きり + 否定文
 
 **B. 只有：**
-- 名詞/数量詞 + きり（二人きり、一度きり；これっきり・それっきり）
+- 名词/数量词 + きり（二人きり、一度きり；これっきり・それっきり）
 
 ※ 也写作「っきり」，口语中更常见。
 :::
@@ -327,12 +327,12 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 
 ## 5. 〜ぶりに（时隔……）||5. 〜ぶりに (For the first time in…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 - 期間 + ぶりに（10年ぶりに、半年ぶりに；久しぶりに）
 
-※ 修饰名词时：ぶりの + 名詞
-※ 「話しぶり」「仕事ぶり」这种 名詞/動詞ます形 + ぶり 是"……的样子"，是另一个意思。
+※ 修饰名词时：ぶりの + 名词
+※ 「話しぶり」「仕事ぶり」这种 名词/动词ます形 + ぶり 是"……的样子"，是另一个意思。
 :::
 :::en
 - Time period + ぶりに (10年ぶりに, 半年ぶりに; 久しぶりに)
@@ -369,13 +369,13 @@ This lesson brings together 6 grammar points that appear very frequently on the 
 
 ## 6. 〜につき（因为…… / 每……）||6. 〜につき (Due to… / Per…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 **A. 因为/关于（附带说明）：**
-- 名詞 + につき
+- 名词 + につき
 
 **B. 每/per：**
-- 数量詞 + につき
+- 数量词 + につき
 
 ※ A 多用于告示、通知等书面场景。
 :::

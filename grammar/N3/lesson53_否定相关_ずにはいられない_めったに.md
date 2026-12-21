@@ -43,11 +43,11 @@ This lesson focuses on N3 grammar related to "negation." 「ないことはな�
 
 ## 1. 〜ないことはない（不是不能……/ 也不是不……）||1. 〜ないことはない (It's not that… can't / Not impossible)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ない形 + ことはない
-- い形容詞（〜くない）+ ことはない
-- な形容詞 + でない + ことはない
+- 动词ない形 + ことはない
+- い形容词（〜くない）+ ことはない
+- な形容词 + でない + ことはない
 :::
 :::en
 - Verb nai-form + ことはない
@@ -103,9 +103,9 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 
 ## 2. 〜ずにはいられない（忍不住……）||2. 〜ずにはいられない (Can't help but… / Can't resist…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ない形（去ない）+ ずにはいられない
+- 动词ない形（去ない）+ ずにはいられない
 - 「する」→「せずにはいられない」
 
 ※ 注意：也可以说「ないではいられない」，两者同义。
@@ -171,9 +171,9 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 
 ## 3. 〜そうもない / 〜そうにない（看起来不会……）||3. 〜そうもない / 〜そうにない (Unlikely to… / Doesn't look like…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ そうもない / そうにない
+- 动词ます形（去ます）+ そうもない / そうにない
 
 ※ 「そうもない」比「そうにない」语气更强（更加不可能）。
 :::
@@ -235,12 +235,12 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 
 ## 4. 決して〜ない（绝对不……）||4. 決して〜ない (Never… / Absolutely not…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 決して + 動詞ない形
-- 決して + い形容詞くない
-- 決して + な形容詞ではない
-- 決して + 名詞ではない
+- 決して + 动词ない形
+- 決して + い形容词くない
+- 決して + な形容词ではない
+- 決して + 名词ではない
 
 ※ 必须和否定形式搭配使用。
 :::
@@ -303,11 +303,11 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 
 ## 5. 別に〜ない（并不特别……）||5. 別に〜ない (Not particularly… / Not really…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 別に + 動詞ない形
-- 別に + い形容詞くない
-- 別に + な形容詞ではない / じゃない
+- 別に + 动词ない形
+- 別に + い形容词くない
+- 別に + な形容词ではない / じゃない
 
 ※ 口语中经常省略后面的否定部分：「別に。」= 没什么。
 :::
@@ -347,10 +347,10 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 
 ## 6. めったに〜ない（很少……/ 难得……）||6. めったに〜ない (Rarely… / Seldom…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- めったに + 動詞ない形
-- 名詞 + は + めったに + ない（＝很少有……、难得）
+- めったに + 动词ない形
+- 名词 + は + めったに + ない（＝很少有……、难得）
 
 ※ 汉字写作「滅多に」，但一般用假名。
 :::
@@ -413,10 +413,10 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 
 ## 7. 少しも〜ない / ちっとも〜ない（一点也不……）||7. 少しも〜ない / ちっとも〜ない (Not… at all / Not in the least)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 少しも／ちっとも + 動詞ない形
-- 少しも／ちっとも + い形容詞〜くない、な形容詞〜ではない
+- 少しも／ちっとも + 动词ない形
+- 少しも／ちっとも + い形容词〜くない、な形容词〜ではない
 
 ※「少しも」口语书面都可；「ちっとも」只用于口语，常带不满或意外的语气。
 :::
@@ -481,9 +481,9 @@ Double negative → "It's not that I can't…" or "not impossible" — expresses
 
 ## 8. なかなか〜ない（怎么也不…… / 迟迟不……）||8. なかなか〜ない (Just won't… / Not easily…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- なかなか + 動詞ない形（常用可能形的否定：なかなか眠れない）
+- なかなか + 动词ない形（常用可能形的否定：なかなか眠れない）
 
 ※ 后面是肯定时意思不同：「なかなかおいしい」＝相当好吃、挺不错。
 :::
@@ -541,9 +541,9 @@ Something hoped for or tried **is hard to achieve or keeps not happening**: "jus
 
 ## 9. どうしても〜ない（无论如何也不…… / 怎么都……不了）||9. どうしても〜ない (Can't… no matter what / Just can't…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- どうしても + 動詞ない形（多为可能形否定：どうしても思い出せない）
+- どうしても + 动词ない形（多为可能形否定：どうしても思い出せない）
 - どうしても + 〜たい／〜なければならない：无论如何都要……（肯定用法）
 :::
 :::en

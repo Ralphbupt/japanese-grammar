@@ -195,7 +195,7 @@ Objects marked with を in the plain sentence typically shift to が in the pote
 
 ## 2. 受身形（被动态）||2. Passive Form
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 "被……做"，表示主语是动作的承受者。

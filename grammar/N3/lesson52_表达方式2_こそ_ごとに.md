@@ -33,7 +33,7 @@ This group covers pretending, emphasis, emotional evaluation, and intervals/freq
 
 ## 1. 〜ふりをする（假装~）||1. 〜ふりをする (To pretend to ~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -95,7 +95,7 @@ Pretending to be something one is not. "Pretending to..." / "Acting as if..."
 
 ## 2. 〜こそ（正是~/才是~　强调）||2. 〜こそ (It is precisely ~ / ~ is what really ~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词 / 副词 / て形 / ば形 + こそ
 :::
@@ -133,7 +133,7 @@ Emphasizes a specific word, indicating "it is precisely this" or "this is what m
 
 ## 3. 〜ことに（令人~的是）||3. 〜ことに (To one's ~ / It is ~ that)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -177,7 +177,7 @@ Expresses the speaker's emotion or evaluation at the beginning of a sentence, fo
 
 ## 4. 〜ごとに（每~每次/每隔）||4. 〜ごとに (Every ~ / Each ~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -237,12 +237,12 @@ Two meanings: ① Each time something happens. ② At regular intervals.
 
 ## 5. 〜かのようだ / 〜かのように（仿佛……似的）||5. 〜かのようだ / 〜かのように (As if~ / As though~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + かのようだ / かのように
-- い形容詞普通形 + かのようだ / かのように
-- な形容詞である + かのようだ / かのように
-- 名詞である + かのようだ / かのように
+- 动词普通形 + かのようだ / かのように
+- い形容词普通形 + かのようだ / かのように
+- な形容词である + かのようだ / かのように
+- 名词である + かのようだ / かのように
 
 ※ 常与「まるで」搭配使用。
 :::
@@ -255,7 +255,7 @@ Two meanings: ① Each time something happens. ② At regular intervals.
 ※ Often used together with 「まるで」.
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 :::zh
 "仿佛……似的""好像……一样"，用于比喻或虚拟的描写。比「みたいだ」更文学化、更戏剧性。
 :::

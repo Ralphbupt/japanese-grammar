@@ -577,11 +577,11 @@ Verb masu-stem + 出す / 始める / 続ける
 
 ## 6. 〜さ（形容词→名词化：-ness）||6. 〜さ (Adjective → Noun: -ness)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
-- い形容詞：い → さ（高い → 高**さ** = 高度、深い → 深**さ** = 深度）
-- な形容詞：語幹 + さ（便利 → 便利**さ** = 便利性、大切 → 大切**さ** = 重要性）
+- い形容词：い → さ（高い → 高**さ** = 高度、深い → 深**さ** = 深度）
+- な形容词：词干 + さ（便利 → 便利**さ** = 便利性、大切 → 大切**さ** = 重要性）
 :::
 
 :::en
@@ -589,7 +589,7 @@ Verb masu-stem + 出す / 始める / 続ける
 - な-adjective: stem + さ (便利 → 便利**さ** = convenience, 大切 → 大切**さ** = importance)
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 把形容词变成名词，表示"……的程度"。变成名词后可以做主语、宾语，接助词が/を/は/の等。
@@ -625,7 +625,7 @@ Turns an adjective into a noun meaning "the degree of ~." As a noun, it can serv
 
 ## 7. 〜のに（用途——用来……/在……方面）||7. 〜のに (Purpose of Use — For Doing …)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词辞书形 + のに + 使う／便利だ／いい／役に立つ／必要だ／（时间・钱）かかる
@@ -637,7 +637,7 @@ Turns an adjective into a noun meaning "the degree of ~." As a noun, it can serv
 - With a noun, just use 「に」: 料理**に**使う, 旅行**に**便利だ
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 说明东西**用在什么上**，或者做某件事**需要多少时间、钱、东西**。后面总是「使う」「便利」「いい」「役に立つ」「必要」「かかる」这一类说用途、评价、所需的词。

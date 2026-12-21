@@ -49,7 +49,7 @@ A full cheatsheet of all ~70 N5 grammar points. Print it for your desk or use it
 - [ ] て形 — 连接形（五段动词音便规则） // て形 — connective form (sound-change rules for godan verbs)
 - [ ] ない形 — 否定形 // ない形 — negative form
 - [ ] た形 — 过去形 // た形 — past form
-- [ ] 辞書形 — 原形 // 辞書形 — dictionary form
+- [ ] 辞书形 — 原形 // 辞書形 — dictionary form
 - [ ] 可能形 — 表示能力（〜られる/〜える） // 可能形 — potential form, ability (〜られる/〜える)
 - [ ] 意向形 — 意志/提议（〜よう/〜おう） // 意向形 — volitional form, intention / "let's" (〜よう/〜おう)
 

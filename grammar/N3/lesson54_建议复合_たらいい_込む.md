@@ -36,12 +36,12 @@ This lesson covers various "suggestion/advice" expressions and two high-frequenc
 
 ## 1. 〜たらいい / 〜といい（做~就好了）||1. 〜たらいい / 〜といい (It would be good if… / You should…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞た形 | + らいい |
-| 動詞辞書形 | + といい |
+| 动词た形 | + らいい |
+| 动词辞书形 | + といい |
 :::
 :::en
 | Conjugation | Form |
@@ -98,12 +98,12 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 
 ## 2. 〜ばいい（做~就好了 假定条件）||2. 〜ばいい (All you have to do is… / You should just…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞ば形 | + いい |
-| い形容詞（→ければ） | + いい |
+| 动词ば形 | + いい |
+| い形容词（→ければ） | + いい |
 :::
 :::en
 | Conjugation | Form |
@@ -140,12 +140,12 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 
 ## 3. 〜ばよかった（要是~就好了 后悔）||3. 〜ばよかった (I wish I had… / I should have…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞ば形 | + よかった |
-| 動詞なければ | + よかった（否定：要是没做~就好了） |
+| 动词ば形 | + よかった |
+| 动词なければ | + よかった（否定：要是没做~就好了） |
 :::
 :::en
 | Conjugation | Form |
@@ -202,11 +202,11 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 
 ## 4. 〜てごらん（试试看~ 轻松命令）||4. 〜てごらん (Try doing… / Go ahead and…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞て形 | + ごらん / ごらんなさい |
+| 动词て形 | + ごらん / ごらんなさい |
 :::
 :::en
 | Conjugation | Form |
@@ -242,11 +242,11 @@ Offers gentle advice or expresses a wish: "It would be good if…" / "You should
 
 ## 5. 〜込む（深入~/进入~）||5. 〜込む (Into / Deeply into…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞ます形（去掉ます） | + 込む |
+| 动词ます形（去掉ます） | + 込む |
 :::
 :::en
 | Conjugation | Form |
@@ -284,11 +284,11 @@ A compound verb suffix with two core meanings: ① physically "entering inside" 
 
 ## 6. 〜合う（互相~）||6. 〜合う (Do… together / Mutually…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞ます形（去掉ます） | + 合う |
+| 动词ます形（去掉ます） | + 合う |
 :::
 :::en
 | Conjugation | Form |
@@ -344,9 +344,9 @@ A compound verb suffix with two core meanings: ① physically "entering inside" 
 
 ## 7. 〜てみると / 〜てみたら（试着……一看，发现……）||7. 〜てみると / 〜てみたら (When I tried…, I found… / On…ing)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞て形 + みると／みたら + 发现的事实（多为过去形）
+- 动词て形 + みると／みたら + 发现的事实（多为过去形）
 :::
 :::en
 - Verb te-form + みると／みたら + what one found (usually past tense)
@@ -402,9 +402,9 @@ After actually doing something, one **finds out** how things are — often not w
 
 ## 8. 〜直す（重新……/ 再……一遍）||8. 〜直す (Redo / Do… over again)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去掉ます）+ 直す（按五段动词变化：直して、直した）
+- 动词ます形（去掉ます）+ 直す（按五段动词变化：直して、直した）
 - 名词形：〜直し（やり直し、書き直し）
 :::
 :::en

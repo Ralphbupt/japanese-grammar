@@ -43,12 +43,12 @@ This lesson continues with concession grammar. These four expressions are more l
 
 ## 1. 〜にしても（即使……也/就算……也）||1. 〜にしても (Even if / Even so…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + にしても
-- い形容詞 + にしても
-- な形容詞 + （である）+ にしても
-- 名詞 + （である）+ にしても
+- 动词普通形 + にしても
+- い形容词 + にしても
+- な形容词 + （である）+ にしても
+- 名词 + （である）+ にしても
 :::
 :::en
 - Verb (plain form) + にしても
@@ -103,12 +103,12 @@ This lesson continues with concession grammar. These four expressions are more l
 
 ## 2. 〜ものの（虽然……但是……）||2. 〜ものの (Although / …but…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + ものの
-- い形容詞 + ものの
-- な形容詞 + な / である + ものの
-- 名詞 + である + ものの
+- 动词普通形 + ものの
+- い形容词 + ものの
+- な形容词 + な / である + ものの
+- 名词 + である + ものの
 :::
 :::en
 - Verb (plain form) + ものの
@@ -163,12 +163,12 @@ This lesson continues with concession grammar. These four expressions are more l
 
 ## 3. 〜とはいえ（虽说……但……）||3. 〜とはいえ (Having said that / Although…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + とはいえ
-- い形容詞 + とはいえ
-- な形容詞 + だ / である + とはいえ
-- 名詞 + （だ / である）+ とはいえ
+- 动词普通形 + とはいえ
+- い形容词 + とはいえ
+- な形容词 + だ / である + とはいえ
+- 名词 + （だ / である）+ とはいえ
 :::
 :::en
 - Verb (plain form) + とはいえ
@@ -223,12 +223,12 @@ This lesson continues with concession grammar. These four expressions are more l
 
 ## 4. 〜どころか（哪里是……简直是/不但不……反而）||4. 〜どころか (Far from… / Not only not… but actually…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + どころか
-- い形容詞 + どころか
-- な形容詞語幹 / 語幹 + な + どころか
-- 名詞 + どころか
+- 动词普通形 + どころか
+- い形容词 + どころか
+- な形容词词干 / 词干 + な + どころか
+- 名词 + どころか
 :::
 :::en
 - Verb (plain form) + どころか

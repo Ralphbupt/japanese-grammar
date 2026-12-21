@@ -36,14 +36,14 @@ This group expresses "not only A but also B" or "A and B simultaneously." From s
 
 ## 1. 〜上に（而且~/加之~）||1. 〜上に (Moreover~ / In addition to~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 词类 | 接续 | 例 |
 |------|------|-----|
-| 動詞普通形 | + 上に | 道に迷った**上に** |
-| い形容詞 | + 上に | 安い**上に** |
-| な形容詞 + な/である | + 上に | 静か**な上に** |
-| 名詞 + である | + 上に | 学生**である上に** |
+| 动词普通形 | + 上に | 道に迷った**上に** |
+| い形容词 | + 上に | 安い**上に** |
+| な形容词 + な/である | + 上に | 静か**な上に** |
+| 名词 + である | + 上に | 学生**である上に** |
 :::
 :::en
 | Word type | Conjugation | Example |
@@ -104,14 +104,14 @@ This group expresses "not only A but also B" or "A and B simultaneously." From s
 
 ## 2. 〜だけでなく〜も（不仅~还~）||2. 〜だけでなく〜も (Not only~ but also~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 词类 | 接续 |
 |------|------|
-| 動詞普通形 | + だけでなく |
-| い形容詞 | + だけでなく |
-| な形容詞 + な/である | + だけでなく |
-| 名詞 | + だけでなく |
+| 动词普通形 | + だけでなく |
+| い形容词 | + だけでなく |
+| な形容词 + な/である | + だけでなく |
+| 名词 | + だけでなく |
 :::
 :::en
 | Word type | Conjugation |
@@ -150,9 +150,9 @@ This group expresses "not only A but also B" or "A and B simultaneously." From s
 
 ## 3. 〜はもちろん（~自不必说）||3. 〜はもちろん (~goes without saying)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-名詞 + はもちろん（、〜も）
+名词 + はもちろん（、〜も）
 :::
 :::en
 Noun + はもちろん (, 〜も)
@@ -186,9 +186,9 @@ Noun + はもちろん (, 〜も)
 
 ## 4. 〜をはじめ（以~为首）||4. 〜をはじめ (Starting with~ / Including~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-名詞 + をはじめ（として）
+名词 + をはじめ（として）
 :::
 :::en
 Noun + をはじめ(として)
@@ -222,12 +222,12 @@ Noun + をはじめ(として)
 
 ## 5. 〜とともに（和~一起/随着~）||5. 〜とともに (Together with~ / Along with~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 含义 | 接续 |
 |------|------|
-| 和〜一起 | 名詞 + とともに |
-| 随着〜 | 動詞辞書形/名詞 + とともに |
+| 和〜一起 | 名词 + とともに |
+| 随着〜 | 动词辞书形/名词 + とともに |
 :::
 :::en
 | Meaning | Conjugation |
@@ -266,11 +266,11 @@ Noun + をはじめ(として)
 
 ## 6. 〜に伴い / 〜に伴って（伴随着~）||6. 〜に伴い / 〜に伴って (Accompanying~ / As~ happens)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞辞書形 / 名詞 + に伴い / に伴って
+动词辞书形 / 名词 + に伴い / に伴って
 
-修饰名词时：〜に伴う + 名詞
+修饰名词时：〜に伴う + 名词
 :::
 :::en
 Verb dictionary form / Noun + に伴い / に伴って
@@ -332,10 +332,10 @@ Before a noun: 〜に伴う + Noun
 
 ## 7. 〜のほかに（除了……之外，还……）||7. 〜のほかに (Besides… / In addition to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + のほかに
-- 動詞辞書形 + ほかに
+- 名词 + のほかに
+- 动词辞书形 + ほかに
 - 〜のほかに〜ない／〜ほか（に）〜ない：除了……没有别的
 
 ※ 也写作「〜の外に」「〜の他に」，一般用假名「ほか」。
@@ -400,11 +400,11 @@ Before a noun: 〜に伴う + Noun
 
 ## 8. 〜とか〜とか（……啦……啦 / ……什么的）||8. 〜とか〜とか (…and… and so on / Things like…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + とか + 名詞 + とか
-- 動詞辞書形 + とか + 動詞辞書形 + とか
-- い形容詞 + とか、な形容詞・名詞（+だ）+ とか（多用于引用别人的话）
+- 名词 + とか + 名词 + とか
+- 动词辞书形 + とか + 动词辞书形 + とか
+- い形容词 + とか、な形容词・名词（+だ）+ とか（多用于引用别人的话）
 - 也可以只用一个：「〜とか」
 
 ※ 句尾「〜とか（言っていた）」表示不太确定的传闻："听说……什么的"。

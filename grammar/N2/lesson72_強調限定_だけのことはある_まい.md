@@ -34,12 +34,12 @@ This lesson covers N2 grammar for "emphatic evaluation" and "negative conjecture
 
 ## 1. 〜だけのことはある（不愧……/ 值得……）||1. 〜だけのことはある (Lives up to… / Worth…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + だけのことはある
-- い形容詞普通形 + だけのことはある
-- な形容詞語幹 + な + だけのことはある
-- 名詞 + だけのことはある
+- 动词普通形 + だけのことはある
+- い形容词普通形 + だけのことはある
+- な形容词词干 + な + だけのことはある
+- 名词 + だけのことはある
 
 ※ 也可以说「だけあって」「だけあり」作为中顿形式。
 :::
@@ -106,9 +106,9 @@ This lesson covers N2 grammar for "emphatic evaluation" and "negative conjecture
 
 ## 2. 〜だけは（至少……）||2. 〜だけは (At least…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + だけは + 同一動詞（后面多为た形）
+- 动词辞书形 + だけは + 同一动词（后面多为た形）
 
 ※ 常见搭配：「やるだけはやった」「聞くだけは聞いた」
 :::
@@ -146,12 +146,12 @@ This lesson covers N2 grammar for "emphatic evaluation" and "negative conjecture
 
 ## 3. 〜だけまし（至少还算好 / 比……强）||3. 〜だけまし (At least it's better than… / Could be worse)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + だけまし（だ）
-- い形容詞普通形 + だけまし（だ）
-- な形容詞語幹 + な + だけまし（だ）
-- 名詞 + （な/である）+ だけまし（だ）
+- 动词普通形 + だけまし（だ）
+- い形容词普通形 + だけまし（だ）
+- な形容词词干 + な + だけまし（だ）
+- 名词 + （な/である）+ だけまし（だ）
 
 ※ 口语中也说「だけマシ」（用片假名强调）。
 :::
@@ -216,10 +216,10 @@ This lesson covers N2 grammar for "emphatic evaluation" and "negative conjecture
 
 ## 4. 〜まい（不会……/ 决不……）||4. 〜まい (Probably won't… / I will never…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 五段動詞辞書形 + まい
-- 一段動詞辞書形 / ます形 + まい
+- 五段动词辞书形 + まい
+- 一段动词辞书形 / ます形 + まい
 - する → するまい / すまい
 - くる → くるまい / こまい
 

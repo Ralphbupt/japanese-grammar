@@ -35,11 +35,11 @@ This lesson covers N2 grammar for "hypothetical conditions" and "advice." 「も
 
 ## 1. 〜ものなら（如果能……的话）||1. 〜ものなら (If one could… / If it were possible to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞可能形 + ものなら
-- 無意志動詞の辞書形 + ものなら（「治る」「叶う」这类本来就不由人控制的动词，没有可能形，直接用辞书形：「治るものなら」「叶うものなら」）
-- 動詞意志形 + ものなら（= ようものなら，见下一节）
+- 动词可能形 + ものなら
+- 无意志动词辞书形 + ものなら（「治る」「叶う」这类本来就不由人控制的动词，没有可能形，直接用辞书形：「治るものなら」「叶うものなら」）
+- 动词意志形 + ものなら（= ようものなら，见下一节）
 
 ※ 接可能形时表达"想做但做不到"的愿望。
 :::
@@ -109,13 +109,13 @@ Another use that often comes up on the test is a dare: 「やれるものなら�
 
 ## 2. 〜ようものなら（要是胆敢…… / 万一……）||2. 〜ようものなら (If one were to dare… / Should one…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞意志形 + ものなら
+- 动词意志形 + ものなら
 
 ※ 五段动词：行こう + ものなら  
 ※ 一段动词：食べよう + ものなら  
-※ サ変動詞：しよう + ものなら
+※ サ変动词：しよう + ものなら
 :::
 :::en
 - Verb volitional form + ものなら
@@ -177,10 +177,10 @@ Another use that often comes up on the test is a dare: 「やれるものなら�
 
 ## 3. 〜ことだ（应该…… / 最好……）||3. 〜ことだ (Should… / The thing to do is…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + ことだ（建议做）
-- 動詞ない形 + ことだ（建议不做）
+- 动词辞书形 + ことだ（建议做）
+- 动词ない形 + ことだ（建议不做）
 :::
 :::en
 - Verb dictionary form + ことだ (advice to do)
@@ -241,13 +241,13 @@ Another use that often comes up on the test is a dare: 「やれるものなら�
 
 ## 4. 〜に越したことはない（最好…… / 没有比……更好的）||4. 〜に越したことはない (It's best to… / Nothing beats…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + に越したことはない
-- 動詞ない形 + に越したことはない
-- い形容詞 + に越したことはない
-- な形容詞語幹 / な形容詞である + に越したことはない
-- 名詞 + に越したことはない
+- 动词辞书形 + に越したことはない
+- 动词ない形 + に越したことはない
+- い形容词 + に越したことはない
+- な形容词词干 / な形容词である + に越したことはない
+- 名词 + に越したことはない
 :::
 :::en
 - Verb dictionary form + に越したことはない
@@ -311,11 +311,11 @@ Another use that often comes up on the test is a dare: 「やれるものなら�
 
 ## 5. 〜ものがある（有一种……的感觉）||5. 〜ものがある (There is something~ / It has a quality of~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + ものがある
-- い形容詞普通形 + ものがある
-- な形容詞語幹 + な + ものがある
+- 动词普通形 + ものがある
+- い形容词普通形 + ものがある
+- な形容词词干 + な + ものがある
 :::
 :::en
 - Verb plain form + ものがある
@@ -351,12 +351,12 @@ Another use that often comes up on the test is a dare: 「やれるものなら�
 
 ## 6. 〜としたら／〜とすれば（假如……的话）||6. 〜としたら／〜とすれば (Supposing… / If it were the case that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + としたら／とすれば／とすると
-- い形容詞普通形 + としたら／とすれば／とすると
-- な形容詞語幹 + だ + としたら／とすれば／とすると
-- 名詞 + だ + としたら／とすれば／とすると
+- 动词普通形 + としたら／とすれば／とすると
+- い形容词普通形 + としたら／とすれば／とすると
+- な形容词词干 + だ + としたら／とすれば／とすると
+- 名词 + だ + としたら／とすれば／とすると
 
 ※ 名词和な形容词要加「だ」：「本当だとしたら」「学生だとすれば」「無理だとすると」。  
 ※ 前面常加「もし」「仮に」，强调这是假设：「もし〜としたら」「仮に〜とすれば」。  

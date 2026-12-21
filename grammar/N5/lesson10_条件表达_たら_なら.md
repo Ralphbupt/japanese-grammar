@@ -19,7 +19,7 @@
 
 ## 1. 〜たら（万能条件・完成后）||1. 〜たら (All-purpose conditional / after completion)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词た形 + ら：行った → 行ったら、食べた → 食べたら
@@ -128,18 +128,18 @@
 :::
 
 :::zh
-> たら 与 と・ば・なら 的逐项区别，统一放在本课 [第 3 节「四种条件対比总結」](#3._四种条件_対比总結)，学完 なら 之后一次看清。
+> たら 与 と・ば・なら 的逐项区别，统一放在本课 [第 3 节「四种条件对比总结」](#3._四种条件_对比总结)，学完 なら 之后一次看清。
 :::
 
 :::en
-> How たら differs from と, ば and なら point by point is collected in [§3 "Summary comparison of all four conditionals"](#3._四种条件_対比总結) below — read it once you've learned なら.
+> How たら differs from と, ば and なら point by point is collected in [§3 "Summary comparison of all four conditionals"](#3._四种条件_对比总结) below — read it once you've learned なら.
 :::
 
 ---
 
 ## 2. 〜なら（话题条件）||2. 〜なら (Topic-based condition)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 名词 + なら
@@ -243,7 +243,7 @@
 
 ---
 
-## 3. 四种条件 対比总結||3. Summary comparison of all four conditionals
+## 3. 四种条件 对比总结||3. Summary comparison of all four conditionals
 
 :::zh
 | | と | ば | たら | なら |

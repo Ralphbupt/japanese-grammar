@@ -56,7 +56,7 @@ Particles tell you what role each word plays: who acts, on what, where, and with
 
 ## 1. を（宾语助词）||1. を — Object Particle
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 を标记动作的**直接对象**（"把什么……"）；和移动动词搭配时标记**经过的场所**或**离开的场所**。原则：一个句子里通常只能出现一个を。
@@ -169,7 +169,7 @@ With verbs of leaving (出る, 卒業する, 降りる, etc.), を marks the pla
 
 ## 2. に（多功能助词）||2. に — Multi-function Particle (The Trickiest One!)
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 に有很多用法，但核心语感是"**指向某个点**"——时间的点、空间的点、对象的点。常见用法：存在的场所、具体时间点、目的地、动作对象、目的、变化的结果。
@@ -400,7 +400,7 @@ Frequency:    一週間に二回      (how often?)
 
 ## 3. で（手段・场所・原因）||3. で — Means / Venue / Cause Particle
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 核心语感是"**在某个范围/条件下进行动作**"——动作发生的场所、手段/工具、原因/理由、范围、数量或期限的限度。
@@ -598,7 +598,7 @@ A number of people, or words like 「みんな」, 「家族」, 「自分」, t
 
 ## 4. の（连接助词）||4. の — Linking Particle
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 核心功能是**连接两个名词**，表示所属、类别、材质、同位等关系；也可以**代替名词**避免重复（"……的那个"）。
@@ -697,7 +697,7 @@ Core function: **linking two nouns** to express possession, category, material, 
 
 ## 5. も（也・全否定・强调）||5. も — "Also" / Total Negation / Emphasis
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 も表示"**也**"（添加同类）；**疑问词 + も + 否定**＝全否定（什么都/谁都……不）；**数量 + も**＝强调"多/久"。
@@ -783,7 +783,7 @@ Core function: **linking two nouns** to express possession, category, material, 
 
 ## 6. から・まで（起点・终点）||6. から / まで — Starting Point / Endpoint
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 から表示**起点**（时间/空间/来源），まで表示**终点**；**から〜まで**＝"从……到……"；**までに**＝截止期限（在……之前完成）。注意区分まで（持续到）和までに（最迟在……之前）。
@@ -873,7 +873,7 @@ Note the distinction between まで and までに:
 
 ## 7. へ（方向助词）||7. へ — Direction Particle
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 和に类似，表示移动的方向。に强调**到达点**，へ强调**方向感**，日常几乎可以互换、用に更多。但「〜への」（名词修饰）只能用へ。
@@ -899,7 +899,7 @@ Similar to に, but emphasizes the direction of movement. に stresses **the arr
 
 ## 8. と（并列・引用・共同）||8. と — Together / Quotation / Listing
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 と表示"**和……一起**"（共同动作）、**全部列举**（A和B和C，就这些）、以及**引用**（说/想/听说……）。列举对比：と＝全部列举，や＝部分列举。
@@ -972,7 +972,7 @@ Similar to に, but emphasizes the direction of movement. に stresses **the arr
 
 ## 9. 语气助词（よ・ね・な・わ）||9. よ / ね / な / わ — Sentence-final Particles
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 句末语气助词传达说话人的态度：**よ**＝告知对方不知道的信息/提醒；**ね**＝寻求共鸣或确认；**よね**＝告知+确认；**な**＝自言自语/感叹（男性多用）；**わ**＝柔和的主张（带女性用语色彩；关西方言里男性也说降调的わ，那是另一种用法）。

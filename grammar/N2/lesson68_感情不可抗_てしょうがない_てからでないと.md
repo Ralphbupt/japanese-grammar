@@ -35,11 +35,11 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 
 ## 1. 〜てしょうがない / てしかたがない（……得没办法）||1. 〜てしょうがない / てしかたがない (So… that one can't help it)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞て形 + しょうがない / しかたがない
-- い形容詞（〜くて）+ しょうがない / しかたがない
-- な形容詞（〜で）+ しょうがない / しかたがない
+- 动词て形 + しょうがない / しかたがない
+- い形容词（〜くて）+ しょうがない / しかたがない
+- な形容词（〜で）+ しょうがない / しかたがない
 
 ※ 「しょうがない」和「しかたがない」意思完全相同，「しょうがない」更口语。
 :::
@@ -105,9 +105,9 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 
 ## 2. 〜てはいられない（不能继续……了）||2. 〜てはいられない (Can't keep…ing / Can't just sit and…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞て形 + はいられない（〜てはいられない）
+- 动词て形 + はいられない（〜てはいられない）
 - 口语缩约形：てはいられない → ちゃいられない / ちゃいらんない
 :::
 :::en
@@ -165,11 +165,11 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 
 ## 3. 〜ないことには（不……的话就不能……）||3. 〜ないことには (Unless… / If one doesn't… then…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ない形 + ことには
-- い形容詞（〜くない）+ ことには
-- な形容詞（〜でない）+ ことには
+- 动词ない形 + ことには
+- い形容词（〜くない）+ ことには
+- な形容词（〜でない）+ ことには
 :::
 :::en
 - Verb nai-form + ことには
@@ -229,9 +229,9 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 
 ## 4. 〜てからでないと（不先……就不能……）||4. 〜てからでないと (Unless… first / Not until… can…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞て形 + からでないと / からでなければ
+- 动词て形 + からでないと / からでなければ
 
 ※ 「てからでないと」和「てからでなければ」意思相同。
 :::
@@ -293,11 +293,11 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 
 ## 5. 〜がたい（难以……）||5. 〜がたい (Hard to… / Can hardly…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ がたい
+- 动词ます形（去ます）+ がたい
 
-※ 按い形容词变化：がたく、がたかった、がたい + 名詞（「忘れがたい思い出」）。  
+※ 按い形容词变化：がたく、がたかった、がたい + 名词（「忘れがたい思い出」）。  
 ※ 前面多是表示认知、感情、言语的动词：信じる、許す、理解する、想像する、忘れる、受け入れる、言う。
 :::
 :::en
@@ -361,10 +361,10 @@ This lesson covers N2 grammar for "uncontrollable emotions" and "necessary preco
 
 ## 6. 〜を込めて（满怀……／倾注……）||6. 〜を込めて (With… / Filled with…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + を込めて + 動詞
-- 名詞 + を込めた + 名詞
+- 名词 + を込めて + 动词
+- 名词 + を込めた + 名词
 
 ※ 前面是感情、心意类名词：心、愛、感謝（の気持ち）、願い、祈り、思い、怒り、皮肉。  
 ※ 「込める」是他动词（把……装进去）；对应的自动词是「こもる」：「心を込めた料理」＝「心のこもった料理」。

@@ -1583,9 +1583,10 @@ function gitLastMod(filePath) {
 // Full ISO timestamp of the last commit. The sitemap uses this rather than the
 // bare date so indexnow.mjs can tell a second edit on the same day apart from
 // no edit at all when it diffs the new sitemap against the deployed one.
+// Commits whose subject starts with [typo] don't count: a corrected character is no new version of a page.
 function gitLastModTime(filePath) {
   try {
-    return execSync(`git log -1 --format=%aI -- "${filePath}"`, { encoding: "utf-8" }).trim() || null;
+    return execSync(`git log -1 --format=%aI --invert-grep --grep="^\\[typo\\]" -- "${filePath}"`, { encoding: "utf-8" }).trim() || null;
   } catch { return null; }
 }
 

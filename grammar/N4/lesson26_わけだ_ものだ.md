@@ -22,7 +22,7 @@
 
 ## 1. 〜わけだ（难怪/当然/也就是说）||1. 〜わけだ (No wonder / Of course / In other words)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 简体 + わけだ
 - 动词／い形容词：简体 + わけだ（疲れた**わけだ**、暑い**わけだ**）
@@ -197,7 +197,7 @@ Due to social norms, morality, or obligations:
 
 ## 3. 〜ものだ（感慨/回忆/应该）||3. 〜ものだ (Exclamation / Nostalgia / "One should…")
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 简体 + ものだ
 :::

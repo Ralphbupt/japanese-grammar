@@ -67,7 +67,7 @@ Once you have the て form, adding a few fixed endings gives you a lot of everyd
 
 ## 1. 〜ている（进行/状态/习惯）||1. 〜ている (ongoing action / state / habit)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词て形 + いる（敬体：います）
@@ -205,7 +205,7 @@ Used with verbs that complete instantaneously (死ぬ, 結婚する, 知る, etc
 
 ## 2. 〜てください / 〜ないでください（请求）||2. 〜てください / 〜ないでください (Request)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 肯定请求：动词て形 + ください
@@ -216,7 +216,7 @@ Used with verbs that complete instantaneously (死ぬ, 結婚する, 知る, etc
 - Negative request: verb ない form + でください
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 - てください = "请你做……"，礼貌的请求。
@@ -288,7 +288,7 @@ Used with verbs that complete instantaneously (死ぬ, 結婚する, 知る, etc
 
 ## 3. 〜てもいい（许可）||3. 〜てもいい (Permission)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词て形 + もいいです
@@ -297,7 +297,7 @@ Used with verbs that complete instantaneously (死ぬ, 結婚する, 知る, etc
 Verb て form + もいいです
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 "可以做……"，表示许可。
@@ -361,7 +361,7 @@ Verb て form + もいいです
 
 ## 4. 〜てはいけない（禁止）||4. 〜てはいけない (Prohibition)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词て形 + はいけない（敬体：はいけません）
@@ -370,7 +370,7 @@ Verb て form + もいいです
 Verb て form + はいけない (polite: はいけません)
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 "不可以做……"、"禁止做……"
@@ -442,7 +442,7 @@ Verb て form + はいけない (polite: はいけません)
 
 ## 5. 〜てから（之后）||5. 〜てから (After doing)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词て形 + から
@@ -451,7 +451,7 @@ Verb て form + はいけない (polite: はいけません)
 Verb て form + から
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 "做完A之后，再做B"，强调先后顺序。

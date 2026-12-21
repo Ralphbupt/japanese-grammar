@@ -35,9 +35,9 @@ This lesson covers N2 grammar for written and formal expression. 「に沿って
 
 ## 1. 〜に沿って（沿着…… / 按照……）||1. 〜に沿って (Along… / In line with…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に沿って / に沿い / に沿った + 名詞 / に沿う + 名詞
+- 名词 + に沿って / に沿い / に沿った + 名词 / に沿う + 名词
 :::
 :::en
 - Noun + に沿って / に沿い / に沿った + Noun / に沿う + Noun
@@ -101,9 +101,9 @@ Both meanings convey "moving along a line or direction."
 
 ## 2. 〜を踏まえて（基于…… / 考虑到……）||2. 〜を踏まえて (Based on… / Taking into account…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + を踏まえて / を踏まえた + 名詞 / を踏まえ
+- 名词 + を踏まえて / を踏まえた + 名词 / を踏まえ
 :::
 :::en
 - Noun + を踏まえて / を踏まえた + Noun / を踏まえ
@@ -137,9 +137,9 @@ Both meanings convey "moving along a line or direction."
 
 ## 3. 〜を除いて（除了……以外）||3. 〜を除いて (Except for… / Excluding…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + を除いて / を除き / を除いた + 名詞
+- 名词 + を除いて / を除き / を除いた + 名词
 :::
 :::en
 - Noun + を除いて / を除き / を除いた + Noun
@@ -173,9 +173,9 @@ Both meanings convey "moving along a line or direction."
 
 ## 4. 〜に加えて（加上…… / 除了……还……）||4. 〜に加えて (In addition to… / On top of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に加えて / に加え
+- 名词 + に加えて / に加え
 :::
 :::en
 - Noun + に加えて / に加え
@@ -233,15 +233,15 @@ Both meanings convey "moving along a line or direction."
 
 ## 5. 〜上で（在……之后 / 在……方面）||5. 〜上で (After…ing / In terms of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 **意思①「在……之后」：**
-- 動詞た形 + 上で
-- 名詞 + の上で
+- 动词た形 + 上で
+- 名词 + の上で
 
 **意思②「在……方面/上」：**
-- 動詞辞書形 + 上で
-- 名詞 + の上で
+- 动词辞书形 + 上で
+- 名词 + の上で
 
 ※ 两个意思的接续不同，要注意区分。
 :::
@@ -259,8 +259,8 @@ Both meanings convey "moving along a line or direction."
 
 ### 含义||Meaning
 :::zh
-1. **在……之后**（動詞た形 + 上で）：先做A再做B。
-2. **在……方面/上**（動詞辞書形 + 上で）：在做某事时，关于某方面。
+1. **在……之后**（动词た形 + 上で）：先做A再做B。
+2. **在……方面/上**（动词辞书形 + 上で）：在做某事时，关于某方面。
 :::
 :::en
 1. **After…ing** (Verb ta-form + 上で): Do A first, then B.
@@ -287,8 +287,8 @@ Both meanings convey "moving along a line or direction."
 :::zh
 | 表达 | 含义 | 接续 |
 |------|------|------|
-| た上で | 在……之后 | 動詞た形 + 上で |
-| る上で | 在……方面 | 動詞辞書形 + 上で |
+| た上で | 在……之后 | 动词た形 + 上で |
+| る上で | 在……方面 | 动词辞书形 + 上で |
 | てから | ……之后 | 一般先后，不强调慎重 |
 | にあたって | 在……之际 | 正式场合，常用于开始前 |
 
@@ -311,10 +311,10 @@ Both meanings convey "moving along a line or direction."
 
 ## 6. 〜末に（经过……最终……）||6. 〜末に (After (much)… / At the end of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞た形 + 末（に）/ 末の + 名詞
-- 名詞 + の末（に）/ の末の + 名詞
+- 动词た形 + 末（に）/ 末の + 名词
+- 名词 + の末（に）/ の末の + 名词
 
 ※ 常与「散々」「長い間」「いろいろ」等词搭配，强调过程漫长或艰辛。
 :::
@@ -377,11 +377,11 @@ Both meanings convey "moving along a line or direction."
 
 ## 7. 〜に欠かせない（对……不可或缺）||7. 〜に欠かせない (Indispensable for…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に欠かせない（+ 名詞）
-- 名詞 + に（は）+ 名詞 + が欠かせない
-- 名詞 + にとって欠かせない
+- 名词 + に欠かせない（+ 名词）
+- 名词 + に（は）+ 名词 + が欠かせない
+- 名词 + にとって欠かせない
 
 ※ 「欠かせない」是「欠かす」（缺少）的可能形否定，字面是"缺不得"。  
 ※ 「に」表示"对于……（这件事、这个目的）"，不说「生活を欠かせない」。
@@ -449,9 +449,9 @@ Both meanings convey "moving along a line or direction."
 
 ## 8. 〜というように（像……这样（举例））||8. 〜というように (Like… / In such a way as…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 / 文（普通形）+ というように + 動詞・説明
+- 名词 / 文（普通形）+ というように + 动词・説明
 - A は〜、B は〜 + というように
 
 ※ 口语里常说「というふうに」，意思相同。

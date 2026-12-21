@@ -34,12 +34,12 @@ This lesson covers N2-level concessive and contradictory expressions. 「から�
 
 ## 1. 〜からといって（虽说……但不能因此……）||1. 〜からといって (Just because… doesn't mean…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + からといって
-- い形容詞普通形 + からといって
-- な形容詞だ → な形容詞だからといって
-- 名詞だ → 名詞だからといって
+- 动词普通形 + からといって
+- い形容词普通形 + からといって
+- な形容词だ → な形容词だからといって
+- 名词だ → 名词だからといって
 
 ※ 后半句多接否定形式或「とは限らない」「わけではない」等。
 :::
@@ -104,9 +104,9 @@ This lesson covers N2-level concessive and contradictory expressions. 「から�
 
 ## 2. 〜つつ（も）（虽然……却…… 书面）||2. 〜つつ（も） (Although… yet… [written])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ つつ（も）
+- 动词ます形（去ます）+ つつ（も）
 
 ※ 注意区分「つつある」（正在逐渐）和「つつ（も）」（虽然却）。
 ※ 不带「も」的「つつ」还有"一边……一边……"（同时进行）的意思，相当于书面的「ながら」：「景色を楽しみつつ歩く」（一边欣赏景色一边走）。
@@ -170,12 +170,12 @@ This lesson covers N2-level concessive and contradictory expressions. 「から�
 
 ## 3. 〜にしろ/にせよ（即使……也……）||3. 〜にしろ/にせよ (Even if… / Whether… or…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + にしろ/にせよ
-- い形容詞普通形 + にしろ/にせよ
-- な形容詞（である）+ にしろ/にせよ
-- 名詞（である）+ にしろ/にせよ
+- 动词普通形 + にしろ/にせよ
+- い形容词普通形 + にしろ/にせよ
+- な形容词（である）+ にしろ/にせよ
+- 名词（である）+ にしろ/にせよ
 
 ※ 也可用「AにしろBにしろ」表示"无论A还是B"。
 :::
@@ -244,9 +244,9 @@ More formal than 「ても」; often used in writing and formal situations. 「�
 
 ## 4. 〜たところで（就算……也没用）||4. 〜たところで (Even if one does… it's no use)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞た形 + ところで
+- 动词た形 + ところで
 
 ※ 后半句多接否定的结果：「無駄だ」「意味がない」「仕方がない」等。
 :::
@@ -306,10 +306,10 @@ More formal than 「ても」; often used in writing and formal situations. 「�
 
 ## 5. 〜どころではない（哪有心思…… / 哪谈得上……）||5. 〜どころではない (This is no time for… / Far from…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + どころではない
-- 名詞 + どころではない
+- 动词辞书形 + どころではない
+- 名词 + どころではない
 
 ※ 口语中也说「どころじゃない」。
 :::
@@ -370,12 +370,12 @@ More formal than 「ても」; often used in writing and formal situations. 「�
 
 ## 6. たとえ〜ても／たとえ〜でも（即使……也……）||6. たとえ〜ても／たとえ〜でも (Even if…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- たとえ + 動詞て形 + も（「反対されても」）
-- たとえ + い形容詞（〜くて）+ も（「安くても」）
-- たとえ + な形容詞語幹 + でも（「不便でも」）
-- たとえ + 名詞 + でも（「冗談でも」）
+- たとえ + 动词て形 + も（「反対されても」）
+- たとえ + い形容词（〜くて）+ も（「安くても」）
+- たとえ + な形容词词干 + でも（「不便でも」）
+- たとえ + 名词 + でも（「冗談でも」）
 - たとえ + 普通形 + としても（「失敗したとしても」，假设的意味更强）
 
 ※ 「たとえ」只是加强语气的副词，表示让步的是后面的「ても／でも／としても」，两者必须呼应。  

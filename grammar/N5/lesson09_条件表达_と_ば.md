@@ -48,7 +48,7 @@ This is **one of the biggest challenges** in N5-N4. All four conditional forms c
 
 ---
 
-## 総覧||Overview
+## 总览||Overview
 
 :::zh
 | 形式 | 接续 | 核心语感 |
@@ -72,7 +72,7 @@ This is **one of the biggest challenges** in N5-N4. All four conditional forms c
 
 ## 1. 〜と（自然/必然条件）||1. 〜と (Natural / inevitable condition)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词辞书形 + と
@@ -198,7 +198,7 @@ This is **one of the biggest challenges** in N5-N4. All four conditional forms c
 
 ## 2. 〜ば（假定条件）||2. 〜ば (Hypothetical condition)
 
-### 接続（假定形）||Conjugation (conditional form)
+### 接续（假定形）||Conjugation (conditional form)
 
 :::zh
 | 词类 | 规则 | 例子 |
@@ -310,7 +310,7 @@ This is **one of the biggest challenges** in N5-N4. All four conditional forms c
 
 ## 3. 〜たら（完成条件 / 万一）||3. 〜たら (Completion condition / what if)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词た形 + ら（简单粗暴！）

@@ -35,9 +35,9 @@ This group covers possibility and volition around actions: trying but failing, h
 
 ## 1. 〜ようとする（试图做~/正要做~）||1. 〜ようとする (Try to~ / Be about to~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞意志形 + とする
+动词意志形 + とする
 
 | 动词类型 | 意志形 | 接续 |
 |----------|--------|------|
@@ -109,9 +109,9 @@ Verb volitional form + とする
 
 ## 2. 〜ようがない / 〜ようもない（没办法~）||2. 〜ようがない / 〜ようもない (There's no way to~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞ます形（去ます） + ようがない / ようもない
+动词ます形（去ます） + ようがない / ようもない
 
 例：連絡し → 連絡し**ようがない**　　直し → 直し**ようがない**
 :::
@@ -171,9 +171,9 @@ E.g.: 連絡し → 連絡し**ようがない**　　直し → 直し**よう�
 
 ## 3. 〜ざるを得ない（不得不~）||3. 〜ざるを得ない (Cannot help but~ / Have no choice but to~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞ない形（去ない） + ざるを得ない
+动词ない形（去ない） + ざるを得ない
 
 | 动词 | ない形 | 接续 |
 |------|--------|------|
@@ -245,9 +245,9 @@ Verb nai-stem (remove ない) + ざるを得ない
 
 ## 4. 〜かねる（难以~/不便~）||4. 〜かねる (Find it difficult to~ / Cannot bring oneself to~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞ます形（去ます） + かねる
+动词ます形（去ます） + かねる
 
 例：賛成し → 賛成し**かねる**　　判断し → 判断し**かねる**
 :::
@@ -285,9 +285,9 @@ E.g.: 賛成し → 賛成し**かねる**　　判断し → 判断し**かね�
 
 ## 5. 〜かねない（有可能~负面）||5. 〜かねない (Might~ / Could possibly~ [negative outcome])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞ます形（去ます） + かねない
+动词ます形（去ます） + かねない
 
 例：なり → なり**かねない**　　起こし → 起こし**かねない**
 :::

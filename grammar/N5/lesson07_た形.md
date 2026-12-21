@@ -159,7 +159,7 @@ The plain past tense of verbs, meaning "did …" or "have done …".
 
 ## 2. 〜たことがある（经验）||2. 〜たことがある (Experience)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词た形 + ことがある
@@ -253,7 +253,7 @@ Verb た-form + ことがある
 
 ## 3. 〜たり〜たりする（列举动作）||3. 〜たり〜たりする (Listing actions)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词た形 + り …… 动词た形 + り + する
@@ -361,7 +361,7 @@ Verb た-form + り … verb た-form + り + する
 
 ## 4. 〜たばかり（刚刚做完）||4. 〜たばかり (Just finished doing)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词た形 + ばかり
@@ -371,7 +371,7 @@ Verb た-form + り … verb た-form + り + する
 Verb た-form + ばかり
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 "刚刚做完……"，强调时间上刚发生不久。

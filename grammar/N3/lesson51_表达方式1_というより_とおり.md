@@ -35,7 +35,7 @@ This group provides nuanced ways of expressing viewpoints: correcting a statemen
 
 ## 1. 〜というより（与其说~不如说~）||1. 〜というより (Rather than ~ / More ~ than ~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -81,7 +81,7 @@ Corrects the preceding statement to offer a more accurate expression. "Rather th
 
 ## 2. 〜といっても（虽说~但其实~）||2. 〜といっても (Even though I say ~ / Although ~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -143,7 +143,7 @@ Although A was stated, the actual situation isn't as extreme as one might imagin
 
 ## 3. 〜というと / 〜といえば（说到~/提到~）||3. 〜というと / 〜といえば (Speaking of / When you mention)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词 / 文 + というと / といえば
 :::
@@ -195,7 +195,7 @@ Upon hearing a topic, naturally associating related things. "Speaking of..." / "
 
 ## 4. 〜とおり（に）（按照~/正如~）||4. 〜とおり(に) (Just as / According to)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -259,11 +259,11 @@ The actual situation matches what was stated. "Just as..." / "According to..."
 
 ## 5. 〜という点で（在……这一点上）||5. 〜という点で (In that… / In terms of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + という点で（は）
-- 動詞・い形容詞普通形 + という点で（は）
-- な形容詞 + だ／である + という点で（は）
+- 名词 + という点で（は）
+- 动词・い形容词普通形 + という点で（は）
+- な形容词 + だ／である + という点で（は）
 - 也说「〜点で」「〜という点において」（书面）
 :::
 :::en

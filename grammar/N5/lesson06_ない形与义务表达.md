@@ -34,7 +34,7 @@ The ない form is the plain negative of a verb, and the base for saying "must" 
 
 ## 1. ない形（否定形）||1. ない Form (Negative Form)
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 动词的简体否定形，"不做……"。是很多语法的接续基础。
@@ -147,7 +147,7 @@ This is the only Group 1 verb with an irregular ない form (する→しない 
 
 ## 2. 〜なければならない / 〜なければいけない（必须）||2. 〜なければならない / 〜なければいけない (Must / Have to)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词ない形 → ない去い+ければならない
@@ -160,7 +160,7 @@ Verb ない form → remove い + ければならない
 In other words: verb (minus ない) + なけれ**ば**なら**ない**
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 "必须做……"、"不做不行"。
@@ -257,7 +257,7 @@ The two are almost identical in meaning; the difference is subtle:
 
 ## 3. 〜なくてもいい（不必）||3. 〜なくてもいい (Don't have to)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词ない形 → ない→なくて+もいい
@@ -266,7 +266,7 @@ The two are almost identical in meaning; the difference is subtle:
 Verb ない form → change ない to なくて + もいい
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 "不做也可以"、"不必做……"
@@ -358,7 +358,7 @@ Obligation  なければならない      なくてもいい
 
 ## 5. 〜ないで vs 〜なくて（ない形的两种て形）||5. 〜ないで vs 〜なくて (Two て forms of the ない form)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词ない形 + で → ないで

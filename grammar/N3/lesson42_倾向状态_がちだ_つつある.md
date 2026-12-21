@@ -35,13 +35,13 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 
 ## 1. 〜がちだ（容易……/ 动不动就……）||1. 〜がちだ (Tend to… / Prone to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ がち（だ/な/に）
-- 名詞 + がち（だ/な/に）
+- 动词ます形（去ます）+ がち（だ/な/に）
+- 名词 + がち（だ/な/に）
 
-※ 修饰名词时：がちな + 名詞  
-※ 修饰动词时：がちに + 動詞
+※ 修饰名词时：がちな + 名词  
+※ 修饰动词时：がちに + 动词
 :::
 :::en
 - Verb masu-stem + がち (da/na/ni)
@@ -103,13 +103,13 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 
 ## 2. 〜っぽい（像……的 / 容易……）||2. 〜っぽい (-ish / Easily… / Seems like…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ っぽい
-- い形容詞（去い）+ っぽい
-- 名詞 + っぽい
+- 动词ます形（去ます）+ っぽい
+- い形容词（去い）+ っぽい
+- 名词 + っぽい
 
-※ 活用和い形容詞相同：っぽくない / っぽかった
+※ 活用和い形容词相同：っぽくない / っぽかった
 :::
 :::en
 - Verb masu-stem + っぽい
@@ -175,12 +175,12 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 
 ## 3. 〜気味（有点…… / 略微……）||3. 〜気味 (Slightly… / A touch of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ 気味
-- 名詞 + 気味
+- 动词ます形（去ます）+ 気味
+- 名词 + 気味
 
-※ 修饰名词时：気味の + 名詞
+※ 修饰名词时：気味の + 名词
 :::
 :::en
 - Verb masu-stem + 気味
@@ -241,9 +241,9 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 
 ## 4. 〜つつある（正在逐渐……）||4. 〜つつある (Gradually… / In the process of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ つつある
+- 动词ます形（去ます）+ つつある
 :::
 :::en
 - Verb masu-stem + つつある
@@ -301,9 +301,9 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 
 ## 5. 〜一方だ（一直在……/ 越来越……）||5. 〜一方だ (Keep…ing / More and more…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + 一方だ
+- 动词辞书形 + 一方だ
 :::
 :::en
 - Verb dictionary form + 一方だ
@@ -359,11 +359,11 @@ This lesson covers grammar expressing "tendencies" and "states of change." 「�
 
 ## 6. 〜かけ（做到一半 / 快要……）||6. 〜かけ (Half-done / About to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ かけ（の/だ/る）
+- 动词ます形（去ます）+ かけ（の/だ/る）
 
-※ 「かけの」+ 名詞：読みかけの本  
+※ 「かけの」+ 名词：読みかけの本  
 ※ 「かける」作动词：死にかける = 差点死掉
 :::
 :::en

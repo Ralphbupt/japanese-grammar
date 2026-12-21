@@ -33,7 +33,7 @@
 
 ## 1. 〜ておく（事先做好/暂时放置）||1. 〜ておく (Do in advance / Leave as is)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 动词て形 + おく
 - 口语缩略：ておく → とく、ておいて → といて、ておこう → とこう
@@ -95,9 +95,9 @@ Verb て-form + おく
 
 ## 2. 〜てある（有意为之的结果状态）||2. 〜てある (Intentional resultant state)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-他動詞て形 + ある
+他动词て形 + ある
 - 主语用「が」标记：「Aが＋他动词て形＋ある」
 - 注意：只能接**他动词**（不能说 ❌ ドアが開いてある）
 :::
@@ -139,10 +139,10 @@ Transitive verb て-form + ある
 
 ---
 
-## 3. ている / てある / ておく / てしまう 四者対比||3. ている / てある / ておく / てしまう — the four compared
+## 3. ている / てある / ておく / てしまう 四者对比||3. ている / てある / ておく / てしまう — the four compared
 
 :::zh
-这四个都是「て形 + 補助動詞」，是 N4 最容易混的一组。ている 在 [Lesson 5 て形应用](/lesson05/) 学过，てしまう 在 [Lesson 23 ばかり・ところだ・てしまう](/lesson23/) 学过，这里一次分清。
+这四个都是「て形 + 补助动词」，是 N4 最容易混的一组。ている 在 [Lesson 5 て形应用](/lesson05/) 学过，てしまう 在 [Lesson 23 ばかり・ところだ・てしまう](/lesson23/) 学过，这里一次分清。
 
 | | ている | てある | ておく | てしまう |
 |---|---|---|---|---|
@@ -222,7 +222,7 @@ All four are "て-form + auxiliary verb", and they are the easiest group in N4 t
 
 ## 5. 〜て以来（自从……以来）||5. 〜て以来 (Ever since…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 动词て形 + 以来
 :::
@@ -314,7 +314,7 @@ Verb て-form + 以来
 
 ## 7. 〜たまま（保持着……的状态）||7. 〜たまま (Leaving Something As It Is / With … Still …)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词た形 + まま：つけた**まま**、開けた**まま**、座った**まま**

@@ -33,11 +33,11 @@ This lesson covers advanced N2-level cause/reason expressions. 「あまり」 i
 
 ## 1. 〜あまり（由于过度……）||1. 〜あまり (Due to excessive… / So much… that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形/た形 + あまり
-- な形容詞な/である + あまり
-- 名詞の + あまり
+- 动词辞书形/た形 + あまり
+- な形容词な/である + あまり
+- 名词の + あまり
 
 ※ 常见搭配：「心配のあまり」「嬉しさのあまり」「緊張するあまり」
 :::
@@ -99,12 +99,12 @@ This lesson covers advanced N2-level cause/reason expressions. 「あまり」 i
 
 ## 2. 〜ばこそ（正因为……才……）||2. 〜ばこそ (Precisely because…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ば形 + こそ
-- い形容詞ければ + こそ
-- な形容詞であれば + こそ
-- 名詞であれば + こそ
+- 动词ば形 + こそ
+- い形容词ければ + こそ
+- な形容词であれば + こそ
+- 名词であれば + こそ
 
 ※ 「こそ」是强调助词，和假定形「ば」组合使用。
 :::
@@ -167,12 +167,12 @@ This lesson covers advanced N2-level cause/reason expressions. 「あまり」 i
 
 ## 3. 〜だけに（正因为…… / 不愧是……）||3. 〜だけに (Precisely because… / As expected of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + だけに
-- い形容詞普通形 + だけに
-- な形容詞な/である + だけに
-- 名詞（である）+ だけに
+- 动词普通形 + だけに
+- い形容词普通形 + だけに
+- な形容词な/である + だけに
+- 名词（である）+ だけに
 
 ※ 句末的「だけのことはある」（不愧是）是另一个相关句型，见第4点辨析。
 :::
@@ -219,12 +219,12 @@ Can be used for both positive and negative situations.
 
 ## 4. 〜だけあって（不愧是…… / 正因为……）||4. 〜だけあって (As expected of… / True to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + だけあって
-- い形容詞普通形 + だけあって
-- な形容詞な/である + だけあって
-- 名詞（である）+ だけあって
+- 动词普通形 + だけあって
+- い形容词普通形 + だけあって
+- な形容词な/である + だけあって
+- 名词（である）+ だけあって
 :::
 :::en
 - Verb plain form + だけあって
@@ -283,12 +283,12 @@ Can be used for both positive and negative situations.
 
 ## 5. 〜ものだから（因为……所以…… 辩解）||5. 〜ものだから (Because… [excuse/justification])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + ものだから
-- い形容詞普通形 + ものだから
-- な形容詞な + ものだから
-- 名詞な + ものだから
+- 动词普通形 + ものだから
+- い形容词普通形 + ものだから
+- な形容词な + ものだから
+- 名词な + ものだから
 
 ※ 口语中常缩为「もんだから」「もので」。
 :::
@@ -355,12 +355,12 @@ Can be used for both positive and negative situations.
 
 ## 6. 〜ばかりに（就因为……导致坏结果）||6. 〜ばかりに (Just because~ [with negative result])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + ばかりに
-- い形容詞普通形 + ばかりに
-- な形容詞な/である + ばかりに
-- 名詞である + ばかりに
+- 动词普通形 + ばかりに
+- い形容词普通形 + ばかりに
+- な形容词な/である + ばかりに
+- 名词である + ばかりに
 :::
 :::en
 - Verb plain form + ばかりに
@@ -419,9 +419,9 @@ Can be used for both positive and negative situations.
 
 ## 7. 〜ことだから（因为是……所以（肯定）……）||7. 〜ことだから (Knowing what… is like, surely…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + の + ことだから
+- 名词 + の + ことだから
 
 ※ 前面多是人（彼、母、部長）或团体（あの会社、あの店），常加上修饰语说明其性格：「真面目な田中さんのことだから」。
 :::
@@ -469,7 +469,7 @@ Can be used for both positive and negative situations.
 > 「電車が遅れたものだから、遅刻してしまった」= 因为电车晚点了嘛，所以迟到了（辩解）  
 > 「期待していただけに、がっかりした」= 正因为很期待，所以更失望（相称的结果）
 
-**注意：**「ことだから」一般接「名詞＋の」，前面是人或团体；「ものだから」「だけに」前面接普通形。
+**注意：**「ことだから」一般接「名词＋の」，前面是人或团体；「ものだから」「だけに」前面接普通形。
 :::
 :::en
 | Expression | Meaning | Difference |

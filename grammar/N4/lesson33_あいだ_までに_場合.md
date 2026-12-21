@@ -36,11 +36,11 @@ This lesson covers expressions of time and situation — あいだ / あいだ�
 ### 接续||Conjugation
 
 :::zh
-- 動詞ている形 + あいだ（に）
-- 動詞辞書形 + あいだ（に）
-- い形容詞い + あいだ（に）
-- な形容詞な + あいだ（に）
-- 名詞の + あいだ（に）
+- 动词ている形 + あいだ（に）
+- 动词辞书形 + あいだ（に）
+- い形容词い + あいだ（に）
+- な形容词な + あいだ（に）
+- 名词の + あいだ（に）
 :::
 
 :::en
@@ -136,8 +136,8 @@ This lesson covers expressions of time and situation — あいだ / あいだ�
 ### 接续||Conjugation
 
 :::zh
-- 時間名詞 + までに
-- 動詞辞書形 + までに
+- 时间名词 + までに
+- 动词辞书形 + までに
 :::
 
 :::en
@@ -268,10 +268,10 @@ Expresses a **deadline** — "by (a certain time), something must be done." The 
 ### 接续||Conjugation
 
 :::zh
-- 動詞普通形 + 場合は
-- い形容詞い + 場合は
-- な形容詞な + 場合は
-- 名詞の + 場合は
+- 动词普通形 + 場合は
+- い形容词い + 場合は
+- な形容词な + 場合は
+- 名词の + 場合は
 :::
 
 :::en
@@ -334,7 +334,7 @@ Expresses a **deadline** — "by (a certain time), something must be done." The 
 ### 接续||Conjugation
 
 :::zh
-- 動詞た形 + らどう（ですか）
+- 动词た形 + らどう（ですか）
 :::
 
 :::en
@@ -396,8 +396,8 @@ Expresses a **deadline** — "by (a certain time), something must be done." The 
 ### 接续||Conjugation
 
 :::zh
-- 動詞て形 + よかった
-- 動詞なくて + よかった
+- 动词て形 + よかった
+- 动词なくて + よかった
 :::
 
 :::en
@@ -440,7 +440,7 @@ Expresses relief or satisfaction about a past action taken (or not taken). "I'm 
 ### 〜ばよかった（要是做了就好了……/早该……）||〜ばよかった (I Should Have… / I Wish I Had…)
 
 :::zh
-接续：動詞ば形 + よかった
+接续：动词ば形 + よかった
 
 表示对**过去没做的事**感到后悔。"要是当时做了就好了"。
 
@@ -486,8 +486,8 @@ Negative: 〜なければよかった = "I wish I hadn't done…" (regret doing 
 ### 接续||Conjugation
 
 :::zh
-- 動詞て形 + すみません
-- 動詞なくて + すみません
+- 动词て形 + すみません
+- 动词なくて + すみません
 :::
 
 :::en

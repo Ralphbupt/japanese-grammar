@@ -42,7 +42,7 @@ These grammar points are formal written expressions — essentially upgraded ver
 
 ## 1. 〜において / 〜における（在……方面/场合）||1. 〜において / 〜における (In / At / In terms of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词 + において + 谓语（修饰后面的句子，相当于「で」）/ 名词 + における + 名词（修饰名词，相当于「での」）
 :::
@@ -78,7 +78,7 @@ Noun + において + predicate (modifies the rest of the sentence, like 「で�
 
 ## 2. 〜に対して（对于……/与此相反）||2. 〜に対して (Toward / In contrast to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 - 表示对象（含义①）：名词 + に対して / に対する + 名词
 - 表示对比（含义②）：普通形 + **のに対して**（な形容词和名词用「な」：静か**な**のに対して、学生**な**のに対して）
@@ -102,7 +102,7 @@ Noun + において + predicate (modifies the rest of the sentence, like 「で�
 4. この質問**に対する**答えは簡単だ。(The answer to this question is simple.)
 :::
 
-### 含義②：与此相反（对比）||Meaning ②: In contrast
+### 含义②：与此相反（对比）||Meaning ②: In contrast
 :::zh
 5. 兄が理系な**のに対して**、弟は文系だ。（哥哥是理科，弟弟相反是文科。）
 6. 東京の人口が増えている**のに対して**、地方は減っている。（东京人口在增加，地方在减少。）

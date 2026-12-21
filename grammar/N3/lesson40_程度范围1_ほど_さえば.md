@@ -34,12 +34,12 @@ This lesson covers grammar expressing "degree" and "conditional extremes." 「�
 
 ## 1. 〜ほど（……的程度 / 到……的地步）||1. 〜ほど (To the extent of… / So much that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 / ない形 + ほど
-- い形容詞 + ほど
-- な形容詞 + な + ほど
-- 名詞 + ほど
+- 动词辞书形 / ない形 + ほど
+- い形容词 + ほど
+- な形容词 + な + ほど
+- 名词 + ほど
 :::
 :::en
 - Verb dictionary form / nai-form + ほど
@@ -96,12 +96,12 @@ Indicates degree — "to the extent that…" or "so much that…". Often used in
 
 ## 2. 〜くらい / 〜ぐらい（……左右 / ……的程度）||2. 〜くらい / 〜ぐらい (About / To the extent of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + くらい/ぐらい
-- い形容詞 + くらい/ぐらい
-- な形容詞 + な + くらい/ぐらい
-- 名詞 + くらい/ぐらい
+- 动词普通形 + くらい/ぐらい
+- い形容词 + くらい/ぐらい
+- な形容词 + な + くらい/ぐらい
+- 名词 + くらい/ぐらい
 - 数量词 + くらい/ぐらい（表示大约）
 :::
 :::en
@@ -164,11 +164,11 @@ Indicates degree — "to the extent that…" or "so much that…". Often used in
 
 ## 3. 〜ば〜ほど（越……越……）||3. 〜ば〜ほど (The more… the more…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ば形 + 動詞辞書形 + ほど
-- い形容詞：～ければ ～い + ほど
-- な形容詞：～なら ～な + ほど（书面也说 ～であれば ～である + ほど）
+- 动词ば形 + 动词辞书形 + ほど
+- い形容词：～ければ ～い + ほど
+- な形容词：～なら ～な + ほど（书面也说 ～であれば ～である + ほど）
 
 ※ 同一个词重复两次。
 :::
@@ -230,12 +230,12 @@ Indicates degree — "to the extent that…" or "so much that…". Often used in
 
 ## 4. 〜さえ〜ば（只要……就……）||4. 〜さえ〜ば (If only… / As long as…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ さえ + すれば
-- 名詞 + さえ + あれば / なければ
-- い形容詞（去い）+ くさえ + あれば
-- な形容詞 + で + さえ + あれば
+- 动词ます形（去ます）+ さえ + すれば
+- 名词 + さえ + あれば / なければ
+- い形容词（去い）+ くさえ + あれば
+- な形容词 + で + さえ + あれば
 :::
 :::en
 - Verb masu-stem + さえ + すれば

@@ -35,9 +35,9 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 
 ## 1. 〜たとたん（に）（刚一……就……）||1. 〜たとたん（に） (The moment… / Just as…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞た形 + とたん（に）
+- 动词た形 + とたん（に）
 
 ※ 前面只能接た形（过去式），不能接ない形或辞书形。
 :::
@@ -101,11 +101,11 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 
 ## 2. 〜次第（一……就立刻……）||2. 〜次第 (As soon as… / Upon…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ 次第
+- 动词ます形（去ます）+ 次第
 
-※ 这里的「次第」是"一……就……"的意思，和「名詞＋次第だ（取决于……）」「〜た次第です（事情的缘由）」不同。
+※ 这里的「次第」是"一……就……"的意思，和「名词＋次第だ（取决于……）」「〜た次第です（事情的缘由）」不同。
 :::
 :::en
 - Verb masu-stem + 次第
@@ -163,12 +163,12 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 
 ## 3. 〜うちに（趁……之际）||3. 〜うちに (While… / Before it's too late)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 / ている / ない形 + うちに
-- い形容詞 + うちに
-- な形容詞 + な + うちに
-- 名詞 + の + うちに
+- 动词辞书形 / ている / ない形 + うちに
+- い形容词 + うちに
+- な形容词 + な + うちに
+- 名词 + の + うちに
 :::
 :::en
 - Verb dictionary form / ている / ない-form + うちに
@@ -231,10 +231,10 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 
 ## 4. 〜最中に（正在……的时候）||4. 〜最中に (Right in the middle of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ている + 最中に
-- 名詞 + の + 最中に
+- 动词ている + 最中に
+- 名词 + の + 最中に
 
 ※ 读作「さいちゅう」，不是「さいなか」或「もなか」。
 :::
@@ -295,10 +295,10 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 
 ## 5. 〜際（に）（在……之际）||5. 〜際（に） (On the occasion of… / When…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 / た形 + 際（に/は）
-- 名詞 + の + 際（に/は）
+- 动词辞书形 / た形 + 際（に/は）
+- 名词 + の + 際（に/は）
 
 ※ 书面语、正式场合用语。口语中一般用「時に」代替。
 :::
@@ -359,9 +359,9 @@ This lesson covers N3 grammar related to "timing." 「たとたん（に）」 i
 
 ## 6. 〜か〜ないかのうちに（刚……就……）||6. 〜か〜ないかのうちに (No sooner had… than…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞辞書形 + か + 動詞ない形 + かのうちに
+动词辞书形 + か + 动词ない形 + かのうちに
 
 例：入る**か**入ら**ないかのうちに**、終わる**か**終わら**ないかのうちに**
 :::
@@ -371,7 +371,7 @@ Verb dictionary form + か + Verb nai-form + かのうちに
 E.g.: 入る**か**入ら**ないかのうちに**, 終わる**か**終わら**ないかのうちに**
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 :::zh
 "几乎同时发生——还没来得及判断A是否发生，B就已经发生了"。比「たとたんに」更强调瞬间性，速度更快。
 :::

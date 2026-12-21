@@ -77,7 +77,7 @@ This lesson covers a lot of ground and is spread over two days. All of these gra
 
 ## 1. 〜でしょう / 〜だろう（推测）||1. 〜でしょう / 〜だろう (Conjecture)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词/い形容词 简体 + でしょう
@@ -223,7 +223,7 @@ This lesson covers a lot of ground and is spread over two days. All of these gra
 
 ## 3. 〜そうだ ①（样态）— "看起来……"||3. 〜そうだ ① (Appearance) — "Looks like…"
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词ます形（去ます）+ そうだ
@@ -329,7 +329,7 @@ A judgment based on **visible appearance or immediate signs**: "looks like…", 
 
 ## 4. 〜そうだ ②（传闻）— "听说……"||4. 〜そうだ ② (Hearsay) — "I heard that…"
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词/い形容词/な形容词 **简体** + そうだ

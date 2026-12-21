@@ -19,7 +19,7 @@
 
 ## 1. 〜ようだ / 〜ように（推断）||1. 〜ようだ / 〜ように (Inference)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词简体 + ようだ
@@ -109,7 +109,7 @@
 
 ## 2. 〜みたいだ（口语推断）||2. 〜みたいだ (Casual Inference)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词/い形容词 简体 + みたいだ
@@ -237,7 +237,7 @@ Besides inference ("it seems…"), みたいだ also makes a **comparison**: "li
 
 ## 3. 〜らしい（似乎/听说/典型）||3. 〜らしい (Apparently / Hearsay / Typical)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词/い形容词 简体 + らしい
@@ -337,7 +337,7 @@ Noun + らしい = having the qualities expected of that noun:
 
 ## 4. 〜っぽい（口语 — "有点像/容易……"）||4. 〜っぽい (Colloquial — "Kind of like / tends to…")
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 名词 + っぽい

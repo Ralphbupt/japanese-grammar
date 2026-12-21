@@ -116,8 +116,8 @@ This lesson covers five common patterns built on the て-form (or adjectives): �
 ### 接续||Conjugation
 
 :::zh
-- **希望对方做**：（人に）動詞て形 + ほしい → 来**てほしい**
-- **希望对方不做**：（人に）動詞ないで + ほしい → 来**ないでほしい**
+- **希望对方做**：（人に）动词て形 + ほしい → 来**てほしい**
+- **希望对方不做**：（人に）动词ないで + ほしい → 来**ないでほしい**
 - 助词：希望的对象用「に」标记
 :::
 
@@ -263,7 +263,7 @@ This is a key N4 usage!
 6. 将来、AIはますます進化し**ていく**と思う。(I think AI will continue to evolve more and more in the future.)
 :::
 
-### 〜ていく vs 〜てくる 対比表||〜ていく vs 〜てくる Comparison Table
+### 〜ていく vs 〜てくる 对比表||〜ていく vs 〜てくる Comparison Table
 
 :::zh
 | | 〜ていく | 〜てくる |
@@ -333,7 +333,7 @@ Describes a **third person's** externally displayed feelings or desires. In Japa
 6. みんなが彼の成功を羨まし**がった**。(Everyone envied his success.)
 :::
 
-### 〜たい vs 〜たがる 対比||〜たい vs 〜たがる Comparison
+### 〜たい vs 〜たがる 对比||〜たい vs 〜たがる Comparison
 
 :::zh
 | | 〜たい | 〜たがる |
@@ -367,17 +367,17 @@ Describes a **third person's** externally displayed feelings or desires. In Japa
 
 ## 5. 〜てみる（试着做做看）||5. 〜てみる (Try doing~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
-動詞て形 + みる
+动词て形 + みる
 :::
 
 :::en
 Verb て-form + みる
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 "试着做做看"，表示做某事来看看结果如何。不是"努力尝试"，而是"体验性地做一下"。

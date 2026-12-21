@@ -35,12 +35,12 @@ This lesson covers N2 grammar related to "topics," "standpoints," and "condition
 
 ## 1. 〜にしても〜にしても（无论……还是……）||1. 〜にしても〜にしても (Whether… or…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + にしても + 名詞 + にしても
-- 動詞普通形 + にしても + 動詞普通形 + にしても
-- い形容詞 + にしても + い形容詞 + にしても
-- な形容詞語幹（である）+ にしても + な形容詞語幹（である）+ にしても
+- 名词 + にしても + 名词 + にしても
+- 动词普通形 + にしても + 动词普通形 + にしても
+- い形容词 + にしても + い形容词 + にしても
+- な形容词词干（である）+ にしても + な形容词词干（である）+ にしても
 :::
 :::en
 - Noun + にしても + Noun + にしても
@@ -99,10 +99,10 @@ This lesson covers N2 grammar related to "topics," "standpoints," and "condition
 
 ## 2. 〜はともかく（……暂且不论）||2. 〜はともかく (Setting aside… / Leaving… aside…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + はともかく（として）
-- 動詞普通形 + かどうかはともかく
+- 名词 + はともかく（として）
+- 动词普通形 + かどうかはともかく
 :::
 :::en
 - Noun + はともかく（として）
@@ -137,9 +137,9 @@ This lesson covers N2 grammar related to "topics," "standpoints," and "condition
 
 ## 3. 〜をめぐって（围绕……）||3. 〜をめぐって (Concerning… / Surrounding…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + をめぐって / をめぐる + 名詞
+- 名词 + をめぐって / をめぐる + 名词
 :::
 :::en
 - Noun + をめぐって / をめぐる + Noun
@@ -173,9 +173,9 @@ This lesson covers N2 grammar related to "topics," "standpoints," and "condition
 
 ## 4. 〜を問わず（不论……）||4. 〜を問わず (Regardless of… / Irrespective of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + を問わず
+- 名词 + を問わず
 - 常见搭配：性別を問わず、年齢を問わず、経験の有無を問わず、昼夜を問わず
 :::
 :::en
@@ -231,9 +231,9 @@ This lesson covers N2 grammar related to "topics," "standpoints," and "condition
 
 ## 5. 〜を中心に（以……为中心）||5. 〜を中心に (Centered on… / Mainly…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + を中心に（して）/ を中心として / を中心にした + 名詞
+- 名词 + を中心に（して）/ を中心として / を中心にした + 名词
 :::
 :::en
 - Noun + を中心に（して）/ を中心として / を中心にした + Noun
@@ -267,9 +267,9 @@ This lesson covers N2 grammar related to "topics," "standpoints," and "condition
 
 ## 6. 〜に応じて（根据…… / 按照……）||6. 〜に応じて (Depending on… / According to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に応じて / に応じた + 名詞
+- 名词 + に応じて / に応じた + 名词
 :::
 :::en
 - Noun + に応じて / に応じた + Noun
@@ -329,9 +329,9 @@ This lesson covers N2 grammar related to "topics," "standpoints," and "condition
 
 ## 7. 〜からすると／〜からすれば（从……来看 / 从……的立场来说）||7. 〜からすると／〜からすれば (Judging from… / From the standpoint of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + からすると / からすれば / からしたら
+- 名词 + からすると / からすれば / からしたら
 :::
 :::en
 - Noun + からすると / からすれば / からしたら
@@ -401,7 +401,7 @@ Two uses:
 
 ## 8. 〜にしたら／〜にすれば（对……来说 / 站在……的立场）||8. 〜にしたら／〜にすれば (For… / From …'s point of view)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 - 人・团体名词 + にしたら / にすれば / にしてみれば / にしてみたら
 :::
@@ -471,9 +471,9 @@ Two uses:
 
 ## 9. 〜のもとで／〜のもとに（在……之下）||9. 〜のもとで／〜のもとに (Under…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + のもとで / のもとに（也写作「の下で」「の下に」，「下」读「もと」）
+- 名词 + のもとで / のもとに（也写作「の下で」「の下に」，「下」读「もと」）
 :::
 :::en
 - Noun + のもとで / のもとに (also written 「の下で」「の下に」, with 「下」 read 「もと」)

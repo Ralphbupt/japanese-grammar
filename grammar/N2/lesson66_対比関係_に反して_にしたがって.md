@@ -35,9 +35,9 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 
 ## 1. 〜に反して（与……相反）||1. 〜に反して (Contrary to… / Against…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に反して / に反する + 名詞 / に反した + 名詞（如「みんなの予想に反して」）
+- 名词 + に反して / に反する + 名词 / に反した + 名词（如「みんなの予想に反して」）
 
 ※ 「に反して」用于连接后句，「に反する/に反した」用于修饰名词。
 :::
@@ -99,12 +99,12 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 
 ## 2. 〜一方（で）（一方面…… / 另一方面……）||2. 〜一方（で） (On the one hand… / While…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + 一方（で）
-- い形容詞 + 一方（で）
-- な形容詞 + な/である + 一方（で）
-- 名詞 + である + 一方（で）
+- 动词普通形 + 一方（で）
+- い形容词 + 一方（で）
+- な形容词 + な/である + 一方（で）
+- 名词 + である + 一方（で）
 
 ※ 注意区分「一方だ」（一直……）和「一方（で）」（另一方面）。
 :::
@@ -167,12 +167,12 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 
 ## 3. 〜反面（……的反面）||3. 〜反面 (On the flip side… / While… on the other hand…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + 反面
-- い形容詞 + 反面
-- な形容詞 + な/である + 反面
-- 名詞 + の/である + 反面
+- 动词普通形 + 反面
+- い形容词 + 反面
+- な形容词 + な/である + 反面
+- 名词 + の/である + 反面
 :::
 :::en
 - Verb plain form + 反面
@@ -231,10 +231,10 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 
 ## 4. 〜につれて（随着……）||4. 〜につれて (As… / Along with…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + につれて / につれ
-- 名詞 + につれて / につれ
+- 动词辞书形 + につれて / につれ
+- 名词 + につれて / につれ
 :::
 :::en
 - Verb dictionary form + につれて / につれ
@@ -291,10 +291,10 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 
 ## 5. 〜にしたがって（随着…… / 按照……）||5. 〜にしたがって (As… / According to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + にしたがって / にしたがい
-- 名詞 + にしたがって / にしたがい
+- 动词辞书形 + にしたがって / にしたがい
+- 名词 + にしたがって / にしたがい
 
 ※ 有两个意思，要根据上下文判断。
 :::
@@ -363,12 +363,12 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 
 ## 6. 〜かわりに（代替…… / 作为交换 / 虽然……但……）||6. 〜かわりに (Instead of… / In exchange for… / But in return…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + の + かわりに
-- 動詞普通形 + かわりに
-- い形容詞普通形 + かわりに
-- な形容詞 + な + かわりに
+- 名词 + の + かわりに
+- 动词普通形 + かわりに
+- い形容词普通形 + かわりに
+- な形容词 + な + かわりに
 
 ※ 也写作「代わりに」。基本用法见 N3 Lesson 50，本课重点是N2常考的第③种用法。  
 ※ 句首可以用「その代わり（に）」承接上文：「手伝うよ。その代わり、ランチおごってね。」
@@ -385,7 +385,7 @@ This lesson covers N2 grammar for expressing "contrast" and "correlated change."
 
 ### 含义||Meaning
 :::zh
-1. **代替**：不用A，改用B；由B代替A。（名詞の / 動詞辞書形 + かわりに）
+1. **代替**：不用A，改用B；由B代替A。（名词の / 动词辞书形 + かわりに）
 2. **作为交换**：做了A，相应地得到/付出B。
 3. **有得有失（虽然……但……）**：某事物有A这个优点（或缺点），与之相抵，也有B这个缺点（或优点）。前后一好一坏，像"交换"一样互相抵消。
 :::

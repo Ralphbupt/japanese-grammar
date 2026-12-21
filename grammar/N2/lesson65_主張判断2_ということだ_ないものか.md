@@ -33,7 +33,7 @@ This lesson continues with N2-level assertion and judgment expressions. 「と�
 
 ## 1. 〜ということだ（也就是说…… / 据说……）||1. 〜ということだ (That means… / I heard that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 - 普通形 + ということだ
 
@@ -151,9 +151,9 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 
 ## 2. 〜ないものか（能不能……呢 期望）||2. 〜ないものか (Isn't there some way to… / I wish…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ない形 + ものか/ものだろうか
+- 动词ない形 + ものか/ものだろうか
 
 ※ 「ないものだろうか」比「ないものか」更委婉。  
 ※ 也常用可能形的否定「〜れないものか」。
@@ -221,9 +221,9 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 
 ## 3. 〜としては/としても（作为……来说 / 即使作为……）||3. 〜としては/としても (As (for being)… / Even as…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + としては / としても
+- 名词 + としては / としても
 
 ※ 「としては」= 从某立场/身份来看的评价  
 ※ 「としても」= 即使从某立场来看也……
@@ -305,9 +305,9 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 
 ## 4. 〜というものだ／〜というものではない（这才叫…… / 并不是……就……）||4. 〜というものだ／〜というものではない (That's what… is / It doesn't follow that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 / 普通形 + というものだ
+- 名词 / 普通形 + というものだ
 - 普通形 + というものではない / というものでもない
 
 ※ 「というものではない」前面常用「〜ば（いい）」「〜たら」「〜さえ〜ば」：「高ければいいというものではない」。  
@@ -399,10 +399,10 @@ Relays information heard from others or the news. Equivalent to 「〜そうだ 
 
 ## 5. 〜とされている（被认为…… / 被定为……）||5. 〜とされている (Is considered… / Is said to be…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 - 普通形 + とされている / とされる
-- 名詞・な形容詞（だ）+ とされている
+- 名词・な形容词（だ）+ とされている
 
 ※ 「とされる」是「とする」（认为、定为）的被动形。名词和な形容词后的「だ」常省略：「有効とされている」「重要だとされている」都可以。  
 ※ 过去式「とされていた」常暗示"以前这么认为，现在看法变了"。

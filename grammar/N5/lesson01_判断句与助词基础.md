@@ -73,7 +73,7 @@ Every Japanese learner starts with です, but **は vs が** is the question th
 
 ## 1. 〜です / 〜ではありません（名词/な形容词判断句）||1. 〜です / 〜ではありません (Noun/な-adj Copula)
 
-### 接続||Conjugation
+### 接续||Conjugation
 - 名词 + です // Noun + です
 - な形容词 + です // な-adjective + です
 

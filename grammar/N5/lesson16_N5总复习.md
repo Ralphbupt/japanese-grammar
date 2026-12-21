@@ -80,7 +80,7 @@ The N5 review lesson. The first half covers five everyday patterns, most of them
 
 ## 2. 〜すぎる（过度）||2. 〜すぎる (Excess)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 动词ます形（去ます）+ すぎる
@@ -152,7 +152,7 @@ The N5 review lesson. The first half covers five everyday patterns, most of them
 
 ## 3. 〜やすい / 〜にくい（容易/难以）||3. 〜やすい / 〜にくい (Easy to / Hard to)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词ます形（去ます）+ やすい / にくい
@@ -222,7 +222,7 @@ Verb ます-stem + やすい / にくい
 
 ## 4. 〜ながら（同时）||4. 〜ながら (Simultaneous Actions)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词ます形（去ます）+ ながら
@@ -296,7 +296,7 @@ Verb ます-stem + ながら
 
 ## 5. 〜方（かた）（做法/方法）||5. 〜方（かた）(How to / Method)
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 动词ます形（去ます）+ 方（かた）

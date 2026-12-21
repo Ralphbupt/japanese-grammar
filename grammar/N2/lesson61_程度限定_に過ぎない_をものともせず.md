@@ -33,10 +33,10 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 
 ## 1. 〜に過ぎない（只不过是……）||1. 〜に過ぎない (Merely… / Nothing more than…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に過ぎない
-- 動詞普通形 + に過ぎない
+- 名词 + に過ぎない
+- 动词普通形 + に過ぎない
 
 ※ 表示谦逊或贬低时都可使用。
 :::
@@ -73,7 +73,7 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 
 ### 用法：〜でしかない||Usage: 〜でしかない
 :::zh
-- 名詞 + でしかない
+- 名词 + でしかない
 
 「でしかない」＝「で（だ的连用形）＋しか＋ない」，意思和「に過ぎない」相近："只不过是……""充其量是……"。但语气更重，强调"仅仅是这个，别无其他"，常带说话人的不满、无奈或批评。基本只接名词；动词句一般用「に過ぎない」。
 
@@ -123,10 +123,10 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 
 ## 2. 〜にほかならない（不外乎是…… / 正是……）||2. 〜にほかならない (None other than… / Precisely…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + にほかならない
-- 動詞普通形 + からにほかならない（表示原因）
+- 名词 + にほかならない
+- 动词普通形 + からにほかならない（表示原因）
 
 ※ 书面语，常用于论述文和正式场合。
 :::
@@ -165,10 +165,10 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 
 ## 3. 〜に限る（……最好了）||3. 〜に限る (Nothing beats… / The best thing is…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形/ない形 + に限る
-- 名詞 + に限る
+- 动词辞书形/ない形 + に限る
+- 名词 + に限る
 
 ※ 表示个人推荐或建议。
 :::
@@ -237,10 +237,10 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 
 ## 4. 〜もかまわず（不顾…… / 不在乎……）||4. 〜もかまわず (Regardless of… / Not caring about…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + もかまわず
-- 動詞辞書形/ている + のもかまわず
+- 名词 + もかまわず
+- 动词辞书形/ている + のもかまわず
 
 ※ 「も構わず」也写作「もかまわず」。
 :::
@@ -279,9 +279,9 @@ This lesson covers N2-level grammar for degree and limitation. 「に過ぎな�
 
 ## 5. 〜をものともせず（不畏…… / 不屈于……）||5. 〜をものともせず (Undaunted by… / Defying…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + をものともせず
+- 名词 + をものともせず
 
 ※ 非常书面化的表达，多用于报道和文学作品中。
 :::

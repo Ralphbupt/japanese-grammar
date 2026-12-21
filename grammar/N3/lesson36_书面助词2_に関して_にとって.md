@@ -35,7 +35,7 @@ This lesson continues with common N3 formal particles. These grammar points appe
 
 ## 1. 〜に関して / 〜に関する（关于……）||1. 〜に関して / 〜に関する (Regarding / Concerning…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词 + に関して（用在谓语前）/ に関する + 名词（修饰名词）
 :::
@@ -87,7 +87,7 @@ Noun + に関して (before a predicate) / に関する + Noun (modifying a noun
 
 ## 2. 〜にとって（对……来说）||2. 〜にとって (For / To someone…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词（人/立场）+ にとって（+は/も/の）
 :::
@@ -139,7 +139,7 @@ Noun (person/standpoint) + にとって (+は/も/の)
 
 ## 3. 〜に基づいて / 〜に基づく（基于……/根据……）||3. 〜に基づいて / 〜に基づく (Based on…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词 + に基づいて（修饰谓语）/ に基づく / に基づいた + 名词（修饰名词）
 :::
@@ -191,7 +191,7 @@ Noun + に基づいて (modifying the predicate) / に基づく / に基づい�
 
 ## 4. 〜にかけて（从……到……）||4. 〜にかけて (From… to / through…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词（起点）+ から + 名词（终点）+ にかけて
 :::
@@ -243,7 +243,7 @@ Noun (start) + から + Noun (end) + にかけて
 
 ## 5. 〜にわたって / 〜にわたる（跨越……/持续……）||5. 〜にわたって / 〜にわたる (Over / Spanning / Throughout…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词（期间/范围）+ にわたって（修饰谓语）/ にわたる / にわたった + 名词（修饰名词）
 :::

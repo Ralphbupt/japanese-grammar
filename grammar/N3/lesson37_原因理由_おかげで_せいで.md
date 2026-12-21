@@ -35,12 +35,12 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 
 ## 1. 〜おかげで（多亏了……）||1. 〜おかげで (Thanks to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + おかげで
-- い形容詞 + おかげで
-- な形容詞 + な + おかげで
-- 名詞 + の + おかげで
+- 动词普通形 + おかげで
+- い形容词 + おかげで
+- な形容词 + な + おかげで
+- 名词 + の + おかげで
 :::
 :::en
 - Verb (plain form) + おかげで
@@ -77,12 +77,12 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 
 ## 2. 〜せいで / 〜せいか（都怪……/也许是因为……）||2. 〜せいで / 〜せいか (Because of… [negative] / Perhaps because…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + せいで / せいか
-- い形容詞 + せいで / せいか
-- な形容詞 + な + せいで / せいか
-- 名詞 + の + せいで / せいか
+- 动词普通形 + せいで / せいか
+- い形容词 + せいで / せいか
+- な形容词 + な + せいで / せいか
+- 名词 + の + せいで / せいか
 :::
 :::en
 - Verb (plain form) + せいで / せいか
@@ -141,12 +141,12 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 
 ## 3. 〜ために（因为……）（原因用法）||3. 〜ために (Because / Due to…) (cause usage)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞た形 / 動詞普通形 + ために
-- い形容詞 + ために
-- な形容詞 + な + ために
-- 名詞 + の + ために
+- 动词た形 / 动词普通形 + ために
+- い形容词 + ために
+- な形容词 + な + ために
+- 名词 + の + ために
 :::
 :::en
 - Verb (ta-form / plain form) + ために
@@ -199,10 +199,10 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 
 ## 4. 〜以上（は）（既然……就……）||4. 〜以上（は） (Now that / Since…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + 以上（は）
-- 名詞 + である + 以上（は）
+- 动词普通形 + 以上（は）
+- 名词 + である + 以上（は）
 :::
 :::en
 - Verb (plain form) + 以上（は）
@@ -237,9 +237,9 @@ This lesson focuses on N3 grammar for expressing cause and reason. These express
 
 ## 5. 〜上は（既然……）||5. 〜上は (Now that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞た形 / 動詞普通形 + 上は
+动词た形 / 动词普通形 + 上は
 :::
 :::en
 Verb (ta-form / plain form) + 上は
@@ -277,10 +277,10 @@ Verb (ta-form / plain form) + 上は
 
 ## 6. 〜からには（既然……就……）||6. 〜からには (Since / Now that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞・い形容詞普通形 + からには
-な形容詞・名詞 + である + からには
+动词・い形容词普通形 + からには
+な形容词・名词 + である + からには
 :::
 :::en
 Verb / い-adjective (plain form) + からには
@@ -335,12 +335,12 @@ Verb / い-adjective (plain form) + からには
 
 ## 7. 〜ことから（因为……所以/由此……）||7. 〜ことから (From the fact that… / Because…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + ことから
-- い形容詞 + ことから
-- な形容詞 + な / である + ことから
-- 名詞 + である + ことから
+- 动词普通形 + ことから
+- い形容词 + ことから
+- な形容词 + な / である + ことから
+- 名词 + である + ことから
 :::
 :::en
 - Verb (plain form) + ことから

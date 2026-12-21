@@ -33,9 +33,9 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 
 ## 1. 〜ないわけにはいかない（不能不…… / 必须……）||1. 〜ないわけにはいかない (Cannot not do… / Must do…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ない形 + わけにはいかない
+- 动词ない形 + わけにはいかない
 
 ※ 双重否定结构：「ない」+「わけにはいかない」= 不能不做 = 必须做。  
 ※ 注意和「わけにはいかない」（不能做）区分：  
@@ -103,12 +103,12 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 
 ## 2. 〜に相違ない（一定是…… 书面）||2. 〜に相違ない (There is no doubt that… [written])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + に相違ない
-- い形容詞普通形 + に相違ない
-- な形容詞である + に相違ない
-- 名詞である + に相違ない / 名詞 + に相違ない
+- 动词普通形 + に相違ない
+- い形容词普通形 + に相違ない
+- な形容词である + に相違ない
+- 名词である + に相違ない / 名词 + に相違ない
 
 ※ 非常正式的书面表达，日常会话中几乎不用。
 :::
@@ -175,12 +175,12 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 
 ## 3. 〜わけがない（不可能……）||3. 〜わけがない (There is no way… / It's impossible that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + わけがない
-- い形容詞普通形 + わけがない
-- な形容詞な + わけがない / な形容詞である + わけがない
-- 名詞の/である + わけがない
+- 动词普通形 + わけがない
+- い形容词普通形 + わけがない
+- な形容词な + わけがない / な形容词である + わけがない
+- 名词の/である + わけがない
 
 ※ 口语中也说「わけない」。
 :::
@@ -221,12 +221,12 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 
 ## 4. 〜はずがない（不可能…… / 不应该……）||4. 〜はずがない (It can't be… / There's no reason to expect…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + はずがない
-- い形容詞普通形 + はずがない
-- な形容詞な + はずがない
-- 名詞の + はずがない
+- 动词普通形 + はずがない
+- い形容词普通形 + はずがない
+- な形容词な + はずがない
+- 名词の + はずがない
 
 ※ 口语中也说「はずない」。
 :::
@@ -305,11 +305,11 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 
 ## 5. 〜ほかない／〜よりほかない／〜ほかしかたがない（只好…… / 只能……）||5. 〜ほかない／〜よりほかない／〜ほかしかたがない (Have no choice but to… / Can only…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + ほかない / ほかはない
-- 動詞辞書形 + よりほかない / よりほかはない
-- 動詞辞書形 + ほかしかたがない / よりほかにしかたがない
+- 动词辞书形 + ほかない / ほかはない
+- 动词辞书形 + よりほかない / よりほかはない
+- 动词辞书形 + ほかしかたがない / よりほかにしかたがない
 
 ※ 意思基本相同，「よりほかない」「ほかしかたがない」语气更强一些。
 :::

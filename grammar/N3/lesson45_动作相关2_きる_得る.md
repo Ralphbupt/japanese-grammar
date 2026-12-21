@@ -34,9 +34,9 @@ This group revolves around whether an action can be completed or is possible. �
 
 ## 1. 〜きる / 〜きれる / 〜きれない（完全~/能否完全~）||1. 〜きる / 〜きれる / 〜きれない (Completely~ / Can/Cannot fully~)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞ます形（去ます） + きる / きれる / きれない
+动词ます形（去ます） + きる / きれる / きれない
 
 | 形式 | 含义 | 例 |
 |------|------|-----|
@@ -114,9 +114,9 @@ Additionally, 「〜きった」 can express an extreme state: 疲れ**きった
 
 ## 2. 〜っこない（绝对不可能~）||2. 〜っこない (Absolutely no way~ [colloquial])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞ます形（去ます） + っこない
+动词ます形（去ます） + っこない
 
 例：できっこない、わかりっこない、勝てっこない
 :::
@@ -176,9 +176,9 @@ E.g.: できっこない, わかりっこない, 勝てっこない
 
 ## 3. 〜得る / 〜得ない（うる/えない：有可能/不可能）||3. 〜得る / 〜得ない (うる/えない: Possible / Impossible)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-動詞ます形（去ます） + 得る（うる/える） / 得ない（えない）
+动词ます形（去ます） + 得る（うる/える） / 得ない（えない）
 
 | 形式 | 读音 | 例 |
 |------|------|-----|

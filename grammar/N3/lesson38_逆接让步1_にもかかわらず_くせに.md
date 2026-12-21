@@ -35,12 +35,12 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 
 ## 1. 〜にもかかわらず（尽管……/虽然……）||1. 〜にもかかわらず (Despite / In spite of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + にもかかわらず
-- い形容詞 + にもかかわらず
-- な形容詞 + である + にもかかわらず
-- 名詞 + （である）+ にもかかわらず
+- 动词普通形 + にもかかわらず
+- い形容词 + にもかかわらず
+- な形容词 + である + にもかかわらず
+- 名词 + （である）+ にもかかわらず
 :::
 :::en
 - Verb (plain form) + にもかかわらず
@@ -93,12 +93,12 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 
 ## 2. 〜ながら（も）（虽然……但是……）||2. 〜ながら（も） (Although / While being…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ ながら（も）
-- い形容詞 + ながら（も）
-- な形容詞 + ながら（も）
-- 名詞 + ながら（も）
+- 动词ます形（去ます）+ ながら（も）
+- い形容词 + ながら（も）
+- な形容词 + ながら（も）
+- 名词 + ながら（も）
 :::
 :::en
 - Verb masu-stem + ながら（も）
@@ -153,12 +153,12 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 
 ## 3. 〜くせに（明明……却……）||3. 〜くせに (Even though… [contempt/blame])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + くせに
-- い形容詞 + くせに
-- な形容詞 + な + くせに
-- 名詞 + の + くせに
+- 动词普通形 + くせに
+- い形容词 + くせに
+- な形容词 + な + くせに
+- 名词 + の + くせに
 :::
 :::en
 - Verb (plain form) + くせに
@@ -213,12 +213,12 @@ This lesson covers N3 grammar for concession ("although / even though"). These e
 
 ## 4. 〜としても（即使……也……）||4. 〜としても (Even if…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + としても
-- い形容詞 + としても
-- な形容詞 + だ + としても
-- 名詞 + だ + としても
+- 动词普通形 + としても
+- い形容词 + としても
+- な形容词 + だ + としても
+- 名词 + だ + としても
 :::
 :::en
 - Verb (plain form) + としても

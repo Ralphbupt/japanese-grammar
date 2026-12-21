@@ -35,9 +35,9 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 
 ## 1. 〜ことか（多么……啊）||1. 〜ことか (How… ! / What a… !)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 疑問詞 + 動詞た形 / い形容詞 / な形容詞な + ことか
+- 疑问词 + 动词た形 / い形容词 / な形容词な + ことか
 - 常用搭配：どんなに〜ことか / どれほど〜ことか / 何度〜ことか
 :::
 :::en
@@ -95,11 +95,11 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 
 ## 2. 〜てたまらない（……得受不了）||2. 〜てたまらない (Unbearably… / So… I can't stand it)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞て形 + たまらない
-- い形容詞（〜くて）+ たまらない
-- な形容詞 + で + たまらない
+- 动词て形 + たまらない
+- い形容词（〜くて）+ たまらない
+- な形容词 + で + たまらない
 :::
 :::en
 - Verb te-form + たまらない
@@ -135,11 +135,11 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 
 ## 3. 〜てならない（不由得……/ 非常……）||3. 〜てならない (Can't help feeling… / Extremely…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞て形 + ならない
-- い形容詞（〜くて）+ ならない
-- な形容詞 + で + ならない
+- 动词て形 + ならない
+- い形容词（〜くて）+ ならない
+- な形容词 + で + ならない
 :::
 :::en
 - Verb te-form + ならない
@@ -201,12 +201,12 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 
 ## 4. 〜てもかまわない（做……也没关系）||4. 〜てもかまわない (It's fine even if… / I don't mind if…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞て形 + もかまわない
-- い形容詞（〜くて）+ もかまわない
-- な形容詞 + で + もかまわない
-- 名詞 + で + もかまわない
+- 动词て形 + もかまわない
+- い形容词（〜くて）+ もかまわない
+- な形容词 + で + もかまわない
+- 名词 + で + もかまわない
 :::
 :::en
 - Verb te-form + もかまわない
@@ -265,12 +265,12 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 
 ## 5. 〜ことがある（有时会……）||5. 〜ことがある (Sometimes… / It happens that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + ことがある
+- 动词辞书形 + ことがある
 
-※ 注意区别：「動詞た形 + ことがある」= 曾经做过（经验），是N5语法。  
-　这里的「辞書形 + ことがある」= 有时会做（现在的习惯），JLPT 一般列为N4语法（Lesson 15、22 已学过），这里复习巩固。
+※ 注意区别：「动词た形 + ことがある」= 曾经做过（经验），是N5语法。  
+　这里的「辞书形 + ことがある」= 有时会做（现在的习惯），JLPT 一般列为N4语法（Lesson 15、22 已学过），这里复习巩固。
 :::
 :::en
 - Verb dictionary form + ことがある
@@ -307,12 +307,12 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 :::zh
 | 表达 | 含义 | 区别 |
 |------|------|------|
-| 辞書形 + ことがある | 有时会（现在习惯） | 偶尔发生的事 |
+| 辞书形 + ことがある | 有时会（现在习惯） | 偶尔发生的事 |
 | た形 + ことがある | 曾经做过（经验） | 过去的经历 |
-| 時々〜する | 有时做 | 和辞書形+ことがある近义 |
+| 時々〜する | 有时做 | 和辞书形+ことがある近义 |
 
 > 「日本に行ったことがある」= 去过日本（经验，た形）  
-> 「日本に行くことがある」= 有时会去日本（偶尔的行为，辞書形）
+> 「日本に行くことがある」= 有时会去日本（偶尔的行为，辞书形）
 :::
 :::en
 | Expression | Meaning | Difference |
@@ -329,10 +329,10 @@ This lesson covers the second set of commonly used N3 grammar. 「ことか」 e
 
 ## 6. 〜結果（结果……/ ……的结果）||6. 〜結果 (As a result… / The result of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞た形 + 結果
-- 名詞 + の + 結果
+- 动词た形 + 結果
+- 名词 + の + 結果
 
 ※ 也可以放在句首：「その結果、〜」
 :::

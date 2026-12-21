@@ -12,7 +12,7 @@ This lesson covers N2-level conjunctions and transitional expressions. 「それ
 
 | 单词 | 读音 | 含义 |
 |------|------|------|
-| 接続詞 | せつぞくし | 连词；接续词（名）——「逆接の接続詞」表转折的连词；「接続詞の使い方」连词的用法//(n) conjunction — words like "however" that link sentences; 「逆接の接続詞」 a contrastive conjunction; 「接続詞の使い方」 how to use conjunctions |
+| 接续词 // 接続詞 | せつぞくし | 连词；接续词（名）——「逆接の接続詞」表转折的连词；「接続詞の使い方」连词的用法//(n) conjunction — words like "however" that link sentences; 「逆接の接続詞」 a contrastive conjunction; 「接続詞の使い方」 how to use conjunctions |
 | 逆接 | ぎゃくせつ | 转折（名）——语法术语；「逆接の接続詞」转折连词；「逆接の表現」转折表达//(n) adversative (contrastive) connection — grammar term for "but / although"; 「逆接の接続詞」 a contrastive conjunction; 「逆接の表現」 contrastive expressions |
 | 結論 | けつろん | 结论（名）——「結論を出す」得出结论；「結論から言うと」先说结论//(n) conclusion — 「結論を出す」 to reach a conclusion; 「結論から言うと」 to cut to the chase |
 | 要するに | ようするに | 总之；简而言之（副词）——用来概括前面的话；「要するに〜ということだ」总之就是……//(adv) in short; basically — sums up what was just said; 「要するに〜ということだ」 in short, what it means is ~ |
@@ -35,7 +35,7 @@ This lesson covers N2-level conjunctions and transitional expressions. 「それ
 
 ## 1. 〜それにしても（即便如此……/ 话虽这么说……）||1. 〜それにしても (Even so… / Still…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 - 文 + 。それにしても + 文
 
@@ -75,7 +75,7 @@ This lesson covers N2-level conjunctions and transitional expressions. 「それ
 
 ## 2. 〜それなのに（尽管如此……却……）||2. 〜それなのに (And yet… / Despite that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 - 文 + 。それなのに + 文
 
@@ -139,7 +139,7 @@ This lesson covers N2-level conjunctions and transitional expressions. 「それ
 
 ## 3. 〜しかも（而且……/ 况且……）||3. 〜しかも (Moreover… / What's more…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 - 文 + 。しかも + 文
 
@@ -179,7 +179,7 @@ This lesson covers N2-level conjunctions and transitional expressions. 「それ
 
 ## 4. 〜したがって（因此…… 书面）||4. 〜したがって (Therefore… [formal/written])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 - 文 + 。したがって + 文
 
@@ -219,9 +219,9 @@ This lesson covers N2-level conjunctions and transitional expressions. 「それ
 
 ## 5. 〜すなわち（即 / 也就是说 书面）||5. 〜すなわち (Namely… / In other words… [formal/written])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 文/名詞 + 、すなわち + 文/名詞
+- 文/名词 + 、すなわち + 文/名词
 
 ※ 书面接续词，用来对前面的内容进行解释、换言或下定义。口语中一般用「つまり」。
 :::

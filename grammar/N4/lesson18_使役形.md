@@ -57,7 +57,7 @@ Expresses "making someone do something" or "letting/allowing someone do somethin
 - **Permission**: allowing/letting someone do something freely
 :::
 
-### 接続||Conjugation Rules
+### 接续||Conjugation Rules
 
 :::zh
 | 类别 | 规则 | 例子 |

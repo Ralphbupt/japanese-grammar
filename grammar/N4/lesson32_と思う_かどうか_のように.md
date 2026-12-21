@@ -135,7 +135,7 @@ Key distinction:
 :::zh
 - 动词普通形 + かどうか：行く**かどうか**
 - い形容词普通形 + かどうか：おいしい**かどうか**
-- な形容词語幹 + かどうか：元気**かどうか**（去掉「だ」）
+- な形容词词干 + かどうか：元気**かどうか**（去掉「だ」）
 - 名词 + かどうか：学生**かどうか**（去掉「だ」）
 :::
 
@@ -309,7 +309,7 @@ When the question has a question word (何・いつ・どこ・だれ・どう�
 ### 接续||Conjugation
 
 :::zh
-- 動詞ます形（去掉ます） + なさい
+- 动词ます形（去掉ます） + なさい
 - 食べます → 食べ**なさい**
 - 書きます → 書き**なさい**
 - 起きます → 起き**なさい**
@@ -383,7 +383,7 @@ Expresses a command, but softer than 「〜ろ」. Mainly used in **top-down** s
 ### 接续||Conjugation
 
 :::zh
-- 感覚名詞 + がする
+- 感覚名词 + がする
 - 匂い**がする**（闻到气味）
 - 味**がする**（尝到味道）
 - 音**がする**（听到声音）
@@ -459,8 +459,8 @@ Expresses a command, but softer than 「〜ろ」. Mainly used in **top-down** s
 ### 接续||Conjugation
 
 :::zh
-- 動詞辞書形 + 必要がある
-- 動詞辞書形 + 必要はない
+- 动词辞书形 + 必要がある
+- 动词辞书形 + 必要はない
 - 確認する**必要がある**（有必要确认）
 - 急ぐ**必要はない**（没必要着急）
 :::
@@ -532,12 +532,12 @@ Expresses a command, but softer than 「〜ろ」. Mainly used in **top-down** s
 
 ## 7. 命令形 / 禁止形（命令と禁止）||7. Imperative Form / Prohibitive Form
 
-### 接続||Conjugation
+### 接续||Conjugation
 
 :::zh
 - 命令形：五段动词 う段 → え段（飲む → 飲め）；一段动词 る → ろ（食べる → 食べろ）
 - 来る → 来い（こい），する → しろ
-- 禁止形：动词辞書形 + な（飲むな）
+- 禁止形：动词辞书形 + な（飲むな）
 
 **命令形（做！）：**
 
@@ -549,7 +549,7 @@ Expresses a command, but softer than 「〜ろ」. Mainly used in **top-down** s
 | サ変（する） | **しろ** | — |
 
 **禁止形（不许做！）：**
-- 動詞辞書形 + な
+- 动词辞书形 + な
 - 飲む**な**、食べる**な**、来る**な**、する**な**
 :::
 
@@ -572,7 +572,7 @@ Expresses a command, but softer than 「〜ろ」. Mainly used in **top-down** s
 - 飲む**な**, 食べる**な**, 来る**な**, する**な**
 :::
 
-### 含義||Meaning
+### 含义||Meaning
 
 :::zh
 命令形：直接命令对方做某事。语气非常强硬、粗鲁。

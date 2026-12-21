@@ -34,7 +34,7 @@ This group describes states and appearances: maintaining a condition, being cove
 
 ## 1. 〜まま（保持原状/就那样~）||1. 〜まま (Remaining as-is / Just like that)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -98,7 +98,7 @@ Indicates that a certain state remains unchanged without the expected change occ
 
 ## 2. 〜だらけ（满是~/全是~）||2. 〜だらけ (Covered with / Full of)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词 + だらけ
 :::
@@ -150,7 +150,7 @@ Indicates being full of or covered with something undesirable. Carries a negativ
 
 ## 3. 〜っぱなし（一直~着/放置不管）||3. 〜っぱなし (Left doing / Left as-is)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 动词ます形（去ます） + っぱなし
 :::
@@ -186,7 +186,7 @@ Indicates that after doing something, it was left unattended, or a state continu
 
 ## 4. 〜ずに（不做~就~ =ないで书面）||4. 〜ずに (Without doing ~ = formal ないで)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|
@@ -246,7 +246,7 @@ Indicates that after doing something, it was left unattended, or a state continu
 
 ## 5. 〜ように見える（看起来像~）||5. 〜ように見える (Looks like / Appears to be)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 | 接续 | 形式 |
 |------|------|

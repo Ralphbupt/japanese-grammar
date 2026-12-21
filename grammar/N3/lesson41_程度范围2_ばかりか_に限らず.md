@@ -43,12 +43,12 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 
 ## 1. 〜だけ（只 / 尽可能）||1. 〜だけ (Only / As much as possible)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + だけ
-- い形容詞 + だけ
-- な形容詞 + な + だけ
-- 名詞 + だけ
+- 动词普通形 + だけ
+- い形容词 + だけ
+- な形容词 + な + だけ
+- 名词 + だけ
 - 「できるだけ」=尽可能（固定搭配）
 :::
 :::en
@@ -111,10 +111,10 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 
 ## 2. 〜しか〜ない（只有……/ 仅仅……）||2. 〜しか〜ない (Only… / Nothing but…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + しか + 否定形
-- 動詞辞書形 + しか + ない
+- 名词 + しか + 否定形
+- 动词辞书形 + しか + ない
 - 数量词 + しか + 否定形
 :::
 :::en
@@ -151,12 +151,12 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 
 ## 3. 〜ばかりか / 〜ばかりでなく（不仅……而且……）||3. 〜ばかりか / 〜ばかりでなく (Not only… but also…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + ばかりか
-- い形容詞 + ばかりか
-- な形容詞 + な/である + ばかりか
-- 名詞 + ばかりか / ばかりでなく
+- 动词普通形 + ばかりか
+- い形容词 + ばかりか
+- な形容词 + な/である + ばかりか
+- 名词 + ばかりか / ばかりでなく
 
 ※ 后半句常搭配「も」「さえ」「まで」。
 :::
@@ -219,9 +219,9 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 
 ## 4. 〜に限って / 〜に限り（仅限于……）||4. 〜に限って / 〜に限り (Limited to… / Only when…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に限って / に限り
+- 名词 + に限って / に限り
 :::
 :::en
 - Noun + に限って / に限り
@@ -283,9 +283,9 @@ This lesson covers grammar for "limiting scope" and "exceeding scope." 「だけ
 
 ## 5. 〜に限らず（不限于……）||5. 〜に限らず (Not limited to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に限らず
+- 名词 + に限らず
 :::
 :::en
 - Noun + に限らず

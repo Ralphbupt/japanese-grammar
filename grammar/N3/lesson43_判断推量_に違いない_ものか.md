@@ -35,12 +35,12 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 ## 1. 〜に違いない（一定是…… / 肯定是……）||1. 〜に違いない (Must be… / No doubt…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + に違いない
-- い形容詞 + に違いない
-- な形容詞 + に違いない（※ 不加「だ」）
-- 名詞 + に違いない（※ 不加「だ」）
+- 动词普通形 + に違いない
+- い形容词 + に違いない
+- な形容词 + に違いない（※ 不加「だ」）
+- 名词 + に違いない（※ 不加「だ」）
 :::
 :::en
 - Verb plain form + に違いない
@@ -103,12 +103,12 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 ## 2. 〜に決まっている（肯定是…… / 当然……）||2. 〜に決まっている (Definitely… / Of course…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞普通形 + に決まっている
-- い形容詞 + に決まっている
-- な形容詞語幹 + に決まっている
-- 名詞 + に決まっている（不加「だ」）
+- 动词普通形 + に決まっている
+- い形容词 + に決まっている
+- な形容词词干 + に決まっている
+- 名词 + に決まっている（不加「だ」）
 :::
 :::en
 - Verb plain form + に決まっている
@@ -165,10 +165,10 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 ## 3. 〜おそれがある（恐怕会…… / 有……的危险）||3. 〜おそれがある (There is a risk of… / Might…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + おそれがある
-- 名詞 + の + おそれがある
+- 动词辞书形 + おそれがある
+- 名词 + の + おそれがある
 :::
 :::en
 - Verb dictionary form + おそれがある
@@ -225,14 +225,14 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 ## 4. 〜っけ（……来着？/ 是不是……？）||4. 〜っけ (Was it…? / What was…again?)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞た形 + っけ
-- い形容詞 + かったっけ
-- な形容詞 + だったっけ
-- 名詞 + だったっけ
+- 动词た形 + っけ
+- い形容词 + かったっけ
+- な形容词 + だったっけ
+- 名词 + だったっけ
 
-※ 非过去也可以：名詞・な形容詞 + だっけ，動詞・い形容詞普通形 + んだっけ（明日は休みだっけ？／何時に出るんだっけ？）。也可接「でしたっけ」「ましたっけ」（丁寧形）
+※ 非过去也可以：名词・な形容词 + だっけ，动词・い形容词普通形 + んだっけ（明日は休みだっけ？／何時に出るんだっけ？）。也可接「でしたっけ」「ましたっけ」（丁寧形）
 :::
 :::en
 - Verb ta-form + っけ
@@ -295,11 +295,11 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 ## 5. 〜ものか / 〜もんか（怎么会…… / 才不会……）||5. 〜ものか / 〜もんか (No way… / As if I would…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + ものか
-- い形容詞 + ものか
-- な形容詞 + な + ものか
+- 动词辞书形 + ものか
+- い形容词 + ものか
+- な形容词 + な + ものか
 
 ※ 口语缩约形：ものか → もんか
 :::
@@ -363,11 +363,11 @@ This lesson covers grammar for "judgment," "conjecture," and "rhetorical questio
 
 ## 6. 〜てもおかしくない / 〜ても不思議ではない（……也不奇怪 / 随时可能……）||6. 〜てもおかしくない / 〜ても不思議ではない (It wouldn't be strange if… / Could easily…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞て形 + も + おかしくない／不思議ではない
-- い形容詞（〜くて）+ も + おかしくない／不思議ではない
-- な形容詞・名詞 + で + も + おかしくない／不思議ではない
+- 动词て形 + も + おかしくない／不思議ではない
+- い形容词（〜くて）+ も + おかしくない／不思議ではない
+- な形容词・名词 + で + も + おかしくない／不思議ではない
 - 常见搭配：いつ〜てもおかしくない（随时可能……）
 
 ※「不思議ではない」也说「不思議はない」，比「おかしくない」稍正式。

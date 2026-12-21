@@ -37,12 +37,12 @@ This lesson focuses on grammar related to "obligation / necessity / general trut
 
 ## 1. 〜わけにはいかない（不能~ 道义上）||1. 〜わけにはいかない (I can't just… / It's not acceptable to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞辞書形 | + わけにはいかない |
-| 動詞ない形（ないわけにはいかない） | ＝不能不做~ |
+| 动词辞书形 | + わけにはいかない |
+| 动词ない形（ないわけにはいかない） | ＝不能不做~ |
 :::
 :::en
 | Conjugation | Form |
@@ -79,11 +79,11 @@ This lesson focuses on grammar related to "obligation / necessity / general trut
 
 ## 2. 〜しかない（只能~）||2. 〜しかない (There's no choice but to… / Can only…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞辞書形 | + しかない |
+| 动词辞书形 | + しかない |
 :::
 :::en
 | Conjugation | Form |
@@ -141,11 +141,11 @@ This lesson focuses on grammar related to "obligation / necessity / general trut
 
 ## 3. 〜べきだ（应该~）||3. 〜べきだ (Should… / Ought to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞辞書形 | + べきだ |
+| 动词辞书形 | + べきだ |
 | する → するべきだ / すべきだ | 两种都可以 |
 :::
 :::en
@@ -183,11 +183,11 @@ This lesson focuses on grammar related to "obligation / necessity / general trut
 
 ## 4. 〜べきではない（不应该~）||4. 〜べきではない (Should not… / Ought not to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞辞書形 | + べきではない / べきじゃない |
+| 动词辞书形 | + べきではない / べきじゃない |
 :::
 :::en
 | Conjugation | Form |
@@ -247,14 +247,14 @@ This lesson focuses on grammar related to "obligation / necessity / general trut
 
 ## 5. 〜ものだ（就是这样的 一般论）||5. 〜ものだ (That's how it is / It's natural that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞辞書形 | + ものだ（一般论/感叹） |
-| 動詞た形 | + ものだ（回忆） |
-| い形容詞 | + ものだ |
-| な形容詞（な） | + ものだ |
+| 动词辞书形 | + ものだ（一般论/感叹） |
+| 动词た形 | + ものだ（回忆） |
+| い形容词 | + ものだ |
+| な形容词（な） | + ものだ |
 :::
 :::en
 | Conjugation | Form |
@@ -301,7 +301,7 @@ Multiple meanings:
 :::zh
 | 表达 | 意味 |
 |------|------|
-| ものだ（辞書形） | 一般论/本来就是这样 |
+| ものだ（辞书形） | 一般论/本来就是这样 |
 | ものだ（た形） | 回忆/以前常常~ |
 | ことだ | 建议/应该做~（比べきだ柔和） |
 | わけだ | 难怪~/原来如此 |

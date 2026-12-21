@@ -34,13 +34,13 @@ This lesson covers "compound expressions" — fixed patterns formed by combining
 
 ## 1. 〜からこそ（正因为~才~）||1. 〜からこそ (Precisely because… / It is because… that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
 | 普通形 | + からこそ |
-| な形容詞 + だ | + からこそ |
-| 名詞 + だ | + からこそ |
+| な形容词 + だ | + からこそ |
+| 名词 + だ | + からこそ |
 :::
 :::en
 | Conjugation | Form |
@@ -78,13 +78,13 @@ This lesson covers "compound expressions" — fixed patterns formed by combining
 
 ## 2. 〜ことは〜が（虽然是~但是~）||2. 〜ことは〜が (It's true that… but…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞普通形 | + ことは + 同じ動詞 + が |
-| い形容詞 | + ことは + 同じ形容詞 + が |
-| な形容詞 + な | + ことは + 同じ形容詞 + だ + が |
+| 动词普通形 | + ことは + 同じ动词 + が |
+| い形容词 | + ことは + 同じ形容词 + が |
+| な形容词 + な | + ことは + 同じ形容词 + だ + が |
 :::
 :::en
 | Conjugation | Form |
@@ -122,12 +122,12 @@ This lesson covers "compound expressions" — fixed patterns formed by combining
 
 ## 3. 〜ことになっている（规定是~/按惯例~）||3. 〜ことになっている (It is decided/expected that… / The rule is…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞辞書形 | + ことになっている |
-| 動詞ない形 | + ことになっている |
+| 动词辞书形 | + ことになっている |
+| 动词ない形 | + ことになっている |
 :::
 :::en
 | Conjugation | Form |
@@ -188,14 +188,14 @@ This lesson covers "compound expressions" — fixed patterns formed by combining
 
 ## 4. 〜ような気がする（总觉得~/有种~的感觉）||4. 〜ような気がする (I have a feeling that… / It seems like…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞普通形 | + ような気がする |
-| い形容詞 | + ような気がする |
-| な形容詞（な） | + ような気がする |
-| 名詞（の） | + ような気がする |
+| 动词普通形 | + ような気がする |
+| い形容词 | + ような気がする |
+| な形容词（な） | + ような気がする |
+| 名词（の） | + ような気がする |
 :::
 :::en
 | Conjugation | Form |
@@ -234,14 +234,14 @@ This lesson covers "compound expressions" — fixed patterns formed by combining
 
 ## 5. 〜とは限らない（未必~/不一定~）||5. 〜とは限らない (Not necessarily… / It doesn't mean that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
-| 動詞普通形 | + とは限らない |
-| い形容詞 | + とは限らない |
-| な形容詞（だ） | + とは限らない |
-| 名詞（だ） | + とは限らない |
+| 动词普通形 | + とは限らない |
+| い形容词 | + とは限らない |
+| な形容词（だ） | + とは限らない |
+| 名词（だ） | + とは限らない |
 :::
 :::en
 | Conjugation | Form |
@@ -304,9 +304,9 @@ This lesson covers "compound expressions" — fixed patterns formed by combining
 
 ## 6. ところが（然而/可是 转折）||6. ところが (However / And yet — unexpected contrast)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-| 接続 | 形式 |
+| 接续 | 形式 |
 |------|------|
 | 文A。ところが、文B。 | 前后两个完整句子 |
 :::

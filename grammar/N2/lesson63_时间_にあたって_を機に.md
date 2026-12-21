@@ -33,10 +33,10 @@ This lesson covers N2-level expressions for time and occasion. 「にあたっ�
 
 ## 1. 〜にあたって/にあたり（当……之际 正式）||1. 〜にあたって/にあたり (On the occasion of… [formal])
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + にあたって/にあたり
-- 名詞 + にあたって/にあたり
+- 动词辞书形 + にあたって/にあたり
+- 名词 + にあたって/にあたり
 
 ※ 「にあたって」和「にあたり」意思相同，「にあたり」稍更书面。  
 ※ 后半句常接决心、准备、注意事项等内容。
@@ -101,10 +101,10 @@ This lesson covers N2-level expressions for time and occasion. 「にあたっ�
 
 ## 2. 〜に先立って/に先立ち（在……之前 先行准备）||2. 〜に先立って/に先立ち (Prior to… / In advance of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に先立って/に先立ち
-- 動詞辞書形 + のに先立って/のに先立ち
+- 名词 + に先立って/に先立ち
+- 动词辞书形 + のに先立って/のに先立ち
 
 ※ 「に先立って」和「に先立ち」意思相同，「に先立ち」稍更书面。  
 ※ 强调在主要事件之前，先进行准备或相关活动。
@@ -169,10 +169,10 @@ This lesson covers N2-level expressions for time and occasion. 「にあたっ�
 
 ## 3. 〜を機に/をきっかけに（以……为契机）||3. 〜を機に/をきっかけに (Taking the opportunity of… / Triggered by…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + を機に/をきっかけに
-- 動詞た形 + のを機に/のをきっかけに
+- 名词 + を機に/をきっかけに
+- 动词た形 + のを機に/のをきっかけに
 
 ※ 「を機に」比「をきっかけに」更正式、更书面。  
 ※ 意思相近的「を契機に」是另一个表达（不是同一词的另一种写法），更加书面化。
@@ -245,9 +245,9 @@ This lesson covers N2-level expressions for time and occasion. 「にあたっ�
 
 ## 4. 〜と思うと／〜かと思うと（刚……就……）||4. 〜と思うと／〜かと思うと (No sooner… than…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞た形 + と思うと / かと思うと / かと思ったら
+- 动词た形 + と思うと / かと思うと / かと思ったら
 
 ※ 只用来描写说话人看到的别人或事物的变化，不用于说话人自己的动作。  
 ※ 后句是已经发生的事实，多为过去形，不能是意志、命令、请求。  

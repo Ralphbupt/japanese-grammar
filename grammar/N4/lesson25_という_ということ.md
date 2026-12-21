@@ -170,7 +170,7 @@ Nominalizes a sentence into "the fact that…" or "the meaning that…"
 
 ## 3. 〜というのは〜ことだ（所谓……就是……）||3. 〜というのは〜ことだ (What we call… means…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词/句子 + というのは + 説明 + ことだ
 :::
@@ -206,7 +206,7 @@ Used to define or explain meaning: "What we call… means…"
 
 ## 4. 〜といえば（说到……）||4. 〜といえば (Speaking of… / When it comes to…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
 名词 + といえば
 :::

@@ -35,10 +35,10 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ## 1. 〜にかけては（说到…… / 在……方面）||1. 〜にかけては (When it comes to… / In terms of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + にかけては
-- 動詞辞書形 + こと + にかけては
+- 名词 + にかけては
+- 动词辞书形 + こと + にかけては
 :::
 :::en
 - Noun + にかけては
@@ -97,10 +97,10 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ## 2. 〜に当たらない（不值得…… / 不足以……）||2. 〜に当たらない (Not worth… / Does not warrant…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 名詞 + に当たらない / に当たりません
-- 動詞辞書形 + に当たらない
+- 名词 + に当たらない / に当たりません
+- 动词辞书形 + に当たらない
 
 ※ 常见搭配：驚くに当たらない、非難するに当たらない、心配するに当たらない
 :::
@@ -139,10 +139,10 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ## 3. 〜あげく（に）（最终…… / ……的结果）||3. 〜あげく（に） (In the end… / After all that…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞た形 + あげく（に）
-- 名詞 + の + あげく（に）
+- 动词た形 + あげく（に）
+- 名词 + の + あげく（に）
 :::
 :::en
 - Verb ta-form + あげく（に）
@@ -201,9 +201,9 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ## 4. 〜ことなく（没有……就……）||4. 〜ことなく (Without…ing / Without ever…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + ことなく
+- 动词辞书形 + ことなく
 :::
 :::en
 - Verb dictionary form + ことなく
@@ -261,9 +261,9 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ## 5. 〜ずに済む（不用……就解决了）||5. 〜ずに済む (Get by without…ing / Manage without…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ない形（去ない）+ ずに済む
+- 动词ない形（去ない）+ ずに済む
 - する → せずに済む
 
 ※ 「ないで済む」也有相同意思，稍口语。
@@ -323,10 +323,10 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ## 6. 〜ところだった（差一点就……了）||6. 〜ところだった (Almost… / Nearly…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞辞書形 + ところだった
-- もう少しで / 危うく / あやうく + 動詞辞書形 + ところだった
+- 动词辞书形 + ところだった
+- もう少しで / 危うく / あやうく + 动词辞书形 + ところだった
 
 ※ 常搭配「もう少しで」「危うく」等副词使用。
 :::
@@ -393,9 +393,9 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ## 7. 〜たところ（……了一下，结果……）||7. 〜たところ (When I did…, it turned out…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞た形 + ところ（、）+ 结果（多为过去形）
+- 动词た形 + ところ（、）+ 结果（多为过去形）
 
 ※ 后句是"做了之后发现的情况 / 得到的结果"，不能是说话人自己的意志、请求。  
 ※ 不要和「〜たところで」（第59课第4点，就算……也没用）、「〜たところだ」（第23课第2点，刚刚……）混淆，三者只差一两个假名。
@@ -461,9 +461,9 @@ This lesson covers N2 grammar for "expertise," "results," and "near-misses." 「
 
 ## 8. 〜そうになる（差点……／眼看就要……）||8. 〜そうになる (Almost… / Be on the verge of…)
 
-### 接続||Conjugation
+### 接续||Conjugation
 :::zh
-- 動詞ます形（去ます）+ そうになる / そうになった
+- 动词ます形（去ます）+ そうになる / そうになった
 
 ※ 多用过去形「そうになった」，表示"差点……（但没有）"。  
 ※ 动词多是不受控制的变化：転ぶ、倒れる、泣く、笑う、忘れる、眠る、ぶつかる。
@@ -502,7 +502,7 @@ Something (usually unwanted) was just about to happen: "almost…," "nearly…,"
 | 表达 | 含义 | 区别 |
 |------|------|------|
 | ますそうになった | 差点…… | 前接ます形；描写当时快要发生的状态 |
-| 辞書形ところだった | 差一点就…… | 本课第6点，前接辞书形；回头看"差点成了事实"，常带后怕 |
+| 辞书形ところだった | 差一点就…… | 本课第6点，前接辞书形；回头看"差点成了事实"，常带后怕 |
 | ますそうもない／そうにない | 看起来不会…… | 第53课第3点，是推测，不是"差点" |
 | ますかける | 差点……／做到一半 | 也可表示"差点"：「死にかけた」 |
 
