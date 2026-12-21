@@ -2123,23 +2123,7 @@ function writeLangPage(id, lang, html) {
   if (out.includes('<details class="pp"')) out = out
     .replace(/(<details class="pp"[^>]*><summary>[\s\S]*?)(<\/summary>\s*<pre class="prompt">)(<button[^>]*>[^<]*<\/button>)/g, (m, a, b, btn) => `${a}${btn}${b}`);
   if (out.includes('<pre><code class="language-kana">')) out = kanaPage(out, lang);
-  out = reviewPlanFold(out, lang);
   fs.writeFileSync(path.join(dir, "index.html"), out, "utf-8");
-}
-
-// A lesson's review schedule (当天 / +1 … +30 天, the boxes at its end) folded into one line — what it is,
-// how many are ticked and which comes next (aileen, 2026-12-20: 选项不用全部展现出来，全页面都收起来).
-// The boxes, their store (jp_grammar_checks) and sync stay as they were; the lesson script fills the line.
-// Since 2026-12-21 only the kana page (lesson00) shows it: grammar lessons leave it out (lessonSplit), until the
-// daily plan takes it over (aileen). The section stays in the lesson files, the ticks in jp_grammar_checks and sync.
-function reviewPlanFold(html, lang) {
-  const en = lang.code === "en";
-  return html.replace(/<h2 id="复习计划">([\s\S]*?)<\/h2>\s*<ul>((?:\s*<li><label><input type="checkbox" data-lesson="lesson[\s\S]*?<\/li>)+)\s*<\/ul>/, (m, h, lis) => {
-    const n = (lis.match(/<li>/g) || []).length;
-    return `<details class="rv-plan"><summary><h2 id="复习计划">${h}</h2><span class="rv-sum" data-rv-sum>${en ? `Reviews <b>0 / ${n}</b>` : `复习进度 <b>0 / ${n}</b>`}</span></summary>`
-      + `<p class="rv-what">${en ? "Come back to this lesson a few times as you would forget it: the day you learn it, then after 1, 4, 7, 14 and 30 days. Tick each review when done (kept with your account)." : "学完一课后，按遗忘曲线再看几遍：当天，然后第 1、4、7、14、30 天。复习完自己勾一下（登录后跟着账号同步）。"}</p>`
-      + `<ul>${lis}\n</ul></details>`;
-  });
 }
 
 // ```kana blocks (the syllabary page, lesson00): `seion` / `seion-kata` /
@@ -2199,10 +2183,8 @@ function kanaFrame(html, lang, o) {
   // 5. the verb section moves behind the questions, folded, as further reading; then the way on
   // (a section starts at the rule above its heading when the source has one)
   const at = (id) => { const i = html.indexOf(`<h2 id="${id}">`); must(i >= 0, "section " + id); const j = html.lastIndexOf("<hr>", i); return j >= 0 && i - j < 12 ? j : i; };
-  const v0 = at(KANA_IDS.verbs), f0 = at(KANA_IDS.faq), r0 = html.indexOf('<div class="related-grammar">');
-  must(v0 < f0 && r0 > f0, "the order of the last sections");
-  const f1 = html.lastIndexOf("<hr>", r0);
-  must(f1 > html.indexOf(`<h2 id="${KANA_IDS.faq}">`), "the rule after the questions");
+  const v0 = at(KANA_IDS.verbs), f0 = at(KANA_IDS.faq), f1 = html.indexOf('<p class="lesson-meta kn-meta">');
+  must(v0 < f0 && f1 > f0, "the order of the last sections");
   const verbs = html.slice(v0, f0).replace(/^<hr>\s*/, ""), faq = html.slice(f0, f1).replace(/^(?!<hr>)/, "<hr>\n");
   const vh = verbs.match(/^<h2 id="[^"]*">[\s\S]*?<\/h2>/);
   must(vh, "the verb section's heading");
@@ -2218,16 +2200,7 @@ function kanaFrame(html, lang, o) {
   // the sidebar's level is the reader's own and is not changed by this page)
   must(/<p class="lesson-kicker"><span class="lang-(?:zh|en)">[^<]*<\/span><\/p>/.test(html), "the kicker");
   html = html.replace(/(<p class="lesson-kicker"><span class="lang-(?:zh|en)">)[^<]*/, (m, a) => a + T("日语基础 · N5 入门", "Japanese basics · N5 start"));
-  // 7. after the way on: related grammar of N5 first, the higher levels' folded; the lower part quieter
-  html = html.replace(/<div class="related-grammar"><span class="related-label">[^<]*<\/span>([\s\S]*?)<\/div>(?=<h2 id="复习计划">)/, (m, links) => {
-    const all = links.match(/<a [^>]*class="cross-link"[\s\S]*?<\/a>/g) || [];
-    const n5 = all.filter((a) => /cross-link-level">N5</.test(a)), up = all.filter((a) => !/cross-link-level">N5</.test(a));
-    return `<section class="kn-rel"><h2 class="kn-rel-h">${T("相关学习", "Related")}</h2><div class="related-grammar">${n5.join(" ")}</div>`
-      + (up.length ? `<details class="kn-rel-up"><summary>${T("更高级别里会用到的（N4・N3）", "Used again at higher levels (N4 · N3)")}</summary><div class="related-grammar">${up.join(" ")}</div></details>` : "") + `</section>\n<div class="kn-low">`;
-  });
-  html = html.replace('<div id="wt"', () => (html.includes('<div class="kn-low">') ? '</div>' : '') + '<div id="wt"');
-  // the next lesson is the card's main button: the page's foot keeps only "previous"
-  html = html.replace(/(<nav class="prev-next" aria-label="lesson navigation">[\s\S]*?)\s*<a class="pn-link pn-next"[^>]*>[\s\S]*?<\/a>/, "$1");
+  // what comes after the article (related grammar, material) is lessonEnd()'s, as on every lesson (12-22)
   return html;
 }
 function kanaPage(html, lang) {
@@ -2524,13 +2497,6 @@ span.kp-say.kp-none{background:none}
 @media (max-width:520px){.kp-row{gap:.35rem}.kp-w{position:relative;flex-direction:column;align-items:flex-start;gap:.15rem;padding:.5rem 2.1rem .5rem .65rem}.kp-i{position:absolute;right:.25rem;top:50%;margin-top:-.8rem;width:1.6rem;height:1.6rem}.kp-m{margin-left:0}.kp-j{font-size:1.15rem;white-space:nowrap}}
 @media (max-width:400px){.kn-set{flex-wrap:wrap;gap:.5rem .9rem}.kn-set .kc-seg{flex:1 1 100%}.kn-set .kc-seg button{flex:1 1 0;padding:.4rem .3rem}.kp-w{padding-right:1.9rem}.kp-j{font-size:1.05rem}}
 /* After the way on: related lessons, the higher levels folded; then the rest, quieter. */
-.kn-rel{margin:1.4rem 0}
-.kn-rel-h{margin:0 0 .5rem;padding:0;border:0;font-size:1rem;color:var(--text)}
-.kn-rel-up{margin-top:.6rem;padding:0;border:0;background:none}
-.kn-rel-up>summary{cursor:pointer;color:var(--text-muted);font-size:.88rem;padding:.2rem 0;background:none;border:0}
-.kn-low{margin-top:1.6rem;color:var(--text-muted);font-size:.92rem}
-.kn-low h2{font-size:1rem;margin:1rem 0 .4rem;padding:0;border:0;color:var(--text-muted)}
-.kn-low ul{margin:.2rem 0}
 /* A narrow phone in 对照: the two scripts one above the other instead of shrinking them (V1.2 §11). */
 @media (max-width:380px){html[data-km=b] .kana-chart:not(.kc-yoon) .kc-kk,html:not([data-km]) .kana-chart:not(.kc-yoon) .kc-kk{flex-direction:column;align-items:center;gap:0;line-height:1.05}html[data-km=b] .kana-chart:not(.kc-yoon) .kc,html:not([data-km]) .kana-chart:not(.kc-yoon) .kc{height:4.1rem}.kana-chart:not(.kc-yoon) .kc-k,.kana-chart:not(.kc-yoon) .kc-k2{font-size:1.15rem}html[data-km=b] .kc-yoon .kc-kk{flex-direction:column;gap:0;line-height:1.05}html[data-km=b] .kc-yoon .kc{height:4.1rem}.kc-yoon .kc-k,.kc-yoon .kc-k2{font-size:1.1rem}}
 @media print{.kn-set,.kn-nav,.kn-cta,.kn-share,.kn-next{display:none}}
@@ -4860,7 +4826,7 @@ ${AI_SCRIPT}
   // 课后巩固 (this lesson's questions, its audio) → 继续学习 (the next lesson) →
   // 延伸学习 (related grammar and the level's material, both folded) → comments → the board → the ad.
   // lessonSplit() takes the related links and the review schedule off the lesson's html (the schedule is not
-  // shown for now: the boxes and their ticks are kept for the daily plan), lessonEnd() writes the rest below it. One solid button in the whole block. GA: quiz_link {where: end | audio | more},
+  // shown on any page for now: the boxes and their ticks are kept for the daily plan), lessonEnd() writes the rest below it. One solid button in the whole block. GA: quiz_link {where: end | audio | more},
   // next_lesson / prev_lesson, cross_link_click as before; lesson_end_open {k} for the folds.
   const T2 = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
   const LE_ICON = (d) => `<svg class="le-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
@@ -4868,11 +4834,14 @@ ${AI_SCRIPT}
   const lessonSplit = (html, id) => {
     const at = html.lastIndexOf("<h2");
     if (!/^<h2[^>]*\bid="复习计划"/.test(html.slice(at))) throw new Error(`${id}: the review schedule is not its last section`);
+    // what the build put behind the schedule stays (the word cards: #wt and its script)
+    const tail = html.slice(at).replace(/^<h2[\s\S]*?<\/h2>\s*<ul>[\s\S]*?<\/ul>\s*/, "");
+    if (/<li|<h2/.test(tail)) throw new Error(`${id}: something else follows the review schedule`);
     let body = html.slice(0, at);
     const r = body.lastIndexOf('<div class="related-grammar">');
     const rel = r < 0 ? [] : body.slice(r).match(/<a [^>]*class="cross-link"[\s\S]*?<\/a>/g) || [];
     if (r >= 0) body = body.slice(0, r);
-    return { body: body.replace(/(?:\s*<hr\s*\/?>)+\s*$/, "\n"), rel };
+    return { body: body.replace(/(?:\s*<hr\s*\/?>)+\s*$/, "\n") + tail, rel };
   };
   // The lesson before / after this one; the level checklists stand between the levels in the list.
   const realLesson = (li, step) => { for (let i = li + step; lessonPages[i]; i += step) if (/^lesson\d+$/.test(lessonPages[i].id)) return lessonPages[i]; return null; };
@@ -4907,10 +4876,15 @@ ${AI_SCRIPT}
       ...["listening", "reading", "vocabulary", "mock-test"].map((k) => q(k) && `<a href="${q(k).href}" data-ql="more">${quizLinkText(q(k), lv, en).replace(/^\S+ /, "")}</a>`),
     ].filter(Boolean).map((a) => `<li>${a}</li>`).join("");
     const material = !side(false) ? "" : `<details class="le-fold" data-le="material"><summary><h3>${T2(`${lv} 学习资料`, `More ${lv} material`)}</h3></summary>${["zh", "en"].map((c) => `<div class="lang-${c}"><ul class="le-mat">${side(c === "en")}</ul></div>`).join("")}</details>`;
+    const more = !(related || material) ? "" : `<section><h2>${T2("延伸学习", "Explore more")}</h2>${related}${material}%%B%%</section>`;
+    // The kana page has its own practice and its own way on (.kn-next, the page's solid button).
+    if (id === "lesson00") return `<div class="ls-end">
+  ${more.replace("%%B%%", `<p class="le-back"><a href="${SITE}N5_grammar_list/">${T2("N5 语法清单", "N5 grammar checklist")}</a><a href="${SITE}${lv}/">${T2("返回全部课文", "All lessons")}</a></p>`)}
+  </div>`;
     return `<div class="ls-end${total ? "" : " le-noq"}">
   ${quiz || audio ? `<section><h2>${T2("课后巩固", "Practise")}</h2>${quiz}${audio}</section>` : ""}
   <section><h2>${T2("继续学习", "Keep going")}</h2>${nextCard}${back}</section>
-  ${related || material ? `<section><h2>${T2("延伸学习", "Explore more")}</h2>${related}${material}</section>` : ""}
+  ${more.replace("%%B%%", "")}
   </div>`;
   };
   for (let li = 0; li < lessonPages.length; li++) {
@@ -4993,7 +4967,7 @@ ${AI_SCRIPT}
     <a href="${SITE}"><span class="lang-zh">首页</span><span class="lang-en">Home</span></a><span class="sep">/</span><a href="${SITE}${lesson.level}/">${lesson.level}</a><span class="sep">/</span><a href="${SITE}${lesson.level}/"><span class="lang-zh">语法课程</span><span class="lang-en">Grammar lessons</span></a><span class="sep">/</span><span class="breadcrumb-current"><span class="lang-zh">第 ${lsNum} 课</span><span class="lang-en">Lesson ${lsNum}</span></span>
   </nav>
   <nav class="ls-nav" aria-label="lesson navigation top">${lsSide(prevLesson, "ls-prev", "← 上一课", "← Previous")}<a class="ls-all" href="${SITE}${lesson.level}/"><span class="lang-zh">全部课文</span><span class="lang-en">All lessons</span></a>${lsSide(nextLesson, "ls-next", "下一课 →", "Next →")}</nav>`;
-    const lsSplit = lsPage ? lessonSplit(lesson.html, lesson.id) : null;
+    const lsSplit = lsPage || lesson.id === "lesson00" ? lessonSplit(lesson.html, lesson.id) : null;
     const LS_BTN = `<button type="button" class="ls-toc-btn" data-ls="head" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span><span class="lang-zh">本课目录</span><span class="lang-en">Contents</span></span><i aria-hidden="true"></i></button>`;
 
     // #3: rel prev/next links
@@ -5171,13 +5145,13 @@ ${sidebarMarkupHtml}
     ${prevHtml}
     ${nextHtml}
   </nav>`}
-  <article class="lesson active">${lsPage ? presentLesson(addQuizLinks(lsSplit.body, lesson.id, lessonLevel), lesson).replace(/(<h1 class="lesson-h1">[\s\S]*?<\/h1>)/, (m) => `<div class="ls-h">${m}${LS_BTN}</div>`) : presentLesson(addQuizLinks(lesson.html, lesson.id, lessonLevel), lesson)}</article>${lsPage ? `<script>${fs.readFileSync(path.join(__dirname, "site", "lesson-toc.js"), "utf-8")}</script>` : ""}
-  ${lsPage ? lessonEnd(lesson, realLesson(li, -1), realLesson(li, 1), lsSplit) : `<nav class="prev-next" aria-label="lesson navigation">
+  <article class="lesson active">${lsPage ? presentLesson(addQuizLinks(lsSplit.body, lesson.id, lessonLevel), lesson).replace(/(<h1 class="lesson-h1">[\s\S]*?<\/h1>)/, (m) => `<div class="ls-h">${m}${LS_BTN}</div>`) : presentLesson(addQuizLinks(lsSplit ? lsSplit.body : lesson.html, lesson.id, lessonLevel), lesson)}</article>${lsPage ? `<script>${fs.readFileSync(path.join(__dirname, "site", "lesson-toc.js"), "utf-8")}</script>` : ""}
+  ${lsSplit ? lessonEnd(lesson, realLesson(li, -1), realLesson(li, 1), lsSplit) : `<nav class="prev-next" aria-label="lesson navigation">
     ${prevHtml}
     ${nextHtml}
   </nav>
   ${listenLine(lessonLevel)}`}
-  ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${NOTES_SRC ? dsLatestHtml(lsPage) : ""}${affLessonCard()}
+  ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${NOTES_SRC ? dsLatestHtml(!!lsSplit) : ""}${affLessonCard()}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSeenHtml(lesson, nextLesson && /^lesson\d/.test(nextLesson.id) ? nextLesson : null) : ""}
@@ -5223,12 +5197,6 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
     var pct = boxes.length ? Math.round(done / boxes.length * 100) : 0;
     bar.style.width = pct + '%';
     text.textContent = done + ' / ' + boxes.length + ' (' + pct + '%)';
-    var sum = document.querySelector('[data-rv-sum]');
-    if (sum) {
-      var zh = (document.documentElement.lang || '').indexOf('zh') === 0, nx = null;
-      for (var i = 0; i < boxes.length; i++) if (!boxes[i].checked) { nx = boxes[i].closest('label').textContent.trim(); break; }
-      sum.innerHTML = (zh ? '复习进度 <b>' : 'Reviews <b>') + done + ' / ' + boxes.length + '</b>' + (nx ? (zh ? ' · 下次：' : ' · next: ') + nx : (zh ? ' · 都复习完了' : ' · all done'));
-    }
   }
   // A value is the time of the tick (ms; 1 before 2026-11-18), negative once
   // unticked, so sync.js can merge two devices' boxes by whichever was later.
@@ -5263,18 +5231,13 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
     });
   });
   document.addEventListener('jp-checks', applyChecks);   // ticks from another device arrived
-  // The kana page: the boxes are its review schedule, so the bar sits just above that list (two review
-  // lessons have boxes of their own in the text: no bar). Checklist pages: it tracks the whole page, under the H1.
-  var lesson = /^lesson\\d/.test(boxes[0].getAttribute('data-lesson'));
-  var anchor = lesson ? boxes[0].closest('ul') : document.querySelector('#content h1');
-  if (anchor && !(lesson && !anchor.closest('.rv-plan')) && !document.querySelector('.checklist-progress')) {
+  // Checklist pages: a bar for the whole page, under the H1. Two review lessons have lists of their own: no bar.
+  var anchor = /^lesson\\d/.test(boxes[0].getAttribute('data-lesson')) ? null : document.querySelector('#content h1');
+  if (anchor && !document.querySelector('.checklist-progress')) {
     var div = document.createElement('div');
     div.className = 'checklist-progress';
-    div.innerHTML = '<span class="progress-label">' + (lesson
-        ? '<span class="lang-zh">复习进度</span><span class="lang-en">Reviews done</span>'
-        : '<span class="lang-zh">已掌握</span><span class="lang-en">Learned</span>') +
-      '</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="progress-text">0 / 0</span>';
-    if (lesson) anchor.before(div); else anchor.after(div);
+    div.innerHTML = '<span class="progress-label"><span class="lang-zh">已掌握</span><span class="lang-en">Learned</span></span><div class="progress-bar"><div class="progress-fill"></div></div><span class="progress-text">0 / 0</span>';
+    anchor.after(div);
   }
   applyChecks();
 })();
@@ -9499,20 +9462,6 @@ table.word-table .collocs { display: block; margin-top: .25em; }
 table.word-table .colloc { display: block; font-size: .85em; color: var(--text-muted); line-height: 1.7; }
 table.word-table .colloc-ja { font-size: 1.1em; color: var(--text); margin-right: .2em; }
 
-/* A lesson's review schedule, folded (reviewPlanFold): one line until opened */
-details.rv-plan { margin: 1.6rem 0 1rem; padding: 0; border: 1px solid var(--border); border-radius: var(--radius-lg); background: none; }
-details.rv-plan > summary { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .9rem; padding: .75rem 2.6rem .75rem 1.1rem; cursor: pointer; list-style: none; background: none; border: 0; font-weight: 400; }
-details.rv-plan > summary::-webkit-details-marker { display: none; }
-details.rv-plan > summary::after { content: ""; position: absolute; right: 1.1rem; top: 50%; margin-top: -.35rem; width: .45rem; height: .45rem; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(45deg); transition: transform .15s; }
-details.rv-plan[open] > summary::after { transform: rotate(-135deg); margin-top: -.1rem; }
-details.rv-plan > summary h2 { margin: 0; padding: 0; border: 0; font-size: 1rem; color: var(--text); }
-details.rv-plan .rv-sum { color: var(--text-muted); font-size: .88rem; }
-details.rv-plan .rv-sum b { color: var(--text); font-weight: 600; }
-details.rv-plan > :not(summary) { margin-left: 1.1rem; margin-right: 1.1rem; }
-details.rv-plan .rv-what { margin-top: 0; color: var(--text-muted); font-size: .88rem; line-height: 1.6; }
-details.rv-plan .checklist-progress { margin: .4rem 1.1rem .4rem; }
-details.rv-plan > ul { margin-bottom: .8rem; }
-@media print { details.rv-plan { display: none; } }
 /* Checklist */
 .checklist-progress {
   background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg);
