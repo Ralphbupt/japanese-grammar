@@ -1575,7 +1575,7 @@
       var doc = new DOMParser().parseFromString(html, 'text/html'), h = doc.getElementById(p.slug), out = [];
       if (h && /^H[23]$/.test(h.tagName)) {
         for (var n = h; n && !(n !== h && n.tagName === h.tagName); n = n.nextElementSibling) {
-          n.querySelectorAll('rt, rp, .speak-btn, .quiz-link, script').forEach(function (x) { x.remove(); });
+          n.querySelectorAll('rt, rp, .speak-btn, .gp-acts, .gp-end, .quiz-link, script').forEach(function (x) { x.remove(); });
           out.push(n.textContent.replace(/[ \t]+/g, ' ').trim());
         }
       }

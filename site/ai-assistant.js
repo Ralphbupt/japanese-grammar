@@ -157,7 +157,7 @@
     return -1;
   }
   function textOf(root) {
-    root.querySelectorAll('rt, rp, .speak-btn, .ai-ex-btn, .lesson-meta, .related-grammar, .checklist-progress, script, style, input').forEach(function (n) { n.remove(); });
+    root.querySelectorAll('rt, rp, .speak-btn, .ai-ex-btn, .lesson-meta, .gp-acts, .gp-end, .related-grammar, .checklist-progress, script, style, input').forEach(function (n) { n.remove(); });
     root.querySelectorAll(isEn() ? '.lang-zh' : '.lang-en').forEach(function (n) { n.remove(); });
     root.querySelectorAll('tr').forEach(function (tr) {
       var cells = [].map.call(tr.querySelectorAll('td, th'), function (c) { return c.textContent.trim(); });
