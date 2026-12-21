@@ -15,7 +15,7 @@ This lesson covers "without…" and "can't help but / be bound to / be forced to
 | 持ち出す | もちだす | 带出去；（擅自）拿出去；提出（他动词）——把东西从原来的地方带走，也指在会上提出话题；「資料を持ち出す」把资料带出去；「話を持ち出す」提起某件事//(v, trans.) to take out; to carry off (without permission); to bring up — removing something from where it belongs, or raising a topic; 「資料を持ち出す」 to take documents out; 「話を持ち出す」 to bring a matter up |
 | 機密 | きみつ | 机密（名）——组织、国家不能对外公开的重要秘密；「機密情報」机密信息；「機密を漏らす」泄露机密//(n) secret; classified information — confidential matters of an organisation or state; 「機密情報」 classified information; 「機密を漏らす」 to leak secrets |
 | 稼働 | かどう | （机器、设备）运转；开工（名、可作动词）——「フル稼働」满负荷运转；「稼働率」开工率//(n, suru-verb) operation; running (of machines, plants) — 「フル稼働」 running at full capacity; 「稼働率」 the operating rate |
-| 和解 | わかい | 和解；和好（名、可作动词）——对立的双方停止争执，也是法律上的"庭外和解"；「和解が成立する」达成和解；「〜と和解する」与……和解//(n, suru-verb) reconciliation; settlement — two sides ending a dispute, also a legal settlement; 「和解が成立する」 a settlement is reached; 「〜と和解する」 to be reconciled with ~ |
+| 和解 | わかい | 和解；和好（名、可作动词）——对立的双方停止争执，也指法律上的和解（包括诉讼中在法院达成的和解）；「和解が成立する」达成和解；「〜と和解する」与……和解//(n, suru-verb) reconciliation; settlement — two sides ending a dispute, also a legal settlement; 「和解が成立する」 a settlement is reached; 「〜と和解する」 to be reconciled with ~ |
 | 揺さぶる | ゆさぶる | 摇动；震撼（他动词）——既指用力摇晃，也指强烈打动人心；「心を揺さぶる」震撼人心；「政界を揺さぶる」震动政坛//(v, trans.) to shake; to stir — physically shaking, or moving people deeply; 「心を揺さぶる」 to stir the heart; 「政界を揺さぶる」 to rock the political world |
 | 及ぼす | およぼす | 使波及；带来（影响、损害）（他动词）——「影響を及ぼす」带来影响；「被害を及ぼす」造成损害//(v, trans.) to exert; to cause (an effect, harm) to spread — 「影響を及ぼす」 to have an effect on; 「被害を及ぼす」 to cause damage |
 | 真相 | しんそう | 真相（名）——事件背后的真实情况；「真相を究明する」查明真相；「真相は闇の中」真相不明//(n) the truth (behind an incident) — 「真相を究明する」 to get to the bottom of it; 「真相は闇の中」 the truth remains a mystery |
@@ -480,7 +480,7 @@ Restrictions:
 
 **答案**
 
-1. なしに（前面是名词「相談」；「相談することなしに」也对，但空格前没有「こと」）
+1. なしに（前面是名词「相談」，所以用なしに；ことなしに要接动词辞书形。如果用动词，叙述事实时说「相談することなく」更自然）
 2. なしには（后项是否定「ありませんでした」；「なしに」也说得通，但后接否定时「なしには」最典型）
 3. ことなしに（前面是动词辞书形；「ことなしには」也可以）
 4. ずにはおかない（主语是"映像"这一事物，使役形＋ずにはおかない，必然引起观看者的反应）
@@ -518,7 +518,7 @@ Restrictions:
 
 **Answers**
 
-1. なしに (the word before it is the noun 「相談」; 「相談することなしに」 would also be correct, but there's no 「こと」 before the blank)
+1. なしに (the word before it is the noun 「相談」, so なしに; ことなしに needs a verb in dictionary form. With a verb, 「相談することなく」 is more natural for reporting a fact)
 2. なしには (the main clause is negative, 「ありませんでした」; 「なしに」 is also possible, but before a negative 「なしには」 is the textbook choice)
 3. ことなしに (it follows a verb in dictionary form; 「ことなしには」 also works)
 4. ずにはおかない (the subject is a thing, "the footage"; causative + ずにはおかない, bound to provoke a reaction in viewers)

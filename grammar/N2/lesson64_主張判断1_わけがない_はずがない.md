@@ -195,10 +195,10 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 
 ### 含义||Meaning
 :::zh
-"不可能……""怎么可能……"，表示说话人认为绝对不可能。常基于常识，语气主观、口语，常带情绪。在「〜ない」形里多数时候可以和「はずがない」互换。
+"不可能……""怎么可能……"，表示说话人认为绝对不可能。常基于常识，语气主观、口语，常带情绪。表示"不可能"时，多数情况下可以和「はずがない」互换（肯定的「わけだ」和「はずだ」意思不同，不能这样换）。
 :::
 :::en
-"There is no way…" or "it's impossible that…" — the speaker is sure it is out of the question. Often rests on common sense; subjective and colloquial, often with emotion. In the 「〜ない」 form it is usually interchangeable with 「はずがない」.
+"There is no way…" or "it's impossible that…" — the speaker is sure it is out of the question. Often rests on common sense; subjective and colloquial, often with emotion. In the sense of "it can't be," it is usually interchangeable with 「はずがない」 (the affirmative 「わけだ」 and 「はずだ」 differ in meaning and can't be swapped this way).
 :::
 
 ### 例句||Example Sentences
@@ -257,7 +257,7 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 :::
 :::en
 1. 彼は真面目な人だから、嘘をつく**はずがない**。(He's a serious person, so there's no way he'd lie.)
-2. 鍵をかけたはずだから、開いている**はずがない**。(I should have locked it, so it can't be open.)
+2. 鍵をかけたはずだから、開いている**はずがない**。(I'm pretty sure I locked it, so it can't be open.)
 3. まだ届いていない**はずがない**。先週送ったのだから。(It can't be that it hasn't arrived yet — I sent it last week.)
 4. こんなに高い店で、まずい**はずがない**。(At a restaurant this expensive, the food can't be bad.)
 5. 彼女が約束を忘れる**はずがない**。手帳に書いていたから。(She can't have forgotten the appointment — she wrote it in her planner.)
@@ -275,7 +275,7 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 > 「彼が犯人のはずがない」= 根据我所知道的，他不可能是犯人（有依据的否定）
 
 **核心区别：**
-- 在「〜ない」形里两者往往可以互换，意思都是"不可能"。  
+- 表示"不可能"时，两者往往可以互换（前面接肯定形、ない形都一样）。  
 - 「はずがない」→ 更强调"根据我掌握的情况"来看不可能  
 - 「わけがない」→ 更口语、更主观，常带"怎么可能！"的情绪  
 
@@ -293,7 +293,7 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 > 「彼が犯人のはずがない」 = based on what I know, he can't be the criminal (denial with grounds)
 
 **Core difference:**
-- In the 「〜ない」 form the two are often interchangeable; both mean "can't be".  
+- When they mean "can't be," the two are often interchangeable, whether the verb before them is affirmative or negative.  
 - 「はずがない」 → leans on "given what I know," it can't be  
 - 「わけがない」 → more colloquial and subjective, often with a "no way!" feeling  
 
@@ -410,7 +410,7 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 3. に相違ない（书面断定）
 4. はずがない（依据是「一週間前に出した」；「わけがない」也可以）
 5. わけがない（凭常识判断，带"怎么可能"的语气）
-6. はずがない（根据对那个孩子的了解）
+6. はずがない（根据对那个孩子的了解；带着“怎么可能”的语气说「わけがない」也可以）
 7. わけがない（常识上不可能）
 8. はずがない（依据是「確かにポケットに入れた」）
 9. 招待された以上、行かないわけにはいかない。
@@ -443,7 +443,7 @@ This lesson covers N2-level expressions for assertion and judgment. 「ないわ
 3. に相違ない (formal, written conviction)
 4. はずがない (the basis is 「一週間前に出した」; 「わけがない」 also works)
 5. わけがない (common sense, with a "no way!" tone)
-6. はずがない (based on what you know about the child)
+6. はずがない (based on what you know about the child; 「わけがない」 also works, with a "no way!" tone)
 7. わけがない (impossible by common sense)
 8. はずがない (the basis is 「確かにポケットに入れた」)
 9. 招待された以上、行かないわけにはいかない。

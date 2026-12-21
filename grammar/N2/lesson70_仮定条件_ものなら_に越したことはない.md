@@ -19,8 +19,8 @@ This lesson covers N2 grammar for "hypothetical conditions" and "advice." 「も
 | 遅刻 | ちこく | 迟到（名、可作动词）——指人迟到，电车晚点用「遅れる」；「授業に遅刻する」上课迟到；「遅刻しそうだ」快迟到了//(n, suru-verb) being late — of people; trains running late is 「遅れる」; 「授業に遅刻する」 to be late for class; 「遅刻しそうだ」 I'm about to be late |
 | 秘密 | ひみつ | 秘密（名）——「秘密を守る」保守秘密；「秘密が漏れる」秘密泄露//(n) secret — 「秘密を守る」 to keep a secret; 「秘密が漏れる」 a secret leaks out |
 | 漏れる | もれる | 泄露；漏出（自动词）——他动词是「漏らす」；「情報が漏れる」信息泄露；「水が漏れる」漏水//(v, intrans.) to leak (out) — transitive is 「漏らす」; 「情報が漏れる」 information leaks; 「水が漏れる」 water leaks |
-| 無断 | むだん | 擅自；未经允许（名）——多用「無断で」；「無断欠勤」无故缺勤；「無断で使う」擅自使用//(n) without permission or notice — 「無断欠勤」 absence without notice; 「無断で使う」 to use without permission |
-| 欠勤 | けっきん | 缺勤（名、可作动词）——只指工作，上学缺席是「欠席」；「無断欠勤」无故缺勤；「病気で欠勤する」因病缺勤//(n, suru-verb) absence from work — school absence is 「欠席」; 「無断欠勤」 not showing up without notice; 「病気で欠勤する」 to be off sick |
+| 無断 | むだん | 擅自；未经允许（名）——多用「無断で」；「無断欠勤」擅自缺勤（没请假）；「無断で使う」擅自使用//(n) without permission or notice — 「無断欠勤」 absence without notice; 「無断で使う」 to use without permission |
+| 欠勤 | けっきん | 缺勤（名、可作动词）——只指工作，上学缺席是「欠席」；「無断欠勤」擅自缺勤（没请假）；「病気で欠勤する」因病缺勤//(n, suru-verb) absence from work — school absence is 「欠席」; 「無断欠勤」 not showing up without notice; 「病気で欠勤する」 to be off sick |
 | 早寝早起き | はやねはやおき | 早睡早起（名）——「早寝早起きを心がける」注意早睡早起；「早寝早起きに越したことはない」最好早睡早起//(n) early to bed, early to rise — 「早寝早起きを心がける」 to try to keep early hours; 「早寝早起きに越したことはない」 early hours are best |
 | 規則正しい | きそくただしい | 有规律的（形容词）——「規則正しい生活」有规律的生活；「規則正しく食べる」按时吃饭//(i-adj) regular; orderly — 「規則正しい生活」 a regular routine; 「規則正しく食べる」 to eat at regular times |
 | 栄養 | えいよう | 营养（名）——「栄養バランス」营养均衡；「栄養をとる」摄取营养//(n) nutrition; nourishment — 「栄養バランス」 nutritional balance; 「栄養をとる」 to get nourishment |
@@ -313,22 +313,24 @@ Another use that often comes up on the test is a dare: 「やれるものなら�
 
 ### 接续||Conjugation
 :::zh
-- 动词普通形 + ものがある
-- い形容词普通形 + ものがある
+- 动词辞书形／ない形 + ものがある
+- い形容词（〜い）+ ものがある
 - な形容词词干 + な + ものがある
+- 说过去的感受时，变的是后面的「ある」：「懐かしいものがあった」
 :::
 :::en
-- Verb plain form + ものがある
-- i-adjective plain form + ものがある
+- Verb dictionary form / ない-form + ものがある
+- i-adjective (〜い) + ものがある
 - na-adjective stem + な + ものがある
+- For a past impression, 「ある」 is what changes: 「懐かしいものがあった」
 :::
 
 ### 含义||Meaning
 :::zh
-"有一种……的感觉""让人觉得……"，表达说话人主观的、感性的印象或感受。多用于正面评价。
+"有一种……的感觉""让人觉得……"，表达说话人主观的、感性的印象或感受。正面、负面的感受都可以说：「人を引きつけるものがある」（有吸引人的地方）、「この条件は厳しいものがある」（这个条件让人觉得相当苛刻）。
 :::
 :::en
-"There is something (about it)..." / "It has a quality of..." — expresses the speaker's subjective, emotional impression. Often used for positive evaluations.
+"There is something (about it)..." / "It has a quality of..." — expresses the speaker's subjective, emotional impression. It works for both positive and negative impressions: 「人を引きつけるものがある」 (there is something captivating about it), 「この条件は厳しいものがある」 (these terms are rather tough).
 :::
 
 ### 例句||Example Sentences

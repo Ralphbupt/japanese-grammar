@@ -9,11 +9,11 @@
 :::
 
 :::zh
-这些语法是书面正式表达，本质上是助词「で」「に」的升级版。口语中用简单助词就够了，但阅读和考试中大量出现。
+这些表达在阅读和考试中大量出现。其中「において」「に対して」偏书面正式，口语里常用助词「で」「に」代替；「について」「によって」「をもとに」口语里也常用，一般不能直接换成「で」「に」。
 :::
 
 :::en
-These grammar points are formal written expressions — essentially upgraded versions of the particles 「で」 and 「に」. Simple particles suffice in conversation, but these appear frequently in reading and exams.
+These expressions appear frequently in reading and exams. 「において」 and 「に対して」 are on the formal side, and in conversation the particles 「で」 and 「に」 often take their place; 「について」, 「によって」 and 「をもとに」 are common in speech too and usually cannot simply be replaced by 「で」 or 「に」.
 :::
 
 ## 本课单词表||Vocabulary
@@ -145,7 +145,7 @@ Noun + において + predicate (modifies the rest of the sentence, like 「で�
 
 ### ② 原因||② Cause
 :::zh
-- 地震**によって**、多くの建物が壊れた。（因为地震，很多建筑倒塌了。）
+- 地震**によって**、多くの建物が壊れた。（因为地震，很多建筑毁坏了。）
 - 台風**による**被害が大きかった。（台风造成的损害很大。）
 :::
 :::en
@@ -222,11 +222,11 @@ Noun + において + predicate (modifies the rest of the sentence, like 「で�
 | において | 在……（场所/方面） | で |
 | に対して | 对于…… | に |
 | について | 关于…… | のこと |
-| によって | 通过/因为/取决于 | で/のせいで |
+| によって | 通过/因为/取决于 | 手段、原因：で（坏结果也可用のせいで）；取决于：口语也用によって |
 | を通じて | 通过/贯穿 | で/ずっと |
-| をもとに | 以……为基础 | を参考に／をベースに |
+| をもとに | 以……为基础 | をベースに |
 
-> 这些语法本质上是助词「で」「に」的书面升级版。口语中用简单助词就够了，但阅读/考试中大量出现。
+> 「において」「に対して」偏书面，口语里常用「で」「に」代替；「について」「によって」「をもとに」口语里也常用，一般不能直接换成「で」「に」。
 :::
 :::en
 | Expression | Meaning | Colloquial equivalent |
@@ -234,11 +234,11 @@ Noun + において + predicate (modifies the rest of the sentence, like 「で�
 | において | In / at | で |
 | に対して | Toward / regarding | に |
 | について | About / regarding | のこと |
-| によって | Through / due to / depending on | で/のせいで |
+| によって | Through / due to / depending on | means, cause: で (のせいで only for bad results); depending on: によって is used in speech too |
 | を通じて | Through / throughout | で/ずっと |
-| をもとに | Based on | を参考に／をベースに |
+| をもとに | Based on | をベースに |
 
-> These are essentially formal, written upgrades of 「で」 and 「に」. Simple particles suffice in speech, but these appear frequently in reading and exams.
+> 「において」 and 「に対して」 are formal, and speech often uses 「で」 and 「に」 instead; 「について」, 「によって」 and 「をもとに」 are common in speech too and usually cannot simply be replaced by 「で」 or 「に」.
 :::
 
 ## 复习计划||Review Schedule

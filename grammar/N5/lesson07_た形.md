@@ -282,7 +282,7 @@ Verb た-form + り … verb た-form + り + する
 :::zh
 1. 休みの日は本を読ん**だり**、映画を見**たりします**。（休息日看看书、看看电影什么的。）
 2. 週末は友達と遊ん**だり**、買い物し**たりした**。（周末和朋友玩了玩、逛了逛街。）
-3. 最近、天気が暑かっ**たり**、寒かっ**たりする**。（最近天气忽冷忽热。）
+3. 最近、暑かっ**たり**、寒かっ**たりする**。（最近天气忽冷忽热。）
 4. この店は安かっ**たり**、高かっ**たりする**。（这家店价格忽高忽低。）
 5. 電車の中で音楽を聴い**たり**、ゲームをし**たりしています**。（在电车上听听音乐、玩玩游戏。）
 6. 日曜日は掃除し**たり**、散歩し**たりします**。（周日打扫打扫、散散步什么的。）
@@ -292,7 +292,7 @@ Verb た-form + り … verb た-form + り + する
 :::en
 1. 休みの日は本を読ん**だり**、映画を見**たりします**。（On days off I do things like read books and watch movies.）
 2. 週末は友達と遊ん**だり**、買い物し**たりした**。（Over the weekend I hung out with friends, went shopping, and so on.）
-3. 最近、天気が暑かっ**たり**、寒かっ**たりする**。（The weather has been alternately hot and cold lately.）
+3. 最近、暑かっ**たり**、寒かっ**たりする**。（The weather has been alternately hot and cold lately.）
 4. この店は安かっ**たり**、高かっ**たりする**。（The prices at this shop go up and down.）
 5. 電車の中で音楽を聴い**たり**、ゲームをし**たりしています**。（On the train I listen to music, play games, and such.）
 6. 日曜日は掃除し**たり**、散歩し**たりします**。（On Sundays I clean the house, go for walks, and the like.）
@@ -409,7 +409,7 @@ Verb た-form + ばかり
 | | たばかり | たところ |
 |---|---|---|
 | 含义 | 主观感觉"刚刚" | 客观上刚刚完成 |
-| 时间幅度 | 可以是几小时甚至几天前 | 几乎是"此刻" |
+| 时间幅度 | 可以是几小时、几天，甚至几个月前 | 几乎是"此刻" |
 | 例 | 先月引っ越したばかりだ。（上个月刚搬的家。→ 主观上觉得刚搬） | 今ご飯を食べたところだ。（现在刚吃完饭。→ 就是此刻） |
 :::
 
@@ -417,7 +417,7 @@ Verb た-form + ばかり
 | | たばかり | たところ |
 |---|---|---|
 | Meaning | Subjective feeling of "just" | Objectively just completed |
-| Time span | Can be hours or even days ago | Almost "this very moment" |
+| Time span | Can be hours, days or even months ago | Almost "this very moment" |
 | Example | 先月引っ越したばかりだ。（I moved last month — still feels recent.） | 今ご飯を食べたところだ。（I literally just finished eating.） |
 :::
 

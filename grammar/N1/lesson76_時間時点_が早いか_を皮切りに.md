@@ -1,11 +1,11 @@
 # Lesson 76 – 時間・時点 — が早いか/や否や/なり/そばから/てからというもの/を皮切りに/に至って||Time & Timing — が早いか/や否や/なり/そばから/てからというもの/を皮切りに/に至って
 
 :::zh
-这是N1的第一课，学习表示时间和时点的语法。「が早いか」「や否や」「なり」都表示"一……就……"，但语体、主语和后项的限制各不相同，是N1文法题最爱考的一组；「そばから」表示刚做完就被抵消、反复发生；「てからというもの」表示自从某事以后状态一直改变；「を皮切りに」表示以某事为开端，接连发生；「に至って」「に至っても」「に至るまで」表示事情发展到某个极端地步。这些语法多见于新闻、评论和小说，几乎都只用于叙述已经发生的事实。
+这是N1的第一课，学习表示时间和时点的语法。「が早いか」「や否や」「なり」都表示"一……就……"，但语体、主语和后项的限制各不相同，是N1文法题最爱考的一组；「そばから」表示刚做完就被抵消、反复发生；「てからというもの」表示自从某事以后状态一直改变；「を皮切りに」表示以某事为开端，接连发生；「に至って」「に至っても」「に至るまで」表示事情发展到某个极端地步。这些语法多见于新闻、评论和小说。其中「が早いか」「や否や」「なり」只用于叙述已经发生的事实。
 :::
 
 :::en
-This is the first N1 lesson, covering grammar for time and timing. 「が早いか」, 「や否や」 and 「なり」 all mean "no sooner had… than…", but they differ in register, in who the subject can be and in what can follow — a favourite set for N1 grammar questions. 「そばから」 means something is undone as soon as it is done, over and over; 「てからというもの」 means things have been different ever since; 「を皮切りに」 means a series of events starting with one; and 「に至って」, 「に至っても」 and 「に至るまで」 describe things reaching an extreme point. These patterns appear mostly in news, essays and fiction, and nearly all of them describe facts that have already happened.
+This is the first N1 lesson, covering grammar for time and timing. 「が早いか」, 「や否や」 and 「なり」 all mean "no sooner had… than…", but they differ in register, in who the subject can be and in what can follow — a favourite set for N1 grammar questions. 「そばから」 means something is undone as soon as it is done, over and over; 「てからというもの」 means things have been different ever since; 「を皮切りに」 means a series of events starting with one; and 「に至って」, 「に至っても」 and 「に至るまで」 describe things reaching an extreme point. These patterns appear mostly in news, essays and fiction. 「が早いか」, 「や否や」 and 「なり」 only describe facts that have already happened.
 :::
 
 ## 本课单词表||Vocabulary
@@ -524,7 +524,7 @@ Restrictions:
 | に至るまで | 乃至……；连……都 | 范围之广，常与「から」呼应 |
 
 > 「に至って」和「に至っても」意思正好相反：前者是"到这地步终于做了"，后者是"到这地步还是没做"。  
-> 「に至っては」不是时间，而是"举出最极端的一个"，前面一般先有整体描述。  
+> 「に至っては」最常见的用法是"举出最极端的一个"，前面一般先有整体描述。但接在「ここ」「この段階」等词后面时，意思是"到了这个地步"：「事ここに至っては、辞任するほかない」（事已至此，只有辞职了）。  
 > 「に至るまで」比单纯的「まで」语气更强、更书面，强调连细枝末节都包括在内。  
 > 另外，「〜に至る」本身也常单独使用：「事故に至った経緯」（导致事故的经过）、「現在に至る」（一直到现在）。
 :::
@@ -537,7 +537,7 @@ Restrictions:
 | に至るまで | right down to… / even… | the wide range; often paired with 「から」 |
 
 > 「に至って」 and 「に至っても」 are opposites: the first is "it got this far, and then they finally acted," the second "it got this far, and they still didn't."  
-> 「に至っては」 isn't about time — it picks out the most extreme case, usually after a general statement.  
+> 「に至っては」 most often picks out the most extreme case, usually after a general statement. After words like 「ここ」 or 「この段階」, though, it means "now that things have come to this": 「事ここに至っては、辞任するほかない」 (now that it has come to this, there is no choice but to resign).  
 > 「に至るまで」 is stronger and more formal than plain 「まで」, stressing that even the smallest details are included.  
 > 「〜に至る」 is also common on its own: 「事故に至った経緯」 (how the accident came about), 「現在に至る」 (up to the present).
 :::

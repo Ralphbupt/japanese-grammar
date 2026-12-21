@@ -1,11 +1,11 @@
 # Lesson 27 – 敬語入门 + 尊敬語||Lesson 27 – Keigo Intro + Sonkeigo
 
 :::zh
-日语的"敬语"分三套系统：**丁寧語**（です／ます——你已经会了）、**尊敬語**（抬高对方）、**謙譲語**（自谦）。N4 阶段开始正式学后两者。**尊敬語不是用更礼貌的说法，而是换一套完全不同的动词**——这是中文母语者最容易踩的坑。本课先讲尊敬語的两条路：**特殊敬语动词**和**通用模板**。
+日语的"敬语"分三套系统：**丁寧語**（です／ます——你已经会了）、**尊敬語**（抬高对方）、**謙譲語**（自谦）。N4 阶段开始正式学后两者。**尊敬語不只是加上です／ます：常用动词要换成另一个动词，其他动词要套固定的形式**——这是中文母语者最容易踩的坑。本课先讲尊敬語的两条路：**特殊敬语动词**和**通用模板**。
 :::
 
 :::en
-Japanese keigo (honorific language) has three systems: **丁寧語** (です／ます — you already know), **尊敬語** (elevating the listener/subject), and **謙譲語** (humbling yourself). N4 introduces the latter two formally. **Sonkeigo isn't about adding politeness markers — it uses entirely different verbs**, which is the biggest stumbling block for Chinese-native learners. This lesson covers the two paths into sonkeigo: **special honorific verbs** and the **universal template**.
+Japanese keigo (honorific language) has three systems: **丁寧語** (です／ます — you already know), **尊敬語** (elevating the listener/subject), and **謙譲語** (humbling yourself). N4 introduces the latter two formally. **Sonkeigo is more than adding です／ます: the most common verbs are replaced by different verbs, and the rest take a fixed pattern**, which is the biggest stumbling block for Chinese-native learners. This lesson covers the two paths into sonkeigo: **special honorific verbs** and the **universal template**.
 :::
 
 ## 本课单词表||Vocabulary
@@ -39,7 +39,7 @@ Japanese keigo (honorific language) has three systems: **丁寧語** (です／�
 
 ### 含义||Meaning
 :::zh
-日语社会区分**说话对象的地位 + 说话场合的正式度**。同一句话"老师吃饭了吗？"，根据对方是同学/老师/客户，要用三套完全不同的动词形态。
+日语社会区分**说话对象的地位 + 说话场合的正式度**。同样是"吃了"，一般客气地说、说老师或客户吃了、在上级面前说自己吃了，要用三种不同的动词形态。
 
 | 系统 | 谁的动作 | 例 |
 |---|---|---|
@@ -55,7 +55,7 @@ Japanese keigo (honorific language) has three systems: **丁寧語** (です／�
 :::
 
 :::en
-Japanese society distinguishes **the listener's status + the formality of the situation**. The same sentence "Did the teacher eat?" uses three completely different verb forms depending on whether you're talking to a classmate, the teacher, or a client.
+Japanese society distinguishes **the listener's status + the formality of the situation**. The same "ate" takes three different verb forms: a generally polite one, one for what a teacher or client did, and one for what you yourself did when speaking to a superior.
 
 | System | Whose action | Example |
 |---|---|---|
@@ -72,13 +72,13 @@ Japanese society distinguishes **the listener's status + the formality of the si
 
 ### 中文母语者易错点||Common Pitfalls for Chinese Speakers
 :::zh
-1. **中文表敬意主要靠"您""请"，日语敬语换整个动词**——不能直接套中文思维"加个尊敬字"。
+1. **中文表敬意主要靠"您""请"，日语敬语要改变动词本身（换动词或套固定形式）**——不能直接套中文思维"加个尊敬字"。
 2. **绝不能对自己的动作用尊敬語**——比如不能说"私が**召し上がりました**"（这是侮辱对方又抬高自己，社死现场）。
 3. **同辈、家人之间不用敬语**——商务场合**对外人**说话时，"我家社长"也要降级讲（即使他实际是你公司最高级别）。这是日语社交规则里最反直觉的一条。
 :::
 
 :::en
-1. Chinese expresses respect mainly with 您 / 请, Japanese **swaps the entire verb** — can't just "add a polite marker".
+1. Chinese expresses respect mainly with 您 / 请, Japanese **changes the verb itself (a different verb or a fixed pattern)** — you can't just add a word like 您 or 请.
 2. **Never use sonkeigo for your own actions** — saying "私が召し上がりました" insults the listener while elevating yourself.
 3. **No keigo with peers or family** — in business, even when referring to your own company president, when speaking to outsiders, you **downgrade to humble form** (very counterintuitive but core to Japanese social etiquette).
 :::
@@ -176,7 +176,8 @@ For welcoming guests, 「来る」 also has the more formal 「お越しにな�
 
 - 1 类、2 类动词都适用此模板
 - **3 类动词**（来る／する）和**ます形词干只有一拍的动词**（見る→見、着る→着、寝る→寝）不能套——这些必须用特殊敬语动词
-- 汉语动词用「ご～」，和语动词用「お～」——这个规律 90% 适用，10% 例外（如「お電話」）需要单独记
+- 汉语动词用「ご～」，和语动词用「お～」——大多数情况适用，少数例外（如「お電話」）需要单独记
+- 不是所有する动词都能套「ご〜になります」：「勉強する」「運転する」「コピーする」等要说「勉強なさいます／勉強されます」；拿不准时用「〜なさいます」或「〜されます」
 :::
 
 :::en
@@ -195,7 +196,8 @@ For welcoming guests, 「来る」 also has the more formal 「お越しにな�
 
 - Works for Type 1 and Type 2 verbs
 - **Doesn't work** for Type 3 (来る / する) or verbs whose masu-stem is a single mora (見る→見, 着る→着, 寝る→寝) — those need special honorific verbs
-- Native verbs use 「お〜」, Sino-Japanese verbs use 「ご〜」 — 90% rule with ~10% exceptions (like お電話)
+- Native verbs use 「お〜」, Sino-Japanese verbs use 「ご〜」 — true most of the time, with a few exceptions (like お電話)
+- Not every する verb takes 「ご〜になります」: 「勉強する」, 「運転する」, 「コピーする」 and others use 「勉強なさいます／勉強されます」 instead; when unsure, use 「〜なさいます」 or 「〜されます」
 :::
 
 ### 例句||Example Sentences
@@ -225,10 +227,10 @@ For welcoming guests, 「来る」 also has the more formal 「お越しにな�
 :::zh
 **特殊敬语动词 vs お〜になる 模板**：
 
-如果一个动词**有特殊敬语形式**，**优先用特殊敬语形式**。有些动词套模板也常用（如「お飲みになる」「お休みになる」），但下面这几个套模板是错的：
+如果一个动词**有特殊敬语形式**，**优先用特殊敬语形式**。有些动词套模板也常用（如「お飲みになる」「お休みになる」），但下面这几个一般不套模板，考试中也按特殊形式答：
 
 ```
-❌ お食べになります        → 错（食べる 有特殊敬语 召し上がる）
+△ お食べになります        → 有人用，但标准说法是 召し上がる
 ✓ 召し上がります           → 对
 
 ❌ お見になります          → 错（見る 有特殊敬语 ご覧になる）
@@ -247,10 +249,10 @@ For welcoming guests, 「来る」 also has the more formal 「お越しにな�
 :::en
 **Special honorific verbs vs. お〜になる template**:
 
-When a verb **has a special honorific form**, **prefer that form**. A few verbs are also commonly used with the template (e.g. 「お飲みになる」「お休みになる」), but the ones below are wrong with it:
+When a verb **has a special honorific form**, **prefer that form**. A few verbs are also commonly used with the template (e.g. 「お飲みになる」「お休みになる」), but the ones below normally don't take it, and tests expect the special form:
 
 ```
-❌ お食べになります        → wrong (食べる has the special form 召し上がる)
+△ お食べになります        → heard, but the standard form is 召し上がる
 ✓ 召し上がります           → correct
 
 ❌ お見になります          → wrong (見る has the special form ご覧になる)
@@ -317,18 +319,18 @@ Special honorifics ≈ お〜になる > 〜(ら)れる > 丁寧語
 :::zh
 1. 部長は何時に**来られます**か。（部长几点来？）
 2. 社長はこの本を**読まれました**。（社长读了这本书。）
-3. お客様、いつ**帰られます**か。（客人您什么时候回去？）
+3. 課長、いつ**帰られます**か。（科长，您什么时候回去？）
 :::
 
 :::en
 1. 部長は何時に来られますか。(What time will the department head arrive?)
 2. 社長はこの本を読まれました。(The president read this book.)
-3. お客様、いつ帰られますか。(Customer, when will you be heading back?)
+3. 課長、いつ帰られますか。(When will you be heading back? — to your section chief)
 :::
 
 ### 辨析||Comparison
 :::zh
-**〜（ら）れる 的尊敬用法 vs 受身用法**：完全靠**句子语境**判断。
+**〜（ら）れる 的尊敬用法 vs 受身用法**：靠**助词和语境**判断。
 
 ```
 部長が手紙を書かれました。
@@ -336,11 +338,11 @@ Special honorifics ≈ お〜になる > 〜(ら)れる > 丁寧語
   ② 部长被(某人)写了信（间接受身：别人写信（如投诉信）给部长带来影响，极罕见）— 1%
 ```
 
-只有当语境**明显**是"被某人做了某事"时才理解为受身。日常对话里看到这种结构，**默认按尊敬理解**。
+判断线索：主语是上级、句中没有「〜に」（动作者）→ 一般按**尊敬**理解；有「人＋に」（部長**に**呼ばれました＝被部长叫去了），或主语是物（この寺は 100 年前に建てられました）→ 是**受身**。
 :::
 
 :::en
-**〜(ら)れる as sonkeigo vs. passive**: disambiguate by **context only**.
+**〜(ら)れる as sonkeigo vs. passive**: disambiguate by **particles and context**.
 
 ```
 部長が手紙を書かれました。
@@ -348,7 +350,7 @@ Special honorifics ≈ お〜になる > 〜(ら)れる > 丁寧語
   ② The department head had a letter written (about/to him) by someone (indirect passive: someone else's letter, e.g. a complaint, affects him; very rare) — 1%
 ```
 
-Default interpretation: sonkeigo (99% of cases). Read as passive only when context clearly demands it.
+Clues: if the subject is a superior and no 「〜に」 marks a doer, read it as **sonkeigo**; if there is a person + に (部長**に**呼ばれました = I was called in by the manager) or the subject is a thing (この寺は 100 年前に建てられました), it is **passive**.
 :::
 
 ---

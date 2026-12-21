@@ -128,7 +128,7 @@ E.g.: できっこない, わかりっこない, 勝てっこない
 
 ### 含义||Meaning
 :::zh
-"绝对不可能做到"。口语表达，语气很强烈，比「〜はずがない」更随意。
+"绝对不可能（做到、发生）"。口语表达，语气很强烈，比「〜はずがない」更随意。
 :::
 :::en
 "There's absolutely no way it can happen." A colloquial expression with strong emphasis — more casual than 「〜はずがない」.
@@ -186,7 +186,7 @@ E.g.: できっこない, わかりっこない, 勝てっこない
 | 〜得ない | えない | あり**えない** |
 | 〜得た | えた | あり**えた** |
 
-⚠️ 肯定形有两种读法（うる/える），否定形只读「えない」。
+⚠️ 只有辞书形「得る」有两种读法（うる/える），其他活用形都读「え」：ありえない、ありえます、ありえた。
 :::
 :::en
 Verb masu-stem + 得る (うる/える) / 得ない (えない)
@@ -197,15 +197,15 @@ Verb masu-stem + 得る (うる/える) / 得ない (えない)
 | 〜得ない | えない | あり**えない** |
 | 〜得た | えた | あり**えた** |
 
-⚠️ The affirmative can be read either way (うる/える); the negative is only 「えない」.
+⚠️ Only the dictionary form 「得る」 can be read either way (うる/える); every other form uses 「え」: ありえない, ありえます, ありえた.
 :::
 
 ### 含义||Meaning
 :::zh
-"有可能发生/不可能发生"。表示理论上的可能性，比较书面和正式。「ありえない」是最常见的口语用法。
+"有可能（发生）/不可能（发生）、无法……"。表示理论上的可能性，比较书面和正式。不能用来说个人的能力或许可：×私は日本語を話しうる → ○話せる。「ありえない」是最常见的口语用法。
 :::
 :::en
-"Can possibly happen / cannot possibly happen." Expresses theoretical possibility, somewhat formal and literary. 「ありえない」 is the most common colloquial usage.
+"Can possibly (happen) / cannot possibly (happen), be impossible to…" Expresses theoretical possibility, somewhat formal and literary. It is not used for personal ability or permission: ×私は日本語を話しうる → ○話せる. 「ありえない」 is the most common colloquial usage.
 :::
 
 ### 例句||Example Sentences
@@ -286,7 +286,7 @@ Verb masu-stem + 得る (うる/える) / 得ない (えない)
 
 1\. a　2. b　3. b　4. c　5. b
 
-6. あんなにたくさんの料理は一人で食べきれない。
+6. あんなにたくさんの料理は一人では食べきれない。
 7. 一日で全部覚えるなんて、できっこない。
 8. 誰でもミスをしうる。
 9. やると決めたら、やりきるつもりだ。
@@ -326,7 +326,7 @@ Verb masu-stem + 得る (うる/える) / 得ない (えない)
 
 1\. a　2. b　3. b　4. c　5. b
 
-6. あんなにたくさんの料理は一人で食べきれない。
+6. あんなにたくさんの料理は一人では食べきれない。
 7. 一日で全部覚えるなんて、できっこない。
 8. 誰でもミスをしうる。
 9. やると決めたら、やりきるつもりだ。
