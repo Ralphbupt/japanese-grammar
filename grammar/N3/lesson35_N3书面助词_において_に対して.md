@@ -80,10 +80,12 @@ Noun + において + predicate (modifies the rest of the sentence, like 「で�
 
 ### 接続||Conjugation
 :::zh
-名词 + に対して / に対する + 名词
+- 表示对象（含义①）：名词 + に対して / に対する + 名词
+- 表示对比（含义②）：普通形 + **のに対して**（な形容词和名词用「な」：静か**な**のに対して、学生**な**のに対して）
 :::
 :::en
-Noun + に対して / に対する + Noun
+- Target (meaning ①): Noun + に対して / に対する + Noun
+- Contrast (meaning ②): plain form + **のに対して** (な-adjectives and nouns take な: 静か**な**のに対して, 学生**な**のに対して)
 :::
 
 ### 含义①：对于……（对象）||Meaning ①: Toward / Regarding
