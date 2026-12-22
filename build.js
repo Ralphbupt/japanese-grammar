@@ -304,8 +304,6 @@ const FEEDBACK_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "feedback.j
 const FEEDBACK_JS_HASH = require("crypto").createHash("md5").update(FEEDBACK_JS_SRC).digest("hex").slice(0, 8);
 // Practice / mock test / flashcard pages; QUIZ_PUBLIC and QUIZ_LINKS are set in build-quiz.js.
 const { buildQuiz, loadLevel: loadQuizLevel, LEVELS: QUIZ_LEVELS, TYPES: QUIZ_TYPES, MOCK: QUIZ_MOCK, QUIZ_PUBLIC, QUIZ_LINKS, AUDIO_REQUESTS: QUIZ_AUDIO_REQUESTS, ABOVE_LEVEL, aboveLevel, CK_IMG_DIR: QUIZ_CK_IMG_DIR } = require("./build-quiz");
-// The flashcard deck's grammar points (the /{lv}-cards/ pages list them); main() only runs from the command line.
-const { lessonIndex } = require("./build-anki");
 const SETTINGS_JS_HASH = require("crypto").createHash("md5").update(fs.readFileSync(path.join(__dirname, "site", "settings-modal.js"))).digest("hex").slice(0, 8);
 // With it, on every page: sign-in and progress sync (site/sync.js), which fills
 // the account part of the settings dialog.
@@ -6527,12 +6525,6 @@ html.theme-dark .qs-v-ok { color: #4cc98a; } html.theme-dark .qs-opt.qs-right { 
 @media (max-width: 700px) { .q-gd-types { columns: 2; } .q-gd-stats { grid-template-columns: repeat(2, 1fr); } .q-gd > summary { padding: .8rem .85rem; gap: .7rem; } .q-gd-body { padding: .3rem .85rem 1rem; } }
 @media (max-width: 420px) { .q-gd-types { columns: 1; } }
 @media (max-width: 600px) { .quiz-about .lesson-list { columns: 1; } }
-.cards-index { columns: 2; column-gap: 2rem; }
-.cards-index section { break-inside: avoid; margin-bottom: 1rem; }
-.cards-index h3 { font-size: 1rem; margin: 0 0 .3rem; }
-.cards-index ul { margin: 0; padding-left: 1.2rem; }
-.cards-index li { margin: .15rem 0; }
-@media (max-width: 600px) { .cards-index { columns: 1; } }
 @media (max-width: 600px) { #content { padding: 1.2rem max(1rem, var(--sar)) 3rem max(1rem, var(--sal)); } }
 ${minifyCss(QUIZ_CSS)}
 </style>
@@ -6760,29 +6752,9 @@ ${(() => {
 ${lessonList}</section>`;
     }
     // The deck's home (aileen, 2026-12-22: Phase 4.3): quiz.js draws today's work and the deck's figures into #quiz-app;
-    // what follows is in the page, folded — the deck's index belongs to the figures above it. #deck and #help open their part.
-    const deckN = cardIndex(level).reduce((a, g) => a + g.pts.length, 0), CHEV = '<svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+    // what follows is in the page. No list of the points here: 语法清单 is that (Phase 4.3.1). #help opens the help.
+    const CHEV = '<svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
     return `<section class="quiz-about cd-more gl-more">
-<details class="gl-fold" id="deck"><summary><h3>${L("查看卡组目录", "See what's in the deck")}</h3>${deckN ? `<span>${L(`${deckN} 个语法点`, `${deckN} points`)}</span>` : ""}</summary><div>
-${(() => {
-      // Every card's grammar point, by lesson, each linking to its section of the lesson.
-      const groups = cardIndex(level), n = groups.reduce((a, g) => a + g.pts.length, 0);
-      if (!n) return lessonList;
-      const esc = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-      const item = ({ e, slug, head }) => {
-        // Labelled as the lesson heading reads in the page's language (the card's
-        // term is cut short on headings like "〜やすい（…）/ 〜にくい（…）");
-        // the card's term and gloss when there is no heading text.
-        const h = en ? head.en : head.zh;
-        let term = h || (en ? e[4] : e[3]), desc = h ? "" : en ? e[6] : e[5];
-        if (en && hasSC(desc)) desc = "";
-        const gloss = desc && !term.includes(desc) ? ` — ${esc(desc)}` : "";
-        return `<li><a href="${SITE_PATH}${e[2]}/${slug ? `#${encodeURIComponent(slug)}` : ""}">${esc(term)}</a>${gloss}</li>`;
-      };
-      return `<p>${L(`这套卡片有 ${n} 个 ${level} 语法点，按课排列，和卡片出现的顺序一致。点语法点跳到课文里讲它的那一节（接续、含义、例句、易混辨析）。`, `The ${n} ${level} grammar points in this deck, in lesson order, the order new cards come in. Click a point to open its section of the lesson: how it attaches, what it means, examples and look-alikes.`)}</p>
-<div class="cards-index">${groups.map((g) => `<section><h3><a href="${SITE_PATH}${g.l.id}/">${g.l.id.replace("lesson", "Lesson ")} · ${en && EN_TITLES[g.l.id] ? escT(EN_TITLES[g.l.id]) : `<span lang="ja">${JA_TITLES[g.l.id] || g.l.id}</span>`}</a></h3><ul>${g.pts.map(item).join("")}</ul></section>`).join("\n")}</div>`;
-    })()}
-</div></details>
 <a class="cd-mine" data-nav="learn_link" href="${SITE_PATH}my-grammar/"><span><b>${L("我的语法卡", "My grammar cards")}</b>${L("查看自己收藏的语法和从错题中收录的卡片。", "The points you saved, and the ones from questions you missed.")}</span>${CHEV}</a>
 <details class="gl-fold" id="help"><summary><h3>${L("如何使用语法卡？", "How do the cards work?")}</h3></summary><div>
 <h3>${L("认卡与填空卡", "Recognition and fill-in cards")}</h3>
@@ -6809,24 +6781,6 @@ ${(() => {
 </div></details>
 <script>(function(){function f(){var d;try{d=document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}d=d&&d.closest('.cd-more details');if(d){d.open=true;setTimeout(function(){document.getElementById(decodeURIComponent(location.hash.slice(1))).scrollIntoView()},0)}}f();addEventListener('load',f);addEventListener('hashchange',f);[].forEach.call(document.querySelectorAll('.cd-more details'),function(d){d.addEventListener('toggle',function(){if(d.open&&window.gaEvent)window.gaEvent('cards_open',{k:d.id,level:'${level}'})})})})()</script></section>`;
   };
-  // The flashcard deck of a level, by lesson: build-anki.js lessonIndex() gives
-  // the same entries as quiz/grammar-index.json ([id, "lessonNN#K", lesson,
-  // term zh, term en, gloss zh, gloss en]); K is the lesson's "## K." heading,
-  // whose id the link points at (as on the grammar list page).
-  const cardIndex = (level) => lessonPages.filter((l) => l.level === level && /^lesson\d+_.*\.md$/.test(path.basename(l.filePath || ""))).map((l) => {
-    const ids = {}, enHead = {}, zhHead = {};
-    const unesc = (t) => t.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
-    for (const m of l.html.matchAll(/<h2[^>]*\sid="(\d+)\.([^"]*)"[^>]*>([\s\S]*?)<\/h2>/g)) {
-      if (ids[m[1]]) continue;
-      ids[m[1]] = unesc(`${m[1]}.${m[2]}`);
-      // The heading's English side (no numbering, no romaji): the English page's label for a point the card data names in Chinese.
-      const text = (h) => unesc(h.replace(/<span class="romaji">[\s\S]*?<\/span>/g, "").replace(/<[^>]+>/g, "")).replace(/\s+/g, " ").trim().replace(/^\d+[.．]\s*/, "");
-      const i = m[3].indexOf('<span class="lang-en">'), j = m[3].indexOf('<span class="lang-zh">');
-      if (i >= 0) enHead[m[1]] = text(m[3].slice(i));
-      zhHead[m[1]] = text(j >= 0 ? m[3].slice(j, i > j ? i : undefined) : i >= 0 ? m[3].slice(0, i) : m[3]);
-    }
-    return { l, pts: lessonIndex(fs.readFileSync(l.filePath, "utf-8"), l.id.match(/^lesson(\d+)/)[1]).map((e) => { const k = e[1].split("#")[1]; return { e, slug: ids[k], head: { en: enHead[k], zh: zhHead[k] } }; }) };
-  }).filter((g) => g.pts.length);
   // A few real questions written into the page, under the app: a crawler (or a
   // reader without JS) gets actual questions and answers, not just the shell.
   // In the page's language only; answers folded in <details>. Mock pages show

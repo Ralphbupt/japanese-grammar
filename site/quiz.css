@@ -382,7 +382,7 @@ body:has(#quiz-app[data-mode="cards"]) .quiz-head { position: absolute; width: 1
 .cd-p { display: flex; justify-content: space-between; margin: 0 0 .4rem; font-variant-numeric: tabular-nums; }
 .cd-s { margin: 0 0 .7rem; font-size: .92rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 #content .cd-more { margin: 0 0 2rem; padding: 0; border: 0; }
-#content .cd-more > details:first-child { border-top: 1px solid var(--border); }
+#content .cd-more > .cd-mine { border-top: 1px solid var(--border); }
 #content .cd-more > details { margin: 0; padding: 0; border-bottom: 1px solid var(--border); scroll-margin-top: 4rem; }
 #content .cd-more > details > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0; padding: .85rem .2rem; border: 0; background: none; color: var(--text); font-weight: 400; list-style: none; cursor: pointer; }
 .cd-more > details > summary::-webkit-details-marker { display: none; }
@@ -394,7 +394,6 @@ body:has(#quiz-app[data-mode="cards"]) .quiz-head { position: absolute; width: 1
 .cd-more > details > summary span { font-size: .9rem; color: var(--text-muted); }
 .cd-more > details > div { padding: 0 .2rem 1.2rem; }
 .cd-more > details h3 { font-size: 1.02rem; margin: 1.4rem 0 .4rem; }
-.cd-more .cards-index h3 { font-size: 1rem; margin: 0 0 .3rem; }
 .cd-mine { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem .2rem; border-bottom: 1px solid var(--border); color: var(--text); text-decoration: none; }
 .cd-mine b { display: block; font-size: 1.02rem; line-height: 1.5; }
 .cd-mine span { font-size: .9rem; line-height: 1.5; color: var(--text-muted); }

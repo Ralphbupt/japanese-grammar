@@ -3353,7 +3353,7 @@
     return { all: all, due: due, fresh: fresh, learning: all.filter(function (u) { var x = S.cards[u.key]; return x && x.s === 'learn'; }) };
   }
   // The deck's home (aileen, 2026-12-22: Phase 4.3): today's work first — what is due, what is new, one button —, then
-  // the deck's long-term figures. The deck's index, 我的语法卡 and the help below are in the page (quizAbout() in build.js).
+  // the deck's long-term figures. 我的语法卡 and the help below are in the page (quizAbout() in build.js).
   var ICO_SET = ico('<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>');
   var cdSet = false;   // 学习设置 open: kept when a change draws the page again
   function cardsHome() {
@@ -3383,7 +3383,7 @@
       (seen < all && cday().n >= newLimit() ? t('今天的新卡已达到上限 ' + newLimit() + ' 张（各级别合计）。', 'You’ve reached today’s limit of ' + newLimit() + ' new cards (all levels together). ') : '') +
       (nextDue ? t('下一张复习：', 'Next review: ') + new Date(nextDue).toLocaleString(EN ? 'en' : 'zh-CN', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '') + '</p>';
     var pc = !all ? 0 : seen === all ? 100 : seen ? Math.min(99, Math.max(1, Math.round(seen / all * 100))) : 0;
-    h += '</section><section class="cd-deck" aria-labelledby="cd-d"><h2 id="cd-d">' + t(LEVEL + ' 语法卡组', LEVEL + ' grammar deck') + '</h2>' +
+    h += '</section><section class="cd-deck" aria-labelledby="cd-d"><h2 id="cd-d">' + t('学习进度', 'Progress') + '</h2>' +
       '<p class="cd-p"><span>' + t('已学习 <b>' + seen + ' / ' + all + '</b> 张', '<b>' + seen + ' / ' + all + '</b> cards studied') + '</span><span>' + pc + '%</span></p>' +
       '<div class="q-cardbar" role="progressbar" aria-label="' + t('已学习', 'Studied') + '" aria-valuemin="0" aria-valuemax="' + all + '" aria-valuenow="' + seen + '"><i style="width:' + (all ? Math.round(seen / all * 1000) / 10 : 0) + '%"></i></div>' +
       '<p class="cd-s">' + t('未学习 ' + (all - seen) + ' 张', (all - seen) + ' not started') + ' · ' + t('已熟记 ' + mature + ' 张', mature + ' well known') + (k.c ? ' <span>' + (k.r ? t('（认卡和填空卡一起计算）', '(recognition and fill-in cards together)') : t('（只算填空卡）', '(fill-in cards only)')) + '</span>' : '') + '</p></section>';
