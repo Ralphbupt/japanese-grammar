@@ -41,7 +41,7 @@
   var S = { q: '', f: 'all', o: 'fn', shut: {} }, qs = {};
   try { var h0 = history.state && history.state.gl; if (h0) S = { q: String(h0.q || ''), f: /^(no|yes)$/.test(h0.f) ? h0.f : 'all', o: h0.o === 'les' ? 'les' : 'fn', shut: h0.shut || {} }; } catch (e) {}
   function keep() { try { var s = {}, o = history.state || {}; for (var k in o) s[k] = o[k]; s.gl = S; history.replaceState(s, ''); } catch (e) {} }
-  var shown = '';
+  var shown = '', way = 'q';
   function order() {
     if (shown === S.o) return;
     shown = S.o; var secs = S.o === 'les' ? byLesson() : F;
@@ -62,8 +62,13 @@
     });
     none.hidden = n > 0;
     if (!n) {
-      var w = words ? [T('未找到相关语法', 'No grammar found'), T('试试其他语法形式或中文关键词。', 'Try another form of the pattern, or another English word.')] : S.f === 'yes' ? [T('暂时还没有标记为已掌握的语法。', 'Nothing ticked as learned yet.'), ''] : [T('当前清单中的语法都已标记为掌握。', 'Everything on this list is ticked as learned.'), ''];
-      none.querySelector('b').textContent = w[0]; none.querySelector('p').textContent = w[1]; none.querySelector('button').hidden = !words;
+      // a search that finds nothing at all / something the filter leaves out / nothing ticked / all ticked
+      var hit = words && rows.some(function (r) { return r.hay.some(function (h) { return h.indexOf(words) >= 0; }); });
+      way = words && !hit ? 'q' : 'f';
+      var w = way === 'q' ? [T('未找到相关语法', 'No grammar found'), T('试试其他语法形式或中文关键词。', 'Try another form of the pattern, or another English word.'), T('清空搜索', 'Clear search')]
+        : words ? [T('当前筛选条件下没有匹配的语法', 'Nothing matches under this filter'), '', T('重置筛选', 'Reset the filter')]
+        : [S.f === 'yes' ? T('还没有标记为已掌握的语法', 'Nothing ticked as learned yet') : T('已掌握本级别的全部语法', 'You’ve learned everything on this list'), '', T('查看全部', 'Show all')];
+      none.querySelector('b').textContent = w[0]; none.querySelector('p').textContent = w[1]; none.querySelector('p').hidden = !w[1]; none.querySelector('button').textContent = w[2];
     }
     $('[data-f]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-f') === S.f); });
     clr.hidden = !q.value; sel.value = S.o; live.textContent = S.q || S.f !== 'all' ? T(n + ' 条', n + ' shown') : '';
@@ -75,7 +80,7 @@
   q.addEventListener('compositionend', search);
   q.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !e.isComposing && q.value) { e.preventDefault(); clear(); } });
   root.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); });
-  clr.addEventListener('click', clear); none.querySelector('button').addEventListener('click', clear);
+  clr.addEventListener('click', clear); none.querySelector('button').addEventListener('click', function () { if (way === 'q') return clear(); S.f = 'all'; draw(); keep(); ga('gl_filter', { f: 'all' }); root.querySelector('[data-f="all"]').focus(); });
   sel.addEventListener('change', function () { S.o = sel.value; draw(); keep(); ga('gl_order', { o: S.o }); });
   root.addEventListener('click', function (e) {
     var b = e.target.closest('[data-f]'), h = e.target.closest('h2 button'), a = e.target.closest('li a[href]');

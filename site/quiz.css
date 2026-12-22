@@ -12,16 +12,15 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
    height is unknown, and those blocks jumping into view were the page's only layout shift. */
 #quiz-app:empty ~ #discuss, #quiz-app:empty ~ #quiz-feedback, #quiz-app:empty ~ .site-footer,
 #quiz-app:has(> :is(.q-loading, .q-sk)) ~ #discuss, #quiz-app:has(> :is(.q-loading, .q-sk)) ~ #quiz-feedback, #quiz-app:has(> :is(.q-loading, .q-sk)) ~ .site-footer { display: none; }
-#quiz-app[data-mode="cards"]:empty, #quiz-app[data-mode="cards"]:has(> :is(.q-loading, .q-sk)) { min-height: 20rem; }
-@media (max-width: 768px) { #quiz-app[data-mode="cards"]:empty, #quiz-app[data-mode="cards"]:has(> :is(.q-loading, .q-sk)) { min-height: 26rem; } }
+#quiz-app[data-mode="cards"]:empty, #quiz-app[data-mode="cards"]:has(> :is(.q-loading, .q-sk)) { min-height: 0; }
 
 /* Placeholders (quizSkeleton() in build.js): grey shapes the size of what is drawn in their place. They wait
    .12 s before showing, so a page that is ready at once does not flash. */
 .q-sk { display: none; opacity: 0; animation: sk-in .2s .12s forwards; }
 .q-sk-cards, .q-sk-mock, #quiz-app:not(.sk-q) > .q-sk-home, #quiz-app.sk-q > .q-sk-q { display: block; }
 .q-sk i { display: block; border-radius: 8px; background: color-mix(in srgb, var(--text) 6%, transparent); animation: sk-dim 1.4s ease-in-out infinite alternate; }
-.q-sk .k-stats { width: min(16rem, 80%); height: 105px; margin: 0 auto 17px; }
-.q-sk .k-bar { width: min(26rem, 100%); height: 6px; margin: 0 auto 21px; }
+.q-sk .k-task { height: 206px; border-radius: 12px; margin-bottom: 32px; }
+.q-sk .k-bar { height: 6px; margin: 0 0 11px; }
 .q-sk .k-btn { height: 62px; margin-bottom: 14px; }
 .q-sk .k-line { width: 9rem; height: 20px; margin: 7px 0 29px; }
 .q-sk .k-row { height: 63px; }
@@ -32,6 +31,7 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
 .q-sk .k-stem { height: 106px; margin: 0 0 24px; }
 .q-sk .k-opt { height: 70px; margin-bottom: 11px; border-radius: 10px; }
 .q-sk .k-set { height: 188px; margin-bottom: 16px; border-radius: 12px; }
+@media (max-width: 640px) { .q-sk .k-task { height: 319px; } }
 @media (max-width: 768px) { .q-sk .k-row { height: 99px; } .q-sk .k-stem { height: 148px; } .q-sk .k-set { height: 200px; margin-bottom: 12px; } .q-sk .k-day { height: 180px; } }
 @media (max-width: 600px) { .q-sk .k-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .q-sk .k-tile { height: 90px; } }
 @keyframes sk-in { to { opacity: 1; } }
@@ -357,12 +357,59 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 .q-revpass summary { cursor: pointer; color: var(--link); margin-bottom: .6rem; }
 
 /* Flashcards */
-.q-cardstats { display: flex; justify-content: center; gap: 2.5rem; margin-bottom: 1rem; }
-.q-cardbar { height: 6px; max-width: 26rem; margin: 0 auto 1.1rem; border-radius: 3px; background: var(--ui-soft); overflow: hidden; }
+/* The deck's home (/n5-cards/; Phase 4.3): today's work is the one filled block, the rest lines and space. */
+body:has(#quiz-app[data-mode="cards"]) .quiz-head { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#quiz-app[data-mode="cards"] { margin: 1.3rem 0 0; }
+.cd-today { padding: 1.2rem 1.4rem 1.3rem; border-radius: 12px; background: var(--ui-soft); }
+.cd-h { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+#quiz-app .cd-h h2 { margin: 0; font-size: 1.25rem; }
+.cd-setb { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.6rem; margin: -.4rem -.4rem -.4rem 0; padding: 0 .4rem; font-size: .92rem; white-space: nowrap; }
+.cd-setb .ico { width: 1.05rem; height: 1.05rem; margin: 0; color: inherit; }
+.cd-set { margin: .8rem 0 1rem; padding: .7rem 1rem .8rem; border-radius: 8px; background: var(--card-bg); }
+.cd-set p { margin: .3rem 0 0; }
+.cd-lead { margin: .2rem 0 1rem; color: var(--text-muted); font-size: .92rem; line-height: 1.6; }
+.cd-do { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+.cd-n { display: flex; gap: 2.6rem; margin: 0; }
+.cd-n dt { margin: 0; font-size: .9rem; font-weight: 400; color: var(--text-muted); }
+.cd-n dd { margin: 0; color: var(--text-muted); white-space: nowrap; }
+.cd-n b { font-size: 2rem; line-height: 1.25; color: var(--text); font-variant-numeric: tabular-nums; }
+.cd-do .q-btn-big { width: 17rem; }
+.cd-done { display: flex; align-items: center; gap: .5rem; margin: 0; font-size: 1.05rem; color: var(--ui); }
+.cd-done .ico { width: 1.4rem; height: 1.4rem; margin: 0; color: inherit; }
+.cd-note { margin: .8rem 0 0; font-size: .92rem; color: var(--text-muted); }
+.cd-note:empty { display: none; }
+.cd-deck { margin-top: 1.7rem; }
+.cd-p { display: flex; justify-content: space-between; margin: 0 0 .4rem; font-variant-numeric: tabular-nums; }
+.cd-s { margin: 0 0 .7rem; font-size: .92rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+#content .cd-more { margin: 0 0 2rem; padding: 0; border: 0; }
+#content .cd-more > details:first-child { border-top: 1px solid var(--border); }
+#content .cd-more > details { margin: 0; padding: 0; border-bottom: 1px solid var(--border); scroll-margin-top: 4rem; }
+#content .cd-more > details > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0; padding: .85rem .2rem; border: 0; background: none; color: var(--text); font-weight: 400; list-style: none; cursor: pointer; }
+.cd-more > details > summary::-webkit-details-marker { display: none; }
+#content .cd-more > details > summary::before { content: none; }
+.cd-more > details > summary::after { content: ""; flex: none; width: .5rem; height: .5rem; margin: -.25rem .55rem 0 0; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(45deg); }
+.cd-more > details[open] > summary::after { margin-top: .25rem; transform: rotate(-135deg); }
+.cd-more > details > summary:focus-visible, .cd-mine:focus-visible { outline: 2px solid var(--ui); outline-offset: 2px; }
+#content .cd-more > details > summary h3 { flex: 1; min-width: 0; margin: 0; font-size: 1.02rem; line-height: 1.5; }
+.cd-more > details > summary span { font-size: .9rem; color: var(--text-muted); }
+.cd-more > details > div { padding: 0 .2rem 1.2rem; }
+.cd-more > details h3 { font-size: 1.02rem; margin: 1.4rem 0 .4rem; }
+.cd-more .cards-index h3 { font-size: 1rem; margin: 0 0 .3rem; }
+.cd-mine { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem .2rem; border-bottom: 1px solid var(--border); color: var(--text); text-decoration: none; }
+.cd-mine b { display: block; font-size: 1.02rem; line-height: 1.5; }
+.cd-mine span { font-size: .9rem; line-height: 1.5; color: var(--text-muted); }
+.cd-mine b { color: var(--text); }
+.cd-mine:hover b, .cd-mine:hover .ico { color: var(--ui); }
+.cd-mine .ico { flex: none; width: 1.1rem; height: 1.1rem; margin: 0 .3rem 0 0; color: var(--text-muted); }
+@media (max-width: 640px) {
+  .cd-today { padding: 1rem 1rem 1.1rem; }
+  .cd-lead { margin-bottom: .7rem; }
+  .cd-do { display: block; }
+  .cd-n { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: .9rem; }
+  .cd-do .q-btn-big { width: 100%; }
+}
+.q-cardbar { height: 6px; margin: 0 0 .6rem; border-radius: 3px; background: color-mix(in srgb, var(--ui) 16%, transparent); overflow: hidden; }
 .q-cardbar i { display: block; height: 100%; background: var(--ui); }
-.q-mycards { margin: .2rem 0 0; font-size: .9rem; color: var(--text-muted); }
-.q-cardstats span { display: grid; justify-items: center; color: var(--text-muted); font-size: .9em; }
-.q-cardstats b { font-size: 2rem; color: var(--text); font-variant-numeric: tabular-nums; }
 .q-done { text-align: center; font-weight: 600; }
 .q-flash { text-align: center; }
 .q-flash-tag { margin: 0 0 1rem; font-size: .85em; }
@@ -389,6 +436,7 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 .q-flash-meaning a { color: var(--link); }
 .q-kinds { border: 0; padding: 0; margin: .6rem 0; }
 .q-kinds legend { font-weight: 600; margin-bottom: .3rem; }
+.q-kinds label b { flex: none; }
 .q-kinds label { display: flex; gap: .5rem; align-items: baseline; margin: .35rem 0; line-height: 1.5; }
 .q-flash-cloze { font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, serif; font-size: 1.35rem; line-height: 2.4; margin: 1rem 0 .4rem; }
 .q-flash-cloze b.cl { color: var(--accent); border-bottom: 2px solid var(--accent); font-weight: 700; }

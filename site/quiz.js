@@ -3352,26 +3352,44 @@
     var fresh = all.filter(function (u) { return !S.cards[u.key]; }).slice(0, Math.max(0, newLimit() - cday().n));
     return { all: all, due: due, fresh: fresh, learning: all.filter(function (u) { var x = S.cards[u.key]; return x && x.s === 'learn'; }) };
   }
+  // The deck's home (aileen, 2026-12-22: Phase 4.3): today's work first — what is due, what is new, one button —, then
+  // the deck's long-term figures. The deck's index, 我的语法卡 and the help below are in the page (quizAbout() in build.js).
+  var ICO_SET = ico('<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>');
+  var cdSet = false;   // 学习设置 open: kept when a change draws the page again
   function cardsHome() {
-    view(true);
-    var q = cardQueue(), k = cardKinds();
+    var was = document.body.classList.contains('quiz-busy'), act = document.activeElement, foc = act && app.contains(act) && act.getAttribute('data-act') ? '[data-act="' + act.getAttribute('data-act') + '"]' + (act.getAttribute('data-k') ? '[data-k="' + act.getAttribute('data-k') + '"]' : '') : '';
+    view(true); cq = null;
+    var q = cardQueue(), k = cardKinds(), now = Date.now(), all = q.all.length;
     var seen = q.all.filter(function (u) { return S.cards[u.key]; }).length;
     var mature = q.all.filter(function (u) { var x = S.cards[u.key]; return x && x.s === 'review' && x.ivl >= 21; }).length;
-    var nextDue = q.all.map(function (u) { return S.cards[u.key] && S.cards[u.key].due; }).filter(function (x) { return x && x > Date.now(); }).sort()[0];
-    var h = '<div class="q-today"><div class="q-cardstats"><span><b>' + q.fresh.length + '</b>' + t('今天的新卡', 'new today') + '</span><span><b>' + q.due.length + '</b>' + t('到期复习', 'due for review') + '</span><span><b>' + seen + '</b>' + t('已学 / 共 ', 'learned / ') + q.all.length + '</span></div>' +
-      '<div class="q-cardbar" aria-hidden="true"><i style="width:' + (q.all.length ? Math.round(seen / q.all.length * 1000) / 10 : 0) + '%"></i></div>' +
-      ((q.fresh.length || q.due.length) ? '<button class="q-btn q-btn-primary q-btn-big" data-act="c-start">' + (seen ? t('继续记忆', 'Continue') : t('开始记忆', 'Start')) + '</button>' :
-        '<p class="q-done">' + t('今天背完了 🎉', 'All done for today 🎉') + (nextDue ? ' ' + t('下一张：', 'Next card: ') + new Date(nextDue).toLocaleString([], { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '') + '</p>') +
-      '<p class="q-muted">' + t('还没学 ', 'Not started: ') + (q.all.length - seen) + t(' 张 · 熟记 ', ' cards · mature: ') + mature + t('（间隔 ≥ 21 天）', ' (interval ≥ 21 days)') + '</p></div>';
-    h += '<details class="q-sec q-settings"><summary>' + t('设置：卡片类型（认卡 / 填空卡）、每天新卡', 'Settings: card types (recognition / fill-in), new cards per day') + '</summary>' +
+    var nextDue = q.all.map(function (u) { return S.cards[u.key] && S.cards[u.key].due; }).filter(function (x) { return x && x > now; }).sort(function (a, b) { return a - b; })[0];
+    var begun = q.all.some(function (u) { var x = S.cards[u.key]; return x && x.t && new Date(x.t).toDateString() === new Date(now).toDateString(); });
+    // cards still in their short learning steps that nextCard() would show at once
+    var soon = q.due.length || q.fresh.length ? 0 : q.learning.filter(function (u) { return S.cards[u.key].due - now < 20 * 60e3; }).length;
+    var todo = q.fresh.length + q.due.length + soon, cards = function (n) { return t(n + ' 张', n + (n === 1 ? ' card' : ' cards')); };
+    var h = '<section class="cd-today" aria-labelledby="cd-t"><div class="cd-h"><h2 id="cd-t">' + t('今日任务', 'Today') + '</h2><button type="button" class="q-link cd-setb" data-act="c-set" aria-expanded="' + cdSet + '" aria-controls="cd-set">' + ICO_SET + t('学习设置', 'Settings') + '</button></div>' +
+      '<div class="q-settings cd-set" id="cd-set"' + (cdSet ? '' : ' hidden') + '>' +
       '<fieldset class="q-kinds"><legend>' + t('卡片类型', 'Card types') + '</legend>' +
       '<label><input type="checkbox" data-act="c-kind" data-k="r"' + (k.r ? ' checked' : '') + '> <b>' + t('认卡', 'Recognition') + '</b> <span class="q-muted">' + t('看语法点，想含义和用法', 'see the pattern, recall what it means and how it’s used') + '</span></label>' +
       '<label><input type="checkbox" data-act="c-kind" data-k="c"' + (k.c ? ' checked' : '') + '> <b>' + t('填空卡', 'Fill-in') + '</b> <span class="q-muted">' + t('看例句和翻译，想挖掉的语法部分（学过再开）', 'see a sentence and its translation, recall the missing grammar (best after recognition)') + '</span></label></fieldset>' +
-      '<label>' + t('每天新卡', 'New cards per day') + ' <select data-act="c-new">' +
+      '<label>' + t('每日新卡上限', 'New cards per day, at most') + ' <select data-act="c-new">' +
       [5, 10, 15, 20, 30].map(function (n) { return '<option' + (n === newLimit() ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label>' +
-      '<p class="q-muted">' + t('进度和练习题记录存在一起，可以在练习页导出备份。', 'Progress is stored with your practice record; export it from the practice page.') + '</p></details>' +
-      '<p class="q-mycards">' + t('这里是本级别的全部语法。自己收藏的和做错的，在', 'Every grammar point of this level is here. The ones you saved or missed are in ') + '<a href="' + LESSON_BASE + 'my-grammar/">' + t('我的语法卡', 'My grammar cards') + '</a>' + t('。', '.') + '</p>';
+      '<p class="q-muted">' + t('进度和练习题记录存在一起，可以在练习页导出备份。', 'Progress is stored with your practice record; export it from the practice page.') + '</p></div>' +
+      '<p class="cd-lead">' + t('根据你的学习进度安排新卡与复习，帮助你逐步记牢语法。', 'New cards and reviews, planned from how you’ve done so far.') + '</p>' +
+      '<div class="cd-do"><dl class="cd-n"><div><dt>' + t('待复习', 'To review') + '</dt><dd><b>' + q.due.length + '</b> ' + t('张', q.due.length === 1 ? 'card' : 'cards') + '</dd></div><div><dt>' + t('今日新卡', 'New today') + '</dt><dd><b>' + q.fresh.length + '</b> ' + t('张', q.fresh.length === 1 ? 'card' : 'cards') + '</dd></div></dl>';
+    if (todo) h += '<button class="q-btn q-btn-primary q-btn-big" data-act="c-start">' + (begun ? t('继续学习', 'Continue') : q.fresh.length ? t('开始学习', 'Start studying') : t('开始复习', 'Start reviewing')) + '</button></div>' +
+      (soon ? '<p class="cd-note">' + t('刚学的 ' + soon + ' 张还要再看一遍。', cards(soon) + ' you just met ' + (soon === 1 ? 'needs' : 'need') + ' one more look.') + '</p>' : '');
+    else h += '<p class="cd-done">' + ICO_DONE + '<b>' + t('今日任务已完成', 'All done for today') + '</b></p></div><p class="cd-note">' +
+      (seen < all && cday().n >= newLimit() ? t('今天的新卡已达到上限 ' + newLimit() + ' 张（各级别合计）。', 'You’ve reached today’s limit of ' + newLimit() + ' new cards (all levels together). ') : '') +
+      (nextDue ? t('下一张复习：', 'Next review: ') + new Date(nextDue).toLocaleString(EN ? 'en' : 'zh-CN', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '') + '</p>';
+    var pc = !all ? 0 : seen === all ? 100 : seen ? Math.min(99, Math.max(1, Math.round(seen / all * 100))) : 0;
+    h += '</section><section class="cd-deck" aria-labelledby="cd-d"><h2 id="cd-d">' + t(LEVEL + ' 语法卡组', LEVEL + ' grammar deck') + '</h2>' +
+      '<p class="cd-p"><span>' + t('已学习 <b>' + seen + ' / ' + all + '</b> 张', '<b>' + seen + ' / ' + all + '</b> cards studied') + '</span><span>' + pc + '%</span></p>' +
+      '<div class="q-cardbar" role="progressbar" aria-label="' + t('已学习', 'Studied') + '" aria-valuemin="0" aria-valuemax="' + all + '" aria-valuenow="' + seen + '"><i style="width:' + (all ? Math.round(seen / all * 1000) / 10 : 0) + '%"></i></div>' +
+      '<p class="cd-s">' + t('未学习 ' + (all - seen) + ' 张', (all - seen) + ' not started') + ' · ' + t('已熟记 ' + mature + ' 张', mature + ' well known') + (k.c ? ' <span>' + (k.r ? t('（认卡和填空卡一起计算）', '(recognition and fill-in cards together)') : t('（只算填空卡）', '(fill-in cards only)')) + '</span>' : '') + '</p></section>';
     app.innerHTML = h;
+    if (was) window.scrollTo(0, 0);
+    else if (foc) { var el = app.querySelector(foc); if (el) el.focus({ preventScroll: true }); }
   }
   // A fill-in hint: the translation without the "→ usage" note that would give it away.
   function hint(e) { return String((EN ? e.en : e.zh) || '').split(/\s*→/)[0]; }
@@ -3472,6 +3490,7 @@
       if (!el) return;
       var act = el.getAttribute('data-act');
       if (act === 'c-start') { track('cards_start', { level: LEVEL, kinds: (cardKinds().r ? 'r' : '') + (cardKinds().c ? 'c' : '') }); nextCard(); }
+      else if (act === 'c-set') { cdSet = !cdSet; el.setAttribute('aria-expanded', cdSet); document.getElementById('cd-set').hidden = !cdSet; track('cards_settings', { level: LEVEL, on: cdSet ? 1 : 0 }); }
       else if (act === 'c-home') cardsHome();
       else if (act === 'c-show') showBack();
       else if (act === 'c-grade') grade(+el.getAttribute('data-k'));
@@ -3479,13 +3498,12 @@
     });
     app.addEventListener('change', function (e) {
       var act = e.target.getAttribute('data-act');
-      if (act === 'c-new') { S.prefs.newCards = +e.target.value; save(); cardsHome(); }
+      if (act === 'c-new') { S.prefs.newCards = +e.target.value; save(); cardsHome(); track('cards_new', { level: LEVEL, n: S.prefs.newCards }); }
       else if (act === 'c-kind') {
         var k = cardKinds(); k = { r: k.r, c: k.c };
         k[e.target.getAttribute('data-k')] = e.target.checked;
         if (!k.r && !k.c) { e.target.checked = true; return; }    // keep at least one
         S.prefs.cardKinds = k; save(); cardsHome();
-        app.querySelector('.q-settings').open = true;
         track('cards_kinds', { level: LEVEL, kinds: (k.r ? 'r' : '') + (k.c ? 'c' : '') });
       }
     });
