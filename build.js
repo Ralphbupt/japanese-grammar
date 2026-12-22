@@ -137,7 +137,7 @@ function moduleHead(id, lang, html) {
   html = html.replace(/\s*<nav class="prev-next[^>]*>.*?<\/nav>/gs, "");
   let row = "";
   html = html.replace(/\s*<p class="(?:quiz-nav|ov-quiz)">(.*?)<\/p>/s, (m, x) => { row = x; return ""; });
-  if (row) {
+  if (row && !/^n\d-cards$/.test(id)) {   // 背语法 is two parts and nothing under them
     row = tabs.concat({ url: `${qid}/` }).reduce((r, t) => r.replace(new RegExp(`<a [^>]*href="${base}${t.url.replace("?", "\\?")}"[^>]*>.*?</a>\\s*`, "s"), ""), row);
     const m = html.indexOf("<main"), at = Math.min(...['<div class="jp-nt', '<p class="q-by"', '<div id="quiz-feedback"', '<footer class="site-footer"'].map((x) => html.indexOf(x, m)).filter((x) => x > 0));
     html = html.slice(0, at) + `<nav class="gh-more" aria-label="${en ? `More for ${L}` : `${L} 其他内容`}"><p class="quiz-nav">${row}</p></nav>\n  ` + html.slice(at);
@@ -6751,35 +6751,9 @@ ${(() => {
 <p>${L(`想按题型慢慢练：<a href="${SITE_PATH}${lv}-practice/">${level} 练习题</a>。背语法：<a href="${SITE_PATH}${lv}-cards/">${level} 语法卡片</a>。考试安排和备考计划：<a href="${SITE_PATH}jlpt-july-2027/">2027 年 7 月 JLPT 指南</a>。`, `Drill by item type: <a href="${SITE_PATH}${lv}-practice/">${level} practice questions</a>. Learn the grammar: <a href="${SITE_PATH}${lv}-cards/">${level} grammar flashcards</a>. Exam day and a study plan: <a href="${SITE_PATH}jlpt-july-2027/">July 2027 JLPT guide</a>.`)}</p>
 ${lessonList}</section>`;
     }
-    // The deck's home (aileen, 2026-12-22: Phase 4.3): quiz.js draws today's work and the deck's figures into #quiz-app;
-    // what follows is in the page. No list of the points here: 语法清单 is that (Phase 4.3.1). #help opens the help.
-    const CHEV = '<svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
-    return `<section class="quiz-about cd-more gl-more">
-<a class="cd-mine" data-nav="learn_link" href="${SITE_PATH}my-grammar/"><span><b>${L("我的语法卡", "My grammar cards")}</b>${L("查看自己收藏的语法和从错题中收录的卡片。", "The points you saved, and the ones from questions you missed.")}</span>${CHEV}</a>
-<details class="gl-fold" id="help"><summary><h3>${L("如何使用语法卡？", "How do the cards work?")}</h3></summary><div>
-<h3>${L("认卡与填空卡", "Recognition and fill-in cards")}</h3>
-<p>${L(`${level} 课文里的每个语法点一张卡：语法形式、含义、带振假名和发音的例句。有两种卡：<b>认卡</b>（看语法形式，回想意思）和<b>填空卡</b>（看挖空的例句，回想该填什么）。`, `One card for every grammar point in the ${level} lessons: the form, its meaning, and example sentences with furigana and audio. Two kinds: <b>recognition</b> (see the form, recall the meaning) and <b>fill-in</b> (see an example with a gap, recall what goes there).`)}</p>
-<p>${L("默认只有认卡；学过之后可以在「学习设置」里打开填空卡（例句里标出了语法部分的语法点才有填空卡）。", "Only recognition cards are on at first; turn on fill-in cards in Settings once you've met the points (a point has fill-in cards when its examples mark the grammar).")}</p>
-<h3>${L("如何回忆和评分", "Recall first, then grade")}</h3>
-<ol>
-<li>${L("<b>先回想。</b>认卡只显示语法形式：先在心里说出它的意思、接在什么后面，再想一个例句。填空卡显示一个挖掉语法部分的例句和它的翻译：想空里该填什么。", "<b>Recall first.</b> A recognition card shows only the form: say what it means and what it attaches to, and think of an example. A fill-in card shows an example with the grammar blanked out, plus its translation: work out what goes in the gap.")}</li>
-<li>${L("<b>再翻面核对。</b>背面是含义和用法说明、最多三个带振假名和发音的例句，以及到课文和这一课练习题的链接。", "<b>Then check.</b> The back has the meaning and usage notes, up to three examples with furigana and audio, and links to the lesson and to that lesson's practice questions.")}</li>
-<li>${L("<b>最后打分：</b>忘了 / 难 / 记得 / 简单。每个按钮下面写着选它之后这张卡多久再出现。照实打分：回想不出来就选「忘了」。", "<b>Grade yourself:</b> Again / Hard / Good / Easy. Each button shows when the card would come back. Be honest — if nothing came to mind, press Again.")}</li>
-</ol>
-<h3>${L("系统如何安排复习", "When a card comes back")}</h3>
-<p>${L("和 Anki 一样：新卡先过两个短的学习步骤（1 分钟、10 分钟），之后按天复习，间隔由你的打分决定。", "As in Anki: a new card goes through two short learning steps (1 minute, 10 minutes), then moves to reviews measured in days, and your grade sets the next interval.")}</p>
-<div class="table-scroll"><table><tr><th>${L("这张卡", "The card is")}</th><th>${L("忘了", "Again")}</th><th>${L("难", "Hard")}</th><th>${L("记得", "Good")}</th><th>${L("简单", "Easy")}</th></tr>
-<tr><td>${L("新卡", "New")}</td><td>${L("1 分钟后", "1 min")}</td><td>${L("1.5 分钟后", "1.5 min")}</td><td>${L("10 分钟后", "10 min")}</td><td>${L("4 天后", "4 days")}</td></tr>
-<tr><td>${L("学习中（第二步）", "Learning (second step)")}</td><td>${L("1 分钟后", "1 min")}</td><td>${L("15 分钟后", "15 min")}</td><td>${L("1 天后", "1 day")}</td><td>${L("4 天后", "4 days")}</td></tr>
-<tr><td>${L("复习卡（间隔 d 天）", "In review (interval d days)")}</td><td>${L("回到学习步骤：10 分钟后重学，之后从 1 天重新开始", "Back to learning: relearn in 10 min, then start again from 1 day")}</td><td>${L("约 d × 1.2 天", "about d × 1.2 days")}</td><td>${L("d × 熟练度（初始 2.5）", "d × ease (2.5 to start)")}</td><td>${L("d × 熟练度 × 1.3 左右", "about d × ease × 1.3")}</td></tr></table></div>
-<p>${L("每张卡有自己的熟练度（ease），从 2.5 开始：选「难」减 0.15，「忘了」减 0.2（最低 1.3），「简单」加 0.15。所以总觉得难的卡会出现得更勤，容易的卡间隔拉得更快。复习卡每次至少往后推 1 天（「简单」至少 2 天）。一直选「记得」的话，一张新卡会在 10 分钟后、然后 1、3、8、20、50 天后再出现。", "Every card has its own ease, starting at 2.5: Hard lowers it by 0.15 and Again by 0.2 (never below 1.3), Easy raises it by 0.15. So a card you keep finding hard comes back more often, and an easy one spreads out faster. A review always moves at least one day further out (Easy: two). Pressing Good every time, a new card returns after 10 minutes, then after 1, 3, 8, 20 and 50 days.")}</p>
-<p>${L("每次开始背：先出到期的卡，没有到期的再出新卡；新卡按课的顺序，默认每天 10 张（「学习设置」里可选 5 / 10 / 15 / 20 / 30）。学习中的卡如果 20 分钟内到期，会接着出，不会提前结束。进度和练习题记录存在这个浏览器里，登录后可以在各设备同步。", "Each session shows the cards that are due first, then new ones, in lesson order — 10 new cards a day by default (5, 10, 15, 20 or 30 in Settings). A learning card that falls due within 20 minutes is shown rather than ending the session early. Progress is kept in this browser with your practice record; sign in to sync it across devices.")}</p>
-<h3>${L("熟记状态的判断标准", "When a card counts as well known")}</h3>
-<p>${L("一张卡的复习间隔达到 21 天，就算「已熟记」。之后如果选了「忘了」，它会回到学习步骤，不再算熟记，等间隔重新达到 21 天再算。「已学习」只表示这张卡至少打过一次分，不代表已经记牢。", "Once its review interval reaches 21 days, a card counts as well known. Press Again later and it goes back to the learning steps and stops counting until its interval is 21 days again. “Studied” only means you have graded the card at least once.")}</p>
-<p>${L("卡组的总张数是设置里打开的卡片类型加起来的。只开认卡时，一个语法点一张；同时打开填空卡，认卡和填空卡各算一张。", "The deck's total counts the card types switched on in Settings: one card per point with recognition alone; with fill-in cards on too, each of the two counts as a card.")}</p>
-<p>${L(`更喜欢用 Anki？下载 <a href="${SITE_PATH}anki/">免费 Anki 卡组</a>（含例句音频）。想练题：<a href="${SITE_PATH}${lv}-practice/">${level} 练习题</a>。`, `Prefer Anki? Get the <a href="${SITE_PATH}anki/">free Anki decks</a> (with example audio). For questions: <a href="${SITE_PATH}${lv}-practice/">${level} practice</a>.`)}</p>
-</div></details>
-<script>(function(){function f(){var d;try{d=document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}d=d&&d.closest('.cd-more details');if(d){d.open=true;setTimeout(function(){document.getElementById(decodeURIComponent(location.hash.slice(1))).scrollIntoView()},0)}}f();addEventListener('load',f);addEventListener('hashchange',f);[].forEach.call(document.querySelectorAll('.cd-more details'),function(d){d.addEventListener('toggle',function(){if(d.open&&window.gaEvent)window.gaEvent('cards_open',{k:d.id,level:'${level}'})})})})()</script></section>`;
+    // The deck's home has two parts, both drawn by quiz.js (cardsHome()): today's work and the progress. No list of the
+    // points, no help, no links under them (aileen, 2026-12-23: Phase 4.3.1; the help's text: docs/cards-help.md).
+    return "";
   };
   // A few real questions written into the page, under the app: a crawler (or a
   // reader without JS) gets actual questions and answers, not just the shell.

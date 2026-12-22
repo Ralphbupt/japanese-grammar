@@ -19,7 +19,7 @@ html.theme-dark #quiz-app { --q-ok: #4cc98a; --q-ok-bg: rgba(76,201,138,.14); --
 .q-sk { display: none; opacity: 0; animation: sk-in .2s .12s forwards; }
 .q-sk-cards, .q-sk-mock, #quiz-app:not(.sk-q) > .q-sk-home, #quiz-app.sk-q > .q-sk-q { display: block; }
 .q-sk i { display: block; border-radius: 8px; background: color-mix(in srgb, var(--text) 6%, transparent); animation: sk-dim 1.4s ease-in-out infinite alternate; }
-.q-sk .k-task { height: 206px; border-radius: 12px; margin-bottom: 32px; }
+.q-sk .k-task { height: 224px; border-radius: 12px; margin-bottom: 40px; }
 .q-sk .k-bar { height: 6px; margin: 0 0 11px; }
 .q-sk .k-btn { height: 62px; margin-bottom: 14px; }
 .q-sk .k-line { width: 9rem; height: 20px; margin: 7px 0 29px; }
@@ -359,7 +359,7 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 /* Flashcards */
 /* The deck's home (/n5-cards/; Phase 4.3): today's work is the one filled block, the rest lines and space. */
 body:has(#quiz-app[data-mode="cards"]) .quiz-head { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-#quiz-app[data-mode="cards"] { margin: 1.3rem 0 0; }
+#quiz-app[data-mode="cards"] { margin: 1.3rem 0 3rem; }
 .cd-today { padding: 1.2rem 1.4rem 1.3rem; border-radius: 12px; background: var(--ui-soft); }
 .cd-h { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 #quiz-app .cd-h h2 { margin: 0; font-size: 1.25rem; }
@@ -380,26 +380,11 @@ body:has(#quiz-app[data-mode="cards"]) .quiz-head { position: absolute; width: 1
 .cd-note:empty { display: none; }
 .cd-deck { margin-top: 1.7rem; }
 .cd-p { display: flex; justify-content: space-between; margin: 0 0 .4rem; font-variant-numeric: tabular-nums; }
-.cd-s { margin: 0 0 .7rem; font-size: .92rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
-#content .cd-more { margin: 0 0 2rem; padding: 0; border: 0; }
-#content .cd-more > .cd-mine { border-top: 1px solid var(--border); }
-#content .cd-more > details { margin: 0; padding: 0; border-bottom: 1px solid var(--border); scroll-margin-top: 4rem; }
-#content .cd-more > details > summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0; padding: .85rem .2rem; border: 0; background: none; color: var(--text); font-weight: 400; list-style: none; cursor: pointer; }
-.cd-more > details > summary::-webkit-details-marker { display: none; }
-#content .cd-more > details > summary::before { content: none; }
-.cd-more > details > summary::after { content: ""; flex: none; width: .5rem; height: .5rem; margin: -.25rem .55rem 0 0; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(45deg); }
-.cd-more > details[open] > summary::after { margin-top: .25rem; transform: rotate(-135deg); }
-.cd-more > details > summary:focus-visible, .cd-mine:focus-visible { outline: 2px solid var(--ui); outline-offset: 2px; }
-#content .cd-more > details > summary h3 { flex: 1; min-width: 0; margin: 0; font-size: 1.02rem; line-height: 1.5; }
-.cd-more > details > summary span { font-size: .9rem; color: var(--text-muted); }
-.cd-more > details > div { padding: 0 .2rem 1.2rem; }
-.cd-more > details h3 { font-size: 1.02rem; margin: 1.4rem 0 .4rem; }
-.cd-mine { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .85rem .2rem; border-bottom: 1px solid var(--border); color: var(--text); text-decoration: none; }
-.cd-mine b { display: block; font-size: 1.02rem; line-height: 1.5; }
-.cd-mine span { font-size: .9rem; line-height: 1.5; color: var(--text-muted); }
-.cd-mine b { color: var(--text); }
-.cd-mine:hover b, .cd-mine:hover .ico { color: var(--ui); }
-.cd-mine .ico { flex: none; width: 1.1rem; height: 1.1rem; margin: 0 .3rem 0 0; color: var(--text-muted); }
+.cd-i { display: inline-grid; place-items: center; width: 2.2rem; height: 2.2rem; margin: -.6rem -.3rem -.6rem -.35rem; padding: 0; border: 0; background: none; color: var(--text-muted); cursor: pointer; vertical-align: middle; }
+.cd-i .ico { width: 1rem; height: 1rem; margin: 0; color: inherit; }
+.cd-i:hover, .cd-i[aria-expanded="true"] { color: var(--ui); }
+.cd-it { max-width: 44rem; margin: .1rem 0 0; font-size: .88rem; line-height: 1.6; color: var(--text-muted); }
+.cd-s { margin: 0 0 .3rem; font-size: .92rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 @media (max-width: 640px) {
   .cd-today { padding: 1rem 1rem 1.1rem; }
   .cd-lead { margin-bottom: .7rem; }

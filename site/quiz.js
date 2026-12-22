@@ -3353,9 +3353,10 @@
     return { all: all, due: due, fresh: fresh, learning: all.filter(function (u) { var x = S.cards[u.key]; return x && x.s === 'learn'; }) };
   }
   // The deck's home (aileen, 2026-12-22: Phase 4.3): today's work first — what is due, what is new, one button —, then
-  // the deck's long-term figures. 我的语法卡 and the help below are in the page (quizAbout() in build.js).
+  // the long-term figures. Nothing else on the page (Phase 4.3.1).
   var ICO_SET = ico('<path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/>');
-  var cdSet = false;   // 学习设置 open: kept when a change draws the page again
+  var ICO_INFO = ico('<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>');
+  var cdSet = false, cdTip = false;   // 学习设置 / the note on 已熟记 open: kept when a change draws the page again
   function cardsHome() {
     var was = document.body.classList.contains('quiz-busy'), act = document.activeElement, foc = act && app.contains(act) && act.getAttribute('data-act') ? '[data-act="' + act.getAttribute('data-act') + '"]' + (act.getAttribute('data-k') ? '[data-k="' + act.getAttribute('data-k') + '"]' : '') : '';
     view(true); cq = null;
@@ -3375,7 +3376,7 @@
       '<label>' + t('每日新卡上限', 'New cards per day, at most') + ' <select data-act="c-new">' +
       [5, 10, 15, 20, 30].map(function (n) { return '<option' + (n === newLimit() ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label>' +
       '<p class="q-muted">' + t('进度和练习题记录存在一起，可以在练习页导出备份。', 'Progress is stored with your practice record; export it from the practice page.') + '</p></div>' +
-      '<p class="cd-lead">' + t('根据你的学习进度安排新卡与复习，帮助你逐步记牢语法。', 'New cards and reviews, planned from how you’ve done so far.') + '</p>' +
+      '<p class="cd-lead">' + t('根据你的记忆情况，系统会自动安排新卡学习和复习。', 'New cards and reviews are planned for you from how well you remember.') + '</p>' +
       '<div class="cd-do"><dl class="cd-n"><div><dt>' + t('待复习', 'To review') + '</dt><dd><b>' + q.due.length + '</b> ' + t('张', q.due.length === 1 ? 'card' : 'cards') + '</dd></div><div><dt>' + t('今日新卡', 'New today') + '</dt><dd><b>' + q.fresh.length + '</b> ' + t('张', q.fresh.length === 1 ? 'card' : 'cards') + '</dd></div></dl>';
     if (todo) h += '<button class="q-btn q-btn-primary q-btn-big" data-act="c-start">' + (begun ? t('继续学习', 'Continue') : q.fresh.length ? t('开始学习', 'Start studying') : t('开始复习', 'Start reviewing')) + '</button></div>' +
       (soon ? '<p class="cd-note">' + t('刚学的 ' + soon + ' 张还要再看一遍。', cards(soon) + ' you just met ' + (soon === 1 ? 'needs' : 'need') + ' one more look.') + '</p>' : '');
@@ -3386,7 +3387,7 @@
     h += '</section><section class="cd-deck" aria-labelledby="cd-d"><h2 id="cd-d">' + t('学习进度', 'Progress') + '</h2>' +
       '<p class="cd-p"><span>' + t('已学习 <b>' + seen + ' / ' + all + '</b> 张', '<b>' + seen + ' / ' + all + '</b> cards studied') + '</span><span>' + pc + '%</span></p>' +
       '<div class="q-cardbar" role="progressbar" aria-label="' + t('已学习', 'Studied') + '" aria-valuemin="0" aria-valuemax="' + all + '" aria-valuenow="' + seen + '"><i style="width:' + (all ? Math.round(seen / all * 1000) / 10 : 0) + '%"></i></div>' +
-      '<p class="cd-s">' + t('未学习 ' + (all - seen) + ' 张', (all - seen) + ' not started') + ' · ' + t('已熟记 ' + mature + ' 张', mature + ' well known') + (k.c ? ' <span>' + (k.r ? t('（认卡和填空卡一起计算）', '(recognition and fill-in cards together)') : t('（只算填空卡）', '(fill-in cards only)')) + '</span>' : '') + '</p></section>';
+      '<p class="cd-s">' + t('未学习 ' + (all - seen) + ' 张', (all - seen) + ' not started') + ' · ' + t('已熟记 ' + mature + ' 张', mature + ' well known') + '<button type="button" class="cd-i" data-act="c-mi" aria-expanded="' + cdTip + '" aria-controls="cd-mi" aria-label="' + t('已熟记是什么意思', 'What “well known” means') + '">' + ICO_INFO + '</button>' + (k.c ? ' <span>' + (k.r ? t('（认卡和填空卡一起计算）', '(recognition and fill-in cards together)') : t('（只算填空卡）', '(fill-in cards only)')) + '</span>' : '') + '</p><p class="cd-it" id="cd-mi"' + (cdTip ? '' : ' hidden') + '>' + t('一张卡的复习间隔达到 21 天，就算已熟记。之后选了「忘了」会重新学，间隔回到 21 天再算。', 'A card counts as well known once its review interval reaches 21 days. Press Again later and it stops counting until it is back at 21 days.') + '</p></section>';
     app.innerHTML = h;
     if (was) window.scrollTo(0, 0);
     else if (foc) { var el = app.querySelector(foc); if (el) el.focus({ preventScroll: true }); }
@@ -3491,6 +3492,7 @@
       var act = el.getAttribute('data-act');
       if (act === 'c-start') { track('cards_start', { level: LEVEL, kinds: (cardKinds().r ? 'r' : '') + (cardKinds().c ? 'c' : '') }); nextCard(); }
       else if (act === 'c-set') { cdSet = !cdSet; el.setAttribute('aria-expanded', cdSet); document.getElementById('cd-set').hidden = !cdSet; track('cards_settings', { level: LEVEL, on: cdSet ? 1 : 0 }); }
+      else if (act === 'c-mi') { cdTip = !cdTip; el.setAttribute('aria-expanded', cdTip); document.getElementById('cd-mi').hidden = !cdTip; if (cdTip) track('cards_open', { level: LEVEL, k: 'mature' }); }
       else if (act === 'c-home') cardsHome();
       else if (act === 'c-show') showBack();
       else if (act === 'c-grade') grade(+el.getAttribute('data-k'));
