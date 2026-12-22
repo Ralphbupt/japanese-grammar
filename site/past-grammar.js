@@ -85,7 +85,7 @@
     else if (a) ga('px_go', { to: (a.getAttribute('href').match(/lesson\d+/) || [''])[0] });
     else if (to) src.open = true;
   });
-  root.addEventListener('change', function (e) { if (e.target.matches('.px-t input') && window.gaEvent) window.gaEvent('grammar_mastered', { g: e.target.getAttribute('data-g'), on: e.target.checked ? 1 : 0, page: location.pathname }); });
+  root.addEventListener('change', function (e) { if (e.target.matches('.px-t input') && window.gaEvent) window.gaEvent('grammar_mastered', { g: e.target.getAttribute('data-own') || e.target.getAttribute('data-g'), on: e.target.checked ? 1 : 0, page: location.pathname }); });
   // a row ticked while 只看未掌握 is on leaves the list: the next row's box takes the keyboard's place
   document.addEventListener('gl-checks', function () {
     var on = document.activeElement, i = -1, vis = $('.px-u li').filter(function (li) { return li.offsetParent; });

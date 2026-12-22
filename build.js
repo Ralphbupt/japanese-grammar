@@ -152,6 +152,15 @@ function show(){var v=isList()?'list':'study';H.classList.toggle('wv-list',v==='
 function go(v){if((v==='list')===isList())return;history.pushState(null,'',document.querySelector('.gh-tabs a[data-v="'+v+'"]').getAttribute('href'));show();if(window.scrollY>200)window.scrollTo(0,0)}
 [].forEach.call(T,function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;e.preventDefault();go(a.getAttribute('data-v'))})});
 window.addEventListener('popstate',show);window.addEventListener('hashchange',show);show();window.jpWordView={list:isList,go:go}})();`;
+// On a lesson opened from 历年考点, 高频考点 or 语法清单 (any level: N2's points lead into N3 lessons): a line back to that
+// page. It is the browser's own Back, so search, filters, open rows and the place on it return; steps made inside the
+// lesson (its contents) are counted in history.state.lsd and skipped.
+const LESSON_FROM_JS = `(function(){var m;try{var r=new URL(document.referrer);m=r.origin===location.origin&&r.pathname.match(/^\\/(?:zh\\/)?(?:jlpt-n([1-5])-(past-exam|key)-grammar|N([1-5])_grammar_list)\\/$/)}catch(e){}if(!m)return;
+var zh=document.documentElement.getAttribute('data-force-lang')!=='en',L='N'+(m[1]||m[3]),k=m[2]==='past-exam'?'past':m[2]||'list',p=document.querySelector('.ls-from'),a=p.firstChild,d;
+function at(n){var s=history.state||{};if(typeof s.lsd==='number'){d=s.lsd;return}var o={};for(var x in s)o[x]=s[x];o.lsd=d=n;try{history.replaceState(o,'')}catch(e){}}
+at(0);window.addEventListener('hashchange',function(){at(d+1)});
+a.href=r.pathname;a.textContent='← '+(zh?'返回 '+L+' '+{past:'历年考点',key:'高频考点',list:'语法清单'}[k]:'Back to '+L+' '+{past:'past-test points',key:'key points',list:'checklist'}[k]);a.setAttribute('data-s',a.textContent.replace(/^← (?:返回 N. |Back to N. )/,''));p.hidden=false;
+a.addEventListener('click',function(e){if(window.gaEvent)window.gaEvent('lesson_back',{from:k,lv:L});if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button||history.length<d+2)return;e.preventDefault();history.go(-d-1)})})();`;
 // The breadcrumb of every page (aileen, 2026-12-22), named and nested like the sidebar's rows (nav-config.js):
 // 首页 / 系统学习 / N5 语法学习 / 第 2 课. A page that is a row ends in the row's name; one that belongs to a row
 // (own, the lessons) stands under it with its own short name; a guide stands under its group. Other pages: 首页 / name.
@@ -4944,6 +4953,9 @@ ${meta}</div>`;
     const lead = (html.match(/<div class="lang-zh seo-lead"[^>]*>\s*<p>[\s\S]*?<\/p>\s*<\/div>\s*<div class="lang-en seo-lead"[^>]*>\s*<p>[\s\S]*?<\/p>\s*<\/div>/) || html.match(/<div class="lang-zh[^>]*>\s*<p>[\s\S]*?<\/p>\s*<\/div>\s*<div class="lang-en[^>]*>\s*<p>[\s\S]*?<\/p>\s*<\/div>/) || die("no opening line"))[0];
     const [y0, y1] = [sits[0].slice(0, 4), sits[sits.length - 1].slice(0, 4)], [leadZh, leadEn] = [...lead.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => m[1].trim());
     if (leadZh !== `根据 ${y0}–${y1} 年收录的 ${sits.length} 场 ${lv} 真题统计，共整理 ${main.length} 个语法考点。` || leadEn !== `Counted from the ${sits.length} ${lv} tests we have, ${y0}–${y1}: ${main.length} grammar points.`) die(`the opening line does not match questions/exam-grammar/${l}.json (${sits.length} sittings, ${main.length} points)`);
+    // several uses of one word can be one lesson point (に: the person, the arrival point …): such a row has a tick of its
+    // own (data-own, the key a point without a lesson has) and follows the lesson's until it is ticked itself
+    const refN = {}; data.forEach((r) => { if (r.lesson) { const x = `${r.lesson.id}#${r.lesson.no}`; refN[x] = (refN[x] || 0) + 1; } });
     let k = 0;
     const ym = (y) => T2(`${y.slice(0, 4)}.${y.slice(5)}`, `${y.slice(5) === "07" ? "Jul" : "Dec"} ${y.slice(0, 4)}`);
     const row = (tr, src) => {
@@ -4955,7 +4967,7 @@ ${meta}</div>`;
       r.used = 1;
       const a = td[5].h.match(/href="([^"]+)"[^>]*>\s*(N\d) · L(\d+)/); if (!a !== !r.lesson) die(`row ${i}: lesson link`);
       const ja = / data-ja/.test(td[1].a) ? " data-ja" : "";
-      return `<li data-n="${n}" data-l="${dates[dates.length - 1].replace("-", "")}"><div class="px-h"><button type="button" class="px-b" aria-expanded="false" aria-controls="px-${i}"><span class="px-f" lang="ja"${ja}>${td[1].h}</span><span class="px-m">${td[3].h}</span><span class="px-n">${T2(`${n} 场`, `${n}×`)}</span></button><label class="px-t"><input type="checkbox" data-lesson="${lesson.id}" data-idx="${i - 1}" data-g="${g}"><span class="gx-vh">${T2("已掌握", "Learned: ")}${td[1].h}</span></label></div>
+      return `<li data-n="${n}" data-l="${dates[dates.length - 1].replace("-", "")}"><div class="px-h"><button type="button" class="px-b" aria-expanded="false" aria-controls="px-${i}"><span class="px-f" lang="ja"${ja}>${td[1].h}</span><span class="px-m">${td[3].h}</span><span class="px-n">${T2(`${n} 场`, `${n}×`)}</span></button><label class="px-t"><input type="checkbox" data-lesson="${lesson.id}" data-idx="${i - 1}" data-g="${g}"${refN[g] > 1 ? ` data-own="x:${lv}:${r.g.replace(/&/g, "&amp;").replace(/"/g, "&quot;")}"` : ""}><span class="gx-vh">${T2("已掌握", "Learned: ")}${td[1].h}</span></label></div>
 <div class="px-d" id="px-${i}" hidden><dl><dt>${T2("含义", "Meaning")}</dt><dd>${td[3].h}</dd>${td[2].h === "—" ? "" : `<dt>${T2("接续", "Form")}</dt><dd lang="ja">${td[2].h}</dd>`}<dt>${T2(`历年考查记录（考过 ${n} 场）`, `Tested in ${n} sitting${n > 1 ? "s" : ""}`)}</dt><dd class="px-y">${dates.map((d) => `<span>${ym(d)}</span>`).join(" ")}</dd></dl>${a ? `<p class="px-go"><a href="${a[1]}">${T2(`查看讲解 · ${a[2]} 第 ${+a[3]} 课`, `Open the lesson · ${a[2]} Lesson ${+a[3]}`)} →</a></p>` : ""}</div></li>`;
     };
     const at = html.search(/<h2 id="数据来源与统计说明"/), rel = html.search(/<h2 id="相关页面"/); if (at < 0 || rel < at) die("sections");
@@ -5155,6 +5167,7 @@ ${noMinutes(footMeta(html, lesson.id))}</div>`;
     const lsTop = !lsPage ? "" : `<nav class="breadcrumb ls-crumb" aria-label="breadcrumb">
     <a href="${SITE}"><span class="lang-zh">首页</span><span class="lang-en">Home</span></a><span class="sep">/</span><a href="${SITE}${lesson.level}/">${lesson.level}</a><span class="sep">/</span><a href="${SITE}${lesson.level}/"><span class="lang-zh">语法课程</span><span class="lang-en">Grammar lessons</span></a><span class="sep">/</span><span class="breadcrumb-current"><span class="lang-zh">第 ${lsNum} 课</span><span class="lang-en">Lesson ${lsNum}</span></span>
   </nav>
+  <p class="ls-from" hidden><a></a></p><script>${LESSON_FROM_JS}</script>
   <nav class="ls-nav" aria-label="lesson navigation top">${lsSide(prevLesson, "ls-prev", "← 上一课", "← Previous")}<a class="ls-all" href="${SITE}${lesson.level}/"><span class="lang-zh">课程目录</span><span class="lang-en">All lessons</span></a>${lsSide(nextLesson, "ls-next", "下一课 →", "Next →")}</nav>`;
     const lsSplit = lsPage || lesson.id === "lesson00" ? lessonSplit(lesson.html, lesson.id) : null;
     const LS_BTN = `<button type="button" class="ls-toc-btn" data-ls="head" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span><span class="lang-zh">本课目录</span><span class="lang-en">Contents</span></span><i aria-hidden="true"></i></button>`;
@@ -5258,6 +5271,10 @@ ${CSS}
 .prev-next { display: flex; justify-content: space-between; align-items: flex-start; margin: 2.5rem 0 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border); gap: 1rem; }
 .prev-next-top { margin: 0 0 1.75rem; padding: 0 0 1rem; border-top: none; border-bottom: 1px solid var(--border); }
 /* A grammar lesson's own navigation (aileen, 2026-12-20; site/lesson-toc.js) */
+.ls-from { margin: 0 0 .6rem; font-size: .92rem; }
+.ls-from[hidden] { display: none; }
+.ls-from a { color: var(--ui); text-decoration: none; }
+.ls-from a:hover { text-decoration: underline; }
 .ls-nav { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: .8rem; margin: .2rem 0 1.4rem; padding: 0 0 .9rem; border-bottom: 1px solid var(--border); font-size: .88rem; }
 .ls-pn { display: flex; flex-direction: column; gap: .05rem; min-width: 0; color: var(--link); text-decoration: none; }
 .ls-pn small { color: var(--text-muted); font-size: .76rem; }
@@ -5278,6 +5295,8 @@ ${CSS}
 .ls-bar { position: fixed; z-index: 90; left: 0; right: 0; top: var(--head-h, 0px); height: 46px; background: var(--bg); border-bottom: 1px solid var(--border); transform: translateY(-110%); opacity: 0; visibility: hidden; transition: transform .18s, opacity .18s, visibility 0s .18s; }
 .ls-bar.on { transform: none; opacity: 1; visibility: visible; transition: transform .18s, opacity .18s; }
 .ls-bar-in { display: flex; align-items: center; gap: 1rem; height: 100%; max-width: var(--content-max, 860px); margin: 0 auto; padding: 0 1.5rem; }
+.ls-bar-b { flex: none; color: var(--ui); font-size: .88rem; text-decoration: none; white-space: nowrap; padding: .3rem 0; }
+.ls-bar-b:hover { text-decoration: underline; }
 .ls-bar-t { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .88rem; color: var(--text); }
 .ls-bar-t b { margin-right: .6rem; color: var(--text-muted); font-weight: 600; }
 .ls-bar .ls-toc-btn { margin: 0; min-height: 2.1rem; }
@@ -5317,7 +5336,7 @@ html:has(.ls-h) { scroll-padding-top: calc(var(--head-h, 0px) + 46px + 1rem); }
   .ls-bar .ls-toc-btn span { display: none; }
   .ls-bar .ls-toc-btn { padding: 0 .6rem; min-height: 2.2rem; min-width: 2.75rem; }
 }
-@media print { .ls-nav, .ls-toc-btn, .ls-bar, .ls-toc { display: none !important; } }
+@media print { .ls-from, .ls-nav, .ls-toc-btn, .ls-bar, .ls-toc { display: none !important; } }
 .pn-link { font-size: 0.9rem; color: var(--link); text-decoration: none; max-width: 48%; }
 .pn-link:hover { text-decoration: underline; }
 .pn-prev { text-align: left; }
@@ -5393,7 +5412,10 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
   // A checklist item a lesson teaches carries data-g: its state is that grammar
   // point's 'g:lessonNN#K' (the lessons' "got it"). Ticks saved before 2026-11-23
   // were by position ('N5_grammar_list:7'); they move to the point once.
-  function keyOf(cb) { var g = cb.getAttribute('data-g'); return g ? 'g:' + g : cb.getAttribute('data-lesson') + ':' + cb.getAttribute('data-idx'); }
+  // data-own (past-test points): one of several rows on that lesson point. Its tick is kept under its own key; until it
+  // has one, and whenever the lesson's was changed later, it shows the lesson's.
+  function isOn(c, cb) { var o = cb.getAttribute('data-own'), g = c[o ? 'g:' + cb.getAttribute('data-g') : keyOf(cb)] || 0, v = o ? c['g:' + o] || 0 : 0; return (v && Math.abs(v) >= Math.abs(g) ? v : g) > 0; }
+  function keyOf(cb) { var g = cb.getAttribute('data-own') || cb.getAttribute('data-g'); return g ? 'g:' + g : cb.getAttribute('data-lesson') + ':' + cb.getAttribute('data-idx'); }
   (function migrate() {
     var c = loadChecks(), moved = false;
     boxes.forEach(function(cb){
@@ -5405,7 +5427,7 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
   function applyChecks() {
     var checks = loadChecks();
     boxes.forEach(function(cb){
-      var on = (checks[keyOf(cb)] || 0) > 0;
+      var on = isOn(checks, cb);
       cb.checked = on; cb.closest('li').classList.toggle('checked', on);
     });
     updateProgress();

@@ -40,6 +40,9 @@
   bar.className = 'ls-bar'; bar.setAttribute('aria-hidden', 'true');
   bar.innerHTML = '<div class="ls-bar-in"><span class="ls-bar-t"><b></b><span></span></span><button type="button" class="ls-toc-btn" data-ls="bar" aria-haspopup="dialog" aria-expanded="false" tabindex="-1">' + ICON + '<span>' + T('本课目录', 'Contents') + '</span><i aria-hidden="true"></i></button></div>';
   bar.querySelector('b').textContent = kick.reverse().join(' · ');
+  // opened from a list of points: the way back is here too, the link having led into the middle of the lesson
+  var from = document.querySelector('.ls-from:not([hidden]) a');
+  if (from) { var bk = from.cloneNode(false); bk.className = 'ls-bar-b'; bk.textContent = '← ' + from.getAttribute('data-s'); bk.setAttribute('aria-label', from.textContent.slice(2)); bk.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return; e.preventDefault(); from.click(); }); bar.querySelector('.ls-bar-in').prepend(bk); }
   bar.querySelector('.ls-bar-t span').textContent = txt(art.querySelector('.h1-topic')) || txt(art.querySelector('h1'));
   document.body.appendChild(bar);
   var barBtn = bar.querySelector('.ls-toc-btn'), btns = [headBtn, barBtn];
