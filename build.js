@@ -118,7 +118,7 @@ function moduleHead(id, lang, html) {
   if (qid === id) return html.replace(/(<header class="quiz-head"><h1>.*?<\/h1><p>.*?<\/p>)/s, (m) => `${m}<p class="gh-back"><a data-nav="learn_link" href="${home}">${en ? `Learn ${L} ${M.en}` : `前往${M.zh}`} →</a></p>`);
   // a page in two views names both; WORD_VIEW_JS shows the one the address asks for
   const subs = (M.sub || []).map((x) => ({ ...x, id: sbFill(x.href, L).slice(0, -1), up: sbFill(x.under, L) })).filter((x) => pageBuilt(x.id, L));
-  const sub = subs.find((x) => x.id === id), down = sub ? [] : subs.filter((x) => x.up.slice(0, -1) === id);
+  const sub = subs.find((x) => x.id === id);
   const mine = tabs.filter((t) => t.id === (sub ? sub.up.slice(0, -1) : id)), views = mine.length > 1, cur = mine[0], first = cur === tabs[0] && !views && !sub;
   const end = M.flat && !sub ? `<span class="breadcrumb-current">${mod}</span>` : "";
   const last = sub ? `<a href="${base}${sub.up}">${en ? cur.en : cur.zh}</a><span class="sep">/</span><span class="breadcrumb-current">${en ? sub.en : sub.zh}</span>` : mine.map((t) => `<span class="breadcrumb-current"${views ? ` data-wv="${t.v}"` : ""}>${en ? t.en : t.zh}</span>`).join("");
@@ -127,8 +127,7 @@ function moduleHead(id, lang, html) {
   </nav>
   <div class="gh">${id === L ? `<h1 class="gh-t">${mod}</h1>` : `<p class="gh-t">${mod}</p>`}<a class="gh-q" data-nav="drill_link" href="${base}${qid}/#home">${en ? M.qen : M.qzh} →</a></div>
   <nav class="sk-tabs gh-tabs"${M.flat ? " data-fade" : ""} aria-label="${mod}">${tabs.filter((t) => pageBuilt(t.id, L)).map((t) => `<a data-nav="tab"${views && t.v ? ` data-v="${t.v}"` : ""} href="${base}${t.url}"${t === cur ? ' aria-current="page"' : ""}>${en ? t.en : t.zh}</a>`).join("")}</nav>${views ? `<script>${WORD_VIEW_JS}</script>` : ""}${sub ? `
-  <p class="gh-sub"><a data-nav="tab" href="${base}${sub.up}">← ${en ? sub.backEn : sub.backZh}</a></p>` : down.map((x) => `
-  <p class="gh-sub gh-sub-go"><a data-nav="tab" href="${base}${x.id}/">${en ? x.goEn : x.goZh} →</a></p>`).join("")}`;
+  <p class="gh-sub"><a data-nav="tab" href="${base}${sub.up}">← ${en ? sub.backEn : sub.backZh}</a></p>` : ""}`;
   const a = html.indexOf('<nav class="breadcrumb"', html.indexOf("<main")), b = html.indexOf("</nav>", a);
   if (a < 0) throw new Error(`moduleHead: no breadcrumb on ${id}`);
   html = html.slice(0, a) + head + html.slice(b + 6);
@@ -1142,7 +1141,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
   document.addEventListener('click', function(e) {
-    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .gh a[href], .gh-back a[href], .gh-sub a[href], .gh-dir a[href]');
+    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .gh a[href], .gh-back a[href], .gh-sub a[href], .px-key, .gh-dir a[href]');
     if (!a) return;
     var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
@@ -4929,6 +4928,70 @@ ${levelIndex(lv)}
 <div class="gx-foot">${about}
 ${meta}</div>`;
   };
+  // 历年考点 as a tool page (aileen, 2026-12-22: Phase 4.6), made from the tables of grammar/guides/jlpt-nX-past-exam-grammar.md
+  // (tools/exam-grammar-page.py) the way checklistPage() is made from the checklist: progress, search, how-often filter,
+  // order, one row per point — pattern | meaning | N 场 | tick | arrow — with 接续, the sittings and the lesson folded under
+  // it. A row's tick is the store the tables' 掌握 buttons and the lessons use (data-g). Counts are read from
+  // questions/exam-grammar/ and compared with the tables and the opening line: the build stops when they differ.
+  const PAST_GRAMMAR_JS = fs.readFileSync(path.join(__dirname, "site", "past-grammar.js"), "utf-8").replace(/^\/\*[\s\S]*?\*\/\n/, "");
+  const PAST_PAGE = /^jlpt-n([1-5])-past-exam-grammar$/, KEY_PAGE = /^jlpt-n([1-5])-key-grammar$/;
+  const footMeta = (html, id) => (html.match(/<div class="lesson-meta">[\s\S]*?<\/div>/) || [])[0] || (() => { throw new Error(`${id}: no date line`); })();
+  const noMinutes = (meta) => meta.replace(/ · (?:<svg[\s\S]*?<\/svg>|⏱)\s*(?:阅读约 \d+ 分钟|\d+ min read)/g, "");
+  const pastPage = (html, lesson) => {
+    const lv = "N" + lesson.id.match(PAST_PAGE)[1], l = lv.toLowerCase(), die = (m) => { throw new Error(`${lesson.id}: ${m}`); };
+    const data = JSON.parse(fs.readFileSync(path.join(__dirname, "questions", "exam-grammar", `${l}.json`), "utf-8"));
+    const main = data.filter((r) => !r.sec), other = data.filter((r) => r.sec), sits = [...new Set(data.flatMap((r) => r.years))].sort(), hi = main.filter((r) => r.years.length >= 3).length;
+    const lead = (html.match(/<div class="lang-zh seo-lead"[^>]*>\s*<p>[\s\S]*?<\/p>\s*<\/div>\s*<div class="lang-en seo-lead"[^>]*>\s*<p>[\s\S]*?<\/p>\s*<\/div>/) || html.match(/<div class="lang-zh[^>]*>\s*<p>[\s\S]*?<\/p>\s*<\/div>\s*<div class="lang-en[^>]*>\s*<p>[\s\S]*?<\/p>\s*<\/div>/) || die("no opening line"))[0];
+    const [y0, y1] = [sits[0].slice(0, 4), sits[sits.length - 1].slice(0, 4)], [leadZh, leadEn] = [...lead.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => m[1].trim());
+    if (leadZh !== `根据 ${y0}–${y1} 年收录的 ${sits.length} 场 ${lv} 真题统计，共整理 ${main.length} 个语法考点。` || leadEn !== `Counted from the ${sits.length} ${lv} tests we have, ${y0}–${y1}: ${main.length} grammar points.`) die(`the opening line does not match questions/exam-grammar/${l}.json (${sits.length} sittings, ${main.length} points)`);
+    let k = 0;
+    const ym = (y) => T2(`${y.slice(0, 4)}.${y.slice(5)}`, `${y.slice(5) === "07" ? "Jul" : "Dec"} ${y.slice(0, 4)}`);
+    const row = (tr, src) => {
+      const td = [...tr.matchAll(/<td([^>]*)>([\s\S]*?)<\/td>/g)].map((m) => ({ a: m[1], h: m[2].trim() })), i = ++k;
+      if (td.length !== 7) die(`row ${i}: ${td.length} cells`);
+      const g = (td[6].h.match(/data-g="([^"]+)"/) || die(`row ${i}: no tick`))[1], n = +(td[6].h.match(/data-n="(\d+)"/) || [])[1];
+      const dates = (td[4].h.match(/<span class="lang-zh">([\s\S]*?)<\/span>/) || [, td[4].h])[1].split("、").map((d) => d.trim().replace(/^(\d{4})\.(\d+)$/, (m, y, x) => `${y}-${x.padStart(2, "0")}`));
+      const r = src.find((x) => !x.used && x.years.length === n && [...x.years].sort().join() === dates.join() && (g.startsWith("x:") ? !x.lesson : x.lesson && g === `${x.lesson.id}#${x.lesson.no}`)) || die(`row ${i} (${g}) is not in questions/exam-grammar/${l}.json`);
+      r.used = 1;
+      const a = td[5].h.match(/href="([^"]+)"[^>]*>\s*(N\d) · L(\d+)/); if (!a !== !r.lesson) die(`row ${i}: lesson link`);
+      const ja = / data-ja/.test(td[1].a) ? " data-ja" : "";
+      return `<li data-n="${n}" data-l="${dates[dates.length - 1].replace("-", "")}"><div class="px-h"><button type="button" class="px-b" aria-expanded="false" aria-controls="px-${i}"><span class="px-f" lang="ja"${ja}>${td[1].h}</span><span class="px-m">${td[3].h}</span><span class="px-n">${T2(`${n} 场`, `${n}×`)}</span></button><label class="px-t"><input type="checkbox" data-lesson="${lesson.id}" data-idx="${i - 1}" data-g="${g}"><span class="gx-vh">${T2("已掌握", "Learned: ")}${td[1].h}</span></label></div>
+<div class="px-d" id="px-${i}" hidden><dl><dt>${T2("含义", "Meaning")}</dt><dd>${td[3].h}</dd>${td[2].h === "—" ? "" : `<dt>${T2("接续", "Form")}</dt><dd lang="ja">${td[2].h}</dd>`}<dt>${T2(`历年考查记录（考过 ${n} 场）`, `Tested in ${n} sitting${n > 1 ? "s" : ""}`)}</dt><dd class="px-y">${dates.map((d) => `<span>${ym(d)}</span>`).join(" ")}</dd></dl>${a ? `<p class="px-go"><a href="${a[1]}">${T2(`查看讲解 · ${a[2]} 第 ${+a[3]} 课`, `Open the lesson · ${a[2]} Lesson ${+a[3]}`)} →</a></p>` : ""}</div></li>`;
+    };
+    const at = html.search(/<h2 id="数据来源与统计说明"/), rel = html.search(/<h2 id="相关页面"/); if (at < 0 || rel < at) die("sections");
+    const secs = html.slice(0, at).split(/(?=<h2[\s>])/).slice(1), oi = secs.findIndex((x) => /<h2 id="其他考点/.test(x));
+    const trs = (x) => (x.match(/<tr>\s*<td[\s\S]*?<\/tr>/g) || []);
+    const rows = secs.filter((x, i) => i !== oi).flatMap(trs).map((x) => row(x, main)), oth = oi < 0 ? [] : trs(secs[oi]).map((x) => row(x, other));
+    if (rows.length !== main.length || oth.length !== other.length) die(`${rows.length} + ${oth.length} rows, ${main.length} + ${other.length} in the data`);
+    const has = [["3", (n) => n >= 3], ["2", (n) => n === 2], ["1", (n) => n === 1]].filter(([, f]) => main.some((r) => f(r.years.length)) && !main.every((r) => f(r.years.length))).map(([x]) => x);
+    const tool = (en) => { const NM = { all: en ? "All" : "全部", 3: en ? "3+ times" : "3 场及以上", 2: en ? "Twice" : "2 场", 1: en ? "Once" : "1 场" };
+      return `<form class="gx-tools" role="search"><div class="gx-sb"><input class="gx-q" type="search" enterkeyhint="search" autocomplete="off" aria-label="${en ? `Search ${lv} past-test points` : `搜索 ${lv} 历年考点`}" placeholder="${en ? "Search a pattern or a meaning" : "搜索语法或中文释义"}"><button type="button" class="gx-clr" hidden aria-label="${en ? "Clear" : "清空搜索"}">×</button></div>
+<div class="gx-row"><div class="gx-fs" role="group" aria-label="${en ? "How often tested" : "考频"}">${["all", ...has].map((f) => `<button type="button" data-f="${f}" aria-pressed="${f === "all"}">${NM[f]}</button>`).join("")}</div><button type="button" class="px-no" aria-pressed="false">${en ? "Not learned yet" : "只看未掌握"}</button><select class="gx-ord" aria-label="${en ? "Order" : "排列方式"}"><option value="n">${en ? "Most tested first" : "考频从高到低"}</option><option value="l">${en ? "Most recently tested" : "最近考过"}</option></select></div></form>`; };
+    CHECKLIST_LANG[lesson.id] = { zh: { tool: tool(false), names: "" }, en: { tool: tool(true), names: "" } };
+    const src = html.slice(at, rel).replace(/<h2[\s\S]*?<\/h2>/, "").replace(/<div class="related-grammar">[\s\S]*$/, "").replace('<div class="px-sit"></div>', `<p class="px-y">${sits.map((y) => `<span>${ym(y)}</span>`).join(" ")}</p>`);
+    if (!src.includes("px-y") ) die("no list of sittings");
+    let h = 0; const srcHtml = src.replace(/<h3([^>]*)>/g, (m, x) => `<h3${x}><span class="px-i">${++h}.</span> `); if (h !== 5) die(`${h} parts under the source notes`);
+    const relHtml = html.slice(rel).replace(/<h2[\s\S]*?<\/h2>/, "").replace(/<div class="related-grammar">[\s\S]*$/, "");
+    const cols = (zh, en) => `<div class="px-cols" aria-hidden="true"><span>${T2(zh, en)}</span><span>${T2("含义", "Meaning")}</span><span>${T2("考频", "Tested")}</span><span>${T2("掌握", "Learned")}</span></div>`;
+    return `<div id="px" data-lv="${lv}"><div class="px-top"><h1><span class="gx-vh">JLPT ${lv} </span>${T2("历年考点", "Past-test points")}</h1><a class="px-key" data-nav="tab" href="${SITE_PATH}jlpt-${l}-key-grammar/">${T2("高频考点", "Key points")} →</a></div>
+<div class="px-lead">${T2(leadZh, leadEn)} <button type="button" class="px-ib" aria-expanded="false" aria-controls="px-info"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span class="gx-vh">${T2("统计口径和收录范围", "How this was counted")}</span></button></div>
+<p id="px-info" hidden>${T2(`只统计本站收录的 ${sits.length} 场，不是全部历史考试。同一个语法在同一场里考了几次，也只算 1 场。`, `Only the ${sits.length} sittings we have are counted, not every test ever held. A pattern asked several times in one sitting counts once.`)} <a href="#source">${T2("收录场次和统计方法", "Sittings and method")}</a></p>
+<div class="px-pg"><div class="checklist-progress gx-prog"><span class="progress-label">${T2("已掌握", "Learned")}</span><span class="progress-text" data-short>0 / ${main.length}</span><div class="progress-bar"><div class="progress-fill"></div></div></div>${hi ? `<p class="px-hi">${T2(`考过 3 场及以上的 ${hi} 个考点中，已掌握 <span class="px-hd">0</span> 个。`, `Of the ${hi} tested three times or more, you’ve learned <span class="px-hd">0</span>.`)}</p>` : ""}</div>
+<!--gx-tool--><p class="px-found" aria-live="polite" hidden><span></span> <button type="button">${T2("重置筛选", "Reset")}</button></p>
+${cols("语法", "Pattern")}<ol class="px-u" id="px-main">${rows.join("\n")}</ol>
+<div class="gx-none" hidden><b></b><button type="button">${T2("清空搜索", "Clear search")}</button></div>
+${oth.length ? `<section class="px-oth"><h2 id="other"><button type="button" aria-expanded="false" aria-controls="px-other"><span class="gx-n">${T2(`其他考点（${oth.length} 个）`, `Other points (${oth.length})`)}</span><span class="gx-c">${T2("已掌握", "Learned")} <span class="px-od">0</span> / ${oth.length}</span></button></h2><div id="px-other" hidden><p class="px-on">${T2("助词的某个用法、接续词、动词和形容词的变形、副词等，单独统计。", "Uses of particles, conjunctions, conjugation forms, adverbs: counted apart.")}</p>${cols("考点", "Point")}<ol class="px-u">${oth.join("\n")}</ol></div></section>` : ""}
+<details class="le-fold gl-fold px-src" id="source"><summary><h2>${T2("数据来源与统计说明", "Sources and method")}</h2></summary>${srcHtml}</details></div>
+<script>document.addEventListener("DOMContentLoaded",function(){${PAST_GRAMMAR_JS}});</script>
+<div class="gx-foot">${relHtml}
+${noMinutes(footMeta(html, lesson.id))}</div>`;
+  };
+  // 高频考点: the header only (Phase 4.6; its body is a later step): short title, the date line at the end
+  const keyPage = (html, lesson) => {
+    const lv = "N" + lesson.id.match(KEY_PAGE)[1], meta = footMeta(html, lesson.id), n = (html.split(/(?=<h2[\s>])/).find((x) => /高频考点 Top/.test(x)) || "").replace(/<div class="lang-en"[\s\S]*?(?=<div class="lang-zh"|<h3|$)/g, "").match(/<tr>\s*<td/g) || [];
+    if (!html.includes(`精选 ${n.length} 个重点语法`)) throw new Error(`${lesson.id}: the opening line should say ${n.length}`);
+    return html.replace(meta, "").replace(/<h1[^>]*>[\s\S]*?<\/h1>/, `<h1><span class="gx-vh">JLPT ${lv} </span>${T2("高频考点", "Key points")}</h1>`) + `\n<div class="gx-foot">${noMinutes(meta)}</div>`;
+  };
   const levelIndex = (level) => {
     const lessons = lessonPages.filter((l) => l.level === level && /^lesson\d+/.test(l.id)), topics = POINT_TOPICS[level];
     const fold = (id, zh, en, n, body) => `<details class="le-fold gl-fold" id="${id}"><summary><h3>${T2(zh, en)}</h3><span>${n}</span></summary>${body}</details>`;
@@ -5272,7 +5335,7 @@ ${sidebarMarkupHtml}
     ${prevHtml}
     ${nextHtml}
   </nav>`}
-  <article class="lesson active">${/^N\d_grammar_list$/.test(lesson.id) ? checklistPage(lesson.html, lesson) : lsPage ? presentLesson(addQuizLinks(lsSplit.body, lesson.id, lessonLevel), lesson).replace(/(<h1 class="lesson-h1">[\s\S]*?<\/h1>)/, (m) => `<div class="ls-h">${m}${LS_BTN}</div>`) : presentLesson(addQuizLinks(lsSplit ? lsSplit.body : lesson.html, lesson.id, lessonLevel), lesson)}</article>${lsPage ? `<script>${fs.readFileSync(path.join(__dirname, "site", "lesson-toc.js"), "utf-8")}</script>` : ""}
+  <article class="lesson active">${/^N\d_grammar_list$/.test(lesson.id) ? checklistPage(lesson.html, lesson) : PAST_PAGE.test(lesson.id) ? pastPage(lesson.html, lesson) : KEY_PAGE.test(lesson.id) ? keyPage(presentLesson(addQuizLinks(lesson.html, lesson.id, lessonLevel), lesson), lesson) : lsPage ? presentLesson(addQuizLinks(lsSplit.body, lesson.id, lessonLevel), lesson).replace(/(<h1 class="lesson-h1">[\s\S]*?<\/h1>)/, (m) => `<div class="ls-h">${m}${LS_BTN}</div>`) : presentLesson(addQuizLinks(lsSplit ? lsSplit.body : lesson.html, lesson.id, lessonLevel), lesson)}</article>${lsPage ? `<script>${fs.readFileSync(path.join(__dirname, "site", "lesson-toc.js"), "utf-8")}</script>` : ""}
   ${lsSplit ? lessonEnd(lesson, prevLesson, nextLesson, lsSplit) : `<nav class="prev-next" aria-label="lesson navigation">
     ${prevHtml}
     ${nextHtml}
@@ -9834,6 +9897,85 @@ a.gx-f:hover { color: var(--ui); text-decoration: underline; }
 .gh-sub { margin: -.6rem 0 1.1rem; font-size: .92rem; line-height: 1.6; }
 .gh-sub a:hover { text-decoration: underline; }
 .wb-switch + .gh-sub { margin-top: .9rem; }
+/* 历年考点 (pastPage(), site/past-grammar.js): the checklist's search, chips and progress; rows that open */
+.px-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 0 0 .35rem; }
+#content.gram .px-top h1 { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--heading, var(--text)); }
+.px-key { flex: none; color: var(--ui); font-size: .92rem; text-decoration: none; }
+.px-key:hover { text-decoration: underline; }
+.px-lead { font-size: .92rem; line-height: 1.7; color: var(--text-muted); }
+.px-ib { display: inline-flex; align-items: center; justify-content: center; vertical-align: -.28em; width: 1.6rem; height: 1.6rem; margin: -.2rem 0; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--text-muted); cursor: pointer; }
+.px-ib:hover, .px-ib[aria-expanded="true"] { color: var(--ui); }
+#px-info { margin: .3rem 0 0; padding: .5rem .8rem; border-radius: 8px; background: color-mix(in srgb, var(--text) 4.5%, transparent); font-size: .88rem; line-height: 1.7; }
+#px-info[hidden], .px-d[hidden], .px-u li[hidden], .px-found[hidden], #px-other[hidden], .px-cols[hidden], .px-oth[hidden] { display: none !important; }
+.px-pg { display: flex; flex-wrap: wrap; align-items: center; gap: .1rem 1.2rem; margin: .8rem 0; }
+.px-pg .gx-prog .progress-bar { width: 9rem; }
+.px-hi { margin: 0; font-size: .88rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+#px .gx-row { justify-content: flex-start; }
+#px .gx-ord { margin-left: auto; }
+.px-no { padding: .3rem .75rem; border: 1px solid var(--border); border-radius: 999px; background: none; color: var(--text-muted); font: inherit; font-size: .88rem; cursor: pointer; }
+.px-no:hover { color: var(--ui); }
+.px-no[aria-pressed="true"] { border-color: var(--ui); background: var(--ui-soft); color: var(--ui); font-weight: 600; }
+.px-found { margin: .7rem 0 0; font-size: .9rem; color: var(--text-muted); }
+.px-found button { margin-left: .5rem; padding: 0; border: 0; background: none; color: var(--ui); font: inherit; cursor: pointer; }
+.px-found button:hover { text-decoration: underline; }
+.px-cols, .px-b { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr) 3.6rem; gap: 0 .9rem; padding-right: 5.4rem; }
+.px-cols { position: relative; margin-top: 1rem; padding-left: .3rem; padding-bottom: .4rem; border-bottom: 1px solid var(--border); font-size: .82rem; color: var(--text-muted); }
+.px-cols span:nth-child(3) { text-align: right; }
+.px-cols span:nth-child(4) { position: absolute; right: 1.7rem; width: 3.6rem; text-align: center; }
+#content .px-u { list-style: none; margin: 0; padding: 0; }
+#content .px-u li { margin: 0; padding: 0; border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent); }
+.px-h { position: relative; }
+.px-b { position: relative; align-items: baseline; width: 100%; padding-top: .5rem; padding-bottom: .5rem; padding-left: .3rem; border: 0; background: none; color: var(--text); font: inherit; line-height: 1.7; text-align: left; cursor: pointer; }
+.px-b::after { content: ""; position: absolute; right: .7rem; top: 50%; width: .42rem; height: .42rem; margin-top: -.36rem; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: rotate(45deg); }
+.px-b[aria-expanded="true"]::after { margin-top: -.1rem; transform: rotate(-135deg); }
+.px-b:hover .px-f { color: var(--ui); }
+.px-b:focus-visible, .px-no:focus-visible, .px-ib:focus-visible, .px-oth h2 button:focus-visible { outline: 2px solid var(--ui); outline-offset: -2px; }
+.px-f { min-width: 0; color: var(--text-strong, var(--text)); font-weight: 600; overflow-wrap: anywhere; }
+.px-m { min-width: 0; font-size: .95rem; overflow-wrap: anywhere; }
+.px-n { font-size: .9rem; color: var(--text-muted); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.px-t { position: absolute; top: 0; bottom: 0; right: 1.9rem; display: flex; align-items: center; justify-content: center; width: 3.2rem; cursor: pointer; }
+.px-t input { margin: 0; }
+.px-d { margin: 0 0 .6rem; padding: .7rem 1rem .8rem; border-radius: 8px; background: color-mix(in srgb, var(--text) 4.5%, transparent); font-size: .92rem; line-height: 1.75; }
+.px-d dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: .35rem 1.2rem; margin: 0; }
+.px-d dt { color: var(--text-muted); font-size: .88rem; font-weight: 400; }
+.px-d dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.px-y { font-variant-numeric: tabular-nums; }
+.px-y span { white-space: nowrap; }
+.px-y > span { display: inline-block; margin-right: .7rem; }
+.px-go { margin: .5rem 0 0; }
+.px-go a { color: var(--ui); text-decoration: none; }
+.px-go a:hover { text-decoration: underline; }
+#content .px-oth > h2 { margin: 1.6rem 0 0; padding: 0; border: 0; background: none; font-size: 1rem; line-height: 1.5; }
+.px-oth h2 button { display: flex; align-items: baseline; gap: .8rem; width: 100%; padding: .9rem .3rem .7rem; border: 0; border-bottom: 1px solid var(--border); background: none; color: var(--text-strong, var(--text)); font: inherit; font-weight: 700; text-align: left; cursor: pointer; }
+.px-oth h2 button::after { content: ""; align-self: center; flex: none; width: .42rem; height: .42rem; margin: 0 .4rem 0 auto; border-right: 2px solid var(--text-muted); border-bottom: 2px solid var(--text-muted); transform: translateY(-.1rem) rotate(45deg); }
+.px-oth h2 button[aria-expanded="true"]::after { transform: translateY(.1rem) rotate(-135deg); }
+.px-on { margin: .7rem .3rem 0; font-size: .88rem; color: var(--text-muted); }
+#content .px-src { margin: 1.6rem 0 0; padding: 0 .3rem; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: none; box-shadow: none; }
+#content .px-src > summary { padding-left: 0; padding-right: 0; background: none; }
+#content .px-src > summary h2 { margin: 0; padding: 0; border: 0; background: none; font-size: 1rem; line-height: 1.5; }
+#content .px-src h3 { margin: 1.2rem 0 .4rem; padding: 0; border: 0; background: none; font-size: .95rem; }
+.px-src p, .px-src li { font-size: .9rem; }
+.px-i { color: var(--text-muted); font-weight: 500; }
+#content .gx-foot ul { margin: 0 0 .8rem; padding-left: 1.1rem; }
+@media (max-width: 640px) {
+  .px-cols { display: none; }
+  .px-u { border-top: 1px solid var(--border); }
+  #px-main { margin-top: .8rem !important; }
+  .px-b { grid-template-columns: minmax(0, 1fr) auto; gap: 0 .6rem; padding: .6rem 4.7rem .6rem 0; }
+  .px-m { grid-column: 1 / 3; grid-row: 2; font-size: .9rem; color: var(--text-muted); }
+  .px-n { grid-column: 2; grid-row: 1; }
+  .px-b::after { right: .4rem; }
+  .px-t { right: 1.4rem; width: 3rem; }
+  .px-pg { margin: .6rem 0 .7rem; }
+  .px-pg .gx-prog .progress-bar { display: block; width: 6rem; }
+  .px-no { padding: .35rem .7rem; font-size: .85rem; }
+  #px .gx-fs { width: 100%; }
+  .px-d { padding: .7rem .8rem; }
+  .px-d dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .px-d dd { margin-bottom: .5rem; }
+  .px-go a { display: inline-block; padding: .3rem 0; }
+}
+@media print { .px-found, .px-ib, .px-key { display: none !important; } }
 .gh-more { margin: 2.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--border); }
 .gh-more .quiz-nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin: 0; font-size: .85rem; line-height: 1.8; }
 .gh-more .quiz-nav a { color: var(--text-muted); text-decoration: none; }

@@ -1,10 +1,10 @@
 # JLPT N4 历年真题语法||JLPT N4 Grammar from Past Tests (2013–2025)
 
 :::zh
-2013–2025 年 10 场真题考过的 **63 个语法**，考得多的在前。先看考过 3 次以上的 **17 个**。
+根据 2013–2025 年收录的 10 场 N4 真题统计，共整理 63 个语法考点。
 :::
 :::en
-The **63 grammar patterns** in 10 real tests from 2013–2025, most frequent first. Start with the **17** tested three times or more.
+Counted from the 10 N4 tests we have, 2013–2025: 63 grammar points.
 :::
 
 <div id="gotit-sum"></div>
@@ -137,20 +137,35 @@ These items test no named pattern but a particular use of a particle, which conj
 | 95 | は（対比） | N ＋ は | 表示对比：…倒是…（别的不一定） // contrast: X, at least (unlike other things) | 2016.12 // Dec 2016 | [N5 · L01](/lesson01/#2._は_—_主题助词) | <button type="button" class="gotit" data-g="lesson01#2" data-n="1" aria-pressed="false"></button> |
 | 96 | 受身形 | Vない形 ＋ れる／られる | 被动：被… // passive: be done (by someone) | 2021.12 // Dec 2021 | [N4 · L19](/lesson19/#1._受身形详解（N4深化）) | <button type="button" class="gotit" data-g="lesson19#1" data-n="1" aria-pressed="false"></button> |
 
-## 这份表怎么用||How to Use This List
+## 数据来源与统计说明||Sources and Method
+
+### 收录范围及考试场次||Which Tests Are Included
 
 :::zh
-本站收集到 2013–2025 年间 10 场 JLPT N4 真题（不是每一场都有，场次见下面的说明），逐场统计了语法题，一共考过 **63 个语法**。上面按考过的次数排列，每个都写了接续、意思、考过哪几次，并链接到本站的讲解。其中 **17 个考过 3 次以上**，最值得先看；而且有 **25 个其实是 N5 及以下的语法**——N4 并不只考 N4 语法，N5 的基础不牢，语法题照样丢分。另外还有 **33 个其他考点**（助词用法、接续词、动词变形、副词等），列在上面单独一张表里。
-
-用法建议：先把「考过 3 次以上」的过一遍，点进讲解看例句；再到 [N4 练习题](/n4-practice/) 做题，题目考到的语法如果在真题里出现过，答题后会标出「真题考过几次」。
+年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。其他场次我们没有找到可靠的真题，没有收录。收录的 10 场：
 :::
 :::en
-We have 10 real JLPT N4 tests from 2013–2025 (not every sitting; the list is in the notes) and went through their grammar items: **63 grammar patterns** came up. They're listed by how often each was tested, with its form, meaning, the sittings it appeared in, and a link to the lesson that teaches it. **17 came up three times or more** — start there. And **25 are N5-or-lower grammar**: N4 doesn't only test N4 patterns, so gaps in N5 cost points too. There are also **33 other test points** (particle uses, conjunctions, conjugation forms, adverbs and the like) in a separate table after them.
-
-How to use it: go through the patterns tested 3+ times first and open their lessons for examples; then drill in [N4 practice](/n4-practice/) — a question on a pattern from this list shows how often the real test asked it.
+Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled. We couldn't find reliable papers for the other sittings, so they are not included. The 10 sittings included:
 :::
 
-## 按课文级别统计||Where These Patterns Are Taught
+<div class="px-sit"></div>
+
+### 统计方法||How We Counted
+
+:::zh
+- 本站逐场看了这 10 场 N4 真题的语法部分（在「言语知识（语法）・阅读」那一场）（もんだい 1 语法形式判断、もんだい 2 句子组合、もんだい 3 文章语法），按答案判断每道题考的语法再统计。只算语法题本身的考点，阅读、听力里出现的不算；一道题考的是单纯的时态、接续词等、说不出具体句型的，不列入。
+- 一个语法在同一场里考了两次，只算一次；同一个语法的不同形式合在一起算。
+- 助词的某个用法、接续词、动词变形、副词等，单独算作「其他考点」（33 个），不计入上面的语法考点数。
+- 同一份统计也用在 [N4 练习题](/n4-practice/) 里：题目考到的语法如果在真题里出现过，答题后会标出来。
+:::
+:::en
+- We went through the grammar section of these 10 N4 papers (in the grammar and reading booklet) (もんだい1 grammar form, もんだい2 sentence composition, もんだい3 text grammar) and, using the answers, noted the pattern each item tests. Only the point of a grammar item counts, not patterns that appear in reading or listening; items testing plain tense, a connective or nothing nameable are left out.
+- A pattern tested twice in one sitting counts once; forms of one pattern count together.
+- Particle uses, conjunctions, conjugation forms, adverbs and the like are counted apart as “other points” (33), not among the grammar points.
+- The same count is used in [N4 practice](/n4-practice/): a question on a pattern from this list shows how often the real test asked it.
+:::
+
+### 对应课程级别分布||Where These Patterns Are Taught
 
 :::zh
 | 课文级别 | 语法数 |
@@ -159,6 +174,8 @@ How to use it: go through the patterns tested 3+ times first and open their less
 | [N4](/N4/) | 21 |
 | [N3](/N3/) | 6 |
 | 本站暂未单独讲 | 11 |
+
+有 **25 个其实是 N5 及以下的语法**——N4 并不只考 N4 语法，N5 的基础不牢，语法题照样丢分。
 :::
 :::en
 | Lesson level | Patterns |
@@ -167,34 +184,39 @@ How to use it: go through the patterns tested 3+ times first and open their less
 | [N4](/N4/) | 21 |
 | [N3](/N3/) | 6 |
 | Not a lesson of its own yet | 11 |
+
+**25 are N5-or-lower grammar**: N4 doesn't only test N4 patterns, so gaps in N5 cost points too.
 :::
 
-## 说明||Notes
+### 数据局限性||Limits
 
 :::zh
-- 年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。
-- 收录的 10 场：2013 年 7 月、2013 年 12 月、2014 年 7 月、2016 年 12 月、2021 年 7 月、2021 年 12 月、2023 年 7 月、2024 年 7 月、2025 年 7 月、2025 年 12 月。其他场次我们没有找到可靠的真题，所以「考过几次」只是这几场里的次数，实际考过的次数可能更多。
-- 本站逐场看了这 10 场 N4 真题的语法部分（在「言语知识（语法）・阅读」那一场）（もんだい 1 语法形式判断、もんだい 2 句子组合、もんだい 3 文章语法），按答案判断每道题考的语法再统计。只算语法题本身的考点，阅读、听力里出现的不算；一道题考的是单纯的时态、接续词等、说不出具体句型的，不列入。
-- 一个语法在同一场里考了两次，只算一次；同一个语法的不同形式合在一起算。判断难免有出入，发现错误欢迎留言。
-- 意思和接续由本站编写；不收录真题原题（试题版权属于国际交流基金和日本国际教育支援协会）。
+- 「考过几场」只是收录的这 10 场里的次数，实际考过的次数可能更多。它说明以前考过什么，不代表以后会不会考。
+- 判断难免有出入，发现错误欢迎留言。
 :::
 :::en
-- Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled.
-- The 10 sittings included: July 2013, December 2013, July 2014, December 2016, July 2021, December 2021, July 2023, July 2024, July 2025, December 2025. We couldn't find reliable papers for the others, so a count here is within these sittings only; the real number may be higher.
-- We went through the grammar section of these 10 N4 papers (in the grammar and reading booklet) (もんだい1 grammar form, もんだい2 sentence composition, もんだい3 text grammar) and, using the answers, noted the pattern each item tests. Only the point of a grammar item counts, not patterns that appear in reading or listening; items testing plain tense, a connective or nothing nameable are left out.
-- A pattern tested twice in one sitting counts once; forms of one pattern count together. Some calls are judgment calls — if you spot a mistake, please leave a comment.
-- Meanings and forms are written for this site; no exam questions are reproduced (the papers are copyright of the Japan Foundation and JEES).
+- A count is within these 10 sittings only; the real number may be higher. It shows what has been tested, not what will be.
+- Some calls are judgment calls — if you spot a mistake, please leave a comment.
+:::
+
+### 版权及必要说明||Copyright
+
+:::zh
+意思和接续由本站编写；不收录真题原题（试题版权属于国际交流基金和日本国际教育支援协会）。
+:::
+:::en
+Meanings and forms are written for this site; no exam questions are reproduced (the papers are copyright of the Japan Foundation and JEES).
 :::
 
 ## 相关页面||Related Pages
 
 :::zh
-- [N4 语法清单](/N4_grammar_list/)・[N4 高频语法考点](/jlpt-n4-key-grammar/)・[N4 高频词汇（真题词表）](/n4-vocabulary-list/)
+- [N4 高频词汇（真题词表）](/n4-vocabulary-list/)
 - [N4 练习题](/n4-practice/)・[N4 模拟题](/n4-mock-test/)・[JLPT 估分器](/jlpt-score-calculator/)・[N4 官方真题（免费下载）](/jlpt-past-papers/)
 - 其他级别：[N5 历年真题语法](/jlpt-n5-past-exam-grammar/)・[N3 历年真题语法](/jlpt-n3-past-exam-grammar/)・[N2 历年真题语法](/jlpt-n2-past-exam-grammar/)・[N1 历年真题语法](/jlpt-n1-past-exam-grammar/)
 :::
 :::en
-- [N4 grammar list](/N4_grammar_list/) · [N4 key grammar](/jlpt-n4-key-grammar/) · [N4 vocabulary list from past tests](/n4-vocabulary-list/)
+- [N4 vocabulary list from past tests](/n4-vocabulary-list/)
 - [N4 practice](/n4-practice/) · [N4 mock test](/n4-mock-test/) · [JLPT score calculator](/jlpt-score-calculator/) · [N4 past papers (official, free)](/jlpt-past-papers/)
 - Other levels: [N5 grammar from past tests](/jlpt-n5-past-exam-grammar/) · [N3 grammar from past tests](/jlpt-n3-past-exam-grammar/) · [N2 grammar from past tests](/jlpt-n2-past-exam-grammar/) · [N1 grammar from past tests](/jlpt-n1-past-exam-grammar/)
 :::

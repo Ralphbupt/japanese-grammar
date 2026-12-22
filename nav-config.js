@@ -47,9 +47,9 @@ module.exports = {
     { href: "jlpt-{l}-past-exam-grammar/", zh: "历年考点", en: "Past-test points" },
   ],
   // Pages one step below a tab (aileen, 2026-12-22: Phase 4): the same header with that tab current, their name after it
-  // in the breadcrumb, a way back to it — and a link to them on the tab's own page (go).
+  // in the breadcrumb, and a way back to it. The tab's own page links to them itself (pastPage() in build.js).
   grammarSub: [
-    { href: "jlpt-{l}-key-grammar/", under: "jlpt-{l}-past-exam-grammar/", zh: "高频考点", en: "Key points", goZh: "查看高频考点", goEn: "Key grammar points", backZh: "返回历年考点", backEn: "Back to past-test points" },
+    { href: "jlpt-{l}-key-grammar/", under: "jlpt-{l}-past-exam-grammar/", zh: "高频考点", en: "Key points", backZh: "返回历年考点", backEn: "Back to past-test points" },
   ],
   // 单词学习 (aileen, 2026-12-22: Phase 3.1): the pages of the row `word`, under the same header (moduleHead()). The first
   // two are one page, /{l}-words/, in two views (?tab=list, WORD_VIEW_JS): `v` = the view. `levels` = who has the page.

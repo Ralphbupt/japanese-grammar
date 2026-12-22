@@ -1,14 +1,10 @@
 # JLPT N3 高频语法考点整理||JLPT N3 Key Grammar — The Points That Come Up Most
 
 :::zh
-离考试只剩几周、没时间把约 150 条 N3 语法从头再过一遍？这一页只放**最常考、最容易混**的部分：先是按功能分组的 40 个高频考点（每条都有接续、含义、例句，并链接到对应的课），然后是 10 组最容易混的语法、N3 语法题的做题技巧，最后用 10 道自测题检查一下。
-
-想逐条打勾复习，用 [N3 语法清单](/N3_grammar_list/)；想看全部课程，去 [N3 总览](/N3/)；想做题，去 [N3 练习题](/n3-practice/)（还有一套 [N3 模拟题](/n3-mock-test/)）。
+综合历年真题考查情况与常见易错点，精选 40 个重点语法，帮助你集中复习。
 :::
 :::en
-A few weeks to the exam and no time to go back through all ~150 N3 grammar points? This page keeps only the ones that **come up most and get confused most**: 40 high-frequency points grouped by function (each with conjugation, meaning and an example, linked to its lesson), then 10 of the most confused groups, exam tips for the N3 grammar questions, and a 10-question self-test to finish.
-
-To tick points off one by one, use the [N3 grammar list](/N3_grammar_list/); for every lesson, see the [N3 overview](/N3/); for questions, try the [N3 practice questions](/n3-practice/) (and the [N3 mock test](/n3-mock-test/)).
+40 points picked from what past tests asked and what learners most often get wrong, for a focused review.
 :::
 
 ## 高频考点 Top 40||Top 40 Grammar Points
@@ -461,6 +457,19 @@ Choose the best option (a, b or c) for each blank.
 :::
 
 </details>
+
+## 关于这份整理||About This List
+
+:::zh
+离考试只剩几周、没时间把约 150 条 N3 语法从头再过一遍？这一页只放**最常考、最容易混**的部分：先是按功能分组的 40 个高频考点（每条都有接续、含义、例句，并链接到对应的课），然后是 10 组最容易混的语法、N3 语法题的做题技巧，最后用 10 道自测题检查一下。
+
+想逐条打勾复习，用 [N3 语法清单](/N3_grammar_list/)；想看全部课程，去 [N3 总览](/N3/)；想做题，去 [N3 练习题](/n3-practice/)（还有一套 [N3 模拟题](/n3-mock-test/)）。
+:::
+:::en
+A few weeks to the exam and no time to go back through all ~150 N3 grammar points? This page keeps only the ones that **come up most and get confused most**: 40 high-frequency points grouped by function (each with conjugation, meaning and an example, linked to its lesson), then 10 of the most confused groups, exam tips for the N3 grammar questions, and a 10-question self-test to finish.
+
+To tick points off one by one, use the [N3 grammar list](/N3_grammar_list/); for every lesson, see the [N3 overview](/N3/); for questions, try the [N3 practice questions](/n3-practice/) (and the [N3 mock test](/n3-mock-test/)).
+:::
 
 ## 相关页面||Related Pages
 

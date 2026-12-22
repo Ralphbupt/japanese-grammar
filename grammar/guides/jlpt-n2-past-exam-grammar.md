@@ -1,10 +1,10 @@
 # JLPT N2 历年真题语法||JLPT N2 Grammar from Past Tests (2010–2026)
 
 :::zh
-2010–2026 年 32 场真题考过的 **247 个语法**，考得多的在前。先看考过 3 次以上的 **48 个**。
+根据 2010–2026 年收录的 32 场 N2 真题统计，共整理 247 个语法考点。
 :::
 :::en
-The **247 grammar patterns** in 32 real tests from 2010–2026, most frequent first. Start with the **48** tested three times or more.
+Counted from the 32 N2 tests we have, 2010–2026: 247 grammar points.
 :::
 
 <div id="gotit-sum"></div>
@@ -276,20 +276,33 @@ The **247 grammar patterns** in 32 real tests from 2010–2026, most frequent fi
 | 246 | 〜途中で | V辞书形 ＋ 途中で<br>Nの ＋ 途中で // V辞書形 ＋ 途中で<br>Nの ＋ 途中で | 在……途中 // on the way …; in the middle of … | 2010.7 // Jul 2010 | — | <button type="button" class="gotit" data-g="x:N2:〜途中で" data-n="1" aria-pressed="false"></button> |
 | 247 | なにも〜ない | なにも ＋ Vない形 | 并没必要……；什么也不…… // there's no need to …; nothing … | 2010.7 // Jul 2010 | — | <button type="button" class="gotit" data-g="x:N2:なにも〜ない" data-n="1" aria-pressed="false"></button> |
 
-## 这份表怎么用||How to Use This List
+## 数据来源与统计说明||Sources and Method
+
+### 收录范围及考试场次||Which Tests Are Included
 
 :::zh
-本站逐场统计了 2010–2026 年 32 场 JLPT N2 真题的语法题，一共考过 **247 个语法**。上面按考过的次数排列，每个都写了接续、意思、考过哪几次，并链接到本站的讲解。其中 **48 个考过 3 次以上**，最值得先看；而且有 **128 个其实是 N3 及以下的语法**——N2 并不只考 N2 语法，N3 的基础不牢，语法题照样丢分。
-
-用法建议：先把「考过 3 次以上」的过一遍，点进讲解看例句；再到 [N2 练习题](/n2-practice/) 做题，题目考到的语法如果在真题里出现过，答题后会标出「真题考过几次」。
+年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。收录的 32 场：
 :::
 :::en
-We went through the grammar items of all 32 real JLPT N2 tests from 2010 to 2026: **247 grammar patterns** came up. They're listed by how often each was tested, with its form, meaning, the sittings it appeared in, and a link to the lesson that teaches it. **48 came up three times or more** — start there. And **128 are N3-or-lower grammar**: N2 doesn't only test N2 patterns, so gaps in N3 cost points too.
-
-How to use it: go through the patterns tested 3+ times first and open their lessons for examples; then drill in [N2 practice](/n2-practice/) — a question on a pattern from this list shows how often the real test asked it.
+Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled. The 32 sittings included:
 :::
 
-## 按课文级别统计||Where These Patterns Are Taught
+<div class="px-sit"></div>
+
+### 统计方法||How We Counted
+
+:::zh
+- 本站逐场看了 2010–2026 年 32 场 N2 真题的语法部分（問題 7 语法形式判断、問題 8 句子组合、問題 9 文章语法），按答案判断每道题考的语法再统计。只算语法题本身的考点，阅读、听力里出现的不算；一道题考的是单纯的时态、接续词等、说不出具体句型的，不列入。
+- 一个语法在同一场里考了两次，只算一次；同一个语法的不同形式合在一起算。
+- 同一份统计也用在 [N2 练习题](/n2-practice/) 里：题目考到的语法如果在真题里出现过，答题后会标出来。
+:::
+:::en
+- We went through the grammar section of all 32 N2 papers from 2010 to 2026 (問題7 grammar form, 問題8 sentence composition, 問題9 text grammar) and, using the answers, noted the pattern each item tests. Only the point of a grammar item counts, not patterns that appear in reading or listening; items testing plain tense, a connective or nothing nameable are left out.
+- A pattern tested twice in one sitting counts once; forms of one pattern count together.
+- The same count is used in [N2 practice](/n2-practice/): a question on a pattern from this list shows how often the real test asked it.
+:::
+
+### 对应课程级别分布||Where These Patterns Are Taught
 
 :::zh
 | 课文级别 | 语法数 |
@@ -300,6 +313,8 @@ How to use it: go through the patterns tested 3+ times first and open their less
 | [N2](/N2/) | 49 |
 | [N1](/N1/) | 8 |
 | 本站暂未单独讲 | 62 |
+
+有 **128 个其实是 N3 及以下的语法**——N2 并不只考 N2 语法，N3 的基础不牢，语法题照样丢分。
 :::
 :::en
 | Lesson level | Patterns |
@@ -310,32 +325,39 @@ How to use it: go through the patterns tested 3+ times first and open their less
 | [N2](/N2/) | 49 |
 | [N1](/N1/) | 8 |
 | Not a lesson of its own yet | 62 |
+
+**128 are N3-or-lower grammar**: N2 doesn't only test N2 patterns, so gaps in N3 cost points too.
 :::
 
-## 说明||Notes
+### 数据局限性||Limits
 
 :::zh
-- 年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。
-- 本站逐场看了2010–2026 年 32 场 N2 真题的语法部分（問題 7 语法形式判断、問題 8 句子组合、問題 9 文章语法），按答案判断每道题考的语法再统计。只算语法题本身的考点，阅读、听力里出现的不算；一道题考的是单纯的时态、接续词等、说不出具体句型的，不列入。
-- 一个语法在同一场里考了两次，只算一次；同一个语法的不同形式合在一起算。判断难免有出入，发现错误欢迎留言。
-- 意思和接续由本站编写；不收录真题原题（试题版权属于国际交流基金和日本国际教育支援协会）。
+- 「考过几场」只是收录的这 32 场里的次数。它说明以前考过什么，不代表以后会不会考。
+- 判断难免有出入，发现错误欢迎留言。
 :::
 :::en
-- Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled.
-- We went through the grammar section of all 32 N2 papers from 2010 to 2026 (問題7 grammar form, 問題8 sentence composition, 問題9 text grammar) and, using the answers, noted the pattern each item tests. Only the point of a grammar item counts, not patterns that appear in reading or listening; items testing plain tense, a connective or nothing nameable are left out.
-- A pattern tested twice in one sitting counts once; forms of one pattern count together. Some calls are judgment calls — if you spot a mistake, please leave a comment.
-- Meanings and forms are written for this site; no exam questions are reproduced (the papers are copyright of the Japan Foundation and JEES).
+- A count is within these 32 sittings only. It shows what has been tested, not what will be.
+- Some calls are judgment calls — if you spot a mistake, please leave a comment.
+:::
+
+### 版权及必要说明||Copyright
+
+:::zh
+意思和接续由本站编写；不收录真题原题（试题版权属于国际交流基金和日本国际教育支援协会）。
+:::
+:::en
+Meanings and forms are written for this site; no exam questions are reproduced (the papers are copyright of the Japan Foundation and JEES).
 :::
 
 ## 相关页面||Related Pages
 
 :::zh
-- [N2 语法清单](/N2_grammar_list/)・[N2 高频语法考点](/jlpt-n2-key-grammar/)・[N2 高频词汇（真题词表）](/n2-vocabulary-list/)
+- [N2 高频词汇（真题词表）](/n2-vocabulary-list/)
 - [N2 练习题](/n2-practice/)・[N2 模拟题](/n2-mock-test/)・[JLPT 估分器](/jlpt-score-calculator/)・[N2 官方真题（免费下载）](/jlpt-past-papers/)
 - 其他级别：[N5 历年真题语法](/jlpt-n5-past-exam-grammar/)・[N4 历年真题语法](/jlpt-n4-past-exam-grammar/)・[N3 历年真题语法](/jlpt-n3-past-exam-grammar/)・[N1 历年真题语法](/jlpt-n1-past-exam-grammar/)
 :::
 :::en
-- [N2 grammar list](/N2_grammar_list/) · [N2 key grammar](/jlpt-n2-key-grammar/) · [N2 vocabulary list from past tests](/n2-vocabulary-list/)
+- [N2 vocabulary list from past tests](/n2-vocabulary-list/)
 - [N2 practice](/n2-practice/) · [N2 mock test](/n2-mock-test/) · [JLPT score calculator](/jlpt-score-calculator/) · [N2 past papers (official, free)](/jlpt-past-papers/)
 - Other levels: [N5 grammar from past tests](/jlpt-n5-past-exam-grammar/) · [N4 grammar from past tests](/jlpt-n4-past-exam-grammar/) · [N3 grammar from past tests](/jlpt-n3-past-exam-grammar/) · [N1 grammar from past tests](/jlpt-n1-past-exam-grammar/)
 :::
