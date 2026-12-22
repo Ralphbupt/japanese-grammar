@@ -6383,7 +6383,7 @@ document.addEventListener('DOMContentLoaded',function(){set(on,false)});if(docum
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <script>${LANG_REDIRECT_JS}</script>
 <title>${m.title}</title>
-<meta name="description" content="${m.desc.replace(/"/g, '&quot;')}">${QUIZ_PUBLIC && !m.noindex ? "" : '\n<meta name="robots" content="noindex">'}
+<meta name="description" content="${m.desc.replace(/"/g, '&quot;')}">${QUIZ_PUBLIC && !m.noindex ? "" : '\n<meta name="robots" content="noindex">'}${m.noGoogle ? '\n<meta name="googlebot" content="noindex">' : ""}
 <link rel="canonical" href="${lv.url}">${lv.hreflang}
 <meta property="og:type" content="website">
 <meta property="og:title" content="${m.title}">
@@ -8200,6 +8200,8 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
           // A reader's question nobody else has answered yet stays out of search (thin page); the owner's posts are articles.
           const index = !!(th.by && th.by.o) || rs.some((r) => r.by && (r.by.o || JSON.stringify(r.by) !== JSON.stringify(th.by)));
           const last = Math.max(th.up || th.at, ...rs.map((r) => r.up || r.at));
+          // A short thread is thin on its own: kept out of Google only (Bing and the others still index it).
+          const short = [th, ...rs].reduce((n, x) => n + String(x.b).replace(/\s+/g, " ").trim().length, 0) < (en ? 1500 : 700);
           const plain = String(th.b).replace(/\[([^\]\n]+)\]\([^)]+\)/g, "$1").replace(/\s+/g, " ").trim();
           const desc = plain.length > 150 ? plain.slice(0, 148) + "…" : plain;
           const post = (n) => `<div class="ds-post"><div class="ds-by">${dsName(n.by, en)} · ${dsDate(n.at)}</div><div class="ds-body">${dsRich(n)}</div></div>`;
@@ -8214,7 +8216,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
           const lv = { id, url, htmlAttrs: ` data-force-lang="${lang.code}"`, hreflang: "" };
           writeLangPage(id, lang, localizePage(renderQuiz(lang, {
             title: escD(`${th.ti} - ${m.h1} | jpnotes`), desc: escD(desc), h1: m.h1, crumb: m.crumb, lead: "",
-            nav: "", ogImage: "og-image.png", noindex: !index,
+            nav: "", ogImage: "og-image.png", noindex: !index, noGoogle: short,
             body: `${dCss}<div class="jp-nt jp-nt-page ds-board" id="discuss" data-nt="p:discuss"><p><a href="${SITE_PATH}${lang.dir}discuss/">← ${en ? "Back to the board" : "返回讨论区"}</a></p><h2 class="bd-title">${escD(th.ti)}</h2>${post(th)}<h3>${rs.length ? (en ? `${rs.length} ${rs.length === 1 ? "reply" : "replies"}` : `${rs.length} 条回复`) : en ? "No replies yet" : "还没有回复"}</h3>${rs.map(post).join("")}</div>`,
             about: "", schema: JSON.stringify(schema).replace(/</g, "\\u003c"),
           }, lv, "", null), lang, localizedPageIds));
