@@ -213,6 +213,15 @@
       card();
     });
   }
+  // The back of a grammar card as on /nX-cards/ (quiz.js formHtml, showBack): 接续 lines, and the way to its lesson and that lesson's questions.
+  function formHtml(c) {
+    var f = c.form && (EN ? c.form.en : c.form.zh);
+    return f && f.length ? '<div class="mg-form"><span class="mg-muted">' + t('接续', 'Form') + '</span><div lang="ja">' + f.map(function (x) { return '<div>' + esc(x) + '</div>'; }).join('') + '</div></div>' : '';
+  }
+  function lessonLinks(c, lv) {
+    var b = '/' + (EN ? '' : 'zh/'), a = function (u, s) { return '<a href="' + b + u + '" target="_blank" rel="noopener">' + s + '</a>'; };
+    return c.lesson ? '<p class="mg-refs">' + a(c.lesson + '/', t('看课文', 'Open the lesson')) + ' · ' + a(lv.toLowerCase() + '-practice/#lesson=' + c.lesson, t('练这一课的题', 'Practice this lesson')) + '</p>' : '';
+  }
   function card() {
     var h = '<div class="wb-top"><button type="button" class="wb-link" data-act="list">‹ ' + t('我的语法卡', 'My grammar cards') + '</button><span>' + t('背卡片', 'Study') + (MS.i < MS.list.length ? ' · ' + (MS.i + 1) + ' / ' + MS.list.length : '') + '</span></div>';
     if (MS.i >= MS.list.length) {
@@ -223,8 +232,8 @@
     h += '<div class="wb-card mg-card"><p class="mg-card-lv">' + it.lv + '</p><p class="wb-card-w" lang="ja">' + esc(bi(c.term)) + '</p>';
     if (!MS.flip) h += '<p><button type="button" class="wb-btn wb-primary wb-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="mg-muted">' + t('先想想意思和用法（空格键翻面）', 'Recall the meaning and use first (space flips)') + '</p>';
     else {
-      h += (bi(c.desc) ? '<p class="wb-card-m">' + esc(bi(c.desc)) + '</p>' : '') + '<div class="mg-back">' + bi(c.meaning) +
-        ((c.ex || []).length ? '<ul class="mg-ex">' + c.ex.slice(0, 2).map(function (e) { return '<li><span lang="ja">' + e.ja + '</span><br><span class="mg-muted">' + esc(EN ? e.en : e.zh) + '</span></li>'; }).join('') + '</ul>' : '') + '</div>' +
+      h += (bi(c.desc) ? '<p class="wb-card-m">' + esc(bi(c.desc)) + '</p>' : '') + '<div class="mg-back">' + formHtml(c) + bi(c.meaning) +
+        ((c.ex || []).length ? '<ul class="mg-ex">' + c.ex.slice(0, 2).map(function (e) { return '<li><span lang="ja">' + e.ja + '</span><br><span class="mg-muted">' + esc(EN ? e.en : e.zh) + '</span></li>'; }).join('') + '</ul>' : '') + lessonLinks(c, it.lv) + '</div>' +
         '<div class="wb-card-acts">' + [[0, t('重来', 'Again')], [1, t('困难', 'Hard')], [2, t('记得', 'Good')], [3, t('简单', 'Easy')]].map(function (g) {
           return '<button type="button" class="wb-btn' + (g[0] === 2 ? ' wb-primary' : '') + '" data-act="grade" data-g="' + g[0] + '">' + g[1] + ' <kbd>' + (g[0] + 1) + '</kbd></button>';
         }).join('') + '</div>';

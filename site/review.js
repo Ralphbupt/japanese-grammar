@@ -132,6 +132,15 @@
       return fetch(app.getAttribute('data-cards').replace('{lv}', l.toLowerCase())).then(function (r) { return r.json(); }).then(function (d) { FULL[l] = {}; d.forEach(function (c) { FULL[l][c.id] = c; }); }).catch(function () {});
     }));
   }
+  // The back of a grammar card as on /nX-cards/ (quiz.js formHtml, showBack): 接续 lines, and the way to its lesson and that lesson's questions.
+  function formHtml(c) {
+    var f = c.form && (EN ? c.form.en : c.form.zh);
+    return f && f.length ? '<div class="mg-form"><span class="mg-muted">' + t('接续', 'Form') + '</span><div lang="ja">' + f.map(function (x) { return '<div>' + esc(x) + '</div>'; }).join('') + '</div></div>' : '';
+  }
+  function lessonLinks(c, lv) {
+    var b = '/' + (EN ? '' : 'zh/'), a = function (u, s) { return '<a href="' + b + u + '" target="_blank" rel="noopener">' + s + '</a>'; };
+    return c.lesson ? '<p class="mg-refs">' + a(c.lesson + '/', t('看课文', 'Open the lesson')) + ' · ' + a(lv.toLowerCase() + '-practice/#lesson=' + c.lesson, t('练这一课的题', 'Practice this lesson')) + '</p>' : '';
+  }
   function card(top) {
     var qn = qCount(left(RUN.P).q);
     if (RUN.i >= RUN.list.length) {
@@ -154,8 +163,8 @@
     } else {
       var c = FULL[it.lv][it.g];
       h += '<p class="wb-card-w" lang="ja">' + esc(bi(c.term)) + '</p>' + (!RUN.flip ? flipBtn(t('先想想意思和用法', 'Recall the meaning and use first')) :
-        (bi(c.desc) ? '<p class="wb-card-m">' + esc(bi(c.desc)) + '</p>' : '') + '<div class="mg-back">' + bi(c.meaning) +
-        ((c.ex || []).length ? '<ul class="mg-ex">' + c.ex.slice(0, 2).map(function (e) { return '<li><span lang="ja">' + e.ja + '</span><br><span class="mg-muted">' + esc(EN ? e.en : e.zh) + '</span></li>'; }).join('') + '</ul>' : '') + '</div>' +
+        (bi(c.desc) ? '<p class="wb-card-m">' + esc(bi(c.desc)) + '</p>' : '') + '<div class="mg-back">' + formHtml(c) + bi(c.meaning) +
+        ((c.ex || []).length ? '<ul class="mg-ex">' + c.ex.slice(0, 2).map(function (e) { return '<li><span lang="ja">' + e.ja + '</span><br><span class="mg-muted">' + esc(EN ? e.en : e.zh) + '</span></li>'; }).join('') + '</ul>' : '') + lessonLinks(c, it.lv) + '</div>' +
         acts([t('重来', 'Again'), t('困难', 'Hard'), t('记得', 'Good'), t('简单', 'Easy')], 2));
     }
     app.innerHTML = h + '</div>';
