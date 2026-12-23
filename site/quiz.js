@@ -8,6 +8,7 @@
  * jp_quiz_v1): answer history, the review list (spaced repetition), the
  * set in progress, daily counts. Spec: docs/quiz-practice-spec.md; listening
  * (聴解) items: docs/quiz-listening-spec.md.
+ * data-mode: mock (模拟考试), cards (背语法), wrong (错题本 /wrong-questions/, "─── 错题本" below).
  */
 (function () {
   'use strict';
@@ -85,9 +86,24 @@
   // readers) uses it to tell which side is newer, and hears of every change.
   function save() {
     S.at = Date.now();
-    try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+    store();
     upSummary();
     if (window.jpSync) window.jpSync.changed();
+  }
+  // 错题本's redo is a set of its own (S.session on that page, kept in this tab's sessionStorage): the unfinished set
+  // in the reader's record belongs to a practice page and is written back as it stands.
+  var WQ_SET = 'jp_wq_set';
+  function stored() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
+  function store(keep) {
+    var o = S;
+    if (WRONG) {
+      var st = stored(); o = {};
+      if (st.fbRids && !S.fbRids) S.fbRids = st.fbRids;   // written by feedback.js on the copy get() hands out
+      for (var k in S) o[k] = S[k];
+      o.session = keep === undefined ? st.session || null : keep;
+      try { if (S.session) sessionStorage.setItem(WQ_SET, JSON.stringify(S.session)); else sessionStorage.removeItem(WQ_SET); } catch (e) {}
+    }
+    try { localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {}
   }
   // A question whose answer changed (rev bump) starts over.
   function prune() {
@@ -118,6 +134,7 @@
   // language's copy of the page (settings-modal.js toggleLang), and until 2026-12-18 that
   // dropped a reader in the middle of a set onto the page's home (aileen: 就回到了首页了).
   window.jpQuizWhere = function () {
+    if (WRONG) return S.session && !WQL ? '#redo' : '';
     if (MOCK || CARDS || PAST || AT_HOME) return '';
     if (app.querySelector('.q-progress') && S.session && S.session.i < S.session.ids.length) return '#start=resume';
     if (app.querySelector('.q-dn')) return '#done';
@@ -125,9 +142,10 @@
     return '';
   };
   window.jpQuizState = {
-    get: function () { return S; },
+    get: function () { if (!WRONG) return S; var o = {}; for (var k in S) o[k] = S[k]; o.session = stored().session || null; return o; },
     set: function (s) {
       var f = fresh(); for (var k in f) if (!(k in s)) s[k] = f[k];
+      if (WRONG) return wqTakeState(s);
       S = s; prune();
       try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
       if (D) ALL = D.questions.filter(function (q) { return S.reported.indexOf(q.id) < 0; });
@@ -142,10 +160,12 @@
   var PAST = app.getAttribute('data-past');   // the account API's address on /past/
   if (PAST && /[?&]acct=local\b/.test(location.search)) PAST = 'http://' + location.hostname + ':8788';
   var CARDS = app.getAttribute('data-mode') === 'cards';
+  var WRONG = app.getAttribute('data-mode') === 'wrong';   // 错题本: questions of every level, LEVEL follows the one on screen (setLv)
   // One unfinished set per level (aileen, 2026-12-21: what was begun on N4 stays with N4). The state holds one
   // set: on a page of another level it is put aside in jp_sets (this browser, like the set itself) and this
   // level's own comes back. home-dash.js reads both; sync.js empties jp_sets when progress is replaced.
-  if (!MOCK && !CARDS && !PAST) try {
+  if (WRONG) { S.session = null; try { S.session = JSON.parse(sessionStorage.getItem(WQ_SET)); } catch (e) {} }
+  else if (!MOCK && !CARDS && !PAST) try {
     var sets = JSON.parse(localStorage.getItem('jp_sets') || '{}') || {}, s0 = S.session, l0 = s0 && s0.level;
     if ((l0 && l0 !== LEVEL) || (!s0 && sets[LEVEL])) {
       if (l0 && s0.ids && s0.i < s0.ids.length) sets[l0] = s0;
@@ -193,8 +213,9 @@
       (done ? t('这一组已经做完了，答题记录都在。', 'This set is finished; your answers are saved.') : t('没有找到上次没做完的这一组，可以重新开始。', 'The unfinished set isn’t here any more. You can start again.')) +
       '</p><p class="q-lost-b"><button class="q-btn q-btn-primary" data-act="lost-go">' + (done ? t('再练一组', 'Another set') : t('重新开始', 'Start again')) + '</button> <button class="q-btn" data-act="home">' + t('返回课文', 'Back to the lesson') + '</button></p></div>';
   }
-  function backTx() { var x = FROM && BACK_TX[FROM.k]; return x ? t(x[0], x[1]) : t('返回', 'Back'); }
+  function backTx() { var x = WRONG ? BACK_TX.wrong : FROM && BACK_TX[FROM.k]; return x ? t(x[0], x[1]) : t('返回', 'Back'); }
   function leave() {
+    if (WRONG) { wqBack(); return true; }
     if (!FROM) return false;
     track('quiz_back', { level: LEVEL, to: FROM.k, how: FROM.live ? 'history' : 'link' });
     if (FROM.live) history.back(); else location.href = FROM.u;
@@ -235,7 +256,7 @@
   // the key ab.js used, so it stays quiet). Painting the home first and switching a moment
   // later made the comments below jump into view (the page's whole layout shift).
   function firstQ(ask) {   // ask: only say whether it would
-    if (location.hash || /[?&]play=/.test(location.search) || S.session || PAST || MOCK || CARDS) return false;
+    if (location.hash || /[?&]play=/.test(location.search) || S.session || PAST || MOCK || CARDS || WRONG) return false;
     var lv = (location.pathname.match(/n([1-5])-/) || [])[1];
     if (Object.keys(S.answers || {}).some(function (id) { return !lv || id.indexOf('n' + lv + '-') === 0; })) return false;
     var today = new Date().toISOString().slice(0, 10);
@@ -248,6 +269,12 @@
     if (PAST) return pastBoot();
     if (MOCK) return mockList();
     if (CARDS) return cardsLoad();
+    if (WRONG) return wqBoot();
+    // #reviewlist was the list of this level's misses here until 2026-12-24: 错题本 has a page of its own now.
+    if (location.hash === '#reviewlist') {
+      var sg = { vocabulary: 'moji', grammar: 'bunpou', reading: 'dokkai', listening: 'choukai' }[(location.pathname.match(/-([a-z]+)\/$/) || [])[1]];
+      return location.replace(LESSON_BASE + 'wrong-questions/?lv=' + LEVEL + (sg ? '&g=' + sg : ''));
+    }
     fetch(app.getAttribute('data-src')).then(function (r) { return r.json(); }).then(function (d) {
     D = d;
     D.questions.forEach(function (q) { Q[q.id] = q; });
@@ -264,13 +291,12 @@
     // The settings dialog links here; on this same page only the hash changes.
     window.addEventListener('hashchange', function () { if (location.hash === '#words') { history.replaceState(null, '', location.pathname); wordList(); } });
     if (location.hash === '#words') { history.replaceState(null, '', location.pathname); return wordList(); }
-    // From the 复习 page (/review/): #review = a set of the due review questions
-    // (or early, when none is due), #reviewlist = the review list.
-    if (location.hash === '#review' || location.hash === '#reviewlist') {
-      var rh = location.hash; history.replaceState(null, '', location.pathname);
-      track('review_hub_go', { level: LEVEL, to: rh.slice(1) });
-      from('wrong', LESSON_BASE + 'review/#wrong');
-      return rh === '#review' ? startKind('review') : reviewList();
+    // #review (the review page linked to it until 2026-12-24): a set of this level's due review questions, or early ones when none is due.
+    if (location.hash === '#review') {
+      history.replaceState(null, '', location.pathname);
+      track('review_hub_go', { level: LEVEL, to: 'review' });
+      from('wrong', LESSON_BASE + 'wrong-questions/');
+      return startKind('review');
     }
     // #done (from 学习进度 /progress/): the list of answered questions.
     if (location.hash === '#done') { history.replaceState(null, '', location.pathname); from('progress', LESSON_BASE + 'progress/'); return doneList('progress'); }
@@ -634,7 +660,7 @@
   // 考考朋友: share this one question; the link opens it on its own (#q=<id>).
   function quizShareBtn(q) {
     if (!window.jpShare || !/^[a-z0-9][a-z0-9-]{2,40}$/.test(q.id)) return '';
-    var url = location.origin + location.pathname + '#q=' + q.id;
+    var url = location.origin + (WRONG ? LESSON_BASE + LEVEL.toLowerCase() + '-practice/' : location.pathname) + '#q=' + q.id;
     return '<button class="q-btn q-fav q-qshare" data-jp-share="question" data-url="' + url + '" data-text="' + esc(t('这道 JLPT ' + LEVEL + ' 题你会吗？', 'Can you get this JLPT ' + LEVEL + ' question?')) + '" title="' + t('把这道题发给朋友', 'Send this question to a friend') + '"><span aria-hidden="true">↗</span><span class="q-fav-l">' + t('考考朋友', 'Quiz a friend') + '</span></button>';
   }
   // ─── 为什么错了 (2026-11-25) ───
@@ -695,7 +721,7 @@
     var box = row.querySelector('.q-my-after'), h = '';
     if (y === 'word' || y === 'vocab') {
       // Reading / listening words sit under the passage's last question or in the transcript.
-      var card = row.closest('.q-card') || app, scope = q.passage || isCk(q) ? card : row.closest('.q-feedback') || card;
+      var card = row.closest('.q-card, .wq-b') || app, scope = q.passage || isCk(q) ? card : row.closest('.q-feedback') || card;
       var lists = [].slice.call(scope.querySelectorAll('.q-words'));
       if (lists.length) {
         h += '<p class="q-my-line q-muted">' + (HOVER ? t('生词已展开：点一下词加入生词本，鼠标停留看意思', 'Words opened: click one to add it to your word list, hover for its meaning') : t('生词已展开：点词看意思、加入生词本', 'Words opened: tap one for its meaning and to save it')) + '</p>';
@@ -749,10 +775,11 @@
   // (all of them, even if only one was picked); the rest is shuffled, keeping
   // two questions on the same grammar point apart where possible.
   function arrange(list) {
+    var pool = WRONG ? ALL.filter(function (q) { return list.indexOf(q) >= 0; }) : ALL;   // 错题本: only what was missed, not the passage's other questions
     var units = [], seenP = {};
     list.forEach(function (q) {
       if (!q.passage) units.push([q]);
-      else if (!seenP[q.passage]) { seenP[q.passage] = 1; units.push(ALL.filter(function (x) { return x.passage === q.passage; })); }
+      else if (!seenP[q.passage]) { seenP[q.passage] = 1; units.push(pool.filter(function (x) { return x.passage === q.passage; })); }
     });
     shuffle(units);
     var out = [], key = function (u) { return u.length === 1 && u[0].refs ? u[0].refs[0] : null; };
@@ -861,7 +888,7 @@
   // GA user properties (read by the sender in build.js): the level last
   // practised and the current streak, as a band. Nothing else.
   function upSummary() {
-    if (MOCK || CARDS || !LEVEL) return;
+    if (MOCK || CARDS || WRONG || !LEVEL) return;
     try { var k = streak(); localStorage.setItem('jp_up', JSON.stringify({ lv: LEVEL, sk: k === 0 ? '0' : k === 1 ? '1' : k <= 3 ? '2-3' : k <= 7 ? '4-7' : '8+' })); } catch (e) {}
   }
   // A set left before its last question: where, and how (back / discard / leave).
@@ -875,7 +902,7 @@
     var q = Q[s.ids[s.i]];
     track('quiz_quit', { kind: s.kind, level: LEVEL, pos: s.res.length, size: s.ids.length, type: q ? q.type : '', how: how });
   }
-  window.addEventListener('pagehide', function () { if (!AT_HOME && !MOCK && !CARDS) quit('leave'); });
+  window.addEventListener('pagehide', function () { if (WRONG && WQL) wqPos(); else if (!AT_HOME && !MOCK && !CARDS) quit('leave'); });
 
   // ─── Hooks for an outside script (experiments; window.jpQuizHooks) ───
   // hook(name, html) → the hook's html if it returns a string, else html unchanged.
@@ -971,6 +998,7 @@
   }
   app.addEventListener('click', function (e) { var r = e.target.closest('[data-rush]'); if (r) track('exam_rush_click', { to: r.getAttribute('data-rush'), level: LEVEL }); }, true);
   function home() {
+    if (WRONG) return wqBack();
     view(true);
     if (FROM) { FROM = null; markFrom(); }
     if (history.state && history.state.jpq && D && app._booted) history.replaceState(null, '', location.pathname + location.search);
@@ -1263,7 +1291,7 @@
   function start(kind, list, label, base) {
     if (!list.length) return;
     list = orderHook(kind, list);
-    S.session = { kind: kind, label: label || '', level: LEVEL, ids: list.map(function (q) { return q.id; }), i: 0, res: [], t: now() };
+    S.session = { kind: kind, label: label || '', level: WRONG ? '' : LEVEL, ids: list.map(function (q) { return q.id; }), i: 0, res: [], t: now() };
     if (FROM) S.session.from = { k: FROM.k, u: FROM.u };
     if (base) S.session.base = base;
     save();
@@ -1279,6 +1307,7 @@
     if (idx >= s.ids.length) return summary();
     keepAddr(1);
     var q = Q[s.ids[idx]];
+    if (WRONG) setLv(q.id);
     curs = null;
     if (q.passage) {
       var group = [];
@@ -1739,6 +1768,11 @@
     return '<button class="q-btn q-act q-act-ai"' + at + '>' + ICO_BOT + ' ' + (ok ? t('AI 讲解', 'Explain with AI') : mineI >= 0 ? t('问 AI：为什么不能选 ' + (mineI + 1), 'Ask AI: why not ' + (mineI + 1) + '?') : t('问 AI：为什么选这个', 'Ask AI: why this answer?')) + '</button>' +
       '<button class="q-btn q-act"' + at + ' data-mode="parse">' + t('拆解句子', 'Break down the sentence') + '</button>';
   }
+  // Words, the passage as a whole (whole = its questions are all answered), the grammar points.
+  function moreSec(q, W, whole) {
+    var more = wordsHtml(q) + (whole ? wholeHtml(q, D.passages) + passageWords(q) : '') + pointsHtml(q);
+    return more ? '<div class="q-sec">' + (W.rd || W.lq ? '<div class="q-sec-h">' + t('相关知识', 'Words and the text') + '</div>' : '') + more + '</div>' : '';
+  }
   function feedback(q, choice, ok) {
     var opts = root().querySelectorAll('.q-opt');
     for (var i = 0; i < opts.length; i++) {
@@ -1799,11 +1833,10 @@
     // are told apart by rules and space, not by backgrounds.
     // Vocabulary questions carry no finished sentence in their data (only its translation):
     // build it from the stem, so the Japanese stands above the Chinese (aileen, 2026-12-18).
-    var W = whySecs(q, choice, ok, ok ? '' : missWhy(q, wy)), rd = W.rd, mineI = W.mineI;
+    var W = whySecs(q, choice, ok, ok ? '' : missWhy(q, wy)), mineI = W.mineI;
     // A listening question: the analysis first, the transcript under it (it used to stand above the answer's reason).
     h += (W.lq ? '' : script) + '<div class="q-explain">' + W.h + (W.lq && script ? '<div class="q-sec q-sec-script">' + script + '</div>' : '');
-    var more = wordsHtml(q) + (!left.length ? wholeHtml(q, D.passages) + passageWords(q) : '') + pointsHtml(q);
-    if (more) h += '<div class="q-sec">' + (rd || W.lq ? '<div class="q-sec-h">' + t('相关知识', 'Words and the text') + '</div>' : '') + more + '</div>';
+    h += moreSec(q, W, !left.length);
     // One row of actions: the AI first (for a miss it names the reader's pick), then note / share / save.
     var ai = aiActs('ai', '', ok, mineI);
     h += '<div class="q-acts">' + ai + '<span class="q-acts-r">' + noteBtn(q) + quizShareBtn(q) + favBtn(q) + '</span></div>';
@@ -1818,7 +1851,7 @@
     if (!left.length && P && P.au) h += listenBtn(P.au);
     var past = cur.past;
     if (!left.length) h += '<div class="q-next"><button class="q-btn q-btn-primary q-btn-big" data-act="next"' + (past != null ? ' data-k="' + past + '"' : '') + '>' +
-      (past != null && past >= S.session.i ? (S.session.i >= S.session.ids.length ? t('看结果', 'See results') : t('回到当前题', 'Back to where I was')) : S.session.i >= S.session.ids.length && past == null ? t('看结果', 'See results') : t('下一题', 'Next')) + ' →</button></div>';
+      (past != null && past >= S.session.i ? (S.session.i >= S.session.ids.length ? t('看结果', 'See results') : t('回到当前题', 'Back to where I was')) : S.session.i >= S.session.ids.length && past == null ? (WRONG && S.session.ids.length === 1 ? backTx() : t('看结果', 'See results')) : t('下一题', 'Next')) + ' →</button></div>';
     root().querySelector('.q-feedback').innerHTML = h;
     linkWords(root().querySelector('.q-feedback .q-sent .q-full'), q);
     if (wy) whyAfter(root().querySelector('.q-feedback .q-my'), q, wy, false);
@@ -1832,38 +1865,340 @@
     return q.type === 'bunshou' ? '<span class="q-pblank">' + q.blank + '</span> ' + D.passages[q.passage].html.split('\n')[0].slice(0, 60) + '…' : stemHtml(q).replace(/<button[^>]*>(★)?<\/button>/g, function (m, st) { return st ? '★' : '＿'; });
   }
 
-  // The review list itself: what was missed, the last answer, when it comes back.
-  // `rlGroup` narrows it to one part of the test (moji / bunpou / dokkai / choukai); 开始复习 then
-  // takes only that part.
-  var rlGroup = '';
   function grpOf(q) { return D.types[q.type] ? D.types[q.type].g : ''; }
-  function reviewList() {
-    view(false);
-    var n = now(), every = inReview().sort(function (a, b) { return S.review[a.id].due - S.review[b.id].due; });
-    var groups = Object.keys(D.groups).filter(function (g) { return every.some(function (q) { return grpOf(q) === g; }); });
-    if (groups.indexOf(rlGroup) < 0) rlGroup = '';
-    var list = rlGroup ? every.filter(function (q) { return grpOf(q) === rlGroup; }) : every;
-    var dueN = list.filter(function (q) { return S.review[q.id].due <= n; }).length;
-    var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + backTx() + '</button><span>' + t('错题本 · ', 'Review list · ') + every.length + t(' 题', '') + '</span><span></span></div><div class="q-card q-summary">';
-    if (groups.length > 1) h += '<div class="q-filter" role="group" aria-label="' + t('按部分筛选', 'Filter by part') + '">' + [''].concat(groups).map(function (g) {
-      var xs = g ? every.filter(function (q) { return grpOf(q) === g; }) : every, dn = xs.filter(function (q) { return S.review[q.id].due <= n; }).length;
-      return '<button class="q-btn q-filter-btn" data-act="rl-group" data-k="' + g + '" aria-pressed="' + (g === rlGroup) + '" title="' + t('今天到期 ' + dn + ' 题，共 ' + xs.length + ' 题', dn + ' due today of ' + xs.length) + '">' + (g ? esc(bi(D.groups[g])) : t('全部', 'All')) + ' <span class="q-muted">' + dn + '/' + xs.length + '</span></button>';
-    }).join('') + '</div><p class="q-muted q-small">' + t('数字是 今天到期 / 总数。', 'The numbers are due today / total.') + '</p>';
-    if (!every.length) h += '<p>' + t('错题本空了。', 'The review list is empty.') + '</p>';
-    else h += '<p><button class="q-btn q-btn-primary" data-act="review" data-k="' + rlGroup + '"' + (dueN ? '' : ' data-early="1"') + '>' + (rlGroup ? t('开始复习' + bi(D.groups[rlGroup]), 'Review ' + bi(D.groups[rlGroup])) : t('开始复习', 'Start reviewing')) + (dueN ? ' <span class="q-btn-n">' + t('到期 ' + dueN + ' 题', dueN + ' due') + '</span>' : t('（提前复习）', ' (early)')) + '</button></p><ul class="q-sumlist">' + list.map(function (q) {
-      var a = S.answers[q.id] || [], last = a[a.length - 1], days = Math.ceil((S.review[q.id].due - n) / DAY);
-      var mine = !last ? '' : last.ok ? (last.g ? t('上次猜对', 'Guessed right last time') : t('上次答对', 'Right last time')) : last.c == null ? t('不会', 'Didn’t know') : t('你选 ', 'You: ') + '<span lang="ja">' + q.options[last.c] + '</span>';
-      return '<li><div lang="ja" class="q-sumstem">' + sumLabel(q) + '</div>' +
-        '<div class="q-muted">' + (last && !last.ok ? whyTag(last.y) : '') + (mine ? mine + ' · ' : '') + t('答案 ', 'Answer: ') + '<span lang="ja">' + q.options[q.answer] + okjOf(q, q.answer) + '</span> · ' +
-        (days <= 0 ? t('今天复习', 'due today') : days + t(' 天后复习', days === 1 ? ' day to go' : ' days to go')) + '</div>' +
-        '<details class="q-rl-more"><summary>' + t('解析', 'Explanation') + '</summary>' + (isCk(q) ? ckPlayer(q) + ckScript(q, true) : '') + whyHtml(q.why) + kjHtml(q) + (q.tr ? '<p class="q-muted">' + esc(bi(q.tr)) + '</p>' : '') + wholeHtml(q, D.passages) +
-        pointsHtml(q) + '<button class="q-btn" data-act="unreview" data-k="' + q.id + '">' + t('已经会了，移出错题本', 'I’ve got it — remove') + '</button></details></li>';
-    }).join('') + '</ul>';
-    app.innerHTML = h + '</div>';
-    toTop();
+  // ─── 错题本 (/wrong-questions/; aileen, 2026-12-24: Phase 5.2) ───
+  // Everything missed, of every level, to look up, filter and practise again. It is the practice pages' own record
+  // (S.review = what is in the list and when it is due, S.answers = the last KEEP_ANSWERS answers): nothing is stored
+  // here, record() alone decides what a redo does to the schedule, and opening an explanation writes nothing.
+  // The list is drawn from quiz/wq-n2.json (WIX: id → [part, rev, line, second line, level]); a question itself comes
+  // with its level's file for that part (PARTS) the first time it is opened or practised.
+  // Address: ?lv=N2&g=bunpou&s=most = the filter; #redo = a set started here (S.session, see store()).
+  var WQL = false, WIX = {}, PARTS = {}, WQ_P = ['moji', 'bunpou', 'dokkai', 'choukai'], WQ_LV = ['N1', 'N2', 'N3', 'N4', 'N5'];
+  var WQ_NM = { moji: ['词汇', 'Vocabulary'], bunpou: ['语法', 'Grammar'], dokkai: ['阅读', 'Reading'], choukai: ['听力', 'Listening'] };
+  var WQ_POS = 'jp_wq_pos', WQ_PAGE = 20;
+  var wqN = WQ_PAGE, wqOpen = {}, wqGone = {}, wqSig = '', wqGot = {}, wqSrc = {};
+  function wqLv(id) { return WIX[id][4] || 'N' + id.charAt(1); }   // the level whose test it belongs to (some N4 grammar is asked under an n5- id)
+  function setLv(id) {
+    var l = WIX[id] && wqLv(id); if (!l || l === LEVEL) return;
+    LEVEL = l; WD = null; wdP = null; if (D) D.wsrc = wqSrc[l];
   }
-
-  // Saved questions, newest first; the same filter by part as the review list.
+  function wqBoot() {
+    WIX = {}; PARTS = JSON.parse(app.getAttribute('data-parts'));
+    try { history.scrollRestoration = 'manual'; } catch (e) {}
+    var nav = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    wqIndex().then(function () {
+      fixReview();
+      app._booted = 1;
+      wqRoute(!!nav && (nav.type === 'reload' || nav.type === 'back_forward'));
+      track('wrong_view', { n: wqAll().length });
+    }).catch(loadFail);
+    addEventListener('popstate', function () {
+      if (location.hash !== '#redo') { if (WQL) return; quit('back'); }
+      wqRoute(true);
+    });
+    // Another tab, or this page kept by the browser: the record may have moved on.
+    addEventListener('storage', function (e) { if (e.key === KEY) wqReload(); });
+    addEventListener('pageshow', function (e) { if (e.persisted) wqReload(); });
+    // The row under the pointer or the focus says which level's word meanings a tap asks for.
+    ['pointerover', 'pointerdown', 'focusin'].forEach(function (ev) { app.addEventListener(ev, function (e) { var li = WQL && e.target.closest && e.target.closest('.wq-i'); if (li) setLv(li.getAttribute('data-id')); }, true); });
+    document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.wq-mb')) wqMenu(null); });
+    document.addEventListener('keydown', function (e) { var b = e.key === 'Escape' && app.querySelector('.wq-dots[aria-expanded="true"]'); if (b) { wqMenu(null); b.focus(); } });
+    var go = document.getElementById('wq-go'), nEl = document.getElementById('wq-n');
+    if (go) go.addEventListener('click', function () { wqGo(); });
+    if (nEl) nEl.addEventListener('change', function (e) { S.prefs.size = +e.target.value; save(); });
+  }
+  // The index of each level the record has questions of (a level that comes with a sync is fetched then).
+  function wqIndex() {
+    var src = JSON.parse(app.getAttribute('data-ix')), need = {};
+    Object.keys(S.review).concat(S.session ? S.session.ids : []).forEach(function (id) { var p = id.slice(0, 2); if (src[p] && !WIX[id]) need[p] = 1; });
+    return Promise.all(Object.keys(need).filter(function (p) { return !wqGot[p]; }).map(function (p) {
+      return fetch(src[p]).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (d) { wqGot[p] = 1; for (var k in d) WIX[k] = d[k]; });
+    }));
+  }
+  function wqAll() {
+    return Object.keys(S.review).filter(function (id) {
+      var a = S.answers[id] || [];
+      return S.review[id] && WIX[id] && S.reported.indexOf(id) < 0 && !(a.length && (a[a.length - 1].rev || 1) !== WIX[id][1]);   // changed since: prune() drops it
+    }).map(function (id) {
+      var a = S.answers[id] || [], miss = a.filter(function (x) { return !x.ok; }), l = miss[miss.length - 1] || a[a.length - 1];
+      return { id: id, lv: wqLv(id), g: WQ_P[WIX[id][0]], n: miss.length, of: a.length, t: l ? l.t : 0, gs: l && l.g, due: S.review[id].due || 0 };
+    });
+  }
+  function wqF() {
+    var p = new URLSearchParams(location.search), lv = p.get('lv'), g = p.get('g');
+    return { lv: WQ_LV.indexOf(lv) >= 0 ? lv : '', g: WQ_NM[g] ? g : '', s: p.get('s') === 'most' ? 'most' : '' };
+  }
+  function wqPick(all) {
+    var f = wqF();
+    return all.filter(function (x) { return (!f.lv || x.lv === f.lv) && (!f.g || x.g === f.g); })
+      .sort(function (a, b) { return (f.s && b.n - a.n) || b.t - a.t || (a.id < b.id ? -1 : 1); });
+  }
+  function wqSigOf(all) { return all.map(function (x) { return x.id + x.n + x.t; }).join(); }
+  // Where the reader is in the list, for the way back from a set, a lesson or a reload.
+  function wqPos() { try { sessionStorage.setItem(WQ_POS, JSON.stringify({ q: location.search, n: wqN, y: Math.round(window.scrollY), o: Object.keys(wqOpen) })); } catch (e) {} }
+  function wqRoute(back) {
+    var s = S.session;
+    if (location.hash === '#redo') {
+      if (s && s.ids && s.ids.length && s.ids.every(function (id) { return WIX[id]; }) && (s.i < s.ids.length || s.ids.length > 1)) {
+        return wqNeed(s.ids).then(function () {
+          if (s.i < s.ids.length) resumed();
+          if (!S.session || !S.session.ids.every(function (id) { return Q[id]; })) return wqBack();
+          WQL = false; ask();
+        }).catch(loadFail);
+      }
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+    var pos = null;
+    if (back) try { pos = JSON.parse(sessionStorage.getItem(WQ_POS)); } catch (e) {}
+    if (!pos || pos.q !== location.search) return wqList();
+    // The rows that were open open again first: the place on the page depends on their height.
+    var show = function () { wqN = pos.n || WQ_PAGE; wqOpen = {}; (pos.o || []).forEach(function (id) { if (Q[id]) wqOpen[id] = 1; }); wqList(pos.y || 0); };
+    return pos.o && pos.o.length ? wqNeed(pos.o.filter(function (id) { return WIX[id]; })).then(show, show) : show();
+  }
+  function wqBack() {
+    if (history.state && history.state.wq) return history.back();   // → popstate
+    history.replaceState(null, '', location.pathname + location.search);
+    wqRoute(true);
+  }
+  function wqList(y) {
+    S.session = null; try { sessionStorage.removeItem(WQ_SET); } catch (e) {}   // a set left half-way is put down; its answers are kept
+    WQL = true; cur = null; curs = null; wqGone = {};
+    if (y == null) { wqN = WQ_PAGE; wqOpen = {}; }
+    view(true);
+    var all = wqAll();
+    if (!all.length) app.innerHTML = '<div class="wq-none"><h2>' + t('暂时还没有错题', 'No missed questions yet') + '</h2><p>' + t('练习中答错的题目会自动收录到这里，方便你随时回顾和巩固。', 'Questions you miss in practice are collected here, so you can look them up and practise them any time.') +
+      '</p><p><a class="q-btn q-btn-primary" data-lvgo="{l}-practice/" href="' + LESSON_BASE + (window.jpLevel ? window.jpLevel() : 'N5').toLowerCase() + '-practice/">' + t('去做练习', 'Go to practice') + '</a></p></div>';
+    else {
+      var f = wqF(), sel = function (k, label, xs) {
+        return '<select class="wq-sel" data-act="wq-' + k + '" aria-label="' + label + '">' + xs.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === f[k] ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select>';
+      };
+      app.innerHTML = '<div class="wq-bar" role="group" aria-label="' + t('筛选和排序', 'Filter and sort') + '">' +
+        sel('lv', t('JLPT 级别', 'JLPT level'), [['', t('全部级别', 'All levels')]].concat(WQ_LV.map(function (l) { return [l, l]; }))) +
+        sel('g', t('题型', 'Part'), [['', t('全部题型', 'All parts')]].concat(WQ_P.map(function (g) { return [g, t(WQ_NM[g][0], WQ_NM[g][1])]; }))) +
+        sel('s', t('排序', 'Sort'), [['', t('最近答错', 'Latest miss')], ['most', t('错误次数最多', 'Most missed')]]) +
+        '</div><div class="wq-body"></div>';
+      wqDraw(all);
+    }
+    wqHead(all);
+    window.scrollTo(0, y || 0);
+  }
+  // keep: the last one was just taken off and can still be put back.
+  function wqHead(all, keep) {
+    var go = document.getElementById('wq-go'), n = document.getElementById('wq-n'), has = keep || all.length > 0;
+    if (go) { go.hidden = !has; go.disabled = !wqPick(all).length; }
+    if (!n) return;
+    n.closest('p').hidden = !has;
+    if (!has) { n.innerHTML = ''; return; }
+    if (!n.querySelector('select')) n.innerHTML = '<span class="wq-all"></span><label class="q-size">' + t('每组', 'Per set') + ' <select aria-label="' + t('每组题数', 'Questions per set') + '">' + [5, 10, 20, 50].map(function (x) { return '<option' + (x === setSize() ? ' selected' : '') + '>' + x + '</option>'; }).join('') + '</select>' + t(' 题', '') + '</label>';
+    n.querySelector('.wq-all').innerHTML = t('共 <b>' + all.length + '</b> 道错题', '<b>' + all.length + '</b> missed question' + (all.length === 1 ? '' : 's'));
+  }
+  // The rows (the filter row above stays, so a select keeps the focus).
+  function wqDraw(all) {
+    all = all || wqAll(); wqSig = wqSigOf(all);
+    var f = wqF(), list = wqPick(all), box = app.querySelector('.wq-body'), h = '';
+    if (!list.length) h = '<div class="wq-none"><h2>' + t('没有符合条件的错题', 'No missed questions match') + '</h2><p>' + t('试试调整筛选条件。', 'Try a different filter.') + '</p><p><button class="q-btn" data-act="wq-clear">' + t('清除筛选', 'Clear the filter') + '</button></p></div>';
+    else {
+      if (f.lv || f.g) h = '<p class="wq-found"><span role="status">' + t('筛选后显示 <b>' + list.length + '</b> 道', 'Showing <b>' + list.length + '</b>') + '</span><button class="q-link" data-act="wq-clear">' + t('清除筛选', 'Clear the filter') + '</button></p>';
+      h += '<ul class="wq-list">' + list.slice(0, wqN).map(wqRow).join('') + '</ul>';
+      if (list.length > wqN) h += wqNext(list.length - wqN);
+    }
+    box.innerHTML = h;
+    [].forEach.call(box.querySelectorAll('.wq-i.on'), wqAfter);
+  }
+  function wqRow(x) {
+    var d = WIX[x.id], on = !!wqOpen[x.id] && !!Q[x.id], ck = x.g === 'choukai';
+    // Only the last KEEP_ANSWERS answers are on record: with that many, the count is of those.
+    var n = !x.of ? '' : !x.n ? (x.gs ? t('猜对', 'Guessed right') : t('最近都答对', 'Right lately')) : x.of >= KEEP_ANSWERS ? t('近 ' + x.of + ' 次答错 ' + x.n + ' 次', 'Missed ' + x.n + ' of the last ' + x.of) : t('答错 ' + x.n + ' 次', x.n === 1 ? 'Missed once' : 'Missed ' + x.n + ' times');
+    return '<li class="wq-i' + (on ? ' on' : '') + '" data-id="' + x.id + '"><div class="wq-h"><span class="wq-k">' + x.lv + ' · ' + t(WQ_NM[x.g][0], WQ_NM[x.g][1]) + '</span><span class="wq-t">' + n + (x.t ? (n ? ' · ' : '') + dnDay(x.t).replace(/ (?=[年月日])|([年月]) /g, '$1') : '') + '</span></div>' +
+      '<div class="wq-q"><div class="wq-s" lang="ja">' + (ck ? ICO_EAR : '') + d[2] + '</div>' + (d[3] ? '<div class="wq-x" lang="ja">' + d[3] + '</div>' : '') + '</div>' +
+      '<div class="wq-a"><button class="q-link" data-act="wq-open" aria-expanded="' + on + '">' + (on ? t('收起解析', 'Hide') : t('查看解析', 'Explanation')) + '</button>' +
+      '<button class="q-link" data-act="wq-redo">' + t('重新练习', 'Practise again') + '</button>' +
+      '<span class="wq-mb"><button class="wq-dots" data-act="wq-menu" aria-expanded="false" aria-label="' + t('更多', 'More') + '"><span aria-hidden="true">···</span></button></span></div>' +
+      '<div class="wq-b q-feedback"' + (on ? '>' + wqWhole(Q[x.id]) : ' hidden>') + '</div></li>';
+  }
+  // The question in full with its explanation, as after answering (whySecs, moreSec) — a long passage stays folded.
+  function wqWhole(q) {
+    setLv(q.id);
+    var a = (S.answers[q.id] || []).slice(-1)[0], c = a && a.c != null ? a.c : null, ok = !!(a && a.ok), P = q.passage && D.passages[q.passage], h;
+    if (isCk(q)) h = ckShown(q, { c: c }, false);
+    else {
+      h = P ? '<details class="q-revpass"' + (plainJa(P.html).length <= 420 ? ' open' : '') + '><summary>' + t('原文', 'Text') + '</summary>' + passageHtml(q) + (P.au ? listenBtn(P.au) : '') + '</details>' : '';
+      h += '<div class="q-stem" lang="ja">' + stemHtml(q).replace(/<button[^>]*>(★)?<\/button>/g, function (m, st) { return st ? '＿★＿' : '＿＿'; }) + '</div>' +
+        '<ol class="q-opts" lang="ja">' + q.options.map(function (o, i) { return '<li><div class="q-opt' + (i === q.answer ? ' q-ok' : i === c ? ' q-bad' : '') + '"><span class="q-num">' + (i + 1) + '</span><span class="q-otext">' + o + '</span>' + okjOf(q, i) + '</div></li>'; }).join('') + '</ol>';
+    }
+    h += '<div class="q-verdict q-vd-plain"><span class="q-vtext">' + t('答案解析', 'Explanation') + '</span>' + (a && a.c == null ? '<span class="q-vtools"><small>' + t('上次选了「不会」', 'Last time: “I don’t know”') + '</small></span>' : '') + '</div>';
+    if (q.type === 'narabe') h += '<p class="q-order" lang="ja">' + t('正确顺序：', 'Right order: ') + q.order.map(function (i) { return q.options[i]; }).join(' → ') + '</p>';
+    var W = whySecs(q, c, ok, a && !ok ? missWhy(q, a.y) : '');
+    return h + '<div class="q-explain">' + W.h + (W.lq ? '<div class="q-sec q-sec-script">' + ckScript(q, true) + '</div>' : '') + moreSec(q, W, true) +
+      '<div class="q-acts">' + aiActs('wq-ai', q.id, ok, W.mineI) + '<span class="q-acts-r">' + noteBtn(q) + quizShareBtn(q) + favBtn(q) + '</span></div>' +
+      (HAS_NOTES ? '<div class="q-tools">' + notesMount(q, ok) + '</div>' : '') + '</div>';
+  }
+  function wqAfter(li) {
+    var q = Q[li.getAttribute('data-id')], my = li.querySelector('.q-my-done'), a = q && (S.answers[q.id] || []).slice(-1)[0];
+    if (!q) return;
+    linkWords(li.querySelector('.q-sent .q-full'), q);
+    if (my && a) whyAfter(my, q, a.y, false);
+  }
+  function wqToggle(li, then) {
+    var id = li.getAttribute('data-id'), b = li.querySelector('.wq-b'), btn = li.querySelector('[data-act="wq-open"]'), on = !wqOpen[id];
+    var set = function (o) { li.classList.toggle('on', o); btn.setAttribute('aria-expanded', o); btn.textContent = o ? t('收起解析', 'Hide') : t('查看解析', 'Explanation'); };
+    if (!on) { delete wqOpen[id]; ckStop(); set(false); b.hidden = true; b.innerHTML = ''; return; }
+    wqOpen[id] = 1; b.hidden = false; b.innerHTML = '<p class="q-muted">' + t('载入中…', 'Loading…') + '</p>'; btn.setAttribute('aria-expanded', 'true');
+    wqNeed([id]).then(function () {
+      if (!wqOpen[id] || !li.isConnected) return;
+      if (!Q[id]) throw 0;
+      b.innerHTML = wqWhole(Q[id]); set(true); wqAfter(li);
+      track('wrong_open', { type: Q[id].type, level: LEVEL });
+      if (then) then();
+    }).catch(function () { delete wqOpen[id]; set(false); b.innerHTML = '<p class="q-muted">' + t('载入失败，再点一次试试。', 'Couldn’t load it — try again.') + '</p>'; });
+  }
+  // The data of the questions asked for: each level's file of that part, once.
+  var wqP = {};
+  function wqNeed(ids) {
+    var ks = {};
+    ids.forEach(function (id) { if (!Q[id] && WIX[id]) ks[wqLv(id) + ' ' + WQ_P[WIX[id][0]]] = 1; });
+    return Promise.all(Object.keys(ks).map(function (k) {
+      var p = k.split(' ');
+      return wqP[k] || (wqP[k] = fetch(PARTS[p[0]][p[1]]).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (d) {
+        if (!D) D = { types: {}, groups: {}, refs: {}, passages: {}, questions: [] };
+        ['types', 'groups', 'refs', 'passages'].forEach(function (x) { for (var y in d[x]) D[x][y] = d[x][y]; });
+        wqSrc[p[0]] = d.wsrc; if (LEVEL === p[0]) D.wsrc = d.wsrc;
+        d.questions.forEach(function (q) { if (!q.pre && !Q[q.id]) { Q[q.id] = q; D.questions.push(q); } });   // its copy in the lower level's file is marked 预习
+      }).catch(function (e) { delete wqP[k]; throw e; }));
+    })).then(function () {
+      prune();
+      ALL = D ? D.questions.filter(function (q) { return S.reported.indexOf(q.id) < 0; }) : [];
+    });
+  }
+  // 重新练习: one question, or a set of what the filter shows — due ones first, then those answered longest ago, a
+  // passage's missed questions together.
+  function wqGo(one) {
+    var go = document.getElementById('wq-go'); if (go) go.disabled = true;
+    if (WQL) wqPos();
+    var slow = setTimeout(function () { app.setAttribute('aria-busy', 'true'); }, 250), n = setSize(), xs, ids;
+    (window.jpSync && window.jpSync.fresh ? window.jpSync.fresh(30000, 4000) : Promise.resolve()).then(function () {
+      xs = one ? [] : wqPick(wqAll()); var at = now();
+      xs.sort(function (a, b) { var x = a.due <= at, y = b.due <= at; return x !== y ? (x ? -1 : 1) : x ? a.due - b.due : lastT(a.id) - lastT(b.id); });
+      ids = one ? [one] : xs.slice(0, n).map(function (x) { return x.id; });
+      return wqNeed(ids);
+    }).then(function () {
+      clearTimeout(slow); app.removeAttribute('aria-busy'); if (go) go.disabled = false;
+      var all = xs.map(function (x) { return x.id; }), out = [];
+      ids.forEach(function (id) {
+        var q = Q[id]; if (!q || out.length >= n || out.indexOf(q) >= 0) return;
+        if (one || !q.passage) out.push(q);
+        else ALL.forEach(function (y) { if (y.passage === q.passage && all.indexOf(y.id) >= 0) out.push(y); });
+      });
+      if (!out.length) return wqList(window.scrollY);
+      track('wrong_redo', { how: one ? 'one' : 'set', n: out.length, lv: wqF().lv || 'all', g: wqF().g || 'all' });
+      WQL = false;
+      if (!(history.state && history.state.wq)) history.pushState({ wq: 1 }, '', location.pathname + location.search + '#redo');
+      start('redo', one ? out : arrange(out));
+    }).catch(function () { clearTimeout(slow); app.removeAttribute('aria-busy'); if (go) go.disabled = false; wqFail(one); });
+  }
+  function wqFilter(k, v) {
+    var p = new URLSearchParams(location.search);
+    if (k === 'clear') { p.delete('lv'); p.delete('g'); } else if (v) p.set(k, v); else p.delete(k);
+    var qs = p.toString();
+    history.replaceState(history.state, '', location.pathname + (qs ? '?' + qs : ''));
+    wqN = WQ_PAGE; wqOpen = {}; wqGone = {}; ckStop();
+    var all = wqAll(), f = wqF();
+    ['lv', 'g', 's'].forEach(function (x) { var el = app.querySelector('[data-act="wq-' + x + '"]'); if (el) el.value = f[x]; });
+    wqDraw(all); wqHead(all);
+    track('wrong_filter', { k: k, lv: f.lv || 'all', g: f.g || 'all', s: f.s || 'last', n: wqPick(all).length });
+  }
+  // ··· : what is used seldom.
+  function wqMenu(btn) {
+    var open = app.querySelector('.wq-menu'), was = open && open.parentNode.querySelector('.wq-dots');
+    if (open) { open.remove(); was.setAttribute('aria-expanded', 'false'); }
+    if (!btn || btn === was) return;
+    var id = btn.closest('.wq-i').getAttribute('data-id'), it = function (a, tx) { return '<button data-act="' + a + '">' + tx + '</button>'; };
+    btn.setAttribute('aria-expanded', 'true');
+    btn.insertAdjacentHTML('afterend', '<div class="wq-menu">' + it('wq-fav', isFav(id) ? t('取消收藏', 'Remove from saved') : t('收藏', 'Save')) + (HAS_NOTES ? it('wq-note', t('添加笔记', 'Add a note')) : '') + it('wq-del', t('已经会了，移出错题本', 'I’ve got it — remove')) + '</div>');
+    var m = btn.nextSibling, r = m.getBoundingClientRect();
+    if (r.bottom > window.innerHeight - 8 && btn.getBoundingClientRect().top > r.height + 80) m.classList.add('up');
+    m.firstChild.focus({ preventScroll: true });
+  }
+  function wqAct(act, el) {
+    var li = el.closest('.wq-i'), id = li && li.getAttribute('data-id');
+    if (id) setLv(id);
+    if (act === 'wq-open') wqToggle(li);
+    else if (act === 'wq-redo') wqGo(id);
+    else if (act === 'wq-menu') wqMenu(el);
+    else if (act === 'wq-clear') { wqFilter('clear'); var s0 = app.querySelector('.wq-sel'); if (s0) s0.focus({ preventScroll: true }); }
+    else if (act === 'wq-page') wqMore();
+    else if (act === 'wq-ai') { var a = (S.answers[id] || []).slice(-1)[0] || {}, q = Q[id]; aiExplain(q, a.c, a.g, D.types[q.type].ja, D.passages, el.getAttribute('data-mode')); }
+    else if (act === 'wq-fav') {
+      var on = !isFav(id), fb = li.querySelector('.q-fav[data-act="fav"]');
+      S.fav[id] = on ? Date.now() : -Date.now(); save(); wqMenu(null);
+      if (fb) fb.outerHTML = favBtn({ id: id });
+      wqSay(li, on ? t('已收藏', 'Saved') : t('已取消收藏', 'Removed from saved'));
+      track('quiz_fav', { on: on ? 1 : 0, type: Q[id] ? Q[id].type : '' });
+    }
+    else if (act === 'wq-note') {
+      wqMenu(null);
+      var nt = function () { var nb = li.querySelector('[data-act="note"]'); if (nb) setTimeout(function () { nb.click(); }, 150); };
+      if (wqOpen[id]) nt(); else wqToggle(li, nt);
+    }
+    // Taken off the list: the answers stay, and it can be put back until the list is drawn again.
+    else if (act === 'wq-del') {
+      if (wqOpen[id]) wqToggle(li);
+      wqGone[id] = S.review[id]; delete S.review[id]; save(); wqSig = wqSigOf(wqAll());
+      li.className = 'wq-i wq-gone'; li.innerHTML = '<span role="status">' + t('已移出错题本，做题记录还在。', 'Taken off the list. Your answers are kept.') + '</span> <button class="q-link" data-act="wq-undo">' + t('撤销', 'Undo') + '</button>';
+      li.querySelector('button').focus({ preventScroll: true });
+      wqCount(); track('wrong_remove', { level: LEVEL });
+    }
+    else if (act === 'wq-undo') {
+      if (!wqGone[id]) return;
+      S.review[id] = wqGone[id]; delete wqGone[id]; save();
+      var all = wqAll(), x = all.filter(function (y) { return y.id === id; })[0]; wqSig = wqSigOf(all);
+      if (x) li.outerHTML = wqRow(x);
+      wqCount(); track('wrong_undo', { level: LEVEL });
+    }
+  }
+  function wqCount() { var all = wqAll(), b = app.querySelector('.wq-found b'); wqHead(all, true); if (b) b.textContent = wqPick(all).length; }
+  // The next rows go under the ones there: what is open or playing stays as it is.
+  function wqMore() {
+    var ul = app.querySelector('.wq-list'), have = {}, list = wqPick(wqAll());
+    [].forEach.call(ul.children, function (li) { have[li.getAttribute('data-id')] = 1; });
+    var rest = list.filter(function (x) { return !have[x.id]; }), add = rest.slice(0, WQ_PAGE);
+    wqN += WQ_PAGE;
+    if (add.length) { ul.insertAdjacentHTML('beforeend', add.map(wqRow).join('')); ul.querySelector('[data-id="' + add[0].id + '"] button').focus({ preventScroll: true }); }
+    var p = app.querySelector('.wq-next'); if (rest.length > add.length) p.outerHTML = wqNext(rest.length - add.length); else p.remove();
+    track('wrong_page', { n: wqN });
+  }
+  function wqNext(n) { return '<p class="wq-next"><button class="q-btn" data-act="wq-page">' + t('加载更多', 'Load more') + ' <span class="q-muted">' + t('还有 ' + n + ' 道', n + ' left') + '</span></button></p>'; }
+  function wqFail(id) {
+    var li = id && app.querySelector('.wq-i[data-id="' + id + '"]'), tx = t('题目载入失败，再点一次试试。', 'Couldn’t load the questions — try again.');
+    if (li) return wqSay(li, tx);
+    var box = WQL && app.querySelector('.wq-body'); if (!box) return loadFail();
+    box.insertAdjacentHTML('afterbegin', '<p class="wq-err" role="alert">' + tx + '</p>');
+    setTimeout(function () { var e = app.querySelector('.wq-err'); if (e) e.remove(); }, 5000);
+  }
+  function wqSay(li, tx) {
+    var old = li.querySelector('.wq-say'); if (old) old.remove();
+    li.querySelector('.wq-mb').insertAdjacentHTML('beforebegin', '<span class="wq-say" role="status">' + tx + '</span>');
+    var s = li.querySelector('.wq-say'); setTimeout(function () { s.remove(); }, 2500);
+  }
+  // Progress from the account, an import, or another tab: the list is drawn again only when it says something else.
+  function wqTakeState(s) {
+    // s.session = the practice pages' own set, as get() gave it; epoch = the progress was cleared or replaced: the set here goes too.
+    var mine = S.session, other = s.session || null, gone = (s.epoch || 0) !== (S.epoch || 0);
+    S = s; S.session = gone ? null : mine; store(other);
+    if (!app._booted) return;
+    wqIndex().then(function () {
+      prune();
+      if (D) ALL = D.questions.filter(function (q) { return S.reported.indexOf(q.id) < 0; });
+      if (WQL) { if (wqSigOf(wqAll()) !== wqSig) wqList(window.scrollY); }
+      else if (!S.session && mine) wqBack();
+      else trimSession(true);
+    }, function () {});
+  }
+  function wqReload() {
+    var mine = S.session; S = load(); S.session = mine;
+    if (app._booted) wqIndex().then(function () { if (WQL && wqSigOf(wqAll()) !== wqSig) wqList(window.scrollY); }, function () {});
+  }
+  // Saved questions, newest first, with a filter by part.
   var favGroup = '';
   function favList() {
     view(false);
@@ -2102,7 +2437,7 @@
       // No "your price is the same" (owner 2026-12-07): the $10 credit means new users pay less.
       '<p class="aff-note">' + t('广告：通过这个链接购课，本站会得到一笔佣金。', 'Ad: if you book through this link, jpnotes earns a commission.') + '</p></aside>';
   }
-  function shareBtn() { return window.jpShare && !PAST ? '<button class="q-btn" data-act="share">' + t('分享成绩', 'Share my score') + '</button>' : ''; }
+  function shareBtn() { return window.jpShare && !PAST && !WRONG ? '<button class="q-btn" data-act="share">' + t('分享成绩', 'Share my score') + '</button>' : ''; }
   function shareScore(el) {
     var o = app._share || {};
     window.jpShare({ text: o.text, src: o.src, anchor: el, url: o.url || location.origin + location.pathname });
@@ -2160,7 +2495,8 @@
     track('quiz_finish', { kind: s.kind, score: picked, g: picked - ok, size: res.length, level: LEVEL, resumed: s.resumed ? 1 : 0 });
     var chal = s.kind === 'chal';
     // The result-page experiments (another set, sign-in card) aren't for the daily challenge.
-    if (!chal) hook('quizFinish', JSON.stringify({ kind: s.kind, ok: picked, size: res.length, level: LEVEL }));
+    if (WRONG && res.length === 1) return wqBack();   // one question practised again: its explanation was the result
+    if (!chal && !WRONG) hook('quizFinish', JSON.stringify({ kind: s.kind, ok: picked, size: res.length, level: LEVEL }));
     if (chal) chalSave(s.label, res.map(function (r) { return r.ok && !r.g ? 1 : 0; }));
     // 2026-12-19 (aileen's Session Summary spec): no card around the whole page any more. The
     // result card (ring, counts, time, a mark per question, the next step), the sign-in card for
@@ -2192,6 +2528,11 @@
     var retryB = bad.length ? '<button class="q-btn' + (first ? ' q-btn-primary' : '') + '" data-act="retry">' + t('重做错题', 'Redo the misses') + '</button>' : '';
     var nextB = s.kind === 'today' ? todayNext() : '<button class="q-btn q-btn-primary" data-act="again">' + (chal ? t('接着做今日练习', 'Go on with today’s practice') : t('再来一组', 'Another set')) + '</button>';
     if (first) nextB = nextB.replace(' q-btn-primary', '');
+    // 错题本: back to the list first; another go = the next ones of the same filter, or the same ones when there are no others.
+    if (WRONG) {
+      first = false; retryB = retryB.replace(' q-btn-primary', '') + '<button class="q-btn" data-act="again">' + (wqPick(wqAll()).length > total ? t('再来一组', 'Another set') : t('再练一次', 'Practise again')) + '</button>';
+      nextB = '<button class="q-btn q-btn-primary" data-act="home">' + backTx() + '</button>';
+    }
     h += '<div class="q-actions q-rs-acts">' + (first ? retryB + nextB : nextB + retryB) +
       (chal && spPool().length >= 8 ? '<button class="q-btn" data-act="sp-intro">⚡ ' + t('60 秒速答', '60-second sprint') + '</button>' : '') + '</div></section>' +
       (chal ? syncHint('set') : signCard());
@@ -2211,10 +2552,10 @@
           '<div><dt>' + t('你的答案', 'Your answer') + '</dt><dd class="q-rs-mine"' + (r.c == null ? '>' + t('不会', 'Didn’t know') : ' lang="ja">' + star + q.options[r.c] + okjOf(q, r.c)) + '</dd></div></dl>' : '') +
         '<details class="q-rl-more" data-dn="' + q.id + '"><summary><span class="q-rs-open">' + t('查看解析', 'Show the explanation') + '</span><span class="q-rs-close">' + t('收起解析', 'Hide the explanation') + '</span></summary></details></li>';
     }).join('') + '</ul></section>' +
-      '<p class="q-sum-more"><button class="q-link" data-act="done-list" data-k="result">' + t('查看历史答题记录 ›', 'Everything I’ve answered ›') + '</button></p>';
+      (WRONG ? '' : '<p class="q-sum-more"><button class="q-link" data-act="done-list" data-k="result">' + t('查看历史答题记录 ›', 'Everything I’ve answered ›') + '</button></p>');
     // Under the result (2026-12-19, aileen): what to go on with as cards of one kind, then the
     // discussion board as a quiet row. The survey invitation (settings-modal.js) comes last.
-    if (!chal && !MOCK && !PAST) h += rsMore(res.some(function (r) { return isCk(Q[r.id]); }), bad.length ? bad[0].id : '');
+    if (!chal && !MOCK && !PAST && !WRONG) h += rsMore(res.some(function (r) { return isCk(Q[r.id]); }), bad.length ? bad[0].id : '');
     app._share = chal ? chalShare(s.label) : { text: t('我在 jpnotes.dev 做了一组 JLPT ' + LEVEL + ' 练习题，' + res.length + ' 题对了 ' + ok + ' 题。免费题库，每题都有解析：', 'I just did a JLPT ' + LEVEL + ' practice set on jpnotes.dev: ' + ok + '/' + res.length + ' right. Free questions, each with an explanation:'), src: 'quiz_result' };
     S.session = null; save(); keepAddr('done');
     app._last = { kind: s.kind, label: s.label, base: s.base || (s.kind === 'retry' ? null : { kind: s.kind, label: s.label }), bad: bad.map(function (r) { return r.id; }) };
@@ -3190,11 +3531,15 @@
   }
   // A mock test's listening item in the review: replayable, then as in practice.
   // `again`: another question on a recording already shown above (no player or transcript).
-  function ckReview(q, a, again, why) {
-    var ok = a.c === q.answer, mark = function (i) { return i === q.answer ? ' q-ok' : i === a.c ? ' q-bad' : ''; };
+  function ckShown(q, a, again) {
+    var mark = function (i) { return i === q.answer ? ' q-ok' : i === a.c ? ' q-bad' : ''; };
     var h = (again ? '' : ckPlayer(q)) + (q.passage ? ckSubNo(q) : '') + (q.pic && q.pic.scene ? ckScene(q) : '');
     if (q.pic && q.pic.opts) h += '<ol class="q-ck-pics">' + q.pic.opts.map(function (f, i) { return '<li><div class="q-opt q-ck-pic' + mark(i) + '"><span class="q-num">' + (i + 1) + '</span><img src="' + ckImg(f) + '" alt="' + esc(plainJa(q.options[i])) + '" width="304" height="343" loading="lazy"></div></li>'; }).join('') + '</ol>';
     else h += '<ol class="q-opts' + (q.spoken ? ' q-ck-nums q-ck-shown' : '') + '" lang="ja">' + q.options.map(function (o, i) { return '<li><div class="q-opt' + mark(i) + '"><span class="q-num">' + (i + 1) + '</span>' + (q.spoken ? ckOptText(q, i) : o) + '</div></li>'; }).join('') + '</ol>';
+    return h;
+  }
+  function ckReview(q, a, again, why) {
+    var ok = a.c === q.answer, h = ckShown(q, a, again);
     h += '<p class="q-verdict ' + (ok ? 'q-v-ok' : 'q-v-bad') + '">' + (a.c == null ? t('没答', 'Not answered') : ok ? (a.g ? t('✓ 猜对了', '✓ Guessed right') : '✓ ' + t('正确', 'Correct')) : '✗ ' + t('你选了 ', 'You chose ') + (a.c + 1)) + '</p>' + (why || '');
     return h + '<div class="q-explain">' + whySecs(q, a.c == null ? null : a.c, ok, '').h + (again ? '' : '<div class="q-sec q-sec-script">' + ckScript(q, !ok) + '</div>') + '</div>';
   }
@@ -3522,7 +3867,7 @@
     var el = e.target.closest('[data-act]');
     if (!el || el.disabled) return;
     var act = el.getAttribute('data-act');
-    if (HOME_CLICK && !MOCK && !CARDS && act !== 'size') track('home_click', { act: act, k: String(el.getAttribute('data-k') || '').slice(0, 40), level: LEVEL });
+    if (HOME_CLICK && !MOCK && !CARDS && !WRONG && act !== 'size') track('home_click', { act: act, k: String(el.getAttribute('data-k') || '').slice(0, 40), level: LEVEL });
     HOME_CLICK = false;
     if (act === 'home') quit('back'); else if (act === 'drop') quit('discard');
     var sub = curs && el.closest('.q-sub');
@@ -3530,8 +3875,6 @@
     if (act === 'daily' || act === 'type' || act === 'lesson' || act === 'review' || act === 'pre' || act === 'ck') startKind(act, el.getAttribute('data-k'));
     else if (act === 'resume') { resumed(); if (S.session) { fromSet(); ask(); } else home(); }
     else if (act === 'no-audio') noAudio();
-    else if (act === 'review-list') reviewList();
-    else if (act === 'rl-group') { rlGroup = el.getAttribute('data-k') || ''; reviewList(); }
     else if (act === 'analysis') analysis();
     else if (act === 'share') shareScore(el);
     else if (act === 'weak') startKind('weak');
@@ -3562,7 +3905,6 @@
       el.outerHTML = favBtn(Q[fid]);
     }
     else if (act === 'unfav') { S.fav[el.getAttribute('data-k')] = -Date.now(); save(); var fy = window.scrollY; favList(); window.scrollTo(0, fy); }
-    else if (act === 'unreview') { delete S.review[el.getAttribute('data-k')]; save(); var y = window.scrollY; reviewList(); window.scrollTo(0, y); }
     else if (act === 'drop') { S.session = null; save(); home(); }
     else if (act === 'lost-go') startKind(app._lost[0], app._lost[1]);
     else if (act === 'home') { if (!leave()) home(); }
@@ -3646,6 +3988,8 @@
       else { var li = document.getElementById('q-rs-' + el.getAttribute('data-k')); if (li) { li.scrollIntoView({ block: 'start' }); li.classList.remove('q-rs-hit'); void li.offsetWidth; li.classList.add('q-rs-hit'); } track('result_jump', { level: LEVEL }); }
     }
     else if (act === 'retry') start('retry', arrange(app._last.bad.map(function (id) { return Q[id]; })), '', app._last.base);
+    else if (act.indexOf('wq-') === 0) wqAct(act, el);
+    else if (act === 'again' && WRONG) wqGo();
     else if (act === 'again') { var lb = app._last.base || app._last; if (lb.kind === 'retry' || lb.kind === 'chal' || lb.kind === 'one') startKind('daily'); else startKind(lb.kind, lb.label); }
     else if (act === 'chal') chalOpen();
     else if (act === 'chal-go') chalStart();
@@ -3658,6 +4002,7 @@
     var sub = curs && e.target.closest('.q-sub');
     if (sub && curs[sub.getAttribute('data-q')]) cur = curs[sub.getAttribute('data-q')];
     if (act === 'guess') cur.guess = e.target.checked;
+    else if (/^wq-(lv|g|s)$/.test(act || '')) wqFilter(act.slice(3), e.target.value);
     else if (act === 'size') { S.prefs.size = +e.target.value; save(); home(); }
     else if (act === 'revmix') { S.prefs[revKey()] = e.target.checked; save(); track('review_mix', { on: e.target.checked ? 1 : 0, page: D.page || 'all', level: LEVEL }); }
   });

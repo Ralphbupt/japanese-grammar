@@ -150,17 +150,16 @@ const mineRow = (id) => NAV.mine.find((r) => r.href === `${id}/`);
 const MINE_ACT = {
   "my-grammar": { lvgo: "{l}-cards/", href: "n5-cards/", zh: "去背语法", en: "Memorize grammar" },
   "my-notes": { href: "messages/", zh: "消息：别人的回复", en: "Messages: replies to you" },
+  "wrong-questions": { id: "wq-go", zh: "重新练习", en: "Practise again" },   // a button: quiz.js shows it once there is something to practise
 };
 function mineHead(id, lang, html) {
   const r = mineRow(id);
   if (!r) return html;
-  const en = lang.code === "en", x = MINE_ACT[id], w = NAV.mine.find((m) => m.k === "wrong");
-  const act = x ? `<a class="gh-q" data-nav="learn_link"${x.lvgo ? ` data-lvgo="${x.lvgo}"` : ""} href="${SITE_PATH}${lang.dir}${x.href}">${en ? x.en : x.zh} →</a>` : "";
+  const en = lang.code === "en", x = MINE_ACT[id];
+  const act = x && x.id ? `<button type="button" class="q-btn q-btn-primary" id="${x.id}" hidden>${en ? x.en : x.zh}</button>` : x ? `<a class="gh-q" data-nav="learn_link"${x.lvgo ? ` data-lvgo="${x.lvgo}"` : ""} href="${SITE_PATH}${lang.dir}${x.href}">${en ? x.en : x.zh} →</a>` : "";
   let n = 0;
   html = html.replace(/<header class="quiz-head"><h1>.*?<\/h1><p>(.*?)<\/p><p class="quiz-nav">.*?<\/p><\/header>/s, (m, lead) => { n++; return `<header class="quiz-head"><div class="gh"><h1 class="gh-t">${en ? r.en : r.zh}</h1>${act}</div>${lead ? `<p>${lead}</p>` : ""}</header>`; });
   if (n !== 1) throw new Error(`mineHead: no header on ${id}`);
-  // /review/#wrong is the row 错题本: the breadcrumb says the same (the page is still 今日复习: its own page is Phase 5.2)
-  if (id === "review") html = html.replace(/<span class="breadcrumb-current">(.*?)<\/span>/, (m, t) => `<span class="breadcrumb-current" data-mv="review">${t}</span><span class="breadcrumb-current" data-mv="wrong" hidden>${en ? w.en : w.zh}</span>`);
   return html.replace('<main id="content"', '<main id="content" class="gram mine"');
 }
 // /n5-words/ has two views: 背单词 (the day's card and the session) and 单词表 (?tab=list; a group's address #u12 too).
@@ -192,6 +191,7 @@ function quizSkeleton(attrs) {
   const wrap = (k, x) => `<div class="q-sk q-sk-${k}" aria-hidden="true">${x}</div>`;
   if (mode === "cards") return wrap("cards", i("k-task") + i("k-h") + i("k-line") + i("k-bar") + i("k-line"));
   if (mode === "mock") return wrap("mock", i("k-set").repeat(3));
+  if (mode === "wrong") return wrap("wrong", i("k-line") + i("k-wq").repeat(6));
   if (mode !== "practice") return "";
   return wrap("home", i("k-h") + i("k-day") + i("k-h") + `<div class="k-tiles">${i("k-tile").repeat(6)}</div>`) + wrap("q", i("k-line") + i("k-stem") + i("k-opt").repeat(4) + i("k-btn"));
 }
@@ -390,7 +390,7 @@ const listenLine = (level) => {
   const zh = side("zh"), en = side("en");
   return zh || en ? `<p class="listen-line">${zh ? `<span class="lang-zh">🎧 通勤、走路时也能学：${zh}</span>` : ""}${en ? `<span class="lang-en">🎧 Study on the go: ${en}</span>` : ""}</p>` : "";
 };
-const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "progress", "past", "speak", "survey", "messages", "extension/welcome"]);
+const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "wrong-questions", "progress", "past", "speak", "survey", "messages", "extension/welcome"]);
 const commentBox = (id, kind, has) => NOTES_SRC && !has && /^[a-z0-9][a-z0-9-]{1,60}$/.test(id) ? `<div class="jp-nt jp-nt-page jp-nt-cm" id="discuss" data-nt="p:${id}" data-fb="${kind}"></div>` : "";
 const NOTES_ORIGIN = NOTES_SRC ? " " + new URL(NOTES_SRC).origin : "";
 const NOTES_LOADER = NOTES_SRC ? `<script src="${NOTES_SRC}" defer></script>` : "";
@@ -4150,7 +4150,6 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   var item = null;
   segs.some(function (id) { item = rowOf(id) || sidebar.querySelector('a[data-target="' + id + '"]'); return !!item; });
   function pageKey() {
-    if (slug === 'review' && location.hash === '#wrong') return 'wrong';
     if (item && item.hasAttribute('data-k')) return item.getAttribute('data-k');
     if (/^lesson\\d+$/.test(slug)) return NAV.lessons;
     return !segs.length ? 'home' : '';
@@ -4172,11 +4171,6 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   if (item && !item.hasAttribute('data-k')) item.classList.add('active');
   mark(document.body.getAttribute('data-qfrom') || hashFrom());
   document.addEventListener('jp-qfrom', function () { mark(document.body.getAttribute('data-qfrom') || ''); });
-  if (slug === 'review') {
-    var crumb = function () { var w = pageKey() === 'wrong'; document.querySelectorAll('.breadcrumb [data-mv]').forEach(function (s) { s.hidden = (s.getAttribute('data-mv') === 'wrong') !== w; }); };
-    document.addEventListener('DOMContentLoaded', crumb);   // the page comes after the sidebar
-    window.addEventListener('hashchange', function () { mark(''); crumb(); });
-  }
   // The kana chart is a row of every level: its page keeps the level the reader has picked.
   // Lesson pages (aileen, 2026-12-20): the sidebar is the site's navigation only — no list of the lessons
   // and no grammar points under 语法学习; that row is lit. The lesson's contents are site/lesson-toc.js.
@@ -4839,7 +4833,7 @@ ${AI_SCRIPT}
   // ─── Generate individual lesson pages ───
   // Pages published once per language (PAGE_LANGS); links to them on a
   // non-root copy point at that language's copy.
-  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "for-educators", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "progress", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, `${l}-words`, `${l}-writing`, ...(ARTICLE_LEVELS[l] ? [`${l}-news`, `${l}-news-audio`] : []), ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
+  const localizedPageIds = new Set([...lessonPages.map(l => l.id), "N5", "N4", "N3", "N2", "N1", "guides", "grammar", "about", "changelog", "privacy", "terms", "contact", "pricing", "refund", "acceptable-use", "for-educators", "practice", "listening", "reading", "vocabulary", "mock-test", "grammar-audio", "words", "my-grammar", "my-notes", "discuss", "review", "wrong-questions", "progress", "speak", "survey", "messages", "extension", ...["n5", "n4", "n3", "n2", "n1"].flatMap((l) => [`${l}-practice`, `${l}-listening`, `${l}-mock-test`, `${l}-cards`, `${l}-grammar-audio`, `${l}-vocabulary-list`, `${l}-words`, `${l}-writing`, ...(ARTICLE_LEVELS[l] ? [`${l}-news`, `${l}-news-audio`] : []), ...(fs.existsSync(path.join(__dirname, "questions", "kanji", `${l}.json`)) ? [`${l}-kanji`] : [])]), ...SUBSET_PAGES.flatMap((p) => p.levels.map((l) => `${l.toLowerCase()}-${p.id}`))]);
   // "Practice this point" at the end of every grammar point that has practice
   // questions (questions/N*/lessonNN.json refs), linking to the practice page.
   const quizRefCount = {};
@@ -6291,6 +6285,7 @@ ${AI_SCRIPT}
     for (const f of files) fs.copyFileSync(path.join(QUIZ_CK_IMG_DIR, f), path.join(out, f));
     if (files.size) console.log(`  Copied ${files.size} listening pictures.`);
   }
+  const partSrc = {};   // { N2: { moji | bunpou | dokkai | choukai: { en, zh } } }: the data file of one part of a level (错题本 loads only those it needs)
   const quizPageIds = [], newsDate = {};   // newsDate: date of the newest story on a 新闻 page
   // Grammar audio pages (see "Grammar audio" in the level loop): the list is in the
   // HTML (readable without JS, and by search engines); each line carries data-l,
@@ -6661,7 +6656,7 @@ ${sidebarMarkupHtml}
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span>${level ? `<a href="${SITE_PATH}${level}/">${level}</a><span class="sep">›</span>` : ""}<span>${m.crumb}</span>
   </nav>
   <header class="quiz-head"><h1>${m.h1}</h1><p>${m.lead}</p><p class="quiz-nav">${m.nav}</p></header>
-  ${appAttrs === null ? m.body : `<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}>${quizSkeleton(appAttrs)}</div>`}${m.about || ""}${m.more ? `<p class="quiz-more">${m.more}</p>` : ""}
+  ${appAttrs === null ? m.body : `${m.pre || ""}<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}>${quizSkeleton(appAttrs)}</div>`}${m.about || ""}${m.more ? `<p class="quiz-more">${m.more}</p>` : ""}
   ${appAttrs === null || NO_COMMENTS.has(lv.id) ? "" : quizByline(lang.htmlLang === "en")}${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>${NOTES_SRC && !NO_COMMENTS.has(lv.id) ? dsLatestHtml() : ""}
   ${siteFooterHtml}
 </main>
@@ -7137,6 +7132,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const ckIds = new Set(ckQs.map((q) => q.passage).filter(Boolean));
       const ckSrc = writeQuizDataByLang(`${lv}-listening.json`, { ...practice, types: ckTypes, questions: ckQs,
         passages: Object.fromEntries(Object.entries(practice.passages || {}).filter(([id]) => ckIds.has(id))) });
+      (partSrc[level] = partSrc[level] || {}).choukai = ckSrc;
       const recs = new Set(ckQs.map((q) => q.passage || q.id)).size;
       const ckMeta = {
         en: {
@@ -7167,6 +7163,7 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
       const pIds = new Set(subQs.map((q) => q.passage).filter(Boolean));
       const subSrc = writeQuizDataByLang(`${pageId}.json`, { ...practice, page: p.id, types: subTypes, questions: subQs,
         passages: Object.fromEntries(Object.entries(practice.passages || {}).filter(([id]) => pIds.has(id))) });
+      (partSrc[level] = partSrc[level] || {})[p.group] = subSrc;
       const pageMeta = p.id === "grammar" ? {
         en: { title: `JLPT ${level} Grammar Practice — ${plus(subQs.length)} Free Questions with Explanations`,
           desc: `Free JLPT ${level} grammar practice: ${subQs.length} exam-style questions — fill in the blank, ${level === "N1" ? "" : "particles, "}sentence order (★) and text grammar — with every option explained. No sign-up.`,
@@ -8350,9 +8347,8 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       }, v, "", null), lang, localizedPageIds));
     }
 
-    // /review/: 今日复习 — words, grammar cards and missed questions due today in one run, then
-    // every level's review list (site/review.js); the questions are done on the practice pages
-    // (#today / #review / #reviewlist).
+    // /review/: 今日复习 — words, grammar cards and missed questions due today in one run (site/review.js); the
+    // questions are done on the practice pages (#today). Everything missed is /wrong-questions/, below.
     const RV_JS = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "review.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "review.js"), RV_JS, "utf-8");
     const rvHash = require("crypto").createHash("md5").update(RV_JS).digest("hex").slice(0, 8);
@@ -8362,17 +8358,60 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       zh: { title: "今日复习 - 到期的单词、语法和错题一次做完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法本。", h1: mineRow("review").zh, crumb: mineRow("review").zh,
         lead: "根据你的学习记录，系统会自动安排需要复习的单词、语法和错题。" },
     };
-    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}.rv-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;margin-left:.4rem;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}#wrong{scroll-margin-top:calc(var(--mbar-h,0px) + 1rem)}.rv-flash{animation:rvflash 1.4s ease-out}@keyframes rvflash{0%,35%{background:var(--ui-soft);box-shadow:0 0 0 .5rem var(--ui-soft)}100%{background:transparent;box-shadow:0 0 0 .5rem transparent}}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-h{font-size:1.15rem;margin:0 0 .4rem}.td-h small{font-weight:400;color:var(--text-muted)}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
+    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;margin-left:.4rem;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("review", lang), m = rvMeta[lang.code];
       writeLangPage("review", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${mgCss}${rvCss}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-audio="${AUDIO_BASE}/words/"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
+        body: `<script>(function(){function go(){if(location.hash==="#wrong")location.replace("${SITE_PATH}${lang.dir}wrong-questions/"+location.search)}go();window.addEventListener("hashchange",go)})()</script>${wbCss}${mgCss}${rvCss}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-audio="${AUDIO_BASE}/words/"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
     }
     console.log("  Generated dist/review/ (review hub)");
+
+    // /wrong-questions/: 错题本 — every question missed, of all levels, to look up, filter and practise again (aileen,
+    // 2026-12-24: Phase 5.2). The practice app in its mode `wrong` (site/quiz.js) on the same record (jp_quiz_v1 answers /
+    // review): nothing of its own is stored. The list is drawn from a light index per level of the question ids (quiz/wq-n2:
+    // id → [part, revision, line, second line, level when it isn't the id's]); a question itself comes with its part's data
+    // file (partSrc) once it is opened or practised.
+    const WQ_PARTS = ["moji", "bunpou", "dokkai", "choukai"];
+    const wqBare = (h) => String(h).replace(/<rt>[\s\S]*?<\/rt>|<rp>[\s\S]*?<\/rp>|<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+    const wqLight = (h) => String(h).replace(/<rp>[\s\S]*?<\/rp>/g, "").replace(/\n/g, " ");
+    // What stands in the list for a question: the stem; a passage's question over the passage's first words; the sentence
+    // around the blank (文章の文法); for listening the question asked, or the line that is answered.
+    const wqLine = (q, P, isCkQ) => {
+      if (isCkQ) return [wqLight(q.type === "hatsuwa" ? q.ck.scene : q.ck.question || (q.ck.lines[0] || [])[1] || ""), ""];
+      const lines = P ? String(P.html).split("\n").map((l) => l.trim()).filter((l) => l && !/^\|/.test(l)) : [];
+      if (q.type === "bunshou") {
+        const line = lines.find((l) => l.includes(`[[${q.blank}]]`)) || lines[0] || "", s = (line.match(/[^。！？]*[。！？]?」?/g) || [line]).find((x) => x.includes(`[[${q.blank}]]`)) || line;
+        return [wqLight(s).replace(`[[${q.blank}]]`, '<span class="q-blank">（　）</span>').replace(/\[\[(\d+)\]\]/g, "（$1）"), ""];
+      }
+      if (P) { const x = [...wqBare(lines.join(" "))]; return [wqLight(q.q || ""), x.slice(0, 46).join("") + (x.length > 46 ? "…" : "")]; }
+      return [wqLight(q.stem || q.q || "").replace(/（　）/, '<span class="q-blank">（　）</span>').replace(/\[(_|★)\]/g, (m, s) => (s === "★" ? " ★ " : " ＿ ")), ""];
+    };
+    const wqIx = {};   // by the id's prefix: the reader's record knows only ids
+    for (const [L, b] of Object.entries(quizBundles)) for (const q of b.practice.questions) {
+      if (q.pre) continue;   // a question two banks share belongs to the level it tests (its other copy is marked 预习)
+      const p = q.id.slice(0, 2), g = b.practice.types[q.type].g, [h, x] = wqLine(q, q.passage && b.practice.passages[q.passage], g === "choukai");
+      if (!h || WQ_PARTS.indexOf(g) < 0) throw new Error(`build.js: no line for ${q.id} on /wrong-questions/`);
+      (wqIx[p] = wqIx[p] || {})[q.id] = [WQ_PARTS.indexOf(g), q.rev || 1, h, x].concat("N" + p[1] !== L ? [L] : []);
+    }
+    const wqSrc = Object.fromEntries(Object.entries(wqIx).map(([p, o]) => [p, writeQuizData(`wq-${p}.json`, o)]));
+    const wqMeta = {
+      en: { title: "Missed Questions — Look Up, Filter and Practise Again", desc: "Every practice question you have missed on jpnotes.dev, from all levels: filter by level and part, open the explanation, practise again." },
+      zh: { title: "错题本 - 查看、筛选、重新练习做错的题", desc: "在 jpnotes.dev 练习中答错的题都在这里：按级别和题型筛选，查看解析，重新练习。" },
+    };
+    for (const lang of PAGE_LANGS) {
+      const v = langVariant("wrong-questions", lang), m = { ...wqMeta[lang.code], h1: mineRow("wrong-questions")[lang.code], crumb: mineRow("wrong-questions")[lang.code], lead: '<span id="wq-n"></span>' };
+      const parts = Object.fromEntries(Object.entries(partSrc).map(([L, o]) => [L, Object.fromEntries(Object.entries(o).map(([g, s]) => [g, s[lang.code]]))]));
+      writeLangPage("wrong-questions", lang, localizePage(renderQuiz(lang, {
+        ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler
+        pre: `<style>${minifyCss(fs.readFileSync(path.join(__dirname, "site", "wrong-questions.css"), "utf-8"))}</style>`, about: "",
+        schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
+      }, v, "", `data-mode="wrong" data-ix='${JSON.stringify(wqSrc)}' data-parts='${JSON.stringify(parts)}'`), lang, localizedPageIds));
+    }
+    console.log("  Generated dist/wrong-questions/");
   }
   const faqFree = (L) => `<dt>${L("免费吗？要注册吗？", "Is it free? Do I need an account?")}</dt><dd>${L("完全免费，不用注册。进度保存在这个浏览器里。", "It's free, with no sign-up. Progress stays in this browser.")}</dd>
 <dt>${L("是真题吗？", "Are these past-paper questions?")}</dt><dd>${L("不是。题目全部原创，按各级别真题的题型和难度设计。", "No. Every question is original, written to each level's formats and difficulty.")}</dd>`;
@@ -9945,7 +9984,7 @@ a.gx-f:hover { color: var(--ui); text-decoration: underline; }
 #content.gram .quiz-head { margin-bottom: 1rem; }
 #content.mine .gh { margin-bottom: .2rem; }
 #content.mine .quiz-head { margin-bottom: 1.4rem; }
-#content.mine :is(#wb-app, #mg-app, #rv-app, #pg-app, #jp-my-notes) { margin-top: 0; }
+#content.mine :is(#wb-app, #mg-app, #rv-app, #pg-app, #jp-my-notes, #quiz-app) { margin-top: 0; }
 #content.gram .quiz-head > p, #content.gram .seo-lead p { margin: 0; font-size: .92rem; color: var(--text-muted); }
 .quiz-head .gh-back { margin-top: .5rem; font-size: .92rem; }
 .gh-back a, .gh-sub a { color: var(--ui); text-decoration: none; }

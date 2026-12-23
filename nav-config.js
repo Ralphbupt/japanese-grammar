@@ -10,11 +10,12 @@
 module.exports = {
   // The reader's own things: the same whatever the level is. Two to act on, then four to look things up in,
   // evenly spaced (aileen, 2026-12-23: Phase 5.1). These names are also the pages' H1 and the end of their breadcrumb (mineHead()
-  // in build.js); the pages have no tabs of their own to each other. 错题本 is a part of 今日复习's page until Phase 5.2.
+  // in build.js); the pages have no tabs of their own to each other. 今日复习 = what is due today; 错题本 = everything missed,
+  // a page of its own since Phase 5.2 (2026-12-24; before, a part of 今日复习's page: /review/#wrong leads to it).
   mine: [
     { k: "review", href: "review/", zh: "今日复习", en: "Today’s review" },
     { k: "progress", href: "progress/", zh: "学习进度", en: "Progress" },
-    { k: "wrong", href: "review/#wrong", zh: "错题本", en: "Missed questions" },
+    { k: "wrong", href: "wrong-questions/", zh: "错题本", en: "Missed questions" },
     { k: "words", href: "words/", zh: "生词本", en: "Word list" },
     { k: "mycards", href: "my-grammar/", zh: "语法本", en: "My grammar" },
     { k: "notes", href: "my-notes/", zh: "学习笔记", en: "My notes" },

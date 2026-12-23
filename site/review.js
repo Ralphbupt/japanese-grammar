@@ -1,9 +1,9 @@
-/* /review/ — 今日复习: everything due today in one run, then the review lists by level.
+/* /review/ — 今日复习: everything due today in one run.
  * One button: saved words due (生词本), grammar cards due (语法卡), both studied here, then the
  * missed questions due, on each level's practice page (#today, quiz.js), level after level.
  * What is due and the day's share: site/today.js (T below). Schedules: the same as words.js and my-grammar.js (keep in step).
- * Below: jp_quiz_v1 review[question id] = { lv, due (seconds), src }; the id's prefix (n3-…) is its
- * level; #review starts a set of the due ones on the practice page, #reviewlist opens the list. */
+ * Everything missed, due or not, is 错题本, a page of its own since 2026-12-24 (/wrong-questions/, quiz.js mode
+ * `wrong`); /review/#wrong leads there (a script in the page, build.js). */
 (function () {
   var app = document.getElementById('rv-app');
   if (!app) return;
@@ -64,34 +64,8 @@
 
   function render() {
     RUN = null;
-    app.innerHTML = todayHtml() + listHtml();
+    app.innerHTML = todayHtml();
     if (!seen && T.ready()) { seen = true; var D = dueAll(); ev('today_view', { w: D.w.length, g: D.g.length, q: D.q.length, st: plan() ? (size(left(plan())) ? 'open' : 'done') : 'new' }); }
-  }
-  function listHtml() {
-    // review[id].due is in SECONDS (quiz.js now())
-    var R = state().review, now = Date.now() / 1000, by = {}, all = 0, next = {};
-    LV.forEach(function (l) { by[l] = { n: 0, due: 0 }; });
-    Object.keys(R).forEach(function (id) {
-      var m = /^n([1-5])-/.exec(id), r = R[id]; if (!m || !r || !T.known(id)) return;
-      var l = 'N' + m[1], b = by[l]; b.n++; all++;
-      if ((r.due || 0) <= now) { b.due++; } else if (!next[l] || r.due < next[l]) next[l] = r.due;
-    });
-    // Nothing missed yet: the heading stays, so the sidebar's 错题本 has somewhere to land.
-    if (!all) return '<h2 class="td-h" id="wrong">' + t('错题本', 'Missed questions') + '</h2><p class="wb-muted rv-note">' +
-      t('还没有错题。做练习时答错的题会自动收进这里，到期再做一遍。', 'Nothing here yet. Questions you miss in practice are collected here and come back when they are due.') +
-      ' <a data-lvgo="{l}-practice/" href="' + base + (window.jpLevel ? window.jpLevel() : 'N5').toLowerCase() + '-practice/">' + t('去做练习 →', 'Go to practice →') + '</a></p>';
-    var h = '<h2 class="td-h" id="wrong">' + t('错题本', 'Missed questions') + ' <small>' + t(all + ' 道', all) + '</small></h2><ul class="wb-list rv-list">';
-    LV.forEach(function (l) {
-      var b = by[l]; if (!b.n) return;
-      // days as the list on the practice page counts them (quiz.js reviewList: whole days, rounded up)
-      var lv = l.toLowerCase(), days = next[l] ? Math.max(1, Math.ceil((next[l] - now) / 86400)) : 0;
-      h += '<li><div class="wb-w"><span class="wb-lv rv-lv">' + l + '</span></div><div class="wb-m">' +
-        (b.due ? t('今天到期 <b>' + b.due + '</b> 道', '<b>' + b.due + '</b> due today') : t('今天没有到期的', 'Nothing due today') + (days ? t('（下一道 ' + days + ' 天后）', ' (next in ' + days + ' d)') : '')) +
-        '<div class="wb-meta">' + t('错题本 ' + b.n + ' 道', b.n + ' in the list') + '</div></div><span class="wb-acts">' +
-        '<a class="wb-btn" href="' + base + lv + '-practice/#review">' + (b.due ? t('只做这一级', 'Only this level') : t('提前复习', 'Review early')) + '</a>' +
-        '<a class="wb-btn" href="' + base + lv + '-practice/#reviewlist">' + t('看列表', 'See the list') + '</a></span></li>';
-    });
-    return h + '</ul><p class="wb-muted rv-note">' + t('答对一次就往后推几天，连续答对几次就移出错题本。', 'Each right answer pushes a question further out; a few in a row take it off the list.') + '</p>';
   }
 
   // ─── The run: words, then grammar cards ───
@@ -235,17 +209,6 @@
   addEventListener('storage', function (e) { if (e.key === K || e.key === PK || e.key === 'jp_grammar_checks') redraw(); });
   addEventListener('pageshow', function (e) { if (e.persisted) { RUN = null; redraw(); } });   // back from a practice page
   document.addEventListener('jp-checks', redraw);
-  // The sidebar's 错题本 (/review/#wrong): go to the list and flash its heading — on a short page
-  // nothing scrolls, and the click would look dead (the owner, 2026-12-18).
-  function toWrong(smooth) {
-    if (location.hash !== '#wrong') return;
-    // asked for during a round: the round is put down (it can be carried on with), or the click would show nothing
-    if (RUN) { ev('today_stop', { i: RUN.i, n: RUN.list.length }); render(); }
-    var w = document.getElementById('wrong'); if (!w) return;
-    w.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
-    w.classList.remove('rv-flash'); void w.offsetWidth; w.classList.add('rv-flash');
-  }
-  addEventListener('hashchange', function () { toWrong(true); });
   // #go (the home page's 开始复习 / 接着复习): the reader already pressed start there, so the run begins
   // at once instead of showing this page's own start button (aileen, 2026-12-18). Nothing due: the page.
   function autoGo() {
@@ -253,6 +216,6 @@
     history.replaceState(null, '', location.pathname + location.search);
     var P = plan(); if ((P && size(left(P))) || size(dueAll())) start(false, 'home');
   }
-  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render).then(function () { toWrong(false); autoGo(); });
+  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render).then(autoGo);
   ev('review_hub_view', {});
 })();

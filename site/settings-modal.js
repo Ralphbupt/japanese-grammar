@@ -333,7 +333,7 @@
   // Lessons, guides and the practice pages only. GA where=side.
   (function () {
     var path = location.pathname;
-    if (/\/(my-notes|my-grammar|words|review|discuss|cram)\//.test(path)) return;
+    if (/\/(my-notes|my-grammar|words|review|wrong-questions|discuss|cram)\//.test(path)) return;
     // Always italki (2026-12-04): no approved Preply format fits the gutter, so
     // Preply readers get the italki side card instead of none. prog = italki.
     var KEY = 'jp_aff_side_off', zh = document.documentElement.getAttribute('data-force-lang') === 'zh' || /^\/zh\//.test(path);
@@ -680,7 +680,7 @@
   // answered, shown at most 3 times (× = never again). The survey itself: /survey/ (survey.js).
   (function () {
     var app = document.getElementById('quiz-app');
-    if (!app || !('MutationObserver' in window)) return;
+    if (!app || app.getAttribute('data-mode') === 'wrong' || !('MutationObserver' in window)) return;   // 错题本: its result only leads back to the list
     function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
     function eligible() {
       var st = ls('jp_survey'); if (st === 'done' || st === 'no') return false;
@@ -871,7 +871,7 @@
     var p = location.pathname.replace(/^\/zh(?=\/)/, ''), q = document.getElementById('quiz-app'), m = q && q.getAttribute('data-mode');
     if (document.getElementById('speak-app')) return 'speak';
     if (document.getElementById('wr-app')) return 'write';
-    if (document.getElementById('rv-app') || document.getElementById('mg-app') || document.getElementById('jp-my-notes') || m === 'cards') return 'review';
+    if (document.getElementById('rv-app') || document.getElementById('mg-app') || document.getElementById('jp-my-notes') || m === 'cards' || m === 'wrong') return 'review';
     if (document.getElementById('wl-list') || document.getElementById('wb-app') || /-(vocabulary-list|kanji)\/$/.test(p)) return 'words';
     if (m === 'mock') return 'mock';
     if (/-(grammar|news)-audio\/$/.test(p) || (q && /-listening\/$/.test(p))) return 'listen';

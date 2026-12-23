@@ -1,0 +1,66 @@
+/* 错题本 /wrong-questions/ (site/quiz.js, "─── 错题本"; aileen, 2026-12-24: Phase 5.2): one white area with thin rules, no
+   card a question, no colour for a miss. The question in full and its explanation wear the practice pages' styles (quiz.css). */
+#wq-n { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1.2rem; min-height: 1.9rem; }
+#wq-n b, .wq-found b { font-weight: 600; color: var(--text); }
+#wq-n .q-size { margin-left: 0; }
+#wq-go { flex: none; margin-block: -10px; padding: .42em 1.15em; font-size: .95rem; }   /* the button adds no height: the title stands where the other pages have it */
+#wq-go[hidden] { display: none; }
+#content.mine .gh:has(#wq-go) { align-items: center; row-gap: 1.1rem; }
+.wq-bar { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
+.wq-sel { min-width: 7.6rem; min-height: 38px; margin: 0; padding: 0 1.9rem 0 .75rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23808a94' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right .6rem center / 1rem; color: var(--text); font: inherit; font-size: .92rem; -webkit-appearance: none; appearance: none; cursor: pointer; }
+.wq-sel:hover { border-color: var(--ui); }
+.wq-sel:focus-visible, .wq-a button:focus-visible, .wq-menu button:focus-visible { outline: 2px solid var(--ui); outline-offset: 1px; }
+.wq-found { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1rem; margin: 0 0 .8rem; font-size: .92rem; color: var(--text-muted); }
+.wq-err { margin: 0 0 .8rem; font-size: .92rem; }
+.wq-list { list-style: none; margin: 0; padding: 0; border: 1px solid var(--border); border-radius: var(--radius-xl, 12px); background: var(--card-bg); }
+#content .wq-list > li { margin: 0; padding: 1rem 1.3rem .55rem; border-top: 1px solid var(--border); }
+#content .wq-list > li:first-child { border-top: 0; }
+.wq-h { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; font-size: .86rem; line-height: 1.6; color: var(--text-muted); }
+.wq-k { font-weight: 600; color: var(--text); }
+.wq-s, .wq-x { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+.wq-s { margin: .3rem 0 0; font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, serif; font-size: 1.08rem; line-height: 1.9; }
+.wq-s:has(rt) { line-height: 2.25; }
+.wq-s rt, .wq-x rt { font-family: system-ui, sans-serif; }
+.wq-s u { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .3em; }
+.wq-s .ico { margin-right: .4em; color: var(--text-muted); }
+.wq-x { -webkit-line-clamp: 1; margin: .1rem 0 0; font-size: .86rem; line-height: 1.7; color: var(--text-muted); }
+.wq-i.on .wq-q { display: none; }   /* open: the question stands in full below */
+.wq-a { display: flex; align-items: center; gap: 0 1.4rem; margin: .15rem 0 0; font-size: .92rem; }
+.wq-a .q-link { min-height: 38px; color: var(--ui); white-space: nowrap; }
+.wq-a .q-link:hover { text-decoration: underline; }
+.wq-mb { position: relative; margin-left: auto; }
+.wq-dots { display: block; min-width: 40px; min-height: 38px; margin-right: -.6rem; padding: 0; border: 0; border-radius: 8px; background: none; color: var(--text-muted); font: inherit; font-weight: 700; letter-spacing: .06em; cursor: pointer; }
+.wq-dots:hover, .wq-dots[aria-expanded="true"] { background: color-mix(in srgb, var(--text) 6%, transparent); color: var(--text); }
+.wq-menu { position: absolute; z-index: 20; top: 100%; right: -.6rem; min-width: 12rem; padding: .35rem; border: 1px solid var(--border); border-radius: 10px; background: var(--card-bg); box-shadow: 0 6px 20px rgba(0, 0, 0, .12); }
+.wq-menu.up { top: auto; bottom: 100%; }
+.wq-menu button { display: block; width: 100%; min-height: 40px; padding: .3rem .8rem; border: 0; border-radius: 7px; background: none; color: var(--text); font: inherit; font-size: .92rem; text-align: left; white-space: nowrap; cursor: pointer; }
+.wq-menu button:hover { background: var(--ui-soft); color: var(--ui); }
+.wq-say { margin-left: auto; font-size: .86rem; color: var(--text-muted); }
+.wq-say + .wq-mb { margin-left: 0; }
+.wq-b { padding: .6rem 0 .5rem; }
+.wq-b .q-stem { margin-bottom: 1rem; }
+.wq-b .q-revpass { margin: 0 0 .9rem; padding: 0; border: 0; background: none; box-shadow: none; }
+/* The right answer on neutral grey, the reader's own marked by its number and text only (her §6: no large green or red). */
+.wq-b .q-opt.q-ok { border-color: transparent; background: var(--q-note); font-weight: 600; }
+.wq-b .q-opt.q-bad { border-color: var(--border); background: none; color: var(--q-bad); }
+.wq-b .q-opt.q-bad .q-num { background: none; color: var(--q-bad); }
+#content .wq-list > .wq-gone { padding: .9rem 1.3rem; font-size: .92rem; color: var(--text-muted); }
+.wq-gone .q-link { margin-left: .6rem; color: var(--ui); }
+.wq-next { margin: 1.1rem 0 0; text-align: center; }
+.wq-none { padding: 2.6rem 1rem 2.8rem; border: 1px solid var(--border); border-radius: var(--radius-xl, 12px); background: var(--card-bg); text-align: center; }
+#content .wq-none h2 { margin: 0 0 .4rem; padding: 0; border: 0; background: none; font-size: 1.12rem; }
+.wq-none p { margin: 0 0 1.2rem; font-size: .95rem; color: var(--text-muted); }
+.wq-none p:last-child { margin: 0; }
+.wq-none a.q-btn { text-decoration: none; }
+.q-sk-wrong { display: block; }
+.q-sk-wrong .k-line { width: 22rem; max-width: 100%; height: 38px; margin: 0 0 1rem; }
+.q-sk .k-wq { height: 132px; margin-bottom: 1px; border-radius: 0; }
+@media (max-width: 768px) {
+  .wq-bar { gap: 5px; }
+  .wq-sel { flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 0 20px 0 8px; background-position: right 4px center; background-size: 15px; font-size: 16px; }
+  #content .wq-list > li { padding: .9rem 1rem .35rem; }
+  .wq-s { -webkit-line-clamp: 3; }
+  .wq-a .q-link, .wq-dots, .wq-menu button { min-height: 44px; }
+  #wq-go { min-height: 40px; }
+  #wq-n .q-size select { min-height: 36px; }
+}
