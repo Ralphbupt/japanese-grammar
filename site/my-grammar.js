@@ -4,6 +4,8 @@
  *               or the latest practice answer on one of its questions was wrong /
  *               a guess (quiz/qrefs.json: question id → point), unless removed
  *               here ('gs:…' < 0) after that miss;
+ *               (待复习 = those of them 今日复习 asks for as well: T.due, site/today.js; a point that was only missed
+ *               in practice has no card yet and is named apart);
  *   learned   = ticked "got it" ('g:…' > 0) and not missed since.
  * Points only studied on /nX-cards/ and nothing else are left out.
  * Studying uses the level's card data (quiz/{lv}-cards.json, build-anki.js) and
@@ -15,6 +17,7 @@
   if (!app) return;
   var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, K = 'jp_quiz_v1', CK = 'jp_grammar_checks';
   var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], STEPS = [60e3, 10 * 60e3], MIN_EASE = 1.3, DAY = 864e5;
+  var TD = window.jpToday;
   function t(z, e) { return EN ? e : z; }
   function bi(o) { return o && typeof o === 'object' ? (EN ? o.en : o.zh) || o.zh || o.en || '' : o || ''; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -32,8 +35,8 @@
 
   function load() {
     var ps = [];
-    if (!CARDS) ps.push(fetch(cfg.index).then(function (r) { return r.json(); }).then(function (d) {
-      CARDS = {};
+    if (!CARDS) ps.push(TD.load(null, cfg.index).then(function () {
+      var d = TD.cards(); CARDS = {};
       LV.forEach(function (l) { CARDS[l] = (d[l] || []).map(function (a) { return { id: a[0], ref: a[1], lesson: a[2], term: { zh: a[3], en: a[4] }, desc: { zh: a[5], en: a[6] } }; }); });
     }).catch(function () { CARDS = {}; }));
     if (!QR) ps.push(fetch(cfg.qrefs).then(function (r) { return r.json(); }).then(function (d) { QR = d; }).catch(function () { QR = {}; }));
@@ -129,7 +132,8 @@
     var ws = all.filter(function (it) { return filt === 'all' || it.lv === filt; });
     var T = ws.filter(function (it) { return it.st === 'todo'; }).sort(function (a, b) { return ((a.x && a.x.due) || 0) - ((b.x && b.x.due) || 0); });
     var M = ws.filter(function (it) { return it.st === 'done'; });
-    var d = T.filter(due).length;
+    var DG = {}; TD.due().g.forEach(function (c) { DG[c[0]] = 1; });
+    var d = T.filter(function (it) { return DG[it.c.id]; }).length, dn = T.filter(due).length, dx = dn - d;   // dx: only missed in practice, never studied as a card
     // What the reader saved and missed comes first, 按级别学 below it (aileen, 2026-12-24). Who learns by level gets
     // the day's share as a line at the top as well: the list above it can be long.
     var p = plan(), pn = p.due.length + p.fresh.length;
@@ -141,8 +145,8 @@
         t('课文里每个语法点下面有「加入语法本」，点一下就会出现在这里；练习题里做错的语法点也会自动出现。打了「已掌握」的放在「已掌握」里。', 'Each grammar point in the lessons has “Add to My grammar”; tap it and the point shows up here. Points you miss in practice appear on their own, and the ones you ticked “Got it” are under “Learned”.') + '</p></div>';
       app.innerHTML = h + planHtml(); return;
     }
-    h += '<div class="wb-sum"><span>' + t('要复习 <b>' + T.length + '</b> · 今天要背 <b>' + d + '</b> · 已掌握 ' + M.length, 'To review <b>' + T.length + '</b> · due today <b>' + d + '</b> · learned ' + M.length) + '</span>' +
-      (T.length ? '<button type="button" class="wb-btn wb-primary" data-act="study"' + (d ? '' : ' data-early="1"') + '>' + (d ? t('背卡片 · ' + d + ' 张到期', 'Study · ' + d + ' due') : t('提前背', 'Study early')) + '</button>' : '') + '</div>';
+    h += '<div class="wb-sum"><span>' + t('在学 <b>' + T.length + '</b> · 待复习 <b>' + d + '</b>' + (dx > 0 ? ' · 练习里做错、还没背过 <b>' + dx + '</b>' : '') + ' · 已掌握 ' + M.length, 'Learning <b>' + T.length + '</b> · to review <b>' + d + '</b>' + (dx > 0 ? ' · missed in practice, not studied yet <b>' + dx + '</b>' : '') + ' · learned ' + M.length) + '</span>' +
+      (T.length ? '<button type="button" class="wb-btn wb-primary" data-act="study"' + (dn ? '' : ' data-early="1"') + '>' + (dx > 0 ? t('背卡片 · ' + dn + ' 张', 'Study · ' + dn) : d ? t('开始复习 · ' + d + ' 张', 'Start reviewing · ' + d) : t('提前背', 'Study early')) + '</button>' : '') + '</div>';
     h += T.length ? page(T, 'T') : '<p class="mg-muted">' + t('没有要复习的语法点。', 'Nothing to review.') + '</p>';
     if (M.length) h += '<details class="wb-done"' + (pg.M ? ' open' : '') + '><summary>' + t('已掌握 ', 'Learned ') + M.length + '</summary>' + page(M, 'M') + '</details>';
     app.innerHTML = h + planHtml();

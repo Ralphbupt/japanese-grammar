@@ -1,8 +1,7 @@
 /* 错题本 /wrong-questions/ (site/quiz.js, "─── 错题本"; aileen, 2026-12-24: Phase 5.2): one white area with thin rules, no
    card a question, no colour for a miss. The question in full and its explanation wear the practice pages' styles (quiz.css). */
-#wq-n { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1.2rem; min-height: 1.9rem; }
+#wq-n { display: block; min-height: 1.9rem; }
 #wq-n b, .wq-found b { font-weight: 600; color: var(--text); }
-#wq-n .q-size { margin-left: 0; }
 #wq-go { flex: none; margin-block: -10px; padding: .42em 1.15em; font-size: .95rem; }   /* the button adds no height: the title stands where the other pages have it */
 #wq-go[hidden] { display: none; }
 #content.mine .gh:has(#wq-go) { align-items: center; row-gap: 1.1rem; }
@@ -17,14 +16,15 @@
 #content .wq-list > li:first-child { border-top: 0; }
 .wq-h { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; font-size: .86rem; line-height: 1.6; color: var(--text-muted); }
 .wq-k { font-weight: 600; color: var(--text); }
-.wq-s, .wq-x { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+/* The question stands in full, open or not, so nothing above the explanation moves; only a passage's first line is cut. */
+.wq-x { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; }
+.wq-s, .wq-x { overflow-wrap: anywhere; }
 .wq-s { margin: .3rem 0 0; font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, serif; font-size: 1.08rem; line-height: 1.9; }
 .wq-s:has(rt) { line-height: 2.25; }
 .wq-s rt, .wq-x rt { font-family: system-ui, sans-serif; }
 .wq-s u { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .3em; }
 .wq-s .ico { margin-right: .4em; color: var(--text-muted); }
-.wq-x { -webkit-line-clamp: 1; margin: .1rem 0 0; font-size: .86rem; line-height: 1.7; color: var(--text-muted); }
-.wq-i.on .wq-q { display: none; }   /* open: the question stands in full below */
+.wq-x { margin: .1rem 0 0; font-size: .86rem; line-height: 1.7; color: var(--text-muted); }
 .wq-a { display: flex; align-items: center; gap: 0 1.4rem; margin: .15rem 0 0; font-size: .92rem; }
 .wq-a .q-link { min-height: 38px; color: var(--ui); white-space: nowrap; }
 .wq-a .q-link:hover { text-decoration: underline; }
@@ -38,7 +38,6 @@
 .wq-say { margin-left: auto; font-size: .86rem; color: var(--text-muted); }
 .wq-say + .wq-mb { margin-left: 0; }
 .wq-b { padding: .6rem 0 .5rem; }
-.wq-b .q-stem { margin-bottom: 1rem; }
 .wq-b .q-revpass { margin: 0 0 .9rem; padding: 0; border: 0; background: none; box-shadow: none; }
 /* The right answer on neutral grey, the reader's own marked by its number and text only (her §6: no large green or red). */
 .wq-b .q-opt.q-ok { border-color: transparent; background: var(--q-note); font-weight: 600; }
@@ -52,17 +51,35 @@
 .wq-none p { margin: 0 0 1.2rem; font-size: .95rem; color: var(--text-muted); }
 .wq-none p:last-child { margin: 0; }
 .wq-none a.q-btn { text-decoration: none; }
+/* 错题重练: how many (quiz.js wqAsk). On phones the box stands at the foot of the screen. */
+.q-confirm h2 { margin: 0 0 .9rem; padding: 0; border: 0; background: none; font-size: 1.15rem; }
+.wq-ask { display: grid; gap: .25rem; margin: 0 0 1.1rem; font-size: .95rem; }
+.wq-ask div { display: flex; gap: .8rem; }
+.wq-ask dt { min-width: 5rem; color: var(--text-muted); font-weight: 400; }
+.wq-ask dd { margin: 0; }
+.wq-n { min-width: 0; margin: 0 0 1.2rem; padding: 0; border: 0; }
+.wq-n legend { margin: 0 0 .5rem; padding: 0; font-size: .95rem; color: var(--text-muted); }
+.wq-n label { position: relative; display: inline-block; margin: 0 .5rem .5rem 0; cursor: pointer; }
+.wq-n input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.wq-n span { display: block; min-width: 4.2rem; padding: .45rem .9rem; border: 1px solid var(--border); border-radius: 8px; text-align: center; font-size: .95rem; line-height: 1.5; }
+.wq-n input:checked + span { border-color: var(--ui); background: var(--ui-soft); color: var(--ui); font-weight: 600; }
+.wq-n input:focus-visible + span { outline: 2px solid var(--ui); outline-offset: 1px; }
 .q-sk-wrong { display: block; }
 .q-sk-wrong .k-line { width: 22rem; max-width: 100%; height: 38px; margin: 0 0 1rem; }
 .q-sk .k-wq { height: 132px; margin-bottom: 1px; border-radius: 0; }
 @media (max-width: 768px) {
   .wq-bar { gap: 5px; }
+  .q-confirm:has(.wq-ask) { place-items: end center; padding: 0 0 var(--sab, 0px); }
+  .q-confirm:has(.wq-ask) .q-card { max-width: none; border-width: 1px 0 0; border-radius: 16px 16px 0 0; padding: 1.3rem 1.2rem 1.2rem; }
+  .q-confirm:has(.wq-ask) .q-actions .q-btn { flex: 1 1 0; min-height: 46px; justify-content: center; }
+  .wq-n label { margin: 0; }
+  .wq-n { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
+  .wq-n legend { grid-column: 1 / -1; }
+  .wq-n span { min-width: 0; padding: .55rem .4rem; }
   .wq-sel { flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 0 20px 0 8px; background-position: right 4px center; background-size: 15px; font-size: 16px; }
   #content .wq-list > li { padding: .9rem 1rem .35rem; }
-  .wq-s { -webkit-line-clamp: 3; }
   .wq-a .q-link, .wq-dots, .wq-menu button { min-height: 44px; }
   #wq-go { margin-block: -6px; min-height: 40px; padding: .1em 1em; line-height: 1.4; }   /* lower: it stands right under the top bar */
-  #wq-n .q-size select { min-height: 36px; }
 }
 @media (max-width: 480px) {   /* English: the longer title sends the button to a line of its own */
   html[data-force-lang="en"] .gh:has(#wq-go) { row-gap: .5rem !important; }

@@ -1,11 +1,12 @@
 /* /progress/ — 学习进度: everything this reader has done, every level on one page. Computed here from
  * jp_quiz_v1 (answers, days, review, words, mock) and jp_grammar_checks ('g:lessonNN#K' = 已掌握), both
  * synced by sync.js. Totals per level and skill: quiz/progress-index.json (build.js), question ids by
- * group, so a question counts where its practice page shows it. GA progress_view {n, lv}, progress_go {lv, to}. */
+ * group, so a question counts where its practice page shows it. What is to be reviewed is not counted here but asked of
+ * site/today.js, like everywhere (T.due). GA progress_view {n, lv}, progress_go {lv, to}. */
 (function () {
   var app = document.getElementById('pg-app');
   if (!app) return;
-  var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, LV = ['N5', 'N4', 'N3', 'N2', 'N1'], RECENT = 50, IX = null, sent = false;
+  var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, LV = ['N5', 'N4', 'N3', 'N2', 'N1'], RECENT = 50, IX = null, sent = false, T = window.jpToday;
   var base = EN ? '/' : '/zh/';
   function t(z, e) { return EN ? e : z; }
   function json(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }
@@ -60,28 +61,13 @@
       }).join('') + '</ul>' : '') +
       '<p class="wb-muted pg-note">' + t('答过一题或学满一分钟，这一天就算打卡。学习时间从 2026 年 12 月起记录：页面开着并且一分钟内有操作，或正在播放声音时才计时。', 'A day counts once you answer a question or study for a minute. Time is counted since December 2026, while a page is open and you did something in the last minute, or while audio is playing.') + '</p></div>';
   }
-  // quiz.js put a guess or a right review answer 1,000 / 3,000 / 7,000 days out from 2026-11-17 to 12-19
-  // (its fixReview(): keep in step). No right schedule is more than 7 days ahead; anything further goes
-  // back to the day it was meant for. In memory only.
-  function fixReview(s) {
-    var n = Date.now() / 1000;
-    for (var id in s.review) {
-      var r = s.review[id]; if (!r || !(r.due - n > 8 * 86400)) continue;
-      var a = s.answers[id] || [], t0 = a.length ? a[a.length - 1].t : 0, off = r.due - t0;
-      r.due = t0 && off > 0 ? t0 + Math.min(7 * 86400, Math.round(off / 1000)) : Math.floor(n);
-    }
-    return s;
-  }
   function render() {
     if (!IX) return;
-    var S = json('jp_quiz_v1'), C = json('jp_grammar_checks');
-    if (S.v !== 1) S = {};
-    S.answers = S.answers || {}; S.review = S.review || {}; fixReview(S);
-    var A = S.answers || {}, days = S.days || {}, R = S.review || {}, W = S.words || {}, M = S.mock || {}, now = Date.now();
-    var html = '', idle = [], all = 0, started = 0, due = 0, k;
-    for (k in R) if (R[k] && (R[k].due || 0) <= now / 1000) due++;
-    var wl = 0, wm = 0, wd = 0;
-    for (k in W) if (W[k] && W[k].t > 0 && !(W[k].s && !W[k].m)) { if (W[k].ok) wm++; else { wl++; if ((W[k].due || 0) <= now) wd++; } }
+    var S = T.state(), C = json('jp_grammar_checks'), D = T.due(S), miss = T.missed(S).length;
+    var A = S.answers, days = S.days, W = S.words, M = S.mock || {};
+    var html = '', idle = [], all = 0, started = 0, k;
+    var wl = 0, wm = 0;   // wl, wm: the reader's own word list, being learned / learned
+    for (k in W) if (W[k] && W[k].t > 0 && !(W[k].s && !W[k].m)) { if (W[k].ok) wm++; else wl++; }
     var blocks = LV.map(function (L) {
       var X = IX[L], lo = L.toLowerCase(), last = 0, rows = '', any = 0, qd = 0;
       if (!X) return null;
@@ -116,7 +102,7 @@
       started++;
       return { last: last, i: started, h: '<section class="pg-lv" data-lv="' + L + '"><h2>' + L + (last ? ' <small>' + ago(last) + '</small>' : '') + '</h2><ul>' + rows + '</ul>' + (qd ? '<p class="pg-done"><a href="' + base + lo + '-practice/#done" data-to="done">' + t('看 ' + L + ' 做过的题 ›', 'See the ' + L + ' questions you’ve answered ›') + '</a></p>' : '') + '</section>' };
     }).filter(Boolean).sort(function (a, b) { return b.last - a.last || a.i - b.i; });   // the level studied last comes first
-    if (!blocks.length && !wl && !wm) {
+    if (!blocks.length && !wl && !wm && !D.w.length && !D.g.length && !miss) {
       html = '<div class="wb-empty"><p>' + t('还没有学习记录。', 'Nothing here yet.') + '</p><p class="wb-muted">' + t('做过的题、标了「已掌握」的语法点、加进生词本的词，都会记在这一页。', 'Questions you answer, grammar points you mark as known and words you save all show up on this page.') +
         ' <a href="' + base + 'practice/">' + t('去做题 →', 'Start practising →') + '</a></p></div>' + timeHtml();
     } else {
@@ -126,8 +112,11 @@
         tile(w7, t('近 7 天做题', 'answers in 7 days') + (p7 ? t('（前 7 天 ' + p7 + '）', ' (week before: ' + p7 + ')') : '')) +
         tile(st, t('连续天数', st === 1 ? 'day in a row' : 'days in a row')) +
         tile(all, t('一共做过的题', 'questions done')) +
-        tile(due, t('错题今天到期', 'mistakes due today'), base + 'review/', 'review') +
-        tile(wd, t('生词今天到期', 'words due today') + (wl + wm ? t('（共 ' + (wl + wm) + '，已掌握 ' + wm + '）', ' (' + (wl + wm) + ' saved, ' + wm + ' learned)') : ''), base + 'words/', 'words') + '</div>' +
+        // To be reviewed now, of every level: the numbers of 今日复习, each leading into a review of just those; with
+        // nothing due, to the whole list, which is named apart from them.
+        tile(D.q.length, t('待复习错题', 'missed questions to review') + (miss ? t('（错题本共 ' + miss + ' 道）', ' (' + miss + ' on the list)') : ''), base + (D.q.length ? T.href('q', 'progress') : 'wrong-questions/'), D.q.length ? 'review' : 'wrong') +
+        tile(D.w.length, t('待复习单词', 'words to review') + (wl + wm ? t('（生词本 ' + (wl + wm) + ' 个，已掌握 ' + wm + '）', ' (' + (wl + wm) + ' saved, ' + wm + ' learned)') : ''), base + (D.w.length ? T.href('w', 'progress') : 'words/'), D.w.length ? 'review' : 'words') +
+        tile(D.g.length, t('待复习语法', 'grammar points to review'), base + (D.g.length ? T.href('g', 'progress') : 'my-grammar/'), D.g.length ? 'review' : 'my_grammar') + '</div>' +
         timeHtml() +
         blocks.map(function (b) { return b.h; }).join('') +
         (idle.length ? '<p class="wb-muted">' + t('还没开始的级别：', 'Levels not started: ') + idle.map(function (L) { return '<a href="' + base + L + '/" data-to="idle">' + L + '</a>'; }).join(' · ') + '</p>' : '') +
@@ -145,9 +134,8 @@
     var a = e.target.closest('a[data-to]'), s = a && a.closest('.pg-lv');
     if (a && window.gaEvent) window.gaEvent('progress_go', { to: a.getAttribute('data-to'), lv: s ? s.getAttribute('data-lv') : '' });
   });
-  addEventListener('storage', function (e) { if (e.key === 'jp_quiz_v1' || e.key === 'jp_grammar_checks' || e.key === 'jp_time') render(); });
-  addEventListener('pageshow', render);
-  document.addEventListener('jp-checks', render);
+  T.watch(render);
+  addEventListener('storage', function (e) { if (e.key === 'jp_time') render(); });
   document.addEventListener('jp-time', render);
   app.addEventListener('click', function (e) {
     var x = e.target.closest('[data-tp]'), y = e.target.closest('[data-tshare]');
@@ -155,10 +143,9 @@
     if (y && window.jpTime) window.jpTime.share(TP === 'all' ? 'month' : TP, 'progress');
   });
   addEventListener('load', function () { if (IX) render(); });   // jpTime comes with settings-modal.js
-  var get = function (u) { return fetch(u).then(function (r) { return r.json(); }); };
-  Promise.all([get(app.getAttribute('data-src')), get(app.getAttribute('data-index'))]).then(function (d) {
-    IX = d[0];
-    LV.forEach(function (L) { if (IX[L]) IX[L].g = (d[1][L] || []).map(function (x) { return x[1]; }); });   // the lessons' grammar points
+  T.load(app.getAttribute('data-src'), app.getAttribute('data-index')).then(function () {
+    IX = T.index();
+    LV.forEach(function (L) { if (IX[L]) IX[L].g = (T.cards()[L] || []).map(function (x) { return x[1]; }); });   // the lessons' grammar points
     render();
   })
     .catch(function () { app.innerHTML = '<p class="wb-muted">' + t('没加载出来，刷新一下试试。', 'Couldn’t load this. Try reloading the page.') + '</p>'; });

@@ -150,7 +150,7 @@ const mineRow = (id) => NAV.mine.find((r) => r.href === `${id}/`);
 const MINE_ACT = {
   "my-grammar": { lvgo: "{l}-cards/", href: "n5-cards/", zh: "去背语法", en: "Memorize grammar" },
   "my-notes": { href: "messages/", zh: "消息：别人的回复", en: "Messages: replies to you" },
-  "wrong-questions": { id: "wq-go", zh: "重新练习", en: "Practise again" },   // a button: quiz.js shows it once there is something to practise
+  "wrong-questions": { id: "wq-go", zh: "错题重练", en: "Redo missed questions" },   // a button: quiz.js shows it once there is something to practise
 };
 function mineHead(id, lang, html) {
   const r = mineRow(id);
@@ -307,7 +307,9 @@ const AI_CSS = fs.readFileSync(path.join(__dirname, "site", "ai-assistant.css"),
 const AI_JS_BUNDLE = `(function(){var s=document.createElement('style');s.textContent=${JSON.stringify(minifyCss(AI_CSS))};document.head.appendChild(s);})();\n` + AI_JS_SRC;
 const AI_JS_HASH = require("crypto").createHash("md5").update(AI_JS_BUNDLE).digest("hex").slice(0, 8);
 const AI_SCRIPT = `<script src="${SITE_PATH}ai-assistant.js?v=${AI_JS_HASH}" defer></script>`;  // ?v= busts browser caches on every change
-const QUIZ_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "quiz.js"), "utf-8");
+// What there is to review and which sets are unfinished: one count for the whole site, in front of every script that shows it.
+const TODAY_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "today.js"), "utf-8");
+const QUIZ_JS_SRC = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "quiz.js"), "utf-8");
 const QUIZ_JS_HASH = require("crypto").createHash("md5").update(QUIZ_JS_SRC).digest("hex").slice(0, 8);
 const QUIZ_CSS = fs.readFileSync(path.join(__dirname, "site", "quiz.css"), "utf-8");
 // Optional sign-in + progress sync, on every page
@@ -554,7 +556,6 @@ const HOME_TRY_SLOT = "<!--home-try-->";
 // The returning reader's home (site/home-dash.js) with what is due (site/today.js), inline before
 // the hero; progress-index.json's address is known only after the question banks are built.
 const HOME_DASH_SLOT = "<!--home-dash-->";
-const TODAY_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "today.js"), "utf-8");
 const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json"></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
 // Lesson pages: which lesson, and how far, for 继续学习 on the home page (jp_last_lesson, this
 // browser only). Written when the page is left, after ten seconds on it.
@@ -4154,13 +4155,10 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     if (/^lesson\\d+$/.test(slug)) return NAV.lessons;
     return !segs.length ? 'home' : '';
   }
-  // Before quiz.js has run: what the address asks for, or where the unfinished set it goes on with came from.
+  // Before quiz.js has run: what the address asks for (#start=… takes up the page's own set, so its own row).
   function hashFrom() {
     if (!curLv || !/^n[1-5]-(practice|vocabulary|grammar|listening|reading)$/.test(slug)) return '';
     var h = location.hash;
-    if (/^#start=(resume|daily)$/.test(h)) {
-      try { var s = JSON.parse(localStorage.getItem('jp_quiz_v1')).session; return s.level === curLv && s.i < s.ids.length && s.from && s.from.k || ''; } catch (e) { return ''; }
-    }
     for (var i = 0; i < NAV.hash.length; i++) if (new RegExp(NAV.hash[i][0]).test(h)) return NAV.hash[i][1];
     return '';
   }
@@ -6495,6 +6493,16 @@ document.addEventListener('DOMContentLoaded',function(){set(on,false)});if(docum
     return `${SITE_PATH}quiz/${name}?v=${require("crypto").createHash("md5").update(json).digest("hex").slice(0, 8)}`;
   };
   // One copy per page language: every { zh, en } text pair keeps only that
+  // Every question by level and part, the mock tests, and the revision of the questions that were changed (rev, when it
+  // isn't 1: a miss from before the change is off the list): what site/today.js and /progress/ count by.
+  const pgSrc = writeQuizData("progress-index.json", Object.fromEntries(Object.entries(quizBundles).map(([L, b]) => {
+    const q = {}, rev = {};
+    for (const x of b.practice.questions) if (!x.pre) {   // 预习 questions count on the level they belong to
+      (q[b.practice.types[x.type].g] = q[b.practice.types[x.type].g] || []).push(x.id);
+      if ((x.rev || 1) > 1) rev[x.id] = x.rev;
+    }
+    return [L, { q, rev, m: b.mocks.map((m) => m.test.id) }];
+  })));
   // language (a page shows one language, data-force-lang), so /n3-practice/
   // doesn't download the Chinese explanations too. Ids and shape are unchanged.
   const langOnly = (o, code) => {
@@ -6656,7 +6664,7 @@ ${sidebarMarkupHtml}
     <a href="${SITE}">jpnotes.dev</a><span class="sep">›</span>${level ? `<a href="${SITE_PATH}${level}/">${level}</a><span class="sep">›</span>` : ""}<span>${m.crumb}</span>
   </nav>
   <header class="quiz-head"><h1>${m.h1}</h1><p>${m.lead}</p><p class="quiz-nav">${m.nav}</p></header>
-  ${appAttrs === null ? m.body : `${m.pre || ""}<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" ${appAttrs}>${quizSkeleton(appAttrs)}</div>`}${m.about || ""}${m.more ? `<p class="quiz-more">${m.more}</p>` : ""}
+  ${appAttrs === null ? m.body : `${m.pre || ""}<div id="quiz-app" data-level="${level}" data-audio="${AUDIO_BASE}" data-listen="${listenAttr(level)}" data-ids="${pgSrc}" ${appAttrs}>${quizSkeleton(appAttrs)}</div>`}${m.about || ""}${m.more ? `<p class="quiz-more">${m.more}</p>` : ""}
   ${appAttrs === null || NO_COMMENTS.has(lv.id) ? "" : quizByline(lang.htmlLang === "en")}${NO_COMMENTS.has(lv.id) ? "" : commentBox(lv.id, "general", /class="jp-nt jp-nt-page/.test(m.body || ""))}<div id="quiz-feedback"${NO_COMMENTS.has(lv.id) ? ' data-fb="private"' : ""}></div>${NOTES_SRC && !NO_COMMENTS.has(lv.id) ? dsLatestHtml() : ""}
   ${siteFooterHtml}
 </main>
@@ -7934,7 +7942,7 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
       for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(f, "utf-8")))) if (v && !v.skip && !levels[k]) levels[k] = lv;
     }
     const levelsSrc = writeQuizData("word-levels.json", levels);
-    const WB_JS = fs.readFileSync(path.join(__dirname, "site", "words.js"), "utf-8");
+    const WB_JS = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "words.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "words.js"), WB_JS, "utf-8");
     const wbHash = require("crypto").createHash("md5").update(WB_JS).digest("hex").slice(0, 8);
     const wbCss = `<style>#wb-app,#mg-app{margin-top:1rem}
@@ -8175,7 +8183,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     // on lesson pages or missed in practice (quiz/qrefs.json), learned = "got it";
     // the card index and card files come from build-anki.js (run after this in CI).
     const qrefsSrc = writeQuizData("qrefs.json", QREFS);
-    const MG_JS = fs.readFileSync(path.join(__dirname, "site", "my-grammar.js"), "utf-8");
+    const MG_JS = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "my-grammar.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "my-grammar.js"), MG_JS, "utf-8");
     const mgHash = require("crypto").createHash("md5").update(MG_JS).digest("hex").slice(0, 8);
     const mgCss = `<style>.mg-term{font-size:1.1rem}.mg-card-lv{font-size:.8rem;color:var(--text-muted);margin:0}.mg-back{text-align:left;max-width:40rem;margin:0 auto 1.2rem;line-height:1.75}.mg-back table{border-collapse:collapse;font-size:.9rem;display:block;max-width:100%;overflow-x:auto}.mg-back td,.mg-back th{border:1px solid var(--border);padding:.25rem .5rem}.mg-ex{padding-left:1.2rem}.mg-ex li{margin:.5rem 0}.mg-form{display:flex;gap:.6rem;align-items:baseline;margin:0 0 .6rem}.mg-form>span{flex:none;font-size:.88em}.mg-refs{margin:.8rem 0 0;font-size:.9rem}.mg-refs a{display:inline-block;padding:.35rem 0}.mg-muted{color:var(--text-muted)}
@@ -8296,14 +8304,9 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
 
     // /progress/: 学习进度 — every level and skill on one page (site/progress.js; asked for on 2026-12-17: progress
     // was split over the practice pages, the review pages and the account dialog).
-    const PG_JS = fs.readFileSync(path.join(__dirname, "site", "progress.js"), "utf-8");
+    const PG_JS = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "progress.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "progress.js"), PG_JS, "utf-8");
     const pgHash = require("crypto").createHash("md5").update(PG_JS).digest("hex").slice(0, 8);
-    const pgSrc = writeQuizData("progress-index.json", Object.fromEntries(Object.entries(quizBundles).map(([L, b]) => {
-      const q = {};
-      for (const x of b.practice.questions) if (!x.pre) (q[b.practice.types[x.type].g] = q[b.practice.types[x.type].g] || []).push(x.id);   // 预习 questions count on the level they belong to
-      return [L, { q, m: b.mocks.map((m) => m.test.id) }];
-    })));
     {
       const homeFile = path.join(__dirname, OUT);
       // How many questions each practice page has — the same lists as progress-index.json, so the home page, the
@@ -8322,7 +8325,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       en: { title: "Progress — Every JLPT Level and Skill on One Page", desc: "What you have done on jpnotes.dev: questions answered and accuracy by level and skill, grammar points, mock tests, streak and reviews due.", h1: mineRow("progress").en, crumb: mineRow("progress").en, lead: "" },
       zh: { title: "学习进度 - 各级别、各项目学到哪了", desc: "在 jpnotes.dev 学到哪了：各级别词汇、语法、听力、阅读做了多少题、正确率多少，掌握了多少语法点，模拟题几分，今天该复习什么。", h1: mineRow("progress").zh, crumb: mineRow("progress").zh, lead: "" },
     };
-    const pgCss = `<style>.pg-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.4rem,1fr));gap:.6rem;margin:0 0 1.6rem}
+    const pgCss = `<style>.pg-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:0 0 1.6rem}
 .pg-sum>*{display:block;padding:.7rem .9rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg);color:var(--text-muted);font-size:.84rem;line-height:1.45;text-decoration:none}
 .pg-sum b{display:block;font-size:1.7rem;line-height:1.25;color:var(--text-strong);font-variant-numeric:tabular-nums}.pg-sum a:hover{border-color:var(--ui)}.pg-sum a b{color:var(--ui)}
 .pg-lv{margin:0 0 1.6rem}.pg-lv h2{margin:0 0 .3rem;font-size:1.25rem}.pg-lv h2 small{font-size:.82rem;font-weight:400;color:var(--text-muted);margin-left:.4rem}
@@ -8336,7 +8339,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
 @media(max-width:600px){.pg-tm{grid-template-columns:4.6rem minmax(0,1fr) auto}.pg-tm .pg-r{display:none}.pg-cal{grid-template-columns:repeat(7,2rem)}.pg-cal span{height:2rem}.pg-wk.pg-mo{gap:.2rem}.pg-wk.pg-mo small,.pg-wk.pg-mo u{font-size:.62rem}}
 .pg-lv a:hover{background:var(--ui-soft)}.pg-lv a b{font-weight:600}.pg-bar{height:8px;border-radius:4px;background:var(--border);overflow:hidden}.pg-bar i{display:block;height:100%;background:var(--ui);border-radius:4px}
 .pg-n,.pg-r{font-size:.88rem;color:var(--text-muted);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}.pg-note{font-size:.85rem}.pg-lv .pg-done{margin:.5rem .3rem 0;font-size:.9rem}.pg-lv .pg-done a{display:inline;padding:0;color:var(--link)}.pg-lv .pg-done a:hover{background:none;text-decoration:underline}
-@media(max-width:600px){.pg-sum{grid-template-columns:1fr 1fr}.pg-sum>:first-child{grid-column:1/-1}.pg-lv a,html[lang="en"] .pg-lv a{grid-template-columns:1fr auto;gap:.15rem .8rem}.pg-lv a b{grid-row:1}.pg-bar{grid-row:2;grid-column:1/-1;height:6px}.pg-n{grid-row:1;grid-column:2}.pg-r{grid-row:3;grid-column:1/-1;text-align:left}.pg-r:empty{display:none}}</style>`;
+@media(max-width:600px){.pg-sum{grid-template-columns:repeat(2,minmax(0,1fr))}.pg-lv a,html[lang="en"] .pg-lv a{grid-template-columns:1fr auto;gap:.15rem .8rem}.pg-lv a b{grid-row:1}.pg-bar{grid-row:2;grid-column:1/-1;height:6px}.pg-n{grid-row:1;grid-column:2}.pg-r{grid-row:3;grid-column:1/-1;text-align:left}.pg-r:empty{display:none}}</style>`;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("progress", lang), m = pgMeta[lang.code];
       writeLangPage("progress", lang, localizePage(renderQuiz(lang, {
@@ -8399,8 +8402,8 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     }
     const wqSrc = Object.fromEntries(Object.entries(wqIx).map(([p, o]) => [p, writeQuizData(`wq-${p}.json`, o)]));
     const wqMeta = {
-      en: { title: "Missed Questions — Look Up, Filter and Practise Again", desc: "Every practice question you have missed on jpnotes.dev, from all levels: filter by level and part, open the explanation, practise again." },
-      zh: { title: "错题本 - 查看、筛选、重新练习做错的题", desc: "在 jpnotes.dev 练习中答错的题都在这里：按级别和题型筛选，查看解析，重新练习。" },
+      en: { title: "Missed Questions — Look Up, Filter and Practise Again", desc: "Every practice question you have missed on jpnotes.dev, from all levels: filter by level and part, open the explanation, redo them." },
+      zh: { title: "错题本 - 查看、筛选、重练做错的题", desc: "在 jpnotes.dev 练习中答错的题都在这里：按级别和题型筛选，查看解析，错题重练。" },
     };
     for (const lang of PAGE_LANGS) {
       const v = langVariant("wrong-questions", lang), m = { ...wqMeta[lang.code], h1: mineRow("wrong-questions")[lang.code], crumb: mineRow("wrong-questions")[lang.code], lead: '<span id="wq-n"></span>' };

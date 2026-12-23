@@ -51,7 +51,7 @@
     if (filt !== 'all' && !counts[filt]) filt = 'all';
     var ws = all.filter(function (w) { return filt === 'all' || w.lv === filt; });
     var L = ws.filter(function (w) { return !w.x.ok; }), M = ws.filter(function (w) { return w.x.ok; });
-    var now = Date.now(), due = L.filter(function (w) { return (w.x.due || 0) <= now; }).length;
+    var now = Date.now(), due = L.filter(function (w) { return window.jpToday.wordDue(w.x); }).length;   // of the words saved here; 今日复习 has those started on a level's page as well
     var h = '<div class="wb-tabs" role="tablist">' + ['all'].concat(LV, ['other']).filter(function (l) { return l === 'all' || counts[l]; }).map(function (l) {
       return '<button type="button" role="tab" data-lv="' + l + '" aria-selected="' + (l === filt) + '">' + (l === 'all' ? t('全部', 'All') : l === 'other' ? t('其他', 'Other') : l) + ' <small>' + counts[l] + '</small></button>';
     }).join('') + '</div>';
@@ -61,8 +61,8 @@
         t('在课文例句、练习题答完以后、语法听读和高频词汇页上，点任何一个词，再点「加入生词本」，它就会出现在这里，可以按级别背。', 'Tap any word in a lesson\'s example sentences, under a practice question after you answer, or on the grammar audio and vocabulary list pages, then “Add to word list”. It shows up here, sorted by level, ready to study.') + '</p></div>';
       app.innerHTML = h; return;
     }
-    h += '<div class="wb-sum"><span>' + t('在学 <b>' + L.length + '</b> · 今天要背 <b>' + due + '</b> · 已掌握 ' + M.length, 'Learning <b>' + L.length + '</b> · due today <b>' + due + '</b> · learned ' + M.length) + '</span>' +
-      (L.length ? '<button type="button" class="wb-btn wb-primary" data-act="study"' + (due ? '' : ' data-early="1"') + '>' + (due ? t('背单词 · ' + due + ' 个到期', 'Study · ' + due + ' due') : t('提前背', 'Study early')) + '</button>' : '') + '</div>';
+    h += '<div class="wb-sum"><span>' + t('在学 <b>' + L.length + '</b> · 待复习 <b>' + due + '</b> · 已掌握 ' + M.length, 'Learning <b>' + L.length + '</b> · to review <b>' + due + '</b> · learned ' + M.length) + '</span>' +
+      (L.length ? '<button type="button" class="wb-btn wb-primary" data-act="study"' + (due ? '' : ' data-early="1"') + '>' + (due ? t('开始复习 · ' + due + ' 个', 'Start reviewing · ' + due) : t('提前背', 'Study early')) + '</button>' : '') + '</div>';
     h += L.length ? page(L, 'L', false) : '<p class="wb-muted">' + t('这一级的词都掌握了。', 'All the words here are learned.') + '</p>';
     if (M.length) h += '<details class="wb-done"' + (pg.M ? ' open' : '') + '><summary>' + t('已掌握 ', 'Learned ') + M.length + '</summary>' + page(M, 'M', true) + '</details>';
     app.innerHTML = h + lvLine;
