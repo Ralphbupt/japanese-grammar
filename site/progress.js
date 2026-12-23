@@ -1,4 +1,4 @@
-/* /progress/ — 我的进度: everything this reader has done, every level on one page. Computed here from
+/* /progress/ — 学习进度: everything this reader has done, every level on one page. Computed here from
  * jp_quiz_v1 (answers, days, review, words, mock) and jp_grammar_checks ('g:lessonNN#K' = 已掌握), both
  * synced by sync.js. Totals per level and skill: quiz/progress-index.json (build.js), question ids by
  * group, so a question counts where its practice page shows it. GA progress_view {n, lv}, progress_go {lv, to}. */

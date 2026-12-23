@@ -161,13 +161,13 @@
   // quiz-fq: the set a first visit starts by itself keeps the page's title as one small line
   // (someone arriving from a search sees where they are; so does a crawler that runs scripts).
   // Where this page was entered from (2026-12-19): a lesson's 练这个语法点, 今日复习, the review page's
-  // lists, 我的进度, 我的笔记. Back then leads there, not to this page's own home, and the sidebar marks
+  // lists, 学习进度, 学习笔记. Back then leads there, not to this page's own home, and the sidebar marks
   // that row (body[data-qfrom] + the event jp-qfrom, read by the sidebar script in build.js). It is kept
   // with the set (S.session.from), so a set picked up later still knows. `live`: this page load came
   // straight from that page, so the browser's own Back restores it, scroll position included; otherwise
   // (opened in a new tab, a set picked up another day, the next level of the day's review) its address is opened.
   var FROM = null;
-  var BACK_TX = { lesson: ['返回课文', 'Back to the lesson'], today: ['返回今日复习', 'Back to today’s review'], wrong: ['返回错题本', 'Back to missed questions'], progress: ['返回我的进度', 'Back to your progress'], notes: ['返回我的笔记', 'Back to your notes'] };
+  var BACK_TX = { lesson: ['返回课文', 'Back to the lesson'], today: ['返回今日复习', 'Back to today’s review'], wrong: ['返回错题本', 'Back to missed questions'], progress: ['返回学习进度', 'Back to your progress'], notes: ['返回学习笔记', 'Back to your notes'] };
   function markFrom() { var k = FROM ? FROM.k : ''; document.body.setAttribute('data-qfrom', k); try { document.dispatchEvent(new CustomEvent('jp-qfrom', { detail: k })); } catch (e) {} }
   function from(k, u) {
     var live = false;
@@ -272,7 +272,7 @@
       from('wrong', LESSON_BASE + 'review/#wrong');
       return rh === '#review' ? startKind('review') : reviewList();
     }
-    // #done (from 我的进度 /progress/): the list of answered questions.
+    // #done (from 学习进度 /progress/): the list of answered questions.
     if (location.hash === '#done') { history.replaceState(null, '', location.pathname); from('progress', LESSON_BASE + 'progress/'); return doneList('progress'); }
     // 今日复习 (/review/): this level's part of the day's share, kept in jp_today.
     if (location.hash === '#today') {
@@ -291,7 +291,7 @@
       history.replaceState(null, '', location.pathname);
       return pm[1] === 'chal' ? chalOpen() : spIntro();
     }
-    // #q=<id> (from 我的笔记 /my-notes/): that one question as a set of its own,
+    // #q=<id> (from 学习笔记 /my-notes/): that one question as a set of its own,
     // with the rest of its passage when it has one; its notes are under the explanation.
     var qm = location.hash.match(/^#q=([a-z0-9][a-z0-9-]{2,40})$/);
     if (qm && Q[qm[1]]) {

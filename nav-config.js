@@ -8,14 +8,16 @@
 //         for searches) are the same row in every level; `lessons: true` = every /lessonNN/ but the kana chart
 // 考试信息 and the groups inside 学习工具 come from guide-groups.js (their own pages belong to them).
 module.exports = {
-  // The reader's own things: the same whatever the level is.
+  // The reader's own things: the same whatever the level is. Two to act on, then (gap) four to look things up in
+  // (aileen, 2026-12-23: Phase 5.1). These names are also the pages' H1 and the end of their breadcrumb (mineHead()
+  // in build.js); the pages have no tabs of their own to each other. 错题本 is a part of 今日复习's page until Phase 5.2.
   mine: [
     { k: "review", href: "review/", zh: "今日复习", en: "Today’s review" },
-    { k: "wrong", href: "review/#wrong", zh: "错题本", en: "Missed questions" },
-    { k: "words", href: "words/", zh: "生词本", en: "Word list" },
-    { k: "mycards", href: "my-grammar/", zh: "我的语法卡", en: "My grammar cards" },
-    { k: "notes", href: "my-notes/", zh: "学习笔记", en: "My notes" },
     { k: "progress", href: "progress/", zh: "学习进度", en: "Progress" },
+    { k: "wrong", href: "review/#wrong", zh: "错题本", en: "Missed questions", gap: true },
+    { k: "words", href: "words/", zh: "生词本", en: "Word list" },
+    { k: "mycards", href: "my-grammar/", zh: "语法本", en: "My grammar" },
+    { k: "notes", href: "my-notes/", zh: "学习笔记", en: "My notes" },
   ],
   // 系统学习: what there is to learn from.
   learn: [

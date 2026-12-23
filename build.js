@@ -66,7 +66,7 @@ const sbHead = (k, zh, en) => `<div class="sb-h">${sbIco(k)}${sbTx(zh, en)}</div
 function sbRow(nav, r, L) {
   const f = (t) => (L ? t.replace(/\{l\}/g, L.toLowerCase()).replace(/\{L\}/g, L) : t);
   const own = [r.href.includes("#") ? "" : f(r.href).slice(0, -1), f(r.own || "")].filter(Boolean).join(" ");
-  return `<a class="sb-k" data-nav="${nav}" data-k="${r.k}" data-p="${own}" href="${SITE_PATH}${f(r.href)}">${sbTx(r.zh, r.en)}</a>`;
+  return `<a class="sb-k${r.gap ? " sb-gap" : ""}" data-nav="${nav}" data-k="${r.k}" data-p="${own}" href="${SITE_PATH}${f(r.href)}">${sbTx(r.zh, r.en)}</a>`;
 }
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
@@ -142,6 +142,26 @@ function moduleHead(id, lang, html) {
     html = html.slice(0, at) + `<nav class="gh-more" aria-label="${en ? `More for ${L}` : `${L} 其他内容`}"><p class="quiz-nav">${row}</p></nav>\n  ` + html.slice(at);
   }
   return html;
+}
+// The reader's own pages (我的; aileen, 2026-12-23: Phase 5.1): breadcrumb, title, the page's own action and one line about
+// it, in the same column and type as the study modules. The name comes from nav-config.js, so sidebar, breadcrumb and
+// title are one. `data-lvgo` = a link that follows the level picked (the sidebar's script fills it in).
+const mineRow = (id) => NAV.mine.find((r) => r.href === `${id}/`);
+const MINE_ACT = {
+  "my-grammar": { lvgo: "{l}-cards/", href: "n5-cards/", zh: "去背语法", en: "Memorize grammar" },
+  "my-notes": { href: "messages/", zh: "消息：别人的回复", en: "Messages: replies to you" },
+};
+function mineHead(id, lang, html) {
+  const r = mineRow(id);
+  if (!r) return html;
+  const en = lang.code === "en", x = MINE_ACT[id], w = NAV.mine.find((m) => m.k === "wrong");
+  const act = x ? `<a class="gh-q" data-nav="learn_link"${x.lvgo ? ` data-lvgo="${x.lvgo}"` : ""} href="${SITE_PATH}${lang.dir}${x.href}">${en ? x.en : x.zh} →</a>` : "";
+  let n = 0;
+  html = html.replace(/<header class="quiz-head"><h1>.*?<\/h1><p>(.*?)<\/p><p class="quiz-nav">.*?<\/p><\/header>/s, (m, lead) => { n++; return `<header class="quiz-head"><div class="gh"><h1 class="gh-t">${en ? r.en : r.zh}</h1>${act}</div>${lead ? `<p>${lead}</p>` : ""}</header>`; });
+  if (n !== 1) throw new Error(`mineHead: no header on ${id}`);
+  // /review/#wrong is the row 错题本: the breadcrumb says the same (the page is still 今日复习: its own page is Phase 5.2)
+  if (id === "review") html = html.replace(/<span class="breadcrumb-current">(.*?)<\/span>/, (m, t) => `<span class="breadcrumb-current" data-mv="review">${t}</span><span class="breadcrumb-current" data-mv="wrong" hidden>${en ? w.en : w.zh}</span>`);
+  return html.replace('<main id="content"', '<main id="content" class="gram mine"');
 }
 // /n5-words/ has two views: 背单词 (the day's card and the session) and 单词表 (?tab=list; a group's address #u12 too).
 // The tabs switch them in place, so a session under way stays as it is behind the list; the address, back / forward
@@ -2157,7 +2177,7 @@ function writeLangPage(id, lang, html) {
       ? html.replace(/<meta charset="[^"]*">/i, (m) => `${m}\n${meta}`)
       : html.replace(/<head>/i, `<head>\n${meta}`);
   }
-  html = speakDev(id, lang, moduleHead(id, lang, skillTabs(id, lang, crumbs(id, lang, html))));
+  html = speakDev(id, lang, mineHead(id, lang, moduleHead(id, lang, skillTabs(id, lang, crumbs(id, lang, html)))));
   // Links inside the site carry no host: a preview copy (pre.jpnotes.dev, localhost) must not send its reader to the live site.
   html = html.replace(new RegExp(`(<a\\b[^>]*?\\bhref=")${SITE.replace(/[.]/g, "\\.")}`, "g"), (m, pre) => pre + SITE_PATH);
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
@@ -3641,7 +3661,7 @@ async function main() {
           // comparison tables and reviews are not points; "比较表达" (comparatives) is
           if (!no || PRACTICE_HEADING.test(text) || /比较表(?!达)|比較表(?!現)|对比表|辨析|复习|总结|\svs\s|Review|Summary/i.test(text)) return m;
           // + the "add to my grammar cards" toggle (/my-grammar/, 'gs:lessonNN#K')
-          const btn = `<button type="button" class="gotit" data-g="${file.id}#${no}" aria-pressed="false"><span class="lang-zh">标记掌握</span><span class="lang-en">Mark as learned</span></button><button type="button" class="gotit gotit-add" data-ga="${file.id}#${no}" aria-pressed="false"><span class="lang-zh">语法卡</span><span class="lang-en">Grammar card</span></button>` +
+          const btn = `<button type="button" class="gotit" data-g="${file.id}#${no}" aria-pressed="false"><span class="lang-zh">标记掌握</span><span class="lang-en">Mark as learned</span></button><button type="button" class="gotit gotit-add" data-ga="${file.id}#${no}" aria-pressed="false"><span class="lang-zh">加入语法本</span><span class="lang-en">Add to My grammar</span></button>` +
             // share this grammar point: the link goes to its section (data-sec: the heading
             // just above; settings-modal.js reads its id when clicked)
             `<button type="button" class="gotit gotit-share" data-jp-share="point" data-sec="1" title="分享这个语法点 / Share this grammar point"><span class="lang-zh">↗ 分享</span><span class="lang-en">↗ Share</span></button>`;
@@ -4152,7 +4172,11 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   if (item && !item.hasAttribute('data-k')) item.classList.add('active');
   mark(document.body.getAttribute('data-qfrom') || hashFrom());
   document.addEventListener('jp-qfrom', function () { mark(document.body.getAttribute('data-qfrom') || ''); });
-  if (slug === 'review') window.addEventListener('hashchange', function () { mark(''); });
+  if (slug === 'review') {
+    var crumb = function () { var w = pageKey() === 'wrong'; document.querySelectorAll('.breadcrumb [data-mv]').forEach(function (s) { s.hidden = (s.getAttribute('data-mv') === 'wrong') !== w; }); };
+    document.addEventListener('DOMContentLoaded', crumb);   // the page comes after the sidebar
+    window.addEventListener('hashchange', function () { mark(''); crumb(); });
+  }
   // The kana chart is a row of every level: its page keeps the level the reader has picked.
   // Lesson pages (aileen, 2026-12-20): the sidebar is the site's navigation only — no list of the lessons
   // and no grammar points under 语法学习; that row is lit. The lesson's contents are site/lesson-toc.js.
@@ -4196,6 +4220,9 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   if (wideMq.addEventListener) wideMq.addEventListener('change', placeLv); else if (wideMq.addListener) wideMq.addListener(placeLv);
   document.addEventListener('click', function (e) { if (!lvs.hidden && !(e.target.closest && e.target.closest('.sb-lvl'))) openLv(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lvs.hidden) { openLv(false); lvb.focus(); } });
+  // Links on the page itself that lead to the picked level (a[data-lvgo]); a link of a given lesson or question has none.
+  function lvLinks(lv) { document.querySelectorAll('a[data-lvgo]').forEach(function (a) { a.setAttribute('href', (/^\\/zh(\\/|$)/.test(path) ? '/zh/' : '/') + a.getAttribute('data-lvgo').replace('{l}', lv.toLowerCase())); }); }
+  document.addEventListener('DOMContentLoaded', function () { lvLinks(window.jpLevel()); });
   function showLv(lv) {
     sidebar.querySelectorAll('.sb-panel').forEach(function (p) { p.classList.toggle('on', p.getAttribute('data-level') === lv); });
     sidebar.querySelectorAll('.sb-tabs button').forEach(function (b) {
@@ -4203,6 +4230,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
       if (on) lvb.querySelector('b').innerHTML = b.innerHTML.replace(/<\\/?b>/g, '');
     });
+    lvLinks(lv);
     if (mlvb) { mlvb.querySelector('b').textContent = lv; mlvs.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lv') === lv ? 'true' : 'false'); }); }
   }
   if (!LV.test(lastLv || '')) lastLv = null;
@@ -4217,6 +4245,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     return m || /^N[1-5]$/.test(slug) || /^lesson\\d+$/.test(slug) ? base + lv + '/' : '';
   }
   var curLevel = pageLv || pick || lastLv;
+  window.jpLevel = function () { return curLevel || 'N5'; };   // for links a page draws later (review.js)
   showLv(curLevel || 'N5');
   sidebar.addEventListener('click', function (e) {
     var b = e.target.closest('.sb-tabs button');
@@ -4241,7 +4270,10 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     if (window.gaEvent) window.gaEvent('sb_level', lvVia ? { lv: lv, from: pageLv || '', via: lvVia } : { lv: lv, from: pageLv || '' });
   });
   // A level picked on the page itself (the home page's 换一个级别) moves the sidebar too.
-  window.addEventListener('jp-lv', function () { var v = null; try { v = localStorage.getItem('jp_sb_lv'); } catch (x) {} if (LV.test(v || '') && v !== curLevel && !pageLv) { curLevel = v; showLv(v); } });
+  function sameLv() { var v = null; try { v = localStorage.getItem('jp_sb_lv'); } catch (x) {} if (LV.test(v || '') && v !== curLevel && !pageLv) { curLevel = v; showLv(v); return true; } }
+  window.addEventListener('jp-lv', sameLv);
+  // back on a page the browser kept: the level may have been changed on the page in between
+  window.addEventListener('pageshow', function (e) { if (e.persisted && sameLv()) try { window.dispatchEvent(new CustomEvent('jp-lv')); } catch (x) {} });
   // 学习工具: open on its own pages, else as this browser left it.
   var tb = sidebar.querySelector('.sb-tb'), tbox = document.getElementById('sb-tools');
   function openTools(on) { tbox.hidden = !on; tb.setAttribute('aria-expanded', on ? 'true' : 'false'); }
@@ -5498,11 +5530,12 @@ ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSe
       if (b.closest('.gp-acts')) b.textContent = on ? (zh ? '已掌握' : 'Got it') : (zh ? '标记掌握' : 'Mark as learned');
       var row = b.closest('tr'); if (row) row.classList.toggle('gotit-on', on);
     });
-    // "＋ 语法卡" (button.gotit-add[data-ga]): in /my-grammar/'s review list ('gs:…' > 0)
+    // 加入语法本 (button.gotit-add[data-ga]): in /my-grammar/'s review list ('gs:…' > 0)
     adds.forEach(function (b) {
       var on = (c['gs:' + b.getAttribute('data-ga')] || 0) > 0;
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      b.title = on ? (zh ? '已在我的语法卡（再点一下移出）' : 'In my grammar cards (tap again to remove)') : (zh ? '加入我的语法卡，之后在「我的语法卡」页背' : 'Add to my grammar cards, to study on the grammar cards page');
+      b.textContent = on ? (zh ? '已加入语法本' : 'In My grammar') : (zh ? '加入语法本' : 'Add to My grammar');
+      b.title = on ? (zh ? '再点一下，从语法本移除' : 'Tap again to remove it from My grammar') : (zh ? '加入语法本，之后在「语法本」里复习' : 'Add it to My grammar, to review it there');
     });
     summary();
   }
@@ -7904,17 +7937,11 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
       for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(f, "utf-8")))) if (v && !v.skip && !levels[k]) levels[k] = lv;
     }
     const levelsSrc = writeQuizData("word-levels.json", levels);
-    // The 复习 pages' tab bar: 错题 | 生词本 | 语法卡, the current one filled.
-    const wbSwitch = (cur, en) => `<nav class="wb-switch" aria-label="${en ? "Review" : "复习"}">${[["progress", `<svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21v-6M12 21V9M19 21V3"/></svg>`, en ? "Progress" : "进度"], ["review", "✍", en ? "Today" : "今日复习"], ["words", "📖", en ? "Word list" : "生词本"], ["my-grammar", "🗂", en ? "Grammar cards" : "语法卡"], ...(NOTES_SRC ? [["my-notes", "✎", en ? "Notes" : "笔记"]] : [])].map(([id, ico, l]) =>
-      id === cur ? `<b aria-current="page"><span aria-hidden="true">${ico}</span>${l}</b>` : `<a href="${SITE_PATH}${en ? "" : "zh/"}${id}/"><span aria-hidden="true">${ico}</span>${l}</a>`).join("")}</nav>`;
     const WB_JS = fs.readFileSync(path.join(__dirname, "site", "words.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "words.js"), WB_JS, "utf-8");
     const wbHash = require("crypto").createHash("md5").update(WB_JS).digest("hex").slice(0, 8);
     const wbCss = `<style>#wb-app,#mg-app{margin-top:1rem}
-.wb-switch{display:inline-flex;flex-wrap:wrap;max-width:100%;box-sizing:border-box;gap:4px;margin:1.2rem 0 .2rem;padding:4px;border:1px solid var(--border);border-radius:14px;background:var(--card-bg)}
-.wb-switch a,.wb-switch b{display:inline-flex;align-items:center;gap:.4rem;padding:.55rem 1.5rem;border-radius:10px;font-size:1.05rem;font-weight:600;text-decoration:none;color:var(--ui)}
-.wb-switch b{background:var(--ui);color:var(--ui-on)}.wb-switch a:hover{background:var(--ui-soft)}.wb-switch small{font-weight:400;opacity:.75;font-size:.8em}
-@media (max-width:1280px){.wb-switch a,.wb-switch b{padding:.55rem .8rem;font-size:.95rem;white-space:nowrap}}@media (max-width:600px){.wb-switch{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.wb-switch::-webkit-scrollbar{display:none}.wb-switch a,.wb-switch b{flex:1 1 auto;justify-content:center;padding:.55rem .3rem;font-size:.95rem;white-space:nowrap}.wb-switch span{display:none}}.wb-switch .ico{color:inherit;margin:0}.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
+.wb-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem}.wb-tabs button{font:inherit;font-size:.9rem;padding:.3rem .85rem;border-radius:var(--radius-pill,16px);border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer}.wb-tabs button small{color:var(--text-muted)}.wb-tabs button[aria-selected=true]{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-tabs button[aria-selected=true] small{color:inherit;opacity:.8}
 .wb-sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;padding:.7rem .9rem;border-radius:var(--radius);background:var(--chip-bg);margin:0 0 1rem}
 .wb-btn{font:inherit;font-size:.88rem;padding:.35rem .8rem;border-radius:8px;border:1px solid var(--border);background:var(--card-bg);color:var(--ui);cursor:pointer;white-space:nowrap}.wb-primary{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-big{font-size:1.05rem;padding:.6rem 1.6rem}
 .wb-list{list-style:none;padding:0;margin:0}.wb-list li{display:grid;grid-template-columns:minmax(6rem,auto) 1fr auto;gap:.3rem 1rem;align-items:center;padding:.65rem .2rem;border-bottom:1px solid var(--border)}
@@ -7924,16 +7951,16 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
 .wb-card{text-align:center;padding:2rem 1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.wb-card-w{font-size:2.4rem;font-weight:700;margin:.4rem 0 1rem}.wb-card-w rt{font-size:.45em;font-weight:400}.wb-card-m{font-size:1.1rem;margin:0 0 1.2rem}.wb-card-acts{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap}.wb-card kbd{font-size:.7rem;opacity:.6}
 @media (max-width:600px){.wb-list li{grid-template-columns:1fr auto}.wb-list.mg-list li{grid-template-columns:minmax(0,1fr)}.wb-acts{grid-column:1/-1}}</style>`;
     const meta = {
-      en: { title: "My Japanese Word List — Review Saved Words with Flashcards", desc: "Every Japanese word you saved on jpnotes.dev, from lessons, practice questions and audio pages, sorted by JLPT level, with spaced-repetition flashcards.", h1: "My word list", crumb: "Word list",
-        lead: "Every word you saved on the site. Review the ones due today with flashcards." },
-      zh: { title: "我的生词本 - 全站收藏的日语单词，按级别背", desc: "你在 jpnotes.dev 课文、练习题、语法听读页加入的所有日语单词，按 JLPT 级别分开，用间隔重复的单词卡背。", h1: "我的生词本", crumb: "生词本",
-        lead: "你在全站存的单词都在这里，每天背到期的就好。" },
+      en: { title: "Word List — Review the Japanese Words You Saved", desc: "Every Japanese word you saved on jpnotes.dev, from lessons, practice questions and audio pages, sorted by JLPT level, with spaced-repetition flashcards.", h1: mineRow("words").en, crumb: mineRow("words").en,
+        lead: "Every word you save while you study and practise is kept here." },
+      zh: { title: "生词本 - 全站收藏的日语单词，按级别背", desc: "你在 jpnotes.dev 课文、练习题、语法听读页加入的所有日语单词，按 JLPT 级别分开，用间隔重复的单词卡背。", h1: mineRow("words").zh, crumb: mineRow("words").zh,
+        lead: "你在学习和练习过程中收藏的单词都会保存在这里。" },
     };
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("words", lang), m = meta[lang.code];
       writeLangPage("words", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${wbSwitch("words", en)}<div id="wb-app" data-levels="${levelsSrc}"${WORDS_LIVE ? ' data-lvw="1"' : ""}><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
+        body: `${wbCss}<div id="wb-app" data-levels="${levelsSrc}"${WORDS_LIVE ? ' data-lvw="1"' : ""}><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
@@ -8160,17 +8187,16 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
 .mg-prog{display:grid;gap:.4rem;margin:0 0 .8rem}.mg-prog-r{display:grid;grid-template-columns:auto 1fr auto;gap:.6rem;align-items:center;font-size:.85rem}.mg-bar{height:8px;border-radius:4px;background:var(--chip-bg);overflow:hidden}.mg-bar span{display:block;height:100%;background:var(--ui)}
 .mg-plan .wb-sum{margin:0}</style>`;
     const mgMeta = {
-      en: { title: "My Japanese Grammar Cards — Review the Points You Miss", desc: "The grammar points you saved or keep missing in practice on jpnotes.dev, sorted by JLPT level, with flashcards; the ones you've learned in a list of their own.", h1: "My grammar cards", crumb: "Grammar cards",
-        lead: "Points you saved from lessons and the ones you miss in practice, as flashcards." },
-      zh: { title: "我的语法卡 - 收藏和做错的日语语法，按级别背", desc: "你在 jpnotes.dev 课文里加入的语法点、练习里常做错的语法点，按 JLPT 级别分开，用卡片背；标了已掌握的单独列出。", h1: "我的语法卡", crumb: "语法卡",
-        lead: "你从课文里存的语法点，加上练习里做错的，用卡片背。" },
+      en: { title: "My Grammar — Japanese Points You Saved or Missed", desc: "The grammar points you saved or keep missing in practice on jpnotes.dev, sorted by JLPT level, with flashcards; the ones you've learned in a list of their own.", h1: mineRow("my-grammar").en, crumb: mineRow("my-grammar").en,
+        lead: "The grammar points you saved, and the ones collected from questions you missed." },
+      zh: { title: "语法本 - 收藏和做错的日语语法，按级别背", desc: "你在 jpnotes.dev 课文里加入的语法点、练习里常做错的语法点，按 JLPT 级别分开，用卡片背；标了已掌握的单独列出。", h1: mineRow("my-grammar").zh, crumb: mineRow("my-grammar").zh,
+        lead: "收录你收藏的语法，以及从错题中整理的语法点。" },
     };
-    const switcher = wbSwitch;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("my-grammar", lang), m = mgMeta[lang.code];
       writeLangPage("my-grammar", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${mgCss}${switcher("my-grammar", en)}<p class="gh-sub gh-sub-go"><a id="mg-cards" data-nav="learn_link" href="${SITE_PATH}n5-cards/">${en ? "Memorize grammar" : "去背语法"} →</a></p><script>(function(){var a=document.getElementById('mg-cards');function f(){var l;try{l=localStorage.getItem('jp_sb_lv')}catch(e){}if(/^N[1-5]$/.test(l||''))a.href=a.href.replace(/n[1-5]-cards/,l.toLowerCase()+'-cards')}f();window.addEventListener('jp-lv',f)})();</script><div id="mg-app" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-qrefs="${qrefsSrc}"><p class="mg-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}my-grammar.js?v=${mgHash}" defer></script>`,
+        body: `${wbCss}${mgCss}<div id="mg-app" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-qrefs="${qrefsSrc}"><p class="mg-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}my-grammar.js?v=${mgHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
@@ -8183,16 +8209,16 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     // question file for what each note belongs to.
     if (NOTES_SRC) {
       const mnMeta = {
-        en: { title: "My Japanese Study Notes — Grammar Points and Practice Questions", desc: "The notes you wrote on jpnotes.dev under lesson grammar points and practice questions, private or shared, in one list you can search.", h1: "My notes", crumb: "Notes",
-          lead: "Every note you wrote under a lesson grammar point or a practice question, newest first. Private ones only you can see; public ones others can read once approved. Open one to go back to its grammar point or question." },
-        zh: { title: "我的笔记 - 课文语法点和练习题下写的笔记", desc: "你在 jpnotes.dev 课文语法点和练习题下面写的笔记，私有和公开的都在这里，可以搜索。", h1: "我的笔记", crumb: "笔记",
-          lead: "你在课文语法点、练习题下面写的所有笔记，新的在前。私有的只有你看得到，公开的审核后大家都能看到。点一条回到原来的语法点或那道题。" },
+        en: { title: "My Japanese Study Notes — Grammar Points and Practice Questions", desc: "The notes you wrote on jpnotes.dev under lesson grammar points and practice questions, private or shared, in one list you can search.", h1: mineRow("my-notes").en, crumb: mineRow("my-notes").en,
+          lead: "The notes you wrote in lessons and practice; open one to edit or delete it where you wrote it. Notes are visible only to you. What you posted publicly, on the discussion board for example, is listed here too." },
+        zh: { title: "学习笔记 - 课文语法点和练习题下写的笔记", desc: "你在 jpnotes.dev 课文语法点和练习题下面写的笔记，私有和公开的都在这里，可以搜索。", h1: mineRow("my-notes").zh, crumb: mineRow("my-notes").zh,
+          lead: "查看你在课程与练习中记录的笔记，点一条回到原处，可以修改或删除。笔记只有你自己看得到；你公开发表过的内容（比如讨论区的帖子）也列在这里。" },
       };
       for (const lang of PAGE_LANGS) {
         const en = lang.code === "en", v = langVariant("my-notes", lang), m = mnMeta[lang.code];
         writeLangPage("my-notes", lang, localizePage(renderQuiz(lang, {
           ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-          body: `${wbCss}${wbSwitch("my-notes", en)}<p class="wb-muted" style="margin:.4rem 0 0"><a href="${SITE_PATH}${en ? "" : "zh/"}messages/">${en ? "Messages: replies to your posts and comments →" : "消息：别人对你的帖子、评论的回复 →"}</a></p><div id="jp-my-notes" data-index="${SITE_PATH}quiz/grammar-index.json" data-quiz="${SITE_PATH}quiz/{lv}.{lang}.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div>`,
+          body: `${wbCss}<div id="jp-my-notes" data-index="${SITE_PATH}quiz/grammar-index.json" data-quiz="${SITE_PATH}quiz/{lv}.{lang}.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div>`,
           about: "",
           schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
         }, v, "", null), lang, localizedPageIds));
@@ -8271,7 +8297,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       if (dsN) console.log(`  Generated ${dsN} /discuss/ thread pages (${DISCUSS_THREADS.length} indexable)`);
     }
 
-    // /progress/: 我的进度 — every level and skill on one page (site/progress.js; asked for on 2026-12-17: progress
+    // /progress/: 学习进度 — every level and skill on one page (site/progress.js; asked for on 2026-12-17: progress
     // was split over the practice pages, the review pages and the account dialog).
     const PG_JS = fs.readFileSync(path.join(__dirname, "site", "progress.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "progress.js"), PG_JS, "utf-8");
@@ -8296,10 +8322,10 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       fs.writeFileSync(homeFile, homeOut, "utf-8");
     }
     const pgMeta = {
-      en: { title: "Your Progress — Every JLPT Level and Skill on One Page", desc: "What you have done on jpnotes.dev: questions answered and accuracy by level and skill, grammar points, mock tests, streak and reviews due.", h1: "Your progress", crumb: "Progress", lead: "" },
-      zh: { title: "我的进度 - 各级别、各项目学到哪了", desc: "在 jpnotes.dev 学到哪了：各级别词汇、语法、听力、阅读做了多少题、正确率多少，掌握了多少语法点，模拟题几分，今天该复习什么。", h1: "我的进度", crumb: "我的进度", lead: "" },
+      en: { title: "Progress — Every JLPT Level and Skill on One Page", desc: "What you have done on jpnotes.dev: questions answered and accuracy by level and skill, grammar points, mock tests, streak and reviews due.", h1: mineRow("progress").en, crumb: mineRow("progress").en, lead: "" },
+      zh: { title: "学习进度 - 各级别、各项目学到哪了", desc: "在 jpnotes.dev 学到哪了：各级别词汇、语法、听力、阅读做了多少题、正确率多少，掌握了多少语法点，模拟题几分，今天该复习什么。", h1: mineRow("progress").zh, crumb: mineRow("progress").zh, lead: "" },
     };
-    const pgCss = `<style>.quiz-head>p:empty{display:none}#pg-app{margin-top:1.2rem}.pg-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.4rem,1fr));gap:.6rem;margin:0 0 1.6rem}
+    const pgCss = `<style>.pg-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.4rem,1fr));gap:.6rem;margin:0 0 1.6rem}
 .pg-sum>*{display:block;padding:.7rem .9rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg);color:var(--text-muted);font-size:.84rem;line-height:1.45;text-decoration:none}
 .pg-sum b{display:block;font-size:1.7rem;line-height:1.25;color:var(--text-strong);font-variant-numeric:tabular-nums}.pg-sum a:hover{border-color:var(--ui)}.pg-sum a b{color:var(--ui)}
 .pg-lv{margin:0 0 1.6rem}.pg-lv h2{margin:0 0 .3rem;font-size:1.25rem}.pg-lv h2 small{font-size:.82rem;font-weight:400;color:var(--text-muted);margin-left:.4rem}
@@ -8318,7 +8344,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       const en = lang.code === "en", v = langVariant("progress", lang), m = pgMeta[lang.code];
       writeLangPage("progress", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler
-        body: `${wbCss}${pgCss}${wbSwitch("progress", en)}<div id="pg-app" data-src="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}progress.js?v=${pgHash}" defer></script>`,
+        body: `${wbCss}${pgCss}<div id="pg-app" data-src="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}progress.js?v=${pgHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
@@ -8331,17 +8357,17 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     fs.writeFileSync(path.join(__dirname, "dist", "review.js"), RV_JS, "utf-8");
     const rvHash = require("crypto").createHash("md5").update(RV_JS).digest("hex").slice(0, 8);
     const rvMeta = {
-      en: { title: "Review — Your JLPT Mistakes, Word List and Grammar Cards", desc: "Everything to review on jpnotes.dev in one place: the practice questions you missed, by level and due date, plus your word list and grammar cards.", h1: "Today's review", crumb: "Review",
-        lead: "Words, grammar cards and missed questions due today, in one run." },
-      zh: { title: "复习 - 错题、生词本、语法卡一页看完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法卡。", h1: "今日复习", crumb: "今日复习",
-        lead: "到期的生词、语法卡和错题，一次做完。" },
+      en: { title: "Today’s Review — Words, Grammar and Missed Questions Due", desc: "Everything to review on jpnotes.dev in one place: the practice questions you missed, by level and due date, plus your word list and grammar cards.", h1: mineRow("review").en, crumb: mineRow("review").en,
+        lead: "The words, grammar and missed questions that need review, picked for you from your study record." },
+      zh: { title: "今日复习 - 到期的单词、语法和错题一次做完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法本。", h1: mineRow("review").zh, crumb: mineRow("review").zh,
+        lead: "根据你的学习记录，系统会自动安排需要复习的单词、语法和错题。" },
     };
-    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}.rv-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;margin-left:.4rem;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}#wrong{scroll-margin-top:4.5rem}.rv-flash{animation:rvflash 1.4s ease-out}@keyframes rvflash{0%,35%{background:var(--ui-soft);box-shadow:0 0 0 .5rem var(--ui-soft)}100%{background:transparent;box-shadow:0 0 0 .5rem transparent}}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-h{font-size:1.15rem;margin:0 0 .4rem}.td-h small{font-weight:400;color:var(--text-muted)}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
+    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-list li{grid-template-columns:4rem 1fr auto}.rv-lv{font-size:.9rem;padding:.1rem .5rem}.rv-note{font-size:.85rem;margin-top:1rem}.rv-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;margin-left:.4rem;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}#wrong{scroll-margin-top:calc(var(--mbar-h,0px) + 1rem)}.rv-flash{animation:rvflash 1.4s ease-out}@keyframes rvflash{0%,35%{background:var(--ui-soft);box-shadow:0 0 0 .5rem var(--ui-soft)}100%{background:transparent;box-shadow:0 0 0 .5rem transparent}}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-h{font-size:1.15rem;margin:0 0 .4rem}.td-h small{font-weight:400;color:var(--text-muted)}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("review", lang), m = rvMeta[lang.code];
       writeLangPage("review", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}${mgCss}${rvCss}${wbSwitch("review", en)}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-audio="${AUDIO_BASE}/words/"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
+        body: `${wbCss}${mgCss}${rvCss}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-audio="${AUDIO_BASE}/words/"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
@@ -9434,6 +9460,7 @@ body.lang-en #sidebar .sb-m .sb-k { font-size: .78rem; padding: .3rem .14rem; }
 #sidebar .sb-panel { display: none; }
 #sidebar .sb-panel.on { display: block; }
 #sidebar .sb-k { display: block; padding: .3rem 1.2rem .3rem 2.75rem; font-size: .84rem; line-height: 1.4; color: var(--sidebar-text); text-decoration: none; }
+#sidebar .sb-k.sb-gap { margin-top: 10px; }
 #sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
 #sidebar .sb-k.on { font-weight: 600; color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar .sb-tag { margin-left: .5rem; padding: .1rem .4rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .64rem; font-style: normal; font-weight: 600; vertical-align: .08em; white-space: nowrap; }
@@ -9730,7 +9757,7 @@ a.le-next { display: block; max-width: none; text-align: left; margin: 0; paddin
 .lesson .speak-btn.playing, .lesson .speak-btn:active, .lesson .ai-ex-btn:active { background: var(--ui-soft); color: var(--ui); border-color: var(--ui); }
 .gotit { font: inherit; font-size: .8rem; line-height: 1.4; padding: .1rem .6rem .1rem .45rem; margin-right: .5rem; border-radius: 12px; border: 1px solid var(--border, #ccc); background: transparent; color: var(--ui); cursor: pointer; white-space: nowrap; vertical-align: baseline; }
 .gotit::before { content: "○ "; }
-.gotit-add::before { content: "＋ "; }
+.gotit-add::before { content: none; }
 .gotit-share::before { content: none; }
 .gotit-add[aria-pressed="true"]::before { content: "✓ "; }
 .gotit[aria-pressed="true"] { background: var(--ui); color: var(--ui-on); border-color: var(--ui); }
@@ -9917,12 +9944,14 @@ a.gx-f:hover { color: var(--ui); text-decoration: underline; }
 .overview-table a:hover { text-decoration: underline; }
 #content.gram .lesson-meta { margin-top: .3rem; }
 #content.gram .quiz-head { margin-bottom: 1rem; }
+#content.mine .gh { margin-bottom: .2rem; }
+#content.mine .quiz-head { margin-bottom: 1.4rem; }
+#content.mine :is(#wb-app, #mg-app, #rv-app, #pg-app, #jp-my-notes), #content.mine .mg-plan { margin-top: 0; }
 #content.gram .quiz-head > p, #content.gram .seo-lead p { margin: 0; font-size: .92rem; color: var(--text-muted); }
 .quiz-head .gh-back { margin-top: .5rem; font-size: .92rem; }
 .gh-back a, .gh-sub a { color: var(--ui); text-decoration: none; }
 .gh-sub { margin: -.6rem 0 1.1rem; font-size: .92rem; line-height: 1.6; }
 .gh-sub a:hover { text-decoration: underline; }
-.wb-switch + .gh-sub { margin-top: .9rem; }
 /* 历年考点 (pastPage(), site/past-grammar.js): the checklist's search, chips and progress; rows that open */
 .px-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 0 0 .35rem; }
 #content.gram .px-top h1 { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--heading, var(--text)); }

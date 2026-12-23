@@ -53,7 +53,7 @@
     for (k in S.review) if (S.review[k]) at(S.review[k].due * 1000);
     for (k in S.cards) if (S.cards[k]) at(S.cards[k].due);
     if (!next) return '<div class="wb-empty"><p>' + t('这里还没有要复习的。', 'Nothing to review yet.') + '</p><p class="wb-muted">' +
-      t('练习里做错的题、存进生词本的词、课文里加的语法卡，到了该复习的日子都会出现在这里，一次做完。', 'Questions you miss, words you save and grammar cards you add all show up here on the day they are due, in one run.') +
+      t('练习里做错的题、存进生词本的词、加入语法本的语法点，到了该复习的日子都会出现在这里，一次做完。', 'Questions you miss, words you save and points you add to My grammar all show up here on the day they are due, in one run.') +
       ' <a href="' + base + 'practice/">' + t('去做题 →', 'Start practising →') + '</a></p></div>';
     var days = Math.max(0, Math.round((new Date(new Date(next).toDateString()) - new Date(new Date().toDateString())) / DAY));
     return h.replace(t('今天到期的', 'Due today'), t('今天没有到期的', 'Nothing due today')) + '<p class="wb-muted">' +
@@ -79,7 +79,7 @@
     // Nothing missed yet: the heading stays, so the sidebar's 错题本 has somewhere to land.
     if (!all) return '<h2 class="td-h" id="wrong">' + t('错题本', 'Missed questions') + '</h2><p class="wb-muted rv-note">' +
       t('还没有错题。做练习时答错的题会自动收进这里，到期再做一遍。', 'Nothing here yet. Questions you miss in practice are collected here and come back when they are due.') +
-      ' <a href="' + base + ((localStorage.getItem('jp_sb_lv') || 'N5').toLowerCase()) + '-practice/">' + t('去做练习 →', 'Go to practice →') + '</a></p>';
+      ' <a data-lvgo="{l}-practice/" href="' + base + (window.jpLevel ? window.jpLevel() : 'N5').toLowerCase() + '-practice/">' + t('去做练习 →', 'Go to practice →') + '</a></p>';
     var h = '<h2 class="td-h" id="wrong">' + t('错题本', 'Missed questions') + ' <small>' + t(all + ' 道', all) + '</small></h2><ul class="wb-list rv-list">';
     LV.forEach(function (l) {
       var b = by[l]; if (!b.n) return;
@@ -238,7 +238,10 @@
   // The sidebar's 错题本 (/review/#wrong): go to the list and flash its heading — on a short page
   // nothing scrolls, and the click would look dead (the owner, 2026-12-18).
   function toWrong(smooth) {
-    var w = location.hash === '#wrong' && !RUN && document.getElementById('wrong'); if (!w) return;
+    if (location.hash !== '#wrong') return;
+    // asked for during a round: the round is put down (it can be carried on with), or the click would show nothing
+    if (RUN) { ev('today_stop', { i: RUN.i, n: RUN.list.length }); render(); }
+    var w = document.getElementById('wrong'); if (!w) return;
     w.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'start' });
     w.classList.remove('rv-flash'); void w.offsetWidth; w.classList.add('rv-flash');
   }

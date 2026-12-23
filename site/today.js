@@ -1,6 +1,6 @@
 /* What is due today, shared by /review/ (review.js) and the home page (home-dash.js); build.js puts
  * this file in front of each. window.jpToday.
- * Words due (生词本), grammar cards due (started, or added with ＋ 语法卡) and missed questions due.
+ * Words due (生词本), grammar cards due (started, or added with 加入语法本) and missed questions due.
  * The day's share is fixed when it starts (localStorage jp_today, this browser only: { d: date,
  * at: ms, w: [word], g: [[card id, level]], q: { N5: [question id] }, fin }), at most CAP of each,
  * the longest overdue first; what is left of it is read from the progress itself (graded / answered

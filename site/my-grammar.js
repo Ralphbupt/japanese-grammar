@@ -1,6 +1,6 @@
 /* /my-grammar/ — the reader's own grammar cards, every level in one place.
  * Which points (by lesson point "lessonNN#K", the cards' `ref`):
- *   to review = added on a lesson page ("＋ 语法卡", jp_grammar_checks 'gs:…' > 0)
+ *   to review = added on a lesson page (加入语法本, jp_grammar_checks 'gs:…' > 0)
  *               or the latest practice answer on one of its questions was wrong /
  *               a guess (quiz/qrefs.json: question id → point), unless removed
  *               here ('gs:…' < 0) after that miss;
@@ -134,8 +134,8 @@
       return '<button type="button" role="tab" data-lv="' + l + '" aria-selected="' + (l === filt) + '">' + (l === 'all' ? t('全部', 'All') : l) + ' <small>' + counts[l] + '</small></button>';
     }).join('') + '</div>';
     if (!ws.length) {
-      h += '<div class="wb-empty"><p>' + t('这里还没有语法卡。', 'No grammar cards here yet.') + '</p><p class="mg-muted">' +
-        t('课文里每个语法点下面有「＋ 语法卡」，点一下就会出现在这里；练习题里做错的语法点也会自动出现。打了「已掌握」的放在「已掌握」里。', 'Each grammar point in the lessons has “＋ Grammar card”; tap it and the point shows up here. Points you miss in practice appear on their own, and the ones you ticked “Got it” are under “Learned”.') + '</p></div>';
+      h += '<div class="wb-empty"><p>' + t('语法本还是空的。', 'Nothing in My grammar yet.') + '</p><p class="mg-muted">' +
+        t('课文里每个语法点下面有「加入语法本」，点一下就会出现在这里；练习题里做错的语法点也会自动出现。打了「已掌握」的放在「已掌握」里。', 'Each grammar point in the lessons has “Add to My grammar”; tap it and the point shows up here. Points you miss in practice appear on their own, and the ones you ticked “Got it” are under “Learned”.') + '</p></div>';
       app.innerHTML = h; return;
     }
     h += '<div class="wb-sum"><span>' + t('要复习 <b>' + T.length + '</b> · 今天要背 <b>' + d + '</b> · 已掌握 ' + M.length, 'To review <b>' + T.length + '</b> · due today <b>' + d + '</b> · learned ' + M.length) + '</span>' +
@@ -165,7 +165,7 @@
     return '<li><div class="wb-w mg-term" lang="ja">' + esc(bi(c.term)) + '</div><div class="wb-m">' + esc(bi(c.desc)) +
       '<div class="wb-meta"><span class="wb-lv">' + it.lv + '</span>' + (it.st === 'todo' ? why.map(esc).join(' · ') + (why.length ? ' · ' : '') + t('下次复习：', 'next review: ') + whenDue(it.x) : '') +
       ' · <a href="/' + (EN ? '' : 'zh/') + c.lesson + '/">' + t('讲解', 'Lesson') + ' →</a></div></div><span class="wb-acts">' +
-      (it.st === 'todo' ? '<button type="button" class="wb-btn" data-act="got" data-r="' + r + '">' + t('✓ 已掌握', '✓ Got it') + '</button><button type="button" class="wb-btn" data-act="drop" data-r="' + r + '">' + t('移出', 'Remove') + '</button>'
+      (it.st === 'todo' ? '<button type="button" class="wb-btn" data-act="got" data-r="' + r + '">' + t('✓ 已掌握', '✓ Got it') + '</button><button type="button" class="wb-btn" data-act="drop" title="' + t('从语法本移除', 'Remove from My grammar') + '" data-r="' + r + '">' + t('移出', 'Remove') + '</button>'
         : '<button type="button" class="wb-btn" data-act="back" data-r="' + r + '">' + t('放回复习', 'Review again') + '</button>') + '</span></li>';
   }
 
@@ -223,7 +223,7 @@
     return c.lesson ? '<p class="mg-refs">' + a(c.lesson + '/', t('看课文', 'Open the lesson')) + ' · ' + a(lv.toLowerCase() + '-practice/#lesson=' + c.lesson, t('练这一课的题', 'Practice this lesson')) + '</p>' : '';
   }
   function card() {
-    var h = '<div class="wb-top"><button type="button" class="wb-link" data-act="list">‹ ' + t('我的语法卡', 'My grammar cards') + '</button><span>' + t('背卡片', 'Study') + (MS.i < MS.list.length ? ' · ' + (MS.i + 1) + ' / ' + MS.list.length : '') + '</span></div>';
+    var h = '<div class="wb-top"><button type="button" class="wb-link" data-act="list">‹ ' + t('语法本', 'My grammar') + '</button><span>' + t('背卡片', 'Study') + (MS.i < MS.list.length ? ' · ' + (MS.i + 1) + ' / ' + MS.list.length : '') + '</span></div>';
     if (MS.i >= MS.list.length) {
       h += '<div class="wb-card"><p class="wb-card-w">' + t('这一轮背完了', 'Round done') + '</p><p class="mg-muted">' + t('背了 ' + MS.n + ' 张', MS.n + ' cards studied') + '</p><p><button type="button" class="wb-btn wb-primary" data-act="list">' + t('回列表', 'Back to the list') + '</button></p></div>';
       app.innerHTML = h; return;
