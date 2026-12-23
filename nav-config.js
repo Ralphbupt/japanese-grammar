@@ -39,17 +39,18 @@ module.exports = {
   ],
   // 语法学习 (aileen, 2026-12-22: Phase 2): the pages of the row `grammar`, switched with the tabs of their shared
   // header (moduleHead() in build.js). Only what there is to learn from: the questions are 专项练习's, one link away.
+  // 高频考点 is a tab beside 历年考点 and the audio belongs to 课程学习 since Phase 4.6.5 (2026-12-23).
   grammarTabs: [
     { href: "{L}/", zh: "课程学习", en: "Lessons" },
     { href: "{L}_grammar_list/", zh: "语法清单", en: "Checklist" },
     { href: "{l}-cards/", zh: "背语法", en: "Memorize" },
-    { href: "{l}-grammar-audio/", zh: "例句听读", en: "Listen & repeat" },
+    { href: "jlpt-{l}-key-grammar/", zh: "高频考点", en: "Key points" },
     { href: "jlpt-{l}-past-exam-grammar/", zh: "历年考点", en: "Past-test points" },
   ],
   // Pages one step below a tab (aileen, 2026-12-22: Phase 4): the same header with that tab current, their name after it
-  // in the breadcrumb, and a way back to it. The tab's own page links to them itself (pastPage() in build.js).
+  // in the breadcrumb, and a way back to it. The tab's own page links to them itself (.gh-listen beside 课程目录).
   grammarSub: [
-    { href: "jlpt-{l}-key-grammar/", under: "jlpt-{l}-past-exam-grammar/", zh: "高频考点", en: "Key points", backZh: "返回历年考点", backEn: "Back to past-test points" },
+    { href: "{l}-grammar-audio/", under: "{L}/", zh: "例句听读", en: "Listen & repeat", backZh: "返回课程目录", backEn: "Back to the lessons" },
   ],
   // 单词学习 (aileen, 2026-12-22: Phase 3.1): the pages of the row `word`, under the same header (moduleHead()). The first
   // two are one page, /{l}-words/, in two views (?tab=list, WORD_VIEW_JS): `v` = the view. `levels` = who has the page.

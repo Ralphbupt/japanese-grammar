@@ -121,7 +121,7 @@ function moduleHead(id, lang, html) {
   const sub = subs.find((x) => x.id === id);
   const mine = tabs.filter((t) => t.id === (sub ? sub.up.slice(0, -1) : id)), views = mine.length > 1, cur = mine[0], first = cur === tabs[0] && !views && !sub;
   const end = M.flat && !sub ? `<span class="breadcrumb-current">${mod}</span>` : "";
-  const last = sub ? `<a href="${base}${sub.up}">${en ? cur.en : cur.zh}</a><span class="sep">/</span><span class="breadcrumb-current">${en ? sub.en : sub.zh}</span>` : mine.map((t) => `<span class="breadcrumb-current"${views ? ` data-wv="${t.v}"` : ""}>${en ? t.en : t.zh}</span>`).join("");
+  const last = sub ? `${cur === tabs[0] ? "" : `<a href="${base}${sub.up}">${en ? cur.en : cur.zh}</a><span class="sep">/</span>`}<span class="breadcrumb-current">${en ? sub.en : sub.zh}</span>` : mine.map((t) => `<span class="breadcrumb-current"${views ? ` data-wv="${t.v}"` : ""}>${en ? t.en : t.zh}</span>`).join("");
   const head = `<nav class="breadcrumb" aria-label="breadcrumb">
     ${HOME_CRUMB(en)}<span class="sep">/</span><span>${en ? "Learn" : "系统学习"}</span><span class="sep">/</span>${end || `${first && M.home ? `<span>${mod}</span>` : `<a href="${home}">${mod}</a>`}<span class="sep">/</span>${last}`}
   </nav>
@@ -137,7 +137,7 @@ function moduleHead(id, lang, html) {
   let row = "";
   html = html.replace(/\s*<p class="(?:quiz-nav|ov-quiz)">(.*?)<\/p>/s, (m, x) => { row = x; return ""; });
   if (row && !/^n\d-cards$/.test(id)) {   // 背语法 is two parts and nothing under them
-    row = tabs.concat({ url: `${qid}/` }).reduce((r, t) => r.replace(new RegExp(`<a [^>]*href="${base}${t.url.replace("?", "\\?")}"[^>]*>.*?</a>\\s*`, "s"), ""), row);
+    row = tabs.concat(subs.map((x) => ({ url: `${x.id}/` })), { url: `${qid}/` }).reduce((r, t) => r.replace(new RegExp(`<a [^>]*href="${base}${t.url.replace("?", "\\?")}"[^>]*>.*?</a>\\s*`, "s"), ""), row);
     const m = html.indexOf("<main"), at = Math.min(...['<div class="jp-nt', '<p class="q-by"', '<div id="quiz-feedback"', '<footer class="site-footer"'].map((x) => html.indexOf(x, m)).filter((x) => x > 0));
     html = html.slice(0, at) + `<nav class="gh-more" aria-label="${en ? `More for ${L}` : `${L} 其他内容`}"><p class="quiz-nav">${row}</p></nav>\n  ` + html.slice(at);
   }
@@ -1145,12 +1145,12 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
   function kindOf(p) {
     var m;
     return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|words|grammar|kanji|mock-test|cards|grammar-audio|news-audio|news)\\/$/)) ? m[1]
-      : /\\/jlpt-n[1-5]-past-exam-grammar\\/$/.test(p) ? 'past-exam-grammar' : /^\\/(zh\\/)?(words|my-grammar|my-notes|discuss|review|progress)\\/$/.test(p) ? p.replace(/^\\/(zh\\/)?|\\/$/g, '')
+      : (m = p.match(/\\/jlpt-n[1-5]-((?:past-exam|key)-grammar)\\/$/)) ? m[1] : /^\\/(zh\\/)?(words|my-grammar|my-notes|discuss|review|progress)\\/$/.test(p) ? p.replace(/^\\/(zh\\/)?|\\/$/g, '')
       : /\\/N[1-5]\\/$/.test(p) ? 'overview' : /_grammar_list\\/$/.test(p) ? 'checklist' : /^\\/(zh\\/)?(practice|listening|reading|vocabulary|mock-test|guides|grammar-audio)\\/$/.test(p) ? 'hub'
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';
   }
   document.addEventListener('click', function(e) {
-    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .gh a[href], .gh-back a[href], .gh-sub a[href], .px-key, .gh-dir a[href]');
+    var a = e.target.closest && e.target.closest('#sidebar a[href], #m-bar a[href], .quiz-nav a[href], .sk-tabs a[href], .gh a[href], .gh-back a[href], .gh-sub a[href], .gh-dir a[href]');
     if (!a) return;
     var el = a.closest('.quiz-nav') ? 'head' : a.getAttribute('data-nav') || (a.classList.contains('nav-item') ? 'item' : 'link');
     window.gaEvent('nav_click', { to: kindOf(a.pathname || ''), el: el, from: kindOf(location.pathname) });
@@ -4985,7 +4985,7 @@ ${meta}</div>`;
     let h = 0; const srcHtml = src.replace(/<h3([^>]*)>/g, (m, x) => `<h3${x}><span class="px-i">${++h}.</span> `); if (h !== 5) die(`${h} parts under the source notes`);
     const relHtml = html.slice(rel).replace(/<h2[\s\S]*?<\/h2>/, "").replace(/<div class="related-grammar">[\s\S]*$/, "");
     const cols = (zh, en) => `<div class="px-cols" aria-hidden="true"><span>${T2(zh, en)}</span><span>${T2("含义", "Meaning")}</span><span>${T2("考频", "Tested")}</span><span>${T2("掌握", "Learned")}</span></div>`;
-    return `<div id="px" data-lv="${lv}"><div class="px-top"><h1><span class="gx-vh">JLPT ${lv} </span>${T2("历年考点", "Past-test points")}</h1><a class="px-key" data-nav="tab" href="${SITE_PATH}jlpt-${l}-key-grammar/">${T2("高频考点", "Key points")} →</a></div>
+    return `<div id="px" data-lv="${lv}"><div class="px-top"><h1><span class="gx-vh">JLPT ${lv} </span>${T2("历年考点", "Past-test points")}</h1></div>
 <div class="px-lead">${T2(leadZh, leadEn)} <button type="button" class="px-ib" aria-expanded="false" aria-controls="px-info"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span class="gx-vh">${T2("统计口径和收录范围", "How this was counted")}</span></button></div>
 <p id="px-info" hidden>${T2(`只统计本站收录的 ${sits.length} 场，不是全部历史考试。同一个语法在同一场里考了几次，也只算 1 场。`, `Only the ${sits.length} sittings we have are counted, not every test ever held. A pattern asked several times in one sitting counts once.`)} <a href="#source">${T2("收录场次和统计方法", "Sittings and method")}</a></p>
 <div class="px-pg"><div class="checklist-progress gx-prog"><span class="progress-label">${T2("已掌握", "Learned")}</span><span class="progress-text" data-short>0 / ${main.length}</span><div class="progress-bar"><div class="progress-fill"></div></div></div>${hi ? `<p class="px-hi">${T2(`考过 3 场及以上的 ${hi} 个考点中，已掌握 <span class="px-hd">0</span> 个。`, `Of the ${hi} tested three times or more, you’ve learned <span class="px-hd">0</span>.`)}</p>` : ""}</div>
@@ -5734,7 +5734,7 @@ ${sidebarMarkupHtml}
   </nav>
   <script>if(/^#(by-function|grammar-index)$/.test(location.hash))location.replace(location.pathname.replace(/[^\\/]+\\/$/,'${level}_grammar_list/')+location.search+location.hash)</script>${quizPages(level).length ? `
   <p class="ov-quiz">${quizPages(level).map((q) => `<a href="${q.href}"><span class="lang-zh">${quizLinkText(q, level, false)}</span><span class="lang-en">${quizLinkText(q, level, true)}</span></a>`).join("")}${fs.existsSync(path.join(__dirname, "questions", "kanji", `${level.toLowerCase()}.json`)) ? `<a href="${SITE_PATH}${level.toLowerCase()}-kanji/"><span class="lang-zh">漢 JLPT ${level} 汉字表</span><span class="lang-en">漢 JLPT ${level} kanji list</span></a>` : ""}</p>` : ""}
-  <div class="gh-dir"><div class="gh-dir-t"><h2><span class="lang-zh">课程目录</span><span class="lang-en">Lessons</span></h2><p><span class="lang-zh">${lessons.length} 课${ovGroups ? ` · ${ovGroups.length} 个阶段` : ""}</span><span class="lang-en">${lessons.length} lessons${ovGroups ? ` · ${ovGroups.length} stages` : ""}</span></p></div>${goOnHtml(level, lessons.map((l) => l.id))}</div>
+  <div class="gh-dir"><div class="gh-dir-t"><h2><span class="lang-zh">课程目录</span><span class="lang-en">Lessons</span></h2><p><span class="lang-zh">${lessons.length} 课${ovGroups ? ` · ${ovGroups.length} 个阶段` : ""}</span><span class="lang-en">${lessons.length} lessons${ovGroups ? ` · ${ovGroups.length} stages` : ""}</span></p></div>${listenPages(level).ga ? `<a class="gh-listen" data-nav="listen" data-listen="ga" data-where="catalog" href="${SITE_PATH}${level.toLowerCase()}-grammar-audio/">${LE_IC.audio}<span class="lang-zh">例句听读</span><span class="lang-en">Listen &amp; repeat</span></a>` : ""}${goOnHtml(level, lessons.map((l) => l.id))}</div>
   ${cardsHtml}
   <p class="overview-intro" style="margin-top:2.5rem"><span class="lang-zh">${LEVEL_INTRO[level]}</span><span class="lang-en">${LEVEL_INTRO_EN[level]}</span></p>
   ${pageTalk(level)}
@@ -6402,7 +6402,7 @@ ${AI_SCRIPT}
 .ga-ln:hover{background:var(--ui-soft)}.ga-ln.ga-cur{background:var(--chip-bg,#fff3c4);box-shadow:inset 3px 0 0 var(--ui)}
 .ga-g{font-size:1.35rem;font-weight:700}.ga-ls{margin-left:auto;font-size:.8rem;white-space:nowrap}
 .ga-groups{align-items:center}.ga-groups .ga-gl{font-size:.85rem;color:var(--text-muted)}.ga-groups button.on{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.ga-groups .ga-gplay{font-weight:600}
-.ga-only #ga h2.ga-lh,.ga-only #ga-ctl .ga-toc,.ga-only #ga-ctl .ga-groups,.ga-only .quiz-head .quiz-nav,.ga-only [data-ga-mode=lesson]{display:none}
+.ga-only #ga h2.ga-lh,.ga-only #ga-ctl .ga-toc,.ga-only #ga-ctl .ga-groups,.ga-only .quiz-head .quiz-nav,.ga-only .gh-sub,.ga-only [data-ga-mode=lesson]{display:none}
 .ga-one{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1.2rem;margin:.7rem 0;font-size:.95rem}.ga-one a{color:var(--link);text-decoration:none;padding:.3rem 0}.ga-one a:hover{text-decoration:underline}
 #ga.ga-grouped h2.ga-lh,#ga-ctl.ga-grouped .ga-toc{display:none}#ga .ga-it[hidden]{display:none}
 .ga-exam{font-size:.72rem;border-radius:10px;padding:.05rem .5rem;background:var(--accent);color:#fff;white-space:nowrap;text-decoration:none;max-width:100%}@media (max-width:480px){.ga-exam{white-space:normal}}.ga-exam:hover{color:#fff;opacity:.88}.ga-exam-y{font-size:.72rem;color:var(--text-muted)}
@@ -9827,6 +9827,9 @@ html:has(#content.gram) { scrollbar-gutter: stable; }
 .gh-dir-t { flex: 1 1 7rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .8rem; min-width: 0; }
 #content .gh-dir h2 { margin: 0; padding: 0; border: 0; background: none; font-size: 1.15rem; line-height: 1.5; }
 #content .gh-dir p { margin: 0; font-size: .88rem; color: var(--text-muted); }
+.gh-listen { flex: none; display: inline-flex; align-items: center; gap: .4rem; padding: .35rem 0; color: var(--ui); font-size: .92rem; line-height: 1.5; text-decoration: none; white-space: nowrap; }
+.gh-listen .le-ic { flex: none; width: 1.1em; height: 1.1em; }
+.gh-listen:hover { text-decoration: underline; }
 .gh-go { flex: none; padding: .35rem .95rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .92rem; font-weight: 600; line-height: 1.5; text-decoration: none; white-space: nowrap; }
 .gh-go:hover { background: var(--ui-soft); }
 .gh-go[hidden] { display: none; }
@@ -9922,8 +9925,6 @@ a.gx-f:hover { color: var(--ui); text-decoration: underline; }
 /* 历年考点 (pastPage(), site/past-grammar.js): the checklist's search, chips and progress; rows that open */
 .px-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 0 0 .35rem; }
 #content.gram .px-top h1 { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--heading, var(--text)); }
-.px-key { flex: none; color: var(--ui); font-size: .92rem; text-decoration: none; }
-.px-key:hover { text-decoration: underline; }
 .px-lead { font-size: .92rem; line-height: 1.7; color: var(--text-muted); }
 .px-ib { display: inline-flex; align-items: center; justify-content: center; vertical-align: -.28em; width: 1.6rem; height: 1.6rem; margin: -.2rem 0; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--text-muted); cursor: pointer; }
 .px-ib:hover, .px-ib[aria-expanded="true"] { color: var(--ui); }
@@ -9997,7 +9998,7 @@ a.gx-f:hover { color: var(--ui); text-decoration: underline; }
   .px-d dd { margin-bottom: .5rem; }
   .px-go a { display: inline-block; padding: .3rem 0; }
 }
-@media print { .px-found, .px-ib, .px-key { display: none !important; } }
+@media print { .px-found, .px-ib { display: none !important; } }
 .gh-more { margin: 2.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--border); }
 .gh-more .quiz-nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin: 0; font-size: .85rem; line-height: 1.8; }
 .gh-more .quiz-nav a { color: var(--text-muted); text-decoration: none; }
@@ -10014,6 +10015,9 @@ a.gx-f:hover { color: var(--ui); text-decoration: underline; }
 }
 /* five tabs of a level's grammar on a phone: all of them in sight in Chinese (the names are longer in English: that row scrolls) */
 @media (max-width: 480px) {
+  .gh-dir { column-gap: .5rem; }
+  #content .gh-dir p { font-size: .8rem; }
+  .gh-listen { padding: .45rem 0; font-size: .86rem; }
   html[lang^="zh"] .sk-tabs.gh-tabs[data-fade] { gap: .3rem; justify-content: space-between; }
   html[lang^="zh"] .sk-tabs.gh-tabs[data-fade] a { padding: .7rem 0; font-size: .79rem; }
 }
