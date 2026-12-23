@@ -2638,6 +2638,7 @@ html.kq-lock,html.kq-lock body{overflow:hidden}
 .kq-end .kq-acts button{margin-top:0!important}
 .kq-acts .kq-go,.kq-confirm .kq-go{background:var(--ui);color:var(--ui-on);border:0;font-weight:600;min-height:2.7rem}
 .kq-end .kq-acts button:not(.kq-go){min-height:2.7rem}
+.kq-end .kq-acts .kq-share{display:flex;align-items:center;justify-content:center;gap:.4rem;border:0!important;color:var(--ui)}
 .kq-end .kq-missed .kc{background:var(--surface-2,var(--card-bg));border:0;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;font:inherit;color:var(--text-strong)}
 `;
 
@@ -7503,7 +7504,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 .wl-opts{list-style:none;margin:1rem auto .4rem;padding:0;max-width:30rem;width:100%;text-align:left}.wl-opts li{margin:.45rem 0}.wl-opts button{display:flex;align-items:baseline;gap:.7rem;width:100%;font:inherit;font-size:1rem;line-height:1.45;text-align:left;padding:.7rem .9rem;border:1px solid var(--border,#ccc);border-radius:10px;background:transparent;color:inherit;cursor:pointer}.wl-opts button:hover{border-color:var(--ui);background:var(--ui-soft)}.wl-opts kbd{flex:none;font:inherit;font-size:.8rem;font-weight:600;color:var(--ui);min-width:1.1rem}
 .wl-v{font-weight:600}.wl-vok{color:#1a7f4b}.wl-vno{color:#c0263e}html.theme-dark .wl-vok{color:#4cc98a}html.theme-dark .wl-vno{color:#ff6b81}@media(prefers-color-scheme:dark){:root:not(.theme-light) .wl-vok{color:#4cc98a}:root:not(.theme-light) .wl-vno{color:#ff6b81}}
 .wl-qx{font-size:.85rem;color:var(--text-muted)}.wl-ca .wl-big{max-width:16rem}
-.wl-sum{font-size:1.05rem}.wl-ea{display:flex;gap:.6rem;justify-content:center;margin-top:1rem!important}
+.wl-sum{font-size:1.05rem}.wl-ea{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem!important}.wl-btn.wl-share{display:flex;align-items:center;justify-content:center;gap:.35rem;flex:1 0 100%;border:0}
 @media(max-width:600px){.wl-ws li,.wl-pre button{grid-template-columns:auto 1fr auto}.wl-ws li>span,.wl-pre span{grid-column:1/-1;grid-row:2}.wl-cw{font-size:2rem}.wl-us{grid-template-columns:repeat(auto-fill,minmax(7.2rem,1fr))}.wl-rh .wl-steps li:not(.on){display:none}.wl-c{padding:1.2rem .8rem}}</style>`;
       // details of every word, in study order: the definition and the example with furigana
       // clips of the word and of its example, where they exist (tools/word-audio.py → R2 words/)

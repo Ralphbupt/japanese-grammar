@@ -857,8 +857,9 @@
 // counts while the page is on screen and the reader did something in the last minute, or
 // while sound is playing (listening with the screen off). Pages that are not study — the
 // home page, settings, the forum — count nothing. 400 days are kept. window.jpTime: period(p) for
-// the progress page and the home card, share(p) = 分享打卡 (a picture drawn in the browser).
-// GA checkin_share {p, how: open | send | save | text, from}.
+// the progress page and the home card, share(p) = 分享打卡 (a picture drawn in the browser),
+// result(o) = the same for what was just finished: a round of words (word-list.js), the kana quiz (kana.js).
+// GA checkin_share {p, how: open | send | save | text, from}, result_share {k: words | kana, how, n}.
 (function () {
   var KEY = 'jp_time', TICK = 5, IDLE = 60, KEEP = 400;
   var CATS = [['lesson', '语法课', 'Lessons'], ['quiz', '做题', 'Practice'], ['mock', '模拟考试', 'Mock tests'], ['words', '单词', 'Words'], ['review', '复习', 'Review'],
@@ -921,20 +922,30 @@
   function fmt(s, en) { if (s < 30) return en ? '0 min' : '0 分钟'; var m = Math.max(1, Math.round(s / 60)), h = Math.floor(m / 60); m -= h * 60; return h ? (en ? h + ' h' + (m ? ' ' + m + ' min' : '') : h + ' 小时' + (m ? ' ' + m + ' 分' : '')) : (en ? m + ' min' : m + ' 分钟'); }
   function pname(p, en) { return { day: en ? 'Today' : '今天', week: en ? 'This week' : '本周', month: en ? 'This month' : '本月', all: en ? 'So far' : '累计' }[p]; }
 
-  // The check-in card: a picture of the period (time, answers, days, streak, what the time went on),
-  // drawn here so it can be saved or sent without anything leaving the browser.
-  function card(P, en) {
-    var W = 1080, H = 1350, c = document.createElement('canvas'), g = c.getContext('2d'), F = '-apple-system, "PingFang SC", "Hiragino Sans", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif';
-    var ink = '#1f2a44', mute = '#6b7385', line = '#e4e0d6', ui = '#2f5fd0', red = '#b8283f', y, i, d, x, w;
+  // The pictures are drawn here, so they can be saved or sent without anything leaving the browser.
+  // paper(): the sheet both share — ground, seal and name on top, the site's address at the foot.
+  var W = 1080, ink = '#1f2a44', mute = '#6b7385', line = '#e4e0d6', ui = '#2f5fd0', red = '#b8283f';
+  var F = '-apple-system, "PingFang SC", "Hiragino Sans", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif', FJ = '"Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Noto Sans CJK JP", "Meiryo", sans-serif';
+  function paper(H, sub, right, en) {
+    var c = document.createElement('canvas'), g = c.getContext('2d');
     c.width = W; c.height = H;
     var T = function (t, x, y, size, color, weight, align) { g.font = (weight || 400) + ' ' + size + 'px ' + F; g.fillStyle = color; g.textAlign = align || 'left'; g.fillText(t, x, y); return g.measureText(t).width; };
     var R = function (x, y, w, h, r, color) { g.fillStyle = color; g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.fill(); };
+    // Japanese: a Japanese face, made smaller until it fits the width
+    var J = function (t, x, y, size, max, color, weight, align) { do { g.font = (weight || 400) + ' ' + size + 'px ' + FJ; } while (g.measureText(t).width > max && (size -= 2) > 14); g.fillStyle = color; g.textAlign = align || 'left'; g.fillText(t, x, y); };
     g.fillStyle = '#f7f4ec'; g.fillRect(0, 0, W, H); R(48, 48, W - 96, H - 96, 36, '#fffdf8');
-    // the seal and the name
     R(110, 112, 76, 76, 12, red); T('文', 148, 168, 50, '#fff', 700, 'center');
-    T('jpnotes', 206, 146, 38, ink, 700); T(en ? 'Japanese study log' : '日语学习打卡', 206, 186, 28, mute);
-    d = P.days; x = d.length ? d[0].mo + '.' + d[0].dd + (d.length > 1 ? ' – ' + d[d.length - 1].mo + '.' + d[d.length - 1].dd : '') : '';
-    T(pname(P.p, en) + (x ? ' · ' + x : ''), W - 110, 160, 30, mute, 400, 'right');
+    T('jpnotes', 206, 146, 38, ink, 700); T(sub, 206, 186, 28, mute);
+    T(right, W - 110, 160, 30, mute, 400, 'right');
+    T(en ? 'JLPT N5–N1 · grammar, practice, listening' : 'JLPT N5–N1 语法 · 练习 · 听力', 110, H - 120, 28, mute); T('jpnotes.dev', W - 110, H - 120, 30, ink, 700, 'right');
+    return { c: c, g: g, T: T, R: R, J: J };
+  }
+
+  // The check-in card: a picture of the period (time, answers, days, streak, what the time went on).
+  function card(P, en) {
+    var H = 1350, y, i, x, w, d = P.days;
+    x = d.length ? d[0].mo + '.' + d[0].dd + (d.length > 1 ? ' – ' + d[d.length - 1].mo + '.' + d[d.length - 1].dd : '') : '';
+    var S = paper(H, en ? 'Japanese study log' : '日语学习打卡', pname(P.p, en) + (x ? ' · ' + x : ''), en), c = S.c, g = S.g, T = S.T, R = S.R;
     // the time
     T(en ? 'Studied' : '学习时长', 110, 300, 34, mute);
     T(fmt(P.total, en), 110, 410, 104, ink, 700);
@@ -966,37 +977,73 @@
       T(en ? k[2] : k[1], 110, y + 30, 32, ink, 600); R(330, y + 12, 440, 16, 8, line); R(330, y + 12, Math.max(16, 440 * s / P.by[P.cats[0][0]]), 16, 8, ui);
       T(fmt(s, en), W - 110, y + 30, 30, mute, 400, 'right');
     }
-    T(en ? 'JLPT N5–N1 · grammar, practice, listening' : 'JLPT N5–N1 语法 · 练习 · 听力', 110, H - 120, 28, mute); T('jpnotes.dev', W - 110, H - 120, 30, ink, 700, 'right');
     return c;
+  }
+  // What was just finished (result()): a headline figure, up to three facts, then the words of the round
+  // (tiles with a reading: 3 a row, 12 at most) or the kana asked (blue = right), and a progress bar.
+  function resCard(o, en) {
+    var ts = o.tiles, big = !!(ts[0] && ts[0].r != null), more = big && ts.length > 12 ? ts.length - 11 : 0, i, x, y = 620, n = new Date();
+    if (more) ts = ts.slice(0, 11).concat([{ t: '+' + more, r: '', n: 1 }]);
+    var cols = big ? 3 : ts.length <= 20 ? 5 : 10, gap = cols === 10 ? 12 : 20, w = (W - 220 - gap * (cols - 1)) / cols, h = big ? 122 : cols === 10 ? 84 : 124, rows = Math.ceil(ts.length / cols), miss = !big && ts.some(function (k) { return !k.ok; });
+    var end = y + rows * (h + gap) - gap, S = paper(Math.max(1080, end + (miss ? 56 : 0) + (o.bar ? 130 : 0) + 230), o.sub, pname('day', en) + ' · ' + (n.getMonth() + 1) + '.' + n.getDate(), en), T = S.T, R = S.R;
+    T(o.label, 110, 300, 34, mute); x = 110 + T(o.big, 110, 410, 104, ink, 700); if (o.unit) T(o.unit, x + 18, 410, 44, ink, 600);
+    for (i = 0, x = 110; i < o.facts.length; i++) { x += T(String(o.facts[i][0]), x, 520, 64, ink, 700) + 12; x += T(o.facts[i][1], x, 520, 30, mute) + 64; }
+    S.g.fillStyle = line; S.g.fillRect(110, 572, W - 220, 2);
+    ts.forEach(function (k, i) {
+      var tx = 110 + (i % cols) * (w + gap), ty = y + Math.floor(i / cols) * (h + gap);
+      R(tx, ty, w, h, 14, big ? '#f3efe4' : k.ok ? ui : line);
+      if (!big) S.J(k.t, tx + w / 2, ty + h / 2 + (cols === 10 ? 15 : 23), cols === 10 ? 42 : 64, w - 12, k.ok ? '#fff' : mute, 600, 'center');
+      else if (k.n || !k.r) S.J(k.t, tx + w / 2, ty + h / 2 + 15, 42, w - 32, k.n ? mute : ink, 600, 'center');
+      else { S.J(k.t, tx + w / 2, ty + 60, 42, w - 32, ink, 600, 'center'); S.J(k.r, tx + w / 2, ty + 98, 25, w - 32, mute, 400, 'center'); }
+    });
+    if (miss) { T(en ? 'Blue: right. Grey: missed.' : '蓝色答对，灰色答错', 110, end + 48, 26, mute); end += 56; }
+    if (o.bar) { T(o.bar[0], 110, end + 76, 30, mute); T(o.bar[1] + ' / ' + o.bar[2], W - 110, end + 76, 30, ink, 600, 'right'); R(110, end + 98, W - 220, 16, 8, line); R(110, end + 98, Math.max(16, (W - 220) * o.bar[1] / o.bar[2]), 16, 8, ui); }
+    return S.c;
   }
   function words(P, en) {
     var c = P.cats.slice(0, 3).map(function (k) { return (en ? k[2] : k[1]) + ' ' + fmt(P.by[k[0]], en); }).join(en ? ', ' : '、');
     return en ? pname(P.p, 1) + ' on jpnotes: ' + fmt(P.total, 1) + ' of Japanese' + (c ? ' (' + c + ')' : '') + ', ' + P.q + ' questions, ' + P.streak + ' days in a row.'
       : '日语打卡｜' + pname(P.p) + '学了 ' + fmt(P.total) + (c ? '（' + c + '）' : '') + '，做了 ' + P.q + ' 题，连续 ' + P.streak + ' 天。';
   }
-  // 分享打卡: the picture in a small dialog — send it (phones), save it, or share the words with the link.
-  function share(p, from) {
-    var en = document.body.classList.contains('lang-en') || document.documentElement.lang === 'en', P = period(p || 'week'), cv = card(P, en), text = words(P, en), ga = function (how) { if (window.gaEvent) window.gaEvent('checkin_share', { p: P.p, how: how, from: from || '' }); };
+  // The picture in a small dialog — send it (phones), save it, or share the words with the link.
+  // Inside WeChat neither works from a page: a long press on the picture does both.
+  function dialog(cv, text, o) {
+    var en = isEn(), wx = /MicroMessenger/i.test(navigator.userAgent);
     var old = document.getElementById('ck-dlg'); if (old) old.remove();
     if (!document.getElementById('ck-css')) { var st = document.createElement('style'); st.id = 'ck-css'; st.textContent = '#ck-dlg{position:fixed;inset:0;z-index:10050;display:flex;align-items:center;justify-content:center;padding:1rem;background:rgba(0,0,0,.55)}#ck-dlg>div{max-width:22rem;width:100%;max-height:100%;overflow:auto;padding:1rem;border-radius:14px;background:var(--card-bg,#fff);color:var(--text,#222);text-align:center}#ck-dlg img{display:block;width:100%;border-radius:8px;border:1px solid var(--border,#ddd)}#ck-dlg p{margin:.7rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}#ck-dlg button{font:inherit;font-size:.92rem;padding:.5rem .9rem;border:1px solid var(--border,#ccc);border-radius:8px;background:none;color:var(--ui,#2f5fd0);font-weight:600;cursor:pointer}#ck-dlg button.on{background:var(--ui,#2f5fd0);border-color:var(--ui,#2f5fd0);color:var(--ui-on,#fff)}'; document.head.appendChild(st); }
     var dlg = document.createElement('div'), file = null, name = 'jpnotes-' + day(new Date()) + '.png';
-    dlg.id = 'ck-dlg'; dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true'); dlg.setAttribute('aria-label', en ? 'Share your study log' : '分享打卡');
-    dlg.innerHTML = '<div><img alt="' + text.replace(/"/g, '&quot;') + '"><p><button type="button" class="on" data-ck="send" hidden>' + (en ? 'Send picture' : '发送图片') + '</button><button type="button" data-ck="save"' + '>' + (en ? 'Save picture' : '保存图片') + '</button><button type="button" data-ck="text">' + (en ? 'Share as text' : '分享文字和链接') + '</button><button type="button" data-ck="x">' + (en ? 'Close' : '关闭') + '</button></p></div>';
+    dlg.id = 'ck-dlg'; dlg.setAttribute('role', 'dialog'); dlg.setAttribute('aria-modal', 'true'); dlg.setAttribute('aria-label', o.label);
+    dlg.innerHTML = '<div><img alt="' + text.replace(/"/g, '&quot;') + '">' + (wx ? '<p>' + (en ? 'Press and hold the picture to send or save it' : '长按图片，可以发送给朋友或保存') + '</p>' : '') + '<p><button type="button" class="on" data-ck="send" hidden>' + (en ? 'Send picture' : '发送图片') + '</button><button type="button" data-ck="save"' + (wx ? ' hidden' : '') + '>' + (en ? 'Save picture' : '保存图片') + '</button><button type="button" data-ck="text">' + (en ? 'Share as text' : '分享文字和链接') + '</button><button type="button" data-ck="x">' + (en ? 'Close' : '关闭') + '</button></p></div>';
     dlg.querySelector('img').src = cv.toDataURL('image/png');
-    document.body.appendChild(dlg); ga('open');
-    try { cv.toBlob(function (b) { if (!b || !window.File) return; file = new File([b], name, { type: 'image/png' }); if (navigator.canShare && navigator.canShare({ files: [file] })) dlg.querySelector('[data-ck="send"]').hidden = false; else dlg.querySelector('[data-ck="save"]').className = 'on'; }, 'image/png'); } catch (e) {}
-    var close = function () { dlg.remove(); document.removeEventListener('keydown', esc); }, esc = function (e) { if (e.key === 'Escape') close(); };
-    document.addEventListener('keydown', esc);
+    document.body.appendChild(dlg); o.ga('open');
+    if (!wx) try { cv.toBlob(function (b) { if (!b || !window.File) return; file = new File([b], name, { type: 'image/png' }); if (navigator.canShare && navigator.canShare({ files: [file] })) dlg.querySelector('[data-ck="send"]').hidden = false; else dlg.querySelector('[data-ck="save"]').className = 'on'; }, 'image/png'); } catch (e) {}
+    var close = function () { dlg.remove(); document.removeEventListener('keydown', key, true); window.removeEventListener('popstate', close); if (o.anchor && document.contains(o.anchor)) o.anchor.focus({ preventScroll: true }); };
+    // while it is open the keys are its own: the page behind has shortcuts too (Esc leaves the kana quiz)
+    var key = function (e) { e.stopPropagation(); if (e.key === 'Escape') { e.preventDefault(); close(); } };
+    document.addEventListener('keydown', key, true); window.addEventListener('popstate', close);
     dlg.addEventListener('click', function (e) {
       var b = e.target.closest('button'), k = b && b.getAttribute('data-ck');
       if (e.target === dlg || k === 'x') return close();
-      if (k === 'send' && file) { ga('send'); navigator.share({ files: [file], text: text }).catch(function () {}); }
-      if (k === 'save') { ga('save'); var a = document.createElement('a'); a.href = cv.toDataURL('image/png'); a.download = name; document.body.appendChild(a); a.click(); a.remove(); }
-      if (k === 'text') { ga('text'); close(); if (window.jpShare) window.jpShare({ text: text, src: 'checkin', url: location.origin + (en ? '/' : '/zh/') + 'progress/' }); }
+      if (k === 'send' && file) { o.ga('send'); navigator.share({ files: [file], text: o.sendText || text }).catch(function () {}); }
+      if (k === 'save') { o.ga('save'); var a = document.createElement('a'); a.href = cv.toDataURL('image/png'); a.download = name; document.body.appendChild(a); a.click(); a.remove(); }
+      if (k === 'text') { e.stopPropagation(); o.ga('text'); close(); if (window.jpShare) window.jpShare({ text: text, src: o.src, url: o.url, anchor: o.anchor }); }
     });
     dlg.querySelector('button:not([hidden])').focus();
   }
-  window.jpTime = { CATS: CATS, period: period, fmt: fmt, pname: pname, kind: kind, share: share, card: card };
+  function isEn() { return document.body.classList.contains('lang-en') || document.documentElement.lang === 'en'; }
+  // 分享打卡
+  function share(p, from) {
+    var en = isEn(), P = period(p || 'week');
+    dialog(card(P, en), words(P, en), { label: en ? 'Share your study log' : '分享打卡', src: 'checkin', url: location.origin + (en ? '/' : '/zh/') + 'progress/',
+      ga: function (how) { if (window.gaEvent) window.gaEvent('checkin_share', { p: P.p, how: how, from: from || '' }); } });
+  }
+  // o = { k: 'words' | 'kana', n, sub, label, big, unit, facts: [[figure, unit]], tiles: [{ t, r | ok }], bar: [label, n, of], text, anchor }
+  function result(o) {
+    var en = isEn(), c = document.querySelector('link[rel="canonical"]'), url = c ? c.href : location.origin + location.pathname;
+    dialog(resCard(o, en), o.text, { label: en ? 'Share your result' : '分享成绩', src: o.k, url: url, anchor: o.anchor, sendText: o.text + ' ' + url + '?utm_source=share&utm_medium=image',
+      ga: function (how) { if (window.gaEvent) window.gaEvent('result_share', { k: o.k, how: how, n: o.n }); } });
+  }
+  window.jpTime = { CATS: CATS, period: period, fmt: fmt, pname: pname, kind: kind, share: share, card: card, result: result };
 
   var K = '', last = 0, at = Date.now(), pend = 0, pushed = 0, media = [];
   function touch() { last = Date.now(); }

@@ -26,7 +26,7 @@
  * would give the meaning away. After the answer the card shows the word in full; 不认识 counts
  * as missed. GA word_grade {g, via, step, ok, q: k|w}.
  * GA wl_view {n, l, k} / wl_start {how, rev, fresh} / wl_known {n} / wl_finish {rev, fresh, min} /
- * wl_stop {step} / wl_pace {n} / wl_unit {u} / wl_word / wl_search; word_grade via = level. */
+ * wl_stop {step} / result_share {k: words, how, n} (the picture of a finished round: jpTime.result) / wl_pace {n} / wl_unit {u} / wl_word / wl_search; word_grade via = level. */
 (function () {
   var box = document.getElementById('wl');
   if (!box) return;
@@ -37,6 +37,7 @@
   var VW = window.jpWordView || { list: function () { return false; }, go: function () {} };
   // ---- audio ----
   var AU = box.getAttribute('data-audio') || '', player = null, SPK = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  var SHR = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13"/><path d="m16 6-4-4-4 4"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/></svg>';
   function autoOn() { try { return localStorage.getItem('jp_wl_auto') !== '0'; } catch (e) { return true; } }
   function play(id, kind, auto) {
     if (!AU || !id) return;
@@ -234,12 +235,13 @@
       x = R.q[R.i];
       h = choiceCard(x, s);
     } else {
-      var min = Math.max(1, Math.round((Date.now() - R.t0) / 6e4)), left = freshList(1).length;
+      var min = R.min = R.min || Math.max(1, Math.round((Date.now() - R.t0) / 6e4)), left = freshList(1).length;
       if (!R.ended) { R.ended = 1; ev('wl_finish', { how: R.how, rev: R.nRev, fresh: R.nNew, known: R.nKnown, min: min }); }
       h = '<div class="wl-c wl-cend"><p class="wl-cw">' + t('这一轮学完了', 'Round done') + '</p><p class="wl-sum">' +
         [R.nRev ? t('复习 ' + R.nRev + ' 个', R.nRev + ' reviewed') : '', R.nNew ? t('新学 ' + R.nNew + ' 个', R.nNew + ' new') : '', R.nKnown ? t('本来就会 ' + R.nKnown + ' 个', R.nKnown + ' already known') : ''].filter(Boolean).join(' · ') +
         '</p><p class="wl-mut">' + (R.nNew ? t('新学的词明天会回来复习一次，之后隔 3、7、14、30 天。', 'The new words come back tomorrow, then after 3, 7, 14 and 30 days.') : '') + '</p><p class="wl-ea">' +
-        (left ? '<button type="button" class="wl-btn" data-act="more">' + t('再学 ' + pace() + ' 个', 'Learn ' + pace() + ' more') + '</button>' : '') + '<button type="button" class="wl-btn wl-main" data-act="done">' + t('好', 'OK') + '</button></p></div>';
+        (left ? '<button type="button" class="wl-btn" data-act="more">' + t('再学 ' + pace() + ' 个', 'Learn ' + pace() + ' more') + '</button>' : '') + '<button type="button" class="wl-btn wl-main" data-act="done">' + t('好', 'OK') + '</button>' +
+        (R.nNew + R.nRev && window.jpTime && window.jpTime.result ? '<button type="button" class="wl-btn wl-share" data-act="share">' + SHR + t('分享', 'Share') + '</button>' : '') + '</p></div>';
     }
     run.innerHTML = h;
     // the word is read once when its card first shows the reading
@@ -247,6 +249,17 @@
     var early = x && (qKind(x) === 'k' || !hasKanji(x.w)), sk = s + ':' + R.i + ':' + (R.ans ? 'a' : 'q');
     if (x && (s === 'learn' || ((s === 'rev' || s === 'test') && (R.ans ? !early : early))) && R.said !== sk) { R.said = sk; autoPlay(x); }
     if (toTop) { var y = run.getBoundingClientRect().top; if (y < 0 || y > innerHeight / 3) window.scrollTo(0, Math.max(0, scrollY + y - 70)); }
+  }
+  // 分享: the round as a picture — how many, the words themselves (new ones first), how far this level is
+  function shareRound(b) {
+    var c = 0, all = uniq(WD), n = R.nNew + R.nRev, ws = uniq(R.learn.concat(R.rev)), facts = [];
+    all.forEach(function (x) { if (st(x)) c++; });
+    if (R.nNew && R.nRev) facts.push([R.nNew, t('新学', 'new')], [R.nRev, t('复习', 'reviewed')]);
+    facts.push([R.min, t('分钟', 'min')]);
+    window.jpTime.result({ k: 'words', n: n, sub: t('日语学习打卡', 'Japanese study log'), label: t('背完一轮 ' + LV + ' 单词', 'A round of ' + LV + ' words'), big: String(n), unit: R.nNew && R.nRev ? t('个', 'words') : R.nNew ? t('个新词', n === 1 ? 'new word' : 'new words') : t('个词，复习', n === 1 ? 'word reviewed' : 'words reviewed'), facts: facts, anchor: b,
+      tiles: ws.map(function (x) { return { t: x.w, r: x.r === x.w ? '' : x.r }; }), bar: [t(LV + ' 单词已经学了', LV + ' words so far'), c, all.length],
+      text: t('日语打卡｜背完一轮 ' + LV + ' 单词：' + [R.nNew ? '新学 ' + R.nNew + ' 个' : '', R.nRev ? '复习 ' + R.nRev + ' 个' : ''].filter(Boolean).join('，') + '，用了 ' + R.min + ' 分钟。',
+        'Just finished a round of JLPT ' + LV + ' words: ' + [R.nNew ? R.nNew + ' new' : '', R.nRev ? R.nRev + ' reviewed' : ''].filter(Boolean).join(', ') + ', ' + R.min + ' min.') });
   }
   function preLabel() { var n = R.fresh.length - Object.keys(R.known).length; return n ? t('开始学这 ' + n + ' 个', 'Learn these ' + n) : t('都会了，下一步', 'I know them all'); }
   function toLearn() {
@@ -318,6 +331,7 @@
       else if (a === 'auto') { var on = !autoOn(); try { localStorage.setItem('jp_wl_auto', on ? '1' : '0'); } catch (x2) {} b.setAttribute('aria-pressed', on); if (!on && player) player.pause(); ev('wl_auto', { on: on ? 1 : 0 }); }
       else if (a === 'stop') stop();
       else if (a === 'done') stop(true);
+      else if (a === 'share') shareRound(b);
       else if (a === 'pick') pick(+b.getAttribute('data-o'));
       else if (a === 'grade') grade(+b.getAttribute('data-g'));
       else if (a === 'know') { var i = b.getAttribute('data-i'); if (R.known[i]) delete R.known[i]; else R.known[i] = 1; b.setAttribute('aria-pressed', !!R.known[i]); run.querySelector('[data-act="learn"]').textContent = preLabel(); }

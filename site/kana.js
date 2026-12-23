@@ -7,7 +7,8 @@
 // Per-kana results stay in this browser (localStorage jp_kana), never synced.
 // GA: kana_play {from chart|row|quiz}, kana_card {k, n}, kana_card_nav {via}, kana_script {k: h|k|b}, kana_romaji,
 // kana_go {to: quiz|pdf} (the head's two buttons), kana_nav {to}, kana_adv {open}; the card to lesson 1 is next_step (build.js),
-// kana_quiz_start / kana_quiz_finish {mode, set, script, n, right, sec}.
+// kana_quiz_start / kana_quiz_finish {mode, set, script, n, right, sec}; result_share {k: kana, how, n}
+// (the result as a picture: jpTime.result in settings-modal.js).
 (function () {
   var D = window.JP_KANA;
   if (!D) return;
@@ -577,6 +578,7 @@
   }
 
   var IC_OK = '<svg class="kq-ic kq-ic-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+  var IC_SH = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13"/><path d="m16 6-4-4-4 4"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/></svg>';
   var IC_NO = '<svg class="kq-ic kq-ic-no" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
   // After an answer (aileen's rules, the same as on the practice pages): the wrong pick on pale red with
   // a cross, the right option on the neutral ground with a tick; the answer line in the text colour on grey.
@@ -624,9 +626,19 @@
       + '<div class="kq-acts">'
       + (weak.length ? '<button type="button" class="kq-go" data-a="missed">' + T('复习易错假名', 'Practise the missed kana') + '</button>' : '')
       + '<button type="button"' + (weak.length ? '' : ' class="kq-go"') + ' data-a="start">' + T('再练一组', 'Another round') + '</button>'
-      + '<button type="button" data-a="tochart">' + T('返回五十音图', 'Back to the chart') + '</button></div></div>';
-    q.done = true;
+      + '<button type="button" data-a="tochart">' + T('返回五十音图', 'Back to the chart') + '</button>'
+      + (window.jpTime && window.jpTime.result ? '<button type="button" class="kq-share" data-a="share">' + IC_SH + T('分享成绩', 'Share my score') + '</button>' : '') + '</div></div>';
+    q.done = true; q.sec = sec;
     var g = area.querySelector('.kq-acts .kq-go'); if (g) g.focus({ preventScroll: true });
+  }
+
+  // 分享成绩: the round as a picture, each kana asked in its place (blue = right the first time)
+  function shareRound(b) {
+    var xs = q.list.filter(function (x) { return !x.retry; }), n = xs.length, m = Math.floor(q.sec / 60), sc = SCRIPT[opt.script];
+    window.jpTime.result({ k: 'kana', n: n, sub: T('假名测验', 'Kana quiz'), label: sc + ' · ' + MODE[opt.mode], big: q.right + ' / ' + n, anchor: b,
+      facts: [[Math.round(q.right / n * 100) + '%', T('答对', 'right')], [m ? m + T(' 分 ', ' min ') + q.sec % 60 : q.sec, T('秒', 's')]],
+      tiles: xs.map(function (x) { return { t: x.k, ok: q.missed.indexOf(x.c) < 0 }; }),
+      text: T('假名测验（' + sc + '，' + MODE[opt.mode] + '）：' + n + ' 题答对 ' + q.right + ' 题。你能全对吗？', 'Kana quiz (' + sc.toLowerCase() + '): ' + q.right + ' out of ' + n + ' right. Can you get them all?') });
   }
 
   function click(e) {
@@ -647,6 +659,7 @@
     else if (a === 'stay') stay();
     else if (a === 'leave' || a === 'tochart') closeStage(false);
     else if (a === 'next') next();
+    else if (a === 'share') { if (q && q.done) shareRound(b); }
     else if (a === 'replay') { var x = q.list[q.i]; play(soundOf(x.c[0], x.c[1]), b); }
     else if (a === 'say') play(b.getAttribute('data-s'), b);
   }
@@ -661,6 +674,7 @@
   // Keys: Esc closes the dialog / leaves the round; in a round 1–4 answer, Enter next, Space plays the sound again.
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') {
+      if (document.getElementById('share-menu')) return;   // Esc closes that menu first (settings-modal.js)
       if (!modal.hidden) { e.preventDefault(); closeModal(); return; }
       if (!stage.hidden) { e.preventDefault(); var cf = stage.querySelector('.kq-confirm'); if (cf) stay(); else exit(false); return; }
     }
