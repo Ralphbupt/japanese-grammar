@@ -297,6 +297,19 @@ window.jpToday = (function () {
   }
   // u = when it was last worked on (an answer, not just another look).
   function keepSet(s) { var o = sets(), x = o[s.src]; if (!s.u || !x || x.t !== s.t || x.i !== s.i) s.u = Math.floor(Date.now() / 1000); o[s.src] = s; putSets(o); }
+  // ─── Today's practice: the same answer on the home page, 综合练习 and the pages of one skill (aileen, 2026-12-24) ───
+  // A set is begun with its first answer, not when it is opened. One that was only opened stays where it is and is what
+  // 开始练习 opens. at = 'mix' or the page's skill, set = its unfinished set, if any. →
+  // { st: open (begun: i of all) | done (n answered in the sets finished today; other = another device practised too, so
+  // n isn't the whole day) | new, all: how many questions the set to come has }.
+  function begun(s) { return !!s && s.i > 0 && s.i < s.ids.length; }
+  function ddKey(lv, at) { return at === 'mix' ? lv : lv + ':' + at; }
+  function practice(S, lv, at, set) {
+    var P = S.prefs || {}, sz = P.size || 5, dd = P.dd || {}, d = dd.d === today() && dd[ddKey(lv, at)], o = lsJ('jp_time').o || {};
+    if (begun(set)) return { st: 'open', i: set.i, all: set.ids.length };
+    return { st: d && d[0] ? 'done' : 'new', n: d ? d[0] : 0, other: Object.keys(o).some(function (k) { return ((o[k] || {})[today()] || {}).quiz > 0; }),
+      all: set && set.kind === 'daily' && (set.n == null || set.n === sz) ? set.ids.length : sz };
+  }
   function dropSet(s) { var o = sets(); if (s && o[s.src] && o[s.src].t === s.t) { delete o[s.src]; putSets(o); } }
 
   // The two files that tell what exists: which questions (ids), which grammar cards (index); null = not wanted.
@@ -317,7 +330,7 @@ window.jpToday = (function () {
     (function day() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 1); setTimeout(function () { f('day'); day(); }, m - n); })();
   }
   return { LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, studied: studied, over: over, begin: begin, run: run, finish: finish, plan: plan, savePlan: savePlan,
-    mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, lsKey: lsKey,
+    mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !ready() && !!(bad.g || bad.q); },
     wordDue: function (x) { return wordDue(x, Date.now()); }, index: function () { return INDEX; }, cards: function () { return CARDS; }, has: function () { return !!BANK; },
     // [answered at least once, all] of a level's questions, as its practice page counts them; null until the index

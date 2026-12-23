@@ -197,6 +197,9 @@
     if (x) { T.dropSet(x); x.src = HERE; T.keepSet(x); s = x; }
     return s;
   }
+  // What 开始练习 opens: this page's set that was opened and not answered, as long as it is today's kind of set and of the size and
+  // mix chosen now (a set begun is T.begun(); aileen, 2026-12-24).
+  function waiting() { var s = ownSet(); return s && !T.begun(s) && s.kind === 'daily' && (s.n == null || (s.n === setSize() && s.mx === +mixReview())) ? s : null; }
   // The address that takes a set up again.
   function setHash(s) {
     var k = String(s.src || HERE).split(':')[1], m = /^lesson\d+(\.\d+)?$/.exec(k);
@@ -390,7 +393,7 @@
         // left on its last answer (finished, results never opened) or one whose questions are gone
         // used to keep #start=daily from starting anything.
         // Only this page's own set: a lesson's or the review's is taken up where it was begun (aileen, 2026-12-24).
-        if (m[2] === 'resume' || m[2] === 'daily') { use(ownSet()); if (S.session) resumed(); if (S.session) ask(); else startKind('daily'); }
+        if (m[2] === 'resume' || m[2] === 'daily') { use(m[2] === 'resume' || T.begun(ownSet()) ? ownSet() : waiting()); if (S.session) resumed(); if (S.session) ask(); else startKind('daily'); }
         // #start=chal, #start=notes …: that set, on the way to the page's other language.
         else if ((k0 = kept(LEVEL + ':' + m[2]))) { use(k0); fromSet(); resumed(); if (S.session) ask(); else home(); }
       }
@@ -1073,7 +1076,8 @@
     var h = '';
     // A set belongs to the page it was started on (ids can be on two levels' pages).
     trimSession();
-    var resumable = S.session && (S.session.level || LEVEL) === LEVEL && S.session.ids.every(function (id) { return Q[id]; }) && S.session.i < S.session.ids.length;
+    var resumable = S.session && (S.session.level || LEVEL) === LEVEL && S.session.ids.every(function (id) { return Q[id]; }) && T.begun(S.session);
+    var wait0 = !resumable && waiting(), PR = T.practice(S, LEVEL, HERE.split(':')[1], resumable ? S.session : wait0);   // the same states as on the home page
     // Overall progress: questions seen at least once, and recent accuracy (same window as the per-type bars).
     var LV = ALL.filter(onLevel), done = LV.filter(function (q) { return seen(q.id); }).length, all = accuracy(function () { return true; });
     // The header (2026-12-18, aileen's layout — looks only, the same figures and actions as before):
@@ -1110,14 +1114,15 @@
     // One card, the same on every practice page: what is next, how many, about how long, the button.
     // Minutes a question with its explanation (a guess, not measured): a passage takes longest.
     var MIN = { vocabulary: .6, grammar: .8, listening: 1, reading: /^N[45]$/.test(LEVEL) ? 2 : 3 };
-    var count = resumable ? S.session.ids.length - S.session.i : size;
+    var count = resumable ? S.session.ids.length - S.session.i : wait0 ? wait0.ids.length : size, done0 = PR.st === 'done';
     var info = resumable
       ? t('还剩 ' + count + ' 题', count + ' left') + ' · <button class="q-link" data-act="daily">' + t('新开一组', 'Start a new set') + '</button>'
+      : done0 ? (PR.other ? t('今天的练习已完成', 'Done for today') : t('今天已完成 <b>' + PR.n + '</b> 道题', '<b>' + PR.n + '</b> question' + (PR.n === 1 ? '' : 's') + ' done today'))
       : t(count + ' 题 · 约 ' + Math.ceil(count * (MIN[only] || 1)) + ' 分钟', count + ' questions · about ' + Math.ceil(count * (MIN[only] || 1)) + ' min');
     var dayCard = '<div class="q-task q-day"><div class="q-day-t"><strong>' + (resumable ? t('上次的练习', 'Your last set') : only ? ONLY[only] : t('今日练习', 'Today’s practice')) +
       '</strong><div class="q-muted">' + info + '</div></div>' + settings +
-      '<button class="q-btn q-btn-primary" data-act="' + (resumable ? 'resume' : 'daily') + '">' +
-      (resumable ? t('继续练习', 'Continue') : t('开始练习', 'Start practice')) + ' →</button></div>';
+      '<button class="q-btn' + (done0 ? ' q-rev-go' : ' q-btn-primary') + '" data-act="' + (resumable || wait0 ? 'resume' : 'daily') + '">' +
+      (resumable ? t('继续练习', 'Continue') : done0 ? t('再来一组', 'Another set') : t('开始练习', 'Start practice')) + ' →</button></div>';
     // Next to it the misses (homeRev). What is only the reader's own keeping stays one quiet line below.
     var fv = favs().length, mfv = mockFavs(LEVEL.toLowerCase() + '-m').length, wn = myWords().length, sv = [], revCard = homeRev();
     if (fv) sv.push('<button class="q-link" data-act="fav-list">' + t('收藏 ' + fv + ' 题', fv + ' saved') + '</button>');
@@ -1368,6 +1373,7 @@
     S.session = { kind: kind, label: label || '', level: WRONG ? '' : LEVEL, ids: list.map(function (q) { return q.id; }), i: 0, res: [], t: now() };
     app._fresh = null;
     if (!WRONG) S.session.src = setKey(kind);
+    if (kind === 'daily') { S.session.n = setSize(); S.session.mx = +mixReview(); }   // waiting()
     if (FROM) S.session.from = { k: FROM.k, u: FROM.u };
     if (FROM && FROM.k === 'today') { S.session.from.b = FROM.b; S.session.run = (((T.plan() || {}).run || {}).q || {}).s || 0; }
     if (base) S.session.base = base;
@@ -2602,10 +2608,12 @@
     var ok = res.filter(function (r) { return r.ok && !r.g; }).length;
     var bad = res.filter(function (r) { return !r.ok || r.g; });
     track('quiz_finish', { kind: s.kind, score: picked, g: picked - ok, size: res.length, level: LEVEL, resumed: s.resumed ? 1 : 0 });
-    // Today's practice, for the home page: how many of 综合练习's own daily questions were done (home-dash.js practiceTask()).
-    if (s.kind === 'daily' && s.src === LEVEL + ':mix') {
+    // Today's practice, for the home page: how many of 综合练习's own daily questions were done (T.practice());
+    // the pages of one skill keep theirs beside it ('N2:reading').
+    if (s.kind === 'daily' && s.src === HERE) {
       var dd = S.prefs.dd; if (!dd || dd.d !== today()) dd = S.prefs.dd = { d: today() };
-      dd[LEVEL] = [((dd[LEVEL] || [])[0] || 0) + res.length, ((dd[LEVEL] || [])[1] || 0) + ok];
+      var dk = T.ddKey(LEVEL, HERE.split(':')[1]);
+      dd[dk] = [((dd[dk] || [])[0] || 0) + res.length, ((dd[dk] || [])[1] || 0) + ok];
     }
     if (s.kind === 'today') T.finish(T.round());
     var chal = s.kind === 'chal', rvO = {};   // rvO = how the review stands after its questions (T.over)
@@ -2880,7 +2888,7 @@
     if (bad.length) h += '<h2>' + t('答错的', 'Missed') + '</h2><ul class="q-sumlist">' + bad.map(function (x) {
       var q = Q[x.id];
       return '<li><div lang="ja" class="q-sumstem">' + sumLabel(q) + '</div><div class="q-muted">' + t('你选 ', 'You: ') + '<span lang="ja">' + q.options[x.c] + '</span> · ' + t('答案 ', 'Answer: ') + '<span lang="ja">' + q.options[q.answer] + '</span></div></li>';
-    }).join('') + '</ul><p class="q-muted">' + t('答错的已进错题本，过几天再考你。', 'The misses are on your review list and will come back.') + '</p>';
+    }).join('') + '</ul><p class="q-muted">' + t('答错的已进错题本，系统会安排复习。', 'The misses are on your review list, and their review is scheduled for you.') + '</p>';
     h += '<div class="q-actions"><button class="q-btn q-btn-primary" data-act="sp-go">' + t('再来一次', 'Again') + '</button><button class="q-btn" data-act="chal">' + t('今日挑战', 'Daily challenge') + '</button></div></div>';
     SP = null;
     app.innerHTML = h;
@@ -3563,7 +3571,7 @@
   }
   function resumed() {
     trimSession();
-    var s = S.session; if (!s || !s.ids) return;
+    var s = S.session; if (!s || !s.ids || !T.begun(s)) return;   // opened again, nothing answered yet: that is a start
     var last = 0; (s.res || []).forEach(function (r) { last = Math.max(last, lastT(r.id || r)); });
     var h = last ? (Date.now() / 1000 - last) / 3600 : -1;   // answer t is in seconds
     s.resumed = 1; save();

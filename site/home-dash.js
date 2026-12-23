@@ -75,7 +75,7 @@
     for (id in A) { x = A[id] && A[id][A[id].length - 1]; if (x && x.t > lt && /^n[1-5]-/.test(id)) { lt = x.t; lv = 'N' + id.charAt(1); } }
     for (id in M) {
       var c = M[id] && M[id].current, m = /^n([1-5])-/.exec(id);
-      if (c && c.start && m && Date.now() - c.start < 7 * 864e5) xs.push({ t: c.start, to: 'mock', lv: 'N' + m[1], href: 'n' + m[1] + '-mock-test/', h: b('N' + m[1] + ' 模拟题还没做完', 'Unfinished N' + m[1] + ' mock test'), p: b('答过的都还在', 'Your answers are kept') });
+      if (c && c.start && m && Object.keys(c.answers || {}).length && Date.now() - c.start < 7 * 864e5) xs.push({ t: c.start, to: 'mock', lv: 'N' + m[1], href: 'n' + m[1] + '-mock-test/', h: b('N' + m[1] + ' 模拟题还没做完', 'Unfinished N' + m[1] + ' mock test'), p: b('答过的都还在', 'Your answers are kept') });
     }
     if (L && L.id) {
       var nx = L.done && L.nx, to = nx || L, no = num(to.id), ti = to.ti || {};
@@ -111,7 +111,9 @@
       // How many are done is said only when this browser knows the whole day (R.sure); else what is left. What fell
       // due after everything was done is new, not a review that was never finished.
       var one = kinds.length === 1, sum = one ? T.say(R.due, false, 1) : '<b>' + R.n + '</b> 项', sumE = one ? T.say(R.due, true, 1) : '<b>' + R.n + '</b>';
-      if (R.add) x.info = R.sure && R.seen ? b('今天已复习 <b>' + R.seen + '</b> 项，<span class="hd-n">新增 ' + sum + '待复习</span>', '<b>' + R.seen + '</b> reviewed today, <span class="hd-n">newly due: ' + sumE + '</span>') : b('新增 ' + sum + '待复习', 'Newly due: ' + sumE);
+      if (R.add) x.info = R.sure && R.seen ? // Phones: the short form, and a line breaks between the two things only (aileen, 2026-12-24).
+        b('<span class="hd-wd">今天已复习 <b>' + R.seen + '</b> 项，<span class="hd-n">新增 ' + sum + '待复习</span></span><span class="hd-nr"><span class="hd-n">已复习 <b>' + R.seen + '</b> 项 ·</span> <span class="hd-n">新增 ' + sum + '</span></span>',
+          '<span class="hd-wd"><b>' + R.seen + '</b> reviewed today, <span class="hd-n">newly due: ' + sumE + '</span></span><span class="hd-nr"><span class="hd-n"><b>' + R.seen + '</b> reviewed ·</span> <span class="hd-n">' + sumE + ' newly due</span></span>') : b('新增 ' + sum + '待复习', 'Newly due: ' + sumE);
       else if (R.st === 'open') x.info = R.sure && R.nd ? b('已完成 <b>' + R.nd + '</b> / ' + R.all + ' 项', '<b>' + R.nd + '</b> of ' + R.all + ' done') : b('还有 ' + sum + '待复习', sumE + ' left to review');
       else x.info = kinds.length > 1 ? some(R.due, '', '') : some(R.due, '待复习', ' to review');
       // A run is a part of it when a lot is waiting: said here, so the button promises what comes.
@@ -129,15 +131,13 @@
   // devices' numbers aren't added up: practised on another one today as well (jp_time) = done, without a number. A set
   // opened and not answered yet is not begun.
   function practiceTask(S, R) {
-    var lv = R.lv, lo = lv.toLowerCase() + '-practice/', set = R.sets[lv + ':mix'] || R.sets[lv + ':old'], sz = (S.prefs || {}).size || 5, dd = (S.prefs || {}).dd || {}, n = dd.d === T.day() && dd[lv] ? dd[lv][0] : 0;
-    var x = { k: 'practice', ic: 'practice', name: b('今日练习', 'Today’s practice') + '<i>' + lv + '</i>' };
-    if (set && set.i) { x.st = 'open'; x.t = (set.u || set.t || 0) * 1000 + 999; x.info = b('已完成 <b>' + set.i + '</b> / ' + set.ids.length + ' 题', '<b>' + set.i + '</b> of ' + set.ids.length + ' done'); x.go = [lo + '#start=resume', 'set', '继续练习', 'Continue practising']; }
-    else if (n) { x.st = 'done'; x.info = other('quiz') ? b('今日练习已完成', 'Today’s practice is done') : b('已完成 <b>' + n + '</b> 道题', '<b>' + n + '</b> question' + (n === 1 ? '' : 's') + ' done'); x.go = [lo + '#start=daily', 'daily', '再来一组', 'Another set']; }
-    else { x.st = 'new'; x.info = b('<b>' + sz + '</b> 道综合练习题', '<b>' + sz + '</b> mixed question' + (sz === 1 ? '' : 's')); x.go = [lo + '#start=daily', 'daily', '开始练习', 'Start practising']; }
+    var lv = R.lv, lo = lv.toLowerCase() + '-practice/', set = R.sets[lv + ':mix'] || R.sets[lv + ':old'], P = T.practice(S, lv, 'mix', set), n = P.n;
+    var x = { k: 'practice', ic: 'practice', st: P.st, name: b('今日练习', 'Today’s practice') + '<i>' + lv + '</i>' };
+    if (P.st === 'open') { x.t = (set.u || set.t || 0) * 1000 + 999; x.info = b('已完成 <b>' + P.i + '</b> / ' + P.all + ' 题', '<b>' + P.i + '</b> of ' + P.all + ' done'); x.go = [lo + '#start=resume', 'set', '继续练习', 'Continue practising']; }
+    else if (P.st === 'done') { x.info = P.other ? b('今日练习已完成', 'Today’s practice is done') : b('已完成 <b>' + n + '</b> 道题', '<b>' + n + '</b> question' + (n === 1 ? '' : 's') + ' done'); x.go = [lo + '#start=daily', 'daily', '再来一组', 'Another set']; }
+    else { x.info = b('<b>' + P.all + '</b> 道综合练习题', '<b>' + P.all + '</b> mixed question' + (P.all === 1 ? '' : 's')); x.go = [lo + '#start=daily', 'daily', '开始练习', 'Start practising']; }
     return x;
   }
-  // Did another device spend time on this today?
-  function other(k) { var o = (ls('jp_time') || {}).o || {}; return Object.keys(o).some(function (d) { return ((o[d] || {})[T.day()] || {})[k] > 0; }); }
   var TASKS = [reviewTask, practiceTask];
   function taskHtml(x, on) {
     var sum = x.info + (x.note ? '<small>' + x.note + '</small>' : ''), done = x.st === 'done';
@@ -152,7 +152,7 @@
     var nm = { vocabulary: ['词汇练习', 'vocabulary practice'], grammar: ['语法练习', 'grammar practice'], reading: ['阅读练习', 'reading practice'], listening: ['听力练习', 'listening practice'] }, best = null;
     Object.keys(sets).forEach(function (k) {
       var s = sets[k], p = k.split(':'), m = /^(lesson(\d+))(\.\d+)?$/.exec(p[1]);
-      if (p[0] !== lv || !(m || nm[p[1]]) || (best && (best.u || 0) >= (s.u || 0))) return;
+      if (p[0] !== lv || !T.begun(s) || !(m || nm[p[1]]) || (best && (best.u || 0) >= (s.u || 0))) return;
       best = { u: s.u, to: m ? 'lesson_set' : 'skill_set', ic: 'practice', href: lv.toLowerCase() + (m ? '-practice/#' + (m[3] ? 'ref=' : 'lesson=') + p[1] : '-' + p[1] + '/#start=resume'),
         h: m ? b('继续第 ' + num(m[1]) + ' 课课后练习', 'Continue the lesson ' + num(m[1]) + ' questions') : b('继续' + nm[p[1]][0], 'Continue ' + nm[p[1]][1]), p: b(lv + ' · 已完成 ' + s.i + ' / ' + s.ids.length + ' 题', lv + ' · ' + s.i + ' of ' + s.ids.length + ' done') };
     });

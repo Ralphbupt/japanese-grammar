@@ -4492,7 +4492,7 @@ ${SETTINGS_SCRIPT}`;
   const homePracticeHtml = !quizPages("N5").length ? "" : `
   <section class="home-practice">
     <h2><span class="lang-zh">做题备考</span><span class="lang-en">Practise for the JLPT</span></h2>
-    <p class="home-practice-lead"><span class="lang-zh">按真题题型出的练习题、听力和计时模拟考。每题都讲清楚正确答案为什么对、每个错误选项错在哪；做错的题进错题本，过几天再考你。</span><span class="lang-en">Exam-style questions, listening and timed mock tests. Every question explains why the answer is right and what is wrong with each other option; missed ones come back a few days later.</span></p>
+    <p class="home-practice-lead"><span class="lang-zh">按真题题型出的练习题、听力和计时模拟考。每题都讲清楚正确答案为什么对、每个错误选项错在哪；做错的题进错题本，自动安排复习。</span><span class="lang-en">Exam-style questions, listening and timed mock tests. Every question explains why the answer is right and what is wrong with each other option; missed ones are scheduled for review automatically.</span></p>
     <div class="table-scroll"><table class="practice-index">
       <thead><tr><th scope="col"><span class="visually-hidden"><span class="lang-zh">级别</span><span class="lang-en">Level</span></span></th>${practiceKinds.map((k) => { const name = `<span class="lang-zh">${k[1]}</span><span class="lang-en">${k[2]}</span>`; return `<th scope="col">${k[0] === "cards" ? name : `<a href="${SITE_PATH}${k[0]}/">${name}</a>`}</th>`; }).join("")}</tr></thead>
       <tbody>${QUIZ_LEVELS.filter((lv) => quizPages(lv).length).map((lv) => {
@@ -6752,7 +6752,7 @@ ${format.replace(/^<h2>[\s\S]*?<\/h2>\n/, "").replace(/<table>[\s\S]*<\/table>$/
         [L("今日练习是什么？", "What is the daily set?"), L("每天一组，词汇、语法、阅读混着来。", "A short mixed set of vocabulary, grammar and reading each day.")],
         [L("可以只练一种题型吗？", "Can I drill one question type?"), L("可以。按题型练：专攻一种题型，比如排序题（★）或信息检索。", "Yes — practise by question type: drill one format, such as sentence order (★) or information retrieval.")],
         [L("答完能看到什么解析？", "What do I see after answering?"), L("答完立刻看正确答案为什么对、每个错误选项为什么错，并链到讲这个语法点的课文；还可以让 AI 针对你选的选项讲解。", "After each answer: why the right option is right and why each wrong one is wrong, with a link to the lesson that teaches the point — and an AI explanation of the option you picked.")],
-        [L("错题本怎么用？", "How does the review list work?"), L("答错、点了「不会」或答对后点「其实是猜的」的题，当天、3 天后、7 天后再考你，答对才移出。", "Questions you miss, mark “I don’t know”, or flag “I guessed” after getting right come back the same day, after 3 days and after 7 days, until you get them right.")],
+        [L("错题本怎么用？", "How does the review list work?"), L("答错、点了「不会」或答对后点「其实是猜的」的题，都会进错题本，系统会自动安排复习：答错和不会的马上就可以复习，猜对的过一天。复习时答对，隔 3 天、再隔 7 天各考一次，都答对才移出；又答错就从头来。", "Questions you miss, mark “I don’t know”, or flag “I guessed” go on the list and their review is scheduled for you: a miss can be reviewed at once, a guess a day later. Right at review, a question is asked again after 3 days and then after 7 more, and leaves the list once all are right; a new miss starts it over.")],
         officialQA,
         [L("和真题有多像？", "How close is it to the real JLPT?"), L(`题型、题干格式和难度按 ${level} 真题设计，${level === "N5" || level === "N4" ? "语法和阅读带振假名" : "和真考一样不带振假名"}。题目全部原创，不是真题。`, `Item types, layout and difficulty follow the real ${level}; ${level === "N5" || level === "N4" ? "grammar and reading carry furigana, as on the test" : "there's no furigana, as on the test"}. All questions are original, not past papers.`)],
         [L("有听力吗？", "Is there listening?"), ck ? L("有。点播放听一段录音（可以重听），答完看带振假名和翻译的原文，每句都能单独重播。", "Yes. Play the recording (as often as you like), answer, then read the transcript with furigana and a translation, and replay any line on its own.") : L("还没有，听力题在规划中。", "Not yet; listening questions are planned.")],
@@ -6803,7 +6803,7 @@ ${typeTips(keys, reading ? "jlpt-reading-tips" : "jlpt-vocabulary-grammar-tips",
 <li>${L("答完马上看正确答案为什么对、每个错误选项为什么错，还可以让 AI 针对你选的选项讲解。", "After each answer, see why the right option is right and why each wrong one is wrong, and ask the AI about the option you picked.")}</li>
 ${gram ? `<li>${L(`解析里有链接，直接到讲这个语法点的课文。想先学再练，从 <a href="${SITE_PATH}${level}/">${level} 语法课程</a>开始。`, `Each explanation links to the lesson that teaches the point. To study first, start with the <a href="${SITE_PATH}${level}/">${level} grammar lessons</a>.`)}</li>` : ""}
 ${reading ? `<li>${L("做完一篇的最后一题后，可以看全文翻译。短文、中篇和长篇还能听全文朗读。", "After the last question on a passage, read the full translation. Most passages can also be played aloud.")}</li>` : ""}
-<li>${L("答错或点了「不会」的题会进错题本，过几天再考你。", "Questions you miss or mark “I don’t know” come back a few days later.")}</li>
+<li>${L("答错或点了「不会」的题会进错题本，系统会自动安排复习。", "Questions you miss or mark “I don’t know” go on a review list, and their review is scheduled for you.")}</li>
 <li>${L("进度保存在这个浏览器里，不用注册；想在手机和电脑之间同步，可以在右上角登录。", "Progress stays in this browser, no account needed; sign in (top right) to sync it across your devices.")}</li>
 </ul>
 <h2>${L("常见问题", "Questions")}</h2>
@@ -6839,7 +6839,7 @@ ${typeTips(ckTypes, "jlpt-listening-tips", "JLPT 听力做题技巧", "JLPT list
 <li>${L(`语速：${pace}。`, `Speed: ${pace}.`)}</li>
 <li>${L("答完显示原文：日语带振假名，附中文翻译，每一句都能单独重播，听不出来的地方对着原文再听。", "After answering, the transcript appears: Japanese with furigana and a translation, and any line can be replayed on its own, so you can match what you missed to the text.")}</li>
 <li>${L("每个选项都有解析：为什么对，错的选项错在哪里（常见的陷阱是先说的答案被后面推翻）。", "Every option is explained: why the answer is right and where each wrong one goes wrong (a favourite trap is an answer given first and changed later).")}</li>
-<li>${L("答错或猜对的题进错题本，过几天再考你。进度保存在这个浏览器里，不用注册。", "Questions you miss or guess come back in a review list a few days later. Progress stays in this browser; no account needed.")}</li>
+<li>${L("答错或猜对的题进错题本，系统会自动安排复习。进度保存在这个浏览器里，不用注册。", "Questions you miss or guess go on a review list, and their review is scheduled for you. Progress stays in this browser; no account needed.")}</li>
 </ul>
 <h2>${L("常见问题", "Questions")}</h2>
 <dl>
@@ -7117,14 +7117,14 @@ r.addEventListener('play',function(e){var it=e.target.closest&&e.target.closest(
         title: `JLPT ${level} Practice Test — ${plus(count)} Free Questions, No Sign-up`,
         desc: `Free JLPT ${level} practice: ${count} exam-style questions — ${ckLevels.includes(level) ? "listening with audio, " : ""}kanji, vocabulary, grammar and reading — with an explanation for every option.`,
         h1: `JLPT ${level} Practice Test`, crumb: `${level} Practice`,
-        lead: `Exam-style ${level} questions in every format of the test${ckLevels.includes(level) ? ", listening included" : " except listening"}. The ones you miss come back a few days later.`,
+        lead: `Exam-style ${level} questions in every format of the test${ckLevels.includes(level) ? ", listening included" : " except listening"}. Each comes with a full explanation, and the ones you miss are scheduled for review automatically.`,
         nav: navLinks(practiceId, true),
       },
       zh: {
         title: `JLPT ${level} 练习题在线做（免费 ${plus(count)} 道）- 题型同真题${ckLevels.includes(level) ? "，含听力" : ""}，免注册`,
         desc: `免费 JLPT ${level} 练习：${count} 道仿真题，覆盖${ckLevels.includes(level) ? "听力（带音频）、" : ""}汉字读音、词汇、语法、句子排序和阅读，即时判分，每个错误选项都有解析，错题本按间隔重复自动复习。`,
         h1: `JLPT ${level} 练习题`, crumb: `${level} 练习`,
-        lead: `${ckLevels.includes(level) ? "覆盖" : "除听力外覆盖 "}${level} 考试的全部题型${ckLevels.includes(level) ? "（含听力）" : ""}，每题都有解析，答错的过几天再考你一次。`,
+        lead: `${ckLevels.includes(level) ? "覆盖 " : "除听力外覆盖 "}${level} 考试的全部题型${ckLevels.includes(level) ? "（含听力）" : ""}，配有详细解析。系统会根据你的答题情况，自动安排错题复习。`,
         nav: navLinks(practiceId, false),
       },
     };
@@ -7803,7 +7803,7 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
 <ul>${HUB_GROUPS.map(([g, z, e]) => `<li><b>${L(z, e)}</b>${L("：", ": ")}${typesOf(g)}</li>`).join("")}</ul>
 <p>${L("括号里是只在部分级别出现的题型。题目全部原创，格式、长度和难度按各级别真题设计。", "Brackets mark item types that only some levels have. Every question is original, written to each level's format, length and difficulty.")}</p>
 <h2>${L("怎么用", "How it works")}</h2>
-<p>${L("选好级别后，可以做「今日练习」（每天一组，各部分混合），也可以按题型专练。每题答完马上判分：正确答案为什么对、每个错误选项错在哪里都有解析，语法题还链到讲这个语法点的课。答错、点了「不会」或标为猜的题进错题本，当天、3 天后、7 天后再考你，答对才移出。进度保存在这个浏览器里；登录后可以在手机和电脑之间同步。", "Pick a level, then do the daily set (a short mix of every part) or drill one item type. Each answer is marked at once, with why the right option is right and where each wrong one goes wrong; grammar questions link to the lesson that teaches the point. Questions you miss, mark “I don’t know” or flag as a guess go to a review list and come back the same day, after 3 days and after 7 days, until you get them right. Progress stays in this browser; sign in to sync it between phone and computer.")}</p>
+<p>${L("选好级别后，可以做「今日练习」（每天一组，各部分混合），也可以按题型专练。每题答完马上判分：正确答案为什么对、每个错误选项错在哪里都有解析，语法题还链到讲这个语法点的课。答错、点了「不会」或标为猜的题进错题本，系统会自动安排复习：复习时答对，隔 3 天、再隔 7 天各考一次，都答对才移出。进度保存在这个浏览器里；登录后可以在手机和电脑之间同步。", "Pick a level, then do the daily set (a short mix of every part) or drill one item type. Each answer is marked at once, with why the right option is right and where each wrong one goes wrong; grammar questions link to the lesson that teaches the point. Questions you miss, mark “I don’t know” or flag as a guess go to a review list, and their review is scheduled for you: right at review, a question is asked again after 3 days and then after 7 more, and leaves the list once all are right. Progress stays in this browser; sign in to sync it between phone and computer.")}</p>
 <h2>${L("选哪个级别", "Which level is yours")}</h2>
 <p>${L("JLPT 官方对各级别的描述（概括）：", "How the JLPT describes each level (summarised):")}</p>
 <ul>${HUB_LEVELS.map((l) => `<li><b>${l}</b> — ${LEVEL_CAN_DO(L)[l]}</li>`).join("")}</ul>
@@ -7865,7 +7865,7 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
 <ol>
 <li>${L("选你要考的级别。听一遍就作答，和真考一样。", "Pick the level you're taking. Listen once and answer, as on the real test.")}</li>
 <li>${L("看原文，找出没听出来的地方，单句重播，跟着读。", "Read the transcript, find what you missed, replay those lines and read along.")}</li>
-<li>${L("答错或猜对的题进错题本，过几天再练一次。", "Questions you miss or guess come back in a review list a few days later.")}</li>
+<li>${L("答错或猜对的题进错题本，系统会自动安排复习。", "Questions you miss or guess go on a review list, and their review is scheduled for you.")}</li>
 <li>${L("考前用模拟题完整做一遍，练习时间分配和作答节奏。", "Before the exam, take a full mock test to practise timing and pacing.")}</li>
 </ol>
 <h2>${L("常见问题", "Questions")}</h2>
@@ -8437,7 +8437,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
 <ul>
 <li>${L(`${total} 篇原创文章，覆盖 N5 到 N1 的全部阅读题型：短文、中文、长文、综合理解、论点理解、信息检索。`, `${total} original passages covering every reading format from N5 to N1: short, mid-length and long passages, comparison, argument and information retrieval.`)}</li>
 <li>${L("答完看每个选项的解析和全文翻译。", "After answering, every option is explained and the whole passage is translated.")}</li>
-<li>${L("答错的题进错题本，过几天再练。", "Questions you miss come back in a review list a few days later.")}</li>
+<li>${L("答错的题进错题本，系统会自动安排复习。", "Questions you miss go on a review list, and their review is scheduled for you.")}</li>
 </ul>
 <h2>${L("各级别的阅读有什么不同", "How reading differs by level")}</h2>
 <div class="table-scroll"><table><tr><th>${L("级别", "Level")}</th><th>${L("考试时间", "Time on the test")}</th><th>${L("振假名", "Furigana")}</th><th>${L("计分", "Scored")}</th><th>${L("这里的题", "Here")}</th></tr>${ORDER5.map((l) => {
@@ -8483,7 +8483,7 @@ ${(() => {
     })()}
 <p>${L("「—」表示这个级别的真考没有这种题型。汉字读音和写法考的是认字；选词填空、同义句和用法考的是词的意思和搭配，越往上占比越大。", "“—” means the level's real test has no such item. Kanji reading and writing test whether you know the characters; word in context, paraphrase and usage test meaning and collocation, and weigh more at higher levels.")}</p>
 <h2>${L("怎么用", "How it works")}</h2>
-<p>${L("每天做一组，或者只练一种题型（比如只练汉字读音）。答完马上看每个选项为什么对、为什么错。题目里不认识的词可以点开看读音和意思，加入生词本；生词本用单词卡按 1、3、7、14、30 天的间隔复习。答错的题进错题本，过几天再考你。", "Do a daily set, or drill one item type — kanji readings only, say. After each answer, see why every option is right or wrong. Tap a word you don't know in the question to see its reading and meaning and add it to your word list, which you review with flashcards at 1, 3, 7, 14 and 30 days. Questions you miss come back a few days later.")}</p>
+<p>${L("每天做一组，或者只练一种题型（比如只练汉字读音）。答完马上看每个选项为什么对、为什么错。题目里不认识的词可以点开看读音和意思，加入生词本；生词本用单词卡按 1、3、7、14、30 天的间隔复习。答错的题进错题本，系统会自动安排复习。", "Do a daily set, or drill one item type — kanji readings only, say. After each answer, see why every option is right or wrong. Tap a word you don't know in the question to see its reading and meaning and add it to your word list, which you review with flashcards at 1, 3, 7, 14 and 30 days. Questions you miss go on a review list, and their review is scheduled for you.")}</p>
 <p>${L("适合考前补文字词汇的人：这部分题多、每题只有一个词或一句话，做得快才能把时间留给阅读。也适合想检验自己某个级别词汇量的人。", "For anyone shoring up vocabulary before the exam: it's many short items, and answering them quickly leaves time for reading. It also works as a check on your vocabulary at a level.")}</p>
 <h2>${L("常见问题", "Questions")}</h2>
 <dl>${faqFree(L)}</dl>
@@ -10335,6 +10335,8 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-info { min-width: 0; font-size: .95rem; line-height: 1.6; color: var(--text-muted); overflow-wrap: anywhere; }
 .hd-info b { color: var(--text-strong); font-variant-numeric: tabular-nums; }
 .hd-info .hd-n { white-space: nowrap; }
+.hd-nr { display: none; }
+@media (max-width: 600px) { .hd-wd { display: none; } .hd-nr { display: inline; } }
 .hd-info small { display: block; font-size: .82rem; line-height: 1.5; color: var(--text-muted); }
 .hd-sum { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.5rem; margin: -.2rem -.6rem; padding: .2rem .6rem; border: 0; border-radius: var(--radius); background: none; color: inherit; font: inherit; line-height: inherit; text-align: left; cursor: pointer; }
 .hd-sum:hover { background: var(--ui-soft); }
