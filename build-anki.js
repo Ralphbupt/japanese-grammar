@@ -911,10 +911,10 @@ function shareApkg(link, filename) {
     if (cards.length) fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${level.toLowerCase()}-cards.json`), JSON.stringify(cards), "utf-8");
   }
   // /my-grammar/ (site/my-grammar.js): every level's cards in one small index —
-  // [id, ref, lesson, term zh, term en, gloss zh, gloss en] — the full card file
+  // [id, ref, lesson, term zh, term en, gloss zh, gloss en, has a fill-in card] — the full card file
   // is fetched only for the levels being studied.
   fs.writeFileSync(path.join(__dirname, "dist", "quiz", "grammar-index.json"), JSON.stringify(Object.fromEntries(Object.entries(onlineCards).map(([level, cards]) =>
-    [level, cards.filter((c) => c.ref).map((c) => [c.id, c.ref, c.lesson, c.term.zh, c.term.en, c.desc.zh, c.desc.en])]))), "utf-8");
+    [level, cards.filter((c) => c.ref).map((c) => [c.id, c.ref, c.lesson, c.term.zh, c.term.en, c.desc.zh, c.desc.en, c.cloze && c.cloze.length ? 1 : 0])]))), "utf-8");
   fs.writeFileSync(
     path.join(OUT_DIR, ".cards.json"),
     JSON.stringify(cardCache),

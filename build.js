@@ -556,8 +556,9 @@ const goOnHtml = (level, ids) => `<a class="gh-go" id="gh-go" data-nav="continue
 const HOME_TRY_SLOT = "<!--home-try-->";
 // The returning reader's home (site/home-dash.js) with what is due (site/today.js), inline before
 // the hero; progress-index.json's address is known only after the question banks are built.
+const WORD_COUNT = {};   // N5: how many different words its study page (/n5-words/) has
 const HOME_DASH_SLOT = "<!--home-dash-->";
-const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json"></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
+const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json" data-words='${JSON.stringify(WORD_COUNT)}'></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
 // Lesson pages: which lesson, and how far, for 继续学习 on the home page (jp_last_lesson, this
 // browser only). Written when the page is left, after ten seconds on it.
 const lessonSeenHtml = (l, next) => {
@@ -4158,7 +4159,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
   }
   // Before quiz.js has run: what the address asks for (#start=… takes up the page's own set, so its own row).
   function hashFrom() {
-    if (!curLv || !/^n[1-5]-(practice|vocabulary|grammar|listening|reading)$/.test(slug)) return '';
+    if (!curLv || !/^n[1-5]-(practice|vocabulary|grammar|listening|reading|words|cards)$/.test(slug)) return '';
     var h = location.hash;
     for (var i = 0; i < NAV.hash.length; i++) if (new RegExp(NAV.hash[i][0]).test(h)) return NAV.hash[i][1];
     return '';
@@ -6352,7 +6353,7 @@ ${AI_SCRIPT}
   const VL_JS_HASH = require("crypto").createHash("md5").update(VL_JS).digest("hex").slice(0, 8);
   fs.mkdirSync(path.join(__dirname, "dist"), { recursive: true });
   fs.writeFileSync(path.join(__dirname, "dist", "vocab-list.js"), VL_JS, "utf-8");
-  const WL_JS = fs.readFileSync(path.join(__dirname, "site", "word-list.js"), "utf-8");
+  const WL_JS = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "word-list.js"), "utf-8");
   const WL_JS_HASH = require("crypto").createHash("md5").update(WL_JS).digest("hex").slice(0, 8);
   fs.writeFileSync(path.join(__dirname, "dist", "word-list.js"), WL_JS, "utf-8");
   const WR_JS = fs.readFileSync(path.join(__dirname, "site", "writing.js"), "utf-8");
@@ -7504,6 +7505,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     if (WORDS_LIVE) {
       const TIERS = studyTiers(lv), WL = TIERS.flat(), n = WL.length, askedN = TIERS[0].length, testOnly = WL.filter((x) => x.src === "test").length, noZh = WL.filter((x) => x.nozh).length;
       const WL_CH = 200, WL_G = 20;
+      WORD_COUNT[level] = new Set(WL.map((x) => x.w)).size;
       const num = (x) => x.toLocaleString("en-US");
       const wEsc = (x) => String(x == null ? "" : x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       const meta = {
@@ -7594,7 +7596,7 @@ ${tiers}
 </div></div>
 <script src="${SITE_PATH}word-list.js?v=${WL_JS_HASH}" defer></script>
 <section class="quiz-about" data-wv="study"><h2>${t2("学过的词怎么复习", "How words come back")}</h2>
-<p>${t2(`学过的词会在 1、3、7、14、30 天后回来复习，都记得就算掌握。进度存在这个浏览器里，登录后在各设备间同步，到期时也会出现在首页的<a href="${SITE_PATH}#today">今日复习</a>里。`, `A word you have learned comes back after 1, 3, 7, 14 and 30 days; remembered every time, it counts as learned. Progress is kept in this browser, synced across devices when you sign in, and due words are part of <a href="${SITE_PATH}#today">today's review</a> on the home page.`)}</p></section>
+<p>${t2(`学过的词会在 1、3、7、14、30 天后回来复习，都记得就算掌握。复习会自动安排好，在首页的<a href="${SITE_PATH}#today">背单词</a>里就能接着学。进度存在这个浏览器里，登录后在各设备间同步。`, `A word you have learned comes back after 1, 3, 7, 14 and 30 days; remembered every time, it counts as learned. Reviews are planned for you: carry on from <a href="${SITE_PATH}#today">Words</a> on the home page. Progress is kept in this browser and synced across devices when you sign in.`)}</p></section>
 <section class="quiz-about" data-wv="list"><h2>${t2("这些词是怎么排的", "How the words are ordered")}</h2>
 <p>${t2(`先学真题考过的 ${num(askedN)} 个（2010–2026 年 ${level} 真题的文字词汇部分，考得多的在前，×2 表示考过 2 次），再学本站练习题里用到的，最后是词表里其余的。同一段里的顺序是打乱的，免得一组全是あ开头的词。每个词有读音、意思、一句日文释义和一个例句；点一下词可以看。`, `First the ${num(askedN)} words that real tests asked (the vocabulary sections of the 2010–2026 ${level} tests, most asked first; ×2 = asked twice), then the ones our practice questions use, then the rest of the list. Inside a part the order is mixed, so a group is not twenty words starting with あ. Every word has its reading, meaning, a one-line definition in Japanese and an example; tap a word to see them.`)}</p>
 <p>${t2(`JLPT 从 2010 年起不再公布官方词表。范围用的是通行的 ${level} 词表（Jonathan Waller 整理，<a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>，CC BY），共 ${num(n - testOnly)} 个，一个词在几个级别都出现时算在最容易的那一级；另外加上 ${level} 真题考过、词表里没有的 ${num(testOnly)} 个。释义和例句是本站编写的。`, `The JLPT has published no official word list since 2010. The range is the commonly used ${level} list (compiled by Jonathan Waller, <a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>, CC BY), ${num(n - testOnly)} words — a word listed for several levels counts at the easiest — plus ${num(testOnly)} that real ${level} tests asked and the list does not have. Meanings and examples are written for this site.`)}</p></section>`;
@@ -10325,8 +10327,10 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 /* 今日学习: one card, a row a task — icon and name, what there is, the button; the kinds of the review open under
    its row. Then small entries. */
 .hd-today { scroll-margin-top: 1rem; }
-#home-dash ul.hd-tasks, #home-dash ul.hd-cats { list-style: none; margin: 0; padding: 0; }
-.hd-task { display: grid; grid-template-columns: minmax(10.5rem, auto) minmax(0, 1fr) auto; align-items: center; gap: 0 1.4rem; margin: 0; padding: .8rem 0; }
+#home-dash ul.hd-tasks { list-style: none; margin: 0; padding: 0; }
+.hd-task { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr) auto; align-items: center; gap: 0 1.4rem; margin: 0; padding: .8rem 0; }
+html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
+.hd-task h3 { white-space: nowrap; }
 .hd-task + .hd-task { border-top: 1px solid var(--border); }
 .hd-task:first-child { padding-top: .1rem; }
 .hd-task:last-child { padding-bottom: 0; }
@@ -10335,25 +10339,13 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-info { min-width: 0; font-size: .95rem; line-height: 1.6; color: var(--text-muted); overflow-wrap: anywhere; }
 .hd-info b { color: var(--text-strong); font-variant-numeric: tabular-nums; }
 .hd-info .hd-n { white-space: nowrap; }
-.hd-nr { display: none; }
-@media (max-width: 600px) { .hd-wd { display: none; } .hd-nr { display: inline; } }
 .hd-info small { display: block; font-size: .82rem; line-height: 1.5; color: var(--text-muted); }
-.hd-sum { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.5rem; margin: -.2rem -.6rem; padding: .2rem .6rem; border: 0; border-radius: var(--radius); background: none; color: inherit; font: inherit; line-height: inherit; text-align: left; cursor: pointer; }
-.hd-sum:hover { background: var(--ui-soft); }
-.hd-chev { flex: none; width: 1.1rem; height: 1.1rem; color: var(--ui); transition: transform .15s; }
-.hd-sum[aria-expanded="true"] .hd-chev { transform: rotate(180deg); }
 .hd-act { display: flex; align-items: center; gap: 1.1rem; justify-self: end; }
 .hd-act .hd-btn { white-space: nowrap; }
 .hd-okay { display: inline-flex; align-items: center; gap: .3rem; font-size: .92rem; font-weight: 600; color: var(--text-strong); white-space: nowrap; }
 .hd-ck-i { width: 1.1rem; height: 1.1rem; color: var(--ui); }
 .hd-again { display: inline-flex; align-items: center; min-height: 2.5rem; font-size: .92rem; color: var(--link); text-decoration: none; white-space: nowrap; }
-.hd-again:hover, .hd-cat-go:hover { text-decoration: underline; }
-.hd-cats { grid-column: 2 / -1; }
-#home-dash ul.hd-cats { margin: .5rem 0 .1rem; padding-left: 1rem; border-left: 2px solid var(--border); }
-.hd-cats li { display: grid; grid-template-columns: minmax(6rem, auto) minmax(0, 1fr) auto; align-items: center; gap: 0 1rem; margin: 0; font-size: .92rem; }
-.hd-cat-k { color: var(--text); }
-.hd-cat-n { color: var(--text-muted); font-variant-numeric: tabular-nums; }
-.hd-cat-go { display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 .2rem 0 .8rem; color: var(--link); text-decoration: none; white-space: nowrap; }
+.hd-again:hover { text-decoration: underline; }
 .hd-sk { display: block; width: 11rem; max-width: 100%; height: 1.1rem; border-radius: 6px; background: var(--chip-bg); }
 .hd-sk-b { width: 7.4rem; height: 2.5rem; border-radius: var(--radius); }
 .hd-sub { margin: 0 0 .9rem; font-size: .88rem; line-height: 1.6; color: var(--text-muted); }
@@ -10410,13 +10402,24 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 /* Phones: a task's name over what there is of it, its button at the side; the question about the exam, while unanswered, goes last. Things to tap: 44px. */
 @media (max-width: 768px) { .hd-grid .hd-goal.hd-ask { order: 9; } #home-dash { padding-top: .8rem; } #home-dash h1 { font-size: 1.4rem; margin-bottom: .8rem; } .hd-grid { gap: 1.25rem; } .hd-card { padding: 1rem; } .hd-go a, .hd-go a.hd-first { gap: .6rem; padding: .8rem; } .hd-go a b { font-size: .98rem; } .hd-go a.hd-first i { padding: .45rem .75rem; } }
 @media (max-width: 600px) {
-  .hd-btn, .hd-pick button, .hd-again, .hd-cat-go { min-height: 44px; }
-  .hd-task { grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .8rem; }
+  .hd-btn, .hd-pick button, .hd-again { min-height: 44px; }
+  .hd-task, html[lang="en"] .hd-task { grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .8rem; }
   .hd-act { grid-column: 2; grid-row: 1; }
   .hd-info { grid-column: 1 / -1; }
-  .hd-sum { min-height: 44px; margin: 0 -.5rem; padding: .2rem .5rem; }
-  .hd-cats { grid-column: 1 / -1; }
   .hd-act .hd-btn { padding: 0 .9rem; }
+  .hd-task h3 { white-space: normal; line-height: 1.3; }
+  .hd-task h3 span { min-width: 0; }
+  .hd-task h3 i { white-space: nowrap; }
+  html[lang="en"] .hd-task { column-gap: .5rem; }
+  html[lang="en"] .hd-task h3 { gap: .5rem; font-size: .92rem; }
+  html[lang="en"] .hd-task h3 i, html[lang="en"] .hd-ar { display: none; }
+  html[lang="en"] .hd-act .hd-btn { padding: 0 .75rem; }
+  .hd-task:has(.hd-again) .hd-act { display: contents; }   /* done: the tick beside the name, the link under it */
+  .hd-task:has(.hd-again) .hd-info { grid-column: 1; }
+  .hd-task .hd-okay { grid-column: 2; grid-row: 1; justify-self: end; }
+  .hd-task .hd-again { grid-column: 2; grid-row: 2; justify-self: end; }
+  @media (max-width: 380px) { .hd-task h3 i { display: none; } }
+  @media (max-width: 350px) { .hd-task h3 { gap: .45rem; font-size: .92rem; } .hd-act .hd-btn { padding: 0 .65rem; } }
   .hd-goal-t { gap: .6rem 1rem; }
   .hd-goal-t > div { min-width: 0; }
   .hd-goal .hd-ex { font-size: 1rem; }

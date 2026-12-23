@@ -117,7 +117,7 @@
     if (MOCK || PAST || (!CARDS && !app._booted)) return;
     var raw = rawNow(), own = AT_HOME && !CARDS && !WRONG && kept(HERE), was = S.session;
     if (raw === RAW && why !== 'day' && (!AT_HOME || CARDS || WRONG || (own ? own.t + '.' + own.i : '') === (was ? was.t + '.' + was.i : ''))) return;
-    if (CARDS) { if (AT_HOME && C.length) { RAW = raw; S = load(); cardsHome(); } return; }
+    if (CARDS) { if (CTD) { RAW = raw; S = load(); return; } if (AT_HOME && C.length) { RAW = raw; S = load(); cardsHome(); } return; }
     RAW = raw;
     var mine = S.session; S = load(); S.session = mine;
     if (WRONG) return void wqIndex().then(function () { if (WQL && wqSigOf(wqAll()) !== wqSig) wqList(window.scrollY); }, function () {});
@@ -1355,10 +1355,11 @@
   // ─── 今日复习: the questions of the run (site/today.js, T.run) ───
   // What comes after this level's: the next level's questions, else what else is due, else back.
   function todayNext() {
-    var q = T.run().q, l = T.firstLv(q), R = T.round(), b = FROM && FROM.b, bk = T.back(b, EN);
-    var home = '<button class="q-btn' + (l || R.n ? '' : ' q-btn-primary') + '" data-act="home">' + bk.tx + '</button>';
+    var q = T.run().q, l = T.firstLv(q), R = T.round(), b = FROM && FROM.b, bk = T.back(b, EN), one = (T.plan() || {}).k === 'q';   // one: begun as 错题复习, words and grammar are tasks of their own
+    var more = one ? R.due.q : R.n;
+    var home = '<button class="q-btn' + (l || more ? '' : ' q-btn-primary') + '" data-act="home">' + bk.tx + '</button>';
     if (l) return '<a class="q-btn q-btn-primary" data-rvgo href="' + LESSON_BASE + l.toLowerCase() + '-practice/#today' + (b ? '=' + b : '') + '">' + t('接着做 ' + l + ' 的错题 · ' + q[l].length, 'On to ' + l + ' · ' + q[l].length) + ' →</a>' + home;
-    if (R.n) return '<a class="q-btn q-btn-primary" data-rvgo href="' + LESSON_BASE + T.href('', b) + '">' + t('继续复习', 'Continue the review') + ' →</a>' + home;
+    if (more) return '<a class="q-btn q-btn-primary" data-rvgo href="' + LESSON_BASE + T.href(one ? 'q' : '', b) + '">' + t('继续复习', 'Continue the review') + ' →</a>' + home;
     return home;
   }
   // From one part of the review to the next in the same history entry: the browser's Back leaves the review whole.
@@ -2571,7 +2572,7 @@
   // Plain rules, nothing asked of a server: `wrong` = missed, `bad` = missed or guessed.
   function rsAdvice(pct, wrong, bad) {
     // Today's review has no other set to take: what happens to the missed ones is all there is to say.
-    if (S.session.kind === 'today') return wrong ? t('答错的题还在今天的复习里，看完解析可以再复习一次。', 'What you missed stays in today’s review: read the explanations, then go over it once more.') : bad ? t('都答对了，猜对的题明天会再出现一次。', 'All right; the guessed ones come back tomorrow.') : t('全部答对。', 'All correct.');
+    if (S.session.kind === 'today') return wrong ? t('答错的题还会留在「错题复习」里，看完解析可以再复习一次。', 'What you missed stays with the questions to review: read the explanations, then go over it once more.') : bad ? t('都答对了，猜对的题明天会再出现一次。', 'All right; the guessed ones come back tomorrow.') : t('全部答对。', 'All correct.');
     if (!bad) return t('全部答对。可以再来一组，或者换一个题型试试。', 'All correct. Take another set, or try a different question type.');
     if (!wrong) return t('都答对了，其中有猜对的：重做一遍确认一下。', 'All right, some of them guessed: redo those to make sure.');
     var en = wrong > 1 ? 'the ' + wrong + ' you missed' : 'the one you missed';
@@ -3815,7 +3816,44 @@
   var MIN_EASE = 1.3, DAY_MS = 86400e3;
   var C = [], cq = null;                  // all grammar points; the card on screen { key, c, kind, ex }
   function cardsLoad() {
-    fetch(app.getAttribute('data-src')).then(function (r) { return r.json(); }).then(function (d) { C = d; cardsHome(); }).catch(loadFail);
+    window.addEventListener('hashchange', function () { if (location.hash === '#today' && !CTD) location.reload(); });
+    if (location.hash === '#today') { CTD = {}; from('today', '', '', T.came(T.back('', EN).u)); view(false); app.innerHTML = '<p class="q-muted q-loading">' + t('载入中…', 'Loading…') + '</p>'; }
+    fetch(app.getAttribute('data-src')).then(function (r) { return r.json(); }).then(function (d) { C = d; if (CTD) return cardsToday(true); cardsHome(); }).catch(loadFail);
+  }
+  // ─── 背语法 of the home page: /nX-cards/#today (aileen, Phase 5.3.2, 2026-12-24) ───
+  // The same cards and buttons, begun at once: what is due — of every level, points added to 语法本 with them; T.take('g')
+  // in today.js, at most 15 at a time —, then today's new cards of this level, then the ones just met once more. Leaving
+  // it leads home; a reload, or opening it again, goes on with what is left. CTD[level] = the cards of another level by id.
+  var CTD = null;
+  function cardsToday(first) {
+    var fail = function () { app.innerHTML = '<p class="q-muted">' + t('没有载入成功，学习记录没有受影响。', 'Couldn’t load the cards; your record is as it was.') + '</p><p class="q-next"><button class="q-btn q-btn-primary" data-act="c-more">' + t('重试', 'Try again') + '</button> <button class="q-btn" data-act="c-home">' + backTx() + '</button></p>'; };
+    return Promise.all([T.load(null, GIX), first ? T.sync() : null]).then(function () {
+      var q = T.take('g'), lvs = {};
+      q.g.concat(q.c, q.pend).forEach(function (x) { if (x[1] !== LEVEL && !CTD[x[1]]) lvs[x[1]] = 1; });
+      return Promise.all(Object.keys(lvs).map(function (l) { return fetch(app.getAttribute('data-src').replace(/n[1-5](?=-cards)/, l.toLowerCase())).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (d) { CTD[l] = d; }); }));
+    }).then(function () { track('cards_start', { level: LEVEL, from: 'home', kinds: (cardKinds().r ? 'r' : '') + (cardKinds().c ? 'c' : '') }); nextCard(); }).catch(fail);
+  }
+  function unitOf(x) {   // [key, level] → a card to show
+    var id = x[0].replace(/\|c$/, ''), c = (x[1] === LEVEL ? C : CTD[x[1]] || []).filter(function (c) { return c.id === id; })[0], z = x[0] !== id;
+    return c && (!z || (c.cloze && c.cloze.length)) ? { key: x[0], c: c, kind: z ? 'c' : 'r', lv: x[1] } : null;
+  }
+  function todayQueue() {
+    var q = T.take('g', false), W = T.study('g', LEVEL), n = Date.now(), have = {}, un = function (xs) { return xs.map(unitOf).filter(Boolean); };
+    var learn = un(q.pend), run = un(q.g.concat(q.c)); T.due(S).g.forEach(function (x) { have[x[0]] = 1; });
+    // a card missed in this run comes again within minutes, like the new ones
+    for (var k in CTD.again) if (S.cards[k] && S.cards[k].s === 'learn' && !learn.concat(run).some(function (u) { return u.key === k; })) learn.push(CTD.again[k]);
+    var due = run.concat(learn.filter(function (u) { return S.cards[u.key].due <= n; })).sort(function (a, b) { return ((S.cards[a.key] || {}).due || 0) - ((S.cards[b.key] || {}).due || 0); });
+    return { all: run, due: due, fresh: units().filter(function (u) { return !S.cards[u.key] && !have[u.key]; }).slice(0, W.fresh), learning: learn, more: q.more };
+  }
+  function todayEnd() {
+    view(false); cq = null;
+    var q = T.take('g', false), n = q.more + q.g.length + q.c.length, u = cardKinds().c || q.c.length, d = CTD.did || { n: 0, r: 0 };
+    var b = function (act, tx, main) { return '<button class="q-btn' + (main ? ' q-btn-primary' : '') + '" data-act="' + act + '">' + tx + '</button>'; };
+    var did = [d.r ? t('复习 ' + d.r + ' 张', d.r + ' reviewed') : '', d.n ? t('新学 ' + d.n + ' 张', d.n + ' new') : ''].filter(Boolean).join(' · ');
+    app.innerHTML = '<div class="q-card q-cd-end"><h2>' + (n ? t('这一轮学完了', 'Round done') : ICO_DONE + t('今日语法学习已完成', 'Today’s grammar is done')) + '</h2>' + (did ? '<p>' + did + '</p>' : '') +
+      (n ? '<p class="q-muted">' + t('还有 ' + n + (u ? ' 张语法卡' : ' 个语法点') + '待复习。', n + ' more to review.') + '</p>' : '') +
+      '<p class="q-next">' + (n ? b('c-more', t('继续复习', 'Continue the review') + ' →', 1) + ' ' : '') + b('c-home', backTx(), !n) + '</p></div>';
+    toTop();
   }
   function cday() { return S.cardDays[today()] || (S.cardDays[today()] = { n: 0, r: 0 }); }
   function newLimit() { return S.prefs.newCards || 10; }
@@ -3830,6 +3868,7 @@
     return out;
   }
   function cardQueue() {
+    if (CTD) return todayQueue();
     var n = Date.now(), all = units();
     var due = all.filter(function (u) { var x = S.cards[u.key]; return x && x.due <= n; }).sort(function (a, b) { return S.cards[a.key].due - S.cards[b.key].due; });
     var fresh = all.filter(function (u) { return !S.cards[u.key]; }).slice(0, Math.max(0, newLimit() - cday().n));
@@ -3884,10 +3923,10 @@
     // card due within a few minutes rather than ending the session early.
     var u = q.due[0] || q.fresh[0];
     if (!u) u = q.learning.filter(function (x) { return S.cards[x.key].due - n < 20 * 60e3; }).sort(function (a, b) { return S.cards[a.key].due - S.cards[b.key].due; })[0];
-    if (!u) { cq = null; track('cards_done', { level: LEVEL }); return cardsHome(); }
+    if (!u) { cq = null; track('cards_done', { level: LEVEL }); return CTD ? todayEnd() : cardsHome(); }
     var c = u.c, x = S.cards[u.key];
-    cq = { key: u.key, c: c, kind: u.kind, ex: u.kind === 'c' ? c.cloze[Math.floor(Math.random() * c.cloze.length)] : null };
-    var h = '<div class="q-top"><button class="q-link" data-act="c-home">‹ ' + t('返回', 'Back') + '</button><span class="q-muted">' + t('新 ', 'New ') + q.fresh.length + ' · ' + t('待复习 ', 'Due ') + q.due.length + '</span></div>' +
+    cq = { key: u.key, c: c, kind: u.kind, lv: u.lv || LEVEL, u: u, ex: u.kind === 'c' ? c.cloze[Math.floor(Math.random() * c.cloze.length)] : null };
+    var h = '<div class="q-top"><button class="q-link" data-act="c-home">‹ ' + backTx() + '</button><span class="q-muted">' + t('新 ', 'New ') + q.fresh.length + ' · ' + t('待复习 ', 'Due ') + q.due.length + '</span></div>' +
       '<div class="q-card q-flash"><p class="q-muted q-flash-tag">' + (u.kind === 'c' ? t('填空', 'Fill-in') + ' · ' : '') + (x ? (x.s === 'learn' ? t('学习中', 'Learning') : t('复习', 'Review')) : t('新卡', 'New')) + ' · ' + c.lesson.replace('lesson', 'Lesson ') + '</p>';
     if (u.kind === 'c') {
       h += '<div class="q-flash-cloze" lang="ja">' + cq.ex.ja.replace(/<b class="cl">[\s\S]*?<\/b>/g, '<span class="q-cl">？</span>') + '</div>' +
@@ -3952,7 +3991,7 @@
         return '<li><span lang="ja">' + e.ja + '</span>' + audioBtn(e.audio) + '<br><span class="q-muted">' + esc(EN ? e.en : e.zh) + '</span></li>';
       }).join('') + '</ul>';
     }
-    h += '<p class="q-refs">' + ICO_BOOK + '<a href="' + LESSON_BASE + c.lesson + '/" target="_blank" rel="noopener">' + t('看课文', 'Open the lesson') + '</a> · <a href="' + LESSON_BASE + LEVEL.toLowerCase() + '-practice/#lesson=' + c.lesson + '" target="_blank" rel="noopener">' + t('练这一课的题', 'Practice this lesson') + '</a></p>';
+    h += '<p class="q-refs">' + ICO_BOOK + '<a href="' + LESSON_BASE + c.lesson + '/" target="_blank" rel="noopener">' + t('看课文', 'Open the lesson') + '</a> · <a href="' + LESSON_BASE + cq.lv.toLowerCase() + '-practice/#lesson=' + c.lesson + '" target="_blank" rel="noopener">' + t('练这一课的题', 'Practice this lesson') + '</a></p>';
     back.innerHTML = h; back.hidden = false;
     app.querySelector('.q-flash-hint').hidden = true;
     var names = [t('忘了', 'Again'), t('难', 'Hard'), t('记得', 'Good'), t('简单', 'Easy')];
@@ -3964,8 +4003,9 @@
     var wasNew = !S.cards[cq.key];
     S.cards[cq.key] = schedule(S.cards[cq.key], g);
     if (wasNew) cday().n++; else cday().r++;
+    if (CTD) { CTD.again = CTD.again || {}; CTD.did = CTD.did || { n: 0, r: 0 }; if (!CTD.again[cq.key]) { if (wasNew) CTD.did.n++; else CTD.did.r++; } CTD.again[cq.key] = cq.u; }   // counted once, however often it comes back
     save();
-    track('card_grade', { level: LEVEL, grade: g, isNew: wasNew, kind: cq.kind });
+    track('card_grade', { level: cq.lv, grade: g, isNew: wasNew, kind: cq.kind });
     nextCard();
   }
   if (CARDS) {
@@ -3976,7 +4016,8 @@
       if (act === 'c-start') { track('cards_start', { level: LEVEL, kinds: (cardKinds().r ? 'r' : '') + (cardKinds().c ? 'c' : '') }); nextCard(); }
       else if (act === 'c-set') { cdSet = !cdSet; el.setAttribute('aria-expanded', cdSet); document.getElementById('cd-set').hidden = !cdSet; track('cards_settings', { level: LEVEL, on: cdSet ? 1 : 0 }); }
       else if (act === 'c-mi') { cdTip = !cdTip; el.setAttribute('aria-expanded', cdTip); document.getElementById('cd-mi').hidden = !cdTip; if (cdTip) track('cards_open', { level: LEVEL, k: 'mature' }); }
-      else if (act === 'c-home') cardsHome();
+      else if (act === 'c-home') { if (!leave()) cardsHome(); }
+      else if (act === 'c-more') cardsToday();
       else if (act === 'c-show') showBack();
       else if (act === 'c-grade') grade(+el.getAttribute('data-k'));
       else if (act === 'c-audio') sayCard(el);

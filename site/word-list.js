@@ -25,13 +25,19 @@
  * On Chinese pages a word with kanji is asked by its reading (and its sound): the characters
  * would give the meaning away. After the answer the card shows the word in full; 不认识 counts
  * as missed. GA word_grade {g, via, step, ok, q: k|w}.
- * GA wl_view {n, l, k} / wl_start {how, rev, fresh} / wl_known {n} / wl_finish {rev, fresh, min} /
+ * #today (aileen, Phase 5.3.2, 2026-12-24) = 背单词 of the home page's 今日学习: the same session, begun at once.
+ * First what is due — of every level, and words saved by hand: T.take('w') in today.js, at most 30 at a time —, then
+ * today's new words of this level, then the recall, with the words shown earlier today and not asked yet. A word of
+ * another level has no example here: { i: -1, w, r, m, a: its clip }. Leaving it leads back to where it was opened from;
+ * a reload, or opening it again, goes on with what is left.
+ * GA wl_view {n, l, k} / wl_start {how: today | home | …, rev, fresh} / wl_known {n} / wl_finish {rev, fresh, min} /
  * wl_stop {step} / result_share {k: words, how, n} (the picture of a finished round: jpTime.result) / wl_pace {n} / wl_unit {u} / wl_word / wl_search; word_grade via = level. */
 (function () {
   var box = document.getElementById('wl');
   if (!box) return;
   var EN = box.getAttribute('data-en') === '1', lv = box.getAttribute('data-lv'), LV = lv.toUpperCase(), K = 'jp_quiz_v1';
   var CH = +box.getAttribute('data-ch') || 200, BASE = box.getAttribute('data-base') || '/', DAY = 864e5, WIV = [1, 3, 7, 14, 30], PACES = [5, 10, 20, 30, 50, 75, 100];
+  var T = window.jpToday, TD = null, WX = {};   // TD = the home page's task: { u, tx, live }; WX = words of other levels
   function t(z, e) { return EN ? e : z; }
   // The page's two views (build.js WORD_VIEW_JS): 背单词, and 单词表 with ?tab=list. A session goes on behind the list.
   var VW = window.jpWordView || { list: function () { return false; }, go: function () {} };
@@ -137,18 +143,18 @@
 
   // ---- details of a word (definition in Japanese, example): loaded by chunk ----
   function chunks(xs, done) {
-    var need = {}; xs.forEach(function (x) { var c = Math.floor(x.i / CH); if (!DX[c]) need[c] = 1; });
+    var need = {}; xs.forEach(function (x) { if (x.i < 0) return; var c = Math.floor(x.i / CH); if (!DX[c]) need[c] = 1; });
     var ks = Object.keys(need); if (!ks.length) return done();
     var left = ks.length, fin = function () { if (!--left) done(); };
     ks.forEach(function (c) { fetch(BASE + 'quiz/wx/' + lv + '-' + c + '.' + (EN ? 'en' : 'zh') + '.json').then(function (r) { return r.json(); }).then(function (d) { DX[c] = d; }).catch(function () {}).then(fin); });
   }
-  function dx(x) { var c = DX[Math.floor(x.i / CH)]; return (c && c[x.i % CH]) || null; }
+  function dx(x) { if (x.i < 0) return [,,, x.a]; var c = DX[Math.floor(x.i / CH)]; return (c && c[x.i % CH]) || null; }
   function more(x) {      // under the meaning: the definition in Japanese, the example, how often it was asked
     var d = dx(x) || [];
     return (d[0] ? '<p class="wl-cj" lang="ja">' + d[0] + '</p>' : '') +
       (d[1] ? '<p class="wl-ce"><span lang="ja">' + d[1] + auBtn(d[4], 'x', t('读例句', 'Hear the example')) + '</span><span class="wl-ct">' + esc(d[2] || '') + '</span></p>' : '') + (x.n ? '<p class="wl-cn">' + t('真题考过 ' + x.n + ' 次', 'Asked ' + x.n + '× on real tests') + '</p>' : '');
   }
-  function back(x) { return '<p class="wl-cm">' + esc(x.m) + '</p>' + more(x); }
+  function back(x) { var o = TD && (live(x.w) || {}).o; return '<p class="wl-cm">' + esc(x.m) + '</p>' + (o ? '<p class="wl-cn">' + t('词源：', 'Origin: ') + esc(o) + '</p>' : '') + more(x); }
 
   // ---- four options ----
   function gloss(m) { return String(m || '').replace(/^\s*[（(][^）)]*[）)]\s*/, ''); }
@@ -176,6 +182,7 @@
   }
   function choiceCard(x, s) {
     var list = s === 'rev' ? R.rev : R.q, kq = qKind(x), key = s + ':' + R.i, k = (live(x.w) || {}).k || 0;
+    if (!gloss(x.m)) return bareCard(x, list.length);
     if (R.ck !== key) { R.ck = key; R.opts = options(x); R.ans = null; }
     var h = head(R.i + 1, list.length) + '<div class="wl-c wl-cq">';
     if (!R.ans) {
@@ -193,33 +200,73 @@
     }
     return h + '</div>';
   }
+  // A word saved without a meaning (from a page that had none): nothing to choose from, so the reader says.
+  function bareCard(x, of) {
+    return head(R.i + 1, of) + '<div class="wl-c wl-cq"><p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + '</p><p class="wl-mut">' + t('这个词保存时没有释义。还记得它的意思吗？', 'This word was saved without a meaning. Do you remember it?') + '</p><div class="wl-ca">' +
+      '<button type="button" class="wl-btn wl-big" data-act="grade" data-g="0">' + t('不记得', 'No') + '</button> <button type="button" class="wl-btn wl-main wl-big" data-act="grade" data-g="1">' + t('记得', 'Yes') + '</button></div></div>';
+  }
   function pick(o) {
     if (!R || R.ans || !R.opts) return;
     R.ans = { o: o, ok: o >= 0 && !!R.opts[o].ok }; draw();
   }
 
   // ---- a session ----
-  function start(how, rev, fresh) {
-    if (!rev.length && !fresh.length) return;
-    R = { how: how, rev: rev.slice(), fresh: fresh, learn: [], q: [], step: rev.length ? 'rev' : 'pre', i: 0, again: {}, known: {}, nRev: rev.length, nNew: 0, nKnown: 0, t0: Date.now() };
+  // pend (home's task only) = shown earlier today, not asked yet: they join the recall
+  function start(how, rev, fresh, pend) {
+    pend = pend || [];
+    if (!rev.length && !fresh.length && !pend.length) return;
+    R = { how: how, rev: rev.slice(), fresh: fresh, pend: pend, learn: [], q: pend.slice(), step: rev.length ? 'rev' : fresh.length ? 'pre' : 'test', i: 0, again: {}, known: {}, nRev: rev.length, nNew: 0, nKnown: 0, t0: Date.now() };
     ev('wl_start', { how: how, rev: rev.length, fresh: fresh.length });
     box.classList.add('wl-running'); run.hidden = false; run.innerHTML = '<p class="wl-mut">…</p>';
-    chunks(rev.concat(fresh), function () { if (R) draw(true); });
+    chunks(rev.concat(fresh, pend), function () { if (R) draw(true); });
   }
   function stop(end) {
     if (R && !end) ev('wl_stop', { step: R.step });
+    if (TD) return leaveTd();
     R = null; box.classList.remove('wl-running'); run.hidden = true; run.innerHTML = ''; paint(); home();
     var y = box.getBoundingClientRect().top; window.scrollTo(0, Math.max(0, scrollY + y - 80));
   }
+  // ---- 背单词 of the home page (#today) ----
+  function leaveTd() { if (TD.live) history.back(); else location.href = TD.u; }
+  function byWord(k) {
+    var i, e = W[k] || {}, y = WX[k];
+    for (i = 0; i < WD.length; i++) if (WD[i] && WD[i].w === k) return WD[i];
+    return { i: -1, w: k, r: e.r || (y && y[0]) || k, m: e.m || (y && y[1]) || '', a: y && (!e.r || e.r === y[0]) ? y[2] : '' };
+  }
+  // next = false: what is left, without beginning another round of reviews
+  function todayRun() {
+    var q = T.take('w'), mine = {}, lvs = {};
+    W = ld().words; WD.forEach(function (x) { mine[x.w] = 1; });
+    q.w.concat(q.pend).forEach(function (k) { var e = W[k] || {}; if (!mine[k] && !WX[k] && /^n[1-5]$/.test(String(e.lv || '').toLowerCase())) lvs[String(e.lv).toLowerCase()] = 1; });
+    return Promise.all(Object.keys(lvs).map(function (l) {
+      return fetch(BASE + 'quiz/' + l + '-wl.' + (EN ? 'en' : 'zh') + '.json').then(function (r) { return r.json(); }).then(function (d) { for (var k in d) if (!WX[k]) WX[k] = d[k]; }).catch(function () {});
+    })).then(function () { return { rev: q.w.map(byWord), pend: q.pend.map(byWord), fresh: freshList(Math.max(0, pace() - dayN())) }; });
+  }
+  function goToday(first) {
+    R = null; box.classList.add('wl-running'); run.hidden = false; run.innerHTML = '<p class="wl-mut">…</p>';
+    return (first ? T.sync() : Promise.resolve()).then(todayRun).then(function (x) {
+      if (x.rev.length + x.pend.length + x.fresh.length) start('home', x.rev, x.fresh, x.pend);
+      else { R = { how: 'home', step: 'end', i: 0, ended: 1, rev: [], fresh: [], learn: [], q: [], nRev: 0, nNew: 0, nKnown: 0, t0: Date.now() }; draw(true); }
+    });
+  }
+  // Its last card: what this round was, what is still due (another round), or that today's words are done.
+  function endToday() {
+    var L = T.take('w', false), n = L.w.length + L.more, left = freshList(1).length, did = [R.nRev ? t('复习 ' + R.nRev + ' 个', R.nRev + ' reviewed') : '', R.nNew ? t('新学 ' + R.nNew + ' 个', R.nNew + ' new') : '', R.nKnown ? t('本来就会 ' + R.nKnown + ' 个', R.nKnown + ' already known') : ''].filter(Boolean).join(' · ');
+    var b = function (act, tx, main) { return '<button type="button" class="wl-btn' + (main ? ' wl-main' : '') + '" data-act="' + act + '">' + tx + '</button>'; };
+    return '<div class="wl-c wl-cend"><p class="wl-cw">' + (n ? t('这一轮学完了', 'Round done') : t('今日单词学习已完成', 'Today’s words are done')) + '</p>' + (did ? '<p class="wl-sum">' + did + '</p>' : '') +
+      (n ? '<p class="wl-mut">' + t('还有 ' + n + ' 个单词待复习。', n + ' more word' + (n === 1 ? '' : 's') + ' to review.') + '</p>' : R.nNew ? '<p class="wl-mut">' + t('新学的词明天会回来复习。', 'The new words come back tomorrow.') + '</p>' : '') +
+      '<p class="wl-ea">' + (n ? b('more', t('继续复习', 'Continue the review') + ' →', 1) : '') + b('done', TD.tx, !n) + (!n && left ? b('extra', t('再学 ' + pace() + ' 个', 'Learn ' + pace() + ' more')) : '') +
+      (R.nNew + R.nRev && window.jpTime && window.jpTime.result ? '<button type="button" class="wl-btn wl-share" data-act="share">' + SHR + t('分享', 'Share') + '</button>' : '') + '</p></div>';
+  }
   function steps() {
     var names = [['rev', t('复习', 'Review')], ['pre', t('看新词', 'New words')], ['learn', t('学', 'Learn')], ['test', t('测', 'Recall')]], at = R.step === 'end' ? 9 : ['rev', 'pre', 'learn', 'test'].indexOf(R.step);
-    return '<ol class="wl-steps">' + names.map(function (s, i) { return (s[0] === 'rev' && !R.nRev) || (s[0] !== 'rev' && !R.fresh.length) ? '' : '<li' + (i === at ? ' class="on"' : i < at ? ' class="done"' : '') + '>' + s[1] + '</li>'; }).join('') + '</ol>';
+    return '<ol class="wl-steps">' + names.map(function (s, i) { return (s[0] === 'rev' && !R.nRev) || (s[0] !== 'rev' && !R.fresh.length && !(s[0] === 'test' && R.pend.length)) ? '' : '<li' + (i === at ? ' class="on"' : i < at ? ' class="done"' : '') + '>' + s[1] + '</li>'; }).join('') + '</ol>';
   }
   function head(n, of) { return '<div class="wl-rh"><button type="button" class="wl-link" data-act="stop">‹ ' + t('先到这里', 'Stop here') + '</button>' + steps() + '<span>' + (AU ? '<button type="button" class="wl-link wl-auto" data-act="auto" aria-pressed="' + autoOn() + '" title="' + t('翻开单词时自动读一遍', 'Read each word aloud when it is shown') + '">' + SPK + t('自动', 'Auto') + '</button> ' : '') + (of ? n + ' / ' + of : '') + '</span></div>'; }
   function draw(toTop) {
     var h = '', x, s = R.step;
     if (s === 'rev') {
-      if (R.i >= R.rev.length) { R.step = R.fresh.length ? 'pre' : 'end'; R.i = 0; return draw(true); }
+      if (R.i >= R.rev.length) { R.step = R.fresh.length ? 'pre' : R.pend.length ? 'test' : 'end'; R.i = 0; return draw(true); }
       x = R.rev[R.i]; var k = (live(x.w) || {}).k || 0;
       h = choiceCard(x, s);
     } else if (s === 'pre') {
@@ -237,7 +284,7 @@
     } else {
       var min = R.min = R.min || Math.max(1, Math.round((Date.now() - R.t0) / 6e4)), left = freshList(1).length;
       if (!R.ended) { R.ended = 1; ev('wl_finish', { how: R.how, rev: R.nRev, fresh: R.nNew, known: R.nKnown, min: min }); }
-      h = '<div class="wl-c wl-cend"><p class="wl-cw">' + t('这一轮学完了', 'Round done') + '</p><p class="wl-sum">' +
+      h = TD ? endToday() : '<div class="wl-c wl-cend"><p class="wl-cw">' + t('这一轮学完了', 'Round done') + '</p><p class="wl-sum">' +
         [R.nRev ? t('复习 ' + R.nRev + ' 个', R.nRev + ' reviewed') : '', R.nNew ? t('新学 ' + R.nNew + ' 个', R.nNew + ' new') : '', R.nKnown ? t('本来就会 ' + R.nKnown + ' 个', R.nKnown + ' already known') : ''].filter(Boolean).join(' · ') +
         '</p><p class="wl-mut">' + (R.nNew ? t('新学的词明天会回来复习一次，之后隔 3、7、14、30 天。', 'The new words come back tomorrow, then after 3, 7, 14 and 30 days.') : '') + '</p><p class="wl-ea">' +
         (left ? '<button type="button" class="wl-btn" data-act="more">' + t('再学 ' + pace() + ' 个', 'Learn ' + pace() + ' more') + '</button>' : '') + '<button type="button" class="wl-btn wl-main" data-act="done">' + t('好', 'OK') + '</button>' +
@@ -252,14 +299,14 @@
   }
   // 分享: the round as a picture — how many, the words themselves (new ones first), how far this level is
   function shareRound(b) {
-    var c = 0, all = uniq(WD), n = R.nNew + R.nRev, ws = uniq(R.learn.concat(R.rev)), facts = [];
+    var c = 0, all = uniq(WD), n = R.nNew + R.nRev, ws = uniq(R.learn.concat(R.rev)), facts = [], own = R.rev.every(function (x) { return x.i >= 0; }) ? LV + ' ' : '';
     all.forEach(function (x) { if (st(x)) c++; });
     if (R.nNew && R.nRev) facts.push([R.nNew, t('新学', 'new')], [R.nRev, t('复习', 'reviewed')]);
     facts.push([R.min, t('分钟', 'min')]);
-    window.jpTime.result({ k: 'words', n: n, sub: t('日语学习打卡', 'Japanese study log'), label: t('背完一轮 ' + LV + ' 单词', 'A round of ' + LV + ' words'), big: String(n), unit: R.nNew && R.nRev ? t('个', 'words') : R.nNew ? t('个新词', n === 1 ? 'new word' : 'new words') : t('个词，复习', n === 1 ? 'word reviewed' : 'words reviewed'), facts: facts, anchor: b,
+    window.jpTime.result({ k: 'words', n: n, sub: t('日语学习打卡', 'Japanese study log'), label: t('背完一轮 ' + own + '单词', 'A round of ' + own + 'words'), big: String(n), unit: R.nNew && R.nRev ? t('个', 'words') : R.nNew ? t('个新词', n === 1 ? 'new word' : 'new words') : t('个词，复习', n === 1 ? 'word reviewed' : 'words reviewed'), facts: facts, anchor: b,
       tiles: ws.map(function (x) { return { t: x.w, r: x.r === x.w ? '' : x.r }; }), bar: [t(LV + ' 单词已经学了', LV + ' words so far'), c, all.length],
-      text: t('日语打卡｜背完一轮 ' + LV + ' 单词：' + [R.nNew ? '新学 ' + R.nNew + ' 个' : '', R.nRev ? '复习 ' + R.nRev + ' 个' : ''].filter(Boolean).join('，') + '，用了 ' + R.min + ' 分钟。',
-        'Just finished a round of JLPT ' + LV + ' words: ' + [R.nNew ? R.nNew + ' new' : '', R.nRev ? R.nRev + ' reviewed' : ''].filter(Boolean).join(', ') + ', ' + R.min + ' min.') });
+      text: t('日语打卡｜背完一轮 ' + own + '单词：' + [R.nNew ? '新学 ' + R.nNew + ' 个' : '', R.nRev ? '复习 ' + R.nRev + ' 个' : ''].filter(Boolean).join('，') + '，用了 ' + R.min + ' 分钟。',
+        'Just finished a round of JLPT ' + own + 'words: ' + [R.nNew ? R.nNew + ' new' : '', R.nRev ? R.nRev + ' reviewed' : ''].filter(Boolean).join(', ') + ', ' + R.min + ' min.') });
   }
   function preLabel() { var n = R.fresh.length - Object.keys(R.known).length; return n ? t('开始学这 ' + n + ' 个', 'Learn these ' + n) : t('都会了，下一步', 'I know them all'); }
   function toLearn() {
@@ -267,7 +314,7 @@
     kn.forEach(function (x) { setWord(x.w, { ok: 1 }); });
     R.nKnown = kn.length; if (kn.length) { dayN(kn.length); ev('wl_known', { n: kn.length }); }   // they are part of the day's share
     R.learn = R.fresh.filter(function (x) { return !R.known[x.i]; });
-    R.step = R.learn.length ? 'learn' : 'end'; R.i = 0;
+    R.step = R.learn.length ? 'learn' : R.pend.length ? 'test' : 'end'; R.i = 0;
     if (R.learn.length) seen(R.learn[0]);
     draw(true);
   }
@@ -276,7 +323,7 @@
   function seen(x) { if (!live(x.w)) { setWord(x.w, { k: 0, due: Date.now() }); R.nNew++; dayN(1); } }
   function next() {
     if (++R.i < R.learn.length) { seen(R.learn[R.i]); return draw(true); }
-    R.q = R.learn.slice().sort(function () { return Math.random() - 0.5; }); R.step = 'test'; R.i = 0; draw(true);
+    R.q = R.learn.concat(R.pend).sort(function () { return Math.random() - 0.5; }); R.step = 'test'; R.i = 0; draw(true);
   }
   function grade(g) {
     var x = (R.step === 'rev' ? R.rev : R.q)[R.i], e = live(x.w) || {}, k = e.k || 0, now = Date.now();
@@ -322,6 +369,8 @@
     var b = e.target.closest('button'), a = b && b.getAttribute('data-act');
     if (a) {
       if (a === 'go') start('today', dueList().slice(0, 80), freshList(Math.max(0, pace() - dayN())));
+      else if (a === 'more' && TD) goToday();
+      else if (a === 'extra') { R = null; start('more', [], freshList(pace())); }
       else if (a === 'more') { R = null; start('more', dueList().slice(0, 80), freshList(pace())); }
       else if (a === 'resume') VW.go('study');
       else if (a === 'unit') { if (R) return VW.go('study'); VW.go('study'); var u = listBox.querySelector('.wl-u[data-u="' + b.getAttribute('data-u') + '"]'); ev('wl_unit', { u: +b.getAttribute('data-u') }); start('unit', [], uniq([].map.call(u.querySelectorAll('li'), function (li) { return WD[+li.getAttribute('data-i')]; }).filter(function (x) { return st(x) === 0; }))); }
@@ -351,6 +400,7 @@
     if (!R || VW.list() || document.getElementById('share-menu') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
     var sp = e.code === 'Space' || e.key === 'Enter', s = R.step, ci = '1234abcd'.indexOf(e.key.toLowerCase());
     if (s === 'rev' || s === 'test') {
+      if (!run.querySelector('.wl-opts') && !R.ans) { if (e.key === 'Escape') stop(); return; }
       if (!R.ans && ci >= 0 && R.opts && R.opts[ci % 4]) { e.preventDefault(); pick(ci % 4); }
       else if (R.ans && sp) { e.preventDefault(); grade(R.ans.ok ? 1 : 0); }
       else if ((e.key === 'p' || e.key === 'P')) { var pb0 = run.querySelector('.wl-cw .wl-au'); if (pb0) { e.preventDefault(); pb0.click(); } }
@@ -370,8 +420,18 @@
   addEventListener('storage', function (e) { if (e.key === K && !R) { paint(); home(); } });
 
   box.classList.add('wl-js');
+  // 首页 is the row lit in the sidebar meanwhile, as in a practice set begun there (nav-config.js from).
+  function readTd() {
+    if (location.hash !== '#today') return false;
+    var k = T.back('', EN); TD = { u: k.u, tx: k.tx, live: T.came(k.u) };
+    document.body.setAttribute('data-qfrom', 'today'); try { document.dispatchEvent(new CustomEvent('jp-qfrom')); } catch (e) {}
+    goToday(true); return true;
+  }
   paint();
   ev('wl_view', home());
+  addEventListener('hashchange', function () { if (!R) readTd(); });
+  addEventListener('pageshow', function (e) { if (e.persisted && TD && !VW.list()) goToday(true); });   // Forward to it: what is left now
+  if (readTd()) return;
   if (location.hash === '#study') { var d0 = dueList().slice(0, 80), f0 = freshList(Math.max(0, pace() - dayN())); if (d0.length || f0.length) start('link', d0, f0); }
   else if (/^#u\d+$/.test(location.hash)) { var u0 = document.getElementById(location.hash.slice(1)); if (u0) { var t0 = u0.closest('.wl-tier'); if (t0) t0.open = true; u0.open = true; u0.scrollIntoView({ block: 'start' }); } }
 })();

@@ -25,14 +25,7 @@
     var m = /^#go(?:=(words|grammar|questions))?(?:&b=([\w-]+))?$/.exec(location.hash);
     if (!m) return false;                              // the script in the page is leading elsewhere
     KIND = { words: 'w', grammar: 'g', questions: 'q' }[m[1]] || ''; B = m[2] || ''; BK = T.back(B, EN);
-    // live: this page was opened straight from the page it leads back to, so the browser's own Back is the way there
-    // (its scroll position and all). Kept in the history entry: a reload doesn't change it.
-    var st = history.state || {};
-    if (st.rv == null) {
-      try { var r = document.referrer ? new URL(document.referrer) : null; st.rv = r && r.origin === location.origin && r.pathname === BK.u.split('#')[0] && history.length > 1 ? 1 : 0; } catch (e) { st.rv = 0; }
-      history.replaceState({ rv: st.rv }, '');
-    }
-    live = !!st.rv;
+    live = T.came(BK.u);
     return true;
   }
   function skel() { app.innerHTML = '<div class="rv-sk" role="status" aria-label="' + t('载入中', 'Loading') + '"><i></i><b></b></div>'; }
@@ -71,7 +64,7 @@
   function end() {
     var was = !!RUN, R = T.round(), nm = { w: ['单词', 'words'], g: ['语法', 'grammar'], q: ['错题', 'missed questions'] }[KIND], O = T.over(R, EN);
     RUN = null;
-    if (R.st === 'none') return location.replace(BK.u);   // nothing due and nothing done today
+    if (R.st === 'none' && !was) return location.replace(BK.u);   // nothing due and nothing done today
     if (!R.n) {
       T.finish(R);
       return note('<span class="rv-ok" aria-hidden="true">✓</span>' + O.t, O.p, btn('leave', BK.tx, 1));
