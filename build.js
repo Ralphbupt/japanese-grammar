@@ -8182,7 +8182,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     fs.writeFileSync(path.join(__dirname, "dist", "my-grammar.js"), MG_JS, "utf-8");
     const mgHash = require("crypto").createHash("md5").update(MG_JS).digest("hex").slice(0, 8);
     const mgCss = `<style>.mg-term{font-size:1.1rem}.mg-card-lv{font-size:.8rem;color:var(--text-muted);margin:0}.mg-back{text-align:left;max-width:40rem;margin:0 auto 1.2rem;line-height:1.75}.mg-back table{border-collapse:collapse;font-size:.9rem;display:block;max-width:100%;overflow-x:auto}.mg-back td,.mg-back th{border:1px solid var(--border);padding:.25rem .5rem}.mg-ex{padding-left:1.2rem}.mg-ex li{margin:.5rem 0}.mg-form{display:flex;gap:.6rem;align-items:baseline;margin:0 0 .6rem}.mg-form>span{flex:none;font-size:.88em}.mg-refs{margin:.8rem 0 0;font-size:.9rem}.mg-refs a{display:inline-block;padding:.35rem 0}.mg-muted{color:var(--text-muted)}
-.mg-plan{margin:1rem 0 1.6rem;padding:1rem 1.1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.mg-plan h2,.mg-h{font-size:1.15rem;margin:0 0 .7rem}.mg-h{margin-top:1.4rem}
+.mg-jump{margin:0 0 .8rem;font-size:.92rem}.mg-plan{margin:2rem 0 1.6rem;scroll-margin-top:calc(var(--mbar-h,0px) + 1rem);padding:1rem 1.1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.mg-plan h2{font-size:1.15rem;margin:0 0 .7rem}
 .mg-plan-row{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;margin-bottom:.8rem}.mg-lv.on{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.mg-lv small{opacity:.7}.mg-newsel{margin-left:auto}.mg-newsel select{font:inherit;padding:.2rem .4rem;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:inherit}
 .mg-prog{display:grid;gap:.4rem;margin:0 0 .8rem}.mg-prog-r{display:grid;grid-template-columns:auto 1fr auto;gap:.6rem;align-items:center;font-size:.85rem}.mg-bar{height:8px;border-radius:4px;background:var(--chip-bg);overflow:hidden}.mg-bar span{display:block;height:100%;background:var(--ui)}
 .mg-plan .wb-sum{margin:0}</style>`;
@@ -9945,7 +9945,7 @@ a.gx-f:hover { color: var(--ui); text-decoration: underline; }
 #content.gram .quiz-head { margin-bottom: 1rem; }
 #content.mine .gh { margin-bottom: .2rem; }
 #content.mine .quiz-head { margin-bottom: 1.4rem; }
-#content.mine :is(#wb-app, #mg-app, #rv-app, #pg-app, #jp-my-notes), #content.mine .mg-plan { margin-top: 0; }
+#content.mine :is(#wb-app, #mg-app, #rv-app, #pg-app, #jp-my-notes) { margin-top: 0; }
 #content.gram .quiz-head > p, #content.gram .seo-lead p { margin: 0; font-size: .92rem; color: var(--text-muted); }
 .quiz-head .gh-back { margin-top: .5rem; font-size: .92rem; }
 .gh-back a, .gh-sub a { color: var(--ui); text-decoration: none; }

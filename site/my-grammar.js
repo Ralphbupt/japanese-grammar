@@ -98,7 +98,7 @@
     return { P: P, due: dueL, fresh: fresh, prog: prog, left: left, started: started };
   }
   function planHtml() {
-    var p = plan(), P = p.P, h = '<section class="mg-plan"><h2>' + t('按级别学', 'Learn by level') + '</h2>';
+    var p = plan(), P = p.P, h = '<section class="mg-plan" id="mg-plan"><h2>' + t('按级别学', 'Learn by level') + '</h2>';
     h += '<div class="mg-plan-row"><span class="mg-muted">' + t('学哪些级别：', 'Levels:') + '</span>' + LV.map(function (l) {
       return '<button type="button" class="wb-btn mg-lv' + (P.lv.indexOf(l) >= 0 ? ' on' : '') + '" data-plv="' + l + '" aria-pressed="' + (P.lv.indexOf(l) >= 0) + '">' + l + ' <small>' + (((CARDS && CARDS[l]) || []).length) + '</small></button>';
     }).join('') + '<label class="mg-muted mg-newsel">' + t('每天新语法', 'New a day') + ' <select data-pnew>' + [5, 10, 15, 20, 30].map(function (n) { return '<option value="' + n + '"' + (n === P.n ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label></div>';
@@ -130,19 +130,22 @@
     var T = ws.filter(function (it) { return it.st === 'todo'; }).sort(function (a, b) { return ((a.x && a.x.due) || 0) - ((b.x && b.x.due) || 0); });
     var M = ws.filter(function (it) { return it.st === 'done'; });
     var d = T.filter(due).length;
-    var h = planHtml() + '<h2 class="mg-h">' + t('我加的和做错的', 'Added and missed') + '</h2><div class="wb-tabs" role="tablist">' + ['all'].concat(LV).map(function (l) {
+    // What the reader saved and missed comes first, 按级别学 below it (aileen, 2026-12-24). Who learns by level gets
+    // the day's share as a line at the top as well: the list above it can be long.
+    var p = plan(), pn = p.due.length + p.fresh.length;
+    var h = (ws.length && p.P.lv.length && pn ? '<p class="mg-jump"><a href="#mg-plan">' + t('按级别学：今天 ' + pn + ' 条', 'Learn by level: ' + pn + ' for today') + ' ↓</a></p>' : '') + '<div class="wb-tabs" role="tablist">' + ['all'].concat(LV).map(function (l) {
       return '<button type="button" role="tab" data-lv="' + l + '" aria-selected="' + (l === filt) + '">' + (l === 'all' ? t('全部', 'All') : l) + ' <small>' + counts[l] + '</small></button>';
     }).join('') + '</div>';
     if (!ws.length) {
       h += '<div class="wb-empty"><p>' + t('语法本还是空的。', 'Nothing in My grammar yet.') + '</p><p class="mg-muted">' +
         t('课文里每个语法点下面有「加入语法本」，点一下就会出现在这里；练习题里做错的语法点也会自动出现。打了「已掌握」的放在「已掌握」里。', 'Each grammar point in the lessons has “Add to My grammar”; tap it and the point shows up here. Points you miss in practice appear on their own, and the ones you ticked “Got it” are under “Learned”.') + '</p></div>';
-      app.innerHTML = h; return;
+      app.innerHTML = h + planHtml(); return;
     }
     h += '<div class="wb-sum"><span>' + t('要复习 <b>' + T.length + '</b> · 今天要背 <b>' + d + '</b> · 已掌握 ' + M.length, 'To review <b>' + T.length + '</b> · due today <b>' + d + '</b> · learned ' + M.length) + '</span>' +
       (T.length ? '<button type="button" class="wb-btn wb-primary" data-act="study"' + (d ? '' : ' data-early="1"') + '>' + (d ? t('背卡片 · ' + d + ' 张到期', 'Study · ' + d + ' due') : t('提前背', 'Study early')) + '</button>' : '') + '</div>';
     h += T.length ? page(T, 'T') : '<p class="mg-muted">' + t('没有要复习的语法点。', 'Nothing to review.') + '</p>';
     if (M.length) h += '<details class="wb-done"' + (pg.M ? ' open' : '') + '><summary>' + t('已掌握 ', 'Learned ') + M.length + '</summary>' + page(M, 'M') + '</details>';
-    app.innerHTML = h;
+    app.innerHTML = h + planHtml();
   }
   function page(ws, which) {
     var n = Math.ceil(ws.length / PER), p = Math.min(pg[which], n - 1);
