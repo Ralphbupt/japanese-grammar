@@ -8,6 +8,86 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-24 · 错题本、首页的今日复习、历年考点||2026-12-24 · Missed questions, today's review on the home page, past-test points
+
+:::zh
+[错题本](/wrong-questions/)有了自己的页面：所有级别做错的题都在一起，可以按词汇、语法、阅读、听力筛选，看上次错选了什么，也可以挑几道重练。到期的单词、语法和错题集中到首页的「今日学习」，点一下就开始复习。
+
+[历年考点](/jlpt-n3-past-exam-grammar/)可以搜索，也可以按考过的场数筛选，点开一条能看到接续、考过的场次和对应的课文。学完一组单词或做完五十音测验，可以把结果存成图片分享。
+
+关于页、隐私政策、使用条款和可接受使用政策改了笔记的说明：课文和练习题下面的学习笔记只有你自己看得到，没有公开的选项；公开的只有讨论区的帖子、评论和回复。
+:::
+
+:::en
+[Missed questions](/wrong-questions/) have a page of their own: every level in one list, with filters for vocabulary, grammar, reading and listening, what you picked last time, and a way to redo a few of them. Words, grammar and questions due for review are now together under "Today" on the home page, one tap from starting.
+
+[Past-test points](/jlpt-n3-past-exam-grammar/) can be searched and filtered by how many sittings asked them; open one to see its form, the sittings and the lesson. After a round of words or a kana quiz you can save the result as a picture to share.
+
+The About page, the privacy policy, the terms and the acceptable use policy now describe notes as they are: only you see the notes you keep under lessons and questions, and there is no option to make them public. What is public is threads, comments and replies.
+:::
+
+## 2026-12-23 · 语法和单词的页面重新整理||2026-12-23 · Grammar and word pages reorganised
+
+:::zh
+每个级别的[语法学习](/N3/)把课程、清单、背语法和考点放在同一排标签里。[语法清单](/N3_grammar_list/)可以搜索，可以只看没掌握的，也可以按功能或按课程排序；[背语法](/n3-cards/)打开就是今天要复习和要新学的卡片。[单词学习](/n3-words/)分成背单词和单词表两个视图，每天的新词可以选 5 到 100 个。
+:::
+
+:::en
+[Learn grammar](/N3/) now keeps a level's lessons, checklist, flashcards and exam points in one row of tabs. The [checklist](/N3_grammar_list/) can be searched, narrowed to what you haven't learned, and ordered by function or by lesson; [Memorize](/n3-cards/) opens with the cards to review and the new ones for today. [Learn words](/n3-words/) has two views, study and word list, and you choose 5 to 100 new words a day.
+:::
+
+## 2026-12-22 · 全部课文和题库重新校对||2026-12-22 · Lessons and questions proofread again
+
+:::zh
+借助 AI 把 N5–N1 的全部课文和题库（包括模拟题和听力）重新通读了一遍，改正了课文里的错误、答案不唯一的题和不准确的解析，8 道听力题重新录了音。如果还看到不对的地方，欢迎点题目下面的「这题有问题？」告诉我。
+:::
+
+:::en
+Every N5–N1 lesson and the whole question bank, mock tests and listening included, were read through again with the help of AI. Mistakes in the lessons, questions with more than one possible answer and inaccurate explanations were corrected, and eight listening questions were recorded again. If something still looks wrong, use the report link under the question.
+:::
+
+## 2026-12-21 · 五十音图和五十音测验||2026-12-21 · Kana chart and kana quiz
+
+:::zh
+[五十音图](/lesson00/)重新做过：清音、浊音、拗音分开看，点一个假名能看笔顺、例词和容易混淆的假名，单音换成了更自然的录音。页面上可以直接做五十音测验，也可以下载打印版。
+
+在顶栏换级别时，页面会跟着换到那个级别的同类页面；每个级别没做完的练习各自保留。
+:::
+
+:::en
+The [kana chart](/lesson00/) is rebuilt: basic, voiced and combined sounds each have their own chart, a tap on a kana shows its stroke order, example words and look-alikes, and the single sounds have more natural recordings. You can take a kana quiz on the page or download a chart to print.
+
+Changing the level in the top bar now takes you to the same kind of page at that level, and each level keeps its own unfinished set.
+:::
+
+## 2026-12-19 · 每个级别的单词、浏览器插件、新的练习页||2026-12-19 · Words for every level, a browser extension, a new practice page
+
+:::zh
+每个级别都有了单词学习页（例如 [N3 单词](/n3-words/)），N5–N1 一共约 8,500 个词。每个词有读音、释义、简单日语的解释和例句，几乎都能听；学完用选择题检查，之后按间隔安排复习。
+
+[浏览器插件](/extension/)上架 Chrome 应用商店：在任何日语网页上把鼠标停在词上，就能看到读音、意思和 JLPT 级别，可以存进生词本。
+
+练习页做题时只留题目，解析分成答案、错选原因和其他选项几部分，做完一组能看到整组的结果。同时修好了一个复习安排的错误：11 月 17 日以后，复习时答对的题和标了「其实是猜的」的题会被排到几年以后，现在会按时出现，已经排错的也自动改了回来。
+:::
+
+:::en
+Every level has a page to learn its words ([N3 words](/n3-words/), for example), about 8,500 from N5 to N1. Each word has its reading, meaning, a definition in easy Japanese and an example, nearly all with audio; you check yourself with multiple-choice questions, and reviews are spaced out after that.
+
+The [browser extension](/extension/) is in the Chrome Web Store: rest the pointer on a word on any Japanese web page to see its reading, meaning and JLPT level, and save it to your word list.
+
+While you practise, the page shows only the question. Explanations are laid out as the answer, why your pick was wrong and the other options, and a finished set shows all its results. We also fixed a mistake in the review schedule: since 17 November, questions answered right at review or marked as a guess were put off for years. They now come back on time, and the ones already misplaced have been corrected automatically.
+:::
+
+## 2026-12-18 · 首页学习面板、学习时长和打卡||2026-12-18 · Home panel, study time and check-in
+
+:::zh
+做过题的读者打开首页，会直接看到接着学什么、今天要复习什么，以及离目标考试还有几天。[学习进度](/progress/)新增学习时长，按天、周、月看时间花在了哪里，可以生成打卡图片分享。练习页新增「做过的题」，能翻看答过的题和解析。单词卡片都加了朗读按钮。
+:::
+
+:::en
+Readers who have practised before now open the home page to what to go on with, what is due today and the days left until their exam. [Progress](/progress/) shows study time by day, week and month and what it went into, with a check-in picture to share. Practice pages have a list of the questions you have answered, with their explanations, and every word card has a speaker button.
+:::
+
 ## 2026-12-17 · 阅读和听力新增「新闻」||2026-12-17 · News to read and listen to
 
 :::zh
