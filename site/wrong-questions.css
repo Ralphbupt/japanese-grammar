@@ -61,6 +61,10 @@
   #content .wq-list > li { padding: .9rem 1rem .35rem; }
   .wq-s { -webkit-line-clamp: 3; }
   .wq-a .q-link, .wq-dots, .wq-menu button { min-height: 44px; }
-  #wq-go { min-height: 40px; }
+  #wq-go { margin-block: -6px; min-height: 40px; padding: .1em 1em; line-height: 1.4; }   /* lower: it stands right under the top bar */
   #wq-n .q-size select { min-height: 36px; }
+}
+@media (max-width: 480px) {   /* English: the longer title sends the button to a line of its own */
+  html[data-force-lang="en"] .gh:has(#wq-go) { row-gap: .5rem !important; }
+  html[data-force-lang="en"] #wq-go { margin-block: 0 .3rem; }
 }
