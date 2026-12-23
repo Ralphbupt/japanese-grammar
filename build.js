@@ -489,7 +489,10 @@ const APP_PREFS_JS = `(function(){
   var prefs = loadPrefs();
   if (prefs.hideRuby) document.body.classList.add('hide-ruby');
   var forced = document.documentElement.getAttribute('data-force-lang');  // /zh/ pages
-  var isEn = forced ? forced === 'en' : ('isEn' in prefs) ? prefs.isEn : !/^zh/i.test(navigator.language || '');
+  // Nothing chosen yet and a browser that isn't Chinese: who comes here from a /zh/ page stays in Chinese,
+  // on this page and the ones opened next (this tab only; LANG_REDIRECT_JS reads it too).
+  function fromZh() { try { if (document.referrer.indexOf(location.origin + '/zh/') === 0) sessionStorage.setItem('jp_tab_zh', '1'); return sessionStorage.getItem('jp_tab_zh') === '1'; } catch(e) { return false; } }
+  var isEn = forced ? forced === 'en' : ('isEn' in prefs) ? prefs.isEn : !/^zh/i.test(navigator.language || '') && !fromZh();
   if (isEn) document.body.classList.add('lang-en');
   // A page that carries both languages (the home page) says which one is showing: scripts that ask
   // the page's language (notes, the install card, the check-in picture) and browser extensions
@@ -705,8 +708,9 @@ function homeTryHtml(bundles, attrs = "") {
 const LANG_REDIRECT_JS = `(function(){
   var html = document.documentElement, page = html.getAttribute('data-force-lang');
   var prefs; try { prefs = JSON.parse(localStorage.getItem('jp_grammar_prefs')) || {}; } catch(e) { prefs = {}; }
+  var tabZh; try { tabZh = sessionStorage.getItem('jp_tab_zh') === '1'; } catch(e) {}   // came by a Chinese home page (APP_PREFS_JS)
   var want = ('isEn' in prefs) ? (prefs.isEn ? 'en' : 'zh')
-    : (page === 'en' && /^zh/i.test(navigator.language || '')) ? 'zh' : page;
+    : (page === 'en' && (tabZh || /^zh/i.test(navigator.language || ''))) ? 'zh' : page;
   var alt = want !== page && html.getAttribute('data-alt-' + want);
   // A board thread (/discuss/?t=<id>) exists in one language only: stay on its board.
   if (/\\/discuss\\/$/.test(location.pathname) && /[?&]t=/.test(location.search)) alt = null;
@@ -9719,7 +9723,7 @@ html.gotit-hiding tr.gotit-on { display: none; }
 .sk-tabs a[aria-current] { background: var(--ui); color: var(--ui-on); }
 @media (max-width: 768px) { .sk-tabs { width: auto; } .sk-tabs a { flex: 1 0 auto; text-align: center; padding: .5rem .55rem; font-size: .95rem; } }
 /* 语法学习: one header, one column on its four pages (moduleHead()). */
-body #content.gram { --col: 1000px; padding-left: max(1.5rem, var(--sal)); padding-right: max(1.5rem, var(--sar)); padding-top: 2rem; box-sizing: border-box; width: 100%; }
+body #content.gram { --col: 1000px; padding-left: max(1.5rem, var(--sal)); padding-right: max(1.5rem, var(--sar)); padding-top: 2rem; box-sizing: border-box; width: auto; /* 100% ran past the edge beside the open sidebar */ }
 @media (min-width: 1500px) { body #content.gram { --col: 1120px; } }
 html:has(#content.gram) { scrollbar-gutter: stable; }
 #content.gram > .breadcrumb { margin: 0 0 .9rem; font-size: .85rem; line-height: 1.6; }

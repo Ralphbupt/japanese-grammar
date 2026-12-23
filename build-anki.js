@@ -811,7 +811,8 @@ ${cardCellsEn}
   var STORE_KEY = 'jp_grammar_prefs';
   function loadPrefs() { try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch(e) { return {}; } }
   var prefs = loadPrefs();
-  var isEn = ('isEn' in prefs) ? prefs.isEn : !/^zh/i.test(navigator.language || '');
+  function fromZh() { try { if (document.referrer.indexOf(location.origin + '/zh/') === 0) sessionStorage.setItem('jp_tab_zh', '1'); return sessionStorage.getItem('jp_tab_zh') === '1'; } catch(e) { return false; } }   // as on the home page (APP_PREFS_JS in build.js)
+  var isEn = ('isEn' in prefs) ? prefs.isEn : !/^zh/i.test(navigator.language || '') && !fromZh();
   if (isEn) document.body.classList.add('lang-en');
   document.documentElement.lang = isEn ? 'en' : 'zh-CN';   // both languages are in the page: say which one shows
 })();
