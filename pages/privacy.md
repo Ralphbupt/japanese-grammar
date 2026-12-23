@@ -1,13 +1,13 @@
 # 隐私政策||Privacy Policy
 
 :::zh
-最后更新：2026 年 12 月 9 日
+最后更新：2026 年 12 月 24 日
 
 jpnotes.dev 是一个人维护的日语学习网站：课文、练习和「问 AI」免费，AI 口语陪练收费（见[价格](/pricing/)）。这一页集中说明本站收集什么、为什么收集、存在哪里、你可以怎么删除。各功能更细的说明在[关于页](/about/)对应的小节里。有任何问题，请写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Last updated: 9 December 2026
+Last updated: 24 December 2026
 
 jpnotes.dev is a Japanese study site run by one person: lessons, practice and Ask AI are free, AI speaking practice is paid (see [pricing](/pricing/)). This page sets out what the site collects, why, where it is kept and how to delete it. Each feature is described in more detail in the matching section of the [About page](/about/). Questions: hello@jpnotes.dev.
 :::
@@ -65,11 +65,11 @@ Apart from that, the site shows no ads at present. If it shows ads through Googl
 ## 登录、同步和笔记||Accounts, sync and notes
 
 :::zh
-登录完全可选（Google 账号或邮箱验证码）。登录后保存你的邮箱、做题进度和你写的笔记，用来在设备之间同步。笔记默认私有；你选择公开的笔记会先经过规则检查和 AI（Anthropic 的 Claude）审核，审核通过后所有人可见，只显示昵称和印章头像，不显示邮箱。详细说明见[登录与同步](/about/#account-privacy)和[笔记的隐私](/about/#notes-privacy)。
+登录完全可选（Google 账号或邮箱验证码）。登录后保存你的邮箱、做题进度和你写的笔记，用来在设备之间同步。笔记只有你自己看得到。你公开发的帖子、评论和回复会先经过规则检查和 AI（Anthropic 的 Claude）审核，审核通过后所有人可见，只显示昵称和印章头像，不显示邮箱。详细说明见[登录与同步](/about/#account-privacy)和[笔记和评论的隐私](/about/#notes-privacy)。
 :::
 
 :::en
-Signing in is optional (a Google account or an email code). Once signed in, the site keeps your email address, your practice progress and the notes you write, so they sync across your devices. Notes are private by default; notes you choose to make public go through a few rules and an AI review (Anthropic's Claude) before others can see them, under your nickname and seal, never your email. Details: [sign-in and sync](/about/#account-privacy) and [notes](/about/#notes-privacy).
+Signing in is optional (a Google account or an email code). Once signed in, the site keeps your email address, your practice progress and the notes you write, so they sync across your devices. Only you see your notes. Threads, comments and replies you post publicly go through a few rules and an AI review (Anthropic's Claude) before others can see them, under your nickname and seal, never your email. Details: [sign-in and sync](/about/#account-privacy) and [notes and comments](/about/#notes-privacy).
 :::
 
 ## 「问 AI」和反馈||Ask AI and feedback

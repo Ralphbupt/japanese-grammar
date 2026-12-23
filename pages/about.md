@@ -200,28 +200,32 @@ The account button (top right) lets you sign in with a Google account or a code 
 
 <a id="notes-privacy"></a>
 
-## 笔记的隐私||Notes: who sees what
+## 笔记和评论的隐私||Notes and comments: who sees what
 
 :::zh
-课文的每个语法点和练习题的解析下面可以记笔记。不登录也能写：笔记只存在这台设备的浏览器里，本站服务器收不到；登录后这些笔记会转到你的账号里，在各设备同步，也可以选择公开。看别人公开的笔记不用登录。课文、专题页和练习页底部有「评论 / 反馈」，写完有两个按钮：「只发给 jpnotes」不用登录，和反馈一样处理（见下面「反馈与贡献」）；「公开发到讨论区」是公开评论，需要登录，审核规则和下面的笔记一样。
+课文的每个语法点和练习题的解析下面可以记笔记，笔记只有你自己看得到，没有公开的选项。不登录也能写：笔记只存在这台设备的浏览器里，本站服务器收不到；登录后这些笔记会转到你的账号里，在各设备同步。
 
-- **私有和公开。** 笔记默认私有，只有你自己看得到。勾选「公开」后先经过审核，通过后所有人都能看到，显示的是你的昵称和印章头像，不显示邮箱。随时可以改回私有（已经有人回复的除外）或删除。
-- **审核。** 公开的笔记和回复先过一遍规则（链接、联系方式交给网站作者看），再交给 Anthropic 的 Claude 判断：明显没问题的直接公开，明显违规的退回并说明理由，拿不准的由网站作者人工看。AI 退回的，网站作者会再复核一遍。只有你选了公开的内容才会发给 Claude，私有笔记不会；Anthropic 按它的 API 条款处理这些内容，不拿来训练模型。
-- **保存什么。** 笔记内容、写在哪个语法点或哪道题下面、在哪个页面写的、时间；昵称、印章上的字和颜色；你点过「有用」的笔记。都存在上面说的同一个 Cloudflare 数据库里，和账号放在一起。
-- **网站作者能看到什么。** 后台只显示等待审核、被举报和 AI 审核过的公开笔记，以及笔记总数；私有笔记不会出现在后台。
-- **举报。** 不用登录就能举报。为了防止刷举报，会保存一个按日期加盐的 IP 哈希，30 天后清除。举报只会让网站作者看一眼，不会自动隐藏笔记。
-- **删除。** 删除一条笔记会把它从数据库里删掉；如果别人已经回复了，原位置只留一行「这条笔记已删除」，内容和你的名字都不保留。删除账号时，你的全部笔记、昵称和「有用」记录一起删除。
+想问大家或者分享，用公开的地方：讨论区的帖子和回复，以及课文、专题页和练习页底部的「评论 / 反馈」。评论写完有两个按钮：「只发给 jpnotes」不用登录，和反馈一样处理（见下面「反馈与贡献」）；「公开发到讨论区」需要登录，审核通过后所有人都能看到。看公开的内容不用登录。
+
+- **谁能看到。** 笔记只有你自己看得到。公开的帖子、评论和回复审核通过后所有人都能看到，显示的是你的昵称和印章头像，不显示邮箱。笔记和公开的内容都可以随时修改或删除。
+- **审核。** 公开的帖子、评论和回复先过一遍规则（链接、联系方式交给网站作者看），再交给 Anthropic 的 Claude 判断：明显没问题的直接公开，明显违规的退回并说明理由，拿不准的由网站作者人工看。AI 退回的，网站作者会再复核一遍。只有这些公开的内容才会发给 Claude，笔记不会；Anthropic 按它的 API 条款处理这些内容，不拿来训练模型。
+- **保存什么。** 笔记、帖子和评论的内容，写在哪个语法点、哪道题或哪一页下面，时间；昵称、印章上的字和颜色；你点过「有用」的内容。都存在上面说的同一个 Cloudflare 数据库里，和账号放在一起。
+- **网站作者能看到什么。** 后台只显示等待审核、被举报和 AI 审核过的公开内容，以及笔记总数；笔记的内容不会出现在后台。
+- **举报。** 公开的内容不用登录就能举报。为了防止刷举报，会保存一个按日期加盐的 IP 哈希，30 天后清除。举报只会让网站作者看一眼，不会自动隐藏被举报的内容。
+- **删除。** 删除一条笔记或评论会把它从数据库里删掉；如果别人已经回复了，原位置只留一行「这条笔记已删除」，内容和你的名字都不保留。删除账号时，你的全部笔记、帖子、评论、昵称和「有用」记录一起删除。
 :::
 
 :::en
-You can keep notes under every grammar point of the lessons and under the explanation of every practice question. Without an account they stay in this browser and this site's server never receives them; sign in and they move to your account, sync across your devices, and can be shared. Reading other people's public notes needs no account. Lessons, guide pages and practice pages end with "Comments & feedback", with two buttons: "Send to jpnotes only" needs no sign-in and is handled like feedback (see "Feedback and contributions" below); "Post publicly" makes it a public comment, which needs a sign-in and is reviewed like the notes below.
+You can keep notes under every grammar point of the lessons and under the explanation of every practice question. Only you see them; there is no option to make a note public. Without an account they stay in this browser and this site's server never receives them; sign in and they move to your account and sync across your devices.
 
-- **Private or public.** A note is private by default: only you see it. Tick "Public" and it is reviewed first; once approved everyone sees it, under your nickname and seal avatar, never your email. You can make it private again (unless someone has replied) or delete it at any time.
-- **Review.** Public notes and replies first go through a few rules (links and contact details go to the site owner), then to Anthropic's Claude: clearly fine notes go public at once, clear violations come back to you with a reason, and anything uncertain waits for the site owner. The owner re-checks every note the AI turns down. Only what you chose to make public is sent to Claude, never private notes; Anthropic handles it under its API terms and does not train models on it.
-- **What is stored.** The note, where it belongs (grammar point or question), the page it was written on and when; your nickname and the character and colour of your seal; the notes you marked "Helpful". All of it is in the same Cloudflare database as your account.
-- **What the site owner sees.** The admin page lists public notes that are waiting, reported or decided by the AI, and total counts. Private notes never appear there.
-- **Reports.** Anyone can report a note without signing in. To stop mass reports, a hash of the IP salted with the date is kept and dropped after 30 days. A report only asks the owner to look; it never hides the note by itself.
-- **Deleting.** Deleting a note removes it from the database; if someone already replied, only a line saying "This note was deleted" stays in its place, without your text or name. Deleting your account deletes all your notes, your nickname and your "Helpful" marks with it.
+To ask others or share something, use the public places: threads and replies on the discussion board, and "Comments & feedback" at the end of lessons, guide pages and practice pages. A comment has two buttons: "Send to jpnotes only" needs no sign-in and is handled like feedback (see "Feedback and contributions" below); "Post publicly" needs a sign-in, and everyone can see the comment once it is approved. Reading public posts needs no account.
+
+- **Who can see it.** Only you see your notes. Public threads, comments and replies are visible to everyone once approved, under your nickname and seal avatar, never your email. You can edit or delete your notes and your public posts at any time.
+- **Review.** Public threads, comments and replies first go through a few rules (links and contact details go to the site owner), then to Anthropic's Claude: clearly fine posts go public at once, clear violations come back to you with a reason, and anything uncertain waits for the site owner. The owner re-checks every post the AI turns down. Only these public posts are sent to Claude, never your notes; Anthropic handles them under its API terms and does not train models on them.
+- **What is stored.** The text of your notes, threads and comments, where each belongs (grammar point, question or page) and when it was written; your nickname and the character and colour of your seal; the posts you marked "Helpful". All of it is in the same Cloudflare database as your account.
+- **What the site owner sees.** The admin page lists public posts that are waiting, reported or decided by the AI, and the total number of notes. The text of your notes never appears there.
+- **Reports.** Anyone can report a public post without signing in. To stop mass reports, a hash of the IP salted with the date is kept and dropped after 30 days. A report only asks the owner to look; it never hides the post by itself.
+- **Deleting.** Deleting a note or comment removes it from the database; if someone already replied, only a line saying "This note was deleted" stays in its place, without your text or name. Deleting your account deletes all your notes, threads and comments, your nickname and your "Helpful" marks with it.
 :::
 
 <a id="extension-privacy"></a>
