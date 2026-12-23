@@ -8,19 +8,25 @@
  *           g  grammar cards — started, or added with 加入语法本 (a point only missed in practice has no card yet:
  *              its question is on the list of misses already, so it isn't asked twice)
  *           q  missed questions
- *           c  fill-in cards of the grammar points, for a reader who has them on (学习设置 of 背语法). Not part of g:
- *              /review/ cannot show them; the cards page does, and 背语法 on the home page counts them.
+ *           c  fill-in cards of the grammar points, for a reader who has them on (学习设置 of 背语法); with recognition
+ *              cards switched off g holds only points added to 语法本 and not begun
  *           pw, pg  words and cards met for the first time today and not learned to the end yet: left in the middle,
  *              they belong to the new ones still to finish, not to what is reviewed.
+ *           due(S, 'N2') = of that level only, due(S, '-') = of no level that is known; a third thing never happens: every
+ *           item belongs to exactly one of them (levelOf(): Phase 5.3.3, aileen, 2026-12-24).
+ * others()  what is due outside a level, level by level: 其他级别还有 N 项待复习 on the home page.
  * missed()  the whole list of misses, due or not (错题本). Same questions as due().q is taken from: alive().
- * round()   today's review as a task: what is due, what of it was done today, and its state; round(['w']) of words only.
+ * round()   today's review as a task: what is due, what of it was done today, and its state; round(['w']) of words only,
+ *           round(['w'], 'N2') of the words of N2. The day's list itself (below) holds every level.
  * study()   背单词 / 背语法 as one task of the day (aileen, Phase 5.3.2, 2026-12-24): round() of that kind and the new ones
- *           planned for today, from the settings those pages have (prefs.wn; prefs.newCards, prefs.cardKinds).
+ *           planned for today, from the settings those pages have (prefs.wn; prefs.newCards, prefs.cardKinds): one number a
+ *           day for the whole site, what was begun of it counted a level each (newToday()).
  * take()    the run such a task goes through on /nX-words/#today and /nX-cards/#today.
  *
  * Localstorage jp_today, this browser only: { d: day, at: ms, w: [word], g: [[card id, level]], q: { N5: [id] }
  * = everything that was found due today (c: fill-in cards), run: { w|g|q: { s: ms, xs: [...] } } = the run under way, at most CAP of
- * each kind, the longest overdue first }. Nothing in it says "done": an item is done when the record itself shows it
+ * each kind, the longest overdue first; rl: { N2: { w, g, c, q } } the same, a run of one level each, so that beginning one
+ * never touches what is left of another's }. Nothing in it says "done": an item is done when the record itself shows it
  * was worked on since `at` (or `s`) and the schedule doesn't ask for it any more. So a run can be left and taken up
  * again, work done elsewhere counts, looking at something counts for nothing, and a question missed again stays due.
  * ok: ms = the last moment nothing was due any more: what falls due after it is new, not the rest of the round.
@@ -30,8 +36,8 @@
  *
  * sets()    the unfinished practice sets, one for each place a set is begun at (see below). */
 window.jpToday = (function () {
-  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], K = 'jp_quiz_v1', PK = 'jp_today', SK = 'jp_sets', CK = 'jp_grammar_checks', CAP = { w: 30, g: 15, q: 20 }, KINDS = ['w', 'g', 'q'];
-  var BANK = null, INDEX = null, KNOWN = {}, REV = {}, CARDS = null, bad = {};   // BANK[level] = its question ids; REV[id] = a question's revision when it isn't 1; CARDS = the grammar cards' index
+  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], NONE = '-', K = 'jp_quiz_v1', PK = 'jp_today', SK = 'jp_sets', CK = 'jp_grammar_checks', CAP = { w: 30, g: 15, q: 20 }, KINDS = ['w', 'g', 'c', 'q'];
+  var BANK = null, INDEX = null, KNOWN = {}, REV = {}, CARDS = null, CLV = {}, bad = {};   // BANK[level] = its question ids, KNOWN[id] = the level; REV[id] = a question's revision when it isn't 1; CARDS = the grammar cards' index
   function lsJ(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }
   function state() {
     var s = lsJ(K); if (s.v !== 1) s = { v: 1, reported: [], session: null, prefs: {}, mock: {}, fav: {} };
@@ -59,6 +65,13 @@ window.jpToday = (function () {
   // (word-list.js seen()), a card still in its first learning steps.
   function newWord(x, t0) { return !!x && x.s === 1 && !x.ok && !x.k && x.t >= t0 && (x.due || 0) <= x.t + 1000; }
   function newCard(x, t0) { return !!x && x.s === 'learn' && !x.lapses && x.t >= t0; }
+  // ─── Which level an item belongs to ───
+  // A grammar card: the level of its deck. A question: the level whose bank asks it (as in 错题本: some N4 grammar is asked
+  // under an n5- id). A word: the level kept with it when it was begun or saved, else that of the question it was saved
+  // from; none of the two = no level (NONE) — never guessed from the word being on some level's list as well.
+  function wordLv(x) { var v = String((x || {}).lv || '').toUpperCase(), m = /^n([1-5])-/.exec((x || {}).q || ''); return /^N[1-5]$/.test(v) ? v : m ? 'N' + m[1] : NONE; }
+  function qLv(id) { return KNOWN[id] || 'N' + id.charAt(1); }
+  function levelOf(S, k, x) { return k === 'w' ? wordLv(S.words[x]) : k === 'q' ? qLv(x) : x[1]; }
   function key(k, x) { return k + (k === 'g' || k === 'c' ? x[0] : x); }
   function kinds(S) { var k = (S.prefs || {}).cardKinds || { r: true, c: false }; return k.r || k.c ? k : { r: true, c: false }; }   // quiz.js cardKinds()
   function cardOff(S, C, a, l) {                       // a = [card id, point, lesson, …] (quiz/grammar-index.json)
@@ -82,25 +95,38 @@ window.jpToday = (function () {
       return !!v && (!x || (x.rev || 1) === v);
     });
   }
+  function pick(S, D, lv) {
+    if (!lv) return D;
+    var out = {}; for (var k in D) out[k] = D[k].filter(function (x) { return levelOf(S, k === 'pw' ? 'w' : k, x) === lv; });
+    return out;
+  }
   function missed(S) { return alive(S || state(), BANK ? function (id) { return KNOWN[id] ? REV[id] || 1 : 0; } : null); }
-  function due(S) {
+  // every = recognition cards too although they are switched off (语法本 studies those and nothing else).
+  function due(S, lv, every) {
     S = S || state();
-    var C = lsJ(CK), now = Date.now(), t0 = midnight(), out = { w: [], g: [], q: [], c: [], pw: [], pg: [] }, cz = kinds(S).c;
+    var C = lsJ(CK), now = Date.now(), t0 = midnight(), out = { w: [], g: [], q: [], c: [], pw: [], pg: [] }, K = kinds(S), cz = K.c, cr = K.r || every;
     Object.keys(S.words).forEach(function (k) { var x = S.words[k]; if (newWord(x, t0)) out.pw.push([k, x.t]); else if (wordDue(x, now)) out.w.push([k, x.due || 0]); });
     if (CARDS) LV.forEach(function (l) { (CARDS[l] || []).forEach(function (a) {
       var x = S.cards[a[0]], y = cz && a[7] && S.cards[a[0] + '|c'];   // a[7] = the point has a sentence to fill in
       if ((x || y) && cardOff(S, C, a, l)) return;
-      if (newCard(x, t0)) out.pg.push([[a[0], l], x.due || 0]);
+      if (x && !cr) ;                                 // recognition cards are off: they wait as they are
+      else if (newCard(x, t0)) out.pg.push([[a[0], l], x.due || 0]);
       else if (cardDue(S, C, a, l, now)) out.g.push([x ? [a[0], l] : [a[0], l, 1], (x || {}).due || 0]);   // 1 = added to 语法本, no card yet
       if (y && newCard(y, t0)) out.pg.push([[a[0] + '|c', l], y.due || 0]);
       else if (y && (y.due || 0) <= now) out.c.push([[a[0] + '|c', l], y.due || 0]);
     }); });
     missed(S).forEach(function (id) { var d = S.review[id].due || 0; if (d * 1000 <= now) out.q.push([id, d]); });
     Object.keys(out).forEach(function (k) { out[k].sort(function (a, b) { return a[1] - b[1]; }); out[k] = out[k].map(function (x) { return x[0]; }); });
-    return out;
+    return pick(S, out, lv);
   }
-  function lvOf(id) { return 'N' + id.charAt(1); }
   function size(D, ks) { return (ks || KINDS).reduce(function (n, k) { return n + D[k].length; }, 0); }
+  // What is due outside level lv, level by level, N1 first, then what belongs to none → [{ lv, w, g (cards of both kinds), q, n }].
+  function others(lv) {
+    var S = state(), D = due(S); if (!ready(S)) return [];
+    return LV.slice().reverse().concat(NONE).filter(function (l) { return l !== lv; }).map(function (l) {
+      var X = pick(S, D, l); return { lv: l, w: X.w.length, g: X.g.length + X.c.length, q: X.q.length, n: size(X) };
+    }).filter(function (o) { return o.n; });
+  }
   function mins(w, g, q) { return Math.max(1, Math.round((w * 8 + g * 20 + q * 40) / 60)); }
 
   // ─── Today's round ───
@@ -108,7 +134,8 @@ window.jpToday = (function () {
   function savePlan(P) { try { localStorage.setItem(PK, JSON.stringify(P)); } catch (e) {} }
   function qs(q) { var out = []; LV.forEach(function (l) { out = out.concat(q[l] || []); }); return out; }
   // The day's list with everything due now on it (kept only once there is something).
-  function of(P, k) { return k === 'q' ? qs(P.q) : P[k]; }
+  function of(P, k, S, lv) { var xs = k === 'q' ? qs(P.q) : P[k]; return lv ? xs.filter(function (x) { return levelOf(S, k, x) === lv; }) : xs; }
+  function runs(P, lv, make) { if (!lv) return P.run || (make ? P.run = {} : null); var o = P.rl || (make ? P.rl = {} : {}); return o[lv] || (make ? o[lv] = {} : null); }
   function held(P, ks) { var has = {}; if (P) ks.forEach(function (k) { of(P, k).forEach(function (x) { has[key(k, x)] = 1; }); }); return has; }
   function ledger(D, ks) {
     var P = plan(), ch = false, has; ks = ks || KINDS;
@@ -116,7 +143,7 @@ window.jpToday = (function () {
     has = held(P, ks);
     ks.forEach(function (k) { D[k].forEach(function (x) {
       if (has[key(k, x)]) return;
-      if (k === 'q') { var l = lvOf(x); (P.q[l] = P.q[l] || []).push(x); } else P[k].push(x);
+      if (k === 'q') { var l = qLv(x); (P.q[l] = P.q[l] || []).push(x); } else P[k].push(x);
       ch = true;
     }); });
     if (ch) savePlan(P);
@@ -132,16 +159,16 @@ window.jpToday = (function () {
   // Reviewed today although the day's list doesn't hold it: another device, or before the list was begun → [how many, the
   // last one's ms]. From the records alone, and only where they leave no doubt: a word or card met for the first time today, a
   // word only saved, a question answered before it was due or missed today for the first time are not reviews.
-  function elsewhere(S, P, ks) {
+  function elsewhere(S, P, ks, lv) {
     var t0 = midnight(), n = 0, last = 0, has = held(P, ks), k, x, D3 = 3 * 86400, D7 = 7 * 86400, asked = function (k) { return ks.indexOf(k) >= 0; };
     var see = function (key, t) { if (P && has[key] && t >= P.at) return; n++; if (t > last) last = t; };
     if (asked('w')) for (k in S.words) {
-      x = S.words[k]; if (!x || !(x.t >= t0)) continue;
+      x = S.words[k]; if (!x || !(x.t >= t0) || (lv && wordLv(x) !== lv)) continue;
       if (x.ok ? x.k >= 1 : x.s ? x.k >= 2 : x.k >= 1 || (x.due || 0) - x.t > 72e6) see('w' + k, x.t);
     }
-    for (k in S.cards) { x = S.cards[k]; if (asked(/\|c$/.test(k) ? 'c' : 'g') && x && x.t >= t0 && (x.lapses > 0 || (x.s === 'review' && x.ivl !== 1 && x.ivl !== 4))) see((/\|c$/.test(k) ? 'c' : 'g') + k, x.t); }
+    for (k in S.cards) { x = S.cards[k]; if (lv && CLV[k.replace(/\|c$/, '')] !== lv) continue; if (asked(/\|c$/.test(k) ? 'c' : 'g') && x && x.t >= t0 && (x.lapses > 0 || (x.s === 'review' && x.ivl !== 1 && x.ivl !== 4))) see((/\|c$/.test(k) ? 'c' : 'g') + k, x.t); }
     if (asked('q')) for (k in S.answers) {
-      var a = S.answers[k], z = a && a[a.length - 1], y = a && a[a.length - 2]; if (!y || z.t * 1000 < t0 || y.t * 1000 >= t0) continue;
+      var a = S.answers[k], z = a && a[a.length - 1], y = a && a[a.length - 2]; if (!y || z.t * 1000 < t0 || y.t * 1000 >= t0 || (lv && qLv(k) !== lv)) continue;
       x = (S.review[k] || {}).due - z.t;
       if (!y.ok || (y.g && z.t >= y.t + 86400) || (z.ok && !z.g && (Math.abs(x - D3) < 5 || Math.abs(x - D7) < 5))) see('q' + k, z.t * 1000 + 999);
     }
@@ -174,26 +201,27 @@ window.jpToday = (function () {
   // sure = done and all are the whole day's (nothing was reviewed that the list doesn't know); add = everything was done
   // once today and all that is due now fell due after that; seen = how many were reviewed (told with add).
   // ks = of these kinds only, each a task of its own: what was all done is kept a kind (oks), so one falling due again
-  // is told as new whatever is left of the others.
-  function round(ks) {
+  // is told as new whatever is left of the others. lv = of one level only, likewise.
+  function round(ks, lv) {
     var R = { st: 'wait', due: { w: 0, g: 0, q: 0, c: 0 }, done: { w: 0, g: 0, q: 0, c: 0 }, n: 0, nd: 0, all: 0, last: 0, sure: true, add: false, seen: 0 };
-    var S = state(), one = ks && ks[0], okAt = function (P) { return one ? (P.oks || {})[one] : P.ok; }, setOk = function (P, t) { if (one) (P.oks = P.oks || {})[one] = t; else P.ok = t; savePlan(P); };
-    if (!ready(S, ks)) { if ((bad.g && !CARDS && (!ks || one === 'g')) || (bad.q && !BANK && (!ks || one === 'q'))) R.st = 'fail'; return R; }
+    var S = state(), one = (ks && ks[0] || '') + (lv ? ':' + lv : ''), is = function (k) { return !ks || ks[0] === k; }, okAt = function (P) { return one ? (P.oks || {})[one] : P.ok; }, setOk = function (P, t) { if (one) (P.oks = P.oks || {})[one] = t; else P.ok = t; savePlan(P); };
+    if (!ready(S, ks)) { if ((bad.g && !CARDS && is('g')) || (bad.q && !BANK && is('q'))) R.st = 'fail'; return R; }
     ks = ks || KINDS;
-    var D = due(S), P = ledger(D, ks), on = {}, more = false, C = lsJ(CK), old = 0, again = false, since = Infinity;
+    var D = due(S), P = ledger(D, ks), on = {}, more = false, U = P && runs(P, lv) || {}, C = lsJ(CK), old = 0, again = false, since = Infinity;
+    D = pick(S, D, lv);
     ks.forEach(function (k) { D[k].forEach(function (x) { on[key(k, x)] = 1; }); R.due[k] = D[k].length; });
     if (P) ks.forEach(function (k) {
-      of(P, k).forEach(function (x) {
+      of(P, k, S, lv).forEach(function (x) {
         var t = worked(S, k, x); if (t < P.at) return;
         if (t > R.last) R.last = t;
         if (!on[key(k, x)]) { if (k === 'w' ? newWord(S.words[x], midnight()) : k !== 'q' && newCard(S.cards[x[0]], midnight())) return; R.done[k]++; if (t > old) old = t; }
         else if (from(S, C, k, x) <= t) again = true;   // missed again: it never stopped being due
       });
-      if (todo(k, P, S, on).length < (((P.run || {})[k] || {}).xs || []).length) more = true;
+      if (todo(k, P, S, on, lv).length < ((U[k] || {}).xs || []).length) more = true;
     });
     R.n = size(D, ks); R.nd = ks.reduce(function (n, k) { return n + R.done[k]; }, 0); R.all = R.n + R.nd;
-    var E = elsewhere(S, P, ks); R.sure = !E[0]; R.last = Math.max(R.last, E[1]); old = Math.max(old, E[1]);
-    R.st = R.n ? (R.nd || E[0] || (more && left(P, S, on, ks)) ? 'open' : 'new') : R.nd || E[0] ? 'done' : 'none';
+    var E = elsewhere(S, P, ks, lv); R.sure = !E[0]; R.last = Math.max(R.last, E[1]); old = Math.max(old, E[1]);
+    R.st = R.n ? (R.nd || E[0] || (more && left(P, S, on, ks, lv)) ? 'open' : 'new') : R.nd || E[0] ? 'done' : 'none';
     if (R.n) {
       ks.forEach(function (k) { D[k].forEach(function (x) { since = Math.min(since, from(S, C, k, x)); }); });
       if (!okAt(P) && old && !again && since > old) setOk(P, old);   // the last one was done where nobody counted (生词本, a practice set)
@@ -201,7 +229,7 @@ window.jpToday = (function () {
       // What is due again counts as reviewed if that was before all was done; a question first missed since then doesn't.
       R.seen = R.nd;
       if (R.add) ks.forEach(function (k) {
-        of(P, k).forEach(function (x) {
+        of(P, k, S, lv).forEach(function (x) {
           if (!on[key(k, x)]) return;
           var ts = k === 'q' ? (S.answers[x] || []).map(function (a) { return a.t * 1000; }) : [worked(S, k, x)];
           if (ts.some(function (t) { return t + 999 >= P.at && t <= okAt(P); })) R.seen++;
@@ -210,34 +238,50 @@ window.jpToday = (function () {
     } else if (P && R.st === 'done' && !(okAt(P) >= R.last)) setOk(P, Math.max(Date.now(), R.last));
     return R;
   }
-  // 背单词 (k = 'w') or 背语法 ('g') as one task of the day (Phase 5.3.2): what is due of it, of every level and wherever it
-  // was saved = round(), and the new ones planned for today at the level studied. Nothing is stored for it: a new word a
-  // day = prefs.wn, how many were begun today = jp_wl_day (word-list.js, this browser, a level each); cards = prefs.newCards
-  // and cardDays (they travel with the account, all levels together). A point added to 语法本 is due and a new card at
-  // once: it is counted with the due ones and taken off the new ones the day allows.
+  // New grammar cards begun today at a level. A card keeps when it was first graded (a, ms: since 2026-12-24, Phase 5.3.3), so
+  // this needs no counter of its own and is right on every device the cards reach. Cards begun earlier that day by a page from
+  // before have no a; the day's counter (cardDays, all levels together) says how many: they are told apart by the cards that can
+  // be them — first steps, or just out of them, never lapsed, graded today — and only where that leaves no doubt.
+  function newToday(S, lv) {
+    var t0 = midnight(), n = 0, all = 0, may = {}, ls = [], sum = 0, k, x, l;
+    for (k in S.cards) {
+      x = S.cards[k]; l = CLV[k.replace(/\|c$/, '')]; if (!x || !l) continue;
+      if (x.a) { if (x.a >= t0) { all++; if (l === lv) n++; } }
+      else if (x.t >= t0 && !x.lapses && (x.s === 'learn' || x.ivl === 1 || x.ivl === 4)) { may[l] = (may[l] || 0) + 1; sum++; }
+    }
+    var rest = Math.max(0, ((S.cardDays[today()] || {}).n || 0) - all);
+    for (l in may) ls.push(l);
+    return n + (rest && may[lv] && (sum <= rest || ls.length === 1) ? Math.min(may[lv], rest) : 0);
+  }
+  // 背单词 (k = 'w') or 背语法 ('g') of level lv as one task of the day (Phase 5.3.2; of one level since 5.3.3): what is due of
+  // it, wherever it was saved = round(), and the new ones planned for today. Nothing is stored for it: how many a day =
+  // prefs.wn / prefs.newCards, one number for the whole site; how many were begun today is counted a level each = jp_wl_day
+  // (word-list.js, this browser) / newToday(). A point added to 语法本 is due and a new card at once: it is counted with the
+  // due ones and taken off the new ones the day allows.
   // M (words only) = { n: words of the level, ids: { word: 1 } | null }: ids are asked for (.need) only when so few are
   // left that it matters which of the reader's words are of this level.
   // + { st: new | open | done | none …, fresh: new ones left for today, did: begun today, pend: begun today and not learned to
   //   the end, out: no new ones left at this level, sure: the numbers done are the whole day's, unit: '张' when a point can
   //   be two cards }
   function study(k, lv, M) {
-    var S = state(), g = k === 'g', R = round(g ? ['g', 'c'] : ['w']), p = S.prefs || {}, t0 = midnight(), D, q, free, x, o = lsJ('jp_time').o || {};
+    var S = state(), g = k === 'g', R = round(g ? ['g', 'c'] : ['w'], lv), p = S.prefs || {}, t0 = midnight(), D, q, free, x, o = lsJ('jp_time').o || {};
     R.fresh = R.did = R.pend = 0; R.out = false; R.unit = '';
     if (g && !CARDS) { R.st = bad.g ? 'fail' : 'wait'; return R; }
     if (R.st === 'wait' || R.st === 'fail') return R;
-    D = due(S);
+    D = due(S, lv);
     if (g) {
-      var K = kinds(S), P = plan(), n = (S.cardDays[today()] || {}).n || 0, a0 = CARDS[lv] || [], dueNew = {}, nn = 0;
+      var K = kinds(S), P = plan(), n = newToday(S, lv), a0 = CARDS[lv] || [], dueNew = {}, nn = 0;
       D.g.forEach(function (c) { if (c[2]) { dueNew[c[0]] = 1; nn++; } });
       q = (p.newCards || 10) - n - nn; free = 0;
       a0.forEach(function (a) { if (K.r && !S.cards[a[0]] && !dueNew[a[0]]) free++; if (K.c && a[7] && !S.cards[a[0] + '|c']) free++; });
-      R.did = Math.max(0, n - (P ? P.g.filter(function (c) { return c[2] && S.cards[c[0]]; }).length : 0));
+      R.did = Math.max(0, n - (P ? P.g.filter(function (c) { return c[2] && c[1] === lv && S.cards[c[0]]; }).length : 0));
       R.pend = D.pg.length; R.unit = K.c || R.due.c ? '张' : '';
-      for (x in S.cards) if (S.cards[x].t >= t0 && S.cards[x].t > R.last) R.last = S.cards[x].t;
+      for (x in S.cards) if (CLV[x.replace(/\|c$/, '')] === lv && S.cards[x].t >= t0 && S.cards[x].t > R.last) R.last = S.cards[x].t;
     } else {
       var W = lsJ('jp_wl_day'), wn = [5, 10, 20, 30, 50, 75, 100].indexOf(+p.wn) >= 0 ? +p.wn : 10, live = 0;   // word-list.js pace()
+      M = M || { n: 0 };
       R.did = W.d === today() ? W[lv.toLowerCase()] || 0 : 0; q = wn - R.did;
-      for (x in S.words) if (S.words[x] && S.words[x].t > 0) { if (!M.ids || M.ids[x]) live++; if (S.words[x].s && S.words[x].t >= t0 && S.words[x].t > R.last) R.last = S.words[x].t; }
+      for (x in S.words) if (S.words[x] && S.words[x].t > 0) { if (!M.ids || M.ids[x]) live++; if (S.words[x].s && wordLv(S.words[x]) === lv && S.words[x].t >= t0 && S.words[x].t > R.last) R.last = S.words[x].t; }
       free = M.n - live; if (free < Math.max(1, q) && !M.ids && M.n) R.need = true;
       R.pend = D.pw.length;
     }
@@ -257,65 +301,65 @@ window.jpToday = (function () {
 
   // ─── A run: what is studied in one go ───
   // What a run still holds of one kind: due, and not worked on since the run began (a question missed again
-  // is due, but not asked twice in one run).
-  function todo(k, P, S, on) {
-    var r = ((P || {}).run || {})[k]; if (!r) return [];
+  // is due, but not asked twice in one run). lv = the run of that level (rl), none = the one of everything (run).
+  function todo(k, P, S, on, lv) {
+    var r = P && (runs(P, lv) || {})[k]; if (!r) return [];
     S = S || state();
     if (!on) { on = {}; due(S)[k].forEach(function (x) { on[key(k, x)] = 1; }); }
     return r.xs.filter(function (x) { return on[key(k, x)] && worked(S, k, x) < r.s; });
   }
-  function left(P, S, on, ks) { return (ks || KINDS).reduce(function (n, k) { return n + todo(k, P, S, on).length; }, 0); }
-  function cut(P, k, S, D, cap) {   // the next part of what is due, begun after the last answer on any of them (answers are kept to the second)
+  function left(P, S, on, ks, lv) { return (ks || KINDS).reduce(function (n, k) { return n + todo(k, P, S, on, lv).length; }, 0); }
+  function cut(P, k, S, D, cap, lv) {   // the next part of what is due, begun after the last answer on any of them (answers are kept to the second)
     var xs = D[k].slice(0, cap);
-    P.run[k] = { s: xs.reduce(function (m, x) { return Math.max(m, worked(S, k, x) + 1); }, Date.now()), xs: xs };
+    runs(P, lv, 1)[k] = { s: xs.reduce(function (m, x) { return Math.max(m, worked(S, k, x) + 1); }, Date.now()), xs: xs };
     return xs;
   }
-  // The run of 背单词 ('w') or 背语法 ('g', its fill-in cards c with it) on that page: goes on with what is left of the one
-  // under way, else begins the next (next = false: only says what is left). The same lists as begin(), so a run begun
-  // at /review/ is not asked again here. pend = begun today, not learned to the end.
-  function take(k, next) {
-    var S = state(), D = due(S), g = k === 'g', ks = g ? ['g', 'c'] : ['w'], P = ledger(D, ks), R = { w: [], g: [], c: [], pend: g ? D.pg : D.pw, more: 0 };
+  // The run of 背单词 ('w') or 背语法 ('g', its fill-in cards c with it) of level lv on that page: goes on with what is left of
+  // the one under way, else begins the next (next = false: only says what is left). The same lists as begin(), so a run
+  // begun at /review/ is not asked again here. pend = begun today at this level, not learned to the end.
+  function take(k, next, lv) {
+    var S = state(), A = due(S), g = k === 'g', ks = g ? ['g', 'c'] : ['w'], P = ledger(A, ks), D = pick(S, A, lv), R = { w: [], g: [], c: [], pend: g ? D.pg : D.pw, more: 0 };
     if (!P) return R;
-    P.run = P.run || {};
-    if (next !== false && !left(P, S, null, ks) && size(D, ks)) { var n = cut(P, ks[0], S, D, CAP[k]).length; if (g) cut(P, 'c', S, D, CAP[k] - n); delete P.fin; savePlan(P); }
-    ks.forEach(function (k) { R[k] = todo(k, P, S); });
-    R.more = size(D, ks) - left(P, S, null, ks);
+    if (next !== false && !left(P, S, null, ks, lv) && size(D, ks)) { var n = cut(P, ks[0], S, D, CAP[k], lv).length; if (g) cut(P, 'c', S, D, CAP[k] - n, lv); delete P.fin; savePlan(P); }
+    ks.forEach(function (k) { R[k] = todo(k, P, S, null, lv); });
+    R.more = size(D, ks) - left(P, S, null, ks, lv);
     return R;
   }
-  // Start or go on. kind = one of w g q, none = everything. A run with something left goes on as it is; else the
-  // next part of what is due. Runs of one kind and of everything are the same lists, so nothing is asked twice.
-  function begin(kind) {
-    var S = state(), D = due(S), P = ledger(D, kind ? [kind] : KINDS); if (!P) return null;
-    P.run = P.run || {};
-    if (kind || !left(P, S)) (kind ? [kind] : KINDS).forEach(function (k) {
-      if (!todo(k, P, S).length) cut(P, k, S, D, CAP[k]);
-    });
-    P.k = kind || ''; if (size(D)) delete P.fin;
+  function some(kind) { return !kind ? KINDS : kind === 'g' ? ['g', 'c'] : [kind]; }
+  // Start or go on. kind = one of w g q (g: its fill-in cards too), none = everything; lv = of one level, none = of all. A run
+  // with something left goes on as it is; else the next part of what is due.
+  function begin(kind, lv) {
+    var S = state(), A = due(S), ks = some(kind), P = ledger(A, ks), D = pick(S, A, lv), n = 0; if (!P) return null;
+    runs(P, lv, 1);
+    if (!left(P, S, null, ks, lv)) ks.forEach(function (k) { var xs = cut(P, k, S, D, k === 'c' ? CAP.g - n : CAP[k], lv); if (k === 'g') n = xs.length; });   // both kinds of grammar cards share one run's room
+    if (size(D)) delete P.fin;
     savePlan(P); return P;
   }
-  // Nothing left for today: counted once (GA today_finish), wherever the last item was done.
-  function finish(R) {
-    var P = plan(); if (R.st !== 'done' || !P || P.fin) return;
-    P.fin = 1; savePlan(P);
-    if (window.gaEvent) window.gaEvent('today_finish', { w: R.done.w, g: R.done.g, q: R.done.q, min: Math.round((Date.now() - P.at) / 60000) });
+  // Nothing left for today, of any level: counted once (GA today_finish), wherever the last item was done.
+  function finish() {
+    var P = plan(), R; if (!P || P.fin || (R = round()).st !== 'done') return;
+    P = plan(); P.fin = 1; savePlan(P);
+    if (window.gaEvent) window.gaEvent('today_finish', { w: R.done.w, g: R.done.g + R.done.c, q: R.done.q, min: Math.round((Date.now() - P.at) / 60000) });
   }
-  // { n: items of the run (its kind), left: of those not done yet, w, g: lists, q: { N5: [id] } }
-  function run() {
-    var P = plan(), S = state(), R = { n: 0, left: 0, w: [], g: [], q: {} }; if (!P || !P.run) return R;
-    (P.k ? [P.k] : KINDS).forEach(function (k) {
-      var xs = todo(k, P, S); R.n += ((P.run[k] || {}).xs || []).length; R.left += xs.length;
-      if (k === 'q') xs.forEach(function (id) { var l = lvOf(id); (R.q[l] = R.q[l] || []).push(id); }); else R[k] = xs;
+  // The run of that kind and level: { n: its items, left: of those not done yet, w, g, c: lists, q: { N5: [id] }, s: when its
+  // questions were taken }
+  function run(kind, lv) {
+    var P = plan(), S = state(), R = { n: 0, left: 0, w: [], g: [], c: [], q: {}, s: 0 }, U = P && runs(P, lv); if (!U) return R;
+    some(kind).forEach(function (k) {
+      var xs = todo(k, P, S, null, lv); R.n += ((U[k] || {}).xs || []).length; R.left += xs.length;
+      if (k === 'q') { R.s = (U.q || {}).s || 0; xs.forEach(function (id) { var l = qLv(id); (R.q[l] = R.q[l] || []).push(id); }); } else R[k] = xs;
     });
     return R;
   }
-  // What to say when a run is over: { t: title, p: text }. Today's review is done only when nothing at all is due.
-  // R = round(). cards = its words and grammar are through, its questions still to come (review.js).
-  function over(R, en, cards) {
-    var P = plan() || {}, S = state(), k = P.k, did = { w: 0, g: 0, q: 0 }, z = function (a, b) { return en ? b : a; };
-    (k ? [k] : KINDS).forEach(function (k) { var r = (P.run || {})[k]; if (r) r.xs.forEach(function (x) { if (worked(S, k, x) >= r.s) did[k]++; }); });
+  // What to say when a run is over: { t: title, p: text }. Today's review is done only when nothing at all is due (of the
+  // level it is of). R = round(null, lv). cards = its words and grammar are through, its questions still to come (review.js).
+  function over(R, en, cards, k, lv) {
+    var P = plan() || {}, S = state(), U = runs(P, lv) || {}, did = { w: 0, g: 0, c: 0, q: 0 }, z = function (a, b) { return en ? b : a; };
+    some(k).forEach(function (k) { var r = U[k]; if (r) r.xs.forEach(function (x) { if (worked(S, k, x) >= r.s) did[k]++; }); });
+    var D = two(R.due); did = two(did); R = { st: R.st, n: R.n, nd: R.nd, sure: R.sure, due: D, done: two(R.done) };
     if (R.st === 'wait' || R.st === 'fail') return { t: z('本轮复习完成', 'This round is done'), p: '' };   // not known
-    if (!R.n) return { t: k ? z({ w: '单词', g: '语法', q: '错题' }[k] + '复习已完成', { w: 'Done with the words', g: 'Done with the grammar', q: 'Done with the missed questions' }[k]) : z('今日复习已完成', 'Today’s review is done'), p: R.sure && R.nd ? z('已复习 ', 'Reviewed ') + say(R.done, en) : '' };
-    var rest = z('还有 ' + list(R.due, 0, 1) + '待复习。', list(R.due, 1, 1) + ' left to review.'), ks = KINDS.filter(function (k) { return did[k]; });
+    if (!R.n) return { t: k ? z({ w: '单词', g: '语法', q: '错题' }[k] + '复习已完成', { w: 'Done with the words', g: 'Done with the grammar', q: 'Done with the missed questions' }[k]) : !lv ? z('今日复习已完成', 'Today’s review is done') : lv === NONE ? z('复习已完成', 'Review done') : z(lv + ' 复习已完成', lv + ' review done'), p: R.sure && R.nd ? z('已复习 ', 'Reviewed ') + say(R.done, en) : '' };
+    var rest = z('还有 ' + list(R.due, 0, 1) + '待复习。', list(R.due, 1, 1) + ' left to review.'), ks = SAY.filter(function (k) { return did[k]; });
     if (cards) ks = ks.filter(function (k) { return k !== 'q'; });
     if (k || cards) {
       var all = ks.length && ks.every(function (k) { return !R.due[k]; }), n = ks.map(function (k) { return { w: z('单词', 'words'), g: z('语法', 'grammar'), q: z('错题', 'missed questions') }[k]; }).join(z('和', ' and '));
@@ -323,28 +367,39 @@ window.jpToday = (function () {
       if (cards) return { t: z('本轮的' + (n || '卡片') + '复习完成', 'This round’s ' + (n || 'cards') + ' are done'), p: rest };
     }
     // One kind done and the same one left: 已复习 30 个单词，还有 38 个待复习。
-    var d1 = KINDS.filter(function (k) { return R.due[k]; }), same = ks.length === 1 && d1.length === 1 && ks[0] === d1[0];
-    return { t: z('本轮复习完成', 'This round is done'), p: !ks.length ? rest : same ? z('已复习 ' + list(did, 0) + '，还有 <b>' + R.n + '</b> ' + NM[d1[0]][1] + '待复习。', 'Reviewed ' + list(did, 1) + '; <b>' + R.n + '</b> left to review.')
+    var d1 = SAY.filter(function (k) { return R.due[k]; }), same = ks.length === 1 && d1.length === 1 && ks[0] === d1[0];
+    return { t: z('本轮复习完成', 'This round is done'), p: !ks.length ? rest : same ? z('已复习 ' + list(did, 0) + '，还有 <b>' + R.n + '</b> ' + nm(d1[0], D)[1] + '待复习。', 'Reviewed ' + list(did, 1) + '; <b>' + R.n + '</b> left to review.')
       : z('已复习 ' + list(did, 0) + '，' + rest, 'Reviewed ' + list(did, 1) + '; ' + rest) };
   }
   function firstLv(q) { return LV.filter(function (l) { return q[l] && q[l].length; })[0]; }
 
   // ─── Words for it, the same everywhere: 18 个单词 · 3 个语法点 · 5 道错题 ───
-  var NM = { w: ['单词', '个', 'word'], g: ['语法点', '个', 'grammar point'], q: ['错题', '道', 'missed question'] };
+  // Both kinds of grammar cards are one thing to the reader: 3 张语法卡 once fill-in cards are among them (two() marks it: cd).
+  var NM = { w: ['单词', '个', 'word'], g: ['语法点', '个', 'grammar point'], q: ['错题', '道', 'missed question'] }, SAY = ['w', 'g', 'q'];
+  function two(c) { return { w: c.w, g: (c.g || 0) + (c.c || 0), q: c.q, cd: c.cd || (c.c || 0) > 0 || kinds(state()).c }; }
+  function nm(k, c) { return k === 'g' && c.cd ? ['语法卡', '张', 'grammar card'] : NM[k]; }
   function say(c, en, b) {
-    return KINDS.filter(function (k) { return c[k]; }).map(function (k) {
-      var n = b ? '<b>' + c[k] + '</b>' : c[k], x = en ? n + ' ' + NM[k][2] + (c[k] === 1 ? '' : 's') : n + ' ' + NM[k][1] + NM[k][0];
+    if (c.cd == null) c = two(c);
+    return SAY.filter(function (k) { return c[k]; }).map(function (k) {
+      var m = nm(k, c), n = b ? '<b>' + c[k] + '</b>' : c[k], x = en ? n + ' ' + m[2] + (c[k] === 1 ? '' : 's') : n + ' ' + m[1] + m[0];
       return b ? '<span class="hd-n">' + x + '</span>' : x;   // on a narrow screen the line breaks between two of them only
     }).join(' · ');
   }
   // In a sentence: 3 个语法点和 5 道错题.
   function list(c, en, b) {
-    var xs = KINDS.filter(function (k) { return c[k]; }).map(function (k) { var o = {}; o[k] = c[k]; return say(o, en, b); }), z = xs.pop() || '';
+    if (c.cd == null) c = two(c);
+    var xs = SAY.filter(function (k) { return c[k]; }).map(function (k) { var o = { cd: c.cd }; o[k] = c[k]; return say(o, en, b); }), z = xs.pop() || '';
     return xs.length ? xs.join(en ? ', ' : '、') + (en ? ' and ' : '和 ') + z : z;
   }
-  // The way into the review: /review/#go, one kind #go=words, and the page it leads back to (&b=, none = home).
+  // The way into the review: /review/#go, one kind #go=words, one level &lv=n3 (&lv=x: of no known level), and the page it
+  // leads back to (&b=, none = home). Its questions are done on the levels' practice pages: #today, with &k=q &lv= &b= of the
+  // same meaning (qHash(); #today=<page> until 2026-12-24).
   var GO = { w: 'words', g: 'grammar', q: 'questions' };
-  function href(kind, back) { return 'review/#go' + (kind ? '=' + GO[kind] : '') + (back ? '&b=' + back : ''); }
+  function tail(lv, back) { return (lv ? '&lv=' + (lv === NONE ? 'x' : lv.toLowerCase()) : '') + (back ? '&b=' + back : ''); }
+  function href(kind, back, lv) { return 'review/#go' + (kind ? '=' + GO[kind] : '') + tail(lv, back); }
+  function qHash(o) { return '#today' + (o.q ? '&k=q' : '') + tail(o.lv, o.b); }
+  function readLv(x) { return !x ? '' : x === 'x' ? NONE : x.toUpperCase(); }
+  function readQ(h) { var m = /^#today(?:=([\w-]+))?(&k=q)?(?:&lv=(n[1-5]|x))?(?:&b=([\w-]+))?$/.exec(h || ''); return m && { b: m[4] || m[1] || '', q: m[2] ? 1 : 0, lv: readLv(m[3]) }; }
   // b → that page's address and the words of the link: a page of 我的, a practice page (n2-reading), a study page.
   var BACK = { progress: ['学习进度', 'your progress'], 'wrong-questions': ['错题本', 'missed questions'], words: ['生词本', 'your words'], 'my-grammar': ['语法本', 'your grammar'], 'my-notes': ['学习笔记', 'your notes'],
     '-practice': ['综合练习', 'mixed practice'], '-vocabulary': ['词汇练习', 'vocabulary practice'], '-grammar': ['语法练习', 'grammar practice'], '-reading': ['阅读练习', 'reading practice'], '-listening': ['听力练习', 'listening practice'],
@@ -419,8 +474,8 @@ window.jpToday = (function () {
     bad = {};
     var get = function (k, u, f) { return !u ? null : fetch(u).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (d) { bad[k] = 0; f(d); }).catch(function () { bad[k] = 1; }); };
     return Promise.all([BANK ? null : get('q', ids, function (d) {
-      var B = {}; LV.forEach(function (l) { var x = d[l] || {}; B[l] = []; for (var g in x.q || {}) x.q[g].forEach(function (id) { KNOWN[id] = 1; B[l].push(id); }); for (var i in x.rev || {}) REV[i] = x.rev[i]; }); BANK = B; INDEX = d;
-    }), CARDS ? null : get('g', index, function (d) { CARDS = d; })]).then(function () { if ((ids && !BANK) || (index && !CARDS)) throw 0; });
+      var B = {}; LV.forEach(function (l) { var x = d[l] || {}; B[l] = []; for (var g in x.q || {}) x.q[g].forEach(function (id) { KNOWN[id] = l; B[l].push(id); }); for (var i in x.rev || {}) REV[i] = x.rev[i]; }); BANK = B; INDEX = d;
+    }), CARDS ? null : get('g', index, function (d) { CARDS = d; LV.forEach(function (l) { (d[l] || []).forEach(function (a) { CLV[a[0]] = l; }); }); })]).then(function () { if ((ids && !BANK) || (index && !CARDS)) throw 0; });
   }
   // Calls f when the numbers may have moved: another tab, back to this page or tab, the account's copy, a new day.
   function watch(f) {
@@ -430,7 +485,7 @@ window.jpToday = (function () {
     document.addEventListener('jp-checks', function () { f('checks'); });
     (function day() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 1); setTimeout(function () { f('day'); day(); }, m - n); })();
   }
-  return { LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, plan: plan, savePlan: savePlan,
+  return { LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
     mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !!((bad.g && !CARDS) || (bad.q && !BANK)); },
     wordDue: function (x) { return wordDue(x, Date.now()); }, index: function () { return INDEX; }, cards: function () { return CARDS; }, has: function () { return !!BANK; },

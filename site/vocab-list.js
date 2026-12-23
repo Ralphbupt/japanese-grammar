@@ -1,7 +1,7 @@
 /* Vocabulary list pages (/{level}-vocabulary-list/, build.js), on top of the
  * grammar-audio player. State lives in the practice app's jp_quiz_v1 `words`
  * (synced by sync.js, merged per word by |t|):
- *   { t: +ms, a, q: '', r, m, k: 0, due }  in the word list (背单词 picks it up)
+ *   { t: +ms, a, q: '', r, m, lv, k: 0, due }  in the word list (背单词 picks it up)
  *   { t: -ms, kn: 1 }                      sorted out as known (快速筛词)
  *   { t: -ms }                             taken out of the list
  *   no entry                               not sorted yet
@@ -26,7 +26,7 @@
   function ev(n, p) { if (window.gaEvent) { p = p || {}; p.level = LV; p.via = 'vocab_list'; window.gaEvent(n, p); } }
   function setW(s, i, to) {
     var w = W[i], b = its[i].querySelector('.vl-add'), n = Date.now(), old = s.words[w];
-    if (to === 'in') s.words[w] = { t: n, a: n, q: '', r: b.getAttribute('data-r'), m: b.getAttribute('data-m'), k: 0, due: n };
+    if (to === 'in') s.words[w] = { t: n, a: n, q: '', r: b.getAttribute('data-r'), m: b.getAttribute('data-m'), lv: LV, k: 0, due: n };
     else if (to === 'kn') s.words[w] = { t: -n, kn: 1 };
     else if (to === 'out') s.words[w] = { t: -n, q: (old || {}).q };
     else delete s.words[w];   // undo of a first sort: back to "not sorted"

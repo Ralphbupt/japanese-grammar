@@ -69,5 +69,5 @@ module.exports = {
   // (body[data-qfrom], kept with the set); the row it means:
   from: { lesson: "grammar", today: "home", wrong: "wrong", progress: "progress", notes: "notes" },
   // … and what the address says about it before quiz.js has run, so the row is right from the first paint.
-  hash: [["^#(lesson|ref)=lesson", "lesson"], ["^#today(=|$)", "today"], ["^#review(list)?$", "wrong"], ["^#done$", "progress"], ["^#q=", "notes"]],
+  hash: [["^#(lesson|ref)=lesson", "lesson"], ["^#today(=|&|$)", "today"], ["^#review(list)?$", "wrong"], ["^#done$", "progress"], ["^#q=", "notes"]],
 };

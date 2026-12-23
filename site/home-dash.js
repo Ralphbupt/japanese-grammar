@@ -8,6 +8,9 @@
  * words in 背单词, grammar cards in 背语法, together with the new ones of the day and done in one go; missed questions in
  * 错题复习, there only while some are due. /review/ by itself still comes back to #today. The numbers: site/today.js,
  * study() and round(). A task is what a function in TASKS returns. One solid button in the list (todayHtml).
+ * Everything in the list is of the level picked in the header (jp_sb_lv), which is its own thing beside the exam aimed at
+ * (prefs.goal: setting it never changes the level) and the reader's own lists (生词本 …, always of all levels): aileen,
+ * Phase 5.3.3, 2026-12-24. What is due of other levels is one folded line under the list (othersHtml), T.others().
  * Who gets it: anybody who has studied here, T.studied() (since Phase 5.3.1 also a reader of lessons alone). A reader
  * who has only looked into a lesson for less than a minute keeps the introduction, with one line above it.
  * jp_last_lesson = { id, t (ms), k, n: grammar point reached / all, h: its heading id, done, ti, nx: next lesson },
@@ -99,8 +102,8 @@
   // ─── 今日学习: the day's tasks ───
   // A task: { k, ic, name, st: wait | fail | new (not begun) | open (begun) | done | none (nothing to do), t: when it
   // was last worked on (ms, open only), info: html, go: [href, GA to, zh, en], link: the same, light }.
-  // 背单词 and 背语法 (aileen, Phase 5.3.2, 2026-12-24; until then one row 今日复习): what is due of them, of every level and
-  // wherever it was saved, and the new ones planned for today at the level studied, done in one go on the study page itself
+  // 背单词 and 背语法 (aileen, Phase 5.3.2, 2026-12-24; until then one row 今日复习): what is due of them at the level
+  // studied, wherever it was saved, and the new ones planned for today there, done in one go on the study page itself
   // (/n2-words/#today, /n2-cards/#today). The numbers: T.study(). How many are done is said only when this browser knows the
   // whole day (V.sure); else what is left. No "0 …" anywhere.
   function studyTask(k, V, x, nm) {   // nm = { z, zn, e, en1, en2 }: 个, 个单词 / 张语法卡, word(s)
@@ -139,7 +142,7 @@
     var lv = R.lv, lo = lv.toLowerCase(), V = T.study('w', lv, { n: WN[lv] || 0, ids: WI[lv] || null }), x = { k: 'words', ic: 'words', name: b('背单词', 'Words') };
     if (V.need && WI[lv] == null) { WI[lv] = 0; fetch('/quiz/' + lo + '-wl.zh.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { WI[lv] = d; render(); }).catch(function () {}); }
     return studyTask('words', V, x, { z: '个', zn: '个单词', nz: '个新词', nw: '词', e: 'words', e1: 'word', name: '单词', nameE: 'words are', again: '还没测', againE: 'to be recalled', outZ: '当前词库已学完', outE: 'You have started every ' + lv + ' word',
-      link: [lo + '-words/?tab=list', 'word_list', '查看词库', 'Word list'], href: WN[lv] ? lo + '-words/#today' : T.href('w') });   // a build without the word pages
+      link: [lo + '-words/?tab=list', 'word_list', '查看词库', 'Word list'], href: WN[lv] ? lo + '-words/#today' : T.href('w', '', lv) });   // a build without the word pages
   }
   function grammarTask(S, R) {
     var lv = R.lv, lo = lv.toLowerCase(), V = T.study('g', lv), c = V.unit, x = { k: 'grammar', ic: 'lesson', name: b('背语法', 'Grammar') };
@@ -147,13 +150,13 @@
       outZ: lv + ' 的语法都学过了', outE: 'You have started all of ' + lv + '’s grammar', link: [lo + '-cards/', 'cards', '查看进度', 'Progress'], href: lo + '-cards/#today' });
   }
   // 错题复习: only while missed questions are due. Before the bank's list is here, only if some may be.
-  function wrongTask() {
-    var R = T.round(['q']), n = R.n, x = { k: 'wrong', ic: 'review', st: R.st, t: R.last, name: b('错题复习', 'Missed questions'), info: '' };
-    if (R.st === 'wait' || R.st === 'fail') { if (!T.due().q.length) return null; if (R.st === 'fail') x.info = b('没有载入成功', 'Couldn’t load it'); return x; }
+  function wrongTask(S, P) {
+    var lv = P.lv, R = T.round(['q'], lv), n = R.n, x = { k: 'wrong', ic: 'review', st: R.st, t: R.last, name: b('错题复习', 'Missed questions'), info: '' };
+    if (R.st === 'wait' || R.st === 'fail') { if (!T.due(null, lv).q.length) return null; if (R.st === 'fail') x.info = b('没有载入成功', 'Couldn’t load it'); return x; }
     if (!n) return null;
     var q = n === 1 ? ' question' : ' questions';
     x.info = R.add ? b('新增 <b>' + n + '</b> 道错题待复习', '<b>' + n + '</b>' + q + ' newly due') : R.st === 'open' ? b('还有 <b>' + n + '</b> 道错题待复习', '<b>' + n + '</b>' + q + ' left to review') : b('<b>' + n + '</b> 道错题待复习', '<b>' + n + '</b>' + q + ' to review');
-    x.go = [T.href('q'), 'wrong'].concat(R.st === 'open' ? ['继续复习', 'Continue'] : ['开始复习', 'Review']);
+    x.go = [T.href('q', '', lv), 'wrong'].concat(R.st === 'open' ? ['继续复习', 'Continue'] : ['开始复习', 'Review']);
     return x;
   }
   // 今日练习: the set of the level's 综合练习 — the unfinished one there, else today's (prefs.dd, written by quiz.js when
@@ -162,7 +165,7 @@
   // opened and not answered yet is not begun.
   function practiceTask(S, R) {
     var lv = R.lv, lo = lv.toLowerCase() + '-practice/', set = R.sets[lv + ':mix'] || R.sets[lv + ':old'], P = T.practice(S, lv, 'mix', set), n = P.n;
-    var x = { k: 'practice', ic: 'practice', st: P.st, name: b('今日练习', 'Today’s practice') + '<i>' + lv + '</i>' };
+    var x = { k: 'practice', ic: 'practice', st: P.st, name: b('今日练习', 'Today’s practice') };
     if (P.st === 'open') { x.t = (set.u || set.t || 0) * 1000 + 999; x.info = b('已完成 <b>' + P.i + '</b> / ' + P.all + ' 题', '<b>' + P.i + '</b> of ' + P.all + ' done'); x.go = [lo + '#start=resume', 'set', '继续练习', 'Continue']; }
     else if (P.st === 'done') { x.info = P.other ? b('今日练习已完成', 'Today’s practice is done') : b('已完成 <b>' + n + '</b> 道题', '<b>' + n + '</b> question' + (n === 1 ? '' : 's') + ' done'); x.go = [lo + '#start=daily', 'daily', '再来一组', 'Another set']; }
     else { x.info = b('<b>' + P.all + '</b> 道综合练习题', '<b>' + P.all + '</b> mixed question' + (P.all === 1 ? '' : 's')); x.go = [lo + '#start=daily', 'daily', '开始练习', 'Start']; }
@@ -174,6 +177,19 @@
     var act = x.st === 'wait' ? '<span class="hd-sk hd-sk-b"></span>' : x.st === 'fail' ? '<button type="button" class="hd-btn" data-retry>' + b('重试', 'Try again') + '</button>' :
       (done ? '<span class="hd-okay">' + ico('ok', 'hd-ck-i') + b('已完成', 'Done') + '</span>' : '') + (x.go ? a(x.go[0], x.go[1], done ? 'hd-again' : 'hd-btn' + (on ? ' on' : ''), b(x.go[2], x.go[3]) + (done ? '' : '<span class="hd-ar"> →</span>')) : '') + (x.link ? a(x.link[0], x.link[1], 'hd-again', b(x.link[2], x.link[3])) : '');
     return '<li class="hd-task" data-task="' + x.k + '" data-st="' + x.st + '"><h3>' + ico(x.ic) + '<span>' + x.name + '</span></h3><div class="hd-info">' + info + '</div>' + (act ? '<div class="hd-act">' + act + '</div>' : '') + '</li>';
+  }
+  // Due outside the level studied: one quiet line under the tasks, folded; opened, a line a level and one for what belongs
+  // to no level that is known. Each leads to a run of that level's due items only (/review/#go&lv=n3), which leaves the
+  // level picked, the exam and the tasks above as they are.
+  var more = false;
+  function whole(tx) { return tx.split(' · ').map(function (x) { return '<span class="hd-n">' + x + '</span>'; }).join(' · '); }   // a line breaks between two of them only
+  function othersHtml(lv) {
+    var xs = T.others(lv), n = xs.reduce(function (s, o) { return s + o.n; }, 0), un = xs.some(function (o) { return o.lv === T.NONE; });
+    if (!n) return '';
+    return '<div class="hd-oth"><button type="button" data-oth aria-expanded="' + more + '" aria-controls="hd-oth-l">' + (un ? b('其他待复习内容 · <b>' + n + '</b> 项', 'Also due for review · <b>' + n + '</b>') : b('其他级别还有 <b>' + n + '</b> 项待复习', '<b>' + n + '</b> more to review at other levels')) +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul id="hd-oth-l"' + (more ? '' : ' hidden') + '>' + xs.map(function (o) {
+        var c = { w: o.w, g: o.g, q: o.q };
+        return '<li data-olv="' + o.lv + '"><strong>' + (o.lv === T.NONE ? b('未分级收藏', 'No level') : o.lv) + '</strong><span>' + b(whole(T.say(c)), whole(T.say(c, true))) + '</span>' + a(T.href('', '', o.lv), 'other', '', b('去复习', 'Review') + '\u00a0→') + '</li>'; }).join('') + '</ul></div>';
   }
   // What was left unfinished elsewhere in this level, the latest: named by where it was begun, and taken up there.
   function otherSet(sets, lv) {
@@ -202,8 +218,9 @@
       { to: 'news', href: lo + '-news-audio/', ic: 'news', h: b(lv + ' 新闻听力', lv + ' news to listen to'), p: b('先听，再看文字和翻译', 'Listen first, then read the text and translation') }];
     if (os) nav.push(os);
     if (mk) nav.push({ to: 'mock', href: mk.href, ic: 'mock', h: mk.h, p: mk.p });
-    return { tos: xs.map(function (x) { return x.k + '_' + x.st; }).concat(nav.map(function (x) { return x.to; })),
-      h: '<section class="hd-today" id="today"><div class="hd-card"><h2>' + b('今日学习', 'Today') + '</h2><ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul></div><div class="hd-nav">' + nav.map(function (x) {
+    var oth = othersHtml(lv);
+    return { tos: xs.map(function (x) { return x.k + '_' + x.st; }).concat(oth ? ['others'] : [], nav.map(function (x) { return x.to; })),
+      h: '<section class="hd-today" id="today"><div class="hd-card"><h2>' + b('今日学习', 'Today') + ' <small class="hd-lv">' + lv + '</small></h2><ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul>' + oth + '</div><div class="hd-nav">' + nav.map(function (x) {
         return a(x.href, x.to, 'hd-navc', ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i aria-hidden="true">›</i>'); }).join('') + '</div></section>' };
   }
   // Study time (settings-modal.js keeps it in jp_time; read here because this runs before that script):
@@ -271,7 +288,7 @@
     });
   }
   function render() {
-    var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : '';
+    var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : foc && el.contains(foc) && foc.hasAttribute('data-oth') ? '[data-oth]' : '';
     var S = T.state(), L = ls('jp_last_lesson'), has = T.studied(S);
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
@@ -299,11 +316,16 @@
   el.addEventListener('click', function (e) {
     if (e.target.closest('[data-retry]')) { load(); render(); if (window.gaEvent) window.gaEvent('home_today', { op: 'retry' }); }
   });
+  el.addEventListener('click', function (e) {
+    var x = e.target.closest('[data-oth]'); if (!x) return;
+    more = !more; x.setAttribute('aria-expanded', more); el.querySelector('#hd-oth-l').hidden = !more;
+    if (window.gaEvent) window.gaEvent('home_today', { op: more ? 'others_open' : 'others_close' });
+  });
   el.addEventListener('click', function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
   el.addEventListener('click', function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });
   el.addEventListener('click', function (e) {
     var x = e.target.closest('a[data-to]');
-    if (x && window.gaEvent) window.gaEvent('home_dash_go', { to: x.getAttribute('data-to'), lv: x.getAttribute('data-to') === 'level' ? x.textContent : '' });
+    if (x && window.gaEvent) window.gaEvent('home_dash_go', { to: x.getAttribute('data-to'), lv: x.getAttribute('data-to') === 'level' ? x.textContent : x.getAttribute('data-to') === 'other' ? x.parentNode.getAttribute('data-olv').replace('-', 'none') : '' });
   });
   el.addEventListener('click', function (e) {
     var x = e.target.closest('.hd-goal button'), g, v;

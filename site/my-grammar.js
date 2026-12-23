@@ -81,14 +81,14 @@
   // prefs.mgLv = the levels being learned (synced with the progress), prefs.mgNew
   // = new points a day. Each day: the cards of those levels that are due (any
   // studied there or on /nX-cards/), then new ones in lesson order, N5 first,
-  // up to mgNew minus the new cards already started today (cardDays, shared
-  // with the cards pages).
+  // up to mgNew minus the new cards already started today at these levels, here or
+  // on the cards pages (T.newToday()).
   function prefs() { var p = ld().prefs || {}; return { lv: (p.mgLv || []).filter(function (l) { return LV.indexOf(l) >= 0; }), n: p.mgNew || 10 }; }
   function setPrefs(ch) { var S = ld(); S.prefs = S.prefs || {}; for (var k in ch) S.prefs[k] = ch[k]; sv(S); }
   function todayKey() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function plan() {
     var P = prefs(), S = ld(), now = Date.now(), dueL = [], fresh = [], prog = {};
-    var started = ((S.cardDays || {})[todayKey()] || {}).n || 0, left = Math.max(0, P.n - started);
+    var started = P.lv.reduce(function (n, l) { return n + TD.newToday(TD.state(), l); }, 0), left = Math.max(0, P.n - started);
     P.lv.forEach(function (l) {
       var cs = (CARDS && CARDS[l]) || [], seen = 0, ripe = 0;
       cs.forEach(function (cd) {
@@ -132,7 +132,7 @@
     var ws = all.filter(function (it) { return filt === 'all' || it.lv === filt; });
     var T = ws.filter(function (it) { return it.st === 'todo'; }).sort(function (a, b) { return ((a.x && a.x.due) || 0) - ((b.x && b.x.due) || 0); });
     var M = ws.filter(function (it) { return it.st === 'done'; });
-    var DG = {}; TD.due().g.forEach(function (c) { DG[c[0]] = 1; });
+    var DG = {}; TD.due(null, '', true).g.forEach(function (c) { DG[c[0]] = 1; });
     var d = T.filter(function (it) { return DG[it.c.id]; }).length, dn = T.filter(due).length, dx = dn - d;   // dx: only missed in practice, never studied as a card
     // What the reader saved and missed comes first, 按级别学 below it (aileen, 2026-12-24). Who learns by level gets
     // the day's share as a line at the top as well: the list above it can be long.
@@ -179,7 +179,7 @@
   // ─── studying: the cards page's scheduler (quiz.js schedule()) ───
   function schedule(x, grade) {
     var n = Date.now();
-    x = x ? JSON.parse(JSON.stringify(x)) : { s: 'learn', step: 0, ivl: 0, ease: 2.5, lapses: 0 };
+    x = x ? JSON.parse(JSON.stringify(x)) : { s: 'learn', step: 0, ivl: 0, ease: 2.5, lapses: 0, a: n };
     x.t = n;
     if (x.s === 'learn') {
       if (grade === 0) { x.step = 0; x.due = n + STEPS[0]; }

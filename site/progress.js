@@ -116,7 +116,8 @@
         // nothing due, to the whole list, which is named apart from them.
         tile(D.q.length, t('待复习错题', 'missed questions to review') + (miss ? t('（错题本共 ' + miss + ' 道）', ' (' + miss + ' on the list)') : ''), base + (D.q.length ? T.href('q', 'progress') : 'wrong-questions/'), D.q.length ? 'review' : 'wrong') +
         tile(D.w.length, t('待复习单词', 'words to review') + (wl + wm ? t('（生词本 ' + (wl + wm) + ' 个，已掌握 ' + wm + '）', ' (' + (wl + wm) + ' saved, ' + wm + ' learned)') : ''), base + (D.w.length ? T.href('w', 'progress') : 'words/'), D.w.length ? 'review' : 'words') +
-        tile(D.g.length, t('待复习语法', 'grammar points to review'), base + (D.g.length ? T.href('g', 'progress') : 'my-grammar/'), D.g.length ? 'review' : 'my_grammar') + '</div>' +
+        tile(D.g.length + D.c.length, t('待复习语法', 'grammar points to review'), base + (D.g.length + D.c.length ? T.href('g', 'progress') : 'my-grammar/'), D.g.length + D.c.length ? 'review' : 'my_grammar') + '</div>' +
+        (D.q.length + D.w.length + D.g.length + D.c.length ? '<p class="wb-muted pg-note pg-all">' + t('这里的待复习数量是全部级别合计，首页只安排当前级别的。', 'What is to review here is counted over all levels; the home page plans the level you are on.') + '</p>' : '') +
         timeHtml() +
         blocks.map(function (b) { return b.h; }).join('') +
         (idle.length ? '<p class="wb-muted">' + t('还没开始的级别：', 'Levels not started: ') + idle.map(function (L) { return '<a href="' + base + L + '/" data-to="idle">' + L + '</a>'; }).join(' · ') + '</p>' : '') +
