@@ -8,12 +8,14 @@
 //         for searches) are the same row in every level; `lessons: true` = every /lessonNN/ but the kana chart
 // 考试信息 and the groups inside 学习工具 come from guide-groups.js (their own pages belong to them).
 module.exports = {
-  // The reader's own things: the same whatever the level is. Two to act on, then four to look things up in,
-  // evenly spaced (aileen, 2026-12-23: Phase 5.1). These names are also the pages' H1 and the end of their breadcrumb (mineHead()
-  // in build.js); the pages have no tabs of their own to each other. 今日复习 = what is due today; 错题本 = everything missed,
-  // a page of its own since Phase 5.2 (2026-12-24; before, a part of 今日复习's page: /review/#wrong leads to it).
+  // 首页: its other pages. The review is a task of the home page's 今日学习 (aileen, 2026-12-24: Phase 5.3); /review/ is
+  // where it runs.
+  home: { own: "review" },
+  // The reader's own things, what they have gathered: the same whatever the level is, evenly spaced (aileen, 2026-12-23:
+  // Phase 5.1). These names are also the pages' H1 and the end of their breadcrumb (mineHead() in build.js); the pages
+  // have no tabs of their own to each other. 错题本 = everything missed, a page of its own since Phase 5.2 (2026-12-24;
+  // before, a part of /review/: /review/#wrong leads to it). 今日复习 left the list with Phase 5.3.
   mine: [
-    { k: "review", href: "review/", zh: "今日复习", en: "Today’s review" },
     { k: "progress", href: "progress/", zh: "学习进度", en: "Progress" },
     { k: "wrong", href: "wrong-questions/", zh: "错题本", en: "Missed questions" },
     { k: "words", href: "words/", zh: "生词本", en: "Word list" },
@@ -65,7 +67,7 @@ module.exports = {
   ],
   // The practice pages are shared: a set belongs to where it was opened from. quiz.js names the place
   // (body[data-qfrom], kept with the set); the row it means:
-  from: { lesson: "grammar", today: "review", wrong: "wrong", progress: "progress", notes: "notes" },
+  from: { lesson: "grammar", today: "home", wrong: "wrong", progress: "progress", notes: "notes" },
   // … and what the address says about it before quiz.js has run, so the row is right from the first paint.
-  hash: [["^#(lesson|ref)=lesson", "lesson"], ["^#today$", "today"], ["^#review(list)?$", "wrong"], ["^#done$", "progress"], ["^#q=", "notes"]],
+  hash: [["^#(lesson|ref)=lesson", "lesson"], ["^#today(=|$)", "today"], ["^#review(list)?$", "wrong"], ["^#done$", "progress"], ["^#q=", "notes"]],
 };

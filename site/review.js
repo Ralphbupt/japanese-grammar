@@ -1,91 +1,83 @@
-/* /review/ — 今日复习: everything due today in one run.
- * One button: saved words due (生词本), grammar cards due (语法卡), both studied here, then the
- * missed questions due, on each level's practice page (#today, quiz.js), level after level.
- * What is due and the day's share: site/today.js (T below). Schedules: the same as words.js and my-grammar.js (keep in step).
- * Everything missed, due or not, is 错题本, a page of its own since 2026-12-24 (/wrong-questions/, quiz.js mode
- * `wrong`); /review/#wrong leads there (a script in the page, build.js). */
+/* /review/#go — the review itself: words and grammar cards due, studied here, then the missed questions due, on each
+ * level's practice page (#today, quiz.js), level after level. #go=words | grammar | questions: only those. &b=progress
+ * … = the page it was started from and leads back to (T.back); none = the home page. The address stays while it runs,
+ * so a reload goes on where it was. Since 2026-12-24 (aileen, Phase 5.3) there is no overview here any more: that is
+ * 今日学习 on the home page, and /review/ without #go leads there, /review/#wrong to 错题本 (a script in the page, build.js).
+ * What is due, what a run holds and what is done of it: site/today.js (T below). Schedules: the same as words.js and
+ * my-grammar.js (keep in step). */
 (function () {
   var app = document.getElementById('rv-app');
   if (!app) return;
-  var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, LV = ['N5', 'N4', 'N3', 'N2', 'N1'];
-  var T = window.jpToday, K = 'jp_quiz_v1', PK = 'jp_today', DAY = 864e5, CAP = T.CAP;
-  var state = T.state, put = T.put, today = T.day, dueAll = T.due, plan = T.plan, savePlan = T.savePlan, newPlan = T.newPlan, left = T.left, size = T.size, qCount = T.qCount, mins = T.mins, firstLv = T.firstLv;
-  var base = EN ? '/' : '/zh/', FULL = {}, RUN = null, seen = false;
+  var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, T = window.jpToday, DAY = 864e5;
+  var state = T.state, put = T.put, today = T.day, firstLv = T.firstLv;
+  var base = EN ? '/' : '/zh/', FULL = {}, RUN = null, KIND = '', B = '', BK, live = false;
   function t(z, e) { return EN ? e : z; }
   function bi(o) { return o && typeof o === 'object' ? (EN ? o.en : o.zh) || o.zh || o.en || '' : o || ''; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ruby(k, r) { return r && r !== k ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(r) + '</rt><rp>)</rp></ruby>' : esc(k); }
   function ev(n, p) { if (window.gaEvent) window.gaEvent(n, p || {}); }
   function sv(s) { s.at = Date.now(); put(s); if (window.jpSync) window.jpSync.changed(); }
+  function qn(q) { var n = 0; for (var l in q) n += q[l].length; return n; }
   // Lets sync.js bring the account's latest copy here on load and on return, as on a practice page.
-  window.jpQuizState = { get: state, set: function (s) { put(s); if (!RUN) render(); } };
+  window.jpQuizState = { get: state, set: put };
 
-  // ─── The page ───
-  function parts(w, g, q) {
-    var xs = [];
-    if (w) xs.push(t('生词 <b>' + w + '</b>', '<b>' + w + '</b> word' + (w === 1 ? '' : 's')));
-    if (g) xs.push(t('语法卡 <b>' + g + '</b>', '<b>' + g + '</b> grammar card' + (g === 1 ? '' : 's')));
-    if (q) xs.push(t('错题 <b>' + q + '</b>', '<b>' + q + '</b> missed question' + (q === 1 ? '' : 's')));
-    return xs.join(' · ');
+  function read() {
+    var m = /^#go(?:=(words|grammar|questions))?(?:&b=([\w-]+))?$/.exec(location.hash);
+    if (!m) return false;                              // the script in the page is leading elsewhere
+    KIND = { words: 'w', grammar: 'g', questions: 'q' }[m[1]] || ''; B = m[2] || ''; BK = T.back(B, EN);
+    // live: this page was opened straight from the page it leads back to, so the browser's own Back is the way there
+    // (its scroll position and all). Kept in the history entry: a reload doesn't change it.
+    var st = history.state || {};
+    if (st.rv == null) {
+      try { var r = document.referrer ? new URL(document.referrer) : null; st.rv = r && r.origin === location.origin && r.pathname === BK.u.split('#')[0] && history.length > 1 ? 1 : 0; } catch (e) { st.rv = 0; }
+      history.replaceState({ rv: st.rv }, '');
+    }
+    live = !!st.rv;
+    return true;
   }
-  function todayHtml() {
-    var D = dueAll(), P = plan(), R = P && left(P), n = D.w.length + D.g.length + D.q.length, S = state();
-    var h = '<section class="td-card"><h2>' + t('今天到期的', 'Due today') + '</h2>';
-    if (P && size(R)) {
-      var all = P.w.length + P.g.length + qCount(P.q), done = all - size(R);
-      return h + bar(done, all) + '<p class="td-n">' + t('还剩 ', 'Left: ') + parts(R.w.length, R.g.length, qCount(R.q)) + '</p>' + go(t('接着复习', 'Carry on')) + '</section>';
-    }
-    if (P) {
-      if (!P.fin) { P.fin = 1; savePlan(P); ev('today_finish', { w: P.w.length, g: P.g.length, q: qCount(P.q), min: Math.round((Date.now() - P.at) / 60000) }); }
-      // Done and nothing left is one state; done with more due (added since, or missed again) is another:
-      // the heading says which (2026-12-19: "做完了" stood over "还有 3 项到期").
-      h = '<section class="td-card"><h2>✓ ' + (n ? t('这一轮复习做完了', 'This round is done') : t('今天的复习做完了', 'Today’s review is done')) + '</h2><p class="td-n">' + t('这一轮：', 'This round: ') + parts(P.w.length, P.g.length, qCount(P.q)) + '</p>';
-      return h + (n ? '<p class="td-more">' + t('还有 <b>' + n + '</b> 项待复习：', '<b>' + n + '</b> more to review: ') + parts(D.w.length, D.g.length, D.q.length) + '<span class="wb-muted">' + t('（这一轮开始后新加的，或刚才又答错的）', ' (added since this round began, or missed again just now)') + '</span></p>' + go(t('再来一轮', 'Do another round'), 1) : '') + '</section>';
-    }
-    if (n) {
-      var w = Math.min(D.w.length, CAP.w), g = Math.min(D.g.length, CAP.g), q = Math.min(D.q.length, CAP.q);
-      return h + '<p class="td-n">' + parts(w, g, q) + '<span class="wb-muted"> · ' + t('约 ' + mins(w, g, q) + ' 分钟', 'about ' + mins(w, g, q) + ' min') + '</span></p>' +
-        (n > w + g + q ? '<p class="wb-muted">' + t('一共积了 ' + n + ' 项，先做最早到期的这些。', n + ' are waiting in all; this is the part that has waited longest.') + '</p>' : '') + go(t('开始复习', 'Start')) + '</section>';
-    }
-    // Nothing due: when the next ones are, or how things get here.
-    var next = 0, k, x; function at(ms) { if (ms && (!next || ms < next)) next = ms; }
-    for (k in S.words) { x = S.words[k]; if (x && x.t > 0 && !x.ok) at(x.due); }
-    for (k in S.review) if (S.review[k]) at(S.review[k].due * 1000);
-    for (k in S.cards) if (S.cards[k]) at(S.cards[k].due);
-    if (!next) return '<div class="wb-empty"><p>' + t('这里还没有要复习的。', 'Nothing to review yet.') + '</p><p class="wb-muted">' +
-      t('练习里做错的题、存进生词本的词、加入语法本的语法点，到了该复习的日子都会出现在这里，一次做完。', 'Questions you miss, words you save and points you add to My grammar all show up here on the day they are due, in one run.') +
-      ' <a href="' + base + 'practice/">' + t('去做题 →', 'Start practising →') + '</a></p></div>';
-    var days = Math.max(0, Math.round((new Date(new Date(next).toDateString()) - new Date(new Date().toDateString())) / DAY));
-    return h.replace(t('今天到期的', 'Due today'), t('今天没有到期的', 'Nothing due today')) + '<p class="wb-muted">' +
-      (days <= 0 ? t('下一批今天晚些时候到期。', 'The next ones are due later today.') : days === 1 ? t('下一批明天到期。', 'The next ones are due tomorrow.') : t('下一批 ' + days + ' 天后到期。', 'The next ones are due in ' + days + ' days.')) + '</p></section>';
-  }
-  function go(label, more) { return '<p class="td-go"><button type="button" class="wb-btn wb-primary wb-big" data-act="go"' + (more ? ' data-more="1"' : '') + '>' + label + ' →</button></p>'; }
+  function skel() { app.innerHTML = '<div class="rv-sk" role="status" aria-label="' + t('载入中', 'Loading') + '"><i></i><b></b></div>'; }
+  function backLink() { return '<a class="wb-link" data-act="leave" href="' + BK.u + '">‹ ' + BK.tx + '</a>'; }
   function bar(n, all) { return '<div class="td-bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + all + '" aria-valuenow="' + n + '"><i style="width:' + (all ? Math.round(n * 100 / all) : 0) + '%"></i></div>'; }
+  function note(title, text, acts) { app.innerHTML = '<div class="wb-top">' + backLink() + '</div><div class="wb-card rv-end"><h2>' + title + '</h2>' + (text ? '<p>' + text + '</p>' : '') + '<div class="wb-card-acts">' + acts + '</div></div>'; toTop(); }
+  function btn(act, tx, main) { return '<button type="button" class="wb-btn wb-big' + (main ? ' wb-primary' : '') + '" data-act="' + act + '">' + tx + '</button>'; }
+  function fail() { note(t('没有载入成功', 'Couldn’t load the review'), t('可能是网络不稳定，学习记录没有受影响。', 'Perhaps the connection; your record is as it was.'), btn('retry', t('重试', 'Try again'), 1) + btn('leave', BK.tx)); }
 
-  function render() {
-    RUN = null;
-    app.innerHTML = todayHtml();
-    if (!seen && T.ready()) { seen = true; var D = dueAll(); ev('today_view', { w: D.w.length, g: D.g.length, q: D.q.length, st: plan() ? (size(left(plan())) ? 'open' : 'done') : 'new' }); }
+  // ─── The run ───
+  function boot() {
+    RUN = null; skel();
+    T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).catch(function () {}).then(function () {
+      return window.jpSync && window.jpSync.fresh ? window.jpSync.fresh(30000, 4000) : null;   // what another device did since
+    }).then(function () { if (T.ready()) go(); else fail(); });
   }
-
-  // ─── The run: words, then grammar cards ───
-  function start(more, from) {
-    var b = app.querySelector('[data-act="go"]'); if (b) b.disabled = true;
-    var wait = window.jpSync && window.jpSync.fresh ? window.jpSync.fresh(30000, 4000) : Promise.resolve();
-    wait.then(function () {
-      var P = plan(), was = P && size(left(P));
-      if (!P || !was) P = newPlan(dueAll());
-      var R = left(P);
-      if (!size(R)) return render();
-      ev('today_start', { w: R.w.length, g: R.g.length, q: qCount(R.q), how: was ? 'resume' : more ? 'more' : 'new', from: from || 'page' });
-      RUN = { P: P, list: R.w.map(function (k) { return { w: k }; }).concat(R.g.map(function (c) { return { g: c[0], lv: c[1] }; })), i: 0, flip: false, again: {} };
-      var lvs = {}; R.g.forEach(function (c) { lvs[c[1]] = 1; });
-      var wl = {}, W0 = state().words; R.w.forEach(function (k) { var x = W0[k]; if (x && !x.m && /^n[1-5]$/.test(x.lv || '')) wl[x.lv] = 1; });
-      return Promise.all([loadFull(Object.keys(lvs)), loadWl(Object.keys(wl))]).then(function () {
-        RUN.list = RUN.list.filter(function (it) { return it.w || (FULL[it.lv] && FULL[it.lv][it.g]); });
-        card(true);
-      });
+  // Goes on with the run that has something left, else begins the next one (T.begin).
+  function go(more) {
+    var P = T.plan(), was = P && P.run && T.run().left;
+    T.begin(KIND);
+    var R = T.run(), lvs = {}, wl = {}, W0 = state().words;
+    if (!R.left) return end();
+    ev('today_start', { w: R.w.length, g: R.g.length, q: qn(R.q), how: was && R.left < R.n ? 'resume' : more ? 'more' : 'new', from: B || 'home', k: KIND || 'all' });
+    RUN = { list: R.w.map(function (k) { return { w: k }; }).concat(R.g.map(function (c) { return { g: c[0], lv: c[1] }; })), done: R.n - R.left, i: 0, flip: false, again: {} };
+    R.g.forEach(function (c) { lvs[c[1]] = 1; });
+    R.w.forEach(function (k) { var x = W0[k]; if (x && !x.m && /^n[1-5]$/.test(x.lv || '')) wl[x.lv] = 1; });
+    var cards = RUN.list.length, run = RUN;
+    return Promise.all([loadFull(Object.keys(lvs)), loadWl(Object.keys(wl))]).then(function () {
+      if (RUN !== run) return;
+      run.list = run.list.filter(function (it) { return it.w || (FULL[it.lv] && FULL[it.lv][it.g]); });
+      if (cards && !run.list.length && !qn(R.q)) return fail();
+      card(true);
     });
+  }
+  // Nothing left of the run: all done for today, or what else is due. Done only when the schedule asks for nothing more.
+  function end() {
+    var was = !!RUN, R = T.round(), nm = { w: ['单词', 'words'], g: ['语法', 'grammar'], q: ['错题', 'missed questions'] }[KIND];
+    RUN = null;
+    if (R.st === 'none') return location.replace(BK.u);   // nothing due and nothing done today
+    if (!R.n) {
+      T.finish(R);
+      return note('<span class="rv-ok" aria-hidden="true">✓</span>' + t('今日复习已完成', 'Today’s review is done'), R.nd ? t('已复习 ', 'Reviewed ') + T.say(R.done, EN) : '', btn('leave', BK.tx, 1));
+    }
+    note(!nm || R.due[KIND] ? t('这一轮复习完了', 'This round is done') : was ? t(nm[0] + '复习完了', 'Done with the ' + nm[1]) : t('现在没有要复习的' + nm[0], 'No ' + nm[1] + ' to review now'),
+      t('还有 ' + T.say(R.due, false, 1) + ' 待复习', T.say(R.due, true, 1) + ' left to review'), btn('more', t('继续复习', 'Continue the review') + ' →', 1) + btn('leave', BK.tx));
   }
   // a word started on a level's page (/n3-words/) keeps no reading or meaning in the progress: they are in quiz/{lv}-wl.{lang}.json
   // a speaker that says the word (the click is handled in settings-modal.js)
@@ -116,15 +108,14 @@
     return c.lesson ? '<p class="mg-refs">' + a(c.lesson + '/', t('看课文', 'Open the lesson')) + ' · ' + a(lv.toLowerCase() + '-practice/#lesson=' + c.lesson, t('练这一课的题', 'Practice this lesson')) + '</p>' : '';
   }
   function card(top) {
-    var qn = qCount(left(RUN.P).q);
+    var q = T.run().q, n = qn(q);
     if (RUN.i >= RUN.list.length) {
-      var l = firstLv(left(RUN.P).q);
-      if (!l) { render(); return toTop(); }
-      if (!RUN.list.length) return openQ(l);           // only questions today: straight there
-      app.innerHTML = head(qn) + '<div class="wb-card"><p class="wb-card-w td-mid">' + t('卡片背完了，还有错题 ' + qn + ' 道', 'Cards done. ' + qn + ' missed question' + (qn === 1 ? '' : 's') + ' to go') + '</p><p><button type="button" class="wb-btn wb-primary wb-big" data-act="q">' + t('做错题', 'Do the questions') + ' →</button></p></div>';
-      return toTop();
+      var l = firstLv(q);
+      if (!l) return end();
+      if (!RUN.list.length) return openQ(l);           // only questions: straight there
+      return note(t('卡片复习完了', 'Cards done'), t('还有 <b>' + n + '</b> 道错题', '<b>' + n + '</b> missed question' + (n === 1 ? '' : 's') + ' to go'), btn('q', t('继续复习', 'Continue the review') + ' →', 1) + btn('leave', BK.tx));
     }
-    var it = RUN.list[RUN.i], h = head(qn) + '<div class="wb-card' + (it.g ? ' mg-card' : '') + '"><p class="mg-card-lv">' + (it.w ? t('生词', 'Word') : t('语法', 'Grammar') + ' · ' + it.lv) + '</p>';
+    var it = RUN.list[RUN.i], h = head(n) + '<div class="wb-card' + (it.g ? ' mg-card' : '') + '"><p class="mg-card-lv">' + (it.w ? t('生词', 'Word') : t('语法', 'Grammar') + ' · ' + it.lv) + '</p>';
     var flipBtn = function (hint) { return '<p><button type="button" class="wb-btn wb-primary wb-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wb-muted">' + hint + '</p>'; };
     var acts = function (xs, main) { return '<div class="wb-card-acts">' + xs.map(function (l, i) { return '<button type="button" class="wb-btn' + (i === main ? ' wb-primary' : '') + '" data-act="grade" data-g="' + i + '">' + l + ' <kbd>' + (i + 1) + '</kbd></button>'; }).join('') + '</div>'; };
     if (it.w) {
@@ -144,9 +135,10 @@
     app.innerHTML = h + '</div>';
     if (top) toTop();
   }
-  function head(qn) {
-    var all = RUN.list.length + qn;
-    return '<div class="wb-top"><button type="button" class="wb-link" data-act="stop">‹ ' + t('先到这里', 'Stop here') + '</button><span>' + Math.min(RUN.i + 1, all) + ' / ' + all + '</span></div>' + bar(RUN.i, all);
+  // Where the run stands: what was done of it before counts too, the questions to come as well.
+  function head(q) {
+    var all = RUN.done + RUN.list.length + q, i = RUN.done + RUN.i;
+    return '<div class="wb-top">' + backLink() + '<span>' + Math.min(i + 1, all) + ' / ' + all + '</span></div>' + bar(i, all);
   }
   function toTop() { var y = app.getBoundingClientRect().top; if (y < 0 || y > innerHeight / 2) window.scrollTo(0, Math.max(0, scrollY + y - 80)); }
   function grade(g) {
@@ -190,32 +182,34 @@
     x.due = n + x.ivl * DAY;
     return x;
   }
-  function openQ(l) { location.href = base + l.toLowerCase() + '-practice/#today'; }
+  // In this page's place in the history, so that Back leaves the review whole (jp_rv_live tells quiz.js it may use it).
+  function openQ(l) {
+    try { if (live) sessionStorage.setItem('jp_rv_live', '1'); } catch (e) {}
+    location.replace(base + l.toLowerCase() + '-practice/#today' + (B ? '=' + B : ''));
+  }
 
   app.addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-act]'), a = b && b.getAttribute('data-act');
-    if (a === 'go') start(b.hasAttribute('data-more'));
-    else if (a === 'flip') { RUN.flip = true; card(); }
+    var b = e.target.closest('[data-act]'), a = b && b.getAttribute('data-act');
+    if (a === 'flip') { RUN.flip = true; card(); }
     else if (a === 'grade') grade(+b.getAttribute('data-g'));
-    else if (a === 'q') openQ(firstLv(left(RUN.P).q));
-    else if (a === 'stop') { ev('today_stop', { i: RUN.i, n: RUN.list.length }); render(); }
+    else if (a === 'q') openQ(firstLv(T.run().q));
+    else if (a === 'retry') boot();
+    else if (a === 'more') { if (KIND) { KIND = ''; history.replaceState(history.state, '', '#go' + (B ? '&b=' + B : '')); } go(true); }
+    else if (a === 'leave') {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      e.preventDefault();
+      if (RUN) ev('today_stop', { i: RUN.i, n: RUN.list.length });   // every card graded is saved already
+      if (live) history.back(); else location.href = BK.u;
+    }
   });
   document.addEventListener('keydown', function (e) {
     if (!RUN || RUN.i >= RUN.list.length || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
     if (!RUN.flip && (e.code === 'Space' || e.key === 'Enter')) { e.preventDefault(); RUN.flip = true; card(); }
     else if (RUN.flip && /^[1-4]$/.test(e.key) && +e.key <= (RUN.list[RUN.i].w ? 3 : 4)) { e.preventDefault(); grade(+e.key - 1); }
   });
-  function redraw() { if (!RUN && T.ready()) render(); }
-  addEventListener('storage', function (e) { if (e.key === K || e.key === PK || e.key === 'jp_grammar_checks') redraw(); });
-  addEventListener('pageshow', function (e) { if (e.persisted) { RUN = null; redraw(); } });   // back from a practice page
-  document.addEventListener('jp-checks', redraw);
-  // #go (the home page's 开始复习 / 接着复习): the reader already pressed start there, so the run begins
-  // at once instead of showing this page's own start button (aileen, 2026-12-18). Nothing due: the page.
-  function autoGo() {
-    if (location.hash !== '#go') return;
-    history.replaceState(null, '', location.pathname + location.search);
-    var P = plan(); if ((P && size(left(P))) || size(dueAll())) start(false, 'home');
-  }
-  T.load(app.getAttribute('data-ids'), app.getAttribute('data-index')).then(render).then(autoGo);
+  addEventListener('pageshow', function (e) { if (e.persisted && read()) boot(); });   // Forward to it: what is left now
+  addEventListener('hashchange', function () { if (read()) boot(); });
+  if (!read()) return;
   ev('review_hub_view', {});
+  boot();
 })();

@@ -153,6 +153,7 @@ const MINE_ACT = {
   "wrong-questions": { id: "wq-go", zh: "错题重练", en: "Redo missed questions" },   // a button: quiz.js shows it once there is something to practise
 };
 function mineHead(id, lang, html) {
+  if (id === "review") return html.replace('<main id="content"', '<main id="content" class="gram mine"');   // the review runs in the same column
   const r = mineRow(id);
   if (!r) return html;
   const en = lang.code === "en", x = MINE_ACT[id];
@@ -3799,7 +3800,7 @@ async function main() {
   sidebarHtml.unshift(
     `<div class="sb-lvl"><button type="button" class="sb-lvb" aria-expanded="false" aria-controls="sb-lvs"><span><small>${sbTx("当前级别", "Your level")}</small><b>N5</b></span><span class="nav-caret" aria-hidden="true">▾</span></button>
   <div class="sb-tabs" id="sb-lvs" hidden>${HOME_PICK_LV.map(([L, zh, , en]) => `<button type="button" data-lv="${L}" aria-pressed="false"><b>${L}</b> ${sbTx(zh, en)}</button>`).join("")}</div></div>`,
-    `<a class="sb-h sb-home" data-nav="home" data-k="home" href="${SITE_PATH}">${sbIco("home")}${sbTx("首页", "Home")}</a>`,
+    `<a class="sb-h sb-home" data-nav="home" data-k="home" data-p="${NAV.home.own}" href="${SITE_PATH}">${sbIco("home")}${sbTx("首页", "Home")}</a>`,
     // 我的: the reader's own things, right under Home (the owner, 12-18: first, and called 我的, not 个人复习)
     sbHead("review", "我的", "Mine"),
     ...NAV.mine.map((r) => sbRow("mine", r)));
@@ -4237,7 +4238,7 @@ ${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">
     return m || /^N[1-5]$/.test(slug) || /^lesson\\d+$/.test(slug) ? base + lv + '/' : '';
   }
   var curLevel = pageLv || pick || lastLv;
-  window.jpLevel = function () { return curLevel || 'N5'; };   // for links a page draws later (review.js)
+  window.jpLevel = function () { return curLevel || 'N5'; };   // for links a page draws later
   showLv(curLevel || 'N5');
   sidebar.addEventListener('click', function (e) {
     var b = e.target.closest('.sb-tabs button');
@@ -6492,7 +6493,6 @@ document.addEventListener('DOMContentLoaded',function(){set(on,false)});if(docum
     fs.writeFileSync(path.join(__dirname, "dist", "quiz", name), json, "utf-8");
     return `${SITE_PATH}quiz/${name}?v=${require("crypto").createHash("md5").update(json).digest("hex").slice(0, 8)}`;
   };
-  // One copy per page language: every { zh, en } text pair keeps only that
   // Every question by level and part, the mock tests, and the revision of the questions that were changed (rev, when it
   // isn't 1: a miss from before the change is off the list): what site/today.js and /progress/ count by.
   const pgSrc = writeQuizData("progress-index.json", Object.fromEntries(Object.entries(quizBundles).map(([L, b]) => {
@@ -6503,6 +6503,7 @@ document.addEventListener('DOMContentLoaded',function(){set(on,false)});if(docum
     }
     return [L, { q, rev, m: b.mocks.map((m) => m.test.id) }];
   })));
+  // One copy per page language: every { zh, en } text pair keeps only that
   // language (a page shows one language, data-force-lang), so /n3-practice/
   // doesn't download the Chinese explanations too. Ids and shape are unchanged.
   const langOnly = (o, code) => {
@@ -7593,7 +7594,7 @@ ${tiers}
 </div></div>
 <script src="${SITE_PATH}word-list.js?v=${WL_JS_HASH}" defer></script>
 <section class="quiz-about" data-wv="study"><h2>${t2("学过的词怎么复习", "How words come back")}</h2>
-<p>${t2(`学过的词会在 1、3、7、14、30 天后回来复习，都记得就算掌握。进度存在这个浏览器里，登录后在各设备间同步，也会出现在<a href="${SITE_PATH}review/">今日复习</a>里。`, `A word you have learned comes back after 1, 3, 7, 14 and 30 days; remembered every time, it counts as learned. Progress is kept in this browser, synced across devices when you sign in, and is part of <a href="${SITE_PATH}review/">today's review</a>.`)}</p></section>
+<p>${t2(`学过的词会在 1、3、7、14、30 天后回来复习，都记得就算掌握。进度存在这个浏览器里，登录后在各设备间同步，到期时也会出现在首页的<a href="${SITE_PATH}#today">今日复习</a>里。`, `A word you have learned comes back after 1, 3, 7, 14 and 30 days; remembered every time, it counts as learned. Progress is kept in this browser, synced across devices when you sign in, and due words are part of <a href="${SITE_PATH}#today">today's review</a> on the home page.`)}</p></section>
 <section class="quiz-about" data-wv="list"><h2>${t2("这些词是怎么排的", "How the words are ordered")}</h2>
 <p>${t2(`先学真题考过的 ${num(askedN)} 个（2010–2026 年 ${level} 真题的文字词汇部分，考得多的在前，×2 表示考过 2 次），再学本站练习题里用到的，最后是词表里其余的。同一段里的顺序是打乱的，免得一组全是あ开头的词。每个词有读音、意思、一句日文释义和一个例句；点一下词可以看。`, `First the ${num(askedN)} words that real tests asked (the vocabulary sections of the 2010–2026 ${level} tests, most asked first; ×2 = asked twice), then the ones our practice questions use, then the rest of the list. Inside a part the order is mixed, so a group is not twenty words starting with あ. Every word has its reading, meaning, a one-line definition in Japanese and an example; tap a word to see them.`)}</p>
 <p>${t2(`JLPT 从 2010 年起不再公布官方词表。范围用的是通行的 ${level} 词表（Jonathan Waller 整理，<a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>，CC BY），共 ${num(n - testOnly)} 个，一个词在几个级别都出现时算在最容易的那一级；另外加上 ${level} 真题考过、词表里没有的 ${num(testOnly)} 个。释义和例句是本站编写的。`, `The JLPT has published no official word list since 2010. The range is the commonly used ${level} list (compiled by Jonathan Waller, <a href="https://www.tanos.co.uk/jlpt/" rel="noopener">tanos.co.uk</a>, CC BY), ${num(n - testOnly)} words — a word listed for several levels counts at the easiest — plus ${num(testOnly)} that real ${level} tests asked and the list does not have. Meanings and examples are written for this site.`)}</p></section>`;
@@ -8350,28 +8351,31 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       }, v, "", null), lang, localizedPageIds));
     }
 
-    // /review/: 今日复习 — words, grammar cards and missed questions due today in one run (site/review.js); the
-    // questions are done on the practice pages (#today). Everything missed is /wrong-questions/, below.
+    // /review/#go: the review itself — words, grammar cards and missed questions due, in one run (site/review.js); the
+    // questions are done on the practice pages (#today). It is started from the home page's 今日学习 (aileen, 2026-12-24:
+    // Phase 5.3): without #go the page leads there, #wrong to /wrong-questions/, below. No title or breadcrumb to see: the
+    // card is the page; the way out is in its top row.
     const RV_JS = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "review.js"), "utf-8");
     fs.writeFileSync(path.join(__dirname, "dist", "review.js"), RV_JS, "utf-8");
     const rvHash = require("crypto").createHash("md5").update(RV_JS).digest("hex").slice(0, 8);
     const rvMeta = {
-      en: { title: "Today’s Review — Words, Grammar and Missed Questions Due", desc: "Everything to review on jpnotes.dev in one place: the practice questions you missed, by level and due date, plus your word list and grammar cards.", h1: mineRow("review").en, crumb: mineRow("review").en,
-        lead: "The words, grammar and missed questions that need review, picked for you from your study record." },
-      zh: { title: "今日复习 - 到期的单词、语法和错题一次做完", desc: "jpnotes.dev 上所有要复习的东西：各级别练习里做错的题（按到期时间）、生词本和语法本。", h1: mineRow("review").zh, crumb: mineRow("review").zh,
-        lead: "根据你的学习记录，系统会自动安排需要复习的单词、语法和错题。" },
+      en: { title: "Today’s Review — Words, Grammar and Missed Questions Due", desc: "The words, grammar cards and missed questions due for review on jpnotes.dev, done in one run.", h1: "Today’s review", crumb: "Today’s review", lead: "" },
+      zh: { title: "今日复习 - 到期的单词、语法和错题一次做完", desc: "jpnotes.dev 上到期要复习的单词、语法卡和错题，一次做完。", h1: "今日复习", crumb: "今日复习", lead: "" },
     };
-    const rvCss = `<style>#rv-app{margin-top:1rem}.rv-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;margin-left:.4rem;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}.td-card{margin:0 0 1.8rem;padding:1.2rem 1.3rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.td-card h2{font-size:1.2rem;margin:0 0 .5rem;border:0;padding:0}.td-n{font-size:1.1rem;margin:0 0 .4rem}.td-n b{font-size:1.25em}.td-go{margin:.9rem 0 0}.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}.td-mid{font-size:1.4rem}a.wb-btn{text-decoration:none;display:inline-block}</style>`;
+    const rvCss = `<style>#rv-app{margin-top:0}#quiz-feedback{display:none}.gram.mine>.breadcrumb,.gram.mine>.quiz-head{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.rv-au{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;vertical-align:middle;margin-left:.4rem;border:1px solid var(--border,#ccc);border-radius:50%;background:transparent;color:var(--ui);cursor:pointer;padding:0}
+.td-bar{height:6px;border-radius:3px;background:var(--chip-bg);overflow:hidden;margin:0 0 1rem}.td-bar i{display:block;height:100%;background:var(--ui)}#rv-app .wb-top{justify-content:space-between;font-variant-numeric:tabular-nums}#rv-app .wb-top .wb-link{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}#rv-app .wb-top .wb-link:hover{text-decoration:underline}
+.rv-end{padding:2.6rem 1.2rem}.rv-end h2{margin:0 0 .5rem;padding:0;border:0;background:none;font-size:1.35rem;color:var(--text-strong)}.rv-end p{margin:0 0 1.5rem;color:var(--text-muted)}.rv-end p b{color:var(--text-strong)}.rv-end .hd-n{white-space:nowrap}.rv-end .wb-btn{min-height:44px}.rv-ok{margin-right:.4rem;color:var(--ui)}
+.rv-sk i{display:block;width:8rem;height:1.2rem;margin:.6rem 0 1.4rem;border-radius:6px;background:var(--chip-bg)}.rv-sk b{display:block;height:16rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--chip-bg);opacity:.6}</style>`;
     for (const lang of PAGE_LANGS) {
       const en = lang.code === "en", v = langVariant("review", lang), m = rvMeta[lang.code];
       writeLangPage("review", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `<script>(function(){function go(){if(location.hash==="#wrong")location.replace("${SITE_PATH}${lang.dir}wrong-questions/"+location.search)}go();window.addEventListener("hashchange",go)})()</script>${wbCss}${mgCss}${rvCss}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-audio="${AUDIO_BASE}/words/"><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
+        body: `<script>(function(){function go(){var h=location.hash;if(/^#go(=(words|grammar|questions))?(&b=[\\w-]+)?$/.test(h))return;document.documentElement.style.visibility="hidden";location.replace(h==="#wrong"?"${SITE_PATH}${lang.dir}wrong-questions/"+location.search:"${SITE_PATH}"+location.search+"#today")}go();window.addEventListener("hashchange",go)})()</script>${wbCss}${mgCss}${rvCss}<div id="rv-app" data-ids="${pgSrc}" data-index="${SITE_PATH}quiz/grammar-index.json" data-cards="${SITE_PATH}quiz/{lv}-cards.json" data-audio="${AUDIO_BASE}/words/"><div class="rv-sk" role="status" aria-label="${en ? "Loading" : "载入中"}"><i></i><b></b></div></div><script src="${SITE_PATH}review.js?v=${rvHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
     }
-    console.log("  Generated dist/review/ (review hub)");
+    console.log("  Generated dist/review/ (the review)");
 
     // /wrong-questions/: 错题本 — every question missed, of all levels, to look up, filter and practise again (aileen,
     // 2026-12-24: Phase 5.2). The practice app in its mode `wrong` (site/quiz.js) on the same record (jp_quiz_v1 answers /
@@ -10318,17 +10322,39 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-pick button[aria-pressed="true"] { border-color: var(--ui); background: var(--ui); color: var(--ui-on); }
 .hd-pick hr { flex: 0 0 100%; height: 0; margin: 0; border: 0; }
 .hd-pick .hd-x { border-color: transparent; background: none; color: var(--text-muted); }
-/* 今日学习: two cards of one build, then small entries */
-.hd-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-.hd-task { display: flex; flex-direction: column; align-items: flex-start; }
-.hd-task h3 { display: flex; align-items: center; gap: .5rem; margin: 0 0 .45rem; padding: 0; border: 0; font-size: 1rem; color: var(--text-strong); }
-.hd-task h3 i { padding: .05rem .5rem; border-radius: 999px; background: var(--ui-soft); color: var(--ui); font-style: normal; font-size: .75rem; font-weight: 600; }
-.hd-n { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem 1.1rem; margin: 0 0 .25rem; color: var(--text-muted); font-size: .92rem; }
-.hd-n b { font-size: 1.4rem; color: var(--text-strong); font-variant-numeric: tabular-nums; }
+/* 今日学习: one card, a row a task — icon and name, what there is, the button; the kinds of the review open under
+   its row. Then small entries. */
+.hd-today { scroll-margin-top: 1rem; }
+#home-dash ul.hd-tasks, #home-dash ul.hd-cats { list-style: none; margin: 0; padding: 0; }
+.hd-task { display: grid; grid-template-columns: minmax(10.5rem, auto) minmax(0, 1fr) auto; align-items: center; gap: 0 1.4rem; margin: 0; padding: .8rem 0; }
+.hd-task + .hd-task { border-top: 1px solid var(--border); }
+.hd-task:first-child { padding-top: .1rem; }
+.hd-task:last-child { padding-bottom: 0; }
+.hd-task h3 { display: flex; align-items: center; gap: .65rem; margin: 0; padding: 0; border: 0; font-size: 1rem; line-height: 1.5; color: var(--text-strong); }
+.hd-task h3 i { margin-left: .5rem; padding: .05rem .5rem; border-radius: 999px; background: var(--ui-soft); color: var(--ui); font-style: normal; font-size: .75rem; font-weight: 600; }
+.hd-info { min-width: 0; font-size: .95rem; line-height: 1.6; color: var(--text-muted); overflow-wrap: anywhere; }
+.hd-info b { color: var(--text-strong); font-variant-numeric: tabular-nums; }
+.hd-info .hd-n { white-space: nowrap; }
+.hd-info small { display: block; font-size: .82rem; line-height: 1.5; color: var(--text-muted); }
+.hd-sum { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.5rem; margin: -.2rem -.6rem; padding: .2rem .6rem; border: 0; border-radius: var(--radius); background: none; color: inherit; font: inherit; line-height: inherit; text-align: left; cursor: pointer; }
+.hd-sum:hover { background: var(--ui-soft); }
+.hd-chev { flex: none; width: 1.1rem; height: 1.1rem; color: var(--ui); transition: transform .15s; }
+.hd-sum[aria-expanded="true"] .hd-chev { transform: rotate(180deg); }
+.hd-act { display: flex; align-items: center; gap: 1.1rem; justify-self: end; }
+.hd-act .hd-btn { white-space: nowrap; }
+.hd-okay { display: inline-flex; align-items: center; gap: .3rem; font-size: .92rem; font-weight: 600; color: var(--text-strong); white-space: nowrap; }
+.hd-ck-i { width: 1.1rem; height: 1.1rem; color: var(--ui); }
+.hd-again { display: inline-flex; align-items: center; min-height: 2.5rem; font-size: .92rem; color: var(--link); text-decoration: none; white-space: nowrap; }
+.hd-again:hover, .hd-cat-go:hover { text-decoration: underline; }
+.hd-cats { grid-column: 2 / -1; }
+#home-dash ul.hd-cats { margin: .5rem 0 .1rem; padding-left: 1rem; border-left: 2px solid var(--border); }
+.hd-cats li { display: grid; grid-template-columns: minmax(6rem, auto) minmax(0, 1fr) auto; align-items: center; gap: 0 1rem; margin: 0; font-size: .92rem; }
+.hd-cat-k { color: var(--text); }
+.hd-cat-n { color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.hd-cat-go { display: inline-flex; align-items: center; min-height: 2.5rem; padding: 0 .2rem 0 .8rem; color: var(--link); text-decoration: none; white-space: nowrap; }
+.hd-sk { display: block; width: 11rem; max-width: 100%; height: 1.1rem; border-radius: 6px; background: var(--chip-bg); }
+.hd-sk-b { width: 7.4rem; height: 2.5rem; border-radius: var(--radius); }
 .hd-sub { margin: 0 0 .9rem; font-size: .88rem; line-height: 1.6; color: var(--text-muted); }
-.hd-sub.hd-ok { color: var(--text-strong); font-weight: 600; }
-.hd-task-t { align-self: stretch; }
-.hd-task .hd-btn { margin-top: auto; }
 /* Buttons: solid = the one thing to do next, outlined = the others, plain links = the rest */
 .hd-btn { display: inline-flex; align-items: center; justify-content: center; gap: .3rem; min-height: 2.5rem; padding: 0 1.1rem; border: 1px solid var(--border); border-radius: var(--radius); background: none; color: var(--ui); font: inherit; font-size: .92rem; font-weight: 600; text-decoration: none; cursor: pointer; }
 .hd-btn:hover { border-color: var(--ui); }
@@ -10379,17 +10405,16 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-go a.hd-first:hover { border-color: var(--ui); }
 .hd-go a.hd-first i { padding: .5rem 1rem; border-radius: var(--radius); background: var(--ui); color: var(--ui-on); font-weight: 600; font-size: .92rem; white-space: nowrap; }
 @media (max-width: 760px) { .hd-prog-b { grid-template-columns: minmax(0, 1fr); } }
-/* Phones: the practice is the main card, the review a short one with its button at the side, the two
-   entries side by side; the question about the exam, while unanswered, goes last. Things to tap: 44px. */
+/* Phones: a task's name over what there is of it, its button at the side; the question about the exam, while unanswered, goes last. Things to tap: 44px. */
 @media (max-width: 768px) { .hd-grid .hd-goal.hd-ask { order: 9; } #home-dash { padding-top: .8rem; } #home-dash h1 { font-size: 1.4rem; margin-bottom: .8rem; } .hd-grid { gap: 1.25rem; } .hd-card { padding: 1rem; } .hd-go a, .hd-go a.hd-first { gap: .6rem; padding: .8rem; } .hd-go a b { font-size: .98rem; } .hd-go a.hd-first i { padding: .45rem .75rem; } }
 @media (max-width: 600px) {
-  .hd-two { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
-  .hd-btn, .hd-pick button { min-height: 44px; }
-  .hd-prac .hd-btn { align-self: stretch; }
-  .hd-rev { flex-direction: row; flex-wrap: wrap; align-items: center; gap: .7rem .8rem; }
-  .hd-rev .hd-task-t { flex: 1 1 7rem; align-self: auto; }
-  .hd-rev .hd-btn { margin: 0; }
-  .hd-rev .hd-sub { margin-bottom: 0; }
+  .hd-btn, .hd-pick button, .hd-again, .hd-cat-go { min-height: 44px; }
+  .hd-task { grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .8rem; }
+  .hd-act { grid-column: 2; grid-row: 1; }
+  .hd-info { grid-column: 1 / -1; }
+  .hd-sum { min-height: 44px; margin: 0 -.5rem; padding: .2rem .5rem; }
+  .hd-cats { grid-column: 1 / -1; }
+  .hd-act .hd-btn { padding: 0 .9rem; }
   .hd-goal-t { gap: .6rem 1rem; }
   .hd-goal-t > div { min-width: 0; }
   .hd-goal .hd-ex { font-size: 1rem; }

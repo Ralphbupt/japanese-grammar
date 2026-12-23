@@ -1,10 +1,13 @@
 /* Home page, for a reader who has studied here, in place of the introduction — three parts from top to
  * bottom (aileen's layout, 2026-12-18; before it: 继续学习 on the left, 今日复习 and 学习进度 on the right):
- * 目标考试 (exam, countdown, how much of the level's question bank was tried), 今日学习 (今日练习 and 今日复习
- * as two cards of one build, then the level's lessons and news to listen to as two small entries, an
- * unfinished mock test as a third) and 学习进度 (the last seven days, one wide card). One solid button:
- * the practice, or the review once today's set is done and something is due. Inline, right before the
+ * 目标考试 (exam, countdown, how much of the level's question bank was tried), 今日学习 (the day's tasks as one
+ * list in one card: 今日复习, 今日练习; then small entries: the level's lessons, its news to listen to, what
+ * else was left unfinished) and 学习进度 (the last seven days, one wide card). Inline, right before the
  * hero, so it is there at first paint; everyone else (and a crawler) gets the page as it was.
+ * 今日复习 lives here since 2026-12-24 (aileen, Phase 5.3), not under 我的: its button leads straight into the review
+ * (/review/#go), and /review/ by itself comes back to #today. Its numbers: site/today.js, round(). A task is what
+ * reviewTask() / practiceTask() return; another kind of task is one more function in TASKS. One solid button in the
+ * list: what was begun and not finished (the latest), else a review that is due, else the practice.
  * A reader who has only opened lessons keeps the introduction, with one line above it.
  * jp_last_lesson = { id, t (ms), k, n: grammar point reached / all, h: its heading id, done, ti, nx: next lesson },
  * written by the lesson pages (LESSON_SEEN_JS, build.js), this browser only.
@@ -22,17 +25,20 @@
 (function () {
   var el = document.getElementById('home-dash'), T = window.jpToday;
   if (!el || !T) return;
-  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], sent = false, picking = false;
+  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], sent = false, picking = false, busy = false;
   function b(z, e) { return '<span class="lang-zh">' + z + '</span><span class="lang-en">' + e + '</span>'; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ls(k) { try { return JSON.parse(localStorage.getItem(k)) || null; } catch (e) { return null; } }
   function a(href, to, cls, html) { return '<a' + (cls ? ' class="' + cls + '"' : '') + ' data-h="' + esc(href) + '" data-to="' + to + '" href="/' + esc(href) + '">' + html + '</a>'; }
   function num(id) { return (/^lesson(\d+)/.exec(id) || [])[1] || ''; }
-  // Lucide: book-open, headphones, timer
+  // Lucide: book-open, headphones, timer, refresh-cw, pen-line, check, chevron-down
   var IC = { lesson: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
     news: '<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>',
-    mock: '<line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/>' };
-  function ico(k) { return '<svg class="hd-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[k] + '</svg>'; }
+    mock: '<line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/>',
+    review: '<path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/>',
+    practice: '<path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/>',
+    ok: '<path d="M20 6 9 17l-5-5"/>', down: '<path d="m6 9 6 6 6-6"/>' };
+  function ico(k, cls) { return '<svg class="' + (cls || 'hd-ic') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[k] + '</svg>'; }
 
   // ─── The exam aimed at: the first Sunday of July or December ───
   function exDate(k) { var d = new Date(+k.slice(0, 4), +k.slice(5) - 1, 1); d.setDate(1 + (7 - d.getDay()) % 7); return d; }
@@ -66,14 +72,6 @@
   function rows(S, L) {
     var xs = [], A = S.answers, M = S.mock || {}, lt = 0, lv = null, id, x;
     for (id in A) { x = A[id] && A[id][A[id].length - 1]; if (x && x.t > lt && /^n[1-5]-/.test(id)) { lt = x.t; lv = 'N' + id.charAt(1); } }
-    // the unfinished sets, one a level: the one in the state and those put aside (quiz.js, jp_sets)
-    var sets = ls('jp_sets') || {}, all = S.session ? [S.session] : [], k;
-    for (k in sets) if (!S.session || S.session.level !== k) all.push(sets[k]);
-    all.forEach(function (s) {
-      if (!s || !s.ids || !(s.i < s.ids.length) || !/^N[1-5]$/.test(s.level || '')) return;
-      var st = s.t || 0; (s.res || []).forEach(function (r) { var y = A[r.id], z = y && y[y.length - 1]; if (z && z.t > st) st = z.t; });
-      xs.push({ t: st * 1000, to: 'set', lv: s.level, i: s.i, n: s.ids.length, href: s.level.toLowerCase() + '-practice/#start=resume', h: b(s.level + ' 练习做到一半', 'Unfinished ' + s.level + ' set'), p: b('做到第 ' + (s.i + 1) + ' / ' + s.ids.length + ' 题', 'Question ' + (s.i + 1) + ' of ' + s.ids.length) });
-    });
     for (id in M) {
       var c = M[id] && M[id].current, m = /^n([1-5])-/.exec(id);
       if (c && c.start && m && Date.now() - c.start < 7 * 864e5) xs.push({ t: c.start, to: 'mock', lv: 'N' + m[1], href: 'n' + m[1] + '-mock-test/', h: b('N' + m[1] + ' 模拟题还没做完', 'Unfinished N' + m[1] + ' mock test'), p: b('答过的都还在', 'Your answers are kept') });
@@ -86,7 +84,9 @@
     xs.sort(function (p, q) { return q.t - p.t; });
     var pk = null; try { pk = localStorage.getItem('jp_sb_lv'); } catch (e) {}
     lv = LV.indexOf(pk) >= 0 ? pk : lv || (L && L.lv) || 'N5';
-    return { xs: xs, lv: lv };
+    var sets = T.sets(), live = {}, k;
+    for (k in sets) if (sets[k] && sets[k].ids && sets[k].i < sets[k].ids.length) live[k] = sets[k];
+    return { xs: xs, lv: lv, sets: live };
   }
   // A reader who has only opened lessons: one card above the introduction.
   function contHtml(xs) {
@@ -94,47 +94,77 @@
       return '<li>' + a(x.href, x.to, i ? '' : 'hd-first', '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i aria-hidden="true">' + (i ? '›' : b('继续', 'Go') + ' →') + '</i>') + '</li>';
     }).join('') + '</ul>' + '</section>';
   }
-  // 今日学习: today's practice and today's review as two cards of one build (title, figures, one line,
-  // button), then the level's lessons and its news to listen to. Everything follows the level.
+  // ─── 今日学习: the day's tasks ───
+  // A task: { k, ic, name, st: wait | fail | new (not begun) | open (begun) | done | none (nothing to do), t: when it
+  // was last worked on (ms, open only), info: html, go: [href, GA to, zh, en], more: rows folded under it }.
+  var catOpen = false;
+  // 今日复习, of every level. Two kinds or more: the summary opens into one row a kind, each a review of just that.
+  function reviewTask() {
+    var R = T.round(), x = { k: 'review', ic: 'review', name: b('今日复习', 'Today’s review'), st: R.st, t: R.last, info: '' }, kinds = ['w', 'g', 'q'].filter(function (k) { return R.due[k]; });
+    var some = function (c, tz, te) { return b(T.say(c, false, 1) + tz, T.say(c, true, 1) + te); };
+    if (R.st === 'none') x.info = b('今天暂无需要复习的内容', 'Nothing to review today');
+    else if (R.st === 'fail') x.info = b('复习内容没有载入成功', 'Couldn’t load what is due');
+    else if (R.st === 'done') x.info = b('今日复习已完成', 'Today’s review is done') + '<small>' + some(R.done, '', '').replace('<span class="lang-zh">', '<span class="lang-zh">已复习 ').replace('<span class="lang-en">', '<span class="lang-en">Reviewed ') + '</small>';
+    else if (R.st !== 'wait') {
+      var cap = kinds.reduce(function (n, k) { return n + Math.min(R.due[k], T.CAP[k]); }, 0);
+      if (R.st === 'open') x.info = R.nd ? b('已完成 <b>' + R.nd + '</b> / ' + R.all + ' 项', '<b>' + R.nd + '</b> of ' + R.all + ' done') : b('还剩 <b>' + R.n + '</b> 项待复习', '<b>' + R.n + '</b> left to review');
+      else x.info = kinds.length > 1 ? some(R.due, '', '') : some(R.due, '待复习', ' to review');
+      // A run is a part of it when a lot is waiting: said here, so the button promises what comes.
+      if (R.st === 'new' && cap < R.n) x.note = b('一次复习 ' + cap + ' 项，先做最早到期的', cap + ' at a time, the longest overdue first');
+      x.go = [T.href(), 'review'].concat(R.st === 'open' ? ['继续复习', 'Continue the review'] : ['开始复习', 'Start the review']);
+      if (kinds.length > 1) x.more = kinds.map(function (k) {
+        var o = { w: ['单词', 'Words', '个'], g: ['语法', 'Grammar', '个'], q: ['错题', 'Missed questions', '道'] }[k];
+        return '<li><span class="hd-cat-k">' + b(o[0], o[1]) + '</span><span class="hd-cat-n">' + b(R.due[k] + ' ' + o[2], R.due[k]) + '</span>' + a(T.href(k), 'review_' + k, 'hd-cat-go', b('去复习', 'Review') + ' →') + '</li>';
+      }).join('');
+    }
+    return x;
+  }
+  // 今日练习: the set of the level's 综合练习 — the unfinished one there, else today's (prefs.dd, written by quiz.js when
+  // one is finished: { d: day, N2: [questions, right] }), else a new one.
+  function practiceTask(S, R) {
+    var lv = R.lv, lo = lv.toLowerCase() + '-practice/', set = R.sets[lv + ':mix'] || R.sets[lv + ':old'], sz = (S.prefs || {}).size || 5, dd = (S.prefs || {}).dd || {}, n = dd.d === T.day() && dd[lv] ? dd[lv][0] : 0;
+    var x = { k: 'practice', ic: 'practice', name: b('今日练习', 'Today’s practice') + '<i>' + lv + '</i>' };
+    if (set) { x.st = 'open'; x.t = (set.u || set.t || 0) * 1000 + 999; x.info = b('已完成 <b>' + set.i + '</b> / ' + set.ids.length + ' 题', '<b>' + set.i + '</b> of ' + set.ids.length + ' done'); x.go = [lo + '#start=resume', 'set', '继续练习', 'Continue practising']; }
+    else if (n) { x.st = 'done'; x.info = b('已完成 <b>' + n + '</b> 道题', '<b>' + n + '</b> question' + (n === 1 ? '' : 's') + ' done'); x.go = [lo + '#start=daily', 'daily', '再来一组', 'Another set']; }
+    else { x.st = 'new'; x.info = b('<b>' + sz + '</b> 道综合练习题', '<b>' + sz + '</b> mixed question' + (sz === 1 ? '' : 's')); x.go = [lo + '#start=daily', 'daily', '开始练习', 'Start practising']; }
+    return x;
+  }
+  var TASKS = [reviewTask, practiceTask];
+  function taskHtml(x, on) {
+    var sum = x.info + (x.note ? '<small>' + x.note + '</small>' : ''), done = x.st === 'done';
+    var info = x.st === 'wait' ? '<span class="hd-sk" role="status" aria-label="载入中 / Loading"></span>' : x.more ? '<button type="button" class="hd-sum" data-cats aria-expanded="' + catOpen + '" aria-controls="hd-cats"><span>' + sum + '</span>' + ico('down', 'hd-chev') + '</button>' : sum;
+    var act = x.st === 'wait' ? '<span class="hd-sk hd-sk-b"></span>' : x.st === 'fail' ? '<button type="button" class="hd-btn" data-retry>' + b('重试', 'Try again') + '</button>' :
+      (done ? '<span class="hd-okay">' + ico('ok', 'hd-ck-i') + b('已完成', 'Done') + '</span>' : '') + (x.go ? a(x.go[0], x.go[1], done ? 'hd-again' : 'hd-btn' + (on ? ' on' : ''), b(x.go[2], x.go[3]) + (done ? '' : ' →')) : '');
+    return '<li class="hd-task" data-task="' + x.k + '" data-st="' + x.st + '"><h3>' + ico(x.ic) + '<span>' + x.name + '</span></h3><div class="hd-info">' + info + '</div>' + (act ? '<div class="hd-act">' + act + '</div>' : '') +
+      (x.more ? '<ul class="hd-cats" id="hd-cats"' + (catOpen ? '' : ' hidden') + '>' + x.more + '</ul>' : '') + '</li>';
+  }
+  // What was left unfinished elsewhere in this level, the latest: named by where it was begun, and taken up there.
+  function otherSet(sets, lv) {
+    var nm = { vocabulary: ['词汇练习', 'vocabulary practice'], grammar: ['语法练习', 'grammar practice'], reading: ['阅读练习', 'reading practice'], listening: ['听力练习', 'listening practice'] }, best = null;
+    Object.keys(sets).forEach(function (k) {
+      var s = sets[k], p = k.split(':'), m = /^(lesson(\d+))(\.\d+)?$/.exec(p[1]);
+      if (p[0] !== lv || !(m || nm[p[1]]) || (best && (best.u || 0) >= (s.u || 0))) return;
+      best = { u: s.u, to: m ? 'lesson_set' : 'skill_set', ic: 'practice', href: lv.toLowerCase() + (m ? '-practice/#' + (m[3] ? 'ref=' : 'lesson=') + p[1] : '-' + p[1] + '/#start=resume'),
+        h: m ? b('继续第 ' + num(m[1]) + ' 课课后练习', 'Continue the lesson ' + num(m[1]) + ' questions') : b('继续' + nm[p[1]][0], 'Continue ' + nm[p[1]][1]), p: b(lv + ' · 已完成 ' + s.i + ' / ' + s.ids.length + ' 题', lv + ' · ' + s.i + ' of ' + s.ids.length + ' done') };
+    });
+    return best;
+  }
   function todayHtml(S, R) {
-    var lv = R.lv, lo = lv.toLowerCase(), set = R.xs.filter(function (x) { return x.to === 'set' && x.lv === lv; })[0], sz = (S.prefs || {}).size || 5, td = S.days[T.day()] || 0;
-    var D = T.due(), P = T.plan(), Rm = P && T.left(P), all = D.w.length + D.g.length + D.q.length, due = P ? T.size(Rm) : all;
-    var revOn = !set && td >= sz && due > 0;   // today's set is done and something is due: the review is next
-    var fig = function (xs) { return '<p class="hd-n">' + xs.map(function (x) { return '<span>' + x + '</span>'; }).join('') + '</p>'; };
-    var sub = function (z, e, cls) { return '<p class="hd-sub' + (cls || '') + '">' + b(z, e) + '</p>'; };
-    var btn = function (href, to, on, z, e) { return a(href, to, 'hd-btn' + (on ? ' on' : ''), b(z, e) + ' →'); };
-    var prac = '<section class="hd-card hd-task hd-prac"><h3>' + b('今日练习', 'Today’s practice') + '<i>' + lv + '</i></h3>' +
-      (set ? fig([b('还剩 <b>' + (set.n - set.i) + '</b> / ' + set.n + ' 题', '<b>' + (set.n - set.i) + '</b> of ' + set.n + ' left')]) + sub('上次的一组没做完，答过的都还在', 'Your last set is unfinished; your answers are kept') + btn(set.href, 'set', 1, '继续练习', 'Continue')
-        // #start=daily leaves an unfinished set alone, so its card shows it only when it is this level's. A minute a question, as on the practice page.
-        : fig([b('<b>' + sz + '</b> 题', '<b>' + sz + '</b> question' + (sz === 1 ? '' : 's')), b('约 <b>' + sz + '</b> 分钟', 'about <b>' + sz + '</b> min')]) +
-          (td ? sub('今天已做 ' + td + ' 题', td + ' answered today') : sub('一组题，每题都有解析', 'One set, every question explained')) +
-          btn(lo + '-practice/#start=daily', 'daily', !revOn, td >= sz ? '再来一组' : '开始练习', td >= sz ? 'Another set' : 'Start practice')) + '</section>';
-    var parts = function (w, g, q) {
-      return fig([[q, '错题', 'mistake'], [w, '生词', 'word'], [g, '语法卡', 'card']].filter(function (x) { return x[0]; }).map(function (x) { return '<b>' + x[0] + '</b> ' + b(x[1], x[2] + (x[0] === 1 ? '' : 's')); }));
-    };
-    var about = function (w, g, q) { var m = T.mins(w, g, q); return sub('约 ' + m + ' 分钟', 'About ' + m + ' min'); };
-    var rev = '<section class="hd-card hd-task hd-rev' + (due ? ' hd-due' : '') + '"><h3>' + b('今日复习', 'Today’s review') + '</h3>';
-    if (P && due) rev += parts(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + about(Rm.w.length, Rm.g.length, T.qCount(Rm.q)) + btn('review/#go', 'review', revOn, '接着复习', 'Carry on');
-    // done, and nothing more due / done, with more due since (the same two states as on /review/)
-    else if (P && all) rev += sub('✓ 这一轮做完了，还有 ' + all + ' 项待复习', '✓ This round is done; ' + all + ' more to review', ' hd-ok') + btn('review/#go', 'review', 0, '再来一轮', 'Another round');
-    else if (P) rev += sub('✓ 今天的做完了', '✓ Done for today', ' hd-ok') + btn('review/', 'review', 0, '看复习页', 'Open the review page');
-    else if (all) {
-      var w = Math.min(D.w.length, T.CAP.w), g = Math.min(D.g.length, T.CAP.g), q = Math.min(D.q.length, T.CAP.q);
-      rev += parts(w, g, q) + about(w, g, q) + btn('review/#go', 'review', revOn, '开始复习', 'Start review');
-    } else rev += sub('今天没有到期的。做错的题和存的词，到日子会出现在这里。', 'Nothing due today. Questions you miss and words you save come back here when they are due.') + btn('review/', 'review', 0, '看复习页', 'Open the review page');
-    rev += '</section>';
-    // title, figures and the line as one block, the button after it (phones set the review's side by side)
-    var wrap = function (h) { var i = h.indexOf('<h3>'), j = h.lastIndexOf('<a '); return h.slice(0, i) + '<div class="hd-task-t">' + h.slice(i, j) + '</div>' + h.slice(j); };
-    prac = wrap(prac); rev = wrap(rev);
+    var lv = R.lv, lo = lv.toLowerCase(), xs = TASKS.map(function (f) { return f(S, R); }).filter(Boolean), on = null;
+    xs.forEach(function (x) { if (x.st === 'open' && (!on || (x.t || 0) >= (on.t || 0))) on = x; });   // same moment: a due question met in the practice, so the practice
+    if (!on) on = xs.filter(function (x) { return x.st === 'new'; })[0];
+    // While the review isn't known yet, no button claims to be the one to press.
+    if (on && on.st !== 'open' && xs.some(function (x) { return x.st === 'wait'; })) on = null;
     // The level's lessons (with the place the reader was at, when it is a lesson of this level) and its news
-    // to listen to; a mock test left unfinished in the last week is a third entry.
-    var les = R.xs.filter(function (x) { return /lesson/.test(x.to) && x.lv === lv; })[0], mk = R.xs.filter(function (x) { return x.to === 'mock' && x.lv === lv; })[0];
+    // to listen to; then what else was left unfinished: a set, a mock test of the last week.
+    var les = R.xs.filter(function (x) { return /lesson/.test(x.to) && x.lv === lv; })[0], mk = R.xs.filter(function (x) { return x.to === 'mock' && x.lv === lv; })[0], os = otherSet(R.sets, lv);
     var nav = [les ? { to: les.to, href: les.href, ic: 'lesson', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: les.p }
         : { to: 'lessons', href: lv + '/', ic: 'lesson', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: b('按顺序一课一课学，每课后面有练习', 'One lesson at a time, each with its own practice') },
       { to: 'news', href: lo + '-news-audio/', ic: 'news', h: b(lv + ' 新闻听力', lv + ' news to listen to'), p: b('先听，再看文字和翻译', 'Listen first, then read the text and translation') }];
+    if (os) nav.push(os);
     if (mk) nav.push({ to: 'mock', href: mk.href, ic: 'mock', h: mk.h, p: mk.p });
-    return { tos: [set ? 'set' : 'daily'].concat(nav.map(function (x) { return x.to; })),
-      h: '<section class="hd-today"><h2>' + b('今日学习', 'Today') + '</h2><div class="hd-two">' + prac + rev + '</div><div class="hd-nav">' + nav.map(function (x) {
+    return { tos: xs.map(function (x) { return x.k + '_' + x.st; }).concat(nav.map(function (x) { return x.to; })),
+      h: '<section class="hd-today" id="today"><div class="hd-card"><h2>' + b('今日学习', 'Today') + '</h2><ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul></div><div class="hd-nav">' + nav.map(function (x) {
         return a(x.href, x.to, 'hd-navc', ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i aria-hidden="true">›</i>'); }).join('') + '</div></section>' };
   }
   // Study time (settings-modal.js keeps it in jp_time; read here because this runs before that script):
@@ -202,7 +232,8 @@
     });
   }
   function render() {
-    var S = T.state(), L = ls('jp_last_lesson'), W = S.words, has = Object.keys(S.answers).length > 0 || Object.keys(W).some(function (k) { return W[k] && W[k].t > 0; });
+    var foc = document.activeElement, was = foc && el.contains(foc) && /data-(cats|retry)/.test(foc.outerHTML.slice(0, 200)) ? (foc.hasAttribute('data-cats') ? '[data-cats]' : '[data-retry]') : '';
+    var S = T.state(), L = ls('jp_last_lesson'), W = S.words, has = Object.keys(S.answers).length > 0 || Object.keys(W).some(function (k) { return W[k] && W[k].t > 0; }) || T.need(S).g;   // grammar cards alone too: their review has no other way in
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
     if (!has && !(L && L.id)) { el.hidden = true; return; }
@@ -214,6 +245,8 @@
     else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + weekHtml(S) + slipHtml() + '</div>';
     el.hidden = false;
     links();
+    if (was && (was = el.querySelector(was))) was.focus({ preventScroll: true });
+    if (has && !T.ready() && !busy && !T.failed()) load();   // the first due thing came later: from the account, from another tab
     if (!sent && T.ready()) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: (TD ? TD.tos : R.xs.map(function (x) { return x.to; })).join(','), tm: el.querySelector('.hd-time') ? 1 : 0, slip: !has ? '' : slipToday() ? 1 : 0 }); }
   }
   function links() {
@@ -224,6 +257,15 @@
   // Signed in: sync.js brings the account's latest copy here, as on a practice page.
   if ((ls('jp_acct') || {}).token) window.jpQuizState = { get: T.state, set: function (s) { T.put(s); render(); } };
   new MutationObserver(links).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  // The summary of 今日复习 opens and closes the rows of its kinds, nothing else.
+  el.addEventListener('click', function (e) {
+    var x = e.target.closest('[data-cats]'), y = e.target.closest('[data-retry]');
+    if (x) {
+      catOpen = !catOpen; x.setAttribute('aria-expanded', catOpen); document.getElementById('hd-cats').hidden = !catOpen;
+      if (window.gaEvent) window.gaEvent('home_today', { op: catOpen ? 'open' : 'close' });
+    }
+    if (y) { load(); render(); if (window.gaEvent) window.gaEvent('home_today', { op: 'retry' }); }
+  });
   el.addEventListener('click', function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
   el.addEventListener('click', function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });
   el.addEventListener('click', function (e) {
@@ -258,9 +300,11 @@
     try { window.dispatchEvent(new CustomEvent('jp-lv')); } catch (x) {}
     if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: 'home' });
   });
-  addEventListener('pageshow', function (e) { if (e.persisted) render(); });
-  addEventListener('storage', function (e) { if (/^jp_(quiz_v1|today|last_lesson|grammar_checks|time|slip)$/.test(e.key || '')) render(); });
+  // Back on this page, on this tab, another day, the account's copy, another tab: the numbers are read again.
+  T.watch(function (why) { if (why !== 'show' || !el.hidden) render(); });
+  addEventListener('storage', function (e) { if (/^jp_(last_lesson|time|slip)$/.test(e.key || '')) render(); });
   document.addEventListener('jp-time', render);   // the account brought another device's study time
-  // The grammar cards due need the card index: after the page itself.
-  addEventListener('load', function () { if (!el.hidden) T.load(el.getAttribute('data-ids'), el.getAttribute('data-index')).then(render); });
+  // What is due needs two small files (site/today.js): at once when the review waits for them, else after the page itself.
+  function load() { busy = true; var on = function () { busy = false; render(); }; T.load(el.getAttribute('data-ids'), el.getAttribute('data-index')).then(on, on); }
+  if (T.ready()) addEventListener('load', function () { if (!el.hidden) load(); });
 })();
