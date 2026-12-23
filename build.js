@@ -6194,8 +6194,8 @@ ${AI_SCRIPT}
         crumbZh: "隐私政策", crumbEn: "Privacy",
       },
       terms: {
-        en: { title: "Terms of Use — jpnotes.dev", desc: "The terms for using jpnotes.dev: the CC BY-NC content licence, accuracy, accounts and public notes, and the service as is.", keywords: "jpnotes.dev terms of use", name: "Terms of Use", site: "jpnotes.dev", crumb: "Terms" },
-        zh: { title: "使用条款 | jpnotes.dev", desc: "使用 jpnotes.dev 的条款：CC BY-NC 内容授权、内容准确性、账号与公开笔记的规则、服务说明。", keywords: "jpnotes.dev 使用条款", name: "使用条款", site: "jpnotes.dev", crumb: "使用条款" },
+        en: { title: "Terms of Use — jpnotes.dev", desc: "The terms for using jpnotes.dev: the CC BY-NC content licence, accuracy, accounts and public posts, and the service as is.", keywords: "jpnotes.dev terms of use", name: "Terms of Use", site: "jpnotes.dev", crumb: "Terms" },
+        zh: { title: "使用条款 | jpnotes.dev", desc: "使用 jpnotes.dev 的条款：CC BY-NC 内容授权、内容准确性、账号与公开内容的规则、服务说明。", keywords: "jpnotes.dev 使用条款", name: "使用条款", site: "jpnotes.dev", crumb: "使用条款" },
         crumbZh: "使用条款", crumbEn: "Terms",
       },
       pricing: {
@@ -6209,8 +6209,8 @@ ${AI_SCRIPT}
         crumbZh: "退款政策", crumbEn: "Refunds",
       },
       "acceptable-use": {
-        en: { title: "Acceptable Use Policy — jpnotes.dev", desc: "What the AI features of jpnotes.dev (AI speaking practice, Ask AI) and public notes may not be used for, how they are moderated, and how to report misuse.", keywords: "jpnotes.dev acceptable use policy", name: "Acceptable Use Policy", site: "jpnotes.dev", crumb: "Acceptable use" },
-        zh: { title: "可接受使用政策 | jpnotes.dev", desc: "jpnotes.dev 的 AI 功能（AI 口语陪练、问 AI）和公开笔记不能用来做什么、怎么审核、如何举报。", keywords: "jpnotes.dev 可接受使用政策", name: "可接受使用政策", site: "jpnotes.dev", crumb: "可接受使用政策" },
+        en: { title: "Acceptable Use Policy — jpnotes.dev", desc: "What the AI features of jpnotes.dev (AI speaking practice, Ask AI) and public posts may not be used for, how they are moderated, and how to report misuse.", keywords: "jpnotes.dev acceptable use policy", name: "Acceptable Use Policy", site: "jpnotes.dev", crumb: "Acceptable use" },
+        zh: { title: "可接受使用政策 | jpnotes.dev", desc: "jpnotes.dev 的 AI 功能（AI 口语陪练、问 AI）和公开的帖子、评论不能用来做什么、怎么审核、如何举报。", keywords: "jpnotes.dev 可接受使用政策", name: "可接受使用政策", site: "jpnotes.dev", crumb: "可接受使用政策" },
         crumbZh: "可接受使用政策", crumbEn: "Acceptable use",
       },
       contact: {

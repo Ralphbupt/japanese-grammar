@@ -1,13 +1,13 @@
 # 使用条款||Terms of Use
 
 :::zh
-最后更新：2026 年 12 月 9 日
+最后更新：2026 年 12 月 24 日
 
 使用 jpnotes.dev 即表示你同意下面的条款。这些条款尽量写得简单直白，有疑问请写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Last updated: 9 December 2026
+Last updated: 24 December 2026
 
 By using jpnotes.dev you agree to the terms below. They are kept short and plain; questions go to hello@jpnotes.dev.
 :::
@@ -44,16 +44,16 @@ By using jpnotes.dev you agree to the terms below. They are kept short and plain
 
 :::zh
 - 账号只供本人使用，请保管好登录方式。
-- 你写的笔记归你所有。选择公开时，你同意本站在网站上展示这条笔记（包括你的昵称和印章头像）。
-- 公开的笔记和回复不能包含：广告或垃圾信息、对他人的辱骂或骚扰、他人或自己的个人信息（真实姓名加联系方式、地址、电话等）、违法内容、考试作弊相关内容。
+- 你写的内容归你所有。学习笔记只有你自己看得到；公开发的帖子、评论和回复，你同意本站在网站上展示（包括你的昵称和印章头像）。
+- 公开的帖子、评论和回复不能包含：广告或垃圾信息、对他人的辱骂或骚扰、他人或自己的个人信息（真实姓名加联系方式、地址、电话等）、违法内容、考试作弊相关内容。
 - 公开内容会先经过审核（规则、AI 和站长），可能被拒绝或在之后被撤下。屡次违反的账号可能被停止发布或删除。
 - 冒充站长或网站官方的昵称不能使用。
 :::
 
 :::en
 - An account is for one person; keep your way of signing in safe.
-- Your notes are yours. When you make one public, you allow the site to show it (with your nickname and seal).
-- Public notes and replies must not contain: ads or spam, insults or harassment, personal data (someone's real name with contact details, an address, a phone number), anything illegal, or anything about cheating on exams.
+- What you write is yours. Only you see your study notes; when you post a thread, comment or reply publicly, you allow the site to show it (with your nickname and seal).
+- Public threads, comments and replies must not contain: ads or spam, insults or harassment, personal data (someone's real name with contact details, an address, a phone number), anything illegal, or anything about cheating on exams.
 - Public content is reviewed (rules, AI and the site owner) and may be refused or taken down later. Accounts that keep breaking these rules may lose posting or be deleted.
 - Nicknames may not impersonate the site or its owner.
 :::
