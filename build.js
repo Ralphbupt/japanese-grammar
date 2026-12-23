@@ -66,7 +66,7 @@ const sbHead = (k, zh, en) => `<div class="sb-h">${sbIco(k)}${sbTx(zh, en)}</div
 function sbRow(nav, r, L) {
   const f = (t) => (L ? t.replace(/\{l\}/g, L.toLowerCase()).replace(/\{L\}/g, L) : t);
   const own = [r.href.includes("#") ? "" : f(r.href).slice(0, -1), f(r.own || "")].filter(Boolean).join(" ");
-  return `<a class="sb-k${r.gap ? " sb-gap" : ""}" data-nav="${nav}" data-k="${r.k}" data-p="${own}" href="${SITE_PATH}${f(r.href)}">${sbTx(r.zh, r.en)}</a>`;
+  return `<a class="sb-k" data-nav="${nav}" data-k="${r.k}" data-p="${own}" href="${SITE_PATH}${f(r.href)}">${sbTx(r.zh, r.en)}</a>`;
 }
 const sbFill = (t, L) => t.replace("{l}", L.toLowerCase()).replace("{L}", L);
 const sbPages = (k, L) => (k.pages || []).filter((m) => !m[3] || m[3].includes(L)).map((m) => [sbFill(m[0], L).slice(0, -1), m[1], m[2]]);
@@ -9460,7 +9460,6 @@ body.lang-en #sidebar .sb-m .sb-k { font-size: .78rem; padding: .3rem .14rem; }
 #sidebar .sb-panel { display: none; }
 #sidebar .sb-panel.on { display: block; }
 #sidebar .sb-k { display: block; padding: .3rem 1.2rem .3rem 2.75rem; font-size: .84rem; line-height: 1.4; color: var(--sidebar-text); text-decoration: none; }
-#sidebar .sb-k.sb-gap { margin-top: 10px; }
 #sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
 #sidebar .sb-k.on { font-weight: 600; color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
 #sidebar .sb-tag { margin-left: .5rem; padding: .1rem .4rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .64rem; font-style: normal; font-weight: 600; vertical-align: .08em; white-space: nowrap; }
