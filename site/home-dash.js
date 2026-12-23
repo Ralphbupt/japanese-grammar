@@ -8,7 +8,8 @@
  * (/review/#go), and /review/ by itself comes back to #today. Its numbers: site/today.js, round(). A task is what
  * reviewTask() / practiceTask() return; another kind of task is one more function in TASKS. One solid button in the
  * list: what was begun and not finished (the latest), else a review that is due, else the practice.
- * A reader who has only opened lessons keeps the introduction, with one line above it.
+ * Who gets it: anybody who has studied here, T.studied() (since Phase 5.3.1 also a reader of lessons alone). A reader
+ * who has only looked into a lesson for less than a minute keeps the introduction, with one line above it.
  * jp_last_lesson = { id, t (ms), k, n: grammar point reached / all, h: its heading id, done, ti, nx: next lesson },
  * written by the lesson pages (LESSON_SEEN_JS, build.js), this browser only.
  * 目标考试: prefs.goal = { lv, ex: '2027-07' } in jp_quiz_v1 (so it follows the account); the level being
@@ -104,10 +105,14 @@
     var some = function (c, tz, te) { return b(T.say(c, false, 1) + tz, T.say(c, true, 1) + te); };
     if (R.st === 'none') x.info = b('今天暂无需要复习的内容', 'Nothing to review today');
     else if (R.st === 'fail') x.info = b('复习内容没有载入成功', 'Couldn’t load what is due');
-    else if (R.st === 'done') x.info = b('今日复习已完成', 'Today’s review is done') + '<small>' + some(R.done, '', '').replace('<span class="lang-zh">', '<span class="lang-zh">已复习 ').replace('<span class="lang-en">', '<span class="lang-en">Reviewed ') + '</small>';
+    else if (R.st === 'done') x.info = b('今日复习已完成', 'Today’s review is done') + (!R.sure || !R.nd ? '' : '<small>' + some(R.done, '', '').replace('<span class="lang-zh">', '<span class="lang-zh">已复习 ').replace('<span class="lang-en">', '<span class="lang-en">Reviewed ') + '</small>');
     else if (R.st !== 'wait') {
       var cap = kinds.reduce(function (n, k) { return n + Math.min(R.due[k], T.CAP[k]); }, 0);
-      if (R.st === 'open') x.info = R.nd ? b('已完成 <b>' + R.nd + '</b> / ' + R.all + ' 项', '<b>' + R.nd + '</b> of ' + R.all + ' done') : b('还剩 <b>' + R.n + '</b> 项待复习', '<b>' + R.n + '</b> left to review');
+      // How many are done is said only when this browser knows the whole day (R.sure); else what is left. What fell
+      // due after everything was done is new, not a review that was never finished.
+      var one = kinds.length === 1, sum = one ? T.say(R.due, false, 1) : '<b>' + R.n + '</b> 项', sumE = one ? T.say(R.due, true, 1) : '<b>' + R.n + '</b>';
+      if (R.add) x.info = R.sure && R.seen ? b('今天已复习 <b>' + R.seen + '</b> 项，<span class="hd-n">新增 ' + sum + '待复习</span>', '<b>' + R.seen + '</b> reviewed today, <span class="hd-n">newly due: ' + sumE + '</span>') : b('新增 ' + sum + '待复习', 'Newly due: ' + sumE);
+      else if (R.st === 'open') x.info = R.sure && R.nd ? b('已完成 <b>' + R.nd + '</b> / ' + R.all + ' 项', '<b>' + R.nd + '</b> of ' + R.all + ' done') : b('还有 ' + sum + '待复习', sumE + ' left to review');
       else x.info = kinds.length > 1 ? some(R.due, '', '') : some(R.due, '待复习', ' to review');
       // A run is a part of it when a lot is waiting: said here, so the button promises what comes.
       if (R.st === 'new' && cap < R.n) x.note = b('一次复习 ' + cap + ' 项，先做最早到期的', cap + ' at a time, the longest overdue first');
@@ -120,15 +125,19 @@
     return x;
   }
   // 今日练习: the set of the level's 综合练习 — the unfinished one there, else today's (prefs.dd, written by quiz.js when
-  // one is finished: { d: day, N2: [questions, right] }), else a new one.
+  // one is finished: { d: day, N2: [questions, right] }), else a new one. That record travels with the account, but two
+  // devices' numbers aren't added up: practised on another one today as well (jp_time) = done, without a number. A set
+  // opened and not answered yet is not begun.
   function practiceTask(S, R) {
     var lv = R.lv, lo = lv.toLowerCase() + '-practice/', set = R.sets[lv + ':mix'] || R.sets[lv + ':old'], sz = (S.prefs || {}).size || 5, dd = (S.prefs || {}).dd || {}, n = dd.d === T.day() && dd[lv] ? dd[lv][0] : 0;
     var x = { k: 'practice', ic: 'practice', name: b('今日练习', 'Today’s practice') + '<i>' + lv + '</i>' };
-    if (set) { x.st = 'open'; x.t = (set.u || set.t || 0) * 1000 + 999; x.info = b('已完成 <b>' + set.i + '</b> / ' + set.ids.length + ' 题', '<b>' + set.i + '</b> of ' + set.ids.length + ' done'); x.go = [lo + '#start=resume', 'set', '继续练习', 'Continue practising']; }
-    else if (n) { x.st = 'done'; x.info = b('已完成 <b>' + n + '</b> 道题', '<b>' + n + '</b> question' + (n === 1 ? '' : 's') + ' done'); x.go = [lo + '#start=daily', 'daily', '再来一组', 'Another set']; }
+    if (set && set.i) { x.st = 'open'; x.t = (set.u || set.t || 0) * 1000 + 999; x.info = b('已完成 <b>' + set.i + '</b> / ' + set.ids.length + ' 题', '<b>' + set.i + '</b> of ' + set.ids.length + ' done'); x.go = [lo + '#start=resume', 'set', '继续练习', 'Continue practising']; }
+    else if (n) { x.st = 'done'; x.info = other('quiz') ? b('今日练习已完成', 'Today’s practice is done') : b('已完成 <b>' + n + '</b> 道题', '<b>' + n + '</b> question' + (n === 1 ? '' : 's') + ' done'); x.go = [lo + '#start=daily', 'daily', '再来一组', 'Another set']; }
     else { x.st = 'new'; x.info = b('<b>' + sz + '</b> 道综合练习题', '<b>' + sz + '</b> mixed question' + (sz === 1 ? '' : 's')); x.go = [lo + '#start=daily', 'daily', '开始练习', 'Start practising']; }
     return x;
   }
+  // Did another device spend time on this today?
+  function other(k) { var o = (ls('jp_time') || {}).o || {}; return Object.keys(o).some(function (d) { return ((o[d] || {})[T.day()] || {})[k] > 0; }); }
   var TASKS = [reviewTask, practiceTask];
   function taskHtml(x, on) {
     var sum = x.info + (x.note ? '<small>' + x.note + '</small>' : ''), done = x.st === 'done';
@@ -233,7 +242,7 @@
   }
   function render() {
     var foc = document.activeElement, was = foc && el.contains(foc) && /data-(cats|retry)/.test(foc.outerHTML.slice(0, 200)) ? (foc.hasAttribute('data-cats') ? '[data-cats]' : '[data-retry]') : '';
-    var S = T.state(), L = ls('jp_last_lesson'), W = S.words, has = Object.keys(S.answers).length > 0 || Object.keys(W).some(function (k) { return W[k] && W[k].t > 0; }) || T.need(S).g;   // grammar cards alone too: their review has no other way in
+    var S = T.state(), L = ls('jp_last_lesson'), has = T.studied(S);
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
     if (!has && !(L && L.id)) { el.hidden = true; return; }

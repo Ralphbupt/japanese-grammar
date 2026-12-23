@@ -69,15 +69,14 @@
   }
   // Nothing left of the run: all done for today, or what else is due. Done only when the schedule asks for nothing more.
   function end() {
-    var was = !!RUN, R = T.round(), nm = { w: ['单词', 'words'], g: ['语法', 'grammar'], q: ['错题', 'missed questions'] }[KIND];
+    var was = !!RUN, R = T.round(), nm = { w: ['单词', 'words'], g: ['语法', 'grammar'], q: ['错题', 'missed questions'] }[KIND], O = T.over(R, EN);
     RUN = null;
     if (R.st === 'none') return location.replace(BK.u);   // nothing due and nothing done today
     if (!R.n) {
       T.finish(R);
-      return note('<span class="rv-ok" aria-hidden="true">✓</span>' + t('今日复习已完成', 'Today’s review is done'), R.nd ? t('已复习 ', 'Reviewed ') + T.say(R.done, EN) : '', btn('leave', BK.tx, 1));
+      return note('<span class="rv-ok" aria-hidden="true">✓</span>' + O.t, O.p, btn('leave', BK.tx, 1));
     }
-    note(!nm || R.due[KIND] ? t('这一轮复习完了', 'This round is done') : was ? t(nm[0] + '复习完了', 'Done with the ' + nm[1]) : t('现在没有要复习的' + nm[0], 'No ' + nm[1] + ' to review now'),
-      t('还有 ' + T.say(R.due, false, 1) + ' 待复习', T.say(R.due, true, 1) + ' left to review'), btn('more', t('继续复习', 'Continue the review') + ' →', 1) + btn('leave', BK.tx));
+    note(!nm || R.due[KIND] || was ? O.t : t('现在没有要复习的' + nm[0], 'No ' + nm[1] + ' to review now'), O.p, btn('more', t('继续复习', 'Continue the review') + ' →', 1) + btn('leave', BK.tx));
   }
   // a word started on a level's page (/n3-words/) keeps no reading or meaning in the progress: they are in quiz/{lv}-wl.{lang}.json
   // a speaker that says the word (the click is handled in settings-modal.js)
@@ -113,7 +112,8 @@
       var l = firstLv(q);
       if (!l) return end();
       if (!RUN.list.length) return openQ(l);           // only questions: straight there
-      return note(t('卡片复习完了', 'Cards done'), t('还有 <b>' + n + '</b> 道错题', '<b>' + n + '</b> missed question' + (n === 1 ? '' : 's') + ' to go'), btn('q', t('继续复习', 'Continue the review') + ' →', 1) + btn('leave', BK.tx));
+      var O = T.over(T.round(), EN, 1);
+      return note(O.t, O.p, btn('q', t('继续复习', 'Continue the review') + ' →', 1) + btn('leave', BK.tx));
     }
     var it = RUN.list[RUN.i], h = head(n) + '<div class="wb-card' + (it.g ? ' mg-card' : '') + '"><p class="mg-card-lv">' + (it.w ? t('生词', 'Word') : t('语法', 'Grammar') + ' · ' + it.lv) + '</p>';
     var flipBtn = function (hint) { return '<p><button type="button" class="wb-btn wb-primary wb-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wb-muted">' + hint + '</p>'; };

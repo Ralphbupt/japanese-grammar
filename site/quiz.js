@@ -1353,7 +1353,7 @@
     var q = T.run().q, l = T.firstLv(q), R = T.round(), b = FROM && FROM.b, bk = T.back(b, EN);
     var home = '<button class="q-btn' + (l || R.n ? '' : ' q-btn-primary') + '" data-act="home">' + bk.tx + '</button>';
     if (l) return '<a class="q-btn q-btn-primary" data-rvgo href="' + LESSON_BASE + l.toLowerCase() + '-practice/#today' + (b ? '=' + b : '') + '">' + t('接着做 ' + l + ' 的错题 · ' + q[l].length, 'On to ' + l + ' · ' + q[l].length) + ' →</a>' + home;
-    if (R.n) return '<a class="q-btn q-btn-primary" data-rvgo href="' + LESSON_BASE + T.href('', b) + '">' + t('继续复习 · 还有 ' + R.n + ' 项', 'Keep reviewing · ' + R.n + ' left') + ' →</a>' + home;
+    if (R.n) return '<a class="q-btn q-btn-primary" data-rvgo href="' + LESSON_BASE + T.href('', b) + '">' + t('继续复习', 'Continue the review') + ' →</a>' + home;
     return home;
   }
   // From one part of the review to the next in the same history entry: the browser's Back leaves the review whole.
@@ -2608,7 +2608,7 @@
       dd[LEVEL] = [((dd[LEVEL] || [])[0] || 0) + res.length, ((dd[LEVEL] || [])[1] || 0) + ok];
     }
     if (s.kind === 'today') T.finish(T.round());
-    var chal = s.kind === 'chal';
+    var chal = s.kind === 'chal', rvO = {};   // rvO = how the review stands after its questions (T.over)
     // The result-page experiments (another set, sign-in card) aren't for the daily challenge.
     if (WRONG && res.length === 1) return wqBack();   // one question practised again: its explanation was the result
     if (!chal && !WRONG) hook('quizFinish', JSON.stringify({ kind: s.kind, ok: picked, size: res.length, level: LEVEL }));
@@ -2623,8 +2623,8 @@
       '<section class="q-card q-summary q-rs-card">';
     if (chal) h += chalResult(s.label);
     else {
-      h += '<div class="q-rs-head"><h2 class="q-rs-title">' + ICO_DONE + (FROM && FROM.k === 'today' && s.kind === 'today' ? (T.round().st === 'done' ? t('今日复习已完成', 'Today’s review is done') : t('这部分错题复习完了', 'These questions are done')) : t('本组练习已完成', 'Set complete')) + '</h2>' +
-        (shareBtn() ? '<button class="q-rs-share" data-act="share" aria-label="' + t('分享成绩', 'Share my score') + '" data-tip="' + t('分享成绩', 'Share my score') + '">' + ICO_SHARE + '</button>' : '') + '</div>' +
+      h += '<div class="q-rs-head"><h2 class="q-rs-title">' + ICO_DONE + (FROM && FROM.k === 'today' && s.kind === 'today' ? (T.firstLv(T.run().q) ? t('这部分错题复习完了', 'These questions are done') : (rvO = T.over(T.round(), EN)).t) : t('本组练习已完成', 'Set complete')) + '</h2>' +
+        (shareBtn() ? '<button class="q-rs-share" data-act="share" aria-label="' + t('分享成绩', 'Share my score') + '" data-tip="' + t('分享成绩', 'Share my score') + '">' + ICO_SHARE + '</button>' : '') + '</div>' + (rvO.p ? '<p class="q-rs-left">' + rvO.p + '</p>' : '') +
         '<div class="q-rs-over">' + rsRing(pct) + '<dl class="q-rs-nums">' +
         '<div><dt>' + t('题目', 'Questions') + '</dt><dd>' + total + '</dd></div>' +
         '<div class="q-rs-ok"><dt>' + ICO_OK + t('答对', 'Right') + '</dt><dd>' + ok + (gN ? ' <small class="q-rs-g">' + t('另猜对 ' + gN + '，不算对', '+ ' + gN + ' guessed, not counted') + '</small>' : '') + '</dd></div>' +
