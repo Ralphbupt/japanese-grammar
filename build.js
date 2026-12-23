@@ -10606,7 +10606,7 @@ body:not(:has(#quiz-app)) .m-btn.js-ruby-btn { display: none; }
 .tc-lang { font-weight: 700; }
 /* Share menu (settings-modal.js jpShare): copy link + a few networks; on
    touch devices the system share sheet is used instead. */
-#share-menu { position: fixed; z-index: 1100; min-width: 11rem; background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: .35rem; display: flex; flex-direction: column; }
+#share-menu { position: fixed; z-index: 2100; /* over the kana quiz (2000) */ min-width: 11rem; background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: .35rem; display: flex; flex-direction: column; }
 #share-menu button, #share-menu a { display: block; text-align: left; padding: .45rem .7rem; border-radius: var(--radius); font: inherit; font-size: .88rem; color: inherit; background: none; border: 0; cursor: pointer; text-decoration: none; }
 #share-menu button:hover, #share-menu a:hover { background: rgba(127,127,127,.16); }
 #share-menu .sm-ok { color: var(--ui); }

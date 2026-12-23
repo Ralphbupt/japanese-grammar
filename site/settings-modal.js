@@ -531,7 +531,8 @@
     }, 0);
   }
   window.jpShare = jpShare;
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeShare(); });
+  // Esc closes the menu and nothing behind it (a finished round, the kana quiz), so before the page's own keys.
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && document.getElementById('share-menu')) { e.stopPropagation(); closeShare(); } }, true);
 
   function buildTopBar() {
     if (document.getElementById('top-controls')) return;

@@ -348,7 +348,7 @@
     var x = document.getElementById('wl-wn'); if (x) x.focus();
   });
   document.addEventListener('keydown', function (e) {
-    if (!R || VW.list() || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (!R || VW.list() || document.getElementById('share-menu') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
     var sp = e.code === 'Space' || e.key === 'Enter', s = R.step, ci = '1234abcd'.indexOf(e.key.toLowerCase());
     if (s === 'rev' || s === 'test') {
       if (!R.ans && ci >= 0 && R.opts && R.opts[ci % 4]) { e.preventDefault(); pick(ci % 4); }
