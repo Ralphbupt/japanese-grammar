@@ -146,7 +146,7 @@ window.jpToday = (function () {
   // st: wait / fail = the files that tell are not here · new = due, nothing done yet · open = some done, some left ·
   // done = all done · none = nothing due today. due / done = how many of each kind; last = when one was last done (ms).
   // sure = done and all are the whole day's (nothing was reviewed that the list doesn't know); add = everything was done
-  // once today and all that is due now fell due after that; seen = how many of the list were reviewed.
+  // once today and all that is due now fell due after that; seen = how many were reviewed (told with add).
   function round() {
     var R = { st: 'wait', due: { w: 0, g: 0, q: 0 }, done: { w: 0, g: 0, q: 0 }, n: 0, nd: 0, all: 0, last: 0, sure: true, add: false, seen: 0 };
     var S = state();
@@ -157,7 +157,6 @@ window.jpToday = (function () {
       (k === 'q' ? qs(P.q) : P[k]).forEach(function (x) {
         var t = worked(S, k, x); if (t < P.at) return;
         if (t > R.last) R.last = t;
-        R.seen++;
         if (!on[k + (k === 'g' ? x[0] : x)]) { R.done[k]++; if (t > old) old = t; }
         else if (from(S, C, k, x) <= t) again = true;   // missed again: it never stopped being due
       });
@@ -170,6 +169,15 @@ window.jpToday = (function () {
       KINDS.forEach(function (k) { D[k].forEach(function (x) { since = Math.min(since, from(S, C, k, x)); }); });
       if (!P.ok && old && !again && since > old) { P.ok = old; savePlan(P); }   // the last one was done where nobody counted (生词本, a practice set)
       R.add = !!P.ok && since > P.ok;
+      // What is due again counts as reviewed if that was before all was done; a question first missed since then doesn't.
+      R.seen = R.nd;
+      if (R.add) KINDS.forEach(function (k) {
+        (k === 'q' ? qs(P.q) : P[k]).forEach(function (x) {
+          if (!on[k + (k === 'g' ? x[0] : x)]) return;
+          var ts = k === 'q' ? (S.answers[x] || []).map(function (a) { return a.t * 1000; }) : [worked(S, k, x)];
+          if (ts.some(function (t) { return t + 999 >= P.at && t <= P.ok; })) R.seen++;
+        });
+      });
     } else if (P && R.st === 'done' && !(P.ok >= R.last)) { P.ok = Math.max(Date.now(), R.last); savePlan(P); }
     return R;
   }
