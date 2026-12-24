@@ -364,6 +364,8 @@ body:has(#quiz-app[data-mode="cards"]) .quiz-head { position: absolute; width: 1
 .cd-setb .ico { width: 1.05rem; height: 1.05rem; margin: 0; color: inherit; }
 .cd-set { margin: .8rem 0 1rem; padding: .7rem 1rem .8rem; border-radius: 8px; background: var(--card-bg); }
 .cd-set p { margin: .3rem 0 0; }
+.cd-set .cd-plan { margin: .7rem 0 .5rem; }
+.cd-plan .q-btn { margin-left: .4rem; min-height: 2.4rem; }
 .cd-lead { margin: .2rem 0 1rem; color: var(--text-muted); font-size: .92rem; line-height: 1.6; }
 .cd-do { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
 .cd-n { display: flex; gap: 2.6rem; margin: 0; }

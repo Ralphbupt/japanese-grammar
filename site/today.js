@@ -21,6 +21,8 @@
  * study()   背单词 / 背语法 as one task of the day (aileen, Phase 5.3.2, 2026-12-24): round() of that kind and the new ones
  *           planned for today, from the settings those pages have (prefs.wn; prefs.newCards, prefs.cardKinds): one number a
  *           day for the whole site, what was begun of it counted a level each (newToday()).
+ * goal()    the study plan: how many new ones a day, or none; newWords(), newCards(), forecast(), outlook(): how many of a level are left
+ *           and when they run out (site/plan.js shows it).
  * take()    the run such a task goes through on /nX-words/#today and /nX-cards/#today.
  *
  * Localstorage jp_today, this browser only: { d: day, at: ms, w: [word], g: [[card id, level]], q: { N5: [id] }
@@ -42,7 +44,7 @@ window.jpToday = (function () {
   function state() {
     var s = lsJ(K); if (s.v !== 1) s = { v: 1, reported: [], session: null, prefs: {}, mock: {}, fav: {} };
     ['answers', 'review', 'days', 'cards', 'cardDays', 'words'].forEach(function (k) { s[k] = s[k] || {}; });
-    return fixReview(s);
+    return fixReview(tag(s));
   }
   // quiz.js put a guess or a right review answer 1,000 / 3,000 / 7,000 days out from 2026-11-17 to 12-19
   // (its fixReview(): keep in step). No right schedule is more than 7 days ahead; anything further goes
@@ -55,6 +57,78 @@ window.jpToday = (function () {
       r.due = t0 && off > 0 ? t0 + Math.min(7 * 86400, Math.round(off / 1000)) : Math.floor(n);
     }
     return s;
+  }
+  // ─── The study plan: how many new ones a day (aileen, Phase 5.3.3-B1, 2026-12-24) ───
+  // prefs.wn words (1–100) and prefs.newCards cards (1–30), one pair for the whole site, in the account's copy; prefs.wp / gp = 1:
+  // 仅复习, new ones paused and the amount kept (0, not deleted, when switched back on: a merge keeps the later save's).
+  // Not set: 20 words and 3 cards for a reader who begins now, 10 and 10 (the defaults until then) for everyone with a record
+  // from before. prefs.pl = 1 marks the first kind: put on a copy without any record as it is read, so it is saved with the
+  // first one; sync.js merge() drops it when the other copy has a record without it. Anything dated before PLAN_DAY
+  // (study time, days, lesson ticks) = a reader from before, whatever the mark says.
+  var DEF = { w: 20, g: 3, wp: false, gp: false }, PLAN_DAY = '2026-12-25';
+  function began(s) { return ['answers', 'review', 'cards', 'words', 'mock'].some(function (k) { for (var x in s[k] || {}) return true; return false; }); }
+  function before(s) {
+    var k, d, t = lsJ('jp_time'), xs = [s.days || {}, t.d || {}], c = lsJ(CK), t0 = +new Date(PLAN_DAY + 'T00:00:00');
+    for (k in t.o || {}) xs.push(t.o[k] || {});
+    if (xs.some(function (o) { for (d in o) if (d < PLAN_DAY) return true; return false; })) return true;
+    for (k in c) if (!(Math.abs(+c[k]) >= t0)) return true;
+    return false;
+  }
+  function tag(s) { s.prefs = s.prefs || {}; if (!s.prefs.pl && !began(s) && !before(s)) s.prefs.pl = 1; return s; }
+  function whole(v, max) { return +v === Math.floor(+v) && +v >= 1 && +v <= max; }
+  // → { w, g: new ones a day, wp, gp: paused }
+  function goal(S) {
+    var p = (S || state()).prefs || {}, neu = p.pl && !before(S || {});
+    return { w: whole(p.wn, 100) ? +p.wn : neu ? DEF.w : 10, g: whole(p.newCards, 30) ? +p.newCards : neu ? DEF.g : 10, wp: !!p.wp, gp: !!p.gp };
+  }
+  function setGoal(g) {   // false = the browser didn't take it
+    var S = state(), p = S.prefs;
+    p.wn = g.w; p.newCards = g.g; p.wp = g.wp ? 1 : 0; p.gp = g.gp ? 1 : 0; S.at = Date.now();
+    try { localStorage.setItem(K, JSON.stringify(S)); } catch (e) { return false; }
+    if (window.jpSync) window.jpSync.changed();
+    return true;
+  }
+  // The new ones of a level still to be met: exactly those its study page would bring. ids = { word: … } of the level's list
+  // (quiz/n2-wl.zh.json). A word saved, begun or marked as known anywhere is not new; a grammar point added to 语法本 and not
+  // begun still is. Fill-in cards count when they are on. null = not known.
+  function newWords(S, ids) { if (!ids) return null; var n = 0; for (var w in ids) if (!(S.words[w] && S.words[w].t > 0)) n++; return n; }
+  function newCards(S, lv) {
+    if (!CARDS) return null;
+    var K = kinds(S), n = 0, has = {}; due(S, lv).g.forEach(function (c) { if (c[2]) { has[c[0]] = 1; n++; } });
+    (CARDS[lv] || []).forEach(function (a) { if (K.r && !S.cards[a[0]] && !has[a[0]]) n++; if (K.c && a[7] && !S.cards[a[0] + '|c']) n++; });
+    return n;
+  }
+  function wordsToday(lv) { var W = lsJ('jp_wl_day'); return W.d === today() ? W[lv.toLowerCase()] || 0 : 0; }   // begun today at a level, in this browser (word-list.js)
+  function away(kind) { var o = lsJ('jp_time').o || {}; for (var x in o) if (((o[x] || {})[today()] || {})[kind] > 0) return true; return false; }   // studied on another device today
+  // When R new ones are through at D a day, C of today's done already: today still holds D − C of them, every day after it D.
+  // → { st: done | paused | today | date | about (R and D known, today's part not: days only) | unknown, R, off: days from
+  //   today, at: Date (local), days: study days, today among them while it has room }
+  function forecast(R, D, C, paused, sure, day) {
+    if (R == null) return { st: 'unknown', R: R };
+    if (R <= 0) return { st: 'done', R: 0 };
+    if (paused) return { st: 'paused', R: R };
+    if (sure === false) return { st: 'about', R: R, days: Math.ceil(R / D) };
+    var d = day || new Date(), A = Math.max(0, D - C), off = R <= A ? 0 : Math.ceil((R - A) / D);
+    return { st: off ? 'date' : 'today', R: R, off: off, at: new Date(d.getFullYear(), d.getMonth(), d.getDate() + off), days: off + (A ? 1 : 0) };
+  }
+  // A level's words (w), grammar cards (g) and both together for a plan G (goal(), or one being tried out): the two run side
+  // by side, so the later day counts. st = empty | done | paused | unknown | today | date; on = what the day is of, paused = what
+  // is left out of it. M = { ids } as in newWords(); day = another "today" (tests).
+  function outlook(lv, G, M, day) {
+    var S = state(), none = function (o) { for (var x in o || {}) return false; return true; }, ids = (M || {}).ids;
+    var A = { w: ids && none(ids) ? { st: 'empty', R: 0 } : forecast(newWords(S, ids), G.w, wordsToday(lv), G.wp, !away('words'), day),
+      g: CARDS && !(CARDS[lv] || []).length ? { st: 'empty', R: 0 } : forecast(newCards(S, lv), G.g, CARDS ? newToday(S, lv) : 0, G.gp, true, day) };
+    var is = function (st) { return ['w', 'g'].filter(function (k) { return st.indexOf(A[k].st) >= 0; }); }, run = is(['today', 'date']);
+    A.paused = is(['paused']); A.on = is(['today', 'date', 'done']);
+    A.st = is(['unknown', 'about']).length ? 'unknown' : run.length ? 'date' : A.paused.length ? 'paused' : is(['done']).length ? 'done' : 'empty';
+    if (A.st === 'date') { var z = run.sort(function (a, b) { return A[b].off - A[a].off; })[0]; A.off = A[z].off; A.at = A[z].at; if (!A.off) A.st = 'today'; }
+    return A;
+  }
+  // The dialog, fetched on the first use; its address carries a hash (build.js fills it in).
+  var PLAN_JS = '%%PLAN_JS%%', planJs = null;
+  function openPlan(o) {
+    planJs = planJs || new Promise(function (r, no) { var s = document.createElement('script'); s.src = PLAN_JS; s.onload = r; s.onerror = no; document.head.appendChild(s); });
+    return planJs.then(function () { window.jpPlan.open(o); }, function () { planJs = null; });
   }
   function put(s) { try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} }
   function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }   // the reader's own day, as in S.days
@@ -255,38 +329,38 @@ window.jpToday = (function () {
   }
   // 背单词 (k = 'w') or 背语法 ('g') of level lv as one task of the day (Phase 5.3.2; of one level since 5.3.3): what is due of
   // it, wherever it was saved = round(), and the new ones planned for today. Nothing is stored for it: how many a day =
-  // prefs.wn / prefs.newCards, one number for the whole site; how many were begun today is counted a level each = jp_wl_day
+  // goal(), one number for the whole site; how many were begun today is counted a level each = jp_wl_day
   // (word-list.js, this browser) / newToday(). A point added to 语法本 is due and a new card at once: it is counted with the
   // due ones and taken off the new ones the day allows.
   // M (words only) = { n: words of the level, ids: { word: 1 } | null }: ids are asked for (.need) only when so few are
   // left that it matters which of the reader's words are of this level.
+  // paused = 仅复习: no new ones are planned, the rest stays as it is.
   // + { st: new | open | done | none …, fresh: new ones left for today, did: begun today, pend: begun today and not learned to
   //   the end, out: no new ones left at this level, sure: the numbers done are the whole day's, unit: '张' when a point can
   //   be two cards }
   function study(k, lv, M) {
-    var S = state(), g = k === 'g', R = round(g ? ['g', 'c'] : ['w'], lv), p = S.prefs || {}, t0 = midnight(), D, q, free, x, o = lsJ('jp_time').o || {};
+    var S = state(), g = k === 'g', R = round(g ? ['g', 'c'] : ['w'], lv), G = goal(S), t0 = midnight(), D, q, free, x;
+    R.paused = g ? G.gp : G.wp;
     R.fresh = R.did = R.pend = 0; R.out = false; R.unit = '';
     if (g && !CARDS) { R.st = bad.g ? 'fail' : 'wait'; return R; }
     if (R.st === 'wait' || R.st === 'fail') return R;
     D = due(S, lv);
     if (g) {
-      var K = kinds(S), P = plan(), n = newToday(S, lv), a0 = CARDS[lv] || [], dueNew = {}, nn = 0;
-      D.g.forEach(function (c) { if (c[2]) { dueNew[c[0]] = 1; nn++; } });
-      q = (p.newCards || 10) - n - nn; free = 0;
-      a0.forEach(function (a) { if (K.r && !S.cards[a[0]] && !dueNew[a[0]]) free++; if (K.c && a[7] && !S.cards[a[0] + '|c']) free++; });
+      var K = kinds(S), P = plan(), n = newToday(S, lv), nn = D.g.filter(function (c) { return c[2]; }).length;
+      q = G.g - n - nn; free = newCards(S, lv) - nn;
       R.did = Math.max(0, n - (P ? P.g.filter(function (c) { return c[2] && c[1] === lv && S.cards[c[0]]; }).length : 0));
       R.pend = D.pg.length; R.unit = K.c || R.due.c ? '张' : '';
       for (x in S.cards) if (CLV[x.replace(/\|c$/, '')] === lv && S.cards[x].t >= t0 && S.cards[x].t > R.last) R.last = S.cards[x].t;
     } else {
-      var W = lsJ('jp_wl_day'), wn = [5, 10, 20, 30, 50, 75, 100].indexOf(+p.wn) >= 0 ? +p.wn : 10, live = 0;   // word-list.js pace()
+      var live = 0;
       M = M || { n: 0 };
-      R.did = W.d === today() ? W[lv.toLowerCase()] || 0 : 0; q = wn - R.did;
+      R.did = wordsToday(lv); q = G.w - R.did;
       for (x in S.words) if (S.words[x] && S.words[x].t > 0) { if (!M.ids || M.ids[x]) live++; if (S.words[x].s && wordLv(S.words[x]) === lv && S.words[x].t >= t0 && S.words[x].t > R.last) R.last = S.words[x].t; }
-      free = M.n - live; if (free < Math.max(1, q) && !M.ids && M.n) R.need = true;
+      free = M.ids ? newWords(S, M.ids) : M.n - live; if (free < Math.max(1, q) && !M.ids && M.n) R.need = true;
       R.pend = D.pw.length;
     }
-    R.fresh = Math.max(0, Math.min(q, free)); R.out = free <= 0;
-    for (x in o) if (((o[x] || {})[today()] || {})[g ? 'review' : 'words'] > 0) R.sure = false;   // studied on another device too
+    R.fresh = R.paused ? 0 : Math.max(0, Math.min(q, free)); R.out = free <= 0;
+    if (away(g ? 'review' : 'words')) R.sure = false;
     var some = R.st === 'open' || R.st === 'done' || R.did > 0 || R.pend > 0;
     R.st = R.n + R.fresh + R.pend ? (some ? 'open' : 'new') : some ? 'done' : 'none';
     return R;
@@ -486,6 +560,7 @@ window.jpToday = (function () {
     (function day() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 1); setTimeout(function () { f('day'); day(); }, m - n); })();
   }
   return { LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
+    openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook,
     mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !!((bad.g && !CARDS) || (bad.q && !BANK)); },
     wordDue: function (x) { return wordDue(x, Date.now()); }, index: function () { return INDEX; }, cards: function () { return CARDS; }, has: function () { return !!BANK; },

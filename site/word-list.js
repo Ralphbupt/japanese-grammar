@@ -31,12 +31,12 @@
  * and not asked yet. A word that isn't on this level's list has no example here: { i: -1, w, r, m }. Leaving it leads back to where
  * it was opened from; a reload, or opening it again, goes on with what is left. The page's own start counts the same words.
  * GA wl_view {n, l, k} / wl_start {how: today | home | …, rev, fresh} / wl_known {n} / wl_finish {rev, fresh, min} /
- * wl_stop {step} / result_share {k: words, how, n} (the picture of a finished round: jpTime.result) / wl_pace {n} / wl_unit {u} / wl_word / wl_search; word_grade via = level. */
+ * wl_stop {step} / result_share {k: words, how, n} (the picture of a finished round: jpTime.result) / wl_unit {u} / wl_word / wl_search; word_grade via = level. */
 (function () {
   var box = document.getElementById('wl');
   if (!box) return;
   var EN = box.getAttribute('data-en') === '1', lv = box.getAttribute('data-lv'), LV = lv.toUpperCase(), K = 'jp_quiz_v1';
-  var CH = +box.getAttribute('data-ch') || 200, BASE = box.getAttribute('data-base') || '/', DAY = 864e5, WIV = [1, 3, 7, 14, 30], PACES = [5, 10, 20, 30, 50, 75, 100];
+  var CH = +box.getAttribute('data-ch') || 200, BASE = box.getAttribute('data-base') || '/', DAY = 864e5, WIV = [1, 3, 7, 14, 30];
   var T = window.jpToday, TD = null;   // TD = the home page's task: { u, tx, live }
   function t(z, e) { return EN ? e : z; }
   // The page's two views (build.js WORD_VIEW_JS): 背单词, and 单词表 with ?tab=list. A session goes on behind the list.
@@ -60,8 +60,8 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ev(n, p) { try { if (window.gaEvent) { p = p || {}; p.level = LV; window.gaEvent(n, p); } } catch (x) {} }
   function ld() {
-    try { var s = JSON.parse(localStorage.getItem(K)); if (s && s.v === 1) { s.words = s.words || {}; s.prefs = s.prefs || {}; return s; } } catch (e) {}
-    return { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, fav: {}, words: {} };
+    try { var s = JSON.parse(localStorage.getItem(K)); if (s && s.v === 1) { s.words = s.words || {}; return T.tag(s); } } catch (e) {}
+    return T.tag({ v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, fav: {}, words: {} });
   }
   function sv(s) { s.at = Date.now(); try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} if (window.jpSync) window.jpSync.changed(); try { dispatchEvent(new Event('jp-words')); } catch (x) {} }
   function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
@@ -90,19 +90,21 @@
     for (var g in ch) x[g] = ch[g];
     x.t = Date.now(); s.words[w] = x; sv(s); W = s.words;
   }
-  function pace() { var n = +(ld().prefs.wn); return PACES.indexOf(n) >= 0 ? n : 10; }
+  // The study plan (T.goal()): new words a day; planLeft() = still planned for today here, none while new ones are paused.
+  function pace() { return T.goal(ld()).w; }
+  function planLeft() { var g = T.goal(ld()); return g.wp ? 0 : Math.max(0, g.w - dayN()); }
   function goalDays() {      // days to the reader's exam (prefs.goal { lv, ex: '2027-07' }), when it is this level's
     var g = ld().prefs.goal, m = g && String(g.lv).toLowerCase() === lv && /^(20\d\d)-(07|12)$/.exec(g.ex || '');
     if (!m) return 0;
     var d = new Date(+m[1], +m[2] - 1, 1); d.setDate(1 + (7 - d.getDay()) % 7);
     return Math.ceil((d - Date.now()) / DAY);
   }
-  function dateIn(days) { var d = new Date(Date.now() + days * DAY); return EN ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : d.getFullYear() + ' 年 ' + (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日'; }
+  function dateIn(days) { var d = new Date(); d.setDate(d.getDate() + days); return EN ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : d.getFullYear() + ' 年 ' + (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日'; }
   function ruby(w, r) { return r && r !== w ? '<ruby>' + esc(w) + '<rp>(</rp><rt>' + esc(r) + '</rt><rp>)</rp></ruby>' : esc(w); }
   function uniq(xs) { var seen = {}; return xs.filter(function (x) { if (seen[x.w]) return false; seen[x.w] = 1; return true; }); }
   // Due of this level, and shown today but not asked yet: the numbers of the home page.
   function dueNow() { var D = T.due(ld(), LV); return { rev: D.w.map(byWord), pend: D.pw.map(byWord) }; }
-  function go(how, n) { var D = dueNow(); start(how, D.rev.slice(0, 80), freshList(n == null ? Math.max(0, pace() - dayN()) : n), D.pend); }
+  function go(how, n) { var D = dueNow(); start(how, D.rev.slice(0, 80), freshList(n == null ? planLeft() : n), D.pend); }
   function freshList(n) { return uniq(WD.filter(function (x) { return st(x) === 0; })).slice(0, n); }
 
   // ---- the list: states on rows, progress on the group tiles ----
@@ -120,7 +122,7 @@
   }
   function home() {
     var c = [0, 0, 0]; uniq(WD).forEach(function (x) { c[st(x)]++; });
-    var all = c[0] + c[1] + c[2], D = dueNow(), due = D.rev.length, pn = D.pend.length, wn = pace(), did = dayN(), fresh = Math.min(Math.max(0, wn - did), c[0]);
+    var all = c[0] + c[1] + c[2], D = dueNow(), due = D.rev.length, pn = D.pend.length, wn = pace(), off = T.goal(ld()).wp, fresh = Math.min(planLeft(), c[0]);
     var mins = Math.max(1, Math.round((due * 8 + fresh * 45 + pn * 8) / 60)), gd = goalDays();
     var h = '<div class="wl-card">';
     if (c[1] + c[2] === 0) h += '<p class="wl-intro">' + t('每天学习新词，适时巩固旧词。系统会根据你的记忆表现，为你安排个性化的复习计划。', 'Learn new words each day and refresh the old ones at the right time. Your review plan adapts to how well you remember each word.') + '</p>';
@@ -131,13 +133,13 @@
         '<p><button type="button" class="wl-btn wl-main wl-big" data-act="go">' + t('开始 · 约 ' + mins + ' 分钟', 'Start · about ' + mins + ' min') + '</button></p>';
     } else if (c[0]) {
       var tm = Object.keys(W).filter(function (k) { var e = live(k); return e && !e.ok && T.wordLv(e) === LV && (e.due || 0) <= Date.now() + DAY; }).length;
-      h += '<p class="wl-td">' + t('今天的学完了。' + (tm ? '明天有 ' + tm + ' 个要复习。' : ''), 'Done for today.' + (tm ? ' ' + tm + ' to review tomorrow.' : '')) + '</p>' +
+      h += '<p class="wl-td">' + t((off ? '今天没有要复习的词了。' : '今天的学完了。') + (tm ? '明天有 ' + tm + ' 个要复习。' : ''), (off ? 'Nothing left to review today.' : 'Done for today.') + (tm ? ' ' + tm + ' to review tomorrow.' : '')) + '</p>' +
         '<p><button type="button" class="wl-btn" data-act="more">' + t('再学 ' + Math.min(wn, c[0]) + ' 个新词', 'Learn ' + Math.min(wn, c[0]) + ' more') + '</button></p>';
     } else h += '<p class="wl-td">' + t(c[1] ? '这一级的词都学过了，今天没有到期的。' : '这一级的词都掌握了。', c[1] ? 'Every word of this level is started; nothing is due today.' : 'You know every word of this level.') + '</p>';
     if (c[0]) {
-      var days = Math.ceil(c[0] / wn), need = gd > 1 ? Math.ceil(c[0] / (gd - 1)) : 0;
-      h += '<p class="wl-pace"><label for="wl-wn">' + t('每天新词', 'New words a day') + '</label><select id="wl-wn">' + PACES.map(function (n) { return '<option value="' + n + '"' + (n === wn ? ' selected' : '') + '>' + n + t(' 个', '') + '</option>'; }).join('') + '</select>' +
-        '<span>' + t('照这样 ' + dateIn(days) + ' 学完', 'Done by ' + dateIn(days)) + (gd > 1 ? (days < gd ? t('，赶得上考试', ', in time for your exam') : t('；考前学完要每天 ' + need + ' 个', '; to finish before your exam: ' + need + ' a day')) : '') + '</span></p>';
+      var f = T.forecast(c[0], wn, dayN(), off, !T.away('words')), need = gd > 1 ? Math.ceil(c[0] / (gd - 1)) : 0;
+      h += '<p class="wl-pace"><span>' + t('每天新词', 'New words a day') + '</span><button type="button" id="wl-wn" data-act="plan" aria-label="' + t('每天新词：', 'New words a day: ') + (off ? t('仅复习', 'review only') : wn) + t('，修改学习计划', '. Change the study plan') + '">' + (off ? t('仅复习', 'Review only') : wn + t(' 个', '')) + '<i aria-hidden="true">›</i></button>' +
+        '<span>' + (off ? t('已暂停新学', 'new words are paused') : f.st === 'about' ? t('约需 ' + f.days + ' 个学习日', 'about ' + f.days + ' study days') : t('照这样 ' + dateIn(f.off) + ' 学完', 'Done by ' + dateIn(f.off)) + (gd > 1 ? (f.off < gd ? t('，赶得上考试', ', in time for your exam') : t('；考前学完要每天 ' + need + ' 个', '; to finish before your exam: ' + need + ' a day')) : '')) + '</span></p>';
     }
     top.innerHTML = h + '</div>';
     return { n: all, l: c[1], k: c[2] };
@@ -238,7 +240,7 @@
   // next = false: what is left, without beginning another round of reviews
   function todayRun() {
     var q = T.take('w', true, LV); W = ld().words;
-    return { rev: q.w.map(byWord), pend: q.pend.map(byWord), fresh: freshList(Math.max(0, pace() - dayN())) };
+    return { rev: q.w.map(byWord), pend: q.pend.map(byWord), fresh: freshList(planLeft()) };
   }
   function goToday(first) {
     R = null; box.classList.add('wl-running'); run.hidden = false; run.innerHTML = '<p class="wl-mut">…</p>';
@@ -366,7 +368,8 @@
   box.addEventListener('click', function (e) {
     var b = e.target.closest('button'), a = b && b.getAttribute('data-act');
     if (a) {
-      if (a === 'go') go('today');
+      if (a === 'plan') T.openPlan({ lv: LV, en: EN, index: '/quiz/grammar-index.json', from: 'words', focus: '#wl-wn', done: function () { if (!R) home(); } });
+      else if (a === 'go') go('today');
       else if (a === 'more' && TD) goToday();
       else if (a === 'extra') { R = null; start('more', [], freshList(pace())); }
       else if (a === 'more') { R = null; go('more', pace()); }
@@ -388,11 +391,6 @@
     }
     var li = e.target.closest('.wl-ws li');
     if (li && !e.target.closest('.wl-d') && !e.target.closest('a')) rowOpen(li);
-  });
-  box.addEventListener('change', function (e) {
-    if (e.target.id !== 'wl-wn') return;
-    var s = ld(), n = +e.target.value; s.prefs.wn = n; sv(s); ev('wl_pace', { n: n }); home();
-    var x = document.getElementById('wl-wn'); if (x) x.focus();
   });
   document.addEventListener('keydown', function (e) {
     if (!R || VW.list() || document.getElementById('share-menu') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;

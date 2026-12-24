@@ -77,9 +77,9 @@
   function load() {
     try {
       var s = JSON.parse(localStorage.getItem(KEY));
-      if (s && s.v === 1) { var f = fresh(); for (var k in f) if (!(k in s)) s[k] = f[k]; return s; }
+      if (s && s.v === 1) { var f = fresh(); for (var k in f) if (!(k in s)) s[k] = f[k]; return T.tag(s); }
     } catch (e) {}
-    return fresh();
+    return T.tag(fresh());
   }
   // What is due, the list of misses and the unfinished sets are counted and kept in one place for the whole site
   // (site/today.js, in front of this file). The unfinished sets are not in the record any more: jp_sets.
@@ -3847,21 +3847,23 @@
     T.due(S, LEVEL).g.forEach(function (x) { have[x[0]] = 1; });
     // a card missed in this run comes again within minutes, like the new ones
     for (var k in AGAIN) if (S.cards[k] && S.cards[k].s === 'learn' && !learn.concat(run).some(function (u) { return u.key === k; })) learn.push(AGAIN[k]);
-    return { all: run, rev: run.length, due: run.concat(learn.filter(function (u) { return S.cards[u.key].due <= n; })).sort(byDue), fresh: units().filter(function (u) { return !S.cards[u.key] && !have[u.key]; }).slice(0, W.fresh), learning: learn, more: more, day: W };
+    return { all: run, rev: run.length, due: run.concat(learn.filter(function (u) { return S.cards[u.key].due <= n; })).sort(byDue), fresh: units().filter(function (u) { return !S.cards[u.key] && !have[u.key]; }).slice(0, Math.max(W.fresh, CTD || !XTRA ? 0 : XTRA - T.newToday(S, LEVEL))), learning: learn, more: more, day: W };
   }
   var AGAIN = {};   // cards graded in this visit, by key
   function todayEnd() {
     view(false); cq = null;
     var q = T.take('g', false, LEVEL), n = q.more + q.g.length + q.c.length, u = cardKinds().c || q.c.length, d = CTD.did || { n: 0, r: 0 };
     var b = function (act, tx, main) { return '<button class="q-btn' + (main ? ' q-btn-primary' : '') + '" data-act="' + act + '">' + tx + '</button>'; };
-    var did = [d.r ? t('复习 ' + d.r + ' 张', d.r + ' reviewed') : '', d.n ? t('新学 ' + d.n + ' 张', d.n + ' new') : ''].filter(Boolean).join(' · ');
+    var did = [d.r ? t('复习 ' + d.r + (u ? ' 张' : ' 个'), d.r + ' reviewed') : '', d.n ? t('新学 ' + d.n + (u ? ' 张' : ' 个'), d.n + ' new') : ''].filter(Boolean).join(' · ');
     app.innerHTML = '<div class="q-card q-cd-end"><h2>' + (n ? t('这一轮学完了', 'Round done') : ICO_DONE + t('今日语法学习已完成', 'Today’s grammar is done')) + '</h2>' + (did ? '<p>' + did + '</p>' : '') +
       (n ? '<p class="q-muted">' + t('还有 ' + n + (u ? ' 张语法卡' : ' 个语法点') + '待复习。', n + ' more to review.') + '</p>' : '') +
       '<p class="q-next">' + (n ? b('c-more', t('继续复习', 'Continue the review') + ' →', 1) + ' ' : '') + b('c-home', backTx(), !n) + '</p></div>';
     toTop();
   }
   function cday() { return S.cardDays[today()] || (S.cardDays[today()] = { n: 0, r: 0 }); }
-  function newLimit() { return S.prefs.newCards || 10; }
+  // The study plan (T.goal(), site/plan.js): new cards a day, 0 while they are paused (仅复习).
+  function newLimit() { var g = T.goal(S); return g.gp ? 0 : g.g; }
+  var XTRA = 0;   // new cards asked for by hand while they are paused: up to this many begun today
   function cardKinds() { var k = S.prefs.cardKinds || { r: true, c: false }; return (k.r || k.c) ? k : { r: true, c: false }; }
   // Every enabled card, recognition before fill-in for the same point.
   function units() {
@@ -3894,27 +3896,30 @@
     var begun = q.all.some(function (u) { var x = S.cards[u.key]; return x && x.t && new Date(x.t).toDateString() === new Date(now).toDateString(); });
     // cards still in their short learning steps that nextCard() would show at once
     var soon = q.rev || q.fresh.length ? 0 : q.learning.filter(function (u) { return S.cards[u.key].due - now < 20 * 60e3; }).length;
-    var todo = q.fresh.length + q.rev + soon, cards = function (n) { return t(n + ' 张', n + (n === 1 ? ' card' : ' cards')); };
+    // A point is one card unless fill-in cards are on: then it is counted in points, as on the home page.
+    var cz = k.c, u = cz ? ' 张' : ' 个', ue = function (n) { return (cz ? 'card' : 'point') + (n === 1 ? '' : 's'); }, G = T.goal(S);
+    var todo = q.fresh.length + q.rev + soon, cards = function (n) { return t(n + u, n + ' ' + ue(n)); };
     var h = '<section class="cd-today" aria-labelledby="cd-t"><div class="cd-h"><h2 id="cd-t">' + t('今日任务', 'Today') + '</h2><button type="button" class="q-link cd-setb" data-act="c-set" aria-expanded="' + cdSet + '" aria-controls="cd-set">' + ICO_SET + t('学习设置', 'Settings') + '</button></div>' +
       '<div class="q-settings cd-set" id="cd-set"' + (cdSet ? '' : ' hidden') + '>' +
       '<fieldset class="q-kinds"><legend>' + t('卡片类型', 'Card types') + '</legend>' +
       '<label><input type="checkbox" data-act="c-kind" data-k="r"' + (k.r ? ' checked' : '') + '> <b>' + t('认卡', 'Recognition') + '</b> <span class="q-muted">' + t('看语法点，想含义和用法', 'see the pattern, recall what it means and how it’s used') + '</span></label>' +
       '<label><input type="checkbox" data-act="c-kind" data-k="c"' + (k.c ? ' checked' : '') + '> <b>' + t('填空卡', 'Fill-in') + '</b> <span class="q-muted">' + t('看例句和翻译，想挖掉的语法部分（学过再开）', 'see a sentence and its translation, recall the missing grammar (best after recognition)') + '</span></label></fieldset>' +
-      '<label>' + t('每日新卡上限', 'New cards per day, at most') + ' <select data-act="c-new">' +
-      [5, 10, 15, 20, 30].map(function (n) { return '<option' + (n === newLimit() ? ' selected' : '') + '>' + n + '</option>'; }).join('') + '</select></label>' +
+      '<p class="cd-plan">' + t(cz ? '每日新学语法卡' : '每日新学语法点', cz ? 'New cards a day' : 'New points a day') + ' <button type="button" class="q-btn" data-act="c-plan">' + (G.gp ? t('仅复习', 'Review only') : t(G.g + u, G.g)) + ' ›</button></p>' +
       '<p class="q-muted">' + t('进度和练习题记录存在一起，可以在练习页导出备份。', 'Progress is stored with your practice record; export it from the practice page.') + '</p></div>' +
       '<p class="cd-lead">' + t('根据你的记忆情况，系统会自动安排新卡学习和复习。', 'New cards and reviews are planned for you from how well you remember.') + '</p>' +
-      '<div class="cd-do"><dl class="cd-n"><div><dt>' + t('待复习', 'To review') + '</dt><dd><b>' + q.rev + '</b> ' + t('张', q.rev === 1 ? 'card' : 'cards') + '</dd></div><div><dt>' + t('今日新卡', 'New today') + '</dt><dd><b>' + q.fresh.length + '</b> ' + t('张', q.fresh.length === 1 ? 'card' : 'cards') + '</dd></div></dl>';
+      '<div class="cd-do"><dl class="cd-n"><div><dt>' + t('待复习', 'To review') + '</dt><dd><b>' + q.rev + '</b> ' + t(u.slice(1), ue(q.rev)) + '</dd></div><div><dt>' + t(cz ? '今日新卡' : '今日新学', 'New today') + '</dt><dd><b>' + q.fresh.length + '</b> ' + t(u.slice(1), ue(q.fresh.length)) + '</dd></div></dl>';
     if (todo) h += '<button class="q-btn q-btn-primary q-btn-big" data-act="c-start">' + (begun ? t('继续学习', 'Continue') : q.fresh.length ? t('开始学习', 'Start studying') : t('开始复习', 'Start reviewing')) + '</button></div>' +
-      (soon ? '<p class="cd-note">' + t('刚学的 ' + soon + ' 张还要再看一遍。', cards(soon) + ' you just met ' + (soon === 1 ? 'needs' : 'need') + ' one more look.') + '</p>' : '');
-    else h += '<p class="cd-done">' + ICO_DONE + '<b>' + t('今日任务已完成', 'All done for today') + '</b></p></div><p class="cd-note">' +
-      (seen < all && !q.day.out ? t('今天的 ' + LEVEL + ' 新卡已达到上限 ' + newLimit() + ' 张。', 'You’ve reached today’s limit of ' + newLimit() + ' new ' + LEVEL + ' cards. ') : '') +
-      (nextDue ? t('下一张复习：', 'Next review: ') + new Date(nextDue).toLocaleString(EN ? 'en' : 'zh-CN', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '') + '</p>';
+      (soon ? '<p class="cd-note">' + t('刚学的 ' + soon + u + '还要再看一遍。', cards(soon) + ' you just met ' + (soon === 1 ? 'needs' : 'need') + ' one more look.') + '</p>' : '');
+    else h += '<p class="cd-done">' + ICO_DONE + '<b>' + (G.gp && !begun ? t('今日暂无待复习', 'Nothing due today') : t('今日任务已完成', 'All done for today')) + '</b></p></div><p class="cd-note">' +
+      (G.gp ? t('已暂停新学，到期内容仍会正常安排复习。', 'New ones are paused; what falls due still comes back for review. ') : '') +
+      (!G.gp && seen < all && !q.day.out ? t('今天的 ' + LEVEL + (cz ? ' 新卡' : ' 新语法点') + '已达到上限 ' + newLimit() + u + '。', 'You’ve reached today’s limit of ' + newLimit() + ' new ' + LEVEL + ' ' + ue(newLimit()) + '. ') : '') +
+      (nextDue ? t('下一张复习：', 'Next review: ') + new Date(nextDue).toLocaleString(EN ? 'en' : 'zh-CN', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '') + '</p>' +
+      (G.gp && !q.day.out ? '<p class="cd-note"><button type="button" class="q-btn" data-act="c-extra">' + t('自己再学 ' + G.g + u, 'Learn ' + G.g + ' new anyway') + '</button></p>' : '');
     var pc = !all ? 0 : seen === all ? 100 : seen ? Math.min(99, Math.max(1, Math.round(seen / all * 100))) : 0;
     h += '</section><section class="cd-deck" aria-labelledby="cd-d"><h2 id="cd-d">' + t('学习进度', 'Progress') + '</h2>' +
-      '<p class="cd-p"><span>' + t('已学习 <b>' + seen + ' / ' + all + '</b> 张', '<b>' + seen + ' / ' + all + '</b> cards studied') + '</span><span>' + pc + '%</span></p>' +
+      '<p class="cd-p"><span>' + t('已学习 <b>' + seen + ' / ' + all + '</b>' + u, '<b>' + seen + ' / ' + all + '</b> ' + ue(all) + ' studied') + '</span><span>' + pc + '%</span></p>' +
       '<div class="q-cardbar" role="progressbar" aria-label="' + t('已学习', 'Studied') + '" aria-valuemin="0" aria-valuemax="' + all + '" aria-valuenow="' + seen + '"><i style="width:' + (all ? Math.round(seen / all * 1000) / 10 : 0) + '%"></i></div>' +
-      '<p class="cd-s">' + t('未学习 ' + (all - seen) + ' 张', (all - seen) + ' not started') + ' · ' + t('已熟记 ' + mature + ' 张', mature + ' well known') + '<button type="button" class="cd-i" data-act="c-mi" aria-expanded="' + cdTip + '" aria-controls="cd-mi" aria-label="' + t('已熟记是什么意思', 'What “well known” means') + '">' + ICO_INFO + '</button>' + (k.c ? ' <span>' + (k.r ? t('（认卡和填空卡一起计算）', '(recognition and fill-in cards together)') : t('（只算填空卡）', '(fill-in cards only)')) + '</span>' : '') + '</p><p class="cd-it" id="cd-mi"' + (cdTip ? '' : ' hidden') + '>' + t('一张卡的复习间隔达到 21 天，就算已熟记。之后选了「忘了」会重新学，间隔回到 21 天再算。', 'A card counts as well known once its review interval reaches 21 days. Press Again later and it stops counting until it is back at 21 days.') + '</p></section>';
+      '<p class="cd-s">' + t('未学习 ' + (all - seen) + u, (all - seen) + ' not started') + ' · ' + t('已熟记 ' + mature + u, mature + ' well known') + '<button type="button" class="cd-i" data-act="c-mi" aria-expanded="' + cdTip + '" aria-controls="cd-mi" aria-label="' + t('已熟记是什么意思', 'What “well known” means') + '">' + ICO_INFO + '</button>' + (k.c ? ' <span>' + (k.r ? t('（认卡和填空卡一起计算）', '(recognition and fill-in cards together)') : t('（只算填空卡）', '(fill-in cards only)')) + '</span>' : '') + '</p><p class="cd-it" id="cd-mi"' + (cdTip ? '' : ' hidden') + '>' + t('一张卡的复习间隔达到 21 天，就算已熟记。之后选了「忘了」会重新学，间隔回到 21 天再算。', 'A card counts as well known once its review interval reaches 21 days. Press Again later and it stops counting until it is back at 21 days.') + '</p></section>';
     app.innerHTML = h;
     if (was) window.scrollTo(0, 0);
     else if (foc) { var el = app.querySelector(foc); if (el) el.focus({ preventScroll: true }); }
@@ -4024,14 +4029,15 @@
       else if (act === 'c-mi') { cdTip = !cdTip; el.setAttribute('aria-expanded', cdTip); document.getElementById('cd-mi').hidden = !cdTip; if (cdTip) track('cards_open', { level: LEVEL, k: 'mature' }); }
       else if (act === 'c-home') { if (!leave()) cardsHome(); }
       else if (act === 'c-more') cardsToday();
+      else if (act === 'c-plan') T.openPlan({ lv: LEVEL, en: EN, index: GIX, from: 'cards', focus: '[data-act="c-plan"]', done: function () { S = load(); RAW = rawNow(); if (AT_HOME) cardsHome(); } });
+      else if (act === 'c-extra') { XTRA = T.newToday(S, LEVEL) + T.goal(S).g; nextCard(); }
       else if (act === 'c-show') showBack();
       else if (act === 'c-grade') grade(+el.getAttribute('data-k'));
       else if (act === 'c-audio') sayCard(el);
     });
     app.addEventListener('change', function (e) {
       var act = e.target.getAttribute('data-act');
-      if (act === 'c-new') { S.prefs.newCards = +e.target.value; save(); cardsHome(); track('cards_new', { level: LEVEL, n: S.prefs.newCards }); }
-      else if (act === 'c-kind') {
+      if (act === 'c-kind') {
         var k = cardKinds(); k = { r: k.r, c: k.c };
         k[e.target.getAttribute('data-k')] = e.target.checked;
         if (!k.r && !k.c) { e.target.checked = true; return; }    // keep at least one

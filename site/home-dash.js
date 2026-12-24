@@ -112,13 +112,15 @@
     x.st = V.st; x.t = V.last; x.info = '';
     if (V.st === 'wait') return x;
     if (V.st === 'fail') { x.info = b('没有载入成功', 'Couldn’t load it'); return x; }
+    if (V.st === 'none' && V.paused && !V.out) { x.info = b('<span class="hd-n">今日暂无待复习' + nm.zn.slice(1) + '</span> · <span class="hd-n">仅复习</span>', '<span class="hd-n">No ' + nm.e + ' due today</span> · <span class="hd-n">review only</span>'); return x; }
     if (V.st === 'none') { x.info = b(nm.outZ, nm.outE); x.link = nm.link; return x; }
     if (V.st === 'done') {
       if (sure && did) ps.push(P('已新学 ' + N(did) + ' ' + (nd ? nm.z : nm.zn), N(did) + ' new ' + (nd ? 'learned' : en(did) + ' learned')));
       if (sure && nd) ps.push(P((did ? '复习 ' : '已复习 ') + N(nd) + ' ' + (did ? nm.z : nm.zn), N(nd) + (did ? '' : ' ' + en(nd)) + ' reviewed'));
       if (!ps.length) ps.push(P('今日' + nm.name + '学习已完成', 'Today’s ' + nm.nameE + ' done'));
     } else if (V.st === 'new') {
-      if (D) ps.push(P('复习 ' + N(D) + ' ' + (F ? nm.z : nm.zn), N(D) + (F ? '' : ' ' + en(D)) + ' to review'));
+      if (D && V.paused) ps.push(P(N(D) + ' ' + nm.zn + '待复习', N(D) + ' ' + en(D) + ' to review'));
+      else if (D) ps.push(P('复习 ' + N(D) + ' ' + (F ? nm.z : nm.zn), N(D) + (F ? '' : ' ' + en(D)) + ' to review'));
       if (F) ps.push(P('新学 ' + N(F) + ' ' + (D ? nm.z : nm.zn), N(F) + ' new' + (D ? '' : ' ' + en(F))));
     } else {
       // What is left of the reviews, then of the new ones; a part that is done is named only beside one that isn't.
@@ -171,6 +173,7 @@
     else { x.info = b('<b>' + P.all + '</b> 道综合练习题', '<b>' + P.all + '</b> mixed question' + (P.all === 1 ? '' : 's')); x.go = [lo + '#start=daily', 'daily', '开始练习', 'Start']; }
     return x;
   }
+  var SETI = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>';
   var TASKS = [wordsTask, grammarTask, practiceTask, wrongTask];   // always in this order
   function taskHtml(x, on) {
     var done = x.st === 'done', info = x.st === 'wait' ? '<span class="hd-sk" role="status" aria-label="载入中 / Loading"></span>' : x.info;
@@ -220,7 +223,7 @@
     if (mk) nav.push({ to: 'mock', href: mk.href, ic: 'mock', h: mk.h, p: mk.p });
     var oth = othersHtml(lv);
     return { tos: xs.map(function (x) { return x.k + '_' + x.st; }).concat(oth ? ['others'] : [], nav.map(function (x) { return x.to; })),
-      h: '<section class="hd-today" id="today"><div class="hd-card"><h2>' + b('今日学习', 'Today') + ' <small class="hd-lv">' + lv + '</small></h2><ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul>' + oth + '</div><div class="hd-nav">' + nav.map(function (x) {
+      h: '<section class="hd-today" id="today"><div class="hd-card"><div class="hd-th"><h2>' + b('今日学习', 'Today') + ' <small class="hd-lv">' + lv + '</small></h2><button type="button" class="hd-plan" data-plan>' + SETI + b('学习计划', 'Study plan') + '</button></div><ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul>' + oth + '</div><div class="hd-nav">' + nav.map(function (x) {
         return a(x.href, x.to, 'hd-navc', ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i aria-hidden="true">›</i>'); }).join('') + '</div></section>' };
   }
   // Study time (settings-modal.js keeps it in jp_time; read here because this runs before that script):
@@ -288,7 +291,7 @@
     });
   }
   function render() {
-    var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : foc && el.contains(foc) && foc.hasAttribute('data-oth') ? '[data-oth]' : '';
+    var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : foc && el.contains(foc) && foc.hasAttribute('data-oth') ? '[data-oth]' : foc && el.contains(foc) && foc.hasAttribute('data-plan') ? '[data-plan]' : '';
     var S = T.state(), L = ls('jp_last_lesson'), has = T.studied(S);
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
@@ -315,6 +318,10 @@
   new MutationObserver(links).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   el.addEventListener('click', function (e) {
     if (e.target.closest('[data-retry]')) { load(); render(); if (window.gaEvent) window.gaEvent('home_today', { op: 'retry' }); }
+  });
+  // 学习计划: the dialog of site/plan.js, for the level the tasks are of.
+  el.addEventListener('click', function (e) {
+    if (e.target.closest('[data-plan]')) T.openPlan({ lv: el.querySelector('.hd-lv').textContent, en: document.body.classList.contains('lang-en'), index: el.getAttribute('data-index'), from: 'home', focus: '#home-dash [data-plan]', done: render });
   });
   el.addEventListener('click', function (e) {
     var x = e.target.closest('[data-oth]'); if (!x) return;

@@ -98,6 +98,10 @@
     keys(a.days, b.days).forEach(function (d) { out.days[d] = Math.max((a.days || {})[d] || 0, (b.days || {})[d] || 0, seenDay[d] || 0); });
     out.prefs = {};
     [sec.prefs, prim.prefs].forEach(function (p) { for (var k in (p || {})) out.prefs[k] = p[k]; });
+    // pl = began with the study plan's own defaults (site/today.js goal()). A copy that has a record without it is from
+    // before: its reader keeps the old amounts. A copy with no record yet has no say.
+    var from = [a, b].filter(function (s) { return ['answers', 'review', 'cards', 'words', 'mock'].some(function (k) { return keys(s[k], {}).length; }); });
+    if (from.some(function (s) { return !(s.prefs || {}).pl; })) delete out.prefs.pl;
     // Today's practice done (dd = { d: day, N2: [questions, right] }): the later day, and per level the larger number —
     // an older device writing last must not undo it.
     var da = (a.prefs || {}).dd, db = (b.prefs || {}).dd;

@@ -309,7 +309,8 @@ const AI_JS_BUNDLE = `(function(){var s=document.createElement('style');s.textCo
 const AI_JS_HASH = require("crypto").createHash("md5").update(AI_JS_BUNDLE).digest("hex").slice(0, 8);
 const AI_SCRIPT = `<script src="${SITE_PATH}ai-assistant.js?v=${AI_JS_HASH}" defer></script>`;  // ?v= busts browser caches on every change
 // What there is to review and which sets are unfinished: one count for the whole site, in front of every script that shows it.
-const TODAY_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "today.js"), "utf-8");
+const PLAN_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "plan.js"), "utf-8");   // 学习计划, fetched by today.js openPlan()
+const TODAY_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "today.js"), "utf-8").replace("%%PLAN_JS%%", `${SITE_PATH}plan.js?v=${require("crypto").createHash("sha1").update(PLAN_JS_SRC).digest("hex").slice(0, 8)}`);
 const QUIZ_JS_SRC = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "quiz.js"), "utf-8");
 const QUIZ_JS_HASH = require("crypto").createHash("md5").update(QUIZ_JS_SRC).digest("hex").slice(0, 8);
 const QUIZ_CSS = fs.readFileSync(path.join(__dirname, "site", "quiz.css"), "utf-8");
@@ -6356,6 +6357,7 @@ ${AI_SCRIPT}
   const WL_JS = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "word-list.js"), "utf-8");
   const WL_JS_HASH = require("crypto").createHash("md5").update(WL_JS).digest("hex").slice(0, 8);
   fs.writeFileSync(path.join(__dirname, "dist", "word-list.js"), WL_JS, "utf-8");
+  fs.writeFileSync(path.join(__dirname, "dist", "plan.js"), PLAN_JS_SRC, "utf-8");
   const WR_JS = fs.readFileSync(path.join(__dirname, "site", "writing.js"), "utf-8");
   const WR_JS_HASH = require("crypto").createHash("md5").update(WR_JS).digest("hex").slice(0, 8);
   fs.writeFileSync(path.join(__dirname, "dist", "writing.js"), WR_JS, "utf-8");
@@ -7524,7 +7526,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
 .wl-prog{display:flex;height:8px;border-radius:4px;background:var(--chip-bg);overflow:hidden}.wl-prog i{display:block;height:100%;background:var(--ui)}.wl-prog i+i{opacity:.35}.wl-ps{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;font-size:.85rem;color:var(--text-muted)}.wl-ps b{color:var(--text-strong);font-size:1rem}.wl-td{font-size:1.02rem}
 .wl-btn{font:inherit;font-size:.9rem;line-height:1.3;padding:.45rem 1.1rem;border-radius:9px;border:1px solid var(--border,#ccc);background:transparent;color:var(--ui);cursor:pointer}.wl-btn.wl-main{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wl-btn.wl-big{font-size:1rem;padding:.6rem 1.6rem;min-width:11rem}.wl-btn.wl-sm{font-size:.8rem;padding:.25rem .8rem}.wl-btn small{display:block;font-size:.7rem;opacity:.75;font-weight:400}
 .wl-link{font:inherit;font-size:.85rem;background:none;border:0;color:var(--text-muted);cursor:pointer;padding:.2rem 0;white-space:nowrap}.wl-mut{color:var(--text-muted);font-size:.85rem}
-.wl-pace{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;font-size:.82rem;color:var(--text-muted);border-top:1px solid var(--border,#ddd);padding-top:.7rem;margin-top:.8rem!important}.wl-pace select{font:inherit;font-size:max(16px,.82rem);min-height:2.3rem;padding:.2rem .5rem;border-radius:7px;border:1px solid var(--border,#ccc);background:var(--bg);color:var(--text);cursor:pointer}.wl-pace span:last-child{margin-left:.4rem}
+.wl-pace{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;font-size:.82rem;color:var(--text-muted);border-top:1px solid var(--border,#ddd);padding-top:.7rem;margin-top:.8rem!important}.wl-pace button{display:inline-flex;align-items:center;gap:.35rem;font:inherit;min-height:2.3rem;padding:.2rem .5rem;border-radius:7px;border:1px solid var(--border,#ccc);background:var(--bg);color:var(--text);cursor:pointer}.wl-pace button:hover{border-color:var(--ui);color:var(--ui)}.wl-pace button i{font-style:normal}.wl-pace span:last-child{margin-left:.4rem}
 .wl-find{margin:1.4rem 0 .6rem}#wl-q{width:100%;box-sizing:border-box;font:inherit;font-size:.92rem;padding:.5rem .8rem;border-radius:9px;border:1px solid var(--border,#ccc);background:var(--surface-2,transparent);color:inherit}.wl-searching .wl-tier{display:none}
 .wl-tier{margin:1.1rem 0}.wl-tier>summary{cursor:pointer;font-weight:600;font-size:1.05rem;padding:.3rem 0}.wl-tier>summary small{font-weight:400;color:var(--text-muted);font-size:.82rem;margin-left:.5rem}
 .wl-us{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.6rem,1fr));gap:.5rem;margin-top:.6rem}.wl-u{border:1px solid var(--border,#ccc);border-radius:10px;overflow:hidden;min-width:0}
@@ -10336,6 +10338,11 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
 .hd-task:first-child { padding-top: .1rem; }
 .hd-task:last-child { padding-bottom: 0; }
 .hd-task h3 { display: flex; align-items: center; gap: .65rem; margin: 0; padding: 0; border: 0; font-size: 1rem; line-height: 1.5; color: var(--text-strong); }
+.hd-th { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: .7rem; }
+.hd-th h2 { margin: 0; }
+.hd-plan { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.5rem; margin: -.5rem 0; padding: 0; border: 0; background: none; color: var(--text-muted); font: inherit; font-size: .9rem; white-space: nowrap; cursor: pointer; }
+.hd-plan:hover { color: var(--ui); }
+.hd-plan svg { width: 1.05rem; height: 1.05rem; }
 .hd-lv { margin-left: .35rem; padding: .05rem .5rem; border-radius: 999px; background: var(--ui-soft); color: var(--ui); font-size: .75rem; font-weight: 600; vertical-align: .12em; }
 /* Due outside the level studied: folded under the list. */
 .hd-oth { margin-top: .8rem; padding-top: .35rem; border-top: 1px solid var(--border); font-size: .9rem; color: var(--text-muted); }
