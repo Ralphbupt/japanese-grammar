@@ -562,7 +562,7 @@ const HOME_DASH_SLOT = "<!--home-dash-->";
 const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json" data-words='${JSON.stringify(WORD_COUNT)}'></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
 // Lesson pages: which lesson, and how far, for 继续学习 on the home page (jp_last_lesson, this
 // browser only; jp_lessons = the same, the last one of each level). Written when the page is left, after ten seconds on it.
-const lessonSeenHtml = (l, next) => {
+const lessonSeenHtml = (l, next, ids) => {
   const one = (x) => ({ id: x.id, ti: { zh: x.jaTitle, en: EN_TITLES[x.id] || x.jaTitle } });
   return `<script>(function(L){
   var t0 = Date.now();
@@ -570,12 +570,19 @@ const lessonSeenHtml = (l, next) => {
     if (Date.now() - t0 < 1e4) return;
     var art = document.querySelector('article.lesson'), hs = art ? [].slice.call(art.querySelectorAll('h2.gp-head')) : [], k = 0;
     hs.forEach(function (h, i) { if (h.getBoundingClientRect().top < innerHeight * .6) k = i + 1; });
-    L.t = Date.now(); L.k = k; L.n = hs.length; L.h = k ? hs[k - 1].id : ''; L.done = art && art.getBoundingClientRect().bottom < innerHeight * 1.5 ? 1 : 0;
-    try { localStorage.setItem('jp_last_lesson', JSON.stringify(L)); var M = JSON.parse(localStorage.getItem('jp_lessons')) || {}; M[L.lv] = L; localStorage.setItem('jp_lessons', JSON.stringify(M)); } catch (e) {}
+    // done = its end was reached (being at the last grammar point is not that). ds = the lessons of the level read to their end;
+    // all = kept from the reader's first lesson here on, so a lesson not in it wasn't read.
+    var end = art && art.getBoundingClientRect().bottom <= innerHeight + 60;
+    L.t = Date.now(); L.k = k; L.n = hs.length; L.h = k ? hs[k - 1].id : ''; L.done = end ? 1 : 0;
+    try {
+      var last = JSON.parse(localStorage.getItem('jp_last_lesson')), M = JSON.parse(localStorage.getItem('jp_lessons')) || {}, P = M[L.lv] || (last && last.lv === L.lv ? last : null);
+      L.ds = P ? P.ds || (P.done ? [P.id] : []) : []; if (end && L.ds.indexOf(L.id) < 0) L.ds.push(L.id);
+      L.all = P ? P.all || 0 : 1;
+      localStorage.setItem('jp_last_lesson', JSON.stringify(L)); M[L.lv] = L; localStorage.setItem('jp_lessons', JSON.stringify(M)); } catch (e) {}
   }
   document.addEventListener('visibilitychange', function () { if (document.hidden) rec(); });
   addEventListener('pagehide', rec);
-})(${JSON.stringify({ ...one(l), lv: l.level, nx: next ? one(next) : null }).replace(/</g, "\\u003c")});</script>`;
+})(${JSON.stringify({ ...one(l), lv: l.level, ls: ids, nx: next ? one(next) : null }).replace(/</g, "\\u003c")});</script>`;
 };
 const HOME_TRY_IDS = { N5: "n5-l08-007", N4: "n4-l31-016", N3: "n3-l58-023", N2: "n2-l59-001", N1: "n1-l83-011" };
 // Home page, first screen: "Which level?" with a button per level straight
@@ -4519,47 +4526,26 @@ ${SETTINGS_SCRIPT}`;
       </tbody>
     </table></div>
   </section>`;
-  // The lower half for a reader who has a level (aileen, 2026-12-18: 已经选了级别，但下面依然有全级别的东西):
-  // that level's 系统学习 and 专项练习 — the sidebar's own rows (nav-config.js) with how much is behind
-  // each — then 学习工具. All five levels are in the page; home-dash.js names the one to show
-  // (html[data-hlv]) and CSS shows it in place of the all-level table, the level cards and 使用方法.
-  // New readers and crawlers keep the page as it was.
+  // The lower half for a reader who has a level: 自主学习, four ways in of that level. All five levels are in the page;
+  // home-dash.js names the one to show (html[data-hlv]) and CSS shows it in place of the all-level table, the level
+  // cards and 使用方法. New readers and crawlers keep the page as it was.
   const homeLvHtml = !quizPages("N5").length ? "" : (() => {
-    const tile = (grp, href, zh, en, nzh, nen) => `<a class="hl-c" data-g="${grp}" data-h="${href}" href="${SITE_PATH}${href}"><b>${sbTx(zh, en)}</b>${nzh ? `<small>${sbTx(nzh, nen)}</small>` : ""}</a>`;
+    // four ways in with what the sidebar's rows don't need repeating for (aileen, B11, 2026-12-25; before: a directory of all of them)
+    const LI = { lesson: '<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>',
+      hear: '<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>',
+      read: '<path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/>',
+      mock: '<line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/>' };
+    const tile = (grp, ic, href, zh, en, nzh, nen) => `<a class="hl-c" data-g="${grp}" data-h="${href}" href="${SITE_PATH}${href}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LI[ic]}</svg><span><b>${sbTx(zh, en)}</b><small>${sbTx(nzh, nen)}</small></span></a>`;
     const levels = QUIZ_LEVELS.filter((lv) => quizPages(lv).length).map((lv) => {
-      const l = lv.toLowerCase(), f = (t) => t.replace(/\{l\}/g, l).replace(/\{L\}/g, lv), qs = loadQuizLevel(lv).qs;
-      const mocks = fs.readdirSync(path.join(__dirname, "questions", lv)).filter((d) => /^mock-\d+$/.test(d) && fs.existsSync(path.join(__dirname, "questions", lv, d, "bunpou.json"))).length;
-      const wrFile = path.join(__dirname, "questions", "writing", `${l}.json`), wr = fs.existsSync(wrFile) ? JSON.parse(fs.readFileSync(wrFile, "utf8")).length : 0;
-      const qn = (k) => [`${k} 题`, `${k}`];
-      const note = {
-        "{L}/": [`${levelCounts[lv]} 课`, `${levelCounts[lv]}`],
-        // counted as the practice pages count (by question type, in the built bank): %%QN…%% → homeCounts()
-        "{l}-practice/": qn(`%%QN:${lv}:all%%`),
-        "{l}-vocabulary/": qn(`%%QN:${lv}:moji%%`),
-        "{l}-grammar/": qn(`%%QN:${lv}:bunpou%%`),
-        "{l}-listening/": qn(`%%QN:${lv}:choukai%%`),
-        "{l}-reading/": qn(`%%QN:${lv}:dokkai%%`),
-        "{l}-writing/": wr ? qn(wr) : ["", ""],
-        "{l}-mock-test/": [`${mocks} 套`, `${mocks}`],
-      };
-      const rows = (grp, list) => list.map((x) => tile(grp, f(x.href), x.zh, x.en, ...(note[x.href] || ["", ""]))).join("");
+      const l = lv.toLowerCase(), mocks = fs.readdirSync(path.join(__dirname, "questions", lv)).filter((d) => /^mock-\d+$/.test(d) && fs.existsSync(path.join(__dirname, "questions", lv, d, "bunpou.json"))).length;
       return `
-    <div class="hl" data-lv="${lv}">
-      <h3>${sbTx("系统学习", "Learn")}</h3>
-      <div class="hl-grid">${rows("learn", NAV.learn)}</div>
-      <h3>${sbTx("专项练习", "Practise")}</h3>
-      <div class="hl-grid">${rows("drill", NAV.drill)}</div>
-    </div>`;
+    <div class="hl" data-lv="${lv}">${tile("learn", "lesson", `${lv}/`, "语法课程", "Grammar lessons", `${levelCounts[lv]} 课`, `${levelCounts[lv]} lessons`)}${
+      // counted as the practice pages count (by question type, in the built bank): %%QN…%% → homeCounts()
+      tile("drill", "hear", `${l}-listening/`, "听力训练", "Listening", `%%QN:${lv}:choukai%% 题`, `%%QN:${lv}:choukai%% questions`)}${tile("drill", "read", `${l}-reading/`, "阅读训练", "Reading", `%%QN:${lv}:dokkai%% 题`, `%%QN:${lv}:dokkai%% questions`)}${
+      tile("drill", "mock", `${l}-mock-test/`, "模拟考试", "Mock tests", `${mocks} 套`, `${mocks} test${mocks === 1 ? "" : "s"}`)}</div>`;
     }).join("");
-    const tools = GUIDE_GROUPS.filter((g) => g.side).map((g) => tile("tools", `guides/#${g.id}`, g.zh, g.en));
-    tools.push(tile("tools", "anki/", "Anki 卡组", "Anki decks"));
-    tools.push(tile("tools", "ai-japanese-speaking-prompts/", "口语", "Speaking"));
-    if (EXT_STORE_URL) tools.push(tile("tools", "extension/", "浏览器插件", "Browser extension"));
-    if (NOTES_SRC) tools.push(tile("tools", "discuss/", "讨论区", "Discussion"));
     return `
-  <section class="home-lv" id="home-lv"><h2>${sbTx("自主学习", "Study on your own")} <small></small></h2>${levels}
-    <div class="hl-t"><h3>${sbTx("学习工具", "Guides and tools")}</h3>
-    <div class="hl-grid">${tools.join("")}</div></div>
+  <section class="home-lv" id="home-lv"><h2>${sbTx("自主学习", "Study on your own")}</h2>${levels}
   </section>`;
   })();
   const homeQuestionCount = (Math.floor(QUIZ_LEVELS.reduce((n, lv) => n + loadQuizLevel(lv).qs.length, 0) / 100) * 100).toLocaleString("en-US") + "+";
@@ -4567,10 +4553,11 @@ ${SETTINGS_SCRIPT}`;
   // a teacher marks a notebook (the grammar point in red, a note beside it).
   const homeMainHtml = `${quizPages("N5").length ? HOME_DASH_SLOT : ""}<header class="home-hero${quizPages("N5").length ? " has-pick" : ""}">
     <div class="hero-copy">
-      <h1><span class="lang-zh">jpnotes — JLPT N5 到 N1 语法讲解与题库</span><span class="lang-en">jpnotes — JLPT N5 to N1 grammar and practice</span></h1>
+      <h1><span class="lang-zh">从 N5 到 N1，按自己的节奏学日语</span><span class="lang-en">Learn Japanese from N5 to N1, at your own pace</span></h1>
+      <p class="home-sub"><span class="lang-zh">制定每日学习计划，安排单词、语法、练习与复习，一步步完成 JLPT 备考。</span><span class="lang-en">A daily plan of words, grammar, practice and reviews, step by step to the JLPT.</span></p>
       <p class="home-intro">
-        <span class="lang-zh">免费 · <strong>${homeQuestionCount} 道题</strong>，每题都有解析 · 听力、阅读、模拟考 · <strong>${totalLessons} 课</strong>语法讲解</span>
-        <span class="lang-en">Free · <strong>${homeQuestionCount} questions</strong>, each one explained · listening, reading, mock tests · <strong>${totalLessons} grammar lessons</strong></span>
+        <span class="lang-zh">免费的 JLPT N5～N1 语法讲解与题库 · <strong>${homeQuestionCount} 道题</strong>，每题都有解析 · 听力、阅读、模拟考 · <strong>${totalLessons} 课</strong>语法讲解</span>
+        <span class="lang-en">Free JLPT N5–N1 grammar and practice · <strong>${homeQuestionCount} questions</strong>, each one explained · listening, reading, mock tests · <strong>${totalLessons} grammar lessons</strong></span>
       </p>
       ${quizPages("N5").length ? `${homePickHtml()}<script>${HOME_PICK_JS}</script>` : ""}
     </div>
@@ -5392,7 +5379,7 @@ ${sidebarMarkupHtml}
   ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${NOTES_SRC ? dsLatestHtml(!!lsSplit) : ""}${affLessonCard()}
   ${siteFooterHtml}
 </main>
-${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSeenHtml(lesson, nextLesson && /^lesson\d/.test(nextLesson.id) ? nextLesson : null) : ""}
+${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSeenHtml(lesson, nextLesson && /^lesson\d/.test(nextLesson.id) ? nextLesson : null, course(lesson.level).map((l) => l.id)) : ""}
 <script>
 (function(){
   // Learning-progression events: prev/next lesson + cross-link clicks.
@@ -10269,19 +10256,18 @@ html.has-dash[data-hlv] .home-lv { display: block; margin: 0 0 2rem; }
 html.has-dash[data-hlv] :is(.home-practice, .home-levels, .home-howto) { display: none; }
 html[data-hlv="N5"] .hl[data-lv="N5"], html[data-hlv="N4"] .hl[data-lv="N4"], html[data-hlv="N3"] .hl[data-lv="N3"], html[data-hlv="N2"] .hl[data-lv="N2"], html[data-hlv="N1"] .hl[data-lv="N1"] { display: grid; }
 .home-lv h2 { font-size: 1.05rem; margin: 0 0 .5rem; padding: 0; border: 0; color: var(--text-strong); }
-/* 自主学习: a line a group, not a grid of cards — everything the level has, quieter than today's tasks */
-.hl, .hl-t { grid-template-columns: 6.2rem minmax(0, 1fr); gap: 0; align-items: stretch; }
-.hl-t { display: grid; border-top: 1px solid var(--border); }
-html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: 9.2rem minmax(0, 1fr); }
+/* 自主学习: four light entries, two columns on phones (B11) */
+html[data-hlv] .hl { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 1.2rem; }
 .hd-cont { padding-top: .2rem; }
-.home-lv h3 { margin: 0; padding: .55rem 0; border: 0; font-size: .92rem; font-weight: 600; line-height: 1.6; color: var(--text-muted); }
-.hl-grid { display: flex; flex-wrap: wrap; gap: 0 1.6rem; padding: .3rem 0; }
-.hl h3 ~ h3, .hl h3 ~ h3 + .hl-grid { border-top: 1px solid var(--border); }
-.hl-c { display: inline-flex; align-items: baseline; gap: .35rem; min-height: 2.2rem; line-height: 2.2rem; color: inherit; text-decoration: none; }
+.hl-c { display: flex; align-items: center; gap: .65rem; min-height: 3.4rem; color: inherit; text-decoration: none; }
+.hl-c svg { flex: none; width: 1.25rem; height: 1.25rem; color: var(--ui); }
 .hl-c:is(:hover, :focus-visible) b { color: var(--ui); text-decoration: underline; }
-.hl-c b { font-size: .95rem; font-weight: 400; color: var(--text); }
-.hl-c small { font-size: .8rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
-@media (max-width: 600px) { .hl, .hl-t, html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: minmax(0, 1fr); } .home-lv h3 { padding: .7rem 0 0; font-size: .84rem; } .hl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .5rem; padding: 0 0 .5rem; } .hl h3 ~ h3 + .hl-grid { border-top: 0; } .hl-c { min-height: 44px; align-items: center; line-height: 1.4; } }
+.hl-c b { display: block; font-size: .95rem; font-weight: 600; line-height: 1.4; color: var(--text-strong); }
+.hl-c small { display: block; font-size: .8rem; line-height: 1.4; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) { html[data-hlv] .hl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem .8rem; } .hl-c { min-height: 3.1rem; } }
+.hd-rest.off { display: none; }
+.hd-restb { padding: 0; border: 0; background: none; cursor: pointer; font: inherit; font-size: .9rem; min-height: 2.4rem; }
+.home-sub { margin: 0 0 .5rem; font-size: 1.05rem; line-height: 1.75; color: var(--text); }
 html.has-dash .home-hero { display: none; }
 @media (max-width: 340px) { #home-dash h1 { margin-bottom: .5rem !important; } #home-dash .hd-grid { gap: 1rem; } #home-dash .hd-card { padding: .85rem .9rem; } }
 @media (max-width: 380px) { .hd-j2 { display: none; } html[lang="en"] #home-dash .hd-when { gap: 0 .6rem; } html[lang="en"] #home-dash h1 { font-size: 1.15rem; } html[lang="en"] #home-dash .hd-today [data-plan] { gap: .25rem; font-size: .78rem !important; } #home-dash .hd-lv { margin-left: .1rem; } #home-dash .hd-goal-t h2 { white-space: nowrap; } #home-dash .hd-cd b { margin: 0 .15rem; font-size: 1.9rem; } #home-dash .hd-cd { font-size: .8rem; } #home-dash .hd-goal-t { gap: 0 .6rem; } #home-dash .hd-ex strong { font-size: 1.35rem; } #home-dash .hd-ex { gap: 0 .45rem; font-size: .92rem; } #home-dash .hd-ex span { white-space: nowrap; } #home-dash .hd-when { gap: 0 .8rem; font-size: .8rem; } #home-dash .hd-cast { font-size: .82rem; } #home-dash .hd-today h2 { white-space: nowrap; } #home-dash .hd-today [data-plan] { font-size: .84rem; } #home-dash h1 { font-size: 1.25rem; } }
@@ -10298,7 +10284,7 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-card { padding: 1.1rem 1.25rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); }
 .hd-card h2, .hd-today > h2 { font-size: 1.05rem; margin: 0 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }
 /* 学习进度, 每日一签: under a rule, no frame — the cards are the exam and the day's tasks only (B8) */
-#home-dash2 .hd-card { padding: 1.4rem 0 0; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: none; }
+:is(#home-dash .hd-prog, #home-dash2 .hd-card) { padding: 1.4rem 0 0; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: none; }
 #home-dash2 .hd-grid { gap: 1.8rem; margin-bottom: 2.4rem; }
 /* 每日一签: closed, a line and the button; drawn, the slip — a paper strip with the phrase in Mincho */
 .hd-slip-h { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .7rem; }
@@ -10455,7 +10441,7 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
 @media (max-width: 1100px) { .hd-prog-b { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 600px) { .hd-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* Phones: a task's name over what there is of it, its button at the side; the question about the exam, while unanswered, goes last. Things to tap: 44px. */
-@media (max-width: 768px) { .hd-grid .hd-goal.hd-ask { order: 9; } #home-dash { padding-top: .8rem; } #home-dash h1 { font-size: 1.4rem; margin-bottom: .8rem; } .hd-grid { gap: 1.25rem; } .hd-card { padding: 1rem; } .hd-go a, .hd-go a.hd-first { gap: .6rem; padding: .8rem; } .hd-go a b { font-size: .98rem; } .hd-go a.hd-first i { padding: .45rem .75rem; } }
+@media (max-width: 768px) { #home-dash { padding-top: .8rem; } #home-dash h1 { font-size: 1.4rem; margin-bottom: .8rem; } .hd-grid { gap: 1.25rem; } .hd-card { padding: 1rem; } .hd-go a, .hd-go a.hd-first { gap: .6rem; padding: .8rem; } .hd-go a b { font-size: .98rem; } .hd-go a.hd-first i { padding: .45rem .75rem; } }
 @media (max-width: 600px) {
   .hd-btn, .hd-pick button, .hd-again, button.hd-share { min-height: 44px; }
   .hd-ask .hd-pick:has(> :nth-child(5)):not(:has(> hr)) { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); flex: 1 1 100%; width: 100%; min-width: 0; }

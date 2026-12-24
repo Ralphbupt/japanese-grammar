@@ -1,6 +1,6 @@
 /* Home page, for a reader who has studied here, in place of the introduction — three parts from top to
- * bottom (aileen's layout, 2026-12-18; since her home page request of 2026-12-25: 目标考试, 今日学习, 继续学习, then the level's
- * modules #home-lv, then 学习进度 and 每日一签 in #home-dash2; two cards at the top, the rest without a frame):
+ * bottom (aileen's layout, 2026-12-18; since her home page request of 2026-12-25: 目标考试, 今日学习, 继续学习, 学习进度, then
+ * 自主学习 #home-lv, then 每日一签 in #home-dash2; two cards at the top, the rest without a frame):
  * 目标考试 (exam, countdown, how much of the level's question bank was tried), 今日学习 (the day's tasks as one
  * list in one card: 背单词, 背语法, 今日练习, 错题复习; then small entries: the level's lessons, its news to listen to,
  * what else was left unfinished) and 学习进度 (the last seven days, one wide card). Inline, right before the
@@ -92,12 +92,14 @@
     }
     return h && '<div class="hd-prep">' + h + '</div>';
   }
+  // 调整计划 stands there only while the plan asks for a change: too late for the exam or for the days wished before it, or new
+  // ones paused with some left (B11); the plan itself is always one tap away at 今日学习.
   function castHtml(A) {
     var st = A.state, P = (A.plan || {}).paused || [], on = A.on || [], c = T.kinds(T.state()).c, low = on.filter(function (k) { return (A[k] || {}).short && A[k].need; }), G = T.goal(T.state()), z = '', e = '', z2 = '', e2 = '', dn = function (n) { return n + ' day' + (n === 1 ? '' : 's'); };
     var nz = { w: '单词', g: c ? '语法卡' : '语法点' }, u = { w: '个', g: c ? '张' : '个' }, ne = { w: 'words', g: c ? 'grammar cards' : 'grammar points' };
     var what = P.length && on.length ? nz[on[0]] : '新内容', wh = P.length && on.length ? ' the ' + ne[on[0]] : '';
     if (st === 'none') return '';
-    if (st === 'loading') return T.keys(A.of) === 0 || T.failed() ? '<div class="hd-cast"><p>' + b('暂时无法预计完成时间', 'The finish date can’t be worked out right now') + '</p>' + planBtn(A.of) + '</div>' : '<div class="hd-cast"><p><span class="hd-sk"></span></p>' + planBtn(A.of) + '</div>';
+    if (st === 'loading') return T.keys(A.of) === 0 || T.failed() ? '<div class="hd-cast"><p>' + b('暂时无法预计完成时间', 'The finish date can’t be worked out right now') + '</p>' + '</div>' : '<div class="hd-cast"><p><span class="hd-sk"></span></p></div>';
     if (st === 'done') { z = '新内容已全部学完'; e = 'You have finished the new material'; z2 = '接下来可以集中复习和做模拟题'; e2 = 'From here on: reviews and mock tests'; }
     else if (st === 'paused') { z = '新内容学习已暂停'; e = 'New ones are paused'; z2 = '到期内容仍会安排复习'; e2 = 'what falls due still comes back'; }
     else if (st === 'unsure') { z = '今天暂时无法准确预计完成日期'; e = 'The finish date can’t be worked out exactly today'; }
@@ -110,7 +112,7 @@
         e2 = (low.length > 1 ? A.w.need + ' words and ' + A.g.need + ' ' + ne.g + ' a day' : A[low[0]].need - G[low[0]] + ' more ' + (A[low[0]].need - G[low[0]] === 1 ? ne[low[0]].replace(/s$/, '') : ne[low[0]]) + ' a day') + (A.eff === 1 ? ' gets you there in time' : ' leaves ' + A.eff + ' days to review');
       } else if (st === 'limit') { z2 = '可以先学最需要的内容'; e2 = 'take what you need most first'; }
     }
-    return '<div class="hd-cast" data-st="' + st + '"><p>' + b(z, e) + '</p>' + (z2 ? '<small>' + b(z2, e2) + '</small>' : '') + planBtn(A.of) + '</div>';
+    return '<div class="hd-cast" data-st="' + st + '"><p>' + b(z, e) + '</p>' + (z2 ? '<small>' + b(z2, e2) + '</small>' : '') + (/^(short|late|limit|paused)$/.test(st) ? planBtn(A.of) : '') + '</div>';
   }
   function planBtn(lv) { return '<button type="button" class="hd-adj" data-plan="' + lv + '">' + b('调整计划', 'Adjust<span class="hd-j"> the plan</span>') + '\u00a0→</button>'; }
 
@@ -120,7 +122,7 @@
     for (id in A) { x = A[id] && A[id][A[id].length - 1]; if (x && x.t > lt && /^n[1-5]-/.test(id)) { lt = x.t; lv = 'N' + id.charAt(1); } }
     for (id in M) {
       var c = M[id] && M[id].current, m = /^n([1-5])-/.exec(id);
-      if (c && c.start && m && Object.keys(c.answers || {}).length && Date.now() - c.start < 7 * 864e5) xs.push({ t: c.start, to: 'mock', lv: 'N' + m[1], href: 'n' + m[1] + '-mock-test/', h: b('N' + m[1] + ' 模拟考试', 'N' + m[1] + ' mock test'), p: b('还没做完，答过的都还在', 'Not finished; your answers are kept') });
+      if (c && c.start && m && Object.keys(c.answers || {}).length) xs.push({ t: Math.max(c.start, c.secStart || 0), to: 'mock', lv: 'N' + m[1], href: 'n' + m[1] + '-mock-test/', h: b('N' + m[1] + ' 模拟考试', 'N' + m[1] + ' mock test'), p: b('还没做完，答过的都还在', 'Not finished; your answers are kept') });
     }
     if (L && L.id) {
       var nx = L.done && L.nx, to = nx || L, no = lno(to.id), ti = to.ti || {};
@@ -235,38 +237,54 @@
         var c = { w: o.w, g: o.g, q: o.q };
         return '<li data-olv="' + o.lv + '"><strong>' + (o.lv === T.NONE ? b('未分级收藏', 'No level') : o.lv) + '</strong><span>' + b(whole(T.say(c)), whole(T.say(c, true))) + '</span>' + a(T.href('', '', o.lv), 'other', '', b('去复习', 'Review') + '\u00a0→') + '</li>'; }).join('') + '</ul></div>';
   }
-  // What was left unfinished elsewhere in this level, the latest: named by where it was begun, and taken up there.
-  function otherSet(sets, lv) {
-    var nm = { vocabulary: ['词汇练习', 'vocabulary practice'], grammar: ['语法练习', 'grammar practice'], reading: ['阅读练习', 'reading practice'], listening: ['听力练习', 'listening practice'] }, best = null;
+  // What was left unfinished elsewhere in this level, each named by where it was begun, and taken up there.
+  function otherSets(sets, lv) {
+    var nm = { vocabulary: ['词汇练习', 'vocabulary practice'], grammar: ['语法练习', 'grammar practice'], reading: ['阅读练习', 'reading practice'], listening: ['听力练习', 'listening practice'] }, out = [];
     Object.keys(sets).forEach(function (k) {
       var s = sets[k], p = k.split(':'), m = /^(lesson(\d+))(\.\d+)?$/.exec(p[1]);
-      if (p[0] !== lv || !T.begun(s) || !(m || nm[p[1]]) || (best && (best.u || 0) >= (s.u || 0))) return;
-      best = { u: s.u, to: m ? 'lesson_set' : 'skill_set', ic: 'practice', href: lv.toLowerCase() + (m ? '-practice/#' + (m[3] ? 'ref=' : 'lesson=') + p[1] : '-' + p[1] + '/#start=resume'),
-        h: m ? b('继续第 ' + lno(m[1]) + ' 课课后练习', 'Continue the lesson ' + lno(m[1]) + ' questions') : b('继续' + nm[p[1]][0], 'Continue ' + nm[p[1]][1]), p: b(lv + ' · 已完成 ' + s.i + ' / ' + s.ids.length + ' 题', lv + ' · ' + s.i + ' of ' + s.ids.length + ' done') };
+      if (p[0] !== lv || !T.begun(s) || !(m || nm[p[1]])) return;
+      out.push({ u: s.u || s.t, to: m ? 'lesson_set' : 'skill_set', ic: 'practice', href: lv.toLowerCase() + (m ? '-practice/#' + (m[3] ? 'ref=' : 'lesson=') + p[1] : '-' + p[1] + '/#start=resume'),
+        h: m ? b('继续第 ' + lno(m[1]) + ' 课课后练习', 'Continue the lesson ' + lno(m[1]) + ' questions') : b('继续' + nm[p[1]][0], 'Continue ' + nm[p[1]][1]), p: b(lv + ' · 已完成 ' + s.i + ' / ' + s.ids.length + ' 题', lv + ' · ' + s.i + ' of ' + s.ids.length + ' done') });
     });
-    return best;
+    return out;
   }
-  // 继续学习 (aileen, B5, 2026-12-25): the level's grammar course where the reader left it, from their own record only (one kept
-  // for each level: jp_lessons, written by the lesson pages beside jp_last_lesson), then a practice set or a mock test begun
-  // and not finished. Another level's lesson is never shown for this one. News and the rest are below, under 自主学习.
+  // 继续学习 (aileen, B5 and B11, 2026-12-25): what was really begun in this level and not finished, the latest first — the grammar
+  // course where the reader left it (their own record of this level only: jp_lessons, written by the lesson pages beside
+  // jp_last_lesson), practice sets, mock tests. Two are shown, the rest behind 还有 N 项. The set of 综合练习 is not here:
+  // it is 今日练习 above. Nothing begun = no such part, but for a new reader, who gets the way into the course (按课程学).
   function lessonAt(lv) { var M = ls('jp_lessons') || {}, L = ls('jp_last_lesson'); return M[lv] || (L && L.id && L.lv === lv ? L : null); }
   function pointAt(L) {   // the name of the grammar point the lesson was left at
     var a = ((T.cards() || {})[L.lv] || []).filter(function (a) { return a[1] === L.id + '#' + L.k; })[0], cut = function (x) { return esc(String(x).replace(/\s*[（(].*$/, '')); };
     return !L.k ? '' : a ? b('上次学到「<span lang="ja">' + cut(a[3]) + '</span>」', 'You were at <span lang="ja">' + cut(a[4]) + '</span>') : b('上次学到第 ' + L.k + ' / ' + L.n + ' 个语法点', 'You were at point ' + L.k + ' of ' + L.n);
   }
+  // The lesson to go on with after one read to its end: the next one of the level that wasn't. Having read the last lesson
+  // is not having read them all: the lessons left out are offered where every lesson read has been recorded (L.all; records from
+  // before 2026-12-25 hold one lesson only: then nothing is claimed and nothing offered).
+  function lessonAfter(L) {
+    var A = L.ls || [], ds = L.ds || [], i = A.indexOf(L.id), un = function (x) { return ds.indexOf(x) < 0 && x !== L.id; }, nx = L.nx && un(L.nx.id) ? L.nx.id : A.slice(i + 1).filter(un)[0];
+    if (!nx && L.nx && !A.length) nx = L.nx.id;
+    if (nx) return { id: nx, ti: L.nx && L.nx.id === nx ? L.nx.ti : null };
+    var left = L.all ? A.filter(un) : []; return left[0] ? { id: left[0], left: left.length } : null;
+  }
   function courseRow(lv) {
-    var L = lessonAt(lv), to = L && (L.done ? L.nx : L), ti, name = [lv + ' 语法课程', lv + ' grammar lessons'];
-    if (to) { ti = to.ti || {}; return { to: to === L ? 'lesson' : 'next_lesson', ic: 'lesson', href: to.id + '/' + (to === L && L.k > 1 && L.h ? '#' + encodeURI(L.h) : ''), h: b(name[0] + ' · 第 ' + lno(to.id) + ' 课', lv + ' grammar · Lesson ' + lno(to.id)),
-      p: to === L ? pointAt(L) || '<span lang="ja">' + b(esc(ti.zh), esc(ti.en || ti.zh)) + '</span>' : b('第 ' + lno(L.id) + ' 课已看完，接着看「<span lang="ja">' + esc(ti.zh) + '</span>」', 'Lesson ' + lno(L.id) + ' is done. Next: ' + esc(ti.en || ti.zh)), go: ['继续学习', 'Continue'] }; }
-    return { to: 'lessons', ic: 'lesson', href: lv + '/', h: b(name[0], name[1]), p: L ? b('最后一课也看完了', 'You have reached the end') : b('按顺序一课一课学，每课后面有练习', 'One lesson at a time, each with its own practice'), go: ['查看课程', 'See the lessons'] };
+    var L = lessonAt(lv); if (!L) return null;
+    var to = L.done ? lessonAfter(L) : L, ti = to && to.ti, no = to && lno(to.id); if (!to) return null;
+    return { t: L.t || 0, to: to === L ? 'lesson' : 'next_lesson', ic: 'lesson', href: to.id + '/' + (to === L && L.k > 1 && L.h ? '#' + encodeURI(L.h) : ''), h: b(lv + ' 语法课程 · 第 ' + no + ' 课', lv + ' grammar · Lesson ' + no),
+      p: to === L ? pointAt(L) || (ti ? '<span lang="ja">' + b(esc(ti.zh), esc(ti.en || ti.zh)) + '</span>' : '') : to.left ? b('还有 ' + to.left + ' 课没看完', to.left + ' lesson' + (to.left === 1 ? '' : 's') + ' left to read') : b('第 ' + lno(L.id) + ' 课已看完，接着看' + (ti ? '「<span lang="ja">' + esc(ti.zh) + '</span>」' : '第 ' + no + ' 课'), 'Lesson ' + lno(L.id) + ' is done. Next: ' + (ti ? esc(ti.en || ti.zh) : 'lesson ' + no)), go: ['继续学习', 'Continue'] };
   }
-  function goOnHtml(R, lv) {
-    var os = otherSet(R.sets, lv), mk = R.xs.filter(function (x) { return x.to === 'mock' && x.lv === lv; })[0], xs = [courseRow(lv)];
-    if (os) xs.push({ to: os.to, href: os.href, ic: os.ic, h: os.h, p: os.p, go: ['继续练习', 'Continue'] });
-    if (mk) xs.push({ to: 'mock', href: mk.href, ic: 'mock', h: mk.h, p: mk.p, go: ['继续作答', 'Continue'] });
-    return { tos: xs.map(function (x) { return x.to; }), h: '<section class="hd-cont"><h2>' + (xs.length > 1 || lessonAt(lv) ? b('继续学习', 'Carry on') : b('按课程学', 'Follow the lessons')) + '</h2><div class="hd-nav">' + xs.map(function (x) {
-      return a(x.href, x.to, 'hd-navc', ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i>' + b(x.go[0], x.go[1]) + '\u00a0→</i>'); }).join('') + '</div></section>' };
+  var rest = false;
+  function goOnHtml(R, lv, fresh) {
+    var c = courseRow(lv), xs = (c ? [c] : []).concat(otherSets(R.sets, lv).map(function (o) { return { t: (o.u || 0) * 1000, to: o.to, href: o.href, ic: o.ic, h: o.h, p: o.p, go: ['继续练习', 'Continue'] }; }),
+      R.xs.filter(function (x) { return x.to === 'mock' && x.lv === lv; }).map(function (x) { return { t: x.t, to: 'mock', href: x.href, ic: 'mock', h: x.h, p: x.p, go: ['继续作答', 'Continue'] }; }));
+    xs.sort(function (p, q) { return q.t - p.t; });
+    var begun = xs.length, more = begun - 2;
+    if (!begun && fresh) xs = [{ to: 'lessons', ic: 'lesson', href: lv + '/', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: b('按顺序一课一课学，每课后面有练习', 'One lesson at a time, each with its own practice'), go: ['查看课程', 'See the lessons'] }];
+    if (!xs.length) return { tos: [], h: '' };
+    return { tos: xs.map(function (x) { return x.to; }), h: '<section class="hd-cont"><h2>' + (begun ? b('继续学习', 'Carry on') : b('按课程学', 'Follow the lessons')) + '</h2><div class="hd-nav" id="hd-cont-l">' + xs.map(function (x, i) {
+      return a(x.href, x.to, 'hd-navc' + (i > 1 ? ' hd-rest' + (rest ? '' : ' off') : ''), ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i>' + b(x.go[0], x.go[1]) + '\u00a0→</i>'); }).join('') + '</div>' +
+      (more > 0 ? '<button type="button" class="hd-more hd-restb" data-rest aria-expanded="' + rest + '" aria-controls="hd-cont-l">' + restTx(more) + '</button>' : '') + '</section>' };
   }
+  function restTx(n) { return rest ? b('收起', 'Show fewer') : b('还有 ' + n + ' 项没做完', n + ' more not finished'); }
   function todayHtml(S, R) {
     var lv = R.lv, xs = TASKS.map(function (f) { return f(S, R); }).filter(Boolean), on = null;
     // The one solid button: begun and not finished, the latest (the same moment = a due question met in the practice, so
@@ -356,7 +374,7 @@
   function startHtml(S, lv, TD, CO) {
     return '<h1 tabindex="-1">' + b('今天学点什么？', 'What’s on for today?') + '</h1><p class="hd-first">' + b('从 ' + lv + ' 开始。先做哪一项都可以，每天学多少在「学习计划」里改。', 'Starting with ' + lv + '. Begin with any of these; the study plan sets how much a day.') +
       ' <button type="button" data-restart>' + b('重新选级别', 'Pick another level') + '</button></p>' + (lv === 'N5' ? '<p class="hd-first">' + b('还不认识假名？', 'Can’t read kana yet? ') + a('lesson00/', 'kana', '', b('先看五十音图', 'Start with the kana chart') + ' →') + '</p>' : '') +
-      '<div class="hd-grid">' + TD.h + CO.h + goalHtml(S) + '</div>';
+      '<div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + '</div>';
   }
   function render() {
     var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : foc && el.contains(foc) && foc.hasAttribute('data-oth') ? '[data-oth]' : foc && el.contains(foc) && foc.hasAttribute('data-plan') ? '[data-plan="' + foc.getAttribute('data-plan') + '"]' : '';
@@ -367,18 +385,18 @@
     var R = rows(S, L);
     // The lower half of the page shows this level only (build.js homeLvHtml, CSS by html[data-hlv]).
     if (has) document.documentElement.setAttribute('data-hlv', R.lv);
-    var TD = has ? todayHtml(S, R) : null, CO = has ? goOnHtml(R, R.lv) : null;
+    var TD = has ? todayHtml(S, R) : null, CO = has ? goOnHtml(R, R.lv, start) : null;
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
     else if (start) el.innerHTML = startHtml(S, R.lv, TD, CO);
-    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + '</div>';
-    low = done ? '<div class="hd-grid">' + weekHtml(S, R.lv) + slipHtml() + '</div>' : ''; lower();
+    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + weekHtml(S, R.lv) + '</div>';
+    low = done ? '<div class="hd-grid">' + slipHtml() + '</div>' : ''; lower();
     el.hidden = false;
     links();
     if (was && (was = el.querySelector(was))) was.focus({ preventScroll: true });
     if (has && !(T.ready() && T.cards()) && !busy && !T.failed()) load();   // the first due thing came later: from the account, from another tab
-    if (!sent && T.ready() && (!has || T.cards())) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: done ? 1 : 0, start: start ? 1 : 0, rows: (TD ? TD.tos.concat(CO.tos) : R.xs.map(function (x) { return x.to; })).join(','), tm: / data-tm>/.test(low) ? 1 : 0, slip: !done ? '' : slipToday() ? 1 : 0 }); }
+    if (!sent && T.ready() && (!has || T.cards())) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: done ? 1 : 0, start: start ? 1 : 0, rows: (TD ? TD.tos.concat(CO.tos) : R.xs.map(function (x) { return x.to; })).join(','), tm: done && el.querySelector('.hd-prog[data-tm]') ? 1 : 0, slip: !done ? '' : slipToday() ? 1 : 0 }); }
   }
-  // 学习进度 and 每日一签 come after the level's modules (#home-lv), in a place of their own that build.js writes there and
+  // 每日一签 comes after 自主学习 (#home-lv), in a place of its own that build.js writes there and
   // fills with window.jpDashLow() as the page is read; this script stands before both.
   function lower() { el2 = el2 || document.getElementById('home-dash2'); if (el2) { el2.innerHTML = low; el2.hidden = !low; } }
   window.jpDashLow = function () { lower(); links(); };
@@ -402,6 +420,12 @@
     var x = e.target.closest('[data-oth]'); if (!x) return;
     more = !more; x.setAttribute('aria-expanded', more); el.querySelector('#hd-oth-l').hidden = !more;
     if (window.gaEvent) window.gaEvent('home_today', { op: more ? 'others_open' : 'others_close' });
+  });
+  el.addEventListener('click', function (e) {
+    var x = e.target.closest('[data-rest]'), l; if (!x) return;
+    rest = !rest; l = el.querySelectorAll('.hd-rest'); [].forEach.call(l, function (r) { r.classList.toggle('off', !rest); });
+    x.setAttribute('aria-expanded', rest); x.innerHTML = restTx(l.length);
+    if (window.gaEvent) window.gaEvent('home_today', { op: rest ? 'rest_open' : 'rest_close' });
   });
   on(function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
   on(function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });
