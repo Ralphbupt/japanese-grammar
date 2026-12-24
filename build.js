@@ -7587,6 +7587,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
         for (let c = 0; c * WL_CH < n; c++) fs.writeFileSync(path.join(wxDir, `${lv}-${c}.${lang.code}.json`), JSON.stringify(wx.slice(c * WL_CH, (c + 1) * WL_CH).map((d) => (d.au[0] || d.au[1] ? [d.ja, d.ex, en ? d.en : d.zh, d.au[0] || "", d.au[1] || ""] : [d.ja, d.ex, en ? d.en : d.zh]))), "utf-8");
         const dict = {}; for (const x of WL) if (!dict[x.w]) dict[x.w] = auOf(x)[0] ? [x.r, mean(x), auOf(x)[0]] : [x.r, mean(x)];
         fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${lv}-wl.${lang.code}.json`), JSON.stringify(dict), "utf-8");
+        fs.writeFileSync(path.join(__dirname, "dist", "quiz", `${lv}-wk.json`), JSON.stringify(Object.keys(dict)), "utf-8");   // the words alone: T.keys() (site/today.js)
         const li = (x, i) => `<li data-i="${i}"${x.n ? ` data-n="${x.n}"` : ""}${x.alt.length ? ` data-a="${wEsc(x.alt.join(" "))}"` : ""}><b lang="ja">${wEsc(x.w)}</b><i lang="ja">${x.r === x.w ? "" : wEsc(x.r)}</i><span>${wEsc(mean(x))}</span>${x.n ? `<em>×${x.n}</em>` : ""}</li>`;
         const tierName = [
           [t2("真题考过的词", "Asked on real tests"), t2("按考过的次数排，最常考的在前", "most asked first")],
@@ -10319,20 +10320,35 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 /* 目标考试: name and date left, the countdown right, the bank's progress and the two actions on one line below */
 .hd-goal { border-color: transparent; background: var(--panel-bg); }
 .hd-goal:has(> .hd-pick) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 2rem; }
-.hd-goal-t { display: flex; align-items: center; justify-content: space-between; gap: .6rem 2rem; }
+.hd-goal-t { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 2rem; }
 .hd-card.hd-goal h2 { margin: 0; font-size: .85rem; font-weight: 600; color: var(--text-muted); }
-.hd-goal .hd-ex { margin: .1rem 0; font-size: 1.35rem; font-weight: 700; line-height: 1.4; color: var(--text-strong); }
-.hd-goal small { font-size: .88rem; color: var(--text-muted); }
-.hd-cd { flex: none; margin: 0; font-size: .92rem; color: var(--text-muted); white-space: nowrap; }
-.hd-cd b { margin: 0 .25rem; font-size: 2.3rem; line-height: 1; font-weight: 700; color: var(--text-strong); font-variant-numeric: tabular-nums; }
-.hd-done { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; margin-top: .8rem; padding-top: .7rem; border-top: 1px solid var(--border); font-size: .88rem; color: var(--text-muted); }
-.hd-done b { color: var(--text-strong); }
+.hd-goal .hd-ex { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .7rem; margin: .1rem 0 0; font-size: 1.1rem; line-height: 1.4; color: var(--text-strong); }
+.hd-ex strong { font-size: 1.7rem; font-weight: 700; line-height: 1.3; }
+.hd-ex span { font-weight: 600; }
+.hd-when { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.1rem; margin: 0; font-size: .88rem; color: var(--text-muted); }
+.hd-when a, .hd-when button, .hd-adj { display: inline-flex; align-items: center; min-height: 2rem; padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: none; white-space: nowrap; cursor: pointer; }
+.hd-when a:hover, .hd-when button:hover, .hd-adj:hover { text-decoration: underline; }
+.hd-cd { grid-column: 2; grid-row: 1 / span 2; margin: 0; font-size: .95rem; color: var(--text-muted); white-space: nowrap; }
+.hd-cd b { margin: 0 .25rem; font-size: 2.9rem; line-height: 1; font-weight: 700; letter-spacing: -.01em; color: var(--text-strong); font-variant-numeric: tabular-nums; }
+/* the exam's level: words and grammar begun (light) and, of them, known (full) */
+.hd-prep { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .4rem 2.4rem; margin-top: .9rem; }
+.hd-prep > div { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: .35rem .9rem; }
+.hd-prep h3 { margin: 0; padding: 0; border: 0; font-size: .9rem; font-weight: 600; line-height: 1.6; color: var(--text); white-space: nowrap; }
+.hd-prep p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .35rem; margin: 0; font-size: .9rem; line-height: 1.6; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.hd-prep p b { font-size: 1.05rem; color: var(--text-strong); }
+.hd-prep p small { margin-left: auto; font-size: .82rem; }
+.hd-prep .hd-bar { grid-column: 1 / -1; }
 .hd-bar { display: block; height: 6px; border-radius: 3px; background: var(--border); overflow: hidden; }
-.hd-done .hd-bar { flex: 1 1 8rem; }
 .hd-bar i { display: block; height: 100%; min-width: 3px; background: var(--ui); }
-.hd-done-a { display: flex; gap: 1.1rem; }
-.hd-done a, .hd-done button { padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: none; cursor: pointer; }
-.hd-done a:hover, .hd-done button:hover { text-decoration: underline; }
+.hd-prep .hd-bar i { background: color-mix(in srgb, var(--ui) 45%, transparent); }
+.hd-prep .hd-bar u { display: block; height: 100%; background: var(--ui); }
+.hd-cast { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; margin-top: .8rem; padding-top: .5rem; border-top: 1px solid var(--border); font-size: .92rem; }
+.hd-cast p { flex: 1 1 16rem; margin: 0; line-height: 1.6; color: var(--text-strong); }
+.hd-cast p b { font-variant-numeric: tabular-nums; }
+.hd-cast small { margin-left: .5rem; font-size: .86rem; color: var(--text-muted); }
+.hd-adj { min-height: 2.4rem; }
+.hd-bank { display: grid; grid-template-columns: auto minmax(5rem, 1fr); align-items: center; gap: .3rem 1.2rem; margin-top: .9rem; padding-top: .7rem; border-top: 1px solid var(--border); font-size: .86rem; color: var(--text-muted); }
+.hd-bank b { color: var(--text-strong); }
 .hd-pick { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .hd-pick button { padding: .42rem .85rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); color: var(--text); font: inherit; font-size: .92rem; cursor: pointer; }
 .hd-pick button:hover { border-color: var(--ui); }
@@ -10456,22 +10472,30 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
   .hd-task .hd-okay { grid-column: 2; grid-row: 1; justify-self: end; }
   .hd-task .hd-again { grid-column: 2; grid-row: 2; justify-self: end; }
   @media (max-width: 350px) { .hd-task h3 { gap: .45rem; font-size: .92rem; } .hd-act .hd-btn { padding: 0 .65rem; } }
-  .hd-goal-t { gap: .6rem 1rem; }
+  .hd-goal-t { gap: 0 1rem; }
+  .hd-cd { grid-row: 1; }
+  .hd-when { grid-column: 1 / -1; }
   .hd-goal-t > div { min-width: 0; }
   .hd-goal .hd-ex { font-size: 1rem; }
+  .hd-ex strong { font-size: 1.45rem; }
   .hd-j { display: none; }
-  .hd-goal small { font-size: .82rem; }
-  .hd-cd { font-size: .75rem; }
-  .hd-done { gap: 0 .8rem; margin-top: .6rem; padding-top: .2rem; font-size: .84rem; }
-  .hd-done > span:first-child { white-space: nowrap; }
-  .hd-done-a { margin-left: auto; gap: .9rem; }
-  .hd-done .hd-bar { order: 3; flex: 0 0 100%; margin-bottom: .4rem; }
+  .hd-when { gap: 0 .9rem; font-size: .84rem; }
+  .hd-when a, .hd-when button, .hd-adj { min-height: 44px; }
+  .hd-cd { font-size: .8rem; }
+  .hd-prep { grid-template-columns: minmax(0, 1fr); gap: .55rem; margin-top: .2rem; }
+  .hd-prep > div { gap: .15rem .6rem; }
+  .hd-prep h3, .hd-prep p { font-size: .86rem; }
+  html[lang="en"] .hd-prep :is(h3, p) { font-size: .8rem; }
+  .hd-cast { gap: 0 .6rem; margin-top: .7rem; font-size: .86rem; }
+  .hd-cast p { padding-top: .2rem; }
+  html:not([lang="en"]) .hd-cast p { flex-basis: 0; }
+  .hd-cast small { display: block; margin: 0; font-size: .84rem; }
   .hd-nav { grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .75rem; }
   .hd-navc { gap: .6rem; padding: .7rem .8rem; }
   .hd-navc small { white-space: normal; }
   .hd-navc > i { display: none; }
-  .hd-cd b { margin: 0 .1rem; font-size: 1.4rem; }
-  .hd-done-a a, .hd-done-a button, .hd-more { display: inline-flex; align-items: center; min-height: 44px; }
+  .hd-cd b { margin: 0 .1rem; font-size: 2.1rem; }
+  .hd-more { display: inline-flex; align-items: center; min-height: 44px; }
   .hd-prog-h { align-items: center; margin-bottom: .3rem; }
 }
 .home-hero {

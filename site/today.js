@@ -92,6 +92,19 @@ window.jpToday = (function () {
   // (quiz/n2-wl.zh.json). A word saved, begun or marked as known anywhere is not new; a grammar point added to 语法本 and not
   // begun still is. Fill-in cards count when they are on. null = not known.
   function newWords(S, ids) { if (!ids) return null; var n = 0; for (var w in ids) if (!(S.words[w] && S.words[w].t > 0)) n++; return n; }
+  // The words of a level's list, { word: 1 }: what newWords() counts against. null = being fetched (then() when it is here or
+  // has failed), 0 = couldn't be. /quiz/n2-wk.json, a list of words (build.js), a tenth of the word page's own file.
+  var KEYS = {}, KW = {};
+  function keys(lv, then) {
+    if (KEYS[lv]) return KEYS[lv];
+    if (!then) return KEYS[lv] === 0 ? 0 : null;
+    if (KW[lv]) { if (KW[lv].indexOf(then) < 0) KW[lv].push(then); return null; }
+    if (KEYS[lv] === 0) return 0;
+    KW[lv] = [then];
+    var end = function (v) { var f = KW[lv]; KEYS[lv] = v; KW[lv] = null; f.forEach(function (g) { g(); }); };
+    fetch('/quiz/' + lv.toLowerCase() + '-wk.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { var o = {}; d.forEach(function (w) { o[w] = 1; }); return o; }).then(end, function () { end(0); });
+    return null;
+  }
   function newCards(S, lv) {
     if (!CARDS) return null;
     var K = kinds(S), n = 0, has = {}; due(S, lv).g.forEach(function (c) { if (c[2]) { has[c[0]] = 1; n++; } });
@@ -606,7 +619,7 @@ window.jpToday = (function () {
     (function day() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 1); setTimeout(function () { f('day'); day(); }, m - n); })();
   }
   return { LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
-    openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook, exDate: exDate, daysTo: daysTo, exam: exam, least: least, aim: aim,
+    openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, keys: keys, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook, exDate: exDate, daysTo: daysTo, exam: exam, least: least, aim: aim,
     mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !!((bad.g && !CARDS) || (bad.q && !BANK)); },
     wordDue: function (x) { return wordDue(x, Date.now()); }, index: function () { return INDEX; }, cards: function () { return CARDS; }, has: function () { return !!BANK; },
