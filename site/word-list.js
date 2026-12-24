@@ -94,10 +94,7 @@
   function pace() { return T.goal(ld()).w; }
   function planLeft() { var g = T.goal(ld()); return g.wp ? 0 : Math.max(0, g.w - dayN()); }
   function goalDays() {      // days to the reader's exam (prefs.goal { lv, ex: '2027-07' }), when it is this level's
-    var g = ld().prefs.goal, m = g && String(g.lv).toLowerCase() === lv && /^(20\d\d)-(07|12)$/.exec(g.ex || '');
-    if (!m) return 0;
-    var d = new Date(+m[1], +m[2] - 1, 1); d.setDate(1 + (7 - d.getDay()) % 7);
-    return Math.ceil((d - Date.now()) / DAY);
+    var x = T.exam(ld()); return x.st === 'ahead' && x.lv === LV ? x.days : 0;
   }
   function dateIn(days) { var d = new Date(); d.setDate(d.getDate() + days); return EN ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : d.getFullYear() + ' 年 ' + (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日'; }
   function ruby(w, r) { return r && r !== w ? '<ruby>' + esc(w) + '<rp>(</rp><rt>' + esc(r) + '</rt><rp>)</rp></ruby>' : esc(w); }
@@ -137,9 +134,9 @@
         '<p><button type="button" class="wl-btn" data-act="more">' + t('再学 ' + Math.min(wn, c[0]) + ' 个新词', 'Learn ' + Math.min(wn, c[0]) + ' more') + '</button></p>';
     } else h += '<p class="wl-td">' + t(c[1] ? '这一级的词都学过了，今天没有到期的。' : '这一级的词都掌握了。', c[1] ? 'Every word of this level is started; nothing is due today.' : 'You know every word of this level.') + '</p>';
     if (c[0]) {
-      var f = T.forecast(c[0], wn, dayN(), off, !T.away('words')), need = gd > 1 ? Math.ceil(c[0] / (gd - 1)) : 0;
+      var f = T.forecast(c[0], wn, dayN(), off, !T.away('words')), need = gd > 1 ? T.least(c[0], dayN(), gd - 1, 100) : 0;
       h += '<p class="wl-pace"><span>' + t('每天新词', 'New words a day') + '</span><button type="button" id="wl-wn" data-act="plan" aria-label="' + t('每天新词：', 'New words a day: ') + (off ? t('仅复习', 'review only') : wn) + t('，修改学习计划', '. Change the study plan') + '">' + (off ? t('仅复习', 'Review only') : wn + t(' 个', '')) + '<i aria-hidden="true">›</i></button>' +
-        '<span>' + (off ? t('已暂停新学', 'new words are paused') : f.st === 'about' ? t('约需 ' + f.days + ' 个学习日', 'about ' + f.days + ' study days') : t('照这样 ' + dateIn(f.off) + ' 学完', 'Done by ' + dateIn(f.off)) + (gd > 1 ? (f.off < gd ? t('，赶得上考试', ', in time for your exam') : t('；考前学完要每天 ' + need + ' 个', '; to finish before your exam: ' + need + ' a day')) : '')) + '</span></p>';
+        '<span>' + (off ? t('已暂停新学', 'new words are paused') : f.st === 'about' ? t('约需 ' + f.days + ' 个学习日', 'about ' + f.days + ' study days') : t('照这样 ' + dateIn(f.off) + ' 学完', 'Done by ' + dateIn(f.off)) + (gd > 1 ? (f.off < gd ? t('，赶得上考试', ', in time for your exam') : need ? t('；考前学完要每天 ' + need + ' 个', '; to finish before your exam: ' + need + ' a day') : '') : '')) + '</span></p>';
     }
     top.innerHTML = h + '</div>';
     return { n: all, l: c[1], k: c[2] };

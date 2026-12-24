@@ -46,8 +46,7 @@
   function ico(k, cls) { return '<svg class="' + (cls || 'hd-ic') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[k] + '</svg>'; }
 
   // ─── The exam aimed at: the first Sunday of July or December ───
-  function exDate(k) { var d = new Date(+k.slice(0, 4), +k.slice(5) - 1, 1); d.setDate(1 + (7 - d.getDay()) % 7); return d; }
-  function daysTo(k) { var t = new Date(); t.setHours(0, 0, 0, 0); return Math.round((exDate(k) - t) / 864e5); }
+  var exDate = T.exDate, daysTo = T.daysTo;   // site/today.js: the study plan counts to the same day
   function nextEx() { var y = new Date().getFullYear(); return [y + '-07', y + '-12', y + 1 + '-07', y + 1 + '-12'].filter(function (k) { return daysTo(k) >= 0; }).slice(0, 2); }
   function exName(k) { var m = +k.slice(5), y = k.slice(0, 4); return b(y + ' 年 ' + m + ' 月', (m === 7 ? 'July ' : 'December ') + y); }
   function goal(S) { var g = (S.prefs || {}).goal; return g && LV.indexOf(g.lv) >= 0 && /^20\d\d-(07|12)$/.test(g.ex || '') && daysTo(g.ex) >= 0 ? g : null; }
@@ -66,7 +65,7 @@
     }
     var n = daysTo(g.ex), d = exDate(g.ex), m = d.getMonth() + 1, c = T.count(g.lv);
     return h + '<div class="hd-goal-t"><div><h2>' + b('目标考试', 'Your exam') + '</h2><p class="hd-ex"><span class="hd-j">JLPT </span>' + g.lv + ' · ' + exName(g.ex) + '</p><small>' +
-      b('预定 ' + m + ' 月 ' + d.getDate() + ' 日（周日）', 'Expected Sunday, ' + (m === 7 ? 'July ' : 'December ') + d.getDate()) + '</small></div>' +
+      b((T.exam(S).sure ? '' : '预定 ') + m + ' 月 ' + d.getDate() + ' 日（周日）', (T.exam(S).sure ? '' : 'Expected ') + 'Sunday, ' + (m === 7 ? 'July ' : 'December ') + d.getDate()) + '</small></div>' +
       '<p class="hd-cd">' + (n ? b('还有 <b>' + n + '</b> 天', '<b>' + n + '</b> day' + (n === 1 ? '' : 's') + ' to go') : b('就是今天，加油！', 'It is today. Good luck!')) + '</p></div>' +
       // The share of the bank tried, not how ready the reader is: named as that.
       '<div class="hd-done"><span>' + b(g.lv + ' 题库完成进度', g.lv + ' question bank') + (c ? ' <b>' + c[0] + '</b> / ' + c[1] : '') + '</span><span class="hd-bar">' + (c && c[0] ? '<i style="width:' + c[0] * 100 / c[1] + '%"></i>' : '') + '</span>' +
@@ -321,7 +320,7 @@
   });
   // 学习计划: the dialog of site/plan.js, for the level the tasks are of.
   el.addEventListener('click', function (e) {
-    if (e.target.closest('[data-plan]')) T.openPlan({ lv: el.querySelector('.hd-lv').textContent, en: document.body.classList.contains('lang-en'), index: el.getAttribute('data-index'), from: 'home', focus: '#home-dash [data-plan]', done: render });
+    if (e.target.closest('[data-plan]')) T.openPlan({ lv: el.querySelector('.hd-lv').textContent, en: document.body.classList.contains('lang-en'), index: el.getAttribute('data-index'), from: 'home', exam: askExam, focus: '#home-dash [data-plan]', done: render });
   });
   el.addEventListener('click', function (e) {
     var x = e.target.closest('[data-oth]'); if (!x) return;
@@ -345,6 +344,9 @@
     var at = x.hasAttribute('data-gedit') || x.hasAttribute('data-glv') ? '[data-glv][aria-pressed="true"]' : x.hasAttribute('data-gex') ? '[data-gex][aria-pressed="true"]' : '.hd-goal button';
     render(); at = el.querySelector(at); if (at) at.focus();
   });
+  // The study plan's 设置考试目标 (from another page: /#goal): the card opened for a choice, in sight.
+  function askExam() { picking = true; render(); var c = el.querySelector('.hd-goal'), f = c && c.querySelector('button'); if (!c || el.hidden) return; c.scrollIntoView({ block: 'center' }); if (f) f.focus({ preventScroll: true }); }
+  if (location.hash === '#goal') { history.replaceState(history.state, '', location.pathname + location.search); setTimeout(askExam, 0); }
   addEventListener('jp-lv', render);   // the sidebar's level changed
   // The level's modules below the panel (#home-lv): links go to the reader's language like the panel's
   // own (set as the pointer or the keyboard reaches them: the section comes after this script), and

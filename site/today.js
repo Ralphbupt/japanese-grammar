@@ -65,7 +65,7 @@ window.jpToday = (function () {
   // from before. prefs.pl = 1 marks the first kind: put on a copy without any record as it is read, so it is saved with the
   // first one; sync.js merge() drops it when the other copy has a record without it. Anything dated before PLAN_DAY
   // (study time, days, lesson ticks) = a reader from before, whatever the mark says.
-  var DEF = { w: 20, g: 3, wp: false, gp: false }, PLAN_DAY = '2026-12-25';
+  var DEF = { w: 20, g: 3, wp: false, gp: false, ld: 30 }, PLAN_DAY = '2026-12-25';
   function began(s) { return ['answers', 'review', 'cards', 'words', 'mock'].some(function (k) { for (var x in s[k] || {}) return true; return false; }); }
   function before(s) {
     var k, d, t = lsJ('jp_time'), xs = [s.days || {}, t.d || {}], c = lsJ(CK), t0 = +new Date(PLAN_DAY + 'T00:00:00');
@@ -76,14 +76,14 @@ window.jpToday = (function () {
   }
   function tag(s) { s.prefs = s.prefs || {}; if (!s.prefs.pl && !began(s) && !before(s)) s.prefs.pl = 1; return s; }
   function whole(v, max) { return +v === Math.floor(+v) && +v >= 1 && +v <= max; }
-  // → { w, g: new ones a day, wp, gp: paused }
+  // → { w, g: new ones a day, wp, gp: paused, ld: how many days before the exam the new ones should be through (prefs.ld) }
   function goal(S) {
     var p = (S || state()).prefs || {}, neu = p.pl && !before(S || {});
-    return { w: whole(p.wn, 100) ? +p.wn : neu ? DEF.w : 10, g: whole(p.newCards, 30) ? +p.newCards : neu ? DEF.g : 10, wp: !!p.wp, gp: !!p.gp };
+    return { w: whole(p.wn, 100) ? +p.wn : neu ? DEF.w : 10, g: whole(p.newCards, 30) ? +p.newCards : neu ? DEF.g : 10, wp: !!p.wp, gp: !!p.gp, ld: LEADS.indexOf(+p.ld) >= 0 ? +p.ld : DEF.ld };
   }
   function setGoal(g) {   // false = the browser didn't take it
     var S = state(), p = S.prefs;
-    p.wn = g.w; p.newCards = g.g; p.wp = g.wp ? 1 : 0; p.gp = g.gp ? 1 : 0; S.at = Date.now();
+    p.wn = g.w; p.newCards = g.g; p.wp = g.wp ? 1 : 0; p.gp = g.gp ? 1 : 0; if (g.ld) p.ld = g.ld; S.at = Date.now();
     try { localStorage.setItem(K, JSON.stringify(S)); } catch (e) { return false; }
     if (window.jpSync) window.jpSync.changed();
     return true;
@@ -122,6 +122,52 @@ window.jpToday = (function () {
     A.paused = is(['paused']); A.on = is(['today', 'date', 'done']);
     A.st = is(['unknown', 'about']).length ? 'unknown' : run.length ? 'date' : A.paused.length ? 'paused' : is(['done']).length ? 'done' : 'empty';
     if (A.st === 'date') { var z = run.sort(function (a, b) { return A[b].off - A[a].off; })[0]; A.off = A[z].off; A.at = A[z].at; if (!A.off) A.st = 'today'; }
+    return A;
+  }
+  // ─── The exam aimed at (prefs.goal = { lv, ex: '2027-07' }; set on the home page) and the plan (Phase 5.3.3-B2, 2026-12-25) ───
+  // Only the month is kept; the day is the first Sunday of July / December, as every JLPT so far. It counts as expected until
+  // the organiser has published it: then put the month into EX_SURE ('2027-07': 1) and the pages stop saying so.
+  var EX_SURE = {}, LEADS = [1, 7, 14, 30, 45, 60], MAX = { w: 100, g: 30 };
+  function exDate(k) { var d = new Date(+k.slice(0, 4), +k.slice(5) - 1, 1); d.setDate(1 + (7 - d.getDay()) % 7); return d; }
+  function dayDiff(a, b) { return Math.round((Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) - Date.UTC(a.getFullYear(), a.getMonth(), a.getDate())) / 864e5); }   // calendar days, a clock change or not
+  function daysTo(k, day) { return dayDiff(day || new Date(), exDate(k)); }
+  // → { lv, ex, st: none | bad (no month to count to) | over | today | ahead, at: Date, sure: the day is official, days }
+  function exam(S, day) {
+    var g = ((S || state()).prefs || {}).goal; if (!g || !/^N[1-5]$/.test(g.lv || '')) return { st: 'none' };
+    if (!/^20\d\d-(07|12)$/.test(g.ex || '')) return { st: 'bad', lv: g.lv };
+    var n = daysTo(g.ex, day); return { st: n < 0 ? 'over' : n ? 'ahead' : 'today', lv: g.lv, ex: g.ex, at: exDate(g.ex), sure: !!EX_SURE[g.ex], days: n };
+  }
+  // The leads that leave a day to learn in, and the one used: the reader's own, else the longest one shorter than it.
+  function leads(days) { return days === 1 ? [1] : LEADS.filter(function (x) { return x < days; }); }
+  // The fewest a day with which R new ones are through within K days from today, C of today's done; null = more than max.
+  function least(R, C, K, max) { for (var D = 1; D <= max; D++) if (forecast(R, D, C).off <= K || R <= 0) return D; return null; }
+  // A plan G against the exam. lv = the level asked about (left out: the exam's own); M, day as in outlook().
+  // → { ...exam(), of: lv, plan: outlook(), and, while the exam is ahead and of this level: lead: wished, eff: used, leads,
+  //   by: Date the new ones should be through, left: days from today to it, w / g: { need: fewest a day (null = over the limit),
+  //   short: G's amount is too small, most: study days at the limit } — only for what is being learned; rough = need is an estimate
+  //   (today's count is not known here) —, end: Date, gap: days from the end to the exam (< 0 after it), meets: by the wished day,
+  //   before: before the exam, state: none (no advice) | loading | done | paused | unsure | ok | short (in time, not as early as
+  //   wished) | late | limit }
+  function aim(lv, G, M, day) {
+    var S = state(), A = exam(S, day), k, p; lv = lv || A.lv; A.of = lv; G = G || goal(S); A.state = 'none';
+    if (!lv) return A;
+    p = A.plan = outlook(lv, G, M, day);
+    if (A.st !== 'ahead' || A.lv !== lv) return A;
+    A.lead = G.ld || DEF.ld; A.leads = leads(A.days); A.eff = A.leads.filter(function (x) { return x <= A.lead; }).pop() || A.leads[0];
+    A.left = A.days - A.eff; A.by = new Date(A.at.getFullYear(), A.at.getMonth(), A.at.getDate() - A.eff);
+    var open = ['w', 'g'].filter(function (k) { return ['today', 'date', 'about'].indexOf(p[k].st) >= 0; }), rough = false;
+    if (p.w.st === 'unknown' || p.g.st === 'unknown') { A.state = 'loading'; return A; }
+    open.forEach(function (k) {
+      var R = p[k].R, about = p[k].st === 'about', C = k === 'w' ? wordsToday(lv) : newToday(S, lv), n = about ? (A.left ? Math.ceil(R / A.left) : null) : least(R, C, A.left, MAX[k]);
+      if (n > MAX[k]) n = null; if (about) rough = true;
+      A[k] = { need: n, short: n == null || (!about && p[k].off > A.left), most: forecast(R, MAX[k], C).days, rough: about };
+    });
+    A.on = open;
+    if (!open.length) { A.state = p.paused.length ? 'paused' : p.st === 'done' ? 'done' : 'none'; return A; }
+    if (rough) { A.state = 'unsure'; return A; }
+    var off = Math.max.apply(null, open.map(function (k) { return p[k].off; }));
+    A.end = open.map(function (k) { return p[k]; }).filter(function (f) { return f.off === off; })[0].at; A.gap = A.days - off; A.meets = off <= A.left; A.before = A.gap > 0;
+    A.state = A.meets ? 'ok' : open.some(function (k) { return A[k].need == null; }) ? 'limit' : A.before ? 'short' : 'late';
     return A;
   }
   // The dialog, fetched on the first use; its address carries a hash (build.js fills it in).
@@ -560,7 +606,7 @@ window.jpToday = (function () {
     (function day() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 1); setTimeout(function () { f('day'); day(); }, m - n); })();
   }
   return { LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
-    openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook,
+    openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook, exDate: exDate, daysTo: daysTo, exam: exam, least: least, aim: aim,
     mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !!((bad.g && !CARDS) || (bad.q && !BANK)); },
     wordDue: function (x) { return wordDue(x, Date.now()); }, index: function () { return INDEX; }, cards: function () { return CARDS; }, has: function () { return !!BANK; },
