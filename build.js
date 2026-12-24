@@ -1649,9 +1649,11 @@ function gitLastMod(filePath) {
 // bare date so indexnow.mjs can tell a second edit on the same day apart from
 // no edit at all when it diffs the new sitemap against the deployed one.
 // Commits whose subject starts with [typo] don't count: a corrected character is no new version of a page.
+const gitTimes = {};   // one git call a file
 function gitLastModTime(filePath) {
+  if (filePath in gitTimes) return gitTimes[filePath];
   try {
-    return execSync(`git log -1 --format=%aI --invert-grep --grep="^\\[typo\\]" -- "${filePath}"`, { encoding: "utf-8" }).trim() || null;
+    return gitTimes[filePath] = execSync(`git log -1 --format=%aI --invert-grep --grep="^\\[typo\\]" -- "${filePath}"`, { encoding: "utf-8" }).trim() || null;
   } catch { return null; }
 }
 
@@ -3342,7 +3344,9 @@ async function main() {
 
   const sidebarHtml = [];
   // Practice / mock test / flashcard links for a level that has questions.
-  const quizPages = (level) => {
+  // Asked for on every lesson page: the level's whole bank is read from disk once, not each time (138 s of a 186 s build).
+  const quizPagesOf = {}, quizPages = (level) => (quizPagesOf[level] = quizPagesOf[level] || quizPagesRead(level)).map((x) => ({ ...x }));
+  const quizPagesRead = (level) => {
     if (!QUIZ_LINKS || !/^N[1-5]$/.test(level) || !loadQuizLevel(level).qs.length) return [];
     const lv = level.toLowerCase();
     return [
