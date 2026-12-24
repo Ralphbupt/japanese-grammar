@@ -1,7 +1,8 @@
 // /app/ (2026-12-25): the app for computers and phones — what it does, where to get it, how to open
 // it the first time. APP in build/config.js holds the packages: while none is given the page is
 // noindex, unlinked and out of the sitemap, and says that the app isn't out yet.
-const { SITE, SITE_PATH, APP, APP_LIVE, PAGE_LANGS } = require("../config");
+const fs = require("fs"), path = require("path"), crypto = require("crypto");
+const { ROOT, SITE, SITE_PATH, APP, APP_LIVE, PAGE_LANGS } = require("../config");
 const { localizePage, langVariant, writeLangPage } = require("../frame/page");
 
 const CSS = `<style>.ap-get{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.4rem 0 .6rem;padding:0;list-style:none}
@@ -11,6 +12,8 @@ const CSS = `<style>.ap-get{display:grid;grid-template-columns:repeat(auto-fit,m
 .ap-get .ap-soon{padding-top:.5rem;font-weight:600}.ap h2{font-size:1.2rem;margin:2.4rem 0 .6rem}.ap li,.ap p{line-height:1.8}.ap-sub{color:var(--text-muted);font-size:.88rem}</style>`;
 
 async function run(site) {
+  const signinJs = fs.readFileSync(path.join(ROOT, "site", "app-signin.js"), "utf-8"), signinHash = crypto.createHash("sha1").update(signinJs).digest("hex").slice(0, 8);
+  fs.writeFileSync(path.join(ROOT, "dist", "app-signin.js"), signinJs, "utf-8");
   const { localizedPageIds, renderQuiz } = site;
   for (const lang of PAGE_LANGS) {
     const en = lang.code === "en", T = (zh, e) => (en ? e : zh), base = `${SITE_PATH}${lang.dir}`, v = langVariant("app", lang);
@@ -42,6 +45,10 @@ async function run(site) {
 <p>${T("题目和课文的改动会自动下载，下次打开就是新的。应用本身有新版本时，会在顶部提示你。", "Changes to questions and lessons download by themselves and are there the next time you open it. When there is a new version of the app itself, a line at the top tells you.")}</p></div>`;
     const schema = JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
       ...(APP_LIVE ? [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "jpnotes", applicationCategory: "EducationalApplication", operatingSystem: [APP.windows && "Windows", APP.mac && "macOS", APP.android && "Android", APP.ios && "iOS"].filter(Boolean).join(", "), softwareVersion: APP.version, url: v.url, inLanguage: lang.htmlLang, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }] : [])]).replace(/</g, "\\u003c");
+    // /app/signin/: where the app's "Sign in with Google" lands (site/app-signin.js). Always noindex, linked nowhere.
+    const sv = langVariant("app/signin", lang), sh1 = T("登录 jpnotes 应用", "Sign in to the jpnotes app");
+    const sbody = `<style>.as{max-width:26rem;margin:1.5rem 0}.as p{line-height:1.7;margin:.4rem 0}.as .as-mail{font-weight:600;font-size:1.1rem;overflow-wrap:anywhere}.as-btn{min-height:48px;padding:0 1.6rem;margin:1rem 0 .4rem;border:0;border-radius:10px;font:inherit;font-weight:600;background:var(--ui);color:var(--ui-on);cursor:pointer}.as-btn:disabled{opacity:.6}.as .as-err{color:var(--accent)}.as .as-sub{color:var(--text-muted);font-size:.85rem}</style><div class="as" id="app-signin" data-lang="${lang.code}"></div><script src="${SITE_PATH}app-signin.js?v=${signinHash}" defer></script>`;
+    writeLangPage("app/signin", lang, localizePage(renderQuiz(lang, { title: sh1 + " | jpnotes", desc: sh1, h1: sh1, crumb: T("登录应用", "App sign-in"), lead: "", nav: "", ogImage: "og-image.png", noindex: true, body: sbody, about: "", schema: "[]" }, sv, "", null), lang, localizedPageIds));
     writeLangPage("app", lang, localizePage(renderQuiz(lang, { ...m, nav: "", ogImage: "og-image.png", noindex: !APP_LIVE, body, about: "", schema }, v, "", null), lang, localizedPageIds));
   }
   console.log(`  Generated dist/app/ (${APP_LIVE ? APP.version : "no packages yet: noindex, unlinked"})`);

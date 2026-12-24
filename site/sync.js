@@ -8,7 +8,7 @@
  *   merge(local, remote)   pure; unit-tested by tools/sync-test.js
  *   window.jpSync          { changed(), now() } — quiz.js calls changed() on every save
  *
- *   window.jpAccount       { mount(el) } — settings-modal.js hands over the account
+ *   window.jpAccount       { mount(el), email(), grant(challenge) } — settings-modal.js hands over the account
  *                          block of its dialog each time it opens
  *
  * Loaded on every page (the account button is in the top bar everywhere). On
@@ -767,6 +767,9 @@
     }
   }
   root.jpAccount = {
+    // For /app/signin/ (site/app-signin.js): who is signed in here, and a one-time code that lets the app in.
+    email: function () { var a = acct(); return a.token ? a.email || '' : ''; },
+    grant: function (challenge) { return api('POST', '/auth/app/grant', { challenge: challenge }).then(function (r) { return r.data.code; }); },
     mount: function (el) {
       if (!el) return;
       if (box !== el) {

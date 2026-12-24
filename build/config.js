@@ -109,7 +109,7 @@ const NOTES_SRC = process.env.NOTES_SRC !== undefined ? process.env.NOTES_SRC : 
 // guides, both languages (localizePage keeps one). Same card as quiz.js's
 // affCard(); PR-labelled, rel="sponsored"; aff_show / aff_click from settings-modal.js.
 const AFF_ITALKI = "https://www.italki.com/affshare?ref=af34594643";
-const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "wrong-questions", "progress", "past", "speak", "survey", "messages", "extension/welcome"]);
+const NO_COMMENTS = new Set(["discuss", "my-notes", "my-grammar", "words", "review", "wrong-questions", "progress", "past", "speak", "survey", "messages", "extension/welcome", "app/signin"]);
 const NOTES_ORIGIN = NOTES_SRC ? " " + new URL(NOTES_SRC).origin : "";
 const NOTES_LOADER = NOTES_SRC ? `<script src="${NOTES_SRC}" defer></script>` : "";
 const ADSENSE_PUB = "ca-pub-8454405576477743";
