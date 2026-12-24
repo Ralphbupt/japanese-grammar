@@ -573,6 +573,30 @@
     var d = new Date(ms), hm = ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
     return d.toDateString() === new Date().toDateString() ? hm : (d.getMonth() + 1) + '/' + d.getDate() + ' ' + hm;
   }
+  // Where the account is signed in (GET /sessions): null = closed, 'loading', or the list.
+  var devices = null, del = null;
+  function devName(n) {
+    var p = String(n || '').split(' ').filter(function (x) { return x !== '?'; });
+    if (p[0] === 'app') return t('jpnotes App · ', 'jpnotes app · ') + ({ macos: 'Mac', windows: 'Windows', ios: 'iPhone / iPad', android: 'Android' }[p[1]] || p[1] || '');
+    return p.length > 1 ? p.slice(1).join(' · ') : t('较早的登录', 'Earlier sign-in');
+  }
+  function devicesHtml() {
+    if (!devices) return '';
+    if (devices === 'loading') return '<div class="acct-versions"><p class="acct-muted">' + t('读取中…', 'Loading…') + '</p></div>';
+    return '<div class="acct-versions acct-devs"><ul>' + devices.map(function (d) {
+      return '<li><span>' + esc(devName(d.name)) + '<br><span class="acct-muted">' + t('登录于 ', 'Signed in ') + esc(String(d.created).slice(0, 10)) + (d.seen && d.seen !== String(d.created).slice(0, 10) ? t(' · 最近使用 ', ' · last used ') + esc(d.seen) : '') + '</span></span>' +
+        (d.me ? '<span class="acct-muted" style="white-space:nowrap">' + t('这台设备', 'This device') + '</span>' : '<button type="button" class="acct-btn acct-sm" style="white-space:nowrap" data-acct="dev-out" data-id="' + esc(d.id) + '">' + t('退出', 'Sign out') + '</button>') + '</li>';
+    }).join('') + '</ul>' + (devices.length > 1 ? '<button type="button" class="acct-btn acct-sm" data-acct="dev-others">' + t('退出其他所有设备', 'Sign out all other devices') + '</button>' : '') + '</div>';
+  }
+  function loadDevices() { return api('GET', '/sessions').then(function (r) { devices = r.data.sessions || []; render(); }); }
+  // Deleting the account asks for the code mailed to its address (POST /account/code).
+  function delHtml() {
+    if (!del) return '';
+    return '<div class="acct-versions acct-del"><p class="acct-muted">' + t('验证码已发到你的邮箱。输入它，账号就会删除，不能撤销。', 'We sent a code to your email address. Enter it to delete the account. This can’t be undone.') + '</p>' +
+      '<div class="acct-field"><input type="text" class="acct-code acct-delcode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="' + t('6 位验证码', '6-digit code') + '" aria-label="' + t('6 位验证码', '6-digit code') + '">' +
+      '<button type="button" data-acct="delete-go">' + t('删除账号', 'Delete') + '</button></div><button type="button" class="acct-link" data-acct="delete-no">' + t('取消', 'Cancel') + '</button>' +
+      (del.err ? '<p class="acct-err">' + esc(del.err) + '</p>' : '') + '</div>';
+  }
   function about() { return '<a href="/' + (EN() ? '' : 'zh/') + 'about/#account-privacy">' + t('保存了什么、怎么删除', 'What is stored and how to delete it') + '</a>'; }
   function render() {
     if (!box) return;
@@ -606,7 +630,7 @@
       // and 我的笔记 into the progress list (one identity, one place; 2026-12-03).
       '<div><p class="acct-title acct-mail">' + esc(a.email) + '</p><p class="acct-muted">' + line + '</p></div></div>' +
       '<div class="acct-actions"><button type="button" class="acct-btn" data-acct="sync">' + t('立即同步', 'Sync now') + '</button><button type="button" class="acct-btn" data-acct="out">' + t('退出登录', 'Sign out') + '</button></div>' +
-      '<p class="acct-fine">' + about() + ' · <button type="button" class="acct-link" data-acct="delete">' + t('删除账号和云端数据', 'Delete account and synced data') + '</button></p></section>' + progressHtml() + extrasHtml(a);
+      '<p class="acct-fine">' + about() + ' · <button type="button" class="acct-link" data-acct="devices" aria-expanded="' + !!devices + '">' + t('登录的设备', 'Signed-in devices') + '</button> · <button type="button" class="acct-link" data-acct="delete">' + t('删除账号和云端数据', 'Delete account and synced data') + '</button></p>' + devicesHtml() + delHtml() + '</section>' + progressHtml() + extrasHtml(a);
   }
   // Pages open only to invited Google accounts (account Worker, "Private extras").
   // Asked once a day per sign-in; the answer is kept in jp_acct.x and dies with it.
@@ -698,10 +722,26 @@
     }
     else if (act === 'out') {
       track('account_logout', {});
-      api('POST', '/auth/logout').catch(function () {}).then(function () { setAcct(null); remote = null; status = { kind: 'idle' }; render(); });
+      api('POST', '/auth/logout').catch(function () {}).then(function () { devices = del = null; setAcct(null); remote = null; status = { kind: 'idle' }; render(); });
     } else if (act === 'delete') {
       if (!root.confirm(t('删除账号和云端保存的进度？这个浏览器里的进度会保留。此操作无法撤销。', 'Delete your account and the progress stored online? The progress in this browser stays. This can’t be undone.'))) return;
-      api('DELETE', '/account').then(function () { track('account_delete', {}); setAcct(null); remote = null; status = { kind: 'idle' }; render(); }).catch(function (e2) { setStatus('error', e2.message); });
+      api('POST', '/account/code', { lang: EN() ? 'en' : 'zh' }).then(function () { del = {}; render(); var f = box.querySelector('.acct-delcode'); if (f) f.focus(); }).catch(function (e2) { setStatus('error', e2.message); });
+    } else if (act === 'delete-no') { del = null; render(); }
+    else if (act === 'delete-go') {
+      var code = (box.querySelector('.acct-delcode').value || '').replace(/\D/g, '');
+      if (code.length !== 6) return;
+      el.disabled = true;
+      api('DELETE', '/account', { code: code }).then(function () { del = devices = null; track('account_delete', {}); setAcct(null); remote = null; status = { kind: 'idle' }; render(); })
+        .catch(function (e2) { if (!acct().token) { del = null; return render(); } del = { err: e2.status === 403 ? t('验证码不对或已过期。', 'That code is wrong or has expired.') : e2.message }; render(); });
+    } else if (act === 'devices') {
+      if (devices) { devices = null; render(); return; }
+      devices = 'loading'; render(); track('account_devices', { op: 'open' });
+      loadDevices().catch(function (e2) { devices = null; setStatus('error', e2.message); });
+    } else if (act === 'dev-out' || act === 'dev-others') {
+      var others = act === 'dev-others';
+      if (others && !root.confirm(t('退出其他所有设备？那些设备上的进度会保留，要用时重新登录即可。', 'Sign out all other devices? Progress on them stays; they can sign in again.'))) return;
+      el.disabled = true; track('account_devices', { op: others ? 'others' : 'one' });
+      api(others ? 'POST' : 'DELETE', others ? '/sessions/others' : '/sessions/' + el.getAttribute('data-id')).catch(function (e2) { if (e2.status !== 404) throw e2; }).then(loadDevices).catch(function (e2) { devices = null; setStatus('error', e2.message); });
     }
   }
   root.jpAccount = {
