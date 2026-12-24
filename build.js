@@ -10364,6 +10364,8 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-task { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr) auto; align-items: center; gap: 0 1.4rem; margin: 0; padding: .8rem 0; }
 html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
 .hd-task h3 { white-space: nowrap; }
+/* the whole day done: one quiet line over the rows */
+.hd-all { margin: 0 0 .5rem; padding: .5rem .8rem; border-radius: var(--radius); background: var(--ui-soft); font-size: .92rem; color: var(--text-strong); }
 .hd-task + .hd-task { border-top: 1px solid var(--border); }
 .hd-task:first-child { padding-top: .1rem; }
 .hd-task:last-child { padding-bottom: 0; }

@@ -152,11 +152,11 @@
     x.st = V.st; x.t = V.last; x.info = '';
     if (V.st === 'wait') return x;
     if (V.st === 'fail') { x.info = b('没有载入成功', 'Couldn’t load it'); return x; }
-    if (V.st === 'none' && V.paused && !V.out) { x.info = b('<span class="hd-n">今日暂无待复习' + nm.zn.slice(1) + '</span> · <span class="hd-n">仅复习</span>', '<span class="hd-n">No ' + nm.e + ' due today</span> · <span class="hd-n">review only</span>'); return x; }
+    if (V.st === 'none' && V.paused && !V.out) { x.info = b('<span class="hd-n">今日暂无待复习内容</span> · <span class="hd-n">仅复习</span>', '<span class="hd-n">Nothing due today</span> · <span class="hd-n">review only</span>'); return x; }
     if (V.st === 'none') { x.info = b(nm.outZ, nm.outE); x.link = nm.link; return x; }
     if (V.st === 'done') {
-      if (sure && did) ps.push(P('已新学 ' + N(did) + ' ' + (nd ? nm.z : nm.zn), N(did) + ' new ' + (nd ? 'learned' : en(did) + ' learned')));
-      if (sure && nd) ps.push(P((did ? '复习 ' : '已复习 ') + N(nd) + ' ' + (did ? nm.z : nm.zn), N(nd) + (did ? '' : ' ' + en(nd)) + ' reviewed'));
+      if (sure && nd) ps.push(P('已复习 ' + N(nd) + ' ' + (did ? nm.z : nm.zn), N(nd) + (did ? '' : ' ' + en(nd)) + ' reviewed'));
+      if (sure && did) ps.push(P((nd ? '新学 ' : '已新学 ') + N(did) + ' ' + (nd ? nm.z : nm.zn), N(did) + ' new ' + (nd ? 'learned' : en(did) + ' learned')));
       if (!ps.length) ps.push(P('今日' + nm.name + '学习已完成', 'Today’s ' + nm.nameE + ' done'));
     } else if (V.st === 'new') {
       if (D && V.paused) ps.push(P(N(D) + ' ' + nm.zn + '待复习', N(D) + ' ' + en(D) + ' to review'));
@@ -253,6 +253,8 @@
     if (!on) on = xs.filter(function (x) { return x.st === 'new' && x.due; })[0] || xs.filter(function (x) { return x.st === 'new'; })[0];
     // While a task isn't known yet, no button claims to be the one to press.
     if (on && on.st !== 'open' && xs.some(function (x) { return x.st === 'wait'; })) on = null;
+    // Everything of today done (a row with nothing to do doesn't count against it, and alone isn't "done").
+    var all = xs.every(function (x) { return x.st === 'done' || x.st === 'none'; }) && xs.some(function (x) { return x.st === 'done'; });
     // The level's lessons (with the place the reader was at, when it is a lesson of this level) and its news
     // to listen to; then what else was left unfinished: a set, a mock test of the last week.
     var les = R.xs.filter(function (x) { return /lesson/.test(x.to) && x.lv === lv; })[0], mk = R.xs.filter(function (x) { return x.to === 'mock' && x.lv === lv; })[0], os = otherSet(R.sets, lv);
@@ -263,7 +265,7 @@
     if (mk) nav.push({ to: 'mock', href: mk.href, ic: 'mock', h: mk.h, p: mk.p });
     var oth = othersHtml(lv);
     return { tos: xs.map(function (x) { return x.k + '_' + x.st; }).concat(oth ? ['others'] : [], nav.map(function (x) { return x.to; })),
-      h: '<section class="hd-today" id="today"><div class="hd-card"><div class="hd-th"><h2>' + b('今日学习', 'Today') + ' <small class="hd-lv">' + lv + '</small></h2><button type="button" class="hd-plan" data-plan="">' + SETI + b('学习计划', 'Study plan') + '</button></div><ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul>' + oth + '</div><div class="hd-nav">' + nav.map(function (x) {
+      h: '<section class="hd-today" id="today"><div class="hd-card"><div class="hd-th"><h2>' + b('今日学习', 'Today') + ' <small class="hd-lv">' + lv + '</small></h2><button type="button" class="hd-plan" data-plan="">' + SETI + b('学习计划', 'Study plan') + '</button></div>' + (all ? '<p class="hd-all" role="status">' + b('今天的学习都完成了，明天继续。', 'All done for today. See you tomorrow.') + '</p>' : '') + '<ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul>' + oth + '</div><div class="hd-nav">' + nav.map(function (x) {
         return a(x.href, x.to, 'hd-navc', ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i aria-hidden="true">›</i>'); }).join('') + '</div></section>' };
   }
   // Study time (settings-modal.js keeps it in jp_time; read here because this runs before that script):
