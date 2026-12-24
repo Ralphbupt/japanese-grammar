@@ -1,6 +1,6 @@
 // /app/ (2026-12-25): the app for computers and phones — what it does, where to get it, how to open
 // it the first time. APP in build/config.js holds the packages: while none is given the page is
-// noindex, unlinked and out of the sitemap, and says that the app isn't out yet.
+// not written at all; APP_PAGE=1 writes it anyway (the preview), noindex and unlinked, saying the app isn't out yet.
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const { ROOT, SITE, SITE_PATH, APP, APP_LIVE, PAGE_LANGS } = require("../config");
 const { localizePage, langVariant, writeLangPage } = require("../frame/page");
@@ -49,9 +49,9 @@ async function run(site) {
     const sv = langVariant("app/signin", lang), sh1 = T("登录 jpnotes 应用", "Sign in to the jpnotes app");
     const sbody = `<style>.as{max-width:26rem;margin:1.5rem 0}.as p{line-height:1.7;margin:.4rem 0}.as .as-mail{font-weight:600;font-size:1.1rem;overflow-wrap:anywhere}.as-btn{display:inline-flex;align-items:center;text-decoration:none;min-height:48px;padding:0 1.6rem;margin:1rem 0 .4rem;border:0;border-radius:10px;font:inherit;font-weight:600;background:var(--ui);color:var(--ui-on);cursor:pointer}.as-btn:disabled{opacity:.6}.as .as-err{color:var(--accent)}.as .as-sub{color:var(--text-muted);font-size:.85rem}</style><div class="as" id="app-signin" data-lang="${lang.code}"></div><script src="${SITE_PATH}app-signin.js?v=${signinHash}" defer></script>`;
     writeLangPage("app/signin", lang, localizePage(renderQuiz(lang, { title: sh1 + " | jpnotes", desc: sh1, h1: sh1, crumb: T("登录应用", "App sign-in"), lead: "", nav: "", ogImage: "og-image.png", noindex: true, body: sbody, about: "", schema: "[]" }, sv, "", null), lang, localizedPageIds));
-    writeLangPage("app", lang, localizePage(renderQuiz(lang, { ...m, nav: "", ogImage: "og-image.png", noindex: !APP_LIVE, body, about: "", schema }, v, "", null), lang, localizedPageIds));
+    if (APP_LIVE || process.env.APP_PAGE) writeLangPage("app", lang, localizePage(renderQuiz(lang, { ...m, nav: "", ogImage: "og-image.png", noindex: !APP_LIVE, body, about: "", schema }, v, "", null), lang, localizedPageIds));
   }
-  console.log(`  Generated dist/app/ (${APP_LIVE ? APP.version : "no packages yet: noindex, unlinked"})`);
+  console.log(`  Generated dist/app/ (${APP_LIVE ? APP.version : process.env.APP_PAGE ? "no packages yet: noindex, unlinked" : "sign-in page only"})`);
 }
 
 module.exports = { run };
