@@ -24,8 +24,13 @@
       b.disabled = true; err.textContent = '';
       A.grant(h.c).then(function (code) {
         ga('app_signin', { to: h.to === 'app' ? 'android' : 'desktop' });
-        location.href = (h.to === 'app' ? 'jpnotes://signin' : 'http://127.0.0.1:' + h.to + '/signin') + '?code=' + encodeURIComponent(code) + '&s=' + encodeURIComponent(h.s);
-        if (h.to === 'app') setTimeout(function () { b.disabled = false; }, 3000);
+        var to = (h.to === 'app' ? 'jpnotes://signin' : 'http://127.0.0.1:' + h.to + '/signin') + '?code=' + encodeURIComponent(code) + '&s=' + encodeURIComponent(h.s);
+        location.href = to;
+        // Still here (the page stays under the app on Android; a browser may also stop the jump): the same way as a link.
+        setTimeout(function () {
+          var l = document.createElement('a'); l.className = 'as-btn'; l.href = to; l.textContent = T('回到应用', 'Back to the app');
+          put(p('as-line', T('登录好了，回到应用就行。', 'Done. Return to the app.')), l);
+        }, 1500);
       }).catch(function (e) {
         b.disabled = false;
         if (e.status === 401) return start();       // signed out meanwhile
