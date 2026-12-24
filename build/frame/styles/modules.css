@@ -1,0 +1,41 @@
+/* A skill's pages (词汇, 语法): tabs under the breadcrumb. */
+.sk-tabs { display: flex; width: fit-content; max-width: 100%; box-sizing: border-box; gap: 4px; margin: .4rem 0 1.5rem; padding: 4px; border: 1px solid var(--border); border-radius: 14px; background: var(--card-bg); overflow-x: auto; scrollbar-width: none; }
+.sk-tabs::-webkit-scrollbar { display: none; }
+.sk-tabs a { flex: none; padding: .5rem 1.35rem; border-radius: 10px; font-size: 1.02rem; font-weight: 600; line-height: 1.5; color: var(--ui); text-decoration: none; white-space: nowrap; }
+.sk-tabs a:hover { background: var(--ui-soft); }
+.sk-tabs + .prev-next-top { display: none; }
+.sk-tabs a[aria-current] { background: var(--ui); color: var(--ui-on); }
+@media (max-width: 768px) { .sk-tabs { width: auto; } .sk-tabs a { flex: 1 0 auto; text-align: center; padding: .5rem .55rem; font-size: .95rem; } }
+/* 语法学习: one header, one column on its four pages (moduleHead()). */
+body #content.gram { --col: 1000px; padding-left: max(1.5rem, var(--sal)); padding-right: max(1.5rem, var(--sar)); padding-top: 2rem; box-sizing: border-box; width: auto; /* 100% ran past the edge beside the open sidebar */ }
+@media (min-width: 1500px) { body #content.gram { --col: 1120px; } }
+html:has(#content.gram) { scrollbar-gutter: stable; }
+#content.gram > .breadcrumb { margin: 0 0 .9rem; font-size: .85rem; line-height: 1.6; }
+.gh { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; margin: 0 0 .5rem; }
+#content .gh-t { margin: 0; font-size: 1.55rem; font-weight: 700; line-height: 1.4; color: var(--heading, var(--text)); }
+.gh-q { flex: none; padding: .3rem 0; font-size: .95rem; font-weight: 600; color: var(--ui); text-decoration: none; white-space: nowrap; }
+.gh-q:hover, .gh-back a:hover { text-decoration: underline; }
+.sk-tabs.gh-tabs { width: auto; gap: 1.8rem; margin: 0 0 1.6rem; padding: 0; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; background: none; }
+.sk-tabs.gh-tabs a { flex: none; padding: .55rem .1rem; border-radius: 0; border-bottom: 2px solid transparent; font-size: 1rem; font-weight: 500; color: var(--text-muted); }
+.sk-tabs.gh-tabs a:hover { background: none; color: var(--ui); }
+.sk-tabs.gh-tabs a[aria-current] { background: none; color: var(--ui); font-weight: 700; border-bottom-color: var(--ui); }
+.sk-tabs.gh-tabs a:focus-visible { outline: 2px solid var(--ui); outline-offset: -2px; }
+#content.gram h1 { font-size: 1.05rem; font-weight: 600; line-height: 1.5; margin: 0 0 .3rem; padding: 0; border: 0; color: var(--text); }
+#content.gram h1.gh-t { margin: 0; font-size: 1.55rem; font-weight: 700; line-height: 1.4; color: var(--heading, var(--text)); }
+.gh-dir { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem 1rem; margin: 0 0 1rem; }
+.gh-dir-t { flex: 1 1 7rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .8rem; min-width: 0; }
+#content .gh-dir h2 { margin: 0; padding: 0; border: 0; background: none; font-size: 1.15rem; line-height: 1.5; }
+#content .gh-dir p { margin: 0; font-size: .88rem; color: var(--text-muted); }
+.gh-listen { flex: none; display: inline-flex; align-items: center; gap: .4rem; padding: .35rem 0; color: var(--ui); font-size: .92rem; line-height: 1.5; text-decoration: none; white-space: nowrap; }
+.gh-listen .le-ic { flex: none; width: 1.1em; height: 1.1em; }
+.gh-listen:hover { text-decoration: underline; }
+.gh-go { flex: none; padding: .35rem .95rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .92rem; font-weight: 600; line-height: 1.5; text-decoration: none; white-space: nowrap; }
+.gh-go:hover { background: var(--ui-soft); }
+.gh-go[hidden] { display: none; }
+#content.gram .gh-dir + .ov-group { margin-top: 0; }
+#content.gram .gh-dir + .overview-grid { margin-top: 0; }
+.gh-tabs.more-r { -webkit-mask-image: linear-gradient(to left, transparent, #000 2.6rem); mask-image: linear-gradient(to left, transparent, #000 2.6rem); }
+.gh-tabs.more-l { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.6rem); mask-image: linear-gradient(to right, transparent, #000 2.6rem); }
+.gh-tabs.more-l.more-r { -webkit-mask-image: linear-gradient(to right, transparent, #000 2.6rem calc(100% - 2.6rem), transparent); mask-image: linear-gradient(to right, transparent, #000 2.6rem calc(100% - 2.6rem), transparent); }
+.gl-more { margin: 2.6rem 0 1.5rem; }
+#content .gl-more > h2 { margin: 0; padding: 0 0 .6rem; border: 0; border-bottom: 1px solid var(--border); background: none; font-size: 1.1rem; line-height: 1.5; }

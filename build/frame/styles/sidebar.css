@@ -1,0 +1,218 @@
+/* Sidebar */
+#sidebar {
+  position: fixed; top: 0; left: 0; bottom: 0;
+  width: var(--sidebar-w);
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  overflow: hidden;
+  display: flex; flex-direction: column;
+  z-index: 100;
+  transition: width var(--transition-slow);
+}
+.nav-tools {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 201;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-shrink: 0;
+  height: calc(var(--mbar-h, 48px) + var(--sat));
+  padding: calc(4px + var(--sat)) 4px 4px calc(4px + var(--sal));
+  width: var(--sidebar-w);
+  box-sizing: border-box;
+  transition: width var(--transition-slow);
+}
+#sidebar:not(.collapsed) .nav-tools {
+  background: var(--sidebar-bg);
+}
+#sidebar.collapsed .nav-tools {
+  width: calc(48px + var(--sal));
+}
+.nav-tool-extra {
+  overflow: hidden;
+  max-width: 40px;
+  opacity: 1;
+  transition: max-width var(--transition-slow), opacity var(--transition-slow);
+}
+#sidebar.collapsed .nav-tool-extra {
+  max-width: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+#menu-toggle {
+  background: var(--sidebar-bg);
+  box-shadow: var(--shadow-md);
+}
+#sidebar:not(.collapsed) #menu-toggle {
+  background: transparent;
+  box-shadow: none;
+}
+.nav-tool-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--sidebar-text);
+  cursor: pointer;
+  text-decoration: none;
+  flex-shrink: 0;
+  line-height: 0;
+}
+.nav-tool-btn svg {
+  width: 20px;
+  height: 20px;
+}
+.nav-tool-btn:hover,
+.nav-tool-btn.active {
+  color: var(--sidebar-hover-text);
+  background: var(--sidebar-hover-bg);
+}
+body.settings-open #settings-btn {
+  color: var(--ui);
+  background: var(--ui-soft);
+}
+body.ai-open #ai-btn {
+  color: var(--ui);
+  background: var(--ui-soft);
+  filter: drop-shadow(0 0 3px var(--ui));
+}
+/* Shown once ai-assistant.js has run on the page (it adds .has-ai). */
+body:not(.has-ai) .nav-tool-ai {
+  display: none;
+}
+#sidebar .nav-scroll {
+  flex: 1; overflow-y: auto; overflow-x: hidden;
+  padding: calc(var(--mbar-h, 48px) + var(--sat)) 0 var(--sab) var(--sal);
+}
+#sidebar.collapsed {
+  width: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+#sidebar.collapsed .nav-scroll {
+  pointer-events: none;
+}
+/* The logo shares the top row with the sidebar button, so it stays in view while
+   the list scrolls. Sidebar closed: it stands at the top of the page and goes away
+   once the reader scrolls (text would run under it); phones have the top bar instead. */
+.nav-header { font-size: 1.1rem; font-weight: 700; color: var(--sidebar-heading); margin-left: .25rem; white-space: nowrap; transition: opacity var(--transition); }
+.nav-header a { display: flex; align-items: center; color: inherit; text-decoration: none; }
+.nav-header .seal-mark { margin-right: .5rem; }
+#sidebar:not(.collapsed) .nav-tools { border-bottom: 1px solid var(--sidebar-border); }
+#sidebar.collapsed .nav-header { color: var(--text-strong); }
+html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden; pointer-events: none; }
+@media (max-width: 768px) {
+  #sidebar.collapsed .nav-header { display: none; }
+}
+/* Accordion level header (a <button> spanning the row) */
+.nav-group {
+  display: flex; align-items: center; justify-content: space-between; gap: .5rem;
+  width: 100%; box-sizing: border-box;
+  background: none; border: none; text-align: left; cursor: pointer;
+  font-family: inherit;
+  font-size: .75rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--sidebar-heading); padding: .8rem 1.2rem .4rem;
+  font-weight: 700; white-space: nowrap;
+}
+.nav-group:hover { color: var(--ui); }
+.nav-caret { font-size: .65rem; opacity: .75; transition: transform var(--transition); }
+.nav-group-wrap.expanded .nav-caret { transform: rotate(90deg); }
+.nav-group-items { display: none; }
+.nav-group-wrap.expanded .nav-group-items { display: block; }
+/* Overview entries: italic in English only — CJK fonts have no italic, the browser just slants them */
+.nav-overview .lang-en { font-style: italic; }
+.nav-overview.active .lang-en, .nav-overview:hover .lang-en { font-style: normal; }
+.nav-item {
+  display: block; padding: .3rem 1rem;
+  color: var(--sidebar-text); text-decoration: none;
+  font-size: .75rem; border-left: 3px solid transparent;
+  transition: all var(--transition);
+  line-height: 1.4;
+}
+.nav-item:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
+.nav-item:has(.nav-num) { display: flex; gap: .55rem; }
+/* an English name with kana in it: break at the spaces, inside the kana only when a word alone is too long */
+.nav-title .lang-en { word-break: keep-all; overflow-wrap: anywhere; }
+.nav-num { flex: none; width: 1.3rem; text-align: right; font-variant-numeric: tabular-nums; }
+.nav-item.active {
+  color: var(--sidebar-hover-text); background: var(--ui-soft);
+  border-left-color: var(--ui);
+}
+/* The current lesson's grammar points, under its sidebar entry. */
+#sidebar .nav-sub { list-style: none; margin: .1rem 0 .45rem; padding: 0 0 0 .75rem; border-left: 0; }
+/* A point's row is its number and its pattern, on two lines when long; the bracketed gloss stays in the tooltip (cut to "（" it said nothing, and the heading beside the list has it). */
+#sidebar .nav-sub a { display: flex; gap: .4rem; align-items: baseline; padding: .22rem .35rem .22rem .5rem; font-size: .78rem; line-height: 1.35; color: var(--sidebar-text); text-decoration: none; border-left: 2px solid var(--sidebar-border, var(--border)); }
+#sidebar .nav-sub a:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
+/* the point being read is heavier by a stroke, not by weight: bold is wider, and a row that wrapped only while current made the list jump */
+#sidebar .nav-sub a.on { color: var(--sidebar-heading); border-left-color: var(--ui); background: var(--ui-soft); -webkit-text-stroke: .5px currentColor; }
+#sidebar .nav-sub .ns-n { flex: none; min-width: .8rem; text-align: right; opacity: .7; font-variant-numeric: tabular-nums; }
+#sidebar .nav-sub .ns-p { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+#sidebar .nav-sub .ns-g { display: none; }
+#sidebar.collapsed .nav-sub { display: none; }
+/* Home table: a column's name leads to that kind's page for all levels. */
+.practice-index thead a { color: inherit; text-decoration: none; }
+.practice-index thead a:hover { color: var(--ui); text-decoration: underline; }
+/* Sidebar: continue row, the reader's lists, the level buttons and the chosen
+   level's list, then 更多. */
+#sidebar .nav-group { font-size: .8rem; letter-spacing: .02em; text-transform: none; padding: .55rem 1.2rem .35rem; }
+#sidebar .nav-group-wrap + .nav-group-wrap { border-top: 1px solid var(--sidebar-border, var(--border)); }
+#sidebar .sb-lvl { margin: .7rem .8rem .5rem; border-radius: var(--radius-lg); background: var(--card-bg); box-shadow: 0 0 0 1px var(--sidebar-border, var(--border)); }
+#sidebar .sb-lvb { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: .55rem .8rem; border: 0; border-radius: inherit; background: none; color: var(--sidebar-heading); font: inherit; text-align: left; cursor: pointer; }
+#sidebar .sb-lvb small { display: block; font-size: .7rem; line-height: 1.4; color: var(--sidebar-text); }
+#sidebar .sb-lvb b { font-size: 1.02rem; line-height: 1.4; }
+#sidebar .sb-lvb .nav-caret { font-size: .8rem; color: var(--sidebar-text); }
+#sidebar .sb-lvb[aria-expanded="true"] .nav-caret { transform: rotate(180deg); }
+#sidebar .sb-tabs { padding: 0 .4rem .4rem; }
+#sidebar .sb-tabs button { display: block; width: 100%; padding: .42rem .5rem; border: 0; border-radius: var(--radius-sm); background: none; color: var(--sidebar-text); font: inherit; font-size: .84rem; text-align: left; cursor: pointer; }
+#sidebar .sb-tabs button:hover { background: var(--sidebar-hover-bg); color: var(--sidebar-heading); }
+#sidebar .sb-tabs [aria-pressed="true"] { color: var(--ui); background: var(--ui-soft); }
+#sidebar .sb-h { display: flex; align-items: center; gap: .6rem; width: 100%; box-sizing: border-box; margin: 0; padding: .55rem 1.2rem .25rem; border: 0; background: none; color: var(--sidebar-heading); font: inherit; font-size: .88rem; font-weight: 700; line-height: 1.4; text-align: left; text-decoration: none; white-space: nowrap; }
+#sidebar .sb-ic { flex: none; width: 17px; height: 17px; opacity: .85; }
+#sidebar a.sb-h, #sidebar button.sb-h { width: auto; min-width: calc(100% - 1.6rem); margin: .1rem .8rem; padding: .45rem .4rem; border-radius: var(--radius); cursor: pointer; }
+#sidebar a.sb-h:hover, #sidebar button.sb-h:hover { background: var(--sidebar-hover-bg); }
+#sidebar a.sb-h.on { background: var(--ui); color: var(--ui-on); }
+#sidebar .sb-tb .nav-caret { margin-left: auto; }
+#sidebar .sb-tb[aria-expanded="true"] .nav-caret { transform: rotate(90deg); }
+#sidebar .sb-panel + .sb-h, #sidebar .sb-panel ~ .sb-h { margin-top: .15rem; }
+#sidebar #sb-tools, #sidebar .sb-tb[aria-expanded="false"] { margin-bottom: 1rem; }
+#sidebar .sb-m { display: flex; flex-wrap: wrap; align-items: baseline; padding: 0 0 0 2.75rem; color: var(--sidebar-text); font-size: .84rem; white-space: nowrap; }
+#sidebar .sb-m i { margin: 0; font-style: normal; opacity: .5; }
+#sidebar .sb-m .sb-k { padding: .3rem .25rem; border-radius: var(--radius-sm); }
+body.lang-en #sidebar .sb-m .sb-k { font-size: .78rem; padding: .3rem .14rem; }
+#sidebar .sb-m .sb-k:first-child { margin-left: -.25rem; }
+#sidebar .sb-m .sb-k.on { box-shadow: none; }
+#sidebar .sb-panel { display: none; }
+#sidebar .sb-panel.on { display: block; }
+#sidebar .sb-k { display: block; padding: .3rem 1.2rem .3rem 2.75rem; font-size: .84rem; line-height: 1.4; color: var(--sidebar-text); text-decoration: none; }
+#sidebar .sb-k:hover { color: var(--sidebar-hover-text); background: var(--sidebar-hover-bg); }
+#sidebar .sb-k.on { font-weight: 600; color: var(--ui); background: var(--ui-soft); box-shadow: inset 3px 0 0 var(--ui); }
+#sidebar .sb-tag { margin-left: .5rem; padding: .1rem .4rem; border: 1px solid var(--ui); border-radius: 999px; color: var(--ui); font-size: .64rem; font-style: normal; font-weight: 600; vertical-align: .08em; white-space: nowrap; }
+#sidebar .sb-panel .nav-group-wrap { display: none; }
+#sidebar .sb-panel .nav-group-wrap.here { display: block; margin: 0 0 .4rem; }
+#sidebar .sb-panel .here:not(.expanded) .nav-group-items { display: block; }
+#sidebar .sb-panel .here:not(.expanded) .nav-group-items > :not(.active):not(.nav-sub) { display: none; }
+#sidebar .sb-k.in { color: var(--ui); }
+#sidebar .sb-panel .nav-group { padding: .3rem 1.2rem .3rem 2.75rem; font-size: .8rem; font-weight: 400; color: var(--sidebar-text); }
+#sidebar .sb-link { display: block; padding: .3rem 1.2rem .3rem 2.75rem; font-size: .84rem; line-height: 1.4; color: var(--sidebar-text); text-decoration: none; }
+#sidebar .sb-link:hover, #sidebar .sb-link.active { color: var(--ui); }
+#sidebar .sb-grp { margin: .5rem 1rem .1rem 1.2rem; padding-top: .45rem; border-top: 1px dashed var(--sidebar-border, var(--border)); font-size: .7rem; font-weight: 600; line-height: 1.35; color: var(--sidebar-heading); opacity: .85; }
+#sidebar .nav-group-items > .sb-grp:first-child { margin-top: .15rem; padding-top: .1rem; border-top: 0; }
+#sidebar .nav-group-items .nav-item { padding-top: .22rem; padding-bottom: .22rem; }
+/* On a lesson page the lessons hang under 语法课程 (the owner, 12-18: the lesson sat left of its parent): one rail at
+   that row's text edge and everything further in; the lesson being read is the bold one, marked on the rail, its grammar
+   points one more step in. */
+#sidebar .sb-panel .nav-group-wrap.here { margin: .1rem 0 .55rem 2.75rem; border-left: 1px solid var(--sidebar-border, var(--border)); }
+#sidebar .sb-panel .here .nav-group { padding: .15rem .8rem .2rem .6rem; font-size: .72rem; opacity: .85; outline-offset: -2px; }
+#sidebar .sb-panel .here .nav-item { margin-left: -1px; padding-left: .55rem; padding-right: .5rem; border-left-width: 2px; font-size: .8rem; }
+#sidebar .sb-panel .here .nav-item:has(.nav-num) { gap: .4rem; }
+#sidebar .sb-panel .here .nav-num { width: auto; min-width: 1.15rem; }
+#sidebar .sb-panel .here .nav-item.active { background: none; color: var(--sidebar-heading); font-weight: 700; }
+#sidebar .sb-panel .here .sb-grp { margin: .5rem .6rem .1rem; }
+

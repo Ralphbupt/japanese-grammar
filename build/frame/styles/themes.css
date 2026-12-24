@@ -1,0 +1,60 @@
+/* Light theme tones (settings → 主题). Paper is the default light theme;
+   these ride on .theme-light so every dark-mode rule keeps excluding them. */
+html.tone-white {
+  --bg: #ffffff; --card-bg: #ffffff; --sidebar-bg: #f7f7f8; --border: #e4e4e7;
+  --text: #2d2d2d; --word-bg: #f2f2f3; --word-border: #d4d4d8; --code-bg: #f4f4f5;
+  --surface-2: #f2f2f3; --row-alt: #fafafa; --panel-bg: #f4f6f8; --chip-bg: #eceef1;
+}
+html.tone-sepia {
+  --ui: #2a3f5f;
+  --bg: #ece3cf; --card-bg: #f3ecdd; --sidebar-bg: #e3d8c0; --border: #d8ccb2;
+  --text: #3a3025; --text-strong: #2a2118; --text-muted: #665846; --text-subtle: #6e604c;
+  --sidebar-text: #594c39; --word-bg: #e3d8c0; --word-border: #c2b393; --code-bg: #e3d8c0;
+  --surface-2: #e3d8c0; --row-alt: #f0e8d7; --panel-bg: #e6dcc6; --chip-bg: #e0d4ba;
+  --accent: #a52238;
+}
+/* Blue-white: cool white with blue ink. The auto theme on a light system uses
+   it (A/B "look", launched 2026-11-18), and it can be chosen as a tone. Paper
+   stays available as 纸张. */
+html.tone-blue {
+  --bg: #fff; --card-bg: #fff; --surface-2: #eaf2fe; --word-bg: #f1f6fd; --code-bg: #f1f6fd; --row-alt: #f6f9fe; --panel-bg: #f1f6fd; --chip-bg: #eef4fd;
+  --border: #dfe7f3; --word-border: #cfdbee; --text: #16203a; --text-strong: #16203a; --text-muted: #55607a; --text-subtle: #7a849b; --ruby-color: #55607a;
+  --ui: #2463d6; --ui-on: #fff; --ui-soft: #e6effd; --link: #1f5bc8; --sidebar-bg: #eaf2fe; --sidebar-text: #55607a; --sidebar-heading: #16203a; --sidebar-border: #dfe7f3; --sidebar-hover-bg: #e2ecfc; --sidebar-hover-text: #16203a; --selection-bg: #cfe1ff; --selection-fg: #16203a;
+}
+@media (prefers-color-scheme: light) {
+  html:not(.theme-dark):not(.theme-light) {
+    --bg: #fff; --card-bg: #fff; --surface-2: #eaf2fe; --word-bg: #f1f6fd; --code-bg: #f1f6fd; --row-alt: #f6f9fe; --panel-bg: #f1f6fd; --chip-bg: #eef4fd;
+    --border: #dfe7f3; --word-border: #cfdbee; --text: #16203a; --text-strong: #16203a; --text-muted: #55607a; --text-subtle: #7a849b; --ruby-color: #55607a;
+    --ui: #2463d6; --ui-on: #fff; --ui-soft: #e6effd; --link: #1f5bc8; --sidebar-bg: #eaf2fe; --sidebar-text: #55607a; --sidebar-heading: #16203a; --sidebar-border: #dfe7f3; --sidebar-hover-bg: #e2ecfc; --sidebar-hover-text: #16203a; --selection-bg: #cfe1ff; --selection-fg: #16203a;
+  }
+  html:not(.theme-dark):not(.theme-light) .td-card { background: #f1f6fd; border-color: transparent; }
+}
+html.tone-blue .td-card { background: #f1f6fd; border-color: transparent; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 19px; }
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", "PingFang SC", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.9;
+}
+
+/* Breadcrumb current page: keep it short per Arco's guidance — truncate long
+   lesson titles with an ellipsis; the full title shows in the title tooltip. */
+.breadcrumb-current {
+  display: inline-block; max-width: 34ch;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  vertical-align: bottom;
+}
+@media (max-width: 768px) { .breadcrumb-current { max-width: 16ch; } }
+
+/* Visible keyboard-focus ring for all interactive controls (complete states,
+   accessibility). Mouse clicks don't trigger :focus-visible, so this only
+   shows for keyboard users. */
+a:focus-visible, button:focus-visible,
+input:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--ui);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+

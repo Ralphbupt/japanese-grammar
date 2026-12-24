@@ -1,0 +1,198 @@
+/* Main */
+#content {
+  margin-left: var(--sidebar-w);
+  margin-right: 220px;
+  padding: 2rem max(3rem, var(--sar)) 4rem max(3rem, var(--sal));
+  max-width: 1050px;
+  transition: margin-left var(--transition-slow);
+}
+body.sidebar-collapsed #content {
+  margin-left: 0;
+  padding-top: calc(3.5rem + var(--sat));
+}
+.lesson { display: none; content-visibility: auto; contain-intrinsic-size: 0 500px; }
+.lesson.active { display: block; content-visibility: visible; }
+
+/* Bilingual toggle */
+:not(body).lang-en { display: none; }
+body.lang-en .lang-zh { display: none; }
+body.lang-en span.lang-en { display: inline; }
+body.lang-en div.lang-en { display: block; }
+
+/* Typography */
+h1 { font-size: var(--text-2xl); line-height: 1.35; margin: 0 0 1.1rem; color: var(--text-strong); }
+/* Prose keeps to about 42 characters a line; tables and diagrams may run the full column. */
+.lesson > p, .lesson > ul, .lesson > ol, .lesson > blockquote, .lesson > h2, .lesson > h3, .lesson > h4 { max-width: 42em; }
+h2 { font-size: var(--text-xl); margin: 2.2rem 0 .9rem; color: var(--text-strong); }
+/* Arriving from a practice question's 📖 link: the grammar point clears the
+   phone top bar and flashes once so the eye finds it. */
+h2[id], h3[id] { scroll-margin-top: 4.5rem; }
+h2:target { animation: target-flash 2.4s ease-out; border-radius: 4px; }
+@keyframes target-flash { 0%, 30% { background: color-mix(in srgb, var(--ui) 18%, transparent); } 100% { background: transparent; } }
+@media (prefers-reduced-motion: reduce) { h2:target { animation: none; background: color-mix(in srgb, var(--ui) 12%, transparent); } }
+h3 { font-size: var(--text-lg); margin: 1.6rem 0 .6rem; }
+h4 { font-size: var(--text-md); margin: 1.3rem 0 .5rem; }
+p { margin: .6rem 0; }
+ul, ol { margin: .5rem 0 .5rem 1.5rem; }
+li { margin: .2rem 0; }
+hr { border: none; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+/* A note in the margin: quiet, so the red in the examples around it keeps its meaning */
+blockquote {
+  border-left: 3px solid var(--word-border);
+  background: var(--card-bg);
+  padding: .6rem 1rem; margin: .8rem 0;
+  font-size: .95rem;
+}
+
+/* Ruby / Furigana */
+ruby { ruby-align: center; }
+rt {
+  font-size: .6em; color: var(--ruby-color);
+  font-weight: 400;
+  /* Furigana is decoration, not content: keep it out of text selection so
+     highlighting a sentence paints one clean bar instead of a row of detached
+     boxes floating above the kanji. Copied text stays reading-free too. */
+  -webkit-user-select: none; user-select: none;
+}
+rp { -webkit-user-select: none; user-select: none; }
+/* Chrome paints a selected ruby base as tall as base + annotation, but plain
+   text only as tall as the line box, so the bar stepped up over every kanji.
+   Give furigana lines enough line-height for the annotation to fit inside the
+   line box; then both rects share one top edge. rt line-height: 1 keeps the
+   annotation box tight so 2.2 is enough. */
+li[data-ja], p[data-ja], td[data-ja], th[data-ja], blockquote[data-ja], dt[data-ja], dd[data-ja], summary[data-ja] { line-height: 2.2; }
+rt { line-height: 1; }
+/* Model sentences are set in Mincho, like a textbook's example lines, so the
+   Japanese being studied reads apart from the explanation around it. System
+   fonts only (Mac/iOS, Windows, Android/Linux): nothing to download. */
+li[data-ex] {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Noto Serif CJK JP", "Source Han Serif JP", serif;
+  font-size: 1.05em;
+}
+li[data-ex] strong { color: var(--accent); }
+li[data-ex] button { font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", "PingFang SC", sans-serif; }
+li .ex-tr {
+  display: block; line-height: 1.6; margin: -.15rem 0 .55rem;
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", "PingFang SC", sans-serif;
+  font-size: .78em; color: var(--text-muted);
+}
+li .ex-tr .ex-p { display: none; }
+/* Opaque selection colour: Chrome's translucent default double-paints where
+   the ruby rect and its neighbour overlap, leaving a bright 1px seam. */
+::selection { background: var(--selection-bg); color: var(--selection-fg); }
+body.hide-ruby rt { visibility: hidden; }
+body.hide-ruby ruby:hover rt { visibility: visible; }
+
+/* Tables */
+table {
+  border-collapse: collapse; width: 100%;
+  margin: .8rem 0; font-size: .9rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: .4rem .7rem; text-align: left;
+}
+th { background: var(--surface-2); font-weight: 600; font-size: .85rem; }
+tr:nth-child(even) { background: var(--row-alt); }
+/* Plain links in page content: the theme's link colour, not browser blue. */
+:where(#content a:not([class])) { color: var(--link); text-underline-offset: 2px; }
+/* Long URLs / inline code break instead of widening the page on phones. */
+#content { overflow-wrap: break-word; }
+.table-scroll { overflow-x: auto; margin: .8rem 0; }
+.table-scroll > table { margin: 0; }
+/* Phones: tighter cells, but never narrower than a two-character word, so
+   知る / 进入 / 动词 don't break one character per line. */
+@media (max-width: 640px) {
+  th, td { padding: .4rem .45rem; min-width: 2.9em; }
+}
+
+/* Word table highlight */
+table.word-table th { background: var(--word-bg); }
+table.word-table td { padding-top: .3rem; padding-bottom: .3rem; vertical-align: top; }
+table.word-table td:first-child { font-size: 1.1rem; font-weight: 500; white-space: nowrap; }
+table.word-table td:nth-child(2) { color: var(--text-muted); }
+table.word-table .pos { font-size: .75em; color: var(--text-muted); border: 1px solid currentColor; border-radius: 3px; padding: 0 .3em; white-space: nowrap; }
+table.word-table .gloss-note { display: block; font-size: .85em; color: var(--text-muted); margin-top: .15em; }
+table.word-table .collocs { display: block; margin-top: .25em; }
+table.word-table .colloc { display: block; font-size: .85em; color: var(--text-muted); line-height: 1.7; }
+table.word-table .colloc-ja { font-size: 1.1em; color: var(--text); margin-right: .2em; }
+
+/* Checklist */
+.checklist-progress {
+  background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  padding: .8rem 1.2rem; margin: 1rem 0 1.5rem; display: flex; align-items: center; gap: 1rem;
+  font-size: .85rem; color: var(--text-muted);
+}
+.checklist-progress .progress-label { white-space: nowrap; }
+.checklist-progress .progress-bar {
+  flex: 1; height: 6px; background: var(--border); border-radius: var(--radius-sm); overflow: hidden;
+}
+.checklist-progress .progress-fill {
+  height: 100%; background: var(--ui); border-radius: var(--radius-sm); transition: width .3s;
+}
+.checklist-progress .progress-text { white-space: nowrap; font-weight: 500; min-width: 80px; text-align: right; }
+ul:has(input[type="checkbox"]) {
+  list-style: none; padding-left: 0;
+}
+ul:has(input[type="checkbox"]) li {
+  padding: .4rem .6rem; border-radius: var(--radius); margin: .2rem 0;
+  transition: background .2s;
+}
+ul:has(input[type="checkbox"]) li > label { display: block; cursor: pointer; }
+ul:has(input[type="checkbox"]) li:hover { background: var(--surface-2); }
+ul:has(input[type="checkbox"]) li.checked {
+  text-decoration: line-through; color: var(--text-subtle);
+}
+ul:has(input[type="checkbox"]) li.checked input[type="checkbox"] { accent-color: var(--ui); }
+input[type="checkbox"] {
+  width: 1.1em; height: 1.1em; margin-right: .5em; cursor: pointer;
+  vertical-align: middle; accent-color: var(--ui);
+}
+
+/* Code */
+pre {
+  background: var(--code-bg); padding: 1rem; border-radius: var(--radius);
+  overflow-x: auto; margin: .8rem 0; font-size: .85rem;
+  line-height: 1.6;
+}
+code {
+  font-family: "JetBrains Mono", "Fira Code", "SF Mono", monospace;
+  background: var(--code-bg); padding: .1rem .3rem; border-radius: var(--radius-sm);
+  font-size: .88em;
+}
+pre code { background: none; padding: 0; }
+.next-step { margin: 2rem 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); }
+.next-step .ns-h { margin: 0 0 .6rem; font-size: .85rem; color: var(--text-muted); }
+.next-step .ns-a { display: block; padding: .7rem .9rem; margin-top: .5rem; border: 1px solid var(--border); border-radius: 10px; text-decoration: none; color: var(--text-strong); }
+.next-step .ns-a:hover { border-color: var(--ui); background: var(--ui-soft); }
+.next-step .ns-a b { display: block; font-size: 1.02rem; }
+.next-step .ns-a span { display: block; font-size: .85rem; color: var(--text-muted); margin-top: .15rem; }
+/* The speaking prompts page: level buttons, one way to practise open at a time. */
+.pp-lv { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 1rem; }
+.pp-lv[hidden] { display: none; }
+.pp-lv span { margin-right: .3rem; font-size: .9rem; color: var(--text-muted); }
+.pp-lv button { min-width: 3rem; padding: .4rem .6rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: none; color: var(--text); font: 700 .88rem/1.2 system-ui, sans-serif; cursor: pointer; }
+.pp-lv button:hover { border-color: var(--ui); }
+@media (max-width: 480px) { .pp-lv span { flex-basis: 100%; } .pp-lv button { flex: 1; min-width: 0; } }
+.pp-lv [aria-pressed="true"] { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
+.lesson details.pp { margin: 0 0 .5rem; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); background: none; box-shadow: none; }
+.lesson details.pp > summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .7rem; padding: .7rem 1rem; cursor: pointer; list-style: none; font-weight: 400; }
+.lesson details.pp > summary::-webkit-details-marker { display: none; }
+.lesson details.pp > summary::before { content: none; }
+.lesson details.pp > summary b { color: var(--text-strong); }
+.lesson details.pp > summary span { font-size: .88rem; color: var(--text-muted); }
+.lesson details.pp[open] > summary { color: var(--ui); }
+.lesson details.pp[open] > summary b { color: var(--ui); }
+.lesson details.pp > :not(summary) { margin-left: 1rem; margin-right: 1rem; }
+.lesson .pp pre.prompt, .lesson .pp pre.prompt code, .lesson .pp pre.prompt code span { font-family: inherit; }
+.pp pre.prompt { margin-top: 0; padding-top: 1rem; }
+.lesson details.pp:not(.pp-more) > summary { position: relative; flex-direction: column; padding-right: 6.5rem; }
+.pp .prompt-copy { top: 50%; right: .9rem; transform: translateY(-50%); padding: .35rem 1.1rem; background: var(--ui); border-color: var(--ui); color: var(--ui-on); font-weight: 700; }
+.pp-lvl, .pp-slot { color: var(--ui); font-weight: 600; }
+pre.prompt { position: relative; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .92rem; line-height: 1.75; padding-top: 2.3rem; }
+pre.prompt code { font-family: inherit; font-size: inherit; white-space: inherit; }
+.about-content pre.prompt, .about-content pre.prompt code { font-family: inherit; }
+.about-content pre.prompt code { padding: 0; background: none; }
+.prompt-copy { position: absolute; top: .45rem; right: .5rem; font: inherit; font-size: .8rem; line-height: 1.4; padding: .15rem .7rem; border-radius: 12px; border: 1px solid var(--border, #ccc); background: var(--card-bg, transparent); color: var(--ui); cursor: pointer; }
+.prompt-copy:hover { border-color: var(--ui); }
+

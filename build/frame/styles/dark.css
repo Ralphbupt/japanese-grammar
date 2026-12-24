@@ -1,0 +1,13 @@
+/* ─── Dark mode: "sumi" ───
+   Ink-black paper, paper-coloured text, the same vermilion pen and an ink
+   that turns into paper: primary buttons are paper on ink, links a washed
+   indigo so they still read apart from body text. Everything else follows
+   from the tokens, so the rules below stay few. Written once (DARK_VARS /
+   darkRules) for both the OS preference and the manual choice. */
+@media (prefers-color-scheme: dark) {
+  :root:not(.theme-light) {%%DARK_VARS%%}
+%%DARK_RULES :root:not(.theme-light)%%
+}
+html.theme-dark {%%DARK_VARS%%}
+%%DARK_RULES html.theme-dark%%
+

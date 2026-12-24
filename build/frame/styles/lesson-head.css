@@ -1,0 +1,59 @@
+/* Lesson header (presentLessonH1): a small kicker, the topic as the title,
+   the lesson's patterns as a row of chips. */
+.ext-hint { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .6rem; margin: .8rem 0; padding: .5rem .5rem .5rem .9rem; border: 1px solid var(--border); border-radius: 10px; font-size: .86rem; color: var(--text-muted); }
+.ext-hint[hidden] { display: none; }
+.ext-hint a { color: var(--link); font-weight: 600; }
+.ext-hint-x { margin-left: auto; width: 1.9rem; height: 1.9rem; border: 0; border-radius: 50%; background: none; color: var(--text-muted); font-size: 1.15rem; line-height: 1; cursor: pointer; }
+.ext-hint-x:hover { background: var(--surface-2); color: var(--text); }
+@media print { .ext-hint { display: none !important; } }
+.lesson-kicker { margin: 0 0 .3rem; font-size: .78rem; font-weight: 600; letter-spacing: .06em; color: var(--text-muted); }
+.h1-topic { display: block; }
+.h1-pats { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; font-size: .9rem; font-weight: 500; line-height: 1.4; }
+.h1-sub { display: block; margin-top: .45rem; font-size: .9rem; font-weight: 400; color: var(--text-muted); }
+.h1-pat { display: inline-block; padding: .2rem .65rem; border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--card-bg); color: var(--text-strong); }
+/* Grammar point headings (presentPointHeadings): number in red pen, the
+   pattern at heading size, its gloss smaller and muted. */
+.gp-num { color: var(--accent); font-variant-numeric: tabular-nums; }
+.gp-pat { font-weight: 700; }
+.gp-gloss { font-size: .66em; font-weight: 400; color: var(--text-muted); margin-left: .25em; letter-spacing: 0; }
+@media (max-width: 768px) {
+  .gp-gloss { display: block; margin: .15rem 0 0; line-height: 1.5; }
+}
+/* Vocabulary folded under one quiet row (presentVocab) */
+details.vocab-fold { background: none; border-radius: 0; padding: 0; margin: 1.4rem 0 1rem; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+details.vocab-fold > summary { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 .3rem; padding: .55rem .15rem; list-style: none; font-weight: 400; color: var(--text-muted); }
+details.vocab-fold > summary::-webkit-details-marker { display: none; }
+details.vocab-fold > summary::before { content: "›"; display: inline-block; width: .9em; color: var(--text-muted); transition: transform var(--transition); }
+details.vocab-fold[open] > summary::before { transform: rotate(90deg); }
+details.vocab-fold > summary h2 { display: inline; margin: 0; font-size: .95rem; font-weight: 600; color: var(--text-strong); }
+details.vocab-fold > summary:hover h2 { color: var(--link); }
+.vocab-count { font-size: .85rem; }
+details.vocab-fold > .table-scroll { margin-top: 0; }
+/* A short taught pattern in an example never splits across lines */
+li[data-ex] strong.nobr { white-space: nowrap; }
+
+/* Details */
+details {
+  background: var(--surface-2); border-radius: var(--radius);
+  padding: .5rem 1rem; margin: .8rem 0;
+}
+summary {
+  cursor: pointer; font-weight: 600; color: var(--text-strong);
+  padding: .2rem 0;
+}
+
+summary::marker { color: var(--ui); }
+summary:hover { color: var(--link); }
+
+/* Page footer */
+.site-footer {
+  margin-top: 3rem; padding-top: 1.2rem;
+  border-top: 1px solid var(--border);
+  text-align: center; font-size: .8rem; color: var(--text-muted);
+}
+.site-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.2rem; }
+.site-footer .sf-legal { margin-top: .45rem; font-size: .72rem; gap: .25rem 1rem; opacity: .85; }
+.site-footer a { color: inherit; text-decoration: none; white-space: nowrap; }
+.site-footer a:hover { color: var(--link); }
+.site-footer p { margin: .5rem 0 0; }
+

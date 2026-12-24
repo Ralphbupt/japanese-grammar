@@ -1,0 +1,60 @@
+/* Narrow screens: no right margin on content */
+@media (max-width: 900px) {
+  #content { margin-right: 0; }
+}
+
+/* Mobile: sidebar expands as overlay; content stays full width. */
+#sb-backdrop, #m-bar { display: none; }
+@media (max-width: 768px) {
+  /* The phone bar (2026-12-19): 52px; ☰ (the sidebar's own button, laid over its left end), logo, level,
+     then search / furigana on practice pages / account at the right. Every target is 44px. */
+  :root { --mbar-h: 52px; }
+  #m-bar {
+    display: flex; align-items: center; gap: 0;
+    position: fixed; top: 0; left: 0; right: 0; height: calc(var(--mbar-h) + var(--sat)); z-index: 90; box-sizing: border-box;
+    padding: var(--sat) calc(4px + var(--sar)) 0 calc(50px + var(--sal)); background: var(--bg); border-bottom: 1px solid var(--border);
+    transition: transform var(--transition-slow);
+  }
+  #m-logo { display: flex; align-items: center; flex: none; min-height: 44px; padding: 0 .35rem 0 .15rem; color: var(--text-strong); font-size: 1.02rem; font-weight: 700; letter-spacing: -.01em; text-decoration: none; }
+  #m-logo .seal-mark { flex: none; margin-right: .4rem; }
+  #m-lv { position: relative; flex: none; margin-left: .2rem; }
+  #m-lvb { position: relative; display: flex; align-items: center; gap: .3rem; height: 34px; padding: 0 .5rem 0 .65rem; border: 1px solid var(--border); border-radius: var(--radius); background: none; color: var(--text-strong); font: inherit; font-size: .9rem; line-height: 1; cursor: pointer; }
+  #m-lvb::before { content: ""; position: absolute; inset: -5px -2px; }
+  #m-lvb .nav-caret { font-size: .72rem; color: var(--text-muted); transition: transform var(--transition-fast, .15s); }
+  #m-lvb[aria-expanded="true"] { border-color: var(--ui); }
+  #m-lvb[aria-expanded="true"] .nav-caret { transform: rotate(180deg); }
+  #m-lvs { position: absolute; top: calc(100% + .55rem); left: 0; min-width: 11.5rem; padding: .35rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); box-shadow: var(--shadow-md); }
+  #m-lvs[hidden] { display: none; }
+  #m-lvs button { display: block; width: 100%; min-height: 44px; padding: 0 .7rem; border: 0; border-radius: var(--radius); background: none; color: var(--text); font: inherit; font-size: .92rem; text-align: left; white-space: nowrap; cursor: pointer; }
+  #m-lvs button b { display: inline-block; min-width: 1.9rem; }
+  #m-lvs [aria-pressed="true"] { color: var(--ui); background: var(--ui-soft); }
+  .m-sp { flex: 1; min-width: 0; }
+  .m-btn { display: flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; padding: 0; border: 0; border-radius: var(--radius-sm); background: none; color: var(--text-muted); cursor: pointer; }
+  .m-btn[hidden] { display: none; }
+  .m-btn svg { width: 21px; height: 21px; }
+  .m-btn:active { background: var(--chip-bg); }
+  /* ☰ sits in the bar's left end: flat, and slides away with it. */
+  #sidebar.collapsed #menu-toggle { background: transparent; box-shadow: none; }
+  #sidebar #menu-toggle { width: 44px; height: 44px; }
+  .nav-tools { padding: var(--sat) 4px 0 calc(4px + var(--sal)); transition: width var(--transition-slow), transform var(--transition-slow); }
+  #sidebar.collapsed .nav-tools { width: calc(52px + var(--sal)); }
+  .nav-tool-extra { display: none !important; }
+  /* the open drawer's top row: ☰, the logo, and 问 AI at its right end on pages that have the panel */
+  body.has-ai #sidebar:not(.collapsed) .nav-tool-ai { display: flex !important; width: 44px; height: 44px; max-width: none; margin-left: auto; }
+  #sidebar .nav-header .logo-tld { display: none; }
+  html.mbar-hidden #m-bar, html.mbar-hidden #sidebar.collapsed .nav-tools { transform: translateY(-100%); }
+  html .q-mockbar { transition: top var(--transition-slow); }
+  html:not(.mbar-hidden) .q-mockbar { top: calc(var(--mbar-h) + var(--sat)); }
+  html.mbar-hidden .q-mockbar { top: var(--sat); }
+  #sidebar:not(.collapsed) {
+    box-shadow: 2px 0 16px rgba(0,0,0,.25);
+  }
+  body:not(.sidebar-collapsed) #sb-backdrop { display: block; position: fixed; inset: 0; z-index: 99; background: rgba(0,0,0,.35); }
+  html.sb-lock, html.sb-lock body { overflow: hidden; }
+  #content { margin-left: 0 !important; margin-right: 0; padding: calc(var(--mbar-h) + .5rem + var(--sat)) max(1rem, var(--sar)) calc(4rem + var(--sab)) max(1rem, var(--sal)); }
+}
+/* a narrow phone: the logo is its seal alone — below 380px on practice pages, which have a third button */
+@media (max-width: 379px) { body:has(#quiz-app) #m-logo .m-logo-t { display: none; } body:has(#quiz-app) #m-logo .seal-mark { margin-right: 0; } }
+@media (max-width: 349px) { #m-logo .m-logo-t { display: none; } #m-logo .seal-mark { margin-right: 0; }
+}
+
