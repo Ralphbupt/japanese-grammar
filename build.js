@@ -10342,10 +10342,12 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-bar i { display: block; height: 100%; min-width: 3px; background: var(--ui); }
 .hd-prep .hd-bar i { background: color-mix(in srgb, var(--ui) 45%, transparent); }
 .hd-prep .hd-bar u { display: block; height: 100%; background: var(--ui); }
-.hd-cast { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 1.5rem; margin-top: .8rem; padding-top: .5rem; border-top: 1px solid var(--border); font-size: .92rem; }
-.hd-cast p { flex: 1 1 16rem; margin: 0; line-height: 1.6; color: var(--text-strong); }
+.hd-cast { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0 1rem; margin-top: .8rem; padding-top: .5rem; border-top: 1px solid var(--border); font-size: .92rem; line-height: 1.6; }
+.hd-cast p { margin: 0; color: var(--text-strong); }
 .hd-cast p b { font-variant-numeric: tabular-nums; }
-.hd-cast small { margin-left: .5rem; font-size: .86rem; color: var(--text-muted); }
+.hd-cast small { grid-column: 2; font-size: .86rem; color: var(--text-muted); }
+.hd-cast .hd-adj { grid-column: 3; }
+@media (max-width: 1100px) { .hd-cast { grid-template-columns: minmax(0, 1fr) auto; } .hd-cast small { grid-column: 1; grid-row: 2; } .hd-cast .hd-adj { grid-column: 2; } }
 .hd-adj { min-height: 2.4rem; }
 .hd-bank { display: grid; grid-template-columns: auto minmax(5rem, 1fr); align-items: center; gap: .3rem 1.2rem; margin-top: .9rem; padding-top: .7rem; border-top: 1px solid var(--border); font-size: .86rem; color: var(--text-muted); }
 .hd-bank b { color: var(--text-strong); }
@@ -10472,29 +10474,28 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
   .hd-task .hd-okay { grid-column: 2; grid-row: 1; justify-self: end; }
   .hd-task .hd-again { grid-column: 2; grid-row: 2; justify-self: end; }
   @media (max-width: 350px) { .hd-task h3 { gap: .45rem; font-size: .92rem; } .hd-act .hd-btn { padding: 0 .65rem; } }
-  .hd-goal-t { gap: 0 1rem; }
-  .hd-cd { grid-row: 1; }
-  .hd-when { grid-column: 1 / -1; }
   .hd-goal-t > div { min-width: 0; }
-  .hd-goal .hd-ex { font-size: 1rem; }
-  .hd-ex strong { font-size: 1.45rem; }
+  .hd-goal .hd-ex { gap: 0 .45rem; margin: 0; font-size: .88rem; }
+  .hd-ex strong { font-size: 1.35rem; }
   .hd-j { display: none; }
   .hd-when { gap: 0 .9rem; font-size: .84rem; }
-  .hd-when a, .hd-when button, .hd-adj { min-height: 44px; }
-  .hd-cd { font-size: .8rem; }
-  .hd-prep { grid-template-columns: minmax(0, 1fr); gap: .55rem; margin-top: .2rem; }
-  .hd-prep > div { gap: .15rem .6rem; }
-  .hd-prep h3, .hd-prep p { font-size: .86rem; }
-  html[lang="en"] .hd-prep :is(h3, p) { font-size: .8rem; }
-  .hd-cast { gap: 0 .6rem; margin-top: .7rem; font-size: .86rem; }
-  .hd-cast p { padding-top: .2rem; }
-  html:not([lang="en"]) .hd-cast p { flex-basis: 0; }
-  .hd-cast small { display: block; margin: 0; font-size: .84rem; }
+  .hd-when a, .hd-when button { min-height: 44px; }
+  .hd-goal-t { gap: 0 .8rem; }
+  .hd-cd { grid-row: 1; font-size: .74rem; }
+  .hd-when { grid-column: 1 / -1; }
+  .hd-prep { grid-template-columns: minmax(0, 1fr); gap: .5rem; margin-top: 0; }
+  .hd-prep > div { gap: .1rem .6rem; }
+  .hd-prep h3, .hd-prep p { font-size: .86rem; line-height: 1.5; }
+  html[lang="en"] .hd-prep :is(h3, p) { font-size: .78rem; }
+  html[lang="en"] .hd-prep small { font-size: .7rem; }
+  .hd-cast { grid-template-columns: minmax(0, 1fr) auto; gap: 0 .5rem; margin-top: .6rem; padding-top: .1rem; font-size: .83rem; line-height: 1.45; }
+  .hd-cast small { grid-column: 1 / -1; grid-row: 2; font-size: .82rem; line-height: 1.5; }
+  .hd-cast .hd-adj { grid-column: 2; min-height: 44px; }
   .hd-nav { grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .75rem; }
   .hd-navc { gap: .6rem; padding: .7rem .8rem; }
   .hd-navc small { white-space: normal; }
   .hd-navc > i { display: none; }
-  .hd-cd b { margin: 0 .1rem; font-size: 2.1rem; }
+  .hd-cd b { margin: 0 .05rem; font-size: 1.9rem; }
   .hd-more { display: inline-flex; align-items: center; min-height: 44px; }
   .hd-prog-h { align-items: center; margin-bottom: .3rem; }
 }
