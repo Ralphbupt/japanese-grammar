@@ -11,6 +11,8 @@
 - `mine/` — the reader's own pages: word list, progress, review, missed questions, discussion
 - `home.js`, `start.js`, `out/` — the home page; the start of a build; sitemap, feeds, redirects, pictures
 
+The practice app `site/quiz/` is written in parts too and joined into one `/quiz.js` (`site/quiz/index.js`).
+
 A new page goes into the folder of its subject, its step (if it is a new one) into the list in `build.js`. The order matters: the discussion page lists every page written before it.
 
 After moving code, build before and after with the same settings and compare the two `dist/` folders file by file (`DISCUSS_FETCH=0`, so the discussion's threads don't change between the two).

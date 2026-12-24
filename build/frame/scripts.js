@@ -1,6 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const { ROOT, SITE_PATH, GOOGLE_CLIENT_ID, EMAIL_LOGIN } = require("../config");
+const { quizSource } = require("../../site/quiz");
 
 // Conservative CSS minifier for the inline stylesheet: drops comments and
 // collapses whitespace around { } ; , — never touches ':' or '>' (descendant
@@ -48,7 +49,7 @@ const AI_SCRIPT = `<script src="${SITE_PATH}ai-assistant.js?v=${AI_JS_HASH}" def
 const PLAN_JS_SRC = fs.readFileSync(path.join(ROOT, "site", "plan.js"), "utf-8");   // 学习计划, fetched by today.js openPlan()
 const WORD_STATE_JS = fs.readFileSync(path.join(ROOT, "site", "word-state.js"), "utf-8").replace(/^\/\*[\s\S]*?\*\/\n/, "");   // window.jpWords, in front of every script that touches words
 const TODAY_JS_SRC = WORD_STATE_JS + fs.readFileSync(path.join(ROOT, "site", "today.js"), "utf-8").replace("%%PLAN_JS%%", `${SITE_PATH}plan.js?v=${require("crypto").createHash("sha1").update(PLAN_JS_SRC).digest("hex").slice(0, 8)}`);
-const QUIZ_JS_SRC = TODAY_JS_SRC + fs.readFileSync(path.join(ROOT, "site", "quiz.js"), "utf-8");
+const QUIZ_JS_SRC = TODAY_JS_SRC + quizSource();
 const QUIZ_JS_HASH = require("crypto").createHash("md5").update(QUIZ_JS_SRC).digest("hex").slice(0, 8);
 const QUIZ_CSS = fs.readFileSync(path.join(ROOT, "site", "quiz.css"), "utf-8");
 // Optional sign-in + progress sync, on every page
