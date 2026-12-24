@@ -25,7 +25,7 @@
  * a slip does not come back until every one has been drawn. The slips (questions/slips/slips.json →
  * /quiz/slips.json, rows [id, kind, ja, reading, zh, en, note zh, note en]) are fetched on the draw, or on
  * load once today's is drawn. The speaker is the shared word-audio button (via slip). GA slip_draw {id, k, n}.
- * The page holds both languages: hrefs follow body.lang-en. GA home_dash {full, rows, tm, slip}, home_dash_go {to, lv}. */
+ * The page holds both languages: hrefs follow body.lang-en. GA home_dash {full, start, rows, tm, slip}, home_dash_go {to, lv}. */
 (function () {
   var el = document.getElementById('home-dash'), T = window.jpToday;
   if (!el || !T) return;
@@ -263,7 +263,7 @@
     var os = otherSet(R.sets, lv), mk = R.xs.filter(function (x) { return x.to === 'mock' && x.lv === lv; })[0], xs = [courseRow(lv)];
     if (os) xs.push({ to: os.to, href: os.href, ic: os.ic, h: os.h, p: os.p, go: ['继续练习', 'Continue'] });
     if (mk) xs.push({ to: 'mock', href: mk.href, ic: 'mock', h: mk.h, p: mk.p, go: ['继续作答', 'Continue'] });
-    return { tos: xs.map(function (x) { return x.to; }), h: '<section class="hd-cont"><h2>' + b('继续学习', 'Carry on') + '</h2><div class="hd-nav">' + xs.map(function (x) {
+    return { tos: xs.map(function (x) { return x.to; }), h: '<section class="hd-cont"><h2>' + (xs.length > 1 || lessonAt(lv) ? b('继续学习', 'Carry on') : b('按课程学', 'Follow the lessons')) + '</h2><div class="hd-nav">' + xs.map(function (x) {
       return a(x.href, x.to, 'hd-navc', ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i>' + b(x.go[0], x.go[1]) + '\u00a0→</i>'); }).join('') + '</div></section>' };
   }
   function todayHtml(S, R) {
@@ -291,15 +291,15 @@
   // How much of the level's question bank has been tried: coverage, not how ready the reader is, and named so.
   function bankHtml(lv) {
     var c = T.count(lv); if (!c) return '';
-    return '<div class="hd-bank"><span>' + b(lv + ' 题库做过 <b>' + num(c[0]) + '</b> / ' + num(c[1]) + ' 题', '<b>' + num(c[0]) + '</b> of ' + num(c[1]) + ' ' + lv + ' questions tried') + '</span><span class="hd-bar">' + (c[0] ? '<i style="width:' + (c[0] * 100 / c[1]).toFixed(1) + '%"></i>' : '') + '</span></div>';
+    return '<div class="hd-bank"><span>' + b(lv + ' 题库做过 <b>' + num(c[0]) + '</b> / ' + num(c[1]) + ' 题', '<b>' + num(c[0]) + '</b> of ' + num(c[1]) + ' ' + lv + ' questions tried') + '</span><small>' + b('做过就算，不分对错', 'right or wrong') + '</small></div>';
   }
   function weekHtml(S, lv) {
     var D = S.days, xs = [], sum = 0, mx = 1, st = 0, i, d, k, key = function (x) { return x.getFullYear() + '-' + ('0' + (x.getMonth() + 1)).slice(-2) + '-' + ('0' + x.getDate()).slice(-2); };
-    var tm = ls('jp_time') || {}, devs = [tm.d || {}], by = {}, tsum = 0, tmx = 1, j, c, t, cats;
+    var tm = ls('jp_time') || {}, devs = [tm.d || {}], tsum = 0, tmx = 1, j, c, t;
     for (k in (tm.o || {})) devs.push(tm.o[k] || {});
     for (i = 6; i >= 0; i--) {
       d = new Date(); d.setDate(d.getDate() - i); k = D[key(d)] || 0; t = 0;
-      for (j = 0; j < devs.length; j++) { c = devs[j][key(d)] || {}; for (var n in c) if (TC[n]) { t += +c[n] || 0; by[n] = (by[n] || 0) + (+c[n] || 0); } }
+      for (j = 0; j < devs.length; j++) { c = devs[j][key(d)] || {}; for (var n in c) if (TC[n]) t += +c[n] || 0; }
       xs.push([d.getDay(), k, t, (d.getMonth() + 1) + '-' + d.getDate()]); sum += k; mx = Math.max(mx, k); tsum += t; tmx = Math.max(tmx, t);
     }
     // 打卡: a day counts once a question was answered or a minute was studied (as jpTime does)
@@ -307,20 +307,21 @@
     d = new Date(); if (!today) d.setDate(d.getDate() - 1);
     while (ck(d)) { st++; d.setDate(d.getDate() - 1); }
     var timed = tsum >= 60;   // a minute of study recorded: the bars show time, not answers
-    cats = Object.keys(by).filter(function (n) { return by[n] >= 30; }).sort(function (a, z) { return by[z] - by[a]; });
+    // Three or four figures, every level together; what the time went on and the months are on /progress/ (aileen, B6, 2026-12-25)
     var stat = function (k, v, x) { return '<div><dt>' + k + '</dt><dd>' + v + '</dd>' + (x ? '<small>' + x + '</small>' : '') + '</div>'; };
-    return '<section class="hd-card hd-prog"><div class="hd-prog-h"><h2>' + b('学习进度', 'Progress') + '</h2>' + a('progress/#time', 'progress', 'hd-more', b('查看全部进度', 'All progress') + ' →') + '</div>' +
-      '<div class="hd-prog-b"><dl class="hd-stats">' + (timed ? stat(b('近 7 天学习', 'Study, last 7 days'), dur(tsum, 1)) : '') +
-      stat(b('近 7 天做题', 'Answers, last 7 days'), b('<b>' + sum + '</b> 题', '<b>' + sum + '</b>')) +
-      stat(b('今日打卡', 'Today'), '<span class="hd-ck' + (today ? ' on' : '') + '">' + (today ? b('✓ 已打卡', '✓ Studied') : b('还没打卡', 'Not yet')) + '</span>',
-        st > 1 ? b('连续 ' + st + ' 天', st + ' days in a row') : today ? '' : b('答一题或学一分钟就算', 'One question or one minute counts')) + '</dl>' +
+    var n7 = 0, td = xs[6][2]; for (i = 0; i < 7; i++) { d = new Date(); d.setDate(d.getDate() - i); if (ck(d)) n7++; }
+    var head = '<section class="hd-card hd-prog"' + (timed ? ' data-tm' : '') + '><div class="hd-prog-h"><h2>' + b('学习进度', 'Progress') + (n7 ? ' <small>' + b('所有级别', 'all levels') + '</small>' : '') + '</h2>' + a('progress/#time', 'progress', 'hd-more', b('查看全部进度', 'All progress') + ' →') + '</div>';
+    if (!n7) return head + '<p class="hd-sub hd-prog-0">' + b('最近 7 天还没有学习记录。学一分钟或答一道题，这里就会开始记录。', 'Nothing in the last 7 days. One minute of study or one question starts the record.') + '</p>' + bankHtml(lv) + '</section>';
+    return head + '<div class="hd-prog-b"><dl class="hd-stats">' +
+      (st ? stat(b('连续学习', 'In a row'), b('<b>' + st + '</b> 天', '<b>' + st + '</b> day' + (st > 1 ? 's' : '')), today ? b('今天已打卡', 'Today is counted') : b('今天还没学', 'Not yet today'))
+        : stat(b('近 7 天', 'Last 7 days'), b('学了 <b>' + n7 + '</b> 天', '<b>' + n7 + '</b> day' + (n7 > 1 ? 's' : '')), b('今天还没学', 'Not yet today'))) +
+      (timed ? stat(b('今日学习时间', 'Time today'), td >= 60 ? dur(td, 1) : '<span class="hd-ck">' + (td ? b('不到 1 分', 'Under 1 min') : '—') + '</span>') + stat(b('近 7 天学习时间', 'Time, 7 days'), dur(tsum, 1)) : '') +
+      stat(b('近 7 天答题', 'Answers, 7 days'), b('<b>' + num(sum) + '</b> 题', '<b>' + num(sum) + '</b>'), xs[6][1] ? b('今天 ' + xs[6][1] + ' 题', xs[6][1] + ' today') : '') + '</dl>' +
       '<div class="hd-chart"><div class="hd-week">' + xs.map(function (x, i) {
         var v = timed ? x[2] : x[1], top = timed ? tmx : mx, tip = x[3] + (x[2] >= 30 ? ' · ' + mins(x[2]) + ' min' : '') + ' · ' + x[1] + ' Q';
-        return '<span' + (i === 6 ? ' class="now"' : '') + ' title="' + tip + '"><small>' + (v ? (timed ? mins(v) : v) : '') + '</small><i style="height:' + (v ? Math.max(.25, v * 2.2 / top).toFixed(2) : 0) + 'rem"></i><em>' + b('日一二三四五六'.charAt(x[0]), 'SMTWTFS'.charAt(x[0])) + '</em></span>'; }).join('') + '</div>' +
-      '<p class="hd-cap">' + (timed ? b('每天的学习时间（分钟）', 'Minutes of study a day') : b('每天做的题数', 'Answers a day')) + '</p></div></div>' +
-      (timed && cats.length || today || st ? '<div class="hd-prog-f">' + (timed && cats.length ? '<ul class="hd-time">' + cats.slice(0, 5).map(function (n) {
-        return '<li><span>' + b(TC[n][0], TC[n][1]) + '</span><i><u style="width:' + Math.max(3, Math.round(by[n] * 100 / by[cats[0]])) + '%"></u></i><em>' + dur(by[n]) + '</em></li>'; }).join('') + '</ul>' : '<span></span>') +
-        (today || st ? '<button type="button" class="hd-btn" data-ckshare>' + b('分享打卡', 'Share') + '</button>' : '') + '</div>' : '') + bankHtml(lv) + '</section>';
+        return '<span' + (i === 6 ? ' class="now"' : '') + ' title="' + tip + '"><small>' + (v ? (timed ? mins(v) : v) : '') + '</small><i style="height:' + (v ? Math.max(.2, v * 1.6 / top).toFixed(2) : 0) + 'rem"></i><em>' + b('日一二三四五六'.charAt(x[0]), 'SMTWTFS'.charAt(x[0])) + '</em></span>'; }).join('') + '</div>' +
+      '<p class="hd-cap">' + (timed ? b('每天学习的分钟数', 'Minutes a day') : b('每天答的题数', 'Answers a day')) + '</p></div></div>' +
+      '<div class="hd-prog-f">' + (bankHtml(lv) || '<span></span>') + '<button type="button" class="hd-more hd-share" data-ckshare>' + b('分享打卡', 'Share') + '</button></div></section>';
   }
   var SL = null, slWait = null, slNew = false, KIND = { kotowaza: ['谚语', 'Proverb'], yoji: ['四字熟语', 'Four-character idiom'], kanyou: ['惯用表达', 'Set phrase'], hitokoto: ['一句话', 'A word for today'] };
   var SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
@@ -349,9 +350,16 @@
       if (window.gaEvent) window.gaEvent('slip_draw', { id: x[0], k: x[1], n: seen.length });
     });
   }
+  // A new reader who has picked a level in the introduction (jp_start, this browser; HOME_PICK_JS in build.js): the same
+  // tasks as everyone's, no figures of nothing. With the first thing studied it is the page above, by itself (B7, aileen).
+  function startHtml(S, lv, TD, CO) {
+    return '<h1 tabindex="-1">' + b('今天学点什么？', 'What’s on for today?') + '</h1><p class="hd-first">' + b('从 ' + lv + ' 开始。先做哪一项都可以，每天学多少在「学习计划」里改。', 'Starting with ' + lv + '. Begin with any of these; the study plan sets how much a day.') +
+      ' <button type="button" data-restart>' + b('重新选级别', 'Pick another level') + '</button></p>' + (lv === 'N5' ? '<p class="hd-first">' + b('还不认识假名？', 'Can’t read kana yet? ') + a('lesson00/', 'kana', '', b('先看五十音图', 'Start with the kana chart') + ' →') + '</p>' : '') +
+      '<div class="hd-grid">' + TD.h + CO.h + goalHtml(S) + '</div>';
+  }
   function render() {
     var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : foc && el.contains(foc) && foc.hasAttribute('data-oth') ? '[data-oth]' : foc && el.contains(foc) && foc.hasAttribute('data-plan') ? '[data-plan="' + foc.getAttribute('data-plan') + '"]' : '';
-    var S = T.state(), L = ls('jp_last_lesson'), has = T.studied(S);
+    var S = T.state(), L = ls('jp_last_lesson'), done = T.studied(S), start = !done && LV.indexOf(localStorage.getItem('jp_start')) >= 0, has = done || start;
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
     if (!has && !(L && L.id)) { el.hidden = true; return; }
@@ -360,12 +368,13 @@
     if (has) document.documentElement.setAttribute('data-hlv', R.lv);
     var TD = has ? todayHtml(S, R) : null, CO = has ? goOnHtml(R, R.lv) : null;
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
+    else if (start) el.innerHTML = startHtml(S, R.lv, TD, CO);
     else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + weekHtml(S, R.lv) + slipHtml() + '</div>';
     el.hidden = false;
     links();
     if (was && (was = el.querySelector(was))) was.focus({ preventScroll: true });
     if (has && !(T.ready() && T.cards()) && !busy && !T.failed()) load();   // the first due thing came later: from the account, from another tab
-    if (!sent && T.ready() && (!has || T.cards())) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: (TD ? TD.tos.concat(CO.tos) : R.xs.map(function (x) { return x.to; })).join(','), tm: el.querySelector('.hd-time') ? 1 : 0, slip: !has ? '' : slipToday() ? 1 : 0 }); }
+    if (!sent && T.ready() && (!has || T.cards())) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: done ? 1 : 0, start: start ? 1 : 0, rows: (TD ? TD.tos.concat(CO.tos) : R.xs.map(function (x) { return x.to; })).join(','), tm: el.querySelector('.hd-prog[data-tm]') ? 1 : 0, slip: !done ? '' : slipToday() ? 1 : 0 }); }
   }
   function links() {
     var dir = document.body.classList.contains('lang-en') ? '/' : '/zh/';
@@ -407,6 +416,13 @@
   // The study plan's 设置考试目标 (from another page: /#goal): the card opened for a choice, in sight.
   function askExam() { picking = true; render(); var c = el.querySelector('.hd-goal'), f = c && c.querySelector('button'); if (!c || el.hidden) return; c.scrollIntoView({ block: 'center' }); if (f) f.focus({ preventScroll: true }); }
   if (location.hash === '#goal') { history.replaceState(history.state, '', location.pathname + location.search); setTimeout(askExam, 0); }
+  addEventListener('jp-start', function () { sent = false; render(); scrollTo(0, 0); var h = el.querySelector('h1'); if (h) h.focus({ preventScroll: true }); });
+  el.addEventListener('click', function (e) {
+    if (!e.target.closest('[data-restart]')) return;
+    localStorage.removeItem('jp_start'); render(); scrollTo(0, 0);
+    var p = document.querySelector('.pick-lv'); if (p) p.focus({ preventScroll: true });
+    if (window.gaEvent) window.gaEvent('home_pick', { level: 'again' });
+  });
   addEventListener('jp-lv', render);   // the sidebar's level changed
   // The level's modules below the panel (#home-lv): links go to the reader's language like the panel's
   // own (set as the pointer or the keyboard reaches them: the section comes after this script), and

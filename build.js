@@ -579,7 +579,7 @@ const lessonSeenHtml = (l, next) => {
 };
 const HOME_TRY_IDS = { N5: "n5-l08-007", N4: "n4-l31-016", N3: "n3-l58-023", N2: "n2-l59-001", N1: "n1-l83-011" };
 // Home page, first screen: "Which level?" with a button per level straight
-// into that level's daily set (A/B `pick`, launched 2026-11-25; was drawn by
+// into the day's tasks of that level, on the same page (B7, 2026-12-25; before: into its daily set. A/B `pick`, launched 2026-11-25; was drawn by
 // ab.js after first paint, which moved the whole page: CLS 0.27).
 const HOME_PICK_LV = [
   ["N5", "入门", "五十音、基础句型", "Beginner", "kana and basic sentences"],
@@ -588,18 +588,11 @@ const HOME_PICK_LV = [
   ["N2", "中高级", "新闻、职场", "Upper-intermediate", "news and work"],
   ["N1", "高级", "论说文、抽象话题", "Advanced", "essays and abstract topics"],
 ];
-// The set a level button starts is the practice page's daily set: its default size is read from quiz.js
-// (the text said 10 while the set had 5); a reader who chose another size gets theirs (HOME_PICK_JS).
-const QUIZ_SET_SIZE = (() => {
-  const m = /function setSize\(\) \{ return S\.prefs\.size \|\| (\d+); \}/.exec(fs.readFileSync(path.join(__dirname, "site", "quiz.js"), "utf-8"));
-  if (!m) throw new Error("build.js: quiz.js's default set size not found (setSize)");
-  return +m[1];
-})();
 const homePickHtml = () => {
   const B = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
-  return `<div class="pick"><p class="pick-q">${B("你在准备哪一级？", "Which JLPT level are you studying for?")}</p><div class="pick-lvs">` +
+  return `<div class="pick"><p class="pick-q">${B("今天学点什么？先选一个级别", "What’s on for today? Pick your level")}</p><div class="pick-lvs">` +
     HOME_PICK_LV.map((l) => `<a class="pick-lv" data-lv="${l[0]}" href="${l[0].toLowerCase()}-practice/#start=daily"><b>${l[0]}</b><span class="pick-n">${B(l[1], l[3])}</span><span class="pick-d">${B(l[2], l[4])}</span></a>`).join("") +
-    `</div><p class="pick-more">${B(`点一下直接开始 <span class="pick-size">${QUIZ_SET_SIZE}</span> 道题，每题都有解析。还不确定？`, `One tap starts <span class="pick-size">${QUIZ_SET_SIZE}</span> questions, each explained. Not sure? `)}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a><br>${B("还不认识假名？", "Can't read kana yet? ")}<a href="lesson00/">${B("看五十音图，点一下听发音", "Open the kana chart and tap to hear each sound")}</a></p></div>`;
+    `</div><p class="pick-more">${B(`背单词、背语法、做题都可以，不用注册，每天学多少自己定。还不确定？`, `Words, grammar or questions, no account needed, and you set how much a day. Not sure? `)}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a><br>${B("还不认识假名？", "Can't read kana yet? ")}<a href="lesson00/">${B("看五十音图，点一下听发音", "Open the kana chart and tap to hear each sound")}</a></p></div>`;
 };
 // Runs inline right after the buttons (before first paint): marks the level
 // the reader practised last; clicks go to the /zh/ pages for Chinese readers.
@@ -609,8 +602,6 @@ const HOME_PICK_JS = `(function(){
   try { S = JSON.parse(localStorage.getItem('jp_quiz_v1')); } catch (e) {}
   var A = (S && S.answers) || {};
   for (var id in A) { var a = A[id], x = a && a[a.length - 1], m = /^n([1-5])-/.exec(id); if (m && x && x.t > lt) { lt = x.t; last = 'N' + m[1]; } }
-  var sz = S && S.prefs && +S.prefs.size;   // the reader's own set size, when they chose one on a practice page
-  if (sz > 0) [].forEach.call(box.querySelectorAll('.pick-size'), function (x) { x.textContent = sz; });
   var b = box.querySelector('.pick-lv[data-lv="' + last + '"]');
   if (b) { b.classList.add('pick-last'); b.insertAdjacentHTML('beforeend', '<span class="pick-tag"><span class="lang-zh">上次</span><span class="lang-en">Last time</span></span>'); }
   box.addEventListener('click', function (e) {
@@ -621,7 +612,11 @@ const HOME_PICK_JS = `(function(){
       var lv = a.getAttribute('data-lv');
       try { localStorage.setItem('jp_home_lv', lv); } catch (x) {}
       if (window.gaEvent) window.gaEvent('home_pick', { level: lv });
-      if (!en) { e.preventDefault(); location.href = '/zh/' + lv.toLowerCase() + '-practice/#start=daily'; }
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      // the day's tasks of that level, on this page (home-dash.js startHtml); without it, the level's questions
+      e.preventDefault();
+      try { localStorage.setItem('jp_start', lv); localStorage.setItem('jp_sb_lv', lv); } catch (x) { location.href = a.href; return; }
+      dispatchEvent(new CustomEvent('jp-lv')); dispatchEvent(new CustomEvent('jp-start'));
     } else if (a.classList.contains('pick-try')) {
       var t = document.getElementById('home-try');
       if (t && !t.hidden) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
@@ -10275,7 +10270,7 @@ html.has-dash[data-hlv] :is(.home-practice, .home-levels, .home-howto) { display
 html[data-hlv="N5"] .hl[data-lv="N5"], html[data-hlv="N4"] .hl[data-lv="N4"], html[data-hlv="N3"] .hl[data-lv="N3"], html[data-hlv="N2"] .hl[data-lv="N2"], html[data-hlv="N1"] .hl[data-lv="N1"] { display: grid; }
 .home-lv h2 { font-size: 1.05rem; margin: 0 0 .5rem; padding: 0; border: 0; color: var(--text-strong); }
 /* 自主学习: a line a group, not a grid of cards — everything the level has, quieter than today's tasks */
-.hl, .hl-t { grid-template-columns: 6.2rem minmax(0, 1fr); gap: 0 1rem; align-items: baseline; }
+.hl, .hl-t { grid-template-columns: 6.2rem minmax(0, 1fr); gap: 0; align-items: stretch; }
 .hl-t { display: grid; border-top: 1px solid var(--border); }
 html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: 9.2rem minmax(0, 1fr); }
 .home-lv h3 { margin: 0; padding: .55rem 0; border: 0; font-size: .92rem; font-weight: 600; line-height: 1.6; color: var(--text-muted); }
@@ -10287,6 +10282,10 @@ html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: 9.2rem minmax(0, 1fr); 
 .hl-c small { font-size: .8rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 @media (max-width: 600px) { .hl, .hl-t, html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: minmax(0, 1fr); } .home-lv h3 { padding: .7rem 0 0; font-size: .84rem; } .hl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .5rem; padding: 0 0 .5rem; } .hl h3 ~ h3 + .hl-grid { border-top: 0; } .hl-c { min-height: 44px; align-items: center; line-height: 1.4; } }
 html.has-dash .home-hero { display: none; }
+#home-dash h1:focus { outline: 0; }
+.hd-first { margin: 0 0 .7rem; font-size: .95rem; color: var(--text-muted); }
+.hd-first button { padding: .2rem 0; border: 0; background: none; color: var(--ui); font: inherit; cursor: pointer; }
+.hd-first :is(a, button) { min-height: 2rem; white-space: nowrap; }
 #home-dash { padding: 2rem 0 .6rem; }
 html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 #home-dash h1 { font-size: 1.75rem; line-height: 1.35; margin: 0 0 1.1rem; border: 0; padding: 0; color: var(--text-strong); }
@@ -10342,7 +10341,11 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-cast .hd-adj { grid-column: 3; }
 @media (max-width: 1100px) { .hd-cast { grid-template-columns: minmax(0, 1fr) auto; } .hd-cast small { grid-column: 1; grid-row: 2; } .hd-cast .hd-adj { grid-column: 2; } }
 .hd-adj { min-height: 2.4rem; }
-.hd-bank { display: grid; grid-template-columns: auto minmax(5rem, 1fr); align-items: center; gap: .3rem 1.2rem; margin-top: .9rem; padding-top: .7rem; border-top: 1px solid var(--border); font-size: .86rem; color: var(--text-muted); }
+.hd-bank { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .7rem; font-size: .88rem; color: var(--text-muted); }
+.hd-bank small { font-size: .8rem; }
+.hd-prog-0 { margin: 0 0 .5rem; }
+.hd-prog-h h2 small { margin-left: .3rem; font-size: .8rem; font-weight: 400; color: var(--text-muted); }
+button.hd-share { border: 0; background: none; font: inherit; font-size: .9rem; font-weight: 600; min-height: 2.2rem; padding: 0; cursor: pointer; }
 .hd-bank b { color: var(--text-strong); }
 .hd-pick { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .hd-pick button { padding: .42rem .85rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card-bg); color: var(--text); font: inherit; font-size: .92rem; cursor: pointer; }
@@ -10409,13 +10412,13 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
 .hd-navc b { display: block; font-size: .98rem; line-height: 1.5; color: var(--text-strong); }
 .hd-navc small { display: block; overflow: hidden; font-size: .82rem; color: var(--text-muted); text-overflow: ellipsis; white-space: nowrap; }
 .hd-navc > i { flex: none; font-size: .92rem; font-style: normal; font-weight: 600; color: var(--ui); }
-/* 学习进度: figures left, the week's bars right, what the time went on and the share button below */
+/* 学习进度: figures left, the week's bars right, the question bank and the share button below */
 .hd-prog-h { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .8rem; }
 .hd-prog-h h2 { margin: 0; }
 .hd-more { display: inline-flex; align-items: center; gap: .3rem; font-size: .9rem; font-weight: 600; color: var(--ui); text-decoration: none; white-space: nowrap; }
 .hd-more:hover { text-decoration: underline; }
-.hd-prog-b { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 19rem); gap: 1rem 2rem; align-items: center; }
-.hd-stats { display: flex; flex-wrap: wrap; gap: .8rem 2.2rem; margin: 0; }
+.hd-prog-b { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); gap: 1rem 2rem; align-items: center; }
+.hd-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.4rem, 1fr)); gap: .8rem 1.2rem; margin: 0; }
 .hd-stats dt { font-size: .82rem; color: var(--text-muted); }
 .hd-stats dd { margin: .1rem 0 0; font-size: 1rem; font-weight: 600; line-height: 1.6; color: var(--text-strong); }
 .hd-stats dd b { font-size: 1.5rem; font-variant-numeric: tabular-nums; }
@@ -10423,7 +10426,7 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
 .hd-ck { color: var(--text-muted); font-weight: 400; }
 .hd-ck.on { color: var(--text-strong); font-weight: 600; }
 .hd-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: .4rem; margin: 0 0 .3rem; }
-.hd-week > span { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 4.4rem; }
+.hd-week > span { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 3.8rem; }
 .hd-week small { font-size: .7rem; line-height: 1.5; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .hd-week i { flex: none; width: 100%; border-radius: 3px 3px 0 0; background: var(--ui); opacity: .6; }
 .hd-week .now i { opacity: 1; }
@@ -10431,11 +10434,6 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
 .hd-week em { width: 100%; padding-top: .2rem; border-top: 1px solid var(--border); text-align: center; font-style: normal; font-size: .72rem; line-height: 1.3; color: var(--text-muted); }
 .hd-cap { margin: 0; font-size: .78rem; color: var(--text-muted); }
 .hd-prog-f { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 1.5rem; margin-top: .9rem; padding-top: .8rem; border-top: 1px solid var(--border); }
-.hd-time { flex: 1 1 18rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); gap: .15rem 1.6rem; list-style: none; margin: 0; padding: 0; font-size: .88rem; }
-.hd-time li { display: grid; grid-template-columns: minmax(3.2rem, auto) 1fr auto; gap: .6rem; align-items: center; margin: 0; padding: .1rem 0; color: var(--text-muted); }
-.hd-time i { height: 6px; border-radius: 3px; background: var(--border); overflow: hidden; }
-.hd-time u { display: block; height: 100%; border-radius: 3px; background: var(--ui); opacity: .75; text-decoration: none; }
-.hd-time em { font-style: normal; color: var(--text-strong); font-variant-numeric: tabular-nums; }
 /* A reader who has only opened lessons: one card above the introduction */
 .hd-go ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
 .hd-go li { margin: 0; }
@@ -10446,11 +10444,14 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
 .hd-go a.hd-first { background: var(--ui-soft); border-color: transparent; padding: 1.1rem 1rem; }
 .hd-go a.hd-first:hover { border-color: var(--ui); }
 .hd-go a.hd-first i { padding: .5rem 1rem; border-radius: var(--radius); background: var(--ui); color: var(--ui-on); font-weight: 600; font-size: .92rem; white-space: nowrap; }
-@media (max-width: 760px) { .hd-prog-b { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1100px) { .hd-prog-b { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 600px) { .hd-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* Phones: a task's name over what there is of it, its button at the side; the question about the exam, while unanswered, goes last. Things to tap: 44px. */
 @media (max-width: 768px) { .hd-grid .hd-goal.hd-ask { order: 9; } #home-dash { padding-top: .8rem; } #home-dash h1 { font-size: 1.4rem; margin-bottom: .8rem; } .hd-grid { gap: 1.25rem; } .hd-card { padding: 1rem; } .hd-go a, .hd-go a.hd-first { gap: .6rem; padding: .8rem; } .hd-go a b { font-size: .98rem; } .hd-go a.hd-first i { padding: .45rem .75rem; } }
 @media (max-width: 600px) {
-  .hd-btn, .hd-pick button, .hd-again { min-height: 44px; }
+  .hd-btn, .hd-pick button, .hd-again, button.hd-share { min-height: 44px; }
+  .hd-ask .hd-pick:has(> :nth-child(5)):not(:has(> hr)) { display: grid; grid-template-columns: repeat(5, 1fr); width: 100%; }
+  .hd-ask .hd-pick button { padding-inline: 0; }
   .hd-task, html[lang="en"] .hd-task { grid-template-columns: minmax(0, 1fr) auto; gap: .1rem .8rem; }
   .hd-act { grid-column: 2; grid-row: 1; }
   .hd-info { grid-column: 1 / -1; }
