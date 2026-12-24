@@ -194,9 +194,9 @@ ${CSS}
 /* Hide chrome that requires JS (menu toggle, settings overlay) but
    keep the sidebar — it works on hover via pure CSS and links are root-
    relative so they navigate from any standalone page. */
-#content { --col: 1000px; margin: 0 auto !important; max-width: var(--col); }
+#content { --col: calc(1000px * var(--big)); margin: 0 auto !important; max-width: var(--col); }
 /* Wide screens: a little more room for tables; prose stays readable. */
-@media (min-width: 1500px) { #content { --col: 1120px; } }
+@media (min-width: 1500px) { #content { --col: calc(1120px * var(--big)); } }
 /* Sidebar open: centre in the space to its right, so it never covers the text. */
 @media (min-width: 769px) {
   body:not(.sidebar-collapsed) #content {
@@ -233,7 +233,7 @@ ${CSS}
 .ls-toc-btn[aria-expanded="true"] i { transform: rotate(-135deg); margin-top: .2rem; }
 .ls-toc-btn:hover, .ls-toc-btn[aria-expanded="true"] { border-color: var(--ui); background: var(--ui-soft); }
 .ls-toc-btn:focus-visible { outline: 2px solid var(--ui); outline-offset: 2px; }
-.ls-bar { position: fixed; z-index: 90; left: 0; right: 0; top: var(--head-h, 0px); height: 46px; background: var(--bg); border-bottom: 1px solid var(--border); transform: translateY(-110%); opacity: 0; visibility: hidden; transition: transform .18s, opacity .18s, visibility 0s .18s; }
+.ls-bar { position: fixed; z-index: 90; left: 0; right: 0; top: var(--head-h, 0px); height: calc(46px * var(--big)); background: var(--bg); border-bottom: 1px solid var(--border); transform: translateY(-110%); opacity: 0; visibility: hidden; transition: transform .18s, opacity .18s, visibility 0s .18s; }
 .ls-bar.on { transform: none; opacity: 1; visibility: visible; transition: transform .18s, opacity .18s; }
 .ls-bar-in { display: flex; align-items: center; gap: 1rem; height: 100%; max-width: var(--content-max, 860px); margin: 0 auto; padding: 0 1.5rem; }
 .ls-bar-b { flex: none; color: var(--ui); font-size: .88rem; text-decoration: none; white-space: nowrap; padding: .3rem 0; }
@@ -261,7 +261,7 @@ html.ls-lock, html.ls-lock body { overflow: hidden; }
 .ls-toc.ls-sheet { left: 0 !important; right: 0; bottom: 0 !important; top: auto !important; width: auto !important; max-height: 72vh !important; border-radius: 16px 16px 0 0; border-bottom: 0; padding-bottom: env(safe-area-inset-bottom, 0); }
 .ls-toc.ls-sheet .ls-toc-h { padding: .7rem .6rem .6rem 1.1rem; font-size: .95rem; color: var(--text); }
 .ls-toc.ls-sheet .ls-toc-l a { min-height: 44px; align-items: center; padding: .55rem .8rem .55rem 1rem; font-size: .95rem; }
-html:has(.ls-h) { scroll-padding-top: calc(var(--head-h, 0px) + 46px + 1rem); }
+html:has(.ls-h) { scroll-padding-top: calc(var(--head-h, 0px) + 46px * var(--big) + 1rem); }
 @media (max-width: 768px) {
   .ls-bar { top: var(--sat, 0px); height: 44px; transition: transform .18s, opacity .18s, top var(--transition-slow, .25s); }
   html:not(.mbar-hidden) .ls-bar { top: calc(var(--mbar-h, 52px) + var(--sat, 0px)); }

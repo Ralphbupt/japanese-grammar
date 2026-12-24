@@ -174,7 +174,7 @@ html.pg-scrolled #sidebar.collapsed .nav-header { opacity: 0; visibility: hidden
 #sidebar .sb-tabs button:hover { background: var(--sidebar-hover-bg); color: var(--sidebar-heading); }
 #sidebar .sb-tabs [aria-pressed="true"] { color: var(--ui); background: var(--ui-soft); }
 #sidebar .sb-h { display: flex; align-items: center; gap: .6rem; width: 100%; box-sizing: border-box; margin: 0; padding: .55rem 1.2rem .25rem; border: 0; background: none; color: var(--sidebar-heading); font: inherit; font-size: .88rem; font-weight: 700; line-height: 1.4; text-align: left; text-decoration: none; white-space: nowrap; }
-#sidebar .sb-ic { flex: none; width: 17px; height: 17px; opacity: .85; }
+#sidebar .sb-ic { flex: none; width: calc(17px * var(--big)); height: calc(17px * var(--big)); opacity: .85; }
 #sidebar a.sb-h, #sidebar button.sb-h { width: auto; min-width: calc(100% - 1.6rem); margin: .1rem .8rem; padding: .45rem .4rem; border-radius: var(--radius); cursor: pointer; }
 #sidebar a.sb-h:hover, #sidebar button.sb-h:hover { background: var(--sidebar-hover-bg); }
 #sidebar a.sb-h.on { background: var(--ui); color: var(--ui-on); }

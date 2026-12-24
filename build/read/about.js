@@ -126,7 +126,7 @@ ${A2HS_JS}
 <style>
 ${CSS}
 /* Keep sidebar (pure-CSS hover); hide other JS-dependent chrome. */
-#content { --col: 800px; margin: 0 auto !important; max-width: var(--col); padding: 2rem max(2rem, var(--sar)) 4rem max(2rem, var(--sal)); }
+#content { --col: calc(800px * var(--big)); margin: 0 auto !important; max-width: var(--col); padding: 2rem max(2rem, var(--sar)) 4rem max(2rem, var(--sal)); }
 /* Sidebar open: centre in the space to its right, as on the lessons. */
 @media (min-width: 769px) {
   body:not(.sidebar-collapsed) #content {

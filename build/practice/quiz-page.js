@@ -45,8 +45,8 @@ ${A2HS_JS}
 <style>
 ${CSS}
 /* Same column as the lessons, so the site doesn't narrow when you start practising. */
-#content { --col: 1000px; margin: 0 auto !important; max-width: var(--col); padding: 2rem max(1.5rem, var(--sar)) 4rem max(1.5rem, var(--sal)); }
-@media (min-width: 1500px) { #content { --col: 1120px; } }
+#content { --col: calc(1000px * var(--big)); margin: 0 auto !important; max-width: var(--col); padding: 2rem max(1.5rem, var(--sar)) 4rem max(1.5rem, var(--sal)); }
+@media (min-width: 1500px) { #content { --col: calc(1120px * var(--big)); } }
 @media (min-width: 769px) {
   body:not(.sidebar-collapsed) #content {
     margin-left: calc(var(--sidebar-w) + max(0px, (100vw - var(--sidebar-w) - var(--col)) / 2)) !important;

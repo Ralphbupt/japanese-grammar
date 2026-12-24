@@ -21,7 +21,7 @@
 .tc-pill:hover { border-color: var(--ui); }
 .tc-pill input { margin: 0 .3rem 0 0; vertical-align: -1px; }
 .tc-icon { padding: .38rem .55rem; display: inline-flex; align-items: center; }
-.tc-icon svg, #settings-box .js-theme-btn svg { width: 17px; height: 17px; display: block; }
+.tc-icon svg, #settings-box .js-theme-btn svg { width: calc(17px * var(--big)); height: calc(17px * var(--big)); display: block; }
 /* Furigana button: the word itself in the top bar, a kana over a kanji in the phone bar. Off = struck through / kana faded. */
 .tc-ruby[aria-pressed="true"] { color: var(--ui); border-color: var(--ui); }
 .tc-ruby[aria-pressed="false"] { color: var(--text-muted); }
@@ -82,7 +82,7 @@ body.ai-open #tc-ai { border-color: var(--ui); box-shadow: 0 0 0 2px var(--ui-so
    over the text. Before this the controls floated over the top right corner and each page left room by
    hand. Phones keep their own top bar (#m-bar). Pages without the sidebar are untouched. */
 @media (min-width: 769px) {
-  :root { --head-h: calc(60px + var(--sat)); }
+  :root { --head-h: calc(60px * var(--big) + var(--sat)); }
   html { scroll-padding-top: calc(var(--head-h) + .5rem); }
   body:has(#sidebar) { padding-top: var(--head-h); }
   /* below the sidebar (z 100): its .nav-tools row, which is the header's left end, lives in that layer */
@@ -108,12 +108,12 @@ body.ai-open #tc-ai { border-color: var(--ui); box-shadow: 0 0 0 2px var(--ui-so
   #top-controls .tc-pill:hover { border-color: transparent; background: var(--ui-soft); }
   #top-controls .tc-icon { min-width: 2.5rem; justify-content: center; }
   #top-controls .tc-ruby[aria-pressed="true"] { border-color: transparent; background: var(--ui-soft); }
-  #top-controls .tc-ruby .ruby-ico { font-size: 16px; }
+  #top-controls .tc-ruby .ruby-ico { font-size: calc(16px * var(--big)); }
   #top-controls .tc-ruby .ruby-ico > span { font-size: 9px; margin-bottom: 1px; }
   /* the language selector: globe, the language the page is in, a chevron; its menu drops under it */
   #top-controls .tc-langsel { position: relative; display: inline-flex; }
   #top-controls .tc-lang { gap: .4rem; padding: 0 .65rem; font-weight: 600; white-space: nowrap; }
-  #top-controls .tc-lang svg { flex: none; width: 17px; height: 17px; }
+  #top-controls .tc-lang svg { flex: none; width: calc(17px * var(--big)); height: calc(17px * var(--big)); }
   #top-controls .tc-lang .tc-chev { width: 13px; height: 13px; opacity: .65; transition: transform var(--transition-fast, .15s); }
   #top-controls .tc-lang[aria-expanded="true"] { background: var(--ui-soft); }
   #top-controls .tc-lang[aria-expanded="true"] .tc-chev { transform: rotate(180deg); }

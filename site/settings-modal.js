@@ -361,9 +361,9 @@
       var main = document.querySelector('article.lesson, #quiz-app');
       var c = document.getElementById('content');
       if (!main || !c) { el.hidden = true; return; }
-      // The card takes the gutter's width less a margin (at most 210 px); under
+      // The card takes the gutter's width less a margin (at most 210 px, more in a wide window); under
       // 180 px it drops its sentence, under 128 px it doesn't show at all.
-      var gutter = window.innerWidth - c.getBoundingClientRect().right, w = Math.min(210, gutter - 26);
+      var gutter = window.innerWidth - c.getBoundingClientRect().right, big = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--big')) || 1, w = Math.min(210 * big, gutter - 26);
       // Not twice on one screen: hidden while an in-page card (lesson end, result) is in view.
       el.hidden = w < 128 || inlineOn || document.body.classList.contains('ai-open');
       if (!el.hidden) { el.style.width = w + 'px'; el.style.right = Math.max(16, Math.round((gutter - w) / 2)) + 'px'; var nar = w < 180; el.classList.toggle('aff-narrow', nar);

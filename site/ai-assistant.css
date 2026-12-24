@@ -125,13 +125,13 @@ html .ai-ex-btn.ai-ex-btn:hover { border-color: var(--ui); color: var(--ui); }
    hugs the sidebar and shrinks. The top controls move with the panel. */
 @media (min-width: 1100px) {
   body.ai-open #content {
-    margin-left: max(calc(var(--sidebar-w) + 1rem), calc((100vw - var(--ai-w) - 1000px) / 2)) !important;
+    margin-left: max(calc(var(--sidebar-w) + 1rem), calc((100vw - var(--ai-w) - 1000px * var(--big, 1)) / 2)) !important;
     margin-right: calc(var(--ai-w) + 1rem) !important;
     transition: margin-left .25s, margin-right .25s;
   }
   body.ai-open #top-controls { right: calc(var(--ai-w) + 1.2rem); }
   body.ai-open.sidebar-collapsed #content {
-    margin-left: max(0px, calc((100vw - var(--ai-w) - 1000px) / 2)) !important;
+    margin-left: max(0px, calc((100vw - var(--ai-w) - 1000px * var(--big, 1)) / 2)) !important;
   }
 }
 /* Drag the panel's left edge to resize; double-click resets. */

@@ -691,7 +691,9 @@ ${JSON.stringify({
 html.theme-dark { --bg: #14141e; --text: #d4d4dc; --card-bg: #1f1f2e; --border: #2d2d44; --muted: #a8a8b8; --accent: #e94560; --ui: #a9c7ee; --ui-on: #10131c; --link: #a9c7ee; }
 * { box-sizing: border-box; }
 body { font-family: -apple-system, "Hiragino Kaku Gothic ProN", "Noto Sans JP", "PingFang SC", sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: calc(2.5rem + env(safe-area-inset-top, 0px)) max(1.5rem, env(safe-area-inset-right, 0px)) calc(2.5rem + env(safe-area-inset-bottom, 0px)) max(1.5rem, env(safe-area-inset-left, 0px)); line-height: 1.75; }
-.container { max-width: 760px; margin: 0 auto; }
+@media (min-width: 1880px) { html { font-size: 115%; } }
+@media (min-width: 2300px) { html { font-size: 130%; } }
+.container { max-width: 47.5rem; margin: 0 auto; }
 h1 { font-size: 1.8rem; margin: 0 0 .5rem; }
 .subtitle { color: var(--muted); margin-bottom: 2rem; }
 .breadcrumb { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }

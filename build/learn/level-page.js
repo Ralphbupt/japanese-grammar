@@ -42,7 +42,7 @@ const LEVEL_KEYWORDS = {
 };
 // Shared by the level overview pages and the /guides/ hub.
 const OVERVIEW_CSS = `/* Keep sidebar (pure-CSS hover navigation); hide other JS-dependent chrome. */
-#content { --col: 1100px; margin: 0 auto !important; max-width: var(--col); padding: 2rem max(1.5rem, var(--sar)) 4rem max(1.5rem, var(--sal)); }
+#content { --col: calc(1100px * var(--big)); margin: 0 auto !important; max-width: var(--col); padding: 2rem max(1.5rem, var(--sar)) 4rem max(1.5rem, var(--sal)); }
 /* Sidebar open: centre in the space to its right, as on the lessons. */
 @media (min-width: 769px) {
   body:not(.sidebar-collapsed) #content {

@@ -11,7 +11,7 @@
 .go-lv a.go-main { background: var(--ui); color: var(--ui-on); }
 .go-lv a:hover { background: var(--ui-soft); color: var(--ui); }
 /* Affiliate card (PR) */
-.aff-side { position: fixed; right: 16px; top: auto; bottom: calc(16px + var(--sab, env(safe-area-inset-bottom, 0px))); z-index: 30; width: 210px; box-sizing: border-box; margin: 0; padding: .75rem .85rem; font-size: .84rem; border-style: solid; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+.aff-side { position: fixed; right: 16px; top: auto; bottom: calc(16px + var(--sab, env(safe-area-inset-bottom, 0px))); z-index: 30; width: calc(210px * var(--big)); box-sizing: border-box; margin: 0; padding: .75rem .85rem; font-size: .84rem; border-style: solid; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
 .aff-side .aff-btn { padding: .35rem .75rem; font-size: .82rem; }
 .aff-side .aff-note { font-size: .72rem; }
 .aff-narrow p:not(.aff-h):not(.aff-note):not(:has(.aff-btn)) { display: none; }
@@ -51,7 +51,7 @@ html.ab-pending #sidebar .nav-scroll { visibility: hidden; }
   --sar: env(safe-area-inset-right, 0px);
   --sab: env(safe-area-inset-bottom, 0px);
   --sal: env(safe-area-inset-left, 0px);
-  --sidebar-w: calc(230px + var(--sal));
+  --sidebar-w: calc(230px * var(--big) + var(--sal));
   /* Light theme is "paper": a warm off-white instead of screen white, about
      91% luminance; body text stays ~13:1. */
   --bg: #f6f4ef;

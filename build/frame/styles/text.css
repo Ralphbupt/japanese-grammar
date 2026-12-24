@@ -3,7 +3,7 @@
   margin-left: var(--sidebar-w);
   margin-right: 220px;
   padding: 2rem max(3rem, var(--sar)) 4rem max(3rem, var(--sal));
-  max-width: 1050px;
+  max-width: calc(1050px * var(--big));
   transition: margin-left var(--transition-slow);
 }
 body.sidebar-collapsed #content {
