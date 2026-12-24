@@ -561,7 +561,7 @@ const WORD_COUNT = {};   // N5: how many different words its study page (/n5-wor
 const HOME_DASH_SLOT = "<!--home-dash-->";
 const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json" data-words='${JSON.stringify(WORD_COUNT)}'></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
 // Lesson pages: which lesson, and how far, for 继续学习 on the home page (jp_last_lesson, this
-// browser only). Written when the page is left, after ten seconds on it.
+// browser only; jp_lessons = the same, the last one of each level). Written when the page is left, after ten seconds on it.
 const lessonSeenHtml = (l, next) => {
   const one = (x) => ({ id: x.id, ti: { zh: x.jaTitle, en: EN_TITLES[x.id] || x.jaTitle } });
   return `<script>(function(L){
@@ -571,7 +571,7 @@ const lessonSeenHtml = (l, next) => {
     var art = document.querySelector('article.lesson'), hs = art ? [].slice.call(art.querySelectorAll('h2.gp-head')) : [], k = 0;
     hs.forEach(function (h, i) { if (h.getBoundingClientRect().top < innerHeight * .6) k = i + 1; });
     L.t = Date.now(); L.k = k; L.n = hs.length; L.h = k ? hs[k - 1].id : ''; L.done = art && art.getBoundingClientRect().bottom < innerHeight * 1.5 ? 1 : 0;
-    try { localStorage.setItem('jp_last_lesson', JSON.stringify(L)); } catch (e) {}
+    try { localStorage.setItem('jp_last_lesson', JSON.stringify(L)); var M = JSON.parse(localStorage.getItem('jp_lessons')) || {}; M[L.lv] = L; localStorage.setItem('jp_lessons', JSON.stringify(M)); } catch (e) {}
   }
   document.addEventListener('visibilitychange', function () { if (document.hidden) rec(); });
   addEventListener('pagehide', rec);
@@ -4535,14 +4535,9 @@ ${SETTINGS_SCRIPT}`;
       const l = lv.toLowerCase(), f = (t) => t.replace(/\{l\}/g, l).replace(/\{L\}/g, lv), qs = loadQuizLevel(lv).qs;
       const mocks = fs.readdirSync(path.join(__dirname, "questions", lv)).filter((d) => /^mock-\d+$/.test(d) && fs.existsSync(path.join(__dirname, "questions", lv, d, "bunpou.json"))).length;
       const wrFile = path.join(__dirname, "questions", "writing", `${l}.json`), wr = fs.existsSync(wrFile) ? JSON.parse(fs.readFileSync(wrFile, "utf8")).length : 0;
-      const qn = (k) => [`${k} 题`, `${k} questions`];
+      const qn = (k) => [`${k} 题`, `${k}`];
       const note = {
-        "lesson00/": ["平假名、片假名", "Hiragana and katakana"],
-        "{L}/": [`${levelCounts[lv]} 课，每课后面有练习`, `${levelCounts[lv]} lessons, each with practice`],
-        "{l}-words/": ["按考频排好，每天学一组", "By how often they are tested, a group a day"],
-        "{l}-vocabulary-list/": ["真题里考过的词", "Words real tests have asked"],
-        "{l}-news-audio/": ["新闻音频，先听再看原文", "News to listen to, text after"],
-        "{l}-news/": ["分级新闻，点词看意思", "Graded news, tap a word for its meaning"],
+        "{L}/": [`${levelCounts[lv]} 课`, `${levelCounts[lv]}`],
         // counted as the practice pages count (by question type, in the built bank): %%QN…%% → homeCounts()
         "{l}-practice/": qn(`%%QN:${lv}:all%%`),
         "{l}-vocabulary/": qn(`%%QN:${lv}:moji%%`),
@@ -4550,27 +4545,26 @@ ${SETTINGS_SCRIPT}`;
         "{l}-listening/": qn(`%%QN:${lv}:choukai%%`),
         "{l}-reading/": qn(`%%QN:${lv}:dokkai%%`),
         "{l}-writing/": wr ? qn(wr) : ["", ""],
-        "{l}-mock-test/": [`${mocks} 套，计时`, `${mocks} timed tests`],
+        "{l}-mock-test/": [`${mocks} 套`, `${mocks}`],
       };
       const rows = (grp, list) => list.map((x) => tile(grp, f(x.href), x.zh, x.en, ...(note[x.href] || ["", ""]))).join("");
       return `
     <div class="hl" data-lv="${lv}">
-      <h2>${sbTx("系统学习", "Learn")} <small>${lv}</small></h2>
+      <h3>${sbTx("系统学习", "Learn")}</h3>
       <div class="hl-grid">${rows("learn", NAV.learn)}</div>
-      <h2>${sbTx("专项练习", "Practise")} <small>${lv}</small></h2>
+      <h3>${sbTx("专项练习", "Practise")}</h3>
       <div class="hl-grid">${rows("drill", NAV.drill)}</div>
     </div>`;
     }).join("");
-    const tools = GUIDE_GROUPS.filter((g) => g.side).map((g) => tile("tools", `guides/#${g.id}`, g.zh, g.en, g.pages.slice(0, 2).map((x) => x[1]).join("、") + " …", g.pages.slice(0, 2).map((x) => x[2]).join(", ") + " …"));
-    tools.push(tile("tools", "anki/", "Anki 卡组", "Anki decks", "每个级别的语法卡，可下载", "Grammar cards for every level"));
-    tools.push(tile("tools", "ai-japanese-speaking-prompts/", "口语", "Speaking", "用 AI 练口语的提示词", "Prompts for speaking practice with AI"));
-    if (EXT_STORE_URL) tools.push(tile("tools", "extension/", "浏览器插件", "Browser extension", "在任何日语网页上划词查意思", "Look words up on any Japanese page"));
-    if (NOTES_SRC) tools.push(tile("tools", "discuss/", "讨论区", "Discussion", "提问、看别人问过什么", "Ask, and see what others asked"));
+    const tools = GUIDE_GROUPS.filter((g) => g.side).map((g) => tile("tools", `guides/#${g.id}`, g.zh, g.en));
+    tools.push(tile("tools", "anki/", "Anki 卡组", "Anki decks"));
+    tools.push(tile("tools", "ai-japanese-speaking-prompts/", "口语", "Speaking"));
+    if (EXT_STORE_URL) tools.push(tile("tools", "extension/", "浏览器插件", "Browser extension"));
+    if (NOTES_SRC) tools.push(tile("tools", "discuss/", "讨论区", "Discussion"));
     return `
-  <section class="home-lv" id="home-lv">${levels}
-    <h2>${sbTx("学习工具", "Guides and tools")}</h2>
-    <div class="hl-grid">${tools.join("")}</div>
-    <p class="hl-other">${sbTx("换一个级别：", "Another level: ")}${HOME_PICK_LV.map(([L, zh, , en]) => `<button type="button" data-lv="${L}"><b>${L}</b> ${sbTx(zh, en)}</button>`).join("")}</p>
+  <section class="home-lv" id="home-lv"><h2>${sbTx("自主学习", "Study on your own")} <small></small></h2>${levels}
+    <div class="hl-t"><h3>${sbTx("学习工具", "Guides and tools")}</h3>
+    <div class="hl-grid">${tools.join("")}</div></div>
   </section>`;
   })();
   const homeQuestionCount = (Math.floor(QUIZ_LEVELS.reduce((n, lv) => n + loadQuizLevel(lv).qs.length, 0) / 100) * 100).toLocaleString("en-US") + "+";
@@ -10278,21 +10272,20 @@ body.sidebar-collapsed #content.home {
 .home-lv, .home-lv .hl { display: none; }
 html.has-dash[data-hlv] .home-lv { display: block; margin: 0 0 2.4rem; }
 html.has-dash[data-hlv] :is(.home-practice, .home-levels, .home-howto) { display: none; }
-html[data-hlv="N5"] .hl[data-lv="N5"], html[data-hlv="N4"] .hl[data-lv="N4"], html[data-hlv="N3"] .hl[data-lv="N3"], html[data-hlv="N2"] .hl[data-lv="N2"], html[data-hlv="N1"] .hl[data-lv="N1"] { display: block; }
-.home-lv h2 { display: flex; align-items: baseline; gap: .5rem; font-size: 1.15rem; margin: 1.9rem 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }
-.home-lv h2 small { font-size: .8rem; font-weight: 500; color: var(--text-muted); }
-.hl-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; }
-.hl-c { display: grid; align-content: start; gap: .2rem; min-height: 4.2rem; padding: .75rem .9rem .8rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card-bg); color: inherit; text-decoration: none; }
-.hl-c:is(:hover, :focus-visible) { border-color: var(--ui); background: var(--ui-soft); }
-.hl-c b { font-weight: 600; color: var(--text); }
-.hl-c small { font-size: .82rem; line-height: 1.5; color: var(--text-muted); }
-.hl-other { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 1.6rem 0 0; font-size: .88rem; color: var(--text-muted); }
-.hl-other button { padding: .25rem .7rem; border: 1px solid var(--border); border-radius: 999px; background: none; color: var(--text-muted); font: inherit; cursor: pointer; }
-.hl-other button:hover { border-color: var(--ui); color: var(--ui); }
-.hl-other button b { color: var(--text); font-weight: 600; }
-html[data-hlv="N5"] .hl-other [data-lv="N5"], html[data-hlv="N4"] .hl-other [data-lv="N4"], html[data-hlv="N3"] .hl-other [data-lv="N3"], html[data-hlv="N2"] .hl-other [data-lv="N2"], html[data-hlv="N1"] .hl-other [data-lv="N1"] { display: none; }
-@media (max-width: 1000px) { .hl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 600px) { .hl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; } .hl-c { padding: .65rem .75rem .7rem; } .home-lv h2 { margin-top: 1.5rem; } }
+html[data-hlv="N5"] .hl[data-lv="N5"], html[data-hlv="N4"] .hl[data-lv="N4"], html[data-hlv="N3"] .hl[data-lv="N3"], html[data-hlv="N2"] .hl[data-lv="N2"], html[data-hlv="N1"] .hl[data-lv="N1"] { display: grid; }
+.home-lv h2 { font-size: 1.05rem; margin: 0 0 .5rem; padding: 0; border: 0; color: var(--text-strong); }
+/* 自主学习: a line a group, not a grid of cards — everything the level has, quieter than today's tasks */
+.hl, .hl-t { grid-template-columns: 6.2rem minmax(0, 1fr); gap: 0 1rem; align-items: baseline; }
+.hl-t { display: grid; border-top: 1px solid var(--border); }
+html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: 9.2rem minmax(0, 1fr); }
+.home-lv h3 { margin: 0; padding: .55rem 0; border: 0; font-size: .92rem; font-weight: 600; line-height: 1.6; color: var(--text-muted); }
+.hl-grid { display: flex; flex-wrap: wrap; gap: 0 1.6rem; padding: .3rem 0; }
+.hl h3 ~ h3, .hl h3 ~ h3 + .hl-grid { border-top: 1px solid var(--border); }
+.hl-c { display: inline-flex; align-items: baseline; gap: .35rem; min-height: 2.2rem; line-height: 2.2rem; color: inherit; text-decoration: none; }
+.hl-c:is(:hover, :focus-visible) b { color: var(--ui); text-decoration: underline; }
+.hl-c b { font-size: .95rem; font-weight: 400; color: var(--text); }
+.hl-c small { font-size: .8rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) { .hl, .hl-t, html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: minmax(0, 1fr); } .home-lv h3 { padding: .7rem 0 0; font-size: .84rem; } .hl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .5rem; padding: 0 0 .5rem; } .hl h3 ~ h3 + .hl-grid { border-top: 0; } .hl-c { min-height: 44px; align-items: center; line-height: 1.4; } }
 html.has-dash .home-hero { display: none; }
 #home-dash { padding: 2rem 0 .6rem; }
 html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
@@ -10407,14 +10400,15 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
 .hd-btn { display: inline-flex; align-items: center; justify-content: center; gap: .3rem; min-height: 2.5rem; padding: 0 1.1rem; border: 1px solid var(--border); border-radius: var(--radius); background: none; color: var(--ui); font: inherit; font-size: .92rem; font-weight: 600; text-decoration: none; cursor: pointer; }
 .hd-btn:hover { border-color: var(--ui); }
 .hd-btn.on { background: var(--ui); border-color: var(--ui); color: var(--ui-on); }
-.hd-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin-top: 1rem; }
-.hd-navc { display: flex; align-items: center; gap: .8rem; min-height: 3.5rem; padding: .7rem 1rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); color: var(--text); text-decoration: none; }
-.hd-navc:hover { border-color: var(--ui); }
+.hd-cont h2 { font-size: 1.05rem; margin: 0 0 .3rem; padding: 0; border: 0; color: var(--text-strong); }
+.hd-navc { display: flex; align-items: center; gap: .65rem; min-height: 3.6rem; padding: .55rem 0; color: var(--text); text-decoration: none; }
+.hd-navc + .hd-navc { border-top: 1px solid var(--border); }
+.hd-navc:hover b, .hd-navc:hover > i { color: var(--ui); text-decoration: underline; }
 .hd-ic { flex: none; width: 1.25rem; height: 1.25rem; color: var(--ui); }
 .hd-navc > span { flex: 1; min-width: 0; }
 .hd-navc b { display: block; font-size: .98rem; line-height: 1.5; color: var(--text-strong); }
 .hd-navc small { display: block; overflow: hidden; font-size: .82rem; color: var(--text-muted); text-overflow: ellipsis; white-space: nowrap; }
-.hd-navc > i { flex: none; font-style: normal; color: var(--ui); }
+.hd-navc > i { flex: none; font-size: .92rem; font-style: normal; font-weight: 600; color: var(--ui); }
 /* 学习进度: figures left, the week's bars right, what the time went on and the share button below */
 .hd-prog-h { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .8rem; }
 .hd-prog-h h2 { margin: 0; }
@@ -10493,10 +10487,7 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
   .hd-cast { grid-template-columns: minmax(0, 1fr) auto; gap: 0 .5rem; margin-top: .6rem; padding-top: .1rem; font-size: .83rem; line-height: 1.45; }
   .hd-cast small { grid-column: 1 / -1; grid-row: 2; font-size: .82rem; line-height: 1.5; }
   .hd-cast .hd-adj { grid-column: 2; min-height: 44px; }
-  .hd-nav { grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .75rem; }
-  .hd-navc { gap: .6rem; padding: .7rem .8rem; }
   .hd-navc small { white-space: normal; }
-  .hd-navc > i { display: none; }
   .hd-cd b { margin: 0 .05rem; font-size: 1.9rem; }
   .hd-more { display: inline-flex; align-items: center; min-height: 44px; }
   .hd-prog-h { align-items: center; margin-bottom: .3rem; }

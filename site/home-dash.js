@@ -119,7 +119,7 @@
     for (id in A) { x = A[id] && A[id][A[id].length - 1]; if (x && x.t > lt && /^n[1-5]-/.test(id)) { lt = x.t; lv = 'N' + id.charAt(1); } }
     for (id in M) {
       var c = M[id] && M[id].current, m = /^n([1-5])-/.exec(id);
-      if (c && c.start && m && Object.keys(c.answers || {}).length && Date.now() - c.start < 7 * 864e5) xs.push({ t: c.start, to: 'mock', lv: 'N' + m[1], href: 'n' + m[1] + '-mock-test/', h: b('N' + m[1] + ' 模拟题还没做完', 'Unfinished N' + m[1] + ' mock test'), p: b('答过的都还在', 'Your answers are kept') });
+      if (c && c.start && m && Object.keys(c.answers || {}).length && Date.now() - c.start < 7 * 864e5) xs.push({ t: c.start, to: 'mock', lv: 'N' + m[1], href: 'n' + m[1] + '-mock-test/', h: b('N' + m[1] + ' 模拟考试', 'N' + m[1] + ' mock test'), p: b('还没做完，答过的都还在', 'Not finished; your answers are kept') });
     }
     if (L && L.id) {
       var nx = L.done && L.nx, to = nx || L, no = lno(to.id), ti = to.ti || {};
@@ -245,8 +245,29 @@
     });
     return best;
   }
+  // 继续学习 (aileen, B5, 2026-12-25): the level's grammar course where the reader left it, from their own record only (one kept
+  // for each level: jp_lessons, written by the lesson pages beside jp_last_lesson), then a practice set or a mock test begun
+  // and not finished. Another level's lesson is never shown for this one. News and the rest are below, under 自主学习.
+  function lessonAt(lv) { var M = ls('jp_lessons') || {}, L = ls('jp_last_lesson'); return M[lv] || (L && L.id && L.lv === lv ? L : null); }
+  function pointAt(L) {   // the name of the grammar point the lesson was left at
+    var a = ((T.cards() || {})[L.lv] || []).filter(function (a) { return a[1] === L.id + '#' + L.k; })[0], cut = function (x) { return esc(String(x).replace(/\s*[（(].*$/, '')); };
+    return !L.k ? '' : a ? b('上次学到「<span lang="ja">' + cut(a[3]) + '</span>」', 'You were at <span lang="ja">' + cut(a[4]) + '</span>') : b('上次学到第 ' + L.k + ' / ' + L.n + ' 个语法点', 'You were at point ' + L.k + ' of ' + L.n);
+  }
+  function courseRow(lv) {
+    var L = lessonAt(lv), to = L && (L.done ? L.nx : L), ti, name = [lv + ' 语法课程', lv + ' grammar lessons'];
+    if (to) { ti = to.ti || {}; return { to: to === L ? 'lesson' : 'next_lesson', ic: 'lesson', href: to.id + '/' + (to === L && L.k > 1 && L.h ? '#' + encodeURI(L.h) : ''), h: b(name[0] + ' · 第 ' + lno(to.id) + ' 课', lv + ' grammar · Lesson ' + lno(to.id)),
+      p: to === L ? pointAt(L) || '<span lang="ja">' + b(esc(ti.zh), esc(ti.en || ti.zh)) + '</span>' : b('第 ' + lno(L.id) + ' 课已看完，接着看「<span lang="ja">' + esc(ti.zh) + '</span>」', 'Lesson ' + lno(L.id) + ' is done. Next: ' + esc(ti.en || ti.zh)), go: ['继续学习', 'Continue'] }; }
+    return { to: 'lessons', ic: 'lesson', href: lv + '/', h: b(name[0], name[1]), p: L ? b('最后一课也看完了', 'You have reached the end') : b('按顺序一课一课学，每课后面有练习', 'One lesson at a time, each with its own practice'), go: ['查看课程', 'See the lessons'] };
+  }
+  function goOnHtml(R, lv) {
+    var os = otherSet(R.sets, lv), mk = R.xs.filter(function (x) { return x.to === 'mock' && x.lv === lv; })[0], xs = [courseRow(lv)];
+    if (os) xs.push({ to: os.to, href: os.href, ic: os.ic, h: os.h, p: os.p, go: ['继续练习', 'Continue'] });
+    if (mk) xs.push({ to: 'mock', href: mk.href, ic: 'mock', h: mk.h, p: mk.p, go: ['继续作答', 'Continue'] });
+    return { tos: xs.map(function (x) { return x.to; }), h: '<section class="hd-cont"><h2>' + b('继续学习', 'Carry on') + '</h2><div class="hd-nav">' + xs.map(function (x) {
+      return a(x.href, x.to, 'hd-navc', ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i>' + b(x.go[0], x.go[1]) + '\u00a0→</i>'); }).join('') + '</div></section>' };
+  }
   function todayHtml(S, R) {
-    var lv = R.lv, lo = lv.toLowerCase(), xs = TASKS.map(function (f) { return f(S, R); }).filter(Boolean), on = null;
+    var lv = R.lv, xs = TASKS.map(function (f) { return f(S, R); }).filter(Boolean), on = null;
     // The one solid button: begun and not finished, the latest (the same moment = a due question met in the practice, so
     // the practice) → words or grammar with something due → the first one with anything to do. The order of the rows stays.
     xs.forEach(function (x) { if (x.st === 'open' && (!on || (x.t || 0) > (on.t || 0))) on = x; });
@@ -255,18 +276,9 @@
     if (on && on.st !== 'open' && xs.some(function (x) { return x.st === 'wait'; })) on = null;
     // Everything of today done (a row with nothing to do doesn't count against it, and alone isn't "done").
     var all = xs.every(function (x) { return x.st === 'done' || x.st === 'none'; }) && xs.some(function (x) { return x.st === 'done'; });
-    // The level's lessons (with the place the reader was at, when it is a lesson of this level) and its news
-    // to listen to; then what else was left unfinished: a set, a mock test of the last week.
-    var les = R.xs.filter(function (x) { return /lesson/.test(x.to) && x.lv === lv; })[0], mk = R.xs.filter(function (x) { return x.to === 'mock' && x.lv === lv; })[0], os = otherSet(R.sets, lv);
-    var nav = [les ? { to: les.to, href: les.href, ic: 'lesson', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: les.p }
-        : { to: 'lessons', href: lv + '/', ic: 'lesson', h: b(lv + ' 语法课程', lv + ' grammar lessons'), p: b('按顺序一课一课学，每课后面有练习', 'One lesson at a time, each with its own practice') },
-      { to: 'news', href: lo + '-news-audio/', ic: 'news', h: b(lv + ' 新闻听力', lv + ' news to listen to'), p: b('先听，再看文字和翻译', 'Listen first, then read the text and translation') }];
-    if (os) nav.push(os);
-    if (mk) nav.push({ to: 'mock', href: mk.href, ic: 'mock', h: mk.h, p: mk.p });
     var oth = othersHtml(lv);
-    return { tos: xs.map(function (x) { return x.k + '_' + x.st; }).concat(oth ? ['others'] : [], nav.map(function (x) { return x.to; })),
-      h: '<section class="hd-today" id="today"><div class="hd-card"><div class="hd-th"><h2>' + b('今日学习', 'Today') + ' <small class="hd-lv">' + lv + '</small></h2><button type="button" class="hd-plan" data-plan="">' + SETI + b('学习计划', 'Study plan') + '</button></div>' + (all ? '<p class="hd-all" role="status">' + b('今天的学习都完成了，明天继续。', 'All done for today. See you tomorrow.') + '</p>' : '') + '<ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul>' + oth + '</div><div class="hd-nav">' + nav.map(function (x) {
-        return a(x.href, x.to, 'hd-navc', ico(x.ic) + '<span><b>' + x.h + '</b><small>' + x.p + '</small></span><i aria-hidden="true">›</i>'); }).join('') + '</div></section>' };
+    return { tos: xs.map(function (x) { return x.k + '_' + x.st; }).concat(oth ? ['others'] : []),
+      h: '<section class="hd-today" id="today"><div class="hd-card"><div class="hd-th"><h2>' + b('今日学习', 'Today') + ' <small class="hd-lv">' + lv + '</small></h2><button type="button" class="hd-plan" data-plan="">' + SETI + b('学习计划', 'Study plan') + '</button></div>' + (all ? '<p class="hd-all" role="status">' + b('今天的学习都完成了，明天继续。', 'All done for today. See you tomorrow.') + '</p>' : '') + '<ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul>' + oth + '</div></section>' };
   }
   // Study time (settings-modal.js keeps it in jp_time; read here because this runs before that script):
   // every device's seconds of the last seven days, by day and by activity. Names as in jpTime.CATS.
@@ -346,14 +358,14 @@
     var R = rows(S, L);
     // The lower half of the page shows this level only (build.js homeLvHtml, CSS by html[data-hlv]).
     if (has) document.documentElement.setAttribute('data-hlv', R.lv);
-    var TD = has ? todayHtml(S, R) : null;
+    var TD = has ? todayHtml(S, R) : null, CO = has ? goOnHtml(R, R.lv) : null;
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
-    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + weekHtml(S, R.lv) + slipHtml() + '</div>';
+    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + weekHtml(S, R.lv) + slipHtml() + '</div>';
     el.hidden = false;
     links();
     if (was && (was = el.querySelector(was))) was.focus({ preventScroll: true });
     if (has && !(T.ready() && T.cards()) && !busy && !T.failed()) load();   // the first due thing came later: from the account, from another tab
-    if (!sent && T.ready() && (!has || T.cards())) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: (TD ? TD.tos : R.xs.map(function (x) { return x.to; })).join(','), tm: el.querySelector('.hd-time') ? 1 : 0, slip: !has ? '' : slipToday() ? 1 : 0 }); }
+    if (!sent && T.ready() && (!has || T.cards())) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: has ? 1 : 0, rows: (TD ? TD.tos.concat(CO.tos) : R.xs.map(function (x) { return x.to; })).join(','), tm: el.querySelector('.hd-time') ? 1 : 0, slip: !has ? '' : slipToday() ? 1 : 0 }); }
   }
   function links() {
     var dir = document.body.classList.contains('lang-en') ? '/' : '/zh/';
@@ -405,16 +417,9 @@
     if (e.type === 'click' && window.gaEvent) window.gaEvent('home_lv_go', { to: x.getAttribute('data-h').replace(/\/$/, ''), g: x.getAttribute('data-g'), lv: document.documentElement.getAttribute('data-hlv') || '' });
   }
   ['pointerover', 'pointerdown', 'focusin', 'click'].forEach(function (t) { document.addEventListener(t, lvLink, true); });
-  document.addEventListener('click', function (e) {
-    var b = e.target.closest && e.target.closest('#home-lv .hl-other button[data-lv]'); if (!b) return;
-    var lv = b.getAttribute('data-lv');
-    try { localStorage.setItem('jp_sb_lv', lv); } catch (x) {}
-    try { window.dispatchEvent(new CustomEvent('jp-lv')); } catch (x) {}
-    if (window.gaEvent) window.gaEvent('sb_level', { lv: lv, from: 'home' });
-  });
   // Back on this page, on this tab, another day, the account's copy, another tab: the numbers are read again.
   T.watch(function (why) { if (why !== 'show' || !el.hidden) render(); });
-  addEventListener('storage', function (e) { if (/^jp_(last_lesson|time|slip)$/.test(e.key || '')) render(); });
+  addEventListener('storage', function (e) { if (/^jp_(last_lesson|lessons|time|slip)$/.test(e.key || '')) render(); });
   document.addEventListener('jp-time', render);   // the account brought another device's study time
   // What is due, and which grammar cards there are, needs two small files (site/today.js); render() asks for them.
   function load() { busy = true; var on = function () { busy = false; render(); }; T.load(el.getAttribute('data-ids'), el.getAttribute('data-index')).then(on, on); }
