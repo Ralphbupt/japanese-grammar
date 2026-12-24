@@ -8,6 +8,28 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-25 · 首页改版、学习计划、登录的设备||2026-12-25 · New home page, study plan, signed-in devices
+
+:::zh
+首页重新排过：最上面是目标考试，写着这一级的单词和语法学到了哪里、按现在的速度什么时候学完；接着是「今日学习」，背单词、背语法、今日练习和到期的错题各一行，跟着你选的级别走；再往下是没做完的课程和练习、学习进度。第一次来的读者选一个级别，就能看到当天可以学什么。
+
+「学习计划」可以设置每天学多少新词和语法点，也可以暂停新内容、只复习。设了目标考试，它会算出每天至少要学多少。
+
+收藏一个词和学过一个词现在分开了：只收进生词本的词不再算作学过，会优先排进当天的新词。
+
+账号窗口里多了「登录的设备」，可以退出其中一台或其他全部。账号在新类型的设备上登录时会发邮件提醒，删除账号前要输入邮件里的验证码。
+:::
+
+:::en
+The home page has a new order. Your exam comes first, with how far you are through the words and grammar of its level and when you would finish at your present pace. Then comes "Today": words, grammar, practice and missed questions that are due, one row each, for the level you picked. Below are the lessons and sets you haven't finished, and your progress. New readers pick a level and see what they can study that day.
+
+The study plan sets how many new words and grammar points you take on each day, or pauses new material so that you only review. With an exam set, it works out the least you need a day.
+
+Saving a word and studying it are now two things: a word you only saved no longer counts as studied, and comes first among the day's new words.
+
+The account window lists the devices you are signed in on and lets you sign out one or all the others. You get an email when your account is signed in to on a new kind of device, and deleting the account asks for a code sent by email.
+:::
+
 ## 2026-12-24 · 错题本、首页的今日复习、历年考点||2026-12-24 · Missed questions, today's review on the home page, past-test points
 
 :::zh
