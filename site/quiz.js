@@ -149,7 +149,7 @@
   // the server. The home screen is redrawn; a question on screen is left alone.
   var AT_HOME = false;
   var HOME_CLICK = false;
-  app.addEventListener('click', function (e) { var b = e.target.closest('[data-act]'); if (b && !/^(size|revmix)$/.test(b.getAttribute('data-act'))) { HOME_CLICK = AT_HOME; AT_HOME = false; } }, true);
+  app.addEventListener('click', function (e) { var b = e.target.closest('[data-act]'); if (b && !/^(size|revmix|c-plan|c-set|c-mi)$/.test(b.getAttribute('data-act'))) { HOME_CLICK = AT_HOME; AT_HOME = false; } }, true);
   // Where the reader is, as a hash that reopens it: the language switch loads the other
   // language's copy of the page (settings-modal.js toggleLang), and until 2026-12-18 that
   // dropped a reader in the middle of a set onto the page's home (aileen: 就回到了首页了).
