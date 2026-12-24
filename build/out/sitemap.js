@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const { QUIZ_PUBLIC } = require("../../build-quiz");
-const { ROOT, SITE, PAGE_LANGS, EXT_STORE_URL, INDEXNOW_KEY } = require("../config");
+const { ROOT, SITE, PAGE_LANGS, EXT_STORE_URL, APP_LIVE, INDEXNOW_KEY } = require("../config");
 const { DISCUSS_THREADS } = require("../talk/threads");
 const { gitLastModTime } = require("../text/dates");
 
@@ -42,6 +42,7 @@ function run(site) {
   if (aboutPageGenerated) pushLangUrls("about", gitLastModTime("pages/about.md") || today, "yearly", "0.5");
   if (changelogGenerated) pushLangUrls("changelog", gitLastModTime("pages/changelog.md") || today, "weekly", "0.4");
   for (const id of policyPages) pushLangUrls(id, gitLastModTime(`pages/${id}.md`) || today, "yearly", id === "for-educators" ? "0.5" : "0.2");
+  if (APP_LIVE) pushLangUrls("app", gitLastModTime("build/config.js") || today, "monthly", "0.6");
   if (EXT_STORE_URL) pushLangUrls("extension", gitLastModTime("site/ext-page.js") || today, "monthly", "0.6");
   const quizLastMod = (id) => {
     if (newsDate[id]) return newsDate[id];

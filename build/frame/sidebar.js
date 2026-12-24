@@ -1,6 +1,6 @@
 const GUIDE_GROUPS = require("../../guide-groups");
 const { LEVELS: QUIZ_LEVELS, QUIZ_LINKS } = require("../../build-quiz");
-const { SITE_PATH, EXT_STORE_URL } = require("../config");
+const { SITE_PATH, EXT_STORE_URL, APP_LIVE } = require("../config");
 const { ICON_SEARCH, ICON_USER, ICON_SIDEBAR, ICON_CHAT } = require("./icons");
 const { quizPages } = require("./links");
 const { GUIDE_AT, NAV, sbIco, sbTx, sbHead, sbRow, HOME_PICK_LV } = require("./nav");
@@ -86,6 +86,7 @@ function run(site) {
   tools.push(`<a class="sb-link" data-nav="tools" data-k="speak" data-p="ai-japanese-speaking-prompts speak" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
   // The browser extension, once it is in the store (owner, 2026-12-21: beside 口语 and the board)
   tools.push(`<a class="sb-link" data-nav="tools" data-k="anki" data-p="anki" href="${SITE_PATH}anki/">${sbTx("Anki 卡组", "Anki decks")}</a>`);
+  if (APP_LIVE) tools.push(`<a class="sb-link" data-nav="tools" data-k="app" data-p="app" href="${SITE_PATH}app/">${sbT("应用", "App")}</a>`);
   if (EXT_STORE_URL) tools.push(`<a class="sb-link" data-nav="tools" data-k="ext" data-p="extension welcome" href="${SITE_PATH}extension/">${sbTx("浏览器插件", "Browser extension")}</a>`);
   sidebarHtml.push(
     // 口语陪练: a row beside 专项练习, only for accounts that may use it (the owner, 2026-12-25). It waits in a template;

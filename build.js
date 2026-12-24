@@ -31,6 +31,7 @@ const STEPS = [
   "practice/past",            // /past/ (invited readers)
   "practice/hubs",            // /practice/, /listening/, /reading/ …
   "mine/pages",               // /words/, /progress/, /review/ … the reader's own pages
+  "mine/app",                 // /app/: the app for computers and phones
   "out/stubs",                // old addresses
   "out/sitemap",              // sitemap.xml, robots.txt
   "out/feeds",                // feed.xml, llms.txt, manifest.json
