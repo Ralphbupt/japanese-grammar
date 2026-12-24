@@ -197,6 +197,7 @@ ${CSS}
 #content { --col: calc(1000px * var(--big)); margin: 0 auto !important; max-width: var(--col); }
 /* Wide screens: a little more room for tables; prose stays readable. */
 @media (min-width: 1500px) { #content { --col: calc(1120px * var(--big)); } }
+@media (min-width: 1880px) { #content { --col: min(1600px * var(--big), 100vw - var(--sidebar-w) - 2rem); } } /* as in a small window */
 /* Sidebar open: centre in the space to its right, so it never covers the text. */
 @media (min-width: 769px) {
   body:not(.sidebar-collapsed) #content {

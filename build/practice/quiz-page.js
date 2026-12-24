@@ -47,7 +47,7 @@ ${CSS}
 /* Same column as the lessons, so the site doesn't narrow when you start practising. */
 #content { --col: calc(1000px * var(--big)); margin: 0 auto !important; max-width: var(--col); padding: 2rem max(1.5rem, var(--sar)) 4rem max(1.5rem, var(--sal)); }
 @media (min-width: 1500px) { #content { --col: calc(1120px * var(--big)); } }
-@media (min-width: 1880px) { body:not(.quiz-busy) #content { --col: min(1600px * var(--big), 100vw - var(--sidebar-w) - 2rem); } } /* its home; a question keeps the narrower column */
+@media (min-width: 1880px) { #content { --col: min(1600px * var(--big), 100vw - var(--sidebar-w) - 2rem); } } /* as in a small window */
 @media (min-width: 769px) {
   body:not(.sidebar-collapsed) #content {
     margin-left: calc(var(--sidebar-w) + max(0px, (100vw - var(--sidebar-w) - var(--col)) / 2)) !important;
