@@ -3826,6 +3826,7 @@ async function main() {
   const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `<a class="sb-link" data-nav="guide" data-k="g-${g.id}" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);
   tools.push(`<a class="sb-link" data-nav="tools" data-k="speak" data-p="ai-japanese-speaking-prompts speak" href="${SITE_PATH}ai-japanese-speaking-prompts/">${sbTx("口语", "Speaking")}<i class="sb-tag">${sbTx("开发中", "Soon")}</i></a>`);
   // The browser extension, once it is in the store (owner, 2026-12-21: beside 口语 and the board)
+  tools.push(`<a class="sb-link" data-nav="tools" data-k="anki" data-p="anki" href="${SITE_PATH}anki/">${sbTx("Anki 卡组", "Anki decks")}</a>`);
   if (EXT_STORE_URL) tools.push(`<a class="sb-link" data-nav="tools" data-k="ext" data-p="extension welcome" href="${SITE_PATH}extension/">${sbTx("浏览器插件", "Browser extension")}</a>`);
   sidebarHtml.push(
     ...GUIDE_GROUPS.filter((g) => g.id === "exam").map((g) => `<a class="sb-h sb-top" data-nav="guide" data-k="g-${g.id}" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbIco("exam")}${sbTx(g.zh, g.en)}</a>`),
@@ -10329,7 +10330,7 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-bar i { display: block; height: 100%; min-width: 3px; background: var(--ui); }
 .hd-prep .hd-bar i { background: color-mix(in srgb, var(--ui) 45%, transparent); }
 .hd-prep .hd-bar u { display: block; height: 100%; background: var(--ui); }
-.hd-cast { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0 1rem; margin-top: .8rem; padding-top: .5rem; border-top: 1px solid var(--border); font-size: .92rem; line-height: 1.6; }
+.hd-cast { display: grid; min-height: calc(2.9rem + 1px); grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0 1rem; margin-top: .8rem; padding-top: .5rem; border-top: 1px solid var(--border); font-size: .92rem; line-height: 1.6; }
 .hd-cast p { margin: 0; color: var(--text-strong); }
 .hd-cast p b { font-variant-numeric: tabular-nums; }
 .hd-cast small { grid-column: 2; font-size: .86rem; color: var(--text-muted); }
@@ -10480,7 +10481,7 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
   .hd-prep h3, .hd-prep p { font-size: .86rem; line-height: 1.5; }
   html[lang="en"] .hd-prep :is(h3, p) { font-size: .78rem; }
   html[lang="en"] .hd-prep small { font-size: .7rem; }
-  .hd-cast { grid-template-columns: minmax(0, 1fr) auto; gap: 0 .5rem; margin-top: .6rem; padding-top: .1rem; font-size: .83rem; line-height: 1.45; }
+  .hd-cast { min-height: 0; grid-template-columns: minmax(0, 1fr) auto; gap: 0 .5rem; margin-top: .6rem; padding-top: .1rem; font-size: .83rem; line-height: 1.45; }
   .hd-cast small { grid-column: 1 / -1; grid-row: 2; font-size: .82rem; line-height: 1.5; }
   .hd-cast .hd-adj { grid-column: 2; min-height: 44px; }
   .hd-navc small { white-space: normal; }
