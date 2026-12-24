@@ -22,13 +22,13 @@
     return { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, fav: {}, words: {} };
   }
   function sv(s) { s.at = Date.now(); try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} if (window.jpSync) window.jpSync.changed(); try { dispatchEvent(new Event('jp-words')); } catch (x) {} }
-  function st(s, w) { var x = s.words[w]; return !x ? '' : x.t > 0 ? 'in' : x.kn ? 'kn' : 'out'; }
+  function st(s, w) { var x = s.words[w]; return !x ? '' : jpWords.inList(x) ? 'in' : x.t > 0 ? 'st' : x.kn ? 'kn' : 'out'; }   // st = studied, not in 生词本
   function ev(n, p) { if (window.gaEvent) { p = p || {}; p.level = LV; p.via = 'vocab_list'; window.gaEvent(n, p); } }
   function setW(s, i, to) {
-    var w = W[i], b = its[i].querySelector('.vl-add'), n = Date.now(), old = s.words[w];
-    if (to === 'in') s.words[w] = { t: n, a: n, q: '', r: b.getAttribute('data-r'), m: b.getAttribute('data-m'), lv: LV, k: 0, due: n };
+    var w = W[i], b = its[i].querySelector('.vl-add'), n = Date.now();
+    if (to === 'in') jpWords.save(s.words, w, { r: b.getAttribute('data-r'), m: b.getAttribute('data-m'), lv: LV });
     else if (to === 'kn') s.words[w] = { t: -n, kn: 1 };
-    else if (to === 'out') s.words[w] = { t: -n, q: (old || {}).q };
+    else if (to === 'out') jpWords.unsave(s.words, w);
     else delete s.words[w];   // undo of a first sort: back to "not sorted"
   }
 
@@ -82,9 +82,8 @@
       h.hidden = !any;
     });
     document.getElementById('vl-n').textContent = c;
-    // Words started on the level's word page ({ s: 1 }, no meaning kept) count here but are not listed in 生词本
-    // (words.js mine()): when there are only such words, the link leads to where they are studied.
-    var own = !c || W.some(function (w) { var x = S.words[w]; return x && x.t > 0 && !(x.s && !x.m); });
+    // None saved, but some of these are being learned on the level's word page: the link leads there.
+    var own = !!c || !W.some(function (w) { return jpWords.begun(S.words[w]); });
     document.getElementById('vl-go').hidden = !own; document.getElementById('vl-st').hidden = own;
     document.getElementById('vl-todo').textContent = todo;
     var empty = document.getElementById('vl-empty');

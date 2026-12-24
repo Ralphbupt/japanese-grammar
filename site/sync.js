@@ -142,11 +142,19 @@
       var x = (a.cardDays || {})[d] || {}, y = (b.cardDays || {})[d] || {};
       out.cardDays[d] = { n: Math.max(x.n || 0, y.n || 0), r: Math.max(x.r || 0, y.r || 0) };
     });
-    // 生词本: per word the later of adding (t > 0) and removing (t < 0).
+    // Words: the record studied last (t) — and, apart from it, whether the word is in 生词本, by who changed that last (l;
+    // word-state.js, B12). A removal of a word never studied (t < 0) is a whole record: the later one counts.
+    var listed = function (x) { return x.l || (x.t < 0 ? x.t : x.s && !x.m ? 0 : x.a || 0); };
     out.words = {};
     keys(a.words, b.words).forEach(function (w) {
       var x = (a.words || {})[w], y = (b.words || {})[w];
-      out.words[w] = !x ? y : !y ? x : Math.abs(x.t || 0) >= Math.abs(y.t || 0) ? x : y;
+      var p = !x ? y : !y ? x : Math.abs(x.t || 0) >= Math.abs(y.t || 0) ? x : y, o = p === x ? y : x, z, f;
+      if (x && y && p.t > 0 && (p.l || o.l || p.s || o.s) && Math.abs(listed(o)) > Math.abs(listed(p))) {
+        z = {}; for (f in p) z[f] = p[f];
+        z.l = listed(o); if (z.l > 0) ['a', 'r', 'm', 'q', 'o', 'src'].forEach(function (g) { if (o[g]) z[g] = o[g]; });
+        p = z;
+      }
+      out.words[w] = p;
     });
     var r = rids(a, b); if (r.length) out.fbRids = r;
     lessonState(out, a, b);
@@ -549,7 +557,7 @@
   function progressHtml() {
     var S0 = state().get(), sum = summary(S0), nq = 0, bits = [];
     for (var id in (S0.answers || {})) if (S0.answers[id].length) nq++;
-    var W = S0.words || {}, wn = Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0 && !(W[k].s && !W[k].m); }).length;
+    var W = S0.words || {}, wn = Object.keys(W).filter(function (k) { var x = W[k]; return x && x.t > 0 && (x.l ? x.l > 0 : !(x.s && !x.m)); }).length;   // jpWords.inList()
     var has = wn > 0 || LEVELS.some(function (l) { var x = sum.levels[l]; return x && (x.answers || x.review || x.mocks || x.cards); });
     if (sum.days) bits.push(t('练习过 ' + sum.days + ' 天', sum.days + (sum.days === 1 ? ' day' : ' days') + ' practised'));
     if (nq) bits.push(t('做过 ' + nq + ' 题', nq + (nq === 1 ? ' question' : ' questions') + ' answered'));

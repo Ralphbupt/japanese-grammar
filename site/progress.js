@@ -67,7 +67,7 @@
     var A = S.answers, days = S.days, W = S.words, M = S.mock || {};
     var html = '', idle = [], all = 0, started = 0, k;
     var wl = 0, wm = 0;   // wl, wm: the reader's own word list, being learned / learned
-    for (k in W) if (W[k] && W[k].t > 0 && !(W[k].s && !W[k].m)) { if (W[k].ok) wm++; else wl++; }
+    for (k in W) if (jpWords.inList(W[k])) { if (W[k].ok) wm++; else wl++; }
     var blocks = LV.map(function (L) {
       var X = IX[L], lo = L.toLowerCase(), last = 0, rows = '', any = 0, qd = 0;
       if (!X) return null;

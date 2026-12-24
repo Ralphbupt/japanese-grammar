@@ -83,7 +83,7 @@
       return '<div><h3>' + b(lv + ' ' + nm, lv + ' ' + en) + '</h3>' + v + '<span class="hd-bar">' + (have ? '<i style="width:' + (have * 100 / all).toFixed(1) + '%">' + (know ? '<u style="width:' + (know * 100 / have).toFixed(1) + '%"></u>' : '') + '</i>' : '') + '</span></div>';
     };
     if (W !== 0 && WN[lv]) {
-      if (W) { var all = 0; for (w in W) { all++; x = S.words[w]; if (x && x.t > 0) { n++; if (x.ok) k++; } } }
+      if (W) { var all = 0; for (w in W) { all++; x = S.words[w]; if (jpWords.begun(x)) { n++; if (x.ok) k++; } } }
       h += one('单词', 'words', W ? n : null, k, all, '已掌握', 'known');
     }
     if (C || !T.failed()) {

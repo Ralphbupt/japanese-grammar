@@ -460,18 +460,19 @@
   }
   // A kana spelling that is an alias (へや → 部屋) resolves to its entry.
   function wordOf(w) { var e = WD && WD[w]; return typeof e === 'string' ? e : w; }
-  function hasWord(w) { var x = (S.words || {})[w]; return !!x && x.t > 0; }
+  function hasWord(w) { return jpWords.inList((S.words || {})[w]); }
   // Spaced repetition: a new word is due at once (study it the same day); x.k =
   // reviews remembered in a row, each 记得 schedules the next one WIV[k] days
   // later (当天 → 1 → 3 → 7 → 14 → 30); remembering the 30-day one, or 太简单,
   // makes it mastered (x.ok). 忘了: k back to 0, due tomorrow. t is the last
   // change, a when added.
   var WIV = [1, 3, 7, 14, 30], WDAY = 864e5;   // a day in ms — its own name: as a second `var DAY` it replaced the DAY (seconds) of the review schedule, 2026-11-17 → 12-19
-  function myWords() { var W = S.words || {}; return Object.keys(W).filter(function (k) { return W[k].t > 0 && !(W[k].s && !W[k].m); }).sort(function (a, b) { return (W[b].a || W[b].t) - (W[a].a || W[a].t); }); }
-  function learning() { return myWords().filter(function (k) { return !S.words[k].ok; }); }
+  function myWords() { var W = S.words || {}; return Object.keys(W).filter(function (k) { return jpWords.inList(W[k]); }).sort(function (a, b) { return (W[b].a || W[b].t) - (W[a].a || W[a].t); }); }
+  function learning() { return myWords().filter(function (k) { return jpWords.begun(S.words[k]) && !S.words[k].ok; }); }
+  function unread() { return myWords().filter(function (k) { return jpWords.fresh(S.words[k]); }); }   // saved, not studied yet
   function mastered() { return myWords().filter(function (k) { return S.words[k].ok; }); }
   function wordsDue() { var n = Date.now(); return learning().filter(function (k) { return (S.words[k].due || 0) <= n; }).sort(function (a, b) { return (S.words[a].due || 0) - (S.words[b].due || 0); }); }
-  function setWord(k, ch) { var x = {}, o = S.words[k] || {}; for (var f in o) x[f] = o[f]; for (var g in ch) x[g] = ch[g]; x.t = Date.now(); S.words[k] = x; save(); }
+  function setWord(k, ch) { var x = jpWords.start(S.words[k]); for (var g in ch) x[g] = ch[g]; x.t = Date.now(); S.words[k] = x; save(); }
   function whenDue(x) {
     var d = Math.round(((x.due || 0) - Date.now()) / WDAY);
     return d <= 0 ? t('今天', 'today') : d === 1 ? t('明天', 'tomorrow') : t(d + ' 天后', 'in ' + d + ' days');
@@ -611,8 +612,7 @@
   function toggleWord(w, qid) {
     var e = wordEntry(w), on = hasWord(e.k);
     S.words = S.words || {};
-    S.words[e.k] = on ? { t: -Date.now(), q: (S.words[e.k] || {}).q } : { t: Date.now(), a: Date.now(), q: qid || '', r: e.r, m: e.m, k: 0, due: Date.now(), lv: LEVEL };
-    if (!on && e.o) S.words[e.k].o = e.o;   // kept with the word: the word list shows it too
+    if (on) jpWords.unsave(S.words, e.k); else jpWords.save(S.words, e.k, { q: qid || '', r: e.r, m: e.m, o: e.o || undefined, lv: LEVEL });   // o: the word list shows it too
     save();
     track(on ? 'word_remove' : 'word_add', { level: LEVEL, via: HOVER ? 'mouse' : 'touch' });
     app.querySelectorAll('.q-wchip, .q-w').forEach(function (c) { if (wordOf(c.getAttribute('data-k')) === e.k) c.classList.toggle('q-won', !on); });
@@ -655,18 +655,19 @@
     var x = S.words[k], q = x.q && Q[x.q];
     return '<li><div class="q-wb-w" lang="ja">' + (x.r ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(x.r) + '</rt><rp>)</rp></ruby>' : esc(k)) + '</div>' +
       '<div class="q-wb-m">' + esc(x.m || '') + (q && (q.kj || q.full) ? '<div class="q-wb-ctx" lang="ja">' + (q.kj || q.full) + '</div>' : '') +
-      (done ? '' : '<div class="q-wb-due">' + t('下次复习：', 'Next review: ') + whenDue(x) + '</div>') + '</div>' +
+      (done ? '' : '<div class="q-wb-due">' + (jpWords.fresh(x) ? t('还没学', 'Not studied yet') : t('下次复习：', 'Next review: ') + whenDue(x)) + '</div>') + '</div>' +
       '<span class="q-wb-acts">' + (done ? '<button class="q-btn q-btn-sm" data-act="word-back" data-k="' + esc(k) + '">' + t('放回在学', 'Learn again') + '</button>'
         : '<button class="q-btn q-btn-sm" data-act="word-ok" data-k="' + esc(k) + '">' + t('✓ 掌握了', '✓ Know it') + '</button>') +
       '<button class="q-btn q-btn-sm" data-act="word-del" data-k="' + esc(k) + '">' + t('移除', 'Remove') + '</button></span></li>';
   }
   function wordList() {
-    var L = learning(), M = mastered(), d = wordsDue().length;
-    track('word_list', { level: LEVEL, n: L.length + M.length });
+    var F = unread(), L = learning(), M = mastered(), d = wordsDue().length;
+    track('word_list', { level: LEVEL, n: F.length + L.length + M.length });
     var h = '<div class="q-top"><button class="q-link" data-act="home">‹ ' + t('返回', 'Back') + '</button><span>' + t('生词本', 'Word list') + '</span><span></span></div>';
-    if (!L.length && !M.length) h += '<p class="q-muted">' + t('还是空的：答完题后，点句子下面的单词，再点“加入生词本”。', 'Empty: after answering, tap a word under the sentence, then “Add to word list”.') + '</p>';
+    if (!F.length && !L.length && !M.length) h += '<p class="q-muted">' + t('还是空的：答完题后，点句子下面的单词，再点“加入生词本”。', 'Empty: after answering, tap a word under the sentence, then “Add to word list”.') + '</p>';
     else {
-      if (L.length) h += '<p><button class="q-btn q-btn-primary" data-act="word-study"' + (d ? '' : ' data-early="1"') + '>' + (d ? t('开始复习 · ' + d + ' 个', 'Start reviewing · ' + d) : t('提前背', 'Study early')) + '</button></p>';
+      if (F.length + L.length) h += '<p><button class="q-btn q-btn-primary" data-act="word-study"' + (d + F.length ? '' : ' data-early="1"') + '>' + (d && F.length ? t('开始 · 复习 ' + d + ' 个，新学 ' + F.length + ' 个', 'Start · ' + d + ' to review, ' + F.length + ' new') : d ? t('开始复习 · ' + d + ' 个', 'Start reviewing · ' + d) : F.length ? t('开始学习 · ' + F.length + ' 个', 'Start studying · ' + F.length) : t('提前背', 'Study early')) + '</button></p>';
+      if (F.length) h += '<h3 class="q-wb-h">' + t('还没学 ', 'Not studied yet ') + F.length + '</h3><ul class="q-wordbook">' + F.map(function (k) { return wordRow(k, false); }).join('') + '</ul>';
       h += '<h3 class="q-wb-h">' + t('在学 ', 'Learning ') + L.length + '</h3>' + (L.length ? '<ul class="q-wordbook">' + L.map(function (k) { return wordRow(k, false); }).join('') + '</ul>' : '<p class="q-muted">' + t('都掌握了。', 'All learned.') + '</p>');
       if (M.length) h += '<details class="q-wb-done"><summary class="q-wb-h">' + t('已掌握 ', 'Learned ') + M.length + '</summary><ul class="q-wordbook">' + M.map(function (k) { return wordRow(k, true); }).join('') + '</ul></details>';
     }
@@ -676,7 +677,7 @@
   // 背单词: one card at a time; 忘了 puts the word back at the end of this round.
   var WS = null;
   function wordStudy(early) {
-    var list = early ? learning().slice().sort(function (a, b) { return (S.words[a].due || 0) - (S.words[b].due || 0); }) : wordsDue();
+    var list = early ? learning().slice().sort(function (a, b) { return (S.words[a].due || 0) - (S.words[b].due || 0); }) : wordsDue().concat(unread());
     WS = { list: list.slice(0, 30), i: 0, flip: false, ok: 0, miss: 0, seen: {} };
     track('word_study', { level: LEVEL, n: WS.list.length, early: early ? 1 : 0 });
     wordCard();
@@ -4080,7 +4081,7 @@
     else if (act === 'word-add') wordAdd(el);
     else if (act === 'word-close') hideTip();
     else if (act === 'word-list') wordList();
-    else if (act === 'word-del') { var wk = el.getAttribute('data-k'); S.words[wk] = { t: -Date.now(), q: (S.words[wk] || {}).q }; save(); track('word_remove', { level: LEVEL }); wordList(); }
+    else if (act === 'word-del') { var wk = el.getAttribute('data-k'); jpWords.unsave(S.words, wk); save(); track('word_remove', { level: LEVEL }); wordList(); }
     else if (act === 'word-ok') { setWord(el.getAttribute('data-k'), { ok: 1 }); track('word_mastered', { level: LEVEL }); wordList(); }
     else if (act === 'word-back') { setWord(el.getAttribute('data-k'), { ok: 0, k: 0, due: Date.now() }); wordList(); }
     else if (act === 'word-study') { if (el.getAttribute('data-from')) track('word_due_click', { from: el.getAttribute('data-from'), n: wordsDue().length, level: LEVEL }); wordStudy(!!el.getAttribute('data-early')); }

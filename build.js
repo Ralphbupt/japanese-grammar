@@ -310,7 +310,8 @@ const AI_JS_HASH = require("crypto").createHash("md5").update(AI_JS_BUNDLE).dige
 const AI_SCRIPT = `<script src="${SITE_PATH}ai-assistant.js?v=${AI_JS_HASH}" defer></script>`;  // ?v= busts browser caches on every change
 // What there is to review and which sets are unfinished: one count for the whole site, in front of every script that shows it.
 const PLAN_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "plan.js"), "utf-8");   // 学习计划, fetched by today.js openPlan()
-const TODAY_JS_SRC = fs.readFileSync(path.join(__dirname, "site", "today.js"), "utf-8").replace("%%PLAN_JS%%", `${SITE_PATH}plan.js?v=${require("crypto").createHash("sha1").update(PLAN_JS_SRC).digest("hex").slice(0, 8)}`);
+const WORD_STATE_JS = fs.readFileSync(path.join(__dirname, "site", "word-state.js"), "utf-8").replace(/^\/\*[\s\S]*?\*\/\n/, "");   // window.jpWords, in front of every script that touches words
+const TODAY_JS_SRC = WORD_STATE_JS + fs.readFileSync(path.join(__dirname, "site", "today.js"), "utf-8").replace("%%PLAN_JS%%", `${SITE_PATH}plan.js?v=${require("crypto").createHash("sha1").update(PLAN_JS_SRC).digest("hex").slice(0, 8)}`);
 const QUIZ_JS_SRC = TODAY_JS_SRC + fs.readFileSync(path.join(__dirname, "site", "quiz.js"), "utf-8");
 const QUIZ_JS_HASH = require("crypto").createHash("md5").update(QUIZ_JS_SRC).digest("hex").slice(0, 8);
 const QUIZ_CSS = fs.readFileSync(path.join(__dirname, "site", "quiz.css"), "utf-8");
@@ -3224,7 +3225,7 @@ const AR_CSS = `
 const ORIG = (k, code) => { const o = require("./build-words.js").origin(k); return o ? [o[code]] : []; };
 const LESSON_WORDS = (() => {
   const lib = require("./build-words.js"), crypto = require("crypto"), todo = {};
-  const WT_HASH = crypto.createHash("md5").update(fs.readFileSync(path.join(__dirname, "site", "word-tip.js"), "utf-8")).digest("hex").slice(0, 8);
+  const WT_HASH = crypto.createHash("md5").update(WORD_STATE_JS + fs.readFileSync(path.join(__dirname, "site", "word-tip.js"), "utf-8")).digest("hex").slice(0, 8);
   const vocab = (md) => {
     const sec = (md.split(/^## 本课单词表.*$/m)[1] || "").split(/^## /m)[0], out = {};
     for (const line of sec.split("\n")) {
@@ -4794,7 +4795,7 @@ ${AI_SCRIPT}
   // hidden iframe to save words into the reader's 生词本 and to know whether they are
   // signed in (site/bridge.js says how). Only podcast.jpnotes.dev may frame it (_headers).
   {
-    const bjs = fs.readFileSync(path.join(__dirname, "site", "bridge.js"), "utf-8");
+    const bjs = WORD_STATE_JS + fs.readFileSync(path.join(__dirname, "site", "bridge.js"), "utf-8");
     const bh = require("crypto").createHash("md5").update(bjs).digest("hex").slice(0, 8);
     fs.writeFileSync(path.join(__dirname, "dist", "bridge.js"), bjs, "utf-8");
     fs.mkdirSync(path.join(__dirname, "dist", "bridge"), { recursive: true });
@@ -6287,7 +6288,7 @@ ${AI_SCRIPT}
   // (lemma → [reading, meaning] or → "部屋" alias), fetched on the first tap.
   // `extra` = { lemma: { r, zh, en } } that win (a vocabulary list's own words).
   const WORDS_LIB = require("./build-words.js");
-  const WT_JS = fs.readFileSync(path.join(__dirname, "site", "word-tip.js"), "utf-8");
+  const WT_JS = WORD_STATE_JS + fs.readFileSync(path.join(__dirname, "site", "word-tip.js"), "utf-8");
   const WT_JS_HASH = require("crypto").createHash("md5").update(WT_JS).digest("hex").slice(0, 8);
   fs.mkdirSync(path.join(__dirname, "dist"), { recursive: true });
   fs.writeFileSync(path.join(__dirname, "dist", "word-tip.js"), WT_JS, "utf-8");
@@ -6338,7 +6339,7 @@ ${AI_SCRIPT}
     }
     return src;
   };
-  const VL_JS = fs.readFileSync(path.join(__dirname, "site", "vocab-list.js"), "utf-8");
+  const VL_JS = WORD_STATE_JS + fs.readFileSync(path.join(__dirname, "site", "vocab-list.js"), "utf-8");
   const VL_JS_HASH = require("crypto").createHash("md5").update(VL_JS).digest("hex").slice(0, 8);
   fs.mkdirSync(path.join(__dirname, "dist"), { recursive: true });
   fs.writeFileSync(path.join(__dirname, "dist", "vocab-list.js"), VL_JS, "utf-8");
@@ -7429,16 +7430,16 @@ var HK=false;try{HK=localStorage.getItem('jp_kj_hk')==='1';}catch(x){}
 function vis(){return rows.filter(function(r){return !(k.classList.contains('kj-only')&&r.classList.contains('kj-nt'))&&!(HK&&r.classList.contains('kj-done'));});}
 // 已掌握: jp_grammar_checks 'k:<kanji>' (±ms, synced like the grammar points); ＋生词本: progress words (背单词).
 var GK='jp_grammar_checks',QK='jp_quiz_v1';
-function lj(key){try{return JSON.parse(localStorage.getItem(key))||null;}catch(x){return null;}}
+${WORD_STATE_JS}function lj(key){try{return JSON.parse(localStorage.getItem(key))||null;}catch(x){return null;}}
 function paint(){var c=lj(GK)||{},q=lj(QK)||{},w=(q&&q.words)||{},done=0;
-rows.forEach(function(r){var ch=r.id.slice(2),on=(c['k:'+ch]||0)>0,inw=w[ch]&&w[ch].t>0;if(on)done++;r.classList.toggle('kj-done',on);
+rows.forEach(function(r){var ch=r.id.slice(2),on=(c['k:'+ch]||0)>0,inw=jpWords.inList(w[ch]);if(on)done++;r.classList.toggle('kj-done',on);
 var g=r.querySelector('.kj-got'),a=r.querySelector('.kj-add');g.setAttribute('aria-pressed',on);g.textContent=on?(EN?'✓ Got it':'✓ 已掌握'):(EN?'Got it':'已掌握');a.setAttribute('aria-pressed',!!inw);a.textContent=inw?(EN?'✓ In list':'✓ 生词本'):(EN?'＋ Word list':'＋生词本');
 var ia=k.querySelector('.kj-idx a[href="#k-'+ch+'"]');if(ia)ia.classList.toggle('kj-kn',on);});
 document.getElementById('kj-sum').innerHTML=(EN?'Got ':'已掌握 ')+'<b>'+done+'</b> / '+rows.length;document.getElementById('kj-hk').setAttribute('aria-pressed',HK);}
 k.addEventListener('click',function(e){var g=e.target.closest('.kj-got'),a=e.target.closest('.kj-add');if(!g&&!a)return;e.stopPropagation();var ch=(g||a).getAttribute('data-k'),n=Date.now();
 if(g){var c=lj(GK)||{},on=(c['k:'+ch]||0)>0;c['k:'+ch]=on?-n:n;try{localStorage.setItem(GK,JSON.stringify(c));}catch(x){}if(window.jpSync)window.jpSync.changed();try{if(window.gaEvent)window.gaEvent(on?'kanji_unmastered':'kanji_mastered',{k:ch,level:'${level}'})}catch(x){}}
-else{var q=lj(QK);if(!q||q.v!==1)q={v:1,answers:{},review:{},reported:[],session:null,days:{},prefs:{},mock:{},cards:{},cardDays:{},fav:{},words:{}};q.words=q.words||{};var inw=q.words[ch]&&q.words[ch].t>0;
-q.words[ch]=inw?{t:-n,q:''}:{t:n,a:n,q:'',r:a.getAttribute('data-r'),m:a.getAttribute('data-m'),k:0,due:n};q.at=n;try{localStorage.setItem(QK,JSON.stringify(q));}catch(x){}if(window.jpSync)window.jpSync.changed();try{dispatchEvent(new Event('jp-words'));if(window.gaEvent)window.gaEvent(inw?'word_remove':'word_add',{via:'kanji_list',level:'${level}'})}catch(x){}}
+else{var q=lj(QK);if(!q||q.v!==1)q={v:1,answers:{},review:{},reported:[],session:null,days:{},prefs:{},mock:{},cards:{},cardDays:{},fav:{},words:{}};q.words=q.words||{};var inw=jpWords.inList(q.words[ch]);
+if(inw)jpWords.unsave(q.words,ch);else jpWords.save(q.words,ch,{r:a.getAttribute('data-r'),m:a.getAttribute('data-m')});q.at=n;try{localStorage.setItem(QK,JSON.stringify(q));}catch(x){}if(window.jpSync)window.jpSync.changed();try{dispatchEvent(new Event('jp-words'));if(window.gaEvent)window.gaEvent(inw?'word_remove':'word_add',{via:'kanji_list',level:'${level}'})}catch(x){}}
 paint();if(HK){draw();}},true);
 document.getElementById('kj-hk').addEventListener('click',function(){HK=!HK;try{localStorage.setItem('jp_kj_hk',HK?'1':'0');}catch(x){}page=0;paint();draw();});
 window.addEventListener('storage',function(e){if(e.key===GK||e.key===QK){paint();draw();}});

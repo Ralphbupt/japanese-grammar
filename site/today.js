@@ -91,7 +91,7 @@ window.jpToday = (function () {
   // The new ones of a level still to be met: exactly those its study page would bring. ids = { word: … } of the level's list
   // (quiz/n2-wl.zh.json). A word saved, begun or marked as known anywhere is not new; a grammar point added to 语法本 and not
   // begun still is. Fill-in cards count when they are on. null = not known.
-  function newWords(S, ids) { if (!ids) return null; var n = 0; for (var w in ids) if (!(S.words[w] && S.words[w].t > 0)) n++; return n; }
+  function newWords(S, ids) { if (!ids) return null; var n = 0; for (var w in ids) if (!jpWords.begun(S.words[w])) n++; return n; }
   // The words of a level's list, { word: 1 }: what newWords() counts against. null = being fetched (then() when it is here or
   // has failed), 0 = couldn't be. /quiz/n2-wk.json, a list of words (build.js), a tenth of the word page's own file.
   var KEYS = {}, KW = {};
@@ -193,10 +193,11 @@ window.jpToday = (function () {
   function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }   // the reader's own day, as in S.days
 
   // ─── What is due ───
-  function wordDue(x, now) { return !!x && x.t > 0 && !x.ok && (x.due || 0) <= now; }
+  // A word only saved is not (B12): it is a new one of its level's list, or waits in 生词本.
+  function wordDue(x, now) { return jpWords.begun(x) && !x.ok && (x.due || 0) <= now; }
   // Met for the first time today and not through its first round: a level's word that was shown and not asked yet
   // (word-list.js seen()), a card still in its first learning steps.
-  function newWord(x, t0) { return !!x && x.s === 1 && !x.ok && !x.k && x.t >= t0 && (x.due || 0) <= x.t + 1000; }
+  function newWord(x, t0) { return !!x && x.s === 1 && x.ok === undefined && !x.k && x.t >= t0 && (x.due || 0) <= x.t + 1000; }
   function newCard(x, t0) { return !!x && x.s === 'learn' && !x.lapses && x.t >= t0; }
   // ─── Which level an item belongs to ───
   // A grammar card: the level of its deck. A question: the level whose bank asks it (as in 错题本: some N4 grammar is asked
@@ -284,7 +285,7 @@ window.jpToday = (function () {
   }
   // When an item was last worked on (ms): graded, or answered.
   function worked(S, k, x) {
-    if (k === 'w') return (S.words[x] || {}).t || 0;
+    if (k === 'w') return jpWords.fresh(S.words[x]) ? 0 : (S.words[x] || {}).t || 0;
     if (k === 'g' || k === 'c') return (S.cards[x[0]] || {}).t || 0;
     var a = S.answers[x] || []; return a.length ? a[a.length - 1].t * 1000 + 999 : 0;
   }
@@ -309,12 +310,12 @@ window.jpToday = (function () {
   }
   // Has this reader studied here before (whatever it was)? Answers, words, grammar cards, a mock test, a miss to review,
   // points marked as mastered, or a day that counts as 打卡: a question answered or a minute studied on any device, which is how a
-  // lesson read counts. Opening a page, being on the home page or picking a level is none of it; a word only saved
-  // is no study either, but it is due at once, and what is due must have its way in.
+  // lesson read counts. Opening a page, being on the home page or picking a level is none of it; a word only
+  // saved is no study either (B12).
   function studied(S) {
     S = S || state(); var k, C = lsJ(CK), M = S.mock || {}, tm = lsJ('jp_time'), devs = [tm.d || {}];
     for (k in S.answers) if ((S.answers[k] || []).length) return true;
-    for (k in S.words) if (S.words[k] && S.words[k].t > 0) return true;
+    for (k in S.words) if (jpWords.begun(S.words[k])) return true;
     for (k in S.review) return true;
     for (k in S.days) if (S.days[k] > 0) return true;
     for (k in M) if (M[k] && ((M[k].attempts || []).length || Object.keys((M[k].current || {}).answers || {}).length)) return true;
@@ -414,7 +415,7 @@ window.jpToday = (function () {
       var live = 0;
       M = M || { n: 0 };
       R.did = wordsToday(lv); q = G.w - R.did;
-      for (x in S.words) if (S.words[x] && S.words[x].t > 0) { if (!M.ids || M.ids[x]) live++; if (S.words[x].s && wordLv(S.words[x]) === lv && S.words[x].t >= t0 && S.words[x].t > R.last) R.last = S.words[x].t; }
+      for (x in S.words) if (jpWords.begun(S.words[x])) { if (!M.ids || M.ids[x]) live++; if (S.words[x].s && wordLv(S.words[x]) === lv && S.words[x].t >= t0 && S.words[x].t > R.last) R.last = S.words[x].t; }
       free = M.ids ? newWords(S, M.ids) : M.n - live; if (free < Math.max(1, q) && !M.ids && M.n) R.need = true;
       R.pend = D.pw.length;
     }

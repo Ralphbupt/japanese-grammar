@@ -151,8 +151,7 @@
   function grade(g) {
     var it = RUN.list[RUN.i], S = state(), n = Date.now(), key = it.w || it.g, x, o;
     if (it.w) {                                        // words.js grade()
-      o = S.words[it.w]; x = {};
-      for (var f in o) x[f] = o[f];
+      o = S.words[it.w]; x = jpWords.start(o);
       var WIV = [1, 3, 7, 14, 30], step = x.k || 0;
       if (g === 0) { x.k = 0; x.due = n + DAY; if (!RUN.again[key]) RUN.list.push(it); RUN.again[key] = 1; }
       else if (g === 2 || step >= WIV.length) { x.ok = 1; ev('word_mastered', { via: 'today' }); }

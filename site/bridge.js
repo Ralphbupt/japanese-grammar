@@ -28,7 +28,7 @@
   }
   function sv(s) { try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} }
   function signedIn() { try { return !!(JSON.parse(localStorage.getItem('jp_acct')) || {}).token; } catch (e) { return false; } }
-  function state() { var W = ld().words; return { jpb: 1, op: 'state', signedIn: signedIn(), words: Object.keys(W).filter(function (k) { return W[k] && W[k].t > 0; }) }; }
+  function state() { var W = ld().words; return { jpb: 1, op: 'state', signedIn: signedIn(), words: Object.keys(W).filter(function (k) { return jpWords.inList(W[k]); }) }; }
   function post(m) { if (parentOrigin) window.parent.postMessage(m, parentOrigin); }
 
   // Chinese meaning from the practice word lists (quiz/{lv}-words.zh.json), level
@@ -54,9 +54,9 @@
     if (!k) return;
     var p = m.lang === 'zh' ? lookup(k) : Promise.resolve(null);
     p.catch(function () { return null; }).then(function (hit) {
-      var s = ld(), n = Date.now(), key = hit ? hit.k : k;
+      var s = ld(), key = hit ? hit.k : k;
       var r = clean((hit && hit.r) || m.r, 40), mean = (hit && hit.zh) || clean(m.en, 200);
-      s.words[key] = { t: n, a: n, q: '', r: r && r !== key ? r : '', m: mean, k: 0, due: n, lv: hit ? hit.lv : '', src: 'pod:' + clean(m.ep, 12) };
+      jpWords.save(s.words, key, { r: r && r !== key ? r : '', m: mean, lv: hit ? hit.lv : '', src: 'pod:' + clean(m.ep, 12) });
       sv(s);
       if (window.jpSync) window.jpSync.changed();
       post({ jpb: 1, op: 'added', k: k, key: key });
@@ -65,7 +65,7 @@
   }
   function remove(m) {
     var k = clean(m.k, 40), s = ld(), x = s.words[k];
-    if (x && x.t > 0) { s.words[k] = { t: -Date.now(), q: x.q || '' }; sv(s); if (window.jpSync) window.jpSync.changed(); }
+    if (jpWords.inList(x)) { jpWords.unsave(s.words, k); sv(s); if (window.jpSync) window.jpSync.changed(); }
     post(state());
   }
 

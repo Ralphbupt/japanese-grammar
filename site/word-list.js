@@ -82,11 +82,11 @@
   });
   var units = [].slice.call(listBox.querySelectorAll('.wl-u'));
   var W = {}, R = null, DX = {};
-  function live(w) { var e = W[w]; return e && e.t > 0 ? e : null; }
+  function live(w) { var e = W[w]; return jpWords.begun(e) ? e : null; }   // studied; a word only saved is still a new one
   function st(x) { var e = live(x.w); return e ? (e.ok ? 2 : 1) : 0; }
   function setWord(w, ch) {
     var s = ld(), o = s.words[w], x = {};
-    if (o && o.t > 0) { for (var f in o) x[f] = o[f]; } else { x.lv = lv; x.s = 1; }
+    if (o && o.t > 0) x = jpWords.start(o, lv); else { x.lv = lv; x.s = 1; }
     for (var g in ch) x[g] = ch[g];
     x.t = Date.now(); s.words[w] = x; sv(s); W = s.words;
   }
@@ -102,7 +102,8 @@
   // Due of this level, and shown today but not asked yet: the numbers of the home page.
   function dueNow() { var D = T.due(ld(), LV); return { rev: D.w.map(byWord), pend: D.pw.map(byWord) }; }
   function go(how, n) { var D = dueNow(); start(how, D.rev.slice(0, 80), freshList(n == null ? planLeft() : n), D.pend); }
-  function freshList(n) { return uniq(WD.filter(function (x) { return st(x) === 0; })).slice(0, n); }
+  // The new ones, those the reader saved first: saving changes which come next, not how many.
+  function freshList(n) { var a = [], z = []; uniq(WD.filter(function (x) { return st(x) === 0; })).forEach(function (x) { (jpWords.fresh(W[x.w]) ? a : z).push(x); }); return a.concat(z).slice(0, n); }
 
   // ---- the list: states on rows, progress on the group tiles ----
   function paint() {
@@ -246,12 +247,17 @@
       else { R = { how: 'home', step: 'end', i: 0, ended: 1, rev: [], fresh: [], learn: [], q: [], nRev: 0, nNew: 0, nKnown: 0, t0: Date.now() }; draw(true); }
     });
   }
+  // Words saved that no level's plan will bring (not on this level's list): they wait in 生词本.
+  function savedLine() {
+    var k = Object.keys(W).filter(function (w) { return jpWords.fresh(W[w]) && byWord(w).i < 0; }).length;
+    return k ? '<p class="wl-mut"><a href="' + (EN ? '/' : '/zh/') + 'words/">' + t('生词本里还有 ' + k + ' 个没学过的词', k + ' more in your word list, not studied yet') + ' →</a></p>' : '';
+  }
   // Its last card: what this round was, what is still due (another round), or that today's words are done.
   function endToday() {
     var L = T.take('w', false, LV), n = L.w.length + L.more, left = freshList(1).length, did = [R.nRev ? t('复习 ' + R.nRev + ' 个', R.nRev + ' reviewed') : '', R.nNew ? t('新学 ' + R.nNew + ' 个', R.nNew + ' new') : '', R.nKnown ? t('本来就会 ' + R.nKnown + ' 个', R.nKnown + ' already known') : ''].filter(Boolean).join(' · ');
     var b = function (act, tx, main) { return '<button type="button" class="wl-btn' + (main ? ' wl-main' : '') + '" data-act="' + act + '">' + tx + '</button>'; };
     return '<div class="wl-c wl-cend"><p class="wl-cw">' + (n ? t('这一轮学完了', 'Round done') : t('今日单词学习已完成', 'Today’s words are done')) + '</p>' + (did ? '<p class="wl-sum">' + did + '</p>' : '') +
-      (n ? '<p class="wl-mut">' + t('还有 ' + n + ' 个单词待复习。', n + ' more word' + (n === 1 ? '' : 's') + ' to review.') + '</p>' : R.nNew ? '<p class="wl-mut">' + t('新学的词明天会回来复习。', 'The new words come back tomorrow.') + '</p>' : '') +
+      (n ? '<p class="wl-mut">' + t('还有 ' + n + ' 个单词待复习。', n + ' more word' + (n === 1 ? '' : 's') + ' to review.') + '</p>' : R.nNew ? '<p class="wl-mut">' + t('新学的词明天会回来复习。', 'The new words come back tomorrow.') + '</p>' : '') + (n ? '' : savedLine()) +
       '<p class="wl-ea">' + (n ? b('more', t('继续复习', 'Continue the review') + ' →', 1) : '') + b('done', TD.tx, !n) + (!n && left ? b('extra', t('再学 ' + pace() + ' 个', 'Learn ' + pace() + ' more')) : '') +
       (R.nNew + R.nRev && window.jpTime && window.jpTime.result ? '<button type="button" class="wl-btn wl-share" data-act="share">' + SHR + t('分享', 'Share') + '</button>' : '') + '</p></div>';
   }

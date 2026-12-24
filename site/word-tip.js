@@ -39,7 +39,7 @@
     return wdP;
   }
   function wordOf(w) { var e = WD && WD[w]; return typeof e === 'string' ? e : w; }
-  function has(k) { var x = ld().words[k]; return !!x && x.t > 0; }
+  function has(k) { return jpWords.inList(ld().words[k]); }
   function entry(w) {
     var k = wordOf(w), e = WD && WD[k], saved = ld().words[k];
     var r = e && typeof e === 'object' ? e[0] : saved && saved.r, m = e && typeof e === 'object' ? e[1] : saved && saved.m;
@@ -74,7 +74,7 @@
   }
   function paint(root) {
     var W = ld().words;
-    [].forEach.call((root || document).querySelectorAll('.q-w'), function (s) { var x = W[wordOf(s.getAttribute('data-k'))]; s.classList.toggle('q-won', !!x && x.t > 0); });
+    [].forEach.call((root || document).querySelectorAll('.q-w'), function (s) { var x = W[wordOf(s.getAttribute('data-k'))]; s.classList.toggle('q-won', jpWords.inList(x)); });
   }
   // Marking every sentence at once took ~0.4 s on a slow phone (a grammar audio page has ~130),
   // so each sentence is marked when it comes near the screen; without IntersectionObserver, in
@@ -149,9 +149,8 @@
     });
   }
   function toggle(w) {
-    var e = entry(w), s = ld(), on = !!s.words[e.k] && s.words[e.k].t > 0, n = Date.now();
-    s.words[e.k] = on ? { t: -n, q: (s.words[e.k] || {}).q } : { t: n, a: n, q: '', r: e.r, m: e.m, k: 0, due: n, lv: (LV || '').toUpperCase() };
-    if (!on && e.o) s.words[e.k].o = e.o;
+    var e = entry(w), s = ld(), on = jpWords.inList(s.words[e.k]);
+    if (on) jpWords.unsave(s.words, e.k); else jpWords.save(s.words, e.k, { r: e.r, m: e.m, o: e.o || undefined, lv: (LV || '').toUpperCase() });
     sv(s); paint();
     try { dispatchEvent(new Event('jp-words')); } catch (x) {}
     if (window.gaEvent) window.gaEvent(on ? 'word_remove' : 'word_add', { level: LV, via: VIA });
