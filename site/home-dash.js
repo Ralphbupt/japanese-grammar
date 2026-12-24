@@ -291,7 +291,7 @@
   }
   // How much of the level's question bank has been tried: coverage, not how ready the reader is, and named so.
   function bankHtml(lv) {
-    var c = T.count(lv); if (!c) return '';
+    var c = T.count(lv); if (!c || !c[0]) return '';
     return '<div class="hd-bank"><span>' + b(lv + ' 题库做过 <b>' + num(c[0]) + '</b> / ' + num(c[1]) + ' 题', '<b>' + num(c[0]) + '</b> of ' + num(c[1]) + ' ' + lv + ' questions tried') + '</span><small>' + b('做过就算，不分对错', 'right or wrong') + '</small></div>';
   }
   function weekHtml(S, lv) {
@@ -316,8 +316,8 @@
     return head + '<div class="hd-prog-b"><dl class="hd-stats">' +
       (st ? stat(b('连续学习', 'In a row'), b('<b>' + st + '</b> 天', '<b>' + st + '</b> day' + (st > 1 ? 's' : '')), today ? b('今天已打卡', 'Today is counted') : b('今天还没学', 'Not yet today'))
         : stat(b('近 7 天', 'Last 7 days'), b('学了 <b>' + n7 + '</b> 天', '<b>' + n7 + '</b> day' + (n7 > 1 ? 's' : '')), b('今天还没学', 'Not yet today'))) +
-      (timed ? stat(b('今日学习时间', 'Time today'), td >= 60 ? dur(td, 1) : '<span class="hd-ck">' + (td ? b('不到 1 分', 'Under 1 min') : '—') + '</span>') + stat(b('近 7 天学习时间', 'Time, 7 days'), dur(tsum, 1)) : '') +
-      stat(b('近 7 天答题', 'Answers, 7 days'), b('<b>' + num(sum) + '</b> 题', '<b>' + num(sum) + '</b>'), xs[6][1] ? b('今天 ' + xs[6][1] + ' 题', xs[6][1] + ' today') : '') + '</dl>' +
+      (timed && td ? stat(b('今日学习时间', 'Time today'), td >= 60 ? dur(td, 1) : '<span class="hd-ck">' + b('不到 1 分', 'Under 1 min') + '</span>') : '') + (timed ? stat(b('近 7 天学习时间', 'Time, 7 days'), dur(tsum, 1)) : '') +
+      (sum ? stat(b('近 7 天答题', 'Answers, 7 days'), b('<b>' + num(sum) + '</b> 题', '<b>' + num(sum) + '</b>'), xs[6][1] ? b('今天 ' + xs[6][1] + ' 题', xs[6][1] + ' today') : '') : '') + '</dl>' +
       '<div class="hd-chart"><div class="hd-week">' + xs.map(function (x, i) {
         var v = timed ? x[2] : x[1], top = timed ? tmx : mx, tip = x[3] + (x[2] >= 30 ? ' · ' + mins(x[2]) + ' min' : '') + ' · ' + x[1] + ' Q';
         return '<span' + (i === 6 ? ' class="now"' : '') + ' title="' + tip + '"><small>' + (v ? (timed ? mins(v) : v) : '') + '</small><i style="height:' + (v ? Math.max(.2, v * 1.6 / top).toFixed(2) : 0) + 'rem"></i><em>' + b('日一二三四五六'.charAt(x[0]), 'SMTWTFS'.charAt(x[0])) + '</em></span>'; }).join('') + '</div>' +
