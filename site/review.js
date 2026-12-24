@@ -18,7 +18,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ruby(k, r) { return r && r !== k ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(r) + '</rt><rp>)</rp></ruby>' : esc(k); }
   function ev(n, p) { if (window.gaEvent) window.gaEvent(n, p || {}); }
-  function sv(s) { s.at = Date.now(); put(s); if (window.jpSync) window.jpSync.changed(); }
+  function sv(s) { return jpRecord.save(s); }
   function qn(q) { var n = 0; for (var l in q) n += q[l].length; return n; }
   // Lets sync.js bring the account's latest copy here on load and on return, as on a practice page.
   window.jpQuizState = { get: state, set: put };

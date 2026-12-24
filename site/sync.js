@@ -345,14 +345,11 @@
   // ─── Sync ───
   // The state: quiz.js's on a practice page (it runs after this file, hence the
   // lookup on every use); on other pages nothing changes it, so localStorage will do.
-  var QUIZ_KEY = 'jp_quiz_v1';
   var stored = {
     get: function () {
-      var s = null;
-      try { s = JSON.parse(ls.get(QUIZ_KEY)); } catch (e) {}
-      return s && s.v === 1 ? s : { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {} };
+      return root.jpRecord.raw() || { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {} };
     },
-    set: function (s) { ls.set(QUIZ_KEY, JSON.stringify(s)); }
+    set: function (s) { root.jpRecord.write(s); }
   };
   function state() { return root.jpQuizState || stored; }
   function lsJson(k) { try { return JSON.parse(ls.get(k)) || {}; } catch (e) { return {}; } }

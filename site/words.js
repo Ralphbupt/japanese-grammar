@@ -12,16 +12,13 @@
 (function () {
   var app = document.getElementById('wb-app');
   if (!app) return;
-  var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, K = 'jp_quiz_v1';
+  var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, K = jpRecord.KEY;
   var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], WIV = [1, 3, 7, 14, 30], DAY = 864e5;
   function t(z, e) { return EN ? e : z; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ev(n, p) { if (window.gaEvent) { p = p || {}; p.via = 'words_page'; window.gaEvent(n, p); } }
-  function ld() {
-    try { var s = JSON.parse(localStorage.getItem(K)); if (s && s.v === 1) { s.words = s.words || {}; return s; } } catch (e) {}
-    return { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, fav: {}, words: {} };
-  }
-  function sv(s) { s.at = Date.now(); try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} if (window.jpSync) window.jpSync.changed(); try { dispatchEvent(new Event('jp-words')); } catch (x) {} }
+  function ld() { return jpRecord.read(); }
+  function sv(s) { jpRecord.save(s); try { dispatchEvent(new Event('jp-words')); } catch (x) {} }
   function setWord(k, ch) { var s = ld(), x = jpWords.start(s.words[k]); for (var g in ch) x[g] = ch[g]; x.t = Date.now(); s.words[k] = x; sv(s); }
 
   var GONE = null, LVMAP = {}, filt = 'all', WS = null, PER = 50, pg = { L: 0, M: 0 };

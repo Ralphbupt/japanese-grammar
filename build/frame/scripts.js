@@ -47,7 +47,17 @@ const AI_JS_HASH = require("crypto").createHash("md5").update(AI_JS_BUNDLE).dige
 const AI_SCRIPT = `<script src="${SITE_PATH}ai-assistant.js?v=${AI_JS_HASH}" defer></script>`;  // ?v= busts browser caches on every change
 // What there is to review and which sets are unfinished: one count for the whole site, in front of every script that shows it.
 const PLAN_JS_SRC = fs.readFileSync(path.join(ROOT, "site", "plan.js"), "utf-8");   // 学习计划, fetched by today.js openPlan()
-const WORD_STATE_JS = fs.readFileSync(path.join(ROOT, "site", "word-state.js"), "utf-8").replace(/^\/\*[\s\S]*?\*\/\n/, "");   // window.jpWords, in front of every script that touches words
+// window.jpRecord, the one way to the reader's record; window.jpWords, a word in it. In front of every script that touches them.
+const RECORD_JS = fs.readFileSync(path.join(ROOT, "site", "record.js"), "utf-8").replace(/^\/\*[\s\S]*?\*\/\n/, "");
+// A script that keeps the record by itself is how nine copies of this came about.
+(function scan(dir) {
+  for (const f of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, f.name);
+    if (f.isDirectory()) scan(p);
+    else if (/\.js$/.test(f.name) && f.name !== "record.js" && /(setItem|ls\.set)\(\s*'jp_quiz_v1'|\bK(EY)? = 'jp_quiz_v1'/.test(fs.readFileSync(p, "utf-8"))) throw new Error(`${p}: write the reader's record through jpRecord (site/record.js)`);
+  }
+})(path.join(ROOT, "site"));
+const WORD_STATE_JS = RECORD_JS + fs.readFileSync(path.join(ROOT, "site", "word-state.js"), "utf-8").replace(/^\/\*[\s\S]*?\*\/\n/, "");   // window.jpWords, in front of every script that touches words
 const TODAY_JS_SRC = WORD_STATE_JS + fs.readFileSync(path.join(ROOT, "site", "today.js"), "utf-8").replace("%%PLAN_JS%%", `${SITE_PATH}plan.js?v=${require("crypto").createHash("sha1").update(PLAN_JS_SRC).digest("hex").slice(0, 8)}`);
 const QUIZ_JS_SRC = TODAY_JS_SRC + quizSource();
 const QUIZ_JS_HASH = require("crypto").createHash("md5").update(QUIZ_JS_SRC).digest("hex").slice(0, 8);
@@ -55,9 +65,9 @@ const QUIZ_CSS = fs.readFileSync(path.join(ROOT, "site", "quiz.css"), "utf-8");
 // Optional sign-in + progress sync, on every page
 // (site/sync.js → api.jpnotes.dev, worker/src/account.js). The Google client id
 // is public; the same value is in worker/wrangler.account.toml.
-const SYNC_JS_SRC = fs.readFileSync(path.join(ROOT, "site", "sync.js"), "utf-8");
+const SYNC_JS_SRC = RECORD_JS + fs.readFileSync(path.join(ROOT, "site", "sync.js"), "utf-8");
 const SYNC_JS_HASH = require("crypto").createHash("md5").update(SYNC_JS_SRC).digest("hex").slice(0, 8);
-const FEEDBACK_JS_SRC = fs.readFileSync(path.join(ROOT, "site", "feedback.js"), "utf-8");
+const FEEDBACK_JS_SRC = RECORD_JS + fs.readFileSync(path.join(ROOT, "site", "feedback.js"), "utf-8");
 const FEEDBACK_JS_HASH = require("crypto").createHash("md5").update(FEEDBACK_JS_SRC).digest("hex").slice(0, 8);
 // Practice / mock test / flashcard pages; QUIZ_PUBLIC and QUIZ_LINKS are set in build-quiz.js.
 const SETTINGS_JS_HASH = require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, "site", "settings-modal.js"))).digest("hex").slice(0, 8);

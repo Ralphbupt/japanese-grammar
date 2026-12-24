@@ -33,8 +33,7 @@
   // devices' ids arrive in the synced progress (jp_quiz_v1.fbRids).
   function quizState() {
     if (window.jpQuizState) return window.jpQuizState.get();
-    var s = ls.json('jp_quiz_v1', null);
-    return s && s.v === 1 ? s : null;
+    return jpRecord.raw();
   }
   function myRid() {
     var r = ls.get('jp_fb_rid');
@@ -44,11 +43,10 @@
       ls.set('jp_fb_rid', r);
     }
     // Into the synced progress, so the account carries it to the other devices.
-    var s = window.jpQuizState ? window.jpQuizState.get() : (ls.json('jp_quiz_v1', null) || { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {} });
+    var s = window.jpQuizState ? window.jpQuizState.get() : jpRecord.read();
     if (s.v === 1 && (s.fbRids || []).indexOf(r) < 0) {
-      s.fbRids = (s.fbRids || []).concat(r).slice(-20); s.at = Date.now();
-      ls.set('jp_quiz_v1', JSON.stringify(s));
-      if (window.jpSync) window.jpSync.changed();
+      s.fbRids = (s.fbRids || []).concat(r).slice(-20);
+      jpRecord.save(s);
     }
     return r;
   }

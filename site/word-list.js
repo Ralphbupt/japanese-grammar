@@ -35,7 +35,7 @@
 (function () {
   var box = document.getElementById('wl');
   if (!box) return;
-  var EN = box.getAttribute('data-en') === '1', lv = box.getAttribute('data-lv'), LV = lv.toUpperCase(), K = 'jp_quiz_v1';
+  var EN = box.getAttribute('data-en') === '1', lv = box.getAttribute('data-lv'), LV = lv.toUpperCase(), K = jpRecord.KEY;
   var CH = +box.getAttribute('data-ch') || 200, BASE = box.getAttribute('data-base') || '/', DAY = 864e5, WIV = [1, 3, 7, 14, 30];
   var T = window.jpToday, TD = null;   // TD = the home page's task: { u, tx, live }
   function t(z, e) { return EN ? e : z; }
@@ -59,11 +59,8 @@
   function autoPlay(x) { var d = dx(x); if (d && d[3] && autoOn()) play(d[3], 'w', true); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ev(n, p) { try { if (window.gaEvent) { p = p || {}; p.level = LV; window.gaEvent(n, p); } } catch (x) {} }
-  function ld() {
-    try { var s = JSON.parse(localStorage.getItem(K)); if (s && s.v === 1) { s.words = s.words || {}; return T.tag(s); } } catch (e) {}
-    return T.tag({ v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, fav: {}, words: {} });
-  }
-  function sv(s) { s.at = Date.now(); try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} if (window.jpSync) window.jpSync.changed(); try { dispatchEvent(new Event('jp-words')); } catch (x) {} }
+  function ld() { return T.tag(jpRecord.read()); }
+  function sv(s) { jpRecord.save(s); try { dispatchEvent(new Event('jp-words')); } catch (x) {} }
   function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function dayN(add) {
     var o = {}; try { o = JSON.parse(localStorage.getItem('jp_wl_day')) || {}; } catch (e) {}

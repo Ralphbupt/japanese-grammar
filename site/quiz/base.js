@@ -5,7 +5,7 @@
   var LEVEL = app.getAttribute('data-level');
   var EN = document.documentElement.getAttribute('data-force-lang') !== 'zh';
   var LESSON_BASE = '/' + (EN ? '' : 'zh/');
-  var KEY = 'jp_quiz_v1';
+  var KEY = jpRecord.KEY;
   // Line icons (the site's one set; .ico is styled globally) for text built here.
   function ico(d) { return '<svg class="ico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; }
   var ICO_BOOK = ico('<path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/>');

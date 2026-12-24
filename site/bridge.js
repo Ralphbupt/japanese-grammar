@@ -21,12 +21,9 @@
   var parentOrigin = null;
   try { var ref = document.referrer && new URL(document.referrer).origin; if (ref && okOrigin(ref)) parentOrigin = ref; } catch (e) {}
 
-  var K = 'jp_quiz_v1';
-  function ld() {
-    try { var s = JSON.parse(localStorage.getItem(K)); if (s && s.v === 1) { s.words = s.words || {}; return s; } } catch (e) {}
-    return { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, words: {} };
-  }
-  function sv(s) { try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} }
+  var K = jpRecord.KEY;
+  function ld() { return jpRecord.read(); }
+  function sv(s) { return jpRecord.write(s); }
   function signedIn() { try { return !!(JSON.parse(localStorage.getItem('jp_acct')) || {}).token; } catch (e) { return false; } }
   function state() { var W = ld().words; return { jpb: 1, op: 'state', signedIn: signedIn(), words: Object.keys(W).filter(function (k) { return jpWords.inList(W[k]); }) }; }
   function post(m) { if (parentOrigin) window.parent.postMessage(m, parentOrigin); }

@@ -9,7 +9,7 @@
  * owns lines 4i…4i+3 — window.jpGaSkip uses that to play only the list's words
  * and only the words the filter shows. */
 (function () {
-  var K = 'jp_quiz_v1', box = document.getElementById('vl'), ga = document.getElementById('ga');
+  var K = jpRecord.KEY, box = document.getElementById('vl'), ga = document.getElementById('ga');
   if (!box || !ga) return;
   var LV = box.getAttribute('data-lv'), EN = box.getAttribute('data-en') === '1';
   function t(z, e) { return EN ? e : z; }
@@ -17,11 +17,8 @@
   var W = its.map(function (s) { return s.getAttribute('data-w'); });
   var ls = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
 
-  function ld() {
-    try { var s = JSON.parse(localStorage.getItem(K)); if (s && s.v === 1) { s.words = s.words || {}; return s; } } catch (e) {}
-    return { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, fav: {}, words: {} };
-  }
-  function sv(s) { s.at = Date.now(); try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} if (window.jpSync) window.jpSync.changed(); try { dispatchEvent(new Event('jp-words')); } catch (x) {} }
+  function ld() { return jpRecord.read(); }
+  function sv(s) { jpRecord.save(s); try { dispatchEvent(new Event('jp-words')); } catch (x) {} }
   function st(s, w) { var x = s.words[w]; return !x ? '' : jpWords.inList(x) ? 'in' : x.t > 0 ? 'st' : x.kn ? 'kn' : 'out'; }   // st = studied, not in 生词本
   function ev(n, p) { if (window.gaEvent) { p = p || {}; p.level = LV; p.via = 'vocab_list'; window.gaEvent(n, p); } }
   function setW(s, i, to) {

@@ -380,8 +380,8 @@ var rows=[].slice.call(k.querySelectorAll('tbody tr')),pgs=[].slice.call(k.query
 var HK=false;try{HK=localStorage.getItem('jp_kj_hk')==='1';}catch(x){}
 function vis(){return rows.filter(function(r){return !(k.classList.contains('kj-only')&&r.classList.contains('kj-nt'))&&!(HK&&r.classList.contains('kj-done'));});}
 // 已掌握: jp_grammar_checks 'k:<kanji>' (±ms, synced like the grammar points); ＋生词本: progress words (背单词).
-var GK='jp_grammar_checks',QK='jp_quiz_v1';
-${WORD_STATE_JS}function lj(key){try{return JSON.parse(localStorage.getItem(key))||null;}catch(x){return null;}}
+${WORD_STATE_JS}var GK='jp_grammar_checks',QK=jpRecord.KEY;
+function lj(key){try{return JSON.parse(localStorage.getItem(key))||null;}catch(x){return null;}}
 function paint(){var c=lj(GK)||{},q=lj(QK)||{},w=(q&&q.words)||{},done=0;
 rows.forEach(function(r){var ch=r.id.slice(2),on=(c['k:'+ch]||0)>0,inw=jpWords.inList(w[ch]);if(on)done++;r.classList.toggle('kj-done',on);
 var g=r.querySelector('.kj-got'),a=r.querySelector('.kj-add');g.setAttribute('aria-pressed',on);g.textContent=on?(EN?'✓ Got it':'✓ 已掌握'):(EN?'Got it':'已掌握');a.setAttribute('aria-pressed',!!inw);a.textContent=inw?(EN?'✓ In list':'✓ 生词本'):(EN?'＋ Word list':'＋生词本');
@@ -389,8 +389,8 @@ var ia=k.querySelector('.kj-idx a[href="#k-'+ch+'"]');if(ia)ia.classList.toggle(
 document.getElementById('kj-sum').innerHTML=(EN?'Got ':'已掌握 ')+'<b>'+done+'</b> / '+rows.length;document.getElementById('kj-hk').setAttribute('aria-pressed',HK);}
 k.addEventListener('click',function(e){var g=e.target.closest('.kj-got'),a=e.target.closest('.kj-add');if(!g&&!a)return;e.stopPropagation();var ch=(g||a).getAttribute('data-k'),n=Date.now();
 if(g){var c=lj(GK)||{},on=(c['k:'+ch]||0)>0;c['k:'+ch]=on?-n:n;try{localStorage.setItem(GK,JSON.stringify(c));}catch(x){}if(window.jpSync)window.jpSync.changed();try{if(window.gaEvent)window.gaEvent(on?'kanji_unmastered':'kanji_mastered',{k:ch,level:'${level}'})}catch(x){}}
-else{var q=lj(QK);if(!q||q.v!==1)q={v:1,answers:{},review:{},reported:[],session:null,days:{},prefs:{},mock:{},cards:{},cardDays:{},fav:{},words:{}};q.words=q.words||{};var inw=jpWords.inList(q.words[ch]);
-if(inw)jpWords.unsave(q.words,ch);else jpWords.save(q.words,ch,{r:a.getAttribute('data-r'),m:a.getAttribute('data-m')});q.at=n;try{localStorage.setItem(QK,JSON.stringify(q));}catch(x){}if(window.jpSync)window.jpSync.changed();try{dispatchEvent(new Event('jp-words'));if(window.gaEvent)window.gaEvent(inw?'word_remove':'word_add',{via:'kanji_list',level:'${level}'})}catch(x){}}
+else{var q=jpRecord.read();var inw=jpWords.inList(q.words[ch]);
+if(inw)jpWords.unsave(q.words,ch);else jpWords.save(q.words,ch,{r:a.getAttribute('data-r'),m:a.getAttribute('data-m')});jpRecord.save(q);try{dispatchEvent(new Event('jp-words'));if(window.gaEvent)window.gaEvent(inw?'word_remove':'word_add',{via:'kanji_list',level:'${level}'})}catch(x){}}
 paint();if(HK){draw();}},true);
 document.getElementById('kj-hk').addEventListener('click',function(){HK=!HK;try{localStorage.setItem('jp_kj_hk',HK?'1':'0');}catch(x){}page=0;paint();draw();});
 window.addEventListener('storage',function(e){if(e.key===GK||e.key===QK){paint();draw();}});

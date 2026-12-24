@@ -14,7 +14,7 @@
   // the page's own language picks; the audio pages say data-en / data-src.
   var EN = cfg.hasAttribute('data-en') ? cfg.getAttribute('data-en') === '1' : (document.documentElement.lang || '').indexOf('zh') !== 0;
   var SRC = cfg.getAttribute('data-src') || cfg.getAttribute(EN ? 'data-src-en' : 'data-src-zh');
-  var LV = cfg.getAttribute('data-lv'), VIA = cfg.getAttribute('data-via') || 'audio_page', K = 'jp_quiz_v1';
+  var LV = cfg.getAttribute('data-lv'), VIA = cfg.getAttribute('data-via') || 'audio_page', K = jpRecord.KEY;
   function t(z, e) { return EN ? e : z; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var HOVER = !!window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -28,11 +28,8 @@
     '.q-wtip-add.on{background:transparent;color:var(--ui,#334)}.q-wtip-go{color:var(--ui,#334);font-size:.88rem}.q-wtip-x{position:absolute;right:.6rem;top:.4rem;border:0;background:none;color:inherit;font-size:1.3rem;cursor:pointer}';
   document.head.appendChild(css);
 
-  function ld() {
-    try { var s = JSON.parse(localStorage.getItem(K)); if (s && s.v === 1) { s.words = s.words || {}; return s; } } catch (e) {}
-    return { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, fav: {}, words: {} };
-  }
-  function sv(s) { s.at = Date.now(); try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} if (window.jpSync) window.jpSync.changed(); }
+  function ld() { return jpRecord.read(); }
+  function sv(s) { return jpRecord.save(s); }
   var WD = null, wdP = null;
   function load() {
     if (!wdP) wdP = fetch(SRC).then(function (r) { return r.json(); }).then(function (d) { WD = d; return d; }).catch(function () { wdP = null; WD = {}; return {}; });

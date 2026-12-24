@@ -15,7 +15,7 @@
 (function () {
   var app = document.getElementById('mg-app');
   if (!app) return;
-  var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, K = 'jp_quiz_v1', CK = 'jp_grammar_checks';
+  var EN = (document.documentElement.lang || '').indexOf('zh') !== 0, K = jpRecord.KEY, CK = 'jp_grammar_checks';
   var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], STEPS = [60e3, 10 * 60e3], MIN_EASE = 1.3, DAY = 864e5;
   var TD = window.jpToday;
   function t(z, e) { return EN ? e : z; }
@@ -23,8 +23,8 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ev(n, p) { if (window.gaEvent) { p = p || {}; p.via = 'my_grammar'; window.gaEvent(n, p); } }
   function lsJ(k, d) { try { return JSON.parse(localStorage.getItem(k)) || d; } catch (e) { return d; } }
-  function ld() { var s = lsJ(K, null); if (!s || s.v !== 1) s = { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, fav: {}, words: {} }; s.cards = s.cards || {}; s.answers = s.answers || {}; return s; }
-  function sv(s) { s.at = Date.now(); try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} if (window.jpSync) window.jpSync.changed(); }
+  function ld() { return jpRecord.read(); }
+  function sv(s) { return jpRecord.save(s); }
   function setCheck(k, v) { var c = lsJ(CK, {}); c[k] = v; try { localStorage.setItem(CK, JSON.stringify(c)); } catch (e) {} if (window.jpSync) window.jpSync.changed(); }
 
   var cfg = { cards: app.getAttribute('data-cards'), qrefs: app.getAttribute('data-qrefs'), index: app.getAttribute('data-index') };

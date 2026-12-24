@@ -38,13 +38,11 @@
  *
  * sets()    the unfinished practice sets, one for each place a set is begun at (see below). */
 window.jpToday = (function () {
-  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], NONE = '-', K = 'jp_quiz_v1', PK = 'jp_today', SK = 'jp_sets', CK = 'jp_grammar_checks', CAP = { w: 30, g: 15, q: 20 }, KINDS = ['w', 'g', 'c', 'q'];
+  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], NONE = '-', K = jpRecord.KEY, PK = 'jp_today', SK = 'jp_sets', CK = 'jp_grammar_checks', CAP = { w: 30, g: 15, q: 20 }, KINDS = ['w', 'g', 'c', 'q'];
   var BANK = null, INDEX = null, KNOWN = {}, REV = {}, CARDS = null, CLV = {}, bad = {};   // BANK[level] = its question ids, KNOWN[id] = the level; REV[id] = a question's revision when it isn't 1; CARDS = the grammar cards' index
   function lsJ(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } }
   function state() {
-    var s = lsJ(K); if (s.v !== 1) s = { v: 1, reported: [], session: null, prefs: {}, mock: {}, fav: {} };
-    ['answers', 'review', 'days', 'cards', 'cardDays', 'words'].forEach(function (k) { s[k] = s[k] || {}; });
-    return fixReview(tag(s));
+    return fixReview(tag(jpRecord.read()));
   }
   // quiz.js put a guess or a right review answer 1,000 / 3,000 / 7,000 days out from 2026-11-17 to 12-19
   // (its fixReview(): keep in step). No right schedule is more than 7 days ahead; anything further goes
@@ -83,10 +81,8 @@ window.jpToday = (function () {
   }
   function setGoal(g) {   // false = the browser didn't take it
     var S = state(), p = S.prefs;
-    p.wn = g.w; p.newCards = g.g; p.wp = g.wp ? 1 : 0; p.gp = g.gp ? 1 : 0; if (g.ld) p.ld = g.ld; S.at = Date.now();
-    try { localStorage.setItem(K, JSON.stringify(S)); } catch (e) { return false; }
-    if (window.jpSync) window.jpSync.changed();
-    return true;
+    p.wn = g.w; p.newCards = g.g; p.wp = g.wp ? 1 : 0; p.gp = g.gp ? 1 : 0; if (g.ld) p.ld = g.ld;
+    return jpRecord.save(S);
   }
   // The new ones of a level still to be met: exactly those its study page would bring. ids = { word: … } of the level's list
   // (quiz/n2-wl.zh.json). A word saved, begun or marked as known anywhere is not new; a grammar point added to 语法本 and not
@@ -189,7 +185,7 @@ window.jpToday = (function () {
     planJs = planJs || new Promise(function (r, no) { var s = document.createElement('script'); s.src = PLAN_JS; s.onload = r; s.onerror = no; document.head.appendChild(s); });
     return planJs.then(function () { window.jpPlan.open(o); }, function () { planJs = null; });
   }
-  function put(s) { try { localStorage.setItem(K, JSON.stringify(s)); } catch (e) {} }
+  function put(s) { return jpRecord.write(s); }
   function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }   // the reader's own day, as in S.days
 
   // ─── What is due ───

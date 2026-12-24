@@ -1,12 +1,8 @@
 
   // ─── Storage ───
-  function fresh() { return { v: 1, answers: {}, review: {}, reported: [], session: null, days: {}, prefs: {}, mock: {}, cards: {}, cardDays: {}, fav: {}, words: {} }; }
+  function fresh() { return jpRecord.empty(); }
   function load() {
-    try {
-      var s = JSON.parse(localStorage.getItem(KEY));
-      if (s && s.v === 1) { var f = fresh(); for (var k in f) if (!(k in s)) s[k] = f[k]; return T.tag(s); }
-    } catch (e) {}
-    return T.tag(fresh());
+    return T.tag(jpRecord.read());
   }
   // What is due, the list of misses and the unfinished sets are counted and kept in one place for the whole site
   // (site/today.js, in front of this file). The unfinished sets are not in the record any more: jp_sets.
@@ -26,20 +22,20 @@
   var WQ_SET = 'jp_wq_set', LAST = null, RAW = '';
   function store() {
     var o = {};
-    if (WRONG) try { var fr = JSON.parse(localStorage.getItem(KEY)).fbRids; if (fr && !S.fbRids) S.fbRids = fr; } catch (e) {}   // written by feedback.js on the copy get() hands out
+    if (WRONG) { var fr = (jpRecord.raw() || {}).fbRids; if (fr && !S.fbRids) S.fbRids = fr; }   // written by feedback.js on the copy get() hands out
     for (var k in S) o[k] = S[k];
     o.session = null;
     if (WRONG) try { if (S.session) sessionStorage.setItem(WQ_SET, JSON.stringify(S.session)); else sessionStorage.removeItem(WQ_SET); } catch (e) {}
     else if (S.session && S.session.src) T.keepSet(LAST = S.session);
     else if (LAST) { T.dropSet(LAST); LAST = null; }
     RAW = JSON.stringify(o);
-    try { localStorage.setItem(KEY, RAW); } catch (e) {}
+    jpRecord.write(o, RAW);
   }
   function use(s) { S.session = LAST = s || null; }   // take up a kept set
   RAW = rawNow();
   // Another page or tab, the account or a new day may have changed the record: take it as it is now. The set on
   // screen stays; the home and the lists that are counted from it are drawn again when they say something else.
-  function rawNow() { try { return localStorage.getItem(KEY) || ''; } catch (e) { return ''; } }
+  function rawNow() { return jpRecord.text(); }
   function reread(why) {
     if (MOCK || PAST || (!CARDS && !app._booted)) return;
     var raw = rawNow(), own = AT_HOME && !CARDS && !WRONG && kept(HERE), was = S.session;
