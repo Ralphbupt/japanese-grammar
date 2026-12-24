@@ -16,11 +16,12 @@ function run(site) {
   fs.mkdirSync(path.join(ROOT, "dist"), { recursive: true });
   fs.writeFileSync(path.join(ROOT, "dist", "word-tip.js"), WT_JS, "utf-8");
   // Word clips by word, for the speaker beside a word anywhere on the site (settings-modal.js):
+  // slips.json = the daily slips' lines, bank.json = the words of the questions that no level list has.
   // dist/quiz/wa/<first character's code % 32>.json = { "word|reading": clip id, "": clips' folder }.
   {
     const waDir = path.join(ROOT, "questions", "word-list", "audio"), shards = Array.from({ length: 32 }, () => ({ "": `${AUDIO_BASE}/words/` }));
     let waN = 0;
-    for (const f of fs.existsSync(waDir) ? fs.readdirSync(waDir).filter((f) => /^n[1-5]\.json$/.test(f)).sort().reverse() : []) {
+    for (const f of fs.existsSync(waDir) ? fs.readdirSync(waDir).filter((f) => /^(n[1-5]|slips|bank)\.json$/.test(f)).sort().reverse() : []) {
       for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(path.join(waDir, f), "utf-8")))) {
         const key = k.replace(/[〜～]/g, "");
         if (v[0] && key.length > 1 && !shards[key.codePointAt(0) % 32][key]) { shards[key.codePointAt(0) % 32][key] = v[0]; waN++; }

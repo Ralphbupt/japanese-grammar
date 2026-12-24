@@ -651,18 +651,24 @@
   // Pages open only to invited Google accounts (account Worker, "Private extras").
   // Asked once a day per sign-in; the answer is kept in jp_acct.x and dies with it.
   var EXTRAS = { cram: ['/cram/', 'N2 真题语法突击', 'N2 grammar cram'], past: ['/past/', 'JLPT 真题模考', 'JLPT past papers'], speak: [['/zh/speak/', '/speak/'], 'AI 口语陪练（内测）', 'AI speaking practice (beta)'] }, extrasBusy = false;
+  // Asked once a day; the sidebar shows 口语陪练 from it (build/frame/sidebar.js). → true while it isn't known.
+  function askExtras(a) {
+    if (a.x && Date.now() - a.x.t < 864e5) return false;
+    if (!extrasBusy) {
+      extrasBusy = true;
+      api('GET', '/extras').then(function (r) {
+        var b = acct();
+        if (b.token !== a.token) return;
+        b.x = { t: Date.now(), l: (r.data && r.data.extras) || [] }; setAcct(b);
+        if (box) render();
+        document.dispatchEvent(new CustomEvent('jp-extras'));
+      }).catch(function () {}).then(function () { extrasBusy = false; });
+    }
+    return true;
+  }
   function extrasHtml(a) {
     var x = a.x;
-    if (!x || !(Date.now() - x.t < 864e5)) {
-      if (!extrasBusy) {
-        extrasBusy = true;
-        api('GET', '/extras').then(function (r) {
-          var b = acct();
-          if (b.token === a.token) { b.x = { t: Date.now(), l: (r.data && r.data.extras) || [] }; setAcct(b); render(); }
-        }).catch(function () {}).then(function () { extrasBusy = false; });
-      }
-      return '';
-    }
+    if (askExtras(a)) return '';
     // An entry is a known key, or an object the server spells out itself ({ h: href, zh, en }) —
     // private pages whose names don't belong in this public file.
     var li = (x.l || []).filter(function (k) { return EXTRAS[k] || (k && typeof k === 'object' && /^\/[\w\/?=&-]*$/.test(k.h || '')); }).map(function (k) {
@@ -857,6 +863,7 @@
   // checked in the last 10 minutes, fetch the latest copy on load.
   function start() {
     if (!acct().token) return;
+    askExtras(acct());
     if (root.jpQuizState || (document.querySelector('input[type="checkbox"][data-lesson]') && Date.now() - (acct().at || 0) > 600000)) pull();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else setTimeout(start, 0);

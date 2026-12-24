@@ -227,8 +227,7 @@ ${(() => {
 </ul>
 <p>${L("估分按答对比例换算。真考是等化计分，实际分数会有出入。离开页面超过 1 分钟会自动暂停，成绩标为“非正式”。", "Scores are estimated from the share of questions right; the real test is equated, so your actual score will differ. Leaving the page for over a minute pauses the clock and marks the attempt informal.")}</p>
 <h2>${L("相关", "More")}</h2>
-<p>${L(`想按题型慢慢练：<a href="${SITE_PATH}${lv}-practice/">${level} 练习题</a>。背语法：<a href="${SITE_PATH}${lv}-cards/">${level} 语法卡片</a>。考试安排和备考计划：<a href="${SITE_PATH}jlpt-july-2027/">2027 年 7 月 JLPT 指南</a>。`, `Drill by item type: <a href="${SITE_PATH}${lv}-practice/">${level} practice questions</a>. Learn the grammar: <a href="${SITE_PATH}${lv}-cards/">${level} grammar flashcards</a>. Exam day and a study plan: <a href="${SITE_PATH}jlpt-july-2027/">July 2027 JLPT guide</a>.`)}</p>
-${lessonList}</section>`;
+<p>${L(`想按题型慢慢练：<a href="${SITE_PATH}${lv}-practice/">${level} 练习题</a>。背语法：<a href="${SITE_PATH}${lv}-cards/">${level} 语法卡片</a>。考试安排和备考计划：<a href="${SITE_PATH}jlpt-july-2027/">2027 年 7 月 JLPT 指南</a>。`, `Drill by item type: <a href="${SITE_PATH}${lv}-practice/">${level} practice questions</a>. Learn the grammar: <a href="${SITE_PATH}${lv}-cards/">${level} grammar flashcards</a>. Exam day and a study plan: <a href="${SITE_PATH}jlpt-july-2027/">July 2027 JLPT guide</a>.`)}</p></section>`;
     }
     // The deck's home has two parts, both drawn by quiz.js (cardsHome()): today's work and the progress. No list of the
     // points, no help, no links under them (aileen, 2026-12-23: Phase 4.3.1; the help's text: docs/cards-help.md).

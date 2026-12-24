@@ -88,6 +88,9 @@ function run(site) {
   tools.push(`<a class="sb-link" data-nav="tools" data-k="anki" data-p="anki" href="${SITE_PATH}anki/">${sbTx("Anki 卡组", "Anki decks")}</a>`);
   if (EXT_STORE_URL) tools.push(`<a class="sb-link" data-nav="tools" data-k="ext" data-p="extension welcome" href="${SITE_PATH}extension/">${sbTx("浏览器插件", "Browser extension")}</a>`);
   sidebarHtml.push(
+    // 口语陪练: a row beside 专项练习, only for accounts that may use it (the owner, 2026-12-25). It waits in a template;
+    // the sidebar script puts it in when the account's list (jp_acct.x, sync.js) names speaking, and takes 口语（开发中） away.
+    `<template id="sb-talk"><a class="sb-h sb-top" data-nav="speak" data-k="talk" data-p="speak" href="${SITE_PATH}speak/">${sbIco("talk")}${sbTx("口语陪练", "Speaking practice")}</a></template>`,
     ...GUIDE_GROUPS.filter((g) => g.id === "exam").map((g) => `<a class="sb-h sb-top" data-nav="guide" data-k="g-${g.id}" data-p="${g.pages.map((p) => p[0]).join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbIco("exam")}${sbTx(g.zh, g.en)}</a>`),
     // 讨论区: a row of its own after the study rows (aileen, 2026-12-19: out of the header, into the
     // sidebar's secondary part). Inside the folded 学习工具 it would be the board's only way in and unseen.
@@ -134,6 +137,17 @@ function run(site) {
     sidebar.classList.toggle('collapsed', startCollapsed);
     document.body.classList.toggle('sidebar-collapsed', startCollapsed);
   } catch (e) {}
+
+  // 口语陪练, for invited accounts: from the first paint when the list is known, else when it arrives.
+  function talkRow() {
+    var x = null, tp = document.getElementById('sb-talk'), old = sidebar.querySelector('[data-k="speak"]');
+    try { var a = JSON.parse(localStorage.getItem('jp_acct')) || {}; x = a.token && a.x && a.x.l; } catch (e) {}
+    if (!tp || !x || x.indexOf('speak') < 0) return;
+    tp.parentNode.replaceChild(tp.content.cloneNode(true), tp);
+    if (old) old.remove();
+  }
+  talkRow();
+  document.addEventListener('jp-extras', talkRow);
 
   var wraps = sidebar.querySelectorAll('.nav-group-wrap');
   var path = location.pathname.replace(/\\/$/, '');

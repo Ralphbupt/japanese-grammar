@@ -365,7 +365,7 @@
       seen.push(x[0]);
       try { localStorage.setItem('jp_slip', JSON.stringify({ d: T.day(), id: x[0], seen: seen })); } catch (e) {}
       slNew = true; render(); slNew = false;
-      var at = document.querySelector('.hd-slip .wa-btn'); if (at) at.focus({ preventScroll: true });
+      var at = document.querySelector('.hd-slip-ja'); if (at) { at.tabIndex = -1; at.focus({ preventScroll: true }); }
       if (window.gaEvent) window.gaEvent('slip_draw', { id: x[0], k: x[1], n: seen.length });
     });
   }
