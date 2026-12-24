@@ -19,7 +19,7 @@
   function marks() { var d = done(); [].forEach.call(UL.children, function (li) { var on = !!d[li.getAttribute('data-id')]; li.classList.toggle('ar-done', on); var m = li.querySelector('.ar-m'); if (m) m.setAttribute('data-x', LISTEN ? t('听过', 'done') : t('读过', 'read')); }); }
   function draw() {
     var d = done(), a = all.filter(function (x) { return !filter || !d[x[0]]; });
-    UL.innerHTML = a.slice(0, shown).map(function (x) { return x[1]; }).join('') || '<li class="ar-none">' + t('这里的都读过了。', 'You have read all of these.') + '</li>';
+    UL.innerHTML = a.slice(0, shown).map(function (x) { return x[1]; }).join('') || '<li class="ar-none">' + (LISTEN ? t('这里的都听过了。', 'You have heard all of these.') : t('这里的都读过了。', 'You have read all of these.')) + '</li>';
     if (more) more.hidden = a.length <= shown; marks();
   }
   var lost = function () { var p = L.querySelector('.ar-err') || L.appendChild(document.createElement('p')); p.className = 'ar-err ar-none'; p.textContent = t('没加载出来，请检查网络后再试。', 'Could not load. Check the connection and try again.'); };

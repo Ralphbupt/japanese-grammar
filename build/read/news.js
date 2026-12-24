@@ -97,7 +97,7 @@ async function run(site) {
         h1: T(`${level} 读新闻`, `${level} news reading`), crumb: T(`${level} 读新闻`, `${level} news`),
         lead: jaOnly ? T("真实新闻加日语解说，最后用日语答三道题。", "Real news with a talk about it in Japanese, then three questions to answer.") : T("用简单日语写的真实新闻，两三分钟读完一篇。", "Real news in easy Japanese, two or three minutes each."),
       };
-      const chips = [["", T("全部", "All")], ["new", T("没读过", "Unread")]];
+      const chips = [["", T("全部", "All")], ["new", listen ? T("没听过", "Not heard yet") : T("没读过", "Unread")]];
       const body = `<div id="ar" data-mode="${mode}" data-lv="${level}" data-rate="${NEWS_RATE[lv]}" data-en="${en ? 1 : 0}" data-src="${SITE_PATH}articles/" data-list="${SITE_PATH}articles/${id}.${code}.json?v=${hash}" data-mp3="https://audio.jpnotes.dev/podcast/" data-pod="https://podcast.jpnotes.dev/${en ? "" : "zh/"}" data-n="${n}">
 <div id="ar-list"><div class="ar-f" role="group" aria-label="${T("筛选", "Filter")}">${chips.map((c, i) => `<button type="button" data-f="${c[0]}" aria-pressed="${i === 0}">${c[1]}</button>`).join("")}</div>
 <ol class="ar-l">${list.slice(0, FIRST).map(rowOf).join("\n")}</ol>${n > FIRST ? `<button type="button" class="ar-more">${T("再显示 20 篇", "Show 20 more")}</button>` : ""}</div>
