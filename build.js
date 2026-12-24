@@ -1649,23 +1649,31 @@ function gitLastMod(filePath) {
 // bare date so indexnow.mjs can tell a second edit on the same day apart from
 // no edit at all when it diffs the new sitemap against the deployed one.
 // Commits whose subject starts with [typo] don't count: a corrected character is no new version of a page.
-const gitTimes = {};   // one git call a file
-function gitLastModTime(filePath) {
-  if (filePath in gitTimes) return gitTimes[filePath];
-  try {
-    return gitTimes[filePath] = execSync(`git log -1 --format=%aI --invert-grep --grep="^\\[typo\\]" -- "${filePath}"`, { encoding: "utf-8" }).trim() || null;
-  } catch { return null; }
-}
+function gitLastModTime(filePath) { return gitTimes(filePath).last; }
 
 // First commit date for a file (when it was added). Used as datePublished
 // for Schema.org Article — Google differentiates published vs modified.
-function gitFirstMod(filePath) {
-  try {
-    const log = execSync(`git log --format=%aI -- "${filePath}"`, { encoding: "utf-8" }).trim();
-    if (!log) return null;
-    const dates = log.split("\n");
-    return dates[dates.length - 1].slice(0, 10);
-  } catch { return null; }
+function gitFirstMod(filePath) { const t = gitTimes(filePath).first; return t ? t.slice(0, 10) : null; }
+
+// path (file or folder) → { last, first }, read from the whole history in one call: a call a page took 6 s of a build.
+let gitPaths = null;
+function gitTimes(filePath) {
+  if (!gitPaths) {
+    gitPaths = new Map();
+    try {
+      const log = execSync("git -c core.quotepath=off log --no-renames --format=%x01%aI%x02%s --name-only -- grammar questions pages site build.js", { encoding: "utf-8", cwd: __dirname, maxBuffer: 1 << 28 });
+      for (const c of log.split("\x01").slice(1)) {   // newest first
+        const [head, ...files] = c.split("\n"), [at, subject] = head.split("\x02"), typo = subject.startsWith("[typo]"), seen = new Set();
+        for (const f of files) for (let p = f; p && p !== "." && !seen.has(p); p = path.posix.dirname(p)) {
+          seen.add(p);
+          const x = gitPaths.get(p) || { last: null, first: null };
+          if (!typo && !x.last) x.last = at;
+          x.first = at; gitPaths.set(p, x);
+        }
+      }
+    } catch (e) { console.warn("  no git dates: " + e.message.split("\n")[0]); }
+  }
+  return gitPaths.get(path.relative(__dirname, path.resolve(__dirname, filePath)).split(path.sep).join("/")) || { last: null, first: null };
 }
 
 // Estimate reading time in minutes from HTML content. Counts CJK characters
@@ -3911,11 +3919,11 @@ async function main() {
     const relatedLinks = new Set();
     const seenTerms = new Set();
     const candidates = [];
+    const plainText = html.replace(/<h2[\s\S]*?<\/h2>/g, "").replace(/<(rt|rp)>[^<]*<\/\1>/g, "").replace(/<\/(td|th|li|p)>/g, " ").replace(/<[^>]+>/g, "");
     for (const [term, locations] of grammarIndex) {
       if (seenTerms.has(term)) continue;
       const otherLocs = locations.filter(l => l.id !== lessonPages[li].id);
       if (otherLocs.length === 0) continue;
-      const plainText = html.replace(/<h2[\s\S]*?<\/h2>/g, "").replace(/<(rt|rp)>[^<]*<\/\1>/g, "").replace(/<\/(td|th|li|p)>/g, " ").replace(/<[^>]+>/g, "");
       const loc = otherLocs[0];
       // A lesson that teaches a same-looking pattern itself (N3 〜といい) doesn't link to the N1 one.
       if (loc.strict && locations.some(l => l.id === lessonPages[li].id && !l.strict)) continue;
