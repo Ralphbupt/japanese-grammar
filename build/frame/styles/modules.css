@@ -9,6 +9,7 @@
 /* 语法学习: one header, one column on its four pages (moduleHead()). */
 body #content.gram { --col: calc(1000px * var(--big)); padding-left: max(1.5rem, var(--sal)); padding-right: max(1.5rem, var(--sar)); padding-top: 2rem; box-sizing: border-box; width: auto; /* 100% ran past the edge beside the open sidebar */ }
 @media (min-width: 1500px) { body #content.gram { --col: calc(1120px * var(--big)); } }
+@media (min-width: 1880px) { body #content.gram { --col: min(1600px * var(--big), 100vw - var(--sidebar-w) - 2rem); } } /* as wide as the home page there */
 html:has(#content.gram) { scrollbar-gutter: stable; }
 #content.gram > .breadcrumb { margin: 0 0 .9rem; font-size: .85rem; line-height: 1.6; }
 .gh { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem 1rem; margin: 0 0 .5rem; }

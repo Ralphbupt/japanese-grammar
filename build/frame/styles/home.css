@@ -424,7 +424,7 @@ table.practice-index tbody tr:hover td, table.practice-index tbody tr:hover th {
 .home-howto a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 /* Wide windows, the returning reader's home: one column still, wider, so less of the window stays empty. */
 @media (min-width: 1880px) {
-  html.has-dash #content.home { --home-w: min(1400px * var(--big), 100vw - var(--sidebar-w) - 2rem); max-width: var(--home-w); }
-  html.has-dash body.sidebar-collapsed #content.home { --home-w: calc(1400px * var(--big)); }
+  html.has-dash #content.home { --home-w: min(1600px * var(--big), 100vw - var(--sidebar-w) - 2rem); max-width: var(--home-w); }
+  html.has-dash body.sidebar-collapsed #content.home { --home-w: calc(1600px * var(--big)); }
   html.has-dash body:not(.sidebar-collapsed) #content.home { margin-left: calc(var(--sidebar-w) + max(0px, (100vw - var(--sidebar-w) - var(--home-w)) / 2)); }
 }
