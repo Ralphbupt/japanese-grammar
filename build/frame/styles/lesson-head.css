@@ -5,7 +5,14 @@
 .ext-hint a { color: var(--link); font-weight: 600; }
 .ext-hint-x { margin-left: auto; width: 1.9rem; height: 1.9rem; border: 0; border-radius: 50%; background: none; color: var(--text-muted); font-size: 1.15rem; line-height: 1; cursor: pointer; }
 .ext-hint-x:hover { background: var(--surface-2); color: var(--text); }
-@media print { .ext-hint { display: none !important; } }
+/* The owner's notice (settings-modal.js); never over a question or a mock test. */
+.jp-notice { display: flex; align-items: center; gap: .3rem .9rem; margin: .8rem 0; padding: .35rem .35rem .35rem .9rem; border: 1px solid var(--border); border-radius: 10px; background: var(--ui-soft); color: var(--text); font-size: .9rem; line-height: 1.55; }
+.jp-notice p { flex: 1; min-width: 0; margin: 0; padding: .5rem 0; overflow-wrap: anywhere; }
+.jp-notice a { color: var(--link); font-weight: 600; margin-left: .4rem; padding: .6rem 0; white-space: nowrap; }
+.jp-notice button { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: var(--text-muted); font-size: 1.2rem; line-height: 1; cursor: pointer; }
+.jp-notice button:hover { color: var(--text); }
+body.quiz-busy .jp-notice, body:has(.q-mockbar) .jp-notice { display: none; }
+@media print { .jp-notice, .ext-hint { display: none !important; } }
 .lesson-kicker { margin: 0 0 .3rem; font-size: .78rem; font-weight: 600; letter-spacing: .06em; color: var(--text-muted); }
 .h1-topic { display: block; }
 .h1-pats { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .7rem; font-size: .9rem; font-weight: 500; line-height: 1.4; }
