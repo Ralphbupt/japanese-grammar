@@ -44,6 +44,7 @@
  * build.js calls buildQuiz() with kuroshiro's furigana helper; on its own
  * (`node build-quiz.js`) this only validates the files.
  */
+const { audioId } = require("./lib/audio-id");
 const fs = require("fs");
 const path = require("path");
 const WORDS = require("./build-words.js");
@@ -814,7 +815,7 @@ function passageAudio(p, answers) {
     .replace(/(?<=[^\x00-\x7f])[ \u3000]+(?=[^\x00-\x7f])/g, "")
     .replace(/\n{2,}/g, "\n").trim();
   if (!text) return null;
-  const id = "p" + require("crypto").createHash("sha1").update(text).digest("hex").slice(0, 12);
+  const id = audioId("p", text);
   if (!AUDIO_REQUESTS.some((r) => r.id === id)) AUDIO_REQUESTS.push({ id, text });
   return fs.existsSync(path.join(ROOT, "audio", `${id}.mp3`)) ? id : null;
 }
@@ -835,7 +836,7 @@ function sentenceAudio(q) {
     .replace(/(?<=[^\x00-\x7f])[ \u3000]+(?=[^\x00-\x7f])/g, "")
     .replace(/\n+/g, "\n").trim();
   if (!text || /（\s*）|＿/.test(text)) return null;
-  const id = "q" + require("crypto").createHash("sha1").update(text).digest("hex").slice(0, 12);
+  const id = audioId("q", text);
   if (!AUDIO_REQUESTS.some((r) => r.id === id)) AUDIO_REQUESTS.push({ id, text });
   return fs.existsSync(path.join(ROOT, "audio", `${id}.mp3`)) ? id : null;
 }
@@ -852,7 +853,7 @@ function optionAudio(q) {
     const text = String((q.okj && q.okj[i]) || o).replace(/<[^>]+>|<<|>>/g, "")
       .replace(/(?<=[^\x00-\x7f])[ 　]+(?=[^\x00-\x7f])/g, "").trim();
     if (text.length < 2 || /（\s*）|＿/.test(text)) return null;
-    const id = "o" + require("crypto").createHash("sha1").update(text).digest("hex").slice(0, 12);
+    const id = audioId("o", text);
     if (!AUDIO_REQUESTS.some((r) => r.id === id)) AUDIO_REQUESTS.push({ id, text });
     return fs.existsSync(path.join(ROOT, "audio", `${id}.mp3`)) ? id : null;
   });

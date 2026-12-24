@@ -1,6 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const { ROOT } = require("../config");
+const { audioId } = require("../../lib/audio-id");
 const { hasSC } = require("./furigana");
 
 // ─── Audio eligibility ───
@@ -9,7 +10,7 @@ const { hasSC } = require("./furigana");
 // or reordering examples never points a 🔊 at the wrong mp3, and a sentence
 // shared by the zh and en blocks has one file.
 function audioIdFor(text) {
-  return "s" + require("crypto").createHash("sha1").update(text).digest("hex").slice(0, 12);
+  return audioId("s", text);
 }
 const AUDIO_FILES = new Set(
   (fs.existsSync(path.join(ROOT, "audio")) ? fs.readdirSync(path.join(ROOT, "audio")) : [])
