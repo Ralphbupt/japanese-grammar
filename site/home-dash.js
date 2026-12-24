@@ -350,7 +350,7 @@
     var id = slipToday(), x = id && SL && SL.filter(function (s) { return s[0] === id; })[0];
     if (id && !SL) slipLoad().then(function () { if (SL) render(); });
     var h = '<section class="hd-card hd-slip' + (x ? ' on' + (slNew ? ' new' : '') : '') + '"><div class="hd-slip-h"><h2>' + b('每日一签', 'Today’s slip') + '</h2>' + (x ? '<small>' + b(KIND[x[1]][0], KIND[x[1]][1]) + '</small>' : '') + '</div>';
-    if (!x) return h + '<div class="hd-slip-0"><p class="hd-sub">' + b('每天抽一张小纸条：一句谚语、一个惯用表达，或者一句鼓励的话。', 'One paper slip a day: a proverb, a set phrase, or a line of encouragement.') + '</p>' +
+    if (!x) return h + '<div class="hd-slip-0"><p class="hd-sub">' + b('今天会抽到哪一句日语？', 'Which line of Japanese will you get today?') + '</p>' +
       '<button type="button" class="hd-btn" data-slip="1">' + b('抽一张', 'Draw one') + '</button></div></section>';
     return h + '<div class="hd-slip-b"><p class="hd-slip-ja" lang="ja"><span>' + esc(x[2]) + '</span><button type="button" class="wa-btn" data-wa="' + esc(x[2]) + '" data-war="' + esc(x[3]) + '" data-wav="slip" aria-label="听读音 / Hear it">' + SPK + '</button></p>' +
       '<p class="hd-slip-r" lang="ja">' + esc(x[3]) + '</p><p class="hd-slip-m">' + b(esc(x[4]), esc(x[5])) + '</p>' + (x[6] ? '<p class="hd-slip-n">' + b(esc(x[6]), esc(x[7])) + '</p>' : '') + '</div>' +
