@@ -4585,7 +4585,7 @@ ${SETTINGS_SCRIPT}`;
       <p class="hero-tr"><span class="lang-zh">明明吃了药，还是疼。</span><span class="lang-en">I took the medicine, and it still hurts.</span></p>
       <figcaption><b lang="ja">〜のに</b><span class="lang-zh">明明……却……：结果和预想的相反，带着意外或不满。</span><span class="lang-en">even though …: the result goes against what you expected, with surprise or complaint.</span> <a href="lesson15/"><span class="lang-zh">第 15 课</span><span class="lang-en">Lesson 15</span></a></figcaption>
     </figure>${HOME_TRY_SLOT}
-  </header>${homeLvHtml}${homePracticeHtml}
+  </header>${homeLvHtml}${homeLvHtml ? '<div id="home-dash2" hidden></div><script>window.jpDashLow && jpDashLow()</script>' : ""}${homePracticeHtml}
   <section class="home-levels">
     <h2><span class="lang-zh">按级别学习</span><span class="lang-en">Browse by JLPT level</span></h2>
     <div class="level-grid">
@@ -10265,7 +10265,7 @@ body.sidebar-collapsed #content.home {
 }
 /* The returning reader's home (site/home-dash.js) */
 .home-lv, .home-lv .hl { display: none; }
-html.has-dash[data-hlv] .home-lv { display: block; margin: 0 0 2.4rem; }
+html.has-dash[data-hlv] .home-lv { display: block; margin: 0 0 2rem; }
 html.has-dash[data-hlv] :is(.home-practice, .home-levels, .home-howto) { display: none; }
 html[data-hlv="N5"] .hl[data-lv="N5"], html[data-hlv="N4"] .hl[data-lv="N4"], html[data-hlv="N3"] .hl[data-lv="N3"], html[data-hlv="N2"] .hl[data-lv="N2"], html[data-hlv="N1"] .hl[data-lv="N1"] { display: grid; }
 .home-lv h2 { font-size: 1.05rem; margin: 0 0 .5rem; padding: 0; border: 0; color: var(--text-strong); }
@@ -10273,6 +10273,7 @@ html[data-hlv="N5"] .hl[data-lv="N5"], html[data-hlv="N4"] .hl[data-lv="N4"], ht
 .hl, .hl-t { grid-template-columns: 6.2rem minmax(0, 1fr); gap: 0; align-items: stretch; }
 .hl-t { display: grid; border-top: 1px solid var(--border); }
 html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: 9.2rem minmax(0, 1fr); }
+.hd-cont { padding-top: .2rem; }
 .home-lv h3 { margin: 0; padding: .55rem 0; border: 0; font-size: .92rem; font-weight: 600; line-height: 1.6; color: var(--text-muted); }
 .hl-grid { display: flex; flex-wrap: wrap; gap: 0 1.6rem; padding: .3rem 0; }
 .hl h3 ~ h3, .hl h3 ~ h3 + .hl-grid { border-top: 1px solid var(--border); }
@@ -10282,6 +10283,10 @@ html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: 9.2rem minmax(0, 1fr); 
 .hl-c small { font-size: .8rem; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 @media (max-width: 600px) { .hl, .hl-t, html[lang="en"] :is(.hl, .hl-t) { grid-template-columns: minmax(0, 1fr); } .home-lv h3 { padding: .7rem 0 0; font-size: .84rem; } .hl-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .5rem; padding: 0 0 .5rem; } .hl h3 ~ h3 + .hl-grid { border-top: 0; } .hl-c { min-height: 44px; align-items: center; line-height: 1.4; } }
 html.has-dash .home-hero { display: none; }
+@media (max-width: 340px) { #home-dash h1 { margin-bottom: .5rem !important; } #home-dash .hd-grid { gap: 1rem; } #home-dash .hd-card { padding: .85rem .9rem; } }
+@media (max-width: 380px) { .hd-j2 { display: none; } html[lang="en"] #home-dash .hd-when { gap: 0 .6rem; } html[lang="en"] #home-dash h1 { font-size: 1.15rem; } #home-dash .hd-goal h2 { white-space: nowrap; } #home-dash .hd-cd b { margin: 0 .15rem; font-size: 1.9rem; } #home-dash .hd-cd { font-size: .8rem; } #home-dash .hd-goal-t { gap: 0 .6rem; } #home-dash .hd-ex strong { font-size: 1.35rem; } #home-dash .hd-ex { gap: 0 .45rem; font-size: .92rem; } #home-dash .hd-ex span { white-space: nowrap; } #home-dash .hd-when { gap: 0 .8rem; font-size: .8rem; } #home-dash .hd-cast { font-size: .82rem; } #home-dash .hd-today h2 { white-space: nowrap; } #home-dash .hd-today [data-plan] { font-size: .84rem; } #home-dash h1 { font-size: 1.25rem; } }
+/* fingers, at any width (a phone on its side, a tablet): 44px */
+@media (pointer: coarse) { :is(.hl-c, .hd-more, .hd-navc, button.hd-share, .hd-btn, .hd-again, .hd-pick button, .hd-when a, .hd-when button, .hd-adj, .hd-first a, .hd-first button) { min-height: 44px !important; } .hd-first a { display: inline-flex; align-items: center; } }
 #home-dash h1:focus { outline: 0; }
 .hd-first { margin: 0 0 .7rem; font-size: .95rem; color: var(--text-muted); }
 .hd-first button { padding: .2rem 0; border: 0; background: none; color: var(--ui); font: inherit; cursor: pointer; }
@@ -10292,6 +10297,9 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-grid { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 1.6rem; }
 .hd-card { padding: 1.1rem 1.25rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); }
 .hd-card h2, .hd-today > h2 { font-size: 1.05rem; margin: 0 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }
+/* 学习进度, 每日一签: under a rule, no frame — the cards are the exam and the day's tasks only (B8) */
+#home-dash2 .hd-card { padding: 1.4rem 0 0; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: none; }
+#home-dash2 .hd-grid { gap: 1.8rem; margin-bottom: 2.4rem; }
 /* 每日一签: closed, a line and the button; drawn, the slip — a paper strip with the phrase in Mincho */
 .hd-slip-h { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .7rem; }
 .hd-slip-h h2 { margin: 0; }
@@ -10417,10 +10425,10 @@ html[lang="en"] .hd-task { grid-template-columns: 13.2rem minmax(0, 1fr) auto; }
 .hd-prog-h h2 { margin: 0; }
 .hd-more { display: inline-flex; align-items: center; gap: .3rem; font-size: .9rem; font-weight: 600; color: var(--ui); text-decoration: none; white-space: nowrap; }
 .hd-more:hover { text-decoration: underline; }
-.hd-prog-b { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); gap: 1rem 2rem; align-items: center; }
-.hd-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.4rem, 1fr)); gap: .8rem 1.2rem; margin: 0; }
+.hd-prog-b { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 14rem); gap: 1rem 2rem; align-items: end; }
+.hd-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.4rem, auto)); justify-content: start; gap: .8rem 2.2rem; margin: 0; }
 .hd-stats dt { font-size: .82rem; color: var(--text-muted); }
-.hd-stats dd { margin: .1rem 0 0; font-size: 1rem; font-weight: 600; line-height: 1.6; color: var(--text-strong); }
+.hd-stats dd { white-space: nowrap; margin: .1rem 0 0; font-size: 1rem; font-weight: 600; line-height: 1.6; color: var(--text-strong); }
 .hd-stats dd b { font-size: 1.5rem; font-variant-numeric: tabular-nums; }
 .hd-stats small { display: block; font-size: .8rem; color: var(--text-muted); }
 .hd-ck { color: var(--text-muted); font-weight: 400; }

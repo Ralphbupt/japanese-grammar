@@ -1,5 +1,6 @@
 /* Home page, for a reader who has studied here, in place of the introduction — three parts from top to
- * bottom (aileen's layout, 2026-12-18; before it: 继续学习 on the left, 今日复习 and 学习进度 on the right):
+ * bottom (aileen's layout, 2026-12-18; since her home page request of 2026-12-25: 目标考试, 今日学习, 继续学习, then the level's
+ * modules #home-lv, then 学习进度 and 每日一签 in #home-dash2; two cards at the top, the rest without a frame):
  * 目标考试 (exam, countdown, how much of the level's question bank was tried), 今日学习 (the day's tasks as one
  * list in one card: 背单词, 背语法, 今日练习, 错题复习; then small entries: the level's lessons, its news to listen to,
  * what else was left unfinished) and 学习进度 (the last seven days, one wide card). Inline, right before the
@@ -29,7 +30,7 @@
 (function () {
   var el = document.getElementById('home-dash'), T = window.jpToday;
   if (!el || !T) return;
-  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], sent = false, picking = false, busy = false;
+  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], sent = false, picking = false, busy = false, low = '', el2 = null;
   function b(z, e) { return '<span class="lang-zh">' + z + '</span><span class="lang-en">' + e + '</span>'; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ls(k) { try { return JSON.parse(localStorage.getItem(k)) || null; } catch (e) { return null; } }
@@ -65,7 +66,7 @@
     }
     var A = aimAt(S, g.lv), n = A.days, d = A.at, m = d.getMonth() + 1, day = A.sure ? '' : '预计 ';
     return h + '<div class="hd-goal-t"><div><h2>' + b('目标考试', 'Your exam') + '</h2><p class="hd-ex"><strong><span class="hd-j">JLPT </span>' + g.lv + '</strong> <span>' + exName(g.ex) + '</span></p></div>' + '<p class="hd-cd">' + (n ? b('还有 <b>' + n + '</b> 天', '<b>' + n + '</b> day' + (n === 1 ? '' : 's') + ' to go') : b('就是今天，加油！', 'It is today. Good luck!')) + '</p><p class="hd-when"><span>' +
-      b(day + m + ' 月 ' + d.getDate() + ' 日（周日）', (A.sure ? '' : 'Expected ') + '<span class="hd-j">Sunday, </span>' + (m === 7 ? 'July ' : 'December ') + d.getDate()) + '</span>' +
+      b(day + m + ' 月 ' + d.getDate() + ' 日<span class="hd-j2">（周日）</span>', (A.sure ? '' : 'Expected ') + '<span class="hd-j">Sunday, </span>' + (m === 7 ? 'July ' : 'December ') + d.getDate()) + '</span>' +
       (g.ex === '2027-07' ? a('jlpt-july-2027/', 'exam', '', b('考试安排', 'Dates<span class="hd-j"> and times</span>')) : '') + '<button type="button" data-gedit="1">' + b('修改', 'Change') + '</button></p></div>' + prepHtml(S, g.lv) + (n ? castHtml(A) : '') + '</section>';
   }
   // ─── How far the exam's level is (aileen, B3, 2026-12-25) ───
@@ -346,7 +347,7 @@
       seen.push(x[0]);
       try { localStorage.setItem('jp_slip', JSON.stringify({ d: T.day(), id: x[0], seen: seen })); } catch (e) {}
       slNew = true; render(); slNew = false;
-      var at = el.querySelector('.hd-slip .wa-btn'); if (at) at.focus({ preventScroll: true });
+      var at = document.querySelector('.hd-slip .wa-btn'); if (at) at.focus({ preventScroll: true });
       if (window.gaEvent) window.gaEvent('slip_draw', { id: x[0], k: x[1], n: seen.length });
     });
   }
@@ -362,23 +363,29 @@
     var S = T.state(), L = ls('jp_last_lesson'), done = T.studied(S), start = !done && LV.indexOf(localStorage.getItem('jp_start')) >= 0, has = done || start;
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
-    if (!has && !(L && L.id)) { el.hidden = true; return; }
+    if (!has && !(L && L.id)) { el.hidden = true; low = ''; lower(); return; }
     var R = rows(S, L);
     // The lower half of the page shows this level only (build.js homeLvHtml, CSS by html[data-hlv]).
     if (has) document.documentElement.setAttribute('data-hlv', R.lv);
     var TD = has ? todayHtml(S, R) : null, CO = has ? goOnHtml(R, R.lv) : null;
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
     else if (start) el.innerHTML = startHtml(S, R.lv, TD, CO);
-    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + weekHtml(S, R.lv) + slipHtml() + '</div>';
+    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + '</div>';
+    low = done ? '<div class="hd-grid">' + weekHtml(S, R.lv) + slipHtml() + '</div>' : ''; lower();
     el.hidden = false;
     links();
     if (was && (was = el.querySelector(was))) was.focus({ preventScroll: true });
     if (has && !(T.ready() && T.cards()) && !busy && !T.failed()) load();   // the first due thing came later: from the account, from another tab
-    if (!sent && T.ready() && (!has || T.cards())) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: done ? 1 : 0, start: start ? 1 : 0, rows: (TD ? TD.tos.concat(CO.tos) : R.xs.map(function (x) { return x.to; })).join(','), tm: el.querySelector('.hd-prog[data-tm]') ? 1 : 0, slip: !done ? '' : slipToday() ? 1 : 0 }); }
+    if (!sent && T.ready() && (!has || T.cards())) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: done ? 1 : 0, start: start ? 1 : 0, rows: (TD ? TD.tos.concat(CO.tos) : R.xs.map(function (x) { return x.to; })).join(','), tm: / data-tm>/.test(low) ? 1 : 0, slip: !done ? '' : slipToday() ? 1 : 0 }); }
   }
+  // 学习进度 and 每日一签 come after the level's modules (#home-lv), in a place of their own that build.js writes there and
+  // fills with window.jpDashLow() as the page is read; this script stands before both.
+  function lower() { el2 = el2 || document.getElementById('home-dash2'); if (el2) { el2.innerHTML = low; el2.hidden = !low; } }
+  window.jpDashLow = function () { lower(); links(); };
+  function on(f) { document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('#home-dash, #home-dash2')) f(e); }); }
   function links() {
     var dir = document.body.classList.contains('lang-en') ? '/' : '/zh/';
-    el.querySelectorAll('a[data-h]').forEach(function (x) { x.setAttribute('href', dir + x.getAttribute('data-h')); });
+    document.querySelectorAll('#home-dash a[data-h], #home-dash2 a[data-h]').forEach(function (x) { x.setAttribute('href', dir + x.getAttribute('data-h')); });
   }
   render();
   // Signed in: sync.js brings the account's latest copy here, as on a practice page.
@@ -396,9 +403,9 @@
     more = !more; x.setAttribute('aria-expanded', more); el.querySelector('#hd-oth-l').hidden = !more;
     if (window.gaEvent) window.gaEvent('home_today', { op: more ? 'others_open' : 'others_close' });
   });
-  el.addEventListener('click', function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
-  el.addEventListener('click', function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });
-  el.addEventListener('click', function (e) {
+  on(function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
+  on(function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });
+  on(function (e) {
     var x = e.target.closest('a[data-to]');
     if (x && window.gaEvent) window.gaEvent('home_dash_go', { to: x.getAttribute('data-to'), lv: x.getAttribute('data-to') === 'level' ? x.textContent : x.getAttribute('data-to') === 'other' ? x.parentNode.getAttribute('data-olv').replace('-', 'none') : '' });
   });
