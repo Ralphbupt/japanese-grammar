@@ -24,8 +24,8 @@ const extHint = (where, zh, base) => !EXT_STORE_URL ? "" : `<p class="ext-hint" 
   : `<span>Want this on other Japanese sites too?</span><a href="${base}extension/">Get the free jpnotes browser extension</a>`}<button type="button" class="ext-hint-x" aria-label="${zh ? "不再显示" : "Don't show again"}">×</button></p>`;
 // The same as a card with a picture (owner, 2026-12-26: the line was seen by 145 readers and followed by 2): the end of
 // the home page and of 生词本, where words are kept. Same rules, same ×; GA counts it once it is really on the screen.
-// Off until the store has 0.11.0, the version without the robotic system voice (owner, 2026-12-26): then true.
-const EXT_CARD_ON = false;
+// On since the store has 0.11.0, the version without the robotic system voice (owner, 2026-12-26: that first).
+const EXT_CARD_ON = true;
 const extCard = (where, zh, base) => !EXT_STORE_URL || !EXT_CARD_ON ? "" : `<aside class="ext-hint ext-card" data-ext-hint="${where}" hidden>
   <a class="ext-card-pic" href="${base}extension/" tabindex="-1" aria-hidden="true"><img src="${SITE_PATH}images/ext/hover-${zh ? "zh" : "en"}.webp" alt="" loading="lazy" decoding="async"></a>
   <div class="ext-card-tx"><strong>${zh ? "在别的网站上看日语，也能点词查意思" : "Look words up on any Japanese website"}</strong>
