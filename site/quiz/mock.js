@@ -75,7 +75,7 @@
       h += '<div class="q-card q-set"><h2>' + setName(set) + (cur ? ' <small class="q-tag">' + t('进行中', 'In progress') + '</small>' : !att.length ? ' <small class="q-tag q-tag-new">' + t('未做', 'Not taken') + '</small>' :
           att.some(function (a) { return a.mode === 'full'; }) ? ' <small class="q-tag q-tag-done">' + t('整套已完成', 'Whole test done') + '</small>' : ' <small class="q-tag">' + t('只做过分项', 'One part only') + '</small>') + '</h2>' +
         '<p class="q-muted q-set-what">' + setWhat(set) + '</p>';
-      if (best) h += '<p>' + t('最好成绩 ', 'Best: ') + best.score.map(function (x) { return x.score + '/' + x.max; }).join(' · ') + t('（估算）', ' (estimate)') + '</p>';
+      if (best) h += '<p>' + t('最好成绩 ', 'Best: ') + (function (b) { return t('大概 ', 'about ') + b.lo + t('～', '–') + b.hi + ' / ' + b.max; })(T.band(best.score, 0)) + '</p>';
       if (last) h += '<p class="q-muted">' + t('上次 ', 'Last: ') + new Date(last.end).toLocaleDateString() + ' · ' + rsTime(last.used) + (last.flags.length ? ' · ' + last.flags.map(flagName).join('、') : '') + '</p>';
       h += '<div class="q-actions">';
       if (cur) h += '<button class="q-btn q-btn-primary" data-act="m-resume" data-k="' + set.id + '">' + t('继续', 'Continue') + '</button><button class="q-btn" data-act="m-drop" data-k="' + set.id + '">' + t('放弃这次', 'Discard') + '</button>';

@@ -343,6 +343,8 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 .q-scoreline b { font-size: 2rem; font-variant-numeric: tabular-nums; }
 .q-scoreline b small { font-size: .5em; color: var(--text-muted); }
 .q-scoreline > span:last-child { grid-column: 1 / -1; font-weight: 600; }
+.q-band b { font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.q-band span { font-weight: 600; }
 .q-day { margin: 1rem 0 .3rem; line-height: 1.7; }
 .q-small { font-size: .85em; }
 .q-result h3 { font-size: var(--text-md); margin: 1.4rem 0 .4rem; }
@@ -433,6 +435,14 @@ body:has(#quiz-app[data-mode="cards"]) .quiz-head { position: absolute; width: 1
 .q-bytype th, .q-bytype td { padding: .3rem .5rem; }
 .q-bytype td:first-child, .q-bytype td:last-child { white-space: nowrap; }
 .q-bytype td:last-child a { color: var(--link); text-decoration: none; }
+@media (max-width: 480px) {
+  .q-bytype th, .q-bytype td { padding: .3rem .25rem; white-space: normal; overflow-wrap: anywhere; }
+  .q-bytype td:nth-child(3), .q-bytype td:first-child { white-space: nowrap; }
+  .q-bytype th:nth-child(n+3) { font-size: .72em; overflow-wrap: normal; }
+  .q-by-go { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .q-bytype td:last-child a { display: inline-block; padding: .5rem; }
+  .q-scoreline b { font-size: 1.6rem; white-space: nowrap; }
+}
 @media (max-width: 760px) {
   .q-top { padding-left: 2.8rem; gap: .6rem; font-size: .92em; }
   .q-top > :not(:last-child) { flex: none; white-space: nowrap; }

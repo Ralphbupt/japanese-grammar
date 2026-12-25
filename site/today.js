@@ -615,7 +615,36 @@ window.jpToday = (function () {
     document.addEventListener('jp-checks', function () { f('checks'); });
     (function day() { var n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1, 0, 0, 1); setTimeout(function () { f('day'); day(); }, m - n); })();
   }
-  return { LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
+  // A mock test's estimate as a range (owner, 2026-12-26: 更诚实). score = an attempt's parts { ok, n, score, max, min }.
+  // The range = where 8 of 10 tests of the same difficulty would put this reader: the chance in n questions, each
+  // part by its own number of questions, rounded to 5 points. What the pass mark says is read from the range shown.
+  // v: pass | near | no (total), partno (a part is surely below its minimum), part (total enough, a part near its own).
+  // The app has the same function (lib/rules/mock.dart).
+  function scoreBand(score, pass) {
+    var cut = function (s, sd, max) {
+      var lo = Math.round((s - 1.28 * sd) / 5) * 5, hi = Math.round((s + 1.28 * sd) / 5) * 5;
+      if (lo > s) lo -= 5;
+      if (hi < s) hi += 5;
+      lo = Math.max(0, lo); hi = Math.min(max, hi);
+      if (hi === lo) { if (hi >= max) lo -= 5; else hi += 5; }
+      return { lo: lo, hi: hi };
+    };
+    var sum = 0, max = 0, va = 0, parts = score.map(function (x) {
+      var n = x.n || 0, p = ((x.ok || 0) + 2) / (n + 4), sd = Math.sqrt(p * (1 - p) / (n + 4)) * x.max;
+      sum += x.score; max += x.max;
+      if (!n) return { lo: 0, hi: 0, v: 'no' };
+      va += sd * sd;
+      var r = cut(x.score, sd, x.max);
+      r.v = r.lo >= x.min ? 'pass' : r.hi < x.min ? 'no' : 'near';
+      return r;
+    }), all = cut(sum, Math.sqrt(va), max), has = function (v) { return parts.some(function (x) { return x.v === v; }); };
+    all.v = all.hi < pass ? 'no' : has('no') ? 'partno' : all.lo < pass ? 'near' : has('near') ? 'part' : 'pass';
+    all.sum = sum; all.max = max; all.parts = parts;
+    return all;
+  }
+
+  return {
+    band: scoreBand, LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
     openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, keys: keys, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook, exDate: exDate, daysTo: daysTo, exam: exam, least: least, aim: aim,
     mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !!((bad.g && !CARDS) || (bad.q && !BANK)); },

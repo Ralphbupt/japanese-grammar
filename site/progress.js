@@ -92,11 +92,11 @@
           if (at.some(function (x) { return x.mode === 'full' && x.end; })) tried++; else if (at.length) part++;
           at.forEach(function (x) {
             if (x.end && x.end / 1000 > last) last = x.end / 1000;
-            if (x.mode === 'full' && x.score && x.score.length && (!best || x.end > best.end)) best = { end: x.end, s: x.score.reduce(function (p, y) { return p + y.score; }, 0), max: x.score.reduce(function (p, y) { return p + y.max; }, 0) };
+            if (x.mode === 'full' && x.score && x.score.length && (!best || x.end > best.end)) best = { end: x.end, b: window.jpToday.band(x.score, 0) };
           });
         });
         any += tried + part;
-        rows += row(base + lo + '-mock-test/', t('模拟题（整套）', 'Mock tests (whole)'), tried, X.m.length, t(' 套', ''), [best ? t('最近 ', 'last ') + best.s + ' / ' + best.max : '', part ? t('另有 ' + part + ' 套只做过分项', part + ' more taken in part') : ''].filter(Boolean).join(' · '), 'mock');
+        rows += row(base + lo + '-mock-test/', t('模拟题（整套）', 'Mock tests (whole)'), tried, X.m.length, t(' 套', ''), [best ? t('最近大概 ', 'last: about ') + best.b.lo + t('～', '–') + best.b.hi + ' / ' + best.b.max : '', part ? t('另有 ' + part + ' 套只做过分项', part + ' more taken in part') : ''].filter(Boolean).join(' · '), 'mock');
       }
       if (!any) { idle.push(L); return null; }
       started++;

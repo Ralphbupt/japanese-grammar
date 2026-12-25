@@ -305,7 +305,7 @@ ${(() => {
 <p>${L("可以整套做，也可以只做其中一节。每节单独计时，时间到自动结束；作答中能前后翻题、改答案、给拿不准的题做标记，但不显示对错。听力和真考一样每段只放一次。可以暂停，离开页面超过 1 分钟也会自动暂停，暂停过的成绩记为“非正式”。适合考前几周、已经按题型练过一轮的人，用来检查时间够不够、哪一科最危险。还没开始系统练习的话，先去各级别的练习题。", "Take the whole test or a single section. Each section has its own clock and ends when time is up; meanwhile you can move back and forth, change answers and flag the ones you're unsure of, but nothing is marked. Listening plays each recording once, as on the day. You can pause, and leaving the page for over a minute pauses too; a paused attempt is marked informal. Best a few weeks before the exam, once you've worked through the item types in practice — to see whether your time holds out and which section is most at risk. If you haven't practised yet, start with the level's practice questions.")}</p>
 <h2>${L("常见问题", "Questions")}</h2>
 <dl>${faqFree(L)}
-<dt>${L("估分准吗？", "How accurate is the score?")}</dt><dd>${L("只是粗略估计。真考用等化计分，不是按答对题数直接换算。", "It's a rough estimate. The real test uses scaled scoring, not a straight count of correct answers.")}</dd>
+<dt>${L("估分准吗？", "How accurate is the score?")}</dt><dd>${L("只是粗略估计，所以给的是一个范围，不是一个分数：换一套同样难度的题，10 次里大约有 8 次会落在里面。真考用等化计分，不是按答对题数直接换算。", "It's a rough estimate, so you get a range, not one number: about 8 in 10 tests of the same difficulty would land in it. The real test uses scaled scoring, not a straight count of correct answers.")}</dd>
 </dl>
 </section>`, "Practice test");
   }

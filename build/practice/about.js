@@ -221,11 +221,11 @@ ${(() => {
     })()}
 <h2>${L("交卷后", "After you submit")}</h2>
 <ul>
-<li>${t.sections.some((x) => x.listening) ? L("每科（含听力）的估算分数，和最低分、合格线对照，估计能不能合格。", "An estimated score for each part, listening included, against its minimum and the pass mark — and whether that would pass.") : L("每科的估算分数，和最低分、合格线对照；还会算出听力至少要拿几分才能合格。", "An estimated score for each part against its minimum and the pass mark, and the listening score you'd still need to pass.")}</li>
+<li>${t.sections.some((x) => x.listening) ? L("每科（含听力）和总分的估算范围，和最低分、合格线对照，看能不能合格。", "An estimated range for each part, listening included, and for the total, against the minimums and the pass mark — and whether that would pass.") : L("每科的估算分数，和最低分、合格线对照；还会算出听力至少要拿几分才能合格。", "An estimated score for each part against its minimum and the pass mark, and the listening score you'd still need to pass.")}</li>
 <li>${L("按题型的正确率，以及时间花在哪里。", "Accuracy by item type, and where your time went.")}</li>
 <li>${L("每道题的解析，可以只看错题。", "An explanation for every question, or just the ones you missed.")}</li>
 </ul>
-<p>${L("估分按答对比例换算。真考是等化计分，实际分数会有出入。离开页面超过 1 分钟会自动暂停，成绩标为“非正式”。", "Scores are estimated from the share of questions right; the real test is equated, so your actual score will differ. Leaving the page for over a minute pauses the clock and marks the attempt informal.")}</p>
+<p>${L("估分按答对比例换算，给的是一个范围：换一套同样难度的题，10 次里大约有 8 次会落在里面。真考的计分方式不公开，实际分数还可能有出入。离开页面超过 1 分钟会自动暂停，成绩标为“非正式”。", "Scores are estimated from the share of questions right and shown as a range: about 8 in 10 tests of the same difficulty would land in it. The real test's scoring isn't published, so your actual score may still differ. Leaving the page for over a minute pauses the clock and marks the attempt informal.")}</p>
 <h2>${L("相关", "More")}</h2>
 <p>${L(`想按题型慢慢练：<a href="${SITE_PATH}${lv}-practice/">${level} 练习题</a>。背语法：<a href="${SITE_PATH}${lv}-cards/">${level} 语法卡片</a>。考试安排和备考计划：<a href="${SITE_PATH}jlpt-july-2027/">2027 年 7 月 JLPT 指南</a>。`, `Drill by item type: <a href="${SITE_PATH}${lv}-practice/">${level} practice questions</a>. Learn the grammar: <a href="${SITE_PATH}${lv}-cards/">${level} grammar flashcards</a>. Exam day and a study plan: <a href="${SITE_PATH}jlpt-july-2027/">July 2027 JLPT guide</a>.`)}</p></section>`;
     }

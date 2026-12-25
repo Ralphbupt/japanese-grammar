@@ -13,7 +13,7 @@
     }).catch(loadFail);
   }
   // Each scored part = share of its questions right × its maximum. The real
-  // test is equated (IRT), so this is only an estimate.
+  // test is equated (IRT), so this is only an estimate, shown as a range (T.band in today.js).
   function scoreAttempt(att, key) {
     var right = 0, all = 0;
     var c = mstate(M.set.id).current || { secs: att.mode === 'full' ? realSecs(M.test) : [+att.mode] };
@@ -35,26 +35,30 @@
     var go = function (test) {
       var h = '<div class="q-top"><button class="q-link" data-act="m-list">‹ ' + t('返回', 'Back') + '</button></div><div class="q-card q-result">';
       h += '<h2>' + setName(set) + t(' · 结果', ' · results') + (att.flags.length ? ' <small class="q-tag">' + att.flags.map(flagName).join('、') + '</small>' : '') + '</h2>';
-      var sum = 0;
-      att.score.forEach(function (x) {
+      var sum = 0, B = T.band(att.score, test.pass), to = t('～', '–');
+      att.score.forEach(function (x, i) {
         if (!x.n && att.mode !== 'full') return;   // a part this sitting doesn't cover
         var p = test.scoring.filter(function (s) { return s.key === x.key; })[0];
         sum += x.score;
-        h += '<div class="q-scoreline"><span>' + esc(p.ja) + '<br><small class="q-muted">' + esc(bi(p)) + '</small></span><b>' + (att.mode === 'full' ? x.score + '<small>/' + x.max + '</small>' : x.ok + '<small>/' + x.n + '</small>') + '</b>' +
-          (att.mode === 'full' ? '<span class="' + (x.score >= x.min ? 'q-v-ok' : 'q-v-bad') + '">' + (x.score >= x.min ? '✓ ' + t('过了 ' + x.min + ' 分单科线', 'above the ' + x.min + ' minimum') : '✗ ' + t('差 ' + (x.min - x.score) + ' 分到单科线 ' + x.min, (x.min - x.score) + ' short of the ' + x.min + ' minimum')) + '</span>' : '<span class="q-muted">' + t('答对 ', '') + Math.round(x.ok / x.n * 100) + '%' + t('（只做了这一部分，不换算成 ' + x.max + ' 分）', ' right (one part only, not scaled to ' + x.max + ')') + '</span>') + '</div>';
+        h += '<div class="q-scoreline"><span>' + esc(p.ja) + '<br><small class="q-muted">' + esc(bi(p)) + '</small></span><b>' + (att.mode === 'full' ? B.parts[i].lo + to + B.parts[i].hi + '<small>/' + x.max + '</small>' : x.ok + '<small>/' + x.n + '</small>') + '</b>' +
+          (att.mode === 'full' ? { pass: '<span class="q-v-ok">✓ ' + t('过了 ' + x.min + ' 分单科线', 'above the ' + x.min + ' minimum'), no: '<span class="q-v-bad">✗ ' + t('还不到单科线 ' + x.min + ' 分', 'below the ' + x.min + ' minimum'), near: '<span>' + t('在单科线 ' + x.min + ' 分附近', 'close to the ' + x.min + ' minimum') }[B.parts[i].v] + '</span>' : '<span class="q-muted">' + t('答对 ', '') + Math.round(x.ok / x.n * 100) + '%' + t('（只做了这一部分，不换算成 ' + x.max + ' 分）', ' right (one part only, not scaled to ' + x.max + ')') + '</span>') + '</div>';
       });
       // With a listening sitting the estimate covers every part: pass or not.
       var hasL = att.score.some(function (x) { return x.key === 'choukai'; });
       if (att.mode === 'full' && hasL) {
-        var max = att.score.reduce(function (a, x) { return a + x.max; }, 0), below = att.score.some(function (x) { return x.score < x.min; });
-        h += '<p class="q-listen"><b>' + t('总分 ', 'Total ') + sum + ' / ' + max + '</b> · ' + (sum >= test.pass && !below ? '<span class="q-v-ok">✓ ' + t('估计合格（合格线 ' + test.pass + '，每科都过了单科线）', 'would pass (pass mark ' + test.pass + ', every part above its minimum)') + '</span>' :
-          '<span class="q-v-bad">✗ ' + (sum < test.pass ? t('差 ' + (test.pass - sum) + ' 分到合格线 ' + test.pass, (test.pass - sum) + ' short of the ' + test.pass + ' pass mark') : t('总分够了，但有一科低于单科线', 'enough in total, but a part is below its minimum')) + '</span>') + '</p>';
+        h += '<p class="q-listen q-band"><b>' + t('总分大概 ', 'Total: about ') + B.lo + to + B.hi + ' / ' + B.max + '</b><br>' + {
+          pass: '<span class="q-v-ok">✓ ' + t('照这次的表现，应该能合格（合格线 ' + test.pass + '）', 'on this showing you should pass (pass mark ' + test.pass + ')'),
+          near: '<span>' + t('在合格线 ' + test.pass + ' 分附近，过不过都有可能', 'close to the ' + test.pass + ' pass mark: it could go either way'),
+          part: '<span>' + t('总分够了，但有一科在单科线附近', 'enough in total, but one part is close to its minimum'),
+          partno: '<span class="q-v-bad">✗ ' + t('有一科还不到单科线，总分够了也不能合格', 'one part is below its minimum, so even enough in total wouldn’t pass'),
+          no: '<span class="q-v-bad">✗ ' + t('还不到合格线 ' + test.pass + ' 分', 'below the ' + test.pass + ' pass mark')
+        }[B.v] + '</span></p>';
       } else if (att.mode === 'full') {
         var L = test.listening, need = Math.max(L.min, test.pass - sum);
         h += '<p class="q-listen">' + t('聴解未测（听力题还在规划中）。', 'Listening isn’t included (listening questions are planned). ') + (need > L.max ? t('按这个分数，聴解满分也达不到总分线 ' + test.pass + '。', 'At this score even full marks in listening wouldn’t reach the ' + test.pass + ' pass mark.') :
           t('要合格，聴解需要 ≥ ' + need + ' / ' + L.max + ' 分（总分线 ' + test.pass + '，聴解单科线 ' + L.min + '）。', 'To pass you’d need ≥ ' + need + ' / ' + L.max + ' in listening (pass mark ' + test.pass + ', listening minimum ' + L.min + ').')) + '</p>';
       }
-      if (att.mode === 'full') h += '<p class="q-muted q-small">' + t('估算：按答对比例换算。真考是等化计分，实际分数会有出入。', 'Estimate: share of questions right, scaled. The real test is equated, so your actual score will differ.') + '</p>';
+      if (att.mode === 'full') h += '<p class="q-muted q-small">' + t('按答对比例换算，这次是 ' + sum + ' 分。范围的意思是：换一套同样难度的题，10 次里大约有 8 次会落在里面。真考的计分方式不公开，实际分数还可能有出入。', 'By the share of questions right, this one comes to ' + sum + '. The range is where about 8 in 10 tests of the same difficulty would land. The real test’s scoring isn’t published, so your actual score may still differ.') + '</p>';
       // What to practise next (2026-12-18): the question types with the lowest share right in this
       // sitting, each a set of that type on the practice page. Until now the only way there was the
       // small 练 link at the end of a table row, and a mock test's misses are in no review list.
@@ -80,7 +84,7 @@
           p.ids.forEach(function (id) { var a = att.answers[id]; if (a && a.c === key.questions[id].answer) { ok++; if (a.g) g++; } });
           var low = ok / p.ids.length < 0.5;
           h += '<tr' + (low ? ' class="q-low"' : '') + '><td>' + ((sec.part ? sec.of : si) + 1) + '-' + p.no + '</td><td>' + esc(test.types[p.type].ja) + '<br><small class="q-muted">' + esc(bi(test.types[p.type])) + '</small></td><td>' + ok + '/' + p.ids.length + '</td><td>' + (g || '') + '</td>' +
-            '<td><a href="' + LESSON_BASE + LEVEL.toLowerCase() + '-practice/#type=' + p.type + '" title="' + t('练这个题型', 'Practice this type') + '">✍ ' + t('练', 'Practice') + '</a></td></tr>';
+            '<td><a href="' + LESSON_BASE + LEVEL.toLowerCase() + '-practice/#type=' + p.type + '" title="' + t('练这个题型', 'Practice this type') + '">✍<span class="q-by-go"> ' + t('练', 'Practice') + '</span></a></td></tr>';
         });
       });
       h += '</table>';
@@ -95,7 +99,7 @@
       var slow = Object.keys(att.answers).filter(function (id) { return Q[id] && !isCk(Q[id]); }).sort(function (a, b) { return (att.answers[b].ms || 0) - (att.answers[a].ms || 0); }).slice(0, 3);
       if (slow.length) h += '<p class="q-muted">' + t('用时最长：', 'Slowest: ') + slow.map(function (id) { return id.split('-').pop() + '（' + Math.round((att.answers[id].ms || 0) / 1000) + 's）'; }).join('、') + '</p>';
       h += '<div class="q-actions"><button class="q-btn q-btn-primary" data-act="m-review" data-k="wrong">' + t('复盘错题和猜的题', 'Review misses and guesses') + '</button><button class="q-btn" data-act="m-review" data-k="all">' + t('全部题目', 'All questions') + '</button></div>' + shareBtn() + syncHint('mock') + '</div>' + (att.mode === 'full' ? affCard('mock') : '');
-      app._share = { text: t('我在 jpnotes.dev 做了 JLPT ' + LEVEL + ' 模拟考，' + (att.mode === 'full' ? (hasL ? '估分 ' + sum + ' / 180。' : '言语知识和阅读估分 ' + sum + ' 分。') : '') + '免费模考，按真题结构出题：', 'I took a JLPT ' + LEVEL + ' mock test on jpnotes.dev' + (att.mode === 'full' ? (hasL ? ' — estimated ' + sum + '/180' : ' — estimated ' + sum + ' without listening') : '') + '. Free mock tests laid out like the real exam:'), src: 'mock_result' };
+      app._share = { text: t('我在 jpnotes.dev 做了 JLPT ' + LEVEL + ' 模拟考，' + (att.mode === 'full' ? (hasL ? '估分 ' + B.lo + '～' + B.hi + ' / 180。' : '言语知识和阅读估分 ' + B.lo + '～' + B.hi + ' 分。') : '') + '免费模考，按真题结构出题：', 'I took a JLPT ' + LEVEL + ' mock test on jpnotes.dev' + (att.mode === 'full' ? (hasL ? ' — estimated ' + B.lo + '–' + B.hi + '/180' : ' — estimated ' + B.lo + '–' + B.hi + ' without listening') : '') + '. Free mock tests laid out like the real exam:'), src: 'mock_result' };
       M = { set: set, test: test, att: att, key: key };
       app.innerHTML = h;
     };
