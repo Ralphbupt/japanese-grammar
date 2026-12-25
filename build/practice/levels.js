@@ -341,7 +341,7 @@ ${ga.tracks.ja ? `<script type="application/json" id="vl-ja">${JSON.stringify({ 
       const rows = KJ.map((k) => { const ex = examWords.filter((w) => w.w.includes(k.k)).sort((a, b) => (b.n || 1) - (a.n || 1)); return { ...k, ex, exN: ex.reduce((t, w) => t + (w.n || 1), 0) }; });
       const n = rows.length, tested = rows.filter((r) => r.ex.length).length;
       const meta = {
-        en: { title: `JLPT ${level} Kanji List — All ${n} Kanji with Readings, Meanings & Example Words`,
+        en: { title: `JLPT ${level} Kanji List — All ${n} Kanji with Readings & Meanings`,
           desc: `The ${n} JLPT ${level} kanji: on'yomi and kun'yomi, meaning and three example words each, and which kanji appeared in real ${level} test vocabulary (2010–2026). Free, printable.`,
           h1: `JLPT ${level} Kanji List`, crumb: `${level} Kanji`,
           lead: `${n} kanji. The ${tested} that real tests have used are marked — learn those first.`,

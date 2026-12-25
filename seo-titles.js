@@ -487,7 +487,7 @@ module.exports = {
     level: "N1",
   },
   "i-love-you-in-japanese": {
-    en: "How to Say I Love You in Japanese — Suki, Daisuki, Aishiteru (with Audio)",
+    en: "How to Say I Love You in Japanese — Suki, Daisuki, Aishiteru",
     zh: "日语我爱你怎么说 — 好き、大好き、愛してる的区别和发音",
     desc: "How to say I love you in Japanese: suki (好き), daisuki (大好き) and aishiteru (愛してる) — how strong each is and when to use it, how to confess and answer, the 'moon is beautiful' story, with audio.",
     descZh: "日语的\"我爱你\"：好き、大好き、愛してる 分量有多重、什么场合用，怎么告白、怎么回答，「月が綺麗ですね」的来历，每句都有发音。",
@@ -508,7 +508,7 @@ module.exports = {
     level: "JLPT",
   },
   "jlpt-past-papers": {
-    en: "JLPT Past Papers & Free Online Mock Tests (N5–N1) — Official PDFs & Audio",
+    en: "JLPT Past Papers & Free Online Mock Tests (N5–N1) — Official PDFs",
     zh: "JLPT 真题与在线模拟（N5–N1）— 官方免费样题、历年高频语法与计时模拟卷",
     desc: "Free official JLPT past-test sample sets (N5–N1, real questions since 2010) from jlpt.jp with answers and audio — plus free timed online mock tests with listening and instant score estimates.",
     descZh: "JLPT 官方不公开历年全卷：本页整理 jlpt.jp 免费官方样题（选自 2010 年后真实考试）的直链、答案和听力，并提供 N5–N1 免费在线计时模拟卷（含听力与自动估分）及历年高频真题语法。",
@@ -522,7 +522,7 @@ module.exports = {
     level: "JLPT",
   },
   "ai-japanese-speaking-prompts": {
-    en: "ChatGPT & Gemini Prompts for Japanese Speaking Practice (Copy-Paste, N5–N1)",
+    en: "ChatGPT & Gemini Prompts for Japanese Speaking Practice (N5–N1)",
     zh: "用 ChatGPT、Gemini 练日语口语的提示词 — 可直接复制，按 JLPT 级别",
     desc: "Six copy-paste prompts that turn ChatGPT voice or Gemini Live into a Japanese speaking partner at your JLPT level: everyday talk, role-play scenes, finding missing expressions, grammar practice, one-minute talks, and a recap for your notes.",
     descZh: "6 段可以直接复制的提示词，把 ChatGPT 语音、Gemini Live 变成按你 JLPT 级别说话的日语口语陪练：日常对话、场景角色扮演、找出缺的表达、把语法说出口、连着说一分钟、整理成笔记，附每天 15 分钟的练法。",
@@ -543,7 +543,7 @@ module.exports = {
     level: "JLPT",
   },
   "jlpt-vocabulary-grammar-tips": {
-    en: "JLPT Vocabulary & Grammar Tips — Kanji Traps, Usage & Sentence Order ★ (N5–N1)",
+    en: "JLPT Vocabulary & Grammar Tips (N5–N1) — Kanji, Usage, Sentence Order",
     zh: "JLPT 文字词汇与语法技巧 — 读音陷阱、用法题、排序题★（N5–N1）",
     desc: "How to answer JLPT vocabulary and grammar items, N5 to N1: kanji reading traps, usage questions, choosing the grammar form, and the ★ sentence-order item.",
     descZh: "JLPT 文字词汇和语法各题型怎么做：汉字读音的浊音促音长音陷阱、用法题、语法形式判断、排序题★的解法和时间分配。",
@@ -675,7 +675,7 @@ module.exports = {
     level: "N4/N3",
   },
   "japanese-conjunctions": {
-    en: "Japanese Conjunctions List by JLPT Level (N5–N1) — dakara, sorede, sokode",
+    en: "Japanese Conjunctions List by JLPT Level (N5–N1) — dakara, sorede",
     zh: "日语接续词用法与区别 — N5到N1按级别整理（だから・それで・そこで・すると）",
     desc: "Japanese conjunctions list by JLPT level: dakara vs sorede, sokode, suruto, shikashi vs demo, jitsu wa, kou shite — meanings, example pairs, a summary table and a quiz.",
     descZh: "日语接续词按 N5–N1 级别整理：だから和それで、そこで、すると、しかし和でも的区别，含义、例句、按功能总表和自测题，对应 JLPT 文章の文法。",
