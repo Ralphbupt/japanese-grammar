@@ -22,24 +22,33 @@ const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `
 // subpath (e.g. clicking from /day01/ correctly navigates to /day05/).
 // Page footer, last thing inside <main> on every page (so localizePage()
 // strips the other language and points 关于 at /zh/about/ on zh copies).
+// Four short columns and one line (owner, 2026-12-26: 大段的文字，不专业); the licence's terms are on /about/ and /terms/.
+const footLink = (href, zh, en, attrs = "") => `<a href="${href}"${attrs}><span class="lang-zh">${zh}</span><span class="lang-en">${en}</span></a>`;
 const siteFooterHtml = `<footer class="site-footer">
-    <nav aria-label="footer">
-      <a href="${SITE_PATH}about/"><span class="lang-zh">关于</span><span class="lang-en">About</span></a>
-      <a href="${SITE_PATH}changelog/"><span class="lang-zh">更新日志</span><span class="lang-en">What's new</span></a>
-      <span class="lang-zh"><a href="${podcastUrl(false, "footer")}" target="_blank">播客</a></span><span class="lang-en"><a href="${podcastUrl(true, "footer")}" target="_blank">Podcast</a></span>
-${EXT_STORE_URL ? `      <a href="${SITE_PATH}extension/"><span class="lang-zh">浏览器插件</span><span class="lang-en">Browser extension</span></a>
-` : ""}      <a href="${SITE_PATH}contact/"><span class="lang-zh">联系我们</span><span class="lang-en">Contact</span></a>
-      <a href="${SITE_PATH}for-educators/"><span class="lang-zh">给老师</span><span class="lang-en">For teachers</span></a>
-      <a href="#feedback" class="fb-open"><span class="lang-zh">💬 评论 / 反馈</span><span class="lang-en">💬 Comments &amp; feedback</span></a>
-    </nav>
-    <nav class="sf-legal" aria-label="legal">
-      <a href="${SITE_PATH}pricing/"><span class="lang-zh">价格</span><span class="lang-en">Pricing</span></a>
-      <a href="${SITE_PATH}terms/"><span class="lang-zh">使用条款</span><span class="lang-en">Terms</span></a>
-      <a href="${SITE_PATH}privacy/"><span class="lang-zh">隐私政策</span><span class="lang-en">Privacy</span></a>
-      <a href="${SITE_PATH}refund/"><span class="lang-zh">退款</span><span class="lang-en">Refunds</span></a>
-      <a href="${SITE_PATH}acceptable-use/"><span class="lang-zh">使用规范</span><span class="lang-en">Acceptable use</span></a>
-    </nav>
-    <p>© ${new Date().getFullYear()} <a href="https://jpnotes.dev/">jpnotes.dev</a> · <span class="lang-zh">内容采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans" rel="license">CC BY-NC 4.0</a> 授权，转载请注明出处 jpnotes.dev，禁止商用</span><span class="lang-en">Content licensed <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a> — credit jpnotes.dev, non-commercial use only</span> · <a href="https://github.com/Ralphbupt" target="_blank">GitHub</a> · <a href="https://liko.page/" target="_blank" rel="author">liko.page</a></p>
+    <div class="sf-cols">
+      <nav aria-label="jpnotes"><b>jpnotes</b>
+        ${footLink(`${SITE_PATH}about/`, "关于", "About")}
+        ${footLink(`${SITE_PATH}changelog/`, "更新日志", "What's new")}
+        ${footLink(`${SITE_PATH}for-educators/`, "给老师", "For teachers")}
+      </nav>
+      <nav aria-label="more"><b><span class="lang-zh">更多</span><span class="lang-en">More</span></b>
+        <span class="lang-zh"><a href="${podcastUrl(false, "footer")}" target="_blank">播客</a></span><span class="lang-en"><a href="${podcastUrl(true, "footer")}" target="_blank">Podcast</a></span>
+${EXT_STORE_URL ? `        ${footLink(`${SITE_PATH}extension/`, "浏览器插件", "Browser extension")}
+` : ""}        <a href="https://github.com/Ralphbupt" target="_blank">GitHub</a>
+      </nav>
+      <nav aria-label="contact"><b><span class="lang-zh">联系</span><span class="lang-en">Contact</span></b>
+        ${footLink("#feedback", "评论 / 反馈", "Comments &amp; feedback", ' class="fb-open"')}
+        ${footLink(`${SITE_PATH}contact/`, "联系我们", "Contact us")}
+      </nav>
+      <nav class="sf-legal" aria-label="legal"><b><span class="lang-zh">条款</span><span class="lang-en">Legal</span></b>
+        ${footLink(`${SITE_PATH}pricing/`, "价格", "Pricing")}
+        ${footLink(`${SITE_PATH}terms/`, "使用条款", "Terms")}
+        ${footLink(`${SITE_PATH}privacy/`, "隐私政策", "Privacy")}
+        ${footLink(`${SITE_PATH}refund/`, "退款", "Refunds")}
+        ${footLink(`${SITE_PATH}acceptable-use/`, "使用规范", "Acceptable use")}
+      </nav>
+    </div>
+    <p>© ${new Date().getFullYear()} <a href="https://jpnotes.dev/">jpnotes.dev</a> · <span class="lang-zh"><a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans" rel="license">CC BY-NC 4.0</a></span><span class="lang-en"><a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license">CC BY-NC 4.0</a></span> · <a href="https://liko.page/" target="_blank" rel="author">liko.page</a></p>
   </footer>
   <script src="${SITE_PATH}feedback.js?v=${FEEDBACK_JS_HASH}" defer></script>`;
 // Phones: a top bar (☰ stays the sidebar's own button, at its left end). Since 2026-12-19 (aileen's page-frame

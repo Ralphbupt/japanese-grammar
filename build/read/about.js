@@ -43,7 +43,15 @@ async function run(site) {
           `${open}<span class="lang-zh">${zh.trim()}</span><span class="lang-en">${en.trim()}</span>${close}`
       );
     };
-    const aboutHtml = await bilingualMdHtml(aboutMd);
+    // The how-it-works and privacy sections are long: folded, whole text in the page, opened by their address
+    // (#ai-privacy … — the extension's store page and the settings dialog link them).
+    const FOLD = ["ai-setup", "ai-privacy", "account-privacy", "notes-privacy", "extension-privacy"];
+    let folded = 0;
+    const aboutHtml = (await bilingualMdHtml(aboutMd)).replace(
+      /(?:<p>)?<a id="([a-z-]+)"><\/a>(?:<\/p>)?\s*(<h2[\s\S]*?<\/h2>)([\s\S]*?)(?=(?:<p>)?<a id="|<h2|$)/g,
+      (all, id, h2, body) => FOLD.includes(id) ? (folded++, `<details class="ab-fold" id="${id}"><summary>${h2}</summary>${body}</details>\n`) : all
+    ) + `<script>(function(){function o(){var d=document.getElementById(decodeURIComponent(location.hash.slice(1)));d=d&&d.closest('.ab-fold');if(d){d.open=true;d.scrollIntoView()}}o();addEventListener('hashchange',o)})()</script>`;
+    if (folded !== FOLD.length) throw new Error(`about.md: ${folded} of ${FOLD.length} folded sections found`);
     const aboutMeta = {
       en: {
         title: "About jpnotes.dev — Who Makes It, Sources & License",
