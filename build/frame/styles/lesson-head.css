@@ -5,6 +5,15 @@
 .ext-hint a { color: var(--link); font-weight: 600; }
 .ext-hint-x { margin-left: auto; width: 1.9rem; height: 1.9rem; border: 0; border-radius: 50%; background: none; color: var(--text-muted); font-size: 1.15rem; line-height: 1; cursor: pointer; }
 .ext-hint-x:hover { background: var(--surface-2); color: var(--text); }
+.ext-card { position: relative; flex-wrap: nowrap; gap: 1.2rem; margin: 2rem 0 1rem; padding: 1rem 3rem 1rem 1rem; font-size: .9rem; }
+/* the part of the picture with the card over the word, large enough to read */
+.ext-card-pic { flex: 0 0 auto; width: calc(230px * var(--big)); height: calc(140px * var(--big)); overflow: hidden; line-height: 0; border: 1px solid var(--border); border-radius: 8px; }
+.ext-card-pic img { width: 235%; max-width: none; height: auto; margin: -36% 0 0 -92%; border-radius: 0; }
+.ext-card-tx { min-width: 0; }
+.ext-card-tx strong { color: var(--text); font-size: 1rem; }
+.ext-card-tx p { margin: .3rem 0 .5rem; line-height: 1.6; }
+.ext-card .ext-hint-x { position: absolute; top: .4rem; right: .4rem; }
+@media (max-width: 640px) { .ext-card-pic { display: none; } }
 /* The owner's notice (settings-modal.js); never over a question or a mock test. */
 .jp-notice { display: flex; align-items: center; gap: .3rem .9rem; margin: .8rem 0; padding: .35rem .35rem .35rem .9rem; border: 1px solid var(--border); border-radius: 10px; background: var(--ui-soft); color: var(--text); font-size: .9rem; line-height: 1.55; }
 .jp-notice p { flex: 1; min-width: 0; margin: 0; padding: .5rem 0; overflow-wrap: anywhere; }

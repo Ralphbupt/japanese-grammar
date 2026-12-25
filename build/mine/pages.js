@@ -3,7 +3,7 @@ const path = require("path");
 const sharp = require("sharp");
 const SEO_TITLES = require("../../seo-titles");
 const {
-  ROOT, EXT_STORE_URL, WORDS_LIVE, OUT, SITE, SITE_PATH, AUDIO_BASE, NOTES_SRC, PAGE_LANGS,
+  ROOT, EXT_STORE_URL, WORDS_LIVE, OUT, SITE, SITE_PATH, AUDIO_BASE, NOTES_SRC, PAGE_LANGS, extCard,
 } = require("../config");
 const { COMMENT_PAGES } = require("../frame/comments");
 const { mineRow } = require("../frame/nav");
@@ -51,7 +51,7 @@ async function run(site) {
       const en = lang.code === "en", v = langVariant("words", lang), m = meta[lang.code];
       writeLangPage("words", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}<div id="wb-app" data-levels="${levelsSrc}"${WORDS_LIVE ? ' data-lvw="1"' : ""}><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div><script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
+        body: `${wbCss}<div id="wb-app" data-levels="${levelsSrc}"${WORDS_LIVE ? ' data-lvw="1"' : ""}><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div>${extCard("wordlist", !en, SITE_PATH)}<script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));

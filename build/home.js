@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const { loadLevel: loadQuizLevel, LEVELS: QUIZ_LEVELS } = require("../build-quiz");
-const { ROOT, SITE_PATH, NOTES_SRC, EXT_STORE_URL, SITE, OUT } = require("./config");
+const { ROOT, SITE_PATH, NOTES_SRC, EXT_STORE_URL, extCard, SITE, OUT } = require("./config");
 const { GTAG_DEFERRED } = require("./frame/analytics");
 const {
   CSP_META, CLONE_GUARD, THEME_INIT_SCRIPT, APP_PREFS_JS, SW_REGISTER, SPECULATION_RULES,
@@ -477,6 +477,7 @@ ${CSS}
 ${sidebarMarkupHtml}
 <main id="content" class="home">
   ${homeMainHtml}
+  <div class="lang-zh">${extCard("home", true, `${SITE_PATH}zh/`)}</div><div class="lang-en">${extCard("home", false, SITE_PATH)}</div>
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}

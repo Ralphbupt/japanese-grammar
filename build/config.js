@@ -22,6 +22,14 @@ const GROUP_NAMES = { guides: { zh: "专题", en: "Guides" } };
 const extHint = (where, zh, base) => !EXT_STORE_URL ? "" : `<p class="ext-hint" data-ext-hint="${where}" hidden>${zh
   ? `<span>在别的日语网站上也想这样点词查意思？</span><a href="${base}extension/">装上 jpnotes 浏览器插件（免费）</a>`
   : `<span>Want this on other Japanese sites too?</span><a href="${base}extension/">Get the free jpnotes browser extension</a>`}<button type="button" class="ext-hint-x" aria-label="${zh ? "不再显示" : "Don't show again"}">×</button></p>`;
+// The same as a card with a picture (owner, 2026-12-26: the line was seen by 145 readers and followed by 2): the end of
+// the home page and of 生词本, where words are kept. Same rules, same ×; GA counts it once it is really on the screen.
+const extCard = (where, zh, base) => !EXT_STORE_URL ? "" : `<aside class="ext-hint ext-card" data-ext-hint="${where}" hidden>
+  <a class="ext-card-pic" href="${base}extension/" tabindex="-1" aria-hidden="true"><img src="${SITE_PATH}images/ext/hover-${zh ? "zh" : "en"}.webp" alt="" loading="lazy" decoding="async"></a>
+  <div class="ext-card-tx"><strong>${zh ? "在别的网站上看日语，也能点词查意思" : "Look words up on any Japanese website"}</strong>
+  <p>${zh ? "鼠标停在生词上，就显示读音、意思和 JLPT 级别；存下的词直接进你的生词本。" : "Point at a word to see its reading, meaning and JLPT level. Words you save go to your word list here."}</p>
+  <a class="ext-card-go" href="${base}extension/">${zh ? "看看浏览器插件（免费）" : "See the browser extension (free)"}</a></div>
+  <button type="button" class="ext-hint-x" aria-label="${zh ? "不再显示" : "Don't show again"}">×</button></aside>`;
 const EXT_STORE_URL = "https://chromewebstore.google.com/detail/jpnotes-%E2%80%94-jlpt-hover-dict/bipgehdjloafaemgjnnlfakijddkbicd";
 // The app (/app/, build/mine/app.js): its version and where each system's package is. All empty = not out yet:
 // the page is built but noindex, out of the sidebar and the sitemap. macSigned: Apple has notarized the Mac package.
@@ -193,6 +201,6 @@ module.exports = {
   ROOT, SITE_PATH, GROUP_NAMES, WORDS_LIVE, GUIDE_LEVELS, SPEAK_DEV, SB_KINDS, GOOGLE_CLIENT_ID, EMAIL_LOGIN,
   AFF_ITALKI, ARTICLE_LEVELS, NOTES_SRC, ACCOUNT_API, ACCOUNT_API_STAGING, ACCOUNT_WS, AUDIO_ORIGIN, AB_ORIGIN,
   NOTES_ORIGIN, ADSENSE_PUB, AFF_IMG_HOSTS, EXT_STORE_URL, APP, APP_LIVE, SITE, OUT, AUDIO_BASE, AB_LOADER, NOTES_LOADER,
-  GRAMMAR_DIRS, PAGE_LANGS, extHint, NEWS_RATE, SUBSET_PAGES, NO_COMMENTS, WORDS_PUBLIC, WRITING_PUBLIC,
+  GRAMMAR_DIRS, PAGE_LANGS, extHint, extCard, NEWS_RATE, SUBSET_PAGES, NO_COMMENTS, WORDS_PUBLIC, WRITING_PUBLIC,
   DAY_TO_LESSON, INDEXNOW_KEY, SITE_HOST, MOVED_PAGES,
 };
