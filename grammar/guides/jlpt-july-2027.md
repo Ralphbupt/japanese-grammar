@@ -15,9 +15,10 @@ Don't wait for the last date: registration closes early when seats run out, as i
 
 :::zh
 - **下一次考试**：2027 年 7 月 4 日（星期日，预定），之后是 2027 年 12 月的第一个星期日。JLPT 每年考两次：7 月和 12 月的第一个星期日。
-- **N1、N2 考试时间**：上午。8:30–9:10 入场，9:10 开考；N1 大约 13:00 考完，N2 大约 12:50 考完。
-- **N3、N4、N5 考试时间**：下午。14:30–15:10 入场，15:10 开考；N3 大约 19:10 考完，N4 大约 18:45，N5 大约 18:20。
-- **报名时间**：2027 年 7 月这一场还没公布；去年 7 月那一场在日本是 3 月 17 日 – 4 月 7 日，海外大致在 3 月到 4 月。
+- **N1、N2 考试时间**：上午。中国大陆 9:15 开考，8:55 截止入场，N1 12:10、N2 12:00 考完；日本 9:10 开考，N1 大约 13:00、N2 大约 12:50 考完。
+- **N3、N4、N5 考试时间**：下午。中国大陆 15:00 开考，14:40 截止入场，N3 17:35、N4 17:10、N5 16:45 考完；日本 15:10 开考，N3 大约 19:10、N4 大约 18:45、N5 大约 18:20 考完。
+- 以上都是 2026 年两次考试的时间，2027 年的还没有公布。中国大陆的详细时间表在[下一节](#中国大陆的考试时间和报名时间)。
+- **报名时间**：2027 年 7 月这一场还没公布；去年 7 月那一场，中国大陆是 3 月 17 日 – 3 月 24 日，日本是 3 月 17 日 – 4 月 7 日，其他海外城市大致在 3 月到 4 月。
 - **出成绩时间**：7 月的考试一般 8 月下旬可以上网查分，9 月下旬寄成绩单。刚考完的 2026 年 12 月考试，2027 年 1 月下旬可以查分，2 月下旬寄出成绩单。
 
 | 级别 | 上午 / 下午 | 入场 | 言语知识（文字・词汇） | 言语知识（语法）・阅读 | 听力 |
@@ -28,7 +29,7 @@ Don't wait for the last date: registration closes early when seats run out, as i
 | N4 | 下午 | 14:30–15:10 | 15:10–15:55（25 分钟） | 16:15–17:25（55 分钟） | 17:55–18:45（35 分钟） |
 | N5 | 下午 | 14:30–15:10 | 15:10–15:50（20 分钟） | 16:10–17:05（40 分钟） | 17:35–18:20（30 分钟） |
 
-表里是日本国内考场 2026 年两次考试（7 月、12 月）的时间，出自 JEES 的考试实施通知（核对于 2026 年 12 月 15 日）；每段时间包括发卷和说明的时间，括号里的分钟数是实际答题时间。2027 年的时间表还没有公布，公布后在这里更新。**中国大陆和其他海外考点**按当地主办机构的安排，入场和开考时间以准考证为准。开考后迟到，第一科不能进场；第二科起虽然能考，但不计分，算不合格。
+表里是日本国内考场 2026 年两次考试（7 月、12 月）的时间，出自 JEES 的考试实施通知（核对于 2026 年 12 月 15 日）；每段时间包括发卷和说明的时间，括号里的分钟数是实际答题时间。2027 年的时间表还没有公布，公布后在这里更新。**中国大陆**的时间不一样，见下一节；其他海外考点按当地主办机构的安排，以准考证为准。开考后迟到，第一科不能进场；第二科起虽然能考，但不计分，算不合格。
 :::
 :::en
 - **Next test**: Sunday, July 4, 2027 (expected), then the first Sunday of December 2027. The JLPT is held twice a year, on the first Sunday of July and of December.
@@ -45,7 +46,66 @@ Don't wait for the last date: registration closes early when seats run out, as i
 | N4 | Afternoon | 14:30–15:10 | 15:10–15:55 (25 min) | 16:15–17:25 (55 min) | 17:55–18:45 (35 min) |
 | N5 | Afternoon | 14:30–15:10 | 15:10–15:50 (20 min) | 16:10–17:05 (40 min) | 17:35–18:20 (30 min) |
 
-These are the times at test sites in Japan for both 2026 tests (July and December), from JEES's test announcements (checked December 15, 2026). Each slot includes handing out papers and instructions; the minutes in brackets are answering time. The 2027 timetable hasn't been published; this page will be updated when it is. **Overseas sites, mainland China included,** follow their local host's schedule: your test voucher has the entry and start times. If you arrive after the test starts, you can't sit the first section; from the second section on you may sit it, but it isn't scored and counts as a fail.
+These are the times at test sites in Japan for both 2026 tests (July and December), from JEES's test announcements (checked December 15, 2026). Each slot includes handing out papers and instructions; the minutes in brackets are answering time. The 2027 timetable hasn't been published; this page will be updated when it is. **Mainland China** has its own timetable (next section); other overseas sites follow their local host's schedule: your test voucher has the entry and start times. If you arrive after the test starts, you can't sit the first section; from the second section on you may sit it, but it isn't scored and counts as a fail.
+:::
+
+## 中国大陆的考试时间和报名时间||Test Times and Registration in Mainland China
+
+:::zh
+**在中国大陆，N1、N2 上午 9:15 开考，8:55 截止入场；N3、N4、N5 下午 15:00 开考，14:40 截止入场。** 2026 年 7 月和 12 月两次考试的时间一样；2027 年的还没有公布，以准考证为准。
+
+- **N1 考试时间**：上午 9:15–12:10，8:55 截止入场。
+- **N2 考试时间**：上午 9:15–12:00，8:55 截止入场。
+- **N3 考试时间**：下午 15:00–17:35，14:40 截止入场。
+- **N4 考试时间**：下午 15:00–17:10，14:40 截止入场。
+- **N5 考试时间**：下午 15:00–16:45，14:40 截止入场。
+
+| 级别 | 截止入场 | 语言知识（文字・词汇） | 语言知识（语法）・阅读 | 听力 |
+|------|------|------|------|------|
+| N1 | 8:55 | 9:15–11:05（与语法・阅读同一场） | ← 同一场 | 11:15–12:10 |
+| N2 | 8:55 | 9:15–11:00（与语法・阅读同一场） | ← 同一场 | 11:10–12:00 |
+| N3 | 14:40 | 15:00–15:30 | 15:35–16:45 | 16:55–17:35 |
+| N4 | 14:40 | 15:00–15:25 | 15:30–16:25 | 16:35–17:10 |
+| N5 | 14:40 | 15:00–15:20 | 15:25–16:05 | 16:15–16:45 |
+
+两科之间只有 5–10 分钟收发资料，只能坐在原位，不能离开考场，所以洗手间要在入场前去。
+
+**报名时间（2026 年，供参考）**：先注册个人信息，再选级别和考点、缴费；选好考点后要在 24 小时内缴费。
+
+| 项目 | 2026 年 7 月 5 日这一场 | 2026 年 12 月 6 日这一场 |
+|------|------|------|
+| 注册个人信息 | 3 月 11 日 7:00 – 3 月 24 日 14:00 | 8 月 28 日 7:00 – 9 月 8 日 14:00 |
+| 选考点、缴费 | 3 月 17 日 7:00 – 3 月 24 日 14:00 | 9 月 1 日 7:00 – 9 月 8 日 14:00 |
+| 打印准考证 | 6 月 29 日 14:00 – 7 月 5 日 18:00 | 11 月 30 日 14:00 – 12 月 6 日 18:00 |
+
+照这个规律，2027 年 7 月这一场大概 **3 月中旬**开始注册，报名只有一周左右，请以官方通知为准。纸质成绩单在考试后 3 个月左右寄到考点。
+
+来源：[大连外国语大学考试中心的 2026 年 7 月报名通知](https://exam.dlufl.edu.cn/info/1055/1847.htm)、[南通大学考点的 2026 年 12 月报名通知](https://hwks.ntu.edu.cn/2026/0820/c6211a297328/page.htm)和[考试时间表](https://hwks.ntu.edu.cn/2026/1124/c6211a303318/page.htm)（核对于 2026 年 12 月 26 日）。进校时间每个考点不同，看自己考点的通知。
+:::
+:::en
+**In mainland China, N1 and N2 start at 9:15 a.m. (no entry after 8:55); N3, N4 and N5 start at 3:00 p.m. (no entry after 2:40 p.m.).** The July and December 2026 tests used the same times; 2027's haven't been published, so go by your test voucher.
+
+| Level | Last entry | Language Knowledge (Vocabulary) | Language Knowledge (Grammar) & Reading | Listening |
+|------|------|------|------|------|
+| N1 | 8:55 | 9:15–11:05 (one sitting with grammar & reading) | ← same sitting | 11:15–12:10 |
+| N2 | 8:55 | 9:15–11:00 (one sitting with grammar & reading) | ← same sitting | 11:10–12:00 |
+| N3 | 14:40 | 15:00–15:30 | 15:35–16:45 | 16:55–17:35 |
+| N4 | 14:40 | 15:00–15:25 | 15:30–16:25 | 16:35–17:10 |
+| N5 | 14:40 | 15:00–15:20 | 15:25–16:05 | 16:15–16:45 |
+
+There are only 5–10 minutes between sections, and you have to stay in your seat, so use the toilet before you go in.
+
+**Registration (2026, for reference)**: create your profile first, then choose a level and site and pay within 24 hours.
+
+| Item | July 5, 2026 test | December 6, 2026 test |
+|------|------|------|
+| Create a profile | March 11, 7:00 – March 24, 14:00 | August 28, 7:00 – September 8, 14:00 |
+| Choose a site and pay | March 17, 7:00 – March 24, 14:00 | September 1, 7:00 – September 8, 14:00 |
+| Print the test voucher | June 29, 14:00 – July 5, 18:00 | November 30, 14:00 – December 6, 18:00 |
+
+Going by this, expect profiles to open around **mid-March** for July 2027, with only about a week to register; the official notice decides. Paper results reach the test site about three months after the test.
+
+Sources: test-site notices from [Dalian University of Foreign Languages (July 2026)](https://exam.dlufl.edu.cn/info/1055/1847.htm) and Nantong University ([December 2026 registration](https://hwks.ntu.edu.cn/2026/0820/c6211a297328/page.htm), [timetable](https://hwks.ntu.edu.cn/2026/1124/c6211a303318/page.htm)), checked December 26, 2026. Campus entry times differ from site to site.
 :::
 
 ## 日期一览||Key Dates
@@ -101,7 +161,7 @@ These are the 2026 rules; 2027's haven't been published, so check the JEES test 
 
 :::zh
 - **通过当地的主办机构报名**，各地机构的名单平时在 JLPT 官方网站 jlpt.jp 上。这个网站从 2026 年 11 月底起因为发现非法访问的痕迹暂时关闭，恢复时间未定；在它恢复之前，直接看当地主办机构的网站（比如美国的 AATJ、台湾的 LTTC）。
-- **中国大陆**：在教育部教育考试院的 JLPT 报名网站报名，7 月考试的报名时间还没有公布。
+- **中国大陆**：在教育部教育考试院的 JLPT 报名网站（jlpt.neea.cn）报名，2027 年 7 月的报名时间还没有公布；去年的时间和步骤见[上面](#中国大陆的考试时间和报名时间)。
 - **热门城市的考位很快报满**，报名开放当天就去报。
 - 费用、证件要求、准考证怎么领，每个国家都不一样，以当地主办机构的公告为准。
 :::

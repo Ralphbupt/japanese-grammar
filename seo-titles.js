@@ -608,7 +608,7 @@ module.exports = {
     en: "JLPT July 2027: Registration & Last Date, Exam Schedule",
     zh: "JLPT考试时间（2027年7月4日）：N1–N5各级时间安排、报名时间、出成绩时间",
     desc: "JLPT July 2027 exam is expected July 4. Registration dates are not announced yet (July 2026 ran Mar 17–Apr 7 in Japan). Test times, fee and results.",
-    descZh: "JLPT 下次考试 2027 年 7 月 4 日（星期日）。N1、N2 上午 9:10 开考，N3、N4、N5 下午 15:10 开考：各级各科考试时间、入场时间、报名时间、出成绩时间、报名费、合格线和备考计划。",
+    descZh: "JLPT 下次考试 2027 年 7 月 4 日（星期日）。中国大陆 N1、N2 上午 9:15 开考，N3、N4、N5 下午 15:00 开考；日本上午 9:10、下午 15:10。各级各科考试时间、截止入场、报名时间、出成绩时间和备考计划。",
     level: "JLPT",
   },
   "ni-vs-de": {
