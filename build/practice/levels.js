@@ -10,6 +10,7 @@ const {
 const { localizePage, langVariant, writeLangPage } = require("../frame/page");
 const { WORD_STATE_JS } = require("../frame/scripts");
 const { WORD_COUNT } = require("../home");
+const { gitLastMod } = require("../text/dates");
 const { pageWords, gaEsc, grammarAudioBody } = require("../learn/audio-page");
 const { VL_JS_HASH, WL_JS_HASH } = require("../learn/word-pages");
 const { plus } = require("./about");
@@ -54,20 +55,26 @@ async function run(site) {
     // question id → its grammar point (first non-vocabulary ref), every level in
     // one small file: /my-grammar/ finds the points a reader keeps missing.
     for (const q of practice.questions) { const r = (q.refs || []).find((x) => !/#vocab$/.test(x)); if (r) QREFS[q.id] = r; }
-    const count = practice.questions.length;
+    // As the app and the home page count: a question lent to the level below (`pre`) belongs to its own level.
+    const own = (qs) => qs.filter((q) => !q.pre).length, count = own(practice.questions), num1 = (n) => n.toLocaleString("en-US");
+    // The opening line of a practice page says what is there in one sentence that can be quoted: how many, free, no
+    // sign-up, explained, when it last changed (owner, 2026-12-26). All counted here; the month = the last change of
+    // the level's questions.
+    const upd = new Date((gitLastMod(`questions/${level}`) || new Date().toISOString().slice(0, 10)) + "T00:00:00Z");
+    const updZh = `${upd.getUTCFullYear()} 年 ${upd.getUTCMonth() + 1} 月更新。`, updEn = `Updated ${upd.toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })}.`;
     const meta = {
       en: {
         title: `JLPT ${level} Practice Test — ${plus(count)} Free Questions, No Sign-up`,
         desc: `Free JLPT ${level} practice: ${count} exam-style questions — ${ckLevels.includes(level) ? "listening with audio, " : ""}kanji, vocabulary, grammar and reading — with an explanation for every option.`,
         h1: `JLPT ${level} Practice Test`, crumb: `${level} Practice`,
-        lead: `Exam-style ${level} questions in every format of the test${ckLevels.includes(level) ? ", listening included" : " except listening"}. Each comes with a full explanation, and the ones you miss are scheduled for review automatically.`,
+        lead: `Free ${level} practice: ${num1(count)} exam-style questions in every format of the test${hasCk ? ", listening included" : " except listening"}. No sign-up. Every question is explained, and the ones you miss are kept for review. ${updEn}`,
         nav: navLinks(practiceId, true),
       },
       zh: {
         title: `JLPT ${level} 练习题在线做（免费 ${plus(count)} 道）- 题型同真题${ckLevels.includes(level) ? "，含听力" : ""}，免注册`,
         desc: `免费 JLPT ${level} 练习：${count} 道仿真题，覆盖${ckLevels.includes(level) ? "听力（带音频）、" : ""}汉字读音、词汇、语法、句子排序和阅读，即时判分，每个错误选项都有解析，错题本按间隔重复自动复习。`,
         h1: `JLPT ${level} 练习题`, crumb: `${level} 练习`,
-        lead: `${ckLevels.includes(level) ? "覆盖 " : "除听力外覆盖 "}${level} 考试的全部题型${ckLevels.includes(level) ? "（含听力）" : ""}，配有详细解析。系统会根据你的答题情况，自动安排错题复习。`,
+        lead: `免费 ${level} 练习，${num1(count)} 道题，${hasCk ? "覆盖" : "除听力外覆盖"}考试的全部题型${hasCk ? "（含听力）" : ""}，不用注册。每题都有解析，答错的会收进错题本。${updZh}`,
         nav: navLinks(practiceId, false),
       },
     };
@@ -91,14 +98,14 @@ async function run(site) {
           title: `JLPT ${level} Listening Practice — ${recs} Free Audio Questions`,
           desc: `Free JLPT ${level} listening practice: ${recs} recordings in every test format, with replayable audio, transcripts with furigana, and every option explained. No sign-up.`,
           h1: `JLPT ${level} Listening Practice`, crumb: `${level} Listening`,
-          lead: `Every listening format of the ${level}, with transcripts and explanations.`,
+          lead: `Free ${level} listening practice: ${recs} recordings in every test format. No sign-up. Every question has a transcript, a translation and an explanation. ${updEn}`,
           nav: navLinks(listeningId, true),
         },
         zh: {
           title: `JLPT ${level} 听力练习 - ${recs} 段在线听力题，带音频、原文和解析`,
           desc: `免费 JLPT ${level} 听力在线练习：${recs} 段录音，覆盖真考的全部听力题型，可反复播放，答完看带振假名和翻译的原文，每个选项都有解析。`,
           h1: `JLPT ${level} 听力练习`, crumb: `${level} 听力`,
-          lead: `${level} 听力的全部题型，答完看原文和解析。`,
+          lead: `免费 ${level} 听力练习，${recs} 段录音，覆盖全部题型，不用注册。每题都有原文、翻译和解析。${updZh}`,
           nav: navLinks(listeningId, false),
         },
       };
@@ -117,32 +124,32 @@ async function run(site) {
         passages: Object.fromEntries(Object.entries(practice.passages || {}).filter(([id]) => pIds.has(id))) });
       (partSrc[level] = partSrc[level] || {})[p.group] = subSrc;
       const pageMeta = p.id === "grammar" ? {
-        en: { title: `JLPT ${level} Grammar Practice — ${plus(subQs.length)} Free Questions with Explanations`,
-          desc: `Free JLPT ${level} grammar practice: ${subQs.length} exam-style questions — fill in the blank, ${level === "N1" ? "" : "particles, "}sentence order (★) and text grammar — with every option explained. No sign-up.`,
+        en: { title: `JLPT ${level} Grammar Practice — ${plus(own(subQs))} Free Questions with Explanations`,
+          desc: `Free JLPT ${level} grammar practice: ${own(subQs)} exam-style questions — fill in the blank, ${level === "N1" ? "" : "particles, "}sentence order (★) and text grammar — with every option explained. No sign-up.`,
           h1: `JLPT ${level} Grammar Practice`, crumb: `${level} Grammar practice`,
-          lead: `Every grammar item type of the ${level}, each explained and linked to its lesson.`, nav: navLinks(pageId, true) },
-        zh: { title: `JLPT ${level} 语法练习 - ${plus(subQs.length)} 道在线语法题，附详细解析`,
-          desc: `免费 JLPT ${level} 语法在线练习：${subQs.length} 道仿真题，覆盖语法选择、${level === "N1" ? "" : "助词填空、"}句子排序（★）和文章语法，每个选项都有解析，并链到对应课文。`,
+          lead: `Free ${level} grammar practice: ${own(subQs)} questions in every test format. No sign-up. Each is explained and linked to its lesson. ${updEn}`, nav: navLinks(pageId, true) },
+        zh: { title: `JLPT ${level} 语法练习 - ${plus(own(subQs))} 道在线语法题，附详细解析`,
+          desc: `免费 JLPT ${level} 语法在线练习：${own(subQs)} 道仿真题，覆盖语法选择、${level === "N1" ? "" : "助词填空、"}句子排序（★）和文章语法，每个选项都有解析，并链到对应课文。`,
           h1: `JLPT ${level} 语法练习`, crumb: `${level} 语法练习`,
-          lead: `${level} 语法的全部题型，每题都有解析，并链到对应的课文。`, nav: navLinks(pageId, false) },
+          lead: `免费 ${level} 语法练习，${own(subQs)} 道题，覆盖全部题型，不用注册。每题都有解析，并链到对应的课文。${updZh}`, nav: navLinks(pageId, false) },
       } : reading ? {
         en: { title: `JLPT ${level} Reading Practice — ${pIds.size} Free Passages with Translations`,
           desc: `Free JLPT ${level} reading practice: ${pIds.size} original passages in every test format, with full translations and every option explained. No sign-up.`,
           h1: `JLPT ${level} Reading Practice`, crumb: `${level} Reading`,
-          lead: `Every reading format of the ${level}, with explanations and full translations.`, nav: navLinks(pageId, true) },
+          lead: `Free ${level} reading practice: ${pIds.size} original passages in every test format. No sign-up. Each has a full translation, and every question is explained. ${updEn}`, nav: navLinks(pageId, true) },
         zh: { title: `JLPT ${level} 阅读练习 - ${pIds.size} 篇在线阅读题，带全文翻译和解析`,
           desc: `免费 JLPT ${level} 阅读在线练习：${pIds.size} 篇原创文章，覆盖真考的全部阅读题型，答完看全文翻译，每个选项都有解析。`,
           h1: `JLPT ${level} 阅读练习`, crumb: `${level} 阅读`,
-          lead: `${level} 阅读的全部题型，答完看解析和全文翻译。`, nav: navLinks(pageId, false) },
+          lead: `免费 ${level} 阅读练习，${pIds.size} 篇原创文章，覆盖全部题型，不用注册。每篇都有全文翻译，每题都有解析。${updZh}`, nav: navLinks(pageId, false) },
       } : {
-        en: { title: `JLPT ${level} Vocabulary Practice — ${plus(subQs.length)} Free Kanji & Word Questions`,
-          desc: `Free JLPT ${level} vocabulary practice: ${subQs.length} exam-style questions on kanji readings, writing and word use, with every option explained. No sign-up.`,
+        en: { title: `JLPT ${level} Vocabulary Practice — ${plus(own(subQs))} Free Kanji & Word Questions`,
+          desc: `Free JLPT ${level} vocabulary practice: ${own(subQs)} exam-style questions on kanji readings, writing and word use, with every option explained. No sign-up.`,
           h1: `JLPT ${level} Vocabulary Practice`, crumb: `${level} Vocabulary`,
-          lead: `Kanji readings, writing, word choice and more, every option explained.`, nav: navLinks(pageId, true) },
-        zh: { title: `JLPT ${level} 词汇练习 - ${plus(subQs.length)} 道文字词汇在线题，附详细解析`,
-          desc: `免费 JLPT ${level} 文字词汇在线练习：${subQs.length} 道仿真题，覆盖汉字读音、汉字写法和词语运用，每个选项都有解析。`,
+          lead: `Free ${level} vocabulary practice: ${own(subQs)} questions on kanji readings, writing and word choice. No sign-up. Every option is explained. ${updEn}`, nav: navLinks(pageId, true) },
+        zh: { title: `JLPT ${level} 词汇练习 - ${plus(own(subQs))} 道文字词汇在线题，附详细解析`,
+          desc: `免费 JLPT ${level} 文字词汇在线练习：${own(subQs)} 道仿真题，覆盖汉字读音、汉字写法和词语运用，每个选项都有解析。`,
           h1: `JLPT ${level} 词汇练习`, crumb: `${level} 词汇`,
-          lead: `汉字读音、写法、选词等全部题型，每题都有解析。`, nav: navLinks(pageId, false) },
+          lead: `免费 ${level} 词汇练习，${own(subQs)} 道题，包括汉字读音、写法、选词等题型，不用注册。每题都有解析。${updZh}`, nav: navLinks(pageId, false) },
       };
       for (const lang of PAGE_LANGS) {
         writeLangPage(pageId, lang, localizePage(renderQuiz(lang, withAbout(pageMeta[lang.code], level, p.id, lang.code === "en", quizBundles[level], langVariant(pageId, lang).url), langVariant(pageId, lang), level, `data-src="${subSrc[lang.code]}"`, subSrc[lang.code]), lang, localizedPageIds));
@@ -654,14 +661,14 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
         title: `JLPT ${level} Mock Test — ${mockTitle(true)}`,
         desc: `Free timed JLPT ${level} mock test in the real format${hasCk ? ", listening included" : ""}: an estimated score against the pass marks and every question explained.`,
         h1: `JLPT ${level} Mock Test`, crumb: `${level} Mock test`,
-        lead: `The real test's order and timing. Submit for an estimated score and every explanation.`,
+        lead: `${mocks.length} free timed ${level} mock tests in the real order and timing${mockFull ? ", listening included" : ""}. No sign-up. Submit for an estimated score and an explanation of every question. ${updEn}`,
         nav: navLinks(mockId, true),
       },
       zh: {
         title: `JLPT ${level} 模拟题在线测试（免费）- ${mockTitle(false)}`,
         desc: `免费 JLPT ${level} 在线模拟考：按真题结构和时间出题（文字词汇、语法、阅读${hasCk ? "、听力" : ""}），交卷后估算分数、对照合格线，按题型分析，每道题都有解析。`,
         h1: `JLPT ${level} 模拟题`, crumb: `${level} 模拟题`,
-        lead: `按真考的顺序和时间作答，交卷后估分、看解析。`,
+        lead: `免费 ${level} 模拟题 ${mocks.length} 套，按真考的顺序和时间作答${mockFull ? "，含听力" : ""}，不用注册。交卷后估分，每题都有解析。${updZh}`,
         nav: navLinks(mockId, false),
       },
     };
