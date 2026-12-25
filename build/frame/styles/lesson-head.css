@@ -78,7 +78,7 @@ summary:hover { color: var(--link); }
   .site-footer nav { gap: 0; }
   .site-footer nav a { display: inline-flex; align-items: center; min-height: 40px; }
 }
-/* /about/: the long privacy sections are folded (build/read/about.js) */
+/* Folded sections: /about/ (how it works, privacy) and the older entries of /changelog/ (build/read/about.js) */
 .ab-fold { background: none; border: 0; border-top: 1px solid var(--border); border-radius: 0; margin: 0; padding: 0; }
 .ab-fold:not(:has(+ .ab-fold)) { border-bottom: 1px solid var(--border); }
 .ab-fold > summary { padding: .9rem 0; cursor: pointer; }

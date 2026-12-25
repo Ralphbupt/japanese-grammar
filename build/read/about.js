@@ -17,6 +17,11 @@ const aboutMdPath = path.join(ROOT, "pages/about.md");
 // ─── Changelog (/changelog/, pages/changelog.md): notable updates, newest first ───
 const changelogMdPath = path.join(ROOT, "pages/changelog.md");
 
+// A folded section (.ab-fold) opens when its address is asked for.
+const FOLD_JS = `<script>(function(){function o(){var d=document.getElementById(decodeURIComponent(location.hash.slice(1)));d=d&&d.closest('.ab-fold');if(d){d.open=true;d.scrollIntoView()}}o();addEventListener('hashchange',o)})()</script>`;
+// The changelog shows its newest entries, the older ones are folded one by one (owner, 2026-12-26).
+const CHANGES_OPEN = 3;
+
 async function run(site) {
   const { marked, sidebarMarkupHtml, totalPoints, totalLessons, localizedPageIds } = site;
 
@@ -50,7 +55,7 @@ async function run(site) {
     const aboutHtml = (await bilingualMdHtml(aboutMd)).replace(
       /(?:<p>)?<a id="([a-z-]+)"><\/a>(?:<\/p>)?\s*(<h2[\s\S]*?<\/h2>)([\s\S]*?)(?=(?:<p>)?<a id="|<h2|$)/g,
       (all, id, h2, body) => FOLD.includes(id) ? (folded++, `<details class="ab-fold" id="${id}"><summary>${h2}</summary>${body}</details>\n`) : all
-    ) + `<script>(function(){function o(){var d=document.getElementById(decodeURIComponent(location.hash.slice(1)));d=d&&d.closest('.ab-fold');if(d){d.open=true;d.scrollIntoView()}}o();addEventListener('hashchange',o)})()</script>`;
+    ) + FOLD_JS;
     if (folded !== FOLD.length) throw new Error(`about.md: ${folded} of ${FOLD.length} folded sections found`);
     const aboutMeta = {
       en: {
@@ -179,7 +184,11 @@ ${AI_SCRIPT}
   }
   let changelogGenerated = false;
   if (aboutPageGenerated && fs.existsSync(changelogMdPath)) {
-    const html = await bilingualMdHtml(fs.readFileSync(changelogMdPath, "utf-8"));
+    let nth = 0;
+    const html = (await bilingualMdHtml(fs.readFileSync(changelogMdPath, "utf-8"))).replace(
+      /(<h2[\s\S]*?<\/h2>)([\s\S]*?)(?=<h2|$)/g,
+      (all, h2, body) => ++nth <= CHANGES_OPEN ? all : `<details class="ab-fold"><summary>${h2}</summary>${body}</details>\n`
+    ) + FOLD_JS;
     const meta = {
       en: { title: "What's New on jpnotes.dev — Changelog", desc: "Notable updates to jpnotes.dev, newest first: new lessons and grammar points, practice questions, mock tests, listening and study tools for JLPT N5–N1.",
         keywords: "jpnotes.dev changelog, what's new, JLPT practice updates", name: "What's New on jpnotes.dev", site: "jpnotes.dev", crumb: "What's New" },
