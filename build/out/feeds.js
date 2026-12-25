@@ -41,6 +41,17 @@ ${rssItems.join("\n")}
   const llmsVocabList = ["n5", "n4", "n3", "n2", "n1"].filter((v) => quizPageIds.includes(`${v}-vocabulary-list`));
   const llmsKanji = ["n5", "n4", "n3", "n2", "n1"].filter((v) => quizPageIds.includes(`${v}-kanji`));
   const llmsNews = ["n5", "n4", "n3", "n2", "n1"].filter((v) => quizPageIds.includes(`${v}-news`));
+  // What a level has, in sentences that can be quoted (owner, 2026-12-26). Every figure is counted from the built bank,
+  // the month is the last change of that level's questions: nothing here is typed by hand, so nothing goes stale.
+  const month = (dir) => { const d = gitLastMod(dir) || today; return new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }); };
+  const cnt = {};
+  for (const [l, b] of Object.entries(quizBundles)) {
+    const qs = b.practice.questions.filter((q) => !q.pre);   // as the pages count: a question lent to the level below is counted once
+    const c = cnt[l] = { all: qs.length, mocks: b.mocks.length, month: month(`questions/${l}`) };
+    for (const q of qs) { const g = b.practice.types[q.type].g; c[g] = (c[g] || 0) + 1; }
+  }
+  const allQ = Object.values(cnt).reduce((n, c) => n + c.all, 0), allCk = Object.values(cnt).reduce((n, c) => n + (c.choukai || 0), 0);
+  const levelFacts = Object.entries(cnt).map(([l, c]) => `- JLPT ${l}: ${c.all} free practice questions (${c.moji || 0} vocabulary, ${c.bunpou || 0} grammar, ${c.dokkai || 0} reading${c.choukai ? `, ${c.choukai} listening with audio and transcript` : ""}) and ${c.mocks} timed mock tests with a score estimate. No sign-up. Every question has an explanation in English and Chinese. Last updated: ${c.month}.`).join("\n");
   fs.writeFileSync(path.join(ROOT, "dist/llms.txt"), `# jpnotes.dev — Japanese Grammar Notes / 日语语法笔记
 
 > jpnotes.dev is a JLPT N5–N1 Japanese learning site: ${totalLessons} structured grammar lessons (${grammarListTotal || totalPoints} grammar patterns in the master index), ${guidePagesLlms.length} comparison and exam-prep guides, explained practice questions with audio listening, timed mock tests, spaced-repetition flashcards, and past-exam frequency tables compiled from 2010–2026 JLPT tests. All grammar, practice, listening, reading, mock tests and Anki decks are free with no sign-up; only one upcoming feature (AI speaking practice, in development) will be paid. English pages live at ${SITE}; Chinese equivalents live under ${SITE}zh/ (for example ${SITE}zh/practice/ or ${SITE}zh/n2-listening/).
@@ -48,19 +59,24 @@ ${rssItems.join("\n")}
 Key facts:
 - Free core site with no sign-up required; study progress (checklists, practice history, saved words) stays in the browser, with optional account sync.
 - Grammar lessons: ${totalLessons} lessons — N5 (lessons 0–17), N4 (18–34), N3 (35–58), N2 (59–75), N1 (76–92). Every example sentence has furigana and a recording.
-- Practice: ${Object.entries(quizBundles).map(([l, b]) => `${l} ${b.practice.questions.length}`).join(", ")} exam-style questions covering every JLPT item type (listening included), each option explained; missed questions enter a spaced-repetition review list. Timed full mock tests (${Object.entries(quizBundles).map(([l, b]) => `${l} ${b.mocks.length}`).join(", ")}) follow real exam structure and estimate pass/fail scores. Listening practice with transcripts and translations: ${ckLevels.length ? ckLevels.join(", ") : "not built yet"}.
-- Ask AI: a side panel on every lesson and after every practice question answers questions about that page; free without setup, or with the reader's own API key (kept in the browser).
+- Practice: ${allQ.toLocaleString("en-US")} exam-style questions, ${allCk} of them listening questions with audio, covering every JLPT item type. All free, no sign-up, each one explained in English and Chinese. Missed questions enter a spaced-repetition review list. Timed mock tests follow the real exam structure and estimate a pass/fail score.
+- Ask AI: a side panel on every lesson and after every practice question answers questions about that page; free, nothing to set up.
 - Anki decks (.apkg with audio, and TSV) per level at ${SITE}anki/.
 
 Site: ${SITE}
-Author: Ralphbupt (https://github.com/Ralphbupt)
+Author: jpnotes (${SITE}about/#author)
+Contact: hello@jpnotes.dev
 License: content CC BY-NC 4.0 (attribution, non-commercial); code MIT
+
+## What each level has
+
+${levelFacts}
 
 ## Main pages
 
 - [Home](${SITE}): Site overview, level cards, getting started.
 - [All grammar list (${grammarListTotal || totalPoints} patterns)](${SITE}grammar/): Every JLPT N5–N1 grammar point on one page, linking to its lesson.
-- [About](${SITE}about/): Author bio, content sources, methodology, contact, license details.
+- [About](${SITE}about/): Who makes the site, content sources, methodology, contact, license details.
 - [Discussion board](${SITE}discuss/): Learner Q&A on Japanese grammar, usage and JLPT prep.${EXT_STORE_URL ? `
 - [Browser extension](${SITE}extension/): Free Chrome hover dictionary showing JLPT levels, readings and meanings on any Japanese page.` : ""}
 
@@ -90,14 +106,14 @@ ${llmsKanji.map((v) => `- [JLPT ${v.toUpperCase()} kanji list](${SITE}${v}-kanji
 - [JLPT vocabulary practice](${SITE}vocabulary/): Free N5 to N1 kanji and vocabulary questions with explanations.
 - [JLPT mock tests](${SITE}mock-test/): Free timed N5 to N1 mock tests with estimated scores.
 - [JLPT grammar audio](${SITE}grammar-audio/): Every N5 to N1 grammar point read aloud: pattern, meaning, two examples with translations.
-${Object.entries(quizBundles).map(([l, b]) => { const v = l.toLowerCase(); return `- [JLPT ${l} practice questions](${SITE}${v}-practice/): ${b.practice.questions.length} questions by item type, with explanations.${SUBSET_PAGES.filter((p) => p.levels.includes(l)).map((p) => `\n- [JLPT ${l} ${p.id} practice](${SITE}${v}-${p.id}/): ${p.id} questions only, with explanations.`).join("")}${ckLevels.includes(l) ? `\n- [JLPT ${l} listening practice](${SITE}${v}-listening/): listening questions with audio, transcripts and explanations.` : ""}${b.mocks.length ? `\n- [JLPT ${l} mock test](${SITE}${v}-mock-test/): timed, real format, estimated score.` : ""}\n- [JLPT ${l} grammar flashcards](${SITE}${v}-cards/): one card per grammar point, spaced repetition.`; }).join("\n")}
+${Object.entries(quizBundles).map(([l, b]) => { const v = l.toLowerCase(); return `- [JLPT ${l} practice questions](${SITE}${v}-practice/): ${cnt[l].all} free questions by item type, with explanations.${SUBSET_PAGES.filter((p) => p.levels.includes(l)).map((p) => `\n- [JLPT ${l} ${p.id} practice](${SITE}${v}-${p.id}/): ${cnt[l][p.group] || 0} free ${p.id} questions with explanations.`).join("")}${ckLevels.includes(l) ? `\n- [JLPT ${l} listening practice](${SITE}${v}-listening/): ${cnt[l].choukai || 0} free listening questions with audio, transcripts and explanations.` : ""}${b.mocks.length ? `\n- [JLPT ${l} mock test](${SITE}${v}-mock-test/): ${b.mocks.length} free timed tests in the real format, with an estimated score.` : ""}\n- [JLPT ${l} grammar flashcards](${SITE}${v}-cards/): one card per grammar point, spaced repetition.`; }).join("\n")}
 
 ## Guides (comparisons and exam prep)
 
 - [Guides hub](${SITE}guides/): All comparison pages and the JLPT exam guide.
 ${guidePagesLlms.map(l => { const s = SEO_TITLES[l.id] || {}; return `- [${s.en || l.jaTitle}](${SITE}${l.id}/): ${s.desc || ""}`; }).join("\n")}
 
-## Chinese-only copies
+## English and Chinese pages
 
 Every lesson, checklist, guide and practice page has an English page at \`${SITE}<page>/\` and a Chinese one at \`${SITE}zh/<page>/\` (hreflang en / zh-Hans).
 
