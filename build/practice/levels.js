@@ -450,7 +450,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
     // and the example of each word go to dist/quiz/wx/{lv}-{chunk}.{lang}.json (WL_CH words a
     // file, in study order), and dist/quiz/{lv}-wl.{lang}.json = { word: [reading, meaning] } is
     // for the pages that show a word started here (its progress entry carries neither).
-    // Not public yet (WORDS_PUBLIC), and not on the live site at all without WORDS_LIVE.
+    // WORDS_PUBLIC = false keeps it out of search engines; without WORDS_LIVE there is no such page at all.
     if (WORDS_LIVE) {
       const TIERS = studyTiers(lv), WL = TIERS.flat(), n = WL.length, askedN = TIERS[0].length, testOnly = WL.filter((x) => x.src === "test").length, noZh = WL.filter((x) => x.nozh).length;
       const WL_CH = 200, WL_G = 20;

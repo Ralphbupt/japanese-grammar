@@ -58,9 +58,9 @@ const ARTICLE_LEVELS = { n5: "N5-N4", n4: "N4-N3", n3: "N3-N2", n2: "N3-N2", n1:
 // the page the 口语 row leads to, and the row's `tag`. When it opens: point the row at /speak/, drop both.
 const SPEAK_DEV = true;
 const GUIDE_LEVELS = ["N5", "N4", "N3", "N2", "N1"];
-// A level's whole word list (/n3-words/, lib/word-list.js). false = built, linked from the sidebar and the
-// vocabulary tabs, but noindex and out of the sitemap: set it once every word has a meaning of our own.
-const WORDS_PUBLIC = false;
+// A level's whole word list (/n3-words/, lib/word-list.js): open to search engines since 2026-12-27 (the owner).
+// false = built and linked, but noindex and out of the sitemap.
+const WORDS_PUBLIC = true;
 // On the live site since 2026-12-19 (the owner's OK after the blind review and the listening check
 // of every clip). WORDS_LIVE=0 builds the site without them: no /{lv}-words/ page or data, the
 // sidebar's 单词学习 row goes to the tested-word list, and /words/ has no line of

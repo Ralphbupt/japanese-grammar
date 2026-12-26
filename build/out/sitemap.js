@@ -48,6 +48,7 @@ function run(site) {
     if (newsDate[id]) return newsDate[id];
     let m;
     if ((m = id.match(/^n([1-5])-kanji$/))) return gitLastModTime(`questions/kanji/n${m[1]}.json`) || today;
+    if ((m = id.match(/^n([1-5])-words$/))) return gitLastModTime(`questions/word-list/n${m[1]}.json`) || today;
     if ((m = id.match(/^n([1-5])-vocabulary-list$/))) return gitLastModTime(`questions/vocab-list/n${m[1]}.json`) || today;
     if (/^n[1-5]-grammar-audio$/.test(id) || id === "grammar-audio") return gitLastModTime("questions/grammar-audio") || today;
     if ((m = id.match(/^n([1-5])-cards$/))) return gitLastModTime(`grammar/N${m[1]}`) || today;
