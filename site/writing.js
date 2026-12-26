@@ -10,10 +10,7 @@
  * the later switch wins on every device) and sync.js then carries the texts in the synced progress
  * (writingState() there); unticked, the texts leave the account's copy and stay here.
  * AI 批改 needs a sign-in: signed out, the button opens the account dialog (GA account_prompt from =
- * writing) and the text stays; the relay checks the session too.
- * GA writing_view {n, done} / writing_open {id} / writing_type {id} / writing_ai {id, n} /
- * writing_model {id, n} / writing_hints {id} / writing_filter {f: all|use|essay} /
- * writing_sync {on}. */
+ * writing) and the text stays; the relay checks the session too. */
 (function () {
   var app = document.getElementById('wr-app');
   if (!app) return;
@@ -88,7 +85,6 @@
     if (x.m && count(x.text)) document.getElementById('wr-model').hidden = false;
     var y = app.getBoundingClientRect().top; if (y < 0 || y > innerHeight / 2) window.scrollTo(0, Math.max(0, scrollY + y - 70));
     watchLogin();
-    if (!quiet) ev('writing_open', { id: p.id });
   }
   function meter() {
     var ta = document.getElementById('wr-text'), n = count(ta.value), el = document.getElementById('wr-n'), p = cur;
@@ -111,7 +107,6 @@
   app.addEventListener('input', function (e) {
     if (e.target.id !== 'wr-text' || !cur) return;
     var id = cur.id, v = e.target.value; meter();
-    if (!typed[id] && count(v) >= 5) { typed[id] = 1; ev('writing_type', { id: id }); }
     clearTimeout(saveT); saveT = setTimeout(function () { put(id, { text: v }); }, 400);
   });
   app.addEventListener('click', function (e) {
@@ -119,7 +114,7 @@
     var ta = document.getElementById('wr-text'), n = count(ta.value), a = b.getAttribute('data-act'), p = cur, x = ld()[p.id] || {};
     if (tooShort(n)) return;
     clearTimeout(saveT);
-    if (a === 'model') { put(p.id, { text: ta.value, m: 1 }); var md = document.getElementById('wr-model'); md.hidden = false; md.scrollIntoView({ behavior: 'smooth', block: 'start' }); ev('writing_model', { id: p.id, n: n }); }
+    if (a === 'model') { put(p.id, { text: ta.value, m: 1 }); var md = document.getElementById('wr-model'); md.hidden = false; md.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     if (a === 'ai' && window.jpAI && !signedIn()) {
       put(p.id, { text: ta.value });
       try { sessionStorage.setItem('jp_login_from', 'writing'); } catch (e2) {}
@@ -132,7 +127,6 @@
       var ctx = [t('【级别】', '[Level] ') + LV, t('【题目】', '[Task] ') + p.task + (p.jaPlain ? '\n' + p.jaPlain : ''), t('【长度】', '[Length] ') + p.len[0] + '–' + p.len[1] + t(' 字', ' characters'),
         t('【好答案要做到】', '[A good answer] ') + p.points.join(t('；', '; ')), t('【参考范文】', '[Model answer]') + '\n' + p.model.plain, t('【学习者写的】', '[The learner wrote]') + '\n' + ta.value.trim()].join('\n\n');
       window.jpAI.explain(ctx, t('请批改我写的这篇。', 'Please correct my text.'), p.id);
-      ev('writing_ai', { id: p.id, n: n });
     }
   });
   // 全部 / 实用场景 / 作文: the list's filter (kept in this browser)
@@ -141,7 +135,6 @@
     [].forEach.call(flt.querySelectorAll('button'), function (b) { b.classList.toggle('on', b.getAttribute('data-f') === f); });
     [].forEach.call(app.querySelectorAll('.wr-list li'), function (li) { li.hidden = f !== 'all' && li.getAttribute('data-g') !== f; });
     try { localStorage.setItem('jp_writing_f', f); } catch (e) {}
-    if (!quiet) ev('writing_filter', { f: f });
   }
   if (flt) {
     flt.addEventListener('click', function (e) { var b = e.target.closest('button[data-f]'); if (b) filter(b.getAttribute('data-f')); });
@@ -155,7 +148,6 @@
     if (ta && cur) { clearTimeout(saveT); put(cur.id, { text: ta.value }); }
     if (window.jpSync) window.jpSync.changed();
     e.target.closest('.wr-saved').innerHTML = savedHtml();
-    ev('writing_sync', { on: on ? 1 : 0 });
   });
   // sync.js brought the switch or texts from another device
   document.addEventListener('jp-writing', function () {
@@ -164,12 +156,11 @@
     if (sv) sv.innerHTML = savedHtml();
     if (ta && cur && document.activeElement !== ta) { var x = ld()[cur.id]; if (x && typeof x.text === 'string' && x.text !== ta.value) { ta.value = x.text; meter(); } }
   });
-  app.addEventListener('toggle', function (e) { if (cur && e.target.classList && e.target.classList.contains('wr-hints') && e.target.open) ev('writing_hints', { id: cur.id }); }, true);
   addEventListener('hashchange', route);
   addEventListener('pagehide', function () { var ta = document.getElementById('wr-text'); if (ta && cur) put(cur.id, { text: ta.value }); });
 
   app.classList.add('wr-js');
   if (signedIn()) addEventListener('load', function () { if (window.jpSync && window.jpSync.now) window.jpSync.now(); });
-  ev('writing_view', { n: app.querySelectorAll('.wr-list a').length, done: marks() });
+  marks();
   fetch(app.getAttribute('data-src')).then(function (r) { return r.json(); }).then(function (d) { D = d; route(); }).catch(function () {});
 })();

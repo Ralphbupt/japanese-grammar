@@ -91,5 +91,13 @@
   }
   window.jpTrad = { on: function () { return active; }, set: set, text: function (s, ja) { return active && showsZh() ? text(String(s), ja) : s; }, fold: fold, conv: text };   // conv: whatever is shown (the app's tools)
   function start() { set(true); html.classList.remove('trad-wait'); }
+  // Who reads in 繁體, once a day: picked it, or given it for the browser's language (which the menu's event doesn't tell).
+  if (window.addEventListener) window.addEventListener('load', function () { setTimeout(function () {
+    try {
+      var d = new Date().toDateString(), p = JSON.parse(localStorage.getItem('jp_grammar_prefs') || '{}');
+      if (!active || !showsZh() || !window.gaEvent || localStorage.getItem('jp_trad_d') === d) return;
+      localStorage.setItem('jp_trad_d', d); window.gaEvent('trad_read', { how: p.tw ? 'pick' : 'auto' });
+    } catch (e) {}
+  }, 3000); });
   if (html.hasAttribute('data-trad')) start();
 })();
