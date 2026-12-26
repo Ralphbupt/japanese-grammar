@@ -17,7 +17,8 @@
       '<div class="tc-langsel"><button type="button" class="tc-pill tc-lang" id="tc-lang" aria-haspopup="menu" aria-expanded="false" aria-controls="tc-lang-menu" aria-label="界面语言 / Language" title="界面语言 / Language">' +
         GLOBE_ICON + '<span class="js-lang-cur">EN</span>' + CHEV_ICON + '</button>' +
         '<div class="tc-lang-menu" id="tc-lang-menu" role="menu" aria-label="界面语言 / Language" hidden>' +
-          '<button type="button" role="menuitemradio" data-lang="zh" lang="zh-Hans" aria-checked="false"><span>简体中文</span>' + CHECK_ICON + '</button>' +
+          '<button type="button" role="menuitemradio" data-lang="zh" data-trad="no" lang="zh-Hans" aria-checked="false"><span>简体中文</span>' + CHECK_ICON + '</button>' +
+          '<button type="button" role="menuitemradio" data-lang="tw" data-trad="no" lang="zh-Hant" aria-checked="false"><span>繁體中文</span>' + CHECK_ICON + '</button>' +
           '<button type="button" role="menuitemradio" data-lang="en" lang="en" aria-checked="false"><span>English</span>' + CHECK_ICON + '</button>' +
         '</div></div>' +
       // Account, and with it everything set once and left alone: share.
@@ -34,7 +35,7 @@
     langMenu(bar);
   }
   // The language selector's menu: opens under its button, closes on a choice, a click outside, Esc or Tab;
-  // arrow keys move between the two languages.
+  // arrow keys move between the languages.
   function langMenu(bar) {
     var btn = bar.querySelector('#tc-lang'), menu = bar.querySelector('#tc-lang-menu'); if (!btn || !menu) return;
     var items = [].slice.call(menu.querySelectorAll('[role="menuitemradio"]'));
@@ -47,7 +48,7 @@
     menu.addEventListener('click', function (e) {
       var it = e.target.closest('[role="menuitemradio"]'); if (!it) return;
       open(false); btn.focus();
-      if ((it.getAttribute('data-lang') === 'en') !== isEnUi()) toggleLang();
+      setLang(it.getAttribute('data-lang'));
     });
     menu.addEventListener('keydown', function (e) {
       var i = items.indexOf(document.activeElement);
@@ -88,7 +89,7 @@
             '</li>' +
             '<li class="settings-row">' +
               '<div class="settings-label"><span class="lang-zh">界面语言</span><span class="lang-en">Language</span></div>' +
-              '<div class="settings-seg" role="group"><button type="button" class="js-lang-set" data-lang="zh">中文</button><button type="button" class="js-lang-set" data-lang="en">English</button></div>' +
+              '<div class="settings-seg" role="group"><button type="button" class="js-lang-set" data-lang="zh" data-trad="no">简体</button><button type="button" class="js-lang-set" data-lang="tw" data-trad="no">繁體</button><button type="button" class="js-lang-set" data-lang="en">English</button></div>' +
             '</li>' +
             // Analytics on / off (2026-12-03): readers in Europe answer a bar first (GTAG_DEFERRED), anyone can change it here.
             '<li class="settings-row">' +
@@ -118,7 +119,7 @@
       });
     }
     overlay.querySelectorAll('.js-lang-set').forEach(function (b) {
-      b.addEventListener('click', function () { if ((b.getAttribute('data-lang') === 'en') !== isEnUi()) toggleLang(); });
+      b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
     });
     wireControls(overlay);
     built = true;

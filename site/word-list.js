@@ -72,10 +72,11 @@
   var top = document.getElementById('wl-top'), run = document.getElementById('wl-run'), listBox = document.getElementById('wl-list');
   var qIn = document.getElementById('wl-q'), res = document.getElementById('wl-res');
   var WD = [];
+  function fold(t) { return window.jpTrad ? jpTrad.fold(t) : t; }   // 繁體 typed or shown finds 简体
   [].forEach.call(listBox.querySelectorAll('.wl-ws li'), function (li) {
     var b = li.querySelector('b'), r = li.querySelector('i'), m = li.querySelector('span'), i = +li.getAttribute('data-i');
     WD[i] = { i: i, w: b.textContent, r: r ? r.textContent : b.textContent, m: m ? m.textContent : '', n: +li.getAttribute('data-n') || 0,
-      text: (b.textContent + ' ' + (r ? r.textContent : '') + ' ' + (li.getAttribute('data-a') || '') + ' ' + (m ? m.textContent : '')).toLowerCase() };
+      text: fold(b.textContent + ' ' + (r ? r.textContent : '') + ' ' + (li.getAttribute('data-a') || '') + ' ' + (m ? m.textContent : '')).toLowerCase() };
   });
   var units = [].slice.call(listBox.querySelectorAll('.wl-u'));
   var W = {}, R = null, DX = {};
@@ -340,7 +341,7 @@
   // ---- search ----
   var qT = 0;
   function search() {
-    var q = qIn.value.trim().toLowerCase();
+    var q = fold(qIn.value.trim().toLowerCase());
     listBox.classList.toggle('wl-searching', !!q);
     if (!q) { res.hidden = true; res.innerHTML = ''; return; }
     var hits = WD.filter(function (x) { return x.text.indexOf(q) >= 0; });

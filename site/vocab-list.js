@@ -36,7 +36,8 @@
   var PER = 50, pages = Math.ceil(its.length / PER), pg = Math.min(pages - 1, +ls.get('jp_vl_pg') || 0);
   function paged() { return filter === 'all' && !query; }
   // search text per word: the word, its reading, its meaning
-  var hay = its.map(function (s, i) { return (W[i] + ' ' + s.querySelector('.vl-r').textContent + ' ' + s.querySelector('.ga-m').textContent).toLowerCase(); });
+  function fold(t) { return window.jpTrad ? jpTrad.fold(t) : t; }   // 繁體 typed or shown finds 简体
+  var hay = its.map(function (s, i) { return (W[i] + ' ' + s.querySelector('.vl-r').textContent + ' ' + s.querySelector('.ga-m').textContent).toLowerCase(); }).map(fold);
   function setPage(k, scroll) {
     pg = Math.max(0, Math.min(pages - 1, k)); ls.set('jp_vl_pg', pg); paint();
     if (scroll) (paged() ? its[pg * PER] : ga).scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -119,7 +120,7 @@
   qin.addEventListener('input', function () {
     clearTimeout(qt);
     qt = setTimeout(function () {
-      var v = qin.value.trim().toLowerCase();
+      var v = fold(qin.value.trim().toLowerCase());
       if (/^\d+$/.test(v)) { query = ''; paint(); goTo(+v - 1); return; }
       query = v; paint();
       if (v) { var f = shown.indexOf(true); if (f >= 0) its[f].scrollIntoView({ behavior: 'smooth', block: 'center' }); }

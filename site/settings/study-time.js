@@ -83,10 +83,11 @@
     g.fillStyle = '#fff'; g.fillRect(x, y, z, z); g.fillStyle = ink;
     for (i = 0; i < n; i++) for (j = 0; j < n; j++) if (q.isDark(i, j)) { var l = Math.round(x + (j + 2) * k), t = Math.round(y + (i + 2) * k); g.fillRect(l, t, Math.round(x + (j + 3) * k) - l, Math.round(y + (i + 3) * k) - t); }
   }
+  function tw(s) { return window.jpTrad ? window.jpTrad.text(s) : s; }   // 繁體中文, where it is on
   function paper(H, sub, right, en, url) {
     var c = document.createElement('canvas'), g = c.getContext('2d');
     c.width = W; c.height = H;
-    var T = function (t, x, y, size, color, weight, align) { g.font = (weight || 400) + ' ' + size + 'px ' + F; g.fillStyle = color; g.textAlign = align || 'left'; g.fillText(t, x, y); return g.measureText(t).width; };
+    var T = function (t, x, y, size, color, weight, align) { g.font = (weight || 400) + ' ' + size + 'px ' + F; g.fillStyle = color; g.textAlign = align || 'left'; t = tw(t); g.fillText(t, x, y); return g.measureText(t).width; };
     var R = function (x, y, w, h, r, color) { g.fillStyle = color; g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.fill(); };
     // Japanese: a Japanese face, made smaller until it fits the width
     var J = function (t, x, y, size, max, color, weight, align) { do { g.font = (weight || 400) + ' ' + size + 'px ' + FJ; } while (g.measureText(t).width > max && (size -= 2) > 14); g.fillStyle = color; g.textAlign = align || 'left'; g.fillText(t, x, y); };

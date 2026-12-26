@@ -679,6 +679,7 @@ ${JSON.stringify({
     else if (t === 'light') document.documentElement.classList.add('theme-light');
   } catch (e) {}
 })();
+${require("./build/frame/trad").TRAD_HEAD_JS}
 </script>
 <style>
 :root {
@@ -816,7 +817,7 @@ ${cardCellsEn}
   function fromZh() { try { if (document.referrer.indexOf(location.origin + '/zh/') === 0) sessionStorage.setItem('jp_tab_zh', '1'); return sessionStorage.getItem('jp_tab_zh') === '1'; } catch(e) { return false; } }   // as on the home page (APP_PREFS_JS in build.js)
   var isEn = ('isEn' in prefs) ? prefs.isEn : !/^zh/i.test(navigator.language || '') && !fromZh();
   if (isEn) document.body.classList.add('lang-en');
-  document.documentElement.lang = isEn ? 'en' : 'zh-CN';   // both languages are in the page: say which one shows
+  document.documentElement.lang = isEn ? 'en' : document.documentElement.hasAttribute('data-trad') ? 'zh-Hant' : 'zh-CN';   // both languages are in the page: say which one shows
 })();
 // GA4, same property as the main site. The gtag stub queues events into
 // dataLayer immediately, so download clicks fired before the (deferred)

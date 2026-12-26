@@ -27,6 +27,7 @@ const CSP_META = `<meta http-equiv="Content-Security-Policy" content="default-sr
 // it and noindex. Local and LAN previews are left alone.
 const CLONE_GUARD = `<script>(function(){var h=location.hostname;if(/(^|\\.)jpnotes\\.dev$/.test(h)||/^(localhost|127\\.0\\.0\\.1|\\[::1\\]|10\\.|192\\.168\\.|172\\.(1[6-9]|2\\d|3[01])\\.)|\\.(local|localhost|test)$/.test(h)||location.protocol==='file:')return;var u='https://jpnotes.dev'+location.pathname;var c=document.querySelector('link[rel=canonical]');if(c)c.href=u;else{c=document.createElement('link');c.rel='canonical';c.href=u;document.head.appendChild(c);}var r=document.createElement('meta');r.name='robots';r.content='noindex';document.head.appendChild(r);document.addEventListener('DOMContentLoaded',function(){var zh=/^\\/zh\\//.test(location.pathname),d=document.createElement('div');d.setAttribute('style','position:sticky;top:0;z-index:9999;padding:.55rem 1rem;background:#e94560;color:#fff;font:14px/1.5 sans-serif;text-align:center');d.innerHTML=(zh?'这是 jpnotes.dev 的副本，内容可能已过时。最新版：':'This is a copy of jpnotes.dev and may be out of date. The original: ')+'<a style="color:#fff;font-weight:700" href="'+u+'">jpnotes.dev'+location.pathname+'</a>';document.body.insertBefore(d,document.body.firstChild);});})();</script>`;
 
+const { TRAD_HEAD_JS } = require("./trad");
 // Theme init script — runs synchronously in <head> before CSS evaluates,
 // so the saved theme class is on <html> before paint (no flash of wrong theme).
 // Default (no class) follows @media (prefers-color-scheme: dark).
@@ -51,6 +52,7 @@ const THEME_INIT_SCRIPT = `<script>
     }
   } catch (e) {}
 })();
+${TRAD_HEAD_JS}
 </script>`;
 
 // Apply saved furigana + language prefs without toggle UI (non-settings pages).
@@ -70,7 +72,7 @@ const APP_PREFS_JS = `(function(){
   // A page that carries both languages (the home page) says which one is showing: scripts that ask
   // the page's language (notes, the install card, the check-in picture) and browser extensions
   // read <html lang>, which the file gives as "en".
-  if (!forced) document.documentElement.lang = isEn ? 'en' : 'zh-CN';
+  if (!forced) document.documentElement.lang = isEn ? 'en' : document.documentElement.hasAttribute('data-trad') ? 'zh-Hant' : 'zh-CN';
 })();`;
 
 // <head> of single-language pages: a reader whose language is another one

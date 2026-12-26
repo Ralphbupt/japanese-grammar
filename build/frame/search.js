@@ -37,7 +37,7 @@ const SEARCH_JS = `<script>
     });
   }
   function render(q) {
-    q = (q || '').trim().toLowerCase();
+    q = (q || '').trim().toLowerCase(); if (window.jpTrad) q = jpTrad.fold(q);
     sel = -1;
     if (!idx) { results.innerHTML = '<li class="search-empty">加载中… / Loading…</li>'; return; }
     var m;

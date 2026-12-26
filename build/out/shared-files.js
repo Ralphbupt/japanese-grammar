@@ -28,6 +28,7 @@ function run(site) {
   console.log(`  Wrote search-index.json (${searchPoints.length} grammar points).`);
   fs.writeFileSync(path.join(ROOT, "dist", "ai-assistant.js"), AI_JS_BUNDLE, "utf-8");
   fs.writeFileSync(path.join(ROOT, "dist", "settings-modal.js"), require("../../site/settings").settingsSource(), "utf-8");
+  fs.writeFileSync(path.join(ROOT, "dist", "trad.js"), require("../frame/trad").TRAD_JS, "utf-8");
   // QR codes for the share menu's 微信扫一扫 (loaded only when it's opened).
   fs.copyFileSync(require.resolve("qrcode-generator/qrcode.js"), path.join(ROOT, "dist", "qrcode.js"));
   fs.cpSync(path.join(ROOT, "site", "kana"), path.join(ROOT, "dist", "kana"), { recursive: true });

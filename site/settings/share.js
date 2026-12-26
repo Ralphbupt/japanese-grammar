@@ -55,7 +55,7 @@
     var en = isEnUi(), base = o.url || pageUrl();
     // utm_medium = where it went (2026-12-03): native sheet, copy, text, qr, wechat (in-app), x, facebook, line, reddit.
     var mk = function (med) { return shareLink(base, med); };
-    var title = o.title || document.title, text = o.text || '';
+    var title = o.title || document.title, text = window.jpTrad ? window.jpTrad.text(o.text || '') : o.text || '';
     var src = o.src || 'page', page = location.pathname;
     var wechat = /MicroMessenger/i.test(navigator.userAgent), url = mk(wechat ? 'wechat' : 'copy');
     if (!wechat && navigator.share && window.matchMedia && matchMedia('(pointer: coarse)').matches) {

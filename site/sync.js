@@ -373,7 +373,8 @@
     var o = {}; for (var k in s) o[k] = s[k];
     var c = lsJson('jp_grammar_checks'), p = lsJson('jp_grammar_prefs');
     if (Object.keys(c).length) o.gchecks = c; else delete o.gchecks;
-    if ('isEn' in p || 'hideRuby' in p) o.ui = { hideRuby: !!p.hideRuby, isEn: 'isEn' in p ? !!p.isEn : null, t: p.uiT || 0 }; else delete o.ui;
+    if ('isEn' in p || 'hideRuby' in p || 'tw' in p) o.ui = { hideRuby: !!p.hideRuby, isEn: 'isEn' in p ? !!p.isEn : null, t: p.uiT || 0 }; else delete o.ui;
+    if (o.ui && 'tw' in p) o.ui.tw = p.tw ? 1 : 0;   // 繁體 | 简体 chosen; nothing chosen = the browser's language
     // Writing texts go along only while the reader's switch is on (writingState()).
     var won = +ls.get('jp_writing_on') || 0, w = lsJson('jp_writing'), wd = {};
     if (won > 0) Object.keys(w).forEach(function (id) { var x = w[id]; if (x && typeof x.text === 'string' && x.text.trim()) wd[id] = { t: x.t || 0, text: x.text.slice(0, 3000), m: x.m ? 1 : 0, ai: x.ai || 0 }; });
@@ -415,7 +416,7 @@
     }
     var p = lsJson('jp_grammar_prefs'), u = s.ui;
     if (u && u.t > (p.uiT || 0)) {
-      p.hideRuby = !!u.hideRuby; if (u.isEn != null) p.isEn = !!u.isEn; p.uiT = u.t;
+      p.hideRuby = !!u.hideRuby; if (u.isEn != null) p.isEn = !!u.isEn; if ('tw' in u) p.tw = u.tw; p.uiT = u.t;
       ls.set('jp_grammar_prefs', JSON.stringify(p));
       document.body.classList.toggle('hide-ruby', !!u.hideRuby);   // the language takes effect on the next page
     }

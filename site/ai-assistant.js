@@ -603,6 +603,7 @@
     track('ai_flag', { mode: QUIZ ? 'quiz' : GENERAL ? 'general' : 'lesson' });
   }
   function copyText(s, btn) {
+    if (window.jpTrad) s = jpTrad.text(s);
     var done = function () { var o = btn.textContent; btn.textContent = '✓ ' + t('已复制', 'Copied'); setTimeout(function () { btn.textContent = o; }, 1500); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(s).then(done, function () { legacyCopy(s); done(); });
     else { legacyCopy(s); done(); }

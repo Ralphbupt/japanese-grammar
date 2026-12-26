@@ -10,7 +10,7 @@
   var q = one('.gx-q'), clr = one('.gx-clr'), sel = one('.gx-ord'), only = one('.px-no'), none = one('.gx-none'), found = one('.px-found'), sec = one('.px-oth'), obtn = sec && sec.querySelector('h2 button'), src = document.getElementById('source'), ib = one('.px-ib');
   var ga = function (n, p) { p.lv = LV; if (window.gaEvent) window.gaEvent(n, p); };
   // what a search compares: as on the checklist (site/grammar-list.js)
-  var norm = function (t) { return t.normalize('NFKC').toLowerCase().replace(/[\s~〜～…・·.,、。/()[\]|「」-]/g, '').replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }); };
+  var norm = function (t) { return (window.jpTrad ? jpTrad.fold(t) : t).normalize('NFKC').toLowerCase().replace(/[\s~〜～…・·.,、。/()[\]|「」-]/g, '').replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }); };
   var plain = function (e, kana) {
     var c = e.cloneNode(true); $('rp', c).forEach(function (x) { x.remove(); });
     $('ruby', c).forEach(function (r) { var rt = $('rt', r).map(function (x) { var t = x.textContent; x.remove(); return t; }).join(''); r.textContent = kana ? rt : r.textContent; });

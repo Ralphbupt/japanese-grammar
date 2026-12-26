@@ -76,9 +76,9 @@
     document.querySelectorAll('.js-ruby-btn').forEach(function (b) { b.setAttribute('aria-pressed', hide ? 'false' : 'true'); });
     document.querySelectorAll('.js-lang-btn').forEach(function (b) { b.textContent = en ? '中文' : 'EN'; });
     // the header's selector names the language the page is in
-    document.querySelectorAll('.js-lang-cur').forEach(function (b) { b.textContent = en ? 'EN' : '中文'; });
-    document.querySelectorAll('#tc-lang-menu [role="menuitemradio"]').forEach(function (b) { b.setAttribute('aria-checked', (b.getAttribute('data-lang') === 'en') === en ? 'true' : 'false'); });
-    document.querySelectorAll('.js-lang-set').forEach(function (b) { b.setAttribute('aria-pressed', (b.getAttribute('data-lang') === 'en') === en ? 'true' : 'false'); });
+    document.querySelectorAll('.js-lang-cur').forEach(function (b) { b.textContent = en ? 'EN' : isTrad() ? '繁體' : '中文'; });
+    document.querySelectorAll('#tc-lang-menu [role="menuitemradio"]').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-lang') === uiLang() ? 'true' : 'false'); });
+    document.querySelectorAll('.js-lang-set').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === uiLang() ? 'true' : 'false'); });
     // Browser chrome follows a chosen theme; auto keeps the per-scheme metas.
     var bg = c === 'auto' ? '' : getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
     document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
@@ -161,7 +161,30 @@
   }
   if (document.readyState === 'complete') langPosBack(); else window.addEventListener('load', langPosBack);
 
-  function toggleLang() {
+  // 繁體中文 (site/trad/trad.js, build/frame/trad.js): the Chinese page in Taiwan's characters, in place.
+  function isTrad() { return document.documentElement.hasAttribute('data-trad'); }
+  function uiLang() { return isEnUi() ? 'en' : isTrad() ? 'tw' : 'zh'; }
+  function setTrad(on, done) {
+    var h = document.documentElement;
+    if (on) h.setAttribute('data-trad', ''); else h.removeAttribute('data-trad');
+    if (window.jpTrad) { window.jpTrad.set(on); return done && done(); }
+    if (!on) return done && done();
+    var s = document.createElement('script'); s.src = window.jpTradUrl;
+    s.onload = function () { if (window.jpTrad && isTrad()) window.jpTrad.set(true); if (done) done(); };
+    s.onerror = function () { h.removeAttribute('data-trad'); s.remove(); sync(); };
+    document.head.appendChild(s);
+  }
+  // to = zh | tw | en, from the header's menu or the settings dialog
+  function setLang(to) {
+    var from = uiLang(); if (to === from) return;
+    if (to === 'en') { if (isTrad() && !document.documentElement.getAttribute('data-alt-en')) setTrad(false); return toggleLang(); }
+    savePrefs({ tw: to === 'tw' ? 1 : 0 });
+    if (from === 'en') { if (!document.documentElement.getAttribute('data-alt-zh')) setTrad(to === 'tw', sync); return toggleLang(to); }
+    setTrad(to === 'tw', sync); sync();
+    if (window.gaEvent) window.gaEvent('language_toggle', { to: to });
+  }
+
+  function toggleLang(zh) {
     var isEn = !isEnUi();
     savePrefs({ isEn: isEn });
     // Lesson pages carry one language each: switching goes to the other
@@ -174,17 +197,17 @@
       var keep = location.hash || '';
       try { if (window.jpQuizWhere) keep = window.jpQuizWhere() || keep; } catch (e) {}
       if (!keep) langPosSave(alt);
-      if (window.gaEvent) window.gaEvent('language_toggle', { to: to, keep: keep ? keep.replace(/[=0-9].*$/, '').slice(1) : window.scrollY > 300 ? 'pos' : '' });
+      if (window.gaEvent) window.gaEvent('language_toggle', { to: zh === 'tw' ? 'tw' : to, keep: keep ? keep.replace(/[=0-9].*$/, '').slice(1) : window.scrollY > 300 ? 'pos' : '' });
       // the address's own parameters go along (a thread on the board, a campaign tag)
       location.href = alt + (location.search || '') + keep;
       return;
     }
     document.body.classList.toggle('lang-en', isEn);
-    document.documentElement.lang = isEn ? 'en' : 'zh-CN';   // a two-language page: <html lang> follows the switch
+    document.documentElement.lang = isEn ? 'en' : isTrad() ? 'zh-Hant' : 'zh-CN';   // a two-language page: <html lang> follows the switch
     sync();
     // The home page's SPA script translates the active lesson's headings.
     document.dispatchEvent(new CustomEvent('jpnotes:lang', { detail: { isEn: isEn } }));
-    if (window.gaEvent) window.gaEvent('language_toggle', { to: isEn ? 'en' : 'zh' });
+    if (window.gaEvent) window.gaEvent('language_toggle', { to: isEn ? 'en' : zh === 'tw' ? 'tw' : 'zh' });
   }
 
   // Affiliate cards (2026-11-26): aff_show once per card when half of it is on

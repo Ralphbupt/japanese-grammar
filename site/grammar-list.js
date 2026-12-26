@@ -9,7 +9,7 @@
   var $ = function (s, e) { return [].slice.call((e || root).querySelectorAll(s)); }, q = root.querySelector('.gx-q'), clr = root.querySelector('.gx-clr'), sel = root.querySelector('.gx-ord'), box = root.querySelector('.gx-list'), none = root.querySelector('.gx-none'), live = root.querySelector('.gx-live');
   var ga = function (n, p) { p.lv = LV; if (window.gaEvent) window.gaEvent(n, p); };
   // what a search compares: no waves, spaces or brackets, full / half width alike, katakana as hiragana
-  var norm = function (t) { return t.normalize('NFKC').toLowerCase().replace(/[\s~〜～…・·.,、。/()[\]|「」-]/g, '').replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }); };
+  var norm = function (t) { return (window.jpTrad ? jpTrad.fold(t) : t).normalize('NFKC').toLowerCase().replace(/[\s~〜～…・·.,、。/()[\]|「」-]/g, '').replace(/[ァ-ヶ]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }); };
   var plain = function (e, kana) {   // the text without its furigana, or with the furigana in place of the kanji
     var c = e.cloneNode(true); $('rp', c).forEach(function (x) { x.remove(); });
     $('ruby', c).forEach(function (r) { var rt = $('rt', r).map(function (x) { var t = x.textContent; x.remove(); return t; }).join(''); r.textContent = kana ? rt : r.textContent; });
