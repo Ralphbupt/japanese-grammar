@@ -2,6 +2,7 @@
 // They share that function's scope: a name of one part is seen by all, so look for a name before adding it
 // (two `var DAY` once made reviews wait a thousand days). They are pieces of a function, not modules: no import, no export.
 const fs = require("fs"), path = require("path");
+const { sameNames } = require("../join");
 
 const PARTS = [
   "base",             // texts, icons, the explanation, folded parts
@@ -42,20 +43,9 @@ const HEAD = `/* Practice questions — /n5-practice/ and friends.
  * data-mode: mock (模拟考试), cards (背语法), wrong (错题本 /wrong-questions/, "─── 错题本" below).
  */`;
 
-// One name declared twice at the top of the function would silently replace the other.
-function sameNames(texts) {
-  const seen = {};
-  texts.forEach((text, i) => {
-    for (const m of text.matchAll(/^  (?:async )?function (\w+)\(/gm)) {
-      if (seen[m[1]]) throw new Error(`site/quiz: ${m[1]}() is in ${seen[m[1]]}.js and ${PARTS[i]}.js`);
-      seen[m[1]] = PARTS[i];
-    }
-  });
-}
-
 function quizSource() {
   const texts = PARTS.map((p) => fs.readFileSync(path.join(__dirname, p + ".js"), "utf-8"));
-  sameNames(texts);
+  sameNames("site/quiz", PARTS, texts);
   return HEAD + "\n(function () {\n" + texts.join("") + "})();\n";
 }
 

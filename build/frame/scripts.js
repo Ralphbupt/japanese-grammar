@@ -70,7 +70,7 @@ const SYNC_JS_HASH = require("crypto").createHash("md5").update(SYNC_JS_SRC).dig
 const FEEDBACK_JS_SRC = RECORD_JS + fs.readFileSync(path.join(ROOT, "site", "feedback.js"), "utf-8");
 const FEEDBACK_JS_HASH = require("crypto").createHash("md5").update(FEEDBACK_JS_SRC).digest("hex").slice(0, 8);
 // Practice / mock test / flashcard pages; QUIZ_PUBLIC and QUIZ_LINKS are set in build-quiz.js.
-const SETTINGS_JS_HASH = require("crypto").createHash("md5").update(fs.readFileSync(path.join(ROOT, "site", "settings-modal.js"))).digest("hex").slice(0, 8);
+const SETTINGS_JS_HASH = require("crypto").createHash("md5").update(require("../../site/settings").settingsSource()).digest("hex").slice(0, 8);
 // With it, on every page: sign-in and progress sync (site/sync.js), which fills
 // the account part of the settings dialog.
 const SETTINGS_SCRIPT = `<script src="${SITE_PATH}settings-modal.js?v=${SETTINGS_JS_HASH}" defer></script><script src="${SITE_PATH}sync.js?v=${SYNC_JS_HASH}" data-gclient="${GOOGLE_CLIENT_ID}"${EMAIL_LOGIN ? ' data-email="1"' : ""} defer></script>`;

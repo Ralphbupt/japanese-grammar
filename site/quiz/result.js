@@ -22,10 +22,6 @@
     return '<a href="' + (EN ? '/' : '/zh/') + lv + (audio ? '-news-audio/' : '-news/') + '" data-listen="' + (audio ? 'news-audio' : 'news') + '" data-where="result">' +
       (audio ? t(LEVEL + ' 日语新闻，先听再对照文字', LEVEL + ' news: listen, then check the text') : t('一篇 ' + LEVEL + ' 日语新闻（有翻译，生词点一下就能查）', 'an ' + LEVEL + ' news story (translated, tap a word to look it up)')) + '</a>';
   }
-  function newsLine() {
-    var a = newsLink(false);
-    return a ? '<p class="q-podcast">' + ICO_BOOK + t('接着读：', 'Read next: ') + a + '</p>' : '';
-  }
   function podcastLine() {
     var lv = /^N[45]$/.test(LEVEL || '') ? 'N5-N4' : 'N4-N3', lvTxt = lv.replace('-', '–');
     var utm = 'utm_source=jpnotes&utm_medium=web&utm_campaign=listening&utm_content=listening-result';
@@ -76,14 +72,6 @@
   // own numbers — "your N answers, M misses and K words are only in this
   // browser" (copy loss); with nothing to count yet, the plain text (save).
   var SIGN_LATER = 'jp_ab_sign';
-  function lossLine(N) {
-    var zh = [], en = [];
-    if (N.ans) { zh.push('答过的 ' + N.ans + ' 道题'); en.push(N.ans + ' answered question' + (N.ans > 1 ? 's' : '')); }
-    if (N.miss) { zh.push(N.miss + ' 道错题'); en.push(N.miss + ' question' + (N.miss > 1 ? 's' : '') + ' to review'); }
-    if (N.words) { zh.push(N.words + ' 个生词'); en.push(N.words + ' saved word' + (N.words > 1 ? 's' : '')); }
-    var j = function (l, sep, and) { return l.length > 1 ? l.slice(0, -1).join(sep) + and + l[l.length - 1] : l[0]; };
-    return t((N.ans ? '你' : '你的 ') + j(zh, '、', '和 ') + '都只存在这个浏览器里', 'Your ' + j(en, ', ', ' and ') + (N.ans + N.miss + N.words > 1 ? ' are' : ' is') + ' only in this browser');
-  }
   // At most 3 cards a day (2026-11-30: one reader finished 105 sets in a morning and
   // saw it 105 times), each a different way of saying it: 1st the launched loss /
   // save copy, 2nd today's work (copy today), 3rd the review list on another

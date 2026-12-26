@@ -157,7 +157,7 @@
     if (sx && window.jpTime) return window.jpTime.seal({ id: sx.id, src: T.sealSrc(sx.id), name: T.sealName(sx, EN), got: sx.got, run: T.stamp().run, n: T.seals().filter(function (s) { return s.got && s.got <= sx.got; }).length, anchor: sb });
     var x = e.target.closest('[data-tp]'), y = e.target.closest('[data-tshare]');
     if (x) { TP = x.getAttribute('data-tp'); try { localStorage.setItem('jp_time_p', TP); } catch (er) {} if (window.gaEvent) window.gaEvent('time_period', { p: TP }); render(); x = app.querySelector('[data-tp="' + TP + '"]'); if (x) x.focus(); }
-    if (y && window.jpTime) window.jpTime.share(TP === 'all' ? 'month' : TP, 'progress');
+    if (y && window.jpTime) window.jpTime.share(TP === 'all' ? 'month' : TP, 'progress', y);
   });
   addEventListener('load', function () { if (IX) render(); });   // jpTime comes with settings-modal.js
   T.load(app.getAttribute('data-src'), app.getAttribute('data-index')).then(function () {

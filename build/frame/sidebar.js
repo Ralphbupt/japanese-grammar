@@ -1,8 +1,6 @@
 const GUIDE_GROUPS = require("../../guide-groups");
-const { LEVELS: QUIZ_LEVELS, QUIZ_LINKS } = require("../../build-quiz");
 const { SITE_PATH, EXT_STORE_URL, APP_LIVE } = require("../config");
 const { ICON_SEARCH, ICON_USER, ICON_SIDEBAR, ICON_CHAT } = require("./icons");
-const { quizPages } = require("./links");
 const { GUIDE_AT, NAV, sbIco, sbTx, sbHead, sbRow, HOME_PICK_LV } = require("./nav");
 const { TTS_JS } = require("./play-button");
 const { FEEDBACK_JS_HASH, SETTINGS_SCRIPT } = require("./scripts");
@@ -10,8 +8,6 @@ const { SEARCH_JS } = require("./search");
 const { podcastUrl } = require("../text/describe");
 const { escT } = require("../text/titles");
 
-// 做题 group, like 专题: the practice hub, then each level's practice, mock test and flashcards.
-const practiceItems = QUIZ_LINKS ? QUIZ_LEVELS.flatMap((lv) => quizPages(lv).map((q) => ({ ...q, lv }))) : [];
 // 学习工具: closed until it is opened or the page is one of its own.
 // 考试信息 (dates, results, score calculator) has a row of its own: folded in here the owner did not find it.
 const tools = GUIDE_GROUPS.filter((g) => g.side && g.id !== "exam").map((g) => `<a class="sb-link" data-nav="guide" data-k="g-${g.id}" data-p="${g.pages.map((p) => p[0]).filter((x) => x !== "ai-japanese-speaking-prompts").join(" ")}" href="${SITE_PATH}guides/#${g.id}">${sbTx(g.zh, g.en)}</a>`);

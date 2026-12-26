@@ -208,7 +208,6 @@ function homeTryHtml(bundles, attrs = "") {
 }
 // Practice first: what readers actually use (GA, 2026-11). One row per level
 // with its question / listening counts and the practice pages.
-const roundDown = (n) => (n >= 20 ? Math.floor(n / 10) * 10 + "+" : String(n));
 const practiceKinds = [["practice", "全部", "All"], ["listening", "听力", "Listen"], ["reading", "阅读", "Read"], ["vocabulary", "词汇", "Vocab"], ["mock-test", "模拟考", "Mock"], ["cards", "卡片", "Cards"]];
 const homePracticeHtml = !quizPages("N5").length ? "" : `
   <section class="home-practice">

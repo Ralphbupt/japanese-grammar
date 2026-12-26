@@ -21,7 +21,7 @@ const KuromojiAnalyzer = KuromojiMod.default || KuromojiMod;
 const { fixReadings } = require("./lib/ruby-fixes");
 
 const SITE = "https://jpnotes.dev/";
-const SETTINGS_JS_HASH = crypto.createHash("md5").update(fs.readFileSync(path.join(__dirname, "site", "settings-modal.js"))).digest("hex").slice(0, 8);
+const SETTINGS_JS_HASH = crypto.createHash("md5").update(require("./site/settings").settingsSource()).digest("hex").slice(0, 8);
 const OUT_DIR = path.join(__dirname, "dist", "anki");
 // No strikethrough (the notes write 越~越~), same as build.js.
 const ankiMarked = new (require("marked").Marked)({ gfm: true });

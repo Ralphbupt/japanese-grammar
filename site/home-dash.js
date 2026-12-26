@@ -288,8 +288,23 @@
   // 打卡: pressed by the reader once something was studied today; a broken run can be made good; the next seal (today.js
   // stamp(), seals()). Under the day's tasks.
   var ckNew = false, slNew = '';
+  // The reader's team (组队打卡, site/team.js), as this browser last heard: jp_team, asked again after five minutes.
+  function teamNow() {
+    if (!el.hasAttribute('data-team')) return {};
+    try { var m = JSON.parse(localStorage.getItem('jp_team')) || {}; return m.d === T.stamp().week[6].d ? m : m.n ? { n: m.n, on: 0 } : {}; } catch (e) { return {}; }
+  }
+  function teamAsk() {
+    var m; try { m = JSON.parse(localStorage.getItem('jp_team')); } catch (e) {}
+    var d = T.stamp().week[6].d; if (!m || !el.hasAttribute('data-team') || !window.jpAccount || !window.jpAccount.email() || (m.d === d && Date.now() - m.at < 3e5)) return;
+    window.jpAccount.call('GET', '/team?d=' + d).then(function (r) {
+      var x = r.team; if (!x) { localStorage.removeItem('jp_team'); render(); return; }
+      localStorage.setItem('jp_team', JSON.stringify({ name: x.name, on: x.members.filter(function (p) { return p.on && !p.me; }).length, n: x.members.length, run: x.run, nudges: r.nudges || [], cheers: r.cheers || [], d: d, at: Date.now() })); render();
+    }).catch(function () {});
+  }
+  addEventListener('load', teamAsk);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) teamAsk(); });
   function stampHtml() {
-    var x = T.stamp(), days = function (n) { return b('连续学习 <b>' + n + '</b> 天', '<b>' + n + '</b> day' + (n > 1 ? 's' : '') + ' in a row'); }, f = x.fix, nd = f && f.ds.length;
+    var x = T.stamp(), tm = teamNow(), tmOn = (tm.on || 0) + (x.st === 'on' ? 1 : 0), days = function (n) { return b('连续学习 <b>' + n + '</b> 天', '<b>' + n + '</b> day' + (n > 1 ? 's' : '') + ' in a row'); }, f = x.fix, nd = f && f.ds.length;
     var xs = T.seals(), got = xs.filter(function (s) { return s.got; }), rd = T.sealsReady(xs), next = xs.filter(function (s) { return !s.got; }).sort(function (p, q) { return q.now / q.need - p.now / p.need; })[0];
     // just pressed → one waiting to be pressed → got today → the next one
     var mine = got.filter(function (s) { return s.id === slNew; })[0], day = got.filter(function (s) { return new Date(s.got).toDateString() === new Date().toDateString(); }).sort(function (p, q) { return q.got - p.got; })[0];
@@ -297,7 +312,9 @@
     return '<div class="hd-stamp" data-st="' + x.st + '"><div class="hd-stamp-t"><h3>' + b('每日打卡', 'Daily check-in') + '</h3><p role="status">' +
       (x.st === 'on' ? b('今天打过卡了', 'Checked in today') + ' · ' + days(x.run) : x.st === 'can' ? b('今天学过了，可以打卡', 'You studied today: check in') : b('答一道题或学一分钟，就可以打卡', 'One question or one minute of study, then check in')) + '</p></div>' + T.stampRow(x, ckNew) +
       '<div class="hd-stamp-a">' + (x.st === 'can' ? '<button type="button" class="hd-btn hd-stamp-b" data-stamp>' + b('打卡', 'Check in') + '</button>' : x.st === 'on' ? '<button type="button" class="hd-more hd-share" data-ckshare>' + b('分享', 'Share') + '</button>' : '') +
-      (el.hasAttribute('data-team') ? a('team/', 'team', 'hd-more', b('组队打卡', 'Team up') + ' →') : '') + '</div></div>' +
+      (el.hasAttribute('data-team') ? a('team/', 'team', 'hd-more', (tm.n > 1 ? b('小队今天 ' + tmOn + ' / ' + tm.n + ' 人打卡', 'Team: ' + tmOn + ' of ' + tm.n + ' today') : b('组队打卡', 'Team up')) + ' →') : '') + '</div></div>' +
+      (tm.cheers && tm.cheers.length ? '<div class="hd-stamp-x"><p>' + b('<b>' + tm.cheers.map(esc).join('、') + '</b> 给你加油', '<b>' + tm.cheers.map(esc).join(', ') + '</b> ' + (tm.cheers.length > 1 ? 'cheer' : 'cheers') + ' you on') + '</p></div>' : '') +
+      (tm.nudges && tm.nudges.length && x.st !== 'on' ? '<div class="hd-stamp-x"><p>' + b('<b>' + tm.nudges.map(esc).join('、') + '</b> 戳了你一下，等你今天打卡', '<b>' + tm.nudges.map(esc).join(', ') + '</b> nudged you: they are waiting for your check-in') + '</p></div>' : '') +
       (f ? '<div class="hd-stamp-x"><p>' + (x.st === 'none' ? b('漏了 ' + nd + ' 天。今天学一点，就能补签，连续天数不清零。', nd + (nd > 1 ? ' days' : ' day') + ' missed. Study a little today and you can make it good.') : b('漏了 ' + nd + ' 天，补签后是连续 <b>' + f.run + '</b> 天。本月还能补 ' + x.left + ' 次。', nd + (nd > 1 ? ' days' : ' day') + ' missed. Make it good for <b>' + f.run + '</b> days in a row. ' + x.left + ' left this month.')) + '</p>' +
         (x.st === 'none' ? '' : '<button type="button" class="hd-more hd-share" data-makeup>' + b('补签', 'Make it good') + '</button>') + '</div>' : '') +
       (show ? '<div class="hd-stamp-x hd-seal">' + T.sealMark(show, mine) + '<p role="status">' + (wait ? '<b>' + sn(show) + '</b>' + b('，可以盖章了', ': your seal is ready') + (rd.length > 1 ? b('（一共 ' + rd.length + ' 枚）', ' (' + rd.length + ' in all)') : '') : show.got ? b('今天盖的印章：', 'Today’s seal: ') + '<b>' + sn(show) + '</b>' + (rd.length ? b('，还有 ' + rd.length + ' 枚可以盖', ', ' + rd.length + ' more ready') : '') : b('下一枚印章：', 'Next seal: ') + sn(show) + b('，' + T.sealLeft(show), ', ' + T.sealLeft(show, 1))) + '</p>' +
@@ -454,7 +471,7 @@
     slNew = T.award('', 'home'); render(); slNew = '';
     var f = el.querySelector('.hd-seal button, .hd-seal a'); if (f) f.focus({ preventScroll: true });
   });
-  on(function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
+  on(function (e) { var b = e.target.closest('[data-ckshare]'); if (b && window.jpTime) window.jpTime.share('week', 'home', b); });
   on(function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });
   on(function (e) {
     var x = e.target.closest('a[data-to]');

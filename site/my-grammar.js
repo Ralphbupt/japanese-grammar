@@ -85,7 +85,6 @@
   // on the cards pages (T.newToday()).
   function prefs() { var p = ld().prefs || {}; return { lv: (p.mgLv || []).filter(function (l) { return LV.indexOf(l) >= 0; }), n: p.mgNew || 10 }; }
   function setPrefs(ch) { var S = ld(); S.prefs = S.prefs || {}; for (var k in ch) S.prefs[k] = ch[k]; sv(S); }
-  function todayKey() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function plan() {
     var P = prefs(), S = ld(), now = Date.now(), dueL = [], fresh = [], prog = {};
     var started = P.lv.reduce(function (n, l) { return n + TD.newToday(TD.state(), l); }, 0), left = Math.max(0, P.n - started);

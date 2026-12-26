@@ -297,7 +297,9 @@
   // Worker, with its own database. Never from the live site: the sign-in kept in this browser
   // belongs to one of the two.
   var STAGING = q.get('acct') === 'staging' && ON_LOCALHOST;
-  var API = LOCAL ? 'http://localhost:8788' : STAGING ? 'https://api-staging.jpnotes.dev' : 'https://api.jpnotes.dev';
+  // The private preview (pre.jpnotes.dev) talks to the test server too, never to readers' accounts.
+  var PRE = location.hostname === 'pre.jpnotes.dev';
+  var API = LOCAL ? 'http://localhost:8788' : STAGING || PRE ? 'https://api-staging.jpnotes.dev' : 'https://api.jpnotes.dev';
   var CLIENT_ID = SCRIPT && SCRIPT.getAttribute('data-gclient');
   // Sign-in by emailed code: on when the build says so; ?emaillogin=1 shows it before that, for testing.
   if (q.get('emaillogin') === '1') ls.set('jp_acct_email', '1');          // remembered, so it survives following a link
@@ -337,7 +339,9 @@
 
   function acct() { try { return JSON.parse(ls.get('jp_acct')) || {}; } catch (e) { return {}; } }
   function setAcct(a) {
+    var was = !!acct().token;
     if (a) ls.set('jp_acct', JSON.stringify(a)); else { ls.del('jp_acct'); document.documentElement.classList.remove('acct-warn'); }
+    if (was !== !!(a && a.token)) document.dispatchEvent(new CustomEvent('jp-acct'));      // signed in, or out
   }
 
   function api(method, path, body) {
@@ -347,7 +351,7 @@
     return fetch(API + path, { method: method, headers: head, body: body ? JSON.stringify(body) : undefined }).then(function (res) {
       return res.json().catch(function () { return {}; }).then(function (data) {
         if (res.status === 401 && a.token) { setAcct(null); render(); }
-        if (!res.ok && res.status !== 409) { var e = new Error(data.error || ('HTTP ' + res.status)); e.status = res.status; e.detail = data.detail; e.op = method + ' ' + path; throw e; }
+        if (!res.ok && res.status !== 409) { var e = new Error(data.error || ('HTTP ' + res.status)); e.status = res.status; e.code = data.code; e.detail = data.detail; e.op = method + ' ' + path; throw e; }
         return { status: res.status, data: data };
       });
     });
@@ -780,6 +784,8 @@
   root.jpAccount = {
     // For /app/signin/ (site/app-signin.js): who is signed in here, and a one-time code that lets the app in.
     email: function () { var a = acct(); return a.token ? a.email || '' : ''; },
+    // A page of its own that asks the account server (site/team.js, the home panel): the answer, or an Error with status and code.
+    call: function (method, path, body) { return api(method, path, body).then(function (r) { return r.data; }); },
     grant: function (challenge) { return api('POST', '/auth/app/grant', { challenge: challenge }).then(function (r) { return r.data.code; }); },
     mount: function (el) {
       if (!el) return;
