@@ -11,6 +11,19 @@
 Don't wait for the last date: registration closes early when seats run out, as it did in Japan and overseas in 2026. This page is updated as soon as the dates are out.
 :::
 
+:::zh
+<div class="go-lv">
+<p><b>先看看自己离合格多远：</b>免费计时模拟题（含听力，交卷估分）和按题型练习，不用注册：</p>
+<div class="go-lv-rows"><div class="go-lv-row"><span class="go-lv-n">N5</span><a class="go-main" data-cta="j7-mock" href="/n5-mock-test/">模拟题（3套）</a><a data-cta="j7-listen" href="/n5-listening/">听力</a><a data-cta="j7-prac" href="/n5-practice/">按题型刷题</a></div><div class="go-lv-row"><span class="go-lv-n">N4</span><a class="go-main" data-cta="j7-mock" href="/n4-mock-test/">模拟题（3套）</a><a data-cta="j7-listen" href="/n4-listening/">听力</a><a data-cta="j7-prac" href="/n4-practice/">按题型刷题</a></div><div class="go-lv-row"><span class="go-lv-n">N3</span><a class="go-main" data-cta="j7-mock" href="/n3-mock-test/">模拟题（3套）</a><a data-cta="j7-listen" href="/n3-listening/">听力</a><a data-cta="j7-prac" href="/n3-practice/">按题型刷题</a></div><div class="go-lv-row"><span class="go-lv-n">N2</span><a class="go-main" data-cta="j7-mock" href="/n2-mock-test/">模拟题（3套）</a><a data-cta="j7-listen" href="/n2-listening/">听力</a><a data-cta="j7-prac" href="/n2-practice/">按题型刷题</a></div><div class="go-lv-row"><span class="go-lv-n">N1</span><a class="go-main" data-cta="j7-mock" href="/n1-mock-test/">模拟题（3套）</a><a data-cta="j7-listen" href="/n1-listening/">听力</a><a data-cta="j7-prac" href="/n1-practice/">按题型刷题</a></div></div>
+</div>
+:::
+:::en
+<div class="go-lv">
+<p><b>See how far you are from passing:</b> free timed mock tests (with listening and a score estimate) and practice by item type. No sign-up:</p>
+<div class="go-lv-rows"><div class="go-lv-row"><span class="go-lv-n">N5</span><a class="go-main" data-cta="j7-mock" href="/n5-mock-test/">3 Mock tests</a><a data-cta="j7-listen" href="/n5-listening/">Listening</a><a data-cta="j7-prac" href="/n5-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N4</span><a class="go-main" data-cta="j7-mock" href="/n4-mock-test/">3 Mock tests</a><a data-cta="j7-listen" href="/n4-listening/">Listening</a><a data-cta="j7-prac" href="/n4-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N3</span><a class="go-main" data-cta="j7-mock" href="/n3-mock-test/">3 Mock tests</a><a data-cta="j7-listen" href="/n3-listening/">Listening</a><a data-cta="j7-prac" href="/n3-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N2</span><a class="go-main" data-cta="j7-mock" href="/n2-mock-test/">3 Mock tests</a><a data-cta="j7-listen" href="/n2-listening/">Listening</a><a data-cta="j7-prac" href="/n2-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N1</span><a class="go-main" data-cta="j7-mock" href="/n1-mock-test/">3 Mock tests</a><a data-cta="j7-listen" href="/n1-listening/">Listening</a><a data-cta="j7-prac" href="/n1-practice/">Practice</a></div></div>
+</div>
+:::
+
 ## 考试时间速查||Test Times at a Glance
 
 :::zh

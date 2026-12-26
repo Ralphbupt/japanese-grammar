@@ -11,6 +11,19 @@
 This page covers four things: when results come out, how to check them, what each item on the score report means (including the CEFR level added in December 2025), and what to do next if you didn't pass.
 :::
 
+:::zh
+<div class="go-lv">
+<p><b>等成绩的这段时间，</b>可以免费做一套计时模拟题（含听力，交卷估分），或者先练下一个级别，不用注册：</p>
+<div class="go-lv-rows"><div class="go-lv-row"><span class="go-lv-n">N5</span><a class="go-main" data-cta="rs-mock" href="/n5-mock-test/">模拟题（3套）</a><a data-cta="rs-listen" href="/n5-listening/">听力</a><a data-cta="rs-prac" href="/n5-practice/">按题型刷题</a></div><div class="go-lv-row"><span class="go-lv-n">N4</span><a class="go-main" data-cta="rs-mock" href="/n4-mock-test/">模拟题（3套）</a><a data-cta="rs-listen" href="/n4-listening/">听力</a><a data-cta="rs-prac" href="/n4-practice/">按题型刷题</a></div><div class="go-lv-row"><span class="go-lv-n">N3</span><a class="go-main" data-cta="rs-mock" href="/n3-mock-test/">模拟题（3套）</a><a data-cta="rs-listen" href="/n3-listening/">听力</a><a data-cta="rs-prac" href="/n3-practice/">按题型刷题</a></div><div class="go-lv-row"><span class="go-lv-n">N2</span><a class="go-main" data-cta="rs-mock" href="/n2-mock-test/">模拟题（3套）</a><a data-cta="rs-listen" href="/n2-listening/">听力</a><a data-cta="rs-prac" href="/n2-practice/">按题型刷题</a></div><div class="go-lv-row"><span class="go-lv-n">N1</span><a class="go-main" data-cta="rs-mock" href="/n1-mock-test/">模拟题（3套）</a><a data-cta="rs-listen" href="/n1-listening/">听力</a><a data-cta="rs-prac" href="/n1-practice/">按题型刷题</a></div></div>
+</div>
+:::
+:::en
+<div class="go-lv">
+<p><b>While you wait:</b> take a free timed mock test (with listening and a score estimate), or start on the next level. No sign-up:</p>
+<div class="go-lv-rows"><div class="go-lv-row"><span class="go-lv-n">N5</span><a class="go-main" data-cta="rs-mock" href="/n5-mock-test/">3 Mock tests</a><a data-cta="rs-listen" href="/n5-listening/">Listening</a><a data-cta="rs-prac" href="/n5-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N4</span><a class="go-main" data-cta="rs-mock" href="/n4-mock-test/">3 Mock tests</a><a data-cta="rs-listen" href="/n4-listening/">Listening</a><a data-cta="rs-prac" href="/n4-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N3</span><a class="go-main" data-cta="rs-mock" href="/n3-mock-test/">3 Mock tests</a><a data-cta="rs-listen" href="/n3-listening/">Listening</a><a data-cta="rs-prac" href="/n3-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N2</span><a class="go-main" data-cta="rs-mock" href="/n2-mock-test/">3 Mock tests</a><a data-cta="rs-listen" href="/n2-listening/">Listening</a><a data-cta="rs-prac" href="/n2-practice/">Practice</a></div><div class="go-lv-row"><span class="go-lv-n">N1</span><a class="go-main" data-cta="rs-mock" href="/n1-mock-test/">3 Mock tests</a><a data-cta="rs-listen" href="/n1-listening/">Listening</a><a data-cta="rs-prac" href="/n1-practice/">Practice</a></div></div>
+</div>
+:::
+
 ## 2026 年 12 月考试：出成绩时间||December 2026 Test: When Results Come Out
 
 :::zh

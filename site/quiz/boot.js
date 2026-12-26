@@ -205,8 +205,10 @@
     if (qm && Q[qm[1]]) {
       history.replaceState(null, '', location.pathname);
       var q0 = Q[qm[1]];
-      track('quiz_one', { level: LEVEL, from: 'notes' });
-      from('notes', LESSON_BASE + 'my-notes/');
+      // Also what 考考朋友 sends (2026-12-27): somebody who comes from outside has no notes to go back to, only this page.
+      var mine = false; try { mine = new URL(document.referrer).pathname === LESSON_BASE + 'my-notes/'; } catch (e) {}
+      track('quiz_one', { level: LEVEL, from: mine ? 'notes' : /[?&](sh=|utm_source=share)/.test(location.search) ? 'share' : 'link' });
+      if (mine) from('notes', LESSON_BASE + 'my-notes/'); else { FROM = null; markFrom(); }
       return start('one', q0.passage ? ALL.filter(function (q) { return q.passage === q0.passage; }) : [q0]);
     }
     var m = location.hash.match(/^#(type|lesson|ref|start|back)=([\w.]+)$/), was = history.state && history.state.jpq, k0;
