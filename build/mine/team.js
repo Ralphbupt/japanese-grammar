@@ -1,6 +1,6 @@
 // /team/ (2026-12-27, the owner: 组队打卡 / 组队打卡做好): 2 to 5 readers who check in together, by team code or put together by level. Script:
-// site/team.js; server: worker/src/account/team.js. Written with TEAM_PAGE=1 only (the preview, which talks to the test
-// server) until the account server that knows teams is live. noindex: nothing here for a searcher.
+// site/team.js; server: worker/src/account/team.js. Live since 2026-12-27; TEAM_PAGE=0 builds
+// without it. The preview talks to the test server. noindex: nothing here for a searcher.
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const { ROOT, SITE, SITE_PATH, PAGE_LANGS } = require("../config");
 const { localizePage, langVariant, writeLangPage } = require("../frame/page");
@@ -26,7 +26,7 @@ const CSS = `<style>#tm-app{margin-top:1.2rem}.tm-note{margin:1rem 0 1.2rem;padd
 @media(max-width:640px){.tm-lv{flex-wrap:nowrap}.tm-lv legend{float:none}.tm-lv label{flex:1 1 0}.tm-lv span{min-width:0}.tm-card{padding:1rem}.tm-list li.tm-m{grid-template-columns:2.6rem minmax(0,1fr) auto}.tm-list .ck-row{grid-column:1/-1;grid-row:2;justify-content:space-between}.tm-run{text-align:left}}</style>`;
 
 async function run(site) {
-  if (!process.env.TEAM_PAGE) return;
+  if (process.env.TEAM_PAGE === "0") return;
   const js = TODAY_JS_SRC + fs.readFileSync(path.join(ROOT, "site", "team.js"), "utf-8"), hash = crypto.createHash("md5").update(js).digest("hex").slice(0, 8);
   fs.writeFileSync(path.join(ROOT, "dist", "team.js"), js, "utf-8");
   for (const lang of PAGE_LANGS) {
