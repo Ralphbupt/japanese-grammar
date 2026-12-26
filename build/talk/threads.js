@@ -52,21 +52,27 @@ async function fetchDiscuss() {
     } catch (e) { console.warn(`  ⚠ /discuss/ threads (${code}) not fetched: ${e.message}`); }
   }
 }
-// Under every lesson: the board's latest threads (both languages; localizePage keeps one), by their last post, every board.
-// Written at build time; site/settings/ads.js puts the board's present state in when the box comes on the screen (data-ds-box):
-// a change of what a row holds belongs in both.
+// Under every lesson, practice page and guide: three threads worth reading (the owner, 2026-12-27: useful things, less chat).
+// First what readers asked since DS_SINCE, the last post first; then the hand-picked list in its order. Never the boards
+// chat and site, nor our own notices. A useful new thread of ours: put its id in front here. Both languages; localizePage keeps one.
+// Written at build time; site/settings/ads.js draws it again from the board when it is seen, by the same rules.
+const DS_PICKS = {
+  zh: ["tMEsXsKvpM7L", "-Udw7HVxhUK3", "QKPmOmmdMPk7", "biqUbppAKdiZ"],   // past papers; coming to Japan; forms in apps; job sites
+  en: ["1ybJaq63D8aV", "pS3oBVClU9CG", "jPUcwUjBIgS4"],
+};
+const DS_SINCE = Date.UTC(2026, 11, 27), DS_NOT = ["chat", "site"];
 const DS_BOARD_NAMES = { say: ["怎么说", "How do you say…"], natural: ["这句自然吗", "Does this sound natural?"], nihongo: ["用日语写", "Write in Japanese"], grammar: ["语法问题", "Grammar"], jlpt: ["JLPT 备考", "JLPT prep"], work: ["在日本工作", "Working in Japan"], life: ["在日本生活", "Life in Japan"], chat: ["闲聊", "Free talk"], site: ["本站反馈", "Site feedback"] };
-const dsDay = (ms, en) => new Date(ms).toLocaleDateString(en ? "en-US" : "zh-CN", { timeZone: "Asia/Tokyo", month: en ? "short" : "long", day: "numeric" });
 function dsLatestHtml(line) {   // line: under a grammar lesson, one link + the threads folded
   const part = (code) => {
     const en = code === "en", dir = en ? "" : "zh/";
-    const items = dsThreads(DS_DATA[code] || [])
-      .map((x) => ({ ...x, last: Math.max(x.th.at, ...x.rs.map((r) => r.at)) })).sort((a, b) => b.last - a.last).slice(0, 3);
+    const all = dsThreads(DS_DATA[code] || []).map((x) => ({ ...x, last: Math.max(x.th.at, ...x.rs.map((r) => r.at)) })), pick = DS_PICKS[code];
+    const asked = all.filter(({ th }) => !DS_NOT.includes(th.bd) && !(th.by && th.by.o) && th.at > DS_SINCE).sort((a, b) => b.last - a.last);
+    const items = [...asked, ...pick.map((id) => all.find((x) => x.th.id === id)).filter((x) => x && !asked.includes(x))].slice(0, 3);
     if (!items.length) return "";
-    const names = dsEsc(JSON.stringify(Object.fromEntries(Object.entries(DS_BOARD_NAMES).map(([k, v]) => [k, v[en ? 1 : 0]])))), box = `<ul data-ds-box="${code}" data-bd="${names}" data-at="${Math.max(...(DS_DATA[code] || []).map((n) => n.at))}">`;
-    const li = items.map(({ th, rs, last }) => `<li><a href="${SITE_PATH}${dir}discuss/t/${th.id}/" data-ds-latest>${dsEsc(th.ti)}</a><small>${(DS_BOARD_NAMES[th.bd] || DS_BOARD_NAMES.chat)[en ? 1 : 0]} · ${dsDay(last, en)}${rs.length ? ` · ${en ? `${rs.length} ${rs.length === 1 ? "reply" : "replies"}` : `${rs.length} 条回复`}` : ""}</small></li>`).join("");
-    if (line) return `<div class="lang-${code}"><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Questions about Japanese? Go to the discussion board →" : "前往讨论区，交流日语学习问题 →"}</a><details class="le-fold" data-le="board"><summary>${en ? "Recent threads" : "最近的帖子"}</summary>${box}${li}</ul></details></div>`;
-    return `<div class="lang-${code}"><h2>${en ? "Latest on the discussion board" : "讨论区最新"}</h2>${box}${li}</ul><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Ask a question or join in →" : "去讨论区提问、聊聊 →"}</a></div>`;
+    const names = dsEsc(JSON.stringify(Object.fromEntries(Object.entries(DS_BOARD_NAMES).map(([k, v]) => [k, v[en ? 1 : 0]])))), box = `<ul data-ds-box="${code}" data-bd="${names}" data-pick="${pick.join(" ")}" data-since="${DS_SINCE}" data-at="${Math.max(...(DS_DATA[code] || []).map((n) => n.at))}">`;
+    const li = items.map(({ th, rs }) => `<li><a href="${SITE_PATH}${dir}discuss/t/${th.id}/" data-ds-latest>${dsEsc(th.ti)}</a><small>${(DS_BOARD_NAMES[th.bd] || DS_BOARD_NAMES.chat)[en ? 1 : 0]}${rs.length ? ` · ${en ? `${rs.length} ${rs.length === 1 ? "reply" : "replies"}` : `${rs.length} 条回复`}` : ""}</small></li>`).join("");
+    if (line) return `<div class="lang-${code}"><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Questions about Japanese? Go to the discussion board →" : "前往讨论区，交流日语学习问题 →"}</a><details class="le-fold" data-le="board"><summary>${en ? "Threads worth reading" : "推荐的帖子"}</summary>${box}${li}</ul></details></div>`;
+    return `<div class="lang-${code}"><h2>${en ? "From the discussion board" : "讨论区推荐"}</h2>${box}${li}</ul><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Ask a question or join in →" : "去讨论区提问、聊聊 →"}</a></div>`;
   };
   const h = part("zh") + part("en");
   return h ? `<style>body.quiz-busy .ds-latest{display:none}.ds-latest{margin:2rem 0 1rem;padding:1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.ds-latest h2{font-size:1.05rem;margin:0 0 .5rem}.ds-latest ul{list-style:none;margin:0 0 .6rem;padding:0}.ds-latest li{padding:.35rem 0;border-bottom:1px solid var(--border)}.ds-latest li:last-child{border-bottom:0}.ds-latest li a{color:var(--text-strong);text-decoration:none}.ds-latest li a:hover{color:var(--link)}.ds-latest small{display:block;color:var(--text-muted);font-size:.82rem}.ds-latest .ds-more{font-size:.92rem;color:var(--link);text-underline-offset:2px}</style><section class="ds-latest${line ? " ds-line" : ""}">${h}</section>` : "";

@@ -66,7 +66,7 @@
   });
   // Discussion entries (2026-11-30): discuss_entry_seen when half of an entry is
   // on screen, once per page and kind (where = expl 解析下 / result 结果页 /
-  // lesson 课文底部「讨论区最新」/ sidebar 侧栏标签), so clicks (discuss_entry)
+  // lesson 课文底部「讨论区推荐」/ sidebar 侧栏标签), so clicks (discuss_entry)
   // can be read against views. A sidebar click also sends discuss_entry; the
   // other entries already do (quiz.js, notes.js). The sidebar counts only when
   // it is really on screen (a closed phone drawer is not). `el` repeats where:
@@ -93,21 +93,25 @@
       if (a && window.gaEvent) window.gaEvent('discuss_entry', { where: 'sidebar', el: 'sidebar', to: 'board' });
     }, true);
   })();
-  // 讨论区最新 (build/talk/threads.js): written when the site was built, so a post of today would wait for the next build.
-  // Once the box is on the screen the board is asked, at most every 10 minutes a tab; no answer = what is there stays.
-  // A thread newer than the build has no page of its own yet: it opens at /discuss/?t=<id>.
+  // 讨论区推荐 (build/talk/threads.js, the rules are there): written when the site was built, so a question of today would
+  // wait for the next build. Once the box is on the screen the board is asked, at most every 10 minutes a tab; no answer =
+  // what is there stays. A thread newer than the build has no page of its own yet: it opens at /discuss/?t=<id>.
   (function () {
     if (!('IntersectionObserver' in window) || !window.fetch) return;
     function draw(ul, list) {
       var en = ul.getAttribute('data-ds-box') === 'en', bd = JSON.parse(ul.getAttribute('data-bd')), at = +ul.getAttribute('data-at'), base = en ? '/discuss/' : '/zh/discuss/', last = {}, n = {};
       list.forEach(function (x) { if (x.gone) return; var k = x.re || x.id; last[k] = Math.max(last[k] || 0, x.at); if (x.re) n[k] = (n[k] || 0) + 1; });
-      var top = list.filter(function (x) { return !x.re && x.ti && !x.gone && /^[A-Za-z0-9_-]{6,24}$/.test(x.id); }).sort(function (a, b) { return last[b.id] - last[a.id]; }).slice(0, 3);
+      var pick = ul.getAttribute('data-pick').split(' '), since = +ul.getAttribute('data-since');
+      var all = list.filter(function (x) { return !x.re && x.ti && !x.gone && /^[A-Za-z0-9_-]{6,24}$/.test(x.id); });
+      var top = all.filter(function (x) { return x.bd !== 'chat' && x.bd !== 'site' && !x.own && x.at > since; }).sort(function (a, b) { return last[b.id] - last[a.id]; });
+      pick.forEach(function (id) { all.forEach(function (x) { if (x.id === id && top.indexOf(x) < 0) top.push(x); }); });
+      top = top.slice(0, 3);
       if (!top.length) return;
       ul.textContent = '';
       top.forEach(function (x) {
         var li = document.createElement('li'), a = document.createElement('a'), sm = document.createElement('small'), c = n[x.id];
         a.href = base + (x.at > at ? '?t=' + x.id : 't/' + x.id + '/'); a.setAttribute('data-ds-latest', ''); a.textContent = x.ti;
-        sm.textContent = [bd[x.bd] || bd.chat, new Date(last[x.id]).toLocaleDateString(en ? 'en-US' : 'zh-CN', { timeZone: 'Asia/Tokyo', month: en ? 'short' : 'long', day: 'numeric' })].concat(c ? [en ? c + (c === 1 ? ' reply' : ' replies') : c + ' 条回复'] : []).join(' · ');
+        sm.textContent = [bd[x.bd] || bd.chat].concat(c ? [en ? c + (c === 1 ? ' reply' : ' replies') : c + ' 条回复'] : []).join(' · ');
         li.appendChild(a); li.appendChild(sm); ul.appendChild(li);
       });
     }
@@ -117,7 +121,7 @@
       if (had && Date.now() - had.t < 6e5) { draw(ul, had.l); return; }
       fetch('https://notes.jpnotes.dev/pub/' + s).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
         if (!j || !j.notes) return;
-        var l = j.notes.map(function (x) { return { id: x.id, re: x.re, ti: x.ti, at: x.at, bd: x.bd, gone: x.gone }; });
+        var l = j.notes.map(function (x) { return { id: x.id, re: x.re, ti: x.ti, at: x.at, bd: x.bd, gone: x.gone, own: x.by && x.by.o ? 1 : 0 }; });
         try { sessionStorage.setItem(KEY, JSON.stringify({ t: Date.now(), l: l })); } catch (e) {}
         draw(ul, l);
       }).catch(function () {});
