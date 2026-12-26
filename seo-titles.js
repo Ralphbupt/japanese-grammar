@@ -504,7 +504,7 @@ module.exports = {
     en: "What Is the JLPT? Levels N5–N1, Format, Pass Marks, Dates",
     zh: "JLPT 日本语能力考试是什么 — N5–N1 级别、题型、合格线、报名和出成绩时间",
     desc: "The JLPT explained: what N5, N4, N3, N2 and N1 mean, what's on the test and how long each part takes, pass marks, July and December test dates, registration (MyJLPT, overseas), results — and free practice for every level.",
-    descZh: "日本语能力考试（JLPT）一页看懂：N5 到 N1 各是什么水平、考什么、每科多长时间、合格线和单科最低分、7 月和 12 月考试、怎么报名、什么时候出成绩，以及每一级的免费练习。",
+    descZh: "日本语能力考试（JLPT，日本語能力試驗，日檢）一页看懂：N5 到 N1 各是什么水平、考什么、每科多长时间、合格线和单科最低分、7 月和 12 月考试、怎么报名、什么时候出成绩，以及每一级的免费练习。",
     level: "JLPT",
   },
   "jlpt-past-papers": {

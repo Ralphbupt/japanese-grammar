@@ -38,6 +38,7 @@ const SEARCH_JS = `<script>
   }
   function render(q) {
     q = (q || '').trim().toLowerCase(); if (window.jpTrad) q = jpTrad.fold(q);
+    q = q.replace(/(日檢|日检|(日本語|日本语|日语|日語|日文)?能力(試驗|試験|试验|考試|考试|測試|测试|測驗|测验|考))/g, 'jlpt ').trim(); // the exam's Chinese names: the pages say JLPT
     sel = -1;
     if (!idx) { results.innerHTML = '<li class="search-empty">加载中… / Loading…</li>'; return; }
     var m;
@@ -51,7 +52,11 @@ const SEARCH_JS = `<script>
         if ((r.t + ' ' + r.l).toLowerCase().indexOf(q) !== -1) inT.push(r);
         else if ((r.c || '').toLowerCase().indexOf(q) !== -1) inC.push(r);
       }
-      m = inT.concat(inC).slice(0, 40);
+      m = inT.concat(inC);
+      // Several words (jlpt n2) nowhere as one: the entries that have each of them.
+      var ws = q.split(' ').filter(Boolean);
+      if (!m.length && ws.length > 1) m = idx.filter(function(r){ var h = (r.t + ' ' + r.l + ' ' + r.id + ' ' + (r.c || '')).toLowerCase(); return ws.every(function(w){ return h.indexOf(w) !== -1; }); });
+      m = m.slice(0, 40);
     }
     if (!m.length) { results.innerHTML = '<li class="search-empty">无结果 / No results</li>'; return; }
     results.innerHTML = m.map(function(r){

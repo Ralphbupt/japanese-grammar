@@ -1,7 +1,7 @@
 # JLPT 日本语能力考试是什么：级别、题型、分数和报名||What Is the JLPT? Levels, Test Format, Scores & Registration
 
 :::zh
-**JLPT（日本語能力試験，日本语能力考试）**是给母语不是日语的人考的日语水平考试，由日本国际交流基金会和日本国际教育支援协会（JEES）主办，日本国内和全世界很多城市都能考。它分 **N5 到 N1 五个级别**，N5 最简单，N1 最难；**全部是选择题**，只考读和听，不考口语和写作。每年考两次，一般在 **7 月和 12 月的第一个星期日**。这一页把级别、题型、分数线、报名和出成绩的时间放在一起，最后列出每个级别在本站能免费练的内容。
+**JLPT（日本語能力試験，日本语能力考试；台湾叫「日本語能力試驗」，俗称「日檢」）**是给母语不是日语的人考的日语水平考试，由日本国际交流基金会和日本国际教育支援协会（JEES）主办，日本国内和全世界很多城市都能考。它分 **N5 到 N1 五个级别**，N5 最简单，N1 最难；**全部是选择题**，只考读和听，不考口语和写作。每年考两次，一般在 **7 月和 12 月的第一个星期日**。这一页把级别、题型、分数线、报名和出成绩的时间放在一起，最后列出每个级别在本站能免费练的内容。
 :::
 :::en
 **The JLPT (Japanese-Language Proficiency Test, 日本語能力試験)** is the standard Japanese test for people whose first language isn't Japanese. It's run by the Japan Foundation and Japan Educational Exchanges and Services (JEES) and held in Japan and in cities around the world. There are **five levels, N5 to N1**: N5 is the easiest, N1 the hardest. **Every question is multiple choice** — it tests reading and listening only, with no speaking or writing. It's held twice a year, usually on the **first Sunday of July and of December**. This page puts the levels, the test format, the pass marks, registration and results in one place, then lists what you can practise for free here at each level.
