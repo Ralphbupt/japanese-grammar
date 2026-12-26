@@ -5,8 +5,9 @@ const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const { ROOT, SITE, SITE_PATH, APP, APP_LIVE, PAGE_LANGS } = require("../config");
 const { localizePage, langVariant, writeLangPage } = require("../frame/page");
 
-const CSS = `<style>.ap-get{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem;margin:1.4rem 0 .6rem;padding:0;list-style:none}
+const CSS = `<style>.ap-get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:46rem;margin:1.4rem 0 .6rem;padding:0;list-style:none}
 .ap-get>li{display:flex;flex-direction:column;gap:.35rem;margin:0;padding:1.1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}
+@media(max-width:600px){.ap-get{grid-template-columns:1fr}}
 .ap-get b{font-size:1.08rem}.ap-get span{color:var(--text-muted);font-size:.88rem;line-height:1.6}.ap-get>li>:last-child{margin-top:auto}
 .ap-btn{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 1.2rem;border-radius:10px;font-weight:600;background:var(--ui);color:var(--ui-on);text-decoration:none}.ap-btn:hover{filter:brightness(1.1);color:var(--ui-on)}
 .ap-get .ap-soon{padding-top:.5rem;font-weight:600}.ap h2{font-size:1.2rem;margin:2.4rem 0 .6rem}.ap li,.ap p{line-height:1.8}.ap-sub{color:var(--text-muted);font-size:.88rem}</style>`;
