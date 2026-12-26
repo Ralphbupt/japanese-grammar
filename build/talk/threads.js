@@ -57,8 +57,8 @@ async function fetchDiscuss() {
 // chat and site, nor our own notices. A useful new thread of ours: put its id in front here. Both languages; localizePage keeps one.
 // Written at build time; site/settings/ads.js draws it again from the board when it is seen, by the same rules.
 const DS_PICKS = {
-  zh: ["tMEsXsKvpM7L", "-Udw7HVxhUK3", "QKPmOmmdMPk7", "biqUbppAKdiZ"],   // past papers; coming to Japan; forms in apps; job sites
-  en: ["1ybJaq63D8aV", "pS3oBVClU9CG", "jPUcwUjBIgS4"],
+  zh: ["tMEsXsKvpM7L", "7b1q81Gmevk3", "-Udw7HVxhUK3", "QKPmOmmdMPk7", "biqUbppAKdiZ"],   // past papers; the extension; coming to Japan; forms in apps; job sites
+  en: ["1ybJaq63D8aV", "6_4_zRFmuJXS", "pS3oBVClU9CG", "jPUcwUjBIgS4"],
 };
 const DS_SINCE = Date.UTC(2026, 11, 27), DS_NOT = ["chat", "site"];
 const DS_BOARD_NAMES = { say: ["怎么说", "How do you say…"], natural: ["这句自然吗", "Does this sound natural?"], nihongo: ["用日语写", "Write in Japanese"], grammar: ["语法问题", "Grammar"], jlpt: ["JLPT 备考", "JLPT prep"], work: ["在日本工作", "Working in Japan"], life: ["在日本生活", "Life in Japan"], chat: ["闲聊", "Free talk"], site: ["本站反馈", "Site feedback"] };
