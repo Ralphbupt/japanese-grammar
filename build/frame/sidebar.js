@@ -178,7 +178,7 @@ function run(site) {
   function hashFrom() {
     if (!curLv || !/^n[1-5]-(practice|vocabulary|grammar|listening|reading|words|cards)$/.test(slug)) return '';
     var h = location.hash;
-    for (var i = 0; i < NAV.hash.length; i++) if (new RegExp(NAV.hash[i][0]).test(h)) return NAV.hash[i][1];
+    for (var i = 0; i < NAV.hash.length; i++) if (new RegExp(NAV.hash[i][0]).test(h)) return NAV.hash[i][1] === 'notes' && document.referrer.indexOf('/my-notes/') < 0 ? '' : NAV.hash[i][1];   // a question sent by a friend is not from the notes
     return '';
   }
   function mark(from) {
