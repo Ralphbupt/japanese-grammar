@@ -255,7 +255,10 @@ function parseGrammarSections(md) {
       const descEnDash = enHeading.match(/\s[—–-]\s*(.+)$/);
       if (descEnParen) descriptionEn = descEnParen[1].trim();
       else if (descEnDash) descriptionEn = descEnDash[1].trim();
-      current = { term, description, descriptionEn, heading: headingText, no: +h2[1] };
+      else descriptionEn = (enHeading.match(/^[^(]*\s\((.+)\)$/) || [])[1] || null; // "… (As (for being)… / Even as…)"
+      // The name in English, for points whose own name is a Chinese or grammar word (疑问词, 受身形), not a pattern.
+      const nameEn = enHeading.replace(/\s*[（(][^（）()]+[）)]\s*$/, "").replace(/\s[—–-]\s.*$/, "").trim();
+      current = { term, nameEn, description, descriptionEn, heading: headingText, no: +h2[1] };
       continue;
     }
     if (line.startsWith("## ") && current) {
@@ -271,14 +274,17 @@ function parseGrammarSections(md) {
 // Same-term points within one lesson (e.g. そうだ 样态 vs 传闻) would
 // produce identical fronts — ambiguous at review time and merged by
 // Anki's duplicate detection. Suffix the parenthetical description.
+const termEn = (term, s) => (s.nameEn && (!/[〜\u3040-\u30ff]/.test(term) || [...term].some((c) => c === "总" || SC_CHARS.has(c))) ? s.nameEn : term);
+// The gloss on the English side: never the Chinese one, unless that is kana (〜てあげる/てもらう).
+const glossEn = (s) => s.descriptionEn || (/[\u4e00-\u9fff]/.test(s.description || "") ? "" : s.description || "");
 function markDisplayTerms(sections) {
   const termCount = {};
   for (const s of sections) termCount[s.term] = (termCount[s.term] || 0) + 1;
   for (const s of sections) {
     const dup = termCount[s.term] > 1;
     s.displayTerm = dup && s.description ? `${s.term}（${s.description}）` : s.term;
-    const descEn = s.descriptionEn || s.description;
-    s.displayTermEn = dup && descEn ? `${s.term} (${descEn})` : s.term;
+    const descEn = s.descriptionEn || s.description, name = termEn(s.term, s);
+    s.displayTermEn = dup && descEn ? `${name} (${descEn})` : name;
   }
   return sections;
 }
@@ -301,9 +307,9 @@ function lessonIndex(md, lessonNum) {
     const kind = pointKind(s), ref = `lesson${lessonNum}#${s.no}`, lesson = `lesson${lessonNum}`;
     if (kind === "vs") {
       const t = vsTermOf(s);
-      return [`${lessonNum}:${t}`, ref, lesson, t, t, s.description && !/辨析|对照|对比/.test(s.description) ? s.description : "", s.descriptionEn || ""];
+      return [`${lessonNum}:${t}`, ref, lesson, t, termEn(t, s), s.description && !/辨析|对照|对比/.test(s.description) ? s.description : "", s.descriptionEn || ""];
     }
-    return kind ? [`${lessonNum}:${s.term}`, ref, lesson, s.displayTerm, s.displayTermEn, s.description || "", s.descriptionEn || s.description || ""] : null;
+    return kind ? [`${lessonNum}:${s.term}`, ref, lesson, s.displayTerm, s.displayTermEn, s.description || "", glossEn(s)] : null;
   }).filter(Boolean);
 }
 
@@ -514,7 +520,7 @@ async function main() {
           onlineCards[level].push({
             id: `${lessonNum}:${vsTerm}`,
             lesson: `lesson${lessonNum}`, ref: `lesson${lessonNum}#${s.no}`,   // the lesson point (/my-grammar/, "got it")
-            term: { zh: vsTerm, en: vsTerm },
+            term: { zh: vsTerm, en: termEn(vsTerm, s) },
             desc: { zh: s.description && !/辨析|对照|对比/.test(s.description) ? s.description : "", en: s.descriptionEn || "" },
             meaning: { zh: mdHtml(s.meaning), en: mdHtml(s.meaningEn || s.meaning) },
             ex: ex0.items.slice(0, 3).map((e) => ({ ja: e.jpHtml, zh: e.zh || null, en: e.en || null, audio: null })),
@@ -529,7 +535,7 @@ async function main() {
         //    noise. Online cards still get them (meaning / rules only), so
         //    every grammar point is there to study.
         if (ex.items.length === 0) {
-          const descEn0 = s.descriptionEn || s.description;
+          const descEn0 = glossEn(s);
           onlineCards[level].push({
             id: `${lessonNum}:${s.term}`,
             lesson: `lesson${lessonNum}`, ref: `lesson${lessonNum}#${s.no}`,   // the lesson point (/my-grammar/, "got it")
@@ -577,7 +583,7 @@ async function main() {
         // Chinese text when a lesson lacks the :::en block (counted below).
         const meaningEn = s.meaningEn || s.meaning;
         if (!s.meaningEn) enMeaningFallbacks++;
-        const descEn = s.descriptionEn || s.description;
+        const descEn = glossEn(s);
         const frontEn = makeFront(s.displayTermEn, level, lessonNum);
         const backEn = makeBack(s.displayTermEn, descEn, meaningEn, renderExamples(ex.items, "en", false), lessonNum, lessonUrl, "en");
         const backEnApkg = makeBack(s.displayTermEn, descEn, meaningEn, renderExamples(ex.items, "en", true), lessonNum, lessonUrl, "en");

@@ -761,8 +761,8 @@ async function bundleLevel(level, ruby, mock) {
   for (const v of Object.values(refsUsed)) {
     if (!v.ex || v.ex.ja) continue;
     const tail = (s, rx) => { const m = s.match(rx); return m ? [m[1].trim(), m[2].trim()] : [s, ""]; };
-    const [ja, zh] = tail(v.ex.zh, /^(.*?)（([^（）]*)）\s*$/);
-    const en = tail(v.ex.en, /^(.*?)\s*\((.*)\)\s*$/)[1];
+    const [ja, zh] = tail(v.ex.zh, /^(.*?)（([^（）]*)）\s*(?:（[^（）]*）)?\s*$/); // a tag may follow: （推测） / [conjecture]
+    const en = tail(v.ex.en, /^(.*?)\s*\((.*)\)\s*(?:\[[^\]]*\])?\s*$/)[1];
     v.ex = { ja: await render(ja, rubyMode(level)), zh, en };
   }
   const used = new Set(out.map((q) => q.type));
