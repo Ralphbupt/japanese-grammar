@@ -61,6 +61,7 @@ Key facts:
 - Grammar lessons: ${totalLessons} lessons — N5 (lessons 0–17), N4 (18–34), N3 (35–58), N2 (59–75), N1 (76–92). Every example sentence has furigana and a recording.
 - Practice: ${allQ.toLocaleString("en-US")} exam-style questions, ${allCk} of them listening questions with audio, covering every JLPT item type. All free, no sign-up, each one explained in English and Chinese. Missed questions enter a spaced-repetition review list. Timed mock tests follow the real exam structure and estimate a pass/fail score.
 - Ask AI: a side panel on every lesson and after every practice question answers questions about that page; free, nothing to set up.
+- Languages: English, Simplified Chinese and Traditional Chinese (繁體中文) for the interface and all explanations.
 - Anki decks (.apkg with audio, and TSV) per level at ${SITE}anki/.
 
 Site: ${SITE}
@@ -115,7 +116,7 @@ ${guidePagesLlms.map(l => { const s = SEO_TITLES[l.id] || {}; return `- [${s.en 
 
 ## English and Chinese pages
 
-Every lesson, checklist, guide and practice page has an English page at \`${SITE}<page>/\` and a Chinese one at \`${SITE}zh/<page>/\` (hreflang en / zh-Hans).
+Every lesson, checklist, guide and practice page has an English page at \`${SITE}<page>/\` and a Chinese one at \`${SITE}zh/<page>/\` (hreflang en / zh-Hans, zh-Hant). The Chinese pages can also be read in Traditional Chinese (繁體中文, Taiwan wording) at the same address: browsers set to Traditional Chinese get it by themselves, anyone else picks it in the language menu.
 
 ## Feeds and metadata
 

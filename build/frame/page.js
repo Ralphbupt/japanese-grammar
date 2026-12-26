@@ -77,7 +77,7 @@ function langVariant(id, lang) {
     id,
     url: at(lang),
     htmlAttrs: ` data-force-lang="${lang.code}"` + others.map(o => ` data-alt-${o.code}="${SITE_PATH}${o.dir}${id}/"`).join(""),
-    hreflang: PAGE_LANGS.map(o => `\n<link rel="alternate" hreflang="${o.hreflang}" href="${at(o)}">`).join("")
+    hreflang: PAGE_LANGS.flatMap(o => [o.hreflang, ...(o.also || [])].map(h => `\n<link rel="alternate" hreflang="${h}" href="${at(o)}">`)).join("")
       + `\n<link rel="alternate" hreflang="x-default" href="${at(PAGE_LANGS[0])}">`,
   };
 }

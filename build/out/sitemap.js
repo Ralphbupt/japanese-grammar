@@ -26,8 +26,8 @@ function run(site) {
   // A page published once per language (PAGE_LANGS): one <url> per copy,
   // each listing all of them (hreflang).
   const pushLangUrls = (id, lastmod, changefreq, priority) => {
-    const alternates = PAGE_LANGS.map(lang => `
-    <xhtml:link rel="alternate" hreflang="${lang.hreflang}" href="${SITE}${lang.dir}${id}/"/>`).join("") + `
+    const alternates = PAGE_LANGS.flatMap(lang => [lang.hreflang, ...(lang.also || [])].map(h => `
+    <xhtml:link rel="alternate" hreflang="${h}" href="${SITE}${lang.dir}${id}/"/>`)).join("") + `
     <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${id}/"/>`;
     for (const lang of PAGE_LANGS) {
       sitemapUrls.push(`  <url>

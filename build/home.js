@@ -413,7 +413,7 @@ function run(site) {
   "name": "jpnotes – JLPT N5 to N1",
   "description": "Free structured Japanese grammar notes covering JLPT N5 to N1, with bilingual explanations, example sentences, and spaced repetition.",
   "provider": { "@id": "${SITE}#org" },
-  "inLanguage": ["en", "zh-CN"],
+  "inLanguage": ["en", "zh-CN", "zh-Hant"],
   "educationalLevel": "Beginner to Advanced (JLPT N5–N1)",
   "about": { "@type": "Thing", "name": "Japanese Language Grammar" },
   "isAccessibleForFree": true,
@@ -432,7 +432,7 @@ function run(site) {
   "name": "jpnotes.dev",
   "alternateName": ["jpnotes", "jp notes", "JPNotes", "日语语法笔记"],
   "url": "${SITE}",
-  "inLanguage": ["en", "zh-CN"],
+  "inLanguage": ["en", "zh-CN", "zh-Hant"],
   "publisher": { "@id": "${SITE}#org" }
 },
 {

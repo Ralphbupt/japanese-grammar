@@ -196,7 +196,7 @@ const DAY_TO_LESSON = {
 // :::xx blocks in the markdown, and its lang-xx CSS + preference handling.
 const PAGE_LANGS = [
   { code: "en", dir: "", htmlLang: "en", hreflang: "en", ogLocale: "en_US" },
-  { code: "zh", dir: "zh/", htmlLang: "zh-CN", hreflang: "zh-Hans", ogLocale: "zh_CN" },
+  { code: "zh", dir: "zh/", htmlLang: "zh-CN", hreflang: "zh-Hans", also: ["zh-Hant"] /* the same address: a Traditional Chinese browser is shown 繁體 (frame/trad.js) */, ogLocale: "zh_CN" },
 ];
 
 module.exports = {

@@ -4,7 +4,7 @@
 [![Deploy](https://github.com/Ralphbupt/japanese-grammar/actions/workflows/deploy.yml/badge.svg)](https://github.com/Ralphbupt/japanese-grammar/actions/workflows/deploy.yml)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 
-Free, bilingual JLPT grammar notes from N5 to N1, published at **[jpnotes.dev](https://jpnotes.dev/)** (English) and **[jpnotes.dev/zh/](https://jpnotes.dev/zh/)** (中文).
+Free, bilingual JLPT grammar notes from N5 to N1, published at **[jpnotes.dev](https://jpnotes.dev/)** (English) and **[jpnotes.dev/zh/](https://jpnotes.dev/zh/)** (中文: 简体 / 繁體).
 
 Every grammar point covers how it attaches, what it means, example sentences with audio, how it differs from the patterns it gets confused with, and practice questions. The notes began as one learner's study log (N5 → N2 in 2026) and are now written for other learners.
 
