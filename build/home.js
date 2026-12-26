@@ -302,7 +302,7 @@ function run(site) {
       <p class="hero-tr"><span class="lang-zh">明明吃了药，还是疼。</span><span class="lang-en">I took the medicine, and it still hurts.</span></p>
       <figcaption><b lang="ja">〜のに</b><span class="lang-zh">明明……却……：结果和预想的相反，带着意外或不满。</span><span class="lang-en">even though …: the result goes against what you expected, with surprise or complaint.</span> <a href="lesson15/"><span class="lang-zh">第 15 课</span><span class="lang-en">Lesson 15</span></a></figcaption>
     </figure>${HOME_TRY_SLOT}
-  </header>${homeLvHtml}${homeLvHtml ? '<div id="home-dash2" hidden></div><script>window.jpDashLow && jpDashLow()</script>' : ""}${homePracticeHtml}
+  </header>${homeLvHtml}${homePracticeHtml}
   <section class="home-levels">
     <h2><span class="lang-zh">按级别学习</span><span class="lang-en">Browse by JLPT level</span></h2>
     <div class="level-grid">

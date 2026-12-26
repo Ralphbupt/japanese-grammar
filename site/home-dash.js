@@ -1,6 +1,6 @@
 /* Home page, for a reader who has studied here, in place of the introduction — three parts from top to
  * bottom (aileen's layout, 2026-12-18; since her home page request of 2026-12-25: 目标考试, 今日学习, 继续学习, 学习进度, then
- * 自主学习 #home-lv, then 每日一签 in #home-dash2; two cards at the top, the rest without a frame):
+ * 自主学习 #home-lv; two cards at the top, the rest without a frame):
  * 目标考试 (exam, countdown, how much of the level's question bank was tried), 今日学习 (the day's tasks as one
  * list in one card: 背单词, 背语法, 今日练习, 错题复习; then small entries: the level's lessons, its news to listen to,
  * what else was left unfinished) and 学习进度 (the last seven days, one wide card). Inline, right before the
@@ -20,17 +20,17 @@
  * studied is the sidebar's (jp_sb_lv), else the one last practised. GA goal_set {lv, ex}.
  * 学习进度 shows the study time of the last seven days (jp_time, settings-modal.js) once a minute of it exists:
  * minutes a day and what they went on; before that, answers a day.
- * 每日一签 (aileen's idea in the pool: like drawing an omikuji slip, a reason to open the site every day),
- * the panel's last card: one draw a day — a proverb, a four-character idiom, a set phrase or a line of
+ * 今日一签 (aileen's idea in the pool: like drawing an omikuji slip) comes with 打卡 since 2026-12-27 (the owner: one
+ * thing, not two): checking in, wherever, draws the day's slip and it stands under the stamps — a proverb, a four-character idiom, a set phrase or a line of
  * encouragement, with its reading, meaning and a note. This browser only: jp_slip = { d: day, id, seen: [ids] };
  * a slip does not come back until every one has been drawn. The slips (questions/slips/slips.json →
- * /quiz/slips.json, rows [id, kind, ja, reading, zh, en, note zh, note en]) are fetched on the draw, or on
- * load once today's is drawn. The speaker is the shared word-audio button (via slip). GA slip_draw {id, k, n}.
+ * /quiz/slips.json, rows [id, kind, ja, reading, zh, en, note zh, note en]) are fetched once
+ * 打卡 can be pressed. The speaker is the shared word-audio button (via slip). GA slip_draw {id, k, n}.
  * The page holds both languages: hrefs follow body.lang-en. GA home_dash {full, start, rows, tm, slip}, home_dash_go {to, lv}. */
 (function () {
   var el = document.getElementById('home-dash'), T = window.jpToday;
   if (!el || !T) return;
-  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], sent = false, picking = false, busy = false, low = '', el2 = null;
+  var LV = ['N5', 'N4', 'N3', 'N2', 'N1'], sent = false, picking = false, busy = false;
   function b(z, e) { return '<span class="lang-zh">' + z + '</span><span class="lang-en">' + e + '</span>'; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function ls(k) { try { return JSON.parse(localStorage.getItem(k)) || null; } catch (e) { return null; } }
@@ -287,7 +287,7 @@
   function restTx(n) { return rest ? b('收起', 'Show fewer') : b('还有 ' + n + ' 项没做完', n + ' more not finished'); }
   // 打卡: pressed by the reader once something was studied today; a broken run can be made good; the next seal (today.js
   // stamp(), seals()). Under the day's tasks.
-  var ckNew = false, slNew = '';
+  var ckNew = false, seNew = '';
   // The reader's team (组队打卡, site/team.js), as this browser last heard: jp_team, asked again after five minutes.
   function teamNow() {
     if (!el.hasAttribute('data-team')) return {};
@@ -307,12 +307,12 @@
     var x = T.stamp(), tm = teamNow(), tmOn = (tm.on || 0) + (x.st === 'on' ? 1 : 0), days = function (n) { return b('连续学习 <b>' + n + '</b> 天', '<b>' + n + '</b> day' + (n > 1 ? 's' : '') + ' in a row'); }, f = x.fix, nd = f && f.ds.length;
     var xs = T.seals(), got = xs.filter(function (s) { return s.got; }), rd = T.sealsReady(xs), next = xs.filter(function (s) { return !s.got; }).sort(function (p, q) { return q.now / q.need - p.now / p.need; })[0];
     // just pressed → one waiting to be pressed → got today → the next one
-    var mine = got.filter(function (s) { return s.id === slNew; })[0], day = got.filter(function (s) { return new Date(s.got).toDateString() === new Date().toDateString(); }).sort(function (p, q) { return q.got - p.got; })[0];
+    var mine = got.filter(function (s) { return s.id === seNew; })[0], day = got.filter(function (s) { return new Date(s.got).toDateString() === new Date().toDateString(); }).sort(function (p, q) { return q.got - p.got; })[0];
     var sn = function (s) { return b(T.sealName(s), T.sealName(s, 1)); }, show = mine || rd[0] || day || next, wait = show && !show.got && show.have >= show.need;
     return '<div class="hd-stamp" data-st="' + x.st + '"><div class="hd-stamp-t"><h3>' + b('每日打卡', 'Daily check-in') + '</h3><p role="status">' +
-      (x.st === 'on' ? b('今天打过卡了', 'Checked in today') + ' · ' + days(x.run) : x.st === 'can' ? b('今天学过了，可以打卡', 'You studied today: check in') : b('答一道题或学一分钟，就可以打卡', 'One question or one minute of study, then check in')) + '</p></div>' + T.stampRow(x, ckNew) +
+      (x.st === 'on' ? b('今天打过卡了', 'Checked in today') + ' · ' + days(x.run) : x.st === 'can' ? b('今天学过了，打卡抽一签', 'You studied today: check in and draw your slip') : b('答一道题或学一分钟，就可以打卡抽签', 'One question or one minute of study, then check in and draw a slip')) + '</p></div>' + T.stampRow(x, ckNew) +
       '<div class="hd-stamp-a">' + (x.st === 'can' ? '<button type="button" class="hd-btn hd-stamp-b" data-stamp>' + b('打卡', 'Check in') + '</button>' : x.st === 'on' ? '<button type="button" class="hd-more hd-share" data-ckshare>' + b('分享', 'Share') + '</button>' : '') +
-      (el.hasAttribute('data-team') ? a('team/', 'team', 'hd-more', (tm.n > 1 ? b('小队今天 ' + tmOn + ' / ' + tm.n + ' 人打卡', 'Team: ' + tmOn + ' of ' + tm.n + ' today') : b('组队打卡', 'Team up')) + ' →') : '') + '</div></div>' +
+      (el.hasAttribute('data-team') ? a('team/', 'team', 'hd-more', (tm.n > 1 ? b('小队今天 ' + tmOn + ' / ' + tm.n + ' 人打卡', 'Team: ' + tmOn + ' of ' + tm.n + ' today') : b('组队打卡', 'Team up')) + ' →') : '') + '</div></div>' + slipHtml() +
       (tm.cheers && tm.cheers.length ? '<div class="hd-stamp-x"><p>' + b('<b>' + tm.cheers.map(esc).join('、') + '</b> 给你加油', '<b>' + tm.cheers.map(esc).join(', ') + '</b> ' + (tm.cheers.length > 1 ? 'cheer' : 'cheers') + ' you on') + '</p></div>' : '') +
       (tm.nudges && tm.nudges.length && x.st !== 'on' ? '<div class="hd-stamp-x"><p>' + b('<b>' + tm.nudges.map(esc).join('、') + '</b> 戳了你一下，等你今天打卡', '<b>' + tm.nudges.map(esc).join(', ') + '</b> nudged you: they are waiting for your check-in') + '</p></div>' : '') +
       (f ? '<div class="hd-stamp-x"><p>' + (x.st === 'none' ? b('漏了 ' + nd + ' 天。今天学一点，就能补签，连续天数不清零。', nd + (nd > 1 ? ' days' : ' day') + ' missed. Study a little today and you can make it good.') : b('漏了 ' + nd + ' 天，补签后是连续 <b>' + f.run + '</b> 天。本月还能补 ' + x.left + ' 次。', nd + (nd > 1 ? ' days' : ' day') + ' missed. Make it good for <b>' + f.run + '</b> days in a row. ' + x.left + ' left this month.')) + '</p>' +
@@ -376,32 +376,28 @@
       '<p class="hd-cap">' + (timed ? b('每天学习的分钟数', 'Minutes a day') : b('每天答的题数', 'Answers a day')) + '</p></div></div>' +
       '<div class="hd-prog-f">' + (bankHtml(lv) || '<span></span>') + '<button type="button" class="hd-more hd-share" data-ckshare>' + b('分享学习记录', 'Share') + '</button></div></section>';
   }
-  var SL = null, slWait = null, slNew = false, KIND = { kotowaza: ['谚语', 'Proverb'], yoji: ['四字熟语', 'Four-character idiom'], kanyou: ['惯用表达', 'Set phrase'], hitokoto: ['一句话', 'A word for today'] };
+  var SL = null, slWait = null, slFresh = false, KIND = { kotowaza: ['谚语', 'Proverb'], yoji: ['四字熟语', 'Four-character idiom'], kanyou: ['惯用表达', 'Set phrase'], hitokoto: ['一句话', 'A word for today'] };
   var SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
   function slipLoad() { return slWait || (slWait = fetch('/quiz/slips.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { SL = d; }).catch(function () { slWait = null; })); }
   function slipToday() { var st = ls('jp_slip') || {}; return st.d === T.day() && st.id ? st.id : ''; }
-  function slipHtml() {
-    var id = slipToday(), x = id && SL && SL.filter(function (s) { return s[0] === id; })[0];
-    if (id && !SL) slipLoad().then(function () { if (SL) render(); });
-    var h = '<section class="hd-card hd-slip' + (x ? ' on' + (slNew ? ' new' : '') : '') + '"><div class="hd-slip-h"><h2>' + b('每日一签', 'Today’s slip') + '</h2>' + (x ? '<small>' + b(KIND[x[1]][0], KIND[x[1]][1]) + '</small>' : '') + '</div>';
-    if (!x) return h + '<div class="hd-slip-0"><p class="hd-sub">' + b('今天会抽到哪一句日语？', 'Which line of Japanese will you get today?') + '</p>' +
-      '<button type="button" class="hd-btn" data-slip="1">' + b('抽一张', 'Draw one') + '</button></div></section>';
-    return h + '<div class="hd-slip-b"><p class="hd-slip-ja" lang="ja"><span>' + esc(x[2]) + '</span><button type="button" class="wa-btn" data-wa="' + esc(x[2]) + '" data-war="' + esc(x[3]) + '" data-wav="slip" aria-label="听读音 / Hear it">' + SPK + '</button></p>' +
-      '<p class="hd-slip-r" lang="ja">' + esc(x[3]) + '</p><p class="hd-slip-m">' + b(esc(x[4]), esc(x[5])) + '</p>' + (x[6] ? '<p class="hd-slip-n">' + b(esc(x[6]), esc(x[7])) + '</p>' : '') + '</div>' +
-      '<p class="hd-slip-f">' + b('明天再来抽下一张', 'Come back tomorrow for the next one') + '</p></section>';
-  }
+  // Checked in and no slip yet: draw one. The list is fetched as soon as 打卡 can be pressed, so the slip comes with the stamp.
   function slipDraw() {
-    slipLoad().then(function () {
-      if (!SL || !SL.length || slipToday()) return render();
-      var st = ls('jp_slip') || {}, seen = (st.seen || []).filter(function (id) { return SL.some(function (s) { return s[0] === id; }); });
-      if (seen.length >= SL.length) seen = [];
-      var left = SL.filter(function (s) { return seen.indexOf(s[0]) < 0; }), x = left[Math.floor(Math.random() * left.length)];
-      seen.push(x[0]);
-      try { localStorage.setItem('jp_slip', JSON.stringify({ d: T.day(), id: x[0], seen: seen })); } catch (e) {}
-      slNew = true; render(); slNew = false;
-      var at = document.querySelector('.hd-slip-ja'); if (at) { at.tabIndex = -1; at.focus({ preventScroll: true }); }
-      if (window.gaEvent) window.gaEvent('slip_draw', { id: x[0], k: x[1], n: seen.length });
-    });
+    var st = T.stamp().st; slFresh = false; if (st === 'none' && !slipToday()) return;
+    if (!SL) { slipLoad().then(function () { if (SL && T.stamp().st === 'on') render(); }); return; }
+    if (st !== 'on' || !SL.length || slipToday()) return;
+    var kept = ls('jp_slip') || {}, seen = (kept.seen || []).filter(function (id) { return SL.some(function (s) { return s[0] === id; }); });
+    if (seen.length >= SL.length) seen = [];
+    var left = SL.filter(function (s) { return seen.indexOf(s[0]) < 0; }), x = left[Math.floor(Math.random() * left.length)];
+    seen.push(x[0]);
+    try { localStorage.setItem('jp_slip', JSON.stringify({ d: T.day(), id: x[0], seen: seen })); } catch (e) {}
+    slFresh = true;
+    if (window.gaEvent) window.gaEvent('slip_draw', { id: x[0], k: x[1], n: seen.length });
+  }
+  function slipHtml() {
+    var id = slipToday(), x = id && SL && SL.filter(function (s) { return s[0] === id; })[0]; if (!x) return '';
+    return '<div class="hd-slip on' + (slFresh ? ' new' : '') + '"><p class="hd-slip-k">' + b('今日一签', 'Today’s slip') + ' · ' + b(KIND[x[1]][0], KIND[x[1]][1]) + '</p>' +
+      '<p class="hd-slip-ja" lang="ja"><span>' + esc(x[2]) + '</span><button type="button" class="wa-btn" data-wa="' + esc(x[2]) + '" data-war="' + esc(x[3]) + '" data-wav="slip" aria-label="听读音 / Hear it">' + SPK + '</button></p>' +
+      '<p class="hd-slip-r" lang="ja">' + esc(x[3]) + '</p><p class="hd-slip-m">' + b(esc(x[4]), esc(x[5])) + '</p>' + (x[6] ? '<p class="hd-slip-n">' + b(esc(x[6]), esc(x[7])) + '</p>' : '') + '</div>';
   }
   // A new reader who has picked a level in the introduction (jp_start, this browser; HOME_PICK_JS in build.js): the same
   // tasks as everyone's, no figures of nothing. With the first thing studied it is the page above, by itself (B7, aileen).
@@ -415,29 +411,25 @@
     var S = T.state(), L = ls('jp_last_lesson'), done = T.studied(S), start = !done && LV.indexOf(localStorage.getItem('jp_start')) >= 0, has = done || start;
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
-    if (!has && !(L && L.id)) { el.hidden = true; low = ''; lower(); return; }
+    if (!has && !(L && L.id)) { el.hidden = true; return; }
     var R = rows(S, L);
     // The lower half of the page shows this level only (build.js homeLvHtml, CSS by html[data-hlv]).
     if (has) document.documentElement.setAttribute('data-hlv', R.lv);
+    if (done) slipDraw();
     var TD = has ? todayHtml(S, R) : null, CO = has ? goOnHtml(R, R.lv, start) : null;
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
     else if (start) el.innerHTML = startHtml(S, R.lv, TD, CO);
     else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + weekHtml(S, R.lv) + '</div>';
-    low = done ? '<div class="hd-grid">' + slipHtml() + '</div>' : ''; lower();
     el.hidden = false;
     links();
     if (was && (was = el.querySelector(was))) was.focus({ preventScroll: true });
     if (has && !(T.ready() && T.cards()) && !busy && !T.failed()) load();   // the first due thing came later: from the account, from another tab
     if (!sent && T.ready() && (!has || T.cards())) { sent = true; if (window.gaEvent) window.gaEvent('home_dash', { full: done ? 1 : 0, start: start ? 1 : 0, rows: (TD ? TD.tos.concat(CO.tos) : R.xs.map(function (x) { return x.to; })).join(','), tm: done && el.querySelector('.hd-prog[data-tm]') ? 1 : 0, slip: !done ? '' : slipToday() ? 1 : 0 }); }
   }
-  // 每日一签 comes after 自主学习 (#home-lv), in a place of its own that build.js writes there and
-  // fills with window.jpDashLow() as the page is read; this script stands before both.
-  function lower() { el2 = el2 || document.getElementById('home-dash2'); if (el2) { el2.innerHTML = low; el2.hidden = !low; } }
-  window.jpDashLow = function () { lower(); links(); };
-  function on(f) { document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('#home-dash, #home-dash2')) f(e); }); }
+  function on(f) { document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('#home-dash')) f(e); }); }
   function links() {
     var dir = document.body.classList.contains('lang-en') ? '/' : '/zh/';
-    document.querySelectorAll('#home-dash a[data-h], #home-dash2 a[data-h]').forEach(function (x) { x.setAttribute('href', dir + x.getAttribute('data-h')); });
+    document.querySelectorAll('#home-dash a[data-h]').forEach(function (x) { x.setAttribute('href', dir + x.getAttribute('data-h')); });
   }
   render();
   // Signed in: sync.js brings the account's latest copy here, as on a practice page.
@@ -468,11 +460,10 @@
   });
   on(function (e) {
     if (!e.target.closest('[data-press]')) return;
-    slNew = T.award('', 'home'); render(); slNew = '';
+    seNew = T.award('', 'home'); render(); seNew = '';
     var f = el.querySelector('.hd-seal button, .hd-seal a'); if (f) f.focus({ preventScroll: true });
   });
   on(function (e) { var b = e.target.closest('[data-ckshare]'); if (b && window.jpTime) window.jpTime.share('week', 'home', b); });
-  on(function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });
   on(function (e) {
     var x = e.target.closest('a[data-to]');
     if (x && window.gaEvent) window.gaEvent('home_dash_go', { to: x.getAttribute('data-to'), lv: x.getAttribute('data-to') === 'level' ? x.textContent : x.getAttribute('data-to') === 'other' ? x.parentNode.getAttribute('data-olv').replace('-', 'none') : '' });

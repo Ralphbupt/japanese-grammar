@@ -46,26 +46,21 @@ html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 .hd-grid { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 1.6rem; }
 .hd-card { padding: 1.1rem 1.25rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); }
 .hd-card h2, .hd-today > h2 { font-size: 1.05rem; margin: 0 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }
-/* 学习进度, 每日一签: under a rule, no frame — the cards are the exam and the day's tasks only (B8) */
-:is(#home-dash .hd-prog, #home-dash2 .hd-card) { padding: 1.4rem 0 0; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: none; }
-#home-dash2 .hd-grid { gap: 1.8rem; margin-bottom: 2.4rem; }
-/* 每日一签: closed, a line and the button; drawn, the slip — a paper strip with the phrase in Mincho */
-.hd-slip-h { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: .7rem; }
-.hd-slip-h h2 { margin: 0; }
-.hd-slip-h small { font-size: .8rem; color: var(--text-muted); }
-.hd-slip-0 { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .7rem 1.5rem; }
-.hd-slip-0 .hd-sub { flex: 1 1 16rem; margin: 0; }
-.hd-slip-b { padding: 1.1rem 1.25rem 1rem; border-radius: var(--radius); background: var(--panel-bg); border-top: 3px double var(--border); border-bottom: 3px double var(--border); text-align: center; }
-.hd-slip-ja { display: flex; align-items: center; justify-content: center; gap: .2rem; margin: 0; font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", serif; font-size: 1.55rem; font-weight: 600; line-height: 1.5; color: var(--text-strong); }
+/* 学习进度: under a rule, no frame — the cards are the exam and the day's tasks only (B8) */
+#home-dash .hd-prog { padding: 1.4rem 0 0; border: 0; border-top: 1px solid var(--border); border-radius: 0; background: none; }
+/* 今日一签, drawn with the check-in: a paper strip under the stamps, the phrase in Mincho */
+#home-dash .hd-slip { margin-top: .9rem; padding: .9rem 1.25rem 1rem; border-radius: var(--radius); background: var(--panel-bg); border-top: 3px double var(--border); border-bottom: 3px double var(--border); text-align: center; }
+#home-dash .hd-slip p { margin: 0; }
+#home-dash .hd-slip .hd-slip-k { font-size: .8rem; color: var(--text-muted); }
+#home-dash .hd-slip .hd-slip-ja { display: flex; align-items: center; justify-content: center; gap: .2rem; margin-top: .3rem; font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", serif; font-size: 1.55rem; font-weight: 600; line-height: 1.5; color: var(--text-strong); }
 .hd-slip-ja .wa-btn { flex: none; }
-.hd-slip-r { margin: .15rem 0 0; font-size: .86rem; letter-spacing: .04em; color: var(--text-muted); }
-.hd-slip-m { margin: .8rem 0 0; font-size: 1rem; font-weight: 600; line-height: 1.6; color: var(--text); }
-.hd-slip-n { margin: .3rem auto 0; max-width: 34rem; font-size: .88rem; line-height: 1.65; color: var(--text-muted); }
-.hd-slip-f { margin: .7rem 0 0; font-size: .8rem; text-align: center; color: var(--text-muted); }
-.hd-slip.new .hd-slip-b { animation: hd-slip-in .5s ease-out; transform-origin: top center; }
+#home-dash .hd-slip .hd-slip-r { font-size: .86rem; letter-spacing: .04em; color: var(--text-muted); }
+#home-dash .hd-slip .hd-slip-m { margin-top: .6rem; font-size: 1rem; font-weight: 600; line-height: 1.6; color: var(--text); }
+#home-dash .hd-slip .hd-slip-n { margin: .3rem auto 0; max-width: 34rem; font-size: .88rem; line-height: 1.65; color: var(--text-muted); }
+.hd-slip.new { animation: hd-slip-in .5s ease-out; transform-origin: top center; }
 @keyframes hd-slip-in { from { opacity: 0; transform: scaleY(.2) translateY(-.4rem); } to { opacity: 1; transform: none; } }
-@media (prefers-reduced-motion: reduce) { .hd-slip.new .hd-slip-b { animation: none; } }
-@media (max-width: 600px) { .hd-slip-ja { font-size: 1.3rem; } .hd-slip-b { padding: 1rem .8rem .9rem; } .hd-slip-0 .hd-btn { flex: 1 1 100%; } }
+@media (prefers-reduced-motion: reduce) { .hd-slip.new { animation: none; } }
+@media (max-width: 600px) { #home-dash .hd-slip .hd-slip-ja { font-size: 1.3rem; } #home-dash .hd-slip { padding-inline: .8rem; } }
 /* 目标考试: name and date left, the countdown right, the bank's progress and the two actions on one line below */
 .hd-goal { border-color: transparent; background: var(--panel-bg); }
 .hd-goal:has(> .hd-pick) { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 2rem; }
