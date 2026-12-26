@@ -59,6 +59,7 @@
       lessonState(o, local, remote);    // nor the lesson ticks and display prefs, which live outside jp_quiz_v1
       writingState(o, local, remote);   // nor what was written on the writing pages
       timeState(o, local, remote);      // nor the study time
+      stampState(o, local, remote);     // nor the days checked in and the seals
       return o;
     }
     var a = local, b = remote, prim = (a.at || 0) >= (b.at || 0) ? a : b, sec = prim === a ? b : a;
@@ -160,6 +161,7 @@
     lessonState(out, a, b);
     writingState(out, a, b);
     timeState(out, a, b);
+    stampState(out, a, b);
     out.at = Math.max(a.at || 0, b.at || 0);
     // Fields a newer quiz.js may add: the more recent side's.
     keys(prim, sec).forEach(function (k) { if (!(k in out)) out[k] = k in prim ? prim[k] : sec[k]; });
@@ -220,6 +222,15 @@
       if (Object.keys(m).length) o[dev] = m;
     });
     if (Object.keys(o).length) out.time = o; else delete out.time;
+  }
+  // 打卡 (today.js stamp()): ck = days checked in, mk = days made good, sl = seals got, each { key: ms }. Nothing of it is ever
+  // taken back, so both sides' count, the earlier time where both have the key.
+  function stampState(out, a, b) {
+    ['ck', 'mk', 'sl'].forEach(function (f) {
+      var x = a[f] || {}, y = b[f] || {}, m = {};
+      keys(x, y).forEach(function (d) { m[d] = Math.min(+x[d] || Infinity, +y[d] || Infinity); });
+      if (Object.keys(m).length) out[f] = m; else delete out[f];
+    });
   }
   function rids(a, b) {
     var seen = {}, out = [];

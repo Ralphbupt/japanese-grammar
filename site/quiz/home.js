@@ -1,11 +1,11 @@
 
   // ─── Home ───
-  function streak() {
-    var n = 0, d = new Date();
+  function streak() {   // days made good (补签, today.js) count
+    var n = 0, mk = S.mk || {}, d = new Date();
     if (!S.days[today()]) d.setDate(d.getDate() - 1);   // today not started yet doesn't break it
     for (;;) {
       var k = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
-      if (!S.days[k]) return n;
+      if (!S.days[k] && !mk[k]) return n;
       n++; d.setDate(d.getDate() - 1);
     }
   }

@@ -13,7 +13,6 @@
   function dayKey(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
   function back(n) { var d = new Date(); d.setDate(d.getDate() - n); return dayKey(d); }
   function sum(days, from, to) { var n = 0; for (var i = from; i < to; i++) n += days[back(i)] || 0; return n; }
-  function streak(days) { var i = days[back(0)] ? 0 : 1, n = 0; while (days[back(i)]) { n++; i++; } return n; }
   var SK = [['moji', '词汇', 'Vocabulary', '-vocabulary/'], ['bunpou', '语法', 'Grammar', '-grammar/'], ['choukai', '听力', 'Listening', '-listening/'], ['dokkai', '阅读', 'Reading', '-reading/']];
   function row(href, name, done, total, unit, right, to) {
     var pct = total ? Math.round(done / total * 100) : 0;
@@ -25,9 +24,10 @@
   // what the time went on. 分享打卡 = the same as a picture. GA time_period {p}.
   var TP = 'week';
   try { TP = localStorage.getItem('jp_time_p') || 'week'; } catch (e) {}
+  var ckNew = false;
   function timeHtml() {
     var TM = window.jpTime; if (!TM) return '';
-    var P = TM.period(TP), en = EN, D = P.days, viz = '', i, top = 1, pv = P.prev;
+    var P = TM.period(TP), CK = T.stamp(), en = EN, D = P.days, viz = '', i, top = 1, pv = P.prev;
     if (!TM.period('all').n) return '';
     if (TP === 'week') {
       for (i = 0; i < D.length; i++) top = Math.max(top, D[i].s, D[i].q * 30);
@@ -47,22 +47,32 @@
       for (i = 0; i < D.length; i++) { k = D[i].yr + '-' + D[i].mo; if (!m || m.k !== k) M.push(m = { k: k, mo: D[i].mo, s: 0, n: 0 }); m.s += D[i].s; if (D[i].ok) m.n++; }
       M = M.slice(-12); for (i = 0; i < M.length; i++) top = Math.max(top, M[i].s, M[i].n * 600);
       viz = '<div class="pg-wk pg-mo">' + M.map(function (m, i) { var v = m.s || m.n * 600; return '<span class="ok' + (i === M.length - 1 ? ' now' : '') + '"><small>' + (m.s >= 1800 ? (m.s / 3600).toFixed(1) : '') + '</small><i style="height:' + (v ? Math.max(.25, v * 3.2 / top).toFixed(2) : 0) + 'rem"></i><em>' + (en ? m.mo : m.mo + '月') + '</em><u>' + m.n + (en ? ' d' : ' 天') + '</u></span>'; }).join('') + '</div>' +
-        '<p class="wb-muted pg-note">' + t('柱子是每月的学习时间（小时），下面是打卡天数。', 'Bars: hours of study a month; below, the days you studied.') + '</p>';
+        '<p class="wb-muted pg-note">' + t('柱子是每月的学习时间（小时），下面是学习的天数。', 'Bars: hours of study a month; below, the days you studied.') + '</p>';
     }
     var fact = function (n, l) { return '<span><b>' + n + '</b> ' + l + '</span>'; };
-    return '<div class="pg-lv pg-time" id="time"><h2>' + t('学习时长与打卡', 'Study time') + '<small>' + (P.today ? t('✓ 今天已打卡', '✓ Studied today') : t('今天还没打卡', 'Nothing yet today')) + '</small></h2>' +
+    return '<div class="pg-lv pg-time" id="time"><h2>' + t('学习时长与打卡', 'Study time') + '<small>' + (P.today ? t('✓ 今天学过了', '✓ Studied today') : t('今天还没学', 'Nothing yet today')) + '</small></h2>' +
+      '<div class="pg-ck">' + T.stampRow(CK, ckNew) + (CK.st === 'can' ? '<button type="button" class="wb-btn" data-stamp>' + t('打卡', 'Check in') + '</button>' : '') + '<span role="status">' + (CK.st === 'on' ? t('今天打过卡了，一共 ' + CK.n + ' 次', 'Checked in today, ' + CK.n + ' in all') : CK.st === 'none' ? t('学过之后就可以打卡', 'Study something, then check in') : '') + '</span>' + (CK.fix && CK.st !== 'none' ? '<button type="button" class="wb-btn" data-makeup>' + t('补签 ' + CK.fix.ds.length + ' 天，连续 ' + CK.fix.run + ' 天', 'Make good ' + CK.fix.ds.length + ' day' + (CK.fix.ds.length > 1 ? 's' : '') + ': ' + CK.fix.run + ' in a row') + '</button>' : '') + '</div>' +
       '<p class="pg-tp">' + ['day', 'week', 'month', 'all'].map(function (p) { return '<button type="button" data-tp="' + p + '" aria-pressed="' + (p === TP) + '">' + TM.pname(p, en) + '</button>'; }).join('') +
       '<button type="button" class="pg-sh" data-tshare>' + t('分享打卡', 'Share') + '</button></p>' +
-      '<p class="pg-th"><b>' + TM.fmt(P.total, en) + '</b>' + fact(P.q, t('题', P.q === 1 ? 'answer' : 'answers')) + (TP === 'day' ? '' : fact(P.n, t('天打卡', P.n === 1 ? 'day' : 'days'))) + fact(P.streak, t('天连续', 'in a row')) +
+      '<p class="pg-th"><b>' + TM.fmt(P.total, en) + '</b>' + fact(P.q, t('题', P.q === 1 ? 'answer' : 'answers')) + (TP === 'day' ? '' : fact(P.n, t('天学习', P.n === 1 ? 'day' : 'days'))) + fact(P.streak, t('天连续', 'in a row')) +
       (pv && (pv.total >= 30 || pv.q) ? '<small>' + t({ day: '昨天', week: '上周', month: '上月' }[TP] + ' ', { day: 'Yesterday: ', week: 'Last week: ', month: 'Last month: ' }[TP]) + TM.fmt(pv.total, en) + t('，' + pv.q + ' 题', ', ' + pv.q + ' answers') + '</small>' : '') + '</p>' + viz +
       (P.cats.length ? '<ul>' + P.cats.map(function (c) {
         var s = P.by[c[0]];
         return '<li><div class="pg-tm"><b>' + (en ? c[2] : c[1]) + '</b><span class="pg-bar" aria-hidden="true"><i style="width:' + Math.max(2, Math.round(s * 100 / P.by[P.cats[0][0]])) + '%"></i></span><span class="pg-n">' + TM.fmt(s, en) + '</span><span class="pg-r">' + Math.round(s * 100 / P.total) + '%</span></div></li>';
       }).join('') + '</ul>' : '') +
-      '<p class="wb-muted pg-note">' + t('答过一题或学满一分钟，这一天就算打卡。学习时间从 2026 年 12 月起记录：页面开着并且一分钟内有操作，或正在播放声音时才计时。', 'A day counts once you answer a question or study for a minute. Time is counted since December 2026, while a page is open and you did something in the last minute, or while audio is playing.') + '</p></div>';
+      '<p class="wb-muted pg-note">' + t('答过一题或学满一分钟，就算学了一天，也就可以打卡。忘了打卡不影响连续天数；漏学的那天每月可以补签 2 次。学习时间从 2026 年 12 月起记录：页面开着并且一分钟内有操作，或正在播放声音时才计时。', 'A day counts once you answer a question or study for a minute; then you can check in. Forgetting to does not break your days in a row, and twice a month a missed day can be made good. Time is counted since December 2026, while a page is open and you did something in the last minute, or while audio is playing.') + '</p></div>';
+  }
+  // 印章: what has been got (a press = its picture to share) and how far the others are.
+  function sealHtml() {
+    var xs = T.seals(), n = xs.filter(function (x) { return x.got; }).length;
+    return '<div class="pg-lv" id="seals"><h2>' + t('印章', 'Seals') + '<small>' + n + ' / ' + xs.length + '</small></h2><ul class="pg-seals">' + xs.map(function (x) {
+      var d = new Date(x.got), h = T.sealMark(x) + '<b>' + T.sealName(x, EN) + '</b><small>' + (x.got ? d.getFullYear() + '.' + (d.getMonth() + 1) + '.' + d.getDate() : T.sealLeft(x, EN)) + '</small>';
+      return '<li>' + (x.got ? '<button type="button" data-seal="' + x.id + '" title="' + t('生成分享图', 'Picture to share') + '">' + h + '</button>' : '<div>' + h + '</div>') + '</li>';
+    }).join('') + '</ul><p class="wb-muted pg-note">' + t('方的按学习时长，圆的按连续天数。点一枚得到的印章，可以生成分享图。', 'Square: time studied. Round: days in a row. Press a seal you have for a picture to share.') + '</p></div>';
   }
   function render() {
     if (!IX) return;
+    if (T.studied()) T.award();
     var S = T.state(), C = json('jp_grammar_checks'), D = T.due(S), miss = T.missed(S).length;
     var A = S.answers, days = S.days, W = S.words, M = S.mock || {};
     var html = '', idle = [], all = 0, started = 0, k;
@@ -106,7 +116,7 @@
       html = '<div class="wb-empty"><p>' + t('还没有学习记录。', 'Nothing here yet.') + '</p><p class="wb-muted">' + t('做过的题、标了「已掌握」的语法点、加进生词本的词，都会记在这一页。', 'Questions you answer, grammar points you mark as known and words you save all show up on this page.') +
         ' <a href="' + base + 'practice/">' + t('去做题 →', 'Start practising →') + '</a></p></div>' + timeHtml();
     } else {
-      var w7 = sum(days, 0, 7), p7 = sum(days, 7, 14), st = streak(days);
+      var w7 = sum(days, 0, 7), p7 = sum(days, 7, 14), st = T.stamp(S).run;
       var tile = function (n, l, href, to) { var x = '<b>' + n + '</b><span>' + l + '</span>'; return href ? '<a href="' + href + '" data-to="' + to + '">' + x + '</a>' : '<div>' + x + '</div>'; };
       html = '<div class="pg-sum">' +
         tile(w7, t('近 7 天做题', 'answers in 7 days') + (p7 ? t('（前 7 天 ' + p7 + '）', ' (week before: ' + p7 + ')') : '')) +
@@ -118,13 +128,14 @@
         tile(D.w.length, t('待复习单词', 'words to review') + (wl + wm ? t('（生词本 ' + (wl + wm) + ' 个，已掌握 ' + wm + '）', ' (' + (wl + wm) + ' saved, ' + wm + ' learned)') : ''), base + (D.w.length ? T.href('w', 'progress') : 'words/'), D.w.length ? 'review' : 'words') +
         tile(D.g.length + D.c.length, t('待复习语法', 'grammar points to review'), base + (D.g.length + D.c.length ? T.href('g', 'progress') : 'my-grammar/'), D.g.length + D.c.length ? 'review' : 'my_grammar') + '</div>' +
         (D.q.length + D.w.length + D.g.length + D.c.length ? '<p class="wb-muted pg-note pg-all">' + t('这里的待复习数量是全部级别合计，首页只安排当前级别的。', 'What is to review here is counted over all levels; the home page plans the level you are on.') + '</p>' : '') +
-        timeHtml() +
+        timeHtml() + sealHtml() +
         blocks.map(function (b) { return b.h; }).join('') +
         (idle.length ? '<p class="wb-muted">' + t('还没开始的级别：', 'Levels not started: ') + idle.map(function (L) { return '<a href="' + base + L + '/" data-to="idle">' + L + '</a>'; }).join(' · ') + '</p>' : '') +
         '<p class="wb-muted pg-note">' + t('正确率按每项最近 ' + RECENT + ' 次作答算，猜对的不算对，做完一组题的结果页也一样。模拟题只数整套交卷的，只做其中一部分的另外写明。', 'Accuracy is over your last ' + RECENT + ' answers in each skill; lucky guesses don’t count, on a finished set’s result page neither. A mock test counts once the whole paper is handed in; one taken in part is named separately.') +
         (json('jp_acct').token ? '' : t('记录保存在这个浏览器里，登录后手机和电脑会同步。', ' It is kept in this browser; sign in to have it on all your devices.')) + '</p>';
     }
     app.innerHTML = html;
+    if (!sent && /^#(time|seals)$/.test(location.hash) && (k = document.getElementById(location.hash.slice(1)))) k.scrollIntoView();
     if (!sent && window.gaEvent) { sent = true; window.gaEvent('progress_view', { n: all, lv: started, tm: window.jpTime ? Math.round(window.jpTime.period('week').total / 60) : 0 }); }
   }
   function ago(s) {
@@ -139,6 +150,10 @@
   addEventListener('storage', function (e) { if (e.key === 'jp_time') render(); });
   document.addEventListener('jp-time', render);
   app.addEventListener('click', function (e) {
+    if (e.target.closest('[data-stamp]') && T.press('progress')) { ckNew = true; render(); ckNew = false; return; }
+    if (e.target.closest('[data-makeup]') && T.makeup('progress')) return render();
+    var sb = e.target.closest('[data-seal]'), sx = sb && T.seals().filter(function (s) { return s.id === sb.getAttribute('data-seal'); })[0];
+    if (sx && window.jpTime) return window.jpTime.seal({ id: sx.id, k: sx.k, ja: sx.ja, name: T.sealName(sx, EN), got: sx.got, run: T.stamp().run, n: T.seals().filter(function (s) { return s.got; }).length, anchor: sb });
     var x = e.target.closest('[data-tp]'), y = e.target.closest('[data-tshare]');
     if (x) { TP = x.getAttribute('data-tp'); try { localStorage.setItem('jp_time_p', TP); } catch (er) {} if (window.gaEvent) window.gaEvent('time_period', { p: TP }); render(); x = app.querySelector('[data-tp="' + TP + '"]'); if (x) x.focus(); }
     if (y && window.jpTime) window.jpTime.share(TP === 'all' ? 'month' : TP, 'progress');

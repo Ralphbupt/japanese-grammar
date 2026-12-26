@@ -43,7 +43,7 @@ const HOME_TRY_SLOT = "<!--home-try-->";
 // the hero; progress-index.json's address is known only after the question banks are built.
 const WORD_COUNT = {};   // N5: how many different words its study page (/n5-words/) has
 const HOME_DASH_SLOT = "<!--home-dash-->";
-const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json" data-words='${JSON.stringify(WORD_COUNT)}'></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(ROOT, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
+const homeDashHtml = (ids) => `<section id="home-dash" hidden data-ids="${ids}" data-index="${SITE_PATH}quiz/grammar-index.json"${process.env.TEAM_PAGE ? " data-team" : ""} data-words='${JSON.stringify(WORD_COUNT)}'></section><script>${(TODAY_JS_SRC + fs.readFileSync(path.join(ROOT, "site", "home-dash.js"), "utf-8")).replace(/^\/\*[\s\S]*?\*\/\n/gm, "")}</script>`;
 // Lesson pages: which lesson, and how far, for 继续学习 on the home page (jp_last_lesson, this
 // browser only; jp_lessons = the same, the last one of each level). Written when the page is left, after ten seconds on it.
 const lessonSeenHtml = (l, next, ids) => {

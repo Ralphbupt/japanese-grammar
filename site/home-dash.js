@@ -285,6 +285,21 @@
       (more > 0 ? '<button type="button" class="hd-more hd-restb" data-rest aria-expanded="' + rest + '" aria-controls="hd-cont-l">' + restTx(more) + '</button>' : '') + '</section>' };
   }
   function restTx(n) { return rest ? b('收起', 'Show fewer') : b('还有 ' + n + ' 项没做完', n + ' more not finished'); }
+  // 打卡: pressed by the reader once something was studied today; a broken run can be made good; the next seal (today.js
+  // stamp(), seals()). Under the day's tasks.
+  var ckNew = false;
+  function stampHtml() {
+    var x = T.stamp(), days = function (n) { return b('连续学习 <b>' + n + '</b> 天', '<b>' + n + '</b> day' + (n > 1 ? 's' : '') + ' in a row'); }, f = x.fix, nd = f && f.ds.length;
+    var xs = T.seals(), got = xs.filter(function (s) { return s.got; }), now = got.filter(function (s) { return new Date(s.got).toDateString() === new Date().toDateString(); }), next = xs.filter(function (s) { return !s.got; }).sort(function (p, q) { return q.now / q.need - p.now / p.need; })[0];
+    var sn = function (s) { return b(T.sealName(s), T.sealName(s, 1)); }, show = now.length ? now[now.length - 1] : next;
+    return '<div class="hd-stamp" data-st="' + x.st + '"><div class="hd-stamp-t"><h3>' + b('每日打卡', 'Daily check-in') + '</h3><p role="status">' +
+      (x.st === 'on' ? b('今天打过卡了', 'Checked in today') + ' · ' + days(x.run) : x.st === 'can' ? b('今天学过了，可以打卡', 'You studied today: check in') : b('答一道题或学一分钟，就可以打卡', 'One question or one minute of study, then check in')) + '</p></div>' + T.stampRow(x, ckNew) +
+      '<div class="hd-stamp-a">' + (x.st === 'can' ? '<button type="button" class="hd-btn hd-stamp-b" data-stamp>' + b('打卡', 'Check in') + '</button>' : x.st === 'on' ? '<button type="button" class="hd-more hd-share" data-ckshare>' + b('分享', 'Share') + '</button>' : '') +
+      (el.hasAttribute('data-team') ? a('team/', 'team', 'hd-more', b('组队打卡', 'Team up') + ' →') : '') + '</div></div>' +
+      (f ? '<div class="hd-stamp-x"><p>' + (x.st === 'none' ? b('漏了 ' + nd + ' 天。今天学一点，就能补签，连续天数不清零。', nd + (nd > 1 ? ' days' : ' day') + ' missed. Study a little today and you can make it good.') : b('漏了 ' + nd + ' 天，补签后是连续 <b>' + f.run + '</b> 天。本月还能补 ' + x.left + ' 次。', nd + (nd > 1 ? ' days' : ' day') + ' missed. Make it good for <b>' + f.run + '</b> days in a row. ' + x.left + ' left this month.')) + '</p>' +
+        (x.st === 'none' ? '' : '<button type="button" class="hd-more hd-share" data-makeup>' + b('补签', 'Make it good') + '</button>') + '</div>' : '') +
+      (show ? '<div class="hd-stamp-x">' + T.sealMark(show) + '<p>' + (now.length ? b('今天得到' + (now.length > 1 ? ' ' + now.length + ' 枚' : '') + '印章：', now.length > 1 ? now.length + ' new seals: ' : 'New seal: ') + now.map(sn).join(b('、', ', ')) : b('下一枚印章：', 'Next seal: ') + sn(next) + b('，' + T.sealLeft(next), ', ' + T.sealLeft(next, 1))) + '</p>' + a('progress/#seals', 'seals', 'hd-more', b('我的印章 ' + got.length + ' / ' + xs.length, 'Seals ' + got.length + ' / ' + xs.length) + ' →') + '</div>' : '');
+  }
   function todayHtml(S, R) {
     var lv = R.lv, xs = TASKS.map(function (f) { return f(S, R); }).filter(Boolean), on = null;
     // The one solid button: begun and not finished, the latest (the same moment = a due question met in the practice, so
@@ -297,7 +312,7 @@
     var all = xs.every(function (x) { return x.st === 'done' || x.st === 'none'; }) && xs.some(function (x) { return x.st === 'done'; });
     var oth = othersHtml(lv);
     return { tos: xs.map(function (x) { return x.k + '_' + x.st; }).concat(oth ? ['others'] : []),
-      h: '<section class="hd-today" id="today"><div class="hd-card"><div class="hd-th"><h2>' + b('今日学习', 'Today') + ' <small class="hd-lv">' + lv + '</small></h2><button type="button" class="hd-plan" data-plan="">' + SETI + b('学习计划', 'Study plan') + '</button></div>' + (all ? '<p class="hd-all" role="status">' + b('今天的学习都完成了，明天继续。', 'All done for today. See you tomorrow.') + '</p>' : '') + '<ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul>' + oth + '</div></section>' };
+      h: '<section class="hd-today" id="today"><div class="hd-card"><div class="hd-th"><h2>' + b('今日学习', 'Today') + ' <small class="hd-lv">' + lv + '</small></h2><button type="button" class="hd-plan" data-plan="">' + SETI + b('学习计划', 'Study plan') + '</button></div>' + (all ? '<p class="hd-all" role="status">' + b('今天的学习都完成了，明天继续。', 'All done for today. See you tomorrow.') + '</p>' : '') + '<ul class="hd-tasks">' + xs.map(function (x) { return taskHtml(x, x === on); }).join('') + '</ul>' + oth + (T.studied(S) ? stampHtml() : '') + '</div></section>' };
   }
   // Study time (settings-modal.js keeps it in jp_time; read here because this runs before that script):
   // every device's seconds of the last seven days, by day and by activity. Names as in jpTime.CATS.
@@ -321,10 +336,9 @@
       for (j = 0; j < devs.length; j++) { c = devs[j][key(d)] || {}; for (var n in c) if (TC[n]) t += +c[n] || 0; }
       xs.push([d.getDay(), k, t, (d.getMonth() + 1) + '-' + d.getDate()]); sum += k; mx = Math.max(mx, k); tsum += t; tmx = Math.max(tmx, t);
     }
-    // 打卡: a day counts once a question was answered or a minute was studied (as jpTime does)
+    // a day counts once a question was answered or a minute was studied (as jpTime does); 打卡 is pressed: stampHtml()
     var ck = function (x) { var s = 0, j, c, n; for (j = 0; j < devs.length; j++) { c = devs[j][key(x)] || {}; for (n in c) s += +c[n] || 0; } return D[key(x)] > 0 || s >= 60; }, today = ck(new Date());
-    d = new Date(); if (!today) d.setDate(d.getDate() - 1);
-    while (ck(d)) { st++; d.setDate(d.getDate() - 1); }
+    st = T.stamp(S).run;   // days made good count
     var timed = tsum >= 60;   // a minute of study recorded: the bars show time, not answers
     // Three or four figures, every level together; what the time went on and the months are on /progress/ (aileen, B6, 2026-12-25)
     var stat = function (k, v, x) { return '<div><dt>' + k + '</dt><dd>' + v + '</dd>' + (x ? '<small>' + x + '</small>' : '') + '</div>'; };
@@ -332,7 +346,7 @@
     var head = '<section class="hd-card hd-prog"' + (timed ? ' data-tm' : '') + '><div class="hd-prog-h"><h2>' + b('学习进度', 'Progress') + (n7 ? ' <small>' + b('所有级别', 'all levels') + '</small>' : '') + '</h2>' + a('progress/#time', 'progress', 'hd-more', b('查看全部进度', 'All progress') + ' →') + '</div>';
     if (!n7) return head + '<p class="hd-sub hd-prog-0">' + b('最近 7 天还没有学习记录。学一分钟或答一道题，这里就会开始记录。', 'Nothing in the last 7 days. One minute of study or one question starts the record.') + '</p>' + bankHtml(lv) + '</section>';
     return head + '<div class="hd-prog-b"><dl class="hd-stats">' +
-      (st ? stat(b('连续学习', 'In a row'), b('<b>' + st + '</b> 天', '<b>' + st + '</b> day' + (st > 1 ? 's' : '')), today ? b('今天已打卡', 'Today is counted') : b('今天还没学', 'Not yet today'))
+      (st ? stat(b('连续学习', 'In a row'), b('<b>' + st + '</b> 天', '<b>' + st + '</b> day' + (st > 1 ? 's' : '')), today ? b('今天已学习', 'Today is counted') : b('今天还没学', 'Not yet today'))
         : stat(b('近 7 天', 'Last 7 days'), b('学了 <b>' + n7 + '</b> 天', '<b>' + n7 + '</b> day' + (n7 > 1 ? 's' : '')), b('今天还没学', 'Not yet today'))) +
       (timed && td ? stat(b('今日学习时间', 'Time today'), td >= 60 ? dur(td, 1) : '<span class="hd-ck">' + b('不到 1 分', 'Under 1 min') + '</span>') : '') + (timed ? stat(b('近 7 天学习时间', 'Time, 7 days'), dur(tsum, 1)) : '') +
       (sum ? stat(b('近 7 天答题', 'Answers, 7 days'), b('<b>' + num(sum) + '</b> 题', '<b>' + num(sum) + '</b>'), xs[6][1] ? b('今天 ' + xs[6][1] + ' 题', xs[6][1] + ' today') : '') : '') + '</dl>' +
@@ -340,7 +354,7 @@
         var v = timed ? x[2] : x[1], top = timed ? tmx : mx, tip = x[3] + (x[2] >= 30 ? ' · ' + mins(x[2]) + ' min' : '') + ' · ' + x[1] + ' Q';
         return '<span' + (i === 6 ? ' class="now"' : '') + ' title="' + tip + '"><small>' + (v ? (timed ? mins(v) : v) : '') + '</small><i style="height:' + (v ? Math.max(.2, v * 1.6 / top).toFixed(2) : 0) + 'rem"></i><em>' + b('日一二三四五六'.charAt(x[0]), 'SMTWTFS'.charAt(x[0])) + '</em></span>'; }).join('') + '</div>' +
       '<p class="hd-cap">' + (timed ? b('每天学习的分钟数', 'Minutes a day') : b('每天答的题数', 'Answers a day')) + '</p></div></div>' +
-      '<div class="hd-prog-f">' + (bankHtml(lv) || '<span></span>') + '<button type="button" class="hd-more hd-share" data-ckshare>' + b('分享打卡', 'Share') + '</button></div></section>';
+      '<div class="hd-prog-f">' + (bankHtml(lv) || '<span></span>') + '<button type="button" class="hd-more hd-share" data-ckshare>' + b('分享学习记录', 'Share') + '</button></div></section>';
   }
   var SL = null, slWait = null, slNew = false, KIND = { kotowaza: ['谚语', 'Proverb'], yoji: ['四字熟语', 'Four-character idiom'], kanyou: ['惯用表达', 'Set phrase'], hitokoto: ['一句话', 'A word for today'] };
   var SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
@@ -378,6 +392,7 @@
   }
   function render() {
     var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : foc && el.contains(foc) && foc.hasAttribute('data-oth') ? '[data-oth]' : foc && el.contains(foc) && foc.hasAttribute('data-plan') ? '[data-plan="' + foc.getAttribute('data-plan') + '"]' : '';
+    if (T.studied()) T.award();
     var S = T.state(), L = ls('jp_last_lesson'), done = T.studied(S), start = !done && LV.indexOf(localStorage.getItem('jp_start')) >= 0, has = done || start;
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
@@ -426,6 +441,11 @@
     rest = !rest; l = el.querySelectorAll('.hd-rest'); [].forEach.call(l, function (r) { r.classList.toggle('off', !rest); });
     x.setAttribute('aria-expanded', rest); x.innerHTML = restTx(l.length);
     if (window.gaEvent) window.gaEvent('home_today', { op: rest ? 'rest_open' : 'rest_close' });
+  });
+  on(function (e) {
+    var p = e.target.closest('[data-stamp]'), m = e.target.closest('[data-makeup]'); if (!p && !m || !(p ? T.press('home') : T.makeup('home'))) return;
+    ckNew = !!p; render(); ckNew = false;
+    var f = el.querySelector('.hd-stamp [data-ckshare], .hd-stamp [data-stamp]'); if (f) f.focus({ preventScroll: true });
   });
   on(function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
   on(function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });

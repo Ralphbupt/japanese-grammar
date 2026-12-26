@@ -320,6 +320,82 @@ window.jpToday = (function () {
     for (k = 0; k < devs.length; k++) for (var d in devs[k]) { var n = 0; for (var c in devs[k][d]) n += +devs[k][d][c] || 0; if (n >= 60) return true; }
     return need(S).g;
   }
+  // 打卡, 补签 and 印章 (2026-12-27, the owner). A day can be stamped, on that day only, once a question was answered or a
+  // minute studied (did()). The days in a row go by what was studied, so a stamp forgotten costs nothing; a day without study
+  // breaks them, unless it is made good (补签): MAKEUPS a calendar month, one of the last six days, once today was studied, and
+  // only offered where it joins today's run to an earlier one. Kept in the account's copy, days only ever added (sync.js
+  // stampState()): S.ck = { day: ms } checked in, S.mk = { day: ms } made good, S.sl = { seal: ms } seals got.
+  // stamp(S) → { st: 'none' nothing studied yet | 'can' | 'on', n: stamps so far, run: days in a row, left: makeups left this
+  // month, fix: null | { ds: the days to make good, run: what the run would be }, week: the last seven days
+  // [{ d, wd, did, on, mk }], today last }. press() / makeup(): true when it was taken.
+  var MAKEUPS = 2;
+  function dayAgo(i) { var d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - i); return d; }
+  function dkey(d) { return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function ago(i) { return dkey(dayAgo(i)); }
+  function timeDays() { var tm = lsJ('jp_time'), devs = [tm.d || {}], k; for (k in tm.o || {}) devs.push(tm.o[k] || {}); return devs; }
+  function did(S) {
+    var devs = timeDays();
+    return function (d) { var n = 0, j, c, x; if (S.days[d] > 0) return true; for (j = 0; j < devs.length; j++) { x = devs[j][d] || {}; for (c in x) n += +x[c] || 0; } return n >= 60; };
+  }
+  function stamp(S) {
+    S = S || state(); var f = did(S), ck = S.ck || {}, mk = S.mk || {}, w = [], i, j, d, run = 0, left = MAKEUPS, mo = ago(0).slice(0, 7), fix = null, ds = [];
+    var ok = function (d) { return !!mk[d] || f(d); }, len = function (i) { var n = 0; while (ok(ago(i + n))) n++; return n; };
+    for (i = 6; i >= 0; i--) { d = dayAgo(i); w.push({ d: dkey(d), wd: d.getDay(), did: f(dkey(d)), on: !!ck[dkey(d)], mk: !!mk[dkey(d)] }); }
+    for (d in mk) if (dkey(new Date(mk[d])).slice(0, 7) === mo) left--;
+    left = Math.max(0, left);
+    i = f(ago(0)) ? 0 : 1; run = len(i);
+    for (j = i + run; ds.length < left && j <= 6 && !ok(ago(j)); j++) ds.push(ago(j));
+    if (ds.length && j <= 7 && len(j)) fix = { ds: ds, run: run + ds.length + len(j) };
+    return { st: w[6].on ? 'on' : w[6].did ? 'can' : 'none', n: Object.keys(ck).length, run: run, left: left, fix: fix, week: w };
+  }
+  function press(from) {
+    var S = state(), x = stamp(S); if (x.st !== 'can') return false;
+    S.ck = S.ck || {}; S.ck[ago(0)] = Date.now();
+    if (!jpRecord.save(S)) return false;
+    if (window.gaEvent) window.gaEvent('checkin_stamp', { from: from, n: x.n + 1, run: x.run });
+    return true;
+  }
+  function makeup(from) {
+    var S = state(), x = stamp(S); if (!x.fix || x.st === 'none') return false;
+    S.mk = S.mk || {}; x.fix.ds.forEach(function (d) { S.mk[d] = Date.now(); });
+    if (!jpRecord.save(S)) return false;
+    if (window.gaEvent) window.gaEvent('checkin_makeup', { from: from, n: x.fix.ds.length, run: x.fix.run });
+    return true;
+  }
+  // The seven days as a row of places: stamped, made good, studied, empty.
+  function stampRow(x, now) {
+    return '<ol class="ck-row">' + x.week.map(function (d, i) {
+      var k = d.on ? 'on' : d.mk ? 'mk' : d.did ? 'did' : '', zh = { on: '已打卡', mk: '已补签', did: '学过' }[k] || '没学', en = { on: 'checked in', mk: 'made good', did: 'studied' }[k] || 'nothing';
+      return '<li class="' + k + (i === 6 ? ' now' : '') + (i === 6 && now ? ' new' : '') + '" title="' + d.d.slice(5) + '"><i aria-hidden="true">' + (d.on ? '済' : d.mk ? '補' : '') + '</i><em><span class="lang-zh">' + '日一二三四五六'.charAt(d.wd) + '<span class="sr">' + zh + '</span></span><span class="lang-en">' + 'SMTWTFS'.charAt(d.wd) + '<span class="sr">' + en + '</span></span></em></li>';
+    }).join('') + '</ol>';
+  }
+  // The seals to collect: by time studied (h, square) and by days in a row (d, round; days made good count). ids are kept in
+  // readers' copies: never reuse one. Time is recorded since December 2026.
+  var SEALS = [['h1', 1, '一時間'], ['h10', 10, '十時間'], ['h30', 30, '三十時間'], ['h50', 50, '五十時間'], ['h100', 100, '百時間'], ['h300', 300, '三百時間'], ['d7', 7, '七日'], ['d30', 30, '三十日'], ['d100', 100, '百日']];
+  // seals(S) → [{ id, k: 'h' | 'd', need, ja, have, got: ms | 0 }]; have = hours in all / the longest run so far; now = the same, but the run
+  // going on: what is left is counted from it.
+  function seals(S) {
+    S = S || state(); var f = did(S), mk = S.mk || {}, sl = S.sl || {}, run = stamp(S).run, devs = timeDays(), all = {}, sec = 0, best = 0, n = 0, was = '', d;
+    devs.forEach(function (x) { for (var d in x) { all[d] = 1; for (var c in x[d]) sec += +x[d][c] || 0; } });
+    for (d in S.days) all[d] = 1; for (d in mk) all[d] = 1;
+    Object.keys(all).sort().forEach(function (d) {
+      if (!mk[d] && !f(d)) return;
+      var y = new Date(d + 'T12:00:00'); y.setDate(y.getDate() - 1); n = was && was === dkey(y) ? n + 1 : 1; was = d; best = Math.max(best, n);
+    });
+    return SEALS.map(function (x) { var k = x[0].charAt(0); return { id: x[0], k: k, need: x[1], ja: x[2], have: k === 'h' ? sec / 3600 : best, now: k === 'h' ? sec / 3600 : run, got: sl[x[0]] || 0 }; });
+  }
+  // Seals reached and not kept yet are kept: once got, a seal stays (time is held for 400 days only). → how many were new
+  function award() {
+    var S = state(), xs = seals(S).filter(function (x) { return !x.got && x.have >= x.need; });
+    if (!xs.length) return 0;
+    S.sl = S.sl || {}; xs.forEach(function (x) { S.sl[x.id] = Date.now(); });
+    if (!jpRecord.save(S)) return 0;
+    if (window.gaEvent) xs.forEach(function (x) { window.gaEvent('seal_get', { id: x.id }); });
+    return xs.length;
+  }
+  function sealName(x, en) { return x.k === 'h' ? (en ? x.need + (x.need > 1 ? ' hours' : ' hour') + ' studied' : '学满 ' + x.need + ' 小时') : en ? x.need + ' days in a row' : '连续 ' + x.need + ' 天'; }
+  function sealLeft(x, en) { var m; if (x.k === 'd') { m = x.need - x.now; return en ? m + (m > 1 ? ' days' : ' day') + ' to go' : '还差 ' + m + ' 天'; } m = Math.max(1, Math.ceil((x.need - x.now) * 60)); return m < 60 ? (en ? m + ' min to go' : '还差 ' + m + ' 分钟') : (en ? Math.ceil(m / 60) + ' h to go' : '还差 ' + Math.ceil(m / 60) + ' 小时'); }
+  function sealMark(x) { return '<span class="sl sl-' + x.k + (x.got ? ' on' : '') + '" lang="ja" aria-hidden="true">' + (x.ja.length > 3 ? x.ja.slice(0, x.ja.length - 2) + '<br>' + x.ja.slice(-2) : x.ja) + '</span>'; }
   function need(S) {
     S = S || state(); var C = lsJ(CK), k, g = Object.keys(S.cards).length > 0;
     for (k in C) if (!g && k.indexOf('gs:') === 0 && C[k] > 0) g = true;
@@ -644,7 +720,7 @@ window.jpToday = (function () {
   }
 
   return {
-    band: scoreBand, LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
+    stamp: stamp, press: press, makeup: makeup, stampRow: stampRow, seals: seals, award: award, sealName: sealName, sealLeft: sealLeft, sealMark: sealMark, band: scoreBand, LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
     openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, keys: keys, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook, exDate: exDate, daysTo: daysTo, exam: exam, least: least, aim: aim,
     mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !!((bad.g && !CARDS) || (bad.q && !BANK)); },

@@ -10,7 +10,7 @@
 module.exports = {
   // 首页: its other pages. The review is a task of the home page's 今日学习 (aileen, 2026-12-24: Phase 5.3); /review/ is
   // where it runs.
-  home: { own: "review" },
+  home: { own: "review team" },
   // The reader's own things, what they have gathered: the same whatever the level is, evenly spaced (aileen, 2026-12-23:
   // Phase 5.1). These names are also the pages' H1 and the end of their breadcrumb (mineHead() in build.js); the pages
   // have no tabs of their own to each other. 错题本 = everything missed, a page of its own since Phase 5.2 (2026-12-24;

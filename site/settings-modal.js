@@ -895,9 +895,10 @@
     for (key in Q) if (Q[key] > 0) (m[key] = m[key] || { s: 0, q: 0, by: {} }).q = Q[key];
     return m;
   }
-  // 打卡: a day counts once a question was answered or a minute was studied.
+  // A day counts once a question was answered or a minute was studied. (打卡 itself is pressed: today.js stamp().)
   function done(x) { return !!x && (x.q > 0 || x.s >= 60); }
-  function streak(m) { var d = new Date(), n = 0; if (!done(m[day(d)])) d.setDate(d.getDate() - 1); while (done(m[day(d)])) { n++; d.setDate(d.getDate() - 1); } return n; }
+  // Days made good (补签, today.js makeup()) hold the run together.
+  function streak(m) { var d = new Date(), n = 0, mk = {}, ok; try { mk = JSON.parse(localStorage.getItem('jp_quiz_v1')).mk || {}; } catch (e) {} ok = function () { return done(m[day(d)]) || !!mk[day(d)]; }; if (!ok()) d.setDate(d.getDate() - 1); while (ok()) { n++; d.setDate(d.getDate() - 1); } return n; }
   function stat(from, to, m) {
     var out = { total: 0, q: 0, n: 0, by: {}, days: [] }, d, x, k, ks;
     if (!from) { ks = Object.keys(m).sort(); from = ks.length ? new Date(ks[0] + 'T00:00:00') : new Date(to); }
@@ -952,7 +953,7 @@
     // the time
     T(en ? 'Studied' : '学习时长', 110, 300, 34, mute);
     T(fmt(P.total, en), 110, 410, 104, ink, 700);
-    var facts = [[P.q, en ? 'answers' : '题'], [P.n, en ? (P.n === 1 ? 'day' : 'days') : '天打卡'], [P.streak, en ? 'in a row' : '天连续']];
+    var facts = [[P.q, en ? 'answers' : '题'], [P.n, en ? (P.n === 1 ? 'day' : 'days') : '天学习'], [P.streak, en ? 'in a row' : '天连续']];
     for (i = 0, x = 110; i < 3; i++) { w = T(String(facts[i][0]), x, 520, 64, i === 2 ? red : ink, 700); T(facts[i][1], x + w + 12, 520, 30, mute); x += 290; }
     g.fillStyle = line; g.fillRect(110, 572, W - 220, 2);
     // the days: bars for up to a fortnight, dots for a month and more (the last 35 days)
@@ -1003,6 +1004,24 @@
     if (o.bar) { T(o.bar[0], 110, end + 76, 30, mute); T(o.bar[1] + ' / ' + o.bar[2], W - 110, end + 76, 30, ink, 600, 'right'); R(110, end + 98, W - 220, 16, 8, line); R(110, end + 98, Math.max(16, (W - 220) * o.bar[1] / o.bar[2]), 16, 8, ui); }
     return S.c;
   }
+  // A seal of the collection (progress.js): o = { id, k: 'h' | 'd', ja, name, got, run, n, anchor }
+  function sealCard(o, en) {
+    var S = paper(1080, en ? 'Japanese study log' : '日语学习打卡', '', en), g = S.g, d = new Date(o.got), cs = o.ja.length > 3 ? [o.ja.slice(0, -2), o.ja.slice(-2)] : [o.ja], sz = cs.length > 1 ? 108 : o.ja.length > 2 ? 92 : 128;
+    g.save(); g.translate(W / 2, 460); g.rotate(-.07); g.strokeStyle = red; g.lineWidth = 12; g.beginPath();
+    if (o.k === 'd') g.arc(0, 0, 190, 0, Math.PI * 2); else g.rect(-180, -180, 360, 360);
+    g.stroke(); g.lineWidth = 3; g.beginPath(); if (o.k === 'd') g.arc(0, 0, 170, 0, Math.PI * 2); else g.rect(-160, -160, 320, 320); g.stroke();
+    g.fillStyle = red; g.textAlign = 'center'; g.font = '700 ' + sz + 'px "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", serif';
+    // written downwards, from the right
+    cs.forEach(function (c, i) { var h = sz * 1.02, x = cs.length > 1 ? (i ? -66 : 66) : 0, y = -h * c.length / 2 + h * .86; for (var j = 0; j < c.length; j++) g.fillText(c.charAt(j), x, y + j * h); });
+    g.restore();
+    S.T(o.name, W / 2, 770, 64, ink, 700, 'center');
+    S.T(d.getFullYear() + '.' + (d.getMonth() + 1) + '.' + d.getDate() + (en ? ' · seal no. ' + o.n : ' · 第 ' + o.n + ' 枚印章'), W / 2, 830, 32, mute, 400, 'center');
+    return S.c;
+  }
+  function seal(o) {
+    var en = isEn(), url = location.origin + (en ? '/' : '/zh/'), tx = en ? 'A seal for my Japanese: ' + o.name + '.' : '日语打卡｜得到一枚印章：' + o.name + '。';
+    dialog(sealCard(o, en), tx, { label: en ? 'Share your seal' : '分享印章', src: 'seal', url: url, anchor: o.anchor, ga: function (how) { if (window.gaEvent) window.gaEvent('seal_share', { id: o.id, how: how }); } });
+  }
   function words(P, en) {
     var c = P.cats.slice(0, 3).map(function (k) { return (en ? k[2] : k[1]) + ' ' + fmt(P.by[k[0]], en); }).join(en ? ', ' : '、');
     return en ? pname(P.p, 1) + ' on jpnotes: ' + fmt(P.total, 1) + ' of Japanese' + (c ? ' (' + c + ')' : '') + ', ' + P.q + ' questions, ' + P.streak + ' days in a row.'
@@ -1046,7 +1065,7 @@
     dialog(resCard(o, en), o.text, { label: en ? 'Share your result' : '分享成绩', src: o.k, url: url, anchor: o.anchor, sendText: o.text + ' ' + url + '?utm_source=share&utm_medium=image',
       ga: function (how) { if (window.gaEvent) window.gaEvent('result_share', { k: o.k, how: how, n: o.n }); } });
   }
-  window.jpTime = { CATS: CATS, period: period, fmt: fmt, pname: pname, kind: kind, share: share, card: card, result: result };
+  window.jpTime = { CATS: CATS, period: period, fmt: fmt, pname: pname, kind: kind, share: share, card: card, result: result, seal: seal };
 
   var K = '', last = 0, at = Date.now(), pend = 0, pushed = 0, media = [];
   function touch() { last = Date.now(); }
