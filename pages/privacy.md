@@ -108,17 +108,17 @@ Signing in is optional (a Google account or an email code). Once signed in, the 
 - **Operations records and backups**: the account service keeps no request logs. When something fails it only counts, per hour, which kind of operation failed and the error text — no account and no IP address. When a plan or a payment needs the site owner's attention (a refund, a payment whose minutes did not arrive), the owner gets a notice that includes your email address; a copy is kept for up to 120 days, and the address is removed from it when you delete your account. Plans, minute changes and payment events are backed up once a day (without email addresses); each backup is kept for 35 days, so that mistakes can be put right.
 :::
 
-## jpnotes 应用||The jpnotes app
+## jpnotes App||The jpnotes app
 
 :::zh
-手机和电脑应用还在试用，没有正式发布。这一节说明应用和网站不同的地方，其他内容和网站一样。
+手机和电脑 App 还在试用，没有正式发布。这一节说明 App 和网站不同的地方，其他内容和网站一样。
 
-- **学习记录**存在你的设备上。登录后才会同步到你的 jpnotes 账号，内容和网站同步的一样。登录凭证存在系统的安全存储里；Mac 版在通过苹果签名之前，存在应用自己的文件夹里。
-- **使用统计**：应用不用 Google Analytics。它用一个随机编号记录打开应用、答题（哪道题、选了第几项、对不对）和用了哪个功能，以及系统、应用版本、语言和级别，发到本站自己的服务器。编号不和你的账号、邮箱或广告标识关联，不记录你写的内容，也不存 IP 地址。
+- **学习记录**存在你的设备上。登录后才会同步到你的 jpnotes 账号，内容和网站同步的一样。登录凭证存在系统的安全存储里；Mac 版在通过苹果签名之前，存在 App 自己的文件夹里。
+- **使用统计**：App 不用 Google Analytics。它用一个随机编号记录打开 App、答题（哪道题、选了第几项、对不对）和用了哪个功能，以及系统、App 版本、语言和级别，发到本站自己的服务器。编号不和你的账号、邮箱或广告标识关联，不记录你写的内容，也不存 IP 地址。
 - 前三天的原始记录里，能看出某个编号答过哪些题；之后只留下每道题的总数，以及每个编号每天用了哪些功能、各几次。这些最多保存 400 天。
-- **关掉统计**：在应用的设置里随时可以关。关掉后，设备上还没发出的记录会清空，编号也会换掉。
+- **关掉统计**：在 App 的设置里随时可以关。关掉后，设备上还没发出的记录会清空，编号也会换掉。
 - **出错记录**：只有程序出错的位置、错误种类和程序自己的提示，没有你写的内容，和使用统计一起发送，关掉统计就不发。写反馈时可以自己选择附上。
-- **检查更新**：应用每半天读一次本站的版本文件，请求里不带任何关于你的信息。应用里显示的「设备码」在本机随机生成，不会自动发送。
+- **检查更新**：App 每半天读一次本站的版本文件，请求里不带任何关于你的信息。App 里显示的「设备码」在本机随机生成，不会自动发送。
 - **麦克风**：只在你开始口语练习或设备检查时使用。
 :::
 
@@ -165,7 +165,7 @@ The phone and computer app is still being tried out and has not been released. T
 | 反馈里留的邮箱 | 回复后立即删除，最多 90 天 |
 | 限次用的 IP 哈希（按日期加盐，不存 IP 本身） | 随那条反馈或问卷保存；邮箱验证码的限次记录次日删除 |
 | AI 请求的审核记录（不含文字） | 13 个月 |
-| 应用的使用统计（随机编号） | 原始记录 3 天左右，汇总最多 400 天 |
+| App 的使用统计（随机编号） | 原始记录 3 天左右，汇总最多 400 天 |
 | 付款记录 | 按法律对交易记录的要求 |
 | 付款和套餐的每日备份 | 35 天 |
 :::

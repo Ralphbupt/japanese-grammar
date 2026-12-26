@@ -19,38 +19,38 @@ async function run(site) {
   for (const lang of PAGE_LANGS) {
     const en = lang.code === "en", T = (zh, e) => (en ? e : zh), base = `${SITE_PATH}${lang.dir}`, v = langVariant("app", lang);
     const m = {
-      title: T("jpnotes 应用 | Windows、Mac、手机上学日语（JLPT N5–N1）", "jpnotes App — JLPT N5–N1 Study for Windows, Mac and Phones"),
-      desc: T("jpnotes 的桌面和手机应用：课文、练习、听力、背单词、模拟题都能离线用，登录后和网站同步进度。", "The jpnotes app for computers and phones: lessons, practice, listening, vocabulary and mock tests that work offline and sync with the site."),
-      h1: T("jpnotes 应用", "The jpnotes app"), crumb: T("应用", "App"),
+      title: T("下载 jpnotes App | Windows、Mac、安卓上学日语（JLPT N5–N1）", "Download the jpnotes App — JLPT N5–N1 Study for Windows, Mac and Android"),
+      desc: T("jpnotes 的桌面和手机 App：课文、练习、听力、背单词、模拟题都能离线用，登录后和网站同步进度。", "The jpnotes app for computers and phones: lessons, practice, listening, vocabulary and mock tests that work offline and sync with the site."),
+      h1: T("下载 jpnotes App", "Download the jpnotes app"), crumb: T("下载 App", "Download"),
       lead: T("网站上的课文、练习、听力、单词和模拟题，装在电脑或手机里，没有网络也能学。", "The site's lessons, practice, listening, vocabulary and mock tests on your computer or phone, also without a connection."),
     };
     const get = [
       ["windows", "Windows", T("Windows 10 或 11，64 位", "Windows 10 or 11, 64-bit")],
       ["mac", "Mac", T("macOS 12 或更新，苹果芯片和英特尔用同一个", "macOS 12 or later, one file for Apple silicon and Intel")],
-      ["android", T("安卓手机和平板", "Android phones and tablets"), T("Android 7 或更新", "Android 7 or later")],
+      ["android", T("安卓", "Android"), T("手机、平板通用，Android 7 或更新", "Phones and tablets, Android 7 or later")],
       ["ios", T("iPhone 和 iPad", "iPhone and iPad"), T("iOS 15 或更新", "iOS 15 or later")],
     ].map(([k, name, need]) => `<li><b>${name}</b><span>${need}${APP.mb && APP.mb[k] ? `<br>${APP.mb[k]} MB` : ""}</span>${APP[k]
       ? `<a class="ap-btn" href="${APP[k]}" rel="noopener" download onclick="window.gaEvent&&gaEvent('app_get',{os:'${k}'})">${T("下载", "Download")}</a>`
       : `<span class="ap-soon">${k === "ios" ? T("App Store 准备中", "Coming to the App Store") : T("还没发布", "Not out yet")}</span>`}</li>`).join("");
     const first = APP.windows && !/microsoft\.com/.test(APP.windows) || APP.mac && !APP.macSigned || /\.apk$/.test(APP.android) ? `<h2 id="first">${T("第一次打开", "Opening it the first time")}</h2><ul>${
       APP.windows && !/microsoft\.com/.test(APP.windows) ? `<li>${T("Windows 可能显示「Windows 已保护你的电脑」，因为这个安装包还没有付费的签名证书。确认文件是从 jpnotes.dev 下载的，再点「更多信息」→「仍要运行」。", "Windows may say “Windows protected your PC”, because the installer has no paid signing certificate yet. Make sure the file came from jpnotes.dev, then choose More info → Run anyway.")}</li>` : ""}${
-      APP.mac && !APP.macSigned ? `<li>${T("Mac 会说无法验证开发者，因为应用还没有经过苹果公证。确认文件是从 jpnotes.dev 下载的，再到「系统设置」→「隐私与安全性」，在页面下方点「仍要打开」。", "A Mac says it can't verify the developer, because the app isn't notarized by Apple yet. Make sure the file came from jpnotes.dev, then go to System Settings → Privacy & Security and choose Open Anyway near the bottom.")}</li>` : ""}${
+      APP.mac && !APP.macSigned ? `<li>${T("Mac 会说无法验证开发者，因为 App 还没有经过苹果公证。确认文件是从 jpnotes.dev 下载的，再到「系统设置」→「隐私与安全性」，在页面下方点「仍要打开」。", "A Mac says it can't verify the developer, because the app isn't notarized by Apple yet. Make sure the file came from jpnotes.dev, then go to System Settings → Privacy & Security and choose Open Anyway near the bottom.")}</li>` : ""}${
       /\.apk$/.test(APP.android) ? `<li>${T("安卓第一次会问是否允许浏览器安装应用。确认文件是从 jpnotes.dev 下载的，选「允许」，再点「安装」。", "Android asks once whether your browser may install apps. Make sure the file came from jpnotes.dev, allow it, then tap Install.")}</li>` : ""}</ul>` : "";
     const body = `${CSS}<div class="ap"><ul class="ap-get">${get}</ul>${APP.version ? `<p class="ap-sub">${T("版本", "Version")} ${APP.version}</p>` : ""}${first}
 <h2>${T("和网站有什么不同", "What it adds to the site")}</h2>
-<ul><li>${T("课文、练习题、单词和语法都在应用里，不用等网页打开。录音可以按级别下载。", "Lessons, questions, words and grammar are inside the app, so there is no page to wait for. Recordings can be downloaded level by level.")}</li>
+<ul><li>${T("课文、练习题、单词和语法都在 App 里，不用等网页打开。录音可以按级别下载。", "Lessons, questions, words and grammar are inside the app, so there is no page to wait for. Recordings can be downloaded level by level.")}</li>
 <li>${T("每天到点提醒你复习；手机桌面上可以放小组件。", "A daily reminder to review, and a widget for your phone's home screen.")}</li>
-<li>${T("用同一个邮箱登录，网站和应用的进度是同一份。", "Sign in with the same email and your progress is the same in the app and on the site.")}</li></ul>
+<li>${T("用同一个邮箱登录，网站和 App 的进度是同一份。", "Sign in with the same email and your progress is the same in the app and on the site.")}</li></ul>
 <h2>${T("要登录吗", "Do I need an account?")}</h2>
 <p>${T("学习功能都不用登录。想和网站、别的设备同步进度，再登录。", "Not for studying. Sign in when you want the same progress on the site and your other devices.")}</p>
 <h2>${T("怎么更新", "How it updates")}</h2>
-<p>${T("题目和课文的改动会自动下载，下次打开就是新的。应用本身有新版本时，会在顶部提示你。", "Changes to questions and lessons download by themselves and are there the next time you open it. When there is a new version of the app itself, a line at the top tells you.")}</p></div>`;
+<p>${T("题目和课文的改动会自动下载，下次打开就是新的。App 本身有新版本时，会在顶部提示你。", "Changes to questions and lessons download by themselves and are there the next time you open it. When there is a new version of the app itself, a line at the top tells you.")}</p></div>`;
     const schema = JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
       ...(APP_LIVE ? [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "jpnotes", applicationCategory: "EducationalApplication", operatingSystem: [APP.windows && "Windows", APP.mac && "macOS", APP.android && "Android", APP.ios && "iOS"].filter(Boolean).join(", "), softwareVersion: APP.version, url: v.url, inLanguage: lang.htmlLang, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }] : [])]).replace(/</g, "\\u003c");
     // /app/signin/: where the app's "Sign in with Google" lands (site/app-signin.js). Always noindex, linked nowhere.
-    const sv = langVariant("app/signin", lang), sh1 = T("登录 jpnotes 应用", "Sign in to the jpnotes app");
+    const sv = langVariant("app/signin", lang), sh1 = T("登录 jpnotes App", "Sign in to the jpnotes app");
     const sbody = `<style>.as{max-width:26rem;margin:1.5rem 0}.as p{line-height:1.7;margin:.4rem 0}.as .as-mail{font-weight:600;font-size:1.1rem;overflow-wrap:anywhere}.as-btn{display:inline-flex;align-items:center;text-decoration:none;min-height:48px;padding:0 1.6rem;margin:1rem 0 .4rem;border:0;border-radius:10px;font:inherit;font-weight:600;background:var(--ui);color:var(--ui-on);cursor:pointer}.as-btn:disabled{opacity:.6}.as .as-err{color:var(--accent)}.as .as-sub{color:var(--text-muted);font-size:.85rem}</style><div class="as" id="app-signin" data-lang="${lang.code}"></div><script src="${SITE_PATH}app-signin.js?v=${signinHash}" defer></script>`;
-    writeLangPage("app/signin", lang, localizePage(renderQuiz(lang, { title: sh1 + " | jpnotes", desc: sh1, h1: sh1, crumb: T("登录应用", "App sign-in"), lead: "", nav: "", ogImage: "og-image.png", noindex: true, body: sbody, about: "", schema: "[]" }, sv, "", null), lang, localizedPageIds));
+    writeLangPage("app/signin", lang, localizePage(renderQuiz(lang, { title: sh1 + " | jpnotes", desc: sh1, h1: sh1, crumb: T("登录 App", "App sign-in"), lead: "", nav: "", ogImage: "og-image.png", noindex: true, body: sbody, about: "", schema: "[]" }, sv, "", null), lang, localizedPageIds));
     if (APP_LIVE || process.env.APP_PAGE) writeLangPage("app", lang, localizePage(renderQuiz(lang, { ...m, nav: "", ogImage: "og-image.png", noindex: !APP_LIVE, body, about: "", schema }, v, "", null), lang, localizedPageIds));
   }
   console.log(`  Generated dist/app/ (${APP_LIVE ? APP.version : process.env.APP_PAGE ? "no packages yet: noindex, unlinked" : "sign-in page only"})`);
