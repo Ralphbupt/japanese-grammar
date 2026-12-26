@@ -82,7 +82,7 @@
   function waBtn(k, r, sm) { return ' <button type="button" class="wa-btn' + (sm ? ' wa-sm' : '') + '" data-wa="' + esc(k) + '" data-war="' + esc(r || '') + '" data-wav="list" aria-label="' + t('听读音', 'Hear it') + '" title="' + t('听读音', 'Hear it') + '"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>'; }
   function row(w, done) {
     var x = w.x;
-    return '<li><div class="wb-w" lang="ja">' + ruby(w.k, x.r) + waBtn(w.k, x.r, 1) + '</div><div class="wb-m">' + esc(x.m || '') +
+    return '<li><div class="wb-w vw" lang="ja">' + ruby(w.k, x.r) + waBtn(w.k, x.r, 1) + '</div><div class="wb-m">' + esc(x.m || '') +
       '<div class="wb-meta">' + (w.lv !== 'other' ? '<span class="wb-lv">' + w.lv + '</span>' : '') + (done ? '' : jpWords.fresh(x) ? t('还没学', 'Not studied yet') : t('下次复习：', 'Next review: ') + whenDue(x)) + '</div></div>' +
       '<span class="wb-acts">' + (done ? '<button type="button" class="wb-btn" data-act="back" data-k="' + esc(w.k) + '">' + t('放回在学', 'Learn again') + '</button>'
         : '<button type="button" class="wb-btn" data-act="ok" data-k="' + esc(w.k) + '">' + t('✓ 掌握了', '✓ Know it') + '</button>') +

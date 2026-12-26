@@ -116,7 +116,8 @@
       var O = T.over(T.round(null, LVL), EN, 1, KIND, LVL);
       return note(O.t, O.p, btn('q', t('继续复习', 'Continue the review') + ' →', 1) + btn('leave', BK.tx));
     }
-    var it = RUN.list[RUN.i], h = head(n) + '<div class="wb-card' + (it.g ? ' mg-card' : '') + '"><p class="mg-card-lv">' + (it.w ? t('生词', 'Word') : (it.c ? t('语法填空', 'Fill-in') : t('语法', 'Grammar')) + ' · ' + it.lv) + '</p>';
+    // vw (see word-list.js): our extension puts no card over it; before the answer that is the whole card
+    var it = RUN.list[RUN.i], h = head(n) + '<div class="wb-card' + (it.g ? ' mg-card' : '') + (RUN.flip ? '' : ' vw') + '"><p class="mg-card-lv">' + (it.w ? t('生词', 'Word') : (it.c ? t('语法填空', 'Fill-in') : t('语法', 'Grammar')) + ' · ' + it.lv) + '</p>';
     var flipBtn = function (hint) { return '<p><button type="button" class="wb-btn wb-primary wb-big" data-act="flip">' + t('看答案', 'Show answer') + '</button></p><p class="wb-muted">' + hint + '</p>'; };
     var acts = function (xs, main) { return '<div class="wb-card-acts">' + xs.map(function (l, i) { return '<button type="button" class="wb-btn' + (i === main ? ' wb-primary' : '') + '" data-act="grade" data-g="' + i + '">' + l + ' <kbd>' + (i + 1) + '</kbd></button>'; }).join('') + '</div>'; };
     if (it.w) {
@@ -124,7 +125,7 @@
       // a level word that has a clip (tools/word-audio.py): a speaker beside it, read once when the card is turned
       var au = RUN.flip && AUB && wx && wx[2] && (!x.r || x.r === wx[0]) ? wx[2] : '';
       if (au && RUN.said !== RUN.i) { RUN.said = RUN.i; say(au, true); }
-      h += '<p class="wb-card-w" lang="ja">' + (RUN.flip ? ruby(it.w, x.r) + (au ? ' <button type="button" class="rv-au" data-au="' + au + '" aria-label="' + t('读这个词', 'Hear the word') + '"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>' : waBtn(it.w, x.r)) : esc(it.w)) + '</p>' + (!RUN.flip ? flipBtn(t('先想想读音和意思', 'Recall the reading and meaning first')) :
+      h += '<p class="wb-card-w vw" lang="ja">' + (RUN.flip ? ruby(it.w, x.r) + (au ? ' <button type="button" class="rv-au" data-au="' + au + '" aria-label="' + t('读这个词', 'Hear the word') + '"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>' : waBtn(it.w, x.r)) : esc(it.w)) + '</p>' + (!RUN.flip ? flipBtn(t('先想想读音和意思', 'Recall the reading and meaning first')) :
         '<p class="wb-card-m">' + esc(x.m || '') + '</p>' + (x.o ? '<p class="wb-muted wb-card-o">' + t('词源：', 'Origin: ') + esc(x.o) + '</p>' : '') + acts([t('忘了', 'Forgot'), t('记得', 'Remembered'), t('太简单', 'Too easy')], 1));
     } else if (it.c) {                                 // the cards page's fill-in card (quiz.js nextCard(), showBack())
       var f = full(it), more = f.cloze.filter(function (e) { return e !== it.ex; }).slice(0, 2);

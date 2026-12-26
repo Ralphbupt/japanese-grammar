@@ -14,6 +14,7 @@
   var LV = box.getAttribute('data-lv'), EN = box.getAttribute('data-en') === '1';
   function t(z, e) { return EN ? e : z; }
   var its = [].slice.call(ga.querySelectorAll('.ga-it'));
+  its.forEach(function (s) { [].forEach.call(s.querySelectorAll('.ga-g,.vl-r'), function (e) { e.classList.add('vw'); }); });   // vw: the meaning is right here, our extension puts no card over the word
   var W = its.map(function (s) { return s.getAttribute('data-w'); });
   var ls = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
 

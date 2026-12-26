@@ -72,9 +72,12 @@
   var top = document.getElementById('wl-top'), run = document.getElementById('wl-run'), listBox = document.getElementById('wl-list');
   var qIn = document.getElementById('wl-q'), res = document.getElementById('wl-res');
   var WD = [];
+  // class vw = the page explains this word itself: our browser extension puts no card over it (its OWN list). A question not
+  // answered yet carries it as a whole, or pointing at the word would show the answer.
   function fold(t) { return window.jpTrad ? jpTrad.fold(t) : t; }   // 繁體 typed or shown finds 简体
   [].forEach.call(listBox.querySelectorAll('.wl-ws li'), function (li) {
     var b = li.querySelector('b'), r = li.querySelector('i'), m = li.querySelector('span'), i = +li.getAttribute('data-i');
+    b.classList.add('vw'); if (r) r.classList.add('vw');
     WD[i] = { i: i, w: b.textContent, r: r ? r.textContent : b.textContent, m: m ? m.textContent : '', n: +li.getAttribute('data-n') || 0,
       text: fold(b.textContent + ' ' + (r ? r.textContent : '') + ' ' + (li.getAttribute('data-a') || '') + ' ' + (m ? m.textContent : '')).toLowerCase() };
   });
@@ -320,6 +323,7 @@
         (R.nNew + R.nRev && window.jpTime && window.jpTime.result ? '<button type="button" class="wl-btn wl-share" data-act="share">' + SHR + t('分享', 'Share') + '</button>' : '') + '</p></div>';
     }
     run.innerHTML = h;
+    [].forEach.call(run.querySelectorAll('.wl-cw,.wl-pre button' + (R.ans ? '' : ',.wl-cq')), function (e) { e.classList.add('vw'); });
     // the word is read once when its card first shows the reading
     // (a question asked by its reading, or a kana word, is read with the question)
     var early = x && (qKind(x) === 'k' || !hasKanji(x.w)), sk = s + ':' + R.i + ':' + (R.ans ? 'a' : 'q');
