@@ -67,6 +67,9 @@ function run(site) {
   fs.mkdirSync(path.join(ROOT, "dist", "cram"), { recursive: true });
   fs.copyFileSync(path.join(ROOT, "site", "cram.html"), path.join(ROOT, "dist", "cram", "index.html"));
   // Real icon files: Google's result favicon needs a crawlable URL, not a data: URI
+  const seals = require(path.join(ROOT, "lib", "seal-art.js"));   // the seals to collect: today.js sealMark()
+  fs.mkdirSync(path.join(ROOT, "dist", "seals"), { recursive: true });
+  for (const id of Object.keys(seals.ART)) fs.writeFileSync(path.join(ROOT, "dist", "seals", id + ".svg"), seals.svg(id));
   for (const f of fs.readdirSync(path.join(ROOT, "site", "icons"))) {
     fs.copyFileSync(path.join(ROOT, "site", "icons", f), path.join(ROOT, "dist", f));
   }

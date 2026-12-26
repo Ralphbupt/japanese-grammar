@@ -1004,23 +1004,18 @@
     if (o.bar) { T(o.bar[0], 110, end + 76, 30, mute); T(o.bar[1] + ' / ' + o.bar[2], W - 110, end + 76, 30, ink, 600, 'right'); R(110, end + 98, W - 220, 16, 8, line); R(110, end + 98, Math.max(16, (W - 220) * o.bar[1] / o.bar[2]), 16, 8, ui); }
     return S.c;
   }
-  // A seal of the collection (progress.js): o = { id, k: 'h' | 'd', ja, name, got, run, n, anchor }
-  function sealCard(o, en) {
-    var S = paper(1080, en ? 'Japanese study log' : '日语学习打卡', '', en), g = S.g, d = new Date(o.got), cs = o.ja.length > 3 ? [o.ja.slice(0, -2), o.ja.slice(-2)] : [o.ja], sz = cs.length > 1 ? 108 : o.ja.length > 2 ? 92 : 128;
-    g.save(); g.translate(W / 2, 460); g.rotate(-.07); g.strokeStyle = red; g.lineWidth = 12; g.beginPath();
-    if (o.k === 'd') g.arc(0, 0, 190, 0, Math.PI * 2); else g.rect(-180, -180, 360, 360);
-    g.stroke(); g.lineWidth = 3; g.beginPath(); if (o.k === 'd') g.arc(0, 0, 170, 0, Math.PI * 2); else g.rect(-160, -160, 320, 320); g.stroke();
-    g.fillStyle = red; g.textAlign = 'center'; g.font = '700 ' + sz + 'px "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", serif';
-    // written downwards, from the right
-    cs.forEach(function (c, i) { var h = sz * 1.02, x = cs.length > 1 ? (i ? -66 : 66) : 0, y = -h * c.length / 2 + h * .86; for (var j = 0; j < c.length; j++) g.fillText(c.charAt(j), x, y + j * h); });
-    g.restore();
-    S.T(o.name, W / 2, 770, 64, ink, 700, 'center');
-    S.T(d.getFullYear() + '.' + (d.getMonth() + 1) + '.' + d.getDate() + (en ? ' · seal no. ' + o.n : ' · 第 ' + o.n + ' 枚印章'), W / 2, 830, 32, mute, 400, 'center');
+  // A seal of the collection (progress.js): o = { id, src, name, got, run, n, anchor }; im = its drawing, coloured here
+  function sealCard(o, en, im) {
+    var S = paper(1080, en ? 'Japanese study log' : '日语学习打卡', '', en), g = S.g, d = new Date(o.got), z = 460, c = document.createElement('canvas'), h = c.getContext('2d');
+    c.width = c.height = z * 2; h.drawImage(im, 0, 0, z * 2, z * 2); h.globalCompositeOperation = 'source-in'; h.fillStyle = red; h.fillRect(0, 0, z * 2, z * 2);
+    g.save(); g.translate(W / 2, 455); g.rotate(-.05); g.drawImage(c, -z / 2, -z / 2, z, z); g.restore();
+    S.T(o.name, W / 2, 790, 64, ink, 700, 'center');
+    S.T(d.getFullYear() + '.' + (d.getMonth() + 1) + '.' + d.getDate() + (en ? ' · seal no. ' + o.n : ' · 第 ' + o.n + ' 枚印章'), W / 2, 848, 32, mute, 400, 'center');
     return S.c;
   }
   function seal(o) {
     var en = isEn(), url = location.origin + (en ? '/' : '/zh/'), tx = en ? 'A seal for my Japanese: ' + o.name + '.' : '日语打卡｜得到一枚印章：' + o.name + '。';
-    dialog(sealCard(o, en), tx, { label: en ? 'Share your seal' : '分享印章', src: 'seal', url: url, anchor: o.anchor, ga: function (how) { if (window.gaEvent) window.gaEvent('seal_share', { id: o.id, how: how }); } });
+    var im = new Image(); im.onload = function () { dialog(sealCard(o, en, im), tx, { label: en ? 'Share your seal' : '分享印章', src: 'seal', url: url, anchor: o.anchor, ga: function (how) { if (window.gaEvent) window.gaEvent('seal_share', { id: o.id, how: how }); } }); }; im.src = o.src;
   }
   function words(P, en) {
     var c = P.cats.slice(0, 3).map(function (k) { return (en ? k[2] : k[1]) + ' ' + fmt(P.by[k[0]], en); }).join(en ? ', ' : '、');

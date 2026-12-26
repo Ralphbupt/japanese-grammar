@@ -287,18 +287,21 @@
   function restTx(n) { return rest ? b('收起', 'Show fewer') : b('还有 ' + n + ' 项没做完', n + ' more not finished'); }
   // 打卡: pressed by the reader once something was studied today; a broken run can be made good; the next seal (today.js
   // stamp(), seals()). Under the day's tasks.
-  var ckNew = false;
+  var ckNew = false, slNew = '';
   function stampHtml() {
     var x = T.stamp(), days = function (n) { return b('连续学习 <b>' + n + '</b> 天', '<b>' + n + '</b> day' + (n > 1 ? 's' : '') + ' in a row'); }, f = x.fix, nd = f && f.ds.length;
-    var xs = T.seals(), got = xs.filter(function (s) { return s.got; }), now = got.filter(function (s) { return new Date(s.got).toDateString() === new Date().toDateString(); }), next = xs.filter(function (s) { return !s.got; }).sort(function (p, q) { return q.now / q.need - p.now / p.need; })[0];
-    var sn = function (s) { return b(T.sealName(s), T.sealName(s, 1)); }, show = now.length ? now[now.length - 1] : next;
+    var xs = T.seals(), got = xs.filter(function (s) { return s.got; }), rd = T.sealsReady(xs), next = xs.filter(function (s) { return !s.got; }).sort(function (p, q) { return q.now / q.need - p.now / p.need; })[0];
+    // just pressed → one waiting to be pressed → got today → the next one
+    var mine = got.filter(function (s) { return s.id === slNew; })[0], day = got.filter(function (s) { return new Date(s.got).toDateString() === new Date().toDateString(); }).sort(function (p, q) { return q.got - p.got; })[0];
+    var sn = function (s) { return b(T.sealName(s), T.sealName(s, 1)); }, show = mine || rd[0] || day || next, wait = show && !show.got && show.have >= show.need;
     return '<div class="hd-stamp" data-st="' + x.st + '"><div class="hd-stamp-t"><h3>' + b('每日打卡', 'Daily check-in') + '</h3><p role="status">' +
       (x.st === 'on' ? b('今天打过卡了', 'Checked in today') + ' · ' + days(x.run) : x.st === 'can' ? b('今天学过了，可以打卡', 'You studied today: check in') : b('答一道题或学一分钟，就可以打卡', 'One question or one minute of study, then check in')) + '</p></div>' + T.stampRow(x, ckNew) +
       '<div class="hd-stamp-a">' + (x.st === 'can' ? '<button type="button" class="hd-btn hd-stamp-b" data-stamp>' + b('打卡', 'Check in') + '</button>' : x.st === 'on' ? '<button type="button" class="hd-more hd-share" data-ckshare>' + b('分享', 'Share') + '</button>' : '') +
       (el.hasAttribute('data-team') ? a('team/', 'team', 'hd-more', b('组队打卡', 'Team up') + ' →') : '') + '</div></div>' +
       (f ? '<div class="hd-stamp-x"><p>' + (x.st === 'none' ? b('漏了 ' + nd + ' 天。今天学一点，就能补签，连续天数不清零。', nd + (nd > 1 ? ' days' : ' day') + ' missed. Study a little today and you can make it good.') : b('漏了 ' + nd + ' 天，补签后是连续 <b>' + f.run + '</b> 天。本月还能补 ' + x.left + ' 次。', nd + (nd > 1 ? ' days' : ' day') + ' missed. Make it good for <b>' + f.run + '</b> days in a row. ' + x.left + ' left this month.')) + '</p>' +
         (x.st === 'none' ? '' : '<button type="button" class="hd-more hd-share" data-makeup>' + b('补签', 'Make it good') + '</button>') + '</div>' : '') +
-      (show ? '<div class="hd-stamp-x">' + T.sealMark(show) + '<p>' + (now.length ? b('今天得到' + (now.length > 1 ? ' ' + now.length + ' 枚' : '') + '印章：', now.length > 1 ? now.length + ' new seals: ' : 'New seal: ') + now.map(sn).join(b('、', ', ')) : b('下一枚印章：', 'Next seal: ') + sn(next) + b('，' + T.sealLeft(next), ', ' + T.sealLeft(next, 1))) + '</p>' + a('progress/#seals', 'seals', 'hd-more', b('我的印章 ' + got.length + ' / ' + xs.length, 'Seals ' + got.length + ' / ' + xs.length) + ' →') + '</div>' : '');
+      (show ? '<div class="hd-stamp-x hd-seal">' + T.sealMark(show, mine) + '<p role="status">' + (wait ? '<b>' + sn(show) + '</b>' + b('，可以盖章了', ': your seal is ready') + (rd.length > 1 ? b('（一共 ' + rd.length + ' 枚）', ' (' + rd.length + ' in all)') : '') : show.got ? b('今天盖的印章：', 'Today’s seal: ') + '<b>' + sn(show) + '</b>' + (rd.length ? b('，还有 ' + rd.length + ' 枚可以盖', ', ' + rd.length + ' more ready') : '') : b('下一枚印章：', 'Next seal: ') + sn(show) + b('，' + T.sealLeft(show), ', ' + T.sealLeft(show, 1))) + '</p>' +
+        (rd.length ? '<button type="button" class="hd-btn hd-stamp-b" data-press>' + (wait ? b('盖章', 'Press it') : b('再盖一枚', 'Next one')) + '</button>' : a('progress/#seals', 'seals', 'hd-more', b('我的印章 ' + got.length + ' / ' + xs.length, 'Seals ' + got.length + ' / ' + xs.length) + ' →')) + '</div>' : '');
   }
   function todayHtml(S, R) {
     var lv = R.lv, xs = TASKS.map(function (f) { return f(S, R); }).filter(Boolean), on = null;
@@ -392,7 +395,6 @@
   }
   function render() {
     var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : foc && el.contains(foc) && foc.hasAttribute('data-oth') ? '[data-oth]' : foc && el.contains(foc) && foc.hasAttribute('data-plan') ? '[data-plan="' + foc.getAttribute('data-plan') + '"]' : '';
-    if (T.studied()) T.award();
     var S = T.state(), L = ls('jp_last_lesson'), done = T.studied(S), start = !done && LV.indexOf(localStorage.getItem('jp_start')) >= 0, has = done || start;
     document.documentElement.classList.toggle('has-dash', has);
     if (!has) document.documentElement.removeAttribute('data-hlv');
@@ -446,6 +448,11 @@
     var p = e.target.closest('[data-stamp]'), m = e.target.closest('[data-makeup]'); if (!p && !m || !(p ? T.press('home') : T.makeup('home'))) return;
     ckNew = !!p; render(); ckNew = false;
     var f = el.querySelector('.hd-stamp [data-ckshare], .hd-stamp [data-stamp]'); if (f) f.focus({ preventScroll: true });
+  });
+  on(function (e) {
+    if (!e.target.closest('[data-press]')) return;
+    slNew = T.award('', 'home'); render(); slNew = '';
+    var f = el.querySelector('.hd-seal button, .hd-seal a'); if (f) f.focus({ preventScroll: true });
   });
   on(function (e) { if (e.target.closest('[data-ckshare]') && window.jpTime) window.jpTime.share('week', 'home'); });
   on(function (e) { var x = e.target.closest('[data-slip]'); if (x) { x.disabled = true; slipDraw(); } });

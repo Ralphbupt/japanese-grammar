@@ -24,7 +24,7 @@
   // what the time went on. 分享打卡 = the same as a picture. GA time_period {p}.
   var TP = 'week';
   try { TP = localStorage.getItem('jp_time_p') || 'week'; } catch (e) {}
-  var ckNew = false;
+  var ckNew = false, slNew = '';
   function timeHtml() {
     var TM = window.jpTime; if (!TM) return '';
     var P = TM.period(TP), CK = T.stamp(), en = EN, D = P.days, viz = '', i, top = 1, pv = P.prev;
@@ -66,13 +66,12 @@
   function sealHtml() {
     var xs = T.seals(), n = xs.filter(function (x) { return x.got; }).length;
     return '<div class="pg-lv" id="seals"><h2>' + t('印章', 'Seals') + '<small>' + n + ' / ' + xs.length + '</small></h2><ul class="pg-seals">' + xs.map(function (x) {
-      var d = new Date(x.got), h = T.sealMark(x) + '<b>' + T.sealName(x, EN) + '</b><small>' + (x.got ? d.getFullYear() + '.' + (d.getMonth() + 1) + '.' + d.getDate() : T.sealLeft(x, EN)) + '</small>';
-      return '<li>' + (x.got ? '<button type="button" data-seal="' + x.id + '" title="' + t('生成分享图', 'Picture to share') + '">' + h + '</button>' : '<div>' + h + '</div>') + '</li>';
-    }).join('') + '</ul><p class="wb-muted pg-note">' + t('方的按学习时长，圆的按连续天数。点一枚得到的印章，可以生成分享图。', 'Square: time studied. Round: days in a row. Press a seal you have for a picture to share.') + '</p></div>';
+      var d = new Date(x.got), rd = !x.got && x.have >= x.need, h = T.sealMark(x, x.id === slNew) + '<b>' + T.sealName(x, EN) + '</b><small>' + (x.got ? d.getFullYear() + '.' + (d.getMonth() + 1) + '.' + d.getDate() : rd ? t('盖章', 'Press it') : T.sealLeft(x, EN)) + '</small>';
+      return '<li>' + (x.got ? '<button type="button" data-seal="' + x.id + '" title="' + t('生成分享图', 'Picture to share') + '">' + h + '</button>' : rd ? '<button type="button" class="rd" data-press="' + x.id + '">' + h + '</button>' : '<div>' + h + '</div>') + '</li>';
+    }).join('') + '</ul><p class="wb-muted pg-note">' + t('方章看学习时长，圆章看连续天数，到了就可以自己盖上去，盖过的不会消失。点盖好的印章，可以生成分享图。', 'Square seals are for time studied, round ones for days in a row. When one is ready, press it; it stays yours. Press a seal you have for a picture to share.') + '</p></div>';
   }
   function render() {
     if (!IX) return;
-    if (T.studied()) T.award();
     var S = T.state(), C = json('jp_grammar_checks'), D = T.due(S), miss = T.missed(S).length;
     var A = S.answers, days = S.days, W = S.words, M = S.mock || {};
     var html = '', idle = [], all = 0, started = 0, k;
@@ -152,8 +151,10 @@
   app.addEventListener('click', function (e) {
     if (e.target.closest('[data-stamp]') && T.press('progress')) { ckNew = true; render(); ckNew = false; return; }
     if (e.target.closest('[data-makeup]') && T.makeup('progress')) return render();
+    var pr = e.target.closest('[data-press]');
+    if (pr) { slNew = T.award(pr.getAttribute('data-press'), 'progress'); render(); pr = slNew && app.querySelector('[data-seal="' + slNew + '"]'); slNew = ''; if (pr) pr.focus({ preventScroll: true }); return; }
     var sb = e.target.closest('[data-seal]'), sx = sb && T.seals().filter(function (s) { return s.id === sb.getAttribute('data-seal'); })[0];
-    if (sx && window.jpTime) return window.jpTime.seal({ id: sx.id, k: sx.k, ja: sx.ja, name: T.sealName(sx, EN), got: sx.got, run: T.stamp().run, n: T.seals().filter(function (s) { return s.got; }).length, anchor: sb });
+    if (sx && window.jpTime) return window.jpTime.seal({ id: sx.id, src: T.sealSrc(sx.id), name: T.sealName(sx, EN), got: sx.got, run: T.stamp().run, n: T.seals().filter(function (s) { return s.got && s.got <= sx.got; }).length, anchor: sb });
     var x = e.target.closest('[data-tp]'), y = e.target.closest('[data-tshare]');
     if (x) { TP = x.getAttribute('data-tp'); try { localStorage.setItem('jp_time_p', TP); } catch (er) {} if (window.gaEvent) window.gaEvent('time_period', { p: TP }); render(); x = app.querySelector('[data-tp="' + TP + '"]'); if (x) x.focus(); }
     if (y && window.jpTime) window.jpTime.share(TP === 'all' ? 'month' : TP, 'progress');

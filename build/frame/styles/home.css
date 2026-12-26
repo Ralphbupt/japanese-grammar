@@ -142,10 +142,14 @@ ol.ck-row { display: flex; gap: .45rem; list-style: none; margin: 0; padding: 0;
 .ck-row .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .ck-row .mk i { border: 1.5px solid var(--border); color: var(--text-muted); }
 .ck-row .mk i::before { content: none; }
-/* A seal of the collection: square = hours, round = days in a row; grey until got (today.js sealMark()). */
-.sl { flex: none; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 2.9rem; height: 2.9rem; border: 1.5px dashed var(--border); border-radius: 5px; color: var(--text-muted); writing-mode: vertical-rl; text-align: center; font: 700 .74rem/1.15 "Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", serif; }
-.sl-d { border-radius: 50%; }
-.sl.on { border: 2px solid var(--accent); color: var(--accent); transform: rotate(-4deg); }
+/* A seal of the collection (lib/seal-art.js, today.js sealMark()): pale until reached, ink when it can be pressed, red once pressed. */
+.sl { flex: none; display: block; width: 4rem; height: 4rem; background: var(--text-muted); opacity: .3; -webkit-mask: var(--sl) center / contain no-repeat; mask: var(--sl) center / contain no-repeat; }
+.sl.rd { opacity: .85; }
+.sl.on { background: var(--accent); opacity: 1; transform: rotate(-3deg); }
+@keyframes sl-press { 0% { transform: rotate(-14deg) scale(1.9); opacity: 0; } 55% { transform: rotate(-3deg) scale(.92); opacity: 1; } 75% { transform: rotate(-3deg) scale(1.03); } 100% { transform: rotate(-3deg) scale(1); } }
+.sl.new { animation: sl-press .5s ease-out; }
+@media (prefers-reduced-motion: reduce) { .sl.new { animation: none; } }
+@media (forced-colors: active) { .sl { forced-color-adjust: none; } }
 .hd-stamp-x { display: flex; align-items: center; gap: .8rem; margin-top: .8rem; }
 .hd-stamp-x p { flex: 1; min-width: 0; margin: 0; font-size: .9rem; line-height: 1.5; color: var(--text-muted); }
 .hd-stamp-x p b { color: var(--text-strong); }
@@ -157,10 +161,10 @@ ol.ck-row { display: flex; gap: .45rem; list-style: none; margin: 0; padding: 0;
 .hd-stamp p { margin: 0; font-size: .9rem; line-height: 1.5; color: var(--text-muted); }
 .hd-stamp p b { color: var(--text-strong); }
 .hd-stamp-a { display: flex; align-items: center; gap: 1.1rem; }
-#home-dash .hd-stamp .hd-stamp-b { background: none; border: 1.5px solid var(--ui); color: var(--ui); }
-#home-dash .hd-stamp .hd-stamp-b:hover { background: var(--ui-soft); }
+#home-dash .hd-stamp .hd-stamp-b, #home-dash .hd-seal .hd-stamp-b { background: none; border: 1.5px solid var(--ui); color: var(--ui); }
+#home-dash .hd-stamp .hd-stamp-b:hover, #home-dash .hd-seal .hd-stamp-b:hover { background: var(--ui-soft); }
 @media (max-width: 860px) { .hd-stamp { grid-template-columns: minmax(0, 1fr) auto; } .hd-stamp .ck-row { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; max-width: 22rem; } }
-@media (max-width: 480px) { .hd-stamp { grid-template-columns: minmax(0, 1fr); } .hd-stamp .ck-row { grid-row: auto; max-width: none; } .ck-row { gap: .2rem; } .ck-row li { flex: 1 1 0; min-width: 0; } .ck-row i { width: 100%; max-width: 1.75rem; height: auto; aspect-ratio: 1; } .hd-stamp-x { flex-wrap: wrap; gap: .2rem .8rem; } .hd-stamp-x p { flex: 1 1 11rem; } .hd-stamp-x > .hd-more { margin-left: auto; } }
+@media (max-width: 480px) { .hd-stamp { grid-template-columns: minmax(0, 1fr); } .hd-stamp .ck-row { grid-row: auto; max-width: none; } .ck-row { gap: .2rem; } .ck-row li { flex: 1 1 0; min-width: 0; } .ck-row i { width: 100%; max-width: 1.75rem; height: auto; aspect-ratio: 1; } .hd-stamp-x { flex-wrap: wrap; gap: .2rem .8rem; } .hd-stamp-x p { flex: 1 1 11rem; } .hd-seal p { flex-basis: 8rem; } .hd-stamp-x > .hd-stamp-b { margin-left: auto; } .hd-stamp-x > .hd-more { margin-left: auto; } }
 /* Due outside the level studied: folded under the list. */
 .hd-oth { margin-top: .8rem; padding-top: .35rem; border-top: 1px solid var(--border); font-size: .9rem; color: var(--text-muted); }
 .hd-oth button { display: inline-flex; align-items: center; gap: .3rem; min-height: 2.5rem; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }

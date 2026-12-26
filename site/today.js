@@ -384,18 +384,22 @@ window.jpToday = (function () {
     });
     return SEALS.map(function (x) { var k = x[0].charAt(0); return { id: x[0], k: k, need: x[1], ja: x[2], have: k === 'h' ? sec / 3600 : best, now: k === 'h' ? sec / 3600 : run, got: sl[x[0]] || 0 }; });
   }
-  // Seals reached and not kept yet are kept: once got, a seal stays (time is held for 400 days only). → how many were new
-  function award() {
-    var S = state(), xs = seals(S).filter(function (x) { return !x.got && x.have >= x.need; });
-    if (!xs.length) return 0;
-    S.sl = S.sl || {}; xs.forEach(function (x) { S.sl[x.id] = Date.now(); });
-    if (!jpRecord.save(S)) return 0;
-    if (window.gaEvent) xs.forEach(function (x) { window.gaEvent('seal_get', { id: x.id }); });
-    return xs.length;
+  // Reached and not pressed yet: the reader presses the seal, like the check-in; once pressed it stays (time is held for 400 days only).
+  function sealsReady(xs) { return (xs || seals()).filter(function (x) { return !x.got && x.have >= x.need; }); }
+  // Press one: id, or the first that is ready → its id, '' when there is none.
+  function award(id, from) {
+    var S = state(), x = sealsReady(seals(S)).filter(function (y) { return !id || y.id === id; })[0];
+    if (!x) return '';
+    S.sl = S.sl || {}; S.sl[x.id] = Date.now();
+    if (!jpRecord.save(S)) return '';
+    if (window.gaEvent) window.gaEvent('seal_get', { id: x.id, from: from || '' });
+    return x.id;
   }
   function sealName(x, en) { return x.k === 'h' ? (en ? x.need + (x.need > 1 ? ' hours' : ' hour') + ' studied' : '学满 ' + x.need + ' 小时') : en ? x.need + ' days in a row' : '连续 ' + x.need + ' 天'; }
   function sealLeft(x, en) { var m; if (x.k === 'd') { m = x.need - x.now; return en ? m + (m > 1 ? ' days' : ' day') + ' to go' : '还差 ' + m + ' 天'; } m = Math.max(1, Math.ceil((x.need - x.now) * 60)); return m < 60 ? (en ? m + ' min to go' : '还差 ' + m + ' 分钟') : (en ? Math.ceil(m / 60) + ' h to go' : '还差 ' + Math.ceil(m / 60) + ' 小时'); }
-  function sealMark(x) { return '<span class="sl sl-' + x.k + (x.got ? ' on' : '') + '" lang="ja" aria-hidden="true">' + (x.ja.length > 3 ? x.ja.slice(0, x.ja.length - 2) + '<br>' + x.ja.slice(-2) : x.ja) + '</span>'; }
+  function sealSrc(id) { return '%%SEALS%%' + id + '.svg?v=%%SEALS_V%%'; }
+  // The drawing (lib/seal-art.js) in the page's own ink; fresh = pressed this moment.
+  function sealMark(x, fresh) { return '<span class="sl' + (x.got ? ' on' : x.have >= x.need ? ' rd' : '') + (fresh ? ' new' : '') + '" aria-hidden="true" style="--sl:url(' + sealSrc(x.id) + ')"></span>'; }
   function need(S) {
     S = S || state(); var C = lsJ(CK), k, g = Object.keys(S.cards).length > 0;
     for (k in C) if (!g && k.indexOf('gs:') === 0 && C[k] > 0) g = true;
@@ -720,7 +724,7 @@ window.jpToday = (function () {
   }
 
   return {
-    stamp: stamp, press: press, makeup: makeup, stampRow: stampRow, seals: seals, award: award, sealName: sealName, sealLeft: sealLeft, sealMark: sealMark, band: scoreBand, LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
+    stamp: stamp, press: press, makeup: makeup, stampRow: stampRow, seals: seals, award: award, sealsReady: sealsReady, sealSrc: sealSrc, sealName: sealName, sealLeft: sealLeft, sealMark: sealMark, band: scoreBand, LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
     openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, keys: keys, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook, exDate: exDate, daysTo: daysTo, exam: exam, least: least, aim: aim,
     mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !!((bad.g && !CARDS) || (bad.q && !BANK)); },
