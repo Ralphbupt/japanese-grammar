@@ -62,7 +62,7 @@ const DS_PICKS = {
 };
 const DS_SINCE = Date.UTC(2026, 11, 27), DS_NOT = ["chat", "site"];
 const DS_BOARD_NAMES = { say: ["怎么说", "How do you say…"], natural: ["这句自然吗", "Does this sound natural?"], nihongo: ["用日语写", "Write in Japanese"], grammar: ["语法问题", "Grammar"], jlpt: ["JLPT 备考", "JLPT prep"], work: ["在日本工作", "Working in Japan"], life: ["在日本生活", "Life in Japan"], chat: ["闲聊", "Free talk"], site: ["本站反馈", "Site feedback"] };
-function dsLatestHtml(line) {   // line: under a grammar lesson, one link + the threads folded
+function dsLatestHtml() {   // one link, the threads folded under it (the owner, 2026-12-27: 都折叠吧; a card on practice pages and guides before)
   const part = (code) => {
     const en = code === "en", dir = en ? "" : "zh/";
     const all = dsThreads(DS_DATA[code] || []).map((x) => ({ ...x, last: Math.max(x.th.at, ...x.rs.map((r) => r.at)) })), pick = DS_PICKS[code];
@@ -71,11 +71,10 @@ function dsLatestHtml(line) {   // line: under a grammar lesson, one link + the 
     if (!items.length) return "";
     const names = dsEsc(JSON.stringify(Object.fromEntries(Object.entries(DS_BOARD_NAMES).map(([k, v]) => [k, v[en ? 1 : 0]])))), box = `<ul data-ds-box="${code}" data-bd="${names}" data-pick="${pick.join(" ")}" data-since="${DS_SINCE}" data-at="${Math.max(...(DS_DATA[code] || []).map((n) => n.at))}">`;
     const li = items.map(({ th, rs }) => `<li><a href="${SITE_PATH}${dir}discuss/t/${th.id}/" data-ds-latest>${dsEsc(th.ti)}</a><small>${(DS_BOARD_NAMES[th.bd] || DS_BOARD_NAMES.chat)[en ? 1 : 0]}${rs.length ? ` · ${en ? `${rs.length} ${rs.length === 1 ? "reply" : "replies"}` : `${rs.length} 条回复`}` : ""}</small></li>`).join("");
-    if (line) return `<div class="lang-${code}"><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Questions about Japanese? Go to the discussion board →" : "前往讨论区，交流日语学习问题 →"}</a><details class="le-fold" data-le="board"><summary>${en ? "Threads worth reading" : "推荐的帖子"}</summary>${box}${li}</ul></details></div>`;
-    return `<div class="lang-${code}"><h2>${en ? "From the discussion board" : "讨论区推荐"}</h2>${box}${li}</ul><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Ask a question or join in →" : "去讨论区提问、聊聊 →"}</a></div>`;
+    return `<div class="lang-${code}"><a class="ds-more" href="${SITE_PATH}${dir}discuss/" data-ds-latest>${en ? "Questions about Japanese? Go to the discussion board →" : "前往讨论区，交流日语学习问题 →"}</a><details class="le-fold" data-le="board"><summary>${en ? "Threads worth reading" : "推荐的帖子"}</summary>${box}${li}</ul></details></div>`;
   };
   const h = part("zh") + part("en");
-  return h ? `<style>body.quiz-busy .ds-latest{display:none}.ds-latest{margin:2rem 0 1rem;padding:1rem 1.2rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.ds-latest h2{font-size:1.05rem;margin:0 0 .5rem}.ds-latest ul{list-style:none;margin:0 0 .6rem;padding:0}.ds-latest li{padding:.35rem 0;border-bottom:1px solid var(--border)}.ds-latest li:last-child{border-bottom:0}.ds-latest li a{color:var(--text-strong);text-decoration:none}.ds-latest li a:hover{color:var(--link)}.ds-latest small{display:block;color:var(--text-muted);font-size:.82rem}.ds-latest .ds-more{font-size:.92rem;color:var(--link);text-underline-offset:2px}</style><section class="ds-latest${line ? " ds-line" : ""}">${h}</section>` : "";
+  return h ? `<style>body.quiz-busy .ds-latest{display:none}.ds-latest ul{list-style:none;margin:0 0 .6rem;padding:0}.ds-latest li{padding:.35rem 0;border-bottom:1px solid var(--border)}.ds-latest li:last-child{border-bottom:0}.ds-latest li a{color:var(--text-strong);text-decoration:none}.ds-latest li a:hover{color:var(--link)}.ds-latest small{display:block;color:var(--text-muted);font-size:.82rem}.ds-latest .ds-more{font-size:.92rem}</style><section class="ds-latest ds-line">${h}</section>` : "";
 }
 
 module.exports = {

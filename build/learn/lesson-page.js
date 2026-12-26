@@ -302,7 +302,7 @@ ${sidebarMarkupHtml}
     ${nextHtml}
   </nav>
   ${listenLine(lessonLevel)}`}
-  ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${NOTES_SRC ? dsLatestHtml(!!lsSplit) : ""}${affLessonCard()}
+  ${commentBox(lesson.id, "lesson", /class="jp-nt jp-nt-page"/.test(lesson.html))}<div id="quiz-feedback" data-fb="lesson"></div>${NOTES_SRC ? dsLatestHtml() : ""}${affLessonCard()}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}${/^lesson\d/.test(lesson.id) && lesson.id !== "lesson00" ? lessonSeenHtml(lesson, nextLesson && /^lesson\d/.test(nextLesson.id) ? nextLesson : null, course(lesson.level).map((l) => l.id)) : ""}
