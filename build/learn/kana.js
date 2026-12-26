@@ -118,9 +118,13 @@ function kanaPage(html, lang) {
   const quiz = `<div id="kana-quiz" class="kana-quiz"><p class="kq-note">${T("小测验要开启 JavaScript。", "The quiz needs JavaScript.")}</p></div>`;
   // The A4 chart (site/kana/, drawn by tools/kana-sheet.js from the same lib/kana.js).
   const sf = T("gojuon-chart-zh", "hiragana-katakana-chart"), salt = T("日语五十音图：平假名、片假名、罗马音对照表，含浊音、半浊音和拗音（A4 打印版）", "Hiragana and katakana chart with romaji, including dakuten, handakuten and yōon (printable A4)");
+  const pf = T("gojuon-practice-zh", "kana-practice");   // ten A4 pages to write on, drawn by tools/kana-practice.js
   const sheet = `<figure id="kana-sheet" class="kana-sheet"><a href="/kana/${sf}.png" data-ks="view"><img src="/kana/${sf}.png" alt="${salt}" width="1588" height="2244" loading="lazy" decoding="async"></a>`
     + `<figcaption><p>${T("一张 A4 纸，平假名、片假名、罗马音都有，手写体字形。可以自由打印，给学生用也行。", "One A4 page with hiragana, katakana and romaji, in letter shapes as written by hand. Print it freely, for a class too.")}</p>`
-    + `<p><a class="ks-btn" href="/kana/${sf}.pdf" download data-ks="pdf">${T("下载 PDF", "Download PDF")}</a> <a href="/kana/${sf}.png" download data-ks="png">${T("下载图片", "Download image")}</a></p></figcaption></figure>`;
+    + `<p><a class="ks-btn" href="/kana/${sf}.pdf" download data-ks="pdf">${T("下载 PDF", "Download PDF")}</a> <a href="/kana/${sf}.png" download data-ks="png">${T("下载图片", "Download image")}</a></p></figcaption></figure>`
+    + `<figure class="kana-sheet" id="kana-practice-sheet"><a href="/kana/${pf}.pdf" target="_blank" data-ks="practice_view"><img src="/kana/${pf}.png" alt="${T("五十音描红练习纸：平假名第一页，有笔顺、描红格和空白格", "Kana writing practice sheet: first hiragana page with stroke order, letters to trace and empty boxes")}" width="794" height="1122" loading="lazy" decoding="async"></a>`
+    + `<figcaption><p><b>${T("五十音描红练习纸", "Kana writing practice sheets")}</b></p><p>${T("平假名 5 页、片假名 5 页，46 个清音。每个假名先看笔顺，描四遍，再自己写四遍。", "Five pages of hiragana, five of katakana, the 46 basic kana. Follow the stroke order, trace each four times, then write it four times.")}</p>`
+    + `<p><a class="ks-btn" href="/kana/${pf}.pdf" download data-ks="practice">${T("下载练习纸 PDF", "Download PDF")}</a></p></figcaption></figure>`;
   let cards = {};
   try { cards = JSON.parse(fs.readFileSync(path.join(ROOT, "lib", "kana-cards.json"), "utf-8")); } catch (e) {}
   // Only this page's language goes to the page.
