@@ -84,7 +84,8 @@
     for (i = 0; i < n; i++) for (j = 0; j < n; j++) if (q.isDark(i, j)) { var l = Math.round(x + (j + 2) * k), t = Math.round(y + (i + 2) * k); g.fillRect(l, t, Math.round(x + (j + 3) * k) - l, Math.round(y + (i + 3) * k) - t); }
   }
   function tw(s) { return window.jpTrad ? window.jpTrad.text(s) : s; }   // 繁體中文, where it is on
-  function paper(H, sub, right, en, url) {
+  // cta = what the one who gets the picture is asked to do; every picture asks something
+  function paper(H, sub, right, en, url, cta) {
     var c = document.createElement('canvas'), g = c.getContext('2d');
     c.width = W; c.height = H;
     var T = function (t, x, y, size, color, weight, align) { g.font = (weight || 400) + ' ' + size + 'px ' + F; g.fillStyle = color; g.textAlign = align || 'left'; t = tw(t); g.fillText(t, x, y); return g.measureText(t).width; };
@@ -95,15 +96,15 @@
     R(110, 112, 76, 76, 12, red); T('文', 148, 168, 50, '#fff', 700, 'center');
     T('jpnotes', 206, 146, 38, ink, 700); T(sub, 206, 186, 28, mute);
     T(right, W - 110, 160, 30, mute, 400, 'right');
-    T(en ? 'JLPT N5–N1 · grammar, practice, listening' : 'JLPT N5–N1 语法 · 练习 · 听力', 110, H - 112, 28, mute);
-    if (url && window.qrcode) { qr(g, url, W - 110 - 176, H - 88 - 176, 176); T(en ? 'Scan to study along' : '扫码一起学日语', 110, H - 204, 36, ink, 700); T('jpnotes.dev', 110, H - 158, 30, ink, 600); }
+    var free = en ? 'Free Japanese · JLPT N5–N1' : '免费学日语 · JLPT N5–N1', way = url && window.qrcode; T(way ? 'jpnotes.dev · ' + free : free, 110, H - 112, 28, mute);
+    if (way) { qr(g, url, W - 104 - 236, H - 84 - 236, 236); T(cta || (en ? 'Pick a level and start today' : '选个级别，今天就能开始'), 110, H - 226, 42, ink, 700); T(en ? 'Scan to try. No sign-up.' : '扫码试试，不用注册', 110, H - 174, 32, ui, 600); }
     else T('jpnotes.dev', W - 110, H - 112, 30, ink, 700, 'right');
     return { c: c, g: g, T: T, R: R, J: J };
   }
 
   // The check-in card: a picture of the period (time, answers, days, streak, what the time went on).
   function card(P, en, url) {
-    var H = 1450, y, i, x, w, d = P.days;
+    var H = 1500, y, i, x, w, d = P.days;
     x = d.length ? d[0].mo + '.' + d[0].dd + (d.length > 1 ? ' – ' + d[d.length - 1].mo + '.' + d[d.length - 1].dd : '') : '';
     var S = paper(H, en ? 'Japanese study log' : '日语学习打卡', pname(P.p, en) + (x ? ' · ' + x : ''), en, url), c = S.c, g = S.g, T = S.T, R = S.R;
     // the time
@@ -132,7 +133,7 @@
       y += rows * 64 + 40;
     }
     // what the time went on
-    for (i = 0; i < Math.min(P.cats.length, 4) && y < H - 330; i++, y += 74) {
+    for (i = 0; i < Math.min(P.cats.length, 4) && y < H - 380; i++, y += 74) {
       var k = P.cats[i], s = P.by[k[0]];
       T(en ? k[2] : k[1], 110, y + 30, 32, ink, 600); R(330, y + 12, 440, 16, 8, line); R(330, y + 12, Math.max(16, 440 * s / P.by[P.cats[0][0]]), 16, 8, ui);
       T(fmt(s, en), W - 110, y + 30, 30, mute, 400, 'right');
@@ -145,7 +146,7 @@
     var ts = o.tiles, big = !!(ts[0] && ts[0].r != null), more = big && ts.length > 12 ? ts.length - 11 : 0, i, x, y = 620, n = new Date();
     if (more) ts = ts.slice(0, 11).concat([{ t: '+' + more, r: '', n: 1 }]);
     var cols = big ? 3 : ts.length <= 20 ? 5 : 10, gap = cols === 10 ? 12 : 20, w = (W - 220 - gap * (cols - 1)) / cols, h = big ? 122 : cols === 10 ? 84 : 124, rows = Math.ceil(ts.length / cols), miss = !big && ts.some(function (k) { return !k.ok; });
-    var end = y + rows * (h + gap) - gap, S = paper(Math.max(1080, end + (miss ? 56 : 0) + (o.bar ? 130 : 0) + 330), o.sub, pname('day', en) + ' · ' + (n.getMonth() + 1) + '.' + n.getDate(), en, url), T = S.T, R = S.R;
+    var end = y + rows * (h + gap) - gap, S = paper(Math.max(1080, end + (miss ? 56 : 0) + (o.bar ? 130 : 0) + 380), o.sub, pname('day', en) + ' · ' + (n.getMonth() + 1) + '.' + n.getDate(), en, url, o.cta), T = S.T, R = S.R;
     T(o.label, 110, 300, 34, mute); x = 110 + T(o.big, 110, 410, 104, ink, 700); if (o.unit) T(o.unit, x + 18, 410, 44, ink, 600);
     for (i = 0, x = 110; i < o.facts.length; i++) { x += T(String(o.facts[i][0]), x, 520, 64, ink, 700) + 12; x += T(o.facts[i][1], x, 520, 30, mute) + 64; }
     S.g.fillStyle = line; S.g.fillRect(110, 572, W - 220, 2);
@@ -162,7 +163,7 @@
   }
   // A seal of the collection (progress.js): o = { id, src, name, got, run, n, anchor }; im = its drawing, coloured here
   function sealCard(o, en, im, url) {
-    var S = paper(1180, en ? 'Japanese study log' : '日语学习打卡', '', en, url), g = S.g, d = new Date(o.got), z = 460, c = document.createElement('canvas'), h = c.getContext('2d');
+    var S = paper(1240, en ? 'Japanese study log' : '日语学习打卡', '', en, url), g = S.g, d = new Date(o.got), z = 460, c = document.createElement('canvas'), h = c.getContext('2d');
     c.width = c.height = z * 2; h.drawImage(im, 0, 0, z * 2, z * 2); h.globalCompositeOperation = 'source-in'; h.fillStyle = red; h.fillRect(0, 0, z * 2, z * 2);
     g.save(); g.translate(W / 2, 455); g.rotate(-.05); g.drawImage(c, -z / 2, -z / 2, z, z); g.restore();
     S.T(o.name, W / 2, 790, 64, ink, 700, 'center');
@@ -225,9 +226,10 @@
     dialog(function (u) { return card(P, en, u); }, words(P, en), { label: en ? 'Share your study log' : '分享打卡', src: 'checkin', url: location.origin + (en ? '/' : '/zh/'), anchor: anchor,
       ga: function (how) { if (window.gaEvent) window.gaEvent('checkin_share', { p: P.p, how: how, from: from || '' }); } });
   }
-  // o = { k: 'words' | 'kana', n, sub, label, big, unit, facts: [[figure, unit]], tiles: [{ t, r | ok }], bar: [label, n, of], text, anchor }
+  // o = { k: 'words' | 'kana', n, sub, label, big, unit, facts: [[figure, unit]], tiles: [{ t, r | ok }], bar: [label, n, of], text, anchor, cta, way }
   function result(o) {
-    var en = isEn(), c = document.querySelector('link[rel="canonical"]'), url = c ? c.href : location.origin + location.pathname;
+    // way = the round itself, after the # (kana.js, word-list.js): whoever scans it gets the same questions
+    var en = isEn(), url = location.origin + location.pathname + (o.way ? '#' + o.way : '');
     dialog(function (u) { return resCard(o, en, u); }, o.text, { label: en ? 'Share your result' : '分享成绩', src: o.k, url: url, anchor: o.anchor,
       ga: function (how) { if (window.gaEvent) window.gaEvent('result_share', { k: o.k, how: how, n: o.n }); } });
   }

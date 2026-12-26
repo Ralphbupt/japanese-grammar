@@ -92,8 +92,9 @@
   function invited() {
     if (inv.bad) return '<section class="tm-card"><h2>' + t('这个邀请打不开', 'This invitation can’t be opened') + '</h2><p>' + esc(inv.bad) + '</p></section>' + (D ? '' : none());
     return '<section class="tm-card tm-f"><h2>' + (inv.by ? t(esc(inv.by) + ' 邀请你加入「' + esc(nm(inv.name)) + '」', esc(inv.by) + ' invites you to “' + esc(nm(inv.name)) + '”') : t('邀请你加入「' + esc(nm(inv.name)) + '」', 'Join “' + esc(nm(inv.name)) + '”')) + '</h2><p>' + t('队里现在有 ' + inv.n + ' 人' + (inv.run ? '，已经全队连续学习 ' + inv.run + ' 天。' : '。'), inv.n + (inv.n > 1 ? ' people' : ' person') + ' so far' + (inv.run ? ', ' + days(inv.run) + ' in a row together.' : '.')) + '</p>' +
+      (st === 'out' ? '<p>' + t('jpnotes 是免费的日语学习网站（JLPT N5～N1）。每天学一点，队友之间看得到谁学了。', 'jpnotes is a free site for learning Japanese (JLPT N5–N1). Study a little each day; teammates see who did.') + '</p>' : '') +
       (D ? '<p>' + esc(t('你已经在「' + D.name + '」里了，退出以后才能加入别的小队。', 'You are in “' + D.name + '” already. Leave it before joining another.')) + '</p>' : inv.full ? '<p>' + esc(t(WHY.full[0], WHY.full[1])) + '</p>' :
-        st === 'out' ? signIn(t('登录后加入', 'Sign in to join')) : field('tm-nick', t('你的昵称', 'Your nickname'), nick()) + go('join', t('加入', 'Join'), 1)) + (D ? '' : say() + SEE) + '</section>';
+        st === 'out' ? signIn(t('登录后加入', 'Sign in to join')) + '<p class="tm-how">' + t('邮箱收一个验证码就行，不用设密码。', 'A code by email is enough: no password to set.') + '</p>' : field('tm-nick', t('你的昵称', 'Your nickname'), nick()) + go('join', t('加入', 'Join'), 1)) + (D ? '' : say() + SEE) + '</section>';
   }
   function draw() {
     // what is being typed stays, with the cursor in it
@@ -113,7 +114,7 @@
   function clear(id) { var i = document.getElementById(id); if (i) i.value = i.defaultValue; }
   app.addEventListener('click', function (e) {
     var b = e.target.closest('button'), k, sel; if (!b) return;
-    if (b.hasAttribute('data-sign')) { ev('account_prompt', { from: 'team' }); if (window.jpnotesOpenSettings) window.jpnotesOpenSettings(); return; }
+    if (b.hasAttribute('data-sign')) { ev('account_prompt', { from: 'team' }); try { sessionStorage.setItem('jp_login_from', 'team'); } catch (x) {} window.jpSignWhy = inv && !inv.bad ? t('登录后加入「' + nm(inv.name) + '」', 'Sign in to join “' + nm(inv.name) + '”') : ''; if (window.jpnotesOpenSettings) window.jpnotesOpenSettings(); return; }
     if (b.hasAttribute('data-again')) { said = ''; st = 'wait'; draw(); load(); return; }
     if (b.hasAttribute('data-stamp')) { fresh = T.press('team'); draw(); if (window.jpSync) window.jpSync.now().then(load); return; }
     if ((k = b.getAttribute('data-poke'))) { var m = D.members.filter(function (x) { return x.i === k; })[0]; send('nudge', { i: k }, 'team_nudge', { k: m.on ? 'cheer' : 'nudge' }).then(function (ok) { if (ok) { said = m.on ? t('给 ' + m.nick + ' 加油了，TA 打开首页就会看到', m.nick + ' will see your cheer on their home page') : t('戳了 ' + m.nick + ' 一下，TA 打开首页就会看到', m.nick + ' will see it on their home page'); draw(); } }); return; }

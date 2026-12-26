@@ -195,7 +195,7 @@
       h += '<p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + wordAu(x) + '</p>' +
         '<p class="wl-v ' + (ok ? 'wl-vok' : 'wl-vno') + '">' + (ok ? '✓ ' + t('答对了', 'Correct') : mine ? '✗ ' + t('你选的是：', 'You picked: ') + esc(mine) : t('记一下这个词', 'Take a look at this one')) + '</p>' + back(x) +
         '<div class="wl-ca"><button type="button" class="wl-btn wl-main wl-big" data-act="grade" data-g="' + (ok ? 1 : 0) + '">' + t('下一个', 'Next') + '<small>' +
-        (s === 'rev' ? (ok ? (k >= WIV.length ? t('掌握', 'learned') : t(WIV[k] + ' 天后复习', 'again in ' + WIV[k] + ' d')) : t('明天再来', 'again tomorrow')) : (ok ? t('明天复习', 'review tomorrow') : t('这一轮最后再来', 'again at the end'))) +
+        (s === 'try' ? '' : s === 'rev' ? (ok ? (k >= WIV.length ? t('掌握', 'learned') : t(WIV[k] + ' 天后复习', 'again in ' + WIV[k] + ' d')) : t('明天再来', 'again tomorrow')) : (ok ? t('明天复习', 'review tomorrow') : t('这一轮最后再来', 'again at the end'))) +
         '</small></button></div>' + (ok && s === 'rev' ? '<p class="wl-qx"><button type="button" class="wl-link" data-act="grade" data-g="2">' + t('太简单，不再出现', 'Too easy: no more') + '</button></p>' : '');
     }
     return h + '</div>';
@@ -208,6 +208,30 @@
   function pick(o) {
     if (!R || R.ans || !R.opts) return;
     R.ans = { o: o, ok: o >= 0 && !!R.opts[o].ok }; draw();
+  }
+
+  // ---- a friend's words: #try=<how many the friend studied>-<three characters a word> ----
+  // Shared pictures carry it (shareRound): up to ten words of the round, asked one by one. Nothing is kept from it.
+  var TW = null;
+  function trWay(n, xs) { xs = xs.filter(function (x) { return x.i >= 0; }).slice(0, 10); return xs.length < 4 ? '' : 'try=' + n + '-' + xs.map(function (x) { return ('00' + x.i.toString(36)).slice(-3); }).join(''); }
+  function readTry() {
+    var m = /^#try=(\d{1,3})-((?:[0-9a-z]{3}){4,10})$/.exec(location.hash); if (!m) return false;
+    var xs = uniq(m[2].match(/.../g).map(function (x) { return WD[parseInt(x, 36)]; }).filter(Boolean)); if (xs.length < 4) return false;
+    TW = { n: +m[1], xs: xs, way: location.hash.slice(1), ok: 0, miss: [] };
+    try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
+    R = { how: 'try', step: 'try0', q: mix(xs.slice()), i: 0, rev: [], fresh: [], pend: [], learn: [], again: {}, known: {}, nRev: 0, nNew: 0, nKnown: 0, t0: Date.now() };
+    box.classList.add('wl-running'); run.hidden = false; ev('share_try', { k: 'words', how: 'open', n: xs.length });
+    chunks(xs, function () { if (R && R.how === 'try') draw(); });
+    return true;
+  }
+  function tryCard(end) {
+    var n = R.q.length, b = function (act, tx, main) { return '<button type="button" class="wl-btn' + (main ? ' wl-main' : '') + '" data-act="' + act + '">' + tx + '</button>'; };
+    if (!end) return '<div class="wl-c wl-cend"><p class="wl-cw wl-tt">' + t('朋友刚背了 ' + TW.n + ' 个 ' + LV + ' 单词', 'Your friend just studied ' + TW.n + ' ' + LV + ' words') + '</p><p class="wl-sum">' + t('其中 ' + n + ' 个，你认识几个？', 'Here are ' + n + ' of them. How many do you know?') + '</p><p class="wl-ea">' + b('try', t('开始', 'Start'), 1) + b('stop', t('先看看单词表', 'See the word list')) + '</p></div>';
+    var low = TW.ok < n / 2 && lv === 'n5';
+    return '<div class="wl-c wl-cend"><p class="wl-cw wl-tt">' + t('认识 ', 'You know ') + TW.ok + ' / ' + n + '</p>' + (TW.miss.length ? '<p class="wl-mut">' + t('没认出来的：', 'Not yet: ') + '<span lang="ja">' + TW.miss.map(function (x) { return esc(x.w); }).join('、') + '</span></p>' : '<p class="wl-mut">' + t('全都认识！', 'Every one of them!') + '</p>') +
+      '<p class="wl-ea">' + (TW.miss.length ? b('trylearn', t('学会这 ' + TW.miss.length + ' 个', 'Learn these ' + TW.miss.length), 1) : b('done', t('去背 ' + LV + ' 单词', 'Study ' + LV + ' words'), 1)) +
+      (window.jpTime && window.jpTime.result ? '<button type="button" class="wl-btn wl-share" data-act="share">' + SHR + t('分享', 'Share') + '</button>' : '') + (TW.miss.length ? b('done', t('看单词表', 'See the word list')) : '') + '</p>' +
+      (low ? '<p class="wl-mut"><a href="' + (EN ? '/' : '/zh/') + 'lesson00/">' + t('还不认识假名？从五十音图开始', 'New to kana? Start with the chart') + ' →</a></p>' : '') + '</div>';
   }
 
   // ---- a session ----
@@ -278,6 +302,10 @@
       x = R.learn[R.i];
       h = head(R.i + 1, R.learn.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + wordAu(x) + '</p>' + back(x) +
         '<p><button type="button" class="wl-btn wl-main wl-big" data-act="next">' + (R.i + 1 < R.learn.length ? t('下一个', 'Next') : t('都看完了，测一测', 'All seen. Now recall them')) + '</button></p></div>';
+    } else if (s === 'try0' || s === 'try9') { h = tryCard(s === 'try9');
+    } else if (s === 'try') {
+      if (R.i >= R.q.length) { R.step = 'try9'; ev('share_try', { k: 'words', how: 'finish', n: R.q.length, right: TW.ok }); return draw(true); }
+      x = R.q[R.i]; h = choiceCard(x, s);
     } else if (s === 'test') {
       if (R.i >= R.q.length) { R.step = 'end'; return draw(true); }
       x = R.q[R.i];
@@ -295,19 +323,22 @@
     // the word is read once when its card first shows the reading
     // (a question asked by its reading, or a kana word, is read with the question)
     var early = x && (qKind(x) === 'k' || !hasKanji(x.w)), sk = s + ':' + R.i + ':' + (R.ans ? 'a' : 'q');
-    if (x && (s === 'learn' || ((s === 'rev' || s === 'test') && (R.ans ? !early : early))) && R.said !== sk) { R.said = sk; autoPlay(x); }
+    if (x && (s === 'learn' || ((s === 'rev' || s === 'test' || s === 'try') && (R.ans ? !early : early))) && R.said !== sk) { R.said = sk; autoPlay(x); }
     if (toTop) { var y = run.getBoundingClientRect().top; if (y < 0 || y > innerHeight / 3) window.scrollTo(0, Math.max(0, scrollY + y - 70)); }
   }
   // 分享: the round as a picture — how many, the words themselves (new ones first), how far this level is
   function shareRound(b) {
+    if (R.how === 'try') return window.jpTime.result({ k: 'words', n: R.q.length, sub: t('单词小测', 'Word check'), label: t('这些 ' + LV + ' 单词，我认识', LV + ' words I know'), big: TW.ok + ' / ' + R.q.length, anchor: b, way: TW.way, cta: t('你认识几个？', 'How many do you know?'),
+      facts: [[Math.round(TW.ok / R.q.length * 100) + '%', t('答对', 'right')]], tiles: TW.xs.map(function (x) { return { t: x.w, r: x.r === x.w ? '' : x.r }; }),
+      text: t('这 ' + R.q.length + ' 个 ' + LV + ' 单词，我认识 ' + TW.ok + ' 个。你认识几个？', 'I know ' + TW.ok + ' of these ' + R.q.length + ' ' + LV + ' words. How many do you know?') });
     var c = 0, all = uniq(WD), n = R.nNew + R.nRev, ws = uniq(R.learn.concat(R.rev)), facts = [], own = R.rev.every(function (x) { return x.i >= 0; }) ? LV + ' ' : '';
     all.forEach(function (x) { if (st(x)) c++; });
     if (R.nNew && R.nRev) facts.push([R.nNew, t('新学', 'new')], [R.nRev, t('复习', 'reviewed')]);
     facts.push([R.min, t('分钟', 'min')]);
-    window.jpTime.result({ k: 'words', n: n, sub: t('日语学习打卡', 'Japanese study log'), label: t('背完一轮 ' + own + '单词', 'A round of ' + own + 'words'), big: String(n), unit: R.nNew && R.nRev ? t('个', 'words') : R.nNew ? t('个新词', n === 1 ? 'new word' : 'new words') : t('个词，复习', n === 1 ? 'word reviewed' : 'words reviewed'), facts: facts, anchor: b,
+    window.jpTime.result({ k: 'words', n: n, sub: t('日语学习打卡', 'Japanese study log'), label: t('背完一轮 ' + own + '单词', 'A round of ' + own + 'words'), big: String(n), unit: R.nNew && R.nRev ? t('个', 'words') : R.nNew ? t('个新词', n === 1 ? 'new word' : 'new words') : t('个词，复习', n === 1 ? 'word reviewed' : 'words reviewed'), facts: facts, anchor: b, way: trWay(n, ws), cta: trWay(n, ws) ? t('这些词，你认识几个？', 'How many do you know?') : '',
       tiles: ws.map(function (x) { return { t: x.w, r: x.r === x.w ? '' : x.r }; }), bar: [t(LV + ' 单词已经学了', LV + ' words so far'), c, all.length],
-      text: t('日语打卡｜背完一轮 ' + own + '单词：' + [R.nNew ? '新学 ' + R.nNew + ' 个' : '', R.nRev ? '复习 ' + R.nRev + ' 个' : ''].filter(Boolean).join('，') + '，用了 ' + R.min + ' 分钟。',
-        'Just finished a round of JLPT ' + own + 'words: ' + [R.nNew ? R.nNew + ' new' : '', R.nRev ? R.nRev + ' reviewed' : ''].filter(Boolean).join(', ') + ', ' + R.min + ' min.') });
+      text: t('日语打卡｜背完一轮 ' + own + '单词：' + [R.nNew ? '新学 ' + R.nNew + ' 个' : '', R.nRev ? '复习 ' + R.nRev + ' 个' : ''].filter(Boolean).join('，') + '，用了 ' + R.min + ' 分钟。你认识几个？',
+        'Just finished a round of JLPT ' + own + 'words: ' + [R.nNew ? R.nNew + ' new' : '', R.nRev ? R.nRev + ' reviewed' : ''].filter(Boolean).join(', ') + ', ' + R.min + ' min. How many of them do you know?') });
   }
   function preLabel() { var n = R.fresh.length - Object.keys(R.known).length; return n ? t('开始学这 ' + n + ' 个', 'Learn these ' + n) : t('都会了，下一步', 'I know them all'); }
   function toLearn() {
@@ -327,6 +358,7 @@
     R.q = R.learn.concat(R.pend).sort(function () { return Math.random() - 0.5; }); R.step = 'test'; R.i = 0; draw(true);
   }
   function grade(g) {
+    if (R.step === 'try') { if (g) TW.ok++; else TW.miss.push(R.q[R.i]); R.i++; R.ans = null; R.ck = ''; return draw(); }
     var x = (R.step === 'rev' ? R.rev : R.q)[R.i], e = live(x.w) || {}, k = e.k || 0, now = Date.now();
     if (R.step === 'rev') {      // words.js grade()
       if (g === 0) { if (!R.again[x.w]) R.rev.push(x); R.again[x.w] = 1; setWord(x.w, { k: 0, due: now + DAY }); }
@@ -380,6 +412,8 @@
       else if (a === 'au') play(b.getAttribute('data-a'), b.getAttribute('data-k'));
       else if (!R) return;
       else if (a === 'auto') { var on = !autoOn(); try { localStorage.setItem('jp_wl_auto', on ? '1' : '0'); } catch (x2) {} b.setAttribute('aria-pressed', on); if (!on && player) player.pause(); ev('wl_auto', { on: on ? 1 : 0 }); }
+      else if (a === 'try') { R.step = 'try'; ev('share_try', { k: 'words', how: 'start', n: R.q.length }); draw(true); }
+      else if (a === 'trylearn') { var ms = TW.miss.slice(); R = null; start('try', [], ms.filter(function (x) { return !live(x.w); }), ms.filter(function (x) { return live(x.w); })); }
       else if (a === 'stop') stop();
       else if (a === 'done') stop(true);
       else if (a === 'share') shareRound(b);
@@ -396,7 +430,8 @@
   document.addEventListener('keydown', function (e) {
     if (!R || VW.list() || document.getElementById('share-menu') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
     var sp = e.code === 'Space' || e.key === 'Enter', s = R.step, ci = '1234abcd'.indexOf(e.key.toLowerCase());
-    if (s === 'rev' || s === 'test') {
+    if ((s === 'try0' || s === 'try9')) { if (e.key === 'Escape') stop(true); return; }
+    if (s === 'rev' || s === 'test' || s === 'try') {
       if (!run.querySelector('.wl-opts') && !R.ans) { if (e.key === 'Escape') stop(); return; }
       if (!R.ans && ci >= 0 && R.opts && R.opts[ci % 4]) { e.preventDefault(); pick(ci % 4); }
       else if (R.ans && sp) { e.preventDefault(); grade(R.ans.ok ? 1 : 0); }
@@ -426,9 +461,9 @@
   }
   paint();
   ev('wl_view', home());
-  addEventListener('hashchange', function () { if (!R) readTd(); });
+  addEventListener('hashchange', function () { if (!R && !readTry()) readTd(); });
   addEventListener('pageshow', function (e) { if (e.persisted && TD && !VW.list()) goToday(true); });   // Forward to it: what is left now
-  if (readTd()) return;
+  if (readTd() || readTry()) return;
   if (location.hash === '#study') go('link');
   else if (/^#u\d+$/.test(location.hash)) { var u0 = document.getElementById(location.hash.slice(1)); if (u0) { var t0 = u0.closest('.wl-tier'); if (t0) t0.open = true; u0.open = true; u0.scrollIntoView({ block: 'start' }); } }
 })();

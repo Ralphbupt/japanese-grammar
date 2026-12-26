@@ -31,7 +31,8 @@
     if (shareOff) { document.removeEventListener('click', shareOff); shareOff = null; }
   }
   // utm before any #fragment (#q=<id>, a section anchor, a team code), or it is lost.
-  function shareLink(u, med) { var i = u.indexOf('#'), h = i < 0 ? '' : u.slice(i); u = i < 0 ? u : u.slice(0, i); return u + (u.indexOf('?') < 0 ? '?' : '&') + 'utm_source=share&utm_medium=' + med + h; }
+  // sh=i = utm_source=share&utm_medium=image, in short: a QR code of fewer, larger squares (analytics.js spells it out).
+  function shareLink(u, med) { var i = u.indexOf('#'), h = i < 0 ? '' : u.slice(i); u = i < 0 ? u : u.slice(0, i); return u + (u.indexOf('?') < 0 ? '?' : '&') + (med === 'image' ? 'sh=i' : 'utm_source=share&utm_medium=' + med) + h; }
   // The QR maker, fetched on first use: f(true) once window.qrcode is there, f(false) without a connection.
   function withQr(f) {
     if (window.qrcode) return f(true);

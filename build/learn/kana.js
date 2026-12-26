@@ -460,6 +460,7 @@ html.kq-lock,html.kq-lock body{overflow:hidden}
 .kq-confirm .kq-go{margin-top:.7rem}
 .kq-end{text-align:center;padding-top:1rem}
 .kq-end-h{margin:0;font-size:.95rem;color:var(--text-muted)}
+.kq-vs{margin:-.6rem 0 1rem;color:var(--text-muted)}
 .kq-end .kq-score{display:flex;flex-direction:column;align-items:center;gap:.2rem;margin:.4rem 0 1.2rem}
 .kq-end .kq-score b{font-size:2.6rem;color:var(--text-strong);line-height:1.1}
 .kq-end .kq-score span{font-size:.92rem;color:var(--text-muted)}

@@ -115,7 +115,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
     var q = {
       v: 2, tid: TID, cid: cid, sid: sess.id, sct: sess.n, _p: pageId, _s: ++seq,
       seg: sess.pv > 1 || engagedMs + (visibleSince ? now() - visibleSince : 0) > 10000 ? 1 : 0,
-      dl: location.href, dt: document.title, ul: (navigator.language || '').toLowerCase(),
+      dl: location.href.replace(/([?&])sh=([ia])(?=[&#]|$)/, function(m, a, k) { return a + 'utm_source=share&utm_medium=' + (k === 'i' ? 'image' : 'app'); }), dt: document.title, ul: (navigator.language || '').toLowerCase(),
       sr: screen.width + 'x' + screen.height, en: name
     };
     if (!sess.t) q._ss = 1;                       // first hit of the session
@@ -132,7 +132,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
     // referrer instead (wechat.inapp …): GA then reports it as the source, and the
     // admin's channel table groups *.inapp. Only when nothing else names a source.
     // (No backslashes in these regexes: this script sits in a template literal.)
-    else if (seq === 1 && !/[?&](utm_|gclid=|fbclid=)/.test(location.search)) {
+    else if (seq === 1 && !/[?&](utm_|sh=|gclid=|fbclid=)/.test(location.search)) {
       var ua = navigator.userAgent, app = [['doubao', /doubao/i], ['wecom', /wxwork/i], ['wechat', /MicroMessenger/], ['qq', /[ ;)]QQ[/]|MQQBrowser/],
         ['tiktok', /musical_ly|TikTok/], ['douyin', /aweme|BytedanceWebview|NewsArticle|TTWebView/], ['quark', /Quark[/]/], ['uc', /UCBrowser/],
         ['baidu', /baiduboxapp/], ['xiaohongshu', /xhsdiscover/], ['weibo', /Weibo/], ['zhihu', /ZhihuHybrid/], ['dingtalk', /DingTalk/], ['feishu', /Lark|Feishu/],

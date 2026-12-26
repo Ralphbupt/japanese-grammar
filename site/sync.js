@@ -647,8 +647,8 @@
           (dev ? '<div class="acct-g"></div>' : '') + '</details>';
       } else ways = mailHtml(true) + '<div class="acct-or"><span>' + t('或用 Google', 'or with Google') + '</span></div><div class="acct-g" style="margin-top:0"></div>';
       box.setAttribute('data-first', ef ? 'email' : 'google');
-      box.innerHTML = '<section class="acct-card"><p class="acct-title">' + t('登录', 'Sign in') + '</p>' +
-        '<p class="acct-muted">' + t('在手机和电脑之间同步做题进度，不登录也能用。', 'Sync your practice progress across devices. Optional: everything works without it.') + '</p>' +
+      box.innerHTML = '<section class="acct-card"><p class="acct-title">' + (window.jpSignWhy ? esc(window.jpSignWhy) : t('登录', 'Sign in')) + '</p>' +
+        (window.jpSignWhy ? '' : '<p class="acct-muted">' + t('在手机和电脑之间同步做题进度，不登录也能用。', 'Sync your practice progress across devices. Optional: everything works without it.') + '</p>') +
         ways + (status.kind === 'error' ? '<p class="acct-err">' + esc(status.msg) + '</p>' : '') +
         '<p class="acct-fine">' + t('只保存你的邮箱和进度。', 'Only your email address and progress are stored. ') + about() + '</p></section>' + progressHtml();
       google();

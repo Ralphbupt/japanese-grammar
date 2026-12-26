@@ -134,6 +134,8 @@
     if (window.gaEvent) window.gaEvent('settings_open', {});
   }
 
+  // Signed in from a page that asked for it with a reason (team.js): back to that page.
+  document.addEventListener('jp-acct', function () { if (window.jpSignWhy) { window.jpSignWhy = ''; setTimeout(close, 0); } });
   function close() {
     if (!overlay) return;
     overlay.hidden = true;

@@ -32,7 +32,7 @@ async function run(site) {
   for (const lang of PAGE_LANGS) {
     const en = lang.code === "en", h1 = en ? "Check in together" : "组队打卡", v = langVariant("team", lang);
     writeLangPage("team", lang, localizePage(site.renderQuiz(lang, {
-      title: h1 + " | jpnotes", desc: h1, h1, crumb: h1, lead: en ? "A team of 2 to 5. See who has studied today and keep each other going." : "2～5 人一个小队，看得到今天谁学了，互相带着学下去。", nav: "", ogImage: "og-image.png", noindex: true,
+      title: h1 + " | jpnotes", desc: en ? "Study Japanese with friends, free: a team of 2 to 5 where everyone sees who has studied today." : "和朋友一起学日语，免费：2～5 人一个小队，看得到今天谁学了，互相带着学下去。", h1, crumb: h1, lead: en ? "A team of 2 to 5. See who has studied today and keep each other going." : "2～5 人一个小队，看得到今天谁学了，互相带着学下去。", nav: "", ogImage: "og-image.png", noindex: true,
       body: `${CSS}<div id="tm-app"></div><script src="${SITE_PATH}team.js?v=${hash}" defer></script>`, about: "",
       schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: h1, item: v.url }] }]).replace(/</g, "\\u003c"),
     }, v, "", null), lang, site.localizedPageIds));

@@ -546,13 +546,36 @@
     if (restoreY != null) { var y = restoreY; restoreY = null; window.scrollTo(0, y); requestAnimationFrame(function () { window.scrollTo(0, y); }); }
   });
 
-  function start(list) {
+  // ---- the same round for a friend: #try=<script><mode><set>-<right>-<n>-<two characters a kana> ----
+  // Shared pictures carry it (shareRound). It says how the friend did and asks for one tap; nothing to set, no sign-in.
+  var TR = null, ABC = '0123456789abcdefghijklmnopqrstuvwxyz';
+  function trWay(right, n, cs) {
+    var all = SETS.all();
+    return 'try=' + opt.script + opt.mode.charAt(0) + opt.set.charAt(0) + '-' + right + '-' + n + '-' + (n > 20 ? '' : cs.map(function (c) { var i = all.findIndex(function (o) { return o[0] === c[0]; }); return ABC.charAt(i / 36 | 0) + ABC.charAt(i % 36); }).join(''));
+  }
+  function readTry() {
+    var m = /^#try=([hkm])([rl])([sda])-(\d{1,2})-(\d{1,2})-([0-9a-z]*)$/.exec(location.hash); if (!m) return;
+    var all = SETS.all(), cs = (m[6].match(/../g) || []).map(function (x) { return all[parseInt(x, 36)]; }).filter(Boolean), n = +m[5];
+    if (!n || +m[4] > n || (cs.length && cs.length !== n)) return;
+    opt = { script: m[1], mode: m[2] === 'l' ? 'listen' : 'read', set: { s: 'seion', d: 'daku', a: 'all' }[m[3]], n: n };
+    TR = { right: +m[4], n: n, cs: cs.length ? cs : null, way: location.hash.slice(1) };
+    try { history.replaceState(history.state, '', location.pathname + location.search); } catch (e) {}
+    openStage();
+    stage.querySelector('.kq-kind').textContent = MODE[opt.mode] + ' · ' + SCRIPT[opt.script];
+    area.innerHTML = '<div class="kq-end kq-try"><p class="kq-end-h">' + T('朋友答对了', 'Your friend got') + '</p><p class="kq-score"><b>' + TR.right + ' / ' + n + '</b></p>'
+      + '<p>' + (TR.cs ? T('同样这 ' + n + ' 个假名，你能对几个？', 'Same ' + n + ' kana. How many can you get?') : T('同样的 ' + n + ' 题，你能对几个？', 'The same ' + n + ' questions. How many can you get?')) + '</p>'
+      + '<div class="kq-acts"><button type="button" class="kq-go" data-a="try">' + T('开始', 'Start') + '</button><button type="button" data-a="tochart">' + T('不认识假名，先看五十音图', 'New to kana? See the chart first') + '</button></div></div>';
+    ga('share_try', { k: 'kana', how: 'open', n: n }); area.querySelector('.kq-go').focus({ preventScroll: true });
+  }
+
+  function start(list, tr) {
+    if (!tr) TR = null;
     closeModal(); openStage();
     var cf = stage.querySelector('.kq-confirm'); if (cf) cf.remove();
     var pool = SETS[opt.set]();
     list = list || pickRound(pool, +opt.n);
     q = { pool: pool, list: list.map(function (c) { return { c: c, k: show(c[0], opt.script) }; }), i: 0, right: 0, missed: [], t0: Date.now(), again: [] };
-    store.q = opt; save(store);
+    if (!tr) { store.q = opt; save(store); }
     stage.querySelector('.kq-kind').textContent = MODE[opt.mode] + ' · ' + SCRIPT[opt.script];
     // Load this round's clips now so each plays the moment it's needed.
     q.list.forEach(function (x) { clip(soundOf(x.c[0], x.c[1])); });
@@ -615,11 +638,13 @@
   function finish() {
     var n = q.list.filter(function (x) { return !x.retry; }).length, sec = Math.round((Date.now() - q.t0) / 1000);
     ga('kana_quiz_finish', { mode: opt.mode, set: opt.set, script: opt.script, n: n, right: q.right, sec: sec });
+    if (TR) ga('share_try', { k: 'kana', how: 'finish', n: n, right: q.right });
     engage();
     var pct = Math.round(q.right / n * 100), weak = q.missed.length ? q.missed : [];
     var tm = sec < 60 ? sec + T(' 秒', ' s') : Math.floor(sec / 60) + T(' 分 ', ' min ') + (sec % 60) + T(' 秒', ' s');
     area.innerHTML = '<div class="kq-end"><p class="kq-end-h">' + T('本轮完成', 'Round done') + '</p>'
       + '<p class="kq-score"><b>' + q.right + ' / ' + n + '</b><span>' + pct + '% · ' + tm + '</span></p>'
+      + (TR ? '<p class="kq-vs">' + T('朋友：', 'Your friend: ') + TR.right + ' / ' + TR.n + (q.right > TR.right ? T('，你赢了', '. You win!') : q.right === TR.right ? T('，打平', '. A draw.') : '') + '</p>' : '')
       + (weak.length ? '<p class="kq-end-l">' + T('这轮错了：', 'Missed this round:') + '</p><div class="kq-missed">' + weak.map(function (c) {
         return '<button type="button" class="kc" data-s="' + soundOf(c[0], c[1]) + '" data-a="say"><span class="kc-k" lang="ja">' + esc(c[0]) + ' ' + esc(kata(c[0])) + '</span><span class="kc-r">' + esc(c[1]) + '</span></button>';
       }).join('') + '</div>' : '<p>' + T('全对！可以试试更大的范围，或者换成听音选假名。', 'All correct! Try a bigger set, or the listening mode.') + '</p>')
@@ -636,6 +661,7 @@
   function shareRound(b) {
     var xs = q.list.filter(function (x) { return !x.retry; }), n = xs.length, m = Math.floor(q.sec / 60), sc = SCRIPT[opt.script];
     window.jpTime.result({ k: 'kana', n: n, sub: T('假名测验', 'Kana quiz'), label: sc + ' · ' + MODE[opt.mode], big: q.right + ' / ' + n, anchor: b,
+      way: trWay(q.right, n, xs.map(function (x) { return x.c; })), cta: n > 20 ? T('你能对几个？', 'How many can you get?') : T('这 ' + n + ' 个假名，你能对几个？', 'Can you read these ' + n + '?'),
       facts: [[Math.round(q.right / n * 100) + '%', T('答对', 'right')], [m ? m + T(' 分 ', ' min ') + q.sec % 60 : q.sec, T('秒', 's')]],
       tiles: xs.map(function (x) { return { t: x.k, ok: q.missed.indexOf(x.c) < 0 }; }),
       text: T('假名测验（' + sc + '，' + MODE[opt.mode] + '）：' + n + ' 题答对 ' + q.right + ' 题。你能全对吗？', 'Kana quiz (' + sc.toLowerCase() + '): ' + q.right + ' out of ' + n + ' right. Can you get them all?') });
@@ -654,6 +680,7 @@
     else if (a === 'open') openModal('card');
     else if (a === 'mclose') closeModal();
     else if (a === 'start') start();
+    else if (a === 'try' && TR) { ga('share_try', { k: 'kana', how: 'start', n: TR.n }); start(TR.cs ? shuffle(TR.cs.slice()) : null, true); }
     else if (a === 'missed') { var m = q && q.missed.slice(); if (m && m.length) start(shuffle(m)); }
     else if (a === 'exit') exit(false);
     else if (a === 'stay') stay();
@@ -664,6 +691,7 @@
     else if (a === 'say') play(b.getAttribute('data-s'), b);
   }
   box.addEventListener('click', click); modal.addEventListener('click', click); stage.addEventListener('click', click);
+  setTimeout(readTry, 0); window.addEventListener('hashchange', readTry);
   // The head's 开始假名测验 opens the same dialog instead of jumping down the page.
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('[data-kn="quiz"]');
