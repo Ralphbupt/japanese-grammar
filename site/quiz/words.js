@@ -35,13 +35,30 @@
   // card (.q-wtip) explains a word: on a mouse it follows hover and a click
   // adds the word; on touch a tap opens it as a sheet at the bottom.
   var HOVER = !/[?&]touch\b/.test(location.search) && !!window.matchMedia && matchMedia('(hover: hover) and (pointer: fine)').matches;   // ?touch: test the touch sheet with a mouse
-  function chip(w) { return '<button class="q-wchip' + (hasWord(wordOf(w)) ? ' q-won' : '') + '" data-act="word" data-k="' + esc(w) + '" lang="ja">' + esc(w) + '</button>'; }
+  function chip(w) { return '<span class="q-wc"><button class="q-wchip' + (hasWord(wordOf(w)) ? ' q-won' : '') + '" data-act="word" data-k="' + esc(w) + '" lang="ja">' + esc(w) + '</button></span>'; }
+  // A speaker beside each word (2026-12-27: readers asked for word audio, they hadn't found it on the card). The recording goes by
+  // word + reading, so the level's words are fetched first — once a list is really on the screen, not for a folded one.
+  // settings/word-audio.js shows the button only where there is a recording.
+  function wordSounds(list) {
+    loadWords().then(function () {
+      list.querySelectorAll('.q-wc').forEach(function (c) {
+        if (c.querySelector('.wa-btn')) return;
+        var e = wordEntry(c.firstChild.getAttribute('data-k'));
+        c.insertAdjacentHTML('beforeend', waBtn(e.k, e.r, 1).trim().replace('data-wav="tip"', 'data-wav="chip"'));
+        c.lastChild.setAttribute('aria-label', t('听读音：', 'Hear it: ') + e.k);
+      });
+    });
+  }
+  if ('MutationObserver' in window && 'IntersectionObserver' in window) {
+    var wsIo = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { wsIo.unobserve(e.target); wordSounds(e.target); } }); });
+    new MutationObserver(function () { app.querySelectorAll('.q-wlist:not([data-ws])').forEach(function (l) { l.setAttribute('data-ws', ''); wsIo.observe(l); }); }).observe(app, { childList: true, subtree: true });
+  }
   function wordChips(list, easyList, qid, label, folded) {
     var n = (list || []).length, ne = (easyList || []).length;
     if (!n && !ne) return '';
     var main = n ? '<span class="q-wlist">' + list.map(chip).join('') + '</span>' : '';
     var ez = ne ? '<details class="q-weasy"><summary>' + t('简单词 ', 'Easier words ') + ne + '</summary><span class="q-wlist">' + easyList.map(chip).join('') + '</span></details>' : '';
-    if (folded) return '<details class="q-words q-wmore" data-q="' + qid + '"><summary>' + label + '</summary>' + main + ez + '</details>';
+    if (folded) return '<details class="q-words q-wmore"' + (folded === 'open' ? ' open' : '') + ' data-q="' + qid + '"><summary>' + label + '</summary>' + main + ez + '</details>';
     return '<div class="q-words" data-q="' + qid + '">' + (label ? '<span class="q-box-k">' + label + '</span>' : '') + main + ez + '</div>';
   }
   var HINT = function () { return HOVER ? t('鼠标停在带虚线的词上看意思，点一下加入生词本', 'Hover a dotted word for its meaning; click to add it to your word list') : t('点带虚线的词看意思、加入生词本', 'Tap a dotted word for its meaning and to save it'); };
@@ -55,7 +72,7 @@
   }
   function wordsHtml(q) {
     if (isCk(q) || (!q.wd && !q.wde)) return '';
-    if (q.wsp && q.wsp.length) return hintOnce() + wordChips(q.wd, q.wde, q.id, t('本题全部生词（含选项）', 'All words in this question (options too)') + ' <span class="q-muted">' + ((q.wd || []).length + (q.wde || []).length) + '</span>', true);
+    if (q.wsp && q.wsp.length) return hintOnce() + wordChips(q.wd, q.wde, q.id, t('本题全部生词（含选项）', 'All words in this question (options too)') + ' <span class="q-muted">' + ((q.wd || []).length + (q.wde || []).length) + '</span>', 'open');
     return wordChips(q.wd, q.wde, q.id, t('生词', 'Words') + ' <span class="q-muted">' + (HOVER ? t('鼠标停上去看意思，点一下加入生词本', 'hover for meaning · click to save') : t('点词看意思、加入生词本', 'tap for meaning · save')) + '</span>');
   }
   // Listening: the words go inside the transcript, so they show with it.
