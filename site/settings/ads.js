@@ -93,6 +93,41 @@
       if (a && window.gaEvent) window.gaEvent('discuss_entry', { where: 'sidebar', el: 'sidebar', to: 'board' });
     }, true);
   })();
+  // 讨论区最新 (build/talk/threads.js): written when the site was built, so a post of today would wait for the next build.
+  // Once the box is on the screen the board is asked, at most every 10 minutes a tab; no answer = what is there stays.
+  // A thread newer than the build has no page of its own yet: it opens at /discuss/?t=<id>.
+  (function () {
+    if (!('IntersectionObserver' in window) || !window.fetch) return;
+    function draw(ul, list) {
+      var en = ul.getAttribute('data-ds-box') === 'en', bd = JSON.parse(ul.getAttribute('data-bd')), at = +ul.getAttribute('data-at'), base = en ? '/discuss/' : '/zh/discuss/', last = {}, n = {};
+      list.forEach(function (x) { if (x.gone) return; var k = x.re || x.id; last[k] = Math.max(last[k] || 0, x.at); if (x.re) n[k] = (n[k] || 0) + 1; });
+      var top = list.filter(function (x) { return !x.re && x.ti && !x.gone && /^[A-Za-z0-9_-]{6,24}$/.test(x.id); }).sort(function (a, b) { return last[b.id] - last[a.id]; }).slice(0, 3);
+      if (!top.length) return;
+      ul.textContent = '';
+      top.forEach(function (x) {
+        var li = document.createElement('li'), a = document.createElement('a'), sm = document.createElement('small'), c = n[x.id];
+        a.href = base + (x.at > at ? '?t=' + x.id : 't/' + x.id + '/'); a.setAttribute('data-ds-latest', ''); a.textContent = x.ti;
+        sm.textContent = [bd[x.bd] || bd.chat, new Date(last[x.id]).toLocaleDateString(en ? 'en-US' : 'zh-CN', { timeZone: 'Asia/Tokyo', month: en ? 'short' : 'long', day: 'numeric' })].concat(c ? [en ? c + (c === 1 ? ' reply' : ' replies') : c + ' 条回复'] : []).join(' · ');
+        li.appendChild(a); li.appendChild(sm); ul.appendChild(li);
+      });
+    }
+    function ask(ul) {
+      var s = 'p-discuss' + (ul.getAttribute('data-ds-box') === 'en' ? '' : '-zh'), KEY = 'jp_ds_' + s, had = null;
+      try { had = JSON.parse(sessionStorage.getItem(KEY)); } catch (e) {}
+      if (had && Date.now() - had.t < 6e5) { draw(ul, had.l); return; }
+      fetch('https://notes.jpnotes.dev/pub/' + s).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (!j || !j.notes) return;
+        var l = j.notes.map(function (x) { return { id: x.id, re: x.re, ti: x.ti, at: x.at, bd: x.bd, gone: x.gone }; });
+        try { sessionStorage.setItem(KEY, JSON.stringify({ t: Date.now(), l: l })); } catch (e) {}
+        draw(ul, l);
+      }).catch(function () {});
+    }
+    function start() {
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); ask(e.target); } }); }, { rootMargin: '300px' });
+      document.querySelectorAll('ul[data-ds-box]').forEach(function (u) { io.observe(u); });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  })();
   // Side card (2026-11-26, owner: "大量的空白区域，放一个小窗口；手机要克制"):
   // on wide desktops a small italki card sits in the empty gutter right of the
   // text, bottom right (owner 11-26: 右下角) — only while that gutter has room (card 128–210 px)
