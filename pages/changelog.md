@@ -8,6 +8,24 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-27 · 打卡和印章、繁體中文、五十音描红练习纸||2026-12-27 · Check-in and seals, Traditional Chinese, kana writing sheets
+
+:::zh
+每天学过一点之后，可以在首页自己按「打卡」，每日一签也跟着打卡一起抽。忘了打卡不影响连续天数；断了一天，每个月可以补签两次。学满一定时间或连续学够一定天数，可以收集印章，一共九枚。
+
+语言里多了「繁體中文」，在页面右上角或设置里选。
+
+五十音图页可以下载描红练习纸，打印出来跟着笔顺写。分享用的图片上现在带二维码，扫一下就能打开网站。
+:::
+
+:::en
+Once you have studied a little, you can check in for the day on the home page, and draw the daily slip with it. Forgetting to check in doesn't break your run of days, and a missed day can be made good twice a month. Hours studied and days in a row earn seals, nine in all.
+
+Chinese pages can now be read in Traditional Chinese: pick it at the top right or in the settings.
+
+The kana chart page has writing sheets to print, with the stroke order. Pictures you share now carry a QR code that opens the site.
+:::
+
 ## 2026-12-25 · 首页改版、学习计划、登录的设备||2026-12-25 · New home page, study plan, signed-in devices
 
 :::zh
