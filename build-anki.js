@@ -274,7 +274,7 @@ function parseGrammarSections(md) {
 // Same-term points within one lesson (e.g. そうだ 样态 vs 传闻) would
 // produce identical fronts — ambiguous at review time and merged by
 // Anki's duplicate detection. Suffix the parenthetical description.
-const termEn = (term, s) => (s.nameEn && (!/[〜\u3040-\u30ff]/.test(term) || [...term].some((c) => c === "总" || SC_CHARS.has(c))) ? s.nameEn : term);
+const termEn = (term, s) => (s.nameEn && (!/[〜ぁ-ゖァ-ヺ]/.test(term) || [...term].some((c) => c === "总" || SC_CHARS.has(c))) ? s.nameEn : term);
 // The gloss on the English side: never the Chinese one, unless that is kana (〜てあげる/てもらう).
 const glossEn = (s) => s.descriptionEn || (/[\u4e00-\u9fff]/.test(s.description || "") ? "" : s.description || "");
 function markDisplayTerms(sections) {
