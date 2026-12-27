@@ -734,18 +734,20 @@ async function bundleLevel(level, ruby, mock) {
   // mark it with <<…>> (the source passage stays plain). Only the stem's first
   // quote, at least 4 characters and found exactly once — a short or repeated
   // one (「旬」, 「すみません」) is a term the passage keeps using, not a line to find.
+  // Short but asked about as a place in the text: a こ/そ/あ word (「それ」は どんな ことですか; それから is another word), or
+  // 「X」…とあるが. A reader looked for それ in vain (2026-12-26).
   // A 「X」とあるが quote that isn't in the passage verbatim is a build warning.
   const quoted = {};
   for (const q of data.qs) {
     if (!q.passage || q._kind === "choukai") continue;
     const st = String(q.q || q.stem || ""), m = st.match(/「([^」]+)」/);
-    if (m && m[1].length >= 4) (quoted[q.passage] = quoted[q.passage] || []).push([m[1], q.id, st.includes(m[0] + "とあるが")]);
+    if (m && (m[1].length >= 4 || /^[こそあ][れこのちんう]/.test(m[1]) || /とあるが/.test(st))) (quoted[q.passage] = quoted[q.passage] || []).push([m[1], q.id, st.includes(m[0] + "とあるが")]);
   }
   const underline = (text, pid) => {
     let t = String(text || "");
     for (const [x, qid, must] of quoted[pid] || []) {
-      const i = t.indexOf(x);
-      if (i >= 0 && t.indexOf(x, i + 1) >= 0) continue;
+      const at = [...t.matchAll(new RegExp(x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + (/^[こそあ]れ$/.test(x) ? "(?!から|ぞれ|では|でも)" : ""), "g"))].map((k) => k.index), i = at.length ? at[0] : -1;
+      if (at.length > 1 && !/^[こそあ]の/.test(x)) continue;   // その手間 again later: the first is the one asked about
       if (i < 0) { if (text && must) console.warn(`  warning: ${qid}: 「${x}」 not found verbatim in passage ${pid}, so it can't be underlined`); continue; }
       t = t.slice(0, i) + "<<" + x + ">>" + t.slice(i + x.length);
     }
