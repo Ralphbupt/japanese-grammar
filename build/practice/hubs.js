@@ -8,7 +8,7 @@ const { podcastUrl } = require("../text/describe");
 const { gaExam } = require("../text/exam-seen");
 
 // Answered-question counts per level, from this browser's localStorage.
-const HUB_PROGRESS_JS = `(function(){try{var a=(JSON.parse(localStorage.getItem('jp_quiz_v1'))||{}).answers||{},c={};Object.keys(a).forEach(function(id){var l=id.slice(0,2);c[l]=(c[l]||0)+1;});document.querySelectorAll('.hub-done').forEach(function(el){var n=c[el.getAttribute('data-lv')];if(n){el.textContent=el.getAttribute('data-t').replace('N',n);el.hidden=false;}});}catch(e){}})();`;
+const HUB_PROGRESS_JS = `(function(){try{var a=(JSON.parse(localStorage.getItem('jp_quiz_v1'))||{}).answers||{},c={};Object.keys(a).forEach(function(id){var l=id.slice(0,2);c[l]=(c[l]||0)+1;});if(Object.keys(c).length){var f=document.getElementById('hub-first');if(f)f.hidden=true;}document.querySelectorAll('.hub-done').forEach(function(el){var n=c[el.getAttribute('data-lv')];if(n){el.textContent=el.getAttribute('data-t').replace('N',n);el.hidden=false;}});}catch(e){}})();`;
 const hubMeta = {
   en: {
     title: "JLPT Practice Tests Online — N5 to N1 Questions & Mock Tests",
@@ -34,6 +34,9 @@ const LEVEL_CAN_DO = (L) => ({
   N1: L("能理解各种场合的日语：读懂社论等逻辑较复杂、内容抽象的文章；听懂自然语速的深入对话、新闻和讲座。", "Understands Japanese in a broad range of circumstances: logically complex, abstract writing such as editorials, and in-depth conversations, news and lectures at natural speed."),
 });
 
+// How many questions a set has until the reader picks another number (setSize() in site/quiz/home.js).
+const QUIZ_SET_SIZE = (/return S\.prefs\.size \|\| (\d+);/.exec(fs.readFileSync(path.join(ROOT, "site/quiz/home.js"), "utf8")) || [])[1];
+if (!QUIZ_SET_SIZE) throw new Error("hubs.js: setSize() in site/quiz/home.js has changed");
 const tipsLink = (slug, L, zh, en) => fs.existsSync(path.join(ROOT, "grammar/guides", `${slug}.md`)) ? `<p class="hub-listen">💡 <b><a href="${SITE_PATH}${slug}/">${L(zh, en)}</a></b></p>` : "";
 const typeNames = (types, L) => types.map((k) => L(QUIZ_TYPES[k].zh, QUIZ_TYPES[k].en)).join(L("、", ", "));
 const faqFree = (L) => `<dt>${L("免费吗？要注册吗？", "Is it free? Do I need an account?")}</dt><dd>${L("完全免费，不用注册。进度保存在这个浏览器里。", "It's free, with no sign-up. Progress stays in this browser.")}</dd>
@@ -81,10 +84,18 @@ function run(site) {
 <p>${L("拿不准的话，先在比目标低一级的页面做一组今日练习：大部分都能答对，就往上一级。", "Not sure? Do a daily set one level below your goal; if you get most of it right, move up a level.")}</p>
 </section>`;
   };
+  // Someone who has answered nothing yet (2026-12-28: 131 came from a post, three in four stopped at this page):
+  // one button that starts the first questions; HUB_PROGRESS_JS takes it away once there are answers.
+  const hubFirst = (en) => {
+    const L = (zh, e) => (en ? e : zh), go = (l, cls, text) => `<a${cls} data-cta="hub-${l.toLowerCase()}" href="${SITE_PATH}${l.toLowerCase()}-practice/#start=daily">${text}</a>`;
+    return `<div class="go-lv hub-first" id="hub-first"><p><b>${L("第一次来？先做几题试试", "New here? Try a few questions")}</b><span>${L("不用注册，每题答完就有解析。", "No sign-up. Every answer is explained.")}</span></p>
+      ${go("N5", ' class="go-main"', L(`从 N5 开始，做 ${QUIZ_SET_SIZE} 题`, `Start with N5: ${QUIZ_SET_SIZE} questions`))}
+      <p class="hub-first-lv"><span>${L("学过一些？", "Know some already?")}</span>${["N4", "N3", "N2", "N1"].map((l) => go(l, "", l)).join("")}</p></div>`;
+  };
   for (const lang of PAGE_LANGS) {
     const en = lang.code === "en";
     const v = langVariant("practice", lang);
-    const m = { ...hubMeta[lang.code], ogImage: "practice/og-image.png", body: `<div class="table-scroll"><table class="hub-table"><tbody>${["N5", "N4", "N3", "N2", "N1"].map((l) => hubRow(l, en)).join("")}</tbody></table></div>
+    const m = { ...hubMeta[lang.code], ogImage: "practice/og-image.png", body: `${hubFirst(en)}<div class="table-scroll"><table class="hub-table"><tbody>${["N5", "N4", "N3", "N2", "N1"].map((l) => hubRow(l, en)).join("")}</tbody></table></div>
       <script>${HUB_PROGRESS_JS}</script>
       <p class="hub-listen">${en
         ? ckLevels.length ? `🎧 <b><a href="${SITE_PATH}listening/">Listening practice for every level</a>.</b> For real Japanese, the <a href="${podcastUrl(true, "practice-hub")}" target="_blank">Japanese Daily News podcast</a> has a real Japanese news story every day, with transcripts.` : `🎧 <b>Listening questions are planned, not built yet.</b> If you want them, <a href="#feedback" class="fb-open">say so</a> — demand decides what comes first. Meanwhile the <a href="${podcastUrl(true, "practice-hub")}" target="_blank">Japanese Daily News podcast</a> has a real Japanese news story every day, with transcripts.`
