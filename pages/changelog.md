@@ -8,9 +8,13 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
-## 2026-12-27 · 打卡和组队、繁體中文、五十音描红练习纸||2026-12-27 · Check-in and teams, Traditional Chinese, kana writing sheets
+## 2026-12-27 · App 试用版、打卡和组队、繁體中文、描红练习纸||2026-12-27 · Trial app, check-in and teams, Traditional Chinese, kana writing sheets
 
 :::zh
+jpnotes 有 App 了，先出试用版：[Windows、Mac 和安卓可以下载](/app/)，没有网络也能学，登录后和网站同步进度。iPhone 和 iPad 版还在准备。
+
+单词页改成一组一组背：看 10 个词，马上测这 10 个，每个新词当天要答对两次才算过。
+
 每天学过一点之后，可以在首页自己按「打卡」，每日一签也跟着打卡一起抽。忘了打卡不影响连续天数；断了一天，每个月可以补签两次。
 
 也可以[组队打卡](/team/)：2 到 5 个人一个小队，看得到今天谁学过，可以互相戳一下或加油。没有认识的人，也可以按级别帮你找队友。组队需要登录。
@@ -21,6 +25,10 @@ Notable updates to the site, newest first. Small fixes and design tweaks aren't 
 :::
 
 :::en
+There is a jpnotes app, as a trial version first: [for Windows, Mac and Android](/app/). It works without a connection and syncs with the site when you sign in. iPhone and iPad are still to come.
+
+The word pages now go in groups: see 10 words, recall those 10 at once; a new word counts for the day after two right answers.
+
 Once you have studied a little, you can check in for the day on the home page, and draw the daily slip with it. Forgetting to check in doesn't break your run of days, and a missed day can be made good twice a month.
 
 You can also [check in as a team](/team/) of 2 to 5: see who has studied today, and nudge or cheer each other on. If you know nobody, the site finds teammates at your level. Teams need an account.

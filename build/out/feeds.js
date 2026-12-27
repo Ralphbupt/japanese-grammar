@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const SEO_TITLES = require("../../seo-titles");
-const { ROOT, SITE, EXT_STORE_URL, SUBSET_PAGES, SITE_PATH } = require("../config");
+const { ROOT, SITE, EXT_STORE_URL, APP_LIVE, SUBSET_PAGES, SITE_PATH } = require("../config");
 const { gitLastMod } = require("../text/dates");
 
 function run(site) {
@@ -80,7 +80,8 @@ ${levelFacts}
 - [All grammar list (${grammarListTotal || totalPoints} patterns)](${SITE}grammar/): Every JLPT N5–N1 grammar point on one page, linking to its lesson.
 - [About](${SITE}about/): Who makes the site, content sources, methodology, contact, license details.
 - [Discussion board](${SITE}discuss/): Learner Q&A on Japanese grammar, usage and JLPT prep.${EXT_STORE_URL ? `
-- [Browser extension](${SITE}extension/): Free Chrome hover dictionary showing JLPT levels, readings and meanings on any Japanese page.` : ""}
+- [Browser extension](${SITE}extension/): Free Chrome hover dictionary showing JLPT levels, readings and meanings on any Japanese page.` : ""}${APP_LIVE ? `
+- [App](${SITE}app/): Free app for Windows, Mac and Android (trial version): lessons, practice, listening, vocabulary and mock tests offline, progress synced with the site.` : ""}
 
 ## JLPT levels (lesson groups)
 

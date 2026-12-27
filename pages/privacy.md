@@ -111,7 +111,7 @@ Signing in is optional (a Google account or an email code). Once signed in, the 
 ## jpnotes App||The jpnotes app
 
 :::zh
-手机和电脑 App 还在试用，没有正式发布。这一节说明 App 和网站不同的地方，其他内容和网站一样。
+手机和电脑 App 现在是试用版，可以在[下载页](/app/)下载。这一节说明 App 和网站不同的地方，其他内容和网站一样。
 
 - **学习记录**存在你的设备上。登录后才会同步到你的 jpnotes 账号，内容和网站同步的一样。登录凭证存在系统的安全存储里；Mac 版在通过苹果签名之前，存在 App 自己的文件夹里。
 - **使用统计**：App 不用 Google Analytics。它用一个随机编号记录打开 App、答题（哪道题、选了第几项、对不对）和用了哪个功能，以及系统、App 版本、语言和级别，发到本站自己的服务器。编号不和你的账号、邮箱或广告标识关联，不记录你写的内容，也不存 IP 地址。
@@ -119,11 +119,12 @@ Signing in is optional (a Google account or an email code). Once signed in, the 
 - **关掉统计**：在 App 的设置里随时可以关。关掉后，设备上还没发出的记录会清空，编号也会换掉。
 - **出错记录**：只有程序出错的位置、错误种类和程序自己的提示，没有你写的内容，和使用统计一起发送，关掉统计就不发。写反馈时可以自己选择附上。
 - **检查更新**：App 每半天读一次本站的版本文件，请求里不带任何关于你的信息。App 里显示的「设备码」在本机随机生成，不会自动发送。
+- **AI 讲解**：在 App 里要先登录。服务器会核对登录状态，并按账号数当天问了几次；其他和网站一样。
 - **麦克风**：只在你开始口语练习或设备检查时使用。
 :::
 
 :::en
-The phone and computer app is still being tried out and has not been released. This section covers what differs from the site; everything else is the same.
+The phone and computer app is a trial version for now, from the [download page](/app/). This section covers what differs from the site; everything else is the same.
 
 - **Your progress** is kept on your device. It is synced to your jpnotes account only when you sign in, and it is the same data the site syncs. Your sign-in is kept in the system's secure storage; on a Mac it is in the app's own folder until the app is signed with Apple.
 - **Usage figures**: the app does not use Google Analytics. Under a random number it records opening the app, answering questions (which question, which option, right or wrong) and which features are used, with the system, app version, language and level, and sends this to the site's own server. The number is not linked to your account, email or any advertising ID; what you write is not recorded and IP addresses are not stored.
@@ -131,6 +132,7 @@ The phone and computer app is still being tried out and has not been released. T
 - **Switching the figures off**: at any time in the app's settings. What has not been sent is then deleted from the device and the number replaced.
 - **Errors**: only the place in the program, the kind of error and the program's own message, never what you wrote. They go with the usage figures and stop when those are off. You can choose to attach them to feedback.
 - **Updates**: twice a day the app reads a version file from the site's server. The request says nothing about you. The device code shown in the app is made at random on your device and is not sent automatically.
+- **AI explanations** need an account in the app: the server checks that you are signed in and counts how many questions the account asked that day. The rest is as on the site.
 - **Microphone**: used only when you start speaking practice or the device check.
 :::
 

@@ -21,8 +21,8 @@ async function run(site) {
     const m = {
       title: T("下载 jpnotes App | Windows、Mac、安卓上学日语（JLPT N5–N1）", "Download the jpnotes App — JLPT N5–N1 Study for Windows, Mac and Android"),
       desc: T("jpnotes 的桌面和手机 App：课文、练习、听力、背单词、模拟题都能离线用，登录后和网站同步进度。", "The jpnotes app for computers and phones: lessons, practice, listening, vocabulary and mock tests that work offline and sync with the site."),
-      h1: T("下载 jpnotes App", "Download the jpnotes app"), crumb: T("下载 App", "Download"),
-      lead: T("网站上的课文、练习、听力、单词和模拟题，装在电脑或手机里，没有网络也能学。", "The site's lessons, practice, listening, vocabulary and mock tests on your computer or phone, also without a connection."),
+      h1: T("下载 jpnotes App（试用版）", "Download the jpnotes app (trial version)"), crumb: T("下载 App", "Download"),
+      lead: T("网站上的课文、练习、听力、单词和模拟题，装在电脑或手机里，没有网络也能学。现在是试用版，遇到问题请告诉我们。", "The site's lessons, practice, listening, vocabulary and mock tests on your computer or phone, also without a connection. This is a trial version: please tell us what goes wrong."),
     };
     const get = [
       ["windows", "Windows", T("Windows 10 或 11，64 位", "Windows 10 or 11, 64-bit")],
@@ -36,22 +36,20 @@ async function run(site) {
       APP.windows && !/microsoft\.com/.test(APP.windows) ? `<li>${T("Windows 可能显示「Windows 已保护你的电脑」，因为这个安装包还没有付费的签名证书。确认文件是从 jpnotes.dev 下载的，再点「更多信息」→「仍要运行」。", "Windows may say “Windows protected your PC”, because the installer has no paid signing certificate yet. Make sure the file came from jpnotes.dev, then choose More info → Run anyway.")}</li>` : ""}${
       APP.mac && !APP.macSigned ? `<li>${T("Mac 会说无法验证开发者，因为 App 还没有经过苹果公证。确认文件是从 jpnotes.dev 下载的，再到「系统设置」→「隐私与安全性」，在页面下方点「仍要打开」。", "A Mac says it can't verify the developer, because the app isn't notarized by Apple yet. Make sure the file came from jpnotes.dev, then go to System Settings → Privacy & Security and choose Open Anyway near the bottom.")}</li>` : ""}${
       /\.apk$/.test(APP.android) ? `<li>${T("安卓第一次会问是否允许浏览器安装应用。确认文件是从 jpnotes.dev 下载的，选「允许」，再点「安装」。", "Android asks once whether your browser may install apps. Make sure the file came from jpnotes.dev, allow it, then tap Install.")}</li>` : ""}</ul>` : "";
-    const body = `${CSS}<div class="ap"><ul class="ap-get">${get}</ul>${APP.version ? `<p class="ap-sub">${T("版本", "Version")} ${APP.version}</p>` : ""}
+    const body = `${CSS}<div class="ap"><ul class="ap-get">${get}</ul>${APP.version ? `<p class="ap-sub">${T("试用版", "Trial version")} ${APP.version}</p>` : ""}
 <p class="ap-store">${T("商店版正在准备，预计 2027 年 2 月起在 Microsoft Store、Google Play 和 App Store 逐步上架。Windows、Mac 和安卓可以先用上面的安装包，iPhone 和 iPad 要等 App Store。", "Store versions are on the way: we expect them on the Microsoft Store, Google Play and the App Store one by one from February 2027. Until then, use the files above for Windows, Mac and Android; iPhone and iPad have to wait for the App Store.")}</p>${first}
 <h2>${T("和网站有什么不同", "What it adds to the site")}</h2>
 <ul><li>${T("课文、练习题、单词和语法都在 App 里，不用等网页打开。录音可以按级别下载。", "Lessons, questions, words and grammar are inside the app, so there is no page to wait for. Recordings can be downloaded level by level.")}</li>
 <li>${T("每天到点提醒你复习；手机桌面上可以放小组件。", "A daily reminder to review, and a widget for your phone's home screen.")}</li>
-<li>${T("用同一个邮箱登录，网站和 App 的进度是同一份。", "Sign in with the same email and your progress is the same in the app and on the site.")}</li></ul>
+<li>${T("用 Google 或同一个邮箱登录，网站和 App 的进度是同一份。", "Sign in with Google or the same email and your progress is the same in the app and on the site.")}</li></ul>
 <h2>${T("要登录吗", "Do I need an account?")}</h2>
-<p>${T("学习功能都不用登录。想和网站、别的设备同步进度，再登录。", "Not for studying. Sign in when you want the same progress on the site and your other devices.")}</p>
+<p>${T("学习功能都不用登录。要和网站、别的设备同步进度，或者用 AI 讲解、学习笔记和讨论区发帖，再登录。", "Not for studying. Sign in to have the same progress on the site and your other devices, and for AI explanations, study notes and posting on the board.")}</p>
 <h2>${T("怎么更新", "How it updates")}</h2>
 <p>${T("题目和课文的改动会自动下载，下次打开就是新的。App 本身有新版本时，Windows 和 Mac 会在后台下载，关掉再打开就是新版；安卓连着 Wi-Fi 时会先下好，再问你要不要安装。学习记录都会保留。", "Changes to questions and lessons download by themselves and are there the next time you open it. A new version of the app itself is downloaded in the background on Windows and Mac and is there after you close and reopen it; Android downloads it on Wi-Fi and then asks whether to install it. Your progress is kept.")}</p>
-${APP_LIVE ? "" : `<h2>${T("试用版还不能用的", "Not in the trial version yet")}</h2>
-<p>${T("AI 讲解、学习笔记、讨论区、站内反馈和 Google 登录还没有开放，正式发布时会一起打开。现在登录请用邮箱验证码。", "AI explanations, study notes, the board, feedback and Google sign-in are not switched on yet; they come with the release. For now, sign in with a code sent by email.")}</p>`}
 <h2>${T("删除或换设备", "Removing it or changing devices")}</h2>
 <p>${T("没有登录时，学习记录只存在这台设备上。删除 App 或换设备之前，先登录同步，或者在「设置」里导出备份。", "Without an account your progress is only on that device. Before you remove the app or change devices, sign in to sync it, or export a backup in the settings.")}</p>
 <h2>${T("遇到问题", "If something goes wrong")}</h2>
-<p>${T(`写信到 <a href="mailto:hello@jpnotes.dev">hello@jpnotes.dev</a>，说一下用的是什么设备、在哪一步出的问题，有截图更好。App 收集什么、怎么关掉统计，见<a href="${base}privacy/">隐私政策</a>；使用规则见<a href="${base}terms/">使用条款</a>。`, `Write to <a href="mailto:hello@jpnotes.dev">hello@jpnotes.dev</a> with your device and the step where it happened; a screenshot helps. What the app records and how to switch it off is in the <a href="${base}privacy/">privacy policy</a>; the rules are in the <a href="${base}terms/">terms of use</a>.`)}</p></div>`;
+<p>${T(`在 App 里写反馈，或者写信到 <a href="mailto:hello@jpnotes.dev">hello@jpnotes.dev</a>，说一下用的是什么设备、在哪一步出的问题，有截图更好。App 收集什么、怎么关掉统计，见<a href="${base}privacy/">隐私政策</a>；使用规则见<a href="${base}terms/">使用条款</a>。`, `Send feedback in the app, or write to <a href="mailto:hello@jpnotes.dev">hello@jpnotes.dev</a> with your device and the step where it happened; a screenshot helps. What the app records and how to switch it off is in the <a href="${base}privacy/">privacy policy</a>; the rules are in the <a href="${base}terms/">terms of use</a>.`)}</p></div>`;
     const schema = JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
       ...(APP_LIVE ? [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "jpnotes", applicationCategory: "EducationalApplication", operatingSystem: [APP.windows && "Windows", APP.mac && "macOS", APP.android && "Android", APP.ios && "iOS"].filter(Boolean).join(", "), softwareVersion: APP.version, url: v.url, inLanguage: lang.htmlLang, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }] : [])]).replace(/</g, "\\u003c");
     // /app/signin/: where the app's "Sign in with Google" lands (site/app-signin.js). Always noindex, linked nowhere.
