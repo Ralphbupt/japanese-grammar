@@ -54,7 +54,7 @@
     }).join('') + '</div>';
     var lvLine = !app.getAttribute('data-lvw') ? '' : '<p class="wb-muted wb-lvs">' + t('按级别背单词：', 'Learn a level’s words: ') + LV.map(function (l) { return '<a href="' + (EN ? '/' : '/zh/') + l.toLowerCase() + '-words/">' + l + '</a>'; }).join(' · ') + '</p>';
     if (!all.length) {
-      h += lvLine + '<div class="wb-empty"><p>' + t('生词本还是空的。', 'Your word list is empty.') + '</p><p class="wb-muted">' +
+      h += lvLine + '<div class="wb-empty"><p>' + t('生词本还是空的。可以在上面查一个词加进来。', 'Your word list is empty. Look a word up above to add it.') + '</p><p class="wb-muted">' +
         t('在课文例句、练习题答完以后、语法听读和高频词汇页上，点任何一个词，再点「加入生词本」，它就会出现在这里，可以按级别背。', 'Tap any word in a lesson\'s example sentences, under a practice question after you answer, or on the grammar audio and vocabulary list pages, then “Add to word list”. It shows up here, sorted by level, ready to study.') + '</p></div>';
       app.innerHTML = h; return;
     }

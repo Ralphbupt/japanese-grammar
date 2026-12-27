@@ -28,7 +28,7 @@ async function run(site) {
       for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(f, "utf-8")))) if (v && !v.skip && !levels[k]) levels[k] = lv;
     }
     const levelsSrc = writeQuizData("word-levels.json", levels);
-    const WB_JS = TODAY_JS_SRC + fs.readFileSync(path.join(ROOT, "site", "words.js"), "utf-8");
+    const WB_JS = TODAY_JS_SRC + fs.readFileSync(path.join(ROOT, "site", "words.js"), "utf-8") + "\n;\n" + fs.readFileSync(path.join(ROOT, "site", "word-add.js"), "utf-8");
     fs.writeFileSync(path.join(ROOT, "dist", "words.js"), WB_JS, "utf-8");
     const wbHash = require("crypto").createHash("md5").update(WB_JS).digest("hex").slice(0, 8);
     const wbCss = `<style>#wb-app,#mg-app{margin-top:1rem}
@@ -40,7 +40,10 @@ async function run(site) {
 .wb-acts{display:flex;gap:.35rem}.wb-pages{display:flex;flex-wrap:wrap;gap:.35rem;margin:1rem 0}.wb-pages button:disabled{opacity:.4;cursor:default}.wb-pg.on{background:var(--ui);color:var(--ui-on);border-color:var(--ui)}.wb-done{margin-top:1.4rem}.wb-done summary{cursor:pointer;font-weight:600;margin-bottom:.4rem}.wb-muted{color:var(--text-muted)}.wb-empty{padding:1.2rem 1rem;border:1px dashed var(--border);border-radius:var(--radius)}
 .wb-top{display:flex;gap:1rem;align-items:center;margin-bottom:1rem;color:var(--text-muted)}.wb-link{font:inherit;border:0;background:none;color:var(--ui);cursor:pointer;padding:0}
 .wb-card{text-align:center;padding:2rem 1rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--card-bg)}.wb-card-w{font-size:2.4rem;font-weight:700;margin:.4rem 0 1rem}.wb-card-w rt{font-size:.45em;font-weight:400}.wb-card-m{font-size:1.1rem;margin:0 0 1.2rem}.wb-card-acts{display:flex;justify-content:center;gap:.6rem;flex-wrap:wrap}.wb-card kbd{font-size:.7rem;opacity:.6}
-@media (max-width:600px){.wb-list li{grid-template-columns:1fr auto}.wb-list.mg-list li{grid-template-columns:minmax(0,1fr)}.wb-acts{grid-column:1/-1}}</style>`;
+@media (max-width:600px){.wb-list li{grid-template-columns:1fr auto}.wb-list.mg-list li{grid-template-columns:minmax(0,1fr)}.wb-acts{grid-column:1/-1}}
+#wb-add{margin:0 0 1.2rem}#wb-add:has(+#wb-app .wb-card){display:none}.wa-q{display:flex;gap:.5rem}#wb-add input{font:inherit;min-width:0;min-height:44px;padding:.4rem .8rem;border:1px solid var(--border);border-radius:10px;background:var(--card-bg);color:inherit}.wa-q input{flex:1}.wa-q .wb-btn{min-height:44px;padding:.35rem 1.1rem}#wb-add input:focus-visible{outline:2px solid var(--ui);outline-offset:1px}
+.wa-out>*{margin:.7rem 0 0}.wa-said{color:var(--ui);font-weight:600}.wa-hits{list-style:none;padding:.1rem 1rem;border:1px solid var(--border);border-radius:var(--radius)}.wa-hits li{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:0;padding:.65rem 0;border-bottom:1px solid var(--border)}.wa-hits li:last-child{border-bottom:0}.wa-hits b{font-size:1.15rem}.wa-r{color:var(--text-muted);margin:0 .4rem}.wa-m{font-size:.94rem;overflow-wrap:anywhere}.wa-hits .wb-btn{flex:none;min-height:40px}.wa-hits .wb-btn:disabled{color:var(--text-muted);cursor:default}
+.wa-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.3rem 1rem}.wa-foot .wb-link{min-height:40px}.wa-foot small{color:var(--text-muted)}.wa-own{display:grid;grid-template-columns:1fr 1fr;gap:.7rem 1rem;padding:1rem;border:1px solid var(--border);border-radius:var(--radius)}.wa-own label{display:grid;gap:.25rem;font-size:.88rem;color:var(--text-muted)}.wa-own input{color:var(--text)}.wa-own .wa-wide{grid-column:1/-1}.wa-own .wb-btn{justify-self:start;min-height:44px}@media(max-width:480px){.wa-own{grid-template-columns:1fr}}</style>`;
     const meta = {
       en: { title: "Word List — Review the Japanese Words You Saved", desc: "Every Japanese word you saved on jpnotes.dev, from lessons, practice questions and audio pages, sorted by JLPT level, with spaced-repetition flashcards.", h1: mineRow("words").en, crumb: mineRow("words").en,
         lead: "Every word you save while you study and practise is kept here." },
@@ -51,7 +54,7 @@ async function run(site) {
       const en = lang.code === "en", v = langVariant("words", lang), m = meta[lang.code];
       writeLangPage("words", lang, localizePage(renderQuiz(lang, {
         ...m, nav: "", ogImage: "og-image.png", noindex: true,   // personal: empty for a crawler (2026-11-24, AdSense thin pages)
-        body: `${wbCss}<div id="wb-app" data-levels="${levelsSrc}"${WORDS_LIVE ? ' data-lvw="1"' : ""}><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div>${extCard("wordlist", !en, SITE_PATH)}<script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
+        body: `${wbCss}<div id="wb-add"></div><div id="wb-app" data-levels="${levelsSrc}"${WORDS_LIVE ? ' data-lvw="1"' : ""}><p class="wb-muted">${en ? "Loading…" : "加载中…"}</p></div>${extCard("wordlist", !en, SITE_PATH)}<script src="${SITE_PATH}words.js?v=${wbHash}" defer></script>`,
         about: "",
         schema: JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] }]).replace(/</g, "\\u003c"),
       }, v, "", null), lang, localizedPageIds));
