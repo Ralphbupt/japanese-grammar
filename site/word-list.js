@@ -20,6 +20,9 @@
  * their ids (4th and 5th item) — played from data-audio + id + '.mp3'; the word is read by itself
  * when its card shows the reading (switch 自动朗读, localStorage jp_wl_auto = '0' for off).
  * GA wl_audio {k: w|x, auto} / wl_auto {on}.
+ * 打乱顺序 (a reader, 2026-12-25): one switch for two places, localStorage jp_wl_mix = '1' for on, GA wl_mix {on, via: list|learn} —
+ * the rows of an opened group, mixed anew each time it is opened, and the new words of a round not shown yet. Which words the
+ * day brings stays as it was: the ones real tests ask most come first.
  * Review and recall are four-option questions (pick the meaning); only a right answer counts
  * as remembered (owner, 2026-12-18: the answer decides, no self-judging). The wrong meanings
  * come from the same level and part of speech, never one that shares a sense with the answer.
@@ -47,6 +50,8 @@
   var AU = box.getAttribute('data-audio') || '', player = null, SPK = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
   var SHR = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13"/><path d="m16 6-4-4-4 4"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/></svg>';
   function autoOn() { try { return localStorage.getItem('jp_wl_auto') !== '0'; } catch (e) { return true; } }
+  var MIX = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.97a4 4 0 0 0 3.3-1.7l5.46-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.97a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.04a4 4 0 0 1-3.3-1.8l-.36-.45"/></svg>';
+  function mixOn() { try { return localStorage.getItem('jp_wl_mix') === '1'; } catch (e) { return false; } }
   function play(id, kind, auto) {
     if (!AU || !id) return;
     try {
@@ -166,6 +171,20 @@
   function pos(m) { var a = /^\s*[（(]([^）)]*)[）)]/.exec(m || ''); return a ? a[1] : ''; }
   function senses(m) { return gloss(m).toLowerCase().split(/[；;，,、\/]/).map(function (x) { return x.replace(/（[^）]*）|\([^)]*\)/g, '').replace(/^to\s+/, '').replace(/的$/, '').trim(); }).filter(Boolean); }
   function mix(xs) { for (var i = xs.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), y = xs[i]; xs[i] = xs[j]; xs[j] = y; } return xs; }
+  // the rows of a group: mixed, or back in study order
+  function orderUnit(u) {
+    var ol = u.querySelector('.wl-ws'), xs = [].slice.call(ol.children).sort(function (a, b) { return a.getAttribute('data-i') - b.getAttribute('data-i'); });
+    (mixOn() ? mix(xs) : xs).forEach(function (li) { ol.appendChild(li); });
+  }
+  // this round's new words that were not shown yet (from place n on)
+  function orderFresh(n) { var z = R.fresh.splice(n); z.sort(function (a, b) { return R.plain.indexOf(a) - R.plain.indexOf(b); }); R.fresh = R.fresh.concat(mixOn() ? mix(z) : z); }
+  function setMix(via) {
+    var on = !mixOn(); try { localStorage.setItem('jp_wl_mix', on ? '1' : '0'); } catch (e) {}
+    ev('wl_mix', { on: on ? 1 : 0, via: via });
+    if (R && R.plain) orderFresh(R.step === 'learn' ? R.fi + 1 : R.fi);   // the card on the screen stays
+    units.forEach(function (u) { if (u.open || !on) orderUnit(u); });
+    [].forEach.call(box.querySelectorAll('[data-act="mix"]'), function (b) { b.setAttribute('aria-pressed', on); });
+  }
   function hasKanji(w) { return /[\u3400-\u9fff\u3005]/.test(w); }
   // asked by its reading ('k') or as written ('w')
   function qKind(x) { return !EN && hasKanji(x.w) && x.r && x.r !== x.w ? 'k' : 'w'; }
@@ -253,8 +272,9 @@
     var G = groupSize(fresh.length);
     // fi = the new word whose card is up; grp = this group's words; base = begun today before this round (the day's own rounds)
     R = { how: how, rev: rev.slice(), fresh: fresh, pend: pend, left: pend.slice(), learn: [], q: [], grp: [], fi: 0, G: G, gn: 0, done: 0, right: {}, step: 'rev', i: 0, again: {}, nRev: rev.length, nNew: 0, nKnown: 0, kg: 0, t0: Date.now(),
-      base: how === 'today' || how === 'home' ? Math.max(0, dayN() - pend.length) : 0 };
-    run.wlNew = fresh.map(function (x) { return x.w; });   // for the page checks: this round's new words, in order
+      plain: how === 'unit' ? fresh.slice().sort(function (a, b) { return a.i - b.i; }) : fresh.slice(), base: how === 'today' || how === 'home' ? Math.max(0, dayN() - pend.length) : 0 };
+    if (mixOn()) orderFresh(0);
+    run.wlNew = R.fresh.map(function (x) { return x.w; });   // for the page checks: this round's new words, in order
     ev('wl_start', { how: how, rev: rev.length, fresh: fresh.length, g: G });
     box.classList.add('wl-running'); run.hidden = false; run.innerHTML = '<p class="wl-mut">…</p>';
     chunks(rev.concat(fresh, pend), function () { if (!R) return; if (R.rev.length) draw(true); else group(); });
@@ -303,7 +323,7 @@
     var names = [['rev', t('复习', 'Review')], ['learn', t('学', 'Learn')], ['test', t('测', 'Recall')]], at = R.step === 'end' || R.step === 'rest' ? 9 : ['rev', 'learn', 'test'].indexOf(R.step);
     return '<ol class="wl-steps">' + names.map(function (s, i) { return (s[0] === 'rev' && !R.nRev) || (s[0] !== 'rev' && !R.fresh.length && !(s[0] === 'test' && R.pend.length)) ? '' : '<li' + (i === at ? ' class="on"' : i < at ? ' class="done"' : '') + '>' + s[1] + '</li>'; }).join('') + '</ol>';
   }
-  function head(n, of) { return '<div class="wl-rh"><button type="button" class="wl-link" data-act="stop">‹ ' + t('先到这里', 'Stop here') + '</button>' + steps() + '<span>' + (AU ? '<button type="button" class="wl-link wl-auto" data-act="auto" aria-pressed="' + autoOn() + '" title="' + t('翻开单词时自动读一遍', 'Read each word aloud when it is shown') + '">' + SPK + t('自动', 'Auto') + '</button> ' : '') + (of ? n + ' / ' + of : '') + '</span></div>'; }
+  function head(n, of) { return '<div class="wl-rh"><button type="button" class="wl-link" data-act="stop">‹ ' + t('先到这里', 'Stop here') + '</button>' + steps() + '<span>' + (AU ? '<button type="button" class="wl-link wl-auto" data-act="auto" aria-pressed="' + autoOn() + '" title="' + t('翻开单词时自动读一遍', 'Read each word aloud when it is shown') + '">' + SPK + t('自动', 'Auto') + '</button> ' : '') + (R.step === 'learn' ? '<button type="button" class="wl-link wl-auto" data-act="mix" data-v="learn" aria-pressed="' + mixOn() + '" aria-label="' + t('打乱顺序', 'Shuffle') + '" title="' + t('打乱后面新词的顺序', 'Shuffle the new words still to come') + '">' + MIX + '<span>' + t('打乱', 'Shuffle') + '</span></button> ' : '') + (of ? n + ' / ' + of : '') + '</span></div>'; }
   function draw(toTop) {
     var h = '', x, s = R.step;
     if (s === 'rev') {
@@ -376,6 +396,8 @@
     if (b.length > 1 && b[0] === a[a.length - 1]) b.push(b.shift());
     R.q = a.concat(b); R.step = 'test'; R.i = 0; R.gn++; R.ck = ''; draw(true);
   }
+  // A missed word is asked once more at the end, or as near to it as keeps it off its own second asking.
+  function later(q, i, x) { for (var j = q.length; j > i + 1; j--) if (q[j - 1] !== x && q[j] !== x) { q.splice(j, 0, x); return; } q.push(x); }
   function groupDone() {
     ev('wl_group', { i: R.gn, g: R.G, done: R.base + R.done, of: total() });
     if (!R.left.length && R.fi >= R.fresh.length) return group();
@@ -405,7 +427,7 @@
       if (g === 0) { if (!R.again[x.w]) R.rev.push(x); R.again[x.w] = 1; setWord(x.w, { k: 0, due: now + DAY }); }
       else if (g === 2 || k >= WIV.length) { setWord(x.w, { ok: 1 }); ev('word_mastered', { via: 'level' }); }
       else setWord(x.w, { k: k + 1, due: now + WIV[k] * DAY });
-    } else if (g === 0) { R.q.push(x); R.again[x.w] = 1; }
+    } else if (g === 0) { later(R.q, R.i, x); R.again[x.w] = 1; }
     else if (passes(x)) { setWord(x.w, R.again[x.w] ? { k: 0, due: now + DAY } : { k: 1, due: now + WIV[0] * DAY }); R.done++; through = 1; }
     else R.right[x.w] = 1;
     ev('word_grade', { g: g, via: 'level', step: R.step, ok: R.ans && R.ans.ok ? 1 : 0, q: qKind(x), p: through });
@@ -451,6 +473,7 @@
       else if (a === 'resume') VW.go('study');
       else if (a === 'unit') { if (R) return VW.go('study'); VW.go('study'); var u = listBox.querySelector('.wl-u[data-u="' + b.getAttribute('data-u') + '"]'); ev('wl_unit', { u: +b.getAttribute('data-u') }); start('unit', [], uniq([].map.call(u.querySelectorAll('li'), function (li) { return WD[+li.getAttribute('data-i')]; }).filter(function (x) { return st(x) === 0; }))); }
       else if (a === 'row-ok' || a === 'row-re') { var x = WD[+b.getAttribute('data-i')]; setWord(x.w, a === 'row-ok' ? { ok: 1 } : { ok: 0, k: 0, due: Date.now() }); var rl = b.closest('li'), d = rl && rl.querySelector('.wl-d'); if (d) d.remove(); paint(); home(); }
+      else if (a === 'mix') setMix(b.getAttribute('data-v'));
       else if (a === 'au') play(b.getAttribute('data-a'), b.getAttribute('data-k'));
       else if (!R) return;
       else if (a === 'auto') { var on = !autoOn(); try { localStorage.setItem('jp_wl_auto', on ? '1' : '0'); } catch (x2) {} b.setAttribute('aria-pressed', on); if (!on && player) player.pause(); ev('wl_auto', { on: on ? 1 : 0 }); }
@@ -491,6 +514,8 @@
   listBox.addEventListener('toggle', function (e) {
     var u = e.target; if (!u.classList || !u.classList.contains('wl-u') || !u.open) return;
     units.forEach(function (o) { if (o !== u && o.open) o.open = false; });
+    if (!u.querySelector('.wl-um')) u.querySelector('.wl-ws').insertAdjacentHTML('beforebegin', '<p class="wl-um"><button type="button" class="wl-link wl-auto" data-act="mix" data-v="list" aria-pressed="' + mixOn() + '">' + MIX + '<span>' + t('打乱顺序', 'Shuffle') + '</span></button></p>');
+    if (mixOn()) orderUnit(u);
     if (!u.querySelector('.wl-ua')) { u.insertAdjacentHTML('beforeend', '<p class="wl-ua"></p>'); paint(); }
   }, true);
   addEventListener('storage', function (e) { if (e.key === K && !R) { paint(); home(); } });
