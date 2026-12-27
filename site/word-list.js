@@ -34,7 +34,7 @@
  * T.take('w') in today.js, at most 30 at a time, then today's new words, then the recall, with the words shown earlier today
  * and not asked yet. A word that isn't on this level's list has no example here: { i: -1, w, r, m }. Leaving it leads back to where
  * it was opened from; a reload, or opening it again, goes on with what is left. The page's own start counts the same words.
- * GA wl_view {n, l, k} / wl_start {how: today | home | …, rev, fresh, g: words in a group} / wl_known {n} / wl_group {i, g, done, of} /
+ * GA wl_view {n, l, k} / wl_start {how: today | home | …, rev, fresh, g: words in a group} / wl_known {n} / wl_sift {n, of} / wl_group {i, g, done, of} /
  * wl_finish {rev, fresh, min, g} /
  * wl_stop {step} / result_share {k: words, how, n} (the picture of a finished round: jpTime.result) / wl_unit {u} / wl_word / wl_search; word_grade via = level. */
 (function () {
@@ -280,6 +280,7 @@
     chunks(rev.concat(fresh, pend), function () { if (!R) return; if (R.rev.length) draw(true); else group(); });
   }
   function stop(end) {
+    if (R && R.step === 'sift') { sifted(); R.step = 'sift'; }
     if (R) told();
     if (R && !end) ev('wl_stop', { step: R.step });
     if (TD) return leaveTd();
@@ -320,7 +321,7 @@
       (R.nNew + R.nRev && window.jpTime && window.jpTime.result ? '<button type="button" class="wl-btn wl-share" data-act="share">' + SHR + t('分享', 'Share') + '</button>' : '') + '</p></div>';
   }
   function steps() {
-    var names = [['rev', t('复习', 'Review')], ['learn', t('学', 'Learn')], ['test', t('测', 'Recall')]], at = R.step === 'end' || R.step === 'rest' ? 9 : ['rev', 'learn', 'test'].indexOf(R.step);
+    var names = [['rev', t('复习', 'Review')], ['learn', t('学', 'Learn')], ['test', t('测', 'Recall')]], at = R.step === 'end' || R.step === 'rest' ? 9 : ['rev', 'learn', 'test'].indexOf(R.step === 'sift' ? 'learn' : R.step);
     return '<ol class="wl-steps">' + names.map(function (s, i) { return (s[0] === 'rev' && !R.nRev) || (s[0] !== 'rev' && !R.fresh.length && !(s[0] === 'test' && R.pend.length)) ? '' : '<li' + (i === at ? ' class="on"' : i < at ? ' class="done"' : '') + '>' + s[1] + '</li>'; }).join('') + '</ol>';
   }
   function head(n, of) { return '<div class="wl-rh"><button type="button" class="wl-link" data-act="stop">‹ ' + t('先到这里', 'Stop here') + '</button>' + steps() + '<span>' + (AU ? '<button type="button" class="wl-link wl-auto" data-act="auto" aria-pressed="' + autoOn() + '" title="' + t('翻开单词时自动读一遍', 'Read each word aloud when it is shown') + '">' + SPK + t('自动', 'Auto') + '</button> ' : '') + (R.step === 'learn' ? '<button type="button" class="wl-link wl-auto" data-act="mix" data-v="learn" aria-pressed="' + mixOn() + '" aria-label="' + t('打乱顺序', 'Shuffle') + '" title="' + t('打乱后面新词的顺序', 'Shuffle the new words still to come') + '">' + MIX + '<span>' + t('打乱', 'Shuffle') + '</span></button> ' : '') + (of ? n + ' / ' + of : '') + '</span></div>'; }
@@ -335,7 +336,12 @@
       h = head(R.grp.length + 1, of) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + wordAu(x) + '</p>' + back(x) +
         '<p><button type="button" class="wl-btn wl-main wl-big" data-act="next">' + (last ? t('看完了，测一测', 'Now recall them') : t('下一个', 'Next')) + '</button></p>' +
         '<p class="wl-qx"><button type="button" class="wl-btn wl-know" data-act="know">' + t('已经会了，跳过', 'I know it: skip') + '</button></p>' +
+        (!R.grp.length && R.fresh.length - R.fi > 3 ? '<p class="wl-mut"><button type="button" class="wl-link wl-siftb" data-act="sift">' + t('会的词不少？先挑出来', 'Know many of them? Pick them out first') + '</button></p>' : '') +
         (R.undo ? '<p class="wl-mut wl-undo"><span lang="ja">' + esc(R.undo.w) + '</span> ' + t('已跳过', 'skipped') + ' · <button type="button" class="wl-link" data-act="undo">' + t('撤回', 'Undo') + '</button></p>' : '') + '</div>';
+    } else if (s === 'sift') {
+      h = head() + '<div class="wl-c wl-cpre"><p class="wl-ph">' + t('接下来的 ' + (R.fresh.length - R.fi) + ' 个新词', 'The next ' + (R.fresh.length - R.fi) + ' new words') + '</p><p class="wl-mut">' + t('已经会的点一下划掉，不用再学。', 'Tap the ones you already know; they are skipped.') + '</p><ul class="wl-pre">' +
+        R.fresh.slice(R.fi).map(function (y) { return '<li><button type="button" data-act="mark" data-w="' + esc(y.w) + '" aria-pressed="' + !!R.sk[y.w] + '"><b lang="ja" class="vw">' + esc(y.w) + '</b><i lang="ja">' + (y.r !== y.w ? esc(y.r) : '') + '</i><span>' + esc(y.m) + '</span><em>' + t('会了', 'Know it') + '</em></button></li>'; }).join('') +
+        '</ul><p class="wl-sgo"><button type="button" class="wl-btn wl-main wl-big" data-act="sifted">' + siftLabel() + '</button></p></div>';
     } else if (s === 'rest') {
       var al = total(), dn = R.base + R.done, nx = Math.min(R.G, R.left.length || R.fresh.length - R.fi);
       h = head() + '<div class="wl-c wl-cend"><p class="wl-cw wl-tt">' + t('这一组背完了', 'Group done') + '</p><p class="wl-sum">' + t('已背 ', '') + '<b>' + dn + '</b> / ' + al + t('', ' words') + '</p>' +
@@ -414,6 +420,21 @@
   function next() { var x = R.fresh[R.fi++]; R.grp.push(x); if (R.learn.indexOf(x) < 0) R.learn.push(x); R.undo = null; step(); }
   // Known already: part of the day's share, but no question and no review.
   function know() { var x = R.fresh[R.fi++]; setWord(x.w, { ok: 1, k: undefined, due: undefined }); R.nNew--; R.nKnown++; R.kg++; R.done++; R.undo = x; step(); }
+  // The list of the round's new words still to come, asked for on a group's first card (2026-12-28, a reader): the ones marked are
+  // passed by together, as with 已经会了 on each card. Kept when the list is left, also with 先到这里.
+  function siftLabel() { var n = R.fresh.length - R.fi - Object.keys(R.sk).length; return n ? t('开始背（' + n + ' 个）', 'Study the other ' + n) : t('都会，继续', 'I know them all'); }
+  function sift() { R.step = 'sift'; R.sk = {}; R.undo = null; draw(true); }
+  function mark(b) {
+    var w = b.getAttribute('data-w'), on = !R.sk[w]; if (on) R.sk[w] = 1; else delete R.sk[w];
+    b.setAttribute('aria-pressed', on); run.querySelector('[data-act="sifted"]').textContent = siftLabel();
+  }
+  function sifted() {
+    var rest = R.fresh.splice(R.fi), known = rest.filter(function (x) { return R.sk[x.w]; });
+    R.fresh = R.fresh.concat(known, rest.filter(function (x) { return !R.sk[x.w]; }));
+    ev('wl_sift', { n: known.length, of: rest.length });
+    known.forEach(function (x) { seen(x); setWord(x.w, { ok: 1, k: undefined, due: undefined }); R.nNew--; R.nKnown++; R.kg++; R.done++; R.fi++; });
+    R.step = 'learn'; R.sk = {};
+  }
   function undo() {
     if (!R.undo) return;
     setWord(R.undo.w, { ok: undefined, k: 0, due: Date.now() }); R.nNew++; R.nKnown--; R.kg--; R.done--; R.undo = null; R.fi--; draw(true);
@@ -486,6 +507,9 @@
       else if (a === 'grade') grade(+b.getAttribute('data-g'));
       else if (a === 'know') know();
       else if (a === 'undo') undo();
+      else if (a === 'sift') sift();
+      else if (a === 'mark') mark(b);
+      else if (a === 'sifted') { sifted(); step(); }
       else if (a === 'go-on') group();
       else if (a === 'next') next();
       return;
