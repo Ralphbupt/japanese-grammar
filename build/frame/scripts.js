@@ -58,7 +58,7 @@ const RECORD_JS = fs.readFileSync(path.join(ROOT, "site", "record.js"), "utf-8")
   }
 })(path.join(ROOT, "site"));
 const WORD_STATE_JS = RECORD_JS + fs.readFileSync(path.join(ROOT, "site", "word-state.js"), "utf-8").replace(/^\/\*[\s\S]*?\*\/\n/, "");   // window.jpWords, in front of every script that touches words
-const TODAY_JS_SRC = WORD_STATE_JS + fs.readFileSync(path.join(ROOT, "site", "today.js"), "utf-8").replace("%%SEALS%%", `${SITE_PATH}seals/`).replace("%%SEALS_V%%", require(path.join(ROOT, "lib", "seal-art.js")).V).replace("%%PLAN_JS%%", `${SITE_PATH}plan.js?v=${require("crypto").createHash("sha1").update(PLAN_JS_SRC).digest("hex").slice(0, 8)}`);
+const TODAY_JS_SRC = WORD_STATE_JS + fs.readFileSync(path.join(ROOT, "site", "today.js"), "utf-8").replace("%%SEALS_ON%%", process.env.SEALS === "1" ? "1" : "0").replace("%%SEALS%%", `${SITE_PATH}seals/`).replace("%%SEALS_V%%", require(path.join(ROOT, "lib", "seal-art.js")).V).replace("%%PLAN_JS%%", `${SITE_PATH}plan.js?v=${require("crypto").createHash("sha1").update(PLAN_JS_SRC).digest("hex").slice(0, 8)}`);
 const QUIZ_JS_SRC = TODAY_JS_SRC + quizSource();
 const QUIZ_JS_HASH = require("crypto").createHash("md5").update(QUIZ_JS_SRC).digest("hex").slice(0, 8);
 const QUIZ_CSS = fs.readFileSync(path.join(ROOT, "site", "quiz.css"), "utf-8");

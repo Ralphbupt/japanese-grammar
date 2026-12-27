@@ -374,7 +374,10 @@ window.jpToday = (function () {
   var SEALS = [['h1', 1, '一時間'], ['h10', 10, '十時間'], ['h30', 30, '三十時間'], ['h50', 50, '五十時間'], ['h100', 100, '百時間'], ['h300', 300, '三百時間'], ['d7', 7, '七日'], ['d30', 30, '三十日'], ['d100', 100, '百日']];
   // seals(S) → [{ id, k: 'h' | 'd', need, ja, have, got: ms | 0 }]; have = hours in all / the longest run so far; now = the same, but the run
   // going on: what is left is counted from it.
+  // Off (build without SEALS=1) = no list: nothing shown, nothing to press; the ones pressed before stay in the record.
+  var SEALS_ON = '%%SEALS_ON%%' !== '0';
   function seals(S) {
+    if (!SEALS_ON) return [];
     S = S || state(); var f = did(S), mk = S.mk || {}, sl = S.sl || {}, run = stamp(S).run, devs = timeDays(), all = {}, sec = 0, best = 0, n = 0, was = '', d;
     devs.forEach(function (x) { for (var d in x) { all[d] = 1; for (var c in x[d]) sec += +x[d][c] || 0; } });
     for (d in S.days) all[d] = 1; for (d in mk) all[d] = 1;
@@ -724,7 +727,7 @@ window.jpToday = (function () {
   }
 
   return {
-    stamp: stamp, press: press, makeup: makeup, stampRow: stampRow, seals: seals, award: award, sealsReady: sealsReady, sealSrc: sealSrc, sealName: sealName, sealLeft: sealLeft, sealMark: sealMark, band: scoreBand, LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
+    stamp: stamp, press: press, makeup: makeup, stampRow: stampRow, seals: seals, award: award, sealsOn: SEALS_ON, sealsReady: sealsReady, sealSrc: sealSrc, sealName: sealName, sealLeft: sealLeft, sealMark: sealMark, band: scoreBand, LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
     openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, keys: keys, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook, exDate: exDate, daysTo: daysTo, exam: exam, least: least, aim: aim,
     mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !!((bad.g && !CARDS) || (bad.q && !BANK)); },

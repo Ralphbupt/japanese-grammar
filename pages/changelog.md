@@ -8,10 +8,10 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
-## 2026-12-27 · 打卡、印章和组队、繁體中文、五十音描红练习纸||2026-12-27 · Check-in, seals and teams, Traditional Chinese, kana writing sheets
+## 2026-12-27 · 打卡和组队、繁體中文、五十音描红练习纸||2026-12-27 · Check-in and teams, Traditional Chinese, kana writing sheets
 
 :::zh
-每天学过一点之后，可以在首页自己按「打卡」，每日一签也跟着打卡一起抽。忘了打卡不影响连续天数；断了一天，每个月可以补签两次。学满一定时间或连续学够一定天数，可以收集印章，一共九枚。
+每天学过一点之后，可以在首页自己按「打卡」，每日一签也跟着打卡一起抽。忘了打卡不影响连续天数；断了一天，每个月可以补签两次。
 
 也可以[组队打卡](/team/)：2 到 5 个人一个小队，看得到今天谁学过，可以互相戳一下或加油。没有认识的人，也可以按级别帮你找队友。组队需要登录。
 
@@ -21,7 +21,7 @@ Notable updates to the site, newest first. Small fixes and design tweaks aren't 
 :::
 
 :::en
-Once you have studied a little, you can check in for the day on the home page, and draw the daily slip with it. Forgetting to check in doesn't break your run of days, and a missed day can be made good twice a month. Hours studied and days in a row earn seals, nine in all.
+Once you have studied a little, you can check in for the day on the home page, and draw the daily slip with it. Forgetting to check in doesn't break your run of days, and a missed day can be made good twice a month.
 
 You can also [check in as a team](/team/) of 2 to 5: see who has studied today, and nudge or cheer each other on. If you know nobody, the site finds teammates at your level. Teams need an account.
 

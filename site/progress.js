@@ -65,6 +65,7 @@
   // 印章: what has been got (a press = its picture to share) and how far the others are.
   function sealHtml() {
     var xs = T.seals(), n = xs.filter(function (x) { return x.got; }).length;
+    if (!xs.length) return '';
     return '<div class="pg-lv" id="seals"><h2>' + t('印章', 'Seals') + '<small>' + n + ' / ' + xs.length + '</small></h2><ul class="pg-seals">' + xs.map(function (x) {
       var d = new Date(x.got), rd = !x.got && x.have >= x.need, h = T.sealMark(x, x.id === slNew) + '<b>' + T.sealName(x, EN) + '</b><small>' + (x.got ? d.getFullYear() + '.' + (d.getMonth() + 1) + '.' + d.getDate() : rd ? t('盖章', 'Press it') : T.sealLeft(x, EN)) + '</small>';
       return '<li>' + (x.got ? '<button type="button" data-seal="' + x.id + '" title="' + t('生成分享图', 'Picture to share') + '">' + h + '</button>' : rd ? '<button type="button" class="rd" data-press="' + x.id + '">' + h + '</button>' : '<div>' + h + '</div>') + '</li>';

@@ -65,6 +65,8 @@ const WORDS_PUBLIC = true;
 // of every clip). WORDS_LIVE=0 builds the site without them: no /{lv}-words/ page or data, the
 // sidebar's 单词学习 row goes to the tested-word list, and /words/ has no line of
 // level links.
+// SEALS=1 (the preview): the seals of the check-in are shown. Off on the live site since 2026-12-27, until aileen has
+// drawn them (build/frame/scripts.js puts it into site/today.js); check-in, make-up days and teams don't hang on it.
 const WORDS_LIVE = process.env.WORDS_LIVE !== "0";
 // Writing prompts (/n3-writing/, questions/writing/): false = built and in the sidebar, but noindex and out of the sitemap.
 const WRITING_PUBLIC = false;
