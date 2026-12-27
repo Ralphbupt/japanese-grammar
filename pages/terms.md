@@ -1,15 +1,15 @@
 # 使用条款||Terms of Use
 
 :::zh
-最后更新：2026 年 12 月 24 日
+最后更新：2026 年 12 月 27 日
 
-使用 jpnotes.dev 即表示你同意下面的条款。这些条款尽量写得简单直白，有疑问请写信到 hello@jpnotes.dev。
+使用 jpnotes.dev 或 jpnotes App 即表示你同意下面的条款。这些条款尽量写得简单直白，有疑问请写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Last updated: 24 December 2026
+Last updated: 27 December 2026
 
-By using jpnotes.dev you agree to the terms below. They are kept short and plain; questions go to hello@jpnotes.dev.
+By using jpnotes.dev or the jpnotes app you agree to the terms below. They are kept short and plain; questions go to hello@jpnotes.dev.
 :::
 
 ## 内容的使用||Using the content
@@ -98,6 +98,26 @@ By using jpnotes.dev you agree to the terms below. They are kept short and plain
 - What you say, write and put in your profile stays yours. You allow the site to process it as far as the service needs: sending it to the AI providers named above to produce answers and feedback, running the content-safety checks, and keeping what you choose to keep as described in the [privacy policy](/privacy/).
 - The site does not use your conversations, text or profile to train any model. The AI providers handle what they receive under their own API terms.
 - You may use the AI's answers and feedback freely for your own learning.
+:::
+
+## jpnotes App||The jpnotes app
+
+:::zh
+- 这份条款同样适用于 jpnotes 的手机和电脑 App；下面说的「本站」「网站」也包括 App。App 和网站不同的地方，隐私方面见[隐私政策](/privacy/)里「jpnotes App」一节。
+- App 免费下载，学习功能不用登录。你可以装在自己的多台设备上，但不能改动后重新发布，也不能放到别的下载站冒充官方版本。
+- 请只从 jpnotes.dev 或官方应用商店下载。其他来源的安装包可能被改过，本站不负责。
+- App 会检查新版本，并自动更新题目和课文。太旧的版本可能无法继续连接服务器，这时会提示你更新。
+- 没有登录时，学习记录只存在这台设备上，删除 App 或换设备可能会丢失。想保留，请先登录同步，或者导出备份。
+- 从应用商店下载的，还要遵守那个商店自己的条款。App 用到的开源软件和词典数据，在 App 的「设置」里列出。
+:::
+
+:::en
+- These terms also cover the jpnotes app for phones and computers; "the site" in them includes the app. For privacy, what differs is in "The jpnotes app" in the [privacy policy](/privacy/).
+- The app is free to download, and studying needs no account. You may install it on as many of your own devices as you like, but not publish a changed copy or offer it elsewhere as if it were the official one.
+- Get it only from jpnotes.dev or an official app store. A package from anywhere else may have been altered, and the site is not responsible for it.
+- The app checks for new versions and updates its questions and lessons by itself. A version that is too old may no longer be able to reach the servers; it then asks you to update.
+- Without signing in, your progress is only on that device and may be lost when you delete the app or change devices. To keep it, sign in to sync it, or export a backup.
+- If you get the app from a store, that store's own terms apply as well. The open-source software and dictionary data it uses are listed in the app's settings.
 :::
 
 ## 服务||The service

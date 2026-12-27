@@ -45,7 +45,13 @@ async function run(site) {
 <h2>${T("要登录吗", "Do I need an account?")}</h2>
 <p>${T("学习功能都不用登录。想和网站、别的设备同步进度，再登录。", "Not for studying. Sign in when you want the same progress on the site and your other devices.")}</p>
 <h2>${T("怎么更新", "How it updates")}</h2>
-<p>${T("题目和课文的改动会自动下载，下次打开就是新的。App 本身有新版本时，会在顶部提示你。", "Changes to questions and lessons download by themselves and are there the next time you open it. When there is a new version of the app itself, a line at the top tells you.")}</p></div>`;
+<p>${T("题目和课文的改动会自动下载，下次打开就是新的。App 本身有新版本时，Windows 和 Mac 会在后台下载，关掉再打开就是新版；安卓连着 Wi-Fi 时会先下好，再问你要不要安装。学习记录都会保留。", "Changes to questions and lessons download by themselves and are there the next time you open it. A new version of the app itself is downloaded in the background on Windows and Mac and is there after you close and reopen it; Android downloads it on Wi-Fi and then asks whether to install it. Your progress is kept.")}</p>
+${APP_LIVE ? "" : `<h2>${T("试用版还不能用的", "Not in the trial version yet")}</h2>
+<p>${T("AI 讲解、学习笔记、讨论区、站内反馈和 Google 登录还没有开放，正式发布时会一起打开。现在登录请用邮箱验证码。", "AI explanations, study notes, the board, feedback and Google sign-in are not switched on yet; they come with the release. For now, sign in with a code sent by email.")}</p>`}
+<h2>${T("删除或换设备", "Removing it or changing devices")}</h2>
+<p>${T("没有登录时，学习记录只存在这台设备上。删除 App 或换设备之前，先登录同步，或者在「设置」里导出备份。", "Without an account your progress is only on that device. Before you remove the app or change devices, sign in to sync it, or export a backup in the settings.")}</p>
+<h2>${T("遇到问题", "If something goes wrong")}</h2>
+<p>${T(`写信到 <a href="mailto:hello@jpnotes.dev">hello@jpnotes.dev</a>，说一下用的是什么设备、在哪一步出的问题，有截图更好。App 收集什么、怎么关掉统计，见<a href="${base}privacy/">隐私政策</a>；使用规则见<a href="${base}terms/">使用条款</a>。`, `Write to <a href="mailto:hello@jpnotes.dev">hello@jpnotes.dev</a> with your device and the step where it happened; a screenshot helps. What the app records and how to switch it off is in the <a href="${base}privacy/">privacy policy</a>; the rules are in the <a href="${base}terms/">terms of use</a>.`)}</p></div>`;
     const schema = JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
       ...(APP_LIVE ? [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "jpnotes", applicationCategory: "EducationalApplication", operatingSystem: [APP.windows && "Windows", APP.mac && "macOS", APP.android && "Android", APP.ios && "iOS"].filter(Boolean).join(", "), softwareVersion: APP.version, url: v.url, inLanguage: lang.htmlLang, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }] : [])]).replace(/</g, "\\u003c");
     // /app/signin/: where the app's "Sign in with Google" lands (site/app-signin.js). Always noindex, linked nowhere.
