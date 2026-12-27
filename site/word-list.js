@@ -3,10 +3,11 @@
  * tests asked first, in groups of 20 — <details class="wl-u"> with <ol class="wl-ws"><li data-i>).
  *
  * On top: today's card — words due for review + today's new words (prefs.wn a day, synced) →
- * one button. A session: ① review what is due (recall, 忘了 / 记得 / 太简单), ② today's new words
- * as a list, tap the ones already known, ③ each new word with its reading, meaning, a definition
- * in easy Japanese and an example, ④ recall each once without help; a missed one comes back at
- * the end of the round, ⑤ summary. Flow after the collaborator's Kotoba app.
+ * one button. A session: ① review what is due, ② the new words in groups (since 2026-12-27: of 97 people who
+ * began a first round 60 never reached a question, 20 cards came before it): the cards of one group — reading, meaning,
+ * a definition in easy Japanese, an example; 已经会了 on the card passes it by —, then at once the recall of that group,
+ * each word right twice, a missed one once more; between groups a stop with 已背 5 / 20, ③ summary.
+ * Words in a group: groupSize() = the experiment `wgroup` (5 / 10 / 20, window.jpQuizHooks.wordGroup), else 10; ?wg=5 to look at one.
  *
  * Progress is the reader's word list: jp_quiz_v1.words[word] (synced; schedule of words.js —
  * k = reviews remembered in a row, due; 1 / 3 / 7 / 14 / 30 days, then ok = learned). A word
@@ -30,7 +31,8 @@
  * T.take('w') in today.js, at most 30 at a time, then today's new words, then the recall, with the words shown earlier today
  * and not asked yet. A word that isn't on this level's list has no example here: { i: -1, w, r, m }. Leaving it leads back to where
  * it was opened from; a reload, or opening it again, goes on with what is left. The page's own start counts the same words.
- * GA wl_view {n, l, k} / wl_start {how: today | home | …, rev, fresh} / wl_known {n} / wl_finish {rev, fresh, min} /
+ * GA wl_view {n, l, k} / wl_start {how: today | home | …, rev, fresh, g: words in a group} / wl_known {n} / wl_group {i, g, done, of} /
+ * wl_finish {rev, fresh, min, g} /
  * wl_stop {step} / result_share {k: words, how, n} (the picture of a finished round: jpTime.result) / wl_unit {u} / wl_word / wl_search; word_grade via = level. */
 (function () {
   var box = document.getElementById('wl');
@@ -122,7 +124,7 @@
   function home() {
     var c = [0, 0, 0]; uniq(WD).forEach(function (x) { c[st(x)]++; });
     var all = c[0] + c[1] + c[2], D = dueNow(), due = D.rev.length, pn = D.pend.length, wn = pace(), off = T.goal(ld()).wp, fresh = Math.min(planLeft(), c[0]);
-    var mins = Math.max(1, Math.round((due * 8 + fresh * 45 + pn * 8) / 60)), gd = goalDays();
+    var mins = Math.max(1, Math.round((due * 8 + fresh * 45 + pn * 16) / 60)), gd = goalDays();
     var h = '<div class="wl-card">';
     if (c[1] + c[2] === 0) h += '<p class="wl-intro">' + t('每天学习新词，适时巩固旧词。系统会根据你的记忆表现，为你安排个性化的复习计划。', 'Learn new words each day and refresh the old ones at the right time. Your review plan adapts to how well you remember each word.') + '</p>';
     else h += '<div class="wl-prog" role="img" aria-label="' + t('进度', 'Progress') + '"><i style="width:' + (c[2] / all * 100).toFixed(1) + '%"></i><i style="width:' + (c[1] / all * 100).toFixed(1) + '%"></i></div>' +
@@ -198,7 +200,7 @@
       h += '<p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + wordAu(x) + '</p>' +
         '<p class="wl-v ' + (ok ? 'wl-vok' : 'wl-vno') + '">' + (ok ? '✓ ' + t('答对了', 'Correct') : mine ? '✗ ' + t('你选的是：', 'You picked: ') + esc(mine) : t('记一下这个词', 'Take a look at this one')) + '</p>' + back(x) +
         '<div class="wl-ca"><button type="button" class="wl-btn wl-main wl-big" data-act="grade" data-g="' + (ok ? 1 : 0) + '">' + t('下一个', 'Next') + '<small>' +
-        (s === 'try' ? '' : s === 'rev' ? (ok ? (k >= WIV.length ? t('掌握', 'learned') : t(WIV[k] + ' 天后复习', 'again in ' + WIV[k] + ' d')) : t('明天再来', 'again tomorrow')) : (ok ? t('明天复习', 'review tomorrow') : t('这一轮最后再来', 'again at the end'))) +
+        (s === 'try' ? '' : s === 'rev' ? (ok ? (k >= WIV.length ? t('掌握', 'learned') : t(WIV[k] + ' 天后复习', 'again in ' + WIV[k] + ' d')) : t('明天再来', 'again tomorrow')) : (ok ? passes(x) ? t('明天复习', 'review tomorrow') : t('再答对一次就过', 'once more to pass') : t('等下再来', 'again in a moment'))) +
         '</small></button></div>' + (ok && s === 'rev' ? '<p class="wl-qx"><button type="button" class="wl-link" data-act="grade" data-g="2">' + t('太简单，不再出现', 'Too easy: no more') + '</button></p>' : '');
     }
     return h + '</div>';
@@ -238,16 +240,27 @@
   }
 
   // ---- a session ----
+  function groupSize(n) {
+    var m = /[?&]wg=(5|10|20)\b/.exec(location.search), H = window.jpQuizHooks, g = 0;
+    if (m) return +m[1];
+    if (n > 5 && H && H.wordGroup) try { g = +H.wordGroup() || 0; } catch (e) {}   // up to five words every group is the same
+    return g || 10;
+  }
   // pend = shown earlier today, not asked yet: they join the recall
   function start(how, rev, fresh, pend) {
     pend = pend || [];
     if (!rev.length && !fresh.length && !pend.length) return;
-    R = { how: how, rev: rev.slice(), fresh: fresh, pend: pend, learn: [], q: pend.slice(), step: rev.length ? 'rev' : fresh.length ? 'pre' : 'test', i: 0, again: {}, known: {}, nRev: rev.length, nNew: 0, nKnown: 0, t0: Date.now() };
-    ev('wl_start', { how: how, rev: rev.length, fresh: fresh.length });
+    var G = groupSize(fresh.length);
+    // fi = the new word whose card is up; grp = this group's words; base = begun today before this round (the day's own rounds)
+    R = { how: how, rev: rev.slice(), fresh: fresh, pend: pend, left: pend.slice(), learn: [], q: [], grp: [], fi: 0, G: G, gn: 0, done: 0, right: {}, step: 'rev', i: 0, again: {}, nRev: rev.length, nNew: 0, nKnown: 0, kg: 0, t0: Date.now(),
+      base: how === 'today' || how === 'home' ? Math.max(0, dayN() - pend.length) : 0 };
+    run.wlNew = fresh.map(function (x) { return x.w; });   // for the page checks: this round's new words, in order
+    ev('wl_start', { how: how, rev: rev.length, fresh: fresh.length, g: G });
     box.classList.add('wl-running'); run.hidden = false; run.innerHTML = '<p class="wl-mut">…</p>';
-    chunks(rev.concat(fresh, pend), function () { if (R) draw(true); });
+    chunks(rev.concat(fresh, pend), function () { if (!R) return; if (R.rev.length) draw(true); else group(); });
   }
   function stop(end) {
+    if (R) told();
     if (R && !end) ev('wl_stop', { step: R.step });
     if (TD) return leaveTd();
     R = null; box.classList.remove('wl-running'); run.hidden = true; run.innerHTML = ''; paint(); home();
@@ -287,35 +300,38 @@
       (R.nNew + R.nRev && window.jpTime && window.jpTime.result ? '<button type="button" class="wl-btn wl-share" data-act="share">' + SHR + t('分享', 'Share') + '</button>' : '') + '</p></div>';
   }
   function steps() {
-    var names = [['rev', t('复习', 'Review')], ['pre', t('看新词', 'New words')], ['learn', t('学', 'Learn')], ['test', t('测', 'Recall')]], at = R.step === 'end' ? 9 : ['rev', 'pre', 'learn', 'test'].indexOf(R.step);
+    var names = [['rev', t('复习', 'Review')], ['learn', t('学', 'Learn')], ['test', t('测', 'Recall')]], at = R.step === 'end' || R.step === 'rest' ? 9 : ['rev', 'learn', 'test'].indexOf(R.step);
     return '<ol class="wl-steps">' + names.map(function (s, i) { return (s[0] === 'rev' && !R.nRev) || (s[0] !== 'rev' && !R.fresh.length && !(s[0] === 'test' && R.pend.length)) ? '' : '<li' + (i === at ? ' class="on"' : i < at ? ' class="done"' : '') + '>' + s[1] + '</li>'; }).join('') + '</ol>';
   }
   function head(n, of) { return '<div class="wl-rh"><button type="button" class="wl-link" data-act="stop">‹ ' + t('先到这里', 'Stop here') + '</button>' + steps() + '<span>' + (AU ? '<button type="button" class="wl-link wl-auto" data-act="auto" aria-pressed="' + autoOn() + '" title="' + t('翻开单词时自动读一遍', 'Read each word aloud when it is shown') + '">' + SPK + t('自动', 'Auto') + '</button> ' : '') + (of ? n + ' / ' + of : '') + '</span></div>'; }
   function draw(toTop) {
     var h = '', x, s = R.step;
     if (s === 'rev') {
-      if (R.i >= R.rev.length) { R.step = R.fresh.length ? 'pre' : R.pend.length ? 'test' : 'end'; R.i = 0; return draw(true); }
+      if (R.i >= R.rev.length) return group();
       x = R.rev[R.i]; var k = (live(x.w) || {}).k || 0;
       h = choiceCard(x, s);
-    } else if (s === 'pre') {
-      h = head() + '<div class="wl-c wl-cpre"><p class="wl-ph">' + t('今天的 ' + R.fresh.length + ' 个新词', 'Today’s ' + R.fresh.length + ' new words') + '</p><p class="wl-mut">' + t('已经会的点一下划掉，不用再学。', 'Tap the ones you already know; they are skipped.') + '</p><ul class="wl-pre">' +
-        R.fresh.map(function (x) { return '<li><button type="button" data-act="know" data-i="' + x.i + '" aria-pressed="' + (!!R.known[x.i]) + '"><b lang="ja">' + esc(x.w) + '</b><i lang="ja">' + (x.r !== x.w ? esc(x.r) : '') + '</i><span>' + esc(x.m) + '</span><em>' + t('会了', 'Know it') + '</em></button></li>'; }).join('') +
-        '</ul><p><button type="button" class="wl-btn wl-main wl-big" data-act="learn">' + preLabel() + '</button></p></div>';
     } else if (s === 'learn') {
-      x = R.learn[R.i];
-      h = head(R.i + 1, R.learn.length) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + wordAu(x) + '</p>' + back(x) +
-        '<p><button type="button" class="wl-btn wl-main wl-big" data-act="next">' + (R.i + 1 < R.learn.length ? t('下一个', 'Next') : t('都看完了，测一测', 'All seen. Now recall them')) + '</button></p></div>';
+      x = R.fresh[R.fi]; var of = Math.min(R.G, R.grp.length + R.fresh.length - R.fi), last = R.grp.length + 1 >= of;
+      h = head(R.grp.length + 1, of) + '<div class="wl-c"><p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + wordAu(x) + '</p>' + back(x) +
+        '<p><button type="button" class="wl-btn wl-main wl-big" data-act="next">' + (last ? t('看完了，测一测', 'Now recall them') : t('下一个', 'Next')) + '</button></p>' +
+        '<p class="wl-qx"><button type="button" class="wl-btn wl-know" data-act="know">' + t('已经会了，跳过', 'I know it: skip') + '</button></p>' +
+        (R.undo ? '<p class="wl-mut wl-undo"><span lang="ja">' + esc(R.undo.w) + '</span> ' + t('已跳过', 'skipped') + ' · <button type="button" class="wl-link" data-act="undo">' + t('撤回', 'Undo') + '</button></p>' : '') + '</div>';
+    } else if (s === 'rest') {
+      var al = total(), dn = R.base + R.done, nx = Math.min(R.G, R.left.length || R.fresh.length - R.fi);
+      h = head() + '<div class="wl-c wl-cend"><p class="wl-cw wl-tt">' + t('这一组背完了', 'Group done') + '</p><p class="wl-sum">' + t('已背 ', '') + '<b>' + dn + '</b> / ' + al + t('', ' words') + '</p>' +
+        '<div class="wl-prog" role="img" aria-label="' + dn + ' / ' + al + '"><i style="width:' + (dn / al * 100).toFixed(1) + '%"></i></div>' +
+        '<p class="wl-ea"><button type="button" class="wl-btn wl-main" data-act="go-on">' + t('下一组（' + nx + ' 个）', 'Next group (' + nx + ')') + '</button><button type="button" class="wl-btn" data-act="stop">' + t('先到这里', 'Stop here') + '</button></p></div>';
     } else if (s === 'try0' || s === 'try9') { h = tryCard(s === 'try9');
     } else if (s === 'try') {
       if (R.i >= R.q.length) { R.step = 'try9'; ev('share_try', { k: 'words', how: 'finish', n: R.q.length, right: TW.ok }); return draw(true); }
       x = R.q[R.i]; h = choiceCard(x, s);
     } else if (s === 'test') {
-      if (R.i >= R.q.length) { R.step = 'end'; return draw(true); }
+      if (R.i >= R.q.length) return groupDone();
       x = R.q[R.i];
       h = choiceCard(x, s);
     } else {
       var min = R.min = R.min || Math.max(1, Math.round((Date.now() - R.t0) / 6e4)), left = freshList(1).length;
-      if (!R.ended) { R.ended = 1; ev('wl_finish', { how: R.how, rev: R.nRev, fresh: R.nNew, known: R.nKnown, min: min }); }
+      if (!R.ended) { R.ended = 1; ev('wl_finish', { how: R.how, rev: R.nRev, fresh: R.nNew, known: R.nKnown, min: min, g: R.G || 0 }); }
       h = TD ? endToday() : '<div class="wl-c wl-cend"><p class="wl-cw">' + t('这一轮学完了', 'Round done') + '</p><p class="wl-sum">' +
         [R.nRev ? t('复习 ' + R.nRev + ' 个', R.nRev + ' reviewed') : '', R.nNew ? t('新学 ' + R.nNew + ' 个', R.nNew + ' new') : '', R.nKnown ? t('本来就会 ' + R.nKnown + ' 个', R.nKnown + ' already known') : ''].filter(Boolean).join(' · ') +
         '</p><p class="wl-mut">' + (R.nNew ? t('新学的词明天会回来复习一次，之后隔 3、7、14、30 天。', 'The new words come back tomorrow, then after 3, 7, 14 and 30 days.') : '') + '</p><p class="wl-ea">' +
@@ -323,10 +339,10 @@
         (R.nNew + R.nRev && window.jpTime && window.jpTime.result ? '<button type="button" class="wl-btn wl-share" data-act="share">' + SHR + t('分享', 'Share') + '</button>' : '') + '</p></div>';
     }
     run.innerHTML = h;
-    [].forEach.call(run.querySelectorAll('.wl-cw,.wl-pre button' + (R.ans ? '' : ',.wl-cq')), function (e) { e.classList.add('vw'); });
+    [].forEach.call(run.querySelectorAll('.wl-cw' + (R.ans ? '' : ',.wl-cq')), function (e) { e.classList.add('vw'); });
     // the word is read once when its card first shows the reading
     // (a question asked by its reading, or a kana word, is read with the question)
-    var early = x && (qKind(x) === 'k' || !hasKanji(x.w)), sk = s + ':' + R.i + ':' + (R.ans ? 'a' : 'q');
+    var early = x && (qKind(x) === 'k' || !hasKanji(x.w)), sk = s + ':' + (s === 'learn' ? R.fi : R.gn + '.' + R.i) + ':' + (R.ans ? 'a' : 'q');
     if (x && (s === 'learn' || ((s === 'rev' || s === 'test' || s === 'try') && (R.ans ? !early : early))) && R.said !== sk) { R.said = sk; autoPlay(x); }
     if (toTop) { var y = run.getBoundingClientRect().top; if (y < 0 || y > innerHeight / 3) window.scrollTo(0, Math.max(0, scrollY + y - 70)); }
   }
@@ -344,33 +360,55 @@
       text: t('日语打卡｜背完一轮 ' + own + '单词：' + [R.nNew ? '新学 ' + R.nNew + ' 个' : '', R.nRev ? '复习 ' + R.nRev + ' 个' : ''].filter(Boolean).join('，') + '，用了 ' + R.min + ' 分钟。你认识几个？',
         'Just finished a round of JLPT ' + own + 'words: ' + [R.nNew ? R.nNew + ' new' : '', R.nRev ? R.nRev + ' reviewed' : ''].filter(Boolean).join(', ') + ', ' + R.min + ' min. How many of them do you know?') });
   }
-  function preLabel() { var n = R.fresh.length - Object.keys(R.known).length; return n ? t('开始学这 ' + n + ' 个', 'Learn these ' + n) : t('都会了，下一步', 'I know them all'); }
-  function toLearn() {
-    var kn = R.fresh.filter(function (x) { return R.known[x.i]; });
-    kn.forEach(function (x) { setWord(x.w, { ok: 1 }); });
-    R.nKnown = kn.length; if (kn.length) { dayN(kn.length); ev('wl_known', { n: kn.length }); }   // they are part of the day's share
-    R.learn = R.fresh.filter(function (x) { return !R.known[x.i]; });
-    R.step = R.learn.length ? 'learn' : R.pend.length ? 'test' : 'end'; R.i = 0;
-    if (R.learn.length) seen(R.learn[0]);
+  function total() { return R.base + R.pend.length + R.fresh.length; }
+  // The next group: first what was shown earlier today and never recalled to the end, then new words; none left = the summary.
+  function group() {
+    R.i = 0; R.grp = []; R.ck = ''; R.ans = null; R.undo = null;
+    if (R.left.length) { R.grp = R.left.splice(0, R.G); return recall(); }
+    if (R.fi < R.fresh.length) { R.step = 'learn'; seen(R.fresh[R.fi]); } else R.step = 'end';
     draw(true);
   }
+  // Every word of the group twice, the second time round in another order and never twice in a row (unless it is alone).
+  function recall() {
+    told(); R.undo = null;
+    if (!R.grp.length) return group();
+    var a = mix(R.grp.slice()), b = mix(a.filter(function (x) { return gloss(x.m); }));   // no meaning saved: the reader's word once is enough
+    if (b.length > 1 && b[0] === a[a.length - 1]) b.push(b.shift());
+    R.q = a.concat(b); R.step = 'test'; R.i = 0; R.gn++; R.ck = ''; draw(true);
+  }
+  function groupDone() {
+    ev('wl_group', { i: R.gn, g: R.G, done: R.base + R.done, of: total() });
+    if (!R.left.length && R.fi >= R.fresh.length) return group();
+    R.step = 'rest'; draw(true);
+  }
+  function told() { if (R.kg) { ev('wl_known', { n: R.kg }); R.kg = 0; } }
   // A new word counts as started the moment its card is shown: leaving half-way loses nothing,
   // it is simply due for review.
   function seen(x) { if (!live(x.w)) { setWord(x.w, { k: 0, due: Date.now() }); R.nNew++; dayN(1); } }
-  function next() {
-    if (++R.i < R.learn.length) { seen(R.learn[R.i]); return draw(true); }
-    R.q = R.learn.concat(R.pend).sort(function () { return Math.random() - 0.5; }); R.step = 'test'; R.i = 0; draw(true);
+  function step() {
+    if (R.grp.length >= R.G || R.fi >= R.fresh.length) return recall();
+    seen(R.fresh[R.fi]); draw(true);
   }
+  function next() { var x = R.fresh[R.fi++]; R.grp.push(x); if (R.learn.indexOf(x) < 0) R.learn.push(x); R.undo = null; step(); }
+  // Known already: part of the day's share, but no question and no review.
+  function know() { var x = R.fresh[R.fi++]; setWord(x.w, { ok: 1, k: undefined, due: undefined }); R.nNew--; R.nKnown++; R.kg++; R.done++; R.undo = x; step(); }
+  function undo() {
+    if (!R.undo) return;
+    setWord(R.undo.w, { ok: undefined, k: 0, due: Date.now() }); R.nNew++; R.nKnown--; R.kg--; R.done--; R.undo = null; R.fi--; draw(true);
+  }
+  // A new word is through for today when it was right twice.
+  function passes(x) { return !gloss(x.m) || !!R.right[x.w]; }
   function grade(g) {
     if (R.step === 'try') { if (g) TW.ok++; else TW.miss.push(R.q[R.i]); R.i++; R.ans = null; R.ck = ''; return draw(); }
-    var x = (R.step === 'rev' ? R.rev : R.q)[R.i], e = live(x.w) || {}, k = e.k || 0, now = Date.now();
+    var x = (R.step === 'rev' ? R.rev : R.q)[R.i], e = live(x.w) || {}, k = e.k || 0, now = Date.now(), through = 0;
     if (R.step === 'rev') {      // words.js grade()
       if (g === 0) { if (!R.again[x.w]) R.rev.push(x); R.again[x.w] = 1; setWord(x.w, { k: 0, due: now + DAY }); }
       else if (g === 2 || k >= WIV.length) { setWord(x.w, { ok: 1 }); ev('word_mastered', { via: 'level' }); }
       else setWord(x.w, { k: k + 1, due: now + WIV[k] * DAY });
     } else if (g === 0) { R.q.push(x); R.again[x.w] = 1; }
-    else setWord(x.w, R.again[x.w] ? { k: 0, due: now + DAY } : { k: 1, due: now + WIV[0] * DAY });
-    ev('word_grade', { g: g, via: 'level', step: R.step, ok: R.ans && R.ans.ok ? 1 : 0, q: qKind(x) });
+    else if (passes(x)) { setWord(x.w, R.again[x.w] ? { k: 0, due: now + DAY } : { k: 1, due: now + WIV[0] * DAY }); R.done++; through = 1; }
+    else R.right[x.w] = 1;
+    ev('word_grade', { g: g, via: 'level', step: R.step, ok: R.ans && R.ans.ok ? 1 : 0, q: qKind(x), p: through });
     R.i++; R.ans = null; R.ck = ''; draw();
   }
 
@@ -423,8 +461,9 @@
       else if (a === 'share') shareRound(b);
       else if (a === 'pick') pick(+b.getAttribute('data-o'));
       else if (a === 'grade') grade(+b.getAttribute('data-g'));
-      else if (a === 'know') { var i = b.getAttribute('data-i'); if (R.known[i]) delete R.known[i]; else R.known[i] = 1; b.setAttribute('aria-pressed', !!R.known[i]); run.querySelector('[data-act="learn"]').textContent = preLabel(); }
-      else if (a === 'learn') toLearn();
+      else if (a === 'know') know();
+      else if (a === 'undo') undo();
+      else if (a === 'go-on') group();
       else if (a === 'next') next();
       return;
     }
@@ -444,6 +483,7 @@
       return;
     }
     if (s === 'learn' && sp) { e.preventDefault(); next(); }
+    else if (s === 'rest' && sp) { e.preventDefault(); group(); }
     else if (e.key === 'p' || e.key === 'P') { var pb = run.querySelector('.wl-cw .wl-au'); if (pb) { e.preventDefault(); pb.click(); } }
     else if (e.key === 'Escape') stop();
   });
