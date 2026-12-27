@@ -65,7 +65,7 @@ Key facts:
 - Languages: English, Simplified Chinese and Traditional Chinese (繁體中文, for learners preparing for the 日本語能力試驗, also called 日檢) for the interface and all explanations.
 - Anki decks (.apkg with audio, and TSV) per level at ${SITE}anki/.
 
-Site: ${SITE}
+Site: ${SITE} (English), ${SITE}zh/ (中文首页)
 Author: jpnotes (${SITE}about/#author)
 Contact: hello@jpnotes.dev
 License: content CC BY-NC 4.0 (attribution, non-commercial); code MIT

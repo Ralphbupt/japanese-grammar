@@ -346,7 +346,7 @@ function run(site) {
     }
     setOpen(!collapse);
     try { localStorage.setItem('sb', collapse ? '1' : '0'); } catch (e) {}
-    if (window.gaEvent) window.gaEvent('sb_toggle', { on: collapse ? 0 : 1, home: location.pathname === '${SITE_PATH}' ? 1 : 0 });
+    if (window.gaEvent) window.gaEvent('sb_toggle', { on: collapse ? 0 : 1, home: segs.length ? 0 : 1 });
   });
   backdrop.addEventListener('click', closeDrawer);
   window.addEventListener('popstate', function () { if (phone.matches && !sidebar.classList.contains('collapsed')) setOpen(false); });

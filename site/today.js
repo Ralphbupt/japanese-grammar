@@ -619,7 +619,7 @@ window.jpToday = (function () {
     '-words': ['单词学习', 'learning words'], '-cards': ['背语法', 'the grammar cards'] };
   function back(b, en) {
     var x = BACK[String(b || '').replace(/^n[1-5](?=-)/, '')];
-    if (!x || /^-/.test(b)) return { u: '/#today', tx: en ? 'Back to home' : '返回首页' };
+    if (!x || /^-/.test(b)) return { u: (en ? '/' : '/zh/') + '#today', tx: en ? 'Back to home' : '返回首页' };
     return { u: (en ? '/' : '/zh/') + b + '/', tx: en ? 'Back to ' + x[1] : '返回' + x[0] };
   }
   // Was this page opened straight from the one it leads back to (u)? Then the browser's own Back is the way there, its

@@ -197,7 +197,7 @@ window.jpPlan = (function () {
       else if (a === 'resume') { ev('plan_resume', {}); AM.plan.paused.forEach(function (k) { e[k].off = false; }); draw(); dlg.focus({ preventScroll: true }); }
       else if (a === 'exam') {
         if (JSON.stringify(e) !== was) { q('.pl-err').textContent = t('有修改还没保存：先保存或取消，再去设置考试目标。', 'You have changes that aren’t saved: save or cancel them first, then set your exam.'); return; }
-        ev('plan_exam', { from: o.from }); if (!o.exam) { location.href = '/#goal'; return; }
+        ev('plan_exam', { from: o.from }); if (!o.exam) { location.href = (en ? '/' : '/zh/') + '#goal'; return; }
         close(); o.exam();
       }
       else if (d) { var k = f.getAttribute('data-k'), n = parseInt(e[k].n, 10); e[k].n = String(Math.min(SET[k].max, Math.max(1, (isNaN(n) ? 0 : n) + d))); draw(); }

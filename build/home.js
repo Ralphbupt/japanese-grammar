@@ -1,18 +1,19 @@
 const fs = require("fs");
 const path = require("path");
 const { loadLevel: loadQuizLevel, LEVELS: QUIZ_LEVELS } = require("../build-quiz");
-const { ROOT, SITE_PATH, NOTES_SRC, EXT_STORE_URL, extCard, SITE, OUT } = require("./config");
+const { ROOT, SITE_PATH, NOTES_SRC, EXT_STORE_URL, extCard, SITE, PAGE_LANGS } = require("./config");
 const { GTAG_DEFERRED } = require("./frame/analytics");
 const {
-  CSP_META, CLONE_GUARD, THEME_INIT_SCRIPT, APP_PREFS_JS, SW_REGISTER, SPECULATION_RULES,
+  CSP_META, CLONE_GUARD, THEME_INIT_SCRIPT, APP_PREFS_JS, LANG_REDIRECT_JS, SW_REGISTER, SPECULATION_RULES,
 } = require("./frame/head");
 const { A2HS_JS } = require("./frame/install");
 const { quizPages, quizLinkText } = require("./frame/links");
 const { HOME_PICK_LV, sbTx } = require("./frame/nav");
-const { ldGraph, iconize } = require("./frame/page");
+const { localizePage, langVariant, writeLangPage } = require("./frame/page");
 const { TODAY_JS_SRC, AI_SCRIPT } = require("./frame/scripts");
 const { siteFooterHtml } = require("./frame/sidebar");
 const { CSS } = require("./frame/styles");
+const { gitLastModTime } = require("./text/dates");
 const { podcastUrl } = require("./text/describe");
 const { EN_TITLES } = require("./text/titles");
 
@@ -72,11 +73,11 @@ const HOME_TRY_IDS = { N5: "n5-l08-007", N4: "n4-l31-016", N3: "n3-l58-023", N2:
 const homePickHtml = () => {
   const B = (zh, en) => `<span class="lang-zh">${zh}</span><span class="lang-en">${en}</span>`;
   return `<div class="pick"><p class="pick-q">${B("今天学点什么？先选一个级别", "What’s on for today? Pick your level")}</p><div class="pick-lvs">` +
-    HOME_PICK_LV.map((l) => `<a class="pick-lv" data-lv="${l[0]}" href="${l[0].toLowerCase()}-practice/#start=daily"><b>${l[0]}</b><span class="pick-n">${B(l[1], l[3])}</span><span class="pick-d">${B(l[2], l[4])}</span></a>`).join("") +
-    `</div><p class="pick-more">${B(`背单词、背语法、做题都可以，不用注册，每天学多少自己定。还不确定？`, `Words, grammar or questions, no account needed, and you set how much a day. Not sure? `)}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a><br>${B("还不认识假名？", "Can't read kana yet? ")}<a href="lesson00/">${B("看五十音图，点一下听发音", "Open the kana chart and tap to hear each sound")}</a></p></div>`;
+    HOME_PICK_LV.map((l) => `<a class="pick-lv" data-lv="${l[0]}" href="${SITE_PATH}${l[0].toLowerCase()}-practice/#start=daily"><b>${l[0]}</b><span class="pick-n">${B(l[1], l[3])}</span><span class="pick-d">${B(l[2], l[4])}</span></a>`).join("") +
+    `</div><p class="pick-more">${B(`背单词、背语法、做题都可以，不用注册，每天学多少自己定。还不确定？`, `Words, grammar or questions, no account needed, and you set how much a day. Not sure? `)}<a href="#home-try" class="pick-try">${B("先试一道", "Try one first")}</a> · <a href="${SITE_PATH}lesson01/">${B("从第 1 课学语法", "Learn from lesson 1")}</a><br>${B("还不认识假名？", "Can't read kana yet? ")}<a href="${SITE_PATH}lesson00/">${B("看五十音图，点一下听发音", "Open the kana chart and tap to hear each sound")}</a></p></div>`;
 };
 // Runs inline right after the buttons (before first paint): marks the level
-// the reader practised last; clicks go to the /zh/ pages for Chinese readers.
+// the reader practised last.
 const HOME_PICK_JS = `(function(){
   var box = document.currentScript.previousElementSibling;
   var S = null, last = null, lt = 0;
@@ -88,7 +89,6 @@ const HOME_PICK_JS = `(function(){
   box.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a');
     if (!a) return;
-    var en = document.body.classList.contains('lang-en');
     if (a.classList.contains('pick-lv')) {
       var lv = a.getAttribute('data-lv');
       try { localStorage.setItem('jp_home_lv', lv); } catch (x) {}
@@ -101,7 +101,7 @@ const HOME_PICK_JS = `(function(){
     } else if (a.classList.contains('pick-try')) {
       var t = document.getElementById('home-try');
       if (t && !t.hidden) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
-    } else if (!en && a.getAttribute('href') === 'lesson01/') { e.preventDefault(); location.href = '/zh/lesson01/'; }
+    }
   });
 })();`;
 const HOME_TRY_JS = `(function(){
@@ -283,30 +283,30 @@ function run(site) {
   // a teacher marks a notebook (the grammar point in red, a note beside it).
   const homeMainHtml = `${quizPages("N5").length ? HOME_DASH_SLOT : ""}<header class="home-hero${quizPages("N5").length ? " has-pick" : ""}">
     <div class="hero-copy">
-      <h1><span class="lang-zh">从 N5 到 N1，按自己的节奏学日语</span><span class="lang-en">Learn Japanese from N5 to N1, at your own pace</span></h1>
-      <p class="home-sub"><span class="lang-zh">制定每日学习计划，安排单词、语法、练习与复习，一步步完成 JLPT 备考。</span><span class="lang-en">A daily plan of words, grammar, practice and reviews, step by step to the JLPT.</span></p>
+      <h1><span class="lang-zh">免费学日语、备考 JLPT：N5～N1 练习题、语法和听力</span><span class="lang-en">Free JLPT practice and Japanese lessons, N5 to N1</span></h1>
+      <p class="home-sub"><span class="lang-zh">从 N5 到 N1，按自己的节奏学。制定每日学习计划，安排单词、语法、练习与复习，一步步完成 JLPT 备考。</span><span class="lang-en">At your own pace: a daily plan of words, grammar, practice and reviews, step by step to the JLPT.</span></p>
       <p class="home-intro">
-        <span class="lang-zh">免费的 JLPT N5～N1 语法讲解与题库 · <strong>${homeQuestionCount} 道题</strong>，每题都有解析 · 听力、阅读、模拟考 · <strong>${totalLessons} 课</strong>语法讲解</span>
-        <span class="lang-en">Free JLPT N5–N1 grammar and practice · <strong>${homeQuestionCount} questions</strong>, each one explained · listening, reading, mock tests · <strong>${totalLessons} grammar lessons</strong></span>
+        <span class="lang-zh"><strong>${homeQuestionCount} 道题</strong>，每题都有解析 · 听力、阅读、模拟考 · <strong>${totalLessons} 课</strong>语法讲解</span>
+        <span class="lang-en"><strong>${homeQuestionCount} questions</strong>, each one explained · listening, reading, mock tests · <strong>${totalLessons} grammar lessons</strong></span>
       </p>
       ${quizPages("N5").length ? `${homePickHtml()}<script>${HOME_PICK_JS}</script>` : ""}
     </div>
     <div class="home-actions">${quizPages("N5").length ? `
-        <a class="btn-primary" id="home-start" href="practice/"><span class="lang-zh">开始做题</span><span class="lang-en">Start practising</span></a>
-        <a class="btn-secondary" href="lesson01/"><span class="lang-zh">从第 1 课学语法</span><span class="lang-en">Learn from lesson 1</span></a>` : `
-        <a class="btn-primary" href="lesson01/"><span class="lang-zh">从第 1 课开始</span><span class="lang-en">Start with lesson 1</span></a>`}
-        <a class="btn-quiet" href="anki/"><span class="lang-zh">Anki 卡组</span><span class="lang-en">Anki decks</span></a>
+        <a class="btn-primary" id="home-start" href="${SITE_PATH}practice/"><span class="lang-zh">开始做题</span><span class="lang-en">Start practising</span></a>
+        <a class="btn-secondary" href="${SITE_PATH}lesson01/"><span class="lang-zh">从第 1 课学语法</span><span class="lang-en">Learn from lesson 1</span></a>` : `
+        <a class="btn-primary" href="${SITE_PATH}lesson01/"><span class="lang-zh">从第 1 课开始</span><span class="lang-en">Start with lesson 1</span></a>`}
+        <a class="btn-quiet" href="${SITE_PATH}anki/"><span class="lang-zh">Anki 卡组</span><span class="lang-en">Anki decks</span></a>
     </div>
     <figure class="hero-note" id="hero-note">
       <p class="hero-ja" lang="ja"><ruby>薬<rp>(</rp><rt>くすり</rt><rp>)</rp></ruby>を<ruby>飲<rp>(</rp><rt>の</rt><rp>)</rp></ruby>んだ<strong>のに</strong>、まだ<ruby>痛<rp>(</rp><rt>いた</rt><rp>)</rp></ruby>い。</p>
       <p class="hero-tr"><span class="lang-zh">明明吃了药，还是疼。</span><span class="lang-en">I took the medicine, and it still hurts.</span></p>
-      <figcaption><b lang="ja">〜のに</b><span class="lang-zh">明明……却……：结果和预想的相反，带着意外或不满。</span><span class="lang-en">even though …: the result goes against what you expected, with surprise or complaint.</span> <a href="lesson15/"><span class="lang-zh">第 15 课</span><span class="lang-en">Lesson 15</span></a></figcaption>
+      <figcaption><b lang="ja">〜のに</b><span class="lang-zh">明明……却……：结果和预想的相反，带着意外或不满。</span><span class="lang-en">even though …: the result goes against what you expected, with surprise or complaint.</span> <a href="${SITE_PATH}lesson15/"><span class="lang-zh">第 15 课</span><span class="lang-en">Lesson 15</span></a></figcaption>
     </figure>${HOME_TRY_SLOT}
   </header>${homeLvHtml}${homePracticeHtml}
   <section class="home-levels">
     <h2><span class="lang-zh">按级别学习</span><span class="lang-en">Browse by JLPT level</span></h2>
     <div class="level-grid">
-      <a class="level-card" href="N5/">
+      <a class="level-card" href="${SITE_PATH}N5/">
         <span class="level-head"><span class="level-tag">N5</span><span class="level-range"><span class="lang-zh">${rangeLabel("N5", "zh")}</span><span class="lang-en">${rangeLabel("N5", "en")}</span></span></span>
         <h3><span class="lang-zh">入门基础</span><span class="lang-en">Beginner foundations</span></h3>
         <p>
@@ -314,7 +314,7 @@ function run(site) {
           <span class="lang-en">Copula sentences, particles, verb groups, て-form, ない-form, た-form, adjectives, conditionals, potential/passive. ${levelCounts.N5} lessons.</span>
         </p>
       </a>
-      <a class="level-card" href="N4/">
+      <a class="level-card" href="${SITE_PATH}N4/">
         <span class="level-head"><span class="level-tag">N4</span><span class="level-range"><span class="lang-zh">${rangeLabel("N4", "zh")}</span><span class="lang-en">${rangeLabel("N4", "en")}</span></span></span>
         <h3><span class="lang-zh">日常进阶</span><span class="lang-en">Everyday intermediate</span></h3>
         <p>
@@ -322,7 +322,7 @@ function run(site) {
           <span class="lang-en">Causative, passive, giving/receiving, ように patterns, ことにする/なる, わけだ/ものだ, and other daily-use grammar. ${levelCounts.N4} lessons.</span>
         </p>
       </a>
-      <a class="level-card" href="N3/">
+      <a class="level-card" href="${SITE_PATH}N3/">
         <span class="level-head"><span class="level-tag">N3</span><span class="level-range"><span class="lang-zh">${rangeLabel("N3", "zh")}</span><span class="lang-en">${rangeLabel("N3", "en")}</span></span></span>
         <h3><span class="lang-zh">书面分水岭</span><span class="lang-en">Written-Japanese watershed</span></h3>
         <p>
@@ -330,7 +330,7 @@ function run(site) {
           <span class="lang-en">Formal particles, cause/reason, concession, degree/range, state/appearance, negation, and compound expressions. ${levelCounts.N3} lessons.</span>
         </p>
       </a>
-      <a class="level-card" href="N2/">
+      <a class="level-card" href="${SITE_PATH}N2/">
         <span class="level-head"><span class="level-tag">N2</span><span class="level-range"><span class="lang-zh">${rangeLabel("N2", "zh")}</span><span class="lang-en">${rangeLabel("N2", "en")}</span></span></span>
         <h3><span class="lang-zh">商务・学术</span><span class="lang-en">Business · academic</span></h3>
         <p>
@@ -338,7 +338,7 @@ function run(site) {
           <span class="lang-en">Advanced concession, degree/limit, assertion, contrast, emotional expressions, and written-only grammar. ${levelCounts.N2} lessons.</span>
         </p>
       </a>${levelCounts.N1 ? `
-      <a class="level-card" href="N1/">
+      <a class="level-card" href="${SITE_PATH}N1/">
         <span class="level-head"><span class="level-tag">N1</span><span class="level-range"><span class="lang-zh">${rangeLabel("N1", "zh")}</span><span class="lang-en">${rangeLabel("N1", "en")}</span></span></span>
         <h3><span class="lang-zh">报刊・论说文</span><span class="lang-en">News · essays · literature</span></h3>
         <p>
@@ -355,20 +355,20 @@ function run(site) {
       <span class="lang-en">Each lesson covers <strong>conjugation / meaning / examples / comparisons / common mistakes</strong>, plus practice questions and an audio track.</span>
     </p>
     <p>
-      <span class="lang-zh">从级别概览页（<a href="N5/">N5</a> · <a href="N4/">N4</a> · <a href="N3/">N3</a> · <a href="N2/">N2</a>${levelCounts.N1 ? ` · <a href="N1/">N1</a>` : ""}）查看完整语法清单，在 <a href="grammar/">日语语法大全</a> 一页看全部语法点，或从侧栏直接进入任意一课。</span>
-      <span class="lang-en">Browse the per-level index pages (<a href="N5/">N5</a> · <a href="N4/">N4</a> · <a href="N3/">N3</a> · <a href="N2/">N2</a>${levelCounts.N1 ? ` · <a href="N1/">N1</a>` : ""}), see every grammar point on one page in the <a href="grammar/">Japanese grammar list</a>, or jump to any lesson via the sidebar.</span>
+      <span class="lang-zh">从级别概览页（<a href="${SITE_PATH}N5/">N5</a> · <a href="${SITE_PATH}N4/">N4</a> · <a href="${SITE_PATH}N3/">N3</a> · <a href="${SITE_PATH}N2/">N2</a>${levelCounts.N1 ? ` · <a href="${SITE_PATH}N1/">N1</a>` : ""}）查看完整语法清单，在 <a href="${SITE_PATH}grammar/">日语语法大全</a> 一页看全部语法点，或从侧栏直接进入任意一课。</span>
+      <span class="lang-en">Browse the per-level index pages (<a href="${SITE_PATH}N5/">N5</a> · <a href="${SITE_PATH}N4/">N4</a> · <a href="${SITE_PATH}N3/">N3</a> · <a href="${SITE_PATH}N2/">N2</a>${levelCounts.N1 ? ` · <a href="${SITE_PATH}N1/">N1</a>` : ""}), see every grammar point on one page in the <a href="${SITE_PATH}grammar/">Japanese grammar list</a>, or jump to any lesson via the sidebar.</span>
     </p>
     <p>
-      <span class="lang-zh">总分不清 <a href="wa-vs-ga/">は和が</a>、<a href="kara-vs-node/">から和ので</a>？<a href="guides/">专题页</a>把最容易混的语法放在一起对比；12 月考完等成绩，看 <a href="jlpt-results/">JLPT 成绩查询</a>；下一场是 <a href="jlpt-july-2027/">2027 年 7 月</a>。</span>
-      <span class="lang-en">Mixing up <a href="wa-vs-ga/">は vs が</a> or <a href="kara-vs-node/">から vs ので</a>? The <a href="guides/">guides</a> put confusable patterns side by side; waiting for December results? See <a href="jlpt-results/">JLPT results</a>; the next test is in <a href="jlpt-july-2027/">July 2027</a>.</span>
+      <span class="lang-zh">总分不清 <a href="${SITE_PATH}wa-vs-ga/">は和が</a>、<a href="${SITE_PATH}kara-vs-node/">から和ので</a>？<a href="${SITE_PATH}guides/">专题页</a>把最容易混的语法放在一起对比；12 月考完等成绩，看 <a href="${SITE_PATH}jlpt-results/">JLPT 成绩查询</a>；下一场是 <a href="${SITE_PATH}jlpt-july-2027/">2027 年 7 月</a>。</span>
+      <span class="lang-en">Mixing up <a href="${SITE_PATH}wa-vs-ga/">は vs が</a> or <a href="${SITE_PATH}kara-vs-node/">から vs ので</a>? The <a href="${SITE_PATH}guides/">guides</a> put confusable patterns side by side; waiting for December results? See <a href="${SITE_PATH}jlpt-results/">JLPT results</a>; the next test is in <a href="${SITE_PATH}jlpt-july-2027/">July 2027</a>.</span>
     </p>
     ${NOTES_SRC ? `<p>
-      <span class="lang-zh">学日语、备考遇到问题？去 <a href="zh/discuss/">讨论区</a> 发帖：某句话日语怎么说、这句话自然吗、语法和 JLPT 备考，每条都会有人看。</span>
-      <span class="lang-en">Stuck on something? Ask in the <a href="discuss/">discussion board</a> — how to say something in Japanese, whether a sentence sounds natural, grammar, JLPT prep. Every post gets read.</span>
+      <span class="lang-zh">学日语、备考遇到问题？去 <a href="${SITE_PATH}zh/discuss/">讨论区</a> 发帖：某句话日语怎么说、这句话自然吗、语法和 JLPT 备考，每条都会有人看。</span>
+      <span class="lang-en">Stuck on something? Ask in the <a href="${SITE_PATH}discuss/">discussion board</a> — how to say something in Japanese, whether a sentence sounds natural, grammar, JLPT prep. Every post gets read.</span>
     </p>` : ""}
     <p>
-      <span class="lang-zh">用 Anki 复习？下载 <a href="anki/">免费 JLPT N5–N1 文法卡组</a>（共 {{ANKI_CARDS}} 张，原生 TSV 一键导入）。</span>
-      <span class="lang-en">Use Anki for review? Download the <a href="anki/">free JLPT N5–N1 grammar decks</a> ({{ANKI_CARDS}} cards, native TSV one-click import).</span>
+      <span class="lang-zh">用 Anki 复习？下载 <a href="${SITE_PATH}anki/">免费 JLPT N5–N1 文法卡组</a>（共 {{ANKI_CARDS}} 张，原生 TSV 一键导入）。</span>
+      <span class="lang-en">Use Anki for review? Download the <a href="${SITE_PATH}anki/">free JLPT N5–N1 grammar decks</a> ({{ANKI_CARDS}} cards, native TSV one-click import).</span>
     </p>
     <p>
       <span class="lang-zh">想练听力？试试 <a href="${podcastUrl(false, "home")}" target="_blank">Japanese Daily News 播客</a>——每天一则真实日语新闻（N5–N3），逐句讲解，附振假名和中文翻译，也能切到纯日语模式只听新闻。</span>
@@ -376,55 +376,71 @@ function run(site) {
     </p>
   </section>`;
 
-  // ─── Assemble ───
-  const fullHtml = `<!DOCTYPE html>
-<html lang="en">
+  // ─── Assemble: / in English, /zh/ in Chinese (one bilingual page at / until 2026-12-28; a Chinese search showed an English title) ───
+  const HOME_META = {
+    en: { title: "Free JLPT Practice Tests & Grammar Lessons, N5–N1 | jpnotes", desc: `Free JLPT N5–N1 practice: ${homeQuestionCount} questions with every answer explained, listening, timed mock tests, words and ${totalLessons} grammar lessons. No sign-up.`,
+      course: "Free structured Japanese course for JLPT N5 to N1: grammar lessons with audio, practice questions with explanations, listening and mock tests." },
+    zh: { title: "JLPT 日语能力考免费练习题、语法讲解与听力（N5–N1）- jpnotes", desc: `免费的 JLPT N5～N1 日语学习网站：${homeQuestionCount} 道题每题都有解析，听力、阅读、计时模拟考、背单词，${totalLessons} 课语法讲解带发音。不用注册。`,
+      course: "免费的 JLPT N5～N1 日语课程：带发音的语法讲解、每题都有解析的练习题、听力和模拟考。" },
+  };
+  // when the page last changed: the code that writes it and the question bank it counts
+  const homeMod = [gitLastModTime("build"), gitLastModTime("questions")].filter(Boolean).sort((x, y) => Date.parse(y) - Date.parse(x))[0] || new Date().toISOString().slice(0, 10);
+  const renderHome = (lang, m, v) => `<!DOCTYPE html>
+<html lang="${lang.htmlLang}"${v.htmlAttrs}>
 <head>
 <meta charset="UTF-8">
+<script>${LANG_REDIRECT_JS}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>jpnotes.dev — Free JLPT N5–N1 Grammar, Practice Tests & Listening</title>
-<meta name="description" content="Free JLPT N5–N1 grammar lessons, listening practice and mock tests: examples with audio, explanations for every answer, Anki decks. No sign-up. 中文版免费。">
-<meta name="keywords" content="Japanese grammar, JLPT N2, N5, N4, N3, 日语语法, 日本語文法, grammar notes, spaced repetition, 语法笔记">
-<link rel="canonical" href="${SITE}">
+<title>${m.title.replace(/&/g, "&amp;")}</title>
+<meta name="description" content="${m.desc}">
+<link rel="canonical" href="${v.url}">${v.hreflang}
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="jpnotes.dev — Free JLPT N5–N1 Grammar, Practice Tests & Listening">
-<meta property="og:description" content="Free JLPT N5–N1 practice questions, listening with audio, timed mock tests and grammar lessons. Every answer explained, no sign-up.">
-<meta property="og:url" content="${SITE}">
+<meta property="og:site_name" content="jpnotes">
+<meta property="og:title" content="${m.title.replace(/&/g, "&amp;")}">
+<meta property="og:description" content="${m.desc}">
+<meta property="og:url" content="${v.url}">
 <meta property="og:image" content="${SITE}og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="ja_JP">
-<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale" content="${lang.ogLocale}">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="jpnotes.dev — Free JLPT N5–N1 Grammar, Practice Tests & Listening">
-<meta name="twitter:description" content="Free JLPT N5–N1 practice questions, listening, mock tests and grammar lessons. Every answer explained.">
+<meta name="twitter:title" content="${m.title.replace(/&/g, "&amp;")}">
+<meta name="twitter:description" content="${m.desc}">
 <meta name="twitter:image" content="${SITE}og-image.png">
 
 <!-- Structured Data -->
-<meta http-equiv="Content-Language" content="en, zh-CN">
 <script type="application/ld+json">
 [{
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "jpnotes – JLPT N5 to N1",
-  "description": "Free structured Japanese grammar notes covering JLPT N5 to N1, with bilingual explanations, example sentences, and spaced repetition.",
+  "description": ${JSON.stringify(m.course)},
   "provider": { "@id": "${SITE}#org" },
-  "inLanguage": ["en", "zh-CN", "zh-Hant"],
+  "inLanguage": ${JSON.stringify(lang.code === "zh" ? ["zh-CN", "zh-Hant"] : ["en"])},
   "educationalLevel": "Beginner to Advanced (JLPT N5–N1)",
   "about": { "@type": "Thing", "name": "Japanese Language Grammar" },
   "isAccessibleForFree": true,
   "image": "${SITE}og-image.png",
-  "url": "${SITE}",
+  "url": "${v.url}",
   "hasCourseInstance": {
     "@type": "CourseInstance",
     "courseMode": "online",
     "courseWorkload": "P8W"
   },
   "numberOfLessons": ${totalLessons}
+},
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": ${JSON.stringify(m.title)},
+  "url": "${v.url}",
+  "inLanguage": "${lang.htmlLang}",
+  "dateModified": "${homeMod}",
+  "publisher": { "@id": "${SITE}#org" }
 },
 {
   "@context": "https://schema.org",
@@ -476,7 +492,7 @@ ${CSS}
 ${sidebarMarkupHtml}
 <main id="content" class="home">
   ${homeMainHtml}
-  <div class="lang-zh">${extCard("home", true, `${SITE_PATH}zh/`)}</div><div class="lang-en">${extCard("home", false, SITE_PATH)}</div>
+  ${extCard("home", lang.code === "zh", `${SITE_PATH}${lang.dir}`)}
   ${siteFooterHtml}
 </main>
 ${AI_SCRIPT}
@@ -484,7 +500,7 @@ ${AI_SCRIPT}
 </html>`;
 
   fs.mkdirSync(path.join(ROOT, "dist"), { recursive: true });
-  fs.writeFileSync(path.join(ROOT, OUT), ldGraph(iconize(fullHtml)), "utf-8");
+  for (const lang of PAGE_LANGS) writeLangPage("", lang, localizePage(renderHome(lang, HOME_META[lang.code], langVariant("", lang)), lang, site.localizedPageIds));
   // The home panel's daily slip (site/home-dash.js): questions/slips/slips.json → dist/quiz/slips.json,
   // rows [id, kind, ja, reading, zh, en, note zh, note en]. Ids are kept in readers' browsers: never reuse one.
   {

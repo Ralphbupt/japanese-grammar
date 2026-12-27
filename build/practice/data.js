@@ -2,7 +2,7 @@ const fs = require("fs");
 const path = require("path");
 const { buildQuiz, AUDIO_REQUESTS: QUIZ_AUDIO_REQUESTS, CK_IMG_DIR: QUIZ_CK_IMG_DIR } = require("../../build-quiz");
 const { fixReadings } = require("../../lib/ruby-fixes");
-const { ROOT, SITE_PATH, PAGE_LANGS } = require("../config");
+const { ROOT, SITE_PATH, PAGE_LANGS, HOME_FILES } = require("../config");
 const { QUIZ_JS_SRC, SYNC_JS_SRC, FEEDBACK_JS_SRC } = require("../frame/scripts");
 const { HOME_TRY_SLOT, homeTryHtml } = require("../home");
 const { furiganaText } = require("../text/furigana");
@@ -32,8 +32,7 @@ async function run(site) {
   // ─── Practice question pages (build-quiz.js → dist/quiz/*.json, site/quiz.js) ───
   const quizBundles = await buildQuiz(async (text) => fixReadings(await furiganaText(kuro, text)));
   {
-    const homePath = path.join(ROOT, "dist", "index.html");
-    fs.writeFileSync(homePath, fs.readFileSync(homePath, "utf-8").replace(HOME_TRY_SLOT, () => homeTryHtml(quizBundles)), "utf-8");
+    for (const f of HOME_FILES) { const p = path.join(ROOT, f); fs.writeFileSync(p, fs.readFileSync(p, "utf-8").replace(HOME_TRY_SLOT, () => homeTryHtml(quizBundles)), "utf-8"); }
     // Exam-guide pages (/jlpt…/): the same card before the article's second
     // section, shown only to the `new` arm of A/B tryq (ab.js calls jpTryShow)
     // and only to readers without practice history. GA 11-16 → 12-11: 1,424 new

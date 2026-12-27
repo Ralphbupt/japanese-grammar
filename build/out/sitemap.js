@@ -17,27 +17,24 @@ function run(site) {
 
   // ─── Sitemap ───
   const homeMod = [gitLastModTime("build.js"), gitLastModTime("build")].filter(Boolean).sort((a, b) => Date.parse(b) - Date.parse(a))[0] || today;  // the home page is written by the code itself
-  const sitemapUrls = [`  <url>
-    <loc>${SITE}</loc>
-    <lastmod>${homeMod}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>`];
+  const sitemapUrls = [];
   // A page published once per language (PAGE_LANGS): one <url> per copy,
   // each listing all of them (hreflang).
-  const pushLangUrls = (id, lastmod, changefreq, priority) => {
+  const pushLangUrls = (id, lastmod, changefreq, priority) => {   // id "" = the home page
+    const tail = id ? `${id}/` : "";
     const alternates = PAGE_LANGS.flatMap(lang => [lang.hreflang, ...(lang.also || [])].map(h => `
-    <xhtml:link rel="alternate" hreflang="${h}" href="${SITE}${lang.dir}${id}/"/>`)).join("") + `
-    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${id}/"/>`;
+    <xhtml:link rel="alternate" hreflang="${h}" href="${SITE}${lang.dir}${tail}"/>`)).join("") + `
+    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${tail}"/>`;
     for (const lang of PAGE_LANGS) {
       sitemapUrls.push(`  <url>
-    <loc>${SITE}${lang.dir}${id}/</loc>
+    <loc>${SITE}${lang.dir}${tail}</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>${alternates}
   </url>`);
     }
   };
+  pushLangUrls("", homeMod, "weekly", "1.0");
   // About page (E-E-A-T page, lower priority since not browsed often)
   if (aboutPageGenerated) pushLangUrls("about", gitLastModTime("pages/about.md") || today, "yearly", "0.5");
   if (changelogGenerated) pushLangUrls("changelog", gitLastModTime("pages/changelog.md") || today, "weekly", "0.4");

@@ -4,6 +4,7 @@ const { TYPES: QUIZ_TYPES, MOCK: QUIZ_MOCK } = require("../../build-quiz");
 const { ROOT, SITE_PATH, SUBSET_PAGES, SITE } = require("../config");
 const { ICO_SVG } = require("../frame/page");
 const { QS_JS, quizSamples, quizSamplesHtml, quizSampleSchema } = require("./samples");
+const { gitLastModTime } = require("../text/dates");
 const { podcastBlock } = require("../text/describe");
 const { EN_TITLES, escT, JA_TITLES } = require("../text/titles");
 
@@ -13,9 +14,9 @@ const { EN_TITLES, escT, JA_TITLES } = require("../text/titles");
 // empty app shell to a search engine. Figures come from MOCK and the bundles.
 const listeningPace = (L) => ({ N5: L("比平时说话慢，一字一句很清楚", "slower than everyday speech, every word clear"), N4: L("稍慢、清楚", "a little slow and clear"), N3: L("接近自然语速，发音清楚", "close to natural speed, clearly spoken"), N2: L("自然语速，口语缩略多", "natural speed, with everyday contractions"), N1: L("自然语速，内容更长更抽象", "natural speed, longer and more abstract") });
 // Schema: what the page is, and where it sits (Home › level › page).
-const quizSchema = (level, kind, m, url, samples) => JSON.stringify([
+const quizSchema = (level, kind, m, url, samples) => JSON.stringify([   // dateModified: when the level's questions last changed (the sitemap's date)
   { "@context": "https://schema.org", "@type": kind === "cards" ? "LearningResource" : "Quiz", name: m.h1, description: m.desc, url, inLanguage: m.lang,
-    educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, learningResourceType: kind === "mock" ? "Practice test" : kind === "cards" ? "Flashcards" : kind === "listening" ? "Listening practice" : "Practice questions",
+    educationalLevel: `JLPT ${level}`, isAccessibleForFree: true, dateModified: gitLastModTime(kind === "cards" ? `grammar/${level}` : `questions/${level}`) || undefined, learningResourceType: kind === "mock" ? "Practice test" : kind === "cards" ? "Flashcards" : kind === "listening" ? "Listening practice" : "Practice questions",
     about: { "@type": "Thing", name: "Japanese language" }, provider: { "@type": "Organization", name: "jpnotes.dev", url: SITE }, ...(samples && samples.length ? { hasPart: samples } : {}) },
   { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: m.home, item: SITE },

@@ -3,7 +3,7 @@ const path = require("path");
 const sharp = require("sharp");
 const SEO_TITLES = require("../../seo-titles");
 const {
-  ROOT, EXT_STORE_URL, WORDS_LIVE, OUT, SITE, SITE_PATH, AUDIO_BASE, NOTES_SRC, PAGE_LANGS, extCard,
+  ROOT, EXT_STORE_URL, WORDS_LIVE, HOME_FILES, SITE, SITE_PATH, AUDIO_BASE, NOTES_SRC, PAGE_LANGS, extCard,
 } = require("../config");
 const { COMMENT_PAGES } = require("../frame/comments");
 const { mineRow } = require("../frame/nav");
@@ -397,7 +397,6 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
     fs.writeFileSync(path.join(ROOT, "dist", "progress.js"), PG_JS, "utf-8");
     const pgHash = require("crypto").createHash("md5").update(PG_JS).digest("hex").slice(0, 8);
     {
-      const homeFile = path.join(ROOT, OUT);
       // How many questions each practice page has — the same lists as progress-index.json, so the home page, the
       // practice pages and /progress/ say one number (the home page counted source files: a 文章の文法 question was
       // "reading" there and grammar on its page, and the questions shared with the level below were left out).
@@ -406,9 +405,11 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
         const qs = b.practice.questions.filter((x) => !x.pre);
         return String(g === "all" ? qs.length : qs.filter((x) => b.practice.types[x.type].g === g).length);
       });
-      const homeOut = homeCounts(fs.readFileSync(homeFile, "utf-8").replace(HOME_DASH_SLOT, () => homeDashHtml(pgSrc)));
-      if (/%%QN:/.test(homeOut)) throw new Error("build.js: a question count on the home page was not filled in");
-      fs.writeFileSync(homeFile, homeOut, "utf-8");
+      for (const f of HOME_FILES) {
+        const p = path.join(ROOT, f), h = homeCounts(fs.readFileSync(p, "utf-8").replace(HOME_DASH_SLOT, () => homeDashHtml(pgSrc)));
+        if (/%%QN:/.test(h)) throw new Error("build.js: a question count on the home page was not filled in");
+        fs.writeFileSync(p, h, "utf-8");
+      }
     }
     const pgMeta = {
       en: { title: "Progress — Every JLPT Level and Skill on One Page", desc: "What you have done on jpnotes.dev: questions answered and accuracy by level and skill, grammar points, mock tests, streak and reviews due.", h1: mineRow("progress").en, crumb: mineRow("progress").en, lead: "" },

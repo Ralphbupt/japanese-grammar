@@ -45,7 +45,7 @@ const pageBuilt = (x, L) => /-grammar-audio$/.test(x) ? fs.existsSync(path.join(
 // title are one. `data-lvgo` = a link that follows the level picked (the sidebar's script fills it in).
 const mineRow = (id) => NAV.mine.find((r) => r.href === `${id}/`);
 const NAV_SEC = { mine: ["我的", "Mine"], learn: ["系统学习", "Learn"], drill: ["专项练习", "Practise"] };
-const HOME_CRUMB = (en) => `<a href="${SITE_PATH}">${en ? "Home" : "首页"}</a>`;
+const HOME_CRUMB = (en) => `<a href="${SITE_PATH}${en ? "" : "zh/"}">${en ? "Home" : "首页"}</a>`;
 function crumbs(id, lang, html) {
   const en = lang.code === "en", base = SITE_PATH + lang.dir, sep = '<span class="sep">/</span>', T = (r) => (en ? r.en : r.zh);
   const a = html.indexOf('<nav class="breadcrumb', html.indexOf("<main")), b = html.indexOf("</nav>", a);

@@ -71,7 +71,7 @@ const WORDS_LIVE = process.env.WORDS_LIVE !== "0";
 // Writing prompts (/n3-writing/, questions/writing/): false = built and in the sidebar, but noindex and out of the sitemap.
 const WRITING_PUBLIC = false;
 // Hand-written per-page <title>s (and optional descriptions) — see seo-titles.js.
-const OUT = "dist/index.html";
+const OUT = "dist/index.html", HOME_FILES = ["dist/index.html", "dist/zh/index.html"];   // the home page, one a language
 const SITE = "https://jpnotes.dev/";
 // Derived from SITE — change SITE in one place to migrate domains.
 const SITE_PATH = new URL(SITE).pathname;             // "/japanese-grammar/" or "/"
@@ -206,7 +206,7 @@ const PAGE_LANGS = [
 module.exports = {
   ROOT, SITE_PATH, GROUP_NAMES, WORDS_LIVE, GUIDE_LEVELS, SPEAK_DEV, SB_KINDS, GOOGLE_CLIENT_ID, EMAIL_LOGIN,
   AFF_ITALKI, ARTICLE_LEVELS, NOTES_SRC, ACCOUNT_API, ACCOUNT_API_STAGING, ACCOUNT_WS, AUDIO_ORIGIN, AB_ORIGIN,
-  NOTES_ORIGIN, ADSENSE_PUB, AFF_IMG_HOSTS, EXT_STORE_URL, APP, APP_LIVE, SITE, OUT, AUDIO_BASE, AB_LOADER, NOTES_LOADER,
+  NOTES_ORIGIN, ADSENSE_PUB, AFF_IMG_HOSTS, EXT_STORE_URL, APP, APP_LIVE, SITE, OUT, HOME_FILES, AUDIO_BASE, AB_LOADER, NOTES_LOADER,
   GRAMMAR_DIRS, PAGE_LANGS, extHint, extCard, NEWS_RATE, SUBSET_PAGES, NO_COMMENTS, WORDS_PUBLIC, WRITING_PUBLIC,
   DAY_TO_LESSON, INDEXNOW_KEY, SITE_HOST, MOVED_PAGES,
 };

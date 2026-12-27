@@ -54,7 +54,7 @@ const plainOf = (h) => h.replace(/<(rt|rp)>[\s\S]*?<\/\1>/g, "").replace(/<[^>]+
 // links to pages that have a copy in this language at /<dir>… so readers and
 // crawlers stay on the same side.
 function localizePage(html, lang, ids) {
-  const a = html.indexOf('<main id="content">');
+  const a = html.indexOf('<main id="content"');
   const b = html.indexOf("</main>", a);
   if (a >= 0 && b > a) {
     let main = html.slice(a, b);
@@ -64,19 +64,20 @@ function localizePage(html, lang, ids) {
   if (!lang.dir) return html;
   const origin = SITE.replace(/^(https?:\/\/[^/]+).*$/, "$1").replace(/[.]/g, "\\.");
   const link = new RegExp(`(<a\\b[^>]*?\\bhref=")(?:${origin})?${SITE_PATH}([A-Za-z0-9_-]+)/(?=[#"?])`, "g");
-  return html.replace(link, (m, pre, id) => (ids.has(id) ? `${pre}${SITE_PATH}${lang.dir}${id}/` : m));
+  const home = new RegExp(`(<a\\b[^>]*?\\bhref=")(?:${origin})?${SITE_PATH}(?=[#"?])`, "g");
+  return html.replace(link, (m, pre, id) => (ids.has(id) ? `${pre}${SITE_PATH}${lang.dir}${id}/` : m)).replace(home, (m, pre) => `${pre}${SITE_PATH}${lang.dir}`);
 }
 
 // URL bits for page `id` in language `lang`: canonical url, the <html>
 // attributes (data-force-lang pins the UI language, data-alt-xx is where
 // switching to xx goes) and hreflang links.
-function langVariant(id, lang) {
-  const others = PAGE_LANGS.filter(o => o !== lang);
-  const at = (o) => `${SITE}${o.dir}${id}/`;
+function langVariant(id, lang) {   // id "" = the home page (/ and /zh/, since 2026-12-28)
+  const others = PAGE_LANGS.filter(o => o !== lang), tail = id ? `${id}/` : "";
+  const at = (o) => `${SITE}${o.dir}${tail}`;
   return {
     id,
     url: at(lang),
-    htmlAttrs: ` data-force-lang="${lang.code}"` + others.map(o => ` data-alt-${o.code}="${SITE_PATH}${o.dir}${id}/"`).join(""),
+    htmlAttrs: ` data-force-lang="${lang.code}"` + others.map(o => ` data-alt-${o.code}="${SITE_PATH}${o.dir}${tail}"`).join(""),
     hreflang: PAGE_LANGS.flatMap(o => [o.hreflang, ...(o.also || [])].map(h => `\n<link rel="alternate" hreflang="${h}" href="${at(o)}">`)).join("")
       + `\n<link rel="alternate" hreflang="x-default" href="${at(PAGE_LANGS[0])}">`,
   };
@@ -104,9 +105,12 @@ const ICON_RE = new RegExp(`(${Object.keys(ICONS).join("|")})\\uFE0F?\\s?`, "gu"
 // { "@context", "@graph": [...] } (2026-11-26). Same meaning for search
 // engines, but some in-app / Safari scripts read r["@context"] from each
 // ld+json block and threw on a bare array (GA js_error on the home page).
-function ldGraph(html) {
+function ldGraph(html, home) {   // home = the address of the home page in this language: the first step of a breadcrumb
   return html.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (m, a, json, b) => {
     let v; try { v = JSON.parse(json); } catch (e) { return m; }
+    let moved = false;
+    if (home) for (const o of [].concat(v)) if (o && o["@type"] === "BreadcrumbList") for (const x of o.itemListElement || []) if (x.item === SITE && x.item !== home) { x.item = home; moved = true; }
+    if (!Array.isArray(v) && moved) return a + JSON.stringify(v).replace(/</g, "\\u003c") + b;
     if (!Array.isArray(v)) return m;
     const graph = v.map((o) => { const { ["@context"]: _c, ...rest } = o; return rest; });
     return a + JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c") + b;
@@ -140,7 +144,7 @@ function writeLangPage(id, lang, html) {
   // Links inside the site carry no host: a preview copy (pre.jpnotes.dev, localhost) must not send its reader to the live site.
   html = html.replace(new RegExp(`(<a\\b[^>]*?\\bhref=")${SITE.replace(/[.]/g, "\\.")}`, "g"), (m, pre) => pre + SITE_PATH);
   // The test-tips guide: level chips + practice links (site/tips-level.js, inlined after iconize so its strings stay as written).
-  let out = ldGraph(iconize(html));
+  let out = ldGraph(iconize(html), SITE + lang.dir);
   if (id === "jlpt-test-tips") out = out.replace(/<\/body>/i, () => `<script>${fs.readFileSync(path.join(ROOT, "site", "tips-level.js"), "utf-8")}</script>\n</body>`);
   // ```prompt blocks (text to paste into another app, e.g. the AI speaking prompts guide): wrapped lines and a copy button.
   if (out.includes('<pre><code class="language-prompt">')) {

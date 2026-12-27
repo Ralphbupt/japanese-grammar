@@ -945,12 +945,13 @@ function shareApkg(link, filename) {
   // Inject the real card count into the homepage placeholder written by build.js.
   // build-anki.js runs after build.js (see `npm run build`), so `total` is the
   // single source of truth — avoids hardcoding a number that drifts out of sync.
-  const indexPath = path.join(__dirname, "dist", "index.html");
-  if (fs.existsSync(indexPath)) {
+  for (const f of ["index.html", "zh/index.html"]) {
+    const indexPath = path.join(__dirname, "dist", f);
+    if (!fs.existsSync(indexPath)) continue;
     const html = fs.readFileSync(indexPath, "utf-8");
     if (html.includes("{{ANKI_CARDS}}")) {
       fs.writeFileSync(indexPath, html.split("{{ANKI_CARDS}}").join(total), "utf-8");
-      console.log(`  Injected card count (${total}) into dist/index.html`);
+      console.log(`  Injected card count (${total}) into dist/${f}`);
     }
   }
 }

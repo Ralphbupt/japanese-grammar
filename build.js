@@ -9,9 +9,9 @@ const STEPS = [
   "learn/read-lessons",       // markdown → html: furigana, audio ids, word tables; lessonPages
   "frame/sidebar",            // the sidebar, phone bar and footer every page has
   "learn/cross-links",        // links between related grammar points; the search index
-  "home",                     // /
-  "out/shared-files",         // scripts, icons and small shells copied as they are
   "learn/point-links",        // practice links at the end of a grammar point
+  "home",                     // / and /zh/
+  "out/shared-files",         // scripts, icons and small shells copied as they are
   "learn/checklist",          // /N5_grammar_list/ …
   "learn/lesson-end",         // what stands below a lesson
   "learn/lesson-page",        // /lessonNN/ and the guides

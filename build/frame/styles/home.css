@@ -285,7 +285,7 @@ ol.ck-row { display: flex; gap: .45rem; list-style: none; margin: 0; padding: 0;
   display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); grid-template-areas: "copy note" "actions note"; grid-template-rows: auto 1fr; gap: 0 2.6rem; align-items: start;
   padding: 2.2rem 0 2.4rem; border-bottom: 1px solid var(--border); margin-bottom: 2.2rem;
 }
-.home-hero h1 { font-size: 1.75rem; line-height: 1.35; margin: 0 0 .9rem; border: none; padding: 0; color: var(--text-strong); }
+.home-hero h1 { font-size: 1.75rem; line-height: 1.35; margin: 0 0 .9rem; text-wrap: balance; border: none; padding: 0; color: var(--text-strong); }
 .home-intro { font-size: .98rem; color: var(--text-muted); margin: 0 0 1.4rem; line-height: 1.75; }
 .home-intro strong { color: var(--text-strong); font-weight: 600; }
 .hero-copy { grid-area: copy; }

@@ -36,9 +36,6 @@ function run(site) {
     };
     walk("");
     if (!rules.includes("/anki /anki/ 301")) rules.push("/anki /anki/ 301");   // written later, by build-anki.js
-    // The home page is one bilingual page at /; there is no /zh/ copy of it, but
-    // people trim a /zh/… address down to /zh/ and should not land on the 404.
-    rules.push("/zh / 302", "/zh/ / 302");
     // A level overview typed (or linked from its comments, whose ids are lower-case) as /n2/.
     for (const l of ["5", "4", "3", "2", "1"]) for (const z of ["", "/zh"]) rules.push(`${z}/n${l} ${z}/N${l}/ 301`, `${z}/n${l}/ ${z}/N${l}/ 301`);
     if (rules.length > 2000) throw new Error(`_redirects: ${rules.length} rules, Cloudflare allows 2,000 static ones`);

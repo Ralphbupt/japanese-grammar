@@ -4,8 +4,7 @@ const { ROOT, SITE_PATH } = require("../config");
 
 function run(site) {
   // (String.raw: without it the backslashes of the script are lost and none of it runs.)
-  // 404: first try to fix the URL (AI tools and people type /n2/ for /N2/, or
-  // /zh/ for the Chinese home), then offer the pages readers actually look for.
+  // 404: first try to fix the URL (AI tools and people type /n2/ for /N2/), then offer the pages readers actually look for.
   fs.writeFileSync(path.join(ROOT, "dist/404.html"), String.raw`<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,10 +15,6 @@ function run(site) {
 <script>
 (function() {
   var p = location.pathname, q = location.search + location.hash;
-  if (/^\/zh\/?$/.test(p)) {
-    try { var pr = JSON.parse(localStorage.getItem('jp_grammar_prefs')) || {}; pr.isEn = false; localStorage.setItem('jp_grammar_prefs', JSON.stringify(pr)); } catch (e) {}
-    return location.replace('${SITE_PATH}' + q);
-  }
   // Level overviews are /N1/…/N5/ (also under /zh/); every other path is lower case.
   // A link typed into a post takes the text after it along (/zh/n5-words/（N5～N1): no address here has such characters.
   var fixed = p.replace(/(%[89a-f][0-9a-f]|[^ -~]|%2[2c]|%3[bce]|[(),;"'<>]).*$/i, '').toLowerCase().replace(/^(\/zh)?\/n([1-5])(\/|$)/, '$1/N$2$3');
