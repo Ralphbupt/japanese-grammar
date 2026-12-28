@@ -44,13 +44,13 @@
     if (q.ck) L.push(t('【听力原文】', '[Transcript]') + '\n' + ckPlain(q));
     L.push(t('【题型】', '[Question type]') + ' ' + typeJa + (q.ck ? t('（听力）', ' (listening)') : ''));
     L.push(t('【题目】', '[Question]') + ' ' + (q.ck ? plainJa(q.ck.question || '') || t('听一句话，选出合适的回应', 'pick the right reply to the line') : q.type === 'bunshou' ? t('文章里的空格 ', 'blank ') + q.blank : plainJa(q.stem || q.q).replace(/\[_\]/g, '＿＿').replace(/\[★\]/g, '＿★＿')));
-    L.push(t('【选项】', '[Options]') + '\n' + q.options.map(function (o, i) { return (i + 1) + '. ' + plainJa(o); }).join('\n'));
+    L.push(t('【选项】', '[Options]') + '\n' + shownOf(q).map(function (i, k) { return (k + 1) + '. ' + plainJa(q.options[i]); }).join('\n'));
     if (q.type === 'narabe') L.push(t('【正确顺序】', '[Correct order]') + ' ' + q.order.map(function (i) { return plainJa(q.options[i]); }).join(' / '));
-    L.push(t('【正确答案】', '[Correct answer]') + ' ' + (q.answer + 1) + '. ' + plainJa(q.options[q.answer]));
-    L.push(t('【学习者选的】', '[Learner chose]') + ' ' + (choice == null ? t('没答', 'no answer') : (choice + 1) + '. ' + plainJa(q.options[choice])) + (guess ? t('（标了"猜的"）', ' (marked as a guess)') : ''));
+    L.push(t('【正确答案】', '[Correct answer]') + ' ' + numOf(q, q.answer) + '. ' + plainJa(q.options[q.answer]));
+    L.push(t('【学习者选的】', '[Learner chose]') + ' ' + (choice == null ? t('没答', 'no answer') : numOf(q, choice) + '. ' + plainJa(q.options[choice])) + (guess ? t('（标了"猜的"）', ' (marked as a guess)') : ''));
     if (q.full) L.push(t('【完整句子】', '[Full sentence]') + ' ' + plainJa(q.full));
-    L.push(t('【固定解析】', '[Explanation]') + ' ' + bi(q.why) + (q.wrong ? '\n' + q.wrong.map(function (w, i) { return w ? (i + 1) + '. ' + bi(w) : ''; }).filter(Boolean).join('\n') : ''));
-    var ok = choice === q.answer, n = q.answer + 1, mine = choice == null ? '' : (choice + 1) + '「' + plainJa(q.options[choice]) + '」';
+    L.push(t('【固定解析】', '[Explanation]') + ' ' + bi(q.why) + (q.wrong ? '\n' + shownOf(q).map(function (i, k) { var w = q.wrong[i]; return w ? (k + 1) + '. ' + bi(w) : ''; }).filter(Boolean).join('\n') : ''));
+    var ok = choice === q.answer, n = numOf(q, q.answer), mine = choice == null ? '' : numOf(q, choice) + '「' + plainJa(q.options[choice]) + '」';
     // What shows in the chat: one plain line. How to explain goes to the model
     // with the question (【讲解要求】), so the bubble doesn't show instructions.
     var prompt = choice == null ? t('这题我不会，帮我讲讲。', 'I didn’t know this one — explain it, please.')
@@ -105,9 +105,9 @@
   // miss = the 为什么错了 row, if any.
   function whySecs(q, choice, ok, miss) {
     var sent = (kjHtml(q) || stemSent(q)) + trLine(q);
-    var rows = q.type === 'narabe' ? [] : q.wrong.map(function (w, i) { return w ? { i: i, w: w } : null; }).filter(Boolean);
+    var rows = q.type === 'narabe' ? [] : shownOf(q).map(function (i) { var w = q.wrong[i]; return w ? { i: i, w: w } : null; }).filter(Boolean);
     var mineRow = rows.filter(function (r) { return r.i === choice; })[0];
-    var optB = function (i) { return '<b lang="ja">' + (i + 1) + ' ' + q.options[i] + okjOf(q, i) + '</b>'; };
+    var optB = function (i) { return '<b lang="ja">' + numOf(q, i) + ' ' + q.options[i] + okjOf(q, i) + '</b>'; };
     // A reading question has its own layout (aileen, 2026-12-18: "没有选项分析", "没有阅读理解的精髓"; her six
     // parts): the verdict · 题目解析 (the question in the reader's language, the answer, the reasoning) ·
     // 原文定位 (the evidence, with the paragraph it stands in) · 选项分析 (every option, open) · 相关知识.
@@ -128,7 +128,7 @@
         (lj ? '<p class="q-rdq q-ckq"><span lang="ja">' + lj + '</span>' + (lt ? '<small>' + esc(lt) + '</small>' : '') + '</p>' : '') +
         '<div class="q-okbox"><div class="q-box-k q-box-ok">' + t('正确答案 ', 'The answer: ') + ICO_OK + optB(q.answer) + '</div>' + whyHtml(rest.join('\n')) + '</div></div>';
       if (ev) h += '<div class="q-sec"><div class="q-sec-h">' + (lq ? t('录音定位', 'In the recording') : t('原文定位', 'In the text')) + (pn ? '<span class="q-para">' + t('第 ' + pn + ' 段', 'Paragraph ' + pn) + '</span>' : '') + '</div><p class="q-rdq" lang="ja">' + ex(ev) + '</p>' + (lq ? ckEvBtns(q, ev) : '') + '</div>';
-      h += '<div class="q-sec"><div class="q-sec-h">' + t('选项分析', 'Each option') + '</div><ul class="q-wrong q-optall">' + q.options.map(function (o, i) {
+      h += '<div class="q-sec"><div class="q-sec-h">' + t('选项分析', 'Each option') + '</div><ul class="q-wrong q-optall">' + shownOf(q).map(function (i) {
           var w = q.wrong[i], tag = i === q.answer ? '<span class="q-otag q-otag-ok">' + t('正确', 'Correct') + '</span>' : i === choice ? '<span class="q-otag q-otag-bad">' + (WQL ? t('上次错选', 'Your last wrong pick') : t('你的答案', 'Your answer')) + '</span>' : '';
           return '<li class="' + (i === q.answer ? 'q-o-ok' : i === choice ? 'q-o-mine' : '') + '">' + (i === q.answer ? ICO_OK : i === choice ? ICO_NO : '') + optB(i) + tag + (w ? '<div>' + ex(w) + '</div>' : '') + '</li>';
         }).join('') + '</ul>';
@@ -142,13 +142,13 @@
     if (rows.length) h += '<details class="fd"><summary>' + t('其他选项解析', 'The other options') + '</summary><ul class="q-wrong">' + rows.map(function (r) { return '<li>' + optB(r.i) + ' — ' + ex(r.w) + '</li>'; }).join('') + '</ul></details>';
     h += (miss || '') + '</div>';
     if (sent && !lay) h += '<div class="q-sec"><div class="q-sec-h">' + t('句子', 'The sentence') + '</div><div class="q-sent">' + sent + '</div></div>';
-    return { h: h, rd: rd, lq: lq, mineI: mineI };
+    return { h: h, rd: rd, lq: lq, mineI: mineI, mineN: mineI < 0 ? 0 : numOf(q, mineI) };
   }
   // 问 AI and 拆解句子, as the first buttons of the row under an explanation (act 'ai', or 'm-ai' + the question's id in a mock review).
-  function aiActs(act, k, ok, mineI) {
+  function aiActs(act, k, ok, mineN) {   // mineN = the number of the reader's wrong pick on the screen, 0 = none
     if (!window.jpAI) return '';
     var at = ' data-act="' + act + '"' + (k ? ' data-k="' + k + '"' : '');
-    return '<button class="q-btn q-act q-act-ai"' + at + '>' + ICO_BOT + ' ' + (ok ? t('AI 讲解', 'Explain with AI') : mineI >= 0 ? t('问 AI：为什么不能选 ' + (mineI + 1), 'Ask AI: why not ' + (mineI + 1) + '?') : t('问 AI：为什么选这个', 'Ask AI: why this answer?')) + '</button>' +
+    return '<button class="q-btn q-act q-act-ai"' + at + '>' + ICO_BOT + ' ' + (ok ? t('AI 讲解', 'Explain with AI') : mineN ? t('问 AI：为什么不能选 ' + mineN, 'Ask AI: why not ' + mineN + '?') : t('问 AI：为什么选这个', 'Ask AI: why this answer?')) + '</button>' +
       '<button class="q-btn q-act"' + at + ' data-mode="parse">' + t('拆解句子', 'Break down the sentence') + '</button>';
   }
   // Words, the passage as a whole (whole = its questions are all answered), the grammar points.
@@ -158,17 +158,18 @@
   }
   function feedback(q, choice, ok) {
     var opts = root().querySelectorAll('.q-opt');
-    for (var i = 0; i < opts.length; i++) {
-      opts[i].disabled = true;
-      opts[i].classList.remove('q-picked');   // a passage's questions are picked first (blue), then marked right / wrong
-      if (i === q.answer) opts[i].classList.add('q-ok');
-      else if (i === choice) opts[i].classList.add('q-bad');
-      if (okjOf(q, i)) opts[i].insertAdjacentHTML('beforeend', okjOf(q, i));
-      if (q.spoken) opts[i].insertAdjacentHTML('beforeend', ckOptText(q, i));
+    for (var k = 0; k < opts.length; k++) {
+      var i = +opts[k].getAttribute('data-i');
+      opts[k].disabled = true;
+      opts[k].classList.remove('q-picked');   // a passage's questions are picked first (blue), then marked right / wrong
+      if (i === q.answer) opts[k].classList.add('q-ok');
+      else if (i === choice) opts[k].classList.add('q-bad');
+      if (okjOf(q, i)) opts[k].insertAdjacentHTML('beforeend', okjOf(q, i));
+      if (q.spoken) opts[k].insertAdjacentHTML('beforeend', ckOptText(q, i));
       // 🔊 beside the option (not inside: the option button is disabled now).
-      if (q.oa && q.oa[i] && !opts[i].parentNode.querySelector('.q-osay')) {
-        opts[i].parentNode.classList.add('q-has-say');
-        opts[i].insertAdjacentHTML('afterend', '<button class="q-say q-osay" data-act="say" data-k="' + q.oa[i] + '" aria-label="' + t('听这个选项', 'Play this option') + '" title="' + t('听这个选项', 'Play this option') + '">🔊</button>');
+      if (q.oa && q.oa[i] && !opts[k].parentNode.querySelector('.q-osay')) {
+        opts[k].parentNode.classList.add('q-has-say');
+        opts[k].insertAdjacentHTML('afterend', '<button class="q-say q-osay" data-act="say" data-k="' + q.oa[i] + '" aria-label="' + t('听这个选项', 'Play this option') + '" title="' + t('听这个选项', 'Play this option') + '">🔊</button>');
       }
     }
     if (q.spoken && opts.length) opts[0].closest('ol').classList.add('q-ck-shown');
@@ -221,7 +222,7 @@
     h += (W.lq ? '' : script) + '<div class="q-explain">' + W.h + (W.lq && script ? '<div class="q-sec q-sec-script">' + script + '</div>' : '');
     h += moreSec(q, W, !left.length);
     // One row of actions: the AI first (for a miss it names the reader's pick), then note / share / save.
-    var ai = aiActs('ai', '', ok, mineI);
+    var ai = aiActs('ai', '', ok, W.mineN);
     h += '<div class="q-acts">' + ai + '<span class="q-acts-r">' + noteBtn(q) + quizShareBtn(q) + favBtn(q) + '</span></div>';
     // The tools under an explanation, one quiet row: notes (list opens below) · 这题有问题？
     h += '<div class="q-tools">' + notesMount(q, ok) + askLink(q.id, 'expl', t('在讨论区问这题', 'Ask about it on the board'));

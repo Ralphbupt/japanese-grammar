@@ -20,6 +20,29 @@
     try { if (FROM && FROM.live) sessionStorage.setItem('jp_rv_live', '1'); } catch (e) {}
     if (u.split('#')[0] === location.pathname) { history.replaceState(null, '', u); location.reload(); } else location.replace(u);
   }
+  // The options' order (a reader, 2026-12-29: always in the same place, one remembers the place): as published the
+  // first time, another one each time the question comes back. It hangs on the last answer from before this set, so a
+  // reload and 上一题 show the same. What is kept and counted is always the published place (data-i). Heard options
+  // and labels (A–D of a table) stay as they are; so do mock tests and the lists of answered questions.
+  function ordOf(q) {
+    var o = q.options.map(function (x, i) { return i; }), t0 = S.session ? S.session.t : now() + 1, last = 0;
+    if (isCk(q) || q.options.every(function (x) { return /^\s*[A-DＡ-Ｄ①-④]\s*$/.test(x); })) return o;
+    (S.answers[q.id] || []).forEach(function (a) { if (a.t < t0) last = Math.max(last, a.t); });
+    return last ? mixed(o, q.id + ':' + last) : o;
+  }
+  // The same in the app (lib/rules/order.dart).
+  function mixed(o, seed) {
+    var h = 2166136261, i, j, x;
+    for (i = 0; i < seed.length; i++) h = Math.imul(h ^ seed.charCodeAt(i), 16777619) >>> 0;
+    for (i = o.length - 1; i > 0; i--) { h = (Math.imul(h, 1664525) + 1013904223) >>> 0; j = (h >>> 16) % (i + 1); x = o[i]; o[i] = o[j]; o[j] = x; }
+    return o;
+  }
+  // The order the question on the screen is shown in, and the number an option has there.
+  function shownOf(q) { var c = curs && curs[q.id] || cur; return c && c.q === q && c.o || q.options.map(function (x, i) { return i; }); }
+  function numOf(q, i) { return shownOf(q).indexOf(i) + 1; }
+  function optsHtml(q, o, act) {
+    return o.map(function (i, k) { return '<li><button class="q-opt" data-act="' + act + '" data-i="' + i + '"><span class="q-num">' + (k + 1) + '</span><span class="q-otext">' + q.options[i] + '</span></button></li>'; }).join('');
+  }
   // base = the set a redo of its misses came from ({ kind, label }): 再来一组 after the redo goes on with that one.
   function start(kind, list, label, base) {
     if (!list.length) return;
@@ -51,15 +74,15 @@
       for (var j = idx; j < s.ids.length && Q[s.ids[j]].passage === q.passage && (idx >= s.i || j < s.i); j++) group.push(Q[s.ids[j]]);
       if (group.length > 1) return askPassage(group, idx);
     }
-    cur = { q: q, start: Date.now(), picked: [null, null, null, null], guess: false, done: false };
+    cur = { q: q, start: Date.now(), picked: [null, null, null, null], guess: false, done: false, o: ordOf(q) };
     var h = topBar(idx, 1, q) + freshLine() +
       '<div class="q-card">' + (q.pre ? '<p class="q-pre-line"><span class="q-pre">' + t(q.pre + ' 预习', q.pre + ' preview') + '</span> ' + t('这道题考的是 ' + q.pre + ' 语法，课文里提前学过', 'this tests ' + q.pre + ' grammar, taught early in the lessons') + '</p>' : '') + (isCk(q) ? '' : passageHtml(q) + '<div class="q-stem" lang="ja">' + stemHtml(q) + '</div>');
     if (isCk(q)) h += ckQuestion(q);
     else if (q.type === 'narabe') {
       h += '<p class="q-muted q-hint">' + t('按顺序点选项填进空格，点空格可以撤回。选出 ★ 处的词。', 'Tap the pieces in order to fill the blanks; tap a blank to undo. The answer is what goes in ★.') + '</p>' +
-        '<div class="q-pieces" lang="ja">' + q.options.map(function (o, i) { return '<button class="q-piece" data-act="piece" data-i="' + i + '">' + o + '</button>'; }).join('') + '</div>';
+        '<div class="q-pieces" lang="ja">' + cur.o.map(function (i) { return '<button class="q-piece" data-act="piece" data-i="' + i + '">' + q.options[i] + '</button>'; }).join('') + '</div>';
     } else {
-      h += '<ol class="q-opts" lang="ja">' + q.options.map(function (o, i) { return '<li><button class="q-opt" data-act="opt" data-i="' + i + '"><span class="q-num">' + (i + 1) + '</span><span class="q-otext">' + o + '</span></button></li>'; }).join('') + '</ol>';
+      h += '<ol class="q-opts" lang="ja">' + optsHtml(q, cur.o, 'opt') + '</ol>';
     }
     h += '<div class="q-actions">' + (q.type === 'narabe' ? '<button class="q-btn q-btn-primary" data-act="submit" disabled>' + t('提交', 'Submit') + '</button>' : '') +
       '<button class="q-btn q-idk" data-act="idk">' + t('不会', 'I don’t know') + '</button></div>' +
@@ -82,7 +105,7 @@
   function pickInGroup(choice) {
     cur.pend = choice; cur.hasPend = true;
     var box = root();
-    box.querySelectorAll('.q-opt').forEach(function (b, i) { b.classList.toggle('q-picked', i === choice); });
+    box.querySelectorAll('.q-opt').forEach(function (b) { b.classList.toggle('q-picked', choice != null && +b.getAttribute('data-i') === choice); });
     var idk = box.querySelector('[data-act="idk"]'); if (idk) idk.classList.toggle('q-on', choice == null);
     var ids = Object.keys(curs), n = ids.filter(function (id) { return curs[id].hasPend; }).length;
     var go = app.querySelector('[data-act="group-submit"]'); if (go) go.disabled = n < ids.length;

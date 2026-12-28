@@ -171,7 +171,7 @@
     if (q.type === 'narabe') h += '<p class="q-order" lang="ja">' + t('正确顺序：', 'Right order: ') + q.order.map(function (i) { return q.options[i]; }).join(' → ') + '</p>';
     var W = whySecs(q, c, ok, m && whyRecord(q.id) ? missWhy(q, m.y) : '');
     return h + '<div class="q-explain">' + W.h + (W.lq ? '<div class="q-sec q-sec-script">' + ckScript(q, true) + '</div>' : '') + moreSec(q, W, true) +
-      '<div class="q-acts">' + aiActs('wq-ai', q.id, ok, W.mineI) + '<span class="q-acts-r">' + noteBtn(q) + quizShareBtn(q) + favBtn(q) + '</span></div>' +
+      '<div class="q-acts">' + aiActs('wq-ai', q.id, ok, W.mineN) + '<span class="q-acts-r">' + noteBtn(q) + quizShareBtn(q) + favBtn(q) + '</span></div>' +
       (HAS_NOTES ? '<div class="q-tools">' + notesMount(q, ok) + '</div>' : '') + '</div>';
   }
   function wqAfter(li) {

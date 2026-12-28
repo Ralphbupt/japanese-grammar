@@ -37,10 +37,10 @@
   }
   function spShow() {
     var q = SP.list[SP.i % SP.list.length];
-    SP.q = q; SP.qt = Date.now(); SP.lock = false;
+    SP.q = q; SP.qt = Date.now(); SP.lock = false; SP.o = ordOf(q);
     app.innerHTML = '<div class="q-sp-top"><span class="q-sp-left">' + Math.max(0, Math.ceil((SP_MS - (Date.now() - SP.t0)) / 1000)) + '</span><div class="q-sp-bar"><span></span></div><span class="q-sp-n">✓ ' + SP.ok + '</span></div>' +
       '<div class="q-card q-sp"><p class="q-muted q-sp-type">' + esc(bi(D.types[q.type])) + '</p><div class="q-stem" lang="ja">' + stemHtml(q) + '</div>' +
-      '<ol class="q-opts q-sp-opts" lang="ja">' + q.options.map(function (o, i) { return '<li><button class="q-opt" data-act="sp-opt" data-i="' + i + '"><span class="q-num">' + (i + 1) + '</span><span class="q-otext">' + o + '</span></button></li>'; }).join('') + '</ol></div>';
+      '<ol class="q-opts q-sp-opts" lang="ja">' + optsHtml(q, SP.o, 'sp-opt') + '</ol></div>';
     spTick();
   }
   function spAnswer(choice) {
@@ -51,8 +51,8 @@
     if (ok) SP.ok++;
     SP.res.push({ id: q.id, c: choice, ok: ok });
     var opts = app.querySelectorAll('.q-sp-opts .q-opt');
-    if (opts[q.answer]) opts[q.answer].classList.add('q-ok');
-    if (!ok && opts[choice]) opts[choice].classList.add('q-bad');
+    opts[SP.o.indexOf(q.answer)].classList.add('q-ok');
+    if (!ok) opts[SP.o.indexOf(choice)].classList.add('q-bad');
     SP.i++;
     setTimeout(function () { if (SP && SP.timer) spShow(); }, ok ? 250 : 700);
   }
@@ -80,5 +80,5 @@
   }
   document.addEventListener('keydown', function (e) {
     if (!SP || !SP.timer || e.metaKey || e.ctrlKey || e.altKey || !/^[1-4]$/.test(e.key)) return;
-    if (SP.q && +e.key <= SP.q.options.length) { e.preventDefault(); spAnswer(+e.key - 1); }
+    if (SP.q && +e.key <= SP.q.options.length) { e.preventDefault(); spAnswer(SP.o[+e.key - 1]); }
   });

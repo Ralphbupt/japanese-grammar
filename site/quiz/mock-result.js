@@ -142,7 +142,7 @@
           h += '<div class="q-verdict ' + (ok ? 'q-v-ok' : 'q-v-bad') + '"><span class="q-vtext">' + (a.c == null ? t('没答', 'Not answered') : ok ? (a.g ? t('✓ 猜对了', '✓ Guessed right') : '✓ ' + t('正确', 'Correct')) : '✗ ' + t('你选了 ', 'You chose ') + (a.c + 1)) + '</span><span class="q-vtools">' + favBtn(q) + '</span></div>';
           // 为什么错了: in the review only (never while the test runs), like practice.
           // The explanation as on a practice page (whySecs): the reader's pick, the answer, the others; a reading question in its own parts.
-          var W = whySecs(qq, a.c == null ? null : a.c, ok, ok ? '' : missWhy(q, a.y)), whole = lastOfP ? wholeHtml(qq, key.passages, false) : '', acts = aiActs('m-ai', id, ok, W.mineI);
+          var W = whySecs(qq, a.c == null ? null : a.c, ok, ok ? '' : missWhy(q, a.y)), whole = lastOfP ? wholeHtml(qq, key.passages, false) : '', acts = aiActs('m-ai', id, ok, W.mineN);
           h += '<div class="q-explain">' + W.h + (whole ? '<div class="q-sec">' + whole + '</div>' : '') + (acts ? '<div class="q-acts">' + acts + '</div>' : '') + '</div></div>';
         });
       });

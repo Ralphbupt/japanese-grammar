@@ -157,7 +157,7 @@
     if (!cur || cur.mock || (SP && SP.timer) || e.target.matches('input, textarea, select') || e.metaKey || e.ctrlKey || e.altKey) return;
     if (!document.body.contains(app.querySelector('.q-card'))) return;
     var answer = curs ? pickInGroup : submit;
-    if (!cur.done && cur.q.type !== 'narabe' && /^[1-4]$/.test(e.key) && +e.key <= cur.q.options.length) answer(+e.key - 1);
+    if (!cur.done && cur.q.type !== 'narabe' && /^[1-4]$/.test(e.key) && +e.key <= cur.q.options.length) answer(shownOf(cur.q)[+e.key - 1]);
     else if (!cur.done && cur.q.type !== 'narabe' && e.key === '0') answer(null);
     else if (e.key === 'ArrowLeft' && app.querySelector('[data-act="prev"]')) { e.preventDefault(); app.querySelector('[data-act="prev"]').click(); }
     else if (e.key === 'Enter') {

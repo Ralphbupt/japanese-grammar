@@ -53,7 +53,7 @@
       '<div class="q-card">' + (ck ? ckIntro(q) : passageHtml({ passage: q.passage, blank: null }));
     group.forEach(function (g, k) {
       h += '<div class="q-sub" data-q="' + g.id + '">' + (ck ? ckSubNo(g) + ckOpts(g) : '<p class="q-subno">' + t('问题 ', 'Question ') + (k + 1) + '</p><div class="q-stem" lang="ja">' + stemHtml(g) + '</div>' +
-        '<ol class="q-opts" lang="ja">' + g.options.map(function (o, i) { return '<li><button class="q-opt" data-act="opt" data-i="' + i + '"><span class="q-num">' + (i + 1) + '</span><span class="q-otext">' + o + '</span></button></li>'; }).join('') + '</ol>') +
+        '<ol class="q-opts" lang="ja">' + optsHtml(g, ordOf(g), 'opt') + '</ol>') +
         '<div class="q-actions">' + '<button class="q-btn q-idk" data-act="idk">' + t('不会', 'I don’t know') + '</button>' + '</div>' +
         '<div class="q-feedback" aria-live="polite"></div></div>';
     });
@@ -63,7 +63,7 @@
       '<button class="q-btn q-btn-primary" data-act="group-submit" disabled>' + t('提交，看答案', 'Check my answers') + '</button></div>';
     app.innerHTML = h + tipLine(q) + '</div>';
     curs = {};
-    group.forEach(function (g) { curs[g.id] = { q: g, start: Date.now(), picked: [null, null, null, null], guess: false, done: false, root: app.querySelector('.q-sub[data-q="' + g.id + '"]') }; });
+    group.forEach(function (g) { curs[g.id] = { q: g, start: Date.now(), picked: [null, null, null, null], guess: false, done: false, o: ordOf(g), root: app.querySelector('.q-sub[data-q="' + g.id + '"]') }; });
     cur = curs[group[0].id];
     if (idx < s.i) replay(group, idx + group.length);
     toTop();
@@ -222,7 +222,7 @@
       slots[k].classList.toggle('q-filled', p !== null);
       if (p !== null) used[p] = 1;
     });
-    for (var i = 0; i < pieces.length; i++) pieces[i].disabled = !!used[i];
+    for (var i = 0; i < pieces.length; i++) pieces[i].disabled = !!used[+pieces[i].getAttribute('data-i')];
     var btn = app.querySelector('[data-act="submit"]');
     if (btn) btn.disabled = cur.picked.indexOf(null) >= 0;
   }
