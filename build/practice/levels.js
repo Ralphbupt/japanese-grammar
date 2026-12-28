@@ -125,7 +125,7 @@ async function run(site) {
       (partSrc[level] = partSrc[level] || {})[p.group] = subSrc;
       const pageMeta = p.id === "grammar" ? {
         en: { title: `JLPT ${level} Grammar Practice — ${plus(own(subQs))} Free Questions, Explained`,
-          desc: `Free JLPT ${level} grammar practice: ${own(subQs)} exam-style questions — fill in the blank, ${level === "N1" ? "" : "particles, "}sentence order (★) and text grammar — with every option explained. No sign-up.`,
+          desc: `Free JLPT ${level} grammar practice: ${own(subQs)} exam-style questions — fill in the blank, ${level === "N1" ? "" : "particles, "}sentence order (★), text grammar — every option explained. No sign-up.`,
           h1: `JLPT ${level} Grammar Practice`, crumb: `${level} Grammar practice`,
           lead: `Free ${level} grammar practice: ${own(subQs)} questions in every test format. No sign-up. Each is explained and linked to its lesson. ${updEn}`, nav: navLinks(pageId, true) },
         zh: { title: `JLPT ${level} 语法练习 - ${plus(own(subQs))} 道在线语法题，附详细解析`,
@@ -199,7 +199,7 @@ async function run(site) {
       const gaMeta = {
         en: {
           title: `JLPT ${level} Grammar Audio — All ${n} Patterns with Examples, Free`,
-          desc: `Listen to every JLPT ${level} grammar point: the pattern, its meaning in English and two example sentences with translations, read aloud. Play it all like a podcast, or one sentence at a time.`,
+          desc: `Listen to every JLPT ${level} grammar point: pattern, English meaning and two translated examples, read aloud. Play it like a podcast or line by line. Free.`,
           h1: `JLPT ${level} Grammar Audio`, crumb: `${level} Grammar audio`,
           lead: `${n} grammar points, read aloud with examples. Tap any line to start there.`,
           more: `All ${n} grammar points of the ${level} lessons, read aloud: pattern → meaning → example → translation, two examples each, with how it attaches and what it's confused with. Play it all on the way to work, or tap any line to hear just that one.`,
@@ -261,7 +261,7 @@ async function run(site) {
       const vlMeta = {
         en: {
           title: `JLPT ${level} Vocabulary List — ${n} Words from Past Tests, Audio`,
-          desc: `The ${n} words real JLPT ${level} tests have asked in the vocabulary section (2010–2026), most-tested first: reading, meaning, an example sentence with translation, all read aloud. Add any word to your word list.`,
+          desc: `The ${n} words asked in real JLPT ${level} vocabulary sections (2010–2026), most-tested first, with reading, meaning, a translated example and audio.`,
           h1: `JLPT ${level} Vocabulary List`, crumb: `${level} Vocabulary list`,
           lead: `All ${n} words the real ${level} tests have asked since 2010, most frequent first.`,
           more: `Every word the ${level} vocabulary section has tested since 2010, ${n} in all, grouped by how often it came up. Each has its reading, meaning and an example sentence, all read aloud. Start with Quick sort: one card per word, the ones you don't know go into your word list. Then play only those, like a podcast, and review them with flashcards.`,
@@ -349,7 +349,7 @@ ${ga.tracks.ja ? `<script type="application/json" id="vl-ja">${JSON.stringify({ 
       const n = rows.length, tested = rows.filter((r) => r.ex.length).length;
       const meta = {
         en: { title: `JLPT ${level} Kanji List — All ${n} Kanji with Readings & Meanings`,
-          desc: `The ${n} JLPT ${level} kanji: on'yomi and kun'yomi, meaning and three example words each, and which kanji appeared in real ${level} test vocabulary (2010–2026). Free, printable.`,
+          desc: `The ${n} JLPT ${level} kanji with on'yomi, kun'yomi, meaning and three example words each, plus which ones real ${level} tests used (2010–2026). Free, printable.`,
           h1: `JLPT ${level} Kanji List`, crumb: `${level} Kanji`,
           lead: `${n} kanji. The ${tested} that real tests have used are marked — learn those first.`,
           more: `All ${n} kanji usually listed for ${level}, each with its readings, meaning and three everyday example words. ${tested} of them appear in words the real tests have asked since 2010 — marked with the words and how often. Learn those first.`,
@@ -459,7 +459,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       const wEsc = (x) => String(x == null ? "" : x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       const meta = {
         en: { title: `JLPT ${level} Vocabulary — ${num(n)} Words in Study Order, Examples`,
-          desc: `All ${num(n)} JLPT ${level} words in the order to learn them: the ${num(askedN)} that real tests asked first, in groups of 20. Each has its reading, meaning, a definition in easy Japanese and an example sentence. Learn a few a day; they come back for review.`,
+          desc: `All ${num(n)} JLPT ${level} words in study order, the ${num(askedN)} asked on real tests first: reading, meaning, example and audio. Learn a few a day, with spaced review.`,
           h1: `JLPT ${level} Words`, crumb: `${level} Words`,
           lead: `${num(n)} words in groups of 20, the ${num(askedN)} that real tests asked first.`,
           nav: navLinks(wlId, true) },

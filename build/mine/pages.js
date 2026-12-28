@@ -152,7 +152,7 @@ kbd{font:600 .82em/1 system-ui,sans-serif;padding:.2em .45em;border:1px solid va
       const live = !!EXT_STORE_URL;
       const ICO = `<img class="ext-ico" src="${SITE_PATH}favicon-48.png" width="18" height="18" alt="jpnotes">`;   // the toolbar icon, as a picture (text would get the extension's own furigana)
       const meta = {
-        en: { title: "jpnotes Extension — JLPT Japanese Dictionary for Chrome", desc: "A free Chrome extension for reading real Japanese: hover over a word for its reading, meaning and JLPT level, get furigana only where you need it, and save words to your jpnotes word list.",
+        en: { title: "jpnotes Extension — JLPT Japanese Dictionary for Chrome", desc: "Free Chrome extension for reading Japanese: hover over a word for its reading, meaning and JLPT level, add furigana where you need it, and save words.",
           h1: "Read real Japanese with a JLPT hover dictionary", crumb: "Browser extension",
           lead: "The jpnotes extension works on any web page. Hover over a word to see its reading, meaning and JLPT level; get furigana only on the words you probably don't know; save words to your jpnotes word list. It is free, and nothing you read leaves your browser." },
         zh: { title: "jpnotes 浏览器插件 | 悬停查词、JLPT 级别、注音（Chrome）", desc: "免费的 Chrome 插件，用来读真实的日语网页：鼠标停在词上就看到读音、释义和 JLPT 级别，只给你大概不认识的词加注音，查到的词一键存进 jpnotes 生词本。",

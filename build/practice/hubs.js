@@ -282,7 +282,7 @@ ${(() => {
   {
     const withMock = ORDER5.filter((l) => quizBundles[l].mocks.length);
     if (withMock.length) hubPage("mock-test", {
-      en: { title: "JLPT Mock Test Online — Free Timed Tests, N5 to N1, Scored", desc: "Free timed JLPT mock tests from N5 to N1 in the real format, listening included: an estimated score against the pass marks and every question explained. No sign-up.", h1: "JLPT Mock Tests", crumb: "Mock tests", lead: "A full test in the real order and timing. No answers until you submit; then an estimated score per section against the pass marks." },
+      en: { title: "JLPT Mock Test Online — Free Timed Tests, N5 to N1, Scored", desc: "Free timed JLPT mock tests from N5 to N1 in the real format, listening included, with an estimated score, pass marks and every question explained. No sign-up.", h1: "JLPT Mock Tests", crumb: "Mock tests", lead: "A full test in the real order and timing. No answers until you submit; then an estimated score per section against the pass marks." },
       zh: { title: "JLPT 模拟题在线测试 - N5 到 N1 免费计时模考，交卷估分", desc: "免费 JLPT（日檢）在线模拟考：N5 到 N1，按真题结构和时间计时，含听力，交卷后估算分数、对照合格线，每道题都有解析，无需注册。", h1: "JLPT 模拟题", crumb: "模拟题", lead: "按真考的顺序和时间完整做一套。交卷前不显示答案；交卷后按科目估分，对照合格线。" },
     }, (level, L) => { const b = quizBundles[level], lv = level.toLowerCase(), cfg = QUIZ_MOCK[level];
       if (!b.mocks.length) return `<tr class="hub-soon"><th scope="row"><span class="level-tag">${level}</span></th><td colspan="2">${L("准备中", "Coming soon")}</td></tr>`;
@@ -335,7 +335,7 @@ ${(() => {
     const gaJaOn = fs.existsSync(path.join(ROOT, "questions", "grammar-audio", "src", "ja.json"));   // the 意思：日本語 switch on the level pages
     const total = gaLevels.reduce((a, l) => a + gaStats[l].n, 0);
     if (gaLevels.length) hubPage("grammar-audio", {
-      en: { title: "JLPT Grammar Audio — Free N5 to N1 Grammar Read Aloud", desc: `Listen to all ${total} JLPT grammar points from N5 to N1: each pattern, its meaning in English and two example sentences with translations, read aloud. Free, no sign-up, works on your phone.`, h1: "JLPT Grammar Audio", crumb: "Grammar audio", lead: "Choose your level. Every grammar point is read as pattern → meaning → example → translation; play a whole level like a podcast, or one lesson or one line at a time." },
+      en: { title: "JLPT Grammar Audio — Free N5 to N1 Grammar Read Aloud", desc: `Listen to all ${total} JLPT grammar points from N5 to N1: pattern, English meaning and two translated examples, read aloud. Free, no sign-up.`, h1: "JLPT Grammar Audio", crumb: "Grammar audio", lead: "Choose your level. Every grammar point is read as pattern → meaning → example → translation; play a whole level like a podcast, or one lesson or one line at a time." },
       zh: { title: "JLPT 语法听读 - N5 到 N1 语法朗读，带例句和翻译，免费", desc: `免费 JLPT 语法朗读：N5 到 N1 共 ${total} 个语法点，每个都按「语法 → 中文意思 → 例句 → 翻译」读出来，可以像播客一样连播，也能单句循环，无需注册。`, h1: "JLPT 语法听读", crumb: "语法听读", lead: "选择你的级别。每个语法点按「语法 → 意思 → 例句 → 翻译」朗读；可以整级连播，也可以只听一课、一句。" },
     }, (level, L) => { const x = gaStats[level], lv = level.toLowerCase();
       if (!x) return "";
