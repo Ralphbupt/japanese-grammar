@@ -19,7 +19,7 @@ async function run(site) {
   for (const lang of PAGE_LANGS) {
     const en = lang.code === "en", T = (zh, e) => (en ? e : zh), base = `${SITE_PATH}${lang.dir}`, v = langVariant("app", lang);
     const m = {
-      title: T("下载 jpnotes App | Windows、Mac、安卓上学日语（JLPT N5–N1）", "Download the jpnotes App — JLPT N5–N1 Study for Windows, Mac and Android"),
+      title: T("下载 jpnotes App | Windows、Mac、安卓上学日语（JLPT N5–N1）", "Download the jpnotes App — JLPT N5–N1, Windows, Mac, Android"),
       desc: T("jpnotes 的桌面和手机 App：课文、练习、听力、背单词、模拟题都能离线用，登录后和网站同步进度。", "The jpnotes app for computers and phones: lessons, practice, listening, vocabulary and mock tests that work offline and sync with the site."),
       h1: T("下载 jpnotes App（试用版）", "Download the jpnotes app (trial version)"), crumb: T("下载 App", "Download"),
       lead: T("网站上的课文、练习、听力、单词和模拟题，装在电脑或手机里，没有网络也能学。现在是试用版，遇到问题请告诉我们。", "The site's lessons, practice, listening, vocabulary and mock tests on your computer or phone, also without a connection. This is a trial version: please tell us what goes wrong."),

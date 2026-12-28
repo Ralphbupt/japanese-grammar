@@ -25,11 +25,11 @@ module.exports = {
     desc: "What を, に, で, へ, と, から and まで mean in Japanese and when to use each: を as the object marker, に vs で for place and time, with example sentences and audio.",
   },
   lesson03: {
-    en: "Japanese Verb Groups & ます-form (masu form) Conjugation | JLPT N5",
+    en: "Japanese Verb Groups & ます-form (masu form) Conjugation | N5",
     zh: "日语动词三类分类与ます形变形规则 | JLPT N5 语法",
   },
   lesson04: {
-    en: "て形 (Te-Form) Rules & Chart — How to Make the Japanese Te Form | N5",
+    en: "て形 (Te-Form) Rules & Chart — How to Make the Te Form | N5",
     zh: "て形变形规则与音便对照表 | JLPT N5 日语语法",
   },
   lesson05: {
@@ -50,12 +50,12 @@ module.exports = {
     zh: "い形容词・な形容词活用与比较句 | JLPT N5 日语语法",
   },
   lesson09: {
-    en: "と, ば, たら (to / ba form) — How to Say “If” in Japanese | JLPT N5",
+    en: "と, ば, たら (to / ba form) — How to Say “If” in Japanese | N5",
     zh: "と和ば的区别 — 日语条件句详解（含例句）| JLPT N5",
     desc: "How to say “if” in Japanese with と, ば and たら: how to make the ba-form, when と means “whenever”, and how the three conditionals differ, with examples.",
   },
   lesson10: {
-    en: "たら vs なら (tara vs nara) — Japanese Conditionals Explained | N5",
+    en: "たら vs なら (tara vs nara) — Japanese Conditionals | JLPT N5",
     zh: "たら和なら的区别 — と・ば・たら・なら 条件句总结 | JLPT",
     desc: "The tara-form and なら in Japanese: how to conjugate たら, when なら means “if that's the case”, and a chart comparing と, ば, たら and なら, with common mistakes.",
   },
@@ -65,7 +65,7 @@ module.exports = {
     desc: "Potential vs passive form in Japanese (可能形 vs 受身形): why both use 〜られる, how to tell them apart in context, and particles が vs を / に.",
   },
   lesson12: {
-    en: "Volitional Form (ou/you) & つもり (tsumori) — Intentions | JLPT N5",
+    en: "Volitional Form (ou/you) & つもり (tsumori) — Intentions | N5",
     zh: "意向形（よう/おう）・つもり・たい 用法 | JLPT N5 语法",
   },
   lesson13: {
@@ -94,7 +94,7 @@ module.exports = {
     zh: "使役形（させる）变形规则与用法 | JLPT N4 日语语法",
   },
   lesson19: {
-    en: "受身形 Passive vs Causative-Passive (rareru / saserareru) | JLPT N4",
+    en: "受身形 Passive vs Causative-Passive (rareru / saserareru) | N4",
     zh: "受身形与使役受身形（させられる）详解 | JLPT N4 语法",
   },
   lesson20: {
@@ -136,7 +136,7 @@ module.exports = {
     zh: "谦让语入门・させていただきます 用法 | JLPT N4 敬语",
   },
   lesson29: {
-    en: "Business Japanese Keigo — Phone, Email & Meeting Phrases | JLPT",
+    en: "Business Japanese Keigo — Phone, Email & Meeting Phrases",
     zh: "商务日语敬语实用 — 电话・邮件・会议常用表达 | JLPT 敬语",
   },
   lesson30: {
@@ -494,7 +494,7 @@ module.exports = {
     level: "N5",
   },
   "japanese-alphabet": {
-    en: "Japanese Alphabet: Hiragana & Katakana Charts with Romaji and Audio",
+    en: "Japanese Alphabet: Hiragana & Katakana Charts with Audio",
     zh: "日语字母表：平假名、片假名、汉字有什么区别，各用在哪里",
     desc: "The Japanese alphabet explained: hiragana and katakana charts with romaji and audio for every row, dakuten and combined sounds, how kanji fit in, the rules for small っ, long vowels and は / へ / を, and how to learn kana in two weeks.",
     descZh: "日语没有一个字母表，而是平假名、片假名、汉字三种文字一起用：它们各是什么、怎么分工、为什么一句话里三种都有，促音长音和助词は・へ・を的读法，以及两周记住假名的方法。",
@@ -515,42 +515,42 @@ module.exports = {
     level: "JLPT",
   },
   "jlpt-test-tips": {
-    en: "JLPT Test Tips (N5–N1) — Which Tricks Work on Real Past Papers",
+    en: "JLPT Test Tips — Which Tricks Work on Real Past Papers",
     zh: "JLPT 做题技巧（N5–N1）— 哪些技巧在真题里真的灵",
     desc: "The JLPT test-taking tricks you hear most, checked level by level (N5 to N1) against 2010–2026 past papers: which work (pick the apology, follow まず), which don't (options with 必ず are wrong), and what to guess.",
     descZh: "最常听到的 JLPT 做题技巧，按 N5–N1 每个级别用 2010–2026 年真题核对：道歉的选项要选、听「まず」……哪些真灵、哪些不灵（带「必ず」的选项大多错），排序题★、阅读、听力的做法和不会时猜哪个。",
     level: "JLPT",
   },
   "ai-japanese-speaking-prompts": {
-    en: "ChatGPT & Gemini Prompts for Japanese Speaking Practice (N5–N1)",
+    en: "ChatGPT & Gemini Prompts for Japanese Speaking Practice",
     zh: "用 ChatGPT、Gemini 练日语口语的提示词 — 可直接复制，按 JLPT 级别",
     desc: "Six copy-paste prompts that turn ChatGPT voice or Gemini Live into a Japanese speaking partner at your JLPT level: everyday talk, role-play scenes, finding missing expressions, grammar practice, one-minute talks, and a recap for your notes.",
     descZh: "6 段可以直接复制的提示词，把 ChatGPT 语音、Gemini Live 变成按你 JLPT 级别说话的日语口语陪练：日常对话、场景角色扮演、找出缺的表达、把语法说出口、连着说一分钟、整理成笔记，附每天 15 分钟的练法。",
     level: "JLPT",
   },
   "jlpt-listening-tips": {
-    en: "JLPT Listening Tips — How to Answer Each Question Type (N5–N1)",
+    en: "JLPT Listening Tips — How to Answer Each Question Type",
     zh: "JLPT 听力技巧 — 各题型怎么听、先看什么、常见陷阱（N5–N1）",
     desc: "How to answer every JLPT listening item type, N5 to N1: what to read before the audio, what to listen for, the usual traps, and how to practise.",
     descZh: "JLPT 听力各题型怎么做：课题理解、要点理解、概要理解、发话表现、即时应答、综合理解，听前看什么、听什么、常见陷阱和练习方法。",
     level: "JLPT",
   },
   "jlpt-reading-tips": {
-    en: "JLPT Reading Tips — Time per Passage & How to Find the Answer (N5–N1)",
+    en: "JLPT Reading Tips — Time per Passage & Finding the Answer",
     zh: "JLPT 阅读技巧 — 时间分配、先看题还是先看文章、常见陷阱（N5–N1）",
     desc: "How to answer every JLPT reading item type, N5 to N1: time per passage, question first or passage first, where the answer hides, and the usual traps.",
     descZh: "JLPT 阅读各题型怎么做：每篇文章花多少时间、先看题还是先看文章、答案藏在哪里、信息检索怎么找、常见陷阱。",
     level: "JLPT",
   },
   "jlpt-vocabulary-grammar-tips": {
-    en: "JLPT Vocabulary & Grammar Tips (N5–N1) — Kanji, Usage, Sentence Order",
+    en: "JLPT Vocabulary & Grammar Tips — Kanji, Usage, Word Order",
     zh: "JLPT 文字词汇与语法技巧 — 读音陷阱、用法题、排序题★（N5–N1）",
     desc: "How to answer JLPT vocabulary and grammar items, N5 to N1: kanji reading traps, usage questions, choosing the grammar form, and the ★ sentence-order item.",
     descZh: "JLPT 文字词汇和语法各题型怎么做：汉字读音的浊音促音长音陷阱、用法题、语法形式判断、排序题★的解法和时间分配。",
     level: "JLPT",
   },
   "jlpt-score-calculator": {
-    en: "JLPT Score Calculator — Estimate Your N1–N5 Score & Pass/Fail",
+    en: "JLPT Score Calculator — Estimate Your N1–N5 Score, Pass/Fail",
     zh: "JLPT 估分器 — 按答对题数估算 N1–N5 分数，看能不能过",
     desc: "Enter how many questions you got right in each part and see your estimated JLPT section scores, total and pass/fail, with every section minimum. N1 to N5.",
     descZh: "填上每部分答对的题数，估算 JLPT N1–N5 各科分数、总分，以及是否过总分线和单科线。考完对答案、做模拟题都能用。",
@@ -592,7 +592,7 @@ module.exports = {
     level: "N5",
   },
   "jlpt-december-2026": {
-    en: "JLPT December 2026: Results Date, Pass Marks & Score Calculator",
+    en: "JLPT December 2026: Results Date, Pass Marks & Calculator",
     zh: "2026年12月JLPT — 出成绩时间、合格线、估分",
     desc: "The December 6, 2026 JLPT is over: results go online in late January 2027. Result dates for Japan and overseas, pass marks for N5–N1, a score calculator, and the next test.",
     descZh: "2026 年 12 月 6 日 JLPT 已考完：成绩 2027 年 1 月下旬可以上网查。日本国内和海外的出分时间、各级别合格线、估分器，以及下一场考试。",
@@ -619,14 +619,14 @@ module.exports = {
     level: "N5",
   },
   "kara-vs-node": {
-    en: "から vs ので (kara vs node) — Difference & Usage Explained | JLPT N5",
+    en: "から vs ので (kara vs node) — Difference & Usage | JLPT N5",
     zh: "から和ので的区别 — 用法总结、判断方法与自测题",
     desc: "から vs ので (kara vs node): subjective vs objective reasons, politeness, commands vs requests, 〜からです and んです. Clear rules, examples and a self-test.",
     descZh: "から和ので的区别：主观与客观理由、礼貌程度、能否接命令和请求、〜からです、ので与んです。附判断流程和自测题。",
     level: "N5",
   },
   "to-ba-tara-nara": {
-    en: "と・ば・たら・なら (to, ba, tara, nara) — Japanese Conditionals | JLPT N4",
+    en: "と・ば・たら・なら (to, ba, tara, nara) — Japanese Conditionals",
     zh: "と・ば・たら・なら的区别 — 四种条件用法总结与自测题",
     desc: "と, ば, たら, なら compared: which take requests, rules vs one-off events, なら for advice, たら for \"when\", plus a decision flow and a self-test.",
     descZh: "と・ば・たら・なら四种条件的区别：能否接请求、规律与一次性、なら给建议、たら表示之后。附判断流程和自测题。",
@@ -675,7 +675,7 @@ module.exports = {
     level: "N4/N3",
   },
   "japanese-conjunctions": {
-    en: "Japanese Conjunctions List by JLPT Level (N5–N1) — dakara, sorede",
+    en: "Japanese Conjunctions List by JLPT Level — dakara, sorede",
     zh: "日语接续词用法与区别 — N5到N1按级别整理（だから・それで・そこで・すると）",
     desc: "Japanese conjunctions list by JLPT level: dakara vs sorede, sokode, suruto, shikashi vs demo, jitsu wa, kou shite — meanings, example pairs, a summary table and a quiz.",
     descZh: "日语接续词按 N5–N1 级别整理：だから和それで、そこで、すると、しかし和でも的区别，含义、例句、按功能总表和自测题，对应 JLPT 文章の文法。",

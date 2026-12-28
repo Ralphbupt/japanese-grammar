@@ -124,7 +124,7 @@ async function run(site) {
         passages: Object.fromEntries(Object.entries(practice.passages || {}).filter(([id]) => pIds.has(id))) });
       (partSrc[level] = partSrc[level] || {})[p.group] = subSrc;
       const pageMeta = p.id === "grammar" ? {
-        en: { title: `JLPT ${level} Grammar Practice — ${plus(own(subQs))} Free Questions with Explanations`,
+        en: { title: `JLPT ${level} Grammar Practice — ${plus(own(subQs))} Free Questions, Explained`,
           desc: `Free JLPT ${level} grammar practice: ${own(subQs)} exam-style questions — fill in the blank, ${level === "N1" ? "" : "particles, "}sentence order (★) and text grammar — with every option explained. No sign-up.`,
           h1: `JLPT ${level} Grammar Practice`, crumb: `${level} Grammar practice`,
           lead: `Free ${level} grammar practice: ${own(subQs)} questions in every test format. No sign-up. Each is explained and linked to its lesson. ${updEn}`, nav: navLinks(pageId, true) },
@@ -133,7 +133,7 @@ async function run(site) {
           h1: `JLPT ${level} 语法练习`, crumb: `${level} 语法练习`,
           lead: `免费 ${level} 语法练习，${own(subQs)} 道题，覆盖全部题型，不用注册。每题都有解析，并链到对应的课文。${updZh}`, nav: navLinks(pageId, false) },
       } : reading ? {
-        en: { title: `JLPT ${level} Reading Practice — ${pIds.size} Free Passages with Translations`,
+        en: { title: `JLPT ${level} Reading Practice — ${pIds.size} Free Passages, Translated`,
           desc: `Free JLPT ${level} reading practice: ${pIds.size} original passages in every test format, with full translations and every option explained. No sign-up.`,
           h1: `JLPT ${level} Reading Practice`, crumb: `${level} Reading`,
           lead: `Free ${level} reading practice: ${pIds.size} original passages in every test format. No sign-up. Each has a full translation, and every question is explained. ${updEn}`, nav: navLinks(pageId, true) },
@@ -142,7 +142,7 @@ async function run(site) {
           h1: `JLPT ${level} 阅读练习`, crumb: `${level} 阅读`,
           lead: `免费 ${level} 阅读练习，${pIds.size} 篇原创文章，覆盖全部题型，不用注册。每篇都有全文翻译，每题都有解析。${updZh}`, nav: navLinks(pageId, false) },
       } : {
-        en: { title: `JLPT ${level} Vocabulary Practice — ${plus(own(subQs))} Free Kanji & Word Questions`,
+        en: { title: `JLPT ${level} Vocabulary Practice — ${plus(own(subQs))} Free Kanji & Word Quizzes`,
           desc: `Free JLPT ${level} vocabulary practice: ${own(subQs)} exam-style questions on kanji readings, writing and word use, with every option explained. No sign-up.`,
           h1: `JLPT ${level} Vocabulary Practice`, crumb: `${level} Vocabulary`,
           lead: `Free ${level} vocabulary practice: ${own(subQs)} questions on kanji readings, writing and word choice. No sign-up. Every option is explained. ${updEn}`, nav: navLinks(pageId, true) },
@@ -198,7 +198,7 @@ async function run(site) {
       ga.words = await pageWords(gaId, ga.items);
       const gaMeta = {
         en: {
-          title: `JLPT ${level} Grammar Audio — All ${n} Patterns with Example Sentences, Free`,
+          title: `JLPT ${level} Grammar Audio — All ${n} Patterns with Examples, Free`,
           desc: `Listen to every JLPT ${level} grammar point: the pattern, its meaning in English and two example sentences with translations, read aloud. Play it all like a podcast, or one sentence at a time.`,
           h1: `JLPT ${level} Grammar Audio`, crumb: `${level} Grammar audio`,
           lead: `${n} grammar points, read aloud with examples. Tap any line to start there.`,
@@ -260,7 +260,7 @@ async function run(site) {
         `<button type="button" class="vl-add" data-w="${gaEsc(it.term)}" data-r="${gaEsc(it.r)}" data-m="${gaEsc(it.mean[en ? "en" : "zh"])}" aria-pressed="false">${en ? "＋ Word list" : "＋ 生词本"}</button></p>`;
       const vlMeta = {
         en: {
-          title: `JLPT ${level} Vocabulary List — ${n} Words from Real Past Tests, with Audio`,
+          title: `JLPT ${level} Vocabulary List — ${n} Words from Past Tests, Audio`,
           desc: `The ${n} words real JLPT ${level} tests have asked in the vocabulary section (2010–2026), most-tested first: reading, meaning, an example sentence with translation, all read aloud. Add any word to your word list.`,
           h1: `JLPT ${level} Vocabulary List`, crumb: `${level} Vocabulary list`,
           lead: `All ${n} words the real ${level} tests have asked since 2010, most frequent first.`,
@@ -458,7 +458,7 @@ window.addEventListener('hashchange',function(){var m=decodeURIComponent(locatio
       const num = (x) => x.toLocaleString("en-US");
       const wEsc = (x) => String(x == null ? "" : x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
       const meta = {
-        en: { title: `JLPT ${level} Vocabulary — ${num(n)} Words in Study Order, with Examples`,
+        en: { title: `JLPT ${level} Vocabulary — ${num(n)} Words in Study Order, Examples`,
           desc: `All ${num(n)} JLPT ${level} words in the order to learn them: the ${num(askedN)} that real tests asked first, in groups of 20. Each has its reading, meaning, a definition in easy Japanese and an example sentence. Learn a few a day; they come back for review.`,
           h1: `JLPT ${level} Words`, crumb: `${level} Words`,
           lead: `${num(n)} words in groups of 20, the ${num(askedN)} that real tests asked first.`,
@@ -652,11 +652,11 @@ ${WR.map((p, i) => `<li data-g="${wrUse(p) ? "use" : "essay"}"><a href="#${p.id.
     // A set with a name of its own (quiz.js setName() shows it instead of "第 N 套").
     const MOCK_NAMES = { 3: { zh: "第 3 套 · 考前冲刺", en: "Test 3 · Final sprint" } };
     const setsFor = (code) => JSON.stringify(sets.map((x, i) => ({ ...x, src: x.src[code], key: x.key[code], sections: secsOf[i], ...(MOCK_NAMES[x.n] ? { title: MOCK_NAMES[x.n][code === "zh" ? "zh" : "en"] } : {}) }))).replace(/'/g, "\\u0027");
-    // "2 Free Full Exams, 140 Min, Scored out of 180": count, the whole timing (listening included) and the score.
+    // "3 Free Full-Length Timed Tests, Scored" (60 characters at most in all); the Chinese title also has the minutes.
     const mockMin = mocks[0].test.sections.reduce((a, x) => a + (x.minutes || 0), 0);
     const mockFull = mocks.every(({ test }) => test.sections.some((x) => x.listening));
     const mockTitle = (en) => en
-      ? `${mocks.length} Free ${mockFull ? "Full " : ""}Exam${mocks.length > 1 ? "s" : ""}, ${mockMin} Min Timed, Scored /180`
+      ? `${mocks.length} Free ${mockFull ? "Full-Length " : ""}Timed Test${mocks.length > 1 ? "s" : ""}, Scored`
       : `${mocks.length} 套${mockFull ? "完整" : ""}模拟（共 ${mockMin} 分钟，计时估分${hasCk ? "，含听力" : ""}）`;
     const mockMeta = {
       en: {

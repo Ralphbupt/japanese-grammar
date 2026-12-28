@@ -87,7 +87,7 @@ function run(site) {
     const totalPoints = lessons.reduce((sum, l) => sum + (l.cleanPoints || []).length, 0);
     const ovMeta = {
       en: {
-        title: `JLPT ${level} Grammar — ${lessons.length} Free Lessons, ${totalPoints}+ Grammar Points with Examples`,
+        title: `JLPT ${level} Grammar — ${lessons.length} Free Lessons, ${totalPoints}+ Points Explained`,
         desc: `Every JLPT ${level} grammar point in ${lessons.length} free lessons: conjugation, meaning, examples with audio, comparisons of confusable grammar, and practice questions.`,
         name: `JLPT ${level} Grammar`, home: "jpnotes.dev", keywords: `JLPT ${level} grammar, ${level} grammar list, JLPT ${level} grammar points, ${level} Japanese grammar lessons`,
       },
