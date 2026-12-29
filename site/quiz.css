@@ -1006,6 +1006,13 @@ body.quiz-busy .q-head-sync { display: none; }
 .q-rs-acts { justify-content: flex-start; gap: .6rem; margin-top: .9rem; }
 .q-rs-card.q-summary > .q-score { margin-top: .2rem; }
 /* the sign-in card: white, the totals as three figures */
+/* 你是怎么找到这里的？ — asked once under a newcomer's first result (quiz/came.js) */
+.q-came { padding: .8rem 1rem .9rem 1.4rem; border: 1px solid var(--border); border-radius: var(--radius-xl, 12px); background: var(--card-bg); }
+.q-came-h { display: flex; align-items: center; justify-content: space-between; }
+.q-came-x { min-width: 44px; min-height: 36px; border: 0; background: none; color: var(--text-muted); font: inherit; cursor: pointer; }
+.q-came-b { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .4rem; }
+.q-came-b .q-btn { margin: 0; }
+.q-came-ty { margin: .2rem 0; color: var(--text-muted); }
 .sg.sg-v2 { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .8rem 1.6rem; margin: 0; padding: 1rem 1.4rem; background: var(--card-bg); }
 .sg-v2 p { margin: 0; }
 .sg-v2 .sg-s { margin-top: .15rem; font-size: .9rem; color: var(--text-muted); }

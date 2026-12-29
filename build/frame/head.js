@@ -90,6 +90,12 @@ const LANG_REDIRECT_JS = `(function(){
   var alt = want !== page && html.getAttribute('data-alt-' + want);
   // A board thread (/discuss/?t=<id>) exists in one language only: stay on its board.
   if (/\\/discuss\\/$/.test(location.pathname) && /[?&]t=/.test(location.search)) alt = null;
+  // The new page's referrer will be this one: keep where the reader really came from (analytics.js; not in Europe, where it asks first).
+  if (alt) try {
+    var r = document.referrer, u = location.search.slice(1).split('&').filter(function(x) { return /^utm_/.test(x); }).join('&');
+    if (r.split('/')[2] === location.host) r = '';
+    if ((r || u) && !/^(Europe|Atlantic)\\//.test(Intl.DateTimeFormat().resolvedOptions().timeZone || '')) sessionStorage.setItem('jp_ent', JSON.stringify({ r: r, q: u }));
+  } catch(e) {}
   if (alt) location.replace(alt + location.search + location.hash);   // keep ?utm_… for GA
 })();`;
 

@@ -20,6 +20,7 @@ const PARTS = [
   "answer",           // AI, submitting, the explanation after an answer
   "wrong-questions",  // /wrong-questions/
   "done",             // saved questions, everything answered
+  "came",             // a newcomer is asked once how they found the site
   "result",           // the end of a set
   "challenge",        // ?play=chal
   "sprint",           // ?play=speed

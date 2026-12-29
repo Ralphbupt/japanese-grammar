@@ -239,7 +239,7 @@
     }
     h += '<div class="q-actions q-rs-acts">' + (first ? retryB + nextB : nextB + retryB) +
       (chal && spPool().length >= 8 ? '<button class="q-btn" data-act="sp-intro">⚡ ' + t('60 秒速答', '60-second sprint') + '</button>' : '') + '</div></section>' +
-      (chal ? syncHint('set') : signCard());
+      (chal ? syncHint('set') : signCard()) + cameLine();
     // Every question of the set, right ones too, each with its answer and explanation one tap
     // away (until 2026-12-18 only the misses were listed; aileen and a reader both looked for
     // "the ones I just did" and found nothing).

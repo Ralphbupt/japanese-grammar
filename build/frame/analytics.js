@@ -84,6 +84,32 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
     return false;
   }
 
+  // Where the reader came from (2026-12-29), kept for this tab: ent = { r: the other site's address, q: its utm_… , s: 1 once a hit
+  // has told it }. LANG_REDIRECT_JS writes it too, before it leaves the page. Without it a fifth of the "direct" newcomers were
+  // readers whose first page had gone before its page_view.
+  // (No backslashes in these regexes: this script sits in a template literal.)
+  var inApp = ([['doubao', /doubao/i], ['wecom', /wxwork/i], ['wechat', /MicroMessenger/], ['qq', /[ ;)]QQ[/]|MQQBrowser/],
+        ['tiktok', /musical_ly|TikTok/], ['douyin', /aweme|BytedanceWebview|NewsArticle|TTWebView/], ['quark', /Quark[/]/], ['uc', /UCBrowser/],
+        ['baidu', /baiduboxapp/], ['xiaohongshu', /xhsdiscover/], ['weibo', /Weibo/], ['zhihu', /ZhihuHybrid/], ['dingtalk', /DingTalk/], ['feishu', /Lark|Feishu/],
+        ['line', / Line[/]/], ['facebook', /FBAN|FBAV|FB_IAB/], ['instagram', /Instagram/], ['threads', /Barcelona/], ['x', /Twitter/], ['kakaotalk', /KAKAOTALK/i],
+        ['naver', /NAVER[(]inapp/], ['zalo', /Zalo/], ['discord', /Discord/], ['telegram', /Telegram/], ['snapchat', /Snapchat/], ['google-app', /GSA[/]/]]
+        .filter(function(a) { return a[1].test(ua); })[0] || [''])[0];
+  var ent = null; try { ent = JSON.parse(sessionStorage.getItem('jp_ent')); } catch (e) {}
+  function keepEnt() { try { sessionStorage.setItem('jp_ent', JSON.stringify(ent)); } catch (e) {} }
+  function withQ(u, q) { var h = u.indexOf('#'), f = h < 0 ? '' : u.slice(h); u = h < 0 ? u : u.slice(0, h); return u + (u.indexOf('?') < 0 ? '?' : '&') + q + f; }
+  (function() {
+    var r = document.referrer; if (r && r.split('/')[2] === location.host) r = '';
+    var u = location.search.slice(1).split('&').filter(function(x) { return /^utm_/.test(x); }).join('&');
+    if ((r || u) && !(ent && ent.r === r && ent.q === u)) { ent = { r: r, q: u }; keepEnt(); }
+  })();
+  // An app's own browser: the address keeps the source, so the page still says it when it is opened in Safari or Chrome, or sent on.
+  function tagAddress() {
+    var web = inApp || /; wv[)]/.test(ua) || (/iPhone|iPad/.test(ua) && !/Safari[/]/.test(ua) && !navigator.standalone);
+    if (!web || /[?&](utm_|sh=|gclid=|fbclid=)/.test(location.search)) return;
+    var tag = ent && ent.q || (inApp && !(ent && ent.r) ? 'utm_source=' + inApp + '.inapp&utm_medium=referral' : '');
+    if (tag) try { history.replaceState(history.state, '', withQ(location.href, tag)); } catch (e) {}
+  }
+
   var seq = 0, pageId = rnd(), started = false, queue = [];
   // Engagement time (_et): only while the tab is visible AND its window has
   // focus, and only up to IDLE after the last scroll / pointer / key / touch /
@@ -125,22 +151,20 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
       // must not take jpnotes.dev itself as the session's source (a session
       // restarted after 30 min on an internal link came out as "(not set)":
       // ~6% of sessions, 11-18…25). gtag marks these the same way.
-      if (document.referrer.split('/')[2] === location.host) q['ep.ignore_referrer'] = 'true';
+      if (document.referrer.split('/')[2] === location.host) {
+        // The page the reader arrived on was gone before it could send (the jump to /zh/, a quick tap): its source counts here.
+        if (ent && !ent.s && (ent.r || ent.q)) { if (ent.r) q.dr = ent.r; else delete q.dr; if (ent.q && !/[?&]utm_/.test(q.dl)) q.dl = withQ(q.dl, ent.q); }
+        else q['ep.ignore_referrer'] = 'true';
+      }
     }
     // Apps that open links in their own browser (WeChat, Douyin, Doubao, LINE …) send
     // no referrer, so GA files those readers under "direct". Name the app as the
     // referrer instead (wechat.inapp …): GA then reports it as the source, and the
     // admin's channel table groups *.inapp. Only when nothing else names a source.
-    // (No backslashes in these regexes: this script sits in a template literal.)
     else if (seq === 1 && !/[?&](utm_|sh=|gclid=|fbclid=)/.test(location.search)) {
-      var ua = navigator.userAgent, app = [['doubao', /doubao/i], ['wecom', /wxwork/i], ['wechat', /MicroMessenger/], ['qq', /[ ;)]QQ[/]|MQQBrowser/],
-        ['tiktok', /musical_ly|TikTok/], ['douyin', /aweme|BytedanceWebview|NewsArticle|TTWebView/], ['quark', /Quark[/]/], ['uc', /UCBrowser/],
-        ['baidu', /baiduboxapp/], ['xiaohongshu', /xhsdiscover/], ['weibo', /Weibo/], ['zhihu', /ZhihuHybrid/], ['dingtalk', /DingTalk/], ['feishu', /Lark|Feishu/],
-        ['line', / Line[/]/], ['facebook', /FBAN|FBAV|FB_IAB/], ['instagram', /Instagram/], ['threads', /Barcelona/], ['kakaotalk', /KAKAOTALK/i],
-        ['naver', /NAVER[(]inapp/], ['zalo', /Zalo/], ['discord', /Discord/], ['telegram', /Telegram/], ['snapchat', /Snapchat/], ['google-app', /GSA[/]/]]
-        .filter(function(a) { return a[1].test(ua); })[0];
-      if (app) q.dr = 'https://' + app[0] + '.inapp/';
+      if (inApp) q.dr = 'https://' + inApp + '.inapp/';
     }
+    if (seq === 1 && ent && !ent.s) { ent.s = 1; keepEnt(); }
     if (debug) q._dbg = 1;
     if (KEY_EVENTS.indexOf(name) >= 0) q._c = 1;
     // Which theme the page is actually shown in (auto resolved through the
@@ -188,7 +212,10 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
     started = true;
     var extra = {};
     if (firstVisit) extra._fv = 1;
+    // A newcomer nothing is known of is asked once, after the first set (site/quiz/came.js).
+    if (firstVisit && !(ent && (ent.r || ent.q)) && !inApp && !/[?&](utm_|sh=|gclid=|fbclid=)/.test(location.search)) store('jp_came', 'ask');
     send('page_view', {}, extra);
+    tagAddress();
     queue.forEach(function(e) { send(e[0], e[1], { _et: takeEngaged() }); });
     queue = null;
     // Report foreground time when the page is hidden or left.

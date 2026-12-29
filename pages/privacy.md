@@ -1,13 +1,13 @@
 # 隐私政策||Privacy Policy
 
 :::zh
-最后更新：2026 年 12 月 27 日
+最后更新：2026 年 12 月 29 日
 
 jpnotes.dev 是一个人维护的日语学习网站：课文、练习和「问 AI」免费，AI 口语陪练收费（见[价格](/pricing/)）。这一页集中说明本站收集什么、为什么收集、存在哪里、你可以怎么删除。各功能更细的说明在[关于页](/about/)对应的小节里。有任何问题，请写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Last updated: 27 December 2026
+Last updated: 29 December 2026
 
 jpnotes.dev is a Japanese study site run by one person: lessons, practice and Ask AI are free, AI speaking practice is paid (see [pricing](/pricing/)). This page sets out what the site collects, why, where it is kept and how to delete it. Each feature is described in more detail in the matching section of the [About page](/about/). Questions: hello@jpnotes.dev.
 :::
@@ -26,14 +26,14 @@ The site is run by jpnotes, an individual operator, who decides how this data is
 
 :::zh
 - **学习进度、设置、生词本、本机笔记**都存在你自己浏览器的 localStorage 里，本站服务器收不到。清除浏览器数据就会删除。
-- **访问统计**：本站用 Google Analytics 4 统计页面浏览和功能使用（比如答了多少题、点了哪个按钮），用来改进网站。它会在浏览器里存一个随机编号的 Cookie（`_ga`），不包含你的姓名或邮箱。在欧洲（按浏览器时区判断）访问时，页面底部会先问你同不同意，同意之前不发送统计。任何人都可以在「账号与设置」→「访问统计」里随时关闭或打开；在任意页面网址后加 `?ga_off` 打开一次也能关闭，`?ga_on` 恢复。本站还使用不设 Cookie 的 Cloudflare Web Analytics。
+- **访问统计**：本站用 Google Analytics 4 统计页面浏览和功能使用（比如答了多少题、点了哪个按钮），用来改进网站。也会记下你是从哪个网站或 App 来的（比如 Google、Threads）；看不出来源的新读者，做完第一组题后会被问一次「你是怎么找到这里的」，可以不答，点了只记录选的那一项。在 App 自带的浏览器里打开本站时，网址后面会带上来源（如 `utm_source=threads`），换到别的浏览器打开也认得出。它会在浏览器里存一个随机编号的 Cookie（`_ga`），不包含你的姓名或邮箱。在欧洲（按浏览器时区判断）访问时，页面底部会先问你同不同意，同意之前不发送统计。任何人都可以在「账号与设置」→「访问统计」里随时关闭或打开；在任意页面网址后加 `?ga_off` 打开一次也能关闭，`?ga_on` 恢复。本站还使用不设 Cookie 的 Cloudflare Web Analytics。
 - **功能实验**：为了比较两种设计哪个更好用，页面会随机分组并在浏览器里记住分组（`jp_ab`），只发送匿名的计数（看到了哪一组、答了几题），不含任何个人标识。
 - **服务器日志**：网站和接口运行在 Cloudflare 上，本站关闭了请求日志。Cloudflare 作为基础设施会处理 IP 地址等网络信息，见其[隐私政策](https://www.cloudflare.com/privacypolicy/)。
 :::
 
 :::en
 - **Progress, settings, word list and notes kept on this device** live in your browser's localStorage; the site's server never receives them. Clearing your browser data deletes them.
-- **Analytics**: the site uses Google Analytics 4 to count page views and feature use (questions answered, buttons pressed) so it can be improved. It stores a cookie with a random number (`_ga`), not your name or email. Readers in Europe (judged by the browser's time zone) are asked first in a bar at the bottom of the page, and nothing is sent until they agree. Anyone can switch it off or on at any time under Account & settings → Analytics; opening any page once with `?ga_off` added to the address also switches it off, and `?ga_on` back on. The site also uses Cloudflare Web Analytics, which sets no cookies.
+- **Analytics**: the site uses Google Analytics 4 to count page views and feature use (questions answered, buttons pressed) so it can be improved. It also records which site or app you came from (Google or Threads, for example); a new reader whose source is unknown is asked once, after the first practice set, how they found the site — answering is optional, and only the choice tapped is recorded. When the site is opened in an app's own browser, the address keeps the source (such as `utm_source=threads`), so it is still known if the page is opened in another browser. It stores a cookie with a random number (`_ga`), not your name or email. Readers in Europe (judged by the browser's time zone) are asked first in a bar at the bottom of the page, and nothing is sent until they agree. Anyone can switch it off or on at any time under Account & settings → Analytics; opening any page once with `?ga_off` added to the address also switches it off, and `?ga_on` back on. The site also uses Cloudflare Web Analytics, which sets no cookies.
 - **Experiments**: to compare two designs, pages put each browser in a random group and remember it (`jp_ab`); only anonymous counts are sent (which group was shown, how many questions were answered), with no personal identifier.
 - **Server logs**: the site and its APIs run on Cloudflare with request logging turned off. As the infrastructure provider, Cloudflare processes network data such as IP addresses; see its [privacy policy](https://www.cloudflare.com/privacypolicy/).
 :::
