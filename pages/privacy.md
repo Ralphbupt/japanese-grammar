@@ -1,13 +1,13 @@
 # 隐私政策||Privacy Policy
 
 :::zh
-最后更新：2026 年 12 月 29 日
+最后更新：2026 年 12 月 30 日
 
 jpnotes.dev 是一个人维护的日语学习网站：课文、练习和「问 AI」免费，AI 口语陪练收费（见[价格](/pricing/)）。这一页集中说明本站收集什么、为什么收集、存在哪里、你可以怎么删除。各功能更细的说明在[关于页](/about/)对应的小节里。有任何问题，请写信到 hello@jpnotes.dev。
 :::
 
 :::en
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 jpnotes.dev is a Japanese study site run by one person: lessons, practice and Ask AI are free, AI speaking practice is paid (see [pricing](/pricing/)). This page sets out what the site collects, why, where it is kept and how to delete it. Each feature is described in more detail in the matching section of the [About page](/about/). Questions: hello@jpnotes.dev.
 :::
@@ -120,6 +120,8 @@ Signing in is optional (a Google account or an email code). Once signed in, the 
 - **出错记录**：只有程序出错的位置、错误种类和程序自己的提示，没有你写的内容，和使用统计一起发送，关掉统计就不发。写反馈时可以自己选择附上。
 - **检查更新**：App 每半天读一次本站的版本文件，请求里不带任何关于你的信息。App 里显示的「设备码」在本机随机生成，不会自动发送。
 - **AI 讲解**：在 App 里要先登录。服务器会核对登录状态，并按账号数当天问了几次；其他和网站一样。
+- **翻译**：要先登录，每个账号每天 5 次。图片会发给 AI 服务商（Cloudflare 或 Anthropic）识别和翻译，我们不保存；输入的文字也一样。最近的翻译结果只存在你的设备上，可以随时清空。请不要发送证件、银行卡等个人信息。
+- **你是怎么找到这里的**：做完第一组题后，App 会问一次，可以不答；点了只在使用统计里记下选的那一项。
 - **麦克风**：只在你开始口语练习或设备检查时使用。
 :::
 
@@ -133,6 +135,8 @@ The phone and computer app is a trial version for now, from the [download page](
 - **Errors**: only the place in the program, the kind of error and the program's own message, never what you wrote. They go with the usage figures and stop when those are off. You can choose to attach them to feedback.
 - **Updates**: twice a day the app reads a version file from the site's server. The request says nothing about you. The device code shown in the app is made at random on your device and is not sent automatically.
 - **AI explanations** need an account in the app: the server checks that you are signed in and counts how many questions the account asked that day. The rest is as on the site.
+- **Translation** needs an account, 5 a day for each. Pictures are sent to an AI provider (Cloudflare or Anthropic) to be read and translated, and we do not keep them; the same goes for text you type. Your latest translations are kept only on your device, and you can clear them at any time. Please don't send ID documents, bank cards or other personal details.
+- **How you found us**: after your first practice set the app asks once. Answering is optional, and only the choice you tap is recorded, in the usage figures.
 - **Microphone**: used only when you start speaking practice or the device check.
 :::
 
