@@ -77,7 +77,7 @@
   }
 
   var top = document.getElementById('wl-top'), run = document.getElementById('wl-run'), listBox = document.getElementById('wl-list');
-  var qIn = document.getElementById('wl-q'), res = document.getElementById('wl-res');
+  var qIn = document.getElementById('wl-q'), res = document.getElementById('wl-res'), fBox = document.getElementById('wl-fs');
   var WD = [];
   // class vw = the page explains this word itself: our browser extension puts no card over it (its OWN list). A question not
   // answered yet carries it as a whole, or pointing at the word would show the answer.
@@ -127,13 +127,14 @@
     });
   }
   function home() {
-    var c = [0, 0, 0]; uniq(WD).forEach(function (x) { c[st(x)]++; });
+    var c = counts();
+    chips();
     var all = c[0] + c[1] + c[2], D = dueNow(), due = D.rev.length, pn = D.pend.length, wn = pace(), off = T.goal(ld()).wp, fresh = Math.min(planLeft(), c[0]);
     var mins = Math.max(1, Math.round((due * 8 + fresh * 45 + pn * 16) / 60)), gd = goalDays();
     var h = '<div class="wl-card">';
     if (c[1] + c[2] === 0) h += '<p class="wl-intro">' + t('每天学习新词，适时巩固旧词。系统会根据你的记忆表现，为你安排个性化的复习计划。', 'Learn new words each day and refresh the old ones at the right time. Your review plan adapts to how well you remember each word.') + '</p>';
     else h += '<div class="wl-prog" role="img" aria-label="' + t('进度', 'Progress') + '"><i style="width:' + (c[2] / all * 100).toFixed(1) + '%"></i><i style="width:' + (c[1] / all * 100).toFixed(1) + '%"></i></div>' +
-      '<p class="wl-ps"><span><b>' + c[2] + '</b> ' + t('已掌握', 'learned') + '</span><span><b>' + c[1] + '</b> ' + t('在学', 'learning') + '</span><span><b>' + c[0] + '</b> ' + t('没学', 'not started') + '</span></p>';
+      '<p class="wl-ps">' + [[2, t('已掌握', 'learned')], [1, t('在学', 'learning')], [0, t('没学', 'not started')]].map(function (z) { return '<button type="button" data-act="see" data-s="' + z[0] + '"' + (c[z[0]] ? '' : ' disabled') + ' title="' + t('看这些词', 'See these words') + '"><b>' + c[z[0]] + '</b> ' + z[1] + (c[z[0]] ? '<i aria-hidden="true">›</i>' : '') + '</button>'; }).join('') + '</p>';
     if (due + fresh + pn > 0) {
       h += '<p class="wl-td">' + t('今天', 'Today') + t('：', ': ') + [due ? t('复习 <b>' + due + '</b> 个', '<b>' + due + '</b> to review') : '', fresh ? t('新词 <b>' + fresh + '</b> 个', '<b>' + fresh + '</b> new') : '', pn ? t('刚学的 <b>' + pn + '</b> 个还没测', '<b>' + pn + '</b> just met, to be recalled') : ''].filter(Boolean).join(' · ') + '</p>' +
         '<p><button type="button" class="wl-btn wl-main wl-big" data-act="go">' + t('开始 · 约 ' + mins + ' 分钟', 'Start · about ' + mins + ' min') + '</button></p>';
@@ -455,20 +456,48 @@
     R.i++; R.ans = null; R.ck = ''; draw();
   }
 
-  // ---- search ----
-  var qT = 0;
+  // ---- search, and the words of one state ----
+  // FS (2026-12-30, a reader: open the words being learned, or not learned yet, at a glance): 0 / 1 / 2 as in st(), '' = all in their groups.
+  // Set by the three numbers over today's card and by the row under the search box; with both, the words that fit both.
+  var qT = 0, FS = '', shown = 60, SN = [t('没学', 'Not started'), t('在学', 'Learning'), t('已掌握', 'Learned')];
+  function counts() { var c = [0, 0, 0]; uniq(WD).forEach(function (x) { c[st(x)]++; }); return c; }
+  function chips() {
+    var c = counts();
+    if (!fBox || !(c[1] + c[2])) { if (fBox) fBox.hidden = true; FS = ''; return; }
+    fBox.hidden = false;
+    fBox.innerHTML = ['', 0, 1, 2].map(function (s) { return '<button type="button" class="wl-fb" data-act="state" data-s="' + s + '" aria-pressed="' + (FS === s) + '">' + (s === '' ? t('全部', 'All') : SN[s] + ' <small>' + c[s] + '</small>') + '</button>'; }).join('');
+  }
+  function when(x) {      // on a word being learned: the day it comes back
+    var d = Math.ceil((((live(x.w) || {}).due || 0) - Date.now()) / DAY);
+    return d <= 0 ? t('该复习了', 'due now') : d === 1 ? t('明天复习', 'due tomorrow') : t(d + ' 天后复习', 'due in ' + d + ' days');
+  }
+  function byState(s) {
+    var xs = uniq(WD).filter(function (x) { return st(x) === s; }), k = function (x) { var e = live(x.w) || {}; return s === 1 ? e.due || 0 : -(e.t || 0); };
+    return s ? xs.sort(function (a, b) { return k(a) - k(b); }) : xs;      // the next to come back first; the last learned first
+  }
+  function state(s, via) {
+    FS = s; shown = 60; if (via === 'home') qIn.value = '';
+    search();
+    if (s !== '') ev('wl_state', { s: ['new', 'learning', 'learned'][s], n: counts()[s], via: via });
+  }
   function search() {
     var q = fold(qIn.value.trim().toLowerCase());
-    listBox.classList.toggle('wl-searching', !!q);
-    if (!q) { res.hidden = true; res.innerHTML = ''; return; }
-    var hits = WD.filter(function (x) { return x.text.indexOf(q) >= 0; });
+    chips();
+    listBox.classList.toggle('wl-searching', !!q || FS !== '');
+    if (!q && FS === '') { res.hidden = true; res.innerHTML = ''; return; }
+    var hits = (FS === '' ? WD : byState(FS)).filter(function (x) { return !q || x.text.indexOf(q) >= 0; }), over = hits.length - shown;
     res.hidden = false;
-    res.innerHTML = hits.length ? '<ol class="wl-ws">' + hits.slice(0, 60).map(function (x) { var c = listBox.querySelector('.wl-u li[data-i="' + x.i + '"]').cloneNode(true), d = c.querySelector('.wl-d'); if (d) d.remove(); return c.outerHTML; }).join('') + '</ol>' +
-      (hits.length > 60 ? '<p class="wl-mut">' + t('还有 ' + (hits.length - 60) + ' 个，再多打几个字。', (hits.length - 60) + ' more: type a little more.') + '</p>' : '') : '<p class="wl-mut">' + t('没有符合的词。', 'No words match.') + '</p>';
+    res.innerHTML = hits.length ? '<ol class="wl-ws">' + hits.slice(0, shown).map(function (x) {
+      var c = listBox.querySelector('.wl-u li[data-i="' + x.i + '"]').cloneNode(true), d = c.querySelector('.wl-d'), e; if (d) d.remove();
+      if (FS === 1) { e = c.querySelector('em') || c.appendChild(document.createElement('em')); e.textContent = when(x); }
+      return c.outerHTML; }).join('') + '</ol>' +
+      (over > 0 ? FS === '' ? '<p class="wl-mut">' + t('还有 ' + over + ' 个，再多打几个字。', over + ' more: type a little more.') + '</p>' : '<p><button type="button" class="wl-btn" data-act="state-more">' + t('再显示 ' + Math.min(over, 100) + ' 个（还有 ' + over + ' 个）', 'Show ' + Math.min(over, 100) + ' more (' + over + ' left)') + '</button></p>' : '')
+      : '<p class="wl-mut">' + (q ? t('没有符合的词。', 'No words match.') : t('这里还没有词。', 'No words here yet.')) + '</p>';
     paint();
+    if (!q) return;
     clearTimeout(qT); qT = setTimeout(function () { ev('wl_search', { n: hits.length }); }, 1500);
   }
-  if (qIn) qIn.addEventListener('input', search);
+  if (qIn) qIn.addEventListener('input', function () { shown = 60; search(); });
 
   // ---- an opened row ----
   function rowOpen(li) {
@@ -494,6 +523,9 @@
       else if (a === 'resume') VW.go('study');
       else if (a === 'unit') { if (R) return VW.go('study'); VW.go('study'); var u = listBox.querySelector('.wl-u[data-u="' + b.getAttribute('data-u') + '"]'); ev('wl_unit', { u: +b.getAttribute('data-u') }); start('unit', [], uniq([].map.call(u.querySelectorAll('li'), function (li) { return WD[+li.getAttribute('data-i')]; }).filter(function (x) { return st(x) === 0; }))); }
       else if (a === 'row-ok' || a === 'row-re') { var x = WD[+b.getAttribute('data-i')]; setWord(x.w, a === 'row-ok' ? { ok: 1 } : { ok: 0, k: 0, due: Date.now() }); var rl = b.closest('li'), d = rl && rl.querySelector('.wl-d'); if (d) d.remove(); paint(); home(); }
+      else if (a === 'see') { VW.go('list'); state(+b.getAttribute('data-s'), 'home'); }
+      else if (a === 'state') { var sv0 = b.getAttribute('data-s'); state(sv0 === '' ? '' : +sv0, 'list'); var nb = fBox.querySelector('[data-s="' + sv0 + '"]'); if (nb) nb.focus(); }
+      else if (a === 'state-more') { shown += 100; search(); }
       else if (a === 'mix') setMix(b.getAttribute('data-v'));
       else if (a === 'au') play(b.getAttribute('data-a'), b.getAttribute('data-k'));
       else if (!R) return;
