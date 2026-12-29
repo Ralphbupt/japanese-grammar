@@ -38,7 +38,7 @@
     var d = Math.round(((x.due || 0) - Date.now()) / DAY);
     return d <= 0 ? t('今天', 'today') : d === 1 ? t('明天', 'tomorrow') : t(d + ' 天后', 'in ' + d + ' days');
   }
-  function ruby(k, r) { return r && r !== k ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(r) + '</rt><rp>)</rp></ruby>' : esc(k); }
+  var ruby = jpWords.ruby;
 
   function list() {
     WS = null;

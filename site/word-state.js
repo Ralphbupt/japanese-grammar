@@ -8,7 +8,8 @@
  *           every grade moves due a day or more past t, raises k, or sets ok (放回在学 leaves ok: 0). Nothing is migrated.
  *   begun   anything else that isn't removed: it counts as studied and keeps its schedule.
  * Saving a studied word, or taking it out of the list, changes neither the schedule nor t's meaning (when it was last
- * studied): t moves by 1 ms, enough for merge() in sync.js to see a newer copy. */
+ * studied): t moves by 1 ms, enough for merge() in sync.js to see a newer copy.
+ * ruby(w, r): a word with its reading over the kanji only (お菓子: かし over 菓子), for every card and list that shows words. */
 (function () {
   if (window.jpWords) return;
   function copy(o) { var x = {}; for (var f in o) x[f] = o[f]; return x; }
@@ -35,5 +36,22 @@
     var x = copy(o || {}); if (!fresh(o)) return x;
     x.l = o.a || o.t; x.s = 1; if (lv) x.lv = lv; return x;
   }
-  window.jpWords = { fresh: fresh, begun: begun, inList: inList, save: save, unsave: unsave, start: start };
+  // The word cut into kana and the rest (kanji, 々, ヶ, digits); the kana are found again in the reading and what lies between
+  // belongs to the kanji. Two ways (好き嫌い): the one with the shorter first reading. No way: the reading over the whole word.
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function hira(s) { return s.replace(/[\u30a1-\u30f4]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }); }
+  function cut(P, H, r, i, at) {
+    if (i === P.length) return at === r.length ? [] : null;
+    var p = P[i], n, z;
+    if (/^[\u3041-\u3094\u30a1-\u30f4\u30fb\u30fc]/.test(p)) return H.substr(at, p.length) === hira(p) && (z = cut(P, H, r, i + 1, at + p.length)) ? [[p]].concat(z) : null;
+    if (/^[っんーゃゅょぁぃぅぇぉ]/.test(H.slice(at))) return null;
+    for (n = p.length; at + n <= r.length; n++) if ((z = cut(P, H, r, i + 1, at + n))) return [[p, r.substr(at, n)]].concat(z);
+    return null;
+  }
+  function ruby(w, r) {
+    if (!r || r === w) return esc(w);
+    var P = w.match(/[\u3041-\u3094\u30a1-\u30f4\u30fb\u30fc]+|[^\u3041-\u3094\u30a1-\u30f4\u30fb\u30fc]+/g) || [];
+    return (cut(P, hira(r), r, 0, 0) || [[w, r]]).map(function (x) { return x[1] ? '<ruby>' + esc(x[0]) + '<rp>(</rp><rt>' + esc(x[1]) + '</rt><rp>)</rp></ruby>' : esc(x[0]); }).join('');
+  }
+  window.jpWords = { ruby: ruby, fresh: fresh, begun: begun, inList: inList, save: save, unsave: unsave, start: start };
 })();

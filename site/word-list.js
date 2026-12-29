@@ -105,7 +105,7 @@
     var x = T.exam(ld()); return x.st === 'ahead' && x.lv === LV ? x.days : 0;
   }
   function dateIn(days) { var d = new Date(); d.setDate(d.getDate() + days); return EN ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : d.getFullYear() + ' 年 ' + (d.getMonth() + 1) + ' 月 ' + d.getDate() + ' 日'; }
-  function ruby(w, r) { return r && r !== w ? '<ruby>' + esc(w) + '<rp>(</rp><rt>' + esc(r) + '</rt><rp>)</rp></ruby>' : esc(w); }
+  var ruby = jpWords.ruby;
   function uniq(xs) { var seen = {}; return xs.filter(function (x) { if (seen[x.w]) return false; seen[x.w] = 1; return true; }); }
   // Due of this level, and shown today but not asked yet: the numbers of the home page.
   function dueNow() { var D = T.due(ld(), LV); return { rev: D.w.map(byWord), pend: D.pw.map(byWord) }; }

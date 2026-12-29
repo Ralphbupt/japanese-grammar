@@ -16,7 +16,7 @@
   function t(z, e) { return EN ? e : z; }
   function bi(o) { return o && typeof o === 'object' ? (EN ? o.en : o.zh) || o.zh || o.en || '' : o || ''; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function ruby(k, r) { return r && r !== k ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(r) + '</rt><rp>)</rp></ruby>' : esc(k); }
+  var ruby = jpWords.ruby;
   function ev(n, p) { if (window.gaEvent) window.gaEvent(n, p || {}); }
   function sv(s) { return jpRecord.save(s); }
   function qn(q) { var n = 0; for (var l in q) n += q[l].length; return n; }

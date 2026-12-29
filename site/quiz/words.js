@@ -156,7 +156,7 @@
       if (tipFor !== el) return;
       var e = wordEntry(w), on = hasWord(e.k);
       box.innerHTML = (HOVER ? '' : '<button class="q-wtip-x" data-act="word-close" aria-label="' + t('关闭', 'Close') + '">×</button>') +
-        '<div class="q-wtip-w" lang="ja">' + (e.r ? '<ruby>' + esc(e.k) + '<rp>(</rp><rt>' + esc(e.r) + '</rt><rp>)</rp></ruby>' : esc(e.k)) + waBtn(e.k, e.r, 1) + '</div>' +
+        '<div class="q-wtip-w" lang="ja">' + jpWords.ruby(e.k, e.r) + waBtn(e.k, e.r, 1) + '</div>' +
         (e.m ? '<div class="q-wtip-m">' + esc(e.m) + '</div>' : '<div class="q-muted">' + t('释义还在补充中', 'Meaning coming soon') + '</div>') +
         (e.o ? '<div class="q-wtip-o">' + t('词源：', 'Origin: ') + esc(e.o) + '</div>' : '') +
         '<button class="q-btn' + (on ? '' : ' q-btn-primary') + ' q-wtip-add" data-act="word-add" data-k="' + esc(w) + '">' + (on ? t('✓ 已在生词本（点击移除）', '✓ In your word list (remove)') : t('＋ 加入生词本', '＋ Add to word list')) + '</button>' +
@@ -222,7 +222,7 @@
   });
   function wordRow(k, done) {
     var x = S.words[k], q = x.q && Q[x.q];
-    return '<li><div class="q-wb-w" lang="ja">' + (x.r ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(x.r) + '</rt><rp>)</rp></ruby>' : esc(k)) + '</div>' +
+    return '<li><div class="q-wb-w" lang="ja">' + jpWords.ruby(k, x.r) + '</div>' +
       '<div class="q-wb-m">' + esc(x.m || '') + (q && (q.kj || q.full) ? '<div class="q-wb-ctx" lang="ja">' + (q.kj || q.full) + '</div>' : '') +
       (done ? '' : '<div class="q-wb-due">' + (jpWords.fresh(x) ? t('还没学', 'Not studied yet') : t('下次复习：', 'Next review: ') + whenDue(x)) + '</div>') + '</div>' +
       '<span class="q-wb-acts">' + (done ? '<button class="q-btn q-btn-sm" data-act="word-back" data-k="' + esc(k) + '">' + t('放回在学', 'Learn again') + '</button>'
@@ -260,7 +260,7 @@
         '<p><button class="q-btn q-btn-primary" data-act="word-list">' + t('回生词本', 'Back to word list') + '</button></p></div>';
     } else {
       var k = WS.list[WS.i], x = S.words[k], q = x.q && Q[x.q];
-      h += '<div class="q-wcard"><p class="q-wcard-w" lang="ja">' + (WS.flip && x.r ? '<ruby>' + esc(k) + '<rp>(</rp><rt>' + esc(x.r) + '</rt><rp>)</rp></ruby>' : esc(k)) + (WS.flip ? waBtn(k, x.r).replace('data-wav="tip"', 'data-wav="study"') : '') + '</p>';
+      h += '<div class="q-wcard"><p class="q-wcard-w" lang="ja">' + jpWords.ruby(k, WS.flip && x.r) + (WS.flip ? waBtn(k, x.r).replace('data-wav="tip"', 'data-wav="study"') : '') + '</p>';
       if (!WS.flip) h += '<p><button class="q-btn q-btn-primary q-btn-big" data-act="word-flip">' + t('看答案', 'Show answer') + '</button></p><p class="q-muted">' + t('先想想读音和意思', 'Recall the reading and meaning first') + '</p>';
       else h += '<p class="q-wcard-m">' + esc(x.m || '') + '</p>' + (q && (q.kj || q.full) ? '<p class="q-wb-ctx" lang="ja">' + (q.kj || q.full) + '</p>' : '') +
         '<div class="q-wcard-acts"><button class="q-btn" data-act="word-grade" data-k="0">' + t('忘了', 'Forgot') + '</button><button class="q-btn q-btn-primary" data-act="word-grade" data-k="1">' + t('记得', 'Remembered') + '</button><button class="q-btn" data-act="word-grade" data-k="2">' + t('太简单', 'Too easy') + '</button></div>';

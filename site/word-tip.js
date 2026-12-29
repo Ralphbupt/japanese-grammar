@@ -135,7 +135,7 @@
       if (tipFor !== el) return;
       var e = entry(w), on = has(e.k);
       box.innerHTML = (HOVER ? '' : '<button class="q-wtip-x" aria-label="' + t('关闭', 'Close') + '">×</button>') +
-        '<div class="q-wtip-w" lang="ja">' + (e.r ? '<ruby>' + esc(e.k) + '<rp>(</rp><rt>' + esc(e.r) + '</rt><rp>)</rp></ruby>' : esc(e.k)) + waBtn(e.k, e.r, 1) + '</div>' +
+        '<div class="q-wtip-w" lang="ja">' + jpWords.ruby(e.k, e.r) + waBtn(e.k, e.r, 1) + '</div>' +
         (e.m ? '<div class="q-wtip-m">' + esc(e.m) + '</div>' : '<div class="q-wtip-m q-wtip-muted">' + t('释义还在补充中', 'Meaning coming soon') + '</div>') +
         (e.o ? '<div class="q-wtip-o">' + t('词源：', 'Origin: ') + esc(e.o) + '</div>' : '') +
         '<button class="q-wtip-add' + (on ? ' on' : '') + '">' + (on ? t('✓ 已在生词本（点击移除）', '✓ In your word list (remove)') : t('＋ 加入生词本', '＋ Add to word list')) + '</button>' +
