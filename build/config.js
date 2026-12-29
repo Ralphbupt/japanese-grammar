@@ -35,10 +35,17 @@ const extCard = (where, zh, base) => !EXT_STORE_URL || !EXT_CARD_ON ? "" : `<asi
 const EXT_STORE_URL = "https://chromewebstore.google.com/detail/jpnotes-%E2%80%94-jlpt-hover-dict/bipgehdjloafaemgjnnlfakijddkbicd";
 // The app (/app/, build/mine/app.js): its version and where each system's package is. All empty = not out yet:
 // the page is built but noindex, out of the sidebar and the sitemap. macSigned: Apple has notarized the Mac package.
-const APP_OUT = { version: "0.1.3", windows: "https://audio.jpnotes.dev/app/get/jpnotes-setup-0.1.3.exe", mac: "https://audio.jpnotes.dev/app/get/jpnotes-mac-0.1.3.dmg", macSigned: false, android: "https://audio.jpnotes.dev/app/get/jpnotes-android-0.1.3.apk", ios: "", mb: { windows: 33, mac: 51, android: 102 } };   // out since 2026-12-27, as a trial version
+// sha = SHA-256 of each package (shasum -a 256), shown on the page: new with every version, like mb.
+const APP_OUT = { version: "0.1.3", windows: "https://audio.jpnotes.dev/app/get/jpnotes-setup-0.1.3.exe", mac: "https://audio.jpnotes.dev/app/get/jpnotes-mac-0.1.3.dmg", macSigned: false, android: "https://audio.jpnotes.dev/app/get/jpnotes-android-0.1.3.apk", ios: "", mb: { windows: 33, mac: 51, android: 102 }, sha: { windows: "8eb1e901816c9af7c05b86d912e731ee014b98073fd8d5e229c00e11894928e1", mac: "5a6d199a45083dd84d104ba9914e957c1982d3f37fb853b44bac1f0a5296112f", android: "a51efbbbc723078f53b951468293ce74c4a99feee837c2b8054de4ed5811341a" } };   // out since 2026-12-27, as a trial version
+// Versions readers had before APP_OUT, newest first (their packages stay on the audio host): a new version moves the old one here.
+const APP_OLD = [
+  { version: "0.1.0", date: "2026-12-27", zh: "第一个试用版。", en: "The first trial version.",
+    files: { windows: "https://audio.jpnotes.dev/app/get/jpnotes-setup-0.1.0.exe", mac: "https://audio.jpnotes.dev/app/get/jpnotes-mac-0.1.0.dmg", android: "https://audio.jpnotes.dev/app/get/jpnotes-android-0.1.0.apk" },
+    sha: { windows: "695d0c359611563cff110de7154548656268206456c07b5b59a93fdba908d4ff", mac: "5120a8598733345aa5d35c2e84e6bb4a5c785370a5dee9a2f383a08e5d0490b2", android: "9c3f0edc9b74fb08e5e2eaa477698a39b8fea144d81ae8275374c3e4cd62685a" } },
+];
 const APP_LIVE = !!(APP_OUT.windows || APP_OUT.mac || APP_OUT.android || APP_OUT.ios);
 // The preview (APP_PAGE=1) shows the page as it will be; its packages lie beside its builds (cobuild's extra/app/get/), never in dist/.
-const APP = APP_LIVE || !process.env.APP_PAGE ? APP_OUT : { version: "0.1.3", windows: "/app/get/jpnotes-setup.exe", mac: "/app/get/jpnotes-mac.dmg", macSigned: false, android: "/app/get/jpnotes-android.apk", ios: "", mb: { windows: 33, mac: 51, android: 102 } };
+const APP = APP_LIVE || !process.env.APP_PAGE ? APP_OUT : { version: "0.1.3", windows: "/app/get/jpnotes-setup.exe", mac: "/app/get/jpnotes-mac.dmg", macSigned: false, android: "/app/get/jpnotes-android.apk", ios: "", mb: { windows: 33, mac: 51, android: 102 }, sha: { windows: "8eb1e901816c9af7c05b86d912e731ee014b98073fd8d5e229c00e11894928e1", mac: "5a6d199a45083dd84d104ba9914e957c1982d3f37fb853b44bac1f0a5296112f", android: "a51efbbbc723078f53b951468293ce74c4a99feee837c2b8054de4ed5811341a" } };
 // The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
 // 语法 and 单词 have a header of their own: moduleHead().
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows: nav-config.js.
@@ -206,7 +213,7 @@ const PAGE_LANGS = [
 module.exports = {
   ROOT, SITE_PATH, GROUP_NAMES, WORDS_LIVE, GUIDE_LEVELS, SPEAK_DEV, SB_KINDS, GOOGLE_CLIENT_ID, EMAIL_LOGIN,
   AFF_ITALKI, ARTICLE_LEVELS, NOTES_SRC, ACCOUNT_API, ACCOUNT_API_STAGING, ACCOUNT_WS, AUDIO_ORIGIN, AB_ORIGIN,
-  NOTES_ORIGIN, ADSENSE_PUB, AFF_IMG_HOSTS, EXT_STORE_URL, APP, APP_LIVE, SITE, OUT, HOME_FILES, AUDIO_BASE, AB_LOADER, NOTES_LOADER,
+  NOTES_ORIGIN, ADSENSE_PUB, AFF_IMG_HOSTS, EXT_STORE_URL, APP, APP_LIVE, APP_OLD, SITE, OUT, HOME_FILES, AUDIO_BASE, AB_LOADER, NOTES_LOADER,
   GRAMMAR_DIRS, PAGE_LANGS, extHint, extCard, NEWS_RATE, SUBSET_PAGES, NO_COMMENTS, WORDS_PUBLIC, WRITING_PUBLIC,
   DAY_TO_LESSON, INDEXNOW_KEY, SITE_HOST, MOVED_PAGES,
 };

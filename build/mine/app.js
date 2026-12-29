@@ -2,7 +2,7 @@
 // it the first time. APP in build/config.js holds the packages: while none is given the page is
 // not written at all; APP_PAGE=1 writes it anyway (the preview), noindex and out of the sitemap, with packages of its own.
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
-const { ROOT, SITE, SITE_PATH, APP, APP_LIVE, PAGE_LANGS } = require("../config");
+const { ROOT, SITE, SITE_PATH, APP, APP_LIVE, APP_OLD, PAGE_LANGS } = require("../config");
 const { localizePage, langVariant, writeLangPage } = require("../frame/page");
 
 const CSS = `<style>.ap-get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;max-width:46rem;margin:1.4rem 0 .6rem;padding:0;list-style:none}
@@ -10,7 +10,7 @@ const CSS = `<style>.ap-get{display:grid;grid-template-columns:repeat(2,minmax(0
 @media(max-width:600px){.ap-get{grid-template-columns:1fr}}
 .ap-get b{font-size:1.08rem}.ap-get span{color:var(--text-muted);font-size:.88rem;line-height:1.6}.ap-get>li>:last-child{margin-top:auto}
 .ap-btn{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 1.2rem;border-radius:10px;font-weight:600;background:var(--ui);color:var(--ui-on);text-decoration:none}.ap-btn:hover{filter:brightness(1.1);color:var(--ui-on)}
-.ap-get .ap-soon{padding-top:.5rem;font-weight:600}.ap h2{font-size:1.2rem;margin:2.4rem 0 .6rem}.ap li,.ap p{line-height:1.8}.ap-sub{color:var(--text-muted);font-size:.88rem}</style>`;
+.ap-get .ap-soon{padding-top:.5rem;font-weight:600}.ap h2{font-size:1.2rem;margin:2.4rem 0 .6rem}.ap li,.ap p{line-height:1.8}.ap-sub{color:var(--text-muted);font-size:.88rem}.ap-sum{max-width:46rem;margin:.4rem 0 1.2rem;font-size:.92rem}.ap-sum summary{cursor:pointer;color:var(--ui);font-weight:600;padding:.5rem 0}.ap-sum li{margin:.8rem 0}.ap-sum code{overflow-wrap:anywhere}.ap-sum li>code{display:block;margin:.3rem 0}.ap-sum h3{font-size:1rem;margin:1rem 0 .3rem}.ap-sum small{color:var(--text-muted);font-weight:400;margin-left:.4rem}.ap-sum p{margin:.3rem 0}.ap-sum span{color:var(--text-muted)}</style>`;
 
 async function run(site) {
   const signinJs = fs.readFileSync(path.join(ROOT, "site", "app-signin.js"), "utf-8"), signinHash = crypto.createHash("sha1").update(signinJs).digest("hex").slice(0, 8);
@@ -36,7 +36,15 @@ async function run(site) {
       APP.windows && !/microsoft\.com/.test(APP.windows) ? `<li>${T("Windows 可能显示「Windows 已保护你的电脑」，因为这个安装包还没有付费的签名证书。确认文件是从 jpnotes.dev 下载的，再点「更多信息」→「仍要运行」。", "Windows may say “Windows protected your PC”, because the installer has no paid signing certificate yet. Make sure the file came from jpnotes.dev, then choose More info → Run anyway.")}</li>` : ""}${
       APP.mac && !APP.macSigned ? `<li>${T("Mac 会说无法验证开发者，因为 App 还没有经过苹果公证。确认文件是从 jpnotes.dev 下载的，再到「系统设置」→「隐私与安全性」，在页面下方点「仍要打开」。", "A Mac says it can't verify the developer, because the app isn't notarized by Apple yet. Make sure the file came from jpnotes.dev, then go to System Settings → Privacy & Security and choose Open Anyway near the bottom.")}</li>` : ""}${
       /\.apk$/.test(APP.android) ? `<li>${T("安卓第一次会问是否允许浏览器安装应用。确认文件是从 jpnotes.dev 下载的，选「允许」，再点「安装」。", "Android asks once whether your browser may install apps. Make sure the file came from jpnotes.dev, allow it, then tap Install.")}</li>` : ""}</ul>` : "";
-    const body = `${CSS}<div class="ap"><ul class="ap-get">${get}</ul>${APP.version ? `<p class="ap-sub">${T("试用版", "Trial version")} ${APP.version}</p>` : ""}
+    // For those who want to be sure of the file (no paid signature yet, and files get passed on in chats).
+    const sums = [["windows", "Windows", (f) => `certutil -hashfile ${f} SHA256`], ["mac", "Mac", (f) => `shasum -a 256 ${f}`], ["android", T("安卓", "Android"), null]].filter(([k]) => APP[k] && APP.sha && APP.sha[k]);
+    const check = !sums.length ? "" : `<details class="ap-sum" id="sha256"><summary>${T("核对安装包（SHA-256）", "Check the file (SHA-256)")}</summary>
+<p>${T("下载后算一下文件的 SHA-256，和下面一样，就说明文件完整、和我们发布的是同一个。不一样就不要安装，请从这一页重新下载。", "Work out the SHA-256 of the file you downloaded. If it is the same as below, the file is complete and the one we published. If not, don't install it: download it again from this page.")}</p>
+<ul>${sums.map(([k, name, cmd]) => { const f = APP[k].split("/").pop(); return `<li><b>${name}</b> ${f}<code>${APP.sha[k]}</code>${cmd ? `<span>${T("在「下载」文件夹里打开终端，输入：", "In a terminal opened in your Downloads folder:")} <code>${cmd(f)}</code></span>` : ""}</li>`; }).join("")}</ul></details>`;
+    const older = !APP_OLD.length ? "" : `<details class="ap-sum" id="versions"><summary>${T("历史版本", "Earlier versions")}</summary>
+<p>${T(`一般用最新版就好。每一版改了什么，见<a href="${base}changelog/">更新日志</a>。安卓不能直接装回旧版，要先卸载；卸载会删掉没同步的学习记录，请先登录同步或导出备份。`, `The newest version is the one to use; what changed in each is in the <a href="${base}changelog/">changelog</a>. Android can't go back to an older version without uninstalling first, which deletes progress that isn't synced: sign in to sync it, or export a backup before.`)}</p>
+${APP_OLD.map((o) => `<h3>${o.version} <small>${o.date}</small></h3><p>${T(o.zh, o.en)}</p><ul>${[["windows", "Windows"], ["mac", "Mac"], ["android", T("安卓", "Android")]].filter(([k]) => o.files[k]).map(([k, name]) => `<li><b>${name}</b> <a href="${o.files[k]}" rel="nofollow noopener" download onclick="window.gaEvent&&gaEvent('app_get',{os:'${k}',old:'${o.version}'})">${o.files[k].split("/").pop()}</a><code>${o.sha[k]}</code></li>`).join("")}</ul>`).join("")}</details>`;
+    const body = `${CSS}<div class="ap"><ul class="ap-get">${get}</ul>${APP.version ? `<p class="ap-sub">${T("试用版", "Trial version")} ${APP.version}</p>` : ""}${check}${older}
 <p class="ap-store">${T("商店版正在准备，预计 2027 年 2 月起在 Microsoft Store、Google Play 和 App Store 逐步上架。Windows、Mac 和安卓可以先用上面的安装包，iPhone 和 iPad 要等 App Store。", "Store versions are on the way: we expect them on the Microsoft Store, Google Play and the App Store one by one from February 2027. Until then, use the files above for Windows, Mac and Android; iPhone and iPad have to wait for the App Store.")}</p>${first}
 <h2>${T("和网站有什么不同", "What it adds to the site")}</h2>
 <ul><li>${T("课文、练习题、单词和语法都在 App 里，不用等网页打开。录音可以按级别下载。", "Lessons, questions, words and grammar are inside the app, so there is no page to wait for. Recordings can be downloaded level by level.")}</li>
