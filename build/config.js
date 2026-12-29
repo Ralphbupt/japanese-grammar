@@ -35,10 +35,10 @@ const extCard = (where, zh, base) => !EXT_STORE_URL || !EXT_CARD_ON ? "" : `<asi
 const EXT_STORE_URL = "https://chromewebstore.google.com/detail/jpnotes-%E2%80%94-jlpt-hover-dict/bipgehdjloafaemgjnnlfakijddkbicd";
 // The app (/app/, build/mine/app.js): its version and where each system's package is. All empty = not out yet:
 // the page is built but noindex, out of the sidebar and the sitemap. macSigned: Apple has notarized the Mac package.
-const APP_OUT = { version: "0.1.0", windows: "https://audio.jpnotes.dev/app/get/jpnotes-setup-0.1.0.exe", mac: "https://audio.jpnotes.dev/app/get/jpnotes-mac-0.1.0.dmg", macSigned: false, android: "https://audio.jpnotes.dev/app/get/jpnotes-android-0.1.0.apk", ios: "", mb: { windows: 32, mac: 49, android: 97 } };   // out since 2026-12-27, as a trial version
+const APP_OUT = { version: "0.1.3", windows: "https://audio.jpnotes.dev/app/get/jpnotes-setup-0.1.3.exe", mac: "https://audio.jpnotes.dev/app/get/jpnotes-mac-0.1.3.dmg", macSigned: false, android: "https://audio.jpnotes.dev/app/get/jpnotes-android-0.1.3.apk", ios: "", mb: { windows: 33, mac: 51, android: 102 } };   // out since 2026-12-27, as a trial version
 const APP_LIVE = !!(APP_OUT.windows || APP_OUT.mac || APP_OUT.android || APP_OUT.ios);
 // The preview (APP_PAGE=1) shows the page as it will be; its packages lie beside its builds (cobuild's extra/app/get/), never in dist/.
-const APP = APP_LIVE || !process.env.APP_PAGE ? APP_OUT : { version: "0.1.0", windows: "/app/get/jpnotes-setup.exe", mac: "/app/get/jpnotes-mac.dmg", macSigned: false, android: "/app/get/jpnotes-android.apk", ios: "", mb: { windows: 32, mac: 49, android: 97 } };
+const APP = APP_LIVE || !process.env.APP_PAGE ? APP_OUT : { version: "0.1.3", windows: "/app/get/jpnotes-setup.exe", mac: "/app/get/jpnotes-mac.dmg", macSigned: false, android: "/app/get/jpnotes-android.apk", ios: "", mb: { windows: 33, mac: 51, android: 102 } };
 // The skills whose pages switch between each other with a row of tabs at their top (skillTabs()).
 // 语法 and 单词 have a header of their own: moduleHead().
 // {l} = n5, {L} = N5; a page's 4th item = the levels that have it. The sidebar's own rows: nav-config.js.

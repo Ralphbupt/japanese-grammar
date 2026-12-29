@@ -40,10 +40,11 @@ async function run(site) {
 <p class="ap-store">${T("商店版正在准备，预计 2027 年 2 月起在 Microsoft Store、Google Play 和 App Store 逐步上架。Windows、Mac 和安卓可以先用上面的安装包，iPhone 和 iPad 要等 App Store。", "Store versions are on the way: we expect them on the Microsoft Store, Google Play and the App Store one by one from February 2027. Until then, use the files above for Windows, Mac and Android; iPhone and iPad have to wait for the App Store.")}</p>${first}
 <h2>${T("和网站有什么不同", "What it adds to the site")}</h2>
 <ul><li>${T("课文、练习题、单词和语法都在 App 里，不用等网页打开。录音可以按级别下载。", "Lessons, questions, words and grammar are inside the app, so there is no page to wait for. Recordings can be downloaded level by level.")}</li>
+<li>${T("翻译：拍下菜单、招牌、说明书，或者输入日文，逐句看中文；也能把想说的话翻成日文。每天 5 次，免费，由 AI 翻译。", "Translation: photograph a menu, a sign or instructions, or type Japanese, and read it line by line in English; or put what you want to say into Japanese. Free, 5 times a day, made by AI.")}</li>
 <li>${T("每天到点提醒你复习；手机桌面上可以放小组件。", "A daily reminder to review, and a widget for your phone's home screen.")}</li>
 <li>${T("用 Google 或同一个邮箱登录，网站和 App 的进度是同一份。", "Sign in with Google or the same email and your progress is the same in the app and on the site.")}</li></ul>
 <h2>${T("要登录吗", "Do I need an account?")}</h2>
-<p>${T("学习功能都不用登录。要和网站、别的设备同步进度，或者用 AI 讲解、学习笔记和讨论区发帖，再登录。", "Not for studying. Sign in to have the same progress on the site and your other devices, and for AI explanations, study notes and posting on the board.")}</p>
+<p>${T("学习功能都不用登录。要和网站、别的设备同步进度，或者用翻译、AI 讲解、学习笔记和讨论区发帖，再登录。", "Not for studying. Sign in to have the same progress on the site and your other devices, and for translation, AI explanations, study notes and posting on the board.")}</p>
 <h2>${T("怎么更新", "How it updates")}</h2>
 <p>${T("题目和课文的改动会自动下载，下次打开就是新的。App 本身有新版本时，Windows 和 Mac 会在后台下载，关掉再打开就是新版；安卓连着 Wi-Fi 时会先下好，再问你要不要安装。学习记录都会保留。", "Changes to questions and lessons download by themselves and are there the next time you open it. A new version of the app itself is downloaded in the background on Windows and Mac and is there after you close and reopen it; Android downloads it on Wi-Fi and then asks whether to install it. Your progress is kept.")}</p>
 <h2>${T("删除或换设备", "Removing it or changing devices")}</h2>

@@ -8,6 +8,32 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-30 · App 0.1.3：拍照翻译、自己查单词、选项换位置||2026-12-30 · App 0.1.3: photo translation, look words up yourself, options change places
+
+:::zh
+[App 试用版](/app/)更新到 0.1.3，新增翻译：拍照、选图片或输入日文，逐句翻译成中文；也能把想说的话翻成日文。要先登录，每天 5 次，免费。翻译由 AI 完成，可能出错，重要的内容请再确认。
+
+这一版也修好了安卓上设不了每日提醒的问题，下面几项 App 里也都有了。已经装好的 App 会提示更新。
+
+[生词本](/words/)可以自己查单词：输入单词，看读音和意思，点一下就加入，之后按时间安排复习。查不到的也可以自己写。
+
+背单词时，可以先把这一组里会的词挑出来，也可以打乱顺序。
+
+同一道选择题再做一遍时，选项会换位置，不会因为记住「第几个」而答对。听力题跟着录音的顺序，不换。
+:::
+
+:::en
+The [trial app](/app/) is now 0.1.3, with translation: take a photo, choose a picture or type Japanese and read it line by line in English, or put what you want to say into Japanese. It needs an account and is free, 5 times a day. The translation is made by AI and can be wrong, so double-check anything important.
+
+Setting the daily reminder on Android works again, and everything below is in the app too. An installed app tells you about the update.
+
+You can look a word up in your [Word list](/words/): type it, see the reading and meaning, add it, and it comes back for review. If it isn't found, write it in yourself.
+
+When you study words, you can pick out the ones you already know first, or shuffle the order.
+
+When a question comes back, its options stand in different places, so remembering "the third one" no longer helps. Listening questions keep the order of the recording.
+:::
+
 ## 2026-12-27 · App 试用版、打卡和组队、繁體中文、描红练习纸||2026-12-27 · Trial app, check-in and teams, Traditional Chinese, kana writing sheets
 
 :::zh
