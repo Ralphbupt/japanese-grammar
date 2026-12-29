@@ -65,7 +65,7 @@ const grammarAudioBody = (ga, code, page, o = {}) => {
     const more = it.ex.slice(it.read), vs = it.vs ? it.vs[code] : "", exam = it.exam || [];
     // Every level the point was tested at (the page's own first), the first
     // level's sittings written out (a tooltip is invisible on phones), and a
-    // link to that level's past-test list. N4 / N5: "of the 7 tests we have".
+    // link to that level's past-test list. N4 / N5: "of the 7 tests counted".
     const all = it.examAll || (exam.length ? [{ lv: it.examLv || "", years: exam }] : []);
     const short = (lv) => (EXAM_TOTAL[lv] < 30 ? t(`（${EXAM_TOTAL[lv]} 场中）`, ` (of ${EXAM_TOTAL[lv]})`) : "");
     const ys = (y) => y.map((x) => (zh ? `${x.slice(0, 4)}.${+x.slice(5)}` : `${+x.slice(5) === 7 ? "Jul" : "Dec"} ${x.slice(0, 4)}`)).join(zh ? "、" : ", ");

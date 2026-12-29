@@ -130,7 +130,7 @@
     if (zts.length) {
       zt = '<div class="q-point-row"><span class="q-point-k">' + t('真题', 'Past tests') + '</span><span>' + zts.map(function (z, i) {
         var zm = +z.last.slice(5), zy = z.last.slice(0, 4), href = '/' + (EN ? '' : 'zh/') + 'jlpt-' + z.lv.toLowerCase() + '-past-exam-grammar/';
-        var of = z.of ? t('（收录的 ' + z.of + ' 场里）', ' (of the ' + z.of + ' tests we have)') : '';
+        var of = z.of ? t('（统计的 ' + z.of + ' 场里）', ' (of the ' + z.of + ' tests counted)') : '';
         var txt = i === 0
           ? t(z.lv + ' 真题考过 ' + z.n + ' 次' + of + '，最近一次 ' + zy + ' 年 ' + zm + ' 月', 'On the real ' + z.lv + ' test ' + (z.n === 1 ? 'once' : z.n + ' times') + of + ', most recently ' + (zm === 7 ? 'July' : 'December') + ' ' + zy)
           : t(z.lv + ' 考过 ' + z.n + ' 次' + of, z.lv + ' ' + (z.n === 1 ? 'once' : z.n + ' times') + of);

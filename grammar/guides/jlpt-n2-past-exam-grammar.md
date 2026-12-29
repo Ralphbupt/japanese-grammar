@@ -1,10 +1,10 @@
 # JLPT N2 历年真题语法||JLPT N2 Grammar from Past Tests (2010–2026)
 
 :::zh
-根据 2010–2026 年收录的 32 场 N2 真题统计，共整理 247 个语法考点。
+统计了 2010–2026 年的 32 次 N2 考试，共整理 247 个语法考点。
 :::
 :::en
-Counted from the 32 N2 tests we have, 2010–2026: 247 grammar points.
+Counted across 32 N2 tests, 2010–2026: 247 grammar points.
 :::
 
 <div id="gotit-sum"></div>
@@ -278,10 +278,10 @@ Counted from the 32 N2 tests we have, 2010–2026: 247 grammar points.
 
 ## 数据来源与统计说明||Sources and Method
 
-### 收录范围及考试场次||Which Tests Are Included
+### 统计范围及考试场次||Which Tests Are Included
 
 :::zh
-年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。收录的 32 场：
+年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。统计的 32 场：
 :::
 :::en
 Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled. The 32 sittings included:
@@ -332,7 +332,7 @@ Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled. T
 ### 数据局限性||Limits
 
 :::zh
-- 「考过几场」只是收录的这 32 场里的次数。它说明以前考过什么，不代表以后会不会考。
+- 「考过几场」只是统计的这 32 场里的次数。它说明以前考过什么，不代表以后会不会考。
 - 判断难免有出入，发现错误欢迎留言。
 :::
 :::en

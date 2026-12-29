@@ -25,7 +25,7 @@ const EXAM_SEEN = (() => {
   return out;
 })();
 // Sittings we have per level; under 30 the set is partial (N4 / N5) and the
-// tags say "of the N tests we have".
+// tags say "of the N tests counted".
 const EXAM_TOTAL = (() => {
   const dir = path.join(ROOT, "questions", "exam-grammar"), out = {};
   if (!fs.existsSync(dir)) return out;
@@ -33,7 +33,7 @@ const EXAM_TOTAL = (() => {
     out[f.slice(0, 2).toUpperCase()] = new Set(JSON.parse(fs.readFileSync(path.join(dir, f), "utf-8")).flatMap((r) => r.years)).size;
   return out;
 })();
-const examOf = (lv, en) => (EXAM_TOTAL[lv] < 30 ? (en ? ` (of the ${EXAM_TOTAL[lv]} tests we have)` : `（收录的 ${EXAM_TOTAL[lv]} 场里）`) : "");
+const examOf = (lv, en) => (EXAM_TOTAL[lv] < 30 ? (en ? ` (of the ${EXAM_TOTAL[lv]} tests counted)` : `（统计的 ${EXAM_TOTAL[lv]} 场里）`) : "");
 // The levels a point was tested at, the reader's own level first, then the
 // higher ones (N3 → N2 → N1), then lower: [{ lv, years (sorted) }].
 const EXAM_ORDER = ["N5", "N4", "N3", "N2", "N1"];

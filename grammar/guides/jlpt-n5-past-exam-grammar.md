@@ -1,10 +1,10 @@
 # JLPT N5 历年真题语法||JLPT N5 Grammar from Past Tests (2012–2025)
 
 :::zh
-根据 2012–2025 年收录的 7 场 N5 真题统计，共整理 45 个语法考点。
+统计了 2012–2025 年的 7 次 N5 考试，共整理 45 个语法考点。
 :::
 :::en
-Counted from the 7 N5 tests we have, 2012–2025: 45 grammar points.
+Counted across 7 N5 tests, 2012–2025: 45 grammar points.
 :::
 
 <div id="gotit-sum"></div>
@@ -100,13 +100,13 @@ These items test no named pattern but a particular use of a particle, which conj
 
 ## 数据来源与统计说明||Sources and Method
 
-### 收录范围及考试场次||Which Tests Are Included
+### 统计范围及考试场次||Which Tests Are Included
 
 :::zh
-年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。其他场次我们没有找到可靠的真题，没有收录。收录的 7 场：
+年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。其他场次没有统计。统计的 7 场：
 :::
 :::en
-Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled. We couldn't find reliable papers for the other sittings, so they are not included. The 7 sittings included:
+Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled. The other sittings are not counted. The 7 sittings counted:
 :::
 
 <div class="px-sit"></div>
@@ -146,7 +146,7 @@ Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled. W
 ### 数据局限性||Limits
 
 :::zh
-- 「考过几场」只是收录的这 7 场里的次数，实际考过的次数可能更多。它说明以前考过什么，不代表以后会不会考。
+- 「考过几场」只是统计的这 7 场里的次数，实际考过的次数可能更多。它说明以前考过什么，不代表以后会不会考。
 - 判断难免有出入，发现错误欢迎留言。
 :::
 :::en

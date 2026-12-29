@@ -1,10 +1,10 @@
 # JLPT N3 历年真题语法||JLPT N3 Grammar from Past Tests (2010–2026)
 
 :::zh
-根据 2010–2026 年收录的 31 场 N3 真题统计，共整理 145 个语法考点。
+统计了 2010–2026 年的 31 次 N3 考试，共整理 145 个语法考点。
 :::
 :::en
-Counted from the 31 N3 tests we have, 2010–2026: 145 grammar points.
+Counted across 31 N3 tests, 2010–2026: 145 grammar points.
 :::
 
 <div id="gotit-sum"></div>
@@ -176,10 +176,10 @@ Counted from the 31 N3 tests we have, 2010–2026: 145 grammar points.
 
 ## 数据来源与统计说明||Sources and Method
 
-### 收录范围及考试场次||Which Tests Are Included
+### 统计范围及考试场次||Which Tests Are Included
 
 :::zh
-年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。2010 年 12 月的一场没有收录。收录的 31 场：
+年份是 7 月（第 1 回）和 12 月（第 2 回）考试，2020 年 7 月因疫情停考。2010 年 12 月的一场没有统计。统计的 31 场：
 :::
 :::en
 Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled. The December 2010 test is not included. The 31 sittings included:
@@ -228,7 +228,7 @@ Sittings are the July (1st) and December (2nd) tests; July 2020 was cancelled. T
 ### 数据局限性||Limits
 
 :::zh
-- 「考过几场」只是收录的这 31 场里的次数，实际考过的次数可能更多。它说明以前考过什么，不代表以后会不会考。
+- 「考过几场」只是统计的这 31 场里的次数，实际考过的次数可能更多。它说明以前考过什么，不代表以后会不会考。
 - 判断难免有出入，发现错误欢迎留言。
 :::
 :::en
