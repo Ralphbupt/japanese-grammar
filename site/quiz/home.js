@@ -34,17 +34,18 @@
   // Set size: the reader's choice, else 5 (A/B size, launched 2026-11-27: with
   // 5 instead of 10, finished a set 41 % → 57 %, returning 19 % → 31 %).
   function setSize() { return S.prefs.size || 5; }
-  var EXAM_DAY = '2026-12-06';
+  // The last two weeks before an exam (site/today.js works out its day, so nothing to set each time).
+  var RUSH_DAYS = 14;
   function rushLine() {
     var lv = String(LEVEL || '').toLowerCase();
     if (!/^n[1-5]$/.test(lv)) return '';
-    var d = Math.round((Date.parse(EXAM_DAY + 'T00:00:00+09:00') - Date.parse(today() + 'T00:00:00+09:00')) / 86400e3);
-    if (d < 0) return '';
+    var ex = T.nextEx()[0], d = T.daysTo(ex), at = T.exDate(ex);
+    if (d > RUSH_DAYS) return '';
     var base = EN ? '/' : '/zh/', b = [];
     b.push('<a class="q-btn" href="' + base + lv + '-mock-test/" data-rush="mock">' + t('限时模考', 'Timed mock test') + '</a>');
     if (ALL.some(isCk)) b.push('<a class="q-btn" href="' + base + lv + '-listening/" data-rush="listen">' + t('听力专练', 'Listening practice') + '</a>');
-    var head = d === 0 ? t('今天就是 JLPT，加油！', 'JLPT is today — good luck!') : t('距离 12 月 6 日 JLPT 还有 ' + d + ' 天', d + (d === 1 ? ' day' : ' days') + ' to the JLPT on December 6');
-    return '<div class="q-rush"><b>' + head + '</b>' + (d > 0 ? '<span class="q-rush-sub">' + t('最后几天：先把上面的错题清掉，再做一次限时模考、练练听力：', 'In the last days: clear the reviews above, sit a timed mock, practise listening:') + '</span><div class="q-rush-b">' + b.join('') + '</div>' : '') + '</div>';
+    var head = d === 0 ? t('今天就是 JLPT，加油！', 'JLPT is today — good luck!') : t('距离 ' + (at.getMonth() + 1) + ' 月 ' + at.getDate() + ' 日 JLPT 还有 ' + d + ' 天', d + (d === 1 ? ' day' : ' days') + ' to the JLPT on ' + at.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }));
+    return '<div class="q-rush"><b>' + head + '</b>' + (d > 0 ? '<span class="q-rush-sub">' + t('考前：先把上面的错题清掉，再做一次限时模考、练练听力：', 'Before the exam: clear the reviews above, sit a timed mock, practise listening:') + '</span><div class="q-rush-b">' + b.join('') + '</div>' : '') + '</div>';
   }
   app.addEventListener('click', function (e) { var r = e.target.closest('[data-rush]'); if (r) track('exam_rush_click', { to: r.getAttribute('data-rush'), level: LEVEL }); }, true);
   function home() {

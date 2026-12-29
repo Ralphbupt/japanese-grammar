@@ -47,8 +47,7 @@
   function ico(k, cls) { return '<svg class="' + (cls || 'hd-ic') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IC[k] + '</svg>'; }
 
   // ─── The exam aimed at: the first Sunday of July or December ───
-  var exDate = T.exDate, daysTo = T.daysTo;   // site/today.js: the study plan counts to the same day
-  function nextEx() { var y = new Date().getFullYear(); return [y + '-07', y + '-12', y + 1 + '-07', y + 1 + '-12'].filter(function (k) { return daysTo(k) >= 0; }).slice(0, 2); }
+  var exDate = T.exDate, daysTo = T.daysTo, nextEx = T.nextEx;   // site/today.js: the study plan counts to the same day
   function exName(k) { var m = +k.slice(5), y = k.slice(0, 4); return b(y + ' 年 ' + m + ' 月', (m === 7 ? 'July ' : 'December ') + y); }
   function goal(S) { var g = (S.prefs || {}).goal; return g && LV.indexOf(g.lv) >= 0 && /^20\d\d-(07|12)$/.test(g.ex || '') && daysTo(g.ex) >= 0 ? g : null; }
   function setGoal(g) {

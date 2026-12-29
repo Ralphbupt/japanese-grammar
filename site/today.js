@@ -140,6 +140,8 @@ window.jpToday = (function () {
   function exDate(k) { var d = new Date(+k.slice(0, 4), +k.slice(5) - 1, 1); d.setDate(1 + (7 - d.getDay()) % 7); return d; }
   function dayDiff(a, b) { return Math.round((Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) - Date.UTC(a.getFullYear(), a.getMonth(), a.getDate())) / 864e5); }   // calendar days, a clock change or not
   function daysTo(k, day) { return dayDiff(day || new Date(), exDate(k)); }
+  // The next two exams from today on, this one included on its day.
+  function nextEx(day) { var y = (day || new Date()).getFullYear(); return [y + '-07', y + '-12', y + 1 + '-07', y + 1 + '-12'].filter(function (k) { return daysTo(k, day) >= 0; }).slice(0, 2); }
   // → { lv, ex, st: none | bad (no month to count to) | over | today | ahead, at: Date, sure: the day is official, days }
   function exam(S, day) {
     var g = ((S || state()).prefs || {}).goal; if (!g || !/^N[1-5]$/.test(g.lv || '')) return { st: 'none' };
@@ -728,7 +730,7 @@ window.jpToday = (function () {
 
   return {
     stamp: stamp, press: press, makeup: makeup, stampRow: stampRow, seals: seals, award: award, sealsOn: SEALS_ON, sealsReady: sealsReady, sealSrc: sealSrc, sealName: sealName, sealLeft: sealLeft, sealMark: sealMark, band: scoreBand, LV: LV, state: state, put: put, day: today, due: due, missed: missed, alive: alive, round: round, study: study, take: take, came: came, sync: sync, isNewCard: function (x) { return newCard(x, midnight()); }, studied: studied, over: over, begin: begin, run: run, finish: finish, others: others, wordLv: wordLv, questionLv: qLv, newToday: newToday, NONE: NONE, qHash: qHash, readQ: readQ, readLv: readLv, plan: plan, savePlan: savePlan,
-    openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, keys: keys, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook, exDate: exDate, daysTo: daysTo, exam: exam, least: least, aim: aim,
+    openPlan: openPlan, DEF: DEF, tag: tag, goal: goal, setGoal: setGoal, kinds: kinds, newWords: newWords, keys: keys, newCards: newCards, wordsToday: wordsToday, away: away, forecast: forecast, outlook: outlook, exDate: exDate, nextEx: nextEx, daysTo: daysTo, exam: exam, least: least, aim: aim,
     mins: mins, firstLv: firstLv, CAP: CAP, load: load, ready: ready, watch: watch, say: say, href: href, back: back, need: need, sets: sets, keepSet: keepSet, dropSet: dropSet, begun: begun, practice: practice, ddKey: ddKey, lsKey: lsKey,
     failed: function () { return !!((bad.g && !CARDS) || (bad.q && !BANK)); },
     wordDue: function (x) { return wordDue(x, Date.now()); }, index: function () { return INDEX; }, cards: function () { return CARDS; }, has: function () { return !!BANK; },
