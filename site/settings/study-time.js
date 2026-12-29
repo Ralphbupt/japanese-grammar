@@ -94,9 +94,9 @@
     var J = function (t, x, y, size, max, color, weight, align) { do { g.font = (weight || 400) + ' ' + size + 'px ' + FJ; } while (g.measureText(t).width > max && (size -= 2) > 14); g.fillStyle = color; g.textAlign = align || 'left'; g.fillText(t, x, y); };
     g.fillStyle = '#f7f4ec'; g.fillRect(0, 0, W, H); R(48, 48, W - 96, H - 96, 36, '#fffdf8');
     R(110, 112, 76, 76, 12, red); T('文', 148, 168, 50, '#fff', 700, 'center');
-    T('jpnotes', 206, 146, 38, ink, 700); T(sub, 206, 186, 28, mute);
+    T('jpnotes.dev', 206, 146, 38, ink, 700); T(sub, 206, 186, 28, mute);
     T(right, W - 110, 160, 30, mute, 400, 'right');
-    var free = en ? 'Free Japanese · JLPT N5–N1' : '免费学日语 · JLPT N5–N1', way = url && window.qrcode; T(way ? 'jpnotes.dev · ' + free : free, 110, H - 112, 28, mute);
+    var free = en ? 'Free Japanese · JLPT N5–N1' : '免费学日语 · JLPT N5–N1', way = url && window.qrcode; T(free, 110, H - 112, 28, mute);
     if (way) { qr(g, url, W - 104 - 236, H - 84 - 236, 236); T(cta || (en ? 'Pick a level and start today' : '选个级别，今天就能开始'), 110, H - 226, 42, ink, 700); T(en ? 'Scan to try. No sign-up.' : '扫码试试，不用注册', 110, H - 174, 32, ui, 600); }
     else T('jpnotes.dev', W - 110, H - 112, 30, ink, 700, 'right');
     return { c: c, g: g, T: T, R: R, J: J };
@@ -176,7 +176,7 @@
   }
   function words(P, en) {
     var c = P.cats.slice(0, 3).map(function (k) { return (en ? k[2] : k[1]) + ' ' + fmt(P.by[k[0]], en); }).join(en ? ', ' : '、');
-    return en ? pname(P.p, 1) + ' on jpnotes: ' + fmt(P.total, 1) + ' of Japanese' + (c ? ' (' + c + ')' : '') + ', ' + P.q + ' questions, ' + P.streak + ' days in a row.'
+    return en ? pname(P.p, 1) + ' on jpnotes.dev: ' + fmt(P.total, 1) + ' of Japanese' + (c ? ' (' + c + ')' : '') + ', ' + P.q + ' questions, ' + P.streak + ' days in a row.'
       : '日语打卡｜' + pname(P.p) + '学了 ' + fmt(P.total) + (c ? '（' + c + '）' : '') + '，做了 ' + P.q + ' 题，连续 ' + P.streak + ' 天。';
   }
   // 小队邀请 (team.js): a big code to scan, the team code to type, who asks. o = { name, by, code, url, n, anchor, ga }
@@ -188,7 +188,7 @@
     return S.c;
   }
   function invite(o) {
-    var en = isEn(), tx = en ? 'I study Japanese on jpnotes. Join my team “' + o.name + '” and check in with me. Team code ' + o.code + ', or tap to join:' : '我在 jpnotes 学日语，来加入我的小队「' + o.name + '」一起打卡吧。组队码 ' + o.code + '，或者点开链接加入：';
+    var en = isEn(), tx = en ? 'I study Japanese on jpnotes.dev. Join my team “' + o.name + '” and check in with me. Team code ' + o.code + ', or tap to join:' : '我在 jpnotes.dev 学日语，来加入我的小队「' + o.name + '」一起打卡吧。组队码 ' + o.code + '，或者点开链接加入：';
     dialog(function (u) { return inviteCard(o, en, u); }, tx, { label: en ? 'Invite a friend' : '邀请朋友', src: 'team', url: o.url, anchor: o.anchor, ga: o.ga });
   }
   // The picture in a small dialog — send it (phones), save it, copy the words with the link, or the share menu (more).

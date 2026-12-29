@@ -92,7 +92,7 @@
   function invited() {
     if (inv.bad) return '<section class="tm-card"><h2>' + t('这个邀请打不开', 'This invitation can’t be opened') + '</h2><p>' + esc(inv.bad) + '</p></section>' + (D ? '' : none());
     return '<section class="tm-card tm-f"><h2>' + (inv.by ? t(esc(inv.by) + ' 邀请你加入「' + esc(nm(inv.name)) + '」', esc(inv.by) + ' invites you to “' + esc(nm(inv.name)) + '”') : t('邀请你加入「' + esc(nm(inv.name)) + '」', 'Join “' + esc(nm(inv.name)) + '”')) + '</h2><p>' + t('队里现在有 ' + inv.n + ' 人' + (inv.run ? '，已经全队连续学习 ' + inv.run + ' 天。' : '。'), inv.n + (inv.n > 1 ? ' people' : ' person') + ' so far' + (inv.run ? ', ' + days(inv.run) + ' in a row together.' : '.')) + '</p>' +
-      (st === 'out' ? '<p>' + t('jpnotes 是免费的日语学习网站（JLPT N5～N1）。每天学一点，队友之间看得到谁学了。', 'jpnotes is a free site for learning Japanese (JLPT N5–N1). Study a little each day; teammates see who did.') + '</p>' : '') +
+      (st === 'out' ? '<p>' + t('jpnotes.dev 是免费的日语学习网站（JLPT N5～N1）。每天学一点，队友之间看得到谁学了。', 'jpnotes.dev is a free site for learning Japanese (JLPT N5–N1). Study a little each day; teammates see who did.') + '</p>' : '') +
       (D ? '<p>' + esc(t('你已经在「' + D.name + '」里了，退出以后才能加入别的小队。', 'You are in “' + D.name + '” already. Leave it before joining another.')) + '</p>' : inv.full ? '<p>' + esc(t(WHY.full[0], WHY.full[1])) + '</p>' :
         st === 'out' ? signIn(t('登录后加入', 'Sign in to join')) + '<p class="tm-how">' + t('邮箱收一个验证码就行，不用设密码。', 'A code by email is enough: no password to set.') + '</p>' : field('tm-nick', t('你的昵称', 'Your nickname'), nick()) + go('join', t('加入', 'Join'), 1)) + (D ? '' : say() + SEE) + '</section>';
   }
@@ -121,7 +121,7 @@
     if (b.hasAttribute('data-inv')) { open.inv = !open.inv; sel = '[data-inv]'; }
     else if (b.hasAttribute('data-copy')) {
       ev('team_invite', { how: 'copy' }); var i = document.getElementById('tm-link');
-      jpShare.copy(t('我在 jpnotes 学日语，来加入我的小队「' + nm(D.name) + '」一起打卡吧。组队码 ' + show(D.code) + '，或者点开链接加入：', 'I study Japanese on jpnotes. Join my team “' + nm(D.name) + '” and check in with me. Team code ' + show(D.code) + ', or tap to join:') + ' ' + jpShare.link(link(), 'text'), function () { said = t('已复制，发给朋友就行', 'Copied: send it to a friend'); draw(); }, function () { i.focus(); i.select(); });
+      jpShare.copy(t('我在 jpnotes.dev 学日语，来加入我的小队「' + nm(D.name) + '」一起打卡吧。组队码 ' + show(D.code) + '，或者点开链接加入：', 'I study Japanese on jpnotes.dev. Join my team “' + nm(D.name) + '” and check in with me. Team code ' + show(D.code) + ', or tap to join:') + ' ' + jpShare.link(link(), 'text'), function () { said = t('已复制，发给朋友就行', 'Copied: send it to a friend'); draw(); }, function () { i.focus(); i.select(); });
       return;
     }
     else if (b.hasAttribute('data-card')) { jpTime.invite({ name: nm(D.name), by: D.members.filter(function (m) { return m.me; })[0].nick, code: show(D.code), url: link(), anchor: b, ga: function (how) { ev('team_invite', { how: how }); } }); return; }

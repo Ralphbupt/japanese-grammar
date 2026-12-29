@@ -19,9 +19,9 @@ async function run(site) {
   for (const lang of PAGE_LANGS) {
     const en = lang.code === "en", T = (zh, e) => (en ? e : zh), base = `${SITE_PATH}${lang.dir}`, v = langVariant("app", lang);
     const m = {
-      title: T("下载 jpnotes App | Windows、Mac、安卓上学日语（JLPT N5–N1）", "Download the jpnotes App — JLPT N5–N1, Windows, Mac, Android"),
-      desc: T("jpnotes 的桌面和手机 App：课文、练习、听力、背单词、模拟题都能离线用，登录后和网站同步进度。", "The jpnotes app for computers and phones: lessons, practice, listening, vocabulary and mock tests that work offline and sync with the site."),
-      h1: T("下载 jpnotes App（试用版）", "Download the jpnotes app (trial version)"), crumb: T("下载 App", "Download"),
+      title: T("下载 jpnotes.dev App | Windows、Mac、安卓上学日语（JLPT N5–N1）", "jpnotes.dev App for Windows, Mac & Android — JLPT N5–N1"),
+      desc: T("jpnotes.dev 的桌面和手机 App：课文、练习、听力、背单词、模拟题都能离线用，登录后和网站同步进度。", "The jpnotes.dev app for computers and phones: lessons, practice, listening, vocabulary and mock tests that work offline and sync with the site."),
+      h1: T("下载 jpnotes.dev App（试用版）", "Download the jpnotes.dev app (trial version)"), crumb: T("下载 App", "Download"),
       lead: T("网站上的课文、练习、听力、单词和模拟题，装在电脑或手机里，没有网络也能学。现在是试用版，遇到问题请告诉我们。", "The site's lessons, practice, listening, vocabulary and mock tests on your computer or phone, also without a connection. This is a trial version: please tell us what goes wrong."),
     };
     const get = [
@@ -60,7 +60,7 @@ ${APP_OLD.map((o) => `<h3>${o.version} <small>${o.date}</small></h3><p>${T(o.zh,
 <h2>${T("遇到问题", "If something goes wrong")}</h2>
 <p>${T(`在 App 里写反馈，或者写信到 <a href="mailto:hello@jpnotes.dev">hello@jpnotes.dev</a>，说一下用的是什么设备、在哪一步出的问题，有截图更好。App 收集什么、怎么关掉统计，见<a href="${base}privacy/">隐私政策</a>；使用规则见<a href="${base}terms/">使用条款</a>。`, `Send feedback in the app, or write to <a href="mailto:hello@jpnotes.dev">hello@jpnotes.dev</a> with your device and the step where it happened; a screenshot helps. What the app records and how to switch it off is in the <a href="${base}privacy/">privacy policy</a>; the rules are in the <a href="${base}terms/">terms of use</a>.`)}</p></div>`;
     const schema = JSON.stringify([{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "jpnotes.dev", item: SITE }, { "@type": "ListItem", position: 2, name: m.crumb, item: v.url }] },
-      ...(APP_LIVE ? [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "jpnotes", applicationCategory: "EducationalApplication", operatingSystem: [APP.windows && "Windows", APP.mac && "macOS", APP.android && "Android", APP.ios && "iOS"].filter(Boolean).join(", "), softwareVersion: APP.version, url: v.url, inLanguage: lang.htmlLang, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }] : [])]).replace(/</g, "\\u003c");
+      ...(APP_LIVE ? [{ "@context": "https://schema.org", "@type": "SoftwareApplication", name: "jpnotes.dev", alternateName: "jpnotes", applicationCategory: "EducationalApplication", operatingSystem: [APP.windows && "Windows", APP.mac && "macOS", APP.android && "Android", APP.ios && "iOS"].filter(Boolean).join(", "), softwareVersion: APP.version, url: v.url, inLanguage: lang.htmlLang, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }] : [])]).replace(/</g, "\\u003c");
     // /app/signin/: where the app's "Sign in with Google" lands (site/app-signin.js). Always noindex, linked nowhere.
     const sv = langVariant("app/signin", lang), sh1 = T("登录 jpnotes App", "Sign in to the jpnotes app");
     const sbody = `<style>.as{max-width:26rem;margin:1.5rem 0}.as p{line-height:1.7;margin:.4rem 0}.as .as-mail{font-weight:600;font-size:1.1rem;overflow-wrap:anywhere}.as-btn{display:inline-flex;align-items:center;text-decoration:none;min-height:48px;padding:0 1.6rem;margin:1rem 0 .4rem;border:0;border-radius:10px;font:inherit;font-weight:600;background:var(--ui);color:var(--ui-on);cursor:pointer}.as-btn:disabled{opacity:.6}.as .as-err{color:var(--accent)}.as .as-sub{color:var(--text-muted);font-size:.85rem}</style><div class="as" id="app-signin" data-lang="${lang.code}"></div><script src="${SITE_PATH}app-signin.js?v=${signinHash}" defer></script>`;
