@@ -8,6 +8,16 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-31 · N3、N2、N1 汉字表||2026-12-31 · Kanji lists for N3, N2 and N1
+
+:::zh
+汉字表现在 N5 到 N1 都有了：新增 [N3](/n3-kanji/)（353 个）、[N2](/n2-kanji/)（367 个）和 [N1](/n1-kanji/)（916 个）。每个字都有音读、训读、意思和常用词，可以查字、遮住读音自己背，也可以把词加进生词本。
+:::
+
+:::en
+There is now a kanji list for every level: [N3](/n3-kanji/) (353), [N2](/n2-kanji/) (367) and [N1](/n1-kanji/) (916) are new. Each kanji has its readings, meaning and common words. You can look one up, hide the readings to test yourself, and add words to your word list.
+:::
+
 ## 2026-12-31 · App 0.1.4：修好「恢复旧版本」，点数字看单词||2026-12-31 · App 0.1.4: earlier versions of your progress, words behind the numbers
 
 :::zh
