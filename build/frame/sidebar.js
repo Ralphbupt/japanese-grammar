@@ -250,7 +250,7 @@ function run(site) {
   // too, which is in every level's list), or it is this level's already.
   function lvPage(lv) {
     if (lv === pageLv || slug === 'lesson00') return '';
-    var n = lv.toLowerCase(), base = /^\\/zh(\\/|$)/.test(path) ? '/zh/' : '/', m = slug.match(/^(jlpt-)?n[1-5]-(.+)$/), sfx = m && (m[2] === 'kanji' && !/^N[45]$/.test(lv) ? 'words' : m[2]);
+    var n = lv.toLowerCase(), base = /^\\/zh(\\/|$)/.test(path) ? '/zh/' : '/', m = slug.match(/^(jlpt-)?n[1-5]-(.+)$/), sfx = m && m[2];
     if (m && ((m[1] && /^(key|past-exam)-grammar$/.test(sfx)) || (!m[1] && /^(practice|vocabulary|grammar|listening|reading|writing|mock-test|cards|words|kanji|vocabulary-list|grammar-audio|news|news-audio)$/.test(sfx)))) return base + (m[1] || '') + n + '-' + sfx + '/' + (m[2] === 'words' && window.jpWordView && window.jpWordView.list() ? '?tab=list' : '');
     if (/^N[1-5]_grammar_list$/.test(slug)) return base + lv + '_grammar_list/';
     return m || /^N[1-5]$/.test(slug) || /^lesson\\d+$/.test(slug) ? base + lv + '/' : '';

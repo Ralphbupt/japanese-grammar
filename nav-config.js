@@ -63,7 +63,7 @@ module.exports = {
     { href: "{l}-words/", v: "study", zh: "背单词", en: "Study" },
     { href: "{l}-words/?tab=list", v: "list", zh: "单词表", en: "Word list" },
     { href: "{l}-vocabulary-list/", zh: "真题高频词", en: "Tested words" },
-    { href: "{l}-kanji/", zh: "汉字表", en: "Kanji", levels: ["N5", "N4"] },
+    { href: "{l}-kanji/", zh: "汉字表", en: "Kanji" },
   ],
   // The practice pages are shared: a set belongs to where it was opened from. quiz.js names the place
   // (body[data-qfrom], kept with the set); the row it means:
