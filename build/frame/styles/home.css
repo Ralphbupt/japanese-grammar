@@ -43,6 +43,9 @@ html.has-dash .home-hero { display: none; }
 #home-dash { padding: 2rem 0 .6rem; }
 html:not(.has-dash) #home-dash { padding-bottom: 0; max-width: 36rem; }
 #home-dash h1 { font-size: 1.75rem; line-height: 1.35; margin: 0 0 1.1rem; border: 0; padding: 0; color: var(--text-strong); }
+.hd-year { margin: 0 0 1.4rem; } #home-dash .hd-year a { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .1rem 1.2rem; padding: .95rem 1.2rem; border-radius: var(--radius); background: linear-gradient(100deg, #0b1026, #2a2a66 45%, #864268 80%, #d98360); color: #fff; text-decoration: none; }
+.hd-year i { font-style: normal; } @media (max-width: 640px) { .hd-year { margin-bottom: .7rem; } #home-dash .hd-year a { padding: .45rem .9rem; } .hd-year i { display: none; } .hd-year b { font-size: .98rem !important; } }
+.hd-year b { font-size: 1.12rem; } .hd-year span span { color: inherit; }
 .hd-grid { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 1.6rem; }
 .hd-card { padding: 1.1rem 1.25rem; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--card-bg); }
 .hd-card h2, .hd-today > h2 { font-size: 1.05rem; margin: 0 0 .7rem; padding: 0; border: 0; color: var(--text-strong); }

@@ -405,6 +405,13 @@
       ' <button type="button" data-restart>' + b('重新选级别', 'Pick another level') + '</button></p>' + (lv === 'N5' ? '<p class="hd-first">' + b('还不认识假名？', 'Can’t read kana yet? ') + a('lesson00/', 'kana', '', b('先看五十音图', 'Start with the kana chart') + ' →') + '</p>' : '') +
       '<div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + '</div>';
   }
+  // The year's recap (/2026/, site/recap.js): from December 31 to January 10, for a reader with a day of 2026 in the record.
+  function yearHtml(S) {
+    var d = T.day(), k, has = false; if (d < '2026-12-31' || d > '2027-01-10') return '';
+    for (k in S.days || {}) if (k.slice(0, 5) === '2026-' && S.days[k] > 0) has = true;
+    for (k in S.words || {}) has = true;
+    return has ? '<p class="hd-year">' + a('2026/', 'year', '', '<b>' + b('我的 2026 日语小结', 'My Japanese, 2026') + '</b><span><i>' + b('你的「今年の漢字」是哪个？', 'Which kanji was your year?') + '</i> →</span>') + '</p>' : '';
+  }
   function render() {
     var foc = document.activeElement, was = foc && el.contains(foc) && foc.hasAttribute('data-retry') ? '[data-retry]' : foc && el.contains(foc) && foc.hasAttribute('data-oth') ? '[data-oth]' : foc && el.contains(foc) && foc.hasAttribute('data-plan') ? '[data-plan="' + foc.getAttribute('data-plan') + '"]' : '';
     var S = T.state(), L = ls('jp_last_lesson'), done = T.studied(S), start = !done && LV.indexOf(localStorage.getItem('jp_start')) >= 0, has = done || start;
@@ -418,7 +425,7 @@
     var TD = has ? todayHtml(S, R) : null, CO = has ? goOnHtml(R, R.lv, start) : null;
     if (!has) el.innerHTML = contHtml(R.xs.filter(function (x) { return /lesson/.test(x.to); }));
     else if (start) el.innerHTML = startHtml(S, R.lv, TD, CO);
-    else el.innerHTML = '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + weekHtml(S, R.lv) + '</div>';
+    else el.innerHTML = yearHtml(S) + '<h1>' + b('今天学点什么？', 'What’s on for today?') + '</h1><div class="hd-grid">' + goalHtml(S) + TD.h + CO.h + weekHtml(S, R.lv) + '</div>';
     el.hidden = false;
     links();
     if (was && (was = el.querySelector(was))) was.focus({ preventScroll: true });

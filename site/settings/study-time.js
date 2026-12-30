@@ -233,7 +233,7 @@
     dialog(function (u) { return resCard(o, en, u); }, o.text, { label: en ? 'Share your result' : '分享成绩', src: o.k, url: url, anchor: o.anchor,
       ga: function (how) { if (window.gaEvent) window.gaEvent('result_share', { k: o.k, how: how, n: o.n }); } });
   }
-  window.jpTime = { CATS: CATS, period: period, fmt: fmt, pname: pname, kind: kind, share: share, card: card, result: result, seal: seal, invite: invite };
+  window.jpTime = { CATS: CATS, period: period, fmt: fmt, pname: pname, kind: kind, share: share, card: card, result: result, seal: seal, invite: invite, pic: { dialog: dialog, qr: qr, tw: tw, F: F } };
 
   var K = '', last = 0, at = Date.now(), pend = 0, pushed = 0, media = [];
   function touch() { last = Date.now(); }
