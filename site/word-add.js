@@ -21,7 +21,8 @@
   }
   function shard(ch) {
     var b = H(ch);
-    ixP = ixP || get(FULL + 'index.json').catch(function (e) { ixP = null; throw e; });
+    // list.json = index.json under a name of its own: index.json is asked for by the extension only, whose users are counted by it
+    ixP = ixP || get(FULL + 'list.json').catch(function (e) { ixP = null; throw e; });
     return SH[b] || (SH[b] = ixP.then(function (ix) { return ix.shards.indexOf(b) < 0 ? {} : get(FULL + ix.version + '/' + b + '.json'); }).catch(function (e) { delete SH[b]; throw e; }));
   }
   // The typed text and the dictionary forms it can come from (食べた → 食べる), as { form: 1 }
