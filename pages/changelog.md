@@ -8,6 +8,20 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-31 · App 0.1.4：修好「恢复旧版本」，点数字看单词||2026-12-31 · App 0.1.4: earlier versions of your progress, words behind the numbers
+
+:::zh
+[App 试用版](/app/)更新到 0.1.4，修好了「恢复旧版本」：以前列表显示不出来，现在能选一个以前的进度恢复。已经装好的 App 会提示更新。
+
+背单词页上「已掌握」「在学」「没学」的数字可以点了，点开就是对应的单词，在学的词会写明哪天复习。网站和 App 都有。
+:::
+
+:::en
+The [trial app](/app/) is now 0.1.4. "Restore an earlier version" works again: the list of earlier copies of your progress did not show. An installed app tells you about the update.
+
+On the words pages, the numbers learned, learning and not started can be tapped to see those words, with the day each one you are learning comes back. This works on the site and in the app.
+:::
+
 ## 2026-12-30 · App 0.1.3：拍照翻译、自己查单词、选项换位置||2026-12-30 · App 0.1.3: photo translation, look words up yourself, options change places
 
 :::zh
