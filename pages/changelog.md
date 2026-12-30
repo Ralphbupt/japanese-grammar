@@ -8,6 +8,16 @@
 Notable updates to the site, newest first. Small fixes and design tweaks aren't listed. Questions or ideas: use "💬 Comments & feedback" at the end of any page, or write to hello@jpnotes.dev.
 :::
 
+## 2026-12-31 · 我的 2026 日语小结||2026-12-31 · My Japanese, 2026
+
+:::zh
+[我的 2026 日语小结](/2026/)：这一年学了多少天、答了多少题、常在几点学。日本每年 12 月选一个「今年の漢字」，这里按你的学习记录给你一个，再选一个 2027 年的字，做成图留作纪念。统计在你的浏览器里完成，不会上传。1 月 31 日前都能看。
+:::
+
+:::en
+[My Japanese, 2026](/2026/): how many days you studied, how many questions you answered, and at what hour. Each December Japan picks a kanji of the year; here you get one from your own record, pick another for 2027, and keep both as a picture. It is counted in your browser and never sent. Open until January 31.
+:::
+
 ## 2026-12-31 · N3、N2、N1 汉字表||2026-12-31 · Kanji lists for N3, N2 and N1
 
 :::zh
