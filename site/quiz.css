@@ -268,6 +268,43 @@ html.theme-dark .q-ai .q-btn:not(.q-ai-main) { border-color: color-mix(in srgb, 
 .q-intro { margin: 0 0 .6rem; line-height: 2.1; font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, serif; }
 .q-passage { border: 1px solid var(--border); border-radius: var(--radius); padding: .9rem 1.1rem; margin-bottom: 1.1rem; background: var(--bg); font-family: "Hiragino Mincho ProN", "Yu Mincho", YuMincho, serif; font-size: 1.05rem; line-height: 2.2; max-height: 55vh; overflow-y: auto; }
 .q-passage p { margin: 0 0 .4rem; }
+/* Computers, for those who want it (a reader, 2026-12-31; a switch over the text, off at first: the owner): the text stays in sight
+   on the left, its questions on the right, on a wider page. One long left cell beside all the others; the last row takes what is left
+   over, so nothing is pulled apart. A text with a table and the mock test with its answer sheet need a wider window. */
+.q-side { display: none; }
+@media (min-width: 1100px) {
+  .q-side { display: flex; align-items: center; gap: .4em; width: fit-content; margin: -.5rem 0 .7rem auto; padding: .25rem .1rem; border: 0; background: none; color: var(--ui); font: inherit; font-size: .86rem; line-height: 1.4; cursor: pointer; }
+  .q-side:hover { text-decoration: underline; text-underline-offset: .2em; }
+  html.rd-side #content:has(.q-card > .q-passage) { --col: calc(1320px * var(--big)); }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *):not(:has(> .q-passage table)) { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); grid-template-rows: repeat(39, auto) 1fr; column-gap: 2.2rem; align-items: start; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *):not(:has(> .q-passage table)) > * { grid-column: 2; min-width: 0; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *):not(:has(> .q-passage table)) > :is(.q-prob, .q-intro, .q-pre-line, .q-side) { grid-column: 1 / -1; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *):not(:has(> .q-passage table)) > .q-passage { grid-column: 1; grid-row: auto / span 35; position: sticky; top: calc(var(--head-h, 60px) + 1rem); max-height: calc(100vh - var(--head-h, 60px) - 2rem); margin-bottom: 0; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *):not(:has(> .q-passage table)) > .q-passage + .q-sub { border-top: 0; margin-top: 0; padding-top: 0; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *):not(:has(> .q-passage table)) > .q-passage + .q-stem { margin-top: 0; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *):not(:has(> .q-passage table)) :is(.q-stem, .q-opt) { font-size: 1.08rem; line-height: 1.9; }
+}
+@media (min-width: 1100px) and (max-width: 1399px) { .q-card:has(> .q-passage table) > .q-side { display: none; } }
+@media (min-width: 1100px) and (max-width: 1599px) { .q-mgrid > .q-card > .q-side { display: none; } }
+@media (min-width: 1400px) {
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *) { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); grid-template-rows: repeat(39, auto) 1fr; column-gap: 2.2rem; align-items: start; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *) > * { grid-column: 2; min-width: 0; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *) > :is(.q-prob, .q-intro, .q-pre-line, .q-side) { grid-column: 1 / -1; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *) > .q-passage { grid-column: 1; grid-row: auto / span 35; position: sticky; top: calc(var(--head-h, 60px) + 1rem); max-height: calc(100vh - var(--head-h, 60px) - 2rem); margin-bottom: 0; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *) > .q-passage + .q-sub { border-top: 0; margin-top: 0; padding-top: 0; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *) > .q-passage + .q-stem { margin-top: 0; }
+  html.rd-side .q-card:has(> .q-passage):not(.q-mgrid > *) :is(.q-stem, .q-opt) { font-size: 1.08rem; line-height: 1.9; }
+}
+@media (min-width: 1600px) {
+  html.rd-side .q-card:has(> .q-passage) { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); grid-template-rows: repeat(39, auto) 1fr; column-gap: 2.2rem; align-items: start; }
+  html.rd-side .q-card:has(> .q-passage) > * { grid-column: 2; min-width: 0; }
+  html.rd-side .q-card:has(> .q-passage) > :is(.q-prob, .q-intro, .q-pre-line, .q-side) { grid-column: 1 / -1; }
+  html.rd-side .q-card:has(> .q-passage) > .q-passage { grid-column: 1; grid-row: auto / span 35; position: sticky; top: calc(var(--head-h, 60px) + 1rem); max-height: calc(100vh - var(--head-h, 60px) - 2rem); margin-bottom: 0; }
+  html.rd-side .q-card:has(> .q-passage) > .q-passage + .q-sub { border-top: 0; margin-top: 0; padding-top: 0; }
+  html.rd-side .q-card:has(> .q-passage) > .q-passage + .q-stem { margin-top: 0; }
+  html.rd-side .q-card:has(> .q-passage) :is(.q-stem, .q-opt) { font-size: 1.08rem; line-height: 1.9; }
+}
+
 /* The phrase a question asks about (「X」とあるが), underlined as on the real test: heavier than a link so it can be found in a long passage. */
 .q-passage u { text-decoration: underline solid var(--text); text-decoration-thickness: 2px; text-underline-offset: .32em; text-decoration-skip-ink: none; }
 .q-pblank { display: inline-grid; place-items: center; min-width: 1.8em; padding: 0 .35em; border: 1.5px solid var(--text-muted); font-family: system-ui, sans-serif; font-weight: 700; font-size: .9em; line-height: 1.5; }

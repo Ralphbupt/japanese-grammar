@@ -56,6 +56,7 @@
     else if (act === 'prev') ask(+el.getAttribute('data-k'));
     else if (act === 'tip-hint') { var op = !el.parentNode.open; S.prefs.tip = op; save(); if (op) track('tip_hint', { type: el.getAttribute('data-k'), level: LEVEL }); }
     else if (act === 'tip-more') track('tip_more', { type: el.getAttribute('data-k'), level: LEVEL });
+    else if (act === 'side') { sideOn(!sideOn()); track('rd_side', { on: sideOn() ? 1 : 0 }); el.outerHTML = sideBtn(); el = app.querySelector('.q-side'); if (el) el.focus({ preventScroll: true }); }
     else if (act === 'idk') { if (curs && !cur.done) pickInGroup(null); else submit(null); }
     else if (act === 'note') {
       var nb = root().querySelector('.jp-nt[data-nt="q:' + el.getAttribute('data-k') + '"]'), add = nb && nb.querySelector('[data-nt-act="new"]');

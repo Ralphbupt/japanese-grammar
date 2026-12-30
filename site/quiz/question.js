@@ -68,6 +68,17 @@
     if (idx < s.i) replay(group, idx + group.length);
     toTop();
   }
+  // Computers: the text beside its questions or above them (quiz.css .q-side); kept in this browser.
+  function sideOn(v) {
+    var c = document.documentElement.classList;
+    if (v !== undefined) { try { if (v) localStorage.setItem('jp_rd_side', '1'); else localStorage.removeItem('jp_rd_side'); } catch (e) {} c.toggle('rd-side', v); }
+    return c.contains('rd-side');
+  }
+  try { if (localStorage.getItem('jp_rd_side')) document.documentElement.classList.add('rd-side'); } catch (e) {}
+  function sideBtn() {
+    var on = sideOn();
+    return '<button type="button" class="q-side" data-act="side"><svg width="17" height="14" viewBox="0 0 17 14" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x=".7" y=".7" width="15.6" height="12.6" rx="2"/><path d="' + (on ? 'M.7 7h15.6' : 'M8.5.7v12.6') + '"/></svg>' + (on ? t('改回上下排列', 'Text above the questions') : t('左右对照', 'Text beside the questions')) + '</button>';
+  }
   // The passage a question belongs to: intro line, then the text in a box.
   // Lines starting with | are a table; [[n]] is a numbered blank (文章の文法).
   function textHtml(src) {
@@ -184,7 +195,7 @@
     var P = D.passages[q.passage];
     var out = textHtml(P.html);
     out = out.replace(/\[\[(\d+)\]\]/g, function (m, n) { return '<span class="q-pblank' + (+n === q.blank ? ' q-pblank-on' : '') + '" data-n="' + n + '">' + n + '</span>'; });
-    return (P.intro ? '<p class="q-intro" lang="ja">' + P.intro + '</p>' : '') + '<div class="q-passage" lang="ja">' + out + '</div>';
+    return sideBtn() + (P.intro ? '<p class="q-intro" lang="ja">' + P.intro + '</p>' : '') + '<div class="q-passage" lang="ja">' + out + '</div>';
   }
   function table(rows) {
     return '<div class="table-scroll"><table class="q-table">' + rows.map(function (r, i) {

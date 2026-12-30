@@ -201,7 +201,7 @@
     // up to two of this round's other words first: telling them apart is the point
     var fromRound = same.filter(function (y) { return near[y.w]; }).slice(0, 2), picks = [], seen = {};
     seen[gloss(x.m)] = 1;
-    fromRound.concat(same, other).forEach(function (y) { var g = gloss(y.m); if (picks.length < 3 && !seen[g]) { seen[g] = 1; picks.push({ m: g }); } });
+    fromRound.concat(same, other).forEach(function (y) { var g = gloss(y.m); if (picks.length < 3 && !seen[g]) { seen[g] = 1; picks.push({ m: g, y: y }); } });
     picks.push({ m: gloss(x.m), ok: 1 });
     return mix(picks);
   }
@@ -216,9 +216,11 @@
         R.opts.map(function (o, i) { return '<li><button type="button" data-act="pick" data-o="' + i + '"><kbd>' + 'ABCD'.charAt(i) + '</kbd><span>' + esc(o.m) + '</span></button></li>'; }).join('') +
         '</ol><p class="wl-qx"><button type="button" class="wl-link" data-act="pick" data-o="-1">' + t('不认识，看答案', 'I don’t know: show it') + '</button></p>';
     } else {
-      var ok = R.ans.ok, mine = R.ans.o >= 0 ? R.opts[R.ans.o].m : '';
+      var ok = R.ans.ok, po = R.ans.o >= 0 ? R.opts[R.ans.o] : {}, mine = po.m || '';
       h += '<p class="wl-cw" lang="ja">' + ruby(x.w, x.r) + wordAu(x) + '</p>' +
-        '<p class="wl-v ' + (ok ? 'wl-vok' : 'wl-vno') + '">' + (ok ? '✓ ' + t('答对了', 'Correct') : mine ? '✗ ' + t('你选的是：', 'You picked: ') + esc(mine) : t('记一下这个词', 'Take a look at this one')) + '</p>' + back(x) +
+        '<p class="wl-v ' + (ok ? 'wl-vok' : 'wl-vno') + '">' + (ok ? '✓ ' + t('答对了', 'Correct') : mine ? '✗ ' + t('你选的是：', 'You picked: ') + esc(mine) : t('记一下这个词', 'Take a look at this one')) + '</p>' +
+        // the word that meaning belongs to, with its reading and sound (a reader, 2026-12-31)
+        (!ok && po.y ? '<p class="wl-vy">' + t('这是', 'That is ') + ' <span lang="ja">' + ruby(po.y.w, po.y.r) + '</span> ' + wordAu(po.y) + t(' 的意思', '') + '</p>' : '') + back(x) +
         '<div class="wl-ca"><button type="button" class="wl-btn wl-main wl-big" data-act="grade" data-g="' + (ok ? 1 : 0) + '">' + t('下一个', 'Next') + '<small>' +
         (s === 'try' ? '' : s === 'rev' ? (ok ? (k >= WIV.length ? t('掌握', 'learned') : t(WIV[k] + ' 天后复习', 'again in ' + WIV[k] + ' d')) : t('明天再来', 'again tomorrow')) : (ok ? passes(x) ? t('明天复习', 'review tomorrow') : t('再答对一次就过', 'once more to pass') : t('等下再来', 'again in a moment'))) +
         '</small></button></div>' + (ok && s === 'rev' ? '<p class="wl-qx"><button type="button" class="wl-link" data-act="grade" data-g="2">' + t('太简单，不再出现', 'Too easy: no more') + '</button></p>' : '');
