@@ -9,61 +9,61 @@
  "levels": [
   {
    "lv": "N5",
-   "t": "{右|みぎ}は {男|おとこ}、{左|ひだり}は {女|おんな}？",
-   "tz": "右边是男，左边是女？",
-   "te": "Men on the right?",
+   "t": "{右|みぎ}は {女|おんな}、{左|ひだり}は {男|おとこ}？",
+   "tz": "右边是女，左边是男？",
+   "te": "Women on the right?",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
      "{金曜日|きんようび}の {夜|よる}、{二人|ふたり}は {銭湯|せんとう}に {来|き}ました。{入|い}り{口|ぐち}が {二|ふた}つ あります。",
-     "星期五晚上，小琳和阿健来到澡堂。入口有两个。",
-     "On Friday evening Lin and Ken have come to a bath house. There are two entrances."
+     "星期五晚上，阿林和结衣来到澡堂。入口有两个。",
+     "On Friday evening Lin and Yui have come to a bath house. There are two entrances."
     ],
     [
-     "男",
+     "女",
      "{私|わたし}は {毎週|まいしゅう} {来|き}ますから、{何|なん}でも {聞|き}いて ください。",
      "我每个星期都来，有什么尽管问。",
      "I come every week, so ask me anything."
     ],
     [
-     "女",
+     "男",
      "はい、{先生|せんせい}。はじめに {何|なに}を しますか。",
      "好的，老师。先要做什么？",
      "Yes, teacher. What do I do first?"
     ],
     [
-     "男",
+     "女",
      "お{湯|ゆ}に {入|はい}る {前|まえ}に、{体|からだ}を {洗|あら}います。タオルは お{湯|ゆ}に {入|い}れません。",
      "进热水之前先洗身体。毛巾不放进水里。",
      "Before you get into the water you wash. And you don't put your towel in."
     ],
     [
-     "女",
-     "わかりました。けんさんは どちらですか。",
+     "男",
+     "わかりました。ゆいさんは どちらですか。",
      "明白了。你走哪边？",
      "I see. Which side is yours?"
     ],
     [
+     "女",
+     "{女|おんな}の {人|ひと}は {右|みぎ}です。いつも {右|みぎ}です。じゃあ、{一時間後|いちじかんご}に！",
+     "女的在右边。一直都是右边。那一个小时后见！",
+     "Women are on the right. Always on the right. See you in an hour!"
+    ],
+    [
      "男",
-     "{男|おとこ}は {右|みぎ}です。いつも {右|みぎ}です。じゃあ、{一時間後|いちじかんご}に！",
-     "男的在右边。一直都是右边。那一个小时后见！",
-     "Men are on the right. Always on the right. See you in an hour!"
+     "ゆいさん、{待|ま}って ください！ その {字|じ}は「{男|おとこ}」ですよ！",
+     "结衣，等等！那个字是「男」啊！",
+     "Yui, wait! That sign says \"men\"!"
     ],
     [
      "女",
-     "けんさん、{待|ま}って ください！ その {字|じ}は「{女|おんな}」ですよ！",
-     "阿健，等等！那个字是「女」啊！",
-     "Ken, wait! That sign says \"women\"!"
-    ],
-    [
-     "男",
-     "えっ？ ……{本当|ほんとう}ですね。{先週|せんしゅう}は「{男|おとこ}」でしたよ。",
-     "啊？……真的。上星期还是「男」呢。",
-     "What? … You're right. Last week it said \"men\"."
+     "えっ？ ……{本当|ほんとう}ですね。{先週|せんしゅう}は「{女|おんな}」でしたよ。",
+     "啊？……真的。上星期还是「女」呢。",
+     "What? … You're right. Last week it said \"women\"."
     ],
     [
      "",
@@ -72,7 +72,7 @@
      "Next to the door was a notice: \"The men's and women's baths change places every week.\""
     ],
     [
-     "女",
+     "男",
      "{漢字|かんじ}の {勉強|べんきょう}は {大切|たいせつ}ですね、{先生|せんせい}。",
      "学汉字很重要啊，老师。",
      "It's important to study kanji, isn't it, teacher?"
@@ -84,19 +84,19 @@
      "An hour later they drank cold milk."
     ],
     [
-     "男",
+     "女",
      "いい お{湯|ゆ}でしたね。{出口|でぐち}は {右|みぎ}です。いつも {右|みぎ}です。",
      "洗得真舒服。出口在右边。一直都是右边。",
      "That was a good bath. The way out is on the right. Always on the right."
     ],
     [
      "",
-     "けんさんは {右|みぎ}の ドアを {開|あ}けました。{中|なか}には そうじの {道具|どうぐ}が ありました。",
-     "阿健打开了右边的门。里面放着打扫用具。",
-     "Ken opened the door on the right. It was full of cleaning things."
+     "ゆいさんは {右|みぎ}の ドアを {開|あ}けました。{中|なか}には そうじの {道具|どうぐ}が ありました。",
+     "结衣打开了右边的门。里面放着打扫用具。",
+     "Yui opened the door on the right. It was full of cleaning things."
     ],
     [
-     "女",
+     "男",
      "……{先生|せんせい}。はじめに {字|じ}を {読|よ}んで ください。",
      "……老师，请先看字。",
      "… Teacher, please read the sign first."
@@ -104,7 +104,7 @@
    ],
    "q": [
     {
-     "q": "けんさんは どうして {入|い}り{口|ぐち}を まちがえましたか。",
+     "q": "ゆいさんは どうして {入|い}り{口|ぐち}を まちがえましたか。",
      "o": [
       "{漢字|かんじ}を {読|よ}むことが できませんから",
       "お{風呂|ふろ}の {場所|ばしょ}が {先週|せんしゅう}と ちがいましたから",
@@ -112,11 +112,11 @@
       "この {銭湯|せんとう}は {初|はじ}めてでしたから"
      ],
      "a": 2,
-     "x": "「毎週かわります」：上星期右边还是男浴室。他照习惯走，没看字。他每个星期都来，不是第一次。",
-     "xe": "「毎週かわります」: last week the right side was the men's. He went by habit without reading. He comes every week, so it isn't his first time."
+     "x": "「毎週かわります」：上星期右边还是女浴室。她照习惯走，没看字。她每个星期都来，不是第一次。",
+     "xe": "「毎週かわります」: last week the right side was the women's. She went by habit without reading. She comes every week, so it isn't her first time."
     },
     {
-     "q": "{最後|さいご}に、けんさんは {何|なん}の ドアを {開|あ}けましたか。",
+     "q": "{最後|さいご}に、ゆいさんは {何|なん}の ドアを {開|あ}けましたか。",
      "o": [
       "{出口|でぐち}の ドア",
       "{女|おんな}の お{風呂|ふろ}の ドア",
@@ -124,8 +124,8 @@
       "そうじの {道具|どうぐ}が ある {部屋|へや}の ドア"
      ],
      "a": 4,
-     "x": "「中にはそうじの道具がありました」。他以为是出口，又没看字。",
-     "xe": "「中にはそうじの道具がありました」. He thought it was the way out, and again he hadn't read the sign."
+     "x": "「中にはそうじの道具がありました」。她以为是出口，又没看字。",
+     "xe": "「中にはそうじの道具がありました」. She thought it was the way out, and again she hadn't read the sign."
     }
    ],
    "v": [

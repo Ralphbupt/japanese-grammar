@@ -13,96 +13,96 @@
    "tz": "不用电的练习",
    "te": "An evening without electricity",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{火曜日|かようび}の {夜|よる} {七時|しちじ}、けんさんの {部屋|へや}は とても {暗|くら}いです。{電気|でんき}も こたつも、ぜんぶ {消|け}しました。{二人|ふたり}は {小|ちい}さい ライトを {持|も}って います。",
-     "星期二晚上七点，阿健的房间里很暗。灯和被炉全都关了，两人拿着小手电筒。",
-     "It is seven on Tuesday evening, and Ken's room is very dark. The lights and the kotatsu are all off. The two are holding small torches."
+     "{火曜日|かようび}の {夜|よる}{七時|しちじ}です。リンさんと {田中|たなか}さんが ゆいさんの {部屋|へや}に {来|き}ました。{部屋|へや}は とても {暗|くら}いです。{電気|でんき}も こたつも、ぜんぶ {消|け}しました。{三人|さんにん}は {小|ちい}さい ライトを {持|も}って います。",
+     "星期二晚上七点，阿林和田中来到结衣的房间。房间里很暗，灯和被炉全都关了。三个人手里拿着小手电。",
+     "It is seven on Tuesday evening. Lin and Tanaka have come to Yui's room. It is very dark. The lights and the kotatsu are all off, and the three are holding small torches."
     ],
     [
-     "男",
+     "女",
      "これは {何|なん}の {練習|れんしゅう}ですか。",
      "这是什么练习？",
      "What are we practising?"
     ],
     [
-     "女",
+     "男",
      "{防災|ぼうさい}の {練習|れんしゅう}です。{八時|はちじ}まで {電気|でんき}を {使|つか}いません。",
      "防灾练习。到八点为止都不用电。",
      "Getting ready for an emergency. No electricity until eight."
     ],
     [
-     "男",
+     "女",
      "こたつだけ、つけても いいですか。",
      "只开被炉，可以吗？",
      "May I turn on just the kotatsu?"
     ],
     [
-     "女",
+     "男",
      "だめです。……{私|わたし}の リュックに {水|みず}と、パンと、{魚|さかな}の {缶詰|かんづめ}が ありますよ。",
      "不行。……我背包里有水、面包和鱼罐头哦。",
      "No. … But I have water, bread and a tin of fish in my rucksack."
     ],
     [
-     "男",
+     "女",
      "すごいですね。……あれ？ これは {猫|ねこ}の {缶詰|かんづめ}です。",
      "真厉害。……咦？这是猫罐头。",
      "Well done. … Huh? Lin, this is cat food."
     ],
     [
-     "女",
+     "男",
      "えっ。……パンを {食|た}べましょう。",
      "啊。……我们吃面包吧。",
      "Oh. … Let's have the bread."
     ],
     [
      "",
-     "{二人|ふたり}は パンを {食|た}べました。{八時|はちじ}です。",
-     "两人吃了面包。八点到了。",
+     "{三人|さんにん}は パンを {食|た}べました。{八時|はちじ}です。",
+     "三个人吃了面包。八点到了。",
      "They ate the bread. Then it was eight o'clock."
     ],
     [
-     "女",
+     "男",
      "{終|お}わりました！ {電気|でんき}を つけて ください。",
      "结束了！请开灯吧。",
      "We did it! Turn on the light, please."
     ],
     [
-     "男",
+     "女",
      "はい。……あれ？ つきません。",
      "好。……咦？不亮。",
      "OK. … Huh? It won't come on."
     ],
     [
      "",
-     "けんさんは {窓|まど}を {開|あ}けました。{外|そと}も {暗|くら}いです。{町|まち}に {電気|でんき}が ありません。",
-     "阿健打开窗户。外面也是黑的，整条街都没有灯光。",
-     "Ken opened the window. It was dark outside, too. There was not a light in the whole town."
-    ],
-    [
-     "男",
-     "リンさん、{町|まち}の {電気|でんき}も {消|け}しましたか。",
-     "小琳，你把街上的灯也关了？",
-     "Lin, did you turn off the town, too?"
+     "ゆいさんは {窓|まど}を {開|あ}けました。{外|そと}も {暗|くら}いです。{町|まち}に {電気|でんき}が ありません。",
+     "结衣打开窗户。外面也是黑的，整条街都没有灯光。",
+     "Yui opened the window. It was dark outside, too. There was not a light in the whole town."
     ],
     [
      "女",
+     "リンさん、{町|まち}の {電気|でんき}も {消|け}しましたか。",
+     "阿林，你把街上的灯也关了？",
+     "Lin, did you turn off the town, too?"
+    ],
+    [
+     "男",
      "いいえ！ これは {練習|れんしゅう}じゃないですよ！",
      "没有！这可不是练习！",
      "No! This isn't practice!"
     ],
     [
-     "男",
+     "女",
      "{大丈夫|だいじょうぶ}です。{練習|れんしゅう}しましたから。……パンは まだ ありますか。",
      "没关系，我们已经练习过了。……面包还有吗？",
      "We'll be fine. We've had our practice. … Is there any bread left?"
     ],
     [
-     "女",
+     "男",
      "……{猫|ねこ}の {缶詰|かんづめ}だけです。",
      "……只有猫罐头了。",
      "… Only the cat food."
@@ -113,9 +113,9 @@
      "q": "{七時|しちじ}に、{部屋|へや}は どうして {暗|くら}いですか。",
      "o": [
       "{電気|でんき}が つきませんから",
-      "けんさんが {寝|ね}て いますから",
+      "ゆいさんが {寝|ね}て いますから",
       "ライトが ありませんから",
-      "{二人|ふたり}が {電気|でんき}を {消|け}しましたから"
+      "{三人|さんにん}が {電気|でんき}を {消|け}しましたから"
      ],
      "a": 4,
      "x": "「ぜんぶ消しました」「八時まで電気を使いません」：是为了练习自己关的。灯打不开是八点以后的事。",
@@ -130,8 +130,8 @@
       "とても {明|あか}るかったです"
      ],
      "a": 1,
-     "x": "「外も暗いです。町に電気がありません」：真的停电了。练习的只有他们两个人。",
-     "xe": "「外も暗いです。町に電気がありません」: a real power cut. Only the two of them had been practising."
+     "x": "「外も暗いです。町に電気がありません」：真的停电了。练习的只有他们三个人。",
+     "xe": "「外も暗いです。町に電気がありません」: a real power cut. Only the three of them had been practising."
     }
    ],
    "v": [

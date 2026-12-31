@@ -13,102 +13,102 @@
    "tz": "三张纸",
    "te": "Three slips of paper",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "けんさんの テーブルに {紙|かみ}が {三枚|さんまい} あります。{郵便局|ゆうびんきょく}の {紙|かみ}です。「{荷物|にもつ}を {持|も}って {来|き}ました。でも、お{留守|るす}でした」。",
-     "阿健的桌上有三张纸，是邮局留的：「送包裹来过，您不在家」。",
-     "There are three slips of paper on Ken's table. They are from the post office. \"We came with a parcel, but you were out.\""
-    ],
-    [
-     "女",
-     "けんさん、{郵便局|ゆうびんきょく}の {人|ひと}が {三回|さんかい}も {来|き}ましたよ。どこへ {行|い}って いましたか。",
-     "阿健，邮局的人来了三次呢。你去哪儿了？",
-     "Ken, the post office came three times. Where were you?"
+     "{大学|だいがく}の {食堂|しょくどう}です。ゆいさんの テーブルに {紙|かみ}が {三枚|さんまい} あります。{郵便局|ゆうびんきょく}の {紙|かみ}です。「{荷物|にもつ}を {持|も}って {来|き}ました。でも、お{留守|るす}でした」。",
+     "在大学食堂。结衣的桌上有三张纸，是邮局留的：「送包裹来过，您不在家」。",
+     "In the university canteen. There are three slips of paper on Yui's table. They are from the post office. \"We came with a parcel, but you were out.\""
     ],
     [
      "男",
+     "ゆいさん、{郵便局|ゆうびんきょく}の {人|ひと}が {三回|さんかい}も {来|き}ましたよ。どこへ {行|い}って いましたか。",
+     "结衣，邮局的人来了三次呢。你去哪儿了？",
+     "Yui, the post office came three times. Where were you?"
+    ],
+    [
+     "女",
      "どこへも {行|い}きませんでした。ずっと {家|いえ}に いました。",
      "哪儿也没去，一直在家。",
      "Nowhere. I was at home the whole time."
     ],
     [
-     "女",
+     "男",
      "ピンポンは {鳴|な}りませんでしたか。",
      "门铃没响吗？",
      "Didn't the doorbell ring?"
     ],
     [
-     "男",
+     "女",
      "{聞|き}こえませんでした。{変|へん}ですね。",
      "没听见。真奇怪。",
      "I didn't hear it. Strange, isn't it?"
     ],
     [
-     "女",
+     "男",
      "{紙|かみ}を {見|み}せて ください。……{土曜日|どようび}の {朝|あさ} {九時|くじ}。{日曜日|にちようび}の {朝|あさ} {九時|くじ}。{昨日|きのう}も {朝|あさ} {九時|くじ}。{何|なに}を して いましたか。",
      "给我看看。……星期六早上九点，星期天早上九点，昨天也是早上九点。你在干什么？",
      "Let me see. … Saturday, nine in the morning. Sunday, nine in the morning. Yesterday, nine in the morning, too. What were you doing?"
     ],
     [
-     "男",
+     "女",
      "……{寝|ね}て いました。",
      "……在睡觉。",
      "… Sleeping."
     ],
     [
-     "女",
+     "男",
      "{三日|みっか}とも？",
      "三天都是？",
      "All three days?"
     ],
     [
-     "男",
+     "女",
      "はい。{昨日|きのう}は ごみを {出|だ}して、それから もう {一度|いちど} {寝|ね}ました。",
      "对。昨天是扔了垃圾，然后又睡了。",
      "Yes. Yesterday I took the rubbish out and then went back to bed."
     ],
     [
-     "女",
+     "男",
      "じゃあ、どうして また {朝|あさ}に お{願|ねが}いしましたか。",
      "那你为什么又约了早上？",
      "Then why did you ask for the morning again?"
     ],
     [
-     "男",
+     "女",
      "{朝|あさ}、{早|はや}く {起|お}きたいですから……。",
      "因为我想早上早点起来……",
      "Because I want to get up early …"
     ],
     [
-     "女",
+     "男",
      "……{今晩|こんばん} {七時|しちじ}に しましょう。",
      "……改成今晚七点吧。",
      "… Let's make it seven this evening."
     ],
     [
-     "男",
+     "女",
      "はい。{夜|よる}は {元気|げんき}です。",
      "好。我晚上很精神。",
      "OK. I'm wide awake at night."
     ],
     [
-     "女",
+     "男",
      "{荷物|にもつ}は {何|なん}ですか。",
      "包裹里是什么？",
      "What's in the parcel?"
     ],
     [
-     "男",
+     "女",
      "{時計|とけい}です。{朝|あさ}、とても {大|おお}きい {音|おと}で {鳴|な}ります。",
      "闹钟。早上会响得特别大声。",
      "A clock. In the morning it makes a very loud noise."
     ],
     [
-     "女",
+     "男",
      "……その {時計|とけい}は {土曜日|どようび}に ほしかったですね。",
      "……这个钟要是星期六就到手该多好。",
      "… You needed that clock on Saturday."
@@ -116,7 +116,7 @@
    ],
    "q": [
     {
-     "q": "けんさんは どうして {荷物|にもつ}を もらう ことが できませんでしたか。",
+     "q": "ゆいさんは どうして {荷物|にもつ}を もらう ことが できませんでしたか。",
      "o": [
       "{家|いえ}に いませんでしたから",
       "{寝|ね}て いましたから",
@@ -124,8 +124,8 @@
       "ピンポンが ありませんから"
      ],
      "a": 2,
-     "x": "三次都是早上九点，他「寝ていました」，没听见门铃。纸上写的「お留守」其实不对。",
-     "xe": "All three times it was nine in the morning and he 「寝ていました」. The slips say 「お留守」, but he was at home."
+     "x": "三次都是早上九点，她「寝ていました」，没听见门铃。纸上写的「お留守」其实不对。",
+     "xe": "All three times it was nine in the morning and she 「寝ていました」. The slips say 「お留守」, but she was at home."
     },
     {
      "q": "{郵便局|ゆうびんきょく}の {人|ひと}は {次|つぎ}に いつ {来|き}ますか。",
@@ -136,8 +136,8 @@
       "{来週|らいしゅう}の {夜|よる}"
      ],
      "a": 3,
-     "x": "小琳说「今晩七時にしましょう」，他答应了：「夜は元気です」。早上九点是前三次的时间。",
-     "xe": "Lin says 「今晩七時にしましょう」, and he agrees: 「夜は元気です」. Nine in the morning was the time of the three earlier visits."
+     "x": "阿林说「今晩七時にしましょう」，她答应了：「夜は元気です」。早上九点是前三次的时间。",
+     "xe": "Lin says 「今晩七時にしましょう」, and she agrees: 「夜は元気です」. Nine in the morning was the time of the three earlier visits."
     }
    ],
    "v": [

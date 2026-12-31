@@ -13,18 +13,18 @@
    "tz": "不响的闹钟",
    "te": "The clock that doesn't ring",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{金曜日|きんようび}の {午後|ごご}、けんさんは {店|みせ}に {時計|とけい}を {返|かえ}しに {来|き}ました。{三週間|さんしゅうかん} {前|まえ}に この {店|みせ}の サイトで {買|か}った {時計|とけい}です。リンさんも いっしょです。",
-     "星期五下午，阿健来店里退闹钟，是三个星期前在这家店的网站上买的。小琳也一起来了。",
-     "On Friday afternoon Ken came to the shop to take back a clock. He bought it on their website three weeks ago. Lin is with him."
+     "{金曜日|きんようび}の {午後|ごご}、ゆいさんは {店|みせ}に {時計|とけい}を {返|かえ}しに {来|き}ました。{三週間|さんしゅうかん} {前|まえ}に この {店|みせ}の サイトで {買|か}った {時計|とけい}です。リンさんも いっしょです。",
+     "星期五下午，结衣来店里退闹钟，是三个星期前在这家店的网站上买的。阿林也一起来了。",
+     "On Friday afternoon Yui came to the shop to take back a clock. She bought it on their website three weeks ago. Lin is with her."
     ],
     [
-     "男",
+     "女",
      "すみません、この {時計|とけい}は {壊|こわ}れて います。{朝|あさ} {六時|ろくじ}に {鳴|な}りません。",
      "不好意思，这个闹钟坏了，早上六点不响。",
      "Excuse me, this clock is broken. It doesn't ring at six in the morning."
@@ -36,46 +36,46 @@
      "The shop assistant pressed a button. Rrrring! Everyone in the shop looked at them."
     ],
     [
-     "女",
+     "男",
      "{元気|げんき}な {時計|とけい}ですね。",
      "这个闹钟很有精神嘛。",
      "That's a very lively clock."
     ],
     [
-     "男",
+     "女",
      "{変|へん}ですね。{毎朝|まいあさ}、{静|しず}かですよ。",
      "奇怪，每天早上都很安静的。",
      "That's strange. It's quiet every morning."
     ],
     [
-     "女",
-     "けんさんは {寝|ね}て いますから、{聞|き}こえません。",
+     "男",
+     "ゆいさんは {寝|ね}て いますから、{聞|き}こえません。",
      "你在睡觉，所以听不见。",
      "You're asleep, so you don't hear it."
     ],
     [
-     "男",
+     "女",
      "いいえ。{今朝|けさ}は {五時|ごじ}に {起|お}きて、{時計|とけい}を {見|み}て いました。{隣|となり}の {人|ひと}も {変|へん}です。「{夕方|ゆうがた}、うるさいです」と {言|い}います。{私|わたし}は {夕方|ゆうがた}、アルバイトで {家|いえ}に いません。",
      "不是。今天早上我五点就起来，一直盯着闹钟。邻居也怪怪的，说我「傍晚很吵」。可我傍晚打工，不在家。",
      "No. This morning I got up at five and watched the clock. My neighbour is strange, too, and says, \"You're noisy in the evening.\" But I'm at work then, not at home."
     ],
     [
-     "女",
+     "男",
      "{夕方|ゆうがた}……。{何時|なんじ}ですか。",
      "傍晚……几点？",
      "In the evening … What time?"
     ],
     [
-     "男",
+     "女",
      "{六時|ろくじ}です。",
      "六点。",
      "At six."
     ],
     [
-     "女",
-     "……けんさん、{時計|とけい}を {見|み}せて ください。",
-     "……阿健，把闹钟给我看看。",
-     "… Ken, show me the clock."
+     "男",
+     "……ゆいさん、{時計|とけい}を {見|み}せて ください。",
+     "……结衣，把闹钟给我看看。",
+     "… Yui, show me the clock."
     ],
     [
      "",
@@ -84,13 +84,13 @@
      "On the back of the clock there were small letters: \"6 p.m.\""
     ],
     [
-     "男",
+     "女",
      "……{返|かえ}さなくても いいですね。",
      "……不用退了。",
      "… I don't have to take it back."
     ],
     [
-     "女",
+     "男",
      "はい。でも、{隣|となり}の {人|ひと}に お{菓子|かし}を {買|か}わなければ なりませんよ。",
      "嗯。不过，你得给邻居买点心了。",
      "No. But you have to buy your neighbour some sweets."
@@ -101,7 +101,7 @@
      "q": "{時計|とけい}は どうして {朝|あさ} {鳴|な}りませんでしたか。",
      "o": [
       "{壊|こわ}れて いましたから",
-      "けんさんが {止|と}めましたから",
+      "ゆいさんが {止|と}めましたから",
       "{電池|でんち}が ありませんでしたから",
       "{午後|ごご} {六時|ろくじ}に {鳴|な}りますから"
      ],
@@ -112,14 +112,14 @@
     {
      "q": "{隣|となり}の {人|ひと}は、{夕方|ゆうがた} {何|なん}の {音|おと}を {聞|き}いて いましたか。",
      "o": [
-      "けんさんの {声|こえ}",
-      "けんさんの {時計|とけい}",
-      "けんさんの {電話|でんわ}",
+      "ゆいさんの {声|こえ}",
+      "ゆいさんの {時計|とけい}",
+      "ゆいさんの {電話|でんわ}",
       "{隣|となり}の {店|みせ}の ボタン"
      ],
      "a": 2,
-     "x": "邻居说「夕方、うるさいです」，时间是六点，而那时阿健不在家，响的是闹钟。",
-     "xe": "The neighbour says 「夕方、うるさいです」, at six, when Ken is out. It was his clock."
+     "x": "邻居说「夕方、うるさいです」，时间是六点，而那时结衣不在家，响的是闹钟。",
+     "xe": "The neighbour says 「夕方、うるさいです」, at six, when Yui is out. It was her clock."
     }
    ],
    "v": [

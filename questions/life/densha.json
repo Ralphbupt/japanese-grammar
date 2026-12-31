@@ -13,42 +13,42 @@
    "tz": "猫没事吧？",
    "te": "Is the cat all right?",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{金曜日|きんようび}の {朝|あさ}、{駅|えき}に {電車|でんしゃ}が {来|き}ません。リンさんと けんさんは {九時|くじ}から {授業|じゅぎょう}が あります。",
-     "星期五早上，车站里电车迟迟不来。小琳和阿健九点有课。",
-     "Friday morning. No train comes to the station. Lin and Ken have a class at nine."
+     "{金曜日|きんようび}の {朝|あさ}、{駅|えき}に {電車|でんしゃ}が {来|き}ません。リンさんと ゆいさんは {九時|くじ}から {授業|じゅぎょう}が あります。",
+     "星期五早上，车站里电车迟迟不来。阿林和结衣九点有课。",
+     "Friday morning. No train comes to the station. Lin and Yui have a class at nine."
     ],
     [
-     "女",
+     "男",
      "{今|いま}の {放送|ほうそう}は {何|なん}ですか。",
      "刚才广播说什么？",
      "What did they just say?"
     ],
     [
-     "男",
+     "女",
      "「{電車|でんしゃ}の {前|まえ}に {猫|ねこ}が いますから、{少|すこ}し {待|ま}って ください」と {言|い}いました。",
      "说「电车前面有只猫，请稍等」。",
      "\"There is a cat in front of the train. Please wait a little.\""
     ],
     [
-     "女",
+     "男",
      "えっ、{猫|ねこ}！ {大|おお}きいですか、{小|ちい}さいですか。",
      "啊，猫！大的还是小的？",
      "What, a cat? A big one or a small one?"
     ],
     [
-     "男",
+     "女",
      "わかりません。もう {八時半|はちじはん}です。{授業|じゅぎょう}は {大丈夫|だいじょうぶ}でしょうか。",
      "不知道。已经八点半了。上课来得及吗？",
      "I don't know. It's half past eight already. I wonder if we'll be all right for class."
     ],
     [
-     "女",
+     "男",
      "{猫|ねこ}は {大丈夫|だいじょうぶ}でしょうか。",
      "猫没事吧？",
      "I wonder if the cat is all right."
@@ -60,7 +60,7 @@
      "Five minutes later came another announcement: \"The cat is now under the train.\""
     ],
     [
-     "男",
+     "女",
      "{見|み}て ください。{駅|えき}の {人|ひと}が {魚|さかな}を {持|も}って {走|はし}って います。",
      "你看，车站的人拿着鱼在跑。",
      "Look. Someone from the station is running with a fish."
@@ -78,7 +78,7 @@
      "At half past nine, at the station by the university, they got a slip about the delay and ran to the classroom."
     ],
     [
-     "男",
+     "女",
      "{先生|せんせい}、すみません。{猫|ねこ}で {電車|でんしゃ}が {遅|おく}れました。これ、{駅|えき}の {紙|かみ}です。",
      "老师，对不起。因为猫，电车晚点了。这是车站的纸。",
      "I'm sorry. The train was late because of a cat. Here is the slip from the station."
@@ -90,7 +90,7 @@
      "The teacher didn't look at the slip, but asked, \"And the cat?\""
     ],
     [
-     "女",
+     "男",
      "{元気|げんき}です。{魚|さかな}も {食|た}べました！",
      "很精神，还吃了鱼！",
      "It's fine. It ate the fish, too!"

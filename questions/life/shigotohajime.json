@@ -13,90 +13,90 @@
    "tz": "响亮的问候",
    "te": "A loud greeting",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "「{今年|ことし}も よろしく お{願|ねが}いします！」けんさんは {大|おお}きい {声|こえ}で {言|い}いました。でも、{前|まえ}に {人|ひと}は いません。{本屋|ほんや}の ドアだけです。",
-     "「今年也请多关照！」阿健大声说。可是他面前没有人，只有书店的门。",
-     "\"I look forward to working with you this year, too!\" said Ken loudly. But there was nobody in front of him, only the door of a bookshop."
-    ],
-    [
-     "女",
-     "けんさん、おはようございます。{何|なに}を して いますか。",
-     "阿健，早上好。你在干什么？",
-     "Good morning, Ken. What are you doing?"
+     "「{今年|ことし}も よろしく お{願|ねが}いします！」ゆいさんは {大|おお}きい {声|こえ}で {言|い}いました。でも、{前|まえ}に {人|ひと}は いません。{本屋|ほんや}の ドアだけです。",
+     "「今年也请多关照！」结衣大声说。可是她面前没有人，只有书店的门。",
+     "\"I look forward to working with you this year, too!\" said Yui loudly. But there was nobody in front of her, only the door of a bookshop."
     ],
     [
      "男",
+     "ゆいさん、おはようございます。{何|なに}を して いますか。",
+     "结衣，早上好。你在干什么？",
+     "Good morning, Yui. What are you doing?"
+    ],
+    [
+     "女",
      "{練習|れんしゅう}です。{今日|きょう}から アルバイトですから、{店長|てんちょう}に いい あいさつを したいです。",
      "在练习。今天开始打工，我想好好跟店长打个招呼。",
      "Practising. I start work again today, and I want to greet the manager nicely."
     ],
     [
-     "女",
+     "男",
      "じゃあ、{私|わたし}が {店長|てんちょう}です。どうぞ。",
      "那我来当店长。请。",
      "Then I'll be the manager. Go ahead."
     ],
     [
-     "男",
+     "女",
      "{店長|てんちょう}、{今年|ことし}も よろしく お{願|ねが}いします。",
      "店长，今年也请多关照。",
      "Sir, I look forward to working with you this year, too."
     ],
     [
-     "女",
+     "男",
      "{声|こえ}が {小|ちい}さいですよ！",
      "声音太小了！",
      "Your voice is too small!"
     ],
     [
-     "男",
+     "女",
      "{今年|ことし}も よろしく お{願|ねが}いします！",
      "今年也请多关照！",
      "I look forward to working with you this year, too!"
     ],
     [
-     "女",
+     "男",
      "いいですね。{店|みせ}は {何時|なんじ}からですか。",
      "很好。店几点开门？",
      "Good. What time does the shop open?"
     ],
     [
-     "男",
+     "女",
      "{九時|くじ}からです。でも、もう {九時|くじ}{十分|じゅっぷん}です。{店長|てんちょう}は まだ {来|き}ません。",
      "九点。可是已经九点十分了，店长还没来。",
      "At nine. But it's already ten past nine, and the manager isn't here yet."
     ],
     [
-     "女",
-     "けんさん、この {紙|かみ}を {読|よ}みましたか。「お{休|やす}みは {四日|よっか}まで」。",
-     "阿健，这张纸你看了吗？「休息到四号」。",
-     "Ken, did you read this paper? \"Closed until the fourth.\""
+     "男",
+     "ゆいさん、この {紙|かみ}を {読|よ}みましたか。「お{休|やす}みは {四日|よっか}まで」。",
+     "结衣，这张纸你看了吗？「休息到四号」。",
+     "Yui, did you read this paper? \"Closed until the fourth.\""
     ],
     [
-     "男",
+     "女",
      "{四日|よっか}……。{今日|きょう}です。",
      "四号……就是今天。",
      "The fourth … That's today."
     ],
     [
      "",
-     "{二階|にかい}の {窓|まど}が {開|あ}きました。パジャマの {店長|てんちょう}が「けんさん、よろしく。また {明日|あした}」と {言|い}いました。",
-     "二楼的窗户开了。穿着睡衣的店长说：「阿健，请多关照。明天见。」",
-     "A window opened upstairs. The manager, in pyjamas, said, \"Nice to have you, Ken. See you tomorrow.\""
+     "{二階|にかい}の {窓|まど}が {開|あ}きました。パジャマの {店長|てんちょう}が「ゆいさん、よろしく。また {明日|あした}」と {言|い}いました。",
+     "二楼的窗户开了。穿着睡衣的店长说：「结衣，请多关照。明天见。」",
+     "A window opened upstairs. The manager, in pyjamas, said, \"Nice to have you, Yui. See you tomorrow.\""
     ],
     [
-     "男",
+     "女",
      "……{店長|てんちょう}は いつから {聞|き}いて いましたか。",
      "……店长从什么时候开始听的？",
      "… How long was he listening?"
     ],
     [
-     "女",
+     "男",
      "きっと {最初|さいしょ}からですよ。いい {声|こえ}でしたから。",
      "肯定从头听到尾。因为你声音很响亮嘛。",
      "From the very start, I'm sure. Your voice was so good."
@@ -109,14 +109,14 @@
       "{電車|でんしゃ}が {来|き}ませんから",
       "{店|みせ}は {今日|きょう} {休|やす}みですから",
       "まだ {九時|くじ}じゃないですから",
-      "けんさんと {練習|れんしゅう}しましたから"
+      "ゆいさんと {練習|れんしゅう}しましたから"
      ],
      "a": 2,
-     "x": "「お休みは四日まで」，而今天就是四号。九点已经过了；陪他练习的是小琳。",
-     "xe": "「お休みは四日まで」, and today is the fourth. It is already past nine, and it was Lin who practised with him."
+     "x": "「お休みは四日まで」，而今天就是四号。九点已经过了；陪她练习的是阿林。",
+     "xe": "「お休みは四日まで」, and today is the fourth. It is already past nine, and it was Lin who practised with her."
     },
     {
-     "q": "けんさんの {練習|れんしゅう}を だれが {聞|き}いて いましたか。",
+     "q": "ゆいさんの {練習|れんしゅう}を だれが {聞|き}いて いましたか。",
      "o": [
       "リンさんだけ",
       "{店長|てんちょう}だけ",
@@ -124,7 +124,7 @@
       "だれも {聞|き}いて いませんでした"
      ],
      "a": 3,
-     "x": "小琳在旁边扮店长；真正的店长也在二楼，「きっと最初からですよ」。",
+     "x": "阿林在旁边扮店长；真正的店长也在二楼，「きっと最初からですよ」。",
      "xe": "Lin was there playing the manager, and the real one was upstairs: 「きっと最初からですよ」."
     }
    ],

@@ -13,60 +13,60 @@
    "tz": "五个人的「加油」",
    "te": "Five people said \"good luck\"",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
      "{土曜日|どようび}の {朝|あさ}、リンさんは {大学|だいがく}の {図書館|としょかん}へ {本|ほん}を {返|かえ}しに {行|い}きました。でも、{門|もん}の {前|まえ}に {高校生|こうこうせい}が たくさん います。",
-     "星期六早上，小琳去大学图书馆还书。可是大门前有好多高中生。",
+     "星期六早上，阿林去大学图书馆还书。可是大门前有好多高中生。",
      "On Saturday morning Lin went to the university library to return a book. But there were lots of high-school students at the gate."
     ],
     [
-     "女",
-     "もしもし、けんさん。{大学|だいがく}に {人|ひと}が たくさん いますよ。",
-     "喂，阿健，大学里来了好多人。",
-     "Hello, Ken. There are so many people at the university."
+     "男",
+     "もしもし、ゆいさん。{大学|だいがく}に {人|ひと}が たくさん いますよ。",
+     "喂，结衣，大学里来了好多人。",
+     "Hello, Yui. There are so many people at the university."
     ],
     [
-     "男",
+     "女",
      "{今日|きょう}は {大学|だいがく}に {入|はい}りたい {人|ひと}の {試験|しけん}ですよ。",
      "今天是想上大学的人考试的日子。",
      "Today is the exam for people who want to get into university."
     ],
     [
-     "女",
+     "男",
      "そうですか。{私|わたし}は チョコレートを もらいました。",
      "这样啊。我收到了巧克力。",
      "I see. Somebody gave me chocolate."
     ],
     [
-     "男",
+     "女",
      "えっ、だれに？",
      "啊？谁给的？",
      "What? Who?"
     ],
     [
-     "女",
+     "男",
      "{高校|こうこう}の {先生|せんせい}たちです。みんな「がんばって！」と {言|い}いました。",
      "几位高中老师，都对我说「加油！」",
      "Some high-school teachers. They all said, \"Good luck!\""
     ],
     [
-     "男",
+     "女",
      "リンさんは {何|なん}と {言|い}いましたか。",
      "你怎么回答的？",
      "And what did you say?"
     ],
     [
-     "女",
+     "男",
      "「はい、がんばります！」と {言|い}いました。{五人|ごにん}に。",
      "我说「好，我会加油的！」对五个人都说了。",
      "I said, \"Yes, I will!\" To five people."
     ],
     [
-     "男",
+     "女",
      "{試験|しけん}は {受|う}けないで くださいね。",
      "你可别去考试啊。",
      "Please don't take the exam."
@@ -78,31 +78,31 @@
      "A girl came running up. Her face was very pale."
     ],
     [
-     "女",
+     "男",
      "これ、チョコレートです。がんばって！",
      "这个巧克力给你。加油！",
      "Here, have some chocolate. Good luck!"
     ],
     [
-     "男",
+     "女",
      "リンさん？ {今|いま}の {人|ひと}は だれですか。",
-     "小琳？刚才那是谁？",
+     "阿林？刚才那是谁？",
      "Lin? Who was that?"
     ],
     [
-     "女",
+     "男",
      "{本当|ほんとう}の {受験生|じゅけんせい}です。「ありがとう」と {言|い}いました。",
      "真正的考生。她说「谢谢」。",
      "A real examinee. She said, \"Thank you.\""
     ],
     [
-     "男",
+     "女",
      "よかったですね。{今日|きょう}は {図書館|としょかん}も {休|やす}みですよ。",
      "真好。对了，今天图书馆也不开门哦。",
      "That's nice. The library is closed today, too, you know."
     ],
     [
-     "女",
+     "男",
      "じゃあ、{家|いえ}で {勉強|べんきょう}します。{五人|ごにん}と {約束|やくそく}しましたから。",
      "那我回家学习。毕竟我答应了五个人嘛。",
      "Then I'll study at home. I promised five people."
@@ -114,24 +114,24 @@
      "o": [
       "{試験|しけん}を {受|う}けたいですから",
       "{本|ほん}を {返|かえ}したいですから",
-      "けんさんに {会|あ}いたいですから",
+      "ゆいさんに {会|あ}いたいですから",
       "チョコレートを もらいたいですから"
      ],
      "a": 2,
-     "x": "她是「本を返しに行きました」。她只是被当成了考生。",
-     "xe": "She 「本を返しに行きました」. People only took her for an examinee."
+     "x": "他是「本を返しに行きました」。他只是被当成了考生。",
+     "xe": "He 「本を返しに行きました」. People only took him for an examinee."
     },
     {
      "q": "リンさんは もらった チョコレートを どう しましたか。",
      "o": [
       "{自分|じぶん}で {食|た}べました",
       "{先生|せんせい}に {返|かえ}しました",
-      "けんさんに あげました",
+      "ゆいさんに あげました",
       "{受験生|じゅけんせい}に あげました"
      ],
      "a": 4,
-     "x": "她对跑来的女孩说「これ、チョコレートです」，那是「本当の受験生」。",
-     "xe": "To the girl who came running she said 「これ、チョコレートです」. That was 「本当の受験生」."
+     "x": "他对跑来的女孩说「これ、チョコレートです」，那是「本当の受験生」。",
+     "xe": "To the girl who came running he said 「これ、チョコレートです」. That was 「本当の受験生」."
     }
    ],
    "v": [
@@ -209,7 +209,7 @@
      "〜に行く",
      "lesson17#2",
      "「本を返しに行きました」＝去还书。「に」前面是去的目的。",
-     "「本を返しに行きました」: she went to return a book. The purpose stands before に."
+     "「本を返しに行きました」: he went to return a book. The purpose stands before に."
     ]
    ]
   },

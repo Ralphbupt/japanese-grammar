@@ -13,36 +13,36 @@
    "tz": "手机的早饭",
    "te": "Breakfast for a phone",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{昨日|きのう}の {夜|よる}、けんさんの スマホが ラーメンの {中|なか}に {落|お}ちました。{月曜日|げつようび}の {朝|あさ}、リンさんが けんさんの {部屋|へや}に {来|き}ました。",
-     "昨天晚上，阿健的手机掉进了拉面里。星期一早上，小琳来到阿健的房间。",
-     "Last night Ken's phone fell into his ramen. On Monday morning Lin came to his room."
+     "{昨日|きのう}の {夜|よる}、ゆいさんの スマホが ラーメンの {中|なか}に {落|お}ちました。{月曜日|げつようび}の {朝|あさ}、ゆいさんは お{米|こめ}の {袋|ふくろ}を {持|も}って {教室|きょうしつ}に {来|き}ました。",
+     "昨天晚上，结衣的手机掉进了拉面里。星期一早上，结衣提着一袋大米来到教室。",
+     "Last night Yui's phone fell into her ramen. On Monday morning she came to the classroom with a bag of rice."
     ],
     [
-     "女",
+     "男",
      "おはようございます。スマホは どうですか。",
      "早上好。手机怎么样了？",
      "Good morning. How's the phone?"
     ],
     [
-     "男",
-     "{昨日|きのう}から お{米|こめ}の {中|なか}です。「お{米|こめ}は {水|みず}を {取|と}ります」と ネットで {見|み}ました。……あ、つきました！",
+     "女",
+     "{昨日|きのう}から この お{米|こめ}の {中|なか}です。「お{米|こめ}は {水|みず}を {取|と}ります」と ネットで {見|み}ました。……あ、つきました！",
      "从昨天开始一直埋在米里，因为网上写着「米能吸水」。……啊，亮了！",
      "It's been in the rice since yesterday. I read on the internet, \"Rice takes the water out.\" … Oh, it's on!"
     ],
     [
-     "女",
+     "男",
      "よかったですね！ でも、お{米|こめ}は {大丈夫|だいじょうぶ}ですか。",
      "太好了！不过，放在米里没关系吗？",
      "That's great! But is rice all right for a phone?"
     ],
     [
-     "男",
+     "女",
      "あれ？ {充電|じゅうでん}が できません。ケーブルが {入|はい}りません。ラーメンで {壊|こわ}れましたね……。{新|あたら}しい スマホは {高|たか}いです。",
      "咦？充不了电。线插不进去。被拉面弄坏了……新手机好贵。",
      "Huh? I can't charge it. The cable won't go in. The ramen broke it … And a new phone is expensive."
@@ -50,23 +50,23 @@
     [
      "",
      "リンさんは {小|ちい}さい ライトで、スマホの {穴|あな}の {中|なか}を {見|み}ました。",
-     "小琳用小手电照着看了看手机的插孔。",
+     "阿林用小手电照着看了看手机的插孔。",
      "With a small light Lin looked into the hole in the phone."
     ],
     [
-     "女",
+     "男",
      "{中|なか}に {何|なに}か ありますよ。",
      "里面有东西。",
      "There's something in there."
     ],
     [
-     "男",
+     "女",
      "ラーメンですか。",
      "是拉面吗？",
      "Is it ramen?"
     ],
     [
-     "女",
+     "男",
      "いいえ。{小|ちい}さくて、{白|しろ}いです。……お{米|こめ}です。",
      "不是。小小的，白白的。……是米。",
      "No. It's small and white. … It's rice."
@@ -74,25 +74,25 @@
     [
      "",
      "リンさんは お{米|こめ}を {出|だ}しました。ケーブルが {入|はい}りました。",
-     "小琳把米粒弄了出来。线插进去了。",
+     "阿林把米粒弄了出来。线插进去了。",
      "Lin got the grain of rice out. The cable went in."
     ],
     [
-     "男",
+     "女",
      "よかった！ リンさん、ありがとうございます！ もう お{米|こめ}に {入|い}れません。",
-     "太好了！小琳，谢谢你！我再也不把手机放进米里了。",
+     "太好了！阿林，谢谢你！我再也不把手机放进米里了。",
      "Hooray! Thank you, Lin! I'll never put a phone in rice again."
     ],
     [
-     "女",
-     "けんさん。スマホは もう {朝|あさ}ご{飯|はん}を {食|た}べましたね。",
-     "阿健，手机已经吃过早饭了呢。",
-     "Ken, your phone has had its breakfast already."
+     "男",
+     "ゆいさん。スマホは もう {朝|あさ}ご{飯|はん}を {食|た}べましたね。",
+     "结衣，手机已经吃过早饭了呢。",
+     "Yui, your phone has had its breakfast already."
     ]
    ],
    "q": [
     {
-     "q": "けんさんは どうして スマホを お{米|こめ}の {中|なか}に {入|い}れましたか。",
+     "q": "ゆいさんは どうして スマホを お{米|こめ}の {中|なか}に {入|い}れましたか。",
      "o": [
       "スマホを きれいに したかったですから",
       "お{母|かあ}さんが そう {言|い}いましたから",
@@ -100,8 +100,8 @@
       "いい においに したかったですから"
      ],
      "a": 3,
-     "x": "「お米は水を取ります」：手机掉进拉面里湿了，他照网上说的做了。（其实手机厂家不建议放进米里，米粒会卡进插孔，就像这个故事里一样。）",
-     "xe": "「お米は水を取ります」: it was wet from the ramen, and he did what the internet said. (Phone makers advise against rice: a grain may get stuck, just as it does here.)"
+     "x": "「お米は水を取ります」：手机掉进拉面里湿了，她照网上说的做了。（其实手机厂家不建议放进米里，米粒会卡进插孔，就像这个故事里一样。）",
+     "xe": "「お米は水を取ります」: it was wet from the ramen, and she did what the internet said. (Phone makers advise against rice: a grain may get stuck, just as it does here.)"
     },
     {
      "q": "{充電|じゅうでん}が できませんでした。どうしてですか。",

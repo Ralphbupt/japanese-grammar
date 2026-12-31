@@ -13,8 +13,8 @@
    "tz": "请不要动",
    "te": "Please don't move",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
@@ -24,43 +24,43 @@
      "It is Thursday afternoon and the café is quiet. At the next table sits an old man with paper and a pencil."
     ],
     [
-     "女",
-     "けんさん、{動|うご}かないで ください。",
-     "阿健，别动。",
-     "Ken, don't move."
+     "男",
+     "ゆいさん、{動|うご}かないで ください。",
+     "结衣，别动。",
+     "Yui, don't move."
     ],
     [
-     "男",
+     "女",
      "えっ、どうしてですか。",
      "咦，为什么？",
      "What? Why?"
     ],
     [
-     "女",
+     "男",
      "{隣|となり}の {人|ひと}が {私|わたし}たちの {絵|え}を かいて います。",
      "旁边的人在画我们。",
      "The man next to us is drawing us."
     ],
     [
-     "男",
+     "女",
      "{本当|ほんとう}ですか。{私|わたし}の {髪|かみ}は {大丈夫|だいじょうぶ}ですか。",
      "真的？我的头发还行吗？",
      "Really? Is my hair all right?"
     ],
     [
-     "女",
+     "男",
      "いいですよ。{私|わたし}の {顔|かお}は どうですか。",
      "很好。我的脸怎么样？",
      "It's fine. How's my face?"
     ],
     [
-     "男",
-     "きれいです。……でも、カップが {重|おも}いです。{手|て}が {痛|いた}いです。",
-     "很好看。……可是杯子好重，手好疼。",
-     "Lovely. … But this cup is heavy. My hand hurts."
+     "女",
+     "とても いいです。……でも、カップが {重|おも}いです。{手|て}が {痛|いた}いです。",
+     "很好。……不过杯子好重，手疼。",
+     "Very good. … But this cup is heavy. My hand hurts."
     ],
     [
-     "女",
+     "男",
      "だめですよ。{置|お}かないで ください。{私|わたし}も ケーキが {食|た}べたいです。",
      "不行，别放下。我也很想吃蛋糕呢。",
      "No, don't put it down. I want to eat my cake, too."
@@ -72,7 +72,7 @@
      "For twenty minutes neither of them moved. Then the old man put down his pencil and came to their table."
     ],
     [
-     "女",
+     "男",
      "あのう、{絵|え}を {見|み}ても いいですか。",
      "请问，可以看看画吗？",
      "Excuse me, may we see the picture?"
@@ -84,13 +84,13 @@
      "The old man showed them. It was a picture of a big piece of cake. \"Thank you,\" he said. \"You can eat it now.\""
     ],
     [
-     "女",
+     "男",
      "……ケーキ。{私|わたし}たちは いませんね。",
      "……蛋糕。没有我们。",
      "… The cake. We aren't in it."
     ],
     [
-     "男",
+     "女",
      "あ、いますよ！ ケーキの {後|うし}ろを {見|み}て ください。{私|わたし}の {指|ゆび}です！",
      "啊，有的！你看蛋糕后面，是我的手指！",
      "Oh, but we are! Look behind the cake. That's my finger!"
@@ -106,20 +106,20 @@
       "とても {疲|つか}れて いましたから"
      ],
      "a": 3,
-     "x": "小琳说「隣の人が私たちの絵をかいています」。说「動かないで」的是小琳，不是老爷爷。",
+     "x": "阿林说「隣の人が私たちの絵をかいています」。说「動かないで」的是阿林，不是老爷爷。",
      "xe": "Lin said 「隣の人が私たちの絵をかいています」. It was Lin, not the old man, who said 「動かないで」."
     },
     {
      "q": "{絵|え}の {中|なか}に {何|なに}が ありましたか。",
      "o": [
-      "ケーキと けんさんの {指|ゆび}",
+      "ケーキと ゆいさんの {指|ゆび}",
       "リンさんの {顔|かお}",
       "カップと {鉛筆|えんぴつ}",
       "おじいさんの テーブル"
      ],
      "a": 1,
-     "x": "「大きいケーキの絵でした」，蛋糕后面还有「私の指です」：阿健的手指。",
-     "xe": "「大きいケーキの絵でした」, and behind the cake 「私の指です」: Ken's finger."
+     "x": "「大きいケーキの絵でした」，蛋糕后面还有「私の指です」：结衣的手指。",
+     "xe": "「大きいケーキの絵でした」, and behind the cake 「私の指です」: Yui's finger."
     }
    ],
    "v": [

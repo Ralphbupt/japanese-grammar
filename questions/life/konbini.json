@@ -13,60 +13,60 @@
    "tz": "最重要的一页",
    "te": "The most important page",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{授業|じゅぎょう}の あと、{二人|ふたり}は コンビニへ {行|い}きました。リンさんは けんさんの ノートを コピーします。",
-     "下课后，两人去了便利店。小琳要复印阿健的笔记。",
-     "After class the two went to a convenience store. Lin is going to copy Ken's notes."
+     "{授業|じゅぎょう}の あと、{二人|ふたり}は コンビニへ {行|い}きました。リンさんは ゆいさんの ノートを コピーします。",
+     "下课后，两人去了便利店。阿林要复印结衣的笔记。",
+     "After class the two went to a convenience store. Lin is going to copy Yui's notes."
     ],
     [
-     "女",
+     "男",
      "この {機械|きかい}は {初|はじ}めてです。{最初|さいしょ}に お{金|かね}を {入|い}れますか。",
      "这个机器我第一次用。先放钱吗？",
      "I've never used this machine. Does the money go in first?"
     ],
     [
-     "男",
+     "女",
      "はい。{一枚|いちまい} {十円|じゅうえん}です。ノートは ここに {置|お}いて ください。",
      "对。一张十日元。笔记本放在这里。",
      "Yes. It's ten yen a page. Put the notebook here."
     ],
     [
-     "女",
-     "はい。けんさんは {字|じ}が きれいですね。この {赤|あか}い {星|ほし}は {何|なん}ですか。",
+     "男",
+     "はい。ゆいさんは {字|じ}が きれいですね。この {赤|あか}い {星|ほし}は {何|なん}ですか。",
      "好。你的字真好看。这个红星星是什么？",
-     "OK. Your writing is beautiful, Ken. What are these red stars?"
+     "OK. Your writing is beautiful, Yui. What are these red stars?"
     ],
     [
-     "男",
+     "女",
      "{大切|たいせつ}な ところです。{星|ほし}が {三|みっ}つの ところは、{一番|いちばん} {大切|たいせつ}です。",
      "是重要的地方。三颗星的最重要。",
      "Those are the important parts. Three stars means most important."
     ],
     [
-     "女",
+     "男",
      "この ページは {星|ほし}が たくさん ありますね。「{駅|えき}の {前|まえ}、みそ、{星|ほし} {三|みっ}つ。{公園|こうえん}の {隣|となり}、しお、{星|ほし} {二|ふた}つ」。……{歴史|れきし}の {授業|じゅぎょう}ですか。",
      "这一页有好多星星啊。「车站前，味噌，三颗星。公园旁边，盐，两颗星。」……是历史课吗？",
      "This page has lots of stars. \"In front of the station, miso, three stars. Next to the park, salt, two stars.\" … Is this from the history class?"
     ],
     [
-     "男",
+     "女",
      "その ページは コピーしないで ください！ ラーメンの {地図|ちず}です。",
      "那一页别复印！那是拉面地图。",
      "Please don't copy that page! It's a ramen map."
     ],
     [
-     "女",
+     "男",
      "{授業|じゅぎょう}の とき、かきましたか。",
      "上课的时候画的？",
      "Did you draw it in class?"
     ],
     [
-     "男",
+     "女",
      "……はい。{先生|せんせい}の {話|はなし}が {長|なが}かったですから。",
      "……嗯，因为老师讲得太长了。",
      "… Yes. The teacher talked for so long."
@@ -74,17 +74,17 @@
     [
      "",
      "リンさんは {笑|わら}いました。そして、もう {一度|いちど} お{金|かね}を {入|い}れました。",
-     "小琳笑了，然后又放了一次钱。",
-     "Lin laughed. Then she put in some more money."
-    ],
-    [
-     "男",
-     "リンさん、それは カラーの ボタンですよ。",
-     "小琳，那是彩色的按钮哦。",
-     "Lin, that's the button for colour."
+     "阿林笑了，然后又放了一次钱。",
+     "Lin laughed. Then he put in some more money."
     ],
     [
      "女",
+     "リンさん、それは カラーの ボタンですよ。",
+     "阿林，那是彩色的按钮哦。",
+     "Lin, that's the button for colour."
+    ],
+    [
+     "男",
      "はい。この ページだけ、カラーで お{願|ねが}いします。",
      "对。就这一页，我要彩色的。",
      "Yes. Just this page, in colour, please."
@@ -100,7 +100,7 @@
       "ラーメンの {店|みせ}の {地図|ちず}"
      ],
      "a": 4,
-     "x": "「ラーメンの地図です」。历史课是小琳的猜测。",
+     "x": "「ラーメンの地図です」。历史课是阿林的猜测。",
      "xe": "「ラーメンの地図です」. The history class was only Lin's guess."
     },
     {
@@ -109,7 +109,7 @@
       "{地図|ちず}の ページを カラーで コピーします",
       "ノートを ぜんぶ カラーで コピーします",
       "コピーを {止|や}めて ノートを {返|かえ}します",
-      "ラーメンの {店|みせ}へ けんさんと {行|い}きます"
+      "ラーメンの {店|みせ}へ ゆいさんと {行|い}きます"
      ],
      "a": 1,
      "x": "「このページだけ、カラーでお願いします」：只有拉面地图那页印彩色。",

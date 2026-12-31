@@ -13,90 +13,90 @@
    "tz": "邻居的信",
    "te": "A letter from next door",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
      "リンさんは {毎晩|まいばん} お{風呂|ふろ}で {歌|うた}います。{日曜日|にちようび}の {朝|あさ}、ドアの {下|した}に {手紙|てがみ}が ありました。",
-     "小琳每天晚上洗澡时都唱歌。星期天早上，门下面有一封信。",
-     "Lin sings in the bath every night. On Sunday morning there was a letter under her door."
-    ],
-    [
-     "女",
-     "もしもし、けんさん。{隣|となり}の {人|ひと}から {手紙|てがみ}が {来|き}ました。きっと {怒|おこ}って います。",
-     "喂，阿健。邻居给我写信了，肯定是生气了。",
-     "Hello, Ken? I have a letter from next door. They must be angry."
+     "阿林每天晚上洗澡时都唱歌。星期天早上，门下面有一封信。",
+     "Lin sings in the bath every night. On Sunday morning there was a letter under his door."
     ],
     [
      "男",
+     "もしもし、ゆいさん。{隣|となり}の {人|ひと}から {手紙|てがみ}が {来|き}ました。きっと {怒|おこ}って います。",
+     "喂，结衣。邻居给我写信了，肯定是生气了。",
+     "Hello, Yui? I have a letter from next door. They must be angry."
+    ],
+    [
+     "女",
      "どうしてですか。",
      "为什么？",
      "Why?"
     ],
     [
-     "女",
+     "男",
      "{毎晩|まいばん}、{歌|うた}って いますから。……{読|よ}みますね。「{毎晩|まいばん}、お{風呂|ふろ}の {歌|うた}を {聞|き}いて います」。",
      "因为我每晚都唱歌。……我念啦。「每晚都在听您浴室里的歌声。」",
      "Because I sing every night. … I'll read it. \"I hear your songs from the bath every night.\""
     ],
     [
-     "男",
+     "女",
      "ああ……。",
      "啊……",
      "Oh dear …"
     ],
     [
-     "女",
+     "男",
      "もう {歌|うた}いません。{引|ひ}っ{越|こ}しも します。",
      "我再也不唱了，还要搬家。",
      "I'll never sing again. I'll move out, too."
     ],
     [
-     "男",
+     "女",
      "{待|ま}って ください。{手紙|てがみ}は それだけですか。",
      "等等。信上就这一句吗？",
      "Wait. Is that the whole letter?"
     ],
     [
-     "女",
+     "男",
      "まだ あります。「{金曜日|きんようび}の {歌|うた}が {一番|いちばん} {好|す}きです」。……えっ？",
      "还有。「我最喜欢星期五那首。」……咦？",
      "There's more. \"I like Friday's song best.\" … What?"
     ],
     [
-     "男",
+     "女",
      "{怒|おこ}って いませんね！",
      "没生气嘛！",
      "They aren't angry at all!"
     ],
     [
-     "女",
+     "男",
      "「でも、{昨日|きのう}は {歌|うた}が ありませんでした。お{元気|げんき}ですか」。",
      "「可是昨天没听到歌声。您还好吗？」",
      "\"But there was no song yesterday. Are you well?\""
     ],
     [
-     "男",
+     "女",
      "やさしい {人|ひと}ですね。{昨日|きのう}は どうしましたか。",
      "真是个好人。你昨天怎么了？",
      "What a kind person. What happened yesterday?"
     ],
     [
-     "女",
+     "男",
      "{早|はや}く {寝|ね}ました。……{今晩|こんばん}は たくさん {歌|うた}います！",
      "我睡得早。……今晚我要多唱几首！",
      "I went to bed early. … Tonight I'll sing a lot!"
     ],
     [
-     "男",
+     "女",
      "{手紙|てがみ}は {終|お}わりですか。",
      "信到这里就完了？",
      "And is that the end of the letter?"
     ],
     [
-     "女",
+     "男",
      "いいえ、もう {一|ひと}つ。「{二番|にばん}の ことばが {少|すこ}し {違|ちが}います」。",
      "不，还有一句。「第二段的歌词有点不对。」",
      "No, one more thing. \"The words of the second verse are not quite right.\""
@@ -118,8 +118,8 @@
       "{昨日|きのう} {歌|うた}が なくて、{心配|しんぱい}でしたから"
      ],
      "a": 4,
-     "x": "「昨日は歌がありませんでした。お元気ですか」：没听到歌声，担心她。生气是小琳自己吓自己。",
-     "xe": "「昨日は歌がありませんでした。お元気ですか」: they missed her song. That they were angry was only Lin's fear."
+     "x": "「昨日は歌がありませんでした。お元気ですか」：没听到歌声，担心他。生气是阿林自己吓自己。",
+     "xe": "「昨日は歌がありませんでした。お元気ですか」: they missed his song. That they were angry was only Lin's fear."
     },
     {
      "q": "{手紙|てがみ}の {裏|うら}には {何|なに}が ありましたか。",
@@ -130,7 +130,7 @@
       "リンさんの {絵|え}"
      ],
      "a": 3,
-     "x": "「二番のことばがありました。ぜんぶ、大きいひらがなでした」：写成小琳容易读的样子。",
+     "x": "「二番のことばがありました。ぜんぶ、大きいひらがなでした」：写成阿林容易读的样子。",
      "xe": "「二番のことばがありました。ぜんぶ、大きいひらがなでした」: written so that Lin could read it easily."
     }
    ],

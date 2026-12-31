@@ -13,66 +13,66 @@
    "tz": "红袜子",
    "te": "Red socks",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "リンさんの {部屋|へや}に {大|おお}きい {袋|ふくろ}が {二|ふた}つ あります。{今日|きょう} {二人|ふたり}が {買|か}った {福袋|ふくぶくろ}です。{中|なか}は まだ {見|み}て いません。",
-     "小琳的房间里有两个大袋子，是两人今天买的福袋。里面有什么，还没看。",
-     "There are two big bags in Lin's room. They are the lucky bags the two bought today. They haven't looked inside yet."
-    ],
-    [
-     "男",
-     "リンさんの {袋|ふくろ}は、お{菓子|かし}ですか。",
-     "小琳的袋子里是点心吗？",
-     "Is yours full of sweets?"
+     "カフェの テーブルに {大|おお}きい {袋|ふくろ}が {二|ふた}つ あります。{今日|きょう} リンさんと ゆいさんが {買|か}った {福袋|ふくぶくろ}です。{中|なか}は まだ {見|み}て いません。",
+     "咖啡馆的桌子上有两个大袋子，是阿林和结衣今天买的福袋。里面还没看。",
+     "There are two big bags on a café table. They are the lucky bags Lin and Yui bought today. They haven't looked inside yet."
     ],
     [
      "女",
+     "リンさんの {袋|ふくろ}は、お{菓子|かし}ですか。",
+     "阿林的袋子里是点心吗？",
+     "Is yours full of sweets?"
+    ],
+    [
+     "男",
      "きっと お{菓子|かし}です。{袋|ふくろ}に ケーキの {絵|え}が ありますから。{開|あ}けますね。",
      "肯定是点心，因为袋子上画着蛋糕。我打开啦。",
      "It must be. There's a picture of a cake on the bag. I'm opening it."
     ],
     [
-     "男",
+     "女",
      "{何|なに}が ありますか。",
      "有什么？",
      "What's in it?"
     ],
     [
-     "女",
+     "男",
      "……エプロンです。",
      "……围裙。",
      "… An apron."
     ],
     [
-     "男",
+     "女",
      "えっ、ケーキは？",
      "啊？蛋糕呢？",
      "What? And the cake?"
     ],
     [
-     "女",
+     "男",
      "ありません。{大|おお}きい スプーンと、{卵|たまご}を {切|き}る {物|もの}が あります。",
      "没有。有大勺子，还有切鸡蛋的东西。",
      "No cake. There's a big spoon and a thing for cutting eggs."
     ],
     [
-     "男",
+     "女",
      "リンさん、あの {店|みせ}は {料理|りょうり}の {道具|どうぐ}の {店|みせ}ですよ。",
-     "小琳，那家店是卖厨具的。",
+     "阿林，那家店是卖厨具的。",
      "Lin, that shop sells things for the kitchen."
     ],
     [
-     "女",
-     "{私|わたし}は もう エプロンを {持|も}って います。けんさん、どうぞ。{今年|ことし}は {料理|りょうり}を しますね。",
-     "我已经有围裙了。阿健，给你。你今年要做菜的吧。",
-     "I already have an apron. Here, Ken. You're going to cook this year, right?"
+     "男",
+     "{私|わたし}は もう エプロンを {持|も}って います。ゆいさん、どうぞ。{今年|ことし}は {料理|りょうり}を しますね。",
+     "我已经有围裙了。结衣，给你。你今年要做菜的吧。",
+     "I already have an apron. Here, Yui. You're going to cook this year, right?"
     ],
     [
-     "男",
+     "女",
      "わあ、ありがとうございます。じゃあ、{次|つぎ}は {私|わたし}の {袋|ふくろ}です。",
      "哇，谢谢！那接下来看我的袋子。",
      "Wow, thank you! Now it's my bag's turn."
@@ -84,21 +84,21 @@
      "It was socks. Ten pairs, all of them red."
     ],
     [
-     "男",
+     "女",
      "{十足|じゅっそく}も……。ぜんぶ {同|おな}じですね。",
      "十双……全都一样啊。",
      "Ten pairs … And all the same."
     ],
     [
-     "女",
+     "男",
      "いいですね。もう {朝|あさ}、{靴下|くつした}を さがさなくても いいですよ。どれを はいても いいですから。",
      "多好啊。早上再也不用找袜子了，因为穿哪只都行。",
      "That's great. No more looking for socks in the morning. You can wear any of them."
     ],
     [
-     "男",
+     "女",
      "……リンさん、これは {一番|いちばん} いい {福袋|ふくぶくろ}です。",
-     "……小琳，这是最棒的福袋。",
+     "……阿林，这是最棒的福袋。",
      "… Lin, this is the best lucky bag of all."
     ]
    ],
@@ -106,7 +106,7 @@
     {
      "q": "リンさんは どうして {中|なか}が お{菓子|かし}だと {思|おも}いましたか。",
      "o": [
-      "けんさんが そう {言|い}いましたから",
+      "ゆいさんが そう {言|い}いましたから",
       "ケーキの {店|みせ}で {買|か}いましたから",
       "{袋|ふくろ}が とても {大|おお}きいですから",
       "{袋|ふくろ}に ケーキの {絵|え}が ありましたから"
@@ -116,7 +116,7 @@
      "xe": "「袋にケーキの絵がありますから」. The shop really sells kitchen things, not cakes."
     },
     {
-     "q": "けんさんの {靴下|くつした}は、どうして「{一番|いちばん} いい」ですか。",
+     "q": "ゆいさんの {靴下|くつした}は、どうして「{一番|いちばん} いい」ですか。",
      "o": [
       "{赤|あか}が {好|す}きですから",
       "{朝|あさ}、さがさなくても いいですから",
@@ -124,8 +124,8 @@
       "リンさんも {同|おな}じ {靴下|くつした}ですから"
      ],
      "a": 2,
-     "x": "十双全一样，「どれをはいてもいいですから」，早上不用再找成对的了。没说他喜欢红色，也没说便宜。",
-     "xe": "All ten pairs are the same, so 「どれをはいてもいいですから」: no more hunting for a matching one. Nobody says that he likes red or that they were cheap."
+     "x": "十双全一样，「どれをはいてもいいですから」，早上不用再找成对的了。没说她喜欢红色，也没说便宜。",
+     "xe": "All ten pairs are the same, so 「どれをはいてもいいですから」: no more hunting for a matching one. Nobody says that she likes red or that they were cheap."
     }
    ],
    "v": [

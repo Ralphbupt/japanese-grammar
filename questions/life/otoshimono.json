@@ -13,30 +13,30 @@
    "tz": "一只红袜子",
    "te": "One red sock",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{火曜日|かようび}の {昼|ひる}、リンさんは けんさんの {家|いえ}の {前|まえ}で {赤|あか}い {靴下|くつした}を {見|み}つけました。{一|ひと}つだけです。",
-     "星期二中午，小琳在阿健家门口捡到了一只红袜子，只有一只。",
-     "Tuesday noon. In front of Ken's building Lin found a red sock. Just one."
-    ],
-    [
-     "女",
-     "けんさん、{落|お}とし{物|もの}ですよ。はい、{靴下|くつした}です。",
-     "阿健，你掉东西了。给，袜子。",
-     "Ken, you dropped something. Here, a sock."
+     "{火曜日|かようび}の {昼|ひる}、リンさんは ゆいさんの {家|いえ}の {前|まえ}で {赤|あか}い {靴下|くつした}を {見|み}つけました。{一|ひと}つだけです。",
+     "星期二中午，阿林在结衣家门口捡到了一只红袜子，只有一只。",
+     "Tuesday noon. In front of Yui's building Lin found a red sock. Just one."
     ],
     [
      "男",
+     "ゆいさん、{落|お}とし{物|もの}ですよ。はい、{靴下|くつした}です。",
+     "结衣，你掉东西了。给，袜子。",
+     "Yui, you dropped something. Here, a sock."
+    ],
+    [
+     "女",
      "あ、{赤|あか}い {靴下|くつした}。きっと {私|わたし}のです。{福袋|ふくぶくろ}で {十足|じゅっそく} {買|か}いましたから。",
      "啊，红袜子。一定是我的，我在福袋里买了十双。",
      "Oh, a red sock. It must be mine. I got ten pairs in that lucky bag."
     ],
     [
-     "女",
+     "男",
      "ほかの {靴下|くつした}は いくつ ありますか。",
      "别的袜子有几只？",
      "How many of the others are there?"
@@ -48,49 +48,49 @@
      "They put all the red socks on the table. Seventeen, eighteen, nineteen …"
     ],
     [
-     "男",
+     "女",
      "{十九|じゅうきゅう}です。これで {二十|にじゅう}。ぜんぶ ありますね！",
      "十九只。加上这只二十。全齐了！",
      "Nineteen. And this one makes twenty. They're all here!"
     ],
     [
-     "女",
-     "よかったですね！ ……けんさん、{足|あし}を {見|み}て ください。",
-     "太好了！……阿健，看看你的脚。",
-     "That's good! … Ken, look at your feet."
+     "男",
+     "よかったですね！ ……ゆいさん、{足|あし}を {見|み}て ください。",
+     "太好了！……结衣，看看你的脚。",
+     "That's good! … Yui, look at your feet."
     ],
     [
      "",
-     "けんさんは {自分|じぶん}の {足|あし}を {見|み}ました。{右|みぎ}の {足|あし}に {赤|あか}い {靴下|くつした}が ありました。{左|ひだり}の {足|あし}には ありませんでした。",
-     "阿健看了看自己的脚。右脚穿着红袜子，左脚没穿。",
-     "Ken looked at his feet. There was a red sock on the right one, and nothing on the left."
+     "ゆいさんは {自分|じぶん}の {足|あし}を {見|み}ました。{右|みぎ}の {足|あし}に {赤|あか}い {靴下|くつした}が ありました。{左|ひだり}の {足|あし}には ありませんでした。",
+     "结衣看了看自己的脚。右脚穿着红袜子，左脚没穿。",
+     "Yui looked at her feet. There was a red sock on the right one, and nothing on the left."
     ],
     [
-     "男",
+     "女",
      "あ。{朝|あさ}、{眠|ねむ}かったですから……。",
      "啊。早上太困了，所以……",
      "Oh. I was sleepy this morning …"
     ],
     [
-     "女",
+     "男",
      "テーブルに {二十|にじゅう}、{足|あし}に {一|ひと}つ。……{二十一|にじゅういち}ですよ。",
      "桌上二十只，脚上一只。……二十一只哦。",
      "Twenty on the table and one on your foot. … That's twenty-one."
     ],
     [
-     "男",
+     "女",
      "えっ。じゃあ、これは だれの {靴下|くつした}ですか。",
      "啊？那这是谁的袜子？",
      "What? Then whose sock is this?"
     ],
     [
-     "女",
-     "けんさん。この {町|まち}に もう {一人|ひとり}、あの {福袋|ふくぶくろ}を {買|か}った {人|ひと}が いますね。",
-     "阿健，这个镇上还有一个人买了那种福袋。",
-     "Ken, somebody else in this town bought that lucky bag."
+     "男",
+     "ゆいさん。この {町|まち}に もう {一人|ひとり}、あの {福袋|ふくぶくろ}を {買|か}った {人|ひと}が いますね。",
+     "结衣，这个镇上还有一个人买了那种福袋。",
+     "Yui, somebody else in this town bought that lucky bag."
     ],
     [
-     "男",
+     "女",
      "……いい {人|ひと}ですね、きっと。{会|あ}いたいです。",
      "……一定是个好人。真想见见。",
      "… A good person, I'm sure. I want to meet them."
@@ -98,7 +98,7 @@
    ],
    "q": [
     {
-     "q": "けんさんの {靴下|くつした}は、ぜんぶで いくつですか。",
+     "q": "ゆいさんの {靴下|くつした}は、ぜんぶで いくつですか。",
      "o": [
       "{十|じゅう}",
       "{十九|じゅうきゅう}",
@@ -107,19 +107,19 @@
      ],
      "a": 3,
      "x": "「福袋で十足買いました」，十双就是二十只：桌上原来的十九只，加上右脚穿着的一只。二十一是连捡来的那只也算进去了。",
-     "xe": "「福袋で十足買いました」: ten pairs are twenty socks, nineteen on the table and one on his foot. Twenty-one counts the one Lin found."
+     "xe": "「福袋で十足買いました」: ten pairs are twenty socks, nineteen on the table and one on her foot. Twenty-one counts the one Lin found."
     },
     {
      "q": "リンさんが {見|み}つけた {靴下|くつした}は、だれのですか。",
      "o": [
-      "けんさんの",
+      "ゆいさんの",
       "{同|おな}じ {福袋|ふくぶくろ}を {買|か}った {人|ひと}の",
       "リンさんの",
       "{交番|こうばん}の おまわりさんの"
      ],
      "a": 2,
-     "x": "阿健的已经齐了，所以「もう一人、あの福袋を買った人がいますね」。",
-     "xe": "Ken's are all there, so 「もう一人、あの福袋を買った人がいますね」."
+     "x": "结衣的已经齐了，所以「もう一人、あの福袋を買った人がいますね」。",
+     "xe": "Yui's are all there, so 「もう一人、あの福袋を買った人がいますね」."
     }
    ],
    "v": [

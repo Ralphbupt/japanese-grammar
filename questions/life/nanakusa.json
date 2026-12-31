@@ -13,99 +13,99 @@
    "tz": "七样菜",
    "te": "Seven vegetables",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{一月|いちがつ}{七日|なのか}は、{七草|ななくさ}がゆの {日|ひ}です。お{米|こめ}と {七|なな}つの {野菜|やさい}で おかゆを {作|つく}ります。けんさんは {初|はじ}めて {作|つく}ります。",
-     "1 月 7 日是吃七草粥的日子，用大米和七种菜煮粥。阿健今天第一次做。",
-     "January 7 is the day for nanakusa-gayu, a rice porridge with seven greens. Today Ken is making it for the first time."
-    ],
-    [
-     "女",
-     "けんさん、{野菜|やさい}を {買|か}って きましたよ。",
-     "阿健，菜买来了。",
-     "Ken, I've bought the vegetables."
+     "{一月|いちがつ}{七日|なのか}は、{七草|ななくさ}がゆの {日|ひ}です。お{米|こめ}と {七|なな}つの {野菜|やさい}で おかゆを {作|つく}ります。{今日|きょう}の {昼|ひる}、ゆいさんは {初|はじ}めて {作|つく}ります。",
+     "1 月 7 日是吃七草粥的日子，用大米和七种菜煮粥。今天中午，结衣第一次做。",
+     "January 7 is the day for nanakusa-gayu, a rice porridge with seven greens. At noon today Yui is making it for the first time."
     ],
     [
      "男",
+     "ゆいさん、{野菜|やさい}を {買|か}って きましたよ。",
+     "结衣，菜买来了。",
+     "Yui, I've bought the vegetables."
+    ],
+    [
+     "女",
      "ええと……にんじん、トマト、じゃがいも？",
      "呃……胡萝卜、番茄、土豆？",
      "Er … carrots, tomatoes, potatoes?"
     ],
     [
-     "女",
+     "男",
      "はい。きゅうりも あります。{七|なな}つですよ。",
      "对，还有黄瓜。正好七样。",
      "Yes. And cucumbers. There are seven."
     ],
     [
-     "男",
+     "女",
      "リンさん、{七草|ななくさ}は {春|はる}の {草|くさ}です。{小|ちい}さくて、{緑|みどり}です。",
-     "小琳，七草是春天的草，小小的，绿色的。",
+     "阿林，七草是春天的草，小小的，绿色的。",
      "Lin, the seven are spring herbs. They're small and green."
     ],
     [
-     "女",
+     "男",
      "{草|くさ}？ {名前|なまえ}を {教|おし}えて ください。",
      "草？告诉我名字吧。",
      "Herbs? Please tell me their names."
     ],
     [
-     "男",
+     "女",
      "せり、なずな……。すみません、あとは わかりません。",
      "水芹、荠菜……对不起，剩下的不知道了。",
      "Seri, nazuna … Sorry, I don't know the rest."
     ],
     [
-     "女",
+     "男",
      "じゃあ、{今日|きょう}は この {野菜|やさい}で {作|つく}りましょう。",
      "那今天就用这些菜做吧。",
      "Then let's make it with these today."
     ],
     [
      "",
-     "けんさんは お{米|こめ}を {洗|あら}って、{野菜|やさい}を {切|き}りました。{一時間後|いちじかんご}、おかゆが できました。",
-     "阿健洗了米，切了菜。一个小时后，粥做好了。",
-     "Ken washed the rice and cut the vegetables. An hour later the porridge was ready."
+     "ゆいさんは お{米|こめ}を {洗|あら}って、{野菜|やさい}を {切|き}りました。{一時間後|いちじかんご}、おかゆが できました。",
+     "结衣洗了米，切了菜。一个小时后，粥做好了。",
+     "Yui washed the rice and cut the vegetables. An hour later the porridge was ready."
     ],
     [
-     "男",
+     "女",
      "どうですか。",
      "怎么样？",
      "How is it?"
     ],
     [
-     "女",
+     "男",
      "おいしいです！ やさしい {味|あじ}ですね。",
      "好吃！味道很温和。",
      "It's good! It tastes gentle."
     ],
     [
-     "男",
+     "女",
      "よかった。まだ たくさん ありますよ。",
      "太好了。还有很多呢。",
      "I'm glad. There's a lot more."
     ],
     [
-     "女",
+     "男",
      "{大|おお}きい {鍋|なべ}ですね。お{米|こめ}は どのくらい {入|い}れましたか。",
      "好大一锅啊。你放了多少米？",
      "That's a big pot. How much rice did you put in?"
     ],
     [
-     "男",
+     "女",
      "{五|ご}カップです。{二人|ふたり}ですから。",
      "五杯。因为有两个人嘛。",
      "Five cups. There are two of us, after all."
     ],
     [
-     "女",
-     "……けんさん、わかりました。{七日|なのか} {食|た}べますから、{七草|ななくさ}がゆですね。",
-     "……阿健，我懂了。因为要吃七天，所以叫七草粥吧。",
-     "… I see now, Ken. It's called seven-herb porridge because you eat it for seven days."
+     "男",
+     "……ゆいさん、わかりました。{七日|なのか} {食|た}べますから、{七草|ななくさ}がゆですね。",
+     "……结衣，我懂了。因为要吃七天，所以叫七草粥吧。",
+     "… I see now, Yui. It's called seven-herb porridge because you eat it for seven days."
     ]
    ],
    "q": [
@@ -118,8 +118,8 @@
       "お{米|こめ}と じゃがいもだけ"
      ],
      "a": 2,
-     "x": "「にんじん、トマト、じゃがいも」，还有黄瓜。春天的绿草是真正的七草，小琳没买。",
-     "xe": "「にんじん、トマト、じゃがいも」, and cucumbers. The green spring herbs are the real seven, which she didn't buy."
+     "x": "「にんじん、トマト、じゃがいも」，还有黄瓜。春天的绿草是真正的七草，阿林没买。",
+     "xe": "「にんじん、トマト、じゃがいも」, and cucumbers. The green spring herbs are the real seven, which he didn't buy."
     },
     {
      "q": "リンさんは どうして「{七日|なのか} {食|た}べます」と {言|い}いましたか。",
@@ -127,11 +127,11 @@
       "おかゆが とても {多|おお}いですから",
       "{一月|いちがつ}{七日|なのか}に {作|つく}りましたから",
       "{野菜|やさい}が {七|なな}つ ありますから",
-      "けんさんが {七日|なのか} {作|つく}りますから"
+      "ゆいさんが {七日|なのか} {作|つく}りますから"
      ],
      "a": 1,
-     "x": "锅很大，两个人却放了「五カップ」米，怎么也吃不完，所以她开玩笑。",
-     "xe": "The pot is big, with 「五カップ」 of rice for two people. They'll be eating it for days: that is her joke."
+     "x": "锅很大，两个人却放了「五カップ」米，怎么也吃不完，所以他开玩笑。",
+     "xe": "The pot is big, with 「五カップ」 of rice for two people. They'll be eating it for days: that is his joke."
     }
    ],
    "v": [

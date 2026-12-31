@@ -13,72 +13,72 @@
    "tz": "八点的标签",
    "te": "The eight o'clock sticker",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{夜|よる}の {七時|しちじ}、{外|そと}は とても {寒|さむ}いです。けんさんが スーパーの {入|い}り{口|ぐち}に {立|た}って います。{手|て}に {温|あたた}かい コーヒーが あります。",
-     "晚上七点，外面很冷。阿健站在超市门口，手里拿着热咖啡。",
-     "It is seven in the evening and very cold outside. Ken is standing at the door of the supermarket with a hot coffee in his hand."
-    ],
-    [
-     "女",
-     "けんさん、こんばんは。だれを {待|ま}って いますか。",
-     "阿健，晚上好。你在等谁？",
-     "Good evening, Ken. Who are you waiting for?"
+     "{夜|よる}の {七時|しちじ}、{外|そと}は とても {寒|さむ}いです。ゆいさんが スーパーの {入|い}り{口|ぐち}に {立|た}って います。{手|て}に {温|あたた}かい コーヒーが あります。",
+     "晚上七点，外面很冷。结衣站在超市门口，手里拿着热咖啡。",
+     "It is seven in the evening and very cold outside. Yui is standing at the door of the supermarket with a hot coffee in her hand."
     ],
     [
      "男",
+     "ゆいさん、こんばんは。だれを {待|ま}って いますか。",
+     "结衣，晚上好。你在等谁？",
+     "Good evening, Yui. Who are you waiting for?"
+    ],
+    [
+     "女",
      "シールを {待|ま}って います。",
      "我在等标签。",
      "I'm waiting for a sticker."
     ],
     [
-     "女",
+     "男",
      "シール？",
      "标签？",
      "A sticker?"
     ],
     [
-     "男",
+     "女",
      "{八時|はちじ}に、お{弁当|べんとう}に「{半額|はんがく}」の シールが つきます。{六百円|ろっぴゃくえん}の お{弁当|べんとう}が、{三百円|さんびゃくえん}に なりますよ。",
      "八点会给便当贴上「半价」的标签。六百日元的便当就变成三百日元了。",
      "At eight they put half-price stickers on the lunch boxes. A six-hundred-yen box becomes three hundred."
     ],
     [
-     "女",
+     "男",
      "いいですね。でも、どうして {外|そと}で {待|ま}って いますか。",
      "真好。可是为什么在外面等？",
      "Nice. But why are you waiting outside?"
     ],
     [
-     "男",
+     "女",
      "{中|なか}は いい においですから、すぐ {買|か}いたく なります。",
      "里面太香了，会忍不住马上想买。",
      "It smells so good in there. I'd want to buy one right away."
     ],
     [
-     "女",
+     "男",
      "{寒|さむ}くないですか。",
      "你不冷吗？",
      "Aren't you cold?"
     ],
     [
-     "男",
+     "女",
      "{寒|さむ}いです。だから、コーヒーを {飲|の}んで います。これは {二杯目|にはいめ}です。",
      "冷啊。所以在喝咖啡。这是第二杯。",
      "I am. That's why I'm drinking coffee. This is my second."
     ],
     [
-     "女",
+     "男",
      "{一杯|いっぱい} いくらですか。",
      "一杯多少钱？",
      "How much is one?"
     ],
     [
-     "男",
+     "女",
      "{百五十円|ひゃくごじゅうえん}です。",
      "一百五十日元。",
      "A hundred and fifty yen."
@@ -86,29 +86,29 @@
     [
      "",
      "リンさんは {少|すこ}し {考|かんが}えました。",
-     "小琳想了一会儿。",
+     "阿林想了一会儿。",
      "Lin thought for a moment."
     ],
     [
-     "女",
-     "けんさん。コーヒーが {二杯|にはい}で {三百円|さんびゃくえん}、お{弁当|べんとう}も {三百円|さんびゃくえん}ですね。",
-     "阿健，咖啡两杯三百，便当也是三百对吧。",
-     "Ken, two coffees are three hundred yen, and the lunch box is three hundred, too."
+     "男",
+     "ゆいさん。コーヒーが {二杯|にはい}で {三百円|さんびゃくえん}、お{弁当|べんとう}も {三百円|さんびゃくえん}ですね。",
+     "结衣，咖啡两杯三百，便当也是三百对吧。",
+     "Yui, two coffees are three hundred yen, and the lunch box is three hundred, too."
     ],
     [
-     "男",
+     "女",
      "はい。ぜんぶで {六百円|ろっぴゃくえん}……。あっ。",
      "对，一共六百……啊。",
      "Yes. Six hundred in all … Oh."
     ],
     [
-     "女",
+     "男",
      "お{弁当|べんとう}は {安|やす}く なりませんでしたね。",
      "便当并没有便宜呢。",
      "So your dinner isn't any cheaper."
     ],
     [
-     "男",
+     "女",
      "……いいえ。コーヒーが ただに なりました。",
      "……不，是咖啡变成免费的了。",
      "… No. But the coffee is free."
@@ -116,7 +116,7 @@
    ],
    "q": [
     {
-     "q": "けんさんは どうして {店|みせ}の {外|そと}で {待|ま}って いますか。",
+     "q": "ゆいさんは どうして {店|みせ}の {外|そと}で {待|ま}って いますか。",
      "o": [
       "{店|みせ}が まだ {開|あ}いて いませんから",
       "リンさんが {外|そと}に いますから",
@@ -125,7 +125,7 @@
      ],
      "a": 3,
      "x": "「中はいいにおいですから、すぐ買いたくなります」：怕忍不住，等不到打折。",
-     "xe": "「中はいいにおいですから、すぐ買いたくなります」: inside he couldn't wait for the lower price."
+     "xe": "「中はいいにおいですから、すぐ買いたくなります」: inside she couldn't wait for the lower price."
     },
     {
      "q": "コーヒーと お{弁当|べんとう}は、ぜんぶで いくらですか。",

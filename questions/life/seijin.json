@@ -9,94 +9,94 @@
  "levels": [
   {
    "lv": "N5",
-   "t": "{父|ちち}の スーツ",
-   "tz": "爸爸的西装",
-   "te": "Father's suit",
+   "t": "{母|はは}の {着物|きもの}",
+   "tz": "妈妈的和服",
+   "te": "Mother's kimono",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{一月|いちがつ}{十一日|じゅういちにち}は {成人|せいじん}の{日|ひ}、{新|あたら}しい {大人|おとな}の お{祝|いわ}いです。けんさんは {両親|りょうしん}の {家|いえ}に います。{朝|あさ}、リンさんに ビデオ{電話|でんわ}を しました。",
-     "1 月 11 日是成人节，庆祝年轻人长大成人。阿健在父母家，早上给小琳打了视频电话。",
-     "January 11 is Coming of Age Day, a celebration for new adults. Ken is at his parents' house. In the morning he made a video call to Lin."
-    ],
-    [
-     "女",
-     "おめでとうございます！ いい スーツですね。",
-     "恭喜！西装真不错。",
-     "Congratulations! That's a nice suit."
+     "{一月|いちがつ}{十一日|じゅういちにち}は {成人|せいじん}の{日|ひ}、{新|あたら}しい {大人|おとな}の お{祝|いわ}いです。ゆいさんは {両親|りょうしん}の {家|いえ}に います。{朝|あさ}、リンさんに ビデオ{電話|でんわ}を しました。",
+     "1 月 11 日是成人节，庆祝年轻人长大成人。结衣在父母家，早上给阿林打了视频电话。",
+     "January 11 is Coming of Age Day, a celebration for new adults. Yui is at her parents' house. In the morning she made a video call to Lin."
     ],
     [
      "男",
-     "{父|ちち}の スーツです。{三十年|さんじゅうねん} {前|まえ}の {成人|せいじん}の{日|ひ}に、{父|ちち}も これを {着|き}ました。",
-     "是我爸的西装。三十年前的成人节，他也穿了这一身。",
-     "It's my father's. He wore it too, on his own Coming of Age Day thirty years ago."
+     "おめでとうございます！ きれいな {着物|きもの}ですね。",
+     "恭喜！和服真漂亮。",
+     "Congratulations! What a beautiful kimono."
     ],
     [
      "女",
-     "{少|すこ}し {大|おお}きいですね。",
-     "有点大呢。",
-     "It's a little big."
+     "{母|はは}の {着物|きもの}です。{三十年前|さんじゅうねんまえ}の {成人|せいじん}の {日|ひ}に、{母|はは}も これを {着|き}ました。バッグも {母|はは}のです。",
+     "是我妈的和服。三十年前的成人节，她也穿了这一身。包也是我妈的。",
+     "It's my mother's. She wore it too, on her own Coming of Age Day thirty years ago. The bag is hers, too."
     ],
     [
      "男",
-     "はい。……あれ、ポケットに {何|なに}か あります。",
-     "是啊。……咦，口袋里有东西。",
-     "Yes. … Huh, there's something in the pocket."
+     "とても {小|ちい}さい バッグですね。",
+     "包好小啊。",
+     "It's a very small bag."
     ],
     [
      "女",
+     "はい。……あれ、{中|なか}に {何|なに}か あります。",
+     "是啊。……咦，里面有东西。",
+     "Yes. … Huh, there's something in it."
+    ],
+    [
+     "男",
      "{何|なん}ですか。",
      "是什么？",
      "What is it?"
     ],
     [
-     "男",
+     "女",
      "ラーメン{屋|や}の {古|ふる}い カードです。「{九回|きゅうかい} {食|た}べて、{十回目|じゅっかいめ}は ただ」。",
      "是拉面店的旧卡片。「吃九次，第十次免费」。",
      "An old card from a ramen shop. \"Nine bowls, and the tenth is free.\""
     ],
     [
-     "女",
-     "お{父|とう}さんも ラーメンが {好|す}きですね。",
-     "原来你爸爸也喜欢拉面。",
-     "So your father likes ramen, too."
+     "男",
+     "お{母|かあ}さんも ラーメンが {好|す}きですね。",
+     "你妈妈也喜欢拉面啊。",
+     "So your mother likes ramen, too."
     ],
     [
-     "男",
+     "女",
      "{星|ほし}が {九|ここの}つ あります。{次|つぎ}は ただです！",
      "有九颗星。下一次就免费！",
      "There are nine stars. The next one is free!"
     ],
     [
-     "女",
+     "男",
      "お{店|みせ}は まだ ありますか。",
      "那家店还在吗？",
      "Is the shop still there?"
     ],
     [
      "",
-     "けんさんは {後|うし}ろの お{父|とう}さんに カードを {見|み}せました。お{父|とう}さんは {長|なが}い {時間|じかん} {見|み}て いました。",
-     "阿健把卡片给身后的爸爸看。爸爸看了很久。",
-     "Ken showed the card to his father behind him. His father looked at it for a long time."
-    ],
-    [
-     "男",
-     "まだ あります。{父|ちち}は この カードを ずっと さがして いました。{母|はは}と {九回|きゅうかい} {行|い}きましたから。",
-     "还在。我爸一直在找这张卡，因为那九次是和我妈一起去的。",
-     "It is. He's been looking for this card all these years. He went there nine times with my mother."
+     "ゆいさんは {後|うし}ろの お{母|かあ}さんに カードを {見|み}せました。お{母|かあ}さんは {長|なが}い {時間|じかん} {見|み}て いました。",
+     "结衣把卡片给身后的妈妈看。妈妈看了很久。",
+     "Yui showed the card to her mother behind her. Her mother looked at it for a long time."
     ],
     [
      "女",
+     "まだ あります。{母|はは}は この カードを ずっと さがして いました。{父|ちち}と {九回|きゅうかい} {行|い}きましたから。",
+     "还在。我妈一直在找这张卡，因为那九次是和我爸一起去的。",
+     "It is. She's been looking for this card all these years. She went there nine times with my father."
+    ],
+    [
+     "男",
      "{今日|きょう}、お{父|とう}さんたちと {三人|さんにん}で どうですか。",
      "今天和爸爸妈妈三个人一起去，怎么样？",
      "How about today, you and your parents, the three of you?"
     ],
     [
-     "男",
+     "女",
      "{一|ひと}つは ただです。あとの {二|ふた}つは、{私|わたし}が {払|はら}います。",
      "一碗免费。另外两碗我来付。",
      "One bowl is free. I'll pay for the other two."
@@ -107,16 +107,16 @@
      "q": "カードは だれのですか。",
      "o": [
       "リンさんの",
-      "けんさんの",
-      "お{父|とう}さんの",
+      "ゆいさんの",
+      "お{母|かあ}さんの",
       "ラーメン{屋|や}の {人|ひと}の"
      ],
      "a": 3,
-     "x": "卡片在爸爸三十年前穿的西装口袋里，「父はこのカードをずっとさがしていました」。",
-     "xe": "It was in the pocket of the suit his father wore thirty years ago, and 「父はこのカードをずっとさがしていました」."
+     "x": "卡片在妈妈三十年前用的包里，「母はこのカードをずっとさがしていました」。",
+     "xe": "It was in the bag her mother carried thirty years ago, and 「母はこのカードをずっとさがしていました」."
     },
     {
-     "q": "けんさんが お{金|かね}を {払|はら}う ラーメンは、いくつですか。",
+     "q": "ゆいさんが お{金|かね}を {払|はら}う ラーメンは、いくつですか。",
      "o": [
       "{一|ひと}つ",
       "{二|ふた}つ",
@@ -190,20 +190,20 @@
     [
      "の",
      "lesson02#4",
-     "「父のスーツ」＝爸爸的西装。「の」连接两个名词。",
-     "「父のスーツ」: my father's suit. の links two nouns."
+     "「母の着物」＝妈妈的和服。「の」连接两个名词。",
+     "「母の着物」: my mother's kimono. の links two nouns."
     ],
     [
      "に（对象）",
      "lesson02#2",
-     "「お父さんに見せました」＝给爸爸看了。「に」表示动作的对象。",
-     "「お父さんに見せました」: showed it to his father. に marks the person it is directed to."
+     "「お母さんに見せました」＝给妈妈看了。「に」表示动作的对象。",
+     "「お母さんに見せました」: showed it to her mother. に marks the person it is directed to."
     ],
     [
      "疑问词 + か",
      "lesson16#1",
-     "「ポケットに何かあります」＝口袋里有什么东西。",
-     "「ポケットに何かあります」: there is something in the pocket."
+     "「中に何かあります」＝里面有什么东西。",
+     "「中に何かあります」: there is something inside."
     ]
    ]
   },

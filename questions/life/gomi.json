@@ -13,54 +13,54 @@
    "tz": "袋子里的电话",
    "te": "A phone call from the bag",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{火曜日|かようび}の {朝|あさ} {八時|はちじ}です。けんさんは パジャマと {赤|あか}い {靴下|くつした}で {外|そと}を {走|はし}って います。ごみの {袋|ふくろ}を {持|も}って います。",
-     "星期二早上八点。阿健穿着睡衣和红袜子在外面跑，手里提着垃圾袋。",
-     "It is eight o'clock on Tuesday morning. Ken is running down the street in pyjamas and red socks. He is carrying a bag of rubbish."
-    ],
-    [
-     "女",
-     "けんさん、おはようございます。{今日|きょう}は {早|はや}いですね。",
-     "阿健，早上好。今天好早啊。",
-     "Good morning, Ken. You're up early today."
+     "{火曜日|かようび}の {朝|あさ} {八時|はちじ}です。ゆいさんは パジャマと {赤|あか}い {靴下|くつした}で {外|そと}を {走|はし}って います。ごみの {袋|ふくろ}を {持|も}って います。",
+     "星期二早上八点。结衣穿着睡衣和红袜子在外面跑，手里提着垃圾袋。",
+     "It is eight o'clock on Tuesday morning. Yui is running down the street in pyjamas and red socks. She is carrying a bag of rubbish."
     ],
     [
      "男",
+     "ゆいさん、おはようございます。{今日|きょう}は {早|はや}いですね。",
+     "结衣，早上好。今天好早啊。",
+     "Good morning, Yui. You're up early today."
+    ],
+    [
+     "女",
      "{先週|せんしゅう}は {寝|ね}て いて、{出|だ}す ことが できませんでした。",
      "上周睡过头，没扔成。",
      "Last week I slept and couldn't put it out."
     ],
     [
-     "女",
+     "男",
      "よかったですね。ごみの {車|くるま}は もうすぐ {来|き}ますよ。",
      "太好了。垃圾车马上就来了。",
      "Good for you. The rubbish truck will be here soon."
     ],
     [
-     "男",
+     "女",
      "はい。……あれ？ スマホが ありません。",
      "嗯。……咦？手机不见了。",
      "Yes. … Huh? My phone is gone."
     ],
     [
-     "女",
+     "男",
      "{家|いえ}に ありませんか。",
      "不在家里吗？",
      "Isn't it at home?"
     ],
     [
-     "男",
+     "女",
      "ありません。さっきまで {手|て}に {持|も}って いました。",
      "不在。刚才还拿在手上。",
      "No. I had it in my hand a moment ago."
     ],
     [
-     "女",
+     "男",
      "じゃあ、{私|わたし}が {電話|でんわ}しますね。",
      "那我给你打个电话。",
      "Then I'll ring it."
@@ -72,45 +72,45 @@
      "Somewhere there was a small sound. They looked behind them, and then they looked down."
     ],
     [
-     "男",
+     "女",
      "えっ、ごみの {袋|ふくろ}ですか！",
      "啊，在垃圾袋里？",
      "What, in the rubbish?"
     ],
     [
-     "女",
-     "けんさん、{車|くるま}が {来|き}ましたよ！ {早|はや}く！",
-     "阿健，车来了！快！",
-     "Ken, the truck's coming! Quick!"
+     "男",
+     "ゆいさん、{車|くるま}が {来|き}ましたよ！ {早|はや}く！",
+     "结衣，车来了！快！",
+     "Yui, the truck's coming! Quick!"
     ],
     [
-     "男",
+     "女",
      "{待|ま}って ください！ それは まだ ごみじゃないです！",
      "请等一下！那还不是垃圾！",
      "Please wait! That isn't rubbish yet!"
     ],
     [
      "",
-     "けんさんは {袋|ふくろ}を {開|あ}けて、スマホを {出|だ}しました。バナナの {皮|かわ}も {出|で}ました。",
-     "阿健打开袋子，掏出了手机。香蕉皮也一起出来了。",
-     "Ken opened the bag and took out his phone. A banana skin came out with it."
-    ],
-    [
-     "男",
-     "もしもし、リンさん。ありました。",
-     "喂，小琳，找到了。",
-     "Hello, Lin? I've got it."
+     "ゆいさんは {袋|ふくろ}を {開|あ}けて、スマホを {出|だ}しました。バナナの {皮|かわ}も {出|で}ました。",
+     "结衣打开袋子，掏出了手机。香蕉皮也一起出来了。",
+     "Yui opened the bag and took out her phone. A banana skin came out with it."
     ],
     [
      "女",
-     "もしもし、けんさん。スマホは {木曜日|もくようび}の ごみですよ。",
-     "喂，阿健，手机是星期四的垃圾哦。",
-     "Hello, Ken? Phones go out on Thursdays."
+     "もしもし、リンさん。ありました。",
+     "喂，阿林，找到了。",
+     "Hello, Lin? I've got it."
+    ],
+    [
+     "男",
+     "もしもし、ゆいさん。スマホは {木曜日|もくようび}の ごみですよ。",
+     "喂，结衣，手机是星期四的垃圾哦。",
+     "Hello, Yui? Phones go out on Thursdays."
     ]
    ],
    "q": [
     {
-     "q": "けんさんは どうして {早|はや}く {起|お}きましたか。",
+     "q": "ゆいさんは どうして {早|はや}く {起|お}きましたか。",
      "o": [
       "ごみを {出|だ}したかったですから",
       "リンさんが {電話|でんわ}しましたから",
@@ -119,13 +119,13 @@
      ],
      "a": 1,
      "x": "上周睡过头「出すことができませんでした」，今天要赶在垃圾车来之前扔。",
-     "xe": "Last week he slept and 「出すことができませんでした」. Today he wants to be there before the truck."
+     "xe": "Last week she slept and 「出すことができませんでした」. Today she wants to be there before the truck."
     },
     {
      "q": "スマホは どこに ありましたか。",
      "o": [
-      "けんさんの {家|いえ}",
-      "けんさんの ポケット",
+      "ゆいさんの {家|いえ}",
+      "ゆいさんの ポケット",
       "ごみの {車|くるま}の {中|なか}",
       "ごみの {袋|ふくろ}の {中|なか}"
      ],
@@ -203,7 +203,7 @@
      "て形（连续动作）",
      "lesson04#2",
      "「袋を開けて、スマホを出しました」＝打开袋子，拿出手机。用て形把动作按顺序连起来。",
-     "「袋を開けて、スマホを出しました」: he opened the bag and took out the phone. The て-form puts actions in order."
+     "「袋を開けて、スマホを出しました」: she opened the bag and took out the phone. The て-form puts actions in order."
     ],
     [
      "よ・ね",

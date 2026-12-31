@@ -18,113 +18,113 @@
    "tz": "卡在哪儿",
    "te": "Where is the card?",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "けんさんの テーブルに スマホが {二|ふた}つ あります。{二人|ふたり}は {今日|きょう}、「{東京|とうきょう}アプリ」で ポイントを もらいます。",
-     "阿健的桌上放着两部手机。两人今天要在「东京 App」上领积分。",
-     "There are two smartphones on Ken's table. Today the two are going to get their points in the Tokyo App."
+     "ゆいさんの テーブルに スマホが {二|ふた}つ あります。{二人|ふたり}は {今日|きょう}の {昼|ひる}、「{東京|とうきょう}アプリ」で ポイントを もらいます。",
+     "结衣的桌上放着两部手机。两人今天中午要在「东京 App」上领积分。",
+     "There are two smartphones on Yui's table. At noon today the two are going to get their points in the Tokyo App."
     ],
     [
-     "女",
+     "男",
      "{東京|とうきょう}に {住所|じゅうしょ}が ある {十五歳|じゅうごさい}{以上|いじょう}の {人|ひと}は、もらう ことが できますね。",
      "住址在东京、15 岁以上的人就可以领，对吧？",
      "People aged fifteen or over with an address in Tokyo can get them, right?"
     ],
     [
-     "男",
+     "女",
      "はい。マイナンバーカードも いります。",
      "对，还需要个人编号卡。",
      "Yes. You need your My Number card, too."
     ],
     [
-     "女",
+     "男",
      "{持|も}って きました。",
      "我带来了。",
      "I've brought mine."
     ],
     [
-     "男",
+     "女",
      "カードを スマホに つけて ください。{最後|さいご}に、この ボタンを {押|お}します。",
      "请把卡贴在手机上。最后按这个按钮。",
      "Hold the card against the phone. Last, you press this button."
     ],
     [
-     "女",
-     "……はい、できました！ けんさんの カードは？",
+     "男",
+     "……はい、できました！ ゆいさんの カードは？",
      "……好，弄好了！你的卡呢？",
      "… There, done! And your card?"
     ],
     [
-     "男",
+     "女",
      "あります。この {部屋|へや}の どこかに。",
      "有啊，就在这个房间的某个地方。",
      "I have one. Somewhere in this room."
     ],
     [
      "",
-     "{部屋|へや}には {服|ふく}の {山|やま}と {本|ほん}の {山|やま}が ありました。{二人|ふたり}は {一時間|いちじかん} さがしました。",
-     "房间里有一堆衣服和一堆书。两人找了一个小时。",
-     "In the room there was a mountain of clothes and a mountain of books. They searched for an hour."
+     "{部屋|へや}には {箱|はこ}の {山|やま}と {本|ほん}の {山|やま}が ありました。{二人|ふたり}は {一時間|いちじかん} さがしました。",
+     "房间里有一堆箱子和一堆书。两人找了一个小时。",
+     "In the room there was a mountain of boxes and a mountain of books. They searched for an hour."
     ],
     [
-     "女",
+     "男",
      "{鍵|かぎ}が ありましたよ。",
      "找到一把钥匙。",
      "I found a key."
     ],
     [
-     "男",
+     "女",
      "あっ、{去年|きょねん}から さがして いました！",
      "啊，我从去年就在找它！",
      "Oh, I've been looking for that since last year!"
     ],
     [
-     "女",
+     "男",
      "{図書館|としょかん}の {本|ほん}も あります。でも、カードは ありません。{財布|さいふ}の {中|なか}は {見|み}ましたか。",
      "还有图书馆的书。可是没有卡。钱包里看过了吗？",
      "There's a library book, too. But no card. Did you look in your wallet?"
     ],
     [
-     "男",
+     "女",
      "いいえ。……あ、ありました。",
      "没有。……啊，找到了。",
      "No. … Oh. Here it is."
     ],
     [
-     "女",
+     "男",
      "えっ……。",
      "啊……",
      "Oh …"
     ],
     [
-     "男",
+     "女",
      "すみません。でも、{部屋|へや}が きれいに なりました！",
      "对不起。不过，房间变干净了！",
      "I'm sorry. But the room is clean now!"
     ],
     [
-     "女",
-     "……けんさん、ケーキを お{願|ねが}いします。{大|おお}きい ケーキを。",
-     "……阿健，请我吃蛋糕。要大的。",
-     "… Ken, I'd like a cake, please. A big one."
+     "男",
+     "……ゆいさん、ケーキを お{願|ねが}いします。{大|おお}きい ケーキを。",
+     "……结衣，请我吃蛋糕。要大的。",
+     "… Yui, I'd like a cake, please. A big one."
     ]
    ],
    "q": [
     {
-     "q": "けんさんの カードは どこに ありましたか。",
+     "q": "ゆいさんの カードは どこに ありましたか。",
      "o": [
-      "{服|ふく}の {山|やま}の {中|なか}",
+      "{箱|はこ}の {山|やま}の {中|なか}",
       "テーブルの {上|うえ}",
       "{図書館|としょかん}の {本|ほん}の {中|なか}",
       "{財布|さいふ}の {中|なか}"
      ],
      "a": 4,
-     "x": "问「財布の中は見ましたか」，他一看：「あ、ありました」。衣服堆里找到的是钥匙之类的别的东西。",
-     "xe": "Asked 「財布の中は見ましたか」, he looks: 「あ、ありました」. The search of the room turned up other things, such as a key."
+     "x": "问「財布の中は見ましたか」，她一看：「あ、ありました」。箱子堆里找到的是钥匙之类的别的东西。",
+     "xe": "Asked 「財布の中は見ましたか」, she looks: 「あ、ありました」. The search of the room turned up other things, such as a key."
     },
     {
      "q": "{一時間後|いちじかんご}、{部屋|へや}は どう なりましたか。",
@@ -169,11 +169,11 @@
      "to press"
     ],
     [
-     "服",
-     "服",
-     "ふく",
-     "衣服",
-     "clothes"
+     "箱",
+     "箱",
+     "はこ",
+     "箱子，盒子",
+     "box"
     ],
     [
      "鍵",

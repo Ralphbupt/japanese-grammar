@@ -13,98 +13,98 @@
    "tz": "第一次一个人旅行",
    "te": "The first trip alone",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{土曜日|どようび}の {昼|ひる}、けんさんの {電話|でんわ}が {鳴|な}りました。リンさんからです。リンさんは {今日|きょう}、{初|はじ}めて {一人|ひとり}で {海|うみ}へ {行|い}きました。",
-     "星期六中午，阿健的电话响了，是小琳打来的。小琳今天第一次一个人去看海。",
-     "On Saturday at noon Ken's phone rang. It was Lin. Today, for the first time, she had set out for the sea by herself."
-    ],
-    [
-     "男",
-     "もしもし、リンさん。{海|うみ}は どうですか。",
-     "喂，小琳，大海怎么样？",
-     "Hello, Lin. How's the sea?"
+     "{土曜日|どようび}の {昼|ひる}、ゆいさんの {電話|でんわ}が {鳴|な}りました。リンさんからです。リンさんは {今日|きょう}、{初|はじ}めて {一人|ひとり}で {海|うみ}へ {行|い}きました。",
+     "星期六中午，结衣的电话响了，是阿林打来的。阿林今天第一次一个人去看海。",
+     "On Saturday at noon Yui's phone rang. It was Lin. Today, for the first time, he had set out for the sea by himself."
     ],
     [
      "女",
+     "もしもし、リンさん。{海|うみ}は どうですか。",
+     "喂，阿林，大海怎么样？",
+     "Hello, Lin. How's the sea?"
+    ],
+    [
+     "男",
      "とても きれいです！ ぜんぶ {白|しろ}いです！",
      "美极了！全是白色的！",
      "It's so beautiful! It's all white!"
     ],
     [
-     "男",
+     "女",
      "{白|しろ}い {海|うみ}ですか。",
      "白色的海？",
      "A white sea?"
     ],
     [
-     "女",
+     "男",
      "いいえ、{雪|ゆき}です。ここは {山|やま}ですから。",
      "不，是雪，因为这里是山。",
      "No, it's snow. I'm in the mountains."
     ],
     [
-     "男",
+     "女",
      "えっ、どうして {山|やま}ですか。",
      "咦，怎么是山？",
      "What? Why the mountains?"
     ],
     [
-     "女",
+     "男",
      "{駅|えき}で、{右|みぎ}の {電車|でんしゃ}は {海|うみ}へ、{左|ひだり}の {電車|でんしゃ}は {山|やま}へ {行|い}きます。{私|わたし}は {左|ひだり}に {乗|の}りました。",
      "在车站，右边的电车开往海边，左边的开往山里。我坐了左边的。",
      "At the station the train on the right goes to the sea, the one on the left to the mountains. I got on the left one."
     ],
     [
-     "男",
+     "女",
      "{一人|ひとり}で {大丈夫|だいじょうぶ}ですか。",
      "一个人没问题吗？",
      "Are you all right on your own?"
     ],
     [
-     "女",
+     "男",
      "はい！ おばあさんと お{茶|ちゃ}を {飲|の}んで、{大|おお}きい {雪|ゆき}だるまも {作|つく}りました。",
      "没问题！我和一位老奶奶喝了茶，还堆了个大雪人。",
      "Yes! I had tea with an old lady and made a big snowman, too."
     ],
     [
-     "男",
+     "女",
      "よかったですね。{海|うみ}は {見|み}なくても いいですか。",
      "那就好。不看海也行吗？",
      "I'm glad. So you don't mind about the sea?"
     ],
     [
-     "女",
+     "男",
      "はい。{海|うみ}は {来月|らいげつ} {行|い}きます。じゃあ、もう {電車|でんしゃ}の {時間|じかん}です。",
      "嗯，海下个月再去。那我得去坐车了。",
      "No, I'll go to the sea next month. Well, it's time for my train."
     ],
     [
-     "男",
+     "女",
      "{帰|かえ}りは {電車|でんしゃ}を まちがえないで くださいね。",
      "回来可别坐错车啊。",
      "Don't take the wrong train on the way back."
     ],
     [
-     "女",
+     "男",
      "{大丈夫|だいじょうぶ}です！",
      "没问题！",
      "I won't!"
     ],
     [
      "",
-     "{四時間後|よじかんご}、けんさんの スマホに {写真|しゃしん}が {来|き}ました。{夕方|ゆうがた}の、とても きれいな {海|うみ}の {写真|しゃしん}です。",
-     "四个小时后，阿健的手机收到了一张照片，是傍晚的大海，美极了。",
-     "Four hours later a photo arrived on Ken's phone. It showed the sea in the evening light, very beautiful."
+     "{四時間後|よじかんご}、ゆいさんの スマホに {写真|しゃしん}が {来|き}ました。{夕方|ゆうがた}の、とても きれいな {海|うみ}の {写真|しゃしん}です。",
+     "四个小时后，结衣的手机收到了一张照片，是傍晚的大海，美极了。",
+     "Four hours later a photo arrived on Yui's phone. It showed the sea in the evening light, very beautiful."
     ],
     [
-     "男",
+     "女",
      "……リンさん、また まちがえましたね。",
-     "……小琳，你又坐错了吧。",
+     "……阿林，你又坐错了吧。",
      "… Lin, you've done it again."
     ]
    ],
@@ -115,11 +115,11 @@
       "{電車|でんしゃ}を まちがえましたから",
       "{海|うみ}が {好|す}きじゃないですから",
       "{雪|ゆき}を {見|み}たかったですから",
-      "けんさんが「{山|やま}が いい」と {言|い}いましたから"
+      "ゆいさんが「{山|やま}が いい」と {言|い}いましたから"
      ],
      "a": 1,
-     "x": "她本来要去海边，却坐了左边那趟：「左の電車は山へ行きます。私は左に乗りました」。",
-     "xe": "She was going to the sea but took the train on the left: 「左の電車は山へ行きます。私は左に乗りました」."
+     "x": "他本来要去海边，却坐了左边那趟：「左の電車は山へ行きます。私は左に乗りました」。",
+     "xe": "He was going to the sea but took the train on the left: 「左の電車は山へ行きます。私は左に乗りました」."
     },
     {
      "q": "{四時間後|よじかんご}の {写真|しゃしん}は {何|なん}の {写真|しゃしん}でしたか。",
@@ -131,7 +131,7 @@
      ],
      "a": 3,
      "x": "「夕方の、とてもきれいな海の写真です」：回家的车又坐错了，结果看到了海。",
-     "xe": "「夕方の、とてもきれいな海の写真です」: on the way home she took the wrong train again and got to the sea after all."
+     "xe": "「夕方の、とてもきれいな海の写真です」: on the way home he took the wrong train again and got to the sea after all."
     }
    ],
    "v": [

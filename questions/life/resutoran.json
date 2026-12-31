@@ -13,92 +13,92 @@
    "tz": "冷天的按钮",
    "te": "The button for cold days",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{木曜日|もくようび}の {夜|よる}、けんさんは {三十分|さんじゅっぷん} {遅|おく}れて レストランに {来|き}ました。リンさんの テーブルに、スープの お{皿|さら}が {四|よっ}つ あります。",
-     "星期四晚上，阿健晚了三十分钟才到餐厅。小琳的桌上有四个汤盘。",
-     "On Thursday evening Ken came to the restaurant half an hour late. On Lin's table were four soup plates."
+     "{木曜日|もくようび}の {夜|よる}、ゆいさんは {三十分|さんじゅっぷん} {遅|おく}れて レストランに {来|き}ました。リンさんの テーブルに、スープの お{皿|さら}が {四|よっ}つ あります。",
+     "星期四晚上，结衣晚了三十分钟才到餐厅。阿林的桌上有四个汤盘。",
+     "On Thursday evening Yui came to the restaurant half an hour late. On Lin's table were four soup plates."
     ],
     [
-     "男",
+     "女",
      "{遅|おく}れて すみません。……{友|とも}だちも {来|き}ましたか。",
      "对不起我来晚了。……朋友也来了吗？",
      "Sorry I'm late. … Did some friends come too?"
     ],
     [
-     "女",
+     "男",
      "いいえ、{私|わたし} {一人|ひとり}です。",
      "没有，就我一个人。",
      "No, just me."
     ],
     [
-     "男",
+     "女",
      "スープが {四|よっ}つですよ。",
      "汤可有四份呢。",
      "But there are four soups."
     ],
     [
-     "女",
+     "男",
      "この {席|せき}は {寒|さむ}かったです。ドアの {近|ちか}くですから。それで、この ボタンを {押|お}しました。",
      "这个座位刚才好冷，因为靠近门。所以我按了这个按钮。",
      "This seat was cold. It's near the door. So I pressed this button."
     ],
     [
-     "男",
+     "女",
      "ボタン？",
      "按钮？",
      "Button?"
     ],
     [
-     "女",
+     "男",
      "はい。{暖|あたた}かく なる ボタンです。でも、すぐ {店|みせ}の {人|ひと}が {来|き}て、「{何|なに}に しますか」と {聞|き}きました。",
      "对，会变暖和的按钮。可是店员马上就来了，问我「您要点什么」。",
      "Yes, the button that makes it warm. But a waiter came right away and asked, \"What would you like?\""
     ],
     [
-     "男",
+     "女",
      "それは {店|みせ}の {人|ひと}を {呼|よ}ぶ ボタンですよ。",
      "那是叫店员的按钮。",
      "That's the button to call the waiter."
     ],
     [
-     "女",
+     "男",
      "えっ！ まだ {寒|さむ}かったですから、{四回|よんかい} {押|お}しました。",
      "啊！我还是冷，所以按了四次。",
      "What? I was still cold, so I pressed it four times."
     ],
     [
-     "男",
+     "女",
      "それで、スープが {四|よっ}つですか。",
      "所以有四份汤？",
      "And so, four soups?"
     ],
     [
-     "女",
+     "男",
      "はい。{店|みせ}の {人|ひと}が {来|き}ましたから、{何|なに}か {言|い}わなければ なりませんでした。",
      "对。店员来了，总得说点什么呀。",
      "Yes. Somebody came every time, so I had to say something."
     ],
     [
-     "男",
+     "女",
      "{大変|たいへん}でしたね。まだ {寒|さむ}いですか。",
      "真不容易。还冷吗？",
      "Poor you. Are you still cold?"
     ],
     [
-     "女",
+     "男",
      "いいえ。スープを {四|よっ}つ {飲|の}みましたから、とても {暖|あたた}かいです。",
      "不冷了。我喝了四份汤，现在很暖和。",
      "No. I've had four soups, so I'm very warm."
     ],
     [
-     "男",
+     "女",
      "……リンさん。それは やっぱり、{暖|あたた}かく なる ボタンですね。",
-     "……小琳，那果然还是会变暖和的按钮。",
+     "……阿林，那果然还是会变暖和的按钮。",
      "… Lin, then it really is the button that makes you warm."
     ]
    ],
@@ -109,11 +109,11 @@
       "{寒|さむ}かったですから",
       "スープが ほしかったですから",
       "{店|みせ}の {人|ひと}と {話|はな}したかったですから",
-      "けんさんが {遅|おく}れましたから"
+      "ゆいさんが {遅|おく}れましたから"
      ],
      "a": 1,
-     "x": "「この席は寒かったです」「それで、このボタンを押しました」：她以为按了会变暖和。汤是店员来了以后才点的。",
-     "xe": "「この席は寒かったです」「それで、このボタンを押しました」: she thought it would make the place warm. She ordered soup only because a waiter came."
+     "x": "「この席は寒かったです」「それで、このボタンを押しました」：他以为按了会变暖和。汤是店员来了以后才点的。",
+     "xe": "「この席は寒かったです」「それで、このボタンを押しました」: he thought it would make the place warm. He ordered soup only because a waiter came."
     },
     {
      "q": "それは {本当|ほんとう}は {何|なん}の ボタンですか。",
@@ -124,8 +124,8 @@
       "{席|せき}を かえる ボタン"
      ],
      "a": 3,
-     "x": "「それは店の人を呼ぶボタンですよ」。阿健最后说「暖かくなるボタン」是开玩笑。",
-     "xe": "「それは店の人を呼ぶボタンですよ」. When Ken calls it 「暖かくなるボタン」 at the end, he is joking."
+     "x": "「それは店の人を呼ぶボタンですよ」。结衣最后说「暖かくなるボタン」是开玩笑。",
+     "xe": "「それは店の人を呼ぶボタンですよ」. When Yui calls it 「暖かくなるボタン」 at the end, she is joking."
     }
    ],
    "v": [

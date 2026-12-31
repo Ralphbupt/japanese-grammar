@@ -13,60 +13,60 @@
    "s": [
     [
      "",
-     "{今日|きょう}は 12{月|がつ}31{日|にち}です。{日本|にほん}では、この {日|ひ}の {夜|よる}に そばを {食|た}べます。リンさんは スーパーへ {行|い}きました。{友|とも}だちの けんさんと いっしょに {食|た}べますから。",
-     "今天是 12 月 31 日。在日本，这天晚上要吃荞麦面。小琳去了超市，因为她要和朋友阿健一起吃。",
-     "It is December 31. In Japan people eat soba on this night. Lin has gone to the supermarket, because she is going to eat with her friend Ken."
-    ],
-    [
-     "男",
-     "もしもし、リンさん。そばは {買|か}いましたか。",
-     "喂，小琳。荞麦面买了吗？",
-     "Hello, Lin. Did you buy the soba?"
+     "{今日|きょう}は 12{月|がつ}31{日|にち}です。{日本|にほん}では、この {日|ひ}の {夜|よる}に そばを {食|た}べます。リンさんは スーパーへ {行|い}きました。{友|とも}だちの ゆいさんたちと いっしょに {食|た}べますから。",
+     "今天是 12 月 31 日。在日本，这天晚上要吃荞麦面。阿林去了超市，因为他要和结衣几个朋友一起吃。",
+     "It is December 31. In Japan people eat soba on this night. Lin has gone to the supermarket, because he is going to eat with Yui and some other friends."
     ],
     [
      "女",
+     "もしもし、リンさん。そばは {買|か}いましたか。",
+     "喂，阿林。荞麦面买了吗？",
+     "Hello, Lin. Did you buy the soba?"
+    ],
+    [
+     "男",
      "すみません。そばは もう ありませんでした。",
      "不好意思，荞麦面已经没有了。",
      "Sorry. The soba was already gone."
     ],
     [
-     "男",
+     "女",
      "えっ、{一|ひと}つも？",
      "啊？一份都没有？",
      "What, not even one?"
     ],
     [
-     "女",
+     "男",
      "はい。でも、うどんは たくさん ありました。うどんでも いいですか。",
      "嗯。不过乌冬面有很多。乌冬面也行吗？",
      "No. But there was a lot of udon. Is udon all right?"
     ],
     [
-     "男",
+     "女",
      "いいですよ。{私|わたし}は {毎年|まいとし} ラーメンです。",
      "行啊。我每年都吃拉面。",
      "Sure. I have ramen every year."
     ],
     [
-     "女",
+     "男",
      "えっ、そばは {食|た}べませんか。",
      "咦，你不吃荞麦面吗？",
      "Oh, you don't eat soba?"
     ],
     [
-     "男",
+     "女",
      "はい。そばは あまり {好|す}きじゃないです。",
      "嗯，我不太喜欢荞麦面。",
      "No. I don't like soba very much."
     ],
     [
-     "女",
+     "男",
      "じゃあ、どうして {今日|きょう}は そばですか。",
      "那今天为什么要吃荞麦面呢？",
      "Then why soba today?"
     ],
     [
-     "男",
+     "女",
      "リンさんが「{食|た}べたい」と {言|い}いましたから。",
      "因为你说「想吃」啊。",
      "Because you said you wanted to."
@@ -74,17 +74,17 @@
     [
      "",
      "リンさんは {笑|わら}いました。そして、うどんと ラーメンを {買|か}いました。",
-     "小琳笑了。然后，她买了乌冬面和拉面。",
-     "Lin laughed. Then she bought udon and ramen."
-    ],
-    [
-     "女",
-     "{今|いま}から {行|い}きますね。{部屋|へや}は きれいですか。",
-     "我现在过去啦。房间干净吗？",
-     "I'm coming over now. Is your place clean?"
+     "阿林笑了。然后，他买了乌冬面和拉面。",
+     "Lin laughed. Then he bought udon and ramen."
     ],
     [
      "男",
+     "{今|いま}から みんなで {行|い}きますね。{部屋|へや}は きれいですか。",
+     "我们现在一起过去。房间收拾干净了吗？",
+     "We're all coming over now. Is your place clean?"
+    ],
+    [
+     "女",
      "……あと {一時間|いちじかん} {待|ま}って ください。",
      "……请再等一个小时。",
      "… Please wait one more hour."
@@ -100,11 +100,11 @@
       "うどんだけ"
      ],
      "a": 2,
-     "x": "荞麦面卖完了。她先说买乌冬面，听阿健说每年吃拉面，又买了拉面：「うどんとラーメンを買いました」。",
-     "xe": "The soba was sold out. She offered udon and, hearing that Ken always has ramen, got both: 「うどんとラーメンを買いました」."
+     "x": "荞麦面卖完了。他先说买乌冬面，听结衣说每年吃拉面，又买了拉面：「うどんとラーメンを買いました」。",
+     "xe": "The soba was sold out. He offered udon and, hearing that Yui always has ramen, got both: 「うどんとラーメンを買いました」."
     },
     {
-     "q": "けんさんは どうして「{待|ま}って ください」と {言|い}いましたか。",
+     "q": "ゆいさんは どうして「{待|ま}って ください」と {言|い}いましたか。",
      "o": [
       "まだ {仕事|しごと}が ありますから",
       "そばを {買|か}いに {行|い}きますから",
@@ -112,8 +112,8 @@
       "{部屋|へや}が きれいじゃないですから"
      ],
      "a": 4,
-     "x": "被问「部屋はきれいですか」，他顿了一下才说再等一个小时：房间还没收拾。",
-     "xe": "Asked 「部屋はきれいですか」, he pauses and asks for an hour: the place isn't tidy yet."
+     "x": "被问「部屋はきれいですか」，她顿了一下才说再等一个小时：房间还没收拾。",
+     "xe": "Asked 「部屋はきれいですか」, she pauses and asks for an hour: the place isn't tidy yet."
     }
    ],
    "v": [
@@ -189,8 +189,8 @@
     ]
    ],
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    }
   },
   {

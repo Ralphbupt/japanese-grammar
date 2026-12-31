@@ -13,90 +13,90 @@
    "tz": "还没吃「ご飯」",
    "te": "No \"gohan\" yet",
    "who": {
-    "女": "リン",
-    "男": "けん"
+    "女": "ゆい",
+    "男": "リン"
    },
    "s": [
     [
      "",
-     "{金曜日|きんようび}の {朝|あさ}、リンさんは せきが {出|で}ました。それで、{病院|びょういん}へ {行|い}って、{薬|くすり}を もらいました。{夜|よる}、けんさんが {電話|でんわ}を しました。",
-     "星期五早上，小琳咳嗽，于是去医院拿了药。晚上，阿健打来了电话。",
-     "On Friday morning Lin had a cough, so she went to the clinic and got some medicine. In the evening Ken phoned her."
-    ],
-    [
-     "男",
-     "もしもし、リンさん。{元気|げんき}に なりましたか。",
-     "喂，小琳，好些了吗？",
-     "Hello, Lin. Are you feeling better?"
+     "{金曜日|きんようび}の {朝|あさ}、リンさんは せきが {出|で}ました。それで、{病院|びょういん}へ {行|い}って、{薬|くすり}を もらいました。{夜|よる}、ゆいさんが {電話|でんわ}を しました。",
+     "星期五早上，阿林咳嗽，于是去医院拿了药。晚上，结衣打来了电话。",
+     "On Friday morning Lin had a cough, so he went to the clinic and got some medicine. In the evening Yui phoned him."
     ],
     [
      "女",
+     "もしもし、リンさん。{元気|げんき}に なりましたか。",
+     "喂，阿林，好些了吗？",
+     "Hello, Lin. Are you feeling better?"
+    ],
+    [
+     "男",
      "いいえ、まだです。{薬|くすり}を {飲|の}んで いませんから。",
      "还没有。因为我没吃药。",
      "Not yet. I haven't taken the medicine."
     ],
     [
-     "男",
+     "女",
      "えっ、どうしてですか。",
      "啊？为什么？",
      "What? Why not?"
     ],
     [
-     "女",
+     "男",
      "{先生|せんせい}が「ご{飯|はん}の あとで {飲|の}んで ください」と {言|い}いました。",
      "医生说「请在『ご飯』之后吃」。",
      "The doctor said, \"Take it after gohan.\""
     ],
     [
-     "男",
+     "女",
      "{今日|きょう}は {何|なに}も {食|た}べて いませんか。",
      "今天什么都没吃吗？",
      "Haven't you eaten anything today?"
     ],
     [
-     "女",
+     "男",
      "{食|た}べましたよ。{朝|あさ}は パン、{昼|ひる}は うどんです。でも、ご{飯|はん}は まだです。{家|いえ}に お{米|こめ}が ありません。",
      "吃了啊。早上面包，中午乌冬面。可是还没吃「ご飯」（米饭）。家里没有米。",
      "I have. Bread in the morning and udon for lunch. But no gohan yet. I don't have any rice at home."
     ],
     [
-     "男",
+     "女",
      "リンさん、パンも「ご{飯|はん}」ですよ。",
-     "小琳，面包也是「ご飯」啊。",
+     "阿林，面包也是「ご飯」啊。",
      "Lin, bread is gohan too."
     ],
     [
-     "女",
+     "男",
      "えっ？ パンは パンです。",
      "啊？面包就是面包。",
      "What? Bread is bread."
     ],
     [
-     "男",
+     "女",
      "{朝|あさ}に {食|た}べますから、「{朝|あさ}ご{飯|はん}」です。うどんは「{昼|ひる}ご{飯|はん}」です。",
      "因为是早上吃的，所以是「朝ご飯」（早饭）。乌冬面是「昼ご飯」（午饭）。",
      "You eat it in the morning, so it's \"asa-gohan\", breakfast. The udon was \"hiru-gohan\", lunch."
     ],
     [
-     "女",
+     "男",
      "ラーメンも ご{飯|はん}ですか。",
      "拉面也是「ご飯」吗？",
      "Is ramen gohan too?"
     ],
     [
-     "男",
+     "女",
      "もちろんです！ {一番|いちばん} いい ご{飯|はん}です。",
      "当然！是最棒的「ご飯」。",
      "Of course! It's the best gohan of all."
     ],
     [
      "",
-     "{一時間後|いちじかんご}、けんさんが リンさんの {家|いえ}に {来|き}ました。{手|て}に {小|ちい}さい {鍋|なべ}が あります。{昨日|きのう}の おかゆです。",
-     "一个小时后，阿健来到小琳家，手里拿着一口小锅，里面是昨天的粥。",
-     "An hour later Ken came to Lin's place with a small pot in his hands: the porridge from the day before."
+     "{一時間後|いちじかんご}、ゆいさんが リンさんの {家|いえ}の {前|まえ}に {来|き}ました。{手|て}に {小|ちい}さい {鍋|なべ}が あります。{昨日|きのう}の おかゆです。",
+     "一个小时后，结衣来到阿林家门口，手里拿着一口小锅，里面是昨天的粥。",
+     "An hour later Yui came to Lin's door with a small pot in her hands: the porridge from the day before."
     ],
     [
-     "女",
+     "男",
      "わあ、お{米|こめ}の ご{飯|はん}の {晩|ばん}ご{飯|はん}ですね！",
      "哇，是大米「ご飯」的「晩ご飯」（晚饭）！",
      "Oh, a dinner gohan made of real gohan!"
@@ -112,11 +112,11 @@
       "もう {元気|げんき}に なりましたから"
      ],
      "a": 1,
-     "x": "「ご飯はまだです。家にお米がありません」：她以为医生说的「ご飯」是米饭。其实「ご飯のあとで」是「饭后」，面包和乌冬面也算。",
-     "xe": "「ご飯はまだです。家にお米がありません」: she thought that ご飯 meant rice. 「ご飯のあとで」 is \"after a meal\", and bread and udon count."
+     "x": "「ご飯はまだです。家にお米がありません」：他以为医生说的「ご飯」是米饭。其实「ご飯のあとで」是「饭后」，面包和乌冬面也算。",
+     "xe": "「ご飯はまだです。家にお米がありません」: he thought that ご飯 meant rice. 「ご飯のあとで」 is \"after a meal\", and bread and udon count."
     },
     {
-     "q": "けんさんは {何|なに}を {持|も}って {来|き}ましたか。",
+     "q": "ゆいさんは {何|なに}を {持|も}って {来|き}ましたか。",
      "o": [
       "{薬|くすり}",
       "パン",
