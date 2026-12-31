@@ -157,7 +157,7 @@ function run(site) {
 
   var wraps = sidebar.querySelectorAll('.nav-group-wrap');
   var path = location.pathname.replace(/\\/$/, '');
-  var slug = path.split('/').pop();
+  var slug = path.replace(/(-news)\\/[a-z0-9]+$/, '$1').split('/').pop();   // a story of 每日日语 with an address of its own belongs to its level's page
 
   // A level's own page (n3-reading, n3-vocabulary-list, jlpt-n3-past-exam-grammar …).
   var pl = (path.match(/\\/(?:jlpt-)?n([1-5])-/) || [])[1], curLv = pl ? 'N' + pl : null;

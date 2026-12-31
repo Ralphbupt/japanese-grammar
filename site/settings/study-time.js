@@ -23,7 +23,7 @@
     if (document.getElementById('wl-list') || document.getElementById('wb-app') || /-(vocabulary-list|kanji)\/$/.test(p)) return 'words';
     if (m === 'mock') return 'mock';
     if (/-(grammar|news)-audio\/$/.test(p) || (q && /-listening\/$/.test(p))) return 'listen';
-    if (/-news\/$/.test(p)) return 'read';
+    if (/-news\/([a-z0-9]+\/)?$/.test(p)) return 'read';
     if (q) return 'quiz';
     if (/^\/lesson\d+\/$/.test(p) || document.querySelector('#content [data-ex]')) return 'lesson';
     return '';

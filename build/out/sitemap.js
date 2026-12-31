@@ -52,7 +52,7 @@ function run(site) {
     if ((m = id.match(/^n([1-5])-(?:practice|listening|reading|vocabulary|grammar|mock-test)$/))) return gitLastModTime(`questions/N${m[1]}`) || today;
     return gitLastModTime("questions") || today;
   };
-  if (QUIZ_PUBLIC) for (const id of quizPageIds) pushLangUrls(id, quizLastMod(id), storyDate[id] ? "daily" : "weekly", "0.8");
+  if (QUIZ_PUBLIC) for (const id of quizPageIds) pushLangUrls(id, quizLastMod(id), id.includes("/") ? "monthly" : storyDate[id] ? "daily" : "weekly", id.includes("/") ? "0.6" : "0.8");
   // Anki landing page (downloadable flashcards). Decks are derived from lesson
   // content, so the page effectively changes when any lesson last changed.
   sitemapUrls.push(`  <url>

@@ -28,7 +28,7 @@
   var lost = function () { var p = L.querySelector('.lf-err') || L.appendChild(document.createElement('p')); p.className = 'lf-err'; p.textContent = t('没加载出来，请检查网络后再试。', 'Could not load. Check the connection and try again.'); };
 
   // ─── The recording ───
-  var cur = null, A = null, at = -1, only = 0, from = 'auto', rate = 1, RK = 'jp_lf_speed', RATES = [1, .9, .75, 1.25];
+  var cur = null, A = null, at = -1, only = 0, from = 'auto', rate = 1, OWN = D('own'), RK = 'jp_lf_speed', RATES = [1, .9, .75, 1.25];
   // The two switches stay as the reader left them, on every story: jp_lf_view { h: text hidden, n: no translation }.
   var VK = 'jp_lf_view', view = {}; try { view = JSON.parse(localStorage.getItem(VK)) || {}; } catch (e) {}
   function keep(k, x) { view[k] = x ? 1 : 0; try { localStorage.setItem(VK, JSON.stringify(view)); } catch (e) {} }
@@ -125,10 +125,10 @@
     a.textContent = left ? t('全部加入生词本', 'Add all to word list') : t('✓ 都在生词本里', '✓ All in your word list'); a.disabled = !left;
   }
   window.addEventListener('jp-words', function () { if (cur) wpaint(); }); window.addEventListener('storage', function () { if (cur) wpaint(); });
-  // No address of its own = the newest story; -l / -r at the end are the first days' links.
+  // Nothing after # = the page's own story (/n5-news/<slug>/), else the newest; -l / -r at the end are the first days' links.
   function route() {
     var m = /^#([a-z0-9-]+-n[1-5])(-[lr])?$/.exec(location.hash); if (m && cur && cur.id === m[1]) return;
-    index().then(function () { var a = due(), x = m && a.filter(function (y) { return y[0] === m[1]; })[0] || a.filter(function (y) { return y[2] <= today(); })[0] || a[0]; if (!x || cur && cur.id === x[0]) return; if (!m) from = 'auto'; else if (!cur) from = 'link';
+    index().then(function () { var a = due(), x = m && a.filter(function (y) { return y[0] === m[1]; })[0] || OWN && a.filter(function (y) { return y[0] === OWN; })[0] || a.filter(function (y) { return y[2] <= today(); })[0] || a[0]; if (!x || cur && cur.id === x[0]) return; if (!m) from = !OWN ? 'auto' : /-news\//.test(document.referrer) ? 'list' : 'link'; else if (!cur) from = 'link';
       return fetch(D('src') + x[0] + '.' + (EN ? 'en' : 'zh') + '.json?v=' + D('v')).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (d) { render(d, !!cur); }); }).catch(function () { if (!cur) lost(); });
   }
   V.addEventListener('click', function (e) {

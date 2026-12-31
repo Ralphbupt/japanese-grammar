@@ -327,7 +327,7 @@ const GTAG_DEFERRED = AB_LOADER + NOTES_LOADER + `<script>
   // 2026-11-23): what readers open from the navigation, and from what kind of page.
   function kindOf(p) {
     var m;
-    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|words|grammar|kanji|mock-test|cards|grammar-audio|news)\\/$/)) ? m[1]
+    return /\\/lesson\\d+\\/$/.test(p) ? 'lesson' : (m = p.match(/\\/n[1-5]-(practice|listening|reading|vocabulary-list|vocabulary|words|grammar|kanji|mock-test|cards|grammar-audio|news(?=\\/))\\/(?:[a-z0-9]+\\/)?$/)) ? m[1]
       : (m = p.match(/\\/jlpt-n[1-5]-((?:past-exam|key)-grammar)\\/$/)) ? m[1] : /^\\/(zh\\/)?(words|my-grammar|my-notes|discuss|review|progress)\\/$/.test(p) ? p.replace(/^\\/(zh\\/)?|\\/$/g, '')
       : /\\/N[1-5]\\/$/.test(p) ? 'overview' : /_grammar_list\\/$/.test(p) ? 'checklist' : /^\\/(zh\\/)?(practice|listening|reading|vocabulary|mock-test|guides|grammar-audio)\\/$/.test(p) ? 'hub'
       : /^\\/(zh\\/)?$/.test(p) ? 'home' : 'other';

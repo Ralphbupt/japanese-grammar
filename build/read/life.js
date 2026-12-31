@@ -22,6 +22,7 @@ const TOPICS = Object.entries(json("days.json", {})).sort((a, b) => (a[0] < b[0]
 const AUDIO = json("audio.json", {}), MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" "), md5 = (s) => crypto.createHash("md5").update(s).digest("hex").slice(0, 8);
 const plain = (s) => s.replace(/\{([^{}|]*)\|[^{}|]*\}/g, "$1"), ruby = (s) => gaEsc(s).replace(/\{([^{}|]*)\|([^{}|]*)\}/g, "<ruby>$1<rt>$2</rt></ruby>");
 const today = new Date(Date.now() + 324e5).toISOString().slice(0, 10), LIFE_DATE = (TOPICS.find((t) => t.day <= today) || {}).day;
+const OWN = new Set(["N5"]);   // levels whose stories also have an address each, /n5-news/<slug>/, written on their day (the owner, 2027-01-01: a trial with Google)
 const FAR = !!process.env.LIFE_ALL;   // the preview: every day that is written, not only up to today
 const JS = fs.readFileSync(path.join(ROOT, "site", "life.js"), "utf-8");
 // The story is a sheet of paper: in the blue-white look (the default by day) it takes the paper theme's tokens (cards.css :root).
@@ -91,31 +92,38 @@ async function run(site) {
       fs.writeFileSync(path.join(OUT, `${id}.${code}.json`), JSON.stringify({ id, day: T.day, tp: T[code], n: T[zh ? "nz" : "ne"] || "", who: Object.fromEntries(Object.entries(l.who || {}).map(([k, x]) => [k, ruby(x)])), t: title, tr: tt, src: T.src ? [T.src.url, T.src[code]] : 0, img, av: au ? au.v : "", len: au ? au.len : 0,
         s: l.s.map((x, i) => [body[i], x[c + 1], au ? au.t[i][0] : 0, au ? au.t[i][1] : 0, ws[i], x[0]]), q: l.q.map((x) => [ruby(x.q), x.o.map(ruby), x.a - 1, zh ? x.x : x.xe]), v: [...own.keys()],
         g: l.g.map((g) => [g[0], `${SITE_PATH}${zh ? "zh/" : ""}${g[1].split("#")[0]}/#${pointSlug(g[1])}`, g[c + 1]]), w }));
-      if (T.day === LIFE_DATE) first[`${l.lv}-${code}`] = still({ T, l, zh, c, tt, title, body, img, au, w });
+      if (T.day === LIFE_DATE || OWN.has(l.lv) && T.day <= today) first[`${id}-${code}`] = still({ T, l, zh, c, tt, title, body, img, au, w });
       (rows[`${l.lv}-${code}`] ||= []).push([id, `<li data-id="${id}" data-day="${T.day}"><a href="#${id}"><span class="lf-d"><b>${d}</b>${zh ? m + "月" : MON[m - 1]}</span><span><span class="lf-t" lang="ja">${title}</span><span class="lf-s">${gaEsc(tt)}</span><span class="lf-m">${gaEsc(T[code])}</span></span>${img ? `<img src="${SITE_PATH}images/life/${pic}-s.jpg${pv}" alt="" width="120" height="80" loading="lazy">` : ""}</a></li>`, T.day, title, tt]);
     }
   }
   const V = md5(JSON.stringify(rows) + JSON.stringify(TOPICS) + JSON.stringify(AUDIO));
   const writeArticlePages = async (level, { renderQuiz }) => {
     const lv = level.toLowerCase();
-    for (const lang of PAGE_LANGS) {
-      const id = `${lv}-news`, en = lang.code !== "zh", code = en ? "en" : "zh", T = (a, b) => (en ? b : a), v = langVariant(id, lang);
+    const due = TOPICS.filter((x) => x.day <= today && OWN.has(level) && x.levels.some((y) => y.lv === level)), base = `${lv}-news`;
+    for (const own of [null, ...due]) for (const lang of PAGE_LANGS) {
+      const st = own || TOPICS.find((x) => x.day === LIFE_DATE), sl = st.levels.find((x) => x.lv === level), id = own ? `${base}/${st.slug}` : base, en = lang.code !== "zh", code = en ? "en" : "zh", T = (a, b) => (en ? b : a), v = { ...langVariant(id, lang), id: base };
       const list = rows[`${level}-${code}`], now = list.filter((x) => FAR || x[2] <= today), next = FAR ? "" : list.map((x) => x[2]).filter((d) => d > today).sort()[0] || "";
-      fs.writeFileSync(path.join(OUT, `${id}.${code}.json`), JSON.stringify(list));
+      fs.writeFileSync(path.join(OUT, `${base}.${code}.json`), JSON.stringify(list));
       const page = { title: T(`${level} 每日日语 - 每天一篇日语小短文，带录音、假名和译文`, `${level} Japanese Short Stories with Audio — A New One Daily`), h1: T(`${level} 每日日语`, `${level} daily Japanese`),
         desc: T(`适合 ${level} 的日语小故事：便利店、看病、租房、电车……每天一个在日本生活的场景，有录音、假名、译文、生词和语法，最后还有两道题。`, `Short stories in ${level} Japanese: a new scene from life in Japan every day, with audio, furigana, translation, words, grammar and two questions at the end.`),
         lead: T("每天一个在日本生活的小故事，能读能听。", "A short story from life in Japan every day, to read and to hear.") };
       page.crumb = page.h1;
-      const body = `<div id="lf" data-lv="${level}" data-en="${en ? 1 : 0}" data-v="${V}" data-next="${next}"${FAR ? ' data-far="1"' : ""} data-src="${SITE_PATH}life-data/" data-list="${SITE_PATH}life-data/${id}.${code}.json?v=${V}" data-mp3="https://audio.jpnotes.dev/life/" data-img="${SITE_PATH}images/life/">
-<article id="lf-view" data-day="${LIFE_DATE}">${first[`${level}-${code}`]}</article><script>(function(){var v=document.getElementById("lf-view"),h=/^#[a-z0-9-]+-n[1-5]/.test(location.hash),d=new Date(Date.now()+324e5).toISOString().slice(0,10);if(h||d!==v.getAttribute("data-day")&&${JSON.stringify(list.map((x) => x[2]))}.indexOf(d)>=0)v.innerHTML=""})()</script><section id="lf-list"><h2>${T("以前的故事", "Earlier stories")}</h2><ol class="lf-l">${now.map((x) => x[1]).join("\n")}</ol></section></div>${extHint("news", !en, SITE_PATH)}
+      const ja = plain(sl.t).replace(/ /g, ""), tt = en ? sl.te : sl.tz, home = `${SITE_PATH}${en ? "" : "zh/"}${base}/`;
+      if (own) {
+        page.title = gaEsc((en ? [`${tt} (${ja}) — ${level} Japanese Story with Audio`, `${tt} — ${level} Japanese Story with Audio`, `${tt} — ${level} Japanese Story`] : [`${ja}（${tt}）- ${level} 日语小短文，带录音和译文`]).find((x, i, a) => x.length <= 60 || i === a.length - 1));
+        const ds = T(`${st.zh}。${level} 日语小短文，有录音、假名、译文、生词和语法。${sl.s[0][2]}`, `${st.en}. A short story in ${level} Japanese with audio, furigana, English, words and grammar. ${sl.s[0][3]}`); page.desc = gaEsc(ds.length > 158 ? ds.slice(0, 157).replace(en ? /\s+\S*$/ : /$^/, "") + "…" : ds);
+        page.crumb = `<a href="${home}">${page.h1}</a><span class="sep">›</span>${gaEsc(tt)}`; page.h1 = `${page.h1}${T("：", ": ")}${gaEsc(tt)}`;
+      }
+      const body = `<div id="lf" data-lv="${level}" data-en="${en ? 1 : 0}" data-v="${V}" data-next="${next}"${FAR ? ' data-far="1"' : ""} ${own ? ` data-own="${st.slug}-${lv}"` : ""} data-src="${SITE_PATH}life-data/" data-list="${SITE_PATH}life-data/${base}.${code}.json?v=${V}" data-mp3="https://audio.jpnotes.dev/life/" data-img="${SITE_PATH}images/life/">
+<article id="lf-view" data-day="${st.day}">${first[`${st.slug}-${lv}-${code}`]}</article><script>(function(){var v=document.getElementById("lf-view"),h=/^#[a-z0-9-]+-n[1-5]/.test(location.hash),d=new Date(Date.now()+324e5).toISOString().slice(0,10);if(h${own ? "" : `||d!==v.getAttribute("data-day")&&${JSON.stringify(list.map((x) => x[2]))}.indexOf(d)>=0`})v.innerHTML=""})()</script><section id="lf-list"><h2>${own ? T("其他故事", "More stories") : T("以前的故事", "Earlier stories")}</h2><ol class="lf-l">${now.map((x) => (OWN.has(level) && x[2] <= today ? x[1].replace(`href="#${x[0]}"`, `href="${home}${x[0].slice(0, -3)}/"`) : x[1])).join("\n")}</ol></section></div>${extHint("news", !en, SITE_PATH)}
 <div id="wt" hidden data-src="${SITE_PATH}life-data/none.json" data-en="${en ? 1 : 0}" data-lv="${lv}" data-via="article"></div><script src="${SITE_PATH}word-tip.js?v=${WT_JS_HASH}" defer></script><script src="${SITE_PATH}life.js?v=${md5(JS)}" defer></script>`;
       const more = T(`想听真实的日语新闻，可以听本站的播客 <a href="https://podcast.jpnotes.dev/zh/">Japanese Daily News</a>，每天更新。`, `For real news in Japanese, listen to our podcast <a href="https://podcast.jpnotes.dev/">Japanese Daily News</a>, new every day.`);
-      const st = TOPICS.find((x) => x.day === LIFE_DATE), sl = st.levels.find((x) => x.lv === level), pic = [`${st.slug}-${lv}`, st.slug].find((x) => fs.existsSync(path.join(PICS, x + ".jpg")));
-      const schema = JSON.stringify([{ "@context": "https://schema.org", "@type": "Article", headline: `${plain(sl.t)} — ${en ? sl.te : sl.tz}`, inLanguage: ["ja", en ? "en" : "zh"], datePublished: LIFE_DATE, dateModified: LIFE_DATE, mainEntityOfPage: v.url, isAccessibleForFree: true, educationalLevel: `JLPT ${level}`, ...(pic ? { image: `${SITE}images/life/${pic}.jpg` } : {}), author: { "@type": "Organization", name: "jpnotes.dev", url: SITE }, publisher: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
-        { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["jpnotes.dev", SITE], [level, `${SITE}${level}/`], [page.crumb, v.url]].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[0], item: x[1] })) }]).replace(/</g, "\\u003c");
+      const pic = [`${st.slug}-${lv}`, st.slug].find((x) => fs.existsSync(path.join(PICS, x + ".jpg")));
+      const schema = JSON.stringify([{ "@context": "https://schema.org", "@type": "Article", headline: `${ja} — ${tt}`, inLanguage: ["ja", en ? "en" : "zh"], datePublished: st.day, dateModified: st.day, mainEntityOfPage: v.url, isAccessibleForFree: true, educationalLevel: `JLPT ${level}`, ...(pic ? { image: `${SITE}images/life/${pic}.jpg` } : {}), author: { "@type": "Organization", name: "jpnotes.dev", url: SITE }, publisher: { "@type": "Organization", name: "jpnotes.dev", url: SITE } },
+        { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [["jpnotes.dev", SITE], [level, `${SITE}${level}/`], ...(own ? [[T(`${level} 每日日语`, `${level} daily Japanese`), `${SITE}${lang.dir}${base}/`], [tt, v.url]] : [[page.crumb, v.url]])].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[0], item: x[1] })) }]).replace(/</g, "\\u003c");
       writeLangPage(id, lang, localizePage(renderQuiz(lang, { ...page, nav: "", body, more, schema }, v, level, null).replace("</style>", `${minifyCss(CSS)}</style>`), lang, localizedPageIds));
     }
-    quizPageIds.push(`${lv}-news`); storyDate[`${lv}-news`] = LIFE_DATE;   // in sitemap.xml with the day of its story
+    quizPageIds.push(`${lv}-news`); storyDate[`${lv}-news`] = LIFE_DATE; for (const x of due) { quizPageIds.push(`${base}/${x.slug}`); storyDate[`${base}/${x.slug}`] = x.day; }   // in sitemap.xml with the day of its story
     console.log(`  Generated dist/${lv}-news/ (${TOPICS.length} topics, ${TOPICS.filter((t) => t.day <= today).length} due)`);
   };
   Object.assign(site, { writeArticlePages });
